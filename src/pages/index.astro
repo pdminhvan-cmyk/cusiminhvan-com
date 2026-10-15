@@ -8,7 +8,7 @@ const allPosts = (await getCollection('blog', ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 const latest = allPosts.slice(0, 6);
 ---
-<BaseLayout>
+<BaseLayout image="/logo-vuong.png">
   <section class="hero">
     <h1 class="hero-h1">Cư sĩ Minh Vân — Ghi chép & luận giải Phật học</h1>
     <p class="quote">"Không làm mọi điều ác,<br/>Thành tựu các hạnh lành,<br/>Tâm ý giữ trong sạch,<br/>Chính lời chư Phật dạy."</p>
