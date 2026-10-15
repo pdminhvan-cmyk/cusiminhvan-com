@@ -18,15 +18,19 @@ draft: false
   <div class="kinh-head">Kinh Pháp Cú — kệ 183 (Dhammapada 183)</div>
   <div class="kinh-body">
     <p class="pali">Sabbapāpassa akaraṇaṁ,<br/>kusalassa upasampadā;<br/>Sacittapariyodapanaṁ,<br/>etaṁ buddhāna sāsanaṁ.</p>
-    <p class="han">諸惡莫作，眾善奉行，<br/>自淨其意，是諸佛教。</p>
-    <p class="viet">Không làm mọi điều ác,<br/>Thành tựu các hạnh lành,<br/>Tâm ý giữ trong sạch,<br/>Chính lời chư Phật dạy.</p>
+    <p class="han">諸惡莫作，諸善奉行，<br/>自淨其意，是諸佛教。</p>
+    <p class="viet">Không làm mọi điều ác.<br/>Thành tựu các hạnh lành,<br/>Tâm ý giữ trong sạch,<br/>Chính lời chư Phật dạy.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp183/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp183/pli/ms</a> ·
-      Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/dhp183/vi/minh_chau" target="_blank" rel="noopener">dhp183/vi/minh_chau</a> ·
-      Hán: Pháp Cú kinh 法句經 (T04 no210), kệ tương đương.
+      Việt (SuttaCentral, bản Việt phantuananh): <a href="https://suttacentral.net/dhp179-196/vi/phantuananh" target="_blank" rel="noopener">dhp179-196/vi/phantuananh</a> ·
+      Hán: Pháp Cú kinh 法句經, phẩm Thuật Phật 述佛品 (T04 no210, 567b01).
     </span>
   </div>
 </div>
+
+## Bối cảnh
+
+Trong bản Pāḷi, kệ 183 thuộc phẩm **Phật Đà** (*Buddhavagga*, Dhp 179–196) và mang tiêu đề duyên khởi <span class="pali">Ānandattherapañhavatthu</span> — "Chuyện Trưởng lão Ānanda vấn đạo". Theo truyền thống chú giải Pháp Cú (*Dhammapada-aṭṭhakathā*), Tôn giả [Ānanda](/tra-cuu/ananda/) hỏi Đức Phật về giới bổn (Uposatha) mà chư Phật quá khứ đã dạy; Đức Phật đáp bằng bài kệ này, cùng với kệ 184–185 — ba bài kệ về sau được gọi là *Ovāda-pātimokkha* (Giáo giới Ba-la-đề-mộc-xoa). *(Phần duyên khởi là tóm tắt theo chú giải, không phải trích nguyên văn.)*
 
 ## Giải thích (biên soạn)
 

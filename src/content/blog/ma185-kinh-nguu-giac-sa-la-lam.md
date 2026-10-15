@@ -20,6 +20,38 @@ draft: false
 
 Một thời Đức Phật trú ở Na-ma-đề-sấu, tại tinh xá Kiền-kì. Sau khi khất thực, buổi chiều Ngài đến khu rừng [Ngưu Giác Sa-la](/tra-cuu/gosinga/) (<span class="han">牛角娑羅林</span>). Khác bản Pāḷi, bản Hán **kể nếp sống của ba vị trước** khi Đức Phật đến: ai về trước thì trải giường, múc nước; ai về sau thì ăn phần dư, dọn dẹp; khiêng nước thì "mỗi người khiêng một phía, không nói chuyện với nhau"; **năm ngày họp một lần**, hoặc nói pháp, hoặc yên lặng như bậc Thánh. Người giữ rừng ngăn Đức Phật; Ngài đáp: "Nếu họ thấy Ta thì không có gì là không chịu."
 
+<div class="kinh"><div class="kinh-head">Nếp sống trong im lặng — MA 185</div><div class="kinh-body">
+<p class="han">若不能勝，則便以手招一比丘，兩人共舉，</p>
+<p class="han">彼尊者等五日一集，或共說法，或聖默然。</p>
+<p class="viet">Nếu xách nổi thì tự xách, bằng không thì vẫy tay một Tỳ-kheo khác, hai người cùng khiêng, mỗi người khiêng một phía, không nói chuyện với nhau, không hỏi gì nhau.</p>
+<p class="viet">Các vị ấy cứ năm ngày họp một lần, hoặc để nói pháp, hoặc yên lặng cả theo các bậc Thánh.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma185/lzh/taisho" target="_blank" rel="noopener">ma185/lzh/taisho</a> (T i 729c19–21) · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma185/vi/tue_sy" target="_blank" rel="noopener">ma185/vi/tue_sy</a></span>
+</div></div>
+
+## Người giữ rừng và cuộc đón tiếp
+
+<div class="kinh"><div class="kinh-head">"Nếu họ thấy Ta…" — MA 185</div><div class="kinh-body">
+<p class="viet">“Sa-môn! Sa-môn! Chớ có vào khu rừng này. Vì sao? Hiện nay trong khu rừng này có ba người dòng quý tộc ở. Ấy là Tôn giả A-na-luật-đà, Tôn giả Nan-đề, Tôn giả Kim-tì-la. Nếu thấy ông, chắc họ không chịu.”</p>
+<p class="viet">“Này người giữ rừng, nếu họ thấy Ta thì không có gì là không chịu.”</p>
+<p class="viet">“Này người giữ rừng, chớ có ngăn cản Đức Thế Tôn. Này người giữ rừng, chớ có quở la Đức Thiện Thệ. Vì sao? Vì đó là Tôn sư Thế Tôn của tôi đến, là Đấng Thiện Thệ của tôi đến.”</p>
+<p class="viet">Rồi Tôn giả A-na-luật-đà ra rước Thế Tôn, đón lấy y bát. Tôn giả Nan-đề trải giường ngồi, Tôn giả Kim-tì-la đi lấy nước.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma185/lzh/taisho" target="_blank" rel="noopener">ma185/lzh/taisho</a> (T i 729c21–730a01) · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma185/vi/tue_sy" target="_blank" rel="noopener">ma185/vi/tue_sy</a></span>
+</div></div>
+
+## Thế Tôn hỏi từng vị: có an ổn chăng?
+
+Rửa tay xong, Thế Tôn ngồi xuống và hỏi **từng người một** — trước hết A-na-luật-đà, rồi Nan-đề, rồi Kim-tì-la — cùng hai câu: có thường an ổn, không thiếu thốn chăng; và vì sao được an ổn. Cả ba trả lời **giống hệt nhau** (kinh ghi "Phật hỏi Tôn giả Nan-đề, đáp cũng như vậy"; lời Kim-tì-la được chép lại trọn vẹn) — chính sự đồng thanh ấy đã là bằng chứng của "một tâm".
+
+<div class="kinh"><div class="kinh-head">Hỏi về an ổn — MA 185</div><div class="kinh-body">
+<p class="han">阿那律陀，汝常安隱，無所乏耶？</p>
+<p class="viet">“A-na-luật-đà, ông có thường an ổn, không thiếu thốn chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, con vẫn thường an ổn, không có gì thiếu thốn.”</p>
+<p class="viet">“Bạch Thế Tôn, con nghĩ rằng con nhờ có thiện lợi, có đại công đức, vì con tu tập cùng với các vị đồng phạm hạnh như vậy.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma185/lzh/taisho" target="_blank" rel="noopener">ma185/lzh/taisho</a> (T i 730a03–08) · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma185/vi/tue_sy" target="_blank" rel="noopener">ma185/vi/tue_sy</a></span>
+</div></div>
+
+Phần tiếp của câu trả lời — lời dạy cốt lõi của kinh — như sau:
+
 ## Lời dạy: bỏ tâm mình, theo tâm bạn
 
 <div class="kinh"><div class="kinh-head">Trung A-hàm 185 — 牛角娑羅林經 (bản Hán)</div><div class="kinh-body">
@@ -70,9 +102,17 @@ Một thời Đức Phật trú ở Na-ma-đề-sấu, tại tinh xá Kiền-kì
 <span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma185/lzh/taisho" target="_blank" rel="noopener">ma185/lzh/taisho</a> (T i 730c07–09) · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma185/vi/tue_sy" target="_blank" rel="noopener">ma185/vi/tue_sy</a></span>
 </div></div>
 
+## Thế Tôn thuyết pháp
+
+<div class="kinh"><div class="kinh-head">Khuyến phát khát ngưỡng — MA 185</div><div class="kinh-body">
+<p class="han">此族姓子之所遊行，安隱快樂，我今寧可為彼說法。</p>
+<p class="viet">Thế Tôn nghĩ như vậy rồi, liền thuyết pháp cho Tôn giả A-na-luật-đà, Tôn giả Nan-đề, Tôn giả Kim-tì-la nghe, khuyến phát khát ngưỡng, thành tựu hoan hỷ.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma185/lzh/taisho" target="_blank" rel="noopener">ma185/lzh/taisho</a> (T i 730c09–14) · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma185/vi/tue_sy" target="_blank" rel="noopener">ma185/vi/tue_sy</a></span>
+</div></div>
+
 ## A-na-luật-đà biết tâm bạn tu
 
-Đức Phật thuyết pháp rồi ra về. Nan-đề và Kim-tì-la ngạc nhiên vì A-na-luật-đà đã hết lời trình bày công đức của hai vị trước Thế Tôn, dù họ chưa từng nói ra. A-na-luật-đà đáp:
+Đức Phật thuyết pháp rồi ra về; ba vị tiễn Ngài một quãng rồi trở lại chỗ trú. Nan-đề và Kim-tì-la ngạc nhiên vì A-na-luật-đà đã hết lời trình bày công đức của hai vị trước Thế Tôn, dù họ chưa từng nói ra. A-na-luật-đà đáp:
 
 <div class="kinh"><div class="kinh-head">Biết tâm bằng tâm — MA 185</div><div class="kinh-body">
 <p class="han">然我長夜以心知尊者心，尊者有大如意足，有大威德，有大福祐，有大威神，是故我向世尊如是如是說。</p>
@@ -113,6 +153,8 @@ Hai bản Pāḷi và Hán **trùng phần cốt lõi**: hòa hợp dựa trên 
 - **Thuật ngữ:** [Hòa hợp](/tra-cuu/hoa-hop/) · [Pháp thượng nhân (人上之法)](/tra-cuu/thuong-nhan-phap/) · [Thiền](/tra-cuu/thien-jhana/) · [Từ bi](/tra-cuu/tu-bi/)
 - **Nhân vật:** [A-na-luật-đà (Anuruddha)](/tra-cuu/anuruddha/) · [Nan-đề (Nandiya)](/tra-cuu/nandiya/) · [Kim-tì-la (Kimbila)](/tra-cuu/kimbila/) · [Đức Phật](/tra-cuu/duc-phat/)
 - **Địa danh:** [Rừng Ngưu Giác Sa-la (Gosiṅga)](/tra-cuu/gosinga/)
+
+<!-- coverage: ¶1-2=Bối cảnh, ¶3-5=Nếp sống trong im lặng, ¶6-12=Người giữ rừng và cuộc đón tiếp, ¶13-21=Thế Tôn hỏi từng vị + Lời dạy bỏ tâm mình, ¶22-24=Một tâm một thầy + Nấc 1, ¶25-35=Các tầng chứng đắc nấc 2-5, ¶36-37=Thế Tôn thuyết pháp, ¶38-42=A-na-luật-đà biết tâm bạn tu, ¶43-52=Trường Quỷ thiên -->
 
 ## Nguồn tham khảo
 

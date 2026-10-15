@@ -18,7 +18,7 @@ draft: false
 
 ## Bối cảnh
 
-Một thời Thế Tôn ở Nādika (Ñātika), tại nhà gạch Giñjakāvasatha. Ba vị Tôn giả [Anuruddha](/tra-cuu/anuruddha/), [Nandiya](/tra-cuu/nandiya/), [Kimbila](/tra-cuu/kimbila/) trú ở khu vườn rừng ta-la [Gosiṅga](/tra-cuu/gosinga/). Chiều tối, [Đức Phật](/tra-cuu/duc-phat/) đi đến; người giữ vườn ngăn lại vì sợ phiền ba vị đang tu, nhưng Anuruddha nhận ra: "Thế Tôn, bậc Đạo Sư của chúng tôi đã đến." Ba vị ra đón — một người cầm y bát, một người soạn chỗ ngồi, một người đặt nước rửa chân.
+Một thời Thế Tôn ở Nādika (Ñātika), tại nhà gạch Giñjakāvasatha. Ba vị Tôn giả [Anuruddha](/tra-cuu/anuruddha/), [Nandiya](/tra-cuu/nandiya/), [Kimbila](/tra-cuu/kimbila/) trú ở khu vườn rừng ta-la [Gosiṅga](/tra-cuu/gosinga/). Chiều tối, [Đức Phật](/tra-cuu/duc-phat/) đi đến; người giữ vườn ngăn lại vì sợ phiền ba vị đang tu, nhưng Anuruddha nhận ra: "Thế Tôn, bậc Đạo Sư của chúng tôi đã đến." Ba vị ra đón — một người cầm y bát, một người soạn chỗ ngồi, một người đặt nước rửa chân. Thế Tôn ngồi xuống, rửa chân, rồi trước hết hỏi thăm: các vị có kham nhẫn, có đủ sống, có mệt nhọc vì đi khất thực không — ba vị đáp: kham nhẫn, đủ sống, không mệt nhọc vì khất thực.
 
 ## Câu hỏi về sự hòa hợp
 
@@ -157,10 +157,14 @@ Bài kinh đặt **thứ tự** rất đáng chú ý: hòa hợp → tinh cần 
 - **Nhân vật:** [Anuruddha](/tra-cuu/anuruddha/) · [Nandiya](/tra-cuu/nandiya/) · [Kimbila](/tra-cuu/kimbila/) · [Đức Phật](/tra-cuu/duc-phat/)
 - **Địa danh:** [Rừng ta-la Gosiṅga](/tra-cuu/gosinga/)
 
+<!-- coverage: §1-5=Bối cảnh, §6=Câu hỏi về sự hòa hợp, §7=Bí quyết khác thân đồng tâm, §8-9=Tinh cần trong im lặng, §10=Thiền thứ nhất, §11-13=Thiền thứ hai, §14=Thiền thứ ba, §15=Thiền thứ tư, §16-17=Bốn xứ vô sắc, §18=Diệt thọ tưởng định và lậu tận, §19-20=Anuruddha biết tâm bạn tu, §21-22=Dạ-xoa Dīgha Parajana -->
+
 ## Nguồn tham khảo
 
 - Pāḷi: [suttacentral.net/mn31/pli/ms](https://suttacentral.net/mn31/pli/ms)
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn31/vi/minh_chau](https://suttacentral.net/mn31/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn31/en/sujato](https://suttacentral.net/mn31/en/sujato)
 - Hán — Trung A-hàm 185: [suttacentral.net/ma185/lzh/taisho](https://suttacentral.net/ma185/lzh/taisho) · bài trên site: [MA185](/blog/ma185-kinh-nguu-giac-sa-la-lam/)
+- Trang kinh: [suttacentral.net/mn31](https://suttacentral.net/mn31)
+.net/ma185/lzh/taisho) · bài trên site: [MA185](/blog/ma185-kinh-nguu-giac-sa-la-lam/)
 - Trang kinh: [suttacentral.net/mn31](https://suttacentral.net/mn31)
