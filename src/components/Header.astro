@@ -1,0 +1,35 @@
+---
+import { site } from '../config';
+const path = Astro.url.pathname;
+const links = [
+  { href: '/', label: 'Trang chủ' },
+  { href: '/blog', label: 'Bài viết' },
+  { href: '/blog/category/kinh-dien', label: 'Kinh điển' },
+  { href: '/thuat-ngu', label: 'Thuật ngữ' },
+  { href: '/gioi-thieu', label: 'Giới thiệu' },
+];
+function isActive(href: string) {
+  const cur = path.replace(/\/$/, '');
+  const clean = href.replace(/\/$/, '');
+  if (clean === '') return cur === '';
+  return cur === clean || cur.startsWith(clean + '/');
+}
+---
+<header class="site-header">
+  <div class="container nav">
+    <a href="/" class="brand">
+      <img src="/logo.png" alt={site.name} width="38" height="38" class="brand-logo" />
+      <span>Cư sĩ Minh Vân</span>
+    </a>
+    <nav class="nav-links">
+      {links.map((l) => (
+        <a href={l.href} class={isActive(l.href) ? 'active' : ''}>{l.label}</a>
+      ))}
+      <a href="/tim-kiem" class="nav-search" aria-label="Tìm kiếm">🔍 Tìm</a>
+    </nav>
+  </div>
+</header>
+<style>
+  .brand { display: inline-flex; align-items: center; gap: 10px; }
+  .brand-logo { border-radius: 50%; display: block; }
+</style>

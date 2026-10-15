@@ -1,0 +1,79 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostCard from '../components/PostCard.astro';
+import { site, collectionsNav, categories } from '../config';
+import { getCollection } from 'astro:content';
+
+const allPosts = (await getCollection('blog', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const latest = allPosts.slice(0, 6);
+---
+<BaseLayout>
+  <section class="hero">
+    <h1 class="hero-h1">Cư sĩ Minh Vân — Ghi chép & luận giải Phật học</h1>
+    <p class="quote">「諸惡莫作，眾善奉行，自淨其意，是諸佛教。」</p>
+    <p class="quote-src">— Kinh Pháp Cú (Dhammapada) · <span class="pali">Sabbapāpassa akaraṇaṁ…</span></p>
+    <p class="intro">{site.description}</p>
+    <div class="btn-row" style="margin-top:24px">
+      <a href="/blog" class="btn">Đọc bài viết</a>
+      <a href="/gioi-thieu" class="btn ghost">Giới thiệu</a>
+    </div>
+  </section>
+
+  <section class="section container">
+    <div class="section-head">
+      <div class="eyebrow">Nội dung</div>
+      <h2>Các mục chính</h2>
+    </div>
+    <div class="tiles">
+      {collectionsNav.map((c) => (
+        <a href={c.link} class="tile">
+          <div class="ico">{c.icon}</div>
+          <h3>{c.title}</h3>
+          <p>{c.desc}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+
+  <section class="section container">
+    <div class="section-head">
+      <div class="eyebrow">Mới cập nhật</div>
+      <h2>Bài viết & luận giải</h2>
+      <p class="sub">Ghi chép tu học, kinh điển và Phật học ứng dụng</p>
+    </div>
+    {latest.length > 0 ? (
+      <div class="post-cards">
+        {latest.map((post) => <PostCard post={post} />)}
+      </div>
+    ) : (
+      <p class="sub" style="text-align:center">Nội dung đang được cập nhật…</p>
+    )}
+    <div class="btn-row" style="margin-top:28px">
+      <a href="/blog" class="btn ghost">Xem tất cả bài viết</a>
+    </div>
+  </section>
+
+  <section class="section container">
+    <div class="about-block">
+      <h2>Về trang này</h2>
+      <p>
+        Đây là nơi Cư sĩ Minh Vân (Nguyễn Ngọc Vũ) — học viên cử nhân Phật học, Học viện Phật giáo
+        Việt Nam tại TP.HCM — ghi chép và luận giải những gì học được trên con đường tìm hiểu
+        giáo pháp. Mỗi bài cố gắng trích dẫn <strong>nguyên văn</strong> có đối chiếu: tiếng Việt
+        (ưu tiên bản dịch HT. Thích Minh Châu), chữ <span class="han">漢</span> Hán và
+        <span class="pali">Pāḷi</span>, dẫn nguồn về SuttaCentral để người đọc tự tra cứu.
+      </p>
+      <p>
+        Mời bạn xem các chủ đề <a href="/blog/category/kinh-dien/">Kinh điển</a>,
+        <a href="/blog/category/phat-hoc/">Phật học</a> và
+        <a href="/blog/category/tu-tap/">Tu tập</a>. Từ điển
+        <a href="/thuat-ngu/">thuật ngữ</a> giúp tra cứu nhanh các khái niệm khi đọc kinh.
+      </p>
+      <p>
+        Trang mang tính học tập cá nhân, không thương mại. Nếu có chỗ sai sót trong trích dẫn hay
+        luận giải, rất mong được chỉ dạy để chỉnh sửa. Nguyện nương theo Chánh pháp mà học và hành.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
