@@ -14,6 +14,8 @@ related:
 updated: 2026-10-15
 ---
 
+![Hòa thượng Thích Tuệ Sỹ (1943–2023)](/images/references/thich-tue-sy.webp)
+
 **Hòa thượng Thích Tuệ Sỹ** (thế danh Phạm Văn Thương, 1943–2023) là một trong những nhà Phật học và dịch giả uyên bác nhất của Phật giáo Việt Nam hiện đại. Trên cusiminhvan, **bản dịch tiếng Việt các kinh Hán tạng (Trung A-hàm) mà chúng tôi trích dẫn chính là của ngài** (đối chiếu từ SuttaCentral `ma###/vi/tue_sy`).
 
 ## Thân thế & tu học

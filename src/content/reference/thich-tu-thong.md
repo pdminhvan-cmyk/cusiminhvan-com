@@ -8,6 +8,8 @@ related: []
 updated: 2026-10-15
 ---
 
+![Trưởng lão Hòa thượng Thích Từ Thông (1928–2025)](/images/references/thich-tu-thong.webp)
+
 **Trưởng lão Hòa thượng Thích Từ Thông** (thế danh Nguyễn Văn Sáu, pháp danh Nhựt Thuần, 1928–2025) — hiệu **Như Huyễn Thiền Sư** — là bậc cao tăng niên trưởng và nhà giáo dục Phật giáo, tận tụy giảng dạy và đào tạo Tăng Ni suốt hơn 70 năm.
 
 ## Thân thế & xuất gia
