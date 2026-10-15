@@ -1,6 +1,7 @@
 ---
 term: "Trưởng lão Hòa thượng Thích Từ Thông"
 type: "giang-su"
+types: ["tac-gia", "giang-su"]
 aliases: ["Thích Từ Thông", "Như Huyễn Thiền Sư", "Nguyễn Văn Sáu", "Nhựt Thuần"]
 summary: "Trưởng lão Hòa thượng Thích Từ Thông (1928–2025) — Như Huyễn Thiền Sư — thế danh Nguyễn Văn Sáu, cao tăng niên trưởng, nhà giáo dục Phật giáo, Hiệu trưởng Trường Trung cấp Phật học TP.HCM gần 40 năm, Thành viên Hội đồng Chứng minh GHPGVN. Hơn 70 năm hành đạo, đào tạo hàng ngàn Tăng Ni và để lại nhiều trước tác giá trị."
 posts: []
