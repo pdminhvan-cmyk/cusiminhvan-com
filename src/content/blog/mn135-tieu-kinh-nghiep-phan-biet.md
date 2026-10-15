@@ -155,17 +155,3 @@ Bài này thuộc **tạng Pāḷi** (Majjhima Nikāya 135). Đối chiếu tham
 - Hán — Trung A-hàm 170: [suttacentral.net/ma170/lzh/taisho](https://suttacentral.net/ma170/lzh/taisho) · bài trên site: [MA170 — Kinh Anh Vũ](/blog/ma170-kinh-anh-vu/)
 - Trang kinh (song ngữ + kinh tương đương): [suttacentral.net/mn135](https://suttacentral.net/mn135)
 ter Analysis of Action* (Bhikkhu Bodhi) · *The Shorter Exposition of Kamma* (Ñāṇamoli).
-
-## Tra cứu trong bài
-
-- **Thuật ngữ:** [Nghiệp (kamma)](/tra-cuu/nghiep/) · [Chủ nhân của nghiệp (kammassaka)](/tra-cuu/kammassaka/)
-- **Nhân vật:** [Subha Todeyyaputta](/tra-cuu/subha/) · [Đức Phật (Thế Tôn)](/tra-cuu/duc-phat/)
-- **Địa danh:** [Sāvatthī](/tra-cuu/savatthi/)
-
-## Nguồn tham khảo
-
-- Pāḷi (Mahāsaṅgīti): [suttacentral.net/mn135/pli/ms](https://suttacentral.net/mn135/pli/ms)
-- Việt — HT. Thích Minh Châu: [suttacentral.net/mn135/vi/minh_chau](https://suttacentral.net/mn135/vi/minh_chau)
-- English — Bhikkhu Sujato: [suttacentral.net/mn135/en/sujato](https://suttacentral.net/mn135/en/sujato)
-- Hán — Trung A-hàm 170: [suttacentral.net/ma170/lzh/taisho](https://suttacentral.net/ma170/lzh/taisho) · bài trên site: [MA170 — Kinh Anh Vũ](/blog/ma170-kinh-anh-vu/)
-- Trang kinh (song ngữ + kinh tương đương): [suttacentral.net/mn135](https://suttacentral.net/mn135)
