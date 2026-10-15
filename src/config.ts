@@ -28,7 +28,7 @@ export const categories = [
 export const collectionsNav = [
   { icon: '📜', title: 'Tam Tạng Thánh Điển', desc: 'Kinh – Luật – Luận: nguyên văn Việt – Hán – Pāḷi, đối chiếu nguồn.', link: '/blog/category/kinh-dien/' },
   { icon: '📖', title: 'Bài viết', desc: 'Luận giải, Phật học ứng dụng và ghi chép tu học.', link: '/blog/' },
-  { icon: '🧭', title: 'Thuật ngữ', desc: 'Từ điển thuật ngữ Phật học tra cứu nhanh.', link: '/thuat-ngu/' },
+  { icon: '🧭', title: 'Tra cứu', desc: 'Thuật ngữ, địa danh, nhân vật, thời điểm, tác phẩm, tác giả, giảng sư — tra cứu nhanh.', link: '/thuat-ngu/' },
 ];
 
 // Sub-category nằm trong một category (vd Kinh Trung Bộ trong Kinh điển)

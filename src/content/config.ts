@@ -26,7 +26,7 @@ const reference = defineCollection({
   type: 'content',
   schema: z.object({
     term: z.string(),
-    type: z.enum(['thuat-ngu', 'dia-danh', 'nhan-vat', 'thoi-diem']),
+    type: z.enum(['thuat-ngu', 'dia-danh', 'nhan-vat', 'thoi-diem', 'tac-pham', 'tac-gia', 'giang-su']),
     aliases: z.array(z.string()).default([]),
     summary: z.string(),            // mô tả ngắn (hiện ở trang tra cứu)
     posts: z.array(z.object({ slug: z.string(), title: z.string() })).default([]),  // bài có đề cập

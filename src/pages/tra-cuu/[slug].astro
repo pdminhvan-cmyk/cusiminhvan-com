@@ -8,7 +8,7 @@ export async function getStaticPaths() {
 }
 const { e } = Astro.props;
 const { Content } = await e.render();
-const TYPE = { 'thuat-ngu': '📖 Thuật ngữ', 'dia-danh': '🗺️ Địa danh', 'nhan-vat': '👤 Nhân vật', 'thoi-diem': '🕰️ Thời điểm' };
+const TYPE = { 'thuat-ngu': '📖 Thuật ngữ', 'dia-danh': '🗺️ Địa danh', 'nhan-vat': '👤 Nhân vật', 'thoi-diem': '🕰️ Thời điểm', 'tac-pham': '📚 Tác phẩm', 'tac-gia': '✍️ Tác giả', 'giang-su': '🧑‍🏫 Giảng sư' };
 const d = e.data;
 ---
 <BaseLayout title={d.term} description={d.summary}>

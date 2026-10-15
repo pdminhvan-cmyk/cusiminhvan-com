@@ -8,15 +8,18 @@ const TYPES = [
   { key: 'dia-danh', label: 'Địa danh', icon: '🗺️' },
   { key: 'nhan-vat', label: 'Nhân vật', icon: '👤' },
   { key: 'thoi-diem', label: 'Thời điểm', icon: '🕰️' },
+  { key: 'tac-pham', label: 'Tác phẩm', icon: '📚' },
+  { key: 'tac-gia', label: 'Tác giả', icon: '✍️' },
+  { key: 'giang-su', label: 'Giảng sư', icon: '🧑‍🏫' },
 ];
 const byType = (k) => entries.filter((e) => e.data.type === k).sort((a, b) => a.data.term.localeCompare(b.data.term, 'vi'));
 ---
-<BaseLayout title="Tra cứu" description="Tra cứu Phật học: thuật ngữ, địa danh, nhân vật, thời điểm — mỗi mục một trang riêng, trích từ các bài trên cusiminhvan.com.">
+<BaseLayout title="Tra cứu" description="Tra cứu Phật học: thuật ngữ, địa danh, nhân vật, thời điểm, tác phẩm, tác giả, giảng sư — mỗi mục một trang riêng, trích từ các bài trên cusiminhvan.com.">
   <section class="section container" style="max-width:860px">
     <div class="section-head">
       <div class="eyebrow">🔎 Tra cứu</div>
       <h2>Tra cứu Phật học</h2>
-      <p class="sub">Thuật ngữ · Địa danh · Nhân vật · Thời điểm — bấm vào mỗi mục để xem trang chi tiết</p>
+      <p class="sub">Thuật ngữ · Địa danh · Nhân vật · Thời điểm · Tác phẩm · Tác giả · Giảng sư — bấm vào mỗi mục để xem trang chi tiết</p>
     </div>
     <input id="q" type="text" placeholder="Gõ để lọc nhanh…" style="width:100%;padding:11px 14px;border:1px solid var(--border,#ccc);border-radius:8px;font-size:1rem;margin-bottom:8px" oninput="filterGlossary(this.value)" />
     <div class="filter" style="margin-bottom:10px">
