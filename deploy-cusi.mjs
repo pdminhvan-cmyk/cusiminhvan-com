@@ -47,8 +47,9 @@ if (local !== remote) {
   else { console.error('LECH NHANH (diverged) local vs origin. Dung lai — can hop nhat tay (git pull / rebase) roi chay lai.'); process.exit(3); }
 }
 
-// 3) build + deploy
+// 3) build + sinh index tim kiem (pagefind) + deploy
 sh('cmd /c "node_modules\\.bin\\astro build"');
+sh('cmd /c "node_modules\\.bin\\pagefind --site dist"');
 sh('cmd /c "node_modules\\.bin\\wrangler pages deploy dist --project-name=cusiminhvan-com --branch=main --commit-dirty=true"');
 
 // 4) verify
