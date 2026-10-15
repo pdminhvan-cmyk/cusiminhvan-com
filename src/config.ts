@@ -20,8 +20,8 @@ export const site = {
 // Danh mục bài viết / luận giải
 export const categories = [
   { slug: 'kinh-dien', name: 'Kinh điển', desc: 'Kinh Phật, bản dịch và chú giải, trích nguyên văn có đối chiếu.' },
-  { slug: 'phat-hoc', name: 'Phật học', desc: 'Giáo lý căn bản, khái niệm và luận giải dễ hiểu.' },
-  { slug: 'tu-tap', name: 'Tu tập', desc: 'Thiền, chánh niệm và ứng dụng Phật pháp vào đời sống.' },
+  { slug: 'kien-thuc-bo-tro', name: 'Kiến thức bổ trợ', desc: 'Kiến thức nền giúp đọc kinh: lịch sử, địa danh, nhân vật, khái niệm và bối cảnh Phật giáo.' },
+  { slug: 'video-chia-se', name: 'Video chia sẻ', desc: 'Video bài giảng, chia sẻ Phật pháp kèm ghi chú và trích dẫn.' },
 ];
 
 // Các kho nội dung chính (trang chủ)
@@ -36,6 +36,7 @@ export const subcategories: Record<string, { slug: string; name: string; desc: s
   'kinh-dien': [
     { slug: 'kinh-trung-bo', name: 'Kinh Trung Bộ', desc: 'Majjhima Nikāya — Trung Bộ Kinh: các bài kinh độ dài trung bình trong tạng Pāḷi.' },
     { slug: 'trung-a-ham', name: 'Trung A-hàm', desc: 'Madhyama Āgama (中阿含) — Trung A-hàm thuộc Hán tạng, tương đương Trung Bộ của tạng Pāḷi.' },
+    { slug: 'kinh-phap-cu', name: 'Kinh Pháp Cú', desc: 'Dhammapada — Kinh Pháp Cú: 423 câu kệ thuộc Tiểu Bộ, tạng Pāḷi; đối chiếu Pháp Cú kinh (法句經) Hán tạng.' },
   ],
 };
 
@@ -53,3 +54,12 @@ export function subcategoryName(slug: string) {
 
 export const allSubcategories = Object.values(subcategories).flat();
 
+
+// Thứ tự kinh: lấy mã kinh trong slug (mn1, ma106, dhp183...) → số; bài không có mã xếp cuối.
+export function suttaOrder(slug: string): number {
+  const m = slug.match(/(?:^|-)(?:mn|ma|dn|da|sn|sa|an|ea|dhp|snp|ud|iti|thag|thig)(\d+)/);
+  return m ? parseInt(m[1], 10) : Number.MAX_SAFE_INTEGER;
+}
+export function bySuttaOrder(a: { slug: string }, b: { slug: string }) {
+  return suttaOrder(a.slug) - suttaOrder(b.slug) || a.slug.localeCompare(b.slug);
+}

@@ -7,7 +7,7 @@ const blog = defineCollection({
     description: z.string(),
     pubDate: z.coerce.date(),
     updatedDate: z.coerce.date().optional(),
-    category: z.enum(['kinh-dien', 'phat-hoc', 'tu-tap']),
+    category: z.enum(['kinh-dien', 'kien-thuc-bo-tro', 'video-chia-se']),
     subcategory: z.string().optional(),
     tags: z.array(z.string()).default([]),
     // Metadata thư viện — tạo tag tra cứu chéo
