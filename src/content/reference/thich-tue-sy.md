@@ -16,7 +16,7 @@ related:
 updated: 2026-10-15
 ---
 
-![Hòa thượng Thích Tuệ Sỹ (1943–2023)](/images/references/thich-tue-sy.webp)
+![Hòa thượng Thích Tuệ Sỹ (1943–2023)](/images/references/tue-sy-hero.webp)
 
 > Trên cusiminhvan, **bản dịch tiếng Việt các kinh Hán tạng (Trung A-hàm) mà chúng tôi trích dẫn chính là của Hòa thượng Thích Tuệ Sỹ** (đối chiếu từ SuttaCentral `ma###/vi/tue_sy`).
 

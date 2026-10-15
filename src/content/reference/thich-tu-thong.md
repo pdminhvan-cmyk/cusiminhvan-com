@@ -10,7 +10,7 @@ related:
 updated: 2026-10-15
 ---
 
-![Trưởng lão Hòa thượng Thích Từ Thông (1928–2025)](/images/references/thich-tu-thong.webp)
+![Trưởng lão Hòa thượng Thích Từ Thông (1928–2025)](/images/references/tu-thong-hero.webp)
 
 ## Thân thế
 

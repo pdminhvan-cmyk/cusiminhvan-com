@@ -20,7 +20,7 @@ related:
 updated: 2026-10-15
 ---
 
-![Trưởng lão Hòa thượng Thích Minh Châu (1918–2012)](/images/references/thich-minh-chau.jpg)
+![Trưởng lão Hòa thượng Thích Minh Châu (1918–2012)](/images/references/minh-chau-hero.jpg)
 
 > Trên cusiminhvan, **bản dịch tiếng Việt các kinh Pāḷi tạng (Trung Bộ) mà chúng tôi trích dẫn chính là của Hòa thượng Thích Minh Châu** (đối chiếu từ SuttaCentral `mn###/vi/minh_chau`).
 
