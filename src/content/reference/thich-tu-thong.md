@@ -29,5 +29,20 @@ Biên soạn, phiên dịch, chú giải nhiều kinh–luận: *Phật học da
 
 Ngài thâu thần viên tịch ngày 17.10.2025, trụ thế 98 năm, hạ lạp 76 năm.
 
+
+## Hình ảnh tư liệu
+
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin:1rem 0">
+  <figure style="margin:0"><img src="/images/references/tu-thong-01-chan-dung-tre.webp" alt="Chân dung thời trẻ" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Chân dung thời trẻ</figcaption></figure>
+  <figure style="margin:0"><img src="/images/references/tu-thong-02-hoc-tang.webp" alt="Thời thanh niên Tăng (cùng HT. Thiền Định, Huyền Vi, Thanh Từ)" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Thời thanh niên Tăng (cùng HT. Thiền Định, Huyền Vi, Thanh Từ)</figcaption></figure>
+  <figure style="margin:0"><img src="/images/references/tu-thong-03-giang-phap.webp" alt="Giảng pháp" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Giảng pháp</figcaption></figure>
+  <figure style="margin:0"><img src="/images/references/tu-thong-05-ton-tuc.webp" alt="Cùng chư tôn túc" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Cùng chư tôn túc</figcaption></figure>
+  <figure style="margin:0"><img src="/images/references/tu-thong-04-giao-hoi.webp" alt="Phật sự Giáo hội" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Phật sự Giáo hội</figcaption></figure>
+  <figure style="margin:0"><img src="/images/references/tu-thong-06-truong-phat-hoc.webp" alt="Tại Trường Trung cấp Phật học TP.HCM" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Tại Trường Trung cấp Phật học TP.HCM</figcaption></figure>
+  <figure style="margin:0"><img src="/images/references/tu-thong-nhat-hanh.webp" alt="Cùng Thiền sư Nhất Hạnh" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Cùng Thiền sư Nhất Hạnh</figcaption></figure>
+  <figure style="margin:0"><img src="/images/references/tu-thong-thu-but.webp" alt="Thủ bút biên soạn giáo án" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Thủ bút biên soạn giáo án</figcaption></figure>
+  <figure style="margin:0"><img src="/images/references/tu-thong-vien-tich-chan-nhu.webp" alt="Lễ tang (2025)" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Lễ tang (2025)</figcaption></figure>
+</div>
+
 ---
 *Nguồn:* [Tiểu sử Trưởng lão Hòa thượng Thích Từ Thông — khatsi.com](https://khatsi.com/blog/tieu-su-thich-tu-thong/).

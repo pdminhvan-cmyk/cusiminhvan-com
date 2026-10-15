@@ -33,5 +33,18 @@ Sinh tại Pakse (Lào), nguyên quán Quảng Bình. Xuất gia năm 1954 (9 tu
 
 Một bậc thầy kết hợp tu học, sáng tác và học thuật; lối dịch và chú giải tinh tường, liên hệ Phật pháp với triết học hiện đại. Sống 80 năm (1943–2023), 69 năm tu học liên tục.
 
+
+## Hình ảnh tư liệu
+
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin:1rem 0">
+  <figure style="margin:0"><img src="/images/references/tue-sy-02-chan-dung.webp" alt="Chân dung" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Chân dung</figcaption></figure>
+  <figure style="margin:0"><img src="/images/references/tue-sy-03-thu-vien.webp" alt="Bên thư phòng" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Bên thư phòng</figcaption></figure>
+  <figure style="margin:0"><img src="/images/references/tue-sy-01-thien-nhien.webp" alt="Giữa thiên nhiên" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Giữa thiên nhiên</figcaption></figure>
+  <figure style="margin:0"><img src="/images/references/tue-sy-04-thien-dinh.webp" alt="Tĩnh tọa" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Tĩnh tọa</figcaption></figure>
+  <figure style="margin:0"><img src="/images/references/tue-sy-05-dam-dao.webp" alt="Đàm đạo" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Đàm đạo</figcaption></figure>
+  <figure style="margin:0"><img src="/images/references/tue-sy-06-chu-ton-duc.webp" alt="Cùng chư tôn đức" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Cùng chư tôn đức</figcaption></figure>
+  <figure style="margin:0"><img src="/images/references/tue-sy-07-truong-lao.webp" alt="Cùng chư trưởng lão" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Cùng chư trưởng lão</figcaption></figure>
+</div>
+
 ---
 *Nguồn:* [Tiểu sử Hòa thượng Thích Tuệ Sỹ — khatsi.com](https://khatsi.com/blog/tieu-su-thich-tue-sy/). Bản dịch kinh của ngài tra tại [SuttaCentral](https://suttacentral.net/).
