@@ -15,12 +15,12 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
 <BaseLayout title={sub.name} description={sub.desc}>
   <section class="section container">
     <div class="section-head">
-      <div class="eyebrow">Kinh điển</div>
+      <div class="eyebrow">Tam Tạng Thánh Điển</div>
       <h2>{sub.name}</h2>
       <p class="sub">{sub.desc}</p>
     </div>
     <div class="filter">
-      <a href="/blog/category/kinh-dien/">← Kinh điển</a>
+      <a href="/blog/category/kinh-dien/">← Tam Tạng Thánh Điển</a>
     </div>
     {posts.length > 0 ? (
       <div class="post-cards">{posts.map((post) => <PostCard post={post} />)}</div>

@@ -19,14 +19,14 @@ export const site = {
 
 // Danh mục bài viết / luận giải
 export const categories = [
-  { slug: 'kinh-dien', name: 'Kinh điển', desc: 'Kinh Phật, bản dịch và chú giải, trích nguyên văn có đối chiếu.' },
+  { slug: 'kinh-dien', name: 'Tam Tạng Thánh Điển', desc: 'Kinh – Luật – Luận: nguyên văn, bản dịch và chú giải, trích dẫn có đối chiếu.' },
   { slug: 'kien-thuc-bo-tro', name: 'Kiến thức bổ trợ', desc: 'Kiến thức nền giúp đọc kinh: lịch sử, địa danh, nhân vật, khái niệm và bối cảnh Phật giáo.' },
   { slug: 'video-chia-se', name: 'Video chia sẻ', desc: 'Video bài giảng, chia sẻ Phật pháp kèm ghi chú và trích dẫn.' },
 ];
 
 // Các kho nội dung chính (trang chủ)
 export const collectionsNav = [
-  { icon: '📜', title: 'Kinh điển', desc: 'Trích dẫn kinh với nguyên văn Việt – Hán – Pāḷi, đối chiếu nguồn.', link: '/blog/category/kinh-dien/' },
+  { icon: '📜', title: 'Tam Tạng Thánh Điển', desc: 'Kinh – Luật – Luận: nguyên văn Việt – Hán – Pāḷi, đối chiếu nguồn.', link: '/blog/category/kinh-dien/' },
   { icon: '📖', title: 'Bài viết', desc: 'Luận giải, Phật học ứng dụng và ghi chép tu học.', link: '/blog/' },
   { icon: '🧭', title: 'Thuật ngữ', desc: 'Từ điển thuật ngữ Phật học tra cứu nhanh.', link: '/thuat-ngu/' },
 ];
