@@ -38,15 +38,65 @@ Một thời Đức Phật trú ở Na-ma-đề-sấu, tại tinh xá Kiền-kì
 
 ## Các tầng chứng đắc — có thêm tứ vô lượng
 
-Đức Phật hỏi về [pháp thượng nhân](/tra-cuu/thuong-nhan-phap/) (<span class="han">人上之法</span>). A-na-luật-đà trình bày theo từng bậc "bỏ qua an lạc trụ này, quá đây, vượt đây": [Tứ thiền](/tra-cuu/thien-jhana/) → **tâm từ, bi, hỷ, xả biến khắp mười phương** → các xứ vô sắc đến phi tưởng phi phi tưởng xứ → thần thông, các lậu đã hết, tâm giải thoát, tuệ giải thoát.
+Đức Phật hỏi về [pháp thượng nhân](/tra-cuu/thuong-nhan-phap/) (<span class="han">人上之法</span>). Kinh đi theo khuôn lặp: mỗi lần A-na-luật-đà trình một bậc, Thế Tôn khen "Lành thay" rồi hỏi tiếp — **bỏ qua an lạc trụ này, quá đây, vượt đây, còn pháp thượng nhân nào khác chăng?** Bản Hán gom thành **năm nấc**: (1) đến [Tứ thiền](/tra-cuu/thien-jhana/) → (2) **tâm từ, bi, hỷ, xả** biến khắp mười phương → (3) các xứ vô sắc đến phi tưởng phi phi tưởng xứ → (4) năm thông và lậu tận → (5) không còn pháp nào cao hơn.
 
-<div class="kinh"><div class="kinh-head">Tâm câu hữu với từ — MA 185</div><div class="kinh-body">
-<p class="han">世尊！我心與慈俱，遍滿一方成就遊。如是二三四方、四維上下，普周一切，心與慈俱，無結無怨，無恚無諍，極廣甚大，無量善修，遍滿一切世間成就遊。</p>
-<p class="viet">Bạch Thế Tôn, tâm của con câu hữu với từ, biến khắp một phương, thành tựu và an trụ. Cũng vậy, tâm câu hữu với từ, biến khắp tất cả phương thứ hai, phương thứ ba, phương trên, phương dưới và bốn phương bàng, không kết, không oán, không nhuế, không tranh, rộng rãi bao la, khéo tu vô lượng, biến khắp tất cả thế gian, thành tựu và an trú.</p>
-<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma185/lzh/taisho" target="_blank" rel="noopener">ma185/lzh/taisho</a> (T i 730b08–11) · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma185/vi/tue_sy" target="_blank" rel="noopener">ma185/vi/tue_sy</a></span>
+<div class="kinh"><div class="kinh-head">Nấc 1 — đến Tứ thiền — MA 185</div><div class="kinh-body">
+<p class="han">世尊！我等離欲、離惡不善之法，至得第四禪成就遊。</p>
+<p class="viet">Bạch Thế Tôn, chúng con ly dục, ác bất thiện pháp, cho đến, chứng đắc đệ Tứ thiền, thành tựu và an trụ.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma185/lzh/taisho" target="_blank" rel="noopener">ma185/lzh/taisho</a> (T i 730a29–b01) · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma185/vi/tue_sy" target="_blank" rel="noopener">ma185/vi/tue_sy</a></span>
 </div></div>
 
-Cuối kinh, một vị thiên là **Trường Quỷ thiên** (<span class="han">長鬼天</span>) đến tán thán: dân Bạt-kì được lợi lớn vì có Thế Tôn và ba vị thiện gia nam tử; tiếng tán thán truyền từ địa thần lên đến Phạm thiên.
+<div class="kinh"><div class="kinh-head">Nấc 2 — tâm câu hữu với từ, bi, hỷ, xả — MA 185</div><div class="kinh-body">
+<p class="han">世尊！我心與慈俱，遍滿一方成就遊。如是二三四方、四維上下，普周一切，心與慈俱，無結無怨，無恚無諍，極廣甚大，無量善修，遍滿一切世間成就遊。如是悲、喜心與捨俱，無結無怨，無恚無諍，極廣甚大，無量善修，遍滿一切世間成就遊。</p>
+<p class="viet">Bạch Thế Tôn, tâm của con câu hữu với từ, biến khắp một phương, thành tựu và an trụ. Cũng vậy, tâm câu hữu với từ, biến khắp tất cả phương thứ hai, phương thứ ba, phương trên, phương dưới và bốn phương bàng, không kết, không oán, không nhuế, không tranh, rộng rãi bao la, khéo tu vô lượng, biến khắp tất cả thế gian, thành tựu và an trú. Cũng vậy, bi tâm, hỷ tâm câu hữu với xả, không kết, không oán, không nhuế, không tranh, rộng rãi bao la, khéo tu vô lượng, biến khắp tất cả thế gian, thành tựu và an trú.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma185/lzh/taisho" target="_blank" rel="noopener">ma185/lzh/taisho</a> (T i 730b08–14) · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma185/vi/tue_sy" target="_blank" rel="noopener">ma185/vi/tue_sy</a></span>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Nấc 3 — các xứ vô sắc — MA 185</div><div class="kinh-body">
+<p class="han">世尊！我等度一切色想，至得非有想非無想處成就遊。</p>
+<p class="viet">Bạch Thế Tôn, chúng con vượt qua tất cả sắc tưởng, cho đến, nhập phi tưởng phi phi tưởng xứ, thành tựu an trụ.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma185/lzh/taisho" target="_blank" rel="noopener">ma185/lzh/taisho</a> (T i 730b20–21) · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma185/vi/tue_sy" target="_blank" rel="noopener">ma185/vi/tue_sy</a></span>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Nấc 4 — năm thông và lậu tận — MA 185</div><div class="kinh-body">
+<p class="han">世尊！我等得如意足、天耳智、他心智、宿命智、生死智，諸漏已盡，得無漏，心解脫、慧解脫，於現法中自知自覺，自作證成就遊，生已盡，梵行已立，所作已辦，不更受有，知如真。</p>
+<p class="viet">Bạch Thế Tôn, chúng con đắc như ý túc, thiên nhĩ trí, tha tâm trí, túc mạng trí, sanh tử trí, các lậu đã hết, tâm giải thoát, tuệ giải thoát. Ngay trong đời hiện tại này tự tri, tự giác, tự tác chứng, thành tựu và an trụ, biết một cách như thật rằng ‘Sự sanh đã dứt, phạm hạnh đã vững, điều cần làm đã làm xong, không còn tái sanh nữa.’</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma185/lzh/taisho" target="_blank" rel="noopener">ma185/lzh/taisho</a> (T i 730b27–c02) · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma185/vi/tue_sy" target="_blank" rel="noopener">ma185/vi/tue_sy</a></span>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Nấc 5 — không còn pháp nào hơn — MA 185</div><div class="kinh-body">
+<p class="han">世尊！捨此住止，過此度此，更無有餘得人上之法，而有差降安樂住止。</p>
+<p class="viet">Bạch Thế Tôn, bỏ qua an lạc trụ này, vượt qua, lướt qua, không còn có pháp nào khác nữa của bậc Thượng nhân, mà sống an lạc.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma185/lzh/taisho" target="_blank" rel="noopener">ma185/lzh/taisho</a> (T i 730c07–09) · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma185/vi/tue_sy" target="_blank" rel="noopener">ma185/vi/tue_sy</a></span>
+</div></div>
+
+## A-na-luật-đà biết tâm bạn tu
+
+Đức Phật thuyết pháp rồi ra về. Nan-đề và Kim-tì-la ngạc nhiên vì A-na-luật-đà đã hết lời trình bày công đức của hai vị trước Thế Tôn, dù họ chưa từng nói ra. A-na-luật-đà đáp:
+
+<div class="kinh"><div class="kinh-head">Biết tâm bằng tâm — MA 185</div><div class="kinh-body">
+<p class="han">然我長夜以心知尊者心，尊者有大如意足，有大威德，有大福祐，有大威神，是故我向世尊如是如是說。</p>
+<p class="viet">Nhưng một thời gian dài, với tâm tôi, tôi biết tâm của Tôn giả, Tôn giả có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần. Vì thế, đứng trước Đức Thế Tôn tôi mới trình bày như vậy.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma185/lzh/taisho" target="_blank" rel="noopener">ma185/lzh/taisho</a> (T i 730c23–26) · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma185/vi/tue_sy" target="_blank" rel="noopener">ma185/vi/tue_sy</a></span>
+</div></div>
+
+## Trường Quỷ thiên và tiếng tán thán thấu Phạm thiên
+
+Lúc đêm tàn, **Trường Quỷ thiên** (<span class="han">長鬼天</span>) hình dáng cực diệu đến đảnh lễ Phật, tán thán dân Bạt-kì được lợi lớn vì có Thế Tôn và ba vị thiện gia nam tử. Địa thần nghe được, làm vang tiếng ấy; rồi Hư không thiên, Tứ vương thiên, Tam thập tam thiên, Diệm-ma, Đâu-suất-đa, Hóa lạc, Tha hóa lạc thiên — khoảnh khắc thấu đến Phạm thiên.
+
+<div class="kinh"><div class="kinh-head">Lợi ích lan khắp trời người — MA 185</div><div class="kinh-body">
+<p class="han">若彼村邑及天、魔、梵、沙門、梵志，從人至天，憶此三族姓子所因、所行者，彼亦長夜得利饒益，安隱快樂。</p>
+<p class="viet">Và nếu thôn ấp, Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, từ người đến trời mà nhớ nghĩ đến nhân duyên và công hạnh của ba vị thiện gia nam tử ấy, họ cũng sẽ được đại lợi ích, an ổn, khoái lạc lâu dài.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma185/lzh/taisho" target="_blank" rel="noopener">ma185/lzh/taisho</a> (T i 731a21–24) · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma185/vi/tue_sy" target="_blank" rel="noopener">ma185/vi/tue_sy</a></span>
+</div></div>
+
+| | MN 31 (Pāḷi) | MA 185 (Hán) |
+|---|---|---|
+| Thiền sắc giới | Trình từng tầng, đủ 4 thiền | Gộp "cho đến Tứ thiền" |
+| Tứ vô lượng tâm | Không có | Có — một nấc riêng |
+| Vô sắc | Trình từng xứ, đủ 4 | Gộp "cho đến phi tưởng phi phi tưởng xứ" |
+| Đỉnh cao | Diệt thọ tưởng định + lậu tận | Năm thông + lậu tận (không nêu diệt thọ tưởng) |
+| Kết | Dạ-xoa Dīgha Parajana | Trường Quỷ thiên |
 
 ## Giải thích (biên soạn)
 
@@ -56,7 +106,7 @@ Hai bản Pāḷi và Hán **trùng phần cốt lõi**: hòa hợp dựa trên 
 
 - **Pāḷi (bản chính đối chiếu):** [MN31 — Cūḷagosiṅga Sutta](/blog/mn31-tieu-kinh-rung-sung-bo/).
 - **Hán tạng:** bài này — Trung A-hàm 185 <span class="han">牛角娑羅林經</span> (Taishō T26 no.185); tương tự còn có Tăng nhất A-hàm 24.8.
-- **Khác biệt chính:** bản Hán kể nếp sống chung *trước* khi Phật đến; thêm tứ vô lượng tâm; kết bằng đoạn Trường Quỷ thiên tán thán (tham khảo học thuật).
+- **Khác biệt chính:** bản Hán kể nếp sống chung *trước* khi Phật đến; thêm tứ vô lượng tâm và năm thông; gộp các tầng thiền thành ít nấc hơn. Cả hai bản đều kết bằng tiếng tán thán lan đến Phạm thiên (MN31: Dạ-xoa Dīgha Parajana; MA185: Trường Quỷ thiên) (tham khảo học thuật).
 
 ## Tra cứu trong bài
 
