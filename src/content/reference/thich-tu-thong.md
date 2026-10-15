@@ -1,48 +1,65 @@
 ---
 term: "Trưởng lão Hòa thượng Thích Từ Thông"
 type: "giang-su"
-aliases: ["Thích Từ Thông", "Như Huyễn Thiền Sư", "Nguyễn Văn Sáu"]
-summary: "Cao tăng, nhà giáo dục Phật giáo (1928–2025); Hiệu trưởng Trường Trung cấp Phật học TP.HCM gần 40 năm, Thành viên Hội đồng Chứng minh GHPGVN. Bút danh trước tác: Như Huyễn Thiền Sư."
+aliases: ["Thích Từ Thông", "Như Huyễn Thiền Sư", "Nguyễn Văn Sáu", "Nhựt Thuần"]
+summary: "Trưởng lão Hòa thượng Thích Từ Thông (1928–2025) — Như Huyễn Thiền Sư — thế danh Nguyễn Văn Sáu, cao tăng niên trưởng, nhà giáo dục Phật giáo, Hiệu trưởng Trường Trung cấp Phật học TP.HCM gần 40 năm, Thành viên Hội đồng Chứng minh GHPGVN. Hơn 70 năm hành đạo, đào tạo hàng ngàn Tăng Ni và để lại nhiều trước tác giá trị."
 posts: []
-related: []
+related:
+  - label: "Tra cứu — Giảng sư, Tác giả"
+    url: "/thuat-ngu/"
 updated: 2026-10-15
 ---
 
 ![Trưởng lão Hòa thượng Thích Từ Thông (1928–2025)](/images/references/thich-tu-thong.webp)
 
-**Trưởng lão Hòa thượng Thích Từ Thông** (thế danh Nguyễn Văn Sáu, pháp danh Nhựt Thuần, 1928–2025) — hiệu **Như Huyễn Thiền Sư** — là bậc cao tăng niên trưởng và nhà giáo dục Phật giáo, tận tụy giảng dạy và đào tạo Tăng Ni suốt hơn 70 năm.
+## Thân thế
 
-## Thân thế & xuất gia
+Trưởng lão Hòa thượng họ Nguyễn, húy Văn Sáu, pháp danh Nhựt Thuần, sinh ngày mùng 1 tháng 4 năm Mậu Thìn (1928) tại làng Đông Hòa Hiệp, huyện Cái Bè, tỉnh Định Tường (nay là xã Cái Bè, tỉnh Đồng Tháp). Thân phụ là cụ ông Nguyễn Văn Giai (pháp danh Từ Hóa), thân mẫu là cụ bà Nguyễn Thị Thoại. Ngài xuất thân trong một gia đình Nho học, phúc hậu, nề nếp, tín mộ Phật pháp.
 
-Sinh năm Mậu Thìn (1928) tại làng Đông Hòa Hiệp, Cái Bè (nay thuộc Đồng Tháp), trong gia đình Nho học sùng mộ Phật pháp. Xuất gia năm 19 tuổi (1947) tại chùa Phù Châu với Bổn sư HT. Hồng Tường; được HT. Bửu Thiền ban pháp hiệu **Từ Thông**. Theo học Phật học đường Sùng Đức → Nam Việt (chùa Ấn Quang), hoàn tất Cao đẳng Phật học năm 1958 dưới sự hướng dẫn của quý HT. Thiện Hòa, Thiện Hoa, Trí Tịnh.
+## Thời kỳ xuất gia tu học
 
-## Hành đạo & giáo dục
+Thuở ấu thời ngài sớm có tâm hướng Phật, thường theo mẹ về chùa lễ Phật. Năm 19 tuổi, ngài được song thân cho phép xuất gia vào ngày rằm tháng Tư năm Đinh Hợi (1947) tại chùa Phù Châu (huyện Cái Bè), được Bổn sư là Hòa thượng Hồng Tường ban pháp danh Nhựt Thuần.
 
-- Vào **Giảng sư đoàn** cùng quý HT. Thanh Từ, Huyền Vi… đi hoằng pháp khắp miền Đông & Tây Nam Bộ.
-- Giám viện/Giám học nhiều Phật học viện (Linh Sơn, Huệ Quang, Phổ Quang…); giảng dạy nhiều trường Tăng, Ni.
-- **Hiệu trưởng Trường Trung cấp Phật học TP.HCM** (từ 1989, cơ sở chùa Vĩnh Nghiêm rồi chùa Thiên Minh) gần 40 năm — đào tạo hàng ngàn Tăng Ni.
-- Tấn phong Hòa thượng (1992); suy tôn **Thành viên Hội đồng Chứng minh GHPGVN** (2017).
+Ngày 27-4-Mậu Tý (1948), ngài theo Bổn sư lên Sài Gòn đến chùa Kỳ Lân (nay là chùa Long An). Tại đây, Hòa thượng Bửu Thiền — huynh đệ đồng môn với Bổn sư — nhận thấy ngài tư chất thông minh nên ban cho pháp hiệu **Từ Thông**. Ngày 28-4-1948, ngài nhập học Phật học đường Sùng Đức (HT. Huyền Dung làm Giám đốc kiêm Giáo thọ).
 
-## Trước tác (bút danh Như Huyễn Thiền Sư)
+Năm 1949, ngài thọ giới tại Đại Giới đàn do Ban Giám đốc Liên Hải Phật học đường khai mở, Đại lão Hòa thượng Thích Trí Tịnh làm Hòa thượng Đường đầu. Từ năm 1951, ngài theo học Phật học đường Nam Việt (chùa Ấn Quang), lần lượt hoàn tất chương trình Trung đẳng và Cao đẳng Phật học, mãn khóa năm 1958, dưới sự hướng dẫn của quý Hòa thượng Thích Thiện Hòa, Thích Thiện Hoa và Thích Trí Tịnh.
 
-Biên soạn, phiên dịch, chú giải nhiều kinh–luận: *Phật học danh số*, *Bát thức quy củ*, *Chứng đạo ca*, *Bát đại nhân giác*, *Duy thức học yếu luận*…
+## Quá trình hành đạo
 
-Ngài thâu thần viên tịch ngày 17.10.2025, trụ thế 98 năm, hạ lạp 76 năm.
+Sau khi tốt nghiệp Cao đẳng Phật học, ngài được cử vào **Giảng sư đoàn** cùng quý Hòa thượng Thanh Từ, Huyền Vi, Chánh Tiến… đi giảng dạy Phật pháp khắp các tỉnh miền Đông và miền Tây Nam Bộ. Năm 1961, đi hoằng pháp ở Trà Vinh, ngài xin mở lớp Sơ đẳng Phật học tại cơ sở Phật học đường Lưỡng Xuyên cũ, đảm nhiệm Giám đốc cùng Hòa thượng Liễu Minh (đến 1963).
 
+Sau Pháp nạn 1963, ngài về Huỳnh Mai tịnh thất chuyên tâm nghiên cứu, giảng dạy; đảm nhiệm Giám viện Phật học viện Linh Sơn, Giám học các Phật học viện Huệ Quang, Phổ Quang; giảng dạy tại các Phật học viện Huệ Nghiêm, Giác Nguyên, Ni trường Từ Nghiêm, Ni trường Dược Sư… cho đến năm 1975. Ngày 7-8-1975, ngài tham gia Ban Liên lạc Phật giáo yêu nước TP.HCM, đảm nhận Trưởng ban Tuyên huấn, thuyết giảng thường kỳ tại giảng đường Vĩnh Nghiêm. Khi GHPGVN thành lập (1981), ngài được suy cử vào Hội đồng Trị sự, Ủy viên Ban Hoằng pháp Trung ương và Ủy viên Hoằng pháp Thành hội Phật giáo TP.HCM.
+
+## Sự nghiệp giáo dục — Trường Trung cấp Phật học TP.HCM
+
+Năm 1989, Thành hội Phật giáo TP.HCM thành lập Trường Cơ bản Phật học (nay là **Trường Trung cấp Phật học TP.HCM**), cơ sở tại chùa Vĩnh Nghiêm; ngài được bổ nhiệm làm **Hiệu trưởng** và đảm nhiệm nhiều nhiệm kỳ cho đến ngày viên tịch. Năm 2002, chùa Thiên Minh (cơ sở II) cúng dường phần đất xây cơ sở độc lập; ngài đảm nhận việc kiến thiết, đến năm 2007 hoàn thành và chuyển toàn bộ Tăng Ni sinh về đây đào tạo. Trong gần 40 năm giữ vai trò Hiệu trưởng, ngài đã đào tạo hàng ngàn Tăng Ni phụng sự GHPGVN. Năm 1992 ngài được tấn phong hàng giáo phẩm **Hòa thượng**; năm 2017 được suy tôn **Thành viên Hội đồng Chứng minh GHPGVN**.
+
+## Trước tác — bút danh Như Huyễn Thiền sư
+
+Hơn 70 năm hoằng pháp và đào tạo Tăng Ni, ngài dành nhiều thời gian biên soạn, phiên dịch, chú giải kinh – luận, góp vào kho tàng văn học Phật giáo Việt Nam với bút danh **Như Huyễn Thiền sư**. Một số tác phẩm tiêu biểu:
+
+- Phật học danh số; Bát thức quy củ; Chứng đạo ca; Bát đại nhân giác
+- Duy thức học yếu luận · Duy thức tam nhật tụng
+- Pháp hoa thâm nghĩa đề cương; Kinh Như Lai viên giác; Bát-nhã thâm nghĩa đề cương
+- Những chiếc lá trong tay · Chiếc lá; Ngón tay chỉ trăng · Ngón tay chỉ trăng trực chỉ; Thi ca trọn tập trực chỉ
+
+## Thời kỳ viên tịch
+
+Trưởng lão Hòa thượng thuận thế vô thường thâu thần viên tịch vào lúc 12 giờ 45 phút, ngày 17 tháng 10 năm 2025 (nhằm ngày 26 tháng 8 năm Ất Tỵ) tại Trường Trung cấp Phật học TP.HCM; **trụ thế 98 năm, hạ lạp 76 năm**.
 
 ## Hình ảnh tư liệu
 
 <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin:1rem 0">
   <figure style="margin:0"><img src="/images/references/tu-thong-01-chan-dung-tre.webp" alt="Chân dung thời trẻ" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Chân dung thời trẻ</figcaption></figure>
-  <figure style="margin:0"><img src="/images/references/tu-thong-02-hoc-tang.webp" alt="Thời thanh niên Tăng (cùng HT. Thiền Định, Huyền Vi, Thanh Từ)" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Thời thanh niên Tăng (cùng HT. Thiền Định, Huyền Vi, Thanh Từ)</figcaption></figure>
+  <figure style="margin:0"><img src="/images/references/tu-thong-02-hoc-tang.webp" alt="Thời thanh niên Tăng" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Thời thanh niên Tăng (cùng HT. Thiền Định, Huyền Vi, Thanh Từ)</figcaption></figure>
   <figure style="margin:0"><img src="/images/references/tu-thong-03-giang-phap.webp" alt="Giảng pháp" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Giảng pháp</figcaption></figure>
   <figure style="margin:0"><img src="/images/references/tu-thong-05-ton-tuc.webp" alt="Cùng chư tôn túc" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Cùng chư tôn túc</figcaption></figure>
   <figure style="margin:0"><img src="/images/references/tu-thong-04-giao-hoi.webp" alt="Phật sự Giáo hội" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Phật sự Giáo hội</figcaption></figure>
-  <figure style="margin:0"><img src="/images/references/tu-thong-06-truong-phat-hoc.webp" alt="Tại Trường Trung cấp Phật học TP.HCM" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Tại Trường Trung cấp Phật học TP.HCM</figcaption></figure>
+  <figure style="margin:0"><img src="/images/references/tu-thong-06-truong-phat-hoc.webp" alt="Tại Trường Phật học" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Tại Trường Trung cấp Phật học TP.HCM</figcaption></figure>
   <figure style="margin:0"><img src="/images/references/tu-thong-nhat-hanh.webp" alt="Cùng Thiền sư Nhất Hạnh" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Cùng Thiền sư Nhất Hạnh</figcaption></figure>
   <figure style="margin:0"><img src="/images/references/tu-thong-thu-but.webp" alt="Thủ bút biên soạn giáo án" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Thủ bút biên soạn giáo án</figcaption></figure>
-  <figure style="margin:0"><img src="/images/references/tu-thong-vien-tich-chan-nhu.webp" alt="Lễ tang (2025)" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Lễ tang (2025)</figcaption></figure>
+  <figure style="margin:0"><img src="/images/references/tu-thong-vien-tich-chan-nhu.webp" alt="Lễ tang 2025" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #e3d8c2" /><figcaption style="font-size:.82rem;color:#6a5c44;margin-top:4px">Lễ tang (2025)</figcaption></figure>
 </div>
 
 ---
-*Nguồn:* [Tiểu sử Trưởng lão Hòa thượng Thích Từ Thông — khatsi.com](https://khatsi.com/blog/tieu-su-thich-tu-thong/).
+*Nguồn:* [Tiểu sử Trưởng lão Hòa thượng Thích Từ Thông — khatsi.com](https://khatsi.com/blog/tieu-su-thich-tu-thong/) (theo tiểu sử chính thức do GHPGVN cung cấp). Ảnh tư liệu: giacngo.vn, khatsi.com.
