@@ -1,0 +1,25 @@
+---
+term: "Thiền (jhāna)"
+type: thuat-ngu
+summary: "Các tầng định sâu: từ Thiền thứ nhất (có tầm có tứ, hỷ lạc do ly dục sanh) đến Thiền thứ tư (xả niệm thanh tịnh)."
+posts:
+  - slug: "mn31-tieu-kinh-rung-sung-bo"
+    title: "MN31 — Tiểu Kinh Rừng Sừng Bò"
+  - slug: "ma185-kinh-nguu-giac-sa-la-lam"
+    title: "MA185 — Kinh Ngưu Giác Sa-la Lâm"
+related:
+  - label: "MN31 — Tiểu Kinh Rừng Sừng Bò"
+    url: "/blog/mn31-tieu-kinh-rung-sung-bo/"
+  - label: "MA185 — Kinh Ngưu Giác Sa-la Lâm"
+    url: "/blog/ma185-kinh-nguu-giac-sa-la-lam/"
+updated: 2026-10-15
+---
+
+**Định nghĩa.** *Jhāna* — trạng thái tâm định tĩnh sâu. Thiền thứ nhất: ly dục, ly bất thiện pháp, có tầm có tứ, hỷ lạc do ly dục sanh; các tầng sau lần lượt lắng tầm tứ, ly hỷ, đến xả niệm thanh tịnh.
+
+**Vai trò trong kinh.** Trong [MN31](/blog/mn31-tieu-kinh-rung-sung-bo/), ba vị trình bày từng tầng thiền như các bậc "vượt qua sự an trú kia".
+
+**Đối chiếu ngôn ngữ.** Pāḷi *jhāna* · Sanskrit *dhyāna* · Hán **禪 (thiền) / 禪那** · English *absorption, meditation*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn31), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

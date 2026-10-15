@@ -1,0 +1,25 @@
+---
+term: "Hòa hợp (samagga)"
+type: thuat-ngu
+summary: "Sống hòa hợp, hoan hỷ, không tranh cãi, 'như nước với sữa' — nền tảng đời sống Tăng đoàn."
+posts:
+  - slug: "mn31-tieu-kinh-rung-sung-bo"
+    title: "MN31 — Tiểu Kinh Rừng Sừng Bò"
+  - slug: "ma185-kinh-nguu-giac-sa-la-lam"
+    title: "MA185 — Kinh Ngưu Giác Sa-la Lâm"
+related:
+  - label: "MN31 — Tiểu Kinh Rừng Sừng Bò"
+    url: "/blog/mn31-tieu-kinh-rung-sung-bo/"
+  - label: "MA185 — Kinh Ngưu Giác Sa-la Lâm"
+    url: "/blog/ma185-kinh-nguu-giac-sa-la-lam/"
+updated: 2026-10-15
+---
+
+**Định nghĩa.** *Samagga* — hòa hợp, đồng thuận. Trong [MN31](/blog/mn31-tieu-kinh-rung-sung-bo/), Đức Phật hỏi: *samaggā sammodamānā avivadamānā khīrodakībhūtā aññamaññaṁ piyacakkhūhi sampassantā* — "hòa hợp, hoan hỷ, không cãi nhau, như nước với sữa, nhìn nhau với cặp mắt thiện cảm".
+
+**Vai trò trong kinh.** Được hỏi *trước* cả tinh cần và chứng đắc: hòa hợp là nền của tu tập. Cách giữ: thân – khẩu – ý từ hòa trước mặt và sau lưng; buông ý mình theo ý bạn tu.
+
+**Đối chiếu ngôn ngữ.** Pāḷi *samagga* · Sanskrit *samagra* · Hán **和合 (hòa hợp)**, "合一水乳" · English *harmony, concord*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn31), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

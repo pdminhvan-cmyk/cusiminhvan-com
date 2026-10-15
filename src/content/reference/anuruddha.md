@@ -1,0 +1,25 @@
+---
+term: "Tôn giả Anuruddha"
+type: nhan-vat
+summary: "Đệ tử lớn của Đức Phật, thiên nhãn đệ nhất; người trả lời Đức Phật trong MN31/MA185."
+posts:
+  - slug: "mn31-tieu-kinh-rung-sung-bo"
+    title: "MN31 — Tiểu Kinh Rừng Sừng Bò"
+  - slug: "ma185-kinh-nguu-giac-sa-la-lam"
+    title: "MA185 — Kinh Ngưu Giác Sa-la Lâm"
+related:
+  - label: "MN31 — Tiểu Kinh Rừng Sừng Bò"
+    url: "/blog/mn31-tieu-kinh-rung-sung-bo/"
+  - label: "MA185 — Kinh Ngưu Giác Sa-la Lâm"
+    url: "/blog/ma185-kinh-nguu-giac-sa-la-lam/"
+updated: 2026-10-15
+---
+
+**Giới thiệu.** *Anuruddha* — em họ Đức Phật, xuất gia cùng các vương tử dòng Sakya, được xưng là **thiên nhãn đệ nhất**. Trong [MN31](/blog/mn31-tieu-kinh-rung-sung-bo/), ngài thay mặt ba vị trình bày với Đức Phật cách sống hòa hợp: thân – khẩu – ý từ hòa, *trước mặt và sau lưng*, buông ý mình theo ý bạn tu.
+
+**Vai trò trong kinh.** Người nhận ra Đức Phật khi người giữ vườn ngăn lại; người trả lời các câu hỏi về hòa hợp, tinh cần và chứng đắc.
+
+**Đối chiếu ngôn ngữ.** Pāḷi *Anuruddha* · Sanskrit *Aniruddha* · Hán **阿那律陀 (A-na-luật-đà)** · English *Anuruddha*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn31), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

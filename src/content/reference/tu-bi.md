@@ -2,10 +2,24 @@
 term: "Từ bi"
 type: thuat-ngu
 summary: "Từ (mang lại an vui) và Bi (làm vơi khổ đau) cho chúng sinh — phẩm chất cốt lõi của người tu."
-posts: []
-related: []
+posts:
+  - slug: "mn31-tieu-kinh-rung-sung-bo"
+    title: "MN31 — Tiểu Kinh Rừng Sừng Bò"
+  - slug: "ma185-kinh-nguu-giac-sa-la-lam"
+    title: "MA185 — Kinh Ngưu Giác Sa-la Lâm"
+related:
+  - label: "MN31 — Tiểu Kinh Rừng Sừng Bò"
+    url: "/blog/mn31-tieu-kinh-rung-sung-bo/"
+  - label: "MA185 — Kinh Ngưu Giác Sa-la Lâm"
+    url: "/blog/ma185-kinh-nguu-giac-sa-la-lam/"
+updated: 2026-10-15
 ---
 
-Từ (mang lại an vui) và Bi (làm vơi khổ đau) cho chúng sinh — phẩm chất cốt lõi của người tu.
+**Định nghĩa.** *Từ* (Pāḷi *mettā*) là mong muốn mang lại an vui; *Bi* (*karuṇā*) là mong muốn làm vơi khổ đau cho chúng sinh. Cùng với *Hỷ* (*muditā*) và *Xả* (*upekkhā*) hợp thành **tứ vô lượng tâm**.
 
-*Mục này đang được mở rộng.*
+**Vai trò trong kinh.** Trong [MN31](/blog/mn31-tieu-kinh-rung-sung-bo/), ba vị Tôn giả giữ *mettaṁ kāyakammaṁ, vacīkammaṁ, manokammaṁ* — thân, khẩu, ý từ hòa — với bạn đồng tu, trước mặt và sau lưng. Bản Hán [MA185](/blog/ma185-kinh-nguu-giac-sa-la-lam/) còn nêu tâm từ, bi, hỷ, xả biến khắp mười phương như một tầng an trú.
+
+**Đối chiếu ngôn ngữ.** Pāḷi *mettā / karuṇā* · Sanskrit *maitrī / karuṇā* · Hán **慈 / 悲 (từ / bi)** · English *loving-kindness / compassion*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn31), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
