@@ -22,6 +22,10 @@ if (process.argv.includes('--push')) {
     sh('git add -A');
     try { sh('git -c user.email="bot@cusi" -c user.name="cusi-bot" commit -m "content: cap nhat truoc khi deploy"'); } catch {}
     const u = process.env.GITHUB_USER, p = process.env.GITHUB_PAT;
+    // dong bo bai cua may khac TRUOC khi push (bai khac file -> git tu gop)
+    sh('git fetch origin main');
+    try { sh('git -c user.email="bot@cusi" -c user.name="cusi-bot" pull --rebase origin main'); }
+    catch { console.error('XUNG DOT khi rebase (2 may sua cung file). Dung lai — hop nhat tay roi chay lai.'); process.exit(4); }
     sh(`git push https://${u}:${p}@github.com/vuaivn/cusiminhvan-com.git HEAD:main`);
     try { sh('git remote set-url origin https://github.com/vuaivn/cusiminhvan-com.git'); } catch {}
   } else console.log('Khong co thay doi local de push.');
