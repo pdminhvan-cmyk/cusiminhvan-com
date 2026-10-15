@@ -30,7 +30,7 @@ draft: false
 
 ## Bối cảnh
 
-Trong bản Pāḷi, kệ 183 thuộc phẩm **Phật Đà** (*Buddhavagga*, Dhp 179–196) và mang tiêu đề duyên khởi <span class="pali">Ānandattherapañhavatthu</span> — "Chuyện Trưởng lão Ānanda vấn đạo". Theo truyền thống chú giải Pháp Cú (*Dhammapada-aṭṭhakathā*), Tôn giả [Ānanda](/tra-cuu/ananda/) hỏi Đức Phật về giới bổn (Uposatha) mà chư Phật quá khứ đã dạy; Đức Phật đáp bằng bài kệ này, cùng với kệ 184–185 — ba bài kệ về sau được gọi là *Ovāda-pātimokkha* (Giáo giới Ba-la-đề-mộc-xoa). *(Phần duyên khởi là tóm tắt theo chú giải, không phải trích nguyên văn.)*
+Trong bản Pāḷi, kệ 183 thuộc phẩm **Phật Đà** (*Buddhavagga*, Dhp 179–196) và mang tiêu đề duyên khởi <span class="pali">Ānandattherapañhavatthu</span> — "Chuyện Trưởng lão Ānanda vấn đạo". Theo truyền thống chú giải Pháp Cú (*Dhammapada-aṭṭhakathā*), Tôn giả [Ānanda](/tra-cuu/ananda/) hỏi [Đức Phật](/tra-cuu/duc-phat/) về giới bổn (Uposatha) mà chư Phật quá khứ đã dạy; Đức Phật đáp bằng bài kệ này, cùng với kệ 184–185 — ba bài kệ về sau được gọi là *Ovāda-pātimokkha* (Giáo giới Ba-la-đề-mộc-xoa). *(Phần duyên khởi là tóm tắt theo chú giải, không phải trích nguyên văn.)*
 
 ## Giải thích (biên soạn)
 
@@ -43,3 +43,19 @@ Bài kệ chia lời dạy của chư Phật thành ba phần căn bản, theo t
 Ba phần này tương ứng với ba môn học <strong>Giới – Định – Tuệ</strong> (<span class="pali">sīla – samādhi – paññā</span>): từ hành vi bên ngoài đi dần vào sự thanh tịnh của tâm.
 
 > *Bài này là ghi chép học tập; phần trích nguyên văn được dẫn nguồn để đối chiếu, phần giải thích là biên soạn của người học.*
+
+## Đối chiếu các tạng
+
+- **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 22 **Thuật Phật** <span class="han">述佛品</span> (phẩm bắt đầu T04 567a01; kệ tương đương ở T04 567b01, câu <span class="han">諸善奉行</span>) — tham khảo học thuật. SuttaCentral xếp T 210.22 là bản tương đương của phẩm Phật Đà (Dhp 179–196).
+- **English:** *Dhammapada* 183, bản dịch Bhikkhu Sujato.
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Ānanda](/tra-cuu/ananda/)
+
+## Nguồn tham khảo
+
+- Pāḷi: [suttacentral.net/dhp183/pli/ms](https://suttacentral.net/dhp183/pli/ms)
+- Việt — bản phantuananh (SuttaCentral): [suttacentral.net/dhp179-196/vi/phantuananh](https://suttacentral.net/dhp179-196/vi/phantuananh)
+- English — Bhikkhu Sujato: [suttacentral.net/dhp183/en/sujato](https://suttacentral.net/dhp183/en/sujato)
+- Hán — Pháp Cú kinh T 210, phẩm Thuật Phật: [suttacentral.net/t210.22/lzh/taisho](https://suttacentral.net/t210.22/lzh/taisho) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)

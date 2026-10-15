@@ -3,6 +3,8 @@ term: "Tứ đại (địa – thủy – hỏa – phong)"
 type: thuat-ngu
 summary: "Bốn yếu tố lớn của sắc pháp: đất, nước, lửa, gió."
 posts:
+  - slug: "ma106-kinh-tuong"
+    title: "MA106 — Kinh Tưởng"
   - slug: "mn1-kinh-phap-mon-can-ban"
     title: "MN1 — Kinh Pháp Môn Căn Bản"
 related:

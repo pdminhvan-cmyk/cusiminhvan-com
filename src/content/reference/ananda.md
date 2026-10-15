@@ -3,6 +3,8 @@ term: "Tôn giả Ānanda"
 type: nhan-vat
 summary: "Thị giả thân cận của Đức Phật; bạch Phật câu chuyện trong MN136."
 posts:
+  - slug: "loi-day-co-dong-cua-chu-phat-dhp183"
+    title: "Lời dạy cô đọng của chư Phật (Pháp Cú 183)"
   - slug: "mn136-dai-kinh-nghiep-phan-biet"
     title: "MN136 — Đại Kinh Nghiệp Phân Biệt"
   - slug: "ma171-dai-nghiep-phan-biet"

@@ -167,7 +167,7 @@ Bản Pāḷi nói rõ các Tỷ-kheo **không** hoan hỷ (<span class="pali">n
 
 Bài kinh này thuộc **tạng Pāḷi** (Majjhima Nikāya I). Bản gốc trích dẫn ở trên là Pāḷi; phần dưới đây chỉ mang tính **đối chiếu tham khảo**:
 
-- **Hán tạng:** thường được dẫn với tên <span class="han">根本法門經</span> (*Căn Bản Pháp Môn kinh*). SuttaCentral ghi nhận kinh tương đương trong **Trung A-hàm 106** (MA 106); chữ Hán ở đây là tiêu đề đối chiếu, không phải trích bản dịch song song.
+- **Hán tạng:** thường được dẫn với tên <span class="han">根本法門經</span> (*Căn Bản Pháp Môn kinh*). SuttaCentral ghi nhận kinh tương đương trong **Trung A-hàm 106** (MA 106); chữ Hán ở đây là tiêu đề đối chiếu, không phải trích bản dịch song song. Bài Hán tạng đầy đủ: [MA106 — Kinh Tưởng (<span class="han">想經</span>)](/blog/ma106-kinh-tuong/).
 - **Sanskrit:** tựa đề phục nguyên *Mūlaparyāya-sūtra* (मूलपर्याय).
 - **English:** *The Root of All Things* (Bhikkhu Ñāṇamoli & Bodhi) · *The Root of Existence* (Bhikkhu Bodhi, 1980) · *The Root of All Things* (Bhikkhu Sujato).
 
@@ -196,3 +196,4 @@ Danh sách 24 đối tượng cũng có chủ ý: đi từ vật chất (tứ đ
 - Bản dịch Anh — Bhikkhu Sujato: [suttacentral.net/mn1/en/sujato](https://suttacentral.net/mn1/en/sujato)
 - Trang kinh (song ngữ, các bản dịch & kinh tương đương): [suttacentral.net/mn1](https://suttacentral.net/mn1)
 - Tham khảo thêm: Bhikkhu Bodhi & Ñāṇamoli, *The Middle Length Discourses of the Buddha* (1995); Bhikkhu Bodhi, *The Discourse on the Root of Existence* (BPS, 1980).
+, *The Discourse on the Root of Existence* (BPS, 1980).

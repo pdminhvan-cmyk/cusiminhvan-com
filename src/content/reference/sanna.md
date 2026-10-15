@@ -3,6 +3,8 @@ term: "Tưởng tri (saññā)"
 type: thuat-ngu
 summary: "Sự nhận biết/gán nhãn đối tượng (\"đất là đất\"); một trong năm uẩn."
 posts:
+  - slug: "ma106-kinh-tuong"
+    title: "MA106 — Kinh Tưởng"
   - slug: "mn1-kinh-phap-mon-can-ban"
     title: "MN1 — Kinh Pháp Môn Căn Bản"
 related:
