@@ -17,9 +17,8 @@ function isActive(href: string) {
 ---
 <header class="site-header">
   <div class="container nav">
-    <a href="/" class="brand">
-      <img src="/logo.png" alt={site.name} width="38" height="38" class="brand-logo" />
-      <span>Cư sĩ Minh Vân</span>
+    <a href="/" class="brand" aria-label={site.name}>
+      <img src="/logo.png" alt={site.name} width="48" height="48" class="brand-logo" />
     </a>
     <nav class="nav-links">
       {links.map((l) => (

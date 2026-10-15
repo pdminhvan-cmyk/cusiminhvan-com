@@ -1,0 +1,23 @@
+---
+term: "Như Lai (Tathāgata)"
+type: nhan-vat
+summary: "Danh hiệu Đức Phật tự xưng; trong MN1 là hạng thứ tư — đã liễu tri mọi pháp."
+posts:
+  - slug: "mn1-kinh-phap-mon-can-ban"
+    title: "MN1 — Kinh Pháp Môn Căn Bản"
+related:
+  - label: "MN1 — Bhikkhu Bodhi"
+    url: "https://suttacentral.net/mn1/en/bodhi"
+  - label: "Digital Pāḷi Dictionary: tathāgata"
+    url: "https://www.dpdict.net/"
+updated: 2026-10-15
+---
+
+**Nghĩa.** *Tathāgata* — "bậc đã đến như vậy / đã đi như vậy" (nhiều cách chiết tự: *tathā-āgata* / *tathā-gata*).
+
+**Đối chiếu ngôn ngữ.** Pāḷi/Sanskrit *Tathāgata* · Hán **如來** · English *the Realized One* (Sujato) / *the Tathāgata* (Bodhi).
+
+**Trong MN1.** Hạng thứ tư: thắng tri trọn vẹn và thấy rõ "dục hỷ (nandī) là căn bản của khổ".
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn1) (Pāḷi + các bản dịch), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

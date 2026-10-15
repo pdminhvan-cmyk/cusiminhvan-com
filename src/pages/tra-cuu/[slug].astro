@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('reference');
+  return entries.map((e) => ({ params: { slug: e.slug }, props: { e } }));
+}
+const { e } = Astro.props;
+const { Content } = await e.render();
+const TYPE = { 'thuat-ngu': '📖 Thuật ngữ', 'dia-danh': '🗺️ Địa danh', 'nhan-vat': '👤 Nhân vật', 'thoi-diem': '🕰️ Thời điểm' };
+const d = e.data;
+---
+<BaseLayout title={d.term} description={d.summary}>
+  <article class="container prose" style="max-width:760px;margin:36px auto">
+    <p style="margin:0 0 4px"><a href="/thuat-ngu/">← Tra cứu</a> · <span class="badge">{TYPE[d.type]}</span></p>
+    <h1 style="margin:.2rem 0">{d.term}</h1>
+    {d.aliases && d.aliases.length ? <p class="sub" style="margin-top:0">Còn gọi: {d.aliases.join(' · ')}</p> : null}
+    <p class="lead" style="font-size:1.1rem;color:var(--fg-soft,#555)">{d.summary}</p>
+    <div style="margin:1.2rem 0"><Content /></div>
+
+    {d.posts && d.posts.length ? (
+      <div class="kinh" style="margin-top:1.5rem"><div class="kinh-head">📄 Xuất hiện trong bài</div><div class="kinh-body">
+        <ul style="margin:0">{d.posts.map((p) => <li><a href={`/blog/${p.slug}/`}>{p.title}</a></li>)}</ul>
+      </div></div>
+    ) : null}
+
+    {d.related && d.related.length ? (
+      <div class="kinh" style="margin-top:1rem"><div class="kinh-head">🔗 Liên quan</div><div class="kinh-body">
+        <ul style="margin:0">{d.related.map((r) => <li><a href={r.url} target={r.url.startsWith('http') ? '_blank' : undefined} rel="noopener">{r.label}</a></li>)}</ul>
+      </div></div>
+    ) : null}
+  </article>
+</BaseLayout>

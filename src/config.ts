@@ -10,7 +10,7 @@ export const site = {
   // Mạng lưới site cùng chủ (cross-link rel=me)
   network: [
     { label: 'nguyenngocvu.com', url: 'https://nguyenngocvu.com' },
-    { label: 'vu.ai.vn', url: 'https://vu.ai.vn' },
+    { label: 'khatsi.com', url: 'https://khatsi.com' },
   ],
   social: {
     youtube: 'https://www.youtube.com/@cusiminhvan-com',
@@ -31,6 +31,25 @@ export const collectionsNav = [
   { icon: '🧭', title: 'Thuật ngữ', desc: 'Từ điển thuật ngữ Phật học tra cứu nhanh.', link: '/thuat-ngu/' },
 ];
 
+// Sub-category nằm trong một category (vd Kinh Trung Bộ trong Kinh điển)
+export const subcategories: Record<string, { slug: string; name: string; desc: string }[]> = {
+  'kinh-dien': [
+    { slug: 'kinh-trung-bo', name: 'Kinh Trung Bộ', desc: 'Majjhima Nikāya — Trung Bộ Kinh: các bài kinh độ dài trung bình trong tạng Pāḷi.' },
+    { slug: 'trung-a-ham', name: 'Trung A-hàm', desc: 'Madhyama Āgama (中阿含) — Trung A-hàm thuộc Hán tạng, tương đương Trung Bộ của tạng Pāḷi.' },
+  ],
+};
+
 export function categoryName(slug: string) {
   return categories.find((c) => c.slug === slug)?.name ?? slug;
 }
+
+export function subcategoryName(slug: string) {
+  for (const subs of Object.values(subcategories)) {
+    const s = subs.find((x) => x.slug === slug);
+    if (s) return s.name;
+  }
+  return slug;
+}
+
+export const allSubcategories = Object.values(subcategories).flat();
+

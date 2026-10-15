@@ -1,0 +1,23 @@
+---
+term: "Tôn giả Ānanda"
+type: nhan-vat
+summary: "Thị giả thân cận của Đức Phật; bạch Phật câu chuyện trong MN136."
+posts:
+  - slug: "mn136-dai-kinh-nghiep-phan-biet"
+    title: "MN136 — Đại Kinh Nghiệp Phân Biệt"
+  - slug: "ma171-dai-nghiep-phan-biet"
+    title: "MA171 — Phân Biệt Đại Nghiệp"
+related:
+  - label: "MN136 — Đại Kinh Nghiệp Phân Biệt"
+    url: "/blog/mn136-dai-kinh-nghiep-phan-biet/"
+  - label: "MA171 — Phân Biệt Đại Nghiệp"
+    url: "/blog/ma171-dai-nghiep-phan-biet/"
+updated: 2026-10-15
+---
+
+**Giới thiệu.** *Ānanda* — em họ và là **thị giả** suốt 25 năm của Đức Phật, bậc "đa văn đệ nhất" (nghe và nhớ nhiều kinh nhất). Trong [MN136](/blog/mn136-dai-kinh-nghiep-phan-biet), ngài đưa chuyện của [Samiddhi](/tra-cuu/samiddhi) lên bạch Phật.
+
+**Đối chiếu ngôn ngữ.** Pāḷi/Sanskrit *Ānanda* · Hán **阿難 (A-nan)** · English *Ānanda*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn136), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

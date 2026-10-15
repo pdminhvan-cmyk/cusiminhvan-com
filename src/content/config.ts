@@ -8,6 +8,7 @@ const blog = defineCollection({
     pubDate: z.coerce.date(),
     updatedDate: z.coerce.date().optional(),
     category: z.enum(['kinh-dien', 'phat-hoc', 'tu-tap']),
+    subcategory: z.string().optional(),
     tags: z.array(z.string()).default([]),
     // Metadata thư viện — tạo tag tra cứu chéo
     author: z.string().optional(),   // tác giả / giảng sư (VD "Thích Từ Thông")
@@ -21,4 +22,17 @@ const blog = defineCollection({
   }),
 });
 
-export const collections = { blog };
+const reference = defineCollection({
+  type: 'content',
+  schema: z.object({
+    term: z.string(),
+    type: z.enum(['thuat-ngu', 'dia-danh', 'nhan-vat', 'thoi-diem']),
+    aliases: z.array(z.string()).default([]),
+    summary: z.string(),            // mô tả ngắn (hiện ở trang tra cứu)
+    posts: z.array(z.object({ slug: z.string(), title: z.string() })).default([]),  // bài có đề cập
+    related: z.array(z.object({ label: z.string(), url: z.string() })).default([]), // kinh/bài liên quan
+    updated: z.coerce.date().optional(),
+  }),
+});
+
+export const collections = { blog, reference };

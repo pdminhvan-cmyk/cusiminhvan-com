@@ -1,0 +1,23 @@
+---
+term: "Veḷuvana (Trúc Lâm)"
+type: dia-danh
+summary: "Tịnh xá rừng tre ở Rājagaha — ngôi tịnh xá đầu tiên cúng dường Tăng đoàn."
+posts:
+  - slug: "mn136-dai-kinh-nghiep-phan-biet"
+    title: "MN136 — Đại Kinh Nghiệp Phân Biệt"
+  - slug: "ma171-dai-nghiep-phan-biet"
+    title: "MA171 — Phân Biệt Đại Nghiệp"
+related:
+  - label: "MN136 — Đại Kinh Nghiệp Phân Biệt"
+    url: "/blog/mn136-dai-kinh-nghiep-phan-biet/"
+  - label: "MA171 — Phân Biệt Đại Nghiệp"
+    url: "/blog/ma171-dai-nghiep-phan-biet/"
+updated: 2026-10-15
+---
+
+**Giới thiệu.** *Veḷuvana* — "rừng tre", khu vườn vua Bimbisāra cúng dường Đức Phật tại [Rājagaha](/tra-cuu/rajagaha); được xem là **tịnh xá đầu tiên** của Tăng đoàn. Bối cảnh của [MN136](/blog/mn136-dai-kinh-nghiep-phan-biet).
+
+**Đối chiếu ngôn ngữ.** Pāḷi *Veḷuvana* · Sanskrit **Veṇuvana** · Hán **竹林 (精舍)** · English *the Bamboo Grove*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn136), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

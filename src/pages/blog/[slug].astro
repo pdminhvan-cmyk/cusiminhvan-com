@@ -69,7 +69,6 @@ if (data.faq.length > 0) {
     <div class="meta">
       <a href={`/blog/category/${data.category}/`} class="cat">{categoryName(data.category)}</a>
       <span>{formatDate(data.pubDate)}</span>
-      <span>· {mins} phút đọc</span>
     </div>
     <h1>{data.title}</h1>
     {cover && <img class="hero-img" src={cover} alt={data.heroAlt ?? data.title} width="1200" height="675" loading="eager" />}
@@ -119,7 +118,7 @@ if (data.faq.length > 0) {
       <div class="post-cards">
         {related.map((p) => (
           <a class="post-card" href={`/blog/${p.slug}/`}>
-            {p.data.heroImage && <img class="post-card-img" src={p.data.heroImage.startsWith('/images/posts/') ? p.data.heroImage.replace('/images/posts/', '/images/posts/thumbs/').replace(/\.(png|jpe?g)$/i, '.webp') : p.data.heroImage} alt={p.data.title} width="400" height="225" loading="lazy" decoding="async" />}
+            {p.data.heroImage && <img class="post-card-img" src={p.data.heroImage} alt={p.data.title} width="400" height="225" loading="lazy" decoding="async" />}
             <div class="post-card-body">
               <div class="meta">{categoryName(p.data.category)}</div>
               <h3>{p.data.title}</h3>

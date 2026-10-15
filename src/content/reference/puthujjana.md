@@ -1,0 +1,23 @@
+---
+term: "Phàm phu (puthujjana)"
+type: thuat-ngu
+summary: "Kẻ phàm phu chưa được nghe/hành pháp bậc Thánh; còn nghĩ tưởng và hoan hỷ với đối tượng."
+posts:
+  - slug: "mn1-kinh-phap-mon-can-ban"
+    title: "MN1 — Kinh Pháp Môn Căn Bản"
+related:
+  - label: "MN1 — Pāḷi"
+    url: "https://suttacentral.net/mn1/pli/ms"
+  - label: "Digital Pāḷi Dictionary: puthujjana"
+    url: "https://www.dpdict.net/"
+updated: 2026-10-15
+---
+
+**Định nghĩa.** *Assutavā puthujjano* — "phàm phu ít nghe", người chưa thấy/thuần thục pháp bậc Thánh.
+
+**Đối chiếu ngôn ngữ.** Pāḷi *puthujjana* · Sanskrit **pṛthagjana** (पृथग्जन) · Hán **凡夫 / 異生** · English *ordinary/uninstructed person* (Bodhi).
+
+**Trong MN1.** Hạng thứ nhất: tưởng tri rồi [nghĩ tưởng](/tra-cuu/mannana), hoan hỷ → chưa [liễu tri](/tra-cuu/parinna).
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn1) (Pāḷi + các bản dịch), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

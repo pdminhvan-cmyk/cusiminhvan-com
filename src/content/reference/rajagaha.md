@@ -1,0 +1,23 @@
+---
+term: "Rājagaha (Vương Xá)"
+type: dia-danh
+summary: "Kinh đô nước Magadha; có Trúc Lâm tịnh xá."
+posts:
+  - slug: "mn136-dai-kinh-nghiep-phan-biet"
+    title: "MN136 — Đại Kinh Nghiệp Phân Biệt"
+  - slug: "ma171-dai-nghiep-phan-biet"
+    title: "MA171 — Phân Biệt Đại Nghiệp"
+related:
+  - label: "MN136 — Đại Kinh Nghiệp Phân Biệt"
+    url: "/blog/mn136-dai-kinh-nghiep-phan-biet/"
+  - label: "MA171 — Phân Biệt Đại Nghiệp"
+    url: "/blog/ma171-dai-nghiep-phan-biet/"
+updated: 2026-10-15
+---
+
+**Giới thiệu.** *Rājagaha* — kinh đô vương quốc **Magadha**, dưới thời vua Bimbisāra rồi Ajātasattu; một trung tâm lớn thời Phật, nơi có [Trúc Lâm (Veḷuvana)](/tra-cuu/veluvana) và núi Linh Thứu (Gijjhakūṭa).
+
+**Đối chiếu ngôn ngữ.** Pāḷi *Rājagaha* · Sanskrit **Rājagṛha** (राजगृह) · Hán **王舍城** · English *Rājagaha*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn136), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

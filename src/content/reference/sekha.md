@@ -1,0 +1,23 @@
+---
+term: "Bậc hữu học (sekha)"
+type: thuat-ngu
+summary: "Người còn đang tu học (từ Dự lưu đến trước A-la-hán), đang đoạn trừ nghĩ tưởng."
+posts:
+  - slug: "mn1-kinh-phap-mon-can-ban"
+    title: "MN1 — Kinh Pháp Môn Căn Bản"
+related:
+  - label: "MN1 — Bhikkhu Bodhi"
+    url: "https://suttacentral.net/mn1/en/bodhi"
+  - label: "Digital Pāḷi Dictionary: sekha"
+    url: "https://www.dpdict.net/"
+updated: 2026-10-15
+---
+
+**Định nghĩa.** *Sekha* — "hữu học", bậc Thánh còn phải học/tu (bốn đạo ba quả đầu: Tu-đà-hoàn → trước A-la-hán).
+
+**Đối chiếu ngôn ngữ.** Pāḷi *sekha* · Sanskrit **śaikṣa** · Hán **有學** · English *one in training/trainee* (Bodhi).
+
+**Trong MN1.** Hạng thứ hai: đã **thắng tri** (abhijānāti) đối tượng và **không nên** nghĩ tưởng.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn1) (Pāḷi + các bản dịch), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

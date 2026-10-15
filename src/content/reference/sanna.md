@@ -1,0 +1,23 @@
+---
+term: "Tưởng tri (saññā)"
+type: thuat-ngu
+summary: "Sự nhận biết/gán nhãn đối tượng (\"đất là đất\"); một trong năm uẩn."
+posts:
+  - slug: "mn1-kinh-phap-mon-can-ban"
+    title: "MN1 — Kinh Pháp Môn Căn Bản"
+related:
+  - label: "MN1 — Pāḷi"
+    url: "https://suttacentral.net/mn1/pli/ms"
+  - label: "Digital Pāḷi Dictionary: saññā"
+    url: "https://www.dpdict.net/"
+updated: 2026-10-15
+---
+
+**Định nghĩa.** *Saññā* — tri giác, nhận ra và gán nhãn đối tượng. Là **tưởng uẩn**, một trong [năm uẩn](/tra-cuu/sanna).
+
+**Đối chiếu ngôn ngữ.** Pāḷi *saññā* · Sanskrit **saṃjñā** (संज्ञा) · Hán **想** (tưởng) · English *perception* (Bodhi/Sujato).
+
+**Trong MN1.** Tưởng tri tự nó chưa phải vấn đề; vấn đề khi phàm phu để [nghĩ tưởng (maññanā)](/tra-cuu/mannana) nối theo sau.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn1) (Pāḷi + các bản dịch), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

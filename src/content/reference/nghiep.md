@@ -1,0 +1,31 @@
+---
+term: "Nghiệp (kamma)"
+type: thuat-ngu
+summary: "Hành động có chủ ý (thân–khẩu–ý) và năng lực tạo quả của nó; nền tảng MN135."
+posts:
+  - slug: "mn135-tieu-kinh-nghiep-phan-biet"
+    title: "MN135 — Tiểu Kinh Nghiệp Phân Biệt"
+  - slug: "ma170-kinh-anh-vu"
+    title: "MA170 — Kinh Anh Vũ"
+  - slug: "mn136-dai-kinh-nghiep-phan-biet"
+    title: "MN136 — Đại Kinh Nghiệp Phân Biệt"
+  - slug: "ma171-dai-nghiep-phan-biet"
+    title: "MA171 — Phân Biệt Đại Nghiệp"
+related:
+  - label: "MN135 — Tiểu Kinh Nghiệp Phân Biệt"
+    url: "/blog/mn135-tieu-kinh-nghiep-phan-biet/"
+  - label: "AN 6.63 — Nibbedhika Sutta (định nghĩa cetanā)"
+    url: "https://suttacentral.net/an6.63/en/sujato"
+  - label: "Digital Pāḷi Dictionary: kamma"
+    url: "https://www.dpdict.net/"
+updated: 2026-10-15
+---
+
+**Định nghĩa.** *Kamma* nghĩa đen là "hành động". Đức Phật định nghĩa cốt lõi là **sự cố ý** (*cetanā*): "Này các Tỷ-kheo, Ta nói ý muốn (tư/cetanā) là nghiệp" (AN 6.63). Nghiệp biểu hiện qua **ba cửa**: thân, khẩu, ý.
+
+**Vai trò trong MN135.** Nghiệp giải thích vì sao chúng sinh khác nhau — "[chúng sinh là chủ nhân của nghiệp](/tra-cuu/kammassaka)". Đây là **đạo đức nhân quả có tính giáo dục**, không phải định mệnh: ta chuyển hóa đời mình bằng cách chọn nghiệp lành.
+
+**Đối chiếu ngôn ngữ.** Pāḷi *kamma* · Sanskrit **karma** (कर्म) · Hán **業** (nghiệp) · English *action / deed / kamma*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn135), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

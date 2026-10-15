@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PostCard from '../../../components/PostCard.astro';
-import { categories, categoryName } from '../../../config';
+import { categories, categoryName, subcategories } from '../../../config';
 import { getCollection } from 'astro:content';
 
 export async function getStaticPaths() {
@@ -23,6 +23,12 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
       <a href="/blog">Tất cả</a>
       {categories.map((c) => <a href={`/blog/category/${c.slug}/`} class={c.slug === cat.slug ? 'active' : ''}>{c.name}</a>)}
     </div>
+    {subcategories[cat.slug] && (
+      <div class="filter" style="margin-top:-6px">
+        <span class="sub" style="align-self:center">Mục con:</span>
+        {subcategories[cat.slug].map((s) => <a href={`/blog/subcategory/${s.slug}/`}>{s.name}</a>)}
+      </div>
+    )}
     {posts.length > 0 ? (
       <div class="post-cards">{posts.map((post) => <PostCard post={post} />)}</div>
     ) : (

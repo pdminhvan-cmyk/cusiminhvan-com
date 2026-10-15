@@ -1,0 +1,23 @@
+---
+term: "A-la-hán (arahant / khīṇāsava)"
+type: thuat-ngu
+summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
+posts:
+  - slug: "mn1-kinh-phap-mon-can-ban"
+    title: "MN1 — Kinh Pháp Môn Căn Bản"
+related:
+  - label: "MN1 — Pāḷi"
+    url: "https://suttacentral.net/mn1/pli/ms"
+  - label: "Digital Pāḷi Dictionary: arahant"
+    url: "https://www.dpdict.net/"
+updated: 2026-10-15
+---
+
+**Định nghĩa.** *Arahant* — "bậc xứng đáng", đã đoạn tận lậu hoặc (*khīṇāsava*), việc nên làm đã làm, không còn tái sinh.
+
+**Đối chiếu ngôn ngữ.** Pāḷi *arahant / khīṇāsava* · Sanskrit **arhat** (अर्हत्) · Hán **阿羅漢 / 漏盡** · English *arahant / one with taints destroyed*.
+
+**Trong MN1.** Hạng thứ ba: thắng tri mà **không** [nghĩ tưởng](/tra-cuu/mannana), vì tham–sân–si đã dứt.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn1) (Pāḷi + các bản dịch), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

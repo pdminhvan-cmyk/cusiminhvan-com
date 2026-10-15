@@ -1,0 +1,23 @@
+---
+term: "Tứ đại (địa – thủy – hỏa – phong)"
+type: thuat-ngu
+summary: "Bốn yếu tố lớn của sắc pháp: đất, nước, lửa, gió."
+posts:
+  - slug: "mn1-kinh-phap-mon-can-ban"
+    title: "MN1 — Kinh Pháp Môn Căn Bản"
+related:
+  - label: "MN1 — Pāḷi"
+    url: "https://suttacentral.net/mn1/pli/ms"
+  - label: "MN28 — Đại kinh Dụ dấu chân voi (giảng rộng tứ đại)"
+    url: "https://suttacentral.net/mn28/en/sujato"
+updated: 2026-10-15
+---
+
+**Định nghĩa.** Bốn *mahābhūta* — yếu tố lớn cấu thành sắc: **địa** (cứng/chiếm chỗ), **thủy** (kết dính), **hỏa** (nhiệt), **phong** (chuyển động).
+
+**Đối chiếu ngôn ngữ.** Pāḷi *paṭhavī · āpo · tejo · vāyo* · Sanskrit *pṛthivī · ap · tejas · vāyu* · Hán **地 · 水 · 火 · 風** · English *earth, water, fire, air*.
+
+**Trong MN1.** Là nhóm đối tượng **đầu tiên** trong 24 nền tảng của sự nghĩ tưởng.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn1) (Pāḷi + các bản dịch), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
