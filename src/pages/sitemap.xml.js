@@ -3,18 +3,31 @@ import { site, categories } from '../config';
 
 export async function GET() {
   const posts = await getCollection('blog', ({ data }) => !data.draft);
-  const staticPaths = ['', 'blog', 'kinh-sach', 'phap-am', 'thuat-ngu', 'gioi-thieu', 'tim-kiem'];
+  let refs = [];
+  try { refs = await getCollection('reference'); } catch { refs = []; }
+  const staticPaths = ['', 'blog', 'kinh-sach', 'phap-am', 'thuat-ngu', 'gioi-thieu', 'tim-kiem', 'tra-cuu'];
   const urls = [];
+  const now = new Date().toISOString();
 
   for (const p of staticPaths) {
-    urls.push({ loc: `${site.url}/${p}${p ? '/' : ''}`, priority: p === '' ? '1.0' : '0.7', lastmod: new Date().toISOString() });
+    urls.push({ loc: `${site.url}/${p}${p ? '/' : ''}`, priority: p === '' ? '1.0' : '0.7', lastmod: now });
   }
   for (const c of categories) {
-    urls.push({ loc: `${site.url}/blog/category/${c.slug}/`, priority: '0.6', lastmod: new Date().toISOString() });
+    urls.push({ loc: `${site.url}/blog/category/${c.slug}/`, priority: '0.6', lastmod: now });
+  }
+  // subcategories (suy ra tu bai viet)
+  const subs = [...new Set(posts.map((p) => p.data.subcategory).filter(Boolean))];
+  for (const s of subs) {
+    urls.push({ loc: `${site.url}/blog/subcategory/${s}/`, priority: '0.6', lastmod: now });
   }
   for (const post of posts) {
     const lm = (post.data.updatedDate ?? post.data.pubDate);
     urls.push({ loc: `${site.url}/blog/${post.slug}/`, priority: '0.8', lastmod: new Date(lm).toISOString() });
+  }
+  // trang tra cuu (reference)
+  for (const r of refs) {
+    const lm = r.data.updated ? new Date(r.data.updated).toISOString() : now;
+    urls.push({ loc: `${site.url}/tra-cuu/${r.slug}/`, priority: '0.5', lastmod: lm });
   }
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
