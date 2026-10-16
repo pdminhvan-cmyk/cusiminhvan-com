@@ -1,7 +1,7 @@
 ---
 title: "MA170 — Kinh Anh Vũ (Trung A-hàm 170, tương đương MN135)"
 description: "Bản Hán tạng của Tiểu Kinh Nghiệp Phân Biệt: Trung A-hàm 170 (鸚鵡經). Thanh niên Anh Vũ Ma-nạp (Subha) hỏi vì sao chúng sanh sai khác; Đức Phật dạy chúng sanh do tự hành nghiệp mà có cao thấp. Trích nguyên văn chữ Hán + bản dịch Tuệ Sỹ, đối chiếu bản Pāḷi MN135."
-pubDate: 2026-10-15T04:00:00+07:00
+pubDate: 2026-10-15T04:00:00-05:00
 category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma170", "anh vũ kinh", "nghiệp", "nghiệp phân biệt", "hán tạng"]

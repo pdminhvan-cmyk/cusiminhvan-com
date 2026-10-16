@@ -1,7 +1,7 @@
 ---
 title: "Lời dạy cô đọng của chư Phật (Pháp Cú 183)"
 description: "Bài kệ Pháp Cú 183 — tóm tắt toàn bộ lời dạy của chư Phật trong bốn câu: không làm điều ác, làm các hạnh lành, giữ tâm ý trong sạch. Trích nguyên văn Việt – Hán – Pāḷi, dẫn nguồn SuttaCentral."
-pubDate: 2026-10-15T02:00:00+07:00
+pubDate: 2026-10-15T02:00:00-05:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"
 tags: ["pháp cú", "dhammapada", "lời phật dạy", "chư ác mạc tác"]

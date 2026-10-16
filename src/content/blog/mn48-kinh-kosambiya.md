@@ -1,7 +1,7 @@
 ---
 title: "MN48 — Kinh Kosambiya (Kosambiya Sutta)"
 description: "Tăng chúng Kosambī cãi vã, đả thương nhau bằng 'binh khí miệng lưỡi'. Đức Phật dạy sáu pháp khả niệm đưa đến hòa hợp — trong đó chánh kiến của bậc Thánh là chóp mái giữ cả ngôi nhà — rồi nêu bảy trí của vị Thánh đệ tử thành tựu kiến, đủ bảy chi là chứng quả Dự lưu."
-pubDate: 2026-10-16T06:30:00+07:00
+pubDate: 2026-10-16T06:30:00-05:00
 updatedDate: 2026-10-16T20:30:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"

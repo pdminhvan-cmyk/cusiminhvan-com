@@ -1,7 +1,7 @@
 ---
 title: "MN1 — Kinh Pháp Môn Căn Bản (Mūlapariyāya Sutta)"
 description: "Bài kinh mở đầu Trung Bộ: gốc rễ của mọi pháp nằm ở cách tâm 'tưởng tri' và 'nghĩ tưởng' (maññanā) về vạn vật. 24 đối tượng qua tám cách nhìn của bốn hạng người — phàm phu, hữu học, A-la-hán, Như Lai. Trích nguyên văn Pāḷi và bản dịch HT. Thích Minh Châu, dẫn nguồn SuttaCentral."
-pubDate: 2026-10-15T02:30:00+07:00
+pubDate: 2026-10-15T02:30:00-05:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mūlapariyāya", "mn1", "pháp môn căn bản", "maññanā", "địa đại"]

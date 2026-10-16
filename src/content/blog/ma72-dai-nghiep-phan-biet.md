@@ -1,7 +1,7 @@
 ---
 title: "MA72 — Kinh Trường Thọ Vương Bổn Khởi (Trung A-hàm 72, tương đương MN128)"
 description: "Nhân Tăng chúng Câu-xá-di cãi vã, Đức Phật kể truyện vua Trường Thọ và Trường Sanh đồng tử — bài học 'chớ khởi oán kết, hãy hành nhân từ'. Rồi Ngài đến rừng với ba Tôn giả sống hòa hợp 'như nước với sữa', và dạy về các tai hoạn của tâm làm ánh sáng trong thiền biến mất. Trích nguyên văn Hán (Taishō) + bản dịch Tuệ Sỹ. Bản song tạng của MN128."
-pubDate: 2026-10-16T07:30:00+07:00
+pubDate: 2026-10-16T07:30:00-05:00
 updatedDate: 2026-10-16T22:30:00+07:00
 category: "kinh-dien"
 subcategory: "trung-a-ham"

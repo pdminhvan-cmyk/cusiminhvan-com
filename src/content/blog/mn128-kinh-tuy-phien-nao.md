@@ -1,7 +1,7 @@
 ---
 title: "MN128 — Kinh Tùy Phiền Não (Upakkilesa Sutta)"
 description: "Tăng chúng Kosambī cãi vã không dứt, Đức Phật ba lần can gián không được, lặng lẽ ra đi. Ngài đến vườn Nai Pācīnavaṃsa nơi ba Tôn giả sống hòa hợp 'như nước với sữa', rồi kể lại chính mình trước khi thành đạo: mười một tùy phiền não của tâm làm 'hào quang' và sắc pháp trong thiền biến mất, và cách đoạn trừ từng cái một. Trích Pāḷi + bản dịch HT. Thích Minh Châu."
-pubDate: 2026-10-16T06:10:00+07:00
+pubDate: 2026-10-16T06:10:00-05:00
 updatedDate: 2026-10-16T21:40:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"

@@ -1,7 +1,7 @@
 ---
 title: "MN135 — Tiểu Kinh Nghiệp Phân Biệt (Cūḷakammavibhaṅga Sutta)"
 description: "Vì sao chúng sinh khác nhau — kẻ đoản thọ người trường thọ, kẻ bệnh người khỏe, kẻ nghèo người giàu? Đức Phật dạy: chúng sinh là chủ nhân của nghiệp. Bảy cặp nghiệp và quả. Trích Pāḷi + bản dịch HT. Thích Minh Châu, đối chiếu Hán tạng (Trung A-hàm 170)."
-pubDate: 2026-10-15T03:30:00+07:00
+pubDate: 2026-10-15T03:30:00-05:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn135", "nghiệp", "kamma", "nghiệp phân biệt", "cūḷakammavibhaṅga"]
