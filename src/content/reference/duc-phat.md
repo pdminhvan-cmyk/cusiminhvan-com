@@ -3,6 +3,8 @@ term: "Đức Phật (Thế Tôn · Gotama)"
 type: nhan-vat
 summary: "Bậc Chánh Đẳng Giác, người thuyết MN1 tại Ukkaṭṭhā."
 posts:
+  - slug: "khai-luan-y-nghia-tang-doan"
+    title: "Ý nghĩa của sự thành lập Tăng đoàn xưa và nay"
   - slug: "khai-luan-xuat-gia-den-thanh-dao"
     title: "Từ xuất gia đến thành đạo: bài học cho người cư sĩ"
   - slug: "ma106-kinh-tuong"

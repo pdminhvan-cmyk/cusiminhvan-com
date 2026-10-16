@@ -1,0 +1,29 @@
+---
+term: "Tăng-già (Saṅgha) — Tăng đoàn"
+type: thuat-ngu
+summary: "Đoàn thể đệ tử xuất gia của Đức Phật, ngôi thứ ba trong Tam bảo; bản chất là thanh tịnh và hòa hợp."
+posts:
+  - slug: "khai-luan-y-nghia-tang-doan"
+    title: "Ý nghĩa của sự thành lập Tăng đoàn xưa và nay"
+related:
+  - label: "SN 4.5 — Lời sai 60 vị A-la-hán đi hoằng pháp"
+    url: "https://suttacentral.net/sn4.5/vi/minh_chau"
+  - label: "SN 11.3 — Niệm Tăng (phước điền vô thượng)"
+    url: "https://suttacentral.net/sn11.3/vi/minh_chau"
+  - label: "Digital Pāḷi Dictionary: saṅgha"
+    url: "https://www.dpdict.net/"
+  - label: "Ý nghĩa thành lập Tăng đoàn xưa và nay"
+    url: "/blog/khai-luan-y-nghia-tang-doan/"
+updated: 2026-10-15
+---
+
+**Định nghĩa.** *Saṅgha* nghĩa đen là "tập hợp, đoàn thể". Trong kinh, *sāvakasaṅgha* là "chúng đệ tử Thế Tôn" — theo nghĩa cao nhất là bốn đôi tám bậc Thánh (từ Dự lưu đến A-la-hán); theo nghĩa thông thường là đoàn thể Tỷ-kheo, Tỷ-kheo-ni sống theo giới luật. Một số sách giáo khoa Việt Nam (như *Khái luận về Phật học*) nói rộng là Tăng đoàn "gồm 4 chúng", kể cả nam nữ cư sĩ.
+
+**Ra đời.** Năm vị đầu tiên là nhóm [Kiều-trần-như](/tra-cuu/kieu-tran-nhu/) ở vườn Lộc Uyển; cùng với Yasa và bạn hữu, Tăng đoàn có 60 vị [A-la-hán](/tra-cuu/a-la-han/) và được sai đi hoằng pháp "vì hạnh phúc cho quần chúng" (SN 4.5). Ni đoàn được thành lập về sau với bà Mahāpajāpatī Gotamī.
+
+**Đặc điểm.** Không phân biệt giai cấp, giới tính; không có giáo quyền; sinh hoạt bằng bố-tát, an cư, tự tứ; sống theo [lục hòa](/tra-cuu/luc-hoa/). Là ngôi Tăng bảo trong [Tam bảo](/tra-cuu/tam-bao/) và là "vô thượng phước điền ở trên đời" (SN 11.3).
+
+**Đối chiếu ngôn ngữ.** Pāḷi *saṅgha* · Sanskrit **saṃgha** · Hán **僧伽 / 僧** (Tăng-già, Tăng) · English *Sangha, the monastic community*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + các bản dịch), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

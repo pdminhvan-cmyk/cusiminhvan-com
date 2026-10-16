@@ -1,0 +1,25 @@
+---
+term: "Tam bảo (Phật – Pháp – Tăng)"
+type: thuat-ngu
+summary: "Ba ngôi báu mà người Phật tử quy y: Đức Phật, Chánh pháp và Tăng đoàn."
+posts:
+  - slug: "khai-luan-y-nghia-tang-doan"
+    title: "Ý nghĩa của sự thành lập Tăng đoàn xưa và nay"
+related:
+  - label: "SN 11.3 — Kinh Ngọn cờ (niệm Phật, Pháp, Tăng)"
+    url: "https://suttacentral.net/sn11.3/vi/minh_chau"
+  - label: "Ý nghĩa thành lập Tăng đoàn xưa và nay"
+    url: "/blog/khai-luan-y-nghia-tang-doan/"
+updated: 2026-10-15
+---
+
+**Định nghĩa.** *Tiratana* — ba ngôi báu: [Đức Phật](/tra-cuu/duc-phat/) (Phật bảo), giáo pháp (Pháp bảo) và [Tăng-già](/tra-cuu/tang-gia/) (Tăng bảo). Quy y Tam bảo là bước đầu tiên làm Phật tử.
+
+**Khởi điểm lịch sử.** Khi năm vị Tỷ-kheo do [Kiều-trần-như](/tra-cuu/kieu-tran-nhu/) đứng đầu chứng ngộ ở vườn Lộc Uyển, "trong thế gian mới có đủ ba ngôi báu: Phật là Phật bảo, Pháp Tứ đế là Pháp bảo, năm vị Tỷ-kheo […] là Tăng bảo" (HT. Thích Thiện Siêu, *Đức Phật Thích-ca đã xuất hiện như thế*, tr. 225). Cha mẹ của Yasa là những cư sĩ đầu tiên quy y Tam bảo.
+
+**Trong kinh.** SN 11.3 dạy niệm Phật, niệm Pháp, niệm Tăng để vượt qua sợ hãi; Tăng được tán thán là "vô thượng phước điền ở trên đời".
+
+**Đối chiếu ngôn ngữ.** Pāḷi *tiratana / ratanattaya* · Sanskrit **triratna** · Hán **三寶** · English *Triple Gem*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + các bản dịch), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
