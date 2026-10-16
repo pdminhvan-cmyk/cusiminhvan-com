@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn48", "kosambiya", "hòa hợp", "tăng đoàn", "sáu pháp khả niệm", "lục hòa", "chánh kiến", "dự lưu"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn48-kosambiya-hero.webp"
+heroImage: "/images/posts/mn48-kosambiya-hero-v2.webp"
 heroAlt: "Kinh Kosambiya — sáu pháp khả niệm, chánh kiến là chóp mái của ngôi nhà"
 source: "SuttaCentral — MN 48 (Kosambiya Sutta)"
 draft: false
