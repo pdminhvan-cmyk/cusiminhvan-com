@@ -1,244 +1,206 @@
 ---
-title: "MN48 — Kinh Kosambiya (Kinh Kiều-thưởng-di)"
-description: "Tăng chúng Kosambī tranh cãi, Đức Phật dạy sáu pháp hòa kính để hòa hợp trong Tăng đoàn, có chân chính kiến làm nắm chính, và bảy chi của bậc vào dòng nhân lọc khổ đau."
+title: "MN48 — Kinh Kosambiya (Kosambiya Sutta)"
+description: "Tăng chúng Kosambī cãi vã, đả thương nhau bằng 'binh khí miệng lưỡi'. Đức Phật dạy sáu pháp khả niệm đưa đến hòa hợp — trong đó chánh kiến của bậc Thánh là chóp mái giữ cả ngôi nhà — rồi nêu bảy trí của vị Thánh đệ tử thành tựu kiến, đủ bảy chi là chứng quả Dự lưu."
 pubDate: 2026-10-16T06:30:00+07:00
+updatedDate: 2026-10-16T20:30:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
-tags: ["trung bộ", "mn48", "kosambiya", "hòa hợp", "tăng đoàn", "sáu pháp hòa kính", "bảy chi", "chân chính kiến"]
+tags: ["trung bộ", "mn48", "kosambiya", "hòa hợp", "tăng đoàn", "sáu pháp khả niệm", "lục hòa", "chánh kiến", "dự lưu"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn48-hero.webp"
-heroAlt: "Kinh Kosambiya — sáu pháp hòa kính cho Tăng đoàn"
+heroImage: "/images/posts/mn48-kosambiya-hero.webp"
+heroAlt: "Kinh Kosambiya — sáu pháp khả niệm, chánh kiến là chóp mái của ngôi nhà"
 source: "SuttaCentral — MN 48 (Kosambiya Sutta)"
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Lúc bấy giờ các Tỷ-kheo ở Kosambī sống tranh cãi, luận tranh, đấu tranh nhau, đả thương nhau bằng "những binh khí miệng lưỡi" không tự thông cảm hay hòa giải. Đức Phật dạy **sáu pháp hòa kính** — từ thân khẩu ý từ, chia sẻ tài vật, tuân giữ giới luật, đến **chân chính kiến** (noble right view) — là nắm chính, như mái nhọn giằng giữ toàn bộ căn nhà. Kinh sau cùng thuyết bảy **chi**[^1] của vị Thánh đệ tử: tuệ sáng suốt loại bỏ phiền não, an lạc từ tập luyện, vị trí thuyết độc nhất, bản tánh lợi thập, sức mạnh chuyên chú, sức mạnh lĩnh hội — dẫn đến chứng đắc quả Dự Lưu.
+> **Tóm tắt nhanh:** Ở [Kosambī](/tra-cuu/kosambi/), các Tỷ-kheo chia phe cãi vã, "đả thương nhau bằng binh khí miệng lưỡi", không ai thuyết phục được ai, không ai chịu hòa giải. [Đức Phật](/tra-cuu/duc-phat/) cho gọi họ đến, hỏi một câu: lúc tranh cãi, các ông có giữ được thân, khẩu, ý từ hòa với nhau không? — Không. Ngài quở họ là "kẻ rồ dại" vì việc ấy chỉ đem lại khổ lâu dài, rồi dạy **sáu pháp khả niệm** (*sāraṇīya dhamma*, thường gọi là [lục hòa](/tra-cuu/luc-hoa/)): thân, khẩu, ý từ hòa; chia sẻ lợi dưỡng; đồng giới; đồng kiến. Trong sáu pháp, **chánh kiến cao thượng đưa đến diệt khổ là tối thượng**, như **chóp mái** gom giữ cả ngôi nhà. Phần sau kinh nêu **bảy trí** mà vị Thánh đệ tử tự kiểm và tự biết nơi mình; ai đủ bảy chi ấy là đã thành tựu **quả Dự lưu**.
 
 ## Bối cảnh
 
-Thời đó, Đức Phật trú tại thành [Kosambī](/tra-cuu/kosambiya/), tại tịnh xá Ghosita. Thành Kosambī nằm ở miền Tây thượng Ấn, quê hương của [Đức Phật](/tra-cuu/duc-phat/). Vào giai đoạn này của tăng chúng, các Tỷ-kheo ở đây sống trong tranh cãi và xung đột — **"bhaṇḍana" (bản tranh cãi)** và **"kalaha" (tranh luận)**. Cách họ "đả thương nhau bằng những binh khí miệng lưỡi" (*mukhasattīhi vitudantā*, từ *mudha* = miệng, *satti* = binh khí) phản ánh rằng tranh cãi là sự kiện tổn hại tâm trí, không phải chỉ xung đột cơ thể.
+Kinh được nói tại [Kosambī](/tra-cuu/kosambi/), trong tịnh xá Ghosita (Ghositārāma). Chú giải kể nguồn gốc vụ tranh chấp: hai vị Tỷ-kheo cùng ở một trú xứ — một vị thông Kinh, một vị thông Luật. Vị thông Kinh dùng nhà vệ sinh xong để lại chút nước trong ca. Vị thông Luật bảo đó là phạm lỗi, rồi lại nói nếu không cố ý thì không phạm; sau đó vị thông Luật lại nói với đệ tử rằng vị kia phạm lỗi mà không biết. Hai nhóm đệ tử đem lời nhau đi truyền, gọi nhau là "người nói dối", và từ chuyện nhỏ ấy cả [Tăng chúng](/tra-cuu/tang-gia/) Kosambī chia làm hai phe (theo Chú giải, Papañcasūdanī, tr. 910).
 
-## Tranh cãi ở Kosambī — Tăng chúng bất hòa
+*Lưu ý: đoạn trên là lời Chú giải, không phải lời kinh. Chánh tạng MN48 chỉ ghi các Tỷ-kheo gây gổ, cãi vã, tranh luận, không nói nguyên nhân.*
 
-<div class="kinh"><div class="kinh-head">Tăng chúng Kosambī sống bất hòa — MN48</div><div class="kinh-body">
-<p class="pali">Tena kho pana samayena kosambiyaṁ bhikkhū bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṁ mukhasattīhi vitudantā viharanti. Te na ceva aññamaññaṁ saññāpenti na ca saññattiṁ upenti, na ca aññamaññaṁ nijjhāpenti, na ca nijjhattiṁ upenti.</p>
-<p class="viet">Lúc bấy giờ, các Tỷ-kheo ở Kosambi sống cạnh tranh, luận tranh, đấu tranh nhau, đả thương nhau bằng những binh khí miệng lưỡi. Họ không tự thông cảm nhau, không chấp nhận thông cảm; họ không tự hòa giải nhau, không chấp nhận hòa giải.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48/pli/ms</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
+## Tranh cãi ở Kosambī
+
+<div class="kinh"><div class="kinh-head">Tăng chúng Kosambī bất hòa — MN48 §1–2</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā kosambiyaṁ viharati ghositārāme. Tena kho pana samayena kosambiyaṁ bhikkhū bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṁ mukhasattīhi vitudantā viharanti. Te na ceva aññamaññaṁ saññāpenti na ca saññattiṁ upenti, na ca aññamaññaṁ nijjhāpenti, na ca nijjhattiṁ upenti.</p>
+<p class="viet">Một thời Thế Tôn ở Kosambi , tại tịnh xá Ghosita. Lúc bấy giờ, các Tỷ-kheo ở Kosambi sống cạnh tranh, luận tranh, đấu tranh nhau, đả thương nhau bằng những binh khí miệng lưỡi. Họ không tự thông cảm nhau, không chấp nhận thông cảm; họ không tự hòa giải, không chấp nhận hòa giải.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:1.1–2.2</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
 </div></div>
 
-Một Tỷ-kheo lên báo cáo. Đức Phật gọi các vị đến, rồi hỏi: **"Có đúng sự thật chăng, các Ông sống cạnh tranh, luận tranh, đấu tranh, đả thương nhau?"** Các vị thừa nhận. Đức Phật hỏi tiếp: **"Trong khi các Ông tranh cãi như vậy, có an trú từ (thân khẩu ý từ) đối với các vị đồng phạm hạnh không?"** — **Câu trả lời là không.**
+Kinh tả trận cãi vã bằng một chuỗi chữ dồn dập: *bhaṇḍana* (gây gổ), *kalaha* (cãi vã), *vivāda* (tranh luận), và hình ảnh *mukhasatti* — "giáo mác nơi miệng", tức lời nói làm tổn thương như vũ khí. Điểm nặng nhất là câu sau: họ **không thuyết phục được nhau và cũng không chịu để ai thuyết phục**, không làm nhau nguôi và cũng không chịu nguôi. Cuộc tranh cãi đã đóng kín mọi lối ra.
 
-Rồi Đức Phật nói: *"Như vậy, này các kẻ mê mờ kia, do biết gì, do thấy gì, các Ông sống cạnh tranh, luận tranh, đấu tranh, đả thương nhau bằng những binh khí miệng lưỡi? Như vậy, các Ông sẽ phải chịu bất hạnh, đau khổ trong một thời gian dài."*
+Một vị Tỷ-kheo đến đảnh lễ và trình lên Đức Phật đúng như vậy. Theo Chú giải, vị này đi báo không vì muốn lấy lòng hay muốn chia rẽ, mà vì mong cho Tăng hòa hợp, biết rằng ngoài Đức Phật không ai dàn xếp được.
 
-Câu nói này **không chỉ trách cộc** — mà là **thức tỉnh**. Những vị này không nhìn thấy hậu quả. Họ là *"moghapurisā"* — những kẻ mê mờ, những người bỏ lỡ điều quý báu (từ *mogha* = vô ích, hao phí).
-
-## Sáu pháp hòa kính (Sāraṇīyā Dhammā)
-
-<div class="kinh"><div class="kinh-head">Sáu pháp hòa kính — MN48</div><div class="kinh-body">
-<p class="pali">Chayime, bhikkhave, dhammā sāraṇīyā piyakaraṇā garukaraṇā saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṁvattanti.</p>
-<p class="viet">Này các Tỷ-kheo, có sáu pháp này cần phải ghi nhớ, tạo thành tương ái, tạo thành tương kính, đưa đến hòa đồng, đưa đến vô tranh luận, hòa hợp, nhất trí.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:6.2</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
+<div class="kinh"><div class="kinh-head">Một Tỷ-kheo bạch Phật — MN48 §3</div><div class="kinh-body">
+<p class="pali">Atha kho aññataro bhikkhu yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho so bhikkhu bhagavantaṁ etadavoca: “idha, bhante, kosambiyaṁ bhikkhū bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṁ mukhasattīhi vitudantā viharanti, te na ceva aññamaññaṁ saññāpenti, na ca saññattiṁ upenti, na ca aññamaññaṁ nijjhāpenti, na ca nijjhattiṁ upentī”ti.</p>
+<p class="viet">Rồi một Tỷ-kheo đến chỗ Thế Tôn ở, sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Sau khi ngồi xuống một bên. Tỷ-kheo ấy bạch Thế Tôn […] —Ở đây, bạch Thế Tôn, các Tỷ-kheo ở Kosambi sống cạnh tranh, luận tranh, đấu tranh nhau, đả thương nhau bằng những binh khí miệng lưỡi. Họ không tự thông cảm nhau, không chấp nhận thông cảm; họ không tự hòa giải nhau, không chấp nhận hòa giải.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:3.1–3.2</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
 </div></div>
 
-Thay vì kỷ luật từng cái một, Đức Phật thuyết **sáu pháp** (*sāraṇīyā dhammā*, từ *sāraṇ* = ghi nhớ/chăm sóc). Mỗi pháp đều là một hành động **chủ động** tạo lòng tin, kính trọng, hòa hợp, và thống nhất.
+Đức Phật không xét ai đúng ai sai trong chuyện chiếc ca nước. Ngài sai một vị Tỷ-kheo đi gọi: "Bậc Đạo Sư cho gọi các Tôn giả". Khi họ đến, Ngài hỏi thẳng để họ tự xác nhận sự việc.
 
-### 1. An trú từ thân hành
-
-<div class="kinh"><div class="kinh-head">Từ thân — MN48</div><div class="kinh-body">
-<p class="pali">Idha, bhikkhave, bhikkhuno mettaṁ kāyakammaṁ paccupaṭṭhitaṁ hoti sabrahmacārīsu āvi ceva raho ca.</p>
-<p class="viet">Ở đây, này các Tỷ-kheo, Tỷ-kheo an trú từ thân hành đối với các vị đồng phạm hạnh cả trước mặt lẫn sau lưng.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:6.4–6.5</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
+<div class="kinh"><div class="kinh-head">Đức Phật cho gọi và hỏi thẳng — MN48 §4</div><div class="kinh-body">
+<p class="pali">Atha kho bhagavā aññataraṁ bhikkhuṁ āmantesi: “ehi tvaṁ, bhikkhu, mama vacanena te bhikkhū āmantehi: ‘satthā vo āyasmante āmantetī’”ti. […] “saccaṁ kira tumhe, bhikkhave, bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṁ mukhasattīhi vitudantā viharatha, te na ceva aññamaññaṁ saññāpetha, na ca saññattiṁ upetha, na ca aññamaññaṁ nijjhāpetha, na ca nijjhattiṁ upethā”ti? “Evaṁ, bhante”.</p>
+<p class="viet">Rồi Thế Tôn cho gọi một Tỷ-kheo và bảo như sau […] —Này các Tỷ-kheo, hãy đi, và nhân danh Ta, bảo các Tỷ-kheo ấy như sau: “Bậc Ðạo Sư cho gọi chư Tôn giả”. […] —Này các Tỷ-kheo, có đúng sự thật chăng, các Ông sống cạnh tranh, luận tranh, đấu tranh, đả thương nhau bằng những binh khí miệng lưỡi. Và các Ông không tự thông cảm nhau, không chấp nhận thông cảm, không tự hòa giải nhau, không chấp nhận hòa giải? […] —Bạch Thế Tôn, có vậy.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:4.1–4.9</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
 </div></div>
 
-**Mettā kāyakamma** — từ không chỉ là cảm xúc, mà là **hành động thân thể**. Bộ mặt, cử chỉ, sự chú ý về thân—tất cả phải tỏ ra từ, cả **trước mặt** (*āvi*) lẫn **sau lưng** (*raho*). Điều này có nghĩa là không nhìn thường ai khi không có mặt.
+## "Do biết gì, do thấy gì?"
 
-### 2. An trú từ khẩu hành
+Câu hỏi then chốt của Đức Phật không bàn chuyện Luật mà quay về chính tâm người đang cãi: trong lúc tranh cãi, các ông có giữ được **thân hành từ, khẩu hành từ, ý hành từ** đối với các vị đồng phạm hạnh, cả trước mặt lẫn sau lưng không? Họ thừa nhận là không. Đức Phật bèn gọi họ là *moghapurisa* ("kẻ rồ dại", người để đời tu thành vô ích) và hỏi lại: vậy các ông biết gì, thấy gì mà cãi nhau như thế? Lối sống ấy sẽ đem lại bất lợi và khổ đau lâu dài cho chính họ.
 
-<div class="kinh"><div class="kinh-head">Từ khẩu — MN48</div><div class="kinh-body">
-<p class="pali">Puna caparaṁ, bhikkhave, bhikkhuno mettaṁ vacīkammaṁ paccupaṭṭhitaṁ hoti sabrahmacārīsu āvi ceva raho ca.</p>
-<p class="viet">Lại nữa, này các Tỷ-kheo, Tỷ-kheo an trú từ khẩu hành đối với các vị đồng phạm hạnh cả trước mặt lẫn sau lưng.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:6.6–6.7</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
+<div class="kinh"><div class="kinh-head">“Do biết gì, do thấy gì?” — MN48 §5</div><div class="kinh-body">
+<p class="pali">“Taṁ kiṁ maññatha, bhikkhave, yasmiṁ tumhe samaye bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṁ mukhasattīhi vitudantā viharatha, api nu tumhākaṁ tasmiṁ samaye mettaṁ kāyakammaṁ paccupaṭṭhitaṁ hoti sabrahmacārīsu āvi ceva raho ca, mettaṁ vacīkammaṁ …pe… mettaṁ manokammaṁ paccupaṭṭhitaṁ hoti sabrahmacārīsu āvi ceva raho cā”ti? “No hetaṁ, bhante”. “Iti kira, bhikkhave, yasmiṁ tumhe samaye bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṁ mukhasattīhi vitudantā viharatha, neva tumhākaṁ tasmiṁ samaye mettaṁ kāyakammaṁ paccupaṭṭhitaṁ hoti sabrahmacārīsu āvi ceva raho ca, na mettaṁ vacīkammaṁ …pe… na mettaṁ manokammaṁ paccupaṭṭhitaṁ hoti sabrahmacārīsu āvi ceva raho ca. Atha kiñcarahi tumhe, moghapurisā, kiṁ jānantā kiṁ passantā bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṁ mukhasattīhi vitudantā viharatha, te na ceva aññamaññaṁ saññāpetha, na ca saññattiṁ upetha, na ca aññamaññaṁ nijjhāpetha, na ca nijjhattiṁ upetha? Tañhi tumhākaṁ, moghapurisā, bhavissati dīgharattaṁ ahitāya dukkhāyā”ti.</p>
+<p class="viet">—Này các Tỷ-kheo, các ông nghĩ thế nào? Trong khi các Ông sống cạnh tranh, luận tranh, đấu tranh, đả thương nhau bằng binh khí miệng lưỡi; trong khi ấy các Ông có an trú từ thân hành đối với các vị đồng phạm hạnh cả trước mặt lẫn sau lưng không, các Ông có an trú từ khẩu hành đối với các vị đồng phạm hạnh cả trước mặt lẫn sau lưng không, các Ông có an trú từ ý hành đối với các vị đồng phạm hạnh cả trước mặt lẫn sau lưng không? —Bạch Thế Tôn, không. […] —Như vậy, này các Tỷ-kheo, các Ông đã chấp nhận rằng, trong khi các Ông sống cạnh tranh, luận tranh, đấu tranh, đả thương nhau bằng binh khí miệng lưỡi, trong khi ấy, không có an trú từ thân hành đối với các vị đồng phạm hạnh cả trước mặt lẫn sau lưng, không có an trú từ khẩu hành đối với các vị đồng phạm hạnh cả trước mặt lẫn sau lưng, không có an trú từ ý hành đối với các vị đồng phạm hạnh cả trước mặt lẫn sau lưng. Như vậy, này các kẻ mê mờ kia, do biết gì, do thấy gì, các Ông sống cạnh tranh, luận tranh, đấu tranh, đả thương nhau với những binh khí miệng lưỡi; và các Ông không tự thông cảm nhau, không chấp nhận thông cảm, không tự hòa giải nhau, không chấp nhận hòa giải. Như vậy, này các kẻ mê mờ kia, các Ông sẽ phải chịu bất hạnh, đau khổ trong một thời gian dài.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:5.1–5.6</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
 </div></div>
 
-**Mettā vacīkamma** — từ lời nói. Lời nói từ không chỉ là từ ngữ sáng tạo, mà còn là **không nói xấu, không xôi thúc, không cải chính tội của người khác**. Điều này là chìa khóa để khắc phục "binh khí miệng lưỡi."
+## Sáu pháp khả niệm (sāraṇīya dhamma)
 
-### 3. An trú từ ý hành
+Sau lời quở, Đức Phật không giảng thêm về lỗi mà chỉ cách sống chung. *Sāraṇīya* nghĩa là "đáng được ghi nhớ" — những điều khiến người cùng tu nhớ đến nhau với lòng quý mến. Mỗi pháp đều "tạo thành tương ái, tương kính, đưa đến hòa đồng, không tranh luận, hòa hợp, nhất trí". Ba pháp đầu là **từ** biểu hiện qua thân, lời và ý, cả trước mặt lẫn sau lưng — nghĩa là không có hai bộ mặt.
 
-<div class="kinh"><div class="kinh-head">Từ ý — MN48</div><div class="kinh-body">
-<p class="pali">Puna caparaṁ, bhikkhave, bhikkhuno mettaṁ manokammaṁ paccupaṭṭhitaṁ hoti sabrahmacārīsu āvi ceva raho ca.</p>
-<p class="viet">Lại nữa, này các Tỷ-kheo, Tỷ-kheo an trú từ ý hành đối với các vị đồng phạm hạnh cả trước mặt lẫn sau lưng.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:6.8–6.9</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
+<div class="kinh"><div class="kinh-head">Sáu pháp khả niệm (1–3): từ thân, khẩu, ý — MN48 §6</div><div class="kinh-body">
+<p class="pali">Atha kho bhagavā bhikkhū āmantesi: “chayime, bhikkhave, dhammā sāraṇīyā piyakaraṇā garukaraṇā saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṁvattanti. Katame cha? Idha, bhikkhave, bhikkhuno mettaṁ kāyakammaṁ paccupaṭṭhitaṁ hoti sabrahmacārīsu āvi ceva raho ca. Ayampi dhammo sāraṇīyo piyakaraṇo garukaraṇo saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṁvattati. Puna caparaṁ, bhikkhave, bhikkhuno mettaṁ vacīkammaṁ paccupaṭṭhitaṁ hoti sabrahmacārīsu āvi ceva raho ca. Ayampi dhammo sāraṇīyo piyakaraṇo garukaraṇo saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṁvattati. Puna caparaṁ, bhikkhave, bhikkhuno mettaṁ manokammaṁ paccupaṭṭhitaṁ hoti sabrahmacārīsu āvi ceva raho ca. Ayampi dhammo sāraṇīyo piyakaraṇo garukaraṇo saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṁvattati.</p>
+<p class="viet">Rồi Thế Tôn bảo các Tỷ-kheo […] —Này các Tỷ-kheo, có sáu pháp này cần phải ghi nhớ, tạo thành tương ái, tạo thành tương kính, đưa đến hòa đồng, đưa đến vô tranh luận, hòa hợp, nhất trí. Thế nào là sáu? Ở đây, này các Tỷ-kheo, Tỷ-kheo an trú từ thân hành đối với các vị đồng phạm hạnh cả trước mặt lẫn sau lưng. Pháp này cần phải ghi nhớ, tạo thành tương ái, tạo thành tương kính, đưa đến hòa đồng, đưa đến không tranh luận, hòa hợp, nhất trí. […] Lại nữa, này các Tỷ-kheo, Tỷ-kheo an trú từ khẩu hành đối với các vị đồng phạm hạnh cả trước mặt lẫn sau lưng. Pháp này cần phải ghi nhớ, tạo thành tương ái, tạo thành tương kính, đưa đến hòa đồng, đưa đến không tranh luận, hòa hợp, nhất trí. […] Lại nữa, này các Tỷ-kheo, Tỷ-kheo an trú từ ý hành đối với các vị đồng phạm hạnh cả trước mặt lẫn sau lưng. Pháp này cần phải ghi nhớ, tạo thành tương ái, tạo thành tương kính, đưa đến hòa đồng, đưa đến không tranh luận, hòa hợp, nhất trí.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:6.1–6.9</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
 </div></div>
 
-**Mettā manokamma** — từ tâm. Tâm phải không có ác ý, ghen tị, hay ghét bỏ. Dù bạn tu không nói gì hay làm gì, nếu lòng còn chứa ganh tị hay thiện cánh, thì sự hòa hợp sẽ không bền.
+Ba pháp sau mở rộng từ tâm ra đời sống chung:
 
-### 4. Chia sẻ tài vật
+- **Chia sẻ lợi dưỡng:** những gì nhận được đúng pháp, dù chỉ là thức ăn trong bình bát, cũng không giữ riêng mà dùng chung với các vị đồng phạm hạnh có giới.
+- **Đồng giới:** sống cùng các vị đồng phạm hạnh trong những giới không sứt mẻ, không tì vết, đem lại tự do, được người trí khen, không bị chấp thủ sai lạc và đưa đến định.
+- **Đồng kiến:** sống cùng các vị đồng phạm hạnh trong cái thấy cao thượng, có khả năng dẫn ra khỏi, đưa người thực hành đến diệt tận khổ đau.
 
-<div class="kinh"><div class="kinh-head">Chia sẻ tài vật — MN48</div><div class="kinh-body">
-<p class="pali">Puna caparaṁ, bhikkhave, bhikkhu ye te lābhā dhammikā dhammaladdhā antamaso pattapariyāpannamattampi, tathārūpehi lābhehi appaṭivibhattabhogī hoti sīlavantehi sabrahmacārīhi sādhāraṇabhogī.</p>
-<p class="viet">Lại nữa, này các Tỷ-kheo, đối với các tài vật nhận được đúng pháp, hợp pháp, cho đến những tài vật thâu nhận chỉ trong bình bát, Tỷ-kheo không phải là người không san sẻ, các tài vật nhận được như vậy, phải là người san sẻ dùng chung với các vị đồng phạm hạnh có giới đức.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:6.10–6.11</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
+<div class="kinh"><div class="kinh-head">Sáu pháp khả niệm (4–6): lợi dưỡng, giới, kiến — MN48 §6</div><div class="kinh-body">
+<p class="pali">Puna caparaṁ, bhikkhave, bhikkhu ye te lābhā dhammikā dhammaladdhā antamaso pattapariyāpannamattampi, tathārūpehi lābhehi appaṭivibhattabhogī hoti sīlavantehi sabrahmacārīhi sādhāraṇabhogī. Ayampi dhammo sāraṇīyo piyakaraṇo garukaraṇo saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṁvattati. Puna caparaṁ, bhikkhave, bhikkhu yāni tāni sīlāni akhaṇḍāni acchiddāni asabalāni akammāsāni bhujissāni viññuppasatthāni aparāmaṭṭhāni samādhisaṁvattanikāni tathārūpesu sīlesu sīlasāmaññagato viharati sabrahmacārīhi āvi ceva raho ca. Ayampi dhammo sāraṇīyo piyakaraṇo garukaraṇo saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṁvattati. Puna caparaṁ, bhikkhave, bhikkhu yāyaṁ diṭṭhi ariyā niyyānikā niyyāti takkarassa sammā dukkhakkhayāya tathārūpāya diṭṭhiyā diṭṭhisāmaññagato viharati sabrahmacārīhi āvi ceva raho ca. Ayampi dhammo sāraṇīyo piyakaraṇo garukaraṇo saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṁvattati. Ime kho, bhikkhave, cha sāraṇīyā dhammā piyakaraṇā garukaraṇā saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṁvattanti.</p>
+<p class="viet">Lại nữa, này các Tỷ-kheo, đối với các tài vật nhận được đúng pháp, hợp pháp, cho đến những tài vật thâu nhận chỉ trong bình bát, Tỷ-kheo không phải là người không san sẻ, các tài vật nhận được như vậy, phải là người san sẻ dùng chung với các vị đồng phạm hạnh có giới đức. Pháp này cần phải ghi nhớ, tạo thành tương ái, tạo thành tương kính, đưa đến hòa đồng, đưa đến không tranh luận, hòa hợp, nhất trí. […] Lại nữa, này các Tỷ-kheo, đối với các giới luật không có vi phạm, không có tỳ vết, không có vẩn đục, không có uế tạp, giải thoát, được người trí tán thán, không bị chấp trước, đưa đến thiền định, Tỷ-kheo sống thành tựu trong các giới luật ấy với các vị đồng phạm hạnh cả trước mặt lẫn sau lưng. Pháp này cần phải ghi nhớ, tạo thành tương ái, tạo thành tương kính, đưa đến hòa đồng, đưa đến không tranh luận, hòa hợp, nhất trí. […] Lại nữa, này các Tỷ-kheo, đối với các tri kiến thuộc về bậc Thánh có khả năng hướng thượng, khiến người thực hành chân chánh diệt tận khổ đau, Tỷ-kheo, sống thành tựu tri kiến như vậy, cùng với các đồng phạm hạnh cả trước mặt lẫn sau lưng. Pháp này cần phải ghi nhớ, tạo thành tương ái, tạo thành tương kính, đưa đến hòa đồng, đưa đến không tranh luận, hòa hợp, nhất trí. […] Này các Tỷ-kheo, có sáu pháp này cần phải ghi nhớ, tạo thành tương ái, tạo thành tương kính, đưa đến hòa đồng, đưa đến không tranh luận, hòa hợp, nhất trí.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:6.10–6.16</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
 </div></div>
 
-Tài vật có được hợp pháp — từ **khất thực** đến **cống phẩm** — không nên giữ riêng. Chia sẻ **thậm chí cái bình bát** (*pattapariyāpanna*, từ *patta* = bình bát bhikkhuni) cho thấy không có gì đáng giữ lại. Điều này là hành động chứng minh rằng con người không phải tâm điểm trung tâm — Tăng đoàn là.
+## Chánh kiến là chóp mái
 
-### 5. Tuân giữ giới luật chung
+Trong sáu pháp, Đức Phật chỉ ra một pháp tối thượng, gom giữ và kết nối tất cả: chính **cái thấy cao thượng dẫn đến diệt khổ** (pháp thứ sáu). Ví dụ là một ngôi nhà mái nhọn: chóp mái (*kūṭa*) là chỗ cao nhất, nơi các xà kèo quy về và được giữ chặt. Từ hòa nơi thân, khẩu, ý, sự chia sẻ và giới hạnh chung đều cần được giữ lại bằng cái thấy chung về con đường thoát khổ. Thiếu điểm ấy, sự hòa hợp dễ chỉ còn là xã giao.
 
-<div class="kinh"><div class="kinh-head">Giới luật chung — MN48</div><div class="kinh-body">
-<p class="pali">Puna caparaṁ, bhikkhave, bhikkhu yāni tāni sīlāni akhaṇḍāni acchiddāni asabalāni akammāsāni bhujissāni viññuppasatthāni aparāmaṭṭhāni samādhisaṁvattanikāni tathārūpesu sīlesu sīlasāmaññagato viharati sabrahmacārīhi āvi ceva raho ca.</p>
-<p class="viet">Lại nữa, này các Tỷ-kheo, đối với các giới luật không có vi phạm, không có tỳ vết, không có vẩn đục, không có uế tạp, giải thoát, được người trí tán thán, không bị chấp trước, đưa đến thiền định, Tỷ-kheo sống thành tựu trong các giới luật ấy với các vị đồng phạm hạnh cả trước mặt lẫn sau lưng.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:6.12–6.13</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
-</div></div>
-
-Giới luật không chỉ là hệ lụy của những ai xấu — mà là **nền tảng chung**. Khi ai cũng tuân theo giới luật, không ai dám xâm phạm ai. Điều này là an tâm chung, không phải an tâm riêng.
-
-### 6. Chân chính kiến — Nắm chính của sáu pháp
-
-<div class="kinh"><div class="kinh-head">Chân chính kiến — nắm chính — MN48</div><div class="kinh-body">
-<p class="pali">Puna caparaṁ, bhikkhave, bhikkhu yāyaṁ diṭṭhi ariyā niyyānikā niyyāti takkarassa sammā dukkhakkhayāya tathārūpāya diṭṭhiyā diṭṭhisāmaññagato viharati sabrahmacārīhi āvi ceva raho ca. Ayampi dhammo sāraṇīyo piyakaraṇo garukaraṇo saṅgahāya avivādāya sāmaggiyā ekībhāvāya saṁvattati.</p>
-<p class="viet">Lại nữa, này các Tỷ-kheo, đối với các tri kiến thuộc về bậc Thánh có khả năng hướng thượng, khiến người thực hành chân chánh diệt tận khổ đau, Tỷ-kheo, sống thành tựu tri kiến như vậy, cùng với các đồng phạm hạnh cả trước mặt lẫn sau lưng. Pháp này cần phải ghi nhớ, tạo thành tương ái, tạo thành tương kính, đưa đến hòa đồng, đưa đến không tranh luận, hòa hợp, nhất trí.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:6.14–6.15</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
-</div></div>
-
-**Pháp chính cái mái nhọn:**
-
-<div class="kinh"><div class="kinh-head">Mái nhọn giằng giữ tất cả — MN48</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Kiến là chóp mái — MN48 §7</div><div class="kinh-body">
 <p class="pali">Imesaṁ kho, bhikkhave, channaṁ sāraṇīyānaṁ dhammānaṁ etaṁ aggaṁ etaṁ saṅgāhikaṁ etaṁ saṅghāṭanikaṁ—yadidaṁ yāyaṁ diṭṭhi ariyā niyyānikā niyyāti takkarassa sammā dukkhakkhayāya. Seyyathāpi, bhikkhave, kūṭāgārassa etaṁ aggaṁ etaṁ saṅgāhikaṁ etaṁ saṅghāṭanikaṁ yadidaṁ kūṭaṁ; evameva kho, bhikkhave, imesaṁ channaṁ sāraṇīyānaṁ dhammānaṁ etaṁ aggaṁ etaṁ saṅgāhikaṁ etaṁ saṅghāṭanikaṁ yadidaṁ yāyaṁ diṭṭhi ariyā niyyānikā niyyāti takkarassa sammā dukkhakkhayāya.</p>
 <p class="viet">Này các Tỷ-kheo, trong sáu pháp cần phải ghi nhớ này, có một pháp tối thượng, thâu nhiếp tất cả, làm giềng mối cho tất cả, chính là tri kiến này, thuộc về bậc Thánh, có khả năng hướng thượng, khiến người thực hành chân chánh diệt tận khổ đau. Này các Tỷ-kheo, ví như một căn nhà có mái nhọn như ngọn tháp, có một pháp tối thượng, thâu nhiếp tất cả, làm giềng mối cho tất cả, chính là mái nhọn. Cũng vậy, này các Tỷ-kheo, trong sáu pháp cần phải ghi nhớ này, có một pháp tối thượng, thâu nhiếp tất cả, làm giềng mối cho tất cả, chính là tri kiến này, thuộc về bậc Thánh, có khả năng hướng thượng, khiến người thực hành chân chánh diệt tận khổ đau.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:7.1–7.3</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
 </div></div>
 
-Hình ảnh **mái nhọn** (*kūṭa*) là hình ảnh tuyệt vời. Nó không cóng bản thân, mà nó **giằng giữ mọi thứ lại với nhau**. Nếu mái nhọn mất đi, cả tòa nhà sẽ sập. Tương tự, nếu chân chính kiến không có, năm pháp kia sẽ tan tác.
+## Bảy trí của vị Thánh đệ tử thành tựu kiến
 
-**Chân chính kiến là gì?** Kinh tiếp tục thuyết—không phải chỉ là lý thuyết, mà là **thực hành**:
+Đức Phật hỏi tiếp: cái thấy ấy dẫn đến diệt khổ *như thế nào*? Câu trả lời là **bảy trí** (*ñāṇa*). Mỗi trí là một lần vị Thánh đệ tử tự quán xét và tự biết rõ một điều nơi mình. Kinh gọi đó là trí "thuộc bậc Thánh, siêu thế, phàm phu không có được". Bảy trí ấy đồng thời là bảy dấu hiệu của người **thành tựu kiến** (*diṭṭhisampanna*), tức bậc Dự lưu.
 
-## Chân chính kiến — Sáu bước loại bỏ phiền não
+### Trí thứ nhất — tâm không bị triền nào trói buộc
 
-<div class="kinh"><div class="kinh-head">Cách thực hành chân chính kiến — MN48 (§8)</div><div class="kinh-body">
-<p class="pali">Kathañca, bhikkhave, yāyaṁ diṭṭhi ariyā niyyānikā niyyāti takkarassa sammā dukkhakkhayāya? Idha, bhikkhave, bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato vā iti paṭisañcikkhati: 'atthi nu kho me taṁ pariyuṭṭhānaṁ ajjhattaṁ appahīnaṁ, yenāhaṁ pariyuṭṭhānena pariyuṭṭhitacitto yathābhūtaṁ nappajāneyyaṁ na passeyyan'ti?</p>
-<p class="viet">Này các Tỷ-kheo, thế nào là tri kiến thuộc về bậc Thánh, có khả năng hướng thượng, khiến người thực hành chân chánh diệt tận khổ đau? Ở đây, này các Tỷ-kheo, Tỷ-kheo đi đến ngôi rừng, hay đi đến dưới gốc cây, hay đi đến chỗ trống vắng và suy nghĩ như sau: "Không biết ta có nội triền nào chưa đoạn trừ không? Do nội triền này nếu tâm ta bị triền phược, thì ta không thể biết như thật, không thể thấy như thật?"</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:8.2–8.3</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
+Vị Tỷ-kheo vào rừng, đến gốc cây hay một chỗ vắng và tự xét: trong ta có còn **triền** (*pariyuṭṭhāna*, trạng thái chiếm ngự tâm) nào chưa đoạn khiến ta không thể biết và thấy như thật không? Kinh kể tám thứ: tham dục, sân, hôn trầm thụy miên, trạo hối, nghi (năm triền cái), cộng thêm **bận tâm việc đời này**, **bận tâm việc đời sau**, và — đúng chủ đề của kinh — **sống cãi vã, đả thương nhau bằng miệng lưỡi**. Hễ còn một thứ ấy thì "tâm bị triền phược". Vị ấy biết: "Ta không còn triền nào chưa đoạn; ý ta đã khéo hướng đến giác ngộ các sự thật."
+
+<div class="kinh"><div class="kinh-head">Trí thứ nhất: không còn triền nào che tâm — MN48 §8</div><div class="kinh-body">
+<p class="pali">Kathañca, bhikkhave, yāyaṁ diṭṭhi ariyā niyyānikā niyyāti takkarassa sammā dukkhakkhayāya? Idha, bhikkhave, bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato vā iti paṭisañcikkhati: ‘atthi nu kho me taṁ pariyuṭṭhānaṁ ajjhattaṁ appahīnaṁ, yenāhaṁ pariyuṭṭhānena pariyuṭṭhitacitto yathābhūtaṁ nappajāneyyaṁ na passeyyan’ti? Sace, bhikkhave, bhikkhu kāmarāgapariyuṭṭhito hoti, pariyuṭṭhitacittova hoti. Sace, bhikkhave, bhikkhu byāpādapariyuṭṭhito hoti, pariyuṭṭhitacittova hoti. Sace, bhikkhave, bhikkhu thinamiddhapariyuṭṭhito hoti, pariyuṭṭhitacittova hoti. Sace, bhikkhave, bhikkhu uddhaccakukkuccapariyuṭṭhito hoti, pariyuṭṭhitacittova hoti. Sace, bhikkhave, bhikkhu vicikicchāpariyuṭṭhito hoti, pariyuṭṭhitacittova hoti. Sace, bhikkhave, bhikkhu idhalokacintāya pasuto hoti, pariyuṭṭhitacittova hoti. Sace, bhikkhave, bhikkhu paralokacintāya pasuto hoti, pariyuṭṭhitacittova hoti. Sace, bhikkhave, bhikkhu bhaṇḍanajāto kalahajāto vivādāpanno aññamaññaṁ mukhasattīhi vitudanto viharati, pariyuṭṭhitacittova hoti. So evaṁ pajānāti: ‘natthi kho me taṁ pariyuṭṭhānaṁ ajjhattaṁ appahīnaṁ, yenāhaṁ pariyuṭṭhānena pariyuṭṭhitacitto yathābhūtaṁ nappajāneyyaṁ na passeyyaṁ. Suppaṇihitaṁ me mānasaṁ saccānaṁ bodhāyā’ti. Idamassa paṭhamaṁ ñāṇaṁ adhigataṁ hoti ariyaṁ lokuttaraṁ asādhāraṇaṁ puthujjanehi.</p>
+<p class="viet">Này các Tỷ-kheo, thế nào là tri kiến thuộc về bậc Thánh, có khả năng hướng thượng, khiến người thực hành chân chánh diệt tận khổ đau? Ở đây, này các Tỷ-kheo, Tỷ-kheo đi đến ngôi rừng, hay đi đến dưới gốc cây, hay đi đến chỗ trống vắng và suy nghĩ như sau: “Không biết ta có nội triền nào chưa đoạn trừ không? Do nội triền này nếu tâm ta bị triền phược, thì ta không thể biết như thật, không thể thấy như thật?” Này các Tỷ-kheo, nếu Tỷ-kheo bị tham dục triền phược, cho đến như vậy, tâm (của vị này) bị triền phược. Này các Tỷ-kheo, nếu Tỷ-kheo bị sân triền phược, cho đến như vậy, tâm (của vị này) bị triền phược. Này các Tỷ-kheo, nếu Tỷ-kheo bị hôn trầm thụy miên triền phược, cho đến như vậy, tâm (của vị này) bị triền phược. Này các Tỷ-kheo, nếu Tỷ-kheo bị trạo hối triền phược, cho đến như vậy, tâm (của vị này) bị triền phược. Này các Tỷ-kheo, nếu Tỷ-kheo bị nghi triền phược, cho đến như vậy, tâm (của vị này) bị triền phược. Này các Tỷ-kheo, nếu Tỷ-kheo có tâm bị thế sự đời này ràng buộc, cho đến như vậy, tâm (của vị này) bị triền phược. Này các Tỷ-kheo, nếu vị Tỷ-kheo có tâm bị thế sự đời sau ràng buộc, cho đến như vậy, tâm (của vị này) bị triền phược. Tỷ-kheo sống cạnh tranh, luận tranh, đấu tranh, đả thương nhau với những binh khí miệng lưỡi, cho đến như vậy, tâm (của vị này) bị triền phược. […] Vị ấy biết rõ như sau: “Ta không có nội triền chưa được đoạn trừ, do nội triền này nếu tâm ta bị triền phược, ta không thể biết như thật, không thể thấy như thật. Ý của ta được khéo hướng đến sự giác ngộ các sự thật”. Ðó là trí thứ nhất mà vị này chứng được, thuộc các bậc Thánh, siêu thế, các phàm phu không thể cọng chứng.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:8.1–8.15</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
 </div></div>
 
-Vị tu nhân đi vào **yên tĩnh** — rừng, gốc cây, chỗ vắng — và suy xét. Kinh liệt kê **năm triền phược chính**:
+### Trí thứ hai — tự thân được tịch chỉ, được an tịnh
 
-1. **Tham dục** (*kāmarāga*) — ham muốn giác quan
-2. **Sân** (*byāpāda*) — sân hận, bất mãn
-3. **Hôn trầm, thụy miên** (*thinamiddha*) — buồn ngủ, tâm u mê
-4. **Trạo hối** (*uddhaccakukkucca*) — bồn chồn, hối hận
-5. **Nghi** (*vicikicchā*) — hoài nghi, lưỡng lự
+Vị Thánh đệ tử xét: thực hành, tu tập, làm cho sung mãn cái thấy này, ta có tự mình đạt được sự lắng dịu (*samatha*) và sự an tịnh (*nibbuti*) không? Vị ấy biết là có. Cái thấy ở đây không phải lý thuyết, vì chính người thực hành tự thấy nó làm tâm mình lắng xuống.
 
-Ngoài ra còn hai **triền phược của tâm**:
-- Quan tâm đến **thế này** (*idhalokacintā*)
-- Quan tâm đến **thế sau** (*paralokacintā*)
-- Và **tranh cãi, xung đột** (*bhaṇḍana-kalaha-vivāda*)
-
-Vị tu nhân **tự kiểm tra**: "Tôi có bị triền phước nào không?" Nếu thấy rõ không có, khoảnh khắc ấy là **trí tuệ sáng suốt đầu tiên**:
-
-<div class="kinh"><div class="kinh-head">Trí tuệ thứ nhất — MN48 (§9)</div><div class="kinh-body">
-<p class="pali">So evaṁ pajānāti: 'natthi kho me taṁ pariyuṭṭhānaṁ ajjhattaṁ appahīnaṁ, yenāhaṁ pariyuṭṭhānena pariyuṭṭhitacitto yathābhūtaṁ nappajāneyyaṁ na passeyyaṁ. Suppaṇihitaṁ me mānasaṁ saccānaṁ bodhāyā'ti. Idamassa paṭhamaṁ ñāṇaṁ adhigataṁ hoti ariyaṁ lokuttaraṁ asādhāraṇaṁ puthujjanehi.</p>
-<p class="viet">Vị ấy biết rõ như sau: "Ta không có nội triền chưa được đoạn trừ, do nội triền này nếu tâm ta bị triền phược, ta không thể biết như thật, không thể thấy như thật. Ý của ta được khéo hướng đến sự giác ngộ các sự thật". Ðó là trí thứ nhất mà vị này chứng được, thuộc các bậc Thánh, siêu thế, các phàm phu không thể cọng chứng.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:8.12–8.15</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
-</div></div>
-
-## Bảy chi của Thánh đệ tử (Seven Factors of a Stream-Enterer)
-
-Kinh tiếp tục với **bảy bước phản chiếu**:
-
-### §2: Tập luyện mang lại an lạc
-
-<div class="kinh"><div class="kinh-head">Tập luyện trí kiến — MN48 (§10)</div><div class="kinh-body">
-<p class="pali">Puna caparaṁ, bhikkhave, ariyasāvako iti paṭisañcikkhati: 'imaṁ nu kho ahaṁ diṭṭhiṁ āsevanto bhāvento bahulīkaronto labhāmi paccattaṁ samathaṁ, labhāmi paccattaṁ nibbutin'ti? So evaṁ pajānāti: 'imaṁ kho ahaṁ diṭṭhiṁ āsevanto bhāvento bahulīkaronto labhāmi paccattaṁ samathaṁ, labhāmi paccattaṁ nibbutin'ti. Idamassa dutiyaṁ ñāṇaṁ adhigataṁ hoti ariyaṁ lokuttaraṁ asādhāraṇaṁ puthujjanehi.</p>
-<p class="viet">Lại nữa, này các Tỷ-kheo, vị Thánh đệ tử suy nghĩ như sau: "Trong khi ta thực tập, tu tập, luyện tập nhiều lần tri kiến này; ta tự đạt được tịch chỉ, ta tự đạt được tịch chỉ". Vị này biết rõ như sau: "Trong khi ta thực tập, tu tập, luyện tập nhiều lần tri kiến này; ta tự đạt được tịch chỉ, ta tự đạt được tịch chỉ". Ðó là trí thứ hai mà vị này chứng được, thuộc các bậc Thánh, siêu thế, các phàm phu không thể cọng chứng.</p>
+<div class="kinh"><div class="kinh-head">Trí thứ hai: tự thân được tịch chỉ — MN48 §9</div><div class="kinh-body">
+<p class="pali">Puna caparaṁ, bhikkhave, ariyasāvako iti paṭisañcikkhati: ‘imaṁ nu kho ahaṁ diṭṭhiṁ āsevanto bhāvento bahulīkaronto labhāmi paccattaṁ samathaṁ, labhāmi paccattaṁ nibbutin’ti? So evaṁ pajānāti: ‘imaṁ kho ahaṁ diṭṭhiṁ āsevanto bhāvento bahulīkaronto labhāmi paccattaṁ samathaṁ, labhāmi paccattaṁ nibbutin’ti. Idamassa dutiyaṁ ñāṇaṁ adhigataṁ hoti ariyaṁ lokuttaraṁ asādhāraṇaṁ puthujjanehi.</p>
+<p class="viet">Lại nữa, này các Tỷ-kheo, vị Thánh đệ tử suy nghĩ như sau: “Trong khi ta thực tập, tu tập, luyện tập nhiều lần tri kiến này; ta tự đạt được tịch chỉ, ta tự đạt được tịnh chỉ”. Vị này biết rõ như sau: “Trong khi ta thực tập, tu tập, luyện tập nhiều lần tri kiến này; ta tự đạt được tịch chỉ, ta tự đạt được tịch chỉ”. Ðó là trí thứ hai mà vị này chứng được, thuộc các bậc Thánh, siêu thế, các phàm phu không thể cọng chứng.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:9.1–9.5</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
 </div></div>
 
-Vị Thánh đệ tử phản chiếu: *"Tôi tập luyện chân chính kiến này, tôi có được an lạc và nirvaan không?"* — **Và câu trả lời là có**.
+### Trí thứ ba — cái thấy này không có ở ngoài
 
-### §3: Vị trí độc nhất của chân kiến
+Vị ấy xét: ngoài Giáo pháp này, có Sa-môn hay Bà-la-môn nào thành tựu cái thấy như ta không? Và biết là không có. Đây là xác tín từ chính kinh nghiệm chứng nghiệm, không phải ý khinh chê người khác.
 
-<div class="kinh"><div class="kinh-head">Chân kiến độc nhất — MN48 (§11)</div><div class="kinh-body">
-<p class="pali">Puna caparaṁ, bhikkhave, ariyasāvako iti paṭisañcikkhati: 'yathārūpāyāhaṁ diṭṭhiyā samannāgato, atthi nu kho ito bahiddhā añño samaṇo vā brāhmaṇo vā tathārūpāya diṭṭhiyā samannāgato'ti? So evaṁ pajānāti: 'yathārūpāyāhaṁ diṭṭhiyā samannāgato, natthi ito bahiddhā añño samaṇo vā brāhmaṇo vā tathārūpāya diṭṭhiyā samannāgato'ti. Idamassa tatiyaṁ ñāṇaṁ adhigataṁ hoti ariyaṁ lokuttaraṁ asādhāraṇaṁ puthujjanehi.</p>
-<p class="viet">Lại nữa, này các Tỷ-kheo, vị Thánh đệ tử suy nghĩ như sau: "Tri kiến như ta đã thành tựu có thể có một Sa-môn hay Bà-la-môn nào ngoài tổ chức này, thành tựu tri kiến như vậy không?" Vị ấy hiểu rõ như sau: "Tri kiến như ta đã thành tựu không có một Sa-môn hay Bà-la-môn nào khác, ngoài tổ chức này, thành tựu tri kiến như vậy". Ðó là tri thứ ba mà vị này chứng được, thuộc các bậc Thánh, siêu thế, các phàm phu không thể cọng chứng.</p>
+<div class="kinh"><div class="kinh-head">Trí thứ ba: kiến này không có ở ngoài — MN48 §10</div><div class="kinh-body">
+<p class="pali">Puna caparaṁ, bhikkhave, ariyasāvako iti paṭisañcikkhati: ‘yathārūpāyāhaṁ diṭṭhiyā samannāgato, atthi nu kho ito bahiddhā añño samaṇo vā brāhmaṇo vā tathārūpāya diṭṭhiyā samannāgato’ti? So evaṁ pajānāti: ‘yathārūpāyāhaṁ diṭṭhiyā samannāgato, natthi ito bahiddhā añño samaṇo vā brāhmaṇo vā tathārūpāya diṭṭhiyā samannāgato’ti. Idamassa tatiyaṁ ñāṇaṁ adhigataṁ hoti ariyaṁ lokuttaraṁ asādhāraṇaṁ puthujjanehi.</p>
+<p class="viet">Lại nữa, này các Tỷ-kheo, vị Thánh đệ tử suy nghĩ như sau: “Tri kiến như ta đã thành tựu có thể có một Sa-môn hay Bà-la-môn nào ngoài tổ chức này, thành tựu tri kiến như vậy không?” Vị ấy hiểu rõ như sau: “Tri kiến như ta đã thành tựu không có một Sa-môn hay Bà-la-môn nào khác, ngoài tổ chức này, thành tựu tri kiến như vậy”. Ðó là tri thứ ba mà vị này chứng được, thuộc các bậc Thánh, siêu thế, các phàm phu không thể cọng chứng.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:10.1–10.5</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
 </div></div>
 
-Vị này so sánh: **"Trí kiến tương tự của tôi, không có [bất kỳ] sa-môn hay bà-la-môn nào bên ngoài chúng ta đã thành tựu được."** — Đó là điều kiện thứ ba: **sự thừa nhận độc nhất của Tao Lao**.
+### Trí thứ tư — phạm lỗi thì phát lộ ngay
 
-### §4 & §5: Bản tánh của Thánh đệ tử (Lợi và Sức mạnh)
+Vị ấy xét xem mình có **tánh chất** (*dhammatā*) của người thành tựu kiến không. Tánh chất ấy là: nếu có lỡ phạm một lỗi thuộc loại có thể sám hối để ra khỏi tội, vị ấy liền nói ra, trình bày, làm rõ trước bậc Đạo Sư hay các vị đồng phạm hạnh có trí, rồi giữ gìn về sau. Ví dụ: đứa bé còn nằm ngửa, tay hay chân chạm phải than hồng thì lập tức rút lại. Kinh không nói bậc Dự lưu không bao giờ phạm lỗi; kinh nói vị ấy không che giấu lỗi. Đặt cạnh chuyện Kosambī — nơi cả hai phe cãi nhau quanh một lỗi nhỏ — đây là cách giải quyết ngay từ gốc.
 
-Bốn bước tiếp theo liên quan đến **bản tánh** (*dhammatā*) và **sức mạnh** (*balatā*) của vị Thánh đệ tử:
-
-**Bốn bước 4-5: Bản tánh — Xứ xử nhanh gọn**
-
-<div class="kinh"><div class="kinh-head">Bản tánh thứ nhất — xử xử nhanh gọn — MN48 (§12)</div><div class="kinh-body">
-<p class="pali">Dhammatā esā, bhikkhave, diṭṭhisampannassa puggalassa: kiñcāpi tathārūpiṁ āpattiṁ āpajjati, yathārūpāya āpattiyā vuṭṭhānaṁ paññāyati, atha kho naṁ khippameva satthari vā viññūsu vā sabrahmacārīsu deseti vivarati uttānīkaroti; desetvā vivaritvā uttānīkatvā āyatiṁ saṁvaraṁ āpajjati. Seyyathāpi, bhikkhave, daharo kumāro mando uttānaseyyako hatthena vā pādena vā aṅgāraṁ akkamitvā khippameva paṭisaṁharati; evameva kho, bhikkhave, dhammatā esā diṭṭhisampannassa puggalassa: kiñcāpi tathārūpiṁ āpattiṁ āpajjati yathārūpāya āpattiyā vuṭṭhānaṁ paññāyati, atha kho naṁ khippameva satthari vā viññūsu vā sabrahmacārīsu deseti vivarati uttānīkaroti; desetvā vivaritvā uttānīkatvā āyatiṁ saṁvaraṁ āpajjati.</p>
-<p class="viet">Ðây là pháp tánh, này các Tỷ-kheo, mà một vị chứng được tri kiến thành tựu. Bất cứ giới tội nào vị này vi phạm, giới tội ấy liền được xuất tội. Vị này lập tức phát lộ, tỏ bày, trình bày trước bậc Ðạo Sư hay trước các vị đồng phạm hạnh có trí. Sau khi phát lộ, tỏ bày, trình bày, vị ấy phòng hộ gìn giữ trong tương lai. Này các Tỷ-kheo, ví như một đứa trẻ con, ngây thơ, nằm ngửa, lập tức rút lui tay hay chân nếu tay hay chân của nó chạm phải than đỏ. Cũng vậy, này các Tỷ-kheo, đây là pháp tánh mà một vị chứng được tri kiến thành tựu. Bất cứ giới tội nào vị này vi phạm, giới tội ấy liền được xuất tội. Vị này lập tức phát lộ, tỏ bày, trình bày trước bậc Ðạo Sư hay trước các vị đồng phạm hạnh có trí. Sau khi phát lộ, tỏ bày, trình bày, vị ấy phòng hộ gìn giữ trong tương lai. Vị ấy biết rõ như sau: "Pháp tánh mà một vị chứng được tri kiến thành tựu, pháp tánh như vậy ta có thành tựu". Như vậy là trí thứ tư mà vị này chứng được, thuộc các bậc Thánh, siêu thế, các phàm phu không thể cọng chứng.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:11.4–11.13</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
+<div class="kinh"><div class="kinh-head">Trí thứ tư: phạm lỗi thì phát lộ ngay — MN48 §11</div><div class="kinh-body">
+<p class="pali">Puna caparaṁ, bhikkhave, ariyasāvako iti paṭisañcikkhati: ‘yathārūpāya dhammatāya diṭṭhisampanno puggalo samannāgato, ahampi tathārūpāya dhammatāya samannāgato’ti. Kathaṁrūpāya ca, bhikkhave, dhammatāya diṭṭhisampanno puggalo samannāgato? Dhammatā esā, bhikkhave, diṭṭhisampannassa puggalassa: kiñcāpi tathārūpiṁ āpattiṁ āpajjati, yathārūpāya āpattiyā vuṭṭhānaṁ paññāyati, atha kho naṁ khippameva satthari vā viññūsu vā sabrahmacārīsu deseti vivarati uttānīkaroti; desetvā vivaritvā uttānīkatvā āyatiṁ saṁvaraṁ āpajjati. Seyyathāpi, bhikkhave, daharo kumāro mando uttānaseyyako hatthena vā pādena vā aṅgāraṁ akkamitvā khippameva paṭisaṁharati; evameva kho, bhikkhave, dhammatā esā diṭṭhisampannassa puggalassa: kiñcāpi tathārūpiṁ āpattiṁ āpajjati yathārūpāya āpattiyā vuṭṭhānaṁ paññāyati, atha kho naṁ khippameva satthari vā viññūsu vā sabrahmacārīsu deseti vivarati uttānīkaroti; desetvā vivaritvā uttānīkatvā āyatiṁ saṁvaraṁ āpajjati. So evaṁ pajānāti: ‘yathārūpāya dhammatāya diṭṭhisampanno puggalo samannāgato, ahampi tathārūpāya dhammatāya samannāgato’ti. Idamassa catutthaṁ ñāṇaṁ adhigataṁ hoti ariyaṁ lokuttaraṁ asādhāraṇaṁ puthujjanehi.</p>
+<p class="viet">Lại nữa, này các Tỷ-kheo, vị Thánh đệ tử suy nghĩ như sau: “Pháp tánh (Dhammata) mà một vị chứng được tri kiến thành tựu, pháp tánh như vậy ta có thành tựu hay không?” Và này các Tỷ-kheo, pháp tánh ấy là gì mà một vị chứng được tri kiến thành tựu? Ðây là pháp tánh, này các Tỷ-kheo, mà một vị chứng được tri kiến thành tựu. Bất cứ giới tội nào vị này vi phạm, giới tội ấy liền được xuất tội. Vị này lập tức phát lộ, tỏ bày, trình bày trước bậc Ðạo Sư hay trước các vị đồng phạm hạnh có trí. Sau khi phát lộ, tỏ bày, trình bày, vị ấy phòng hộ gìn giữ trong tương lai. Này các Tỷ-kheo, ví như một đứa trẻ con, ngây thơ, nằm ngửa, lập tức rút lui tay hay chân nếu tay hay chân của nó chạm phải than đỏ. Cũng vậy, này các Tỷ-kheo, đây là pháp tánh mà một vị chứng được tri kiến thành tựu. Bất cứ giới tội nào vị này vi phạm, giới tội ấy liền được xuất tội. Vị này lập tức phát lộ, tỏ bày, trình bày trước bậc Ðạo Sư hay trước các vị đồng phạm hạnh có trí. Sau khi phát lộ, tỏ bày, trình bày, vị ấy phòng hộ gìn giữ trong tương lai. Vị ấy biết rõ như sau: “Pháp tánh mà một vị chứng được tri kiến thành tựu, pháp tánh như vậy ta có thành tựu”. Như vậy là trí thứ tư mà vị này chứng được, thuộc các bậc Thánh, siêu thế, các phàm phu không thể cọng chứng.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:11.1–11.13</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
 </div></div>
 
-Hình ảnh tuyệt diệu: **Một đứa trẻ nằm ngửa, chạm phải than đỏ, lập tức rút tay.** Vậy là bản tánh của Thánh đệ tử—khi vi phạm, vị ấy **lập tức phát lộ, xin lỗi, và phòng hộ gìn giữ**.
+### Trí thứ năm — lo việc chung mà vẫn tha thiết ba học
 
-**Bước 5: Bản tánh thứ hai — Ưu tiên ba học cao hơn**
+Tánh chất thứ hai: dù bận rộn với đủ việc lớn nhỏ cần làm cho các vị đồng phạm hạnh, vị ấy vẫn tha thiết hướng về **tăng thượng giới, tăng thượng tâm, tăng thượng tuệ**. Ví dụ: con bò mẹ có con bê non vừa gặm cỏ vừa luôn để mắt đến con.
 
-<div class="kinh"><div class="kinh-head">Bản tánh thứ hai — ưu tiên giới học, tâm học, tuệ học — MN48 (§13)</div><div class="kinh-body">
-<p class="pali">Kiñcāpi yāni tāni sabrahmacārīnaṁ uccāvacāni kiṅkaraṇīyāni tattha ussukkaṁ āpanno hoti, atha khvāssa tibbāpekkhā hoti adhisīlasikkhāya adhicittasikkhāya adhipaññāsikkhāya. Seyyathāpi, bhikkhave, gāvī taruṇavacchā thambañca ālumpati vacchakañca apacinati; evameva kho, bhikkhave, dhammatā esā diṭṭhisampannassa puggalassa: kiñcāpi yāni tāni sabrahmacārīnaṁ uccāvacāni kiṅkaraṇīyāni tattha ussukkaṁ āpanno hoti, atha khvāssa tibbāpekkhā hoti adhisīlasikkhāya adhicittasikkhāya adhipaññāsikkhāya.</p>
-<p class="viet">Bất luận sự việc cần phải làm dầu lớn nhỏ gì, giúp cho các vị đồng phạm hạnh; vị này nỗ lực thực hiện, nhưng tha thiết hướng đến tăng thượng giới học, tăng thượng tâm học, tăng thượng tuệ học. Này các Tỷ-kheo, ví như con bò có các con bê, khi đang nhổ lùm cỏ lên (ăn), vẫn coi chừng con bê.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:12.4–12.8</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
+<div class="kinh"><div class="kinh-head">Trí thứ năm: lo việc chung mà vẫn tha thiết ba học — MN48 §12</div><div class="kinh-body">
+<p class="pali">Puna caparaṁ, bhikkhave, ariyasāvako iti paṭisañcikkhati: ‘yathārūpāya dhammatāya diṭṭhisampanno puggalo samannāgato, ahampi tathārūpāya dhammatāya samannāgato’ti. Kathaṁrūpāya ca, bhikkhave, dhammatāya diṭṭhisampanno puggalo samannāgato? Dhammatā esā, bhikkhave, diṭṭhisampannassa puggalassa: kiñcāpi yāni tāni sabrahmacārīnaṁ uccāvacāni kiṅkaraṇīyāni tattha ussukkaṁ āpanno hoti, atha khvāssa tibbāpekkhā hoti adhisīlasikkhāya adhicittasikkhāya adhipaññāsikkhāya. Seyyathāpi, bhikkhave, gāvī taruṇavacchā thambañca ālumpati vacchakañca apacinati; evameva kho, bhikkhave, dhammatā esā diṭṭhisampannassa puggalassa: kiñcāpi yāni tāni sabrahmacārīnaṁ uccāvacāni kiṅkaraṇīyāni tattha ussukkaṁ āpanno hoti, atha khvāssa tibbāpekkhā hoti adhisīlasikkhāya adhicittasikkhāya adhipaññāsikkhāya. So evaṁ pajānāti: ‘yathārūpāya dhammatāya diṭṭhisampanno puggalo samannāgato, ahampi tathārūpāya dhammatāya samannāgato’ti. Idamassa pañcamaṁ ñāṇaṁ adhigataṁ hoti ariyaṁ lokuttaraṁ asādhāraṇaṁ puthujjanehi.</p>
+<p class="viet">Lại nữa, này các Tỷ-kheo, vị Thánh đệ tử suy nghĩ như sau: “Pháp tánh mà một vị chứng được tri kiến thành tựu, pháp tánh như vậy ta có thành tựu hay không?” Và này các Tỷ-kheo, pháp tánh ấy là gì mà một vị chứng được tri kiến thành tựu? Ðây là pháp tánh, này các Tỷ-kheo, mà một vị chứng được tri kiến thành tựu. Bất luận sự việc cần phải làm dầu lớn nhỏ gì, giúp cho các vị đồng phạm hạnh; vị này nỗ lực thực hiện, nhưng tha thiết hướng đến tăng thượng giới học, tăng thượng tâm học, tăng thượng tuệ học. Này các Tỷ-kheo, ví như con bò có các con bê, khi đang nhổ lùm cỏ lên (ăn), vẫn coi chừng con bê. Cũng vậy, này các Tỷ-kheo, đây là pháp tánh mà một vị chứng được tri kiến thành tựu. Bất luận sự việc cần phải làm dầu lớn nhỏ gì, giúp cho các vị đồng phạm hạnh; vị này nỗ lực thực hiện, nhưng tha thiết hướng đến tăng thượng giới học, tăng thượng tâm học, tăng thượng tuệ học. Vị này biết rõ như sau: “Pháp tánh mà một vị chứng được tri kiến thành tựu, pháp tánh như vậy ta có thành tựu”. Như vậy là trí thứ năm mà vị này chứng được, thuộc các bậc Thánh, siêu thế, các phàm phu không thể cọng chứng.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:12.1–12.11</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
 </div></div>
 
-Hình ảnh con bò: **Cho dù bề ngoài bận rộn, vẫn coi chừng con bê.** Vậy là vị Thánh đệ tử—dù làm những việc hỗ trợ, lòng vẫn **sắc sảo hướng đến ba học cao hơn**.
+### Trí thứ sáu — sức mạnh lắng nghe Pháp
 
-**Bước 6 & 7: Sức mạnh — Chuyên chú và Lĩnh hội**
+Tiếp theo là **sức mạnh** (*balatā*) của người thành tựu kiến: khi Pháp và Luật do Như Lai tuyên thuyết được giảng dạy, vị ấy chú tâm, để hết tâm trí vào và lắng tai nghe Pháp.
 
-<div class="kinh"><div class="kinh-head">Sức mạnh thứ nhất — chuyên chú — MN48 (§14)</div><div class="kinh-body">
-<p class="pali">Balatā esā, bhikkhave, diṭṭhisampannassa puggalassa yaṁ tathāgatappavedite dhammavinaye desiyamāne aṭṭhiṁ katvā manasikatvā sabbacetasā samannāharitvā ohitasoto dhammaṁ suṇāti.</p>
-<p class="viet">Ðây là sức mạnh, này các Tỷ-kheo, mà một vị chứng được tri kiến thành tựu. Trong khi Pháp và Luật do Như Lai tuyên thuyết được giảng dạy, sau khi chú tâm chú ý, chuyên chú toàn tâm trí, vị này lóng tai nghe Pháp.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:13.4–13.7</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
+<div class="kinh"><div class="kinh-head">Trí thứ sáu: sức mạnh lắng nghe Pháp — MN48 §13</div><div class="kinh-body">
+<p class="pali">Puna caparaṁ, bhikkhave, ariyasāvako iti paṭisañcikkhati: ‘yathārūpāya balatāya diṭṭhisampanno puggalo samannāgato, ahampi tathārūpāya balatāya samannāgato’ti. Kathaṁrūpāya ca, bhikkhave, balatāya diṭṭhisampanno puggalo samannāgato? Balatā esā, bhikkhave, diṭṭhisampannassa puggalassa yaṁ tathāgatappavedite dhammavinaye desiyamāne aṭṭhiṁ katvā manasikatvā sabbacetasā samannāharitvā ohitasoto dhammaṁ suṇāti. So evaṁ pajānāti: ‘yathārūpāya balatāya diṭṭhisampanno puggalo samannāgato, ahampi tathārūpāya balatāya samannāgato’ti. Idamassa chaṭṭhaṁ ñāṇaṁ adhigataṁ hoti ariyaṁ lokuttaraṁ asādhāraṇaṁ puthujjanehi.</p>
+<p class="viet">Lại nữa, này các Tỷ-kheo, vị Thánh đệ tử suy nghĩ như sau: “Sức mạnh mà một vị chứng được tri kiến thành tựu, sức mạnh như vậy ta có thành tựu hay không?” Và này các Tỷ-kheo, sức mạnh ấy là gì mà một vị chứng được tri kiến thành tựu? Ðây là sức mạnh, này các Tỷ-kheo, một vị chứng được tri kiến thành tựu. Trong khi Pháp và Luật do Như Lai tuyên thuyết được giảng dạy, sau khi chú tâm chú ý, chuyên chú toàn tâm trí, vị này lóng tai nghe Pháp. Vị này biết rõ như sau: “Sức mạnh mà một vị chứng được tri kiến thành tựu, sức mạnh như vậy ta có thành tựu”. Như vậy là trí thứ sáu mà vị này chứng được, thuộc các bậc Thánh, siêu thế, các phàm phu không có thể cọng chứng.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:13.1–13.7</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
 </div></div>
 
-<div class="kinh"><div class="kinh-head">Sức mạnh thứ hai — lĩnh hội và vui mừng — MN48 (§15)</div><div class="kinh-body">
-<p class="pali">Balatā esā, bhikkhave, diṭṭhisampannassa puggalassa yaṁ tathāgatappavedite dhammavinaye desiyamāne labhati atthavedaṁ, labhati dhammavedaṁ, labhati dhammūpasaṁhitaṁ pāmojjaṁ.</p>
-<p class="viet">Ðây là sức mạnh, này các Tỷ-kheo, mà một vị chứng được tri kiến thành tựu. Trong khi Pháp và Luật do Như Lai tuyên thuyết được giảng dạy, vị này chứng được nghĩa tín thọ (atthaveda), Pháp tín thọ (Dhammaveda), và sự hân hoan tương ứng với pháp.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:14.4–14.7</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
+### Trí thứ bảy — được nghĩa, được pháp, được hân hoan
+
+Sức mạnh thứ hai: khi nghe Pháp, vị ấy hiểu được ý nghĩa (*atthaveda*), hiểu được giáo pháp (*dhammaveda*), và có niềm hân hoan gắn với Pháp (*dhammūpasaṁhita pāmojja*). Việc nghe Pháp đem lại hiểu biết và niềm vui thật sự.
+
+<div class="kinh"><div class="kinh-head">Trí thứ bảy: được nghĩa, được pháp, được hân hoan — MN48 §14</div><div class="kinh-body">
+<p class="pali">Puna caparaṁ, bhikkhave, ariyasāvako iti paṭisañcikkhati: ‘yathārūpāya balatāya diṭṭhisampanno puggalo samannāgato, ahampi tathārūpāya balatāya samannāgato’ti. Kathaṁrūpāya ca, bhikkhave, balatāya diṭṭhisampanno puggalo samannāgato? Balatā esā, bhikkhave, diṭṭhisampannassa puggalassa yaṁ tathāgatappavedite dhammavinaye desiyamāne labhati atthavedaṁ, labhati dhammavedaṁ, labhati dhammūpasaṁhitaṁ pāmojjaṁ. So evaṁ pajānāti: ‘yathārūpāya balatāya diṭṭhisampanno puggalo samannāgato, ahampi tathārūpāya balatāya samannāgato’ti. Idamassa sattamaṁ ñāṇaṁ adhigataṁ hoti ariyaṁ lokuttaraṁ asādhāraṇaṁ puthujjanehi.</p>
+<p class="viet">Lại nữa, này các Tỷ-kheo, vị Thánh đệ tử suy nghĩ như sau: “Sức mạnh mà một vị chứng được tri kiến thành tựu, sức mạnh như vậy ta có thành tựu hay không?” Và này các Tỷ-kheo, sức mạnh ấy là gì mà một vị chứng được tri kiến thành tựu? Ðây là sức mạnh, này các Tỷ-kheo, mà một vị chứng được tri kiến thành tựu. Trong khi Pháp và Luật do Như Lai tuyên thuyết được giảng dạy, vị này chứng được nghĩa tín thọ (atthaveda), Pháp tín thọ (Dhammaveda), và sự hân hoan tương ứng với pháp; vị này hiểu rõ như sau: “Sức mạnh mà một vị chứng được tri kiến thành tựu, sức mạnh như vậy ta có thành tựu”. Như vậy là trí thứ bảy mà vị này chứng được, thuộc các bậc Thánh, siêu thế, các phàm phu không thể cọng chứng.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:14.1–14.7</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
 </div></div>
 
-## Kết luận — Quả Dự Lưu
+## Bảy chi và quả Dự lưu
 
-<div class="kinh"><div class="kinh-head">Bảy chi dẫn đến Dự Lưu — MN48 (§16)</div><div class="kinh-body">
-<p class="pali">Evaṁ sattaṅgasamannāgatassa kho, bhikkhave, ariyasāvakassa dhammatā susamanniṭṭhā hoti sotāpattiphalasacchikiriyāya. Evaṁ sattaṅgasamannāgato kho, bhikkhave, ariyasāvako sotāpattiphalasamannāgato hotī"ti.</p>
-<p class="viet">Như vậy, này các Tỷ-kheo, pháp tánh được khéo an trú đối với vị Thánh đệ tử thành tựu bảy chi này để chứng được quả Dự Lưu. Như vậy, này các Tỷ-kheo, vị Thánh đệ tử thành tựu bảy chi này tức là đã thành tựu Dự Lưu quả.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:15.1–15.2</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
+Kinh kết: vị Thánh đệ tử có đủ bảy chi này là người đã khéo xét kỹ tánh chất của mình để chứng quả Dự lưu — nói cách khác, **đã thành tựu quả Dự lưu**. Các Tỷ-kheo hoan hỷ tín thọ lời Phật dạy.
+
+<div class="kinh"><div class="kinh-head">Bảy chi và quả Dự lưu — MN48 §15</div><div class="kinh-body">
+<p class="pali">Evaṁ sattaṅgasamannāgatassa kho, bhikkhave, ariyasāvakassa dhammatā susamanniṭṭhā hoti sotāpattiphalasacchikiriyāya. Evaṁ sattaṅgasamannāgato kho, bhikkhave, ariyasāvako sotāpattiphalasamannāgato hotī”ti. Idamavoca bhagavā. Attamanā te bhikkhū bhagavato bhāsitaṁ abhinandunti.</p>
+<p class="viet">Như vậy, này các Tỷ-kheo, pháp tánh được khéo an trú đối với vị Thánh đệ tử thành tựu bảy chi này để chứng được quả Dự Lưu. Như vậy, này các Tỷ-kheo, vị Thánh đệ tử thành tựu bảy chi này tức là đã thành tựu Dự Lưu quả. […] Thế Tôn thuyết giảng như vậy. Các Tỷ-kheo ấy hoan hỷ, tín thọ lời Thế Tôn dạy.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:15.1–15.4</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
 </div></div>
-
-**Bảy chi này không phải là hành trang xa xôi, mà là nền tảng của sự giác ngộ đầu tiên.** Vị Thánh đệ tử (sotāpanna) là người **đã nhìn thấy Tao Lạo**, đã vượt qua sự nghi ngờ cơ bản, đã biết được đường đi. Vị ấy không còn bị sợ hãi trở lại đời sống lay động nữa.
 
 ## Giải thích (biên soạn)
 
-Kinh Kosambiya kết thúc với câu chuyện về **tranh cãi của tăng chúng** và **chữa trị của Phật pháp**. Câu chuyện không nói vị Phật có **quét sạch tranh cãi bằng lệnh thứ**, mà là **dạy con người thấy rõ ảnh hưởng của tranh cãi** rồi **cung cấp phương thế thế chữa trị**. Sáu pháp hòa kính không phải là **cứng nhắc**, mà là **linh hoạt** — từ hành động thân thể đến ý niệm, từ chia sẻ vật chất đến chia sẻ trí tuệ.
+**Từ "ai đúng" đến "mình là người thế nào".** Theo Chú giải, cuộc tranh cãi bắt đầu từ một câu hỏi Luật nhỏ. Đức Phật không phân xử câu hỏi ấy. Ngài đưa từng người về lại câu hỏi về chính mình: lúc cãi nhau, thân, khẩu, ý của ta có còn từ hòa không? Sáu pháp khả niệm không phải quy tắc để thắng một cuộc tranh luận; đó là điều kiện để cuộc tranh luận không xảy ra.
 
-Điểm đáng chú ý: **Chân chính kiến không phải là công thức học thuộc, mà là một quá trình phản chiếu cắt ngắn**, từng bước **loại bỏ phiền não và kiểm chứng**. Bảy chi này dạy ta rằng **xem thường không cứu con người, mà là sự chứng thực bằng chính kinh nghiệm** — **tôi có được an lạc từ đây không?**, **Tôi có sáng suốt rõ ràng như những người khác không?**
+**Vì sao chánh kiến đứng trên cùng.** Năm pháp đầu đều có thể bị giữ một cách hình thức. Chỉ khi mọi người cùng hướng về một mục đích — diệt khổ — thì sự hòa hợp mới có chỗ quy về, như các xà kèo quy về chóp mái. Cũng vì thế, trí thứ nhất kể "cãi vã, đả thương nhau bằng miệng lưỡi" ngang hàng với các triền cái: tranh cãi không chỉ làm hại Tăng chúng mà còn che mờ chính cái thấy của người tranh cãi.
+
+**Bảy trí là phép tự kiểm.** Bảy trí đều có dạng "vị ấy tự xét… và biết rõ…". Người tu không cần ai chứng nhận mà tự soi: tâm còn bị chiếm ngự không, có an tịnh không, phạm lỗi có phát lộ ngay không, bận việc có quên ba học không, nghe Pháp có hết lòng và có được niềm vui không. Hai ví dụ trong kinh — đứa bé rụt tay khỏi than hồng và bò mẹ trông con bê — cho thấy những phẩm chất ấy đã trở thành phản xạ tự nhiên chứ không còn là cố gắng gượng ép.
+
+Các thuật ngữ liên quan: người chưa thấy Pháp là [phàm phu](/tra-cuu/puthujjana/) (*puthujjana*); bậc Dự lưu đứng đầu hàng [hữu học](/tra-cuu/sekha/) (*sekha*). Về đời sống chung của Tăng, xem thêm [hòa hợp](/tra-cuu/hoa-hop/).
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** Trung A-hàm 141 <span class="han">聚落經</span> (*Tụ Lạc Kinh*) có nội dung tương tự nhưng ngắn hơn, không nêu bảy chi cụ thể.
-- **Tạng Pāḷi:** Ngoài MN48, kinh liên quan có MN7 (Kinh Giang Quyết), MN108 (Kinh Gopaka), và nhiều chỗ trong Tăng Nhất A-hàm (AN).
-- **English:** *Mendicants of Kosambī* (Bhikkhu Sujato).
+- **Hán tạng:** SuttaCentral **không ghi bản Hán tương đương** cho MN48 (danh sách parallels của MN48 trống; kho corpus cũng không có mục này). Bản trước của bài ghi "Trung A-hàm 141" là **sai** và đã được gỡ. Cùng *bối cảnh* tranh chấp ở Kosambī có thể đọc ở **Trung A-hàm 72 — Kinh Trường Thọ Vương Bổn Khởi** (tương đương MN128, không phải MN48), mở đầu: <span class="han">一時，佛遊拘舍彌，在瞿師羅園。爾時，拘舍彌諸比丘數共鬪諍。</span> — "Một thời Đức Phật trú tại Câu-xá-di, trong vườn Cù-sư-la. Bấy giờ các Tỳ-kheo ở Câu-xá-di đã nhiều lần cãi vã nhau." (bản Việt HT. Thích Tuệ Sỹ; tham khảo học thuật).
+- **Pāḷi:** sáu pháp khả niệm còn được dạy ở nhiều chỗ khác, ví dụ Kinh Tăng Chi AN 6.12 và Kinh Trường Bộ DN 33 (Phúng Tụng); đời sống hòa hợp mẫu mực của Tăng chúng có trong [MN31 — Tiểu Kinh Rừng Sừng Bò](/blog/mn31-tieu-kinh-rung-sung-bo/).
+- **English:** *The Mendicants of Kosambī*, Bhikkhu Sujato (SuttaCentral).
 
 ## Tra cứu trong bài
 
-- **Thuật ngữ:** [Sáu pháp hòa kính (sāraṇīyā dhammā)](/tra-cuu/hoa-hop/) · [Chân chính kiến (sammā diṭṭhi)](/tra-cuu/chan-chinh-kien/) · [Bậc vào dòng (sotāpanna)](/tra-cuu/sotapanna/) · [Triền phược (nīvaraṇa)](/tra-cuu/trien-phuoc/)
-- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tỷ-kheo](/tra-cuu/ty-kheo/)
-- **Địa danh:** [Kosambī](/tra-cuu/kosambiya/) · [Tịnh xá Ghosita](/tra-cuu/ghosita/)
+- **Thuật ngữ:** [Lục hòa / sáu pháp khả niệm](/tra-cuu/luc-hoa/) · [Hòa hợp](/tra-cuu/hoa-hop/) · [Phàm phu (puthujjana)](/tra-cuu/puthujjana/) · [Hữu học (sekha)](/tra-cuu/sekha/)
+- **Nhân vật / tập thể:** [Đức Phật](/tra-cuu/duc-phat/) · [Tăng-già](/tra-cuu/tang-gia/)
+- **Địa danh:** [Kosambī](/tra-cuu/kosambi/)
 
-<!-- coverage: §1-3=Bối cảnh tranh cãi Kosambī, §4-5=Đức Phật gọi và chất vấn, §6=Sáu pháp hòa kính, §7=Chân chính kiến là nắm chính, §8-15=Bảy chi của bậc vào dòng (phát minh từ, tập luyện, vị trí độc nhất, bản tánh xử xử nhanh gọn, ưu tiên ba học, sức mạnh chuyên chú, sức mạnh lĩnh hội), §16=Quả Dự Lưu. -->
+<!-- coverage: §1-2=Bối cảnh + Tranh cãi ở Kosambī, §3-4=Tranh cãi ở Kosambī (báo tin, Phật cho gọi), §5=Do biết gì do thấy gì, §6=Sáu pháp khả niệm, §7=Chánh kiến là chóp mái, §8=Trí thứ nhất, §9=Trí thứ hai, §10=Trí thứ ba, §11=Trí thứ tư, §12=Trí thứ năm, §13=Trí thứ sáu, §14=Trí thứ bảy, §15=Bảy chi và quả Dự lưu -->
 
 ## Nguồn tham khảo
 
-- Pāḷi: [suttacentral.net/mn48/pli/ms](https://suttacentral.net/mn48/pli/ms)
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/mn48/pli/ms](https://suttacentral.net/mn48/pli/ms)
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn48/vi/minh_chau](https://suttacentral.net/mn48/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn48/en/sujato](https://suttacentral.net/mn48/en/sujato)
-- Chú Giải (Papañcasūdanī), bản Việt: https://vietheravada.net/ebook/chugiaitrungbokinh.pdf
-- Trang kinh: [suttacentral.net/mn48](https://suttacentral.net/mn48)
-
-[^1]: Bảy chi (sattaṅga) trong kinh này không phải "bảy yếu tố của bồ đề" (sattabojjhaṅga) mà là bảy loại trí tuệ (ñāṇa) hay năng lực (bala) của vị đệ tử.
+- Trung A-hàm 72 (Hán, Taishō T26) — bối cảnh Kosambī: [suttacentral.net/ma72/lzh/taisho](https://suttacentral.net/ma72/lzh/taisho) · Việt HT. Thích Tuệ Sỹ: [suttacentral.net/ma72/vi/tue_sy](https://suttacentral.net/ma72/vi/tue_sy)
+- Chú Giải Trung Bộ Kinh, bản Việt - https://vietheravada.net/ebook/chugiaitrungbokinh.pdf (Kosambiyasuttavaṇṇanā, tr. 903–926)
