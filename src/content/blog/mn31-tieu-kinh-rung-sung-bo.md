@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn31", "cūḷagosiṅga", "hòa hợp", "tăng đoàn", "anuruddha", "từ bi", "thiền"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn31-hero.webp"
+heroImage: "/images/posts/mn31-hero-v2.webp"
 heroAlt: "Tiểu Kinh Rừng Sừng Bò — ba Tôn giả sống hòa hợp như nước với sữa"
 source: "SuttaCentral — MN 31 (Cūḷagosiṅga Sutta)"
 draft: false

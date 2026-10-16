@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma170", "anh vũ kinh", "nghiệp", "nghiệp phân biệt", "hán tạng"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
-heroImage: "/images/posts/ma170-hero.webp"
+heroImage: "/images/posts/ma170-hero-v2.webp"
 heroAlt: "Kinh Anh Vũ — Trung A-hàm 170, bản Hán tạng tương đương MN135"
 source: "SuttaCentral — MA 170 鸚鵡經 (Taishō T26 no.170)"
 draft: false

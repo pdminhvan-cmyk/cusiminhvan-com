@@ -6,7 +6,7 @@ category: "kien-thuc-bo-tro"
 subcategory: "khai-luan-phat-hoc"
 tags: ["khái luận phật học", "khổ", "dukkha", "tứ diệu đế", "bi quan", "lạc quan", "như thật", "vị ngọt nguy hiểm xuất ly", "niết-bàn", "sn56.11", "mn13", "cư sĩ"]
 work: "Kinh Chuyển Pháp Luân (SN 56.11) · Đại kinh Khổ uẩn (MN 13)"
-heroImage: "/images/posts/doi-la-kho-hero.webp"
+heroImage: "/images/posts/doi-la-kho-hero-v2.webp"
 heroAlt: "“Đời là khổ” — nhận định hay thái độ? Phật giáo không bi quan, không lạc quan mù quáng mà nhìn đời như thật (SN 56.11 · MN 13)"
 source: "SuttaCentral — SN 56.11, SN 38.14, MN 13, Dhp 204, MA 31, MA 99; Khái luận về Phật học (TS. Thích Viên Trí); Đức Phật Thích-ca đã xuất hiện như thế (2009)"
 draft: false

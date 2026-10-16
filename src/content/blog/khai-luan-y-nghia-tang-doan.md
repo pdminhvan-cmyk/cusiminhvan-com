@@ -6,7 +6,7 @@ category: "kien-thuc-bo-tro"
 subcategory: "khai-luan-phat-hoc"
 tags: ["khái luận phật học", "tăng đoàn", "tăng-già", "tam bảo", "lục hòa", "ni đoàn", "phước điền", "hoằng pháp", "sn4.5", "mn48", "cư sĩ"]
 work: "Kinh Bẫy sập (SN 4.5) · Kinh Kosambiya (MN 48) · Kinh Ngọn cờ (SN 11.3)"
-heroImage: "/images/posts/tang-doan-y-nghia-hero.webp"
+heroImage: "/images/posts/tang-doan-y-nghia-hero-v2.webp"
 heroAlt: "Ý nghĩa sự thành lập Tăng đoàn xưa và nay — đóng góp cho xã hội (SN 4.5 · MN 48)"
 source: "SuttaCentral — SN 4.5, SN 11.3, MN 48; Khái luận về Phật học (TS. Thích Viên Trí); Đức Phật Thích-ca đã xuất hiện như thế (2009)"
 draft: false

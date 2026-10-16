@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma171", "phân biệt đại nghiệp", "nghiệp", "hán tạng", "tái sinh"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
-heroImage: "/images/posts/ma171-hero.webp"
+heroImage: "/images/posts/ma171-hero-v2.webp"
 heroAlt: "Phân Biệt Đại Nghiệp — Trung A-hàm 171, bản Hán tạng tương đương MN136"
 source: "SuttaCentral — MA 171 分別大業經 (Taishō T26 no.171)"
 draft: false

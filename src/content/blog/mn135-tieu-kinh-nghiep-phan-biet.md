@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn135", "nghiệp", "kamma", "nghiệp phân biệt", "cūḷakammavibhaṅga"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn135-hero.webp"
+heroImage: "/images/posts/mn135-hero-v2.webp"
 heroAlt: "Tiểu Kinh Nghiệp Phân Biệt — chúng sinh là chủ nhân của nghiệp"
 source: "SuttaCentral — MN 135 (Cūḷakammavibhaṅga Sutta)"
 draft: false

@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn128", "tùy phiền não", "upakkilesa", "hòa hợp", "thiền định", "hào quang"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn128-hero.webp"
+heroImage: "/images/posts/mn128-hero-v2.webp"
 heroAlt: "Kinh Tùy Phiền Não — mười một tùy phiền não của tâm và nếp sống hòa hợp"
 source: "SuttaCentral — MN 128 (Upakkilesa Sutta)"
 draft: false

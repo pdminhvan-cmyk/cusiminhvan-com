@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-phap-cu"
 tags: ["pháp cú", "dhammapada", "lời phật dạy", "chư ác mạc tác"]
 source: "SuttaCentral — Dhammapada 183"
-heroImage: "/images/posts/dhp183-hero.webp"
+heroImage: "/images/posts/dhp183-hero-v2.webp"
 heroAlt: "Kệ Pháp Cú 183 — lời dạy cô đọng của chư Phật"
 draft: false
 ---

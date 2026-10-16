@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn136", "nghiệp", "mahākammavibhaṅga", "nghiệp phân biệt", "tái sinh"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn136-hero.webp"
+heroImage: "/images/posts/mn136-hero-v2.webp"
 heroAlt: "Đại Kinh Nghiệp Phân Biệt — bốn hạng người và quả báo nghiệp"
 source: "SuttaCentral — MN 136 (Mahākammavibhaṅga Sutta)"
 draft: false

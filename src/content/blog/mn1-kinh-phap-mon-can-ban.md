@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mūlapariyāya", "mn1", "pháp môn căn bản", "maññanā", "địa đại"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn1-hero-v2.webp"
+heroImage: "/images/posts/mn1-hero-v3.webp"
 heroAlt: "Kinh Pháp Môn Căn Bản — gốc rễ của mọi pháp trong cách tâm nhận thức vạn vật"
 source: "SuttaCentral — MN 1 (Mūlapariyāya Sutta)"
 draft: false

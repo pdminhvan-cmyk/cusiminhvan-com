@@ -6,7 +6,7 @@ category: "kien-thuc-bo-tro"
 subcategory: "khai-luan-phat-hoc"
 tags: ["khái luận phật học", "cuộc đời đức phật", "xuất gia", "khổ hạnh", "trung đạo", "thành đạo", "tam minh", "thánh cầu", "mn26", "mn36", "cư sĩ"]
 work: "Kinh Thánh cầu (MN26) · Đại kinh Saccaka (MN36)"
-heroImage: "/images/posts/xuat-gia-thanh-dao-hero.webp"
+heroImage: "/images/posts/xuat-gia-thanh-dao-hero-v2.webp"
 heroAlt: "Từ xuất gia đến thành đạo — bài học cho người cư sĩ (Thánh cầu, MN 26 · MN 36)"
 source: "SuttaCentral — MN 26, MN 36, MA 204; Khái luận về Phật học (TS. Thích Viên Trí); Đức Phật Thích-ca đã xuất hiện như thế (2009)"
 draft: false
