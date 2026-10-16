@@ -38,6 +38,16 @@ export const subcategories: Record<string, { slug: string; name: string; desc: s
     { slug: 'trung-a-ham', name: 'Trung A-hàm', desc: 'Madhyama Āgama (中阿含) — Trung A-hàm thuộc Hán tạng, tương đương Trung Bộ của tạng Pāḷi.' },
     { slug: 'kinh-phap-cu', name: 'Kinh Pháp Cú', desc: 'Dhammapada — Kinh Pháp Cú: 423 câu kệ thuộc Tiểu Bộ, tạng Pāḷi; đối chiếu Pháp Cú kinh (法句經) Hán tạng.' },
   ],
+  'kien-thuc-bo-tro': [
+    { slug: 'lich-su-viet-nam', name: 'Lịch sử Việt Nam', desc: 'Lịch sử Việt Nam — bối cảnh dân tộc, văn hoá để hiểu sự du nhập và phát triển của Phật giáo.' },
+    { slug: 'lich-su-phat-giao-the-gioi', name: 'Lịch sử Phật giáo thế giới', desc: 'Tiến trình Phật giáo trên thế giới: các bộ phái, sự truyền bá Nam truyền, Bắc truyền, Tạng truyền.' },
+    { slug: 'lich-su-phat-giao-viet-nam', name: 'Lịch sử Phật giáo Việt Nam', desc: 'Phật giáo Việt Nam qua các thời kỳ: du nhập, các thiền phái, nhân vật và di sản.' },
+    { slug: 'lich-su-phat-giao-an-do', name: 'Lịch sử Phật giáo Ấn Độ', desc: 'Phật giáo Ấn Độ: thời Đức Phật, các kỳ kết tập, bộ phái, Đại thừa và sự suy tàn.' },
+    { slug: 'lich-su-phat-giao-trung-quoc', name: 'Lịch sử Phật giáo Trung Quốc', desc: 'Phật giáo Trung Quốc: truyền dịch kinh điển, các tông phái và ảnh hưởng đến Đông Á.' },
+    { slug: 'khai-luan-phat-hoc', name: 'Khái luận Phật học', desc: 'Những khái niệm và giáo lý nền tảng của Phật học, trình bày có hệ thống.' },
+    { slug: 'tieng-han-co', name: 'Tiếng Hán cổ', desc: 'Tiếng Hán cổ (文言) để đọc kinh điển Hán tạng: chữ, ngữ pháp, thuật ngữ.' },
+    { slug: 'tieng-pali', name: 'Tiếng Pāḷi', desc: 'Tiếng Pāḷi để đọc kinh điển Nam truyền: chữ viết, ngữ pháp, từ vựng.' },
+  ],
 };
 
 export function categoryName(slug: string) {
