@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma72", "trường thọ vương", "nhẫn nhục", "từ tâm", "hòa hợp", "tai hoạn của tâm"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含經)"
-heroImage: "/images/posts/ma72-hero-v2.webp"
+heroImage: "/images/posts/ma72-hero-v3.webp"
 heroAlt: "Kinh Trường Thọ Vương Bổn Khởi — Trung A-hàm 72, bản Hán tạng tương đương MN128"
 source: "SuttaCentral — MA 72 長壽王本起經 (Taishō T01 no.26)"
 draft: false

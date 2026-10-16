@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma106", "kinh tưởng", "thần ngã", "vô ngã", "hán tạng", "mūlapariyāya"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含經)"
-heroImage: "/images/posts/ma106-hero-v2.webp"
+heroImage: "/images/posts/ma106-hero-v3.webp"
 heroAlt: "Kinh Tưởng — Trung A-hàm 106, bản Hán tạng tương đương MN1 Kinh Pháp Môn Căn Bản"
 source: "SuttaCentral — MA 106 想經 (Taishō T26 no.106)"
 draft: false

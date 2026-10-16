@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma185", "ngưu giác sa-la lâm", "hòa hợp", "hán tạng", "a-na-luật-đà", "từ bi"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
-heroImage: "/images/posts/ma185-hero-v2.webp"
+heroImage: "/images/posts/ma185-hero-v3.webp"
 heroAlt: "Kinh Ngưu Giác Sa-la Lâm — Trung A-hàm 185, bản Hán tạng tương đương MN31"
 source: "SuttaCentral — MA 185 牛角娑羅林經 (Taishō T26 no.185)"
 draft: false
