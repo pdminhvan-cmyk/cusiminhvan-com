@@ -113,6 +113,11 @@ img { max-width: 100%; height: auto; }
 .prose p { margin: 1.1rem 0; }
 .prose p, .prose li, .prose blockquote, .prose .kinh-body p { text-align: justify; text-justify: inter-word; hyphens: manual; }
 .prose .kinh-cite, .prose figcaption, .prose td, .prose th { text-align: left; }
+.prose table { width: 100%; border-collapse: collapse; margin: 1.4rem 0; font-size: 0.97rem; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; display: block; overflow-x: auto; }
+.prose th, .prose td { border: 1px solid var(--border); padding: 0.55rem 0.75rem; vertical-align: top; }
+.prose thead th { background: var(--accent); color: #fff; font-weight: 600; }
+.prose tbody tr:nth-child(even) td { background: var(--bg-soft); }
+.prose tbody td:first-child { font-weight: 600; }
 .prose h2 { border-bottom: 1px solid var(--border); padding-bottom: 0.3rem; }
 .prose img { border-radius: 12px; margin: 1.4rem 0; }
 .prose blockquote { border-left: 4px solid var(--accent); background: var(--bg-soft); margin: 1.4rem 0; padding: 0.8rem 1.2rem; font-family: var(--serif); font-style: italic; border-radius: 0 8px 8px 0; }
