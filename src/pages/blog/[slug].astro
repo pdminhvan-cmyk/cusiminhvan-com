@@ -21,7 +21,7 @@ const allPosts = await getCollection('blog', ({ data }) => !data.draft);
 const related = allPosts
   .filter((p) => p.data.category === data.category && p.slug !== post.slug)
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
-  .slice(0, 3);
+  .slice(0, 10);
 
 const shareText = encodeURIComponent(data.title);
 const shareUrl = encodeURIComponent(url);
