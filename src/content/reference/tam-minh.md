@@ -1,0 +1,24 @@
+---
+term: "Ba minh (tevijjā)"
+type: thuat-ngu
+aliases: ["tam minh", "tevijjā", "三明"]
+summary: "Ba trí chứng được trong đêm thành đạo: Túc mạng minh, Thiên nhãn minh (sanh tử trí) và Lậu tận minh."
+posts:
+  - slug: "khai-luan-xuat-gia-den-thanh-dao"
+    title: "Từ xuất gia đến thành đạo: bài học cho người cư sĩ"
+related:
+  - label: "Từ xuất gia đến thành đạo: bài học cho người cư sĩ"
+    url: "/blog/khai-luan-xuat-gia-den-thanh-dao/"
+  - label: "MN26 — Kinh Thánh cầu (SuttaCentral)"
+    url: "https://suttacentral.net/mn26/vi/minh_chau"
+updated: 2026-10-15
+---
+
+**Định nghĩa.** *Tevijjā* — ba minh: (1) **Túc mạng minh** — nhớ các đời sống quá khứ; (2) **Thiên nhãn minh** — thấy chúng sanh chết đây sanh kia tùy theo nghiệp; (3) **Lậu tận minh** — biết như thật Bốn Thánh Đế và các lậu hoặc, tâm thoát khỏi dục lậu, hữu lậu, vô minh lậu.
+
+**Vai trò trong kinh.** Đại kinh Saccaka (MN36) kể Đức Phật chứng ba minh lần lượt trong canh đầu, canh giữa, canh cuối của đêm thành đạo, mỗi minh đều "do Ta sống không phóng dật, nhiệt tâm, tinh cần". Bản sự tích của BS. Lê Đình Thám cũng thuật "đầu hôm đặng Túc mạng minh… nửa đêm đặng Thiên nhãn minh… cuối đêm đặng Lậu tận minh" (*Đức Phật Thích-ca đã xuất hiện như thế*, tr. 162). Xem thêm [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/), [Thiền](/tra-cuu/thien-jhana/).
+
+**Đối chiếu ngôn ngữ.** Pāḷi *tevijjā* (pubbenivāsānussatiñāṇa, cutūpapātañāṇa, āsavakkhayañāṇa) · Sanskrit *trividyā* · Hán **三明** · English *the three knowledges*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral — MN26](https://suttacentral.net/mn26), [SuttaCentral — MN36](https://suttacentral.net/mn36), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

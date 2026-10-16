@@ -2,7 +2,9 @@
 term: "Tứ Diệu Đế"
 type: thuat-ngu
 summary: "Bốn chân lý cao quý: Khổ, Tập (nguyên nhân khổ), Diệt (chấm dứt khổ), Đạo (con đường diệt khổ). Nền tảng giáo lý nhà Phật."
-posts: []
+posts:
+  - slug: "khai-luan-xuat-gia-den-thanh-dao"
+    title: "Từ xuất gia đến thành đạo: bài học cho người cư sĩ"
 related: []
 ---
 

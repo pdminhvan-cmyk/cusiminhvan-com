@@ -3,6 +3,8 @@ term: "Pháp thượng nhân (uttari manussadhamma)"
 type: thuat-ngu
 summary: "Pháp vượt trên người thường: thiền chứng, tri kiến thù thắng xứng đáng bậc Thánh."
 posts:
+  - slug: "khai-luan-xuat-gia-den-thanh-dao"
+    title: "Từ xuất gia đến thành đạo: bài học cho người cư sĩ"
   - slug: "mn31-tieu-kinh-rung-sung-bo"
     title: "MN31 — Tiểu Kinh Rừng Sừng Bò"
   - slug: "ma185-kinh-nguu-giac-sa-la-lam"
