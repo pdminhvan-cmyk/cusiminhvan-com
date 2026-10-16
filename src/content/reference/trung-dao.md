@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["Trung đạo", "majjhimā paṭipadā", "中道"]
 summary: "Con đường tránh hai cực đoan — đắm say dục lạc và hành hạ thân xác (khổ hạnh) — mà Đức Phật khám phá trước đêm thành đạo; cụ thể hóa thành Bát chánh đạo."
 posts:
+  - slug: "khai-luan-doi-la-kho"
+    title: "“Đời là khổ” — Đạo Phật bi quan, yếm thế hay nhìn đời như thật?"
   - slug: "khai-luan-xuat-gia-den-thanh-dao"
     title: "Từ xuất gia đến thành đạo: bài học cho người cư sĩ"
 related:
