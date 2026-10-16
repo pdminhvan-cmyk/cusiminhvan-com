@@ -1,0 +1,34 @@
+---
+term: "Tùy phiền não (upakkilesa)"
+type: "thuat-ngu"
+aliases: ["upakkilesa", "cấu uế của tâm", "tùy phiền não"]
+summary: "Upakkilesa — những cấu uế/phiền não phụ làm vẩn đục tâm, khiến định lực và 'hào quang' trong thiền biến mất. MN128 liệt kê mười một tùy phiền não mà Đức Phật đã lần lượt nhận diện và đoạn trừ trước khi thành đạo."
+posts:
+  - slug: "mn128-kinh-tuy-phien-nao"
+    title: "MN128 — Kinh Tùy Phiền Não"
+related:
+  - label: "MN128 — Kinh Tùy Phiền Não"
+    url: "/blog/mn128-kinh-tuy-phien-nao/"
+updated: 2026-10-16
+---
+
+**Tùy phiền não** (Pāḷi *upakkilesa*) là những cấu uế, phiền não phụ làm vẩn đục tâm. Trong [MN128](/blog/mn128-kinh-tuy-phien-nao/), Đức Phật kể lại rằng trước khi thành đạo, Ngài nhận thấy "hào quang" (ánh sáng) và sự thấy các sắc pháp khởi lên trong thiền rồi lại biến mất; truy tìm nguyên nhân, Ngài lần lượt nhận diện **mười một tùy phiền não của tâm** và đoạn trừ từng cái:
+
+1. Nghi hoặc (*vicikicchā*)
+2. Không tác ý (*amanasikāra*)
+3. Hôn trầm – thụy miên (*thinamiddha*)
+4. Sợ hãi (*chambhitatta*)
+5. Phấn chấn quá độ (*ubbilla*)
+6. Thô trọng, dâng trào (*duṭṭhulla*)
+7. Quá tinh tấn (*accāraddhavīriya*)
+8. Quá biếng nhác (*atilīnavīriya*)
+9. Dục cầu, ái (*abhijappā*)
+10. Tưởng sai biệt (*nānattasaññā*)
+11. Quá chú tâm đến các sắc pháp (*atinijjhāyitatta rūpānaṁ*)
+
+Sau khi đoạn trừ, tâm được định tĩnh, Ngài tu tập định theo nhiều cách và thành tựu tri kiến giải thoát.
+
+**Đối chiếu ngôn ngữ.** Pāḷi *upakkilesa* · Sanskrit *upakleśa* · Hán **隨煩惱 (tùy phiền não)** · English *imperfections / corruptions of the mind*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral — MN 128](https://suttacentral.net/mn128), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
