@@ -47,7 +47,11 @@ Nhưng Phạm-ma-đạt-đa ba lần trở lại gây chiến. Vua Trường Th�
 
 ## Trường Sanh đồng tử ra đời
 
-Ở Ba-la-nại, vua Trường Thọ đổi tên là "Trường Thọ Bác sĩ", nương nhờ nhà Bà-la-môn quốc sư. Vợ ông mang thai một người con "có đức", sau sinh ra, đặt tên là **Trường Sanh đồng tử**, gửi nuôi bí mật; lớn lên đồng tử thông thạo mọi tài nghệ, thông minh xuất chúng. *(¶11–36 — truyện triển khai chi tiết, tóm lược ở đây.)*
+Ở Ba-la-nại, vua Trường Thọ đi khắp thôn ấp "cầu học rộng nghe nhiều", nhờ vậy đổi tên là **Trường Thọ Bác sĩ**; ông vào thành dùng vẻ mặt tươi cười và âm nhạc vi diệu nên được giới hào quý mến mộ, rồi được **Bà-la-môn quốc sư** của Phạm-ma-đạt-đa cho nương nhờ, đem cả vợ đến ở (¶10–17).
+
+Sau đó vợ ông mang thai, trong lòng khởi một **cơn thèm kỳ lạ**: muốn thấy bốn loại quân trận dàn ra, gươm tuốt sáng loáng đi qua, và muốn **uống nước mài dao** — nếu không được thì sẽ chết (¶18–22). Trường Thọ Bác sĩ buồn rầu, đánh nhạc ai oán; quốc sư gặng hỏi mới biết chuyện. Khi đến thăm, quốc sư thấy vợ Bác sĩ đang mang **"một người con có đức"**, liền quỳ xuống chắp tay ba lần khen: "**Vua nước Câu-sa-la sẽ sanh!**" và ra lệnh giữ kín (¶23–30).
+
+Quốc sư tâu Phạm-ma-đạt-đa rằng "có vì sao hữu đức xuất hiện", xin vua cho dàn bốn loại quân diễn hành và biểu dương quân uy bằng nước mài dao; nhờ đó vợ Bác sĩ được thỏa ước nguyện, hết sầu, rồi hạ sanh con, đặt tên **Trường Sanh đồng tử**, gửi người nuôi bí mật. Lớn lên, đồng tử thông thạo mọi tài nghệ của hàng vua Sát-lị (cỡi voi, ngựa, bắn cung, đánh tay, đánh xe…), dũng mãnh, thông minh xuất chúng (¶31–36).
 
 ## Vua Trường Thọ bị bắt — lời trăng trối "hãy hành nhân từ"
 
@@ -59,11 +63,13 @@ Phạm-ma-đạt-đa phát hiện tung tích, cho bắt vua Trường Thọ, d�
 <span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma72/lzh/taisho" target="_blank" rel="noopener">ma72/lzh/taisho</a> · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a></span>
 </div></div>
 
-Phạm-ma-đạt-đa sợ dân Ba-la-nại cầu phước cho vua Trường Thọ nên vội hạ lệnh giết vua, **chặt thành bảy đoạn**. *(¶42–52)*
+Nghe lời cha, Trường Sanh đồng tử bảo dân hào quý Ba-la-nại bố thí, tu phước, **chú nguyện cho vua Trường Thọ được an ổn, giải thoát**. Phạm-ma-đạt-đa nghe vậy thì kinh hãi, tóc lông dựng đứng, sợ dân phản mình nên **vội hạ lệnh giết vua Trường Thọ, chặt thành bảy đoạn** (¶44–49).
+
+Trường Sanh đồng tử bèn khuyên dân lấy lụa mới liệm bảy đoạn thi hài, dùng hương chất củi hỏa táng, lập miếu thờ, và gửi thư cảnh cáo Phạm-ma-đạt-đa "ngươi không sợ sau này bị con cháu gieo họa sao?". Rồi mẹ con đồng tử cùng dong một xe trốn khỏi Ba-la-nại (¶50–55).
 
 ## Trường Sanh đồng tử và cơ hội báo thù
 
-Trường Sanh đổi tên, lần hồi vào hầu chính Phạm-ma-đạt-đa, được vua tin cẩn giao cả kiếm hộ thân. Một lần đi săn, vua gối đầu lên gối Trường Sanh mà ngủ. Cơ hội báo thù đã đến: đồng tử tuốt gươm — nhưng nhớ lời cha, lại tra gươm vào vỏ.
+Giống như cha, Trường Sanh đồng tử đi cầu học, đổi tên là **Trường Sanh Bác sĩ**, rồi cũng bằng vẻ mặt tươi cười và âm nhạc vi diệu mà lần hồi vào hầu chính **Phạm-ma-đạt-đa**. Vua không biết lai lịch, hết lòng tin cẩn, giao cả kiếm hộ thân cho đồng tử (¶56–67). Một lần vua đi săn, mệt, gối đầu lên gối Trường Sanh mà ngủ. Cơ hội báo thù đã đến: đồng tử tuốt gươm — nhưng nhớ lời cha, lại tra gươm vào vỏ.
 
 <div class="kinh"><div class="kinh-head">Tuốt gươm rồi nhớ lời cha — MA 72 ¶68–69</div><div class="kinh-body">
 <p class="han">長生博士作是念已，即拔利刀，著加赦國王梵摩達哆頸上而作是語：『我今殺汝！我今殺汝！』長生博士復作是念：『我為不是。所以者何？憶父昔日在標下時，臨終語我：「童子可忍！童子可忍！莫起怨結，但當行慈。」』憶已，舉刀還內鞘中。</p>
@@ -80,6 +86,8 @@ Vua giật mình tỉnh mộng. Trường Sanh bày tỏ thân phận và giải
 <p class="viet">—Này Đồng tử, khanh nói rằng: ‘Đồng tử hãy nhẫn, Đồng tử hãy nhẫn”, ta đã rõ nghĩa ấy. Nhưng Đồng tử lại nói: ‘Chớ khởi oán kết, mà phải thực hành nhân từ’, là nghĩa thế nào? […] —Tâu Thiên vương, chớ khởi oán kết mà phải thực hành nhân từ, chính là việc làm này vậy.</p>
 <span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma72/lzh/taisho" target="_blank" rel="noopener">ma72/lzh/taisho</a> · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a></span>
 </div></div>
+
+Vua muốn trao cả nước mình cho đồng tử để tạ ơn tha mạng, nhưng Trường Sanh thưa: "Bổn quốc của Thiên vương thuộc Thiên vương; chỉ xin hoàn lại bổn quốc của cha thần". Về cung, vua hỏi quần thần sẽ xử thế nào nếu bắt được con vua Trường Thọ — kẻ nói chặt tay, chặt chân, kẻ nói giết; vua bèn chỉ ra đó chính là Trường Sanh đang đứng đây, răn họ chớ khởi ác ý vì "đồng tử đã làm việc rất khó là tha mạng cho ta". Rồi vua **tắm gội, xức hương, ban y phục cho Trường Sanh, cho ngồi ngự sàng vàng, gả con gái và trả lại bổn quốc** (¶76–86).
 
 ## Bài học cho các Tỳ-kheo
 
