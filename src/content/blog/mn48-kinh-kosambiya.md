@@ -186,7 +186,7 @@ Các thuật ngữ liên quan: người chưa thấy Pháp là [phàm phu](/tra-
 ## Đối chiếu các tạng
 
 - **Hán tạng:** SuttaCentral **không ghi bản Hán tương đương** cho MN48 (danh sách parallels của MN48 trống; kho corpus cũng không có mục này). Bản trước của bài ghi "Trung A-hàm 141" là **sai** và đã được gỡ. Cùng *bối cảnh* tranh chấp ở Kosambī có thể đọc ở **Trung A-hàm 72 — Kinh Trường Thọ Vương Bổn Khởi** (tương đương MN128, không phải MN48), mở đầu: <span class="han">一時，佛遊拘舍彌，在瞿師羅園。爾時，拘舍彌諸比丘數共鬪諍。</span> — "Một thời Đức Phật trú tại Câu-xá-di, trong vườn Cù-sư-la. Bấy giờ các Tỳ-kheo ở Câu-xá-di đã nhiều lần cãi vã nhau." (bản Việt HT. Thích Tuệ Sỹ; tham khảo học thuật).
-- **Pāḷi:** sáu pháp khả niệm còn được dạy ở nhiều chỗ khác, ví dụ Kinh Tăng Chi AN 6.12 và Kinh Trường Bộ DN 33 (Phúng Tụng); đời sống hòa hợp mẫu mực của Tăng chúng có trong [MN31 — Tiểu Kinh Rừng Sừng Bò](/blog/mn31-tieu-kinh-rung-sung-bo/).
+- **Pāḷi:** sáu pháp khả niệm còn được nhắc lại ở những chỗ khác trong Nikāya; đời sống hòa hợp mẫu mực của Tăng chúng có trong [MN31 — Tiểu Kinh Rừng Sừng Bò](/blog/mn31-tieu-kinh-rung-sung-bo/).
 - **English:** *The Mendicants of Kosambī*, Bhikkhu Sujato (SuttaCentral).
 
 ## Tra cứu trong bài
