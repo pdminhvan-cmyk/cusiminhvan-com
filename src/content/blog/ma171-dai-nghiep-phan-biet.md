@@ -43,7 +43,7 @@ Tôn giả Tam-di-đề ở thiền thất Vô sự. Dị học Bô-la-đà Tử
 <p class="han">世尊無量方便說，若故作業，作已成者，我說無不受報，或現世受，或後世受。若不故作業，作已成者，我不說必受報也。</p>
 <p class="viet">“Hiền giả Bô-la-đà Tử, Đức Thế Tôn đã dùng vô số phương tiện nói rằng ‘Nếu cố ý tạo tác nghiệp, khi tác đã thành, Ta nói không có việc không thọ báo, hoặc hiện tại thọ báo, hoặc đời sau thọ báo. Nếu không cố ý tạo tác nghiệp, khi tác đã thành, Ta không nói chắc chắn phải thọ báo.’”</p>
 <p class="viet">Dị học Bô-la-đà Tử ba lần nhắc lại câu ấy với Tôn giả Tam-di-đề rằng:</p>
-<p class="viet">“Hiền giả Bô-la-đà Tử, chớ có nói như vậy, chó có hủy báng Đức Thế Tôn. Hủy báng Thế Tôn là bất thiện. Thế Tôn không nói như vậy.</p>
+<p class="viet">“Hiền giả Bô-la-đà Tử, chớ có nói như vậy, chớ có hủy báng Đức Thế Tôn. Hủy báng Thế Tôn là bất thiện. Thế Tôn không nói như vậy.</p>
 <span class="kinh-cite">MA 171 — T26 0706b23–c08</span>
 </div></div>
 
