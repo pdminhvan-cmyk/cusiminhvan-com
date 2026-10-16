@@ -19,7 +19,9 @@ if (!process.env.CLOUDFLARE_API_TOKEN) { console.error('THIEU CLOUDFLARE_API_TOK
 const GH_USER = process.env.GITHUB_USER, GH_PAT = process.env.GITHUB_PAT;
 const GH_REPO = 'github.com/vuaivn/cusiminhvan-com.git';
 const GH_AUTH = (GH_USER && GH_PAT) ? `https://${GH_USER}:${GH_PAT}@${GH_REPO}` : `https://${GH_REPO}`;
-const fetchOrigin = () => sh(`git fetch ${GH_AUTH} main:refs/remotes/origin/main`);
+// che PAT khoi log (token van trong list rotate, nhung khong in ra)
+const shMasked = (c, label) => { console.log('$ ' + label); return execSync(c, { stdio: 'inherit', cwd: HERE }); };
+const fetchOrigin = () => shMasked(`git fetch ${GH_AUTH} main:refs/remotes/origin/main`, 'git fetch origin main (auth)');
 
 // 1) --push: commit (neu co file sua) + dong bo + day MOI commit chua len GitHub
 if (process.argv.includes('--push')) {
@@ -35,7 +37,7 @@ if (process.argv.includes('--push')) {
   // push neu local co commit CHUA day (du da commit tu truoc, khong con file dirty)
   const ahead = Number(run('git rev-list --count origin/main..HEAD') || '0');
   if (ahead > 0) {
-    sh(`git push ${GH_AUTH} HEAD:main`);
+    shMasked(`git push ${GH_AUTH} HEAD:main`, 'git push origin HEAD:main (auth)');
     console.log(`Da push ${ahead} commit.`);
   } else console.log('Local da khop origin — khong co commit nao de push.');
 }

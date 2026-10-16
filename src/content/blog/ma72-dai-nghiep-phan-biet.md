@@ -1,151 +1,215 @@
 ---
-title: "MA72 — Kinh Trường Thọ Vương Bổn Khởi (長壽王本起經)"
-description: "Vua Trường Thọ, nước Câu-sa-la, tấn công vua Phạm-ma-đạt-đa; ở cùng ba vị tôn giả sống hòa hợp như nước với sữa. Mười một tùy phiền não khiến định lực biến mất — trích Trung A-hàm MA72, bản song tạng của MN128."
+title: "MA72 — Kinh Trường Thọ Vương Bổn Khởi (Trung A-hàm 72, tương đương MN128)"
+description: "Nhân Tăng chúng Câu-xá-di cãi vã, Đức Phật kể truyện vua Trường Thọ và Trường Sanh đồng tử — bài học 'chớ khởi oán kết, hãy hành nhân từ'. Rồi Ngài đến rừng với ba Tôn giả sống hòa hợp 'như nước với sữa', và dạy về các tai hoạn của tâm làm ánh sáng trong thiền biến mất. Trích nguyên văn Hán (Taishō) + bản dịch Tuệ Sỹ. Bản song tạng của MN128."
 pubDate: 2026-10-16T07:30:00+07:00
+updatedDate: 2026-10-16T22:30:00+07:00
 category: "kinh-dien"
 subcategory: "trung-a-ham"
-tags: ["trung a-hàm", "ma72", "trường thọ", "câu-sa-la", "hòa hợp", "tùy phiền não"]
-work: "Madhyama Āgama (Trung A-hàm) — Hán tạng"
+tags: ["trung a-hàm", "ma72", "trường thọ vương", "nhẫn nhục", "từ tâm", "hòa hợp", "tai hoạn của tâm"]
+work: "Madhyama Āgama (Trung A-hàm 中阿含經)"
 heroImage: "/images/posts/ma72-hero.webp"
-heroAlt: "Kinh Trường Thọ Vương Bổn Khởi — vua Trường Thọ và ba vị tôn giả sống hòa hợp"
-source: "SuttaCentral — MA 72 (Trung A-hàm 72)"
+heroAlt: "Kinh Trường Thọ Vương Bổn Khởi — Trung A-hàm 72, bản Hán tạng tương đương MN128"
+source: "SuttaCentral — MA 72 長壽王本起經 (Taishō T01 no.26)"
 draft: false
 ---
 
-<!-- coverage: ¶1-5=Bối cảnh: Vua Phạm-ma-đạt-đa và vua Trường Thọ, ¶6-15=Cuộc chiến và sự rút lui, ¶16-30=Ba tôn giả sống hòa hợp, ¶31-50=Đức Phật hỏi về sự hòa hợp, ¶51-80=Hào quang và tùy phiền não, ¶81-110=Mười một tùy phiền não được đoạn trừ, ¶111-137=Thành tựu định và tri kiến giải thoát -->
+> **Tóm tắt nhanh:** <span class="han">長壽王本起經</span> — **Trung A-hàm 72**, bản Hán tạng tương đương [MN128 — Kinh Tùy Phiền Não](/blog/mn128-kinh-tuy-phien-nao/). Nhân Tăng chúng [Câu-xá-di (Kosambī)](/tra-cuu/kosambi/) cãi vã mãi không thôi, [Đức Phật](/tra-cuu/duc-phat/) kể lại **truyện vua Trường Thọ nước Câu-sa-la và vua Phạm-ma-đạt-đa**: vua Trường Thọ bị giết oan, con là Trường Sanh đồng tử có cơ hội báo thù nhưng nhớ lời cha trăng trối "**chớ khởi oán kết, hãy hành nhân từ**" nên tha mạng kẻ thù — và nhờ vậy được trả lại nước. Rồi Đức Phật rời chúng, đến rừng với ba Tôn giả [A-na-luật-đà](/tra-cuu/anuruddha/), [Nan-đề](/tra-cuu/nandiya/), [Kim-tì-la](/tra-cuu/kimbila/) sống [hòa hợp](/tra-cuu/hoa-hop/) "như nước với sữa", và dạy về **mười một tai hoạn của tâm** (các [tùy phiền não](/tra-cuu/tuy-phien-nao/)) làm "ánh sáng thấy sắc" trong thiền biến mất.
 
-> **Tóm tắt nhanh:** Bản Hán-tạng (MA72) của MN128. Câu chuyện mở đầu bằng **vua Trường Thọ** nước Câu-sa-la và vua **Phạm-ma-đạt-đa** nước Gia-xá. Ba vị tôn giả **A-na-luật-đà** (Anuruddha), **Na-ni-đề** (Nandiya) và **ca-liên** (Kimbila) sống chung hòa hợp, an lạc, "như nước với sữa". Đức Phật dạy về **mười một tùy phiền não** của tâm khiến "hào quang" và sự thấy sắc pháp biến mất — chính những cấu uế này Ngài đã lần lượt đoạn trừ trước khi thành đạo.
+> 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN128 — Kinh Tùy Phiền Não (Upakkilesa Sutta)](/blog/mn128-kinh-tuy-phien-nao/).
 
-## Bối cảnh — Nước Gia-xá, Nước Câu-sa-la, và Vua Phạm-ma-đạt-đa
+## Bối cảnh — Tăng chúng Câu-xá-di cãi vã
 
-Một thời Đức Phật trú ở **Đại thợ** (Jetavana) của vua **Phạm-ma-đạt-đa**, nước **Gia-xá** (Kosaṁbī). Thời gian này, vua Phạm-ma-đạt-đa sống tu tập: **bỏ tham dục, gìn giữ giới hạnh, buộc tâm nơi thiền định ba lần, tinh cần không phe lười, thân thiết gần gũi chúng tôn, nghe pháp theo cách thích hợp, kính sợ tội lỗi**. Sau khi viên tịch, vua tái sinh nơi **Trời Dạ-ma** (các vị thiên thần), nơi những ai tích tập phước đức được thọ thụ hạnh phúc.
+Một thời Đức Phật trú tại [Câu-xá-di](/tra-cuu/kosambi/) (Kosambī), trong vườn Cù-sư-la. Tăng chúng nơi đây đã nhiều lần cãi vã; Đức Phật khuyên họ chớ tranh chấp, và nói lên câu kệ cốt lõi của toàn kinh: chỉ có **nhẫn** mới dừng được tranh cãi.
 
-Bên cạnh đó, **vua Trường Thọ** cai trị nước **Câu-sa-la** (Kauśāmbī), một vương quốc hùng mạnh khác trong khu vực Trung Ấn Độ. Hai nước này tương tác thường xuyên, đôi khi hòa bình, đôi khi căng thẳng.
+<div class="kinh"><div class="kinh-head">Mở đầu + kệ "chỉ nhẫn mới dừng tranh" — MA 72 ¶1–2</div><div class="kinh-body">
+<p class="han">我聞如是：一時，佛遊拘舍彌，在瞿師羅園。爾時，拘舍彌諸比丘數共鬪諍。於是，世尊告拘舍彌諸比丘曰：「比丘！汝等莫共鬪諍。所以者何？「若以諍止諍，至竟不見止；唯忍能止諍，是法可尊貴。</p>
+<p class="viet">Một thời Đức Phật trú tại Câu-xá-di, trong vườn Cù-sư-la. Bấy giờ các Tỳ-kheo ở Câu-xá-di đã nhiều lần cãi vã nhau. Do đó Đức Thế Tôn bảo các Tỳ-kheo ở Câu-xá-di rằng: […] “Này các Tỳ-kheo, các ngươi chớ cãi vã nhau.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma72/lzh/taisho" target="_blank" rel="noopener">ma72/lzh/taisho</a> (Taishō T01 no.26) · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a></span>
+</div></div>
 
-## Cuộc Tấn Công — Vua Phạm-ma-đạt-đa Động Quân
+## Hai vua gây chiến — vua Trường Thọ tha mạng
 
-Một hôm, **vua Phạm-ma-đạt-đa** quyết định **dấy quân tấn công vua Trường Thọ** với **bốn loại quân đội**: tượng, ngựa, xe, và bộ quân (gồm bộ lính bộ hành). Mục đích có thể là giành lãnh thổ, yêu cầu triều phụng, hoặc thanh toán một khoản nợ cũ.
+Thuở xưa, vua **Trường Thọ** nước Câu-sa-la và vua **Phạm-ma-đạt-đa** nước Gia-xá nhiều lần giao chiến. Vua Trường Thọ thắng, bắt sống Phạm-ma-đạt-đa, nhưng không giết mà tha về.
 
-Khi tin tức về quân đội Phạm-ma-đạt-đa tiến lại tới nước Câu-sa-la, **vua Trường Thọ liền chuẩn bị quân thứ của mình để ứng chiến**. Hai bên tập hợp lực lượng, chuẩn bị cho một cuộc đối đầu nghiêm trọng.
+<div class="kinh"><div class="kinh-head">Hai vua gây chiến — MA 72 ¶3</div><div class="kinh-body">
+<p class="han">昔過去時，有拘娑羅國王，名曰長壽，復有加赦國王，名梵摩達哆，彼二國王常共戰諍。</p>
+<p class="viet">Này các Tỳ-kheo, thuở xưa có vua nước Câu-sa-la, tên là Trường Thọ. Lại có vua nước Gia-xá tên là Phạm-ma-đạt-đa. Hai vị quốc vương này đã nhiều lần gây chiến với nhau.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma72/lzh/taisho" target="_blank" rel="noopener">ma72/lzh/taisho</a> · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a></span>
+</div></div>
 
-## Trận Chiến — Sự Can Thiệp Của Tâm Từ Bi
+Nhưng Phạm-ma-đạt-đa ba lần trở lại gây chiến. Vua Trường Thọ, không muốn tàn hại thêm, nhận ra sự vô ích của chiến tranh ("thắng sẽ bị thắng, hại sẽ bị hại"), nên đơn thân cùng vợ trốn đến Ba-la-nại.
 
-Hai quân gặp nhau trong chiến trận. Ban đầu, quân Gia-xá có lợi thế về số lượng và chuẩn bị; quân Câu-sa-la bị áp đảo. **Vua Trường Thọ bị bắt tay** sau một trận đánh gay gắt.
+<div class="kinh"><div class="kinh-head">"Thắng sẽ bị thắng, hại sẽ bị hại" — MA 72 ¶9</div><div class="kinh-body">
+<p class="han">鬪為甚奇！鬪為甚惡！所以者何？剋當復剋，伏當復伏，害當復害。</p>
+<p class="viet">‘Chiến tranh, thật là kỳ quái! Chiến tranh, thật là bạo ác. Vì sao? Chiến Thắng Lâm sẽ bị chiến Thắng Lâm; chế phục sẽ bị chế phục; tàn hại sẽ bị tàn hại.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma72/lzh/taisho" target="_blank" rel="noopener">ma72/lzh/taisho</a> · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a></span>
+</div></div>
 
-Nhưng vua Trường Thọ **không chối cãi hay chống lại**. Thay vào đó, nhờ **công phu tu tập lâu nay, vua liền phát sinh tâm từ bi mạnh mẽ** (*mettā*, tâm yêu thương bao đắc đối với tất cả mọi người). Vua **gửi tâm từ bi ấy ra, không hận thù, không sợ hãi, không tức tốc**.
+## Trường Sanh đồng tử ra đời
 
-**Điều kỳ diệu xảy ra:** quân lính của vua Phạm-ma-đạt-đa, khi tiếp xúc với tâm từ bi này, **cũng bỗng sinh tâm từ bi với vua Trường Thọ**. Lính lũ không còn khí khoanh chiến đấu. **Họ hoàn toàn quay lưng lại từ vua Trường Thọ, không cam lòng bắt giữ hay sát hại một vị vua tốt bụng như vậy.** Vô số binh sĩ rơi lệ, cảm phục sức mạnh của tâm yêu thương.
+Ở Ba-la-nại, vua Trường Thọ đổi tên là "Trường Thọ Bác sĩ", nương nhờ nhà Bà-la-môn quốc sư. Vợ ông mang thai một người con "có đức", sau sinh ra, đặt tên là **Trường Sanh đồng tử**, gửi nuôi bí mật; lớn lên đồng tử thông thạo mọi tài nghệ, thông minh xuất chúng. *(¶11–36 — truyện triển khai chi tiết, tóm lược ở đây.)*
 
-Thấy tình thế bất lợi hoàn toàn, **vua Phạm-ma-đạt-đa liền rút quân về nước Gia-xá**. Cuộc chiến kết thúc không phải bởi chiến thuật quân sự, mà bởi sức mạnh của sự từ bi.
+## Vua Trường Thọ bị bắt — lời trăng trối "hãy hành nhân từ"
 
-## Sự Rút Lui và Vua Trường Thọ Xuất Gia
+Phạm-ma-đạt-đa phát hiện tung tích, cho bắt vua Trường Thọ, dẫn ra pháp trường. Trường Sanh đồng tử đi theo cha, định cứu. Giữa lúc sắp chết, vua Trường Thọ nói với con lời trăng trối — cốt lõi đạo lý của cả kinh.
 
-Sau cuộc chiến, vua Trường Thọ nhận ra rằng **thế gian bão táp, quân sự không hẳn là đường sống an toàn**. Ông quyết định **buộc tóc, xuất gia theo Đức Phật cùng với vợ, con các em**. Vua không mang theo vàng bạc hay quyền lực, mà chỉ mang theo **tâm từ bi và mong muốn tu hành**.
+<div class="kinh"><div class="kinh-head">Lời trăng trối của vua Trường Thọ — MA 72 ¶40–41</div><div class="kinh-body">
+<p class="han">『天王勿怖！天王勿怖！我即於此，必能拔濟，必能拔濟。』拘娑羅王長壽告曰：『童子可忍！童子可忍！莫起怨結，但當行慈。』</p>
+<p class="viet">“—Thiên vương chớ sợ. Thiên vương chớ sợ! Con ở đây, chắc chắn cứu được, chắc chắn cứu được. […] —Đồng tử nên nhẫn, Đồng tử nên nhẫn! Chớ khởi oán kết mà phải thực hành nhân từ.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma72/lzh/taisho" target="_blank" rel="noopener">ma72/lzh/taisho</a> · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a></span>
+</div></div>
 
-Trên đường đi, vua và gia đình gặp **một vườn Nai** (sân vườn rộng rãi, yên tĩnh, thích hợp cho tu hành). Tại đây, ba tôn giả đang sống: **A-na-luật-đà** (Anuruddha), **Na-ni-đề** (Nandiya) và **ca-liên** (Kimbila).
+Phạm-ma-đạt-đa sợ dân Ba-la-nại cầu phước cho vua Trường Thọ nên vội hạ lệnh giết vua, **chặt thành bảy đoạn**. *(¶42–52)*
 
-## Ba Tôn Giả — Sống Hòa Hợp "Như Nước Với Sữa"
+## Trường Sanh đồng tử và cơ hội báo thù
 
-Ba tôn giả này **đã cùng nhau tu hành từ lâu**. Họ không phải bằng hữu ngẫu nhiên, mà là những người **tu tập cùng chung mục tiêu**: giác ngộ, giải thoát, tu tập thiền định.
+Trường Sanh đổi tên, lần hồi vào hầu chính Phạm-ma-đạt-đa, được vua tin cẩn giao cả kiếm hộ thân. Một lần đi săn, vua gối đầu lên gối Trường Sanh mà ngủ. Cơ hội báo thù đã đến: đồng tử tuốt gươm — nhưng nhớ lời cha, lại tra gươm vào vỏ.
 
-### Cách Sống Hòa Hợp Của Ba Vị
+<div class="kinh"><div class="kinh-head">Tuốt gươm rồi nhớ lời cha — MA 72 ¶68–69</div><div class="kinh-body">
+<p class="han">長生博士作是念已，即拔利刀，著加赦國王梵摩達哆頸上而作是語：『我今殺汝！我今殺汝！』長生博士復作是念：『我為不是。所以者何？憶父昔日在標下時，臨終語我：「童子可忍！童子可忍！莫起怨結，但當行慈。」』憶已，舉刀還內鞘中。</p>
+<p class="viet">Trường Sanh Bác sĩ nghĩ như vậy, liền tuốt gươm báu, dí vào cổ Phạm-ma-đạt-đa vua nước Gia-xá mà nói rằng: […] Trường Sanh Bác sĩ lại nghĩ: ‘Ta không làm đúng. Vì sao? Nhớ lại ngày trước, khi ngồi dưới cây nêu cao, vào phút sắp lâm chung, cha ta đã bảo ta rằng: ‘Đồng tử hãy nhẫn, Đồng tử hãy nhẫn. Chớ khởi oán kết mà phải thực hành nhân từ.’’ Nhớ lại như vậy, Bác sĩ bèn thu gươm, tra vào vỏ.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma72/lzh/taisho" target="_blank" rel="noopener">ma72/lzh/taisho</a> · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a></span>
+</div></div>
 
-Khi Đức Phật tới thăm, ba tôn giả **bạch lên cách sống của họ**:
+## Hóa giải oán thù — vua trả lại nước
 
-1. **Thân nghiệp hòa hợp:** Cả ba người giữ thân (thân thể, hành động) hòa hợp với nhau. Họ không xô xát, tranh chấp về không gian hay tài sản tu hành.
+Vua giật mình tỉnh mộng. Trường Sanh bày tỏ thân phận và giải thích hai vế lời cha dặn. Cảm phục, Phạm-ma-đạt-đa trả lại nước Câu-sa-la cho đồng tử.
 
-2. **Khẩu nghiệp hòa hợp:** Lời nói của ba vị luôn hòa hợp. Không có lời nói sắc nhoại, chỉ trích hay khiêm nhún. Khi một vị nói, hai vị khác lắng nghe; khi cần bàn luận về Pháp, ba vị cùng trao đổi một cách kính trọng.
+<div class="kinh"><div class="kinh-head">Giải nghĩa "chớ khởi oán kết, hãy hành từ" — MA 72 ¶74–75</div><div class="kinh-body">
+<p class="han">『童子！汝作是說：「童子可忍！童子可忍！」我已知此義。童子又言：「莫起怨結，但當行慈」者，此謂何義？』長生童子答曰：『天王！莫起怨結，但當行慈者，即謂此也。』</p>
+<p class="viet">—Này Đồng tử, khanh nói rằng: ‘Đồng tử hãy nhẫn, Đồng tử hãy nhẫn”, ta đã rõ nghĩa ấy. Nhưng Đồng tử lại nói: ‘Chớ khởi oán kết, mà phải thực hành nhân từ’, là nghĩa thế nào? […] —Tâu Thiên vương, chớ khởi oán kết mà phải thực hành nhân từ, chính là việc làm này vậy.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma72/lzh/taisho" target="_blank" rel="noopener">ma72/lzh/taisho</a> · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a></span>
+</div></div>
 
-3. **Ý nghiệp hòa hợp:** Tâm ý của ba vị đều hướng về cùng một mục tiêu — **giải thoát khỏi khổ đau**. Họ **không có tâm tham, tâm giận, tâm si riêng biệt**; lúc nào cũng **dạo đầu tâm lành** (từ, bi, hỷ, xả).
+## Bài học cho các Tỳ-kheo
 
-4. **Chia sẻ toàn bộ:** **Bất kỳ thứ gì họ nhận được** — từ thức ăn, trang phục, đến tri thức Pháp — đều **chia sẻ với nhau một cách bình đẳng**. Không ai giữ riêng, không ai tự cho là lợi hơn người khác.
+Kể xong truyện, Đức Phật rút ra bài học: ngay cả các vua Sát-lị làm chủ thiên hạ còn tự thực hành và ca ngợi **nhẫn nhục, từ tâm, ân huệ** — huống chi các Tỳ-kheo đã xuất gia học đạo.
 
-5. **Nhìn nhau bằng cặp mắt thiện cảm:** Khi gặp mặt, ba vị không chỉ nhìn nhau mà còn **cảm thấy tình thương lẫn nhau** — một tình cảm tinh khiết, không pha tạp.
+<div class="kinh"><div class="kinh-head">Huống chi người xuất gia — MA 72 ¶87</div><div class="kinh-body">
+<p class="han">諸比丘！汝亦應如是，至信、捨家、無家、學道，當行忍辱，復稱歎忍；自行慈心，復稱歎慈；自行恩惠，復稱恩惠。</p>
+<p class="viet">Này chư Tỳ-kheo, các Tỳ-kheo cũng nên làm như vậy. Các ngươi đã chí tín, từ bỏ gia đình, sống không gia đình, xuất gia học đạo, hãy nên thực hành hạnh nhẫn nhục, lại xưng tán nhẫn nhục; tự thực hành từ tâm, lại xưng tán từ tâm; tự ban ân huệ, lại xưng tán ân huệ”.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma72/lzh/taisho" target="_blank" rel="noopener">ma72/lzh/taisho</a> · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a></span>
+</div></div>
 
+Nhưng các Tỳ-kheo Câu-xá-di vẫn không nghe, còn thưa "vị kia nói hành con, con làm sao không nói hành lại". Đức Phật không vui, nói bài kệ dài về sự phá hoại Tăng chúng rồi **dùng thần túc bay đi** — ghé Tôn giả Bà-cửu (Bhagu), thấy con voi chúa sống một mình giữa rừng *(¶88–97)*.
 
+## Ba Tôn giả sống hòa hợp "như nước với sữa"
 
-## Hào Quang Và Hiện Tượng Biến Mất — Câu Hỏi Của Ba Tôn Giả
+Đức Phật đến rừng Ban-na-mạn-xà, nơi ba Tôn giả **A-na-luật-đà, Nan-đề, Kim-tì-la** sống chung: ai về trước lo dọn, ai về sau lo phần còn lại, năm ngày một lần cùng đàm luận đạo hoặc im lặng theo pháp bậc Thánh. Tôn giả A-na-luật-đà trình bày nếp sống ấy — "**tự xả bỏ tâm mình, tùy thuận tâm các vị kia**".
 
-Đức Phật hỏi ba tôn giả: "**Thế các con có nhận thấy hào quang (ánh sáng mạnh) và các sắc pháp khởi lên không?**"
+<div class="kinh"><div class="kinh-head">Tự xả tâm mình, thuận theo tâm chúng — MA 72 ¶108</div><div class="kinh-body">
+<p class="han">世尊！我常向彼梵行行慈身業，見與不見，等無有異，行慈口業、行慈意業，見與不見，等無有異。世尊！我作是念：『我今寧可自捨己心，隨彼諸賢心。』世尊！我便自捨己心，隨彼諸賢心。</p>
+<p class="viet">Bạch Thế Tôn, con thường hướng về các vị đồng phạm hạnh ấy, sống với thân nghiệp từ hòa, trước mặt hay vắng mặt đều như nhau; sống với khẩu nghiệp từ hòa, ý nghiệp từ hòa, trước mặt hay vắng mặt đều như nhau không khác. Bạch Thế Tôn, con nay có thể tự nghĩ rằng: ‘Tự xả bỏ tâm con, tùy thuận tâm Chư Hiền’. Bạch Thế Tôn, con liền xả bỏ tâm con, tùy thuận tâm Chư Hiền.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma72/lzh/taisho" target="_blank" rel="noopener">ma72/lzh/taisho</a> · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a></span>
+</div></div>
 
-Ba tôn giả đáp: "**Có, Bạch Thế Tôn. Chúng con có nhận thấy hào quang sáng rực, và các sắc pháp (các hình ảnh, các thứ trong vũ trụ) như thực xuất hiện. Nhưng chẳng mấy chốc, tất cả lại biến mất không dấu vết.**"
+Đức Phật khen ngợi, hỏi các vị có sống hòa hợp "như nước với sữa" (<span class="han">合一水乳</span>) không — hình ảnh song tạng với bản Pāḷi.
 
-Đức Phật bảo: "**Chính Ta, trước khi thành Phật, cũng từng nhận thấy hiện tượng này. Ta cũng trực tiếp cảm nhận hào quang và sắc pháp khởi lên rồi lại biến mất. Và Ta cũng tự hỏi: 'Tại sao lại như vậy?'**"
+<div class="kinh"><div class="kinh-head">"Hòa hợp như nước với sữa" — MA 72 ¶114–115</div><div class="kinh-body">
+<p class="han">善哉！善哉！阿那律陀！如是汝等常共和合，安樂無諍，一心一師，合一水乳，頗得人上之法而有差降安樂住止耶？</p>
+<p class="viet">—Lành thay! Lành thay! A-na-luật-đà, như thế các ngươi thường cùng nhau hòa hợp, an lạc, không tranh, cùng hiệp nhất trong một tâm, một Thầy, như nước với sữa, và có chứng đắc pháp thượng nhân mà sống an lạc thoải mái chăng?</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma72/lzh/taisho" target="_blank" rel="noopener">ma72/lzh/taisho</a> · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a></span>
+</div></div>
 
-## Mười Một Tùy Phiền Não — Những Cấu Uế Của Tâm
+## Ánh sáng thấy sắc — rồi biến mất
 
-Đức Phật tiếp tục giảng dạy: "**Khi ta tu tập, tâm ta bị che phủ bởi những cấu uế, những tùy phiền não, khiến định lực suy yếu, hào quang biến mất, sắc pháp không thể thấy được nữa.**"
+Ba vị thưa: khi tu, các vị "nhận được ánh sáng rồi thấy sắc" (<span class="han">得光明便見色</span>), nhưng giây lát ánh sáng và sắc liền biến mất. Đức Phật dạy "tướng ấy cần phải thấu triệt", rồi kể lại chính mình trước khi thành đạo cũng gặp hiện tượng ấy.
 
-Ngài **lần lượt nhận diện từng cái một**:
+<div class="kinh"><div class="kinh-head">Ánh sáng và sắc rồi biến mất — MA 72 ¶115–117</div><div class="kinh-body">
+<p class="han">阿那律陀！我本未得覺無上正真道時，亦得光明而見色，彼見色光明尋復滅。</p>
+<p class="viet">Bạch Thế Tôn, chúng con nhận được ánh sáng và rồi thấy sắc. Giây lát, sắc được thấy kia và ánh sáng liền biến mất […] A-na-luật-đà, thuở xưa lúc Ta chưa đắc đạo giác ngộ vô thượng chánh chân, cũng nhận được ánh sáng mà thấy sắc. Giây lát, sắc được thấy kia và ánh sáng liền biến mất.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma72/lzh/taisho" target="_blank" rel="noopener">ma72/lzh/taisho</a> · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a></span>
+</div></div>
 
-1. **Nghi hoặc** (*vicikicchā*) — **Tâm nghi ngờ, không chắc chắn**: "Liệu pháp này có đúng không? Liệu Thầy tôi có giảng dạy chính xác không? Liệu tu hành này có dẫn tới giải thoát không?" Khi nghi hoặc sinh ra, định lực bị xáo động, tâm phân tán, hào quang biến mất.
+## Mười một tai hoạn của tâm
 
-2. **Không tác ý** (*amanasikāra*) — **Tâm không chú ý đúng cách**: Lúc tu tập, tâm không thật sự hướng vào phương pháp tu hành mà lạc dạo, tư tưởng lung tung.
+Đức Phật truy tìm nguyên nhân khiến mất định, "con mắt diệt" và ánh sáng biến mất. Ngài lần lượt phát hiện **mười một tai hoạn (患)** của tâm — tương ứng với "mười một tùy phiền não" của bản Pāḷi MN128, tuy danh mục có khác đôi chỗ. Cái đầu tiên là **hoài nghi**:
 
-3. **Hôn trầm – Thụy miên** (*thinamiddha*) — **Tâm nặng nề, buồn ngủ**: Cơ thể cảm thấy nặng nề, mắt nhắm nghiền, tâm mờ ảm. Đây là trạng thái ngủ gục hoặc hôn mê trong thiền.
+<div class="kinh"><div class="kinh-head">Tai hoạn thứ nhất — hoài nghi — MA 72 ¶117</div><div class="kinh-body">
+<p class="han">我心中生此疑患，因此疑患故，便失定而滅眼，眼滅已，我本所得光明而見色，彼見色光明尋復滅。</p>
+<p class="viet">Trong tâm Ta sanh tai hoạn về hoài nghi ấy. Nhân tai hoạn của hoài nghi ấy nên mất định mà con mắt diệt. Con mắt diệt rồi thì ánh sáng mà trước đó Ta nhận được để thấy sắc, ánh sáng để thấy sắc ấy giây lát liền diệt.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma72/lzh/taisho" target="_blank" rel="noopener">ma72/lzh/taisho</a> · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a></span>
+</div></div>
 
-4. **Sợ hãi** (*chambhitatta*) — **Tâm sợ hãi, run sợ**: Sợ hãi các âm thanh, điều gì đó trong thiền, hoặc sợ không thành công. Sợ hãi làm tâm rời khỏi định.
+Các tai hoạn còn lại được kinh mô tả theo đúng khuôn (lặp khuôn ¶118–127), một số kèm ảnh dụ. Đủ **mười một** như sau:
 
-5. **Phấn chấn quá độ** (*ubbilla*) — **Tâm quá kích động, phấn khích**: Tâm không yên tĩnh mà liên tục nhảy múa, vui sướng quá độ, khiến không thể giữ định.
+| # | Hán | Việt (Tuệ Sỹ) | Ảnh dụ trong kinh |
+|---|-----|---------------|-------------------|
+| 1 | <span class="han">疑患</span> | hoài nghi | — |
+| 2 | <span class="han">無念患</span> | vô niệm | — |
+| 3 | <span class="han">身病想患</span> | thân bệnh tưởng | — |
+| 4 | <span class="han">睡眠患</span> | thụy miên | — |
+| 5 | <span class="han">過精勤患</span> | tinh cần thái quá | lực sĩ bắt ruồi quá gấp, ruồi chết |
+| 6 | <span class="han">太懈怠患</span> | giải đãi thái quá | lực sĩ bắt ruồi quá lơi, ruồi bay mất |
+| 7 | <span class="han">恐怖患</span> | sợ hãi | người đi đường bị oán tặc bốn phía kéo đến |
+| 8 | <span class="han">喜悅患</span> | hỷ duyệt | tìm một kho báu, bỗng được bốn kho báu |
+| 9 | <span class="han">自高心患</span> | tâm tự cao | — |
+| 10 | <span class="han">若干想患</span> | đa dạng tưởng | — |
+| 11 | <span class="han">不觀色患</span> | không quán sắc | — |
 
-6. **Thô trọng, Dâng trào** (*duṭṭhulla*) — **Tâm thô bạo, dâng trào**: Tâm dâng trào với những ảo tưởng, lo lắng, hoặc những suy nghĩ không thanh tịnh.
+Khi mỗi tai hoạn được nhận ra, "tâm được thanh tịnh" đối với tai hoạn ấy. *(¶128)*
 
-7. **Quá Tinh Tấn** (*accāraddhavīriya*) — **Cố gắng quá mức**: Khi tu hành, dùng sức mạnh quá nhiều, cơ thể và tâm trở nên cứng cáp, không nhềnh nhẹ. Điều này cản trở định lực.
+## Tu học ba định
 
-8. **Quá Biếng Nhác** (*atilīnavīriya*) — **Tinh tấn quá thấp**: Không có năng lượng, lực lượng tu hành. Tâm nặng nề, mệt mỏi, chẳng muốn tiếp tục.
+Sau khi tâm thanh tịnh khỏi các tai hoạn, Đức Phật tu học **ba định**: có tầm có tứ, không tầm ít tứ (chỉ tứ), không tầm không tứ — chuyển hướng qua lại giữa các định mà không mất trí kiến.
 
-9. **Dục Cầu, Ái** (*abhijappā*) — **Tham muốn, khao khát**: Tâm tham muốn hào quang, tham muốn sắc pháp, tham muốn trải nghiệm tâm linh. Tham muốn này làm tâm bất an, không thể yên tĩnh.
+<div class="kinh"><div class="kinh-head">Tu học ba định — MA 72 ¶129</div><div class="kinh-body">
+<p class="han">我當修學三定，修學有覺有觀定，修學無覺少觀定，修學無覺無觀定。</p>
+<p class="viet">‘Ta phải tu học về ba định, là tu học về định có tầm có tứ, tu học về định không tầm chỉ tứ, tu học về định tầm giác không tứ’.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma72/lzh/taisho" target="_blank" rel="noopener">ma72/lzh/taisho</a> · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a></span>
+</div></div>
 
-10. **Tưởng Sai Biệt** (*nānattasaññā*) — **Nhận thức đa dạng, phân biệt quá nhiều**: Tâm quá tập trung vào sự khác nhau của các sắc pháp, hình ảnh, khiến tâm phân tán không thể nhập định.
+Ngài còn quán ánh sáng và sắc theo nhiều cách — chỉ ánh sáng không sắc, chỉ sắc không ánh sáng, hạn chế, rộng lớn — tùy định hạn chế hay rộng lớn. *(¶132–135)*
 
-11. **Quá Chú Tâm Đến Sắc Pháp** (*atinijjhāyitatta rūpānaṁ*) — **Chú tâm quá mức về hình ảnh, các sắc**: Khi hào quang và sắc pháp xuất hiện, tâm quá chú ý vào chúng, muốn nắm bắt, khiến định mất đi.
+## Chứng ngộ — đoạn kết
 
-### Đoạn Trừ Từng Cái Một
+Khi tâm đã thanh tịnh khỏi tất cả tai hoạn và các định được tu tập viên mãn, Đức Phật chứng tri kiến giải thoát. Kinh kết với ba Tôn giả hoan hỷ phụng hành.
 
-Đức Phật giảng: "**Khi Ta nhận diện rõ ràng từng tùy phiền não này, Ta liền tỉnh thức, không cho nó chi phối. Ta từ bỏ từng cái một, tâm trở nên sáng suốt, định lực ổn định. Rồi hào quang trở lại, sắc pháp lại xuất hiện, và Ta tiếp tục tu hành.**"
+<div class="kinh"><div class="kinh-head">Tri kiến thanh tịnh + kết kinh — MA 72 ¶136–137</div><div class="kinh-body">
+<p class="han">我生知見極明淨，趣向定住，精勤修道品，生已盡，梵行已立，所作已辦，不更受有，知如真。</p>
+<p class="viet">Ta có trí và kiến thanh tịnh, sáng suốt vô cùng, hướng đến an trú vào định, tinh cần tu tập đạo phẩm, biết như thật rằng: ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’.</p>
+<p class="han">佛說如是。尊者阿那律陀、尊者難提、尊者金毘羅聞佛所說，歡喜奉行。</p>
+<p class="viet">Phật thuyết như vậy. Tôn giả A-na-luật-đà, Tôn giả Nan-đề, Tôn giả Kim-tì-la sau khi nghe những lời Phật thuyết, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma72/lzh/taisho" target="_blank" rel="noopener">ma72/lzh/taisho</a> · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a></span>
+</div></div>
 
+## Giải thích (biên soạn)
 
+**Vì sao Đức Phật kể một truyện dài trước khi dạy thiền?** Bản Hán MA72 dựng hai lớp song song. Lớp ngoài là **truyện vua Trường Thọ** — một bài học về nghiệp báo của oán thù: ai ôm oán thì oán nối oán không dứt; chỉ khi Trường Sanh đồng tử buông lưỡi gươm báo thù, vòng oán mới chấm dứt và cả hai nước được yên. Lớp trong là **thiền định của Đức Phật**: tâm còn một tai hoạn (nghi, sợ, hỷ, tự cao…) thì định sụp, ánh sáng tắt. Hai lớp cùng một thông điệp: **tâm phải lặng và hòa thì cái sáng mới hiện** — ngoài xã hội là nhẫn nhục từ tâm, trong thiền là buông các tai hoạn.
 
+**"Hợp một nước sữa"** (<span class="han">合一水乳</span>) là hình ảnh trung tâm, trùng khít với bản Pāḷi "*khīrodakībhūta*" (như nước với sữa). Nếp sống của ba Tôn giả — tự xả tâm mình để thuận theo tâm người — là mẫu mực đối lập hẳn với chúng Câu-xá-di đang cãi vã.
 
-
-## Tiếp Tục Tu Tập — Định Lực Ổn Định
-
-Sau khi **đoạn trừ từng cái một**, Đức Phật **tiếp tục tu tập định** theo **nhiều cách khác nhau**:
-
-1. **Định với tầm và tứ** (tâm có ý niệm ban đầu và tâm liên tục)
-2. **Định không tầm, chỉ có tứ** (tâm không cần ý niệm ban đầu, chỉ tập trung)
-3. **Định có hỷ** (tâm vui sướng trong định)
-4. **Định không hỷ** (tâm yên tĩnh, không cần vui sướng)
-5. Và tiếp tục các bậc định cao hơn
-
-Khi mỗi bậc định được thành tựu, **tâm trở nên sáng suốt, định lực vững chắc, hào quang sáng rực, sắc pháp xuất hiện rõ ràng**. Nhưng Đức Phật không sa vào những trải nghiệm này; Ngài tiếp tục đi sâu hơn, vượt qua những cấu uế, cho đến khi tâm trở nên **hoàn toàn thanh tịnh, không còn cấu uế nào**.
-
-## Giác Ngộ — Tri Kiến Giải Thoát
-
-**Rồi một ngày, khi tâm hoàn toàn thuần khiết**, **tri kiến sanh khởi**: Đức Phật biết rõ ràng những điều chân thật:
-
-> **"Sự giải thoát của Ta là bất động (không còn có sự lơ lửng, dao động). Đây là đời sống cuối cùng (mười một tùy phiền não đã hoàn toàn bị đoạn tận). Nay không còn tái sinh nữa (không còn vòng luân hồi khổ đau)."**
-
-Đức Phật thành bồ tát không phải **vì một phép lạ bất ngờ**, mà vì **tu tập kiên định, nhận diện rõ ràng những cấu uế, và đoạn trừ từng cái một**. Sự giác ngộ này dựa trên **trí tuệ, cố gắng, và sự chứng nghiệm thực tế**.
-
-## Lời Giảng Cho Ba Tôn Giả
-
-Đức Phật **nêu lại cho ba tôn giả nghe**: "Khi các vị nhận diện rõ ràng những tùy phiền não trong tâm mình, khi các vị từ bỏ chúng, định lực của các vị sẽ ổn định, hào quang sẽ sáng rực, sắc pháp sẽ xuất hiện. Các vị sẽ không bị che khuất bởi những cấu uế này nữa, và như vậy, các vị cũng sẽ tiến tới giải thoát."
-
-Ba tôn giả **thân tưởng lời dạy của Đức Phật, tiếp tục tu hành theo hướng dẫn, và rồi từng người đều đạt được giác ngộ**, khỏi tham, sân, si, và tất cả những cấu uế trong tâm.
+**Mười một tai hoạn** của bản Hán gần như trùng với mười một tùy phiền não của [MN128](/blog/mn128-kinh-tuy-phien-nao/), chỉ khác tên gọi và thứ tự đôi chỗ (bản Hán có "thân bệnh tưởng", "tâm tự cao"; bản Pāḷi có "thô trọng", "ái dục"). Đây là chỗ hai truyền thống Hữu bộ (Trung A-hàm) và Thượng tọa bộ (Trung Bộ) gặp nhau ở cùng một kinh nghiệm thiền.
 
 ## Đối chiếu các tạng
 
-- **Pāḷi tạng:** [MN128 — Kinh Tùy Phiền Não (Upakkilesa Sutta)](/blog/mn128-kinh-tuy-phien-nao/) — bản song tạng của MA72. Cùng nội dung chính nhưng mở đầu bằng vụ tranh cãi ở Kosambī thay vì câu chuyện vua Trường Thọ.
-- **SuttaCentral:** [ma72](https://suttacentral.net/ma72) · [mn128](https://suttacentral.net/mn128)
+So với bản **Pāḷi [MN128 — Kinh Tùy Phiền Não](/blog/mn128-kinh-tuy-phien-nao/)**:
+
+| Điểm | MA72 <span class="han">長壽王本起經</span> (Hán) | MN128 Upakkilesa (Pāḷi) |
+|---|---|---|
+| Phần mở | **Truyện tiền thân vua Trường Thọ** dài (báo oán → nhẫn) | Chỉ có **bài kệ** ngắn về hận thù rồi Phật ra đi |
+| Ghé thăm | Tôn giả Bà-cửu (Bhagu) + voi chúa sống một mình | Tôn giả Bhagu (không có truyện voi) |
+| Ba Tôn giả | A-na-luật-đà, Nan-đề, Kim-tì-la — "hợp một nước sữa" | Anuruddha, Nandiya, Kimbila — "như nước với sữa" |
+| Tai hoạn / tùy phiền não | 11, gồm thân bệnh tưởng, tâm tự cao, không quán sắc | 11, gồm thô trọng, ái dục, quá chú tâm sắc pháp |
+| Định | Ba định (có tầm có tứ / không tầm ít tứ / không tầm không tứ) | Bảy loại định (thêm có hỷ / không hỷ / lạc / xả) |
+| Câu kết | Ba Tôn giả hoan hỷ phụng hành | Tôn giả Anuruddha hoan hỷ tín thọ |
+
+Điểm gặp nhau: cùng bối cảnh Kosambī, cùng ba Tôn giả hòa hợp, cùng lời dạy về các tai hoạn của tâm làm ánh sáng thiền biến mất. Khác biệt lớn nhất là bản Hán mở đầu bằng cả một **truyện bổn sanh** (vì vậy mới có tên "Trường Thọ Vương Bổn Khởi") mà bản Pāḷi không có.
+
+- **Hán tạng:** bài này — Trung A-hàm 72 <span class="han">長壽王本起經</span> (Taishō T01 no.26), dịch bởi Cù-đàm Tăng-già-đề-bà (Saṅghadeva), 397–398 CE.
+- **Pāḷi:** [MN128 — Kinh Tùy Phiền Não](/blog/mn128-kinh-tuy-phien-nao/).
 
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tùy phiền não (upakkilesa)](/tra-cuu/tuy-phien-nao/) · [Hòa hợp (samagga)](/tra-cuu/hoa-hop/)
-- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Anuruddha](/tra-cuu/anuruddha/) · [Nandiya](/tra-cuu/nandiya/) · [Kimbila](/tra-cuu/kimbila/)
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [A-na-luật-đà (Anuruddha)](/tra-cuu/anuruddha/) · [Nan-đề (Nandiya)](/tra-cuu/nandiya/) · [Kim-tì-la (Kimbila)](/tra-cuu/kimbila/)
+- **Địa danh:** [Câu-xá-di (Kosambī)](/tra-cuu/kosambi/)
+
+<!-- coverage: ¶1-2=Bối cảnh + kệ nhẫn, ¶3-8=Hai vua gây chiến và tha mạng, ¶9-10=Vua Trường Thọ bỏ đi ẩn, ¶11-36=Trường Sanh đồng tử ra đời (truyện, tóm), ¶37-52=Vua Trường Thọ bị bắt giết + lời trăng trối, ¶53-67=Trường Sanh vào hầu kẻ thù, ¶68-78=Cơ hội báo thù và sự tha thứ, ¶79-87=Vua trả nước + bài học cho Tỳ-kheo, ¶88-97=Tỳ-kheo vẫn cãi, Phật bỏ đi, Bhagu, voi chúa, ¶98-114=Ba Tôn giả sống hòa hợp như nước với sữa, ¶115-116=Ánh sáng thấy sắc rồi biến mất, ¶117=Tai hoạn hoài nghi, ¶118-127=Mười tai hoạn còn lại (lặp khuôn, bảng đủ 11), ¶128=Tâm thanh tịnh với từng tai hoạn, ¶129-131=Tu học ba định, ¶132-135=Quán ánh sáng và sắc hạn chế/rộng lớn, ¶136=Tri kiến thanh tịnh, ¶137=Kết kinh -->
 
 ## Nguồn tham khảo
 
-- Hán-Việt (dịch từ Trung A-hàm): [suttacentral.net/ma72/vi/minh_chau](https://suttacentral.net/ma72/vi/minh_chau)
-- Trang kinh: [suttacentral.net/ma72](https://suttacentral.net/ma72)
-- Bản Pāḷi song tạng: [MN128 — Kinh Tùy Phiền Não](/blog/mn128-kinh-tuy-phien-nao/)
+- Hán — Trung A-hàm 72 長壽王本起經 (Taishō T01 no.26): [suttacentral.net/ma72/lzh/taisho](https://suttacentral.net/ma72/lzh/taisho)
+- Việt — HT. Thích Tuệ Sỹ: [suttacentral.net/ma72/vi/tue_sy](https://suttacentral.net/ma72/vi/tue_sy)
+- Trang kinh & các bản tương đương: [suttacentral.net/ma72](https://suttacentral.net/ma72)
+- Bản Pāḷi song tạng: [MN128 — Kinh Tùy Phiền Não](/blog/mn128-kinh-tuy-phien-nao/) · [suttacentral.net/mn128](https://suttacentral.net/mn128)
