@@ -111,6 +111,8 @@ img { max-width: 100%; height: auto; }
 .article .hero-img { width: 100%; border-radius: 14px; margin: 1.2rem 0 1.6rem; }
 .prose { font-size: 1.06rem; }
 .prose p { margin: 1.1rem 0; }
+.prose p, .prose li, .prose blockquote, .prose .kinh-body p { text-align: justify; text-justify: inter-word; hyphens: manual; }
+.prose .kinh-cite, .prose figcaption, .prose td, .prose th { text-align: left; }
 .prose h2 { border-bottom: 1px solid var(--border); padding-bottom: 0.3rem; }
 .prose img { border-radius: 12px; margin: 1.4rem 0; }
 .prose blockquote { border-left: 4px solid var(--accent); background: var(--bg-soft); margin: 1.4rem 0; padding: 0.8rem 1.2rem; font-family: var(--serif); font-style: italic; border-radius: 0 8px 8px 0; }
