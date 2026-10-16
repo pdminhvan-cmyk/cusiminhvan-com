@@ -12,7 +12,7 @@
   --shadow: 0 8px 24px rgba(80, 60, 30, 0.08);
   --serif: 'Noto Serif', 'Noto Serif SC', Georgia, 'Times New Roman', serif;
   --sans: 'Be Vietnam Pro', 'Noto Serif SC', system-ui, -apple-system, sans-serif;
-  --han: 'Noto Serif SC', 'MS Song', 'SimSun', serif;
+  --han: 'LXGW WenKai TC', 'DFKai-SB', 'BiauKai', 'KaiTi', 'Noto Serif SC', serif;
   --wrap: 1080px;
 }
 @media (prefers-color-scheme: dark) {
