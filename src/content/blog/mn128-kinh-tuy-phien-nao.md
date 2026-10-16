@@ -1,10 +1,11 @@
 ---
 title: "MN128 — Kinh Tùy Phiền Não (Upakkilesa Sutta)"
-description: "Vì sao chúng Tỳ-kheo Kosambī tranh cãi khiến Đức Phật phải lặng lẽ ra đi? Và mười một tùy phiền não nào của tâm làm 'hào quang' trong thiền biến mất? Trích Pāḷi + bản dịch HT. Thích Minh Châu."
+description: "Tăng chúng Kosambī cãi vã không dứt, Đức Phật ba lần can gián không được, lặng lẽ ra đi. Ngài đến vườn Nai Pācīnavaṃsa nơi ba Tôn giả sống hòa hợp 'như nước với sữa', rồi kể lại chính mình trước khi thành đạo: mười một tùy phiền não của tâm làm 'hào quang' và sắc pháp trong thiền biến mất, và cách đoạn trừ từng cái một. Trích Pāḷi + bản dịch HT. Thích Minh Châu."
 pubDate: 2026-10-16T06:10:00+07:00
+updatedDate: 2026-10-16T21:40:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
-tags: ["trung bộ", "mn128", "tùy phiền não", "upakkilesa", "hòa hợp", "thiền định"]
+tags: ["trung bộ", "mn128", "tùy phiền não", "upakkilesa", "hòa hợp", "thiền định", "hào quang"]
 work: "Majjhima Nikāya (Trung Bộ)"
 heroImage: "/images/posts/mn128-hero.webp"
 heroAlt: "Kinh Tùy Phiền Não — mười một tùy phiền não của tâm và nếp sống hòa hợp"
@@ -12,189 +13,185 @@ source: "SuttaCentral — MN 128 (Upakkilesa Sutta)"
 draft: false
 ---
 
-<!-- coverage: §1-2=Bối cảnh Kosambī & tranh cãi, §3-6=Tỳ-kheo xin giúp & Phật ba lần khuyên can lần 1-3, §7-10=Sự thất vọng & rút lui, Bhagu, §11-16=Ba tôn giả sống hòa hợp, §17-19=Hào quang & sắc pháp khởi lên, §20-26=Nguyên nhân biến mất, §27-31=Mười một tùy phiền não chi tiết, §32=Các bậc định & giác ngộ & lời dạy ba tôn giả -->
+> **Tóm tắt nhanh:** Ở [Kosambī](/tra-cuu/kosambi/), Tăng chúng chia phe cãi vã, "đả thương nhau bằng binh khí miệng lưỡi". [Đức Phật](/tra-cuu/duc-phat/) ba lần can gián nhưng họ không nghe; Ngài nói bài kệ về hận thù — *"Hận thù diệt hận thù, không đời nào diệt được"* — rồi **lặng lẽ ra đi một mình**. Ngài ghé Tôn giả Bhagu, rồi đến vườn Nai Pācīnavaṃsa nơi ba Tôn giả [Anuruddha](/tra-cuu/anuruddha/), [Nandiya](/tra-cuu/nandiya/) và [Kimbila](/tra-cuu/kimbila/) sống [hòa hợp](/tra-cuu/hoa-hop/) "như nước với sữa". Nhân ba vị hỏi về "hào quang" trong thiền, Đức Phật kể lại chính mình trước khi thành đạo: **mười một [tùy phiền não](/tra-cuu/tuy-phien-nao/)** của tâm khiến hào quang và sắc pháp biến mất, và Ngài đã nhận diện, đoạn trừ từng cái một, cho đến khi "giải thoát bất động".
 
-> **Tóm tắt nhanh:** Kinh gồm hai phần. Phần đầu: chúng Tỳ-kheo [Kosambī](/tra-cuu/kosambi/) tranh cãi gay gắt; [Đức Phật](/tra-cuu/duc-phat/) ba lần khuyên can không được, nên lặng lẽ ra đi một mình. Phần sau: Ngài đến vườn Nai Pācīnavaṃsa, nơi ba Tôn giả [Anuruddha](/tra-cuu/anuruddha/), [Nandiya](/tra-cuu/nandiya/) và [Kimbila](/tra-cuu/kimbila/) sống [hòa hợp](/tra-cuu/hoa-hop/) "như nước với sữa"; và Ngài dạy về **mười một [tùy phiền não](/tra-cuu/tuy-phien-nao/)** của tâm — những cấu uế khiến "hào quang" và sự thấy sắc pháp trong thiền biến mất — mà chính Ngài đã lần lượt đoạn trừ trước khi thành đạo.
+> 🔗 **Song tạng:** Bài này có bản **Hán tạng** tương đương — [MA72 — Kinh Trường Thọ Vương Bổn Khởi](/blog/ma72-dai-nghiep-phan-biet/) (Trung A-hàm 72), mở đầu cũng bằng vụ tranh cãi ở Kosambī.
 
-## Bối Cảnh — Kosambī, Nơi Tranh Cãi Ác Liệt
+## Bối cảnh — vụ tranh cãi ở Kosambī
 
-Một thời, Đức Phật trú tại **tịnh xá Ghosita** (Cù-sư-la), nước **Kosambī** (Kiều-thưởng-di). Kosambī là một thành phố lớn, thương mại sầm uất của Ấn Độ Cổ đại, với tính xá được xây dựng nhờ sự cúng dường của trưởng giả Ghosita — một hình mẫu của tài phú bạc tâm, sẵn sàng cung cấp nơi ở thoải mái cho các tỳ-kheo tu hành.
+Kinh được nói tại [Kosambī](/tra-cuu/kosambi/) (Kiều-thưởng-di), trong tịnh xá Ghosita. Tăng chúng nơi đây chia phe tranh cãi, "đả thương nhau bằng những binh khí miệng lưỡi" — lời nói làm tổn thương như vũ khí. Một Tỷ-kheo đến bạch Đức Phật về việc ấy.
 
-Tại chính nơi này, **chúng Tỳ-kheo Kosambī đang trong cơn sóng gió tranh cãi gay gắt, lâu dài**. Các vị chia thành hai nhóm: mỗi nhóm tin rằng phía mình đúng, phía kia sai. Họ không chỉ tranh luận bằng lý lẽ (luận tranh), mà còn **đấu khẩu**, dùng **lời nói sắc nhoại công kích nhau** — những câu nói cay độc, chỉ trích cá nhân, làm tổn thương tâm hồn. Sự tranh cãi này **kéo dài hàng ngày, hàng tuần**, không dấu hiệu dứt mỏi.
-
-Tình trạng này ảnh hưởng đến cả sinh hoạt tu hành: các vị không còn có tâm huyết cho thiền định, toàn bộ năng lượng dành cho việc bảo vệ quan điểm và công kích đối phương. Căng thẳng lan tỏa khắp tịnh xá, ngay cả những vị tu sâu cũng không tránh khỏi.
-
-## Một Tỳ-kheo Xin Giúp Đỡ
-
-Thấy tình cảnh ấy, **một Tỳ-kheo, tràn đầy lòng thương xót**, quyết định **đi tìm Đức Phật**. Vị ấy bạch rằng: "**Bạch Thế Tôn, chúng tôi không còn sức chống lại những tranh cãi này. Xin Ngài vì lòng từ bi mà đến thăm chúng tôi, có lẽ lời dạy của Ngài sẽ khuyên hướng các vị quay trở lại hòa hợp.**"
-
-## Đức Phật Ba Lần Khuyên Can — Nhưng Không Có Kết Quả
-
-Đức Phật, nghe được lời xin, **lặng lẽ đồng ý**. Ngài đi đến nơi chúng Tỳ-kheo đang tranh cãi.
-
-### Lần Thứ Nhất
-
-Đức Phật nói lên với giọng nghiêm trang: "**Thôi, này các Tỳ-kheo! Chớ tranh cãi, luận tranh, đấu khẩu với nhau. Sự tranh cãi này không phù hợp với đạo hành của người Tu học. Hãy tìm cách sống hòa hợp.**"
-
-Lời dạy của Đức Phật vang lên, và có vẻ các vị cảm động. Nhưng **khi Ngài rời đi, tranh cãi lại nhen lên** — mỗi nhóm lại tranh luận rằng "Đức Phật là phía mình, không phía họ."
-
-### Lần Thứ Hai
-
-Đức Phật **trở lại lần thứ hai**, dạy lại với những lời khác, sâu sắc hơn về lợi ích của sự hòa hợp và hạt chúng của tranh cãi. Một lần nữa, các vị tạm thời cảm động. Nhưng **ngay khi Ngài rời đi, tranh cãi lại bùng lên như cũ**.
-
-### Lần Thứ Ba — Sự Thất Vọng
-
-Đức Phật **đi lần thứ ba**, dạy một cách rất trực tiếp, thậm chí cảnh báo những hậu quả đạo nghiệp của tranh cãi liên tục. Nhưng lần này, **các vị tỏ rõ thái độ cứng đầu, từ chối lời dạy**.
-
-Đức Phật nhận thấy: **"Những người này, dù tôi khuyên bao nhiêu lần, cũng không muốn thay đổi. Họ đã quyết định với tranh cãi. Tôi không thể cưỡng ép ai theo Pháp; mỗi người phải tự chọn."**
-
-## Sự Rút Lui Và Lời Dạy Cuối Cùng
-
-Thấy không còn cách nào, **Đức Phật nói lên một bài giảng cuối cùng** — không phải bằng lời nói, mà bằng hành động:
-
-> "**Tôi sẽ ra đi. Những ai muốn theo Pháp, hãy tìm nơi yên tĩnh. Những ai vẫn muốn tranh cãi, tôi không thể ở bên cạnh. Sự yên tĩnh của tâm quan trọng hơn sự chiến thắng trong tranh luận. Hãy hòa hợp, hoặc tôi phải từ biệt.**"
-
-**Rồi Đức Phật lặng lẽ ra đi**.
-
-## Hành Trình Tìm Kiếm Sự Thanh Bình
-
-Sau khi rời Kosambī, Đức Phật **đi một mình, không ai theo**. Ngài ghé thăm **làng Bālakaloṇakāra** (một ngôi làng nhỏ), nơi gặp **Tôn giả Bhagu** — một vị tu sâu, sống an tịnh một mình. Bhagu rất vui khi được gặp Đức Phật, và họ trao đổi về Pháp.
-
-Rồi **Đức Phật tiếp tục hành trình**, qua các vùng đất khác, cho đến khi tới được **vườn Nai trong rừng Pācīnavaṃsa** (một khu rừng yên tĩnh, thoải mái cho tu hành). Nơi đây, ba Tôn giả đang sống.
-
-## Ba Tôn Giả — Sống Hòa Hợp "Như Nước Với Sữa"
-
-Khi Đức Phật tới **vườn Nai**, Ngài gặp ba Tôn giả:
-- **Anuruddha** (A-na-luật-đà) — một trong những đệ tử tiền bối, có sắc mắt tâm linh sắc nhọn
-- **Nandiya** (Na-ni-đề) — một vị tu có tâm từ bi
-- **Kimbila** (Ca-liên) — một vị nổi tiếng về định lực
-
-Ba vị này **không phải là bạn bè tình cờ gặp nhau, mà là những người chọn sống cùng nhau vì chung mục tiêu — tu hành, đoạn tận khổ, tìm giải thoát**.
-
-Đức Phật hỏi: "**Các con có sống hòa hợp không?**"
-
-Ba vị **bạch lên cách sống của họ**, chi tiết:
-
-1. **Thân nghiệp hòa hợp:** Thân hành động của ba vị không có xô xát hay tranh chấp. Họ chia sẻ không gian sống, công việc, và mỗi vị tôn trọng không gian của vị khác.
-
-2. **Khẩu nghiệp hòa hợp:** Lời nói của ba vị luôn kính trọng, không lời cay độc hay chỉ trích. Khi cần nói về Pháp, họ nói cùng nhau như những người cùng tìm sự thật, chứ không như những người tranh cãi.
-
-3. **Ý nghiệp hòa hợp:** Tâm ý của ba vị hướng vào **cùng một mục tiêu duy nhất — giải thoát khỏi khổ**. Không ai có mục tiêu riêng biệt; tất cả đều **tu tập cùng nhịp, cùng hướng**.
-
-4. **Chia sẻ Toàn Bộ:** **Mọi thứ mà ba vị nhận được — từ thức ăn, quần áo, đến tri thức Pháp — đều chia sẻ một cách bình đẳng**. Không ai nói "cái này của tôi", mà cùng nhau sử dụng vì mục tiêu chung.
-
-5. **Mắt Thiện Cảm:** Khi ba vị nhìn nhau, họ không chỉ nhìn bằng mắt thường, mà **cảm thấy tình thương, tin tưởng, và kính trọng lẫn nhau** — một cái nhìn tinh khiết, không pha tạp ghen tị hay nghi ngờ.
-
-<div class="kinh"><div class="kinh-head">Sống Hòa Hợp "Như Nước Với Sữa" — MN 128 §11, §39</div><div class="kinh-body">
-<p class="pali">Kacci pana vo, anuruddhā, samaggā sammodamānā avivadamānā khīrodakībhūtā aññamaññaṁ piyacakkhūhi sampassantā viharathā</p>
-<p class="viet">Bạch Thế Tôn, thật sự chúng con sống hòa hợp, hoan hỷ với nhau, không có cãi nhau, như nước với sữa, sống nhìn nhau với cặp mắt thiện cảm</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn128/pli/ms" target="_blank" rel="noopener">mn128/pli/ms</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn128/vi/minh_chau" target="_blank" rel="noopener">mn128/vi/minh_chau</a></span>
+<div class="kinh"><div class="kinh-head">Tăng chúng Kosambī bất hòa — MN128 §1–2</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā kosambiyaṁ viharati ghositārāme. Tena kho pana samayena kosambiyaṁ bhikkhū bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṁ mukhasattīhi vitudantā viharanti.</p>
+<p class="viet">Một thời Thế Tôn ở Kosambi (Kiều-thưởng-di), tại tịnh xá Ghosita (Cu-sư-la). […] Lúc bấy giờ các Tỷ-kheo ở Kosambi sống cạnh tranh, luận tranh, đấu tranh nhau, đả thương nhau bằng những binh khí miệng lưỡi.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn128/pli/ms" target="_blank" rel="noopener">mn128:1.1–2.1</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn128/vi/minh_chau" target="_blank" rel="noopener">mn128/vi/minh_chau</a></span>
 </div></div>
 
-Đức Phật lắng nghe và **gật đầu chấp thuận**. Sự sống hòa hợp này là mẫu gương thực sự của những ai theo học Pháp.
+Một Tỷ-kheo đến đảnh lễ và thỉnh Đức Phật, vì lòng từ mẫn, đến chỗ các vị ấy. Đức Phật im lặng nhận lời.
 
-## Hào Quang Và Hiện Tượng Bí Ẩn
+<div class="kinh"><div class="kinh-head">Một Tỷ-kheo thỉnh Phật — MN128 §3</div><div class="kinh-body">
+<p class="pali">“idha, bhante, kosambiyaṁ bhikkhū bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṁ mukhasattīhi vitudantā viharanti. Sādhu, bhante, bhagavā yena te bhikkhū tenupasaṅkamatu anukampaṁ upādāyā”ti. Adhivāsesi bhagavā tuṇhībhāvena.</p>
+<p class="viet">—Ở đây, bạch Thế Tôn, các Tỷ-kheo ở Kosambi , sống cạnh tranh, luận tranh, đấu tranh nhau, đả thương nhau bằng những binh khí miệng lưỡi. Tốt lành thay, bạch Thế Tôn, nếu Thế Tôn vì lòng từ mẫn, đến các Tỷ-kheo ấy. […] Thế Tôn im lặng nhận lời.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn128/pli/ms" target="_blank" rel="noopener">mn128:3.2–3.4</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn128/vi/minh_chau" target="_blank" rel="noopener">mn128/vi/minh_chau</a></span>
+</div></div>
 
-Ba vị tiếp tục: "**Bạch Thế Tôn, chúng con không phóng dật, mà tinh cần, và khi tu hành, chúng con nhận thấy một điều lạ lùng:**
+## Đức Phật ba lần can gián
 
-**Hào quang sáng rực từ trong tâm khởi lên** — một ánh sáng mạnh mẽ mà không từ ngoài đến. Cùng lúc đó, **chúng con thấy các sắc pháp** (các hình ảnh, các vật) hiện rõ ràng trong thiền định — những thứ bình thường không thể nhìn thấy.
+Đức Phật đến bảo họ chấm dứt tranh cãi. Nhưng một Tỷ-kheo thưa xin Ngài đừng nhọc lòng, "chúng con chịu trách nhiệm về sự tranh cãi này". Lời qua lại ấy **lặp lại đủ ba lần** (lặp khuôn): mỗi lần Đức Phật can "thôi vừa rồi, chớ tranh cãi", mỗi lần vị Tỷ-kheo ấy lại đáp y như trước.
 
-**Nhưng chẳng bao lâu, tất cả lại biến mất** — hào quang tắt, sắc pháp mất hút, tâm trở nên u ám lại. Chúng con chưa hiểu tại sao lại vậy.**"
+<div class="kinh"><div class="kinh-head">Can gián và lời từ chối (lặp ba lần) — MN128 §4</div><div class="kinh-body">
+<p class="pali">“alaṁ, bhikkhave, mā bhaṇḍanaṁ, mā kalahaṁ, mā viggahaṁ, mā vivādan”ti. […] “āgametu, bhante. Bhagavā dhammassāmī; appossukko, bhante, bhagavā diṭṭhadhammasukhavihāraṁ anuyutto viharatu; mayametena bhaṇḍanena kalahena viggahena vivādena paññāyissāmā”ti.</p>
+<p class="viet">—Thôi vừa rồi, các Tỷ-kheo! Chớ có cạnh tranh, luận tranh, phân tranh, đấu tranh nhau! […] —Bạch Thế Tôn, Thế Tôn là bậc Pháp Chủ, hãy dừng lại! Bạch Thế Tôn, Thế Tôn chớ có nhọc lòng! Thế Tôn hãy an trú, chú tâm và hiện tại lạc trú! Vì rằng chúng con chịu trách nhiệm về sự cạnh tranh, luận tranh, phân tranh, đấu tranh này.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn128/pli/ms" target="_blank" rel="noopener">mn128:4.2–4.7</a> (lặp lại ở §4.8–4.21) · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn128/vi/minh_chau" target="_blank" rel="noopener">mn128/vi/minh_chau</a></span>
+</div></div>
 
-Đức Phật nói: "**Chính Ta, trước khi thành Phật, cũng từng trải qua những hành kiến này. Ta cũng từng thấy hào quang sáng rực, từng thấy sắc pháp rõ ràng, rồi lại thấy chúng biến mất. Và Ta cũng tự hỏi: 'Tại sao vậy?'**
+## Bài kệ về hận thù và sự ra đi
 
-**Ta quyết định truy tìm nguyên nhân thực sự.**"
+Sáng hôm sau, sau khi khất thực xong, Đức Phật đứng nói lên một loạt bài kệ về sự tan rã của Tăng chúng, về hận thù và về việc thà sống một mình còn hơn bầu bạn kẻ ngu. Trong đó có câu kệ nổi tiếng về việc hận thù không thể dập tắt bằng hận thù.
 
-## Mười Một Tùy Phiền Não — Những Cấu Uế Của Tâm
+<div class="kinh"><div class="kinh-head">"Hận thù diệt hận thù, không đời nào diệt được" — MN128 §6</div><div class="kinh-body">
+<p class="pali">Akkocchi maṁ avadhi maṁ, ajini maṁ ahāsi me; Ye ca taṁ nupanayhanti, veraṁ tesūpasammati. Na hi verena verāni, sammantīdha kudācanaṁ; Averena ca sammanti, esa dhammo sanantano.</p>
+<p class="viet">“Nó mắng tôi, đánh tôi! Nó hại tôi, cướp tôi!” Không ôm oán niệm ấy, Hận thù sẽ tự nguôi. […] Hận thù diệt hận thù, Không đời nào diệt được, Từ bi diệt hận thù, Là định luật ngàn thu.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn128/pli/ms" target="_blank" rel="noopener">mn128:6.13–6.20</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn128/vi/minh_chau" target="_blank" rel="noopener">mn128/vi/minh_chau</a></span>
+</div></div>
 
-Đức Phật tiếp tục: "**Khi Ta tu tập định, những gì khiến hào quang biến mất, sắc pháp mất tích?**
+## Ghé Tôn giả Bhagu
 
-**Đó chính là những cấu uế của tâm, những 'tùy phiền não' — những cái ấp ủ, nhẫn nhục, che phủ tâm.**
+Nói kệ xong, Đức Phật đi đến làng Bālakaloṇakāra, nơi Tôn giả Bhagu đang sống một mình. Ngài thăm hỏi sự an lành của vị này, rồi với bài pháp làm cho Bhagu hân hoan phấn khởi.
 
-**Ta lần lượt nhận diện từng cái một:**"
+<div class="kinh"><div class="kinh-head">Đức Phật thăm Tôn giả Bhagu — MN128 §7</div><div class="kinh-body">
+<p class="pali">“kacci, bhikkhu, khamanīyaṁ, kacci yāpanīyaṁ, kacci piṇḍakena na kilamasī”ti? “Khamanīyaṁ bhagavā, yāpanīyaṁ bhagavā, na cāhaṁ, bhante, piṇḍakena kilamāmī”ti.</p>
+<p class="viet">—Này Tỷ-kheo, có được an lành không? Có được sống yên vui không? Ði khất thực, có khỏi mệt nhọc không? […] —Bạch Thế Tôn, con được an lành. Bạch Thế Tôn, con sống yên vui. Bạch Thế Tôn, con đi khất thực khỏi có mệt nhọc.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn128/pli/ms" target="_blank" rel="noopener">mn128:7.9–7.10</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn128/vi/minh_chau" target="_blank" rel="noopener">mn128/vi/minh_chau</a></span>
+</div></div>
 
-### 1. **Nghi Hoặc** (*vicikicchā*)
-Khi tâm sinh nghi hoặc — "Liệu tu hành này có đúng không? Liệu Thầy có dạy chính xác không?" — tâm trở nên **bất ổn, phân tán**. Hào quang mất, sắc pháp biến mất.
+## Đến vườn Nai Pācīnavaṃsa
 
-### 2. **Không Tác Ý** (*amanasikāra*)
-Khi tâm **không chú ý đúng cách** — lạc dạo, tư tưởng lung tung — định lực suy yếu. Tâm không "đắp" vào đối tượng thiền định.
+Đức Phật tiếp tục đến vườn Nai Pācīnavaṃsa, nơi ba Tôn giả [Anuruddha](/tra-cuu/anuruddha/), [Nandiya](/tra-cuu/nandiya/) và [Kimbila](/tra-cuu/kimbila/) đang trú. Người giữ vườn — không biết đó là Đức Phật — ngăn lại vì sợ quấy rầy ba vị ẩn tu; nhưng Tôn giả Anuruddha nhận ra bậc Đạo Sư và bảo người ấy đừng ngăn.
 
-### 3. **Hôn Trầm – Thụy Miên** (*thinamiddha*)
-Cơ thể cảm thấy **nặng nề, buồn ngủ, hôn mê**. Mắt nhắm, tâm mờ ảm. Đây không phải giấc ngủ thực, mà một trạng thái hôn mê trong thiền.
+<div class="kinh"><div class="kinh-head">Người giữ vườn ngăn, Anuruddha nhận ra Phật — MN128 §8–9</div><div class="kinh-body">
+<p class="pali">“mā, mahāsamaṇa, etaṁ dāyaṁ pāvisi. Santettha tayo kulaputtā attakāmarūpā viharanti. Mā tesaṁ aphāsumakāsī”ti. […] “mā, āvuso dāyapāla, bhagavantaṁ vāresi. Satthā no bhagavā anuppatto”ti.</p>
+<p class="viet">Này Sa-môn, chớ có vào khu vườn này. Có ba Thiện gia nam tử, rất ái luyến tự ngã (attakamanipa) trú tại đây. Chớ có phiền nhiễu các vị ấy. […] —Này Người giữ vườn, chớ có ngăn chặn Thế Tôn! Thế Tôn là bậc Ðạo sư của chúng tôi đã đến.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn128/pli/ms" target="_blank" rel="noopener">mn128:8.4–9.4</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn128/vi/minh_chau" target="_blank" rel="noopener">mn128/vi/minh_chau</a></span>
+</div></div>
 
-### 4. **Sợ Hãi** (*chambhitatta*)
-Tâm **sợ hãi** — sợ không thành công, sợ những âm thanh lạ, sợ những trải nghiệm trong thiền. Sợ hãi làm tâm **rơi rớt, chạy trốn**.
+## Sống hòa hợp "như nước với sữa"
 
-### 5. **Phấn Chấn Quá Độ** (*ubbilla*)
-Tâm **quá kích động, quá vui sướng**, nhảy múa như con chuột chũi. Định lực không thể nắm giữ được sự vui sướng này.
+Ba vị ra đón, mỗi người lo một việc. Đức Phật hỏi các vị có sống hòa hợp "như nước với sữa" không — hình ảnh nước và sữa hòa vào nhau không thể tách rời.
 
-### 6. **Thô Trọng, Dâng Trào** (*duṭṭhulla*)
-Tâm **dâng trào với những ảo tưởng, lo lắng, hoặc những suy nghĩ không thanh tịnh**. Tâm không được tinh khiết, sạch sẽ.
+<div class="kinh"><div class="kinh-head">Câu hỏi về sự hòa hợp — MN128 §11</div><div class="kinh-body">
+<p class="pali">“Kacci pana vo, anuruddhā, samaggā sammodamānā avivadamānā khīrodakībhūtā aññamaññaṁ piyacakkhūhi sampassantā viharathā”ti? “Taggha mayaṁ, bhante, samaggā sammodamānā avivadamānā khīrodakībhūtā aññamaññaṁ piyacakkhūhi sampassantā viharāmā”ti.</p>
+<p class="viet">—Này các Anuruddha , các Ông có sống hòa hợp, hoan hỷ với nhau, không có cãi nhau. Như nước với sữa, sống nhìn nhau với cặp mắt thiện cảm không? […] —Bạch Thế Tôn, thật sự chúng con sống hòa hợp, hoan hỷ với nhau, không có cãi nhau, như nước với sữa, sống nhìn nhau với cặp mắt thiện cảm.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn128/pli/ms" target="_blank" rel="noopener">mn128:11.1–11.2</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn128/vi/minh_chau" target="_blank" rel="noopener">mn128/vi/minh_chau</a></span>
+</div></div>
 
-### 7. **Quá Tinh Tấn** (*accāraddhavīriya*)
-Khi tu hành, **dùng sức mạnh quá nhiều**, cơ thể và tâm trở nên cứng cáp. Thay vì nhẹ nhàng và linh hoạt, tâm **cứng đơ như gỗ khô**. Định lực bị **dập tắt** vì quá căng thẳng.
+Tôn giả Anuruddha giải thích cách sống ấy: khởi từ thân, khẩu, ý đối với các vị đồng phạm hạnh cả trước mặt lẫn sau lưng, và quan trọng nhất — **tự từ bỏ tâm riêng của mình để sống thuận theo tâm của các vị kia**. "Tuy khác thân nhưng giống như đồng một tâm." (Nandiya và Kimbila cũng trình bày y như vậy — lặp khuôn.)
 
-### 8. **Quá Biếng Nhác** (*atilīnavīriya*)
-Ngược lại, **tinh cần quá thấp**. Tâm **mệt mỏi, chán nản, mềm nhũn**. Không có năng lượng để duy trì định lực.
+<div class="kinh"><div class="kinh-head">Từ bỏ tâm riêng, thuận theo tâm chung — MN128 §12</div><div class="kinh-body">
+<p class="pali">‘yannūnāhaṁ sakaṁ cittaṁ nikkhipitvā imesaṁyeva āyasmantānaṁ cittassa vasena vatteyyan’ti. So kho ahaṁ, bhante, sakaṁ cittaṁ nikkhipitvā imesaṁyeva āyasmantānaṁ cittassa vasena vattāmi. Nānā hi kho no, bhante, kāyā, ekañca pana maññe cittan”ti.</p>
+<p class="viet">“Ta hãy từ bỏ tâm của ta và sống thuận theo tâm của những Tôn giả này”. Và bạch Thế Tôn, con từ bỏ tâm của con, và sống thuận theo tâm của những Tôn giả ấy. Bạch Thế Tôn, chúng con tuy khác thân nhưng giống như đồng một tâm.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn128/pli/ms" target="_blank" rel="noopener">mn128:12.8–12.10</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn128/vi/minh_chau" target="_blank" rel="noopener">mn128/vi/minh_chau</a></span>
+</div></div>
 
-### 9. **Dục Cầu, Ái** (*abhijappā*)
-Tâm **tham muốn** — tham muốn hào quang, tham muốn sắc pháp, tham muốn trải nghiệm tâm linh. Tham muốn này làm tâm **bất an, dao động, không thể yên tĩnh**.
+## Nếp sống không phóng dật
 
-### 10. **Tưởng Sai Biệt** (*nānattasaññā*)
-Tâm **quá chú ý vào sự khác nhau** của các sắc pháp — "cái này khác cái kia" — khiến tâm **phân tán, không thể nhập định**. Sự phân biệt quá mạnh làm tâm ngoảnh đi.
+Đức Phật hỏi tiếp các vị có sống không phóng dật, nhiệt tâm, tinh cần không. Anuruddha kể nếp sinh hoạt: ai khất thực về trước thì soạn chỗ ngồi, nước uống; ai về sau thì dọn dẹp, lo nước — tất cả không ai bảo ai, không gây tiếng động; cứ năm ngày lại cùng ngồi đàm luận đạo pháp suốt đêm.
 
-### 11. **Quá Chú Tâm Đến Sắc Pháp** (*atinijjhāyitatta rūpānaṁ*)
-Khi hào quang và sắc pháp xuất hiện, tâm **quá chú ý, muốn nắm bắt, nắm giữ** chúng. Cố gắng nắm giữ này làm **định lực sụp đổ**.
+<div class="kinh"><div class="kinh-head">Năm ngày một lần đàm luận đạo pháp suốt đêm — MN128 §14</div><div class="kinh-body">
+<p class="pali">Pañcāhikaṁ kho pana mayaṁ, bhante, sabbarattiṁ dhammiyā kathāya sannisīdāma. Evaṁ kho mayaṁ, bhante, appamattā ātāpino pahitattā viharāmā”ti.</p>
+<p class="viet">Và đến ngày thứ năm, bạch Thế Tôn, suốt cả một đêm chúng con ngồi đàm luận về đạo pháp. Như vậy, bạch Thế Tôn, chúng con sống không phóng dật, nhiệt tâm, tinh cần.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn128/pli/ms" target="_blank" rel="noopener">mn128:14.8–14.9</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn128/vi/minh_chau" target="_blank" rel="noopener">mn128/vi/minh_chau</a></span>
+</div></div>
 
-### Đoạn Trừ Từng Cái Một
+## Hào quang và sự thấy sắc pháp
 
-Đức Phật giảng: "**Mỗi khi Ta nhận diện rõ ràng một tùy phiền não, Ta liền tỉnh thức, không cho nó chi phối. Ta từ bỏ từng cái một.**
+Đức Phật hỏi các vị có chứng được pháp thượng nhân nào không. Ba vị thưa: khi tu tập, các vị nhận thấy **hào quang** (ánh sáng) và sự hiện khởi các sắc pháp, nhưng chẳng bao lâu hào quang ấy biến mất, và các vị chưa hiểu "tướng ấy" là gì.
 
-**Khi nghi hoặc được đoạn trừ, tâm trở nên yên tĩnh. Khi không tác ý được khắc phục, tâm định tâm vào đối tượng. Khi hôn trầm được triệt tiêu, tâm tỉnh táo.**
+<div class="kinh"><div class="kinh-head">Hào quang khởi lên rồi biến mất — MN128 §15</div><div class="kinh-body">
+<p class="pali">“Idha mayaṁ, bhante, appamattā ātāpino pahitattā viharantā obhāsañceva sañjānāma dassanañca rūpānaṁ. So kho pana no obhāso nacirasseva antaradhāyati dassanañca rūpānaṁ; tañca nimittaṁ nappaṭivijjhāmā”ti.</p>
+<p class="viet">—Ở đây, bạch Thế Tôn, chúng con sống không phóng dật, nhiệt tâm, tinh cần như vậy, chúng con nhận thấy được hào quang, cũng như sự hiện khởi các sắc pháp. Nhưng hào quang ấy không bao lâu biến mất cùng với sự hiện khởi các sắc pháp. Chúng con không được hiểu rõ tướng ấy là gì.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn128/pli/ms" target="_blank" rel="noopener">mn128:15.3–15.5</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn128/vi/minh_chau" target="_blank" rel="noopener">mn128/vi/minh_chau</a></span>
+</div></div>
 
-**Và như vậy, từng bước từng bước, tâm trở nên sáng suốt, định lực ổn định. Hào quang trở lại sáng rực, sắc pháp lại xuất hiện rõ ràng.**
+## Mười một tùy phiền não của tâm
 
-**Tôi không dừng ở đó; Tôi tiếp tục tu hành sâu hơn, vượt qua những cấu uế này, cho đến khi tâm hoàn toàn thanh tịnh.**"
+Đức Phật dạy "tướng ấy cần phải hiểu rõ", rồi kể lại chính mình: trước khi thành đạo, còn là Bồ-tát, Ngài cũng nhận thấy hào quang và sắc pháp rồi biến mất. Ngài truy tìm nguyên nhân, và nhận ra **nghi hoặc** là cái đầu tiên làm định biến diệt.
 
-## Tiếp Tục Tu Tập — Các Bậc Định
+<div class="kinh"><div class="kinh-head">Nghi hoặc — phiền não đầu tiên — MN128 §16</div><div class="kinh-body">
+<p class="pali">Ahampi sudaṁ, anuruddhā, pubbeva sambodhā anabhisambuddho bodhisattova samāno obhāsañceva sañjānāmi dassanañca rūpānaṁ. […] ‘vicikicchā kho me udapādi, vicikicchādhikaraṇañca pana me samādhi cavi. Samādhimhi cute obhāso antaradhāyati dassanañca rūpānaṁ.</p>
+<p class="viet">Ta cũng vậy, này các Anuruddha , trước khi giác ngộ, chưa chứng Chánh Ðẳng Giác, còn là Bồ-tát, Ta nhận thấy hào quang và sự hiện khởi các sắc pháp. […] Nghi hoặc khởi lên nơi Ta. Vì có nghi hoặc nên định của Ta bị biến diệt; khi định biến diệt, hào quang biến mất cùng với sự hiện khởi các sắc pháp.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn128/pli/ms" target="_blank" rel="noopener">mn128:16.2–16.8</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn128/vi/minh_chau" target="_blank" rel="noopener">mn128/vi/minh_chau</a></span>
+</div></div>
 
-Đức Phật tiếp tục dạy: "**Sau khi đoạn trừ mười một tùy phiền não, Tôi tu tập định theo nhiều cách khác nhau:**
+Cứ thế, Đức Phật lần lượt phát hiện **đủ mười một tùy phiền não** — mỗi cái đều làm định biến diệt, hào quang và sắc pháp biến mất. Kinh mô tả từng cái theo đúng khuôn (lặp khuôn §16–26), một số kèm ảnh dụ. Đủ mười một như sau:
 
-1. **Định có Tầm có Tứ** — tâm có ý niệm ban đầu (tầm) và tâm liên tục (tứ)
-2. **Định không Tầm, chỉ có Tứ** — không cần ý niệm ban đầu nữa
-3. **Định có Hỷ** — tâm vui sướng trong định
-4. **Định không Hỷ** — tâm yên tĩnh, không cần vui sướng
+| # | Pāḷi | Việt (HT. Minh Châu) | Ảnh dụ trong kinh |
+|---|------|----------------------|-------------------|
+| 1 | *vicikicchā* | nghi hoặc | — |
+| 2 | *amanasikāra* | không tác ý | — |
+| 3 | *thinamiddha* | hôn trầm, thụy miên | — |
+| 4 | *chambhitatta* | sợ hãi | người đi đường bị kẻ giết người nhảy đến từ hai phía |
+| 5 | *uppila* | phấn chấn | người tìm được năm cửa miệng kho tàng một lúc |
+| 6 | *duṭṭhulla* | dâm ý (thô trọng) | — |
+| 7 | *accāraddhavīriya* | tinh cần quá độ | nắm con chim cáy quá chặt khiến nó chết |
+| 8 | *atilīnavīriya* | tinh cần quá yếu đuối | nắm con chim cáy quá lỏng khiến nó bay mất |
+| 9 | *abhijappā* | ái dục | — |
+| 10 | *nānattasaññā* | tưởng sai biệt | — |
+| 11 | *atinijjhāyitatta rūpānaṁ* | quá chú tâm vào các sắc pháp | — |
 
-**Mỗi bậc định khi được thành tựu, tâm trở nên sáng suốt, định lực vững chắc, hào quang sáng rực, sắc pháp rõ ràng.**
+Sau khi nhận diện đủ, Đức Phật đoạn trừ **từng cái một** — "biết đây là phiền não của tâm" rồi dứt bỏ nó.
 
-**Nhưng Tôi không sa vào những trải nghiệm đó; Tôi tiếp tục đi sâu hơn.**"
+<div class="kinh"><div class="kinh-head">Đoạn trừ mười một tùy phiền não — MN128 §27</div><div class="kinh-body">
+<p class="pali">So kho ahaṁ, anuruddhā, ‘vicikicchā cittassa upakkileso’ti—iti viditvā vicikicchaṁ cittassa upakkilesaṁ pajahiṁ, […] ‘atinijjhāyitattaṁ rūpānaṁ cittassa upakkileso’ti—iti viditvā atinijjhāyitattaṁ rūpānaṁ cittassa upakkilesaṁ pajahiṁ.</p>
+<p class="viet">Rồi này các Anuruddha , sau khi biết được nghi hoặc là một phiền não của tâm, Ta đoạn trừ nghi hoặc, phiền não của tâm; […] sau khi biết được trạng thái quá chú tâm đến sắc pháp là một phiền não của tâm, Ta đoạn trừ trạng thái quá chú trọng vào các sắc pháp, một phiền não của tâm.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn128/pli/ms" target="_blank" rel="noopener">mn128:27.1–27.11</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn128/vi/minh_chau" target="_blank" rel="noopener">mn128/vi/minh_chau</a></span>
+</div></div>
 
-## Giác Ngộ — Tri Kiến Giải Thoát
+## Ánh sáng, sắc pháp và định có hạn lượng
 
-"**Rồi một ngày**, khi tâm hoàn toàn thanh tịnh, không còn dấu vết của bất kỳ cấu uế nào, **tri kiến sanh khởi:**
+Đoạn trừ xong, Đức Phật quán sát sâu hơn: có khi chỉ thấy hào quang mà không thấy sắc pháp, có khi ngược lại — tùy theo Ngài tác ý "hào quang tướng" hay "sắc tướng". Lại có khi định có hạn lượng thì hào quang và sắc pháp có hạn lượng; định vô lượng thì hào quang và sắc pháp vô lượng.
 
-> **'Sự giải thoát của Tôi là bất động** (không còn có dao động, sự lơ lửng).
->
-> **Đây là đời sống cuối cùng** (mười một tùy phiền não đã hoàn toàn bị đoạn tận, không còn khổ đau nào trói buộc).
->
-> **Nay không còn tái sinh nữa** (vòng luân hồi của tôi đã kết thúc).'
+<div class="kinh"><div class="kinh-head">Tác ý hào quang tướng hay sắc tướng — MN128 §28</div><div class="kinh-body">
+<p class="pali">‘yasmiñhi kho ahaṁ samaye rūpanimittaṁ amanasikaritvā obhāsanimittaṁ manasi karomi, obhāsañhi kho tasmiṁ samaye sañjānāmi, na ca rūpāni passāmi.</p>
+<p class="viet">Trong khi Ta không tác ý sắc tướng, nhưng có tác ý hào quang tướng, trong khi ấy ta nhận thấy hào quang, nhưng không thấy sắc pháp.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn128/pli/ms" target="_blank" rel="noopener">mn128:28.9</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn128/vi/minh_chau" target="_blank" rel="noopener">mn128/vi/minh_chau</a></span>
+</div></div>
 
-**Sự giác ngộ này không phải xuất phát từ phép lạ hay sự ban phát từ trời, mà từ tu tập kiên định, nhận diện rõ ràng những cấu uế, và đoạn trừ từng cái một. Đó là sự chứng nghiệm thực tế của Tôi.**"
+## Tu tập ba loại định
 
-## Lời Dạy Cho Ba Tôn Giả
+Khi mười một phiền não của tâm đã được đoạn trừ, Đức Phật tu tập định theo nhiều cách — có tầm có tứ, không tầm chỉ tứ, không tầm không tứ, có hỷ, không hỷ, câu hữu với lạc, câu hữu với xả.
 
-Ba tôn giả, khi nghe Đức Phật kể lại hành trình của Ngài, **cảm thấy vô cùng cảm động và có động lực**. Họ hiểu rằng:
+<div class="kinh"><div class="kinh-head">Tu tập các loại định — MN128 §31</div><div class="kinh-body">
+<p class="pali">Handa dānāhaṁ tividhena samādhiṁ bhāvemī’ti. So kho ahaṁ, anuruddhā, savitakkampi savicāraṁ samādhiṁ bhāvesiṁ, avitakkampi vicāramattaṁ samādhiṁ bhāvesiṁ, avitakkampi avicāraṁ samādhiṁ bhāvesiṁ, sappītikampi samādhiṁ bhāvesiṁ, nippītikampi samādhiṁ bhāvesiṁ, sātasahagatampi samādhiṁ bhāvesiṁ, upekkhāsahagatampi samādhiṁ bhāvesiṁ.</p>
+<p class="viet">“Những phiền não tâm của Ta đã được đoạn trừ. Nay Ta tu tập ba loại định”. […] Ta tu tập định có tầm, có tứ; Ta tu tập định không có tầm, chỉ có tứ; Ta tu tập định không tầm, không tứ; Ta tu tập định có hỷ; Ta tu tập định không có hỷ; Ta tu tập định câu hữu với lạc; Ta tu tập định câu hữu với xả.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn128/pli/ms" target="_blank" rel="noopener">mn128:31.3–31.4</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn128/vi/minh_chau" target="_blank" rel="noopener">mn128/vi/minh_chau</a></span>
+</div></div>
 
-- **Sự hòa hợp là nền tảng:** không hòa hợp, cũng không tu hành được
-- **Nhận diện cấu uế là then chốt:** những cái che phủ tâm phải được nhận ra rõ ràng
-- **Đoạn trừ từng cái một là con đường:** không có lối tắt, mỗi bước phải kiên định
+## Tri kiến giải thoát — đoạn kết
 
-Ba vị **quyết tâm tu tập theo hướng dẫn của Đức Phật, áp dụng những lời dạy vào thực tế của họ, và rồi từng người đều đạt được giác ngộ** — khỏi tham, sân, si, và tất cả những cấu uế trong tâm.
+Nhờ tu tập các loại định ấy, tri kiến khởi lên nơi Đức Phật: giải thoát bất động, đây là đời sống cuối cùng. Kinh kết thúc với Tôn giả Anuruddha hoan hỷ tín thọ.
+
+<div class="kinh"><div class="kinh-head">"Giải thoát của Ta là bất động" — MN128 §32</div><div class="kinh-body">
+<p class="pali">Ñāṇañca pana me dassanaṁ udapādi, akuppā me cetovimutti. Ayamantimā jāti, natthi dāni punabbhavo”ti. Idamavoca bhagavā. Attamano āyasmā anuruddho bhagavato bhāsitaṁ abhinandīti.</p>
+<p class="viet">tri kiến khởi lên nơi Ta: “Giải thoát của Ta là bất động, đây là đời sống cuối cùng của Ta, nay không còn hiện hữu”. […] Thế Tôn thuyết giảng như vậy. Tôn giả Anuruddha hoan hỷ tín thọ lời Thế Tôn dạy.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn128/pli/ms" target="_blank" rel="noopener">mn128:32.2–32.5</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn128/vi/minh_chau" target="_blank" rel="noopener">mn128/vi/minh_chau</a></span>
+</div></div>
+
+## Giải thích (biên soạn)
+
+**Hai phần, một chủ đề: tâm hòa thì định sáng.** Kinh có hai cảnh tương phản. Cảnh đầu ở [Kosambī](/tra-cuu/kosambi/): Tăng chúng tranh cãi, tâm bất hòa, Đức Phật can ba lần không được nên ra đi. Cảnh sau ở vườn Nai: ba Tôn giả sống "như nước với sữa", tâm hòa đến mức "khác thân mà đồng một tâm". Chính trong bối cảnh hòa hợp ấy, Đức Phật mới kể lại con đường thiền định sâu nhất của mình. Sự hòa hợp của tâm (với người và với chính mình) là nền cho định phát sinh.
+
+**Hào quang không phải mục tiêu.** Điều đáng chú ý: hào quang (*obhāsa*) và sự thấy sắc pháp chỉ là **dấu hiệu bên đường**, không phải chứng đắc. Mười một tùy phiền não đều xoay quanh việc tâm phản ứng với hào quang ấy — nghi ngờ nó, phấn chấn vì nó, sợ nó, hoặc quá chú tâm nắm giữ nó. Hễ tâm dao động theo một trong mười một cách ấy thì định liền sụp. Bài học: ngay cả trải nghiệm tâm linh đẹp đẽ cũng có thể thành chướng ngại nếu tâm bám vào.
+
+**Phương pháp của Đức Phật là quan sát nhân quả.** Ngài không "chống lại" phiền não bằng ý chí, mà **truy tìm nhân duyên**: "do nhân gì, do duyên gì hào quang biến mất?" — rồi gọi tên đúng cái phiền não đang khởi, "biết đây là phiền não của tâm", và nó được đoạn trừ. Đây là mẫu mực của chánh niệm tỉnh giác: thấy rõ và gọi tên thì cái bất thiện tự rã.
+
+Về [tùy phiền não (upakkilesa)](/tra-cuu/tuy-phien-nao/), xem trang tra cứu; về đời sống hòa hợp của Tăng, xem [hòa hợp](/tra-cuu/hoa-hop/) và bài [MN48 — Kinh Kosambiya](/blog/mn48-kinh-kosambiya/) (sáu pháp khả niệm).
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** Trung A-hàm 72 <span class="han">長壽王本起經</span> (*Trường Thọ Vương Bổn Khởi Kinh*) — bài tương đương (parallel) của MN128, mở đầu cũng bằng vụ tranh cãi ở Kosambī và câu chuyện vua Trường Thọ. Tra tại [suttacentral.net/ma72](https://suttacentral.net/ma72).
-- **English:** *The Imperfections / Defilements* (Bhikkhu Sujato, Bhikkhu Bodhi).
+- **Hán tạng:** [MA72 — Kinh Trường Thọ Vương Bổn Khởi](/blog/ma72-dai-nghiep-phan-biet/) <span class="han">長壽王本起經</span> (Trung A-hàm 72) là bản tương đương. **Giống:** cùng vụ tranh cãi ở Kosambī, cùng ba Tôn giả sống hòa hợp, cùng lời dạy về các tùy phiền não làm hào quang biến mất. **Khác:** bản Hán mở rộng phần đầu bằng **truyện tiền thân vua Trường Thọ và vua Phạm-ma-đạt-đa** (minh họa cho bài kệ "hận thù diệt hận thù") — phần này không có trong bản Pāḷi MN128.
+- **Pāḷi liên quan:** [MN48 — Kinh Kosambiya](/blog/mn48-kinh-kosambiya/) cùng bối cảnh tranh cãi Kosambī nhưng nội dung khác (sáu pháp khả niệm + bảy trí Dự lưu).
+- **English:** *The Imperfections* (Bhikkhu Sujato); *Upakkilesa Sutta* (Bhikkhu Ñāṇamoli & Bodhi).
 
 ## Tra cứu trong bài
 
@@ -202,10 +199,12 @@ Ba vị **quyết tâm tu tập theo hướng dẫn của Đức Phật, áp d�
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Anuruddha](/tra-cuu/anuruddha/) · [Nandiya](/tra-cuu/nandiya/) · [Kimbila](/tra-cuu/kimbila/)
 - **Địa danh:** [Kosambī](/tra-cuu/kosambi/)
 
+<!-- coverage: §1-2=Bối cảnh, §3=Một Tỷ-kheo thỉnh Phật, §4=Ba lần can gián (lặp khuôn), §5-6=Bài kệ về hận thù, §7=Ghé Tôn giả Bhagu, §8-10=Đến vườn Nai Pācīnavaṃsa, §11=Hòa hợp như nước với sữa, §12=Từ bỏ tâm riêng, §13-14=Nếp sống không phóng dật, §15=Hào quang và sắc pháp, §16=Nghi hoặc (phiền não đầu), §17-26=Mười tùy phiền não còn lại (lặp khuôn, bảng đủ 11), §27=Đoạn trừ mười một, §28-29=Ánh sáng/sắc pháp có hạn lượng, §30=Mỗi phiền não biết thì đoạn, §31=Tu tập ba loại định, §32=Tri kiến giải thoát (kết) -->
+
 ## Nguồn tham khảo
 
-- Pāḷi: [suttacentral.net/mn128/pli/ms](https://suttacentral.net/mn128/pli/ms)
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/mn128/pli/ms](https://suttacentral.net/mn128/pli/ms)
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn128/vi/minh_chau](https://suttacentral.net/mn128/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn128/en/sujato](https://suttacentral.net/mn128/en/sujato)
-- Hán — Trung A-hàm 72: [suttacentral.net/ma72](https://suttacentral.net/ma72)
+- Hán — Trung A-hàm 72 (bản song tạng): [suttacentral.net/ma72](https://suttacentral.net/ma72) · bài trên site: [MA72 — Kinh Trường Thọ Vương Bổn Khởi](/blog/ma72-dai-nghiep-phan-biet/)
 - Trang kinh: [suttacentral.net/mn128](https://suttacentral.net/mn128)
