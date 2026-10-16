@@ -13,7 +13,8 @@ export const site = {
     { label: 'khatsi.com', url: 'https://khatsi.com' },
   ],
   social: {
-    youtube: 'https://www.youtube.com/@cusiminhvan-com',
+    facebook: 'https://www.facebook.com/cusiminhvan.facebook',
+    youtube: 'https://youtube.com/@cusiminhvan',
   },
 };
 
