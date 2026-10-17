@@ -1,14 +1,15 @@
 ---
-title: "MN136 — Đại Kinh Nghiệp Phân Biệt (Mahākammavibhaṅga Sutta)"
-description: "Vì sao có người làm ác lại sinh thiên, người làm thiện lại đọa? Đức Phật phân tích 'đại nghiệp' qua bốn hạng người, cải chính lối nhìn nghiệp một chiều. Trích Pāḷi + bản dịch HT. Thích Minh Châu, đối chiếu Hán tạng (Trung A-hàm 171)."
+title: "MN136 - Đại Kinh Nghiệp Phân Biệt (Mahākammavibhaṅga Sutta)"
+description: "Vì sao người làm ác lại sinh thiên, người làm thiện lại đọa? Đức Phật dạy: nghiệp quả tinh tế hơn điều mắt thấy, đừng vội quy một trường hợp thành luật chung."
 pubDate: 2026-10-15T09:37:12.054Z
+updatedDate: 2026-10-17T11:40:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
-tags: ["trung bộ", "mn136", "nghiệp", "mahākammavibhaṅga", "nghiệp phân biệt", "tái sinh"]
+tags: ["trung bộ", "mn136", "nghiệp", "mahakammavibhanga", "nghiệp phân biệt", "tái sinh", "nghiệp phân biệt lớn"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn136-hero-v3.webp"
-heroAlt: "Đại Kinh Nghiệp Phân Biệt — bốn hạng người và quả báo nghiệp"
-source: "SuttaCentral — MN 136 (Mahākammavibhaṅga Sutta)"
+heroImage: "/images/posts/mn136-hero-v5.webp"
+heroAlt: "Du sĩ Potaliputta hỏi chuyện Tôn giả Samiddhi ngồi thiền trước cốc tre trong rừng Trúc Lâm — Đại Kinh Nghiệp Phân Biệt, MN136"
+source: "SuttaCentral — MN 136 (Mahākammavibhaṅga Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
 ---
 
@@ -37,6 +38,8 @@ Tôn giả Samiddhi trú trong một cốc rừng. Du sĩ Potaliputta đến, g�
 <p class="viet">—Này Hiền giả Potaliputta, khi một người có dụng ý làm thân nghiệp, khẩu nghiệp, ý nghiệp thời người ấy cảm giác khổ đau.</p>
 <span class="kinh-cite">mn136:2.5 · 2.14 — <a href="https://suttacentral.net/mn136/vi/minh_chau" target="_blank" rel="noopener">mn136/vi/minh_chau</a></span>
 </div></div>
+
+<img src="/images/posts/mn136-hoi-dap-v1.webp" alt="Minh hoạ: du sĩ Potaliputta đứng hỏi chuyện Tôn giả Samiddhi đang ngồi thiền trước cốc tre trong rừng Trúc Lâm" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 ## Ānanda đưa chuyện lên Thế Tôn
 
@@ -87,7 +90,7 @@ Mười ác nghiệp: sát sanh, lấy của không cho, tà hạnh, nói láo, 
 <span class="kinh-cite">mn136:8.1–8.10</span>
 </div></div>
 
-<img src="/images/posts/mn136-bon-hang.webp" alt="Bốn hạng người: nghiệp và cảnh giới tái sinh (MN136)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+<img src="/images/posts/mn136-bon-hang-v1.webp" alt="Sơ đồ bốn hạng người MN136: mười ác nghiệp/mười thiện nghiệp đời này và cõi tái sinh tương ứng sau khi chết" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 | # | Đời này | Sau khi chết |
 |---|---|---|
@@ -96,14 +99,16 @@ Mười ác nghiệp: sát sanh, lấy của không cho, tà hạnh, nói láo, 
 | 3 | Mười thiện nghiệp | Sinh thiện thú, Thiên giới |
 | 4 | Mười thiện nghiệp | Đọa cõi dữ, địa ngục |
 
-## Bốn kiến chấp của sa-môn có thiên nhãn
+## Khuôn chung của bốn kiến chấp
 
-Có những sa-môn, bà-la-môn nhờ tinh tấn nhập định, được **thiên nhãn** thanh tịnh, thấy tận mắt **một** trường hợp rồi quy thành luật chung, chấp chặt: "Chỉ như vậy mới chơn thực, ngoài ra đều là hư vọng". Có bốn vị, ứng với bốn hạng người:
+Bốn vị sa-môn/bà-la-môn ở §9–12 đều nói theo **cùng một khuôn ba bước**: (1) nhờ tinh tấn nhập định được **thiên nhãn** thanh tịnh, (2) thấy tận mắt MỘT trường hợp cụ thể, (3) từ đó tuyên bố một mệnh đề chung và chấp chặt "chỉ như vậy mới chơn thực, ngoài ra đều là hư vọng". Bốn vị ứng với bốn hạng người ở trên:
 
 1. **Thấy người ác đọa địa ngục** (§9) → kết luận: "có ác nghiệp, có quả báo ác hạnh", và **mọi** người làm ác đều đọa.
 2. **Thấy người ác sinh thiên** (§10) → kết luận: "**không có** ác nghiệp, không có quả báo ác hạnh", mọi người làm ác đều sinh thiên.
 3. **Thấy người thiện sinh thiên** (§11) → kết luận: "có thiện nghiệp, có quả báo thiện hạnh", mọi người làm thiện đều sinh thiên.
 4. **Thấy người thiện đọa địa ngục** (§12) → kết luận: "**không có** thiện nghiệp, không có quả báo thiện hạnh", mọi người làm thiện đều đọa.
+
+<img src="/images/posts/mn136-bon-kien-chap-v1.webp" alt="Sơ đồ bốn kiến chấp của sa-môn có thiên nhãn: mỗi vị thấy một trường hợp rồi quy thành luật chung, và phần nào Như Lai chấp nhận/không chấp nhận" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 <div class="kinh"><div class="kinh-head">Vị thứ nhất — §9</div><div class="kinh-body">
 <p class="pali">‘atthi kira, bho, pāpakāni kammāni, atthi duccaritassa vipāko.</p>
@@ -217,9 +222,20 @@ Người quan sát hời hợt thấy "làm ác mà sướng, làm thiện mà k
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** Trung A-hàm 171 <span class="han">分別大業經</span> (*Phân biệt đại nghiệp kinh*). Đọc trên site: [MA171](/blog/ma171-dai-nghiep-phan-biet/).
-- **Sanskrit:** *Mahākarmavibhaṅga* (Lévi 1932).
+- **Hán tạng:** Trung A-hàm 171 <span class="han">分別大業經</span> (*Phân biệt đại nghiệp kinh*), tương đương đầy đủ. Đọc trên site: [MA171](/blog/ma171-dai-nghiep-phan-biet/).
+- **Sanskrit:** *Mahākarmavibhaṅga* (Lévi 1932) — **chưa đối chiếu**.
 - **English:** *The Longer Analysis of Deeds* (Sujato) / *The Great Exposition of Action* (Ñāṇamoli–Bodhi).
+
+<img src="/images/posts/ma171-doi-chieu-v1.webp" alt="So sánh MN136 và MA171: người thuật chuyện cho Ānanda, người bị quở, thứ tự bốn hạng người và phần kết kinh" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
+| Điểm | MN136 (Pāḷi) | MA171 (Hán) |
+|---|---|---|
+| Người thuật chuyện cho thị giả | Chính Samiddhi tự kể lại cho Ānanda | Tôn giả Đại Châu-na nghe lén rồi báo A-nan |
+| Người bị Phật quở thêm | Tôn giả Udāyī | Chính Tôn giả A-nan |
+| Thứ tự bốn hạng người | ác→đọa, ác→sinh thiên, thiện→sinh thiên, thiện→đọa | ác→sinh thiên, thiện→đọa, ác→đọa, thiện→sinh thiên |
+| Kết kinh | Bốn loại nghiệp (hữu hiệu lực/vô hiệu lực, trông giống/khác) | Thí dụ bốn loại xoài (chín/sống, trông giống/khác) |
+
+Phần giáo lý cốt lõi (bốn hạng người, bốn kiến chấp của thiên nhãn, điều Như Lai chấp nhận/không chấp nhận, nguyên nhân thật) trùng khớp giữa hai bản; khác chủ yếu ở nhân vật phụ đưa chuyện lên Phật, thứ tự liệt kê bốn hạng, và hình ảnh dùng để kết kinh.
 
 ## Tra cứu trong bài
 
@@ -235,6 +251,4 @@ Người quan sát hời hợt thấy "làm ác mà sướng, làm thiện mà k
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn136/vi/minh_chau](https://suttacentral.net/mn136/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn136/en/sujato](https://suttacentral.net/mn136/en/sujato)
 - Hán — Trung A-hàm 171: [suttacentral.net/ma171/lzh/taisho](https://suttacentral.net/ma171/lzh/taisho) · bài trên site: [MA171](/blog/ma171-dai-nghiep-phan-biet/)
-- Trang kinh: [suttacentral.net/mn136](https://suttacentral.net/mn136)
-https://suttacentral.net/ma171/lzh/taisho) · bài trên site: [MA171](/blog/ma171-dai-nghiep-phan-biet/)
-- Trang kinh: [suttacentral.net/mn136](https://suttacentral.net/mn136)
+- Danh mục kinh tương đương: [suttacentral.net/mn136](https://suttacentral.net/mn136) (API parallels, tra ngày 17/10/2026)

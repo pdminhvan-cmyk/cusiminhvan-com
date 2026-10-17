@@ -1,14 +1,15 @@
 ---
-title: "MA171 — Phân Biệt Đại Nghiệp (Trung A-hàm 171, tương đương MN136)"
-description: "Bản Hán tạng của Đại Kinh Nghiệp Phân Biệt: Trung A-hàm 171 (分別大業經). Vì sao người làm ác có khi sinh thiện thú, người làm thiện có khi đọa — qua bốn hạng người. Trích nguyên văn Hán + bản dịch Tuệ Sỹ, đối chiếu Pāḷi MN136."
+title: "MA171 - Phân Biệt Đại Nghiệp (Trung A-hàm 171, tương đương MN136)"
+description: "Bản Hán tương đương MN136: vì sao người ác có khi sinh thiên, người thiện có khi đọa? Bốn loại xoài cho thấy nghiệp quả không phải điều mắt thấy liền tin được."
 pubDate: 2026-10-15T09:38:12.064Z
+updatedDate: 2026-10-17T11:40:00+07:00
 category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma171", "phân biệt đại nghiệp", "nghiệp", "hán tạng", "tái sinh"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
-heroImage: "/images/posts/ma171-hero-v3.webp"
-heroAlt: "Phân Biệt Đại Nghiệp — Trung A-hàm 171, bản Hán tạng tương đương MN136"
-source: "SuttaCentral — MA 171 分別大業經 (Taishō T26 no.171)"
+heroImage: "/images/posts/ma171-hero-v5.webp"
+heroAlt: "Hai vị Tỳ-kheo A-nan và Đại Châu-na quỳ bạch chuyện trước Đức Phật ngồi dưới gốc cây trong rừng Trúc Lâm — Phân Biệt Đại Nghiệp, MA171"
+source: "SuttaCentral — MA 171 分別大業經 (Taishō T26 no.171), bản Việt Tuệ Sỹ"
 draft: false
 ---
 
@@ -59,6 +60,8 @@ Tôn giả Tam-di-đề ở thiền thất Vô sự. Dị học Bô-la-đà Tử
 <span class="kinh-cite">MA 171 — T26 0706c08–c17</span>
 </div></div>
 
+<img src="/images/posts/mn136-hoi-dap-v1.webp" alt="Minh hoạ: dị học Bô-la-đà Tử đứng hỏi chuyện Tôn giả Tam-di-đề đang ngồi thiền trước thiền thất trong rừng Trúc Lâm" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
 ## Đại Châu-na và A-nan đưa chuyện lên Thế Tôn
 
 Khác bản Pāḷi: người nghe lén và thuật lại là **Tôn giả Đại Châu-na** (<span class="han">大周那</span>), không phải chính Tam-di-đề. A-nan bảo cùng đến gặp Phật, "hoặc nhơn đây, chúng ta được nghe những pháp nào khác của Thế Tôn". Đến nơi, A-nan giục Châu-na nói; Thế Tôn hỏi Châu-na muốn nói gì; A-nan thưa "Thế Tôn sẽ tự nghe hết câu chuyện", và Đại Châu-na thuật lại đầu đuôi.
@@ -74,6 +77,8 @@ Khác bản Pāḷi: người nghe lén và thuật lại là **Tôn giả Đạ
 <p class="viet">Tôn giả Đại Châu-na thuật lại đầu đuôi cuộc đối thoại giữa Tôn giả Tam-di-đề và Dị học Bô-la-đà Tử cho Phật nghe.</p>
 <span class="kinh-cite">MA 171 — T26 0706c17–0707a05</span>
 </div></div>
+
+<img src="/images/posts/ma171-bach-phat-v1.webp" alt="Minh hoạ: Tôn giả A-nan và Tôn giả Đại Châu-na quỳ chắp tay bạch chuyện trước Đức Phật ngồi dưới gốc cây trong rừng Trúc Lâm" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 ## Đức Phật quở Tam-di-đề và A-nan
 
@@ -111,16 +116,18 @@ Bản Hán nêu bốn hạng theo thứ tự: (1) không từ bỏ ác → sinh 
 <span class="kinh-cite">MA 171 — T26 0707a26–b05</span>
 </div></div>
 
-<img src="/images/posts/mn136-bon-hang.webp" alt="Bốn hạng người: nghiệp và cảnh giới tái sinh" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+<img src="/images/posts/mn136-bon-hang-v1.webp" alt="Sơ đồ bốn hạng người MA171: giữ/không giữ mười điều lành đời này và cõi tái sinh tương ứng sau khi chết" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
-## Bốn kiến chấp của sa-môn có thiên nhãn
+## Khuôn chung của bốn kiến chấp
 
-Sa-môn, bà-la-môn **chứng thiên nhãn** thấy một trường hợp rồi quy thành luật, "cực lực mò mẫm, chủ trương theo một chiều":
+Bốn vị sa-môn, bà-la-môn ở ¶36–39 đều **chứng thiên nhãn**, thấy MỘT trường hợp rồi quy thành luật chung, "cực lực mò mẫm, chủ trương theo một chiều rằng đây mới là chân thật, ngoài ra đều hư dối":
 
 1. **Thấy người ác sinh trời** (¶36) → "Không có thân ác hành, không có quả báo ác hành".
 2. **Thấy người thiện đọa địa ngục** (¶37) → "Không có thân diệu hành, không có quả báo diệu hành".
 3. **Thấy người ác đọa địa ngục** (¶38) → "Có thân ác hành, có quả báo ác hành".
 4. **Thấy người thiện sinh trời** (¶39) → "Có thân diệu hành, có quả báo diệu hành".
+
+<img src="/images/posts/mn136-bon-kien-chap-v1.webp" alt="Sơ đồ bốn kiến chấp của sa-môn có thiên nhãn trong MA171: mỗi vị thấy một trường hợp rồi quy thành luật chung" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 <div class="kinh"><div class="kinh-head">Vị thứ nhất — ¶36</div><div class="kinh-body">
 <p class="han">無身惡行，亦無身惡行報，無口、意惡行，亦無口、意惡行報。</p>
@@ -215,9 +222,18 @@ Bài kinh có mặt trong cả hai tạng (Pāḷi *Nikāya* & Hán *Āgama*) ch
 
 ## Đối chiếu các tạng
 
-- **Pāḷi (bản chính đối chiếu):** [MN136 — Mahākammavibhaṅga Sutta](/blog/mn136-dai-kinh-nghiep-phan-biet). Khác biệt: Pāḷi không có Đại Châu-na (Samiddhi tự kể với Ānanda); người bị quở thứ hai là Udāyī (Hán: A-nan); thứ tự bốn hạng khác; Pāḷi kết bằng bốn loại nghiệp, Hán kết bằng thí dụ bốn loại xoài.
+- **Pāḷi (bản chính đối chiếu, tương đương đầy đủ):** [MN136 — Mahākammavibhaṅga Sutta](/blog/mn136-dai-kinh-nghiep-phan-biet). Khác biệt: Pāḷi không có Đại Châu-na (Samiddhi tự kể với Ānanda); người bị quở thứ hai là Udāyī (Hán: A-nan); thứ tự bốn hạng khác; Pāḷi kết bằng bốn loại nghiệp, Hán kết bằng thí dụ bốn loại xoài.
 - **Hán tạng:** bài này — Trung A-hàm 171 <span class="han">分別大業經</span> (Taishō T26 no.171).
-- **Sanskrit:** *Mahākarmavibhaṅga* (Lévi 1932).
+- **Sanskrit:** *Mahākarmavibhaṅga* (Lévi 1932) — **chưa đối chiếu**.
+
+<img src="/images/posts/ma171-doi-chieu-v1.webp" alt="So sánh MN136 và MA171: người thuật chuyện cho Ānanda, người bị quở, thứ tự bốn hạng người và phần kết kinh" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
+| Điểm | MN136 (Pāḷi) | MA171 (Hán) |
+|---|---|---|
+| Người thuật chuyện cho thị giả | Chính Samiddhi tự kể lại cho Ānanda | Tôn giả Đại Châu-na nghe lén rồi báo A-nan |
+| Người bị Phật quở thêm | Tôn giả Udāyī | Chính Tôn giả A-nan |
+| Thứ tự bốn hạng người | ác→đọa, ác→sinh thiên, thiện→sinh thiên, thiện→đọa | ác→sinh thiên, thiện→đọa, ác→đọa, thiện→sinh thiên |
+| Kết kinh | Bốn loại nghiệp (hữu hiệu lực/vô hiệu lực, trông giống/khác) | Thí dụ bốn loại xoài (chín/sống, trông giống/khác) |
 
 ## Tra cứu trong bài
 
