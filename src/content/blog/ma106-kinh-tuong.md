@@ -1,204 +1,220 @@
 ---
-title: "MA106 — Kinh Tưởng (Trung A-hàm 106, tương đương MN1)"
+title: "MA106 - Kinh Tưởng (Trung A-hàm 106, tương đương MN1)"
 description: "Bản Hán tương đương MN1: ai tưởng \"đất là thần ngã\" thì không biết đất; ai biết \"đất không phải thần ngã\" thì biết rõ đất, đến cả cái Tất cả."
 pubDate: 2026-10-15T09:30:00-05:00
-updatedDate: 2026-10-17T11:40:00+07:00
+updatedDate: 2026-10-17T15:00:00+07:00
 category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma106", "kinh tưởng", "thần ngã", "vô ngã", "hán tạng", "mūlapariyāya"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含經)"
 heroImage: "/images/posts/ma106-hero-v3.webp"
 heroAlt: "Kinh Tưởng — Trung A-hàm 106, bản Hán tạng tương đương MN1 Kinh Pháp Môn Căn Bản"
-source: "SuttaCentral — MA 106 想經 (Taishō T26 no.106)"
+source: "SuttaCentral — MA 106 想經 (Taishō T26, tr. 596b11–596c15) · Việt: Tuệ Sỹ"
 draft: false
 ---
 
-> **Tóm tắt nhanh:** <span class="han">想經</span> — **Trung A-hàm 106**, bản Hán tạng tương đương [MN1 — Kinh Pháp Môn Căn Bản](/blog/mn1-kinh-phap-mon-can-ban/). Tại Xá-vệ, Đức Phật nói về **ba cách đứng trước một đối tượng** — từ đất, nước, lửa, gió cho đến cái Tất cả: (1) có sa-môn, bà-la-môn **tưởng** "đất là [thần ngã](/tra-cuu/than-nga/), đất là sở hữu của thần ngã, thần ngã là sở hữu của đất" — nên **không biết rõ đất**; (2) có sa-môn, bà-la-môn **biết** "đất không phải thần ngã…" — nên **biết rõ đất**; (3) chính **Như Lai** cũng biết như vậy. Kinh ngắn (526 chữ Hán), khung gọn hơn MN1 rất nhiều nhưng cùng một trục: [tưởng](/tra-cuu/sanna/) gắn "ngã" vào vật là gốc của không-biết.
+> **Tóm tắt nhanh:** <span class="han">想經</span> — **Trung A-hàm 106**, bản Hán tạng tương đương [MN1 - Kinh Pháp Môn Căn Bản](/blog/mn1-kinh-phap-mon-can-ban/). Tại [Xá-vệ](/tra-cuu/savatthi/), Đức Phật nói về **ba hạng** đứng trước cùng một danh sách đối tượng — từ đất, nước, lửa, gió cho đến **cái Tất cả**: (1) sa-môn, bà-la-môn **tưởng** "đất là [thần ngã](/tra-cuu/than-nga/), đất là sở hữu của thần ngã, thần ngã là sở hữu của đất" — nên **không biết rõ đất**; (2) sa-môn, bà-la-môn **biết** "đất không phải thần ngã…" — nên **biết rõ đất**; (3) chính **Đức Phật ("Ta")** cũng biết như vậy. Kinh ngắn (526 chữ Hán), ba đoạn chính lặp một khuôn, cùng trục với MN1: [tưởng](/tra-cuu/sanna/) gắn "ngã" vào vật là gốc của không-biết.
 
-> 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN1 — Kinh Pháp Môn Căn Bản (Mūlapariyāya Sutta)](/blog/mn1-kinh-phap-mon-can-ban/).
+> 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN1 - Kinh Pháp Môn Căn Bản (Mūlapariyāya Sutta)](/blog/mn1-kinh-phap-mon-can-ban/). Bản Pāḷi chia **tám tầng** (phàm phu, hữu học, A-la-hán ×4, Như Lai ×2), dùng bốn cách "nghĩ tưởng" (*maññati*), có thêm Niết-bàn ở cuối danh sách và kết bằng câu các Tỳ-kheo **không** hoan hỷ.
 
 ## Bối cảnh
 
-Một thời Đức Phật trú tại nước [Xá-vệ](/tra-cuu/savatthi/) (<span class="han">舍衛國</span>), trong rừng Thắng Lâm, vườn Cấp Cô Độc (<span class="han">勝林給孤獨園</span>). Kinh không có người hỏi, không có sự kiện mở đầu: [Đức Phật](/tra-cuu/duc-phat/) trực tiếp bảo các Tỳ-kheo.
+Một thời [Đức Phật](/tra-cuu/duc-phat/) trú tại nước [Xá-vệ](/tra-cuu/savatthi/) (<span class="han">舍衛國</span>), trong rừng Thắng Lâm, vườn Cấp Cô Độc (<span class="han">勝林給孤獨園</span> — tức [Kỳ-viên](/tra-cuu/ky-vien/)). Kinh không có người hỏi, không có sự kiện mở đầu: Thế Tôn trực tiếp bảo các Tỳ-kheo.
 
-<div class="kinh"><div class="kinh-head">Mở đầu — MA 106 ¶1</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 106 ¶1</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊舍衛國，在勝林給孤獨園。</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
-<span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma106/lzh/taisho" target="_blank" rel="noopener">ma106/lzh/taisho</a> (Taishō T26 no.106, 0596b11-b12) · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma106/vi/tue_sy" target="_blank" rel="noopener">ma106/vi/tue_sy</a></span>
+<span class="kinh-cite">MA 106 - T26 0596b11–b12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma106/vi/tue_sy" target="_blank" rel="noopener">ma106/vi/tue_sy</a>)</span>
 </div></div>
 
-## Các đối tượng được xét
+Kinh thuộc **quyển 26**, **phẩm Nhân** (<span class="han">因品</span>, phẩm thứ tư) của Trung A-hàm, là kinh **thứ mười** — kinh cuối — của phẩm (<span class="han">想經第十竟</span>), dài **526 chữ** theo ghi chú cuối kinh. Trung A-hàm do Cù-đàm Tăng-già-đề-bà (Saṅghadeva) dịch năm 397–398 đời Đông Tấn. *(Ghi chú cuối bản Việt trên SuttaCentral in nhầm tên bộ thành "KINH TRƯỜNG A-HÀM"; đây là Trung A-hàm.)*
 
-Cả ba đoạn chính của kinh dùng **cùng một danh sách đối tượng**, lặp nguyên khuôn. Liệt kê đủ theo bản Hán và bản Việt (Tuệ Sỹ):
+## Khuôn chung của ba hạng
 
-| # | Việt (Tuệ Sỹ) | Hán | Nhóm |
-|---|---|---|---|
-| 1 | Đất | <span class="han">地</span> | Tứ đại |
-| 2 | Nước | <span class="han">水</span> | Tứ đại |
-| 3 | Lửa | <span class="han">火</span> | Tứ đại |
-| 4 | Gió | <span class="han">風</span> | Tứ đại |
-| 5 | Thần | <span class="han">神</span> | Chúng sinh / thần linh |
-| 6 | Trời | <span class="han">天</span> | Chúng sinh / thần linh |
-| 7 | Sanh chủ | <span class="han">生主</span> | Thần sáng tạo |
-| 8 | Phạm thiên | <span class="han">梵天</span> | Thần sáng tạo |
-| 9 | Vô phiền thiên | <span class="han">無煩</span> | Cõi trời sắc giới |
-| 10 | Vô nhiệt thiên | <span class="han">無熱</span> | Cõi trời sắc giới |
-| 11 | Tịnh thiên | <span class="han">淨</span> | Cõi trời sắc giới |
-| 12 | Không vô biên xứ | <span class="han">無量空處</span> | Vô sắc |
-| 13 | Thức vô biên xứ | <span class="han">無量識處</span> | Vô sắc |
-| 14 | Vô sở hữu xứ | <span class="han">無所有處</span> | Vô sắc |
-| 15 | Phi tưởng phi phi tưởng | <span class="han">非有想非無想處</span> | Vô sắc |
-| 16 | Nhất thể | <span class="han">一</span> | Khái niệm tổng quát |
-| 17 | Dị biệt | <span class="han">別</span> | Khái niệm tổng quát |
-| 18 | Đa thù | <span class="han">若干</span> | Khái niệm tổng quát |
-| 19 | Cái được thấy | <span class="han">見</span> | Kinh nghiệm |
-| 20 | Cái được nghe | <span class="han">聞</span> | Kinh nghiệm |
-| 21 | Cái được nhận thức | <span class="han">識</span> | Kinh nghiệm |
-| 22 | Cái được liễu tri | <span class="han">知</span> | Kinh nghiệm |
-| 23 | Cái được quán sát, được tác ý, được ý tư duy | <span class="han">得觀意所念、意所思</span> | Kinh nghiệm |
-| 24 | Từ đời này đến đời kia, từ đời kia đến đời này | <span class="han">從此世至彼世，從彼世至此世</span> | Thời gian / tái sinh |
-| 25 | Cái Tất cả | <span class="han">一切</span> | Tổng thể |
+Ba đoạn chính (¶2, ¶3, ¶4) dùng **cùng một khuôn** và **cùng một danh sách đối tượng**; chỉ khác chủ thể và chiều khẳng định / phủ định. Mỗi đoạn đi qua các bước:
 
-*Bản Việt của Tuệ Sỹ triển khai thêm "cái được làm" trong nhóm kinh nghiệm; bảng trên xếp theo trình tự chữ Hán. Số thứ tự chỉ để tiện đọc, không phải đánh số của kinh.*
+1. **Chủ thể** — "sa-môn, bà-la-môn" (<span class="han">沙門、梵志</span>) ở hạng 1 và 2; "Ta" (<span class="han">我</span>) ở hạng 3.
+2. **Quan hệ với đối tượng** — hạng 1 "**có tưởng** về đất" (<span class="han">於地有地想</span>); hạng 2 và 3 "đối với đất **thì biết** đất" (<span class="han">於地則知地</span>).
+3. **Ba vế thần ngã** — đất **là** thần ngã (<span class="han">地即是神</span>) · đất là **sở hữu của** thần ngã (<span class="han">地是神所</span>) · thần ngã là **sở hữu của** đất (<span class="han">神是地所</span>); hạng 2 và 3 phủ định cả ba (<span class="han">非是神、非神所、神非地所</span>).
+4. **Kết luận** — "vì chấp đất là thần ngã nên **không biết** đất" (<span class="han">計地即是神已，便不知地</span>) / "vì không chấp nên **biết** đất" (<span class="han">不計地即是神已，便知地</span>).
+5. **Lặp qua danh sách** — kinh viết đủ khuôn cho **đất**, cho **Tịnh thiên** (<span class="han">淨</span>) và cho **cái Tất cả** (<span class="han">一切</span>); các đối tượng khác chỉ kể tên ("Cũng như vậy, đối với…").
 
-Với mỗi đối tượng, kinh xét **ba hạng** theo đúng một công thức ba vế: X **là** thần ngã — X là **sở hữu của** thần ngã — thần ngã là **sở hữu của** X.
+Khung nguyên văn, lấy vế đầu (hạng 1 đối với đất) làm mẫu:
 
-<img src="/images/posts/ma106-ba-hang.webp" alt="Ba hạng trong Kinh Tưởng MA106: tưởng X là thần ngã, biết X không phải thần ngã, và Như Lai" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
-
-## Hạng thứ nhất — Tưởng "đất là thần ngã", nên không biết đất
-
-Đây là hạng tương ứng với [phàm phu](/tra-cuu/puthujjana/) trong MN1, nhưng bản Hán gọi đích danh **"sa-môn, bà-la-môn"** (<span class="han">沙門、梵志</span>) — tức các nhà tu, nhà tư tưởng đương thời. Họ đối với đất **có tưởng về đất** (<span class="han">於地有地想</span>), rồi đồng nhất đất với **thần ngã** (<span class="han">神</span>, *ātman*), theo ba vế. Hệ quả: "**không biết rõ đất**" (<span class="han">便不知地</span>).
-
-<div class="kinh"><div class="kinh-head">Đối với đất — MA 106 ¶2</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Khung mẫu: hạng thứ nhất đối với đất - MA 106 ¶2</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘：「若有沙門、梵志於地有地想，地即是神，地是神所，神是地所，彼計地即是神已，便不知地。</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu có Sa-môn, Bà-la-môn đối với đất có tư tưởng về đất, cho rằng: ‘Đất tức là thần ngã, đất là sở hữu của thần ngã, thần ngã là sở hữu của đất ’. Vị ấy đã cho đất tức là ngã, do đó không biết rõ đất.</p>
-<span class="kinh-cite">MA 106 — T26 0596b12-b14</span>
+<span class="kinh-cite">MA 106 - T26 0596b12–b14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma106/vi/tue_sy" target="_blank" rel="noopener">ma106/vi/tue_sy</a>)</span>
 </div></div>
 
-Khuôn ấy lặp lại cho **nước, lửa, gió, thần, trời, Sanh chủ, Phạm thiên, Vô phiền thiên, Vô nhiệt thiên**, rồi kinh viết đủ cho **Tịnh thiên**:
+*Về bản dịch Việt:* chữ <span class="han">神</span> được dịch "thần ngã" ở ba vế, nhưng ở câu kết bản Việt có chỗ rút lại thành "ngã" ("Vị ấy đã cho đất tức là ngã"; "Cái Tất cả không phải là ngã"); Hán trước sau đều là <span class="han">神</span>.
 
-<div class="kinh"><div class="kinh-head">Từ nước đến Tịnh thiên — MA 106 ¶2</div><div class="kinh-body">
+<img src="/images/posts/ma106-ba-hang.webp" alt="Sơ đồ ba hạng trong Kinh Tưởng MA106: sa-môn, bà-la-môn tưởng đất là thần ngã nên không biết rõ đất; sa-môn, bà-la-môn biết đất không phải thần ngã nên biết rõ đất; Như Lai ('Ta') không chấp đất là thần ngã nên biết rõ đất" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
+**Danh sách đối tượng** — đủ theo thứ tự chữ Hán, kèm chữ Việt của bản Tuệ Sỹ:
+
+| # | Hán | Việt (Tuệ Sỹ) | Nhóm |
+|---|---|---|---|
+| 1 | <span class="han">地</span> | đất | Tứ đại |
+| 2 | <span class="han">水</span> | nước | Tứ đại |
+| 3 | <span class="han">火</span> | lửa | Tứ đại |
+| 4 | <span class="han">風</span> | gió | Tứ đại |
+| 5 | <span class="han">神</span> | thần | Thần linh |
+| 6 | <span class="han">天</span> | trời | Thần linh |
+| 7 | <span class="han">生主</span> | Sanh chủ | Thần sáng tạo (*Prajāpati*) |
+| 8 | <span class="han">梵天</span> | Phạm thiên | Thần sáng tạo |
+| 9 | <span class="han">無煩</span> | Vô phiền thiên | Cõi trời sắc giới |
+| 10 | <span class="han">無熱</span> | Vô nhiệt thiên | Cõi trời sắc giới |
+| 11 | <span class="han">淨</span> | Tịnh thiên | Cõi trời sắc giới (viết đủ khuôn) |
+| 12 | <span class="han">無量空處</span> | Không vô biên xứ | Vô sắc |
+| 13 | <span class="han">無量識處</span> | Thức vô biên xứ | Vô sắc |
+| 14 | <span class="han">無所有處</span> | Vô sở hữu xứ | Vô sắc |
+| 15 | <span class="han">非有想非無想處</span> | Phi tưởng phi phi tưởng | Vô sắc |
+| 16 | <span class="han">一</span> | nhất thể | Khái niệm |
+| 17 | <span class="han">別</span> | dị biệt | Khái niệm |
+| 18 | <span class="han">若干</span> | đa thù | Khái niệm |
+| 19 | <span class="han">見</span> | cái được thấy | Kinh nghiệm |
+| 20 | <span class="han">聞</span> | cái được nghe | Kinh nghiệm |
+| 21 | <span class="han">識</span> | cái được nhận thức | Kinh nghiệm |
+| 22 | <span class="han">知</span> | cái được liễu tri | Kinh nghiệm |
+| 23 | <span class="han">得觀</span> | cái được làm (?), cái được quán sát | Kinh nghiệm |
+| 24 | <span class="han">意所念</span> | cái được tác ý | Kinh nghiệm |
+| 25 | <span class="han">意所思</span> | cái được ý tư duy | Kinh nghiệm |
+| 26 | <span class="han">從此世至彼世，從彼世至此世</span> | từ đời này đến đời kia, từ đời kia đến đời này | Tái sinh |
+| 27 | <span class="han">一切</span> | cái Tất cả | Tổng thể (viết đủ khuôn) |
+
+*Ghi chú:* (a) Chữ <span class="han">神</span> ở mục 5 là cùng chữ với "thần ngã" trong ba vế — bản Việt dịch "thần" (thần linh) theo vị trí trong danh sách; MN1 ở vị trí tương ứng là *bhūta* ("sanh vật"). (b) Ở mục 23, bản Việt có "**cái được làm**" mà chữ Hán không có chữ tương ứng rõ ràng; <span class="han">得觀</span> có thể hiểu là "cái đạt được, cái quán sát được" — **chưa chắc**, chỉ đối chiếu trên nguyên văn Taishō. (c) Bản Việt thêm "**cho đến**, cái tất cả" trước mục 27, Hán không có chữ ấy. (d) Các nhóm ở cột cuối là phân loại của người viết, không phải của kinh.
+
+### 1. Hạng thứ nhất — sa-môn, bà-la-môn "có tưởng" · không biết rõ (¶2)
+
+Điểm riêng: chủ thể gọi đích danh **"sa-môn, bà-la-môn"** — tức các nhà tu, nhà tư tưởng đương thời — chứ không phải "phàm phu ít nghe" như MN1. Họ đối với đất **có tưởng về đất** rồi đồng nhất đất với **thần ngã** (<span class="han">神</span>, *ātman*) theo ba vế; hệ quả: "**không biết rõ đất**" (<span class="han">便不知地</span>). Khung đối với đất đã trích ở trên. Khuôn lặp cho nước, lửa, gió, thần, trời, Sanh chủ, Phạm thiên, Vô phiền, Vô nhiệt, rồi viết đủ cho **Tịnh thiên**:
+
+<div class="kinh"><div class="kinh-head">Từ nước đến Tịnh thiên - MA 106 ¶2</div><div class="kinh-body">
 <p class="han">如是水、火、風、神、天、生主、梵天、無煩、無熱。彼於淨有淨想，淨即是神，淨是神所，神是淨所，彼計淨即是神已，便不知淨，</p>
 <p class="viet">Cũng như vậy, đối với nước, lửa, gió, thần, trời, Sanh chủ, Phạm thiên, Vô phiền thiên, Vô nhiệt thiên, vị ấy đối với Tịnh thiên có tư tưởng về Tịnh thiên, ‘Tịnh thiên tức là thần ngã, Tịnh thiên là sở hữu của thần ngã, thần ngã là sở hữu của Tịnh thiên’. Vị ấy đã cho Tịnh thiên tức là thần ngã, do đó không biết rõ Tịnh thiên.</p>
-<span class="kinh-cite">MA 106 — T26 0596b14-b17</span>
+<span class="kinh-cite">MA 106 - T26 0596b14–b17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma106/vi/tue_sy" target="_blank" rel="noopener">ma106/vi/tue_sy</a>)</span>
 </div></div>
 
-Tiếp đến **bốn xứ vô sắc**, các phạm trù **nhất thể, dị biệt, đa thù**, bốn loại kinh nghiệm **thấy, nghe, nhận thức, liễu tri**, những gì **được quán sát, tác ý, ý tư duy**, sự qua lại **giữa đời này và đời kia** — và cuối cùng là **cái Tất cả**:
+Tiếp đến bốn xứ vô sắc, nhất thể – dị biệt – đa thù, các loại kinh nghiệm, sự qua lại giữa đời này và đời kia — và cuối cùng là **cái Tất cả**:
 
-<div class="kinh"><div class="kinh-head">Từ vô sắc đến cái Tất cả — MA 106 ¶2</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Từ vô sắc đến cái Tất cả - MA 106 ¶2</div><div class="kinh-body">
 <p class="han">無量空處、無量識處、無所有處、非有想非無想處、一、別、若干、見、聞、識、知，得觀意所念、意所思。從此世至彼世，從彼世至此世，彼於一切有一切想，一切即是神，一切是神所，神是一切所，彼計一切即是神已，便不知一切。」</p>
 <p class="viet">Đối với Không vô biên xứ, Thức vô biên xứ, Vô sở hữu xứ, Phi tưởng phi phi tưởng, với nhất thể, dị biệt, đa thù, cái được thấy, cái được nghe, cái được nhận thức, cái được liễu tri, cái được làm, cái được quán sát; cái được tác ý, cái được ý tư duy, từ đời này đến đời kia, từ đời kia đến đời này, cho đến, cái tất cả. Vị ấy đối với cái tất cả có tư tưởng về cái Tất cả, ‘Tất cả là thần ngã, tất cả là sở hữu của thần ngã, thần ngã là sở hữu của tất cả’. Vị ấy đã cho Tất cả tức là ngã, do đó không biết rõ cái Tất cả.</p>
-<span class="kinh-cite">MA 106 — T26 0596b17-b22</span>
+<span class="kinh-cite">MA 106 - T26 0596b17–b22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma106/vi/tue_sy" target="_blank" rel="noopener">ma106/vi/tue_sy</a>)</span>
 </div></div>
 
-## Hạng thứ hai — Biết "đất không phải thần ngã", nên biết rõ đất
+### 2. Hạng thứ hai — sa-môn, bà-la-môn "thì biết" · biết rõ (¶3)
 
-Cũng là **sa-môn, bà-la-môn**, nhưng thay vì "có tưởng về đất" thì **"đối với đất thì biết đất"** (<span class="han">於地則知地</span>), và **phủ định cả ba vế**: đất không phải thần ngã, không phải sở hữu của thần ngã, thần ngã không phải sở hữu của đất. Vì **không chấp** đất là thần ngã (<span class="han">不計地即是神</span>) nên **biết rõ đất**. Hạng này tương ứng các bậc [hữu học](/tra-cuu/sekha/) và [A-la-hán](/tra-cuu/a-la-han/) trong MN1 — nhưng bản Hán không chia nhỏ.
+Điểm riêng: cũng là **sa-môn, bà-la-môn**, nhưng thay vì "có tưởng về đất" thì "**đối với đất thì biết đất**" (<span class="han">於地則知地</span>), và **phủ định cả ba vế**. Vì **không chấp** đất là thần ngã (<span class="han">不計地即是神</span>) nên **biết rõ đất**. Hạng này tương ứng các bậc [hữu học](/tra-cuu/sekha/) và [A-la-hán](/tra-cuu/a-la-han/) trong MN1, nhưng bản Hán không chia nhỏ và không nêu lý do riêng.
 
-<div class="kinh"><div class="kinh-head">Đối với đất — MA 106 ¶3</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Đối với đất - MA 106 ¶3</div><div class="kinh-body">
 <p class="han">「若有沙門、梵志於地則知地，地非是神，地非神所，神非地所，彼不計地即是神已，彼便知地。</p>
 <p class="viet">“Nếu có Sa-môn, Bà-la-môn đối với đất thì biết đất, ‘Đất không phải là thần ngã, đất không phải là sở hữu của thần ngã, thần ngã không phải là sở hữu của đất’. Vị ấy đã không cho đất tức là thần ngã, vậy vị ấy biết rõ đất.</p>
-<span class="kinh-cite">MA 106 — T26 0596b22-b24</span>
+<span class="kinh-cite">MA 106 - T26 0596b22–b24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma106/vi/tue_sy" target="_blank" rel="noopener">ma106/vi/tue_sy</a>)</span>
 </div></div>
 
-Lặp khuôn qua **nước, lửa, gió, thần, trời, Sanh chủ, Phạm thiên, Vô phiền thiên, Vô nhiệt thiên**, rồi **Tịnh thiên**:
-
-<div class="kinh"><div class="kinh-head">Từ nước đến Tịnh thiên — MA 106 ¶3</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Từ nước đến Tịnh thiên - MA 106 ¶3</div><div class="kinh-body">
 <p class="han">如是水、火、風、神、天、生主、梵天、無煩、無熱。彼於淨則知淨，淨非是神，淨非神所，神非淨所。彼不計淨即是神已，彼便知淨，</p>
 <p class="viet">Cũng như vậy, đối với nước, lửa, gió, thần, trời, Sanh chủ, Phạm thiên, Vô phiền thiên, Vô nhiệt thiên; vị ấy đối với Tịnh thiên thì biết Tịnh thiên, ‘Tịnh thiên không phải là thần ngã, Tịnh thiên không phải là sở hữu của thần ngã, thần ngã không phải là sở hữu của Tịnh thiên’. Vị ấy đã không cho Tịnh thiên tức là thần ngã, vậy vị ấy biết rõ Tịnh thiên.</p>
-<span class="kinh-cite">MA 106 — T26 0596b24-b27</span>
+<span class="kinh-cite">MA 106 - T26 0596b24–b27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma106/vi/tue_sy" target="_blank" rel="noopener">ma106/vi/tue_sy</a>)</span>
 </div></div>
 
-Và qua **bốn xứ vô sắc, nhất thể, dị biệt, đa thù, thấy, nghe, nhận thức, liễu tri, quán sát, tác ý, ý tư duy, đời này – đời kia**, đến **cái Tất cả**:
-
-<div class="kinh"><div class="kinh-head">Từ vô sắc đến cái Tất cả — MA 106 ¶3</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Từ vô sắc đến cái Tất cả - MA 106 ¶3</div><div class="kinh-body">
 <p class="han">無量空處、無量識處、無所有處、非有想非無想處、一、別、若干、見、聞、識、知，得觀意所念、意所思。從此世至彼世，從彼世至此世，彼於一切則知一切，一切非是神，一切非神所，神非一切所，彼不計一切即是神已，彼便知一切。</p>
-<p class="viet">Vị ấy đối với cái Tất cả thì biết là Tất cả, ‘Cái Tất cả không phải là ngã, cái Tất cả không phải là sở hữu của ngã, ngã không phải là sở hữu của cái Tất cả’. Vị ấy đã không cho cái Tất cả là thần ngã, vậy vị ấy đã biết rõ cái Tất cả.</p>
-<span class="kinh-cite">MA 106 — T26 0596b27-c03</span>
+<p class="viet">Đối với Không vô biên xứ, Thức vô biên xứ, Vô sở hữu xứ, Phi tưởng phi phi tưởng, với nhất thể, dị biệt, đa thù, cái được thấy, cái được nghe, cái được nhận thức, cái được liễu tri, cái được làm, cái được quán sát; cái được tác ý, cái được ý tư duy, từ đời này đến đời kia, từ đời kia đến đời này, cho đến, cái tất cả. Vị ấy đối với cái Tất cả thì biết là Tất cả, ‘Cái Tất cả không phải là ngã, cái Tất cả không phải là sở hữu của ngã, ngã không phải là sở hữu của cái Tất cả’. Vị ấy đã không cho cái Tất cả là thần ngã, vậy vị ấy đã biết rõ cái Tất cả.</p>
+<span class="kinh-cite">MA 106 - T26 0596b27–0596c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma106/vi/tue_sy" target="_blank" rel="noopener">ma106/vi/tue_sy</a>)</span>
 </div></div>
 
-## Hạng thứ ba — Như Lai: "Ta đối với đất thì biết đất"
+### 3. Hạng thứ ba — "Ta đối với đất thì biết đất" (¶4)
 
-Đoạn cuối, Đức Phật đổi chủ ngữ sang **"Ta"** (<span class="han">我</span>). Nội dung giống hệt hạng thứ hai — [Như Lai](/tra-cuu/nhu-lai/) không có một tri kiến khác loại, mà là người **đã hoàn tất** cách thấy ấy. Đây tương ứng tầng 7–8 của MN1, nhưng bản Hán không nêu lý do riêng (như "dục hỷ là căn bản của khổ" trong bản Pāḷi).
+Điểm riêng: Đức Phật đổi chủ ngữ sang **"Ta"** (<span class="han">我</span>). Nội dung giống hệt hạng thứ hai — [Như Lai](/tra-cuu/nhu-lai/) không có một tri kiến khác loại, mà là người **đã hoàn tất** cách thấy ấy. Tương ứng tầng 7–8 của MN1, nhưng bản Hán không nêu lý do riêng (như "dục hỷ là căn bản của khổ" trong bản Pāḷi).
 
-<div class="kinh"><div class="kinh-head">Như Lai đối với đất — MA 106 ¶4</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Như Lai đối với đất - MA 106 ¶4</div><div class="kinh-body">
 <p class="han">「我於地則知地，地非是神，地非神所，神非地所，我不計地即是神已，我便知地。</p>
 <p class="viet">“Ta đối với đất thì biết đất, ‘Đất không phải là thần ngã, đất không phải là sở hữu của thần ngã, thần ngã không phải là sở hữu của đất’. Ta đã không cho đất tức là thần ngã, vậy Ta đã biết rõ đất.</p>
-<span class="kinh-cite">MA 106 — T26 0596c03-c05</span>
+<span class="kinh-cite">MA 106 - T26 0596c03–c05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma106/vi/tue_sy" target="_blank" rel="noopener">ma106/vi/tue_sy</a>)</span>
 </div></div>
 
-Lặp qua **nước, lửa, gió, thần, trời, Sanh chủ, Phạm thiên, Vô phiền thiên, Vô nhiệt thiên**, đến **Tịnh thiên**:
-
-<div class="kinh"><div class="kinh-head">Từ nước đến Tịnh thiên — MA 106 ¶4</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Từ nước đến Tịnh thiên - MA 106 ¶4</div><div class="kinh-body">
 <p class="han">如是水、火、風、神、天、生主、梵天、無煩、無熱。我於淨則知淨，淨非是神，淨非神所，神非淨所。我不計淨即是神已，我便知淨，</p>
-<p class="viet">Ta đối với Tịnh thiên thì biết Tịnh thiên, ‘Tịnh thiên không phải là thần ngã, Tịnh thiên không phải là sở hữu của thần ngã, thần ngã không phải là sở hữu của Tịnh thiên’. Ta đã không cho Tịnh thiên tức là thần ngã, vậy Ta biết rõ Tịnh thiên.</p>
-<span class="kinh-cite">MA 106 — T26 0596c05-c08</span>
+<p class="viet">Cũng như vậy, đối với nước, lửa, gió, thần, trời, Sanh chủ, Phạm thiên, Vô phiền thiên, Vô nhiệt thiên; Ta đối với Tịnh thiên thì biết Tịnh thiên, ‘Tịnh thiên không phải là thần ngã, Tịnh thiên không phải là sở hữu của thần ngã, thần ngã không phải là sở hữu của Tịnh thiên’. Ta đã không cho Tịnh thiên tức là thần ngã, vậy Ta biết rõ Tịnh thiên.</p>
+<span class="kinh-cite">MA 106 - T26 0596c05–c08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma106/vi/tue_sy" target="_blank" rel="noopener">ma106/vi/tue_sy</a>)</span>
 </div></div>
 
-Rồi **bốn xứ vô sắc, nhất thể, dị biệt, đa thù, thấy, nghe, nhận thức, liễu tri, quán sát, tác ý, ý tư duy, đời này – đời kia**, và **cái Tất cả**:
-
-<div class="kinh"><div class="kinh-head">Như Lai đối với cái Tất cả — MA 106 ¶4</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Như Lai đối với cái Tất cả - MA 106 ¶4</div><div class="kinh-body">
 <p class="han">無量空處、無量識處、無所有處、非有想非無想處、一、別、若干、見、聞、識、知，得觀意所念、意所思。從此世至彼世，從彼世至此世，我於一切則知一切，一切非是神，一切非神所，神非一切所，我不計一切即是神已，我便知一切。」</p>
-<p class="viet">Ta đối với cái Tất cả thì biết là Tất cả, ‘Cái Tất cả không phải là ngã, cái Tất cả không phải là sở hữu của ngã, ngã không phải là sở hữu của cái Tất cả’. Ta đã không cho cái Tất cả là ngã, vậy là Ta đã biết rõ cái Tất cả”.</p>
-<span class="kinh-cite">MA 106 — T26 0596c08-c13</span>
+<p class="viet">Đối với Không vô biên xứ, Thức vô biên xứ, Vô sở hữu xứ, Phi tưởng phi phi tưởng, với nhất thể, dị biệt, đa thù, cái được thấy, cái được nghe, cái được nhận thức, cái được liễu tri, cái được làm, cái được quán sát; cái được tác ý, cái được ý tư duy, từ đời này đến đời kia, từ đời kia đến đời này, cho đến, cái tất cả. Ta đối với cái Tất cả thì biết là Tất cả, ‘Cái Tất cả không phải là ngã, cái Tất cả không phải là sở hữu của ngã, ngã không phải là sở hữu của cái Tất cả’. Ta đã không cho cái Tất cả là ngã, vậy là Ta đã biết rõ cái Tất cả”.</p>
+<span class="kinh-cite">MA 106 - T26 0596c08–c13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma106/vi/tue_sy" target="_blank" rel="noopener">ma106/vi/tue_sy</a>)</span>
 </div></div>
+
+### Bảng tổng hợp ba hạng
+
+| Hạng | Đoạn | Chủ thể | Với đối tượng | Ba vế thần ngã | Kết quả |
+|---|---|---|---|---|---|
+| 1 | ¶2 | sa-môn, bà-la-môn (<span class="han">沙門、梵志</span>) | có tưởng (<span class="han">有…想</span>) | khẳng định: là · thuộc · thần ngã thuộc X | **không biết** X (<span class="han">便不知</span>) |
+| 2 | ¶3 | sa-môn, bà-la-môn | thì biết (<span class="han">則知</span>) | phủ định cả ba | **biết** X (<span class="han">便知</span>) |
+| 3 | ¶4 | "Ta" (<span class="han">我</span>) | thì biết | phủ định cả ba | **biết** X |
+
+Cả ba hạng đi đủ 27 mục của danh sách trên, viết đủ khuôn ở đất, Tịnh thiên và cái Tất cả.
 
 ## Kết kinh: các Tỳ-kheo hoan hỷ
 
-<div class="kinh"><div class="kinh-head">Kết — MA 106 ¶5</div><div class="kinh-body">
-<p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
+<div class="kinh"><div class="kinh-head">Kết - MA 106 ¶5</div><div class="kinh-body">
+<p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。想經第十竟（五百二十六字）</p>
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 106 — T26 0596c13-c14 · <span class="han">想經第十竟（五百二十六字）</span></span>
+<span class="kinh-cite">MA 106 - T26 0596c13–c15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma106/vi/tue_sy" target="_blank" rel="noopener">ma106/vi/tue_sy</a>)</span>
 </div></div>
 
-Khác hẳn bản Pāḷi MN1 — nơi câu kết ghi các Tỳ-kheo **không** hoan hỷ (<span class="pali">na te bhikkhū bhagavato bhāsitaṁ abhinandun</span>) — bản Hán kết bằng công thức thường lệ "hoan hỷ phụng hành".
+Dòng cuối Hán <span class="han">想經第十竟（五百二十六字）</span> là ghi chú của bộ kinh: "hết kinh Tưởng, thứ mười (526 chữ)" — bản Việt không dịch dòng này. Khác bản Pāḷi MN1 — nơi các Tỳ-kheo **không** hoan hỷ (<span class="pali">na te bhikkhū bhagavato bhāsitaṁ abhinandun</span>) — bản Hán kết bằng công thức thường lệ "hoan hỷ phụng hành".
 
-## Giải thích (biên soạn)
+## Giải thích
 
-**Tên kinh là "Tưởng"** (<span class="han">想</span>, *saññā*) — và chữ then chốt nằm ngay ở câu đầu: "đối với đất **có tưởng về đất**" (<span class="han">於地有地想</span>) đối lập với "đối với đất **thì biết đất**" (<span class="han">於地則知地</span>). Tưởng ở đây không chỉ là ghi nhận "đây là đất", mà là ghi nhận **kèm theo** một cái ngã cài vào: đất *là* ta, đất *thuộc* ta, ta *thuộc* đất. Ba vế này là cách bản Hán diễn đạt cái mà bản Pāḷi gọi là [maññanā](/tra-cuu/mannana/) — sự "nghĩ tưởng" chiếm hữu.
+**Tên kinh là "Tưởng"** (<span class="han">想</span>, *saññā*) — và chữ then chốt nằm ngay ở câu đầu: "đối với đất **có tưởng về đất**" (<span class="han">於地有地想</span>) đối lập với "đối với đất **thì biết đất**" (<span class="han">於地則知地</span>). Tưởng ở đây không chỉ là ghi nhận "đây là đất", mà là ghi nhận **kèm theo** một cái ngã cài vào: đất *là* ta, đất *thuộc* ta, ta *thuộc* đất. Ba vế này là cách bản Hán diễn đạt điều bản Pāḷi gọi là [maññanā](/tra-cuu/mannana/) — sự "nghĩ tưởng" chiếm hữu.
 
 **Nghịch lý của kinh:** người tưởng mình nắm chắc đất (đồng nhất nó với ngã) lại là người **không biết** đất; người buông ba vế ngã ra lại **biết rõ** đất. Biết đúng một pháp đòi hỏi không đặt [thần ngã](/tra-cuu/than-nga/) vào nó — đó là nội dung thực hành của [vô ngã](/tra-cuu/vo-nga/).
 
 **Danh sách đối tượng** đi từ [tứ đại](/tra-cuu/tu-dai/), qua các thần linh mà Bà-la-môn giáo coi là nguồn gốc vũ trụ (Sanh chủ *Prajāpati*, Phạm thiên *Brahmā*), các cõi trời và cõi vô sắc mà người tu thiền có thể đạt, các phạm trù triết học (nhất, dị, đa), mọi kinh nghiệm giác quan, cả vòng tái sinh, đến "cái Tất cả". Không có chỗ nào — dù cao quý hay vi tế — được miễn khỏi phép quán này.
 
-**Chủ thể là "sa-môn, bà-la-môn"** chứ không phải "phàm phu ít nghe": bản Hán nhấn rằng ngay cả người tu hành, người đắc thiền cũng có thể rơi vào hạng thứ nhất nếu đem chứng nghiệm của mình đồng nhất với ngã.
+**Chủ thể là "sa-môn, bà-la-môn"** chứ không phải "phàm phu ít nghe": bản Hán cho thấy ngay cả người tu hành, người đắc thiền cũng có thể rơi vào hạng thứ nhất nếu đem chứng nghiệm của mình đồng nhất với ngã.
 
 > *Bài này là ghi chép học tập của Cư sĩ Minh Vân. Phần trích nguyên văn Hán (Taishō) và Việt (Tuệ Sỹ) được dẫn nguồn SuttaCentral; phần "Giải thích" là của người học, có thể còn sai sót.*
 
 ## Đối chiếu các tạng
 
-So với bản **Pāḷi [MN1 — Kinh Pháp Môn Căn Bản](/blog/mn1-kinh-phap-mon-can-ban/)** (tham khảo; xem bài MN1 để đọc nguyên văn Pāḷi):
+SuttaCentral liệt kê cho MA106 hai bản tương đương đầy đủ: **[MN1 Mūlapariyāya](/blog/mn1-kinh-phap-mon-can-ban/)** (Pāḷi, có bài riêng, đã đối chiếu chi tiết) và **EA44.6 <span class="han">法之本</span>** (Tăng Nhất A-hàm). Ngoài ra danh mục của MN1 còn nêu **T56 <span class="han">佛說樂想經</span>** (kinh lẻ, Trúc Pháp Hộ dịch). EA44.6 và T56: **chỉ đọc nguyên văn Hán trên SuttaCentral, chưa có bản Việt trong kho — chưa đối chiếu bản dịch**. Không có bản trùng tên cần loại.
 
 | Điểm | MA106 <span class="han">想經</span> (Hán) | MN1 Mūlapariyāya (Pāḷi) |
 |---|---|---|
 | Nơi thuyết | Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc | Ukkaṭṭhā, rừng Subhaga, gốc cây Sa-la vương |
-| Số hạng người | 3: người tưởng (có ngã) · người biết · Như Lai | 8 tầng: phàm phu · hữu học · A-la-hán ×4 · Như Lai ×2 |
+| Số hạng người | 3: sa-môn, bà-la-môn tưởng · sa-môn, bà-la-môn biết · "Ta" | 8 tầng: phàm phu · hữu học · A-la-hán ×4 · Như Lai ×2 |
 | Chủ thể hạng đầu | Sa-môn, bà-la-môn (<span class="han">沙門、梵志</span>) | Phàm phu ít nghe (<span class="pali">assutavā puthujjano</span>) |
 | Cơ chế sai lầm | Ba vế: X là thần ngã · X là sở hữu của thần ngã · thần ngã là sở hữu của X | Bốn cách nghĩ tưởng (<span class="pali">maññati</span>) + dục hỷ (<span class="pali">abhinandati</span>) |
 | Lý do được nêu | Không chấp X là thần ngã nên biết rõ X | Chưa / cần / đã liễu tri; tham–sân–si đã đoạn; "dục hỷ là căn bản của khổ" |
-| Đối tượng cuối | Cái Tất cả (<span class="han">一切</span>) | Niết-bàn (<span class="pali">nibbāna</span>) — sau "tất cả" |
+| Đối tượng | 27 mục, viết đủ ở đất, Tịnh thiên, Tất cả | 24 mục, Pāḷi viết đủ mọi vế |
 | Đối tượng riêng | Vô phiền, Vô nhiệt, Tịnh thiên; "đa thù"; ý sở niệm/sở tư; đời này–đời kia | Quang âm, Biến tịnh, Quảng quả, Abhibhū; sở kiến/văn/tư niệm/tri |
+| Đối tượng cuối | Cái Tất cả (<span class="han">一切</span>) | Niết-bàn (<span class="pali">nibbāna</span>) — sau "tất cả" |
 | Câu kết | Các Tỳ-kheo hoan hỷ phụng hành | Các Tỳ-kheo **không** hoan hỷ (<span class="pali">na … abhinandun</span>) |
 
-Hai bản gặp nhau ở trục chính: **tưởng / nghĩ tưởng gắn ngã vào đối tượng** là gốc của không-biết, và danh sách đối tượng bao trùm từ vật chất đến những phạm trù cao nhất. Việc bản Hán không có Niết-bàn và kết "hoan hỷ" là những dị biệt đáng chú ý giữa truyền thống Sarvāstivāda (Trung A-hàm) và Theravāda.
+**Hai bản Hán còn lại** (đọc nguyên văn): **T56 <span class="han">樂想經</span>** rất gần MA106 — cũng tại Xá-vệ, cũng ba hạng (sa-môn, bà-la-môn chưa biết / đã biết / "Ta"), cơ chế "vui trong đất, chấp đất là ta" (<span class="han">樂於地、計於地為我</span>), có A-bà thiên, A-bệ-bà thiên (<span class="han">阿婆天、阿鞞婆天</span>) ở chỗ MA106 là Vô phiền, Vô nhiệt, và kết "hoan hỷ" (<span class="han">歡喜而樂</span>). **EA44.6** thì gần MN1 — bốn hạng (phàm phu, Thánh đệ tử, A-la-hán, Như Lai), có Niết-bàn ở cuối, và kết bằng câu các Tỳ-kheo **không thọ giáo** "vì Ma Ba-tuần che lấp tâm" (<span class="han">諸比丘不受其教。所以然者，由魔波旬閉塞心意故</span>).
 
-- **Hán tạng:** bài này — Trung A-hàm 106 <span class="han">想經</span> (Taishō T26 no.106), dịch năm 397–398 bởi Cù-đàm Tăng-già-đề-bà (Saṅghadeva).
-- **Pāḷi:** [MN1 — Mūlapariyāya Sutta](/blog/mn1-kinh-phap-mon-can-ban/).
-- **Sanskrit:** tựa đề phục nguyên *Mūlaparyāya* (tham khảo học thuật).
+Bốn bản gặp nhau ở trục chính: **tưởng / nghĩ tưởng gắn ngã vào đối tượng** là gốc của không-biết, và danh sách đối tượng bao trùm từ vật chất đến những phạm trù cao nhất. Bản Hán MA106 không có Niết-bàn và kết "hoan hỷ" — những dị biệt đáng chú ý giữa truyền thống Thuyết Nhất Thiết Hữu bộ (Trung A-hàm) và Theravāda.
+
+<img src="/images/posts/mn1-doi-chieu-v1.webp" alt="Sơ đồ đối chiếu MA106 với MN1, EA44.6 và T56: nơi thuyết, số hạng người, cơ chế sai lầm, đối tượng cuối, câu kết" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 ## Tra cứu trong bài
 
-- **Thuật ngữ:** [Thần ngã (ātman, 神)](/tra-cuu/than-nga/) · [Tưởng (saññā, 想)](/tra-cuu/sanna/) · [Nghĩ tưởng (maññanā)](/tra-cuu/mannana/) · [Vô ngã](/tra-cuu/vo-nga/) · [Tứ đại](/tra-cuu/tu-dai/) · [Phàm phu](/tra-cuu/puthujjana/) · [Hữu học](/tra-cuu/sekha/) · [A-la-hán](/tra-cuu/a-la-han/)
+- **Thuật ngữ:** [Thần ngã (ātman, 神)](/tra-cuu/than-nga/) · [Tưởng (saññā, 想)](/tra-cuu/sanna/) · [Nghĩ tưởng (maññanā)](/tra-cuu/mannana/) · [Vô ngã](/tra-cuu/vo-nga/) · [Tứ đại](/tra-cuu/tu-dai/) · [Hữu học](/tra-cuu/sekha/) · [A-la-hán](/tra-cuu/a-la-han/)
 - **Nhân vật:** [Đức Phật (Thế Tôn)](/tra-cuu/duc-phat/) · [Như Lai](/tra-cuu/nhu-lai/)
-- **Địa danh:** [Xá-vệ (Sāvatthī, 舍衛國)](/tra-cuu/savatthi/) · rừng Thắng Lâm, vườn Cấp Cô Độc
+- **Địa danh:** [Xá-vệ (Sāvatthī, 舍衛國)](/tra-cuu/savatthi/) · [Kỳ-viên (rừng Thắng Lâm, vườn Cấp Cô Độc)](/tra-cuu/ky-vien/)
 
-<!-- coverage: ¶1=Bối cảnh, ¶2=Hạng thứ nhất — Tưởng đất là thần ngã, ¶3=Hạng thứ hai — Biết đất không phải thần ngã, ¶4=Hạng thứ ba — Như Lai, ¶5=Kết kinh -->
+<!-- coverage: ¶1=Bối cảnh (khối mở đầu), ¶2=Khuôn chung (trích khung 1 lần: hạng 1–đất) + Hạng thứ nhất (Tịnh thiên, Tất cả), ¶3=Hạng thứ hai (đất, Tịnh thiên, Tất cả), ¶4=Hạng thứ ba — Ta (đất, Tịnh thiên, Tất cả), ¶5=Kết kinh; các đối tượng chỉ kể tên được liệt kê đủ trong bảng 27 mục -->
 
 ## Nguồn tham khảo
 
-- Hán — Trung A-hàm 106 想經 (Taishō T26 no.106): [suttacentral.net/ma106/lzh/taisho](https://suttacentral.net/ma106/lzh/taisho)
+- Hán — Trung A-hàm 106 <span class="han">想經</span> (Taishō T26, tr. 596b11–596c15): [suttacentral.net/ma106/lzh/taisho](https://suttacentral.net/ma106/lzh/taisho)
 - Việt — Tuệ Sỹ: [suttacentral.net/ma106/vi/tue_sy](https://suttacentral.net/ma106/vi/tue_sy)
 - Trang kinh & các bản tương đương: [suttacentral.net/ma106](https://suttacentral.net/ma106)
-- Bản Pāḷi tương đương: [MN1 — Kinh Pháp Môn Căn Bản](/blog/mn1-kinh-phap-mon-can-ban/) · [suttacentral.net/mn1](https://suttacentral.net/mn1)
+- Hán tương đương khác (chỉ đọc nguyên văn, **chưa đối chiếu bản dịch**): [EA44.6](https://suttacentral.net/ea44.6/lzh/taisho) · [T56 <span class="han">樂想經</span>](https://suttacentral.net/t56/lzh/taisho)
+- Bản Pāḷi tương đương: [MN1 - Kinh Pháp Môn Căn Bản](/blog/mn1-kinh-phap-mon-can-ban/) · [suttacentral.net/mn1](https://suttacentral.net/mn1)
