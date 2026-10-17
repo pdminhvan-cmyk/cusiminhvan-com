@@ -3,6 +3,10 @@ term: "Tam bảo (Phật – Pháp – Tăng)"
 type: thuat-ngu
 summary: "Ba ngôi báu mà người Phật tử quy y: Đức Phật, Chánh pháp và Tăng đoàn."
 posts:
+  - slug: "ma170-kinh-anh-vu"
+    title: "MA170 - Kinh Anh Vũ"
+  - slug: "mn135-tieu-kinh-nghiep-phan-biet"
+    title: "MN135 - Tiểu Kinh Nghiệp Phân Biệt"
   - slug: "khai-luan-y-nghia-tang-doan"
     title: "Ý nghĩa của sự thành lập Tăng đoàn xưa và nay"
 related:
@@ -10,7 +14,7 @@ related:
     url: "https://suttacentral.net/sn11.3/vi/minh_chau"
   - label: "Ý nghĩa thành lập Tăng đoàn xưa và nay"
     url: "/blog/khai-luan-y-nghia-tang-doan/"
-updated: 2026-10-15
+updated: 2026-10-17
 ---
 
 **Định nghĩa.** *Tiratana* — ba ngôi báu: [Đức Phật](/tra-cuu/duc-phat/) (Phật bảo), giáo pháp (Pháp bảo) và [Tăng-già](/tra-cuu/tang-gia/) (Tăng bảo). Quy y Tam bảo là bước đầu tiên làm Phật tử.

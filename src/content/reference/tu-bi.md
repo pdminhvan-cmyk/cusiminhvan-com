@@ -3,6 +3,10 @@ term: "Từ bi"
 type: thuat-ngu
 summary: "Từ (mang lại an vui) và Bi (làm vơi khổ đau) cho chúng sinh — phẩm chất cốt lõi của người tu."
 posts:
+  - slug: "ma170-kinh-anh-vu"
+    title: "MA170 - Kinh Anh Vũ"
+  - slug: "mn135-tieu-kinh-nghiep-phan-biet"
+    title: "MN135 - Tiểu Kinh Nghiệp Phân Biệt"
   - slug: "mn31-tieu-kinh-rung-sung-bo"
     title: "MN31 — Tiểu Kinh Rừng Sừng Bò"
   - slug: "ma185-kinh-nguu-giac-sa-la-lam"
@@ -12,7 +16,7 @@ related:
     url: "/blog/mn31-tieu-kinh-rung-sung-bo/"
   - label: "MA185 — Kinh Ngưu Giác Sa-la Lâm"
     url: "/blog/ma185-kinh-nguu-giac-sa-la-lam/"
-updated: 2026-10-15
+updated: 2026-10-17
 ---
 
 **Định nghĩa.** *Từ* (Pāḷi *mettā*) là mong muốn mang lại an vui; *Bi* (*karuṇā*) là mong muốn làm vơi khổ đau cho chúng sinh. Cùng với *Hỷ* (*muditā*) và *Xả* (*upekkhā*) hợp thành **tứ vô lượng tâm**.

@@ -1,0 +1,23 @@
+---
+term: "Kỳ-đà-lâm (Jetavana)"
+type: "dia-danh"
+summary: "Khu rừng của thái tử Jeta ở Sāvatthī, nơi ông Cấp Cô Độc (Anāthapiṇḍika) dựng tinh xá dâng Đức Phật; Hán tạng còn gọi là Thắng Lâm (勝林)."
+posts:
+  - slug: "mn135-tieu-kinh-nghiep-phan-biet"
+    title: "MN135 - Tiểu Kinh Nghiệp Phân Biệt"
+  - slug: "ma170-kinh-anh-vu"
+    title: "MA170 - Kinh Anh Vũ"
+related:
+  - label: "Sāvatthī (Xá-vệ)"
+    url: "/tra-cuu/savatthi/"
+updated: 2026-10-17
+---
+
+**Định nghĩa.** *Jetavana* — "rừng của Jeta" — là khu vườn rừng gần thành [Sāvatthī](/tra-cuu/savatthi/) thuộc thái tử Jeta. Trưởng giả Anāthapiṇḍika (Cấp Cô Độc) mua lại và dựng tinh xá dâng Đức Phật, nên câu mở đầu nhiều kinh ghi: "Thế Tôn ở Sāvatthī, Jetavana, tại tinh xá ông Anāthapiṇḍika" (*jetavane anāthapiṇḍikassa ārāme*). Bản Việt HT. Thích Minh Châu dịch là **Kỳ-đà-lâm**; tên quen gọi là **Kỳ Viên**.
+
+**Trong kinh.** MN135 (Tiểu Kinh Nghiệp Phân Biệt) được thuyết tại đây; bản Hán tương đương MA170 ghi <span class="han">勝林給孤獨園</span> (rừng Thắng Lâm, vườn Cấp Cô Độc) — ở MA170, Thế Tôn đang thuyết pháp tại vườn này khi thanh niên Anh Vũ hai lần tìm đến.
+
+**Đối chiếu ngôn ngữ.** Pāḷi *Jetavana* · Sanskrit *Jetavana* · Hán <span class="han">祇樹給孤獨園</span> / <span class="han">勝林</span> · English *Jeta's Grove*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn135), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka).
