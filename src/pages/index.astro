@@ -6,7 +6,7 @@ import { getCollection } from 'astro:content';
 
 const allPosts = (await getCollection('blog', ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
-const latest = allPosts.slice(0, 6);
+const latest = allPosts.slice(0, 30);
 ---
 <BaseLayout image="/og-home-minhvan.jpg">
   <section class="hero">
