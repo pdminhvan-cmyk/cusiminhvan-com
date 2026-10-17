@@ -27,6 +27,10 @@ posts:
     title: "MN136 — Đại Kinh Nghiệp Phân Biệt"
   - slug: "ma171-dai-nghiep-phan-biet"
     title: "MA171 — Phân Biệt Đại Nghiệp"
+  - slug: "mn128-kinh-tuy-phien-nao"
+    title: "MN128 — Kinh Tùy Phiền Não"
+  - slug: "ma72-dai-nghiep-phan-biet"
+    title: "MA72 — Đại Nghiệp Phân Biệt"
 related:
   - label: "MN1 — Kinh Pháp Môn Căn Bản"
     url: "/blog/mn1-kinh-phap-mon-can-ban/"

@@ -1,7 +1,8 @@
 ---
 title: "“Đời là khổ” — Đạo Phật bi quan, yếm thế hay nhìn đời như thật?"
-description: "Câu “đời là khổ” là một NHẬN ĐỊNH (đúng hay sai), không phải một THÁI ĐỘ (bi quan hay lạc quan). Đọc lại Kinh Chuyển Pháp Luân (SN 56.11), Kinh Khổ (SN 38.14), Đại kinh Khổ uẩn (MN 13), Pháp Cú 204, đối chiếu Trung A-hàm 31 và 99, để thấy vì sao Phật giáo không bi quan cũng không lạc quan mù quáng — và người cư sĩ áp dụng điều đó thế nào."
+description: "“Đời là khổ” là nhận định đúng–sai, không phải thái độ bi quan. Vì sao Phật giáo vẫn thừa nhận vị ngọt của đời, theo SN 56.11 và MN 13?"
 pubDate: 2026-10-15T23:30:00-05:00
+updatedDate: 2026-10-17T11:35:00+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "khai-luan-phat-hoc"
 tags: ["khái luận phật học", "khổ", "dukkha", "tứ diệu đế", "bi quan", "lạc quan", "như thật", "vị ngọt nguy hiểm xuất ly", "niết-bàn", "sn56.11", "mn13", "cư sĩ"]
@@ -92,6 +93,8 @@ Hình ảnh rõ nhất cho tương quan giữa nhận định và thái độ l�
 > "ĐP, như một lương y, biết rõ bịnh chính xác, nguyên nhân, bản chất của bịnh, biết rõ bịnh có thể chữa, đề ra cách chữa trị, bắt tay vào việc chữa trị: Ngài là một lương y có trí tuệ: không bi-không lạc quan."
 > — *Trích sách* Khái luận về Phật học, TS. Thích Viên Trí, tr. 16
 
+<img src="/images/posts/doi-la-kho-thay-thuoc-v1.webp" alt="Minh hoạ: một lương y già bắt mạch cho bệnh nhân trong căn nhà gỗ đơn sơ, ví dụ cho thái độ không bi quan, không lạc quan của Đức Phật trước sự thật khổ" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
 Đặt bốn Thánh đế cạnh bốn bước khám chữa bệnh, ta có:
 
 | Thánh đế | Bước của thầy thuốc | Việc cần làm |
@@ -100,6 +103,8 @@ Hình ảnh rõ nhất cho tương quan giữa nhận định và thái độ l�
 | **Tập** (*samudaya*) — ái: dục ái, hữu ái, phi hữu ái | Tìm nguyên nhân | Đoạn trừ |
 | **Diệt** (*nirodha*) — Niết-bàn | Tiên lượng: bệnh chữa khỏi được | Chứng ngộ |
 | **Đạo** (*magga*) — Bát chánh đạo | Phác đồ điều trị | Tu tập |
+
+<img src="/images/posts/doi-la-kho-tu-de-v1.webp" alt="Sơ đồ Tứ Thánh đế đối chiếu bốn bước của một lương y: chẩn đoán (Khổ) → liễu tri, tìm nguyên nhân (Tập) → đoạn trừ, tiên lượng (Diệt) → chứng ngộ, phác đồ (Đạo) → tu tập" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 Nếu chỉ trích một mình vế thứ nhất — "đời là khổ" — rồi kết luận đạo Phật bi quan, thì cũng như đọc trang đầu bệnh án và bỏ qua toàn bộ phần điều trị. HT. Thích Minh Châu, khi thuật lại bài pháp đầu tiên, gọi Bát chánh đạo là con đường dẫn tới chấm dứt khổ đau, kết thúc ở "sự thanh tịnh tuyệt đối và an lạc tuyệt đối":
 

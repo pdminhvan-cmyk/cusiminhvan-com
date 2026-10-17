@@ -1,6 +1,6 @@
 ---
 title: "MA72 — Kinh Trường Thọ Vương Bổn Khởi (Trung A-hàm 72, tương đương MN128)"
-description: "Nhân Tăng chúng Câu-xá-di cãi vã, Đức Phật kể truyện vua Trường Thọ và Trường Sanh đồng tử — bài học 'chớ khởi oán kết, hãy hành nhân từ'. Rồi Ngài đến rừng với ba Tôn giả sống hòa hợp 'như nước với sữa', và dạy về các tai hoạn của tâm làm ánh sáng trong thiền biến mất. Trích nguyên văn Hán (Taishō) + bản dịch Tuệ Sỹ. Bản song tạng của MN128."
+description: "Vì sao Phật kể chuyện vua Trường Thọ tha mạng kẻ thù trước khi dạy thiền? Vì tâm còn oán kết thì ánh sáng của định cũng tắt, như nhau."
 pubDate: 2026-10-16T07:30:00-05:00
 updatedDate: 2026-10-16T22:30:00+07:00
 category: "kinh-dien"
@@ -154,6 +154,8 @@ Các tai hoạn còn lại được kinh mô tả theo đúng khuôn (lặp khu�
 | 9 | <span class="han">自高心患</span> | tâm tự cao | — |
 | 10 | <span class="han">若干想患</span> | đa dạng tưởng | — |
 | 11 | <span class="han">不觀色患</span> | không quán sắc | — |
+
+<img src="/images/posts/ma72-11-tai-hoan-v1.webp" alt="Sơ đồ mười một tai hoạn của tâm trong MA72 bản Hán: hoài nghi, vô niệm, thân bệnh tưởng, thụy miên, tinh cần thái quá, giải đãi thái quá, sợ hãi, hỷ duyệt, tâm tự cao, đa dạng tưởng, không quán sắc" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 Khi mỗi tai hoạn được nhận ra, "tâm được thanh tịnh" đối với tai hoạn ấy. *(¶128)*
 

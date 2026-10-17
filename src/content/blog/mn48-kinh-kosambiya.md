@@ -1,6 +1,6 @@
 ---
 title: "MN48 — Kinh Kosambiya (Kosambiya Sutta)"
-description: "Tăng chúng Kosambī cãi vã, đả thương nhau bằng 'binh khí miệng lưỡi'. Đức Phật dạy sáu pháp khả niệm đưa đến hòa hợp — trong đó chánh kiến của bậc Thánh là chóp mái giữ cả ngôi nhà — rồi nêu bảy trí của vị Thánh đệ tử thành tựu kiến, đủ bảy chi là chứng quả Dự lưu."
+description: "Tăng chúng Kosambī đả thương nhau bằng \"binh khí miệng lưỡi\". Đức Phật dạy sáu pháp hòa hợp, rồi nêu bảy trí tự kiểm của vị đã chứng quả Dự lưu."
 pubDate: 2026-10-16T06:30:00-05:00
 updatedDate: 2026-10-16T20:30:00+07:00
 category: "kinh-dien"
@@ -30,6 +30,8 @@ Kinh được nói tại [Kosambī](/tra-cuu/kosambi/), trong tịnh xá Ghosita
 </div></div>
 
 Kinh tả trận cãi vã bằng một chuỗi chữ dồn dập: *bhaṇḍana* (gây gổ), *kalaha* (cãi vã), *vivāda* (tranh luận), và hình ảnh *mukhasatti* — "giáo mác nơi miệng", tức lời nói làm tổn thương như vũ khí. Điểm nặng nhất là câu sau: họ **không thuyết phục được nhau và cũng không chịu để ai thuyết phục**, không làm nhau nguôi và cũng không chịu nguôi. Cuộc tranh cãi đã đóng kín mọi lối ra.
+
+<img src="/images/posts/mn48-tranh-cai-kosambi-v1.webp" alt="Minh họa: hai nhóm Tỷ-kheo ở tịnh xá Ghosita, Kosambī, đứng đối diện nhau tranh cãi gay gắt, một vị lớn tuổi đứng giữa đưa tay can ngăn" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 Một vị Tỷ-kheo đến đảnh lễ và trình lên Đức Phật đúng như vậy. Theo Chú giải, vị này đi báo không vì muốn lấy lòng hay muốn chia rẽ, mà vì mong cho Tăng hòa hợp, biết rằng ngoài Đức Phật không ai dàn xếp được.
 
@@ -78,6 +80,8 @@ Ba pháp sau mở rộng từ tâm ra đời sống chung:
 <p class="viet">Lại nữa, này các Tỷ-kheo, đối với các tài vật nhận được đúng pháp, hợp pháp, cho đến những tài vật thâu nhận chỉ trong bình bát, Tỷ-kheo không phải là người không san sẻ, các tài vật nhận được như vậy, phải là người san sẻ dùng chung với các vị đồng phạm hạnh có giới đức. Pháp này cần phải ghi nhớ, tạo thành tương ái, tạo thành tương kính, đưa đến hòa đồng, đưa đến không tranh luận, hòa hợp, nhất trí. […] Lại nữa, này các Tỷ-kheo, đối với các giới luật không có vi phạm, không có tỳ vết, không có vẩn đục, không có uế tạp, giải thoát, được người trí tán thán, không bị chấp trước, đưa đến thiền định, Tỷ-kheo sống thành tựu trong các giới luật ấy với các vị đồng phạm hạnh cả trước mặt lẫn sau lưng. Pháp này cần phải ghi nhớ, tạo thành tương ái, tạo thành tương kính, đưa đến hòa đồng, đưa đến không tranh luận, hòa hợp, nhất trí. […] Lại nữa, này các Tỷ-kheo, đối với các tri kiến thuộc về bậc Thánh có khả năng hướng thượng, khiến người thực hành chân chánh diệt tận khổ đau, Tỷ-kheo, sống thành tựu tri kiến như vậy, cùng với các đồng phạm hạnh cả trước mặt lẫn sau lưng. Pháp này cần phải ghi nhớ, tạo thành tương ái, tạo thành tương kính, đưa đến hòa đồng, đưa đến không tranh luận, hòa hợp, nhất trí. […] Này các Tỷ-kheo, có sáu pháp này cần phải ghi nhớ, tạo thành tương ái, tạo thành tương kính, đưa đến hòa đồng, đưa đến không tranh luận, hòa hợp, nhất trí.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:6.10–6.16</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
 </div></div>
+
+<img src="/images/posts/mn48-sau-phap-kha-niem-v1.webp" alt="Sơ đồ: sáu pháp khả niệm (sāraṇīya dhamma) — từ thân, từ khẩu, từ ý, chia sẻ lợi dưỡng, đồng giới, đồng kiến — pháp thứ sáu đồng thời là chóp mái thâu giữ cả sáu" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 ## Chánh kiến là chóp mái
 

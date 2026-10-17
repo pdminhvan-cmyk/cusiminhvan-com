@@ -1,6 +1,6 @@
 ---
 title: "MN128 — Kinh Tùy Phiền Não (Upakkilesa Sutta)"
-description: "Tăng chúng Kosambī cãi vã không dứt, Đức Phật ba lần can gián không được, lặng lẽ ra đi. Ngài đến vườn Nai Pācīnavaṃsa nơi ba Tôn giả sống hòa hợp 'như nước với sữa', rồi kể lại chính mình trước khi thành đạo: mười một tùy phiền não của tâm làm 'hào quang' và sắc pháp trong thiền biến mất, và cách đoạn trừ từng cái một. Trích Pāḷi + bản dịch HT. Thích Minh Châu."
+description: "Tăng chúng Kosambī cãi vã khiến Phật lặng lẽ bỏ đi; nơi khác, Ngài kể lại mười một tùy phiền não từng khiến hào quang thiền của chính mình biến mất."
 pubDate: 2026-10-16T06:10:00-05:00
 updatedDate: 2026-10-16T21:40:00+07:00
 category: "kinh-dien"
@@ -138,6 +138,8 @@ Cứ thế, Đức Phật lần lượt phát hiện **đủ mười một tùy 
 | 9 | *abhijappā* | ái dục | — |
 | 10 | *nānattasaññā* | tưởng sai biệt | — |
 | 11 | *atinijjhāyitatta rūpānaṁ* | quá chú tâm vào các sắc pháp | — |
+
+<img src="/images/posts/mn128-11-tuy-phien-nao-v1.webp" alt="Sơ đồ mười một tùy phiền não của tâm trong MN128: nghi hoặc, không tác ý, hôn trầm, sợ hãi, phấn chấn, dâm ý, tinh cần quá độ, tinh cần quá yếu, ái dục, tưởng sai biệt, quá chú tâm sắc pháp" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 Sau khi nhận diện đủ, Đức Phật đoạn trừ **từng cái một** — "biết đây là phiền não của tâm" rồi dứt bỏ nó.
 

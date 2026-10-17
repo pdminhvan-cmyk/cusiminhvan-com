@@ -6,6 +6,8 @@ summary: "Upakkilesa — những cấu uế/phiền não phụ làm vẩn đục
 posts:
   - slug: "mn128-kinh-tuy-phien-nao"
     title: "MN128 — Kinh Tùy Phiền Não"
+  - slug: "ma72-dai-nghiep-phan-biet"
+    title: "MA72 — Đại Nghiệp Phân Biệt"
 related:
   - label: "MN128 — Kinh Tùy Phiền Não"
     url: "/blog/mn128-kinh-tuy-phien-nao/"

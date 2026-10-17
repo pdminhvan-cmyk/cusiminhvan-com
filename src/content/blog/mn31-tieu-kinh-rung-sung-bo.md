@@ -1,7 +1,8 @@
 ---
 title: "MN31 — Tiểu Kinh Rừng Sừng Bò (Cūḷagosiṅga Sutta)"
-description: "Ba vị Tôn giả Anuruddha, Nandiya, Kimbila sống hòa hợp 'như nước với sữa': khác thân mà đồng một tâm. Đức Phật hỏi về đời sống chung, sự tinh cần và chín bậc chứng đắc — từ Thiền thứ nhất đến diệt thọ tưởng định và lậu tận. Trích Pāḷi + bản dịch HT. Thích Minh Châu, đối chiếu Hán tạng (Trung A-hàm 185)."
+description: "Ba vị tu sĩ sống hòa hợp 'như nước với sữa', khác thân mà đồng một tâm — và cùng đạt đến chín bậc chứng đắc cao nhất, tận lậu hoặc."
 pubDate: 2026-10-15T13:40:00.000Z
+updatedDate: 2026-10-17T11:50:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn31", "cūḷagosiṅga", "hòa hợp", "tăng đoàn", "anuruddha", "từ bi", "thiền"]
@@ -114,6 +115,8 @@ Sau cùng Đức Phật hỏi về [pháp thượng nhân](/tra-cuu/thuong-nhan-
 | 8 | Phi tưởng phi phi tưởng xứ | nevasaññānāsaññāyatana |
 | 9 | Diệt thọ tưởng định + lậu tận | saññāvedayitanirodha, āsavakkhaya |
 
+<img src="/images/posts/mn31-chin-bac-v1.webp" alt="Sơ đồ chín bậc chứng đắc MN31: bốn tầng Thiền, bốn xứ vô sắc, Diệt thọ tưởng định và lậu tận" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
 ## Anuruddha biết tâm bạn tu
 
 Đức Phật thuyết pháp, khích lệ rồi ra về. Tiễn Ngài xong, Nandiya và Kimbila hỏi lại Anuruddha: chúng tôi chưa từng nói với Tôn giả mình chứng những gì, sao Tôn giả lại trình trước Thế Tôn đến tận sự đoạn trừ lậu hoặc?
@@ -165,6 +168,4 @@ Bài kinh đặt **thứ tự** rất đáng chú ý: hòa hợp → tinh cần 
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn31/vi/minh_chau](https://suttacentral.net/mn31/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn31/en/sujato](https://suttacentral.net/mn31/en/sujato)
 - Hán — Trung A-hàm 185: [suttacentral.net/ma185/lzh/taisho](https://suttacentral.net/ma185/lzh/taisho) · bài trên site: [MA185](/blog/ma185-kinh-nguu-giac-sa-la-lam/)
-- Trang kinh: [suttacentral.net/mn31](https://suttacentral.net/mn31)
-.net/ma185/lzh/taisho) · bài trên site: [MA185](/blog/ma185-kinh-nguu-giac-sa-la-lam/)
 - Trang kinh: [suttacentral.net/mn31](https://suttacentral.net/mn31)

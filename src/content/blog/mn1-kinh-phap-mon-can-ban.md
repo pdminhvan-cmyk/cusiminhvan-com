@@ -1,7 +1,8 @@
 ---
 title: "MN1 — Kinh Pháp Môn Căn Bản (Mūlapariyāya Sutta)"
-description: "Bài kinh mở đầu Trung Bộ: gốc rễ của mọi pháp nằm ở cách tâm 'tưởng tri' và 'nghĩ tưởng' (maññanā) về vạn vật. 24 đối tượng qua tám cách nhìn của bốn hạng người — phàm phu, hữu học, A-la-hán, Như Lai. Trích nguyên văn Pāḷi và bản dịch HT. Thích Minh Châu, dẫn nguồn SuttaCentral."
+description: "Kinh mở đầu Trung Bộ: gốc của mọi pháp nằm ở cách tâm \"nghĩ tưởng\" chiếm lấy vạn vật. 24 đối tượng qua tám cách nhìn, từ phàm phu đến Như Lai."
 pubDate: 2026-10-15T02:30:00-05:00
+updatedDate: 2026-10-17T11:40:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mūlapariyāya", "mn1", "pháp môn căn bản", "maññanā", "địa đại"]
@@ -12,7 +13,9 @@ source: "SuttaCentral — MN 1 (Mūlapariyāya Sutta)"
 draft: false
 ---
 
-> **Tóm tắt nhanh:** MN1 — là bài kinh **mở đầu Trung Bộ**. Đức Phật chỉ ra **gốc (mūla) của mọi pháp**: không nằm ở thế giới bên ngoài, mà ở cách tâm **"tưởng tri" (saññā)** rồi **"nghĩ tưởng / chiếm hữu" (maññati)** về vạn vật — từ đó sinh ra chấp ngã, ái, và khổ. Kinh đặt **24 đối tượng** (từ địa đại đến Niết-bàn) qua **tám cách nhìn** của bốn hạng người: phàm phu, bậc hữu học, bậc A-la-hán (bốn lý do), và Như Lai (hai lý do).
+> **Tóm tắt nhanh:** MN1 — là bài kinh **mở đầu Trung Bộ**. Đức Phật chỉ ra **gốc (mūla) của mọi pháp**: không nằm ở thế giới bên ngoài, mà ở cách tâm **"tưởng tri" (saññā)** rồi **"nghĩ tưởng / chiếm hữu" (maññati)** về vạn vật — từ đó sinh ra chấp ngã, ái, và khổ. Kinh đặt **24 đối tượng** (từ địa đại đến Niết-bàn) qua **tám cách nhìn** của bốn hạng người: phàm phu, bậc hữu học, bậc A-la-hán (bốn lý do), và Như Lai (hai lý do). Bản Hán tạng tương đương là **Trung A-hàm 106 — Kinh Tưởng**, rút gọn còn ba hạng người và một cơ chế khác (đồng nhất với "thần ngã").
+
+> 🔗 **Song tạng:** Bản **Hán tạng** tương đương — [MA106 — Kinh Tưởng (想經)](/blog/ma106-kinh-tuong/). Bản Hán gọn hơn nhiều (chỉ 3 hạng người thay vì 8 tầng), dùng cơ chế "đồng nhất X với thần ngã" thay cho bốn cách *maññati* của Pāḷi, và không có đối tượng Niết-bàn ở cuối danh sách.
 
 ## Bối cảnh
 
@@ -196,4 +199,5 @@ Danh sách 24 đối tượng cũng có chủ ý: đi từ vật chất (tứ đ
 - Bản dịch Anh — Bhikkhu Sujato: [suttacentral.net/mn1/en/sujato](https://suttacentral.net/mn1/en/sujato)
 - Trang kinh (song ngữ, các bản dịch & kinh tương đương): [suttacentral.net/mn1](https://suttacentral.net/mn1)
 - Tham khảo thêm: Bhikkhu Bodhi & Ñāṇamoli, *The Middle Length Discourses of the Buddha* (1995); Bhikkhu Bodhi, *The Discourse on the Root of Existence* (BPS, 1980).
-, *The Discourse on the Root of Existence* (BPS, 1980).
+- Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt: https://vietheravada.net/ebook/chugiaitrungbokinh.pdf — bài này **không** trích nội dung Chú giải trực tiếp, chỉ nhắc đến chú thích của HT. Thích Minh Châu (1986) về câu kết "không hoan hỷ"; **chưa đối chiếu** nguyên văn đoạn Chú giải tương ứng.
+- Bài song tạng (Hán): [MA106 — Kinh Tưởng](/blog/ma106-kinh-tuong/).

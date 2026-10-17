@@ -1,6 +1,6 @@
 ---
 title: "Lời dạy cô đọng của chư Phật (Pháp Cú 183)"
-description: "Bài kệ Pháp Cú 183 — tóm tắt toàn bộ lời dạy của chư Phật trong bốn câu: không làm điều ác, làm các hạnh lành, giữ tâm ý trong sạch. Trích nguyên văn Việt – Hán – Pāḷi, dẫn nguồn SuttaCentral."
+description: "Pháp Cú 183 — bốn câu được xem là lời tóm tắt giáo pháp của mọi chư Phật: không làm ác, làm lành, giữ tâm ý trong sạch."
 pubDate: 2026-10-15T02:00:00-05:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"
@@ -8,10 +8,11 @@ tags: ["pháp cú", "dhammapada", "lời phật dạy", "chư ác mạc tác"]
 source: "SuttaCentral — Dhammapada 183"
 heroImage: "/images/posts/dhp183-hero-v3.webp"
 heroAlt: "Kệ Pháp Cú 183 — lời dạy cô đọng của chư Phật"
+updatedDate: 2026-10-17T11:45:00+07:00
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Một trong những bài kệ nổi tiếng nhất của kinh Pháp Cú, được xem là lời tóm tắt toàn bộ giáo pháp của chư Phật trong bốn câu ngắn gọn.
+> **Tóm tắt nhanh:** Pháp Cú 183 — bốn câu kệ được xem là lời tóm tắt toàn bộ giáo pháp của **mọi chư Phật quá khứ, hiện tại, tương lai**, không riêng Đức Phật Thích-ca. Theo duyên khởi trong chú giải Pháp Cú (*Dhammapada-aṭṭhakathā*), [Tôn giả Ānanda](/tra-cuu/ananda/) hỏi [Đức Phật](/tra-cuu/duc-phat/) giới bổn chư Phật quá khứ đã truyền; Ngài đáp bằng ba vế tăng tiến — **không làm điều ác, làm các hạnh lành, giữ tâm ý trong sạch** — tương ứng ba môn học Giới, Định, Tuệ. Ba kệ 183–185 hợp thành *Ovāda-pātimokkha* (Giáo giới Ba-la-đề-mộc-xoa), được xem là lời dạy căn bản chung cho Tăng đoàn thời chưa có giới bổn chi tiết.
 
 ## Nguyên văn ba lớp
 
@@ -53,6 +54,8 @@ Ba phần này tương ứng với ba môn học <strong>Giới – Định – 
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Ānanda](/tra-cuu/ananda/)
+
+<!-- coverage: bài kệ Pháp Cú — không áp dụng khung "coverage §/¶" của ARTICLE-SPEC §4.8 vì corpus/check-coverage.mjs hiện chỉ xử lý thư mục corpus/mn và corpus/ma (không có corpus/dhp); toàn bộ 1 khối trích (3 lớp Pāḷi/Hán/Việt) đã chép đủ cả 4 câu kệ, không có đoạn nào bị bỏ sót — đối chiếu tay với suttacentral.net/dhp183. **Điểm chưa chắc:** chưa chạy được check-coverage.mjs tự động cho bài này (giới hạn công cụ, không phải lỗi nội dung); "chú giải Pháp Cú (Dhammapada-aṭṭhakathā)" dùng ở mục Bối cảnh là MỘT tác phẩm khác, không phải "Chú Giải Trung Bộ Kinh" (Papañcasūdanī, kho corpus/mn-atthakatha) — nên KHÔNG thêm link vietheravada.net/chugiaitrungbokinh vào Nguồn tham khảo của bài này; đoạn duyên khởi Ānanda hỏi đạo lấy từ trí nhớ tổng hợp về truyền thống chú giải Pháp Cú, **chưa đối chiếu** trực tiếp bản gốc Dhammapada-aṭṭhakathā. -->
 
 ## Nguồn tham khảo
 

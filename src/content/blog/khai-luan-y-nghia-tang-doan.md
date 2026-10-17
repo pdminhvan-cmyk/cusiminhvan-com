@@ -1,7 +1,8 @@
 ---
 title: "Ý nghĩa của sự thành lập Tăng đoàn xưa và nay: Tăng đoàn đã đóng góp gì cho xã hội?"
-description: "Tăng đoàn ra đời thế nào — từ năm vị Kiều-trần-như, Yasa đến sáu mươi vị A-la-hán và Ni đoàn — ý nghĩa của việc Đức Phật thành lập Tăng-già (giữ gìn Chánh pháp, môi trường tu tập, bình đẳng vượt giai cấp, lục hòa, phước điền), những đóng góp của Tăng đoàn cho xã hội xưa và nay, và bài học cho người cư sĩ — theo SN 4.5, MN 48, SN 11.3 và hai sách Khái luận."
+description: "Chỉ vài tháng sau đêm thành đạo, Đức Phật đã có Tăng đoàn 60 vị A-la-hán. Tăng-già ra đời để làm gì, và đã đóng góp gì cho xã hội xưa và nay?"
 pubDate: 2026-10-15T23:30:00-05:00
+updatedDate: 2026-10-17T11:35:00+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "khai-luan-phat-hoc"
 tags: ["khái luận phật học", "tăng đoàn", "tăng-già", "tam bảo", "lục hòa", "ni đoàn", "phước điền", "hoằng pháp", "sn4.5", "mn48", "cư sĩ"]
@@ -54,6 +55,8 @@ Hết mùa mưa, Đức Phật gọi các Tỷ-kheo lại và giao một sứ m�
 
 Đọc kỹ, mục đích ra đời của Tăng đoàn nằm ngay trong câu này: không phải để xây một tổ chức quyền lực, mà **vì lợi ích và an lạc của số đông** (*bahujanahitāya bahujanasukhāya*), vì **lòng thương tưởng cho đời** (*lokānukampāya*). HT. Thích Minh Châu nhận định: Đức Phật "lần đầu tiên trong lịch sử thế giới, với 60 người học trò đã chứng quả A-la-hán, tổ chức thành một tăng đoàn những tu sĩ khất thực", và nội dung công tác chủ yếu của Tăng đoàn ấy là thuyết giảng đạo lý cứu khổ và **"tự mình nêu gương sáng về cuộc sống Thánh hạnh và giải thoát"** (sđd, tr. 356).
 
+<img src="/images/posts/tang-doan-hoang-phap-v1.webp" alt="Minh hoạ: các vị Tỷ-kheo khoác y vàng mang bình bát rời khu rừng, mỗi người một hướng, lên đường du hành hoằng pháp theo lời Phật dạy ở SN 4.5" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
 ### 4. Ni đoàn — đoàn thể nữ tu đầu tiên
 
 Về sau, bà dì nuôi của Đức Phật là **Mahāpajāpatī Gotamī** cùng nhiều phụ nữ dòng Thích-ca xin xuất gia; qua lời thỉnh cầu của Tôn giả [Ānanda](/tra-cuu/ananda/), Đức Phật chấp thuận với điều kiện thọ trì tám kính pháp. Các bản sử truyện thuật lại cả sự dè dặt của Đức Phật khi cho phép, nhưng cũng ghi nhận ý nghĩa lịch sử của quyết định ấy:
@@ -64,6 +67,8 @@ Về sau, bà dì nuôi của Đức Phật là **Mahāpajāpatī Gotamī** cùn
 *Khái luận về Phật học* cũng viết: đây "có thể nói… là ni đoàn đầu tiên" trong lịch sử tôn giáo Ấn Độ, và ni đoàn "cũng có các bậc thượng thủ như tăng già: Khema, Gotami đều là A la hán" (tr. 11–12). Từ đây, **bốn chúng** — Tỷ-kheo, Tỷ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di — đã đầy đủ.
 
 ## Ý nghĩa của sự thành lập Tăng đoàn
+
+<img src="/images/posts/tang-doan-y-nghia-v1.webp" alt="Sơ đồ năm ý nghĩa của sự thành lập Tăng đoàn: giữ gìn Chánh pháp, môi trường tu tập có khuôn phép, bình đẳng vượt giai cấp, hòa hợp lục hòa, phước điền vô thượng" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 ### 1. Giữ gìn và truyền thừa Chánh pháp
 

@@ -1,7 +1,8 @@
 ---
 title: "MA185 — Kinh Ngưu Giác Sa-la Lâm (Trung A-hàm 185, tương đương MN31)"
-description: "Bản Hán tạng của Tiểu Kinh Rừng Sừng Bò: Trung A-hàm 185 (牛角娑羅林經). Ba Tôn giả A-na-luật-đà, Nan-đề, Kim-tì-la 'một tâm một thầy, hợp như nước với sữa'. Trích nguyên văn Hán + bản dịch Tuệ Sỹ, đối chiếu Pāḷi MN31."
+description: "Bản Hán tạng của Tiểu Kinh Rừng Sừng Bò: ba Tôn giả tự xả tâm mình để thuận theo tâm bạn tu, hợp như nước với sữa, thêm tâm từ bi biến khắp mười phương."
 pubDate: 2026-10-15T13:41:00.000Z
+updatedDate: 2026-10-17T11:50:00+07:00
 category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma185", "ngưu giác sa-la lâm", "hòa hợp", "hán tạng", "a-na-luật-đà", "từ bi"]
@@ -101,6 +102,8 @@ Phần tiếp của câu trả lời — lời dạy cốt lõi của kinh — n
 <p class="viet">Bạch Thế Tôn, bỏ qua an lạc trụ này, vượt qua, lướt qua, không còn có pháp nào khác nữa của bậc Thượng nhân, mà sống an lạc.</p>
 <span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma185/lzh/taisho" target="_blank" rel="noopener">ma185/lzh/taisho</a> (T i 730c07–09) · Việt (Tuệ Sỹ): <a href="https://suttacentral.net/ma185/vi/tue_sy" target="_blank" rel="noopener">ma185/vi/tue_sy</a></span>
 </div></div>
+
+<img src="/images/posts/ma185-nam-nac-v1.webp" alt="Sơ đồ năm nấc chứng đắc MA185 bản Hán: đến Tứ thiền, tứ vô lượng tâm, xứ vô sắc, năm thông và lậu tận, không còn pháp nào hơn" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 ## Thế Tôn thuyết pháp
 

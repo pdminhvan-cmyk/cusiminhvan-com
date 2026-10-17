@@ -1,7 +1,8 @@
 ---
 title: "Từ xuất gia đến thành đạo: Đức Phật để lại bài học gì cho người cư sĩ?"
-description: "Hành trình của Bồ-tát Gotama từ ngày rời cung điện, học với Āḷāra Kālāma và Uddaka Rāmaputta, sáu năm khổ hạnh, khám phá Trung đạo đến đêm thành đạo với ba minh — theo Kinh Thánh cầu (MN26), Đại kinh Saccaka (MN36), đối chiếu Kinh La-ma (MA204) — và những bài học cụ thể người cư sĩ áp dụng được trong đời sống hằng ngày."
+description: "Từ thái tử đến Bồ-tát ép xác rồi tìm ra Trung đạo: hành trình xuất gia, học hai vị thầy, sáu năm khổ hạnh đến đêm thành đạo với ba minh (MN 26, MN 36)."
 pubDate: 2026-10-15T22:30:00-05:00
+updatedDate: 2026-10-17T11:35:00+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "khai-luan-phat-hoc"
 tags: ["khái luận phật học", "cuộc đời đức phật", "xuất gia", "khổ hạnh", "trung đạo", "thành đạo", "tam minh", "thánh cầu", "mn26", "mn36", "cư sĩ"]
@@ -81,6 +82,8 @@ Các bản sử truyện mô tả cùng một kết cục: Thái tử "gầy kh�
 ### 4. Bước ngoặt: ký ức dưới bóng cây jambu và Trung đạo
 
 Câu trả lời không đến từ một kỹ thuật mới, mà từ một **ký ức tuổi nhỏ**: lúc vua cha đang cày (lễ hạ điền), cậu bé ngồi dưới bóng cây jambu (diêm-phù-đề) và tự nhiên an trú vào [Thiền thứ nhất](/tra-cuu/thien-jhana/).
+
+<img src="/images/posts/xuat-gia-bong-cay-jambu-v1.webp" alt="Minh hoạ: cậu bé ngồi thiền yên tĩnh dưới bóng mát cây lớn bên cánh đồng, phía xa có người cha đang cày ruộng — ký ức tuổi thơ dẫn Bồ-tát tìm ra Trung đạo" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 <div class="kinh"><div class="kinh-head">Ký ức dưới bóng cây jambu — MN 36</div><div class="kinh-body">
 <p class="pali">‘abhijānāmi kho panāhaṁ pitu sakkassa kammante sītāya jambucchāyāya nisinno vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṁ savicāraṁ vivekajaṁ pītisukhaṁ paṭhamaṁ jhānaṁ upasampajja viharitā.</p>
