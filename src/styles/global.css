@@ -167,3 +167,5 @@ img { max-width: 100%; height: auto; }
 .kinh-cite a { color: inherit; }
 .han { font-family: var(--han); }
 .pali { font-style: italic; }
+/* 2026-10-17: link/URL dai khong lam tran ngang tren dien thoai */
+.prose a, .prose code { overflow-wrap: anywhere; word-break: break-word; }
