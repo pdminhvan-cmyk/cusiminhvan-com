@@ -1,7 +1,8 @@
-﻿---
+---
 title: "MN57 - Kinh Hạnh Con Chó (Kukkuravatika Sutta)"
 description: "Khi Puṇṇa và Seniya hỏi nhau về sanh thú, Đức Phật dạy bốn loại nghiệp — và khổ hạnh sĩ lõa thể ngồi như con chó về sau chứng đắc A-la-hán."
 pubDate: 2026-10-17T09:00:00+07:00
+updatedDate: 2026-10-17T17:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn57", "kukkuravatika", "nghiệp", "bốn loại nghiệp", "hạnh khổ hạnh", "tà kiến", "a-la-hán"]
@@ -12,11 +13,11 @@ source: "SuttaCentral — MN 57 (Kukkuravatika Sutta), Pāḷi Mahāsaṅgīti +
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Tại [Haliddavasana](/tra-cuu/haliddavasana/), xứ Koliya, [Puṇṇa](/tra-cuu/puna-koliyaputta/) (hành trì hạnh con bò) và lõa thể [Seniya](/tra-cuu/seniya/) (hành trì hạnh con chó) cùng đến gặp [Đức Phật](/tra-cuu/duc-phat/). Puṇṇa hỏi ba lần về sanh thú của Seniya — Phật miễn cưỡng trả lời: hạnh con chó thành tựu thì sanh với loài chó, thất bại (hoặc có tà kiến muốn sanh thiên) thì địa ngục. Seniya khóc, rồi hỏi ngược lại về Puṇṇa. Cả hai đều khóc và thỉnh cầu Phật dạy để từ bỏ hạnh. Phật giảng **bốn loại nghiệp**: nghiệp đen, nghiệp trắng, nghiệp đen-trắng, và nghiệp không đen không trắng đưa đến đoạn tận nghiệp. Puṇṇa quy y cư sĩ; Seniya xin xuất gia và — không bao lâu sau thọ giới — chứng đắc [A-la-hán](/tra-cuu/a-la-han/).
+> **Tóm tắt nhanh:** Tại [Haliddavasana](/tra-cuu/haliddavasana/), xứ Koliya, [Puṇṇa](/tra-cuu/puna-koliyaputta/) (hành trì hạnh con bò) và lõa thể [Seniya](/tra-cuu/seniya/) (hành trì hạnh con chó) cùng đến gặp [Đức Phật](/tra-cuu/duc-phat/). Puṇṇa hỏi ba lần về sanh thú của Seniya — Phật miễn cưỡng trả lời: hạnh con chó thành tựu thì sanh cộng trú với loài chó, không thành tựu thì sanh địa ngục; còn nếu giữ hạnh với tà kiến "nhờ đây sẽ sanh làm chư Thiên" thì đi đến một trong hai sanh thú: địa ngục hay bàng sanh. Seniya khóc — không phải vì lời Phật, mà vì chính mình đã giữ hạnh ấy lâu ngày — rồi hỏi về Puṇṇa và được trả lời tương tự về hạnh con bò. Đến lượt Puṇṇa khóc, và ông thỉnh Phật thuyết pháp để cả hai từ bỏ hạnh của mình. Phật giảng **bốn loại nghiệp**: nghiệp đen, nghiệp trắng, nghiệp đen-trắng, và nghiệp không đen không trắng đưa đến đoạn tận nghiệp. Puṇṇa quy y cư sĩ; Seniya xin xuất gia và — không bao lâu sau thọ giới — chứng đắc [A-la-hán](/tra-cuu/a-la-han/).
 
 ## Bối cảnh
 
-Kinh xảy ra tại [Haliddavasana](/tra-cuu/haliddavasana/), thị trấn của dân chúng Koliya — bộ tộc cộng hòa thân thuộc với dòng họ Sākya (tộc Phật). Hai nhân vật chính là [Puṇṇa Koliyaputta](/tra-cuu/puna-koliyaputta/) (*govatika* — người hành trì hạnh con bò) và lõa thể [Seniya](/tra-cuu/seniya/) (*kukkuravatika* — người hành trì hạnh con chó). Hạnh con bò (*govata*) và hạnh con chó (*kukkuravata*) là những tu tập khổ hạnh cực đoan, trong đó hành giả sống và hành xử theo phong cách của loài vật đó — ăn, di chuyển, ngủ như bò hay chó — với niềm tin điều đó sẽ đem lại phúc lợi tâm linh.
+Kinh xảy ra tại [Haliddavasana](/tra-cuu/haliddavasana/), thị trấn của dân chúng Koliya. Hai nhân vật chính là [Puṇṇa Koliyaputta](/tra-cuu/puna-koliyaputta/) (*govatika* — người hành trì hạnh con bò) và lõa thể [Seniya](/tra-cuu/seniya/) (*kukkuravatika* — người hành trì hạnh con chó). Hạnh con bò (*govata*) và hạnh con chó (*kukkuravata*) là lối khổ hạnh bắt chước loài vật: trong kinh, Puṇṇa gọi Seniya là người "thực hành những hạnh khó hành" (*dukkarakārako*) — ăn đồ ăn quăng xuống đất — và Seniya ngồi xuống theo dáng con chó. Cả hai đã "chấp nhận và hành trì" hạnh của mình "trong một thời gian dài" (*dīgharattaṁ samattaṁ samādinnaṁ*).
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN57 1</div><div class="kinh-body">
 <p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā koliyesu viharati haliddavasanaṁ nāma koliyānaṁ nigamo.</p>
@@ -25,7 +26,7 @@ Kinh xảy ra tại [Haliddavasana](/tra-cuu/haliddavasana/), thị trấn của
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn57/pli/ms" target="_blank" rel="noopener">mn57:1.1–1.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn57/vi/minh_chau" target="_blank" rel="noopener">mn57/vi/minh_chau</a>)</span>
 </div></div>
 
-Đặc điểm đáng chú ý khi hai người đến: Puṇṇa đảnh lễ và ngồi theo lối thông thường, còn Seniya "ngồi chõ hỏ như con chó" (*kukkurova palikujjitvā*) — nhất quán thể hiện hạnh mình đang giữ.
+Đặc điểm đáng chú ý khi hai người đến: Puṇṇa đảnh lễ rồi ngồi xuống một bên, còn Seniya chỉ chào hỏi rồi "ngồi chõ hỏ như con chó" (*kukkurova palikujjitvā*) — ngay cả dáng ngồi cũng giữ đúng hạnh mình.
 
 <div class="kinh"><div class="kinh-head">Hai khổ hạnh sĩ đến gặp Phật - MN57 2</div><div class="kinh-body">
 <p class="pali">Atha kho puṇṇo ca koliyaputto govatiko acelo ca seniyo kukkuravatiko yena bhagavā tenupasaṅkamiṁsu; upasaṅkamitvā puṇṇo koliyaputto govatiko bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Acelo pana seniyo kukkuravatiko bhagavatā saddhiṁ sammodi. Sammodanīyaṁ kathaṁ sāraṇīyaṁ vītisāretvā kukkurova palikujjitvā ekamantaṁ nisīdi.</p>
@@ -33,41 +34,48 @@ Kinh xảy ra tại [Haliddavasana](/tra-cuu/haliddavasana/), thị trấn của
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn57/pli/ms" target="_blank" rel="noopener">mn57:2.1</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn57/vi/minh_chau" target="_blank" rel="noopener">mn57/vi/minh_chau</a>)</span>
 </div></div>
 
-![Minh hoạ: Đức Phật ngồi dạy pháp tại Haliddavasana, Puṇṇa đứng chắp tay đảnh lễ, Seniya lõa thể ngồi chõ hỏ như con chó bên cạnh, khung cảnh đồng quê Ấn Độ cổ đại](/images/posts/mn57-gap-phat-v1.webp)
+![Minh hoạ: Đức Phật ngồi dưới gốc cây tại Haliddavasana, Puṇṇa quỳ chắp tay đảnh lễ, Seniya lõa thể ngồi chõ hỏ như con chó bên cạnh, khung cảnh rừng cây Ấn Độ cổ đại](/images/posts/mn57-gap-phat-v2.webp)
 
 ## Khuôn chung của hai hạnh (chó và bò)
 
-Cả hạnh con chó (*kukkuravata*) và hạnh con bò (*govata*) có cùng cấu trúc lý luận: nếu hành giả thực hành đầy đủ, không gián đoạn — về **hạnh** (*vata*), **giới** (*sīla*), **tâm** (*citta*) và **uy nghi** (*ākappa*) — thì sau khi mạng chung sẽ tái sinh vào cõi tương ứng. Tuy nhiên, nếu có tà kiến — "nhờ hạnh này ta sẽ sanh thành chư Thiên" — thì sẽ đoạ địa ngục hoặc bàng sanh.
+Câu trả lời của Phật cho hạnh con chó (*kukkuravata*) và hạnh con bò (*govata*) có cùng cấu trúc:
+1. Người thực hành **hạnh** (*vata*), **giới** (*sīla*), **tâm** (*citta*) và **uy nghi** (*ākappa*) của loài vật ấy một cách viên mãn, không gián đoạn, thì sau khi thân hoại mạng chung **sanh cộng trú với loài chó (hay loài bò)**.
+2. Nếu người ấy lại có kiến chấp "do giới, hạnh, khổ hạnh hay phạm hạnh này, ta sẽ sanh làm chư Thiên" — đó là **tà kiến**, và người tà kiến đi đến một trong hai sanh thú: **địa ngục hay bàng sanh**.
+3. Tóm lại: hạnh ấy **thành tựu** thì đưa đến cộng trú với loài chó (bò); **không thành tựu** thì đưa đến **địa ngục**.
 
-Khuôn trả lời (trích hạnh con chó làm mẫu — Phật nói với Puṇṇa):
+Nghĩa là kết quả tốt nhất của hạnh ấy cũng chỉ là sanh làm loài vật mình bắt chước.
 
-<div class="kinh"><div class="kinh-head">Khuôn chung — Phật trả lời về hạnh con chó - MN57 3</div><div class="kinh-body">
-<p class="pali">Idha, puṇṇa, ekacco kukkuravataṁ bhāveti paripuṇṇaṁ abbokiṇṇaṁ, kukkurasīlaṁ bhāveti paripuṇṇaṁ abbokiṇṇaṁ, kukkuracittaṁ bhāveti paripuṇṇaṁ abbokiṇṇaṁ, kukkurākappaṁ bhāveti paripuṇṇaṁ abbokiṇṇaṁ. So kukkuravataṁ bhāvetvā paripuṇṇaṁ abbokiṇṇaṁ, kukkurasīlaṁ bhāvetvā paripuṇṇaṁ abbokiṇṇaṁ, kukkuracittaṁ bhāvetvā paripuṇṇaṁ abbokiṇṇaṁ, kukkurākappaṁ bhāvetvā paripuṇṇaṁ abbokiṇṇaṁ kāyassa bhedā paraṁ maraṇā kukkurānaṁ sahabyataṁ upapajjati. Sace kho panassa evaṁdiṭṭhi hoti: ‘imināhaṁ sīlena vā vatena vā tapena vā brahmacariyena vā devo vā bhavissāmi devaññataro vā’ti, sāssa hoti micchādiṭṭhi. Micchādiṭṭhissa kho ahaṁ, puṇṇa, dvinnaṁ gatīnaṁ aññataraṁ gatiṁ vadāmi—nirayaṁ vā tiracchānayoniṁ vā. Iti kho, puṇṇa, sampajjamānaṁ kukkuravataṁ kukkurānaṁ sahabyataṁ upaneti, vipajjamānaṁ nirayan”ti.</p>
+Khuôn trả lời (trích hạnh con chó làm mẫu — sau lần hỏi thứ ba, Phật nói với Puṇṇa):
+
+<div class="kinh"><div class="kinh-head">Khuôn chung — Phật trả lời về hạnh con chó - MN57 2–3</div><div class="kinh-body">
+<p class="pali">“Addhā kho te ahaṁ, puṇṇa, na labhāmi. Alaṁ, puṇṇa, tiṭṭhatetaṁ; mā maṁ etaṁ pucchīti; api ca tyāhaṁ byākarissāmi. Idha, puṇṇa, ekacco kukkuravataṁ bhāveti paripuṇṇaṁ abbokiṇṇaṁ, kukkurasīlaṁ bhāveti paripuṇṇaṁ abbokiṇṇaṁ, kukkuracittaṁ bhāveti paripuṇṇaṁ abbokiṇṇaṁ, kukkurākappaṁ bhāveti paripuṇṇaṁ abbokiṇṇaṁ. So kukkuravataṁ bhāvetvā paripuṇṇaṁ abbokiṇṇaṁ, kukkurasīlaṁ bhāvetvā paripuṇṇaṁ abbokiṇṇaṁ, kukkuracittaṁ bhāvetvā paripuṇṇaṁ abbokiṇṇaṁ, kukkurākappaṁ bhāvetvā paripuṇṇaṁ abbokiṇṇaṁ kāyassa bhedā paraṁ maraṇā kukkurānaṁ sahabyataṁ upapajjati. Sace kho panassa evaṁdiṭṭhi hoti: ‘imināhaṁ sīlena vā vatena vā tapena vā brahmacariyena vā devo vā bhavissāmi devaññataro vā’ti, sāssa hoti micchādiṭṭhi. Micchādiṭṭhissa kho ahaṁ, puṇṇa, dvinnaṁ gatīnaṁ aññataraṁ gatiṁ vadāmi—nirayaṁ vā tiracchānayoniṁ vā. Iti kho, puṇṇa, sampajjamānaṁ kukkuravataṁ kukkurānaṁ sahabyataṁ upaneti, vipajjamānaṁ nirayan”ti.</p>
 <p class="viet">—Này Puñña , thật sự Ta đã không chấp nhận (câu hỏi) của Ông và đã nói: “Thôi vừa rồi Puñña , hãy dừng lại đây, chớ có hỏi Ta nữa”. Tuy vậy, Ta sẽ trả lời cho Ông. Ở đây, này Puñña , người nào hành trì hạnh con chó một cách hoàn toàn viên mãn, hành trì giới con chó một cách hoàn toàn viên mãn, hành trì tâm con chó một cách hoàn toàn viên mãn, hành trì uy nghi con chó một cách hoàn toàn viên mãn, sau khi thân hoại mạng chung sẽ sanh thân hữu cùng với các loài chó. Nếu Ông ấy có tà kiến như sau: “Do giới này, hạnh này, khổ hạnh này, hay phạm hạnh này, ta sẽ sanh thành chư Thiên này, hay chư Thiên khác”, thời này Puñña , đối với kẻ có tà kiến, Ta nói có một trong hai sanh thú như sau: địa ngục hay bàng sanh. Như vậy, này Puñña , nếu hạnh con chó được thành tựu, thời được sanh trong loài chó, nếu không được thành tựu, thời được sanh trong địa ngục.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn57/pli/ms" target="_blank" rel="noopener">mn57:3.1–3.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn57/vi/minh_chau" target="_blank" rel="noopener">mn57/vi/minh_chau</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn57/pli/ms" target="_blank" rel="noopener">mn57:2.12–3.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn57/vi/minh_chau" target="_blank" rel="noopener">mn57/vi/minh_chau</a>)</span>
 </div></div>
 
 ### 1. Hạnh con chó (Seniya) — Puṇṇa hỏi ba lần
 
-Puṇṇa hỏi về sanh thú của Seniya. Phật từ chối hai lần, lần thứ ba mới trả lời:
+Puṇṇa hỏi về sanh thú của Seniya. Phật từ chối ("Thôi, hãy dừng lại đây, chớ có hỏi Ta nữa"); Puṇṇa hỏi lần hai, lần ba (*dutiyampi… tatiyampi*) với cùng câu hỏi, và đến lần thứ ba Phật mới trả lời theo khuôn ở trên.
 
 <div class="kinh"><div class="kinh-head">Câu hỏi của Puṇṇa - MN57 2</div><div class="kinh-body">
 <p class="pali">Ekamantaṁ nisinno kho puṇṇo koliyaputto govatiko bhagavantaṁ etadavoca: “ayaṁ, bhante, acelo seniyo kukkuravatiko dukkarakārako chamānikkhittaṁ bhojanaṁ bhuñjati. Tassa taṁ kukkuravataṁ dīgharattaṁ samattaṁ samādinnaṁ. Tassa kā gati, ko abhisamparāyo”ti? “Alaṁ, puṇṇa, tiṭṭhatetaṁ; mā maṁ etaṁ pucchī”ti.</p>
-<p class="viet">—Bạch Thế Tôn, lõa thể Seniya, hành trì hạnh con chó, thực hành những hạnh khó hành, ăn đồ ăn quăng xuống đất, chấp nhận và hành trì hạnh con chó trong một thời gian dài, vậy sanh thú ông ấy thế nào, vận mạng ông ấy thế nào?<br>SC 4 —Thôi vừa rồi Puñña , hãy dừng lại đây, chớ có hỏi Ta nữa.</p>
+<p class="viet">—Bạch Thế Tôn, lõa thể Seniya, hành trì hạnh con chó, thực hành những hạnh khó hành, ăn đồ ăn quăng xuống đất, chấp nhận và hành trì hạnh con chó trong một thời gian dài, vậy sanh thú ông ấy thế nào, vận mạng ông ấy thế nào?</p>
+<p class="viet">—Thôi vừa rồi Puñña , hãy dừng lại đây, chớ có hỏi Ta nữa.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn57/pli/ms" target="_blank" rel="noopener">mn57:2.2–2.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn57/vi/minh_chau" target="_blank" rel="noopener">mn57/vi/minh_chau</a>)</span>
 </div></div>
 
-Puṇṇa tiếp tục hỏi lần hai (…pe…), lần ba (*tatiyampi*) — và Phật trả lời theo khuôn chung trên. Sau khi nghe kết quả của hạnh con chó, **Seniya khóc**:
+Nghe kết quả của hạnh con chó, **Seniya khóc**. Phật nhắc Puṇṇa lời Ngài đã nói: "Thôi, hãy dừng lại đây, chớ có hỏi Ta nữa".
 
 <div class="kinh"><div class="kinh-head">Seniya khóc - MN57 4</div><div class="kinh-body">
-<p class="pali">Evaṁ vutte, acelo seniyo kukkuravatiko parodi, assūni pavattesi. Atha kho bhagavā puṇṇaṁ koliyaputtaṁ govatikaṁ etadavoca:</p>
+<p class="pali">Evaṁ vutte, acelo seniyo kukkuravatiko parodi, assūni pavattesi. Atha kho bhagavā puṇṇaṁ koliyaputtaṁ govatikaṁ etadavoca: “etaṁ kho te ahaṁ, puṇṇa, nālatthaṁ. Alaṁ, puṇṇa, tiṭṭhatetaṁ; mā maṁ etaṁ pucchī”ti.</p>
 <p class="viet">Khi được nói vậy, lõa thể Seniya, hành trì hạnh con chó, khóc than chảy nước mắt. Rồi Thế Tôn nói với Puñña Koliyaputta, hành trì hạnh con bò</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn57/pli/ms" target="_blank" rel="noopener">mn57:4.1–4.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn57/vi/minh_chau" target="_blank" rel="noopener">mn57/vi/minh_chau</a>)</span>
+<p class="viet">—Này Puñña , Ta đã không chấp nhận (câu hỏi) của ông và đã nói: “Thôi vừa rồi Puñña , hãy dừng lại đây, chớ có hỏi Ta nữa”.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn57/pli/ms" target="_blank" rel="noopener">mn57:4.1–4.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn57/vi/minh_chau" target="_blank" rel="noopener">mn57/vi/minh_chau</a>)</span>
 </div></div>
 
-Seniya giải thích mình khóc không phải vì lời Phật phán về hạnh con chó, mà vì lo cho người bạn đồng hành Puṇṇa (hành trì hạnh con bò trong một thời gian dài). Ông liền hỏi Phật về sanh thú của Puṇṇa.
+Seniya thưa rằng mình khóc **không phải vì lời Thế Tôn nói về mình**, mà vì **chính mình** đã chấp nhận và hành trì hạnh con chó này trong một thời gian dài. Rồi ông hỏi Phật về sanh thú của Puṇṇa, người cũng giữ hạnh con bò lâu ngày.
 
-<div class="kinh"><div class="kinh-head">Seniya lo cho Puṇṇa - MN57 4 (tiếp)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Seniya hỏi về Puṇṇa - MN57 4 (tiếp)</div><div class="kinh-body">
 <p class="pali">“Nāhaṁ, bhante, etaṁ rodāmi yaṁ maṁ bhagavā evamāha; api ca me idaṁ, bhante, kukkuravataṁ dīgharattaṁ samattaṁ samādinnaṁ. Ayaṁ, bhante, puṇṇo koliyaputto govatiko. Tassa taṁ govataṁ dīgharattaṁ samattaṁ samādinnaṁ. Tassa kā gati, ko abhisamparāyo”ti?</p>
 <p class="viet">—Bạch Thế Tôn, con khóc như vậy không phải vì lời Thế Tôn nói về con. Nhưng vì bạch Thế Tôn, con đã chấp nhận và hành trì hạnh con chó này trong một thời gian dài. Bạch Thế Tôn, Puñña Koliyaputta, hành trì hạnh con bò này, đã chấp nhận và hành trì hạnh con bò này, trong một thời gian dài, vậy sanh thú của ông ấy thế nào, vận mạng của ông ấy thế nào?</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn57/pli/ms" target="_blank" rel="noopener">mn57:4.5–4.9</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn57/vi/minh_chau" target="_blank" rel="noopener">mn57/vi/minh_chau</a>)</span>
@@ -75,46 +83,51 @@ Seniya giải thích mình khóc không phải vì lời Phật phán về hạn
 
 ### 2. Hạnh con bò (Puṇṇa) — Seniya hỏi ba lần
 
-Seniya hỏi ba lần về Puṇṇa (khuôn y hệt). Phật trả lời với các thành tố tương ứng (*govata/gosīla/gocitta/gavākappa*):
+Seniya hỏi ba lần về Puṇṇa; Phật từ chối (*Alaṁ, seniya, tiṭṭhatetaṁ*), đến lần thứ ba mới trả lời, với các thành tố tương ứng (*govata/gosīla/gocitta/gavākappa*):
 
-<div class="kinh"><div class="kinh-head">Kết quả của hạnh con bò - MN57 5</div><div class="kinh-body">
-<p class="pali">Idha, seniya, ekacco govataṁ bhāveti paripuṇṇaṁ abbokiṇṇaṁ, gosīlaṁ bhāveti paripuṇṇaṁ abbokiṇṇaṁ, gocittaṁ bhāveti paripuṇṇaṁ abbokiṇṇaṁ, gavākappaṁ bhāveti paripuṇṇaṁ abbokiṇṇaṁ. So govataṁ bhāvetvā paripuṇṇaṁ abbokiṇṇaṁ, gosīlaṁ bhāvetvā paripuṇṇaṁ abbokiṇṇaṁ, gocittaṁ bhāvetvā paripuṇṇaṁ abbokiṇṇaṁ, gavākappaṁ bhāvetvā paripuṇṇaṁ abbokiṇṇaṁ kāyassa bhedā paraṁ maraṇā gunnaṁ sahabyataṁ upapajjati. Sace kho panassa evaṁdiṭṭhi hoti: ‘imināhaṁ sīlena vā vatena vā tapena vā brahmacariyena vā devo vā bhavissāmi devaññataro vā’ti, sāssa hoti micchādiṭṭhi. Micchādiṭṭhissa kho ahaṁ, seniya, dvinnaṁ gatīnaṁ aññataraṁ gatiṁ vadāmi—nirayaṁ vā tiracchānayoniṁ vā. Iti kho, seniya, sampajjamānaṁ govataṁ gunnaṁ sahabyataṁ upaneti, vipajjamānaṁ nirayan”ti.</p>
+<div class="kinh"><div class="kinh-head">Kết quả của hạnh con bò - MN57 4–5</div><div class="kinh-body">
+<p class="pali">“Addhā kho te ahaṁ, seniya, na labhāmi. Alaṁ, seniya, tiṭṭhatetaṁ; mā maṁ etaṁ pucchīti; api ca tyāhaṁ byākarissāmi. Idha, seniya, ekacco govataṁ bhāveti paripuṇṇaṁ abbokiṇṇaṁ, gosīlaṁ bhāveti paripuṇṇaṁ abbokiṇṇaṁ, gocittaṁ bhāveti paripuṇṇaṁ abbokiṇṇaṁ, gavākappaṁ bhāveti paripuṇṇaṁ abbokiṇṇaṁ. So govataṁ bhāvetvā paripuṇṇaṁ abbokiṇṇaṁ, gosīlaṁ bhāvetvā paripuṇṇaṁ abbokiṇṇaṁ, gocittaṁ bhāvetvā paripuṇṇaṁ abbokiṇṇaṁ, gavākappaṁ bhāvetvā paripuṇṇaṁ abbokiṇṇaṁ kāyassa bhedā paraṁ maraṇā gunnaṁ sahabyataṁ upapajjati. Sace kho panassa evaṁdiṭṭhi hoti: ‘imināhaṁ sīlena vā vatena vā tapena vā brahmacariyena vā devo vā bhavissāmi devaññataro vā’ti, sāssa hoti micchādiṭṭhi. Micchādiṭṭhissa kho ahaṁ, seniya, dvinnaṁ gatīnaṁ aññataraṁ gatiṁ vadāmi—nirayaṁ vā tiracchānayoniṁ vā. Iti kho, seniya, sampajjamānaṁ govataṁ gunnaṁ sahabyataṁ upaneti, vipajjamānaṁ nirayan”ti.</p>
 <p class="viet">—Này Seniya, thật sự Ta đã không chấp nhận (câu hỏi) của Ông và đã nói: “Thôi vừa rồi Seniya, hãy dừng lại đây, chớ có hỏi Ta nữa”. Tuy vậy ta sẽ trả lời cho Ông. Ở đây, này Seniya, người nào hạnh trì hạnh con bò một cách hoàn toàn viên mãn, hành trì giới con bò một cách hoàn toàn viên mãn, hành trì tâm con bò một cách hoàn toàn viên mãn, hành trì uy nghi con bò một cách hoàn toàn viên mãn, sau khi thân hoại mạng chung, sẽ sanh thân hữu cùng với các loài bò. Nếu Ông ấy có tà kiến như sau: “Do giới này, hạnh này, khổ hạnh này, hay phạm hạnh này, ta sẽ sanh thành chư Thiên này hay chư Thiên khác”, thời này Seniya, đối với kẻ có tà kiến, Ta nói có một trong hai sanh thú như sau: địa ngục hay bàng sanh. Như vậy, này Seniya, nếu hạnh con bò được thành tựu, thời được sanh trong loài bò, nếu không được thành tựu, thời được sanh trong địa ngục.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn57/pli/ms" target="_blank" rel="noopener">mn57:5.1–5.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn57/vi/minh_chau" target="_blank" rel="noopener">mn57/vi/minh_chau</a>)</span>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn57/pli/ms" target="_blank" rel="noopener">mn57:4.16–5.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn57/vi/minh_chau" target="_blank" rel="noopener">mn57/vi/minh_chau</a>)</span>
 </div></div>
 
-Sau khi nghe kết quả của hạnh con bò, **Puṇṇa khóc**. Phật nhắc lại lời đã can ngăn.
+Nghe kết quả của hạnh con bò, **Puṇṇa khóc**. Phật nhắc Seniya lời Ngài đã can ngăn.
 
 <div class="kinh"><div class="kinh-head">Puṇṇa khóc - MN57 6</div><div class="kinh-body">
-<p class="pali">Evaṁ vutte, puṇṇo koliyaputto govatiko parodi, assūni pavattesi. Atha kho bhagavā acelaṁ seniyaṁ kukkuravatikaṁ etadavoca:</p>
+<p class="pali">Evaṁ vutte, puṇṇo koliyaputto govatiko parodi, assūni pavattesi. Atha kho bhagavā acelaṁ seniyaṁ kukkuravatikaṁ etadavoca: “etaṁ kho te ahaṁ, seniya, nālatthaṁ. Alaṁ, seniya, tiṭṭhatetaṁ; mā maṁ etaṁ pucchī”ti.</p>
 <p class="viet">Khi được nói vậy, Puñña Koliyaputta, hành trì hạnh con bò, khóc than, chảy nước mắt. Rồi Thế Tôn nói với lõa thể Seniya, hành trì hạnh con chó</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn57/pli/ms" target="_blank" rel="noopener">mn57:6.1–6.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn57/vi/minh_chau" target="_blank" rel="noopener">mn57/vi/minh_chau</a>)</span>
+<p class="viet">—Này Seniya, Ta đã không chấp nhận (câu hỏi) của Ông và đã nói: “Thồi vừa rồi Seniya, hãy dừng lại đây, chớ có hỏi Ta nữa”.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn57/pli/ms" target="_blank" rel="noopener">mn57:6.1–6.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn57/vi/minh_chau" target="_blank" rel="noopener">mn57/vi/minh_chau</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp hai hạnh
 
 | Điểm | Hạnh con chó (Seniya) | Hạnh con bò (Puṇṇa) |
 |---|---|---|
-| Pāḷi (4 thành tố) | *kukkuravata · sīla · citta · ākappa* | *govata · gosīla · gocitta · gavākappa* |
-| Thành tựu | sanh trong loài chó | sanh trong loài bò |
-| Tà kiến (muốn sanh thiên) | địa ngục hoặc bàng sanh | địa ngục hoặc bàng sanh |
+| Ai hỏi | Puṇṇa hỏi ba lần | Seniya hỏi ba lần |
+| Pāḷi (4 thành tố) | *kukkuravata · kukkurasīla · kukkuracitta · kukkurākappa* | *govata · gosīla · gocitta · gavākappa* |
+| Thành tựu | sanh cộng trú với loài chó | sanh cộng trú với loài bò |
+| Tà kiến (mong sanh thiên) | địa ngục hay bàng sanh | địa ngục hay bàng sanh |
 | Không thành tựu | địa ngục | địa ngục |
-| Phản ứng khi nghe | Seniya khóc | Puṇṇa khóc |
-| Kết cục trong kinh | quy y Tam Bảo, xuất gia, A-la-hán | quy y cư sĩ trọn đời |
+| Phản ứng khi nghe | Seniya khóc — vì mình đã giữ hạnh con chó lâu ngày | Puṇṇa khóc — vì mình đã giữ hạnh con bò lâu ngày |
+| Kết cục trong kinh | quy y Tam Bảo, xuất gia, A-la-hán | quy y, làm cư sĩ trọn đời |
 
 ## Thỉnh cầu dạy pháp
 
-Puṇṇa bày tỏ tín tâm: tin rằng Đức Phật có thể dạy để cả hai từ bỏ hạnh của mình. Phật chấp thuận.
+Cũng như Seniya, Puṇṇa thưa mình khóc không phải vì lời Phật, mà vì chính mình đã giữ hạnh con bò lâu ngày. Rồi ông bày tỏ tín tâm: Thế Tôn có thể thuyết pháp để **ông** từ bỏ hạnh con bò và **Seniya** từ bỏ hạnh con chó. Phật bảo hãy lắng nghe.
 
 <div class="kinh"><div class="kinh-head">Thỉnh cầu dạy pháp - MN57 6 (tiếp)</div><div class="kinh-body">
 <p class="pali">“Nāhaṁ, bhante, etaṁ rodāmi yaṁ maṁ bhagavā evamāha; api ca me idaṁ, bhante, govataṁ dīgharattaṁ samattaṁ samādinnaṁ. Evaṁ pasanno ahaṁ, bhante, bhagavati; pahoti bhagavā tathā dhammaṁ desetuṁ yathā ahaṁ cevimaṁ govataṁ pajaheyyaṁ, ayañceva acelo seniyo kukkuravatiko taṁ kukkuravataṁ pajaheyyā”ti. “Tena hi, puṇṇa, suṇāhi, sādhukaṁ manasi karohi, bhāsissāmī”ti. “Evaṁ, bhante”ti kho puṇṇo koliyaputto govatiko bhagavato paccassosi. Bhagavā etadavoca:</p>
-<p class="viet">—Bạch Thế Tôn, con khóc như vậy không phải vì lời Thế Tôn nói về con. Nhưng vì, bạch Thế Tôn, con đã chấp nhận và hành trì hạnh con bò này trong một thời gian dài. Bạch Thế Tôn, con có lòng tin tưởng đối với Thế Tôn: Thế Tôn có thể thuyết pháp cho con để con có thể từ bỏ hạnh con bò này và để lõa thể Seniya, hành trì hạnh con chó, có thể bỏ hạnh con chó này.<br>SC 18 —Này Puñña , hãy nghe và khéo tác ý, Ta sẽ nói.<br>SC 19 —Thưa vâng, bạch Thế Tôn.<br>SC 20 Puñña Koliyaputta vâng đáp Thế Tôn. Thế Tôn nói như sau</p>
+<p class="viet">—Bạch Thế Tôn, con khóc như vậy không phải vì lời Thế Tôn nói về con. Nhưng vì, bạch Thế Tôn, con đã chấp nhận và hành trì hạnh con bò này trong một thời gian dài. Bạch Thế Tôn, con có lòng tin tưởng đối với Thế Tôn: Thế Tôn có thể thuyết pháp cho con để con có thể từ bỏ hạnh con bò này và để lõa thể Seniya, hành trì hạnh con chó, có thể bỏ hạnh con chó này.</p>
+<p class="viet">—Này Puñña , hãy nghe và khéo tác ý, Ta sẽ nói.</p>
+<p class="viet">—Thưa vâng, bạch Thế Tôn.</p>
+<p class="viet">Puñña Koliyaputta vâng đáp Thế Tôn. Thế Tôn nói như sau</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn57/pli/ms" target="_blank" rel="noopener">mn57:6.5–6.11</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn57/vi/minh_chau" target="_blank" rel="noopener">mn57/vi/minh_chau</a>)</span>
 </div></div>
 
 ## Khuôn chung của bốn loại nghiệp
 
-Khi Puṇṇa thỉnh cầu, Đức Phật giới thiệu bốn loại nghiệp do chính Ngài "tự chứng tri, chứng ngộ" (*sayaṁ abhiññā sacchikatvā*):
+Đáp lời thỉnh cầu, Đức Phật nêu bốn loại nghiệp do chính Ngài "tự chứng tri, chứng ngộ và tuyên thuyết" (*sayaṁ abhiññā sacchikatvā paveditāni*):
 
 <div class="kinh"><div class="kinh-head">Bốn loại nghiệp - MN57 7</div><div class="kinh-body">
 <p class="pali">“Cattārimāni, puṇṇa, kammāni mayā sayaṁ abhiññā sacchikatvā paveditāni. Katamāni cattāri? Atthi, puṇṇa, kammaṁ kaṇhaṁ kaṇhavipākaṁ; atthi, puṇṇa, kammaṁ sukkaṁ sukkavipākaṁ; atthi, puṇṇa, kammaṁ kaṇhasukkaṁ kaṇhasukkavipākaṁ; atthi, puṇṇa, kammaṁ akaṇhaṁ asukkaṁ akaṇhaasukkavipākaṁ, kammakkhayāya saṁvattati.</p>
@@ -122,7 +135,12 @@ Khi Puṇṇa thỉnh cầu, Đức Phật giới thiệu bốn loại nghiệp 
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn57/pli/ms" target="_blank" rel="noopener">mn57:7.1–7.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn57/vi/minh_chau" target="_blank" rel="noopener">mn57/vi/minh_chau</a>)</span>
 </div></div>
 
-Khuôn chung của ba nghiệp đầu (trích nghiệp đen làm mẫu): **hành tạo nghiệp (thân+khẩu+ý) → tái sinh vào cõi tương ứng → cảm xúc tương ứng kích thích → cảm thọ tương ứng** → kết luận "kammadāyādā sattā" (chúng sanh là thừa tự nghiệp).
+Khuôn chung của ba nghiệp đầu (trích nghiệp đen làm mẫu):
+1. Tạo thân hành, khẩu hành, ý hành (có tổn hại / không tổn hại / cả hai).
+2. Sanh vào thế giới tương ứng.
+3. Các cảm xúc (*phassa*) tương ứng chạm đến.
+4. Cảm thọ tương ứng (thuần khổ / thuần lạc / xen lẫn).
+5. "Sự sanh khởi của một chúng sanh tùy thuộc ở chúng sanh" (*bhūtā bhūtassa upapatti*): làm gì thì sanh theo đó — nên "chúng sanh là thừa tự nghiệp" (*kammadāyādā sattā*).
 
 <div class="kinh"><div class="kinh-head">Khuôn chung — nghiệp đen làm mẫu - MN57 8</div><div class="kinh-body">
 <p class="pali">Katamañca, puṇṇa, kammaṁ kaṇhaṁ kaṇhavipākaṁ? Idha, puṇṇa, ekacco sabyābajjhaṁ kāyasaṅkhāraṁ abhisaṅkharoti, sabyābajjhaṁ vacīsaṅkhāraṁ abhisaṅkharoti, sabyābajjhaṁ manosaṅkhāraṁ abhisaṅkharoti. So sabyābajjhaṁ kāyasaṅkhāraṁ abhisaṅkharitvā, sabyābajjhaṁ vacīsaṅkhāraṁ abhisaṅkharitvā, sabyābajjhaṁ manosaṅkhāraṁ abhisaṅkharitvā, sabyābajjhaṁ lokaṁ upapajjati. Tamenaṁ sabyābajjhaṁ lokaṁ upapannaṁ samānaṁ sabyābajjhā phassā phusanti. So sabyābajjhehi phassehi phuṭṭho samāno sabyābajjhaṁ vedanaṁ vedeti ekantadukkhaṁ, seyyathāpi sattā nerayikā. Iti kho, puṇṇa, bhūtā bhūtassa upapatti hoti; yaṁ karoti tena upapajjati, upapannamenaṁ phassā phusanti. Evampāhaṁ, puṇṇa, ‘kammadāyādā sattā’ti vadāmi. Idaṁ vuccati, puṇṇa, kammaṁ kaṇhaṁ kaṇhavipākaṁ.</p>
@@ -132,11 +150,11 @@ Khuôn chung của ba nghiệp đầu (trích nghiệp đen làm mẫu): **hành
 
 ### 1. Nghiệp đen — quả báo đen
 
-Thân, khẩu, ý hành **có tổn hại** (*sabyābajjha*) → sanh vào thế giới có tổn hại → cảm thọ thuần khổ, ví dụ **chúng sanh địa ngục**. (Khung trích ở trên.)
+Thân, khẩu, ý hành **có tổn hại** (*sabyābajjha*) → sanh vào thế giới có tổn hại → cảm thọ thuần khổ, như **chúng sanh địa ngục**. (Khung trích ở trên.)
 
 ### 2. Nghiệp trắng — quả báo trắng
 
-Thân, khẩu, ý hành **không có tổn hại** (*abyābajjha*) → sanh vào thế giới không có tổn hại → cảm thọ thuần lạc, ví dụ **Thiên Biến Tịnh** (*Subhakiṇhā*).
+Thân, khẩu, ý hành **không có tổn hại** (*abyābajjha*) → sanh vào thế giới không có tổn hại → cảm thọ thuần lạc, như **chư Thiên Biến Tịnh** (*Subhakiṇhā*).
 
 *(Lưu ý bản dịch: HT. Thích Minh Châu dịch thành "không không có tổn hại" — cụm "không không" xuất hiện nhiều lần, đây là lỗi lặp từ; Pāḷi là* abyābajjhaṁ *một lần, nghĩa "không tổn hại / không não hại". Khối trích giữ nguyên bản dịch.)*
 
@@ -148,7 +166,7 @@ Thân, khẩu, ý hành **không có tổn hại** (*abyābajjha*) → sanh vào
 
 ### 3. Nghiệp đen-trắng — quả báo đen-trắng
 
-Thân, khẩu, ý hành **cả hai** (có và không có tổn hại) → sanh vào thế giới cả hai → cảm thọ xen lẫn lạc-khổ, ví dụ **người, một số chư Thiên và một số chúng sanh đọa xứ**.
+Thân, khẩu, ý hành **cả có lẫn không có tổn hại** → sanh vào thế giới cả hai → cảm thọ lạc khổ xen lẫn, như **một số loài người, một số chư Thiên và một số chúng sanh trong đọa xứ**.
 
 <div class="kinh"><div class="kinh-head">Nghiệp đen-trắng - MN57 10</div><div class="kinh-body">
 <p class="pali">Katamañca, puṇṇa, kammaṁ kaṇhasukkaṁ kaṇhasukkavipākaṁ? Idha, puṇṇa, ekacco sabyābajjhampi abyābajjhampi kāyasaṅkhāraṁ abhisaṅkharoti, sabyābajjhampi abyābajjhampi vacīsaṅkhāraṁ abhisaṅkharoti, sabyābajjhampi abyābajjhampi manosaṅkhāraṁ abhisaṅkharoti. So sabyābajjhampi abyābajjhampi kāyasaṅkhāraṁ abhisaṅkharitvā, sabyābajjhampi abyābajjhampi vacīsaṅkhāraṁ abhisaṅkharitvā, sabyābajjhampi abyābajjhampi manosaṅkhāraṁ abhisaṅkharitvā sabyābajjhampi abyābajjhampi lokaṁ upapajjati. Tamenaṁ sabyābajjhampi abyābajjhampi lokaṁ upapannaṁ samānaṁ sabyābajjhāpi abyābajjhāpi phassā phusanti. So sabyābajjhehipi abyābajjhehipi phassehi phuṭṭho samāno sabyābajjhampi abyābajjhampi vedanaṁ vedeti vokiṇṇasukhadukkhaṁ, seyyathāpi manussā ekacce ca devā ekacce ca vinipātikā. Iti kho, puṇṇa, bhūtā bhūtassa upapatti hoti; yaṁ karoti tena upapajjati. Upapannamenaṁ phassā phusanti. Evampāhaṁ, puṇṇa, ‘kammadāyādā sattā’ti vadāmi. Idaṁ vuccati, puṇṇa, kammaṁ kaṇhasukkaṁ kaṇhasukkavipākaṁ.</p>
@@ -158,7 +176,7 @@ Thân, khẩu, ý hành **cả hai** (có và không có tổn hại) → sanh v
 
 ### 4. Nghiệp không đen không trắng — đoạn tận nghiệp
 
-Loại thứ tư hoàn toàn khác về cấu trúc: không phải tạo hành mới, mà là **ý chí** (*cetanā*) đoạn trừ cả ba loại nghiệp trên, dẫn đến đoạn tận nghiệp.
+Loại thứ tư được định nghĩa khác hẳn: kinh không mô tả nó bằng thân-khẩu-ý hành có hay không tổn hại, cũng không nêu cõi tái sanh hay cảm thọ, mà nói đó là **ý chí** (*cetanā*) nhằm đoạn trừ nghiệp đen, nghiệp trắng và nghiệp đen-trắng — và nghiệp này đưa đến sự đoạn tận các nghiệp.
 
 <div class="kinh"><div class="kinh-head">Nghiệp không đen không trắng - MN57 11</div><div class="kinh-body">
 <p class="pali">Katamañca, puṇṇa, kammaṁ akaṇhaṁ asukkaṁ akaṇhaasukkavipākaṁ, kammakkhayāya saṁvattati? Tatra, puṇṇa, yamidaṁ kammaṁ kaṇhaṁ kaṇhavipākaṁ tassa pahānāya yā cetanā, yamidaṁ kammaṁ sukkaṁ sukkavipākaṁ tassa pahānāya yā cetanā, yamidaṁ kammaṁ kaṇhasukkaṁ kaṇhasukkavipākaṁ tassa pahānāya yā cetanā— idaṁ vuccati, puṇṇa, kammaṁ akaṇhaṁ asukkaṁ akaṇhaasukkavipākaṁ, kammakkhayāya saṁvattatīti. Imāni kho, puṇṇa, cattāri kammāni mayā sayaṁ abhiññā sacchikatvā paveditānī”ti.</p>
@@ -168,18 +186,19 @@ Loại thứ tư hoàn toàn khác về cấu trúc: không phải tạo hành m
 
 ### Bảng tổng hợp bốn loại nghiệp
 
-| # | Loại nghiệp | Pāḷi | Hành tạo | Cõi tái sinh | Cảm thọ | Ví dụ |
+| # | Loại nghiệp | Pāḷi | Hành tạo | Cõi tái sanh | Cảm thọ | Ví dụ |
 |---|---|---|---|---|---|---|
-| 1 | Đen → quả đen | *kaṇha kaṇhavipāka* | Thân/khẩu/ý **có tổn hại** | Thế giới tổn hại | Thuần khổ | Chúng sanh địa ngục |
-| 2 | Trắng → quả trắng | *sukka sukkavipāka* | Thân/khẩu/ý **không tổn hại** | Thế giới không tổn hại | Thuần lạc | Thiên Biến Tịnh (Subhakiṇhā) |
-| 3 | Đen-trắng → quả đen-trắng | *kaṇhasukka kaṇhasukkavipāka* | Thân/khẩu/ý **cả hai** | Thế giới cả hai | Xen lẫn lạc-khổ | Người, một số thiên, một số đọa xứ |
-| 4 | Không đen không trắng → đoạn tận | *akaṇha asukka kammakkhayāya* | Ý chí đoạn trừ 3 loại trên | — | — | (con đường giải thoát) |
+| 1 | Đen → quả đen | *kaṇha kaṇhavipāka* | Thân/khẩu/ý **có tổn hại** | Thế giới có tổn hại | Thuần khổ | Chúng sanh địa ngục |
+| 2 | Trắng → quả trắng | *sukka sukkavipāka* | Thân/khẩu/ý **không tổn hại** | Thế giới không tổn hại | Thuần lạc | Chư Thiên Biến Tịnh (Subhakiṇhā) |
+| 3 | Đen-trắng → quả đen-trắng | *kaṇhasukka kaṇhasukkavipāka* | Thân/khẩu/ý **cả hai** | Thế giới cả hai | Lạc khổ xen lẫn | Một số loài người, một số chư Thiên, một số chúng sanh đọa xứ |
+| 4 | Không đen không trắng → quả không đen không trắng | *akaṇha asukka akaṇhaasukkavipāka* | Ý chí (*cetanā*) đoạn trừ ba loại trên | (kinh không nêu) | (kinh không nêu) | Đưa đến đoạn tận các nghiệp (*kammakkhayāya*) |
 
 ## Puṇṇa tán thán và quy y
 
 <div class="kinh"><div class="kinh-head">Puṇṇa tán thán - MN57 12</div><div class="kinh-body">
 <p class="pali">Evaṁ vutte, puṇṇo koliyaputto govatiko bhagavantaṁ etadavoca: “abhikkantaṁ, bhante, abhikkantaṁ, bhante. Seyyathāpi, bhante …pe… upāsakaṁ maṁ bhagavā dhāretu ajjatagge pāṇupetaṁ saraṇaṁ gatan”ti.</p>
-<p class="viet">Khi được nói vậy, Puñña Koliyaputta, hành trì hạnh con bò bạch Thế Tôn<br>SC 27 —Thật vi diệu thay, bạch Thế Tôn! Thật vi diệu thay, bạch Thế Tôn! Bạch Thế Tôn, như người dựng đứng lại những gì bị quăng ngã xuống, phơi bày ra những gì bị che kín, chỉ đường cho những người đi lạc hướng, đem đèn sáng vào trong bóng tối để những ai có mắt có thể thấy sắc. Cũng vậy, Chánh pháp đã được Thế Tôn dùng nhiều phương tiện trình bày giải thích. Con xin quy y Thế Tôn, quy y Pháp và quy y chúng Tỷ-kheo Tăng. Mong Thế Tôn nhận con làm cư sĩ, từ nay trở đi cho đến mạng chung, con trọn đời quy ngưỡng.</p>
+<p class="viet">Khi được nói vậy, Puñña Koliyaputta, hành trì hạnh con bò bạch Thế Tôn</p>
+<p class="viet">—Thật vi diệu thay, bạch Thế Tôn! Thật vi diệu thay, bạch Thế Tôn! Bạch Thế Tôn, như người dựng đứng lại những gì bị quăng ngã xuống, phơi bày ra những gì bị che kín, chỉ đường cho những người đi lạc hướng, đem đèn sáng vào trong bóng tối để những ai có mắt có thể thấy sắc. Cũng vậy, Chánh pháp đã được Thế Tôn dùng nhiều phương tiện trình bày giải thích. Con xin quy y Thế Tôn, quy y Pháp và quy y chúng Tỷ-kheo Tăng. Mong Thế Tôn nhận con làm cư sĩ, từ nay trở đi cho đến mạng chung, con trọn đời quy ngưỡng.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn57/pli/ms" target="_blank" rel="noopener">mn57:12.1–12.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn57/vi/minh_chau" target="_blank" rel="noopener">mn57/vi/minh_chau</a>)</span>
 </div></div>
 
@@ -189,21 +208,23 @@ Loại thứ tư hoàn toàn khác về cấu trúc: không phải tạo hành m
 
 <div class="kinh"><div class="kinh-head">Seniya tán thán và xin xuất gia - MN57 13</div><div class="kinh-body">
 <p class="pali">Acelo pana seniyo kukkuravatiko bhagavantaṁ etadavoca: “abhikkantaṁ, bhante, abhikkantaṁ, bhante. Seyyathāpi, bhante …pe… pakāsito. Esāhaṁ, bhante, bhagavantaṁ saraṇaṁ gacchāmi dhammañca bhikkhusaṅghañca. Labheyyāhaṁ, bhante, bhagavato santike pabbajjaṁ, labheyyaṁ upasampadan”ti.</p>
-<p class="viet">Còn lõa thể Seniya, hành trì hạnh con chó, bạch Thế Tôn<br>SC 29 —Thật vi diệu thay, bạch Thế Tôn! Thật vi diệu thay, bạch Thế Tôn! Bạch Thế Tôn, như người dựng đứng lại những gì bị quăng ngã xuống, phơi bày ra những gì bị che kín, chỉ đường cho những người đi lạc hướng, đem đèn sáng vào trong bóng tối để những ai có mắt có thể thấy sắc. Cũng vậy, Chánh pháp đã được Thế Tôn dùng nhiều phương tiện trình bày giải thích. Con xin quy y Thế Tôn, quy y Pháp và quy y chúng Tỷ-kheo Tăng. Mong Thế Tôn cho con được xuất gia với Thế Tôn, mong cho con thọ đại giới.</p>
+<p class="viet">Còn lõa thể Seniya, hành trì hạnh con chó, bạch Thế Tôn</p>
+<p class="viet">—Thật vi diệu thay, bạch Thế Tôn! Thật vi diệu thay, bạch Thế Tôn! Bạch Thế Tôn, như người dựng đứng lại những gì bị quăng ngã xuống, phơi bày ra những gì bị che kín, chỉ đường cho những người đi lạc hướng, đem đèn sáng vào trong bóng tối để những ai có mắt có thể thấy sắc. Cũng vậy, Chánh pháp đã được Thế Tôn dùng nhiều phương tiện trình bày giải thích. Con xin quy y Thế Tôn, quy y Pháp và quy y chúng Tỷ-kheo Tăng. Mong Thế Tôn cho con được xuất gia với Thế Tôn, mong cho con thọ đại giới.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn57/pli/ms" target="_blank" rel="noopener">mn57:13.1–13.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn57/vi/minh_chau" target="_blank" rel="noopener">mn57/vi/minh_chau</a>)</span>
 </div></div>
 
 ## Thời gian biệt trú — lòng tin mạnh mẽ
 
-Theo quy định, người từ ngoại đạo muốn gia nhập Tăng đoàn phải biệt trú bốn tháng. Nhưng Seniya thể hiện tín tâm đặc biệt: ông tự nguyện biệt trú **bốn năm** — gấp mười hai lần thông lệ.
+Phật nói: người trước kia là ngoại đạo muốn xuất gia, thọ đại giới trong Pháp và Luật này phải biệt trú **bốn tháng**; sau bốn tháng, nếu chư Tỳ-kheo hài lòng mới cho xuất gia, thọ giới. Seniya thưa: nếu vậy, con xin biệt trú **bốn năm** — gấp mười hai lần thời hạn ấy.
 
 <div class="kinh"><div class="kinh-head">Quy định biệt trú và Seniya tự nguyện bốn năm - MN57 14</div><div class="kinh-body">
 <p class="pali">“Yo kho, seniya, aññatitthiyapubbo imasmiṁ dhammavinaye ākaṅkhati pabbajjaṁ, ākaṅkhati upasampadaṁ so cattāro māse parivasati. Catunnaṁ māsānaṁ accayena āraddhacittā bhikkhū pabbājenti, upasampādenti bhikkhubhāvāya. Api ca mettha puggalavemattatā viditā”ti. “Sace, bhante, aññatitthiyapubbā imasmiṁ dhammavinaye ākaṅkhantā pabbajjaṁ ākaṅkhantā upasampadaṁ te cattāro māse parivasanti catunnaṁ māsānaṁ accayena āraddhacittā bhikkhū pabbājenti upasampādenti bhikkhubhāvāya, ahaṁ cattāri vassāni parivasissāmi catunnaṁ vassānaṁ accayena āraddhacittā bhikkhū pabbājentu, upasampādentu bhikkhubhāvāyā”ti.</p>
-<p class="viet">—Này Seniya, ai trước kia là ngoại đạo nay muốn xuất gia, muốn thọ đại giới trong Pháp và Luật này phải sống bốn tháng biệt trú. Sau khi sống bốn tháng biệt trú, chúng Tăng nếu đồng ý sẽ cho xuất gia, cho thọ đại giới để thành vị Tỷ-kheo.</p>
+<p class="viet">—Này Seniya, ai trước kia là ngoại đạo nay muốn xuất gia, muốn thọ đại giới trong Pháp và Luật này phải sống bốn tháng biệt trú. Sau khi sống bốn tháng biệt trú, chúng Tăng nếu đồng ý sẽ cho xuất gia, cho thọ đại giới để thành vị Tỷ-kheo. Nhưng Ta nhận thấy ở đây là tánh con người sai biệt nhau.</p>
+<p class="viet">—Bạch Thế Tôn, nếu những người xưa kia là ngoại đạo nay muốn xuất gia, muốn thọ đại giới trong pháp và luật này, phải sống bốn tháng biệt trú, sau khi sống bốn tháng biệt trú, chúng Tăng nếu đồng ý sẽ cho xuất gia, cho thọ đại giới, để thành vị Tỷ-kheo, thời con sẽ xin sống biệt trú bốn năm. Sau khi sống biệt trú bốn năm, nếu chư Tỷ-kheo đồng ý, mong chư Tỷ-kheo hãy xuất gia cho con, thọ đại giới cho con để thành vị Tỷ-kheo.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn57/pli/ms" target="_blank" rel="noopener">mn57:14.1–14.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn57/vi/minh_chau" target="_blank" rel="noopener">mn57/vi/minh_chau</a>)</span>
 </div></div>
 
-Câu "Ta nhận thấy ở đây là tánh con người sai biệt nhau" (*puggalavemattatā viditā*) gợi ý rằng không phải ai cũng cần đủ bốn tháng — Phật nhận ra sự khác nhau giữa từng người.
+Phật còn nói thêm: "Ta nhận thấy ở đây là tánh con người sai biệt nhau" (*api ca mettha puggalavemattatā viditā*) — kinh không giải thích thêm câu này (Chú giải **chưa đối chiếu**). Điều kinh kể ngay sau đó là Seniya **được xuất gia, được thọ đại giới với Thế Tôn** (mn57:15.1); kinh không kể ông có trải qua bốn năm biệt trú hay không.
 
 ## Kết kinh
 
@@ -215,11 +236,11 @@ Câu "Ta nhận thấy ở đây là tánh con người sai biệt nhau" (*pugga
 
 ## Giải thích
 
-Kinh MN57 nổi bật ở **cấu trúc đối xứng**: Puṇṇa lo cho Seniya, Seniya lo cho Puṇṇa — mỗi người lo cho người kia nhiều hơn cho chính mình. Điều này thể hiện tình bạn thật sự giữa hai khổ hạnh sĩ.
+Kinh MN57 có **cấu trúc đối xứng**: Puṇṇa hỏi về sanh thú của Seniya, Seniya hỏi về sanh thú của Puṇṇa; cả hai lần Phật đều từ chối rồi mới trả lời, và câu trả lời cho hai hạnh giống hệt nhau. Mỗi người nghe kết quả của **hạnh mình** thì khóc — và cả hai đều nói rõ: không phải vì lời Phật, mà vì mình đã chấp nhận và giữ hạnh ấy "trong một thời gian dài". Lời đáp của Phật cho thấy: hạnh bắt chước loài vật, dù thành tựu trọn vẹn, cũng chỉ đưa đến sanh làm loài vật ấy; không thành tựu thì địa ngục; còn giữ hạnh với mong cầu sanh thiên là tà kiến, đưa đến địa ngục hay bàng sanh.
 
-**Về bốn loại nghiệp**: Bài giảng không phủ nhận luật nhân quả — hành tốt vẫn đem lạc, hành xấu vẫn đem khổ. Nhưng con đường *vượt qua* nghiệp (loại thứ tư) mới là đích đến của phạm hạnh: ý chí đoạn trừ (*cetanā*) không tạo thêm nghiệp mới mà dẫn đến **đoạn tận** (*kammakkhaya*).
+**Về bốn loại nghiệp**: Thay vì bàn tiếp về hai hạnh, Phật trình bày nghiệp theo tính chất của hành động: thân, khẩu, ý hành có tổn hại thì sanh vào thế giới có tổn hại, cảm thọ khổ; không tổn hại thì sanh vào thế giới không tổn hại, cảm thọ lạc; xen lẫn thì quả cũng xen lẫn — "chúng sanh là thừa tự nghiệp" (*kammadāyādā sattā*). Loại thứ tư là ý chí (*cetanā*) đoạn trừ cả ba loại kia, đưa đến **đoạn tận nghiệp** (*kammakkhayāya saṁvattati*).
 
-**Kết quả bất ngờ**: Seniya — bắt đầu với hạnh cực đoan nhất (lõa thể, ăn đồ quăng xuống đất, ngồi như chó) — là người đạt được mục tiêu cao nhất (A-la-hán). Điều này nhấn mạnh: không phải hình thức bên ngoài mà **ý chí nội tâm** mới quyết định con đường giải thoát.
+**Kết cục**: Puṇṇa quy y làm cư sĩ trọn đời. Seniya xin xuất gia, sẵn sàng biệt trú bốn năm; sau khi thọ giới, ông sống một mình, an tịnh, không phóng dật, nhiệt tâm, tinh cần, và không bao lâu chứng A-la-hán — người từng giữ hạnh con chó trở thành một vị A-la-hán.
 
 **Về Chú giải**: Corpus Chú giải của site hiện chỉ có từ MN1–MN50, **chưa đối chiếu** Chú giải cho MN57.
 
@@ -227,9 +248,9 @@ Kinh MN57 nổi bật ở **cấu trúc đối xứng**: Puṇṇa lo cho Seniya
 
 Tra cứu [SuttaCentral parallels/mn57](https://suttacentral.net/api/parallels/mn57) cho thấy hai bản song song:
 
-1. **AN 4.233 (Vitthārasutta)** — Pāḷi, song song đầy đủ. **Chưa đối chiếu** nội dung chi tiết.
+1. **AN 4.233 (Vitthārasutta, "Giảng rộng")** — Pāḷi, Tăng Chi Bộ. Kinh này Phật nói với chư Tỳ-kheo về cùng bốn loại nghiệp (đen, trắng, đen-trắng, không đen không trắng) với lời định nghĩa như MN57. **Chưa đối chiếu** từng câu.
 
-2. **T1536.5 (<span class="han">四法品</span>)** — Hán văn, song song đầy đủ theo SuttaCentral. **Chưa đối chiếu** nội dung. T1536 = *分別業報略集* (Fēnbié Yèbào Lüèjí, "Tập ngắn về nghiệp báo phân biệt") — không phải kinh Āgama (T26/Trung A-hàm) mà là văn bản tổng hợp độc lập. Ngoài kho corpus cusiminhvan.
+2. **T1536.5 (<span class="han">四法品</span>)** — Hán văn: phẩm Bốn pháp trong <span class="han">阿毘達磨集異門足論</span> (*Saṅgītiparyāya*, luận A-tỳ-đạt-ma của Thuyết Nhất Thiết Hữu bộ, Đại Chánh tạng q.26; SuttaCentral ghi T xxvi 391b11–411c11). Đây là luận, không phải kinh A-hàm; SuttaCentral xếp là song song đầy đủ (full). **Chưa đối chiếu** nội dung. Ngoài kho corpus cusiminhvan.
 
 **Không có bài Trung A-hàm (MA/T26) tương đương** cho MN57.
 
@@ -239,13 +260,13 @@ Tra cứu [SuttaCentral parallels/mn57](https://suttacentral.net/api/parallels/m
 - **Địa danh:** [Haliddavasana](/tra-cuu/haliddavasana/)
 - **Giáo lý:** [Nghiệp (kamma)](/tra-cuu/nghiep/) · [A-la-hán](/tra-cuu/a-la-han/) · [Tăng-già](/tra-cuu/tang-gia/)
 
-<!-- coverage: §1=Bối cảnh (mở đầu + hai khổ hạnh sĩ đến), §2=Khuôn chung §1 (Puṇṇa hỏi + Phật trả lời hạnh chó) + Seniya khóc, §3=Khuôn chung hạnh con chó (trích), §4=Seniya lo cho Puṇṇa + hỏi 3 lần, §5=Khuôn chung hạnh con bò (trích đủ), §6=Puṇṇa khóc + thỉnh cầu + Phật chấp thuận, §7=Bốn loại nghiệp (giới thiệu + khuôn), §8=Nghiệp đen (khuôn chung), §9=Nghiệp trắng, §10=Nghiệp đen-trắng, §11=Nghiệp không đen không trắng, §12=Puṇṇa tán thán quy y, §13=Seniya xin xuất gia, §14=Biệt trú 4 tháng/4 năm, §15=Kết kinh (Seniya A-la-hán) -->
-<!-- da-soat: HAN-KHONG-SPAN=chữ Hán 四法品 trong T1536.5 nằm trong link markdown (không thể bọc span trong link text Astro, chữ Hán chỉ dùng để tham chiếu tên văn bản); ANH-SO-DO=bài MN57 không có danh sách lớn hay khuôn lặp đủ phức tạp để cần sơ đồ riêng (Bảng tổng hợp trong bài đã đủ); §2.12=đã kể "Phật từ chối 2 lần (Alaṁ tiṭṭhataṁ)" ở đoạn "### 1. Hạnh con chó" phần tự sự; §2.14=đã kể "Phật chấp thuận trả lời (api ca tyāhaṁ byākarissāmi)" ở khối Khuôn chung; §4.11=đã kể "Seniya hỏi lần hai (pe)" ở tự sự phần ### 1; §12.3=pe (viết tắt ảnh dụ trong Pāḷi, bản Việt SC27 khai triển đủ ở khối Puṇṇa quy y); ANH-SO-DO=sơ đồ sẽ thêm sau khi có ảnh -->
+<!-- coverage: §1=Bối cảnh (mở đầu), §2=Hai khổ hạnh sĩ đến + Câu hỏi của Puṇṇa + Khuôn chung (2.12-2.14), §3=Khuôn chung hạnh con chó (trích), §4=Seniya khóc + Seniya hỏi về Puṇṇa + Kết quả hạnh con bò (4.16-4.18), §5=Kết quả hạnh con bò (trích đủ), §6=Puṇṇa khóc + thỉnh cầu + Phật chấp thuận, §7=Bốn loại nghiệp (giới thiệu), §8=Nghiệp đen (khuôn chung), §9=Nghiệp trắng, §10=Nghiệp đen-trắng, §11=Nghiệp không đen không trắng, §12=Puṇṇa tán thán quy y, §13=Seniya xin xuất gia, §14=Biệt trú 4 tháng/4 năm, §15=Kết kinh (Seniya A-la-hán) -->
+<!-- da-soat: ANH-SO-DO=bài MN57 không có danh sách lớn hay khuôn lặp đủ phức tạp để cần sơ đồ riêng (hai Bảng tổng hợp trong bài đã đủ); §2.7-11=lần hỏi 2-3 của Puṇṇa lặp nguyên câu hỏi 2.3-2.5, đã kể ở tự sự "### 1. Hạnh con chó"; §4.10-15=Phật từ chối + Seniya hỏi lần 2-3 lặp câu hỏi 4.7-4.9, đã kể ở tự sự "### 2. Hạnh con bò"; §12.3=pe (viết tắt ảnh dụ trong Pāḷi, bản Việt SC27 khai triển đủ ở khối Puṇṇa quy y) -->
 
 ## Nguồn tham khảo
 - Nguyên văn Pāḷi: [MN 57 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn57/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn57/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn57/en/sujato)
 - Bản song song Pāḷi: [AN 4.233 (Vitthārasutta) — SuttaCentral](https://suttacentral.net/an4.233/pli/ms) (**chưa đối chiếu**)
-- Bản song song Hán: [T1536.5 — SuttaCentral (<span class="han">四法品</span>)](https://suttacentral.net/t1536.5) (**chưa đối chiếu**, ngoài kho corpus)
+- Bản song song Hán: [T1536.5 — SuttaCentral](https://suttacentral.net/t1536.5) (<span class="han">四法品</span>, **chưa đối chiếu**, ngoài kho corpus)
 - Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài này **không** trích nội dung Chú giải (corpus mn-atthakatha chỉ có đến MN50)
