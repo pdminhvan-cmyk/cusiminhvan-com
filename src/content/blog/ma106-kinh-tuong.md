@@ -2,7 +2,7 @@
 title: "MA106 - Kinh Tưởng (Trung A-hàm 106, tương đương MN1)"
 description: "Bản Hán tương đương MN1: ai tưởng \"đất là thần ngã\" thì không biết đất; ai biết \"đất không phải thần ngã\" thì biết rõ đất, đến cả cái Tất cả."
 pubDate: 2026-10-15T09:30:00-05:00
-updatedDate: 2026-10-17T15:00:00+07:00
+updatedDate: 2026-10-17T14:09:00+07:00
 category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma106", "kinh tưởng", "thần ngã", "vô ngã", "hán tạng", "mūlapariyāya"]

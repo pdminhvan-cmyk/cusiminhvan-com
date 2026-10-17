@@ -2,7 +2,7 @@
 title: "MN136 - Đại Kinh Nghiệp Phân Biệt (Mahākammavibhaṅga Sutta)"
 description: "Vì sao người làm ác lại sinh thiên, người làm thiện lại đọa? Đức Phật dạy: nghiệp quả tinh tế hơn điều mắt thấy, đừng vội quy một trường hợp thành luật chung."
 pubDate: 2026-10-15T09:37:12.054Z
-updatedDate: 2026-10-17T15:00:00+07:00
+updatedDate: 2026-10-17T14:09:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn136", "nghiệp", "mahakammavibhanga", "nghiệp phân biệt", "tái sinh", "nghiệp phân biệt lớn"]

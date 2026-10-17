@@ -2,7 +2,7 @@
 title: "Ý nghĩa của sự thành lập Tăng đoàn xưa và nay: Tăng đoàn đã đóng góp gì cho xã hội?"
 description: "Chỉ vài tháng sau đêm thành đạo, Đức Phật đã có Tăng đoàn 60 vị A-la-hán. Tăng-già ra đời để làm gì, và đã đóng góp gì cho xã hội xưa và nay?"
 pubDate: 2026-10-15T23:30:00-05:00
-updatedDate: 2026-10-17T15:30:00+07:00
+updatedDate: 2026-10-17T14:09:00+07:00
 category: "kien-thuc-bo-tro"
 subcategory: "khai-luan-phat-hoc"
 tags: ["khái luận phật học", "tăng đoàn", "tăng-già", "tam bảo", "lục hòa", "ni đoàn", "phước điền", "hoằng pháp", "sn4.5", "mn48", "cư sĩ"]

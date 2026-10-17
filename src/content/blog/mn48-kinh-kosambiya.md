@@ -2,7 +2,7 @@
 title: "MN48 — Kinh Kosambiya (Kosambiya Sutta)"
 description: "Tăng chúng Kosambī đả thương nhau bằng \"binh khí miệng lưỡi\". Đức Phật dạy sáu pháp hòa hợp, rồi nêu bảy trí tự kiểm của vị đã chứng quả Dự lưu."
 pubDate: 2026-10-16T06:30:00-05:00
-updatedDate: 2026-10-17T14:30:00+07:00
+updatedDate: 2026-10-17T14:09:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn48", "kosambiya", "hòa hợp", "tăng đoàn", "sáu pháp khả niệm", "lục hòa", "chánh kiến", "dự lưu"]

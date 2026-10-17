@@ -2,7 +2,7 @@
 title: "MN128 — Kinh Tùy Phiền Não (Upakkilesa Sutta)"
 description: "Tăng chúng Kosambī cãi vã, Phật can ba lần không được; đến chỗ ba vị sống hòa hợp, Ngài kể mười một tùy phiền não từng làm tắt ánh sáng thiền của chính mình."
 pubDate: 2026-10-16T06:10:00-05:00
-updatedDate: 2026-10-17T15:30:00+07:00
+updatedDate: 2026-10-17T14:09:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn128", "tùy phiền não", "upakkilesa", "hòa hợp", "thiền định", "hào quang"]

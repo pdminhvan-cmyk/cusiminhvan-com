@@ -2,7 +2,7 @@
 title: "MA185 — Kinh Ngưu Giác Sa-la Lâm (Trung A-hàm 185, tương đương MN31)"
 description: "Ba Tôn giả khiêng nước không nói một lời, năm ngày mới họp một lần, bỏ tâm mình theo tâm bạn — bản Hán của Rừng Sừng Bò, thêm tâm từ bi biến khắp."
 pubDate: 2026-10-15T13:41:00.000Z
-updatedDate: 2026-10-17T15:30:00+07:00
+updatedDate: 2026-10-17T14:09:00+07:00
 category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma185", "ngưu giác sa-la lâm", "hòa hợp", "hán tạng", "a-na-luật-đà", "từ bi"]
