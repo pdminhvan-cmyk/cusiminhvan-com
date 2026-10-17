@@ -32,6 +32,8 @@ Chú giải còn kể nguồn gốc vụ tranh chấp (tr. 909-910): hai vị T�
 
 *Lưu ý: hai đoạn trên là lời Chú giải, không phải lời kinh. Chính tạng MN48 chỉ ghi các Tỷ-kheo gây gổ, cãi vã, tranh luận, không nói nguyên nhân.*
 
+![Minh hoạ: Đức Phật tại tu viện Ghositārāma ở Kosambī, chư Tăng ngồi nghe; xa xa bên giếng nước hai nhóm Tỷ-kheo đang tranh cãi](/images/posts/mn48-canh-kosambi.webp)
+
 ## Tranh cãi ở Kosambī
 
 <div class="kinh"><div class="kinh-head">Tăng chúng Kosambī bất hòa - MN48 2</div><div class="kinh-body">
@@ -87,13 +89,13 @@ Bản Việt dịch *moghapurisa* là "kẻ mê mờ"; nghĩa đen là "người
 
 Sau lời quở, Đức Phật không giảng thêm về lỗi mà chỉ cách sống chung. *Sāraṇīya* nghĩa là "đáng được ghi nhớ" — Chú giải (tr. 911): những pháp mà dù thời gian trôi qua cũng không nên quên; ai làm tròn các pháp ấy thì được các vị đồng phạm hạnh thương (*piyakaraṇa*) và kính (*garukaraṇa*).
 
-## Khuôn chung của sáu pháp
-
-Mỗi pháp được nêu theo cùng một khuôn:
+**Khuôn chung của sáu pháp.** Mỗi pháp được nêu theo cùng một khuôn:
 
 1. "Lại nữa, này các Tỷ-kheo, Tỷ-kheo …" — nêu **nội dung riêng** của pháp (từ thân hành; từ khẩu hành; từ ý hành; chia sẻ lợi dưỡng; đồng giới; đồng kiến);
 2. phần lớn kèm cụm "**cả trước mặt lẫn sau lưng**" (*āvi ceva raho ca*) — nghĩa là không có hai bộ mặt;
 3. câu điệp: "Pháp này cần phải ghi nhớ, tạo thành **tương ái**, tạo thành **tương kính**, đưa đến **hòa đồng**, đưa đến **không tranh luận**, **hòa hợp**, **nhất trí**" — sáu kết quả lặp nguyên văn sau mỗi pháp.
+
+### 1. Thân hành từ (*mettaṁ kāyakammaṁ*)
 
 Khuôn ấy, trích nguyên một lần với lời mở và pháp thứ nhất:
 
@@ -106,9 +108,7 @@ Khuôn ấy, trích nguyên một lần với lời mở và pháp thứ nhất:
 
 Bản Việt ở câu mở dịch "đưa đến vô tranh luận", các câu điệp sau dịch "đưa đến không tranh luận"; Pāḷi cùng một chữ *avivādāya*. Các mục dưới đây chỉ trích **phần riêng** của từng pháp; câu điệp đứng sau mỗi pháp y như khung trên.
 
-### 1. Thân hành từ (*mettaṁ kāyakammaṁ*)
-
-Đã trích ở khung trên. Chú giải (tr. 912) cho ví dụ: với Tỷ-kheo, thân hành từ là làm các phận sự đối với nhau bằng tâm từ; với cư sĩ, là đi đảnh lễ bảo tháp, cây Bồ-đề, thỉnh chư Tăng, ra đón khi chư Tăng vào làng khất thực, đỡ bát, trải chỗ ngồi. "Trước mặt" là như cùng may y, rửa chân, quạt hầu cho vị trưởng lão; "sau lưng" là như cất giữ cẩn thận đồ dùng mà vị khác để bừa, như đồ của chính mình.
+Chú giải về pháp thứ nhất: Chú giải (tr. 912) cho ví dụ: với Tỷ-kheo, thân hành từ là làm các phận sự đối với nhau bằng tâm từ; với cư sĩ, là đi đảnh lễ bảo tháp, cây Bồ-đề, thỉnh chư Tăng, ra đón khi chư Tăng vào làng khất thực, đỡ bát, trải chỗ ngồi. "Trước mặt" là như cùng may y, rửa chân, quạt hầu cho vị trưởng lão; "sau lưng" là như cất giữ cẩn thận đồ dùng mà vị khác để bừa, như đồ của chính mình.
 
 ### 2. Khẩu hành từ (*mettaṁ vacīkammaṁ*)
 
