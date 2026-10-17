@@ -2,7 +2,7 @@
 title: "MN48 — Kinh Kosambiya (Kosambiya Sutta)"
 description: "Tăng chúng Kosambī đả thương nhau bằng \"binh khí miệng lưỡi\". Đức Phật dạy sáu pháp hòa hợp, rồi nêu bảy trí tự kiểm của vị đã chứng quả Dự lưu."
 pubDate: 2026-10-16T06:30:00-05:00
-updatedDate: 2026-10-16T20:30:00+07:00
+updatedDate: 2026-10-17T13:30:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn48", "kosambiya", "hòa hợp", "tăng đoàn", "sáu pháp khả niệm", "lục hòa", "chánh kiến", "dự lưu"]
@@ -17,16 +17,24 @@ draft: false
 
 ## Bối cảnh
 
-Kinh được nói tại [Kosambī](/tra-cuu/kosambi/), trong tịnh xá Ghosita (Ghositārāma). Chú giải kể nguồn gốc vụ tranh chấp: hai vị Tỷ-kheo cùng ở một trú xứ — một vị thông Kinh, một vị thông Luật. Vị thông Kinh dùng nhà vệ sinh xong để lại chút nước trong ca. Vị thông Luật bảo đó là phạm lỗi, rồi lại nói nếu không cố ý thì không phạm; sau đó vị thông Luật lại nói với đệ tử rằng vị kia phạm lỗi mà không biết. Hai nhóm đệ tử đem lời nhau đi truyền, gọi nhau là "người nói dối", và từ chuyện nhỏ ấy cả [Tăng chúng](/tra-cuu/tang-gia/) Kosambī chia làm hai phe (theo Chú giải, Papañcasūdanī, tr. 910).
+Kinh được nói tại [Kosambī](/tra-cuu/kosambi/), trong tịnh xá Ghosita (Ghositārāma). Lời mở đầu của kinh chỉ có một câu nêu nơi chốn, rồi đi ngay vào chuyện Tăng chúng bất hòa (mục kế tiếp); kinh không kể nguyên nhân vụ tranh chấp.
+
+<div class="kinh"><div class="kinh-head">Mở đầu - MN48 1</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā kosambiyaṁ viharati ghositārāme.</p>
+<p class="viet">Một thời Thế Tôn ở Kosambi , tại tịnh xá Ghosita.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:1.1–1.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a>)</span>
+</div></div>
+
+Chú giải kể nguồn gốc vụ tranh chấp: hai vị Tỷ-kheo cùng ở một trú xứ — một vị thông Kinh, một vị thông Luật. Vị thông Kinh dùng nhà vệ sinh xong để lại chút nước trong ca. Vị thông Luật bảo đó là phạm lỗi, rồi lại nói nếu không cố ý thì không phạm; sau đó vị thông Luật lại nói với đệ tử rằng vị kia phạm lỗi mà không biết. Hai nhóm đệ tử đem lời nhau đi truyền, gọi nhau là "người nói dối", và từ chuyện nhỏ ấy cả [Tăng chúng](/tra-cuu/tang-gia/) Kosambī chia làm hai phe (theo Chú giải, Papañcasūdanī, tr. 910).
 
 *Lưu ý: đoạn trên là lời Chú giải, không phải lời kinh. Chánh tạng MN48 chỉ ghi các Tỷ-kheo gây gổ, cãi vã, tranh luận, không nói nguyên nhân.*
 
 ## Tranh cãi ở Kosambī
 
-<div class="kinh"><div class="kinh-head">Tăng chúng Kosambī bất hòa — MN48 §1–2</div><div class="kinh-body">
-<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā kosambiyaṁ viharati ghositārāme. Tena kho pana samayena kosambiyaṁ bhikkhū bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṁ mukhasattīhi vitudantā viharanti. Te na ceva aññamaññaṁ saññāpenti na ca saññattiṁ upenti, na ca aññamaññaṁ nijjhāpenti, na ca nijjhattiṁ upenti.</p>
-<p class="viet">Một thời Thế Tôn ở Kosambi , tại tịnh xá Ghosita. Lúc bấy giờ, các Tỷ-kheo ở Kosambi sống cạnh tranh, luận tranh, đấu tranh nhau, đả thương nhau bằng những binh khí miệng lưỡi. Họ không tự thông cảm nhau, không chấp nhận thông cảm; họ không tự hòa giải, không chấp nhận hòa giải.</p>
-<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:1.1–2.2</a> · Việt (HT. Thích Minh Châu): <a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a></span>
+<div class="kinh"><div class="kinh-head">Tăng chúng Kosambī bất hòa - MN48 2</div><div class="kinh-body">
+<p class="pali">Tena kho pana samayena kosambiyaṁ bhikkhū bhaṇḍanajātā kalahajātā vivādāpannā aññamaññaṁ mukhasattīhi vitudantā viharanti. Te na ceva aññamaññaṁ saññāpenti na ca saññattiṁ upenti, na ca aññamaññaṁ nijjhāpenti, na ca nijjhattiṁ upenti.</p>
+<p class="viet">Lúc bấy giờ, các Tỷ-kheo ở Kosambi sống cạnh tranh, luận tranh, đấu tranh nhau, đả thương nhau bằng những binh khí miệng lưỡi. Họ không tự thông cảm nhau, không chấp nhận thông cảm; họ không tự hòa giải, không chấp nhận hòa giải.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn48/pli/ms" target="_blank" rel="noopener">mn48:2.1–2.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn48/vi/minh_chau" target="_blank" rel="noopener">mn48/vi/minh_chau</a>)</span>
 </div></div>
 
 Kinh tả trận cãi vã bằng một chuỗi chữ dồn dập: *bhaṇḍana* (gây gổ), *kalaha* (cãi vã), *vivāda* (tranh luận), và hình ảnh *mukhasatti* — "giáo mác nơi miệng", tức lời nói làm tổn thương như vũ khí. Điểm nặng nhất là câu sau: họ **không thuyết phục được nhau và cũng không chịu để ai thuyết phục**, không làm nhau nguôi và cũng không chịu nguôi. Cuộc tranh cãi đã đóng kín mọi lối ra.
@@ -199,7 +207,7 @@ Các thuật ngữ liên quan: người chưa thấy Pháp là [phàm phu](/tra-
 - **Nhân vật / tập thể:** [Đức Phật](/tra-cuu/duc-phat/) · [Tăng-già](/tra-cuu/tang-gia/)
 - **Địa danh:** [Kosambī](/tra-cuu/kosambi/)
 
-<!-- coverage: §1-2=Bối cảnh + Tranh cãi ở Kosambī, §3-4=Tranh cãi ở Kosambī (báo tin, Phật cho gọi), §5=Do biết gì do thấy gì, §6=Sáu pháp khả niệm, §7=Chánh kiến là chóp mái, §8=Trí thứ nhất, §9=Trí thứ hai, §10=Trí thứ ba, §11=Trí thứ tư, §12=Trí thứ năm, §13=Trí thứ sáu, §14=Trí thứ bảy, §15=Bảy chi và quả Dự lưu -->
+<!-- coverage: §1=Bối cảnh (khối trích mở đầu), §2=Tranh cãi ở Kosambī, §3-4=Tranh cãi ở Kosambī (báo tin, Phật cho gọi), §5=Do biết gì do thấy gì, §6=Sáu pháp khả niệm, §7=Chánh kiến là chóp mái, §8=Trí thứ nhất, §9=Trí thứ hai, §10=Trí thứ ba, §11=Trí thứ tư, §12=Trí thứ năm, §13=Trí thứ sáu, §14=Trí thứ bảy, §15=Bảy chi và quả Dự lưu -->
 
 ## Nguồn tham khảo
 
