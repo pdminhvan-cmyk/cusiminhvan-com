@@ -3,6 +3,8 @@ term: "A-la-hán (arahant / khīṇāsava)"
 type: thuat-ngu
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "mn89-kinh-phap-trang-nghiem"
+    title: "MN89 — Kinh Pháp Trang Nghiêm"
   - slug: "khai-luan-y-nghia-tang-doan"
     title: "Ý nghĩa của sự thành lập Tăng đoàn xưa và nay"
   - slug: "ma106-kinh-tuong"

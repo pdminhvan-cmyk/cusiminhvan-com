@@ -3,6 +3,8 @@ term: "Tăng-già (Saṅgha) — Tăng đoàn"
 type: thuat-ngu
 summary: "Đoàn thể đệ tử xuất gia của Đức Phật, ngôi thứ ba trong Tam bảo; bản chất là thanh tịnh và hòa hợp."
 posts:
+  - slug: "mn89-kinh-phap-trang-nghiem"
+    title: "MN89 — Kinh Pháp Trang Nghiêm"
   - slug: "khai-luan-y-nghia-tang-doan"
     title: "Ý nghĩa của sự thành lập Tăng đoàn xưa và nay"
 related:
