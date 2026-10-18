@@ -3,6 +3,8 @@ term: "A-la-hán (arahant / khīṇāsava)"
 type: thuat-ngu
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "ma180-kinh-cu-dam-di-cu-dam-di-kinh"
+    title: "MA180 — Kinh Cù-đàm-di"
   - slug: "mn89-kinh-phap-trang-nghiem"
     title: "MN89 — Kinh Pháp Trang Nghiêm"
   - slug: "ma213-kinh-phap-trang-nghiem"
@@ -13,14 +15,12 @@ posts:
     title: "MA106 — Kinh Tưởng"
   - slug: "mn1-kinh-phap-mon-can-ban"
     title: "MN1 — Kinh Pháp Môn Căn Bản"
-  - slug: "mn147-tieu-kinh-giao-gioi-la-hau-la-cularahulovada"
-    title: "MN147 — Tiểu Kinh Giáo Giới La-hầu-la"
 related:
   - label: "MN1 — Pāḷi"
     url: "https://suttacentral.net/mn1/pli/ms"
   - label: "Digital Pāḷi Dictionary: arahant"
     url: "https://www.dpdict.net/"
-updated: 2026-10-18
+updated: 2026-10-15
 ---
 
 **Định nghĩa.** *Arahant* — "bậc xứng đáng", đã đoạn tận lậu hoặc (*khīṇāsava*), việc nên làm đã làm, không còn tái sinh.

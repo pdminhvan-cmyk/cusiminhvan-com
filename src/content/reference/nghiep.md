@@ -3,6 +3,8 @@ term: "Nghiệp (kamma)"
 type: thuat-ngu
 summary: "Hành động có chủ ý (thân–khẩu–ý) và năng lực tạo quả của nó; nền tảng MN135."
 posts:
+  - slug: "ma180-kinh-cu-dam-di-cu-dam-di-kinh"
+    title: "MA180 — Kinh Cù-đàm-di"
   - slug: "mn135-tieu-kinh-nghiep-phan-biet"
     title: "MN135 — Tiểu Kinh Nghiệp Phân Biệt"
   - slug: "ma170-kinh-anh-vu"

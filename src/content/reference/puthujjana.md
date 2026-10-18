@@ -3,6 +3,8 @@ term: "Phàm phu (puthujjana)"
 type: thuat-ngu
 summary: "Kẻ phàm phu chưa được nghe/hành pháp bậc Thánh; còn nghĩ tưởng và hoan hỷ với đối tượng."
 posts:
+  - slug: "mn142-kinh-phan-biet-cung-duong-dakkhinavibhanga"
+    title: "MN142 — Kinh Phân Biệt Cúng Dường"
   - slug: "ma106-kinh-tuong"
     title: "MA106 — Kinh Tưởng"
   - slug: "mn1-kinh-phap-mon-can-ban"
