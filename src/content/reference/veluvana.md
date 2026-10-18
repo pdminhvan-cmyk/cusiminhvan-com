@@ -3,6 +3,8 @@ term: "Veḷuvana (Trúc Lâm)"
 type: dia-danh
 summary: "Tịnh xá rừng tre ở Rājagaha — ngôi tịnh xá đầu tiên cúng dường Tăng đoàn."
 posts:
+  - slug: "ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh"
+    title: "MA28 - Kinh Giáo Hóa Bịnh"
   - slug: "mn136-dai-kinh-nghiep-phan-biet"
     title: "MN136 — Đại Kinh Nghiệp Phân Biệt"
   - slug: "ma171-dai-nghiep-phan-biet"

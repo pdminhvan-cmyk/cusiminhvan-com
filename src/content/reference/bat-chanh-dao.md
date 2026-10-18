@@ -3,6 +3,8 @@ term: "Bát Chánh Đạo"
 type: thuat-ngu
 summary: "Con đường tám nhánh dẫn đến giải thoát: chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định."
 posts:
+  - slug: "ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh"
+    title: "MA28 - Kinh Giáo Hóa Bịnh"
   - slug: "khai-luan-doi-la-kho"
     title: "“Đời là khổ” — Đạo Phật bi quan, yếm thế hay nhìn đời như thật?"
   - slug: "khai-luan-y-nghia-tang-doan"

@@ -3,16 +3,18 @@ term: "Kỳ-đà-lâm (Jetavana)"
 type: "dia-danh"
 summary: "Khu rừng của thái tử Jeta ở Sāvatthī, nơi ông Cấp Cô Độc (Anāthapiṇḍika) dựng tinh xá dâng Đức Phật; Hán tạng còn gọi là Thắng Lâm (勝林)."
 posts:
+  - slug: "ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh"
+    title: "MA28 - Kinh Giáo Hóa Bịnh"
+  - slug: "mn143-kinh-giao-gioi-cap-co-doc-anathapindikovada"
+    title: "MN143 - Kinh Giáo Giới Cấp Cô Độc"
   - slug: "mn135-tieu-kinh-nghiep-phan-biet"
     title: "MN135 - Tiểu Kinh Nghiệp Phân Biệt"
   - slug: "ma170-kinh-anh-vu"
     title: "MA170 - Kinh Anh Vũ"
-  - slug: "mn147-tieu-kinh-giao-gioi-la-hau-la-cularahulovada"
-    title: "MN147 — Tiểu Kinh Giáo Giới La-hầu-la"
 related:
   - label: "Sāvatthī (Xá-vệ)"
     url: "/tra-cuu/savatthi/"
-updated: 2026-10-18
+updated: 2026-10-17
 ---
 
 **Định nghĩa.** *Jetavana* — "rừng của Jeta" — là khu vườn rừng gần thành [Sāvatthī](/tra-cuu/savatthi/) thuộc thái tử Jeta. Trưởng giả Anāthapiṇḍika (Cấp Cô Độc) mua lại và dựng tinh xá dâng Đức Phật, nên câu mở đầu nhiều kinh ghi: "Thế Tôn ở Sāvatthī, Jetavana, tại tinh xá ông Anāthapiṇḍika" (*jetavane anāthapiṇḍikassa ārāme*). Bản Việt HT. Thích Minh Châu dịch là **Kỳ-đà-lâm**; tên quen gọi là **Kỳ Viên**.
