@@ -5,6 +5,7 @@
 import { execSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
+import os from 'node:os';
 const HERE = path.dirname(new URL(import.meta.url).pathname.replace(/^\//, ''));
 const ROOT = path.resolve(HERE, '..');
 const run = (c, o = {}) => execSync(c, { stdio: 'pipe', encoding: 'utf8', cwd: HERE, ...o }).trim();
@@ -14,6 +15,26 @@ const sh  = (c, o = {}) => { console.log('$ ' + c); return execSync(c, { stdio: 
 const envf = path.join(ROOT, '.env-autoblog');
 if (fs.existsSync(envf)) for (const l of fs.readFileSync(envf, 'utf8').split(/\r?\n/)) { const m = l.match(/^([A-Z0-9_]+)\s*=\s*(.*)$/); if (m) process.env[m[1]] = m[2].trim(); }
 if (!process.env.CLOUDFLARE_API_TOKEN) { console.error('THIEU CLOUDFLARE_API_TOKEN trong ../.env-autoblog'); process.exit(1); }
+
+// 0b) KHOA DEPLOY ../_deploy.lock — chi 1 tien trinh deploy tren may tai 1 thoi diem.
+//   - Co khoa cua nguoi khac -> dung (ma 5), KHONG tu xoa. Khoa ket (tien trinh da chet) -> xoa tay file khoa.
+//   - Tien trinh cha da giu khoa (vd cusi-admin) truyen CUSI_DEPLOY_LOCK_TOKEN = token trong file khoa -> duoc chay.
+//   - Khong co khoa -> tu tao, tu nha khi thoat.
+const LOCK = path.join(ROOT, '_deploy.lock');
+{
+  const heldTok = process.env.CUSI_DEPLOY_LOCK_TOKEN;
+  let cur = null; try { cur = JSON.parse(fs.readFileSync(LOCK, 'utf8')); } catch { cur = fs.existsSync(LOCK) ? {} : null; }
+  if (cur && !(heldTok && cur.token === heldTok)) {
+    console.error(`_deploy.lock DANG BI GIU boi ${cur.who || '?'} (job ${cur.job || '?'}, may ${cur.host || '?'}, pid ${cur.pid || '?'}, luc ${cur.at || '?'}). Cho xong roi chay lai. Neu tien trinh do da chet: xoa tay ${LOCK}`);
+    process.exit(5);
+  }
+  if (!cur) {
+    try { fs.writeFileSync(LOCK, JSON.stringify({ who: 'deploy-cusi', host: os.hostname(), pid: process.pid, at: new Date().toISOString() }, null, 2), { flag: 'wx' }); }
+    catch { console.error('_deploy.lock vua bi tien trinh khac tao - dung (ma 5).'); process.exit(5); }
+    process.on('exit', () => { try { const l = JSON.parse(fs.readFileSync(LOCK, 'utf8')); if (l.pid === process.pid && l.who === 'deploy-cusi') fs.rmSync(LOCK, { force: true }); } catch {} });
+    process.on('SIGINT', () => process.exit(130));
+  }
+}
 
 // auth git: fetch/pull tu URL co PAT (repo private), KHONG luu PAT vao .git/config, KHONG treo hoi mat khau
 const GH_USER = process.env.GITHUB_USER, GH_PAT = process.env.GITHUB_PAT;
@@ -28,7 +49,7 @@ if (process.argv.includes('--push')) {
   const dirty = run('git status --porcelain');
   if (dirty) {
     sh('git add -A');
-    try { sh('git -c user.email="bot@cusi" -c user.name="cusi-bot" commit -m "content: cap nhat truoc khi deploy"'); } catch {}
+    try { sh(`git -c user.email="bot@cusi" -c user.name="cusi-bot" commit -m "${(process.env.CUSI_DEPLOY_MSG || 'content: cap nhat truoc khi deploy').replace(/[^\w :().,-]/g, '')}"`); } catch {}
   }
   // dong bo bai cua may khac TRUOC khi push (bai khac file -> git tu gop)
   fetchOrigin();
