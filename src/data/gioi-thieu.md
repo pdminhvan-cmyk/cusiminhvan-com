@@ -16,7 +16,7 @@ Trang **cusiminhvan.com** là nơi con nhờ sự hỗ trợ của AI (trí tu�
 Mỗi bài viết, con yêu cầu AI cố gắng trích dẫn từ những nguồn tư liệu đáng tin cậy, được cộng đồng Phật tử và giới nghiên cứu khoa học tin tưởng. Chúng co cũng cố gắng tra cứu ba lớp văn bản song song:
 
 - **Tiếng Việt** 
-- **Chữ** <strong class="han">漢 (Hán)</strong>
+- **Chữ** <strong class="han">漢 </strong>**(Hán)**
 - <strong class="pali">Pāḷi</strong> 
 
 Các trích dẫn đều dẫn nguồn để người đọc tự đối chiếu. Phần diễn giải, biên soạn được tách riêng khỏi phần trích nguyên văn.
@@ -25,15 +25,11 @@ Các trích dẫn đều dẫn nguồn để người đọc tự đối chiếu
 
 Đây là trang học tập cá nhân, phi thương mại. Kiến thức còn nông cạn, một số nguồn dữ liệu vẫn chưa được kiểm chứng chính xác tuyệt đối. Do vậy, nếu có chỗ sai sót
 trong trích dẫn hoặc luận giải, kính mong quý vị hoan hỉ chỉ dạy để con chỉnh sửa.
-Liên hệ: [admin@cusiminhvan.com](mailto:admin@cusiminhvan.com).
 
-## Kết nối
+## Liên hệ kết nối
 
 - Facebook: <a href="https://www.facebook.com/cusiminhvan.facebook" target="_blank" rel="me noopener">facebook.com/cusiminhvan.facebook</a>
 - YouTube: <a href="https://youtube.com/@cusiminhvan" target="_blank" rel="me noopener">youtube.com/@cusiminhvan</a>
 - Email: [admin@cusiminhvan.com](mailto:admin@cusiminhvan.com)
 
-*Nguyện đem công đức này\n
-Hướng về khắp tất cả\n
-Đệ tử và chúng sinh\n
-Đều trọn thành Phật đạo.*
+*Nguyện đem công đức này hướng về khắp tất cả, đệ tử và chúng sinh đều trọn thành Phật đạo.*
