@@ -39,12 +39,14 @@ posts:
     title: "MN61 — Kinh Giáo Giới La-hầu-la ở Rừng Āmala"
   - slug: "ma14-kinh-la-hau-la-la-van-kinh"
     title: "MA14 — Kinh La-hầu-la"
+  - slug: "mn147-tieu-kinh-giao-gioi-la-hau-la-cularahulovada"
+    title: "MN147 — Tiểu Kinh Giáo Giới La-hầu-la"
 related:
   - label: "MN1 — Kinh Pháp Môn Căn Bản"
     url: "/blog/mn1-kinh-phap-mon-can-ban/"
   - label: "SuttaCentral"
     url: "https://suttacentral.net/"
-updated: 2026-10-17
+updated: 2026-10-18
 ---
 
 **Giới thiệu.** Siddhattha Gotama (Sanskrit *Siddhārtha Gautama*), sau khi giác ngộ được tôn xưng **Buddha** — bậc Chánh Đẳng Giác. Thường được gọi *Bhagavā* (Thế Tôn).

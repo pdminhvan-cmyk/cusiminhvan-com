@@ -9,10 +9,12 @@ posts:
     title: "MN135 — Tiểu Kinh Nghiệp Phân Biệt"
   - slug: "ma170-kinh-anh-vu"
     title: "MA170 — Kinh Anh Vũ"
+  - slug: "mn147-tieu-kinh-giao-gioi-la-hau-la-cularahulovada"
+    title: "MN147 — Tiểu Kinh Giáo Giới La-hầu-la"
 related:
   - label: "MN135 — Tiểu Kinh Nghiệp Phân Biệt"
     url: "/blog/mn135-tieu-kinh-nghiep-phan-biet/"
-updated: 2026-10-15
+updated: 2026-10-18
 ---
 
 **Giới thiệu.** *Sāvatthī* — kinh đô vương quốc **Kosala**, một trong những thành phố lớn nhất Ấn Độ thời Phật. Tại đây có **Kỳ Viên** (Jetavana), vườn do trưởng giả Cấp Cô Độc (Anāthapiṇḍika) cúng dường — nơi Đức Phật an cư nhiều mùa và thuyết rất nhiều kinh, gồm [MN135](/blog/mn135-tieu-kinh-nghiep-phan-biet).

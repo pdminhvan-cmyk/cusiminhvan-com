@@ -5,6 +5,8 @@ summary: "Năm nhóm làm nên con người theo cách phân tích của kinh: s
 posts:
   - slug: "mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada"
     title: "MN62 — Đại Kinh Giáo Giới La-hầu-la"
+  - slug: "mn147-tieu-kinh-giao-gioi-la-hau-la-cularahulovada"
+    title: "MN147 — Tiểu Kinh Giáo Giới La-hầu-la"
 related:
   - label: "MN62 — Đại Kinh Giáo Giới La-hầu-la"
     url: "/blog/mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada/"

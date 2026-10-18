@@ -5,6 +5,8 @@ summary: "Mọi sự vật, hiện tượng đều luôn biến đổi, không c
 posts:
   - slug: "khai-luan-doi-la-kho"
     title: "“Đời là khổ” — Đạo Phật bi quan, yếm thế hay nhìn đời như thật?"
+  - slug: "mn147-tieu-kinh-giao-gioi-la-hau-la-cularahulovada"
+    title: "MN147 — Tiểu Kinh Giáo Giới La-hầu-la"
 related: []
 ---
 

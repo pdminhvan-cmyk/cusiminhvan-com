@@ -5,6 +5,8 @@ summary: "Không có một cái \"tôi\" thường hằng, độc lập. Mọi t
 posts:
   - slug: "ma106-kinh-tuong"
     title: "MA106 — Kinh Tưởng"
+  - slug: "mn147-tieu-kinh-giao-gioi-la-hau-la-cularahulovada"
+    title: "MN147 — Tiểu Kinh Giáo Giới La-hầu-la"
 related: []
 ---
 

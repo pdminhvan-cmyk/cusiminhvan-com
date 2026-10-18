@@ -5,12 +5,14 @@ summary: "Sự bất toại nguyện, khổ đau vốn có trong đời sống d
 posts:
   - slug: "khai-luan-doi-la-kho"
     title: "“Đời là khổ” — Đạo Phật bi quan, yếm thế hay nhìn đời như thật?"
+  - slug: "mn147-tieu-kinh-giao-gioi-la-hau-la-cularahulovada"
+    title: "MN147 — Tiểu Kinh Giáo Giới La-hầu-la"
 related:
   - label: "Tứ Diệu Đế"
     url: "/tra-cuu/tu-dieu-de/"
   - label: "Vị ngọt – nguy hiểm – xuất ly"
     url: "/tra-cuu/assada-adinava-nissarana/"
-updated: 2026-10-15
+updated: 2026-10-18
 ---
 
 **Khổ** (Pāḷi: *dukkha*) là sự bất toại nguyện, khổ đau vốn có trong đời sống do tham ái và bám chấp; là Thánh đế thứ nhất trong [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/).
