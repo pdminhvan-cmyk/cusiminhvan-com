@@ -1,3 +1,6 @@
+// email, mạng xã hội, "cùng hệ thống": sửa trong src/data/footer.json (cusi-admin sửa file này)
+import footer from './data/footer.json';
+
 export const site = {
   name: 'Cư sĩ Minh Vân',
   domain: 'cusiminhvan.com',
@@ -5,17 +8,11 @@ export const site = {
   tagline: 'Ghi chép & luận giải Phật học',
   description:
     'Trang Phật học của Cư sĩ Minh Vân (Nguyễn Ngọc Vũ) — ghi chép, luận giải và trích dẫn kinh điển với nguyên văn tiếng Việt, chữ Hán và Pāḷi, đối chiếu nguồn SuttaCentral và bản dịch HT. Thích Minh Châu.',
-  email: 'admin@cusiminhvan.com',
+  email: footer.email,
   author: { name: 'Cư sĩ Minh Vân (Nguyễn Ngọc Vũ)' },
   // Mạng lưới site cùng chủ (cross-link rel=me)
-  network: [
-    { label: 'nguyenngocvu.com', url: 'https://nguyenngocvu.com' },
-    { label: 'khatsi.com', url: 'https://khatsi.com' },
-  ],
-  social: {
-    facebook: 'https://www.facebook.com/cusiminhvan.facebook',
-    youtube: 'https://youtube.com/@cusiminhvan',
-  },
+  network: footer.network,
+  social: footer.social,
 };
 
 // Danh mục bài viết / luận giải

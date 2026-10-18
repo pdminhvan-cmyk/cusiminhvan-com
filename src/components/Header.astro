@@ -1,13 +1,9 @@
 ---
 import { site } from '../config';
+// Menu đầu trang: sửa trong src/data/menu.json (cusi-admin sửa file này)
+import menu from '../data/menu.json';
 const path = Astro.url.pathname;
-const links = [
-  { href: '/', label: 'Trang chủ' },
-  { href: '/blog', label: 'Bài viết' },
-  { href: '/blog/category/kinh-dien', label: 'Tam Tạng Thánh Điển' },
-  { href: '/thuat-ngu', label: 'Tra cứu' },
-  { href: '/gioi-thieu', label: 'Giới thiệu' },
-];
+const links = menu.links;
 function isActive(href: string) {
   const cur = path.replace(/\/$/, '');
   const clean = href.replace(/\/$/, '');
@@ -24,7 +20,7 @@ function isActive(href: string) {
       {links.map((l) => (
         <a href={l.href} class={isActive(l.href) ? 'active' : ''}>{l.label}</a>
       ))}
-      <a href="/tim-kiem" class="nav-search" aria-label="Tìm kiếm">🔍 Tìm</a>
+      <a href={menu.search.href} class="nav-search" aria-label="Tìm kiếm">{menu.search.label}</a>
     </nav>
   </div>
 </header>

@@ -1,16 +1,18 @@
 ---
 import { site } from '../config';
+// Chân trang: sửa trong src/data/footer.json (cusi-admin sửa file này)
+import footer from '../data/footer.json';
 const year = new Date().getFullYear();
 ---
 <footer class="site-footer">
-  <img src="/footer-minhvan.webp" alt="Nguyễn Ngọc Vũ — Cư sĩ Minh Vân 明雲 (Pabhāmegha)" width="1280" height="470" loading="lazy" class="footer-banner" />
+  <img src={footer.banner.src} alt={footer.banner.alt} width="1280" height="470" loading="lazy" class="footer-banner" />
   <div class="social">
     <a href={site.social.facebook} target="_blank" rel="me noopener">Facebook</a>
     <a href={site.social.youtube} target="_blank" rel="me noopener">YouTube</a>
     <a href={`mailto:${site.email}`}>Email</a>
   </div>
   <div class="site-network">
-    <span>Cùng hệ thống:</span>
+    <span>{footer.networkTitle}</span>
     {site.network.map((n) => (
       <a href={n.url} target="_blank" rel="me noopener">{n.label}</a>
     ))}

@@ -1,0 +1,10 @@
+{
+  "links": [
+    { "href": "/", "label": "Trang chủ" },
+    { "href": "/blog", "label": "Bài viết" },
+    { "href": "/blog/category/kinh-dien", "label": "Tam Tạng Thánh Điển" },
+    { "href": "/thuat-ngu", "label": "Tra cứu" },
+    { "href": "/gioi-thieu", "label": "Giới thiệu" }
+  ],
+  "search": { "href": "/tim-kiem", "label": "🔍 Tìm" }
+}
