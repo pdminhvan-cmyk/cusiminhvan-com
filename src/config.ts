@@ -45,6 +45,7 @@ export const subcategories: Record<string, { slug: string; name: string; desc: s
     { slug: 'khai-luan-phat-hoc', name: 'Khái luận Phật học', desc: 'Những khái niệm và giáo lý nền tảng của Phật học, trình bày có hệ thống.' },
     { slug: 'tieng-han-co', name: 'Tiếng Hán cổ', desc: 'Tiếng Hán cổ (文言) để đọc kinh điển Hán tạng: chữ, ngữ pháp, thuật ngữ.' },
     { slug: 'tieng-pali', name: 'Tiếng Pāḷi', desc: 'Tiếng Pāḷi để đọc kinh điển Nam truyền: chữ viết, ngữ pháp, từ vựng.' },
+    { slug: 'lich-su-ton-giao-the-gioi', name: 'Lịch sử Tôn giáo Thế giới', desc: 'Nghiên cứu về các tôn giáo trên thế giới' },
   ],
 };
 
