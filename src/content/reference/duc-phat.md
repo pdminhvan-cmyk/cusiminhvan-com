@@ -37,6 +37,8 @@ posts:
     title: "MA72 — Đại Nghiệp Phân Biệt"
   - slug: "mn61-ambalatthikarahulovadasutta"
     title: "MN61 — Kinh Giáo Giới La-hầu-la ở Rừng Āmala"
+  - slug: "ma14-kinh-la-hau-la-la-van-kinh"
+    title: "MA14 — Kinh La-hầu-la"
 related:
   - label: "MN1 — Kinh Pháp Môn Căn Bản"
     url: "/blog/mn1-kinh-phap-mon-can-ban/"

@@ -9,6 +9,8 @@ posts:
     title: "MA171 — Phân Biệt Đại Nghiệp"
   - slug: "mn61-ambalatthikarahulovadasutta"
     title: "MN61 — Kinh Giáo Giới La-hầu-la ở Rừng Āmala"
+  - slug: "ma14-kinh-la-hau-la-la-van-kinh"
+    title: "MA14 — Kinh La-hầu-la"
 related:
   - label: "MN136 — Đại Kinh Nghiệp Phân Biệt"
     url: "/blog/mn136-dai-kinh-nghiep-phan-biet/"

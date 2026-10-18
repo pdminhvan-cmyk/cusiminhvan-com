@@ -5,6 +5,8 @@ summary: "Sự tỉnh giác, có mặt trọn vẹn với hiện tại một cá
 posts:
   - slug: "mn61-ambalatthikarahulovadasutta"
     title: "MN61 — Kinh Giáo Giới La-hầu-la ở Rừng Āmala"
+  - slug: "ma14-kinh-la-hau-la-la-van-kinh"
+    title: "MA14 — Kinh La-hầu-la"
 related: []
 ---
 

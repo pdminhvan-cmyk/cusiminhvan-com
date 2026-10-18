@@ -14,7 +14,7 @@ draft: false
 
 > **Tóm tắt nhanh:** Khi [Đức Phật](/tra-cuu/duc-phat/) trú ở Trúc Lâm ([Veḷuvana](/tra-cuu/veluvana/)) gần [Vương Xá](/tra-cuu/rajagaha/), Ngài đến chỗ Tôn giả [Rāhula](/tra-cuu/rahula/) (La-hầu-la) ở Ambalaṭṭhikā và dùng ngay chậu nước vừa rửa chân để dạy. Bốn động tác với chậu nước — chừa chút nước, đổ chút nước ấy đi, úp chậu xuống, lật ngửa chậu trống — cho thấy Sa-môn hạnh của người biết mà nói dối, không hổ thẹn, cũng ít ỏi, bị đổ bỏ, bị lật úp, trống rỗng như vậy. Ảnh dụ con voi chiến dám dùng cả cái vòi đi đến kết luận: ai cố ý nói dối mà không hổ thẹn thì không có điều ác nào không làm, nên phải học "dù nói đùa cũng không nói dối". Rồi lấy cái gương làm ví dụ, Ngài dạy phản tỉnh mỗi [nghiệp](/tra-cuu/nghiep/) thân, khẩu, ý ở ba thời — trước khi làm, đang làm, làm xong — tức **chín lần soát xét, mỗi lần hai nhánh**: có hại thì không làm, dừng lại, phát lộ hoặc hổ thẹn; không hại thì làm, làm tiếp, hoan hỷ. Kinh khép lại bằng lời dạy rằng Sa-môn, Bà-la-môn nào trong quá khứ, vị lai, hiện tại đã, sẽ, đang làm thanh tịnh ba nghiệp thì đều làm bằng cách phản tỉnh nhiều lần như vậy, và Rāhula hoan hỷ tín thọ.
 
-> 🔗 **Song tạng:** Bản **Hán tạng** tương đương — [MA14 - Kinh La-hầu-la (<span class="han">羅云經</span>), Trung A-hàm 14](https://cusiminhvan.com/blog/ma14/). Bản Hán có thêm hai nhóm kệ (sau ảnh dụ con voi và ở cuối kinh) và xét ý nghiệp theo quá khứ – vị lai – hiện tại thay vì trước khi làm – đang làm – làm xong.
+> 🔗 **Song tạng:** Bản **Hán tạng** tương đương — [MA14 - Kinh La-hầu-la (<span class="han">羅云經</span>), Trung A-hàm 14](/blog/ma14-kinh-la-hau-la-la-van-kinh/). Bản Hán có thêm hai nhóm kệ (sau ảnh dụ con voi và ở cuối kinh) và xét ý nghiệp theo quá khứ – vị lai – hiện tại thay vì trước khi làm – đang làm – làm xong.
 
 ## Bối cảnh
 
@@ -381,7 +381,7 @@ Phần cốt lõi — chậu nước, con voi, cái gương, phản tỉnh ba ng
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [mn61/vi/minh_chau — SuttaCentral](https://suttacentral.net/mn61/vi/minh_chau)
 - English — Bhikkhu Sujato, *Advice to Rāhula at Ambalaṭṭhika*: [mn61/en/sujato — SuttaCentral](https://suttacentral.net/mn61/en/sujato)
 - Danh mục kinh tương đương: [MN 61 — SuttaCentral](https://suttacentral.net/mn61) (API parallels, tra ngày 18/10/2026)
-- Hán tạng tương đương — Trung A-hàm 14, *Kinh La-hầu-la*: [ma14/lzh/taisho — SuttaCentral](https://suttacentral.net/ma14/lzh/taisho) · bản Việt HT. Tuệ Sỹ: [ma14/vi/tue_sy — SuttaCentral](https://suttacentral.net/ma14/vi/tue_sy) · bài trên site: [MA14 - Kinh La-hầu-la](https://cusiminhvan.com/blog/ma14/)
+- Hán tạng tương đương — Trung A-hàm 14, *Kinh La-hầu-la*: [ma14/lzh/taisho — SuttaCentral](https://suttacentral.net/ma14/lzh/taisho) · bản Việt HT. Tuệ Sỹ: [ma14/vi/tue_sy — SuttaCentral](https://suttacentral.net/ma14/vi/tue_sy) · bài trên site: [MA14 - Kinh La-hầu-la](/blog/ma14-kinh-la-hau-la-la-van-kinh/)
 - Chú giải Pāḷi: *Papañcasūdanī* (Majjhimanikāya-aṭṭhakathā), Ambalaṭṭhikarāhulovādasuttavaṇṇanā, Ps (PTS) III 124–129 (bản VRI Chaṭṭha Saṅgāyana).
 - Chú giải Trung Bộ Kinh, bản Thái-Việt (sudhamma.net), mục *Kinh số 61 – Giải thích Kinh Giáo giới Rāhula ở Ambalaṭṭhika*: [Chú giải Trung Bộ Kinh (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/chu-giai-trung-bo-kinh-chu-giai-thai-viet) — bản web không có số trang.
 - Chú Giải Trung Bộ Kinh, bản Việt (vietheravada.net): [chugiaitrungbokinh.pdf (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bản này chỉ gồm MN1–50, **không** có phần MN61; bài không trích từ bản này.
