@@ -8,6 +8,8 @@ summary: "Hòa thượng Thích Tuệ Sỹ (1943–2023) — nhà Phật học u
 posts:
   - slug: "mn89-kinh-phap-trang-nghiem"
     title: "MN89 — Kinh Pháp Trang Nghiêm"
+  - slug: "ma213-kinh-phap-trang-nghiem"
+    title: "MA213 — Kinh Pháp Trang Nghiêm"
   - slug: "ma170-kinh-anh-vu"
     title: "MA170 — Kinh Anh Vũ"
   - slug: "ma171-dai-nghiep-phan-biet"

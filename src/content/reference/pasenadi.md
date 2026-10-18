@@ -5,11 +5,13 @@ summary: "Vua nước Kosala, cư sĩ kính Phật; trong MN89 ông kể mười
 posts:
   - slug: "mn89-kinh-phap-trang-nghiem"
     title: "MN89 — Kinh Pháp Trang Nghiêm"
+  - slug: "ma213-kinh-phap-trang-nghiem"
+    title: "MA213 — Kinh Pháp Trang Nghiêm"
 related:
   - label: "MN89 — Kinh Pháp Trang Nghiêm"
     url: "/blog/mn89-kinh-phap-trang-nghiem/"
-  - label: "MA213 — Kinh Pháp Trang Nghiêm (Trung A-hàm, SuttaCentral)"
-    url: "https://suttacentral.net/ma213/vi/tue_sy"
+  - label: "MA213 — Kinh Pháp Trang Nghiêm (Trung A-hàm)"
+    url: "/blog/ma213-kinh-phap-trang-nghiem/"
 updated: 2026-10-18
 ---
 

@@ -5,6 +5,8 @@ summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri 
 posts:
   - slug: "mn89-kinh-phap-trang-nghiem"
     title: "MN89 — Kinh Pháp Trang Nghiêm"
+  - slug: "ma213-kinh-phap-trang-nghiem"
+    title: "MA213 — Kinh Pháp Trang Nghiêm"
   - slug: "khai-luan-y-nghia-tang-doan"
     title: "Ý nghĩa của sự thành lập Tăng đoàn xưa và nay"
   - slug: "ma106-kinh-tuong"

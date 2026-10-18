@@ -5,6 +5,8 @@ summary: "Đoàn thể đệ tử xuất gia của Đức Phật, ngôi thứ ba
 posts:
   - slug: "mn89-kinh-phap-trang-nghiem"
     title: "MN89 — Kinh Pháp Trang Nghiêm"
+  - slug: "ma213-kinh-phap-trang-nghiem"
+    title: "MA213 — Kinh Pháp Trang Nghiêm"
   - slug: "khai-luan-y-nghia-tang-doan"
     title: "Ý nghĩa của sự thành lập Tăng đoàn xưa và nay"
 related:

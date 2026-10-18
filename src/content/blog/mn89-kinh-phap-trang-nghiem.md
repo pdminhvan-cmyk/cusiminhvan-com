@@ -2,6 +2,7 @@
 title: "MN89 - Kinh Pháp Trang Nghiêm (Dhammacetiya Sutta)"
 description: "Vua Pasenadi tám mươi tuổi cúi hôn chân Phật rồi kể mười điều khiến ông tin. Vua đi rồi, Đức Phật dặn chư Tăng: hãy học thuộc những lời ấy."
 pubDate: 2026-10-18T15:00:00+07:00
+updatedDate: 2026-10-18T16:30:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn89", "pasenadi", "pháp trang nghiêm", "dhammacetiya", "niềm tin", "tam bảo", "tăng đoàn"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Đang dạo trong một khu vườn gần thị trấn Nagaraka, vua [Pasenadi](/tra-cuu/pasenadi/) nước Kosala thấy những gốc cây vắng lặng và chợt nhớ đến [Đức Phật](/tra-cuu/duc-phat/); ông đi ba do-tuần ngay trong buổi chiều để đến Medāḷupa, thị trấn của dòng họ Sakya, nơi Thế Tôn đang trú. Vào tịnh thất, vua cúi đầu hôn chân, xoa chân Phật và hai lần tự xưng tên. Được hỏi vì sao lại hạ mình tột bậc như vậy đối với "thân này", vua kể **mười điều** (cách đếm của Anālayo; kinh không tự đánh số): chín điều ông tận mắt thấy nơi chư tỳ-kheo, nơi những người đến chất vấn Phật và nơi hai vị quan của chính mình, mỗi điều khiến ông suy ra rằng Phật là bậc Chánh Đẳng Giác, Pháp được khéo giảng, [Tăng](/tra-cuu/tang-gia/) khéo hành trì; còn điều thứ mười — Phật và vua cùng dòng Sát-đế-lị, cùng người Kosala, cùng tám mươi tuổi — là lý do vua nên kính Phật tột bậc. Vua đi rồi, Thế Tôn gọi những lời ấy là "pháp trang nghiêm" (*dhammacetiya*, "tháp thờ Pháp") và dặn chư tỳ-kheo học, thông thuộc, thọ trì, vì chúng là căn bản của Phạm hạnh.
+
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA213 — Kinh Pháp Trang Nghiêm](/blog/ma213-kinh-phap-trang-nghiem/). Khác lớn nhất: bản Hán không có điều "hòa hợp như sữa với nước" mà có điều "tỳ-kheo hoàn tục cũng không nói xấu Phật, Pháp, Tăng", kể người trí đến vấn nạn theo bốn kết cục, và kết kinh có A-nan triệu tập chư Tăng.
 
 ## Bối cảnh
 
@@ -277,7 +280,7 @@ Về tên kinh: *cetiya* là tháp thờ, đền thờ, vật để tưởng ni�
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral (API parallels, tra ngày 18/10/2026), MN89 có các bản song song: Hán tạng **MA213** (<span class="han">法莊嚴</span>, T i 795b17), **EA38.10** (Tăng nhất A-hàm, T ii 724b28), **T1451.8** (Luật Căn bản Thuyết nhất thiết hữu bộ, Tạp sự, T xxiv 237a06–239b18), bản Tạng **D6** (*Vinaya-kṣudraka-vastu*, 'dul ba, tha 82a), và trong tạng Pāḷi **AN10.30** (*Dutiyakosalasutta*). Anālayo còn nêu vài mảnh văn bản Gāndhārī (Senior fragments 1+3) và nhận xét AN10.30 khác MN89 nhiều đến mức khó xem là ghi chép của cùng một sự kiện (vol. 1, p. 510, 519). Bài này chỉ đối chiếu chi tiết với **MA213**; EA38.10, T1451.8, D6, AN10.30 và các mảnh Gāndhārī **chưa đối chiếu** (các nhận xét về chúng dưới đây lấy từ Anālayo, thứ cấp).
+Theo danh mục tương đương của SuttaCentral (API parallels, tra ngày 18/10/2026), MN89 có các bản song song: Hán tạng **MA213** (<span class="han">法莊嚴</span>, T i 795b17), **EA38.10** (Tăng nhất A-hàm, T ii 724b28), **T1451.8** (Luật Căn bản Thuyết nhất thiết hữu bộ, Tạp sự, T xxiv 237a06–239b18), bản Tạng **D6** (*Vinaya-kṣudraka-vastu*, 'dul ba, tha 82a), và trong tạng Pāḷi **AN10.30** (*Dutiyakosalasutta*). Anālayo còn nêu vài mảnh văn bản Gāndhārī (Senior fragments 1+3) và nhận xét AN10.30 khác MN89 nhiều đến mức khó xem là ghi chép của cùng một sự kiện (vol. 1, p. 510, 519). Bài này chỉ đối chiếu chi tiết với **MA213** (xem bài song tạng [MA213 — Kinh Pháp Trang Nghiêm](/blog/ma213-kinh-phap-trang-nghiem/)); EA38.10, T1451.8, D6, AN10.30 và các mảnh Gāndhārī **chưa đối chiếu** (các nhận xét về chúng dưới đây lấy từ Anālayo, thứ cấp).
 
 <img src="/images/posts/mn89-doi-chieu-v1.webp" alt="So sánh MN89 và MA213: nơi chốn, khoảng cách, vật vua trao, cách đảnh lễ, công thức suy luận, các điều riêng của mỗi bản, phần kết có A-nan triệu tập chư Tăng" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
@@ -319,6 +322,7 @@ Phần cốt lõi giống nhau: một vị vua tám mươi tuổi, cởi bỏ d�
 - Bản Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [mn89/vi/minh_chau — SuttaCentral](https://suttacentral.net/mn89/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato, *Shrines to the Teaching*: [mn89/en/sujato — SuttaCentral](https://suttacentral.net/mn89/en/sujato)
 - Danh mục kinh tương đương: [MN 89 — SuttaCentral](https://suttacentral.net/mn89) (API parallels, tra ngày 18/10/2026)
+- Bài song tạng trên site: [MA213 — Kinh Pháp Trang Nghiêm (Trung A-hàm 213)](/blog/ma213-kinh-phap-trang-nghiem/)
 - Hán tạng tương đương — Trung A-hàm 213, *Kinh Pháp Trang Nghiêm*: [ma213/lzh/taisho — SuttaCentral](https://suttacentral.net/ma213/lzh/taisho) · bản Việt Tuệ Sỹ: [ma213/vi/tue_sy — SuttaCentral](https://suttacentral.net/ma213/vi/tue_sy)
 - Tuệ Sỹ (dịch, chú), *Kinh Trung A-hàm*, tập III, tr. 905 (chú thích 5), tr. 906 (chú thích 9), tr. 911 (chú thích 14).
 - Anālayo, *A Comparative Study of the Majjhima-nikāya*, vol. 1, p. 510–519 (Dharma Drum, 2011) — tham khảo đối chiếu.

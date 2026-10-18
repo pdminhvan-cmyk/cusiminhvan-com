@@ -5,6 +5,8 @@ summary: "Sống hòa hợp, hoan hỷ, không tranh cãi, 'như nước với s
 posts:
   - slug: "mn89-kinh-phap-trang-nghiem"
     title: "MN89 — Kinh Pháp Trang Nghiêm"
+  - slug: "ma213-kinh-phap-trang-nghiem"
+    title: "MA213 — Kinh Pháp Trang Nghiêm"
   - slug: "mn31-tieu-kinh-rung-sung-bo"
     title: "MN31 — Tiểu Kinh Rừng Sừng Bò"
   - slug: "ma185-kinh-nguu-giac-sa-la-lam"
