@@ -7,6 +7,8 @@ posts:
     title: "MN136 — Đại Kinh Nghiệp Phân Biệt"
   - slug: "ma171-dai-nghiep-phan-biet"
     title: "MA171 — Phân Biệt Đại Nghiệp"
+  - slug: "mn61-ambalatthikarahulovadasutta"
+    title: "MN61 — Kinh Giáo Giới La-hầu-la ở Rừng Āmala"
 related:
   - label: "MN136 — Đại Kinh Nghiệp Phân Biệt"
     url: "/blog/mn136-dai-kinh-nghiep-phan-biet/"

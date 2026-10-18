@@ -14,6 +14,8 @@ posts:
     title: "MA170 — Kinh Anh Vũ"
   - slug: "ma171-dai-nghiep-phan-biet"
     title: "MA171 — Phân Biệt Đại Nghiệp"
+  - slug: "mn61-ambalatthikarahulovadasutta"
+    title: "MN61 — Kinh Giáo Giới La-hầu-la ở Rừng Āmala"
 related:
   - label: "Trung A-hàm (Hán tạng)"
     url: "/blog/subcategory/trung-a-ham/"

@@ -20,6 +20,8 @@ posts:
     title: "MN136 — Đại Kinh Nghiệp Phân Biệt"
   - slug: "loi-day-co-dong-cua-chu-phat-dhp183"
     title: "Lời dạy cô đọng của chư Phật (Pháp Cú 183)"
+  - slug: "mn61-ambalatthikarahulovadasutta"
+    title: "MN61 — Kinh Giáo Giới La-hầu-la ở Rừng Āmala"
 related:
   - label: "Kinh Trung Bộ (Pāḷi tạng)"
     url: "/blog/subcategory/kinh-trung-bo/"

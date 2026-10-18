@@ -35,6 +35,8 @@ posts:
     title: "MN128 — Kinh Tùy Phiền Não"
   - slug: "ma72-dai-nghiep-phan-biet"
     title: "MA72 — Đại Nghiệp Phân Biệt"
+  - slug: "mn61-ambalatthikarahulovadasutta"
+    title: "MN61 — Kinh Giáo Giới La-hầu-la ở Rừng Āmala"
 related:
   - label: "MN1 — Kinh Pháp Môn Căn Bản"
     url: "/blog/mn1-kinh-phap-mon-can-ban/"
