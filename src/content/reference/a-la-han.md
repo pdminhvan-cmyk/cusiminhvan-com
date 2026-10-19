@@ -3,6 +3,8 @@ term: "A-la-hán (arahant / khīṇāsava)"
 type: thuat-ngu
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "mn117-dai-kinh-bon-muoi-mahacattarisaka"
+    title: "MN117 - Đại Kinh Bốn Mươi"
   - slug: "ma180-kinh-cu-dam-di-cu-dam-di-kinh"
     title: "MA180 — Kinh Cù-đàm-di"
   - slug: "mn89-kinh-phap-trang-nghiem"

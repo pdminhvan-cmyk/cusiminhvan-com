@@ -6,8 +6,8 @@ image: "/images/references/minh-chau-hero.jpg"
 aliases: ["Thích Minh Châu", "Minh Châu", "Đinh Văn Nam", "Tâm Trí", "Viên Dung"]
 summary: "Trưởng lão Hòa thượng Thích Minh Châu (1918–2012) — Phó Pháp chủ Hội đồng Chứng minh GHPGVN, người Việt Nam đầu tiên đỗ Tiến sĩ Phật học tại Ấn Độ, Viện trưởng sáng lập Viện Đại học Vạn Hạnh, dịch giả trọn bộ Kinh tạng Pāḷi (5 bộ Nikāya) sang tiếng Việt. Bản dịch Trung Bộ của ngài là nguồn tiếng Việt dùng cho các bài Pāḷi tạng trên cusiminhvan."
 posts:
-  - slug: "mn58-kinh-vuong-tu-vo-uy-abhayarajakumara"
-    title: "MN58 — Kinh Vương Tử Vô Úy (Abhayarājakumāra Sutta)"
+  - slug: "mn117-dai-kinh-bon-muoi-mahacattarisaka"
+    title: "MN117 - Đại Kinh Bốn Mươi"
   - slug: "mn143-kinh-giao-gioi-cap-co-doc-anathapindikovada"
     title: "MN143 - Kinh Giáo Giới Cấp Cô Độc"
   - slug: "mn89-kinh-phap-trang-nghiem"

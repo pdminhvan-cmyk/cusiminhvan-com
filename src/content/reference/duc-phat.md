@@ -3,8 +3,8 @@ term: "Đức Phật (Thế Tôn · Gotama)"
 type: nhan-vat
 summary: "Bậc Chánh Đẳng Giác, người thuyết MN1 tại Ukkaṭṭhā."
 posts:
-  - slug: "mn58-kinh-vuong-tu-vo-uy-abhayarajakumara"
-    title: "MN58 — Kinh Vương Tử Vô Úy (Abhayarājakumāra Sutta)"
+  - slug: "mn117-dai-kinh-bon-muoi-mahacattarisaka"
+    title: "MN117 - Đại Kinh Bốn Mươi"
   - slug: "ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh"
     title: "MA28 - Kinh Giáo Hóa Bịnh"
   - slug: "mn143-kinh-giao-gioi-cap-co-doc-anathapindikovada"
