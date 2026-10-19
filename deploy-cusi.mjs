@@ -41,7 +41,21 @@ const GH_USER = process.env.GITHUB_USER, GH_PAT = process.env.GITHUB_PAT;
 const GH_REPO = 'github.com/vuaivn/cusiminhvan-com.git';
 const GH_AUTH = (GH_USER && GH_PAT) ? `https://${GH_USER}:${GH_PAT}@${GH_REPO}` : `https://${GH_REPO}`;
 // che PAT khoi log (token van trong list rotate, nhung khong in ra)
-const shMasked = (c, label) => { console.log('$ ' + label); return execSync(c, { stdio: 'inherit', cwd: HERE }); };
+const maskTok = (x) => { let o = String(x ?? ''); for (const t of [GH_PAT, process.env.CLOUDFLARE_API_TOKEN]) if (t) o = o.split(t).join('***'); return o.replace(/(gh[pousr]_|github_pat_)[A-Za-z0-9_]+/g, '$1***').replace(/(https?:\/\/[^\s:@\/]+:)[^\s@\/]+@/g, '$1***@'); };
+// lenh mang (fetch/push) co token: thu lai toi da 3 lan (nghi 5s, 15s); loi KHONG in lenh/token
+const sleepSync = (ms) => Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
+const shMasked = (c, label) => {
+  for (let i = 1; ; i++) {
+    console.log('$ ' + label + (i > 1 ? ` (lan ${i})` : ''));
+    try { return execSync(c, { stdio: ['ignore', 'inherit', 'pipe'], cwd: HERE, encoding: 'utf8' }); }
+    catch (e) {
+      console.error(maskTok(e.stderr || '').trim() + `\n${label} LOI (exit ${e.status ?? '?'})`);
+      if (i >= 3) { const err = new Error(label + ' that bai sau 3 lan'); err.stack = err.message; throw err; }
+      sleepSync(i === 1 ? 5000 : 15000);
+    }
+  }
+};
+process.on('uncaughtException', (e) => { console.error(maskTok(e && (e.stack || e.message) || e)); process.exit(1); });
 const fetchOrigin = () => shMasked(`git fetch ${GH_AUTH} main:refs/remotes/origin/main`, 'git fetch origin main (auth)');
 
 // 1) --push: commit (neu co file sua) + dong bo + day MOI commit chua len GitHub
