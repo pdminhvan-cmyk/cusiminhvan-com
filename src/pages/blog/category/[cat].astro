@@ -12,7 +12,7 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
   .filter((p) => p.data.category === cat.slug)
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 ---
-<BaseLayout title={cat.name} description={cat.desc}>
+<BaseLayout title={cat.name} description={cat.desc} image={`/images/categories/${cat.slug}-hero.jpg`}>
   <section class="section container">
     <div class="section-head">
       <div class="eyebrow">Chủ đề</div>

@@ -12,7 +12,7 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
   .filter((p) => p.data.subcategory === sub.slug)
   .sort(bySuttaOrder);
 ---
-<BaseLayout title={sub.name} description={sub.desc}>
+<BaseLayout title={sub.name} description={sub.desc} image={`/images/categories/${sub.slug}-hero.jpg`}>
   <section class="section container">
     <div class="section-head">
       <div class="eyebrow">Tam Tạng Thánh Điển</div>
