@@ -1,7 +1,7 @@
 ---
 title: "MN0 - Giới thiệu tổng quan về Kinh Trung Bộ (Majjhima Nikāya)"
 description: "Một trăm năm mươi hai bài kinh, ba phần, mười lăm phẩm — và chín chủ đề dẫn người học từ đời sống hòa hợp đến buông cả Chánh pháp như chiếc bè."
-pubDate: 2026-10-19T15:30:00+07:00
+pubDate: 2026-10-19T14:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn0", "majjhima nikāya", "tổng quan", "nikāya", "phương pháp học kinh", "nghiệp", "hòa hợp", "xuất ly"]
