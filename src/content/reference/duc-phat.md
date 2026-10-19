@@ -3,6 +3,8 @@ term: "Đức Phật (Thế Tôn · Gotama)"
 type: nhan-vat
 summary: "Bậc Chánh Đẳng Giác, người thuyết MN1 tại Ukkaṭṭhā."
 posts:
+  - slug: "ma189-kinh-thanh-dao-thanh-dao-kinh"
+    title: "MA189 - Kinh Thánh Đạo"
   - slug: "mn117-dai-kinh-bon-muoi-mahacattarisaka"
     title: "MN117 - Đại Kinh Bốn Mươi"
   - slug: "ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh"

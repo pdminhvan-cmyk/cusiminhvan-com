@@ -3,6 +3,8 @@ term: "Bậc hữu học (sekha)"
 type: thuat-ngu
 summary: "Người còn đang tu học (từ Dự lưu đến trước A-la-hán), đang đoạn trừ nghĩ tưởng."
 posts:
+  - slug: "ma189-kinh-thanh-dao-thanh-dao-kinh"
+    title: "MA189 - Kinh Thánh Đạo"
   - slug: "mn117-dai-kinh-bon-muoi-mahacattarisaka"
     title: "MN117 - Đại Kinh Bốn Mươi"
   - slug: "ma106-kinh-tuong"
