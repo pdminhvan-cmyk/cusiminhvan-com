@@ -2,18 +2,16 @@
 title: "Giới thiệu"
 description: "Giới thiệu về Cư sĩ Minh Vân (Nguyễn Ngọc Vũ) và trang Phật học cusiminhvan.com."
 ---
-# Giới thiệu
-
-Nam Mô Bổn Sư Thích Ca Mâu Ni Phật.
+**Nam Mô Bổn Sư Thích Ca Mâu Ni Phật**
 
 Con là **Nguyễn Ngọc Vũ**, pháp danh **Minh Vân**
 (明雲 · <span class="pali">Pabhāmegha</span>). 
 
-Trang **cusiminhvan.com** là nơi con nhờ sự hỗ trợ của AI (trí tuệ nhân tạo) để ghi chép, luận giải và mở rộng thêm những gì được học trên lớp **Cử nhân Phật học Từ xa** thuộc **Học viện Phật giáo Việt Nam tại TP. Hồ Chí Minh**. — như một tài liệu mở, để tự ôn tập và để chia sẻ với những ai cùng quan tâm.
+Trang **cusiminhvan.com** là nơi con nhờ sự hỗ trợ của AI (trí tuệ nhân tạo) để ghi chép, luận giải và mở rộng thêm những gì được học trên lớp **Cử nhân Phật học Từ xa** thuộc **Học viện Phật giáo Việt Nam tại TP. Hồ Chí Minh** — như một tài liệu mở, để tự ôn tập và để chia sẻ với những ai cùng quan tâm.
 
 ## Cách trình bày nội dung
 
-Mỗi bài viết, con yêu cầu AI cố gắng trích dẫn từ những nguồn tư liệu đáng tin cậy, được cộng đồng Phật tử và giới nghiên cứu khoa học tin tưởng. Chúng co cũng cố gắng tra cứu ba lớp văn bản song song:
+Mỗi bài viết, con yêu cầu AI cố gắng trích dẫn từ những nguồn tư liệu đáng tin cậy, được cộng đồng Phật tử và giới nghiên cứu khoa học tin tưởng. Chúng con cũng cố gắng tra cứu ba lớp văn bản song song:
 
 - **Tiếng Việt** 
 - **Chữ** <strong class="han">漢 </strong>**(Hán)**
