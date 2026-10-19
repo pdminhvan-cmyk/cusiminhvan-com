@@ -3,6 +3,8 @@ term: "Như Lai (Tathāgata)"
 type: nhan-vat
 summary: "Danh hiệu Đức Phật tự xưng; trong MN1 là hạng thứ tư — đã liễu tri mọi pháp."
 posts:
+  - slug: "mn58-kinh-vuong-tu-vo-uy-abhayarajakumara"
+    title: "MN58 — Kinh Vương Tử Vô Úy (Abhayarājakumāra Sutta)"
   - slug: "ma180-kinh-cu-dam-di-cu-dam-di-kinh"
     title: "MA180 — Kinh Cù-đàm-di"
   - slug: "ma106-kinh-tuong"
