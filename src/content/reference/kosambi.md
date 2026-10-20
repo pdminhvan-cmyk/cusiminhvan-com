@@ -4,6 +4,8 @@ type: "dia-danh"
 aliases: ["Kosambi", "Kiều-thưởng-di", "Ghosita"]
 summary: "Kosambī — kinh đô nước Vaṃsa thời Đức Phật, nơi có tịnh xá Ghosita (Cù-sư-la). Nổi tiếng với vụ tranh cãi của chúng Tỳ-kheo khiến Đức Phật phải rời đi, mở đầu MN128."
 posts:
+  - slug: "mn115-kinh-da-gioi-bahudhatuka"
+    title: "MN115 - Kinh Đa Giới"
   - slug: "mn128-kinh-tuy-phien-nao"
     title: "MN128 — Kinh Tùy Phiền Não"
   - slug: "ma72-dai-nghiep-phan-biet"

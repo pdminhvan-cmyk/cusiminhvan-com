@@ -3,6 +3,8 @@ term: "Năm uẩn (sắc, thọ, tưởng, hành, thức)"
 type: thuat-ngu
 summary: "Năm nhóm làm nên con người theo cách phân tích của kinh: sắc, thọ, tưởng, hành, thức — tất cả đều được quán 'không phải của ta, không phải là ta, không phải tự ngã của ta'."
 posts:
+  - slug: "mn115-kinh-da-gioi-bahudhatuka"
+    title: "MN115 - Kinh Đa Giới"
   - slug: "mn143-kinh-giao-gioi-cap-co-doc-anathapindikovada"
     title: "MN143 - Kinh Giáo Giới Cấp Cô Độc"
   - slug: "mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada"

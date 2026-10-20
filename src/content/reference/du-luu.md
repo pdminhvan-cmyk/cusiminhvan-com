@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["Dự lưu", "Tu-đà-hoàn", "sotāpanna", "Nhập lưu"]
 summary: "Bậc Thánh thứ nhất trong bốn quả: người đã “vào dòng” Thánh đạo; Hán phiên âm Tu-đà-hoàn. Trong MA28, Xá-lợi-phất trấn an Cấp Cô Độc vì ông vốn đã chứng quả này."
 posts:
+  - slug: "mn115-kinh-da-gioi-bahudhatuka"
+    title: "MN115 - Kinh Đa Giới"
   - slug: "ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh"
     title: "MA28 - Kinh Giáo Hóa Bịnh"
 related:

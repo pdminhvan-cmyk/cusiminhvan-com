@@ -3,6 +3,8 @@ term: "A-la-hán (arahant / khīṇāsava)"
 type: thuat-ngu
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "mn115-kinh-da-gioi-bahudhatuka"
+    title: "MN115 - Kinh Đa Giới"
   - slug: "ma189-kinh-thanh-dao-thanh-dao-kinh"
     title: "MA189 - Kinh Thánh Đạo"
   - slug: "mn117-dai-kinh-bon-muoi-mahacattarisaka"

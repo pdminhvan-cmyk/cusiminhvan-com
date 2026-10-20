@@ -3,6 +3,8 @@ term: "Vô thường (anicca)"
 type: thuat-ngu
 summary: "Mọi sự vật, hiện tượng đều luôn biến đổi, không cố định. Một trong ba đặc tướng của vạn pháp."
 posts:
+  - slug: "mn115-kinh-da-gioi-bahudhatuka"
+    title: "MN115 - Kinh Đa Giới"
   - slug: "khai-luan-doi-la-kho"
     title: "“Đời là khổ” — Đạo Phật bi quan, yếm thế hay nhìn đời như thật?"
   - slug: "mn147-tieu-kinh-giao-gioi-la-hau-la-cularahulovada"

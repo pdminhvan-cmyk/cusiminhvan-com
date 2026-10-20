@@ -2,7 +2,9 @@
 term: "Duyên khởi"
 type: thuat-ngu
 summary: "Nguyên lý mọi sự vật phát sinh do các điều kiện (nhân duyên) tương tác; cái này có nên cái kia có."
-posts: []
+posts:
+  - slug: "mn115-kinh-da-gioi-bahudhatuka"
+    title: "MN115 - Kinh Đa Giới"
 related: []
 ---
 
