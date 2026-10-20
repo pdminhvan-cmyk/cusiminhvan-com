@@ -8,6 +8,8 @@ summary: "Hòa thượng Thích Tuệ Sỹ (1943–2023) — nhà Phật học u
 posts:
   - slug: "mn21-kinh-vi-du-cai-cua-kakacupama"
     title: "MN21 - Kinh Ví Dụ Cái Cưa"
+  - slug: "ma193-kinh-mau-le-pha-quan-na-mau-le-pha-quan-na-kinh"
+    title: "MA193 - Kinh Mâu-lê-phá-quần-na"
   - slug: "ma189-kinh-thanh-dao-thanh-dao-kinh"
     title: "MA189 - Kinh Thánh Đạo"
   - slug: "ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh"
@@ -31,7 +33,7 @@ related:
     url: "/blog/subcategory/trung-a-ham/"
   - label: "Hòa thượng Thích Minh Châu (dịch giả Pāḷi tạng)"
     url: "/tra-cuu/thich-minh-chau/"
-updated: 2026-10-15
+updated: 2026-10-20
 ---
 
 ![Hòa thượng Thích Tuệ Sỹ (1943–2023)](/images/references/tue-sy-hero.webp)

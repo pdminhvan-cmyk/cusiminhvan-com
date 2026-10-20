@@ -5,6 +5,8 @@ summary: "Khu rừng của thái tử Jeta ở Sāvatthī, nơi ông Cấp Cô �
 posts:
   - slug: "mn21-kinh-vi-du-cai-cua-kakacupama"
     title: "MN21 - Kinh Ví Dụ Cái Cưa"
+  - slug: "ma193-kinh-mau-le-pha-quan-na-mau-le-pha-quan-na-kinh"
+    title: "MA193 - Kinh Mâu-lê-phá-quần-na"
   - slug: "mn117-dai-kinh-bon-muoi-mahacattarisaka"
     title: "MN117 - Đại Kinh Bốn Mươi"
   - slug: "ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh"
@@ -18,7 +20,7 @@ posts:
 related:
   - label: "Sāvatthī (Xá-vệ)"
     url: "/tra-cuu/savatthi/"
-updated: 2026-10-17
+updated: 2026-10-20
 ---
 
 **Định nghĩa.** *Jetavana* — "rừng của Jeta" — là khu vườn rừng gần thành [Sāvatthī](/tra-cuu/savatthi/) thuộc thái tử Jeta. Trưởng giả Anāthapiṇḍika (Cấp Cô Độc) mua lại và dựng tinh xá dâng Đức Phật, nên câu mở đầu nhiều kinh ghi: "Thế Tôn ở Sāvatthī, Jetavana, tại tinh xá ông Anāthapiṇḍika" (*jetavane anāthapiṇḍikassa ārāme*). Bản Việt HT. Thích Minh Châu dịch là **Kỳ-đà-lâm**; tên quen gọi là **Kỳ Viên**.

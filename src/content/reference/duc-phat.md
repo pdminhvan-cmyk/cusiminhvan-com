@@ -5,6 +5,8 @@ summary: "Bậc Chánh Đẳng Giác, người thuyết MN1 tại Ukkaṭṭhā.
 posts:
   - slug: "mn21-kinh-vi-du-cai-cua-kakacupama"
     title: "MN21 - Kinh Ví Dụ Cái Cưa"
+  - slug: "ma193-kinh-mau-le-pha-quan-na-mau-le-pha-quan-na-kinh"
+    title: "MA193 - Kinh Mâu-lê-phá-quần-na"
   - slug: "ma189-kinh-thanh-dao-thanh-dao-kinh"
     title: "MA189 - Kinh Thánh Đạo"
   - slug: "mn117-dai-kinh-bon-muoi-mahacattarisaka"

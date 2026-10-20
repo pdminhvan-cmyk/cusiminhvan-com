@@ -6,6 +6,8 @@ summary: "Cư sĩ, đại thí chủ ở Sāvatthī, người dâng tinh xá K�
 posts:
   - slug: "mn21-kinh-vi-du-cai-cua-kakacupama"
     title: "MN21 - Kinh Ví Dụ Cái Cưa"
+  - slug: "ma193-kinh-mau-le-pha-quan-na-mau-le-pha-quan-na-kinh"
+    title: "MA193 - Kinh Mâu-lê-phá-quần-na"
   - slug: "mn117-dai-kinh-bon-muoi-mahacattarisaka"
     title: "MN117 - Đại Kinh Bốn Mươi"
   - slug: "ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh"
@@ -19,7 +21,7 @@ related:
     url: "/tra-cuu/ky-vien/"
   - label: "Tôn giả Sāriputta (Xá-lợi-phất)"
     url: "/tra-cuu/sariputta/"
-updated: 2026-10-19
+updated: 2026-10-20
 ---
 
 **Giới thiệu.** *Anāthapiṇḍika* — "người cho cơm (*piṇḍa*) kẻ không nơi nương tựa (*anātha*)"; Hán dịch <span class="han">給孤獨</span>, Việt đọc **Cấp Cô Độc**. Ông là một cư sĩ (*gahapati*) giàu có ở [Sāvatthī](/tra-cuu/savatthi/), người dâng tinh xá trong rừng [Jetavana](/tra-cuu/ky-vien/) — vì vậy câu mở đầu nhiều bài kinh ghi "Thế Tôn ở Sāvatthī, Jetavana, tại tinh xá ông Anāthapiṇḍika". Trong bản Hán Trung A-hàm 28, ông tự xưng tên là Tu-đạt-đa (<span class="han">須達哆</span>; Pāḷi *Sudatta*) và giải thích: vì thường cung cấp cho những người cô độc nên dân Xá-vệ gọi ông là Cấp Cô Độc.

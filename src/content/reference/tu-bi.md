@@ -5,6 +5,8 @@ summary: "Từ (mang lại an vui) và Bi (làm vơi khổ đau) cho chúng sinh
 posts:
   - slug: "mn21-kinh-vi-du-cai-cua-kakacupama"
     title: "MN21 - Kinh Ví Dụ Cái Cưa"
+  - slug: "ma193-kinh-mau-le-pha-quan-na-mau-le-pha-quan-na-kinh"
+    title: "MA193 - Kinh Mâu-lê-phá-quần-na"
   - slug: "ma170-kinh-anh-vu"
     title: "MA170 - Kinh Anh Vũ"
   - slug: "mn135-tieu-kinh-nghiep-phan-biet"
@@ -18,7 +20,7 @@ related:
     url: "/blog/mn31-tieu-kinh-rung-sung-bo/"
   - label: "MA185 — Kinh Ngưu Giác Sa-la Lâm"
     url: "/blog/ma185-kinh-nguu-giac-sa-la-lam/"
-updated: 2026-10-17
+updated: 2026-10-20
 ---
 
 **Định nghĩa.** *Từ* (Pāḷi *mettā*) là mong muốn mang lại an vui; *Bi* (*karuṇā*) là mong muốn làm vơi khổ đau cho chúng sinh. Cùng với *Hỷ* (*muditā*) và *Xả* (*upekkhā*) hợp thành **tứ vô lượng tâm**.
