@@ -30,12 +30,14 @@ posts:
     title: "MN61 — Kinh Giáo Giới La-hầu-la ở Rừng Āmala"
   - slug: "ma14-kinh-la-hau-la-la-van-kinh"
     title: "MA14 — Kinh La-hầu-la"
+  - slug: "mn41-kinh-saleyyaka-saleyyaka"
+    title: "MN41 - Kinh Sāleyyaka"
 related:
   - label: "Kinh Trung Bộ (Pāḷi tạng)"
     url: "/blog/subcategory/kinh-trung-bo/"
   - label: "Hòa thượng Thích Tuệ Sỹ (dịch giả Hán tạng)"
     url: "/tra-cuu/thich-tue-sy/"
-updated: 2026-10-15
+updated: 2026-10-20
 ---
 
 ![Trưởng lão Hòa thượng Thích Minh Châu (1918–2012)](/images/references/minh-chau-hero.jpg)

@@ -19,12 +19,14 @@ posts:
     title: "MA106 — Kinh Tưởng"
   - slug: "mn1-kinh-phap-mon-can-ban"
     title: "MN1 — Kinh Pháp Môn Căn Bản"
+  - slug: "mn41-kinh-saleyyaka-saleyyaka"
+    title: "MN41 - Kinh Sāleyyaka"
 related:
   - label: "MN1 — Pāḷi"
     url: "https://suttacentral.net/mn1/pli/ms"
   - label: "Digital Pāḷi Dictionary: arahant"
     url: "https://www.dpdict.net/"
-updated: 2026-10-15
+updated: 2026-10-20
 ---
 
 **Định nghĩa.** *Arahant* — "bậc xứng đáng", đã đoạn tận lậu hoặc (*khīṇāsava*), việc nên làm đã làm, không còn tái sinh.

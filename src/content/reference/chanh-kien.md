@@ -8,6 +8,8 @@ posts:
     title: "MA189 - Kinh Thánh Đạo"
   - slug: "mn117-dai-kinh-bon-muoi-mahacattarisaka"
     title: "MN117 - Đại Kinh Bốn Mươi"
+  - slug: "mn41-kinh-saleyyaka-saleyyaka"
+    title: "MN41 - Kinh Sāleyyaka"
 related:
   - label: "MA189 - Kinh Thánh Đạo"
     url: "/blog/ma189-kinh-thanh-dao-thanh-dao-kinh/"
@@ -17,7 +19,7 @@ related:
     url: "https://suttacentral.net/mn117/pli/ms"
   - label: "MN 9 — Kinh Chánh Tri Kiến (SuttaCentral)"
     url: "https://suttacentral.net/mn9/vi/minh_chau"
-updated: 2026-10-19
+updated: 2026-10-20
 ---
 
 **Định nghĩa.** *Sammādiṭṭhi* — "cái thấy đúng", chi thứ nhất của [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/). Đối lại là tà kiến (*micchādiṭṭhi*).

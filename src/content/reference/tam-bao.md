@@ -19,12 +19,14 @@ posts:
     title: "MN135 - Tiểu Kinh Nghiệp Phân Biệt"
   - slug: "khai-luan-y-nghia-tang-doan"
     title: "Ý nghĩa của sự thành lập Tăng đoàn xưa và nay"
+  - slug: "mn41-kinh-saleyyaka-saleyyaka"
+    title: "MN41 - Kinh Sāleyyaka"
 related:
   - label: "SN 11.3 — Kinh Ngọn cờ (niệm Phật, Pháp, Tăng)"
     url: "https://suttacentral.net/sn11.3/vi/minh_chau"
   - label: "Ý nghĩa thành lập Tăng đoàn xưa và nay"
     url: "/blog/khai-luan-y-nghia-tang-doan/"
-updated: 2026-10-17
+updated: 2026-10-20
 ---
 
 **Định nghĩa.** *Tiratana* — ba ngôi báu: [Đức Phật](/tra-cuu/duc-phat/) (Phật bảo), giáo pháp (Pháp bảo) và [Tăng-già](/tra-cuu/tang-gia/) (Tăng bảo). Quy y Tam bảo là bước đầu tiên làm Phật tử.

@@ -17,6 +17,8 @@ posts:
     title: "MN61 — Kinh Giáo Giới La-hầu-la ở Rừng Āmala"
   - slug: "ma14-kinh-la-hau-la-la-van-kinh"
     title: "MA14 — Kinh La-hầu-la"
+  - slug: "mn41-kinh-saleyyaka-saleyyaka"
+    title: "MN41 - Kinh Sāleyyaka"
 related:
   - label: "MN135 — Tiểu Kinh Nghiệp Phân Biệt"
     url: "/blog/mn135-tieu-kinh-nghiep-phan-biet/"
@@ -24,7 +26,7 @@ related:
     url: "https://suttacentral.net/an6.63/en/sujato"
   - label: "Digital Pāḷi Dictionary: kamma"
     url: "https://www.dpdict.net/"
-updated: 2026-10-15
+updated: 2026-10-20
 ---
 
 **Định nghĩa.** *Kamma* nghĩa đen là "hành động". Đức Phật định nghĩa cốt lõi là **sự cố ý** (*cetanā*): "Này các Tỷ-kheo, Ta nói ý muốn (tư/cetanā) là nghiệp" (AN 6.63). Nghiệp biểu hiện qua **ba cửa**: thân, khẩu, ý.

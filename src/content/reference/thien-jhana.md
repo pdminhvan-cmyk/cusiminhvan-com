@@ -15,12 +15,14 @@ posts:
     title: "MN31 — Tiểu Kinh Rừng Sừng Bò"
   - slug: "ma185-kinh-nguu-giac-sa-la-lam"
     title: "MA185 — Kinh Ngưu Giác Sa-la Lâm"
+  - slug: "mn41-kinh-saleyyaka-saleyyaka"
+    title: "MN41 - Kinh Sāleyyaka"
 related:
   - label: "MN31 — Tiểu Kinh Rừng Sừng Bò"
     url: "/blog/mn31-tieu-kinh-rung-sung-bo/"
   - label: "MA185 — Kinh Ngưu Giác Sa-la Lâm"
     url: "/blog/ma185-kinh-nguu-giac-sa-la-lam/"
-updated: 2026-10-15
+updated: 2026-10-20
 ---
 
 **Định nghĩa.** *Jhāna* — trạng thái tâm định tĩnh sâu. Thiền thứ nhất: ly dục, ly bất thiện pháp, có tầm có tứ, hỷ lạc do ly dục sanh; các tầng sau lần lượt lắng tầm tứ, ly hỷ, đến xả niệm thanh tịnh.

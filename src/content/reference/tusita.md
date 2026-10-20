@@ -6,10 +6,12 @@ summary: "Một cõi trời thuộc Dục giới; nơi ông Cấp Cô Độc tá
 posts:
   - slug: "mn143-kinh-giao-gioi-cap-co-doc-anathapindikovada"
     title: "MN143 - Kinh Giáo Giới Cấp Cô Độc"
+  - slug: "mn41-kinh-saleyyaka-saleyyaka"
+    title: "MN41 - Kinh Sāleyyaka"
 related:
   - label: "Anāthapiṇḍika (Cấp Cô Độc)"
     url: "/tra-cuu/anathapindika/"
-updated: 2026-10-19
+updated: 2026-10-20
 ---
 
 **Định nghĩa.** *Tusita* — tên một cõi trời trong sáu cõi trời Dục giới (*kāmāvacara*); Hán phiên âm <span class="han">兜率天</span>, Việt đọc **Đâu-suất thiên**. Bhikkhu Sujato dịch tên cõi này là "the host of joyful gods" (chư thiên hoan hỷ).
