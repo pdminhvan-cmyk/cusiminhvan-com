@@ -3,6 +3,8 @@ term: "Sāvatthī (Xá-vệ)"
 type: dia-danh
 summary: "Kinh đô nước Kosala; nơi có Kỳ Viên tịnh xá, bối cảnh nhiều bài kinh."
 posts:
+  - slug: "ma109-kinh-tu-quan-tam-tu-quan-tam-kinh"
+    title: "MA109 - Kinh Tự Quán Tâm"
   - slug: "mn114-kinh-nen-hanh-tri-khong-nen-hanh-tri-sevitabbasevitabba"
     title: "MN114 - Kinh Nên Hành Trì, Không Nên Hành Trì"
   - slug: "mn21-kinh-vi-du-cai-cua-kakacupama"
@@ -24,7 +26,7 @@ posts:
 related:
   - label: "MN135 — Tiểu Kinh Nghiệp Phân Biệt"
     url: "/blog/mn135-tieu-kinh-nghiep-phan-biet/"
-updated: 2026-10-20
+updated: 2026-10-21
 ---
 
 **Giới thiệu.** *Sāvatthī* — kinh đô vương quốc **Kosala**, một trong những thành phố lớn nhất Ấn Độ thời Phật. Tại đây có **Kỳ Viên** (Jetavana), vườn do trưởng giả Cấp Cô Độc (Anāthapiṇḍika) cúng dường — nơi Đức Phật an cư nhiều mùa và thuyết rất nhiều kinh, gồm [MN135](/blog/mn135-tieu-kinh-nghiep-phan-biet).

@@ -3,6 +3,8 @@ term: "Đức Phật (Thế Tôn · Gotama)"
 type: nhan-vat
 summary: "Bậc Chánh Đẳng Giác, người thuyết MN1 tại Ukkaṭṭhā."
 posts:
+  - slug: "ma109-kinh-tu-quan-tam-tu-quan-tam-kinh"
+    title: "MA109 - Kinh Tự Quán Tâm"
   - slug: "mn114-kinh-nen-hanh-tri-khong-nen-hanh-tri-sevitabbasevitabba"
     title: "MN114 - Kinh Nên Hành Trì, Không Nên Hành Trì"
   - slug: "mn95-kinh-canki-canki"
@@ -62,7 +64,7 @@ related:
     url: "/blog/mn1-kinh-phap-mon-can-ban/"
   - label: "SuttaCentral"
     url: "https://suttacentral.net/"
-updated: 2026-10-20
+updated: 2026-10-21
 ---
 
 **Giới thiệu.** Siddhattha Gotama (Sanskrit *Siddhārtha Gautama*), sau khi giác ngộ được tôn xưng **Buddha** — bậc Chánh Đẳng Giác. Thường được gọi *Bhagavā* (Thế Tôn).

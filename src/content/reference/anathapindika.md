@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Cấp Cô Độc", "Anāthapiṇḍika", "Sudatta", "Tu-đạt-đa"]
 summary: "Cư sĩ, đại thí chủ ở Sāvatthī, người dâng tinh xá Kỳ-đà-lâm (Jetavana); lúc lâm chung được Tôn giả Sāriputta giảng pháp không chấp thủ (MN143); bản Hán MA28 kể ông nghe mười lời “chớ sợ” rồi khỏi bệnh."
 posts:
+  - slug: "ma109-kinh-tu-quan-tam-tu-quan-tam-kinh"
+    title: "MA109 - Kinh Tự Quán Tâm"
   - slug: "mn114-kinh-nen-hanh-tri-khong-nen-hanh-tri-sevitabbasevitabba"
     title: "MN114 - Kinh Nên Hành Trì, Không Nên Hành Trì"
   - slug: "mn21-kinh-vi-du-cai-cua-kakacupama"
@@ -23,7 +25,7 @@ related:
     url: "/tra-cuu/ky-vien/"
   - label: "Tôn giả Sāriputta (Xá-lợi-phất)"
     url: "/tra-cuu/sariputta/"
-updated: 2026-10-20
+updated: 2026-10-21
 ---
 
 **Giới thiệu.** *Anāthapiṇḍika* — "người cho cơm (*piṇḍa*) kẻ không nơi nương tựa (*anātha*)"; Hán dịch <span class="han">給孤獨</span>, Việt đọc **Cấp Cô Độc**. Ông là một cư sĩ (*gahapati*) giàu có ở [Sāvatthī](/tra-cuu/savatthi/), người dâng tinh xá trong rừng [Jetavana](/tra-cuu/ky-vien/) — vì vậy câu mở đầu nhiều bài kinh ghi "Thế Tôn ở Sāvatthī, Jetavana, tại tinh xá ông Anāthapiṇḍika". Trong bản Hán Trung A-hàm 28, ông tự xưng tên là Tu-đạt-đa (<span class="han">須達哆</span>; Pāḷi *Sudatta*) và giải thích: vì thường cung cấp cho những người cô độc nên dân Xá-vệ gọi ông là Cấp Cô Độc.

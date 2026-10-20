@@ -3,6 +3,8 @@ term: "Chánh niệm (sati)"
 type: thuat-ngu
 summary: "Sự tỉnh giác, có mặt trọn vẹn với hiện tại một cách không phán xét."
 posts:
+  - slug: "ma109-kinh-tu-quan-tam-tu-quan-tam-kinh"
+    title: "MA109 - Kinh Tự Quán Tâm"
   - slug: "ma189-kinh-thanh-dao-thanh-dao-kinh"
     title: "MA189 - Kinh Thánh Đạo"
   - slug: "mn117-dai-kinh-bon-muoi-mahacattarisaka"

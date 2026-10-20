@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["Nên hành trì, không nên hành trì", "sevitabba", "asevitabba", "Sevitabbāsevitabba", "nên thân cận, không nên thân cận"]
 summary: "Thước đo Đức Phật dạy trong MN114: điều gì khi theo mà các pháp bất thiện tăng, thiện giảm thì không nên theo; điều gì khi theo mà bất thiện giảm, thiện tăng thì nên theo."
 posts:
+  - slug: "ma109-kinh-tu-quan-tam-tu-quan-tam-kinh"
+    title: "MA109 - Kinh Tự Quán Tâm"
   - slug: "mn114-kinh-nen-hanh-tri-khong-nen-hanh-tri-sevitabbasevitabba"
     title: "MN114 - Kinh Nên Hành Trì, Không Nên Hành Trì"
 related:
@@ -13,7 +15,7 @@ related:
     url: "https://suttacentral.net/mn114/pli/ms"
   - label: "AN 9.6 — Sevanāsutta (SuttaCentral)"
     url: "https://suttacentral.net/an9.6/en/sujato"
-updated: 2026-10-20
+updated: 2026-10-21
 ---
 
 **Định nghĩa.** *Sevitabba* là thể "cần được…" của động từ *sevati* — làm theo, dùng, lui tới, thân cận; *asevitabba* là phủ định: "không nên theo, không nên dùng, không nên thân cận". Cặp chữ này đặt tên cho [MN114](/blog/mn114-kinh-nen-hanh-tri-khong-nen-hanh-tri-sevitabbasevitabba/) (*Sevitabbāsevitabbasutta*), bản Việt HT. Thích Minh Châu dịch nhất quán là "nên hành trì – không nên hành trì"; Bhikkhu Sujato dịch *should / should not be cultivated*.
