@@ -3,6 +3,8 @@ term: "Từ bi"
 type: thuat-ngu
 summary: "Từ (mang lại an vui) và Bi (làm vơi khổ đau) cho chúng sinh — phẩm chất cốt lõi của người tu."
 posts:
+  - slug: "mn21-kinh-vi-du-cai-cua-kakacupama"
+    title: "MN21 - Kinh Ví Dụ Cái Cưa"
   - slug: "ma170-kinh-anh-vu"
     title: "MA170 - Kinh Anh Vũ"
   - slug: "mn135-tieu-kinh-nghiep-phan-biet"

@@ -3,6 +3,8 @@ term: "Kỳ-đà-lâm (Jetavana)"
 type: "dia-danh"
 summary: "Khu rừng của thái tử Jeta ở Sāvatthī, nơi ông Cấp Cô Độc (Anāthapiṇḍika) dựng tinh xá dâng Đức Phật; Hán tạng còn gọi là Thắng Lâm (勝林)."
 posts:
+  - slug: "mn21-kinh-vi-du-cai-cua-kakacupama"
+    title: "MN21 - Kinh Ví Dụ Cái Cưa"
   - slug: "mn117-dai-kinh-bon-muoi-mahacattarisaka"
     title: "MN117 - Đại Kinh Bốn Mươi"
   - slug: "ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh"
