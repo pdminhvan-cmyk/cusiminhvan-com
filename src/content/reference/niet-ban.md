@@ -3,6 +3,8 @@ term: "Niết-bàn (nibbāna)"
 type: thuat-ngu
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
+  - slug: "mn95-kinh-canki-canki"
+    title: "MN95 - Kinh Cankì"
   - slug: "khai-luan-doi-la-kho"
     title: "“Đời là khổ” — Đạo Phật bi quan, yếm thế hay nhìn đời như thật?"
   - slug: "khai-luan-xuat-gia-den-thanh-dao"
@@ -14,7 +16,7 @@ related:
     url: "https://suttacentral.net/mn1/pli/ms"
   - label: "Digital Pāḷi Dictionary: nibbāna"
     url: "https://www.dpdict.net/"
-updated: 2026-10-15
+updated: 2026-10-20
 ---
 
 **Định nghĩa.** *Nibbāna* — nghĩa đen "dập tắt" (ngọn lửa tham–sân–si); sự giải thoát tối hậu, vô vi.

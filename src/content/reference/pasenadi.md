@@ -3,6 +3,8 @@ term: "Vua Pasenadi (Ba-tư-nặc)"
 type: nhan-vat
 summary: "Vua nước Kosala, cư sĩ kính Phật; trong MN89 ông kể mười điều khiến mình tin Tam Bảo, được Đức Phật gọi là 'pháp trang nghiêm'."
 posts:
+  - slug: "mn95-kinh-canki-canki"
+    title: "MN95 - Kinh Cankì"
   - slug: "mn89-kinh-phap-trang-nghiem"
     title: "MN89 — Kinh Pháp Trang Nghiêm"
   - slug: "ma213-kinh-phap-trang-nghiem"
@@ -12,7 +14,7 @@ related:
     url: "/blog/mn89-kinh-phap-trang-nghiem/"
   - label: "MA213 — Kinh Pháp Trang Nghiêm (Trung A-hàm)"
     url: "/blog/ma213-kinh-phap-trang-nghiem/"
-updated: 2026-10-18
+updated: 2026-10-20
 ---
 
 **Giới thiệu.** *Pasenadi Kosala* — vua Pasenadi nước Kosala, trong kinh thường được gọi là *rājā pasenadi kosalo*. Ông là một vị vua cư sĩ, nhiều lần đến hầu Đức Phật và được ghi lại trong nhiều bài kinh.
