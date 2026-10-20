@@ -4,6 +4,8 @@ type: dia-danh
 aliases: ["Kuru", "Câu-lâu", "Câu-lâu-lấu", "Câu-lâu-sấu", "Kammāsadhamma", "Kiếm-ma-sắt-đàm", "拘樓瘦"]
 summary: "Xứ Kuru (Hán: Câu-lâu-lấu 拘樓瘦); thị trấn Kammāsadhamma (Kiếm-ma-sắt-đàm) của xứ này là nơi Đức Phật thuyết nhiều kinh, trong đó có MA189 Kinh Thánh Đạo."
 posts:
+  - slug: "mn139-kinh-vo-tranh-phan-biet-aranavibhanga"
+    title: "MN139 - Kinh Vô Tránh Phân Biệt"
   - slug: "ma189-kinh-thanh-dao-thanh-dao-kinh"
     title: "MA189 - Kinh Thánh Đạo"
 related:
@@ -11,7 +13,7 @@ related:
     url: "/blog/ma189-kinh-thanh-dao-thanh-dao-kinh/"
   - label: "MN 10 — Kinh Niệm Xứ (SuttaCentral)"
     url: "https://suttacentral.net/mn10/vi/minh_chau"
-updated: 2026-10-19
+updated: 2026-10-21
 ---
 
 **Giới thiệu.** *Kuru* — tên một xứ thời Đức Phật. Kinh Pāḷi mở đầu bằng câu *bhagavā kurūsu viharati kammāsadhammaṁ nāma kurūnaṁ nigamo* — "Thế Tôn ở giữa dân Kuru, tại Kammāsadhamma, một thị trấn của dân Kuru" (MN10 *Kinh Niệm Xứ*, MN75 *Kinh Māgandiya*, MN106 *Kinh Bất Động Lợi Ích*). Bản Việt HT. Thích Minh Châu ghi "xứ Kuru (Câu-lâu), Kammāsadhamma (kiềm-ma sắt đàm)".

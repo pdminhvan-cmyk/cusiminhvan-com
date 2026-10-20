@@ -1,0 +1,28 @@
+---
+term: "Tôn giả Subhūti (Tu-bồ-đề)"
+type: nhan-vat
+aliases: ["Subhūti", "Tu-bồ-đề", "Subhuti", "須菩提"]
+summary: "Vị Tỷ-kheo được Đức Phật nêu trong MN139 là người đang đi con đường vô tránh; theo Chú giải, ngài đứng đầu các vị sống vô tránh và các vị xứng đáng thọ nhận cúng dường."
+posts:
+  - slug: "mn139-kinh-vo-tranh-phan-biet-aranavibhanga"
+    title: "MN139 - Kinh Vô Tránh Phân Biệt"
+related:
+  - label: "MN139 - Kinh Vô Tránh Phân Biệt"
+    url: "/blog/mn139-kinh-vo-tranh-phan-biet-aranavibhanga/"
+  - label: "Vô tránh (araṇa)"
+    url: "/tra-cuu/vo-tranh/"
+  - label: "Tôn giả Sāriputta (Xá-lợi-phất)"
+    url: "/tra-cuu/sariputta/"
+updated: 2026-10-21
+---
+
+**Giới thiệu.** *Subhūti* là một vị Tỷ-kheo đệ tử của Đức Phật. Cuối [Kinh Vô Tránh Phân Biệt (MN139)](/blog/mn139-kinh-vo-tranh-phan-biet-aranavibhanga/), sau khi dạy chư Tỷ-kheo học biết pháp hữu tránh và pháp vô tránh, Đức Phật nói: *"Subhūti ca pana, bhikkhave, kulaputto araṇapaṭipadaṁ paṭipanno"* — "Và này các Tỷ-kheo, thiện gia nam tử Subhūti đang đi con đường [vô tránh](/tra-cuu/vo-tranh/)".
+
+**Theo Chú giải.** Chú giải Trung Bộ (*Papañcasūdanī*, Ps V 31–32) kể: khi Đức Phật hay các trưởng lão như [Sāriputta](/tra-cuu/sariputta/) thuyết pháp, người nghe vẫn thấy có khen người này, chê người kia; riêng pháp thoại của Subhūti không có câu "người này thực hành sai" hay "người này có giới, có đức", mà chỉ có "đây là tà đạo, đây là chánh đạo". Vì vậy Đức Phật xếp ngài **đứng đầu những vị sống vô tránh** (*araṇavihārīnaṁ*). Chú giải còn ghi ngài đứng đầu ở một phương diện nữa — **xứng đáng thọ nhận cúng dường** (*dakkhiṇeyyānaṁ*) — và kể rằng khi khất thực, đứng trước cửa nhà người, ngài nhập thiền tâm từ rồi mới nhận phẩm vật (Sāriputta thì nhập diệt tận định). Đây là lời Chú giải, không có trong chánh văn MN139.
+
+**Trong Trung A-hàm.** Bản Hán tương đương MA169 (*Kinh Câu-lâu-sấu Vô Tránh*) gọi ngài là <span class="han">須菩提</span> Tu-bồ-đề, nói ngài "do đạo vô tránh mà về sau biết được pháp như pháp", rồi thêm một bài kệ: "Biết pháp Như chơn thật… Thực hành chơn không này, bỏ đây, trụ tịch tịnh" (bản Việt HT. Tuệ Sỹ). Theo Anālayo, Tăng Nhất A-hàm (EĀ 4.8) cũng khen ngài thường vui với định về không (thứ cấp, **chưa đối chiếu** bản gốc).
+
+**Đối chiếu ngôn ngữ.** Pāḷi *Subhūti* · Sanskrit *Subhūti* · Hán <span class="han">須菩提</span> · English *Subhūti*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral - MN139](https://suttacentral.net/mn139), [SuttaCentral - MA169](https://suttacentral.net/ma169), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka); Anālayo, *A Comparative Study of the Majjhima-nikāya*, vol. 2, tr. 796, chú thích 190 (thứ cấp).

@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["Trung đạo", "majjhimā paṭipadā", "中道"]
 summary: "Con đường tránh hai cực đoan — đắm say dục lạc và hành hạ thân xác (khổ hạnh) — mà Đức Phật khám phá trước đêm thành đạo; cụ thể hóa thành Bát chánh đạo."
 posts:
+  - slug: "mn139-kinh-vo-tranh-phan-biet-aranavibhanga"
+    title: "MN139 - Kinh Vô Tránh Phân Biệt"
   - slug: "khai-luan-doi-la-kho"
     title: "“Đời là khổ” — Đạo Phật bi quan, yếm thế hay nhìn đời như thật?"
   - slug: "khai-luan-xuat-gia-den-thanh-dao"
@@ -13,7 +15,7 @@ related:
     url: "/blog/khai-luan-xuat-gia-den-thanh-dao/"
   - label: "MN26 — Kinh Thánh cầu (SuttaCentral)"
     url: "https://suttacentral.net/mn26/vi/minh_chau"
-updated: 2026-10-15
+updated: 2026-10-21
 ---
 
 **Định nghĩa.** *Majjhimā paṭipadā* — "con đường ở giữa": không đắm trong dục lạc, cũng không ép xác khổ hạnh; nuôi thân vừa đủ để tâm định và tuệ phát sinh. Nội dung cụ thể của Trung đạo là [Bát chánh đạo](/tra-cuu/bat-chanh-dao/).

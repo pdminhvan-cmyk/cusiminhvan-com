@@ -3,6 +3,8 @@ term: "Thiền (jhāna)"
 type: thuat-ngu
 summary: "Các tầng định sâu: từ Thiền thứ nhất (có tầm có tứ, hỷ lạc do ly dục sanh) đến Thiền thứ tư (xả niệm thanh tịnh)."
 posts:
+  - slug: "mn139-kinh-vo-tranh-phan-biet-aranavibhanga"
+    title: "MN139 - Kinh Vô Tránh Phân Biệt"
   - slug: "ma189-kinh-thanh-dao-thanh-dao-kinh"
     title: "MA189 - Kinh Thánh Đạo"
   - slug: "mn117-dai-kinh-bon-muoi-mahacattarisaka"
@@ -22,7 +24,7 @@ related:
     url: "/blog/mn31-tieu-kinh-rung-sung-bo/"
   - label: "MA185 — Kinh Ngưu Giác Sa-la Lâm"
     url: "/blog/ma185-kinh-nguu-giac-sa-la-lam/"
-updated: 2026-10-20
+updated: 2026-10-21
 ---
 
 **Định nghĩa.** *Jhāna* — trạng thái tâm định tĩnh sâu. Thiền thứ nhất: ly dục, ly bất thiện pháp, có tầm có tứ, hỷ lạc do ly dục sanh; các tầng sau lần lượt lắng tầm tứ, ly hỷ, đến xả niệm thanh tịnh.
