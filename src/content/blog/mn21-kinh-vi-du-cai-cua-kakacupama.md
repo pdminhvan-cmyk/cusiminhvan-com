@@ -2,6 +2,7 @@
 title: "MN21 - Kinh Ví Dụ Cái Cưa (Kakacūpama Sutta)"
 description: "Bà chủ nổi tiếng hiền hậu, bị thử ba buổi sáng dậy trễ đã cầm then cửa đánh bể đầu nữ tỳ. Đức Phật dạy: hiền thật chỉ lộ ra khi bị nói trái ý."
 pubDate: 2026-10-20T21:00:00+07:00
+updatedDate: 2026-10-20T22:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn21", "kakacūpama", "ví dụ cái cưa", "nhẫn nhục", "tâm từ", "lời nói", "moliya phagguna", "vedehikā"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/), Tôn giả [Moḷiya Phagguna](/tra-cuu/moliya-phagguna/) sống quá thân cận với các Tỷ-kheo-ni, ai chê bên này thì bên kia nổi giận, đòi xử. [Đức Phật](/tra-cuu/duc-phat/) cho gọi ông đến, dạy ông dù thấy các ni hay chính mình bị chê, bị đánh (bốn trường hợp) vẫn phải giữ tâm không đổi, không buông lời ác, sống với [tâm từ](/tra-cuu/tu-bi/). Rồi Ngài nói với chư Tỷ-kheo: nhắc lại các Tỷ-kheo thuở trước mà Ngài chỉ cần khơi dậy niệm là làm theo (ảnh dụ cỗ xe), khuyên bỏ bất thiện như người chăm rừng sāla chặt bỏ cây cong, kể chuyện bà [Vedehikā](/tra-cuu/vedehika/) nổi tiếng hiền mà bị nữ tỳ Kāḷī thử ba lần đã lộ cơn giận, và dạy rằng chỉ ai [dễ dạy](/tra-cuu/suvaca/) vì kính Pháp mới thật là dễ dạy. Kinh nêu **năm cặp cách người khác có thể nói với mình**, **bốn ảnh dụ** cho tâm không lay động (đất lớn, hư không, sông Hằng, túi da mèo) và đỉnh cao là **ảnh dụ cái cưa**: dù bị cướp cưa từng chi phần, ai khởi ý ác thì chưa làm theo lời Phật dạy. Chư Tỷ-kheo nhận rằng không còn lời nào, nhỏ hay lớn, mà mình không nhẫn được, và hoan hỷ tín thọ.
+
+> 🔗 **Song tạng:** Bản **Hán tạng** tương đương — [MA193 - Kinh Mâu-lê-phá-quần-na (<span class="han">牟犁破群那經</span>), Trung A-hàm 193](https://cusiminhvan.com/blog/ma193-kinh-mau-le-pha-quan-na-mau-le-pha-quan-na-kinh/). Khác lớn nhất: ở lần dạy đầu về năm cách nói và ở ảnh dụ cái cưa, bản Hán rải đủ bốn tâm vô lượng (từ, bi, hỷ, xả) chứ không chỉ tâm từ, và kinh kết bằng lời hứa chắc được một trong hai quả — cứu cánh trí ngay đời này hoặc A-na-hàm.
 
 ## Bối cảnh
 
@@ -364,14 +367,14 @@ Chú giải (tr. 448) cho rằng câu "lợi ích và an lạc lâu dài" ở cu
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN21 có bản Hán tương đương **đầy đủ** là **MA193** — *Kinh Mâu-lê-phá-quần-na* (<span class="han">牟犁破群那經</span>), Trung A-hàm quyển 50, Đại phẩm, bản Việt của HT. [Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) — và bản tương đương **một phần** là **EA 50.8** (Tăng nhất A-hàm). SuttaCentral ghi rằng EA 50.8 chỉ có phần đầu giống MN21 (Phagguna thân cận các ni), phần còn lại giống MN22 (chủ trương "dục không chướng ngại" và ảnh dụ con rắn) — **chưa đối chiếu** EA 50.8 vì kho của site chưa có bản này. SuttaCentral cũng ghi đoạn §20.1 (ảnh dụ cái cưa) có chỗ tương ứng trong [MN28 (SuttaCentral)](https://suttacentral.net/mn28), nơi ảnh dụ này được nhắc lại — **chưa đối chiếu** chi tiết. Bài này chỉ đối chiếu kỹ với **MA193** (bản Hán + bản Việt Tuệ Sỹ trong kho; bài MA193 chưa đăng trên site). Học giả Anālayo cũng nhận MA193 là bản tương đương chính và EA 50.8 là bản một phần; ông ghi thêm rằng theo SN 12.32 và bản Hán MA23, về sau Phagguna đã hoàn tục (Anālayo, *A Comparative Study of the Majjhima-nikāya*, vol. 1, tr. 145, chú 2–3 — thứ cấp, **chưa đối chiếu** SN 12.32).
+Theo danh mục tương đương của SuttaCentral, MN21 có bản Hán tương đương **đầy đủ** là **MA193** — *Kinh Mâu-lê-phá-quần-na* (<span class="han">牟犁破群那經</span>), Trung A-hàm quyển 50, Đại phẩm, bản Việt của HT. [Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) — và bản tương đương **một phần** là **EA 50.8** (Tăng nhất A-hàm). SuttaCentral ghi rằng EA 50.8 chỉ có phần đầu giống MN21 (Phagguna thân cận các ni), phần còn lại giống MN22 (chủ trương "dục không chướng ngại" và ảnh dụ con rắn) — **chưa đối chiếu** EA 50.8 vì kho của site chưa có bản này. SuttaCentral cũng ghi đoạn §20.1 (ảnh dụ cái cưa) có chỗ tương ứng trong [MN28 (SuttaCentral)](https://suttacentral.net/mn28), nơi ảnh dụ này được nhắc lại — **chưa đối chiếu** chi tiết. Bài này chỉ đối chiếu kỹ với **MA193** (bản Hán + bản Việt Tuệ Sỹ trong kho; xem bài song tạng [MA193 - Kinh Mâu-lê-phá-quần-na](https://cusiminhvan.com/blog/ma193-kinh-mau-le-pha-quan-na-mau-le-pha-quan-na-kinh/)). Học giả Anālayo cũng nhận MA193 là bản tương đương chính và EA 50.8 là bản một phần; ông ghi thêm rằng theo SN 12.32 và bản Hán MA23, về sau Phagguna đã hoàn tục (Anālayo, *A Comparative Study of the Majjhima-nikāya*, vol. 1, tr. 145, chú 2–3 — thứ cấp, **chưa đối chiếu** SN 12.32).
 
-<img src="/images/posts/mn21-doi-chieu-v1.webp" alt="Sơ đồ so sánh MN21 và MA193: người trình, lời dạy Phagguna, cách đặt đoạn dễ dạy, ba lần thử, năm cách nói, thứ tự bốn ảnh dụ, cách rải tâm và phần kết" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+<img src="/images/posts/mn21-doi-chieu-v2.webp" alt="Sơ đồ so sánh MN21 và MA193: người trình, lời dạy Phagguna, cách đặt đoạn dễ dạy, ba lần thử, năm cách nói, thứ tự bốn ảnh dụ, cách rải tâm và phần kết" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 | Điểm | MN21 (Pāḷi) | MA193 (Hán) |
 |---|---|---|
 | Tên kinh | *Kakacūpama* — Ví dụ cái cưa | Theo tên nhân vật: Mâu-lê-phá-quần-na; trong kinh gọi là <span class="han">利鋸刀喻</span> "thí dụ lưỡi cưa bén" |
-| Nơi chốn | Sāvatthī, Jetavana | <span class="han">舍衛國，勝林給孤獨園</span> (Xá-vệ, Thắng lâm, vườn Cấp Cô Độc) |
+| Nơi chốn | Sāvatthī, Jetavana | <span class="han">舍衛國，在勝林給孤獨園</span> (Xá-vệ, Thắng lâm, vườn Cấp Cô Độc) |
 | Người trình lên | một Tỷ-kheo (*aññataro*) | **nhiều** Tỷ-kheo (<span class="han">眾多比丘</span>) |
 | Lời dạy Phagguna | bốn trường hợp: ni bị chê, ni bị đánh, mình bị chê, mình bị đánh; giữ tâm bốn vế | không có các trường hợp bị chê, bị đánh; dạy đoạn dục và niệm dựa vào gia đình, tu tập dục và niệm dựa vào vô dục; rồi hỏi và dạy **tất cả** chư Tỷ-kheo y như vậy |
 | Một bữa ăn | Ta ăn một lần ngồi, năm điều lợi | Tỷ-kheo được nhiều hay ít người biết đều học <span class="han">一坐食</span> "nhất tọa thực" |
@@ -382,7 +385,7 @@ Theo danh mục tương đương của SuttaCentral, MN21 có bản Hán tương
 | Nữ tỳ | Kāḷī: khéo, siêng, việc chu toàn | <span class="han">黑</span> "Hắc" (cùng nghĩa "đen" như *kāḷī*): ăn nói dịu dàng, ít nhiều làm việc thiện |
 | Ba lần thử | trễ → cau mày; trễ hơn → lời giận; trễ hơn nữa → then cửa đánh bể đầu | không dậy sớm → chỉ hỏi; dậy rất trễ → chỉ hỏi; ngủ đến **xế chiều** (<span class="han">晡時</span>) → giận, trán nổi ba đường gân, cầm **gậy lớn** đánh bể đầu |
 | Năm cách nói | thời, thật, dịu/thô, lợi ích, từ/sân | thời, thật, mềm/cứng, từ/sân, có nghĩa/không nghĩa; tâm biến đổi thì "chắc chắn suy thoái" (<span class="han">必衰</span>) |
-| Rải tâm | đến người ấy rồi khắp thế gian; chỉ nói tâm từ, không kể bi, hỷ, xả | đủ mười phương, và cả **bi, hỷ, xả** (bốn vô lượng tâm) |
+| Rải tâm | đến người ấy rồi khắp thế gian; chỉ nói tâm từ, không kể bi, hỷ, xả | ở lần dạy đầu về năm cách nói và ở ảnh dụ cái cưa: đủ mười phương, và cả **bi, hỷ, xả** (bốn vô lượng tâm); ở bốn ảnh dụ thì chỉ nói tâm "như" đất, sông Hằng, hư không, túi da mèo |
 | Thứ tự ảnh dụ | đất · hư không · sông Hằng · túi da mèo | đất · **sông Hằng** · **hư không** (thợ vẽ và học trò) · túi da mèo |
 | Túi da mèo | áp dụng cho năm cách nói | túi bị đấm, ném đá, đánh gậy, chém dao, đập đất; áp dụng cho khi **bị đánh** |
 | Cái cưa | cưa có cán hai đầu | <span class="han">利鋸刀</span> lưỡi cưa bén |
@@ -406,5 +409,6 @@ Hai bản khớp nhau ở khung chính: chuyện Phagguna, chuyện các Tỷ-kh
 - Bản Anh: [Bhikkhu Sujato, *The Simile of the Saw* — SuttaCentral](https://suttacentral.net/mn21/en/sujato)
 - Danh mục kinh tương đương: [SuttaCentral — MN 21](https://suttacentral.net/mn21) (API parallels, tra ngày 20/10/2026)
 - Hán tạng tương đương — Trung A-hàm 193: [MA 193 — SuttaCentral (Taishō)](https://suttacentral.net/ma193/lzh/taisho) · bản Việt [HT. Tuệ Sỹ — SuttaCentral](https://suttacentral.net/ma193/vi/tue_sy)
+- Bài song tạng trên site: [MA193 - Kinh Mâu-lê-phá-quần-na (cusiminhvan.com)](https://cusiminhvan.com/blog/ma193-kinh-mau-le-pha-quan-na-mau-le-pha-quan-na-kinh/)
 - Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), bài 21 *Kakacūpamasuttavaṇṇanā*, tr. 441–448 (số trang theo tệp PDF)
 - Nghiên cứu đối chiếu (thứ cấp): Anālayo, *A Comparative Study of the Majjhima-nikāya*, vol. 1, Dharma Drum, 2011, tr. 145–147
