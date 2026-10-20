@@ -3,8 +3,8 @@ term: "Phàm phu (puthujjana)"
 type: thuat-ngu
 summary: "Kẻ phàm phu chưa được nghe/hành pháp bậc Thánh; còn nghĩ tưởng và hoan hỷ với đối tượng."
 posts:
-  - slug: "mn115-kinh-da-gioi-bahudhatuka"
-    title: "MN115 - Kinh Đa Giới"
+  - slug: "mn114-kinh-nen-hanh-tri-khong-nen-hanh-tri-sevitabbasevitabba"
+    title: "MN114 - Kinh Nên Hành Trì, Không Nên Hành Trì"
   - slug: "mn58-kinh-vuong-tu-vo-uy-abhayarajakumara"
     title: "MN58 — Kinh Vương Tử Vô Úy (Abhayarājakumāra Sutta)"
   - slug: "ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh"
@@ -18,7 +18,7 @@ related:
     url: "https://suttacentral.net/mn1/pli/ms"
   - label: "Digital Pāḷi Dictionary: puthujjana"
     url: "https://www.dpdict.net/"
-updated: 2026-10-15
+updated: 2026-10-20
 ---
 
 **Định nghĩa.** *Assutavā puthujjano* — "phàm phu ít nghe", người chưa thấy/thuần thục pháp bậc Thánh.

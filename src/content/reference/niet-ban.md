@@ -3,8 +3,8 @@ term: "Niết-bàn (nibbāna)"
 type: thuat-ngu
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
-  - slug: "mn115-kinh-da-gioi-bahudhatuka"
-    title: "MN115 - Kinh Đa Giới"
+  - slug: "mn114-kinh-nen-hanh-tri-khong-nen-hanh-tri-sevitabbasevitabba"
+    title: "MN114 - Kinh Nên Hành Trì, Không Nên Hành Trì"
   - slug: "mn95-kinh-canki-canki"
     title: "MN95 - Kinh Cankì"
   - slug: "khai-luan-doi-la-kho"

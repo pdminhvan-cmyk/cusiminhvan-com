@@ -3,6 +3,8 @@ term: "Tưởng tri (saññā)"
 type: thuat-ngu
 summary: "Sự nhận biết/gán nhãn đối tượng (\"đất là đất\"); một trong năm uẩn."
 posts:
+  - slug: "mn114-kinh-nen-hanh-tri-khong-nen-hanh-tri-sevitabbasevitabba"
+    title: "MN114 - Kinh Nên Hành Trì, Không Nên Hành Trì"
   - slug: "ma106-kinh-tuong"
     title: "MA106 — Kinh Tưởng"
   - slug: "mn1-kinh-phap-mon-can-ban"
@@ -12,7 +14,7 @@ related:
     url: "https://suttacentral.net/mn1/pli/ms"
   - label: "Digital Pāḷi Dictionary: saññā"
     url: "https://www.dpdict.net/"
-updated: 2026-10-15
+updated: 2026-10-20
 ---
 
 **Định nghĩa.** *Saññā* — tri giác, nhận ra và gán nhãn đối tượng. Là **tưởng uẩn**, một trong [năm uẩn](/tra-cuu/sanna).
