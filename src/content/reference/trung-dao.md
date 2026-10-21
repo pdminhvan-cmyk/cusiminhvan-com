@@ -10,6 +10,8 @@ posts:
     title: "“Đời là khổ” — Đạo Phật bi quan, yếm thế hay nhìn đời như thật?"
   - slug: "khai-luan-xuat-gia-den-thanh-dao"
     title: "Từ xuất gia đến thành đạo: bài học cho người cư sĩ"
+  - slug: "ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh"
+    title: "MA169 - Kinh Câu-lâu-sấu Vô Tránh"
 related:
   - label: "Từ xuất gia đến thành đạo: bài học cho người cư sĩ"
     url: "/blog/khai-luan-xuat-gia-den-thanh-dao/"

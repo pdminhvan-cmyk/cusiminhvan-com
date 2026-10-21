@@ -19,6 +19,8 @@ posts:
     title: "MA185 — Kinh Ngưu Giác Sa-la Lâm"
   - slug: "mn41-kinh-saleyyaka-saleyyaka"
     title: "MN41 - Kinh Sāleyyaka"
+  - slug: "ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh"
+    title: "MA169 - Kinh Câu-lâu-sấu Vô Tránh"
 related:
   - label: "MN31 — Tiểu Kinh Rừng Sừng Bò"
     url: "/blog/mn31-tieu-kinh-rung-sung-bo/"

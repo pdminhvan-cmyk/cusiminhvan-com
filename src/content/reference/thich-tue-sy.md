@@ -30,6 +30,8 @@ posts:
     title: "MN61 — Kinh Giáo Giới La-hầu-la ở Rừng Āmala"
   - slug: "ma14-kinh-la-hau-la-la-van-kinh"
     title: "MA14 — Kinh La-hầu-la"
+  - slug: "ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh"
+    title: "MA169 - Kinh Câu-lâu-sấu Vô Tránh"
 related:
   - label: "Trung A-hàm (Hán tạng)"
     url: "/blog/subcategory/trung-a-ham/"

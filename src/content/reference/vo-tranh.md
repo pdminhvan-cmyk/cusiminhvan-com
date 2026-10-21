@@ -6,6 +6,8 @@ summary: "Araṇa — không tranh chấp, không bụi phiền não; đối l�
 posts:
   - slug: "mn139-kinh-vo-tranh-phan-biet-aranavibhanga"
     title: "MN139 - Kinh Vô Tránh Phân Biệt"
+  - slug: "ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh"
+    title: "MA169 - Kinh Câu-lâu-sấu Vô Tránh"
 related:
   - label: "MN139 - Kinh Vô Tránh Phân Biệt"
     url: "/blog/mn139-kinh-vo-tranh-phan-biet-aranavibhanga/"
@@ -13,6 +15,8 @@ related:
     url: "/tra-cuu/subhuti/"
   - label: "MN139 - Araṇavibhaṅga Sutta (SuttaCentral)"
     url: "https://suttacentral.net/mn139/vi/minh_chau"
+  - label: "MA169 - Kinh Câu-lâu-sấu Vô Tránh"
+    url: "/blog/ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh/"
 updated: 2026-10-21
 ---
 

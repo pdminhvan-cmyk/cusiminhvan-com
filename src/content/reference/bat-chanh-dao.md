@@ -17,6 +17,8 @@ posts:
     title: "Ý nghĩa của sự thành lập Tăng đoàn xưa và nay"
   - slug: "khai-luan-xuat-gia-den-thanh-dao"
     title: "Từ xuất gia đến thành đạo: bài học cho người cư sĩ"
+  - slug: "ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh"
+    title: "MA169 - Kinh Câu-lâu-sấu Vô Tránh"
 related: []
 ---
 

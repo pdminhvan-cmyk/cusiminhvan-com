@@ -57,6 +57,8 @@ posts:
     title: "MA14 — Kinh La-hầu-la"
   - slug: "mn41-kinh-saleyyaka-saleyyaka"
     title: "MN41 - Kinh Sāleyyaka"
+  - slug: "ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh"
+    title: "MA169 - Kinh Câu-lâu-sấu Vô Tránh"
 related:
   - label: "MN1 — Kinh Pháp Môn Căn Bản"
     url: "/blog/mn1-kinh-phap-mon-can-ban/"

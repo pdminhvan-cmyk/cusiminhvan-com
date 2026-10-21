@@ -6,6 +6,8 @@ summary: "Vị Tỷ-kheo được Đức Phật nêu trong MN139 là người đ
 posts:
   - slug: "mn139-kinh-vo-tranh-phan-biet-aranavibhanga"
     title: "MN139 - Kinh Vô Tránh Phân Biệt"
+  - slug: "ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh"
+    title: "MA169 - Kinh Câu-lâu-sấu Vô Tránh"
 related:
   - label: "MN139 - Kinh Vô Tránh Phân Biệt"
     url: "/blog/mn139-kinh-vo-tranh-phan-biet-aranavibhanga/"
@@ -13,6 +15,8 @@ related:
     url: "/tra-cuu/vo-tranh/"
   - label: "Tôn giả Sāriputta (Xá-lợi-phất)"
     url: "/tra-cuu/sariputta/"
+  - label: "MA169 - Kinh Câu-lâu-sấu Vô Tránh"
+    url: "/blog/ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh/"
 updated: 2026-10-21
 ---
 

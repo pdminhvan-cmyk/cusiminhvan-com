@@ -8,11 +8,15 @@ posts:
     title: "MN139 - Kinh Vô Tránh Phân Biệt"
   - slug: "ma189-kinh-thanh-dao-thanh-dao-kinh"
     title: "MA189 - Kinh Thánh Đạo"
+  - slug: "ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh"
+    title: "MA169 - Kinh Câu-lâu-sấu Vô Tránh"
 related:
   - label: "MA189 - Kinh Thánh Đạo"
     url: "/blog/ma189-kinh-thanh-dao-thanh-dao-kinh/"
   - label: "MN 10 — Kinh Niệm Xứ (SuttaCentral)"
     url: "https://suttacentral.net/mn10/vi/minh_chau"
+  - label: "MA169 - Kinh Câu-lâu-sấu Vô Tránh"
+    url: "/blog/ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh/"
 updated: 2026-10-21
 ---
 
