@@ -3,6 +3,8 @@ term: "Liễu tri (pariññā)"
 type: thuat-ngu
 summary: "Sự thấu hiểu trọn vẹn một pháp đến mức không còn nghĩ tưởng, chấp thủ."
 posts:
+  - slug: "ma99-kinh-kho-uan-kho-uan-kinh"
+    title: "MA99 - Kinh Khổ Uẩn"
   - slug: "mn1-kinh-phap-mon-can-ban"
     title: "MN1 — Kinh Pháp Môn Căn Bản"
 related:
@@ -10,7 +12,7 @@ related:
     url: "https://suttacentral.net/mn1/en/bodhi"
   - label: "Digital Pāḷi Dictionary: pariññā"
     url: "https://www.dpdict.net/"
-updated: 2026-10-15
+updated: 2026-10-21
 ---
 
 **Định nghĩa.** *Pariññā* — "biến tri / liễu tri", sự hiểu biết trọn vẹn. Chú giải nêu **ba cấp**: *ñāta-pariññā* (biết rõ đặc tướng), *tīraṇa-pariññā* (thẩm sát vô thường–khổ–vô ngã), *pahāna-pariññā* (đoạn trừ tham ái).

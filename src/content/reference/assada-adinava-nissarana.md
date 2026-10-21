@@ -3,14 +3,18 @@ term: "Vị ngọt – nguy hiểm – xuất ly (assāda – ādīnava – niss
 type: thuat-ngu
 summary: "Bộ ba cách nhìn như thật mà Đức Phật dùng để xét các dục, các sắc và các cảm thọ: thấy vị ngọt (cái vui có thật), thấy nguy hiểm (mặt trái, sự biến hoại) và thấy lối ra (điều phục, đoạn trừ dục tham)."
 posts:
+  - slug: "ma99-kinh-kho-uan-kho-uan-kinh"
+    title: "MA99 - Kinh Khổ Uẩn"
   - slug: "khai-luan-doi-la-kho"
     title: "“Đời là khổ” — Đạo Phật bi quan, yếm thế hay nhìn đời như thật?"
 related:
+  - label: "MA99 - Kinh Khổ Uẩn (Trung A-hàm 99)"
+    url: "/blog/ma99-kinh-kho-uan-kho-uan-kinh/"
   - label: "Khổ (dukkha)"
     url: "/tra-cuu/kho/"
   - label: "Tứ Diệu Đế"
     url: "/tra-cuu/tu-dieu-de/"
-updated: 2026-10-15
+updated: 2026-10-21
 ---
 
 **Vị ngọt – nguy hiểm – xuất ly** (Pāḷi: *assāda – ādīnava – nissaraṇa*) là cách khảo sát một đối tượng ở ba mặt, được trình bày rõ nhất trong **Đại kinh Khổ uẩn** (MN 13):

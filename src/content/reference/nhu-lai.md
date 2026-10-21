@@ -3,6 +3,8 @@ term: "Như Lai (Tathāgata)"
 type: nhan-vat
 summary: "Danh hiệu Đức Phật tự xưng; trong MN1 là hạng thứ tư — đã liễu tri mọi pháp."
 posts:
+  - slug: "ma99-kinh-kho-uan-kho-uan-kinh"
+    title: "MA99 - Kinh Khổ Uẩn"
   - slug: "mn115-kinh-da-gioi-bahudhatuka"
     title: "MN115 - Kinh Đa Giới"
   - slug: "mn58-kinh-vuong-tu-vo-uy-abhayarajakumara"
@@ -18,7 +20,7 @@ related:
     url: "https://suttacentral.net/mn1/en/bodhi"
   - label: "Digital Pāḷi Dictionary: tathāgata"
     url: "https://www.dpdict.net/"
-updated: 2026-10-15
+updated: 2026-10-21
 ---
 
 **Nghĩa.** *Tathāgata* — "bậc đã đến như vậy / đã đi như vậy" (nhiều cách chiết tự: *tathā-āgata* / *tathā-gata*).
