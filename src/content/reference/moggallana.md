@@ -1,0 +1,24 @@
+---
+term: "Tôn giả Mahāmoggallāna (Đại Mục-kiền-liên)"
+type: nhan-vat
+aliases: ["Mục-kiền-liên", "Moggallāna", "Đại Mục-kiền-liên", "Mahāmoggallāna"]
+summary: "Một trong hai vị đệ tử tối thắng của Đức Phật, bậc thần thông đệ nhất; cùng Tôn giả Sāriputta là 'cặp đệ tử' thượng thủ. Người thuyết Kinh Tư Lượng (MN15)."
+posts:
+  - slug: "mn15-kinh-tu-luong-anumana"
+    title: "MN15 - Kinh Tư Lượng (Anumāna Sutta)"
+related:
+  - label: "MN15 - Kinh Tư Lượng"
+    url: "/blog/mn15-kinh-tu-luong-anumana/"
+  - label: "Tôn giả Sāriputta (Xá-lợi-phất)"
+    url: "/tra-cuu/sariputta/"
+updated: 2026-10-23
+---
+
+**Giới thiệu.** *Mahāmoggallāna* (Đại Mục-kiền-liên) — cùng với [Tôn giả Sāriputta](/tra-cuu/sariputta/) là hai vị đệ tử tối thắng (*aggasāvaka*) của Đức Phật. Nếu Sāriputta được xưng là bậc trí tuệ đệ nhất, thì Moggallāna được xưng là bậc **thần thông đệ nhất** (*iddhimantānaṁ aggo*). Hai vị vốn là đôi bạn thân từ trước khi xuất gia, cùng cầu đạo và cùng theo Đức Phật.
+
+**Người thuyết Kinh Tư Lượng.** [MN15 — Kinh Tư Lượng](/blog/mn15-kinh-tu-luong-anumana/) là một trong số ít bài Trung Bộ **không do Đức Phật thuyết** mà do một đại đệ tử giảng cho chúng Tỷ-kheo. Ở đây Tôn giả Mahāmoggallāna dạy phép tự soi mình (*anumāna*, tư lượng) qua mười sáu pháp khiến một người tu trở nên khó khuyên hay dễ dạy — một bài học thiết thực về nếp sống hòa hợp trong tăng đoàn.
+
+**Đối chiếu ngôn ngữ.** Pāḷi *Mahāmoggallāna* · Hán <span class="han">大目犍連</span> (Đại Mục-kiền-liên), thường gọi tắt <span class="han">目連</span> (Mục Liên) · English *Venerable Mahāmoggallāna*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn15), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
