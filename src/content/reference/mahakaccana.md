@@ -1,0 +1,24 @@
+---
+term: "Tôn giả Mahākaccāna (Đại Ca-chiên-diên)"
+type: nhan-vat
+aliases: ["Mahākaccāna", "Mahā Kaccāna", "Đại Ca-chiên-diên", "Ca-chiên-diên", "Kaccāna"]
+summary: "Đại đệ tử của Đức Phật, được tôn là bậc đệ nhất về tài giảng rộng (phân biệt) ý nghĩa một lời dạy vắn tắt."
+posts:
+  - slug: "mn18-kinh-mat-hoan-madhupindika"
+    title: "MN18 — Kinh Mật Hoàn"
+related:
+  - label: "MN18 — Bhikkhu Sujato"
+    url: "https://suttacentral.net/mn18/en/sujato"
+  - label: "SuttaCentral — tiểu sử Mahākaccāna"
+    url: "https://suttacentral.net/"
+updated: 2026-10-23
+---
+
+**Là ai.** *Mahākaccāna* (Hán phiên âm: Đại Ca-chiên-diên) là một trong những đại đệ tử của [Đức Phật](/tra-cuu/duc-phat/), xuất thân Bà-la-môn. Ngài được Thế Tôn xưng tán là bậc **đệ nhất về khả năng giảng rộng** (*vitthārena atthaṁ vibhajati*) ý nghĩa một lời dạy mà Phật chỉ nói vắn tắt.
+
+**Trong MN18.** Khi Thế Tôn nói "lời dạy vắn tắt" (uddesa) về [hý luận](/tra-cuu/hy-luan-papanca/) rồi lui vào tịnh xá không giải nghĩa, chúng Tỷ-kheo tìm đến Mahākaccāna xin giảng rộng. Ngài trước hết khiêm tốn từ chối bằng ảnh dụ "lõi cây" (nên hỏi gốc là Thế Tôn), rồi mới phân tích chuỗi căn–cảnh–thức → xúc → thọ → tưởng → suy tầm → hý luận. Khi chúng Tỷ-kheo bạch lại, Thế Tôn ấn khả: "Mahākaccāna là bậc **Hiền trí** (*paṇḍita*), **Đại tuệ** (*mahāpañña*); nếu các ngươi hỏi Ta, Ta cũng trả lời y như vậy."
+
+**Đối chiếu.** Trong bản Hán tương đương MA115, Ngài là <span class="han">尊者大迦旃延</span> (Tôn giả Đại Ca-chiên-diên), giữ cùng vai trò giảng rộng.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn18).

@@ -1,0 +1,20 @@
+---
+term: "Māra (Ma vương)"
+type: nhan-vat
+aliases: ["Māra", "Ma vương", "Ác Ma", "Thiên ma"]
+summary: "Nhân cách hoá của cái chết, dục vọng và trở ngại trên đường giải thoát; thường được kể cùng 'thế giới chư Thiên, Māra và Phạm thiên'."
+posts:
+  - slug: "mn18-kinh-mat-hoan-madhupindika"
+    title: "MN18 — Kinh Mật Hoàn"
+related:
+  - label: "Digital Pāḷi Dictionary: māra"
+    url: "https://www.dpdict.net/"
+updated: 2026-10-23
+---
+
+**Là ai.** *Māra* (Hán: Ma vương, Ác Ma) là nhân cách hoá của cái chết, dục vọng và mọi trở ngại trói buộc chúng sinh trong vòng sinh tử. Trong kinh tạng, Māra thường xuất hiện trong cụm từ chỉ toàn thể thế giới hữu tình: "thế giới với **chư Thiên, Māra và Phạm thiên**, với các chúng Sa-môn, Bà-la-môn, chư Thiên và loài Người".
+
+**Trong MN18.** Khi [Daṇḍapāṇi](/tra-cuu/dandapani/) hỏi về tông chỉ, [Đức Phật](/tra-cuu/duc-phat/) đáp rằng theo lời dạy của Ngài thì "trong thế giới với chư Thiên, Māra và Phạm thiên… không có tranh luận một ai ở đời" — cụm từ dùng Māra để bao quát toàn thể thế gian, nhấn mạnh lập trường không tranh cãi của Thế Tôn với bất kỳ ai.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn18), [Digital Pāḷi Dictionary](https://www.dpdict.net/).

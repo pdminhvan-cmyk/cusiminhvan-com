@@ -1,0 +1,22 @@
+---
+term: "Tùy miên (anusaya)"
+type: thuat-ngu
+aliases: ["anusaya", "tùy miên", "khuynh hướng ngủ ngầm"]
+summary: "Những phiền não ngủ ngầm, nằm sâu trong dòng tâm, chờ đủ duyên là trỗi dậy; kinh điển thường kể bảy thứ."
+posts:
+  - slug: "mn18-kinh-mat-hoan-madhupindika"
+    title: "MN18 — Kinh Mật Hoàn"
+related:
+  - label: "Digital Pāḷi Dictionary: anusaya"
+    url: "https://www.dpdict.net/"
+updated: 2026-10-23
+---
+
+**Định nghĩa.** *Anusaya* — "tùy miên" — chỉ các phiền não **ngủ ngầm**, nằm tiềm phục trong dòng tâm chúng sinh, chưa hiện hành nhưng chờ đủ duyên (xúc với cảnh thuận/nghịch) là trỗi dậy thành phiền não hiện hành. Chúng là tầng sâu nhất của phiền não, chỉ được nhổ tận gốc ở các bậc thánh đạo.
+
+**Bảy tùy miên.** MN18 (và nhiều kinh) kể đủ **bảy** thứ: tham tùy miên (*rāgānusaya*), sân tùy miên (*paṭighānusaya*), kiến tùy miên (*diṭṭhānusaya*), nghi tùy miên (*vicikicchānusaya*), mạn tùy miên (*mānānusaya*), hữu tham tùy miên (*bhavarāgānusaya*) và vô minh tùy miên (*avijjānusaya*).
+
+**Trong MN18.** Lời dạy vắn tắt của Thế Tôn nói: ngay nơi cái nguồn sinh [hý luận](/tra-cuu/hy-luan-papanca/), nếu không còn gì "đáng tùy hỷ, đáng đón mừng, đáng chấp thủ", thì đó chính là "nơi cuối cùng" (*esevanto*) của bảy tùy miên — tức sự chấm dứt chúng, mà Chú giải diễn là [Niết-bàn](/tra-cuu/niet-ban/).
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn18), [Digital Pāḷi Dictionary](https://www.dpdict.net/).
