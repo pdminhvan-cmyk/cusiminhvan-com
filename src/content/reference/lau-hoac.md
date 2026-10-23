@@ -1,0 +1,34 @@
+---
+term: "Lậu hoặc (āsava)"
+type: thuat-ngu
+aliases: ["lậu hoặc", "āsava", "lậu", "ô nhiễm ngấm ngầm"]
+summary: "Những phiền não 'chảy rỉ' ngấm ngầm trong tâm, ủ lâu như men rượu; kinh thường nêu ba loại: dục lậu, hữu lậu, vô minh lậu (gộp thêm tà kiến lậu thành bốn)."
+posts:
+  - slug: "mn2-kinh-tat-ca-cac-lau-hoac-sabbasava"
+    title: "MN2 - Kinh Tất Cả Các Lậu Hoặc (Sabbāsava Sutta)"
+related:
+  - label: "MN2 — Kinh Tất Cả Các Lậu Hoặc"
+    url: "/blog/mn2-kinh-tat-ca-cac-lau-hoac-sabbasava/"
+  - label: "Phàm phu (puthujjana)"
+    url: "/tra-cuu/puthujjana/"
+  - label: "Tứ Diệu Đế"
+    url: "/tra-cuu/tu-dieu-de/"
+updated: 2026-10-23
+---
+
+**Định nghĩa.** *Āsava* (Pāḷi; Sanskrit *āsrava*) nghĩa gốc là "cái chảy rỉ ra, cái rịn ra". Các dịch giả Hán – Việt chuyển thành **lậu** ("rò rỉ") hay **lậu hoặc** — chỉ những phiền não ngầm cứ rỉ chảy nơi thân tâm, duy trì vòng sanh tử. Theo [Chú giải Kinh Trung Bộ](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (Papañcasūdanī, tr. 71), từ *āsava* còn được giải theo nghĩa **men rượu ủ lâu ngày**: như rượu lên men qua thời gian dài, phiền não cũng ngâm ủ trong tâm từ vô lượng kiếp.
+
+**Mấy loại.** Kinh điển thường nêu **ba lậu hoặc**:
+
+- **Dục lậu** (*kāmāsava*) — ái nhiễm đắm trong năm dục.
+- **Hữu lậu** (*bhavāsava*) — ham muốn hiện hữu, tái sanh (gắn với thường kiến và đoạn kiến).
+- **Vô minh lậu** (*avijjāsava*) — không thấy biết Bốn sự thật.
+
+Khi tính thêm **tà kiến lậu** (*diṭṭhāsava*) thì thành **bốn** (cách phân tích theo chi pháp). Một số chỗ còn kể tới sáu hay bảy tùy cách trình bày — chẳng hạn [MN2](/blog/mn2-kinh-tat-ca-cac-lau-hoac-sabbasava/) nói tới bảy nhóm lậu hoặc theo **cách đoạn trừ**, không phải theo tự thân phiền não (Chú giải, tr. 72).
+
+**Vai trò trong MN2.** [Kinh Tất Cả Các Lậu Hoặc](/blog/mn2-kinh-tat-ca-cac-lau-hoac-sabbasava/) dạy rằng gốc khiến lậu hoặc sanh hay diệt là **như lý tác ý** (*yoniso manasikāra*), và nêu bảy phương pháp đoạn trừ: do tri kiến, phòng hộ, thọ dụng, kham nhẫn, tránh né, trừ diệt, tu tập. Chấm dứt mọi lậu hoặc (*āsavakkhaya*) là một tên gọi của quả giải thoát rốt ráo — bậc A-la-hán được gọi là *khīṇāsava*, "người đã cạn sạch lậu hoặc".
+
+**Đối chiếu ngôn ngữ.** Pāḷi *āsava* · Sanskrit **āsrava** · Hán **lậu** (<span class="han">漏</span>) · English *taint, canker, influx, defilement*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral — MN 2](https://suttacentral.net/mn2), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
