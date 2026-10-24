@@ -1,0 +1,20 @@
+---
+term: "Cātumā (rừng Kha-lưu-lạc)"
+type: dia-danh
+aliases: ["Catuma", "Cātumā", "rừng Kha-lưu-lạc", "āmalakīvana", "Myrobalan"]
+summary: "Thị trấn của người Thích-ca, nơi có rừng cây Kha-lưu-lạc (āmalakīvana); bối cảnh của Kinh Cātumā (MN67)."
+posts:
+  - slug: "mn67-kinh-catuma-catuma"
+    title: "MN67 - Kinh Cātumā (Cātuma Sutta)"
+related:
+  - label: "MN67 - Kinh Cātumā"
+    url: "/blog/mn67-kinh-catuma-catuma/"
+updated: 2026-10-25
+---
+
+**Giới thiệu.** *Cātumā* là một thị trấn của bộ tộc Thích-ca (Sakya), nơi có **rừng cây Kha-lưu-lạc** — Pāḷi *āmalakīvana*, vườn cây *āmalaka* (một loại cây ăn quả, bản Việt chú là "Myrobalan"). Tại đây, khoảng năm trăm Tỷ-kheo do [Tôn giả Sāriputta](/tra-cuu/sariputta/) và [Tôn giả Mahāmoggallāna](/tra-cuu/moggallana/) dẫn đầu đã đến yết kiến Đức Phật, làm nên bối cảnh của [MN67 - Kinh Cātumā](/blog/mn67-kinh-catuma-catuma/).
+
+**Đối chiếu ngôn ngữ.** Pāḷi *Cātumā* · *āmalakīvana* (rừng cây āmalaka) — English *Cātumā, a myrobalan grove*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn67), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

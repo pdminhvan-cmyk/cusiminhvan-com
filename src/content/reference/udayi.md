@@ -1,17 +1,19 @@
 ---
-term: "Tôn giả Udāyī"
+term: "Tôn giả Udāyi"
 type: nhan-vat
-aliases: ["Udāyī", "Ưu-đà-di"]
-summary: "Vị tỳ-kheo mà thợ mộc Pañcakaṅga hỏi về số lượng cảm thọ trong MN59; theo Chú giải là một bậc trí."
+summary: "Vị Tỷ-kheo đối thoại với Đức Phật trong MN66; Chú giải xác định là Mahā Udāyi."
 posts:
-  - slug: "mn59-kinh-nhieu-cam-tho-bahuvedaniya"
-    title: "MN59 — Kinh Nhiều Cảm Thọ (Bahuvedanīya Sutta)"
+  - slug: "mn66-kinh-vi-du-con-chim-cay-latukikopama"
+    title: "MN66 — Kinh Ví dụ Con chim cáy"
 related:
-  - label: "MN59 — Kinh Nhiều Cảm Thọ"
-    url: "/blog/mn59-kinh-nhieu-cam-tho-bahuvedaniya/"
-updated: 2026-10-24
+  - label: "MN66 — Kinh Ví dụ Con chim cáy"
+    url: "/blog/mn66-kinh-vi-du-con-chim-cay-latukikopama/"
+updated: 2026-10-25
 ---
 
-**Tôn giả Udāyī** (*Udāyī*, bản Việt phiên "Ưu-đà-di") là vị tỳ-kheo được thợ mộc [Pañcakaṅga](/tra-cuu/pancakanga/) tìm đến hỏi "Thế Tôn thuyết có bao nhiêu thọ?" trong [MN59 — Kinh Nhiều Cảm Thọ](/blog/mn59-kinh-nhieu-cam-tho-bahuvedaniya/). Ngài đáp Thế Tôn thuyết **ba thọ** (lạc, khổ, bất khổ bất lạc), trong khi Pañcakaṅga chủ trương **hai thọ**; hai vị tranh biện ba lần không ai thuyết phục được ai, cho tới khi [Tôn giả Ānanda](/tra-cuu/ananda/) bạch lại và Thế Tôn xác nhận **cả hai cách nói đều đúng** tùy pháp môn.
+**Giới thiệu.** *Udāyi* (Ưu-đa-di) là tên của nhiều vị Tỷ-kheo trong Kinh tạng. Trong [MN66](/blog/mn66-kinh-vi-du-con-chim-cay-latukikopama/), vị Udāyi thưa chuyện với Đức Phật về nỗi thất vọng thuở đầu khi phải bỏ các bữa ăn phi thời, rồi được nghe bài giảng về sức trói của một việc nhỏ và về thang bậc của các thứ lạc. Theo [Chú giải](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (Papañcasūdanī), vị này là **Mahā Udāyi** — cần phân biệt với Kāḷudāyi và Lāḷudāyi cũng mang tên Udāyi trong các kinh khác.
 
-Trong tạng kinh có nhiều vị cùng tên Udāyī. Theo Chú giải (*Papañcasūdanī*) của bài kinh này, "Trưởng lão Udāyī là một bậc trí" — tức không phải vị Udāyī thường bị quở trách trong một số bài kinh khác.
+**Đối chiếu ngôn ngữ.** Pāḷi *Udāyī* · Hán phiên **優陀夷 (Ưu-đà-di)** · English *Udāyī*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn66), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
