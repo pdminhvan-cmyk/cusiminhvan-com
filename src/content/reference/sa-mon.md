@@ -1,0 +1,26 @@
+---
+term: "Sa-môn (samaṇa)"
+type: thuat-ngu
+aliases: ["sa-môn", "samaṇa", "sa môn", "沙門", "ẩn sĩ"]
+summary: "Người xuất gia tu hành thời Đức Phật; theo nghĩa chữ là 'người nỗ lực' và 'người đã làm lắng dịu điều ác'. Đức Phật dạy danh xưng Sa-môn không do hình tướng mà do đoạn trừ phiền não, tột cùng là đoạn tận lậu hoặc."
+posts:
+  - slug: "mn40-tieu-kinh-xom-ngua-culaassapura"
+    title: "MN40 - Tiểu Kinh Xóm Ngựa (Cūḷaassapura Sutta)"
+related:
+  - label: "MN40 — Tiểu Kinh Xóm Ngựa"
+    url: "/blog/mn40-tieu-kinh-xom-ngua-culaassapura/"
+  - label: "Khổ hạnh (dukkarakārikā)"
+    url: "/tra-cuu/kho-hanh/"
+  - label: "Lậu hoặc (āsava)"
+    url: "/tra-cuu/lau-hoac/"
+updated: 2026-10-24
+---
+
+**Định nghĩa.** *Samaṇa* (Pāḷi; Sanskrit *śramaṇa*) chỉ chung những người từ bỏ đời sống gia đình để tu hành — một tầng lớp phổ biến ở Ấn Độ thời Đức Phật, bên cạnh các *bà-la-môn*. Gốc từ động từ *√śram* "nỗ lực, gắng sức", nên nghĩa đen là "người nỗ lực (tu tập)". Kinh điển Phật giáo còn giải theo lối chơi chữ với *samita* / *sama* "được làm cho lắng dịu": Sa-môn là "người đã làm lắng dịu (các điều ác)". Hán phiên âm là <span class="han">沙門</span>, cũng dịch nghĩa là "cần tức" (siêng tu, dứt ác).
+
+**Đức Phật định nghĩa lại.** Trong [Tiểu Kinh Xóm Ngựa (MN40)](/blog/mn40-tieu-kinh-xom-ngua-culaassapura/), Đức Phật nhấn mạnh rằng người ta *gọi* các Tỷ-kheo là "Sa-môn" và các vị *tự nhận* là Sa-môn, cho nên phải sống sao cho **danh xưng ấy chân chính**. Ngài bác bỏ quan niệm Sa-môn hạnh nằm ở hình tướng bên ngoài — đắp y, lõa thể, bện tóc, sống ngoài trời… — vì vẫn có người giữ các hạnh ấy mà lòng đầy tham, sân, tà kiến. Sa-môn thật sự là người **đoạn trừ các cấu uế của Sa-môn**; và theo nghĩa tối thượng (*paramattha*), "Sa-môn nhờ đoạn tận lậu hoặc" (*āsavānaṁ khayā samaṇo hoti*) — tức bậc đã sạch mọi [lậu hoặc](/tra-cuu/lau-hoac/).
+
+**Đối chiếu ngôn ngữ.** Pāḷi *samaṇa* · Sanskrit **śramaṇa** · Hán **沙門** (sa-môn), **勤息** (cần tức) · English *ascetic, mendicant, contemplative*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral — MN 40](https://suttacentral.net/mn40), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
