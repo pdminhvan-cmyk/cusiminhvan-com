@@ -1,0 +1,28 @@
+---
+term: "Nhất lai (Tư-đà-hàm)"
+type: thuat-ngu
+aliases: ["Nhất lai", "Tư-đà-hàm", "sakadāgāmī", "Nhất hoàn"]
+summary: "Bậc Thánh thứ hai trong bốn quả: người chỉ còn trở lại cõi dục một lần nữa rồi chấm dứt khổ. Hán phiên âm Tư-đà-hàm, dịch nghĩa Nhất lai."
+posts:
+  - slug: "mn34-tieu-kinh-nguoi-chan-bo-culagopalaka"
+    title: "MN34 - Tiểu Kinh Người Chăn Bò"
+related:
+  - label: "Dự lưu (Tu-đà-hoàn)"
+    url: "/tra-cuu/du-luu/"
+  - label: "Bất lai (A-na-hàm)"
+    url: "/tra-cuu/bat-lai/"
+  - label: "Kiết sử"
+    url: "/tra-cuu/kiet-su/"
+updated: 2026-10-24
+---
+
+**Định nghĩa.** Pāḷi *sakadāgāmī* — "người trở lại (*āgāmī*) một lần (*sakad*)"; Hán phiên âm <span class="han">斯陀含</span>, Việt đọc **Tư-đà-hàm**, dịch nghĩa **Nhất lai** (cũng gọi Nhất hoàn). Đây là bậc thứ hai trong bốn quả Thánh, giữa [Dự lưu](/tra-cuu/du-luu/) và [Bất lai](/tra-cuu/bat-lai/).
+
+**Đặc điểm.** Bậc Nhất lai đã đoạn **ba [kiết sử](/tra-cuu/kiet-su/)** đầu (thân kiến, hoài nghi, giới cấm thủ) như bậc Dự lưu, và còn **làm muội lược** (*tanuttā*) tham, sân, si. Vì tham sân si chưa dứt hẳn mà chỉ còn mỏng, vị ấy sẽ "trở lại đời này một lần nữa" rồi mới diệt tận khổ đau — do đó gọi là "nhất lai".
+
+**Trong MN34.** [Tiểu Kinh Người Chăn Bò](/blog/mn34-tieu-kinh-nguoi-chan-bo-culagopalaka/) ví bậc Nhất lai với **"những con bò đực con, lớn, những con bò cái con, lớn"** vượt dòng sông Hằng an toàn: "những Tỷ-kheo đã diệt trừ ba kiết sử, làm giảm thiểu tham, sân, si, chứng quả Nhất lai, sau khi trở lại đời này một lần nữa, sẽ diệt tận khổ đau".
+
+**Đối chiếu ngôn ngữ.** Pāḷi *sakadāgāmī* · Sanskrit *sakṛdāgāmin* · Hán <span class="han">斯陀含</span> / <span class="han">一來</span> · English *once-returner*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn34), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka).

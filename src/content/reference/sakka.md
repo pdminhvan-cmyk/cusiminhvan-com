@@ -1,0 +1,26 @@
+---
+term: "Thiên chủ Sakka (Sakka devānaminda)"
+type: nhan-vat
+aliases: ["Sakka", "Đế Thích", "Thiên chủ Đế Thích", "Kosiya"]
+summary: "Vị đứng đầu chư thiên cõi trời Ba mươi ba (Tāvatiṁsa); trong MN37 đến hỏi Phật về ái tận giải thoát, còn được gọi bằng tên tộc Kosiya."
+posts:
+  - slug: "mn37-tieu-kinh-doan-tan-ai-culatanhasankhaya"
+    title: "MN37 - Tiểu Kinh Đoạn Tận Ái"
+related:
+  - label: "MN37 - Tiểu Kinh Đoạn Tận Ái"
+    url: "/blog/mn37-tieu-kinh-doan-tan-ai-culatanhasankhaya/"
+  - label: "Cõi trời Ba mươi ba (Tāvatiṁsa)"
+    url: "/tra-cuu/tavatimsa/"
+updated: 2026-10-24
+---
+
+**Giới thiệu.** *Sakka devānaminda* — "Sakka, vua của chư thiên" — là vị đứng đầu chư thiên [cõi trời Ba mươi ba](/tra-cuu/tavatimsa/) (Tāvatiṁsa). Trong kinh điển, Sakka là một cư sĩ hộ pháp, nhiều lần đến thưa hỏi Đức Phật; vị ấy cũng có tên tộc **Kosiya**, mà Tôn giả Mahāmoggallāna dùng để gọi trong [MN37](/blog/mn37-tieu-kinh-doan-tan-ai-culatanhasankhaya/).
+
+**Vai trò trong MN37.** Sakka đến hỏi Phật — một cách tóm tắt — thế nào là một Tỷ-kheo *ái tận giải thoát*; sau khi nghe liền hoan hỷ tín thọ rồi biến mất. Về sau, bị Tôn giả Mahāmoggallāna rung chuyển lâu đài Vejayanta cho tỉnh ngộ, Sakka thuật lại trọn vẹn lời Phật, chứng tỏ đã thật sự lãnh hội.
+
+**Tiền thân (theo Chú giải).** Chú giải Trung Bộ (tr. 756–757) kể Sakka tiền thân là thanh niên **Magha** ở làng Acalagāma xứ Magadha, cùng ba mươi hai người bạn làm nhiều việc phước (dọn đường, dựng cầu, nhà nghỉ), nhờ đó sinh làm vua cõi trời Ba mươi ba.
+
+**Đối chiếu ngôn ngữ.** Pāḷi *Sakka* · Sanskrit **Śakra** · Hán <span class="han">帝釋</span> (Đế Thích) · English *Sakka, lord of gods*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn37), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
