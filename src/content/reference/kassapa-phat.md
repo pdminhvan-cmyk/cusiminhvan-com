@@ -1,0 +1,26 @@
+---
+term: "Phật Kassapa (Ca-diếp)"
+type: nhan-vat
+aliases: ["Kassapa", "Phật Kassapa", "Kassapa Buddha", "Phật Ca-diếp", "Ca-diếp Phật"]
+summary: "Một vị Phật quá khứ — vị Chánh Ðẳng Giác thứ ba trong bốn vị của hiền kiếp này (Kakusandha, Koṇāgamana, Kassapa, Gotama), ngay trước Đức Phật Gotama. Trong Kinh Ghaṭikāra (MN81), Ngài có đệ tử hộ trì bậc nhất là thợ gốm Ghaṭīkāra, và thanh niên Jotipāla (tiền thân Phật Gotama) xuất gia dưới Ngài."
+posts:
+  - slug: "mn81-kinh-ghatikara-ghatikara"
+    title: "MN81 - Kinh Ghaṭikāra (Ghaṭikāra Sutta)"
+related:
+  - label: "Phật Kakusandha (Câu-lưu-tôn)"
+    url: "/tra-cuu/kakusandha/"
+  - label: "Thợ gốm Ghaṭīkāra"
+    url: "/tra-cuu/ghatikara/"
+  - label: "Thanh niên Jotipāla"
+    url: "/tra-cuu/jotipala/"
+updated: 2026-10-25
+---
+
+**Giới thiệu.** *Kassapa* (Hán phiên âm: Ca-diếp) là một vị **Phật quá khứ**. Theo truyền thống Thượng toạ bộ, Ngài là vị Chánh Ðẳng Giác **thứ ba** xuất hiện trong hiền kiếp (*bhadda-kappa*) hiện tại — sau [Kakusandha](/tra-cuu/kakusandha/) và Koṇāgamana, và **ngay trước** [Đức Phật Gotama](/tra-cuu/duc-phat/) của chúng ta. Cần phân biệt Phật Kassapa (một vị Phật quá khứ) với Tôn giả [Mahā Kassapa](/tra-cuu/mahakassapa/) (đại đệ tử "đệ nhất đầu-đà" của Phật Gotama) — hai nhân vật hoàn toàn khác nhau dù trùng tên.
+
+**Trong Kinh Ghaṭikāra (MN81).** [MN81](/blog/mn81-kinh-ghatikara-ghatikara/) do Đức Phật Gotama kể lại: tại thị trấn Vebhaliṅga thời Phật Kassapa, Ngài có người hộ trì bậc nhất (*aggupaṭṭhāka*) là thợ gốm [Ghaṭīkāra](/tra-cuu/ghatikara/). Phật Kassapa đối xử với Ghaṭīkāra "như người trong nhà" — tự lấy cơm cháo nơi bếp mà dùng, cho chư Tăng dỡ cả mái cỏ nhà Ghaṭīkāra để lợp cốc. Chính dưới Phật Kassapa, thanh niên [Jotipāla](/tra-cuu/jotipala/) — **tiền thân của Phật Gotama** — đã xuất gia thọ đại giới.
+
+**Lưu ý.** Tiểu sử đầy đủ của các vị Phật quá khứ được trình bày trong Kinh Đại Bổn (*Mahāpadāna*, Trường Bộ 14); bài này chỉ giới thiệu theo những gì nêu trong MN81.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral — MN81](https://suttacentral.net/mn81), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

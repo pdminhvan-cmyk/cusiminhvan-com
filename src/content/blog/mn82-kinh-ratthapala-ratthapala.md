@@ -1,0 +1,371 @@
+---
+title: "MN82 - Kinh Raṭṭhapāla (Raṭṭhapāla Sutta)"
+description: "Công tử Raṭṭhapāla nhịn ăn bảy bữa để được xuất gia, đắc A-la-hán, rồi về nhà từ chối cả kho vàng lẫn vợ cũ, và giảng vua bốn sự thật về thế gian."
+pubDate: 2026-10-25T09:00:00+07:00
+category: "kinh-dien"
+subcategory: "kinh-trung-bo"
+tags: ["trung bộ", "mn82", "raṭṭhapāla", "vua koravya", "xuất gia", "bốn thuyết giáo", "vô thường", "tham ái", "thiện nam tử"]
+work: "Majjhima Nikāya (Trung Bộ)"
+heroImage: "/images/posts/mn82-hero-v1.webp"
+heroAlt: "Tỳ-kheo Raṭṭhapāla đứng ôm bát trước cổng ngôi nhà giàu có của cha, từ chối đống vàng bày trên nền — Kinh Raṭṭhapāla, MN82"
+source: "SuttaCentral — MN 82 (Raṭṭhapāla Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Tại thị trấn Thullakoṭṭhika xứ [Kuru](/tra-cuu/kuru/), công tử [Raṭṭhapāla](/tra-cuu/ratthapala/) — con một gia đình thượng tộc — nghe Thế Tôn thuyết pháp liền muốn xuất gia. Cha mẹ nhất mực không cho; chàng nằm xuống đất nhịn ăn tới bảy bữa, "chết ở đây hoặc được đi tu", buộc cha mẹ phải bằng lòng. Xuất gia rồi, chàng sống viễn ly và chứng quả [A-la-hán](/tra-cuu/a-la-han/). Khi trở về thăm nhà, chàng bị chính cha mình sỉ nhục, rồi bị cha dùng một đống vàng và các người vợ cũ ra níu kéo hoàn tục — chàng từ chối hết. Cuối cùng chàng giảng cho [vua Koravya](/tra-cuu/koravya/) **bốn thuyết giáo Chánh pháp**: thế giới vô thường đi đến hủy diệt, vô hộ vô chủ, vô sở hữu phải bỏ lại tất cả, và thiếu thốn nô lệ cho tham ái.
+
+## Bối cảnh
+
+Kinh mở ra khi Thế Tôn đang du hành giữa dân chúng [Kuru](/tra-cuu/kuru/) cùng đại chúng Tỷ-kheo, đến một thị trấn tên [Thullakoṭṭhika](/tra-cuu/thullakotthika/). Theo [Chú giải](https://sudhamma.net/chu-giai-thai-viet/kinh-so-82-giai-thich-kinh-ra%e1%b9%ad%e1%b9%adhapala.html), tên thị trấn nghĩa là "nơi kho lúa đầy ắp", vì xứ ấy quanh năm được mùa, thóc lúa chất đầy kho.
+
+<div class="kinh"><div class="kinh-head">Mở đầu - MN82 1</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā kurūsu cārikaṁ caramāno mahatā bhikkhusaṅghena saddhiṁ yena thullakoṭṭhikaṁ nāma kurūnaṁ nigamo tadavasari.</p>
+<p class="viet">Như vầy tôi nghe.</p>
+<p class="viet">Một thời Thế Tôn du hành ở giữa dân chúng Kuru, cùng với đại chúng Tỷ-kheo, và đi đến một thị trấn của dân chúng Kuru tên là Thullakotthita</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:1.1–1.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+Các Bà-la-môn và gia chủ ở Thullakoṭṭhika nghe tiếng đồn tốt đẹp về Sa-môn Gotama — rằng Ngài là [bậc A-la-hán, Chánh Ðẳng Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Ðiều Ngự Trượng Phu, Thiên Nhơn Sư, Phật, Thế Tôn](/tra-cuu/duc-phat/), và rằng Ngài thuyết pháp "sơ thiện, trung thiện, hậu thiện". Họ kéo đến; người thì đảnh lễ, người chào hỏi, người chắp tay, người xưng tên dòng họ, người lặng lẽ ngồi xuống — rồi Thế Tôn dùng pháp thoại khích lệ, làm cho họ phấn khởi, hoan hỷ.
+
+## Raṭṭhapāla khởi tâm xuất gia
+
+Trong hội chúng hôm ấy có công tử [Raṭṭhapāla](/tra-cuu/ratthapala/), con trai một gia đình thượng tộc tại chính Thullakoṭṭhika. Nghe pháp xong, một ý nghĩ dấy lên trong lòng chàng.
+
+<div class="kinh"><div class="kinh-head">Ý nghĩ của Raṭṭhapāla - MN82 4</div><div class="kinh-body">
+<p class="pali">Tena kho pana samayena raṭṭhapālo nāma kulaputto tasmiṁyeva thullakoṭṭhike aggakulassa putto tissaṁ parisāyaṁ nisinno hoti. Atha kho raṭṭhapālassa kulaputtassa etadahosi: “yathā yathā khvāhaṁ bhagavatā dhammaṁ desitaṁ ājānāmi, nayidaṁ sukaraṁ agāraṁ ajjhāvasatā ekantaparipuṇṇaṁ ekantaparisuddhaṁ saṅkhalikhitaṁ brahmacariyaṁ carituṁ. Yannūnāhaṁ kesamassuṁ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṁ pabbajeyyan”ti.</p>
+<p class="viet">Như ta được hiểu lời Thế Tôn thuyết pháp, thời sống tại gia đình thật không dễ gì thực hành Phạm hạnh hoàn toàn viên mãn, hoàn toàn trong sạch, trắng bạch như vỏ ốc.</p>
+<p class="viet">Vậy ta hãy cạo bỏ râu tóc, đắp áo cà-sa, xuất gia, từ bỏ gia đình, sống không gia đình”.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:4.1–4.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+Đợi các Bà-la-môn, gia chủ hoan hỷ tín thọ ra về, Raṭṭhapāla mới một mình đến xin Thế Tôn cho xuất gia và thọ đại giới. Nhưng Thế Tôn đặt ra một điều kiện mà Ngài giữ nghiêm kể từ khi [hoàng tử Rāhula](/tra-cuu/rahula/) xuất gia:
+
+<div class="kinh"><div class="kinh-head">Phải được cha mẹ cho phép - MN82 6</div><div class="kinh-body">
+<p class="pali">“Anuññātosi pana tvaṁ, raṭṭhapāla, mātāpitūhi agārasmā anagāriyaṁ pabbajjāyā”ti? “Na khohaṁ, bhante, anuññāto mātāpitūhi agārasmā anagāriyaṁ pabbajjāyā”ti. “Na kho, raṭṭhapāla, tathāgatā ananuññātaṁ mātāpitūhi puttaṁ pabbājentī”ti. “Svāhaṁ, bhante, tathā karissāmi yathā maṁ mātāpitaro anujānissanti agārasmā anagāriyaṁ pabbajjāyā”ti.</p>
+<p class="viet">Ông có được cha mẹ bằng lòng cho Ông xuất gia chưa?</p>
+<p class="viet">con chưa được cha mẹ bằng lòng cho con xuất gia.</p>
+<p class="viet">Như Lai không có cho ai xuất gia nếu không được cha mẹ người ấy bằng lòng.</p>
+<p class="viet">con sẽ làm những gì cần thiết để cha mẹ bằng lòng cho con được xuất gia, từ bỏ gia đình, sống không gia đình.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:6.6–6.9</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+## Ba lần thưa cha mẹ, nằm xuống nhịn ăn
+
+Về nhà, Raṭṭhapāla thưa với cha mẹ nguyên lời nguyện ấy. Cha mẹ chàng — chỉ có một người con — đáp lại bằng tình thương quyết liệt:
+
+<div class="kinh"><div class="kinh-head">Cha mẹ từ chối - MN82 7</div><div class="kinh-body">
+<p class="pali">“tvaṁ khosi, tāta raṭṭhapāla, amhākaṁ ekaputtako piyo manāpo sukhedhito sukhaparibhato. Na tvaṁ, tāta raṭṭhapāla, kassaci dukkhassa jānāsi. (…) Maraṇenapi te mayaṁ akāmakā vinā bhavissāma. Kiṁ pana mayaṁ taṁ jīvantaṁ anujānissāma agārasmā anagāriyaṁ pabbajjāyā”ti?</p>
+<p class="viet">con là đứa con độc nhất của mẹ cha, khả ái, dễ thương, được sống trong an lạc, được nuôi dưỡng trong an lạc. Này con thân yêu Raṭṭḥapāla , con không biết gì về đau khổ. Này con thân yêu Raṭṭḥapāla , hãy đến ăn, hãy uống và hãy ăn chơi. Ăn, uống, ăn chơi, con có thể thụ hưởng các ái dục và sung sướng làm các phước đức. Chúng ta không bằng lòng cho con được xuất gia, từ bỏ gia đình, sống không gia đình. Nếu con có chết, chúng ta còn không muốn không có mặt con, huống nay con còn sống, chúng ta lại bằng lòng cho con được xuất gia, từ bỏ gia đình, sống không gia đình!</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:7.6–7.9</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+Chàng thưa lần thứ hai, lần thứ ba, vẫn bị khước từ. Không lay chuyển được cha mẹ, chàng chọn một cách dứt khoát:
+
+<div class="kinh"><div class="kinh-head">Nằm xuống đất trần - MN82 7</div><div class="kinh-body">
+<p class="pali">Atha kho raṭṭhapālo kulaputto: “na maṁ mātāpitaro anujānanti agārasmā anagāriyaṁ pabbajjāyā”ti tattheva anantarahitāya bhūmiyā nipajji: “idheva me maraṇaṁ bhavissati pabbajjā vā”ti.</p>
+<p class="viet">liền ngay tại chỗ ấy nằm xuống trên đất trần và nói</p>
+<p class="viet">Ta sẽ chết ở đây, hay được xuất gia.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:7.20–7.22</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+> **Ghi chú đối chiếu (§7).** Bản Pāḷi và bản Anh (Sujato) kể rõ chàng "không ăn một bữa, hai bữa… cho đến bảy bữa" (*ekampi bhattaṁ na bhuñji… sattapi bhattāni na bhuñji*); bản Việt HT. Thích Minh Châu lược chi tiết "bảy bữa" này, chỉ ghi chàng nằm xuống thề chết hoặc được đi tu.
+
+## Cha mẹ và bạn hữu khẩn cầu
+
+Cha mẹ chàng lại khẩn khoản — lần này thêm cả lời mời gọi hưởng lạc:
+
+<div class="kinh"><div class="kinh-head">Hãy đứng dậy, ăn uống, vui chơi - MN82 8</div><div class="kinh-body">
+<p class="pali">Uṭṭhehi, tāta raṭṭhapāla, bhuñja ca piva ca paricārehi ca; bhuñjanto pivanto paricārento kāme paribhuñjanto puññāni karonto abhiramassu. Na taṁ mayaṁ anujānāma agārasmā anagāriyaṁ pabbajjāya. Maraṇenapi te mayaṁ akāmakā vinā bhavissāma. Kiṁ pana mayaṁ taṁ jīvantaṁ anujānissāma agārasmā anagāriyaṁ pabbajjāyā”ti?</p>
+<p class="viet">Hãy đứng dậy, này con thân yêu Raṭṭḥapāla , hãy ăn, hãy uống, hãy vui chơi. Ăn, uống, vui chơi, con có thể thụ hưởng các ái dục và sung sướng làm các phước đức. Chúng ta không bằng lòng cho con được xuất gia, từ bỏ gia đình, sống không gia đình. Nếu con có chết, chúng ta còn không muốn không có mặt con, huống nay con còn sống, chúng ta lại bằng lòng cho con được xuất gia, từ bỏ gia đình, sống không gia đình!</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:8.6–8.10</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+Raṭṭhapāla giữ im lặng cả ba lần. Cha mẹ bèn nhờ **các bạn hữu** của chàng đến can — những người bạn lặp lại y nguyên lời cha mẹ ("bạn là con độc nhất… hãy đứng dậy ăn uống vui chơi…"), và cả ba lần chàng cũng chỉ im lặng. Thấy vậy, chính các bạn hữu quay sang thuyết phục cha mẹ, bằng một lập luận rất đời:
+
+<div class="kinh"><div class="kinh-head">Bạn hữu thuyết phục cha mẹ - MN82 11</div><div class="kinh-body">
+<p class="pali">Sace tumhe raṭṭhapālaṁ kulaputtaṁ nānujānissatha agārasmā anagāriyaṁ pabbajjāya, tattheva maraṇaṁ āgamissati. Sace pana tumhe raṭṭhapālaṁ kulaputtaṁ anujānissatha agārasmā anagāriyaṁ pabbajjāya, pabbajitampi naṁ dakkhissatha. Sace raṭṭhapālo kulaputto nābhiramissati agārasmā anagāriyaṁ pabbajjāya, kā tassa aññā gati bhavissati? Idheva paccāgamissati. Anujānātha raṭṭhapālaṁ kulaputtaṁ agārasmā anagāriyaṁ pabbajjāyā”ti. “Anujānāma, tātā, raṭṭhapālaṁ kulaputtaṁ agārasmā anagāriyaṁ pabbajjāya. Pabbajitena ca pana mātāpitaro uddassetabbā”ti.</p>
+<p class="viet">Nếu Cha Mẹ không bằng lòng cho thiện nam tử Raṭṭḥapāla xuất gia, từ bỏ gia đình, sống không gia đình, thời Raṭṭḥapāla sẽ chết ở tại chỗ ấy.</p>
+<p class="viet">chúng ta bằng lòng cho phép thiện nam tử Raṭṭḥapāla xuất gia, từ bỏ gia đình, sống không gia đình, nhưng sau khi xuất gia, cần phải về thăm cha mẹ.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:11.4–11.9</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+Cha mẹ bằng lòng, với một điều kiện: xuất gia rồi phải về thăm nhà. Nghe tin, Raṭṭhapāla đứng dậy, lấy lại sức, trở lại thưa Thế Tôn rằng đã được cha mẹ cho phép.
+
+## Xuất gia và chứng quả A-la-hán
+
+Raṭṭhapāla được xuất gia và thọ đại giới. Nửa tháng sau, Thế Tôn rời Thullakoṭṭhika đi đến [Sāvatthī](/tra-cuu/savatthi/), trú tại [Jetavana](/tra-cuu/ky-vien/), tu viện của [Anāthapiṇḍika](/tra-cuu/anathapindika/). Sống một mình, viễn ly, tinh tấn, Tôn giả Raṭṭhapāla không bao lâu đạt mục đích tối hậu của đời xuất gia.
+
+<div class="kinh"><div class="kinh-head">Chứng vô thượng cứu cánh - MN82 14</div><div class="kinh-body">
+<p class="pali">Atha kho āyasmā raṭṭhapālo eko vūpakaṭṭho appamatto ātāpī pahitatto viharanto nacirasseva—yassatthāya kulaputtā sammadeva agārasmā anagāriyaṁ pabbajanti, tadanuttaraṁ—brahmacariyapariyosānaṁ diṭṭheva dhamme sayaṁ abhiññā sacchikatvā upasampajja vihāsi. “Khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyā”ti abbhaññāsi. Aññataro kho panāyasmā raṭṭhapālo arahataṁ ahosi.</p>
+<p class="viet">sống một mình, viễn ly, không phóng dật, nhiệt tâm, tinh tấn, không bao lâu đạt được mục đích mà các thiện nam tử chơn chánh xuất gia, từ bỏ gia đình, sống không gia đình hướng đến, tức là tự chứng ngộ với thắng trí, chứng đạt và an trú ngay trong hiện tại vô thượng cứu cánh Phạm hạnh. Vị ấy biết: “Sanh đã tận, Phạm hạnh đã thành, những việc nên làm đã làm, không còn phải trở lui ở đời này nữa”. Tôn giả Raṭṭḥapāla trở thành một vị A-la-hán nữa.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:14.1–14.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+## Xin phép về thăm cha mẹ
+
+Giữ lời hứa thuở trước, Tôn giả xin Thế Tôn cho về thăm cha mẹ. Thế Tôn lấy tâm mình dò biết tâm Tôn giả — biết chàng không thể nào từ bỏ tu học mà hoàn tục — nên chấp thuận:
+
+<div class="kinh"><div class="kinh-head">Hãy làm điều hợp thời - MN82 15</div><div class="kinh-body">
+<p class="pali">Atha kho bhagavā āyasmato raṭṭhapālassa cetasā ceto paricca manasākāsi. Yathā bhagavā aññāsi: “abhabbo kho raṭṭhapālo kulaputto sikkhaṁ paccakkhāya hīnāyāvattitun”ti, atha kho bhagavā āyasmantaṁ raṭṭhapālaṁ etadavoca: “yassadāni tvaṁ, raṭṭhapāla, kālaṁ maññasī”ti.</p>
+<p class="viet">Thế Tôn với tâm của mình tìm hiểu tâm tư Tôn giả Raṭṭḥapāla . Khi Thế Tôn được biết thiện nam tử Raṭṭḥapāla không thể từ bỏ tu học, trở lại hoàn tục, liền nói với Tôn giả Raṭṭḥapāla</p>
+<p class="viet">nay Ông hãy làm những gì Ông nghĩ là hợp thời.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:15.3–15.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+Tôn giả tuần tự du hành về Thullakoṭṭhika, trú tại vườn Lộc Uyển (Migacīra) của [vua Koravya](/tra-cuu/koravya/), rồi vào buổi sáng đắp y cầm bát, khất thực từng nhà một cho đến tận nhà cha mình.
+
+## Trở về nhà: chỉ nhận được lời sỉ nhục
+
+Người cha đang chải tóc ở gian cửa giữa. Thấy đứa con từ xa đi tới trong hình tướng [Sa-môn](/tra-cuu/sa-mon/), ông không mừng mà buông lời cay đắng:
+
+<div class="kinh"><div class="kinh-head">Lời trách của người cha - MN82 17</div><div class="kinh-body">
+<p class="pali">“imehi muṇḍakehi samaṇakehi amhākaṁ ekaputtako piyo manāpo pabbājito”ti. Atha kho āyasmā raṭṭhapālo sakapitu nivesane neva dānaṁ alattha na paccakkhānaṁ; aññadatthu akkosameva alattha.</p>
+<p class="viet">Chính vì những Sa-môn đầu trọc này mà đứa con độc nhất của chúng ta, khả ái, dễ thương đã xuất gia.</p>
+<p class="viet">không được bố thí, không nhận được lời từ chối, chỉ nhận được lời sĩ nhục.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:17.4–17.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+Lúc ấy, một nữ tỳ trong nhà định đem đổ nồi cháo thiu đêm qua. Tôn giả xin bà đổ vào bát mình. Khi rót cháo, nữ tỳ nhận ra tướng tay, chân và giọng nói của cậu chủ cũ, liền chạy vào báo mẹ Tôn giả; người mẹ hứa: nếu nói đúng sự thật sẽ cho nữ tỳ thoát phận nô lệ, rồi vội báo cho người cha.
+
+## Ăn cháo thiu bên bức tường
+
+Tôn giả đang ngồi dựa tường ăn cháo thiu thì người cha tới, trách sao con lại ăn thứ ấy, bảo con "hãy vào nhà của con". Câu trả lời của Tôn giả vạch rõ chàng đã thuộc về một đời sống khác:
+
+<div class="kinh"><div class="kinh-head">Người xuất gia lấy đâu ra nhà - MN82 19</div><div class="kinh-body">
+<p class="pali">“Kuto no, gahapati, amhākaṁ gehaṁ agārasmā anagāriyaṁ pabbajitānaṁ? Anagārā mayaṁ, gahapati. Agamamha kho te, gahapati, gehaṁ, tattha neva dānaṁ alatthamha na paccakkhānaṁ; aññadatthu akkosameva alatthamhā”ti.</p>
+<p class="viet">Thưa gia chủ, chỗ nào là nhà của chúng tôi, những người xuất gia, từ bỏ gia đình, sống không gia đình? Chúng tôi là những người không gia đình, thưa gia chủ! Chúng tôi có đến nhà của gia chủ, thưa gia chủ, nhưng tại đấy, chúng tôi không nhận được bố thí, không nhận được lời từ chối, chỉ nhận được lời sỉ nhục.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:19.5–19.8</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+Người cha nài mời con thọ trai ngày hôm sau; Tôn giả im lặng nhận lời.
+
+## Cha dùng vàng và các người vợ cũ để níu giữ
+
+![Minh hoạ: Tỳ-kheo Raṭṭhapāla ôm bát đứng trước nhà cha, từ chối đống vàng bày trên nền, bên cạnh người cha và các người vợ cũ đang khẩn cầu — MN82](/images/posts/mn82-canh-ratthapala-v1.webp)
+
+Người cha cho chất vàng nén và tiền vàng thành một đống lớn, lấy màn che, lại gọi các người vợ cũ của Tôn giả trang điểm lộng lẫy như xưa. Sáng sau, khi Tôn giả đến ngồi, ông mở đống vàng ra, chỉ "tài sản của mẹ, của cha, của tổ tiên" và giục con [hoàn tục](/tra-cuu/hoan-tuc/) hưởng của. Tôn giả đáp bằng một hình ảnh dứt khoát:
+
+<div class="kinh"><div class="kinh-head">Hãy đổ đống vàng xuống sông Hằng - MN82 22</div><div class="kinh-body">
+<p class="pali">“idaṁ te, tāta raṭṭhapāla, mātu mattikaṁ dhanaṁ, aññaṁ pettikaṁ, aññaṁ pitāmahaṁ. Sakkā, tāta raṭṭhapāla, bhoge ca bhuñjituṁ puññāni ca kātuṁ. Ehi tvaṁ, tāta raṭṭhapāla, hīnāyāvattitvā bhoge ca bhuñjassu puññāni ca karohī”ti. “Sace me tvaṁ, gahapati, vacanaṁ kareyyāsi, imaṁ hiraññasuvaṇṇassa puñjaṁ sakaṭe āropetvā nibbāhāpetvā majjhegaṅgāya nadiyā sote opilāpeyyāsi. Taṁ kissa hetu? Ye uppajjissanti hi te, gahapati, tatonidānaṁ sokaparidevadukkhadomanassupāyāsā”ti.</p>
+<p class="viet">đây là tiền tài của mẹ, kia là tiền tài của cha, kia là tiền tài của tổ tiên. Này con thân yêu Raṭṭḥapāla , con có thể thụ hưởng tài vật và làm các phước đức. Này con thân yêu Raṭṭḥapāla , hãy từ bỏ tu học, hoàn tục thụ hưởng các tài vật và làm các phước đức.</p>
+<p class="viet">nếu gia chủ làm theo lời nói của tôi, sau khi chồng chất đống vàng nén và tiền vàng này vào trong các xe, sau khi cho chở và hạ xuống giữa sông Hằng, hãy đổ đống vàng này vào giữa dòng sông. Vì sao vậy? Này gia chủ, vì do nhân duyên này, mà sầu, bi, khổ, ưu, não sẽ khởi lên cho gia chủ.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:22.2–22.7</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+Rồi các người vợ cũ ôm lấy chân chàng mà hỏi — một câu hỏi để lộ cả một thế giới tưởng tượng của người đời:
+
+<div class="kinh"><div class="kinh-head">Không vì thiên nữ nào - MN82 23</div><div class="kinh-body">
+<p class="pali">Atha kho āyasmato raṭṭhapālassa purāṇadutiyikā paccekaṁ pādesu gahetvā āyasmantaṁ raṭṭhapālaṁ etadavocuṁ: “kīdisā nāma tā, ayyaputta, accharāyo yāsaṁ tvaṁ hetu brahmacariyaṁ carasī”ti? “Na kho mayaṁ, bhaginī, accharānaṁ hetu brahmacariyaṁ carāmā”ti. “Bhaginivādena no ayyaputto raṭṭhapālo samudācaratī”ti tā tattheva mucchitā papatiṁsu.</p>
+<p class="viet">vì thiên nữ nào mà phu quân sống phạm hạnh?</p>
+<p class="viet">không phải vì thiên nữ nào mà chúng tôi sống phạm hạnh.</p>
+<p class="viet">đối với chúng ta gọi chúng ta là bà chị.</p>
+<p class="viet">Nói lên như vậy, (các người vợ cũ) liền ngã xuống đất, bất tỉnh.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:23.1–23.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+Nghe chàng gọi mình bằng "bà chị" — chứ không phải "phu quân" của họ nữa — các nàng ngất xỉu. Tôn giả bảo cha: nếu muốn bố thí đồ ăn thì cho, chớ phiền nhiễu; rồi thọ trai, ăn xong, đứng ngay dậy nói bài kệ.
+
+## Bài kệ quán tấm thân trang điểm
+
+<div class="kinh"><div class="kinh-head">Kệ quán thân - MN82 25</div><div class="kinh-body">
+<p class="pali">“Passa cittīkataṁ bimbaṁ, arukāyaṁ samussitaṁ; Āturaṁ bahusaṅkappaṁ, yassa natthi dhuvaṁ ṭhiti. Passa cittīkataṁ rūpaṁ, maṇinā kuṇḍalena ca; Aṭṭhi tacena onaddhaṁ, saha vatthebhi sobhati. Alattakakatā pādā, mukhaṁ cuṇṇakamakkhitaṁ; Alaṁ bālassa mohāya, no ca pāragavesino. Aṭṭhāpadakatā kesā, nettā añjanamakkhitā; Alaṁ bālassa mohāya, no ca pāragavesino. Añjanīva navā cittā, pūtikāyo alaṅkato; Alaṁ bālassa mohāya, no ca pāragavesino. Odahi migavo pāsaṁ, nāsadā vākaraṁ migo; Bhutvā nivāpaṁ gacchāma, kandante migabandhake”ti.</p>
+<p class="viet">Hãy nhìn hình bóng trang sức này,<br>Một nhóm vết thương được tích tụ,<br>Bệnh nhiều, tham tưởng cũng khá nhiều,<br>Nhưng không gì kiên cố, thường trú.</p>
+<p class="viet">Hãy nhìn dung mạo trang sức này,<br>Với các châu báu, với vòng tai,<br>Một bộ xương được da bao phủ,<br>Ðược y phục làm cho sáng chói.</p>
+<p class="viet">Chân được sơn với son với sáp,<br>Mặt được thoa với phấn, với bột,<br>Vừa đủ làm mê hoặc kẻ ngu,<br>Nhưng vô phương kẻ cầu bờ giác.</p>
+<p class="viet">Tóc được uốn bảy vòng, bảy lớp,<br>Mắt được xoa với thuốc, với son,<br>Vừa đủ làm mê hoặc kẻ ngu,<br>Nhưng vô phương kẻ cầu bờ giác.</p>
+<p class="viet">Như hộp thuốc trang hoàng mới mẻ,<br>Là uế thân được điểm thời trang,<br>Vừa đủ làm mê hoặc kẻ ngu,<br>Nhưng vô phương kẻ cầu bờ giác.</p>
+<p class="viet">Người thợ săn đặt bày lưới sập,<br>Loài nai khôn chẳng chạm bén chân,<br>Ăn lúa xong, chúng ta lên đường,<br>Mặc cho kẻ bắt nai than khóc.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:25.1–25.24</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+Nói kệ xong, Tôn giả đi về vườn Lộc Uyển, ngồi nghỉ trưa dưới một gốc cây.
+
+## Vua Koravya tìm đến
+
+Vua Koravya sai người giữ vườn dọn Lộc Uyển để đi ngắm cảnh. Người giữ vườn thấy Tôn giả Raṭṭhapāla — người mà nhà vua vẫn thường tán thán — đang ngồi dưới gốc cây, liền về tâu. Vua gác chuyện dạo chơi, cho phân phát hết thức ăn đã soạn, rồi với đại uy phong của bậc đế vương đi đến yết kiến. Vua mời Tôn giả ngồi lên nệm voi; Tôn giả từ chối, mời vua ngồi, còn mình "đã ngồi trên chỗ ngồi của tôi".
+
+<div class="kinh"><div class="kinh-head">Mời ngồi nệm voi - MN82 28</div><div class="kinh-body">
+<p class="pali">“idha bhavaṁ raṭṭhapālo hatthatthare nisīdatū”ti. “Alaṁ, mahārāja, nisīda tvaṁ; nisinno ahaṁ sake āsane”ti.</p>
+<p class="viet">Ở đây xin mời Tôn giả Raṭṭḥapāla ngồi xuống trên nệm voi.</p>
+<p class="viet">Thôi vừa rồi, Ðại vương! Ðại vương hãy ngồi. Tôi đã ngồi trên chỗ ngồi của tôi.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:28.3–28.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+## Khuôn chung của bốn sự suy vong
+
+Ngồi xuống, vua nêu một thắc mắc rất thành thật: ông chỉ biết người ta đi tu vì đã **mất mát** điều gì đó. Vua kể **bốn sự suy vong** (*pārijuñña*) thường đẩy người ta xuất gia — lão suy vong, bệnh suy vong, tài sản suy vong, thân tộc suy vong — rồi lần lượt chỉ ra Raṭṭhapāla chẳng có cái nào.
+
+Mỗi vế đi theo một khuôn cố định: (1) nêu một cảnh suy vong, (2) người lâm cảnh ấy nghĩ "không dễ gì thâu được tài vật chưa có hay làm tăng tài vật đã có → thà xuất gia", (3) rồi vua đối chiếu rằng Tôn giả hoàn toàn ngược lại, và gặng hỏi: *"Tôn giả đã biết gì, thấy gì, nghe gì mà xuất gia?"* Dưới đây trích trọn vế đầu làm khuôn.
+
+<div class="kinh"><div class="kinh-head">Bốn sự suy vong - MN82 29</div><div class="kinh-body">
+<p class="pali">“Cattārimāni, bho raṭṭhapāla, pārijuññāni yehi pārijuññehi samannāgatā idhekacce kesamassuṁ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṁ pabbajanti. Katamāni cattāri? Jarāpārijuññaṁ, byādhipārijuññaṁ, bhogapārijuññaṁ, ñātipārijuññaṁ.</p>
+<p class="viet">có bốn sự suy vong này. Chính do thành tựu bốn sự suy vong này mà ở đây, có người cạo bỏ râu tóc, đắp áo cà-sa, xuất gia, từ bỏ gia đình, sống không gia đình. Thế nào là bốn? Lão suy vong, bệnh suy vong, tài sản suy vong, thân tộc suy vong.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:29.1–29.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+### 1. Lão suy vong
+
+<div class="kinh"><div class="kinh-head">Lão suy vong - MN82 30</div><div class="kinh-body">
+<p class="pali">Katamañca, bho raṭṭhapāla, jarāpārijuññaṁ? Idha, bho raṭṭhapāla, ekacco jiṇṇo hoti vuḍḍho mahallako addhagato vayoanuppatto. So iti paṭisañcikkhati: ‘ahaṁ khomhi etarahi jiṇṇo vuḍḍho mahallako addhagato vayoanuppatto. Na kho pana mayā sukaraṁ anadhigataṁ vā bhogaṁ adhigantuṁ adhigataṁ vā bhogaṁ phātiṁ kātuṁ. Yannūnāhaṁ kesamassuṁ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṁ pabbajeyyan’ti. So tena jarāpārijuññena samannāgato kesamassuṁ ohāretvā kāsāyāni vatthāni acchādetvā agārasmā anagāriyaṁ pabbajati. Idaṁ vuccati, bho raṭṭhapāla, jarāpārijuññaṁ. Bhavaṁ kho pana raṭṭhapālo etarahi daharo yuvā susukāḷakeso bhadrena yobbanena samannāgato paṭhamena vayasā. Taṁ bhoto raṭṭhapālassa jarāpārijuññaṁ natthi. Kiṁ bhavaṁ raṭṭhapālo ñatvā vā disvā vā sutvā vā agārasmā anagāriyaṁ pabbajito?</p>
+<p class="viet">thế nào là lão suy vong? Ở đây, thưa Tôn giả Raṭṭḥapāla có người niên cao, lạp lớn, đã đến tuổi trưởng thượng, đã sống mãn kỳ, đã gần mệnh chung. Vị ấy suy tư như sau: “Nay ta đã già, niên cao lạp lớn, đã đến tuổi trưởng thượng, đã sống mãn kỳ, đã gần mệnh chung. Thật không dễ gì cho ta thâu được các tài vật chưa thâu hoạch được, hay làm tăng trưởng các tài vật đã thâu hoạch. Vậy ta hãy cạo bỏ râu tóc, đắp áo cà-sa, xuất gia, từ bỏ gia đình, sống không gia đình”. Vị này, do thành tựu lão suy vong nên cạo bỏ râu tóc, đắp áo cà-sa, xuất gia, từ bỏ gia đình, sống không gia đình. Như vậy, thưa Tôn giả Raṭṭḥapāla được gọi là lão suy vong. Nhưng Tôn giả Raṭṭḥapāla nay còn trẻ, niên thiếu, còn thanh niên, tóc đen nhánh, trong tuổi thanh xuân, trong sơ kỳ tuổi đời; Tôn giả Raṭṭḥapāla đâu có lão suy vong? Vậy Tôn giả Raṭṭḥapāla đã biết gì, đã thấy gì, hay đã nghe gì mà xuất gia, từ bỏ gia đình, sống không gia đình?</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:30.1–30.11</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+### 2. Bệnh suy vong
+
+Khuôn trích ở trên; chỉ khác ở cảnh suy vong: người "bị bệnh, khổ đau, mang trọng bệnh". Vua chỉ ra Tôn giả thì ngược lại:
+
+<div class="kinh"><div class="kinh-head">Tôn giả không có bệnh suy vong - MN82 31</div><div class="kinh-body">
+<p class="pali">Bhavaṁ kho pana raṭṭhapālo etarahi appābādho appātaṅko samavepākiniyā gahaṇiyā samannāgato nātisītāya nāccuṇhāya. Taṁ bhoto raṭṭhapālassa byādhipārijuññaṁ natthi. Kiṁ bhavaṁ raṭṭhapālo ñatvā vā disvā vā sutvā vā agārasmā anagāriyaṁ pabbajito?</p>
+<p class="viet">Nhưng Tôn giả Raṭṭḥapāla nay ít bệnh, ít não, tiêu hóa được điều hòa, không quá lạnh, không quá nóng; Tôn giả Raṭṭḥapāla đâu có bệnh suy vong? Tôn giả Raṭṭḥapāla đã biết gì, đã thấy gì hay đã nghe gì mà xuất gia, từ bỏ gia đình, sống không gia đình?</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:31.9–31.11</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+### 3. Tài sản suy vong
+
+Cảnh suy vong: người "giàu sang, tiền của nhiều" rồi tài sản dần khánh kiệt. Vua đối chiếu:
+
+<div class="kinh"><div class="kinh-head">Tôn giả không có tài sản suy vong - MN82 32</div><div class="kinh-body">
+<p class="pali">Bhavaṁ kho pana raṭṭhapālo imasmiṁyeva thullakoṭṭhike aggakulassa putto. Taṁ bhoto raṭṭhapālassa bhogapārijuññaṁ natthi. Kiṁ bhavaṁ raṭṭhapālo ñatvā vā disvā vā sutvā vā agārasmā anagāriyaṁ pabbajito?</p>
+<p class="viet">Nhưng Tôn giả Raṭṭḥapāla chính tại Thullakotthita này, là con của một lương gia đệ nhất; Tôn giả Raṭṭḥapāla đâu có tài sản suy vong? Tôn giả Raṭṭḥapāla đã biết gì, đã thấy gì, hay đã nghe gì mà xuất gia, từ bỏ gia đình, sống không gia đình?</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:32.11–32.13</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+### 4. Thân tộc suy vong
+
+Cảnh suy vong: người "có nhiều thân hữu, bà con huyết thống" rồi quyến thuộc dần ly tán. Vua đối chiếu:
+
+<div class="kinh"><div class="kinh-head">Tôn giả không có thân tộc suy vong - MN82 33</div><div class="kinh-body">
+<p class="pali">Bhoto kho pana raṭṭhapālassa imasmiṁyeva thullakoṭṭhike bahū mittāmaccā ñātisālohitā. Taṁ bhoto raṭṭhapālassa ñātipārijuññaṁ natthi. Kiṁ bhavaṁ raṭṭhapālo ñatvā vā disvā vā sutvā vā agārasmā anagāriyaṁ pabbajito?</p>
+<p class="viet">Nhưng Tôn giả Raṭṭḥapāla ở chính tại Thullakotthita này, có nhiều thân hữu quen biết, bà con huyết thống, Tôn giả Raṭṭḥapāla đâu có thân tộc suy vong? Vậy Tôn giả Raṭṭḥapāla đã biết gì, đã thấy gì hay đã nghe gì mà xuất gia, từ bỏ gia đình, sống không gia đình?</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:33.11–33.13</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+### Bảng tổng hợp bốn sự suy vong
+
+| # | Sự suy vong | Cảnh ngộ người đời | Vì sao Raṭṭhapāla không thuộc loại này |
+|---|---|---|---|
+| 1 | Lão suy vong | Già nua, gần mệnh chung | Còn trẻ, tóc đen nhánh, trong tuổi thanh xuân |
+| 2 | Bệnh suy vong | Bệnh nặng, khổ đau | Ít bệnh, tiêu hóa điều hòa, không quá lạnh nóng |
+| 3 | Tài sản suy vong | Giàu rồi khánh kiệt | Con của một lương gia đệ nhất ở Thullakoṭṭhika |
+| 4 | Thân tộc suy vong | Đông quyến thuộc rồi ly tán | Nhiều thân hữu, bà con huyết thống còn đủ |
+
+## Raṭṭhapāla nêu bốn thuyết giáo Chánh pháp
+
+Tôn giả đáp: chàng xuất gia không vì mất mát nào cả, mà vì bốn điều Thế Tôn — bậc Tri Giả, Kiến Giả — đã tóm lược về bản chất thế gian.
+
+<div class="kinh"><div class="kinh-head">Lời đáp bốn thuyết giáo - MN82 35</div><div class="kinh-body">
+<p class="pali">“Atthi kho, mahārāja, tena bhagavatā jānatā passatā arahatā sammāsambuddhena cattāro dhammuddesā uddiṭṭhā, ye ahaṁ ñatvā ca disvā ca sutvā ca agārasmā anagāriyaṁ pabbajito. Katame cattāro?</p>
+<p class="viet">có bốn sự thuyết giáo Chánh pháp, được Thế Tôn, bậc Tri Giả, Kiến giả, bậc A-la-hán, Chánh Ðẳng Giác giảng dạy. Do tôi biết, tôi thấy và tôi nghe thuyết giáo ấy, mà tôi xuất gia, từ bỏ gia đình, sống không gia đình. Thế nào là bốn?</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:35.1–35.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Bốn thuyết giáo Chánh pháp - MN82 36</div><div class="kinh-body">
+<p class="pali">‘Upaniyyati loko addhuvo’ti kho, mahārāja, tena bhagavatā jānatā passatā arahatā sammāsambuddhena paṭhamo dhammuddeso uddiṭṭho, yamahaṁ ñatvā ca disvā ca sutvā ca agārasmā anagāriyaṁ pabbajito. ‘Atāṇo loko anabhissaro’ti kho, mahārāja, tena bhagavatā jānatā passatā arahatā sammāsambuddhena dutiyo dhammuddeso uddiṭṭho, yamahaṁ ñatvā ca disvā ca sutvā ca agārasmā anagāriyaṁ pabbajito. ‘Assako loko, sabbaṁ pahāya gamanīyan’ti kho, mahārāja, tena bhagavatā jānatā passatā arahatā sammāsambuddhena tatiyo dhammuddeso uddiṭṭho, yamahaṁ ñatvā ca disvā ca sutvā ca agārasmā anagāriyaṁ pabbajito. ‘Ūno loko atitto taṇhādāso’ti kho, mahārāja, tena bhagavatā jānatā passatā arahatā sammāsambuddhena catuttho dhammuddeso uddiṭṭho, yamahaṁ ñatvā ca disvā ca sutvā ca agārasmā anagāriyaṁ pabbajito.</p>
+<p class="viet">“Thế giới là vô thường, đi đến hủy diệt”, thưa Ðại vương, đó là thuyết giáo Chánh pháp thứ nhất, do Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán, Chánh Ðẳng Giác, thuyết giảng. Do tôi biết, tôi thấy và tôi nghe thuyết giáo ấy, mà tôi xuất gia, từ bỏ gia đình, sống không gia đình.</p>
+<p class="viet">“Thế giới là vô hộ, vô chủ”, thưa Ðại vương, đó là thuyết giáo Chánh pháp thứ hai, do Thế Tôn, bậc Tri Giả. Kiến Giả, bậc A-la-hán, Chánh Ðẳng Giác thuyết giảng. Do tôi biết, tôi thấy và tôi nghe thuyết giáo ấy, mà tôi xuất gia, từ bỏ gia đình, sống không gia đình.</p>
+<p class="viet">“Thế giới là vô sở hữu, ra đi cần phải từ bỏ tất cả”, thưa Ðại vương đó là thuyết giáo Chánh pháp thứ ba, do Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán, Chánh Ðẳng Giác thuyết giảng. Do tôi biết, tôi thấy, tôi nghe thuyết giáo ấy, mà tôi xuất gia, từ bỏ gia đình, sống không gia đình.</p>
+<p class="viet">“Thế giới là thiếu thốn, khao khát, nô lệ cho tham ái”, thưa Ðại vương, đó là thuyết giáo Chánh pháp thứ tư, do Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán, Chánh Ðẳng Giác thuyết giảng. Do tôi biết, tôi thấy, tôi nghe thuyết giáo ấy, mà tôi xuất gia, từ bỏ gia đình, sống không gia đình.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:36.1–36.8</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+## Khuôn chung của bốn lời giải nghĩa
+
+Vua không hiểu ngay bốn lời ấy, nên hỏi nghĩa từng câu. Lần nào Tôn giả cũng dùng chính đời sống của vua làm ví dụ, dẫn vua tự rút ra kết luận, rồi chốt: *"Chính liên hệ với nghĩa này mà Thế Tôn đã nói…"* — và lần nào vua cũng tán thán "Thật vi diệu thay!". Trích trọn vế đầu làm khuôn.
+
+### 1. "Thế giới là vô thường, đi đến hủy diệt"
+
+<div class="kinh"><div class="kinh-head">Sức mạnh thời trẻ và tuổi tám mươi - MN82 38</div><div class="kinh-body">
+<p class="pali">“Taṁ kiṁ maññasi, mahārāja, tvaṁ vīsativassuddesikopi paṇṇavīsativassuddesikopi hatthismimpi katāvī assasmimpi katāvī rathasmimpi katāvī dhanusmimpi katāvī tharusmimpi katāvī ūrubalī bāhubalī alamatto saṅgāmāvacaro”ti? “Ahosiṁ ahaṁ, bho raṭṭhapāla, vīsativassuddesikopi paṇṇavīsativassuddesikopi hatthismimpi katāvī assasmimpi katāvī rathasmimpi katāvī dhanusmimpi katāvī tharusmimpi katāvī ūrubalī bāhubalī alamatto saṅgāmāvacaro. Appekadāhaṁ, bho raṭṭhapāla, iddhimāva maññe na attano balena samasamaṁ samanupassāmī”ti. “Taṁ kiṁ maññasi, mahārāja, evameva tvaṁ etarahi ūrubalī bāhubalī alamatto saṅgāmāvacaro”ti? “No hidaṁ, bho raṭṭhapāla. Etarahi jiṇṇo vuḍḍho mahallako addhagato vayoanuppatto āsītiko me vayo vattati. Appekadāhaṁ, bho raṭṭhapāla, ‘idha pādaṁ karissāmī’ti aññeneva pādaṁ karomī”ti. “Idaṁ kho taṁ, mahārāja, tena bhagavatā jānatā passatā arahatā sammāsambuddhena sandhāya bhāsitaṁ: ‘upaniyyati loko addhuvo’ti, yamahaṁ ñatvā ca disvā ca sutvā ca agārasmā anagāriyaṁ pabbajito”ti.</p>
+<p class="viet">Khi Ngài 20 tuổi, hay 25 tuổi, Ngài có thiện nghệ về voi, thiện nghệ về ngựa, thiện nghệ về xe, thiện nghệ về cung, thiện nghệ về kiếm, bắp vế mạnh và cánh tay mạnh, có khả năng và thiện nghệ trong nghề đánh giặc?</p>
+<p class="viet">nay tôi đã già, niên cao, lạp lớn, đã đến tuổi trưởng thượng, đã sống mãn kỳ, đã gần mệnh chung, gần 80 tuổi thọ. Có đôi lúc, thưa Tôn giả Raṭṭḥapāla , tôi nghĩ: “Ở đây, ta sẽ bước chân”, nhưng tôi lại bước chân tại chỗ khác.</p>
+<p class="viet">Chính liên hệ với nghĩa này, này Ðại vương, mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán, Chánh Ðẳng Giác đã nói: “Thế giới là vô thường, đi đến hủy diệt</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:38.4–38.15</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+### 2. "Thế giới là vô hộ, vô chủ"
+
+Vua cậy có bốn đội quân (voi, ngựa, xe, bộ) sẽ che chở khi nguy khốn. Tôn giả hỏi vua có mắc bệnh kinh niên nào không — vua đáp mình có bệnh phong kinh niên, nhiều khi bà con vây quanh bảo "nay vua sắp mệnh chung". Tôn giả hỏi tiếp: khi ấy vua có nhờ được bà con "san sẻ cảm thọ" cho mình bớt đau không:
+
+<div class="kinh"><div class="kinh-head">Không ai san sẻ cảm thọ - MN82 39</div><div class="kinh-body">
+<p class="pali">“Nāhaṁ, bho raṭṭhapāla, labhāmi te mittāmacce ñātisālohite: ‘āyantu me bhonto mittāmaccā ñātisālohitā, sabbeva santā imaṁ vedanaṁ saṁvibhajatha, yathāhaṁ lahukatarikaṁ vedanaṁ vediyeyyan’ti. Atha kho ahameva taṁ vedanaṁ vediyāmī”ti. “Idaṁ kho taṁ, mahārāja, tena bhagavatā jānatā passatā arahatā sammāsambuddhena sandhāya bhāsitaṁ: ‘atāṇo loko anabhissaro’ti, yamahaṁ ñatvā ca disvā ca sutvā ca agārasmā anagāriyaṁ pabbajito”ti.</p>
+<p class="viet">tôi không có thể nói với các thân hữu quen biết, bà con huyết thống của tôi: “Mong rằng các Tôn giả thân hữu quen biết, bà con huyết thống làm vơi nhẹ sự đau khổ của tôi. Mong tất cả hãy san sẻ cảm thọ này để có thể có một cảm thọ nhẹ nhàng hơn”; và tôi chỉ có thể thọ lãnh cảm thọ ấy một mình”.</p>
+<p class="viet">Chính liên hệ với nghĩa này, này Ðại vương mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán, Chánh Ðẳng Giác đã nói: “Thế giới là vô hộ, vô chủ</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:39.14–39.19</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+### 3. "Thế giới là vô sở hữu, ra đi cần phải từ bỏ tất cả"
+
+Vua có rất nhiều vàng nén. Tôn giả hỏi: những món dục lạc vua đang hưởng, vua có mang sang đời sau được không, hay người khác sẽ hưởng còn vua thì đi theo nghiệp của mình:
+
+<div class="kinh"><div class="kinh-head">Người khác hưởng, mình theo nghiệp - MN82 40</div><div class="kinh-body">
+<p class="pali">“Yathāhaṁ, bho raṭṭhapāla, etarahi pañcahi kāmaguṇehi samappito samaṅgībhūto paricāremi, nāhaṁ lacchāmi paratthāpi: ‘evameva imeheva pañcahi kāmaguṇehi samappito samaṅgībhūto paricāremī’ti. Atha kho aññe imaṁ bhogaṁ paṭipajjissanti; ahaṁ pana yathākammaṁ gamissāmī”ti. “Idaṁ kho taṁ, mahārāja, tena bhagavatā jānatā passatā arahatā sammāsambuddhena sandhāya bhāsitaṁ: ‘assako loko, sabbaṁ pahāya gamanīyan’ti, yamahaṁ ñatvā ca disvā ca sutvā ca agārasmā anagāriyaṁ pabbajito”ti.</p>
+<p class="viet">dầu cho nay tôi sống thụ hưởng mãn túc, cụ túc năm món dục trưởng dưỡng. Tôi không có thể nói được như sau: “Chính như vậy tôi thọ hưởng mãn túc, cụ túc năm món dục trưởng này”. Chính người khác sẽ thọ hưởng tài sản này, còn tôi phải đi theo nghiệp của tôi.</p>
+<p class="viet">Chính liên hệ với nghĩa này, này Ðại vương, mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán, Chánh Ðẳng Giác đã nói: “Thế giới là vô sở hữu, cần phải ra đi, từ bỏ tất cả</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:40.8–40.13</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+### 4. "Thế giới là thiếu thốn, khao khát, nô lệ cho tham ái"
+
+Tôn giả hỏi: nếu có người đáng tin từ phương Đông (rồi Tây, Bắc, Nam, bên kia biển) báo rằng có một quốc độ phú cường có thể chinh phục, vua sẽ làm gì? Vua đáp mỗi lần y như nhau:
+
+<div class="kinh"><div class="kinh-head">Phương nào cũng muốn chinh phục - MN82 41</div><div class="kinh-body">
+<p class="pali">“Tampi mayaṁ, bho raṭṭhapāla, abhivijiya ajjhāvaseyyāmā”ti. “Idaṁ kho taṁ, mahārāja, tena bhagavatā jānatā passatā arahatā sammāsambuddhena sandhāya bhāsitaṁ: ‘ūno loko atitto taṇhādāso’ti, yamahaṁ ñatvā ca disvā ca sutvā ca agārasmā anagāriyaṁ pabbajito”ti.</p>
+<p class="viet">sau khi chinh phục quốc độ ấy, tôi sẽ trị vì.</p>
+<p class="viet">Chính liên hệ với nghĩa này, này Ðại vương mà Thế Tôn, bậc Tri Giả, Kiến Giả, bậc A-la-hán, Chánh Ðẳng Giác đã nói: “Thế giới là thiếu thốn, khao khát, nô lệ cho tham ái</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:41.33–41.36</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+### Bảng tổng hợp bốn lời giải nghĩa
+
+| # | Thuyết giáo | Ví dụ dẫn từ đời vua | Kết luận |
+|---|---|---|---|
+| 1 | Vô thường, đi đến hủy diệt | Thời trẻ thiện nghệ chiến trận; nay 80 tuổi, định bước nơi này lại bước nơi khác | Thân và đời đổi thay, không bền |
+| 2 | Vô hộ, vô chủ | Có bốn đội quân, nhưng bệnh khởi thì không ai san sẻ cảm thọ | Không gì che chở được khỏi khổ, chết |
+| 3 | Vô sở hữu, phải bỏ lại tất cả | Vàng nén đầy kho, nhưng không mang theo được; người khác hưởng, mình theo nghiệp | Không thật sự "sở hữu" điều gì |
+| 4 | Thiếu thốn, nô lệ cho tham ái | Phương nào báo có nước giàu, vua cũng muốn chinh phục | Lòng tham không đáy, làm nô lệ cho ái |
+
+## Kết kinh
+
+Giảng xong bốn thuyết giáo, Tôn giả nói thêm một bài kệ dài tổng kết: người giàu vì si nên không bố thí, chỉ lo tích trữ; vua chinh phục tới hải biên vẫn thèm bờ bên kia; ai cũng chết khi lòng ái chưa dứt, quyến thuộc khóc than rồi hỏa thiêu, của cải ở lại cho người thừa tự còn mình theo nghiệp mà đi. Tài sản không mua được tuổi thọ, cũng chẳng tránh được già. Bởi vậy **trí tuệ quý hơn tài vật**; kẻ ngu vì không thành tựu trí tuệ nên tạo ác nghiệp, như kẻ trộm bị bắt quả tang chịu tội do chính việc mình làm. Thấy hoạn nạn trong các dục, Tôn giả đã xuất gia:
+
+<div class="kinh"><div class="kinh-head">Kệ kết: hạnh Sa-môn tối thắng - MN82 42</div><div class="kinh-body">
+<p class="pali">Tasmā hi paññāva dhanena seyyo, Yāya vosānamidhādhigacchati; Abyositattā hi bhavābhavesu, Pāpāni kammāni karonti mohā. Upeti gabbhañca parañca lokaṁ, Saṁsāramāpajja paramparāya; Tassappapañño abhisaddahanto, Upeti gabbhañca parañca lokaṁ. Coro yathā sandhimukhe gahito, Sakammunā haññati pāpadhammo; Evaṁ pajā pecca paramhi loke, Sakammunā haññati pāpadhammo. Kāmāhi citrā madhurā manoramā, Virūparūpena mathenti cittaṁ; Ādīnavaṁ kāmaguṇesu disvā, Tasmā ahaṁ pabbajitomhi rāja. Dumapphalāneva patanti māṇavā, Daharā ca vuḍḍhā ca sarīrabhedā; Etampi disvā pabbajitomhi rāja, Apaṇṇakaṁ sāmaññameva seyyo”ti.</p>
+<p class="viet">Do vậy, trí tuệ thắng tài vật,<br>Nhờ trí, ở đây được viên thành.<br>Không thành mãn trong hữu, phi hữu,<br>Kẻ ngu tạo tác các ác nghiệp.</p>
+<p class="viet">Dục vọng nhiều loại, ngọt, khả ái,<br>Nhiễu loạn tâm dưới nhiều hình thức,<br>Thấy hoạn nạn trong dục trưởng dưỡng,<br>Nên tôi xuất gia, tâu Ðại vương!</p>
+<p class="viet">Như quả từ đây, người bị rụng,<br>Cả già lẫn trẻ, khi thân hoại,<br>Do thấy chính vậy, tôi xuất gia,<br>Hạnh Sa-môn phải là tối thắng,</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn82/pli/ms" target="_blank" rel="noopener">mn82:42.35–42.54</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn82/vi/minh_chau" target="_blank" rel="noopener">mn82/vi/minh_chau</a>)</span>
+</div></div>
+
+## Giải thích
+
+**Hai cách nhìn về sự xuất gia.** Toàn bộ cuộc đối thoại với vua Koravya xoay quanh một hiểu lầm rất phổ biến: vua tin người ta chỉ "bỏ đời" khi đời đã bỏ họ trước — khi về già, đau bệnh, khánh kiệt hay cô độc (bốn sự suy vong). Raṭṭhapāla là phản ví dụ sống: trẻ, khỏe, giàu, đông thân quyến, chẳng thiếu gì mà vẫn đi tu. Điều đẩy chàng đi không phải mất mát, mà là **cái thấy** về bản chất thế gian, gói trong bốn thuyết giáo. Mỗi thuyết giáo lại được chứng minh ngay trên chính cuộc đời nhà vua — người quyền lực nhất — để cho thấy bốn sự thật ấy không chừa một ai.
+
+![Sơ đồ: bốn sự suy vong (vua Koravya nêu) đối chiếu bốn thuyết giáo Chánh pháp (Raṭṭhapāla đáp) trong MN82](/images/posts/mn82-sodo-bon-phap-v1.webp)
+
+**Vì sao chàng từ chối vàng và vợ cũ.** Cảnh người cha bày đống vàng rồi cho các người vợ cũ ra níu kéo là một "cái bẫy" theo đúng nghĩa. Bài kệ quán thân (§25) và hình ảnh "đổ vàng xuống sông Hằng" (§22) cho thấy chàng không còn thấy nơi tấm thân trang điểm hay kho của cải một giá trị nào đáng giữ — "đủ làm mê hoặc kẻ ngu, nhưng vô phương kẻ cầu bờ giác".
+
+**Theo Chú giải (Papañcasūdanī).** Tên *Raṭṭhapāla* nghĩa là "người có khả năng duy trì, bảo vệ đất nước (bị chia cắt)"; Chú giải kể tên này đã khởi từ một bổn nguyện dưới thời Đức Phật Padumuttara. Chú giải cũng ghi Tôn giả phải tu **mười hai năm** mới chứng A-la-hán ("*pahitatto viharanto* — trong khi sống như vậy 12 năm… vào năm thứ 12 chứng đắc"). Chi tiết sinh động nhất: người cha cho làm song sắt ở cả bảy cổng, sai các đô vật chực sẵn để lột y bắt con hoàn tục; biết vậy, Tôn giả bay lên hư không mà đi, "để cha mẹ khỏi tạo nghiệp bất thiện nặng nề khi chụp tay chân một vị A-la-hán". Chính Tôn giả ví cha mẹ như người thợ săn, quyến thuộc như tùy tùng, vàng bạc như lưới gai, thức ăn như mồi nhử, còn mình như con nai chúa đã ăn mồi xong mà vượt khỏi bẫy.
+
+## Đối chiếu các tạng
+
+Bản Hán tương đương của kinh này là **MA132 — Kinh Lại-tra-hòa-la** (<span class="han">賴吒惒羅經</span>, Trung A-hàm 132) — hiện site chưa đăng bài, nên **chưa đối chiếu** chi tiết ở đây. Theo dữ liệu đối chiếu của SuttaCentral, câu chuyện Raṭṭhapāla còn để lại dấu ở *Theragāthā* (kệ của Tôn giả Raṭṭhapāla) và trong luật tạng các bộ phái; những bản này **chưa đối chiếu** trong phạm vi bài. Điểm khác dễ nhận giữa truyền thống Pāḷi và truyền thống Hán (theo mô tả chung) thường nằm ở chi tiết tự sự (số lần khẩn cầu, cách sắp đặt cái bẫy) hơn là ở bốn thuyết giáo — phần giáo lý lõi vốn ổn định; song đây chỉ là nhận định chờ đối chiếu khi bài MA132 lên trang.
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Raṭṭhapāla](/tra-cuu/ratthapala/) · [vua Koravya](/tra-cuu/koravya/) · [Đức Phật](/tra-cuu/duc-phat/) · [Rāhula](/tra-cuu/rahula/) · [Anāthapiṇḍika](/tra-cuu/anathapindika/)
+- **Địa danh:** [Kuru](/tra-cuu/kuru/) · [Thullakoṭṭhika](/tra-cuu/thullakotthika/) · [Sāvatthī](/tra-cuu/savatthi/) · [Jetavana (Kỳ Viên)](/tra-cuu/ky-vien/)
+- **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Sa-môn](/tra-cuu/sa-mon/) · [hoàn tục](/tra-cuu/hoan-tuc/) · [vô thường](/tra-cuu/vo-thuong/) · [nghiệp](/tra-cuu/nghiep/)
+
+<!-- da-soat: §2=Bối cảnh đã kể chín ân đức (A-la-hán…Phật Thế Tôn) + thuyết pháp sơ/trung/hậu thiện; §3=đã kể dân đến theo năm cách (đảnh lễ/chào hỏi/chắp tay/xưng danh/im lặng) + Thế Tôn khích lệ; §5=đã kể dân hoan hỷ tín thọ rồi ra về; §13=đã kể R thọ đại giới, nửa tháng sau Thế Tôn đi Sāvatthī (Jetavana); §16=đã kể R về Thullakoṭṭhika trú Lộc Uyển, khất thực đến nhà cha; §18=đã kể nữ tỳ đổ cháo, R xin vào bát, nhận ra tướng tay/chân/giọng, báo mẹ, mẹ hứa cho thoát nô tỳ, báo cha; §20=đã kể cha chất vàng nén+tiền vàng che màn, gọi vợ cũ trang điểm; §21=đã kể sáng sau soạn món thượng vị báo giờ; §24=đã kể R bảo cha chớ phiền nhiễu, cha tự tay dâng, R ăn xong đứng đọc kệ; §26=đã kể R đi Lộc Uyển nghỉ trưa gốc cây; §27=đã kể vua sai người giữ vườn dọn Lộc Uyển, thợ tâu vua, vua đi cúng dường -->
+<!-- da-soat: §6.1=câu dẫn R một mình đến Phật; §6.4-5=R xin thọ đại giới (đã kể); §7.5=câu dẫn cha mẹ đáp; §7.10=lần thứ hai/ba …pe…; §7.23=nhịn tới bảy bữa (đã ghi chú lệch dịch); §8.11=R giữ im lặng (đã nêu ba lần); §10.4=bạn lặp lời cha mẹ (khung §8); §11.2=bạn thưa R đang nằm đất trần; §15.2=R xin về thăm cha mẹ; §17.1-2=cha đang chải tóc gian cửa giữa, thấy R từ xa; §19.3-4=cha hỏi sao ăn cháo thiu/không vào nhà; §19.9-12=cha mời cơm mai, R im lặng nhận; §28.1-6=vua phân phát thức ăn, đi đại uy phong, ngồi xuống; §31.2=khung bệnh suy vong (trích ở §30); §32.2-6=khung tài sản suy vong (trích ở §30); §33.2-5=khung thân tộc suy vong (trích ở §30); §34.2=tóm bốn suy vong, R không có loại nào; §38.1-3=vua hỏi nghĩa vô thường; §38.16-19=vua tán thán vi diệu; §39.1=vua có bốn đội quân; §39.6-13=vua bệnh phong kinh niên, bà con vây nói sắp mệnh chung, không san sẻ được cảm thọ; §40.1=vua nhiều vàng nén; §40.6-7=năm món dục không mang sang đời sau; §41.5-23=vua trị Kuru phồn thịnh, người tin cậy từ bốn phương và bên kia biển báo quốc độ phú cường (voi/ngựa/xe/bộ, ngà voi, vàng, phụ nữ) có thể chinh phục, vua đều muốn chinh phục; §42.1-34=bài kệ: giàu si không bố thí, vua thèm bờ biển bên kia, chết khi ái chưa ly, quyến thuộc khóc hỏa thiêu, kẻ thừa tự nhận của, tài sản không mua trường thọ/tránh già -->
+
+<!-- coverage: §1=Bối cảnh (Mở đầu), §2-3=Bối cảnh (tiếng đồn, hội chúng đến nghe), §4=Khởi tâm xuất gia, §5=dân ra về, §6=xin Phật + điều kiện cha mẹ cho phép, §7=thưa cha mẹ + nằm nhịn ăn, §8-9=cha mẹ khẩn cầu, §10=bạn hữu khẩn cầu (khung lặp §8), §11=bạn hữu thuyết phục, cha mẹ bằng lòng, §12=thưa Phật đã được phép, §13=xuất gia, Phật đi Sāvatthī, §14=chứng A-la-hán, §15=xin về thăm, Phật cho, §16=về Thullakoṭṭhika khất thực, §17=cha sỉ nhục, §18=nữ tỳ nhận ra báo mẹ, §19=ăn cháo thiu, mời cơm mai, §20=chất vàng + gọi vợ cũ, §21=soạn cơm báo giờ, §22=đổ vàng sông Hằng, §23=vợ cũ hỏi thiên nữ, gọi "bà chị", §24=dâng cơm, chớ phiền nhiễu, §25=kệ quán thân, §26=đi Lộc Uyển, §27=người giữ vườn tâu vua, §28=vua đến, mời nệm voi, §29=vua nêu bốn suy vong, §30=lão suy vong (khung), §31=bệnh suy vong, §32=tài sản suy vong, §33=thân tộc suy vong, §34=tóm bốn suy vong, §35=R nêu bốn thuyết giáo, §36=liệt kê bốn thuyết giáo, §37=lặp lại bốn, §38=vô thường (khung giải nghĩa), §39=vô hộ vô chủ, §40=vô sở hữu, §41=nô lệ tham ái, §42=Kết kinh (bài kệ tổng kết) -->
+
+## Nguồn tham khảo
+
+- Nguyên văn Pāḷi: [MN 82 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn82/pli/ms)
+- Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn82/vi/minh_chau)
+- Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn82/en/sujato)
+- Chú giải (toàn tập): [Chú giải Trung Bộ Kinh — vietheravada.net (PDF)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Chú giải: [Papañcasūdanī — Giải thích Kinh Raṭṭhapāla (bản Thái–Việt, sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-82-giai-thich-kinh-ra%e1%b9%ad%e1%b9%adhapala.html)
