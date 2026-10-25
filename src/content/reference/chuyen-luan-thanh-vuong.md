@@ -1,0 +1,24 @@
+---
+term: "Chuyển luân Thánh vương (cakkavatti)"
+type: "thuat-ngu"
+aliases: ["Chuyển Luân Vương", "cakkavatti", "Chuyển luân Thánh vương"]
+summary: "Vị vua lý tưởng cai trị bằng Chánh pháp, đủ bảy món báu; một trong hai con đường của bậc có đủ ba mươi hai Đại nhân tướng."
+posts:
+  - slug: "mn92-kinh-sela-sela"
+    title: "MN92 - Kinh Sela (Sela Sutta)"
+related:
+  - label: "MN92 - Kinh Sela"
+    url: "/blog/mn92-kinh-sela-sela/"
+updated: 2026-10-25
+---
+
+**Chuyển luân Thánh vương** (*rājā cakkavattī*) là hình ảnh vị vua lý tưởng trong vũ trụ quan Ấn Độ cổ: chinh phục khắp bốn phương **không dùng gậy, không dùng đao** mà trị vì bằng **Chánh pháp** (*dhammena*), thống lãnh quả đất cùng tận đến đại dương.
+
+Vị ấy đủ **bảy món báu** (*satta ratanāni*): xe báu, voi báu, ngựa báu, châu báu (ma-ni), ngọc nữ báu, cư sĩ báu và tướng quân báu; lại có hơn một ngàn con trai anh hùng. Theo tướng pháp Bà-la-môn (xem [Ba mươi hai Đại nhân tướng](/tra-cuu/dai-nhan-tuong/)), người có đủ các tướng ấy chỉ có **hai con đường**: tại gia thì làm Chuyển luân Thánh vương, xuất gia thì thành bậc [A-la-hán](/tra-cuu/a-la-han/) Chánh Đẳng Giác.
+
+Trong [MN92 - Kinh Sela](/blog/mn92-kinh-sela-sela/), [Bà-la-môn Sela](/tra-cuu/sela/) mời Thế Tôn làm Chuyển luân vương; Ngài nhận mình là "vua" nhưng là **Pháp vương vô thượng** (*dhammarājā*) — chuyển bánh xe pháp, không phải vương quyền thế gian.
+
+**Đối chiếu ngôn ngữ.** Pāḷi *rājā cakkavattī dhammiko dhammarājā* · English *a wheel-turning monarch, a just and principled king* (Sujato).
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral — MN 92](https://suttacentral.net/mn92).
