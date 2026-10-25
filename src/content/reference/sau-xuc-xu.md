@@ -1,0 +1,32 @@
+---
+term: "Sáu xúc xứ (channaṁ phassāyatanānaṁ)"
+type: thuat-ngu
+aliases: ["sáu xúc xứ", "lục xúc xứ", "phassāyatana", "sáu xứ xúc chạm", "channaṁ phassāyatanānaṁ"]
+summary: "Sáu cửa tiếp xúc giữa căn và trần (mắt, tai, mũi, lưỡi, thân, ý); liễu tri tập khởi – đoạn diệt – vị ngọt – nguy hiểm – xuất ly của chúng là chỗ Như Lai chỉ ra giải thoát không chấp thủ."
+posts:
+  - slug: "mn102-kinh-nam-va-ba-pancattaya"
+    title: "MN102 — Kinh Năm và Ba (Pañcattaya Sutta)"
+related:
+  - label: "MN102 — Kinh Năm và Ba"
+    url: "/blog/mn102-kinh-nam-va-ba-pancattaya/"
+updated: 2026-10-26
+---
+
+**Sáu xúc xứ** (*phassāyatana*, Hán <span class="han">六觸處</span>) là sáu "cửa" nơi **xúc** (*phassa* — sự tiếp xúc) sinh khởi: khi căn (giác quan) gặp trần (đối tượng) và thức cùng có mặt. Sáu xúc xứ gồm xúc nơi **mắt, tai, mũi, lưỡi, thân** và **ý**.
+
+Trong [MN102 — Kinh Năm và Ba](/blog/mn102-kinh-nam-va-ba-pancattaya/), sau khi điểm qua mọi tà kiến về [tự ngã](/tra-cuu/than-nga/) — kể cả trạng thái thiền tinh vi nhất mà hành giả tự nhận "ta tịch tịnh, ta không chấp thủ" vẫn còn chấp thủ — Đức Phật nêu chỗ **giải thoát thật**: không nằm ở một lập trường hay một tầng định nào, mà ở chỗ **như thật biết** về sáu xúc xứ theo năm mặt:
+
+1. **tập khởi** (*samudaya*) — do đâu mà có;
+2. **đoạn diệt** (*atthaṅgama*) — chấm dứt thế nào;
+3. **vị ngọt** (*assāda*) — sự lôi cuốn;
+4. **nguy hiểm** (*ādīnava*) — tai hoạ;
+5. **xuất ly** (*nissaraṇa*) — lối thoát.
+
+Thấy đủ năm mặt ấy, hành giả buông mà không nắm giữ — gọi là **giải thoát không chấp thủ** (*anupādāvimokkha*). Theo Chú giải, ở kinh này "giải thoát không chấp thủ" chỉ **quả A-la-hán**, và [Niết-bàn](/tra-cuu/niet-ban/) được nêu bằng cách **phủ định sáu xứ** (trong khi kinh khác phủ định các hành).
+
+Điểm cốt yếu: giải thoát của Như Lai khác về **cơ chế** so với mọi tà kiến — không dừng ở một chỗ để nhận "ta an ổn", mà quán thẳng vào nơi kinh nghiệm phát sinh ([năm uẩn](/tra-cuu/ngu-uan/) qua sáu cửa xúc) rồi xả ly.
+
+**Đối chiếu ngôn ngữ.** Pāḷi *channaṁ phassāyatanānaṁ* · Việt "sáu xúc xứ" (HT. Thích Minh Châu) · Anh "the six fields of contact" (Bhikkhu Sujato).
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral — MN 102](https://suttacentral.net/mn102), đoạn mn102:25.
