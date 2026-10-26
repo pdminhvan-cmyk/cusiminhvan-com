@@ -1,0 +1,22 @@
+---
+term: "Độc Giác Phật (Paccekabuddha)"
+type: thuat-ngu
+aliases: ["Paccekabuddha", "Bích Chi Phật", "Duyên Giác"]
+summary: "Bậc tự mình giác ngộ Bốn Thánh đế, không nhờ thầy và vào thời không có giáo pháp của một vị Chánh Đẳng Giác; nhưng không lập giáo đoàn, không chuyển pháp luân rộng rãi."
+posts:
+  - slug: "mn116-kinh-thon-tien-isigili"
+    title: "MN116 - Kinh Thôn Tiên (Isigili Sutta)"
+related:
+  - label: "MN116 - Kinh Thôn Tiên (Isigili Sutta)"
+    url: "/blog/mn116-kinh-thon-tien-isigili/"
+updated: 2026-10-26
+---
+
+**Giới thiệu.** *Paccekabuddha* — Hán dịch **Bích Chi Phật** hay **Duyên Giác**, Việt thường gọi **Độc Giác Phật** — là bậc tự mình giác ngộ, không nương nơi một vị thầy và xuất hiện vào thời gian không có giáo pháp của một vị [Chánh Đẳng Giác](/tra-cuu/duc-phat/) đang lưu hành. Điểm khác với một vị **Phật Toàn Giác (Sammāsambuddha)**: vị Độc Giác Phật tuy chứng ngộ giải thoát nhưng không thiết lập giáo đoàn, không chuyển pháp luân để hóa độ rộng rãi; nếp sống của các ngài thường ẩn dật, lặng lẽ.
+
+**Trong Kinh Thôn Tiên (MN116).** Đức Phật kể rằng thuở xưa có năm trăm vị Độc Giác Phật trú lâu trong núi Isigili; người ta thấy các ngài đi vào núi mà không thấy đi ra, nên gọi ngọn núi là "nơi nuốt ẩn sĩ" — Isigili. Ngài rồi xướng danh nhiều vị để người sau tôn kính, đảnh lễ.
+
+**Đối chiếu ngôn ngữ.** Pāḷi *paccekabuddha* · Sanskrit **pratyekabuddha** (प्रत्येकबुद्ध) · Hán **辟支佛 / 緣覺** · English *independent Buddha / solitary Buddha*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn116), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

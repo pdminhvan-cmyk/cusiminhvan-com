@@ -1,0 +1,364 @@
+---
+title: "MN118 - Kinh Nhập Tức Xuất Tức Niệm (Ānāpānassati Sutta)"
+description: "Đêm trăng tròn lễ Komudī, Đức Phật dạy một pháp gọn trong hơi thở: niệm hơi thở vô ra làm viên mãn bốn niệm xứ, bảy giác chi, rồi đến minh và giải thoát."
+pubDate: 2026-10-26T13:40:00+07:00
+category: "kinh-dien"
+subcategory: "kinh-trung-bo"
+tags: ["trung bộ", "mn118", "ānāpānassati", "niệm hơi thở", "bốn niệm xứ", "bảy giác chi", "thiền"]
+work: "Majjhima Nikāya (Trung Bộ)"
+heroImage: "/images/posts/mn118-hero-v1.webp"
+heroAlt: "Kinh Nhập Tức Xuất Tức Niệm — niệm hơi thở vô ra, MN118"
+source: "SuttaCentral — MN 118 (Ānāpānassati Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Vào đêm trăng tròn lễ Komudī ở [Sāvatthi](/tra-cuu/savatthi/), trước một hội chúng Tỷ-kheo "không có lời thừa, an trú trong lõi cây thanh tịnh", Đức Phật tán thán hội chúng rồi dạy pháp [niệm hơi thở](/tra-cuu/niem-hoi-tho/). Ngài nêu một lược đồ **bốn tầng**: nhập tức xuất tức niệm tu tập sung mãn làm viên mãn [**bốn niệm xứ**](/tra-cuu/tu-niem-xu/), bốn niệm xứ làm viên mãn [**bảy giác chi**](/tra-cuu/that-giac-chi/), bảy giác chi làm viên mãn **minh và giải thoát**. Phần hành trì gồm **mười sáu bước** chia **bốn nhóm** (thân, thọ, tâm, pháp). Kinh chỉ rõ mười sáu bước ấy ứng vào bốn niệm xứ ra sao, rồi bốn niệm xứ khởi lên bảy giác chi theo một chuỗi (niệm → trạch pháp → tinh tấn → hỷ → khinh an → định → xả), và sau cùng bảy giác chi "liên hệ viễn ly, ly tham, đoạn diệt, hướng xả ly" đưa đến giải thoát.
+
+## Bối cảnh
+
+Một thời Thế Tôn ở [Sāvatthi](/tra-cuu/savatthi/) (Xá-vệ), tại Đông Viên (*Pubbārāma*), giảng đường Lộc Mẫu (*Migāramātupāsāda* — giảng đường do bà Visākhā, "mẹ của Migāra", dâng cúng). Theo bài kinh, bên Ngài có rất nhiều Thượng tọa trưởng lão có thời danh: [Sāriputta](/tra-cuu/sariputta/), [Mahāmoggallāna](/tra-cuu/moggallana/), [Mahākassapa](/tra-cuu/mahakassapa/), [Mahākaccāna](/tra-cuu/mahakaccana/), [Mahākoṭṭhita](/tra-cuu/mahakotthita/), Mahākappina, [Mahācunda](/tra-cuu/mahacunda/), [Anuruddha](/tra-cuu/anuruddha/), [Revata](/tra-cuu/revata/), [Ānanda](/tra-cuu/ananda/) — cùng nhiều bậc trưởng lão đệ tử khác.
+
+<div class="kinh"><div class="kinh-head">Mở đầu - MN118 1</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati pubbārāme migāramātupāsāde sambahulehi abhiññātehi abhiññātehi therehi sāvakehi saddhiṁ— āyasmatā ca sāriputtena āyasmatā ca mahāmoggallānena āyasmatā ca mahākassapena āyasmatā ca mahākaccāyanena āyasmatā ca mahākoṭṭhikena āyasmatā ca mahākappinena āyasmatā ca mahācundena āyasmatā ca anuruddhena āyasmatā ca revatena āyasmatā ca ānandena, aññehi ca abhiññātehi abhiññātehi therehi sāvakehi saddhiṁ.</p>
+<p class="viet">Như vầy tôi nghe.</p>
+<p class="viet">Một thời Thế Tôn ở Sāvatthi (Xá-vệ), tại Ðông Viên ( Pubbārāma ), giảng đường Lộc Mẫu (Migaramatupasade), cùng với rất nhiều Thượng tọa có thời danh, có danh xưng như Tôn giả Sāriputta (Xá-lợi-phất), Tôn giả Mahamoggallana (Ðại Mục-kiền-liên), Tôn giả Mahakaccayana (Ðại Ca-chiên-diên), Tôn giả Mahākotthita (Ðại Câu-hy-la), Tôn giả Mahākappina (Ðại Kiếp-tân-na), Tôn giả Mahācunda (Ðại Thuần-đà), Tôn giả Anuruddha (A-na-luật), Tôn giả Revata (Ly-bà-đa) và Tôn giả Ānanda (A-nan), cùng với nhiều bậc Thượng tọa đệ tử khác có thời danh, có danh xưng.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:1.1–1.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+Theo [Chú giải](https://vietheravada.net/) (Papañcasūdanī), lúc ấy đại chúng Tỷ-kheo đông đến mức "không thể đếm được số lượng".
+
+## Hai kỳ tụ hội và lời hoãn lễ Tự tứ
+
+Lúc bấy giờ các Thượng tọa đang khuyến giáo, giảng dạy các tân Tỷ-kheo: có vị dạy **mười**, có vị dạy **hai mươi**, **ba mươi**, **bốn mươi** vị; nhờ được dạy, các tân Tỷ-kheo ý thức rõ những quả vị cao diệu, tiệm thứ, thù thắng đã chứng đạt (§2). Vào ngày [Bố-tát](/tra-cuu/uposatha/) rằm, đêm trăng tròn sau ngày Tự tứ, Thế Tôn ngồi giữa trời giữa chúng Tỷ-kheo đang yên lặng (§3), rồi Ngài bày tỏ sự hài lòng và hoãn lễ Tự tứ lại đến tháng tư, lễ Komudī.
+
+<div class="kinh"><div class="kinh-head">Thế Tôn hài lòng, hẹn đến lễ Komudī - MN118 4</div><div class="kinh-body">
+<p class="pali">“āraddhosmi, bhikkhave, imāya paṭipadāya; āraddhacittosmi, bhikkhave, imāya paṭipadāya. Tasmātiha, bhikkhave, bhiyyoso mattāya vīriyaṁ ārabhatha appattassa pattiyā, anadhigatassa adhigamāya, asacchikatassa sacchikiriyāya. Idhevāhaṁ sāvatthiyaṁ komudiṁ cātumāsiniṁ āgamessāmī”ti.</p>
+<p class="viet">—Ta được thỏa mãn, này các Tỷ-kheo, với đạo lộ này. Tâm ta được thỏa mãn, này các Tỷ-kheo, với đạo lộ này. Do vậy, này các Tỷ-kheo, hãy tinh tấn hơn nữa, để chứng đạt những gì chưa chứng đạt, để chứng đắc những gì chưa chứng đắc, để chứng ngộ những gì chưa chứng ngộ. Ta sẽ ở đây, tại Sāvatthi cho đến tháng tư, lễ Komudi.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:4.1–4.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+Nghe tin ấy, các Tỷ-kheo địa phương tụ họp về Sāvatthi để yết kiến Thế Tôn (§5); các Thượng tọa lại càng khuyến giáo các tân Tỷ-kheo nhiều hơn, vẫn theo lệ dạy mười, hai mươi, ba mươi, bốn mươi vị (§6). Đến ngày Bố-tát rằm, đêm trăng tròn lễ Komudī vào tháng tư, Thế Tôn lại ngồi giữa trời giữa chúng Tỷ-kheo (§7). Theo Chú giải, đây là lời cho phép các Tỷ-kheo được **hoãn lễ Tự tứ** (*pavāraṇasaṅgaha*): Thế Tôn quán biết pháp hành Chỉ–Quán của nhiều vị còn non yếu, nên nán lại Sāvatthi đến rằm tháng Kattika (tháng có hoa Komuda nở, nên gọi là "Komudī") để các vị được an trú yên ổn mà làm cho Chỉ–Quán vững mạnh.
+
+## Hội chúng không có lời thừa
+
+Nhìn chúng Tỷ-kheo yên lặng, Thế Tôn tán thán hội chúng — đây là hội chúng không có lời thừa thãi, đã an trú trong lõi cây thanh tịnh — rồi nêu **bốn phẩm chất**: (1) đáng được cung kính, tôn trọng, cúng dường, chấp tay, là **phước điền vô thượng** ở đời; (2) **bố thí ít được phước báo nhiều, bố thí nhiều càng được nhiều hơn**; (3) là hội chúng **khó thấy ở đời**; (4) xứng đáng để người ta **đi nhiều do-tuần với một bao lương thực trên vai** đến yết kiến.
+
+<div class="kinh"><div class="kinh-head">Lời tán thán hội chúng - MN118 8</div><div class="kinh-body">
+<p class="pali">“Apalāpāyaṁ, bhikkhave, parisā; nippalāpāyaṁ, bhikkhave, parisā; suddhā sāre patiṭṭhitā. Tathārūpo ayaṁ, bhikkhave, bhikkhusaṅgho; tathārūpā ayaṁ, bhikkhave, parisā yathārūpā parisā āhuneyyā pāhuneyyā dakkhiṇeyyā añjalikaraṇīyā anuttaraṁ puññakkhettaṁ lokassa. Tathārūpo ayaṁ, bhikkhave, bhikkhusaṅgho; tathārūpā ayaṁ, bhikkhave, parisā yathārūpāya parisāya appaṁ dinnaṁ bahu hoti, bahu dinnaṁ bahutaraṁ. Tathārūpo ayaṁ, bhikkhave, bhikkhusaṅgho; tathārūpā ayaṁ, bhikkhave, parisā yathārūpā parisā dullabhā dassanāya lokassa. Tathārūpo ayaṁ, bhikkhave, bhikkhusaṅgho; tathārūpā ayaṁ, bhikkhave, parisā yathārūpaṁ parisaṁ alaṁ yojanagaṇanāni dassanāya gantuṁ puṭosenāpi.</p>
+<p class="viet">—Hội chúng này, này các Tỷ-kheo, không có lời thừa thãi. Hội chúng này, này các Tỷ-kheo, không có lời dư thừa, đã được an trú trong lõi cây thanh tịnh. Chúng Tỷ-kheo như thế này, này các Tỷ-kheo, hội chúng như thế này, này các Tỷ-kheo, là một hội chúng đáng được cung kính, đáng được tôn trọng, đáng được cúng dường, đáng được chấp tay, là phước điền vô thượng ở đời. Chúng Tỷ-kheo như thế này, này các Tỷ-kheo, hội chúng như thế này, này các Tỷ-kheo, là một hội chúng bố thí ít, được phước báo nhiều; bố thí nhiều, càng được phước báo nhiều hơn nữa. Chúng Tỷ-kheo như thế này, này các Tỷ-kheo, hội chúng như thế này, này các Tỷ-kheo, là một hội chúng khó thấy ở đời. Chúng Tỷ-kheo như thế này, này các Tỷ-kheo, hội chúng như thế này, này các Tỷ-kheo, là một hội chúng xứng đáng đi nhiều do tuần (yojana) với một bao lương thực trên vai để đến yết kiến. Chúng Tỷ-kheo này là như vậy, này các Tỷ-kheo; hội chúng này là như vậy, này các Tỷ-kheo.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:8.1–8.9</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+Theo Chú giải, "nhiều do-tuần" ở đây ý nói đến cả trăm, cả ngàn do-tuần; "bao lương thực trên vai" (*puṭosa*) là lương thực người đi đường mang theo — dù phải gánh lương đi xa đến thế để yết kiến hội chúng này cũng vẫn xứng đáng.
+
+## Khuôn chung: các hạng Tỷ-kheo trong hội chúng
+
+Rồi Thế Tôn chỉ ra hội chúng ấy gồm những hạng Tỷ-kheo nào. Từ đây kinh chạy theo một **khuôn lặp**: "Này các Tỷ-kheo, trong chúng Tỷ-kheo này, có những Tỷ-kheo [chứng/tu pháp X]… Các bậc Tỷ-kheo như vậy có mặt trong chúng Tỷ-kheo này." Khung ấy được trích một lần ở hạng cao nhất — bậc [A-la-hán](/tra-cuu/a-la-han/): lậu hoặc đã đoạn trừ, Phạm hạnh đã thành, việc nên làm đã làm, gánh nặng đã đặt xuống, mục đích đã thành đạt, hữu [kiết sử](/tra-cuu/kiet-su/) đã đoạn tận, giải thoát nhờ chánh trí.
+
+<div class="kinh"><div class="kinh-head">Khung lặp: bậc A-la-hán - MN118 9</div><div class="kinh-body">
+<p class="pali">Santi, bhikkhave, bhikkhū imasmiṁ bhikkhusaṅghe arahanto khīṇāsavā vusitavanto katakaraṇīyā ohitabhārā anuppattasadatthā parikkhīṇabhavasaṁyojanā sammadaññāvimuttā— evarūpāpi, bhikkhave, santi bhikkhū imasmiṁ bhikkhusaṅghe.</p>
+<p class="viet">Này các Tỷ-kheo, trong chúng Tỷ-kheo này, có những Tỷ-kheo là những A-la-hán, các lậu hoặc đã đoạn trừ, Phạm hạnh đã thành, các việc nên làm đã làm, gánh nặng đã đặt xuống, mục đích đã thành đạt, hữu kiết sử đã được đoạn tận, được giải thoát nhờ chánh trí. Này các Tỷ-kheo, có những bậc Tỷ-kheo như vậy trong chúng Tỷ-kheo này.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:9.1–9.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+### Bốn quả Thánh
+
+Các `###` dưới đây chỉ nêu **phần khác nhau** của từng hạng; khung lặp đã trích ở trên. Sau bậc A-la-hán, kinh kể ba quả Thánh còn lại, phân biệt bằng số kiết sử đã đoạn:
+
+- **Bất lai** (§10): đã đoạn **năm hạ phần kiết sử**, được hóa sanh, nhập [Niết-bàn](/tra-cuu/niet-ban/) ngay tại cõi ấy, không còn trở lại đời này nữa — xem [bậc Bất lai](/tra-cuu/bat-lai/).
+- **Nhất lai** (§11): đã đoạn **ba kiết sử** và làm **muội lược tham, sân, si**; chỉ trở lại đời này một lần nữa rồi đoạn tận khổ đau — xem [bậc Nhất lai](/tra-cuu/nhat-lai/).
+- **Dự lưu** (§12): đã đoạn **ba kiết sử**, không còn đọa vào ác đạo, chắc chắn sẽ được giác ngộ — xem [bậc Dự lưu](/tra-cuu/du-luu/).
+
+| Quả Thánh | Đoạn trừ | Tái sanh |
+|---|---|---|
+| A-la-hán | Toàn bộ lậu hoặc, hữu kiết sử | Không còn tái sanh |
+| Bất lai | 5 hạ phần kiết sử | Hóa sanh, nhập Niết-bàn tại đó |
+| Nhất lai | 3 kiết sử + muội lược tham sân si | Trở lại đời một lần |
+| Dự lưu | 3 kiết sử | Không đọa ác đạo, chắc chắn giác ngộ |
+
+### Các pháp môn đang được tu tập trong chúng
+
+Kế đó, Thế Tôn nói trong chúng còn có những Tỷ-kheo **sống chuyên tâm, chú tâm** tu tập các pháp môn. Trước hết là trọn [ba mươi bảy phẩm trợ đạo](/tra-cuu/pham-tro-dao/) (§13), kể theo bảy nhóm:
+
+| Nhóm | Số pháp |
+|---|---|
+| [Bốn niệm xứ](/tra-cuu/tu-niem-xu/) | 4 |
+| Bốn chánh cần | 4 |
+| Bốn như ý túc | 4 |
+| Năm căn | 5 |
+| Năm lực | 5 |
+| [Bảy giác chi](/tra-cuu/that-giac-chi/) | 7 |
+| [Thánh đạo tám ngành](/tra-cuu/bat-chanh-dao/) | 8 |
+
+Rồi đến các đề mục khác (§14): [từ, bi, hỷ, xả](/tra-cuu/tu-vo-luong-tam/) (bốn tâm vô lượng), quán **bất tịnh**, quán **[vô thường](/tra-cuu/vo-thuong/) tưởng** — và sau cùng là những Tỷ-kheo **chuyên tâm tu tập nhập tức xuất tức niệm**. Chính câu cuối ấy bắc cầu sang phần giáo lý chính: pháp [niệm hơi thở](/tra-cuu/niem-hoi-tho/).
+
+## Lời tuyên bố cốt lõi
+
+Đây là câu then chốt của cả bài kinh — một lược đồ bốn tầng nối liền một pháp tu đơn sơ với cứu cánh giải thoát: nhập tức xuất tức niệm → [bốn niệm xứ](/tra-cuu/tu-niem-xu/) → [bảy giác chi](/tra-cuu/that-giac-chi/) → minh giải thoát.
+
+<div class="kinh"><div class="kinh-head">Lược đồ bốn tầng - MN118 15</div><div class="kinh-body">
+<p class="pali">Ānāpānassati, bhikkhave, bhāvitā bahulīkatā mahapphalā hoti mahānisaṁsā. Ānāpānassati, bhikkhave, bhāvitā bahulīkatā cattāro satipaṭṭhāne paripūreti. Cattāro satipaṭṭhānā bhāvitā bahulīkatā satta bojjhaṅge paripūrenti. Satta bojjhaṅgā bhāvitā bahulīkatā vijjāvimuttiṁ paripūrenti.</p>
+<p class="viet">Nhập tức xuất tức niệm, này các Tỷ-kheo, được tu tập, được làm cho sung mãn, đưa đến quả lớn, công đức lớn. Nhập tức xuất tức niệm, được tu tập, làm cho sung mãn, khiến cho bốn niệm xứ được viên mãn. Bốn niệm xứ được tu tập, làm cho sung mãn, khiến cho bảy giác chi được viên mãn. Bảy giác chi được tu tập, làm cho sung mãn, khiến cho minh giải thoát (vijjavimutti) được viên mãn.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:15.1–15.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+<img src="/images/posts/mn118-so-do-tong-v1.webp" alt="Sơ đồ bốn tầng MN118: niệm hơi thở làm viên mãn bốn niệm xứ, bốn niệm xứ làm viên mãn bảy giác chi, bảy giác chi làm viên mãn minh giải thoát" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
+## Mười sáu bước niệm hơi thở
+
+Thế Tôn đặt câu hỏi: tu tập nhập tức xuất tức niệm thế nào để được quả lớn, công đức lớn? (§16). Trước hết là phần chuẩn bị: đến khu rừng, gốc cây hay ngôi nhà trống, ngồi kiết-già, lưng thẳng, an trú niệm trước mặt; rồi chánh niệm mà thở vô, chánh niệm mà thở ra.
+
+<div class="kinh"><div class="kinh-head">Chuẩn bị tọa thiền - MN118 17</div><div class="kinh-body">
+<p class="pali">Idha, bhikkhave, bhikkhu araññagato vā rukkhamūlagato vā suññāgāragato vā nisīdati pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya parimukhaṁ satiṁ upaṭṭhapetvā. So satova assasati satova passasati.</p>
+<p class="viet">Ở đây, này các Tỷ-kheo, Tỷ-kheo đi đến khu rừng, đi đến gốc cây, hay đi đến ngôi nhà trống, và ngồi kiết-già, lưng thẳng và trú niệm trước mặt. Chánh niệm, vị ấy thở vô; chánh niệm, vị ấy thở ra.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:17.1–17.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+<img src="/images/posts/mn118-thien-gia-v1.webp" alt="Minh hoạ: Tỷ-kheo ngồi kiết già, lưng thẳng, niệm hơi thở dưới gốc cây lúc rạng đông — MN118" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
+Từ nền tảng đó, pháp hành triển khai thành **mười sáu bước**, chia đều **bốn nhóm** — mỗi nhóm bốn bước, luôn đi theo cặp "thở vô / thở ra".
+
+### 1. Nhóm thân (bốn bước đầu)
+
+Biết **hơi thở dài**, biết **hơi thở ngắn**, "**cảm giác cả toàn thân**" (cảm nhận trọn hơi thở từ đầu đến cuối), rồi "**an tịnh thân hành**" (làm lắng dịu hoạt động của thân).
+
+<div class="kinh"><div class="kinh-head">Nhóm thân: bốn bước - MN118 18</div><div class="kinh-body">
+<p class="pali">Dīghaṁ vā assasanto ‘dīghaṁ assasāmī’ti pajānāti, dīghaṁ vā passasanto ‘dīghaṁ passasāmī’ti pajānāti; rassaṁ vā assasanto ‘rassaṁ assasāmī’ti pajānāti, rassaṁ vā passasanto ‘rassaṁ passasāmī’ti pajānāti; ‘sabbakāyapaṭisaṁvedī assasissāmī’ti sikkhati, ‘sabbakāyapaṭisaṁvedī passasissāmī’ti sikkhati; ‘passambhayaṁ kāyasaṅkhāraṁ assasissāmī’ti sikkhati, ‘passambhayaṁ kāyasaṅkhāraṁ passasissāmī’ti sikkhati.</p>
+<p class="viet">Thở vô dài, vị ấy biết: “Tôi thở vô dài”. Hay thở ra dài, vị ấy biết: “Tôi thở ra dài”. Hay thở vô ngắn, vị ấy biết: “Tôi thở vô ngắn”. Hay thở ra ngắn, vị ấy biết: “Tôi thở ra ngắn”. “Cảm giác cả toàn thân, tôi sẽ thở vô”, vị ấy tập. “Cảm giác cả toàn thân, tôi sẽ thở ra”, vị ấy tập. “An tịnh thân hành, tôi sẽ thở vô”, vị ấy tập. “An tịnh thân hành, tôi sẽ thở ra”, vị ấy tập.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:18.1–18.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+### 2. Nhóm thọ (bốn bước)
+
+"Cảm giác **hỷ thọ**", "cảm giác **lạc thọ**", "cảm giác **tâm hành**" (cảm nhận hoạt động của tâm, tức thọ và tưởng), rồi "**an tịnh tâm hành**".
+
+<div class="kinh"><div class="kinh-head">Nhóm thọ: bốn bước - MN118 19</div><div class="kinh-body">
+<p class="pali">‘Pītipaṭisaṁvedī assasissāmī’ti sikkhati, ‘pītipaṭisaṁvedī passasissāmī’ti sikkhati; ‘sukhapaṭisaṁvedī assasissāmī’ti sikkhati, ‘sukhapaṭisaṁvedī passasissāmī’ti sikkhati; ‘cittasaṅkhārapaṭisaṁvedī assasissāmī’ti sikkhati, ‘cittasaṅkhārapaṭisaṁvedī passasissāmī’ti sikkhati; ‘passambhayaṁ cittasaṅkhāraṁ assasissāmī’ti sikkhati, ‘passambhayaṁ cittasaṅkhāraṁ passasissāmī’ti sikkhati.</p>
+<p class="viet">“Cảm giác hỷ thọ, tôi sẽ thở vô”, vị ấy tập. “Cảm giác hỷ thọ, tôi sẽ thở ra”, vị ấy tập. “Cảm giác lạc thọ, tôi sẽ thở vô”, vị ấy tập. “Cảm giác lạc thọ, tôi sẽ thở ra”, vị ấy tập. “Cảm giác tâm hành, tôi sẽ thở vô”, vị ấy tập. “Cảm giác tâm hành, tôi sẽ thở ra”, vị ấy tập. “An tịnh tâm hành, tôi sẽ thở vô”, vị ấy tập. “An tịnh tâm hành, tôi sẽ thở ra”, vị ấy tập.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:19.1–19.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+### 3. Nhóm tâm (bốn bước)
+
+"**Cảm giác về tâm**", làm cho tâm **hân hoan**, làm cho tâm **định tĩnh**, làm cho tâm **giải thoát** (khỏi các triền phược tạm thời).
+
+<div class="kinh"><div class="kinh-head">Nhóm tâm: bốn bước - MN118 20</div><div class="kinh-body">
+<p class="pali">‘Cittapaṭisaṁvedī assasissāmī’ti sikkhati, ‘cittapaṭisaṁvedī passasissāmī’ti sikkhati; ‘abhippamodayaṁ cittaṁ assasissāmī’ti sikkhati, ‘abhippamodayaṁ cittaṁ passasissāmī’ti sikkhati; ‘samādahaṁ cittaṁ assasissāmī’ti sikkhati, ‘samādahaṁ cittaṁ passasissāmī’ti sikkhati; ‘vimocayaṁ cittaṁ assasissāmī’ti sikkhati, ‘vimocayaṁ cittaṁ passasissāmī’ti sikkhati.</p>
+<p class="viet">“Cảm giác về tâm, tôi sẽ thở vô”, vị ấy tập. “Cảm giác về tâm, tôi sẽ thở ra”, vị ấy tập. “Với tâm hân hoan, tôi sẽ thở vô”, vị ấy tập. “Với tâm hân hoan, tôi sẽ thở ra”, vị ấy tập. “Với tâm định tĩnh, tôi sẽ thở vô”, vị ấy tập. “Với tâm định tĩnh, tôi sẽ thở ra”, vị ấy tập. “Với tâm giải thoát, tôi sẽ thở vô”, vị ấy tập. “Với tâm giải thoát, tôi sẽ thở ra”, vị ấy tập.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:20.1–20.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+### 4. Nhóm pháp (bốn bước)
+
+Quán **vô thường**, quán **ly tham**, quán **đoạn diệt**, quán **từ bỏ** — bốn bước hướng thẳng vào tuệ quán.
+
+<div class="kinh"><div class="kinh-head">Nhóm pháp: bốn bước - MN118 21</div><div class="kinh-body">
+<p class="pali">‘Aniccānupassī assasissāmī’ti sikkhati, ‘aniccānupassī passasissāmī’ti sikkhati; ‘virāgānupassī assasissāmī’ti sikkhati, ‘virāgānupassī passasissāmī’ti sikkhati; ‘nirodhānupassī assasissāmī’ti sikkhati, ‘nirodhānupassī passasissāmī’ti sikkhati; ‘paṭinissaggānupassī assasissāmī’ti sikkhati, ‘paṭinissaggānupassī passasissāmī’ti sikkhati.</p>
+<p class="viet">“Quán vô thường, tôi sẽ thở vô”, vị ấy tập. “Quán vô thường, tôi sẽ thở ra”, vị ấy tập. “Quán ly tham, tôi sẽ thở vô”, vị ấy tập “Quán ly tham, tôi sẽ thở ra”, vị ấy tập. “Quán đoạn diệt, tôi sẽ thở vô”, vị ấy tập. “Quán đoạn diệt, tôi sẽ thở ra, vị ấy tập. “Quán từ bỏ, tôi sẽ thở vô”, vị ấy tập. “Quán từ bỏ, tôi sẽ thở ra”, vị ấy tập.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:21.1–21.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+Tu tập mười sáu bước như vậy, làm cho sung mãn như vậy thì được quả lớn, công đức lớn (§22).
+
+### Bảng tổng hợp mười sáu bước
+
+| Nhóm | Bước 1 | Bước 2 | Bước 3 | Bước 4 |
+|---|---|---|---|---|
+| Thân | Thở dài | Thở ngắn | Cảm giác toàn thân | An tịnh thân hành |
+| Thọ | Cảm giác hỷ thọ | Cảm giác lạc thọ | Cảm giác tâm hành | An tịnh tâm hành |
+| Tâm | Cảm giác về tâm | Tâm hân hoan | Tâm định tĩnh | Tâm giải thoát |
+| Pháp | Quán vô thường | Quán ly tham | Quán đoạn diệt | Quán từ bỏ |
+
+<img src="/images/posts/mn118-16-buoc-v1.webp" alt="Sơ đồ mười sáu bước niệm hơi thở MN118 chia bốn nhóm: thân, thọ, tâm, pháp, mỗi nhóm bốn bước" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
+## Hơi thở làm viên mãn bốn niệm xứ
+
+Thế Tôn hỏi tiếp: niệm hơi thở tu tập thế nào để làm viên mãn [bốn niệm xứ](/tra-cuu/tu-niem-xu/)? (§23). Câu trả lời ánh xạ **bốn nhóm bước** vừa nêu vào **bốn niệm xứ**: ở mỗi niệm xứ, vị Tỷ-kheo "trú, nhiệt tâm, tỉnh giác, chánh niệm để chế ngự tham ưu ở đời".
+
+Nhóm **thân** là **thân quán thân** — và Thế Tôn nói rõ: hơi thở vô, hơi thở ra chính là "một loại thân".
+
+<div class="kinh"><div class="kinh-head">Nhóm thân → thân quán thân - MN118 24</div><div class="kinh-body">
+<p class="pali">kāye kāyānupassī, bhikkhave, tasmiṁ samaye bhikkhu viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ. Kāyesu kāyaññatarāhaṁ, bhikkhave, evaṁ vadāmi yadidaṁ—assāsapassāsā.</p>
+<p class="viet">Trong khi tùy quán thân trên thân, này các Tỷ-kheo, vị Tỷ-kheo trú, nhiệt tâm, tỉnh giác, chánh niệm để chế ngự tham ưu ở đời. Này các Tỷ-kheo, đối với các thân, Ta nói đây là một, tức là thở vô thở ra.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:24.5–24.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+Nhóm **thọ** là **thọ quán thọ** — "khéo tác ý hơi thở vô ra" được kể là "một loại thọ".
+
+<div class="kinh"><div class="kinh-head">Nhóm thọ → thọ quán thọ - MN118 25</div><div class="kinh-body">
+<p class="pali">vedanāsu vedanānupassī, bhikkhave, tasmiṁ samaye bhikkhu viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ. Vedanāsu vedanāññatarāhaṁ, bhikkhave, evaṁ vadāmi yadidaṁ—assāsapassāsānaṁ sādhukaṁ manasikāraṁ.</p>
+<p class="viet">Trong khi tùy quán thọ trên các thọ, này các Tỷ-kheo, Tỷ-kheo trú, nhiệt tâm, tỉnh giác, chánh niệm, để chế ngự tham ưu ở đời. Này các Tỷ-kheo, đối với các cảm thọ, Ta nói đây là một, tức là thở vô thở ra.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:25.5–25.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+Nhóm **tâm** là **tâm quán tâm** — kèm một lời cảnh tỉnh: "sự tu tập nhập tức xuất tức niệm không thể đến với kẻ thất niệm, không có tỉnh giác".
+
+<div class="kinh"><div class="kinh-head">Nhóm tâm → tâm quán tâm - MN118 26</div><div class="kinh-body">
+<p class="pali">citte cittānupassī, bhikkhave, tasmiṁ samaye bhikkhu viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ. Nāhaṁ, bhikkhave, muṭṭhassatissa asampajānassa ānāpānassatiṁ vadāmi.</p>
+<p class="viet">Trong khi tùy quán tâm trên tâm, này các Tỷ-kheo, Tỷ-kheo trú, nhiệt tâm, tỉnh giác, chánh niệm, để chế ngự tham ưu ở đời. Này các Tỷ-kheo, sự tu tập nhập tức xuất tức niệm không thể đến với kẻ thất niệm, không có tỉnh giác.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:26.5–26.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+Nhóm **pháp** là **pháp quán pháp** — do đoạn trừ tham ưu, sau khi thấy với trí tuệ, vị ấy "khéo nhìn sự vật với niệm xả ly".
+
+<div class="kinh"><div class="kinh-head">Nhóm pháp → pháp quán pháp - MN118 27</div><div class="kinh-body">
+<p class="pali">dhammesu dhammānupassī, bhikkhave, tasmiṁ samaye bhikkhu viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ. So yaṁ taṁ abhijjhādomanassānaṁ pahānaṁ taṁ paññāya disvā sādhukaṁ ajjhupekkhitā hoti.</p>
+<p class="viet">Trong khi tùy quán trên các pháp, này các Tỷ-kheo, Tỷ-kheo an trú, nhiệt tâm, tỉnh giác, chánh niệm để chế ngự tham ưu ở đời. Vị ấy, do đoạn trừ tham ưu, sau khi thấy với trí tuệ, khéo nhìn sự vật với niệm xả ly.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:27.5–27.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+Tu tập như vậy, niệm hơi thở làm viên mãn bốn niệm xứ (§28).
+
+### Bảng tổng hợp bốn nhóm bước và bốn niệm xứ
+
+| Nhóm bước | Niệm xứ | Điểm Thế Tôn nêu rõ |
+|---|---|---|
+| Thân | Thân quán thân | Hơi thở vô–ra là "một loại thân" |
+| Thọ | Thọ quán thọ | Khéo tác ý hơi thở là "một loại thọ" |
+| Tâm | Tâm quán tâm | Không có niệm hơi thở cho kẻ thất niệm |
+| Pháp | Pháp quán pháp | Thấy đoạn tham ưu bằng tuệ, nhìn với xả ly |
+
+## Bốn niệm xứ làm viên mãn bảy giác chi
+
+Thế Tôn hỏi: bốn niệm xứ tu tập thế nào để làm viên mãn [bảy giác chi](/tra-cuu/that-giac-chi/)? (§29). Phần này là một **chuỗi nhân quả**: từ việc an trú niệm nơi thân, bảy giác chi khởi lên lần lượt, mỗi chi vừa khởi liền được tu tập cho đến viên mãn. Khung được trích ở **niệm giác chi** — chi đầu chuỗi.
+
+### 1. Niệm giác chi
+
+An trú thân quán thân thì "niệm không hôn mê được an trú" — đó là lúc **niệm giác chi** khởi lên, được tu tập đến viên mãn.
+
+<div class="kinh"><div class="kinh-head">Niệm giác chi - MN118 30</div><div class="kinh-body">
+<p class="pali">Yasmiṁ samaye, bhikkhave, bhikkhu kāye kāyānupassī viharati ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ, upaṭṭhitāssa tasmiṁ samaye sati hoti asammuṭṭhā. Yasmiṁ samaye, bhikkhave, bhikkhuno upaṭṭhitā sati hoti asammuṭṭhā, satisambojjhaṅgo tasmiṁ samaye bhikkhuno āraddho hoti. Satisambojjhaṅgaṁ tasmiṁ samaye bhikkhu bhāveti, satisambojjhaṅgo tasmiṁ samaye bhikkhuno bhāvanāpāripūriṁ gacchati.</p>
+<p class="viet">Này các Tỷ-kheo, trong khi tùy quán thân trên thân, Tỷ-kheo trú, nhiệt tâm, tỉnh giác, chánh niệm để chế ngự tham ưu ở đời, trong khi ấy, niệm không hôn mê của vị ấy được an trú. Trong khi niệm không hôn mê của vị ấy cũng được an trú, này các Tỷ-kheo, trong khi ấy niệm giác chi được bắt đầu khởi lên với Tỷ-kheo. Trong khi ấy, Tỷ-kheo tu tập niệm giác chi. Trong khi ấy, niệm giác chi được Tỷ-kheo tu tập đi đến viên mãn.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:30.1–30.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+### 2. Trạch pháp giác chi
+
+An trú chánh niệm như vậy, vị ấy **suy tư, tư duy, thẩm sát pháp ấy với trí tuệ** — đó là **trạch pháp giác chi**.
+
+<div class="kinh"><div class="kinh-head">Trạch pháp giác chi - MN118 31</div><div class="kinh-body">
+<p class="pali">So tathāsato viharanto taṁ dhammaṁ paññāya pavicinati pavicayati parivīmaṁsaṁ āpajjati. Yasmiṁ samaye, bhikkhave, bhikkhu tathāsato viharanto taṁ dhammaṁ paññāya pavicinati pavicayati parivīmaṁsaṁ āpajjati, dhammavicayasambojjhaṅgo tasmiṁ samaye bhikkhuno āraddho hoti, dhammavicayasambojjhaṅgaṁ tasmiṁ samaye bhikkhu bhāveti, dhammavicayasambojjhaṅgo tasmiṁ samaye bhikkhuno bhāvanāpāripūriṁ gacchati.</p>
+<p class="viet">Vị ấy an trú với chánh niệm như vậy, suy tư, tư duy, thẩm sát pháp ấy với trí tuệ. Này các Tỷ-kheo, trong khi trú với chánh niệm như vậy, Tỷ-kheo với trí tuệ suy tư, tư duy, thẩm sát pháp ấy, trong khi ấy trạch pháp giác chi được bắt đầu khởi lên với Tỷ-kheo. Trong khi ấy, Tỷ-kheo tu tập trạch pháp giác chi. Trong khi ấy, trạch pháp giác chi được Tỷ-kheo tu tập đi đến viên mãn.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:31.1–31.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+### 3. Tinh tấn giác chi
+
+Khi thẩm sát pháp với trí tuệ, **sự tinh tấn không thụ động** bắt đầu khởi lên — đó là **tinh tấn giác chi**.
+
+<div class="kinh"><div class="kinh-head">Tinh tấn giác chi - MN118 32</div><div class="kinh-body">
+<p class="pali">Tassa taṁ dhammaṁ paññāya pavicinato pavicayato parivīmaṁsaṁ āpajjato āraddhaṁ hoti vīriyaṁ asallīnaṁ. Yasmiṁ samaye, bhikkhave, bhikkhuno taṁ dhammaṁ paññāya pavicinato pavicayato parivīmaṁsaṁ āpajjato āraddhaṁ hoti vīriyaṁ asallīnaṁ, vīriyasambojjhaṅgo tasmiṁ samaye bhikkhuno āraddho hoti, vīriyasambojjhaṅgaṁ tasmiṁ samaye bhikkhu bhāveti, vīriyasambojjhaṅgo tasmiṁ samaye bhikkhuno bhāvanāpāripūriṁ gacchati.</p>
+<p class="viet">Trong khi Tỷ-kheo với trí tuệ suy tư, tư duy, thẩm sát pháp ấy, sự tinh tấn không thụ động bắt đầu khởi lên với vị Tỷ-kheo. Này các Tỷ-kheo, trong khi Tỷ-kheo với trí tuệ suy tư, tư duy, thẩm sát pháp ấy, trong khi ấy sự tinh tấn không thụ động bắt đầu khởi lên với Tỷ-kheo ấy. Trong khi ấy tinh tấn giác chi được bắt đầu khởi lên nơi Tỷ-kheo. Trong khi ấy, Tỷ-kheo tu tập tinh tấn giác chi. Trong khi ấy, tinh tấn giác chi được Tỷ-kheo tu tập đi đến viên mãn.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:32.1–32.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+### 4. Hỷ giác chi
+
+Nơi vị tinh tấn tinh cần, **hỷ không liên hệ đến vật chất** (hỷ không do dục lạc) khởi lên — đó là **hỷ giác chi**.
+
+<div class="kinh"><div class="kinh-head">Hỷ giác chi - MN118 33</div><div class="kinh-body">
+<p class="pali">Āraddhavīriyassa uppajjati pīti nirāmisā. Yasmiṁ samaye, bhikkhave, bhikkhuno āraddhavīriyassa uppajjati pīti nirāmisā, pītisambojjhaṅgo tasmiṁ samaye bhikkhuno āraddho hoti, pītisambojjhaṅgaṁ tasmiṁ samaye bhikkhu bhāveti, pītisambojjhaṅgo tasmiṁ samaye bhikkhuno bhāvanāpāripūriṁ gacchati.</p>
+<p class="viet">Hỷ không liên hệ đến vật chất được khởi lên nơi vị tinh tấn tinh cần. Này các Tỷ-kheo, trong khi hỷ không liên hệ đến vật chất khởi lên nơi Tỷ-kheo tinh tấn tinh cần, trong khi ấy, hỷ giác chi bắt đầu khởi lên nơi Tỷ-kheo. Trong khi ấy, hỷ giác chi được vị Tỷ-kheo tu tập. Trong khi ấy hỷ giác chi được Tỷ-kheo tu tập đi đến viên mãn.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:33.1–33.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+### 5. Khinh an giác chi
+
+Tâm hoan hỷ thì **thân khinh an, tâm cũng khinh an** — đó là **khinh an giác chi**.
+
+<div class="kinh"><div class="kinh-head">Khinh an giác chi - MN118 34</div><div class="kinh-body">
+<p class="pali">Pītimanassa kāyopi passambhati, cittampi passambhati. Yasmiṁ samaye, bhikkhave, bhikkhuno pītimanassa kāyopi passambhati, cittampi passambhati, passaddhisambojjhaṅgo tasmiṁ samaye bhikkhuno āraddho hoti, passaddhisambojjhaṅgaṁ tasmiṁ samaye bhikkhu bhāveti, passaddhisambojjhaṅgo tasmiṁ samaye bhikkhuno bhāvanāpāripūriṁ gacchati.</p>
+<p class="viet">Thân của vị ấy được tâm hoan hỷ trở thành khinh an, tâm cũng được khinh an. Này các Tỷ-kheo, trong khi Tỷ-kheo với ý hoan hỷ được thân khinh an, được tâm cũng khinh an, trong khi ấy, khinh an giác chi bắt đầu khởi lên nơi Tỷ-kheo. Trong khi ấy, khinh an giác chi được Tỷ-kheo tu tập. Trong khi ấy, khinh an giác chi được Tỷ-kheo làm cho đi đến sung mãn.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:34.1–34.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+### 6. Định giác chi
+
+Thân khinh an, an lạc thì **tâm được định tĩnh** — đó là **định giác chi**.
+
+<div class="kinh"><div class="kinh-head">Định giác chi - MN118 35</div><div class="kinh-body">
+<p class="pali">Passaddhakāyassa sukhino cittaṁ samādhiyati. Yasmiṁ samaye, bhikkhave, bhikkhuno passaddhakāyassa sukhino cittaṁ samādhiyati, samādhisambojjhaṅgo tasmiṁ samaye bhikkhuno āraddho hoti, samādhisambojjhaṅgaṁ tasmiṁ samaye bhikkhu bhāveti, samādhisambojjhaṅgo tasmiṁ samaye bhikkhuno bhāvanāpāripūriṁ gacchati.</p>
+<p class="viet">Một vị có thân khinh an, an lạc, tâm vị ấy được định tĩnh. Này các Tỷ-kheo, trong khi Tỷ-kheo có thân khinh an, an lạc, tâm vị ấy được định tĩnh, trong khi ấy, định giác chi bắt đầu khởi lên nơi Tỷ-kheo. Trong khi ấy, định giác chi được Tỷ-kheo tu tập. Trong khi ấy định giác chi được Tỷ-kheo làm cho đi đến sung mãn.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:35.1–35.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+### 7. Xả giác chi
+
+Với tâm định tĩnh ấy, vị ấy **khéo nhìn sự vật với ý niệm xả ly** — đó là **xả giác chi**.
+
+<div class="kinh"><div class="kinh-head">Xả giác chi - MN118 36</div><div class="kinh-body">
+<p class="pali">So tathāsamāhitaṁ cittaṁ sādhukaṁ ajjhupekkhitā hoti. Yasmiṁ samaye, bhikkhave, bhikkhu tathāsamāhitaṁ cittaṁ sādhukaṁ ajjhupekkhitā hoti, upekkhāsambojjhaṅgo tasmiṁ samaye bhikkhuno āraddho hoti, upekkhāsambojjhaṅgaṁ tasmiṁ samaye bhikkhu bhāveti, upekkhāsambojjhaṅgo tasmiṁ samaye bhikkhuno bhāvanāpāripūriṁ gacchati.</p>
+<p class="viet">Vị ấy với tâm định tĩnh như vậy, khéo nhìn sự vật với ý niệm xả ly. Này các Tỷ-kheo, trong khi Tỷ-kheo với tâm định tĩnh như vậy, khéo nhìn sự vật với ý niệm xả ly, trong khi ấy, xả giác chi bắt đầu khởi lên nơi Tỷ-kheo. Trong khi ấy, xả giác chi được Tỷ-kheo tu tập. Trong khi ấy xả giác chi, được Tỷ-kheo làm cho đến sung mãn.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:36.1–36.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+Cũng chuỗi ấy lặp lại cho ba niệm xứ còn lại: quán **thọ** trên các thọ (§37), quán **tâm** trên tâm (§38), và quán **pháp** trên các pháp (§39) — ở mỗi niệm xứ, bảy giác chi (niệm → trạch pháp → tinh tấn → hỷ → khinh an → định → xả) đều lần lượt khởi lên và đi đến sung mãn. Như vậy bốn niệm xứ làm viên mãn bảy giác chi (§40).
+
+### Bảng tổng hợp chuỗi bảy giác chi
+
+| # | Giác chi | Điều kiện làm nó khởi lên |
+|---|---|---|
+| 1 | Niệm | An trú niệm không hôn mê (quán thân/thọ/tâm/pháp) |
+| 2 | Trạch pháp | Với niệm ấy, suy tư thẩm sát pháp bằng trí tuệ |
+| 3 | Tinh tấn | Thẩm sát pháp thì tinh tấn không thụ động khởi |
+| 4 | Hỷ | Tinh tấn thì hỷ không liên hệ vật chất khởi |
+| 5 | Khinh an | Tâm hoan hỷ thì thân, tâm khinh an |
+| 6 | Định | Thân khinh an, an lạc thì tâm định tĩnh |
+| 7 | Xả | Khéo nhìn tâm định tĩnh với niệm xả ly |
+
+<img src="/images/posts/mn118-7-giac-chi-v1.webp" alt="Sơ đồ chuỗi bảy giác chi MN118: niệm, trạch pháp, tinh tấn, hỷ, khinh an, định, xả khởi lên nối tiếp nhau" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
+## Bảy giác chi làm viên mãn minh và giải thoát
+
+Sau cùng, Thế Tôn hỏi: bảy giác chi tu tập thế nào để làm viên mãn **minh và giải thoát**? (§41). Câu trả lời gọn: tu tập từng giác chi — niệm, trạch pháp, tinh tấn, hỷ, khinh an, định, xả — "**liên hệ đến viễn ly, liên hệ đến ly tham, liên hệ đến diệt, hướng đến xả ly**".
+
+<div class="kinh"><div class="kinh-head">Bảy giác chi hướng đến giải thoát - MN118 42</div><div class="kinh-body">
+<p class="pali">Idha, bhikkhave, bhikkhu satisambojjhaṅgaṁ bhāveti vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ. Dhammavicayasambojjhaṅgaṁ bhāveti …pe… vīriyasambojjhaṅgaṁ bhāveti … pītisambojjhaṅgaṁ bhāveti … passaddhisambojjhaṅgaṁ bhāveti … samādhisambojjhaṅgaṁ bhāveti … upekkhāsambojjhaṅgaṁ bhāveti vivekanissitaṁ virāganissitaṁ nirodhanissitaṁ vossaggapariṇāmiṁ.</p>
+<p class="viet">Ở đây, này các Tỷ-kheo, Tỷ-kheo tu tập niệm giác chi, liên hệ đến viễn ly, liên hệ đến ly tham, liên hệ đến diệt, hướng đến xả ly; tu tập trạch pháp giác chi … tu tập tinh tấn giác chi … tu tập hỷ giác chi … tu tập khinh an giác chi … tu tập định giác chi … tu tập xả giác chi, liên hệ đến viễn ly, liên hệ đến ly tham, liên hệ đến diệt, hướng đến xả ly. Này các Tỷ-kheo, bảy giác chi được tu tập như vậy, được làm cho sung mãn như vậy, khiến cho minh giải thoát được viên mãn.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:42.1–42.7</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+Như vậy bảy giác chi tu tập, làm cho sung mãn thì khiến cho minh giải thoát được viên mãn (§43) — khép lại trọn lược đồ bốn tầng.
+
+## Kết kinh
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MN118 43</div><div class="kinh-body">
+<p class="pali">Idamavoca bhagavā. Attamanā te bhikkhū bhagavato bhāsitaṁ abhinandunti.</p>
+<p class="viet">Thế Tôn thuyết giảng như vậy. Các Tỷ-kheo ấy hoan hỷ tín thọ lời Thế Tôn dạy.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn118/pli/ms" target="_blank" rel="noopener">mn118:43.2–43.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn118/vi/minh_chau" target="_blank" rel="noopener">mn118/vi/minh_chau</a>)</span>
+</div></div>
+
+## Giải thích
+
+Sức mạnh của MN118 nằm ở **tính hệ thống**: một pháp hành đơn sơ — chú tâm vào hơi thở vô ra — được chứng minh là có thể gánh trọn con đường. Lược đồ bốn tầng (§15) không nói niệm hơi thở "giống như" bốn niệm xứ, mà nói nó **làm viên mãn** (*paripūreti*) bốn niệm xứ; bốn niệm xứ lại làm viên mãn bảy giác chi; bảy giác chi làm viên mãn minh và giải thoát. Mỗi tầng là nhân nuôi lớn tầng sau.
+
+Điểm tinh tế là **cách ánh xạ** mười sáu bước vào bốn niệm xứ (§24–27). Thế Tôn không xếp đặt khiên cưỡng: hơi thở được kể là "một loại thân" (*kāyaññatara*) nên quán hơi thở chính là thân quán thân; "khéo tác ý hơi thở" được kể là "một loại thọ" nên nhóm hỷ–lạc thuộc thọ quán thọ. Riêng nhóm tâm có lời nhấn mạnh rằng niệm hơi thở **không thể có nơi kẻ thất niệm, không tỉnh giác** — tức chính sati và sampajañña làm nên tâm quán tâm. Theo [Chú giải](https://vietheravada.net/) (Papañcasūdanī), cụm "khéo tác ý" (*sādhukaṁ manasikāra*) là lối nói lấy đầu đề (desanāsīsa) để chỉ **thọ**; còn ở nhóm pháp, "tham ưu" (*abhijjhādomanassa*) được giải là hai triền cái đầu trong [năm triền cái](/tra-cuu/nam-trien-cai/) — tham dục (*kāmacchanda*) và sân (*byāpāda*).
+
+Về chuỗi bảy giác chi (§30–39), bản kinh cho thấy chúng không phải bảy việc rời rạc phải "làm" riêng, mà **nảy sinh nối tiếp** một cách tự nhiên: có niệm vững thì mới soi xét pháp (trạch pháp); soi xét thì tinh tấn; tinh tấn thì phát hỷ; hỷ thì thân tâm lắng dịu (khinh an); lắng dịu thì định; định thì xả. Hình ảnh Chú giải dùng rất đắt: như người đánh xe khi đàn ngựa đã chạy đều thì không cần thúc cũng không cần ghì, chỉ an nhiên nhìn — đó là **xả giác chi** giữ thăng bằng cho sáu chi kia.
+
+Cuối cùng, công thức "liên hệ viễn ly, ly tham, đoạn diệt, hướng đến xả ly" (*vivekanissita, virāganissita, nirodhanissita, vossaggapariṇāmī*, §42) cho thấy giác chi phải **ngả về buông bỏ** mới thành đạo lực. Chú giải ghi lại một tranh luận đáng chú ý: có cách hiểu bảy giác chi ở đây là **siêu thế**, nhưng một vị Trưởng lão chủ trương rằng trong bài kinh này, niệm hơi thở, bốn niệm xứ và bảy giác chi đều còn **hiệp thế**, chính chúng mới làm viên mãn "minh, giải thoát, quả và Niết-bàn" là phần siêu thế. Chi tiết toàn diện về pháp hành này, Chú giải dẫn sang bộ *Thanh Tịnh Đạo* (Visuddhimagga).
+
+## Đối chiếu các tạng
+
+- **Hán tạng:** Kho tư liệu của bài này **không có bản Trung A-hàm (MA) tương đương** để đối chiếu trực tiếp, nên bài không mở callout song tạng. Pháp niệm hơi thở trong Hán tạng chủ yếu nằm ở Tạp A-hàm (An-na-ban-na niệm tương ưng) — **chưa đối chiếu** cụ thể ở đây.
+- **Pāḷi (cùng công thức):** Mười sáu bước và lược đồ này còn xuất hiện ở [MN62 — Đại Kinh Giáo Giới La-hầu-la](/blog/mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada/) (phần niệm hơi thở) và được khai triển rộng trong Tương Ưng Niệm Hơi Thở (SN 54, Ānāpānasaṁyutta) — **chưa đối chiếu** từng bài.
+- **English:** *Mindfulness of Breathing* (Bhikkhu Sujato).
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Niệm hơi thở (ānāpānassati)](/tra-cuu/niem-hoi-tho/) · [Bốn niệm xứ](/tra-cuu/tu-niem-xu/) · [Bảy giác chi](/tra-cuu/that-giac-chi/) · [Kiết sử](/tra-cuu/kiet-su/) · [Năm triền cái](/tra-cuu/nam-trien-cai/) · [Tứ vô lượng tâm](/tra-cuu/tu-vo-luong-tam/) · [Vô thường](/tra-cuu/vo-thuong/) · [Bố-tát (uposatha)](/tra-cuu/uposatha/) · [Niết-bàn](/tra-cuu/niet-ban/)
+- **Bậc Thánh:** [A-la-hán](/tra-cuu/a-la-han/) · [Bất lai](/tra-cuu/bat-lai/) · [Nhất lai](/tra-cuu/nhat-lai/) · [Dự lưu](/tra-cuu/du-luu/)
+- **Nhân vật:** [Sāriputta](/tra-cuu/sariputta/) · [Mahāmoggallāna](/tra-cuu/moggallana/) · [Mahākassapa](/tra-cuu/mahakassapa/) · [Ānanda](/tra-cuu/ananda/) · [Anuruddha](/tra-cuu/anuruddha/)
+- **Địa danh:** [Sāvatthi](/tra-cuu/savatthi/)
+
+<!-- coverage: §1=Bối cảnh (mở đầu), §2-3=Hai kỳ tụ hội (khuyến giáo tân Tỷ-kheo, đêm rằm sau Tự tứ), §4=Thế Tôn hài lòng + hẹn Komudī, §5-7=Tỷ-kheo địa phương tụ về + kỳ Bố-tát Komudī, §8=Hội chúng không có lời thừa (5 điều), §9=Khuôn chung bậc A-la-hán, §10-12=Bốn quả Thánh (Bất lai, Nhất lai, Dự lưu), §13-14=Các pháp môn tu tập (37 phẩm trợ đạo + tứ vô lượng, bất tịnh, vô thường tưởng, niệm hơi thở), §15=Lời tuyên bố cốt lõi (lược đồ 4 tầng), §16-17=Câu hỏi + chuẩn bị tọa thiền, §18=Nhóm thân, §19=Nhóm thọ, §20=Nhóm tâm, §21=Nhóm pháp, §22=Kết (16 bước), §23-24=Thân quán thân, §25=Thọ quán thọ, §26=Tâm quán tâm, §27=Pháp quán pháp, §28=Kết (4 niệm xứ), §29-30=Niệm giác chi, §31=Trạch pháp, §32=Tinh tấn, §33=Hỷ, §34=Khinh an, §35=Định, §36=Xả, §37-39=Chuỗi 7 giác chi lặp cho thọ/tâm/pháp, §40=Kết (7 giác chi), §41-42=Bảy giác chi hướng minh giải thoát, §43=Kết kinh -->
+
+<!-- da-soat: §2=kể đủ 10/20/30/40 tân Tỷ-kheo ở "Hai kỳ tụ hội"; §3=kể "đêm rằm sau Tự tứ, ngồi giữa trời"; §5=kể "Tỷ-kheo địa phương tụ về Sāvatthi"; §6=lặp §2 (10/20/30/40), đã kể; §7=kể "đêm rằm Komudī tháng tư, lại ngồi giữa trời"; §10=kể đủ dấu Bất lai (5 hạ phần kiết sử, hóa sanh, nhập Niết-bàn tại đó); §11=kể đủ dấu Nhất lai (3 kiết sử + muội lược tham sân si, trở lại một lần); §12=kể đủ dấu Dự lưu (3 kiết sử, không đọa ác đạo); §13=bảng 37 phẩm trợ đạo đủ 7 nhóm; §14=kể đủ từ/bi/hỷ/xả, bất tịnh, vô thường tưởng, niệm hơi thở; §16=câu hỏi, kể ở "Mười sáu bước"; §22=câu kết tiểu đoạn, đã kể; §23=câu hỏi, kể ở "viên mãn bốn niệm xứ"; §28=câu kết, đã kể; §29=câu hỏi, kể ở "viên mãn bảy giác chi"; §37=kể "lặp chuỗi 7 giác chi cho thọ quán thọ (…pe…)"; §38=kể "lặp cho tâm quán tâm (…pe…)"; §39=kể "lặp đủ 7 giác chi cho pháp quán pháp"; §40=câu kết, đã kể; §41=câu hỏi, kể ở "minh và giải thoát"; DANH-SACH-THIEU=16 bước đã trích đủ trong 4 khối nhóm (§18 thân, §19 thọ, §20 tâm, §21 pháp — mỗi khối 4 bước) và kê đủ 16 ô ở "Bảng tổng hợp mười sáu bước" -->
+
+## Nguồn tham khảo
+
+- Pāḷi: [suttacentral.net/mn118/pli/ms](https://suttacentral.net/mn118/pli/ms)
+- Việt — HT. Thích Minh Châu: [suttacentral.net/mn118/vi/minh_chau](https://suttacentral.net/mn118/vi/minh_chau)
+- English — Bhikkhu Sujato: [suttacentral.net/mn118/en/sujato](https://suttacentral.net/mn118/en/sujato)
+- Chú giải (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bản Chú Giải Kinh Niệm Hơi Thở (Thái–Việt): [sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/)
+- Trang kinh: [suttacentral.net/mn118](https://suttacentral.net/mn118)
