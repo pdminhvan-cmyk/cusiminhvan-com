@@ -1,0 +1,22 @@
+---
+term: "Không tánh (suññatā)"
+type: thuat-ngu
+aliases: ["không tánh", "suññatā", "sunnata", "tánh không", "an trú không", "suññatāvihāra"]
+summary: "'Không' theo nghĩa thấy đúng như thật: cái gì không có thì nhận là không, cái còn lại thì nhận là có — không phải hư vô. MN121 dạy cách đi dần vào Không."
+posts:
+  - slug: "mn121-kinh-tieu-khong-culasunnata"
+    title: "MN121 — Kinh Tiểu Không (Cūḷasuññata Sutta)"
+related:
+  - label: "MN121 — Kinh Tiểu Không"
+    url: "/blog/mn121-kinh-tieu-khong-culasunnata/"
+updated: 2026-10-26
+---
+
+**Không tánh** (*suññatā*, HT. Thích Minh Châu dịch "Không tánh" hay "tánh Không") trong Kinh tạng Nikāya trước hết là một **cách thấy đúng như thật** (*yathābhucca*), không phải một học thuyết hư vô. Công thức lõi, lặp lại trong [MN121 — Kinh Tiểu Không](/blog/mn121-kinh-tieu-khong-culasunnata/), là: *"cái gì không có mặt ở đây thì xem là không; nhưng đối với cái còn lại thì biết là có — cái kia có, cái này có"*. Thấy như vậy gọi là "thật có, không điên đảo, hoàn toàn thanh tịnh".
+
+**An trú Không.** Đức Phật tự nói Ngài "nhờ an trú Không nên nay an trú rất nhiều" (*suññatāvihārena bahulaṁ viharāmi*). MN121 trình bày **sự đi dần vào Không** (*suññatāvakkanti*) qua một chuỗi chặng — từ lâm tưởng, địa tưởng, bốn xứ vô sắc, đến Vô tướng tâm định và sau cùng là giải thoát, đoạn tận [lậu hoặc](/tra-cuu/lau-hoac/) — gọi là **cứu cánh vô thượng thanh tịnh Không tánh** (*paramānuttarā suññatā*).
+
+**Phân biệt.** "Không" (*suññatā*) còn được kể là một trong bốn tâm giải thoát (cùng vô lượng, vô sở hữu, vô tướng); khi nhìn theo chỗ đoạn tận tham–sân–si nơi bậc [A-la-hán](/tra-cuu/a-la-han/) thì cả bốn gặp nhau ở "bất động tâm giải thoát". Không tánh rốt ráo chỉ về [Niết-bàn](/tra-cuu/niet-ban/), cũng là một nẻo của giáo lý [vô ngã](/tra-cuu/vo-nga/).
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral — MN 121](https://suttacentral.net/mn121), đoạn mn121:4–13.

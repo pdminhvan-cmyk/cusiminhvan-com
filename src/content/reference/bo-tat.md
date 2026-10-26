@@ -1,0 +1,24 @@
+---
+term: "Bồ-tát (Bodhisatta)"
+type: thuat-ngu
+aliases: ["Bodhisatta", "Bồ tát", "bậc giác hữu tình"]
+summary: "Pāḷi bodhisatta — chỉ bậc đang hướng đến giác ngộ; trong kinh Nikāya thường chỉ Đức Phật trong giai đoạn TRƯỚC khi thành đạo."
+posts:
+  - slug: "mn123-kinh-hy-huu-vi-tang-huu-phap-acchariyaabbhuta"
+    title: "MN123 - Kinh Hy Hữu Vị Tằng Hữu Pháp"
+related:
+  - label: "Cõi Tusita (Ðâu-suất)"
+    url: "/tra-cuu/tusita/"
+  - label: "Như Lai (Tathāgata)"
+    url: "/tra-cuu/nhu-lai/"
+updated: 2026-10-26
+---
+
+**Định nghĩa.** *Bodhisatta* (Pāḷi; Sanskrit *bodhisattva*) ghép *bodhi* (giác ngộ) với *satta* (chúng sanh, hữu tình) — "bậc hướng đến giác ngộ". Bhikkhu Sujato dịch sát là "the being intent on awakening". Hán phiên âm <span class="han">菩薩</span> (Bồ-tát), nói đủ là Bồ-đề-tát-đỏa.
+
+**Trong kinh tạng Nikāya.** Khác với cách dùng về sau trong Phật giáo Đại thừa, trong các kinh Nikāya chữ *bodhisatta* hầu như chỉ dùng cho **chính Đức Phật trong giai đoạn trước khi thành đạo** — thời còn ở cõi Tusita, lúc nhập thai, đản sanh, và suốt quãng tầm đạo cho tới đêm chứng ngộ. [MN123 — Kinh Hy Hữu Vị Tằng Hữu Pháp](/blog/mn123-kinh-hy-huu-vi-tang-huu-phap-acchariyaabbhuta/) là một ví dụ tiêu biểu: toàn bộ "mười chín pháp hy hữu" đều thuật lại các sự kiện quanh *bodhisatta* từ khi an trú [cõi Tusita](/tra-cuu/tusita/) đến lúc đản sanh.
+
+**Đối chiếu ngôn ngữ.** Pāḷi *bodhisatta* · Sanskrit *bodhisattva* · Hán <span class="han">菩薩</span> · English *the being intent on awakening / bodhisatta*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn123), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka).
