@@ -1,24 +1,22 @@
 ---
 term: "Vương tử Jayasena"
 type: nhan-vat
-aliases: ["Jayasena", "Vương tử Kỳ-bà-tiên-na", "耆婆先那"]
-summary: "Một vương tử sống giữa dục lạc; theo Chú giải là con vua Bimbisāra nước Magadha. Trong MN125, ông đến hỏi Sa-di Aciravata rồi bác bỏ lời dạy rằng Tỳ-kheo tinh cần có thể chứng nhất tâm, làm duyên khởi cho bài Kinh Điều Ngự Địa."
+aliases: ["Jayasena", "Da-xá-na"]
+summary: "Một vương tử (rājakumāra) thành Vương Xá, cháu gọi Tôn giả Phù-di bằng cậu; người nêu câu hỏi mở đầu MN126 về ước nguyện và quả Phạm hạnh."
 posts:
-  - slug: "mn125-kinh-dieu-ngu-dia-dantabhumi"
-    title: "MN125 - Kinh Điều Ngự Địa"
+  - slug: "mn126-kinh-phu-di-bhumija"
+    title: "MN126 — Kinh Phù-di (Bhūmija Sutta)"
 related:
-  - label: "MN125 - Kinh Điều Ngự Địa"
-    url: "/blog/mn125-kinh-dieu-ngu-dia-dantabhumi/"
-  - label: "Vua Bimbisāra"
-    url: "/tra-cuu/bimbisara/"
-  - label: "MN125 - Pāḷi (SuttaCentral)"
-    url: "https://suttacentral.net/mn125/pli/ms"
+  - label: "MN126 — Kinh Phù-di"
+    url: "/blog/mn126-kinh-phu-di-bhumija/"
 updated: 2026-10-26
 ---
 
-**Giới thiệu.** *Jayasena* là một vương tử (*rājakumāra*) sống giữa đời sống thế tục, thọ hưởng các dục. Theo [Chú giải](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (Papañcasūdanī), ông là con của vua [Bimbisāra](/tra-cuu/bimbisara/) nước Magadha — cùng dòng với thái tử Ajātasattu. Bản Hán tương đương (Trung A-hàm 198) phiên tên ông là <span class="han">耆婆先那</span> (Kỳ-bà-tiên-na).
+**Giới thiệu.** *Jayasena* là một **vương tử** (*rājakumāra*) ở [Rājagaha (Vương Xá)](/tra-cuu/rajagaha/), theo Chú giải là cháu (gọi [Tôn giả Phù-di](/tra-cuu/bhumija/) bằng cậu). Trong kinh tạng Pāḷi, ông còn xuất hiện ở [MN125](https://suttacentral.net/mn125) (Kinh Điều Ngự Địa) với sa-di Aciravata.
 
-**Vai trò trong MN125.** Trong khi tản bộ, Jayasena ghé am thất của [Sa-di Aciravata](/tra-cuu/aciravata/) trong [Trúc Lâm](/tra-cuu/veluvana/) và nêu điều mình đã nghe: "Tỳ-kheo sống không phóng dật, nhiệt tâm, tinh cần sẽ được nhứt tâm." Sau khi nghe Aciravata giảng, ông quả quyết "sự việc không phải như vậy" rồi đứng dậy bỏ đi. [Đức Phật](/tra-cuu/duc-phat/) dùng chính thái độ ấy để chỉ ra: người đang chìm trong dục thì không thể biết hay thấy điều chỉ ly dục mới chứng — như kẻ đứng dưới chân núi không tin có cảnh đẹp trên đỉnh. Jayasena do đó là hình ảnh tiêu biểu cho tâm "voi rừng" chưa được điều phục mà cả bài kinh lấy làm ẩn dụ.
+**Trong MN126.** Vương tử đến chỗ Tôn giả Phù-di, thuật lại quan điểm của "một số [Sa-môn](/tra-cuu/sa-mon/), Bà-la-môn" rằng dù ước nguyện theo bốn cách mà hành Phạm hạnh thì đều không đạt quả, rồi hỏi bậc Đạo sư của ngài dạy gì. Nghe lời đáp, ông tán thán và dâng Tôn giả phần vật thực của chính mình. Ông là người thế tục, gọi vị xuất gia bằng *bho* ("Tôn giả") — lối xưng hô thân mật, ngang hàng.
+
+**Đối chiếu ngôn ngữ.** Pāḷi *Jayasena* · English *Jayasena*.
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral — MN 125](https://suttacentral.net/mn125). Chi tiết về thân thế theo Chú giải mang tính tham khảo.
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn126), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
