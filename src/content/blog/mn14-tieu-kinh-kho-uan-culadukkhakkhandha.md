@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn14", "khổ uẩn", "dục", "cūḷadukkhakkhandha", "mahānāma", "ni-kiền tử", "hỷ lạc ly dục", "bimbisāra"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn14-hero-v1.webp"
+heroImage: "/images/posts/mn14-hero-v2.webp"
 heroAlt: "Đức Phật giảng cho Mahānāma về vị ngọt và sự nguy hiểm của các dục — Tiểu Kinh Khổ Uẩn, MN14"
 source: "SuttaCentral — MN 14 (Cūḷadukkhakkhandha Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

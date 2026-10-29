@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn146", "nandaka", "tỷ-kheo-ni", "vô thường", "sáu xứ", "bảy giác chi", "vô ngã"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn146-hero-v1.webp"
+heroImage: "/images/posts/mn146-hero-v2.webp"
 heroAlt: "Tôn giả Nandaka ngồi giảng pháp cho chúng Tỷ-kheo-ni bên hiên Vương Tự — Kinh Giáo Giới Nandaka, MN146"
 source: "SuttaCentral — MN 146 (Nandakovāda Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

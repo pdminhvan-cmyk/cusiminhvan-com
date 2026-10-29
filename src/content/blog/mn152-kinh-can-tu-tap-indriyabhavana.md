@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn152", "căn tu tập", "indriyabhavana", "xả", "upekkha", "sáu căn", "hộ trì các căn"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn152-hero-v1.webp"
+heroImage: "/images/posts/mn152-hero-v2.webp"
 heroAlt: "Đức Phật dạy Tôn giả Ānanda bên rừng trúc Kajaṅgalā về sự tu tập các căn — Kinh Căn Tu Tập, MN152"
 source: "SuttaCentral — MN 152 (Indriyabhāvanā Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

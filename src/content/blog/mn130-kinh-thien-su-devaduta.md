@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn130", "thiên sứ", "devadūta", "nghiệp", "địa ngục", "vua yama", "phóng dật", "già bệnh chết"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn130-hero-v1.webp"
+heroImage: "/images/posts/mn130-hero-v2.webp"
 heroAlt: "Vua Yama tra hỏi người vừa qua đời trước cửa địa ngục — Kinh Thiên Sứ, MN130"
 source: "SuttaCentral — MN 130 (Devadūtasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

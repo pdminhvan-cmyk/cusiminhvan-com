@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn63", "malunkya", "vô ký", "mũi tên tẩm độc", "bốn thánh đế", "câu hỏi siêu hình", "abyakata"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn63-hero-v1.webp"
+heroImage: "/images/posts/mn63-hero-v2.webp"
 heroAlt: "Ảnh bìa chữ Tiểu Kinh Māluṅkya (MN63, Trung Bộ Kinh): “Khi nào Đức Phật chọn im lặng?”"
 source: "SuttaCentral — MN 63 (Cūḷamālukya Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

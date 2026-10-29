@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn140", "giới phân biệt", "dhatuvibhanga", "sáu giới", "tứ đại", "pukkusati", "niết bàn", "bất lai"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn140-hero-v1.webp"
+heroImage: "/images/posts/mn140-hero-v2.webp"
 heroAlt: "Đức Phật và du sĩ Pukkusāti ngồi thiền suốt đêm trong xưởng thợ gốm — Kinh Giới Phân Biệt, MN140"
 source: "SuttaCentral — MN 140 (Dhātuvibhaṅga Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

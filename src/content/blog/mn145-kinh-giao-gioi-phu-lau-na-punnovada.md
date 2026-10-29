@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn145", "phú-lâu-na", "punna", "puṇṇovāda", "sáu căn", "kham nhẫn", "sunāparanta"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn145-hero-v1.webp"
+heroImage: "/images/posts/mn145-hero-v2.webp"
 heroAlt: "Tôn giả Phú-lâu-na đứng an nhiên trước dân xứ Sunāparanta — Kinh Giáo Giới Phú-lâu-na, MN145"
 source: "SuttaCentral — MN 145 (Puṇṇovāda Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

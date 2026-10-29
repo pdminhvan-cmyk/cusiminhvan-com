@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn77", "sakuludayi", "du sĩ", "năm pháp", "lộ trình tu tập", "thần thông", "lục sư ngoại đạo"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn77-hero-v1.webp"
+heroImage: "/images/posts/mn77-hero-v2.webp"
 heroAlt: "Đức Phật đến thăm du sĩ Sakuludāyi ở Khổng Tước Lâm — Đại kinh Sakuludāyin, MN77"
 source: "SuttaCentral — MN 77 (Mahāsakuludāyisutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

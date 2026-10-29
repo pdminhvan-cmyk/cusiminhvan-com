@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn138", "tổng thuyết và biệt thuyết", "uddesavibhanga", "mahākaccāna", "thức", "bốn thiền", "năm uẩn", "chấp thủ", "vô ngã"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn138-hero-v1.webp"
+heroImage: "/images/posts/mn138-hero-v2.webp"
 heroAlt: "Thẻ tiêu đề Kinh Tổng Thuyết và Biệt Thuyết (Uddesavibhaṅga) — MN138, Trung Bộ Kinh"
 source: "SuttaCentral — MN 138 (Uddesavibhaṅga Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

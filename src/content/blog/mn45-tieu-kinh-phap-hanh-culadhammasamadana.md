@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn45", "cūḷadhammasamādāna", "pháp hành", "dục", "khổ hạnh", "thiền", "nghiệp"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn45-hero-v1.webp"
+heroImage: "/images/posts/mn45-hero-v2.webp"
 heroAlt: "Bốn loại pháp hành và quả báo hiện tại – tương lai — Tiểu Kinh Pháp Hành, MN45"
 source: "SuttaCentral — MN 45 (Cūḷadhammasamādāna Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

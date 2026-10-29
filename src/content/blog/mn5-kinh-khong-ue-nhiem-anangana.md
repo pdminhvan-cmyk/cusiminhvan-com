@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn5", "anangana", "cấu uế", "sariputta", "mục kiền liên", "danh lợi", "khất thực"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn5-anangana-hero-v1.webp"
+heroImage: "/images/posts/mn5-anangana-hero-v2.webp"
 heroAlt: "Hai chiếc bát đồng — một sáng sạch, một phủ bụi — ví cho tâm có và không cấu uế; Kinh Không Uế Nhiễm, MN5"
 source: "SuttaCentral — MN 5 (Anaṅgaṇasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

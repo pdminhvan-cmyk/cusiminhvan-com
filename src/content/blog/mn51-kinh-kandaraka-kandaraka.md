@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn51", "kandaraka", "pessa", "bốn hạng người", "tự hành khổ mình", "khổ hạnh", "giới định tuệ", "bốn niệm xứ", "ba minh"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn51-hero-v1.webp"
+heroImage: "/images/posts/mn51-hero-v2.webp"
 heroAlt: "Hai người khách — Pessa và du sĩ Kandaraka — đến trước chúng Tỷ-kheo ngồi im lặng bên hồ sen Gaggarā — Kinh Kandaraka, MN51"
 source: "SuttaCentral — MN 51 (Kandarakasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

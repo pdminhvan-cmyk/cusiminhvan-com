@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn149", "sáu xứ", "saḷāyatana", "mahāsaḷāyatanika", "năm thủ uẩn", "bát chánh đạo", "chỉ quán", "thượng trí"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn149-hero-v1.webp"
+heroImage: "/images/posts/mn149-hero-v2.webp"
 heroAlt: "Một vị Tỷ-kheo tĩnh toạ, sáu căn thu nhiếp trước sắc – thanh – hương – vị – xúc – pháp — Đại Kinh Sáu Xứ, MN149"
 source: "SuttaCentral — MN 149 (Mahāsaḷāyatanika Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
