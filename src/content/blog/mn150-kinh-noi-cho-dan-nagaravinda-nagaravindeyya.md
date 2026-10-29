@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn150", "nagaravinda", "sáu căn", "cung kính", "viễn ly"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn150-hero-v2.webp"
+heroImage: "/images/posts/mn150-hero-v3.webp"
 heroAlt: "Thế Tôn giảng cho các Bà-la-môn gia chủ bên bìa rừng — Kinh Nói Cho Dân Nagaravinda, MN150"
 source: "SuttaCentral — MN 150 (Nagaravindeyya Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

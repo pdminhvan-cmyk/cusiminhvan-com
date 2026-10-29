@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn78", "samaṇamuṇḍika", "pañcakaṅga", "thiện giới", "chánh tư duy", "mười pháp vô học", "bát chánh đạo"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn78-hero-v2.webp"
+heroImage: "/images/posts/mn78-hero-v3.webp"
 heroAlt: "Thợ mộc Pañcakaṅga ngồi thưa hỏi Đức Phật trong rừng Kỳ-đà — Kinh Samaṇamuṇḍika, MN78"
 source: "SuttaCentral — MN 78 (Samaṇamuṇḍikasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

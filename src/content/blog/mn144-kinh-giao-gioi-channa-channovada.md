@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn144", "channa", "channovāda", "tự sát", "vô ngã", "sáu xứ", "bệnh", "a-la-hán"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn144-hero-v2.webp"
+heroImage: "/images/posts/mn144-hero-v3.webp"
 heroAlt: "Tôn giả Sāriputta và Mahācunda thăm Tôn giả Channa trọng bệnh trên núi Linh Thứu — Kinh Giáo giới Channa, MN144"
 source: "SuttaCentral — MN 144 (Channovāda Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

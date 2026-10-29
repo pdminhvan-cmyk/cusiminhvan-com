@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn141", "tứ diệu đế", "tứ thánh đế", "saccavibhanga", "xá-lợi-phất", "khổ đế", "thánh đạo tám ngành", "chuyển pháp luân"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn141-hero-v2.webp"
+heroImage: "/images/posts/mn141-hero-v3.webp"
 heroAlt: "Tôn giả Xá-lợi-phất giảng Tứ Thánh đế cho chúng Tỷ-kheo tại vườn Lộc Uyển — Kinh Phân Biệt Về Sự Thật, MN141"
 source: "SuttaCentral — MN 141 (Saccavibhaṅga Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

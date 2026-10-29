@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn104", "sāmagāma", "làng sama", "tranh chấp tăng đoàn", "bảy diệt tránh", "sáu pháp hòa kính"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn104-hero-v2.webp"
+heroImage: "/images/posts/mn104-hero-v3.webp"
 heroAlt: "Tăng chúng ngồi hòa hợp giữa làng Sama trong khi giáo đoàn Kỳ-na tan rã phía xa — Kinh Làng Sama, MN104"
 source: "SuttaCentral — MN 104 Sāmagāmasutta (Pāḷi Mahāsaṅgīti) · Việt: HT. Thích Minh Châu"
 draft: false

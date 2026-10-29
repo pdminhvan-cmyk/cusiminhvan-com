@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn34", "cūḷagopālaka", "người chăn bò", "bốn quả thánh", "kiết sử", "ma vương", "ẩn dụ"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn34-hero-v2.webp"
+heroImage: "/images/posts/mn34-hero-v3.webp"
 heroAlt: "Người chăn bò có trí lùa đàn bò vượt sông Hằng nơi có bến lội — Tiểu Kinh Người Chăn Bò, MN34"
 source: "SuttaCentral — MN 34 (Cūḷagopālaka Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

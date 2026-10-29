@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn151", "piṇḍapāta", "khất thực", "không tánh", "ba mươi bảy phẩm trợ đạo", "suy tư"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn151-hero-v2.webp"
+heroImage: "/images/posts/mn151-hero-v3.webp"
 heroAlt: "Tỷ-kheo ôm bát khất thực lúc chiều tà, lặng soi lại tâm mình — Kinh Khất Thực Thanh Tịnh, MN151"
 source: "SuttaCentral — MN 151 (Piṇḍapātapārisuddhi Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

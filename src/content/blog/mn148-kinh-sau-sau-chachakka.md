@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn148", "sáu sáu", "chachakka", "vô ngã", "lục nhập", "tùy miên", "thân kiến"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn148-hero-v2.webp"
+heroImage: "/images/posts/mn148-hero-v3.webp"
 heroAlt: "Đức Phật giảng về sáu nhóm sáu cho chúng Tỷ-kheo trong rừng Kỳ-đà — Kinh Sáu Sáu, MN148"
 source: "SuttaCentral — MN 148 (Chachakka Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

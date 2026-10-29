@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn59", "cảm thọ", "thọ vedana", "dục lạc", "thiền", "diệt thọ tưởng định", "pháp môn"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn59-hero-v2.webp"
+heroImage: "/images/posts/mn59-hero-v3.webp"
 heroAlt: "Kinh Nhiều Cảm Thọ (Bahuvedanīya) — MN59, Trung Bộ Kinh"
 source: "SuttaCentral — MN 59 (Bahuvedanīyasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

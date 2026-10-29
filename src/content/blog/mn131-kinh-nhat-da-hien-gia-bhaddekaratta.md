@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn131", "nhất dạ hiền giả", "bhaddekaratta", "hiện tại", "vô thường", "ngũ uẩn", "thân kiến", "chánh niệm"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn131-hero-v2.webp"
+heroImage: "/images/posts/mn131-hero-v3.webp"
 heroAlt: "Một vị Tỷ-kheo ngồi thiền an tịnh dưới trăng trong rừng Kỳ-đà — Kinh Nhất Dạ Hiền Giả, MN131"
 source: "SuttaCentral — MN 131 (Bhaddekaratta Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

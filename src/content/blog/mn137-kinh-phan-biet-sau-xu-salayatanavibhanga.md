@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn137", "sáu xứ", "thọ", "xả", "điều ngự sư", "phân biệt"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn137-hero-v2.webp"
+heroImage: "/images/posts/mn137-hero-v3.webp"
 heroAlt: "Thế Tôn giảng về sáu xứ cho chúng Tỷ-kheo tại Kỳ Viên — Kinh Phân Biệt Sáu Xứ, MN137"
 source: "SuttaCentral — MN 137 (Saḷāyatanavibhaṅga Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu; Chú giải Papañcasūdanī (bản Thái–Việt)"
 draft: false

@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn12", "sư tử hống", "mahasihanada", "mười như lai lực", "vô sở úy", "khổ hạnh", "sunakkhatta"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn12-hero-v2.webp"
+heroImage: "/images/posts/mn12-hero-v3.webp"
 heroAlt: "Đức Phật ngồi uy nghiêm thuyết giảng giữa khu rừng phía Tây thành Vesālī — Đại Kinh Sư Tử Hống, MN12"
 source: "SuttaCentral — MN 12 (Mahāsīhanāda Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false

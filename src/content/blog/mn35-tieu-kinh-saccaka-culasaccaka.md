@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn35", "cūḷasaccaka", "saccaka", "vô ngã", "năm uẩn", "tranh luận", "aggivessana"]
 work: "Majjhima Nikāya (Trung Bộ)"
-heroImage: "/images/posts/mn35-hero-v2.webp"
+heroImage: "/images/posts/mn35-hero-v3.webp"
 heroAlt: "Saccaka tranh luận trước Đức Phật giữa hội chúng Licchavi — Tiểu Kinh Saccaka, MN35"
 source: "SuttaCentral — MN 35 (Cūḷasaccaka Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
