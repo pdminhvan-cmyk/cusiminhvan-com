@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Kỳ Viên](/tra-cuu/ky-vien/) ở [Sāvatthī](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) dạy "pháp môn phòng hộ tất cả [lậu hoặc](/tra-cuu/lau-hoac/)" — chất phiền não ngấm ngầm chảy rỉ trong tâm. Điểm then chốt là **như lý tác ý**: chú tâm sai thì lậu hoặc chưa sanh được sanh, đã sanh thì tăng; chú tâm đúng thì ngược lại. Từ đó Ngài phân ra **bảy cách** đoạn trừ, tùy loại lậu hoặc mà dùng: do **tri kiến**, do **phòng hộ**, do **thọ dụng**, do **kham nhẫn**, do **tránh né**, do **trừ diệt**, do **tu tập**. Cách thứ nhất — tri kiến — là gốc: kẻ [phàm phu](/tra-cuu/puthujjana/) do tác ý sai mà rơi vào **mười sáu mối nghi** và **sáu tà kiến** về tự ngã; còn vị Thánh đệ tử như lý tác ý về [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/) thì đoạn ngay **ba kiết sử** (thân kiến, nghi, giới cấm thủ) — tức chứng quả [Dự lưu](/tra-cuu/du-luu/). Sáu cách còn lại lo những lậu hoặc đời thường: giữ sáu căn, dùng bốn vật dụng có quán tưởng, nhẫn khổ, lánh nguy, dứt ác niệm, và tu bảy giác chi. Trọn vẹn cả bảy, vị ấy "đã đoạn diệt khát ái, đã thoát ly kiết sử, đã chánh quán kiêu mạn, đã diệt tận khổ đau".
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA10 - Kinh Lậu Tận (Trung A-hàm 10)](/blog/ma10-kinh-lau-tan-lau-tan-kinh/). Bản Hán xếp **thứ tự bảy cách** khác (ly/xa lánh đứng trước thọ dụng và kham nhẫn) và nói rõ quả Dự lưu "thọ bảy hữu, bảy lần qua lại trời–người".
+
 ## Bối cảnh
 
 Bài kinh được giảng tại [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), ở [Kỳ Viên](/tra-cuu/ky-vien/) (Jetavana) trong khu vườn do ông [Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc) cúng dường — nơi quen thuộc của rất nhiều bài kinh. Mở đầu rất gọn: không có người thưa hỏi, không có duyên sự đặc biệt, [Đức Phật](/tra-cuu/duc-phat/) tự mình gọi chư Tỷ-kheo và báo sẽ giảng "pháp môn phòng hộ tất cả lậu hoặc".
@@ -181,7 +183,7 @@ Khi một Tỷ-kheo đã đoạn trừ xong cả bảy loại lậu hoặc — m
 
 ## Đối chiếu các tạng
 
-Bài này có bản Hán tương đương là **Trung A-hàm 10 — Lậu Tận Kinh (MA 10)**. Cả hai cùng nêu khung "bảy cách (hoặc bảy sự) đoạn lậu", nhưng chúng tôi **chưa đối chiếu chi tiết** từng mục trong khuôn khổ bài này (bản MA 10 chưa được dựng thành bài trên trang) — sẽ bổ sung callout song tạng khi bài Hán hoàn tất. Ngoài ra, công thức "tất cả lậu hoặc" này còn xuất hiện rải rác trong Tăng Chi và Luật tạng theo ghi nhận của Chú giải (tr. 72); các vị trí ấy ở đây cũng **chưa đối chiếu**.
+Bài này có bản Hán tương đương **đầy đủ** là **[Trung A-hàm 10 — Kinh Lậu Tận (MA10)](/blog/ma10-kinh-lau-tan-lau-tan-kinh/)**. Cả hai cùng nêu khung "bảy cách (hoặc bảy sự) đoạn lậu" trên nền chánh tư duy; khác biệt chính là **thứ tự** các cách — bản Hán để "ly/xa lánh" ở vị trí thứ ba, đẩy "thọ dụng" và "kham nhẫn" xuống sau — cùng vài chi tiết bản Hán nói rõ hơn (Tu-đà-hoàn thọ bảy hữu; phần phòng hộ kèm quán bất tịnh). Bảng đối chiếu đầy đủ xem trong [bài MA10](/blog/ma10-kinh-lau-tan-lau-tan-kinh/). Ngoài ra, công thức "tất cả lậu hoặc" này còn xuất hiện rải rác trong Tăng Chi và Luật tạng theo ghi nhận của Chú giải (tr. 72); các vị trí ấy ở đây cũng **chưa đối chiếu**.
 
 ## Tra cứu trong bài
 
@@ -195,5 +197,6 @@ Bài này có bản Hán tương đương là **Trung A-hàm 10 — Lậu Tận 
 - Nguyên văn Pāḷi: [MN 2 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn2/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn2/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn2/en/sujato)
+- Bài song tạng (Hán): [MA10 - Kinh Lậu Tận (Trung A-hàm 10)](/blog/ma10-kinh-lau-tan-lau-tan-kinh/)
 - Chú giải: [Chú giải Kinh Trung Bộ (Papañcasūdanī), bản Việt — vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (tr. 69–98)
  69–98)

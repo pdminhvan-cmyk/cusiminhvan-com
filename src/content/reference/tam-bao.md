@@ -3,6 +3,8 @@ term: "Tam bảo (Phật – Pháp – Tăng)"
 type: thuat-ngu
 summary: "Ba ngôi báu mà người Phật tử quy y: Đức Phật, Chánh pháp và Tăng đoàn."
 posts:
+  - slug: "ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh"
+    title: "MA93 - Kinh Thủy Tịnh Phạm Chí"
   - slug: "mn95-kinh-canki-canki"
     title: "MN95 - Kinh Cankì"
   - slug: "mn58-kinh-vuong-tu-vo-uy-abhayarajakumara"

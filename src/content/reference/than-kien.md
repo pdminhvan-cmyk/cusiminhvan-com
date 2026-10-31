@@ -4,12 +4,14 @@ type: thuat-ngu
 aliases: ["thân kiến", "sakkāyadiṭṭhi", "sakkaya ditthi", "hai mươi thân kiến"]
 summary: "Kiến chấp năm uẩn là ngã / của ngã, theo bốn cách cho mỗi uẩn — thành hai mươi vế; là kiết sử đầu tiên bị đoạn khi chứng Dự Lưu."
 posts:
+  - slug: "ma10-kinh-lau-tan-lau-tan-kinh"
+    title: "MA10 - Kinh Lậu Tận (Trung A-hàm 10)"
   - slug: "mn44-tieu-kinh-phuong-quang-culavedalla"
     title: "MN44 — Tiểu Kinh Phương Quảng (Cūḷavedalla Sutta)"
 related:
   - label: "MN44 — Tiểu Kinh Phương Quảng"
     url: "/blog/mn44-tieu-kinh-phuong-quang-culavedalla/"
-updated: 2026-10-24
+updated: 2026-10-31
 ---
 
 **Thân kiến** (*sakkāyadiṭṭhi*) là kiến chấp về "tự thân" — cái thấy sai lầm rằng [năm uẩn](/tra-cuu/ngu-uan/) là một cái ngã hoặc thuộc về ngã. Theo [MN44 — Tiểu Kinh Phương Quảng](/blog/mn44-tieu-kinh-phuong-quang-culavedalla/), thân kiến sinh khởi khi kẻ vô văn phàm phu nhìn **mỗi một** trong năm uẩn theo **bốn cách**:

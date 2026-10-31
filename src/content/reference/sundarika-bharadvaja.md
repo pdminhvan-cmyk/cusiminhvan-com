@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Sundarika", "Bhāradvāja", "Thủy Tịnh Phạm Chí"]
 summary: "Bà-la-môn dòng Bhāradvāja, tin tắm sông thiêng rửa được tội; trong MN7 được Phật dạy, xin xuất gia và chứng A-la-hán."
 posts:
+  - slug: "ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh"
+    title: "MA93 - Kinh Thủy Tịnh Phạm Chí"
   - slug: "mn7-kinh-vi-du-tam-vai-vattha"
     title: "MN7 - Kinh Ví Dụ Tấm Vải"
 related:

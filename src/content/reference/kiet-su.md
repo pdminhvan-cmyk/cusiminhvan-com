@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["Kiết sử", "Kết sử", "saṁyojana", "mười kiết sử", "năm hạ phần kiết sử", "năm thượng phần kiết sử"]
 summary: "Những dây trói buộc chúng sinh vào vòng luân hồi; kinh điển thường kể mười kiết sử chia hai nhóm — năm hạ phần và năm thượng phần. Bốn quả Thánh được định nghĩa theo số kiết sử đã đoạn."
 posts:
+  - slug: "ma10-kinh-lau-tan-lau-tan-kinh"
+    title: "MA10 - Kinh Lậu Tận (Trung A-hàm 10)"
   - slug: "mn34-tieu-kinh-nguoi-chan-bo-culagopalaka"
     title: "MN34 - Tiểu Kinh Người Chăn Bò"
 related:
@@ -13,7 +15,7 @@ related:
     url: "/tra-cuu/a-la-han/"
   - label: "Niết-bàn"
     url: "/tra-cuu/niet-ban/"
-updated: 2026-10-24
+updated: 2026-10-31
 ---
 
 **Định nghĩa.** Pāḷi *saṁyojana* (từ *saṁ-* "cùng" + gốc *yuj* "buộc, nối") — "dây trói, sự kết buộc"; Hán dịch <span class="han">結使</span> (**kiết sử**) hoặc <span class="han">結</span> (**kết**). Đây là những sợi dây cột tâm chúng sinh vào vòng sinh tử; chặt đứt kiết sử tức là tiến trên đường giải thoát, đoạn hết thì chứng [Niết-bàn](/tra-cuu/niet-ban/).

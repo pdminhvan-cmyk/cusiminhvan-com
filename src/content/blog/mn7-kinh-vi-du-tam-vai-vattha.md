@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana) của ông [Cấp Cô Độc](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) mở đầu bằng một ví dụ giản dị: tấm vải dơ thì nhuộm màu nào cũng xỉn, tấm vải sạch thì nhuộm màu nào cũng tươi — cũng vậy, tâm cấu uế thì chờ cõi dữ, tâm trong sạch thì chờ cõi lành. Ngài kể đủ **mười sáu [cấu uế của tâm](/tra-cuu/tuy-phien-nao/)** (tham, sân, phẫn, hận, tật đố, man trá, ngã mạn, phóng dật…), vị Tỷ-kheo biết rồi đoạn trừ từng thứ, thành tựu lòng tin bất động nơi [Tam Bảo](/tra-cuu/tam-bao/), sanh hỷ lạc dẫn đến thiền định, biến mãn **từ – bi – hỷ – xả**, rồi giải thoát và được gọi là "người đã tắm rửa với sự tắm rửa nội tâm". Đúng lúc ấy Bà-la-môn [Sundarika Bhāradvāja](/tra-cuu/sundarika-bharadvaja/) hỏi Ngài có đi tắm [sông Bāhukā](/tra-cuu/song-bahuka/) để rửa tội không; Thế Tôn đáp bằng bài kệ: nước sông không rửa sạch ác nghiệp, hãy tắm ngay trong giới hạnh. Nghe xong, vị Bà-la-môn xin xuất gia và về sau chứng [A-la-hán](/tra-cuu/a-la-han/).
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA93 - Kinh Thủy Tịnh Phạm Chí](/blog/ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh/). Bản Hán kể **hai mươi mốt** thứ cấu uế (thay vì mười sáu), đặt bài giảng ngay lúc Phật mới thành đạo bên sông Ni-liên-nhiên, và vị Bà-la-môn chỉ quy y làm cư sĩ chứ không xuất gia.
+
 ## Bối cảnh
 
 Khác với nhiều kinh có câu chuyện dẫn nhập dài, Vatthasutta mở đầu rất gọn: Thế Tôn đang ở [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), trong rừng [Kỳ-đà](/tra-cuu/ky-vien/) (Jetavana) thuộc tinh xá ông [Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc), rồi Ngài gọi các Tỷ-kheo và nói ngay vào ví dụ. "Vatthasutta" nghĩa là "Kinh (về) tấm vải" (*vattha* = tấm vải, y phục) — tên kinh lấy từ ảnh dụ mở đầu.
@@ -203,7 +205,7 @@ Vị Bà-la-môn được xuất gia và thọ đại giới. Sống độc cư,
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN7 có một bản Hán song song là **MA93 — Kinh Thủy Tịnh Phạm Chí** (<span class="han">水淨梵志經</span>, Trung A-hàm 93). Đây là bản tương đương **đầy đủ** về nội dung (cùng ví dụ tấm vải, cùng bài giảng về cấu uế của tâm, cùng chuyện Bà-la-môn tin tắm sông rửa tội, cùng bài kệ và việc quy y), nhưng **chưa có bài trên site** nên bài này chưa đặt liên kết song tạng; dưới đây là đối chiếu dựa trên bản Việt (Tuệ Sỹ dịch) trong kho.
+Theo danh mục tương đương của SuttaCentral, MN7 có một bản Hán song song là **MA93 — Kinh Thủy Tịnh Phạm Chí** (<span class="han">水淨梵志經</span>, Trung A-hàm 93). Đây là bản tương đương **đầy đủ** về nội dung (cùng ví dụ tấm vải, cùng bài giảng về cấu uế của tâm, cùng chuyện Bà-la-môn tin tắm sông rửa tội, cùng bài kệ và việc quy y), và nay **đã có bài riêng trên site** — xem [MA93 - Kinh Thủy Tịnh Phạm Chí](/blog/ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh/); đối chiếu dưới đây dựa trên bản Việt (Tuệ Sỹ dịch) trong kho.
 
 <img src="/images/posts/mn7-doi-chieu-v1.webp" alt="Sơ đồ so sánh MN7 và MA93: nơi chốn, tên Bà-la-môn, số cấu uế, tên sông, bốn phạm trú, phần kết" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
@@ -237,5 +239,5 @@ Theo danh mục tương đương của SuttaCentral, MN7 có một bản Hán so
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn7/vi/minh_chau](https://suttacentral.net/mn7/vi/minh_chau)
 - English — Bhikkhu Sujato, *The Simile of the Cloth*: [suttacentral.net/mn7/en/sujato](https://suttacentral.net/mn7/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn7](https://suttacentral.net/mn7) (API parallels, tra ngày 23/10/2026)
-- Hán tạng tương đương — Trung A-hàm 93 (Kinh Thủy Tịnh Phạm Chí): [suttacentral.net/ma93/lzh/taisho](https://suttacentral.net/ma93/lzh/taisho)
+- Hán tạng tương đương — Trung A-hàm 93 (Kinh Thủy Tịnh Phạm Chí): bài trên site [MA93 - Kinh Thủy Tịnh Phạm Chí](/blog/ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh/) · nguyên văn [suttacentral.net/ma93/lzh/taisho](https://suttacentral.net/ma93/lzh/taisho)
 - Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī, tr. 197–213): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

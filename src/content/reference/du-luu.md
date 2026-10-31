@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["Dự lưu", "Tu-đà-hoàn", "sotāpanna", "Nhập lưu"]
 summary: "Bậc Thánh thứ nhất trong bốn quả: người đã “vào dòng” Thánh đạo; Hán phiên âm Tu-đà-hoàn. Trong MA28, Xá-lợi-phất trấn an Cấp Cô Độc vì ông vốn đã chứng quả này."
 posts:
+  - slug: "ma10-kinh-lau-tan-lau-tan-kinh"
+    title: "MA10 - Kinh Lậu Tận (Trung A-hàm 10)"
   - slug: "mn115-kinh-da-gioi-bahudhatuka"
     title: "MN115 - Kinh Đa Giới"
   - slug: "ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh"
@@ -15,7 +17,7 @@ related:
     url: "/tra-cuu/tu-dieu-de/"
   - label: "A-la-hán"
     url: "/tra-cuu/a-la-han/"
-updated: 2026-10-19
+updated: 2026-10-31
 ---
 
 **Định nghĩa.** Pāḷi *sotāpanna* — "người đã vào (*āpanna*) dòng (*sota*)", tức dòng Thánh đạo; Hán phiên âm <span class="han">須陀洹</span>, Việt đọc **Tu-đà-hoàn**, dịch nghĩa là **Dự lưu** (cũng gọi Nhập lưu). Đây là bậc thứ nhất trong bốn quả Thánh; ba bậc sau là Tư-đà-hàm (<span class="han">斯陀含</span>, Nhất lai), A-na-hàm (<span class="han">阿那含</span>, Bất hoàn) và [A-la-hán](/tra-cuu/a-la-han/).

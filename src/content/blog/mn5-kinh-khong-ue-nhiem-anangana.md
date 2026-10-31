@@ -2,6 +2,7 @@
 title: "MN5 - Kinh Không Uế Nhiễm (Anaṅgaṇa Sutta)"
 description: "Tôn giả Xá-lợi-phất giảng: người biết mình còn 'cấu uế' thì hơn kẻ không biết; và cấu uế chính là những mong cầu danh lợi vị kỷ trong tâm."
 pubDate: 2026-10-23T08:00:00+07:00
+updatedDate: 2026-10-31T09:30:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn5", "anangana", "cấu uế", "sariputta", "mục kiền liên", "danh lợi", "khất thực"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Kỳ Viên](/tra-cuu/ky-vien/) ([Sāvatthī](/tra-cuu/savatthi/)), chính [Tôn giả Sāriputta](/tra-cuu/sariputta/) — chứ không phải Đức Phật — giảng cho chúng Tỷ-kheo về **bốn hạng người**: có hoặc không có "cấu uế" (*aṅgaṇa*), và biết hoặc không biết điều đó. Điều then chốt không phải là sạch hay dơ, mà là **có tự biết hay không**: trong mỗi cặp, người tự biết mình thì hơn, người không tự biết thì kém. Ngài ví mỗi hạng với một **chiếc bát đồng** sạch hoặc bẩn, được lau chùi hay bỏ xó. Khi **Mục-kiền-liên** hỏi "cấu uế" là gì, Ngài đáp: đó là **các ác bất thiện pháp thuộc cảnh giới của dục** — tức những mong cầu vị kỷ: muốn giấu lỗi, muốn được ưu đãi, muốn được cung kính, muốn nhận vật dụng tốt nhất; khi không toại nguyện thì sinh phẫn nộ, bất mãn. Người còn những mong cầu ấy, dù sống khổ hạnh trong rừng, vẫn không được bạn đồng tu kính trọng; người đã dứt, dù ở gần làng, vẫn được kính — như **bát đồng đựng xác chết** so với **bát đồng đựng cơm ngon**. Cuối kinh, Mục-kiền-liên nêu ví dụ **người thợ xe đẽo vành** để tán thán lời Sāriputta, rồi hai bậc đại đệ tử cùng tùy hỷ.
+
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA87 - Kinh Uế Phẩm](/blog/ma87-kinh-ue-pham-kinh/). Bản Hán đặt buổi giảng ở Bà-kì-sấu (không phải Sāvatthī), người đứng dậy hỏi là hai Tỳ-kheo vô danh (Mục-kiền-liên chỉ xuất hiện ở ví dụ cuối), ví tâm bằng "**mâm đồng**" đựng **phẩn** thay vì "bát đồng" đựng xác chết, và kể **mười một** mong cầu vị kỷ (thêm "được vua biết đến").
 
 ## Bối cảnh
 
@@ -279,7 +282,7 @@ Về các thuật ngữ: người mong "được đi trước", "được chỗ 
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** Bản tương đương là **Trung A-hàm 87 — Kinh Uế Phẩm** (<span class="han">穢品經</span>, MA 87), do Sāriputta (Xá-lê-tử) giảng cho Mục-kiền-liên, cùng chủ đề "uế" và ảnh dụ chiếc bát/bồn đồng. Bản Việt có trong Kinh Trung A-hàm (HT. Thích Tuệ Sỹ dịch). Bài này **chưa đối chiếu chi tiết** từng đoạn với bản Hán; sẽ bổ sung khi dựng bài MA 87.
+- **Hán tạng:** Bản tương đương đầy đủ là **[MA87 - Kinh Uế Phẩm](/blog/ma87-kinh-ue-pham-kinh/)** (<span class="han">穢品經</span>, Trung A-hàm 87), cũng do Sāriputta (Xá-lê Tử) giảng, cùng khung "bốn hạng người", cùng định nghĩa cấu uế và ảnh dụ mâm/bát đồng; bản Việt HT. Thích Tuệ Sỹ. Xem bài ấy để đối chiếu chi tiết — điểm khác chính: nơi chốn (Bà-kì-sấu, không phải Sāvatthī), người hỏi là hai Tỳ-kheo vô danh (không phải Mục-kiền-liên), ví dụ dùng "mâm đồng" đựng phẩn (có thêm lớp "đậy nắp" tưởng lầm), kể mười một mong cầu (thêm "được vua biết đến"), và cơ chế hạng ba là "không hộ trì pháp do mắt tai biết" thay cho "tư niệm tịnh tướng".
 - **Pāḷi:** chủ đề "cầu danh lợi là cấu uế" và tinh thần tự xét mình có liên hệ với đời sống hòa hợp của Tăng trong [MN48 — Kinh Kosambiya](/blog/mn48-kinh-kosambiya/) và các tùy phiền não của tâm trong [MN128 — Kinh Tùy Phiền Não](/blog/mn128-kinh-tuy-phien-nao/).
 - **English:** *Unblemished* (Anaṅgaṇa Sutta), Bhikkhu Sujato (SuttaCentral).
 
@@ -299,4 +302,5 @@ Về các thuật ngữ: người mong "được đi trước", "được chỗ 
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn5/vi/minh_chau](https://suttacentral.net/mn5/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn5/en/sujato](https://suttacentral.net/mn5/en/sujato)
 - Hán — Trung A-hàm 87 (Taishō T26): [suttacentral.net/ma87/lzh/taisho](https://suttacentral.net/ma87/lzh/taisho) · Việt HT. Thích Tuệ Sỹ: [suttacentral.net/ma87/vi/tue_sy](https://suttacentral.net/ma87/vi/tue_sy)
+- Bài song tạng (Hán): [MA87 - Kinh Uế Phẩm](/blog/ma87-kinh-ue-pham-kinh/)
 - Chú Giải Trung Bộ Kinh, bản Việt — Papañcasūdanī, Anaṅgaṇasuttavaṇṇanā, tr. 153-176: [chugiaitrungbokinh.pdf (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

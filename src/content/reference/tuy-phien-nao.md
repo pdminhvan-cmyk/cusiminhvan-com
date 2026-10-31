@@ -4,6 +4,8 @@ type: "thuat-ngu"
 aliases: ["upakkilesa", "cấu uế của tâm", "tùy phiền não"]
 summary: "Upakkilesa — những cấu uế/phiền não phụ làm vẩn đục tâm, khiến định lực và 'hào quang' trong thiền biến mất. MN128 liệt kê mười một tùy phiền não mà Đức Phật đã lần lượt nhận diện và đoạn trừ trước khi thành đạo."
 posts:
+  - slug: "ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh"
+    title: "MA93 - Kinh Thủy Tịnh Phạm Chí"
   - slug: "mn128-kinh-tuy-phien-nao"
     title: "MN128 — Kinh Tùy Phiền Não"
   - slug: "ma72-dai-nghiep-phan-biet"

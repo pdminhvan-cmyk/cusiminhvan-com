@@ -4,12 +4,14 @@ type: dia-danh
 aliases: ["Kammāsadhamma", "Kammasadhamma", "Kiềm-ma-sắt-đàm", "Kammāsadamma"]
 summary: "Thị trấn của dân chúng Kuru, nơi Đức Phật thuyết nhiều bài kinh sâu như Kinh Niệm Xứ, Kinh Đại Duyên và MN106."
 posts:
+  - slug: "ma10-kinh-lau-tan-lau-tan-kinh"
+    title: "MA10 - Kinh Lậu Tận (Trung A-hàm 10)"
   - slug: "mn106-kinh-bat-dong-loi-ich-anenjasappaya"
     title: "MN106 — Kinh Bất Động Lợi Ích (Āneñjasappāya Sutta)"
 related:
   - label: "MN106 — Kinh Bất Động Lợi Ích"
     url: "/blog/mn106-kinh-bat-dong-loi-ich-anenjasappaya/"
-updated: 2026-10-26
+updated: 2026-10-31
 ---
 
 **Kammāsadhamma** (phiên âm Hán-Việt "Kiềm-ma-sắt-đàm"; bản Pāḷi còn ghi *Kammāsadamma*) là một thị trấn (*nigama*) của dân chúng [Kuru](/tra-cuu/kuru/) — một trong mười sáu đại quốc thời Đức Phật, nằm ở vùng tây-bắc lưu vực sông Hằng.

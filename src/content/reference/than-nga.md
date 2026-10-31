@@ -3,6 +3,8 @@ term: "Thần ngã (ātman, 神)"
 type: thuat-ngu
 summary: "Cái \"ngã\" thường hằng, làm chủ mà các học phái đương thời tin là bản thể của con người và vũ trụ; kinh Phật bác bỏ việc đồng nhất bất cứ pháp nào với nó."
 posts:
+  - slug: "ma10-kinh-lau-tan-lau-tan-kinh"
+    title: "MA10 - Kinh Lậu Tận (Trung A-hàm 10)"
   - slug: "ma106-kinh-tuong"
     title: "MA106 — Kinh Tưởng"
 related:
@@ -12,7 +14,7 @@ related:
     url: "/blog/mn1-kinh-phap-mon-can-ban/"
   - label: "Vô ngã (anattā)"
     url: "/tra-cuu/vo-nga/"
-updated: 2026-10-15
+updated: 2026-10-31
 ---
 
 **Định nghĩa.** *Thần ngã* là cách các dịch giả Hán dùng chữ <span class="han">神</span> (đôi khi <span class="han">神我</span>) để chuyển ý niệm *ātman* (Pāḷi *attā*) — một cái "tôi" thường còn, tự tại, làm chủ thể của mọi kinh nghiệm, mà nhiều trường phái Bà-la-môn và sa-môn thời Đức Phật xem là bản thể thật của con người (và trong Upaniṣad, đồng nhất với Brahman của vũ trụ).

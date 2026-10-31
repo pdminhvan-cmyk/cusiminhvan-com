@@ -2,6 +2,7 @@
 title: "MN3 - Kinh Thừa Tự Pháp (Dhammadāyāda Sutta)"
 description: "Phật dạy hãy thừa tự Pháp, đừng thừa tự tài vật: vị Tỷ-kheo thà nhịn đói chứ không nhận đồ ăn thừa, và mười sáu pháp ô nhiễm được Trung đạo đoạn trừ."
 pubDate: 2026-10-23T07:38:00+07:00
+updatedDate: 2026-10-31T09:30:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn3", "thừa tự pháp", "dhammadayada", "xá-lợi-phất", "bát thánh đạo", "viễn ly", "thiểu dục"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Kỳ-đà Lâm](/tra-cuu/ky-vien/) ([Sāvatthī](/tra-cuu/savatthi/)), [Đức Phật](/tra-cuu/duc-phat/) dạy chúng Tỷ-kheo: hãy là **người thừa tự Pháp**, đừng là người thừa tự tài vật — vì nếu thầy trò chỉ thừa tự tài vật thì cả hai đều đáng chê. Ngài nêu ví dụ: trước đồ ăn thừa đáng quăng bỏ, vị Tỷ-kheo **thà nhịn đói** còn đáng kính hơn vị nhận ăn, vì nếp ít dục đưa tới giải thoát. Thuyết xong, Phật vào tịnh xá và để [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) giảng rộng. Tôn giả nêu thế nào là đệ tử **không** và **có tùy học viễn ly** — ba trường hợp đáng quở trách và ba trường hợp đáng tán thán, áp cho cả Thượng tọa, Trung tọa lẫn vị mới thọ. Cuối cùng, ngài chỉ ra **mười sáu pháp ô nhiễm** (tám cặp, từ tham–sân đến kiêu–phóng dật) đều được đoạn trừ bằng con đường [Trung đạo](/tra-cuu/trung-dao/) là [Bát Thánh đạo](/tra-cuu/bat-chanh-dao/).
+
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA88 - Kinh Cầu Pháp (Trung A-hàm 88)](/blog/ma88-kinh-cau-phap-cau-phap-kinh/). Bản Hán mở đầu ở nước Câu-tát-la và kể tên hàng đại đệ tử có mặt, thêm khung tự sự Phật **đau lưng nằm nghỉ** giao Tôn giả Xá-lợi-phất giảng rồi **dậy khỏi bệnh tán thán**, và nêu **hai** con đường giữa.
 
 ## Bối cảnh
 
@@ -162,7 +165,7 @@ Bài kinh có cấu trúc hai lớp. **Lớp Thế Tôn** (§1–3) nêu nguyên
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** Trung A-hàm 88, <span class="han">求法經</span> (*Kinh Cầu Pháp*), do Tôn giả Cù-đàm Tăng-già-đề-bà dịch. Đây là bản tương đương nội dung của MN3 (cùng chủ đề "cầu Pháp, không cầu ẩm thực" và ví dụ đồ ăn thừa), **chưa đăng** trên trang này nên chưa làm link chéo. Một khác biệt đáng chú ý: bản Hán mở đầu tại **phía Bắc làng Ngũ-sa-la, trong rừng Thi-nhiếp-hòa** (không phải Kỳ-đà Lâm như bản Pāḷi), và nêu danh sách các vị đại đệ tử có mặt.
+- **Hán tạng:** Trung A-hàm 88, <span class="han">求法經</span> (*Kinh Cầu Pháp*), do Tôn giả Cù-đàm Tăng-già-đề-bà dịch — bản tương đương nội dung đầy đủ của MN3 (cùng chủ đề "cầu Pháp, không cầu ẩm thực" và ví dụ đồ ăn thừa): xem [MA88 - Kinh Cầu Pháp](/blog/ma88-kinh-cau-phap-cau-phap-kinh/). Một khác biệt đáng chú ý: bản Hán mở đầu tại **phía Bắc làng Ngũ-sa-la, trong rừng Thi-nhiếp-hòa** (không phải Kỳ-đà Lâm như bản Pāḷi), nêu danh sách các vị đại đệ tử có mặt, thêm khung Phật đau lưng nằm nghỉ, và nêu hai con đường giữa thay vì một.
 - **English:** *Heirs in the Teaching* (Bhikkhu Sujato) — [suttacentral.net/mn3/en/sujato](https://suttacentral.net/mn3/en/sujato).
 - Các bản khác do SuttaCentral liệt kê (nếu có) **chưa đối chiếu** trong bài này.
 
@@ -182,4 +185,5 @@ Bài kinh có cấu trúc hai lớp. **Lớp Thế Tôn** (§1–3) nêu nguyên
 - English — Bhikkhu Sujato: [suttacentral.net/mn3/en/sujato](https://suttacentral.net/mn3/en/sujato)
 - Chú giải (*Papañcasūdanī*), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 99–121: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf). Bài này chỉ dùng Chú giải cho phần bối cảnh và giải thích, không trích nội dung Chú giải vào khối chánh tạng.
 - Hán — Trung A-hàm 88 (<span class="han">求法經</span>): [suttacentral.net/ma88/lzh/taisho](https://suttacentral.net/ma88/lzh/taisho)
+- Bản Hán tương đương trên trang này: [MA88 - Kinh Cầu Pháp](/blog/ma88-kinh-cau-phap-cau-phap-kinh/)
 - Trang kinh: [suttacentral.net/mn3](https://suttacentral.net/mn3)

@@ -2,6 +2,7 @@
 title: "MN6 - Kinh Ước Nguyện (Ākaṅkheyya Sutta)"
 description: "Đức Phật kê mười bảy điều một Tỷ-kheo có thể mong — từ được quý mến, đến thần thông, đến lậu tận — rồi chốt tất cả về một gốc: giữ cho tròn giới."
 pubDate: 2026-10-23T09:00:00+07:00
+updatedDate: 2026-10-31T09:30:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn6", "ước nguyện", "akankheyya", "giới", "phước báu giới", "thần thông", "tam học"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana) của ông [Cấp Cô Độc](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) mở lời bằng một câu khuyến giới rồi nêu **mười bảy điều một Tỷ-kheo có thể ước nguyện** — từ chuyện rất đời (được bạn đồng tu quý mến, được cúng dường) cho đến những thiền chứng, ba Thánh quả thấp ([Dự lưu](/tra-cuu/du-luu/), Nhứt Lai, Bất Lai), năm thắng trí hiệp thế (kể cả thần thông) và tột cùng là lậu tận, [tâm giải thoát tuệ giải thoát](/tra-cuu/niet-ban/). Điều lạ là sau mỗi ước nguyện, Phật lặp đúng một toa thuốc: *phải thành tựu viên mãn giới luật, nội tâm tịch tĩnh, không gián đoạn thiền định, thành tựu quán hạnh, thích sống nơi trú xứ vắng*. Không có mười bảy con đường tắt; chỉ có một nền chung — [giới](/tra-cuu/thieu-duc-tri-tuc/) — rồi [thiền định và trí tuệ](/tra-cuu/thien-jhana/) dựng trên nền ấy. Chú giải gọi đây là *mười bảy lợi ích của giới*.
+
+> 🔗 **Song tạng:** Bản **Hán tạng** tương đương — [MA105 - Kinh Nguyện](/blog/ma105-kinh-nguyen-nguyen-kinh/). Khác lớn nhất: bản Hán gói lời dạy trong **một câu chuyện** — một Tỳ-kheo cụ thể thầm mong Phật đoái hoài, và cuối kinh vị ấy **đắc A-la-hán** — đồng thời **gộp** các thắng trí vào một ước nguyện cuối nên chỉ còn **mười hai** điều mong (so với mười bảy ở bản Pāḷi), với điệp khúc bốn phần thay vì năm.
 
 ## Bối cảnh
 
@@ -279,7 +282,7 @@ Nói hết mười bảy ước nguyện, Thế Tôn gom lại bằng cách **l�
 
 ## Đối chiếu các tạng
 
-Theo danh mục kinh tương đương của SuttaCentral, MN6 có một bản **Hán tạng** tương đương trong Trung A-hàm (mã *ma105* trong kho tư liệu của trang). Bản Hán ấy **chưa được đăng** trên cusiminhvan.com và trong lần viết này **chưa đối chiếu** nguyên văn, nên bài không lập bảng so sánh song tạng; khi có bản Hán, phần này sẽ được bổ sung.
+Theo danh mục kinh tương đương của SuttaCentral, MN6 có một bản **Hán tạng** tương đương đầy đủ trong Trung A-hàm: **[MA105 - Kinh Nguyện](/blog/ma105-kinh-nguyen-nguyen-kinh/)** (SuttaCentral xếp cặp "ma-mn"), nay **đã có bài riêng** trên cusiminhvan.com và đã đối chiếu nguyên văn. Hai bản cùng một trục: muốn bất cứ điều gì thì "việc phải làm" vẫn là giữ giới, không bỏ thiền, đủ quán hạnh, ở nơi vắng. Khác biệt chính: (1) bản Hán **có khung tự sự** — một Tỳ-kheo sống một mình thầm mong Phật đoái hoài, đi đến Phật, và cuối kinh **chứng A-la-hán**; bản Pāḷi là lời dạy chung cho chúng Tỳ-kheo, khép lại bằng chính câu khuyến giới mở đầu, không có nhân vật chứng đắc. (2) Bản Hán **gộp** năm thắng trí hiệp thế cùng lậu tận vào một ước nguyện cuối nên chỉ còn mười hai điều mong (bản Việt; nguyên văn Hán có thêm vế "kham nhẫn sợ hãi" → mười ba), trong khi bản Pāḷi **tách** thành mười bảy. (3) Điệp khúc bản Hán có bốn phần (giới Cụ túc · không phế thiền · quán hạnh · ở nơi không tịnh), bản Pāḷi năm phần. Chi tiết đối chiếu xem [bài MA105](/blog/ma105-kinh-nguyen-nguyen-kinh/).
 
 Về **Chú giải**: bài có dẫn một số điểm từ Chú giải Trung Bộ (Papañcasūdanī, bản Việt vietheravada.net, phần MN6 tr. 166–185 theo số trang in của bản sách) — chủ yếu ở các mục giải nghĩa thuật ngữ, con số kiết sử, và mẩu chuyện Trưởng lão Mahādatta. Các trích dẫn đều ghi rõ "theo Chú giải" và không trộn vào khối Chánh tạng.
 
@@ -298,4 +301,5 @@ Về **Chú giải**: bài có dẫn một số điểm từ Chú giải Trung B
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn6/vi/minh_chau](https://suttacentral.net/mn6/vi/minh_chau)
 - English — Bhikkhu Sujato, *One Might Wish*: [suttacentral.net/mn6/en/sujato](https://suttacentral.net/mn6/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn6](https://suttacentral.net/mn6)
+- Bản Hán tương đương (đã đăng): [MA105 - Kinh Nguyện](/blog/ma105-kinh-nguyen-nguyen-kinh/) · [suttacentral.net/ma105](https://suttacentral.net/ma105)
 - Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (phần Kinh Ước Nguyện; bài chỉ dẫn các điểm giải nghĩa, không trích nội dung vào khối Chánh tạng).

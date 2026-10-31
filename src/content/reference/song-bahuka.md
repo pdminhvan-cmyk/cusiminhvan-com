@@ -4,6 +4,8 @@ type: dia-danh
 aliases: ["Bāhukā", "Bahuka", "sông Đa Thủy"]
 summary: "Một trong các con sông được người Bà-la-môn xem là thiêng, tắm vào rửa được tội; Đức Phật bác quan niệm này trong MN7."
 posts:
+  - slug: "ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh"
+    title: "MA93 - Kinh Thủy Tịnh Phạm Chí"
   - slug: "mn7-kinh-vi-du-tam-vai-vattha"
     title: "MN7 - Kinh Ví Dụ Tấm Vải"
 related:

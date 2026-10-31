@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["lậu hoặc", "āsava", "lậu", "ô nhiễm ngấm ngầm"]
 summary: "Những phiền não 'chảy rỉ' ngấm ngầm trong tâm, ủ lâu như men rượu; kinh thường nêu ba loại: dục lậu, hữu lậu, vô minh lậu (gộp thêm tà kiến lậu thành bốn)."
 posts:
+  - slug: "ma10-kinh-lau-tan-lau-tan-kinh"
+    title: "MA10 - Kinh Lậu Tận (Trung A-hàm 10)"
   - slug: "mn2-kinh-tat-ca-cac-lau-hoac-sabbasava"
     title: "MN2 - Kinh Tất Cả Các Lậu Hoặc (Sabbāsava Sutta)"
 related:
@@ -13,7 +15,7 @@ related:
     url: "/tra-cuu/puthujjana/"
   - label: "Tứ Diệu Đế"
     url: "/tra-cuu/tu-dieu-de/"
-updated: 2026-10-23
+updated: 2026-10-31
 ---
 
 **Định nghĩa.** *Āsava* (Pāḷi; Sanskrit *āsrava*) nghĩa gốc là "cái chảy rỉ ra, cái rịn ra". Các dịch giả Hán – Việt chuyển thành **lậu** ("rò rỉ") hay **lậu hoặc** — chỉ những phiền não ngầm cứ rỉ chảy nơi thân tâm, duy trì vòng sanh tử. Theo [Chú giải Kinh Trung Bộ](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (Papañcasūdanī, tr. 71), từ *āsava* còn được giải theo nghĩa **men rượu ủ lâu ngày**: như rượu lên men qua thời gian dài, phiền não cũng ngâm ủ trong tâm từ vô lượng kiếp.

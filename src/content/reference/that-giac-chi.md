@@ -3,6 +3,8 @@ term: "Bảy giác chi (satta bojjhaṅgā)"
 type: thuat-ngu
 summary: "Bảy yếu tố đưa đến giác ngộ — niệm, trạch pháp, tinh tấn, hỷ, khinh an, định, xả. Trong MN118, bốn niệm xứ tu tập sung mãn làm viên mãn bảy giác chi, khởi lên theo một chuỗi nhân quả."
 posts:
+  - slug: "ma10-kinh-lau-tan-lau-tan-kinh"
+    title: "MA10 - Kinh Lậu Tận (Trung A-hàm 10)"
   - slug: "mn118-kinh-nhap-tuc-xuat-tuc-niem-anapanassati"
     title: "MN118 — Kinh Nhập Tức Xuất Tức Niệm"
 related:
@@ -12,7 +14,7 @@ related:
     url: "/tra-cuu/tu-niem-xu/"
   - label: "Niệm hơi thở (ānāpānassati)"
     url: "/tra-cuu/niem-hoi-tho/"
-updated: 2026-10-26
+updated: 2026-10-31
 ---
 
 **Định nghĩa.** *Bojjhaṅga* — *bodhi* (giác ngộ) + *aṅga* (chi phần, yếu tố): yếu tố của sự giác ngộ. Bảy giác chi gồm: **niệm** (*sati*), **trạch pháp** (*dhammavicaya* — suy tư, thẩm sát pháp bằng trí tuệ), **tinh tấn** (*vīriya*), **hỷ** (*pīti*), **khinh an** (*passaddhi* — thân tâm nhẹ nhàng, an tịnh), **định** (*samādhi*) và **xả** (*upekkhā*).

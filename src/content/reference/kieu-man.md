@@ -3,6 +3,8 @@ term: "Kiêu mạn, tăng thượng mạn (māna)"
 type: "thuat-ngu"
 summary: "Tâm tự cao, so mình hơn người; trong MN135 là nhân sinh vào gia đình hạ liệt, trong MA170 là lý do ông Đô-đề tái sinh làm chó."
 posts:
+  - slug: "ma10-kinh-lau-tan-lau-tan-kinh"
+    title: "MA10 - Kinh Lậu Tận (Trung A-hàm 10)"
   - slug: "mn135-tieu-kinh-nghiep-phan-biet"
     title: "MN135 - Tiểu Kinh Nghiệp Phân Biệt"
   - slug: "ma170-kinh-anh-vu"
@@ -10,7 +12,7 @@ posts:
 related:
   - label: "Nghiệp"
     url: "/tra-cuu/nghiep/"
-updated: 2026-10-17
+updated: 2026-10-31
 ---
 
 **Định nghĩa.** *Māna* là tâm so sánh và đặt mình lên trên người khác. MN135 tả người kiêu mạn bằng hai chữ *thaddha* (cứng cổ, ngạo nghễ) và *atimānī* (quá mạn), cùng tám việc không làm với người đáng kính: không đảnh lễ, không đứng dậy đón, không mời ngồi, không nhường đường, không tôn trọng, không cung kính, không kính mến, không cúng dường.
