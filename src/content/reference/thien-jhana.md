@@ -3,8 +3,8 @@ term: "Thiền (jhāna)"
 type: thuat-ngu
 summary: "Các tầng định sâu: từ Thiền thứ nhất (có tầm có tứ, hỷ lạc do ly dục sanh) đến Thiền thứ tư (xả niệm thanh tịnh)."
 posts:
-  - slug: "ma105-kinh-nguyen-nguyen-kinh"
-    title: "MA105 - Kinh Nguyện"
+  - slug: "ma91-kinh-chu-na-van-kien-chu-na-van-kien-kinh"
+    title: "MA91 - Kinh Chu-na Vấn Kiến (Trung A-hàm 91)"
   - slug: "ma99-kinh-kho-uan-kho-uan-kinh"
     title: "MA99 - Kinh Khổ Uẩn"
   - slug: "mn139-kinh-vo-tranh-phan-biet-aranavibhanga"

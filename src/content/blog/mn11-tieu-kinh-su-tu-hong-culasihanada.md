@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), tinh xá ông [Cấp Cô Độc](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) dạy chúng Tỷ-kheo cách "rống tiếng rống sư tử": chỉ trong giáo pháp này mới có Sa-môn thứ nhất, thứ hai, thứ ba, thứ tư; các ngoại đạo khác trống rỗng Sa-môn. Khi ngoại đạo hỏi "dựa vào đâu mà nói vậy", câu đáp là **bốn pháp**: lòng tin bậc Đạo Sư, lòng tin Pháp, thành tựu viên mãn giới luật, và sự thương mến giữa những pháp hữu cư sĩ lẫn xuất gia. Nhưng ngoại đạo cũng nhận mình có đủ bốn pháp ấy — nên Phật chỉ ra điểm phân định bằng **chín câu hỏi** về cứu cánh: cứu cánh chỉ dành cho người ly tham, ly sân, ly si, ly ái, không chấp thủ, có trí, không thuận–nghịch ứng, không ưa hý luận. Từ đó Ngài phân tích hai loại tri kiến (hữu kiến, phi hữu kiến), **bốn chấp thủ** ([dục thủ, kiến thủ, giới cấm thủ, ngã luận thủ](/tra-cuu/thu-upadana/)), và vạch ra rằng mọi học thuyết ngoài giáo pháp này chỉ liễu tri được tối đa ba thủ, **không ai vượt nổi ngã luận thủ** — chỉ [Như Lai](/tra-cuu/nhu-lai/) liễu tri trọn vẹn cả bốn. Cuối kinh, Ngài lần ngược bốn thủ về tận [vô minh](/tra-cuu/duyen-khoi/) và chỉ con đường đoạn vô minh để chứng [Niết-bàn](/tra-cuu/niet-ban/).
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA103 - Kinh Sư Tử Hống (Trung A-hàm 103)](/blog/ma103-kinh-su-tu-hong-su-tu-hong-kinh/). Bản Hán đặt tại xứ Câu-lâu (Kiếm-ma-sắt-đàm) thay vì Xá-vệ, gạn hỏi cứu cánh qua **bảy điều** (bản Pāḷi chín câu) và chỉ truy bốn thủ về thẳng vô minh, không trải đủ chuỗi mười hai duyên khởi.
+
 ## Bối cảnh
 
 Khác với nhiều bài kinh mở đầu bằng một câu chuyện hay một người đến hỏi, [Tiểu Kinh Sư Tử Hống](/tra-cuu/su-tu-hong/) bắt đầu bằng chính lời Thế Tôn gọi chúng Tỷ-kheo và tuyên bố ngay. Trong kinh, "Sa-môn" (*samaṇa*) không chỉ là người xuất gia nói chung, mà — theo [Chú giải](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — chỉ **bốn hạng Thánh**: Tu-đà-hoàn (Sa-môn thứ nhất), Tư-đà-hàm (thứ hai), A-na-hàm (thứ ba), [A-la-hán](/tra-cuu/a-la-han/) (thứ tư). "Tiếng rống sư tử" (*sīhanāda*) là lối nói chỉ lời tuyên bố mạnh mẽ, dứt khoát, không chút sợ hãi.
@@ -258,15 +260,19 @@ Kinh khép lại bằng câu quen thuộc: chúng Tỷ-kheo hoan hỷ, tín th�
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của [SuttaCentral](https://suttacentral.net/mn11), MN11 có hai bản song song đầy đủ trong Hán tạng: **MA103** — <span class="han">師子吼</span> (Sư Tử Hống), Trung A-hàm 103, T i 590b, và **EA27.2** (Tăng Nhất A-hàm 27.2), T ii 643c. Ngoài ra, đoạn "bốn pháp" (§3) tương đương một phần với kinh Pāḷi **AN 4.241 (Samaṇasutta)** — chính là đoạn mà Chú giải đã dẫn (a.ni.4.241). Cả hai bản Hán hiện **chưa có trên site** nên bài này **chưa đối chiếu chi tiết**; dưới đây chỉ nêu khác biệt đã biết qua danh mục và tiêu đề.
+Theo danh mục tương đương của [SuttaCentral](https://suttacentral.net/mn11), MN11 có hai bản song song đầy đủ trong Hán tạng: **[MA103](/blog/ma103-kinh-su-tu-hong-su-tu-hong-kinh/)** — <span class="han">師子吼</span> (Sư Tử Hống), Trung A-hàm 103, T i 590b, và **EA27.2** (Tăng Nhất A-hàm 27.2), T ii 643c. Ngoài ra, đoạn "bốn pháp" (§3) tương đương một phần với kinh Pāḷi **AN 4.241 (Samaṇasutta)** — chính là đoạn mà Chú giải đã dẫn (a.ni.4.241). Bản **MA103** nay đã có bản Việt (Tuệ Sỹ) trên site và được đối chiếu dưới đây; **EA27.2** vẫn **chưa có trên site** nên **chưa đối chiếu chi tiết**.
 
 | Điểm | MN11 (Pāḷi) | MA103 (Hán) |
 |---|---|---|
-| Tên kinh | Cūḷasīhanādasutta (Tiểu Kinh Sư Tử Hống) | <span class="han">師子吼</span> (Sư Tử Hống) |
-| Vị trí | Trung Bộ, bài 11 | Trung A-hàm, bài 103 (T i 590b) |
-| Nội dung | chưa đối chiếu nguyên văn (bản Hán chưa lên site) | chưa đối chiếu |
+| Tên kinh | Cūḷasīhanādasutta (Tiểu Kinh Sư Tử Hống) | <span class="han">師子吼經</span> (Sư Tử Hống kinh) |
+| Nơi chốn | [Xá-vệ](/tra-cuu/savatthi/), [Kỳ-đà-lâm](/tra-cuu/ky-vien/) | xứ Câu-lâu, Kiếm-ma-sắt-đàm |
+| Chuỗi gạn hỏi cứu cánh | chín câu (tách ái & thủ; thêm thuận–nghịch ứng + hý luận) | bảy điều (gộp ái + thủ; có tắng–tránh <span class="han">憎諍</span>) |
+| Bốn thủ, thứ tự | dục – kiến – giới cấm – ngã luận | dục – giới – kiến – ngã |
+| Ba hạng đoạn thủ | ba sự / hai sự / một sự, đều thiếu ngã (luận) thủ | giống (ba xứ / hai xứ / một xứ) |
+| Truy nguyên cuối kinh | đủ 12 duyên khởi: thủ ← ái ← thọ ← … ← vô minh | rút gọn: bốn thủ nhân vô minh |
+| Kết | hoan hỷ, tín thọ | hoan hỷ phụng hành |
 
-Khi bản Việt MA103 (Tuệ Sỹ) hoặc EA27.2 được đưa lên site, phần đối chiếu nguyên văn sẽ được bổ sung và thêm callout 🔗 Song tạng.
+Nội dung giáo lý (bốn pháp, hai kiến, bốn thủ, ba hạng đoạn thủ) trùng khớp giữa hai bản; khác chính ở nơi chốn, số điều gạn hỏi và độ chi tiết của phần truy nguyên — xem bài [MA103](/blog/ma103-kinh-su-tu-hong-su-tu-hong-kinh/). Bản **EA27.2** chưa đối chiếu (chưa có trên site).
 
 ## Tra cứu trong bài
 
@@ -285,5 +291,6 @@ Khi bản Việt MA103 (Tuệ Sỹ) hoặc EA27.2 được đưa lên site, ph�
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn11/vi/minh_chau](https://suttacentral.net/mn11/vi/minh_chau)
 - English — Bhikkhu Sujato, *The Shorter Discourse on the Lion's Roar*: [suttacentral.net/mn11/en/sujato](https://suttacentral.net/mn11/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn11](https://suttacentral.net/mn11) (API parallels, tra ngày 23/10/2026)
+- Bản Hán tương đương trên site: [MA103 - Kinh Sư Tử Hống (Trung A-hàm 103)](/blog/ma103-kinh-su-tu-hong-su-tu-hong-kinh/)
 - Hán tạng tương đương — Trung A-hàm 103 (<span class="han">師子吼</span>): [suttacentral.net/ma103/lzh/taisho](https://suttacentral.net/ma103/lzh/taisho) · Tăng Nhất A-hàm 27.2: [suttacentral.net/ea27.2/lzh/taisho](https://suttacentral.net/ea27.2/lzh/taisho)
 - Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī, tr. 344–361): [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

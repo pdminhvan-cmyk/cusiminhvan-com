@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Kinh này do [Tôn giả Mahāmoggallāna](/tra-cuu/moggallana/) — **không phải Đức Phật** — nói cho các Tỷ-kheo tại rừng [Bhesakaḷā, xứ Bhagga](/tra-cuu/susumaragira/). Ngài dạy: một người dù đã thỉnh nguyện xin được khuyên dạy mà mang những **tánh khó nói** (khó khuyên bảo) thì các bạn đồng tu không muốn nhắc nhở, không đặt lòng tin; ngược lại, người có các đức tánh **[dễ nói](/tra-cuu/suvaca/)** thì được tin cậy. Khó nói hay dễ nói nằm ở **mười sáu pháp** — ác dục, khen mình chê người, phẫn nộ, cố chấp, bị buộc tội thì chống chế, hư ngụy, tật đố, [kiêu mạn](/tra-cuu/kieu-man/)… Từ đó Ngài dạy hai bước thực hành: **tư lượng** (lấy người làm gương — "người này có tánh ấy nên ta không ưa; nếu ta cũng vậy, người khác sẽ không ưa ta" → phát tâm chừa bỏ) và **tự quán sát** ("ta có tánh ấy không?" — nếu có thì tinh tấn đoạn trừ, nếu không thì hoan hỷ, ngày đêm tu học thiện pháp). Cuối kinh là ảnh dụ soi gương: người trẻ ưa đẹp soi mặt trong gương sạch hay bát nước trong, thấy vết bẩn thì lau, không thấy thì mừng. Chú giải xem bài kinh như một thứ "giới bổn" để Tỷ-kheo tự kiểm mỗi ngày.
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA89 - Kinh Tỳ-kheo Thỉnh (Trung A-hàm 89)](/blog/ma89-kinh-ty-kheo-thinh-ty-kheo-thinh-kinh/). Bản Hán gộp **mười lăm nhóm tánh** (liền một chuỗi, không đánh số như mười sáu pháp ở đây) và sau ảnh dụ gương còn đi tiếp tới trọn chuỗi **hoan hỷ → định tâm → thấy như thật → giải thoát**.
+
 ## Bối cảnh
 
 Kinh được nói giữa những người thuộc dòng họ [Bhagga, tại Susumāragira, rừng Bhesakaḷā, vườn Lộc Uyển](/tra-cuu/susumaragira/) (nơi nuôi thú rừng) — không phải ở một tinh xá lớn quen thuộc. Người giảng là [Tôn giả Mahāmoggallāna](/tra-cuu/moggallana/) (Ðại Mục-kiền-liên), vị đệ tử thần thông đệ nhất, chứ không phải Đức Phật; đây là một trong số ít bài Trung Bộ do một đại đệ tử thuyết. Ngài gọi các Tỷ-kheo ("Chư Hiền Tỷ-kheo"), các vị vâng đáp ("Thưa Hiền giả"), rồi Ngài bắt đầu.
@@ -155,7 +157,7 @@ Bài giảng khép lại giản dị: Tôn giả Mahāmoggallāna thuyết như 
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** Bản tương đương là **Trung A-hàm 89 — Kinh Tỷ-kheo Thỉnh** (MA89, <span class="han">比丘請經</span>), cũng do Tôn giả Mục-kiền-liên giảng về các pháp khiến Tỷ-kheo khó nói hay dễ nói. Bài MA89 **chưa được đăng** trên trang này, nên ở đây **chưa đối chiếu chi tiết** từng mục; sẽ bổ sung callout song tạng khi có bản Hán.
+- **Hán tạng:** Bản tương đương đầy đủ là [**Trung A-hàm 89 — Kinh Tỳ-kheo Thỉnh**](/blog/ma89-kinh-ty-kheo-thinh-ty-kheo-thinh-kinh/) (MA89, <span class="han">比丘請經</span>), cũng do Tôn giả Mục-kiền-liên giảng về các tánh khiến Tỷ-kheo khó nói hay dễ nói. Bản Hán gộp **mười lăm nhóm tánh** (không đánh số như mười sáu pháp ở đây; thứ tự và cách gộp khác nên **không tương ứng 1–1**), và sau ảnh dụ gương còn nối thêm chuỗi **hoan hỷ → định tâm → thấy như thật → giải thoát** mà MN15 không có.
 - **Pāḷi:** mười sáu pháp của MN15 nhất quán với các danh sách tùy phiền não rải khắp Nikāya; riêng con số "mười sáu pháp × bốn cách" (hai danh sách khó/dễ, tư lượng, quán sát) là khung riêng của bài này.
 - **English:** *Measuring Up* (hoặc *Inference*), Bhikkhu Sujato (SuttaCentral).
 
@@ -174,4 +176,5 @@ Bài giảng khép lại giản dị: Tôn giả Mahāmoggallāna thuyết như 
 - Nguyên văn Pāḷi (Mahāsaṅgīti): [MN 15 — SuttaCentral (suttacentral.net)](https://suttacentral.net/mn15/pli/ms)
 - Bản Việt — HT. Thích Minh Châu: [suttacentral.net/mn15/vi/minh_chau](https://suttacentral.net/mn15/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato: [suttacentral.net/mn15/en/sujato](https://suttacentral.net/mn15/en/sujato)
+- Bản Hán tương đương: [MA89 - Kinh Tỳ-kheo Thỉnh](/blog/ma89-kinh-ty-kheo-thinh-ty-kheo-thinh-kinh/) · [suttacentral.net/ma89](https://suttacentral.net/ma89)
 - Chú Giải Trung Bộ Kinh, bản Việt (Anumānasuttavaṇṇanā, tr. 408-410): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

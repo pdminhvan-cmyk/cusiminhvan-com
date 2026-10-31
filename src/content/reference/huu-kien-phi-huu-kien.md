@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["bhavadiṭṭhi", "vibhavadiṭṭhi", "hữu kiến", "phi hữu kiến", "thường kiến", "đoạn kiến"]
 summary: "Hai thái cực tà kiến: hữu kiến (thường hằng) và phi hữu kiến (đoạn diệt); chấp một bên thì chống đối bên kia."
 posts:
+  - slug: "ma103-kinh-su-tu-hong-su-tu-hong-kinh"
+    title: "MA103 — Kinh Sư Tử Hống"
   - slug: "mn11-tieu-kinh-su-tu-hong-culasihanada"
     title: "MN11 — Tiểu Kinh Sư Tử Hống"
 related:

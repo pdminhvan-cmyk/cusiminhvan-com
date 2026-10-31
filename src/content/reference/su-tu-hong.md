@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["sīhanāda", "sư tử hống", "tiếng rống con sư tử"]
 summary: "Lối nói chỉ lời tuyên bố mạnh mẽ, dứt khoát và không chút sợ hãi của Đức Phật hay bậc Thánh đệ tử."
 posts:
+  - slug: "ma103-kinh-su-tu-hong-su-tu-hong-kinh"
+    title: "MA103 — Kinh Sư Tử Hống"
   - slug: "mn11-tieu-kinh-su-tu-hong-culasihanada"
     title: "MN11 — Tiểu Kinh Sư Tử Hống"
 related:

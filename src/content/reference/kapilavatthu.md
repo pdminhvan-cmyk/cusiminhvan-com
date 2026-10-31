@@ -3,6 +3,8 @@ term: "Kapilavatthu (Ca-tỳ-la-vệ)"
 type: dia-danh
 summary: "Kinh thành của dòng họ Sakya (Thích-ca), quê nhà của Đức Phật; nơi có tinh xá trong vườn cây đa Nigrodha."
 posts:
+  - slug: "ma100-kinh-kho-am-kho-am-kinh"
+    title: "MA100 — Kinh Khổ Ấm (Trung A-hàm 100)"
   - slug: "ma180-kinh-cu-dam-di-cu-dam-di-kinh"
     title: "MA180 — Kinh Cù-đàm-di"
   - slug: "mn142-kinh-phan-biet-cung-duong-dakkhinavibhanga"

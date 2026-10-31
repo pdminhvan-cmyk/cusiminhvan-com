@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại thị trấn Kammāsadhamma của xứ [Kuru](/tra-cuu/kuru/), [Đức Phật](/tra-cuu/duc-phat/) dạy chư Tỷ-kheo một pháp hành mà Ngài gọi là **con đường độc nhất** (*ekāyano maggo*) để thanh tịnh chúng sanh, vượt sầu bi, diệt khổ ưu, thành tựu chánh trí và chứng ngộ [Niết-bàn](/tra-cuu/niet-ban/): đó là **Bốn Niệm xứ**. Người tu sống quán **thân** trên thân, **thọ** trên các thọ, **tâm** trên tâm, **pháp** trên các pháp — luôn "nhiệt tâm, tỉnh giác, [chánh niệm](/tra-cuu/chanh-niem/), chế ngự tham ưu ở đời". Phần quán thân có sáu pháp (mười bốn cách): niệm hơi thở, bốn oai nghi, tỉnh giác, quán 31 thể trược, quán bốn đại, chín pháp quán tử thi. Phần quán pháp gồm năm nhóm: năm triền cái, năm thủ uẩn, sáu nội–ngoại xứ, bảy giác chi và [Bốn Thánh đế](/tra-cuu/tu-dieu-de/). Cuối kinh, Thế Tôn hứa: ai tu tập đúng như vậy, chậm thì bảy năm, nhanh thì **bảy ngày**, có thể chứng một trong hai quả — Chánh trí ngay hiện tại, hoặc quả Bất hoàn.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA98 - Kinh Niệm Xứ (Trung A-hàm 98)](/blog/ma98-kinh-niem-xu-niem-xu-kinh/). Bản Hán gộp cả bốn tầng thiền vào phần quán thân (mười tám cách) và quán pháp chỉ ba nhóm — không có năm thủ uẩn lẫn Bốn Thánh đế như bản Pāḷi.
+
 ## Bối cảnh
 
 Kinh được giảng tại **Kammāsadhamma**, một thị trấn của xứ [Kuru](/tra-cuu/kuru/) (vùng quanh Delhi ngày nay). Không có người thưa hỏi, không có câu chuyện dẫn nhập: Thế Tôn chủ động gọi chư Tỷ-kheo và thuyết thẳng. Theo Chú giải (tr. 267–268), dân xứ Kuru khí hậu và thể chất thuận lợi cho sự tu tập nên Thế Tôn giao cho họ một bài kinh thâm sâu về thiền quán. Chữ *bhikkhu* ("Tỷ-kheo") ở đây, theo Chú giải (tr. 281), chỉ bất cứ ai thật sự thực hành pháp hành này, dù là người hay chư thiên.
@@ -292,7 +294,7 @@ Sau câu kết, bản Pāḷi còn ghi dòng kết tập của người biên t�
 
 Theo danh mục tương đương của SuttaCentral, Kinh Niệm xứ có hai bản song song đáng chú ý: bản **Hán tạng Trung A-hàm 98 — Niệm Xứ Kinh** (<span class="han">念處經</span>), và bản **khai triển trong Trường Bộ — [Trường Bộ 22, Đại Kinh Niệm Xứ](https://suttacentral.net/dn22) (Mahāsatipaṭṭhāna Sutta)**. DN22 gần như trùng khớp MN10 nhưng giảng **rộng phần Bốn Thánh đế** thành một đoạn dài. Bản Hán MA98 cũng trình bày tứ niệm xứ với khác biệt về số lượng và thứ tự các pháp quán thân.
 
-Hiện **chưa có bản song tạng nào của MN10 được đăng trên trang này**, và bài viết **chưa đối chiếu nguyên văn** MA98 lẫn DN22 (kho corpus của trang chưa có chánh văn hai bản này). Phần đối chiếu chi tiết sẽ được bổ sung khi bản Hán/Trường Bộ được số hóa vào corpus.
+Bản Hán **[MA98 - Kinh Niệm Xứ](/blog/ma98-kinh-niem-xu-niem-xu-kinh/)** nay đã có trên trang này, kèm bảng đối chiếu nguyên văn Pāḷi–Hán: bản Hán xếp quán thân thành **mười tám cách** (thêm bốn thiền, quang minh tưởng, quán sáu giới), quán giới có sáu giới thay vì bốn đại, và quán pháp chỉ **ba nhóm** (sáu xứ, năm triền cái, bảy giác chi) — **không** có năm thủ uẩn lẫn Bốn Thánh đế. Bài viết **chưa đối chiếu nguyên văn** DN22 (kho corpus của trang chưa có chánh văn Trường Bộ).
 
 ## Tra cứu trong bài
 
@@ -311,5 +313,6 @@ Hiện **chưa có bản song tạng nào của MN10 được đăng trên trang
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn10/vi/minh_chau](https://suttacentral.net/mn10/vi/minh_chau)
 - English — Bhikkhu Sujato, *Mindfulness Meditation*: [suttacentral.net/mn10/en/sujato](https://suttacentral.net/mn10/en/sujato)
 - Bản khai triển Trường Bộ — DN22 (Đại Kinh Niệm Xứ): [suttacentral.net/dn22](https://suttacentral.net/dn22)
+- Bản Hán tương đương — [MA98 - Kinh Niệm Xứ (Trung A-hàm 98)](/blog/ma98-kinh-niem-xu-niem-xu-kinh/)
 - Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [Satipaṭṭhānasuttavaṇṇanā, tr. 264–343 (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 okinh.pdf)

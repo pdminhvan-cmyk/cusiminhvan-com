@@ -2,6 +2,7 @@
 title: "MN8 - Kinh Đoạn Giảm (Sallekha Sutta)"
 description: "Tôn giả Mahācunda hỏi cách dứt sở kiến; Đức Phật đáp bốn thiền và bốn định chưa phải đoạn giảm, mà là bốn mươi bốn hạnh tự mài mòn phiền não."
 pubDate: 2026-10-23T10:00:00+07:00
+updatedDate: 2026-10-31T09:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn8", "sallekha", "đoạn giảm", "thiền chứng", "sở kiến", "vô ngã", "bốn mươi bốn hạnh"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** [Tôn giả Mahācunda](/tra-cuu/mahacunda/) hỏi [Đức Phật](/tra-cuu/duc-phat/): làm sao một Tỷ-kheo đoạn trừ được các sở kiến (liên hệ ngã luận, thế giới luận)? Ngài đáp: hãy như thật quán sát với trí tuệ "Cái này không phải của tôi, không phải là tôi, không phải tự ngã của tôi" ([vô ngã](/tra-cuu/vo-nga/)). Rồi Ngài cảnh tỉnh một ngộ nhận: **bốn [thiền](/tra-cuu/thien-jhana/) sắc giới và bốn định vô sắc** — tám chứng đắc — người ta dễ tưởng là "sống hạnh đoạn giảm", nhưng trong giới luật bậc Thánh chúng chỉ là **hiện tại lạc trú** và **tịch tịnh trú**, chưa phải đoạn giảm. Đoạn giảm thật sự là **bốn mươi bốn hạnh** tự mài mòn phiền não ("kẻ khác có thể làm hại, chúng ta ở đây không làm hại"…). Bốn mươi bốn hạnh ấy được soi bằng **năm pháp môn**: đoạn giảm, khởi tâm, đối trị, hướng thượng, giải thoát hoàn toàn. Cuối kinh Ngài dạy: tự mình chưa thoát bùn lầy thì không kéo người khác lên được — hãy Thiền định, chớ phóng dật.
+
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA91 - Kinh Chu-na Vấn Kiến](/blog/ma91-kinh-chu-na-van-kien-chu-na-van-kien-kinh/). Bản Hán đặt ở Câu-xá-di (không phải Sāvatthī), gộp phần thiền chứng thành **bốn nhóm** và kê **mười hai điều** đối trị (thay vì bốn mươi bốn hạnh), nhưng cùng một mạch giáo lý.
 
 ## Bối cảnh
 
@@ -302,7 +305,7 @@ Các thuật ngữ liên quan: [sở kiến và ngã luận](/tra-cuu/than-nga/)
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** Bản tương đương là **Trung A-hàm 91 — Kinh Chu-na Vấn Kiến** (MA91, <span class="han">中阿含</span> 91, *Chu-na vấn kiến kinh*), cùng tình tiết Tôn giả Chu-na (Cunda) hỏi về việc đoạn trừ sở kiến. Bài MA91 **chưa được đăng** trên trang này nên ở đây **chưa đối chiếu chi tiết** từng mục; sẽ bổ sung callout song tạng khi có bản Hán.
+- **Hán tạng:** Bản tương đương là **Trung A-hàm 91 — Kinh Chu-na Vấn Kiến** (MA91, <span class="han">中阿含</span> 91, *Chu-na vấn kiến kinh*), cùng tình tiết Tôn giả Chu-na (Cunda) hỏi về việc đoạn trừ sở kiến. Bài **[MA91 - Kinh Chu-na Vấn Kiến](/blog/ma91-kinh-chu-na-van-kien-chu-na-van-kien-kinh/)** nay đã được đăng; xem mục Đối chiếu của bài ấy để so từng điểm (nơi nói, cách gộp phần thiền chứng thành bốn nhóm, danh sách **mười hai điều** so với **bốn mươi bốn hạnh**, và sắc thái câu phủ định về thiền).
 - **Pāḷi:** bốn mươi bốn hạnh và năm pháp môn của MN8 nhất quán với các danh sách bất thiện/thiện pháp rải khắp Nikāya; riêng con số "bốn mươi bốn câu, năm phần" được chính kệ *uddāna* cuối kinh xác nhận.
 - **English:** *Self-Effacement*, Bhikkhu Sujato (SuttaCentral).
 
@@ -321,4 +324,5 @@ Các thuật ngữ liên quan: [sở kiến và ngã luận](/tra-cuu/than-nga/)
 - Nguyên văn Pāḷi (Mahāsaṅgīti): [MN 8 — SuttaCentral (suttacentral.net)](https://suttacentral.net/mn8/pli/ms)
 - Bản Việt — HT. Thích Minh Châu: [suttacentral.net/mn8/vi/minh_chau](https://suttacentral.net/mn8/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato: [suttacentral.net/mn8/en/sujato](https://suttacentral.net/mn8/en/sujato)
+- Bài song tạng (Hán): [MA91 - Kinh Chu-na Vấn Kiến (Trung A-hàm 91)](/blog/ma91-kinh-chu-na-van-kien-chu-na-van-kien-kinh/)
 - Chú Giải Trung Bộ Kinh, bản Việt (Sallekhasuttavaṇṇanā, tr. 214-230): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["papañca", "hý luận", "vọng tưởng hý luận", "papañcārāma"]
 summary: "Sự khuếch tán của tâm thành vọng tưởng, tranh biện; gốc từ ái, mạn và tà kiến."
 posts:
+  - slug: "ma103-kinh-su-tu-hong-su-tu-hong-kinh"
+    title: "MA103 — Kinh Sư Tử Hống"
   - slug: "mn11-tieu-kinh-su-tu-hong-culasihanada"
     title: "MN11 — Tiểu Kinh Sư Tử Hống"
 related:

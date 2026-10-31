@@ -2,6 +2,7 @@
 title: "MN14 - Tiểu Kinh Khổ Uẩn (Cūḷadukkhakkhandha Sutta)"
 description: "Đã thấy tham–sân–si là cấu uế mà tâm vẫn bị chiếm cứ, vì sao? Đức Phật đáp Mahānāma: thấy rõ nguy hiểm của dục thôi chưa đủ, phải có hỷ lạc ly dục."
 pubDate: 2026-10-23T09:00:00+07:00
+updatedDate: 2026-10-31T09:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn14", "khổ uẩn", "dục", "cūḷadukkhakkhandha", "mahānāma", "ni-kiền tử", "hỷ lạc ly dục", "bimbisāra"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Kapilavatthu](/tra-cuu/kapilavatthu/) (Ca-tỳ-la-vệ), vườn Nigrodha, cư sĩ dòng Thích-ca [Mahānāma](/tra-cuu/mahanama/) thưa với [Đức Phật](/tra-cuu/duc-phat/): con đã hiểu tham–sân–si là cấu uế của tâm, thế mà đôi lúc chúng vẫn chiếm cứ tâm con — pháp nào trong con chưa đoạn trừ? Thế Tôn chỉ ra: chính vì còn một pháp chưa đoạn trừ nên Mahānāma còn sống đời thế tục, còn hưởng dục. Rồi Ngài giảng về **[vị ngọt – sự nguy hiểm – lối ra](/tra-cuu/assada-adinava-nissarana/)** của [các dục](/tra-cuu/kho/): vị ngọt là lạc hỷ do năm dục trưởng dưỡng; sự nguy hiểm gồm **bảy mối thiết thực hiện tại** (nhọc nhằn mưu sinh, làm mà của không đến tay, giữ rồi lại mất của, tranh đoạt, chiến trận, công thành, trộm cướp bị hình phạt) và **một mối đời sau** (ác hạnh đọa địa ngục); còn lối ra là **hỷ lạc do ly dục** — chính Ngài, khi còn là Bồ-tát, cũng chỉ thật sự thoát khỏi dục khi chứng được hỷ lạc ấy. Nửa sau kinh là hồi ức ở [Vương Xá](/tra-cuu/rajagaha/): Thế Tôn vấn nạn các [Ni-kiền tử](/tra-cuu/nigantha-nataputta/) đang khổ hạnh về thuyết "lạc phải đạt nhờ khổ", rồi chứng minh bằng chính sự an trú thuần lạc bảy ngày bảy đêm của mình. Nghe xong, Mahānāma hoan hỷ tín thọ.
+
+> 🔗 **Song tạng:** Bản Hán tương đương đầy đủ — [MA100 - Kinh Khổ Ấm (Trung A-hàm 100)](/blog/ma100-kinh-kho-am-kho-am-kinh/). Bản Hán đi thẳng vào "năm công đức của dục" rồi tám khối khổ, lại **không** có đoạn Bồ-tát tự thuật "phải chứng hỷ lạc ly dục mới thoát dục" (bản lề của bài này) lẫn năm câu hỏi vạch chỗ "không biết" của các Ni-kiền.
 
 ## Bối cảnh
 
@@ -277,7 +280,7 @@ Kinh khép lại ngắn gọn: Thế Tôn thuyết giảng như vậy, và Mahā
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương, bản **Hán tạng** song song của MN14 là **MA100** (<span class="han">苦陰經</span> — Khổ Uẩn Kinh, bản sau, Trung A-hàm 100). Bản MA100 **hiện chưa có trên site** nên bài này **chưa đối chiếu** chi tiết câu chữ Hán; khi nào có bản Hán sẽ bổ sung callout song tạng và bảng đối chiếu từng điểm (người hỏi, nơi chốn, thứ tự các mối nguy hiểm, đoạn tranh biện với Ni-kiền tử).
+Theo danh mục tương đương, bản **Hán tạng** song song đầy đủ của MN14 là **[MA100 — Kinh Khổ Ấm](/blog/ma100-kinh-kho-am-kho-am-kinh/)** (<span class="han">苦陰經</span>, Trung A-hàm 100), **nay đã có trên site**. Hai bản cùng một bài giảng cho Mahānāma; khác chính ở chỗ: bản Hán gộp ba vế mưu sinh–mất của làm một khối, tách "thân tộc tranh cãi" khỏi "vua–nước đánh nhau", thêm một khối "bệnh tật, hối hận lúc chết", và **không** có đoạn Bồ-tát tự thuật "hỷ lạc ly dục" lẫn năm câu hỏi vạch chỗ "không biết" của các Ni-kiền. Bảng đối chiếu từng điểm (người hỏi, nơi chốn, thứ tự các mối nguy hiểm, đoạn tranh biện) xem ở mục Đối chiếu của bài MA100.
 
 Trong Pāḷi tạng, MN14 đi liền với **MN13 — Đại Kinh Khổ Uẩn (*Mahādukkhakkhandha*)**: cùng khung "vị ngọt – nguy hiểm – xuất ly", nhưng MN13 khai triển cho cả dục, sắc và thọ, còn MN14 tập trung vào dục và thêm phần tranh biện với các Ni-kiền tử. MN13 hiện cũng **chưa đăng** trên site. Các bản song song khác (nếu có trong danh mục SuttaCentral) **chưa đối chiếu**.
 
@@ -298,6 +301,6 @@ Trong Pāḷi tạng, MN14 đi liền với **MN13 — Đại Kinh Khổ Uẩn (
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn14/vi/minh_chau](https://suttacentral.net/mn14/vi/minh_chau)
 - English — Bhikkhu Sujato, *The Shorter Discourse on the Mass of Suffering*: [suttacentral.net/mn14/en/sujato](https://suttacentral.net/mn14/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn14](https://suttacentral.net/mn14)
-- Hán tạng tương đương — Trung A-hàm 100 (MA100): [suttacentral.net/ma100](https://suttacentral.net/ma100) (chưa đối chiếu câu chữ; chưa đăng trên site)
+- Hán tạng tương đương đầy đủ — [MA100 — Kinh Khổ Ấm (Trung A-hàm 100)](/blog/ma100-kinh-kho-am-kho-am-kinh/) (đã đăng trên site); nguyên văn Hán: [suttacentral.net/ma100](https://suttacentral.net/ma100)
 - Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī) — [vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (Tiểu kinh Khổ Uẩn, tr. 402–407)
 inh.pdf) (Tiểu kinh Khổ Uẩn, tr. 402–407)

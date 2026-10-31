@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["khổ hạnh", "ép xác", "dukkarakārikā", "苦行"]
 summary: "Lối tu hành hạ thân xác (nhịn ăn, nín thở…) phổ biến ở Ấn Độ thời Đức Phật; Bồ-tát thực hành sáu năm rồi từ bỏ vì không đưa đến giác ngộ."
 posts:
+  - slug: "ma100-kinh-kho-am-kho-am-kinh"
+    title: "MA100 — Kinh Khổ Ấm (Trung A-hàm 100)"
   - slug: "khai-luan-xuat-gia-den-thanh-dao"
     title: "Từ xuất gia đến thành đạo: bài học cho người cư sĩ"
 related:

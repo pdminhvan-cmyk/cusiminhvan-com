@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Bimbisāra", "Seniya Bimbisāra", "Tần-bà-ta-la", "vua Magadha"]
 summary: "Vua nước Magadha thời Đức Phật, đóng đô ở Vương Xá; trong MN14 được các Ni-kiền tử lấy làm ví dụ về 'người sống trong lạc'."
 posts:
+  - slug: "ma100-kinh-kho-am-kho-am-kinh"
+    title: "MA100 — Kinh Khổ Ấm (Trung A-hàm 100)"
   - slug: "mn14-tieu-kinh-kho-uan-culadukkhakkhandha"
     title: "MN14 — Tiểu Kinh Khổ Uẩn (Cūḷadukkhakkhandha Sutta)"
 related:

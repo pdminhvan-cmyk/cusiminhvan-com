@@ -8,6 +8,8 @@ posts:
     title: "MA87 - Kinh Uế Phẩm"
   - slug: "mn15-kinh-tu-luong-anumana"
     title: "MN15 - Kinh Tư Lượng (Anumāna Sutta)"
+  - slug: "ma89-kinh-ty-kheo-thinh-ty-kheo-thinh-kinh"
+    title: "MA89 - Kinh Tỳ-kheo Thỉnh (Trung A-hàm 89)"
 related:
   - label: "MN15 - Kinh Tư Lượng"
     url: "/blog/mn15-kinh-tu-luong-anumana/"

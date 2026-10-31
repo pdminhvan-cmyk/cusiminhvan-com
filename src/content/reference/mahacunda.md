@@ -3,6 +3,8 @@ term: "Tôn giả Mahācunda"
 type: nhan-vat
 summary: "Vị Trưởng lão thưa hỏi Đức Phật trong Kinh Đoạn Giảm (MN8); thường được xem là em của Tôn giả Sāriputta."
 posts:
+  - slug: "ma91-kinh-chu-na-van-kien-chu-na-van-kien-kinh"
+    title: "MA91 - Kinh Chu-na Vấn Kiến (Trung A-hàm 91)"
   - slug: "mn8-kinh-doan-giam-sallekha"
     title: "MN8 — Kinh Đoạn Giảm (Sallekha Sutta)"
 related:
