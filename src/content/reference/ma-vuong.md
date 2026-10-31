@@ -4,6 +4,10 @@ type: nhan-vat
 aliases: ["Māra", "Ma vương", "Ác Ma", "Thiên ma"]
 summary: "Nhân cách hoá của cái chết, dục vọng và trở ngại trên đường giải thoát; thường được kể cùng 'thế giới chư Thiên, Māra và Phạm thiên'."
 posts:
+  - slug: "ma178-kinh-lap-su-liep-su-kinh"
+    title: "MA178 — Kinh Lạp Sư"
+  - slug: "mn25-kinh-bay-moi-nivapa"
+    title: "MN25 — Kinh Bẫy Mồi"
   - slug: "mn18-kinh-mat-hoan-madhupindika"
     title: "MN18 — Kinh Mật Hoàn"
   - slug: "ma115-kinh-mat-hoan-du-mat-hoan-du-kinh"

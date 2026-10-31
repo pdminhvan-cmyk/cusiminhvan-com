@@ -4,8 +4,8 @@ type: thuat-ngu
 aliases: ["upādāna", "chấp thủ", "thủ", "bốn thủ", "tứ thủ"]
 summary: "Bốn cách tâm bám níu làm nhiên liệu cho khổ: dục thủ, kiến thủ, giới cấm thủ, ngã luận thủ."
 posts:
-  - slug: "ma200-kinh-a-le-tra-a-le-tra-kinh"
-    title: "MA200 - Kinh A-lê-tra (Trung A-hàm 200)"
+  - slug: "ma9-kinh-that-xa-that-xa-kinh"
+    title: "MA9 - Kinh Thất Xa"
   - slug: "ma103-kinh-su-tu-hong-su-tu-hong-kinh"
     title: "MA103 — Kinh Sư Tử Hống"
   - slug: "mn11-tieu-kinh-su-tu-hong-culasihanada"

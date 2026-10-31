@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["Trung đạo", "majjhimā paṭipadā", "中道"]
 summary: "Con đường tránh hai cực đoan — đắm say dục lạc và hành hạ thân xác (khổ hạnh) — mà Đức Phật khám phá trước đêm thành đạo; cụ thể hóa thành Bát chánh đạo."
 posts:
+  - slug: "ma204-kinh-la-ma-la-ma-kinh"
+    title: "MA204 - Kinh La-ma (Trung A-hàm 204, tương đương MN26)"
   - slug: "ma100-kinh-kho-am-kho-am-kinh"
     title: "MA100 — Kinh Khổ Ấm (Trung A-hàm 100)"
   - slug: "mn139-kinh-vo-tranh-phan-biet-aranavibhanga"

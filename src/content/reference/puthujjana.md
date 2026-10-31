@@ -3,8 +3,8 @@ term: "Phàm phu (puthujjana)"
 type: thuat-ngu
 summary: "Kẻ phàm phu chưa được nghe/hành pháp bậc Thánh; còn nghĩ tưởng và hoan hỷ với đối tượng."
 posts:
-  - slug: "ma200-kinh-a-le-tra-a-le-tra-kinh"
-    title: "MA200 - Kinh A-lê-tra (Trung A-hàm 200)"
+  - slug: "ma9-kinh-that-xa-that-xa-kinh"
+    title: "MA9 - Kinh Thất Xa"
   - slug: "ma10-kinh-lau-tan-lau-tan-kinh"
     title: "MA10 - Kinh Lậu Tận (Trung A-hàm 10)"
   - slug: "mn114-kinh-nen-hanh-tri-khong-nen-hanh-tri-sevitabbasevitabba"

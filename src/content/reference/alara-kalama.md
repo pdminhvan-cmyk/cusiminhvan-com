@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Alāra Kālāma", "A-la-la Già-la-ma", "阿羅羅伽羅摩"]
 summary: "Vị đạo sư đầu tiên Bồ-tát theo học sau khi xuất gia; chứng Vô sở hữu xứ và mời Bồ-tát cùng lãnh đạo hội chúng."
 posts:
+  - slug: "ma204-kinh-la-ma-la-ma-kinh"
+    title: "MA204 - Kinh La-ma (Trung A-hàm 204, tương đương MN26)"
   - slug: "khai-luan-xuat-gia-den-thanh-dao"
     title: "Từ xuất gia đến thành đạo: bài học cho người cư sĩ"
 related:

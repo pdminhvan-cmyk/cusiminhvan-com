@@ -4,8 +4,8 @@ type: nhan-vat
 aliases: ["Cấp Cô Độc", "Anāthapiṇḍika", "Sudatta", "Tu-đạt-đa"]
 summary: "Cư sĩ, đại thí chủ ở Sāvatthī, người dâng tinh xá Kỳ-đà-lâm (Jetavana); lúc lâm chung được Tôn giả Sāriputta giảng pháp không chấp thủ (MN143); bản Hán MA28 kể ông nghe mười lời “chớ sợ” rồi khỏi bệnh."
 posts:
-  - slug: "ma200-kinh-a-le-tra-a-le-tra-kinh"
-    title: "MA200 - Kinh A-lê-tra (Trung A-hàm 200)"
+  - slug: "ma9-kinh-that-xa-that-xa-kinh"
+    title: "MA9 - Kinh Thất Xa"
   - slug: "ma105-kinh-nguyen-nguyen-kinh"
     title: "MA105 - Kinh Nguyện"
   - slug: "ma99-kinh-kho-uan-kho-uan-kinh"

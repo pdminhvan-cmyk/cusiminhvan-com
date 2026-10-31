@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["Chỉ quán", "chỉ nội tâm", "nội chỉ", "quán pháp tối thượng tuệ", "samatha", "vipassanā", "cetosamatha", "adhipaññādhammavipassanā"]
 summary: "Hai phẩm chất của tâm tu tập: chỉ (samatha) là sự lắng yên của tâm bên trong, quán (vipassanā) là tuệ thấy rõ các pháp; MA109 dạy Tỳ-kheo tự xét mình đã có cái nào, rồi nương cái đã có mà cầu cái còn thiếu."
 posts:
+  - slug: "ma9-kinh-that-xa-that-xa-kinh"
+    title: "MA9 - Kinh Thất Xa"
   - slug: "ma109-kinh-tu-quan-tam-tu-quan-tam-kinh"
     title: "MA109 - Kinh Tự Quán Tâm"
 related:

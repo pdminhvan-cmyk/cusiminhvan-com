@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["vô sở hữu xứ", "ākiñcaññāyatana", "akincannayatana", "vô sở hữu"]
 summary: "Tầng thiền vô sắc thứ ba — 'không có gì cả'; MN106 nêu ba hành đạo thuận lợi đưa đến Vô sở hữu xứ."
 posts:
+  - slug: "ma204-kinh-la-ma-la-ma-kinh"
+    title: "MA204 - Kinh La-ma (Trung A-hàm 204, tương đương MN26)"
   - slug: "mn106-kinh-bat-dong-loi-ich-anenjasappaya"
     title: "MN106 — Kinh Bất Động Lợi Ích (Āneñjasappāya Sutta)"
 related:

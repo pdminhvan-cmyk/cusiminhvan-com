@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) kể dụ người thợ săn gieo **đồ mồi** không phải để nuôi nai, mà để nai tham đắm, mê loạn rồi sa lưới. **Bốn đàn nai** thử bốn cách: đàn ăn ngay bị bắt; đàn trốn hẳn vào rừng nhưng đói kiệt phải quay lại; đàn làm hang gần đồ mồi, ăn dè vẫn bị vây lưới; chỉ đàn thứ tư lập hang nơi thợ săn không tới được mới thoát. Rồi Ngài giải mã: đồ mồi là **năm dục**, thợ săn là **[Ác ma](/tra-cuu/ma-vuong/)**, đàn nai là các Sa-môn, Bà-la-môn. **Bốn hạng người tu** sa vào y hệt bốn đàn nai — kể cả hạng ép xác khổ hạnh và hạng rơi vào **mười tà kiến**. Nơi Ác ma không dò được chính là **chín bậc** [thiền định](/tra-cuu/thien-jhana/): bốn thiền, bốn xứ vô sắc, và Diệt thọ tưởng định với [lậu hoặc](/tra-cuu/lau-hoac/) đoạn tận.
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA178 — Kinh Lạp Sư](/blog/ma178-kinh-lap-su-liep-su-kinh/). Bản Hán đặt pháp thoại ở thành Vương xá, chen **bốn vô lượng tâm** (từ, bi, hỷ, xả) vào các tầng chứng đắc, và cho hạng tu thứ ba chỉ vướng **hai kiến** (hữu / vô kiến) thay vì mười tà kiến.
+
 ## Bối cảnh
 
 Một thời [Đức Phật](/tra-cuu/duc-phat/) trú tại [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), ở [Jetavana](/tra-cuu/ky-vien/) (rừng Kỳ-đà), ngôi vườn ông [Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc) dâng cúng. Ngài gọi các Tỷ-kheo và mở lời bằng một hình ảnh quen thuộc của đời sống săn bắt thời ấy: người thợ săn gieo mồi cho nai. Bản Việt của HT. [Thích Minh Châu](/tra-cuu/thich-minh-chau/) đặt tên kinh là *Kinh Bẫy mồi*; tên Pāḷi *Nivāpa* nghĩa là "đồ mồi gieo ra" — thứ cỏ ngon người thợ săn trồng sẵn để dụ thú.
@@ -266,7 +268,7 @@ Chỉ hạng thứ tư thoát, và lối thoát không nằm ở chỗ trốn xa
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** Bản tương đương là **Trung A-hàm 178** (*Lạp sư kinh* — kinh người thợ săn). Bài này **chưa đăng trên site**; phần đối chiếu từng chi tiết sẽ bổ sung khi có bản Hán.
+- **Hán tạng:** Bản tương đương đầy đủ là **[MA178 — Kinh Lạp Sư](/blog/ma178-kinh-lap-su-liep-su-kinh/)** (*Lạp sư kinh* <span class="han">獵師經</span>, Trung A-hàm 178). Khác biệt chính: bản Hán thuyết tại Vương xá (bản Pāḷi ở Sāvatthī), hạng tu thứ ba chỉ vướng **hai kiến** (hữu / vô kiến) thay cho mười tà kiến, và phần "nơi Ác ma không đến" nêu **bốn vô lượng tâm** (từ, bi, hỷ, xả) thay vì liệt kê đủ chín bậc với điệp "làm Ác ma mù mắt".
 - **English:** *Sowing* / *The Bait* (Bhikkhu Sujato) và *The Bait* (Bhikkhu Ñāṇamoli–Bodhi).
 - Danh mục song hành đầy đủ xem trang [SuttaCentral MN 25](https://suttacentral.net/mn25).
 
@@ -286,4 +288,5 @@ Chỉ hạng thứ tư thoát, và lối thoát không nằm ở chỗ trốn xa
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn25/vi/minh_chau](https://suttacentral.net/mn25/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn25/en/sujato](https://suttacentral.net/mn25/en/sujato)
 - Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 537–543: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Bài song tạng (Hán): [MA178 — Kinh Lạp Sư (Trung A-hàm 178)](/blog/ma178-kinh-lap-su-liep-su-kinh/)
 - Trang kinh: [suttacentral.net/mn25](https://suttacentral.net/mn25)

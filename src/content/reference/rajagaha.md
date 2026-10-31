@@ -3,6 +3,8 @@ term: "Rājagaha (Vương Xá)"
 type: dia-danh
 summary: "Kinh đô nước Magadha; có Trúc Lâm tịnh xá."
 posts:
+  - slug: "ma9-kinh-that-xa-that-xa-kinh"
+    title: "MA9 - Kinh Thất Xa"
   - slug: "ma100-kinh-kho-am-kho-am-kinh"
     title: "MA100 — Kinh Khổ Ấm (Trung A-hàm 100)"
   - slug: "mn58-kinh-vuong-tu-vo-uy-abhayarajakumara"

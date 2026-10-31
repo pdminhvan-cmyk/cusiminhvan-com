@@ -4,6 +4,8 @@ type: dia-danh
 aliases: ["Ưu-lâu-tần-loa", "Uất-bệ-la", "欝鞞羅"]
 summary: "Vùng thị trấn Senānigama bên sông Nerañjarā (xứ Magadha), nơi Bồ-tát tu khổ hạnh và thành đạo — nay thuộc Bodh Gaya."
 posts:
+  - slug: "ma204-kinh-la-ma-la-ma-kinh"
+    title: "MA204 - Kinh La-ma (Trung A-hàm 204, tương đương MN26)"
   - slug: "ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh"
     title: "MA93 - Kinh Thủy Tịnh Phạm Chí"
   - slug: "khai-luan-xuat-gia-den-thanh-dao"

@@ -2,6 +2,7 @@
 title: "MN27 - Tiểu Kinh Dụ Dấu Chân Voi (Cūḷahatthipadopama Sutta)"
 description: "Du sĩ Pilotika mới thấy 'dấu chân' đã quả quyết Phật là bậc Giác Ngộ. Phật đáp: dấu chân chỉ mới là dấu chân, phải theo tới cùng mới thật gặp voi."
 pubDate: 2026-10-23T09:00:00+07:00
+updatedDate: 2026-10-31T09:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn27", "dấu chân voi", "cūḷahatthipadopama", "jānussoṇi", "pilotika", "giới định tuệ", "tam minh", "lòng tin"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/), du sĩ [Pilotika](/tra-cuu/pilotika/) khoe với Bà-la-môn [Jānussoṇi](/tra-cuu/janussoni/) rằng ông đã thấy **bốn "dấu chân"** của Phật — bốn hạng người thông thái đến tranh biện rồi đều quy phục — nên kết luận ngay Phật là bậc Chánh Đẳng Giác. Jānussoṇi tìm đến thuật lại, và Phật bảo ví dụ ấy *chưa đầy đủ*. Như người thợ săn voi khôn ngoan không vội tin một dấu chân (vì voi cái cũng để dấu lớn), người có trí chỉ đặt trọn lòng tin khi tự mình đi hết đường. Đường ấy là [giới](/tra-cuu/thien-jhana/), bốn [thiền](/tra-cuu/thien-jhana/) và [ba minh](/tra-cuu/tam-minh/), tới chỗ đoạn tận [lậu hoặc](/tra-cuu/lau-hoac/). Chỉ khi ấy "dấu chân voi" mới thật đầy đủ, và Jānussoṇi xin [quy y](/tra-cuu/tam-bao/) trọn đời.
+
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA146 - Kinh Tượng Tích Dụ (Trung A-hàm 146)](/blog/ma146-kinh-tuong-tich-du-tuong-tich-du-kinh/). Bản Hán đi thẳng từ **bốn thiền** tới **lậu tận trí** (không có túc mạng minh và thiên nhãn minh như MN27), và con voi chỉ để lại **dấu chân** to dần qua ba con voi cái.
 
 ## Bối cảnh
 
@@ -305,9 +308,9 @@ Nghe xong, Bà-la-môn Jānussoṇi tán thán bằng ví dụ quen thuộc — 
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** Bài tương đương là **Trung A-hàm 146 — Tượng Tích Dụ Kinh** (<span class="han">象跡喩經</span>, MĀ 146). Trên trang này *chưa đối chiếu* chi tiết Hán–Pāḷi (bài MA146 chưa đăng); sẽ bổ túc callout "Song tạng" khi có bản Hán.
+- **Hán tạng:** Bài tương đương là [**Trung A-hàm 146 — Kinh Tượng Tích Dụ**](/blog/ma146-kinh-tuong-tich-du-tuong-tich-du-kinh/) (<span class="han">象跡喻經</span>, MĀ 146) — cặp song tạng MN27 ↔ MA146. Khác biệt chính: bản Hán chỉ nêu **bốn thiền → lậu tận trí** (không có túc mạng minh và thiên nhãn minh), con voi chỉ để lại **dấu chân to dần** (ba con voi cái: Gia-lê-nậu, Gia-la-lê, Bà-hòa-nậu), không có vết cọ xát – vết ngà – cành gãy; và "bốn dấu chân" (*cattāri padāni*) được dịch thành "bốn cú nghĩa" (hiểu *pada* = câu văn).
 - Trong Pāḷi tạng, khung "dấu chân voi" của MN27 dùng chung **lộ trình giới–định–tuệ** xuất hiện ở nhiều kinh Trường Bộ/Trung Bộ (ví dụ chuỗi giới + bốn thiền + ba minh trong các kinh Sa-môn quả); điểm riêng của MN27 là **ẩn dụ dấu chân voi** và luận đề "lòng tin chỉ viên mãn khi tự chứng".
-- Các mục đối chiếu từng chi tiết với MĀ 146 (người hỏi, thứ tự các minh, phần kết) xin ghi **chưa đối chiếu** cho tới khi mở bản Hán.
+- Bảng đối chiếu từng chi tiết Hán–Pāḷi (người hỏi, bốn cú nghĩa vs bốn dấu chân, ba con voi cái, lộ trình tuệ, phần kết) xem trong [bài MA146 — mục Đối chiếu các tạng](/blog/ma146-kinh-tuong-tich-du-tuong-tich-du-kinh/#đối-chiếu-các-tạng).
 
 ## Tra cứu trong bài
 
@@ -323,4 +326,5 @@ Nghe xong, Bà-la-môn Jānussoṇi tán thán bằng ví dụ quen thuộc — 
 - Nguyên văn Pāḷi: [MN 27 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn27/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn27/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn27/en/sujato)
+- Bài song tạng (Hán): [MA146 - Kinh Tượng Tích Dụ (Trung A-hàm 146)](/blog/ma146-kinh-tuong-tich-du-tuong-tich-du-kinh/)
 - Chú giải: Papañcasūdanī (Aṭṭhakathā Trung Bộ), bản Việt [vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 588–623.

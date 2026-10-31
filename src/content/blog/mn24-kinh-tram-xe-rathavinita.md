@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại rừng Andhavana gần [Sāvatthī](/tra-cuu/savatthi/), Tôn giả [Sāriputta](/tra-cuu/sariputta/) tìm gặp Tôn giả Puṇṇa Mantāniputta — vị được chư Tăng đồng phạm hạnh tán thán là bậc thiểu dục, tri túc ngay trước Đức Phật, và được chính Ngài ấn khả. Sāriputta hỏi dồn từng bước: sống phạm hạnh có phải **vì** giới thanh tịnh, vì tâm thanh tịnh, vì kiến thanh tịnh, và cứ thế đủ bảy pháp — Puṇṇa đều đáp "Không phải vậy". Vậy sống phạm hạnh để làm gì — **vì vô thủ trước Bát-niết-bàn**, nhưng chính từng thanh tịnh một cũng không phải là Bát-niết-bàn ấy. Puṇṇa gỡ nghịch lý bằng ví dụ **bảy trạm xe** của vua [Pasenadi](/tra-cuu/pasenadi/): bảy cỗ xe chỉ là phương tiện nối nhau, không cỗ nào là kinh thành, nhưng nhờ cả bảy mà về tới nơi. Cũng vậy, **bảy thanh tịnh** — giới, tâm, kiến, đoạn nghi, đạo phi đạo tri kiến, đạo tri kiến, tri kiến — chỉ là những chặng đưa tới [Niết-bàn](/tra-cuu/niet-ban/). Cuối kinh hai vị mới biết mình vừa đàm đạo với bậc ngang hàng, cùng tùy hỷ lời nhau.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA9 - Kinh Thất Xa (Trung A-hàm 9)](/blog/ma9-kinh-that-xa-that-xa-kinh/). Bản Hán kể **tám phẩm** (thay vì mười đức) và có thêm cảnh chư Tăng chỉ mặt Tôn giả Puṇṇa ("trắng trẻo, mũi cao như mỏ chim oanh vũ").
+
 ## Bối cảnh
 
 Một thời Đức Phật ở thành [Rājagaha](/tra-cuu/rajagaha/) (Vương Xá), tại [Veḷuvana](/tra-cuu/veluvana/) (Trúc Lâm), chỗ nuôi các con sóc (*Kalandakanivāpa*). Theo Chú giải (tr. 499), nơi này được gọi là "chỗ nuôi sóc" vì một con sóc từng kêu đánh thức một vị vua ngủ say, cứu vua khỏi con rắn hổ mang đang bò tới; nhớ ơn, vua truyền đặt thức ăn nuôi sóc trong vườn.
@@ -234,7 +236,7 @@ Như vậy, hai bậc cao đức ấy cùng nhau khéo nói, cùng nhau tùy h�
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** Trung A-hàm 9 <span class="han">七車經</span> (*Thất Xa kinh* — "Kinh Bảy Xe"), nội dung tương đương, cùng ví dụ bảy cỗ xe. Bản này **chưa đối chiếu** chi tiết trong bài (chưa đăng trên site).
+- **Hán tạng:** [MA9 - Kinh Thất Xa](/blog/ma9-kinh-that-xa-that-xa-kinh/) (Trung A-hàm 9, <span class="han">七車經</span>) — tương đương **đầy đủ**, cùng ví dụ bảy cỗ xe; bản Hán kể **tám phẩm** (thay vì mười đức), gọi #6/#7 là "đạo tích tri kiến / đạo tích đoạn trí", và dùng từ "Vô dư Niết-bàn" (<span class="han">無餘涅槃</span>) thay cho "vô thủ trước Bát-niết-bàn".
 - **Tăng Chi / Luật:** ví dụ "trạm xe" và bộ bảy thanh tịnh được nhắc lại trong truyền thống Thượng Tọa Bộ; bảy thanh tịnh là khung của *Visuddhimagga* (Thanh Tịnh Đạo) do ngài Buddhaghosa soạn.
 - **English:** *Chariots at the Ready* / *The Relay Chariots* (Bhikkhu Sujato / Bhikkhu Bodhi dịch *Rathavinīta Sutta*).
 
@@ -253,5 +255,5 @@ Như vậy, hai bậc cao đức ấy cùng nhau khéo nói, cùng nhau tùy h�
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn24/vi/minh_chau](https://suttacentral.net/mn24/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn24/en/sujato](https://suttacentral.net/mn24/en/sujato)
 - Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 498–536: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
-- Hán — Trung A-hàm 9 (*Thất Xa kinh*): [suttacentral.net/ma9/lzh/taisho](https://suttacentral.net/ma9/lzh/taisho)
+- Bài song tạng Hán: [MA9 - Kinh Thất Xa (Trung A-hàm 9)](/blog/ma9-kinh-that-xa-that-xa-kinh/) · nguyên văn [suttacentral.net/ma9/lzh/taisho](https://suttacentral.net/ma9/lzh/taisho)
 - Trang kinh: [suttacentral.net/mn24](https://suttacentral.net/mn24)

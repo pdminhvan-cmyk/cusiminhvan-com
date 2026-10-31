@@ -4,6 +4,8 @@ type: "thuat-ngu"
 aliases: ["dhātu", "dhatu", "giới", "yếu tố", "element"]
 summary: "Thành phần, yếu tố cấu thành thân tâm và thế giới; MN115 nêu sáu cách chia — 18, 6, 6, 6, 3, 2 — cộng 41 giới."
 posts:
+  - slug: "ma30-kinh-tuong-tich-du-tuong-tich-du-kinh"
+    title: "MA30 — Kinh Tượng Tích Dụ"
   - slug: "mn115-kinh-da-gioi-bahudhatuka"
     title: "MN115 - Kinh Đa Giới"
 related:

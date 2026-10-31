@@ -3,6 +3,8 @@ term: "Kiều-trần-như (Aññā Koṇḍañña)"
 type: nhan-vat
 summary: "Vị đệ tử đầu tiên chứng ngộ khi nghe Đức Phật thuyết bài pháp đầu tiên ở vườn Lộc Uyển; đứng đầu năm vị Tỷ-kheo."
 posts:
+  - slug: "ma204-kinh-la-ma-la-ma-kinh"
+    title: "MA204 - Kinh La-ma (Trung A-hàm 204, tương đương MN26)"
   - slug: "khai-luan-y-nghia-tang-doan"
     title: "Ý nghĩa của sự thành lập Tăng đoàn xưa và nay"
 related:

@@ -14,6 +14,9 @@ draft: false
 
 > **Tóm tắt nhanh:** Đây là một trong số ít bài kinh do **đệ tử** giảng chứ không phải [Đức Phật](/tra-cuu/duc-phat/): [Tôn giả Sāriputta](/tra-cuu/sariputta/) nói tại [Kỳ Viên](/tra-cuu/ky-vien/), [Sāvatthī](/tra-cuu/savatthi/). Mở đầu bằng một ảnh dụ: như mọi dấu chân đều lọt trong dấu chân voi, mọi thiện pháp đều gồm trong [Bốn Thánh đế](/tra-cuu/tu-dieu-de/). Ngài lấy riêng Khổ đế, rút về [năm thủ uẩn](/tra-cuu/ngu-uan/), rồi lấy riêng sắc uẩn mà mổ xẻ thành [bốn đại](/tra-cuu/tu-dai/): đất, nước, lửa, gió. Với mỗi đại, Ngài dạy quán "cái này không phải của tôi" ([vô ngã](/tra-cuu/vo-nga/)), và chỉ ra ngay cả đại chủng bên ngoài — biển cả, lửa thiêu kiếp — cũng [vô thường](/tra-cuu/vo-thuong/), huống gì tấm thân nhỏ nhoi này. Nửa sau bài kinh chuyển sang **sáu nội xứ**: căn, cảnh, cùng sự chú tâm hợp lại thì thức mới sinh; thấy điều đó là thấy [lý duyên khởi](/tra-cuu/duyen-khoi/) — "ai thấy duyên khởi là thấy Pháp".
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA30 - Kinh Tượng Tích Dụ](/blog/ma30-kinh-tuong-tich-du-tuong-tich-du-kinh/). Bản Hán lặp đủ khung "giữ tâm khi bị hại" cho cả bốn đại và khép bằng công thức giải thoát trọn vẹn ("sự sanh đã dứt…"), còn bản Pāḷi này rút gọn khung ở nước–lửa nhưng tả kỹ hơn cảnh biển cả dâng cao – rút cạn.
+
+
 ## Bối cảnh
 
 Khác với phần lớn kinh Trung Bộ, người thuyết ở đây không phải Đức Phật mà là [Tôn giả Sāriputta](/tra-cuu/sariputta/) (Xá-lợi-phất) — vị được Đức Phật khen là có thể "khai triển, chỉ bày, phân tích Bốn Thánh đế một cách rộng rãi". Bối cảnh là [Kỳ Viên](/tra-cuu/ky-vien/) (Jetavana) của ông [Cấp Cô Độc](/tra-cuu/anathapindika/) tại thành [Sāvatthī](/tra-cuu/savatthi/). Theo Chú giải (Papañcasūdanī, tr. 627–629), bài kinh được giảng vào lúc gần kỳ an cư mùa mưa; và vì Đức Phật ví Tôn giả Sāriputta như người con cả được vua cha giao giữ kho châu báu để phân phát dần cho các em, nên việc Ngài trình bày Bốn Thánh đế "theo thứ lớp" cũng giống người thợ đan tre khéo, chẻ cây tre tốt ra từng phần rồi mới làm thành vật dụng.
@@ -237,7 +240,7 @@ Nửa sau về sáu nội xứ nối thẳng [vô ngã](/tra-cuu/vo-nga/) với 
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** bản tương đương là **Trung A-hàm 30** (theo danh mục đối chiếu của SuttaCentral), cũng do Tôn giả Sāriputta giảng. Bài này **chưa đối chiếu từng câu** với bản Hán, và bản Hán hiện **chưa đăng** trên trang; khi có sẽ bổ sung callout song tạng.
+- **Hán tạng:** bản tương đương đầy đủ là **[MA30 - Kinh Tượng Tích Dụ](/blog/ma30-kinh-tuong-tich-du-tuong-tich-du-kinh/)** (Trung A-hàm 30, <span class="han">象跡喻經</span>), cũng do Tôn giả Sāriputta (Xá-lợi-phất) giảng tại Kỳ Viên; xem callout song tạng ở đầu bài. Hai bản khớp cốt lập luận; bản Hán lặp đủ khung "giữ tâm khi bị hại" cho cả bốn đại và đẩy phần sáu nội xứ tới tận công thức giải thoát, còn bản Pāḷi tả kỹ hơn cảnh ngoại thủy giới (biển dâng cao – rút cạn).
 - **English:** *The Longer Simile of the Elephant's Footprint* (Bhikkhu Sujato).
 - Lưu ý: đừng nhầm với **Tiểu Kinh Ví Dụ Dấu Chân Voi** (MN27, Cūḷahatthipadopama) — cùng ảnh dụ dấu chân voi nhưng khác nội dung và do Đức Phật giảng.
 
@@ -256,4 +259,5 @@ Nửa sau về sáu nội xứ nối thẳng [vô ngã](/tra-cuu/vo-nga/) với 
 - English — Bhikkhu Sujato: [suttacentral.net/mn28/en/sujato](https://suttacentral.net/mn28/en/sujato)
 - Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 624–642: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Hán — Trung A-hàm 30: [suttacentral.net/ma30/lzh/taisho](https://suttacentral.net/ma30/lzh/taisho)
+- Bài song tạng Hán: [MA30 - Kinh Tượng Tích Dụ](/blog/ma30-kinh-tuong-tich-du-tuong-tich-du-kinh/)
 - Trang kinh: [suttacentral.net/mn28](https://suttacentral.net/mn28)

@@ -4,6 +4,8 @@ type: "nhan-vat"
 aliases: ["Janussoni", "Jāṇussoṇi", "Jānussoṇi brāhmaṇa"]
 summary: "Bà-la-môn giàu có ở Sāvatthī; theo Chú giải, 'Jānussoni' là tên gọi theo chức quan tế tự (purohita) do vua ban. Trong MN4, ông hỏi Đức Phật về đời sống độc cư trong rừng."
 posts:
+  - slug: "ma146-kinh-tuong-tich-du-tuong-tich-du-kinh"
+    title: "MA146 — Kinh Tượng Tích Dụ (Trung A-hàm 146, tương đương MN27)"
   - slug: "mn4-kinh-so-hai-khiep-dam-bhayabherava"
     title: "MN4 - Kinh Sợ Hãi và Khiếp Đảm"
 related:

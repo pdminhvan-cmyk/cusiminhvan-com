@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) nhận lời [Ānanda](/tra-cuu/ananda/) đến tịnh thất Bà-la-môn Rammaka và nói với các Tỷ-kheo về **hai loại tầm cầu**: *phi Thánh cầu* (tự mình bị sanh, già, bệnh, chết, sầu, ô nhiễm mà lại đi tìm chính những thứ bị như vậy) và *Thánh cầu* (biết rõ nguy hại của chúng nên tìm cái vô sanh, vô thượng an ổn, [Niết-bàn](/tra-cuu/niet-ban/)). Rồi Ngài kể lại **chính cuộc đời mình** như một mẫu Thánh cầu: thuở trẻ rời nhà xuất gia, học tới **Vô sở hữu xứ** với [Āḷāra Kālāma](/tra-cuu/alara-kalama/) và **Phi tưởng phi phi tưởng xứ** với [Uddaka Rāmaputta](/tra-cuu/uddaka-ramaputta/) nhưng thấy chưa tới Niết-bàn nên bỏ đi; tự tinh tấn tại [Uruvelā](/tra-cuu/uruvela/) và chứng ngộ. Pháp quá sâu khiến Ngài **do dự thuyết giảng**, cho tới khi Phạm thiên Sahampati thỉnh cầu. Ngài quyết định dạy **nhóm năm Tỷ-kheo** ở Lộc Uyển, gặp tà mạng Upaka trên đường, rồi thuyết phục được năm vị. Bài kinh khép lại bằng **năm dục** với ba hình ảnh con nai và **chín bậc thiền chứng** đưa hành giả vượt khỏi tầm mắt Ác ma.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA204 - Kinh La-ma (Trung A-hàm 204)](/blog/ma204-kinh-la-ma-la-ma-kinh/). Bản Hán lược cảnh Phạm thiên Sahampati thỉnh pháp và ví dụ hoa sen, nhưng ghi rõ tuổi xuất gia (hai mươi chín) và phần cuối chỉ dừng ở Tứ thiền thay vì đủ chín bậc thiền chứng.
+
 ## Bối cảnh
 
 Kinh này có tên Pāḷi là *Pāsarāsisutta* — "Kinh Đống Bẫy", lấy từ hình ảnh con nai nằm sập trên đống bẫy ở cuối kinh — nhưng quen thuộc hơn với tên **Ariyapariyesanā**, "Thánh cầu". Dòng kết ghi *"Pāsarāsisuttaṁ niṭṭhitaṁ chaṭṭhaṁ"*, bài thứ sáu của phẩm Ví Dụ (Opammavagga) — phẩm thứ ba của nhóm năm mươi kinh đầu (Mūlapaṇṇāsa) Trung Bộ. Điều khiến kinh này đặc biệt: đây là một trong số rất ít bài **chính Đức Phật tự thuật lại con đường từ lúc rời nhà cho đến khi chuyển Pháp luân**, bằng ngôi thứ nhất.
@@ -365,7 +367,7 @@ Vượt Phi tưởng phi phi tưởng xứ; **"sau khi thấy bằng trí tuệ,
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN26 có các bản song song chính trong Hán tạng: **MA204** (<span class="han">羅摩經</span>, *La-ma kinh*, Trung A-hàm 204) và một phần **MA101** (<span class="han">增上心經</span>), cùng nhiều mảnh trong Luật tạng (câu chuyện chuyển Pháp luân và thành đạo cũng được kể trong Mahāvagga của Luật tạng Pāḷi). Trang này **chưa đối chiếu** chi tiết với các bản Hán ấy (cả hai hiện chưa có bài trên site); phần so sánh dưới đây chỉ nêu những điểm đã rõ từ chính bản Pāḷi và sẽ bổ sung khi dựng bài Hán tương đương.
+Theo danh mục tương đương của SuttaCentral, bản song song **đầy đủ** của MN26 trong Hán tạng là **[MA204](/blog/ma204-kinh-la-ma-la-ma-kinh/)** (<span class="han">羅摩經</span>, *La-ma kinh*, Trung A-hàm 204) — nay đã có bài trên site và được **đối chiếu từng đoạn** (bảng Pāḷi–Hán chi tiết xem trong bài MA204). Ngoài ra còn một phần **[MA101](/blog/ma101-kinh-tang-thuong-tam-tang-thuong-tam-kinh/)** (<span class="han">增上心經</span>) và nhiều mảnh trong Luật tạng (câu chuyện chuyển Pháp luân và thành đạo cũng được kể trong Mahāvagga của Luật tạng Pāḷi). Khác biệt lớn nhất của MA204: lược cảnh Phạm thiên Sahampati thỉnh pháp và ví dụ hoa sen, ghi rõ tuổi xuất gia (hai mươi chín) và kết chỉ tới Tứ thiền; phần so sánh dưới đây nêu những điểm đã rõ từ chính bản Pāḷi.
 
 | Điểm | MN26 (Pāḷi) |
 |---|---|
@@ -393,5 +395,7 @@ Lưu ý: bản Pāḷi MN26 **không** kể chi tiết sáu năm khổ hạnh ha
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn26/vi/minh_chau](https://suttacentral.net/mn26/vi/minh_chau)
 - English — Bhikkhu Sujato, *The Noble Search*: [suttacentral.net/mn26/en/sujato](https://suttacentral.net/mn26/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn26](https://suttacentral.net/mn26) (API parallels, tra ngày 23/10/2026)
-- Hán tạng tương đương (chưa đối chiếu): Trung A-hàm 204 — [suttacentral.net/ma204/lzh/taisho](https://suttacentral.net/ma204/lzh/taisho); Trung A-hàm 101 — [suttacentral.net/ma101/lzh/taisho](https://suttacentral.net/ma101/lzh/taisho)
+- Hán tạng tương đương (song tạng đầy đủ): [MA204 - Kinh La-ma](/blog/ma204-kinh-la-ma-la-ma-kinh/) · nguyên văn [suttacentral.net/ma204/lzh/taisho](https://suttacentral.net/ma204/lzh/taisho); tương đương một phần Trung A-hàm 101 — [suttacentral.net/ma101/lzh/taisho](https://suttacentral.net/ma101/lzh/taisho)
 - Chú giải (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài này **không** trích nội dung Chú giải; kho Chú giải của site mới có MN1–50)
+iaitrungbokinh.pdf) (bài này **không** trích nội dung Chú giải; kho Chú giải của site mới có MN1–50)
+)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài này **không** trích nội dung Chú giải; kho Chú giải của site mới có MN1–50)

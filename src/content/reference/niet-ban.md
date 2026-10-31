@@ -3,8 +3,8 @@ term: "Niết-bàn (nibbāna)"
 type: thuat-ngu
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
-  - slug: "ma101-kinh-tang-thuong-tam-tang-thuong-tam-kinh"
-    title: "MA101 — Kinh Tăng Thượng Tâm (Trung A-hàm 101, tương đương MN20)"
+  - slug: "ma9-kinh-that-xa-that-xa-kinh"
+    title: "MA9 - Kinh Thất Xa"
   - slug: "ma91-kinh-chu-na-van-kien-chu-na-van-kien-kinh"
     title: "MA91 - Kinh Chu-na Vấn Kiến (Trung A-hàm 91)"
   - slug: "mn114-kinh-nen-hanh-tri-khong-nen-hanh-tri-sevitabbasevitabba"

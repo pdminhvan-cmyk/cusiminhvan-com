@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Aciravata", "Tân Học Sa-môn", "samaṇuddesa", "阿夷那和提"]
 summary: "Một vị sa-di (samaṇuddesa — 'tân học Sa-môn', người mới tập sự) sống trong một am thất ở Trúc Lâm. Trong MN125, ngài giảng pháp cho vương tử Jayasena, bị bác bỏ, rồi trình lại Thế Tôn và được nghe ẩn dụ điều phục vương tượng."
 posts:
+  - slug: "ma204-kinh-la-ma-la-ma-kinh"
+    title: "MA204 - Kinh La-ma (Trung A-hàm 204, tương đương MN26)"
   - slug: "mn125-kinh-dieu-ngu-dia-dantabhumi"
     title: "MN125 - Kinh Điều Ngự Địa"
 related:

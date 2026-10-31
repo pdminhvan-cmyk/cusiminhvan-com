@@ -4,6 +4,8 @@ type: "nhan-vat"
 aliases: ["Pilotika", "Pilotika paribbājaka", "Vacchāyana"]
 summary: "Du sĩ ngoại đạo, biệt danh Vacchāyana; trong MN27 ông kể cho Bà-la-môn Jānussoṇi về 'bốn dấu chân' khiến ông đặt lòng tin nơi Đức Phật."
 posts:
+  - slug: "ma146-kinh-tuong-tich-du-tuong-tich-du-kinh"
+    title: "MA146 — Kinh Tượng Tích Dụ (Trung A-hàm 146, tương đương MN27)"
   - slug: "mn27-tieu-kinh-du-dau-chan-voi-culahatthipadopama"
     title: "MN27 - Tiểu Kinh Dụ Dấu Chân Voi"
 related:

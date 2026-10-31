@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Uddaka Ramaputta", "Uất-đầu-lam-phất", "Uất-đà-la La-ma-tử", "欝陀羅羅摩子"]
 summary: "Vị đạo sư thứ hai của Bồ-tát; dạy pháp Phi tưởng phi phi tưởng xứ mà cha ông là Rāma đã chứng."
 posts:
+  - slug: "ma204-kinh-la-ma-la-ma-kinh"
+    title: "MA204 - Kinh La-ma (Trung A-hàm 204, tương đương MN26)"
   - slug: "khai-luan-xuat-gia-den-thanh-dao"
     title: "Từ xuất gia đến thành đạo: bài học cho người cư sĩ"
 related:
