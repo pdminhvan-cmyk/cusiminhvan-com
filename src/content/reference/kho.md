@@ -3,6 +3,8 @@ term: "Khổ (dukkha)"
 type: thuat-ngu
 summary: "Sự bất toại nguyện, khổ đau vốn có trong đời sống do tham ái và bám chấp."
 posts:
+  - slug: "ma200-kinh-a-le-tra-a-le-tra-kinh"
+    title: "MA200 - Kinh A-lê-tra (Trung A-hàm 200)"
   - slug: "ma100-kinh-kho-am-kho-am-kinh"
     title: "MA100 — Kinh Khổ Ấm (Trung A-hàm 100)"
   - slug: "khai-luan-doi-la-kho"

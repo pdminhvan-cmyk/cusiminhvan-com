@@ -3,6 +3,8 @@ term: "Tỳ-kheo Ariṭṭha"
 type: nhan-vat
 summary: "Tỳ-kheo xưa làm nghề bẫy chim ưng, ôm ác tà kiến rằng các dục không thật sự chướng ngại — nhân vật khởi chuyện của MN22 Kinh Ví Dụ Con Rắn."
 posts:
+  - slug: "ma200-kinh-a-le-tra-a-le-tra-kinh"
+    title: "MA200 - Kinh A-lê-tra (Trung A-hàm 200)"
   - slug: "mn22-kinh-vi-du-con-ran-alagaddupama"
     title: "MN22 - Kinh Ví Dụ Con Rắn"
 related:

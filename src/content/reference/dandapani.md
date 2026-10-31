@@ -6,6 +6,8 @@ summary: "Một người dòng họ Thích ở Kapilavatthu, có biệt danh 'G�
 posts:
   - slug: "mn18-kinh-mat-hoan-madhupindika"
     title: "MN18 — Kinh Mật Hoàn"
+  - slug: "ma115-kinh-mat-hoan-du-mat-hoan-du-kinh"
+    title: "MA115 — Kinh Mật Hoàn Dụ"
 related:
   - label: "MN18 — Bhikkhu Sujato"
     url: "https://suttacentral.net/mn18/en/sujato"

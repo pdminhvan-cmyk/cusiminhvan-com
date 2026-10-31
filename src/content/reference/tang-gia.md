@@ -3,6 +3,8 @@ term: "Tăng-già (Saṅgha) — Tăng đoàn"
 type: thuat-ngu
 summary: "Đoàn thể đệ tử xuất gia của Đức Phật, ngôi thứ ba trong Tam bảo; bản chất là thanh tịnh và hòa hợp."
 posts:
+  - slug: "ma200-kinh-a-le-tra-a-le-tra-kinh"
+    title: "MA200 - Kinh A-lê-tra (Trung A-hàm 200)"
   - slug: "ma105-kinh-nguyen-nguyen-kinh"
     title: "MA105 - Kinh Nguyện"
   - slug: "mn115-kinh-da-gioi-bahudhatuka"

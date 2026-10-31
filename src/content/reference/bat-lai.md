@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["Bất lai", "A-na-hàm", "anāgāmī", "Bất hoàn", "Bất hoàn"]
 summary: "Bậc Thánh thứ ba trong bốn quả: người đã đoạn năm hạ phần kiết sử, không còn trở lại cõi dục, hóa sinh ở cõi trên và nhập Niết-bàn tại đó. Hán phiên âm A-na-hàm."
 posts:
+  - slug: "ma200-kinh-a-le-tra-a-le-tra-kinh"
+    title: "MA200 - Kinh A-lê-tra (Trung A-hàm 200)"
   - slug: "ma103-kinh-su-tu-hong-su-tu-hong-kinh"
     title: "MA103 — Kinh Sư Tử Hống"
   - slug: "mn34-tieu-kinh-nguoi-chan-bo-culagopalaka"

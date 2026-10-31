@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Kỳ Viên](/tra-cuu/ky-vien/) ở [Sāvatthī](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) dạy các Tỷ-kheo tu **tăng thượng tâm** năm cách để trừ *ác bất thiện tầm* liên hệ đến dục, sân, si. Năm cách đi theo thứ tự, cách trước chưa dứt thì chuyển sang cách sau: (1) tác ý một tướng khác liên hệ thiện; (2) quán sát sự nguy hiểm của các tầm; (3) không ức niệm, không tác ý; (4) tác ý hành tướng và sự an trú của các tầm; (5) nghiến răng, lấy tâm chế ngự tâm. Mỗi cách kèm một ảnh dụ — từ cái nêm thợ mộc, xác chết quàng cổ, người nhắm mắt, người đổi dáng đi, đến người lực sĩ khuất phục kẻ yếu. Ai làm chủ được cả năm cách thì được gọi là "đã an trú trong đạo tầm pháp môn": muốn nghĩ tầm nào thì nghĩ, không muốn thì thôi, đoạn [khát ái](/tra-cuu/lau-hoac/), chinh phục [kiêu mạn](/tra-cuu/kieu-man/), chấm dứt khổ đau.
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA101 - Kinh Tăng Thượng Tâm (Trung A-hàm 101)](/blog/ma101-kinh-tang-thuong-tam-tang-thuong-tam-kinh/). Bản Hán dùng ảnh dụ thợ mộc đẽo cây cho thẳng (thay cái nêm của Pāḷi), thêm một lời hỏi–đáp ở cách thứ ba, và kết ở chỗ "làm chủ dòng suy niệm" chứ không nối sang đoạn đoạn khát ái, chấm dứt khổ.
+
 ## Bối cảnh
 
 Kinh được giảng tại [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), trong [Jetavana](/tra-cuu/ky-vien/) (Kỳ-đà Lâm) — khu vườn ông [Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc) cúng dường. Khác với nhiều bài kinh khởi từ một câu hỏi của người ngoài, ở đây [Đức Phật](/tra-cuu/duc-phat/) chủ động gọi các Tỷ-kheo và nêu ngay đề tài: vị tu **tăng thượng tâm** (*adhicitta*) cần thường tác ý **năm tướng** (*pañca nimittāni*). Theo Chú giải (tr. 434), *adhicitta* là tâm cao hơn tâm thường — tâm đi với mười thiện nghiệp đạo và tâm trong tám thiền chứng lấy tuệ quán làm nền; "năm tướng" là năm cách đối trị để dùng "vào thời điểm phù hợp", tức khi phiền não thật sự dấy lên trong lúc hành thiền.
@@ -131,7 +133,7 @@ Hai điểm dễ bị hiểu lệch. Thứ nhất, cách thứ nhất **không p
 
 ## Đối chiếu các tạng
 
-- **Hán tạng (tương đương):** Bài này tương đương **Trung A-hàm 101 — Kinh Tăng Thượng Tâm** (<span class="han">增上心</span>; tên khớp với chủ đề *adhicitta*, "tăng thượng tâm", ở §2). Bản Hán **chưa mở trong kho** nên nội dung chưa đối chiếu từng câu ở đây; khi có bản MA101 trên site sẽ bổ sung callout song tạng.
+- **Hán tạng (tương đương đầy đủ):** Bài này tương đương **Trung A-hàm 101 — Kinh Tăng Thượng Tâm** (<span class="han">增上心</span>; tên khớp với chủ đề *adhicitta*, "tăng thượng tâm", ở §2) — nay đã có trên site: [MA101 - Kinh Tăng Thượng Tâm](/blog/ma101-kinh-tang-thuong-tam-tang-thuong-tam-kinh/). Năm cách đối trị trùng khớp theo đúng thứ tự; khác nhau chủ yếu ở ảnh dụ cách 1 (bản Hán dùng thợ mộc đẽo cây cho thẳng, thay cái nêm), bản Hán có thêm một lời hỏi–đáp ở cách 3 và kết ở chỗ "làm chủ dòng suy niệm" chứ không nối sang đoạn đoạn khát ái, chấm dứt khổ (xem đối chiếu chi tiết trong bài MA101).
 - **Nghiên cứu đối chiếu:** Theo *A Comparative Study of the Majjhima-nikāya* của Bhikkhu Anālayo, bản tương đương là **MA 101**, và hai bản thống nhất đặt bối cảnh tại [Jetavana](/tra-cuu/ky-vien/) ở [Sāvatthī](/tra-cuu/savatthi/); Anālayo nhận xét nhan đề Hán ("tăng thượng tâm") hợp với nội dung — năm cách dừng *tầm* (vitakka) — hơn nhan đề Pāḷi.
 - **English:** Bhikkhu Sujato dịch nhan đề thoáng là *"How to Stop Thinking"* — nhấn vào công năng thực hành của bài kinh.
 
@@ -151,4 +153,5 @@ Hai điểm dễ bị hiểu lệch. Thứ nhất, cách thứ nhất **không p
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn20/vi/minh_chau](https://suttacentral.net/mn20/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn20/en/sujato](https://suttacentral.net/mn20/en/sujato)
 - Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 433–440: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Bản Hán tương đương: [MA101 - Kinh Tăng Thượng Tâm](/blog/ma101-kinh-tang-thuong-tam-tang-thuong-tam-kinh/) · [suttacentral.net/ma101](https://suttacentral.net/ma101)
 - Trang kinh: [suttacentral.net/mn20](https://suttacentral.net/mn20)

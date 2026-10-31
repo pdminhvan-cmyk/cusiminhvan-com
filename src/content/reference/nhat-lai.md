@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["Nhất lai", "Tư-đà-hàm", "sakadāgāmī", "Nhất hoàn"]
 summary: "Bậc Thánh thứ hai trong bốn quả: người chỉ còn trở lại cõi dục một lần nữa rồi chấm dứt khổ. Hán phiên âm Tư-đà-hàm, dịch nghĩa Nhất lai."
 posts:
+  - slug: "ma200-kinh-a-le-tra-a-le-tra-kinh"
+    title: "MA200 - Kinh A-lê-tra (Trung A-hàm 200)"
   - slug: "ma103-kinh-su-tu-hong-su-tu-hong-kinh"
     title: "MA103 — Kinh Sư Tử Hống"
   - slug: "mn34-tieu-kinh-nguoi-chan-bo-culagopalaka"

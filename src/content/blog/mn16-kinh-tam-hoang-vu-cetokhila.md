@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), [Đức Phật](/tra-cuu/duc-phat/) dạy các Tỷ-kheo một quy luật đơn giản: còn mang **năm tâm hoang vu** (*cetokhila* — những chỗ "chai cứng, hoang hoá" của tâm) và còn bị trói bởi **năm tâm triền phược** (*cetasovinibandha* — năm sợi dây buộc tâm) thì "không thể lớn mạnh, trưởng thành, hưng thịnh trong Pháp và Luật này". Năm tâm hoang vu là nghi ngờ bậc Đạo Sư, nghi Pháp, nghi [Tăng](/tra-cuu/tang-gia/), nghi học pháp, và phẫn nộ với người đồng tu. Năm tâm triền phược là còn tham với dục, với thân, với sắc, ham ăn ngủ, và tu chỉ để mong sinh lên cõi trời. Nhổ sạch mười chướng ấy rồi tu bốn như ý túc (*iddhipāda*) cộng với nỗ lực — **mười lăm yếu tố** — thì có khả năng giác ngộ, đạt [Niết-bàn](/tra-cuu/niet-ban/), vô thượng an ổn khỏi các ách phược. Phật ví người ấy như gà mái ấp trứng đủ ngày: khỏi cần mong, gà con cũng tự mổ vỏ chui ra an toàn.
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA206 - Kinh Tâm Uế (Trung A-hàm 206)](/blog/ma206-kinh-tam-ue-tam-ue-kinh/). Khác lớn nhất: năm *tâm triền phược* bản Pāḷi (dục, thân, sắc, ăn–ngủ, mong sinh thiên) gần như không trùng năm *tâm phược* bản Hán (thân, dục, thuyết, tụ hội, thăng tiến) — chỉ chung hai mục thân và dục.
+
 ## Bối cảnh
 
 Kinh này không có câu chuyện dẫn nhập, không có người thứ ba đến hỏi. Thế Tôn đang trú tại rừng Kỳ-đà (Jetavana), trong tinh xá ông [Cấp Cô Độc](/tra-cuu/anathapindika/) (Anāthapiṇḍika) ở thành Xá-vệ, chủ động gọi chúng Tỷ-kheo lại và thuyết một bài pháp ngắn, hoàn toàn theo lối liệt kê — đúng dạng những bài kinh "cương yếu" dễ học thuộc.
@@ -234,10 +236,10 @@ Dòng kết của bản Pāḷi ghi: *Cetokhilasuttaṁ niṭṭhitaṁ chaṭ�
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, bản **Hán tạng** song song của MN16 là **MA206 — Kinh Tâm Uế** (<span class="han">心穢經</span>, Trung A-hàm 206); ngoài ra còn một số kinh lẻ và mảnh Phạn văn. Trên site hiện **chưa đăng** bản Hán MA206, nên bài này **chưa đối chiếu** chi tiết hai tạng; phần dưới chỉ nêu nhận xét sơ bộ dựa trên chánh văn Pāḷi và sẽ bổ sung khi bản Hán được dựng.
+Theo danh mục tương đương của SuttaCentral, bản **Hán tạng** song song của MN16 là **MA206 — Kinh Tâm Uế** (<span class="han">心穢經</span>, Trung A-hàm 206); ngoài ra còn một số kinh lẻ và mảnh Phạn văn. Bản Hán MA206 nay **đã đăng** trên site — xem [MA206 - Kinh Tâm Uế](/blog/ma206-kinh-tam-ue-tam-ue-kinh/) (liên kết song tạng hai chiều); phần dưới nêu nhận xét đối chiếu giữa hai chánh văn.
 
 - **Cùng khung giáo lý:** cả truyền thống đều giữ cấu trúc "năm tâm hoang vu + năm tâm triền phược + bốn như ý túc + nỗ lực = mười lăm yếu tố", và ảnh dụ gà mái ấp trứng ở phần kết.
-- **Điểm cần kiểm khi có bản Hán:** thứ tự năm triền phược, cách dịch sáu chữ của tham ái (*avītarāga…*), và chi tiết "tám – mười – mười hai trứng" trong ảnh dụ.
+- **Khác biệt chính so với bản Hán MA206:** năm tâm triền phược là hai danh sách gần như khác hẳn (Pāḷi: dục, thân, sắc, ăn–ngủ, mong sinh thiên; Hán: thân, dục, thuyết, tụ hội, thăng tiến — chỉ chung thân và dục); năm tâm hoang vu của Pāḷi có "Tăng (Saṅgha)" và "học pháp", còn bản Hán tách thành "giới" và "giáo", không nêu Tăng; yếu tố thứ năm sau bốn như ý túc là *nỗ lực* (Pāḷi) so với *kham nhiệm* (Hán); ảnh dụ gà là "tám–mười–mười hai trứng" (Pāḷi) so với "mười hoặc mười hai trứng" (Hán). Chi tiết xem bài MA206.
 
 Bản Chú giải Pāḷi (Papañcasūdanī) đã có trong kho của site (phần MN1–50), được dùng ở bài này cho từ nguyên và phần Giải thích; các trang dẫn (411–415) ghi theo bản Việt *Chú Giải Trung Bộ Kinh* (vietheravada.net).
 
@@ -257,4 +259,5 @@ Bản Chú giải Pāḷi (Papañcasūdanī) đã có trong kho của site (ph�
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn16/vi/minh_chau](https://suttacentral.net/mn16/vi/minh_chau)
 - English — Bhikkhu Sujato, *Hard-heartedness*: [suttacentral.net/mn16/en/sujato](https://suttacentral.net/mn16/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn16](https://suttacentral.net/mn16) (API parallels, tra ngày 23/10/2026)
+- Bài song tạng trên site: [MA206 - Kinh Tâm Uế (Trung A-hàm 206)](/blog/ma206-kinh-tam-ue-tam-ue-kinh/)
 - Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī) — [vietheravada.net (chugiaitrungbokinh.pdf)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 411–415.

@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Kapilavatthu](/tra-cuu/kapilavatthu/), một người dòng họ Thích tên [Daṇḍapāṇi](/tra-cuu/dandapani/) (Gậy cầm tay) hỏi xẵng [Đức Phật](/tra-cuu/duc-phat/): "Sa-môn có quan điểm gì, giảng thuyết gì?" Thế Tôn đáp bằng một câu khó: Ngài không tranh luận với một ai ở đời, và các tưởng không còn ám ảnh bậc đã ly dục — nghe xong, người kia lắc đầu bỏ đi. Chiều, Thế Tôn thuật lại cho chúng Tỷ-kheo và nói **một lời dạy vắn tắt** về [hý luận](/tra-cuu/hy-luan-papanca/) (papañca) rồi lui vào tịnh xá, không giải nghĩa. Chúng Tăng tìm đến [Tôn giả Mahākaccāna](/tra-cuu/mahakaccana/) xin giảng rộng. Ngài lần ra cả một chuỗi: từ căn–cảnh–thức sinh **xúc**, rồi **thọ → tưởng → suy tầm → hý luận**, để cuối cùng "hý luận vọng tưởng ám ảnh một người"; và chỉ khi có đủ **sáu căn** thì các pháp ấy mới thi thiết được, không căn thì không. Thế Tôn ấn khả lời giải ấy. Cuối kinh, [Ānanda](/tra-cuu/ananda/) ví pháp môn này như chiếc bánh mật, mỗi miếng nếm đều ngọt, nên kinh mang tên "Mật hoàn".
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA115 - Kinh Mật Hoàn Dụ (Trung A-hàm 115)](/blog/ma115-kinh-mat-hoan-du-mat-hoan-du-kinh/). Bản Hán chèn thêm một mắt xích "niệm" (<span class="han">念</span>) trong chuỗi tâm và diễn chỗ chấm dứt bằng cụm "tận cùng biên tế khổ" (<span class="han">是說苦邊</span>) thay cho "đoạn tận bảy tùy miên không còn dư tàn" của bản Pāḷi.
+
 ## Bối cảnh
 
 Kinh mở ra ở [Kapilavatthu](/tra-cuu/kapilavatthu/), quê hương dòng họ Thích-ca, nơi Thế Tôn đang trú tại vườn Nigrodha (Nigrodhārāma — "vườn cây bàng"). Sau buổi khất thực, Ngài vào rừng Đại Lâm (*Mahāvana*) nghỉ trưa, ngồi dưới gốc một cây beluvalaṭṭhika (cây táo rừng còn non). Chính ở chỗ vắng ấy, một người họ Thích tìm tới.
@@ -154,7 +156,7 @@ Nghe Thế Tôn khen Tôn giả Mahākaccāna, Tôn giả [Ānanda](/tra-cuu/ana
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN18 có bản song song trong Hán tạng là **MA115 — Kinh Mật Hoàn Dụ** (<span class="han">蜜丸喻經</span>, Trung A-hàm 115, Tuệ Sỹ dịch). Bài này chỉ đối chiếu với MA115 (bản đã có trong kho corpus; **chưa đăng trên site**); các bản khác (nếu có trong danh mục SuttaCentral) **chưa đối chiếu**.
+Theo danh mục tương đương của SuttaCentral, MN18 có bản song song trong Hán tạng là **MA115 — Kinh Mật Hoàn Dụ** (<span class="han">蜜丸喻經</span>, Trung A-hàm 115, Tuệ Sỹ dịch). Bài này chỉ đối chiếu với MA115 (đã đăng trên trang này: [MA115 - Kinh Mật Hoàn Dụ](/blog/ma115-kinh-mat-hoan-du-mat-hoan-du-kinh/)); các bản khác (nếu có trong danh mục SuttaCentral) **chưa đối chiếu**.
 
 Phần **giáo lý cốt lõi** — chuỗi từ căn–cảnh–thức qua xúc đến hý luận/phân biệt, hai vế "có duyên thì thi thiết được / không duyên thì không", và ảnh dụ bánh mật đặt tên kinh — **trùng khớp** giữa hai bản. Khác nhau chủ yếu ở cách diễn đạt và vài chi tiết tự sự:
 
@@ -187,5 +189,5 @@ Hai điểm đáng chú ý trong bản Hán: ở các mắt xích sau "tư" (<sp
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn18/vi/minh_chau](https://suttacentral.net/mn18/vi/minh_chau)
 - English — Bhikkhu Sujato, *The Honey-Cake*: [suttacentral.net/mn18/en/sujato](https://suttacentral.net/mn18/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn18](https://suttacentral.net/mn18)
-- Hán tạng tương đương — Trung A-hàm 115 (Tuệ Sỹ dịch): [suttacentral.net/ma115/vi/tue_sy](https://suttacentral.net/ma115/vi/tue_sy)
+- Hán tạng tương đương — Trung A-hàm 115 (Tuệ Sỹ dịch): [suttacentral.net/ma115/vi/tue_sy](https://suttacentral.net/ma115/vi/tue_sy) · bài trên trang này: [MA115 - Kinh Mật Hoàn Dụ](/blog/ma115-kinh-mat-hoan-du-mat-hoan-du-kinh/)
 - Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 418–424 (bài có dẫn một số điểm từ Chú giải, ghi rõ "theo Chú giải" + số trang).

@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), [Tỳ-kheo](/tra-cuu/tang-gia/) [Ariṭṭha](/tra-cuu/arittha/) — xưa làm nghề bẫy chim ưng — ôm một ác tà kiến: thọ dụng những pháp [Đức Phật](/tra-cuu/duc-phat/) gọi là "chướng ngại" thật ra chẳng chướng ngại gì. Chúng Tăng cật vấn không được, bạch Phật. Thế Tôn gọi Ariṭṭha là "kẻ ngu si", nhắc lại **mười ảnh dụ về các dục** (khúc xương, miếng thịt… đầu rắn) và khẳng định không thể thọ dục mà ngoài dục tưởng, dục tầm. Rồi Ngài dạy hai ví dụ trứ danh: **con rắn nước** — học pháp mà nắm sai thì như bắt rắn ở đuôi, bị cắn chết; **chiếc bè** — pháp là để vượt qua, không phải để vác theo, nên "chánh pháp còn phải bỏ, huống nữa phi pháp". Phần sau Ngài mổ xẻ **sáu kiến xứ**, bốn trường hợp lo âu về cái "không thực có", quán [năm uẩn](/tra-cuu/ngu-uan/) là [vô thường](/tra-cuu/vo-thuong/) – khổ – [vô ngã](/tra-cuu/vo-nga/), mô tả bậc [A-la-hán](/tra-cuu/a-la-han/) qua **năm tên gọi**, bác lời vu Ngài chủ trương đoạn diệt, và khép lại bằng **sáu hạng** hành giả trong "pháp khéo giảng".
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA200 - Kinh A-lê-tra (Trung A-hàm 200)](/blog/ma200-kinh-a-le-tra-a-le-tra-kinh/). Bản Hán kể **tám** ảnh dụ về dục (bản Pāḷi có mười) và đặt **năm tên** bậc giải thoát theo hình ảnh thành hào (băng hào, vượt hào, phá thành, không cửa, gương Thánh trí tuệ) thay cho "năm tên gọi" của bản Pāḷi.
+
 ## Bối cảnh
 
 Kinh xảy ra tại [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), vườn ông [Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc) — nơi Thế Tôn an cư rất nhiều mùa mưa. Nhân vật khởi chuyện là [Tỳ-kheo Ariṭṭha](/tra-cuu/arittha/), người được kinh gọi kèm một lai lịch ít thấy: *gaddhabādhipubba* — "xưa làm nghề bẫy (giết) chim ưng". Theo [Chú giải](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (Papañcasūdanī, tr. 450), ông là con nhà làm nghề săn kền kền; là bậc đa văn, pháp sư, nhưng kém về Luật nên hiểu lệch.
@@ -448,13 +450,13 @@ Thế Tôn thuyết giảng như vậy. Các Tỷ-kheo hoan hỷ, tín thọ l�
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của [SuttaCentral](https://suttacentral.net/mn22), MN22 có bản song song trong Hán tạng là **Trung A-hàm 200** (<span class="han">阿梨吒經</span>, *Kinh A-lê-tra*), cùng một số mảnh Sanskrit và trích dẫn trong luận. Bản Hán MA200 đã có trong kho tư liệu của trang nhưng **chưa đăng thành bài**, nên ở đây chỉ nêu khác biệt lớn, **chưa đối chiếu** từng câu:
+Theo danh mục tương đương của [SuttaCentral](https://suttacentral.net/mn22), MN22 có bản song song trong Hán tạng là **Trung A-hàm 200** (<span class="han">阿梨吒經</span>, *Kinh A-lê-tra*), cùng một số mảnh Sanskrit và trích dẫn trong luận. Bản Hán [MA200 - Kinh A-lê-tra](/blog/ma200-kinh-a-le-tra-a-le-tra-kinh/) nay **đã được dựng thành bài** trên trang (có bảng đối chiếu từng điểm Pāḷi–Hán ở đó); dưới đây nêu các khác biệt lớn:
 
 - Tên nhân vật: Pāḷi *Ariṭṭha* (xưa bẫy chim ưng) ↔ Hán <span class="han">阿梨吒</span> A-lê-tra (xưa làm nghề <span class="han">伽陀婆梨</span>, người điều phục chim ưng).
 - Hai ví dụ con rắn và chiếc bè đều có trong cả hai bản; MA200 đặt ví dụ con rắn và cách phân biệt pháp học/phi pháp học tương tự.
 - Phần phân tích sáu kiến xứ, năm uẩn vô ngã, và bác lời vu "đoạn diệt" là trục chung của hai bản.
 
-Khi nào bản MA200 được dựng thành bài, mục này sẽ bổ sung bảng đối chiếu từng đoạn và gắn callout song tạng.
+Bảng đối chiếu chi tiết từng điểm (tên kinh, số ảnh dụ, cách sắp bốn trường hợp sợ hãi, năm tên bậc giải thoát, số hạng hành giả…) xem tại bài [MA200 - Kinh A-lê-tra](/blog/ma200-kinh-a-le-tra-a-le-tra-kinh/).
 
 ## Tra cứu trong bài
 
@@ -473,5 +475,5 @@ Khi nào bản MA200 được dựng thành bài, mục này sẽ bổ sung bả
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [SuttaCentral](https://suttacentral.net/mn22/vi/minh_chau)
 - English — Bhikkhu Sujato, *The Simile of the Cobra*: [SuttaCentral](https://suttacentral.net/mn22/en/sujato)
 - Danh mục kinh tương đương: [SuttaCentral MN22](https://suttacentral.net/mn22) (API parallels, tra ngày 23/10/2026)
-- Hán tạng tương đương — Trung A-hàm 200 (<span class="han">阿梨吒經</span>): [SuttaCentral MA200](https://suttacentral.net/ma200/lzh/taisho) (chưa dựng thành bài trên trang)
+- Hán tạng tương đương — [MA200 - Kinh A-lê-tra (Trung A-hàm 200, <span class="han">阿梨吒經</span>)](/blog/ma200-kinh-a-le-tra-a-le-tra-kinh/) trên trang; nguyên văn [SuttaCentral MA200](https://suttacentral.net/ma200/lzh/taisho)
 - Chú Giải Trung Bộ Kinh, bản Việt (Papañcasūdanī) — [vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 449–476.

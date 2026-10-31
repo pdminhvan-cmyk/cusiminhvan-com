@@ -6,6 +6,8 @@ summary: "Nhân cách hoá của cái chết, dục vọng và trở ngại trê
 posts:
   - slug: "mn18-kinh-mat-hoan-madhupindika"
     title: "MN18 — Kinh Mật Hoàn"
+  - slug: "ma115-kinh-mat-hoan-du-mat-hoan-du-kinh"
+    title: "MA115 — Kinh Mật Hoàn Dụ"
 related:
   - label: "Digital Pāḷi Dictionary: māra"
     url: "https://www.dpdict.net/"

@@ -3,6 +3,8 @@ term: "Sāvatthī (Xá-vệ)"
 type: dia-danh
 summary: "Kinh đô nước Kosala; nơi có Kỳ Viên tịnh xá, bối cảnh nhiều bài kinh."
 posts:
+  - slug: "ma101-kinh-tang-thuong-tam-tang-thuong-tam-kinh"
+    title: "MA101 — Kinh Tăng Thượng Tâm (Trung A-hàm 101, tương đương MN20)"
   - slug: "ma103-kinh-su-tu-hong-su-tu-hong-kinh"
     title: "MA103 — Kinh Sư Tử Hống"
   - slug: "ma105-kinh-nguyen-nguyen-kinh"
