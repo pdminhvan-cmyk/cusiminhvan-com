@@ -4,6 +4,8 @@ type: dia-danh
 aliases: ["Bārāṇasī", "Ba-la-nại", "Varanasi", "Benares"]
 summary: "Cổ thành bên sông Hằng, thủ phủ xứ Kāsī; gần đó là Lộc Uyển (Isipatana) nơi Đức Phật chuyển Pháp luân. Bối cảnh MN94 ở rừng xoài Khemiya thuộc Bārāṇasī."
 posts:
+  - slug: "ma63-kinh-ti-ba-lang-ky-ti-ba-lang-ky-kinh"
+    title: "MA63 - Kinh Tì-bà-lăng-kỳ (Trung A-hàm 63, tương đương MN81)"
   - slug: "ma204-kinh-la-ma-la-ma-kinh"
     title: "MA204 - Kinh La-ma (Trung A-hàm 204, tương đương MN26)"
   - slug: "mn94-kinh-ghotamukha-ghotamukha"

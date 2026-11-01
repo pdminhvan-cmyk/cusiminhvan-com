@@ -3,6 +3,8 @@ term: "Tưởng tri (saññā)"
 type: thuat-ngu
 summary: "Sự nhận biết/gán nhãn đối tượng (\"đất là đất\"); một trong năm uẩn."
 posts:
+  - slug: "ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh"
+    title: "MA179 - Kinh Ngũ Chi Vật Chủ"
   - slug: "mn114-kinh-nen-hanh-tri-khong-nen-hanh-tri-sevitabbasevitabba"
     title: "MN114 - Kinh Nên Hành Trì, Không Nên Hành Trì"
   - slug: "ma106-kinh-tuong"

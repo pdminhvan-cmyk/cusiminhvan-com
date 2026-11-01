@@ -3,6 +3,8 @@ term: "Tôn giả Ānanda"
 type: nhan-vat
 summary: "Thị giả thân cận của Đức Phật; bạch Phật câu chuyện trong MN136."
 posts:
+  - slug: "ma63-kinh-ti-ba-lang-ky-ti-ba-lang-ky-kinh"
+    title: "MA63 - Kinh Tì-bà-lăng-kỳ (Trung A-hàm 63, tương đương MN81)"
   - slug: "ma217-kinh-bat-thanh-bat-thanh-kinh"
     title: "MA217 - Kinh Bát Thành (Trung A-hàm 217, tương đương MN52)"
   - slug: "ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh"

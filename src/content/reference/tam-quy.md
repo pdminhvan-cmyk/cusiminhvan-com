@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["tàm quý", "hiri", "ottappa", "hiri-ottappa", "tàm và quý"]
 summary: "Hai pháp thiện làm nền giới hạnh: tàm là tự hổ thẹn với điều ác, quý là ghê sợ quả báo của điều ác."
 posts:
+  - slug: "ma63-kinh-ti-ba-lang-ky-ti-ba-lang-ky-kinh"
+    title: "MA63 - Kinh Tì-bà-lăng-kỳ (Trung A-hàm 63, tương đương MN81)"
   - slug: "mn39-dai-kinh-xom-ngua-mahaassapura"
     title: "MN39 - Đại Kinh Xóm Ngựa (Mahāassapura Sutta)"
 related:

@@ -3,6 +3,8 @@ term: "A-la-hán (arahant / khīṇāsava)"
 type: thuat-ngu
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh"
+    title: "MA179 - Kinh Ngũ Chi Vật Chủ"
   - slug: "ma194-kinh-bat-da-hoa-loi-bat-da-hoa-loi-kinh"
     title: "MA194 — Kinh Bạt-đà-hòa-lợi"
   - slug: "ma78-kinh-pham-thien-thinh-phat-pham-thien-thinh-phat-kinh"

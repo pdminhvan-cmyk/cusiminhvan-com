@@ -2,6 +2,7 @@
 title: "MN79 - Tiểu Kinh Sakuludāyī (Cūḷasakuludāyi Sutta)"
 description: "Du sĩ Sakuludāyī khoe hai học thuyết 'sắc tối thượng' và 'thế giới nhứt hướng lạc'; Đức Phật lần lượt phá cả hai rồi chỉ con đường giới–định–tuệ."
 pubDate: 2026-10-25T08:00:00+07:00
+updatedDate: 2026-11-01T09:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn79", "sakuludāyī", "du sĩ ngoại đạo", "sắc tối thượng", "thế giới nhứt hướng lạc", "thiền", "duyên khởi"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Trên đường khất thực ở [Rājagaha (Vương Xá)](/tra-cuu/rajagaha/), [Đức Phật](/tra-cuu/duc-phat/) ghé Khổng Tước Lâm thăm [du sĩ Sakuludāyī](/tra-cuu/sakuludayi/) đang ngồi giữa một đám đông du sĩ ồn ào. Khi được mời nêu đề tài, Sakuludāyī kể chuyện [Nigaṇṭha Nātaputta](/tra-cuu/nigantha-nataputta/) tự nhận "biết tất cả, thấy tất cả" mà bị hỏi thì né tránh, rồi xin trình bày học thuyết của thầy mình. Thế Tôn gạt chuyện quá khứ–tương lai sang bên, hứa dạy [duyên khởi](/tra-cuu/duyen-khoi/), nhưng Sakuludāyī không theo kịp. Thế là hai học thuyết của ông lần lượt được đưa ra — "sắc tối thượng" và "thế giới nhứt hướng lạc" — và cả hai đều bị Thế Tôn mổ xẻ cho đến khi ông tự nhận "trống không, hư vọng, thất bại". Cuối cùng Thế Tôn chỉ con đường thật: không dừng ở một cõi vui, mà là **giới – định (bốn [thiền](/tra-cuu/thien-jhana/)) – ba minh** chấm dứt [lậu hoặc](/tra-cuu/lau-hoac/). Sakuludāyī xin [quy y](/tra-cuu/tam-quy/) và xuất gia, nhưng chính hội chúng du sĩ của ông đã ngăn lại.
+
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA208 - Kinh Tiễn Mao](/blog/ma208-kinh-tien-mao-tien-mao-kinh/). Bản Hán nêu đủ **sáu tông sư ngoại đạo** và dừng cứu cánh ở **Thiền thứ tư**, không khai triển ba minh – lậu tận – giải thoát như bản Pāḷi, và Tiễn Mao không xin xuất gia.
 
 ## Bối cảnh
 
@@ -358,7 +361,7 @@ Nhưng kinh kết lại bằng một nốt buồn hiếm thấy: chính **hội 
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, bản **toàn văn** song song của MN79 là **Trung A-hàm 208 — <span class="han">箭毛經</span>** (*ma208*, Tiễn Mao kinh, T26.208). Bản Hán này **chưa có bài trên cusiminhvan.com** và bài này **chưa đối chiếu** chi tiết (sẽ bổ sung khi dựng bài MA208).
+Theo danh mục tương đương của SuttaCentral, bản **toàn văn** song song của MN79 là **Trung A-hàm 208 — <span class="han">箭毛經</span>** (*ma208*, Tiễn Mao kinh, T26.208), nay đã có bài trên cusiminhvan.com: [MA208 - Kinh Tiễn Mao](/blog/ma208-kinh-tien-mao-tien-mao-kinh/). Những điểm khác chính của bản Hán: nêu đủ **sáu tông sư ngoại đạo** (không chỉ Nigaṇṭha), dùng ảnh dụ **"vàng ròng tử ma"** thay cho "hòn lưu ly bảo châu", phân "thế giới thuần túy lạc" vs "đạo tích chứng nghiệm" bằng chi tiết thiền "không cùng / được cùng chư Thiên", và dừng cứu cánh ở **Thiền thứ tư** thay vì khai triển tới ba minh – lậu tận.
 
 Ngoài ra, riêng đoạn "các pháp cao thượng hơn" (khuôn sa-môn-quả: giới – định – tuệ, từ §29 trở đi) trùng với rất nhiều kinh Pāḷi khác mà SuttaCentral liệt kê là tương đương **từng phần**: [DN 10 (Subhasutta)](https://suttacentral.net/dn10), [AN 10.99](https://suttacentral.net/an10.99), AN 11.17, AN 3.16, AN 4.14, AN 4.37, AN 4.165, AN 4.198, AN 5.76, AN 5.140 — đều dùng chung "khung" tu tập này. Các bản ấy **chưa đối chiếu** trong bài.
 
@@ -378,5 +381,5 @@ Ngoài ra, riêng đoạn "các pháp cao thượng hơn" (khuôn sa-môn-quả:
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn79/vi/minh_chau](https://suttacentral.net/mn79/vi/minh_chau)
 - English — Bhikkhu Sujato, *The Shorter Discourse With Sakuludāyī*: [suttacentral.net/mn79/en/sujato](https://suttacentral.net/mn79/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn79](https://suttacentral.net/mn79) (API parallels, tra ngày 25/10/2026)
-- Hán tạng tương đương — Trung A-hàm 208 (<span class="han">箭毛經</span>): [suttacentral.net/ma208/lzh/taisho](https://suttacentral.net/ma208/lzh/taisho) (chưa có bài trên site, chưa đối chiếu)
+- Hán tạng tương đương — Trung A-hàm 208 (<span class="han">箭毛經</span>): [MA208 - Kinh Tiễn Mao](/blog/ma208-kinh-tien-mao-tien-mao-kinh/) · nguyên văn [suttacentral.net/ma208/lzh/taisho](https://suttacentral.net/ma208/lzh/taisho)
 - Chú Giải Trung Bộ Kinh, bản Việt — [vietheravada.net (Chú giải Trung Bộ)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài có dẫn ý Chú giải ở mục Giải thích; bản web không có số trang nên chưa đối chiếu trang in)

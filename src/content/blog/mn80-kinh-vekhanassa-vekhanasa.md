@@ -2,6 +2,7 @@
 title: "MN80 - Kinh Vekhanassa (Vekhanasa Sutta)"
 description: "Du sĩ Vekhanassa quả quyết có 'sắc tối thượng'. Đức Phật hỏi sắc ấy là gì, rồi dẫn ông qua bảy nấc ánh sáng để lộ cái tối thượng kia thua cả con đom đóm."
 pubDate: 2026-10-25T08:00:00+07:00
+updatedDate: 2026-11-02T00:30:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn80", "vekhanassa", "sắc tối thượng", "quang sắc", "dục lạc", "kāmaguṇa", "dục tối thượng lạc", "vô minh", "du sĩ ngoại đạo"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [rừng Kỳ-đà](/tra-cuu/ky-vien/) (Jetavana), du sĩ ngoại đạo [Vekhanassa](/tra-cuu/vekhanassa/) đến gặp [Đức Phật](/tra-cuu/duc-phat/) và thốt lên: "Sắc này là tối thượng!" Thế Tôn hỏi lại sắc ấy là gì; Vekhanassa chỉ đáp vòng vo "sắc nào không có sắc khác hơn nó", mà không mô tả được — như người si mê một cô gái đẹp chưa từng thấy mặt. Khi Vekhanassa ví "sắc tối thượng" ấy với hòn ngọc lưu ly (tượng trưng một [tự ngã](/tra-cuu/than-nga/) không bệnh sau khi chết), Thế Tôn dẫn ông qua **sáu lần so sánh quang sắc** — ngọc lưu ly, con đom đóm, ngọn đèn dầu, đống lửa, sao mai, trăng rằm, mặt trời giữa trưa — để lộ rằng cái "tối thượng" của ông còn thua cả con đom đóm. Rồi Ngài chuyển sang **năm dục trưởng dưỡng** và chỉ ra còn một thứ lạc vượt trên dục lạc. Vekhanassa khen vội, nhưng khi nghe nói chỉ bậc [A-la-hán](/tra-cuu/a-la-han/) mới hiểu nổi thì phẫn nộ, quay sang chê Phật. Thế Tôn gác lại chuyện quá khứ–tương lai, chỉ mời ông thử sống theo pháp để **tự thấy** sự giải thoát khỏi trói buộc của [vô minh](/tra-cuu/duyen-khoi/), như đứa trẻ lớn lên tự tuột khỏi dây trói. Nghe xong, Vekhanassa xin quy y trọn đời.
+
+> 🔗 **Song tạng:** Bản **Hán tạng** tương đương — [MA209 - Kinh Tì-ma-na-tu (Trung A-hàm 209)](/blog/ma209-kinh-ti-ma-na-tu-ti-ma-na-tu-kinh/). Khác biệt lớn nhất ở đoạn kết: bản Pāḷi dừng ở chỗ Vekhanassa **quy y làm cư sĩ**, còn bản Hán cho Tì-ma-na-tu **đắc pháp nhãn, xuất gia và chứng A-la-hán**; ngoài ra bản Hán dùng hình ảnh "tử ma kim tinh" (vàng ròng) thay cho "hòn ngọc lưu ly" và không nêu chủ trương tự ngã "không bệnh sau khi chết".
 
 ## Bối cảnh
 
@@ -208,7 +211,7 @@ Bản Pāḷi còn ghi thêm hai dòng khép lại: *"Vekhanasasuttaṁ niṭṭ
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN80 có bản **Hán tạng** song song là **Trung A-hàm 209** (MA209, *Kinh Tì-ma-na-tu* — <span class="han">鞞摩那修經</span>). Bản MA209 **chưa được đăng** trên trang này và bài viết **chưa đối chiếu** chi tiết hai bản; khi có bản Hán sẽ bổ sung mục so sánh song tạng.
+Theo danh mục tương đương của SuttaCentral, MN80 có bản **Hán tạng** song song là [**Trung A-hàm 209** (MA209, *Kinh Tì-ma-na-tu* — <span class="han">鞞摩那修經</span>)](/blog/ma209-kinh-ti-ma-na-tu-ti-ma-na-tu-kinh/), nay **đã đăng** và đã đối chiếu hai bản. Khung hai bản trùng khớp (du sĩ "sắc tối thượng" → bậc thang ánh sáng → chư thiên → dục → biên tế đời trước/sau). Ba điểm khác đáng kể: (a) bản Hán dùng hình ảnh **tử ma kim tinh** (vàng ròng) thay cho **hòn ngọc lưu ly**, và **không** nêu chủ trương tự ngã "không bệnh sau khi chết"; (b) phần "dục" ở bản Hán dừng ở chỗ "tối thắng tùy người", còn bản Pāḷi mở lên **dục tối thượng lạc**; (c) đoạn kết: bản Hán cho Tì-ma-na-tu **xuất gia và chứng A-la-hán**, bản Pāḷi chỉ dừng ở **quy y làm cư sĩ**. Chi tiết xem [mục Đối chiếu của bài MA209](/blog/ma209-kinh-ti-ma-na-tu-ti-ma-na-tu-kinh/).
 
 Về mạch truyện, MN80 gắn liền với [MN79 (Tiểu Kinh Sakuludāyī)](https://suttacentral.net/mn79): cũng câu hỏi "sắc tối thượng", cũng bậc thang quang sắc, nhưng người đối thoại ở MN79 là du sĩ Sakuludāyī — mà theo Chú giải chính là **học trò** của Vekhanassa. Có thể xem MN80 như "hồi sau" của MN79: ông thầy đích thân đến, và lặp lại thất bại của trò.
 
@@ -229,5 +232,6 @@ Về mạch truyện, MN80 gắn liền với [MN79 (Tiểu Kinh Sakuludāyī)](
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn80/vi/minh_chau](https://suttacentral.net/mn80/vi/minh_chau)
 - English — Bhikkhu Sujato, *With Vekhanasa*: [suttacentral.net/mn80/en/sujato](https://suttacentral.net/mn80/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn80](https://suttacentral.net/mn80) (API parallels, tra ngày 25/10/2026)
+- Bản Hán song tạng — [MA209 - Kinh Tì-ma-na-tu (Trung A-hàm 209)](/blog/ma209-kinh-ti-ma-na-tu-ti-ma-na-tu-kinh/) (Taishō T26 + bản Việt Tuệ Sỹ)
 - Kinh liên hệ — MN79 (Tiểu Kinh Sakuludāyī): [suttacentral.net/mn79](https://suttacentral.net/mn79/en/sujato)
 - Chú Giải Trung Bộ Kinh, bản Việt (*Papañcasūdanī* — Vekhanasasuttavaṇṇanā): [chugiaitrungbokinh.pdf (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài có dẫn ý Chú giải (dục tối thượng lạc = Niết-bàn; Vekhanassa là thầy của Sakuludāyī) từ bản Thái–Việt trên sudhamma.net; **chưa đối chiếu** số trang bản PDF.

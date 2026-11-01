@@ -2,6 +2,7 @@
 title: "MN77 - Đại kinh Sakuludāyin (Mahāsakuludāyi Sutta)"
 description: "Vì sao hàng ngàn đệ tử một lòng tôn kính Đức Phật? Không phải vì Ngài ăn ít hay khổ hạnh, mà vì giới, trí, tuệ, Tứ Thánh đế và trọn con đường tu tập."
 pubDate: 2026-10-25T08:00:00+07:00
+updatedDate: 2026-11-01T09:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn77", "sakuludayi", "du sĩ", "năm pháp", "lộ trình tu tập", "thần thông", "lục sư ngoại đạo"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Rājagaha](/tra-cuu/rajagaha/), Đức Phật ghé khu vườn du sĩ ở Khổng Tước Lâm, nơi du sĩ Sakuludāyi đang ngồi giữa một hội chúng ồn ào. Sakuludāyi kể lại cuộc bàn tán ở luận nghị đường: trong sáu vị tổ sư ngoại đạo và Đức Phật, ai được đệ tử thật lòng tôn kính? Khi được hỏi, Sakuludāyi đoán Thế Tôn được quý vì **năm hạnh khổ**: ăn ít, biết đủ y, biết đủ món ăn, biết đủ chỗ ở, sống viễn ly. Đức Phật **bác cả năm** — vì có đệ tử của Ngài còn khổ hạnh hơn, mà chính Ngài đôi khi lại thọ dụng đầy đủ. Rồi Ngài nêu **năm pháp thật**: tăng thượng giới, tri kiến vi diệu, tăng thượng tuệ, trả lời thấu đáo [Tứ Thánh đế](/tra-cuu/tu-dieu-de/), và trọn **con đường tu hành** mở ra **mười chín pháp môn** — từ Bốn Niệm xứ đến các thần thông và lậu tận. Cuối kinh, du sĩ Sakuludāyi hoan hỷ tín thọ.
+
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA207 - Kinh Tiễn Mao](/blog/ma207-kinh-tien-mao-tien-mao-kinh/). Bản Hán **gọn hơn hẳn**: pháp thật thứ năm chỉ nêu túc mạng trí và lậu tận trí, không trải thành mười chín pháp môn như bản Pāḷi.
 
 ## Bối cảnh
 
@@ -229,7 +232,7 @@ Năm pháp thật mà Ngài nêu dựng theo trục quen thuộc **giới – đ
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** bản tương đương là **Trung A-hàm 207** (ma207). Bài này **chưa đăng** trên trang và **chưa đối chiếu** chi tiết, nên chưa nêu điểm khác; sẽ bổ sung callout song tạng khi bản Hán được đăng. Nguồn: [MA 207 — SuttaCentral](https://suttacentral.net/ma207/lzh/taisho).
+- **Hán tạng:** bản tương đương là [MA207 - Kinh Tiễn Mao](/blog/ma207-kinh-tien-mao-tien-mao-kinh/) (Trung A-hàm 207), **đã đăng và đã đối chiếu**. Khung lập luận trùng khít (năm pháp khổ hạnh bị bác → năm pháp thật); khác lớn nhất là bản Hán **gọn hơn hẳn** — pháp thật thứ năm chỉ nêu túc mạng trí và lậu tận trí, không trải thành mười chín pháp môn; chi tiết cũng lệch nhẹ (bản Hán: một người *ngủ ngáy* được nhắc, không có ảnh dụ bánh mật ong). Nguồn: [MA 207 — SuttaCentral](https://suttacentral.net/ma207/lzh/taisho).
 - **Chú giải:** Papañcasūdanī (*Mahāsakuludāyisuttavaṇṇanā*), bản Việt *Chú Giải Trung Bộ Kinh* — dùng cho phần Bối cảnh và Giải thích ở trên.
 - **English:** *The Longer Discourse with Sakuludāyī* (Bhikkhu Sujato).
 
@@ -249,5 +252,5 @@ Năm pháp thật mà Ngài nêu dựng theo trục quen thuộc **giới – đ
 - Bản Việt — HT. Thích Minh Châu: [SuttaCentral](https://suttacentral.net/mn77/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato: [SuttaCentral](https://suttacentral.net/mn77/en/sujato)
 - Chú giải (Papañcasūdanī), bản Việt: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
-- Hán tạng tương đương — Trung A-hàm 207: [MA 207 — SuttaCentral](https://suttacentral.net/ma207/lzh/taisho)
+- Hán tạng song tạng — [MA207 - Kinh Tiễn Mao](/blog/ma207-kinh-tien-mao-tien-mao-kinh/); nguyên văn: [MA 207 — SuttaCentral](https://suttacentral.net/ma207/lzh/taisho)
 - Trang kinh: [MN 77 — SuttaCentral](https://suttacentral.net/mn77)

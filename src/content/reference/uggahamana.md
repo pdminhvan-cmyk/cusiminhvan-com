@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Uggāhamāna", "Uggahamana", "Samaṇamaṇḍikāputta", "Sumana"]
 summary: "Du sĩ ngoại đạo trú trong vườn của hoàng hậu Mallikā; trong MN78 chủ trương chỉ cần không làm bốn điều ác là đã thành bậc Sa-môn vô năng thắng, bị Đức Phật bác bằng ví dụ đứa bé nằm ngửa."
 posts:
+  - slug: "ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh"
+    title: "MA179 - Kinh Ngũ Chi Vật Chủ"
   - slug: "mn78-kinh-samanamandika-samanamundika"
     title: "MN78 — Kinh Samaṇamuṇḍika (Samaṇamuṇḍika Sutta)"
 related:

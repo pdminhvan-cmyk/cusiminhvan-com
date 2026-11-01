@@ -6,12 +6,16 @@ summary: "Du sĩ ngoại đạo đến tranh luận với Đức Phật về 's�
 posts:
   - slug: "mn80-kinh-vekhanassa-vekhanasa"
     title: "MN80 — Kinh Vekhanassa"
+  - slug: "ma209-kinh-ti-ma-na-tu-ti-ma-na-tu-kinh"
+    title: "MA209 — Kinh Tì-ma-na-tu"
 related:
   - label: "MN80 — Kinh Vekhanassa"
     url: "/blog/mn80-kinh-vekhanassa-vekhanasa/"
+  - label: "MA209 — Kinh Tì-ma-na-tu (Hán tạng)"
+    url: "/blog/ma209-kinh-ti-ma-na-tu-ti-ma-na-tu-kinh/"
   - label: "MN79 — Tiểu Kinh Sakuludāyī"
     url: "https://suttacentral.net/mn79/en/sujato"
-updated: 2026-10-25
+updated: 2026-11-02
 ---
 
 **Giới thiệu.** *Vekhanassa* (Pāḷi *Vekhanasa*) là một **du sĩ ngoại đạo** (*paribbājaka*). Ông đến gặp Đức Phật tại [Sāvatthī](/tra-cuu/savatthi/), thốt lên "Sắc này là tối thượng" rồi bị dẫn vào cuộc đối thoại về quang sắc, dục lạc và sự giải thoát — nội dung [MN80](/blog/mn80-kinh-vekhanassa-vekhanasa/). Ban đầu ông phẫn nộ khi bị nói là khó hiểu nổi giáo pháp, nhưng cuối kinh xin quy y làm cư sĩ trọn đời.

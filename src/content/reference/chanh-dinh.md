@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["Chánh định", "Thánh chánh định", "sammāsamādhi", "正定"]
 summary: "Chi thứ tám của Bát Chánh Đạo; MN117 định nghĩa Thánh chánh định là sự nhất tâm có bảy chi kia làm tư trợ."
 posts:
+  - slug: "ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh"
+    title: "MA179 - Kinh Ngũ Chi Vật Chủ"
   - slug: "ma189-kinh-thanh-dao-thanh-dao-kinh"
     title: "MA189 - Kinh Thánh Đạo"
   - slug: "mn117-dai-kinh-bon-muoi-mahacattarisaka"

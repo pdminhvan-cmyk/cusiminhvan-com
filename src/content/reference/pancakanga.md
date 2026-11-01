@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Pañcakaṅga", "Pancakanga", "Ngũ Phần", "thợ mộc Ngũ Phần"]
 summary: "Người thợ mộc của vua Pasenadi nước Kosala; trong MN59 chủ trương Thế Tôn chỉ thuyết hai thọ."
 posts:
+  - slug: "ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh"
+    title: "MA179 - Kinh Ngũ Chi Vật Chủ"
   - slug: "mn59-kinh-nhieu-cam-tho-bahuvedaniya"
     title: "MN59 — Kinh Nhiều Cảm Thọ (Bahuvedanīya Sutta)"
 related:

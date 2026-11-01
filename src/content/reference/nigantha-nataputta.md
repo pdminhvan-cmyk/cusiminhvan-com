@@ -4,6 +4,8 @@ type: "nhan-vat"
 aliases: ["Nigaṇṭha Nāṭaputta"]
 summary: "Thầy của phái Nigaṇṭha (thường được hiểu là đạo Jain) thời Đức Phật; trong MN58 là người soạn câu hỏi hai móc và xúi Vương tử Abhaya đem đi hỏi Đức Phật."
 posts:
+  - slug: "ma207-kinh-tien-mao-tien-mao-kinh"
+    title: "MA207 — Kinh Tiễn Mao"
   - slug: "ma100-kinh-kho-am-kho-am-kinh"
     title: "MA100 — Kinh Khổ Ấm (Trung A-hàm 100)"
   - slug: "mn58-kinh-vuong-tu-vo-uy-abhayarajakumara"

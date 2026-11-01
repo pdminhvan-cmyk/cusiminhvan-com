@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), thợ mộc [Pañcakaṅga](/tra-cuu/pancakanga/) định yết kiến [Đức Phật](/tra-cuu/duc-phat/) nhưng gặp lúc không phải thời, bèn ghé tinh xá của hoàng hậu Mallikā, nơi du sĩ Uggāhamāna đang thuyết cho đại chúng. Du sĩ này chủ trương: hễ ai **không làm bốn điều ác** — ác thân, ác ngữ, ác tư duy, tà mạng — thì đã là bậc [Sa-môn](/tra-cuu/sa-mon/) "vô năng thắng". Pañcakaṅga không khen cũng không bác, mang lời ấy về hỏi Thế Tôn. Đức Phật bác ngay: nếu chỉ "không làm" thôi thì **một đứa bé nằm ngửa** cũng đủ bốn điều ấy, mà đứa bé có phải Sa-môn đâu. Rồi Ngài nêu **mười pháp** mới thật làm nên bậc vô năng thắng, giảng qua một khuôn **bốn đề mục** (bất thiện giới, thiện giới, bất thiện tư duy, thiện tư duy) và chốt bằng **mười chi phần vô học** — tức [Bát chánh đạo](/tra-cuu/bat-chanh-dao/) của bậc đã học xong, thêm chánh trí và chánh giải thoát.
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA179 - Kinh Ngũ Chi Vật Chủ (Trung A-hàm 179)](/blog/ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh/). Điểm khác lớn nhất: bản Hán nêu đường tu đưa đến đoạn diệt bốn đề mục là **Tứ niệm xứ** (quán thân/thọ/tâm/pháp) thay cho **Bốn chánh cần** của bản Pāḷi, và cho "thiện tư duy" diệt tận ở **Tứ thiền** thay vì Nhị thiền.
+
 ## Bối cảnh
 
 Kinh này không mở bằng một câu hỏi giáo lý, mà bằng một buổi trưa lỡ việc. [Pañcakaṅga](/tra-cuu/pancakanga/) — người thợ mộc của vua Pasenadi, một cư sĩ tại gia mặc áo trắng, đệ tử Phật — rời [Sāvatthī](/tra-cuu/savatthi/) giữa trưa để yết kiến Thế Tôn. Nhưng nhằm giờ Thế Tôn và chư Tỷ-kheo đang [thiền tịnh](/tra-cuu/thien-jhana/) độc cư, không tiện vào. Nhân vật đối thoại kia là **Uggāhamāna**, một du sĩ ngoại đạo, con của nữ du sĩ Samaṇamaṇḍikā — kinh mang tên ông. Theo [Chú giải](https://www.vietheravada.net/) (Papañcasūdanī), tên thật của ông là Sumana, nhưng vì học rộng nhiều môn nên người đời gọi là Uggāhamāna ("người học nhiều"); ông trú trong khu vườn của hoàng hậu Mallikā tại Ekasalaka, một "nơi tụ hội tranh luận học thuyết" (*samayappavādaka*).
@@ -208,7 +210,7 @@ Về cấu trúc tu chứng, [Chú giải](https://www.vietheravada.net/) gắn 
 
 ## Đối chiếu các tạng
 
-Theo mục lục đối chiếu của SuttaCentral, MN78 có một bản tương đương trong Hán tạng là **Trung A-hàm 179 (MA179)**. Bài MA179 **chưa được đăng** trên trang này và trong phiên viết này tôi **chưa mở bản Hán** để đối chiếu từng đoạn, nên chỉ ghi nhận sự tồn tại của bản tương đương, chưa kết luận điểm dị–đồng. Khi nào dựng bài MA179 sẽ bổ sung callout song tạng và bảng đối chiếu người hỏi / nơi chốn / cách sắp xếp mười pháp.
+Theo mục lục đối chiếu của SuttaCentral, MN78 có một bản tương đương trong Hán tạng là **Trung A-hàm 179** — nay đã đăng: [MA179 - Kinh Ngũ Chi Vật Chủ](/blog/ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh/). Đây là hai bản của **cùng một bài giảng** (thợ mộc Pañcakaṅga / Ngũ Chi Vật chủ · du sĩ Uggāhamāna / Văn-kì Tử · chủ trương "bốn điều không làm" · phản ví dụ đứa bé nằm ngửa · khuôn bốn đề mục giới/niệm · mười chi vô học). Bảng đối chiếu từng điểm (người hỏi, nơi chốn, danh hiệu đích, đường tu đoạn diệt, chỗ diệt của "thiện tư duy"…) đã được lập ở bài MA179. Hai điểm dị biệt đáng kể nhất: bản Hán nêu đường tu đoạn diệt là **Tứ niệm xứ** (bản Pāḷi: Bốn chánh cần), và cho "thiện tư duy" diệt tận ở **Tứ thiền** (bản Pāḷi: Nhị thiền).
 
 Trong phạm vi bản Pāḷi, điểm đáng lưu ý nhất đã nêu ở trên: số du sĩ (năm trăm theo Pāḷi, ba trăm theo bản dịch Việt) và việc bản dịch Việt thiếu một chi "chánh nghiệp" khi liệt kê mười pháp vô học.
 
@@ -229,4 +231,5 @@ Trong phạm vi bản Pāḷi, điểm đáng lưu ý nhất đã nêu ở trên
 - Nguyên văn Pāḷi: [MN 78 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn78/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn78/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn78/en/sujato)
+- Bản Hán tương đương (song tạng): [MA179 - Kinh Ngũ Chi Vật Chủ](/blog/ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh/)
 - Chú giải: [Chú Giải Trung Bộ Kinh (Papañcasūdanī) — bản Việt, vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Đang du hành giữa dân [Kosala](/tra-cuu/savatthi/), Đức Phật dừng bên vệ đường mỉm cười; [Ānanda](/tra-cuu/ananda/) hỏi lý do. Ngài kể: nơi ấy xưa là thị trấn Vebhaliṅga thời [Phật Kassapa](/tra-cuu/kassapa-phat/), có người thợ gốm [Ghaṭīkāra](/tra-cuu/ghatikara/) — đệ tử hộ trì bậc nhất. Ghaṭīkāra ba lần mời, rồi nắm vạt áo, nắm cả tóc vừa gội của bạn mình là [Jotipāla](/tra-cuu/jotipala/) để kéo đi gặp Phật. Jotipāla nghe pháp liền xuất gia. Phật Kassapa kể cho vua Kikī nghe về Ghaṭīkāra: nuôi cha mẹ già mù, không nhận vàng bạc, để gốm cho người tự lấy, ba lần được Phật tin cậy đến lấy cơm và dỡ cỏ nhà mình — một vị [Bất Lai](/tra-cuu/bat-lai/). Cuối kinh Phật tiết lộ: chàng Jotipāla ngày ấy chính là tiền thân của Ngài.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA63 - Kinh Tì-bà-lăng-kỳ](/blog/ma63-kinh-ti-ba-lang-ky-ti-ba-lang-ky-kinh/). Bản Hán gọi tên nhân vật khác (thợ gốm **Nan-đề-bà-la**, thanh niên **Ưu-đa-la**), kể hơn hai mươi nét giới, **không** tuyên bố thợ gốm là bậc Bất Lai, và kết bằng đoạn Phật đối chiếu "xưa chưa rốt ráo / nay đã rốt ráo" dài hơn hẳn.
+
 ## Bối cảnh
 
 Khác với phần lớn các kinh mở ra ở một tịnh xá, kinh này bắt đầu ngay trên đường đi. Đức Phật đang du hành giữa dân chúng [Kosala](/tra-cuu/savatthi/) cùng đại chúng Tỷ-kheo thì bước xuống bên lề đường, dừng lại tại một địa điểm và **mỉm cười**. Tôn giả [Ānanda](/tra-cuu/ananda/) để ý: "Như Lai không mỉm cười vô cớ", nên đắp y một bên vai, chắp tay hỏi nhân duyên.
@@ -259,7 +261,7 @@ Chàng Jotipāla ngạo mạn — người từng gọi Phật là "Sa-môn tr�
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** Kinh này có bản tương đương trong Trung A-hàm — **MA63** (phẩm Vua). Bản Hán **chưa đăng trên site**, nên bài này **chưa đối chiếu** chi tiết câu chữ; sẽ bổ sung callout song tạng khi bản Hán hoàn tất.
+- **Hán tạng:** Bản tương đương đầy đủ trong Trung A-hàm — [MA63 - Kinh Tì-bà-lăng-kỳ](/blog/ma63-kinh-ti-ba-lang-ky-ti-ba-lang-ky-kinh/) (phẩm Vua), **đã đăng trên site**. Điểm khác chính: bản Hán gọi tên nhân vật khác (Nan-đề-bà-la ↔ Ghaṭīkāra; Ưu-đa-la ↔ Jotipāla), kể hơn hai mươi nét giới thay vì mười hai, **không** nói thợ gốm là bậc Bất Lai, phép lạ mái nhà kéo dài **bốn tháng** (do oai thần Phật) thay vì ba tháng, và kết bằng đoạn Phật đối chiếu lời dạy "xưa chưa rốt ráo / nay đã rốt ráo". Xem đối chiếu đầy đủ ở bài MA63.
 - **Tăng Chi / nơi khác:** Nhân vật Ghaṭīkāra và lời đối đáp "Ta chính là Jotipāla" cũng xuất hiện trong văn hệ kệ tụng (Ghaṭīkāra ở Tương Ưng Phạm Thiên, SN 1.50) — nơi Ghaṭīkāra, sau khi sanh về Tịnh cư thiên, đến gặp Đức Phật Gotama. Mối liên hệ này **chưa đối chiếu** trong khuôn khổ bài.
 - **English:** *With Ghaṭīkāra* (Bhikkhu Sujato) — bản Anh đầy đủ cả ba lần Phật Kassapa đến nhà Ghaṭīkāra.
 
@@ -278,4 +280,5 @@ Chàng Jotipāla ngạo mạn — người từng gọi Phật là "Sa-môn tr�
 - Bản Việt — HT. Thích Minh Châu: [SuttaCentral](https://suttacentral.net/mn81/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato: [SuttaCentral](https://suttacentral.net/mn81/en/sujato)
 - Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*: [vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt tham khảo: [sudhamma.net — Kinh số 81](https://sudhamma.net/chu-giai-thai-viet/kinh-so-81-giai-thich-kinh-gha%e1%b9%adikara.html)
+- Bản song tạng Hán: [MA63 - Kinh Tì-bà-lăng-kỳ (Trung A-hàm 63)](/blog/ma63-kinh-ti-ba-lang-ky-ti-ba-lang-ky-kinh/)
 - Trang kinh: [suttacentral.net/mn81](https://suttacentral.net/mn81)
