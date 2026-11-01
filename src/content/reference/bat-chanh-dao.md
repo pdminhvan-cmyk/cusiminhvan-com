@@ -3,6 +3,8 @@ term: "Bát Chánh Đạo"
 type: thuat-ngu
 summary: "Con đường tám nhánh dẫn đến giải thoát: chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định."
 posts:
+  - slug: "ma153-kinh-man-nhan-de-man-nhan-de-kinh"
+    title: "MA153 — Kinh Man-nhàn-đề"
   - slug: "ma204-kinh-la-ma-la-ma-kinh"
     title: "MA204 - Kinh La-ma (Trung A-hàm 204, tương đương MN26)"
   - slug: "mn139-kinh-vo-tranh-phan-biet-aranavibhanga"

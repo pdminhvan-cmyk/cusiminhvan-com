@@ -3,8 +3,10 @@ term: "Niết-bàn (nibbāna)"
 type: thuat-ngu
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
-  - slug: "ma217-kinh-bat-thanh-bat-thanh-kinh"
-    title: "MA217 - Kinh Bát Thành (Trung A-hàm 217, tương đương MN52)"
+  - slug: "ma194-kinh-bat-da-hoa-loi-bat-da-hoa-loi-kinh"
+    title: "MA194 — Kinh Bạt-đà-hòa-lợi"
+  - slug: "ma78-kinh-pham-thien-thinh-phat-pham-thien-thinh-phat-kinh"
+    title: "MA78 — Kinh Phạm Thiên Thỉnh Phật"
   - slug: "ma201-kinh-tra-de-tra-de-kinh"
     title: "MA201 — Kinh Trà-đế"
   - slug: "mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya"

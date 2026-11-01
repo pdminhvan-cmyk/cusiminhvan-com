@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại thị tứ Āpaṇa xứ Aṅguttarāpa, [Tôn giả Udāyi](/tra-cuu/udayi/) thưa với [Đức Phật](/tra-cuu/duc-phat/) rằng thuở trước, mỗi lần Ngài bảo bỏ một bữa ăn phi thời, lòng ông lại thất vọng — vì đó từng là miếng ngon tín chủ dâng, và vì khất thực trong đêm tối từng khiến một người đàn bà tưởng ông là quỷ mà nguyền rủa. Đức Phật dạy: cùng một việc nhỏ, với kẻ ngu si nó thành sợi trói chắc như con chim cáy mắc lưới dây leo, còn với người thiện thì nhẹ như con voi vua bứt xích — mạnh hay yếu là do lòng, không do vật. Ngài kể tiếp **bốn hạng người** tu theo căn tánh sai khác, rồi xếp các thứ lạc theo bậc: năm dục lạc đáng sợ, còn lạc [bốn thiền](/tra-cuu/thien-jhana/) nên tu; nhưng ba thiền đầu vẫn "còn dao động" (chỉ tứ thiền mới lặng), và từ sơ thiền lên tới [Diệt thọ tưởng định](/tra-cuu/diet-tho-tuong-dinh/) — **chín nấc** — mỗi nấc đều "chưa đủ, hãy vượt qua". Nghe xong, Udāyi hoan hỷ tín thọ.
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA192 - Kinh Ca-lâu-Ô-đà-di (Trung A-hàm 192)](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/). Bản Hán mở đầu bằng ảnh dụ con **ruồi** dính bãi nước mũi (thay cho con chim cáy) và đặt tên theo chính Tôn giả; chuỗi "quá độ" của bản Hán dừng ở Phi tưởng phi phi tưởng xứ, không lên tới Diệt thọ tưởng.
+
 ## Bối cảnh
 
 Kinh này xảy ra ở **Aṅguttarāpa** (bản Việt chua "Ương-già Bắc Phương Thủy"), một vùng của xứ Aṅga nằm bên kia sông, lấy thị tứ **Āpaṇa** làm trung tâm. Buổi sáng, Đức Phật và [Tôn giả Udāyi](/tra-cuu/udayi/) cùng vào Āpaṇa khất thực, rồi mỗi vị tìm một gốc cây trong khu rừng để trú qua buổi trưa. Theo [Chú giải](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), vị Udāyi trong kinh này là **Mahā Udāyi** — một vị trưởng lão khác với Kāḷudāyi hay Lāḷudāyi thường bị nhầm. Trong kinh, Udāyi gọi Thế Tôn là "bạch Thế Tôn", còn Thế Tôn gọi ông thẳng tên "này Udāyi".
@@ -299,7 +301,7 @@ Nấc thứ chín là **Diệt thọ tưởng**, vượt lên cả Phi tưởng 
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN66 có một bản song song trong Hán tạng là **Trung A-hàm 192 (MĀ192)**. Trên trang này **chưa có bài** cho MĀ192, nên bài MN66 **chưa đối chiếu** chi tiết với bản Hán; khi nào dựng xong bài Hán sẽ bổ sung phần so sánh mở đầu, khuôn câu và các chi tiết khác. Ngoài bản Hán ấy, kho tư liệu hiện có của trang không thấy bản song song nào khác, nên các tạng còn lại cũng **chưa đối chiếu**.
+Bản song song của MN66 trong Hán tạng là **Trung A-hàm 192** — [MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/) (Ô-đà-di tức Udāyi), nay đã có bài trên trang; đây là hai bản của **cùng một bài giảng**. Vài khác biệt đáng chú ý: bản Hán mở đầu bằng ảnh dụ con **ruồi** dính bãi nước mũi thay cho con **chim cáy** (nên đặt tên theo tên người, không theo con chim); Đức Phật trong bản Hán **hỏi thăm sức khỏe** trước khi Tôn giả kể chuyện; phần phân loại người tu là **ba cách hành xả cùng một đường giải thoát** (bản Pāḷi là bốn hạng người theo sai biệt căn tánh); và chuỗi "vượt qua" của bản Hán dừng ở **Phi tưởng phi phi tưởng xứ** (tám bậc) chứ không lên tới **Diệt thọ tưởng** như bản Pāḷi (chín nấc). Ngoài bản Hán ấy, kho tư liệu hiện có của trang không thấy bản song song nào khác, nên các tạng còn lại **chưa đối chiếu**.
 
 ## Tra cứu trong bài
 
@@ -316,4 +318,5 @@ Theo danh mục tương đương của SuttaCentral, MN66 có một bản song s
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [SuttaCentral (mn66/vi/minh_chau)](https://suttacentral.net/mn66/vi/minh_chau)
 - English — Bhikkhu Sujato, *The Simile of the Quail*: [SuttaCentral (mn66/en/sujato)](https://suttacentral.net/mn66/en/sujato)
 - Danh mục kinh tương đương: [SuttaCentral (mn66)](https://suttacentral.net/mn66) (API parallels: MĀ192; tra ngày 25/10/2026)
+- Bản Hán tương đương: [MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/) · [suttacentral.net/ma192](https://suttacentral.net/ma192)
 - Chú giải (Papañcasūdanī), bản Thái–Việt: [Giải thích Kinh Ví dụ Con chim cút — sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/kinh-so-66-giai-thich-kinh-vi-du-con-chim-cut.html) · [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

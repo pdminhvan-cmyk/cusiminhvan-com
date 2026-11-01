@@ -3,6 +3,8 @@ term: "Tôn giả Udāyi"
 type: nhan-vat
 summary: "Vị Tỷ-kheo đối thoại với Đức Phật trong MN66; Chú giải xác định là Mahā Udāyi."
 posts:
+  - slug: "ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh"
+    title: "MA192 — Kinh Ca-lâu-Ô-đà-di"
   - slug: "mn66-kinh-vi-du-con-chim-cay-latukikopama"
     title: "MN66 — Kinh Ví dụ Con chim cáy"
 related:

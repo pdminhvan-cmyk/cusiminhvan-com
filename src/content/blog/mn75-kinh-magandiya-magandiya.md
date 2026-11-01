@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại thị trấn Kammāsadhamma xứ [Kuru](/tra-cuu/kuru/), du sĩ [Māgaṇḍiya](/tra-cuu/magandiya/) thấy thảm cỏ của [Đức Phật](/tra-cuu/duc-phat/) trong nhà lửa liền gọi Ngài là "kẻ phá hoại sự sống" (*bhūnahu*) — vì Phật dạy **nhiếp phục, thu thúc sáu căn**, còn học thuyết của ông thì bảo phải nuôi lớn sáu căn. Phật hỏi lại từng căn, rồi kể chính mình thuở tại gia từng sống trong [năm dục trưởng dưỡng](/tra-cuu/nam-duc-truong-duong/) với ba tòa lâu đài, mà nay không còn thèm. Ngài dùng ba ảnh dụ **người cùi bên hố than** và ba ảnh dụ **người mù với tấm vải trắng** để chỉ ra: dục lạc thật ra là đau khổ nồng cháy, chúng sinh vì căn hư hoại nên "tưởng điên đảo" cho là lạc; còn [Niết-bàn](/tra-cuu/niet-ban/) mới là "vô bệnh" tối thắng mà chỉ Thánh nhãn mới thấy. Nghe xong, Māgaṇḍiya xin xuất gia, chịu biệt trú bốn năm thay vì bốn tháng, rồi chứng quả [A-la-hán](/tra-cuu/a-la-han/).
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA153 - Kinh Man-nhàn-đề (Trung A-hàm 153)](/blog/ma153-kinh-man-nhan-de-man-nhan-de-kinh/). Bản Hán giảng thêm rành mạch **Bốn Thánh đế**, và Man-nhàn-đề đắc pháp nhãn rồi thọ "thiện lai Tỳ-kheo", chứng A-la-hán ngay — không có chi tiết biệt trú bốn tháng/bốn năm.
+
 ## Bối cảnh
 
 Kinh mở đầu tại thị trấn **Kammāsadhamma** của xứ [Kuru](/tra-cuu/kuru/) — nơi Đức Phật thuyết nhiều kinh sâu. Thế Tôn nghỉ trưa trên một **thảm cỏ (tiṇasanthāraka)** trải trong **nhà lửa (agyāgāra)** — gian phòng thờ lửa — của một Bà-la-môn dòng họ **Bhāradvāja**. Theo Chú giải, có hai người tên Māgaṇḍiya là chú và cháu; người chú đã xuất gia đắc quả, còn người cháu — du sĩ trong kinh này — cũng có nhân duyên sẽ đắc A-la-hán, nên Thế Tôn mới rời hương thất mà đến trải thảm cỏ nơi nhà lửa dơ bẩn ấy để tiếp độ. Trong kinh, du sĩ gọi Thế Tôn là *bho Gotama* — "Tôn giả Gotama", cách xưng hô của người ngoài đạo.
@@ -314,7 +316,7 @@ Māgaṇḍiya được xuất gia, thọ đại giới. Không bao lâu, sống
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN75 có bản Hán tương đương trong **Trung A-hàm — MA153** (<span class="han">鬚閑提經</span>, Kinh Tu-nhàn-đề). Trên cusiminhvan.com hiện **chưa đăng** bài MA153, nên bài này **chưa đối chiếu** chi tiết song tạng; khi có bản Hán sẽ bổ sung callout và bảng so sánh (người hỏi, bối cảnh, thứ tự ảnh dụ, phần kết). Các mảnh Sanskrit và trích dẫn rải rác trong luận thư cũng **chưa đối chiếu**.
+Theo danh mục tương đương của SuttaCentral, MN75 có bản Hán tương đương trong **Trung A-hàm — MA153** (<span class="han">鬚閑提經</span>, Kinh Man-nhàn-đề). Bản Hán nay đã có trên cusiminhvan.com: [MA153 - Kinh Man-nhàn-đề](/blog/ma153-kinh-man-nhan-de-man-nhan-de-kinh/) — xem bảng đối chiếu MA153 ↔ MN75 chi tiết (người hỏi, bối cảnh, thứ tự ảnh dụ, phần kết) ở bài ấy. Khác biệt lớn nhất: bản Hán khép lại bằng bài giảng **Bốn Thánh đế** và Man-nhàn-đề đắc pháp nhãn rồi thọ "thiện lai Tỳ-kheo", chứng A-la-hán ngay, không có chi tiết biệt trú bốn năm. Các mảnh Sanskrit và trích dẫn rải rác trong luận thư cũng **chưa đối chiếu**.
 
 ## Tra cứu trong bài
 
@@ -333,5 +335,6 @@ Theo danh mục tương đương của SuttaCentral, MN75 có bản Hán tương
 - Bản Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [SuttaCentral (minh_chau)](https://suttacentral.net/mn75/vi/minh_chau)
 - Bản Anh — Tỳ-kheo Sujato, *With Māgaṇḍiya*: [SuttaCentral (sujato)](https://suttacentral.net/mn75/en/sujato)
 - Danh mục kinh tương đương: [SuttaCentral — mn75 (parallels)](https://suttacentral.net/mn75)
+- Bản Hán tương đương: [MA153 - Kinh Man-nhàn-đề](/blog/ma153-kinh-man-nhan-de-man-nhan-de-kinh/) · [suttacentral.net/ma153](https://suttacentral.net/ma153)
 - Chú giải Kinh Māgaṇḍiya (Papañcasūdanī), bản Việt tham khảo: [sudhamma.net — Chú giải Kinh số 75](https://sudhamma.net/chu-giai-thai-viet/kinh-so-75-giai-thich-kinh-maga%e1%b9%87%e1%b8%8diya.html) · [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bản web không đánh số trang; bài này chỉ dùng Chú giải cho phần Giải thích/Bối cảnh, không trộn vào khối trích Chánh tạng.
 o khối trích Chánh tạng.

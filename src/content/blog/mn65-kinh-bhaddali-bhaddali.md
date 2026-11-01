@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) khen hạnh ăn "chỉ ngồi một lần" (nhất tọa thực) vì ít bệnh, nhẹ nhàng, có sức. Tôn giả [Bhaddāli](/tra-cuu/bhaddali/) công khai thưa mình không giữ nổi, cả khi Phật nhượng bộ cho cách ăn khác; rồi vì xấu hổ mà **trọn ba tháng an cư không dám gặp Phật**. Nhờ các bạn đồng tu nhắc, ông đến sám hối. Đức Phật nhận lỗi cho ông, rồi nhân đó dạy liền một mạch: vì sao thấy lỗi mà sửa là **sự lớn mạnh trong giới luật bậc Thánh**; con đường từ bốn thiền đến ba minh của người trọn vẹn học giới; **năm hạng Tỷ-kheo** và cách chúng Tăng xử trí khác nhau; vì sao **xưa ít học giới mà nhiều người chứng ngộ**; và ví dụ **lương mã** được huấn luyện qua bốn chặng, ví như Tỷ-kheo thành tựu **mười pháp vô học**. Nghe xong, Bhaddāli hoan hỷ tín thọ.
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA194 - Kinh Bạt-đà-hòa-lợi (Trung A-hàm 194)](/blog/ma194-kinh-bat-da-hoa-loi-bat-da-hoa-loi-kinh/). Bản Hán gộp "sáu nhóm người sẽ biết" còn ba nhóm và "năm hạng Tỷ-kheo" còn ba hạng, lại tả người tu tự xuyên tạc học giới thay vì bị bốn bên quở trách.
+
 ## Bối cảnh
 
 Kinh xảy ra tại [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), tại tịnh xá ông [Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc) — địa điểm quen thuộc của rất nhiều bài kinh. Nhân vật chính là Tôn giả [Bhaddāli](/tra-cuu/bhaddali/), một Tỷ-kheo mà hậu thế gần như chỉ biết đến qua đúng bài kinh mang tên ông. Mở đầu, Thế Tôn gọi chúng Tỷ-kheo và nói về cách thọ thực của chính mình.
@@ -373,7 +375,7 @@ Bài kinh khép lại ngắn gọn: Thế Tôn giảng xong, Tôn giả Bhaddāl
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN65 có bản **Hán tạng** song song là **Trung A-hàm 194 (MA194)** — bài kinh về Bhaddāli trong *Madhyamāgama*. Bản này **hiện chưa có trên cusiminhvan.com và chưa được đối chiếu chi tiết trong bài này** (kho corpus gợi ý chạy riêng gói Hán `ma194`); vì vậy ở đây chỉ nêu sự tồn tại của bản tương đương, không lập bảng so sánh từng điểm để tránh suy đoán.
+Theo danh mục tương đương của SuttaCentral, MN65 có bản **Hán tạng** song song là **Trung A-hàm 194 (MA194)** — bài kinh về Bhaddāli trong *Madhyamāgama*, nay đã có trên cusiminhvan.com: [MA194 - Kinh Bạt-đà-hòa-lợi](/blog/ma194-kinh-bat-da-hoa-loi-bat-da-hoa-loi-kinh/). Bảng đối chiếu từng điểm (ba nhóm / sáu nhóm người sẽ biết, ba hạng / năm hạng Tỷ-kheo, tự xuyên tạc học giới / bị bốn bên quở trách, xuống vũng bùn / làm cầu qua bùn, "pháp hỉ hảo" / āsavaṭṭhānīyā dhammā, lương mã ngắn / bốn chặng) được trình bày ở bài Hán ấy.
 
 Về nhân duyên, **Chú giải** Pāḷi (Papañcasūdanī) bổ sung một chi tiết không có trong chánh văn: Bhaddāli nhiều kiếp sinh làm loài quạ — loài hay đói — nên đời này khó kham hạnh một bữa; và chính học giới "ăn phi thời phạm *pācittiya*" đã được chế định trong bối cảnh này (theo Chú giải). Đây là tư liệu tham khảo, không thuộc lời kinh.
 
@@ -394,4 +396,5 @@ Về nhân duyên, **Chú giải** Pāḷi (Papañcasūdanī) bổ sung một ch
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn65/vi/minh_chau](https://suttacentral.net/mn65/vi/minh_chau)
 - English — Bhikkhu Sujato, *With Bhaddāli*: [suttacentral.net/mn65/en/sujato](https://suttacentral.net/mn65/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn65](https://suttacentral.net/mn65) (API parallels, tra ngày 24/10/2026) — Hán tạng tương đương Trung A-hàm 194.
+- Bản Hán tương đương: [MA194 - Kinh Bạt-đà-hòa-lợi](/blog/ma194-kinh-bat-da-hoa-loi-bat-da-hoa-loi-kinh/) · [suttacentral.net/ma194](https://suttacentral.net/ma194)
 - Chú giải Trung Bộ Kinh (Papañcasūdanī), bản Thái–Việt: [sudhamma.net — Giải thích Kinh Bhaddāli](https://sudhamma.net/chu-giai-thai-viet/kinh-so-65-giai-thich-kinh-bhaddali.html); bản Việt tham khảo chung: [vietheravada.net — Chú Giải Trung Bộ Kinh](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf). Bài này chỉ dẫn vài ý nhân duyên/từ nguyên theo Chú giải, không trích nguyên văn Chú giải vào khối Chánh tạng.

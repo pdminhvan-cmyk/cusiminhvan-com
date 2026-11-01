@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Trên đường du hành xứ [Kāsi](/tra-cuu/kitagiri/), [Đức Phật](/tra-cuu/duc-phat/) dạy chúng Tỷ-kheo từ bỏ ăn ban đêm vì thấy ít bệnh, khinh an, có sức lực. Đến thị trấn [Kīṭāgiri](/tra-cuu/kitagiri/), hai Tỷ-kheo [Assaji và Punabbasuka](/tra-cuu/assaji-punabbasuka/) không chịu bỏ ăn phi thời, lý luận "chúng tôi ăn chiều, ăn sáng, ăn ban ngày vẫn thấy khỏe, sao bỏ hiện tại chạy theo tương lai?". Phật cho gọi họ, vạch rõ Ngài chưa từng dạy "mọi cảm thọ đều nuôi lớn thiện": phải xét **cảm thọ ấy** làm tăng hay giảm thiện pháp — có **sáu lời dạy** cho ba loại thọ (lạc, khổ, bất khổ bất lạc), khi nào nên từ bỏ, khi nào nên an trú. Ngài nói không phải ai cũng còn việc phải làm nhờ không phóng dật: nêu **bảy hạng người** từ [bậc câu phần giải thoát](/tra-cuu/bay-hang-nguoi/) đến bậc tùy tín hành; và đạo quả không đến tức thì mà nhờ **học, hành, thực tập tuần tự**. Cuối kinh là lời "bốn câu" về người đệ tử có lòng tin: "Thế Tôn biết, tôi không biết", chịu tinh tấn đến dù chỉ còn da gân xương, sẽ chứng một trong hai quả — Chánh trí hiện tại hoặc [Bất hoàn](/tra-cuu/bat-lai/).
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA195 - Kinh A-thấp-bối](/blog/ma195-kinh-a-thap-boi-a-thap-boi-kinh/). Điểm khác lớn nhất: bản Hán phân tích **thân/tâm × lạc/khổ** (bốn vế, không bàn thọ bất khổ bất lạc) và kết bằng hình ảnh "đi bốn phương đều an lạc", thay cho ảnh "dầu chỉ còn da, gân, xương" của bản Pāḷi.
+
 ## Bối cảnh
 
 Kinh mang tên thị trấn [Kīṭāgiri](/tra-cuu/kitagiri/) ở xứ Kāsi, nơi câu chuyện xảy ra. Mở đầu, [Đức Phật](/tra-cuu/duc-phat/) đang du hành xứ Kāsi cùng đại chúng Tỷ-kheo và đặt ra một nếp sống: từ bỏ ăn ban đêm. Ngài không nói suông mà nêu ngay năm điều lợi ích tự thân đã cảm nhận — ít bệnh, ít não, khinh an, có sức lực, và an trú — rồi mời đại chúng cùng làm.
@@ -269,7 +271,7 @@ Sau câu kết, bản Pāḷi còn ghi dòng kết thúc kinh (*Kīṭāgirisutt
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN70 có một bản song song trong Hán tạng là **Trung A-hàm 195 (MA195)**. Bản MA195 **hiện chưa có bài trên trang này**, nên bài này **chưa đối chiếu chi tiết** với bản Hán; khi nào có bản MA195 sẽ bổ sung callout song tạng và bảng so sánh từng điểm (người hỏi, nơi chốn, khuôn câu, thứ tự mục, phần kết).
+Theo danh mục tương đương của SuttaCentral, MN70 có một bản song song **đầy đủ** trong Hán tạng là **[Trung A-hàm 195 (MA195) - Kinh A-thấp-bối](/blog/ma195-kinh-a-thap-boi-a-thap-boi-kinh/)** — cùng bối cảnh hai Tỳ-kheo Assaji (A-thấp-bối) và Punabbasuka (Phất-na-bà-tu) ở Kīṭāgiri (Ca-la-lại) cãi lệnh thọ thực, cùng lõi "cảm thọ không một chiều", cùng khung bảy hạng người và tu tập tuần tự. Khác biệt chính: bản Hán chế giới **một ngày một bữa** (bản Pāḷi: từ bỏ ăn ban đêm); phân tích cảm thọ theo **thân/tâm × lạc/khổ** (bản Pāḷi: ba thọ → sáu lời dạy); mốc giải thoát dùng **tám giải thoát** (bản Pāḷi: tịch tịnh giải thoát vượt sắc và vô sắc); đoạn tứ cú cuối Phật **thầm nghĩ** và nêu hình ảnh "đi bốn phương trong cảnh giới của Thế Tôn" thay cho "dầu chỉ còn da, gân, xương". Xem bảng đối chiếu từng điểm trong [bài MA195](/blog/ma195-kinh-a-thap-boi-a-thap-boi-kinh/).
 
 Phần Chú giải (Papañcasūdanī, bản Thái–Việt) được dùng ở mục Bối cảnh và Giải thích để làm rõ bối cảnh giới luật thọ thực (liên hệ Kinh Bhaddāli), lai lịch hai Tỷ-kheo (thuộc nhóm "lục quần Tỳ-kheo") và cặp *gehassita / nekkhammasita* — các chỗ này đều ghi rõ "theo Chú giải", không trộn vào khối trích Chánh tạng.
 
@@ -290,5 +292,6 @@ Phần Chú giải (Papañcasūdanī, bản Thái–Việt) được dùng ở m
 - Nguyên văn Pāḷi (Mahāsaṅgīti): [MN 70 — SuttaCentral](https://suttacentral.net/mn70/pli/ms)
 - Bản Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [SuttaCentral](https://suttacentral.net/mn70/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato, *At Kīṭāgiri*: [SuttaCentral](https://suttacentral.net/mn70/en/sujato)
-- Danh mục kinh tương đương: [MN 70 — parallels](https://suttacentral.net/mn70) (tra ngày 25/10/2026; Hán tạng tương đương MA195, chưa đăng trên trang này)
+- Danh mục kinh tương đương: [MN 70 — parallels](https://suttacentral.net/mn70) (tra ngày 25/10/2026; Hán tạng tương đương MA195)
+- Bài song tạng (Hán) đã đăng: [MA195 - Kinh A-thấp-bối](/blog/ma195-kinh-a-thap-boi-a-thap-boi-kinh/)
 - Chú Giải Trung Bộ Kinh, bản Việt: [vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt tham khảo: [sudhamma.net — Kinh số 70](https://sudhamma.net/chu-giai-thai-viet/kinh-so-70-giai-thich-kinh-ki%e1%b9%adagiri.html)

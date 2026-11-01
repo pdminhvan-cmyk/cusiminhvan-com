@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["pañca kāmaguṇā", "năm dục", "kāmaguṇa", "năm loại dục lạc"]
 summary: "Năm đối tượng của dục lạc qua năm giác quan (sắc, thanh, hương, vị, xúc); trong MN67 là ý nghĩa của 'sợ hãi về nước xoáy'."
 posts:
+  - slug: "ma153-kinh-man-nhan-de-man-nhan-de-kinh"
+    title: "MA153 — Kinh Man-nhàn-đề"
   - slug: "ma203-kinh-bo-da-li-bo-loi-da-kinh"
     title: "MA203 - Kinh Bô-đa-lị (Trung A-hàm 203, tương đương MN54)"
   - slug: "ma178-kinh-lap-su-liep-su-kinh"

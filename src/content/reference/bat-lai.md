@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["Bất lai", "A-na-hàm", "anāgāmī", "Bất hoàn", "Bất hoàn"]
 summary: "Bậc Thánh thứ ba trong bốn quả: người đã đoạn năm hạ phần kiết sử, không còn trở lại cõi dục, hóa sinh ở cõi trên và nhập Niết-bàn tại đó. Hán phiên âm A-na-hàm."
 posts:
+  - slug: "ma195-kinh-a-thap-boi-a-thap-boi-kinh"
+    title: "MA195 - Kinh A-thấp-bối"
   - slug: "ma217-kinh-bat-thanh-bat-thanh-kinh"
     title: "MA217 - Kinh Bát Thành (Trung A-hàm 217, tương đương MN52)"
   - slug: "ma200-kinh-a-le-tra-a-le-tra-kinh"

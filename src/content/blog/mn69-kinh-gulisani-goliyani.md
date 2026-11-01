@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Vương Xá](/tra-cuu/rajagaha/), trong [Trúc Lâm](/tra-cuu/veluvana/), nhân Tỷ-kheo Gulissāni — một vị sống ở rừng núi nhưng hành động thô tháo — đến ở giữa Tăng chúng, [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) nói với các Tỷ-kheo về những pháp mà một vị sống ở rừng núi cần giữ khi về trú giữa chúng. Ngài nêu **mười tám pháp** (bản Việt gộp lại còn mười bảy): từ oai nghi bên ngoài — tôn trọng các đồng Phạm hạnh, khéo xử chỗ ngồi, giờ giấc vào làng, không lui tới các nhà, không trạo cử, không nói tạp nhạp, dễ nói và là thiện hữu — đến phòng hộ các căn, tiết độ ăn uống, cảnh giác, tinh tấn, [chánh niệm](/tra-cuu/chanh-niem/), thiền định, trí tuệ; và đỉnh cao là ba pháp phải trả lời được khi có người hỏi: thắng pháp–thắng luật, các tịch tịnh giải thoát vượt khỏi sắc và vô sắc, và [pháp thượng nhân](/tra-cuu/thuong-nhan-phap/). Mỗi pháp được nói theo cùng một khuôn: nếu thiếu thì bị người khác chê, cho nên cần phải tu tập. Cuối kinh, [Tôn giả Mục-kiền-liên](/tra-cuu/moggallana/) hỏi các pháp ấy chỉ dành cho vị ở rừng núi hay cả vị sống gần thôn làng; Tôn giả Xá-lợi-phất đáp: cả vị ở rừng núi, huống chi vị sống gần thôn làng.
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA26 - Kinh Cù-ni-sư (Trung A-hàm 26)](/blog/ma26-kinh-cu-ni-su-cu-ni-su-kinh/). Bản Hán gom lại còn **mười ba điều** (so với mười tám pháp — bản Việt gộp mười bảy — của Pāḷi), tả vị ấy "tâm như khỉ vượn", khép bằng **lậu tận trí thông** thay cho "pháp thượng nhân", và có thêm một bài kệ tóm tắt cuối kinh.
+
 ## Bối cảnh
 
 Kinh mở đầu tại [Vương Xá (Rājagaha)](/tra-cuu/rajagaha/), trong [Trúc Lâm (Veluvana)](/tra-cuu/veluvana/), ở Kalandakanivāpa — "chỗ nuôi dưỡng sóc". Nhân vật làm duyên cho bài kinh là Tỷ-kheo **Gulissāni** (bản Pāḷi còn đọc là *Goliyāni*, và tên kinh lấy theo cách đọc này — *Goliyānisutta*), một vị *āraññika* — "sống ở rừng núi", ẩn cư — nhưng *padasamācāra*, bản Việt dịch là "hành động thô tháo". Theo Chú giải (Papañcasūdanī), đó là vị có cử chỉ thô thiển, hay nhìn chăm chú vào các món vật dụng; Chú giải kể câu chuyện một vị trưởng lão như vậy để làm ví dụ.
@@ -202,7 +204,7 @@ Khi Tôn giả Xá-lợi-phất nói xong, [Tôn giả Mục-kiền-liên (Mahā
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral (tra ngày 24/10/2026), MN69 chỉ có **một** bản song song toàn phần: Hán tạng **Trung A-hàm 26** — <span class="han">瞿尼師經</span> (Kinh Cù-ni-sư / Gulissāni), Đại Chánh tạng T i 454c (T 26.26). Bản Hán này hiện **chưa được dựng** trên cusiminhvan.com, nên bài này **chưa đối chiếu chi tiết** hai tạng; nêu ra để bạn đọc tiện tra cứu. (SuttaCentral không liệt kê bản Sanskrit hay Tây Tạng nào cho MN69.)
+Theo danh mục tương đương của SuttaCentral (tra ngày 24/10/2026), MN69 chỉ có **một** bản song song toàn phần: Hán tạng **Trung A-hàm 26** — <span class="han">瞿尼師經</span> (Kinh Cù-ni-sư / Gulissāni), Đại Chánh tạng T i 454c (T 26.26). Bản Hán này nay đã có trên cusiminhvan.com — xem [MA26 - Kinh Cù-ni-sư](/blog/ma26-kinh-cu-ni-su-cu-ni-su-kinh/); tuy vậy, bài MN69 này **chưa đối chiếu** từng mục theo nguyên văn Hán, chỉ nêu bản song song để bạn đọc tiện tra cứu. (SuttaCentral không liệt kê bản Sanskrit hay Tây Tạng nào cho MN69.)
 
 Theo các mô tả thứ cấp, bản Hán MA26 cũng đặt tại Vương Xá và cũng do Tôn giả Xá-lợi-phất giảng nhân Tỷ-kheo Cù-ni-sư, với một danh sách pháp tương tự cho vị *vô sự* (ở nơi rừng vắng) — **chưa đối chiếu** từng mục với nguyên văn Hán.
 

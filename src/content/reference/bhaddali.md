@@ -3,6 +3,8 @@ term: "Tôn giả Bhaddāli"
 type: nhan-vat
 summary: "Vị Tỷ-kheo công khai từ chối giữ học giới nhất tọa thực rồi tránh mặt Đức Phật trọn ba tháng an cư, sau đó sám hối — nhân vật chính của Kinh Bhaddāli (MN65)."
 posts:
+  - slug: "ma194-kinh-bat-da-hoa-loi-bat-da-hoa-loi-kinh"
+    title: "MA194 — Kinh Bạt-đà-hòa-lợi"
   - slug: "mn65-kinh-bhaddali-bhaddali"
     title: "MN65 — Kinh Bhaddāli"
 related:

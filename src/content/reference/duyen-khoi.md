@@ -3,6 +3,8 @@ term: "Duyên khởi"
 type: thuat-ngu
 summary: "Nguyên lý mọi sự vật phát sinh do các điều kiện (nhân duyên) tương tác; cái này có nên cái kia có."
 posts:
+  - slug: "ma153-kinh-man-nhan-de-man-nhan-de-kinh"
+    title: "MA153 — Kinh Man-nhàn-đề"
   - slug: "ma201-kinh-tra-de-tra-de-kinh"
     title: "MA201 — Kinh Trà-đế"
   - slug: "mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya"

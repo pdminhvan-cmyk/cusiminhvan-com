@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Assaji", "Punabbasuka", "Assajipunabbasukā"]
 summary: "Hai Tỳ-kheo trú tại Kīṭāgiri, cầm đầu một nhóm cãi lệnh bỏ ăn phi thời; nhân vật trung tâm được Đức Phật giáo hóa trong MN70. (Khác với Trưởng lão Assaji trong nhóm năm anh em Kiều-trần-như.)"
 posts:
+  - slug: "ma195-kinh-a-thap-boi-a-thap-boi-kinh"
+    title: "MA195 - Kinh A-thấp-bối"
   - slug: "mn70-kinh-kitagiri-kitagiri"
     title: "MN70 - Kinh Kīṭāgiri"
 related:

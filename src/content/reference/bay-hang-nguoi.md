@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["satta puggala", "bảy hạng người", "bảy bậc"]
 summary: "Bảy hạng người tu hành mà Đức Phật nêu trong MN70: câu phần giải thoát, tuệ giải thoát, thân chứng, kiến đáo, tín giải thoát, tùy pháp hành, tùy tín hành — phân theo việc có thân chứng thiền vô sắc, mức đoạn lậu hoặc, và tín/tuệ."
 posts:
+  - slug: "ma194-kinh-bat-da-hoa-loi-bat-da-hoa-loi-kinh"
+    title: "MA194 — Kinh Bạt-đà-hòa-lợi"
   - slug: "mn70-kinh-kitagiri-kitagiri"
     title: "MN70 - Kinh Kīṭāgiri"
 related:

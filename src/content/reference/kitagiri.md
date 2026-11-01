@@ -4,6 +4,8 @@ type: dia-danh
 aliases: ["Kitagiri", "Kìtàgiri", "Kīṭāgirī"]
 summary: "Thị trấn (nigama) xứ Kāsi, nơi Đức Phật gạn hỏi hai Tỳ-kheo Assaji và Punabbasuka — bối cảnh của Kinh Kīṭāgiri (MN70)."
 posts:
+  - slug: "ma195-kinh-a-thap-boi-a-thap-boi-kinh"
+    title: "MA195 - Kinh A-thấp-bối"
   - slug: "mn70-kinh-kitagiri-kitagiri"
     title: "MN70 - Kinh Kīṭāgiri"
 related:
