@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Nālandā](/tra-cuu/nalanda/), [Thế Tôn](/tra-cuu/duc-phat/) và tu sĩ Jain [Dīgha Tapassī](/tra-cuu/digha-tapassi/) bàn về cái gì "tối trọng" khi làm ác: phái [Nigaṇṭha Nāṭaputta](/tra-cuu/nigantha-nataputta/) chủ trương **ba "phạt"** (thân, khẩu, ý) với **thân phạt** nặng nhất, còn Thế Tôn chủ trương **ba "[nghiệp](/tra-cuu/nghiep/)"** với **ý nghiệp** nặng nhất. Gia chủ [Ưu-ba-ly](/tra-cuu/upali-gia-chu/) hăm hở xin đi luận chiến để bẻ gãy lời Phật. Nhưng qua **bốn phép thử** — người chấp ý mà chết, sự cố ý, tâm sân thiêu cả thành, bốn khu rừng hoang — ông tự thấy mình mâu thuẫn. Ông hoan hỷ **ba lần quy y**, nghe pháp thứ lớp rồi đắc **[Pháp nhãn](/tra-cuu/du-luu/)** ngay tại chỗ. Về nhà ông đóng cửa với Nigaṇṭha; khi Nāṭaputta đích thân đến chất vấn, ông đáp lại bằng mười khổ kệ tán thán Phật — còn vị thầy cũ không chịu nổi, thổ ra huyết nóng.
 
+> 🔗 **Song tạng:** Bản Hán tương đương là [MA133 - Kinh Ưu-ba-ly (Trung A-hàm 133)](/blog/ma133-kinh-uu-ba-ly-uu-ba-ly-kinh/). Bản Hán xếp bốn phép thử theo thứ tự khác và kể **năm** khu rừng hoang thay vì bốn.
+
 ## Bối cảnh
 
 Kinh mở ra ở [Nālandā](/tra-cuu/nalanda/), trong rừng xoài của ông Pāvārika. Nơi ấy, thủ lĩnh phái Ni-kiền (Jain) là [Nigaṇṭha Nāṭaputta](/tra-cuu/nigantha-nataputta/) đang trú cùng một chúng đông. Một đệ tử khổ hạnh của ông, [Dīgha Tapassī](/tra-cuu/digha-tapassi/) ("Trường Khổ Hạnh Giả"), sau khi khất thực xong, ghé đến chỗ [Thế Tôn](/tra-cuu/duc-phat/), chào hỏi rồi đứng một bên.
@@ -378,7 +380,7 @@ Không chịu nổi khi nghe lời tán thán Thế Tôn ngay trong nhà ngườ
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** bản tương đương là **Trung A-hàm 133 — Ưu-ba-ly kinh** (<span class="han">優婆離經</span>). Bài này **chưa đăng** trên cusiminhvan.com nên chưa thể đối chiếu chi tiết; sẽ bổ sung khi có bản Hán.
+- **Hán tạng:** bản tương đương đầy đủ là **[MA133 - Kinh Ưu-ba-ly](/blog/ma133-kinh-uu-ba-ly-uu-ba-ly-kinh/)** (<span class="han">優婆離經</span>, Trung A-hàm 133), **đã đăng** trên cusiminhvan.com. Bản Hán khác chủ yếu ở: thứ tự bốn phép thử, kể **năm** khu rừng hoang (Đại-trạch, Kỳ-lân, Mê-lộc, Tĩnh tịch, Không dã) thay vì bốn, và lời tán thán Phật là **một bài kệ dài** thay vì mười khổ.
 - **Tích truyện Chú giải:** phần giải nghĩa §14 (bốn khu rừng Daṇḍakī, Kāliṅga, Majjha/Mejjha, Mātaṅga) được [Chú giải](#) kể dài thành bốn tích vua chúa xúc phạm ẩn sĩ rồi bị chư thiên giáng chín loại mưa hủy diệt; ở đây bài chỉ nêu ý chính "thành rừng hoang vì tâm sân ẩn sĩ", **chưa trích** nguyên văn các tích ấy.
 - **English:** *With Upāli* (Bhikkhu Sujato).
 
@@ -398,3 +400,4 @@ Không chịu nổi khi nghe lời tán thán Thế Tôn ngay trong nhà ngườ
 - Bản Anh — Bhikkhu Sujato: [SuttaCentral](https://suttacentral.net/mn56/en/sujato)
 - Chú giải (*Papañcasūdanī*), bản Việt *Chú Giải Trung Bộ Kinh*: [vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Trang kinh: [MN 56 — SuttaCentral](https://suttacentral.net/mn56)
+- Bài song tạng trên cusiminhvan.com: [MA133 - Kinh Ưu-ba-ly (Trung A-hàm 133)](/blog/ma133-kinh-uu-ba-ly-uu-ba-ly-kinh/)

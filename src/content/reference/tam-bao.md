@@ -3,6 +3,8 @@ term: "Tam bảo (Phật – Pháp – Tăng)"
 type: thuat-ngu
 summary: "Ba ngôi báu mà người Phật tử quy y: Đức Phật, Chánh pháp và Tăng đoàn."
 posts:
+  - slug: "ma203-kinh-bo-da-li-bo-loi-da-kinh"
+    title: "MA203 - Kinh Bô-đa-lị (Trung A-hàm 203, tương đương MN54)"
   - slug: "ma186-kinh-cau-giai-cau-giai-kinh"
     title: "MA186 - Kinh Cầu Giải"
   - slug: "ma146-kinh-tuong-tich-du-tuong-tich-du-kinh"

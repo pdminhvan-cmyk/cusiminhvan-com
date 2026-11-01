@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["sa-môn", "samaṇa", "sa môn", "沙門", "ẩn sĩ"]
 summary: "Người xuất gia tu hành thời Đức Phật; theo nghĩa chữ là 'người nỗ lực' và 'người đã làm lắng dịu điều ác'. Đức Phật dạy danh xưng Sa-môn không do hình tướng mà do đoạn trừ phiền não, tột cùng là đoạn tận lậu hoặc."
 posts:
+  - slug: "ma203-kinh-bo-da-li-bo-loi-da-kinh"
+    title: "MA203 - Kinh Bô-đa-lị (Trung A-hàm 203, tương đương MN54)"
   - slug: "ma78-kinh-pham-thien-thinh-phat-pham-thien-thinh-phat-kinh"
     title: "MA78 — Kinh Phạm Thiên Thỉnh Phật"
   - slug: "ma182-kinh-ma-ap-ma-ap-kinh"

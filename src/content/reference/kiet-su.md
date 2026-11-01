@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["Kiết sử", "Kết sử", "saṁyojana", "mười kiết sử", "năm hạ phần kiết sử", "năm thượng phần kiết sử"]
 summary: "Những dây trói buộc chúng sinh vào vòng luân hồi; kinh điển thường kể mười kiết sử chia hai nhóm — năm hạ phần và năm thượng phần. Bốn quả Thánh được định nghĩa theo số kiết sử đã đoạn."
 posts:
+  - slug: "ma217-kinh-bat-thanh-bat-thanh-kinh"
+    title: "MA217 - Kinh Bát Thành (Trung A-hàm 217, tương đương MN52)"
   - slug: "ma10-kinh-lau-tan-lau-tan-kinh"
     title: "MA10 - Kinh Lậu Tận (Trung A-hàm 10)"
   - slug: "mn34-tieu-kinh-nguoi-chan-bo-culagopalaka"

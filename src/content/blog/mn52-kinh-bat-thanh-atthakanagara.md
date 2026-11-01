@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Người dạy bài kinh này không phải Đức Phật mà là [Tôn giả Ānanda](/tra-cuu/ananda/). Tại ấp Beluva gần [Vesālī](/tra-cuu/vesali/), gia chủ [Dasama](/tra-cuu/dasama/) người thành Bát Thành (Aṭṭhaka) tìm đến hỏi: có **một pháp độc nhất** nào Thế Tôn đã tuyên bố, mà hành trì thì tâm chưa giải thoát được giải thoát, [lậu hoặc](/tra-cuu/lau-hoac/) được đoạn tận, đạt được an ổn tối thượng? Ānanda đáp "có" — rồi kể ra **mười một** pháp: bốn [thiền](/tra-cuu/thien-jhana/) (sơ–nhị–tam–tứ), bốn vô lượng tâm ([từ, bi, hỷ, xả](/tra-cuu/tu-bi/)), và ba định vô sắc đầu (Không vô biên xứ, Thức vô biên xứ, Vô sở hữu xứ). Mỗi pháp theo cùng một khuôn: chứng trú rồi **quán chính trạng thái ấy là hữu vi, vô thường, chịu đoạn diệt** → đoạn tận lậu hoặc ([A-la-hán](/tra-cuu/a-la-han/)); nếu chưa, thì đoạn [năm hạ phần kiết sử](/tra-cuu/kiet-su/) mà thành bậc [Bất lai](/tra-cuu/bat-lai/). Nghe xong, Dasama ví mình như người tìm một kho báu mà được mười một, như nhà mười một cửa khi cháy thoát qua cửa nào cũng được; rồi ông họp Tăng hai thành, cúng dường và dựng một tăng xá cho Ānanda.
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA217 — Kinh Bát Thành (Trung A-hàm 217)](/blog/ma217-kinh-bat-thanh-bat-thanh-kinh/). Điểm khác lớn nhất: bản Hán nêu **mười hai** cửa bất tử (thêm Phi tưởng phi phi tưởng xứ, thành bốn định vô sắc), và đặt bối cảnh **sau khi Phật nhập Niết-bàn**.
+
 ## Bối cảnh
 
 Khác với phần lớn kinh Trung Bộ, bài này do **Tôn giả Ānanda** thuyết, không phải Đức Phật — Ngài chỉ thuật lại và khai triển "một pháp" mà Thế Tôn đã tuyên bố. Bối cảnh cũng lạ: Ānanda đang trú ở ấp Beluva (Beluvagāmaka) gần Vesālī, còn gia chủ [Dasama](/tra-cuu/dasama/) thì từ xa đến. Theo [Chú giải](https://vietheravada.net/) (Papañcasūdanī), cái tên *Dasama* nghĩa là "người thứ mười" — ông được xếp hàng thứ mười theo dòng dõi và theo mức giàu có; *Kukkuṭārāma* (Kê Viên) là hoa viên do trưởng giả Kukkuṭa kiến tạo; còn Beluva được Ānanda chọn làm nơi dễ đi khất thực.
@@ -220,10 +222,10 @@ Rồi ông làm điều mà chính Chú giải bình là lẽ tự nhiên: đệ
 
 Theo danh mục tương đương của SuttaCentral (tra ngày 24/10/2026), MN52 có các bản song song:
 
-- **Toàn bài:** Tăng Chi Bộ **AN 11.16** (*Aṭṭhakanāgarasutta*, "To Dasama", bản Pāḷi) — gần như trùng khít, cùng nhân vật Dasama; Hán tạng **MA 217** (<span class="han">八城</span> "Bát thành", Trung A-hàm 217, bản Việt Tuệ Sỹ); và kinh lẻ Hán dịch **T 92** (<span class="han">十支居士八城人</span>).
+- **Toàn bài:** Tăng Chi Bộ **AN 11.16** (*Aṭṭhakanāgarasutta*, "To Dasama", bản Pāḷi) — gần như trùng khít, cùng nhân vật Dasama; Hán tạng **[MA 217](/blog/ma217-kinh-bat-thanh-bat-thanh-kinh/)** (<span class="han">八城</span> "Bát thành", Trung A-hàm 217, bản Việt Tuệ Sỹ); và kinh lẻ Hán dịch **T 92** (<span class="han">十支居士八城人</span>).
 - **Riêng phần mười một pháp môn (§4–14):** còn song song với **AN 9.36** (*Jhānasutta* — nương thiền để đoạn lậu), **MN 64** ([Đại kinh Mālukyāputta](https://suttacentral.net/mn64) — đoạn năm hạ phần kiết sử qua thiền), và **T 1537.15**.
 
-Bài này chỉ **nêu danh mục**; chưa đối chiếu chi tiết bản nào, kể cả MA 217 (chưa đăng trên site). Bản Chú giải Papañcasūdanī (trích ở trên) được dùng cho phần bối cảnh và giải thích, không trộn vào khối trích chánh tạng.
+Bản Hán **[MA 217](/blog/ma217-kinh-bat-thanh-bat-thanh-kinh/)** nay đã đăng trên site; điểm khác chính là bản Hán nêu **mười hai** cửa (bốn định vô sắc, tới Phi tưởng phi phi tưởng xứ) so với **mười một** cửa ở đây, và đặt bối cảnh sau khi Phật nhập Niết-bàn — xem mục Đối chiếu bên bài MA 217. Các bản AN 11.16 và T 92 chưa đối chiếu chi tiết. Bản Chú giải Papañcasūdanī (trích ở trên) được dùng cho phần bối cảnh và giải thích, không trộn vào khối trích chánh tạng.
 
 ## Tra cứu trong bài
 
@@ -242,4 +244,5 @@ Bài này chỉ **nêu danh mục**; chưa đối chiếu chi tiết bản nào,
 - English — Bhikkhu Sujato, *The Wealthy Citizen*: [suttacentral.net/mn52/en/sujato](https://suttacentral.net/mn52/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn52](https://suttacentral.net/mn52) (API parallels, tra ngày 24/10/2026)
 - Tăng Chi Bộ tương đương — AN 11.16: [suttacentral.net/an11.16](https://suttacentral.net/an11.16)
+- Bản Hán tương đương — MA 217: [MA217 — Kinh Bát Thành](/blog/ma217-kinh-bat-thanh-bat-thanh-kinh/) · [ma217 (SuttaCentral)](https://suttacentral.net/ma217)
 - Chú giải Trung Bộ (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bản Thái–Việt tham khảo tại sudhamma.net.

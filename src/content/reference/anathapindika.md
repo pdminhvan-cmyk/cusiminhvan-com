@@ -28,6 +28,8 @@ posts:
     title: "MA28 - Kinh Giáo Hóa Bịnh"
   - slug: "mn143-kinh-giao-gioi-cap-co-doc-anathapindikovada"
     title: "MN143 - Kinh Giáo Giới Cấp Cô Độc"
+  - slug: "ma221-kinh-tien-du-tien-du-kinh"
+    title: "MA221 — Kinh Tiễn Dụ"
 related:
   - label: "MN143 - Kinh Giáo Giới Cấp Cô Độc"
     url: "/blog/mn143-kinh-giao-gioi-cap-co-doc-anathapindikovada/"

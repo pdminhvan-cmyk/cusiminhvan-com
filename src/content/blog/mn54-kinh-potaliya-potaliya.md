@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại Āpaṇa, một thị trấn xứ Aṅguttarāpa, gia chủ Potaliya ăn mặc sang trọng đến gặp [Đức Phật](/tra-cuu/duc-phat/). Ông phẫn nộ khi bị gọi là "gia chủ", vì tự cho đã "đoạn tận tục sự" — giao hết tài sản cho con, sống tối thiểu. Phật chỉ ra rằng đoạn tận tục sự *trong giới luật bậc Thánh* là chuyện khác hẳn, gồm **tám pháp** (từ bỏ sát sanh cho đến quá mạn, mỗi pháp là một [kiết sử](/tra-cuu/kiet-su/)) và xa hơn nữa là đoạn tận toàn diện. Để thấy rõ nguy hiểm của dục, Ngài nêu **bảy ví dụ** — khúc xương, miếng thịt, bó đuốc cỏ, hố than, cơn mộng, tài vật vay mượn, cây đầy trái — rồi dạy tu [xả](/tra-cuu/thien-jhana/) hướng đến [ba minh](/tra-cuu/tam-minh/) và đoạn tận [lậu hoặc](/tra-cuu/lau-hoac/). Cuối kinh, Potaliya xin quy y.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA203 - Kinh Bô-đa-lị](/blog/ma203-kinh-bo-da-li-bo-loi-da-kinh/). Bản Hán nêu **tám** ví dụ về dục (thêm *con rắn độc*) thay vì bảy, và kết lại cư sĩ **đắc pháp nhãn ngay tại chỗ**, trong khi ở đây Potaliya tự nhận mình "còn rất xa".
+
 ## Bối cảnh
 
 Kinh mở ra ở **Āpaṇa**, một thị trấn của xứ Aṅguttarāpa. Buổi sáng [Đức Phật](/tra-cuu/duc-phat/) vào thị trấn khất thực; ăn xong, trên đường về Ngài rẽ vào một khu rừng, ngồi dưới một gốc cây nghỉ trưa. Chính tại đó, một người khách bất ngờ xuất hiện.
@@ -281,7 +283,7 @@ Potaliya thốt lên lời tán thán quen thuộc — như người dựng lạ
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** Theo dữ liệu đối chiếu của SuttaCentral dùng cho bài này, bản Hán tương đương của MN54 là **MA203 (Trung A-hàm 203)**. Bài Hán chưa được đăng trên trang, và nội dung chi tiết **chưa đối chiếu** trong bài này; khi dựng bài MA203 sẽ bổ túc callout song tạng và bảng so sánh từng điểm (người hỏi, số ví dụ, thứ tự, phần kết).
+- **Hán tạng:** bản Hán tương đương **đầy đủ** của MN54 là [MA203 - Kinh Bô-đa-lị](/blog/ma203-kinh-bo-da-li-bo-loi-da-kinh/) (Trung A-hàm 203). Cùng một bài giảng, nhưng khác vài điểm đáng kể: MA203 đặt tại Na-nan-đại (không phải Āpaṇa), nhóm giới của bản Hán có *tà dâm* và *đố kỵ thù nghịch* (bản Pāḷi có *nói hai lưỡi*, không có tà dâm), bản Hán có **tám** ví dụ về dục — thêm *con rắn độc* — thay vì bảy, kết bằng **bốn thiền + bốn Thánh đế** (không phải ba minh), và cư sĩ **đắc pháp nhãn ngay tại chỗ** thay vì tự nhận "còn rất xa". Bảng so sánh từng điểm xem trong bài MA203.
 - **Trong Pāḷi tạng:** khuôn **bảy ví dụ về nguy hiểm của dục** (khúc xương, miếng thịt, bó đuốc, hố than, cơn mộng, tài vật vay mượn, cây đầy trái) là một cụm ví dụ quen thuộc, còn xuất hiện ở các kinh khác của Trung Bộ; mối liên hệ chi tiết giữa các lần xuất hiện ấy **chưa đối chiếu** trong bài này.
 - Phần cuối — "xả niệm thanh tịnh vô thượng" làm nền cho [ba minh](/tra-cuu/tam-minh/) rồi đoạn tận lậu hoặc — dùng chung khung với nhiều kinh Trung Bộ, chẳng hạn cách trình bày ba minh ở [MN51 - Kinh Kandaraka](/blog/mn51-kinh-kandaraka-kandaraka/); điểm riêng của MN54 là đặt ba minh ngay sau bảy ví dụ về dục, không khai triển trọn bốn thiền.
 
@@ -299,4 +301,5 @@ Potaliya thốt lên lời tán thán quen thuộc — như người dựng lạ
 - Nguyên văn Pāḷi: [MN 54 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn54/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn54/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn54/en/sujato)
+- Bài song tạng (Hán): [MA203 - Kinh Bô-đa-lị](/blog/ma203-kinh-bo-da-li-bo-loi-da-kinh/) · [MA 203 — SuttaCentral](https://suttacentral.net/ma203/lzh/taisho)
 - Chú giải: Papañcasūdanī (Aṭṭhakathā Trung Bộ), bản Việt [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bản Thái–Việt [Giải thích Kinh Potaliya (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-54-giai-thich-kinh-potaliya.html).

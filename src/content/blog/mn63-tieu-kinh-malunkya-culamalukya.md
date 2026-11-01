@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), Tôn giả [Māluṅkyaputta](/tra-cuu/malunkyaputta/) ôm ấp một tối hậu thư: nếu [Đức Phật](/tra-cuu/duc-phat/) không giải đáp **mười vấn đề siêu hình** — thế giới thường hay vô thường, hữu biên hay vô biên; sinh mạng và thân là một hay khác; [Như Lai](/tra-cuu/nhu-lai/) sau khi chết có hay không (bốn lối) — thì ông sẽ bỏ học pháp, hoàn tục. Thế Tôn vặn lại: Ngài chưa từng hứa trả lời, mà Māluṅkyaputta cũng chưa từng xin như điều kiện. Rồi Ngài kể ví dụ người trúng tên độc đòi biết đủ gốc tích mũi tên mới chịu rút — người ấy sẽ chết trước khi biết hết. Dù giữ quan điểm nào thì **sanh, già, chết, sầu bi khổ ưu não** vẫn còn, nên Ngài để mười điều kia là [vô ký](/tra-cuu/vo-ky/) (không tuyên bố) và chỉ tuyên bố điều đưa đến giải thoát: **[Bốn Thánh Đế](/tra-cuu/tu-dieu-de/)**.
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA221 — Kinh Tiễn Dụ](/blog/ma221-kinh-tien-du-tien-du-kinh/). Khác lớn nhất: bản Hán để Thế Tôn khiển trách Māluṅkyaputta rồi **quay sang giảng cho cả chúng Tỳ-kheo** (kết "các Tỳ-kheo hoan hỷ phụng hành"), còn bản Pāḷi này là cuộc đối thoại riêng, cuối kinh một mình Māluṅkyaputta hoan hỷ tín thọ.
+
 ## Bối cảnh
 
 Kinh mở đầu rất gọn: không có người thứ ba, không có câu chuyện dẫn nhập. Thế Tôn đang trú tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), nơi tịnh xá do ông [Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc) dâng cúng. Nhân vật của kinh là Tôn giả [Māluṅkyaputta](/tra-cuu/malunkyaputta/) — một vị tỳ-kheo trong Tăng đoàn — và toàn bộ bài giảng nảy ra từ một ý nghĩ khởi lên khi ông ngồi một mình. Tên kinh có chữ *cūḷa* ("tiểu, nhỏ") để phân biệt với Đại Kinh Māluṅkya (MN64) bàn về năm hạ phần kiết sử.
@@ -201,7 +203,7 @@ Khác với nhiều bài kết bằng lời quy y của người ngoài đạo, 
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, Tiểu Kinh Māluṅkya có bản **Hán tạng** song song là **MA221** (Trung A-hàm 221, <span class="han">箭喻經</span> — *Tiễn Dụ Kinh*, "Kinh Ví Dụ Mũi Tên"), và một bản Hán dịch lẻ (<span class="han">佛說箭喻經</span>, T94). Các bản này **chưa có trên trang và chưa được đối chiếu chi tiết** trong bài này; khi bản MA221 được dựng, phần so sánh mở đầu, danh sách chi tiết mũi tên và khung kết sẽ được bổ sung. Điểm chắc chắn ở cấp giáo lý: cả truyền thống Pāḷi lẫn nhan đề Hán đều lấy **ví dụ mũi tên** làm trục, và đều hướng tới kết luận giữ im lặng trước các câu hỏi siêu hình để tập trung vào đoạn khổ.
+Theo danh mục tương đương của SuttaCentral, Tiểu Kinh Māluṅkya có bản **Hán tạng** song song là **MA221** (Trung A-hàm 221, <span class="han">箭喻經</span> — *Tiễn Dụ Kinh*, "Kinh Ví Dụ Mũi Tên"), một bản Hán dịch lẻ (<span class="han">佛說箭喻經</span>, T94) và một đoạn dẫn trong <span class="han">大智度論</span> (*Đại Trí Độ Luận*, T1509.15). Bản **MA221 nay đã có trên trang** — xem [MA221 — Kinh Tiễn Dụ](/blog/ma221-kinh-tien-du-tien-du-kinh/) để đối chiếu chi tiết mở đầu, danh sách mũi tên và khung kết; bản Hán dịch lẻ T94 và đoạn Đại Trí Độ Luận thì **chưa đối chiếu**. Điểm chắc chắn ở cấp giáo lý: cả truyền thống Pāḷi lẫn nhan đề Hán đều lấy **ví dụ mũi tên** làm trục, và đều hướng tới kết luận giữ im lặng trước các câu hỏi siêu hình để tập trung vào đoạn khổ. Khác biệt nổi nhất của bản Hán: lời quở một người được chuyển thành **bài pháp công khai cho chúng Tỳ-kheo**.
 
 ## Tra cứu trong bài
 
@@ -219,4 +221,5 @@ Theo danh mục tương đương của SuttaCentral, Tiểu Kinh Māluṅkya có
 - Bản Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn63/vi/minh_chau](https://suttacentral.net/mn63/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato, *The Shorter Discourse With Māluṅkyaputta*: [suttacentral.net/mn63/en/sujato](https://suttacentral.net/mn63/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn63](https://suttacentral.net/mn63) (API parallels, tra ngày 24/10/2026)
+- Bản Hán tương đương (song tạng) — MA221 *Tiễn Dụ Kinh*: [MA221 — Kinh Tiễn Dụ](/blog/ma221-kinh-tien-du-tien-du-kinh/)
 - Chú giải (Papañcasūdanī) — bản Việt *Chú Giải Trung Bộ Kinh*: [vietheravada.net (chugiaitrungbokinh.pdf)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); phần Tiểu Kinh Māluṅkya tham khảo thêm bản Thái–Việt tại [sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/kinh-so-63-giai-thich-tieu-kinh-malukya.html) — các điểm Chú giải nêu trong bài (nghĩa *moghapurisa*, *ko santo kaṁ paccācikkhasi*, chú thích loài vật ở gân cuốn tên) **chưa đối chiếu** với bản Pāḷi gốc.

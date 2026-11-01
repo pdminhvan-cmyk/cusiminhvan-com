@@ -3,6 +3,8 @@ term: "Gia chủ Dasama"
 type: nhan-vat
 summary: "Gia chủ giàu có người thành Bát Thành (Aṭṭhaka); thỉnh pháp Tôn giả Ānanda và nghe mười một cửa bất tử trong MN52."
 posts:
+  - slug: "ma217-kinh-bat-thanh-bat-thanh-kinh"
+    title: "MA217 - Kinh Bát Thành (Trung A-hàm 217, tương đương MN52)"
   - slug: "mn52-kinh-bat-thanh-atthakanagara"
     title: "MN52 - Kinh Bát Thành (Aṭṭhakanāgara Sutta)"
 related:

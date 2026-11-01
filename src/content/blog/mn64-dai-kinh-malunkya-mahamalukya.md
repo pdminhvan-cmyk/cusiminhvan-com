@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/), [Đức Phật](/tra-cuu/duc-phat/) hỏi chư Tỷ-kheo có nhớ **năm hạ phần kiết sử** không. Tôn giả Māluṅkyaputta kể đúng năm: thân kiến, nghi, giới cấm thủ, dục tham, sân — vậy mà Thế Tôn lại quở, vì ông hiểu kiết sử chỉ là thứ *bộc phát từng lúc*. Ngài đưa **ví dụ đứa con nít** nằm ngửa: nó chưa có khái niệm "thân", "pháp", "giới"… nên chưa khởi các kiết sử ấy, nhưng **tùy miên** (khuynh hướng ngủ ngầm) vẫn nằm sẵn trong nó. [Tôn giả Ānanda](/tra-cuu/ananda/) thỉnh Phật giảng rộng. Thế Tôn phân biệt kẻ vô văn phàm phu (bị kiết sử trói) với bậc Thánh đệ tử (đoạn kiết sử *cùng với tùy miên*), rồi dạy phải nương **con đường** mới đoạn được — như phải đẽo vỏ, đẽo giác mới tới lõi cây; như người lực sĩ mới lội qua được sông Hằng. Con đường ấy là lấy **bảy cấp thiền chứng** (bốn thiền và ba vô sắc tới Vô sở hữu xứ) làm bệ, rồi quán năm uẩn trong đó là vô thường, khổ, vô ngã mà hướng tâm về [Niết-bàn](/tra-cuu/niet-ban/) — đắc quả [A-la-hán](/tra-cuu/a-la-han/), hoặc ít nhất thành [bậc Bất lai](/tra-cuu/bat-lai/). Cuối kinh, Ānanda hỏi vì sao cùng con đường ấy mà người thì chứng **tâm giải thoát**, người thì **tuệ giải thoát**; Thế Tôn đáp gọn: do **sự sai khác về căn tánh**.
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA205 - Kinh Ngũ Hạ Phần Kết (Trung A-hàm 205)](/blog/ma205-kinh-ngu-ha-phan-ket-ngu-ha-phan-ket-kinh/). Ở mỗi bậc thiền, bản Hán chỉ nói gọn "quán sự hưng suy của thọ" (không quán năm uẩn theo mười một cách), lại thêm hai ảnh dụ **chiếc bè** và **cây chuối không lõi**, và kết ở chỗ "căn cơ hơn kém nên tu có tinh có thô" chứ không phân tâm giải thoát / tuệ giải thoát.
+
 ## Bối cảnh
 
 Bài kinh này không mở đầu bằng một câu chuyện dẫn nhập; Thế Tôn chủ động nêu vấn đề với chúng Tỷ-kheo. Hai nhân vật đối thoại là [Tôn giả Māluṅkyaputta](/tra-cuu/malunkyaputta/) — người bị Thế Tôn gạn lại cách hiểu — và [Tôn giả Ānanda](/tra-cuu/ananda/), vị thị giả đứng ra thỉnh Phật giảng rộng. "Năm hạ phần kiết sử" (*pañca orambhāgiyāni saṁyojanāni*) là năm [kiết sử](/tra-cuu/kiet-su/) trói chúng sinh vào cõi dục; đoạn trừ trọn vẹn năm này là dấu của [bậc Bất lai](/tra-cuu/bat-lai/). Theo dòng kết tạng, đây là bài thứ tư của phẩm — *"Mahāmālukyasuttaṁ niṭṭhitaṁ catutthaṁ"* — nên gọi là **Đại** kinh Mālunkya để phân biệt với Tiểu kinh Mālunkya (MN63) đứng ngay trước.
@@ -226,11 +228,11 @@ Nghe xong, Ānanda nêu một thắc mắc tinh tế: nếu chỉ có **một** 
 
 Theo danh mục tương đương của SuttaCentral (tra ngày 24/10/2026), MN64 có các bản song song:
 
-- **Hán tạng — [Trung A-hàm 205](https://suttacentral.net/ma205/lzh/taisho), <span class="han">五下分結經</span> (Kinh Ngũ Hạ Phần Kiết)**, T 26.205 (T i 778). Có bản Việt của HT. [Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/). Đây là bản Hán tương đương trực tiếp; site **chưa đăng** bài MA205 nên chưa đặt liên kết song tạng. **Chưa đối chiếu** chi tiết trong bài này.
+- **Hán tạng — [Trung A-hàm 205](https://suttacentral.net/ma205/lzh/taisho), <span class="han">五下分結經</span> (Kinh Ngũ Hạ Phần Kiết)**, T 26.205 (T i 778). Có bản Việt của HT. [Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/). Đây là bản Hán tương đương trực tiếp, nay đã đăng: [MA205 - Kinh Ngũ Hạ Phần Kết](/blog/ma205-kinh-ngu-ha-phan-ket-ngu-ha-phan-ket-kinh/) — xem bảng đối chiếu Pāḷi–Hán ở bài ấy.
 - **Mảnh Sanskrit** SHT (SHT 1279, 2155) — **chưa đối chiếu**.
 - **Song song từng phần** (đoạn §9–15, con đường qua thiền): [Kinh Bát Thành — MN52, cũng là AN 11.16 (*Aṭṭhakanāgarasutta*)](/blog/mn52-kinh-bat-thanh-atthakanagara/), giảng cho gia chủ [Dasama](/tra-cuu/dasama/). Hai bài dùng chung công thức "lấy trạng thái định vừa chứng làm đối tượng quán vô thường, hướng tâm về bất tử giới", và cùng **dừng ở Vô sở hữu xứ** (mỗi chặng là một chỗ hoặc đoạn tận lậu hoặc, hoặc đoạn năm hạ phần kiết sử thành Bất lai). Khác biệt: MN64 chỉ nêu **bảy** chặng (bốn thiền + ba định vô sắc), còn Kinh Bát Thành kê **mười một** "cửa bất tử" vì có thêm bốn vô lượng tâm (từ, bi, hỷ, xả). Ngoài ra, Kinh Bát Thành không có phần năm hạ phần kiết sử và ví dụ đứa con nít ở đầu.
 
-Việc đối chiếu đầy đủ với MA205 xin để dành cho bài Hán tương đương khi được viết.
+Việc đối chiếu đầy đủ với MA205 được trình bày ở [bài Hán tương đương MA205](/blog/ma205-kinh-ngu-ha-phan-ket-ngu-ha-phan-ket-kinh/).
 
 ## Tra cứu trong bài
 
@@ -248,6 +250,6 @@ Việc đối chiếu đầy đủ với MA205 xin để dành cho bài Hán tư
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn64/vi/minh_chau](https://suttacentral.net/mn64/vi/minh_chau)
 - English — Bhikkhu Sujato, *The Longer Discourse With Māluṅkya*: [suttacentral.net/mn64/en/sujato](https://suttacentral.net/mn64/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn64](https://suttacentral.net/mn64) (API parallels, tra ngày 24/10/2026)
-- Hán tạng tương đương — Trung A-hàm 205 (<span class="han">五下分結經</span>): [suttacentral.net/ma205/lzh/taisho](https://suttacentral.net/ma205/lzh/taisho)
+- Hán tạng tương đương — Trung A-hàm 205 (<span class="han">五下分結經</span>): [MA205 - Kinh Ngũ Hạ Phần Kết](/blog/ma205-kinh-ngu-ha-phan-ket-ngu-ha-phan-ket-kinh/) · [suttacentral.net/ma205/lzh/taisho](https://suttacentral.net/ma205/lzh/taisho)
 - Song song từng phần — AN 11.16 (Kinh Bát Thành): [suttacentral.net/an11.16](https://suttacentral.net/an11.16)
 - Chú giải Trung Bộ (Papañcasūdanī), bản Thái–Việt (sudhamma.net); tham chiếu chung: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài có dẫn ý Chú giải ở phần Giải thích, **không** đưa lời Chú giải vào khối trích Chánh tạng.

@@ -3,6 +3,8 @@ term: "Du sĩ Potaliputta"
 type: nhan-vat
 summary: "Du sĩ ngoại đạo đặt vấn đề về nghiệp trong MN136."
 posts:
+  - slug: "ma217-kinh-bat-thanh-bat-thanh-kinh"
+    title: "MA217 - Kinh Bát Thành (Trung A-hàm 217, tương đương MN52)"
   - slug: "mn136-dai-kinh-nghiep-phan-biet"
     title: "MN136 — Đại Kinh Nghiệp Phân Biệt"
   - slug: "ma171-dai-nghiep-phan-biet"

@@ -33,6 +33,8 @@ posts:
     title: "MN135 - Tiểu Kinh Nghiệp Phân Biệt"
   - slug: "ma170-kinh-anh-vu"
     title: "MA170 - Kinh Anh Vũ"
+  - slug: "ma221-kinh-tien-du-tien-du-kinh"
+    title: "MA221 — Kinh Tiễn Dụ"
 related:
   - label: "Sāvatthī (Xá-vệ)"
     url: "/tra-cuu/savatthi/"

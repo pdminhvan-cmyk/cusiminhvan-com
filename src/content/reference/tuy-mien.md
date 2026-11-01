@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["anusaya", "tùy miên", "khuynh hướng ngủ ngầm"]
 summary: "Những phiền não ngủ ngầm, nằm sâu trong dòng tâm, chờ đủ duyên là trỗi dậy; kinh điển thường kể bảy thứ."
 posts:
+  - slug: "ma205-kinh-ngu-ha-phan-ket-ngu-ha-phan-ket-kinh"
+    title: "MA205 - Kinh Ngũ Hạ Phần Kết (Trung A-hàm 205)"
   - slug: "mn18-kinh-mat-hoan-madhupindika"
     title: "MN18 — Kinh Mật Hoàn"
   - slug: "ma115-kinh-mat-hoan-du-mat-hoan-du-kinh"

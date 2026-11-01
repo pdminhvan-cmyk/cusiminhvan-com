@@ -6,6 +6,8 @@ summary: "Vị tỳ-kheo nêu mười câu hỏi siêu hình, nhân vật chính
 posts:
   - slug: "mn63-tieu-kinh-malunkya-culamalukya"
     title: "MN63 — Tiểu Kinh Māluṅkya"
+  - slug: "ma221-kinh-tien-du-tien-du-kinh"
+    title: "MA221 — Kinh Tiễn Dụ"
 related:
   - label: "MN63 — Pāḷi"
     url: "https://suttacentral.net/mn63/pli/ms"

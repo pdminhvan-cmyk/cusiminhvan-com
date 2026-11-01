@@ -21,6 +21,8 @@ posts:
     title: "MA106 — Kinh Tưởng"
   - slug: "mn1-kinh-phap-mon-can-ban"
     title: "MN1 — Kinh Pháp Môn Căn Bản"
+  - slug: "ma221-kinh-tien-du-tien-du-kinh"
+    title: "MA221 — Kinh Tiễn Dụ"
 related:
   - label: "MN1 — Bhikkhu Bodhi"
     url: "https://suttacentral.net/mn1/en/bodhi"
