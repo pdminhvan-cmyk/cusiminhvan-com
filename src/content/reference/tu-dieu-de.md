@@ -3,6 +3,8 @@ term: "Tứ Diệu Đế"
 type: thuat-ngu
 summary: "Bốn chân lý cao quý: Khổ, Tập (nguyên nhân khổ), Diệt (chấm dứt khổ), Đạo (con đường diệt khổ). Nền tảng giáo lý nhà Phật."
 posts:
+  - slug: "ma182-kinh-ma-ap-ma-ap-kinh"
+    title: "MA182 - Kinh Mã Ấp (Trung A-hàm 182, tương đương MN39)"
   - slug: "ma204-kinh-la-ma-la-ma-kinh"
     title: "MA204 - Kinh La-ma (Trung A-hàm 204, tương đương MN26)"
   - slug: "ma10-kinh-lau-tan-lau-tan-kinh"

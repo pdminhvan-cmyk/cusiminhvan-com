@@ -1,0 +1,311 @@
+---
+title: "MA201 - Kinh Trà-đế (Trung A-hàm 201, tương đương MN38)"
+description: "Bản Hán kể chuyện tỳ-kheo Trà-đế chấp 'thức thường hằng đi suốt luân hồi'; Đức Phật lần theo mười hai duyên và ví dụ ngọn lửa, dẫn tới ái tận giải thoát."
+pubDate: 2026-11-01T09:00:00+07:00
+category: "kinh-dien"
+subcategory: "trung-a-ham"
+tags: ["trung a-ham", "ma201", "duyên khởi", "thức", "ái", "trà-đế", "luân hồi", "mười hai nhân duyên"]
+work: "Madhyamāgama (Trung A-hàm)"
+heroImage: "/images/posts/ma201-hero-v1.webp"
+heroAlt: "Đức Phật giảng pháp cho chúng Tỳ-kheo bên ngọn lửa trại — ví dụ thức sanh theo duyên, Kinh Trà-đế, MA201"
+source: "SuttaCentral — MA 201 (Kinh Trà-đế), Trung A-hàm (Madhyamāgama) bản Hán Taishō T26 kinh 201 + bản Việt HT. Thích Tuệ Sỹ"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Tỳ-kheo Trà-đế (Kê-hòa-đa Tử) ôm một ác kiến: chính *cái thức này* luân chuyển, tái sanh qua các đời mà "không đổi khác" — một tự ngã trá hình. [Đức Phật](/tra-cuu/duc-phat/) quở ông là "kẻ ngu si", vì Ngài chỉ dạy thức sanh **do [duyên khởi](/tra-cuu/duyen-khoi/)**, gọi tên theo duyên, như lửa gọi tên theo nhiên liệu. Từ đó Ngài dẫn chúng Tăng qua khung "chân thể" ba đề mục, trọn **mười hai nhân duyên** cả chiều lưu chuyển lẫn hoàn diệt, một loạt câu tự kiểm, rồi vòng luân hồi từ lúc thọ thai tới chỗ tham trước cảm thọ — và con đường ngược lại: không tham trước cảm thọ thì ái tận, [giải thoát](/tra-cuu/ai-tan-giai-thoat/). Kinh giảng tại [Xá-vệ](/tra-cuu/savatthi/), rừng Thắng lâm, [vườn Cấp cô độc](/tra-cuu/anathapindika/).
+
+> 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN38 - Đại Kinh Đoạn Tận Ái](/blog/mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya/). Khác lớn nhất: MN38 khai triển trọn lộ trình tu (giữ giới, hộ trì căn, bốn thiền) rồi mới tới giải thoát, còn bản Hán lược gần hết phần ấy nhưng bù lại thêm một loạt câu tự kiểm (giết cha mẹ, lễ cát tường, trì chú…) và dùng khung "chân thể" ba đề mục thay cho khung "cái đã sanh".
+
+## Bối cảnh
+
+Kinh thuộc **phẩm Đại** (<span class="han">大品</span>) của [Trung A-hàm](/tra-cuu/thich-tue-sy/), là kinh thứ 201, bản Hán do ngài Tăng-già-đề-bà (Saṅghadeva) dịch đời Đông Tấn, bản Việt của HT. Thích Tuệ Sỹ; cuối kinh ghi 4.691 chữ. Nhân duyên là một tỳ-kheo tên Trà-đế (<span class="han">嗏帝</span>), con người đánh cá (Kê-hòa-đa Tử) — tương đương tỳ-kheo Sāti trong bản Pāḷi — khởi một ác kiến về thức. Nơi giảng là [Xá-vệ](/tra-cuu/savatthi/), rừng Thắng lâm ([Kỳ Viên](/tra-cuu/ky-vien/), Jeta), [vườn Cấp cô độc](/tra-cuu/anathapindika/).
+
+<div class="kinh"><div class="kinh-head">Mở đầu - MA 201 ¶1</div><div class="kinh-body">
+<p class="han">我聞如是：一時，佛遊舍衛國，在勝林給孤獨園。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng lâm, vườn Cấp cô độc.</p>
+<span class="kinh-cite">MA 201 - T26 0766c01–c02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma201/vi/tue_sy" target="_blank" rel="noopener">ma201/vi/tue_sy</a>)</span>
+</div></div>
+
+## Tỳ-kheo Trà-đế và ác kiến "thức thường hằng"
+
+Lời Trà-đế nói gọn mà nguy hiểm: *cái thức này* luân chuyển, tái sanh "nhưng không đổi khác". Chính chữ "không đổi khác" biến thức thành một chủ thể thường hằng — một tự ngã trá hình đi tái sinh qua các đời.
+
+<div class="kinh"><div class="kinh-head">Ác kiến của Trà-đế - MA 201 ¶2</div><div class="kinh-body">
+<p class="han">生如是惡見：「我知世尊如是說法：『今此識，往生不更異。』」</p>
+<p class="viet">Bấy giờ Tỳ-kheo Trà-đế Kê-hòa-đa Tử sanh ác kiến như vầy: “Tôi hiểu Thế Tôn nói pháp như vầy: Ở đây, thức này luân chuyển và tái sanh, nhưng không đổi khác.”</p>
+<span class="kinh-cite">MA 201 - T26 0766c02–c04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma201/vi/tue_sy" target="_blank" rel="noopener">ma201/vi/tue_sy</a>)</span>
+</div></div>
+
+Các tỳ-kheo nghe tin liền tìm đến hỏi cho rõ rồi khiển trách: chớ xuyên tạc Thế Tôn, vì Ngài đã dùng vô lượng phương tiện dạy **thức do duyên mà khởi, có duyên thì sanh, không duyên thì diệt**. Nhưng Trà-đế vẫn cố chấp, một mực nói "đây là chân thật, ngoài ra đều hư vọng", lặp lại ba lần. Không khuyên được, các tỳ-kheo đứng dậy đến bạch lại toàn bộ sự việc với Thế Tôn (¶3-9).
+
+## Thế Tôn gọi Trà-đế và lời quở "kẻ ngu si"
+
+Thế Tôn sai một tỳ-kheo nhân danh Ngài gọi Trà-đế đến. Trà-đế đến đảnh lễ, ngồi một bên, và khi được hỏi lại vẫn xác nhận ác kiến ấy. Thế Tôn hỏi thẳng: "Thế nào là thức?" — câu trả lời để lộ trọn cái sai: với Trà-đế, thức là kẻ **nói năng, cảm thọ, hành động**, kẻ "tạo tác các nghiệp thiện ác chỗ này chỗ kia để rồi thọ báo" — tức một chủ thể thường hằng gánh nghiệp qua các đời.
+
+<div class="kinh"><div class="kinh-head">Trà-đế định nghĩa thức và lời quở - MA 201 ¶15</div><div class="kinh-body">
+<p class="han">何者識耶？」［口＊荼］帝比丘答曰：「世尊！謂此識說、覺、作、教作、起、等起，謂彼作善惡業而受報也。」</p>
+<p class="viet">“Thế nào là thức?”</p>
+<p class="viet">“Thức này nói năng, cảm thọ, hành động, và sai bảo hành động. Đứng dậy và sai bảo đứng dậy, nó tạo tác các nghiệp thiện ác chỗ này chỗ kia để rồi thọ báo.”</p>
+<span class="kinh-cite">MA 201 - T26 0767a10–a12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma201/vi/tue_sy" target="_blank" rel="noopener">ma201/vi/tue_sy</a>)</span>
+</div></div>
+
+Thế Tôn quở Trà-đế là **kẻ ngu si**, vạch rõ: "Ta không nói một chiều", ghi nhớ và hiểu điên đảo cả văn lẫn nghĩa nên xuyên tạc Ngài mà tự chuốc đại tội (¶16).
+
+## Thức sanh do duyên — ví dụ ngọn lửa
+
+Thế Tôn quay sang hỏi cả chúng Tăng: các ông có hiểu pháp Ta giống Trà-đế không? Chúng đáp *không*, và nhắc đúng điều Ngài dạy: **thức do duyên mà khởi, có duyên thì sanh, không duyên thì diệt** (¶17-19). Ngài khen, rồi khai triển cái lõi phá tà kiến: thức **sanh theo duyên và mang tên theo chính duyên ấy** — mắt duyên sắc sanh thức thì gọi là nhãn thức, cho đến ý duyên pháp thì gọi là ý thức; như lửa duyên cây thì gọi là *lửa cây*, duyên cỏ rác thì gọi là *lửa cỏ, lửa rác*.
+
+<div class="kinh"><div class="kinh-head">Thức có tên theo duyên, như lửa - MA 201 ¶20</div><div class="kinh-body">
+<p class="han">善哉！善哉！諸比丘！汝等知我如是說法。所以者何？我亦如是說，識因緣故起，我說識因緣故起，識有緣則生，無緣則滅，識隨所緣生，即彼緣。說緣眼色生識，生識已說眼識，如是耳、鼻、舌、身，意法生識，生識已說意識。猶若如火，隨所緣生，即彼緣，說緣木生火，說木火也。緣草糞聚火，說草糞聚火。如是識隨所緣生，即彼緣，說緣眼色生識，生識已說眼識。如是耳、鼻、舌、身，緣意法生識，生識已說意識。」</p>
+<p class="viet">“Lành thay! Lành thay! Này các Tỳ-kheo, các ngươi hiểu Ta pháp nói như vậy. Vì sao? Ta cũng nói pháp như vậy: ‘Thức do duyên mà sanh. Ta nói thức do duyên là khởi. Thức có duyên thì sanh, không duyên thì diệt.’ Thức tùy theo những gì nó duyên vào để sanh khởi mà gọi tên theo duyên ấy. Mắt duyên sắc sanh thức, thức sanh khởi ấy được gọi là nhãn thức. Tai, mũi, lưỡi, thân, ý cũng như vậy. Pháp duyên ý sanh thức, thức sanh khởi ấy được gọi là ý thức. Ví như lửa tùy theo những gì nó duyên vào để sanh khởi mà gọi theo duyên đó. Lửa duyên cây mà khởi được gọi là lửa cây. Lửa duyên cỏ rác mà sanh được gọi là lửa cỏ, lửa rác. Cũng vậy, thức tùy theo những gì nó duyên vào đó để sanh thì gọi tên theo duyên đó. Mắt duyên sắc sanh thức, thức sanh khởi ấy được gọi là nhãn thức. Tai, mũi, lưỡi, thân, ý cũng như vậy. Pháp duyên ý sanh thức, thức sanh khởi ấy gọi là ý thức.”</p>
+<span class="kinh-cite">MA 201 - T26 0767a22–0767b02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma201/vi/tue_sy" target="_blank" rel="noopener">ma201/vi/tue_sy</a>)</span>
+</div></div>
+
+![Minh hoạ: Đức Phật giảng pháp cho chúng Tỳ-kheo bên ngọn lửa trại — ví dụ thức sanh theo duyên, mang tên theo nhiên liệu, Kinh Trà-đế (MA201)](/images/posts/ma201-canh-lua-v1.webp)
+
+Thế Tôn khen chúng hiểu đúng, chỉ riêng Trà-đế hiểu điên đảo mà chuốc tội; Trà-đế bị quở ngay mặt, buồn rầu cúi đầu im lặng. Rồi Ngài tuyên bố sẽ nói **pháp rốt ráo, không phiền, không nhiệt, hằng hữu, bất biến** cho những người có trí quán sát (¶21-25).
+
+## Khuôn chung: "chân thể" — ba đề mục, năm chặng tuệ quán
+
+Pháp rốt ráo ấy được mở bằng một khung hỏi đáp lặp lại. Thế Tôn nêu **ba đề mục** rồi lần lượt áp lên chúng **năm chặng tuệ quán**:
+
+- **(a)** "Đây là một **chân thể** (<span class="han">真</span>)" — tức cái do duyên đã sanh.
+- **(b)** "**Như Lai** là một chân thể".
+- **(c)** "Khi Như Lai diệt rồi, cái gọi là chân thể ấy cũng là **pháp hủy diệt**".
+
+Vòng đầu (chặng "có thấy") được trích đủ làm khung; bốn chặng sau chỉ đổi "góc nhìn" đặt lên ba đề mục ấy.
+
+<div class="kinh"><div class="kinh-head">Ba đề mục, chặng "có thấy" - MA 201 ¶26-28</div><div class="kinh-body">
+<p class="han">佛言：「真說見耶？」比丘答曰：「唯然。世尊！」世尊告曰：「如來真說見耶？」比丘答曰：「唯然。世尊！」世尊告曰：「如來滅已，所有真彼亦滅法，見耶？」比丘答曰：「唯然。世尊！」</p>
+<p class="viet">“Đây là một chân thể, các ngươi có thấy chăng?”</p>
+<p class="viet">“Như Lai là một chân thể, các ngươi có thấy chăng?”</p>
+<p class="viet">“Khi Như Lai diệt rồi, cái được gọi là chân thể ấy cũng là pháp hủy diệt, các ngươi thấy chăng?”</p>
+<span class="kinh-cite">MA 201 - T26 0767b12–b16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma201/vi/tue_sy" target="_blank" rel="noopener">ma201/vi/tue_sy</a>)</span>
+</div></div>
+
+### 1. Có thấy (hiện quán) — ¶26-28
+(Khung trích ở trên.) Với cả ba đề mục, chúng Tăng đáp "thấy".
+
+### 2. Đã thấy — ¶29-31
+Cũng ba đề mục ấy, nay hỏi "các ngươi **đã thấy** chăng?" — đáp "đã thấy".
+
+### 3. Không còn nghi hoặc — ¶32-34
+Cũng ba đề mục, nay hỏi "các ngươi **có nghi hoặc** chăng?" — đáp "không".
+
+### 4. Do tuệ thấy như thật, nghi hoặc tiêu diệt — ¶35-37
+Cũng ba đề mục, nay hỏi "**do tuệ mà thấy chân thật** như vậy thì những nghi hoặc kia bị tiêu diệt chăng?" — đáp "bị tiêu diệt".
+
+### 5. Đã dứt sạch nghi hoặc — ¶38-40
+Cũng ba đề mục, nay hỏi "các ngươi **đã không còn nghi hoặc** chăng?" — đáp "không".
+
+### Bảng tổng hợp ba đề mục × năm chặng
+
+| Chặng | Câu hỏi áp cho cả ba đề mục (a) chân thể · (b) Như Lai · (c) Như Lai diệt | Chúng Tăng đáp |
+|---|---|---|
+| 1 (¶26-28) | Có **thấy** chăng? | Thấy |
+| 2 (¶29-31) | **Đã thấy** chăng? | Đã thấy |
+| 3 (¶32-34) | Có **nghi hoặc** chăng? | Không |
+| 4 (¶35-37) | Do **tuệ thấy chân thật**, nghi hoặc tiêu diệt chăng? | Bị tiêu diệt |
+| 5 (¶38-40) | **Đã hết nghi hoặc** chăng? | Không |
+
+## Ví dụ chiếc bè
+
+Thế Tôn cảnh báo: dù tri kiến này "thanh tịnh" đến đâu, nếu **chấp trước, tiếc nuối, thủ trì** nó thì đã quên ví dụ chiếc bè — pháp dạy là để *vượt qua*, không phải để *nắm giữ* (¶41). Chúng Tăng đáp đúng: chỉ khi **không** chấp trước mới hiểu được ví dụ ấy.
+
+<div class="kinh"><div class="kinh-head">Pháp như chiếc bè - MA 201 ¶42</div><div class="kinh-body">
+<p class="han">若汝等如是知、如是見，謂我此見如是清淨，不著彼、不惜彼、不守彼，欲令捨者，汝等知我長夜說栰喻法，知已所塞流開耶？」比丘答曰：「唯然。世尊！」</p>
+<p class="viet">‘Tri kiến này của tôi, nó thanh tịnh như vậy, nhưng không chấp trước nó, không tiếc nuối nó, không chủ trì nó, muốn xả bỏ nó’ và các ngươi biết Ta thường nói thí dụ chiếc bè, khi biết rồi những gì bị bít kín, có thể được mở chảy xuôi chăng?”</p>
+<p class="viet">“Bạch Thế Tôn, đúng vậy.”</p>
+<span class="kinh-cite">MA 201 - T26 0767c08–c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma201/vi/tue_sy" target="_blank" rel="noopener">ma201/vi/tue_sy</a>)</span>
+</div></div>
+
+## Lợi ích của tri kiến thanh tịnh: yểm ly, vô dục, như thật
+
+Nếu có kẻ **Dị học** đến hỏi tri kiến thanh tịnh ấy "có nghĩa lợi gì, công đức gì?" (¶43), chúng Tăng nên đáp: nghĩa lợi của nó là **yểm ly**, là **vô dục**, là **thấy biết như thật**.
+
+<div class="kinh"><div class="kinh-head">Nghĩa lợi: yểm ly, vô dục, như thật - MA 201 ¶44</div><div class="kinh-body">
+<p class="han">若有異學來問我：『賢者！汝等若有如是清淨見，彼何義、何為、何功德？』者，我等當如是答：『諸賢！為厭義，為無欲義，為見知如真義故。』世尊！若異學來問我者，我等當如是答。</p>
+<p class="viet">‘Này chư Hiền, nghĩa lợi đó là yểm ly, nghĩa lợi đó là vô dục, nghĩa lợi đó là thấy biết như thật.’</p>
+<span class="kinh-cite">MA 201 - T26 0767c15–c19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma201/vi/tue_sy" target="_blank" rel="noopener">ma201/vi/tue_sy</a>)</span>
+</div></div>
+
+## Bốn loại thực phẩm và gốc rễ tham ái
+
+Thế Tôn chỉ ra **bốn loại thực phẩm** nuôi dưỡng hữu tình: (1) đoàn thực thô hoặc tế, (2) xúc (cánh lạc), (3) ý tư (ý niệm), (4) thức. Rồi Ngài truy ngược: bốn thực phẩm lấy **ái** làm nhân — ái lấy thọ, thọ lấy xúc, xúc lấy sáu xứ, sáu xứ lấy danh sắc, danh sắc lấy thức, thức lấy hành, hành lấy vô minh.
+
+<div class="kinh"><div class="kinh-head">Bốn loại thực phẩm, gốc là ái - MA 201 ¶45</div><div class="kinh-body">
+<p class="han">此所說觀，一曰摶食麤細，二曰更樂，三曰意念，四曰識也。此四食何因、何習？從何而生？由何有耶？彼四食者，因愛、習愛，從愛而生，由愛有也。</p>
+<p class="viet">Đây được nói là sự quán sát: một là thực phẩm phần đoạn, thô hoặc tế, nghi hoặc xúc; ba là ý tư, bốn là thức. Bốn loại thực phẩm này lấy gì làm nhân, do cái gì mà tập khởi, từ đâu mà sanh, do đâu mà có? Bốn loại thực phẩm ấy, lấy ái làm nhân, do ái mà tập khởi, từ ái mà sanh, duyên ái mà có.</p>
+<span class="kinh-cite">MA 201 - T26 0767c20–c24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma201/vi/tue_sy" target="_blank" rel="noopener">ma201/vi/tue_sy</a>)</span>
+</div></div>
+
+**Ghi chú bản dịch (§6.4).** Dòng kể bốn thực phẩm trong bản Việt — "…thô hoặc tế, nghi hoặc xúc; ba là ý tư…" — rơi mất chữ "hai"; bản Hán rõ: <span class="han">二曰更樂</span> = "thứ hai là xúc". Cũng nên lưu ý cách dịch chữ của bản Hán Trung A-hàm: <span class="han">更樂</span> = *xúc* (phassa), <span class="han">覺</span> = *thọ* (vedanā), <span class="han">受</span> = *thủ* (upādāna) — HT. Thích Tuệ Sỹ đã chuẩn hoá về thuật ngữ quen thuộc trong bản Việt.
+
+## Mười hai nhân duyên — chiều lưu chuyển
+
+Từ chỗ truy nguyên bốn thực phẩm, Thế Tôn phát biểu trọn chuỗi [duyên khởi](/tra-cuu/duyen-khoi/) chiều lưu chuyển: vô minh → hành → thức → danh sắc → sáu xứ → xúc → [thọ](/tra-cuu/tho-vedana/) → ái → [thủ](/tra-cuu/thu-upadana/) → hữu → sanh → già chết, sầu bi khổ não.
+
+<div class="kinh"><div class="kinh-head">Chuỗi lưu chuyển đầy đủ - MA 201 ¶68</div><div class="kinh-body">
+<p class="han">是為緣無明有行，緣行有識，緣識有名色，緣名色有六處，緣六處有更樂，緣更樂有覺，緣覺有愛，緣愛有受，緣受有有，緣有有生，緣生有老死、愁慼、啼哭、憂苦、懊惱可得生，如是此淳大苦陰生。</p>
+<p class="viet">“Đây là duyên vô minh có hành, duyên hành có thức, duyên thức có danh sắc, duyên danh sắc có sáu xứ, duyên sáu xứ có xúc, duyên xúc có thọ, duyên thọ có ái, duyên ái có thủ, duyên thủ có hữu, duyên hữu có sanh, duyên sanh có già, chết, sầu bi, khóc lóc, ưu khổ, áo não. Như vậy, toàn bộ khối lớn khổ đau này phát sanh.”</p>
+<span class="kinh-cite">MA 201 - T26 0768b13–b18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma201/vi/tue_sy" target="_blank" rel="noopener">ma201/vi/tue_sy</a>)</span>
+</div></div>
+
+![Sơ đồ mười hai nhân duyên trong Kinh Trà-đế (MA201): vô minh → hành → thức → danh sắc → sáu xứ → xúc → thọ → ái → thủ → hữu → sanh → già chết; chiều lưu chuyển và chiều hoàn diệt, ái là chỗ bản lề](/images/posts/ma201-so-do-duyen-khoi-v1.webp)
+
+Thế Tôn không để chúng "thuộc lòng": Ngài đi lại **từng mắt xích** bằng hỏi đáp — "Duyên sanh có già chết, ý các ngươi nghĩ sao?" — chúng xác nhận từng cặp, ngược lên tới "Duyên vô minh có hành", đủ mười một cặp (¶46-67), rồi Ngài ấn chứng "Ta cũng nói như vậy" (¶69).
+
+### Bảng tổng hợp mười một cặp (chiều lưu chuyển)
+
+| # | Nhân (duyên) | Quả | Chữ Hán |
+|---|---|---|---|
+| 1 | Vô minh | Hành | <span class="han">無明 → 行</span> |
+| 2 | Hành | Thức | <span class="han">行 → 識</span> |
+| 3 | Thức | Danh sắc | <span class="han">識 → 名色</span> |
+| 4 | Danh sắc | Sáu xứ | <span class="han">名色 → 六處</span> |
+| 5 | Sáu xứ | Xúc | <span class="han">六處 → 更樂</span> |
+| 6 | Xúc | Thọ | <span class="han">更樂 → 覺</span> |
+| 7 | Thọ | Ái | <span class="han">覺 → 愛</span> |
+| 8 | Ái | Thủ | <span class="han">愛 → 受</span> |
+| 9 | Thủ | Hữu | <span class="han">受 → 有</span> |
+| 10 | Hữu | Sanh | <span class="han">有 → 生</span> |
+| 11 | Sanh | Già chết | <span class="han">生 → 老死</span> |
+
+## Mười hai nhân duyên — chiều hoàn diệt
+
+Chiều hoàn diệt là tấm gương soi ngược: vô minh diệt thì hành diệt, hành diệt thì thức diệt… cho đến sanh diệt thì già chết, sầu bi khổ não đều diệt.
+
+<div class="kinh"><div class="kinh-head">Chuỗi hoàn diệt đầy đủ - MA 201 ¶92</div><div class="kinh-body">
+<p class="han">是為無明滅則行滅，行滅則識滅，識滅則名色滅，名色滅則六處滅，六處滅則更樂滅，更樂滅則覺滅，覺滅則愛滅，愛滅則受滅，受滅則有滅，有滅則生滅，生滅則老死滅，愁慼、啼哭、憂苦、懊惱可得滅，如是此淳大苦陰滅。</p>
+<p class="viet">“Đây là vô minh diệt thì hành diệt, hành diệt thì thức diệt, thức diệt thì danh sắc diệt, danh sắc diệt thì sáu xứ diệt, sáu xứ diệt thì xúc diệt, xúc diệt thì thọ diệt, thọ diệt thì ái diệt, ái diệt thì thủ diệt, thủ diệt thì hữu diệt, hữu diệt thì sanh diệt, sanh diệt thì già, chết diệt, sầu bi, khóc lóc, ưu não diệt. Như vậy, toàn vẹn khối lớn khổ này bị diệt.”</p>
+<span class="kinh-cite">MA 201 - T26 0768c27–0769a03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma201/vi/tue_sy" target="_blank" rel="noopener">ma201/vi/tue_sy</a>)</span>
+</div></div>
+
+Cũng như chiều thuận, Thế Tôn đi lại từng mắt xích của chiều diệt bằng hỏi đáp — "Sanh diệt thì già chết diệt, ý các ngươi nghĩ sao?" — đủ mười một cặp (¶70-91), rồi ấn chứng "Ta cũng nói như vậy" (¶93).
+
+### Bảng tổng hợp mười một cặp (chiều hoàn diệt)
+
+| # | Diệt | Nên diệt |
+|---|---|---|
+| 1 | Vô minh diệt | Hành diệt |
+| 2 | Hành diệt | Thức diệt |
+| 3 | Thức diệt | Danh sắc diệt |
+| 4 | Danh sắc diệt | Sáu xứ diệt |
+| 5 | Sáu xứ diệt | Xúc diệt |
+| 6 | Xúc diệt | Thọ diệt |
+| 7 | Thọ diệt | Ái diệt |
+| 8 | Ái diệt | Thủ diệt |
+| 9 | Thủ diệt | Hữu diệt |
+| 10 | Hữu diệt | Sanh diệt |
+| 11 | Sanh diệt | Già chết (sầu bi khổ não) diệt |
+
+## Tự kiểm: nếu đã thật thấy biết
+
+Thế Tôn khen, rồi đặt một **loạt câu tự kiểm** cùng một khuôn: "Nếu các ngươi biết như vậy, thấy như vậy, các ngươi có… chăng?" — chúng Tăng đều đáp **không** (không còn hý luận về tự ngã ba thời, không còn mê tín tà chấp), chỉ câu cuối đáp **có** (điều tự mình biết, tự mình thấy, tự mình giác).
+
+<div class="kinh"><div class="kinh-head">Tự kiểm: không hý luận quá khứ - MA 201 ¶94</div><div class="kinh-body">
+<p class="han">汝等頗於過去作是念：『我過去時有，我過去時無。云何過去時有？何由過去時有耶？』</p>
+<p class="viet">các ngươi đối với quá khứ có nghĩ: ‘Ta có trong thời quá khứ, hay ta không có trong thời quá khứ? Ta có trong thời quá khứ như thế nào? Do gì mà có trong thời quá khứ’ chăng?”</p>
+<span class="kinh-cite">MA 201 - T26 0769a10–a12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma201/vi/tue_sy" target="_blank" rel="noopener">ma201/vi/tue_sy</a>)</span>
+</div></div>
+
+### Bảng tổng hợp mười ba câu tự kiểm
+
+| # | Nếu đã thật thấy biết, các ngươi có… | Đáp |
+|---|---|---|
+| 1 (¶94) | nghĩ "ta có/không có trong **quá khứ**"? | Không |
+| 2 (¶95) | nghĩ "ta sẽ có/không có trong **vị lai**"? | Không |
+| 3 (¶96) | **nghi bên trong** "chúng sanh từ đâu đến, đi về đâu"? | Không |
+| 4 (¶97) | giết cha mẹ, hại đệ tử Phật, giết A-la-hán, phá Thánh chúng, làm đổ máu Phật? | Không |
+| 5 (¶98) | phạm giới, xả giới, bỏ đạo? | Không |
+| 6 (¶99) | bỏ nội đạo tìm ngoại đạo để cầu ruộng phước? | Không |
+| 7 (¶100) | nói với Sa-môn Bà-la-môn "thấy điều đáng thấy, biết điều đáng biết"? | Không |
+| 8 (¶101) | cho **lễ cát tường** là thanh tịnh? | Không |
+| 9 (¶102) | thấy kiến chấp lễ cát tường của ngoại đạo là chân thật? | Không |
+| 10 (¶103) | khi bệnh nặng, tìm ngoại đạo **trì chú** để thoát khổ? | Không |
+| 11 (¶104) | chấp thủ sự tái sanh (thọ tám hữu)? | Không |
+| 12 (¶105) | nói "Sa-môn Cù-đàm là Tôn sư" (vì nể, a dua)? | Không |
+| 13 (¶106) | tự biết, tự thấy, tự giác mà **tùy điều được hỏi đáp**? | Thật như vậy |
+
+Khép lại, Thế Tôn xác nhận Ngài đã **chân chánh điều ngự** chúng Tăng trong pháp rốt ráo, được biết–thấy–giác bởi chánh trí (¶107).
+
+## Vòng luân hồi: từ thọ thai đến trói buộc bởi ái
+
+Để cho thấy khổ uẩn tập khởi *cụ thể* nơi một con người, Thế Tôn kể vòng luân hồi từ lúc thọ thai. Một **bào thai thành hình** cần ba duyên hội đủ: cha mẹ giao hợp, người mẹ trong thời có thể thọ thai, và **hương ấm** (<span class="han">香陰</span>, gandhabba) đã đến; thai kéo dài chín hay mười tháng rồi sanh, được nuôi bằng máu — trong Thánh pháp, sữa mẹ được xem là máu.
+
+<div class="kinh"><div class="kinh-head">Ba duyên thọ thai - MA 201 ¶108</div><div class="kinh-body">
+<p class="han">復次三事合會入於母胎，父母聚集一處、母滿精堪耐、香陰已至。此三事合會入於母胎，母胎或持九月十月便生，生已以血長養，血者於聖法中，謂是母乳也。</p>
+<p class="viet">“Lại nữa, có ba sự kiện hội hợp để thác vào thai mẹ. Đó là cha mẹ tụ tập tại một chỗ, người mẹ trong thời kỳ có thể thọ thai, và hương ấm đã đến. Do ba sự kiện này hợp hội mà thác vào thai mẹ. Thai mẹ kéo dài chín tháng hay mười tháng rồi sanh. Sau rồi được nuôi dưỡng bằng máu. Máu đó ở trong Thánh pháp gọi là sữa mẹ.</p>
+<span class="kinh-cite">MA 201 - T26 0769b23–b27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma201/vi/tue_sy" target="_blank" rel="noopener">ma201/vi/tue_sy</a>)</span>
+</div></div>
+
+Đứa trẻ lớn lên, ăn cơm cháo; rồi **mắt thấy sắc thì ưa đẹp, ghét xấu**, không lập niệm tại thân với một tâm nhỏ mọn, không như thật biết tâm giải thoát, tuệ giải thoát — tai, mũi, lưỡi, thân, ý cũng vậy. Bất kỳ cảm thọ nào khởi lên (lạc, khổ, không lạc không khổ), nó đều **hoan lạc, tìm cầu, chấp thủ** cảm thọ ấy; do chấp thủ mà có thủ, duyên thủ có hữu, duyên hữu có sanh, già chết — khổ uẩn tập khởi. Thế Tôn gạn: như vậy chẳng phải là "đầy đủ tương tục **bị trói buộc bởi ái**" như tỳ-kheo Trà-đế sao? Chúng Tăng xác nhận đúng vậy (¶109-110).
+
+## Giải thoát: ái tận khi không còn tham trước cảm thọ
+
+Chiều ngược lại cũng khởi từ một con người, nhưng khi **Như Lai xuất thế** (đủ mười danh hiệu: Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc…) và vị ấy tu tập: mắt thấy sắc **không hoan lạc sắc đẹp, không ghét sắc xấu**, lập niệm tại thân với một **tâm vô lượng**, như thật biết tâm giải thoát, tuệ giải thoát, các pháp ác bất thiện bị diệt vô dư.
+
+<div class="kinh"><div class="kinh-head">Như Lai xuất thế, ái tận - MA 201 ¶111</div><div class="kinh-body">
+<p class="han">若時如來出世，無所著、等正覺、明行成為、善逝、世間解、無上士、道法御、天人師，號佛、眾祐。彼眼見色，於好色而不樂著，於惡色而不憎惡，立身念無量心，心解脫、慧解脫，知如真，所生惡不善法，滅盡無餘，敗壞無餘。</p>
+<p class="viet">“Nếu khi Như Lai xuất thế, Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, hiệu là Phật, Thế Tôn. Mắt vị ấy thấy sắc, nhưng đối với sắc đẹp không hoan lạc chấp trước, đối với sắc xấu không ghét bỏ. Vị ấy lập niệm tại thân với một tâm vô lượng, biết như thật là tâm giải thoát, tuệ giải thoát, các pháp ác bất thiện đã sanh bị tận diệt vô dư, bị hủy hoại không dư tàn.</p>
+<span class="kinh-cite">MA 201 - T26 0769c12–c17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma201/vi/tue_sy" target="_blank" rel="noopener">ma201/vi/tue_sy</a>)</span>
+</div></div>
+
+Tai, mũi, lưỡi, thân, ý cũng vậy. Với cảm thọ nào khởi lên, vị ấy **không hoan lạc, không tìm cầu, không chấp thủ**; nhờ đó, nếu có cảm thọ lạc thì nó liền diệt — lạc diệt thì thủ diệt, thủ diệt thì hữu diệt… cho đến sanh diệt thì già chết, sầu bi khổ não đều diệt. Thế Tôn gạn: như vậy chẳng phải là "đầy đủ **ái tận giải thoát**" sao? Chúng Tăng xác nhận đúng vậy (¶112-113).
+
+## Kết kinh
+
+Khi pháp này được công bố, ba ngàn đại thiên thế giới ba lần chấn động; vì thế kinh mang tên **"Ái tận giải thoát"** (<span class="han">愛盡解脫</span>). Các tỳ-kheo nghe Phật dạy xong, hoan hỷ phụng hành.
+
+<div class="kinh"><div class="kinh-head">Kết kinh - MA 201 ¶114-115</div><div class="kinh-body">
+<p class="han">說是法時，此三千大千世界三反震動，動、盡動，戰、盡戰，震、盡震。是故此經稱愛盡解脫。佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Khi pháp này được công bố, ba ngàn đại thiên thế giới ba lần chấn động, hết động lại động nữa, hết rung lại rung nữa, hết rền lại rền nữa. Cho nên kinh này gọi là: “Ái tận giải thoát.”<br>Đức Phật thuyết giảng như vậy, các Tỳ-kheo sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">MA 201 - T26 0769c28–0770a02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma201/vi/tue_sy" target="_blank" rel="noopener">ma201/vi/tue_sy</a>)</span>
+</div></div>
+
+## Giải thích
+
+**Ác kiến của Trà-đế là thường kiến, không phải "phủ nhận tái sinh".** Trà-đế *tin* có luân hồi, nhưng tin sai rằng có một cái thức **bất biến** ("không đổi khác") làm chủ thể xuyên suốt — một dạng [tự ngã](/tra-cuu/than-nga/) trá hình. Vì vậy khi bác bỏ, Đức Phật **không** bác bỏ tái sinh hay nghiệp quả; Ngài bác bỏ cái *thức thường hằng*, và khẳng định thức **do duyên khởi** — "có duyên thì sanh, không duyên thì diệt".
+
+**Ví dụ ngọn lửa nói gì.** Lửa không phải một "vật" di chuyển; nó được *định danh theo nhiên liệu* (lửa cây, lửa cỏ, lửa rác). Hết nhiên liệu, lửa tắt tại chỗ, không "nhảy" sang chỗ khác. Thức cũng thế: do mắt–sắc mà có nhãn thức, do ý–pháp mà có ý thức; không có một dòng thức duy nhất "đổi khác" mà vẫn là một. Tái sinh vì vậy là **dòng duyên khởi tiếp nối**, không phải sự di trú của một linh hồn (xem thêm [vô ngã](/tra-cuu/vo-nga/)).
+
+**Vì sao xen vào chuyện thọ thai và lộ trình giải thoát.** Sau khi lập xong lý duyên khởi, Thế Tôn cho thấy nó vận hành *trên một đời người cụ thể*: từ ba duyên hội đủ để thọ thai, lớn lên tới chỗ **tham trước cảm thọ** sanh ái — đó là vòng tập khởi. Cùng một con người ấy, nếu không còn tham trước cảm thọ thì ái tận, vòng khổ đoạn diệt. Mấu chốt bản lề nằm ở **thọ → ái**: cùng một cảm thọ, hoan lạc (tham trước) nó thì ái sanh, khổ uẩn tập khởi; không hoan lạc nó thì ái tận, khổ diệt — đó là lý do kinh mang tên "Ái tận giải thoát".
+
+## Đối chiếu các tạng
+
+Bài kinh có bản **Pāḷi tương đương đầy đủ** là **[MN38 - Đại Kinh Đoạn Tận Ái](/blog/mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya/)** (*Mahātaṇhāsaṅkhaya Sutta*): cùng câu chuyện tỳ-kheo Trà-đế / Sāti con người đánh cá, cùng tà kiến "thức thường hằng", cùng ví dụ ngọn lửa, cùng mười hai nhân duyên và chủ đề ái tận. Theo dữ liệu đối chiếu của SuttaCentral, đây là cặp song tạng "ma-mn". Hai bài khác nhau ở một số điểm đáng kể dưới đây.
+
+| Điểm | MA201 (bản Hán) | MN38 (bản Pāḷi) |
+|---|---|---|
+| Người ôm tà kiến | Trà-đế Kê-hòa-đa Tử (<span class="han">嗏帝</span>) | Sāti, con người đánh cá (*kevaṭṭaputta*) |
+| Nơi chốn | Xá-vệ, rừng Thắng lâm, vườn Cấp cô độc | Sāvatthī, Jetavana, vườn Cấp Cô Độc (như nhau) |
+| Ví dụ ngọn lửa | Ít nhiên liệu: lửa cây; lửa cỏ, rác | Sáu nhiên liệu: củi, vỏ bào, cỏ, phân bò, trấu, đống rác |
+| Khung tuệ quán | "Chân thể" (<span class="han">真</span>): **ba đề mục × năm chặng** | "Cái đã sanh" (*bhūta*): **năm vòng** góc nhìn |
+| Bốn loại thực phẩm | Có (đoàn thực, xúc, ý tư, thức) | Có (đoàn thực, xúc, tư niệm, thức) |
+| Mười hai nhân duyên | Đủ hai chiều; thuật ngữ Hán 更樂/覺/受 | Đủ hai chiều; thuật ngữ Pāḷi phassa/vedanā/upādāna |
+| Tự kiểm sau khi thấy biết | **Dài**: thêm giết cha mẹ, lễ cát tường, trì chú, thọ tám hữu… | **Vắn tắt**: không nể Đạo Sư, không a dua, không trở lui giới cấm |
+| Lộ trình tu (chiều diệt) | **Lược**: chỉ "Như Lai xuất thế + lập niệm, tâm vô lượng" | **Đầy đủ**: xuất gia → Thánh giới uẩn → hộ căn → chánh niệm → bỏ năm triền cái → bốn thiền |
+| Kết | Đất **ba lần chấn động**; kinh tên "Ái tận giải thoát" | Dặn thọ trì "ái tận giải thoát"; không có chi tiết chấn động |
+
+**Ghi chú thuật ngữ Hán.** Bản Hán Trung A-hàm dùng <span class="han">更樂</span> (xúc), <span class="han">覺</span> (thọ), <span class="han">受</span> (thủ), <span class="han">真</span> (chân thể ≈ *bhūta* "cái đã sanh"), <span class="han">嗏帝</span> (Trà-đế), <span class="han">愛盡</span> (ái tận) — khác cách dịch chuẩn về sau (<span class="han">觸/受/取</span>).
+
+Bản **Chú giải** của Trung A-hàm (Hán) hiện **chưa có trong kho tư liệu** của trang, nên phần duyên khởi và ý nghĩa chi tiết theo Chú giải **chưa đối chiếu** được ở bài này; có thể tham khảo Chú giải Pāḷi tương ứng trong bài MN38.
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Tỳ-kheo Trà-đế Kê-hòa-đa Tử (<span class="han">嗏帝</span>) — nhân vật của riêng kinh này, chưa có trang tra cứu.
+- **Địa danh:** [Xá-vệ](/tra-cuu/savatthi/) (Sāvatthī) · rừng Thắng lâm ([Kỳ Viên](/tra-cuu/ky-vien/), Jetavana) · [vườn Cấp cô độc](/tra-cuu/anathapindika/).
+- **Thuật ngữ:** [duyên khởi](/tra-cuu/duyen-khoi/) · [thọ](/tra-cuu/tho-vedana/) · [thủ](/tra-cuu/thu-upadana/) · [năm uẩn](/tra-cuu/ngu-uan/) · hương ấm ([gandhabba](/tra-cuu/gandhabba/)) · [ái tận giải thoát](/tra-cuu/ai-tan-giai-thoat/) · [vô ngã](/tra-cuu/vo-nga/) · [thần ngã](/tra-cuu/than-nga/) · [Niết-bàn](/tra-cuu/niet-ban/).
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/).
+
+<!-- coverage: ¶1=Bối cảnh, ¶2=ác kiến Trà-đế, ¶3-14=chúng Tăng khuyên can + bạch Phật + Phật gọi Trà-đế (prose), ¶15=Trà-đế định nghĩa thức + lời quở, ¶16-19=hỏi lại chúng Tăng, chúng đáp đúng (prose), ¶20=thức sanh do duyên, ví dụ lửa, ¶21-25=khen + Trà-đế im lặng + mở pháp rốt ráo (prose), ¶26-40=Khuôn chung "chân thể" (trích khung chặng 1) + 5 chặng + bảng, ¶41-42=ví dụ chiếc bè, ¶43-44=lợi ích tri kiến (yểm ly/vô dục/như thật), ¶45=bốn loại thực phẩm + truy nguyên, ¶46-69=12 nhân duyên chiều lưu chuyển (Khuôn chung + khối ¶68 + bảng), ¶70-93=12 nhân duyên chiều hoàn diệt (Khuôn chung + khối ¶92 + bảng), ¶94-107=tự kiểm (Khuôn chung + bảng 13 câu), ¶108=ba duyên thọ thai + tham trước cảm thọ, ¶109-110=đầy đủ tương tục trói buộc bởi ái, ¶111=Như Lai xuất thế + không tham trước + ái tận, ¶112-113=đầy đủ ái tận giải thoát, ¶114-115=Kết kinh (đất chấn động, hoan hỷ phụng hành) -->
+
+<!-- da-soat: ¶3-14=kể đủ ở prose mục "Tỳ-kheo Trà-đế" + "Thế Tôn gọi Trà-đế" (chúng Tăng hỏi, Trà-đế xác nhận + cố chấp "chân thật/hư vọng" ba lần, bạch Phật, Phật sai gọi, Trà-đế đến đảnh lễ, hỏi lại); ¶16=lời quở "kẻ ngu si, Ta không nói một chiều" kể ở prose; ¶17-19=Phật hỏi chúng, chúng đáp "thức do duyên khởi, có duyên thì sanh không duyên thì diệt" kể ở prose; ¶21-25=khen chúng + Trà-đế buồn rầu cúi đầu im lặng + Phật mở "pháp rốt ráo không phiền không nhiệt hằng hữu bất biến" kể ở prose; ¶29-40=bốn chặng còn lại của khung "chân thể" ở ### 2-5 + Bảng tổng hợp (ba đề mục × năm chặng); ¶41=vế "chấp tri kiến thanh tịnh" của ví dụ chiếc bè kể ở prose; ¶43=Phật nêu câu hỏi của kẻ Dị học kể ở prose; ¶45=phần truy nguyên ái→thọ→xúc→sáu xứ→danh sắc→thức→hành→vô minh và chuỗi lưu chuyển cuối ¶45 kể đủ ở prose mục "Bốn loại thực phẩm" + "chiều lưu chuyển"; ¶46-67=mười một cặp vấn đáp chiều lưu chuyển ở Bảng tổng hợp + prose; ¶69=Phật xác nhận "Ta cũng nói vậy" (lưu chuyển) kể ở prose; ¶70-91=mười một cặp vấn đáp chiều hoàn diệt ở Bảng tổng hợp + prose; ¶93=Phật xác nhận (hoàn diệt) kể ở prose; ¶95-106=mười hai câu tự kiểm còn lại ở Bảng tổng hợp mười ba câu; ¶107=Phật kết "Ta chân chánh điều ngự… chánh trí" kể ở prose; ¶108=phần sau ¶108 (đứa trẻ lớn, mắt thấy sắc tham trước cảm thọ → thủ → hữu → sanh → già chết; sáu căn lặp) kể đủ ở prose; ¶109-110=đầy đủ tương tục bị trói buộc bởi ái kể đủ ở prose; ¶111=phần sau ¶111 (sáu căn lặp; không tham trước cảm thọ → lạc diệt → thủ diệt → … → khổ diệt) kể ở prose; ¶112-113=đầy đủ ái tận giải thoát kể ở prose -->
+
+## Nguồn tham khảo
+
+- Nguyên văn Hán: [Trung A-hàm 201 — SuttaCentral (Taishō T26)](https://suttacentral.net/ma201/lzh/taisho)
+- Bản Việt: [HT. Thích Tuệ Sỹ — SuttaCentral](https://suttacentral.net/ma201/vi/tue_sy)
+- Song tạng (Pāḷi): [MN38 - Đại Kinh Đoạn Tận Ái](/blog/mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya/)
+- Chú giải Pāḷi (tham khảo — bài này không trích nội dung Chú giải): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

@@ -3,8 +3,8 @@ term: "Thiểu dục tri túc"
 type: thuat-ngu
 summary: "Ít ham muốn và biết đủ — nếp sống giản dị giúp tâm an, giảm khổ."
 posts:
-  - slug: "ma9-kinh-that-xa-that-xa-kinh"
-    title: "MA9 - Kinh Thất Xa"
+  - slug: "ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh"
+    title: "MA184 - Kinh Ngưu Giác Sa-la Lâm"
 related: []
 ---
 

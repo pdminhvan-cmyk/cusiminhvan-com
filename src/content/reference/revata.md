@@ -3,6 +3,8 @@ term: "Tôn giả Revata"
 type: nhan-vat
 summary: "Một Thượng tọa đệ tử lớn; trong MN32 nêu lý tưởng ưa tịnh cư, thành tựu chỉ-quán."
 posts:
+  - slug: "ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh"
+    title: "MA184 - Kinh Ngưu Giác Sa-la Lâm"
   - slug: "mn32-dai-kinh-rung-sung-bo-mahagosinga"
     title: "MN32 - Đại Kinh Rừng Sừng Bò"
 related:

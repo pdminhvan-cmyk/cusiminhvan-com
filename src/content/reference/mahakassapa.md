@@ -3,6 +3,8 @@ term: "Tôn giả Mahā Kassapa"
 type: nhan-vat
 summary: "Đại đệ tử của Đức Phật, bậc đầu-đà (khổ hạnh) đệ nhất; trong MN32 nêu lý tưởng tự hành và tán thán hạnh đầu-đà."
 posts:
+  - slug: "ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh"
+    title: "MA184 - Kinh Ngưu Giác Sa-la Lâm"
   - slug: "mn32-dai-kinh-rung-sung-bo-mahagosinga"
     title: "MN32 - Đại Kinh Rừng Sừng Bò"
 related:

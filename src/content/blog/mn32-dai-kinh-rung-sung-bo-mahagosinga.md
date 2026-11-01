@@ -2,6 +2,7 @@
 title: "MN32 - Đại Kinh Rừng Sừng Bò (Mahāgosiṅga Sutta)"
 description: "Sáu đại đệ tử ở rừng Gosinga, mỗi vị nêu một hạng Tỷ-kheo làm sáng chói khu rừng; Thế Tôn ấn chứng tất cả rồi chỉ ra lý tưởng của riêng Ngài."
 pubDate: 2026-10-24T09:00:00+07:00
+updatedDate: 2026-11-01T09:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn32", "gosinga", "rừng sừng bò", "sariputta", "đại đệ tử", "thiền"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Một đêm rằm, khu rừng ta-la [Gosinga](/tra-cuu/gosinga/) nở hoa tỏa hương. Năm vị đại đệ tử rủ nhau đến [Tôn giả Sāriputta](/tra-cuu/sariputta/) nghe pháp. Sāriputta hỏi lần lượt từng vị cùng một câu: **hạng Tỷ-kheo nào làm sáng chói khu rừng này?** Sáu câu trả lời thành sáu lý tưởng — [Ānanda](/tra-cuu/ananda/) đa văn, [Revata](/tra-cuu/revata/) ưa tịnh cư, [Anuruddha](/tra-cuu/anuruddha/) thiên nhãn, [Mahā Kassapa](/tra-cuu/mahakassapa/) hạnh đầu-đà, [Mahā Moggallāna](/tra-cuu/moggallana/) đàm luận Abhidhamma, còn Sāriputta thì điều phục được tâm. Cả nhóm đến thưa Thế Tôn, Ngài ấn chứng cả sáu "lần lượt đều khéo trả lời". Sau cùng Ngài nêu lý tưởng thứ bảy của chính mình: vị Tỷ-kheo ngồi kiết-già, **quyết không rời chỗ ngồi cho đến khi tâm giải thoát** các [lậu hoặc](/tra-cuu/lau-hoac/).
+
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA184 - Kinh Ngưu Giác Sa-la Lâm](/blog/ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh/). Bản Hán có **bảy** vị đáp (thêm Tôn giả Ca-chiên-diên luận A-tỳ-đàm và Tôn giả Mục-kiền-liên nói về thần thông), còn bản Pāḷi chỉ có sáu.
 
 ## Bối cảnh
 
@@ -215,7 +218,7 @@ So với [Tiểu Kinh Rừng Sừng Bò (MN31)](/blog/mn31-tieu-kinh-rung-sung-b
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** Trung A-hàm 184 <span class="han">牛角娑羅林經</span> (*Ngưu Giác Sa-la Lâm kinh*) — bản tương đương của MN32 (chưa đăng trên site; **chưa đối chiếu** chi tiết trong bài này).
+- **Hán tạng (song tạng):** [MA184 - Kinh Ngưu Giác Sa-la Lâm](/blog/ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh/) <span class="han">牛角娑羅林經</span> (*Ngưu Giác Sa-la Lâm kinh*) — bản tương đương **đầy đủ** của MN32. Khác chính: bản Hán có **bảy** vị đáp (thêm Ca-chiên-diên luận A-tỳ-đàm và Mục-kiền-liên nói thần thông), và hạnh đầu-đà của Ca-diếp liệt kê mười pháp thay vì mười bốn.
 - **Pāḷi liên quan:** [Tiểu Kinh Rừng Sừng Bò — MN31](/blog/mn31-tieu-kinh-rung-sung-bo/), cùng bối cảnh rừng Gosinga nhưng khác nhân vật và chủ đề (ba vị Anuruddha, Nandiya, Kimbila sống hòa hợp).
 - **English:** *The Longer Discourse at Gosiṅga* (Bhikkhu Sujato).
 
@@ -235,4 +238,5 @@ So với [Tiểu Kinh Rừng Sừng Bò (MN31)](/blog/mn31-tieu-kinh-rung-sung-b
 - English — Bhikkhu Sujato: [suttacentral.net/mn32/en/sujato](https://suttacentral.net/mn32/en/sujato)
 - Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 668–686: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Hán — Trung A-hàm 184: [suttacentral.net/ma184/lzh/taisho](https://suttacentral.net/ma184/lzh/taisho)
+- Bài song tạng (Hán) trên trang: [MA184 - Kinh Ngưu Giác Sa-la Lâm](/blog/ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh/)
 - Trang kinh: [suttacentral.net/mn32](https://suttacentral.net/mn32)

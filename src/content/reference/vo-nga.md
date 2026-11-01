@@ -3,6 +3,10 @@ term: "Vô ngã (anattā)"
 type: thuat-ngu
 summary: "Không có một cái \"tôi\" thường hằng, độc lập. Mọi thứ do duyên hợp mà thành."
 posts:
+  - slug: "ma201-kinh-tra-de-tra-de-kinh"
+    title: "MA201 — Kinh Trà-đế"
+  - slug: "mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya"
+    title: "MN38 — Đại Kinh Đoạn Tận Ái"
   - slug: "ma30-kinh-tuong-tich-du-tuong-tich-du-kinh"
     title: "MA30 — Kinh Tượng Tích Dụ"
   - slug: "ma200-kinh-a-le-tra-a-le-tra-kinh"

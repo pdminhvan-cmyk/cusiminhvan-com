@@ -4,6 +4,8 @@ type: dia-danh
 aliases: ["xóm ngựa", "assapura", "mã ấp", "馬邑"]
 summary: "Thị trấn của dân chúng Aṅga, nơi Đức Phật thuyết Đại kinh Xóm Ngựa (MN39) và Tiểu kinh Xóm Ngựa (MN40)."
 posts:
+  - slug: "ma182-kinh-ma-ap-ma-ap-kinh"
+    title: "MA182 - Kinh Mã Ấp (Trung A-hàm 182, tương đương MN39)"
   - slug: "mn39-dai-kinh-xom-ngua-mahaassapura"
     title: "MN39 - Đại Kinh Xóm Ngựa (Mahāassapura Sutta)"
 related:

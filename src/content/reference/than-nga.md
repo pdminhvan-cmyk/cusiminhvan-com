@@ -3,6 +3,8 @@ term: "Thần ngã (ātman, 神)"
 type: thuat-ngu
 summary: "Cái \"ngã\" thường hằng, làm chủ mà các học phái đương thời tin là bản thể của con người và vũ trụ; kinh Phật bác bỏ việc đồng nhất bất cứ pháp nào với nó."
 posts:
+  - slug: "ma201-kinh-tra-de-tra-de-kinh"
+    title: "MA201 — Kinh Trà-đế"
   - slug: "ma200-kinh-a-le-tra-a-le-tra-kinh"
     title: "MA200 - Kinh A-lê-tra (Trung A-hàm 200)"
   - slug: "ma103-kinh-su-tu-hong-su-tu-hong-kinh"

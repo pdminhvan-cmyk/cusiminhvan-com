@@ -3,6 +3,10 @@ term: "Năm uẩn (sắc, thọ, tưởng, hành, thức)"
 type: thuat-ngu
 summary: "Năm nhóm làm nên con người theo cách phân tích của kinh: sắc, thọ, tưởng, hành, thức — tất cả đều được quán 'không phải của ta, không phải là ta, không phải tự ngã của ta'."
 posts:
+  - slug: "ma201-kinh-tra-de-tra-de-kinh"
+    title: "MA201 — Kinh Trà-đế"
+  - slug: "mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya"
+    title: "MN38 — Đại Kinh Đoạn Tận Ái"
   - slug: "ma30-kinh-tuong-tich-du-tuong-tich-du-kinh"
     title: "MA30 — Kinh Tượng Tích Dụ"
   - slug: "ma200-kinh-a-le-tra-a-le-tra-kinh"

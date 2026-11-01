@@ -3,6 +3,8 @@ term: "Tôn giả Anuruddha"
 type: nhan-vat
 summary: "Đệ tử lớn của Đức Phật, thiên nhãn đệ nhất; người trả lời Đức Phật trong MN31/MA185."
 posts:
+  - slug: "ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh"
+    title: "MA184 - Kinh Ngưu Giác Sa-la Lâm"
   - slug: "mn31-tieu-kinh-rung-sung-bo"
     title: "MN31 — Tiểu Kinh Rừng Sừng Bò"
   - slug: "ma185-kinh-nguu-giac-sa-la-lam"

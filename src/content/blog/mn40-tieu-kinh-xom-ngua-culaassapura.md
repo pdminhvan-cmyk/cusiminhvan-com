@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại xã ấp Assapura (xóm Ngựa) xứ Aṅga, [Đức Phật](/tra-cuu/duc-phat/) nhắc các Tỷ-kheo: người đời gọi họ là [Sa-môn](/tra-cuu/sa-mon/) và họ tự nhận như vậy, nên phải sống cho **xứng với danh xưng ấy**. Ngài chỉ ra **mười hai cấu uế** của Sa-môn — tham dục, sân hận, phẫn nộ, tật đố, xan lẩn, man trá, xảo trá, tà kiến… — còn nguyên thì dù có đắp đại y vẫn chưa phải Sa-môn; sự xuất gia ấy ví như một thứ vũ khí tẩm độc bọc kín trong tấm y. **Mười hạnh** [khổ hạnh](/tra-cuu/kho-hanh/) bên ngoài (lõa thể, bện tóc, sống ngoài trời…) tự chúng cũng không gột nổi phiền não. Người thật xứng là Sa-môn khi đã đoạn mười hai cấu uế ấy; từ đó tâm hân hoan sanh định, tu **bốn vô lượng tâm** [từ – bi – hỷ – xả](/tra-cuu/tu-bi/). Như hồ sen mát đón người khát nước từ bốn phương, Pháp và Luật đón người từ **bốn giai cấp**; và tột cùng, ai **đoạn tận [lậu hoặc](/tra-cuu/lau-hoac/)** mới là Sa-môn theo nghĩa cao nhất.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA183 - Kinh Mã Ấp II (Trung A-hàm 183)](/blog/ma183-kinh-ma-ap-ma-ap-kinh/). Bản Hán dùng ẩn dụ **cái búa** bọc trong y thay cho vũ khí tẩm độc *mataja*, và kết bằng lối định nghĩa bốn danh hiệu Sa-môn – Bà-la-môn – Thánh – Tịnh dục thay cho "Sa-môn nhờ đoạn tận lậu hoặc".
+
 ## Bối cảnh
 
 Một thời [Đức Phật](/tra-cuu/duc-phat/) ở giữa dân chúng Aṅga (Ương già), tại một xã ấp tên là Assapura — "xóm Ngựa". Ngài gọi các Tỷ-kheo và mở đầu bằng chính cái tên mà người đời đặt cho họ: *samaṇa*, [Sa-môn](/tra-cuu/sa-mon/). Theo [Chú giải](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (Papañcasūdanī, tr. 794), duyên khởi của bài kinh này giống như bài liền trước — Đại kinh Xóm Ngựa (MN39) — cũng giảng tại Assapura về điều gì thật sự làm nên một Sa-môn.
@@ -210,7 +212,7 @@ Mặt khác, bài kinh không rơi vào chủ nghĩa khổ hạnh về tâm. Sau
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** bản tương đương là **Trung A-hàm 183** (<span class="han">馬邑經</span> — *Mã Ấp kinh*), cùng một "xóm Ngựa" với MN39/MN40. Bài trên site chưa đăng nên ở đây chưa đối chiếu từng đoạn.
+- **Hán tạng:** bản tương đương là **Trung A-hàm 183** (<span class="han">馬邑經</span> — *Mã Ấp kinh* II), cùng một "xóm Ngựa" với MN39/MN40 — đã đăng tại [MA183 - Kinh Mã Ấp II](/blog/ma183-kinh-ma-ap-ma-ap-kinh/). Khác biệt chính: bản Hán liệt kê **mười ba** cấu uế (so với mười hai ở đây), dùng ẩn dụ **cái búa** thay cho *mataja*, và kết bằng định nghĩa bốn danh hiệu Sa-môn/Bà-la-môn/Thánh/Tịnh dục.
 - **Pāḷi liên quan:** MN40 là bản "tiểu" đi cặp với **MN39 — Đại Kinh Xóm Ngựa** (*Mahāassapurasutta*), cùng giảng tại Assapura; MN39 khai triển rộng hơn về từng bước tu của một Sa-môn.
 - **Chú giải:** Papañcasūdanī — *Cūḷaassapurasuttavaṇṇanā*, bản Việt *Chú Giải Trung Bộ Kinh*, tr. 793–796.
 - **English:** *The Shorter Discourse at Assapura* (Bhikkhu Sujato).
@@ -231,4 +233,5 @@ Mặt khác, bài kinh không rơi vào chủ nghĩa khổ hạnh về tâm. Sau
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn40/vi/minh_chau](https://suttacentral.net/mn40/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn40/en/sujato](https://suttacentral.net/mn40/en/sujato)
 - Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 793–796: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Bài song tạng trên trang này: [MA183 - Kinh Mã Ấp II (Trung A-hàm 183)](/blog/ma183-kinh-ma-ap-ma-ap-kinh/)
 - Trang kinh: [suttacentral.net/mn40](https://suttacentral.net/mn40)

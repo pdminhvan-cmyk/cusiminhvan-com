@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tỳ-kheo Sāti, con người đánh cá, ôm một tà kiến: chính *cái thức này* dong ruổi, luân chuyển qua các đời mà "không đổi khác". Đức Phật gọi đó là "kẻ mê mờ", vì Ngài chưa từng dạy có một cái thức bất biến — Ngài dạy thức chỉ sanh **do [duyên khởi](/tra-cuu/duyen-khoi/)**, gọi tên theo duyên sanh ra nó, như lửa gọi tên theo nhiên liệu. Từ đó bài kinh mở ra toàn cảnh: thức cùng năm uẩn đều do duyên; bốn món ăn nuôi hữu tình đều lấy **ái** làm gốc; rồi trọn vẹn **mười hai chi phần duyên khởi** cả chiều sanh khởi lẫn chiều đoạn diệt, và con đường từ xuất gia, giữ giới, hộ trì căn, bốn thiền cho đến chỗ không còn hoan hỷ cảm thọ — ái tận, [giải thoát](/tra-cuu/niet-ban/). Kinh giảng tại [Sāvatthī](/tra-cuu/savatthi/), vườn [Cấp Cô Độc](/tra-cuu/anathapindika/).
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA201 - Kinh Trà-đế](/blog/ma201-kinh-tra-de-tra-de-kinh/). Khác lớn nhất: bản Pāḷi khai triển trọn lộ trình tu (giữ giới, hộ trì căn, bốn thiền), còn bản Hán lược gần hết phần ấy nhưng thêm một loạt câu tự kiểm và dùng khung "chân thể" ba đề mục thay cho khung "cái đã sanh".
+
 ## Bối cảnh
 
 Kinh được [Đức Phật](/tra-cuu/duc-phat/) giảng tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ Viên](/tra-cuu/ky-vien/) (Jetavana), khu vườn do ông [Cấp Cô Độc](/tra-cuu/anathapindika/) (Anāthapiṇḍika) dâng cúng. Nhân duyên là một tỳ-kheo tên Sāti, con của người đánh cá (*kevaṭṭaputta*), ôm một tà kiến về thức. Theo Chú giải (Papañcasūdanī, tr. 762), đây đích thị là **thường kiến** (*sassatadiṭṭhi*): Sāti nghe các chuyện Bổn Sanh — "thuở ấy Ta là Vessantara, là Mahosadha…" — rồi tự suy diễn rằng sắc, thọ, tưởng, hành thì diệt ở mỗi đời, chỉ riêng *thức* là thứ thường hằng chạy từ đời này sang đời khác.
@@ -357,7 +359,7 @@ Những chỗ người viết **chưa đối chiếu** được bản Hán: xin 
 
 ## Đối chiếu các tạng
 
-Bài kinh có bản **Hán tạng** tương đương là **Trung A-hàm 201 — Kinh Trà-đế** (<span class="han">嗏帝經</span>, MA201), kể cùng câu chuyện tỳ-kheo Sāti (Trà-đế, con người đánh cá) và cùng chủ đề thức do duyên. Bản Việt Trung A-hàm (HT. Thích Tuệ Sỹ dịch) có trong kho tư liệu; tại thời điểm viết bài này, bản MA201 **chưa được đăng** trên trang nên phần đối chiếu từng chi tiết (ví dụ cách triển khai mười hai duyên, danh sách giới, thứ tự các đoạn) **chưa được thực hiện** — sẽ bổ sung callout song tạng khi bài MA201 lên trang.
+Bài kinh có bản **Hán tạng** tương đương là **[MA201 - Kinh Trà-đế](/blog/ma201-kinh-tra-de-tra-de-kinh/)** (<span class="han">嗏帝經</span>, Trung A-hàm 201, HT. Thích Tuệ Sỹ dịch), kể cùng câu chuyện tỳ-kheo Sāti (Trà-đế, con người đánh cá) và cùng chủ đề thức do duyên. Khác biệt đáng kể: bản Hán **lược gần hết lộ trình tu** (không kê danh sách giới, năm triền cái, bốn thiền) mà bản Pāḷi khai triển rất dài; dùng khung **"chân thể"** ba đề mục (thay cho khung "cái đã sanh" năm vòng); **thêm một loạt câu tự kiểm** (giết cha mẹ, lễ cát tường, trì chú, thọ tám hữu…); ví dụ ngọn lửa ít nhiên liệu hơn; và kết bằng chi tiết đất **ba lần chấn động**. Đối chiếu từng chi tiết xem ở bài MA201.
 
 Theo dữ liệu đối chiếu của SuttaCentral, MN38 còn có các đoạn song hành rải rác trong Tương ưng/Tăng chi (các công thức duyên khởi, bốn món ăn), nhưng không phải một bài kinh tương đương trọn vẹn; bài này **chưa đối chiếu** các đoạn ấy.
 
@@ -378,3 +380,4 @@ Theo dữ liệu đối chiếu của SuttaCentral, MN38 còn có các đoạn s
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn38/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn38/en/sujato)
 - Chú giải: [Papañcasūdanī — Chú giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 761–772.
+- Song tạng (Hán): [MA201 - Kinh Trà-đế](/blog/ma201-kinh-tra-de-tra-de-kinh/)

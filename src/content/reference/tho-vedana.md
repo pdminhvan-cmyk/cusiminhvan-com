@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["thọ", "cảm thọ", "vedanā", "lạc thọ", "khổ thọ", "bất khổ bất lạc thọ"]
 summary: "Cảm giác dễ chịu, khó chịu hay trung tính khởi lên khi căn gặp cảnh; Thế Tôn phân tích thọ theo nhiều cách: 2, 3, 5, 6, 18, 36, 108."
 posts:
+  - slug: "ma201-kinh-tra-de-tra-de-kinh"
+    title: "MA201 — Kinh Trà-đế"
   - slug: "mn59-kinh-nhieu-cam-tho-bahuvedaniya"
     title: "MN59 — Kinh Nhiều Cảm Thọ (Bahuvedanīya Sutta)"
 related:

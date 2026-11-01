@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại giảng đường Lộc Mẫu ở [Sāvatthī](/tra-cuu/savatthi/), [Thiên chủ Sakka](/tra-cuu/sakka/) hỏi Đức Phật một câu rất gọn: nói vắn tắt thì đến mức nào một Tỷ-kheo được gọi là **[ái tận giải thoát](/tra-cuu/ai-tan-giai-thoat/)**, bậc tối thắng giữa chư Thiên và loài Người? Thế Tôn đáp bằng một công thức bảy nhịp: nghe "không một pháp nào đáng để thiên chấp" → thắng tri rồi biến tri mọi pháp → với bất kỳ cảm **thọ** nào đều quán **vô thường, ly tham, đoạn diệt, xả ly** → không chấp thủ → không phiền não → tự chứng [Niết-bàn](/tra-cuu/niet-ban/). Sakka hoan hỷ rồi biến mất. Tôn giả [Mục-kiền-liên](/tra-cuu/moggallana/) ngồi gần đó sinh nghi: vị Thiên chủ ấy có **thật sự hiểu** không? Ngài liền lên [cung trời Ba mươi ba](/tra-cuu/tavatimsa/) hỏi lại; Sakka lảng sang khoe lâu đài Vejayanta cho đến khi Mục-kiền-liên dùng ngón chân cái làm rung chuyển cả thiên cung — Sakka hoảng sợ, và lần này thuật lại trọn lời Phật, đúng từng chữ.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA83 - Kinh Trưởng Lão Thượng Tôn Thụy Miên](/blog/ma83-kinh-truong-lao-thuong-ton-thuy-mien/). Hai bản chỉ trùng ở **công thức quán thọ → ái tận giải thoát** (đặt ở đoạn cuối MA83); phần còn lại của MA83 là bài Phật dạy Mục-kiền-liên cách trừ buồn ngủ, hoàn toàn không có khung tự sự rung chuyển thiên cung của MN37.
+
 ## Bối cảnh
 
 Một thời Thế Tôn ở [Sāvatthī](/tra-cuu/savatthi/), tại Đông Viên (*Pubbārāma*), giảng đường Lộc Mẫu (*Migāramātupāsāda*). Theo Chú giải (tr. 747–748), "Lộc Mẫu" là bà **Visākhā**: tiền thân phát nguyện được làm đệ nhất thị giả của một vị Phật, đời này sinh ở Bhaddiya, chứng Tu-đà-hoàn ngay lần đầu gặp Thế Tôn, về sau được trưởng giả Migāra tôn làm mẹ nên gọi là *Migāramātā* (mẹ của Migāra); chính bà đã bỏ bộ trang sức *mahālatā* quý giá để xây tịnh xá Pubbārāma phía đông thành Sāvatthī. Đức Phật luân phiên an cư ở Jetavana và Pubbārāma; kinh này xảy ra trong kỳ Ngài ở Pubbārāma.
@@ -186,7 +188,7 @@ Phần tự sự không chỉ để trang trí. Việc Sakka ban đầu lảng t
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** bản được xếp tương đương là **Trung A-hàm 83** — <span class="han">長老上尊睡眠經</span>, *Kinh Trưởng Lão Thượng Tôn Thụy Miên*. Đáng lưu ý: phần lớn bản Hán này nói về việc Thế Tôn dạy Tôn giả Mahāmoggallāna cách **trừ buồn ngủ** (bối cảnh ở nước Bà-kì-sấu, không phải Sāvatthī), chỉ **đoạn cuối** mới chạm tới chủ đề ái tận giải thoát; như vậy MA83 và MN37 chỉ trùng ở lõi giáo lý sau cùng, khác hẳn về khung tự sự (không có cảnh rung chuyển thiên cung). Bản Hán **chưa đối chiếu từng đoạn** trên site này nên chưa đăng bài song tạng; sẽ bổ sung khi dựng bài MA83.
+- **Hán tạng:** bản được xếp tương đương là **Trung A-hàm 83** — <span class="han">長老上尊睡眠經</span>, *Kinh Trưởng Lão Thượng Tôn Thụy Miên*. Đáng lưu ý: phần lớn bản Hán này nói về việc Thế Tôn dạy Tôn giả Mahāmoggallāna cách **trừ buồn ngủ** (bối cảnh ở nước Bà-kì-sấu, không phải Sāvatthī), chỉ **đoạn cuối** mới chạm tới chủ đề ái tận giải thoát; như vậy MA83 và MN37 chỉ trùng ở lõi giáo lý sau cùng, khác hẳn về khung tự sự (không có cảnh rung chuyển thiên cung). Xem bài đầy đủ về bản Hán: [MA83 - Kinh Trưởng Lão Thượng Tôn Thụy Miên](/blog/ma83-kinh-truong-lao-thuong-ton-thuy-mien/) (bản Hán này tương đương đầy đủ với AN 7.61 Pacalāyamānasutta của Tăng Chi Bộ, chỉ trùng MN37 ở đoạn cuối).
 - **Tương Ưng bộ:** chủ đề Thiên chủ Sakka hỏi Phật về ái tận giải thoát cũng xuất hiện trong *Saṁyutta* (nhóm kinh về Sakka); **chưa đối chiếu** trong khuôn khổ bài này.
 - **English:** *The Shorter Discourse on the Ending of Craving* (Bhikkhu Sujato).
 
@@ -206,3 +208,4 @@ Phần tự sự không chỉ để trang trí. Việc Sakka ban đầu lảng t
 - English — Bhikkhu Sujato: [suttacentral.net/mn37/en/sujato](https://suttacentral.net/mn37/en/sujato)
 - Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 746–760: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Trang kinh: [suttacentral.net/mn37](https://suttacentral.net/mn37)
+- Bài song tạng (bản Hán, trùng đoạn cuối): [MA83 - Kinh Trưởng Lão Thượng Tôn Thụy Miên](/blog/ma83-kinh-truong-lao-thuong-ton-thuy-mien/)

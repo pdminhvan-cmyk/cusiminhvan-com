@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại xóm Ngựa (Assapura) thuộc xứ Aṅga, Đức Phật nhắc chư Tỷ-kheo: đã được dân chúng gọi là "Sa-môn" thì phải thực hành những pháp làm nên một Sa-môn thật, để danh xưng ấy chân chánh và của cúng dường mình thọ hưởng có kết quả lớn. Ngài vạch một lộ trình tăng tiến **chín pháp**: tàm quý → thân, khẩu, ý, sanh mạng thanh tịnh → hộ trì các căn → tiết độ ăn uống → chú tâm cảnh giác → chánh niệm tỉnh giác; sau mỗi bước đều có lời nhắc "chớ tự mãn khi còn việc đáng làm hơn". Kế đó là đoạn trừ **năm triền cái** (kèm năm ví dụ: nợ, bệnh, ngục, nô lệ, sa mạc), chứng **bốn tầng [thiền](/tra-cuu/thien-jhana/)**, rồi **[ba minh](/tra-cuu/tam-minh/)**: túc mạng, thiên nhãn và lậu tận. Khi lậu hoặc đã đoạn tận, vị ấy mới thật sự xứng **bảy danh hiệu** — Sa-môn, Bà-la-môn, bậc đã tắm sạch, bậc đã biết, bậc có học, bậc Thánh và [A-la-hán](/tra-cuu/a-la-han/).
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA182 - Kinh Mã Ấp (Trung A-hàm 182)](/blog/ma182-kinh-ma-ap-ma-ap-kinh/). Bản Hán gọn hơn nhiều: mở đầu thẳng bằng thân hành thanh tịnh (không có tàm quý), bỏ năm ví dụ triền cái và bốn ví dụ thiền, chỉ nêu lậu tận trí (một minh thay vì ba minh) và kết bằng bốn danh hiệu (thay vì bảy).
+
 ## Bối cảnh
 
 Kinh mở ra ở một địa điểm ít gặp: **Assapura** — "xóm Ngựa" — một thị trấn của dân chúng [Aṅga](/tra-cuu/assapura/) (Ương-già), xứ nằm về phía đông lưu vực sông Hằng. Khác với phần lớn các bài kinh dài vốn khởi từ một câu hỏi của người ngoài, ở đây [Đức Phật](/tra-cuu/duc-phat/) chủ động gọi chư Tỷ-kheo lại và tự nêu đề tài. Theo Chú giải (*Papañcasūdanī*, tr. 774–775), dân Assapura rất kính Tăng: thấy một vị mới xuất gia họ cũng trọng như bậc trưởng lão trăm tuổi hạ, gặp Tăng đi khất thực thì bỏ cả việc đồng áng để dọn chỗ ngồi, soạn nước, cúng dường rồi mới đi làm; câu chuyện đầu môi của họ chỉ là đức hạnh của chư Tăng. Thấy lòng tín kính ấy, Thế Tôn mới dạy bài kinh nhắc chư Tỷ-kheo sống sao cho xứng với của tín thí.
@@ -333,7 +335,7 @@ Một lưu ý nhỏ về bản dịch: cụm "hỷ lạc **do ly dục sanh**" (
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** bản tương đương là **Trung A-hàm 182 — Kinh Mã Ấp** (<span class="han">馬邑經</span>, *Assapura*), thuộc Phẩm Uế (T26). Trên cusiminhvan.com hiện **chưa đăng** bài MA182, nên bài này chưa đối chiếu chi tiết song tạng; sẽ bổ sung callout khi có bản Hán. (Ghi chú: Trung A-hàm còn một bài Mã Ấp thứ hai, MA183, tương đương **MN40 — Tiểu kinh Xóm ngựa**.)
+- **Hán tạng:** bản tương đương đầy đủ là **Trung A-hàm 182 — Kinh Mã Ấp** (<span class="han">馬邑經</span>, *Assapura*), thuộc Phẩm Song (<span class="han">雙品</span>, T26), **đã đăng** trên cusiminhvan.com — xem [bài MA182](/blog/ma182-kinh-ma-ap-ma-ap-kinh/) để đối chiếu chi tiết. Bản Hán gọn hơn: không có tàm quý, không có năm ví dụ triền cái và bốn ví dụ thiền, chỉ nêu lậu tận trí (một minh), kết bằng bốn danh hiệu (Sa-môn, Bà-la-môn, Thánh, Tịnh dục). (Ghi chú: Trung A-hàm còn một bài Mã Ấp thứ hai, MA183, tương đương **MN40 — Tiểu kinh Xóm ngựa**.)
 - **Pāḷi:** thứ tự "giới → thủ hộ căn → tiết độ ăn → cảnh giác → chánh niệm tỉnh giác → ly triền cái → bốn thiền → ba minh" trùng với khung tu tập trong nhiều kinh Trung Bộ (vd MN27, MN51, MN125); MN39 là một trong những bản trình bày đầy đủ nhất khung này.
 - **English:** *The Longer Discourse at Assapura* (Bhikkhu Sujato); *The Greater Discourse at Assapura* (Bhikkhu Ñāṇamoli & Bhikkhu Bodhi).
 
@@ -352,4 +354,5 @@ Một lưu ý nhỏ về bản dịch: cụm "hỷ lạc **do ly dục sanh**" (
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn39/vi/minh_chau](https://suttacentral.net/mn39/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn39/en/sujato](https://suttacentral.net/mn39/en/sujato)
 - Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 773–792: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Bài song tạng (Hán): [MA182 - Kinh Mã Ấp (Trung A-hàm 182)](/blog/ma182-kinh-ma-ap-ma-ap-kinh/)
 - Trang kinh: [suttacentral.net/mn39](https://suttacentral.net/mn39)

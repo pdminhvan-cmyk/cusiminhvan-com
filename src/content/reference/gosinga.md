@@ -3,6 +3,8 @@ term: "Rừng ta-la Gosiṅga (Ngưu Giác)"
 type: dia-danh
 summary: "Khu rừng cây ta-la 'Sừng Bò' gần Nādika, nơi ba Tôn giả Anuruddha, Nandiya, Kimbila tu tập."
 posts:
+  - slug: "ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh"
+    title: "MA184 - Kinh Ngưu Giác Sa-la Lâm"
   - slug: "mn31-tieu-kinh-rung-sung-bo"
     title: "MN31 — Tiểu Kinh Rừng Sừng Bò"
   - slug: "ma185-kinh-nguu-giac-sa-la-lam"
