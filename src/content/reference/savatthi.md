@@ -3,6 +3,8 @@ term: "Sāvatthī (Xá-vệ)"
 type: dia-danh
 summary: "Kinh đô nước Kosala; nơi có Kỳ Viên tịnh xá, bối cảnh nhiều bài kinh."
 posts:
+  - slug: "ma78-kinh-pham-thien-thinh-phat-pham-thien-thinh-phat-kinh"
+    title: "MA78 — Kinh Phạm Thiên Thỉnh Phật"
   - slug: "ma201-kinh-tra-de-tra-de-kinh"
     title: "MA201 — Kinh Trà-đế"
   - slug: "mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya"

@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Sakka", "Đế Thích", "Thiên chủ Đế Thích", "Kosiya"]
 summary: "Vị đứng đầu chư thiên cõi trời Ba mươi ba (Tāvatiṁsa); trong MN37 đến hỏi Phật về ái tận giải thoát, còn được gọi bằng tên tộc Kosiya."
 posts:
+  - slug: "ma131-kinh-hang-ma-hang-ma-kinh"
+    title: "MA131 - Kinh Hàng Ma"
   - slug: "mn37-tieu-kinh-doan-tan-ai-culatanhasankhaya"
     title: "MN37 - Tiểu Kinh Đoạn Tận Ái"
 related:

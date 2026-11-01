@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["diệt thọ tưởng định", "diệt tận định", "saññāvedayitanirodha", "diệt thọ tưởng"]
 summary: "Sự diệt của tưởng và thọ — thiền chứng cao nhất, vào không do ý chí mà do tâm đã tu tập; ba hành lặng và sống lại theo trật tự ngược nhau."
 posts:
+  - slug: "ma131-kinh-hang-ma-hang-ma-kinh"
+    title: "MA131 - Kinh Hàng Ma"
   - slug: "mn44-tieu-kinh-phuong-quang-culavedalla"
     title: "MN44 — Tiểu Kinh Phương Quảng (Cūḷavedalla Sutta)"
 related:

@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Kakusandha", "Câu-lưu-tôn", "Kakusandha Buddha", "Phật Câu-lâu-tôn"]
 summary: "Một vị Phật quá khứ — vị Phật đầu tiên trong bốn vị Chánh Ðẳng Giác của hiền kiếp này (Kakusandha, Koṇāgamana, Kassapa, Gotama). Trong Kinh Hàng Ma (MN50), ngài là bậc Ðạo Sư của hai đại đệ tử Vidhura và Sañjīva."
 posts:
+  - slug: "ma131-kinh-hang-ma-hang-ma-kinh"
+    title: "MA131 - Kinh Hàng Ma"
   - slug: "mn50-kinh-hang-ma-maratajjaniya"
     title: "MN50 - Kinh Hàng Ma (Māratajjanīya Sutta)"
 related:

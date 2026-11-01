@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Jetavana](/tra-cuu/ky-vien/) ở [Sāvatthī](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) dạy **bốn loại pháp hành** (*dhammasamādāna* — cách thọ trì, nắm giữ một lối sống), phân theo hai trục: cảm nhận **lạc hay khổ ngay hiện tại**, và **quả báo lạc hay khổ trong tương lai**. (1) Hiện tại lạc, tương lai khổ: hạng chủ trương "không có lỗi trong các dục", buông mình theo dục — Phật ví như vị thần cây mừng dây leo non mềm, để rồi nó bóp nghẹt cả cây sāla. (2) Hiện tại khổ, tương lai khổ: lối [khổ hạnh](/tra-cuu/kho-hanh/) ép xác lõa thể. (3) Hiện tại khổ, tương lai lạc: người bản tính nặng tham – sân – si, gắng sống phạm hạnh trong nước mắt. (4) Hiện tại lạc, tương lai lạc: người bản tính nhẹ tham – sân – si, an trú [bốn tầng Thiền](/tra-cuu/thien-jhana/). Chỉ lối thứ tư vừa an vui hiện tại vừa dẫn đến cõi lành — bài kinh dạy đừng đo một lối sống bằng cảm giác trước mắt, mà bằng quả báo về sau.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA174 - Kinh Thọ Pháp](/blog/ma174-kinh-tho-phap-tho-phap-kinh/). Khác lớn nhất: ở loại "hiện tại lạc, tương lai lạc", bản Hán cho người nhẹ tham – sân – si **dứt năm hạ phần kết, nhập Niết-bàn, không trở lại cõi này** (quả Bất hoàn), trong khi bản Pāḷi này chỉ nói vị ấy an trú **bốn tầng Thiền** rồi sanh Thiên giới; thứ tự hai loại ở giữa cũng đảo nhau.
+
 ## Bối cảnh
 
 Một thời [Đức Phật](/tra-cuu/duc-phat/) trú tại [Jetavana](/tra-cuu/ky-vien/) (Kỳ-đà Lâm), tịnh xá ông [Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc), gần thành [Sāvatthī](/tra-cuu/savatthi/). Đây là bài kinh do chính Thế Tôn khởi xướng: Ngài gọi các Tỷ-kheo rồi thuyết giảng, không có người đến hỏi. Bài mang tên "Tiểu" (*cūḷa*) để phân biệt với **Đại Kinh Pháp Hành** (MN46) bàn cùng chủ đề nhưng khai triển rộng hơn.
@@ -125,7 +127,7 @@ Cần phân biệt ô 2 với ô 3: cả hai đều "hiện tại khổ", nhưng
 
 ## Đối chiếu các tạng
 
-- **Hán tạng (tương đương):** Trung A-hàm 174 (theo đối chiếu của SuttaCentral). Bài MA tương đương chưa được đăng trên cusiminhvan.com nên bài này chưa đối chiếu song tạng từng câu.
+- **Hán tạng (tương đương):** [MA174 — Kinh Thọ Pháp (Trung A-hàm 174)](/blog/ma174-kinh-tho-phap-tho-phap-kinh/) (theo đối chiếu của SuttaCentral, quan hệ *ma-mn*). Hai điểm khác lớn: bản Hán **đảo thứ tự hai loại ở giữa**, và ở loại "hiện tại lạc, tương lai lạc" cho quả **Bất hoàn / nhập Niết-bàn** (dứt năm hạ phần kết) thay vì chỉ an trú bốn Thiền rồi sanh Thiên giới.
 - **Đại Kinh tương ứng:** [MN46 — Đại Kinh Pháp Hành](https://suttacentral.net/mn46) (*Mahādhammasamādāna Sutta*) bàn cùng bốn loại pháp hành nhưng khai triển rộng, thêm ví dụ về người mê – người sáng; chưa đối chiếu chi tiết ở đây.
 - **Chú giải:** *Papañcasūdanī* (Chú giải Trung Bộ), phần *Cūḷadhammasamādānasuttavaṇṇanā*, bản Việt tr. 870–875.
 - **English:** *The Shorter Discourse on Taking Up Practices* (Bhikkhu Sujato).
@@ -144,4 +146,5 @@ Cần phân biệt ô 2 với ô 3: cả hai đều "hiện tại khổ", nhưng
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn45/vi/minh_chau](https://suttacentral.net/mn45/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn45/en/sujato](https://suttacentral.net/mn45/en/sujato)
 - Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 870–875: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Bài song tạng trên trang: [MA174 — Kinh Thọ Pháp (Trung A-hàm 174)](/blog/ma174-kinh-tho-phap-tho-phap-kinh/)
 - Trang kinh: [suttacentral.net/mn45](https://suttacentral.net/mn45)

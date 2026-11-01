@@ -3,6 +3,8 @@ term: "Ái tận giải thoát (taṇhāsaṅkhayavimutta)"
 type: thuat-ngu
 summary: "Sự giải thoát nhờ đoạn tận tham ái — đích đến khi mọi tham ái bị diệt sạch, lấy Niết-bàn làm đối tượng; chủ đề trung tâm của MN37."
 posts:
+  - slug: "ma131-kinh-hang-ma-hang-ma-kinh"
+    title: "MA131 - Kinh Hàng Ma"
   - slug: "ma201-kinh-tra-de-tra-de-kinh"
     title: "MA201 — Kinh Trà-đế"
   - slug: "mn37-tieu-kinh-doan-tan-ai-culatanhasankhaya"

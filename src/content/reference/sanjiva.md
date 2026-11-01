@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Sañjīva", "Sanjiva", "Sống lại"]
 summary: "Một trong hai đại đệ tử thượng thủ của Phật Kakusandha, bậc dễ dàng nhập Diệt thọ tưởng định. Có tên 'Sañjīva' (Sống lại) vì từng bị người ta tưởng chết đem hỏa táng nhưng lửa không hại được thân."
 posts:
+  - slug: "ma131-kinh-hang-ma-hang-ma-kinh"
+    title: "MA131 - Kinh Hàng Ma"
   - slug: "mn50-kinh-hang-ma-maratajjaniya"
     title: "MN50 - Kinh Hàng Ma (Māratajjanīya Sutta)"
 related:

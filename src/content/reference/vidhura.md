@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Vidhura", "Vô song"]
 summary: "Một trong hai đại đệ tử thượng thủ của Phật Kakusandha, bậc không ai sánh về thuyết pháp — nên có tên 'Vidhura' (Vô song). Trong Kinh Hàng Ma (MN50), ngài bị Ác ma Dūsī nhập vào một đứa trẻ ném đá bể đầu."
 posts:
+  - slug: "ma131-kinh-hang-ma-hang-ma-kinh"
+    title: "MA131 - Kinh Hàng Ma"
   - slug: "mn50-kinh-hang-ma-maratajjaniya"
     title: "MN50 - Kinh Hàng Ma (Māratajjanīya Sutta)"
 related:

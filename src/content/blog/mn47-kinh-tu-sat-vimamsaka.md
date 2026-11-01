@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), [Đức Phật](/tra-cuu/duc-phat/) đặt một câu hỏi rất thực tế cho chư Tỷ-kheo: khi chưa có tha tâm thông, làm sao biết được bậc mình đang theo có thật là Chánh Đẳng Giác? Ngài dạy cách **tư sát [Như Lai](/tra-cuu/nhu-lai/)** qua hai thứ có thể *thấy* và *nghe* — tức việc làm (thân) và lời nói (khẩu) — bằng **sáu phép quan sát**: có pháp ô nhiễm không, có pháp khi nhiễm khi tịnh không, có pháp thanh tịnh không, thành tựu đã lâu hay mới đây, khi hữu danh có sinh nguy hiểm không, và việc từ bỏ các dục là do vô úy đoạn tham hay chỉ do sợ hãi. Quan sát gián tiếp chưa đủ, vị ấy còn phải **hỏi thẳng chính Như Lai** ba điều đầu; Như Lai đáp mình thanh tịnh, "nhưng không vì vậy mà chấp". Nhờ đến gần nghe pháp, càng nghe càng chứng, vị ấy khởi lòng tịnh tín. Lòng tin dựng trên dữ kiện và cái thấy như thế được gọi là **đức tin có cơ sở**, vững đến mức không [Ma vương](/tra-cuu/ma-vuong/) hay bất cứ ai ở đời lay chuyển nổi.
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA186 - Kinh Cầu Giải (Trung A-hàm 186)](/blog/ma186-kinh-cau-giai-cau-giai-kinh/). Bản Hán gom việc dò xét thành *năm bước* (không tách riêng phép "hữu danh mà không sinh nguy hiểm" như bản Pāḷi) và gọi đức tin kết kinh là "tín tương ưng với trí bất hoại".
+
 ## Bối cảnh
 
 Kinh được giảng tại [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), nơi tinh xá của ông [Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc). Khác với nhiều bài kinh khác, ở đây không có người ngoài đến hỏi: chính [Đức Phật](/tra-cuu/duc-phat/) chủ động gọi chư Tỷ-kheo và nêu đề tài. Đề tài ấy đặt vào tay người học trò một việc tưởng chừng ngược đời — **lấy chính bậc Thầy ra mà dò xét**.
@@ -223,3 +225,4 @@ Ngoài MA186, trong các nguồn đã tra **chưa thấy** bản song song nào 
 - Bản Anh — Bhikkhu Sujato, *The Inquirer*: [SuttaCentral mn47/en/sujato](https://suttacentral.net/mn47/en/sujato)
 - Danh mục kinh tương đương: [SuttaCentral mn47](https://suttacentral.net/mn47) (API parallels, tra ngày 24/10/2026)
 - [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), Kinh Tư Sát (*Vīmaṁsakasuttavaṇṇanā*), tr. 884–902 — dùng cho phần Bối cảnh và Giải thích; các khối trích chánh tạng không lấy từ Chú giải.
+o phần Bối cảnh và Giải thích; các khối trích chánh tạng không lấy từ Chú giải.

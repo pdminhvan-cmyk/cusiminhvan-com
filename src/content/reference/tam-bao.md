@@ -3,6 +3,8 @@ term: "Tam bảo (Phật – Pháp – Tăng)"
 type: thuat-ngu
 summary: "Ba ngôi báu mà người Phật tử quy y: Đức Phật, Chánh pháp và Tăng đoàn."
 posts:
+  - slug: "ma186-kinh-cau-giai-cau-giai-kinh"
+    title: "MA186 - Kinh Cầu Giải"
   - slug: "ma146-kinh-tuong-tich-du-tuong-tich-du-kinh"
     title: "MA146 — Kinh Tượng Tích Dụ (Trung A-hàm 146, tương đương MN27)"
   - slug: "ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh"

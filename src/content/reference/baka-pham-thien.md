@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Baka", "Baka Brahmā", "Phạm thiên Baka", "Bako brahmā"]
 summary: "Một vị Phạm thiên cõi Sơ thiền khởi tà kiến thường hằng, cho cõi mình là tối thượng; được Đức Phật vạch rõ trong Kinh Phạm Thiên Cầu Thỉnh (MN49)."
 posts:
+  - slug: "ma78-kinh-pham-thien-thinh-phat-pham-thien-thinh-phat-kinh"
+    title: "MA78 — Kinh Phạm Thiên Thỉnh Phật"
   - slug: "mn49-kinh-pham-thien-cau-thinh-brahmanimantanika"
     title: "MN49 — Kinh Phạm Thiên Cầu Thỉnh"
 related:

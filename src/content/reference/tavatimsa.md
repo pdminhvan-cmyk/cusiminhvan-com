@@ -4,6 +4,8 @@ type: dia-danh
 aliases: ["Tāvatiṁsa", "Đao Lợi", "cõi trời Ba mươi ba"]
 summary: "Cõi trời thứ hai trong sáu cõi trời dục giới, do Thiên chủ Sakka cai quản; nơi diễn ra phần giữa của MN37."
 posts:
+  - slug: "ma131-kinh-hang-ma-hang-ma-kinh"
+    title: "MA131 - Kinh Hàng Ma"
   - slug: "mn37-tieu-kinh-doan-tan-ai-culatanhasankhaya"
     title: "MN37 - Tiểu Kinh Đoạn Tận Ái"
 related:

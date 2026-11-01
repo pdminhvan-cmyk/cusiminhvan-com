@@ -3,6 +3,8 @@ term: "Tứ đại (địa – thủy – hỏa – phong)"
 type: thuat-ngu
 summary: "Bốn yếu tố lớn của sắc pháp: đất, nước, lửa, gió."
 posts:
+  - slug: "ma78-kinh-pham-thien-thinh-phat-pham-thien-thinh-phat-kinh"
+    title: "MA78 — Kinh Phạm Thiên Thỉnh Phật"
   - slug: "ma30-kinh-tuong-tich-du-tuong-tich-du-kinh"
     title: "MA30 — Kinh Tượng Tích Dụ"
   - slug: "mn115-kinh-da-gioi-bahudhatuka"

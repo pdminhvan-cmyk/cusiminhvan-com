@@ -4,6 +4,8 @@ type: dia-danh
 aliases: ["Bhagga", "Susumāragira", "Sumsumaragira", "Bhesakaḷā", "Bhesakāla", "Lộc Uyển"]
 summary: "Xứ của dân Bhagga, có thành Susumāragira ('tiếng cá sấu kêu') và rừng Bhesakaḷā, vườn Lộc Uyển (nơi thú rừng được an toàn) — nơi Tôn giả Mục-kiền-liên nói Kinh Tư Lượng (MN15)."
 posts:
+  - slug: "ma131-kinh-hang-ma-hang-ma-kinh"
+    title: "MA131 - Kinh Hàng Ma"
   - slug: "mn15-kinh-tu-luong-anumana"
     title: "MN15 - Kinh Tư Lượng (Anumāna Sutta)"
 related:

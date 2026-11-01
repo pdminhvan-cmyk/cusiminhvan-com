@@ -6,6 +6,8 @@ summary: "Vị A-la-hán ni được Đức Phật xưng tán đệ nhất về 
 posts:
   - slug: "mn44-tieu-kinh-phuong-quang-culavedalla"
     title: "MN44 — Tiểu Kinh Phương Quảng (Cūḷavedalla Sutta)"
+  - slug: "ma210-kinh-ty-kheo-ni-phap-lac-phap-lac-ty-kheo-ni-kinh"
+    title: "MA210 — Kinh Tỳ-kheo-ni Pháp Lạc (Trung A-hàm 210)"
 related:
   - label: "MN44 — Tiểu Kinh Phương Quảng"
     url: "/blog/mn44-tieu-kinh-phuong-quang-culavedalla/"

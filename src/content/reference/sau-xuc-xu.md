@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["sáu xúc xứ", "lục xúc xứ", "phassāyatana", "sáu xứ xúc chạm", "channaṁ phassāyatanānaṁ"]
 summary: "Sáu cửa tiếp xúc giữa căn và trần (mắt, tai, mũi, lưỡi, thân, ý); liễu tri tập khởi – đoạn diệt – vị ngọt – nguy hiểm – xuất ly của chúng là chỗ Như Lai chỉ ra giải thoát không chấp thủ."
 posts:
+  - slug: "ma131-kinh-hang-ma-hang-ma-kinh"
+    title: "MA131 - Kinh Hàng Ma"
   - slug: "mn102-kinh-nam-va-ba-pancattaya"
     title: "MN102 — Kinh Năm và Ba (Pañcattaya Sutta)"
 related:

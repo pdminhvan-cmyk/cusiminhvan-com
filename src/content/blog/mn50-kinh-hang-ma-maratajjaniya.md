@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Một buổi [Tôn giả Mục-kiền-liên](/tra-cuu/moggallana/) đang kinh hành thì thấy bụng nặng trĩu — [Ác ma](/tra-cuu/ma-vuong/) đã chui vào trong. Ngài không dùng thần thông đuổi đi, mà bảo nó ra; khi Ác ma ngờ vực, ngài tiết lộ một bí mật: **vô lượng kiếp trước, chính ngài từng là Ác ma Dūsī**, cậu của Ác ma hiện tại. Thời ấy Dūsī ba lần công phá chúng Tỳ-kheo của [Phật Kakusandha](/tra-cuu/kakusandha/): xúi dân **phỉ báng**, rồi xúi dân **tán dương**, cuối cùng **ném đá bể đầu** Tôn giả [Vidhura](/tra-cuu/vidhura/). Vì nghiệp ấy, Dūsī đọa Đại địa ngục bị cọc sắt đâm suốt muôn vạn năm. Qua bảy đoạn kệ, ngài nhắc Ác ma: hại bậc Giác ngộ và đệ tử của các ngài chỉ tự thiêu đốt mình — "như kẻ ngu chạm lửa". Nghe xong, Ác ma thất vọng biến mất.
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA131 - Kinh Hàng Ma (Trung A-hàm 131)](/blog/ma131-kinh-hang-ma-hang-ma-kinh/). Bản Hán gọi hai đại đệ tử là Âm và Tưởng (thay cho Vidhura và Sañjīva), đặt tên đại địa ngục là Vô khuyết gồm bốn tên, và dồn toàn bộ kệ cuối thành một bài liền mạch.
+
 ## Bối cảnh
 
 Khác với phần lớn các kinh do chính Đức Phật thuyết, MN50 là lời của [Tôn giả Mahāmoggallāna](/tra-cuu/moggallana/) — bậc **thần thông đệ nhất** — kể lại cho [Ác ma](/tra-cuu/ma-vuong/) nghe về một kiếp quá khứ của chính mình. Bối cảnh mở ra rất đời thường: ngài đang đi kinh hành ngoài trời ở xứ Bhagga, tại [Suṃsumāragira](/tra-cuu/susumaragira/) (núi Cá Sấu), rừng Bhesakaḷā, vườn Lộc Uyển, thì bỗng thấy bụng nặng trĩu "như có gì chồng chất quá đầy".
@@ -291,7 +293,7 @@ Hình ảnh **lửa** ở đoạn cuối gói trọn giáo lý: quả báo khôn
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** bản tương đương là Trung A-hàm 131, Kinh Hàng Ma (<span class="han">降魔經</span>). Bản này hiện **chưa đăng trên trang**, nên bài viết chưa đối chiếu chi tiết từng đoạn; dự kiến bổ sung callout song tạng khi có bài MA131.
+- **Hán tạng:** bản tương đương đầy đủ là [MA131 - Kinh Hàng Ma (Trung A-hàm 131, <span class="han">降魔經</span>)](/blog/ma131-kinh-hang-ma-hang-ma-kinh/) — cùng một bài giảng. Khác biệt chính: hai đại đệ tử mang tên **Âm** và **Tưởng** (thay Vidhura và Sañjīva) với cách giải nghĩa tên khác; đại địa ngục có **bốn tên** (Vô khuyết, Bách đinh, Nghịch thích, Lục cánh) thay vì ba; chu kỳ cọc sắt là **một trăm năm** thay vì một ngàn năm; và toàn bộ kệ cuối gộp thành một bài liền mạch.
 - **English:** *The Warning to Māra* (Bhikkhu Sujato) / *The Rebuke of Māra* — bản dịch Pāḷi tương ứng trên SuttaCentral.
 - Một nét hiếm của MN50: đây là một trong số ít kinh Trung Bộ **không do Đức Phật trực tiếp thuyết**, mà do một đại đệ tử (Tôn giả Mục-kiền-liên) kể lại.
 
@@ -311,4 +313,5 @@ Hình ảnh **lửa** ở đoạn cuối gói trọn giáo lý: quả báo khôn
 - English — Bhikkhu Sujato: [suttacentral.net/mn50/en/sujato](https://suttacentral.net/mn50/en/sujato)
 - Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 947–960: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Hán — Trung A-hàm 131 (Kinh Hàng Ma): [suttacentral.net/ma131/lzh/taisho](https://suttacentral.net/ma131/lzh/taisho)
+- Bài song tạng (Hán) trên trang: [MA131 - Kinh Hàng Ma (Trung A-hàm 131)](/blog/ma131-kinh-hang-ma-hang-ma-kinh/)
 - Trang kinh: [suttacentral.net/mn50](https://suttacentral.net/mn50)

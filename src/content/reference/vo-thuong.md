@@ -3,6 +3,8 @@ term: "Vô thường (anicca)"
 type: thuat-ngu
 summary: "Mọi sự vật, hiện tượng đều luôn biến đổi, không cố định. Một trong ba đặc tướng của vạn pháp."
 posts:
+  - slug: "ma78-kinh-pham-thien-thinh-phat-pham-thien-thinh-phat-kinh"
+    title: "MA78 — Kinh Phạm Thiên Thỉnh Phật"
   - slug: "ma30-kinh-tuong-tich-du-tuong-tich-du-kinh"
     title: "MA30 — Kinh Tượng Tích Dụ"
   - slug: "ma200-kinh-a-le-tra-a-le-tra-kinh"

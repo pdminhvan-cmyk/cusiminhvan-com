@@ -4,6 +4,8 @@ type: "thuat-ngu"
 aliases: ["niraya", "Đại địa ngục", "mahāniraya", "cõi địa ngục"]
 summary: "Cảnh giới khổ nhất trong các đọa xứ, nơi chúng sanh thọ quả ác nghiệp cho đến khi nghiệp lực tiêu trừ; Đại địa ngục bốn góc bốn cửa, tường sắt nền sắt cháy đỏ."
 posts:
+  - slug: "ma131-kinh-hang-ma-hang-ma-kinh"
+    title: "MA131 - Kinh Hàng Ma"
   - slug: "mn129-kinh-hien-ngu-balapandita"
     title: "MN129 - Kinh Hiền Ngu (Bālapaṇḍita Sutta)"
 related:

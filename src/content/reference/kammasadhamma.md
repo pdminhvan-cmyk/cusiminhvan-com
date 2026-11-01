@@ -4,6 +4,8 @@ type: dia-danh
 aliases: ["Kammāsadhamma", "Kammasadhamma", "Kiềm-ma-sắt-đàm", "Kammāsadamma"]
 summary: "Thị trấn của dân chúng Kuru, nơi Đức Phật thuyết nhiều bài kinh sâu như Kinh Niệm Xứ, Kinh Đại Duyên và MN106."
 posts:
+  - slug: "ma186-kinh-cau-giai-cau-giai-kinh"
+    title: "MA186 - Kinh Cầu Giải"
   - slug: "ma103-kinh-su-tu-hong-su-tu-hong-kinh"
     title: "MA103 — Kinh Sư Tử Hống"
   - slug: "ma10-kinh-lau-tan-lau-tan-kinh"

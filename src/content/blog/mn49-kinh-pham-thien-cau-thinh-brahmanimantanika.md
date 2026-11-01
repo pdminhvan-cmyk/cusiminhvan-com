@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), [Đức Phật](/tra-cuu/duc-phat/) kể cho các Tỷ-kheo một lần Ngài lên cõi [Phạm thiên](/tra-cuu/baka-pham-thien/): Phạm thiên Baka khởi tà kiến rằng cõi mình là thường hằng, toàn diện, không có giải thoát nào cao hơn. Thế Tôn thẳng thắn bảo Baka đang "chìm đắm trong vô minh"; [Ác ma](/tra-cuu/ma-vuong/) liền mượn miệng một Phạm thiên quyến thuộc để ép Ngài vâng lời Phạm thiên. Đức Phật tuyên bố Ngài biết rõ sanh thú của Baka, biết cả **ba cõi trời** (Quang âm, Biến tịnh, Quảng quả) mà Baka đã quên, rồi dạy khuôn "thắng tri **mười ba đối tượng** — từ địa đại đến 'tất cả' — mà không chấp thủ, không xem là của ta". Cuối cùng là cuộc thi "biến mất": Baka bất lực còn Thế Tôn ẩn thân chỉ để tiếng, nói kệ thấy nguy hiểm trong [hữu](/tra-cuu/niet-ban/). Ác ma can ngăn lần nữa, nhưng Như Lai đáp các lậu hoặc đã bị cắt tận gốc như cây tala chặt ngọn — vì thế bài kinh mang tên "Phạm Thiên Cầu Thỉnh".
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA78 - Kinh Phạm Thiên Thỉnh Phật (Trung A-hàm 78)](/blog/ma78-kinh-pham-thien-thinh-phat-pham-thien-thinh-phat-kinh/). Bản Hán để Phạm thiên **vô danh** (không gọi là Baka) và thay khuôn "thắng tri mười ba đối tượng" cùng câu *viññāṇaṁ anidassanaṁ* bằng lối giảng "biết đất mà không chấp đất là ta".
+
 ## Bối cảnh
 
 Khác với phần lớn các kinh Trung Bộ, đây là một kinh Thế Tôn **tự thuật**: Ngài kể lại cho các Tỷ-kheo một biến cố đã xảy ra khi Ngài trú ở [Ukkaṭṭhā](/tra-cuu/ukkattha/), trong [rừng Subhaga](/tra-cuu/rung-subhaga/), dưới gốc cây Sa-la vương. Nhân vật đối diện là **Phạm thiên Baka** — một vị trời ở cõi Sơ thiền, và nhân vật giấu mặt là [Ác ma](/tra-cuu/ma-vuong/), kẻ hai lần nhập vào một Phạm thiên quyến thuộc để nói xen vào.
@@ -238,7 +240,7 @@ Bài kinh khép lại bằng chính lời giải thích tên gọi: vì **Ác ma
 
 ## Đối chiếu các tạng
 
-- **Bản Hán tương đương:** Theo dữ liệu đối chiếu của SuttaCentral, MN49 có một bản tương đương trong **Trung A-hàm là MA78**. Bản Hán này **chưa được đối chiếu chi tiết** trong bài (chưa mở bản Hán), nên chưa thể nêu các điểm khác biệt cụ thể; sẽ bổ sung khi bài MA78 được dựng.
+- **Bản Hán tương đương:** MN49 có một bản tương đương **đầy đủ** trong Trung A-hàm là **[MA78 - Kinh Phạm Thiên Thỉnh Phật](/blog/ma78-kinh-pham-thien-thinh-phat-pham-thien-thinh-phat-kinh/)** (<span class="han">梵天請佛經</span>). Khung tự sự trùng nhau; điểm khác chính: bản Hán để Phạm thiên **vô danh**, dùng danh sách **tám sự kiện** (thay vì mười ba đối tượng), nêu **ba loại trời** khác tên (Quang thiên · Tịnh quang thiên · Biến tịnh quang thiên), **không** có câu *viññāṇaṁ anidassanaṁ* lẫn ảnh dụ cây tala, và khép bằng một bài kệ bốn câu khác. Xem bảng đối chiếu chi tiết trong bài MA78.
 - **Trong hệ Trung Bộ:** câu "viññāṇaṁ anidassanaṁ anantaṁ sabbato pabhaṁ" cũng xuất hiện ở Kevaṭṭa Sutta (Trường Bộ) với ngữ cảnh khác; điểm này **chưa đối chiếu** ở đây.
 
 ## Tra cứu trong bài
@@ -254,4 +256,5 @@ Bài kinh khép lại bằng chính lời giải thích tên gọi: vì **Ác ma
 - Nguyên văn Pāḷi: [MN 49 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn49/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn49/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn49/en/sujato)
+- Bài song tạng (Hán): [MA78 - Kinh Phạm Thiên Thỉnh Phật](/blog/ma78-kinh-pham-thien-thinh-phat-pham-thien-thinh-phat-kinh/)
 - Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 927–946

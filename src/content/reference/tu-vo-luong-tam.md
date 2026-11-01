@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["bốn Phạm trú", "tứ Phạm trú", "tứ vô lượng tâm", "brahmavihāra", "từ bi hỷ xả"]
 summary: "Bốn tâm cao thượng — từ (mettā), bi (karuṇā), hỷ (muditā), xả (upekkhā) — tu biến mãn khắp mười phương. Theo MN83, tu bốn Phạm trú đưa đến Phạm thiên giới nhưng chưa đưa đến Niết-bàn."
 posts:
+  - slug: "ma131-kinh-hang-ma-hang-ma-kinh"
+    title: "MA131 - Kinh Hàng Ma"
   - slug: "mn83-kinh-makhadeva-maghadeva"
     title: "MN83 - Kinh Makhàdeva (Maghadeva Sutta)"
 related:

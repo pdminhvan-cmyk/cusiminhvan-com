@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Vương Xá](/tra-cuu/rajagaha/), trong [Trúc Lâm](/tra-cuu/veluvana/), nam cư sĩ [Visākha](/tra-cuu/visakha/) đến hỏi Tỷ-kheo-ni [Dhammadinnā](/tra-cuu/dhammadinna/) một loạt câu về giáo lý. Ni sư đáp gọn mà chặt: [tự thân](/tra-cuu/tu-than/) chính là [năm thủ uẩn](/tra-cuu/ngu-uan/), và bốn chân lý về tự thân (tập khởi, diệt, đạo) soi đúng khuôn Tứ Diệu Đế. [Thân kiến](/tra-cuu/than-kien/) là **hai mươi** lối chấp năm uẩn làm ngã, và chỉ dứt khi thấy đúng chứ không do lý luận. [Bát chánh đạo](/tra-cuu/bat-chanh-dao/) là **hữu vi** và được ba uẩn giới–định–tuệ thâu nhiếp, chứ không phải ngược lại. Phần sâu nhất bàn về định, ba hành, [Diệt thọ tưởng định](/tra-cuu/diet-tho-tuong-dinh/), ba thọ với ba [tùy miên](/tra-cuu/tuy-mien/), rồi chuỗi tương đương kết ở [Niết-bàn](/tra-cuu/niet-ban/). Nghe xong, Visākha về thuật lại cho Thế Tôn; Ngài xác nhận: nếu ông hỏi Ta, Ta cũng trả lời y như Dhammadinnā.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA210 - Kinh Tỳ-kheo-ni Pháp Lạc (Trung A-hàm 210)](/blog/ma210-kinh-ty-kheo-ni-phap-lac-phap-lac-ty-kheo-ni-kinh/). Khác lớn nhất: ở bản Hán người hỏi là **nữ** cư sĩ Tì-xá-khư (bản Pāḷi là nam cư sĩ Visākha), và cuối kinh **chính ni sư** đến hỏi Phật để được ấn chứng, thay vì cư sĩ đi thuật lại.
+
 ## Bối cảnh
 
 Kinh này không mở ở giảng đường của Đức Phật, mà ở chỗ ngồi của một vị ni. Người hỏi là nam cư sĩ Visākha, người đáp là Tỷ-kheo-ni Dhammadinnā — và cả bài là một cuộc vấn đáp một chiều: cư sĩ hỏi, ni sư giảng, không có mặt Thế Tôn cho đến dòng cuối. Visākha gọi Dhammadinnā là "Ni sư" (*ayye*), còn bà gọi lại ông là "Hiền giả" (*āvuso*) — cách xưng hô bình đẳng, trọng thị giữa hai người từng rất gần nhau.
@@ -233,7 +235,7 @@ Sau buổi vấn đáp, Visākha hoan hỷ tín thọ, đảnh lễ rồi đi th
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN44 có bản song song Hán tạng là **Trung A-hàm 210 — Kinh Tỳ-kheo-ni Pháp Lạc** (*Dhammadinnā* dịch nghĩa là "Pháp Lạc"), cùng một số bản Tây Tạng và mảnh Sanskrit. Bài này chỉ đối chiếu chi tiết với **MA210** (đã có trong kho của site, nhưng chưa đăng thành bài riêng); các bản còn lại **chưa đối chiếu**.
+Theo danh mục tương đương của SuttaCentral, MN44 có bản song song Hán tạng là **Trung A-hàm 210 — Kinh Tỳ-kheo-ni Pháp Lạc** (*Dhammadinnā* dịch nghĩa là "Pháp Lạc"), cùng một số bản Tây Tạng và mảnh Sanskrit. Bài này đối chiếu chi tiết với **[MA210 — Kinh Tỳ-kheo-ni Pháp Lạc](/blog/ma210-kinh-ty-kheo-ni-phap-lac-phap-lac-ty-kheo-ni-kinh/)** (bản Hán, đã đăng trên site); các bản còn lại **chưa đối chiếu**.
 
 | Điểm | MN44 (Pāḷi) | MA210 (Hán — Tuệ Sỹ dịch) |
 |---|---|---|
@@ -266,5 +268,5 @@ Phần **lõi giáo lý** (tự thân = năm thủ uẩn, hai mươi thân kiế
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn44/vi/minh_chau](https://suttacentral.net/mn44/vi/minh_chau)
 - English — Bhikkhu Sujato, *The Shorter Elaboration*: [suttacentral.net/mn44/en/sujato](https://suttacentral.net/mn44/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn44](https://suttacentral.net/mn44) (API parallels, tra ngày 24/10/2026)
-- Hán tạng tương đương — Trung A-hàm 210 (Kinh Tỳ-kheo-ni Pháp Lạc): [suttacentral.net/ma210/vi/tue_sy](https://suttacentral.net/ma210/vi/tue_sy)
+- Hán tạng tương đương — Trung A-hàm 210 (Kinh Tỳ-kheo-ni Pháp Lạc): bài trên site [MA210 — Kinh Tỳ-kheo-ni Pháp Lạc](/blog/ma210-kinh-ty-kheo-ni-phap-lac-phap-lac-ty-kheo-ni-kinh/); nguyên văn [suttacentral.net/ma210/vi/tue_sy](https://suttacentral.net/ma210/vi/tue_sy)
 - Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh — vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), tr. 848–869 (phần hậu cảnh Visākha – Dhammadinnā; bài không trích nội dung Chú giải vào khối Chánh tạng).
