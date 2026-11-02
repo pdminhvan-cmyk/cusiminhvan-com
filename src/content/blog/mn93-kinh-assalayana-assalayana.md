@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/), khoảng năm trăm Bà-la-môn cử [Assalāyana](/tra-cuu/assalayana/) — một thanh niên mười sáu tuổi, tinh thông ba tập Veda — đến chất vấn [Đức Phật](/tra-cuu/duc-phat/) về thuyết "chỉ Bà-la-môn là thanh tịnh, là con chính thống Phạm thiên". Đức Phật bác bằng **mười lập luận**: nữ Bà-la-môn cũng sinh con như mọi người; ở Yona–Kamboja chủ và tớ đổi chỗ cho nhau; cả [bốn giai cấp](/tra-cuu/giai-cap/) làm ác đều đọa, làm thiện đều sinh thiên, đều tu được từ tâm, đều rửa sạch bụi; lửa từ củi nào cũng cháy; con lai được gọi theo cả cha lẫn mẹ; và giá trị cúng dường tuỳ học vấn rồi tuỳ giới hạnh, không tuỳ dòng sinh. Cuối cùng Ngài kể chuyện bảy ẩn sĩ bị [Asita Devala](/tra-cuu/asita-devala/) cật vấn: không ai chứng được bảy đời thuần huyết thống, cũng không biết [hương ấm](/tra-cuu/gandhabba/) nhập thai thuộc giai cấp nào — nên không biết chính mình là ai. Assalāyana đuối lý, xin quy y [Tam Bảo](/tra-cuu/tam-bao/) trọn đời.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA151 - Kinh Phạm Chí A-Nhiếp-Hòa](/blog/ma151-kinh-pham-chi-a-nhiep-hoa-pham-chi-a-nhiep-hoa-kinh/). Điểm khác lớn nhất: bản Hán **không** kết bằng lời quy y, mà bằng cảnh các Bà-la-môn trách móc Assalāyana (A-nhiếp-hòa) trên đường về; bản Hán cũng thay hai lập luận nghiệp báo của Pāḷi bằng các ví dụ hư không, đậu tắm và hai lần ngọn lửa.
+
 ## Bối cảnh
 
 Kinh xảy ra tại [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), nơi tinh xá của ông [Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc). Khác với nhiều bài kinh chỉ có hai người đối thoại, ở đây có cả một đám đông: khoảng **năm trăm Bà-la-môn** từ nhiều quốc độ đang trú ở Sāvatthī vì công việc. Họ bứt rứt vì "Sa-môn Gotama chủ trương bốn giai cấp đều thanh tịnh" — một chủ trương đánh thẳng vào nền tảng đặc quyền của họ — nên muốn tìm người cãi lại.
@@ -268,7 +270,7 @@ Không bị khuất phục bằng áp lực mà bằng lý lẽ, Assalāyana đ�
 
 ## Đối chiếu các tạng
 
-Theo danh mục kinh tương đương của SuttaCentral, bản Hán tạng tương đương của MN93 là **Trung A-hàm 151** (A-nhiếp-hòa Phạm chí kinh). Bản này hiện **chưa có trên cusiminhvan.com** và bài viết **chưa đối chiếu** chi tiết từng đoạn với Hán tạng; phần đối chiếu đầy đủ sẽ bổ sung khi dựng bài MA151. Các bản song song khác (nếu có trong các tạng Sanskrit, Tây Tạng) cũng **chưa đối chiếu** trong lần viết này.
+Theo danh mục kinh tương đương của SuttaCentral, bản Hán tạng tương đương của MN93 là **Trung A-hàm 151** (A-nhiếp-hòa Phạm chí kinh) — nay đã có trên cusiminhvan.com: [MA151 - Kinh Phạm Chí A-Nhiếp-Hòa](/blog/ma151-kinh-pham-chi-a-nhiep-hoa-pham-chi-a-nhiep-hoa-kinh/). Hai bản cùng một cuộc tranh luận và cùng khung lập luận "giá trị con người không do giai cấp", nhưng khác ở loạt ví dụ (bản Hán dùng hư không, đậu tắm và hai lần ngọn lửa thay cho hai lập luận nghiệp báo của Pāḷi) và ở đoạn kết (bản Hán không có lời quy y, mà kết bằng cảnh Bà-la-môn trách móc trên đường về). Các bản song song khác (nếu có trong các tạng Sanskrit, Tây Tạng) **chưa đối chiếu** trong lần viết này.
 
 Riêng trong nội bộ Pāḷi tạng, chủ đề "giá trị con người không do giai cấp" của MN93 còn được khai triển ở [MN84 (Kinh Madhura)](/blog/mn84-kinh-madhura-madhura/) và MN96 (Kinh Esukārī), có thể đọc kèm để thấy Đức Phật lặp lại lập trường này trước nhiều người hỏi khác nhau.
 
@@ -289,4 +291,5 @@ Riêng trong nội bộ Pāḷi tạng, chủ đề "giá trị con người kh�
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn93/vi/minh_chau](https://suttacentral.net/mn93/vi/minh_chau)
 - English — Bhikkhu Sujato, *With Assalāyana*: [suttacentral.net/mn93/en/sujato](https://suttacentral.net/mn93/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn93](https://suttacentral.net/mn93) (API parallels, tra ngày 25/10/2026)
+- Bài song tạng (Hán) trên cusiminhvan.com: [MA151 - Kinh Phạm Chí A-Nhiếp-Hòa](/blog/ma151-kinh-pham-chi-a-nhiep-hoa-pham-chi-a-nhiep-hoa-kinh/)
 - Chú giải (Papañcasūdanī) — Chú giải Trung Bộ Kinh, bản Việt: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt tham khảo: [sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/kinh-so-93-giai-thich-kinh-assalayana-2.html)

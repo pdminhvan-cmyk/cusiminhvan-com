@@ -6,8 +6,6 @@ summary: "Vị minh quân xứ Videha thấy sợi tóc bạc đầu tiên liề
 posts:
   - slug: "ma161-kinh-pham-ma-pham-ma-kinh"
     title: "MA161 - Kinh Phạm-ma (Trung A-hàm 161, tương đương MN91)"
-  - slug: "ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh"
-    title: "MA67 - Kinh Đại Thiên Nại Lâm (Trung A-hàm 67)"
   - slug: "mn83-kinh-makhadeva-maghadeva"
     title: "MN83 - Kinh Makhàdeva (Maghadeva Sutta)"
 related:

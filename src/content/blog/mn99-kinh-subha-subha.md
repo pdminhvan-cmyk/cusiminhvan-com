@@ -14,7 +14,7 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), thanh niên Bà-la-môn [Subha Todeyyaputta](/tra-cuu/subha/) đến hỏi [Đức Phật](/tra-cuu/duc-phat/) hai câu các Bà-la-môn hay nói: người tại gia (chứ không phải người xuất gia) mới thành tựu thiện pháp, và nghiệp sự nhiều việc của người tại gia mới có quả lớn. Thế Tôn đáp bằng **phép phân tích** (*vibhajjavāda*): không nói một chiều, mà hỏi lại đúng–sai. Khi Subha kể **năm pháp tác phước** của Bà-la-môn (chân thực, khổ hạnh, phạm hạnh, tụng đọc, thí xả), Thế Tôn vạch ra rằng không một Bà-la-môn nào từng tự chứng tri quả của chúng — lời ấy như một **chuỗi người mù** nối nhau. Subha nổi giận, viện dẫn thầy mình là [Pokkharasāti](/tra-cuu/rung-subhaga/); Thế Tôn dùng ví dụ **người mù bẩm sinh** và [năm triền cái](/tra-cuu/nam-trien-cai/) để chỉ vì sao. Cuối cùng, Ngài chuyển năm pháp ấy thành **tư cụ của tâm** không hận không sân, rồi dạy con đường [tứ vô lượng tâm](/tra-cuu/tu-vo-luong-tam/) đưa đến cọng trú với Phạm thiên. Subha xin quy y [Tam Bảo](/tra-cuu/tam-bao/); kinh khép lại bằng lời cảm hứng của Bà-la-môn [Jānussoṇi](/tra-cuu/janussoni/).
 
-> 🔗 **Song tạng:** Bản **Hán tạng** cùng nhân vật — [MA170 - Kinh Anh Vũ (<span class="han">鸚鵡經</span>)](/blog/ma170-kinh-anh-vu/). Lưu ý: nội dung MA170 tương ứng sát với [Tiểu Kinh Nghiệp Phân Biệt (MN135)](/blog/mn135-tieu-kinh-nghiep-phan-biet/) (nghiệp – quả), không trùng chủ đề MN99; bản Hán gần nội dung MN99 nhất là MA152 (*Kinh Anh Vũ 1*), hiện chưa đăng.
+> 🔗 **Song tạng:** Bản **Hán tạng** tương đương — [MA152 - Kinh Anh Vũ (<span class="han">鸚鵡經</span>)](/blog/ma152-kinh-anh-vu-anh-vu-kinh/). Khác lớn nhất: bản Hán đặt ở Vương Xá (không phải Xá-vệ), thêm đoạn hỏi về sinh làm Trời trước khi hỏi về Phạm thiên, và kết ngay ở lời quy y của Anh Vũ (không có đoạn Jānussoṇi). Đừng nhầm với [MA170 - Kinh Anh Vũ](/blog/ma170-kinh-anh-vu/) — cùng tên nhưng là bản Hán của [MN135](/blog/mn135-tieu-kinh-nghiep-phan-biet/) (nghiệp – quả), khác chủ đề.
 
 ## Bối cảnh
 
@@ -298,7 +298,7 @@ Trên đường, Subha gặp Bà-la-môn [Jānussoṇi](/tra-cuu/janussoni/) đa
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, bản **Hán tạng** gần nhất với MN99 là **MA152 — Kinh Anh Vũ (1)** (*Anh Vũ Ma-nạp Đô-đề Tử*, <span class="han">鸚鵡經</span>), một cuộc gặp của cùng nhân vật (Subha / Anh Vũ Ma-nạp) nhưng tại Vương Xá, với một số khác biệt về bối cảnh và chi tiết. Bản MA152 **chưa được đăng trên trang này** nên bài **chưa đối chiếu** chi tiết hai tạng; xin ghi nhận để tra cứu sau.
+Theo danh mục tương đương của SuttaCentral, bản **Hán tạng** tương đương với MN99 là **[MA152 — Kinh Anh Vũ (1)](/blog/ma152-kinh-anh-vu-anh-vu-kinh/)** (*Anh Vũ Ma-nạp Đô-đề Tử*, <span class="han">鸚鵡經</span>) — cùng nhân vật (Subha / Anh Vũ Ma-nạp), cùng khung giáo lý, nhưng đặt tại Vương Xá với một số khác biệt (năm pháp tế tự liệt kê khác, năm pháp che tâm khác, thêm đoạn hỏi về sinh làm Trời, và kết ngay ở lời quy y — không có đoạn Jānussoṇi). Xem **bảng đối chiếu Pāḷi–Hán** trong bài MA152.
 
 Lưu ý phân biệt: **MA170 (Kinh Anh Vũ)** đã đăng trên trang là bản Hán tương đương của [MN135 (Tiểu Kinh Nghiệp Phân Biệt)](/blog/mn135-tieu-kinh-nghiep-phan-biet/) — cùng nhân vật Subha nhưng **khác nội dung** (nghiệp – quả), không phải song bản của MN99. Hai bài dễ lẫn vì trùng tên người hỏi.
 
@@ -320,5 +320,5 @@ Phần **Chú giải** (Papañcasūdanī) có giải thích bối cảnh và t�
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn99/vi/minh_chau](https://suttacentral.net/mn99/vi/minh_chau)
 - English — Bhikkhu Sujato, *With Subha*: [suttacentral.net/mn99/en/sujato](https://suttacentral.net/mn99/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn99](https://suttacentral.net/mn99) (API parallels, tra ngày 26/10/2026)
-- Hán tạng tương đương (chưa đối chiếu) — Trung A-hàm 152: [suttacentral.net/ma152/lzh/taisho](https://suttacentral.net/ma152/lzh/taisho)
+- Hán tạng tương đương — [MA152 - Kinh Anh Vũ (1)](/blog/ma152-kinh-anh-vu-anh-vu-kinh/) · [suttacentral.net/ma152](https://suttacentral.net/ma152)
 - Chú giải Trung Bộ (Papañcasūdanī), bản Việt tham khảo: [sudhamma.net — Giải thích Kinh Subha](https://sudhamma.net/chu-giai-thai-viet/kinh-so-99-giai-thich-kinh-subha.html) · [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài chỉ dùng Chú giải để nói rõ nghĩa, chưa đối chiếu đầy đủ bản gốc).

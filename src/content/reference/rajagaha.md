@@ -3,6 +3,8 @@ term: "Rājagaha (Vương Xá)"
 type: dia-danh
 summary: "Kinh đô nước Magadha; có Trúc Lâm tịnh xá."
 posts:
+  - slug: "ma27-kinh-pham-chi-da-nhien-pham-chi-da-nhien-kinh"
+    title: "MA27 - Kinh Phạm Chí Đà-nhiên"
   - slug: "ma207-kinh-tien-mao-tien-mao-kinh"
     title: "MA207 — Kinh Tiễn Mao"
   - slug: "ma9-kinh-that-xa-that-xa-kinh"

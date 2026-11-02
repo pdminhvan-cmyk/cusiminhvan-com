@@ -4,6 +4,8 @@ type: "thuat-ngu"
 aliases: ["gandhabba", "huong am", "càn-thát-bà nhập thai", "thức tái sinh nhập thai"]
 summary: "Trong ngữ cảnh nhập thai, gandhabba (bản Việt dịch 'hương ấm') là điều kiện thứ ba để thọ thai: cha mẹ giao hợp, người mẹ trong thời có thể thọ thai, và gandhabba hiện hữu. MN93 dùng điểm này để bác thuyết giai cấp: không ai biết gandhabba sắp nhập thai thuộc giai cấp nào."
 posts:
+  - slug: "ma151-kinh-pham-chi-a-nhiep-hoa-pham-chi-a-nhiep-hoa-kinh"
+    title: "MA151 - Kinh Phạm Chí A-Nhiếp-Hòa"
   - slug: "ma201-kinh-tra-de-tra-de-kinh"
     title: "MA201 — Kinh Trà-đế"
   - slug: "mn93-kinh-assalayana-assalayana"

@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tôn giả [Sāriputta](/tra-cuu/sariputta/) nghe tin Bà-la-môn [Dhanañjāni](/tra-cuu/dhananjani/) ở [Vương Xá](/tra-cuu/rajagaha/) sống phóng dật — ỷ thế vua bóc lột dân, ỷ thế dân bóc lột vua — nên tìm đến tận nơi. Dhanañjāni chống chế: còn **mười** bổn phận phải lo (cha mẹ, vợ con, tôi tớ, bạn bè, bà con, tân khách, tổ tiên, chư Thiên, vua chúa, và tấm thân này) nên không thể không phóng dật. Sāriputta vặn hai vòng: **vòng một**, kẻ làm phi pháp *vì* bất cứ ai cũng bị ngục tốt kéo xuống địa ngục, không một người nào gánh thay được; **vòng hai**, vẫn có những nghề đúng pháp để chu toàn cả mười bổn phận ấy mà không phải tạo ác. Ít lâu sau Dhanañjāni mắc trọng bệnh, cho người mời Sāriputta đến; biết ông vốn ái luyến Phạm thiên, Sāriputta lần theo **mười một** cõi (từ địa ngục lên tới Phạm thiên giới) rồi dạy [bốn tâm vô lượng](/tra-cuu/tu-vo-luong-tam/) — từ, bi, hỷ, xả — làm con đường cộng trú với Phạm thiên. Dhanañjāni mệnh chung, sanh lên Phạm thiên giới. Nhưng [Đức Phật](/tra-cuu/duc-phat/) nêu rõ: Sāriputta đã an trú ông vào **Phạm thiên giới thấp kém** rồi bỏ đi *khi còn việc cao hơn cần làm* — một câu hỏi để ngỏ: dừng lại ở cõi trời, hay đưa người ta đi xa hơn tới giải thoát?
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA27 - Kinh Phạm Chí Đà-nhiên](/blog/ma27-kinh-pham-chi-da-nhien-pham-chi-da-nhien-kinh/). Bản Hán cho Đà-nhiên quy y Tam Bảo ngay lần gặp đầu lúc còn khỏe, vòng một chỉ bốn vế (so với mười bổn phận), và không gọi Phạm thiên là "giới thấp kém".
+
 ## Bối cảnh
 
 Kinh mở ra ở hai nơi song song. [Đức Phật](/tra-cuu/duc-phat/) đang trú tại [Vương Xá](/tra-cuu/rajagaha/) (*Rājagaha*), trong [Trúc Lâm](/tra-cuu/veluvana/) (*Veluvana*), chỗ nuôi sóc (*Kalandakanivāpa*). Còn Tôn giả [Sāriputta](/tra-cuu/sariputta/) thì đang du hành ở Nam Sơn (*Dakkhiṇāgiri*) — theo Chú giải, đó là vùng đất phía nam ngọn núi vòng quanh thành Vương Xá — cùng đại chúng tỳ-kheo.
@@ -268,7 +270,7 @@ Khi Sāriputta về đến nơi và thuật lại lời đảnh lễ của Dhana
 
 ## Đối chiếu các tạng
 
-- **Bản Hán tương đương:** theo SuttaCentral, MN97 có bản song hành là Trung A-hàm 27 — <span class="han">梵志陀然經</span> (Kinh Phạm Chí Đà-nhiên). Bản Hán này **chưa được đăng và chưa đối chiếu chi tiết** trên trang; sẽ bổ sung callout song tạng khi có bài.
+- **Bản Hán tương đương (đầy đủ):** [MA27 - Kinh Phạm Chí Đà-nhiên](/blog/ma27-kinh-pham-chi-da-nhien-pham-chi-da-nhien-kinh/) — <span class="han">梵志陀然經</span> (Trung A-hàm 27). Hai bài **đã đối chiếu chi tiết** với nhau; điểm khác nổi bật của bản Hán: vòng một chỉ **bốn vế** (so với mười bổn phận), Đà-nhiên quy y Tam Bảo ngay lần gặp đầu lúc còn khỏe, Đức Phật tán thán chín thứ trí tuệ của Sāriputta, và không gọi Phạm thiên là "thấp kém".
 - **Điểm nổi bật để đối chiếu về sau:** nơi chốn (Vương Xá, Trúc Lâm); nhân vật trung tâm (Dhanañjāni, một Bà-la-môn thu thuế); hai vòng vấn đáp về mười bổn phận; thang cảnh giới và việc Sāriputta chỉ an trú người bệnh vào Phạm thiên giới "thấp kém". Các truyền thống thường bàn chi tiết Thế Tôn nhắc Sāriputta — mức độ "quở" đậm nhạt khác nhau giữa các bản; bài này bám bản Pāḷi và Chú giải, chưa đối chiếu bản Hán.
 
 ## Tra cứu trong bài
@@ -286,4 +288,5 @@ Khi Sāriputta về đến nơi và thuật lại lời đảnh lễ của Dhana
 - Nguyên văn Pāḷi: [MN 97 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn97/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn97/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn97/en/sujato)
+- Bài song tạng: [MA27 - Kinh Phạm Chí Đà-nhiên (Trung A-hàm 27)](/blog/ma27-kinh-pham-chi-da-nhien-pham-chi-da-nhien-kinh/)
 - Chú giải: [Papañcasūdanī — Chú giải Kinh Dhanañjāni (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-97-giai-thich-kinh-dhananjani.html) · [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

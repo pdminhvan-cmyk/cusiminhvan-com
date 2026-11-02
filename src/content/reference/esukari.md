@@ -6,12 +6,16 @@ summary: "Vị Bà-la-môn đến hỏi Đức Phật về chủ trương bốn 
 posts:
   - slug: "mn96-kinh-esukari-esukari"
     title: "MN96 - Kinh Esukàrì"
+  - slug: "ma150-kinh-uat-sau-ca-la-uat-sau-ca-la-kinh"
+    title: "MA150 - Kinh Uất-sấu-ca-la"
 related:
   - label: "MN96 - Kinh Esukàrì"
     url: "/blog/mn96-kinh-esukari-esukari/"
+  - label: "MA150 - Kinh Uất-sấu-ca-la (song tạng Hán)"
+    url: "/blog/ma150-kinh-uat-sau-ca-la-uat-sau-ca-la-kinh/"
   - label: "MN96 - Pāḷi (SuttaCentral)"
     url: "https://suttacentral.net/mn96/pli/ms"
-updated: 2026-10-25
+updated: 2026-11-02
 ---
 
 **Giới thiệu.** *Esukārī* là một Bà-la-môn sống tại [Sāvatthī](/tra-cuu/savatthi/), người đối thoại với Đức Phật trong **Kinh Esukàrì (MN96)**. Bài kinh không cho biết thêm về gia thế hay làng xứ của ông; tên *Esukārī* trong kho kinh tạng Pāḷi gắn liền với riêng cuộc gặp này.

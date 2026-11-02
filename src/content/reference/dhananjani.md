@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Dhananjani", "Đà-nhiên", "Dhanañjāni"]
 summary: "Một Bà-la-môn ở Vương Xá, chỗ quen của Tôn giả Sāriputta; làm nghề thu thuế, ỷ thế vua bóc lột dân và ỷ thế dân bóc lột vua. Về sau mắc trọng bệnh, được Sāriputta giảng bốn tâm vô lượng và sanh lên Phạm thiên giới (MN97)."
 posts:
+  - slug: "ma27-kinh-pham-chi-da-nhien-pham-chi-da-nhien-kinh"
+    title: "MA27 - Kinh Phạm Chí Đà-nhiên"
   - slug: "mn97-kinh-dhananjani-dhananjani"
     title: "MN97 - Kinh Dhanañjāni"
 related:

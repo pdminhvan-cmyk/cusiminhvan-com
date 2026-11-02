@@ -8,8 +8,6 @@ summary: "Hòa thượng Thích Tuệ Sỹ (1943–2023) — nhà Phật học u
 posts:
   - slug: "ma161-kinh-pham-ma-pham-ma-kinh"
     title: "MA161 - Kinh Phạm-ma (Trung A-hàm 161, tương đương MN91)"
-  - slug: "ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh"
-    title: "MA212 - Kinh Nhất Thiết Trí"
   - slug: "ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh"
     title: "MA179 - Kinh Ngũ Chi Vật Chủ"
   - slug: "ma194-kinh-bat-da-hoa-loi-bat-da-hoa-loi-kinh"

@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), [Bà-la-môn Esukārī](/tra-cuu/esukari/) thưa [Đức Phật](/tra-cuu/duc-phat/) về chủ trương của các Bà-la-môn: mỗi [giai cấp](/tra-cuu/bon-giai-cap/) có một kiểu **phụng sự** và một thứ **tài sản** riêng (Bà-la-môn khất thực, Sát-đế-lỵ cung tên, Phệ-xá canh nông, Thủ-đà liềm gánh). Thế Tôn bác cả hai: không ai được cả thế gian ủy quyền để áp đặt bốn phận sự ấy. Ngài dạy thước đo thật là **trở nên tốt hơn hay xấu hơn** — nên phụng sự ai khiến mình lớn thêm **năm pháp: tín, giới, văn (nghe học), thí, tuệ**; còn cao sinh, nhan sắc, tài sản đều không làm người tốt hơn hay xấu hơn, vì trong mỗi hạng đều có kẻ giữ **mười nghiệp** lành lẫn kẻ làm ác. Tài sản thật của con người là **Thánh pháp vô thượng**; tên giai cấp chỉ theo nơi mình sinh ra, như ngọn lửa gọi theo nhiên liệu. Qua ba ví dụ — tu tập **từ tâm**, tắm sạch bụi nơi sông, và lửa nhen từ mọi loại gỗ — Ngài cho thấy cả bốn giai cấp đều bình đẳng về khả năng tu hành. Nghe xong, Esukārī xin [quy y](/tra-cuu/tam-quy/) trọn đời.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA150 - Kinh Uất-sấu-ca-la](/blog/ma150-kinh-uat-sau-ca-la-uat-sau-ca-la-kinh/). Bản Hán đặt cảnh ở Vương Xá (bản Pāḷi ở Xá-vệ) và khai triển **năm** ví dụ bình đẳng (bản Pāḷi có ba), kết ở hình ảnh "ngọn lửa không phóng dật".
+
 ## Bối cảnh
 
 Kinh mở đầu rất gọn, không có câu chuyện dẫn nhập. Thế Tôn đang trú tại tinh xá ông Cấp Cô Độc (Anāthapiṇḍika) trong rừng Kỳ-đà (Jetavana) ở [Sāvatthī](/tra-cuu/savatthi/) thì Bà-la-môn Esukārī tìm đến, chào hỏi thân hữu rồi ngồi xuống một bên và nêu vấn đề. Trong suốt kinh, Esukārī gọi Thế Tôn là *bho Gotama* — "Tôn giả Gotama", cách xưng hô lịch sự của người ngoài đạo, và giữ nguyên cách gọi đó cho tới tận lời quy y cuối bài. Vấn đề ông mang đến là trụ cột của xã hội Bà-la-môn giáo đương thời: trật tự **bốn giai cấp** (*vaṇṇa*) — Bà-la-môn (tư tế), Sát-đế-lỵ (*khattiya*, vua chúa – võ sĩ), Phệ-xá (*vessa*, nông – thương), và Thủ-đà (*sudda*, lao dịch).
@@ -236,9 +238,9 @@ Nghe toàn bộ lời đáp, Esukārī thốt lời tán thán quen thuộc — 
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN96 có một bản song song trong **Hán tạng**: **Trung A-hàm 150** (*MA150*). Bản Hán này **chưa được đăng và chưa được đối chiếu chi tiết** trên trang (kho Trung A-hàm của site chưa có MA150); do đó bài này không đặt callout song tạng, chỉ ghi nhận sự tồn tại của bản tương đương. Ngoài MA150, danh mục SuttaCentral không nêu bản song song nào khác cho MN96, và cũng không có bản chỉ trùng tên gây nhầm lẫn.
+Theo danh mục tương đương của SuttaCentral, MN96 có một bản song song **đầy đủ** trong **Hán tạng**: [**Trung A-hàm 150 — Kinh Uất-sấu-ca-la**](/blog/ma150-kinh-uat-sau-ca-la-uat-sau-ca-la-kinh/) (*MA150*), **nay đã đăng và đã đối chiếu** trên trang. Hai bản cùng một khung: Bà-la-môn Esukārī (Hán: Uất-sấu-ca-la) hỏi về **phụng sự** và **tài sản** bốn giai cấp; Thế Tôn bác bằng thước đo nết hạnh và loạt ví dụ bình đẳng; người hỏi quy y. Ngoài MA150, danh mục SuttaCentral không nêu bản song song nào khác cho MN96, và cũng không có bản chỉ trùng tên gây nhầm lẫn.
 
-Khi bản MA150 được dựng, có thể đối chiếu các điểm: tên và chủng tánh người hỏi, thứ tự hai chủ đề (phụng sự / tài sản), danh sách tài sản từng giai cấp, bộ ba ví dụ bình đẳng, và lời kết quy y — đây là những chỗ các bản Hán – Pāḷi hay có sai khác về số mục hoặc thứ tự.
+Những điểm **khác nhau** chính giữa hai bản: bản Hán đặt cảnh ở **Vương Xá** (Pāḷi ở Xá-vệ); gọi bốn giai cấp là Bà-la-môn, Sát-lị, **Cư sĩ** (<span class="han">居士</span>), **Công sư** (<span class="han">工師</span>); gọi "tài sản thật" là **bốn pháp** (tịch tịnh, tịch diệt, giác đạo, thiện thú) thay cho "Thánh pháp vô thượng"; khai triển **năm** ví dụ bình đẳng (hư không, từ tâm, bột tắm, nhen lửa, mọi-ngọn-lửa) so với **ba** của bản Pāḷi; và **không** có đoạn "mười nghiệp đạo" cùng điệp khúc xuất gia của bản Pāḷi, thay vào đó chốt ở hình ảnh "ngọn lửa không phóng dật". Bảng đối chiếu chi tiết nằm trong [bài MA150](/blog/ma150-kinh-uat-sau-ca-la-uat-sau-ca-la-kinh/#đối-chiếu-các-tạng).
 
 ## Tra cứu trong bài
 
@@ -255,6 +257,7 @@ Khi bản MA150 được dựng, có thể đối chiếu các điểm: tên và
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/mn96/pli/ms](https://suttacentral.net/mn96/pli/ms)
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn96/vi/minh_chau](https://suttacentral.net/mn96/vi/minh_chau)
 - English — Bhikkhu Sujato, *With Esukārī*: [suttacentral.net/mn96/en/sujato](https://suttacentral.net/mn96/en/sujato)
+- Bài song tạng (Hán): [MA150 - Kinh Uất-sấu-ca-la (Trung A-hàm 150)](/blog/ma150-kinh-uat-sau-ca-la-uat-sau-ca-la-kinh/)
 - Danh mục kinh tương đương: [suttacentral.net/mn96](https://suttacentral.net/mn96) (API parallels, tra ngày 25/10/2026)
 - Chú giải (Papañcasūdanī) — bản Thái-Việt tham khảo tại [sudhamma.net — Giải thích Kinh Esukārī](https://sudhamma.net/chu-giai-thai-viet/kinh-so-96-giai-thich-kinh-esukari.html) (dùng để soi bối cảnh ảnh dụ miếng thịt theo tục người dẫn buôn; bài **không** trích nội dung Chú giải vào khối chánh tạng).
 - Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (kho Chú giải của site mới có MN1–50; phần MN96 **chưa đối chiếu** bản gốc).

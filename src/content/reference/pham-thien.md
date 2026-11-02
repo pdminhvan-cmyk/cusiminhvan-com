@@ -1,0 +1,24 @@
+---
+term: "Phạm thiên (Brahmā)"
+type: thuat-ngu
+aliases: ["Phạm thiên", "Phạm thiên giới", "Brahmā", "brahmaloka", "梵天", "cọng trú với Phạm thiên"]
+summary: "Cõi trời cao của Sắc giới trong vũ trụ quan Ấn Độ; giới Bà-la-môn xem sinh về Phạm thiên là mục tiêu tối hậu. Đức Phật dạy con đường đến đó là tu bốn Phạm trú (từ, bi, hỷ, xả)."
+posts:
+  - slug: "ma152-kinh-anh-vu-anh-vu-kinh"
+    title: "MA152 — Kinh Anh Vũ (Trung A-hàm 152)"
+related:
+  - label: "MN99 — Kinh Subha"
+    url: "/blog/mn99-kinh-subha-subha/"
+  - label: "Tứ vô lượng tâm (từ, bi, hỷ, xả)"
+    url: "/tra-cuu/tu-vo-luong-tam/"
+updated: 2026-11-02
+---
+
+**Giới thiệu.** *Phạm thiên* (<span class="han">梵天</span>, Pāḷi *Brahmā*) là vị trời đứng đầu một cõi của Sắc giới; *Phạm thiên giới* (*brahmaloka*) là cảnh giới ấy. Trong tín ngưỡng Bà-la-môn, "cọng trú với Phạm thiên" (sinh về và sống chung với Phạm thiên) là mục tiêu tối hậu của đời sống tế tự và phạm hạnh.
+
+**Con đường đến Phạm thiên.** Trong [Kinh Anh Vũ (MA152)](/blog/ma152-kinh-anh-vu-anh-vu-kinh/) (và bản Pāḷi MN99), Đức Phật dạy con đường đưa đến làm Trời và Phạm thiên không nằm ở lời cầu khấn hay tế tự, mà ở cái tâm **không kết, không oán, không sân, không tranh chấp** được tu tập vô lượng — tức [bốn Phạm trú / tứ vô lượng tâm](/tra-cuu/tu-vo-luong-tam/): từ, bi, hỷ, xả, biến mãn khắp mười phương. Tu bốn Phạm trú đưa đến Phạm thiên giới, nhưng (theo MN83) chưa đưa đến Niết-bàn.
+
+**Đối chiếu.** Hán <span class="han">梵天</span> Phạm thiên · Pāḷi *Brahmā* · Phạm thiên giới = *brahmaloka* · "cọng trú với Phạm thiên" = *brahmānaṁ sahabyatā*.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

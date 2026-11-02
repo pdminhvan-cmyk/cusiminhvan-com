@@ -3,6 +3,8 @@ term: "Subha Todeyyaputta"
 type: nhan-vat
 summary: "Thanh niên Bà-la-môn đặt câu hỏi mở đầu MN135; con của Bà-la-môn Todeyya."
 posts:
+  - slug: "ma152-kinh-anh-vu-anh-vu-kinh"
+    title: "MA152 — Kinh Anh Vũ (Trung A-hàm 152)"
   - slug: "mn135-tieu-kinh-nghiep-phan-biet"
     title: "MN135 — Tiểu Kinh Nghiệp Phân Biệt"
   - slug: "ma170-kinh-anh-vu"

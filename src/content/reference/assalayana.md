@@ -4,6 +4,8 @@ type: "nhan-vat"
 aliases: ["Assalayana", "Assalāyana māṇava", "thanh niên Assalāyana"]
 summary: "Thanh niên Bà-la-môn ở Sāvatthī, mười sáu tuổi, tinh thông ba tập Veda, được năm trăm Bà-la-môn cử đến tranh luận với Đức Phật về thuyết 'bốn giai cấp' trong MN93; cuối kinh ông xin quy y."
 posts:
+  - slug: "ma151-kinh-pham-chi-a-nhiep-hoa-pham-chi-a-nhiep-hoa-kinh"
+    title: "MA151 - Kinh Phạm Chí A-Nhiếp-Hòa"
   - slug: "mn93-kinh-assalayana-assalayana"
     title: "MN93 - Kinh Assalāyana"
 related:

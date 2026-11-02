@@ -4,6 +4,8 @@ type: "nhan-vat"
 aliases: ["Asita Devala", "Asito devalo", "Devala Hắc ám", "Devala the Dark"]
 summary: "Ẩn sĩ cổ thời, đắc năm thần thông; trong MN93 là tiền thân Đức Phật (theo Chú giải). Ngài hiện ra trước bảy ẩn sĩ Bà-la-môn đang ôm tà kiến giai cấp, bị trù yếm mà càng đẹp, rồi cật vấn họ về huyết thống và hương ấm khiến họ đuối lý."
 posts:
+  - slug: "ma151-kinh-pham-chi-a-nhiep-hoa-pham-chi-a-nhiep-hoa-kinh"
+    title: "MA151 - Kinh Phạm Chí A-Nhiếp-Hòa"
   - slug: "mn93-kinh-assalayana-assalayana"
     title: "MN93 - Kinh Assalāyana"
 related:

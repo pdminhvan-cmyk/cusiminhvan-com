@@ -6,10 +6,14 @@ summary: "Bốn giai cấp trong xã hội Ấn Độ cổ: Bà-la-môn (tư t�
 posts:
   - slug: "mn96-kinh-esukari-esukari"
     title: "MN96 - Kinh Esukàrì"
+  - slug: "ma150-kinh-uat-sau-ca-la-uat-sau-ca-la-kinh"
+    title: "MA150 - Kinh Uất-sấu-ca-la"
 related:
   - label: "MN96 - Kinh Esukàrì"
     url: "/blog/mn96-kinh-esukari-esukari/"
-updated: 2026-10-25
+  - label: "MA150 - Kinh Uất-sấu-ca-la (song tạng Hán)"
+    url: "/blog/ma150-kinh-uat-sau-ca-la-uat-sau-ca-la-kinh/"
+updated: 2026-11-02
 ---
 
 **Giới thiệu.** *Cattāro vaṇṇā* — "bốn giai cấp" (hay bốn chủng tánh) — là cách phân tầng xã hội của Bà-la-môn giáo thời Đức Phật:

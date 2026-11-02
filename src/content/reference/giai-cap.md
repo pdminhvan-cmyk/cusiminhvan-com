@@ -4,6 +4,8 @@ type: "thuat-ngu"
 aliases: ["giai cấp", "vaṇṇa", "varṇa", "bốn giai cấp", "cātuvaṇṇa", "chủng tánh"]
 summary: "Hệ thống bốn giai cấp của xã hội Bà-la-môn giáo cổ Ấn Độ: Bà-la-môn (brāhmaṇa), Sát-đế-lỵ (khattiya), Phệ-xá (vessa), Thủ-đà (sudda). Đức Phật bác thuyết 'chỉ Bà-la-môn thanh tịnh' và khẳng định giá trị con người do hành nghiệp, không do dòng sinh."
 posts:
+  - slug: "ma151-kinh-pham-chi-a-nhiep-hoa-pham-chi-a-nhiep-hoa-kinh"
+    title: "MA151 - Kinh Phạm Chí A-Nhiếp-Hòa"
   - slug: "mn93-kinh-assalayana-assalayana"
     title: "MN93 - Kinh Assalāyana"
 related:
