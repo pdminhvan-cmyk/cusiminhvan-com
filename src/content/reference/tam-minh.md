@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["tam minh", "tevijjā", "三明"]
 summary: "Ba trí chứng được trong đêm thành đạo: Túc mạng minh, Thiên nhãn minh (sanh tử trí) và Lậu tận minh."
 posts:
+  - slug: "ma161-kinh-pham-ma-pham-ma-kinh"
+    title: "MA161 - Kinh Phạm-ma (Trung A-hàm 161, tương đương MN91)"
   - slug: "ma194-kinh-bat-da-hoa-loi-bat-da-hoa-loi-kinh"
     title: "MA194 — Kinh Bạt-đà-hòa-lợi"
   - slug: "khai-luan-xuat-gia-den-thanh-dao"

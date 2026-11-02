@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Bà-la-môn Brahmāyu ở Mithilā, đã một trăm hai mươi tuổi và tinh thông ba tập Veda, nghe tiếng Đức Phật nên sai học trò là thanh niên Uttara đi dò xem Ngài có đủ **ba mươi hai tướng của bậc Đại nhân** hay không. Uttara thấy đủ ba mươi tướng, chỉ nghi hai tướng kín; Thế Tôn dùng thần thông cho thấy, rồi Uttara theo sát Ngài suốt **bảy tháng** để quan sát uy nghi. Nghe học trò về thuật lại, Brahmāyu tự đến gặp Phật, hỏi bằng kệ về bậc Mâu-ni và Phật-đà, nghe thứ lớp thuyết pháp và đắc **pháp nhãn**. Sau bảy ngày cúng dường, ông mệnh chung; Đức Phật xác nhận ông đã đoạn năm hạ phần kiết sử, chứng quả [Bất lai](/tra-cuu/bat-lai/).
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA161 - Kinh Phạm-ma](/blog/ma161-kinh-pham-ma-pham-ma-kinh/). Bản Hán cho Uttara theo Phật **bốn tháng** thay vì bảy tháng, ghi Brahmāyu **126 tuổi** thay vì 120, chỉ liệt kê 28 mục tướng và thêm màn đại chúng tán thán cùng bài kệ chú nguyện — những chi tiết bản Pāḷi không có.
+
 ## Bối cảnh
 
 Kinh xảy ra khi Thế Tôn du hành trong xứ Videha cùng khoảng năm trăm vị Tỷ-kheo. Tại [Mithilā](/tra-cuu/mithila/) có Bà-la-môn Brahmāyu — theo Chú giải là người đã sống đến một trăm hai mươi tuổi — bậc đọc tụng Thánh điển, tinh thông ba tập Veda, thông hiểu từ ngữ, văn phạm, Thuận thế luận và phép xem Đại nhân tướng.
@@ -294,7 +296,7 @@ Sau bảy ngày, Thế Tôn lại khởi hành du hành ở Videha. Không bao l
 
 ## Đối chiếu các tạng
 
-Theo SuttaCentral, MN91 có bản Hán tương đương là **MA161 — Kinh Phạm-ma** (<span class="han">梵摩經</span>, Trung A-hàm 161). Bản Hán này hiện **chưa đăng** trên cusiminhvan.com nên bài này **chưa đối chiếu chi tiết song tạng**; phần đối chiếu sẽ bổ sung khi bản MA tương đương được đăng. Ngoài ra, mô-típ "Bà-la-môn xem tướng rồi quy ngưỡng" còn gặp ở Kinh Sela (MN92 / Snp 3.7) với ba trăm thanh niên học trò và nhóm mười sáu đệ tử của Bāvarī mà Chú giải có nhắc tới — các bản này khác cuộc gặp, **chưa đối chiếu** trong khuôn khổ bài.
+Theo SuttaCentral, MN91 có bản Hán tương đương là **[MA161 — Kinh Phạm-ma](/blog/ma161-kinh-pham-ma-pham-ma-kinh/)** (<span class="han">梵摩經</span>, Trung A-hàm 161), **đã đăng** trên cusiminhvan.com kèm bảng đối chiếu chi tiết song tạng. Khác biệt đáng chú ý: bản Hán cho Uttara theo Phật **bốn tháng** (Pāḷi: bảy tháng), ghi Brahmāyu **126 tuổi** (Pāḷi: 120), chỉ liệt kê 28 mục tướng (xưng ba mươi hai) và thêm màn đại chúng tán thán Brahmāyu bậc nhất bốn mặt cùng bài kệ chú nguyện sau bữa cúng. Ngoài ra, mô-típ "Bà-la-môn xem tướng rồi quy ngưỡng" còn gặp ở Kinh Sela (MN92 / Snp 3.7) với ba trăm thanh niên học trò và nhóm mười sáu đệ tử của Bāvarī mà Chú giải có nhắc tới — các bản này khác cuộc gặp, **chưa đối chiếu** trong khuôn khổ bài.
 
 ## Tra cứu trong bài
 
@@ -316,3 +318,4 @@ Theo SuttaCentral, MN91 có bản Hán tương đương là **MA161 — Kinh Ph�
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn91/en/sujato)
 - Chú giải: [Papañcasūdanī — Giải thích Kinh Brahmāyu (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-91-giai-thich-kinh-brahmayu.html)
 - Chú giải (bản Việt đầy đủ): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Bài song tạng trên trang: [MA161 - Kinh Phạm-ma](/blog/ma161-kinh-pham-ma-pham-ma-kinh/)
