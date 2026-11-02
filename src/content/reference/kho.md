@@ -3,6 +3,8 @@ term: "Khổ (dukkha)"
 type: thuat-ngu
 summary: "Sự bất toại nguyện, khổ đau vốn có trong đời sống do tham ái và bám chấp."
 posts:
+  - slug: "ma216-kinh-ai-sanh-ai-sanh-kinh"
+    title: "MA216 - Kinh Ái Sanh"
   - slug: "ma30-kinh-tuong-tich-du-tuong-tich-du-kinh"
     title: "MA30 — Kinh Tượng Tích Dụ"
   - slug: "ma200-kinh-a-le-tra-a-le-tra-kinh"

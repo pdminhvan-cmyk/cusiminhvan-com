@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), vua [Pasenadi](/tra-cuu/pasenadi/) nước Kosala gặp Tôn giả [Ānanda](/tra-cuu/ananda/) đang đi khất thực về, liền theo ra bờ sông Aciravatī và hỏi một câu: Thế Tôn có khi nào làm **thân hành, khẩu hành, ý hành** mà các Sa-môn, Bà-la-môn có trí quở trách không? Ānanda đáp gọn: không. Rồi theo lời vua hỏi tiếp, Ānanda định nghĩa hành vi bị quở trách bằng một **bậc thang năm nấc** — bất thiện, có tội, có hại, có khổ báo, và cuối cùng là "đưa đến tự hại, hại người, hại cả hai, khiến bất thiện pháp tăng, thiện pháp giảm" — áp cho cả ba cửa thân, khẩu, ý; rồi nói ngược lại đúng khuôn ấy cho hành vi thiện. Thế Tôn, Ngài nói, **đã đoạn trừ tất cả bất thiện pháp và thành tựu các thiện pháp**. Cảm phục, vua dâng **tấm vải ngoại hóa (bāhitika)** do vua Ajātasattu nước Magadha gửi tặng, mượn ảnh dụ dòng sông tràn bờ để thỉnh Ānanda nhận. Ānanda đem trình lại Thế Tôn, và Ngài khen vua Pasenadi thật có phước.
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA214 — Kinh Tì-ha-đề](/blog/ma214-kinh-ti-ha-de-ti-ha-de-kinh/). Bản Hán chỉ bàn **thân hành** (không tách khẩu – ý), dựng bậc thang **ba nấc** kèm đoạn "biết như thật" bốn tầng, và kết bằng việc Phật **dẫm hai chân lên tấm y** rồi xác nhận lời Ānanda — thay cho đoạn Phật khen vua Pasenadi có phước ở bản Pāḷi.
+
 ## Bối cảnh
 
 Đây là bài kinh hiếm hoi mà **người thuyết pháp không phải Đức Phật**, mà là thị giả của Ngài — Tôn giả Ānanda. Cả cuộc đối thoại diễn ra ngoài trời, bên một bờ sông, giữa một vị vua đang trên đường vi hành và một vị tỳ-kheo vừa khất thực xong. Kinh lấy tên theo **tấm vải *bāhitika*** (bản Việt dịch là "vải ngoại hóa", tức vải nhập từ xứ ngoài) mà vua cúng dường ở cuối bài; theo [Chú giải](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), *bāhitikā* là tên một loại vải dệt ở thành Bāhiti.
@@ -289,7 +291,7 @@ Nghe xong, Thế Tôn quay sang chư Tỳ-kheo, không bình phẩm lời giản
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, bản **Hán tạng** song song của MN88 là **Trung A-hàm 214** (MA214). Bài MA214 **chưa có trên trang này**, nên ở đây chỉ nêu để tham khảo, **chưa đối chiếu** chi tiết câu chữ; khi nào dựng bản Hán sẽ bổ sung callout song tạng và bảng so sánh.
+Theo danh mục tương đương của SuttaCentral, bản **Hán tạng** song song của MN88 là **Trung A-hàm 214** (MA214) — nay đã có trên trang này: [MA214 — Kinh Tì-ha-đề](/blog/ma214-kinh-ti-ha-de-ti-ha-de-kinh/). Bản Hán chỉ phân tích **thân hành** (không tách khẩu – ý), dựng bậc thang **ba nấc** (bất thiện → có tội → bị người trí ghê tởm) kèm đoạn "biết như thật" bốn tầng, thêm lời Ānanda giải thích Như Lai đã **ly dục, ly nhuế, ly si**, và kết bằng việc Phật **dẫm hai chân lên tấm y** rồi xác nhận lời Ānanda — thay cho đoạn Phật khen vua Pasenadi có phước ở bản Pāḷi. Bảng so sánh chi tiết nằm trong bài MA214.
 
 Trong nội bộ Trung Bộ, nên phân biệt MN88 với **MN89 (Kinh Pháp Trang Nghiêm)** đứng ngay sau: cả hai đều có vua Pasenadi và đều nói về lòng kính trọng của vua đối với Thế Tôn, nhưng MN89 là một cuộc gặp khác, nội dung khác (vua kể mười lý do vì sao ông tôn kính Phật). Xem [MN89 - Kinh Pháp Trang Nghiêm](/blog/mn89-kinh-phap-trang-nghiem/) nếu muốn đọc tiếp về nhân vật này.
 
@@ -309,5 +311,6 @@ Trong nội bộ Trung Bộ, nên phân biệt MN88 với **MN89 (Kinh Pháp Tra
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn88/vi/minh_chau](https://suttacentral.net/mn88/vi/minh_chau)
 - English — Bhikkhu Sujato, *The Foreign Cloth*: [suttacentral.net/mn88/en/sujato](https://suttacentral.net/mn88/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn88](https://suttacentral.net/mn88) (API parallels, tra ngày 25/10/2026)
+- Bản Hán tương đương: [MA214 — Kinh Tì-ha-đề](/blog/ma214-kinh-ti-ha-de-ti-ha-de-kinh/) · [ma214 (SuttaCentral)](https://suttacentral.net/ma214)
 - Chú giải (Papañcasūdanī) — bản Thái-Việt, sudhamma.net: [Giải thích Kinh Bāhitika (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-88-giai-thich-kinh-bahitika.html) · bản web không có số trang
 - [Chú Giải Trung Bộ Kinh, bản Việt (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

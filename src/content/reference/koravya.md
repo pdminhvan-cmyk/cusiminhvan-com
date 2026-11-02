@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Koravya", "Korabya", "Kauravya"]
 summary: "Vị vua trị vì xứ Kuru phồn thịnh thời Đức Phật; có vườn Lộc Uyển (Migacīra) nơi Tôn giả Raṭṭhapāla trú, và là người nghe Tôn giả giảng bốn thuyết giáo Chánh pháp trong MN82."
 posts:
+  - slug: "ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh"
+    title: "MA132 - Kinh Lại-tra-hòa-la"
   - slug: "mn82-kinh-ratthapala-ratthapala"
     title: "MN82 - Kinh Raṭṭhapāla"
 related:

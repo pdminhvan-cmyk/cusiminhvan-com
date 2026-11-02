@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["devadūta", "sứ giả cõi trời", "sứ giả thần chết"]
 summary: "Hình ảnh 'sứ giả' cảnh tỉnh con người về già - bệnh - chết. Trong MN83, sợi tóc bạc là thiên sứ báo tuổi già; Chú giải giải 'deva' ở đây là thần chết (maccu)."
 posts:
+  - slug: "ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh"
+    title: "MA67 - Kinh Đại Thiên Nại Lâm (Trung A-hàm 67)"
   - slug: "mn83-kinh-makhadeva-maghadeva"
     title: "MN83 - Kinh Makhàdeva (Maghadeva Sutta)"
 related:

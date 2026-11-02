@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), một gia chủ mất đứa con một, đau đến bỏ ăn bỏ làm, ngày ngày ra nghĩa địa than khóc. [Đức Phật](/tra-cuu/duc-phat/) nói một câu khiến ông phẫn nộ bỏ đi: "Sầu, bi, khổ, ưu, não do ái sanh ra, hiện hữu từ nơi ái." Những người đánh bạc, rồi cả vua [Pasenadi](/tra-cuu/pasenadi/), đều nghiêng về phía ngược lại — rằng người thương mang đến hỷ lạc, chứ đâu phải khổ đau. Hoàng hậu Mallikā, bị vua chê là gió chiều nào theo chiều ấy, sai Bà-la-môn Nāḷijaṅgha đi thưa hỏi để chắc lời Phật, rồi dùng chính tình thương của vua — với công chúa, hoàng hậu, tướng quân, với bà, và với cả hai nước Kāsi–Kosala — để chứng minh Phật nói đúng. Bài kinh còn có **năm câu chuyện** bi thương: bốn người hóa điên vì mất người thân, và một vụ án mạng vì tình. Cuối kinh, vua Pasenadi ba lần đảnh lễ Thế Tôn.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA216 - Kinh Ái Sanh (Trung A-hàm 216)](/blog/ma216-kinh-ai-sanh-ai-sanh-kinh/). Bản Hán gọn hơn: nhân vật mở đầu là một Bà-la-môn (bản Pāḷi là gia chủ), chỉ **ba** ví dụ phát cuồng và **ba** vòng vấn đáp (bản Pāḷi năm), và cuối kinh nhà vua trực tiếp xin quy y làm Ưu-bà-tắc thay vì ba lần đảnh lễ.
+
 ## Bối cảnh
 
 Kinh được thuyết ở [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), trong [tinh xá ông Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc) tại rừng Kỳ-đà (Jetavana). Mở đầu không phải một buổi giảng pháp, mà là một người cha vừa mất đứa **con một** (*ekaputtaka*): ông bỏ cả làm lụng lẫn ăn uống, cứ ra nghĩa địa (nơi hỏa táng) mà gọi con. Khi ông đến, Thế Tôn nhìn thấy "các căn" (*indriya* — vẻ mặt, thần sắc) của ông đã đổi khác, không còn an trú nơi tự tâm.
@@ -247,7 +249,7 @@ Cách Mallikā thuyết phục cũng là một bài học: bà không cãi, khô
 
 ## Đối chiếu các tạng
 
-- **Hán tạng (tương đương):** Trung A-hàm 216 (MA 216), theo danh mục song hành của bộ sưu tập. Trên cusiminhvan.com **chưa dựng bài** MA 216, nên bài này **chưa đối chiếu** chi tiết song tạng Pāḷi–Hán (sẽ bổ sung khi có bản Hán).
+- **Hán tạng (tương đương đầy đủ):** [MA216 - Kinh Ái Sanh (Trung A-hàm 216)](/blog/ma216-kinh-ai-sanh-ai-sanh-kinh/) — cùng một bài giảng, cùng khung nội dung. Khác chính: bản Hán rút gọn còn **ba** ví dụ phát cuồng (Pāḷi năm) và **ba** vòng vấn đáp (Pāḷi năm), nhân vật mở đầu là Bà-la-môn (Pāḷi là gia chủ), kết thúc vua trực tiếp quy y làm Ưu-bà-tắc (Pāḷi: ba lần đảnh lễ). **Đã đối chiếu** chi tiết trong bài Hán.
 - **Danh mục song hành đầy đủ** trên SuttaCentral (các bản Sanskrit/Tạng/chữ Hán khác, nếu có) **chưa đối chiếu** trong bài này.
 - Trong Chánh tạng Pāḷi, cặp nhân vật **vua Pasenadi – hoàng hậu Mallikā** còn xuất hiện ở nhiều kinh khác (ví dụ Tương Ưng Kosala); đây là ghi nhận chung, **chưa đối chiếu** từng bản.
 
@@ -267,5 +269,5 @@ Cách Mallikā thuyết phục cũng là một bài học: bà không cãi, khô
 - Bản Việt — HT. Thích Minh Châu: [SuttaCentral](https://suttacentral.net/mn87/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato: [SuttaCentral](https://suttacentral.net/mn87/en/sujato)
 - Chú giải (Papañcasūdanī): bài dẫn một số điểm theo bản *Chú giải Kinh Ái Sanh* (Thái–Việt, sudhamma.net, bản web **không có số trang**); tham khảo thêm [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf). Các điểm Chú giải trong bài **chưa đối chiếu** bản Pāḷi gốc.
-- Bản Hán tương đương: Trung A-hàm 216 (chưa dựng bài trên site).
+- Bản Hán tương đương: [MA216 - Kinh Ái Sanh (Trung A-hàm 216)](/blog/ma216-kinh-ai-sanh-ai-sanh-kinh/)
 - Trang kinh: [MN 87 — SuttaCentral](https://suttacentral.net/mn87)

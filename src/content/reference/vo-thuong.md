@@ -3,6 +3,8 @@ term: "Vô thường (anicca)"
 type: thuat-ngu
 summary: "Mọi sự vật, hiện tượng đều luôn biến đổi, không cố định. Một trong ba đặc tướng của vạn pháp."
 posts:
+  - slug: "ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh"
+    title: "MA132 - Kinh Lại-tra-hòa-la"
   - slug: "ma217-kinh-bat-thanh-bat-thanh-kinh"
     title: "MA217 - Kinh Bát Thành (Trung A-hàm 217, tương đương MN52)"
   - slug: "ma30-kinh-tuong-tich-du-tuong-tich-du-kinh"

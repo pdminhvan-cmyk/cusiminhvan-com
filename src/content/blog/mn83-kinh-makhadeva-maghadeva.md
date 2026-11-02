@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại rừng xoài [Maghadeva](/tra-cuu/mithila/) ở Mithila, Đức Phật mỉm cười rồi kể cho [Ānanda](/tra-cuu/ananda/) nghe chuyện đời trước: vua Maghadeva thấy sợi tóc bạc đầu tiên liền coi đó là [thiên sứ](/tra-cuu/thien-su/) báo hiệu tuổi già, bèn trao ngôi cho con, xuất gia, tu [bốn Phạm trú](/tra-cuu/tu-vo-luong-tam/) và sanh lên Phạm thiên giới. Ông lập một "truyền thống tốt đẹp" được **84.000 đời vua** nối nhau giữ. [Vua Nimi](/tra-cuu/nimi/) là vị cuối cùng và đức hạnh nhất — được [Thiên chủ Sakka](/tra-cuu/sakka/) mời lên [cõi trời Ba mươi ba](/tra-cuu/tavatimsa/) nhưng chọn về Mithila giữ [Bố-tát](/tra-cuu/uposatha/); con ông là Kaḷāra Janaka không xuất gia, cắt đứt truyền thống. Cuối kinh Phật tiết lộ chính Ngài từng là Maghadeva, và nếp tu cũ chỉ đưa đến Phạm thiên, còn truyền thống Ngài lập **nay** mới đưa đến [Niết-bàn](/tra-cuu/niet-ban/): [Thánh đạo Tám ngành](/tra-cuu/bat-chanh-dao/).
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA67 - Kinh Đại Thiên Nại Lâm (Trung A-hàm 67)](/blog/ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh/). Bản Hán dựng Makhàdeva thành **Chuyển luân vương** đủ bảy báu và bốn như ý túc, và nói nếp tu cũ "thuyết pháp chưa rốt ráo" thay vì chỉ đưa lên Phạm thiên; cũng không có đoạn hoàng tử Kaḷāra Janaka cắt đứt dòng.
+
 ## Bối cảnh
 
 Một thời Đức Phật trú ở Mithila (Di-tát-la), kinh đô xứ Videha, tại rừng xoài mang tên vua Maghadeva. Theo Chú giải, khu rừng này do chính vua Maghadeva thuở xưa cho trồng; cây cũ đốn đi, các vua sau trồng lại, nhưng tên gọi ban đầu vẫn giữ. Giữa khung cảnh ấy, Thế Tôn bỗng mỉm cười — và như thường lệ trong kinh, [Tôn giả Ānanda](/tra-cuu/ananda/) nhận ra "Như Lai không mỉm cười vô cớ", liền đắp y một bên vai, chắp tay thưa hỏi nhân duyên.
@@ -189,7 +191,7 @@ Chi tiết vua Nimi **từ chối** ở lại thiên giới để về giữ B�
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** bản tương đương là **Trung A-hàm 67** (*Kinh Đại Thiên Nại Lâm*) — hiện **chưa đăng** trên trang, nên bài này chưa đối chiếu song tạng chi tiết; sẽ bổ sung callout khi có bản Hán.
+- **Hán tạng:** bản tương đương là **Trung A-hàm 67** — [Kinh Đại Thiên Nại Lâm](/blog/ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh/) (đã đăng). Bản Hán khai triển Makhàdeva thành Chuyển luân vương đủ bảy báu + bốn như ý túc, thay cỗ xe nghìn ngựa bằng **nghìn voi**, và không có đoạn Kaḷāra Janaka; bảng đối chiếu chi tiết nằm ở bài MA67.
 - **Bổn Sanh (Jātaka):** chuyện vua Maghadeva được kể lại trong *Makhādeva Jātaka* (Jā 9); chuyện vua Nimi lên thiên giới là *Nimi Jātaka* (Jā 541) — Chú giải MN83 dẫn nhiều kệ ngôn từ đây.
 - **Kinh liên hệ trong tạng Pāḷi:** motif "thiên sứ" được khai triển rộng trong MN130 (Kinh Thiên Sứ) và AN 3.36.
 - **English:** *About King Maghadeva* (Bhikkhu Sujato).
@@ -211,3 +213,4 @@ Chi tiết vua Nimi **từ chối** ở lại thiên giới để về giữ B�
 - English — Bhikkhu Sujato: [suttacentral.net/mn83/en/sujato](https://suttacentral.net/mn83/en/sujato)
 - Chú giải (Papañcasūdanī), bản Thái–Việt (sudhamma.net) và *Chú Giải Trung Bộ Kinh* (vietheravada.net): [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Trang kinh: [MN 83 — SuttaCentral](https://suttacentral.net/mn83)
+- Bản Hán song tạng: [MA67 - Kinh Đại Thiên Nại Lâm (Trung A-hàm 67)](/blog/ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh/) · [suttacentral.net/ma67](https://suttacentral.net/ma67)

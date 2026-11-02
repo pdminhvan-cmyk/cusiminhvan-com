@@ -4,6 +4,8 @@ type: dia-danh
 aliases: ["Thullakoṭṭhika", "Thullakotthita", "Thullakoṭṭhita"]
 summary: "Thị trấn (nigama) của xứ Kuru; theo Chú giải tên nghĩa là 'nơi kho lúa đầy ắp'. Đây là quê của Tôn giả Raṭṭhapāla và là nơi mở đầu MN82."
 posts:
+  - slug: "ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh"
+    title: "MA132 - Kinh Lại-tra-hòa-la"
   - slug: "mn82-kinh-ratthapala-ratthapala"
     title: "MN82 - Kinh Raṭṭhapāla"
 related:

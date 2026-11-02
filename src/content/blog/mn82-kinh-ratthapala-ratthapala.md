@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại thị trấn Thullakoṭṭhika xứ [Kuru](/tra-cuu/kuru/), công tử [Raṭṭhapāla](/tra-cuu/ratthapala/) — con một gia đình thượng tộc — nghe Thế Tôn thuyết pháp liền muốn xuất gia. Cha mẹ nhất mực không cho; chàng nằm xuống đất nhịn ăn tới bảy bữa, "chết ở đây hoặc được đi tu", buộc cha mẹ phải bằng lòng. Xuất gia rồi, chàng sống viễn ly và chứng quả [A-la-hán](/tra-cuu/a-la-han/). Khi trở về thăm nhà, chàng bị chính cha mình sỉ nhục, rồi bị cha dùng một đống vàng và các người vợ cũ ra níu kéo hoàn tục — chàng từ chối hết. Cuối cùng chàng giảng cho [vua Koravya](/tra-cuu/koravya/) **bốn thuyết giáo Chánh pháp**: thế giới vô thường đi đến hủy diệt, vô hộ vô chủ, vô sở hữu phải bỏ lại tất cả, và thiếu thốn nô lệ cho tham ái.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA132 - Kinh Lại-tra-hòa-la](/blog/ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh/). Bản Hán xếp bốn sự suy vong theo thứ tự bệnh – lão – tài sản – thân tộc và kết bằng một bài kệ dài mười hai khổ, dài hơn bản Pāḷi.
+
 ## Bối cảnh
 
 Kinh mở ra khi Thế Tôn đang du hành giữa dân chúng [Kuru](/tra-cuu/kuru/) cùng đại chúng Tỷ-kheo, đến một thị trấn tên [Thullakoṭṭhika](/tra-cuu/thullakotthika/). Theo [Chú giải](https://sudhamma.net/chu-giai-thai-viet/kinh-so-82-giai-thich-kinh-ra%e1%b9%ad%e1%b9%adhapala.html), tên thị trấn nghĩa là "nơi kho lúa đầy ắp", vì xứ ấy quanh năm được mùa, thóc lúa chất đầy kho.
@@ -349,7 +351,7 @@ Giảng xong bốn thuyết giáo, Tôn giả nói thêm một bài kệ dài t�
 
 ## Đối chiếu các tạng
 
-Bản Hán tương đương của kinh này là **MA132 — Kinh Lại-tra-hòa-la** (<span class="han">賴吒惒羅經</span>, Trung A-hàm 132) — hiện site chưa đăng bài, nên **chưa đối chiếu** chi tiết ở đây. Theo dữ liệu đối chiếu của SuttaCentral, câu chuyện Raṭṭhapāla còn để lại dấu ở *Theragāthā* (kệ của Tôn giả Raṭṭhapāla) và trong luật tạng các bộ phái; những bản này **chưa đối chiếu** trong phạm vi bài. Điểm khác dễ nhận giữa truyền thống Pāḷi và truyền thống Hán (theo mô tả chung) thường nằm ở chi tiết tự sự (số lần khẩn cầu, cách sắp đặt cái bẫy) hơn là ở bốn thuyết giáo — phần giáo lý lõi vốn ổn định; song đây chỉ là nhận định chờ đối chiếu khi bài MA132 lên trang.
+Bản Hán tương đương của kinh này là **[MA132 — Kinh Lại-tra-hòa-la](/blog/ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh/)** (<span class="han">賴吒惒羅經</span>, Trung A-hàm 132), đã đăng trên trang. Hai bản kể cùng một câu chuyện với cùng bộ khung giáo lý; khác biệt chủ yếu nằm ở chi tiết tự sự và cách sắp xếp. Dễ nhận nhất: bản Hán có **hai lớp người đến khuyên** (thân bằng quyến thuộc + quan viên, rồi thiện tri thức đồng bạn) thay vì một lớp bạn hữu; xếp bốn sự suy vong theo thứ tự **bệnh – lão – tài sản – thân tộc** (Pāḷi: lão – bệnh – tài sản – thân tộc); nêu Tôn giả tu "khoảng chín mười năm" mới về thăm; và kết bằng một bài kệ dài mười sáu khổ. Phần lõi — bốn thuyết giáo Chánh pháp — thì ổn định ở cả hai truyền thống. Ngoài ra, câu chuyện Raṭṭhapāla còn để lại dấu ở *Theragāthā* (kệ của Tôn giả Raṭṭhapāla) và trong luật tạng các bộ phái; những bản này **chưa đối chiếu** trong phạm vi bài.
 
 ## Tra cứu trong bài
 
@@ -367,5 +369,6 @@ Bản Hán tương đương của kinh này là **MA132 — Kinh Lại-tra-hòa-
 - Nguyên văn Pāḷi: [MN 82 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn82/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn82/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn82/en/sujato)
+- Bài song tạng trên trang: [MA132 — Kinh Lại-tra-hòa-la](/blog/ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh/)
 - Chú giải (toàn tập): [Chú giải Trung Bộ Kinh — vietheravada.net (PDF)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Chú giải: [Papañcasūdanī — Giải thích Kinh Raṭṭhapāla (bản Thái–Việt, sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-82-giai-thich-kinh-ra%e1%b9%ad%e1%b9%adhapala.html)

@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Nimi", "Nemi", "Vua Ni-di"]
 summary: "Vị vua cuối cùng và đức hạnh nhất trong dòng vua Maghadeva ở Videha; được Thiên chủ Sakka mời lên cõi trời Ba mươi ba nhưng chọn trở về Mithila giữ Bố-tát. Theo Chú giải, chính là Bồ-tát tái sinh để nối lại dòng dõi sắp đứt."
 posts:
+  - slug: "ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh"
+    title: "MA67 - Kinh Đại Thiên Nại Lâm (Trung A-hàm 67)"
   - slug: "mn83-kinh-makhadeva-maghadeva"
     title: "MN83 - Kinh Makhàdeva (Maghadeva Sutta)"
 related:

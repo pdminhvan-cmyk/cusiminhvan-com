@@ -4,6 +4,8 @@ type: dia-danh
 aliases: ["Mithila", "Di-tát-la", "Mithilā", "Videha", "rừng xoài Maghadeva", "Maghadevambavana"]
 summary: "Kinh đô xứ Videha, nơi có rừng xoài mang tên vua Maghadeva. Trong MN83, Đức Phật thuyết kinh tại chính khu rừng này và kể rằng mình từng làm vua ở đây."
 posts:
+  - slug: "ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh"
+    title: "MA67 - Kinh Đại Thiên Nại Lâm (Trung A-hàm 67)"
   - slug: "mn83-kinh-makhadeva-maghadeva"
     title: "MN83 - Kinh Makhàdeva (Maghadeva Sutta)"
 related:

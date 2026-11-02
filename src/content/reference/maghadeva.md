@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Makhadeva", "Maghadeva", "Makhàdeva", "Đại Thiên"]
 summary: "Vị minh quân xứ Videha thấy sợi tóc bạc đầu tiên liền coi là thiên sứ, trao ngôi rồi xuất gia; theo MN83, chính là một tiền thân của Đức Phật, người lập 'truyền thống tốt đẹp' truyền nối nhiều đời vua."
 posts:
+  - slug: "ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh"
+    title: "MA67 - Kinh Đại Thiên Nại Lâm (Trung A-hàm 67)"
   - slug: "mn83-kinh-makhadeva-maghadeva"
     title: "MN83 - Kinh Makhàdeva (Maghadeva Sutta)"
 related:

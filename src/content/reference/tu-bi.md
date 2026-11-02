@@ -3,6 +3,8 @@ term: "Từ bi"
 type: thuat-ngu
 summary: "Từ (mang lại an vui) và Bi (làm vơi khổ đau) cho chúng sinh — phẩm chất cốt lõi của người tu."
 posts:
+  - slug: "ma216-kinh-ai-sanh-ai-sanh-kinh"
+    title: "MA216 - Kinh Ái Sanh"
   - slug: "ma217-kinh-bat-thanh-bat-thanh-kinh"
     title: "MA217 - Kinh Bát Thành (Trung A-hàm 217, tương đương MN52)"
   - slug: "ma183-kinh-ma-ap-ma-ap-kinh"

@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["hīnāyāvatta", "từ bỏ học tập", "trở về đời sống thấp kém"]
 summary: "Việc một vị xuất gia từ bỏ học giới, trở lại đời sống tại gia; trong MN67 là hậu quả của bốn điều đáng sợ hãi."
 posts:
+  - slug: "ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh"
+    title: "MA132 - Kinh Lại-tra-hòa-la"
   - slug: "mn67-kinh-catuma-catuma"
     title: "MN67 - Kinh Cātumā (Cātuma Sutta)"
 related:

@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Raṭṭhapāla", "Ratthapala", "Lại-tra-hòa-la", "賴吒惒羅"]
 summary: "Thiện nam tử con nhà thượng tộc ở Thullakoṭṭhika (xứ Kuru); nhịn ăn bảy bữa buộc cha mẹ cho xuất gia, đắc A-la-hán, được Đức Phật khen là bậc nhất trong các vị xuất gia vì lòng tin."
 posts:
+  - slug: "ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh"
+    title: "MA132 - Kinh Lại-tra-hòa-la"
   - slug: "mn82-kinh-ratthapala-ratthapala"
     title: "MN82 - Kinh Raṭṭhapāla"
 related:
