@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại tinh xá Cấp Cô Độc ([Sāvatthī](/tra-cuu/savatthi/)), Thế Tôn dạy chúng Tỷ-kheo phải làm gì khi một vị tuyên bố đã chứng [chánh trí](/tra-cuu/a-la-han/) — "Sanh đã tận, Phạm hạnh đã thành". Không vội tán thán cũng không vội bác bỏ, mà **hỏi để khảo hạch**: với bốn hình thức tuyên bố (thấy, nghe, cảm giác, nhận thức), với [năm thủ uẩn](/tra-cuu/ngu-uan/), với sáu giới, với [sáu nội ngoại xứ](/tra-cuu/sau-xuc-xu/), và với tự thân có thức cùng mọi tướng bên ngoài. Vị thật sự lậu tận sẽ đáp "tùy pháp" cho từng mục, và ở mục cuối kể lại trọn con đường từ khi xuất gia đến khi [lậu hoặc](/tra-cuu/lau-hoac/) đoạn tận, nhờ đó [ngã mạn tùy miên](/tra-cuu/kieu-man/) "Ta là người làm" được nhổ sạch. Chú giải gọi đây là **sáu đề mục thanh lọc** — từ đó có tên kinh.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA187 - Kinh Thuyết Trí (Trung A-hàm 187)](/blog/ma187-kinh-thuyet-tri-thuyet-tri-kinh/). Bản Hán tách rõ **sáu** đề mục cật vấn và thêm **bốn loại thức ăn** (không có trong bản Pāḷi), lại mở đầu bằng năm thủ uẩn thay vì bốn hình thức tuyên bố.
+
 ## Bối cảnh
 
 ![Minh hoạ: Đức Phật ngồi giảng cho chúng Tỷ-kheo tại tinh xá Kỳ Viên, dạy cách khảo hạch một vị tuyên bố đã chứng chánh trí.](/images/posts/mn112-khao-hanh-v1.webp)
@@ -252,7 +254,7 @@ Khi một vị đã vượt qua trọn sáu đề mục, đại chúng không nh
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** Bản tương đương là **Trung A-hàm 187 — Kinh Thuyết Trí** (<span class="han">說智經</span>, MA187). Bài Hán hiện **chưa đăng** trên trang này nên chưa lập đối chiếu chi tiết; sẽ bổ sung callout song tạng khi có bài. Theo danh mục đối chiếu của SuttaCentral, MN112 còn một số đoạn song hành rải rác trong A-hàm, nhưng MA187 là bản gần nhất về bố cục "khảo hạch người tuyên bố chứng đắc".
+- **Hán tạng:** Bản tương đương là [**Trung A-hàm 187 — Kinh Thuyết Trí**](/blog/ma187-kinh-thuyet-tri-thuyet-tri-kinh/) (<span class="han">說智經</span>, MA187) — xem bài song tạng để đối chiếu đầy đủ. Khác biệt chính: bản Hán tách rõ **sáu** đề mục và thêm **bốn loại thức ăn** (không có ở bản Pāḷi), đồng thời hỏi về *sáu nội xứ* thay vì *sáu nội ngoại xứ*, và mở đầu bằng năm thủ uẩn thay vì bốn hình thức tuyên bố.
 - **Trong tạng Pāḷi:** Khung "khảo hạch lời tuyên bố chánh trí" liên hệ với các quy định trong Luật (Vinaya) về việc xét một Tỷ-kheo tự nhận [thượng nhân pháp](/tra-cuu/thuong-nhan-phap/) — Chú giải dẫn thẳng công thức sáu câu hỏi của Luật ("Ngài chứng đắc điều gì? Như thế nào? Khi nào? Ở đâu? Phiền não nào đã đoạn? Đạt pháp nào?") để làm rõ cách "thanh lọc" sáu đề mục.
 
 ## Tra cứu trong bài
@@ -268,4 +270,5 @@ Khi một vị đã vượt qua trọn sáu đề mục, đại chúng không nh
 - Nguyên văn Pāḷi: [MN 112 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn112/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn112/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn112/en/sujato)
+- Bài song tạng (Hán): [MA187 - Kinh Thuyết Trí (Trung A-hàm 187)](/blog/ma187-kinh-thuyet-tri-thuyet-tri-kinh/)
 - Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — Papañcasūdanī, Chabbisodhanasuttavaṇṇanā (tham khảo cho mục Giải thích).

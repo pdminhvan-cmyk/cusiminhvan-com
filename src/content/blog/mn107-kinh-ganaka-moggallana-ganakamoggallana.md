@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), Bà-la-môn Gaṇaka Moggallāna — người dạy nghề toán số — hỏi [Đức Phật](/tra-cuu/duc-phat/): mọi việc ở đời đều học theo từng bậc tuần tự (bậc thang lâu đài, tụng Veda, bắn cung, đếm số), vậy trong Pháp–Luật này có một lối tu tuần tự như thế không? Thế Tôn đáp là có, và như người khéo luyện ngựa, [Như Lai](/tra-cuu/nhu-lai/) huấn luyện người đáng điều phục qua **sáu bước nối tiếp** — giữ giới, hộ trì các căn, tiết độ ăn uống, chú tâm cảnh giác, chánh niệm tỉnh giác, sống nơi thanh vắng — rồi hành giả đoạn **năm [triền cái](/tra-cuu/nam-trien-cai/)** và chứng **[bốn thiền](/tra-cuu/thien-jhana/)**. Khi Bà-la-môn hỏi vì sao cùng được dạy mà chỉ một số chứng [Niết-bàn](/tra-cuu/niet-ban/), Phật ví mình như người chỉ đường đến [Vương Xá](/tra-cuu/rajagaha/): đường vẫn có đó, người chỉ đường vẫn có đó, nhưng đến nơi hay lạc lối là do chính người đi. Cuối kinh, Gaṇaka Moggallāna tán thán bằng ví dụ hương chiên đàn và xin quy y [Tam Bảo](/tra-cuu/tam-bao/) trọn đời.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA144 - Kinh Toán Số Mục-kiền-liên](/blog/ma144-kinh-toan-so-muc-kien-lien-toan-so-muc-kien-lien-kinh/). Cùng cuộc gặp và cùng ví dụ con đường đến Vương Xá, nhưng chuỗi bước tu khác: bản Hán có thêm **quán tứ niệm xứ** làm một bước và không tách riêng "tiết độ ăn uống" với "chú tâm cảnh giác" như bản Pāḷi.
+
 ## Bối cảnh
 
 Kinh được thuyết tại [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), trong giảng đường Đông Viên Lộc Mẫu — *Pubbārāma, Migāramātupāsāda* — một tòa lâu đài nhiều tầng do nữ thí chủ Visākhā (Lộc Mẫu) dựng cúng. Người đến hỏi là Bà-la-môn **Gaṇaka Moggallāna**: *gaṇaka* nghĩa là "người làm toán, kế toán", nên tên ông có thể hiểu là "Moggallāna nhà toán số" — một ông thầy dạy nghề tính đếm, hoàn toàn khác với [Tôn giả Mahāmoggallāna](/tra-cuu/moggallana/) (Đại Mục-kiền-liên), vị đại đệ tử thần thông của Phật. Như mọi người ngoài đạo, ông gọi Thế Tôn là *bho Gotama* — "Tôn giả Gotama".
@@ -233,7 +235,7 @@ Bà-la-môn Gaṇaka Moggallāna tán thán bằng **bốn ảnh dụ** quen thu
 
 ## Đối chiếu các tạng
 
-Bản Hán tương đương được truyền thống xếp là **Trung A-hàm 144** (*Toán số Mục-kiền-liên kinh*). Hiện bài MA144 **chưa có trên cusiminhvan.com**, và bản thân nội dung chữ Hán **chưa được đối chiếu** trong bài này (chỉ ghi nhận quan hệ tương đương theo danh mục). Vì vậy phần đối chiếu chi tiết — mở đầu, khuôn câu, thứ tự các bước, chi tiết từng mục — xin để lại khi bài Hán được dựng.
+Bản Hán tương đương là **Trung A-hàm 144** (*Toán số Mục-kiền-liên kinh*), nay **đã có trên cusiminhvan.com**: [MA144 - Kinh Toán Số Mục-kiền-liên](/blog/ma144-kinh-toan-so-muc-kien-lien-toan-so-muc-kien-lien-kinh/). Hai bản trùng khớp ở cuộc gặp (cùng nhân vật, cùng nơi chốn Đông Viên Lộc Mẫu) và ở ví dụ con đường đến Vương Xá, nhưng khác ở danh mục các bước tu — bản Hán có thêm bước **quán tứ niệm xứ** và không tách riêng "tiết độ ăn uống" với "chú tâm cảnh giác"; người lạc đường trong bản Hán "bỏ đường chánh theo đường ác trở lui", còn bản Pāḷi "đi về hướng Tây". Bảng đối chiếu chi tiết nằm ở mục Đối chiếu của bài MA144.
 
 Ngoài ra, con đường tuần tự "giới → hộ trì căn → tiết độ ăn → chú tâm cảnh giác → chánh niệm tỉnh giác → chỗ vắng → đoạn triền cái → bốn thiền" là **khuôn tu học lặp lại ở nhiều bài Trung Bộ** khác (cùng mô-típ "tuần tự tu học"); các điểm giống/khác giữa các bản ấy **chưa đối chiếu** trong phạm vi bài này.
 
@@ -253,21 +255,6 @@ Ngoài ra, con đường tuần tự "giới → hộ trì căn → tiết độ
 - Nguyên văn Pāḷi (Mahāsaṅgīti): [suttacentral.net/mn107/pli/ms](https://suttacentral.net/mn107/pli/ms)
 - Bản Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn107/vi/minh_chau](https://suttacentral.net/mn107/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato, *With Moggallāna the Accountant*: [suttacentral.net/mn107/en/sujato](https://suttacentral.net/mn107/en/sujato)
-- Danh mục kinh tương đương: [suttacentral.net/mn107](https://suttacentral.net/mn107) (bản Hán tương đương Trung A-hàm 144, chưa đối chiếu)
+- Bài song tạng (bản Hán tương đương): [MA144 - Kinh Toán Số Mục-kiền-liên](/blog/ma144-kinh-toan-so-muc-kien-lien-toan-so-muc-kien-lien-kinh/)
+- Danh mục kinh tương đương: [suttacentral.net/mn107](https://suttacentral.net/mn107)
 - Chú giải Trung Bộ Kinh (*Papañcasūdanī*), bản Việt tham khảo: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt (sudhamma.net) dùng cho phần Giải thích; bản web không có số trang nên chỉ ghi "theo Chú giải".
-</content>
-</invoke>
- số trang nên chỉ ghi "theo Chú giải".
-</content>
-</invoke>
-o Chú giải".
-</content>
-</invoke>
-ontent>
-</invoke>
->
-o Chú giải".
-</content>
-</invoke>
-ontent>
-</invoke>

@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Bài kinh diễn ra khi Thế Tôn vừa [Bát-niết-bàn](/tra-cuu/niet-ban/) không bao lâu, tại [Trúc Lâm](/tra-cuu/veluvana/) thành Vương Xá. Bà-la-môn [Gopaka Moggallāna](/tra-cuu/gopaka-moggallana/) rồi đại thần [Vassakāra](/tra-cuu/vassakara/) hỏi Tôn giả [Ānanda](/tra-cuu/ananda/): có Tỳ-kheo nào sánh bằng Đức Phật, hay được Ngài chỉ định làm người kế vị không? Ānanda đáp: không một ai — vì [Pháp là chỗ nương tựa](/tra-cuu/dhamma-la-cho-nuong-tua/), vận hành qua giới bổn và ngày Bố-tát. Chúng Tăng chỉ cung kính, nương tựa nơi vị hội đủ [mười khả hỷ pháp](/tra-cuu/muoi-kha-hy-phap/). Cuối bài, Ānanda phân biệt thứ thiền Phật tán thán (bốn thiền ly dục) với thứ thiền bị [năm triền cái](/tra-cuu/nam-trien-cai/) chi phối mà Ngài không tán thán.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA145 - Kinh Cù-mặc Mục-kiền-liên](/blog/ma145-kinh-cu-mac-muc-kien-lien-cu-mac-muc-kien-lien-kinh/). Điểm khác lớn nhất: bản Hán kể **mười pháp đáng tôn kính** theo một danh sách khác (thiện tri thức, viễn ly, tĩnh tọa, chánh niệm, tinh tấn, trí tuệ — không phải sáu thắng trí), chỉ nêu **bốn** thứ thiền không tán thán (so với năm triền cái của bản Pāḷi), và có thêm phần hỏi về **ba giải thoát** cùng bữa cơm cúng dường ở cuối.
+
 ## Bối cảnh
 
 Khác với hầu hết các bài kinh trong tạng Pāḷi, MN108 diễn ra **sau khi Đức Phật đã diệt độ**. Người trả lời không còn là Thế Tôn, mà là thị giả thân cận của Ngài — Tôn giả [Ānanda](/tra-cuu/ananda/). Bối cảnh là thành Vương Xá (Rājagaha), nơi vua [Ajātasattu](/tra-cuu/ajatasattu/) đang cho tu bổ, củng cố thành vì lo ngại vua Pajjota. Một buổi sáng, thấy còn quá sớm để khất thực, Ānanda ghé qua chỗ làm việc của bà-la-môn [Gopaka Moggallāna](/tra-cuu/gopaka-moggallana/) — người trông coi công trường ngoài thành.
@@ -315,7 +317,7 @@ Vassakāra đi rồi, Gopaka Moggallāna trở lại câu hỏi ban đầu của
 
 ## Đối chiếu các tạng
 
-**Bản Hán tương đương.** Theo SuttaCentral, MN108 có bản Hán tương đương là **Trung A-hàm 145** — <span class="han">瞿默目揵連經</span> (Kinh Cù-mặc Mục-kiền-liên). Bản này hiện **chưa có trong kho tư liệu** đối chiếu của trang và chưa được đăng, nên ở đây **chưa đối chiếu** chi tiết câu chữ; chúng tôi chỉ nêu để người đọc biết vị trí song tạng. Khi nào bản MA145 được dựng, phần đối chiếu (người hỏi, nơi chốn, cách kể mười pháp, hai thứ thiền, kết kinh) sẽ được bổ sung.
+**Bản Hán tương đương.** Theo SuttaCentral, MN108 có bản Hán tương đương **đầy đủ** là **Trung A-hàm 145** — <span class="han">瞿默目揵連經</span> ([Kinh Cù-mặc Mục-kiền-liên](/blog/ma145-kinh-cu-mac-muc-kien-lien-cu-mac-muc-kien-lien-kinh/), đã đăng). Cùng một cuộc đối thoại của Ānanda với Gopaka Moggallāna và đại thần Vassakāra tại Vương Xá sau khi Phật diệt độ. Vài điểm khác đáng lưu ý giữa hai bản: (1) bản Hán nêu **mười pháp đáng tôn kính** theo danh sách thiên về nếp sống (giới, đa văn, thiện tri thức, viễn ly, tĩnh tọa, tri túc, chánh niệm, tinh tấn, trí tuệ, lậu tận), còn bản Pāḷi là giới – đa văn – tri túc – bốn thiền – sáu thắng trí; (2) bản Hán chỉ kể **bốn** thứ thiền không được tán thán (tham dục, sân nhuế, thùy miên, nghi hoặc) so với **năm triền cái** của bản Pāḷi; (3) bản Hán có thêm câu hỏi về **ba giải thoát** (Như Lai – tuệ – A-la-hán, không sai biệt) và cảnh cúng dường bữa cơm ở cuối, còn bản Pāḷi kết sớm hơn. Chi tiết đối chiếu đầy đủ xem ở bài MA145.
 
 Trong nội bộ tạng Pāḷi, cốt lõi "mười khả hỷ pháp" trùng khớp phần lớn với **lộ trình tu tập tuần tự** (giới – định – tuệ, sáu thắng trí) mô tả rải rác ở nhiều kinh Trung Bộ; riêng sáu pháp sau (từ thần thông đến lậu tận) tương ứng với **sáu thắng trí** (*chaḷabhiññā*), trong đó ba pháp cuối là [ba minh](/tra-cuu/tam-minh/).
 
@@ -334,4 +336,5 @@ Trong nội bộ tạng Pāḷi, cốt lõi "mười khả hỷ pháp" trùng kh
 - Nguyên văn Pāḷi: [MN 108 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn108/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn108/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn108/en/sujato)
+- Bài song tạng (Hán): [MA145 - Kinh Cù-mặc Mục-kiền-liên](/blog/ma145-kinh-cu-mac-muc-kien-lien-cu-mac-muc-kien-lien-kinh/)
 - Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

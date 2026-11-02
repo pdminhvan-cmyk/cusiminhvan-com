@@ -4,6 +4,8 @@ type: "nhan-vat"
 aliases: ["Ganaka Moggallana", "Gaṇakamoggallāna", "Moggallāna the Accountant", "Bà-la-môn toán số"]
 summary: "Một Bà-la-môn ở Sāvatthī sống bằng nghề toán số (gaṇaka: người tính đếm, kế toán). Trong MN107, ông hỏi Đức Phật về đường tu tuần tự và cuối cùng xin quy y. Khác hẳn Tôn giả Mahāmoggallāna, vị đại đệ tử thần thông."
 posts:
+  - slug: "ma144-kinh-toan-so-muc-kien-lien-toan-so-muc-kien-lien-kinh"
+    title: "MA144 - Kinh Toán Số Mục-kiền-liên"
   - slug: "mn107-kinh-ganaka-moggallana-ganakamoggallana"
     title: "MN107 - Kinh Gaṇaka Moggallāna"
 related:

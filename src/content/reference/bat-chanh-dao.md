@@ -3,6 +3,8 @@ term: "Bát Chánh Đạo"
 type: thuat-ngu
 summary: "Con đường tám nhánh dẫn đến giải thoát: chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định."
 posts:
+  - slug: "ma196-kinh-chau-na-chu-na-kinh"
+    title: "MA196 - Kinh Châu-na (Trung A-hàm 196)"
   - slug: "ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh"
     title: "MA67 - Kinh Đại Thiên Nại Lâm (Trung A-hàm 67)"
   - slug: "ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh"

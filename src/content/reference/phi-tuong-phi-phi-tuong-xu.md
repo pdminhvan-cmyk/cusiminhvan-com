@@ -10,10 +10,12 @@ posts:
     title: "MA91 - Kinh Chu-na Vấn Kiến (Trung A-hàm 91)"
   - slug: "mn106-kinh-bat-dong-loi-ich-anenjasappaya"
     title: "MN106 — Kinh Bất Động Lợi Ích (Āneñjasappāya Sutta)"
+  - slug: "ma75-kinh-tinh-bat-dong-dao-tinh-bat-dong-dao-kinh"
+    title: "MA75 - Kinh Tịnh Bất Động Đạo (Trung A-hàm 75)"
 related:
   - label: "MN106 — Kinh Bất Động Lợi Ích"
     url: "/blog/mn106-kinh-bat-dong-loi-ich-anenjasappaya/"
-updated: 2026-10-26
+updated: 2026-11-02
 ---
 
 **Phi tưởng phi phi tưởng xứ** (*nevasaññānāsaññāyatana*, HT. Thích Minh Châu dịch "Phi tưởng phi phi tưởng xứ") là tầng thiền vô sắc thứ tư và cao nhất — trạng thái "không phải có tưởng cũng không phải không có tưởng", nơi tưởng trở nên cực kỳ vi tế.

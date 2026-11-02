@@ -3,6 +3,8 @@ term: "Hòa hợp (samagga)"
 type: thuat-ngu
 summary: "Sống hòa hợp, hoan hỷ, không tranh cãi, 'như nước với sữa' — nền tảng đời sống Tăng đoàn."
 posts:
+  - slug: "ma196-kinh-chau-na-chu-na-kinh"
+    title: "MA196 - Kinh Châu-na (Trung A-hàm 196)"
   - slug: "mn89-kinh-phap-trang-nghiem"
     title: "MN89 — Kinh Pháp Trang Nghiêm"
   - slug: "ma213-kinh-phap-trang-nghiem"

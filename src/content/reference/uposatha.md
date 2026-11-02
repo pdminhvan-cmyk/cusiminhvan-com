@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["uposatha", "bố-tát", "trai giới", "bát quan trai giới", "ngày trai"]
 summary: "Ngày trai giới định kỳ (14, 15 và mồng 8 mỗi nửa tháng) để giữ giới và tu tập. Trong MN83, các vua dòng Maghadeva đều 'hành trì lễ Uposatha' như dấu hiệu của bậc pháp vương."
 posts:
+  - slug: "ma145-kinh-cu-mac-muc-kien-lien-cu-mac-muc-kien-lien-kinh"
+    title: "MA145 - Kinh Cù-mặc Mục-kiền-liên (Trung A-hàm 145, tương đương MN108)"
   - slug: "mn83-kinh-makhadeva-maghadeva"
     title: "MN83 - Kinh Makhàdeva (Maghadeva Sutta)"
 related:

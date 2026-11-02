@@ -3,6 +3,8 @@ term: "A-la-hán (arahant / khīṇāsava)"
 type: thuat-ngu
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "ma145-kinh-cu-mac-muc-kien-lien-cu-mac-muc-kien-lien-kinh"
+    title: "MA145 - Kinh Cù-mặc Mục-kiền-liên (Trung A-hàm 145, tương đương MN108)"
   - slug: "ma161-kinh-pham-ma-pham-ma-kinh"
     title: "MA161 - Kinh Phạm-ma (Trung A-hàm 161, tương đương MN91)"
   - slug: "ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh"

@@ -3,6 +3,8 @@ term: "Mười khả hỷ pháp (dasa pasādanīyā dhammā)"
 type: thuat-ngu
 summary: "Mười phẩm chất khiến người ta đặt niềm tin, nương tựa nơi một Tỳ-kheo — tiêu chuẩn Ānanda nêu trong MN108."
 posts:
+  - slug: "ma145-kinh-cu-mac-muc-kien-lien-cu-mac-muc-kien-lien-kinh"
+    title: "MA145 - Kinh Cù-mặc Mục-kiền-liên (Trung A-hàm 145, tương đương MN108)"
   - slug: "mn108-kinh-gopaka-moggallana-gopakamoggallana"
     title: "MN108 - Kinh Gopaka Moggallāna (Gopakamoggallāna Sutta)"
 related:

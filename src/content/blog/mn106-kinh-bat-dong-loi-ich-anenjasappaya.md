@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại thị trấn [Kammāsadhamma](/tra-cuu/kammasadhamma/) của dân chúng [Kuru](/tra-cuu/kuru/), Đức Phật dạy các Tỷ-kheo rằng các dục là vô thường, giả dối, là lãnh vực của [Ma vương](/tra-cuu/ma-vuong/). Ngài nêu **bảy hành đạo thuận lợi**: ba lối đưa đến [Bất động](/tra-cuu/bat-dong/), ba lối đưa đến [Vô sở hữu xứ](/tra-cuu/vo-so-huu-xu/), và một lối đưa đến [Phi tưởng phi phi tưởng xứ](/tra-cuu/phi-tuong-phi-phi-tuong-xu/). Tôn giả [Ānanda](/tra-cuu/ananda/) hỏi: người tu được tâm xả ấy có chứng [Niết-bàn](/tra-cuu/niet-ban/) không? Phật đáp: ai còn hoan hỷ, chấp trước tâm xả thì thức còn nương tựa, còn thủ trước nên **không** giải thoát; ai không chấp trước mới chứng cứu cánh. Cuối kinh, Ngài chỉ rằng ngay cả mọi tưởng ấy vẫn thuộc [tự thân](/tra-cuu/tu-than/), còn bất tử chính là tâm giải thoát do không chấp thủ, rồi dặn hãy tu [Thiền](/tra-cuu/thien-jhana/), chớ phóng dật kẻo về sau hối hận.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA75 - Kinh Tịnh Bất Động Đạo (Trung A-hàm 75)](/blog/ma75-kinh-tinh-bat-dong-dao-tinh-bat-dong-dao-kinh/). Bản Hán gọi đích cao nhất của bảy đạo lộ là "Vô tưởng (xứ)" thay vì Phi tưởng phi phi tưởng xứ, và không có ảnh dụ "nương tựa vượt dòng bộc lưu".
+
 ## Bối cảnh
 
 Khác với nhiều bài kinh có người ngoài đến hỏi, Kinh Bất Động Lợi Ích là một bài Đức Phật chủ động giảng cho chúng Tỷ-kheo, mở đầu không có câu chuyện dẫn nhập. Nơi chốn là thị trấn Kammāsadhamma (Kiềm-ma-sắt-đàm) giữa dân chúng Kuru (Câu-lâu) — cũng chính là nơi Ngài thuyết [Kinh Niệm Xứ](https://suttacentral.net/mn10) và Kinh Đại Duyên, một vùng đất mà truyền thống chú giải xem là thích hợp cho pháp sâu. Thế Tôn gọi "các Tỷ-kheo", chúng vâng đáp, rồi Ngài nói ngay vào đề.

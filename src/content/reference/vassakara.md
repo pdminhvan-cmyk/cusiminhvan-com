@@ -3,6 +3,8 @@ term: "Vassakāra (Vũ Thế)"
 type: nhan-vat
 summary: "Đại thần nước Magadha dưới triều Ajātasattu; người đối thoại chính với Ānanda trong MN108."
 posts:
+  - slug: "ma145-kinh-cu-mac-muc-kien-lien-cu-mac-muc-kien-lien-kinh"
+    title: "MA145 - Kinh Cù-mặc Mục-kiền-liên (Trung A-hàm 145, tương đương MN108)"
   - slug: "mn108-kinh-gopaka-moggallana-gopakamoggallana"
     title: "MN108 - Kinh Gopaka Moggallāna (Gopakamoggallāna Sutta)"
 related:

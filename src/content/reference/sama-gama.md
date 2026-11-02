@@ -4,6 +4,8 @@ type: dia-danh
 aliases: ["Sāmagāma", "Làng Sama", "Xá-di thôn"]
 summary: "Ngôi làng trong xứ Sakya (Thích Ca), nơi Đức Phật trú và thuyết Kinh Làng Sama (MN104) về cách ngăn và dứt tranh chấp trong Tăng đoàn."
 posts:
+  - slug: "ma196-kinh-chau-na-chu-na-kinh"
+    title: "MA196 - Kinh Châu-na (Trung A-hàm 196)"
   - slug: "mn104-kinh-lang-sama-samagama"
     title: "MN104 — Kinh Làng Sama (Sāmagāma Sutta)"
 related:

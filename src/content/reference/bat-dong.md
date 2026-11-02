@@ -6,10 +6,12 @@ summary: "Āneñja = 'không lay động' — trạng thái định vững chắ
 posts:
   - slug: "mn106-kinh-bat-dong-loi-ich-anenjasappaya"
     title: "MN106 — Kinh Bất Động Lợi Ích (Āneñjasappāya Sutta)"
+  - slug: "ma75-kinh-tinh-bat-dong-dao-tinh-bat-dong-dao-kinh"
+    title: "MA75 - Kinh Tịnh Bất Động Đạo (Trung A-hàm 75)"
 related:
   - label: "MN106 — Kinh Bất Động Lợi Ích"
     url: "/blog/mn106-kinh-bat-dong-loi-ich-anenjasappaya/"
-updated: 2026-10-26
+updated: 2026-11-02
 ---
 
 **Bất động** (*āneñja*, HT. Thích Minh Châu dịch "Bất động") nghĩa đen là "không lay động, không dao động". Trong hệ thống thiền định, nó chỉ sự vững chắc của tâm ở các tầng định cao — đặc biệt từ Tứ thiền trở lên và các tầng thiền vô sắc đầu (Không vô biên xứ, Thức vô biên xứ) — nơi tâm không còn bị dục và sắc tưởng khuấy động.

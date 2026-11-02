@@ -2,6 +2,7 @@
 title: "MN104 - Kinh Làng Sama (Sāmagāma Sutta)"
 description: "Giáo chủ Kỳ-na vừa chết, giáo đoàn liền tan rã vì cãi vã. Phật dạy Ānanda sáu gốc tranh chấp, bảy cách dứt tránh sự và sáu pháp giữ Tăng hòa hợp."
 pubDate: 2026-10-26T04:40:00+07:00
+updatedDate: 2026-11-02T10:30:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn104", "sāmagāma", "làng sama", "tranh chấp tăng đoàn", "bảy diệt tránh", "sáu pháp hòa kính"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** MN104 giảng tại [Sāmagāma](/tra-cuu/sama-gama/) (Xá-di thôn), trong xứ Sakya. Nhân [Nigaṇṭha Nāṭaputta](/tra-cuu/nigantha-nataputta/) — giáo chủ Kỳ-na — vừa tạ thế khiến đồ chúng **chia hai phái, cãi vã tàn hại nhau**, Sa-di [Cunda](/tra-cuu/cunda/) đem tin về báo Tôn giả [Ānanda](/tra-cuu/ananda/); Ānanda lo "sau khi Thế Tôn nhập diệt, chớ để tranh luận khởi lên giữa [Tăng chúng](/tra-cuu/tang-gia/)". Phật phân biệt: tranh luận về **hoạt mạng, giới bổn** là nhỏ; tranh luận về **con đường, đường hướng tu hành** mới tai hại. Rồi Ngài dạy một "cẩm nang hòa giải" đầy đủ: **sáu căn bản tranh chấp** (gốc gây gãy vỡ), **bốn tránh sự** và **bảy diệt tránh pháp** (cách dứt mỗi loại tránh sự — nền của Luật về *adhikaraṇasamatha*), và sau cùng **sáu pháp khả niệm (hòa kính)** giúp Tăng [hòa hợp](/tra-cuu/hoa-hop/), [không tranh luận](/tra-cuu/vo-tranh/). Đây là bản kinh gốc cho pháp "[sáu pháp hòa kính](/tra-cuu/luc-hoa/)" quen thuộc.
+
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA196 - Kinh Châu-na (Trung A-hàm 196)](/blog/ma196-kinh-chau-na-chu-na-kinh/). Bản Hán thêm ví dụ "cứu lửa cháy đầu, cháy áo" cho sự khẩn thiết phải dứt tránh sự và **không tách riêng "bốn tránh sự"** như bản Pāḷi; nơi chốn cũng khác (Sāmagāma xứ Sakya ↔ thôn Xá-di xứ Bạt-kì).
 
 ## Bối cảnh
 
@@ -308,13 +311,15 @@ Phật hỏi: nếu Ānanda thọ trì sáu pháp khả niệm ấy, còn có l�
 
 ## Đối chiếu các tạng
 
-**Bản Hán tương đương là MA196 (Trung A-hàm 196, *Chu-na vấn kiến kinh*), chưa phải ma104.** Trong kho hiện dùng, kinh có số "ma104" là một bài **khác**, không phải bản song hành của MN104; bản Hán thật sự tương đương là **MA196**. Bài này **chưa đối chiếu** từng câu với MA196 (chưa dựng khối Hán), nên tạm nêu ở đây để người đọc tra cứu thêm. Ngoài ra, nội dung bảy diệt tránh còn trùng với **Luật tạng** (Cūḷavagga — Samathakkhandhaka) và sáu pháp hòa kính xuất hiện ở nhiều kinh khác (MN48 Kosambiya, các bộ Tăng Chi, Trường Bộ).
+**Bản Hán tương đương đầy đủ là [MA196 - Kinh Châu-na (Trung A-hàm 196)](/blog/ma196-kinh-chau-na-chu-na-kinh/)** — nay đã có bài riêng trên trang (bấm link để đọc và đối chiếu chi tiết). (Lưu ý: trong kho, số "ma104" là một bài **khác**, không phải bản song hành của MN104; bản Hán thật sự tương đương là **MA196**.) Đã đối chiếu bản dịch Việt của hai bài; khác biệt chính nêu trong bảng dưới. Ngoài ra, nội dung bảy diệt tránh còn trùng với **Luật tạng** (Cūḷavagga — Samathakkhandhaka) và sáu pháp hòa kính xuất hiện ở nhiều kinh khác (MN48 Kosambiya, các bộ Tăng Chi, Trường Bộ).
 
-| Điểm | MN104 (Sāmagāma, Pāḷi) | MA196 (Hán, chưa đối chiếu) |
+| Điểm | MN104 (Sāmagāma, Pāḷi) | MA196 (Châu-na, Hán) |
 |---|---|---|
-| Nhân duyên | Nāṭaputta tạ thế, Kỳ-na chia rẽ | tương tự (chưa đối chiếu nguyên văn) |
-| Người bạch | Sa-di Cunda → Ānanda → Phật | chưa đối chiếu |
-| Khung giáo lý | 6 căn bản + 4 tránh sự + 7 diệt tránh + 6 hòa kính | chưa đối chiếu danh mục |
+| Nhân duyên | Nāṭaputta tạ thế, Kỳ-na chia rẽ | Ni-kiền Thân Tử tạ thế ở Ba-hòa, đồ chúng chia rẽ |
+| Người bạch | Sa-di Cunda → Ānanda → Phật | Sa-di Châu-na → A-nan → Phật |
+| Nơi chốn | Sāmagāma, xứ Sakya | thôn Xá-di, nước Bạt-kì (Vajji) |
+| Khung giáo lý | 6 căn bản + **4 tránh sự** + 7 diệt tránh + 6 hòa kính | sáu gốc rễ (liệt kê chuỗi kết sử) + 7 pháp đình chỉ + 6 pháp ủy lao; **không dựng riêng mục bốn tránh sự** |
+| Nét riêng | — | thêm ví dụ "cứu lửa cháy đầu, cháy áo"; tên pháp đình chỉ thứ 5–6 (quân / triển chuyển) so le trong bản dịch |
 
 ## Tra cứu trong bài
 
@@ -331,4 +336,5 @@ Phật hỏi: nếu Ānanda thọ trì sáu pháp khả niệm ấy, còn có l�
 - Nguyên văn Pāḷi: [MN 104 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn104/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn104/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn104/en/sujato)
+- Bài song tạng (Hán): [MA196 - Kinh Châu-na (Trung A-hàm 196)](/blog/ma196-kinh-chau-na-chu-na-kinh/)
 - Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt tham khảo: [sudhamma.net — Kinh số 104](https://sudhamma.net/chu-giai-thai-viet/kinh-so-104-giai-thich-kinh-lang-sama.html)

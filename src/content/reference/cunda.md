@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Cunda samaṇuddesa", "Cūḷa Cunda", "Mahācunda"]
 summary: "Vị sa-di báo tin Kỳ-na giáo chia rẽ sau khi Nigaṇṭha Nāṭaputta tạ thế; theo Chú giải là em của Tôn giả Sāriputta, duyên khởi của Kinh Làng Sama (MN104)."
 posts:
+  - slug: "ma196-kinh-chau-na-chu-na-kinh"
+    title: "MA196 - Kinh Châu-na (Trung A-hàm 196)"
   - slug: "mn104-kinh-lang-sama-samagama"
     title: "MN104 — Kinh Làng Sama (Sāmagāma Sutta)"
 related:

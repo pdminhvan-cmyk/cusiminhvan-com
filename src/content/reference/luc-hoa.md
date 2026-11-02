@@ -3,6 +3,8 @@ term: "Lục hòa (sáu pháp hòa kính)"
 type: thuat-ngu
 summary: "Sáu pháp cần ghi nhớ giúp Tăng đoàn hòa hợp: thân, khẩu, ý từ hòa; lợi hòa; giới hòa; kiến hòa."
 posts:
+  - slug: "ma196-kinh-chau-na-chu-na-kinh"
+    title: "MA196 - Kinh Châu-na (Trung A-hàm 196)"
   - slug: "khai-luan-y-nghia-tang-doan"
     title: "Ý nghĩa của sự thành lập Tăng đoàn xưa và nay"
 related:

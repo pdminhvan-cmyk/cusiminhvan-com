@@ -12,10 +12,12 @@ posts:
     title: "MA10 - Kinh Lậu Tận (Trung A-hàm 10)"
   - slug: "mn106-kinh-bat-dong-loi-ich-anenjasappaya"
     title: "MN106 — Kinh Bất Động Lợi Ích (Āneñjasappāya Sutta)"
+  - slug: "ma75-kinh-tinh-bat-dong-dao-tinh-bat-dong-dao-kinh"
+    title: "MA75 - Kinh Tịnh Bất Động Đạo (Trung A-hàm 75)"
 related:
   - label: "MN106 — Kinh Bất Động Lợi Ích"
     url: "/blog/mn106-kinh-bat-dong-loi-ich-anenjasappaya/"
-updated: 2026-10-31
+updated: 2026-11-02
 ---
 
 **Kammāsadhamma** (phiên âm Hán-Việt "Kiềm-ma-sắt-đàm"; bản Pāḷi còn ghi *Kammāsadamma*) là một thị trấn (*nigama*) của dân chúng [Kuru](/tra-cuu/kuru/) — một trong mười sáu đại quốc thời Đức Phật, nằm ở vùng tây-bắc lưu vực sông Hằng.

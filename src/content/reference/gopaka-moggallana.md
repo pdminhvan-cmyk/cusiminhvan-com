@@ -3,6 +3,8 @@ term: "Gopaka Moggallāna (bà-la-môn)"
 type: nhan-vat
 summary: "Vị bà-la-môn trông coi việc tu bổ thành Rājagaha; người mở đầu cuộc đối thoại trong MN108."
 posts:
+  - slug: "ma145-kinh-cu-mac-muc-kien-lien-cu-mac-muc-kien-lien-kinh"
+    title: "MA145 - Kinh Cù-mặc Mục-kiền-liên (Trung A-hàm 145, tương đương MN108)"
   - slug: "mn108-kinh-gopaka-moggallana-gopakamoggallana"
     title: "MN108 - Kinh Gopaka Moggallāna (Gopakamoggallāna Sutta)"
 related:
