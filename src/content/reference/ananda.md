@@ -3,6 +3,8 @@ term: "Tôn giả Ānanda"
 type: nhan-vat
 summary: "Thị giả thân cận của Đức Phật; bạch Phật câu chuyện trong MN136."
 posts:
+  - slug: "ma181-kinh-da-gioi-da-gioi-kinh"
+    title: "MA181 - Kinh Đa Giới"
   - slug: "ma196-kinh-chau-na-chu-na-kinh"
     title: "MA196 - Kinh Châu-na (Trung A-hàm 196)"
   - slug: "ma214-kinh-ti-ha-de-ti-ha-de-kinh"

@@ -3,12 +3,6 @@ term: "Nghiệp (kamma)"
 type: thuat-ngu
 summary: "Hành động có chủ ý (thân–khẩu–ý) và năng lực tạo quả của nó; nền tảng MN135."
 posts:
-  - slug: "ma152-kinh-anh-vu-anh-vu-kinh"
-    title: "MA152 — Kinh Anh Vũ (Trung A-hàm 152)"
-  - slug: "ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh"
-    title: "MA132 - Kinh Lại-tra-hòa-la"
-  - slug: "ma131-kinh-hang-ma-hang-ma-kinh"
-    title: "MA131 - Kinh Hàng Ma"
   - slug: "ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh"
     title: "MA93 - Kinh Thủy Tịnh Phạm Chí"
   - slug: "mn114-kinh-nen-hanh-tri-khong-nen-hanh-tri-sevitabbasevitabba"

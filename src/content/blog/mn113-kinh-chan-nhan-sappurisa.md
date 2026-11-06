@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), tịnh xá [Anāthapiṇḍika](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) giảng cho chúng Tỷ-kheo thế nào là **pháp chân nhân** (*sappurisadhamma*) và **pháp phi chân nhân** (*asappurisadhamma*). Kẻ phi chân nhân lấy **mười tám điều ngoại duyên** (bốn hạng gia đình, danh xưng, lợi dưỡng, nghe nhiều, trì luật, thuyết pháp, chín hạnh đầu-đà) rồi **tám thiền chứng** (bốn thiền, bốn định vô sắc) mà "khen mình chê người". Bậc chân nhân thì với nhóm ngoại duyên thấy rõ "không phải vì những điều ấy mà tham–sân–si đoạn trừ"; với thiền chứng lại lấy [atammayatā](/tra-cuu/atammayata/) — *vô tham ái*, không nhận cái gì làm "của ta" — làm chỗ nương. Đỉnh kinh: chỉ bậc chân nhân vượt Phi tưởng phi phi tưởng xứ, chứng [Diệt thọ tưởng định](/tra-cuu/diet-tho-tuong-dinh/), đoạn tận [lậu hoặc](/tra-cuu/lau-hoac/), "không [nghĩ tưởng](/tra-cuu/mannana/) bất cứ điều gì".
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA85 - Kinh Chân Nhân (Trung A-hàm 85)](/blog/ma85-kinh-chan-nhan-chan-nhan-kinh/). Bản Hán gọn hơn (tám điều ngoại duyên, có thêm *đoan chánh khả ái* và *hùng biện luận giỏi*) và kết bằng một bài kệ tóm, không có đoạn Diệt thọ tưởng định.
+
 ## Bối cảnh
 
 Kinh mở đầu rất gọn, không có câu chuyện dẫn nhập hay người thứ ba: [Đức Phật](/tra-cuu/duc-phat/) đang trú ở [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), tại tịnh xá ông [Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc), rồi Ngài gọi chúng Tỷ-kheo và nêu ngay đề mục: Ta sẽ giảng *pháp chân nhân* và *pháp phi chân nhân*. "Chân nhân" ở đây dịch chữ **sappurisa** — bậc chân chính, người tốt thật; "phi chân nhân" là **asappurisa**. Toàn kinh là một chuỗi đối chiếu: cùng một điều kiện (xuất thân, tài năng, hạnh tu, thiền chứng), kẻ phi chân nhân biến nó thành cớ tự cao, bậc chân nhân thì không.
@@ -191,7 +193,7 @@ Vì sao không có vế phi chân nhân ở đây? Theo Chú giải: Diệt th�
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN113 có bản Hán tạng song song là **Trung A-hàm 85 — <span class="han">真人經</span> (Kinh Chân Nhân)**, cùng tên, cùng chủ đề. Bản MA85 **chưa đăng trên trang này**, nên dưới đây chỉ đối chiếu ở mức cấu trúc dựa trên bản dịch Việt của Tuệ Sỹ; **chưa đối chiếu Chú giải gốc**.
+Theo danh mục tương đương của SuttaCentral, MN113 có bản Hán tạng song song là **Trung A-hàm 85 — <span class="han">真人經</span> (Kinh Chân Nhân)**, cùng tên, cùng chủ đề (nay đã có [bài MA85 trên trang này](/blog/ma85-kinh-chan-nhan-chan-nhan-kinh/)). Đối chiếu dưới đây ở mức cấu trúc dựa trên bản dịch Việt của Tuệ Sỹ; **chưa đối chiếu Chú giải gốc**.
 
 | Điểm | MN113 (Pāḷi) | MA85 (Hán) |
 |---|---|---|
@@ -221,6 +223,6 @@ Theo danh mục tương đương của SuttaCentral, MN113 có bản Hán tạng
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn113/vi/minh_chau](https://suttacentral.net/mn113/vi/minh_chau)
 - English — Bhikkhu Sujato, *A True Person*: [suttacentral.net/mn113/en/sujato](https://suttacentral.net/mn113/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn113](https://suttacentral.net/mn113) (API parallels, tra ngày 26/10/2026)
-- Hán tạng tương đương — Trung A-hàm 85 (<span class="han">真人經</span>): [suttacentral.net/ma85/lzh/taisho](https://suttacentral.net/ma85/lzh/taisho) · bản Việt Tuệ Sỹ: [suttacentral.net/ma85/vi/tue_sy](https://suttacentral.net/ma85/vi/tue_sy)
+- Hán tạng tương đương — Trung A-hàm 85 (<span class="han">真人經</span>): bài trên trang này [MA85 - Kinh Chân Nhân](/blog/ma85-kinh-chan-nhan-chan-nhan-kinh/) · nguyên văn [suttacentral.net/ma85/lzh/taisho](https://suttacentral.net/ma85/lzh/taisho) · bản Việt Tuệ Sỹ: [suttacentral.net/ma85/vi/tue_sy](https://suttacentral.net/ma85/vi/tue_sy)
 - Chú giải (Papañcasūdanī — Sớ giải Kinh Trung Bộ), bản Thái–Việt, Sudhamma: [Giải thích Kinh Bậc Chân Nhân (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-113-giai-thich-kinh-bac-chan-nhan.html) — bài dẫn nội dung Chú giải cho phần Giải thích; bản web không có số trang.
 - Chú Giải Trung Bộ Kinh, bản Việt (đối chiếu bổ sung): [vietheravada.net (bản PDF)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — kho Chú giải của trang hiện có MN1–50; phần MN113 chưa đối chiếu bản này.

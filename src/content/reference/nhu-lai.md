@@ -3,6 +3,8 @@ term: "Như Lai (Tathāgata)"
 type: nhan-vat
 summary: "Danh hiệu Đức Phật tự xưng; trong MN1 là hạng thứ tư — đã liễu tri mọi pháp."
 posts:
+  - slug: "ma181-kinh-da-gioi-da-gioi-kinh"
+    title: "MA181 - Kinh Đa Giới"
   - slug: "ma144-kinh-toan-so-muc-kien-lien-toan-so-muc-kien-lien-kinh"
     title: "MA144 - Kinh Toán Số Mục-kiền-liên"
   - slug: "ma161-kinh-pham-ma-pham-ma-kinh"

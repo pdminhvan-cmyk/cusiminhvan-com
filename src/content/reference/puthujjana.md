@@ -3,6 +3,8 @@ term: "Phàm phu (puthujjana)"
 type: thuat-ngu
 summary: "Kẻ phàm phu chưa được nghe/hành pháp bậc Thánh; còn nghĩ tưởng và hoan hỷ với đối tượng."
 posts:
+  - slug: "ma181-kinh-da-gioi-da-gioi-kinh"
+    title: "MA181 - Kinh Đa Giới"
   - slug: "ma9-kinh-that-xa-that-xa-kinh"
     title: "MA9 - Kinh Thất Xa"
   - slug: "ma10-kinh-lau-tan-lau-tan-kinh"

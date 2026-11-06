@@ -6,6 +6,8 @@ summary: "Thái độ không nhận bất cứ kinh nghiệm nào — kể cả 
 posts:
   - slug: "mn113-kinh-chan-nhan-sappurisa"
     title: "MN113 - Kinh Chân Nhân (Sappurisa Sutta)"
+  - slug: "ma85-kinh-chan-nhan-chan-nhan-kinh"
+    title: "MA85 - Kinh Chân Nhân (Trung A-hàm 85, tương đương MN113)"
 related:
   - label: "Chân nhân (sappurisa)"
     url: "/tra-cuu/chan-nhan-sappurisa/"

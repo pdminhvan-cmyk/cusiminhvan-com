@@ -4,12 +4,6 @@ type: dia-danh
 aliases: ["Kuru", "Câu-lâu", "Câu-lâu-lấu", "Câu-lâu-sấu", "Kammāsadhamma", "Kiếm-ma-sắt-đàm", "拘樓瘦"]
 summary: "Xứ Kuru (Hán: Câu-lâu-lấu 拘樓瘦); thị trấn Kammāsadhamma (Kiếm-ma-sắt-đàm) của xứ này là nơi Đức Phật thuyết nhiều kinh, trong đó có MA189 Kinh Thánh Đạo."
 posts:
-  - slug: "ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh"
-    title: "MA132 - Kinh Lại-tra-hòa-la"
-  - slug: "ma153-kinh-man-nhan-de-man-nhan-de-kinh"
-    title: "MA153 — Kinh Man-nhàn-đề"
-  - slug: "ma186-kinh-cau-giai-cau-giai-kinh"
-    title: "MA186 - Kinh Cầu Giải"
   - slug: "ma103-kinh-su-tu-hong-su-tu-hong-kinh"
     title: "MA103 — Kinh Sư Tử Hống"
   - slug: "ma10-kinh-lau-tan-lau-tan-kinh"

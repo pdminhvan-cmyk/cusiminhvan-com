@@ -4,6 +4,8 @@ type: "thuat-ngu"
 aliases: ["ṭhānāṭhāna", "thanathana", "thị xứ phi xứ", "có thể và không thể", "possible and impossible"]
 summary: "Cái có thể xảy ra và cái không thể xảy ra; MN115 kê các điều không thể (28 điều theo cách đếm của Anālayo), như người thành tựu chánh kiến xem một hành là thường, hay ác hành cho quả khả ái."
 posts:
+  - slug: "ma181-kinh-da-gioi-da-gioi-kinh"
+    title: "MA181 - Kinh Đa Giới"
   - slug: "mn115-kinh-da-gioi-bahudhatuka"
     title: "MN115 - Kinh Đa Giới"
 related:

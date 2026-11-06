@@ -6,6 +6,8 @@ summary: "Bậc chân chính — người tốt thật. MN113 đối lập pháp
 posts:
   - slug: "mn113-kinh-chan-nhan-sappurisa"
     title: "MN113 - Kinh Chân Nhân (Sappurisa Sutta)"
+  - slug: "ma85-kinh-chan-nhan-chan-nhan-kinh"
+    title: "MA85 - Kinh Chân Nhân (Trung A-hàm 85, tương đương MN113)"
 related:
   - label: "Ngã mạn (māna)"
     url: "/tra-cuu/kieu-man/"
