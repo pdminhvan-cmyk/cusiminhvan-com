@@ -6,6 +6,8 @@ image: "/images/references/tue-sy-hero-og.jpg"
 aliases: ["Tuệ Sỹ", "Thích Tuệ Sỹ", "Phạm Văn Thương"]
 summary: "Hòa thượng Thích Tuệ Sỹ (1943–2023) — nhà Phật học uyên bác, giáo sư Viện Đại học Vạn Hạnh, nhà thơ, nhà văn, dịch giả; thông thạo Phạn – Pāḷi – Hán – Anh – Pháp – Nhật. Chủ tịch Hội đồng Phiên dịch Tam tạng Lâm thời, Đệ lục Tăng thống GHPGVNTN. Bản dịch Hán tạng (Trung A-hàm) của ngài là nguồn tiếng Việt dùng cho các bài Hán tạng trên cusiminhvan."
 posts:
+  - slug: "ma166-kinh-thich-trung-thien-that-ton-thich-trung-thien-that-ton-kinh"
+    title: "MA166 — Kinh Thích Trung Thiền Thất Tôn"
   - slug: "ma34-kinh-bac-cau-la-bac-cau-la-kinh"
     title: "MA34 - Kinh Bạc-câu-la (Trung A-hàm 34, tương đương MN124)"
   - slug: "ma191-kinh-dai-khong-dai-khong-kinh"

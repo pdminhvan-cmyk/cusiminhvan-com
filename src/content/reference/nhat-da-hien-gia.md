@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["nhất dạ hiền giả", "nhứt dạ hiền giả", "bhaddekaratta", "bhaddekaratta sutta", "một đêm an lành", "one fine night"]
 summary: "Bài kệ cốt tủy dạy sống trọn vẹn tỉnh giác: không truy tìm quá khứ, không ước vọng tương lai, chỉ tuệ quán pháp hiện tại; là lõi chung của nhóm kinh MN131–134."
 posts:
+  - slug: "ma167-kinh-a-nan-thuyet-a-nan-thuyet-kinh"
+    title: "MA167 - Kinh A-nan Thuyết (Trung A-hàm 167, tương đương MN132)"
   - slug: "mn132-kinh-a-nan-nhat-da-hien-gia-anandabhaddekaratta"
     title: "MN132 — Kinh A-nan Nhất Dạ Hiền Giả (Ānandabhaddekaratta)"
 related:

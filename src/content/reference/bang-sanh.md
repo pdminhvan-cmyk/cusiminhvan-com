@@ -4,6 +4,8 @@ type: "thuat-ngu"
 aliases: ["tiracchānayoni", "súc sanh", "loài bàng sanh", "cõi thú"]
 summary: "Cảnh giới loài vật — một trong các đọa xứ; kinh phân theo thức ăn và nơi sống, nơi 'chỉ có ăn lẫn nhau và ăn thịt kẻ yếu', không có pháp hành thiện hành."
 posts:
+  - slug: "ma199-kinh-si-tue-dia-si-tue-dia-kinh"
+    title: "MA199 - Kinh Si Tuệ Địa (Trung A-hàm 199)"
   - slug: "mn129-kinh-hien-ngu-balapandita"
     title: "MN129 - Kinh Hiền Ngu (Bālapaṇḍita Sutta)"
 related:

@@ -3,6 +3,8 @@ term: "Thiên tử Candana"
 type: nhan-vat
 summary: "Vị Thiên tử hiện xuống ban đêm, khơi duyên cho Tôn giả Lomasakaṅgiya tìm học bài 'Nhất Dạ Hiền Giả' (MN134)."
 posts:
+  - slug: "ma166-kinh-thich-trung-thien-that-ton-thich-trung-thien-that-ton-kinh"
+    title: "MA166 — Kinh Thích Trung Thiền Thất Tôn"
   - slug: "mn134-kinh-lomasakangiya-nhat-da-hien-gia-lomasakangiyabhaddekaratta"
     title: "MN134 — Kinh Lomasakaṅgiya Nhất Dạ Hiền Giả"
 related:

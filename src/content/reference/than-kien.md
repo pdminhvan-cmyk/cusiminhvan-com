@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["thân kiến", "sakkāyadiṭṭhi", "sakkaya ditthi", "hai mươi thân kiến"]
 summary: "Kiến chấp năm uẩn là ngã / của ngã, theo bốn cách cho mỗi uẩn — thành hai mươi vế; là kiết sử đầu tiên bị đoạn khi chứng Dự Lưu."
 posts:
+  - slug: "ma167-kinh-a-nan-thuyet-a-nan-thuyet-kinh"
+    title: "MA167 - Kinh A-nan Thuyết (Trung A-hàm 167, tương đương MN132)"
   - slug: "ma205-kinh-ngu-ha-phan-ket-ngu-ha-phan-ket-kinh"
     title: "MA205 - Kinh Ngũ Hạ Phần Kết (Trung A-hàm 205)"
   - slug: "ma10-kinh-lau-tan-lau-tan-kinh"

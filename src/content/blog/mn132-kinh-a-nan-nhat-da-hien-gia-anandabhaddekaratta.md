@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà lâm](/tra-cuu/ky-vien/), [Tôn giả A-nan](/tra-cuu/ananda/) đang giảng pháp cho chư Tỷ-kheo ở hội trường. [Đức Phật](/tra-cuu/duc-phat/) xuất thiền đi đến, hỏi ai vừa giảng, rồi bảo chính A-nan trình bày lại. A-nan đọc **bài kệ Nhất Dạ Hiền Giả** (phần tổng thuyết) rồi **phân tích sáu cách** (biệt thuyết): truy tìm và không truy tìm quá khứ, ước vọng và không ước vọng tương lai, bị lôi cuốn và không bị lôi cuốn trong các pháp hiện tại — chạy đủ qua [năm uẩn](/tra-cuu/ngu-uan/). Nghe xong, Thế Tôn khen "Lành thay" và tự mình lặp lại y nguyên bài kệ cùng sáu cách ấy. Đây là bài hiếm hoi trong Trung Bộ mà một bài kệ cốt tủy được chính đệ tử giảng và được Phật ấn khả từng chữ.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA167 - Kinh A-nan Thuyết](/blog/ma167-kinh-a-nan-thuyet-a-nan-thuyet-kinh/). Bản Hán ngắn hơn: Đức Phật vắng mặt lúc A-nan giảng (ban đêm), chỉ nghe một Tỳ-kheo kể lại lúc hừng sáng rồi cho triệu A-nan, và sau khi ấn khả thì không lặp lại bài kệ; vế hiện tại cũng giữ công thức "hoan lạc – ham muốn – đắm trước – an trú" chứ không chuyển sang hai mươi thân kiến như bản Pāḷi này.
+
 ## Bối cảnh
 
 Khác với [MN131 — Kinh Nhất Dạ Hiền Giả](https://suttacentral.net/mn131) do chính Đức Phật tuyên thuyết, bài kinh này mở ra bằng một cảnh đời thường trong tăng chúng: [Tôn giả A-nan](/tra-cuu/ananda/) — thị giả của Phật — đang đứng lớp cho các Tỷ-kheo tại hội trường (*upaṭṭhānasālā*), "thuyết thị, khích lệ, làm cho phấn khởi, làm cho hoan hỷ". A-nan gọi chư Tỷ-kheo là *āvuso* ("này các Hiền giả", cách một vị tỳ-kheo gọi huynh đệ), còn với Phật thì xưng "con" và thưa "bạch Thế Tôn".
@@ -153,7 +155,7 @@ Bài kệ "Nhất Dạ Hiền Giả" là cái lõi chung của cả một nhóm 
 - **MN133 — Mahākaccānabhaddekaratta:** Tôn giả Mahā Kaccāna khai triển rộng từ bài kệ.
 - **MN134 — Lomasakaṅgiyabhaddekaratta:** gắn với Tôn giả Lomasakaṅgiya.
 
-Về Hán tạng, bản tương đương của kinh này là **MA167 (<span class="han">阿難說經</span>, "A-nan thuyết kinh")** trong Trung A-hàm. Chúng tôi **chưa đối chiếu toàn văn** bản Hán cũng như ba bài MN131/133/134 kể trên, nên chỉ nêu quan hệ, chưa so từng điểm khác biệt; phần này sẽ bổ sung khi các bản được dựng.
+Về Hán tạng, bản tương đương của kinh này là **[MA167 - Kinh A-nan Thuyết](/blog/ma167-kinh-a-nan-thuyet-a-nan-thuyet-kinh/)** (<span class="han">阿難說經</span>) trong Trung A-hàm — nay đã có trên trang này, với bảng đối chiếu Pāḷi–Hán đầy đủ. Khác biệt lớn nhất: bản Hán để Phật vắng mặt lúc A-nan giảng (nghe kể lại lúc hừng sáng rồi cho triệu A-nan) và sau khi ấn khả thì không lặp lại bài kệ; vế hiện tại bên Hán cũng không chuyển sang hai mươi thân kiến mà giữ nguyên công thức buông như hai thời kia. Ba bài MN131/133/134 kể trên chúng tôi **chưa đối chiếu** toàn văn.
 
 ## Tra cứu trong bài
 
@@ -171,3 +173,4 @@ Về Hán tạng, bản tương đương của kinh này là **MA167 (<span clas
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn132/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn132/en/sujato)
 - Chú giải Trung Bộ (Papañcasūdanī): [vietheravada.net — Chú giải Trung Bộ Kinh (PDF)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Bài song tạng (Hán): [MA167 - Kinh A-nan Thuyết (Trung A-hàm 167)](/blog/ma167-kinh-a-nan-thuyet-a-nan-thuyet-kinh/)

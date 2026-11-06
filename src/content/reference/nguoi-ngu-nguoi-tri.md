@@ -4,6 +4,8 @@ type: "thuat-ngu"
 aliases: ["bāla", "paṇḍita", "kẻ ngu", "bậc trí", "hiền ngu"]
 summary: "Hai hạng người trong kinh điển Pāḷi, phân biệt không theo học thức mà theo ba nghiệp: kẻ ngu nghĩ–nói–làm ác, bậc trí nghĩ–nói–làm thiện."
 posts:
+  - slug: "ma199-kinh-si-tue-dia-si-tue-dia-kinh"
+    title: "MA199 - Kinh Si Tuệ Địa (Trung A-hàm 199)"
   - slug: "mn129-kinh-hien-ngu-balapandita"
     title: "MN129 - Kinh Hiền Ngu (Bālapaṇḍita Sutta)"
 related:

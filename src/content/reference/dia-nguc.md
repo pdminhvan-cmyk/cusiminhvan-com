@@ -4,6 +4,8 @@ type: "thuat-ngu"
 aliases: ["niraya", "Đại địa ngục", "mahāniraya", "cõi địa ngục"]
 summary: "Cảnh giới khổ nhất trong các đọa xứ, nơi chúng sanh thọ quả ác nghiệp cho đến khi nghiệp lực tiêu trừ; Đại địa ngục bốn góc bốn cửa, tường sắt nền sắt cháy đỏ."
 posts:
+  - slug: "ma199-kinh-si-tue-dia-si-tue-dia-kinh"
+    title: "MA199 - Kinh Si Tuệ Địa (Trung A-hàm 199)"
   - slug: "ma203-kinh-bo-da-li-bo-loi-da-kinh"
     title: "MA203 - Kinh Bô-đa-lị (Trung A-hàm 203, tương đương MN54)"
   - slug: "ma131-kinh-hang-ma-hang-ma-kinh"

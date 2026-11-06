@@ -4,6 +4,8 @@ type: dia-danh
 aliases: ["Tāvatiṁsa", "Đao Lợi", "cõi trời Ba mươi ba"]
 summary: "Cõi trời thứ hai trong sáu cõi trời dục giới, do Thiên chủ Sakka cai quản; nơi diễn ra phần giữa của MN37."
 posts:
+  - slug: "ma166-kinh-thich-trung-thien-that-ton-thich-trung-thien-that-ton-kinh"
+    title: "MA166 — Kinh Thích Trung Thiền Thất Tôn"
   - slug: "ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh"
     title: "MA67 - Kinh Đại Thiên Nại Lâm (Trung A-hàm 67)"
   - slug: "ma131-kinh-hang-ma-hang-ma-kinh"

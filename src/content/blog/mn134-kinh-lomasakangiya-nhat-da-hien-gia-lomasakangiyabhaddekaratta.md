@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tôn giả Lomasakaṅgiya trú ở [Kapilavatthu](/tra-cuu/kapilavatthu/), một đêm được Thiên tử [Candana](/tra-cuu/candana/) hiện xuống hỏi có thuộc **tổng thuyết và biệt thuyết** bài "Nhất Dạ Hiền Giả" (*bhaddekaratta*) không. Cả hai đều không thuộc; Candana chỉ nhớ **bài kệ** — bài mà [Đức Phật](/tra-cuu/duc-phat/) từng giảng cho chư Thiên [Tam thập tam thiên](/tra-cuu/tavatimsa/) — rồi khuyên Tôn giả tìm học. Lomasakaṅgiya về [Sāvatthī](/tra-cuu/savatthi/) thưa Phật; Phật cho biết đó là Thiên tử Candana, một vị chăm nghe pháp, rồi đích thân giảng lại. Bài kệ dạy đừng truy tìm quá khứ, đừng ước vọng tương lai, chỉ tuệ quán pháp hiện tại và nhiệt tâm ngay hôm nay. Phần biệt thuyết mổ xẻ thành **sáu đoạn** — ba thời, mỗi thời một vế "có" và một vế "không" trên [năm uẩn](/tra-cuu/ngu-uan/). Tôn giả hoan hỷ tín thọ.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA166 - Kinh Thích Trung Thiền Thất Tôn](/blog/ma166-kinh-thich-trung-thien-that-ton-thich-trung-thien-that-ton-kinh/). Bản Hán gọi vị trời là Ban-na (tướng quân cõi Tam thập tam) và phân tích pháp hiện tại vẫn theo khuôn hoan lạc năm uẩn, khác với hai mươi cách chấp ngã của bản Pāḷi.
+
 ## Bối cảnh
 
 Khác ba kinh cùng nhóm, [MN131 — Nhất Dạ Hiền Giả](/blog/mn131-kinh-nhat-da-hien-gia-bhaddekaratta/) được chính [Đức Phật](/tra-cuu/duc-phat/) nói thẳng cho chúng Tỷ-kheo, còn MN134 mở đầu bằng **một câu chuyện**: Thế Tôn đang ở [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), tại [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), tịnh xá ông Anāthapiṇḍika (Cấp Cô Độc); nhưng nhân vật mở màn lại là Tôn giả **Lomasakaṅgiya**, đang trú tận [Kapilavatthu](/tra-cuu/kapilavatthu/) (Ca-tỳ-la-vệ) giữa dòng họ Sakya, ở tịnh xá Nigrodha (Ni-câu-luật). Hai chữ trục của bài kinh xuất hiện ngay: *uddesa* — bản Việt dịch **tổng thuyết**, tức "mẫu đề" nói vắn tắt (ở đây là bài kệ); và *vibhaṅga* — **biệt thuyết**, phần giải nghĩa chi tiết mẫu đề ấy.
@@ -230,7 +232,16 @@ Bài kệ "Nhất Dạ Hiền Giả" (các đoạn §3, §7, §14) được chia
 - **MN132 — Ānandabhaddekarattasutta**: Tôn giả [Ānanda](/tra-cuu/ananda/) tụng và giảng lại, được Phật ấn chứng — **chưa có bài riêng**.
 - **MN133 — Mahākaccānabhaddekarattasutta**: Tôn giả [Mahākaccāna](/tra-cuu/mahakaccana/) khai triển chi tiết — **chưa có bài riêng**.
 
-Theo danh mục bản song song của SuttaCentral, MN134 có **một bản Hán tương đương**: **Trung A-hàm 166** (*MA 166*), nằm trong kho tư liệu của trang nhưng **chưa có bài riêng** để đối chiếu từng đoạn, nên ở đây **chưa đối chiếu** chi tiết. Vì bản Hán chưa đăng, bài này **không gắn callout song tạng**; điểm khác dễ thấy nhất giữa truyền thống Pāḷi và Hán (người khơi chuyện, chi tiết Thiên tử) xin để lại khi bài MA166 hoàn tất.
+Theo danh mục bản song song của SuttaCentral, MN134 có **một bản Hán tương đương đầy đủ**: **Trung A-hàm 166** (*MA 166*), nay đã có bài riêng trên trang này: [MA166 - Kinh Thích Trung Thiền Thất Tôn](/blog/ma166-kinh-thich-trung-thien-that-ton-thich-trung-thien-that-ton-kinh/). Cùng một câu chuyện, nhưng đối chiếu Pāḷi–Hán cho thấy mấy điểm khác:
+
+| Điểm | MN134 (Pāḷi) | MA166 (Hán) |
+|---|---|---|
+| Vị trời | Candana, thiên tử chăm nghe pháp | Ban-na (般那), tướng quân cõi Tam thập tam thiên |
+| Nơi Phật giảng kệ lần đầu | Cõi Tam thập tam thiên, cây Pārichattaka | Vương xá, Trúc lâm (vườn Ca-lan-đa) |
+| Phần hiện tại trong biệt thuyết | hai mươi cách chấp ngã (thân kiến) | giữ khuôn hoan lạc năm uẩn |
+| Lời Tôn giả thuật lại | rút gọn "…pe…" | chép đầy đủ, lặp nguyên văn |
+
+Theo cước chú của HT. Thích Tuệ Sỹ ở bản Hán, Ban-na được đồng nhất với Candana (dẫn *Dictionary of Pāḷi Proper Names*, nguồn thứ cấp, **chưa đối chiếu bản gốc**).
 
 ## Tra cứu trong bài
 
@@ -248,5 +259,6 @@ Theo danh mục bản song song của SuttaCentral, MN134 có **một bản Hán
 - Việt — HT. Thích Minh Châu dịch: [suttacentral.net/mn134/vi/minh_chau](https://suttacentral.net/mn134/vi/minh_chau)
 - English — Bhikkhu Sujato, *Lomasakaṅgiya and One Fine Night*: [suttacentral.net/mn134/en/sujato](https://suttacentral.net/mn134/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn134](https://suttacentral.net/mn134) (API parallels, tra ngày 28/10/2026)
+- Bản song tạng Hán: [MA166 - Kinh Thích Trung Thiền Thất Tôn](/blog/ma166-kinh-thich-trung-thien-that-ton-thich-trung-thien-that-ton-kinh/) · nguyên văn [MA 166 — SuttaCentral (lzh/taisho)](https://suttacentral.net/ma166/lzh/taisho)
 - Chú giải Kinh Lomasakaṅgiya (Papañcasūdanī — Sớ giải Trung Bộ), bản Thái–Việt: [Chú giải Kinh Lomasakaṅgiya Nhất Dạ Hiền Giả (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-134-giai-thich-kinh-lomasaka%e1%b9%85giya-nhat-da-hien-gia.html) — dùng cho các ghi chú "theo Chú giải" ở mục Giải thích.
 - Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (kho Chú giải của trang hiện mới có MN1–50; phần MN134 dẫn theo bản Thái–Việt sudhamma.net nêu trên).

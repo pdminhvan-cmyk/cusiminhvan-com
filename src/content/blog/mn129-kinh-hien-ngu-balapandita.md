@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) phân tích hai hạng người qua **ba dấu** chung — ý nghĩ, lời nói, việc làm. Kẻ ngu tư duy ác, nói ác, làm ác; ngay đời này đã chịu **ba loại khổ ưu**, chết rồi đọa [địa ngục](/tra-cuu/dia-nguc/) với sáu hình phạt và Đại địa ngục, rồi [cõi bàng sanh](/tra-cuu/bang-sanh/) năm loại; được trở lại làm người còn khó hơn con rùa mù chui cổ qua lỗ ách giữa biển. Bậc [trí](/tra-cuu/nguoi-ngu-nguoi-tri/) thì ngược lại: ba loại lạc hỷ, sanh thiên, và nếu ví an lạc ấy thì như một vị [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/) đủ **bảy món báu, bốn như ý đức** — mà vẫn không bằng một phần Thiên lạc. Hai ảnh dụ chốt lại: hòn sỏi trong lòng bàn tay đặt bên Tuyết Sơn; ván bạc thua hết vợ con so với canh bạc đọa xứ, ván bạc được lớn so với canh bạc sanh thiên.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA199 - Kinh Si Tuệ Địa (Trung A-hàm 199)](/blog/ma199-kinh-si-tue-dia-si-tue-dia-kinh/). Bản Hán kể nhiều khổ địa ngục hơn (chín khổ nối nhau cộng ngục Sáu xúc) và chỉ nhắc gọn "bảy báu, bốn như ý túc" của Chuyển luân vương, còn bản Pāḷi này khai triển đủ từng món báu và từng như ý đức.
+
 ## Bối cảnh
 
 Kinh được thuyết tại [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), trong [Kỳ-đà viên](/tra-cuu/savatthi/) (Jetavana) — tịnh xá do trưởng giả [Cấp Cô Độc](/tra-cuu/anathapindika/) (Anāthapiṇḍika) cúng dường. Thế Tôn tự mình gọi chúng Tỷ-kheo và nói lên bài pháp, không do ai thưa hỏi. Nhan đề Pāḷi *Bālapaṇḍita* ghép hai chữ: *bāla* (kẻ ngu) và *paṇḍita* (bậc trí); bản Việt HT. Thích Minh Châu để là "Kinh Hiền Ngu".
@@ -381,7 +383,7 @@ Và ảnh dụ chốt: người đánh bạc được tiền rất nhiều trong
 
 ## Đối chiếu các tạng
 
-- **Bản Hán tương đương:** Trung A-hàm 199 (ma199) — **chưa đối chiếu** trong bài này (chưa mở gói nguồn Hán). Khi đối chiếu sẽ bổ sung những điểm khác giữa hai tạng.
+- **Bản Hán tương đương:** Trung A-hàm 199 — *Kinh Si Tuệ Địa* ([MA199](/blog/ma199-kinh-si-tue-dia-si-tue-dia-kinh/)), đã đăng trên site. Cùng một bài giảng hai hạng người; bản Hán kể **chín khổ** địa ngục nối nhau cộng ngục **Sáu xúc** (bản Pāḷi là sáu hình phạt + Đại địa ngục), và chỉ nhắc gọn "bảy báu, bốn như ý túc" của Chuyển luân vương mà không kể tên từng món. Bảng đối chiếu chi tiết xem trong bài MA199.
 - **Bản Pāḷi:** Majjhima Nikāya 129, *Bālapaṇḍitasutta* (SuttaCentral, Mahāsaṅgīti).
 - **Theo SuttaCentral,** bài còn có các bản tương đương/trích dẫn ở những tuyển tập khác; các bản ngoài kho MN/MA **chưa đối chiếu** ở đây.
 
@@ -398,4 +400,5 @@ Và ảnh dụ chốt: người đánh bạc được tiền rất nhiều trong
 - Nguyên văn Pāḷi: [MN 129 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn129/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn129/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn129/en/sujato)
+- Bản Hán tương đương — MA 199 (Trung A-hàm, Tuệ Sỹ dịch): bài trên site [MA199 - Kinh Si Tuệ Địa](/blog/ma199-kinh-si-tue-dia-si-tue-dia-kinh/)
 - Chú giải: [Papañcasūdanī — Chú giải Trung Bộ (bản Thái–Việt), sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/kinh-so-129-giai-thich-kinh-bac-tri-va-ke-ngu.html) · [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
