@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại thị trấn Devadaha của họ Thích-ca, [Đức Phật](/tra-cuu/nhu-lai/) nói với chư Tỷ-kheo về một chủ trương của phái [Ni-kiền-tử](/tra-cuu/nigantha-nataputta/) (thường hiểu là đạo Jain): mọi [cảm thọ](/tra-cuu/tho-vedana/) — lạc, khổ hay không lạc không khổ — đều do [nghiệp](/tra-cuu/nghiep/) quá khứ, nên cứ đốt cháy nghiệp cũ bằng [khổ hạnh](/tra-cuu/kho-hanh/) và không tạo nghiệp mới thì sẽ hết khổ. Ngài gạn hỏi họ năm điều họ không thể biết, đưa ra ảnh dụ mũi tên tẩm độc, rồi vạch ra **mười cơ sở** khiến chủ trương ấy đáng bị chỉ trích. Sau đó Ngài giảng thế nào là **tinh tấn có kết quả**: không ép xác cũng không buông thả, mà đi trọn lộ trình giới – định – tuệ, qua **bốn thiền** và **ba minh** đến giải thoát — và nêu **mười cơ sở** khiến Như Lai đáng được tán thán. Bài kinh khép lại khi chư Tỷ-kheo hoan hỷ tín thọ.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA19 - Kinh Ni-kiền (Trung A-hàm 19)](/blog/ma19-kinh-ni-kien-ni-kien-kinh/). Bản Hán MA19 cô đọng hơn nhiều: chỉ nêu **năm** cơ sở chỉ trích và **năm** điều tán thán (bản Pāḷi là mười), gộp cả lộ trình tu vào một câu "cho đến chứng Tứ thiền" rồi chỉ nói lậu tận trí (bản Pāḷi khai triển đủ bốn thiền và ba minh), nhưng lại có thêm đoạn kết về năm nhân duyên của ưu khổ và Tám chi Thánh đạo mà bản Pāḷi không có.
+
 ## Bối cảnh
 
 Khác với nhiều kinh mở đầu bằng một người đến hỏi, Kinh Devadaha là một **bài giảng trực tiếp cho chư Tỷ-kheo**: Thế Tôn trú giữa các vị Sakka (Thích-ca) tại một thị trấn tên Devadaha, và chính Ngài nêu vấn đề. Toàn bài là lời Ngài **thuật lại** cuộc tranh luận trước đó với các du sĩ Ni-kiền-tử, rồi đối chiếu hai con đường: khổ hạnh vô ích và tinh tấn có kết quả.

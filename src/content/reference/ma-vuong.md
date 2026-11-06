@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Māra", "Ma vương", "Ác Ma", "Thiên ma"]
 summary: "Nhân cách hoá của cái chết, dục vọng và trở ngại trên đường giải thoát; thường được kể cùng 'thế giới chư Thiên, Māra và Phạm thiên'."
 posts:
+  - slug: "ma81-kinh-niem-than-niem-than-kinh"
+    title: "MA81 - Kinh Niệm Thân"
   - slug: "ma186-kinh-cau-giai-cau-giai-kinh"
     title: "MA186 - Kinh Cầu Giải"
   - slug: "ma178-kinh-lap-su-liep-su-kinh"

@@ -2,6 +2,7 @@
 title: "MN119 - Kinh Thân Hành Niệm (Kāyagatāsati Sutta)"
 description: "Đức Phật dạy giữ niệm nơi thân — hơi thở, oai nghi, thân bất tịnh, quán tử thi, bốn thiền — khiến Ma vương không tìm được chỗ hở và mười công đức tự đến."
 pubDate: 2026-10-26T09:00:00+07:00
+updatedDate: 2026-11-06T09:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn119", "thân hành niệm", "kāyagatāsati", "niệm thân", "quán thân", "chánh niệm", "thiền"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Tại tịnh xá [Cấp Cô Độc](/tra-cuu/anathapindika/) ở [Sāvatthī](/tra-cuu/savatthi/), một số đông Tỷ-kheo tán thán với nhau rằng **thân hành niệm** (*kāyagatāsati* — niệm hướng về thân) tu tập viên mãn thì có quả lớn; [Đức Phật](/tra-cuu/duc-phat/) nghe được, liền giảng trọn pháp ấy. Ngài nêu **sáu nhóm cách quán thân** — [niệm hơi thở](/tra-cuu/niem-hoi-tho/), bốn oai nghi, tỉnh giác, quán ba mươi mốt thể trược, quán [bốn đại](/tra-cuu/tu-dai/), và chín pháp quán tử thi — rồi thêm **bốn bậc [thiền](/tra-cuu/thien-jhana/)** làm chỗ an trú của niệm thân. Ai tu tập sung mãn thì mọi thiện pháp "minh phần" đều nhiếp vào nội tâm như trăm sông đổ về biển, [Ma vương](/tra-cuu/ma-vuong/) không tìm được chỗ hở, và tâm có thể hướng đến bất cứ thắng trí nào. Kinh khép lại bằng **mười công đức**, đỉnh cao là [lậu tận](/tra-cuu/lau-hoac/) — tâm giải thoát và tuệ giải thoát ngay trong hiện tại.
+
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA81 — Kinh Niệm Thân](/blog/ma81-kinh-niem-than-niem-than-kinh/). Khác lớn nhất: bản Hán kết bằng **mười tám công đức** (thay cho mười) và kể thêm vài cách niệm thân — đối trị niệm ác, "tâm trị tâm", quang minh tưởng, quán tướng.
 
 ## Bối cảnh
 
@@ -307,9 +310,9 @@ Thế Tôn lặp lại lời hứa "mười công đức này có thể mong đ�
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, Kinh Thân Hành Niệm có bản Hán tương đương gần nhất là **Trung A-hàm 81 — <span class="han">念身經</span> (Niệm Thân Kinh)**; ngoài ra phần quán thân (hơi thở, oai nghi, tỉnh giác, thể trược, bốn đại, tử thi) còn trùng với **Trung A-hàm 98 — <span class="han">念處經</span> (Niệm Xứ Kinh)**, bản Hán tương đương của [Kinh Niệm Xứ (MN10)](/blog/mn10-kinh-niem-xu-satipatthana/).
+Theo danh mục tương đương của SuttaCentral, Kinh Thân Hành Niệm có bản Hán tương đương đầy đủ là **[Trung A-hàm 81 — <span class="han">念身經</span> (Kinh Niệm Thân)](/blog/ma81-kinh-niem-than-niem-than-kinh/)**; ngoài ra phần quán thân (hơi thở, oai nghi, tỉnh giác, thể trược, bốn đại, tử thi) còn trùng với **[Trung A-hàm 98 — <span class="han">念處經</span> (Niệm Xứ Kinh)](/blog/ma98-kinh-niem-xu-niem-xu-kinh/)**, bản Hán tương đương của [Kinh Niệm Xứ (MN10)](/blog/mn10-kinh-niem-xu-satipatthana/).
 
-Hiện **chưa có bản song tạng nào của MN119 được đăng trên trang này**, và bài viết **chưa đối chiếu nguyên văn** MA81 lẫn MA98 (kho corpus của trang chưa có chánh văn hai bản Hán này). So với MN10, điểm khác lớn nhất đã thấy ngay trong Pāḷi: MN119 thêm **bốn bậc thiền** vào các cách quán thân, thêm **sáu ví dụ về Ma vương** và **ba ví dụ hướng tâm đến thắng trí**, rồi kết bằng **mười công đức** — những phần MN10 không có. Phần đối chiếu chi tiết với bản Hán sẽ được bổ sung khi MA81/MA98 được số hóa vào corpus.
+Bản Hán **[MA81 — Kinh Niệm Thân](/blog/ma81-kinh-niem-than-niem-than-kinh/) nay đã được đăng** và đối chiếu chi tiết với bài này (xem bảng đối chiếu trong bài MA81): điểm khác lớn nhất là bản Hán đếm **mười tám công đức** thay cho mười, và kể thêm vài cách niệm thân (đối trị niệm ác, "tâm trị tâm", quang minh tưởng, quán tướng) mà Pāḷi không có. Riêng **MA98** (Niệm Xứ) chỉ trùng phần quán thân nên **chưa đối chiếu nguyên văn** toàn bộ. So với MN10, điểm khác lớn nhất đã thấy ngay trong Pāḷi: MN119 thêm **bốn bậc thiền** vào các cách quán thân, thêm **sáu ví dụ về Ma vương** và **ba ví dụ hướng tâm đến thắng trí**, rồi kết bằng **mười công đức** — những phần MN10 không có.
 
 ## Tra cứu trong bài
 
@@ -327,4 +330,4 @@ Hiện **chưa có bản song tạng nào của MN119 được đăng trên tran
 - Bản Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [SuttaCentral (mn119/vi/minh_chau)](https://suttacentral.net/mn119/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato, *Mindfulness of the Body*: [SuttaCentral (mn119/en/sujato)](https://suttacentral.net/mn119/en/sujato)
 - Chú giải (Papañcasūdanī — Kāyagatāsatisuttavaṇṇanā), bản Việt tham khảo: [Giải Thích Kinh Thân Hành Niệm (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-119-giai-thich-kinh-than-hanh-niem.html) — bản web không có số trang; bài này dùng Chú giải cho phần Bối cảnh / Giải thích, không đưa lời Chú giải vào khối trích Chánh tạng. Tham khảo thêm bản [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf).
-- Bản Hán tương đương (chưa đối chiếu nguyên văn): Trung A-hàm 81 <span class="han">念身經</span>; Trung A-hàm 98 <span class="han">念處經</span>.
+- Bản Hán tương đương: [MA81 — Kinh Niệm Thân (<span class="han">念身經</span>)](/blog/ma81-kinh-niem-than-niem-than-kinh/) (đã đối chiếu chi tiết); [MA98 — Kinh Niệm Xứ (<span class="han">念處經</span>)](/blog/ma98-kinh-niem-xu-niem-xu-kinh/) (phần quán thân, chưa đối chiếu toàn bộ).
