@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["không tánh", "suññatā", "sunnata", "tánh không", "an trú không", "suññatāvihāra"]
 summary: "'Không' theo nghĩa thấy đúng như thật: cái gì không có thì nhận là không, cái còn lại thì nhận là có — không phải hư vô. MN121 dạy cách đi dần vào Không."
 posts:
+  - slug: "ma190-kinh-tieu-khong-tieu-khong-kinh"
+    title: "MA190 - Kinh Tiểu Không (Trung A-hàm 190, tương đương MN121)"
   - slug: "mn121-kinh-tieu-khong-culasunnata"
     title: "MN121 — Kinh Tiểu Không (Cūḷasuññata Sutta)"
 related:

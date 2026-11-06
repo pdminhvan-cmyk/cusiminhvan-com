@@ -2,6 +2,7 @@
 title: "MN121 - Kinh Tiểu Không (Cūḷasuññata Sutta)"
 description: "An trú Không không phải rơi vào hư vô: Phật dạy Ānanda đi dần vào Không qua tám chặng, mỗi chặng buông một lớp tưởng, tới cứu cánh vô thượng."
 pubDate: 2026-10-26T18:00:00+07:00
+updatedDate: 2026-11-05T09:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn121", "cūḷasuññata", "không tánh", "suññatā", "vô tướng tâm định", "ānanda", "thiền vô sắc"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), ở lâu đài Lộc Mẫu, Tôn giả [Ānanda](/tra-cuu/ananda/) nhắc lại một lời [Đức Phật](/tra-cuu/duc-phat/) từng nói ở Nagaraka — "Ta nhờ an trú Không nên nay an trú rất nhiều" — và xin xác nhận mình nghe có đúng. Thế Tôn nhận đúng, rồi chỉ cách **đi dần vào Không** (*suññatāvakkanti*): lấy ẩn dụ lâu đài trống voi, vàng, người mà vẫn còn chúng Tỷ-kheo, Ngài dạy một khuôn quán lặp lại qua **tám chặng** — lâm tưởng, địa tưởng, rồi bốn xứ vô sắc (Không vô biên xứ, Thức vô biên xứ, [Vô sở hữu xứ](/tra-cuu/vo-so-huu-xu/), [Phi tưởng phi phi tưởng xứ](/tra-cuu/phi-tuong-phi-phi-tuong-xu/)), đến **Vô tướng tâm định** và cuối cùng là giải thoát, đoạn tận [lậu hoặc](/tra-cuu/lau-hoac/). Mỗi chặng buông một lớp tưởng: cái gì không có thì thấy là không, cái còn lại thì biết là có — "thật có, không điên đảo". Chặng chót là **cứu cánh vô thượng thanh tịnh Không tánh**, nơi mọi Sa-môn, Bà-la-môn quá khứ, hiện tại, vị lai đều phải đi qua. Nghe xong, Ānanda hoan hỷ tín thọ.
+
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA190 - Kinh Tiểu Không (Trung A-hàm 190)](/blog/ma190-kinh-tieu-khong-tieu-khong-kinh/). Bản Hán **ít hơn một chặng** (không có Phi tưởng phi phi tưởng xứ), đi từ Vô sở hữu xứ thẳng sang Vô tướng tâm định, và phần kết nói "các Đức Như Lai" ba thời thay vì "Sa-môn, Bà-la-môn".
 
 ## Bối cảnh
 
@@ -153,7 +156,7 @@ Thứ ba, trình tự các chặng không tùy tiện. Theo Chú giải, sở d�
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** Theo ánh xạ nguồn của trang (corpus/sources.json), bản tương đương của MN121 trong Trung A-hàm là **MA190** (<span class="han">小空經</span> — *Tiểu Không kinh*). Bài MA190 **hiện chưa đăng** trên cusiminhvan.com nên bài này **chưa đối chiếu chi tiết** song tạng; khi có bản Hán sẽ bổ sung callout song tạng và bảng so sánh từng điểm (nơi chốn, khuôn quán, danh sách các xứ, phần kết).
+- **Hán tạng:** Bản tương đương đầy đủ trong Trung A-hàm là [MA190 - Kinh Tiểu Không](/blog/ma190-kinh-tieu-khong-tieu-khong-kinh/) (<span class="han">小空經</span>). Hai bản cùng bối cảnh (Tôn giả A-nan thưa hỏi tại giảng đường Lộc Mẫu, Xá-vệ), cùng ẩn dụ "trống cái không có, còn cái đang có" và tấm da bò căng trăm đinh. Khác chính yếu: bản Hán **chỉ sáu chặng quán tưởng** — đi từ Vô sở hữu xứ thẳng sang Vô tướng tâm định, **không có Phi tưởng phi phi tưởng xứ**; và phần kết nói "các Đức Như Lai, Đẳng Chánh Giác" ba thời thay vì "Sa-môn, Bà-la-môn". Bảng đối chiếu từng điểm xem trong bài MA190.
 - **Trong nội bộ Trung Bộ:** MN121 đi liền trước [MN122 — Đại Kinh Không (*Mahāsuññata*)](https://suttacentral.net/mn122), bài khai triển rộng hơn về hạnh sống "Không". Bốn tâm giải thoát — vô lượng, vô sở hữu, **không** (*suññatā*), vô tướng — được bàn trong [MN43 — Đại Kinh Phương Quảng](/blog/mn43-dai-kinh-phuong-quang-mahavedalla/).
 - **English:** *The Shorter Discourse on Emptiness* (Bhikkhu Sujato).
 
@@ -173,4 +176,5 @@ Thứ ba, trình tự các chặng không tùy tiện. Theo Chú giải, sở d�
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn121/vi/minh_chau](https://suttacentral.net/mn121/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn121/en/sujato](https://suttacentral.net/mn121/en/sujato)
 - Chú giải (Papañcasūdanī): bản Việt [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bản Thái–Việt mục *Kinh số 121 — Giải thích Kinh Tiểu Không*: [sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/kinh-so-121-giai-thich-kinh-tieu-khong.html)
+- Bài song tạng (Hán): [MA190 - Kinh Tiểu Không (Trung A-hàm 190)](/blog/ma190-kinh-tieu-khong-tieu-khong-kinh/)
 - Trang kinh: [suttacentral.net/mn121](https://suttacentral.net/mn121)

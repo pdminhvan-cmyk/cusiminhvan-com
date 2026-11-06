@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["phi tưởng phi phi tưởng xứ", "nevasaññānāsaññāyatana", "nevasannanasannayatana", "phi tưởng phi phi tưởng"]
 summary: "Tầng thiền vô sắc cao nhất; MN106 gọi là 'thủ trước tối thượng' — cái đáng-nắm-nhất mà người tu thiền có thể vẫn chấp vào."
 posts:
+  - slug: "ma190-kinh-tieu-khong-tieu-khong-kinh"
+    title: "MA190 - Kinh Tiểu Không (Trung A-hàm 190, tương đương MN121)"
   - slug: "ma204-kinh-la-ma-la-ma-kinh"
     title: "MA204 - Kinh La-ma (Trung A-hàm 204, tương đương MN26)"
   - slug: "ma91-kinh-chu-na-van-kien-chu-na-van-kien-kinh"

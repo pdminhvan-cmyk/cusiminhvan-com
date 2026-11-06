@@ -2,6 +2,7 @@
 title: "MN122 - Kinh Đại Không (Mahāsuññata Sutta)"
 description: "Giữa mùa làm y đông đúc ở Kapilavatthu, Phật dạy Ānanda pháp 'trú Không' nội tâm — và cảnh báo ba phiền lụy có thể huỷ cả thầy lẫn trò."
 pubDate: 2026-10-26T18:00:00+07:00
+updatedDate: 2026-11-06T09:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn122", "đại không", "mahāsuññata", "không tánh", "nội không", "thiền định", "ngã mạn", "độc cư", "ānanda"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Kapilavatthu](/tra-cuu/kapilavatthu/), quê hương dòng họ [Thích-ca (Sakka)](/tra-cuu/sakka/), [Đức Phật](/tra-cuu/duc-phat/) thấy trú xứ của một người Thích-ca bày sẵn rất nhiều sàng tọa và biết chư Tăng đang tụ lại may y. Nhân đó Ngài dạy [Tôn giả Ānanda](/tra-cuu/ananda/): Tỷ-kheo ưa tụ hội thì không thể chứng bốn thứ lạc của người tu, còn pháp mà chính [Như Lai](/tra-cuu/nhu-lai/) an trú là **"trú [Không](/tra-cuu/khong-tanh/) nội tâm"** — không tác ý mọi tướng. Ngài chỉ cả lộ trình: lấy [bốn thiền](/tra-cuu/thien-jhana/) làm nền, rồi tác ý **bốn đối tượng Không** (nội, ngoại, nội–ngoại, [bất động](/tra-cuu/bat-dong/)), giữ chánh niệm trong bốn oai nghi, khéo chọn lời nói và [suy tầm](/tra-cuu/suy-tam/), quán [năm dục trưởng dưỡng](/tra-cuu/nam-duc-truong-duong/) và sanh diệt [năm thủ uẩn](/tra-cuu/ngu-uan/) để đoạn [ngã mạn](/tra-cuu/kieu-man/) "tôi là". Cuối kinh, Ngài cảnh báo **ba phiền lụy** (của thầy, của trò, của người tu Phạm hạnh — nặng nhất), dặn môn đệ đối xử với Ngài như bạn chứ đừng như kẻ thù, và nói Ngài sẽ không nâng niu môn đệ như thợ gốm giữ đồ gốm chưa nung, mà nói thẳng, uốn nắn nhiều lần để chỉ cái lõi vững còn trụ lại.
+
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA191 - Kinh Đại Không (Trung A-hàm 191)](/blog/ma191-kinh-dai-khong-dai-khong-kinh/). Bản Hán gọi chỗ Như Lai an trú là **"ngoại không"** (bản Pāḷi là "nội không"), và nền định chỉ nêu một ví dụ bột tắm thay vì kê đủ bốn thiền.
 
 ## Bối cảnh
 
@@ -362,7 +365,7 @@ Kinh khép lại bằng một ảnh dụ nghề gốm. Thế Tôn nói Ngài **k
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, Mahāsuññata Sutta (MN122) có bản Hán tạng tương đương là **Trung A-hàm 191** (<span class="han">大空經</span>, *Đại Không kinh*). Bản MA191 **chưa được đăng trên trang này**, nên bài hiện chưa có đối chiếu song tạng chi tiết; khi có bản Hán sẽ bổ sung callout và bảng so sánh. Các bản lẻ Hán dịch, Tây Tạng hay Sanskrit (nếu có trong danh mục) ở đây **chưa đối chiếu**.
+Theo danh mục tương đương của SuttaCentral, Mahāsuññata Sutta (MN122) có bản Hán tạng tương đương **đầy đủ** là **Trung A-hàm 191** (<span class="han">大空經</span>, *Đại Không kinh*) — nay đã đăng: [MA191 - Kinh Đại Không](/blog/ma191-kinh-dai-khong-dai-khong-kinh/). Hai bài cùng một bài giảng, cùng khung nội dung; khác biệt chính: bản Hán gọi chỗ Như Lai an trú là **"ngoại không"** (thay vì "nội không"), nền định chỉ nêu **một ví dụ bột tắm** (không kê đủ bốn thiền), chỉ nêu **hai oai nghi** (kinh hành, tọa định), và có thêm đoạn hỏi–đáp riêng "vì nghĩa lợi nào Như Lai sống viễn ly" (hai nghĩa). Các bản lẻ Hán dịch, Tây Tạng hay Sanskrit (nếu có trong danh mục) ở đây **chưa đối chiếu**.
 
 Trong tạng Pāḷi, kinh có một "người anh em" là [Tiểu Kinh Không — MN121 (Cūḷasuññata)](https://suttacentral.net/mn121): MN121 nêu cách tuần tự an trú Không qua các tưởng (tưởng rừng, tưởng đất, bốn vô sắc, vô tướng tâm định), còn MN122 bàn pháp trú Không trong đời sống Tăng đoàn và các phiền lụy của viễn ly. Hai bài bổ túc cho nhau nhưng **không phải hai bản song song của cùng một bài giảng**.
 
@@ -384,4 +387,4 @@ Trong tạng Pāḷi, kinh có một "người anh em" là [Tiểu Kinh Không �
 - Bản Anh — Bhikkhu Sujato, *The Longer Discourse on Emptiness*: [mn122/en/sujato — SuttaCentral](https://suttacentral.net/mn122/en/sujato)
 - Danh mục kinh tương đương: [MN 122 — SuttaCentral](https://suttacentral.net/mn122) (API parallels, tra ngày 26/10/2026)
 - Chú giải (Papañcasūdanī) — bản Thái–Việt: [Giải thích Kinh Đại Không (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-122-giai-thich-kinh-dai-khong.html); bản PDF tổng: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf). Bài này dẫn **ý** Chú giải ở phần Bối cảnh và Giải thích (tên Kāḷakhemaka, duyên khởi "phá nhóm", ví dụ lưỡi rìu, mất chín ân đức xuất thế); kho Chú giải bản Việt của site hiện chỉ có MN1–50 nên phần MN122 **chưa đối chiếu** trọn vẹn bản gốc Pāḷi.
-- Bản Hán tương đương (chưa đăng): Trung A-hàm 191, <span class="han">大空經</span>.
+- Bản Hán tương đương (song tạng): [MA191 - Kinh Đại Không (Trung A-hàm 191, <span class="han">大空經</span>)](/blog/ma191-kinh-dai-khong-dai-khong-kinh/) · [MA191 — SuttaCentral](https://suttacentral.net/ma191).

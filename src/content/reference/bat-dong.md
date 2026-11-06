@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["bất động", "āneñja", "anenja", "aneñja", "bất động thiền"]
 summary: "Āneñja = 'không lay động' — trạng thái định vững chắc từ Tứ thiền và các tầng vô sắc đầu; MN106 nêu ba hành đạo thuận lợi cho Bất động."
 posts:
+  - slug: "ma190-kinh-tieu-khong-tieu-khong-kinh"
+    title: "MA190 - Kinh Tiểu Không (Trung A-hàm 190, tương đương MN121)"
   - slug: "mn106-kinh-bat-dong-loi-ich-anenjasappaya"
     title: "MN106 — Kinh Bất Động Lợi Ích (Āneñjasappāya Sutta)"
   - slug: "ma75-kinh-tinh-bat-dong-dao-tinh-bat-dong-dao-kinh"

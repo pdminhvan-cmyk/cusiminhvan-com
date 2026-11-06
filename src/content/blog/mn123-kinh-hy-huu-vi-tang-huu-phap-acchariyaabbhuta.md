@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại Kỳ-đà-lâm ([Sāvatthi](/tra-cuu/savatthi/)), các Tỷ-kheo tán thán thần lực [Như Lai](/tra-cuu/nhu-lai/) biết được chư Phật quá khứ. Nhân đó Thế Tôn bảo [Tôn giả Ānanda](/tra-cuu/ananda/) nói thêm về những pháp **hy hữu vị tằng hữu** của Như Lai. Ānanda lần lượt thuật lại **mười chín** điều kỳ diệu: từ khi [Bồ-tát](/tra-cuu/bo-tat/) chánh niệm tỉnh giác an trú [cõi Tusita](/tra-cuu/tusita/), nhập mẫu thai, cho đến lúc đản sanh đi bảy bước và cất tiếng như ngưu vương. Nhưng Thế Tôn không dừng ở các phép lạ: Ngài thêm **một** pháp hy hữu và dạy Ānanda hãy thọ trì chính điều này — rằng Như Lai biết rõ **các cảm thọ, tưởng, tầm** ngay khi chúng sanh khởi, an trú và biến hoại. Pháp hy hữu lớn nhất của một vị Phật, hoá ra, là tỉnh giác trọn vẹn trong từng sát-na tâm.
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA32 - Kinh Vị Tằng Hữu Pháp (Trung A-hàm 32)](/blog/ma32-kinh-vi-tang-huu-phap-vi-tang-huu-phap-kinh/). Bản Hán kể **hai mươi bốn** điều và mở rộng sang cả loạt kỳ tích trong đời hành đạo (con khỉ dâng mật, đám mây chờ Phật, nhập định không nghe sấm sét) mà bản Pāḷi không có; nhưng cả hai cùng một câu kết — Như Lai biết rõ thọ, tưởng sanh, trụ, diệt.
+
 ## Bối cảnh
 
 Kinh được thuyết tại [Sāvatthi](/tra-cuu/savatthi/) (Xá-vệ), ở Jetavana (Kỳ-đà-lâm), tịnh xá ông [Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc). Sau buổi khất thực, một số đông Tỷ-kheo ngồi nơi thị giả đường và cùng tán thán: đại thần lực của Như Lai là ở chỗ Ngài biết được chư Phật quá khứ đã nhập Niết-bàn — biết rõ **tám** mặt của các Ngài: sanh tánh, danh tánh, tộc tánh, giới hạnh, pháp hạnh, tuệ hạnh, trú hạnh và sự giải thoát. Tôn giả [Ānanda](/tra-cuu/ananda/) góp lời: Như Lai đầy đủ các pháp hy hữu, các pháp vị tằng hữu.
@@ -275,4 +277,5 @@ Nội dung mười chín điềm cũng vang vọng phần mô tả Bồ-tát Vip
 - Nguyên văn Pāḷi: [MN 123 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn123/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn123/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn123/en/sujato)
+- Song tạng Hán: [MA32 - Kinh Vị Tằng Hữu Pháp (Trung A-hàm 32)](/blog/ma32-kinh-vi-tang-huu-phap-vi-tang-huu-phap-kinh/)
 - Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · [Papañcasūdanī — Kinh Hy Hữu Vị Tằng Hữu Pháp (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-123-giai-thich-kinh-hy-huu-vi-tang-huu-phap.html)
