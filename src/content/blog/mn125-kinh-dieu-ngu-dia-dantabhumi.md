@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Rājagaha](/tra-cuu/rajagaha/) (Vương Xá), trong [Trúc Lâm](/tra-cuu/veluvana/), vương tử Jayasena đến hỏi rồi bác bỏ lời dạy của Sa-di Aciravata: không thể có chuyện một Tỳ-kheo sống tinh cần lại chứng được nhất tâm. Aciravata trình lại, [Đức Phật](/tra-cuu/duc-phat/) chỉ rõ: người đang chìm trong dục thì không thể biết, thấy, đạt hay chứng điều mà chỉ ly dục mới thấy được — như kẻ đứng dưới chân núi không tin có cảnh đẹp trên đỉnh. Ngài cho hai ẩn dụ (thú được điều phục, người leo núi), rồi dựng một ẩn dụ lớn: người thợ bắt và điều phục con voi rừng qua từng bước, đặt song song với **thứ lớp điều phục một Tỳ-kheo** — từ xuất gia, giữ giới, hộ trì căn, [bốn niệm xứ](/tra-cuu/tu-niem-xu/), [bốn thiền](/tra-cuu/thien-jhana/) đến [ba minh](/tra-cuu/tam-minh/) và lậu tận. Cuối kinh, như voi chết "được điều phục" hay "không được điều phục", Tỳ-kheo chết khi đã hay chưa đoạn tận lậu hoặc. Nghe xong, Sa-di Aciravata hoan hỷ tín thọ.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA198 - Kinh Điều Ngự Địa (Trung A-hàm 198)](/blog/ma198-kinh-dieu-ngu-dia-dieu-ngu-dia-kinh/). Bản Hán dừng ở đệ Tứ thiền và hạnh kham nhẫn (thành "ruộng phước"), không khai triển ba minh và lậu tận như bản Pāḷi này.
+
 ## Bối cảnh
 
 Khác với những bài kinh Thế Tôn trực tiếp thuyết, mở đầu MN125 là một cuộc đối thoại giữa hai người khác: **Sa-di Aciravata** (bản Pāḷi gọi là *samaṇuddesa* — "tân học Sa-môn", người mới tập sự) đang ở một am thất trong rừng, và **vương tử Jayasena** đi tản bộ ghé qua. Trong suốt bài, Thế Tôn và vương tử đều gọi Aciravata bằng họ tộc *Aggivessana*; theo Chú giải, Jayasena là con vua [Bimbisāra](/tra-cuu/bimbisara/), còn am thất kia nằm ở một nơi tịch tịnh trong [Trúc Lâm](/tra-cuu/veluvana/).
@@ -312,7 +314,7 @@ Thế Tôn thuyết giảng như vậy. Sa-di Aciravata — người đã bị v
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, bản **Hán tạng** song song của MN125 là **MA198** — <span class="han">調御地經</span> (Kinh Điều Ngự Địa), thuộc phẩm <span class="han">大品</span> của Trung A-hàm. Mở đầu MA198 trùng khung với bản Pāḷi: Phật ở <span class="han">王舍城</span> (Vương Xá), <span class="han">竹林迦蘭陀園</span> (Trúc Lâm Ca-lan-đà), Sa-di <span class="han">阿夷那和提</span> (Aciravata), vương tử <span class="han">耆婆先那</span> (Jayasena) đến hỏi Tôn giả <span class="han">阿奇舍那</span> (Aggivessana) về cùng câu "Tỳ-kheo tinh cần chứng nhất tâm". Bản MA198 **chưa đăng trên site** và bài này **chưa đối chiếu chi tiết** từng khác biệt (khuôn câu, thứ tự các bước, chi tiết liệt kê); sẽ bổ sung khi dựng bài MA198.
+Theo danh mục tương đương của SuttaCentral, bản **Hán tạng** song song của MN125 là **MA198** — <span class="han">調御地經</span> (Kinh Điều Ngự Địa), thuộc phẩm <span class="han">大品</span> của Trung A-hàm, nay **đã có bài trên site**: [MA198 - Kinh Điều Ngự Địa](/blog/ma198-kinh-dieu-ngu-dia-dieu-ngu-dia-kinh/). Mở đầu MA198 trùng khung với bản Pāḷi: Phật ở <span class="han">王舍城</span> (Vương Xá), <span class="han">竹林迦蘭陀園</span> (Trúc Lâm Ca-lan-đà), Sa-di <span class="han">阿夷那和提</span> (Aciravata), vương tử <span class="han">耆婆先那</span> (Jayasena) đến hỏi Tôn giả <span class="han">阿奇舍那</span> (Aggivessana) về cùng câu "Tỳ-kheo tinh cần chứng nhất tâm". Khác biệt lớn nhất: bản Hán **dừng ở đệ Tứ thiền và hạnh kham nhẫn** (thành "ruộng phước"), không khai triển ba minh và lậu tận; khung ẩn dụ con vật ở MA198 là "bốn điều ngự" (voi, ngựa, bò, người) thay cho cặp "hai con thuần / hai con chưa thuần" ở bản Pāḷi.
 
 ## Tra cứu trong bài
 
@@ -330,5 +332,5 @@ Theo danh mục tương đương của SuttaCentral, bản **Hán tạng** song 
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn125/vi/minh_chau](https://suttacentral.net/mn125/vi/minh_chau)
 - English — Bhikkhu Sujato, *The Level of the Tamed*: [suttacentral.net/mn125/en/sujato](https://suttacentral.net/mn125/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn125](https://suttacentral.net/mn125) (API parallels, tra ngày 26/10/2026)
-- Hán tạng tương đương — Trung A-hàm 198 (<span class="han">調御地經</span>): [suttacentral.net/ma198/lzh/taisho](https://suttacentral.net/ma198/lzh/taisho) (chưa đăng trên site, chưa đối chiếu chi tiết)
+- Hán tạng tương đương — Trung A-hàm 198 (<span class="han">調御地經</span>): bài trên site [MA198 - Kinh Điều Ngự Địa](/blog/ma198-kinh-dieu-ngu-dia-dieu-ngu-dia-kinh/) · nguyên văn [suttacentral.net/ma198/lzh/taisho](https://suttacentral.net/ma198/lzh/taisho)
 - [Chú Giải Trung Bộ Kinh, bản Việt (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — kho Chú giải của site hiện mới có MN1–50; phần MN125 tham khảo bản Thái–Việt (Papañcasūdanī) trên sudhamma.net, **chưa đối chiếu** bản vietheravada gốc.

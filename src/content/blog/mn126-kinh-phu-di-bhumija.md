@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Rājagaha (Vương Xá)](/tra-cuu/rajagaha/), [Trúc Lâm](/tra-cuu/veluvana/), Tôn giả Phù-di (Bhūmija) được vương tử Jayasena hỏi: có phái cho rằng dù **ước nguyện theo bốn cách** (có, không, vừa có vừa không, không có cũng không không có) mà hành Phạm hạnh thì đều không đạt quả vị — vậy bậc Đạo sư của ngài dạy gì? Phù-di đáp theo ý [Đức Phật](/tra-cuu/duc-phat/): điều quyết định không phải ước nguyện, mà là hành Phạm hạnh **như lý** (yoniso) hay **phi như lý** (ayoniso). Về đến nơi, ngài trình lại và được Thế Tôn ấn chứng là đã nói đúng pháp. Thế Tôn giảng rộng: kẻ theo **tám chi phần tà** (tà kiến… tà định) thì dù ước nguyện cách nào cũng không đạt quả, như **bốn ví dụ** ép cát lấy dầu, nắm sừng vắt sữa, khuấy nước làm sanh tô, dùi cây ướt lấy lửa; còn kẻ theo **[Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/)** thì đạt quả, như ép mè, vắt vú bò, khuấy lạc, dùi cây khô. Nghe xong, Tôn giả Phù-di hoan hỷ tín thọ.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA173 - Kinh Phù-di (Trung A-hàm 173)](/blog/ma173-kinh-phu-di-phu-di-kinh/). Bản Hán nêu quan điểm ngoại đạo theo hướng **khẳng định** (tu chân chánh thì tất chứng quả), chỉ nói gọn "chánh kiến / tà kiến" thay vì trải đủ tám chi phần, và **không** có đoạn Thế Tôn ấn chứng Tôn giả Phù-di.
+
 ## Bối cảnh
 
 Kinh xảy ra tại [Rājagaha (Vương Xá)](/tra-cuu/rajagaha/), trong [Trúc Lâm (Veḷuvana)](/tra-cuu/veluvana/) — chỗ nuôi dưỡng sóc. Nhân vật chính là **Tôn giả Phù-di** (*āyasmā Bhūmija*, phiên âm Hán-Việt "Phù-di"); theo Chú giải, ngài là **cậu ruột của vương tử Jayasena** (*mātula*), nên việc vương tử tìm đến một vị xuất gia trong họ để hỏi đạo là chuyện tự nhiên. Trong kinh, Jayasena gọi ngài bằng *bho Bhūmija* — "Tôn giả Phù-di", lối gọi thân mật và ngang hàng của người thế tục; còn khi về gặp Phật, Phù-di xưng con và gọi Phật là *bhante* — "bạch Thế Tôn".
@@ -234,7 +236,7 @@ Thế Tôn khép lại: nếu **bốn ví dụ này** tự nhiên khởi lên n�
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN126 có một bản song song đầy đủ trong **Hán tạng — Trung A-hàm 173**, nhan đề <span class="han">浮彌</span> ("Phù-di", trùng tên nhân vật; Taishō T i 709c22, bản Việt do HT. Thích Tuệ Sỹ dịch), và một **mảnh Sanskrit** từ Turfan (SHT 1919 = SHT Sutta 80, do Skilling xác định năm 2001). Bài này **chưa đối chiếu chi tiết** bản MA173 — sẽ bổ sung bảng so sánh khi có bài MA173 trên trang. Vì chưa có bài tương đương đã đăng, trang này tạm chưa đặt liên kết song tạng.
+Theo danh mục tương đương của SuttaCentral, MN126 có một bản song song đầy đủ trong **Hán tạng — Trung A-hàm 173**, nhan đề <span class="han">浮彌</span> ("Phù-di", trùng tên nhân vật; Taishō T i 709c22, bản Việt do HT. Thích Tuệ Sỹ dịch), và một **mảnh Sanskrit** từ Turfan (SHT 1919 = SHT Sutta 80, do Skilling xác định năm 2001). Bản [MA173 đã có trên trang](/blog/ma173-kinh-phu-di-phu-di-kinh/); điểm khác chính: bản Hán nêu quan điểm theo hướng **khẳng định** (tu chân chánh thì tất chứng quả), chỉ nói gọn "chánh kiến / tà kiến" (không trải đủ tám chi phần), xếp bốn ví dụ theo thứ tự **sữa → tô → dầu → lửa**, và **không** có đoạn Thế Tôn ấn chứng. Mảnh Sanskrit Turfan vẫn **chưa đối chiếu**.
 
 Ghi chú tên gọi: cả hai truyền thống đều lấy tên vị trưởng lão đặt cho kinh (Pāḷi *Bhūmija* → Hán <span class="han">浮彌</span> → Việt "Phù-di"), cho thấy đây là cùng một bài giảng được lưu trong hai bộ phái.
 
@@ -254,5 +256,5 @@ Ghi chú tên gọi: cả hai truyền thống đều lấy tên vị trưởng 
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn126/vi/minh_chau](https://suttacentral.net/mn126/vi/minh_chau)
 - English — Bhikkhu Sujato, *With Bhūmija*: [suttacentral.net/mn126/en/sujato](https://suttacentral.net/mn126/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn126](https://suttacentral.net/mn126) (API parallels, tra ngày 26/10/2026)
-- Hán tạng tương đương — Trung A-hàm 173 <span class="han">浮彌</span> (Taishō; bản Việt Tuệ Sỹ): [suttacentral.net/ma173/lzh/taisho](https://suttacentral.net/ma173/lzh/taisho) (chưa có bài trên trang, chưa đối chiếu chi tiết)
+- Bài song tạng (Hán) — [MA173 - Kinh Phù-di (Trung A-hàm 173)](/blog/ma173-kinh-phu-di-phu-di-kinh/) <span class="han">浮彌經</span>; nguyên văn Taishō [suttacentral.net/ma173/lzh/taisho](https://suttacentral.net/ma173/lzh/taisho), bản Việt HT. Thích Tuệ Sỹ
 - Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài có dẫn vài ý ngắn của Chú giải: Phù-di là cậu vương tử, nghĩa *āsā/anāsā*, *thālipāka*)

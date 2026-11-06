@@ -3,6 +3,8 @@ term: "Thiểu dục tri túc"
 type: thuat-ngu
 summary: "Ít ham muốn và biết đủ — nếp sống giản dị giúp tâm an, giảm khổ."
 posts:
+  - slug: "ma34-kinh-bac-cau-la-bac-cau-la-kinh"
+    title: "MA34 - Kinh Bạc-câu-la (Trung A-hàm 34, tương đương MN124)"
   - slug: "ma207-kinh-tien-mao-tien-mao-kinh"
     title: "MA207 — Kinh Tiễn Mao"
   - slug: "ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh"

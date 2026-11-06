@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Bakula", "Bạc-câu-la", "Bạc Câu La"]
 summary: "Vị đại đệ tử sống thọ, được Đức Phật nêu là bậc ít bệnh (vô bệnh) đệ nhất; nhân vật trung tâm của MN124, kể tám mươi năm phạm hạnh viễn ly rồi ngồi giữa chúng Tăng nhập Niết-bàn."
 posts:
+  - slug: "ma34-kinh-bac-cau-la-bac-cau-la-kinh"
+    title: "MA34 - Kinh Bạc-câu-la (Trung A-hàm 34, tương đương MN124)"
   - slug: "mn124-kinh-bac-cau-la-bakula"
     title: "MN124 - Kinh Bạc-câu-la (Bākula Sutta)"
 related:

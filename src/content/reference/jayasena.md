@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Jayasena", "Da-xá-na"]
 summary: "Một vương tử (rājakumāra) thành Vương Xá, cháu gọi Tôn giả Phù-di bằng cậu; người nêu câu hỏi mở đầu MN126 về ước nguyện và quả Phạm hạnh."
 posts:
+  - slug: "ma173-kinh-phu-di-phu-di-kinh"
+    title: "MA173 - Kinh Phù-di (Trung A-hàm 173)"
   - slug: "mn126-kinh-phu-di-bhumija"
     title: "MN126 — Kinh Phù-di (Bhūmija Sutta)"
 related:

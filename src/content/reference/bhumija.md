@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Bhūmija", "Phù-di", "Bhumija"]
 summary: "Vị Tỳ-kheo, cậu ruột của vương tử Jayasena; người được Đức Phật ấn chứng trong MN126 về lẽ 'quả do hành đúng cách, không do ước nguyện'."
 posts:
+  - slug: "ma173-kinh-phu-di-phu-di-kinh"
+    title: "MA173 - Kinh Phù-di (Trung A-hàm 173)"
   - slug: "mn126-kinh-phu-di-bhumija"
     title: "MN126 — Kinh Phù-di (Bhūmija Sutta)"
 related:

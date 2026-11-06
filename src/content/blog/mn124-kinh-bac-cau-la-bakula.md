@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Rājagaha](/tra-cuu/rajagaha/) trong [Trúc Lâm (Veḷuvana)](/tra-cuu/veluvana/), người bạn cũ thời cư sĩ của [Tôn giả Bạc-câu-la (Bakkula)](/tra-cuu/bakula/) — nay là [lõa thể Kassapa](/tra-cuu/acela-kassapa/) — đến hỏi: tám mươi năm xuất gia, đã bao nhiêu lần hành dâm? Tôn giả nhẹ nhàng sửa câu hỏi: hãy hỏi đã bao nhiêu lần **khởi lên dục tưởng**. Rồi ngài lần lượt kể **ba mươi bốn điều** trong tám mươi năm "không nhớ từng làm" — từ dục tưởng, sân tưởng, cho tới một lần nhận y của cư sĩ, một lần ngồi ăn trong nhà, một cơn bệnh dù chỉ thoáng qua — mỗi điều được Kassapa thọ trì là một hy hữu. Cuối cùng là chuyện riêng của ngài: bảy ngày đầu còn phàm phu ăn đồ tín thí, ngày thứ tám chứng [A-la-hán](/tra-cuu/a-la-han/); Kassapa xin xuất gia rồi cũng đắc quả; và Tôn giả ngồi giữa chúng Tăng mà [nhập Niết-bàn](/tra-cuu/niet-ban/).
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA34 — Kinh Bạc-câu-la](/blog/ma34-kinh-bac-cau-la-bac-cau-la-kinh/). Bản Hán ngắn hơn hẳn (mười một điều so với ba mươi bốn), đặt chuyện **sau khi Phật đã diệt độ**, người hỏi chỉ là một "dị học" vô danh và **không xin xuất gia** ở cuối kinh.
+
 ## Bối cảnh
 
 Kinh mở đầu không có lời Phật — nhân vật trung tâm là một vị đại đệ tử tuổi đã rất cao: Tôn giả **Bakkula** (phiên âm Hán-Việt là *Bạc-câu-la*), đang trú ở [Rājagaha](/tra-cuu/rajagaha/), trong rừng [Trúc Lâm](/tra-cuu/veluvana/) tại chỗ người ta cho sóc ăn. Người tìm đến là một **lõa thể** (*acela* — tu sĩ khổ hạnh lõa thể ngoại đạo) tên Kassapa, vốn là bạn của ngài từ thuở cả hai còn là cư sĩ. Cách xưng hô giữa hai người suốt bài là *"Hiền giả"* (*āvuso*) — lối gọi ngang hàng, thân mật của bạn cũ.
@@ -158,7 +160,19 @@ Và ngài làm đúng như lời: ngồi ngay giữa chúng Tỷ-kheo mà nhập
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN124 có **một** bản song song trong Hán tạng: **MA 34** — <span class="han">薄拘羅</span> (Bạc-câu-la), thuộc Trung A-hàm (T 26.34), có bản Việt của HT. **Tuệ Sỹ** và bản Hán Taishō. Bản MA 34 **chưa được đối chiếu chi tiết trong bài này** (gói nguồn Hán `ma34` chưa mở); do đó ở đây chỉ nêu sự tồn tại của bản tương đương, chưa so từng điểm khác biệt. Hiện site cũng **chưa đăng** bài MA 34 nên chưa đặt liên kết song tạng.
+Theo danh mục tương đương của SuttaCentral, MN124 có **một** bản song song trong Hán tạng: [**MA34 — Kinh Bạc-câu-la**](/blog/ma34-kinh-bac-cau-la-bac-cau-la-kinh/) (<span class="han">薄拘羅經</span>), thuộc Trung A-hàm (T 26.34), bản Việt của HT. **Tuệ Sỹ**. Bản này nay đã đăng trên trang và đã được đối chiếu. Hai bản chung một cốt chuyện — người bạn cũ đến hỏi, Tôn giả sửa câu hỏi từ "hành vi" sang "cái tâm", rồi kể chuỗi điều hy hữu — nhưng khác nhau khá nhiều:
+
+| Điểm | MN124 (Pāḷi) | MA34 (Hán) |
+|---|---|---|
+| Thời điểm | Đức Phật còn tại thế | Sau khi Phật nhập Niết-bàn không lâu |
+| Người hỏi | Lõa thể Kassapa (*acela*) | Một "dị học" vô danh |
+| Số điều hy hữu | Ba mươi bốn | Mười một |
+| Khuôn "không khởi cống cao" | Không có | Có — lặp ba lần (học đạo, y phấn tảo, khất thực) |
+| Chứng ngộ | Bảy ngày còn phàm, ngày thứ tám chứng chánh trí | Ba ngày ba đêm chứng ba minh đạt |
+| Người hỏi có xuất gia? | Có — Kassapa xuất gia, đắc A-la-hán | Không — chỉ hoan hỷ phụng hành |
+| Nhập Niết-bàn | Cầm chìa khóa đi mời, ngồi giữa Tăng nhập diệt | Tuyên bố rồi ngồi kiết già nhập diệt ngay |
+
+Khác biệt lớn nhất: bản Pāḷi mở thêm một tầng kết — người ngoại đạo Kassapa nhờ cuộc gặp mà xuất gia rồi đắc quả — còn bản Hán dừng ở chân dung một vị trưởng lão kể lại đời mình.
 
 Ngoài ra, nhân vật trung tâm Bakkula còn được nhắc trong Tăng Chi Bộ (AN 1, phẩm Người tối thắng) như vị *"đệ nhất ít bệnh / sống lâu"*; chi tiết này nhất quán với điều hy hữu "tám mươi năm không một lần bệnh" trong kinh, nhưng **chưa đối chiếu** nguồn AN trong bài này.
 
@@ -178,6 +192,6 @@ Ngoài ra, nhân vật trung tâm Bakkula còn được nhắc trong Tăng Chi B
 - Pāḷi (Mahāsaṅgīti): [MN 124 — SuttaCentral](https://suttacentral.net/mn124/pli/ms)
 - Bản Việt — HT. Thích Minh Châu (Bình Anson hiệu đính): [SuttaCentral](https://suttacentral.net/mn124/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato, *With Bakkula*: [SuttaCentral](https://suttacentral.net/mn124/en/sujato)
-- Hán tạng tương đương — Trung A-hàm 34 (<span class="han">薄拘羅</span>), T 26.34, bản Việt HT. Tuệ Sỹ: [SuttaCentral](https://suttacentral.net/ma34) (chưa đối chiếu trong bài)
+- Hán tạng tương đương — [MA34 — Kinh Bạc-câu-la](/blog/ma34-kinh-bac-cau-la-bac-cau-la-kinh/) (Trung A-hàm 34, <span class="han">薄拘羅</span>, T 26.34, bản Việt HT. Tuệ Sỹ): [SuttaCentral](https://suttacentral.net/ma34)
 - Danh mục kinh tương đương: [SuttaCentral — parallels MN 124](https://suttacentral.net/mn124) (tra ngày 26/10/2026)
 - Chú giải Trung Bộ (Papañcasūdanī), bản Việt: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (dùng cho phần Giải thích/Bối cảnh; không trích vào khối chánh tạng)

@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["acchariya abbhuta", "acchariyabbhuta", "pháp hy hữu", "pháp vị tằng hữu"]
 summary: "Hai tiếng Pāḷi acchariya (hy hữu, kỳ diệu) và abbhuta (vị tằng hữu, chưa từng có) — lời tán thán điều phi thường đáng kinh ngạc."
 posts:
+  - slug: "ma34-kinh-bac-cau-la-bac-cau-la-kinh"
+    title: "MA34 - Kinh Bạc-câu-la (Trung A-hàm 34, tương đương MN124)"
   - slug: "mn123-kinh-hy-huu-vi-tang-huu-phap-acchariyaabbhuta"
     title: "MN123 - Kinh Hy Hữu Vị Tằng Hữu Pháp"
 related:

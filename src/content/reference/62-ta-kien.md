@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["62 tà kiến", "sáu mươi hai tà kiến", "Phạm Võng", "Brahmajāla", "lưới Phạm thiên", "dvāsaṭṭhi diṭṭhiyo"]
 summary: "Toàn bộ các quan điểm suy đoán về tự ngã và thế giới, gom thành sáu mươi hai loại trong Kinh Phạm Võng (DN1): mười tám luận chấp về quá khứ và bốn mươi bốn về tương lai."
 posts:
+  - slug: "ma173-kinh-phu-di-phu-di-kinh"
+    title: "MA173 - Kinh Phù-di (Trung A-hàm 173)"
   - slug: "ma131-kinh-hang-ma-hang-ma-kinh"
     title: "MA131 - Kinh Hàng Ma"
   - slug: "mn102-kinh-nam-va-ba-pancattaya"
