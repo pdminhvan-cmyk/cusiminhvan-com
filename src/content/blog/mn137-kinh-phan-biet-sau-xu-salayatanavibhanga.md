@@ -2,6 +2,7 @@
 title: "MN137 - Kinh Phân Biệt Sáu Xứ (Saḷāyatanavibhaṅga Sutta)"
 description: "Cùng một cái thấy, vì sao kẻ phàm chìm trong hỷ–ưu–xả thế tục, còn bậc Thánh nương xả xuất ly mà vượt thoát? MN137 mổ xẻ sáu xứ đến tận cùng."
 pubDate: 2026-10-27T09:00:00+07:00
+updatedDate: 2026-11-07T09:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn137", "sáu xứ", "thọ", "xả", "điều ngự sư", "phân biệt"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Kỳ Viên](/tra-cuu/ky-vien/) ở [Sāvatthī](/tra-cuu/savatthi/), Thế Tôn nêu một "tổng thuyết" gồm chín đề mục rồi khai triển từng mục để mổ xẻ trọn vẹn [sáu xứ](/tra-cuu/sau-xuc-xu/). Bản đồ căn bản gồm sáu nội xứ, sáu ngoại xứ, sáu thức, sáu xúc và mười tám ý hành. Trên nền ấy, Ngài phân ba mươi sáu loại hữu tình — tức sáu loại [cảm thọ](/tra-cuu/tho-vedana/) hỷ–ưu–xả, mỗi loại chia "tại gia" và "xuất ly" rồi nhân cho sáu căn. Từ đó kinh chỉ lộ trình "do y cứ cái này, đoạn tận cái này": lấy pháp xuất ly bỏ pháp thế tục, lấy xả nhất diện bỏ xả đa diện, rồi lấy [vô tạo tác](/tra-cuu/atammayata/) buông luôn xả nhất diện. Kinh khép lại bằng ba niệm xứ mà bậc Thánh an trú khi dạy đồ chúng, và hình ảnh bậc Vô thượng [Điều ngự sư](/tra-cuu/dieu-ngu-dia/) đưa người tu "chạy khắp tám phương" — tức tám giải thoát.
+
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA163 — Kinh Phân Biệt Lục Xứ](/blog/ma163-kinh-phan-biet-luc-xu-phan-biet-luc-xu-kinh/). Bản Hán gộp bốn nhóm sáu (nội xứ, ngoại xứ, thức, xúc) còn một "sáu xúc xứ" nên chỉ nêu tám đề mục, nhưng thêm hẳn đề mục "vô lượng thuyết pháp" (ví dụ bốn người thiện xạ) và gọi "ba mươi sáu loại hữu tình" là "ba mươi sáu đao kiếm".
 
 ## Bối cảnh
 
@@ -287,7 +290,7 @@ Như thông lệ Trung Bộ, kinh khép lại bằng sự hoan hỷ tín thọ c
 
 ## Đối chiếu các tạng
 
-Bản Hán tương đương của MN137 là **Trung A-hàm 163 — Kinh Phân Biệt Sáu Xứ** (*MA163*, <span class="han">分別六處經</span>), do Tôn giả Cù-đàm Tăng-già-đề-bà dịch. Trên cusiminhvan.com bản MA163 **chưa được dịch và đối chiếu chi tiết**, nên ở đây chỉ nêu để người đọc tiện tra; các điểm dị đồng giữa hai tạng sẽ được bổ sung khi bài MA163 hoàn thành.
+Bản Hán tương đương của MN137 là **[MA163 — Kinh Phân Biệt Lục Xứ](/blog/ma163-kinh-phan-biet-luc-xu-phan-biet-luc-xu-kinh/)** (*MA163*, <span class="han">分別六處經</span>), do Tôn giả Cù-đàm Tăng-già-đề-bà dịch — nay đã được dịch và đối chiếu chi tiết trên cusiminhvan.com. Mấy điểm dị đồng đáng kể: bản Hán gộp bốn nhóm sáu của Pāḷi (nội xứ, ngoại xứ, thức, xúc) còn một "sáu xúc xứ" nên nêu **tám** đề mục thay vì chín; thêm đề mục **"vô lượng thuyết pháp"** với ví dụ bốn người thiện xạ (MN137 không có); gọi "ba mươi sáu loại hữu tình" (*sattapadā*) là "ba mươi sáu đao kiếm" (<span class="han">三十六刀</span>, do đọc *sattha* thay vì *satta*); và sắp ba niệm xứ theo thứ tự khác (không nghe → đều nghe → kẻ nghe người không). Xem bảng đối chiếu đầy đủ trong bài MA163.
 
 Theo dữ liệu đối chiếu của SuttaCentral, bản song hành chính của bài kinh này là MĀ163 thuộc Hán tạng; ngoài ra một số đề mục (sáu xứ, mười tám ý hành, ba mươi sáu loại hữu tình) còn xuất hiện rải rác trong các kinh khác nhưng **chưa đối chiếu** ở phạm vi bài này.
 
@@ -306,4 +309,5 @@ Theo dữ liệu đối chiếu của SuttaCentral, bản song hành chính củ
 - Nguyên văn Pāḷi: [MN 137 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn137/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn137/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn137/en/sujato)
+- Bài song tạng trên cusiminhvan.com: [MA163 — Kinh Phân Biệt Lục Xứ](/blog/ma163-kinh-phan-biet-luc-xu-phan-biet-luc-xu-kinh/)
 - Chú giải: [Papañcasūdanī — Giải thích Kinh Phân biệt sáu xứ (bản Thái–Việt, sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-137-giai-thich-kinh-phan-biet-sau-xu.html) · [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

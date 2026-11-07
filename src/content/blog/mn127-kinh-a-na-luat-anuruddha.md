@@ -2,6 +2,7 @@
 title: "MN127 - Kinh A-na-luật (Anuruddha Sutta)"
 description: "Tu từ bi là 'vô lượng tâm', tu biến xứ là 'đại hành tâm' — hai pháp khác nghĩa. Tôn giả A-na-luật giảng vì sao chư Thiên cùng một cõi lại sáng mờ khác nhau."
 pubDate: 2026-10-26T22:00:00+07:00
+updatedDate: 2026-11-06T09:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn127", "a-na-luật", "anuruddha", "tâm giải thoát", "vô lượng tâm", "đại hành tâm", "tứ vô lượng tâm", "chư thiên", "hào quang"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), thợ mộc [Pañcakaṅga](/tra-cuu/pancakanga/) thỉnh [Tôn giả A-na-luật](/tra-cuu/anuruddha/) đến thọ trai rồi thưa một thắc mắc: có vị Trưởng lão dạy tu "vô lượng tâm giải thoát", vị khác dạy "đại hành tâm giải thoát" — hai pháp ấy khác nghĩa hay chỉ khác tên? Gia chủ đoán là đồng nghĩa; Tôn giả A-na-luật đính chính rằng chúng **vừa khác nghĩa vừa khác văn**: vô lượng tâm là [bốn phạm trú](/tra-cuu/tu-vo-luong-tam/) (từ, bi, hỷ, xả) rải khắp không giới hạn, còn đại hành tâm là [thiền](/tra-cuu/thien-jhana/) biến xứ mở rộng theo **bảy cấp** không gian. Từ đó Ngài giảng **bốn hạng Quang thiên** và vì sao chư Thiên cùng một cõi lại khác nhau về hào quang: bề rộng của định quyết định hào quang **hữu hạn hay vô lượng**, còn độ trong sạch của định (lắng ba pháp chướng ngại) quyết định hào quang **tạp nhiễm hay thanh tịnh**. Cuối kinh, Tôn giả xác nhận Ngài nói từ chỗ **tự mình chung sống với chư Thiên**, không phải nghe lại.
+
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA79 - Kinh Hữu Thắng Thiên](/blog/ma79-kinh-huu-thang-thien-huu-thang-thien-kinh/). Bản Hán chia cảnh giới trời thành **ba loài Quang thiên** với ba ảnh dụ riêng (ruồi–đèn, hoa sen, đèn dầu) thay cho bốn hữu sanh trên hai trục, và dọn trai **sau** khi giảng.
 
 ## Bối cảnh
 
@@ -239,7 +242,7 @@ Kinh không kết bằng lời của Tôn giả A-na-luật mà bằng lời Kac
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương trong kho của site, MN127 có một bản Hán song song là **MA79 — Trung A-hàm 79** (*Hữu Thắng Thiên kinh*, chưa đăng trên site). Vì bản Hán **chưa được viết và chưa đối chiếu chi tiết**, bài này không đặt callout song tạng; khi nào có bản MA79 sẽ bổ sung đối chiếu hai chiều. Danh mục của SuttaCentral có thể còn liệt kê thêm các mảnh hoặc dị bản khác — **chưa đối chiếu**.
+Theo danh mục tương đương trong kho của site, MN127 có một bản Hán song song **đầy đủ** là [MA79 — Kinh Hữu Thắng Thiên (Trung A-hàm 79)](/blog/ma79-kinh-huu-thang-thien-huu-thang-thien-kinh/) — cùng cuộc đàm đạo giữa Tôn giả A-na-luật, một gia chủ và vị Tỷ-kheo họ Kaccāna, cùng chủ đề hai lối định và cảnh giới chư Thiên hào quang. Điểm khác chính: bản Hán chia cảnh giới trời thành **ba loài Quang thiên** (mỗi loài một nhân, một ảnh dụ, có thêm ảnh dụ hoa sen) thay cho bốn hữu sanh trên hai trục của bản Pāḷi; bản Hán cũng dọn trai **sau** khi giảng và chỉ nêu **hai** pháp chướng ngại thay vì ba. Danh mục của SuttaCentral có thể còn liệt kê thêm các mảnh hoặc dị bản khác — **chưa đối chiếu**.
 
 Một lưu ý về **tên người hỏi**: bản Pāḷi ghi vị Tỷ-kheo đặt câu hỏi theo sau là **Sabhiya Kaccāna** (*sabhiyo kaccāno*, §13.1); bản dịch Việt của HT. Thích Minh Châu phiên là "Abhiya Kaccāna". Đây là một vị khác với Tôn giả Mahā Kaccāna (Đại Ca-chiên-diên) thường gặp trong kinh tạng.
 
@@ -259,6 +262,7 @@ Một lưu ý về **tên người hỏi**: bản Pāḷi ghi vị Tỷ-kheo đ�
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/mn127/pli/ms](https://suttacentral.net/mn127/pli/ms)
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn127/vi/minh_chau](https://suttacentral.net/mn127/vi/minh_chau)
 - English — Bhikkhu Sujato, *With Anuruddha*: [suttacentral.net/mn127/en/sujato](https://suttacentral.net/mn127/en/sujato)
-- Danh mục kinh tương đương: [suttacentral.net/mn127](https://suttacentral.net/mn127) (bản Hán Trung A-hàm 79 chưa đối chiếu chi tiết)
+- Bài song tạng (Hán): [MA79 - Kinh Hữu Thắng Thiên (Trung A-hàm 79)](/blog/ma79-kinh-huu-thang-thien-huu-thang-thien-kinh/)
+- Danh mục kinh tương đương: [suttacentral.net/mn127](https://suttacentral.net/mn127)
 - Chú giải (Papañcasūdanī, *Anuruddhasuttavaṇṇanā*), bản Thái–Việt: [Chú giải Kinh A-na-luật (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-127-giai-thich-kinh-anuruddha.html) — dẫn phần giải nghĩa "vô lượng/đại hành" và hai trục hào quang; bản web không có số trang nên các chỗ dẫn ghi "theo Chú giải".
 - Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (kho Chú giải của site mới có MN1–50; phần MN127 chưa đối chiếu bản có số trang).
