@@ -3,6 +3,10 @@ term: "Tôn giả Samiddhi"
 type: nhan-vat
 summary: "Vị Tỳ-kheo trả lời du sĩ Potaliputta một cách phiến diện, khởi duyên cho MN136."
 posts:
+  - slug: "ma165-kinh-on-tuyen-lam-thien-on-tuyen-lam-thien-kinh"
+    title: "MA165 - Kinh Ôn Tuyền Lâm Thiên"
+  - slug: "mn133-kinh-dai-ca-chien-dien-nhat-da-hien-gia-mahakaccanabhaddekaratta"
+    title: "MN133 - Kinh Đại Ca-chiên-diên Nhất Dạ Hiền Giả"
   - slug: "mn136-dai-kinh-nghiep-phan-biet"
     title: "MN136 — Đại Kinh Nghiệp Phân Biệt"
   - slug: "ma171-dai-nghiep-phan-biet"

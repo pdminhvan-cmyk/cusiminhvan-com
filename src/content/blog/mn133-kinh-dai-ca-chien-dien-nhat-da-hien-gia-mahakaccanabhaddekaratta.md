@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Rājagaha](/tra-cuu/rajagaha/) (Vương Xá), nơi Tinh xá Tapoda bên suối nước nóng, Tôn giả [Samiddhi](/tra-cuu/samiddhi/) được một thiên thần hỏi: ông có thọ trì **tổng thuyết** và **biệt thuyết** về "Nhất Dạ Hiền Giả" không? Cả hai đều không biết, nên Samiddhi tìm đến [Đức Phật](/tra-cuu/duc-phat/). Phật đọc một bài kệ — đừng truy tìm quá khứ, đừng ước vọng tương lai, chỉ tuệ quán pháp hiện tại, nhiệt tâm ngay hôm nay vì ai biết cái chết ngày mai — rồi đứng dậy vào tịnh xá, **không giải nghĩa rộng**. Các Tỷ-kheo bèn đến thỉnh Tôn giả [Mahākaccāna](/tra-cuu/mahakaccana/) (Đại Ca-chiên-diên). Sau khi trách khéo bằng ảnh dụ "bỏ lõi cây tìm cành lá", Ngài khai triển bài kệ thành **sáu cách quán** — ba thời (quá khứ, tương lai, hiện tại), mỗi thời một vế "rơi vào" và một vế "thoát khỏi" — nhưng quán trên **sáu căn và sáu trần** ([sáu xúc xứ](/tra-cuu/sau-xuc-xu/)) chứ không phải năm uẩn. Nghe lại, Phật ấn khả: Mahākaccāna là bậc đại trí, "Ta cũng giải thích y như vậy".
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [MA165 - Kinh Ôn Tuyền Lâm Thiên](/blog/ma165-kinh-on-tuyen-lam-thien-on-tuyen-lam-thien-kinh/). Điểm khác lớn nhất: bản Hán nêu tên thiên thần (Chánh Điện, tướng quân Tam thập tam thiên) và danh sách phẩm hiệu Phật ngắn hơn (sáu so với mười một), dù cùng khai triển qua sáu căn – sáu trần.
+
 ## Bối cảnh
 
 Khác với [Kinh Nhất Dạ Hiền Giả gốc (MN131)](/blog/mn131-kinh-nhat-da-hien-gia-bhaddekaratta/) — nơi chính Đức Phật vừa tuyên bài kệ vừa giảng rộng — bản này mở ra bằng một câu chuyện. Cảnh ở [Rājagaha](/tra-cuu/rajagaha/) (Vương Xá), tại **Tinh xá Tapoda**, khu tịnh xá mang tên con suối nước nóng chảy qua đó. Tôn giả [Samiddhi](/tra-cuu/samiddhi/) dậy từ lúc bình minh ra suối tắm rửa tay chân, rồi đứng mặc một y hong cho khô; đêm chưa tàn hẳn thì một *devatā* (thiên thần) dung sắc rực rỡ chiếu sáng cả vùng Tapoda hiện đến bên cạnh. Trong kinh, thiên thần gọi Samiddhi là *bhikkhu* ("Tỷ-kheo"), còn Samiddhi gọi lại là *āvuso* ("Hiền giả") — lối xưng hô ngang hàng giữa người cùng tu.
@@ -212,7 +214,7 @@ Bài kệ "Nhất Dạ Hiền Giả" (MN133 §5) là tâm điểm của **nhóm 
 - **MN133 — Mahākaccānabhaddekarattasutta** (bài này): Tôn giả Mahākaccāna khai triển qua sáu căn – sáu trần.
 - **MN134 — Lomasakaṅgiyabhaddekarattasutta**: xoay quanh Tôn giả Lomasakaṅgiya — **chưa có bài**, chưa đối chiếu.
 
-Về **Hán tạng**, theo danh mục tương đương của SuttaCentral, MN133 có bản song song là **Trung A-hàm 165** (trong kho tư liệu của trang là `ma165`). Bản Hán này **chưa được dựng thành bài trên trang**, nên bài này **chưa đối chiếu chi tiết** phần Hán — điểm khác nhau giữa hai bản (bối cảnh, danh sách, khuôn câu) sẽ được bổ sung khi có bài MA tương ứng. Vì bản tương đương Hán chưa đăng, bài này tạm **không có callout song tạng** ở đầu.
+Về **Hán tạng**, theo danh mục tương đương của SuttaCentral, MN133 có bản song song **đầy đủ** là **Trung A-hàm 165** (trong kho tư liệu của trang là `ma165`) — nay đã được dựng thành bài: [MA165 - Kinh Ôn Tuyền Lâm Thiên](/blog/ma165-kinh-on-tuyen-lam-thien-on-tuyen-lam-thien-kinh/). Khác biệt chính giữa hai bản: bản Hán **nêu tên thiên thần** (Chánh Điện, tướng quân Tam thập tam thiên — bản Pāḷi để vô danh), đặt Tôn giả Samiddhi ở **Ôn tuyền lâm** (Phật ở Trúc Lâm), danh sách phẩm hiệu Phật **ngắn hơn** (sáu so với mười một), và lời bài kệ Hán khác chữ; cả hai cùng khai triển qua sáu căn – sáu trần.
 
 So sánh gần nhất và chắc chắn nhất là với **MN131** cùng tạng Pāḷi:
 
@@ -241,5 +243,6 @@ So sánh gần nhất và chắc chắn nhất là với **MN131** cùng tạng 
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn133/vi/minh_chau](https://suttacentral.net/mn133/vi/minh_chau)
 - English — Bhikkhu Sujato, *Mahākaccāna and One Fine Night*: [suttacentral.net/mn133/en/sujato](https://suttacentral.net/mn133/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn133](https://suttacentral.net/mn133) (API parallels, tra ngày 27/10/2026)
+- Bản song tạng Hán — [MA165 - Kinh Ôn Tuyền Lâm Thiên](/blog/ma165-kinh-on-tuyen-lam-thien-on-tuyen-lam-thien-kinh/) (Trung A-hàm 165, SuttaCentral MĀ 165)
 - Chú giải (Papañcasūdanī — *Mahākaccānabhaddekarattasuttavaṇṇanā*), bản Thái–Việt: [Chú giải Kinh Mahākaccāna Nhất Dạ Hiền Giả (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-133-giai-thich-kinh-mahakaccana-nhat-da-hien-gia.html) — dùng cho các ghi chú "theo Chú giải" ở mục Giải thích.
 - Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (kho Chú giải của trang hiện mới có MN1–50; phần MN133 dẫn theo bản Thái–Việt sudhamma.net nêu trên).

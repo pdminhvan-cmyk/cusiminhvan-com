@@ -4,6 +4,10 @@ type: nhan-vat
 aliases: ["Mahākaccāna", "Mahā Kaccāna", "Đại Ca-chiên-diên", "Ca-chiên-diên", "Kaccāna"]
 summary: "Đại đệ tử của Đức Phật, được tôn là bậc đệ nhất về tài giảng rộng (phân biệt) ý nghĩa một lời dạy vắn tắt."
 posts:
+  - slug: "ma165-kinh-on-tuyen-lam-thien-on-tuyen-lam-thien-kinh"
+    title: "MA165 - Kinh Ôn Tuyền Lâm Thiên"
+  - slug: "mn133-kinh-dai-ca-chien-dien-nhat-da-hien-gia-mahakaccanabhaddekaratta"
+    title: "MN133 - Kinh Đại Ca-chiên-diên Nhất Dạ Hiền Giả"
   - slug: "mn18-kinh-mat-hoan-madhupindika"
     title: "MN18 — Kinh Mật Hoàn"
   - slug: "ma115-kinh-mat-hoan-du-mat-hoan-du-kinh"
