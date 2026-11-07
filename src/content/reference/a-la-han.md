@@ -3,6 +3,8 @@ term: "A-la-hán (arahant / khīṇāsava)"
 type: thuat-ngu
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "ma64-kinh-thien-su-thien-su-kinh"
+    title: "MA64 - Kinh Thiên Sứ (Trung A-hàm 64)"
   - slug: "ma34-kinh-bac-cau-la-bac-cau-la-kinh"
     title: "MA34 - Kinh Bạc-câu-la (Trung A-hàm 34, tương đương MN124)"
   - slug: "ma190-kinh-tieu-khong-tieu-khong-kinh"

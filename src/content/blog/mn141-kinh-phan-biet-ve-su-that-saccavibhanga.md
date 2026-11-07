@@ -2,6 +2,7 @@
 title: "MN141 - Kinh Phân Biệt Về Sự Thật (Saccavibhaṅga Sutta)"
 description: "Đức Phật chỉ nêu đề rồi vào tịnh thất; chính Tôn giả Xá-lợi-phất mới phân tích trọn Tứ Thánh đế — mười hình thái khổ cho tới Thánh đạo tám ngành."
 pubDate: 2026-10-28T16:00:00+07:00
+updatedDate: 2026-11-07T09:30:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn141", "tứ diệu đế", "tứ thánh đế", "saccavibhanga", "xá-lợi-phất", "khổ đế", "thánh đạo tám ngành", "chuyển pháp luân"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Ba-la-nại](/tra-cuu/ba-la-nai/), trong vườn Lộc Uyển (Isipatana) — chính nơi [Đức Phật](/tra-cuu/duc-phat/) chuyển Pháp luân lần đầu — Ngài chỉ nêu đề rồi tán thán hai vị Thượng thủ [Xá-lợi-phất](/tra-cuu/sariputta/) và [Mục-kiền-liên](/tra-cuu/moggallana/), sau đó vào tịnh thất. Người khai triển trọn bài lại là Tôn giả Xá-lợi-phất: ngài "phân biệt" (vibhaṅga) chi tiết [Tứ Thánh đế](/tra-cuu/tu-dieu-de/) mà bài pháp đầu tiên chỉ nêu danh. **Khổ đế** được mổ xẻ thành mười hình thái — sanh, già, chết, sầu, bi, khổ, ưu, não, cầu bất đắc, và tóm lại là [năm thủ uẩn](/tra-cuu/ngu-uan/); **Tập đế** là ái; **Diệt đế** là sự đoạn tận ái; **Đạo đế** là [Thánh đạo tám ngành](/tra-cuu/bat-chanh-dao/), mỗi ngành được định nghĩa riêng. Đây là bản phân tích Tứ đế đầy đủ nhất trong Trung Bộ.
+
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA31 - Kinh Phân Biệt Thánh Đế (Trung A-hàm 31)](/blog/ma31-kinh-phan-biet-thanh-de-phan-biet-thanh-de-kinh/). Bản Hán thuyết tại Xá-vệ (bản Pāḷi tại Lộc Uyển, Ba-la-nại), khai triển Khổ đế rộng hơn — thêm oán tắng hội, ái biệt ly và một danh sách bệnh — và định nghĩa bát chánh đạo theo lối "sát-na quán chiếu bốn đế".
 
 ## Bối cảnh
 
@@ -309,7 +312,7 @@ Phần kết, Tôn giả Xá-lợi-phất lặp lại **đúng từng chữ** l�
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, bản Hán tương đương của MN141 là **Trung A-hàm 31** — <span class="han">分別聖諦經</span> (*Kinh Phân Biệt Thánh Đế*), cũng do Tôn giả Xá-lợi-phất thuyết tại vườn Lộc Uyển, cùng mạch phân tích Tứ Thánh đế. Bản MA31 **chưa được đăng trên trang này**, nên bài chỉ nêu để tham khảo và **chưa đối chiếu** nguyên văn Hán; khi có bản MA31 sẽ bổ sung mục so sánh chi tiết (người thuyết, thứ tự các mục khổ, cách định nghĩa từng ngành). Danh mục SuttaCentral còn liệt kê vài liên hệ khác, đều **chưa đối chiếu** ở bài này.
+Theo danh mục tương đương của SuttaCentral, bản Hán tương đương của MN141 là **[Trung A-hàm 31 — Kinh Phân Biệt Thánh Đế](/blog/ma31-kinh-phan-biet-thanh-de-phan-biet-thanh-de-kinh/)** (<span class="han">分別聖諦經</span>), cũng do Tôn giả Xá-lợi-phất "phân biệt" Tứ Thánh đế — nhưng thuyết tại **Xá-vệ** (rừng Thắng Lâm), không phải Lộc Uyển. Bản Hán kể Khổ đế rộng hơn (thêm **oán tắng hội**, **ái biệt ly** và một danh sách **bệnh** cụ thể; không tách riêng sầu-bi-khổ-ưu-não), định vị Tập–Diệt nơi sáu nội xứ và sáu giới, và định nghĩa bát chánh đạo theo lối "sát-na quán chiếu bốn đế"; so sánh chi tiết xem bài MA31. Danh mục SuttaCentral còn liệt kê vài liên hệ khác (như MA98), đều **chưa đối chiếu** ở bài này.
 
 Trong nội bộ Pāḷi tạng, cách định nghĩa Tứ đế của MN141 trùng khít với công thức ở [Kinh Chánh Tri Kiến (MN9)](/blog/mn9-kinh-chanh-tri-kien-sammaditthi/) và phần Tứ đế trong [Kinh Niệm Xứ (MN10)](/blog/mn10-kinh-niem-xu-satipatthana/); bài gốc của cả truyền thống là Kinh Chuyển Pháp Luân (SN 56.11) — nơi Tứ đế lần đầu được tuyên bố mà chưa "phân biệt" chi tiết như ở đây. Các liên hệ này **chưa đối chiếu** từng câu.
 
@@ -330,5 +333,5 @@ Trong nội bộ Pāḷi tạng, cách định nghĩa Tứ đế của MN141 tr�
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn141/vi/minh_chau](https://suttacentral.net/mn141/vi/minh_chau)
 - English — Bhikkhu Sujato, *The Analysis of the Truths*: [suttacentral.net/mn141/en/sujato](https://suttacentral.net/mn141/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn141](https://suttacentral.net/mn141) (API parallels, tra ngày 28/10/2026)
-- Hán tạng tương đương — Trung A-hàm 31 (Kinh Phân Biệt Thánh Đế): [suttacentral.net/ma31](https://suttacentral.net/ma31) (chưa đối chiếu nguyên văn; chưa đăng trên site)
+- Hán tạng tương đương — [MA31 - Kinh Phân Biệt Thánh Đế (Trung A-hàm 31)](/blog/ma31-kinh-phan-biet-thanh-de-phan-biet-thanh-de-kinh/) · nguyên văn Hán: [suttacentral.net/ma31](https://suttacentral.net/ma31)
 - Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bản web không phân trang; các điểm dẫn ghi "theo Chú giải", chưa đối chiếu số trang bản PDF)

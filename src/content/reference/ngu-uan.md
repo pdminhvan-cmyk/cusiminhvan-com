@@ -3,6 +3,8 @@ term: "Năm uẩn (sắc, thọ, tưởng, hành, thức)"
 type: thuat-ngu
 summary: "Năm nhóm làm nên con người theo cách phân tích của kinh: sắc, thọ, tưởng, hành, thức — tất cả đều được quán 'không phải của ta, không phải là ta, không phải tự ngã của ta'."
 posts:
+  - slug: "ma31-kinh-phan-biet-thanh-de-phan-biet-thanh-de-kinh"
+    title: "MA31 - Kinh Phân Biệt Thánh Đế (Trung A-hàm 31, tương đương MN141)"
   - slug: "ma167-kinh-a-nan-thuyet-a-nan-thuyet-kinh"
     title: "MA167 - Kinh A-nan Thuyết (Trung A-hàm 167, tương đương MN132)"
   - slug: "ma191-kinh-dai-khong-dai-khong-kinh"

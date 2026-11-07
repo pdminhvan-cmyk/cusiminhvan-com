@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["Chánh kiến", "sammādiṭṭhi", "正見"]
 summary: "Chi thứ nhất của Bát Chánh Đạo: cái thấy đúng — biết tà là tà, chánh là chánh; trong MN117 là chi “đi hàng đầu” của cả con đường."
 posts:
+  - slug: "ma64-kinh-thien-su-thien-su-kinh"
+    title: "MA64 - Kinh Thiên Sứ (Trung A-hàm 64)"
   - slug: "ma173-kinh-phu-di-phu-di-kinh"
     title: "MA173 - Kinh Phù-di (Trung A-hàm 173)"
   - slug: "mn114-kinh-nen-hanh-tri-khong-nen-hanh-tri-sevitabbasevitabba"

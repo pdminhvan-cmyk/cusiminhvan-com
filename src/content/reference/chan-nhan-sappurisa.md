@@ -4,6 +4,8 @@ type: "thuat-ngu"
 aliases: ["sappurisa", "bậc chân nhân", "pháp chân nhân", "phi chân nhân", "asappurisa"]
 summary: "Bậc chân chính — người tốt thật. MN113 đối lập pháp chân nhân (sappurisadhamma) với pháp phi chân nhân (asappurisadhamma) qua một dấu hiệu: có lấy ưu điểm của mình ra khen mình chê người hay không."
 posts:
+  - slug: "ma64-kinh-thien-su-thien-su-kinh"
+    title: "MA64 - Kinh Thiên Sứ (Trung A-hàm 64)"
   - slug: "mn113-kinh-chan-nhan-sappurisa"
     title: "MN113 - Kinh Chân Nhân (Sappurisa Sutta)"
   - slug: "ma85-kinh-chan-nhan-chan-nhan-kinh"

@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong rừng [Kỳ-đà](/tra-cuu/ky-vien/) (tinh xá ông [Cấp Cô Độc](/tra-cuu/anathapindika/)), [Đức Phật](/tra-cuu/duc-phat/) kể: kẻ làm ác, sau khi chết, bị quỷ sứ dẫn đến trước **vua Yama**. Yama lần lượt tra hỏi về **năm vị [thiên sứ](/tra-cuu/thien-su/)** từng hiện ra giữa loài người mà kẻ ấy đã làm ngơ — đứa trẻ sơ sinh (sự sinh), người già, người bệnh, tội nhân bị hành hình, và tử thi rữa nát (sự chết). Vì phóng dật, không chịu làm điều thiện khi còn thấy các dấu hiệu ấy, kẻ ấy phải chịu một chuỗi hình phạt khủng khiếp trong đại địa ngục và các địa ngục phụ. Nhưng Yama không trừng phạt ai; chính [nghiệp](/tra-cuu/nghiep/) do mỗi người tự tạo mới là kẻ hành tội. Kinh khép lại bằng ước nguyện của chính vua Yama — mong được làm người để gặp Phật, nghe Pháp — và bài kệ: ai thấy sợ trong [chấp thủ](/tra-cuu/thu-upadana/) thì được giải thoát khỏi sinh tử.
 
+> 🔗 **Song tạng:** Bản **Hán tạng** tương đương — [MA64 — Kinh Thiên Sứ (Trung A-hàm 64)](/blog/ma64-kinh-thien-su-thien-su-kinh/). Khác lớn nhất: bản Hán **đảo thứ tự** hai thiên sứ cuối (tử thi là thứ tư, tội nhân bị hành hình là thứ năm — ngược với Pāḷi), mở đầu bằng **năm ảnh dụ** về thiên nhãn thay vì một, và không có đoạn "năm cọc" cùng các hình phạt nối tiếp trước đại địa ngục như MN130.
+
 ## Bối cảnh
 
 Kinh được giảng tại [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), trong rừng [Kỳ-đà](/tra-cuu/ky-vien/) (*Jetavana*), ở tinh xá do ông [Cấp Cô Độc](/tra-cuu/anathapindika/) (*Anāthapiṇḍika*) dâng cúng. Khác nhiều bài kinh khác, ở đây không có người ngoài đến hỏi: [Đức Phật](/tra-cuu/duc-phat/) chủ động gọi các Tỷ-kheo và tự mình thuyết — một bài giảng khởi đi từ cái Ngài **thấy** bằng thiên nhãn, chứ không phải nghe lại từ ai.
@@ -280,7 +282,7 @@ Bản Pāḷi còn ghi dòng kết tập và bài kệ **tóm tắt phẩm** (*u
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, bản **Hán tạng** song song của MN130 là **Trung A-hàm 64 — Kinh Thiên Sứ** (<span class="han">天使經</span>, *Thiên sứ kinh*, thuộc Đại Chánh tạng T26). Site hiện **chưa có** bản Hán này trong kho nên **chưa đối chiếu** song tạng chi tiết; khi có bản MA64 sẽ bổ sung callout và bảng so sánh.
+Theo danh mục tương đương của SuttaCentral, bản **Hán tạng** song song của MN130 là **[Trung A-hàm 64 — Kinh Thiên Sứ](/blog/ma64-kinh-thien-su-thien-su-kinh/)** (<span class="han">天使經</span>, *Thiên sứ kinh*, thuộc Đại Chánh tạng T26, bản Việt HT. Tuệ Sỹ). Đây là **tương đương đầy đủ**: cùng khung thiên nhãn → vua Yama/Diêm tra hỏi năm thiên sứ → chuỗi địa ngục → ước nguyện của vua → kệ kết. Khác biệt chính: bản Hán **đảo thứ tự** hai thiên sứ cuối (tử thi là thứ tư, tội nhân bị hành hình là thứ năm — ngược với MN130), mở đầu bằng **năm ảnh dụ** về thiên nhãn thay vì một, và **không có** đoạn năm cọc cùng các hình phạt nối tiếp trước đại địa ngục; các địa ngục phụ cũng khác tên gọi. Xem bảng đối chiếu chi tiết trong [bài MA64](/blog/ma64-kinh-thien-su-thien-su-kinh/).
 
 Ngoài ra, một bản ngắn hơn của cùng chủ đề — chỉ **ba thiên sứ** (già, bệnh, chết), không có đứa trẻ sơ sinh và tội nhân — nằm ở **AN 3.36** (*Devadūta Sutta*, Tăng Chi Bộ); phần mô tả địa ngục ở đó gần như trùng với MN130. Bản này cũng **chưa đối chiếu** trong bài. Motif "sợi tóc bạc là thiên sứ" thì xuất hiện ở [MN83 (Kinh Makhādeva)](/tra-cuu/maghadeva/).
 
@@ -303,4 +305,5 @@ Một ghi chú về bản dịch: ở dấu hiệu thiên sứ thứ tư, bản 
 - Bản Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [mn130/vi/minh_chau (suttacentral.net)](https://suttacentral.net/mn130/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato, *Messengers of the Gods*: [mn130/en/sujato (suttacentral.net)](https://suttacentral.net/mn130/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn130 (suttacentral.net)](https://suttacentral.net/mn130) (API parallels, tra ngày 26/10/2026)
+- Bản Hán song tạng: [MA 64 — Thiên sứ kinh (suttacentral.net)](https://suttacentral.net/ma64/lzh/taisho); bài trên site: [MA64 — Kinh Thiên Sứ](/blog/ma64-kinh-thien-su-thien-su-kinh/)
 - Chú giải (Papañcasūdanī) — bản Thái–Việt: [Giải thích Kinh Thiên Sứ (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-130-giai-thich-kinh-thien-su.html); bản Việt tham chiếu: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
