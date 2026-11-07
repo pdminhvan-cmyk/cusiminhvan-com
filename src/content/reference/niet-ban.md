@@ -3,8 +3,8 @@ term: "Niết-bàn (nibbāna)"
 type: thuat-ngu
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
-  - slug: "ma64-kinh-thien-su-thien-su-kinh"
-    title: "MA64 - Kinh Thiên Sứ (Trung A-hàm 64)"
+  - slug: "ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh"
+    title: "MA162 - Kinh Phân Biệt Lục Giới (Trung A-hàm 162)"
   - slug: "ma34-kinh-bac-cau-la-bac-cau-la-kinh"
     title: "MA34 - Kinh Bạc-câu-la (Trung A-hàm 34, tương đương MN124)"
   - slug: "ma201-kinh-tra-de-tra-de-kinh"

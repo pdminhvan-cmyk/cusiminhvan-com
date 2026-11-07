@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Pukkusati", "Thiện gia nam tử Pukkusāti", "vua Pukkusāti", "vua Takkasīla"]
 summary: "Du sĩ nhân vật chính của MN140: nguyên là vua xứ Takkasīla, bạn thư tín của vua Bimbisāra; bỏ ngai xuất gia vì tin Đức Phật dù chưa gặp mặt, nghe Kinh Giới Phân Biệt rồi chứng quả Bất lai."
 posts:
+  - slug: "ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh"
+    title: "MA162 - Kinh Phân Biệt Lục Giới (Trung A-hàm 162)"
   - slug: "mn140-kinh-gioi-phan-biet-dhatuvibhanga"
     title: "MN140 - Kinh Giới Phân Biệt (Dhātuvibhaṅga Sutta)"
 related:

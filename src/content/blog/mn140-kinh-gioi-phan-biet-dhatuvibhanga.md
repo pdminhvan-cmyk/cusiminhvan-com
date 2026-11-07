@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Trên đường du hành, [Đức Phật](/tra-cuu/duc-phat/) ghé xin ngủ một đêm ở xưởng thợ gốm Bhaggava tại [Rājagaha](/tra-cuu/rajagaha/), nơi đã có một du sĩ tên [Pukkusāti](/tra-cuu/pukkusati/) ở trước — người xuất gia vì tin Thế Tôn nhưng chưa từng thấy mặt Ngài. Thấy vị khách ngồi thiền trang nghiêm, Thế Tôn (giấu thân tướng) dò hỏi rồi quyết định thuyết pháp cho ông. Bài giảng mổ xẻ cái gọi là "con người" thành **sáu giới, sáu xúc xứ, mười tám ý hành, bốn thắng xứ**: hành giả quán năm đại (đất, nước, lửa, gió, hư không) là "không phải của tôi", còn lại thức thanh tịnh biết [ba thọ](/tra-cuu/tho-vedana/) sinh diệt theo xúc; xả còn lại như vàng ròng, không hướng vào bốn Vô sắc xứ vì chúng vẫn là pháp hữu vi, nhờ vậy không chấp thủ mà tự chứng [Niết-bàn](/tra-cuu/niet-ban/). Nghe xong, Pukkusāti nhận ra bậc Đạo Sư, xin thọ giới nhưng thiếu y bát, rồi bị bò húc chết khi đi tìm; Thế Tôn xác nhận ông đã thành bậc [Bất lai](/tra-cuu/bat-lai/).
 
+> 🔗 **Song tạng:** Bản **Hán** tương đương — [MA162 - Kinh Phân Biệt Lục Giới (Trung A-hàm 162)](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/). Bản Hán nêu **năm thọ** (lạc, khổ, hỷ, ưu, xả) thay vì ba, gọi bốn "trụ xứ" thay cho bốn "thắng xứ", và khép kinh ngay trong phòng gốm (không có đoạn Pukkusāti bị bò húc chết).
+
 ## Bối cảnh
 
 Khác với nhiều bài kinh mở đầu tại một tinh xá, MN140 mở ra giữa đường du hành: Thế Tôn đi qua xứ Magadha, tới [Rājagaha](/tra-cuu/rajagaha/) (Vương Xá) thì ghé nhà thợ gốm Bhaggava xin tá túc một đêm. Người thợ gốm không dám tự quyết mà nhường quyền cho vị xuất gia đã đến trước — một tình tiết rất đời thường mở màn cho cuộc gặp phi thường.
@@ -376,7 +378,7 @@ Chư Tỷ-kheo hỏi về sanh thú của Pukkusāti. Thế Tôn xác nhận ôn
 
 ## Đối chiếu các tạng
 
-Theo SuttaCentral, MN140 có bản Hán tương đương là **Trung A-hàm 162** — <span class="han">分別六界經</span> (Kinh Phân Biệt Sáu Giới), cùng kể chuyện Pukkusāti và cùng khung "sáu giới – sáu xúc – mười tám ý hành – bốn thắng xứ". Bản Hán MA162 **chưa có trong kho tư liệu đối chiếu của trang** nên ở đây **chưa đối chiếu** chi tiết câu chữ; sẽ bổ sung khi bài MA162 được dịch và đăng. Ngoài ra còn các bản Phạn ngữ *Dhātuvibhaṅga* (mảnh) mà bài này cũng chưa đối chiếu.
+Theo SuttaCentral, MN140 có bản Hán tương đương là **Trung A-hàm 162** — <span class="han">分別六界經</span> (Kinh Phân Biệt Sáu Giới), cùng kể chuyện Pukkusāti và cùng khung "sáu giới – sáu xúc – mười tám ý hành – bốn thắng xứ". Bản Hán này nay đã có trên trang — xem [MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/). Điểm khác đáng chú ý: bản Hán nêu và khai triển **năm thọ** (lạc, khổ, hỷ, ưu, xả) thay vì ba; gọi là bốn "**trụ xứ**" thay cho bốn "thắng xứ"; và khép kinh ngay trong phòng gốm, không có đoạn Pukkusāti bị bò húc chết rồi được xác nhận là Bất lai. Ngoài ra còn các bản Phạn ngữ *Dhātuvibhaṅga* (mảnh) mà bài này cũng chưa đối chiếu.
 
 Một điểm cần lưu ý ngay trong bản Việt: ở §19 (SC29), câu "Do bất khổ bất lạc **thọ** xúc ấy diệt đi" có chữ "thọ" xen vào giữa "bất khổ bất lạc" và "xúc" — Pāḷi chỉ là *adukkhamasukhavedaniyassa phassassa nirodhā* ("do xúc được cảm thọ là bất khổ bất lạc ấy diệt"); đây là chỗ bản dịch hơi dư chữ, không phải một loại "thọ xúc" riêng.
 
@@ -393,4 +395,5 @@ Một điểm cần lưu ý ngay trong bản Việt: ở §19 (SC29), câu "Do b
 - Nguyên văn Pāḷi: [MN 140 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn140/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn140/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn140/en/sujato)
+- Bản Hán tương đương: [MA162 - Kinh Phân Biệt Lục Giới (Trung A-hàm 162)](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/)
 - Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bản Thái–Việt [Kinh số 140 — sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/kinh-so-140-giai-thich-kinh-gioi-phan-biet.html)
