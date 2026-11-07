@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma64", "thiên sứ", "diêm vương", "nghiệp", "địa ngục", "già bệnh chết", "phóng dật"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含經)"
-heroImage: "/images/posts/ma64-hero-v1.webp"
+heroImage: "/images/posts/ma64-hero-v2.webp"
 heroAlt: "Vua Diêm tra hỏi kẻ vừa qua đời trước năm thiên sứ, bên cửa đại địa ngục — Kinh Thiên Sứ, MA64"
 source: "SuttaCentral — MA 64 天使經 (Taishō T26, tr. 503a–506b) + bản Việt HT. Tuệ Sỹ"
 draft: false

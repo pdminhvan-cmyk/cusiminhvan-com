@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma194", "bat-da-hoa-loi", "bhaddali", "nhất tọa thực", "học giới", "sám hối", "lương mã", "vô học", "hán tạng"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
-heroImage: "/images/posts/ma194-hero-v1.webp"
+heroImage: "/images/posts/ma194-hero-v2.webp"
 heroAlt: "Rừng Thắng Lâm (Kỳ-đà-lâm) lúc rạng đông — bối cảnh Kinh Bạt-đà-hòa-lợi, Trung A-hàm 194"
 source: "SuttaCentral — MA 194 跋陀和利經 (Taishō T26, tr. 746b–749b) + bản Việt Tuệ Sỹ"
 draft: false

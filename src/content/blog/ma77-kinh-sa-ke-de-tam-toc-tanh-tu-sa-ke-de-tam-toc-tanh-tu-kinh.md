@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma77", "mn68", "anuruddha", "thọ ký tái sanh", "bốn quả thánh", "kiết sử", "lạc trú", "hán tạng"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
-heroImage: "/images/posts/ma77-hero-v1.webp"
+heroImage: "/images/posts/ma77-hero-v2.webp"
 heroAlt: "Đức Phật ở Sa-kê-đế trong rừng Thanh hỏi ba Tôn giả trẻ A-na-luật-đà, Nan-đề, Kim-tì-la — Kinh Sa-kê-đế Tam Tộc Tánh Tử, MA77"
 source: "SuttaCentral — MA 77 娑雞帝三族姓子經 (Taishō T26, tr. 544b22–547a03) + bản Việt Tuệ Sỹ"
 draft: false

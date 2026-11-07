@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma178", "lạp sư", "thợ săn", "ác ma", "năm dục", "bốn đàn nai", "tứ vô lượng tâm"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
-heroImage: "/images/posts/ma178-hero-v1.webp"
+heroImage: "/images/posts/ma178-hero-v2.webp"
 heroAlt: "Dụ bốn đàn nai và người thợ săn bẫy mồi — Kinh Lạp Sư, Trung A-hàm 178"
 source: "SuttaCentral — MA 178 獵師經 (Taishō T26, tr. 718b21–720a26) + bản Việt Tuệ Sỹ"
 draft: false

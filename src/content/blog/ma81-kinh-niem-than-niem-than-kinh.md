@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma81", "niệm thân", "kāyagatāsati", "quán thân", "chánh niệm", "thiền", "hán tạng"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
-heroImage: "/images/posts/ma81-hero-v1.webp"
+heroImage: "/images/posts/ma81-hero-v2.webp"
 heroAlt: "Vị Tỳ-kheo an trú niệm nơi thân — quán hơi thở, oai nghi và thân bất tịnh — Kinh Niệm Thân, Trung A-hàm 81"
 source: "SuttaCentral — MA 81 念身經 (Taishō T26, tr. 554c08–557c13) + bản Việt Tuệ Sỹ"
 draft: false

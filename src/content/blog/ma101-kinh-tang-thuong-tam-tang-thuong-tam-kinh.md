@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma101", "tăng thượng tâm", "an trú tầm", "niệm bất thiện", "hán tạng", "thiền", "vọng tưởng"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
-heroImage: "/images/posts/ma101-hero-v1.webp"
+heroImage: "/images/posts/ma101-hero-v2.webp"
 heroAlt: "Tỳ-kheo nhiếp tâm trừ niệm bất thiện bằng năm tướng — Kinh Tăng Thượng Tâm, Trung A-hàm 101"
 source: "SuttaCentral — MA 101 增上心經 (Taishō T26, tr. 588a–589a) + bản Việt Tuệ Sỹ"
 draft: false

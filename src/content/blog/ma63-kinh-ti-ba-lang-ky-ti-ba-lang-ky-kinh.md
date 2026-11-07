@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma63", "nan-đề-bà-la", "ưu-đa-la", "phật ca-diếp", "cư sĩ", "hiếu dưỡng", "tiền thân", "song tạng"]
 work: "Madhyamāgama (Trung A-hàm)"
-heroImage: "/images/posts/ma63-hero-v1.webp"
+heroImage: "/images/posts/ma63-hero-v2.webp"
 heroAlt: "Ảnh bìa Kinh Tì-bà-lăng-kỳ (MA63, Trung A-hàm): biểu tượng chiếc bình gốm gợi nghề thợ gốm Nan-đề-bà-la, kèm tên kinh chữ Hán 鞞婆陵耆經"
 source: "SuttaCentral — MA 63 (鞞婆陵耆經, Vebhaḷiṅga), Madhyamāgama T26, tr. 499a–503a + bản Việt HT. Tuệ Sỹ"
 draft: false

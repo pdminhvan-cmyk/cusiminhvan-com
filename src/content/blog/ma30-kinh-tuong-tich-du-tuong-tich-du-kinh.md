@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma30", "tượng tích dụ", "bốn đại", "dấu chân voi", "sariputta", "năm thủ uẩn", "duyên khởi", "vô ngã"]
 work: "Trung A-hàm (Madhyamāgama)"
-heroImage: "/images/posts/ma30-hero-v1.webp"
+heroImage: "/images/posts/ma30-hero-v2.webp"
 heroAlt: "Dấu chân voi lớn in trên nền rừng, các dấu chân thú nhỏ nằm lọt bên trong — Kinh Tượng Tích Dụ, MA30"
 source: "SuttaCentral — Trung A-hàm 30 (象跡喻經), Hán tạng Taishō T26 (T0464b19–T0467a26) + bản Việt Tuệ Sỹ"
 draft: false

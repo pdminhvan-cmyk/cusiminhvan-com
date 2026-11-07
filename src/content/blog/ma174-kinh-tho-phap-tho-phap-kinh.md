@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma174", "thọ pháp", "dục", "khổ hạnh", "bất hoàn", "nghiệp"]
 work: "Madhyamāgama (Trung A-hàm)"
-heroImage: "/images/posts/ma174-hero-v1.webp"
+heroImage: "/images/posts/ma174-hero-v2.webp"
 heroAlt: "Bốn loại thọ pháp và quả báo hiện tại – tương lai — Kinh Thọ Pháp, MA174"
 source: "SuttaCentral — MA 174 (Trung A-hàm 174, Kinh Thọ Pháp I), Hán tạng Taishō T01 no. 26 (0711b19–0712c02) + bản Việt Tuệ Sỹ"
 draft: false

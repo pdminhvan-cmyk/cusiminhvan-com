@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma164", "phân biệt quán pháp", "đại ca-chiên-diên", "thức", "bốn thiền", "bốn vô sắc", "năm uẩn", "chấp thủ", "vô ngã", "hán tạng"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
-heroImage: "/images/posts/ma164-hero-v1.webp"
+heroImage: "/images/posts/ma164-hero-v2.webp"
 heroAlt: "Thẻ tiêu đề Kinh Phân Biệt Quán Pháp (分別觀法經) — Trung A-hàm 164, tương đương MN138"
 source: "SuttaCentral — MA 164 分別觀法經 (Taishō T26, tr. 694b–696b) + bản Việt Tuệ Sỹ"
 draft: false

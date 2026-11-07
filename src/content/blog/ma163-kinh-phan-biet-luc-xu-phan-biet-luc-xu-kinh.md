@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma163", "lục xứ", "thọ", "xả", "điều ngự sĩ", "hán tạng", "phân biệt"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
-heroImage: "/images/posts/ma163-hero-v1.webp"
+heroImage: "/images/posts/ma163-hero-v2.webp"
 heroAlt: "Kinh Phân Biệt Lục Xứ — Trung A-hàm 163, bản Hán tạng tương đương MN137"
 source: "SuttaCentral — MA 163 分別六處經 (Taishō T26, tr. 692b24–694b11) + bản Việt Tuệ Sỹ"
 draft: false

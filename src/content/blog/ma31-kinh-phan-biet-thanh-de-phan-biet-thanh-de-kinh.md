@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma31", "tứ thánh đế", "tứ diệu đế", "phân biệt thánh đế", "xá-lợi-phất", "khổ đế", "thánh đạo tám ngành", "hán tạng"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
-heroImage: "/images/posts/ma31-hero-v1.webp"
+heroImage: "/images/posts/ma31-hero-v2.webp"
 heroAlt: "Tôn giả Xá-lợi-phất giảng Tứ Thánh đế cho chúng Tỷ-kheo tại rừng Thắng Lâm, Xá-vệ — Kinh Phân Biệt Thánh Đế, Trung A-hàm 31"
 source: "SuttaCentral — MA 31 分別聖諦經 (Taishō T26, tr. 467b–469c) + bản Việt HT. Tuệ Sỹ"
 draft: false

@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-ham", "ma145", "a-nan", "vu the", "cu-mac muc-kien-lien", "phap la cho nuong tua", "muoi phap dang ton kinh", "thien tu"]
 work: "Trung A-hàm (Madhyamāgama)"
-heroImage: "/images/posts/ma145-hero-v1.webp"
+heroImage: "/images/posts/ma145-hero-v2.webp"
 heroAlt: "Tôn giả A-nan đối đáp đại thần Vũ Thế tại công trường thành Vương xá sau khi Phật diệt độ — Kinh Cù-mặc Mục-kiền-liên, MA145"
 source: "SuttaCentral — Trung A-hàm 145 (瞿默目揵連經), Hán Taishō T26 no.26 (T 0653c–0656a), dịch Đông Tấn Cù-đàm Tăng-già-đề-bà; bản Việt HT. Tuệ Sỹ"
 draft: false

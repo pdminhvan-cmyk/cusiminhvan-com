@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma162", "phân biệt lục giới", "sáu giới", "tứ đại", "phất-ca-la-sa-lợi", "pukkusati", "niết bàn", "hán tạng"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
-heroImage: "/images/posts/ma162-hero-v1.webp"
+heroImage: "/images/posts/ma162-hero-v2.webp"
 heroAlt: "Đức Phật và Tôn giả Phất-ca-la-sa-lợi ngồi thiền suốt đêm trong phòng thợ gốm — Kinh Phân Biệt Lục Giới, Trung A-hàm 162"
 source: "SuttaCentral — MA 162 分別六界經 (Taishō T26, tr. 690a–692b) + bản Việt Tuệ Sỹ"
 draft: false

@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma166", "bạt-địa-la-đế", "nhất dạ hiền giả", "bhaddekaratta", "ban-na", "ngũ uẩn", "hiện tại", "vô thường", "song tạng"]
 work: "Madhyamāgama (Trung A-hàm)"
-heroImage: "/images/posts/ma166-hero-v1.webp"
+heroImage: "/images/posts/ma166-hero-v2.webp"
 heroAlt: "Thiên thần Ban-na sắc đẹp chói sáng hiện xuống bên Tôn giả Lô-di-cường-kỳ ngồi kiết già trong thiền thất Vô sự lúc trời gần sáng — Kinh Thích Trung Thiền Thất Tôn, MA166"
 source: "SuttaCentral — MA 166 (釋中禪室尊經, Trung A-hàm 166, phẩm Căn bản phân biệt), Hán Taishō T26 0698c05–0699c26 + bản Việt HT. Thích Tuệ Sỹ"
 draft: false

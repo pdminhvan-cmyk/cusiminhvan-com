@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma98", "niệm xứ", "tứ niệm xứ", "quán thân", "quán thọ", "quán tâm", "quán pháp", "thiền"]
 work: "Trung A-hàm (Madhyamāgama)"
-heroImage: "/images/posts/ma98-hero-v1.webp"
+heroImage: "/images/posts/ma98-hero-v2.webp"
 heroAlt: "Vị Tỳ-kheo ngồi quán niệm trong rừng vắng, bên khung cảnh quán thân bất tịnh — Kinh Niệm Xứ, MA98"
 source: "SuttaCentral — MA 98 (念處經, Trung A-hàm 98), Hán tạng Taishō T26 tr. 582b–584b (Cù-đàm Tăng-già-đề-bà dịch) + bản Việt HT. Tuệ Sỹ"
 draft: false

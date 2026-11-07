@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma217", "kinh bát thành", "bát thành", "a-nan", "hán tạng", "thiền", "tứ vô lượng tâm", "vô sắc", "cửa bất tử"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
-heroImage: "/images/posts/ma217-hero-v1.webp"
+heroImage: "/images/posts/ma217-hero-v2.webp"
 heroAlt: "Cư sĩ Đệ Thập đảnh lễ Tôn giả A-nan bên cao lâu đài quán sông Di hầu — Kinh Bát Thành, Trung A-hàm 217"
 source: "SuttaCentral — MA 217 八城經 (Taishō T26, tr. 802a12–802c26) + bản Việt Tuệ Sỹ"
 draft: false
