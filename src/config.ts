@@ -34,6 +34,7 @@ export const subcategories: Record<string, { slug: string; name: string; desc: s
   'kinh-dien': [
     { slug: 'kinh-trung-bo', name: 'Kinh Trung Bộ', desc: 'Majjhima Nikāya — Trung Bộ Kinh: các bài kinh độ dài trung bình trong tạng Pāḷi.' },
     { slug: 'trung-a-ham', name: 'Trung A-hàm', desc: 'Madhyama Āgama (中阿含) — Trung A-hàm thuộc Hán tạng, tương đương Trung Bộ của tạng Pāḷi.' },
+    { slug: 'tap-a-ham', name: 'Tạp A-hàm', desc: 'Saṃyukta Āgama (雜阿含) — Tạp A-hàm thuộc Hán tạng; một số kinh là bản tương đương Hán cho Kinh Trung Bộ.' },
     { slug: 'kinh-phap-cu', name: 'Kinh Pháp Cú', desc: 'Dhammapada — Kinh Pháp Cú: 423 câu kệ thuộc Tiểu Bộ, tạng Pāḷi; đối chiếu Pháp Cú kinh (法句經) Hán tạng.' },
   ],
   'kien-thuc-bo-tro': [
