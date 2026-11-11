@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), chính [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) — chứ không phải Đức Phật — giảng cho chúng Tỷ-kheo bài kinh về **[chánh tri kiến](/tra-cuu/chanh-kien/)**. Thay vì một định nghĩa, Ngài mở **mười sáu lối vào** (mười sáu *pariyāya*): bắt đầu từ cặp thiện – bất thiện và cội gốc của chúng; rồi bốn loại thức ăn; [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/); và lần lượt từng chi của [mười hai nhân duyên](/tra-cuu/duyen-khoi/) đọc ngược — già chết, sanh, hữu, thủ, ái, thọ, xúc, sáu nhập, danh sắc, thức, hành, vô minh — khép lại ở ba [lậu hoặc](/tra-cuu/lau-hoac/). Mỗi lối đều theo một khuôn bốn bước: tuệ tri **X**, tập khởi của X, đoạn diệt của X, và con đường đưa đến đoạn diệt — tức [Thánh đạo tám ngành](/tra-cuu/bat-chanh-dao/). Theo Chú giải, mười sáu phần ấy giảng Tứ đế đến ba mươi hai lần — không bài kinh nào khác làm vậy.
 
+> 🔗 **Song tạng:** Bản Hán Tạp A-hàm tương đương — [SA344 - Kinh Câu-hi-la (Tạp A-hàm 344)](/blog/sa344-kinh-cau-hi-la/). Bản Hán này là cuộc đối đáp riêng giữa Tôn giả Xá-lợi-phất và Ma-ha Câu-hi-la ở Vương Xá, gom giáo lý chánh kiến lại **năm lối vào** (thay vì mười sáu) và khép bằng lời Xá-lợi-phất quở người hỏi.
+
 ## Bối cảnh
 
 Khác phần lớn các kinh, người thuyết ở đây là [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) (*Sāriputta*), vị được xem là "tướng quân Chánh pháp". Ngài tự đặt vấn đề rồi tự giảng cho các Tỷ-kheo đang ở [Kỳ-đà-lâm](/tra-cuu/ky-vien/). Ngài gọi các vị là *āvuso* — "Chư Hiền / Hiền giả", cách một vị trưởng thượng gọi huynh đệ đồng tu. Các Tỷ-kheo thưa rằng họ sẵn lòng từ xa đến để nghe Ngài giảng nghĩa, rồi Ngài nhận lời.
@@ -286,7 +288,7 @@ Bài giảng không có lời Đức Phật xác chứng ở cuối (vì ngườ
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN9 có bản song song trong **Hán tạng là Trung A-hàm 29** (*Đại Câu-hi-la kinh*, <span class="han">大拘絺羅經</span>) — ở đó cùng chủ đề chánh tri kiến được triển khai qua đối đáp giữa Tôn giả Xá-lợi-phất và Tôn giả [Mahākoṭṭhita](/tra-cuu/a-la-han/) (Đại Câu-hi-la). Bản MA29 **chưa được đăng trên trang này**, nên bài chỉ nêu để tham khảo và **chưa đối chiếu** nguyên văn Hán; khi có bản MA29 sẽ bổ sung mục so sánh chi tiết (người hỏi – người đáp, thứ tự các phần, chi tiết từng danh sách).
+Theo danh mục tương đương của SuttaCentral, MN9 có bản song song trong **Hán tạng là Trung A-hàm 29** (*Đại Câu-hi-la kinh*, <span class="han">大拘絺羅經</span>) — ở đó cùng chủ đề chánh tri kiến được triển khai qua đối đáp giữa Tôn giả Xá-lợi-phất và Tôn giả [Mahākoṭṭhita](/tra-cuu/a-la-han/) (Đại Câu-hi-la). Bản MA29 **chưa được đăng trên trang này**, nên bài chỉ nêu để tham khảo và **chưa đối chiếu** nguyên văn Hán; khi có bản MA29 sẽ bổ sung mục so sánh chi tiết (người hỏi – người đáp, thứ tự các phần, chi tiết từng danh sách). Một bản Hán khác trong **Tạp A-hàm là [SA344 (Kinh Câu-hi-la)](/blog/sa344-kinh-cau-hi-la/)** cũng trình bày chánh kiến theo cùng khuôn "tuệ tri X – tập – diệt – Thánh đạo tám ngành", nhưng rút gọn còn **năm lối** và sắp xếp khác (đặt lậu hoặc ngay sau thức ăn); đã đăng và đối chiếu ở [bài SA344](/blog/sa344-kinh-cau-hi-la/#đối-chiếu-các-tạng).
 
 Trong nội bộ Pāḷi tạng, cách trình bày "tuệ tri X, tập khởi, đoạn diệt, con đường" của MN9 trùng với lối phân tích duyên khởi ở Tương Ưng Nhân Duyên (SN 12); phần lậu hoặc liên hệ gần với [Kinh Tất Cả Các Lậu Hoặc (MN2)](/blog/mn2-kinh-tat-ca-cac-lau-hoac-sabbasava/). Các liên hệ này **chưa đối chiếu** từng câu.
 

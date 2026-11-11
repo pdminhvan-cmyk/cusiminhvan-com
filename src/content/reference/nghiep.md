@@ -3,6 +3,8 @@ term: "Nghiệp (kamma)"
 type: thuat-ngu
 summary: "Hành động có chủ ý (thân–khẩu–ý) và năng lực tạo quả của nó; nền tảng MN135."
 posts:
+  - slug: "sa1249-kinh-chan-bo"
+    title: "SA1249 - Kinh Chăn Bò (Tạp A-hàm 1249, tương đương MN33)"
   - slug: "ma64-kinh-thien-su-thien-su-kinh"
     title: "MA64 - Kinh Thiên Sứ (Trung A-hàm 64)"
   - slug: "ma199-kinh-si-tue-dia-si-tue-dia-kinh"

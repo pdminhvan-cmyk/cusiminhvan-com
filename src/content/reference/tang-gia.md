@@ -3,6 +3,8 @@ term: "Tăng-già (Saṅgha) — Tăng đoàn"
 type: thuat-ngu
 summary: "Đoàn thể đệ tử xuất gia của Đức Phật, ngôi thứ ba trong Tam bảo; bản chất là thanh tịnh và hòa hợp."
 posts:
+  - slug: "sa1249-kinh-chan-bo"
+    title: "SA1249 - Kinh Chăn Bò (Tạp A-hàm 1249, tương đương MN33)"
   - slug: "ma34-kinh-bac-cau-la-bac-cau-la-kinh"
     title: "MA34 - Kinh Bạc-câu-la (Trung A-hàm 34, tương đương MN124)"
   - slug: "ma181-kinh-da-gioi-da-gioi-kinh"

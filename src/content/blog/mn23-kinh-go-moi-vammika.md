@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Nửa đêm, một vị Thiên hiện xuống rừng Andhavana trao cho Tôn giả Kumāra Kassapa một câu đố lạ: gò mối ban đêm phun khói, ban ngày cháy lửa; một Bà-la-môn bảo người có trí cầm gươm đào, lần lượt moi lên **tám vật** — then cửa, con nhái, đường hai ngã, đồ lọc sữa, con rùa, con dao phay, miếng thịt, và sau cùng là con rắn hổ phải để yên mà đảnh lễ. Vị Thiên dặn chỉ [Đức Phật](/tra-cuu/duc-phat/) mới giải nổi. Sáng sau, Kassapa đem **mười lăm câu hỏi** đến thưa Phật. Thế Tôn giải: gò mối là [tấm thân bốn đại](/tra-cuu/tu-dai/), khói là nghĩ ngợi ban đêm, lửa là việc làm ban ngày; Bà-la-môn là Như Lai, người trí là [bậc hữu học](/tra-cuu/sekha/), gươm là trí tuệ, đào là tinh tấn. Bảy vật đầu là bảy thứ phải đoạn trên đường tu — vô minh, phẫn nộ, nghi hoặc, năm triền cái, [năm thủ uẩn](/tra-cuu/ngu-uan/), năm dục, hỷ tham — riêng vật thứ tám là con rắn hổ, tức [bậc đã diệt lậu hoặc](/tra-cuu/lau-hoac/), thì chớ động tới mà hãy tôn kính.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [SA1079 - Kinh Bạt-chẩn (Tạp A-hàm 1079)](/blog/sa1079-kinh-bat-chan/). Cùng một câu đố gò mối, nhưng bản Hán đổi tập tám vật (kê thêm cánh cửa – ngã mạn mà bản Pāḷi không có; con rùa là năm triền cái thay vì năm thủ uẩn) và còn thêm một bài kệ cùng lời sách tấn tu tập độc cư.
+
 ## Bối cảnh
 
 Một thời [Đức Phật](/tra-cuu/duc-phat/) ở [Sāvatthī](/tra-cuu/savatthi/), tại [Jetavana](/tra-cuu/ky-vien/) (Kỳ Viên), khu vườn [ông Anāthapiṇḍika](/tra-cuu/anathapindika/) cúng dường. Lúc ấy, Tôn giả Kumāra Kassapa đang trú ở Andhavana. Theo Chú giải (Papañcasūdanī, tr. 482–483), *Andhavana* nghĩa đen là "rừng người mù": tên gọi có từ chuyện một vị Thánh Bất Lai bị cướp giết ở đó, khiến mắt bọn cướp mù đi; về sau khu rừng phía sau tịnh xá Jetavana thành chỗ ở yên tĩnh cho các thiện nam tử tu tập. Cũng theo Chú giải (tr. 478–479), "Kumāra" (đồng tử) gắn vào tên Kassapa vì Ngài xuất gia từ nhỏ và là con nuôi của vua Pasenadi nước Kosala.
@@ -214,7 +216,7 @@ Một điểm về từ ngữ: "đồ lọc sữa" trong bản Việt dịch ch�
 ## Đối chiếu các tạng
 
 - **Pāḷi:** *Vammikasutta*, Majjhima Nikāya 23 (Mahāsaṅgīti).
-- **Hán tạng:** Theo kho tư liệu đang dùng, Kinh Gò Mối **không có bản Trung A-hàm (MA) tương đương**; các bản đối chiếu khác trong hệ A-hàm chưa đối chiếu ở bài này.
+- **Hán tạng:** Bản [Tạp A-hàm SA1079 - Kinh Bạt-chẩn](/blog/sa1079-kinh-bat-chan/) là bản Hán tương đương (cùng câu đố gò mối và cách giải, nhưng khác tập vật đào được và có thêm bài kệ); **không có bản Trung A-hàm (MA) tương đương**. Các bản khác trong hệ A-hàm chưa đối chiếu ở bài này.
 - **English:** *The Termite Mound* (Bhikkhu Sujato).
 - **Chú giải:** Papañcasūdanī — *Chú Giải Trung Bộ Kinh*, bản Việt, tr. 477–497.
 
@@ -234,4 +236,5 @@ Một điểm về từ ngữ: "đồ lọc sữa" trong bản Việt dịch ch�
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn23/vi/minh_chau](https://suttacentral.net/mn23/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn23/en/sujato](https://suttacentral.net/mn23/en/sujato)
 - Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 477–497: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Bài song tạng Hán tương đương: [SA1079 - Kinh Bạt-chẩn (Tạp A-hàm 1079)](/blog/sa1079-kinh-bat-chan/)
 - Trang kinh: [suttacentral.net/mn23](https://suttacentral.net/mn23)

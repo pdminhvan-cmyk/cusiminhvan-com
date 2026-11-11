@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), vườn ông [Cấp Cô Độc](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) dạy chư Tỷ-kheo bằng một ẩn dụ nhà nông: người chăn bò phải thành thạo **mười một việc** thì đàn bò mới chăn giữ được và hưng thịnh; thiếu mười một việc ấy thì đàn bò lụn bại. Cũng vậy, vị Tỷ-kheo đủ **mười một pháp** thì lớn mạnh, tăng thịnh, thành mãn trong Pháp và Luật; thiếu thì không. Mười một pháp: biết sắc, khéo phân biệt các tướng, trừ trứng con bò chét, băng bó vết thương (hộ trì các căn), xông khói (giảng Pháp), biết chỗ nước lội qua (thưa hỏi bậc đa văn), biết chỗ nước uống (hân hoan nơi Pháp), biết con đường ([Thánh đạo Tám ngành](/tra-cuu/bat-chanh-dao/)), khéo chỗ ăn cỏ (Bốn Niệm xứ), không vắt sữa đến khô kiệt (nhận cúng dường vừa đủ), và tôn kính các bậc trưởng lão bằng thân, khẩu, ý nghiệp đầy [lòng từ](/tra-cuu/tu-bi/). Kinh nêu đủ mười một pháp hai lần — vế thiếu rồi vế đủ — rồi khép lại bằng lời chư Tỷ-kheo hoan hỷ tín thọ.
 
+> 🔗 **Song tạng:** Bản Hán Tạp A-hàm tương đương — [SA1249 - Kinh Chăn Bò (Tạp A-hàm 1249)](/blog/sa1249-kinh-chan-bo/). Khác lớn nhất: bản Hán nêu đủ mười một pháp hai lần nhưng **vế đủ rút gọn** ("như trên"), và **đổi vị trí ẩn dụ** — "con đường" (Tám Chánh đạo) là pháp thứ sáu bên Hán, còn ở bản Pāḷi là pháp thứ tám.
+
 ## Bối cảnh
 
 Kinh này không có câu chuyện dẫn nhập, không có người thứ hai đến hỏi. Đức Phật đang ở [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), tại tinh xá ông [Cấp Cô Độc](/tra-cuu/anathapindika/) (Anāthapiṇḍika), tự Ngài gọi chư Tỷ-kheo lại và mở lời giảng. Tên kinh — *Mahāgopālaka*, "người chăn bò lớn" — lấy từ ẩn dụ xuyên suốt bài: so người tu với người chăn bò. Cùng ẩn dụ người chăn bò có hai bài — một "đại" (bài này, MN33) và một "tiểu" (MN34, Cūḷagopālaka). Theo Chú giải, bản "đại" khai triển đủ cả bốn lớp: người chăn bò vụng, vị Tỷ-kheo vụng, người chăn bò giỏi, vị Tỷ-kheo giỏi (tr. 688).
@@ -227,7 +229,7 @@ Riêng vài vế đủ có thêm chữ đáng chú ý: vế thứ ba nêu rõ b�
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral (tra ngày 24/10/2026), MN33 **không có bản Trung A-hàm (MA) tương đương**, nên không có bài trong kho song tạng MN–MA của trang này và bài không có callout song tạng. Trong tạng Pāḷi, bản song song gần nhất là **AN 11.17 Gopālasutta** ("Kinh Người Chăn Bò", Tăng Chi Bộ — nhóm Mười Một Pháp), nói lại đúng mười một pháp này. Hán tạng có các bản lẻ: Tạp A-hàm <span class="han">牧牛者</span> (SA 1249, "Người chăn bò"), Tăng Nhất A-hàm (EA 49.1), kinh <span class="han">佛說放牛經</span> (T123) và một đoạn trong <span class="han">大智度論</span> (Đại Trí Độ Luận, T1509). Bài này **chưa đối chiếu chi tiết** từng bản trên.
+Theo danh mục tương đương của SuttaCentral (tra ngày 24/10/2026), MN33 **không có bản Trung A-hàm (MA) tương đương**, nhưng có **bản Hán Tạp A-hàm tương đương** là [SA1249 - Kinh Chăn Bò](/blog/sa1249-kinh-chan-bo/) (đã đăng, nối ở callout song tạng đầu bài). Trong tạng Pāḷi, bản song song gần nhất là **AN 11.17 Gopālasutta** ("Kinh Người Chăn Bò", Tăng Chi Bộ — nhóm Mười Một Pháp), nói lại đúng mười một pháp này. Hán tạng còn các bản lẻ: Tăng Nhất A-hàm (EA 49.1), kinh <span class="han">佛說放牛經</span> (T123) và một đoạn trong <span class="han">大智度論</span> (Đại Trí Độ Luận, T1509). Những bản này **chưa đối chiếu chi tiết** ở đây.
 
 Về bản dịch, cần lưu ý một chỗ ở câu khung: bản Việt (HT. Thích Minh Châu) dịch pháp thứ mười của vế thiếu là "**là người vắt sữa cho đến khô kiệt**" (anavasesadohī) và vế đủ là "**không phải là người vắt sữa cho đến khô kiệt**" (sāvasesadohī) — chữ Pāḷi phân biệt rõ *anavasesa* (không chừa gì) với *sāvasesa* (có chừa lại), khớp với nghĩa Chú giải "chừa một hai bầu sữa cho bê con".
 
@@ -247,4 +249,5 @@ Về bản dịch, cần lưu ý một chỗ ở câu khung: bản Việt (HT. T
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn33/vi/minh_chau](https://suttacentral.net/mn33/vi/minh_chau)
 - English — Bhikkhu Sujato, *The Longer Discourse on the Cowherd*: [suttacentral.net/mn33/en/sujato](https://suttacentral.net/mn33/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn33](https://suttacentral.net/mn33) (API parallels, tra ngày 24/10/2026)
+- Bài song tạng Hán tương đương: [SA1249 - Kinh Chăn Bò (Tạp A-hàm 1249)](/blog/sa1249-kinh-chan-bo/)
 - Chú giải: Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [vietheravada.net (chugiaitrungbokinh.pdf)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf), phần MN33 (Mahāgopālakasuttavaṇṇanā), tr. 687–698.
