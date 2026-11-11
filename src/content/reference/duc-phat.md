@@ -3,6 +3,8 @@ term: "Đức Phật (Thế Tôn · Gotama)"
 type: nhan-vat
 summary: "Bậc Chánh Đẳng Giác, người thuyết MN1 tại Ukkaṭṭhā."
 posts:
+  - slug: "sa803-kinh-an-na-ban-na-niem"
+    title: "SA803 - Kinh An-na-ban-na Niệm"
   - slug: "sa1042-kinh-be-la-ma"
     title: "SA1042 - Kinh Bề-la-ma (Tạp A-hàm 1042, tương đương MN41)"
   - slug: "sa1249-kinh-chan-bo"

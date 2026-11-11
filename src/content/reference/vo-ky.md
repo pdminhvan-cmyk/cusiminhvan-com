@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["abyākata", "avyākata", "vô ký", "không tuyên bố", "câu hỏi vô ký", "dasa abyākatavatthūni"]
 summary: "Những vấn đề Đức Phật gác lại, không tuyên bố, vì không đưa đến đoạn khổ — không phải vì Ngài không biết."
 posts:
+  - slug: "sa962-kinh-kien"
+    title: "SA962 - Kinh Kiến"
   - slug: "mn63-tieu-kinh-malunkya-culamalukya"
     title: "MN63 — Tiểu Kinh Māluṅkya"
   - slug: "ma221-kinh-tien-du-tien-du-kinh"

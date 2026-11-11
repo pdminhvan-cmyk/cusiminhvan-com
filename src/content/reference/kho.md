@@ -3,6 +3,8 @@ term: "Khổ (dukkha)"
 type: thuat-ngu
 summary: "Sự bất toại nguyện, khổ đau vốn có trong đời sống do tham ái và bám chấp."
 posts:
+  - slug: "sa962-kinh-kien"
+    title: "SA962 - Kinh Kiến"
   - slug: "ma31-kinh-phan-biet-thanh-de-phan-biet-thanh-de-kinh"
     title: "MA31 - Kinh Phân Biệt Thánh Đế (Trung A-hàm 31, tương đương MN141)"
   - slug: "ma216-kinh-ai-sanh-ai-sanh-kinh"

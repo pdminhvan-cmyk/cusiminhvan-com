@@ -3,6 +3,8 @@ term: "Năm uẩn (sắc, thọ, tưởng, hành, thức)"
 type: thuat-ngu
 summary: "Năm nhóm làm nên con người theo cách phân tích của kinh: sắc, thọ, tưởng, hành, thức — tất cả đều được quán 'không phải của ta, không phải là ta, không phải tự ngã của ta'."
 posts:
+  - slug: "sa962-kinh-kien"
+    title: "SA962 - Kinh Kiến"
   - slug: "sa110-kinh-tat-gia"
     title: "SA110 — Kinh Tát-giá (Tạp A-hàm 110, song tạng MN35)"
   - slug: "ma31-kinh-phan-biet-thanh-de-phan-biet-thanh-de-kinh"

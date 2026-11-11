@@ -3,6 +3,8 @@ term: "Vacchagotta (du sĩ ngoại đạo)"
 type: nhan-vat
 summary: "Du sĩ ngoại đạo (paribbājaka) nhiều lần đến vấn đạo Đức Phật ở Vesālī; về sau xin xuất gia trong Chánh pháp và chứng A-la-hán."
 posts:
+  - slug: "sa962-kinh-kien"
+    title: "SA962 - Kinh Kiến"
   - slug: "mn71-kinh-day-vacchagotta-ve-tam-minh-tevijjavaccha"
     title: "MN71 — Kinh Dạy Vacchagotta về Tam Minh"
 related:

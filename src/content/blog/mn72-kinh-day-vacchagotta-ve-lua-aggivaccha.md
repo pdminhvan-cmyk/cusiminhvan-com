@@ -2,6 +2,7 @@
 title: "MN72 - Kinh Dạy Vacchagotta Về Lửa (Aggivaccha Sutta)"
 description: "Mười câu siêu hình về thế giới và về Như Lai sau khi chết, Đức Phật đều không đáp có hay không — Ngài mượn ngọn lửa tắt để chỉ chỗ ngôn từ không với tới."
 pubDate: 2026-10-25T09:00:00+07:00
+updatedDate: 2026-11-11T10:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bo", "mn72", "vacchagotta", "vo ky", "niet ban", "ngon lua", "tri kien", "nhu lai"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Tại Kỳ-đà-lâm ([Sāvatthī](/tra-cuu/savatthi/)), du sĩ ngoại đạo [Vacchagotta](/tra-cuu/vacchagotta/) đem **mười tri kiến** siêu hình ra hỏi Đức Phật: bốn câu về thế giới (thường/vô thường, hữu biên/vô biên), hai câu về mạng sống và thân thể, bốn câu về [Như Lai](/tra-cuu/nhu-lai/) sau khi chết. Với cả mười, Thế Tôn đều đáp "Ta không có tri kiến ấy", vì ôm giữ chúng là rừng rậm tà kiến, không đưa đến [Niết-bàn](/tra-cuu/niet-ban/). Khi được hỏi bậc giải thoát tái sanh về đâu, Ngài nói bốn cách đặt vấn đề đều "không có áp dụng", rồi mượn ví dụ **ngọn lửa tắt** không thể nói đi về phương nào để chỉ rằng [năm uẩn](/tra-cuu/ngu-uan/) làm nên "Như Lai" đã bị đoạn tận gốc. Vacchagotta ví lời dạy ấy như cây sāla chỉ còn lõi, rồi xin quy y trọn đời.
+
+> 🔗 **Song tạng:** Bản Hán tương đương — [SA962 - Kinh Kiến (Tạp A-hàm)](/blog/sa962-kinh-kien/). Khác lớn nhất: bản Hán đặt buổi gặp ở Vương Xá, nêu đủ **mười bốn câu** hỏi vô ký và nói sở kiến của Như Lai chính là **Bốn Thánh đế**; lại không có đoạn Vacchagotta rối trí lẫn việc xin quy y ở cuối.
 
 ## Bối cảnh
 
@@ -202,7 +205,7 @@ Rồi ông nói lời tán thán quen thuộc — như người dựng lại v�
 
 ## Đối chiếu các tạng
 
-Kho tư liệu đối chiếu của trang hiện **không có bản Hán tương đương** riêng cho bài này (danh mục `parallels_ma` rỗng), nên bài này **chưa đối chiếu** bản gốc các tạng khác; nội dung ở đây trình bày thuần theo tạng Pāḷi. (Các câu hỏi vô ký cũng xuất hiện rải rác trong những bản tạng khác, nhưng số hiệu tương đương cụ thể cho MN72 thì **chưa đối chiếu** được.)
+Bản Hán tương đương của kinh này là [SA962 - Kinh Kiến](/blog/sa962-kinh-kien/) trong [Tạp A-hàm](/blog/category/kinh-dien/) — cùng du sĩ Vacchagotta (Bà-sa), cùng nhóm câu hỏi vô ký và cùng ví dụ ngọn lửa tắt. Hai bản khác nhau vài điểm đáng kể: SA962 đặt buổi gặp ở **Vương Xá** (không phải Xá-vệ), nêu đủ **mười bốn câu** (thay vì mười), nói sở kiến của Như Lai là **Bốn Thánh đế** (thay vì thấy sự sanh–diệt của năm uẩn), và kết bằng việc Bà-sa hoan hỷ ra về mà **không xin quy y**. Xem bảng đối chiếu chi tiết ở [bài SA962](/blog/sa962-kinh-kien/). Các bản tạng khác thì **chưa đối chiếu** từng câu.
 
 Trong chính tạng Pāḷi, bài này nằm trong chùm ba kinh về du sĩ Vacchagotta ([MN71 Tevijjavaccha, MN73 Mahāvaccha](https://suttacentral.net/mn73)) và liên hệ chặt với nhóm *Avyākata-saṁyutta* (Tương Ưng về những điều không được trả lời) — các chỗ này **chưa đối chiếu chi tiết** trong phạm vi bài.
 

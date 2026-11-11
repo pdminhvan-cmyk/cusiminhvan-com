@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Du sĩ ngoại đạo [Vacchagotta](/tra-cuu/vacchagotta/) đến [Trúc Lâm](/tra-cuu/veluvana/) ở [Vương Xá](/tra-cuu/rajagaha/) xin [Đức Phật](/tra-cuu/duc-phat/) giảng **vắn tắt** điều thiện và bất thiện. Phật nêu **ba gốc** (tham–sân–si) rồi **mười nghiệp** ([thập thiện nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/)), và dạy: khi đoạn tận ái thì thành [A-la-hán](/tra-cuu/a-la-han/). Vaccha hỏi dồn **sáu câu** — có đệ tử nào là Tỳ-kheo, Tỳ-kheo-ni, nam/nữ cư sĩ đã chứng quả chưa — Phật đáp "không chỉ năm trăm mà còn nhiều hơn". Nghe vậy ông ví hội chúng như sông Hằng xuôi về [Niết-bàn](/tra-cuu/niet-ban/), quy y Tam Bảo và xin xuất gia, tình nguyện biệt trú **bốn năm**. Nửa tháng sau ông đã chứng trí [bậc hữu học](/tra-cuu/sekha/); Phật dạy tu thêm [chỉ và quán](/tra-cuu/chi-quan/) để mở **sáu thắng trí**. Chẳng bao lâu Vaccha đắc A-la-hán, [tam minh](/tra-cuu/tam-minh/); ông nhắn qua các Tỳ-kheo "con đã hầu hạ Thế Tôn" — lời tuyên bố kín đáo mà Phật xác nhận.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [SA964 - Kinh Xuất Gia (Tạp A-hàm)](/blog/sa964-kinh-xuat-gia/). Khác lớn nhất: bản Hán mở đầu bằng cảnh Phật **im lặng ba lần** và nêu **quả Thánh cụ thể cho cư sĩ hưởng dục** (nam Tư-đà-hàm, nữ Tu-đà-hoàn) thay vì chỉ "đã độ nghi đoạn hoặc"; bản Hán cũng khép bằng Phật **thọ ký bậc nhất** thay cho lời "con đã hầu hạ Thế Tôn".
+
 ## Bối cảnh
 
 Bài kinh mở ra ở [Vương Xá](/tra-cuu/rajagaha/) (*Rājagaha*), trong [Trúc Lâm](/tra-cuu/veluvana/) (*Veḷuvana*) — khu rừng tre nơi nuôi dưỡng sóc. Người đến gặp [Đức Phật](/tra-cuu/duc-phat/) là du sĩ ngoại đạo [Vacchagotta](/tra-cuu/vacchagotta/), một người đã nhiều lần đàm đạo với Ngài. Theo Chú giải (Papañcasūdanī), đây là lần gặp **cuối cùng** của Vaccha: ông vốn giữ *thường kiến*, mà người theo thường kiến thì buông học thuyết rất chậm "tựa như miếng giẻ lau dính dầu mỡ", nên Đức Phật kiên nhẫn tiếp ông hết lần này đến lần khác, biết trước ông sẽ bỏ tà thuyết, xuất gia và chứng sáu thắng trí.
@@ -336,7 +338,7 @@ Cấu trúc bài kinh đi từ **gần tới xa, từ lý tới quả**: trướ
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** Trong kho đối chiếu của site, MN73 **không có** bản Trung A-hàm (MA) tương đương trực tiếp, nên bài này chỉ dựng trên tạng Pāḷi. (Danh sách song hành SuttaCentral cho `mn73` để trống — *chưa đối chiếu* thêm các tạng khác.)
+- **Hán tạng:** MN73 **không có** bản Trung A-hàm (MA) tương đương, nhưng có bản **Tạp A-hàm** song hành — [SA964 - Kinh Xuất Gia](/blog/sa964-kinh-xuat-gia/) (SuttaCentral xếp nhóm "sa-mn"). Hai bản cùng mạch (Vaccha hỏi thiện/bất thiện → loạt câu hỏi "bao nhiêu đệ tử đã đắc đạo" → thí dụ dòng nước → bốn tháng biệt trú → chỉ-quán → chứng A-la-hán), khác ở chỗ bản Hán thêm cảnh Phật im lặng ba lần, nêu quả Thánh cụ thể cho cư sĩ hưởng dục và khép bằng lời thọ ký; các tạng Sanskrit – Tạng khác *chưa đối chiếu*.
 - **Cùng nhân vật (Pāḷi):** Theo Chú giải, hai bài kinh ngay trước — MN71 (*Tevijjavacchagotta*) và MN72 (*Aggivacchagotta*) — cũng được thuyết cho chính du sĩ Vaccha này; ngoài ra là loạt kinh trong *Abyākata-saṁyutta* (Tương Ưng Không Thuyết). Nội dung các bài ấy *chưa đối chiếu* trong phạm vi bài này.
 - **English:** *The Longer Discourse With Vacchagotta* (Bhikkhu Sujato).
 
@@ -354,5 +356,6 @@ Cấu trúc bài kinh đi từ **gần tới xa, từ lý tới quả**: trướ
 - Pāḷi: [suttacentral.net/mn73/pli/ms](https://suttacentral.net/mn73/pli/ms)
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn73/vi/minh_chau](https://suttacentral.net/mn73/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn73/en/sujato](https://suttacentral.net/mn73/en/sujato)
+- Bài song tạng Hán tương đương: [SA964 - Kinh Xuất Gia (Tạp A-hàm)](/blog/sa964-kinh-xuat-gia/)
 - Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Trang kinh: [suttacentral.net/mn73](https://suttacentral.net/mn73)

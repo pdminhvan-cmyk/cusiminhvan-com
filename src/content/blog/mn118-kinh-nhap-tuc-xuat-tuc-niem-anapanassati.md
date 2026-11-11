@@ -2,6 +2,7 @@
 title: "MN118 - Kinh Nhập Tức Xuất Tức Niệm (Ānāpānassati Sutta)"
 description: "Đêm trăng tròn lễ Komudī, Đức Phật dạy một pháp gọn trong hơi thở: niệm hơi thở vô ra làm viên mãn bốn niệm xứ, bảy giác chi, rồi đến minh và giải thoát."
 pubDate: 2026-10-26T13:40:00+07:00
+updatedDate: 2026-11-11T10:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn118", "ānāpānassati", "niệm hơi thở", "bốn niệm xứ", "bảy giác chi", "thiền"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Vào đêm trăng tròn lễ Komudī ở [Sāvatthi](/tra-cuu/savatthi/), trước một hội chúng Tỷ-kheo "không có lời thừa, an trú trong lõi cây thanh tịnh", Đức Phật tán thán hội chúng rồi dạy pháp [niệm hơi thở](/tra-cuu/niem-hoi-tho/). Ngài nêu một lược đồ **bốn tầng**: nhập tức xuất tức niệm tu tập sung mãn làm viên mãn [**bốn niệm xứ**](/tra-cuu/tu-niem-xu/), bốn niệm xứ làm viên mãn [**bảy giác chi**](/tra-cuu/that-giac-chi/), bảy giác chi làm viên mãn **minh và giải thoát**. Phần hành trì gồm **mười sáu bước** chia **bốn nhóm** (thân, thọ, tâm, pháp). Kinh chỉ rõ mười sáu bước ấy ứng vào bốn niệm xứ ra sao, rồi bốn niệm xứ khởi lên bảy giác chi theo một chuỗi (niệm → trạch pháp → tinh tấn → hỷ → khinh an → định → xả), và sau cùng bảy giác chi "liên hệ viễn ly, ly tham, đoạn diệt, hướng xả ly" đưa đến giải thoát.
+
+> 🔗 **Song tạng:** Bản Hán tương đương — [SA803 - Kinh An-na-ban-na Niệm (Tạp A-hàm 803)](/blog/sa803-kinh-an-na-ban-na-niem/). Khác lớn nhất: SA803 là **bản ngắn**, chỉ dạy mười sáu bước niệm hơi thở (sau khi đoạn năm triền cái), không có hội chúng đêm trăng tròn Tự tứ (Komudī) lẫn phần mười sáu bước làm viên mãn bốn niệm xứ và bảy giác chi như bài này.
 
 ## Bối cảnh
 
@@ -340,7 +343,7 @@ Cuối cùng, công thức "liên hệ viễn ly, ly tham, đoạn diệt, hư�
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** Kho tư liệu của bài này **không có bản Trung A-hàm (MA) tương đương** để đối chiếu trực tiếp, nên bài không mở callout song tạng. Pháp niệm hơi thở trong Hán tạng chủ yếu nằm ở Tạp A-hàm (An-na-ban-na niệm tương ưng) — **chưa đối chiếu** cụ thể ở đây.
+- **Hán tạng:** Bản Tạp A-hàm tương đương — [SA803 - Kinh An-na-ban-na Niệm](/blog/sa803-kinh-an-na-ban-na-niem/), thuộc nhóm An-na-ban-na niệm tương ưng (Hán Taishō T2 no.99). SA803 chép đúng **mười sáu bước** niệm hơi thở (sau phần đoạn năm triền cái) nhưng là **bản ngắn**: không có hội chúng đêm Tự tứ lẫn phần khai triển bốn niệm xứ – bảy giác chi của bài này. Theo danh mục SuttaCentral, đây là tương đương (type "full") ở phần mười sáu bước (*mn118:16.1* trở đi).
 - **Pāḷi (cùng công thức):** Mười sáu bước và lược đồ này còn xuất hiện ở [MN62 — Đại Kinh Giáo Giới La-hầu-la](/blog/mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada/) (phần niệm hơi thở) và được khai triển rộng trong Tương Ưng Niệm Hơi Thở (SN 54, Ānāpānasaṁyutta) — **chưa đối chiếu** từng bài.
 - **English:** *Mindfulness of Breathing* (Bhikkhu Sujato).
 
@@ -361,4 +364,5 @@ Cuối cùng, công thức "liên hệ viễn ly, ly tham, đoạn diệt, hư�
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn118/vi/minh_chau](https://suttacentral.net/mn118/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn118/en/sujato](https://suttacentral.net/mn118/en/sujato)
 - Chú giải (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); bản Chú Giải Kinh Niệm Hơi Thở (Thái–Việt): [sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/)
+- Bài song tạng Hán tương đương: [SA803 - Kinh An-na-ban-na Niệm (Tạp A-hàm 803)](/blog/sa803-kinh-an-na-ban-na-niem/)
 - Trang kinh: [suttacentral.net/mn118](https://suttacentral.net/mn118)

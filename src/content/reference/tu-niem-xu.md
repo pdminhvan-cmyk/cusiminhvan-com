@@ -3,6 +3,8 @@ term: "Bốn niệm xứ (cattāro satipaṭṭhānā)"
 type: thuat-ngu
 summary: "Bốn chỗ an trú chánh niệm — thân, thọ, tâm, pháp; nền tảng của thiền quán. Trong MN118, mười sáu bước niệm hơi thở được trình bày là làm viên mãn bốn niệm xứ."
 posts:
+  - slug: "sa803-kinh-an-na-ban-na-niem"
+    title: "SA803 - Kinh An-na-ban-na Niệm"
   - slug: "sa1249-kinh-chan-bo"
     title: "SA1249 - Kinh Chăn Bò (Tạp A-hàm 1249, tương đương MN33)"
   - slug: "ma196-kinh-chau-na-chu-na-kinh"

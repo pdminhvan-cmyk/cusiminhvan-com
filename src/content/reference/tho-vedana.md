@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["thọ", "cảm thọ", "vedanā", "lạc thọ", "khổ thọ", "bất khổ bất lạc thọ"]
 summary: "Cảm giác dễ chịu, khó chịu hay trung tính khởi lên khi căn gặp cảnh; Thế Tôn phân tích thọ theo nhiều cách: 2, 3, 5, 6, 18, 36, 108."
 posts:
+  - slug: "sa803-kinh-an-na-ban-na-niem"
+    title: "SA803 - Kinh An-na-ban-na Niệm"
   - slug: "ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh"
     title: "MA162 - Kinh Phân Biệt Lục Giới (Trung A-hàm 162)"
   - slug: "ma195-kinh-a-thap-boi-a-thap-boi-kinh"

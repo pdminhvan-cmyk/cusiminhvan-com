@@ -3,6 +3,8 @@ term: "Niệm hơi thở (ānāpānassati)"
 type: thuat-ngu
 summary: "Pháp tu chánh niệm trên hơi thở vô, hơi thở ra; trong MN62 được trình bày thành mười sáu bước, 'tu tập, làm cho sung mãn thì được quả lớn, lợi ích lớn'."
 posts:
+  - slug: "sa803-kinh-an-na-ban-na-niem"
+    title: "SA803 - Kinh An-na-ban-na Niệm"
   - slug: "ma81-kinh-niem-than-niem-than-kinh"
     title: "MA81 - Kinh Niệm Thân"
   - slug: "mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada"

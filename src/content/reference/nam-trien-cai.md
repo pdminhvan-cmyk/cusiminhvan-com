@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["năm triền cái", "ngũ cái", "nīvaraṇa", "triền cái", "五蓋"]
 summary: "Năm pháp ngăn che tâm, cản trở định và tuệ: tham dục, sân hận, hôn trầm thụy miên, trạo cử hối tiếc, nghi ngờ."
 posts:
+  - slug: "sa803-kinh-an-na-ban-na-niem"
+    title: "SA803 - Kinh An-na-ban-na Niệm"
   - slug: "ma144-kinh-toan-so-muc-kien-lien-toan-so-muc-kien-lien-kinh"
     title: "MA144 - Kinh Toán Số Mục-kiền-liên"
   - slug: "ma182-kinh-ma-ap-ma-ap-kinh"
