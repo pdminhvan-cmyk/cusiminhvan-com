@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), Tôn giả [Puṇṇa (Phú-lâu-na)](/tra-cuu/punna-sunaparanta/) xin [Đức Phật](/tra-cuu/duc-phat/) một lời giáo giới vắn tắt để về sống độc cư. Thế Tôn dạy gọn qua [sáu căn](/tra-cuu/sau-xuc-xu/): với sắc, thanh, hương, vị, xúc, pháp khả ái — nếu hoan hỷ chấp thủ thì *dục hỷ* sinh, mà dục hỷ sinh thì [khổ](/tra-cuu/kho/) sinh; nếu không hoan hỷ chấp thủ thì dục hỷ diệt, khổ diệt. Khi Puṇṇa thưa sẽ về xứ Sunāparanta hung bạo, Thế Tôn hỏi dồn **sáu vòng** mức hại tăng dần — mắng nhiếc, đánh tay, ném đất, vụt gậy, chém dao, đến đoạt mạng — và vòng nào Puṇṇa cũng đáp bằng tâm an nhiên (Chú giải gọi là *bảy tiếng rống sư tử*). Về Sunāparanta, chỉ trong một mùa an cư ngài nhiếp độ khoảng **năm trăm nam** và **năm trăm nữ cư sĩ**, chứng [Tam minh](/tra-cuu/tam-minh/), rồi [nhập Niết-bàn](/tra-cuu/niet-ban/). Khi chư Tỷ-kheo hỏi về sanh thú, Thế Tôn xác nhận Puṇṇa là bậc Hiền trí đã hành đúng pháp và đã viên tịch.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [SA311 - Kinh Phú-lan-na (Tạp A-hàm 311)](/blog/sa311-kinh-phu-lan-na/). Bản Hán gộp chỉ **bốn nấc** thử tâm (gộp "tay – đá" và "dao – gậy") và đóng khung lời dạy bằng "nhiễm sáu căn thì *xa Niết-bàn*"; bản Pāḷi này tách **sáu nấc** và đóng khung bằng "dục hỷ sinh thì *khổ sinh*", lại thêm đoạn chư Tỷ-kheo hỏi sanh thú mà bản Hán không có.
+
 ## Bối cảnh
 
 Kinh mở đầu rất ngắn, không có câu chuyện dẫn nhập trong chánh văn: Tôn giả Puṇṇa — "Phú-lâu-na", người xứ Sunāparanta (không phải [Puṇṇa Mantāniputta](/tra-cuu/puna-mantaniputta/) trong MN24, cũng không phải Puṇṇa Koliyaputta tu hạnh con bò trong MN57) — vào buổi chiều rời chỗ thiền tịnh, đến đảnh lễ Thế Tôn đang trú tại tịnh xá ông [Cấp Cô Độc](/tra-cuu/anathapindika/) ở rừng Kỳ-đà. Ngài thưa ngay lời thỉnh cầu.
@@ -194,7 +196,7 @@ Một số đông Tỷ-kheo đến hỏi Thế Tôn về sanh thú và đời sa
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN145 có các bản song song sau: trong tạng Pāḷi là **[SN 35.88](https://suttacentral.net/sn35.88) (Puṇṇasutta, Tương Ưng Bộ)** — gần như cùng lời dạy sáu căn và cùng câu chuyện Sunāparanta; trong Hán tạng là **SA 311** (Tạp A-hàm 311, <span class="han">富樓那</span>, T 99.311) và bản dịch lẻ **T 108** (<span class="han">佛說滿願子</span>); ngoài ra còn bản Sanskrit *Pūrṇāvadāna* (Divyāvadāna), bản Tạng *Vinaya-vastu* (Mūlasarvāstivāda) và *Dược Sự* (T 1448). **Không có** bản Trung A-hàm (Madhyama Āgama) tương đương, nên bài này không có mục song tạng Pāḷi–Hán như các bài MN có cặp MA. Các bản nêu trên **chưa đối chiếu** chi tiết trong bài; ở đây chỉ liệt kê theo danh mục.
+Theo danh mục tương đương của SuttaCentral, MN145 có các bản song song sau: trong tạng Pāḷi là **[SN 35.88](https://suttacentral.net/sn35.88) (Puṇṇasutta, Tương Ưng Bộ)** — gần như cùng lời dạy sáu căn và cùng câu chuyện Sunāparanta; trong Hán tạng là **SA 311** (Tạp A-hàm 311, <span class="han">富樓那</span>, T 99.311) và bản dịch lẻ **T 108** (<span class="han">佛說滿願子</span>); ngoài ra còn bản Sanskrit *Pūrṇāvadāna* (Divyāvadāna), bản Tạng *Vinaya-vastu* (Mūlasarvāstivāda) và *Dược Sự* (T 1448). Nay bản **[SA 311](/blog/sa311-kinh-phu-lan-na/)** (Tạp A-hàm) đã có bài riêng trên trang — bảng đối chiếu Pāḷi–Hán chi tiết (4 nấc so với 6 nấc, "xa/gần Niết-bàn" so với "khổ sinh/diệt", số người được độ) xem ở bài ấy; lưu ý SA311 thuộc **Tạp A-hàm**, không phải Trung A-hàm (Madhyama Āgama), nên MN145 không có cặp MA. Các bản còn lại **chưa đối chiếu** chi tiết trong bài; ở đây chỉ liệt kê theo danh mục.
 
 ## Tra cứu trong bài
 
@@ -214,4 +216,5 @@ Theo danh mục tương đương của SuttaCentral, MN145 có các bản song s
 - English — Bhikkhu Sujato, *Advice to Puṇṇa*: [suttacentral.net/mn145/en/sujato](https://suttacentral.net/mn145/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn145](https://suttacentral.net/mn145) (API parallels, tra ngày 28/10/2026)
 - Bản Pāḷi tương đương trong Tương Ưng Bộ — SN 35.88: [suttacentral.net/sn35.88](https://suttacentral.net/sn35.88)
+- Bản Hán song tạng — SA 311 (Tạp A-hàm): [SA311 - Kinh Phú-lan-na](/blog/sa311-kinh-phu-lan-na/)
 - Chú Giải Trung Bộ Kinh (*Papañcasūdanī*, Puṇṇovādasuttavaṇṇanā), bản Việt: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt có đoạn giai thoại nhân duyên: [sudhamma.net — Kinh số 145](https://sudhamma.net/chu-giai-thai-viet/kinh-so-145-giai-thich-kinh-giao-gioi-pu%e1%b9%87%e1%b9%87a.html) (bản web không đánh số trang; phần giai thoại nhân duyên nêu trong bài chỉ để tham khảo, chưa đối chiếu theo trang).
