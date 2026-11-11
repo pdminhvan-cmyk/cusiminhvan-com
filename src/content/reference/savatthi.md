@@ -3,6 +3,8 @@ term: "Sāvatthī (Xá-vệ)"
 type: dia-danh
 summary: "Kinh đô nước Kosala; nơi có Kỳ Viên tịnh xá, bối cảnh nhiều bài kinh."
 posts:
+  - slug: "sa276-kinh-nan-da-thuyet-phap"
+    title: "SA276 - Kinh Nan-đà Thuyết Pháp (Tạp A-hàm 276, tương đương MN146)"
   - slug: "sa548-kinh-ma-thau-la"
     title: "SA548 - Kinh Ma-thâu-la"
   - slug: "sa803-kinh-an-na-ban-na-niem"

@@ -3,6 +3,8 @@ term: "Bảy giác chi (satta bojjhaṅgā)"
 type: thuat-ngu
 summary: "Bảy yếu tố đưa đến giác ngộ — niệm, trạch pháp, tinh tấn, hỷ, khinh an, định, xả. Trong MN118, bốn niệm xứ tu tập sung mãn làm viên mãn bảy giác chi, khởi lên theo một chuỗi nhân quả."
 posts:
+  - slug: "sa276-kinh-nan-da-thuyet-phap"
+    title: "SA276 - Kinh Nan-đà Thuyết Pháp (Tạp A-hàm 276, tương đương MN146)"
   - slug: "sa803-kinh-an-na-ban-na-niem"
     title: "SA803 - Kinh An-na-ban-na Niệm"
   - slug: "ma196-kinh-chau-na-chu-na-kinh"

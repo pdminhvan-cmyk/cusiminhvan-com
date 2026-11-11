@@ -3,6 +3,8 @@ term: "Nandaka (Tôn giả Nandaka)"
 type: nhan-vat
 summary: "Vị trưởng lão Tỷ-kheo được Đức Phật đích thân chỉ định giáo giới chúng Tỷ-kheo-ni trong MN146; nổi tiếng với bài giảng bằng cách đặt câu hỏi khiến cả năm trăm vị ni ít nhất chứng Dự lưu."
 posts:
+  - slug: "sa276-kinh-nan-da-thuyet-phap"
+    title: "SA276 - Kinh Nan-đà Thuyết Pháp (Tạp A-hàm 276, tương đương MN146)"
   - slug: "mn146-kinh-giao-gioi-nandaka-nandakovada"
     title: "MN146 — Kinh Giáo Giới Nandaka"
 related:

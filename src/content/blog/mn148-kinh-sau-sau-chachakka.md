@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana) tại tinh xá ông [Cấp Cô Độc](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) dạy một bài "Phạm hạnh viên mãn" gọi là *cha chakkāni* — **sáu nhóm sáu**: sáu nội xứ, sáu ngoại xứ, sáu [thức](/tra-cuu/sau-xuc-xu/), sáu xúc, sáu [thọ](/tra-cuu/tho-vedana/), sáu ái. Cộng lại là **ba mươi sáu pháp**. Ngài lần lượt chứng minh từng pháp đều [vô ngã](/tra-cuu/vo-nga/) — vì cái gì có sanh có diệt thì không thể là [tự ngã](/tra-cuu/than-nga/); rồi chỉ **con đường tập khởi** và **con đường đoạn diệt** của [thân kiến](/tra-cuu/than-kien/). Cuối cùng, Ngài phân tích ba [tùy miên](/tra-cuu/tuy-mien/): lạc thọ nuôi tham, khổ thọ nuôi sân, bất khổ bất lạc thọ nuôi vô minh — và khẳng định chỉ khi đoạn tận chúng mới chấm dứt khổ ngay hiện tại. Nghe xong, sáu mươi Tỷ-kheo được giải thoát khỏi các [lậu hoặc](/tra-cuu/lau-hoac/).
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [SA304 - Kinh Lục Lục (Tạp A-hàm 304)](/blog/sa304-kinh-luc-luc/). Khác lớn nhất: bản Hán **cô đọng** hơn — dừng ở kết luận vô ngã và "chánh hướng Niết-bàn", **không** khai triển hai con đường thân kiến, ba tùy miên (tham – sân – vô minh) và đoạn sáu mươi Tỷ-kheo đắc quả của bài Pāḷi này.
+
 ## Bối cảnh
 
 Kinh mở đầu rất gọn, không có người hỏi, không có câu chuyện dẫn nhập: [Đức Phật](/tra-cuu/duc-phat/) đang ở [Sāvatthī](/tra-cuu/savatthi/) trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/), gọi chúng Tỷ-kheo và tự mình nêu đề tài. Ngài hứa giảng một pháp "sơ thiện, trung thiện, hậu thiện", một [Phạm hạnh](/tra-cuu/a-la-han/) hoàn toàn viên mãn thanh tịnh, tên gọi là *cha chakkāni* — "sáu sáu" (sáu nhóm, mỗi nhóm sáu pháp). Theo Chú giải, các bài kinh lớn thường được Thế Tôn tán thán bằng bảy hay chín lời; riêng bài này Ngài tán thán bằng chín lời (theo Chú giải).
@@ -268,7 +270,7 @@ Bài kinh khép lại với một chi tiết hiếm thấy: ngay trong khi pháp
 
 ## Đối chiếu các tạng
 
-Theo SuttaCentral, MN148 có bản tương đương trong Hán tạng thuộc **Tạp A-hàm** (*Saṃyukta-āgama*, kinh "Sáu Sáu"). Bản Hán này **chưa có trong kho đối chiếu** của trang (kho hiện chỉ gồm Trung A-hàm), nên bài này **chưa đối chiếu** trực tiếp câu chữ với Hán tạng; vì vậy cũng chưa có bài song tạng tương ứng để liên kết. Trong khung giáo lý Nikāya, nội dung "sáu sáu" trùng khớp với các kinh về sáu xứ trong [Tương Ưng Bộ](/tra-cuu/sau-xuc-xu/) (Saḷāyatanasaṁyutta) — phần này cũng **chưa đối chiếu** từng đoạn.
+Theo SuttaCentral, MN148 có bản tương đương trong Hán tạng thuộc **Tạp A-hàm** — [SA304 - Kinh Lục Lục](/blog/sa304-kinh-luc-luc/) (*Saṃyukta-āgama*, kinh "Sáu Sáu", <span class="han">六六法</span>). Bản Hán này **cô đọng** hơn bản Pāḷi: nó dựng đủ sáu nhóm sáu và chốt tính vô ngã (qua lập luận "cái gì sanh diệt thì chẳng phải tự ngã", nhấn vào thọ), rồi dừng — **không** có phần hai con đường tập khởi / đoạn diệt thân kiến, ba tùy miên và đoạn sáu mươi Tỷ-kheo đắc quả của MN148. Chi tiết đối chiếu từng điểm xem [bài SA304](/blog/sa304-kinh-luc-luc/#đối-chiếu-các-tạng). Trong khung giáo lý Nikāya, nội dung "sáu sáu" cũng trùng với các kinh về sáu xứ trong [Tương Ưng Bộ](/tra-cuu/sau-xuc-xu/) (Saḷāyatanasaṁyutta) — phần này **chưa đối chiếu** từng đoạn.
 
 ## Tra cứu trong bài
 
@@ -284,4 +286,5 @@ Theo SuttaCentral, MN148 có bản tương đương trong Hán tạng thuộc **
 - Nguyên văn Pāḷi: [MN 148 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn148/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn148/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn148/en/sujato)
+- Bài song tạng Hán tương đương: [SA304 - Kinh Lục Lục (Tạp A-hàm 304)](/blog/sa304-kinh-luc-luc/)
 - Chú giải Trung Bộ (Papañcasūdanī): bản Việt [Chú giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); phần MN148 tham khảo bản Thái–Việt [Giải thích Kinh Chachakka (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-148-giai-thich-kinh-chachakka.html)

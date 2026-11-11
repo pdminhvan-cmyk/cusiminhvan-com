@@ -3,6 +3,8 @@ term: "Mahāpajāpatī Gotamī (Ma-ha Ba-xà-ba-đề Cù-đàm-di)"
 type: nhan-vat
 summary: "Dì ruột và mẹ nuôi của Đức Phật, người cho Ngài bú sau khi mẹ ruột mất; trong MN142 bà dâng cặp y tự dệt và được Phật bảo dâng Tăng."
 posts:
+  - slug: "sa276-kinh-nan-da-thuyet-phap"
+    title: "SA276 - Kinh Nan-đà Thuyết Pháp (Tạp A-hàm 276, tương đương MN146)"
   - slug: "ma180-kinh-cu-dam-di-cu-dam-di-kinh"
     title: "MA180 — Kinh Cù-đàm-di"
   - slug: "mn142-kinh-phan-biet-cung-duong-dakkhinavibhanga"

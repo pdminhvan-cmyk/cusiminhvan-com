@@ -3,6 +3,8 @@ term: "Vô ngã (anattā)"
 type: thuat-ngu
 summary: "Không có một cái \"tôi\" thường hằng, độc lập. Mọi thứ do duyên hợp mà thành."
 posts:
+  - slug: "sa276-kinh-nan-da-thuyet-phap"
+    title: "SA276 - Kinh Nan-đà Thuyết Pháp (Tạp A-hàm 276, tương đương MN146)"
   - slug: "sa58-kinh-am-can"
     title: "SA58 - Kinh Ấm Căn (Tạp A-hàm 58, tương đương MN109)"
   - slug: "sa110-kinh-tat-gia"

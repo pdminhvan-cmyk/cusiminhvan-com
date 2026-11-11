@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), tinh xá ông [Cấp Cô Độc](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) giảng "Đại Kinh Sáu Xứ" cho các Tỷ-kheo. Ngài mổ xẻ từng [xứ](/tra-cuu/sau-xuc-xu/) trong sáu xứ — mắt, tai, mũi, lưỡi, thân, ý — thành năm thành phần: căn, cảnh (đối tượng), thức, xúc, và [cảm thọ](/tra-cuu/tho-vedana/) do xúc sinh. Với mỗi xứ, Ngài nêu **hai chiều**: nếu *không* thấy biết như thật thì sinh ái trước, [năm thủ uẩn](/tra-cuu/ngu-uan/) chất chồng, ái tăng trưởng, thân–tâm khổ; nếu *thấy biết* như thật thì không ái trước, năm thủ uẩn tàn diệt, ái đoạn tận, thân–tâm lạc. Khi thấy biết như vậy, [Thánh đạo Tám ngành](/tra-cuu/bat-chanh-dao/) tự đi đến viên mãn, kéo theo cả bảy nhóm — **ba mươi bảy phẩm trợ đạo** — và [Chỉ với Quán](/tra-cuu/chi-quan/) chuyển vận song hành. Cuối cùng Phật chốt **bốn phận sự của thượng trí**: liễu tri năm thủ uẩn, đoạn tận vô minh và hữu ái, tu tập Chỉ–Quán, chứng ngộ minh và giải thoát.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [SA305 - Kinh Lục Nhập Xứ (Tạp A-hàm 305)](/blog/sa305-kinh-luc-nhap-xu/). Khác lớn nhất: ở "bốn phận sự", bản Hán nói pháp cần liễu tri là **danh sắc** (<span class="han">名色</span>), còn bản Pāḷi (bài này) nói là **năm thủ uẩn**.
+
 ## Bối cảnh
 
 Đây là một bài kinh thuần giáo lý: không có người đến hỏi, không có câu chuyện dẫn nhập, không có nhân vật thứ hai. [Đức Phật](/tra-cuu/duc-phat/) tự mình xướng đề rồi giảng liền một mạch cho chúng Tỷ-kheo. Tên kinh — *Mahāsaḷāyatanika* — được dòng kết kinh đánh dấu là bài "thứ bảy" trong nhóm (*niṭṭhitaṁ sattamaṁ*). Theo [Chú giải](/tra-cuu/sau-xuc-xu/) (Papañcasūdanī), "Đại Kinh Sáu Xứ" nghĩa là "pháp môn làm sáng tỏ cả sáu xứ quan trọng" — chữ *mahā* ("đại") ở đây gắn với chính sáu xứ "lớn", chứ bài không có một "tiểu kinh" sóng đôi cùng tên.
@@ -210,7 +212,7 @@ Bài kinh khép lại gọn như lúc mở: không có người quy y, không l�
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral (tra ngày 28/10/2026), MN149 có bản song song đầy đủ trong Hán tạng là **Tạp A-hàm SĀ 305** (bản Việt Tuệ Sỹ – Thích Đức Thắng), chứ **không** có bản tương đương trong Trung A-hàm (MA). Vì site hiện chỉ dựng kho song tạng MN–MA, nên bài này **chưa đối chiếu** chi tiết với bản Hán; phần trích và phân tích ở trên hoàn toàn dựa trên bản Pāḷi (Mahāsaṅgīti) và bản Việt của HT. Thích Minh Châu.
+Theo danh mục tương đương của SuttaCentral (tra ngày 28/10/2026), MN149 có bản song song đầy đủ trong Hán tạng là **Tạp A-hàm SĀ 305** (bản Việt Tuệ Sỹ – Thích Đức Thắng), chứ **không** có bản tương đương trong Trung A-hàm (MA). Bản Hán ấy nay đã được dựng thành bài riêng — xem [SA305 - Kinh Lục Nhập Xứ](/blog/sa305-kinh-luc-nhap-xu/); điểm khác đáng chú ý nhất là ở "bốn phận sự": bản Hán nói pháp cần liễu tri là **danh sắc** (<span class="han">名色</span>), trong khi bản Pāḷi (bài này) nói là **năm thủ uẩn** — hai cách gọi cùng chỉ toàn bộ thân–tâm cần hiểu trọn. Phần trích và phân tích ở trên dựa trên bản Pāḷi (Mahāsaṅgīti) và bản Việt của HT. Thích Minh Châu.
 
 Một điểm đáng lưu ý khi đọc bản Việt: đoạn kết của nửa "thấy biết" (bản Việt gộp vào một đoạn dài, câu SC 16) được Hòa thượng dịch rút gọn bằng dấu "…", trong khi bản Pāḷi spell đủ từng phần (§19–§26). Người đọc muốn thấy đầy đủ chuỗi "ái diệt → Tám ngành → ba mươi bảy phẩm → Chỉ–Quán → bốn phận sự" cho cả sáu xứ nên đọc thẳng bản Pāḷi các đoạn này.
 
@@ -230,6 +232,7 @@ Một điểm đáng lưu ý khi đọc bản Việt: đoạn kết của nửa 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/mn149/pli/ms](https://suttacentral.net/mn149/pli/ms)
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn149/vi/minh_chau](https://suttacentral.net/mn149/vi/minh_chau)
 - English — Bhikkhu Sujato, *The Great Discourse on What Relates to the Six Sense Fields*: [suttacentral.net/mn149/en/sujato](https://suttacentral.net/mn149/en/sujato)
+- Bài song tạng Hán tương đương: [SA305 - Kinh Lục Nhập Xứ (Tạp A-hàm 305)](/blog/sa305-kinh-luc-nhap-xu/)
 - Danh mục kinh tương đương: [suttacentral.net/mn149](https://suttacentral.net/mn149) (API parallels, tra ngày 28/10/2026)
 - Chú giải — Papañcasūdanī (*Mahāsaḷāyatanikasuttavaṇṇanā*), bản Thái–Việt: [sudhamma.net — Giải thích Đại Kinh Sáu Xứ](https://sudhamma.net/chu-giai-thai-viet/kinh-so-149-giai-thich-dai-kinh-sau-xu.html) (bản web không ghi số trang)
 - Chú Giải Trung Bộ Kinh, bản Việt (tham khảo): [vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — kho Chú giải bản Việt đầy đủ của site mới có MN1–50; phần Chú giải MN149 trong bài dẫn theo bản Thái–Việt ở trên

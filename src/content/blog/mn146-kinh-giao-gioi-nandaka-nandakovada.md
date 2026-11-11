@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/), [Mahāpajāpatī Gotamī](/tra-cuu/mahapajapati-gotami/) cùng khoảng năm trăm Tỷ-kheo-ni xin [Đức Phật](/tra-cuu/duc-phat/) cho được giáo giới. Thế Tôn giao việc cho Tôn giả [Nandaka](/tra-cuu/nandaka/) — người không muốn nhận phiên. Nandaka dạy bằng cách **đặt câu hỏi**: dẫn các ni tự thấy sáu nội xứ, sáu ngoại xứ và sáu thức thân — **mười tám pháp** — đều [vô thường](/tra-cuu/vo-thuong/), khổ, [vô ngã](/tra-cuu/vo-nga/); rồi ba ví dụ (ngọn đèn dầu, cây to có lõi, người đồ tể lột da bò) và [bảy giác chi](/tra-cuu/that-giac-chi/). Giảng xong lần một, Thế Tôn ví các ni như trăng ngày mười bốn — chưa tròn. Qua lần giảng thứ hai hôm sau, như trăng rằm: cả năm trăm vị, cho đến người cuối cùng, ít nhất cũng chứng [Dự lưu](/tra-cuu/du-luu/).
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [SA276 - Kinh Nan-đà Thuyết Pháp (Tạp A-hàm 276)](/blog/sa276-kinh-nan-da-thuyet-phap/). Khác lớn nhất: bản Hán ghi đủ **khung tự sự** (Phật già yếu → giao Thượng tọa → Nan-đà thoái thác → Phật đích danh) và phân tích tới **tám nhóm pháp** (thêm xúc–thọ–tưởng–tư–ái), trong khi bản Pāḷi này gọn ở **mười tám pháp** (căn–trần–thức); bản Hán kết bằng Phật **thọ ký quả thứ nhất**, còn bản Pāḷi nói “vị cuối cùng chứng Dự lưu”.
+
 ## Bối cảnh
 
 Kinh mở ra bằng một lời thỉnh cầu hiếm thấy: chính [Mahāpajāpatī Gotamī](/tra-cuu/mahapajapati-gotami/) — dì mẫu của Đức Phật, người đứng đầu Ni đoàn — dẫn khoảng năm trăm Tỷ-kheo-ni đến xin được giáo giới. Lời xin lặp ba nhịp: *giáo giới*, *giảng dạy*, *thuyết pháp*.
@@ -259,5 +261,7 @@ Lưu ý: bản Hán tương đương ở đây thuộc **Tạp A-hàm**, không 
 - Pāḷi (Mahāsaṅgīti): [MN 146 — SuttaCentral](https://suttacentral.net/mn146/pli/ms)
 - Bản Việt — HT. Thích Minh Châu (Bình Anson hiệu đính): [SuttaCentral — mn146/vi/minh_chau](https://suttacentral.net/mn146/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato, *Advice from Nandaka*: [SuttaCentral — mn146/en/sujato](https://suttacentral.net/mn146/en/sujato)
+- Bài song tạng Hán tương đương: [SA276 - Kinh Nan-đà Thuyết Pháp (Tạp A-hàm 276)](/blog/sa276-kinh-nan-da-thuyet-phap/)
 - Danh mục kinh tương đương: [SuttaCentral — mn146 (parallels)](https://suttacentral.net/mn146) (tra ngày 28/10/2026): Tạp A-hàm [SA 276](https://suttacentral.net/sa276) (<span class="han">難陀說法</span>), Luật Ni Tây Tạng, mảnh Sanskrit SHT.
 - Chú Giải Trung Bộ Kinh (Papañcasūdanī), bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); phần MN146 đối chiếu thêm bản Thái–Việt tại sudhamma.net (duyên xưa của Nandaka và các ni, không có số trang).
+trang).
