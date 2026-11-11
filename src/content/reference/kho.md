@@ -3,6 +3,8 @@ term: "Khổ (dukkha)"
 type: thuat-ngu
 summary: "Sự bất toại nguyện, khổ đau vốn có trong đời sống do tham ái và bám chấp."
 posts:
+  - slug: "sa58-kinh-am-can"
+    title: "SA58 - Kinh Ấm Căn (Tạp A-hàm 58, tương đương MN109)"
   - slug: "sa962-kinh-kien"
     title: "SA962 - Kinh Kiến"
   - slug: "ma31-kinh-phan-biet-thanh-de-phan-biet-thanh-de-kinh"

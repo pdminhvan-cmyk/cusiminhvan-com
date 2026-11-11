@@ -2,6 +2,7 @@
 title: "MN86 - Kinh Aṅgulimāla (Aṅgulimāla Sutta)"
 description: "Tướng cướp khét tiếng đeo vòng ngón tay người bị Đức Phật chặn lại bằng một câu 'Ta đã đứng rồi' — và thành bậc A-la-hán ngay trong đời ấy."
 pubDate: 2026-10-25T09:00:00+07:00
+updatedDate: 2026-11-11T16:30:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn86", "aṅgulimāla", "sám hối", "nghiệp", "chuyển hoá", "a-la-hán", "pasenadi"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** [Aṅgulimāla](/tra-cuu/angulimala/) là tướng cướp khét tiếng xứ [Kosala](/tra-cuu/pasenadi/), đeo một vòng kết bằng ngón tay người bị hắn giết. [Đức Phật](/tra-cuu/duc-phat/) một mình đi vào con đường đến chỗ hắn; hắn vác kiếm đuổi theo nhưng chạy hết sức vẫn không bắt kịp Ngài đang đi thong thả. Nghe câu "Ta đã **đứng** rồi, còn ngươi chưa đứng", hắn quăng khí giới xin xuất gia. Vua [Pasenadi](/tra-cuu/pasenadi/) đem năm trăm quân đến bắt, lại được gặp một Tỳ-kheo trầm lặng chính là tên cướp xưa. Aṅgulimāla cứu một sản phụ bằng **lời chân thật**, rồi tinh cần tu tập chứng quả [A-la-hán](/tra-cuu/a-la-han/). Bị người đời ném đá trả thù, Ngài vẫn kham nhẫn vì biết đó là **quả báo** [nghiệp](/tra-cuu/nghiep/) đang trổ ngay đời này; và nói lên khúc ca "như trăng thoát mây".
+
+> 🔗 **Song tạng:** Bản Hán tương đương — [SA1077 - Kinh Giặc (Tạp A-hàm 1077)](/blog/sa1077-kinh-giac/). Khác lớn nhất: bản Hán rất gọn, lược hết đoạn vua [Pasenadi](/tra-cuu/pasenadi/) đem quân, chuyện dùng lời chân thật cứu sản phụ và cảnh Tôn giả bị ném đá; nhưng lại giữ phần kệ vấn đáp lúc gặp nhau và khúc ca giải thoát dài hơn.
 
 ## Bối cảnh
 
@@ -285,7 +288,8 @@ Bài kinh khép lại bằng chính lời Tôn giả Aṅgulimāla xác nhận c
 ## Đối chiếu các tạng
 
 - **Trung A-hàm (MA):** không có bản tương đương trong Hán tạng Trung A-hàm cho bài này.
-- **Hán tạng khác:** câu chuyện Aṅgulimāla cũng được kể trong Tạp A-hàm và Tăng nhất A-hàm, cùng một số bản Sanskrit — bài này **chưa đối chiếu** từng bản.
+- **Tạp A-hàm (SA) — song tạng:** [SA1077 - Kinh Giặc (Tạp A-hàm 1077)](/blog/sa1077-kinh-giac/) là bản Hán tương đương (đối chiếu từng điểm xem ở bài đó): bản Hán rất gọn, không có đoạn vua Pasenadi, lời chân thật cứu sản phụ hay cảnh bị ném đá, nhưng giữ phần kệ dài hơn.
+- **Hán tạng khác:** câu chuyện Aṅgulimāla còn được kể trong Tăng nhất A-hàm cùng một số bản Sanskrit — **chưa đối chiếu** từng bản.
 - **Pāḷi liên hệ:** phần kệ udāna trùng với những câu quen thuộc trong Dhammapada (Pháp Cú) và Trưởng lão kệ (Theragāthā) của chính Tôn giả Aṅgulimāla — **chưa đối chiếu** số hiệu chính xác.
 - **English:** *With Aṅgulimāla* (Bhikkhu Sujato).
 
@@ -305,4 +309,5 @@ Bài kinh khép lại bằng chính lời Tôn giả Aṅgulimāla xác nhận c
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn86/vi/minh_chau](https://suttacentral.net/mn86/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn86/en/sujato](https://suttacentral.net/mn86/en/sujato)
 - Chú giải (Papañcasūdanī), bản Thái–Việt (sudhamma.net) và [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
+- Bài song tạng Hán tương đương: [SA1077 - Kinh Giặc (Tạp A-hàm 1077)](/blog/sa1077-kinh-giac/)
 - Trang kinh: [suttacentral.net/mn86](https://suttacentral.net/mn86)

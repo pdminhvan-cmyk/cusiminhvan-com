@@ -3,6 +3,8 @@ term: "Kiêu mạn, tăng thượng mạn (māna)"
 type: "thuat-ngu"
 summary: "Tâm tự cao, so mình hơn người; trong MN135 là nhân sinh vào gia đình hạ liệt, trong MA170 là lý do ông Đô-đề tái sinh làm chó."
 posts:
+  - slug: "sa58-kinh-am-can"
+    title: "SA58 - Kinh Ấm Căn (Tạp A-hàm 58, tương đương MN109)"
   - slug: "ma191-kinh-dai-khong-dai-khong-kinh"
     title: "MA191 - Kinh Đại Không"
   - slug: "ma203-kinh-bo-da-li-bo-loi-da-kinh"

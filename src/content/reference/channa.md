@@ -3,6 +3,8 @@ term: "Tôn giả Channa (Xiển-đà)"
 type: nhan-vat
 summary: "Vị tỳ-kheo trọng bệnh trong Kinh Giáo giới Channa (MN144); đau đớn cùng cực nên tự kết liễu, nhưng Đức Phật xác nhận vị ấy mệnh chung 'không phạm tội'. Theo Chú giải, đây không phải Channa người đánh xe của Bồ-tát."
 posts:
+  - slug: "sa1266-kinh-xien-da"
+    title: "SA1266 - Kinh Xiển-đà (Tạp A-hàm 1266, tương đương MN144)"
   - slug: "mn144-kinh-giao-gioi-channa-channovada"
     title: "MN144 - Kinh Giáo Giới Channa (Channovāda Sutta)"
 related:

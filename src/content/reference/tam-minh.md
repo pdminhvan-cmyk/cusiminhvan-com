@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["tam minh", "tevijjā", "三明"]
 summary: "Ba trí chứng được trong đêm thành đạo: Túc mạng minh, Thiên nhãn minh (sanh tử trí) và Lậu tận minh."
 posts:
+  - slug: "sa1077-kinh-giac"
+    title: "SA1077 - Kinh Giặc (Tạp A-hàm 1077, tương đương MN86)"
   - slug: "sa1042-kinh-be-la-ma"
     title: "SA1042 - Kinh Bề-la-ma (Tạp A-hàm 1042, tương đương MN41)"
   - slug: "ma34-kinh-bac-cau-la-bac-cau-la-kinh"

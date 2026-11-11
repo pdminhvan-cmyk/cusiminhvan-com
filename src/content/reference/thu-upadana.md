@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["upādāna", "chấp thủ", "thủ", "bốn thủ", "tứ thủ"]
 summary: "Bốn cách tâm bám níu làm nhiên liệu cho khổ: dục thủ, kiến thủ, giới cấm thủ, ngã luận thủ."
 posts:
+  - slug: "sa58-kinh-am-can"
+    title: "SA58 - Kinh Ấm Căn (Tạp A-hàm 58, tương đương MN109)"
   - slug: "ma64-kinh-thien-su-thien-su-kinh"
     title: "MA64 - Kinh Thiên Sứ (Trung A-hàm 64)"
   - slug: "ma191-kinh-dai-khong-dai-khong-kinh"

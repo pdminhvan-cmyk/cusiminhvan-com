@@ -3,6 +3,8 @@ term: "Niết-bàn (nibbāna)"
 type: thuat-ngu
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
+  - slug: "sa1266-kinh-xien-da"
+    title: "SA1266 - Kinh Xiển-đà (Tạp A-hàm 1266, tương đương MN144)"
   - slug: "sa803-kinh-an-na-ban-na-niem"
     title: "SA803 - Kinh An-na-ban-na Niệm"
   - slug: "sa1042-kinh-be-la-ma"

@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["lậu hoặc", "āsava", "lậu", "ô nhiễm ngấm ngầm"]
 summary: "Những phiền não 'chảy rỉ' ngấm ngầm trong tâm, ủ lâu như men rượu; kinh thường nêu ba loại: dục lậu, hữu lậu, vô minh lậu (gộp thêm tà kiến lậu thành bốn)."
 posts:
+  - slug: "sa58-kinh-am-can"
+    title: "SA58 - Kinh Ấm Căn (Tạp A-hàm 58, tương đương MN109)"
   - slug: "sa1043-kinh-be-la-ma"
     title: "SA1043 - Kinh Bề-la-ma (Tạp A-hàm 1043, tương đương MN42)"
   - slug: "ma190-kinh-tieu-khong-tieu-khong-kinh"

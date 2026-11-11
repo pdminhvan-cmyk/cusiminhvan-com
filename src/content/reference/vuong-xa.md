@@ -4,6 +4,8 @@ type: dia-danh
 aliases: ["Vương Xá", "Vương Xá thành", "Rājagaha", "王舍城", "rừng Trúc", "Trúc Lâm", "Veḷuvana", "vườn Ca-lan-đa", "Kalandaka"]
 summary: "Kinh đô nước Ma-kiệt-đà (Magadha) thời Đức Phật; nơi có rừng Trúc (Veḷuvana), vườn Ca-lan-đa — tinh xá đầu tiên được cúng dường cho Tăng đoàn."
 posts:
+  - slug: "sa1266-kinh-xien-da"
+    title: "SA1266 - Kinh Xiển-đà (Tạp A-hàm 1266, tương đương MN144)"
   - slug: "ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh"
     title: "MA162 - Kinh Phân Biệt Lục Giới (Trung A-hàm 162)"
   - slug: "ma166-kinh-thich-trung-thien-that-ton-thich-trung-thien-that-ton-kinh"

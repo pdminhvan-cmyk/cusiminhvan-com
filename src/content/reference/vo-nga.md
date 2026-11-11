@@ -3,6 +3,8 @@ term: "Vô ngã (anattā)"
 type: thuat-ngu
 summary: "Không có một cái \"tôi\" thường hằng, độc lập. Mọi thứ do duyên hợp mà thành."
 posts:
+  - slug: "sa58-kinh-am-can"
+    title: "SA58 - Kinh Ấm Căn (Tạp A-hàm 58, tương đương MN109)"
   - slug: "sa110-kinh-tat-gia"
     title: "SA110 — Kinh Tát-giá (Tạp A-hàm 110, song tạng MN35)"
   - slug: "ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh"

@@ -2,6 +2,7 @@
 title: "MN144 - Kinh Giáo Giới Channa (Channovāda Sutta)"
 description: "Tôn giả Channa trọng bệnh, quyết dùng dao tự kết liễu. Vì sao Đức Phật vẫn nói vị ấy mệnh chung mà 'không phạm tội'? Câu trả lời nằm ở sáu xứ và sự diệt."
 pubDate: 2026-10-28T09:00:00+07:00
+updatedDate: 2026-11-11T16:30:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn144", "channa", "channovāda", "tự sát", "vô ngã", "sáu xứ", "bệnh", "a-la-hán"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Rājagaha (Vương Xá)](/tra-cuu/rajagaha/), ba tôn giả [Sāriputta](/tra-cuu/sariputta/), [Mahācunda](/tra-cuu/mahacunda/) và Channa cùng trú trên núi Linh Thứu; Channa lâm trọng bệnh, đau đớn cùng cực, tuyên bố sẽ "đem dao" tự kết liễu vì không còn muốn sống. Sāriputta can ngăn, hứa lo thức ăn, thuốc men, người chăm sóc; Channa đáp mình không thiếu gì, chỉ không chịu nổi cơn đau, và khẳng định "đem dao không phạm tội". Trước khi từ biệt, Sāriputta trắc nghiệm tuệ giác của Channa qua [sáu xứ](/tra-cuu/sau-xuc-xu/): có xem mắt–tai–mũi–lưỡi–thân–ý là "tự ngã" không? Channa đáp "không phải tự ngã", vì đã **thấy sự diệt** (*nirodha*); Mahācunda nhắc lại lời Thế Tôn rằng ai chấp trước thì dao động, ai không chấp trước thì tịch tịnh, đi đến [đoạn tận khổ](/tra-cuu/niet-ban/). Hai vị ra đi, Channa mệnh chung. Khi Sāriputta hỏi về sanh thú, Đức Phật dạy: chỉ người "quăng thân này, chấp thủ thân khác" mới là có phạm tội — Channa không như vậy, nên "mệnh chung không phạm tội".
+
+> 🔗 **Song tạng:** Bản Hán tương đương — [SA1266 - Kinh Xiển-đà (Tạp A-hàm 1266)](/blog/sa1266-kinh-xien-da/). Khác lớn nhất: bản Hán trắc nghiệm sáu xứ bằng công thức "là ngã / khác ngã / ở trong nhau", vị giáo giới là Ma-ha Câu-hi-la (không phải Mahācunda), và Đức Phật kết bằng "không có lỗi lớn" cùng lời thọ ký đệ nhất thay cho thuật ngữ "không phạm tội" (*anupavajja*).
 
 ## Bối cảnh
 
@@ -216,12 +219,12 @@ Thế Tôn thuyết giảng như vậy; Tôn giả Sāriputta hoan hỷ tín th�
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, **MN144 không có bản Hán tạng Trung A-hàm (MA) song song**, nên bài này **không có callout song tạng**. SuttaCentral xếp vào nhóm tương đương:
+Theo danh mục tương đương của SuttaCentral, **MN144 không có bản Hán tạng Trung A-hàm (MA)**, nhưng **có bản Tạp A-hàm (SA) song song đã được viết và đối chiếu** (xem callout 🔗 Song tạng ở đầu bài). SuttaCentral xếp vào nhóm tương đương:
 
-- **SN 35.87** — *Channovāda* trong [Tương Ưng Bộ](/tra-cuu/tho-vedana/) (Pāḷi), gần như cùng một bài kinh, cùng nhân vật và nội dung;
-- **SA 1266** — Tạp A-hàm 1266 (Hán dịch), bản tường thuật cùng câu chuyện Channa.
+- **[SA 1266](/blog/sa1266-kinh-xien-da/)** — Tạp A-hàm 1266 (Hán dịch), **bài song tạng đã đối chiếu**: cùng câu chuyện Channa / Xiển-đà, nhưng khác công thức quán sáu xứ ("là ngã / khác ngã / ở trong nhau") và khác vị giáo giới (Ma-ha Câu-hi-la);
+- **SN 35.87** — *Channovāda* trong [Tương Ưng Bộ](/tra-cuu/tho-vedana/) (Pāḷi), gần như cùng một bài kinh, cùng nhân vật và nội dung.
 
-Cả hai bản trên **chưa được đối chiếu nguyên văn** ở đây (không nằm trong kho tư liệu của trang), nên chỉ nêu tên để tham khảo, chưa so từng chi tiết.
+Bản **SN 35.87** **chưa được đối chiếu nguyên văn** ở đây (không nằm trong kho tư liệu của trang), nên chỉ nêu tên để tham khảo, chưa so từng chi tiết.
 
 Về mặt **bản dịch Việt** của chính MN144, có hai chỗ lệch với nguyên văn Pāḷi đã nêu trong bài: (a) **bốn ảnh dụ đau đớn** ở phần Channa tả bệnh (§5) bị lược bỏ; (b) **lỗi chữ ở câu hỏi xứ thứ sáu** (§9): "không phải tự ngã" lẽ ra là "là tự ngã".
 
@@ -239,5 +242,6 @@ Về mặt **bản dịch Việt** của chính MN144, có hai chỗ lệch vớ
 - Pāḷi (Mahāsaṅgīti): [MN 144 — SuttaCentral (suttacentral.net)](https://suttacentral.net/mn144/pli/ms)
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn144/vi/minh_chau](https://suttacentral.net/mn144/vi/minh_chau)
 - English — Bhikkhu Sujato, *Advice to Channa*: [suttacentral.net/mn144/en/sujato](https://suttacentral.net/mn144/en/sujato)
+- Bài song tạng Hán tương đương: [SA1266 - Kinh Xiển-đà (Tạp A-hàm 1266)](/blog/sa1266-kinh-xien-da/)
 - Danh mục kinh tương đương: [suttacentral.net/mn144](https://suttacentral.net/mn144) (API parallels, tra ngày 28/10/2026)
 - Chú giải Trung Bộ (*Papañcasūdanī*), bản Thái–Việt (không số trang): [Chú giải Kinh số 144 — Giáo giới Channa (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-144-giai-thich-kinh-giao-gioi-channa.html) · bản PDF: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

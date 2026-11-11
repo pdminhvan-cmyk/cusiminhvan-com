@@ -9,10 +9,13 @@ work: "Majjhima Nikāya (Trung Bộ)"
 heroImage: "/images/posts/mn109-hero-v1.webp"
 heroAlt: "Đức Phật ngồi giữa trời đêm trăng rằm, chúng Tỷ-kheo đoanh vây; một Tỷ-kheo đứng dậy chấp tay thưa hỏi — Đại kinh Mãn nguyệt, MN109"
 source: "SuttaCentral — MN 109 (Mahāpuṇṇamasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
+updatedDate: 2026-11-11T16:30:00+07:00
 draft: false
 ---
 
 > **Tóm tắt nhanh:** Vào đêm trăng rằm ngày Bố-tát, [Đức Phật](/tra-cuu/duc-phat/) ngồi giữa trời giữa chúng Tỷ-kheo tại [Sāvatthī](/tra-cuu/savatthi/); một Tỷ-kheo đứng dậy xin hỏi, rồi đặt liền **chín câu hỏi** về [năm thủ uẩn](/tra-cuu/ngu-uan/): chúng là gì, lấy gì làm căn bản, [chấp thủ](/tra-cuu/thu-upadana/) nằm ở đâu, lòng tham ấy có thể sai khác không, vì sao gọi là "uẩn", do nhân duyên nào, [thân kiến](/tra-cuu/than-kien/) sinh và diệt thế nào, vị ngọt – nguy hiểm – xuất ly ra sao, và biết thấy cách nào để dứt ngã mạn tùy miên. Đáp xong, một Tỷ-kheo khác thầm nghĩ: nếu uẩn là [vô ngã](/tra-cuu/vo-nga/) thì nghiệp do vô ngã làm, ngã nào thọ quả? Đức Phật không trả lời thẳng câu bẫy ấy, mà quay sang hỏi cả chúng từng uẩn một — [vô thường](/tra-cuu/vo-thuong/) hay thường, [khổ](/tra-cuu/kho/) hay lạc, có đáng chấp là tự ngã? Thấy vậy thì yếm ly, ly tham, giải thoát; khi lời giảng vừa dứt, tâm **sáu mươi** vị Tỷ-kheo được giải thoát khỏi [lậu hoặc](/tra-cuu/lau-hoac/).
+
+> 🔗 **Song tạng:** Bản Hán tương đương — [SA58 - Kinh Ấm Căn (Tạp A-hàm 58)](/blog/sa58-kinh-am-can/). Khác lớn nhất: bản Hán gọn hơn, chỉ là một thời pháp **buổi chiều** (không có khung cảnh đêm trăng rằm), nêu **"ngã mạn" ba lối** thay cho "thân kiến" hai mươi lối, kết bằng câu "**phần nhiều** các Tỳ-kheo" giải thoát (không nêu con số sáu mươi) và một bài **kệ tóm tắt** (uddāna).
 
 ## Bối cảnh
 
@@ -228,7 +231,7 @@ Yếm ly dẫn tới ly tham, ly tham dẫn tới giải thoát, và trí giải
 
 ## Đối chiếu các tạng
 
-Kho tư liệu song tạng của trang **không có bản Hán (Trung A-hàm) tương đương** cho MN109, nên bài này không có khối đối chiếu Pāḷi–Hán.
+Bản **Hán tạng tương đương** của MN109 là [SA58 - Kinh Ấm Căn](/blog/sa58-kinh-am-can/) trong **[Tạp A-hàm](/blog/category/kinh-dien/)** (Saṃyukta Āgama, Taishō T2 no.99) — không phải Trung A-hàm: cùng một bài giáo lý vấn đáp về năm (thủ) uẩn, cùng giảng đường Lộc Mẫu ở Xá-vệ, cùng tình tiết một Tỳ-kheo khác nghi "vô ngã thì ai thọ quả". Bản Hán gọn hơn — là một thời pháp buổi chiều, nêu "ngã mạn" ba lối (thay cho "thân kiến" hai mươi lối), kết bằng "phần nhiều" Tỳ-kheo giải thoát và một bài kệ tóm tắt (uddāna). Bảng đối chiếu Pāḷi–Hán chi tiết nằm trong bài [SA58](/blog/sa58-kinh-am-can/).
 
 Trong tạng Pāḷi, MN109 có một "bản chị em" rất gần là **SN 22.82 (Puṇṇamasutta)** trong Tương Ưng Uẩn — gần như trùng từng câu, cũng mở ra trong đêm trăng rằm với chuỗi câu hỏi về năm thủ uẩn. Kinh kế tiếp, **MN110 (Tiểu kinh Mãn nguyệt / *Cūḷapuṇṇamasutta*)**, dùng lại chính khung cảnh đêm rằm nhưng bàn chuyện khác: phân biệt người bất chánh với người chân chánh. Cả hai bản này **chưa được đối chiếu từng câu trong phiên viết này**; nêu ra đây để người đọc tiện tra cứu thêm.
 
@@ -249,4 +252,5 @@ Trong tạng Pāḷi, MN109 có một "bản chị em" rất gần là **SN 22.8
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [mn109/vi/minh_chau (suttacentral.net)](https://suttacentral.net/mn109/vi/minh_chau)
 - English — Bhikkhu Sujato, *The Longer Discourse on the Full-Moon Night*: [mn109/en/sujato (suttacentral.net)](https://suttacentral.net/mn109/en/sujato)
 - Danh mục kinh tương đương: [MN 109 — parallels (suttacentral.net)](https://suttacentral.net/mn109) (chưa đối chiếu từng bản trong phiên này)
+- Bài song tạng Hán tạng tương đương: [SA58 - Kinh Ấm Căn (Tạp A-hàm 58)](/blog/sa58-kinh-am-can/)
 - Chú giải Trung Bộ (Papañcasūdanī), bản Việt tham khảo: [Giải thích Đại kinh Mãn nguyệt (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-109-giai-thich-dai-kinh-man-nguyet.html) · bản ebook: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

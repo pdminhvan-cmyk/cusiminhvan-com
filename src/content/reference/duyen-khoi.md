@@ -3,6 +3,8 @@ term: "Duyên khởi"
 type: thuat-ngu
 summary: "Nguyên lý mọi sự vật phát sinh do các điều kiện (nhân duyên) tương tác; cái này có nên cái kia có."
 posts:
+  - slug: "sa58-kinh-am-can"
+    title: "SA58 - Kinh Ấm Căn (Tạp A-hàm 58, tương đương MN109)"
   - slug: "ma181-kinh-da-gioi-da-gioi-kinh"
     title: "MA181 - Kinh Đa Giới"
   - slug: "ma153-kinh-man-nhan-de-man-nhan-de-kinh"
