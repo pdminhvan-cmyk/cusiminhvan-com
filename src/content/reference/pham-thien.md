@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["Phạm thiên", "Phạm thiên giới", "Brahmā", "brahmaloka", "梵天", "cọng trú với Phạm thiên"]
 summary: "Cõi trời cao của Sắc giới trong vũ trụ quan Ấn Độ; giới Bà-la-môn xem sinh về Phạm thiên là mục tiêu tối hậu. Đức Phật dạy con đường đến đó là tu bốn Phạm trú (từ, bi, hỷ, xả)."
 posts:
+  - slug: "sa548-kinh-ma-thau-la"
+    title: "SA548 - Kinh Ma-thâu-la"
   - slug: "ma152-kinh-anh-vu-anh-vu-kinh"
     title: "MA152 — Kinh Anh Vũ (Trung A-hàm 152)"
 related:

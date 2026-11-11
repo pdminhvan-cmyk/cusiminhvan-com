@@ -3,6 +3,8 @@ term: "A-la-hán (arahant / khīṇāsava)"
 type: thuat-ngu
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "sa548-kinh-ma-thau-la"
+    title: "SA548 - Kinh Ma-thâu-la"
   - slug: "sa1042-kinh-be-la-ma"
     title: "SA1042 - Kinh Bề-la-ma (Tạp A-hàm 1042, tương đương MN41)"
   - slug: "ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh"

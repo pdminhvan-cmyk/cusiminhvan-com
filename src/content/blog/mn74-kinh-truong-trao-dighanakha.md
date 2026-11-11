@@ -2,6 +2,7 @@
 title: "MN74 - Kinh Trường Trảo (Dīghanakha Sutta)"
 description: "Du sĩ Dīghanakha khoe tri kiến 'không gì làm tôi thích thú'; Đức Phật vạch tính tự mâu thuẫn của mọi cố chấp kiến rồi dạy quán thân và cảm thọ để buông."
 pubDate: 2026-10-25T09:00:00+07:00
+updatedDate: 2026-11-11T09:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn74", "dighanakha", "trường trảo", "tri kiến", "cảm thọ", "vô ngã", "sariputta"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Tại hang Sūkarakhata trên núi Linh Thứu ([Rājagaha](/tra-cuu/rajagaha/)), du sĩ Dīghanakha đến thưa với [Đức Phật](/tra-cuu/duc-phat/) một tri kiến cực đoan: "Tất cả đều không làm cho tôi thích thú". Phật không bác thẳng mà gạn một câu khiến nó tự lộ mâu thuẫn — "vậy *chính tri kiến ấy* có làm Ông thích thú không?". Ngài xếp **ba lập trường** về tri kiến (tất cả thích thú / tất cả không thích thú / một phần) theo mức gần hay xa tham chấp, rồi chỉ ra: cố chấp *bất kỳ* lập trường nào trong ba — kể cả cái của Dīghanakha — và tuyên bố "đây là sự thật, ngoài ra hư vọng" thì đều đối nghịch với hai hạng kia, sinh tranh luận, chống đối, bực mình. Lối ra không phải chọn kiến nào cho đúng mà là **buông cố chấp kiến** bằng tuệ quán: quán [thân](/tra-cuu/tu-dai/) là [vô thường](/tra-cuu/vo-thuong/), [vô ngã](/tra-cuu/vo-nga/), và quán ba [cảm thọ](/tra-cuu/tho-vedana/) đều do duyên sanh, bị tiêu diệt — từ đó nhàm lìa, ly tham, [giải thoát](/tra-cuu/a-la-han/). Ngay buổi ấy, [Tôn giả Sāriputta](/tra-cuu/sariputta/) đang quạt hầu sau lưng Phật, nghe pháp mà chứng [A-la-hán](/tra-cuu/a-la-han/); còn Dīghanakha được pháp nhãn ly trần, chứng [quả Dự lưu](/tra-cuu/du-luu/) và xin [quy y](/tra-cuu/tam-bao/) trọn đời.
+
+> 🔗 **Song tạng:** Bản Hán tương đương — [SA969 - Kinh Trường Trảo (Tạp A-hàm 969)](/blog/sa969-kinh-truong-trao/). Khác lớn nhất: ở bản Hán, Trường Trảo không dừng ở cư sĩ mà **xuất gia thọ cụ túc và chứng A-la-hán** ngay trong kinh, còn bản Pāḷi này ông chỉ chứng [quả Dự lưu](/tra-cuu/du-luu/) rồi quy y làm cư sĩ.
 
 ## Bối cảnh
 
@@ -190,7 +193,7 @@ Sau câu kết, bản Pāḷi còn ghi dòng kết thúc kinh (*Dīghanakhasutta
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, Kinh Trường Trảo MN74 **không có bản song song trong Trung A-hàm (Hán tạng)** của kho tư liệu trang này (bản Trung A-hàm số 74 là một kinh khác, không phải tương đương của MN74); các bản song song Hán ngữ của MN74 nằm ở những bộ khác (Tạp A-hàm và bản dịch lẻ) chưa được đăng tại đây. Vì vậy bài này **chưa đối chiếu chi tiết** với một bản Hán tương đương; khi nào có bản tương đương trên trang, sẽ bổ sung callout song tạng và bảng so sánh từng điểm (người hỏi, nơi chốn, khuôn câu, thứ tự mục, phần kết).
+Theo danh mục tương đương của SuttaCentral, bản Hán tương đương của Kinh Trường Trảo MN74 là **[SA969 — Tạp A-hàm, Kinh Trường Trảo](/blog/sa969-kinh-truong-trao/)** (bản Trung A-hàm số 74 là một kinh khác, không phải tương đương của MN74). Hai bản cùng một mạch truyện — tri kiến phủ định bị gạn cho tự mâu thuẫn, ba loại kiến, khuôn phản chứng khiến phải buông kiến, quán thân và ba cảm thọ — nhưng khác rõ nhất ở kết cục nhân vật: ở bản Pāḷi này, Dīghanakha chỉ được pháp nhãn, chứng Dự lưu rồi quy y làm cư sĩ; ở bản Hán SA969, Trường Trảo xuất gia thọ cụ túc và chứng A-la-hán. Bảng so sánh từng điểm (nơi chốn, khuôn câu, quán thân, cảm thọ, kết cục) xem tại [bài SA969](/blog/sa969-kinh-truong-trao/#đối-chiếu-các-tạng).
 
 Phần Chú giải (Papañcasūdanī, bản Thái–Việt) chỉ được dùng ở mục Bối cảnh và Giải thích để làm rõ lai lịch hang Sūkarakhata, quan hệ cậu–cháu giữa Sāriputta và Dīghanakha, và việc Dīghanakha thuộc hàng chủ đoạn kiến — các chỗ này đều ghi rõ "theo Chú giải", không trộn vào khối trích Chánh tạng.
 
@@ -210,5 +213,6 @@ Phần Chú giải (Papañcasūdanī, bản Thái–Việt) chỉ được dùng
 - Nguyên văn Pāḷi (Mahāsaṅgīti): [MN 74 — SuttaCentral](https://suttacentral.net/mn74/pli/ms)
 - Bản Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [SuttaCentral](https://suttacentral.net/mn74/vi/minh_chau)
 - Bản Anh — Bhikkhu Sujato, *With Dīghanakha*: [SuttaCentral](https://suttacentral.net/mn74/en/sujato)
-- Danh mục kinh tương đương: [MN 74 — parallels](https://suttacentral.net/mn74) (tra ngày 25/10/2026; chưa có bản Hán tương đương đăng trên trang này)
+- Bài song tạng Hán tương đương: [SA969 - Kinh Trường Trảo (Tạp A-hàm 969)](/blog/sa969-kinh-truong-trao/)
+- Danh mục kinh tương đương: [MN 74 — parallels](https://suttacentral.net/mn74) (tra ngày 25/10/2026)
 - Chú Giải Trung Bộ Kinh, bản Việt: [vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) · bản Thái–Việt tham khảo: [sudhamma.net — Kinh số 74](https://sudhamma.net/chu-giai-thai-viet/kinh-so-74-giai-thich-kinh-dighanakha.html)

@@ -5,12 +5,16 @@ summary: "Du sĩ ngoại đạo chủ trương tri kiến 'tất cả đều kh�
 posts:
   - slug: "mn74-kinh-truong-trao-dighanakha"
     title: "MN74 - Kinh Trường Trảo (Dīghanakha Sutta)"
+  - slug: "sa969-kinh-truong-trao"
+    title: "SA969 - Kinh Trường Trảo (Tạp A-hàm 969, tương đương MN74)"
 related:
   - label: "MN74 - Kinh Trường Trảo (Dīghanakha Sutta)"
     url: "/blog/mn74-kinh-truong-trao-dighanakha/"
+  - label: "SA969 - Kinh Trường Trảo (Tạp A-hàm 969)"
+    url: "/blog/sa969-kinh-truong-trao/"
   - label: "Tôn giả Sāriputta (Xá-lợi-phất)"
     url: "/tra-cuu/sariputta/"
-updated: 2026-10-25
+updated: 2026-11-11
 ---
 
 **Giới thiệu.** *Dīghanakha* (nghĩa đen: "móng tay dài"; Hán dịch **Trường Trảo**) là tên một du sĩ ngoại đạo (*paribbājaka*). Trong kinh, [Đức Phật](/tra-cuu/duc-phat/) gọi ông bằng tên dòng họ *Aggivessana*. Ông chủ trương một tri kiến phủ định triệt để: "Tất cả đều không làm cho tôi thích thú" (*sabbaṁ me nakkhamati*) — mà Chú giải Trung Bộ (*Papañcasūdanī*) xếp vào hàng **chủ đoạn kiến** (*ucchedaladdhiko*).

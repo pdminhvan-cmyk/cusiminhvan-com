@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["Mười nghiệp đạo", "Thập thiện nghiệp đạo", "Thập thiện", "Thập ác", "kammapatha", "dasa kusalakammapatha"]
 summary: "Mười việc nơi thân (3), lời (4), ý (3): làm phía bất thiện dẫn xuống cõi dữ, giữ phía thiện mở đường lên cõi lành; trình bày chi tiết trong MN41 Kinh Sāleyyaka."
 posts:
+  - slug: "sa548-kinh-ma-thau-la"
+    title: "SA548 - Kinh Ma-thâu-la"
   - slug: "sa1042-kinh-be-la-ma"
     title: "SA1042 - Kinh Bề-la-ma (Tạp A-hàm 1042, tương đương MN41)"
   - slug: "mn114-kinh-nen-hanh-tri-khong-nen-hanh-tri-sevitabbasevitabba"

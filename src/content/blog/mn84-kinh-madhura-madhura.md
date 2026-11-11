@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Sau khi [Đức Phật](/tra-cuu/duc-phat/) đã [nhập Niết-bàn](/tra-cuu/niet-ban/), [Tôn giả Mahākaccāna](/tra-cuu/mahakaccana/) trú ở Madhurā, trong rừng Gunda. Vua xứ Madhurā tên Avantiputta tìm đến, nêu lời các Bà-la-môn rằng "chỉ có Bà-la-môn là chủng tánh tối thượng, là con chính tông của Phạm thiên", rồi hỏi Tôn giả nghĩ sao. Tôn giả đáp lời ấy chỉ là **một âm thanh ở đời**, và dùng **năm [pháp môn](/tra-cuu/phap-mon-pariyaya/)** để nhà vua tự thấy bốn giai cấp là đồng đẳng. Ai giàu cũng được người của cả bốn giai cấp hầu hạ; làm ác thì cả bốn đều đọa, làm thiện thì cả bốn đều sanh thiên; kẻ trộm cướp giai cấp nào cũng mất danh xưng cũ mà thành "tên ăn trộm"; người xuất gia giai cấp nào cũng được đảnh lễ cúng dường như một [Sa-môn](/tra-cuu/sa-mon/). Nghe xong, nhà vua xin quy y, nhưng Tôn giả hướng vua về chính Đức Phật. Dù Phật đã diệt độ, vua vẫn xin quy y [Tam Bảo](/tra-cuu/tam-bao/) trọn đời.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [SA548 - Kinh Ma-thâu-la (Tạp A-hàm 548)](/blog/sa548-kinh-ma-thau-la/). Khác lớn nhất: bản Hán đặt lúc **Phật còn tại thế** ở Xá-vệ, chỉ dùng **bốn luận chứng** (bản Pāḷi năm pháp môn), và nhà vua chỉ **tùy hỷ rồi lui**, không có đoạn quy y như bản Pāḷi này.
+
 ## Bối cảnh
 
 Khác với phần lớn kinh Trung Bộ, bài này **không phải do Đức Phật thuyết**: người giảng là [Tôn giả Mahākaccāna](/tra-cuu/mahakaccana/) (Đại Ca-chiên-diên), và sự việc xảy ra khi Thế Tôn đã [nhập Niết-bàn](/tra-cuu/niet-ban/) — chi tiết này chỉ lộ ra ở cuối kinh. Tôn giả đang trú tại rừng Gunda gần thành Madhurā (một đô thị ở vùng trung Ấn). Người đến hỏi là vua xứ Madhurā tên Avantiputta; theo Chú giải, vua là con trai của người em gái hoàng tộc ở Avanti.
@@ -173,9 +175,9 @@ Dù Thế Tôn đã diệt độ, lòng quy ngưỡng của nhà vua không đ�
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN84 có một bản song song trong Hán tạng: **[Tạp A-hàm 548](https://suttacentral.net/sa548) (<span class="han">摩偷羅</span>, "Ma-thâu-la", T ii 142a)**, do HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) và Thích Đức Thắng dịch Việt. Bản này **không nằm trong kho tư liệu của trang** (kho Hán hiện chỉ gồm Trung A-hàm), nên bài này **chưa đối chiếu** chi tiết với SA 548; chỉ ghi nhận đây là bản tương đương đầy đủ để người đọc tiện tra.
+Theo danh mục tương đương của SuttaCentral, MN84 có một bản song song trong Hán tạng: **[Tạp A-hàm 548](https://suttacentral.net/sa548) (<span class="han">摩偷羅</span>, "Ma-thâu-la", T ii 142a)**, do HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) và Thích Đức Thắng dịch Việt. Bản này **không nằm trong kho tư liệu của trang** (kho Hán hiện chỉ gồm Trung A-hàm), bản Hán này **nay đã có trên trang** — xem [SA548 - Kinh Ma-thâu-la](/blog/sa548-kinh-ma-thau-la/), có mục đối chiếu Pāḷi–Hán chi tiết. Khác biệt đáng kể: bản Hán đặt lúc Phật còn tại thế ở Xá-vệ, dùng **bốn luận chứng** (thiếu vế "xuất gia được tôn kính" của bản Pāḷi; còn vế "của cải hút kẻ hầu" thì bản Hán nhập chung vào luận chứng quyền lực của vua — cùng mô-típ "dậy trước ngủ sau"), và kết bằng việc vua tùy hỷ rồi lui, không có đoạn quy y.
 
-MN84 **không có** bản tương đương trong Trung A-hàm (Madhyama-āgama) — khác với nhiều kinh Trung Bộ khác thường có cặp MN–MA. Vì bản Hán tương đương (SA 548) chưa đăng trên trang nên bài không có callout song tạng.
+MN84 **không có** bản tương đương trong Trung A-hàm (Madhyama-āgama) — khác với nhiều kinh Trung Bộ khác thường có cặp MN–MA. Bản Hán tương đương SA 548 nay đã đăng trên trang; xem callout Song tạng ở đầu bài và mục Đối chiếu trong [bài SA548](/blog/sa548-kinh-ma-thau-la/).
 
 ## Tra cứu trong bài
 
@@ -192,6 +194,6 @@ MN84 **không có** bản tương đương trong Trung A-hàm (Madhyama-āgama) 
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn84/vi/minh_chau](https://suttacentral.net/mn84/vi/minh_chau)
 - English — Bhikkhu Sujato, *At Madhurā*: [suttacentral.net/mn84/en/sujato](https://suttacentral.net/mn84/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn84](https://suttacentral.net/mn84) (API parallels, tra ngày 25/10/2026)
-- Hán tạng tương đương — Tạp A-hàm 548 (<span class="han">摩偷羅</span>): [Tạp A-hàm 548 — Taishō (suttacentral.net)](https://suttacentral.net/sa548/lzh/taisho) (chưa đối chiếu; chưa đăng trên trang)
+- Hán tạng tương đương — Tạp A-hàm 548 (<span class="han">摩偷羅</span>): [Tạp A-hàm 548 — Taishō (suttacentral.net)](https://suttacentral.net/sa548/lzh/taisho) (nay đã đăng — xem [bài SA548](/blog/sa548-kinh-ma-thau-la/))
 - Chú giải (Papañcasūdanī) — bản Thái–Việt: [Giải thích Kinh Madhura (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-84-giai-thich-kinh-madhura.html)
 - [Chú Giải Trung Bộ Kinh, bản Việt (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — kho Chú giải của trang hiện có MN1–50, phần MN84 lấy theo bản Thái–Việt ở trên; bài chỉ dẫn vài chi tiết bối cảnh "theo Chú giải".
