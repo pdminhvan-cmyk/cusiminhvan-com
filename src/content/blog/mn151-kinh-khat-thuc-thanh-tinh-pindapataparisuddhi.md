@@ -2,6 +2,7 @@
 title: "MN151 - Kinh Khất Thực Thanh Tịnh (Piṇḍapātapārisuddhi Sutta)"
 description: "Vì sao bữa khất thực 'thanh tịnh' hay không lại nằm ở tâm người đi chứ không ở thức ăn? Phật dạy Xá-lợi-phất khuôn tự soi mười ba đề mục, suy xét lại mỗi ngày."
 pubDate: 2026-10-28T09:00:00+07:00
+updatedDate: 2026-11-11T21:30:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn151", "piṇḍapāta", "khất thực", "không tánh", "ba mươi bảy phẩm trợ đạo", "suy tư"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Rājagaha](/tra-cuu/rajagaha/) (trong [Trúc Lâm](/tra-cuu/veluvana/), chỗ nuôi sóc), [Đức Phật](/tra-cuu/duc-phat/) thấy [Tôn giả Sāriputta](/tra-cuu/sariputta/) "các căn sáng suốt, sắc da thanh tịnh trong sáng" và được thưa rằng ngài đang phần lớn an trú trong [Không tánh](/tra-cuu/khong-tanh/) — "sự an trú của bậc Đại nhân". Từ đó Phật dạy một **khuôn tự kiểm** cho người muốn an trú như vậy: trước và sau mỗi vòng khất thực, hãy *suy tư, suy tư* xem tâm mình đã sạch chưa — còn khiếm khuyết thì tinh tấn, đã đủ thì an trú trong hỷ lạc, ngày đêm tu học thiện pháp. Khuôn ấy lần lượt rà **mười ba đề mục**: tham-sân-si nơi sáu trần trên đường khất thực, rồi [năm dục trưởng dưỡng](/tra-cuu/nam-duc-truong-duong/), [năm triền cái](/tra-cuu/nam-trien-cai/), [năm thủ uẩn](/tra-cuu/ngu-uan/), trọn [ba mươi bảy phẩm trợ đạo](/tra-cuu/pham-tro-dao/), [Chỉ–Quán](/tra-cuu/chi-quan/), và cuối cùng là minh–giải thoát. Phật kết: mọi Sa-môn, Bà-la-môn ba thời làm cho khất thực thanh tịnh đều nhờ cách *suy xét đi xét lại* ấy.
+
+> 🔗 **Song tạng:** Bản Hán tương đương — [SA236 - Kinh Thanh Tịnh Khất Thực Trụ (Tạp A-hàm 236)](/blog/sa236-kinh-thanh-tinh-khat-thuc-tru/). Khác lớn nhất: bản Hán cô đọng, **chỉ nêu mắt thấy sắc** làm mẫu và thêm ảnh dụ "lửa cháy đầu và áo", không trải đủ mười ba đề mục như bản Pāḷi này.
 
 ## Bối cảnh
 
@@ -170,7 +173,7 @@ Phật chốt bằng một lời khẳng định theo chiều thời gian: mọi
 
 ## Đối chiếu các tạng
 
-Theo kho tư liệu đối chiếu hiện có (và bảng *parallels* của SuttaCentral), Kinh Khất Thực Thanh Tịnh **không có bản kinh Hán tương đương** trong Trung A-hàm hay các A-hàm khác — khác với phần lớn các kinh Trung Bộ vốn có bản song hành. Vì vậy bài này **không có callout song tạng**, và chúng tôi **chưa đối chiếu** thêm với bất kỳ bản Hán nào. Nội dung bảng kiểm mười ba đề mục — đặc biệt là trọn ba mươi bảy phẩm trợ đạo — thì xuất hiện rải rác ở nhiều kinh khác trong tạng Pāḷi; các vị trí ấy ở đây cũng **chưa đối chiếu** chi tiết.
+Theo bảng *parallels* của SuttaCentral (tra ngày 11/11/2026), Kinh Khất Thực Thanh Tịnh có một bản Hán tương đương nằm trong **Tạp A-hàm** là [SA236 - Kinh Thanh Tịnh Khất Thực Trụ](/blog/sa236-kinh-thanh-tinh-khat-thuc-tru/) — chứ không ở Trung A-hàm như phần lớn các kinh Trung Bộ. Bản Hán ấy **cô đọng** hơn nhiều: chỉ nêu mắt thấy sắc làm mẫu (không trải đủ mười ba đề mục) và thêm ảnh dụ "lửa cháy đầu và áo"; bối cảnh cũng khác (Xá-vệ, buổi sáng). Bảng đối chiếu từng điểm Pāḷi–Hán xem trong bài SA236. Riêng nội dung bảng kiểm mười ba đề mục — đặc biệt là trọn ba mươi bảy phẩm trợ đạo — còn xuất hiện rải rác ở nhiều kinh khác trong tạng Pāḷi; các vị trí ấy ở đây **chưa đối chiếu** chi tiết.
 
 ## Tra cứu trong bài
 
@@ -184,4 +187,5 @@ Theo kho tư liệu đối chiếu hiện có (và bảng *parallels* của Sutt
 - Nguyên văn Pāḷi: [MN 151 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn151/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn151/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn151/en/sujato)
+- Bài song tạng Hán (bản cô đọng): [SA236 - Kinh Thanh Tịnh Khất Thực Trụ (Tạp A-hàm 236)](/blog/sa236-kinh-thanh-tinh-khat-thuc-tru/)
 - Chú giải: [Chú giải Kinh Trung Bộ (Papañcasūdanī), bản Việt — vietheravada.net](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf); phần dẫn trong bài dựa theo bản Chú giải Thái–Việt (sudhamma.net), vốn không đánh số trang.

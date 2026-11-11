@@ -3,6 +3,8 @@ term: "Bậc hữu học (sekha)"
 type: thuat-ngu
 summary: "Người còn đang tu học (từ Dự lưu đến trước A-la-hán), đang đoạn trừ nghĩ tưởng."
 posts:
+  - slug: "sa282-kinh-chu-can-tu"
+    title: "SA282 - Kinh Chư Căn Tu"
   - slug: "ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh"
     title: "MA179 - Kinh Ngũ Chi Vật Chủ"
   - slug: "ma194-kinh-bat-da-hoa-loi-bat-da-hoa-loi-kinh"

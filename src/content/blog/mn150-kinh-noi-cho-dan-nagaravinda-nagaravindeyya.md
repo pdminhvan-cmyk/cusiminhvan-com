@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Trên đường du hành giữa dân chúng Kosala, Thế Tôn ghé một làng Bà-la-môn tên Nagaravinda. Trước đám gia chủ vừa nghe danh Ngài, Phật không giảng một giáo lý cao siêu mà trao họ một **thước đo** để tự phân biệt: hạng [Sa-môn](/tra-cuu/sa-mon), Bà-la-môn nào đáng và không đáng tôn kính. Thước đo xoay quanh **sáu căn đối sáu trần**: người **chưa ly tham–sân–si**, nội tâm chưa tịch tịnh thì không đáng kính; người **đã ly tham–sân–si**, nội tâm tịch tịnh, sở hành thăng bằng thì đáng kính. Khi bị hỏi lấy gì làm bằng chứng, câu đáp là **nếp sống viễn ly nơi rừng vắng** — nơi vắng bặt năm trần khả ái để tâm dính mắc. Nghe xong, các gia chủ xin [quy y Tam bảo](/tra-cuu/tam-quy) trọn đời.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [SA280 - Kinh Tần-đầu Thành (Tạp A-hàm)](/blog/sa280-kinh-tan-dau-thanh/). Khác lớn nhất: bản Hán kết thúc khi các Bà-la-môn **tán thán** Phật "không tự khen mình, chê người" rồi làm lễ ra về — *không* có đoạn **quy y Tam bảo** như bản Pāḷi; phẩm chất xét nơi sáu căn cũng kể **năm** (tham–dục–ái–khát–niệm) thay cho bộ **ba** (tham–sân–si).
+
 ## Bối cảnh
 
 Kinh mở ra trên một chặng du hành của Thế Tôn giữa dân chúng **Kosala** — một trong hai vương quốc lớn thời Phật. Ngài cùng đại chúng Tỷ-kheo đi đến [Nagaravinda](/tra-cuu/nagaravinda), một làng của các Bà-la-môn thuộc Kosala. "Gia chủ" ở đây (*gahapati*) là tầng lớp chủ hộ có của cải, không xuất gia; họ và các Bà-la-môn trong làng là người nghe pháp hôm ấy.
@@ -120,7 +122,7 @@ Về sáu trần đối sáu căn — nền tảng của toàn bộ thước đo
 
 ## Đối chiếu các tạng
 
-Theo **Anālayo** (*A Comparative Study of the Majjhima-nikāya*, tập 2, tr. 843–846), MN150 **không có bản tương đương trong Trung A-hàm (MA)**; bản tương đương Hán là **SĀ 280** (Tạp A-hàm, T II 76c–77a), cũng đặt bối cảnh tại nước Kosala, cùng một số **mảnh Sanskrit** (SHT). Vì vậy bài này không có callout song tạng MA. Các khác biệt chính giữa bản Pāḷi và SĀ 280 (và mảnh Sanskrit):
+Theo **Anālayo** (*A Comparative Study of the Majjhima-nikāya*, tập 2, tr. 843–846), MN150 **không có bản tương đương trong Trung A-hàm (MA)**; bản tương đương Hán là **[SĀ 280](/blog/sa280-kinh-tan-dau-thanh/)** (Tạp A-hàm, T II 76c–77a), cũng đặt bối cảnh tại nước Kosala, cùng một số **mảnh Sanskrit** (SHT). Vì vậy bài này không có callout song tạng MA (tương đương là Tạp A-hàm, xem callout 🔗 ở đầu bài). Các khác biệt chính giữa bản Pāḷi và SĀ 280 (và mảnh Sanskrit):
 
 | Điểm | MN150 (Pāḷi) | SĀ 280 (Hán) |
 |---|---|---|
@@ -149,3 +151,4 @@ Mảnh Sanskrit (theo Anālayo) còn giữ được phần công thức danh hi�
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn150/en/sujato)
 - Chú giải: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — Papañcasūdanī, Nagaravindeyyasuttavaṇṇanā (bản Thái–Việt, sudhamma.net)
 - Đối chiếu: Anālayo, *A Comparative Study of the Majjhima-nikāya*, vol. 2, tr. 843–846.
+- Bài song tạng Hán tương đương: [SA280 - Kinh Tần-đầu Thành (Tạp A-hàm)](/blog/sa280-kinh-tan-dau-thanh/)

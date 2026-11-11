@@ -14,6 +14,8 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại Kajaṅgalā, trong một rừng trúc, thanh niên Bà-la-môn Uttara thưa với [Đức Phật](/tra-cuu/duc-phat/) rằng thầy mình — Bà-la-môn Pārāsariya — dạy [tu tập các căn](/tra-cuu/can-tu-tap/) nghĩa là "mắt không thấy sắc, tai không nghe tiếng". Thế Tôn bác ngay: nếu vậy thì người mù, người điếc đã là người tu tập các căn mất rồi. Uttara ngồi im, cúi mặt. Nhân đó, Thế Tôn gọi [Tôn giả Ānanda](/tra-cuu/ananda/) và giảng **vô thượng căn tu tập** trong giới luật bậc Thánh qua **ba hạng người**: (1) bậc Thánh đã tu tập viên mãn — khi sáu căn gặp sáu trần, khả ý và bất khả ý vừa khởi liền đoạn diệt, [xả](/tra-cuu/upekkha/) an trú, nhanh như chớp mắt; (2) [bậc hữu học](/tra-cuu/sekha/) còn đang đi trên đường — nhàm chán, hổ thẹn, ghét bỏ các cảm thọ ấy; (3) bậc Thánh làm chủ được tưởng, muốn thấy tịnh thấy bất tịnh hay an trú xả tùy ý. Kinh khép lại bằng lời sách tấn quen thuộc: đây là gốc cây, đây là nhà trống, hãy thiền tư, chớ phóng dật. Đây là **bài kinh cuối cùng của toàn bộ Trung Bộ**.
 
+> 🔗 **Song tạng:** Bản Hán tương đương — [SA282 - Kinh Chư Căn Tu (Tạp A-hàm 282)](/blog/sa282-kinh-chu-can-tu/). Khác lớn nhất: ba kiểu tu căn trùng nội dung nhưng SA282 **đảo thứ tự** — chính sáu ảnh dụ "xả khởi tức khắc" của MN152 (vô thượng căn tu tập) lại được bản Hán xếp vào phần *Thánh đệ tử tu căn*, còn năm cách làm chủ tưởng thì thành phần *vô thượng tu căn*.
+
 ## Bối cảnh
 
 Kinh mở đầu không có chuyện dẫn nhập dài. Thế Tôn đang trú ở **Kajaṅgalā** (bản Việt phiên là *Kajangala*), tại một khu rừng trúc rậm — chữ Pāḷi *suveḷuvana* mà Chú giải giải là rừng của một loại cây *suveḷu* mọc thành lùm lớn. Một thanh niên Bà-la-môn tên **Uttara**, đệ tử của Bà-la-môn **Pārāsariya** (bản Việt: *Pasariya*), tìm đến chào hỏi rồi ngồi xuống một bên. Trong kinh, Thế Tôn gọi Uttara là *māṇava* — "thanh niên" (người trẻ dòng Bà-la-môn đang theo học), còn Uttara gọi Thế Tôn là *bho Gotama* — "Tôn giả Gotama", cách xưng hô của người ngoài đạo.
@@ -201,7 +203,7 @@ Hai dòng trên là ký hiệu kết tập của các nhà biên tập (không p
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN152 **không có bản Hán tạng A-hàm song song** đã được xác định (khác với nhiều kinh Trung Bộ có bản Trung A-hàm tương đương). Vì vậy bài này **không có callout Song tạng**, và phần đối chiếu chỉ dừng ở các bản dịch cùng hệ Pāḷi (bản Anh của Bhikkhu Sujato, Bhikkhu Bodhi). Nếu về sau xác định được bản Hán hay Sanskrit tương đương, sẽ bổ sung đối chiếu — hiện **chưa đối chiếu** tạng khác.
+Theo danh mục tương đương của SuttaCentral (tra ngày 11/11/2026), MN152 có một bản Hán song song là [SA282 - Kinh Chư Căn Tu](/blog/sa282-kinh-chu-can-tu/) (Tạp A-hàm 282, <span class="han">諸根修</span>) — cùng nhân vật Uttara – Pārāsariya – Ānanda, cùng đòn bác "người mù, người điếc", cùng ba kiểu tu căn (chi tiết đối chiếu xem ở bài SA282). Khác chính là **thứ tự và cách gán nhãn ba kiểu**: sáu ảnh dụ "xả khởi tức khắc" ở MN152 (vô thượng căn tu tập) được bản Hán xếp vào phần *Thánh đệ tử tu căn*, còn năm cách làm chủ tưởng lại thành phần *vô thượng tu căn*. Ngoài bản Hán này, các bản Sanskrit/Tây Tạng tương đương (nếu có) **chưa đối chiếu**; phần đối chiếu còn lại chỉ dừng ở các bản dịch cùng hệ Pāḷi (bản Anh của Bhikkhu Sujato, Bhikkhu Bodhi).
 
 Bản Chú giải (Papañcasūdanī) được dùng cho phần Giải thích và Bối cảnh ở trên (giải nghĩa *suveḷuvana*, *vipassanupekkhā*, năm cách an trú), trích theo bản Thái–Việt trên sudhamma.net; bản web này **không ghi số trang** nên không dẫn số trang.
 
@@ -219,6 +221,7 @@ Bản Chú giải (Papañcasūdanī) được dùng cho phần Giải thích và
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/mn152/pli/ms](https://suttacentral.net/mn152/pli/ms)
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn152/vi/minh_chau](https://suttacentral.net/mn152/vi/minh_chau)
 - English — Bhikkhu Sujato, *The Development of the Faculties*: [suttacentral.net/mn152/en/sujato](https://suttacentral.net/mn152/en/sujato)
+- Bài song tạng Hán tương đương: [SA282 - Kinh Chư Căn Tu (Tạp A-hàm 282)](/blog/sa282-kinh-chu-can-tu/)
 - Danh mục kinh tương đương: [suttacentral.net/mn152](https://suttacentral.net/mn152) (API parallels, tra ngày 28/10/2026)
 - Chú giải (Papañcasūdanī), bản Thái–Việt: [Kinh số 152 — Giải thích Kinh Sự Phát Triển Quyền (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-152-giai-thich-kinh-su-phat-trien-quyen.html) (bài này có trích "theo Chú giải"; bản web không ghi số trang)
 - Chú Giải Trung Bộ Kinh, bản Việt: [vietheravada.net (PDF)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

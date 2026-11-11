@@ -3,6 +3,8 @@ term: "Xả (upekkhā)"
 type: thuat-ngu
 summary: "Tâm quân bình, không nghiêng theo ưa hay ghét. Trong MN152 là xả của tuệ quán (vipassanupekkhā), đi liền chánh niệm tỉnh giác — không phải sự dửng dưng vô cảm."
 posts:
+  - slug: "sa282-kinh-chu-can-tu"
+    title: "SA282 - Kinh Chư Căn Tu"
   - slug: "mn152-kinh-can-tu-tap-indriyabhavana"
     title: "MN152 - Kinh Căn Tu Tập"
 related:

@@ -3,6 +3,8 @@ term: "Căn tu tập (indriyabhāvanā)"
 type: thuat-ngu
 summary: "Sự tu tập / phát triển các căn (sáu giác quan). Theo MN152, không phải ngăn căn tiếp xúc với trần, mà làm chủ phản ứng của tâm để xả khởi lên và an trú."
 posts:
+  - slug: "sa282-kinh-chu-can-tu"
+    title: "SA282 - Kinh Chư Căn Tu"
   - slug: "mn152-kinh-can-tu-tap-indriyabhavana"
     title: "MN152 - Kinh Căn Tu Tập"
 related:
