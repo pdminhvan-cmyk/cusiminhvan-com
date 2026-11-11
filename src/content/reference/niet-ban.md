@@ -25,6 +25,8 @@ posts:
     title: "Từ xuất gia đến thành đạo: bài học cho người cư sĩ"
   - slug: "mn1-kinh-phap-mon-can-ban"
     title: "MN1 — Kinh Pháp Môn Căn Bản"
+  - slug: "sa1248-kinh-chan-bo"
+    title: "SA1248 - Kinh Chăn Bò (Tạp A-hàm 1248)"
 related:
   - label: "MN1 — Pāḷi"
     url: "https://suttacentral.net/mn1/pli/ms"

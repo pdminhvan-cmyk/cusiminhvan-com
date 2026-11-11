@@ -22,6 +22,8 @@ posts:
     title: "MN115 - Kinh Đa Giới"
   - slug: "ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh"
     title: "MA28 - Kinh Giáo Hóa Bịnh"
+  - slug: "sa1248-kinh-chan-bo"
+    title: "SA1248 - Kinh Chăn Bò (Tạp A-hàm 1248)"
 related:
   - label: "Anāthapiṇḍika (Cấp Cô Độc)"
     url: "/tra-cuu/anathapindika/"

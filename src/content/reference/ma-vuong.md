@@ -16,6 +16,8 @@ posts:
     title: "MN18 — Kinh Mật Hoàn"
   - slug: "ma115-kinh-mat-hoan-du-mat-hoan-du-kinh"
     title: "MA115 — Kinh Mật Hoàn Dụ"
+  - slug: "sa1248-kinh-chan-bo"
+    title: "SA1248 - Kinh Chăn Bò (Tạp A-hàm 1248)"
 related:
   - label: "Digital Pāḷi Dictionary: māra"
     url: "https://www.dpdict.net/"

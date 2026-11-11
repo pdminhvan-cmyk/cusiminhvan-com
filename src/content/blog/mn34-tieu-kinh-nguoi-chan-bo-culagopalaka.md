@@ -2,6 +2,7 @@
 title: "MN34 - Tiểu Kinh Người Chăn Bò (Cūḷagopālaka Sutta)"
 description: "Đức Phật ví người thầy không thấu suốt đời này và đời sau như kẻ chăn bò vô trí lùa đàn qua chỗ không bến — cả đàn chết giữa dòng sông Hằng."
 pubDate: 2026-10-24T09:00:00+07:00
+updatedDate: 2026-11-11T09:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
 tags: ["trung bộ", "mn34", "cūḷagopālaka", "người chăn bò", "bốn quả thánh", "kiết sử", "ma vương", "ẩn dụ"]
@@ -13,6 +14,8 @@ draft: false
 ---
 
 > **Tóm tắt nhanh:** Bên bờ sông Hằng ở xứ Vajjī, [Đức Phật](/tra-cuu/duc-phat/) kể chuyện hai người chăn bò xứ Magadha. Người **vô trí** không dò bờ, lùa đàn bò qua chỗ không có bến lội — cả đàn xô nhau chết giữa dòng; cũng vậy, ai nghe theo vị thầy không khéo biết đời này, đời sau, cõi [Ma vương](/tra-cuu/ma-vuong/) và cõi tử thần thì gặp bất hạnh lâu dài. Người **có trí** dò kỹ hai bờ, lùa bò qua chỗ có bến theo thứ tự từ con khỏe đến con yếu — cả đàn, đến cả con bê mới sinh, đều sang bờ an toàn. Từ hình ảnh ấy, Đức Phật xếp **năm hạng** cắt ngang dòng Ma vương sang bờ [Niết-bàn](/tra-cuu/niet-ban/): [A-la-hán](/tra-cuu/a-la-han/), [Bất lai](/tra-cuu/bat-lai/), [Nhất lai](/tra-cuu/nhat-lai/), [Dự lưu](/tra-cuu/du-luu/), và người tùy pháp hành – tùy tín hành. Kinh kết bằng lời Phật tự nhận mình là người chăn bò khéo biết cả hai bờ, cùng một bài kệ về cửa bất tử đã rộng mở.
+
+> 🔗 **Song tạng:** Bản Hán tương đương — [SA1248 - Kinh Chăn Bò (Tạp A-hàm 1248)](/blog/sa1248-kinh-chan-bo/). Bản Hán nêu đích danh người chăn ngu là **lục sư ngoại đạo** (Phú-lan-na Ca-diếp…) và chỉ chia **bốn hạng** Thánh — gộp con nghé mới sanh vào Dự lưu; bản Pāḷi này có **năm hạng** (thêm hạng tùy pháp hành – tùy tín hành).
 
 ## Bối cảnh
 
@@ -167,8 +170,9 @@ Mặt kia, ẩn dụ con bê mới sinh an ủi người sơ cơ: không phải 
 
 ## Đối chiếu các tạng
 
-- **Hán tạng (Trung A-hàm):** Theo danh mục của site và kho Trung A-hàm hiện có, **MN34 không có bản Trung A-hàm tương đương** (mục `parallels_ma` để trống). Vì vậy bài này không có callout "Song tạng".
-- **Các bản khác:** Ẩn dụ "người chăn bò qua sông" và cách phân hạng Thánh theo kiết sử cũng xuất hiện rải rác trong các bộ A-hàm/Nikāya khác (vd nhóm Tạp A-hàm), song SuttaCentral không xếp một bản nào là tương đương trọn vẹn với MN34; các bản ấy **chưa đối chiếu** trong bài này.
+- **Hán tạng (Tạp A-hàm):** Bản tương đương **đầy đủ** là [SA1248 - Kinh Chăn Bò](/blog/sa1248-kinh-chan-bo/) trong Tạp A-hàm (Saṃyukta Āgama, Hán dịch Cầu-na Bạt-đà-la, Taishō T99) — cùng một bài giảng về người chăn bò đưa đàn qua sông Hằng, cắt ngang dòng Ma vương sang bờ kia. Khác biệt chính: bản Hán thuyết tại Trúc Lâm (Vương xá), nêu đích danh người chăn ngu là lục sư ngoại đạo và người chăn khéo là Như Lai, và chỉ chia **bốn hạng** Thánh (con nghé mới sanh ứng với Dự lưu) thay vì năm hạng như bản Pāḷi. Xem callout "Song tạng" ở đầu bài và bảng đối chiếu trong bài SA1248.
+- **Trung A-hàm:** MN34 không có bản Trung A-hàm (MA) tương đương (mục `parallels_ma` để trống).
+- **Các bản khác:** Ẩn dụ "người chăn bò qua sông" và cách phân hạng Thánh theo kiết sử cũng xuất hiện rải rác trong các bộ A-hàm/Nikāya khác; ngoài SA1248, các bản khác **chưa đối chiếu** trong bài này.
 - **English:** *The Shorter Discourse on the Cowherd* (Bhikkhu Sujato).
 
 ## Tra cứu trong bài
@@ -184,4 +188,5 @@ Mặt kia, ẩn dụ con bê mới sinh an ủi người sơ cơ: không phải 
 - Việt — HT. Thích Minh Châu: [suttacentral.net/mn34/vi/minh_chau](https://suttacentral.net/mn34/vi/minh_chau)
 - English — Bhikkhu Sujato: [suttacentral.net/mn34/en/sujato](https://suttacentral.net/mn34/en/sujato)
 - Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 699–703: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài này chỉ dùng Chú giải cho bối cảnh và giải thích, không trích vào khối chánh tạng)
+- Bài song tạng (Hán): [SA1248 - Kinh Chăn Bò (Tạp A-hàm 1248)](/blog/sa1248-kinh-chan-bo/)
 - Trang kinh: [suttacentral.net/mn34](https://suttacentral.net/mn34)

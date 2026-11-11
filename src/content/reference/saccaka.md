@@ -5,9 +5,13 @@ summary: "Nhà tranh luận nổi tiếng ở Vesālī, con của hai đạo sĩ
 posts:
   - slug: "mn35-tieu-kinh-saccaka-culasaccaka"
     title: "MN35 — Tiểu Kinh Saccaka (Cūḷasaccaka Sutta)"
+  - slug: "sa110-kinh-tat-gia"
+    title: "SA110 — Kinh Tát-giá (Tạp A-hàm 110, song tạng MN35)"
 related:
   - label: "MN35 — Tiểu Kinh Saccaka"
     url: "/blog/mn35-tieu-kinh-saccaka-culasaccaka/"
+  - label: "SA110 — Kinh Tát-giá (Hán, song tạng)"
+    url: "/blog/sa110-kinh-tat-gia/"
   - label: "Vô ngã (anattā)"
     url: "/tra-cuu/vo-nga/"
   - label: "Năm uẩn (pañcakkhandha)"

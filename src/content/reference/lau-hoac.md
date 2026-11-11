@@ -22,6 +22,8 @@ posts:
     title: "MA10 - Kinh Lậu Tận (Trung A-hàm 10)"
   - slug: "mn2-kinh-tat-ca-cac-lau-hoac-sabbasava"
     title: "MN2 - Kinh Tất Cả Các Lậu Hoặc (Sabbāsava Sutta)"
+  - slug: "sa1248-kinh-chan-bo"
+    title: "SA1248 - Kinh Chăn Bò (Tạp A-hàm 1248)"
 related:
   - label: "MN2 — Kinh Tất Cả Các Lậu Hoặc"
     url: "/blog/mn2-kinh-tat-ca-cac-lau-hoac-sabbasava/"

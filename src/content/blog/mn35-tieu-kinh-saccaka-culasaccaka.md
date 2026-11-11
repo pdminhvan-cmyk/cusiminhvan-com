@@ -9,10 +9,13 @@ work: "Majjhima Nikāya (Trung Bộ)"
 heroImage: "/images/posts/mn35-hero-v3.webp"
 heroAlt: "Saccaka tranh luận trước Đức Phật giữa hội chúng Licchavi — Tiểu Kinh Saccaka, MN35"
 source: "SuttaCentral — MN 35 (Cūḷasaccaka Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
+updatedDate: 2026-11-11T07:42:00+07:00
 draft: false
 ---
 
 > **Tóm tắt nhanh:** [Saccaka](/tra-cuu/saccaka/), một nhà tranh luận kiêu hãnh ở [Vesālī](/tra-cuu/vesali/), khoe rằng không ai đối thoại với ông mà không run sợ toát mồ hôi, rồi kéo năm trăm người [Licchavi](/tra-cuu/vesali/) đến thách luận với Đức Phật. Ông chủ trương **[năm uẩn](/tra-cuu/ngu-uan/) là tự ngã**. Đức Phật hỏi ngược một câu giản dị: nếu sắc (thọ, tưởng, hành, thức) thật là "ta", thì ông có **quyền hành** bắt nó "phải thế này, đừng thế kia" không? Hỏi đủ năm uẩn, Saccaka đều phải đáp "Thưa không" — tự ngã mà không làm chủ được thì đâu phải tự ngã. Qua ba bước **[vô thường](/tra-cuu/vo-thuong/) → [khổ](/tra-cuu/kho/) → [vô ngã](/tra-cuu/vo-nga/)**, Đức Phật cho thấy chấp năm uẩn là "ta" chỉ là chấp lấy khổ. Cuối cùng Saccaka nhận thua, thỉnh Phật thọ thực; và ngay cả bữa cúng ấy, Đức Phật vẫn nói thẳng: ông vẫn chưa ly tham–sân–si.
+
+> 🔗 **Song tạng:** Bản Hán tương đương — [SA110 - Kinh Tát-giá (Tạp A-hàm 110)](/blog/sa110-kinh-tat-gia/). Bản Hán gộp câu hỏi "quyền hành / tự tại" về năm uẩn thành một (thay vì hỏi lần lượt từng uẩn), thêm nhịp lìa/chưa lìa tham, và khép lại bằng một bài kệ tán Phật mà bản Pāḷi không có.
 
 ## Bối cảnh
 
@@ -366,7 +369,7 @@ Một lưu ý về bản dịch: ở mạch §21, bản Việt của HT. Thích 
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** Bài kinh này **chưa tra thấy một bản Trung A-hàm tương đương trực tiếp** trong kho đang dùng; mẩu chuyện Saccaka tranh luận về vô ngã cũng xuất hiện rải rác trong truyền thống Hán nhưng chưa đối chiếu từng đoạn — ghi **chưa đối chiếu**.
+- **Hán tạng:** Bản tương đương là **[SA110 — Kinh Tát-giá (Tạp A-hàm 110)](/blog/sa110-kinh-tat-gia/)** (SuttaCentral nhóm "sa-mn"), đã đối chiếu từng đoạn. Khác biệt chính: bản Hán đặt tại ao Di-hầu (Vesālī); gộp câu hỏi "tự tại" năm uẩn thành một rồi chuyển ngay sang chuỗi vô thường–khổ; thêm nhịp lìa/chưa lìa tham và ví dụ thân bệnh khổ; không có chi tiết giọt mồ hôi trán Saccaka (thay bằng vén ngực); và có bài kệ tán Phật ở cuối mà bản Pāḷi không có. Ba pháp vô thượng bản Hán là "Trí – Giải thoát – Giải thoát tri kiến" (Pāḷi: Kiến – Đạo – Giải thoát).
 - **Pāḷi liên quan:** Ngay sau kinh này là **MN36 — Đại Kinh Saccaka** (*Mahāsaccaka Sutta*), cùng nhân vật Saccaka nhưng bàn về thân tu và tâm tu, có đoạn Đức Phật kể lại khổ hạnh và sự giác ngộ.
 - **English:** *The Shorter Discourse With Saccaka* (Bhikkhu Sujato).
 
@@ -385,3 +388,4 @@ Một lưu ý về bản dịch: ở mạch §21, bản Việt của HT. Thích 
 - English — Bhikkhu Sujato: [suttacentral.net/mn35/en/sujato](https://suttacentral.net/mn35/en/sujato)
 - Chú giải (Papañcasūdanī), bản Việt *Chú Giải Trung Bộ Kinh*, tr. 704–727: [vietheravada.net/ebook/chugiaitrungbokinh.pdf](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 - Trang kinh: [suttacentral.net/mn35](https://suttacentral.net/mn35)
+- Bài song tạng (Hán): [SA110 — Kinh Tát-giá (Tạp A-hàm 110)](/blog/sa110-kinh-tat-gia/)

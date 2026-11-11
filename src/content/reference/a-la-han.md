@@ -45,6 +45,8 @@ posts:
     title: "MN1 — Kinh Pháp Môn Căn Bản"
   - slug: "mn41-kinh-saleyyaka-saleyyaka"
     title: "MN41 - Kinh Sāleyyaka"
+  - slug: "sa1248-kinh-chan-bo"
+    title: "SA1248 - Kinh Chăn Bò (Tạp A-hàm 1248)"
 related:
   - label: "MN1 — Pāḷi"
     url: "https://suttacentral.net/mn1/pli/ms"

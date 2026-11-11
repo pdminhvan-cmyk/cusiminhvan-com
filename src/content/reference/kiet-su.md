@@ -18,6 +18,8 @@ posts:
     title: "MA10 - Kinh Lậu Tận (Trung A-hàm 10)"
   - slug: "mn34-tieu-kinh-nguoi-chan-bo-culagopalaka"
     title: "MN34 - Tiểu Kinh Người Chăn Bò"
+  - slug: "sa1248-kinh-chan-bo"
+    title: "SA1248 - Kinh Chăn Bò (Tạp A-hàm 1248)"
 related:
   - label: "Dự lưu (Tu-đà-hoàn)"
     url: "/tra-cuu/du-luu/"

@@ -3,6 +3,8 @@ term: "Vesālī (Tỳ-xá-ly)"
 type: dia-danh
 summary: "Kinh đô của liên bang Licchavi (xứ Vajjī); nơi Đức Phật thuyết Đại Kinh Sư Tử Hống."
 posts:
+  - slug: "sa110-kinh-tat-gia"
+    title: "SA110 — Kinh Tát-giá (Tạp A-hàm 110, song tạng MN35)"
   - slug: "ma217-kinh-bat-thanh-bat-thanh-kinh"
     title: "MA217 - Kinh Bát Thành (Trung A-hàm 217, tương đương MN52)"
   - slug: "mn12-dai-kinh-su-tu-hong-mahasihanada"
