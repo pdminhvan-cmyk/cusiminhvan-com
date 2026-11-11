@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["Tusita", "Đâu-suất", "Đâu-suất thiên"]
 summary: "Một cõi trời thuộc Dục giới; nơi ông Cấp Cô Độc tái sinh sau khi mệnh chung (MN143)."
 posts:
+  - slug: "sa1043-kinh-be-la-ma"
+    title: "SA1043 - Kinh Bề-la-ma (Tạp A-hàm 1043, tương đương MN42)"
   - slug: "ma27-kinh-pham-chi-da-nhien-pham-chi-da-nhien-kinh"
     title: "MA27 - Kinh Phạm Chí Đà-nhiên"
   - slug: "mn143-kinh-giao-gioi-cap-co-doc-anathapindikovada"

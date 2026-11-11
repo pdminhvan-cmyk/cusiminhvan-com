@@ -3,6 +3,10 @@ term: "Đức Phật (Thế Tôn · Gotama)"
 type: nhan-vat
 summary: "Bậc Chánh Đẳng Giác, người thuyết MN1 tại Ukkaṭṭhā."
 posts:
+  - slug: "sa1042-kinh-be-la-ma"
+    title: "SA1042 - Kinh Bề-la-ma (Tạp A-hàm 1042, tương đương MN41)"
+  - slug: "sa1249-kinh-chan-bo"
+    title: "SA1249 - Kinh Chăn Bò (Tạp A-hàm 1249, tương đương MN33)"
   - slug: "ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh"
     title: "MA162 - Kinh Phân Biệt Lục Giới (Trung A-hàm 162)"
   - slug: "ma165-kinh-on-tuyen-lam-thien-on-tuyen-lam-thien-kinh"
@@ -87,8 +91,6 @@ posts:
     title: "MN41 - Kinh Sāleyyaka"
   - slug: "ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh"
     title: "MA169 - Kinh Câu-lâu-sấu Vô Tránh"
-  - slug: "sa1248-kinh-chan-bo"
-    title: "SA1248 - Kinh Chăn Bò (Tạp A-hàm 1248)"
 related:
   - label: "MN1 — Kinh Pháp Môn Căn Bản"
     url: "/blog/mn1-kinh-phap-mon-can-ban/"

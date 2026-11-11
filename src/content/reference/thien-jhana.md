@@ -3,6 +3,8 @@ term: "Thiền (jhāna)"
 type: thuat-ngu
 summary: "Các tầng định sâu: từ Thiền thứ nhất (có tầm có tứ, hỷ lạc do ly dục sanh) đến Thiền thứ tư (xả niệm thanh tịnh)."
 posts:
+  - slug: "sa1042-kinh-be-la-ma"
+    title: "SA1042 - Kinh Bề-la-ma (Tạp A-hàm 1042, tương đương MN41)"
   - slug: "ma79-kinh-huu-thang-thien-huu-thang-thien-kinh"
     title: "MA79 - Kinh Hữu Thắng Thiên"
   - slug: "ma190-kinh-tieu-khong-tieu-khong-kinh"

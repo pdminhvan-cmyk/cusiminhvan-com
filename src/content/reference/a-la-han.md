@@ -3,6 +3,8 @@ term: "A-la-hán (arahant / khīṇāsava)"
 type: thuat-ngu
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "sa1042-kinh-be-la-ma"
+    title: "SA1042 - Kinh Bề-la-ma (Tạp A-hàm 1042, tương đương MN41)"
   - slug: "ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh"
     title: "MA162 - Kinh Phân Biệt Lục Giới (Trung A-hàm 162)"
   - slug: "ma34-kinh-bac-cau-la-bac-cau-la-kinh"
@@ -45,8 +47,6 @@ posts:
     title: "MN1 — Kinh Pháp Môn Căn Bản"
   - slug: "mn41-kinh-saleyyaka-saleyyaka"
     title: "MN41 - Kinh Sāleyyaka"
-  - slug: "sa1248-kinh-chan-bo"
-    title: "SA1248 - Kinh Chăn Bò (Tạp A-hàm 1248)"
 related:
   - label: "MN1 — Pāḷi"
     url: "https://suttacentral.net/mn1/pli/ms"

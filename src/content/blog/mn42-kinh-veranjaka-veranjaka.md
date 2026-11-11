@@ -16,6 +16,8 @@ draft: false
 
 > 🔗 **Kinh song đôi:** Đây là bản gần như sinh đôi của [MN41 - Kinh Sāleyyaka](/blog/mn41-kinh-saleyyaka-saleyyaka/). Khác biệt lớn nhất: MN41 giảng theo *Pháp* (sự hành phi pháp), còn MN42 giảng theo *con người* (hạng người hành phi pháp) — theo Chú giải, đó là chỗ duy nhất hai kinh khác nhau.
 
+> 🔗 **Song tạng:** Bản Hán Tạp A-hàm tương đương — [SA1043 - Kinh Bề-la-ma (Tạp A-hàm 1043)](/blog/sa1043-kinh-be-la-ma/). Bản Hán **rút gọn** thân kinh (ghi "nói đầy đủ như kinh trên", trỏ về SA1042) và đổi người nghe thành đoàn Bà-la-môn làng Bề-la-ma đến thật long trọng; cụm Hán SA1042 + SA1043 ứng với cụm Pāḷi MN41 + MN42.
+
 ## Bối cảnh
 
 Khác với MN41 xảy ra trên đường du hành ở nước Kosala, MN42 đặt tại **Sāvatthī, ở [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), tịnh xá ông [Cấp Cô Độc](/tra-cuu/anathapindika/)** — trú xứ quen thuộc của Thế Tôn. Người đến nghe pháp là *verañjakā brāhmaṇagahapatikā* — "các Bà-la-môn và gia chủ người Verañjā" (tên kinh *Verañjaka* nghĩa là "những người ở Verañjā"); họ không sống ở Sāvatthī mà chỉ ghé lại *"vì một vài công việc"* (*kenacideva karaṇīyena*). Trong kinh, Thế Tôn gọi họ là *gahapatayo* — "này các Gia chủ", còn họ gọi Ngài là *bho Gotama* — "Tôn giả Gotama", cách xưng hô của người ngoài đạo, giữ nguyên cho đến lời quy y.
@@ -260,7 +262,7 @@ Bản Pāḷi còn dòng kết *"Verañjakasuttaṁ niṭṭhitaṁ dutiyaṁ"* 
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MN42 là **bản sinh đôi Pāḷi** của [MN41 Sāleyyaka](/blog/mn41-kinh-saleyyaka-saleyyaka/); cả hai cùng được ghép với **SĀ 1042** và **SĀ 1043** (Tạp A-hàm, T99) và với một bản của Tăng Chi (xếp loại "tương tự"). MN42 **không có bản tương đương trong Trung A-hàm**, nên site không có bài song tạng Hán cho kinh này; hai bản Tạp A-hàm nằm ngoài kho nguồn của site: bài này **chưa đối chiếu nguyên văn Hán**. Các điểm so sánh dưới đây lấy theo nghiên cứu của Anālayo (*A Comparative Study of the Majjhima-nikāya*, tập 1, tr. 263–268; thứ cấp), người bàn MN41 và MN42 chung một chương.
+Theo danh mục tương đương của SuttaCentral, MN42 là **bản sinh đôi Pāḷi** của [MN41 Sāleyyaka](/blog/mn41-kinh-saleyyaka-saleyyaka/); cả hai cùng được ghép với **SĀ 1042** và **[SĀ 1043 - Kinh Bề-la-ma](/blog/sa1043-kinh-be-la-ma/)** (Tạp A-hàm, T99) và với một bản của Tăng Chi (xếp loại "tương tự"). MN42 **không có bản tương đương trong Trung A-hàm** (Madhyama-āgama); bản Hán gần nhất là hai kinh Tạp A-hàm vừa nêu — nay **[SĀ 1043 đã có bài riêng](/blog/sa1043-kinh-be-la-ma/)** trên site (đối chiếu nguyên văn Hán ở bài đó), còn **SĀ 1042 chưa đối chiếu nguyên văn Hán** tại đây. Các điểm so sánh dưới đây lấy theo nghiên cứu của Anālayo (*A Comparative Study of the Majjhima-nikāya*, tập 1, tr. 263–268; thứ cấp), người bàn MN41 và MN42 chung một chương.
 
 Khác biệt giữa **MN42 và MN41** rất ít và đã nêu ở trên: (1) **nơi chốn** — MN42 ở Kỳ-đà-lâm, Sāvatthī, người nghe là người Verañjā đang ghé Sāvatthī vì có việc (mn42:1.2, 2.1), trong khi MN41 xảy ra ở làng Sālā nước Kosala; (2) MN42 **không nói số Tỷ-kheo** đi cùng (vì Thế Tôn đang trú, không du hành); (3) ở phần giảng rộng, MN42 dùng *adhammacārī visamacārī* ("hạng người hành phi pháp") thay vì *adhammacariyā visamacariyā* ("sự hành phi pháp") của MN41 — đúng như Chú giải phân biệt *puggalādhiṭṭhāna* và *dhammādhiṭṭhāna*. Anālayo đặt câu hỏi hai kinh có phải một bài bị chép đôi hay không, và nghiêng về khả năng đây là hai lần giảng riêng, vì truyền bản Hán cũng giữ hai bản thành một cặp liền nhau (tr. 266–268).
 
@@ -283,5 +285,5 @@ Về **bản Hán** (theo Anālayo, chưa đối chiếu nguyên văn): hai bả
 - Bản Anh: [Bhikkhu Sujato, *The People of Verañjā* — SuttaCentral](https://suttacentral.net/mn42/en/sujato)
 - Chú giải: [Chú Giải Trung Bộ Kinh, bản Việt (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — Giải Thích Kinh Verañjaka (*Verañjakasuttavaṇṇanā*), tr. 811–812 (số trang theo mốc trang của tệp trong kho nguồn).
 - Kinh sinh đôi: [MN 41 — Sāleyyaka Sutta (SuttaCentral)](https://suttacentral.net/mn41/pli/ms)
-- Bản Hán (ngoài kho, chưa đối chiếu nguyên văn): [SĀ 1042](https://suttacentral.net/sa1042/lzh/taisho) · [SĀ 1043](https://suttacentral.net/sa1043/lzh/taisho) — SuttaCentral
+- Bài song tạng Hán trên site: [SA1043 - Kinh Bề-la-ma (Tạp A-hàm)](/blog/sa1043-kinh-be-la-ma/) — nguyên văn Hán: [SĀ 1042](https://suttacentral.net/sa1042/lzh/taisho) · [SĀ 1043](https://suttacentral.net/sa1043/lzh/taisho) (SuttaCentral)
 - Anālayo, *A Comparative Study of the Majjhima-nikāya*, tập 1, Dharma Drum, 2011, tr. 263–268 (chương MN 41 & MN 42) — thứ cấp.
