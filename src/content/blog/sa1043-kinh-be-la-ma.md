@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tạp a-hàm", "sa1043", "bề-la-ma", "mười nghiệp đạo", "thập thiện", "tái sinh", "cõi trời", "nghiệp", "bà-la-môn"]
 work: "Tạp A-hàm (Saṃyukta Āgama)"
-heroImage: "/images/posts/sa1043-hero-v1.webp"
+heroImage: "/images/posts/sa1043-hero-v2.webp"
 heroAlt: "Đoàn Bà-la-môn làng Bề-la-ma cưỡi xe ngựa trắng, cầm lọng vàng và bình nước vàng ra rừng Thân-thứ hỏi Đức Phật — Kinh Bề-la-ma, SA1043 (Tạp A-hàm)"
 source: "SuttaCentral — SA 1043 (雜阿含, 鞞羅磨), Hán tạng Taishō T2 no.99 (T 0273a29–0273b09), Cầu-na Bạt-đà-la dịch; bản Việt Thích Đức Thắng dịch, Tuệ Sỹ hiệu đính & chú thích"
 draft: false

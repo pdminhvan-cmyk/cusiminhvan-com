@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tạp a-hàm", "sa964", "vacchagotta", "bà-sa", "xuất gia", "chỉ quán", "tam minh", "a-la-hán", "song tạng"]
 work: "Tạp A-hàm (Saṃyukta Āgama)"
-heroImage: "/images/posts/sa964-hero-v1.webp"
+heroImage: "/images/posts/sa964-hero-v2.webp"
 heroAlt: "Du sĩ họ Bà-sa thỉnh pháp bên Đức Phật ở Trúc viên Ca-lan-đà, thành Vương Xá — Kinh Xuất Gia, SA964 (Tạp A-hàm)"
 source: "SuttaCentral — SA 964 (雜阿含, 出家), Hán tạng Taishō T2 no.99 (T 0246b–0247c), Cầu-na Bạt-đà-la dịch; bản Việt Thích Đức Thắng dịch, Tuệ Sỹ hiệu đính"
 draft: false

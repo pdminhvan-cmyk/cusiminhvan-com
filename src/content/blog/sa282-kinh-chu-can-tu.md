@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tạp a-hàm", "sa282", "chư căn tu", "tu căn", "vô thượng tu căn", "sáu căn", "xả", "hữu học", "như thật tri kiến", "a-nan", "uất-đa-la", "căn tu tập"]
 work: "Tạp A-hàm (Saṃyukta Āgama)"
-heroImage: "/images/posts/sa282-hero-v1.webp"
+heroImage: "/images/posts/sa282-hero-v2.webp"
 heroAlt: "Đức Phật dạy Tôn giả A-nan về tu căn vô thượng bên rừng Mâu-chân-lân-đà, trước mặt thanh niên Bà-la-môn Uất-đa-la; Kinh Chư Căn Tu, SA282 (Tạp A-hàm)"
 source: "SuttaCentral — SA 282 (雜阿含, 諸根修), Hán tạng Taishō T2 no.99 (T 0078a22–0079a18), Cầu-na Bạt-đà-la dịch; bản Việt Thích Đức Thắng dịch, Tuệ Sỹ hiệu đính"
 draft: false

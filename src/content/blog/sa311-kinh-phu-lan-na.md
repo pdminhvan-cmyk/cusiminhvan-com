@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tạp a-hàm", "sa311", "phú-lan-na", "puṇṇa", "sáu căn", "kham nhẫn", "nhẫn nhục", "thâu-lô-na"]
 work: "Tạp A-hàm (Saṃyukta Āgama)"
-heroImage: "/images/posts/sa311-hero-v1.webp"
+heroImage: "/images/posts/sa311-hero-v2.webp"
 heroAlt: "Tôn giả Phú-lan-na đứng an nhiên giữa dân xứ Thâu-lô-na hung bạo — Kinh Phú-lan-na, SA311 (Tạp A-hàm)"
 source: "SuttaCentral — SA 311 (雜阿含, 富樓那), Hán tạng Taishō T2 no.99 (T 0089b–c), Cầu-na Bạt-đà-la dịch; bản Việt Thích Đức Thắng dịch, Tuệ Sỹ hiệu đính"
 draft: false
