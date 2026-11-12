@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tạp a-hàm", "sa344", "câu-hi-la", "mahākoṭṭhita", "xá-lợi-phất", "chánh kiến", "duyên khởi", "tứ diệu đế", "lậu hoặc", "bốn thức ăn"]
 work: "Tạp A-hàm (Saṃyukta Āgama)"
-heroImage: "/images/posts/sa344-hero-v1.webp"
+heroImage: "/images/posts/sa344-hero-v2.webp"
 heroAlt: "Hai Tôn giả Xá-lợi-phất và Ma-ha Câu-hi-la ngồi luận đạo trên núi Kỳ-xà-quật — Kinh Câu-hi-la, SA344 (Tạp A-hàm)"
 source: "SuttaCentral — SA 344 (雜阿含, 拘絺羅), Hán tạng Taishō T2 no.99 (T 0094b–0095b), Cầu-na Bạt-đà-la dịch; bản Việt Thích Đức Thắng dịch, Tuệ Sỹ hiệu đính"
 draft: false

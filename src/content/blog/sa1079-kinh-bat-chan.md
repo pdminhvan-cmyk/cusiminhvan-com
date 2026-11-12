@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tạp a-hàm", "sa1079", "bạt-chẩn", "gò mả", "gò mối", "ẩn dụ", "năm triền cái", "ngã mạn", "lậu hoặc", "thiền định"]
 work: "Tạp A-hàm (Saṃyukta Āgama)"
-heroImage: "/images/posts/sa1079-hero-v1.webp"
+heroImage: "/images/posts/sa1079-hero-v2.webp"
 heroAlt: "Người trí cầm gươm đào gò mả ban đêm bốc khói, ban ngày bốc lửa bên bờ sông — Kinh Bạt-chẩn, SA1079 (Tạp A-hàm)"
 source: "SuttaCentral — SA 1079 (雜阿含, 丘塚), Hán tạng Taishō T2 no.99, Cầu-na Bạt-đà-la dịch; bản Việt Thích Đức Thắng dịch, Tuệ Sỹ hiệu đính"
 draft: false

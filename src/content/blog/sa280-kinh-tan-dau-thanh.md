@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tạp a-hàm", "sa280", "tần-đầu thành", "sáu căn", "cung kính", "viễn ly", "ly tham"]
 work: "Tạp A-hàm (Saṃyukta Āgama)"
-heroImage: "/images/posts/sa280-hero-v1.webp"
+heroImage: "/images/posts/sa280-hero-v2.webp"
 heroAlt: "Đức Phật giảng thước đo cung kính cho các Bà-la-môn, trưởng giả thành Tần-đầu bên rừng Thân-thứ — Kinh Tần-đầu Thành, SA280 (Tạp A-hàm)"
 source: "SuttaCentral — SA 280 (雜阿含, 頻頭城), Hán tạng Taishō T2 no.99 (T 0076c–0077a), Cầu-na Bạt-đà-la dịch; bản Việt Thích Đức Thắng dịch, Tuệ Sỹ hiệu đính"
 draft: false

@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tạp a-hàm", "sa1249", "chăn bò", "mười một pháp", "mahagopalaka", "hộ trì các căn", "bốn niệm xứ", "bát chánh đạo"]
 work: "Tạp A-hàm (Saṃyukta Āgama)"
-heroImage: "/images/posts/sa1249-hero-v1.webp"
+heroImage: "/images/posts/sa1249-hero-v2.webp"
 heroAlt: "Người chăn bò ngồi bên đàn bò lúc chiều, một con bê núp bên bò mẹ — Kinh Chăn Bò, SA1249 (Tạp A-hàm)"
 source: "SuttaCentral — SA 1249 (雜阿含, 牧牛者), Hán tạng Taishō T2 no.99 (T 0342c–0343b), Cầu-na Bạt-đà-la dịch; bản Việt Thích Đức Thắng dịch, Tuệ Sỹ hiệu đính"
 draft: false

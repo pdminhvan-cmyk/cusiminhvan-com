@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tạp a-hàm", "sa1248", "người chăn bò", "bốn quả thánh", "kiết sử", "ma vương", "lục sư ngoại đạo", "ẩn dụ"]
 work: "Tạp A-hàm (Saṃyukta Āgama)"
-heroImage: "/images/posts/sa1248-hero-v1.webp"
+heroImage: "/images/posts/sa1248-hero-v2.webp"
 heroAlt: "Người chăn bò có trí lùa đàn bò vượt sông Hằng theo thứ tự từ con đầu đàn đến con nghé mới sanh — Kinh Chăn Bò, SA1248"
 source: "SuttaCentral — SA 1248 (雜阿含經 1248 牧牛者), Hán dịch Cầu-na Bạt-đà-la, Taishō T99 tr. 0342a–c + bản Việt Tuệ Sỹ – Thích Đức Thắng"
 draft: false

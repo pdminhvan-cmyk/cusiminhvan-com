@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "tap-a-ham"
 tags: ["tạp a-hàm", "sa1042", "bề-la-ma", "mười nghiệp", "thập thiện", "nghiệp đạo", "sinh thiên", "địa ngục", "kosala", "chánh kiến"]
 work: "Tạp A-hàm (Saṃyukta Āgama)"
-heroImage: "/images/posts/sa1042-hero-v1.webp"
+heroImage: "/images/posts/sa1042-hero-v2.webp"
 heroAlt: "Thẻ đề Hán tạng Kinh Bề-la-ma (SA1042, Tạp A-hàm, tương đương MN41) với thư pháp 鞞聞摩 và dòng 十善業跡 → 得生天上 — mười nghiệp lành đưa đến sinh thiên"
 source: "SuttaCentral — SA 1042 (雜阿含, 鞞聞摩), Hán tạng Taishō T2 no.99 (T 0272c18–0273a28), Cầu-na Bạt-đà-la dịch; bản Việt Thích Đức Thắng dịch, Tuệ Sỹ hiệu đính"
 draft: false
