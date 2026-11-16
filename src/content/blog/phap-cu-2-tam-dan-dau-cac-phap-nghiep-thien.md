@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-phap-cu"
 tags: ["pháp cú", "dhammapada", "nghiệp", "tín tâm", "tích truyện pháp cú", "song yếu"]
 source: "SuttaCentral — Dhammapada 2 (Maṭṭhakuṇḍalīvatthu); Chú giải Pháp Cú"
-heroImage: "/images/posts/phap-cu-2-tam-dan-dau-cac-phap-nghiep-thien-hero-v1.webp"
+heroImage: "/images/posts/phap-cu-2-tam-dan-dau-cac-phap-nghiep-thien-hero-v2.webp"
 heroAlt: "Pháp Cú 2 — chàng trai hấp hối bên thềm nhà ngước nhìn hào quang Đức Phật, khởi một niệm tịnh tín trước lúc lìa đời"
 draft: false
 ---

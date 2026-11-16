@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-phap-cu"
 tags: ["pháp cú", "dhammapada", "giác ngộ", "tham ái", "tích truyện pháp cú", "phẩm già"]
 source: "SuttaCentral — Dhammapada 153-154 (Udānavatthu); Chú giải Pháp Cú"
-heroImage: "/images/posts/phap-cu-153-154-loi-khai-hoan-nguoi-lam-nha-hero-v1.webp"
+heroImage: "/images/posts/phap-cu-153-154-loi-khai-hoan-nguoi-lam-nha-hero-v2.webp"
 heroAlt: "Pháp Cú 153-154 — Đức Phật thành đạo dưới cội bồ-đề lúc hừng đông, thốt lời khải hoàn"
 draft: false
 ---

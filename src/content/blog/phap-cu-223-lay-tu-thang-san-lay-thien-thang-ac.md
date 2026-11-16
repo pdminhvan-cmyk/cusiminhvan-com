@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-phap-cu"
 tags: ["pháp cú", "dhammapada", "sân hận", "tâm từ", "tích truyện pháp cú", "phẩm phẫn nộ"]
 source: "SuttaCentral — Dhammapada 223 (Uttarāupāsikavatthu); Chú giải Pháp Cú"
-heroImage: "/images/posts/phap-cu-223-lay-tu-thang-san-lay-thien-thang-ac-hero-v1.webp"
+heroImage: "/images/posts/phap-cu-223-lay-tu-thang-san-lay-thien-thang-ac-hero-v2.webp"
 heroAlt: "Pháp Cú 223 — nữ cư sĩ Uttarā an trú tâm từ, muỗng bơ sôi tạt lên đầu hóa thành nước mát"
 draft: false
 ---

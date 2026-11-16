@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-phap-cu"
 tags: ["pháp cú", "dhammapada", "ái dục", "buông bỏ", "tích truyện pháp cú", "phẩm tham ái"]
 source: "SuttaCentral — Dhammapada 348 (Uggasenavatthu); Chú giải Pháp Cú"
-heroImage: "/images/posts/phap-cu-348-buong-ca-hai-bo-hero-v1.webp"
+heroImage: "/images/posts/phap-cu-348-buong-ca-hai-bo-hero-v2.webp"
 heroAlt: "Pháp Cú 348 — một người đứng lặng trên đầu sào tre cao giữa đám đông, buông tay khỏi quá khứ và tương lai"
 draft: false
 ---

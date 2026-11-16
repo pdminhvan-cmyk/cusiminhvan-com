@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-phap-cu"
 tags: ["pháp cú", "dhammapada", "hận thù", "từ bi", "tích truyện pháp cú", "song yếu"]
 source: "SuttaCentral — Dhammapada 5 (Kāḷayakkhinīvatthu); Chú giải Pháp Cú"
-heroImage: "/images/posts/phap-cu-5-hero-v1.webp"
+heroImage: "/images/posts/phap-cu-5-han-thu-khong-dut-han-thu-hero-v2.webp"
 heroAlt: "Pháp Cú 5 — người mẹ ôm con chạy đến nương tựa Đức Phật, chấm dứt vòng oán báo"
 draft: false
 ---

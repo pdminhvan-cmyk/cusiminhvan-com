@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-phap-cu"
 tags: ["pháp cú", "dhammapada", "nghiệp", "tâm", "tích truyện pháp cú", "song yếu"]
 source: "SuttaCentral — Dhammapada 1 (Cakkhupālattheravatthu); Chú giải Pháp Cú"
-heroImage: "/images/posts/phap-cu-1-tam-dan-dau-cac-phap-nghiep-ac-hero-v1.webp"
+heroImage: "/images/posts/phap-cu-1-tam-dan-dau-cac-phap-nghiep-ac-hero-v2.webp"
 heroAlt: "Pháp Cú 1 — vị trưởng lão mù lần theo cây gậy, kinh hành trong đêm mưa, biểu tượng cho tâm dẫn đầu mọi nghiệp"
 draft: false
 ---

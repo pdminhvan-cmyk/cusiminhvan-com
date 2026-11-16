@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-phap-cu"
 tags: ["pháp cú", "dhammapada", "lời nói", "nghiệp", "tích truyện pháp cú", "phẩm ngàn"]
 source: "SuttaCentral — Dhammapada 100 (Tambadāṭhikacoraghātakavatthu); Chú giải Pháp Cú"
-heroImage: "/images/posts/phap-cu-100-mot-loi-co-ich-hon-ngan-loi-vo-nghia-hero-v1.webp"
+heroImage: "/images/posts/phap-cu-100-mot-loi-co-ich-hon-ngan-loi-vo-nghia-hero-v2.webp"
 heroAlt: "Pháp Cú 100 — người đao phủ già ngồi lặng nghe một vị trưởng lão khất thực nói pháp bên mâm cháo sữa"
 draft: false
 ---

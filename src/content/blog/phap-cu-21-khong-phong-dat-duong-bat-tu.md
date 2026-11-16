@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-phap-cu"
 tags: ["pháp cú", "dhammapada", "không phóng dật", "tâm từ", "tích truyện pháp cú", "không phóng dật"]
 source: "SuttaCentral — Dhammapada 21 (Sāmāvatīvatthu); Chú giải Pháp Cú"
-heroImage: "/images/posts/phap-cu-21-khong-phong-dat-duong-bat-tu-hero-v1.webp"
+heroImage: "/images/posts/phap-cu-21-khong-phong-dat-duong-bat-tu-hero-v2.webp"
 heroAlt: "Pháp Cú 21 — hoàng hậu Sāmāvatī an trú tâm từ giữa biển lửa thiêu cung"
 draft: false
 ---

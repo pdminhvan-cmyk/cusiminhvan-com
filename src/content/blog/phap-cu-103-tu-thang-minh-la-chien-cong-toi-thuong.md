@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-phap-cu"
 tags: ["pháp cú", "dhammapada", "chiến thắng chính mình", "tích truyện pháp cú", "phẩm ngàn"]
 source: "SuttaCentral — Dhammapada 103 (Kuṇḍalakesītherīvatthu); Chú giải Pháp Cú"
-heroImage: "/images/posts/phap-cu-103-tu-thang-minh-la-chien-cong-toi-thuong-hero-v1.webp"
+heroImage: "/images/posts/phap-cu-103-tu-thang-minh-la-chien-cong-toi-thuong-hero-v2.webp"
 heroAlt: "Pháp Cú 103 — người nữ đứng trên đỉnh núi bên vực thẳm, biểu tượng cho trận chiến thắng chính mình"
 draft: false
 ---

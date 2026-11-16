@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-phap-cu"
 tags: ["pháp cú", "dhammapada", "nghiệp", "tự ngã", "tích truyện pháp cú", "tự ngã"]
 source: "SuttaCentral — Dhammapada 165 (Cūḷakālaupāsakavatthu); Chú giải Pháp Cú"
-heroImage: "/images/posts/phap-cu-165-tu-minh-lam-ac-tu-minh-nhiem-o-hero-v1.webp"
+heroImage: "/images/posts/phap-cu-165-tu-minh-lam-ac-tu-minh-nhiem-o-hero-v2.webp"
 heroAlt: "Pháp Cú 165 — người cư sĩ vô tội đứng bên bờ hồ, gói tang vật của kẻ trộm quăng lại dưới chân, biểu tượng cho sạch-nhơ đều tự nơi mình"
 draft: false
 ---

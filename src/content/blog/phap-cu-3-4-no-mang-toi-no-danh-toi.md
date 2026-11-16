@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-phap-cu"
 tags: ["pháp cú", "dhammapada", "hận thù", "kiêu mạn", "tích truyện pháp cú", "song yếu"]
 source: "SuttaCentral — Dhammapada 3–4 (Tissattheravatthu); Chú giải Pháp Cú"
-heroImage: "/images/posts/phap-cu-3-4-no-mang-toi-no-danh-toi-hero-v1.webp"
+heroImage: "/images/posts/phap-cu-3-4-no-mang-toi-no-danh-toi-hero-v2.webp"
 heroAlt: "Pháp Cú 3–4 — vị tỳ-kheo ngồi ôm nỗi oán giận, biểu tượng cho tâm nhẩm đi nhẩm lại lời xúc phạm"
 draft: false
 ---

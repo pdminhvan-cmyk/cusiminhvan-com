@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-phap-cu"
 tags: ["pháp cú", "dhammapada", "pháp thí", "ái dục", "tích truyện pháp cú", "tham ái"]
 source: "SuttaCentral — Dhammapada 354 (Sakkapañhavatthu); Chú giải Pháp Cú"
-heroImage: "/images/posts/phap-cu-354-phap-thi-thang-moi-thi-hero-v1.webp"
+heroImage: "/images/posts/phap-cu-354-phap-thi-thang-moi-thi-hero-v2.webp"
 heroAlt: "Pháp Cú 354 — vua trời Đế-thích cùng chư thiên hào quang rực sáng xuống Kỳ Viên trong đêm, đảnh lễ Đức Phật để hỏi pháp"
 draft: false
 ---
