@@ -41,6 +41,9 @@ Thế là cả đoàn kéo lên [Đao Lợi](/tra-cuu/tavatimsa/) hỏi [Đế-t
   </div>
 </div>
 
+<p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Chúng thí kinh thí thắng, chúng vị đạo vị thắng, chúng lạc pháp lạc thắng, ái tận thắng chúng khổ.</em><br/>
+<strong>Nghĩa từ:</strong> 眾 <em>chúng</em> = mọi, các · 施 <em>thí</em> = bố thí · 經 <em>kinh</em> = kinh, pháp · 味 <em>vị</em> = mùi vị · 道 <em>đạo</em> = Đạo · 樂 <em>lạc</em> = niềm vui · 愛盡 <em>ái tận</em> = ái diệt, dứt khát ái · 苦 <em>khổ</em> = khổ đau.</p>
+
 <p class="kinh-note">Bản Hán 法句經 dịch <span class="pali">dhammadāna</span> (pháp thí) bằng cụm <span class="han">經施</span> — "thí kinh", bố thí lời kinh, pháp — và <span class="pali">dhammarasa</span> bằng <span class="han">道味</span> (vị của Đạo). Cấu trúc bốn vế "X nào cũng có một thứ thắng tất cả" trùng khít với câu Pāḷi.</p>
 
 ## Ý nghĩa

@@ -45,6 +45,9 @@ Nơi giảng đường, các tỳ-kheo bàn tán: một người nghe pháp ch�
   </div>
 </div>
 
+<p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Thiên thiên vi địch, nhất phu thắng chi, vị nhược tự thắng, vi chiến trung thượng.</em><br/>
+<strong>Nghĩa từ:</strong> 千千 <em>thiên thiên</em> = ngàn ngàn (vô số) · 為敵 <em>vi địch</em> = làm kẻ địch · 一夫 <em>nhất phu</em> = một người · 勝之 <em>thắng chi</em> = thắng được chúng · 未若 <em>vị nhược</em> = chẳng bằng · 自勝 <em>tự thắng</em> = tự thắng chính mình · 戰中上 <em>chiến trung thượng</em> = bậc nhất trong chiến trận.</p>
+
 ## Ý nghĩa
 
 Bài kệ dựng lên hai trận chiến để so. Trận thứ nhất rất vang dội: <span class="pali">yo sahassaṁ sahassena, saṅgāme mānuse jine</span> — người ở chiến trường thắng cả ngàn lần ngàn (tức trăm vạn) quân địch. Đó là chiến công mà cả thế gian ngợi ca, cờ xí và khải hoàn. Trận thứ hai lặng lẽ hơn nhiều: <span class="pali">ekañca jeyyamattānaṁ</span> — chỉ thắng được một người, là **chính mình**. Vậy mà Đức Phật đặt trận lặng lẽ ấy lên trên: <span class="pali">sa ve saṅgāmajuttamo</span> — đó mới là người chiến thắng tối thượng.

@@ -43,6 +43,9 @@ Biết tâm chàng đã chín, Phật bảo Trưởng lão [Mục-kiền-liên](
   </div>
 </div>
 
+<p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Vật thân viễn pháp nhân, diệc vật vi ái nhiễm, bất đoạn tam thế giả, hội phục đọa biên hành.</em><br/>
+<strong>Nghĩa từ:</strong> 勿 <em>vật</em> = chớ, đừng · 親 <em>thân</em> = gần gũi · 遠法 <em>viễn pháp</em> = xa lìa pháp · 愛染 <em>ái nhiễm</em> = nhiễm đắm ái dục · 斷 <em>đoạn</em> = dứt · 三世 <em>tam thế</em> = ba thời (quá, hiện, vị lai) · 墮 <em>đọa</em> = rơi, đọa lạc · 邊行 <em>biên hành</em> = nẻo luân hồi.</p>
+
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng chữ như Pāḷi mà diễn ý câu "buông cả ba thời": <span class="han">不斷三世者，會復墮邊行</span> — "kẻ nào không dứt được ba thời (quá khứ, hiện tại, vị lai) thì sẽ còn rơi lại vào nẻo luân hồi". Chữ <span class="han">三世</span> (ba thời) ứng với <span class="pali">pure</span> (trước/quá khứ), <span class="pali">pacchato</span> (sau/vị lai) và <span class="pali">majjhe</span> (giữa/hiện tại) của câu Pāḷi. SuttaCentral xếp câu Hán này là Verse 565 trong phẩm Ái Dục.</p>
 
 ## Ý nghĩa

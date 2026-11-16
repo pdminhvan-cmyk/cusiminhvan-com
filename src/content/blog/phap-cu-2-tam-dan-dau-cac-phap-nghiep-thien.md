@@ -43,6 +43,9 @@ Về sau, chính vị thiên tử ấy hiện xuống khai ngộ cho người ch
   </div>
 </div>
 
+<p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tâm vi pháp bản, tâm tôn tâm sử; trung tâm niệm thiện, tức ngôn tức hành; phúc lạc tự truy, như ảnh tùy hình.</em><br/>
+<strong>Nghĩa từ:</strong> 心 <em>tâm</em> = tâm, lòng · 本 <em>bản</em> = gốc · 尊 <em>tôn</em> = tôn quý, đứng đầu · 念 <em>niệm</em> = nghĩ, khởi niệm · 善 <em>thiện</em> = điều lành · 福 <em>phúc</em> = phúc · 樂 <em>lạc</em> = an lạc · 影 <em>ảnh</em> = bóng · 隨 <em>tùy</em> = theo · 形 <em>hình</em> = hình.</p>
+
 <p class="kinh-note">So với Pháp Cú 1, hai câu đầu giữ nguyên từng chữ — <span class="pali">Manopubbaṅgamā dhammā, manoseṭṭhā manomayā</span> — chỉ đổi một chữ ở vế sau: <span class="pali">paduṭṭhena</span> ("ý ô nhiễm") thành <span class="pali">pasannena</span> ("ý thanh tịnh"), và <span class="pali">dukkham</span> ("khổ") thành <span class="pali">sukham</span> ("lạc"). Hình ảnh cũng lật từ bánh xe nghiến theo chân con vật kéo sang <span class="pali">chāyāva anapāyinī</span> — "như bóng chẳng hề rời". Bản Hán 法句經 đối lại song song: câu nghiệp ác (SC Verse 147) đổi <span class="han">念惡</span>/<span class="han">罪苦</span> thành câu nghiệp thiện (SC Verse 148) <span class="han">念善</span>/<span class="han">福樂</span>.</p>
 
 ## Ý nghĩa

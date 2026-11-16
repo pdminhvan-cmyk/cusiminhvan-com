@@ -43,6 +43,9 @@ Khi các Tỳ-kheo bàn về cái chết của Sāmāvatī cùng năm trăm cung
   </div>
 </div>
 
+<p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Giới vi cam lộ đạo, phóng dật vi tử kính, bất tham tắc bất tử, thất đạo vi tự táng.</em><br/>
+<strong>Nghĩa từ:</strong> 戒 <em>giới</em> = giới hạnh · 甘露 <em>cam lộ</em> = nước bất tử (cam lồ) · 道 <em>đạo</em> = con đường · 放逸 <em>phóng dật</em> = buông lung, lơi lỏng · 死徑 <em>tử kính</em> = đường chết · 不貪 <em>bất tham</em> = không tham · 失道 <em>thất đạo</em> = mất đạo · 自喪 <em>tự táng</em> = tự chuốc diệt vong.</p>
+
 <p class="kinh-note">Bản Hán 法句經 mở đầu phẩm Phóng Dật bằng chữ <span class="han">戒</span> (giới) thay cho <span class="pali">appamāda</span> (không phóng dật): <em>"Giới là đường cam lộ (bất tử), phóng dật là đường chết; không tham thì không chết, mất đạo là tự chuốc diệt vong."</em> Khác chữ nhưng cùng một ý với câu Pāḷi: con đường <span class="pali">amata</span> (bất tử) đối lại con đường <span class="pali">maccu</span> (sự chết).</p>
 
 ## Ý nghĩa

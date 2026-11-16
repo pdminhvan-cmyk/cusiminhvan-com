@@ -43,6 +43,9 @@ Uttarā bảo cô hãy đến xin sám hối trước Đức Phật. Hôm sau, s
   </div>
 </div>
 
+<p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhẫn nhục thắng nhuế, thiện thắng bất thiện, thắng giả năng thí, chí thành thắng khi.</em><br/>
+<strong>Nghĩa từ:</strong> 忍辱 <em>nhẫn nhục</em> = nhịn nhục · 勝 <em>thắng</em> = thắng, vượt hơn · 恚 <em>nhuế</em> = giận, sân · 善 <em>thiện</em> = điều lành · 施 <em>thí</em> = bố thí · 至誠 <em>chí thành</em> = chân thật hết lòng · 欺 <em>khi</em> = dối gạt.</p>
+
 ## Ý nghĩa
 
 Bài kệ xếp bốn cặp đối trị, mỗi cặp là một phiền não và liều thuốc của nó: giận trị bằng <span class="pali">akkodha</span> (không giận), ác (<span class="pali">asādhu</span>) trị bằng thiện (<span class="pali">sādhu</span>), keo kiệt bủn xỉn (<span class="pali">kadariya</span>) trị bằng bố thí (<span class="pali">dāna</span>), và dối trá trị bằng sự thật (<span class="pali">sacca</span>). Điểm chung của cả bốn là: không lấy cái xấu đáp lại cái xấu. Đáp giận bằng giận chỉ nuôi thêm giận; muốn thắng nó, phải thắng bằng một thứ khác bản chất.

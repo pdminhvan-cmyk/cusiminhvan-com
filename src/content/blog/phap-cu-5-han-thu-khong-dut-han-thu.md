@@ -41,6 +41,9 @@ Lời thề ấy mở ra một vòng xoáy. Người vợ lẽ sinh làm mèo, v
   </div>
 </div>
 
+<p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Uấn ư oán giả, vị thường vô oán; bất uấn tự trừ, thị đạo khả tông.</em><br/>
+<strong>Nghĩa từ:</strong> 慍 <em>uấn</em> = ôm giận, hờn · 於 <em>ư</em> = đối với · 怨 <em>oán</em> = oán, thù · 未 <em>vị</em> = chưa · 甞 <em>thường</em> = từng · 自 <em>tự</em> = tự nó · 除 <em>trừ</em> = tiêu trừ, dứt · 道 <em>đạo</em> = đạo, đường · 宗 <em>tông</em> = nương theo, tôn làm gốc.</p>
+
 <p class="kinh-note">Bản Hán 法句經 gộp ba kệ Pāḷi về oán thù (Dhp 3–5) thành một câu cô đọng: <em>"Ôm giận kẻ oán mình thì chưa từng hết oán; không ôm giận, oán tự tiêu — đó mới là đạo đáng nương theo."</em> Ý vẫn là một với câu Pāḷi.</p>
 
 ## Ý nghĩa

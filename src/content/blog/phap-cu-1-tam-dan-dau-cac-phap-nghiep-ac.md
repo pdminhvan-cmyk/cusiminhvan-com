@@ -43,6 +43,9 @@ Mùa an cư mãn, sáu mươi vị kia đều đắc đạo. Trải bao gian nan
   </div>
 </div>
 
+<p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tâm vi pháp bản, tâm tôn tâm sử; trung tâm niệm ác, tức ngôn tức hành; tội khổ tự truy, xa lịch vu triệt.</em><br/>
+<strong>Nghĩa từ:</strong> 心 <em>tâm</em> = tâm, lòng · 法 <em>pháp</em> = pháp, sự vật · 本 <em>bản</em> = gốc · 使 <em>sử</em> = sai khiến · 念 <em>niệm</em> = nghĩ, khởi niệm · 惡 <em>ác</em> = điều ác · 罪 <em>tội</em> = tội lỗi · 轢 <em>lịch</em> = nghiến, cán · 轍 <em>triệt</em> = vết bánh xe.</p>
+
 <p class="kinh-note">Bản Hán 法句經 dùng chữ <span class="han">心</span> (tâm) ở chỗ Pāḷi nói <span class="pali">mano</span> (ý) và <span class="pali">dhammā</span> (các pháp): "Tâm là gốc của các pháp, tâm là chủ, tâm sai khiến; trong tâm nghĩ ác thì liền nói liền làm, tội khổ tự đuổi theo như bánh xe nghiến vết đường." Ý vẫn trùng khít với câu Pāḷi — SuttaCentral xếp câu Hán này là Verse 147.</p>
 
 ## Ý nghĩa

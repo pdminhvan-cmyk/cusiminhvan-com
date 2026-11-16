@@ -43,6 +43,9 @@ Lòng kiêu hãnh của dòng dõi chiến sĩ trong Tissa trỗi dậy. Ông g�
   </div>
 </div>
 
+<p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Uấn ư oán giả, vị thường vô oán; bất uấn tự trừ, thị đạo khả tông.</em><br/>
+<strong>Nghĩa từ:</strong> 慍 <em>uấn</em> = ôm giận, hờn · 於 <em>ư</em> = đối với · 怨 <em>oán</em> = oán, thù · 未 <em>vị</em> = chưa · 甞 <em>thường</em> = từng · 除 <em>trừ</em> = tiêu trừ, dứt · 道 <em>đạo</em> = đạo, đường · 宗 <em>tông</em> = nương theo, tôn làm gốc.</p>
+
 <p class="kinh-note">Pháp Cú 3 và 4 là một "cặp" đúng nghĩa của phẩm Song Yếu: ba dòng đầu giống hệt nhau, chỉ khác một chữ ở dòng thứ ba — <span class="pali">upanayhanti</span> (ôm giữ, nuôi oán) đổi thành <span class="pali">na-upanayhanti</span> (không ôm giữ) — đủ lật ngược kết cục từ "hận không nguôi" sang "hận tự lặng". Bản Hán 法句經 không tách riêng từng kệ mà cô đọng cả cụm oán thù (Dhp 3–4–5) vào một câu: <em>"Ôm giận kẻ oán mình thì chưa từng hết oán; không ôm giận thì oán tự tiêu — đó mới là đạo đáng nương theo."</em> Ý vẫn trùng với câu Pāḷi.</p>
 
 ## Ý nghĩa

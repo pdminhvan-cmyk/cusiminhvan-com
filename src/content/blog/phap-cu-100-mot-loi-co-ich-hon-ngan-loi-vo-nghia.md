@@ -43,6 +43,9 @@ Trưởng lão hỏi một câu rất gọn: *"Ông tự ý giết người, hay
   </div>
 </div>
 
+<p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Tuy tụng thiên ngôn, cú nghĩa bất chính, bất như nhất yếu, văn khả diệt ý.</em><br/>
+<strong>Nghĩa từ:</strong> 雖 <em>tuy</em> = dù, mặc dù · 誦 <em>tụng</em> = đọc tụng · 千言 <em>thiên ngôn</em> = ngàn lời · 句義 <em>cú nghĩa</em> = nghĩa của câu · 不正 <em>bất chính</em> = không chính đáng, không đúng · 一要 <em>nhất yếu</em> = một điều cốt yếu · 聞 <em>văn</em> = nghe · 滅意 <em>diệt ý</em> = dứt [loạn] ý, lắng tâm.</p>
+
 <p class="kinh-note">Bản Hán 法句經 dịch sát ý: <em>"Dầu tụng ngàn lời mà câu nghĩa không chính đáng, chẳng bằng một lời cốt yếu, nghe xong dứt được [loạn] ý."</em> Chữ <span class="han">滅意</span> (dứt ý) ứng với <span class="pali">upasammati</span> (lắng dịu, an tịnh) của Pāḷi — SuttaCentral xếp câu Hán này là Verse 266.</p>
 
 ## Ý nghĩa

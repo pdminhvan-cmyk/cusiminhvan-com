@@ -43,6 +43,9 @@ Chư tỳ-kheo đem chuyện bạch lên Đức Phật. Ngài dạy rằng Cū�
   </div>
 </div>
 
+<p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Hành ác đắc ác, như chủng khổ chủng, ác tự thọ tội, thiện tự thọ phúc, diệc các tu thục, bỉ bất tự đại.</em><br/>
+<strong>Nghĩa từ:</strong> 行 <em>hành</em> = làm · 惡 <em>ác</em> = điều ác · 得 <em>đắc</em> = được, gặt lấy · 種 <em>chủng</em> = gieo/giống · 苦 <em>khổ</em> = đắng, khổ · 受 <em>thọ</em> = nhận, chịu · 熟 <em>thục</em> = chín (quả nghiệp) · 代 <em>đại</em> = thay thế.</p>
+
 <p class="kinh-note">Bản Hán 法句經 không dịch sát từng chữ mà diễn ý cùng một mạch: <em>"Làm ác gặt ác, như gieo giống đắng; ác thì tự mình chịu tội, thiện thì tự mình hưởng phước, mỗi bên đều phải chờ chín, kẻ khác không thay thế được."</em> Câu <span class="han">彼不自代</span> ("kẻ khác không thay thế được") trùng khít với vế Pāḷi <span class="pali">nāñño aññaṁ visodhaye</span> — "không ai thanh tịnh ai".</p>
 
 ## Ý nghĩa
