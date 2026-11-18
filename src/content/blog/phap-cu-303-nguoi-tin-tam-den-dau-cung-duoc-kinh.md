@@ -29,7 +29,7 @@ Citta là một nam cư sĩ giàu tâm đạo, mỗi lần đến hầu Phật �
   <div class="kinh-head">Kinh Pháp Cú - kệ 303 (Dhammapada 303)</div>
   <div class="kinh-body">
     <p class="pali">Saddho sīlena sampanno,<br/>yasobhogasamappito;<br/>Yaṁ yaṁ padesaṁ bhajati,<br/>tattha tattheva pūjito.</p>
-    <p class="viet">Tín tâm, sống giới hạnh<br/>Ðủ danh xưng tài sản,<br/>Chỗ nào người ấy đến,<br/>Chỗ ấy được cung kính.</p>
+    <p class="viet">Tín tâm, sống giới hạnh<br/>Đủ danh xưng tài sản,<br/>Chỗ nào người ấy đến,<br/>Chỗ ấy được cung kính.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp290-305/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp290-305/pli/ms</a> (duyên khởi <span class="pali">Cittagahapativatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

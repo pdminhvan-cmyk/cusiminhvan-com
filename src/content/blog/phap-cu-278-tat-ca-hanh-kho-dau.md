@@ -31,7 +31,7 @@ Rồi Ngài nói bài kệ này.
   <div class="kinh-head">Kinh Pháp Cú - kệ 278 (Dhammapada 278)</div>
   <div class="kinh-body">
     <p class="pali">“Sabbe saṅkhārā dukkhā”ti,<br/>yadā paññāya passati;<br/>Atha nibbindati dukkhe,<br/>esa maggo visuddhiyā.</p>
-    <p class="viet">Tất cả hành khổ đau<br/>Với Tuệ, quán thấy vậy,<br/>Ðau khổ được nhàm chán:<br/>Chính con đường thanh tịnh.</p>
+    <p class="viet">Tất cả hành khổ đau<br/>Với Tuệ, quán thấy vậy,<br/>Đau khổ được nhàm chán:<br/>Chính con đường thanh tịnh.</p>
     <p class="han">知眾行苦，是為慧見，<br/>罷厭世苦，從是道除；</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp273-289/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp273-289/pli/ms</a> (duyên khởi <span class="pali">Dukkhalakkhaṇavatthu</span>) ·

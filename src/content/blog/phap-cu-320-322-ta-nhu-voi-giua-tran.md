@@ -29,7 +29,7 @@ Khi Đức Phật và Tôn giả [A-nan](/tra-cuu/ananda/) vào thành, những 
   <div class="kinh-head">Kinh Pháp Cú - kệ 320-322 (Dhammapada 320-322)</div>
   <div class="kinh-body">
     <p class="pali">Ahaṁ nāgova saṅgāme,<br/>cāpato patitaṁ saraṁ;<br/>Ativākyaṁ titikkhissaṁ,<br/>dussīlo hi bahujjano.<br/><br/>Dantaṁ nayanti samitiṁ,<br/>dantaṁ rājābhirūhati;<br/>Danto seṭṭho manussesu,<br/>yotivākyaṁ titikkhati.<br/><br/>Varamassatarā dantā,<br/>ājānīyā ca sindhavā;<br/>Kuñjarā ca mahānāgā,<br/>attadanto tato varaṁ.</p>
-    <p class="viet">Ta như voi giữa trận<br/>Hứng chịu cung tên rơi,<br/>Chịu đựng mọi phỉ báng.<br/>Ác giới rất nhiều người.<br/><br/>Voi luyện, đưa dự hội,<br/>Ngựa luyện, được vua cưỡi,<br/>Người luyện, bậc tối thượng<br/>Chịu đựng mọi phỉ báng.<br/><br/>Tốt thay, con la thuần,<br/>Thuần chủng loài ngựa xinh.<br/>Ðại tượng, voi có ngà.<br/>Tự điều mới tối thượng.</p>
+    <p class="viet">Ta như voi giữa trận<br/>Hứng chịu cung tên rơi,<br/>Chịu đựng mọi phỉ báng.<br/>Ác giới rất nhiều người.<br/><br/>Voi luyện, đưa dự hội,<br/>Ngựa luyện, được vua cưỡi,<br/>Người luyện, bậc tối thượng<br/>Chịu đựng mọi phỉ báng.<br/><br/>Tốt thay, con la thuần,<br/>Thuần chủng loài ngựa xinh.<br/>Đại tượng, voi có ngà.<br/>Tự điều mới tối thượng.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp320-333/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp320-333/pli/ms</a> (duyên khởi <span class="pali">Attadantavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

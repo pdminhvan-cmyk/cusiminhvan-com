@@ -31,7 +31,7 @@ Nghe kể lại, Đức Phật dạy: Ta không gọi ai là thánh chỉ vì ng
   <div class="kinh-head">Kinh Pháp Cú - kệ 268-269 (Dhammapada 268-269)</div>
   <div class="kinh-body">
     <p class="pali">Na monena munī hoti,<br/>mūḷharūpo aviddasu;<br/>Yo ca tulaṁva paggayha,<br/>varamādāya paṇḍito.<br/><br/>Pāpāni parivajjeti,<br/>sa munī tena so muni;<br/>Yo munāti ubho loke,<br/>“muni” tena pavuccati.</p>
-    <p class="viet">Im lặng nhưng ngu si,<br/>Ðâu được gọi ẩn sĩ?<br/>Như người cầm cán cân,<br/>Bậc trí chọn điều lành.<br/><br/>Từ bỏ các ác pháp,<br/>Mới thật là ẩn sĩ.<br/>Ai thật hiểu hai đời<br/>Mới được gọi ẩn sĩ.</p>
+    <p class="viet">Im lặng nhưng ngu si,<br/>Đâu được gọi ẩn sĩ?<br/>Như người cầm cán cân,<br/>Bậc trí chọn điều lành.<br/><br/>Từ bỏ các ác pháp,<br/>Mới thật là ẩn sĩ.<br/>Ai thật hiểu hai đời<br/>Mới được gọi ẩn sĩ.</p>
     <p class="han">所謂仁明，非口不言，<br/>用心不淨，外順而已；<br/><br/>謂心無為，內行清虛，<br/>此彼寂滅，是為仁明。</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp256-272/pli/ms</a> (duyên khởi <span class="pali">Titthiyavatthu</span>) ·

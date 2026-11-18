@@ -36,7 +36,7 @@ Cô ôm giỏ tơ trở về nhà. Người cha đang ngồi ngủ gục bên kh
   <div class="kinh-body">
     <p class="pali">Andhabhūto ayaṁ loko,<br/>tanukettha vipassati;<br/>Sakuṇo jālamuttova,<br/>appo saggāya gacchati.</p>
     <p class="han">世俗無眼，莫見道真；<br/>如少見明，當養善意。<br/>如鴈將群，避羅高翔；<br/>明人導世，度脫邪眾。</p>
-    <p class="viet">Ðời này thật mù quáng,<br/>Ít kẻ thấy rõ ràng.<br/>Như chim thoát khỏi lưới,<br/>Rất ít đi thiên giới.</p>
+    <p class="viet">Đời này thật mù quáng,<br/>Ít kẻ thấy rõ ràng.<br/>Như chim thoát khỏi lưới,<br/>Rất ít đi thiên giới.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp167-178/pli/ms</a> (duyên khởi <span class="pali">Pesakāradhītāvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

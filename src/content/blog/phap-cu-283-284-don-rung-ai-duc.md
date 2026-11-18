@@ -31,7 +31,7 @@ Ngài dạy: "Khi nào còn rừng rậm tham, sân, si, các ông còn chịu �
   <div class="kinh-head">Kinh Pháp Cú - kệ 283-284 (Dhammapada 283-284)</div>
   <div class="kinh-body">
     <p class="pali">Vanaṁ chindatha mā rukkhaṁ,<br/>vanato jāyate bhayaṁ;<br/>Chetvā vanañca vanathañca,<br/>nibbanā hotha bhikkhavo.<br/><br/>Yāva hi vanatho na chijjati,<br/>Aṇumattopi narassa nārisu;<br/>Paṭibaddhamanova tāva so,<br/>Vaccho khīrapakova mātari.</p>
-    <p class="viet">Ðốn rừng không đốn cây<br/>Từ rừng, sinh sợ hãi;<br/>Ðốn rừng và ái dục,<br/>Tỷ kheo, hãy tịch mịch.<br/><br/>Khi nào chưa cắt tiệt,<br/>Ái dục giữa gái trai,<br/>Tâm ý vẫn buộc ràng,<br/>Như bò con vú mẹ.</p>
+    <p class="viet">Đốn rừng không đốn cây<br/>Từ rừng, sinh sợ hãi;<br/>Đốn rừng và ái dục,<br/>Tỷ kheo, hãy tịch mịch.<br/><br/>Khi nào chưa cắt tiệt,<br/>Ái dục giữa gái trai,<br/>Tâm ý vẫn buộc ràng,<br/>Như bò con vú mẹ.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp273-289/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp273-289/pli/ms</a> (duyên khởi <span class="pali">Pañcamahallakabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

@@ -32,7 +32,7 @@ Tờ mờ sáng, cổng vừa mở, Jīvaka tất tả chạy đến, chưa kị
   <div class="kinh-body">
     <p class="pali">Gataddhino visokassa,<br/>vippamuttassa sabbadhi;<br/>Sabbaganthappahīnassa,<br/>pariḷāho na vijjati.</p>
     <p class="han">去離憂患，脫於一切，<br/>縛結已解，冷而無煖。</p>
-    <p class="viet">Ðích đã đến, không sầu,<br/>Giải thoát ngoài tất cả,<br/>Ðoạn trừ mọi buộc ràng,<br/>Vị ấy không nhiệt não.</p>
+    <p class="viet">Đích đã đến, không sầu,<br/>Giải thoát ngoài tất cả,<br/>Đoạn trừ mọi buộc ràng,<br/>Vị ấy không nhiệt não.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp90-99/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp90-99/pli/ms</a> (duyên khởi <span class="pali">Jīvakapañhavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

@@ -29,7 +29,7 @@ Mỗi khi thua trong tranh luận, thầy Hatthaka lại hẹn đối phương �
   <div class="kinh-head">Kinh Pháp Cú - kệ 264-265 (Dhammapada 264-265)</div>
   <div class="kinh-body">
     <p class="pali">Na muṇḍakena samaṇo,<br/>abbato alikaṁ bhaṇaṁ;<br/>Icchālobhasamāpanno,<br/>samaṇo kiṁ bhavissati.<br/><br/>Yo ca sameti pāpāni,<br/>aṇuṁthūlāni sabbaso;<br/>Samitattā hi pāpānaṁ,<br/>“samaṇo”ti pavuccati.</p>
-    <p class="viet">Ðầu trọc, không Sa-môn<br/>Nếu phóng túng, nói láo.<br/>Ai còn đầy dục tham,<br/>Sao được gọi Sa-môn?<br/><br/>Ai lắng dịu hoàn toàn,<br/>Các điều ác lớn nhỏ,<br/>Vì lắng dịu ác pháp,<br/>Ðược gọi là Sa-môn.</p>
+    <p class="viet">Đầu trọc, không Sa-môn<br/>Nếu phóng túng, nói láo.<br/>Ai còn đầy dục tham,<br/>Sao được gọi Sa-môn?<br/><br/>Ai lắng dịu hoàn toàn,<br/>Các điều ác lớn nhỏ,<br/>Vì lắng dịu ác pháp,<br/>Được gọi là Sa-môn.</p>
     <p class="han">所謂沙門，非必除髮，<br/>妄語貪取，有欲如凡；<br/><br/>謂能止惡，恢廓弘道，<br/>息心滅意，是為沙門。</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp256-272/pli/ms</a> (duyên khởi <span class="pali">Hatthakavatthu</span>) ·

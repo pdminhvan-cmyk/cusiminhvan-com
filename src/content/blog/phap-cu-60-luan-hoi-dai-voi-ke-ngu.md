@@ -32,7 +32,7 @@ Vua cùng hoàng hậu đến tinh xá. Đức Phật cho biết bốn âm thanh
   <div class="kinh-body">
     <p class="pali">Dīghā jāgarato ratti,<br/>dīghaṁ santassa yojanaṁ;<br/>Dīgho bālānaṁ saṁsāro,<br/>saddhammaṁ avijānataṁ.</p>
     <p class="han">不寐夜長，　　疲惓道長，<br/>愚生死長，　　莫知正法。</p>
-    <p class="viet">Ðêm dài cho kẻ thức,<br/>Ðường dài cho kẻ mệt,<br/>Luân hồi dài, kẻ ngu,<br/>Không biết chơn diệu pháp.</p>
+    <p class="viet">Đêm dài cho kẻ thức,<br/>Đường dài cho kẻ mệt,<br/>Luân hồi dài, kẻ ngu,<br/>Không biết chơn diệu pháp.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp60-75/pli/ms</a> (duyên khởi <span class="pali">Aññatarapurisavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

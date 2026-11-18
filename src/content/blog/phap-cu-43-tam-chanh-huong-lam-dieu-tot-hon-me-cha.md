@@ -34,7 +34,7 @@ Về sau người đời hiếu kỳ cứ xúm lại hỏi một câu: *"Trong h
   <div class="kinh-body">
     <p class="pali">Na taṁ mātā pitā kayirā,<br/>aññe vāpi ca ñātakā;<br/>Sammāpaṇihitaṁ cittaṁ,<br/>seyyaso naṁ tato kare.</p>
     <p class="han">是意自造，非父母為；<br/>可勉向正，為福勿回。</p>
-    <p class="viet">Ðiều mẹ, cha, bà con,<br/>Không có thể làm được,<br/>Tâm hướng chánh làm được,<br/>Làm được tốt đẹp hơn.</p>
+    <p class="viet">Điều mẹ, cha, bà con,<br/>Không có thể làm được,<br/>Tâm hướng chánh làm được,<br/>Làm được tốt đẹp hơn.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp33-43/pli/ms</a> (duyên khởi <span class="pali">Soreyyavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

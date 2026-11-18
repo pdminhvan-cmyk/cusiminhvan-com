@@ -29,7 +29,7 @@ Các vị đến thưa như vậy. Đức Phật nghĩ: trong truyền thống c
   <div class="kinh-head">Kinh Pháp Cú - kệ 262-263 (Dhammapada 262-263)</div>
   <div class="kinh-body">
     <p class="pali">Na vākkaraṇamattena,<br/>vaṇṇapokkharatāya vā;<br/>Sādhurūpo naro hoti,<br/>issukī maccharī saṭho.<br/><br/>Yassa cetaṁ samucchinnaṁ,<br/>mūlaghaccaṁ samūhataṁ;<br/>Sa vantadoso medhāvī,<br/>“sādhurūpo”ti vuccati.</p>
-    <p class="viet">Không phải nói lưu loát,<br/>Không phải sắc mặt đẹp,<br/>Thành được người lương thiện,<br/>Nếu ganh, tham, dối trá.<br/><br/>Ai cắt được, phá được<br/>Tận gốc nhổ tâm ấy<br/>Người trí ấy diệt sân,<br/>Ðược gọi người hiền thiện.</p>
+    <p class="viet">Không phải nói lưu loát,<br/>Không phải sắc mặt đẹp,<br/>Thành được người lương thiện,<br/>Nếu ganh, tham, dối trá.<br/><br/>Ai cắt được, phá được<br/>Tận gốc nhổ tâm ấy<br/>Người trí ấy diệt sân,<br/>Được gọi người hiền thiện.</p>
     <p class="han">所謂端政，非色如花，<br/>慳嫉虛飾，言行有違；<br/><br/>謂能捨惡，根原已斷，<br/>慧而無恚，是為端政。</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp256-272/pli/ms</a> (duyên khởi <span class="pali">Sambahulabhikkhuvatthu</span>) ·

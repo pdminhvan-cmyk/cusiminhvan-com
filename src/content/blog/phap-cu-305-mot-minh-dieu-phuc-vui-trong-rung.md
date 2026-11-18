@@ -27,7 +27,7 @@ Trưởng lão nổi tiếng trong bốn chúng là người đi một mình, đ
   <div class="kinh-head">Kinh Pháp Cú - kệ 305 (Dhammapada 305)</div>
   <div class="kinh-body">
     <p class="pali">Ekāsanaṁ ekaseyyaṁ,<br/>eko caramatandito;<br/>Eko damayamattānaṁ,<br/>vanante ramito siyā.</p>
-    <p class="viet">Ai ngồi nằm một mình,<br/>Ðộc hành không buồn chán,<br/>Tự điều phục một mình<br/>Sống thoải mái rừng sâu.</p>
+    <p class="viet">Ai ngồi nằm một mình,<br/>Độc hành không buồn chán,<br/>Tự điều phục một mình<br/>Sống thoải mái rừng sâu.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp290-305/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp290-305/pli/ms</a> (duyên khởi <span class="pali">Ekavihārittheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

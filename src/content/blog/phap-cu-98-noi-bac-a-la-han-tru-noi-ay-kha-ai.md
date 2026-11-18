@@ -32,7 +32,7 @@ Sau mùa an cư, Đức Phật cùng năm trăm Tỳ-kheo đến thăm. Trưởn
   <div class="kinh-body">
     <p class="pali">Gāme vā yadi vāraññe,<br/>ninne vā yadi vā thale;<br/>Yattha arahanto viharanti,<br/>taṁ bhūmirāmaṇeyyakaṁ.</p>
     <p class="han">在聚若野，　　平地高岸，<br/>應真所過，　　莫不蒙祐。</p>
-    <p class="viet">Làng mạc hay rừng núi,<br/>Thung lũng hay đồi cao,<br/>La Hán trú chỗ nào,<br/>Ðất ấy thật khả ái.</p>
+    <p class="viet">Làng mạc hay rừng núi,<br/>Thung lũng hay đồi cao,<br/>La Hán trú chỗ nào,<br/>Đất ấy thật khả ái.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp90-99/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp90-99/pli/ms</a> (duyên khởi <span class="pali">Khadiravaniyarevatattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

@@ -29,7 +29,7 @@ Năm trăm vị nhận đề mục thiền từ Đức Phật, vào rừng nỗ 
   <div class="kinh-head">Kinh Pháp Cú - kệ 277 (Dhammapada 277)</div>
   <div class="kinh-body">
     <p class="pali">“Sabbe saṅkhārā aniccā”ti,<br/>yadā paññāya passati;<br/>Atha nibbindati dukkhe,<br/>esa maggo visuddhiyā.</p>
-    <p class="viet">Tất cả hành vô thường<br/>Với Tuệ, quán thấy vậy<br/>Ðau khổ được nhàm chán:<br/>Chính con đường thanh tịnh.</p>
+    <p class="viet">Tất cả hành vô thường<br/>Với Tuệ, quán thấy vậy<br/>Đau khổ được nhàm chán:<br/>Chính con đường thanh tịnh.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp273-289/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp273-289/pli/ms</a> (duyên khởi <span class="pali">Aniccalakkhaṇavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

@@ -31,7 +31,7 @@ Thấy ông dễ dạy, chú sa-di nói ví dụ: một con tắc kè chui vào 
   <div class="kinh-head">Kinh Pháp Cú - kệ 282 (Dhammapada 282)</div>
   <div class="kinh-body">
     <p class="pali">Yogā ve jāyatī bhūri,<br/>ayogā bhūrisaṅkhayo;<br/>Etaṁ dvedhāpathaṁ ñatvā,<br/>bhavāya vibhavāya ca;<br/>Tathāttānaṁ niveseyya,<br/>yathā bhūri pavaḍḍhati.</p>
-    <p class="viet">Tu Thiền, trí tuệ sanh,<br/>Bỏ Thiền, trí tuệ diệt.<br/>Biết con đường hai ngả<br/>Ðưa đến hữu, phi hữu,<br/>Hãy tự mình nỗ lực,<br/>Khiến trí tuệ tăng trưởng.</p>
+    <p class="viet">Tu Thiền, trí tuệ sanh,<br/>Bỏ Thiền, trí tuệ diệt.<br/>Biết con đường hai ngả<br/>Đưa đến hữu, phi hữu,<br/>Hãy tự mình nỗ lực,<br/>Khiến trí tuệ tăng trưởng.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp273-289/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp273-289/pli/ms</a> (duyên khởi <span class="pali">Poṭṭhilattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

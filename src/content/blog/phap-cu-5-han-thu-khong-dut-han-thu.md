@@ -32,7 +32,7 @@ Lời thề ấy mở ra một vòng xoáy. Người vợ lẽ sinh làm mèo, v
   <div class="kinh-body">
     <p class="pali">Na hi verena verāni,<br/>sammantīdha kudācanaṁ;<br/>Averena ca sammanti,<br/>esa dhammo sanantano.</p>
     <p class="han">慍於怨者，未甞無怨；<br/>不慍自除，是道可宗。</p>
-    <p class="viet">Hận thù diệt hận thù,<br/>Ðời này không thể có,<br/>Từ bi diệt hận thù,<br/>Là định luật nghìn thu.</p>
+    <p class="viet">Hận thù diệt hận thù,<br/>Đời này không thể có,<br/>Từ bi diệt hận thù,<br/>Là định luật nghìn thu.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp1-20/pli/ms</a> (duyên khởi <span class="pali">Kāḷayakkhinīvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

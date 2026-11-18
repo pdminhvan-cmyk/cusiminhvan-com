@@ -31,7 +31,7 @@ Một hôm Đức Phật quán thấy người đánh cá này có khả năng c
   <div class="kinh-head">Kinh Pháp Cú - kệ 270 (Dhammapada 270)</div>
   <div class="kinh-body">
     <p class="pali">Na tena ariyo hoti,<br/>yena pāṇāni hiṁsati;<br/>Ahiṁsā sabbapāṇānaṁ,<br/>“ariyo”ti pavuccati.</p>
-    <p class="viet">Còn sát hại sinh linh,<br/>Ðâu được gọi Hiền thánh.<br/>Không hại mọi hữu tình,<br/>Mới được gọi Hiền thánh.</p>
+    <p class="viet">Còn sát hại sinh linh,<br/>Đâu được gọi Hiền thánh.<br/>Không hại mọi hữu tình,<br/>Mới được gọi Hiền thánh.</p>
     <p class="han">所謂有道，非救一物，<br/>普濟天下，無害為道。</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp256-272/pli/ms</a> (duyên khởi <span class="pali">Bālisikavatthu</span>) ·

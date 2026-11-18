@@ -32,7 +32,7 @@ Gánh nặng của ngần ấy việc ác cuối cùng quật ngã chính ông. 
   <div class="kinh-body">
     <p class="pali">Idha tappati pecca tappati,<br/>pāpakārī ubhayattha tappati;<br/>“Pāpaṁ me katan”ti tappati,<br/>bhiyyo tappati duggatiṁ gato.</p>
     <p class="han">今悔後悔，　　為惡兩悔，<br/>厥為自殃，　　受罪熱惱。</p>
-    <p class="viet">Nay than, đời sau than,<br/>Kẻ ác, hai đời than,<br/>Nó than: “Ta làm ác”,<br/>Ðọa cõi dữ, than hơn.</p>
+    <p class="viet">Nay than, đời sau than,<br/>Kẻ ác, hai đời than,<br/>Nó than: “Ta làm ác”,<br/>Đọa cõi dữ, than hơn.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp1-20/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp1-20/pli/ms</a> (duyên khởi <span class="pali">Devadattavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

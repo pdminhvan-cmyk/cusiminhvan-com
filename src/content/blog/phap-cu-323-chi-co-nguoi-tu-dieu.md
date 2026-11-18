@@ -29,7 +29,7 @@ Các tỳ-kheo bạch lại với Đức Phật. Ngài gọi vị ấy lên hỏ
   <div class="kinh-head">Kinh Pháp Cú - kệ 323 (Dhammapada 323)</div>
   <div class="kinh-body">
     <p class="pali">Na hi etehi yānehi,<br/>gaccheyya agataṁ disaṁ;<br/>Yathāttanā sudantena,<br/>danto dantena gacchati.</p>
-    <p class="viet">Chẳng phải loài cưỡi ấy,<br/>Ðưa người đến Niết bàn,<br/>Chỉ có người tự điều,<br/>Ðến đích nhờ điều phục.</p>
+    <p class="viet">Chẳng phải loài cưỡi ấy,<br/>Đưa người đến Niết bàn,<br/>Chỉ có người tự điều,<br/>Đến đích nhờ điều phục.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp320-333/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp320-333/pli/ms</a> (duyên khởi <span class="pali">Hatthācariyapubbakabhikkhuvatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

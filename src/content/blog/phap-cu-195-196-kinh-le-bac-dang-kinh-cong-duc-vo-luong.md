@@ -34,7 +34,7 @@ Nghe xong, người Bà-la-môn chứng Sơ quả (Dự lưu). Suốt bảy ngà
   <div class="kinh-body">
     <p class="pali">Pūjārahe pūjayato,<br/>buddhe yadi va sāvake;<br/>Papañcasamatikkante,<br/>tiṇṇasokapariddave.<br/><br/>Te tādise pūjayato,<br/>nibbute akutobhaye;<br/>Na sakkā puññaṁ saṅkhātuṁ,<br/>imettamapi kenaci.</p>
     <p class="han"><em>(Đối chiếu Hán: đang bổ sung — bản 法句經 T210, phẩm Thuật Phật 述佛品, không có kệ tương đương với cặp kệ này.)</em></p>
-    <p class="viet">Cúng dường bậc đáng cúng,<br/>Chư Phật hoặc đệ tử,<br/>Các bậc vượt hý luận,<br/>Ðoạn diệt mọi sầu bi.<br/><br/>Cúng dường bậc như vậy,<br/>Tịch tịnh, không sợ hãi,<br/>Các công đức như vậy,<br/>Không ai ước lường được.</p>
+    <p class="viet">Cúng dường bậc đáng cúng,<br/>Chư Phật hoặc đệ tử,<br/>Các bậc vượt hý luận,<br/>Đoạn diệt mọi sầu bi.<br/><br/>Cúng dường bậc như vậy,<br/>Tịch tịnh, không sợ hãi,<br/>Các công đức như vậy,<br/>Không ai ước lường được.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp179-196/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp179-196/pli/ms</a> (duyên khởi <span class="pali">Kassapadasabalassasuvaṇṇacetiyavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

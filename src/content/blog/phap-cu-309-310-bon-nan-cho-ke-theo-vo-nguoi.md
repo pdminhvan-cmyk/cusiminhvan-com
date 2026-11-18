@@ -31,7 +31,7 @@ Chú giải còn kể nhân xưa: vào thời [Phật Ca-diếp](/tra-cuu/kassap
   <div class="kinh-head">Kinh Pháp Cú - kệ 309-310 (Dhammapada 309-310)</div>
   <div class="kinh-body">
     <p class="pali">Cattāri ṭhānāni naro pamatto,<br/>Āpajjati paradārūpasevī;<br/>Apuññalābhaṁ na nikāmaseyyaṁ,<br/>Nindaṁ tatīyaṁ nirayaṁ catutthaṁ.<br/><br/>Apuññalābho ca gatī ca pāpikā,<br/>Bhītassa bhītāya ratī ca thokikā;<br/>Rājā ca daṇḍaṁ garukaṁ paṇeti,<br/>Tasmā naro paradāraṁ na seve.</p>
-    <p class="viet">Bốn nạn chờ đợi người,<br/>Phóng dật theo vợ người;<br/>Mắc họa, ngủ không yên,<br/>Bị chê là thứ ba, Ðọa địa ngục, thứ bốn.<br/><br/>Mắc họa, đọa ác thú,<br/>Bị hoảng sợ, ít vui.<br/>Quốc vương phạt trọng hình.<br/>Vậy chớ theo vợ người.</p>
+    <p class="viet">Bốn nạn chờ đợi người,<br/>Phóng dật theo vợ người;<br/>Mắc họa, ngủ không yên,<br/>Bị chê là thứ ba,<br/>Đọa địa ngục, thứ bốn.<br/><br/>Mắc họa, đọa ác thú,<br/>Bị hoảng sợ, ít vui.<br/>Quốc vương phạt trọng hình.<br/>Vậy chớ theo vợ người.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp306-319/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp306-319/pli/ms</a> (duyên khởi <span class="pali">Khemakaseṭṭhiputtavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

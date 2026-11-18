@@ -29,7 +29,7 @@ Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-
   <div class="kinh-head">Kinh Pháp Cú - kệ 266-267 (Dhammapada 266-267)</div>
   <div class="kinh-body">
     <p class="pali">Na tena bhikkhu so hoti,<br/>yāvatā bhikkhate pare;<br/>Vissaṁ dhammaṁ samādāya,<br/>bhikkhu hoti na tāvatā.<br/><br/>Yodha puññañca pāpañca,<br/>bāhetvā brahmacariyavā;<br/>Saṅkhāya loke carati,<br/>sa ve “bhikkhū”ti vuccati.</p>
-    <p class="viet">Chỉ khất thực nhờ người,<br/>Ðâu phải là Tỳ-kheo!<br/>Phải theo pháp toàn diện,<br/>Khất sĩ không, không đủ.<br/><br/>Ai vượt qua thiện ác,<br/>Chuyên sống đời Phạm Hạnh,<br/>Sống thẩm sát ở đời,<br/>Mới xứng danh tỳ-kheo.</p>
+    <p class="viet">Chỉ khất thực nhờ người,<br/>Đâu phải là Tỳ-kheo!<br/>Phải theo pháp toàn diện,<br/>Khất sĩ không, không đủ.<br/><br/>Ai vượt qua thiện ác,<br/>Chuyên sống đời Phạm Hạnh,<br/>Sống thẩm sát ở đời,<br/>Mới xứng danh tỳ-kheo.</p>
     <p class="han">所謂比丘，非時乞食，<br/>邪行婬彼，稱名而已；<br/><br/>謂捨罪福，淨修梵行，<br/>慧能破惡，是為比丘。</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp256-272/pli/ms</a> (duyên khởi <span class="pali">Aññatarabrāhmaṇavatthu</span>) ·

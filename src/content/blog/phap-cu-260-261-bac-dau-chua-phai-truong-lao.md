@@ -29,7 +29,7 @@ Ngài dạy: Ta không gọi ai là Trưởng lão chỉ vì người ấy già,
   <div class="kinh-head">Kinh Pháp Cú - kệ 260-261 (Dhammapada 260-261)</div>
   <div class="kinh-body">
     <p class="pali">Na tena thero so hoti,<br/>yenassa palitaṁ siro;<br/>Paripakko vayo tassa,<br/>“moghajiṇṇo”ti vuccati.<br/><br/>Yamhi saccañca dhammo ca,<br/>ahiṁsā saṁyamo damo;<br/>Sa ve vantamalo dhīro,<br/>“thero” iti pavuccati.</p>
-    <p class="viet">Không phải là trưởng lão,<br/>Nếu cho có bạc đầu.<br/>Người chỉ tuổi tác cao,<br/>Ðược gọi là “Lão ngu”.<br/><br/>Ai chân thật, đúng pháp,<br/>Không hại, biết chế phục,<br/>Bậc trí không cấu uế,<br/>Mới xứng danh “Trưởng Lão”.</p>
+    <p class="viet">Không phải là trưởng lão,<br/>Nếu cho có bạc đầu.<br/>Người chỉ tuổi tác cao,<br/>Được gọi là “Lão ngu”.<br/><br/>Ai chân thật, đúng pháp,<br/>Không hại, biết chế phục,<br/>Bậc trí không cấu uế,<br/>Mới xứng danh “Trưởng Lão”.</p>
     <p class="han">所謂老者，不必年耆，<br/>形熟髮白，憃愚而已；<br/><br/>謂懷諦法，順調慈仁，<br/>明遠清潔，是為長老。</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp256-272/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp256-272/pli/ms</a> (duyên khởi <span class="pali">Lakuṇḍakabhaddiyattheravatthu</span>) ·

@@ -30,7 +30,7 @@ Hôm sau, các Tỳ-kheo đem chuyện ấy ra bàn trong giảng đường: ng�
   <div class="kinh-body">
     <p class="pali">Appakā te manussesu,<br/>ye janā pāragāmino;<br/>Athāyaṁ itarā pajā,<br/>tīramevānudhāvati.<br/><br/>Ye ca kho sammadakkhāte,<br/>dhamme dhammānuvattino;<br/>Te janā pāramessanti,<br/>maccudheyyaṁ suduttaraṁ.</p>
     <p class="han">世皆沒淵，　鮮尅度岸，<br/>如或有人，　欲度必奔。<br/><br/>誠貪道者，　覽受正教，<br/>此近彼岸，　脫死為上。</p>
-    <p class="viet">Ít người giữa nhân loại,<br/>Ðến được bờ bên kia,<br/>Còn số người còn lại,<br/>Xuôi ngược chạy bờ này.<br/><br/>Những ai hành trì pháp,<br/>Theo Chánh pháp khéo dạy,<br/>Sẽ đến bờ bên kia,<br/>Vượt ma lực khó thoát.</p>
+    <p class="viet">Ít người giữa nhân loại,<br/>Đến được bờ bên kia,<br/>Còn số người còn lại,<br/>Xuôi ngược chạy bờ này.<br/><br/>Những ai hành trì pháp,<br/>Theo Chánh pháp khéo dạy,<br/>Sẽ đến bờ bên kia,<br/>Vượt ma lực khó thoát.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp76-89/pli/ms</a> (duyên khởi <span class="pali">Dhammassavanattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

@@ -34,7 +34,7 @@ Biết tâm chàng đã chín, Phật bảo Trưởng lão [Mục-kiền-liên](
   <div class="kinh-body">
     <p class="pali">Muñca pure muñca pacchato,<br/>Majjhe muñca bhavassa pāragū;<br/>Sabbattha vimuttamānaso,<br/>Na punaṁ jātijaraṁ upehisi.</p>
     <p class="han">勿親遠法人，亦勿為愛染，<br/>不斷三世者，會復墮邊行。</p>
-    <p class="viet">Bỏ quá, hiện, vị lai,<br/>Ðến bờ kia cuộc đời,<br/>Ý giải thoát tất cả,<br/>Chớ vướng tại sanh già.</p>
+    <p class="viet">Bỏ quá, hiện, vị lai,<br/>Đến bờ kia cuộc đời,<br/>Ý giải thoát tất cả,<br/>Chớ vướng tại sanh già.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp334-359/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp334-359/pli/ms</a> (duyên khởi <span class="pali">Uggasenavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

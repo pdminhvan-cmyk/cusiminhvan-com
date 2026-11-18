@@ -29,7 +29,7 @@ Các tỳ-kheo, người đồng ý, người không, bàn tán mãi. Sau cùng 
   <div class="kinh-head">Kinh Pháp Cú - kệ 316-317 (Dhammapada 316-317)</div>
   <div class="kinh-body">
     <p class="pali">Alajjitāye lajjanti,<br/>lajjitāye na lajjare;<br/>Micchādiṭṭhisamādānā,<br/>sattā gacchanti duggatiṁ.<br/><br/>Abhaye bhayadassino,<br/>bhaye cābhayadassino;<br/>Micchādiṭṭhisamādānā,<br/>sattā gacchanti duggatiṁ.</p>
-    <p class="viet">Không đáng hổ, lại hổ.<br/>Việc đáng hổ, lại không.<br/>Do chấp nhận tà kiến,<br/>Chúng sanh đi ác thú.<br/><br/>Không đáng sợ, lại sợ,<br/>Ðáng sợ, lại thấy không,<br/>Do chấp nhận tà kiến,<br/>Chúng sanh đi ác thú.</p>
+    <p class="viet">Không đáng hổ, lại hổ.<br/>Việc đáng hổ, lại không.<br/>Do chấp nhận tà kiến,<br/>Chúng sanh đi ác thú.<br/><br/>Không đáng sợ, lại sợ,<br/>Đáng sợ, lại thấy không,<br/>Do chấp nhận tà kiến,<br/>Chúng sanh đi ác thú.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp306-319/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp306-319/pli/ms</a> (duyên khởi <span class="pali">Nigaṇṭhavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

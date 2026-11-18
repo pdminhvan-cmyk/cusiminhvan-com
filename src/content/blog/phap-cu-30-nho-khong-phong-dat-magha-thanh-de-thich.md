@@ -32,7 +32,7 @@ Chính nếp sống ấy — phụng dưỡng cha mẹ, kính bậc trưởng th
   <div class="kinh-body">
     <p class="pali">Appamādena maghavā,<br/>devānaṁ seṭṭhataṁ gato;<br/>Appamādaṁ pasaṁsanti,<br/>pamādo garahito sadā.</p>
     <p class="han"><em>(Đối chiếu Hán — 法句經 T210: đang bổ sung; xem chú thích bên dưới.)</em></p>
-    <p class="viet">Ðế Thích không phóng dật,<br/>Ðạt ngôi vị Thiên chủ.<br/>Không phóng dật, được khen;<br/>Phóng dật, thường bị trách.</p>
+    <p class="viet">Đế Thích không phóng dật,<br/>Đạt ngôi vị Thiên chủ.<br/>Không phóng dật, được khen;<br/>Phóng dật, thường bị trách.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp21-32/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp21-32/pli/ms</a> (duyên khởi <span class="pali">Maghavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

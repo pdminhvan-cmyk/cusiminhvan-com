@@ -34,7 +34,7 @@ Kết cục chia làm ba ngả: một số nghe lời mà bỏ được tật x�
   <div class="kinh-body">
     <p class="pali">Ovadeyyānusāseyya,<br/>asabbhā ca nivāraye;<br/>Satañhi so piyo hoti,<br/>asataṁ hoti appiyo.</p>
     <p class="han"><em>(Đối chiếu Hán 法句經 T210: đang bổ sung — bản Hán phẩm Minh Triết 明哲品 không có kệ tương ứng trực tiếp.)</em></p>
-    <p class="viet">Những người hay khuyên dạy,<br/>Ngăn người khác làm ác,<br/>Ðược người hiền kính yêu,<br/>Bị người ác không thích.</p>
+    <p class="viet">Những người hay khuyên dạy,<br/>Ngăn người khác làm ác,<br/>Được người hiền kính yêu,<br/>Bị người ác không thích.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp76-89/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp76-89/pli/ms</a> (duyên khởi <span class="pali">Assajipunabbasukavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

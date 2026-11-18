@@ -32,7 +32,7 @@ Dân chúng không thấy Ngài đi khất thực, tìm đến thì thấy Ngài
   <div class="kinh-body">
     <p class="pali">Yāvadeva anatthāya,<br/>ñattaṁ bālassa jāyati;<br/>Hanti bālassa sukkaṁsaṁ,<br/>muddhamassa vipātayaṁ.</p>
     <p class="han">愚生念慮，至終無利，<br/>自招刀杖，報有印章。</p>
-    <p class="viet">Tự nó chịu bất hạnh,<br/>Khi danh đến kẻ ngu.<br/>Vận may bị tổn hại,<br/>Ðầu nó bị nát tan.</p>
+    <p class="viet">Tự nó chịu bất hạnh,<br/>Khi danh đến kẻ ngu.<br/>Vận may bị tổn hại,<br/>Đầu nó bị nát tan.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp60-75/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp60-75/pli/ms</a> (duyên khởi <span class="pali">Saṭṭhikūṭapetavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

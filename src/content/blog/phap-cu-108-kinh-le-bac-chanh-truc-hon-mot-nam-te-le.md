@@ -32,7 +32,7 @@ Nghe vậy, Tôn giả không vội phân giải đúng sai. Ngài biết việc
   <div class="kinh-body">
     <p class="pali">Yaṁ kiñci yiṭṭhaṁ va hutaṁ va loke,<br/>Saṁvaccharaṁ yajetha puññapekkho;<br/>Sabbampi taṁ na catubhāgameti,<br/>Abhivādanā ujjugatesu seyyo.</p>
     <p class="han">祭神以求福，　　從後觀其報，<br/>四分未望一，　　不如禮賢者。</p>
-    <p class="viet">Suốt năm cúng tế vật,<br/>Ðể cầu phước ở đời,<br/>Không bằng một phần tư,<br/>Kính lễ bậc chánh trực.</p>
+    <p class="viet">Suốt năm cúng tế vật,<br/>Để cầu phước ở đời,<br/>Không bằng một phần tư,<br/>Kính lễ bậc chánh trực.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp100-115/pli/ms</a> (duyên khởi <span class="pali">Sāriputtatherassa sahāyakabrāhmaṇavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

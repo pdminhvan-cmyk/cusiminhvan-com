@@ -32,7 +32,7 @@ Nói xong lời ấy, Đức Phật đọc hai câu kệ.
   <div class="kinh-body">
     <p class="pali">Sukhakāmāni bhūtāni,<br/>yo daṇḍena vihiṁsati;<br/>Attano sukhamesāno,<br/>pecca so na labhate sukhaṁ.<br/><br/>Sukhakāmāni bhūtāni,<br/>yo daṇḍena na hiṁsati;<br/>Attano sukhamesāno,<br/>pecca so labhate sukhaṁ.</p>
     <p class="han">能常安群生，不加諸楚毒，<br/>現世不逢害，後世長安隱。</p>
-    <p class="viet">Chúng sanh cầu an lạc,<br/>Ai dùng trượng hại người,<br/>Ðể tìm lạc cho mình,<br/>Ðời sau không được lạc.<br/><br/>Chúng sanh cầu an lạc,<br/>Không dùng trượng hại người,<br/>Ðể tìm lạc cho mình,<br/>Ðời sau hưởng được lạc.</p>
+    <p class="viet">Chúng sanh cầu an lạc,<br/>Ai dùng trượng hại người,<br/>Để tìm lạc cho mình,<br/>Đời sau không được lạc.<br/><br/>Chúng sanh cầu an lạc,<br/>Không dùng trượng hại người,<br/>Để tìm lạc cho mình,<br/>Đời sau hưởng được lạc.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp129-145/pli/ms</a> (duyên khởi <span class="pali">Sambahulakumārakavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

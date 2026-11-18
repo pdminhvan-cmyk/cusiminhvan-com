@@ -32,7 +32,7 @@ Hôm sau, các Tỳ-kheo vào làng, đến hội đường thì không còn ai 
   <div class="kinh-body">
     <p class="pali">Pupphāni heva pacinantaṁ,<br/>byāsattamanasaṁ naraṁ;<br/>Atittaññeva kāmesu,<br/>antako kurute vasaṁ.</p>
     <p class="han">身病則萎，若華零落；<br/>死命來至，如水湍驟。</p>
-    <p class="viet">Người nhặt các loại hoa,<br/>Ý đắm say, tham nhiễm,<br/>Các dục chưa thỏa mãn,<br/>Ðã bị chết chinh phục.</p>
+    <p class="viet">Người nhặt các loại hoa,<br/>Ý đắm say, tham nhiễm,<br/>Các dục chưa thỏa mãn,<br/>Đã bị chết chinh phục.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp44-59/pli/ms</a> (duyên khởi <span class="pali">Patipūjikakumārivatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

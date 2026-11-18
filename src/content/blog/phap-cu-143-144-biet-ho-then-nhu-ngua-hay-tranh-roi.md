@@ -32,7 +32,7 @@ Các tỳ-kheo thấy anh tới lui cành cây hoài, hỏi đi đâu. Anh đáp
   <div class="kinh-body">
     <p class="pali">Hirīnisedho puriso,<br/>koci lokasmi vijjati;<br/>Yo niddaṁ apabodheti,<br/>asso bhadro kasāmiva.<br/><br/>Asso yathā bhadro kasāniviṭṭho,<br/>ātāpino saṁvegino bhavātha;<br/>Saddhāya sīlena ca vīriyena ca,<br/>samādhinā dhammavinicchayena ca;<br/>Sampannavijjācaraṇā patissatā,<br/>jahissatha dukkhamidaṁ anappakaṁ.</p>
     <p class="han">世黨有人，能知慚愧，<br/>是名誘進，如策良馬、<br/>如策善馬，進道能遠。<br/><br/>人有信戒，定意精進，<br/>受道慧成，便滅眾苦。</p>
-    <p class="viet">Thật khó tìm ở đời,<br/>Người biết thẹn, tự chế,<br/>Biết né tránh, chỉ trích,<br/>Như ngựa hiền tránh roi.<br/><br/>Như ngựa hiền chạm roi,<br/>Hãy nhiệt tâm hăng hái,<br/>Với tín, giới, tinh tấn,<br/>Thiền định cùng trạch pháp,<br/>Minh hạnh đủ, chánh niệm,<br/>Ðoạn dứt vô lượng khổ.</p>
+    <p class="viet">Thật khó tìm ở đời,<br/>Người biết thẹn, tự chế,<br/>Biết né tránh, chỉ trích,<br/>Như ngựa hiền tránh roi.<br/><br/>Như ngựa hiền chạm roi,<br/>Hãy nhiệt tâm hăng hái,<br/>Với tín, giới, tinh tấn,<br/>Thiền định cùng trạch pháp,<br/>Minh hạnh đủ, chánh niệm,<br/>Đoạn dứt vô lượng khổ.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp129-145/pli/ms</a> (duyên khởi <span class="pali">Pilotikatissattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng <a href="/tra-cuu/thich-minh-chau/">Thích Minh Châu</a> ·

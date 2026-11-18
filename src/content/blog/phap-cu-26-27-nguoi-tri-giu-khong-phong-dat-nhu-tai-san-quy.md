@@ -34,7 +34,7 @@ Hàng vạn cư sĩ đệ tử Phật ở Xá-vệ chọn cách lui về. Họ n
   <div class="kinh-body">
     <p class="pali">Pamādamanuyuñjanti,<br/>bālā dummedhino janā;<br/>Appamādañca medhāvī,<br/>dhanaṁ seṭṭhaṁva rakkhati.<br/><br/>Mā pamādamanuyuñjetha,<br/>mā kāmaratisanthavaṁ;<br/>Appamatto hi jhāyanto,<br/>pappoti vipulaṁ sukhaṁ.</p>
     <p class="han">愚人意難解，貪亂好諍訟，<br/>上智常重慎，護斯為寶尊。<br/><br/>莫貪、莫好諍，亦莫嗜欲樂，<br/>思心不放逸，可以獲大安。</p>
-    <p class="viet">Chúng ngu si, thiếu trí,<br/>Chuyên sống đời phóng dật.<br/>Người trí, không phóng dật,<br/>Như giữ tài sản quý.<br/><br/>Chớ sống đời phóng dật,<br/>Chớ mê say dục lạc.<br/>Không phóng dật, thiền định,<br/>Ðạt được an lạc lớn.</p>
+    <p class="viet">Chúng ngu si, thiếu trí,<br/>Chuyên sống đời phóng dật.<br/>Người trí, không phóng dật,<br/>Như giữ tài sản quý.<br/><br/>Chớ sống đời phóng dật,<br/>Chớ mê say dục lạc.<br/>Không phóng dật, thiền định,<br/>Đạt được an lạc lớn.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp21-32/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp21-32/pli/ms</a> (duyên khởi <span class="pali">Bālanakkhattasaṅghuṭṭhavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

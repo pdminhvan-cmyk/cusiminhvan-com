@@ -33,7 +33,7 @@ Nhà vua hiểu lầm, tưởng mình cúng vật không thích hợp nên tìm 
   <div class="kinh-head">Kinh Pháp Cú — kệ 177 (Dhammapada 177)</div>
   <div class="kinh-body">
     <p class="pali">Na ve kadariyā devalokaṁ vajanti,<br/>Bālā have nappasaṁsanti dānaṁ;<br/>Dhīro ca dānaṁ anumodamāno,<br/>Teneva so hoti sukhī parattha.</p>
-    <p class="viet">Keo kiết không sanh thiên,<br/>Kẻ ngu ghét bố thí,<br/>Người trí thích bố thí,<br/>Ðời sau, được hưởng lạc.</p>
+    <p class="viet">Keo kiết không sanh thiên,<br/>Kẻ ngu ghét bố thí,<br/>Người trí thích bố thí,<br/>Đời sau, được hưởng lạc.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp167-178/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp167-178/pli/ms</a> (duyên khởi <span class="pali">Asadisadānavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

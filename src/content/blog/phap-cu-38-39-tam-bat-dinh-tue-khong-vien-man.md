@@ -32,7 +32,7 @@ Trên đường, anh lặp đi lặp lại trong lòng một câu: *mọi pháp 
   <div class="kinh-body">
     <p class="pali">Anavaṭṭhitacittassa,<br/>saddhammaṁ avijānato;<br/>Pariplavapasādassa,<br/>paññā na paripūrati.<br/><br/>Anavassutacittassa,<br/>ananvāhatacetaso;<br/>Puññapāpapahīnassa,<br/>natthi jāgarato bhayaṁ.</p>
     <p class="han">心無住息，亦不知法，<br/>迷於世事，無有正智。<br/><br/>念無適止，不絕無邊，<br/>福能遏惡，覺者為賢。</p>
-    <p class="viet">Ai tâm không an trú,<br/>Không biết chân diệu pháp,<br/>Tịnh tín bị rúng động,<br/>Trí tuệ không viên thành.<br/><br/>Tâm không đầy tràn dục,<br/>Tâm không (hận) công phá,<br/>Ðoạn tuyệt mọi thiện ác,<br/>Kẻ tỉnh không sợ hãi.</p>
+    <p class="viet">Ai tâm không an trú,<br/>Không biết chân diệu pháp,<br/>Tịnh tín bị rúng động,<br/>Trí tuệ không viên thành.<br/><br/>Tâm không đầy tràn dục,<br/>Tâm không (hận) công phá,<br/>Đoạn tuyệt mọi thiện ác,<br/>Kẻ tỉnh không sợ hãi.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp33-43/pli/ms</a> (duyên khởi <span class="pali">Cittahatthattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

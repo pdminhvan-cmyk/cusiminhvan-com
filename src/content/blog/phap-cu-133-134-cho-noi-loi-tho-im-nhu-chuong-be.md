@@ -32,7 +32,7 @@ Thấy vua không trừng phạt, nhóm tỳ-kheo càng bất mãn, buông lời
   <div class="kinh-body">
     <p class="pali">Māvoca pharusaṁ kañci,<br/>vuttā paṭivadeyyu taṁ;<br/>Dukkhā hi sārambhakathā,<br/>paṭidaṇḍā phuseyyu taṁ.<br/><br/>Sace neresi attānaṁ,<br/>kaṁso upahato yathā;<br/>Esa pattosi nibbānaṁ,<br/>sārambho te na vijjati.</p>
     <p class="han">不當麤言，言當畏報，<br/>惡往禍來，刀杖歸軀；<br/><br/>出言以善，如叩鐘磬，<br/>身無論議，度世則易。</p>
-    <p class="viet">Chớ nói lời ác độc,<br/>Nói ác, bị nói lại,<br/>Khổ thay lời phẫn nộ,<br/>Ðao trượng phản chạm người.<br/><br/>Nếu tự mình yên lặng,<br/>Như quả chuông bể miệng,<br/>Người đã chứng Niết-bàn,<br/>Sẽ không còn phẫn nộ.</p>
+    <p class="viet">Chớ nói lời ác độc,<br/>Nói ác, bị nói lại,<br/>Khổ thay lời phẫn nộ,<br/>Đao trượng phản chạm người.<br/><br/>Nếu tự mình yên lặng,<br/>Như quả chuông bể miệng,<br/>Người đã chứng Niết-bàn,<br/>Sẽ không còn phẫn nộ.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp129-145/pli/ms</a> (duyên khởi <span class="pali">Koṇḍadhānattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

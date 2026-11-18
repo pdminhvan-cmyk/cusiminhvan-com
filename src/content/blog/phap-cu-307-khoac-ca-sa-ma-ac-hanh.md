@@ -29,7 +29,7 @@ Về đến tinh xá, trước Đức Phật, Trưởng lão Lakkhaṇa hỏi l�
   <div class="kinh-head">Kinh Pháp Cú - kệ 307 (Dhammapada 307)</div>
   <div class="kinh-body">
     <p class="pali">Kāsāvakaṇṭhā bahavo,<br/>pāpadhammā asaññatā;<br/>Pāpā pāpehi kammehi,<br/>nirayaṁ te upapajjare.</p>
-    <p class="viet">Nhiều người khoác cà-sa,<br/>Ác hạnh không nhiếp phục.<br/>Người ác, do ác hạnh,<br/>Phải sanh cõi Ðịa ngục.</p>
+    <p class="viet">Nhiều người khoác cà-sa,<br/>Ác hạnh không nhiếp phục.<br/>Người ác, do ác hạnh,<br/>Phải sanh cõi Địa ngục.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp306-319/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp306-319/pli/ms</a> (duyên khởi <span class="pali">Duccaritaphalapīḷitavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

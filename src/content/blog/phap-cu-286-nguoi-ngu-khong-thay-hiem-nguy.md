@@ -31,7 +31,7 @@ Nghe xong, Mahādhana chứng quả [Dự-lưu](/tra-cuu/du-luu/). Ông tiễn c
   <div class="kinh-head">Kinh Pháp Cú - kệ 286 (Dhammapada 286)</div>
   <div class="kinh-body">
     <p class="pali">Idha vassaṁ vasissāmi,<br/>idha hemantagimhisu;<br/>Iti bālo vicinteti,<br/>antarāyaṁ na bujjhati.</p>
-    <p class="viet">Mùa mưa ta ở đây<br/>Ðông, hạ cũng ở đây,<br/>Người ngu tâm tưởng vậy,<br/>Không tự giác hiểm nguy.</p>
+    <p class="viet">Mùa mưa ta ở đây<br/>Đông, hạ cũng ở đây,<br/>Người ngu tâm tưởng vậy,<br/>Không tự giác hiểm nguy.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp273-289/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp273-289/pli/ms</a> (duyên khởi <span class="pali">Mahādhanavāṇijavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·

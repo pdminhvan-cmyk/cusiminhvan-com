@@ -34,7 +34,7 @@ Rồi Ngài kể lại chuyện xưa. Thuở ấy ở một làng biên địa t
   <div class="kinh-body">
     <p class="pali">Attanā hi kataṁ pāpaṁ,<br/>attajaṁ attasambhavaṁ;<br/>Abhimatthati dummedhaṁ,<br/>vajiraṁvasmamayaṁ maṇiṁ.</p>
     <p class="han">本我所造，　　後我自受，<br/>為惡自更，　　如剛鑽珠。</p>
-    <p class="viet">Ðiều ác tự mình làm,<br/>Tự mình sanh, mình tạo.<br/>Nghiền nát kẻ ngu si,<br/>Như kim cương, ngọc báu.</p>
+    <p class="viet">Điều ác tự mình làm,<br/>Tự mình sanh, mình tạo.<br/>Nghiền nát kẻ ngu si,<br/>Như kim cương, ngọc báu.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp157-166/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp157-166/pli/ms</a> (duyên khởi <span class="pali">Mahākālaupāsakavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
