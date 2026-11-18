@@ -19,7 +19,7 @@ Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-
 
 Khi Đức Phật và Tăng đoàn được dân chúng cúng dường trọng vọng, các phái ngoại đạo trở nên lu mờ, mất lợi lộc và danh tiếng. Họ bàn nhau phải phá danh tiếng của Sa-môn Gotama, và chọn nữ du sĩ Sundarī, người có nhan sắc, làm việc ấy. Nàng nhận lời.
 
-Từ đó, mỗi chiều khi dân chúng nghe pháp trở về, họ lại thấy Sundarī trang điểm, mang hương hoa đi về phía Kỳ Viên; ai hỏi, nàng nói mình quen ở lại một mình trong hương thất của ngài Gotama suốt đêm. Thật ra nàng ngủ ở một tu viện ngoại đạo, sáng sớm lại đi ngược về thành. Vài ngày sau, các ngoại đạo thuê bọn du đãng giết Sundarī, ném xác vào đống rác gần hương thất, rồi tâu vua [Ba-tư-nặc](/tra-cuu/pasenadi/) rằng nàng mất tích. Họ "tìm thấy" thi hài trong Kỳ Viên, khiêng đi khắp thành rêu rao rằng đệ tử dòng Thích đã giết nàng để che giấu việc xấu của thầy mình. Dân chúng [Xá-vệ](/tra-cuu/savatthi/), trừ các thánh đệ tử, đều mắng chửi các sa-môn.
+Từ đó, mỗi chiều khi dân chúng nghe pháp trở về, họ lại thấy Sundarī trang điểm, mang hương hoa đi về phía Kỳ Viên; ai hỏi, nàng nói mình quen ở lại một mình trong hương thất của ngài Gotama suốt đêm. Thật ra nàng ngủ ở một tu viện ngoại đạo, sáng sớm lại đi ngược về thành. Vài ngày sau, các ngoại đạo thuê bọn du đãng giết Sundarī, ném xác vào đống rác gần hương thất, rồi tâu nhà vua rằng nàng mất tích. Họ "tìm thấy" thi hài trong Kỳ Viên, khiêng đi khắp thành rêu rao rằng đệ tử dòng Thích đã giết nàng để che giấu việc xấu của thầy mình. Dân chúng [Xá-vệ](/tra-cuu/savatthi/), trừ các thánh đệ tử, đều mắng chửi các sa-môn.
 
 Các tỳ-kheo bạch Phật. Ngài dạy không cần trách họ, rồi nói bài kệ. Về sau, thám tử của vua nghe bọn du đãng say rượu khoe chuyện giết Sundarī, bắt giải đến vua. Chúng khai do các ngoại đạo thuê. Vua bắt các ngoại đạo đi rao khắp thành rằng chính họ giết Sundarī để hạ nhục Sa-môn Gotama, Sa-môn và đệ tử không có lỗi gì. Các ngoại đạo bị trừng phạt, và danh tiếng của Đức Phật lại càng tăng.
 
@@ -57,7 +57,7 @@ Kệ kết luận rằng sau khi chết, hai hạng người ấy như nhau (<sp
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · nữ du sĩ Sundarī · vua [Ba-tư-nặc](/tra-cuu/pasenadi/) · các ngoại đạo
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · nữ du sĩ Sundarī · nhà vua · các ngoại đạo
 - **Địa danh:** [Kỳ Viên](/tra-cuu/ky-vien/) · [Xá-vệ](/tra-cuu/savatthi/)
 - **Thuật ngữ:** [địa ngục](/tra-cuu/dia-nguc/) · [nghiệp](/tra-cuu/nghiep/) · nói dối
 
