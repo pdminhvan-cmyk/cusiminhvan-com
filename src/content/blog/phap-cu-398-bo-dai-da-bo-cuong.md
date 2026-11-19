@@ -30,17 +30,13 @@ Các Tỳ-kheo ra sông tắm thấy cảnh ấy, về bạch Đức Phật. Ng�
   <div class="kinh-body">
     <p class="pali">Chetvā naddhiṁ varattañca,<br/>sandānaṁ sahanukkamaṁ;<br/>Ukkhittapalighaṁ buddhaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
     <p class="viet">Bỏ đai da, bỏ cương<br/>Bỏ dây, đồ sở thuộc,<br/>Bỏ then chốt, sáng suốt,<br/>Ta gọi Bà-la-môn.</p>
-    <p class="han">斷生死河，能忍起度，<br/>自覺出塹，是謂梵志。</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Dvebrāhmaṇavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
-      Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.16 (T 0572c15-17; SC Verse 643).
+      Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
 </div>
-
-<p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Đoạn sanh tử hà, năng nhẫn khởi độ, tự giác xuất tiệm, thị vị Phạm chí.</em><br/>
-<strong>Nghĩa từ:</strong> 斷 <em>đoạn</em> = cắt đứt · 生死河 <em>sanh tử hà</em> = dòng sông sinh tử · 能忍 <em>năng nhẫn</em> = nhẫn được · 起度 <em>khởi độ</em> = đứng dậy vượt qua · 自覺 <em>tự giác</em> = tự mình giác ngộ · 出塹 <em>xuất tiệm</em> = ra khỏi hào · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
 
 ## Ý nghĩa
 
@@ -54,7 +50,7 @@ Người học có thể nhận ra mình trong cảnh ấy: rất nhiều sức 
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Phạm Chí 梵志品, b. 35.16 (T 0572c15-17; SC Verse 643), tương ứng phẩm Bà-la-môn (Brāhmaṇavagga). Bài Hán chỉ gần theo nghĩa: cùng ý cắt đứt và tự giác ngộ (<span class="pali">buddhaṁ</span>), hình ảnh “ra khỏi hào” gần với “nhấc then cửa” (<span class="pali">ukkhittapalighaṁ</span>); bản Hán không nêu các hình ảnh đai da, dây cương.
+- **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - đối chiếu Hán: (đang bổ sung). Phẩm Phạm Chí 梵志品 không có câu khớp rõ với Dhp 398; chưa xác định nên không suy đoán.
 - **English:** *Dhammapada* 398, bản dịch Bhikkhu Sujato: *"They’ve cut the strap and harness, the halter and bridle too, with cross-bar lifted, they’re awakened: that’s who I declare a brahmin."*
 
 ## Tra cứu trong bài
@@ -67,6 +63,6 @@ Người học có thể nhận ra mình trong cảnh ấy: rất nhiều sức 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp398/en/sujato](https://suttacentral.net/dhp398/en/sujato)
 - Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Dvebrāhmaṇavatthu” (chuyện hai vị Bà-la-môn); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
