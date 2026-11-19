@@ -30,17 +30,13 @@ Các Tỳ-kheo bàn tán rằng Tôn giả Xá-lợi-phất theo tà kiến, m�
   <div class="kinh-body">
     <p class="pali">Yamhā dhammaṁ vijāneyya,<br/>sammāsambuddhadesitaṁ;<br/>Sakkaccaṁ taṁ namasseyya,<br/>aggihuttaṁva brāhmaṇo.</p>
     <p class="viet">Từ ai, biết chánh pháp<br/>Bậc Chánh Giác thuyết giảng,<br/>Hãy kính lễ vị ấy,<br/>Như phạm chí thờ lửa.</p>
-    <p class="han">若心曉了，佛所說法，<br/>觀心自歸，淨於為水。</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Sāriputtattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
-      Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.10 (T 0572c07-08; SC Verse 637).
+      Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
 </div>
-
-<p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Nhược tâm hiểu liễu, Phật sở thuyết pháp, quán tâm tự quy, tịnh ư vi thủy.</em><br/>
-<strong>Nghĩa từ:</strong> 曉了 <em>hiểu liễu</em> = hiểu rõ · 佛所說法 <em>Phật sở thuyết pháp</em> = pháp do Phật nói · 觀心 <em>quán tâm</em> = xét tâm · 自歸 <em>tự quy</em> = tự quay về nương tựa · 淨 <em>tịnh</em> = trong sạch · 水 <em>thủy</em> = nước</p>
 
 ## Ý nghĩa
 
@@ -54,7 +50,7 @@ Kính lễ ở đây không phải là thần thánh hóa con người. Đó là
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Phạm Chí 梵志品, b. 35.10 (T 0572c07-08; SC Verse 637), tương ứng phẩm Bà-la-môn (Brāhmaṇavagga). Bài Hán cùng ý hiểu rõ pháp do Phật nói thì hết lòng quy kính; khác ở hình ảnh so sánh: bản Pāli nói như Bà-la-môn thờ lửa, bản Hán nói sự thanh tịnh ấy hơn tẩy rửa bằng nước.
+- **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - đối chiếu Hán: (đang bổ sung). Phẩm Phạm Chí 梵志品 không có câu khớp rõ với Dhp 392 (b. 35.10 nói hiểu pháp, tự quy, không có ý kính lễ người dạy pháp như thờ lửa); chưa xác định nên không suy đoán.
 - **English:** *Dhammapada* 392, bản dịch Bhikkhu Sujato: *"You should graciously honor the one from whom you learn the Dhamma taught by the awakened Buddha, as a brahmin honors the sacred flame."*
 
 ## Tra cứu trong bài
@@ -67,6 +63,6 @@ Kính lễ ở đây không phải là thần thánh hóa con người. Đó là
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp392/en/sujato](https://suttacentral.net/dhp392/en/sujato)
 - Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện “Sāriputtattheravatthu” (chuyện Trưởng lão Sāriputta); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
