@@ -34,7 +34,7 @@ Các tỳ-kheo đến thưa rằng Dhammārāma không có lòng kính Thế Tô
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp360-382/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp360-382/pli/ms</a> (duyên khởi <span class="pali">Dhammārāmattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
-      Hán: Pháp Cú kinh 法句經 (T 210), phẩm Sa-môn 沙門品, b. 34.4 (T 0572a08; SC Verse 599).
+      Hán: Pháp Cú kinh 法句經 (T 210), phẩm Sa-môn 沙門品, b. 34.4 (T 0572a07-08; SC Verse 599).
     </span>
   </div>
 </div>
@@ -54,7 +54,7 @@ Câu kết nói kết quả: người như vậy không rời bỏ chánh pháp 
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Sa-môn 沙門品, b. 34.4 (T 0572a08; SC Verse 599), tương ứng phẩm Tỳ-kheo (Bhikkhuvagga).
+- **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Sa-môn 沙門品, b. 34.4 (T 0572a07-08; SC Verse 599), tương ứng phẩm Tỳ-kheo (Bhikkhuvagga).
 - **English:** *Dhammapada* 364, bản dịch Bhikkhu Sujato: *"Delighting in the teaching, enjoying the teaching, contemplating the teaching, a mendicant who recollects the teaching doesn’t fall away from the true teaching."*
 
 ## Tra cứu trong bài

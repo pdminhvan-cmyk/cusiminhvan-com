@@ -34,7 +34,7 @@ Ngài kết luận rằng tỳ-kheo phải kiểm soát lời nói, sống lặn
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp360-382/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp360-382/pli/ms</a> (duyên khởi <span class="pali">Kokālikavatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
-      Hán: Pháp Cú kinh 法句經 (T 210), phẩm Sa-môn 沙門品, b. 34.3 (T 0572a07; SC Verse 598).
+      Hán: Pháp Cú kinh 法句經 (T 210), phẩm Sa-môn 沙門品, b. 34.3 (T 0572a06-07; SC Verse 598).
     </span>
   </div>
 </div>
@@ -54,7 +54,7 @@ Câu cuối cho thấy giữ miệng không có nghĩa là im mãi. Khi giảng 
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Sa-môn 沙門品, b. 34.3 (T 0572a07; SC Verse 598), tương ứng phẩm Tỳ-kheo (Bhikkhuvagga).
+- **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Sa-môn 沙門品, b. 34.3 (T 0572a06-07; SC Verse 598), tương ứng phẩm Tỳ-kheo (Bhikkhuvagga).
 - **English:** *Dhammapada* 363, bản dịch Bhikkhu Sujato: *"When a mendicant of restrained mouth, thoughtful in counsel, not restless, explains the text and its meaning, their words are sweet."*
 
 ## Tra cứu trong bài
