@@ -25,24 +25,19 @@ Tôn giả chợt tỉnh, biết mình đã hành động thiếu suy nghĩ. Ở
 
 *(Tích truyện tóm lược theo Chú giải Pháp Cú - Dhammapada-aṭṭhakathā, chuyện "Sundarasamuddattheravatthu" (chuyện Trưởng lão Sundarasamudda); không trích nguyên văn.)*
 
-## Lời kệ - ba lớp nguyên văn
+## Lời kệ - hai lớp nguyên văn
 
 <div class="kinh">
   <div class="kinh-head">Kinh Pháp Cú - kệ 415 (Dhammapada 415)</div>
   <div class="kinh-body">
     <p class="pali">Yodha kāme pahantvāna,<br/>anāgāro paribbaje;<br/>Kāmabhavaparikkhīṇaṁ,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
     <p class="viet">Ai ở đời, đoạn dục,<br/>Bỏ nhà, sống xuất gia,<br/>Dục hữu được đoạn tận,<br/>Ta gọi Bà-la-môn.</p>
-    <p class="han">已斷恩愛，離家無欲，<br/>愛有已盡，是謂梵志。</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Sundarasamuddattheravatthu</span>) ·
-      Việt: bản dịch Hòa thượng Thích Minh Châu ·
-      Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.33 (T 0573a10-11; SC Verse 660).
+      Việt: bản dịch Hòa thượng Thích Minh Châu
     </span>
   </div>
 </div>
-
-<p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Dĩ đoạn ân ái, ly gia vô dục, ái hữu dĩ tận, thị vị Phạm chí.</em><br/>
-<strong>Nghĩa từ:</strong> 已斷 <em>dĩ đoạn</em> = đã đoạn · 恩愛 <em>ân ái</em> = tình ái luyến · 離家 <em>ly gia</em> = rời nhà · 無欲 <em>vô dục</em> = không ham muốn · 愛有 <em>ái hữu</em> = ái và hữu · 已盡 <em>dĩ tận</em> = đã hết · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
 
 ## Ý nghĩa
 
@@ -56,7 +51,6 @@ Chỗ đáng học là từng bước nhỏ ấy, bước nào cũng có lý do 
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Phạm Chí 梵志品, b. 35.33 (T 0573a10-11; SC Verse 660), tương ứng phẩm Bà-la-môn (Brāhmaṇavagga). Bài Hán khớp sát: đoạn ái, rời nhà, không dục, ái và hữu đã hết.
 - **English:** *Dhammapada* 415, bản dịch Bhikkhu Sujato: *"They’ve given up sensual pleasures, and have gone forth from lay life; they’ve ended rebirth in the sensual realm: that’s who I declare a brahmin."*
 
 ## Tra cứu trong bài
@@ -69,6 +63,5 @@ Chỗ đáng học là từng bước nhỏ ấy, bước nào cũng có lý do 
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp415/en/sujato](https://suttacentral.net/dhp415/en/sujato)
 - Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Sundarasamuddattheravatthu" (chuyện Trưởng lão Sundarasamudda); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
