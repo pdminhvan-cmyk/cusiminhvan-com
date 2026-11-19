@@ -30,17 +30,13 @@ Tôn giả có thói quen nói với cư sĩ lẫn Sa-môn bằng những lời 
   <div class="kinh-body">
     <p class="pali">Akakkasaṁ viññāpaniṁ,<br/>giraṁ saccamudīraye;<br/>Yāya nābhisaje kañci,<br/>tamahaṁ brūmi brāhmaṇaṁ.</p>
     <p class="viet">Nói lên lời ôn hòa,<br/>Lợi ích và chân thật,<br/>Không mất lòng một ai,<br/>Ta gọi Bà-la-môn.</p>
-    <p class="han">斷絕世事，口無麤言，<br/>八道審諦，是謂梵志。</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp383-423/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp383-423/pli/ms</a> (duyên khởi <span class="pali">Pilindavacchattheravatthu</span>) ·
       Việt: bản dịch Hòa thượng Thích Minh Châu ·
-      Hán: Pháp Cú kinh 法句經 (T 210), phẩm Phạm Chí 梵志品, b. 35.26 (T 0572c29-0573a01; SC Verse 653).
+      Hán: đối chiếu Hán (đang bổ sung).
     </span>
   </div>
 </div>
-
-<p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Đoạn tuyệt thế sự, khẩu vô thô ngôn, bát đạo thẩm đế, thị vị Phạm chí.</em><br/>
-<strong>Nghĩa từ:</strong> 斷絕 <em>đoạn tuyệt</em> = dứt hẳn · 世事 <em>thế sự</em> = việc đời · 口 <em>khẩu</em> = miệng · 無麤言 <em>vô thô ngôn</em> = không lời thô · 八道 <em>bát đạo</em> = tám chánh đạo · 審諦 <em>thẩm đế</em> = xét rõ chân lý · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
 
 ## Ý nghĩa
 
@@ -54,7 +50,7 @@ Với người học, câu chuyện có hai mặt. Thói quen lời nói bám r�
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Phạm Chí 梵志品, b. 35.26 (T 0572c29-0573a01; SC Verse 653), tương ứng phẩm Bà-la-môn (Brāhmaṇavagga). Bài Hán khớp ở ý chính: miệng không lời thô, gắn với chân lý - tương ứng "nói lên lời ôn hòa, lợi ích và chân thật". Câu "đoạn tuyệt thế sự" không có trong bản Pāli.
+- **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - đối chiếu Hán: (đang bổ sung). Phẩm Phạm Chí 梵志品 không có câu khớp rõ với Dhp 408; chưa xác định nên không suy đoán.
 - **English:** *Dhammapada* 408, bản dịch Bhikkhu Sujato: *"The words they utter are polished, informative, and true, and don’t offend anyone: that’s who I declare a brahmin."*
 
 ## Tra cứu trong bài
@@ -67,6 +63,6 @@ Với người học, câu chuyện có hai mặt. Thói quen lời nói bám r�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/dhp383-423/pli/ms](https://suttacentral.net/dhp383-423/pli/ms)
 - Việt - Hòa thượng Thích Minh Châu, *Kinh Pháp Cú*, phẩm Bà-la-môn: [suttacentral.net/dhp383-423/vi/phantuananh](https://suttacentral.net/dhp383-423/vi/phantuananh)
-- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: [suttacentral.net/t210.35/lzh](https://suttacentral.net/t210.35/lzh) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
+- Hán - Pháp Cú kinh T 210, phẩm Phạm Chí 梵志品: (đối chiếu đang bổ sung) · CBETA: [cbetaonline.dila.edu.tw/zh/T0210](https://cbetaonline.dila.edu.tw/zh/T0210)
 - English - Bhikkhu Sujato: [suttacentral.net/dhp408/en/sujato](https://suttacentral.net/dhp408/en/sujato)
 - Tích truyện - *Chú giải Kinh Pháp Cú* (Dhammapada-aṭṭhakathā), chuyện "Pilindavacchattheravatthu" (chuyện Trưởng lão Pilindavaccha); bản Việt "Tích Truyện Pháp Cú" (Thiền viện Viên Chiếu, dịch theo *Buddhist Legends* của E. W. Burlingame), phẩm 26: [tapchinghiencuuphathoc.vn](https://tapchinghiencuuphathoc.vn/tich-truyen-phap-cu-pham-26.html)
