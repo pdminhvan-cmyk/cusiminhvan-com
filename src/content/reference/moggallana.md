@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Mục-kiền-liên", "Moggallāna", "Đại Mục-kiền-liên", "Mahāmoggallāna"]
 summary: "Một trong hai vị đệ tử tối thắng của Đức Phật, bậc thần thông đệ nhất; cùng Tôn giả Sāriputta là 'cặp đệ tử' thượng thủ. Người thuyết Kinh Tư Lượng (MN15)."
 posts:
+  - slug: "phap-hoa-06-pham-tho-ky-t262"
+    title: "Kinh Pháp Hoa phẩm 6: Phẩm Thọ Ký - Như người đói gặp cỗ vua (T262)"
   - slug: "ma31-kinh-phan-biet-thanh-de-phan-biet-thanh-de-kinh"
     title: "MA31 - Kinh Phân Biệt Thánh Đế (Trung A-hàm 31, tương đương MN141)"
   - slug: "ma144-kinh-toan-so-muc-kien-lien-toan-so-muc-kien-lien-kinh"

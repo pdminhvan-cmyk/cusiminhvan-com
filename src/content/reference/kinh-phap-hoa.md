@@ -4,6 +4,22 @@ type: tac-pham
 aliases: ["Saddharmapuṇḍarīka","妙法蓮華經","Diệu Pháp Liên Hoa","Lotus Sutra"]
 summary: "Diệu Pháp Liên Hoa Kinh — kinh Đại Thừa nền tảng ở Đông Á; bản Hán phổ biến của Cưu-ma-la-thập (T262, 28 phẩm). Phẩm 25 Phổ Môn nói về Bồ-tát Quán Thế Âm."
 posts:
+  - slug: "phap-hoa-08-pham-ngu-ba-de-tu-tho-ky-t262"
+    title: "Kinh Pháp Hoa phẩm 8: Phẩm Ngũ Bá Đệ Tử Thọ Ký - Viên ngọc trong chéo áo (T262)"
+  - slug: "phap-hoa-07-pham-hoa-thanh-du-t262"
+    title: "Kinh Pháp Hoa phẩm 7: Phẩm Hóa Thành Dụ - Thành hóa giữa đường hiểm (T262)"
+  - slug: "phap-hoa-06-pham-tho-ky-t262"
+    title: "Kinh Pháp Hoa phẩm 6: Phẩm Thọ Ký - Như người đói gặp cỗ vua (T262)"
+  - slug: "phap-hoa-05-pham-duoc-thao-du-t262"
+    title: "Kinh Pháp Hoa phẩm 5: Phẩm Dược Thảo Dụ - Một trận mưa, muôn loài cây (T262)"
+  - slug: "phap-hoa-04-pham-tin-giai-t262"
+    title: "Kinh Pháp Hoa phẩm 4: Phẩm Tín Giải - Người con cùng khổ (T262)"
+  - slug: "phap-hoa-03-pham-thi-du-t262"
+    title: "Kinh Pháp Hoa phẩm 3: Phẩm Thí Dụ - Nhà lửa và ba cỗ xe (T262)"
+  - slug: "phap-hoa-02-pham-phuong-tien-t262"
+    title: "Kinh Pháp Hoa phẩm 2: Phẩm Phương Tiện - Một Phật thừa (T262)"
+  - slug: "phap-hoa-01-pham-tua-t262"
+    title: "Kinh Pháp Hoa phẩm 1: Phẩm Tựa - Điềm lành mở đầu (T262)"
   - slug: "pham-pho-mon-phap-hoa-t262"
     title: "Phẩm Phổ Môn - Kinh Pháp Hoa phẩm 25 (T262, Cưu-ma-la-thập dịch)"
 related:

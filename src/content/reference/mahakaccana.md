@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Mahākaccāna", "Mahā Kaccāna", "Đại Ca-chiên-diên", "Ca-chiên-diên", "Kaccāna"]
 summary: "Đại đệ tử của Đức Phật, được tôn là bậc đệ nhất về tài giảng rộng (phân biệt) ý nghĩa một lời dạy vắn tắt."
 posts:
+  - slug: "phap-hoa-06-pham-tho-ky-t262"
+    title: "Kinh Pháp Hoa phẩm 6: Phẩm Thọ Ký - Như người đói gặp cỗ vua (T262)"
   - slug: "sa548-kinh-ma-thau-la"
     title: "SA548 - Kinh Ma-thâu-la"
   - slug: "ma165-kinh-on-tuyen-lam-thien-on-tuyen-lam-thien-kinh"

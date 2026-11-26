@@ -3,6 +3,8 @@ term: "Tôn giả Puṇṇa Mantāniputta (Phú-lâu-na Mãn Từ Tử)"
 type: nhan-vat
 summary: "Vị Tỷ-kheo được Đức Phật và Tăng chúng tán thán là bậc thiểu dục, tri túc, khéo thuyết pháp; trong Kinh Trạm Xe (MN24) ngài đàm đạo với Tôn giả Sāriputta về bảy thanh tịnh và mục đích vô thủ trước Bát-niết-bàn."
 posts:
+  - slug: "phap-hoa-08-pham-ngu-ba-de-tu-tho-ky-t262"
+    title: "Kinh Pháp Hoa phẩm 8: Phẩm Ngũ Bá Đệ Tử Thọ Ký - Viên ngọc trong chéo áo (T262)"
   - slug: "ma9-kinh-that-xa-that-xa-kinh"
     title: "MA9 - Kinh Thất Xa"
   - slug: "mn24-kinh-tram-xe-rathavinita"
