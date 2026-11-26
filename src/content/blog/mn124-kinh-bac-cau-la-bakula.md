@@ -18,9 +18,10 @@ draft: false
 
 ## Bối cảnh
 
-Kinh mở đầu không có lời Phật — nhân vật trung tâm là một vị đại đệ tử tuổi đã rất cao: Tôn giả **Bakkula** (phiên âm Hán-Việt là *Bạc-câu-la*), đang trú ở [Rājagaha](/tra-cuu/rajagaha/), trong rừng [Trúc Lâm](/tra-cuu/veluvana/) tại chỗ người ta cho sóc ăn. Người tìm đến là một **lõa thể** (*acela* — tu sĩ khổ hạnh lõa thể ngoại đạo) tên Kassapa, vốn là bạn của ngài từ thuở cả hai còn là cư sĩ. Cách xưng hô giữa hai người suốt bài là *"Hiền giả"* (*āvuso*) — lối gọi ngang hàng, thân mật của bạn cũ.
+Kinh mở đầu không có lời Phật — nhân vật trung tâm là một vị đại đệ tử tuổi đã rất cao: Tôn giả **Bakkula** (phiên âm Hán-Việt là *Bạc-câu-la*), đang trú ở [Rājagaha](/tra-cuu/rajagaha/), trong rừng [Trúc Lâm](/tra-cuu/veluvana/) tại chỗ người ta cho sóc ăn. Người tìm đến là một **lõa thể** (*acela* — tu sĩ khổ hạnh lõa thể ngoại đạo) tên Kassapa, vốn là bạn của ngài từ thuở cả hai còn là cư sĩ. Cách xưng hô giữa hai người suốt bài là *"Hiền giả"* (<span class="deva" lang="pi-Deva">आवुसो</span> *āvuso*) — lối gọi ngang hàng, thân mật của bạn cũ.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN124 1–2</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">एवं मे सुतं – एकं समयं आयस्मा बाकुलो राजगहे विहरति वेळुवने कलन्दकनिवापे। अथ खो अचेलकस्सपो आयस्मतो बाकुलस्स पुराणगिहिसहायो येनायस्मा बाकुलो तेनुपसङ्कमि; उपसङ्कमित्वा आयस्मता बाकुलेन सद्धिं सम्मोदि। सम्मोदनीयं कथं सारणीयं वीतिसारेत्वा एकमन्तं निसीदि। एकमन्तं निसिन्‍नो खो अचेलकस्सपो आयस्मन्तं बाकुलं एतदवोच</p>
 <p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ āyasmā bākulo rājagahe viharati veḷuvane kalandakanivāpe. Atha kho acelakassapo āyasmato bākulassa purāṇagihisahāyo yenāyasmā bākulo tenupasaṅkami; upasaṅkamitvā āyasmatā bākulena saddhiṁ sammodi. Sammodanīyaṁ kathaṁ sāraṇīyaṁ vītisāretvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho acelakassapo āyasmantaṁ bākulaṁ etadavoca:</p>
 <p class="viet">Như vầy tôi nghe.</p>
 <p class="viet">Một thời Tôn giả Bakkula trú ở Rājagaha (Vương Xá), Veluvana (Trúc Lâm), tại chỗ nuôi dưỡng các loài sóc (kalandakanivapa).</p>
@@ -30,13 +31,14 @@ Kinh mở đầu không có lời Phật — nhân vật trung tâm là một v�
 
 <img src="/images/posts/mn124-canh-bakula-v1.webp" alt="Minh hoạ: Tôn giả Bạc-câu-la an nhiên ngồi thiền giữa chúng Tỷ-kheo trong rừng Trúc Lâm lúc rạng đông" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
-Đây là bài thứ tư — và cũng là bài kết — của một nhóm kinh; dòng cuối Pāḷi ghi *"Bākulasuttaṁ niṭṭhitaṁ catutthaṁ"*. Điều đáng chú ý: theo [Chú giải](https://vietheravada.net/), chính bài kinh này được **kết tập ở lần Kết tập thứ hai**, chứ không phải tại lần đầu — một dấu vết cho thấy câu chuyện khép lại sau khi Đức Phật đã nhập diệt.
+Đây là bài thứ tư — và cũng là bài kết — của một nhóm kinh; dòng cuối Pāḷi ghi <span class="deva" lang="pi-Deva">बाकुलसुत्तं निट्ठितं चतुत्थं</span> *"Bākulasuttaṁ niṭṭhitaṁ catutthaṁ"*. Điều đáng chú ý: theo [Chú giải](https://vietheravada.net/), chính bài kinh này được **kết tập ở lần Kết tập thứ hai**, chứ không phải tại lần đầu — một dấu vết cho thấy câu chuyện khép lại sau khi Đức Phật đã nhập diệt.
 
 ## "Hãy hỏi cho đúng chỗ": thước đo nằm ở cái tâm
 
-Kassapa hỏi thẳng điều mà một người ngoài đạo tò mò nhất: tám mươi năm làm sa-môn, ông bạn giữ giới được tới đâu, "đã bao nhiêu lần hành dâm dục?". Bakkula không trả lời con số. Ngài sửa lại câu hỏi: đừng hỏi về **hành vi**, hãy hỏi về **cái tâm** — đã bao nhiêu lần *khởi lên dục tưởng* (*kāmasaññā*). Và câu trả lời là: trong suốt tám mươi năm, ngài không nhớ có một dục tưởng nào từng khởi lên. Đây là cái khung lặp lại suốt bài: Bakkula nói "tôi không nhớ từng…", Kassapa đáp lại "chúng tôi thọ trì sự việc này là một hy hữu, một vị tằng hữu".
+Kassapa hỏi thẳng điều mà một người ngoài đạo tò mò nhất: tám mươi năm làm sa-môn, ông bạn giữ giới được tới đâu, "đã bao nhiêu lần hành dâm dục?". Bakkula không trả lời con số. Ngài sửa lại câu hỏi: đừng hỏi về **hành vi**, hãy hỏi về **cái tâm** — đã bao nhiêu lần *khởi lên dục tưởng* (<span class="deva" lang="pi-Deva">कामसञ्ञा</span> *kāmasaññā*). Và câu trả lời là: trong suốt tám mươi năm, ngài không nhớ có một dục tưởng nào từng khởi lên. Đây là cái khung lặp lại suốt bài: Bakkula nói "tôi không nhớ từng…", Kassapa đáp lại "chúng tôi thọ trì sự việc này là một hy hữu, một vị tằng hữu".
 
 <div class="kinh"><div class="kinh-head">Đính chính câu hỏi - MN124 3</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘कीवचिरं पब्बजितोसि, आवुसो बाकुला’’ति? ‘‘असीति मे, आवुसो, वस्सानि पब्बजितस्सा’’ति। ‘‘इमेहि पन ते, आवुसो बाकुल, असीतिया वस्सेहि कतिक्खत्तुं मेथुनो धम्मो पटिसेवितो’’ति? ‘‘न खो मं, आवुसो कस्सप, एवं पुच्छितब्बं – ‘इमेहि पन ते, आवुसो बाकुल, असीतिया वस्सेहि कतिक्खत्तुं मेथुनो धम्मो पटिसेवितो’ति। एवञ्‍च खो मं, आवुसो कस्सप, पुच्छितब्बं – ‘इमेहि पन ते, आवुसो बाकुल, असीतिया वस्सेहि कतिक्खत्तुं कामसञ्‍ञा उप्पन्‍नपुब्बा’’’ति? ( ) ‘‘असीति मे, आवुसो, वस्सानि पब्बजितस्स नाभिजानामि कामसञ्‍ञं उप्पन्‍नपुब्बं। यंपायस्मा बाकुलो असीतिया वस्सेहि नाभिजानाति कामसञ्‍ञं उप्पन्‍नपुब्बं इदम्पि मयं आयस्मतो बाकुलस्स अच्छरियं अब्भुतधम्मं धारेम।</p>
 <p class="pali">“Kīvaciraṁ pabbajitosi, āvuso bākulā”ti? “Asīti me, āvuso, vassāni pabbajitassā”ti. “Imehi pana te, āvuso bākula, asītiyā vassehi katikkhattuṁ methuno dhammo paṭisevito”ti? “Na kho maṁ, āvuso kassapa, evaṁ pucchitabbaṁ: ‘imehi pana te, āvuso bākula, asītiyā vassehi katikkhattuṁ methuno dhammo paṭisevito’ti. Evañca kho maṁ, āvuso kassapa, pucchitabbaṁ: ‘imehi pana te, āvuso bākula, asītiyā vassehi katikkhattuṁ kāmasaññā uppannapubbā’”ti? (…) “Asīti me, āvuso, vassāni pabbajitassa nābhijānāmi kāmasaññaṁ uppannapubbaṁ”. “Yampāyasmā bākulo asītiyā vassehi nābhijānāti kāmasaññaṁ uppannapubbaṁ idampi mayaṁ āyasmato bākulassa acchariyaṁ abbhutadhammaṁ dhārema”.</p>
 <p class="viet">Này Hiền giả Bakkula, Bạn xuất gia đã bao lâu?</p>
 <p class="viet">được tám mươi năm, này Hiền giả, từ khi tôi xuất gia.</p>
@@ -63,7 +65,7 @@ Sau điều thứ nhất (dục tưởng), bài kinh chạy theo đúng một kh
 
 ### Nhóm 1 — Sáu điều nơi tâm (tưởng và tầm)
 
-Trước hết là sáu điều thuộc nội tâm, xếp thành hai lớp: ba **tưởng** (*saññā*) rồi ba **tầm** (*vitakka*): (1) dục tưởng, (2) sân tưởng, (3) hại tưởng; (4) dục tầm, (5) sân tầm, (6) hại tầm. Bản Việt kể "dục tầm… sân tầm, hại tầm" ngay sau nhóm tưởng (khung trích ở trên). Chú giải nêu một thắc mắc nhỏ của các vị kết tập: tại sao tách *tưởng* và *tầm* làm hai? — vì *"tưởng chỉ vừa khởi lên"*, còn *"tầm là cái phá vỡ nghiệp đạo"*; nhưng Trưởng lão thì cho rằng **cả hai đều là phá vỡ nghiệp đạo** nên đáng kể như nhau (theo Chú giải).
+Trước hết là sáu điều thuộc nội tâm, xếp thành hai lớp: ba **tưởng** (<span class="deva" lang="pi-Deva">सञ्ञा</span> *saññā*) rồi ba **tầm** (*vitakka*): (1) dục tưởng, (2) sân tưởng, (3) hại tưởng; (4) dục tầm, (5) sân tầm, (6) hại tầm. Bản Việt kể "dục tầm… sân tầm, hại tầm" ngay sau nhóm tưởng (khung trích ở trên). Chú giải nêu một thắc mắc nhỏ của các vị kết tập: tại sao tách *tưởng* và *tầm* làm hai? — vì *"tưởng chỉ vừa khởi lên"*, còn *"tầm là cái phá vỡ nghiệp đạo"*; nhưng Trưởng lão thì cho rằng **cả hai đều là phá vỡ nghiệp đạo** nên đáng kể như nhau (theo Chú giải).
 
 ### Nhóm 2 — Sáu điều về y áo
 
@@ -75,7 +77,7 @@ Bốn điều về chuyện ăn uống, trong đó có một điều rất tinh 
 
 ### Nhóm 4 — Sáu điều về nữ nhân và ni chúng
 
-Sáu điều giữ khoảng cách với nữ giới và việc giáo hóa ni chúng: (17) ghi nhận chi tiết các tướng đặc biệt của nữ nhân, (18) thuyết pháp cho nữ nhân — dù chỉ một bài kệ bốn câu, (19) đi đến trú phòng Tỷ-kheo-ni, (20) thuyết pháp cho Tỷ-kheo-ni, (21) thuyết pháp cho học pháp nữ (*sikkhamānā*), (22) thuyết pháp cho Sa-di-ni. Theo Chú giải, luật vốn **cho phép** thuyết pháp cho nữ nhân vài câu, hay đến trú xứ ni khi có việc thăm bệnh; Bakkula thì ngay cả việc hợp luật ấy cũng không làm, vì đó thường là việc của các vị trưởng lão hay lui tới các gia đình (theo Chú giải).
+Sáu điều giữ khoảng cách với nữ giới và việc giáo hóa ni chúng: (17) ghi nhận chi tiết các tướng đặc biệt của nữ nhân, (18) thuyết pháp cho nữ nhân — dù chỉ một bài kệ bốn câu, (19) đi đến trú phòng Tỷ-kheo-ni, (20) thuyết pháp cho Tỷ-kheo-ni, (21) thuyết pháp cho học pháp nữ (<span class="deva" lang="pi-Deva">सिक्खमाना</span> *sikkhamānā*), (22) thuyết pháp cho Sa-di-ni. Theo Chú giải, luật vốn **cho phép** thuyết pháp cho nữ nhân vài câu, hay đến trú xứ ni khi có việc thăm bệnh; Bakkula thì ngay cả việc hợp luật ấy cũng không làm, vì đó thường là việc của các vị trưởng lão hay lui tới các gia đình (theo Chú giải).
 
 ### Nhóm 5 — Bốn điều về việc dẫn dắt người khác
 
@@ -109,6 +111,7 @@ Bảy điều về sự chăm sóc thân thể, trong đó có điều hy hữu 
 Chuỗi "không nhớ từng làm" chợt đổi giọng ở điều cuối cùng Bakkula nói về chính mình — và lần này là một lời khẳng định, không phải phủ định. Ngài kể: vừa đúng bảy ngày đầu sau khi xuất gia, khi **còn là phàm phu** ("còn uế nhiễm"), ngài vẫn thọ dụng đồ tín thí của quốc độ; đến **ngày thứ tám** thì chánh trí (*aññā*) khởi lên — tức ngài chứng A-la-hán. Chú giải lưu ý một điểm tế nhị về giới luật: người chưa thọ cụ túc thì không được tuyên bố thánh quả cho mình, nên Bakkula không nói "ta là A-la-hán" mà chỉ nói *"chánh trí đã khởi lên"* — dù ai cũng hiểu ngài là bậc A-la-hán (theo Chú giải).
 
 <div class="kinh"><div class="kinh-head">Bảy ngày, ngày thứ tám - MN124 38</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘सत्ताहमेव खो अहं, आवुसो, सरणो रट्ठपिण्डं भुञ्‍जिं; अथ अट्ठमियं अञ्‍ञा उदपादि। यंपायस्मा बाकुलो सत्ताहमेव सरणो रट्ठपिण्डं भुञ्‍जि; अथ अट्ठमियं अञ्‍ञा उदपादि इदम्पि मयं आयस्मतो बाकुलस्स अच्छरियं अब्भुतधम्मं धारेम।</p>
 <p class="pali">“Sattāhameva kho ahaṁ, āvuso, saraṇo raṭṭhapiṇḍaṁ bhuñjiṁ; atha aṭṭhamiyaṁ aññā udapādi. Yampāyasmā bākulo sattāhameva saraṇo raṭṭhapiṇḍaṁ bhuñji; atha aṭṭhamiyaṁ aññā udapādi idampi mayaṁ āyasmato bākulassa acchariyaṁ abbhutadhammaṁ dhārema.</p>
 <p class="viet">Vừa đúng trong bảy ngày, này Hiền giả, còn uế nhiễm, tôi đã ăn đồ ăn của nội địa, rồi đến ngày thứ tám, chánh trí khởi lên.</p>
 <p class="viet">Vì rằng Tôn giả Bakkula vừa đúng trong bảy ngày, còn uế nhiễm, đã ăn đồ ăn của nội địa, rồi đến ngày thứ tám chánh trí khởi lên, chúng tôi thọ trì sự việc này là một hy hữu, một vị tằng hữu của Tôn giả Bakkula.</p>
@@ -131,6 +134,7 @@ Nghe trọn chuỗi hy hữu ấy, lõa thể Kassapa — người đến để 
 Phần cuối kinh là chuyện Tôn giả Bakkula tự chủ cả cái chết của mình. Sau một thời gian, ngài cầm chìa khóa đi từ trú xứ này sang trú xứ khác, mời gọi chư vị cùng ra — hôm nay ngài sẽ [nhập Niết-bàn](/tra-cuu/niet-ban/).
 
 <div class="kinh"><div class="kinh-head">Cầm chìa khóa đi mời - MN124 40</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">अथ खो आयस्मा बाकुलो अपरेन समयेन अवापुरणं आदाय विहारेन विहारं उपसङ्कमित्वा एवमाह – ‘‘अभिक्‍कमथायस्मन्तो, अभिक्‍कमथायस्मन्तो। अज्‍ज मे परिनिब्बानं भविस्सती’’ति। ‘‘यंपायस्मा बाकुलो अवापुरणं आदाय विहारेन विहारं उपसङ्कमित्वा एवमाह – ‘अभिक्‍कमथायस्मन्तो, अभिक्‍कमथायस्मन्तो; अज्‍ज मे परिनिब्बानं भविस्सती’ति, इदम्पि मयं आयस्मतो बाकुलस्स अच्छरियं अब्भुतधम्मं धारेम’’।</p>
 <p class="pali">Atha kho āyasmā bākulo aparena samayena avāpuraṇaṁ ādāya vihārena vihāraṁ upasaṅkamitvā evamāha: “abhikkamathāyasmanto, abhikkamathāyasmanto. Ajja me parinibbānaṁ bhavissatī”ti. “Yampāyasmā bākulo avāpuraṇaṁ ādāya vihārena vihāraṁ upasaṅkamitvā evamāha: ‘abhikkamathāyasmanto, abhikkamathāyasmanto; ajja me parinibbānaṁ bhavissatī’ti, idampi mayaṁ āyasmato bākulassa acchariyaṁ abbhutadhammaṁ dhārema”.</p>
 <p class="viet">Rồi Tôn giả Bakkula, sau một thời gian, cầm chìa khóa, đi từ trú xứ này đến trú xứ khác và nói như sau</p>
 <p class="viet">Chư Tôn giả hãy đi ra! Chư Tôn giả hãy đi ra! Hôm nay tôi sẽ nhập Niết-bàn.</p>
@@ -142,6 +146,7 @@ Phần cuối kinh là chuyện Tôn giả Bakkula tự chủ cả cái chết c
 Và ngài làm đúng như lời: ngồi ngay giữa chúng Tỷ-kheo mà nhập Niết-bàn. Theo Chú giải, ngài nhập hỏa đại định, thân tự bốc cháy, chỉ còn lại xá-lợi như những nụ hoa lài — một kết thúc tương xứng với cả một đời "không là gánh nặng cho ai", sống lẫn chết đều không phiền lụy đến chúng Tăng (theo Chú giải).
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MN124 41</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">आयस्मा बाकुलो मज्झे भिक्खुसङ्घस्स निसिन्‍नकोव परिनिब्बायि। ‘‘यंपायस्मा बाकुलो मज्झे भिक्खुसङ्घस्स निसिन्‍नकोव परिनिब्बायि, इदम्पि मयं आयस्मतो बाकुलस्स अच्छरियं अब्भुतधम्मं धारेमा’’ति।</p>
 <p class="pali">Āyasmā bākulo majjhe bhikkhusaṅghassa nisinnakova parinibbāyi. “Yampāyasmā bākulo majjhe bhikkhusaṅghassa nisinnakova parinibbāyi, idampi mayaṁ āyasmato bākulassa acchariyaṁ abbhutadhammaṁ dhāremā”ti.</p>
 <p class="viet">Rồi Tôn giả Bakkula ngồi giữa chúng Tỷ-kheo nhập Niết-bàn.</p>
 <p class="viet">Vì rằng Tôn giả Bakkula ngồi giữa chúng Tỷ-kheo nhập Niết-bàn, chúng tôi thọ trì sự việc này là một hy hữu, một vị tằng hữu của Tôn giả Bakkula.</p>
@@ -150,7 +155,7 @@ Và ngài làm đúng như lời: ngồi ngay giữa chúng Tỷ-kheo mà nhập
 
 ## Giải thích
 
-**1. Vì sao tên là "Bạc-câu-la"?** Theo [Chú giải](https://vietheravada.net/), *Bākula* (hay *Bakkula*) được hiểu là "hai dòng họ" (*dvi-kula*). Chuyện kể: ngài sinh trong một gia đình đại trưởng giả ở [Kosambī](/tra-cuu/kosambi/); lúc năm ngày tuổi, bà vú cho tắm sông thì một con cá lớn nuốt mất. Nhờ phước, đứa bé không chết; con cá bơi đến [Bārāṇasī](/tra-cuu/ba-la-nai/), bị bắt, người ta mổ ra thì thấy bé còn sống. Gia đình trưởng giả ở Bārāṇasī nhận nuôi; gia đình ruột ở Kosambī tìm tới nhận con. Vua phân xử: đứa bé là người thừa tự của **cả hai nhà**. Vì thế mới có tên "hai dòng họ" (theo Chú giải). Đây là phần **truyền thuyết Chú giải**, không nằm trong chánh văn — người đọc nên tiếp nhận như một giai thoại giải thích tên gọi.
+**1. Vì sao tên là "Bạc-câu-la"?** Theo [Chú giải](https://vietheravada.net/), <span class="deva" lang="pi-Deva">बाकुल</span> *Bākula* (hay *Bakkula*) được hiểu là "hai dòng họ" (*dvi-kula*). Chuyện kể: ngài sinh trong một gia đình đại trưởng giả ở [Kosambī](/tra-cuu/kosambi/); lúc năm ngày tuổi, bà vú cho tắm sông thì một con cá lớn nuốt mất. Nhờ phước, đứa bé không chết; con cá bơi đến [Bārāṇasī](/tra-cuu/ba-la-nai/), bị bắt, người ta mổ ra thì thấy bé còn sống. Gia đình trưởng giả ở Bārāṇasī nhận nuôi; gia đình ruột ở Kosambī tìm tới nhận con. Vua phân xử: đứa bé là người thừa tự của **cả hai nhà**. Vì thế mới có tên "hai dòng họ" (theo Chú giải). Đây là phần **truyền thuyết Chú giải**, không nằm trong chánh văn — người đọc nên tiếp nhận như một giai thoại giải thích tên gọi.
 
 **2. Thước đo của phạm hạnh là cái tâm, không chỉ là hành vi.** Toàn bài xoay quanh lời đính chính ở đầu: Kassapa hỏi "bao nhiêu lần hành dâm", Bakkula đổi thành "bao nhiêu lần khởi dục tưởng". Cả ba mươi bốn điều đều theo tinh thần đó — nhiều điều không phải là **giới cấm** (nhận y, ngồi trong nhà, tắm, nằm ngủ đều là việc bình thường được phép), mà là mức độ **thiểu dục, viễn ly** mà Tôn giả tự nguyện giữ tới cùng. Bài kinh vì vậy không dạy rằng ai cũng phải sống như Bakkula, mà nêu ngài lên như một **vị tằng hữu** (*acchariya abbhutadhamma* — "hy hữu, chưa từng có") để chúng ta thấy một đời sống viễn ly có thể đi xa đến đâu.
 
