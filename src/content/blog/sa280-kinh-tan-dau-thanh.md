@@ -18,10 +18,11 @@ draft: false
 
 ## Bối cảnh
 
-Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443); bản Việt của Thích Đức Thắng, [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính. Bối cảnh đặt ở nước **Câu-tát-la** (<span class="han">拘薩羅</span>, *Kosala*) — một trong hai vương quốc lớn thời Phật — trên một chặng Ngài du hành trong nhân gian, dừng tại **rừng Thân-thứ** (<span class="han">申恕林</span>) phía bắc **thành Tần-đầu** (<span class="han">頻頭城</span>). Người nghe không phải chúng Tỳ-kheo mà là các **Bà-la-môn, trưởng giả** trong thành: nghe tin Thế Tôn đến, họ cùng ra khỏi thành, đảnh lễ dưới chân Phật rồi ngồi một bên.
+Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443); bản Việt của Thích Đức Thắng, [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính. Bối cảnh đặt ở nước **Câu-tát-la** (<span class="han">拘薩羅</span>, *Kosala*) — một trong hai vương quốc lớn thời Phật — trên một chặng Ngài du hành trong nhân gian, dừng tại **rừng Thân-thứ** (<span class="han">申恕林</span> <span class="hanviet-inline">(Thân-thứ lâm)</span>) phía bắc **thành Tần-đầu** (<span class="han">頻頭城</span> <span class="hanviet-inline">(Tần-đầu thành)</span>). Người nghe không phải chúng Tỳ-kheo mà là các **Bà-la-môn, trưởng giả** trong thành: nghe tin Thế Tôn đến, họ cùng ra khỏi thành, đảnh lễ dưới chân Phật rồi ngồi một bên.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - SA 280 ¶1-2</div><div class="kinh-body">
 <p class="han">人間遊行，到頻頭城北申恕林中。爾時，頻頭城中，婆羅門長者皆聞世尊於拘薩羅國人間遊行，住頻頭城申恕林中。聞已，悉共出城，至申恕林，詣世尊所，稽首禮足，退坐一面。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhân gian du hành, đáo Tần-đầu thành bắc Thân-thứ lâm trung. Nhĩ thời, Tần-đầu thành trung, Bà-la-môn trưởng giả giai văn Thế Tôn ư Câu-tát-la quốc nhân gian du hành, trụ Tần-đầu thành Thân-thứ lâm trung. Văn dĩ, tất cộng xuất thành, chí Thân-thứ lâm, nghệ Thế Tôn sở, khể thủ lễ túc, thoái tọa nhất diện.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại nước Câu-tát-la du hành trong nhân gian đến ở trong rừng Thân-thứ, phía bắc thành Tần-đầu.</p>
 <p class="viet">Bấy giờ các Bà-la-môn, trưởng giả trong thành Tần-đầu đều nghe Thế Tôn đang ở nước Câu-tát-la, du hành trong nhân gian, đến ở trong rừng Thân-thứ, phía bắc thành Tần-đầu. Họ nghe vậy rồi, tất cả đều ra khỏi thành, đến rừng Thân-thứ, chỗ Thế Tôn, cúi đầu đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên.</p>
@@ -42,6 +43,7 @@ Nếu có người hỏi hạng Sa-môn, Bà-la-môn nào **không** đáng cung
 
 <div class="kinh"><div class="kinh-head">Hạng không đáng cung kính - SA 280 ¶3</div><div class="kinh-body">
 <p class="han">若人問汝言：『何等像類沙門、婆羅門不應恭敬、尊重、禮事、供養？』汝當答言：『若沙門、婆羅門眼見色，未離貪、未離欲、未離愛、未離渴、未離念，內心不寂靜，所行非法，所行踈澁行。耳、鼻、舌、身、意法亦復如是。如是像類比丘，不應恭敬、尊重、禮事、供養。』</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược nhân vấn nhữ ngôn: ‘Hà đẳng tượng loại Sa-môn, Bà-la-môn bất ưng cung kính, tôn trọng, lễ sự, cúng dường?’ Nhữ đương đáp ngôn: ‘Nhược Sa-môn, Bà-la-môn nhãn kiến sắc, vị ly tham, vị ly dục, vị ly ái, vị ly khát, vị ly niệm, nội tâm bất tịch tĩnh, sở hành phi pháp, sở hành sơ sáp hành. Nhĩ, tỵ, thiệt, thân, ý pháp diệc phục như thị. Như thị tượng loại Tỳ-kheo, bất ưng cung kính, tôn trọng, lễ sự, cúng dường.’</p>
 <p class="viet">Nếu có người hỏi các ông: ‘Những hạng Sa-môn, Bà-la-môn nào không đáng cung kính, lễ bái, thừa sự, cúng dường?’ thì các ông nên đáp là: ‘Nếu có Sa-môn, Bà-la-môn nào, mắt thấy sắc mà chưa lìa được tham, chưa lìa được dục, chưa lìa ái, chưa lìa khao khát, chưa lìa niệm, nội tâm không tịch tịnh, việc làm phi pháp, hành vi thô tháo. Đối với tai, mũi, lưỡi, thân, ý, pháp lại cũng như vậy, thì những hạng Tỳ-kheo như vậy không đáng cung kính, tôn trọng, lễ bái, thừa sự, cúng dường.’</p>
 <span class="kinh-cite">SA 280 - T99 0076c08–c14 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa280/vi/tue_sy-thang" target="_blank" rel="noopener">sa280/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -50,6 +52,7 @@ Chỗ sắc bén nằm ở **lý do**: khi bị hỏi vặn "vì sao không đá
 
 <div class="kinh"><div class="kinh-head">Vì sao không đáng: lấy mình làm mốc - SA 280 ¶3</div><div class="kinh-body">
 <p class="han">作是說已，當復問言：『何故如此像類沙門、婆羅門，不應恭敬、尊重、禮事、供養？』汝應答言：『我等眼見色，不離欲、不離愛、不離渴、不離念，內心不寂靜。耳、鼻、舌、身、意法亦復如是。彼沙門、婆羅門眼見色，亦不離貪、不離欲、不離愛、不離渴、不離念，內心不寂靜，行非法，行踈澁行。耳、鼻、舌、身、意法亦復如是。我於斯等求其差別，不見差別之行。是故我於斯等像類沙門、婆羅門不應恭敬、尊重、禮事、供養。』</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tác thị thuyết dĩ, đương phục vấn ngôn: ‘Hà cố như thử tượng loại Sa-môn, Bà-la-môn, bất ưng cung kính, tôn trọng, lễ sự, cúng dường?’ Nhữ ưng đáp ngôn: ‘Ngã đẳng nhãn kiến sắc, bất ly dục, bất ly ái, bất ly khát, bất ly niệm, nội tâm bất tịch tĩnh. Nhĩ, tỵ, thiệt, thân, ý pháp diệc phục như thị. Bỉ Sa-môn, Bà-la-môn nhãn kiến sắc, diệc bất ly tham, bất ly dục, bất ly ái, bất ly khát, bất ly niệm, nội tâm bất tịch tĩnh, hành phi pháp, hành sơ sáp hành. Nhĩ, tỵ, thiệt, thân, ý pháp diệc phục như thị. Ngã ư tư đẳng cầu kỳ sai biệt, bất kiến sai biệt chi hành. Thị cố ngã ư tư đẳng tượng loại Sa-môn, Bà-la-môn bất ưng cung kính, tôn trọng, lễ sự, cúng dường.’</p>
 <p class="viet">Nói như vậy xong, lại có người khác hỏi: ‘Vì sao những Sa-môn này không đáng cung kính, tôn trọng, lễ bái, phụng sự, cúng dường?’ Các ông nên trả lời: ‘Chúng tôi mắt thấy sắc mà không lìa dục, không lìa ái, không lìa khao khát, không lìa niệm, trong tâm không tịch tịnh và đối với tai, mũi, lưỡi, thân, ý, pháp lại cũng như vậy. Những Sa-môn, Bà-la-môn kia, khi mắt thấy sắc cũng không lìa tham, không lìa dục, không lìa ái, không lìa khao khát, không lìa niệm, trong tâm họ không tịch tịnh, hành động phi pháp, hành vi thô tháo và đối với tai, mũi, lưỡi, thân, ý, pháp lại cũng như vậy. Chúng tôi tìm sự sai biệt ở đây, nhưng không thấy họ khác biệt chúng tôi chỗ nào. Vì vậy, chúng tôi không cung kính, tôn trọng, lễ bái, phụng sự cúng dường các hạng Sa-môm, Bà-la-môn như vậy.’</p>
 <span class="kinh-cite">SA 280 - T99 0076c14–c24 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa280/vi/tue_sy-thang" target="_blank" rel="noopener">sa280/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -60,6 +63,7 @@ Vế thứ hai đảo ngược từng dấu hiệu: vị nào mắt thấy sắc
 
 <div class="kinh"><div class="kinh-head">Hạng đáng cung kính - SA 280 ¶4</div><div class="kinh-body">
 <p class="han">若復問言：『何等像類沙門、婆羅門所應恭敬、尊重、禮事、供養？』汝應答言：『若彼眼見色，離貪、離欲、離愛、離渴、離念，內心寂靜，不行非法行，行等行，不踈澁行。耳、鼻、舌、身、意法亦復如是。如是像類沙門、婆羅門所應恭敬、尊重、禮事、供養。』</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược phục vấn ngôn: ‘Hà đẳng tượng loại Sa-môn, Bà-la-môn sở ưng cung kính, tôn trọng, lễ sự, cúng dường?’ Nhữ ưng đáp ngôn: ‘Nhược bỉ nhãn kiến sắc, ly tham, ly dục, ly ái, ly khát, ly niệm, nội tâm tịch tĩnh, bất hành phi pháp hành, hành đẳng hành, bất sơ sáp hành. Nhĩ, tỵ, thiệt, thân, ý pháp diệc phục như thị. Như thị tượng loại Sa-môn, Bà-la-môn sở ưng cung kính, tôn trọng, lễ sự, cúng dường.’</p>
 <p class="viet">Nếu có người hỏi: ‘Những Sa-môn, Bà-la-môn nào đáng cung kính, tôn trọng, lễ bái, phụng sự, cúng dường?’ Các ông nên trả lời: ‘Nếu những vị ấy mắt thấy sắc mà lìa dục, lìa tham, lìa ái, lìa khao khát, lìa niệm, trong tâm tịch tịnh, không hành động phi pháp, làm những hạnh bình đẳng, việc làm không lôi thôi và đối với tai, mũi, lưỡi, thân, ý, pháp lại cũng như vậy, thì những hạng Sa-môn, Bà-la-môn như vậy đáng được cung kính, tôn trọng, lễ bái, phụng sự, cúng dường.</p>
 <span class="kinh-cite">SA 280 - T99 0076c24–c29 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa280/vi/tue_sy-thang" target="_blank" rel="noopener">sa280/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -68,6 +72,7 @@ Lý do cho vế này cũng **lấy mình làm mốc**, nhưng theo chiều ngư�
 
 <div class="kinh"><div class="kinh-head">Vì sao đáng: thấy họ hơn mình - SA 280 ¶5</div><div class="kinh-body">
 <p class="han">若復問言：『何故於此像類沙門、婆羅門恭敬、尊重、禮事、供養？』汝應答言：『我等眼見色，不離貪、不離欲、不離愛、不離渴、不離念，內心不寂靜，行非法行，行踈澁行。耳、鼻、舌、身、意法亦復如是。』斯等像類沙門、婆羅門離貪、離欲、離渴、離念，內心寂靜，行如法行，不行踈澁行。耳、鼻、舌、身、意法亦復如是。我等於彼，求其差別，見差別故，於彼像類沙門、婆羅門所應恭敬、尊重、禮事、供養。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược phục vấn ngôn: ‘Hà cố ư thử tượng loại Sa-môn, Bà-la-môn cung kính, tôn trọng, lễ sự, cúng dường?’ Nhữ ưng đáp ngôn: ‘Ngã đẳng nhãn kiến sắc, bất ly tham, bất ly dục, bất ly ái, bất ly khát, bất ly niệm, nội tâm bất tịch tĩnh, hành phi pháp hành, hành sơ sáp hành. Nhĩ, tỵ, thiệt, thân, ý pháp diệc phục như thị.’ Tư đẳng tượng loại Sa-môn, Bà-la-môn ly tham, ly dục, ly khát, ly niệm, nội tâm tịch tĩnh, hành như pháp hành, bất hành sơ sáp hành. Nhĩ, tỵ, thiệt, thân, ý pháp diệc phục như thị. Ngã đẳng ư bỉ, cầu kỳ sai biệt, kiến sai biệt cố, ư bỉ tượng loại Sa-môn, Bà-la-môn sở ưng cung kính, tôn trọng, lễ sự, cúng dường.</p>
 <p class="viet">Nếu lại hỏi: ‘Vì sao những Sa-môn, Bà-la-môn này được cung kính, tôn trọng, lễ bái, phụng sự, cúng dường?’ Các ông nên trả lời: ‘Chúng tôi mắt thấy sắc mà không lìa tham, không lìa dục, không lìa ái, không lìa khao khát, không lìa niệm, trong tâm không tịch tịnh, hành động phi pháp, hành vi thô tháo và đối với tai, mũi, lưỡi, thân, ý, pháp lại cũng như vậy. Những vị Sa-môn, Bà-la-môn này lìa tham, lìa dục, lìa ái, lìa khao khát, lìa niệm, nội tâm tịch tịnh, hành động đúng pháp, hành động không thô tháo; và đối với tai, mũi, lưỡi, thân, ý, pháp lại cũng như vậy. Ở đây, chúng tôi tìm sự khác biệt và thấy và những vị ấy có chỗ khác chúng tôi. Vì thấy có sự sai biệt, nên chúng tôi cung kính, tôn trọng, lễ bái, phụng sự cúng dường các Sa-môn, Bà-la-môn ấy.</p>
 <span class="kinh-cite">SA 280 - T99 0077a01–a09 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa280/vi/tue_sy-thang" target="_blank" rel="noopener">sa280/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -90,6 +95,7 @@ Người hỏi có thể vặn thêm: dựa vào **hành vi, hình mạo, dấu 
 
 <div class="kinh"><div class="kinh-head">Căn cứ viễn ly - SA 280 ¶6</div><div class="kinh-body">
 <p class="han">如是說已，若復問言：『彼沙門、婆羅門有何行？有何形貌？有何相？汝等知是沙門、婆羅門離貪、向調伏貪，離恚、向調伏恚，離癡、向調伏癡？』汝應答言：『我見彼沙門、婆羅門有如是像類，在空閑處、林中樹下、卑床草蓐，修行遠離，離諸女人，近樂獨人，同禪思者；若於彼處，無眼見色可生樂著，無耳聲、鼻香、舌味、身觸可生樂著，若彼沙門、婆羅門有如是行、如是形貌、如是相，令我等知是沙門，婆羅門離貪、向調伏貪，離恚、向調伏恚，離癡、向調伏癡。』」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị thuyết dĩ, nhược phục vấn ngôn: ‘Bỉ Sa-môn, Bà-la-môn hữu hà hành? Hữu hà hình mạo? Hữu hà tương? Nhữ đẳng tri thị Sa-môn, Bà-la-môn ly tham, hướng điều phục tham, ly khuể, hướng điều phục khuể, ly si, hướng điều phục si?’ Nhữ ưng đáp ngôn: ‘Ngã kiến bỉ Sa-môn, Bà-la-môn hữu như thị tượng loại, tại không nhàn xứ, lâm trung thụ hạ, ti sàng thảo nhục, tu hành viễn ly, ly chư nữ nhân, cận lạc độc nhân, đồng thiền tư giả; nhược ư bỉ xứ, vô nhãn kiến sắc khả sinh lạc trước, vô nhĩ thanh, tỵ hương, thiệt vị, thân xúc khả sinh lạc trước, nhược bỉ Sa-môn, Bà-la-môn hữu như thị hành, như thị hình mạo, như thị tương, lệnh ngã đẳng tri thị Sa-môn, Bà-la-môn ly tham, hướng điều phục tham, ly khuể, hướng điều phục khuể, ly si, hướng điều phục si.’”</p>
 <p class="viet">Đã trả lời như vậy, nếu có người lại hỏi: ‘Những Sa-môn, Bà-la-môn này có hành vi gì, có hình mạo thế nào và có dấu hiệu nào để khiến cho các ông biết những Sa-môn, Bà-la-môn này lìa tham, hướng đến điều phục tham; lìa sân, hướng đến điều phục lìa sân; lìa si, hướng đến điều phục lìa si?’ Các ông nên trả lời rằng: ‘Chúng tôi thấy Sa-môn, Bà-la-môn này có những biểu hiện như thế này: Ở trong rừng vắng, dưới bóng cây, giường thấp, hoặc nơi nệm cỏ, tu hạnh viễn ly, xa lìa người nữ, ưa gần người độc cư để cùng thiền định tư duy; nếu ở những chỗ đó mà không có sắc được thấy bởi mắt có thể sanh tâm tham đắm; và không có tiếng được nghe bởi tai có thể sanh tâm tham đắm; mũi ngửi mùi, lưỡi nếm vị, thân xúc chạm, có thể sanh tâm tham đắm. Những Sa-môn, Bà-la-môn này có hành vi như vậy, có hình mạo như vậy và có dấu hiệu như vậy để khiến cho các chúng tôi biết những Sa-môn, Bà-la-môn này lìa tham, hướng đến điều phục tham; lìa sân, hướng đến điều phục lìa sân; lìa si, hướng đến điều phục lìa si.</p>
 <span class="kinh-cite">SA 280 - T99 0077a10–a20 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa280/vi/tue_sy-thang" target="_blank" rel="noopener">sa280/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -102,6 +108,7 @@ Nghe xong, các Sa-môn và gia chủ Bà-la-môn tán thán — và lời tán 
 
 <div class="kinh"><div class="kinh-head">Tán thán: không khen mình, chê người - SA 280 ¶7-8</div><div class="kinh-body">
 <p class="han">時，諸沙門、婆羅門長者白佛言：「奇哉！世尊！不自譽、不毀他，正說其義，各各自於諸入處，分別染污清淨，廣說緣起，如如來、應、等正覺說。譬如士夫，溺者能救，閉者能開，迷者示路，闇處然燈。世尊亦復如是。不自譽、不毀他，正說其義，乃至如如來、應、等正覺說。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, chư Sa-môn, Bà-la-môn trưởng giả bạch Phật ngôn: “Kỳ tai! Thế Tôn! Bất tự dự, bất hủy tha, chính thuyết kỳ nghĩa, các các tự ư chư nhập xứ, phân biệt nhiễm ô thanh tịnh, quảng thuyết duyên khởi, như Như Lai, ưng, đẳng chính giác thuyết. Thí như sĩ phu, nịch giả năng cứu, bế giả năng khai, mê giả thị lộ, ám xứ nhiên đăng. Thế Tôn diệc phục như thị. Bất tự dự, bất hủy tha, chính thuyết kỳ nghĩa, nãi chí như Như Lai, ưng, đẳng chính giác thuyết.”</p>
 <p class="viet">Khi ấy, các Sa-môn và gia chủ Bà-la-môn, bạch Phật:<br>“Kỳ diệu thay, Thế Tôn! Không tự khen mình, không chê người, mà chỉ nói ý nghĩa. Mỗi người nơi các nhập xứ tự mình phân biệt nhiễm ô hay thanh tịnh, nói rộng duyên khởi đúng lời nói của Như Lai, Ứng Cúng, Chánh Đẳng Chánh Giác. Giống như người cứu được kẻ chết chìm, như mở chỗ bít kín, như chỉ lối cho kẻ lầm đường, như thắp đèn nơi tối. Cũng vậy, Thế Tôn không khen mình, chê người, mà chỉ nói ý nghĩa… cho đến, như lời Như Lai nói.</p>
 <span class="kinh-cite">SA 280 - T99 0077a20–a26 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa280/vi/tue_sy-thang" target="_blank" rel="noopener">sa280/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -112,6 +119,7 @@ Bản Hán kết thúc thật gọn, theo đúng khuôn các kinh Tạp A-hàm: 
 
 <div class="kinh"><div class="kinh-head">Kết kinh - SA 280 ¶9</div><div class="kinh-body">
 <p class="han">爾時，頻頭城婆羅門長者聞佛所說，歡喜作禮而去。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Tần-đầu thành Bà-la-môn trưởng giả văn Phật sở thuyết, hoan hỷ tác lễ nhi khứ.</p>
 <p class="viet">Các gia chủ Bà-la-môn ở thành Tần-đầu, sau khi nghe những gì Đức Phật đã nói, vui vẻ, làm lễ ra về.</p>
 <span class="kinh-cite">SA 280 - T99 0077a26–a28 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa280/vi/tue_sy-thang" target="_blank" rel="noopener">sa280/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -153,7 +161,7 @@ Theo Anālayo (dẫn trong bài MN150), các **mảnh Sanskrit** của kinh này
 
 ## Nguồn tham khảo
 
-- Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> SA 280): [SA 280 — SuttaCentral](https://suttacentral.net/sa280/lzh/taisho)
+- Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span> SA 280): [SA 280 — SuttaCentral](https://suttacentral.net/sa280/lzh/taisho)
 - Bản Việt — Thích Đức Thắng dịch, Tuệ Sỹ hiệu đính: [SA 280 — SuttaCentral](https://suttacentral.net/sa280/vi/tue_sy-thang)
 - Bài song tạng Pāḷi tương đương: [MN150 - Kinh Nói Cho Dân Nagaravinda (Nagaravindeyya Sutta)](/blog/mn150-kinh-noi-cho-dan-nagaravinda-nagaravindeyya/)
 - Danh mục kinh tương đương: [suttacentral.net/sa280](https://suttacentral.net/sa280) (API parallels, tra ngày 11/11/2026)
