@@ -1,0 +1,114 @@
+---
+title: "Kinh Thập Thiện Nghiệp Đạo (T600) - Mười nghiệp lành là mặt đất của mọi pháp"
+description: "Kinh Thập Thiện Nghiệp Đạo (Thật-xoa-nan-đà dịch): Đức Phật dạy Long vương Ta-kiệt-la rằng mọi hình sắc đều do tâm tạo nghiệp, một pháp dứt khổ các đường ác là ngày đêm nghĩ đến điều lành, mười nghiệp thiện, quả báo của việc không sát sinh, và ví dụ mặt đất. Hán CBETA, bản dịch Linh Sơn Pháp Bảo Đại Tạng Kinh và giải thích."
+pubDate: 2026-11-26T06:10:00-06:00
+category: "kinh-dien"
+subcategory: "kinh-dai-thua"
+tags: ["kinh đại thừa", "thập thiện", "mười nghiệp lành", "t600", "thật-xoa-nan-đà", "nhân quả", "nghiệp", "long vương", "linh sơn pháp bảo"]
+work: "Thập Thiện Nghiệp Đạo Kinh (十善業道經)"
+heroImage: "/images/posts/dai-thua-thap-thien-hero-v1.webp"
+heroAlt: "Kinh Thập Thiện Nghiệp Đạo — chữ Hán 十善業道, nhãn Đại Thừa"
+source: "CBETA, T15, no. 600 (Thật-xoa-nan-đà dịch) · Bản Việt Linh Sơn Pháp Bảo Đại Tạng Kinh"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Kinh Thập Thiện Nghiệp Đạo được ngài **Thật-xoa-nan-đà** (<span class="han">實叉難陀</span>, Śikṣānanda) dịch vào đời Đường. Đức Phật nói kinh trong cung điện của Long vương Ta-kiệt-la, chỉ cho Long vương thấy: mọi hình sắc đẹp xấu khác nhau đều **do tâm tạo nghiệp** mà ra. Rồi Ngài nêu **một pháp** dứt được khổ các đường ác: ngày đêm nhớ nghĩ, quán xét điều lành, không để một chút điều bất thiện xen vào. Pháp lành ấy chính là **mười nghiệp thiện**. Bài trích phần mở đầu, định nghĩa mười nghiệp thiện, quả báo của việc không sát sinh, và ví dụ kết: mười nghiệp thiện là **mặt đất** cho mọi quả vị nương vào.
+
+## Bối cảnh
+
+Mười nghiệp thiện (không sát sinh, không trộm cắp, không tà hạnh, không nói dối, không nói hai lưỡi, không nói ác, không nói thêu dệt, không tham, không sân, không tà kiến) là khung đạo đức chung cho mọi truyền thống Phật giáo. Trong kinh điển Pāḷi, mười điều này được gọi là *dasa kusalakammapatha* (vd. MN 41). Kinh Thập Thiện Nghiệp Đạo đặt khung ấy vào một bối cảnh Đại Thừa: mỗi nghiệp lành, nếu **hồi hướng về Vô thượng Bồ-đề**, sẽ trở thành một phẩm chất của Phật.
+
+Bản Việt trích dưới đây là của **Linh Sơn Pháp Bảo Đại Tạng Kinh**. Mỗi khối trích ghi rõ xuất xứ bản dịch. Bài chỉ trích một số đoạn.
+
+## Mọi hình sắc đều do tâm tạo nghiệp
+
+<div class="kinh"><div class="kinh-head">Mở đầu - T600</div><div class="kinh-body">
+<p class="han">如是我聞：一時佛在娑竭羅龍宮，與八千大比丘眾、三萬二千菩薩摩訶薩俱。爾時世尊告龍王言：一切眾生心想異故，造業亦異，由是故有諸趣輪轉。龍王！汝見此會及大海中，形色種類各別不耶？如是一切，靡不由心造善不善身業、語業、意業所致。而心無色，不可見取，但是虛妄諸法集起，畢竟無主，無我、我所。雖各隨業，所現不同，而實於中無有作者。故一切法皆不思議，自性如幻。智者知已，應修善業，以是所生蘊、處、界等，皆悉端正，見者無厭。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: Nhất thời Phật tại sa kiệt la long cung, dữ bát thiên đại Tỳ-kheo chúng, tam vạn nhị thiên Bồ-tát ma-ha-tát câu. Nhĩ thời Thế Tôn cáo long vương ngôn: Nhất thiết chúng sinh tâm tưởng dị cố, tạo nghiệp diệc dị, do thị cố hữu chư thú luân chuyển. Long vương! Nhữ kiến thử hội cập đại hải trung, hình sắc chủng loại các biệt bất da? Như thị nhất thiết, mĩ bất do tâm tạo thiện bất thiện thân nghiệp, ngữ nghiệp, ý nghiệp sở trí. Nhi tâm vô sắc, bất khả kiến thủ, đãn thị hư vọng chư pháp tập khởi, tất cánh vô chủ, vô ngã, ngã sở. Tuy các tùy nghiệp, sở hiện bất đồng, nhi thật ư trung vô hữu tác giả. Cố nhất thiết pháp giai bất tư nghị, tự tính như huyễn. Trí giả tri dĩ, ưng tu thiện nghiệp, dĩ thị sở sinh uẩn, xứ, giới đẳng, giai tất đoan chính, kiến giả vô yếm.</p>
+<p class="viet">Tôi nghe như vầy: Một thời, Đức Phật ngụ ở cung điện của Long vương Ta-kiệt-la, cùng với chúng đại Tỳ-kheo tám ngàn vị và ba vạn hai ngàn Đại Bồ-tát đều vân tập đến đông đủ.</p>
+<p class="viet">Bấy giờ, Đức Thế Tôn bảo Long vương: Vì tâm tưởng của tất cả chúng sinh sai khác nên tạo nghiệp cũng khác nhau. Do đấy, cho nên có sự lưu chuyển trong các đường.</p>
+<p class="viet">Này Long vương! Ông có thấy các thứ hình sắc chủng loại đều khác nhau ở trong hội này và trong biển cả chăng? Tất cả như vậy đều do tâm tạo ra nghiệp của thân, nghiệp của miệng, nghiệp của ý hoặc thiện hoặc ác mà thành. Nhưng tâm thì không có hình sắc, chẳng có thể nhận thấy được, chỉ là hư vọng, do các pháp tập hợp lại mà phát sinh, hoàn toàn không có chủ tể, không có ngã và ngã sở đều tùy theo nghiệp nên hiện ra khác nhau, nhưng thật sự trong đó không có chủ thể tạo tác. Do vậy, tất cả các pháp đều chẳng thể nghĩ bàn, tự tánh như huyễn.</p>
+<p class="viet">Người có trí tuệ biết như vậy phải nên tu tập nghiệp lành. Do đấy, nên sinh ra các uẩn, xứ, giới, thảy đều đẹp đẽ, người nhìn không nhàm chán.</p>
+<span class="kinh-cite">Hán: CBETA, T15, no. 600, p. 157c06–c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0600_001" target="_blank" rel="noopener">CBETA T0600</a>; lược dấu ngoặc kép) · Bản dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (nguồn: <a href="http://tinhtongvn.blogspot.com/2017/11/thap-thien-nghiep-ao-kinh.html" target="_blank" rel="noopener">tinhtongvn.blogspot.com</a>)</span>
+</div></div>
+
+Bối cảnh được chọn rất khéo: cung điện dưới biển của **Long vương Ta-kiệt-la** (<span class="han">娑竭羅</span>, Sāgara). Biển là nơi có vô số loài với hình dạng kỳ lạ, lớn nhỏ, đẹp xấu khác nhau. Đức Phật dùng chính cảnh trước mắt làm bài học: sự khác nhau ấy **không ngẫu nhiên**, mà do tâm tưởng khác nhau nên tạo nghiệp khác nhau.
+
+Nhưng ngay sau khi khẳng định "tâm tạo nghiệp", kinh lập tức chặn một hiểu lầm: tâm **không có hình sắc**, không nắm bắt được, chỉ là các pháp tụ hợp, **không có chủ, không có ngã**. Nghiệp và quả vận hành thật, mà "thật ra không có người làm" (<span class="han">實於中無有作者</span>). Đây là chỗ kinh nối giáo lý nhân quả với giáo lý vô ngã: không cần một "cái tôi" thường còn để nghiệp có tác dụng.
+
+## Một pháp dứt khổ các đường ác
+
+<div class="kinh"><div class="kinh-head">Một pháp và mười nghiệp thiện - T600</div><div class="kinh-body">
+<p class="han">龍王！當知菩薩有一法，能斷一切諸惡道苦。何等為一？謂於晝夜，常念、思惟、觀察善法，令諸善法念念增長，不容毫分不善間雜。是即能令諸惡永斷、善法圓滿，常得親近諸佛、菩薩及餘聖眾。言善法者，謂人天身、聲聞菩提、獨覺菩提、無上菩提，皆依此法以為根本而得成就，故名善法。此法即是十善業道。何等為十？謂能永離殺生、偷盜、邪行、妄語、兩舌、惡口、綺語、貪欲、瞋恚、邪見。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Long vương! Đương tri Bồ-tát hữu nhất pháp, năng đoạn nhất thiết chư ác đạo khổ. Hà đẳng vi nhất? Vị ư trú dạ, thường niệm, tư duy, quán sát thiện pháp, lệnh chư thiện pháp niệm niệm tăng trường, bất dung hào phân bất thiện gian tạp. Thị tức năng lệnh chư ác vĩnh đoạn, thiện pháp viên mãn, thường đắc thân cận chư Phật, Bồ-tát cập dư thánh chúng. Ngôn thiện pháp giả, vị nhân thiên thân, Thanh văn bồ-đề, độc giác bồ-đề, vô thượng bồ-đề, giai y thử pháp dĩ vi căn bản nhi đắc thành tựu, cố danh thiện pháp. Thử pháp tức thị thập thiện nghiệp đạo. Hà đẳng vi thập? Vị năng vĩnh ly sát sinh, thâu đạo, tà hành, vọng ngữ, lưỡng thiệt, ác khẩu, khỉ ngữ, tham dục, sân khuể, tà kiến.</p>
+<p class="viet">Này Long vương! Ông nên biết Bồ-tát có một pháp để có thể cắt đứt sự khổ trong tất cả các đường ác. Pháp ấy là gì? Nghĩa là suốt ngày đêm thường nhớ nghĩ, tư duy quán xét pháp lành, làm cho các pháp lành tăng lên trong mỗi ý nghĩ, chẳng cho chút nghiệp ác nào xen vào.</p>
+<p class="viet">Đây có thể làm cho các ác dứt hẳn, pháp thiện tròn đầy, thường được gần gũi chư Phật, Bồ-tát cùng các Thánh chúng khác. Gọi là pháp lành ấy tức các hàng trời, người, Bồ-tát Thanh văn, Bồ-đề Độc giác, Bồ-đề Phật-đà. Tất cả đều nương nơi pháp này làm căn bản mà được thành tựu, cho nên gọi là pháp lành. Pháp này chính là mười nghiệp thiện. Những gì là mười nghiệp thiện? Đó là hoàn toàn xa lìa sát sinh, trộm cắp, tà hạnh, nói dối, nói hai chiều, nói lời thô ác, nói lời thêu dệt, tham dục, giận dữ và tà kiến.</p>
+<span class="kinh-cite">Hán: CBETA, T15, no. 600, p. 157c27–158a06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0600_001" target="_blank" rel="noopener">CBETA T0600</a>) · Bản dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (nguồn: <a href="http://tinhtongvn.blogspot.com/2017/11/thap-thien-nghiep-ao-kinh.html" target="_blank" rel="noopener">tinhtongvn.blogspot.com</a>)</span>
+</div></div>
+
+"Một pháp" ở đây không phải một nghi thức hay một câu chú, mà là một **thói quen của tâm**: ngày đêm nhớ nghĩ, suy xét, quán sát điều lành, để điều lành **tăng lên trong từng niệm** (<span class="han">念念增長</span>), "không cho mảy may điều bất thiện xen vào" (<span class="han">不容毫分不善間雜</span>). Cách nói này rất gần với **chánh tinh tấn** trong Bát chánh đạo: nuôi lớn điều lành đã có, ngăn điều ác chưa sinh.
+
+Mười nghiệp thiện chia theo ba cửa:
+
+- **Thân** (3): không sát sinh, không trộm cắp, không tà hạnh.
+- **Khẩu** (4): không nói dối, không nói hai lưỡi, không nói lời thô ác, không nói thêu dệt.
+- **Ý** (3): không tham, không sân, không tà kiến.
+
+Kinh nói rõ: mọi quả vị, từ thân người, thân trời cho đến giác ngộ của Thanh văn, Độc giác và Phật, đều **lấy pháp này làm căn bản**. Mười điều lành không phải "đạo đức sơ cấp" để rồi bỏ lại; chúng là nền suốt con đường.
+
+<img src="/images/posts/dai-thua-thap-thien-ba-cua.webp" alt="Sơ đồ: mười nghiệp thiện theo ba cửa thân, khẩu, ý, và mặt đất mười nghiệp thiện cho mọi quả vị" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
+## Không sát sinh: mười pháp lìa phiền não
+
+<div class="kinh"><div class="kinh-head">Quả của việc lìa sát sinh - T600</div><div class="kinh-body">
+<p class="han">龍王！若離殺生，即得成就十離惱法。何等為十？一、於諸眾生普施無畏；二、常於眾生起大慈心；三、永斷一切瞋恚習氣；四、身常無病；五、壽命長遠；六、恒為非人之所守護；七、常無惡夢，寢覺快樂；八、滅除怨結，眾怨自解；九、無惡道怖；十、命終生天。是為十，若能迴向阿耨多羅三藐三菩提者，後成佛時，得佛隨心自在壽命。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Long vương! Nhược ly sát sinh, tức đắc thành tựu thập ly não pháp. Hà đẳng vi thập? Nhất, ư chư chúng sinh phổ thí vô úy; nhị, thường ư chúng sinh khởi đại từ tâm; tam, vĩnh đoạn nhất thiết sân khuể tập khí; tứ, thân thường vô bệnh; ngũ, thọ mạng trường viễn; lục, hằng vi phi nhân chi sở thủ hộ; thất, thường vô ác mộng, tẩm giác khoái lạc; bát, diệt trừ oán kết, chúng oán tự giải; cửu, vô ác đạo bố; thập, mạng chung sinh thiên. Thị vi thập, nhược năng hồi hướng A-nậu-đa-la Tam-miệu Tam-bồ-đề giả, hậu thành Phật thời, đắc Phật tùy tâm tự tại thọ mạng.</p>
+<p class="viet">Này Long vương! Nếu xa lìa sát sinh thì liền được thành tựu mười pháp xa lìa phiền não. Những gì là mười pháp? Đối với các chúng sinh ban cho sự không sợ hãi. Thường khởi tâm Từ rộng lớn đối với chúng sinh. Dứt hẳn tập khí giận dữ. Thân thể thường không bệnh tật. Mạng sống lâu dài. Thường được loài phi nhân bảo vệ. Thường không có mộng ác, ngủ hay thức đều yên vui. Diệt trừ thù oán trói buộc, các thù oán tự giải tỏa. Không sợ hãi về đường ác. Khi chết được sinh lên cõi trời.</p>
+<p class="viet">Đó là mười pháp. Nếu đem hồi hướng lên quả vị Bồ-đề vô thượng thì sau khi thành Phật, sẽ được mạng sống tự tại theo tâm của Phật.</p>
+<span class="kinh-cite">Hán: CBETA, T15, no. 600, p. 158a07–a14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0600_001" target="_blank" rel="noopener">CBETA T0600</a>; số thứ tự trong bản Hán được bản Việt bỏ) · Bản dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (nguồn: <a href="http://tinhtongvn.blogspot.com/2017/11/thap-thien-nghiep-ao-kinh.html" target="_blank" rel="noopener">tinhtongvn.blogspot.com</a>)</span>
+</div></div>
+
+Đoạn này là khuôn mẫu cho cả mười nghiệp thiện: mỗi nghiệp đều có hai tầng quả.
+
+**Tầng thứ nhất** là quả ngay trong đời và đời sau. Điều đáng chú ý là quả đầu tiên của việc không sát sinh lại là **ban sự không sợ hãi** (<span class="han">普施無畏</span>) cho chúng sinh: không giết hại thì chính mình trở thành chỗ an toàn cho người khác. Rồi đến những quả gần với tâm: tâm từ lớn lên, tập khí sân giận dứt, ngủ yên không mộng dữ, oán kết tự tháo.
+
+**Tầng thứ hai** là chỗ riêng của kinh Đại Thừa: nếu **hồi hướng** về Vô thượng Bồ-đề, việc không sát sinh sẽ thành một phẩm chất của Phật, ở đây là "thọ mạng tự tại theo tâm". Các nghiệp khác cũng vậy: không nói dối thành "lời chân thật của Như Lai", không nói hai lưỡi thành "quyến thuộc chân chánh, ma và ngoại đạo không phá được". Phần sau kinh còn nói mười nghiệp thiện trang nghiêm cho cả sáu ba-la-mật, bốn tâm vô lượng, ba mươi bảy phẩm trợ đạo.
+
+## Mười nghiệp thiện là mặt đất
+
+<div class="kinh"><div class="kinh-head">Ví dụ mặt đất - T600</div><div class="kinh-body">
+<p class="han">龍王！譬如一切城邑、聚落，皆依大地而得安住；一切藥草、卉木、叢林，亦皆依地而得生長。此十善道亦復如是，一切人、天依之而立，一切聲聞、獨覺菩提、諸菩薩行、一切佛法，咸共依此十善大地而得成就。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Long vương! Thí như nhất thiết thành ấp, tụ lạc, giai y đại địa nhi đắc an trụ; nhất thiết dược thảo, hủy mộc, tùng lâm, diệc giai y địa nhi đắc sinh trường. Thử thập thiện đạo diệc phục như thị, nhất thiết nhân, thiên y chi nhi lập, nhất thiết Thanh văn, độc giác bồ-đề, chư Bồ-tát hành, nhất thiết Phật pháp, hàm cộng y thử thập thiện đại địa nhi đắc thành tựu.</p>
+<p class="viet">Này Long vương! Ví như tất cả thành ấp, xóm làng đều nương nơi mặt đất mà được đứng vững. Tất cả cỏ thuốc, cây cối, rừng rậm cũng đều nương vào đất mà được sinh trưởng. Mười nghiệp thiện này cũng như thế, là chỗ nương tựa vững chắc cho hàng trời, người. Tất cả hàng Thanh văn, Bồ-đề Độc giác, hạnh nguyện của các Bồ-tát và tất cả pháp Phật cũng đều nương nơi mặt đất mười nghiệp thiện này mà được thành tựu.</p>
+<span class="kinh-cite">Hán: CBETA, T15, no. 600, p. 159a25–a29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0600_001" target="_blank" rel="noopener">CBETA T0600</a>; lược dấu ngoặc kép) · Bản dịch Linh Sơn Pháp Bảo Đại Tạng Kinh (nguồn: <a href="http://tinhtongvn.blogspot.com/2017/11/thap-thien-nghiep-ao-kinh.html" target="_blank" rel="noopener">tinhtongvn.blogspot.com</a>)</span>
+</div></div>
+
+Ví dụ kết gói lại toàn bộ kinh. Thành phố, làng mạc, cây cỏ, rừng rậm đều **đứng trên mặt đất**; không ai thấy mặt đất là thứ đáng chú ý, nhưng thiếu nó thì không gì đứng được. **Mười nghiệp thiện là mặt đất** (<span class="han">十善大地</span>) như vậy: cõi trời người, quả Thanh văn, Độc giác, hạnh Bồ-tát và tất cả Phật pháp đều dựng lên trên đó.
+
+## Ý nghĩa
+
+- **Tâm tạo nghiệp, mà không có "người làm"**: nhân quả và vô ngã đi cùng nhau.
+- **Một pháp**: ngày đêm nghĩ đến điều lành, để điều lành lớn lên trong từng niệm.
+- **Mười điều lành là nền**, không phải bậc thấp để vượt qua.
+- **Hồi hướng** biến mỗi việc lành thường ngày thành một phần của con đường thành Phật.
+
+## Đối chiếu
+
+*(tham khảo)*
+
+- **Mười nghiệp đạo**: MN 41 (Sāleyyaka Sutta), Đức Phật giảng mười nghiệp bất thiện và mười nghiệp thiện theo thân, khẩu, ý cho dân làng Sālā.
+- **Ban sự không sợ hãi**: AN 8.39, người giữ năm giới là "bố thí sự không sợ hãi" cho vô lượng chúng sinh.
+- **Tâm dẫn đầu**: Dhammapada 1–2, "ý dẫn đầu các pháp".
+
+## Tra cứu trong bài
+
+- [Bồ-tát](/tra-cuu/bo-tat/)
+- [Đại Thừa](/tra-cuu/dai-thua/)
+- [Từ bi](/tra-cuu/tu-bi/)
+- [Chánh kiến](/tra-cuu/chanh-kien/)
+- [Bát chánh đạo](/tra-cuu/bat-chanh-dao/)
+
+## Nguồn tham khảo
+
+- **Hán văn:** CBETA, T15, no. 600, 十善業道經, 唐 實叉難陀譯, p. 157c06–159a29 — <a href="https://cbetaonline.dila.edu.tw/zh/T0600_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0600_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
+- **Bản Việt:** Linh Sơn Pháp Bảo Đại Tạng Kinh dịch, "Kinh Thập Thiện Nghiệp Đạo" — trích từ <a href="http://tinhtongvn.blogspot.com/2017/11/thap-thien-nghiep-ao-kinh.html" target="_blank" rel="noopener">tinhtongvn.blogspot.com</a>. Chính tả giữ theo nguồn.
