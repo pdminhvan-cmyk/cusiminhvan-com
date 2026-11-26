@@ -4,6 +4,18 @@ type: thuat-ngu
 aliases: ["Bodhisatta", "Bồ tát", "bậc giác hữu tình"]
 summary: "Pāḷi bodhisatta — chỉ bậc đang hướng đến giác ngộ; trong kinh Nikāya thường chỉ Đức Phật trong giai đoạn TRƯỚC khi thành đạo."
 posts:
+  - slug: "duy-ma-cat-13-pham-phap-cung-duong-chuc-luy-t475"
+    title: "Kinh Duy-ma-cật phẩm 13-14: Phẩm Pháp Cúng Dường và Phẩm Chúc Lụy - Sống đúng pháp là cúng dường cao nhất (T475)"
+  - slug: "duy-ma-cat-11-pham-hanh-bo-tat-t475"
+    title: "Kinh Duy-ma-cật phẩm 11: Phẩm Hạnh Bồ Tát - Không tận hữu vi, không trụ vô vi (T475)"
+  - slug: "duy-ma-cat-10-pham-huong-tich-phat-t475"
+    title: "Kinh Duy-ma-cật phẩm 10: Phẩm Hương Tích Phật - Bát cơm thơm và mười điều lành của cõi Ta-bà (T475)"
+  - slug: "duy-ma-cat-09-pham-nhap-phap-mon-bat-nhi-t475"
+    title: "Kinh Duy-ma-cật phẩm 9: Phẩm Nhập Pháp Môn Bất Nhị - Sự im lặng của Duy-ma-cật (T475)"
+  - slug: "duy-ma-cat-08-pham-phat-dao-t475"
+    title: "Kinh Duy-ma-cật phẩm 8: Phẩm Phật Đạo - Phiền não là hạt giống Như Lai (T475)"
+  - slug: "duy-ma-cat-12-pham-bat-dong-nhu-lai-t475"
+    title: "Kinh Duy-ma-cật phẩm 12: Phẩm Thấy Phật A-súc - Quán Như Lai như quán thật tướng thân (T475)"
   - slug: "phap-hoa-28-pham-pho-hien-khuyen-phat-t262"
     title: "Kinh Pháp Hoa phẩm 28: Phẩm Phổ Hiền Bồ-tát Khuyến Phát - Bốn pháp và hạnh Phổ Hiền (T262)"
   - slug: "phap-hoa-26-pham-da-la-ni-t262"

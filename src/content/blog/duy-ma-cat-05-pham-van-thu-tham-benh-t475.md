@@ -76,12 +76,12 @@ Cách an ủi người bệnh ở đây rất tinh tế: nói thân vô thườn
 5. **Phần 5. Văn Thù Thăm Bệnh** (bài này)
 6. [Phần 6. Bất Tư Nghì](/blog/duy-ma-cat-06-pham-bat-tu-nghi-t475/)
 7. [Phần 7. Quán Chúng Sinh](/blog/duy-ma-cat-07-pham-quan-chung-sinh-t475/)
-8. Phần 8. Phật Đạo *(sắp đăng)*
-9. Phần 9. Nhập Pháp Môn Bất Nhị *(sắp đăng)*
-10. Phần 10. Hương Tích Phật *(sắp đăng)*
-11. Phần 11. Hạnh Bồ Tát *(sắp đăng)*
-12. Phần 12. Bất Động Như Lai *(sắp đăng)*
-13. Phần 13. Pháp Cúng Dường và Phẩm Chúc Lụy *(sắp đăng)*
+8. [Phần 8. Phật Đạo](/blog/duy-ma-cat-08-pham-phat-dao-t475/)
+9. [Phần 9. Nhập Pháp Môn Bất Nhị](/blog/duy-ma-cat-09-pham-nhap-phap-mon-bat-nhi-t475/)
+10. [Phần 10. Hương Tích Phật](/blog/duy-ma-cat-10-pham-huong-tich-phat-t475/)
+11. [Phần 11. Hạnh Bồ Tát](/blog/duy-ma-cat-11-pham-hanh-bo-tat-t475/)
+12. [Phần 12. Bất Động Như Lai](/blog/duy-ma-cat-12-pham-bat-dong-nhu-lai-t475/)
+13. [Phần 13. Pháp Cúng Dường và Phẩm Chúc Lụy](/blog/duy-ma-cat-13-pham-phap-cung-duong-chuc-luy-t475/)
 
 ## Nguồn tham khảo
 

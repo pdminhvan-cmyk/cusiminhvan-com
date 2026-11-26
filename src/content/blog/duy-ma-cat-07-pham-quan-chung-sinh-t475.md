@@ -81,6 +81,7 @@ Xá-lợi-phất hỏi sao thiên nữ không "chuyển thân nữ" - một quan
 ## Đọc tiếp
 
 - Phần trước: [Kinh Duy-Ma-Cật - Phẩm Bất Tư Nghì (phần 6/13)](/blog/duy-ma-cat-06-pham-bat-tu-nghi-t475/)
+- Phần sau: [Kinh Duy-Ma-Cật - Phẩm Phật Đạo (phần 8/13)](/blog/duy-ma-cat-08-pham-phat-dao-t475/)
 
 ## Mục lục Kinh Duy-Ma-Cật
 
@@ -91,12 +92,12 @@ Xá-lợi-phất hỏi sao thiên nữ không "chuyển thân nữ" - một quan
 5. [Phần 5. Văn Thù Thăm Bệnh](/blog/duy-ma-cat-05-pham-van-thu-tham-benh-t475/)
 6. [Phần 6. Bất Tư Nghì](/blog/duy-ma-cat-06-pham-bat-tu-nghi-t475/)
 7. **Phần 7. Quán Chúng Sinh** (bài này)
-8. Phần 8. Phật Đạo *(sắp đăng)*
-9. Phần 9. Nhập Pháp Môn Bất Nhị *(sắp đăng)*
-10. Phần 10. Hương Tích Phật *(sắp đăng)*
-11. Phần 11. Hạnh Bồ Tát *(sắp đăng)*
-12. Phần 12. Bất Động Như Lai *(sắp đăng)*
-13. Phần 13. Pháp Cúng Dường và Phẩm Chúc Lụy *(sắp đăng)*
+8. [Phần 8. Phật Đạo](/blog/duy-ma-cat-08-pham-phat-dao-t475/)
+9. [Phần 9. Nhập Pháp Môn Bất Nhị](/blog/duy-ma-cat-09-pham-nhap-phap-mon-bat-nhi-t475/)
+10. [Phần 10. Hương Tích Phật](/blog/duy-ma-cat-10-pham-huong-tich-phat-t475/)
+11. [Phần 11. Hạnh Bồ Tát](/blog/duy-ma-cat-11-pham-hanh-bo-tat-t475/)
+12. [Phần 12. Bất Động Như Lai](/blog/duy-ma-cat-12-pham-bat-dong-nhu-lai-t475/)
+13. [Phần 13. Pháp Cúng Dường và Phẩm Chúc Lụy](/blog/duy-ma-cat-13-pham-phap-cung-duong-chuc-luy-t475/)
 
 ## Nguồn tham khảo
 

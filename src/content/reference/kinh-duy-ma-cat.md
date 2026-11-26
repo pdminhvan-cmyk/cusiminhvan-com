@@ -4,6 +4,18 @@ type: tac-pham
 aliases: ["Vimalakīrtinirdeśa","維摩詰所說經","Duy-ma-cật Sở Thuyết Kinh","Tịnh Danh Kinh","Bất Khả Tư Nghị Giải Thoát Kinh"]
 summary: "Duy-ma-cật Sở Thuyết Kinh - kinh Đại Thừa xoay quanh cư sĩ Duy-ma-cật ở thành Tỳ-da-ly; bản Hán phổ biến của Cưu-ma-la-thập (T475, 3 quyển 14 phẩm). Chủ đề: tâm tịnh thì cõi tịnh, bệnh của Bồ-tát vì chúng sanh bệnh, pháp môn bất nhị."
 posts:
+  - slug: "duy-ma-cat-13-pham-phap-cung-duong-chuc-luy-t475"
+    title: "Kinh Duy-ma-cật phẩm 13-14: Phẩm Pháp Cúng Dường và Phẩm Chúc Lụy - Sống đúng pháp là cúng dường cao nhất (T475)"
+  - slug: "duy-ma-cat-11-pham-hanh-bo-tat-t475"
+    title: "Kinh Duy-ma-cật phẩm 11: Phẩm Hạnh Bồ Tát - Không tận hữu vi, không trụ vô vi (T475)"
+  - slug: "duy-ma-cat-10-pham-huong-tich-phat-t475"
+    title: "Kinh Duy-ma-cật phẩm 10: Phẩm Hương Tích Phật - Bát cơm thơm và mười điều lành của cõi Ta-bà (T475)"
+  - slug: "duy-ma-cat-09-pham-nhap-phap-mon-bat-nhi-t475"
+    title: "Kinh Duy-ma-cật phẩm 9: Phẩm Nhập Pháp Môn Bất Nhị - Sự im lặng của Duy-ma-cật (T475)"
+  - slug: "duy-ma-cat-08-pham-phat-dao-t475"
+    title: "Kinh Duy-ma-cật phẩm 8: Phẩm Phật Đạo - Phiền não là hạt giống Như Lai (T475)"
+  - slug: "duy-ma-cat-12-pham-bat-dong-nhu-lai-t475"
+    title: "Kinh Duy-ma-cật phẩm 12: Phẩm Thấy Phật A-súc - Quán Như Lai như quán thật tướng thân (T475)"
   - slug: "duy-ma-cat-07-pham-quan-chung-sinh-t475"
     title: "Kinh Duy-ma-cật phẩm 7: Phẩm Quán Chúng Sinh - Hạnh Từ chân thật và thiên nữ rải hoa (T475)"
   - slug: "duy-ma-cat-06-pham-bat-tu-nghi-t475"
