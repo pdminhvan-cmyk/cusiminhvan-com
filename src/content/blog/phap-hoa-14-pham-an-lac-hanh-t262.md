@@ -95,14 +95,14 @@ Thí dụ <span class="han">髻中明珠</span> (minh châu trong búi tóc) là
 14. **Phẩm 14. An Lạc Hạnh** (bài này)
 15. [Phẩm 15. Tùng Địa Dũng Xuất](/blog/phap-hoa-15-pham-tung-dia-dung-xuat-t262/)
 16. [Phẩm 16. Như Lai Thọ Lượng](/blog/phap-hoa-16-pham-nhu-lai-tho-luong-t262/)
-17. Phẩm 17. Phân Biệt Công Đức *(sắp đăng)*
-18. Phẩm 18. Tùy Hỷ Công Đức *(sắp đăng)*
-19. Phẩm 19. Pháp Sư Công Đức *(sắp đăng)*
-20. Phẩm 20. Thường Bất Khinh Bồ-tát *(sắp đăng)*
-21. Phẩm 21. Như Lai Thần Lực *(sắp đăng)*
-22. Phẩm 22. Chúc Lụy *(sắp đăng)*
-23. Phẩm 23. Dược Vương Bồ-tát Bổn Sự *(sắp đăng)*
-24. Phẩm 24. Diệu Âm Bồ-tát *(sắp đăng)*
+17. [Phẩm 17. Phân Biệt Công Đức](/blog/phap-hoa-17-pham-phan-biet-cong-duc-t262/)
+18. [Phẩm 18. Tùy Hỷ Công Đức](/blog/phap-hoa-18-pham-tuy-hy-cong-duc-t262/)
+19. [Phẩm 19. Pháp Sư Công Đức](/blog/phap-hoa-19-pham-phap-su-cong-duc-t262/)
+20. [Phẩm 20. Thường Bất Khinh Bồ-tát](/blog/phap-hoa-20-pham-thuong-bat-khinh-t262/)
+21. [Phẩm 21. Như Lai Thần Lực](/blog/phap-hoa-21-pham-nhu-lai-than-luc-t262/)
+22. [Phẩm 22. Chúc Lụy](/blog/phap-hoa-22-pham-chuc-luy-t262/)
+23. [Phẩm 23. Dược Vương Bồ-tát Bổn Sự](/blog/phap-hoa-23-pham-duoc-vuong-t262/)
+24. [Phẩm 24. Diệu Âm Bồ-tát](/blog/phap-hoa-24-pham-dieu-am-t262/)
 25. [Phẩm 25. Phổ Môn](/blog/pham-pho-mon-phap-hoa-t262/)
 26. Phẩm 26. Đà-la-ni *(sắp đăng)*
 27. Phẩm 27. Diệu Trang Nghiêm Vương Bổn Sự *(sắp đăng)*
