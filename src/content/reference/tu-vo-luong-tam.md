@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["bốn Phạm trú", "tứ Phạm trú", "tứ vô lượng tâm", "brahmavihāra", "từ bi hỷ xả"]
 summary: "Bốn tâm cao thượng — từ (mettā), bi (karuṇā), hỷ (muditā), xả (upekkhā) — tu biến mãn khắp mười phương. Theo MN83, tu bốn Phạm trú đưa đến Phạm thiên giới nhưng chưa đưa đến Niết-bàn."
 posts:
+  - slug: "thang-man-02-muoi-dai-tho-nhiep-tho-chanh-phap-t353"
+    title: "Kinh Thắng Man phần 2: Mười đại thọ và nhiếp thọ chánh pháp (T353)"
   - slug: "ma79-kinh-huu-thang-thien-huu-thang-thien-kinh"
     title: "MA79 - Kinh Hữu Thắng Thiên"
   - slug: "ma27-kinh-pham-chi-da-nhien-pham-chi-da-nhien-kinh"
