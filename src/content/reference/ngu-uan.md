@@ -3,6 +3,8 @@ term: "Năm uẩn (sắc, thọ, tưởng, hành, thức)"
 type: thuat-ngu
 summary: "Năm nhóm làm nên con người theo cách phân tích của kinh: sắc, thọ, tưởng, hành, thức — tất cả đều được quán 'không phải của ta, không phải là ta, không phải tự ngã của ta'."
 posts:
+  - slug: "bat-nha-tam-kinh-t251"
+    title: "Bát-nhã Ba-la-mật-đa Tâm Kinh (T251, Huyền Trang dịch)"
   - slug: "sa58-kinh-am-can"
     title: "SA58 - Kinh Ấm Căn (Tạp A-hàm 58, tương đương MN109)"
   - slug: "sa962-kinh-kien"

@@ -3,6 +3,8 @@ term: "Từ bi"
 type: thuat-ngu
 summary: "Từ (mang lại an vui) và Bi (làm vơi khổ đau) cho chúng sinh — phẩm chất cốt lõi của người tu."
 posts:
+  - slug: "pham-pho-mon-phap-hoa-t262"
+    title: "Phẩm Phổ Môn - Kinh Pháp Hoa phẩm 25 (T262, Cưu-ma-la-thập dịch)"
   - slug: "ma79-kinh-huu-thang-thien-huu-thang-thien-kinh"
     title: "MA79 - Kinh Hữu Thắng Thiên"
   - slug: "ma151-kinh-pham-chi-a-nhiep-hoa-pham-chi-a-nhiep-hoa-kinh"

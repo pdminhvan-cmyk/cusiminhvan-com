@@ -36,6 +36,7 @@ export const subcategories: Record<string, { slug: string; name: string; desc: s
     { slug: 'trung-a-ham', name: 'Trung A-hàm', desc: 'Madhyama Āgama (中阿含) — Trung A-hàm thuộc Hán tạng, tương đương Trung Bộ của tạng Pāḷi.' },
     { slug: 'tap-a-ham', name: 'Tạp A-hàm', desc: 'Saṃyukta Āgama (雜阿含) — Tạp A-hàm thuộc Hán tạng; một số kinh là bản tương đương Hán cho Kinh Trung Bộ.' },
     { slug: 'kinh-phap-cu', name: 'Kinh Pháp Cú', desc: 'Dhammapada — Kinh Pháp Cú: 423 câu kệ thuộc Tiểu Bộ, tạng Pāḷi; đối chiếu Pháp Cú kinh (法句經) Hán tạng.' },
+    { slug: 'kinh-dai-thua', name: 'Kinh Đại Thừa', desc: 'Mahāyāna — các kinh Đại Thừa trong Hán tạng: Bát-nhã Tâm Kinh, Kim Cang, Pháp Hoa…; nguyên văn Hán (CBETA), đối chiếu Phạn văn khi có nguồn, bản Việt và giải thích.' },
   ],
   'kien-thuc-bo-tro': [
     { slug: 'lich-su-viet-nam', name: 'Lịch sử Việt Nam', desc: 'Lịch sử Việt Nam — bối cảnh dân tộc, văn hoá để hiểu sự du nhập và phát triển của Phật giáo.' },

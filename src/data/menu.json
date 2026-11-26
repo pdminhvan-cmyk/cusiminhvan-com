@@ -4,6 +4,7 @@
     { "href": "/blog", "label": "Bài viết" },
     { "href": "/blog/category/kinh-dien", "label": "Tam Tạng Thánh Điển" },
     { "href": "/blog/subcategory/kinh-phap-cu", "label": "Pháp Cú" },
+    { "href": "/blog/subcategory/kinh-dai-thua", "label": "Đại Thừa" },
     { "href": "/thuat-ngu", "label": "Tra cứu" },
     { "href": "/gioi-thieu", "label": "Giới thiệu" }
   ],
