@@ -3,6 +3,8 @@ term: "Vô ngã (anattā)"
 type: thuat-ngu
 summary: "Không có một cái \"tôi\" thường hằng, độc lập. Mọi thứ do duyên hợp mà thành."
 posts:
+  - slug: "phap-hoa-16-pham-nhu-lai-tho-luong-t262"
+    title: "Kinh Pháp Hoa phẩm 16: Phẩm Như Lai Thọ Lượng - Lương y và những người con uống lầm thuốc độc (T262)"
   - slug: "kim-cang-bat-nha-05-nhu-mong-huyen-t235"
     title: "Kinh Kim Cang Bát-nhã (T235) - Bài 5: Như mộng, như huyễn"
   - slug: "kim-cang-bat-nha-04-cuu-canh-vo-nga-t235"
