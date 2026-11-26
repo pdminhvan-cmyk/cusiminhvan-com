@@ -4,6 +4,8 @@ type: "nhan-vat"
 aliases: ["Đề-bà-đạt-đa"]
 summary: "Devadatta — vị tỳ-khưu thời Đức Phật mà Đức Phật tuyên bố sẽ đọa địa ngục suốt một kiếp; trong MN58, lời tuyên bố ấy bị dùng làm nhánh thứ hai của câu hỏi hai móc."
 posts:
+  - slug: "phap-hoa-12-pham-de-ba-dat-da-t262"
+    title: "Kinh Pháp Hoa phẩm 12: Phẩm Đề-bà-đạt-đa - Thiện tri thức nghịch cảnh và Long nữ (T262)"
   - slug: "mn115-kinh-da-gioi-bahudhatuka"
     title: "MN115 - Kinh Đa Giới"
   - slug: "mn58-kinh-vuong-tu-vo-uy-abhayarajakumara"
