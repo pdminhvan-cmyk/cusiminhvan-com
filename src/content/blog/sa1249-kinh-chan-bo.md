@@ -18,10 +18,11 @@ draft: false
 
 ## Bối cảnh
 
-Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443); bản Việt của Thích Đức Thắng, [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính. Đây là bài thứ hai trong hai kinh cùng tên "chăn bò" của Tạp A-hàm (nên bản Việt ghi "Kinh Chăn Bò (2)"). Kinh không có chuyện dẫn nhập: [Đức Phật](/tra-cuu/duc-phat/) đang trú tại vườn ông [Cấp Cô Độc](/tra-cuu/anathapindika/), rừng [Kỳ-đà](/tra-cuu/ky-vien/), nước [Xá-vệ](/tra-cuu/savatthi/), tự Ngài gọi chư Tỳ-kheo mà giảng.
+Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443); bản Việt của Thích Đức Thắng, [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính. Đây là bài thứ hai trong hai kinh cùng tên "chăn bò" của Tạp A-hàm (nên bản Việt ghi "Kinh Chăn Bò (2)"). Kinh không có chuyện dẫn nhập: [Đức Phật](/tra-cuu/duc-phat/) đang trú tại vườn ông [Cấp Cô Độc](/tra-cuu/anathapindika/), rừng [Kỳ-đà](/tra-cuu/ky-vien/), nước [Xá-vệ](/tra-cuu/savatthi/), tự Ngài gọi chư Tỳ-kheo mà giảng.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - SA 1249 ¶1</div><div class="kinh-body">
 <p class="han">爾時，世尊告諸比丘：</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo:</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật ở trong vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
 <span class="kinh-cite">SA 1249 - T99 0342c12 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1249/vi/tue_sy-thang" target="_blank" rel="noopener">sa1249/vi/tue_sy-thang</a>)</span>
@@ -33,6 +34,7 @@ Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿
 
 <div class="kinh"><div class="kinh-head">Mười một pháp (vế thiếu) - SA 1249 ¶2</div><div class="kinh-body">
 <p class="han">若牧牛人成就十一法者，不能令牛增長，亦不能擁護大群牛，令等安樂。何等為十一？謂不知色、不知相、不去蟲、不能覆護其瘡、不能起烟、不知擇路、不知擇處、不知度處、不知食處、盡［（殼-一）／牛］其乳、不善料理能領群者，是名十一法成就，不能黨護大群牛。「如是，比丘成就十一法者，不能自安，亦不安他。何等為十一？謂不知色、不知相、不能除其害蟲、不覆其瘡、不能起烟、不知正路、不知止處、不知度處、不知食處、盡［（殼-一）／牛］其乳、若有上座多聞耆舊，久修梵行，大師所歎，不向諸明智修梵行者稱譽其德，悉令宗敬、奉事、供養。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược mục ngưu nhân thành tựu thập nhất pháp giả, bất năng lệnh ngưu tăng trưởng, diệc bất năng ủng hộ đại quần ngưu, lệnh đẳng an lạc. Hà đẳng vi thập nhất? Vị bất tri sắc, bất tri tương, bất khứ trùng, bất năng phú hộ kỳ sang, bất năng khởi yên, bất tri trạch lộ, bất tri trạch xứ, bất tri độ xứ, bất tri thực xứ, tận □ kỳ nhũ, bất thiện liệu lý năng lĩnh quần giả, thị danh thập nhất pháp thành tựu, bất năng đảng hộ đại quần ngưu. “Như thị, Tỳ-kheo thành tựu thập nhất pháp giả, bất năng tự an, diệc bất an tha. Hà đẳng vi thập nhất? Vị bất tri sắc, bất tri tương, bất năng trừ kỳ hại trùng, bất phú kỳ sang, bất năng khởi yên, bất tri chính lộ, bất tri chỉ xứ, bất tri độ xứ, bất tri thực xứ, tận □ kỳ nhũ, nhược hữu thượng tọa đa văn kỳ cựu, cửu tu phạm hạnh, Đại Sư sở thán, bất hướng chư minh trí tu phạm hạnh giả xưng dự kỳ đức, tất lệnh tông kính, phụng sự, cúng dường.</p>
 <p class="viet">Người chăn bò nếu có đủ mười một pháp, sẽ không thể làm cho bò tăng trưởng, cũng không thể giữ gìn bầy bò lớn được an ổn. Những gì là mười một? Không biết sắc; không biết tướng; không biết trừ trùng; không băng giữ vết thương; không un khói; không biết chọn đường; không biết chọn chỗ nghỉ; không biết chỗ qua sông; không biết chỗ cho ăn; vắt hết sữa của bò; không biết chăm sóc con đầu đàn. Đó gọi là người có đủ mười một pháp thì không thể chăn giữ đàn bò lớn. Cũng vậy, Tỳ-kheo có đủ mười một pháp, không thể tự mình an ổn, cũng không thể an ổn cho người khác. Những gì là mười một điều? Không biết sắc; không biết tướng; không thể trừ trùng hại; không băng vết thương; không thể un khói; không biết đường chánh; không biết chỗ dừng nghỉ; không biết chỗ vượt qua; không biết chỗ để ăn; vắt hết sữa của bò; hoặc có Thượng tọa đa văn kỳ cựu, tu phạm hạnh lâu, được Đại Sư khen ngợi, mà không hướng đến các phạm hạnh có minh trí để khen ngợi đức độ kia, khiến tất cả tôn kính, phụng sự, cung dưỡng.</p>
 <span class="kinh-cite">SA 1249 - T99 0342c12–c25 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1249/vi/tue_sy-thang" target="_blank" rel="noopener">sa1249/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -49,6 +51,7 @@ Người chăn bò "biết sắc" là biết đàn bò của mình theo vóc dá
 
 <div class="kinh"><div class="kinh-head">Không biết sắc - SA 1249 ¶3</div><div class="kinh-body">
 <p class="han">云何名不知色？諸所有色，彼一切四大，及四大造，是名為色不如實知。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà danh bất tri sắc? Chư sở hữu sắc, bỉ nhất thiết tứ đại, cập tứ đại tạo, thị danh vi sắc bất như thật tri.</p>
 <p class="viet">Thế nào là không biết sắc? Những gì có sắc, tất cả đều là bốn đại và sở tạo từ bốn đại. Đó gọi là không biết như thật về sắc.</p>
 <span class="kinh-cite">SA 1249 - T99 0342c25–c26 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1249/vi/tue_sy-thang" target="_blank" rel="noopener">sa1249/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -59,6 +62,7 @@ Người chăn bò "biết sắc" là biết đàn bò của mình theo vóc dá
 
 <div class="kinh"><div class="kinh-head">Không biết tướng - SA 1249 ¶4</div><div class="kinh-body">
 <p class="han">云何不知相？事業是過相，事業是慧相，是不如實知，是名不知相。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà bất tri tương? Sự nghiệp thị quá tương, sự nghiệp thị tuệ tương, thị bất như thật tri, thị danh bất tri tương.</p>
 <p class="viet">Thế nào gọi là không biết tướng? Không biết như thật về sự nghiệp nào là tướng lỗi, sự nghiệp nào là tướng tuệ. Đó gọi là không biết tướng.</p>
 <span class="kinh-cite">SA 1249 - T99 0342c27–c28 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1249/vi/tue_sy-thang" target="_blank" rel="noopener">sa1249/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -69,6 +73,7 @@ Vết thương của bò không gạt sạch dòi bọ thì lở loét; nơi v�
 
 <div class="kinh"><div class="kinh-head">Không trừ trùng - SA 1249 ¶5</div><div class="kinh-body">
 <p class="han">云何名不知去蟲？所起欲覺能安，不離、不覺、不滅，所起瞋恚、害覺能安，不離，不覺、不滅，是名不去蟲。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà danh bất tri khứ trùng? Sở khởi dục giác năng an, bất ly, bất giác, bất diệt, sở khởi sân khuể, hại giác năng an, bất ly, bất giác, bất diệt, thị danh bất khứ trùng.</p>
 <p class="viet">Thế nào gọi là không biết trừ trùng. Dục giác đã khởi mà nhẫn thọ, không xa lìa, không giác sát, không trừ diệt; sân nhuế, hại giác đã khởi, mà nhẫn thọ, không xa lìa, không giác sát, không trừ diệt. Đó gọi là không biết trừ trùng.</p>
 <span class="kinh-cite">SA 1249 - T99 0342c28–0343a01 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1249/vi/tue_sy-thang" target="_blank" rel="noopener">sa1249/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -79,6 +84,7 @@ Vết thương của vị Tỳ-kheo là [sáu căn](/tra-cuu/sau-xuc-xu/) không
 
 <div class="kinh"><div class="kinh-head">Không băng vết thương - SA 1249 ¶6</div><div class="kinh-body">
 <p class="han">云何不覆瘡？謂眼見色，隨取形相，不守眼根，世間貪憂，惡不善法，心隨生漏，不能防護；耳、鼻、舌、身、意根亦復如是。是名不覆其瘡。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà bất phú sang? Vị nhãn kiến sắc, tùy thủ hình tương, bất thủ nhãn căn, thế gian tham ưu, ác bất thiện pháp, tâm tùy sinh lậu, bất năng phòng hộ; nhĩ, tỵ, thiệt, thân, ý căn diệc phục như thị. Thị danh bất phú kỳ sang.</p>
 <p class="viet">Thế nào là không băng vết thương? Mắt thấy sắc, theo đó nắm giữ hình tướng. Do không thủ hộ mắt, khiến cho tham ưu thế gian, pháp ác bất thiện chảy lọt vào tâm mà không thể phòng hộ. Tai mũi, lưỡi, thân, ý lại cũng như vậy. Đó gọi là không băng vết thương.</p>
 <span class="kinh-cite">SA 1249 - T99 0343a01–a04 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1249/vi/tue_sy-thang" target="_blank" rel="noopener">sa1249/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -89,6 +95,7 @@ Người chăn phải đốt khói đuổi muỗi cho bò; "un khói" của vị
 
 <div class="kinh"><div class="kinh-head">Không un khói - SA 1249 ¶7</div><div class="kinh-body">
 <p class="han">云何不起烟？如所聞，如所受法，不能為人分別顯示，是名不起烟。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà bất khởi yên? Như sở văn, như sở thọ pháp, bất năng vi nhân phân biệt hiển thị, thị danh bất khởi yên.</p>
 <p class="viet">Thế nào là không un khói? Như những pháp đã nghe, như những pháp đã thọ, không thể vì người phân biệt, chỉ rõ. Đó gọi là không un khói.</p>
 <span class="kinh-cite">SA 1249 - T99 0343a05–a06 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1249/vi/tue_sy-thang" target="_blank" rel="noopener">sa1249/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -99,6 +106,7 @@ Người chăn phải đốt khói đuổi muỗi cho bò; "un khói" của vị
 
 <div class="kinh"><div class="kinh-head">Không biết chánh đạo - SA 1249 ¶8</div><div class="kinh-body">
 <p class="han">云何不知正道？八正道及聖法、律是名為道，彼不如實知，是名不知道。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà bất tri chính đạo? Bát chính đạo cập thánh pháp, luật thị danh vi đạo, bỉ bất như thật tri, thị danh bất tri đạo.</p>
 <p class="viet">Thế nào là không biết chánh đạo? Tám Chánh đạo và Thánh pháp luật, đó gọi là đạo. Kia không biết như thật; đó gọi là không biết chánh đạo.</p>
 <span class="kinh-cite">SA 1249 - T99 0343a06–a08 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1249/vi/tue_sy-thang" target="_blank" rel="noopener">sa1249/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -109,6 +117,7 @@ Người chăn phải đốt khói đuổi muỗi cho bò; "un khói" của vị
 
 <div class="kinh"><div class="kinh-head">Không biết chỗ nghỉ - SA 1249 ¶9</div><div class="kinh-body">
 <p class="han">云何不知止處？謂於如來所知法，不得歡喜、悅樂、勝妙、出離、饒益，是名不知止處。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà bất tri chỉ xứ? Vị ư Như Lai sở tri pháp, bất đắc hoan hỷ, duyệt lạc, thắng diệu, xuất ly, nhiêu ích, thị danh bất tri chỉ xứ.</p>
 <p class="viet">Thế nào là không biết chỗ nghỉ? Đối với những pháp mà Như Lai sở tri, không đạt được sự hoan hỷ, sự hân hoan, sự thắng diệu, sự ích lợi xuất ly. Đó là không biết chỗ dừng nghỉ.</p>
 <span class="kinh-cite">SA 1249 - T99 0343a08–a10 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1249/vi/tue_sy-thang" target="_blank" rel="noopener">sa1249/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -119,6 +128,7 @@ Người chăn phải đốt khói đuổi muỗi cho bò; "un khói" của vị
 
 <div class="kinh"><div class="kinh-head">Không biết chỗ vượt qua - SA 1249 ¶10</div><div class="kinh-body">
 <p class="han">云何不知度處？謂彼不知修多羅、毘尼、阿毘曇，不隨時往到其所，諮問請受：『云何為善？云何不善？云何有罪？云何無罪？作何等法為勝非惡？』於隱密法不能開發，於顯露法不能廣問，於甚深句義自所知者，不能廣宣顯示，是名不知度處。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà bất tri độ xứ? Vị bỉ bất tri Tu-đa-la, Tỳ-ni, a tỳ đàm, bất tùy thời vãng đáo kỳ sở, ti vấn thỉnh thọ: ‘Vân hà vi thiện? Vân hà bất thiện? Vân hà hữu tội? Vân hà vô tội? Tác hà đẳng pháp vi thắng phi ác?’ Ư ổn mật pháp bất năng khai phát, ư hiển lộ pháp bất năng quảng vấn, ư thậm thâm cú nghĩa tự sở tri giả, bất năng quảng tuyên hiển thị, thị danh bất tri độ xứ.</p>
 <p class="viet">Thế nào là không biết chỗ vượt qua? Không biết Tu-đa-la, Tỳ-ni, A-tì-đàm, không biết tùy thời đến thưa hỏi thỉnh thọ, rằng, ‘Thế nào là thiện, thế nào là bất thiện, thế nào là có tội, thế nào là không có tội; tạo những pháp nào là pháp thù thắng không phải ác?’ Đối với pháp ẩn mật thì không thể khai phát, đối với pháp hiển lộ thì không thể hỏi rộng, đối với cú nghĩa sâu xa đã tự biết mà không thể diễn rộng chỉ rõ. Đó gọi là không biết chỗ vượt qua.</p>
 <span class="kinh-cite">SA 1249 - T99 0343a10–a15 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1249/vi/tue_sy-thang" target="_blank" rel="noopener">sa1249/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -129,6 +139,7 @@ Người chăn phải đốt khói đuổi muỗi cho bò; "un khói" của vị
 
 <div class="kinh"><div class="kinh-head">Không biết chỗ chăn thả bò - SA 1249 ¶11</div><div class="kinh-body">
 <p class="han">云何不知放牧處？謂四念處及賢聖法、律是名放牧處，於此不如實知，是名不知放牧處。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà bất tri phóng mục xứ? Vị tứ niệm xứ cập hiền thánh pháp, luật thị danh phóng mục xứ, ư thử bất như thật tri, thị danh bất tri phóng mục xứ.</p>
 <p class="viet">Thế nào là không biết chỗ chăn thả bò? Bốn Niệm xứ và pháp luật Thánh hiền, gọi là chỗ chăn thả bò. Ở đó mà không biết như thật, thì đó gọi là không biết chăn thả bò.</p>
 <span class="kinh-cite">SA 1249 - T99 0343a16–a18 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1249/vi/tue_sy-thang" target="_blank" rel="noopener">sa1249/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -139,6 +150,7 @@ Người chăn tham lam vắt cạn sữa, không chừa cho bê con; "vắt h�
 
 <div class="kinh"><div class="kinh-head">Vắt hết sữa - SA 1249 ¶12</div><div class="kinh-body">
 <p class="han">云何為盡［（殼-一）／牛］其乳？彼剎利、婆羅門長者自在施與衣被、飲食、床臥、醫藥、資生眾具，彼比丘受者不知限量，是名盡［（殼-一）／牛］其乳。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà vi tận □ kỳ nhũ? Bỉ Sát-lợi, Bà-la-môn trưởng giả tự tại thí dữ y bị, ẩm thực, sàng ngọa, y dược, tư sinh chúng cụ, bỉ Tỳ-kheo thọ giả bất tri hạn lượng, thị danh tận □ kỳ nhũ.</p>
 <p class="viet">Thế nào là vắt hết sữa? Hàng Sát-đế-lợi, Bà-la-môn hay gia chủ kia, tự tại bố thí y phục, đồ ăn thức uống, giường nằm, thuốc men và những vật dụng trong đời sống; Tỳ-kheo thọ dụng không biết hạn lượng, đó gọi là vắt hết sữa.</p>
 <span class="kinh-cite">SA 1249 - T99 0343a18–a20 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1249/vi/tue_sy-thang" target="_blank" rel="noopener">sa1249/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -149,6 +161,7 @@ Người chăn tham lam vắt cạn sữa, không chừa cho bê con; "vắt h�
 
 <div class="kinh"><div class="kinh-head">Không tôn kính Thượng tọa đa văn - SA 1249 ¶13</div><div class="kinh-body">
 <p class="han">云何為上座大德多聞耆舊，乃至不向諸勝智梵行者所稱其功德，令其宗重承事供養，令得悅樂？謂比丘不稱彼上座，乃至令諸智慧梵行者往詣其所，以隨順身、口、意業承望奉事，是名不於上座多聞耆舊，乃至令智慧梵行往詣其所，承望奉事，令得悅樂。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà vi thượng tọa đại đức đa văn kỳ cựu, nãi chí bất hướng chư thắng trí phạm hạnh giả sở xưng kỳ công đức, lệnh kỳ tông trọng thừa sự cúng dường, lệnh đắc duyệt lạc? Vị Tỳ-kheo bất xưng bỉ thượng tọa, nãi chí lệnh chư trí tuệ phạm hạnh giả vãng nghệ kỳ sở, dĩ tùy thuận thân, khẩu, ý nghiệp thừa vọng phụng sự, thị danh bất ư thượng tọa đa văn kỳ cựu, nãi chí lệnh trí tuệ phạm hạnh vãng nghệ kỳ sở, thừa vọng phụng sự, lệnh đắc duyệt lạc.</p>
 <p class="viet">Thế nào là đối với các Thượng tọa, Đại đức đa văn kỳ cựu, … cho đến không hướng đến chỗ các vị thắng trí, phạm hạnh, xưng dương công đức kia, khiến cho họ tôn trọng thừa sự, cung dưỡng để được an vui? Là Tỳ-kheo không tán dương Thượng tọa kia, … cho đến khiến các bậc trí tuệ phạm hạnh đi đến chỗ đó, đem thân khẩu ý nghiệp tùy thuận thừa sự. Đó gọi là không hướng đến những bậc Thượng tọa đa văn kỳ túc,… cho đến, khiến tất cả tôn kính, phụng sự, cung dưỡng.</p>
 <span class="kinh-cite">SA 1249 - T99 0343a20–a27 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1249/vi/tue_sy-thang" target="_blank" rel="noopener">sa1249/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -175,6 +188,7 @@ Hết "vế thiếu", Đức Phật nói lại trọn **vế đủ**: người c
 
 <div class="kinh"><div class="kinh-head">Vế đủ - SA 1249 ¶14</div><div class="kinh-body">
 <p class="han">彼牧牛者成就十一法，堪能令彼群牛增長，擁護群牛，令其悅樂。何等為十一？謂知色、知相，如上清淨分說，乃至能領群者，隨時料理，令得安樂，是名牧牛者十一事成就，能令群牛增長擁護，令得安樂。如是，比丘成就十一法者，能自安樂，亦能安他。何等十一？謂知色、知相乃至十一……」如清淨分廣說，「是名比丘十一事成就，自安安他。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ mục ngưu giả thành tựu thập nhất pháp, kham năng lệnh bỉ quần ngưu tăng trưởng, ủng hộ quần ngưu, lệnh kỳ duyệt lạc. Hà đẳng vi thập nhất? Vị tri sắc, tri tương, như thượng thanh tịnh phân thuyết, nãi chí năng lĩnh quần giả, tùy thời liệu lý, lệnh đắc an lạc, thị danh mục ngưu giả thập nhất sự thành tựu, năng lệnh quần ngưu tăng trưởng ủng hộ, lệnh đắc an lạc. Như thị, Tỳ-kheo thành tựu thập nhất pháp giả, năng tự an lạc, diệc năng an tha. Hà đẳng thập nhất? Vị tri sắc, tri tương nãi chí thập nhất……” như thanh tịnh phân quảng thuyết, “Thị danh Tỳ-kheo thập nhất sự thành tựu, tự an an tha.”</p>
 <p class="viet">Người chăn bò kia nếu có đủ mười một pháp thì có thể làm cho đàn bò kia tăng trưởng, bảo vệ bầy bò, làm cho vui vẻ. Những gì là mười một? Biết sắc, biết tướng, nói rõ ràng phân biệt như trên, … cho đến có thể lãnh đàn, tùy thời liệu lý, khiến được an ổn. Đó gọi là người chăn bò có đủ mười một pháp, sẽ khiến cho bầy bò tăng trưởng, bảo vệ khiến chúng được an ổn. Cũng vậy, Tỳ-kheo có đầy đủ mười một pháp, tự mình sẽ được an lạc, cũng có thể làm cho người khác được an lạc. Những gì là mười một? Biết sắc, biết tướng, … cho đến nói đầy đủ phân biệt rõ ràng. Đó gọi là Tỳ-kheo có đủ mười một điều, tự mình an và làm cho người an.</p>
 <span class="kinh-cite">SA 1249 - T99 0343a27–0343b05 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1249/vi/tue_sy-thang" target="_blank" rel="noopener">sa1249/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -185,6 +199,7 @@ Phật giảng xong, chư Tỳ-kheo nghe lời dạy, hoan hỷ phụng hành.
 
 <div class="kinh"><div class="kinh-head">Kết kinh - SA 1249 ¶15</div><div class="kinh-body">
 <p class="han">佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
 <span class="kinh-cite">SA 1249 - T99 0343b05–b06 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1249/vi/tue_sy-thang" target="_blank" rel="noopener">sa1249/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -203,7 +218,7 @@ Phật giảng xong, chư Tỳ-kheo nghe lời dạy, hoan hỷ phụng hành.
 
 ## Đối chiếu các tạng
 
-SA1249 và [MN33](/blog/mn33-dai-kinh-nguoi-chan-bo-mahagopalaka/) là một cặp **song tạng tương đương**: cùng một ẩn dụ "người chăn bò – mười một pháp", cùng cấu trúc hai vế (thiếu thì suy, đủ thì hưng), cùng kết thúc bằng việc đủ mười một pháp thì tự an và an người. Theo danh mục của SuttaCentral (tra ngày 11/11/2026), cùng nhóm này còn có bản Pāḷi **AN 11.17** (*Gopālasutta*, Tăng Chi Bộ — nhóm Mười Một Pháp), Tăng Nhất A-hàm **EA 49.1**, kinh <span class="han">佛說放牛經</span> (T123) và một đoạn trong <span class="han">大智度論</span> (Đại Trí Độ Luận, T1509); những bản này **chưa đối chiếu** chi tiết ở đây.
+SA1249 và [MN33](/blog/mn33-dai-kinh-nguoi-chan-bo-mahagopalaka/) là một cặp **song tạng tương đương**: cùng một ẩn dụ "người chăn bò – mười một pháp", cùng cấu trúc hai vế (thiếu thì suy, đủ thì hưng), cùng kết thúc bằng việc đủ mười một pháp thì tự an và an người. Theo danh mục của SuttaCentral (tra ngày 11/11/2026), cùng nhóm này còn có bản Pāḷi **AN 11.17** (*Gopālasutta*, Tăng Chi Bộ — nhóm Mười Một Pháp), Tăng Nhất A-hàm **EA 49.1**, kinh <span class="han">佛說放牛經</span> <span class="hanviet-inline">(phật thuyết phóng ngưu kinh)</span> (T123) và một đoạn trong <span class="han">大智度論</span> (Đại Trí Độ Luận, T1509); những bản này **chưa đối chiếu** chi tiết ở đây.
 
 Khác biệt đáng kể giữa hai bản song tạng:
 
@@ -231,7 +246,7 @@ Khác biệt đáng kể giữa hai bản song tạng:
 
 ## Nguồn tham khảo
 
-- Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> SA 1249): [SA 1249 — SuttaCentral](https://suttacentral.net/sa1249/lzh/taisho)
+- Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span> SA 1249): [SA 1249 — SuttaCentral](https://suttacentral.net/sa1249/lzh/taisho)
 - Bản Việt — Thích Đức Thắng dịch, Tuệ Sỹ hiệu đính: [SA 1249 — SuttaCentral](https://suttacentral.net/sa1249/vi/tue_sy)
 - Bài song tạng Pāḷi tương đương: [MN33 - Đại Kinh Người Chăn Bò (Mahāgopālaka Sutta)](/blog/mn33-dai-kinh-nguoi-chan-bo-mahagopalaka/)
 - Bản Pāḷi gần tương đương trong Tăng Chi Bộ — AN 11.17 Gopālasutta: [suttacentral.net/an11.17](https://suttacentral.net/an11.17)

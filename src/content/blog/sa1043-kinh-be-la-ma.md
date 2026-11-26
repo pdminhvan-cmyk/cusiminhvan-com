@@ -18,10 +18,11 @@ draft: false
 
 ## Bối cảnh
 
-Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443); bản Việt của Thích Đức Thắng, [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính và chú thích. Đây là bài thứ hai trong hai kinh cùng mang tên làng Bề-la-ma của Tạp A-hàm (nên bản Việt ghi "Kinh Bề-la-ma (2)"); bài thứ nhất — SA1042 — chứa trọn nội dung mà bài này dẫn chiếu. Bối cảnh không phải ở tịnh xá quen thuộc mà trên **đường du hành**: [Đức Phật](/tra-cuu/duc-phat/) đang đi trong nhân gian ở nước Câu-tát-la (Kosala), dừng nghỉ trong rừng cây Thân-thứ phía bắc làng Bề-la-ma.
+Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443); bản Việt của Thích Đức Thắng, [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính và chú thích. Đây là bài thứ hai trong hai kinh cùng mang tên làng Bề-la-ma của Tạp A-hàm (nên bản Việt ghi "Kinh Bề-la-ma (2)"); bài thứ nhất — SA1042 — chứa trọn nội dung mà bài này dẫn chiếu. Bối cảnh không phải ở tịnh xá quen thuộc mà trên **đường du hành**: [Đức Phật](/tra-cuu/duc-phat/) đang đi trong nhân gian ở nước Câu-tát-la (Kosala), dừng nghỉ trong rừng cây Thân-thứ phía bắc làng Bề-la-ma.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - SA 1043 ¶1</div><div class="kinh-body">
 <p class="han">遊行，住鞞羅磨聚落北身恕林中。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Du hành, trụ bệ la-ma tụ lạc bắc Thân-thứ lâm trung.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại Câu-tát-la du hành trong nhân gian, đang nghỉ trong rừng cây Thân-thứ phía Bắc làng Bề-la-ma.</p>
 <span class="kinh-cite">SA 1043 - T99 0273a29 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1043/vi/tue_sy-thang" target="_blank" rel="noopener">sa1043/vi/tue_sy-thang</a>)</span>
@@ -31,6 +32,7 @@ Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿
 
 <div class="kinh"><div class="kinh-head">Đoàn Bà-la-môn đến hầu - SA 1043 ¶1</div><div class="kinh-body">
 <p class="han">時，鞞羅磨聚落中，婆羅門長者聞世尊住鞞羅磨聚落身恕林中，聞已，乘白馬車，多將翼從，持金斗、傘蓋、金澡瓶，出鞞羅磨聚落，詣身恕林。至道口，下車步進，入於園門，至世尊前，面相問訊慰勞已，退坐一面，白佛言：</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bệ la-ma tụ lạc trung, Bà-la-môn trưởng giả văn Thế Tôn trụ bệ la-ma tụ lạc Thân-thứ lâm trung, văn dĩ, thừa bạch mã xa, đa tương dực tùng, trì kim đẩu, tản cái, kim táo bình, xuất bệ la-ma tụ lạc, nghệ Thân-thứ lâm. Chí đạo khẩu, hạ xa bộ tiến, nhập ư viên môn, chí Thế Tôn tiền, diện tương vấn tấn úy lao dĩ, thoái tọa nhất diện, bạch Phật ngôn:</p>
 <p class="viet">Bấy giờ, các gia chủ Bà-la-môn trong làng Bề-la-ma nghe Thế Tôn đang nghỉ trong rừng cây Thân-thứ làng Bề-la-ma. Nghe vậy, họ đi xe ngựa trắng, có nhiều tùy tùng theo hai bên, cầm dù lọng cán vàng, bình tắm vàng, ra khỏi làng Bề-la-ma, đến rừng cây Thân-thứ. Đến đầu đường, họ xuống xe đi bộ, tiến vào cửa vườn, đến trước Thế Tôn, thăm hỏi an úy nhau xong, ngồi lui qua một bên, bạch Phật:</p>
 <span class="kinh-cite">SA 1043 - T99 0273a29–0273b05 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1043/vi/tue_sy-thang" target="_blank" rel="noopener">sa1043/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -41,6 +43,7 @@ Ngồi xuống xong, các Bà-la-môn hỏi thẳng vào điều người tại 
 
 <div class="kinh"><div class="kinh-head">Câu hỏi và lời dẫn chiếu - SA 1043 ¶2</div><div class="kinh-body">
 <p class="han">瞿曇！何因、何緣有人命終生地獄中，乃至生天？……」如上修多羅廣說。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cù-đàm! Hà nhân, hà duyên hữu nhân mạng chung sinh địa ngục trung, nãi chí sinh thiên?……” Như thượng tu-đa-la quảng thuyết.</p>
 <p class="viet">Thưa Cù-đàm, vì nhân gì, duyên gì có người khi mạng chung sanh vào địa ngục, … cho đến sanh lên trời?” Nói đầy đủ như kinh trên.</p>
 <span class="kinh-cite">SA 1043 - T99 0273b05–b07 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1043/vi/tue_sy-thang" target="_blank" rel="noopener">sa1043/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -79,11 +82,12 @@ Vì thân kinh đã lược, bài chỉ còn một dòng kết: nghe xong, đoà
 
 <div class="kinh"><div class="kinh-head">Kết kinh - SA 1043 ¶3</div><div class="kinh-body">
 <p class="han">時，鞞羅磨婆羅門聞佛所說，歡喜隨喜，從坐起而去。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, bệ la-ma Bà-la-môn văn Phật sở thuyết, hoan hỷ tùy hỷ, tùng tọa khởi nhi khứ.</p>
 <p class="viet">Sau khi các Bà-la-môn Tỳ-la-ma nghe những gì Phật dạy, hoan hỷ, tùy hỷ, từ chỗ ngồi đứng dậy, ra về.</p>
 <span class="kinh-cite">SA 1043 - T99 0273b07–b08 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1043/vi/tue_sy-thang" target="_blank" rel="noopener">sa1043/vi/tue_sy-thang</a>)</span>
 </div></div>
 
-(Lưu ý bản dịch: ở câu kết, bản Việt gọi nhóm người là "Bà-la-môn **Tỳ**-la-ma", trong khi mở đầu ghi "**Bề**-la-ma"; nguyên văn Hán ở cả hai chỗ đều là một chữ — <span class="han">鞞羅磨</span> — nên đây chỉ là cách phiên âm không đồng nhất trong bản dịch Việt, không phải hai địa danh khác nhau.)
+(Lưu ý bản dịch: ở câu kết, bản Việt gọi nhóm người là "Bà-la-môn **Tỳ**-la-ma", trong khi mở đầu ghi "**Bề**-la-ma"; nguyên văn Hán ở cả hai chỗ đều là một chữ — <span class="han">鞞羅磨</span> <span class="hanviet-inline">(bệ la-ma)</span> — nên đây chỉ là cách phiên âm không đồng nhất trong bản dịch Việt, không phải hai địa danh khác nhau.)
 
 ## Giải thích
 
@@ -124,7 +128,7 @@ Theo danh mục tương đương của SuttaCentral (tra ngày 11/11/2026), bài
 
 ## Nguồn tham khảo
 
-- Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> SA 1043): [SA 1043 — SuttaCentral](https://suttacentral.net/sa1043/lzh/taisho)
+- Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span> SA 1043): [SA 1043 — SuttaCentral](https://suttacentral.net/sa1043/lzh/taisho)
 - Bản Việt — Thích Đức Thắng dịch, Tuệ Sỹ hiệu đính & chú thích: [SA 1043 — SuttaCentral](https://suttacentral.net/sa1043/vi/tue_sy-thang)
 - Bài đầy đủ mà kinh này dẫn chiếu — Kinh Bề-la-ma (1): [SA 1042 — SuttaCentral](https://suttacentral.net/sa1042/lzh/taisho)
 - Bài song tạng Pāḷi tương đương: [MN42 - Kinh Verañjaka (Verañjaka Sutta)](/blog/mn42-kinh-veranjaka-veranjaka/) · bài sinh đôi [MN41 - Kinh Sāleyyaka](/blog/mn41-kinh-saleyyaka-saleyyaka/)

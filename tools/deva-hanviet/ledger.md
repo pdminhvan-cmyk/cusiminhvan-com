@@ -1,27 +1,23 @@
-NEXT: batch-11: làm 12 bài (mn151-kinh-khat-thuc-thanh-tinh-pindapataparisuddhi.md… / sa280-kinh-tan-dau-thanh.md…) rồi build→preview→prod→verify→push
+NEXT: batch-12: làm 8 bài (-… / sa969-kinh-truong-trao.md…) rồi build→preview→prod→verify→push
 # Ledger — cusiminhvan.com: Devanagari (Pāḷi) + phiên âm Hán-Việt (A-hàm)
 
 Repo: `workspace-builtwebsite/cusiminhvan-com`, branch `sample-deva-hanviet`. Chỉ deploy `--branch=preview-sample`. Chưa merge main.
 
 <!-- AUTO-START (cycle.js ghi, đừng sửa tay) -->
-## Trạng thái chạy liên tục (cập nhật 2026-11-26T07:02:43.215Z)
-- Đợt hiện tại: batch-11 — phase **merge**. Chuỗi lỗi liền: 0.
+## Trạng thái chạy liên tục (cập nhật 2026-11-26T07:12:16.328Z)
+- Đợt hiện tại: batch-12 — phase **merge**. Chuỗi lỗi liền: 0.
 - State đầy đủ (resume): `state.json`. Resume: `node scripts/cycle.js` (tự tiếp tục đúng phase; bài status done không làm lại).
 
 | Bài | Trạng thái | Commit | Lúc | Ghi chú |
 |---|---|---|---|---|
-| mn151-kinh-khat-thuc-thanh-tinh-pindapataparisuddhi.md | done | f99d373 | 2026-11-26T06:58:37.116Z | khối 12, bỏ 0, inline 25 |
-| mn152-kinh-can-tu-tap-indriyabhavana.md | done | 90d7f83 | 2026-11-26T06:58:37.982Z | khối 12, bỏ 3, inline 20 |
-| sa280-kinh-tan-dau-thanh.md | done | e5569c2 | 2026-11-26T06:58:39.331Z | khối 8, inline 4, tạm 3, □ 0 |
-| sa282-kinh-chu-can-tu.md | done | 658ff47 | 2026-11-26T06:58:40.723Z | khối 14, inline 16, tạm 3, □ 1 |
-| sa304-kinh-luc-luc.md | done | c011b61 | 2026-11-26T06:58:42.014Z | khối 7, inline 10, tạm 2, □ 0 |
-| sa305-kinh-luc-nhap-xu.md | done | 1dec143 | 2026-11-26T06:58:43.252Z | khối 7, inline 11, tạm 3, □ 0 |
-| sa311-kinh-phu-lan-na.md | done | 2c314e5 | 2026-11-26T06:58:44.692Z | khối 12, inline 5, tạm 4, □ 0 |
-| sa344-kinh-cau-hi-la.md | done | 2273d3a | 2026-11-26T06:58:46.236Z | khối 13, inline 3, tạm 2, □ 0 |
-| sa548-kinh-ma-thau-la.md | done | 4e837d4 | 2026-11-26T06:58:47.645Z | khối 14, inline 8, tạm 2, □ 0 |
-| sa803-kinh-an-na-ban-na-niem.md | done | 6112dab | 2026-11-26T06:58:49.306Z | khối 8, inline 8, tạm 2, □ 0 |
-| sa962-kinh-kien.md | done | 93e5a8e | 2026-11-26T06:58:50.758Z | khối 14, inline 5, tạm 4, □ 0 |
-| sa964-kinh-xuat-gia.md | done | f189d9e | 2026-11-26T06:58:52.525Z | khối 18, inline 4, tạm 3, □ 0 |
+| sa969-kinh-truong-trao.md | done | 0434a37 | 2026-11-26T07:08:25.032Z | khối 15, inline 2, tạm 0, □ 0 |
+| sa1042-kinh-be-la-ma.md | done | 11d88ac | 2026-11-26T07:08:26.414Z | khối 13, inline 13, tạm 2, □ 1 |
+| sa1043-kinh-be-la-ma.md | done | 736bddd | 2026-11-26T07:08:27.654Z | khối 4, inline 3, tạm 0, □ 0 |
+| sa1077-kinh-giac.md | done | 5cbd435 | 2026-11-26T07:08:28.949Z | khối 9, inline 12, tạm 7, □ 2 |
+| sa1079-kinh-bat-chan.md | done | 1b93072 | 2026-11-26T07:08:30.217Z | khối 12, inline 11, tạm 5, □ 1 |
+| sa1248-kinh-chan-bo.md | done | 74650f7 | 2026-11-26T07:08:31.455Z | khối 9, inline 3, tạm 4, □ 2 |
+| sa1249-kinh-chan-bo.md | done | a451d90 | 2026-11-26T07:08:32.812Z | khối 15, inline 3, tạm 4, □ 1 |
+| sa1266-kinh-xien-da.md | done | 1f873c6 | 2026-11-26T07:08:34.371Z | khối 13, inline 23, tạm 3, □ 0 |
 
 ### Các đợt (chạy liên tục)
 - batch-4: done — OK 23 bài, fix 2 bài (tag pre-batch-4)
@@ -31,13 +27,14 @@ Repo: `workspace-builtwebsite/cusiminhvan-com`, branch `sample-deva-hanviet`. Ch
 - batch-8: done — OK 25 bài, fix 0 bài (tag pre-batch-8)
 - batch-9: done — OK 25 bài, fix 0 bài (tag pre-batch-9)
 - batch-10: done — OK 25 bài, fix 0 bài (tag pre-batch-10)
-- batch-11: merge
+- batch-11: done — OK 12 bài, fix 0 bài (tag pre-batch-11)
+- batch-12: merge
 
 ### Bỏ qua vĩnh viễn
 - mn0-gioi-thieu-tong-quan-kinh-trung-bo-majjhima-nikaya.md: batch-4: không thêm gì
 - ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh.md: batch-4: countErr 1
 
-### OPEN ITEMS — chữ □ / âm tạm đang trên production (2026-11-26T06:57:47.685Z)
+### OPEN ITEMS — chữ □ / âm tạm đang trên production (2026-11-26T07:07:36.369Z)
 - ma100-kinh-kho-am-kho-am-kinh.md: □ 鉾×1 | tạm: 陰=ấm (phân vân), 姉=chị (chỉ có Unihan/corpus), 妹=muội (chỉ có Unihan/corpus), 矟=sáo (đa âm ngoài bảng), 格=cách (đa âm ngoài bảng), 吹=xuy (đa âm ngoài bảng), 角=giác (đa âm ngoài bảng), 融=dung (đa âm ngoài bảng), 刺=thích (phân vân), 澆=kiêu (phân vân), 覆=phú (phân vân)
 - ma101-kinh-tang-thuong-tam-tang-thuong-tam-kinh.md: □ 膖×1 | tạm: 拼=bính (phân vân), 臭=xú (đa âm ngoài bảng)
 - ma102-kinh-niem-niem-kinh.md:  | tạm: 填=điền (đa âm ngoài bảng)
@@ -122,8 +119,18 @@ Repo: `workspace-builtwebsite/cusiminhvan-com`, branch `sample-deva-hanviet`. Ch
 - sa110-kinh-tat-gia.md: □ ［composite］×1 | tạm: 每=mỗi (đa âm ngoài bảng), 折=chiết (đa âm ngoài bảng), 陰=ấm (phân vân), 刺=thích (phân vân), 茇=bạt (đa âm ngoài bảng), 沽=cô (đa âm ngoài bảng), 滓=chỉ (phân vân), 織=chức (đa âm ngoài bảng), 臭=xú (đa âm ngoài bảng), 擯=bấn (đa âm ngoài bảng), 剽=phiếu (đa âm ngoài bảng), 巨=cự (đa âm ngoài bảng), 近=cận (đa âm ngoài bảng), 免=miễn (đa âm ngoài bảng), 西=tây (đa âm ngoài bảng)
 - sa236-kinh-thanh-tinh-khat-thuc-tru.md:  | tạm: 朝=triều (đa âm ngoài bảng), 頗=phả (phân vân)
 - sa276-kinh-nan-da-thuyet-phap.md:  | tạm: 純=thuần (đa âm ngoài bảng), 妹=muội (chỉ có Unihan/corpus), 膏=cao (đa âm ngoài bảng), 易=dịch (phân vân), 覆=phú (phân vân), 陰=ấm (phân vân)
+- sa280-kinh-tan-dau-thanh.md:  | tạm: 貌=mạo (đa âm ngoài bảng), 近=cận (đa âm ngoài bảng), 溺=nịch (đa âm ngoài bảng)
+- sa282-kinh-chu-can-tu.md: □ 隣×2 | tạm: 關=quan (đa âm ngoài bảng), 渧=đế (phân vân)
+- sa304-kinh-luc-luc.md:  | tạm: 搜=sưu (đa âm ngoài bảng), 純=thuần (đa âm ngoài bảng)
+- sa305-kinh-luc-nhap-xu.md:  | tạm: 純=thuần (đa âm ngoài bảng), 陰=ấm (phân vân), 搜=sưu (đa âm ngoài bảng)
+- sa311-kinh-phu-lan-na.md:  | tạm: 近=cận (đa âm ngoài bảng), 西=tây (đa âm ngoài bảng), 朝=triều (đa âm ngoài bảng), 建=kiến (đa âm ngoài bảng)
+- sa344-kinh-cau-hi-la.md:  | tạm: 慶=khánh (đa âm ngoài bảng), 陰=ấm (phân vân)
+- sa548-kinh-ma-thau-la.md:  | tạm: 西=tây (đa âm ngoài bảng), 綺=khỉ (đa âm ngoài bảng)
 - sa58-kinh-am-can.md:  | tạm: 陰=ấm (phân vân), 關=quan (đa âm ngoài bảng), 近=cận (đa âm ngoài bảng), 易=dịch (phân vân)
-- Tổng: □ 82 chỗ, âm tạm 356 chữ-bài.
+- sa803-kinh-an-na-ban-na-niem.md:  | tạm: 純=thuần (đa âm ngoài bảng), 朝=triều (đa âm ngoài bảng)
+- sa962-kinh-kien.md:  | tạm: 蹉=tha (đa âm ngoài bảng), 西=tây (đa âm ngoài bảng), 近=cận (đa âm ngoài bảng), 條=điều (đa âm ngoài bảng)
+- sa964-kinh-xuat-gia.md:  | tạm: 蹉=tha (đa âm ngoài bảng), 綺=khỉ (đa âm ngoài bảng), 頗=phả (phân vân)
+- Tổng: □ 84 chỗ, âm tạm 383 chữ-bài.
 <!-- AUTO-END -->
 
 ## Quy chuẩn (Vũ đã duyệt)
@@ -970,3 +977,28 @@ Repo: `workspace-builtwebsite/cusiminhvan-com`, branch `sample-deva-hanviet`. Ch
 
 ### Chữ đa âm dùng âm mặc định (ngoài quy tắc từ ghép) — số lần
 見×86 若×77 說×66 行×57 那×54 應×50 當×42 處×41 識×37 樂×34 種×34 為×31 著×24 復×23 觀×16 間×15 惡×13 分×10 重×9 差×8 相×8 度×7 便×5 從×5 少×4 調×3 好×3 更×3 解×3 和×3 長×2 會×1 量×1 齊×1 宿×1
+
+## Đợt 12 (batch-12, chạy liên tục)
+
+| Bài | Khối thêm | Khối bỏ qua | Inline thêm | Strip=main |
+|---|---|---|---|---|
+| sa969-kinh-truong-trao.md | 15 | 0 | 2 | ✔ |
+| sa1042-kinh-be-la-ma.md | 13 | 0 | 13 | ✔ |
+| sa1043-kinh-be-la-ma.md | 4 | 0 | 3 | ✔ |
+| sa1077-kinh-giac.md | 9 | 0 | 12 | ✔ |
+| sa1079-kinh-bat-chan.md | 12 | 0 | 11 | ✔ |
+| sa1248-kinh-chan-bo.md | 9 | 0 | 3 | ✔ |
+| sa1249-kinh-chan-bo.md | 15 | 0 | 3 | ✔ |
+| sa1266-kinh-xien-da.md | 13 | 0 | 23 | ✔ |
+
+### Đoạn Pāḷi bỏ qua (0)
+- (không)
+
+### Chữ Hán phân vân (đã phiên tạm)
+覆=phú
+
+### Chữ không có trong từ điển (đánh dấu □ trong phiên âm)
+嶮 ×5, 駃 ×2, 勌 ×1, 愱 ×2, 澓 ×4, ［composite］ ×4
+
+### Chữ đa âm dùng âm mặc định (ngoài quy tắc từ ghép) — số lần
+見×65 行×45 說×44 為×40 若×33 相×28 觀×27 度×26 樂×23 處×23 惡×17 復×15 識×15 那×14 種×13 當×13 長×10 著×8 從×8 間×7 少×6 難×6 分×5 覆×5 好×5 調×3 解×3 便×3 稱×3 齊×2 量×2 宿×2 應×2 更×1 乘×1 將×1 施×1 重×1
