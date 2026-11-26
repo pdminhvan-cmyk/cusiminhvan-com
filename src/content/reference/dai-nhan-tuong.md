@@ -4,6 +4,8 @@ type: "thuat-ngu"
 aliases: ["Đại nhân tướng", "32 tướng tốt", "dvattiṁsa mahāpurisalakkhaṇa"]
 summary: "Ba mươi hai tướng của bậc Đại nhân theo tướng pháp Bà-la-môn; ai đủ thì làm Chuyển luân Thánh vương hoặc thành Phật."
 posts:
+  - slug: "a-di-da-02-chap-tri-danh-hieu-t366"
+    title: "Kinh A-di-đà (T366) - Bài 2: Chấp trì danh hiệu và pháp khó tin"
   - slug: "kim-cang-bat-nha-01-phap-hoi-t235"
     title: "Kinh Kim Cang Bát-nhã (T235) - Bài 1: Pháp hội và câu hỏi an trụ tâm"
   - slug: "mn92-kinh-sela-sela"

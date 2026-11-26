@@ -4,6 +4,18 @@ type: thuat-ngu
 aliases: ["Bodhisatta", "Bồ tát", "bậc giác hữu tình"]
 summary: "Pāḷi bodhisatta — chỉ bậc đang hướng đến giác ngộ; trong kinh Nikāya thường chỉ Đức Phật trong giai đoạn TRƯỚC khi thành đạo."
 posts:
+  - slug: "a-di-da-01-cuc-lac-t366"
+    title: "Kinh A-di-đà (T366) - Bài 1: Cõi Cực Lạc và danh hiệu A-di-đà"
+  - slug: "a-di-da-02-chap-tri-danh-hieu-t366"
+    title: "Kinh A-di-đà (T366) - Bài 2: Chấp trì danh hiệu và pháp khó tin"
+  - slug: "kim-cang-bat-nha-05-nhu-mong-huyen-t235"
+    title: "Kinh Kim Cang Bát-nhã (T235) - Bài 5: Như mộng, như huyễn"
+  - slug: "kim-cang-bat-nha-04-cuu-canh-vo-nga-t235"
+    title: "Kinh Kim Cang Bát-nhã (T235) - Bài 4: Không có pháp gọi là Bồ-tát"
+  - slug: "kim-cang-bat-nha-03-tho-tri-nhan-nhuc-t235"
+    title: "Kinh Kim Cang Bát-nhã (T235) - Bài 3: Thọ trì kinh và nhẫn nhục ba-la-mật"
+  - slug: "kim-cang-bat-nha-02-chiec-be-vo-tru-t235"
+    title: "Kinh Kim Cang Bát-nhã (T235) - Bài 2: Chiếc bè và tâm không chỗ trụ"
   - slug: "bat-nha-tam-kinh-t251"
     title: "Bát-nhã Ba-la-mật-đa Tâm Kinh (T251, Huyền Trang dịch)"
   - slug: "kim-cang-bat-nha-01-phap-hoi-t235"
