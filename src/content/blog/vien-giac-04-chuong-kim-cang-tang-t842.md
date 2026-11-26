@@ -106,6 +106,7 @@ Hình ảnh hài hước mà sâu: lấy lửa đom đóm đốt núi Tu-di. Suy
 ## Đọc tiếp
 
 - Chương trước: [Kinh Viên Giác - Chương Phổ Nhãn (chương 3/12)](/blog/vien-giac-03-chuong-pho-nhan-t842/)
+- Chương sau: [Kinh Viên Giác - Chương Di Lặc (chương 5/12)](/blog/vien-giac-05-chuong-di-lac-t842/)
 
 ## Mục lục Kinh Viên Giác
 
@@ -113,7 +114,7 @@ Hình ảnh hài hước mà sâu: lấy lửa đom đóm đốt núi Tu-di. Suy
 2. [Chương 2. Phổ Hiền](/blog/vien-giac-02-chuong-pho-hien-t842/)
 3. [Chương 3. Phổ Nhãn](/blog/vien-giac-03-chuong-pho-nhan-t842/)
 4. **Chương 4. Kim Cang Tạng** (bài này)
-5. Chương 5. Di Lặc *(sắp đăng)*
+5. [Chương 5. Di Lặc](/blog/vien-giac-05-chuong-di-lac-t842/)
 6. Chương 6. Thanh Tịnh Tuệ *(sắp đăng)*
 7. Chương 7. Oai Đức Tự Tại *(sắp đăng)*
 8. Chương 8. Biện Âm *(sắp đăng)*

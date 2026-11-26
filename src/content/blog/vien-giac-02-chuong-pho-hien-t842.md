@@ -95,14 +95,15 @@ Bài kệ lặp lại hai hình ảnh chính: hoa đốm trong hư không và l�
 ## Đọc tiếp
 
 - Chương trước: [Kinh Viên Giác - Chương Văn Thù Sư Lợi (chương 1/12)](/blog/vien-giac-01-chuong-van-thu-su-loi-t842/)
+- Chương sau: [Kinh Viên Giác - Chương Phổ Nhãn (chương 3/12)](/blog/vien-giac-03-chuong-pho-nhan-t842/)
 
 ## Mục lục Kinh Viên Giác
 
 1. [Chương 1. Văn Thù Sư Lợi](/blog/vien-giac-01-chuong-van-thu-su-loi-t842/)
 2. **Chương 2. Phổ Hiền** (bài này)
-3. Chương 3. Phổ Nhãn *(sắp đăng)*
-4. Chương 4. Kim Cang Tạng *(sắp đăng)*
-5. Chương 5. Di Lặc *(sắp đăng)*
+3. [Chương 3. Phổ Nhãn](/blog/vien-giac-03-chuong-pho-nhan-t842/)
+4. [Chương 4. Kim Cang Tạng](/blog/vien-giac-04-chuong-kim-cang-tang-t842/)
+5. [Chương 5. Di Lặc](/blog/vien-giac-05-chuong-di-lac-t842/)
 6. Chương 6. Thanh Tịnh Tuệ *(sắp đăng)*
 7. Chương 7. Oai Đức Tự Tại *(sắp đăng)*
 8. Chương 8. Biện Âm *(sắp đăng)*
