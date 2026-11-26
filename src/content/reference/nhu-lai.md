@@ -3,6 +3,8 @@ term: "Như Lai (Tathāgata)"
 type: nhan-vat
 summary: "Danh hiệu Đức Phật tự xưng; trong MN1 là hạng thứ tư — đã liễu tri mọi pháp."
 posts:
+  - slug: "thang-man-01-tan-than-nhu-lai-tho-ky-t353"
+    title: "Kinh Thắng Man phần 1: Tán thán Như Lai và được thọ ký (T353)"
   - slug: "di-giao-loi-day-cuoi-t389"
     title: "Kinh Di Giáo (T389) - Lời dạy cuối cùng của Đức Phật"
   - slug: "pho-hien-hanh-nguyen-t293"
