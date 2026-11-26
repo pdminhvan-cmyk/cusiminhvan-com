@@ -18,11 +18,12 @@ draft: false
 
 ## Bối cảnh
 
-Kinh được thuyết ở [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), trong [tinh xá ông Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc) tại rừng Kỳ-đà (Jetavana). Mở đầu không phải một buổi giảng pháp, mà là một người cha vừa mất đứa **con một** (*ekaputtaka*): ông bỏ cả làm lụng lẫn ăn uống, cứ ra nghĩa địa (nơi hỏa táng) mà gọi con. Khi ông đến, Thế Tôn nhìn thấy "các căn" (*indriya* — vẻ mặt, thần sắc) của ông đã đổi khác, không còn an trú nơi tự tâm.
+Kinh được thuyết ở [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), trong [tinh xá ông Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc) tại rừng Kỳ-đà (Jetavana). Mở đầu không phải một buổi giảng pháp, mà là một người cha vừa mất đứa **con một** (<span class="deva" lang="pi-Deva">एकपुत्तक</span> *ekaputtaka*): ông bỏ cả làm lụng lẫn ăn uống, cứ ra nghĩa địa (nơi hỏa táng) mà gọi con. Khi ông đến, Thế Tôn nhìn thấy "các căn" (*indriya* — vẻ mặt, thần sắc) của ông đã đổi khác, không còn an trú nơi tự tâm.
 
-Tên kinh là *Piyajātika* — "sinh ra từ cái thương": **piya** nghĩa là người (vật) thân ái, đáng thương mến; bản Việt của HT. Thích Minh Châu dịch gọn là "ái". Cần phân biệt: ở đây *piya* là **đối tượng được thương** (con, vợ, chồng, cha mẹ…), chứ không trực tiếp là *taṇhā* (tham ái, khát ái) như trong lý Duyên khởi.
+Tên kinh là <span class="deva" lang="pi-Deva">पियजातिक</span> *Piyajātika* — "sinh ra từ cái thương": **piya** nghĩa là người (vật) thân ái, đáng thương mến; bản Việt của HT. Thích Minh Châu dịch gọn là "ái". Cần phân biệt: ở đây *piya* là **đối tượng được thương** (con, vợ, chồng, cha mẹ…), chứ không trực tiếp là <span class="deva" lang="pi-Deva">तण्हा</span> *taṇhā* (tham ái, khát ái) như trong lý Duyên khởi.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN87 1–3</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">एवं मे सुतं – एकं समयं भगवा सावत्थियं विहरति जेतवने अनाथपिण्डिकस्स आरामे। तेन खो पन समयेन अञ्‍ञतरस्स गहपतिस्स एकपुत्तको पियो मनापो कालङ्कतो होति। तस्स कालंकिरियाय नेव कम्मन्ता पटिभन्ति न भत्तं पटिभाति। सो आळाहनं गन्त्वा कन्दति – ‘‘कहं, एकपुत्तक, कहं, एकपुत्तका’’ति! अथ खो सो गहपति येन भगवा तेनुपसङ्कमि; उपसङ्कमित्वा भगवन्तं अभिवादेत्वा एकमन्तं निसीदि। एकमन्तं निसिन्‍नं खो तं गहपतिं भगवा एतदवोच</p>
 <p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena aññatarassa gahapatissa ekaputtako piyo manāpo kālaṅkato hoti. Tassa kālaṅkiriyāya neva kammantā paṭibhanti na bhattaṁ paṭibhāti. So āḷāhanaṁ gantvā kandati: “kahaṁ, ekaputtaka, kahaṁ, ekaputtakā”ti. Atha kho so gahapati yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinnaṁ kho taṁ gahapatiṁ bhagavā etadavoca:</p>
 <p class="viet">Như vầy tôi nghe.</p>
 <p class="viet">Một thời Thế Tôn trú ở Sāvatthi , Jetavana , tại tinh xá ông Anāthapiṇḍika (Cấp cô độc).</p>
@@ -35,6 +36,7 @@ Tên kinh là *Piyajātika* — "sinh ra từ cái thương": **piya** nghĩa l�
 Thế Tôn hỏi vì sao các căn ông đổi khác; người gia chủ kể lại nỗi mất con. Rồi Thế Tôn nói ra điều cốt lõi của cả bài kinh: **sầu, bi, khổ, ưu, não — do ái sanh ra, hiện hữu từ nơi ái**.
 
 <div class="kinh"><div class="kinh-head">Lời Thế Tôn - MN87 3</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘न खो ते, गहपति, सके चित्ते ठितस्स इन्द्रियानि, अत्थि ते इन्द्रियानं अञ्‍ञथत्त’’न्ति। ‘‘किञ्हि मे, भन्ते, इन्द्रियानं नाञ्‍ञथत्तं भविस्सति; मय्हञ्हि, भन्ते, एकपुत्तो पियो मनापो कालङ्कतो। तस्स कालंकिरियाय नेव कम्मन्ता पटिभन्ति, न भत्तं पटिभाति। सोहं आळाहनं गन्त्वा कन्दामि – ‘कहं, एकपुत्तक, कहं, एकपुत्तका’’’ति! ‘‘एवमेतं, गहपति, एवमेतं, गहपति! पियजातिका हि, गहपति, सोकपरिदेवदुक्खदोमनस्सुपायासा पियप्पभविका’’ति।</p>
 <p class="pali">“na kho te, gahapati, sake citte ṭhitassa indriyāni, atthi te indriyānaṁ aññathattan”ti. “Kiñhi me, bhante, indriyānaṁ nāññathattaṁ bhavissati; mayhañhi, bhante, ekaputto piyo manāpo kālaṅkato. Tassa kālaṅkiriyāya neva kammantā paṭibhanti, na bhattaṁ paṭibhāti. Sohaṁ āḷāhanaṁ gantvā kandāmi: ‘kahaṁ, ekaputtaka, kahaṁ, ekaputtakā’”ti. “Evametaṁ, gahapati, evametaṁ, gahapati. Piyajātikā hi, gahapati, sokaparidevadukkhadomanassupāyāsā piyappabhavikā”ti.</p>
 <p class="viet">—Này Gia chủ, có phải Ông có các căn để an trú tự tâm ông, có phải các căn của Ông đổi khác?</p>
 <p class="viet">—Bạch Thế Tôn, sao các căn của con có thể không đổi khác được? Bạch Thế Tôn, đứa con một khả ái, đáng thương của con đã mệnh chung. Sau khi nó chết, con không còn muốn làm việc, con không còn muốn ăn uống, con luôn luôn đi đến nghĩa địa và than khóc: “Con ở đâu, đứa con một của ta? Con ở đâu, đứa con một của ta?”</p>
@@ -42,9 +44,10 @@ Thế Tôn hỏi vì sao các căn ông đổi khác; người gia chủ kể l�
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn87/pli/ms" target="_blank" rel="noopener">mn87:3.2–3.9</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn87/vi/minh_chau" target="_blank" rel="noopener">mn87/vi/minh_chau</a>)</span>
 </div></div>
 
-Nhưng người cha không chấp nhận. Với ông — cũng như với lẽ thường tình — người thân yêu là nguồn **hỷ lạc**, sao lại là nguồn khổ? Ông chống báng, đứng dậy bỏ đi. (Bản Việt phiên âm chữ Pāḷi trong ngoặc là *anandasomanassa* — đúng là *ānandasomanassā*, "hoan hỷ và khoái lạc".)
+Nhưng người cha không chấp nhận. Với ông — cũng như với lẽ thường tình — người thân yêu là nguồn **hỷ lạc**, sao lại là nguồn khổ? Ông chống báng, đứng dậy bỏ đi. (Bản Việt phiên âm chữ Pāḷi trong ngoặc là *anandasomanassa* — đúng là <span class="deva" lang="pi-Deva">आनन्दसोमनस्सा</span> *ānandasomanassā*, "hoan hỷ và khoái lạc".)
 
 <div class="kinh"><div class="kinh-head">Gia chủ phản bác rồi bỏ đi - MN87 3</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘कस्स खो नामेतं, भन्ते, एवं भविस्सति – ‘पियजातिका सोकपरिदेवदुक्खदोमनस्सुपायासा पियप्पभविका’ति? पियजातिका हि खो, भन्ते, आनन्दसोमनस्सा पियप्पभविका’’ति। अथ खो सो गहपति भगवतो भासितं अनभिनन्दित्वा पटिक्‍कोसित्वा उट्ठायासना पक्‍कामि।</p>
 <p class="pali">“Kassa kho nāmetaṁ, bhante, evaṁ bhavissati: ‘piyajātikā sokaparidevadukkhadomanassupāyāsā piyappabhavikā’ti? Piyajātikā hi kho, bhante, ānandasomanassā piyappabhavikā”ti. Atha kho so gahapati bhagavato bhāsitaṁ anabhinanditvā paṭikkositvā uṭṭhāyāsanā pakkāmi.</p>
 <p class="viet">—Nhưng đối với ai, bạch Thế Tôn, sự tình sẽ như vậy: “Sầu, bi, khổ, ưu, não do ái sanh ra, hiện hữu từ nơi ái?” Vì rằng, bạch Thế Tôn, hỷ lạc (anandasomanassa) do ái sanh ra, hiện hữu từ nơi ái.</p>
 <p class="viet">Rồi người gia chủ, không hoan hỷ lời Thế Tôn dạy, chống báng lại, từ chỗ ngồi đứng dậy và ra đi.</p>
@@ -56,6 +59,7 @@ Nhưng người cha không chấp nhận. Với ông — cũng như với lẽ t
 Không xa đó có mấy người đang chơi xúc xắc (đổ nhứt lục). Người gia chủ đến kể lại toàn bộ cuộc đối thoại với Thế Tôn. Họ liền đồng tình với ông — nhưng theo chiều ngược với Phật: đúng vậy, **hỷ lạc** mới do ái sanh. Nghe thế, ông yên lòng ("ta với mấy người đánh bạc đồng ý với nhau") rồi bỏ đi. Chi tiết này cho thấy quan niệm "người thương là nguồn vui" là lẽ thường của số đông.
 
 <div class="kinh"><div class="kinh-head">Những người đánh bạc đồng tình - MN87 4</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘एवमेतं, गहपति, एवमेतं, गहपति! पियजातिका हि, गहपति, आनन्दसोमनस्सा पियप्पभविका’’ति। अथ खो सो गहपति ‘‘समेति मे अक्खधुत्तेही’’ति पक्‍कामि।</p>
 <p class="pali">“Evametaṁ, gahapati, evametaṁ, gahapati. Piyajātikā hi, gahapati, ānandasomanassā piyappabhavikā”ti. Atha kho so gahapati “sameti me akkhadhuttehī”ti pakkāmi.</p>
 <p class="viet">—Sự thật là như vậy, này Gia Chủ! Sự thật là như vậy, này Gia chủ! Này Gia chủ, hỷ lạc do ái sanh, hiện hữu từ nơi ái.</p>
 <p class="viet">Rồi người gia chủ suy nghĩ: “Có sự đồng ý giữa ta và những người đánh bạc”, rồi bỏ đi.</p>
@@ -79,6 +83,7 @@ Câu chuyện lan dần tới nội cung. Vua [Pasenadi](/tra-cuu/pasenadi/) x�
 Mallikā cho gọi Bà-la-môn Nāḷijaṅgha, dặn đến đảnh lễ, hỏi thăm sức khỏe Thế Tôn, rồi hỏi cho chắc Ngài có thật nói câu ấy không, và **khéo nắm giữ** lời đáp mà thuật lại — "vì các Như Lai không nói phản lại sự thật". Cách làm của bà là đi tìm nguyên văn từ chính nguồn, không cãi theo cảm tính.
 
 <div class="kinh"><div class="kinh-head">Lời dặn của hoàng hậu Mallikā - MN87 6</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘एहि त्वं, ब्राह्मण, येन भगवा तेनुपसङ्कम; उपसङ्कमित्वा मम वचनेन भगवतो पादे सिरसा वन्दाहि, अप्पाबाधं अप्पातङ्कं लहुट्ठानं बलं फासुविहारं पुच्छ – ‘मल्‍लिका, भन्ते, देवी भगवतो पादे सिरसा वन्दति, अप्पाबाधं अप्पातङ्कं लहुट्ठानं बलं फासुविहारं पुच्छती’ति। एवञ्‍च वदेहि – ‘भासिता नु खो, भन्ते, भगवता एसा वाचा – पियजातिका सोकपरिदेवदुक्खदोमनस्सुपायासा पियप्पभविका’ति। यथा ते भगवा ब्याकरोति तं साधुकं उग्गहेत्वा मम आरोचेय्यासि। न हि तथागता वितथं भणन्ती’’ति।</p>
 <p class="pali">“ehi tvaṁ, brāhmaṇa, yena bhagavā tenupasaṅkama; upasaṅkamitvā mama vacanena bhagavato pāde sirasā vandāhi, appābādhaṁ appātaṅkaṁ lahuṭṭhānaṁ balaṁ phāsuvihāraṁ puccha: ‘mallikā, bhante, devī bhagavato pāde sirasā vandati, appābādhaṁ appātaṅkaṁ lahuṭṭhānaṁ balaṁ phāsuvihāraṁ pucchatī’ti; evañca vadehi: ‘bhāsitā nu kho, bhante, bhagavatā esā vācā— piyajātikā sokaparidevadukkhadomanassupāyāsā piyappabhavikā’ti. Yathā te bhagavā byākaroti taṁ sādhukaṁ uggahetvā mama āroceyyāsi. Na hi tathāgatā vitathaṁ bhaṇantī”ti.</p>
 <p class="viet">—Này Bà-la-môn, hãy đi đến Thế Tôn, sau khi đến, nhân danh ta cúi đầu đảnh lễ chân Thế Tôn, hỏi có ít bệnh, ít não, khinh an, khí lực sung mãn, lạc trú, và thưa: “Bạch Thế Tôn, hoàng hậu Mallikā cúi đầu đảnh lễ chân Thế Tôn, hỏi thăm Thế Tôn có ít bệnh, ít não, khinh an, khí lực sung mãn, lạc trú không, và thưa như sau: “Bạch Thế Tôn, có phải Thế Tôn đã nói như sau: Sầu, bi, khổ, ưu, não do ái sanh ra, hiện hữu từ nơi ái”. Và nếu Thế Tôn trả lời Ông như thế nào, hãy khéo nắm giữ và nói lại với ta. Vì các Như Lai không nói phản lại sự thật.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn87/pli/ms" target="_blank" rel="noopener">mn87:6.2–6.8</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn87/vi/minh_chau" target="_blank" rel="noopener">mn87/vi/minh_chau</a>)</span>
@@ -87,6 +92,7 @@ Mallikā cho gọi Bà-la-môn Nāḷijaṅgha, dặn đến đảnh lễ, hỏi
 Nāḷijaṅgha đến thưa hỏi, và Thế Tôn xác nhận đúng từng chữ: sầu, bi, khổ, ưu, não do ái sanh ra, hiện hữu từ nơi ái.
 
 <div class="kinh"><div class="kinh-head">Thế Tôn xác nhận - MN87 7</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘एवमेतं, ब्राह्मण, एवमेतं, ब्राह्मण! पियजातिका हि, ब्राह्मण, सोकपरिदेवदुक्खदोमनस्सुपायासा पियप्पभविकाति।</p>
 <p class="pali">“Evametaṁ, brāhmaṇa, evametaṁ, brāhmaṇa. Piyajātikā hi, brāhmaṇa, sokaparidevadukkhadomanassupāyāsā piyappabhavikāti.</p>
 <p class="viet">—Thật sự là như vậy, này Bà-la-môn. Thật sự là như vậy, này Bà-la-môn. Này Bà-la-môn, sầu, bi, khổ, ưu, não do ái sanh ra, hiện hữu từ nơi ái.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn87/pli/ms" target="_blank" rel="noopener">mn87:7.1–7.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn87/vi/minh_chau" target="_blank" rel="noopener">mn87/vi/minh_chau</a>)</span>
@@ -94,7 +100,7 @@ Nāḷijaṅgha đến thưa hỏi, và Thế Tôn xác nhận đúng từng ch�
 
 ## Khuôn chung của năm câu chuyện ví dụ
 
-Để Nāḷijaṅgha (và qua ông là hoàng hậu, nhà vua) hiểu vì sao "ái sinh khổ", Thế Tôn nêu **năm câu chuyện có thật ở Sāvatthī** như năm "pháp môn" (*pariyāya*, cách hiểu). Bốn chuyện đầu theo chung một khuôn ba nhịp:
+Để Nāḷijaṅgha (và qua ông là hoàng hậu, nhà vua) hiểu vì sao "ái sinh khổ", Thế Tôn nêu **năm câu chuyện có thật ở Sāvatthī** như năm "pháp môn" (<span class="deva" lang="pi-Deva">परियाय</span> *pariyāya*, cách hiểu). Bốn chuyện đầu theo chung một khuôn ba nhịp:
 
 1. **Mở:** "Này Bà-la-môn, đây là một pháp môn… cần phải được hiểu là sầu, bi, khổ, ưu, não do ái sanh ra, hiện hữu từ nơi ái."
 2. **Việc:** "Thuở xưa, ở tại Sāvatthī này, [người thân] của một [người đàn bà / đàn ông] mệnh chung."
@@ -103,6 +109,7 @@ Nāḷijaṅgha đến thưa hỏi, và Thế Tôn xác nhận đúng từng ch�
 Câu chuyện thứ năm phá khuôn: không phải hóa điên, mà là một án mạng. Dưới đây trích khuôn một lần ở chuyện thứ nhất; các chuyện sau chỉ nêu phần khác.
 
 <div class="kinh"><div class="kinh-head">Người đàn bà mất mẹ - MN87 8</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">तदमिनापेतं, ब्राह्मण, परियायेन वेदितब्बं यथा पियजातिका सोकपरिदेवदुक्खदोमनस्सुपायासा पियप्पभविका। भूतपुब्बं, ब्राह्मण, इमिस्सायेव सावत्थिया अञ्‍ञतरिस्सा इत्थिया माता कालमकासि। सा तस्सा कालकिरियाय उम्मत्तिका खित्तचित्ता रथिकाय रथिकं सिङ्घाटकेन सिङ्घाटकं उपसङ्कमित्वा एवमाह – ‘अपि मे मातरं अद्दस्सथ, अपि मे मातरं अद्दस्सथा’ति?</p>
 <p class="pali">Tadamināpetaṁ, brāhmaṇa, pariyāyena veditabbaṁ yathā piyajātikā sokaparidevadukkhadomanassupāyāsā piyappabhavikā. Bhūtapubbaṁ, brāhmaṇa, imissāyeva sāvatthiyā aññatarissā itthiyā mātā kālamakāsi. Sā tassā kālakiriyāya ummattikā khittacittā rathikāya rathikaṁ siṅghāṭakena siṅghāṭakaṁ upasaṅkamitvā evamāha: ‘api me mātaraṁ addassatha, api me mātaraṁ addassathā’ti?</p>
 <p class="viet">Này Bà-la-môn, đây là một pháp môn, do pháp môn này, cần phải được hiểu là sầu, bi, khổ, ưu não do ái sanh ra, hiện hữu từ nơi ái. Này Bà-la-môn, thuở xưa, ở tại Sāvatthi này, bà mẹ của một người đàn bà mệnh chung. Từ khi bà ta mệnh chung, người đàn bà này phát điên cuồng, tâm tư hỗn loạn, đi từ đường này qua đường khác, từ ngã tư đường này qua ngã tư đường khác và nói: “Người có thấy mẹ tôi đâu không? Người có thấy mẹ tôi đâu không?”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn87/pli/ms" target="_blank" rel="noopener">mn87:8.1–8.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn87/vi/minh_chau" target="_blank" rel="noopener">mn87/vi/minh_chau</a>)</span>
@@ -119,6 +126,7 @@ Câu chuyện thứ năm phá khuôn: không phải hóa điên, mà là một �
 Vế này kê một danh sách thân nhân rồi mới đến người khiến bà hóa điên: **cha, anh, chị, con trai, con gái** — và cuối cùng là **chồng**. Khi chồng chết, bà lang thang hỏi: "Người có thấy chồng tôi đâu không?"
 
 <div class="kinh"><div class="kinh-head">Người đàn bà mất chồng - MN87 9–14</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">इमिनापि खो एतं, ब्राह्मण, परियायेन वेदितब्बं यथा पियजातिका सोकपरिदेवदुक्खदोमनस्सुपायासा पियप्पभविकाति। ‘‘भूतपुब्बं, ब्राह्मण, इमिस्सायेव सावत्थिया अञ्‍ञतरिस्सा इत्थिया पिता कालमकासि… भाता कालमकासि… भगिनी कालमकासि… पुत्तो कालमकासि… धीता कालमकासि… सामिको कालमकासि। सा तस्स कालकिरियाय उम्मत्तिका खित्तचित्ता रथिकाय रथिकं सिङ्घाटकेन सिङ्घाटकं उपसङ्कमित्वा एवमाह – ‘अपि मे सामिकं अद्दस्सथ, अपि मे सामिकं अद्दस्सथा’ति?</p>
 <p class="pali">Imināpi kho etaṁ, brāhmaṇa, pariyāyena veditabbaṁ yathā piyajātikā sokaparidevadukkhadomanassupāyāsā piyappabhavikāti. Bhūtapubbaṁ, brāhmaṇa, imissāyeva sāvatthiyā aññatarissā itthiyā pitā kālamakāsi … bhātā kālamakāsi … bhaginī kālamakāsi … putto kālamakāsi … dhītā kālamakāsi … sāmiko kālamakāsi. Sā tassa kālakiriyāya ummattikā khittacittā rathikāya rathikaṁ siṅghāṭakena siṅghāṭakaṁ upasaṅkamitvā evamāha: ‘api me sāmikaṁ addassatha, api me sāmikaṁ addassathā’ti?</p>
 <p class="viet">Này Bà-la-môn, đây là một pháp môn, do pháp môn này, cần phải được hiểu là sầu, bi, khổ, ưu não do ái sanh ra, hiện hữu từ nơi ái. Này Bà-la-môn, thuở xưa, ở tại Sāvatthi này, người cha của một người đàn bà mệnh chung…, người anh mệnh chung…, người chị mệnh chung…, người con trai mệnh chung…, người con gái mệnh chung…, người chồng mệnh chung. Từ khi người chồng mệnh chung, người đàn bà này phát điên cuồng, tâm tư hỗn loạn, đi từ đường này qua đường khác, đi từ ngã tư đường này qua ngã tư đường khác và nói: “Người có thấy chồng tôi đâu không? Người có thấy chồng tôi đâu không?”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn87/pli/ms" target="_blank" rel="noopener">mn87:9-14.1–9-14.9</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn87/vi/minh_chau" target="_blank" rel="noopener">mn87/vi/minh_chau</a>)</span>
@@ -126,13 +134,14 @@ Vế này kê một danh sách thân nhân rồi mới đến người khiến b
 
 ### 3. Người đàn ông mất mẹ
 
-Khuôn lặp lại cho phái nam: người đàn ông mất mẹ cũng hóa điên, kêu tìm mẹ. (Khung trích ở trên.) *Lưu ý bản dịch:* ở vế này bản Việt ghi "sầu, bi, khổ, não" — **thiếu chữ "ưu"** so với các vế khác; nguyên văn Pāḷi vẫn đủ cụm *soka-parideva-dukkha-domanassupāyāsā* (sầu, bi, khổ, ưu, não).
+Khuôn lặp lại cho phái nam: người đàn ông mất mẹ cũng hóa điên, kêu tìm mẹ. (Khung trích ở trên.) *Lưu ý bản dịch:* ở vế này bản Việt ghi "sầu, bi, khổ, não" — **thiếu chữ "ưu"** so với các vế khác; nguyên văn Pāḷi vẫn đủ cụm <span class="deva" lang="pi-Deva">सोक-परिदेव-दुक्ख-दोमनस्सुपायासा</span> *soka-parideva-dukkha-domanassupāyāsā* (sầu, bi, khổ, ưu, não).
 
 ### 4. Người đàn ông mất vợ
 
 Cũng kê đủ danh sách: **cha, anh, chị, con trai, con gái** — và cuối cùng là **vợ**. Khi vợ chết, người đàn ông hóa điên, kêu: "Người có thấy vợ tôi đâu không?"
 
 <div class="kinh"><div class="kinh-head">Người đàn ông mất vợ - MN87 15–21</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">इमिनापि खो एतं, ब्राह्मण, परियायेन वेदितब्बं यथा पियजातिका सोकपरिदेवदुक्खदोमनस्सुपायासा पियप्पभविकाति। ‘‘भूतपुब्बं, ब्राह्मण, इमिस्सायेव सावत्थिया अञ्‍ञतरस्स पुरिसस्स पिता कालमकासि… भाता कालमकासि… भगिनी कालमकासि… पुत्तो कालमकासि… धीता कालमकासि… पजापति कालमकासि। सो तस्सा कालकिरियाय उम्मत्तको खित्तचित्तो रथिकाय रथिकं सिङ्घाटकेन सिङ्घाटकं उपसङ्कमित्वा एवमाह – ‘अपि मे पजापतिं अद्दस्सथ, अपि मे पजापतिं अद्दस्सथा’ति?</p>
 <p class="pali">Imināpi kho etaṁ, brāhmaṇa, pariyāyena veditabbaṁ yathā piyajātikā sokaparidevadukkhadomanassupāyāsā piyappabhavikāti. Bhūtapubbaṁ, brāhmaṇa, imissāyeva sāvatthiyā aññatarassa purisassa pitā kālamakāsi … bhātā kālamakāsi … bhaginī kālamakāsi … putto kālamakāsi … dhītā kālamakāsi … pajāpati kālamakāsi. So tassā kālakiriyāya ummattako khittacitto rathikāya rathikaṁ siṅghāṭakena siṅghāṭakaṁ upasaṅkamitvā evamāha: ‘api me pajāpatiṁ addassatha, api me pajāpatiṁ addassathā’ti?</p>
 <p class="viet">Này Bà-la-môn, đây là một pháp môn, do pháp môn này cần phải được hiểu là sầu, bi, khổ, ưu, não do ái sanh ra, hiện hữu từ nơi ái. Này Bà-la-môn, thuở xưa, ở tại Sāvatthi này, người cha của một người đàn ông mệnh chung…, người anh mệnh chung…, người chị mệnh chung…, người con trai mệnh chung…, người con gái mệnh chung…, người vợ mệnh chung. Từ khi người vợ mệnh chung, người đàn ông này phát điên cuồng, tâm tư hỗn loạn, đi từ đường này qua đường khác, đi từ ngã tư đường này qua ngã tư đường khác, và nói: “Người có thấy vợ tôi đâu không? Người có thấy vợ tôi đâu không?”</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn87/pli/ms" target="_blank" rel="noopener">mn87:15-21.5–15-21.13</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn87/vi/minh_chau" target="_blank" rel="noopener">mn87/vi/minh_chau</a>)</span>
@@ -143,6 +152,7 @@ Cũng kê đủ danh sách: **cha, anh, chị, con trai, con gái** — và cu�
 Câu chuyện cuối khác hẳn: một người đàn bà về thăm gia đình bà con; họ muốn ép bà bỏ chồng để gả cho người khác. Bà không chịu và nói với chồng. Người chồng, **chính vì quá thương**, đã chặt bà làm hai rồi tự vận, nghĩ rằng "hai chúng ta sẽ gặp nhau trong đời sau". Bi kịch này cho thấy ái không chỉ sinh ra buồn khổ mà còn có thể dẫn tới cuồng dại và chết chóc.
 
 <div class="kinh"><div class="kinh-head">Người chồng chặt vợ làm hai - MN87 22</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘भूतपुब्बं, ब्राह्मण, इमिस्सायेव सावत्थिया अञ्‍ञतरा इत्थी ञातिकुलं अगमासि। तस्सा ते ञातका सामिकं अच्छिन्दित्वा अञ्‍ञस्स दातुकामा। सा च तं न इच्छति। अथ खो सा इत्थी सामिकं एतदवोच – ‘इमे, मं, अय्यपुत्त, ञातका त्वं अच्छिन्दित्वा अञ्‍ञस्स दातुकामा। अहञ्‍च तं न इच्छामी’ति। अथ खो सो पुरिसो तं इत्थिं द्विधा छेत्वा अत्तानं उप्फालेसि – ‘उभो पेच्‍च भविस्सामा’ति। इमिनापि खो एतं, ब्राह्मण, परियायेन वेदितब्बं यथा पियजातिका सोकपरिदेवदुक्खदोमनस्सुपायासा पियप्पभविका’’ति।</p>
 <p class="pali">Bhūtapubbaṁ, brāhmaṇa, imissāyeva sāvatthiyā aññatarā itthī ñātikulaṁ agamāsi. Tassā te ñātakā sāmikaṁ acchinditvā aññassa dātukāmā. Sā ca taṁ na icchati. Atha kho sā itthī sāmikaṁ etadavoca: ‘ime, maṁ, ayyaputta, ñātakā tvaṁ acchinditvā aññassa dātukāmā. Ahañca taṁ na icchāmī’ti. Atha kho so puriso taṁ itthiṁ dvidhā chetvā attānaṁ upphālesi: ‘ubho pecca bhavissāmā’ti. Imināpi kho etaṁ, brāhmaṇa, pariyāyena veditabbaṁ yathā piyajātikā sokaparidevadukkhadomanassupāyāsā piyappabhavikā”ti.</p>
 <p class="viet">Này Bà-la-môn, đây là một pháp môn, do pháp môn này cần phải được hiểu là sầu, bi, khổ, ưu, não do ái sanh ra, hiện hữu từ nơi ái. Này Bà-la-môn, thuở xưa chính tại thành Sāvatthi này, một người đàn bà đi về thăm gia đình bà con. Những người bà con ấy của người đàn bà muốn dùng sức mạnh bắt người đàn bà ấy phải xa chồng và muốn gả cho một người đàn ông khác. Người đàn bà ấy không chịu. Rồi người đàn bà ấy nói với chồng mình: “Này Hiền phu, những người bà con này muốn dùng sức mạnh bắt tôi phải xa anh và muốn gả cho một người đàn ông khác. Nhưng tôi không muốn như vậy”. Rồi người ấy chặt người đàn bà ấy làm hai, rồi tự vận, nghĩ rằng: “Hai chúng ta sẽ gặp nhau trong đời sau”. Này Bà-la-môn, do pháp môn này cần phải được hiểu rằng sầu, bi, khổ, ưu, não do ái sanh ra, hiện hữu từ nơi ái.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn87/pli/ms" target="_blank" rel="noopener">mn87:22.1–22.9</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn87/vi/minh_chau" target="_blank" rel="noopener">mn87/vi/minh_chau</a>)</span>
@@ -163,6 +173,7 @@ Câu chuyện cuối khác hẳn: một người đàn bà về thăm gia đình
 Nghe Thế Tôn xác nhận, Nāḷijaṅgha hoan hỷ tín thọ, về thuật lại cho Mallikā. Bà liền đến gặp vua Pasenadi và mở một cuộc vấn đáp — thay vì tranh luận, bà dẫn chính nhà vua tự rút ra kết luận.
 
 <div class="kinh"><div class="kinh-head">Hoàng hậu Mallikā đến gặp vua - MN87 23</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">अथ खो नाळिजङ्घो ब्राह्मणो भगवतो भासितं अभिनन्दित्वा अनुमोदित्वा उट्ठायासना येन मल्‍लिका देवी तेनुपसङ्कमि; उपसङ्कमित्वा यावतको अहोसि भगवता सद्धिं कथासल्‍लापो तं सब्बं मल्‍लिकाय देविया आरोचेसि। अथ खो मल्‍लिका देवी येन राजा पसेनदि कोसलो तेनुपसङ्कमि; उपसङ्कमित्वा राजानं पसेनदिं कोसलं एतदवोच</p>
 <p class="pali">Atha kho nāḷijaṅgho brāhmaṇo bhagavato bhāsitaṁ abhinanditvā anumoditvā uṭṭhāyāsanā yena mallikā devī tenupasaṅkami; upasaṅkamitvā yāvatako ahosi bhagavatā saddhiṁ kathāsallāpo taṁ sabbaṁ mallikāya deviyā ārocesi. Atha kho mallikā devī yena rājā pasenadi kosalo tenupasaṅkami; upasaṅkamitvā rājānaṁ pasenadiṁ kosalaṁ etadavoca:</p>
 <p class="viet">Rồi Bà-la-môn Nalijangha hoan hỷ tín thọ lời Thế Tôn dạy, từ chỗ ngồi đứng dậy, đi đến hoàng hậu Mallikā , sau khi đến, kể lại cho hoàng hậu Mallikā toàn thể cuộc đàm thoại với Thế Tôn.</p>
 <p class="viet">Rồi hoàng hậu Mallikā đi đến vua Pasenadi nước Kosala , và thưa</p>
@@ -181,6 +192,7 @@ Mỗi câu hỏi đi theo một khuôn bốn nhịp:
 Trích khuôn một lần ở câu hỏi đầu (công chúa Vajirī); bốn câu sau chỉ đổi đối tượng.
 
 <div class="kinh"><div class="kinh-head">Công chúa Vajirī - MN87 24</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘तं किं मञ्‍ञसि, महाराज, पिया ते वजिरी कुमारी’’ति? ‘‘एवं, मल्‍लिके, पिया मे वजिरी कुमारी’’ति। ‘‘तं किं मञ्‍ञसि, महाराज, वजिरिया ते कुमारिया विपरिणामञ्‍ञथाभावा उप्पज्‍जेय्युं सोकपरिदेवदुक्खदोमनस्सुपायासा’’ति? ‘‘वजिरिया मे, मल्‍लिके, कुमारिया विपरिणामञ्‍ञथाभावा जीवितस्सपि सिया अञ्‍ञथत्तं, किं पन मे न उप्पज्‍जिस्सन्ति सोकपरिदेवदुक्खदोमनस्सुपायासा’’ति? ‘‘इदं खो तं, महाराज, तेन भगवता जानता पस्सता अरहता सम्मासम्बुद्धेन सन्धाय भासितं – ‘पियजातिका सोकपरिदेवदुक्खदोमनस्सुपायासा पियप्पभविका’ति।</p>
 <p class="pali">“Taṁ kiṁ maññasi, mahārāja, piyā te vajirī kumārī”ti? “Evaṁ, mallike, piyā me vajirī kumārī”ti. “Taṁ kiṁ maññasi, mahārāja, vajiriyā te kumāriyā vipariṇāmaññathābhāvā uppajjeyyuṁ sokaparidevadukkhadomanassupāyāsā”ti? “Vajiriyā me, mallike, kumāriyā vipariṇāmaññathābhāvā jīvitassapi siyā aññathattaṁ, kiṁ pana me na uppajjissanti sokaparidevadukkhadomanassupāyāsā”ti? “Idaṁ kho taṁ, mahārāja, tena bhagavatā jānatā passatā arahatā sammāsambuddhena sandhāya bhāsitaṁ: ‘piyajātikā sokaparidevadukkhadomanassupāyāsā piyappabhavikā’ti.</p>
 <p class="viet">—Tâu Ðại vương, Ðại vương nghĩ thế nào? Ðại vương có thương công chúa Vajiri của thiếp không?</p>
 <p class="viet">—Phải, này Mallikā , ta thương công chúa Vajiri.</p>
@@ -213,6 +225,7 @@ Trích khuôn một lần ở câu hỏi đầu (công chúa Vajirī); bốn câ
 Câu cuối mở rộng từ người sang **đất nước**. Vua thương hai xứ Kāsi và Kosala vì nhờ chúng mà có gỗ chiên-đàn, vòng hoa, hương liệu, phấn sáp mà dùng; và nếu chúng đổi khác thì mạng sống vua cũng đổi khác. Ái không chỉ là tình thân, mà cả những gì ta cậy nhờ, hưởng dụng.
 
 <div class="kinh"><div class="kinh-head">Hai nước Kāsi–Kosala - MN87 28</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘एवं, मल्‍लिके, पिया मे कासिकोसला। कासिकोसलानं, मल्‍लिके, आनुभावेन कासिकचन्दनं पच्‍चनुभोम, मालागन्धविलेपनं धारेमा’’ति।</p>
 <p class="pali">“Evaṁ, mallike, piyā me kāsikosalā. Kāsikosalānaṁ, mallike, ānubhāvena kāsikacandanaṁ paccanubhoma, mālāgandhavilepanaṁ dhāremā”ti.</p>
 <p class="viet">—Phải, này Mallikā , ta thương yêu dân chúng Kasi và Kosala . Này Mallikā , nhờ sức mạnh của họ, chúng ta mới có được gỗ chiên-đàn từ nước Kasi và dùng các vòng hoa, hương liệu, phấn sáp.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn87/pli/ms" target="_blank" rel="noopener">mn87:28.3–28.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn87/vi/minh_chau" target="_blank" rel="noopener">mn87/vi/minh_chau</a>)</span>
@@ -233,6 +246,7 @@ Câu cuối mở rộng từ người sang **đất nước**. Vua thương hai 
 Năm câu hỏi đã đủ. Nhà vua tỉnh ngộ, thốt lên lời tán thán trí tuệ của Thế Tôn, bảo Mallikā sửa soạn nước tẩy trần, rồi đứng dậy, đắp y một vai, chắp tay hướng về Thế Tôn mà **ba lần** đảnh lễ.
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MN87 29</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘अच्छरियं, मल्‍लिके, अब्भुतं, मल्‍लिके! यावञ्‍च सो भगवा पञ्‍ञाय अतिविज्झ मञ्‍ञे पस्सति। एहि, मल्‍लिके, आचमेही’’ति। अथ खो राजा पसेनदि कोसलो उट्ठायासना एकंसं उत्तरासङ्गं करित्वा येन भगवा तेनञ्‍जलिं पणामेत्वा तिक्खत्तुं उदानं उदानेसि – ‘‘नमो तस्स भगवतो अरहतो सम्मासम्बुद्धस्स, नमो तस्स भगवतो अरहतो सम्मासम्बुद्धस्स, नमो तस्स भगवतो अरहतो सम्मासम्बुद्धस्सा’’ति। पियजातिकसुत्तं निट्ठितं सत्तमं।</p>
 <p class="pali">“Acchariyaṁ, mallike, abbhutaṁ, mallike. Yāvañca so bhagavā paññāya ativijjha maññe passati. Ehi, mallike, ācamehī”ti. Atha kho rājā pasenadi kosalo uṭṭhāyāsanā ekaṁsaṁ uttarāsaṅgaṁ karitvā yena bhagavā tenañjaliṁ paṇāmetvā tikkhattuṁ udānaṁ udānesi: “Namo tassa bhagavato arahato sammāsambuddhassa. Namo tassa bhagavato arahato sammāsambuddhassa. Namo tassa bhagavato arahato sammāsambuddhassā”ti. Piyajātikasuttaṁ niṭṭhitaṁ sattamaṁ.</p>
 <p class="viet">—Thật vi diệu thay, này Mallikā ! Thật hy hữu thay, này Mallikā ! Thế Tôn đã thể nhập nhờ trí tuệ, đã thấy nhờ trí tuệ. Ðến đây, Mallikā , hãy sửa soạn tẩy trần.</p>
 <p class="viet">Rồi vua Pasenadi nước Kosala từ chỗ ngồi đứng dậy đắp thượng y vào một bên vai, chắp tay vái Thế Tôn và nói lên ba lần lời cảm hứng sau đây: “Ðảnh lễ Thế Tôn, bậc A-la-hán, Chánh Ðẳng Giác! Ðảnh lễ Thế Tôn, bậc A-la-hán, Chánh Ðẳng Giác! Ðảnh lễ Thế Tôn, bậc A-la-hán, Chánh Ðẳng Giác! ”.</p>
@@ -245,7 +259,7 @@ Lõi của kinh gói trong một câu: **ái là nguồn của sầu, bi, khổ,
 
 Điều tinh tế là Thế Tôn **không** bảo nhà vua đừng thương công chúa, hoàng hậu, dân nước mình. Qua Mallikā, Ngài chỉ cho thấy một **sự thật về cấu trúc**: thương tới đâu thì mở ngỏ cho khổ tới đó. Thấy rõ điều này không phải để chai sạn vô cảm, mà để thương trong tỉnh thức, bớt bám víu, và hiểu vì sao con đường giải thoát hướng đến buông ái ([ái tận giải thoát](/tra-cuu/ai-tan-giai-thoat/)).
 
-Cách Mallikā thuyết phục cũng là một bài học: bà không cãi, không áp đặt, mà hỏi để nhà vua **tự thấy** từ kinh nghiệm của chính mình. Việc bà xếp câu hỏi về mình sau cùng (theo Chú giải) cho thấy sự khéo léo rất đời. Riêng chuyện người chồng chặt vợ làm hai — theo Chú giải, chính vì người vợ là "nơi thương yêu" của anh ta nên anh mới hành động cuồng dại như thế để mong "đời sau gặp lại"; nếu không thương thì đã không giết. Những câu khó trong kinh như *dvidhā chetvā* ("chặt làm hai bằng gươm") hay *cara pire* ("hãy tránh đi nơi khác") đều theo cách giảng của Chú giải.
+Cách Mallikā thuyết phục cũng là một bài học: bà không cãi, không áp đặt, mà hỏi để nhà vua **tự thấy** từ kinh nghiệm của chính mình. Việc bà xếp câu hỏi về mình sau cùng (theo Chú giải) cho thấy sự khéo léo rất đời. Riêng chuyện người chồng chặt vợ làm hai — theo Chú giải, chính vì người vợ là "nơi thương yêu" của anh ta nên anh mới hành động cuồng dại như thế để mong "đời sau gặp lại"; nếu không thương thì đã không giết. Những câu khó trong kinh như <span class="deva" lang="pi-Deva">द्विधा छेत्वा</span> *dvidhā chetvā* ("chặt làm hai bằng gươm") hay *cara pire* ("hãy tránh đi nơi khác") đều theo cách giảng của Chú giải.
 
 ## Đối chiếu các tạng
 
