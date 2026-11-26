@@ -18,10 +18,11 @@ draft: false
 
 ## Bối cảnh
 
-Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443); bản Việt của Thích Đức Thắng, [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính. Mở đầu nêu rõ [Đức Phật](/tra-cuu/duc-phat/) đang trú tại vườn [Cấp Cô Độc](/tra-cuu/anathapindika/), [rừng Kỳ-đà](/tra-cuu/ky-vien/) nước [Xá-vệ](/tra-cuu/savatthi/), còn chúng Đại Thanh văn ni thì ở trong **vườn vua** (<span class="han">王園</span>). Bản Hán liệt kê đích danh **mười vị Tỳ-kheo-ni trưởng lão** — Thuần-đà, Dân-đà, Ma-la-bà, Ba-la-giá-la, Đà-la-tỳ-ca, Sai-ma, Nan-ma, Cáo-nan-xá Cù-đàm-di, Ưu-bát-la-sắc, và [Ma-ha Ba-xà-ba-đề](/tra-cuu/mahapajapati-gotami/) (*Mahāpajāpatī*, dì mẫu của Đức Phật, người đứng đầu Ni đoàn) — cùng các Tỳ-kheo-ni khác.
+Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span>, Hán tạng Taishō T2 số 99), do ngài Cầu-na Bạt-đà-la (<span class="han">求那跋陀羅</span>, *Guṇabhadra*) dịch sang Hán đời Tống (435–443); bản Việt của Thích Đức Thắng, [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính. Mở đầu nêu rõ [Đức Phật](/tra-cuu/duc-phat/) đang trú tại vườn [Cấp Cô Độc](/tra-cuu/anathapindika/), [rừng Kỳ-đà](/tra-cuu/ky-vien/) nước [Xá-vệ](/tra-cuu/savatthi/), còn chúng Đại Thanh văn ni thì ở trong **vườn vua** (<span class="han">王園</span> <span class="hanviet-inline">(vương viên)</span>). Bản Hán liệt kê đích danh **mười vị Tỳ-kheo-ni trưởng lão** — Thuần-đà, Dân-đà, Ma-la-bà, Ba-la-giá-la, Đà-la-tỳ-ca, Sai-ma, Nan-ma, Cáo-nan-xá Cù-đàm-di, Ưu-bát-la-sắc, và [Ma-ha Ba-xà-ba-đề](/tra-cuu/mahapajapati-gotami/) (*Mahāpajāpatī*, dì mẫu của Đức Phật, người đứng đầu Ni đoàn) — cùng các Tỳ-kheo-ni khác.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - SA 276 ¶1</div><div class="kinh-body">
 <p class="han">爾時，有如是像類大聲聞尼眾住舍衛國王園中。比丘尼眾其名曰：純陀比丘尼、民陀比丘尼、摩羅婆比丘尼、波羅遮羅比丘尼、阿羅毘迦比丘尼、差摩比丘尼、難摩比丘尼、吉離舍瞿曇彌比丘尼、優鉢羅色比丘尼、摩訶波闍波提比丘尼，此等及餘比丘尼住王園中。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, hữu như thị tượng loại Đại Thanh văn ni chúng trụ Xá-vệ quốc vương viên trung. Tỳ-kheo-ni chúng kỳ danh viết: Thuần-đà Tỳ-kheo-ni, Dân-đà Tỳ-kheo-ni, Ma-la-bà Tỳ-kheo-ni, ba la già la Tỳ-kheo-ni, a la tỳ ca Tỳ-kheo-ni, Sai-ma Tỳ-kheo-ni, Nan-ma Tỳ-kheo-ni, cát ly xá Cù-đàm di Tỳ-kheo-ni, Ưu-bát-la-sắc Tỳ-kheo-ni, Ma-ha Ba-xà-ba-đề Tỳ-kheo-ni, thử đẳng cập dư Tỳ-kheo-ni trụ vương viên trung.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, có chúng Đại Thanh văn ni ở trong vườn vua nước Xá-vệ. Tên các Tỳ-kheo-ni này là Thuần-đà Tỳ-kheo-ni, Dân-đà Tỳ-kheo-ni, Ma-la-bà Tỳ-kheo-ni, Ba-la-giá-la Tỳ-kheo-ni, Đà-la-tỳ-ca Tỳ-kheo-ni, Sai-ma Tỳ-kheo-ni, Nan-ma Tỳ-kheo-ni, Cáo-nan-xá Cù-đàm-di Tỳ-kheo-ni, Ưu-bát-la-sắc Tỳ-kheo-ni, Ma-ha Ba-xà-ba-đề Tỳ-kheo-ni. Những vị này cùng một số Tỳ-kheo-ni khác đều ở trong vườn vua.</p>
 <span class="kinh-cite">SA 276 - T99 0073c10–c16 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa276/vi/tue_sy-thang" target="_blank" rel="noopener">sa276/vi/tue_sy-thang</a>)</span>
@@ -33,6 +34,7 @@ Ma-ha Ba-xà-ba-đề cùng **năm trăm Tỳ-kheo-ni** đến đảnh lễ Ph�
 
 <div class="kinh"><div class="kinh-head">Phật tự thấy già yếu, giao Thượng tọa - SA 276 ¶5-6</div><div class="kinh-body">
 <p class="han">我年已老邁，不復堪能為諸比丘尼說法，汝等諸比丘僧，今日諸宿德上座，當教授諸比丘尼。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã niên dĩ lão mại, bất phục kham năng vị chư Tỳ-kheo-ni thuyết pháp, nhữ đẳng chư Tỳ-kheo tăng, kim nhật chư túc đức thượng tọa, đương giáo thụ chư Tỳ-kheo-ni.</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn biết Tỳ-kheo-ni Ma-ha Ba-xà-ba-đề đã về rồi, mới bảo các Tỳ-kheo:<br>“Ta nay tuổi đã già yếu, không còn có thể vì các Tỳ-kheo-ni thuyết pháp được. Tỳ-kheo Tăng các người, từ nay các Thượng tọa tôn đức giáo thọ các Tỳ-kheo-ni.</p>
 <span class="kinh-cite">SA 276 - T99 0073c24–c26 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa276/vi/tue_sy-thang" target="_blank" rel="noopener">sa276/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -41,6 +43,7 @@ Các Tỳ-kheo vâng lời, tuần tự theo thứ lớp giáo thọ Ni chúng. 
 
 <div class="kinh"><div class="kinh-head">Phật đích thân giao Nan-đà - SA 276 ¶13</div><div class="kinh-body">
 <p class="han">汝當教授諸比丘尼，為諸比丘尼說法。所以者何？我自教授比丘尼，汝亦應爾；我為比丘尼說法，汝亦應爾。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ đương giáo thụ chư Tỳ-kheo-ni, vị chư Tỳ-kheo-ni thuyết pháp. Sở dĩ giả hà? Ngã tự giáo thụ Tỳ-kheo-ni, nhữ diệc ưng nhĩ; ngã vị Tỳ-kheo-ni thuyết pháp, nhữ diệc ưng nhĩ.</p>
 <p class="viet">Ngươi hãy giáo thọ các Tỳ-kheo-ni, vì các Tỳ-kheo-ni mà nói pháp. Vì sao? Vì Ta đã đích thân dạy dỗ các Tỳ-kheo-ni, nên ngươi cũng phải như vậy. Ta đã vì các Tỳ-kheo-ni mà nói pháp, thì ngươi cũng nên như vậy.</p>
 <span class="kinh-cite">SA 276 - T99 0074a06–a09 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa276/vi/tue_sy-thang" target="_blank" rel="noopener">sa276/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -55,6 +58,7 @@ Khác với một bài giảng một chiều, Nan-đà mở đầu bằng một 
 
 <div class="kinh"><div class="kinh-head">Lời mời hỏi đáp - SA 276 ¶15</div><div class="kinh-body">
 <p class="han">諸姊妹！汝等當問我，今當為汝等說法。汝等解者，當說言解；若不解者，當說不解。於我所說義，若當解者，當善受持；若不解者，汝當更問，當為汝說。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư tỉ muội! Nhữ đẳng đương vấn ngã, kim đương vị nhữ đẳng thuyết pháp. Nhữ đẳng giải giả, đương thuyết ngôn giải; nhược bất giải giả, đương thuyết bất giải. Ư ngã sở thuyết nghĩa, nhược đương giải giả, đương thiện thọ trì; nhược bất giải giả, nhữ đương cánh vấn, đương vị nhữ thuyết.</p>
 <p class="viet">Này các cô! Các cô có điều gì xin hỏi tôi, tôi sẽ vì các cô mà nói pháp. Các cô nếu hiểu rồi, thì nói là đã hiểu; nếu chưa hiểu thì nên nói là chưa hiểu. Đối với những nghĩa lý mà tôi đã nói ra, nếu đã hiểu thì hãy khéo thực hành, nếu không hiểu thì phải hỏi lại, tôi sẽ sẵn sàng nói lại.</p>
 <span class="kinh-cite">SA 276 - T99 0074a15–a19 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa276/vi/tue_sy-thang" target="_blank" rel="noopener">sa276/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -71,6 +75,7 @@ Khối dưới trích trọn **khuôn ấy ở nhóm thứ nhất** (sáu nội 
 
 <div class="kinh"><div class="kinh-head">Khuôn hỏi đáp (nhóm 1: sáu nội nhập xứ) - SA 276 ¶18-21</div><div class="kinh-body">
 <p class="han">云何？姊妹！於眼內入處觀察，是我、異我、相在不？」答言：「不也，尊者難陀！」「耳、鼻、舌、身、意內入處觀察，是我、異我、相在不？」答言：「不也，尊者難陀！所以者何？尊者難陀！我等已曾於此法如實知見，於六內入處觀察無我，我等已曾作如是意解：『六內入處無我。』」尊者難陀告諸比丘尼：「善哉！善哉！姊妹！應如是解：『六內入處觀察無我。』</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà? Tỉ muội! Ư nhãn nội nhập xứ quán sát, thị ngã, dị ngã, tương tại bất?” Đáp ngôn: “Bất dã, tôn giả Nan-đà!” “Nhĩ, tỵ, thiệt, thân, ý nội nhập xứ quán sát, thị ngã, dị ngã, tương tại bất?” Đáp ngôn: “Bất dã, tôn giả Nan-đà! Sở dĩ giả hà? Tôn giả Nan-đà! Ngã đẳng dĩ tằng ư thử pháp như thật tri kiến, ư lục nội nhập xứ quán sát vô ngã, ngã đẳng dĩ tằng tác như thị ý giải: ‘Lục nội nhập xứ vô ngã.’” Tôn giả Nan-đà cáo chư Tỳ-kheo-ni: “Thiện tai! Thiện tai! Tỉ muội! Ưng như thị giải: ‘Lục nội nhập xứ quán sát vô ngã.’</p>
 <p class="viet">Thế nào các cô, khi quán sát về nội nhập xứ của mắt có thấy là ngã, khác ngã, hay ở trong nhau không?</p>
 <p class="viet">Khi quán sát về nội nhập xứ của tai mũi, lưỡi, thân, ý có phải là ngã, khác ngã, hay ở trong nhau không?</p>
 <p class="viet">Bạch Tôn giả Nan-đà, không. Vì sao? Bạch Tôn giả Nan-đà, vì đối với pháp này chúng con đã từng thấy biết như thật. Đối với sáu nội nhập xứ quán sát là vô ngã, chúng con từng hiểu ý như vầy: sáu nội nhập xứ là vô ngã.</p>
@@ -114,6 +119,7 @@ Cuối chuỗi là **ái** (khát ái): "**xúc duyên ái**". Các ni đáp r�
 
 <div class="kinh"><div class="kinh-head">Nhóm 8: sáu ái thân - SA 276 ¶42</div><div class="kinh-body">
 <p class="han">不也，尊者難陀！所以者何？我曾於此六愛身如實觀察無我，我常作此意解：『此六愛身如實無我。』</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bất dã, tôn giả Nan-đà! Sở dĩ giả hà? Ngã tằng ư thử lục ái thân như thật quán sát vô ngã, ngã thường tác thử ý giải: ‘Thử lục ái thân như thật vô ngã.’</p>
 <p class="viet">Bạch Tôn giả Nan-đà, không. Vì sao? Vì đối với sáu ái thân này, chúng con đã từng quán sát như thật là vô ngã. Chúng con thường hiểu ý này: Sáu ái thân này như thật là vô ngã.</p>
 <span class="kinh-cite">SA 276 - T99 0074c24–c26 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa276/vi/tue_sy-thang" target="_blank" rel="noopener">sa276/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -141,6 +147,7 @@ Dầu, tim (bấc), lửa, cây đèn đều vô thường; sẽ sai nếu bảo
 
 <div class="kinh"><div class="kinh-head">Ví dụ ngọn đèn - SA 276 ¶44</div><div class="kinh-body">
 <p class="han">姊妹！譬因膏油、因炷，燈明得然；彼油無常，炷亦無常，火亦無常，器亦無常。若有作是言：『無油、無炷、無火、無器，而所依起燈光，常、恒、住、不變易。』作是說者，為等說不？</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỉ muội! Thí nhân cao du, nhân chú, đăng minh đắc nhiên; bỉ du vô thường, chú diệc vô thường, hỏa diệc vô thường, khí diệc vô thường. Nhược hữu tác thị ngôn: ‘Vô du, vô chú, vô hỏa, vô khí, nhi sở y khởi đăng quang, thường, hằng, trụ, bất biến dịch.’ Tác thị thuyết giả, vi đẳng thuyết bất?</p>
 <p class="viet">Này các Tỳ-kheo-ni, ví như nhờ vào có dầu và nhờ vào tim đèn nên đèn được cháy sáng. Dầu này là vô thường, tim đèn là vô thường, lửa là vô thường, cây đèn cũng là vô thường. Nếu có người bảo rằng không dầu, không tim, không lửa, không đèn mà có ánh sáng thường trụ mãi mãi, không biến đổi, thì lời nói này có đúng không?</p>
 <span class="kinh-cite">SA 276 - T99 0074c28–0075a03 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa276/vi/tue_sy-thang" target="_blank" rel="noopener">sa276/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -151,6 +158,7 @@ Cây lớn có gốc, thân (cành), nhánh, lá đều vô thường; sai nếu
 
 <div class="kinh"><div class="kinh-head">Ví dụ cây đại thọ - SA 276 ¶48</div><div class="kinh-body">
 <p class="han">諸姊妹！譬如大樹根、莖、枝、葉，根亦無常，莖、枝、葉皆悉無常。若有說言：『無彼樹根、莖、枝、葉，唯有其影常、恒、住、不變易、安隱者，為等說不？</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư tỉ muội! Thí như đại thụ căn, hành, chi, diệp, căn diệc vô thường, hành, chi, diệp giai tất vô thường. Nhược hữu thuyết ngôn: ‘Vô bỉ thụ căn, hành, chi, diệp, duy hữu kỳ ảnh thường, hằng, trụ, bất biến dịch, an ổn giả, vi đẳng thuyết bất?</p>
 <p class="viet">Này các Tỳ-kheo-ni, thí như cây đại thọ có gốc, cành, nhánh, lá. Gốc chúng cũng là vô thường, nên cành, nhánh, lá cũng đều là vô thường. Nếu có người bảo rằng không có cành, nhánh, lá của cây này, mà chỉ có cái bóng của nó là thường trụ mãi mãi, không biến đổi, thì lời nói này có đúng không?</p>
 <span class="kinh-cite">SA 276 - T99 0075a14–a17 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa276/vi/tue_sy-thang" target="_blank" rel="noopener">sa276/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -161,16 +169,18 @@ Ví dụ thứ ba sâu và mạnh nhất. Một người đồ tể thiện ngh�
 
 <div class="kinh"><div class="kinh-head">Ví dụ người đồ tể lột da trâu - SA 276 ¶53</div><div class="kinh-body">
 <p class="han">諸姊妹！聽我說譬，夫智者因譬得解。譬如善屠牛師、屠牛弟子手執利刀，解剝其牛，乘間而剝，不傷內肉、不傷外皮，解其枝節筋骨，然後還以皮覆其上。若有人言：『此牛皮肉全而不離。』為等說不？</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư tỉ muội! Thính ngã thuyết thí, phu trí giả nhân thí đắc giải. Thí như thiện đồ ngưu sư, đồ ngưu đệ tử thủ chấp lợi đao, giải bác kỳ ngưu, thừa gian nhi bác, bất thương nội nhục, bất thương ngoại bì, giải kỳ chi tiết cân cốt, nhiên hậu hoàn dĩ bì phú kỳ thượng. Nhược hữu nhân ngôn: ‘Thử ngưu bì nhục toàn nhi bất ly.’ Vi đẳng thuyết bất?</p>
 <p class="viet">Các cô hãy nghe tôi nói thí dụ, người trí nhờ thí dụ này mà hiểu rõ. Như người đồ tể mổ trâu một cách thiện nghệ, hay người học trò của ông ta, tay cầm dao bén để lột da con trâu, bằng cách lòn lách vào giữa da và thịt mà không phạm vào phần thịt bên trong, cũng không rách phần da ở bên ngoài, kể cả viêïc mổ lột chân cẳng gân cốt con trâu, sau đó dùng tấm da ấy phủ lên nó trở lại. Nếu có người bảo rằng: ‘Da thịt của con trâu này hoàn toàn không bị cắt rời.’ Vậy, lời nói này có đúng không?</p>
 <span class="kinh-cite">SA 276 - T99 0075a29–0075b05 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa276/vi/tue_sy-thang" target="_blank" rel="noopener">sa276/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### Ý nghĩa ví dụ con trâu
 
-Nan-đà tự giải mã hình ảnh. **Con trâu** dụ cho sắc thô của thân người (như được nói chi tiết trong *kinh Giỏ rắn độc* — bản Hán ghi <span class="han">篋毒蛇經</span>; bài này **chưa đối chiếu** kinh ấy). **Thịt trong** là sáu nội nhập xứ, **da ngoài** là sáu ngoại nhập xứ, **người đồ tể** là bậc hữu học "thấy dấu" (học kiến tích), **gân xương ở giữa da thịt** là *tham và hỷ câu hữu*, **dao bén** là trí tuệ sắc bén. Bậc Đa văn Thánh đệ tử dùng dao trí tuệ ấy chặt đứt tất cả kết, phược, sử, phiền não. Vì thế, các cô nên học: với pháp đáng ưa thích thì tâm không đắm (đoạn tham), với pháp đáng sân thì không sanh sân (đoạn sân), với pháp đáng si thì không sanh si (đoạn si); đối với **năm thọ ấm** quán sanh diệt, đối với **sáu xúc nhập xứ** quán tập khởi và diệt tận, đối với **bốn [Niệm xứ](/tra-cuu/tu-niem-xu/)** khéo buộc tâm, an trú nơi **[bảy giác phần](/tra-cuu/that-giac-chi/)**; tu bảy giác phần rồi thì với dục lậu, hữu lậu, vô minh lậu — tâm không duyên đắm, **tâm được giải thoát**.
+Nan-đà tự giải mã hình ảnh. **Con trâu** dụ cho sắc thô của thân người (như được nói chi tiết trong *kinh Giỏ rắn độc* — bản Hán ghi <span class="han">篋毒蛇經</span> <span class="hanviet-inline">(khiếp độc xà kinh)</span>; bài này **chưa đối chiếu** kinh ấy). **Thịt trong** là sáu nội nhập xứ, **da ngoài** là sáu ngoại nhập xứ, **người đồ tể** là bậc hữu học "thấy dấu" (học kiến tích), **gân xương ở giữa da thịt** là *tham và hỷ câu hữu*, **dao bén** là trí tuệ sắc bén. Bậc Đa văn Thánh đệ tử dùng dao trí tuệ ấy chặt đứt tất cả kết, phược, sử, phiền não. Vì thế, các cô nên học: với pháp đáng ưa thích thì tâm không đắm (đoạn tham), với pháp đáng sân thì không sanh sân (đoạn sân), với pháp đáng si thì không sanh si (đoạn si); đối với **năm thọ ấm** quán sanh diệt, đối với **sáu xúc nhập xứ** quán tập khởi và diệt tận, đối với **bốn [Niệm xứ](/tra-cuu/tu-niem-xu/)** khéo buộc tâm, an trú nơi **[bảy giác phần](/tra-cuu/that-giac-chi/)**; tu bảy giác phần rồi thì với dục lậu, hữu lậu, vô minh lậu — tâm không duyên đắm, **tâm được giải thoát**.
 
 <div class="kinh"><div class="kinh-head">Giải nghĩa ví dụ con trâu - SA 276 ¶55</div><div class="kinh-body">
 <p class="han">姊妹！我說所譬，今當說義。牛者譬人身麁色……」如篋毒蛇經廣說。「肉者謂內六入處，外皮者謂外六入處，屠牛者謂學見跡，皮肉中間筋骨者謂貪喜俱，利刀者謂利智慧。多聞聖弟子以智慧利刀斷截一切結、縛、使、煩惱、上煩惱、纏。是故，諸姊妹！當如是學：『於所可樂法，心不應著，斷除貪故；所可瞋法，不應生瞋，斷除瞋故；所可癡法，不應生癡，斷除癡故。於五受陰，當觀生滅；於六觸入處，當觀集滅；於四念處，當善繫心。住七覺分，修七覺分已，於其欲漏，心不緣著，心得解脫；於其有漏，心不緣著，心得解脫；於無明漏，心不緣著，心得解脫。』諸姊妹！當如是學。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỉ muội! Ngã thuyết sở thí, kim đương thuyết nghĩa. Ngưu giả thí nhân thân thô sắc……” như khiếp độc xà kinh quảng thuyết. “Nhục giả vị nội lục nhập xứ, ngoại bì giả vị ngoại lục nhập xứ, đồ ngưu giả vị học kiến tích, bì nhục trung gian cân cốt giả vị tham-hỷ câu, lợi đao giả vị lợi trí tuệ. Đa văn thánh đệ tử dĩ trí tuệ lợi đao đoạn tiệt nhất thiết kết, phược, sử, phiền não, thượng phiền não, triền. Thị cố, chư tỉ muội! Đương như thị học: ‘Ư sở khả lạc pháp, tâm bất ưng trước, đoạn trừ tham cố; sở khả sân pháp, bất ưng sinh sân, đoạn trừ sân cố; sở khả si pháp, bất ưng sinh si, đoạn trừ si cố. Ư ngũ thọ ấm, đương quán sinh diệt; ư lục xúc nhập xứ, đương quán tập diệt; ư tứ niệm xứ, đương thiện hệ tâm. Trụ thất giác phân, tu thất giác phân dĩ, ư kỳ dục lậu, tâm bất duyên trước, tâm đắc giải thoát; ư kỳ hữu lậu, tâm bất duyên trước, tâm đắc giải thoát; ư vô minh lậu, tâm bất duyên trước, tâm đắc giải thoát.’ Chư tỉ muội! Đương như thị học.</p>
 <p class="viet">Này các cô, tôi sẽ giải thích về ý nghĩa của thí dụ này: Con trâu dụ cho sắc thô của thân người, như được nói chi tiết trong kinh Giỏ rắn độc. Thịt là chỉ cho nội lục nhập xứ. Da ngoài chỉ cho ngoại lục nhập xứ. Người đồ tể chỉ cho bậc hữu học thấy dấu. Gân xương ở khoảng giữa da thịt chỉ cho sự câu hữu của hai món tham-hỷ. Dao bén chỉ cho trí tuệ sắc bén. Đa văn Thánh đệ tử dùng dao bén trí tuệ chặt đứt tất cả những kết sử, triền phược, tùy miên, phiền não, tùy phiền não. Cho nên, các cô nên học như vậy. Đối với những pháp đáng yêu thích, tâm không nên đắm trước, vì đểø đoạn trừ tham vậy. Đối với những pháp đáng sân hận, cũng không nên sanh tâm sân hận, vì để đoạn trừ sân vậy. Đối với những pháp đáng si, không nên sanh tâm si, vì để đoạn trừ si vậy. Đối với năm thọ ấm phải quán sát sanh diệt. Đối với sáu xúc nhập xứ phải quán sát về sự tập khởi và sự diệt tận. Đối với bốn Niệm xứ nên khéo buộc tâm. An trú nơi bảy giác phần; khi tu bảy giác phần rồi, thì đối với dục lậu kia tâm không duyên đắm, tâm giải thoát. Đối với hữu lậu, tâm không duyên đắm, tâm giải thoát. Đối với vô minh lậu, tâm không duyên đắm, tâm được giải thoát. Các cô nên học như vậy.</p>
 <span class="kinh-cite">SA 276 - T99 0075b08–b22 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa276/vi/tue_sy-thang" target="_blank" rel="noopener">sa276/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -181,6 +191,7 @@ Giảng xong, Nan-đà khiến Ni chúng hoan hỷ rồi từ chỗ ngồi đứ
 
 <div class="kinh"><div class="kinh-head">Trăng mười bốn: chưa tròn hẳn - SA 276 ¶58</div><div class="kinh-body">
 <p class="han">譬如明月十四日夜，多眾觀月，為是滿耶？為未滿耶？當知彼月未究竟滿。如是，善男子難陀為五百比丘尼正教授、正說法，於其解脫猶未究竟。然此等比丘尼命終之時，不見一結不斷，能使彼還生於此世。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như minh nguyệt thập tứ nhật dạ, đa chúng quán nguyệt, vi thị mãn da? Vi vị mãn da? Đương tri bỉ nguyệt vị cứu cánh mãn. Như thị, thiện nam tử Nan-đà vi ngũ bách Tỳ-kheo-ni chính giáo thụ, chính thuyết pháp, ư kỳ giải thoát do vị cứu cánh. Nhiên thử đẳng Tỳ-kheo-ni mạng chung chi thời, bất kiến nhất kết bất đoạn, năng sử bỉ hoàn sinh ư thử thế.</p>
 <p class="viet">Thí như trăng sáng đêm mười bốn, có nhiều người ngắm trăng; trăng đã tròn hay chưa tròn? Nên biết vầng trăng ấy chưa tròn lắm. Cũng vậy, thiện nam tử Nan-đà vì năm trăm Tỳ-kheo-ni chân chánh giáo thọ, chân chánh thuyết, đối với sự giải thoát của họ, vẫn chưa phải là rốt ráo. Nhưng những Tỳ-kheo-ni này khi mạng chung không một kết sử nào là không đoạn, để có thể khiến cho họ sanh trở lại đời này.</p>
 <span class="kinh-cite">SA 276 - T99 0075b27–0075c03 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa276/vi/tue_sy-thang" target="_blank" rel="noopener">sa276/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -193,12 +204,14 @@ Thế Tôn bảo Nan-đà **dạy lại** các Tỳ-kheo-ni. Hôm sau ông lại
 
 <div class="kinh"><div class="kinh-head">Trăng rằm: cứu cánh giải thoát - SA 276 ¶62</div><div class="kinh-body">
 <p class="han">譬如明月十五日夜，無有人疑月滿不滿者，然其彼月究竟圓滿。如是，善男子難陀為諸比丘尼說如是正教授，究竟解脫；若命終時，無有說彼道路所趣，此當知即是苦邊。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí như minh nguyệt thập ngũ nhật dạ, vô hữu nhân nghi nguyệt mãn bất mãn giả, nhiên kỳ bỉ nguyệt cứu cánh viên mãn. Như thị, thiện nam tử Nan-đà vị chư Tỳ-kheo-ni thuyết như thị chính giáo thụ, cứu cánh giải thoát; nhược mạng chung thời, vô hữu thuyết bỉ đạo lộ sở thú, thử đương tri tức thị khổ biên.</p>
 <p class="viet">Thí như trăng sáng đêm rằm, không còn ai nghi ngờ về vầng trăng tròn hay không tròn, nhưng vầng trăng kia hoàn toàn tròn đầy. Cũng vậy, thiện gia nam tử Nan-đà, đã vì các Tỳ-kheo-ni chân chánh giáo thọ như vậy, cứu cánh giải thoát. Nếu lúc mạng chung, dù không có người nào nói họ sẽ đi về đâu, nhưng họ cũng có thể tự biết đây là biên tế của khổ.</p>
 <span class="kinh-cite">SA 276 - T99 0075c11–c15 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa276/vi/tue_sy-thang" target="_blank" rel="noopener">sa276/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thọ ký và kết thúc - SA 276 ¶63-64</div><div class="kinh-body">
 <p class="han">是為世尊為五百比丘尼受第一果記。佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị vi Thế Tôn vi ngũ bách Tỳ-kheo-ni thọ đệ nhất quả ký. Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Bấy giờ, Thế Tôn thọ ký cho năm trăm Tỳ-kheo-ni chứng quả thứ nhất.<br>Phật nói kinh này xong, các Tỳ-kheo nghe những gì Đức Phật dạy, hoan hỷ phụng hành.</p>
 <span class="kinh-cite">SA 276 - T99 0075c15–c17 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa276/vi/tue_sy-thang" target="_blank" rel="noopener">sa276/vi/tue_sy-thang</a>)</span>
 </div></div>
@@ -217,7 +230,7 @@ Thế Tôn bảo Nan-đà **dạy lại** các Tỳ-kheo-ni. Hôm sau ông lại
 
 ## Đối chiếu các tạng
 
-SA276 và [MN146](/blog/mn146-kinh-giao-gioi-nandaka-nandakovada/) là một cặp **song tạng tương đương đầy đủ**: cùng người giảng ([Nan-đà](/tra-cuu/nandaka/) / Nandaka), cùng hội chúng (năm trăm Tỳ-kheo-ni do [Ma-ha Ba-xà-ba-đề](/tra-cuu/mahapajapati-gotami/) dẫn đầu), cùng cách dạy bằng vấn đáp, cùng ba ví dụ (ngọn đèn – cây – người đồ tể lột da trâu), cùng khung "trăng mười bốn → trăng rằm → chứng Thánh quả". Theo danh mục của SuttaCentral, MN146 có bản Hán tương đương chính là SA276 (<span class="han">難陀說法</span>, T99.276), cùng một bản Luật Ni Tây Tạng và vài mảnh Sanskrit (SHT) — các bản ngoài kho này bài **chưa đối chiếu**.
+SA276 và [MN146](/blog/mn146-kinh-giao-gioi-nandaka-nandakovada/) là một cặp **song tạng tương đương đầy đủ**: cùng người giảng ([Nan-đà](/tra-cuu/nandaka/) / Nandaka), cùng hội chúng (năm trăm Tỳ-kheo-ni do [Ma-ha Ba-xà-ba-đề](/tra-cuu/mahapajapati-gotami/) dẫn đầu), cùng cách dạy bằng vấn đáp, cùng ba ví dụ (ngọn đèn – cây – người đồ tể lột da trâu), cùng khung "trăng mười bốn → trăng rằm → chứng Thánh quả". Theo danh mục của SuttaCentral, MN146 có bản Hán tương đương chính là SA276 (<span class="han">難陀說法</span> <span class="hanviet-inline">(Nan-đà thuyết pháp)</span>, T99.276), cùng một bản Luật Ni Tây Tạng và vài mảnh Sanskrit (SHT) — các bản ngoài kho này bài **chưa đối chiếu**.
 
 Khác biệt đáng kể giữa hai bản:
 
@@ -245,7 +258,7 @@ Khác biệt đáng kể giữa hai bản:
 
 ## Nguồn tham khảo
 
-- Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> SA 276 <span class="han">難陀說法</span>): [SA 276 — SuttaCentral](https://suttacentral.net/sa276/lzh/taisho)
+- Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span> SA 276 <span class="han">難陀說法</span> <span class="hanviet-inline">(Nan-đà thuyết pháp)</span>): [SA 276 — SuttaCentral](https://suttacentral.net/sa276/lzh/taisho)
 - Bản Việt — Thích Đức Thắng dịch, Tuệ Sỹ hiệu đính: [SA 276 — SuttaCentral](https://suttacentral.net/sa276/vi/tue_sy-thang)
 - Bài song tạng Pāḷi tương đương: [MN146 - Kinh Giáo Giới Nandaka (Nandakovāda Sutta)](/blog/mn146-kinh-giao-gioi-nandaka-nandakovada/)
 - Danh mục kinh tương đương: [suttacentral.net/sa276](https://suttacentral.net/sa276) (API parallels, tra ngày 11/11/2026)
