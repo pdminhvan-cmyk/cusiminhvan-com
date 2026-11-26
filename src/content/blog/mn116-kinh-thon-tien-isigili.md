@@ -19,6 +19,7 @@ draft: false
 Kinh mở đầu không bằng một câu hỏi giáo lý, cũng không có người ngoài đến vấn đạo. [Thế Tôn](/tra-cuu/duc-phat/) đang trú tại [Rājagaha (Vương Xá)](/tra-cuu/rajagaha/) — kinh đô nước Magadha — trên **núi Isigili**, một trong năm ngọn núi vây quanh thành. Ngài tự mình gọi chúng Tỷ-kheo lại rồi mở lời, lấy chính ngọn núi trước mắt làm duyên để kể một câu chuyện xưa. "Isigili" người Hán dịch là **Thôn Tiên** (núi "nuốt ẩn sĩ"), và đó cũng là nhan đề bản Việt của Hòa thượng Thích Minh Châu.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN116 1</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">एवं मे सुतं – एकं समयं भगवा राजगहे विहरति इसिगिलिस्मिं पब्बते। तत्र खो भगवा भिक्खू आमन्तेसि – ‘‘भिक्खवो’’ति। ‘‘भदन्ते’’ति ते भिक्खू भगवतो पच्‍चस्सोसुं। भगवा एतदवोच</p>
 <p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā rājagahe viharati isigilismiṁ pabbate. Tatra kho bhagavā bhikkhū āmantesi: “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:</p>
 <p class="viet">Như vầy tôi nghe.</p>
 <p class="viet">Một thời Thế Tôn trú tại Rājagaha (Vương Xá), trên núi Isigili (Thôn tiên). Ở đấy Thế Tôn gọi các Tỷ-kheo: “Này các Tỷ-kheo”:: “Bạch Thế Tôn”. Các Tỷ-kheo ấy vâng đáp Thế Tôn. Thế Tôn nói như sau</p>
@@ -30,6 +31,7 @@ Kinh mở đầu không bằng một câu hỏi giáo lý, cũng không có ngư
 Thế Tôn lần lượt chỉ cho các Tỷ-kheo từng ngọn núi quanh Vương Xá và hỏi "các Ông có thấy không". Với bốn ngọn đầu — Vebhāra, Paṇḍava, Vepulla và Gijjhakūṭa — sau mỗi lần các Tỷ-kheo đáp "có thấy", Ngài đều nói cùng một câu: ngọn núi ấy "xưa đã mang một danh xưng khác, một tên gọi khác". Dưới đây là khuôn hỏi–đáp ấy với ngọn núi thứ nhất, Vebhāra:
 
 <div class="kinh"><div class="kinh-head">Năm ngọn núi - MN116 2</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘पस्सथ नो तुम्हे, भिक्खवे, एतं वेभारं पब्बत’’न्ति? ‘‘एवं, भन्ते’’। ‘‘एतस्सपि खो, भिक्खवे, वेभारस्स पब्बतस्स अञ्‍ञाव समञ्‍ञा अहोसि अञ्‍ञा पञ्‍ञत्ति’’।</p>
 <p class="pali">“Passatha no tumhe, bhikkhave, etaṁ vebhāraṁ pabbatan”ti? “Evaṁ, bhante”. “Etassapi kho, bhikkhave, vebhārassa pabbatassa aññāva samaññā ahosi aññā paññatti.</p>
 <p class="viet">—Này các Tỷ-kheo, các Ông có thấy núi Vebhāra (Phụ Trọng) này không?</p>
 <p class="viet">—Thưa có thấy, bạch Thế Tôn.</p>
@@ -51,9 +53,10 @@ Cùng một khuôn ấy lặp lại y hệt cho ba ngọn tiếp theo. Chỉ khi
 
 ## Vì sao núi mang tên "Thôn Tiên"
 
-Đến ngọn Isigili, Thế Tôn dừng lại kể nguồn gốc cái tên. Thuở xa xưa, có năm trăm vị [Độc Giác Phật](/tra-cuu/doc-giac-phat/) (*paccekabuddha*) trú trong núi này một thời gian dài. Người ta thấy các ngài đi vào trong núi mà không thấy đi ra, nên bảo nhau: "Ngọn núi này nuốt những ẩn sĩ ấy" — tiếng Pāḷi *ime isi gilati*, từ đó thành danh xưng **Isigili**. Rồi Ngài hứa sẽ kể, tán thán và thuyết giảng tên của chư vị Độc Giác Phật ấy.
+Đến ngọn Isigili, Thế Tôn dừng lại kể nguồn gốc cái tên. Thuở xa xưa, có năm trăm vị [Độc Giác Phật](/tra-cuu/doc-giac-phat/) (*paccekabuddha*) trú trong núi này một thời gian dài. Người ta thấy các ngài đi vào trong núi mà không thấy đi ra, nên bảo nhau: "Ngọn núi này nuốt những ẩn sĩ ấy" — tiếng Pāḷi <span class="deva" lang="pi-Deva">इमे इसि गिलति</span> *ime isi gilati*, từ đó thành danh xưng **Isigili**. Rồi Ngài hứa sẽ kể, tán thán và thuyết giảng tên của chư vị Độc Giác Phật ấy.
 
 <div class="kinh"><div class="kinh-head">Thôn Tiên - MN116 3</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘इमस्स खो पन, भिक्खवे, इसिगिलिस्स पब्बतस्स एसाव समञ्‍ञा अहोसि एसा पञ्‍ञत्ति’’। ‘‘भूतपुब्बं, भिक्खवे, पञ्‍च पच्‍चेकबुद्धसतानि इमस्मिं इसिगिलिस्मिं पब्बते चिरनिवासिनो अहेसुं। ते इमं पब्बतं पविसन्ता दिस्सन्ति, पविट्ठा न दिस्सन्ति। तमेनं मनुस्सा दिस्वा एवमाहंसु – ‘अयं पब्बतो इमे इसी गिलती’ति; ‘इसिगिलि इसिगिलि’ त्वेव समञ्‍ञा उदपादि। आचिक्खिस्सामि, भिक्खवे, पच्‍चेकबुद्धानं नामानि; कित्तयिस्सामि, भिक्खवे, पच्‍चेकबुद्धानं नामानि; देसेस्सामि, भिक्खवे, पच्‍चेकबुद्धानं नामानि। तं सुणाथ, साधुकं मनसि करोथ; भासिस्सामी’’ति। ‘‘एवं, भन्ते’’ति खो ते भिक्खू भगवतो पच्‍चस्सोसुं। भगवा एतदवोच</p>
 <p class="pali">“Imassa kho pana, bhikkhave, isigilissa pabbatassa esāva samaññā ahosi esā paññatti. Bhūtapubbaṁ, bhikkhave, pañca paccekabuddhasatāni imasmiṁ isigilismiṁ pabbate ciranivāsino ahesuṁ. Te imaṁ pabbataṁ pavisantā dissanti, paviṭṭhā na dissanti. Tamenaṁ manussā disvā evamāhaṁsu: ‘ayaṁ pabbato ime isī gilatī’ti; ‘isigili isigili’ tveva samaññā udapādi. Ācikkhissāmi, bhikkhave, paccekabuddhānaṁ nāmāni; kittayissāmi, bhikkhave, paccekabuddhānaṁ nāmāni; desessāmi, bhikkhave, paccekabuddhānaṁ nāmāni. Taṁ suṇātha, sādhukaṁ manasi karotha, bhāsissāmī”ti. “Evaṁ, bhante”ti kho te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:</p>
 <p class="viet">—Này các Tỷ-kheo, đây chỉ là một danh xưng của núi Isigili, một tên gọi khác.</p>
 <p class="viet">Thuở xưa, này các Tỷ-kheo, có năm trăm vị Ðộc Giác Phật sống trong một thời gian khá dài, trong núi Isigili này. Những vị ấy được thấy đi vào trong ngọn núi này, nhưng khi đi vào rồi thời không được thấy nữa. Quần chúng thấy vậy nói như sau: “Ngọn núi này nuốt những ẩn sĩ ấy (Ime Isi gilatiti) nên được danh xưng là Isigili. Này các Tỷ-kheo, Ta sẽ kể tên các vị Ðộc Giác Phật; này các Tỷ-kheo, Ta sẽ thuyết giảng tên các vị Ðộc Giác Phật. Hãy lắng nghe và suy nghiệm kỹ, Ta sẽ nói.</p>
@@ -71,6 +74,7 @@ Cùng một khuôn ấy lặp lại y hệt cho ba ngọn tiếp theo. Chỉ khi
 Trước hết, Thế Tôn nêu tên **mười ba vị** Độc Giác Phật bằng văn xuôi, mỗi vị theo cùng một khuôn: "… là tên vị Độc Giác Phật đã trú lâu ngày trong núi Isigili này".
 
 <div class="kinh"><div class="kinh-head">Mười ba danh hiệu - MN116 4</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘अरिट्ठो नाम, भिक्खवे, पच्‍चेकसम्बुद्धो इमस्मिं इसिगिलिस्मिं पब्बते चिरनिवासी अहोसि; उपरिट्ठो नाम, भिक्खवे, पच्‍चेकसम्बुद्धो इमस्मिं इसिगिलिस्मिं पब्बते चिरनिवासी अहोसि; तगरसिखी नाम, भिक्खवे, पच्‍चेकसम्बुद्धो इमस्मिं इसिगिलिस्मिं पब्बते चिरनिवासी अहोसि; यसस्सी नाम, भिक्खवे, पच्‍चेकसम्बुद्धो इमस्मिं इसिगिलिस्मिं पब्बते चिरनिवासी अहोसि; सुदस्सनो नाम, भिक्खवे, पच्‍चेकसम्बुद्धो इमस्मिं इसिगिलिस्मिं पब्बते चिरनिवासी अहोसि; पियदस्सी नाम, भिक्खवे, पच्‍चेकसम्बुद्धो इमस्मिं इसिगिलिस्मिं पब्बते चिरनिवासी अहोसि; गन्धारो नाम, भिक्खवे, पच्‍चेकसम्बुद्धो इमस्मिं इसिगिलिस्मिं पब्बते चिरनिवासी अहोसि; पिण्डोलो नाम, भिक्खवे, पच्‍चेकसम्बुद्धो इमस्मिं इसिगिलिस्मिं पब्बते चिरनिवासी अहोसि; उपासभो नाम, भिक्खवे, पच्‍चेकसम्बुद्धो इमस्मिं इसिगिलिस्मिं पब्बते चिरनिवासी अहोसि; नीतो नाम, भिक्खवे, पच्‍चेकसम्बुद्धो इमस्मिं इसिगिलिस्मिं पब्बते चिरनिवासी अहोसि; तथो नाम, भिक्खवे, पच्‍चेकसम्बुद्धो इमस्मिं इसिगिलिस्मिं पब्बते चिरनिवासी अहोसि, सुतवा नाम, भिक्खवे, पच्‍चेकसम्बुद्धो इमस्मिं इसिगिलिस्मिं पब्बते चिरनिवासी अहोसि; भावितत्तो नाम, भिक्खवे, पच्‍चेकसम्बुद्धो इमस्मिं इसिगिलिस्मिं पब्बते चिरनिवासी अहोसि।</p>
 <p class="pali">“Ariṭṭho nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; upariṭṭho nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; tagarasikhī nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; yasassī nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; sudassano nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; piyadassī nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; gandhāro nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; piṇḍolo nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; upāsabho nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; nīto nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; tatho nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi, sutavā nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi; bhāvitatto nāma, bhikkhave, paccekasambuddho imasmiṁ isigilismiṁ pabbate ciranivāsī ahosi.</p>
 <p class="viet">Ariṭṭha (A-lợi-sá), này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Upariṭṭha (Bà-lợi-sá), này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Tagarasikhī , này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Yasassi, này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Sudassana (Thiện Kiến), này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Piyadassī , này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Gandhara, này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Piṇḍola , này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Upasabha, này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Nitha, này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Tatha, này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Sutava, này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này. Bhavitatta, này các Tỷ-kheo, là tên vị Ðộc Giác Phật đã trú lâu ngày trong núi Isigili này.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn116/pli/ms" target="_blank" rel="noopener">mn116:4.1–4.13</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn116/vi/minh_chau" target="_blank" rel="noopener">mn116/vi/minh_chau</a>)</span>
@@ -99,6 +103,7 @@ Sau phần văn xuôi, Thế Tôn chuyển sang kệ. Bài kệ trước hết n
 ### Khúc mở đầu bài kệ
 
 <div class="kinh"><div class="kinh-head">Khởi kệ - MN116 5</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘ये सत्तसारा अनीघा निरासा, पच्‍चेकमेवज्झगमंसु बोधिं। तेसं विसल्‍लान नरुत्तमानं, नामानि मे कित्तयतो सुणाथ॥ ‘‘अरिट्ठो उपरिट्ठो तगरसिखी यसस्सी, सुदस्सनो पियदस्सी च सुसम्बुद्धो। गन्धारो पिण्डोलो उपासभो च, नीतो तथो सुतवा भावितत्तो॥</p>
 <p class="pali">Ye sattasārā anīghā nirāsā, Paccekamevajjhagamaṁsu bodhiṁ; Tesaṁ visallāna naruttamānaṁ, Nāmāni me kittayato suṇātha. Ariṭṭho upariṭṭho tagarasikhī yasassī, Sudassano piyadassī ca susambuddho; Gandhāro piṇḍolo upāsabho ca, Nīto tatho sutavā bhāvitatto.</p>
 <p class="viet">Chư hữu tình tinh hoa,<br>Không khổ, không tham ái,<br>Riêng tự mình chứng đắc,<br>Chánh Ðẳng Giác (vô thượng).<br>Chư vị thượng thắng nhân,<br>Vượt ngoài mũi tên bắn,<br>Hãy lóng tai nghe kỹ,<br>Ta sẽ xướng danh hiệu:</p>
 <p class="viet">Ariṭṭha , Upariṭṭha , Tagarasikhī , Yasassi<br>Sudassan, Phật Piyadassī<br>Gandhara, Piṇḍola ,<br>Upasabha, Nitha, Tatha, Sutava, Bhavitatta.</p>
@@ -110,6 +115,7 @@ Sau phần văn xuôi, Thế Tôn chuyển sang kệ. Bài kệ trước hết n
 Tiếp theo, bài kệ xướng lên hàng chục danh hiệu nữa. Dưới đây trích hai khúc đầu làm mẫu, rồi kê đủ toàn bộ danh hiệu trong bảng tổng hợp bên dưới.
 
 <div class="kinh"><div class="kinh-head">Danh hiệu (tiếp) - MN116 6</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘सुम्भो सुभो मतुलो अट्ठमो च, अथस्सुमेघो अनीघो सुदाठो। पच्‍चेकबुद्धा भवनेत्तिखीणा, हिङ्गू च हिङ्गो च महानुभावा॥ ‘‘द्वे जालिनो मुनिनो अट्ठको च, अथ कोसल्‍लो बुद्धो अथो सुबाहु।</p>
 <p class="pali">Sumbho subho matulo aṭṭhamo ca, Athassumegho anīgho sudāṭho; Paccekabuddhā bhavanettikhīṇā, Hiṅgū ca hiṅgo ca mahānubhāvā. Dve jālino munino aṭṭhako ca, Atha kosallo buddho atho subāhu;</p>
 <p class="viet">Sumbha, Subha, Methula,<br>Atthama, Athassumegha,<br>Anigha, Sudatha<br>Chư vị Ðộc Giác Phật,<br>Ðoạn trừ nguồn tái sanh.</p>
 <p class="viet">Hingu và Hinga<br>Chư vị Ðại Uy lực,<br>Hai ẩn sĩ Jali<br>Rồi đến Aṭṭhaka ,<br>Ðức Phật Kosala ,<br>Tiếp đến Subahu.</p>
@@ -134,20 +140,21 @@ Tiếp theo, bài kệ xướng lên hàng chục danh hiệu nữa. Dưới đ�
 | | Uposatha, Sundara, Saccanāma |
 | | Jeta, Jayanta, Paduma, Uppala, Padumuttara, Rakkhita, Pabbata, Mānatthaddha, Sobhita, Vītarāga, **Kaṇha** |
 
-¹ Bốn chữ *sacca, tatha, viraja, paṇḍita* (kệ Pāḷi 6.8) được bản Anh của Bhikkhu Sujato đọc là **tính từ** tán thán ba vị liền trước ("right and true, stainless and astute"); Chú giải không tách tên riêng cho bốn chữ này, nhưng bản Việt của Hòa thượng Thích Minh Châu lại chuyển như các danh hiệu ("các Ngài bậc Chân thực, Sống như chân, ly trần, Cũng là bậc Hiền triết"). Liệt kê ở đây để **không sót** chữ nào trong kệ; chưa đối chiếu dứt điểm là tên riêng hay lời tán thán.
+¹ Bốn chữ <span class="deva" lang="pi-Deva">सच्च, तथ, विरज, पण्डित</span> *sacca, tatha, viraja, paṇḍita* (kệ Pāḷi 6.8) được bản Anh của Bhikkhu Sujato đọc là **tính từ** tán thán ba vị liền trước ("right and true, stainless and astute"); Chú giải không tách tên riêng cho bốn chữ này, nhưng bản Việt của Hòa thượng Thích Minh Châu lại chuyển như các danh hiệu ("các Ngài bậc Chân thực, Sống như chân, ly trần, Cũng là bậc Hiền triết"). Liệt kê ở đây để **không sót** chữ nào trong kệ; chưa đối chiếu dứt điểm là tên riêng hay lời tán thán.
 
 ## Kết kinh
 
 Khép lại, Thế Tôn gom tất cả — những vị vừa xướng danh và cả những vị khác nữa — thành một lời mời đảnh lễ chung.
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MN116 7</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘एते च अञ्‍ञे च महानुभावा, पच्‍चेकबुद्धा भवनेत्तिखीणा। ते सब्बसङ्गातिगते महेसी, परिनिब्बुते वन्दथ अप्पमेय्ये’’ति॥</p>
 <p class="pali">Ete ca aññe ca mahānubhāvā, Paccekabuddhā bhavanettikhīṇā; Te sabbasaṅgātigate mahesī, Parinibbute vandatha appameyye”ti.</p>
 <p class="viet">Những vị này, vị khác<br>Là những bậc Ðộc Giác,<br>Những bậc Ðại Uy Lực,<br>Ðã đoạn nguồn tái sanh.</p>
 <p class="viet">Hãy đảnh lễ chư vị,<br>Ðại Ẩn sĩ vô lượng,<br>Ðã thắng mọi chiến trận,<br>Ðã đạt bát Niết-bàn.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn116/pli/ms" target="_blank" rel="noopener">mn116:7.1–7.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn116/vi/minh_chau" target="_blank" rel="noopener">mn116/vi/minh_chau</a>)</span>
 </div></div>
 
-Bản Pāḷi kết thúc bằng dòng *"Isigilisuttaṁ niṭṭhitaṁ chaṭṭhaṁ"* — Kinh Isigili chấm dứt, là bài thứ sáu (trong phẩm).
+Bản Pāḷi kết thúc bằng dòng <span class="deva" lang="pi-Deva">इसिगिलिसुत्तं निट्ठितं छट्ठं</span> *"Isigilisuttaṁ niṭṭhitaṁ chaṭṭhaṁ"* — Kinh Isigili chấm dứt, là bài thứ sáu (trong phẩm).
 
 ## Giải thích
 
@@ -157,7 +164,7 @@ Bản Pāḷi kết thúc bằng dòng *"Isigilisuttaṁ niṭṭhitaṁ chaṭ�
 
 **Theo Chú giải (Papañcasūdanī).** Bản Sớ giải thuật rằng năm trăm vị Độc Giác Phật ấy vốn là con của bà Padumavatī: trong một kiếp xa, một thiện nữ nhân cúng dường một vị Độc Giác Phật đóa sen cùng năm trăm phần bỏng gạo và nguyện sinh được năm trăm người con; đồng lúc, năm trăm người thợ săn nguyện được làm con bà. Về sau các vị hoàng tử ấy, khi vui chơi bên hồ sen trong ngự uyển, mỗi người ngồi trên một đóa sen quán chiếu lẽ tàn hoại mà chứng trí Độc Giác — với bài kệ "sống đời đơn độc, như sừng loài tê giác". Chính thời ấy các ngài trú trong núi, và cái tên Isigili khởi lên (theo Chú giải).
 
-**Nhiều "tên" trong bài kệ thật ra là lời tán thán.** Cũng theo Chú giải, một số chữ trong kệ không phải danh hiệu mà là lời khen phẩm hạnh: *Mānacchido* ("người đoạn ngã mạn") là lời tán thán vị **Bandhumā**; *antimadehadhārī* ("mang thân cuối cùng") tán thán vị **Bhāradvāja**; *anomanikkama* ("tinh tấn không sút kém") tán thán vị **Sayha**; *taṇhacchido* tán thán vị **Sikharī**; *vītarāga* tán thán vị **Maṅgala**; *suvimuttacitta* tán thán vị **Kaṇha**. Và câu kết "những vị này và những vị khác" (*ete ca aññe ca*) được giải rằng: vì trong năm trăm vị có nhiều vị trùng tên nhau (như bốn Ānanda, bốn Nanda, bốn Upananda), nên chỉ cần nêu các tên tiêu biểu là đã kể đủ cả năm trăm.
+**Nhiều "tên" trong bài kệ thật ra là lời tán thán.** Cũng theo Chú giải, một số chữ trong kệ không phải danh hiệu mà là lời khen phẩm hạnh: <span class="deva" lang="pi-Deva">मानच्छिदो</span> *Mānacchido* ("người đoạn ngã mạn") là lời tán thán vị **Bandhumā**; <span class="deva" lang="pi-Deva">अन्तिमदेहधारी</span> *antimadehadhārī* ("mang thân cuối cùng") tán thán vị **Bhāradvāja**; *anomanikkama* ("tinh tấn không sút kém") tán thán vị **Sayha**; <span class="deva" lang="pi-Deva">तण्हच्छिदो</span> *taṇhacchido* tán thán vị **Sikharī**; <span class="deva" lang="pi-Deva">वीतराग</span> *vītarāga* tán thán vị **Maṅgala**; *suvimuttacitta* tán thán vị **Kaṇha**. Và câu kết "những vị này và những vị khác" (*ete ca aññe ca*) được giải rằng: vì trong năm trăm vị có nhiều vị trùng tên nhau (như bốn Ānanda, bốn Nanda, bốn Upananda), nên chỉ cần nêu các tên tiêu biểu là đã kể đủ cả năm trăm.
 
 **Vì sao có một bài kinh chỉ để xướng danh?** Toàn bộ kinh không bàn một điểm giáo lý trừu tượng nào; nó bảo tồn ký ức về những bậc đã giác ngộ âm thầm và dạy người sau một thái độ: tôn kính, đảnh lễ các bậc "đã thắng mọi chiến trận, đã đạt bát Niết-bàn", dù các ngài không để lại giáo đoàn hay môn đồ.
 
