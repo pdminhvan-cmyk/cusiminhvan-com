@@ -21,6 +21,7 @@ draft: false
 Kinh mở ra ở một địa điểm ít gặp: Ujuññā, nơi có vườn nai (Lộc Uyển) tên Kaṇṇakatthala. Theo [Chú giải](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (Papañcasūdanī), Uruññā/Ujuññā vừa là tên xứ vừa là tên thành; vùng đất ấy được gọi là Migadāya (nơi ban sự an toàn cho loài thú). [Vua Pasenadi](/tra-cuu/pasenadi/) nước Kosala ghé qua vì có việc, rồi sai người đến đảnh lễ và báo trước rằng trưa sẽ tới hầu Phật.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN90 1–2</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">एवं मे सुतं – एकं समयं भगवा उरुञ्‍ञायं विहरति कण्णकत्थले मिगदाये। तेन खो पन समयेन राजा पसेनदि कोसलो उरुञ्‍ञं अनुप्पत्तो होति केनचिदेव करणीयेन। अथ खो राजा पसेनदि कोसलो अञ्‍ञतरं पुरिसं आमन्तेसि – ‘‘एहि त्वं, अम्भो पुरिस, येन भगवा तेनुपसङ्कम; उपसङ्कमित्वा मम वचनेन भगवतो पादे सिरसा वन्दाहि, अप्पाबाधं अप्पातङ्कं लहुट्ठानं बलं फासुविहारं पुच्छ – ‘राजा, भन्ते, पसेनदि कोसलो भगवतो पादे सिरसा वन्दति, अप्पाबाधं अप्पातङ्कं लहुट्ठानं बलं फासुविहारं पुच्छती’ति। एवञ्‍च वदेहि – ‘अज्‍ज किर, भन्ते, राजा पसेनदि कोसलो पच्छाभत्तं भुत्तपातरासो भगवन्तं दस्सनाय उपसङ्कमिस्सती’’’ति।</p>
 <p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā uruññāyaṁ viharati kaṇṇakatthale migadāye. Tena kho pana samayena rājā pasenadi kosalo uruññaṁ anuppatto hoti kenacideva karaṇīyena. Atha kho rājā pasenadi kosalo aññataraṁ purisaṁ āmantesi: “ehi tvaṁ, ambho purisa, yena bhagavā tenupasaṅkama; upasaṅkamitvā mama vacanena bhagavato pāde sirasā vandāhi, appābādhaṁ appātaṅkaṁ lahuṭṭhānaṁ balaṁ phāsuvihāraṁ puccha: ‘rājā, bhante, pasenadi kosalo bhagavato pāde sirasā vandati, appābādhaṁ appātaṅkaṁ lahuṭṭhānaṁ balaṁ phāsuvihāraṁ pucchatī’ti; evañca vadehi: ‘ajja kira, bhante, rājā pasenadi kosalo pacchābhattaṁ bhuttapātarāso bhagavantaṁ dassanāya upasaṅkamissatī’”ti.</p>
 <p class="viet">Một thời Thế Tôn trú tại Ujunna, gần vườn Lộc Uyển ở Kaṇṇakatthala .</p>
 <p class="viet">Lúc bấy giờ vua Pasenadi nước Kosala đi đến Ujunna có công việc. Rồi vua Pasenadi nước Kosala bảo một người</p>
@@ -28,7 +29,7 @@ Kinh mở ra ở một địa điểm ít gặp: Ujuññā, nơi có vườn nai
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn90/pli/ms" target="_blank" rel="noopener">mn90:1.1–2.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn90/vi/minh_chau" target="_blank" rel="noopener">mn90/vi/minh_chau</a>)</span>
 </div></div>
 
-Mấy nhân vật sẽ lần lượt xuất hiện: hai bà hoàng Somā và Sakulā (theo Chú giải là vợ vua), tướng quân Viḍūḍabha (con vua Pasenadi), Bà-la-môn Sañjaya dòng họ Ākāsa, và [tôn giả Ānanda](/tra-cuu/ananda/) hầu bên Phật. Kinh này là bài thứ mười, cũng là bài cuối, của **Phẩm Vua** (*Rājavagga*) — dòng kết ghi *"Kaṇṇakatthalasuttaṁ niṭṭhitaṁ dasamaṁ; Rājavaggo niṭṭhito catuttho"*.
+Mấy nhân vật sẽ lần lượt xuất hiện: hai bà hoàng Somā và Sakulā (theo Chú giải là vợ vua), tướng quân Viḍūḍabha (con vua Pasenadi), Bà-la-môn Sañjaya dòng họ Ākāsa, và [tôn giả Ānanda](/tra-cuu/ananda/) hầu bên Phật. Kinh này là bài thứ mười, cũng là bài cuối, của **Phẩm Vua** (<span class="deva" lang="pi-Deva">राजवग्ग</span> *Rājavagga*) — dòng kết ghi <span class="deva" lang="pi-Deva">कण्णकत्थलसुत्तं निट्ठितं दसमं; राजवग्गो निट्ठितो चतुत्थो</span> *"Kaṇṇakatthalasuttaṁ niṭṭhitaṁ dasamaṁ; Rājavaggo niṭṭhito catuttho"*.
 
 <img src="/images/posts/mn90-vua-yet-kien-v1.webp" alt="Minh hoạ: vua Pasenadi quỳ chắp tay yết kiến Đức Phật ngồi dưới gốc cây trong vườn Lộc Uyển Kaṇṇakatthala, có đàn nai và đoàn tùy tùng phía sau" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
@@ -37,8 +38,10 @@ Mấy nhân vật sẽ lần lượt xuất hiện: hai bà hoàng Somā và Sak
 Trước khi vào các câu hỏi lớn, kinh dừng lại ở một chi tiết đời thường. Nghe tin vua sắp đi, hai bà Somā và Sakulā tìm đến chỗ vua dùng bữa, xin vua nhân danh mình mà đảnh lễ và hỏi thăm sức khỏe Thế Tôn. Vua chuyển lời. Nhưng Phật không nhận ngay; Ngài hỏi vặn: hai bà ấy không nhờ được một người đưa tin nào khác sao? Vua phải thuật lại đầu đuôi, rồi Phật mới chúc hai bà an vui.
 
 <div class="kinh"><div class="kinh-head">Phật hỏi về người đưa tin - MN90 4</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘किं पन, महाराज, सोमा च भगिनी सकुला च भगिनी अञ्‍ञं दूतं नालत्थु’’न्ति?</p>
 <p class="pali">“Kiṁ pana, mahārāja, somā ca bhaginī sakulā ca bhaginī aññaṁ dūtaṁ nālatthun”ti?</p>
 <p class="viet">—Thưa Ðại vương, vì sao hai chị em Soma và Sakula lại không có thể nhờ một vị đưa tin khác?</p>
+<p class="pali-deva" lang="pi-Deva">‘‘सुखिनियो होन्तु ता, महाराज, सोमा च भगिनी सकुला च भगिनी’’ति।</p>
 <p class="pali">“Sukhiniyo hontu tā, mahārāja, somā ca bhaginī sakulā ca bhaginī”ti.</p>
 <p class="viet">—Thưa Ðại vương, mong rằng hai chị em Soma và Sakula được hạnh phúc!</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn90/pli/ms" target="_blank" rel="noopener">mn90:4.3–4.9</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn90/vi/minh_chau" target="_blank" rel="noopener">mn90/vi/minh_chau</a>)</span>
@@ -51,6 +54,7 @@ Thoạt nghe như lời khách sáo, nhưng Chú giải cho câu hỏi ấy mộ
 Vào chuyện chính, vua thưa rằng có người đồn Sa-môn Gotama từng nói: *không một Sa-môn hay Bà-la-môn nào toàn tri, toàn kiến, chứng được tri kiến viên mãn*. Vua muốn biết những người truyền câu ấy có nói đúng lời Phật hay đã xuyên tạc.
 
 <div class="kinh"><div class="kinh-head">Lời đồn về nhất thiết trí - MN90 5</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘सुतं मेतं, भन्ते, समणो गोतमो एवमाह – ‘नत्थि सो समणो वा ब्राह्मणो वा यो सब्बञ्‍ञू सब्बदस्सावी अपरिसेसं ञाणदस्सनं पटिजानिस्सति, नेतं ठानं विज्‍जती’ति। ये ते, भन्ते, एवमाहंसु – ‘समणो गोतमो एवमाह – नत्थि सो समणो वा ब्राह्मणो वा यो सब्बञ्‍ञू सब्बदस्सावी अपरिसेसं ञाणदस्सनं पटिजानिस्सति, नेतं ठानं विज्‍जती’ति; कच्‍चि ते, भन्ते, भगवतो वुत्तवादिनो, न च भगवन्तं अभूतेन अब्भाचिक्खन्ति, धम्मस्स चानुधम्मं ब्याकरोन्ति, न च कोचि सहधम्मिको वादानुवादो गारय्हं ठानं आगच्छती’’ति? ‘‘ये ते, महाराज, एवमाहंसु – ‘समणो गोतमो एवमाह – नत्थि सो समणो वा ब्राह्मणो वा यो सब्बञ्‍ञू सब्बदस्सावी अपरिसेसं ञाणदस्सनं पटिजानिस्सति, नेतं ठानं विज्‍जती’ति; न मे ते वुत्तवादिनो, अब्भाचिक्खन्ति च पन मं ते असता अभूतेना’’ति।</p>
 <p class="pali">“sutaṁ metaṁ, bhante, samaṇo gotamo evamāha: ‘natthi so samaṇo vā brāhmaṇo vā yo sabbaññū sabbadassāvī aparisesaṁ ñāṇadassanaṁ paṭijānissati, netaṁ ṭhānaṁ vijjatī’ti. Ye te, bhante, evamāhaṁsu: ‘samaṇo gotamo evamāha—natthi so samaṇo vā brāhmaṇo vā yo sabbaññū sabbadassāvī aparisesaṁ ñāṇadassanaṁ paṭijānissati, netaṁ ṭhānaṁ vijjatī’ti; kacci te, bhante, bhagavato vuttavādino, na ca bhagavantaṁ abhūtena abbhācikkhanti, dhammassa cānudhammaṁ byākaronti, na ca koci sahadhammiko vādānuvādo gārayhaṁ ṭhānaṁ āgacchatī”ti? “Ye te, mahārāja, evamāhaṁsu: ‘samaṇo gotamo evamāha—natthi so samaṇo vā brāhmaṇo vā yo sabbaññū sabbadassāvī aparisesaṁ ñāṇadassanaṁ paṭijānissati, netaṁ ṭhānaṁ vijjatī’ti; na me te vuttavādino, abbhācikkhanti ca pana maṁ te asatā abhūtenā”ti.</p>
 <p class="viet">—Bạch Thế Tôn, con có nghe như sau: “Sa-môn Gotama có nói: “Không có một Sa-môn hay một Bà-la-môn nào toàn tri, toàn kiến, có thể tự cho là chứng được tri kiến viên mãn; sự tình như vậy không thể xảy ra”. Bạch Thế Tôn, những ai nói như sau: “Sa-môn Gotama có nói: “Không có một Sa-môn hay Bà-la-môn nào toàn tri, toàn kiến có thể cho là chứng được tri kiến viên mãn; sự tình như vậy không thể xảy ra”, bạch Thế Tôn, có phải những vị ấy nói lời Thế Tôn nói, họ không xuyên tạc Thế Tôn, không đúng như thật; họ giải thích pháp đúng pháp và những ai nói hợp pháp, đúng pháp sẽ không có cơ hội để chỉ trích hay không?</p>
 <p class="viet">—Thưa Ðại vương, những ai nói như sau: “Sa-môn Gotama có nói: “Không có một Sa-môn hay Bà-la-môn nào toàn tri, toàn kiến, có thể cho là chứng được tri kiến viên mãn; sự tình như vậy không thể xảy ra”, những vị nói như vậy không nói đúng lời Ta nói, và họ xuyên tạc Ta một cách hư ngụy, không đúng sự thật.</p>
@@ -62,23 +66,25 @@ Phật đáp gọn: những người ấy **không** nói đúng lời Ngài, m�
 Rồi vua trở lại với Phật, nêu một khả năng rất tinh tế: biết đâu Thế Tôn nói về một điều mà người ta lại gán cho điều khác; vậy chính xác Ngài đã nói gì? Chỗ này là lõi của cả câu hỏi.
 
 <div class="kinh"><div class="kinh-head">Điều Phật thật sự nói - MN90 8</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">अथ खो राजा पसेनदि कोसलो भगवन्तं एतदवोच – ‘‘सिया नु खो, भन्ते, भगवता अञ्‍ञदेव किञ्‍चि सन्धाय भासितं, तञ्‍च जनो अञ्‍ञथापि पच्‍चागच्छेय्य। यथा कथं पन, भन्ते, भगवा अभिजानाति वाचं भासिता’’ति? ‘‘एवं खो अहं, महाराज, अभिजानामि वाचं भासिता – ‘नत्थि सो समणो वा ब्राह्मणो वा यो सकिदेव सब्बं ञस्सति, सब्बं दक्खिति, नेतं ठानं विज्‍जती’’’ति।</p>
 <p class="pali">Atha kho rājā pasenadi kosalo bhagavantaṁ etadavoca: “siyā nu kho, bhante, bhagavatā aññadeva kiñci sandhāya bhāsitaṁ, tañca jano aññathāpi paccāgaccheyya. Yathā kathaṁ pana, bhante, bhagavā abhijānāti vācaṁ bhāsitā”ti? “Evaṁ kho ahaṁ, mahārāja, abhijānāmi vācaṁ bhāsitā: ‘natthi so samaṇo vā brāhmaṇo vā yo sakideva sabbaṁ ñassati, sabbaṁ dakkhiti, netaṁ ṭhānaṁ vijjatī’”ti.</p>
 <p class="viet">—Bạch Thế Tôn, rất có thể những điều Thế Tôn nói về một vấn đề khác, được người ta gán vào một vấn đề khác. Bạch Thế Tôn, liên hệ vấn đề gì Thế Tôn tự xem là nói những lời nói ấy?</p>
 <p class="viet">—Thưa Ðại vương, Ta tự xem là đã nói những lời như sau: “Không có một Sa-môn hay Bà-la-môn nào có thể trong một lúc, biết hoàn toàn và thấy hoàn toàn, không thể có sự tình như vậy”.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn90/pli/ms" target="_blank" rel="noopener">mn90:8.1–8.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn90/vi/minh_chau" target="_blank" rel="noopener">mn90/vi/minh_chau</a>)</span>
 </div></div>
 
-Khác biệt nằm ở ba chữ **"trong một lúc"** (Pāḷi *sakideva*). Lời đồn bỏ mất ba chữ ấy, biến thành "Phật phủ nhận có toàn tri". Điều Phật thật sự nói là: không ai có thể **trong một lúc** — chỉ bằng một lần hướng tâm — mà biết hết và thấy hết mọi điều. Theo Chú giải, dù khởi lên ý "ta sẽ biết toàn bộ quá khứ chỉ bằng một tâm duy nhất" thì cũng chỉ biết được một phần; hiện tại và vị lai cũng vậy. Đây là nhận xét về cách thức của nhận biết, không phải lời chối bỏ trí tuệ giác ngộ.
+Khác biệt nằm ở ba chữ **"trong một lúc"** (Pāḷi <span class="deva" lang="pi-Deva">सकिदेव</span> *sakideva*). Lời đồn bỏ mất ba chữ ấy, biến thành "Phật phủ nhận có toàn tri". Điều Phật thật sự nói là: không ai có thể **trong một lúc** — chỉ bằng một lần hướng tâm — mà biết hết và thấy hết mọi điều. Theo Chú giải, dù khởi lên ý "ta sẽ biết toàn bộ quá khứ chỉ bằng một tâm duy nhất" thì cũng chỉ biết được một phần; hiện tại và vị lai cũng vậy. Đây là nhận xét về cách thức của nhận biết, không phải lời chối bỏ trí tuệ giác ngộ.
 
 ## Câu hỏi 2: bốn giai cấp có khác nhau về tu chứng?
 
-Vua tán thán rằng Thế Tôn nói "có nhân duyên" (*heturūpaṁ, saheturūpaṁ*), rồi nêu câu hỏi thứ hai: có bốn giai cấp — Sát-đế-lị, Bà-la-môn, Phệ-xá, Thủ-đà — giữa chúng có gì khác biệt chăng?
+Vua tán thán rằng Thế Tôn nói "có nhân duyên" (<span class="deva" lang="pi-Deva">हेतुरूपं, सहेतुरूपं</span> *heturūpaṁ, saheturūpaṁ*), rồi nêu câu hỏi thứ hai: có bốn giai cấp — Sát-đế-lị, Bà-la-môn, Phệ-xá, Thủ-đà — giữa chúng có gì khác biệt chăng?
 
 ### Hai giai cấp chỉ "tối thượng" ở phép xã giao
 
 Câu đáp đầu tiên của Phật chỉ nói đến mặt xã hội của đời này: trong bốn giai cấp, hai giai cấp Sát-đế-lị và Bà-la-môn được coi là tối thượng về mặt xưng hô, đón tiếp, chắp tay.
 
 <div class="kinh"><div class="kinh-head">Bốn giai cấp - MN90 9</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘चत्तारोमे, महाराज, वण्णा – खत्तिया, ब्राह्मणा, वेस्सा, सुद्दा। इमेसं खो, महाराज, चतुन्‍नं वण्णानं द्वे वण्णा अग्गमक्खायन्ति – खत्तिया च ब्राह्मणा च – यदिदं अभिवादनपच्‍चुट्ठानअञ्‍जलिकम्मसामीचिकम्मानी’’ति</p>
 <p class="pali">“Cattārome, mahārāja, vaṇṇā— khattiyā, brāhmaṇā, vessā, suddā. Imesaṁ kho, mahārāja, catunnaṁ vaṇṇānaṁ dve vaṇṇā aggamakkhāyanti— khattiyā ca brāhmaṇā ca— yadidaṁ abhivādanapaccuṭṭhānaañjalikammasāmīcikammānī”ti.</p>
 <p class="viet">—Thưa Ðại vương, có bốn giai cấp này: Sát-đế-lị, Bà-la-môn, Phệ-xá và Thủ-đà. Thưa Ðại vương, giữa bốn giai cấp này, hai giai cấp Sát-đế-lị và Bà-la-môn được xem là tối thượng về xưng hô; hai giai cấp kia từ chỗ ngồi đứng dậy, chắp tay và giúp đỡ họ các công việc.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn90/pli/ms" target="_blank" rel="noopener">mn90:9.4–9.8</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn90/vi/minh_chau" target="_blank" rel="noopener">mn90/vi/minh_chau</a>)</span>
@@ -88,15 +94,17 @@ Câu đáp đầu tiên của Phật chỉ nói đến mặt xã hội của đ�
 
 ### "Con hỏi về đời sau": năm tinh cần chi
 
-Vua chặn lại ngay: ngài không hỏi chuyện hiện tại mà hỏi chuyện **đời sau**. Phật liền chuyển trục câu chuyện khỏi dòng dõi, sang **năm tinh cần chi** (*padhāniyaṅga*) — năm điều kiện của sự tu tập mà bất cứ ai cũng có thể hội đủ.
+Vua chặn lại ngay: ngài không hỏi chuyện hiện tại mà hỏi chuyện **đời sau**. Phật liền chuyển trục câu chuyện khỏi dòng dõi, sang **năm tinh cần chi** (<span class="deva" lang="pi-Deva">पधानियङ्ग</span> *padhāniyaṅga*) — năm điều kiện của sự tu tập mà bất cứ ai cũng có thể hội đủ.
 
 <div class="kinh"><div class="kinh-head">Hỏi về đời sau - MN90 10</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘नाहं, भन्ते, भगवन्तं दिट्ठधम्मिकं पुच्छामि; सम्परायिकाहं, भन्ते, भगवन्तं पुच्छामि। चत्तारोमे, भन्ते, वण्णा – खत्तिया, ब्राह्मणा, वेस्सा, सुद्दा। इमेसं नु खो, भन्ते, चतुन्‍नं वण्णानं सिया विसेसो सिया नानाकरण’’न्ति?</p>
 <p class="pali">“Nāhaṁ, bhante, bhagavantaṁ diṭṭhadhammikaṁ pucchāmi; samparāyikāhaṁ, bhante, bhagavantaṁ pucchāmi. Cattārome, bhante, vaṇṇā— khattiyā, brāhmaṇā, vessā, suddā. Imesaṁ nu kho, bhante, catunnaṁ vaṇṇānaṁ siyā viseso siyā nānākaraṇan”ti?</p>
 <p class="viet">—Bạch Thế Tôn, con không hỏi về hiện tại. Bạch Thế Tôn, con hỏi về tương lai. Bạch Thế Tôn, có bốn giai cấp này: Sát-đế-lị, Bà-la-môn, Phệ-xá và Thủ-đà. Bạch Thế Tôn, trong bốn giai cấp này, có những khác biệt nào, sai biệt nào?</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn90/pli/ms" target="_blank" rel="noopener">mn90:10.1–10.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn90/vi/minh_chau" target="_blank" rel="noopener">mn90/vi/minh_chau</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Năm tinh cần chi - MN90 10</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘पञ्‍चिमानि, महाराज, पधानियङ्गानि। कतमानि पञ्‍च? इध, महाराज, भिक्खु सद्धो होति, सद्दहति तथागतस्स बोधिं – ‘इतिपि सो भगवा अरहं सम्मासम्बुद्धो विज्‍जाचरणसम्पन्‍नो सुगतो लोकविदू अनुत्तरो पुरिसदम्मसारथि सत्था देवमनुस्सानं बुद्धो भगवा’ति; अप्पाबाधो होति अप्पातङ्को समवेपाकिनिया गहणिया समन्‍नागतो नातिसीताय नाच्‍चुण्हाय मज्झिमाय पधानक्खमाय; असठो होति अमायावी यथाभूतं अत्तानं आविकत्ता सत्थरि वा विञ्‍ञूसु वा सब्रह्मचारीसु; आरद्धवीरियो विहरति अकुसलानं धम्मानं पहानाय, कुसलानं धम्मानं उपसम्पदाय, थामवा दळ्हपरक्‍कमो अनिक्खित्तधुरो कुसलेसु धम्मेसु; पञ्‍ञवा होति उदयत्थगामिनिया पञ्‍ञाय समन्‍नागतो अरियाय निब्बेधिकाय सम्मादुक्खक्खयगामिनिया – इमानि खो, महाराज, पञ्‍च पधानियङ्गानि।</p>
 <p class="pali">“Pañcimāni, mahārāja, padhāniyaṅgāni. Katamāni pañca? Idha, mahārāja, bhikkhu saddho hoti, saddahati tathāgatassa bodhiṁ: ‘itipi so bhagavā arahaṁ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṁ buddho bhagavā’ti; appābādho hoti appātaṅko samavepākiniyā gahaṇiyā samannāgato nātisītāya nāccuṇhāya majjhimāya padhānakkhamāya; asaṭho hoti amāyāvī yathābhūtaṁ attānaṁ āvikattā satthari vā viññūsu vā sabrahmacārīsu; āraddhavīriyo viharati akusalānaṁ dhammānaṁ pahānāya, kusalānaṁ dhammānaṁ upasampadāya, thāmavā daḷhaparakkamo anikkhittadhuro kusalesu dhammesu; paññavā hoti udayatthagāminiyā paññāya samannāgato ariyāya nibbedhikāya sammādukkhakkhayagāminiyā— imāni kho, mahārāja, pañca padhāniyaṅgāni.</p>
 <p class="viet">—Thưa Ðại vương, có năm tinh cần chi này. Thế nào là năm? Ở đây, thưa Ðại vương, Tỷ-kheo có lòng tin, tin tưởng sự giác ngộ của Như Lai: “Ðây là Thế Tôn, bậc A-la-hán, Chánh Ðẳng Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Ðiều Ngự Trượng Phu, Thiên Nhân Sư, Phật, Thế Tôn. Vị ấy ít bệnh, ít não, sự tiêu hóa được điều hòa, không lạnh quá, không nóng quá, trung bình, hợp với tinh tấn. Vị ấy không gian trá, không xảo trá, nêu rõ tự mình như chơn đối với bậc Ðạo sư, đối với các vị sáng suốt hay đối với các đồng Phạm hạnh. Vị ấy sống siêng năng, tinh tấn, từ bỏ các ác pháp, thành tựu các thiện pháp, kiên cố, kiên trì, không từ bỏ gánh nặng đối với thiện pháp. Vị ấy có trí tuệ, thành tựu trí tuệ về sự sanh diệt các pháp, với sự thể nhập của các bậc Thánh, đưa đến chơn chánh đoạn diệt các khổ đau”.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn90/pli/ms" target="_blank" rel="noopener">mn90:10.6–10.14</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn90/vi/minh_chau" target="_blank" rel="noopener">mn90/vi/minh_chau</a>)</span>
@@ -119,6 +127,7 @@ Phật kết: nếu cả bốn giai cấp đều thành tựu năm chi này thì
 Vua hỏi tiếp: vậy nếu bốn giai cấp cùng có đủ năm chi ấy thì còn khác biệt gì nữa? Phật đáp: khác ở **mức tinh cần**. Ngài nêu ví dụ hai con vật được khéo điều phục và hai con không được điều phục.
 
 <div class="kinh"><div class="kinh-head">Ví dụ con vật được điều phục - MN90 11</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘एत्थ खो नेसाहं, महाराज, पधानवेमत्ततं वदामि। सेय्यथापिस्सु, महाराज, द्वे हत्थिदम्मा वा अस्सदम्मा वा गोदम्मा वा सुदन्ता सुविनीता, द्वे हत्थिदम्मा वा अस्सदम्मा वा गोदम्मा वा अदन्ता अविनीता। तं किं मञ्‍ञसि, महाराज, ये ते द्वे हत्थिदम्मा वा अस्सदम्मा वा गोदम्मा वा सुदन्ता सुविनीता, अपि नु ते दन्ताव दन्तकारणं गच्छेय्युं, दन्ताव दन्तभूमिं सम्पापुणेय्यु’’न्ति?</p>
 <p class="pali">“Ettha kho nesāhaṁ, mahārāja, padhānavemattataṁ vadāmi. Seyyathāpissu, mahārāja, dve hatthidammā vā assadammā vā godammā vā sudantā suvinītā, dve hatthidammā vā assadammā vā godammā vā adantā avinītā. Taṁ kiṁ maññasi, mahārāja, ye te dve hatthidammā vā assadammā vā godammā vā sudantā suvinītā, api nu te dantāva dantakāraṇaṁ gaccheyyuṁ, dantāva dantabhūmiṁ sampāpuṇeyyun”ti?</p>
 <p class="viet">—Thưa Ðại vương, ở đây, Ta nói đến sự sai biệt trong tinh cần. Ví như, thưa Ðại vương, giữa những con voi đáng được điều phục, hay những con ngựa đáng được điều phục, hay những con bò đáng được điều phục, có hai con voi, hai con ngựa, hay hai con bò được khéo điều phục, được khéo huấn luyện, và có hai con voi, hai con ngựa, hay hai con bò không được khéo điều phục, không được khéo huấn luyện. Thưa Ðại Vương, Ðại vương nghĩ thế nào? Hai con voi, hai con ngựa, hay hai con bò được khéo điều phục, được khéo huấn luyện, có phải chúng được điều phục, đạt được khả năng điều phục (dantakaranam), chúng được điều phục, đạt được vị trí điều phục (dantabhumi)?</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn90/pli/ms" target="_blank" rel="noopener">mn90:11.5–11.8</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn90/vi/minh_chau" target="_blank" rel="noopener">mn90/vi/minh_chau</a>)</span>
@@ -134,9 +143,10 @@ Vua xác nhận: con vật được điều phục thì đạt tới chỗ của
 
 ### Cùng tinh cần chân chánh thì giải thoát không khác — ví dụ lửa từ bốn loại củi
 
-Câu gạn cuối của mạch này: nếu bốn giai cấp vừa có năm chi, vừa **tinh cần chân chánh** (*sammappadhāna*), thì còn khác gì không? Lần này Phật nói **không** có khác biệt nào — xét về giải thoát. Ngài ví bằng lửa nhen từ bốn loại củi khác nhau: củi sāla, lại củi sāla, củi xoài, củi udumbara.
+Câu gạn cuối của mạch này: nếu bốn giai cấp vừa có năm chi, vừa **tinh cần chân chánh** (<span class="deva" lang="pi-Deva">सम्मप्पधान</span> *sammappadhāna*), thì còn khác gì không? Lần này Phật nói **không** có khác biệt nào — xét về giải thoát. Ngài ví bằng lửa nhen từ bốn loại củi khác nhau: củi sāla, lại củi sāla, củi xoài, củi udumbara.
 
 <div class="kinh"><div class="kinh-head">Ví dụ lửa từ bốn loại củi - MN90 12</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘एत्थ खो नेसाहं, महाराज, न किञ्‍चि नानाकरणं वदामि – यदिदं विमुत्तिया विमुत्तिं। सेय्यथापि, महाराज, पुरिसो सुक्खं साककट्ठं आदाय अग्गिं अभिनिब्बत्तेय्य, तेजो पातुकरेय्य; अथापरो पुरिसो सुक्खं सालकट्ठं आदाय अग्गिं अभिनिब्बत्तेय्य, तेजो पातुकरेय्य; अथापरो पुरिसो सुक्खं अम्बकट्ठं आदाय अग्गिं अभिनिब्बत्तेय्य, तेजो पातुकरेय्य; अथापरो पुरिसो सुक्खं उदुम्बरकट्ठं आदाय अग्गिं अभिनिब्बत्तेय्य, तेजो पातुकरेय्य। तं किं मञ्‍ञसि, महाराज, सिया नु खो तेसं अग्गीनं नानादारुतो अभिनिब्बत्तानं किञ्‍चि नानाकरणं अच्‍चिया वा अच्‍चिं, वण्णेन वा वण्णं, आभाय वा आभ’’न्ति?</p>
 <p class="pali">“Ettha kho nesāhaṁ, mahārāja, na kiñci nānākaraṇaṁ vadāmi—yadidaṁ vimuttiyā vimuttiṁ. Seyyathāpi, mahārāja, puriso sukkhaṁ sākakaṭṭhaṁ ādāya aggiṁ abhinibbatteyya, tejo pātukareyya; athāparo puriso sukkhaṁ sālakaṭṭhaṁ ādāya aggiṁ abhinibbatteyya, tejo pātukareyya; athāparo puriso sukkhaṁ ambakaṭṭhaṁ ādāya aggiṁ abhinibbatteyya, tejo pātukareyya; athāparo puriso sukkhaṁ udumbarakaṭṭhaṁ ādāya aggiṁ abhinibbatteyya, tejo pātukareyya. Taṁ kiṁ maññasi, mahārāja, siyā nu kho tesaṁ aggīnaṁ nānādāruto abhinibbattānaṁ kiñci nānākaraṇaṁ acciyā vā acciṁ, vaṇṇena vā vaṇṇaṁ, ābhāya vā ābhan”ti?</p>
 <p class="viet">—Thưa Ðại vương, ta nói không có sự khác biệt gì về phương diện giải thoát đối với giải thoát. Ví như, thưa Ðại vương, một người đem củi khô từ cây sāla lại và nhen lửa, lửa sẽ hiện ra. Và một người khác đem củi khô từ cây sāla lại và nhen lửa, lửa sẽ hiện ra. Rồi có một người khác đem củi khô từ cây xoài lại và nhen lửa, lửa sẽ hiện ra. Rồi có một người khác đem củi khô từ cây udumbara lại và nhen lửa, lửa sẽ hiện ra. Thưa Ðại vương, Ðại vương nghĩ thế nào? Vì rằng các loại củi dùng để nhen lửa sai khác, vậy có những sai khác gì, giữa ngọn lửa với ngọn lửa, giữa màu sắc với màu sắc, giữa ánh sáng với ánh sáng?</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn90/pli/ms" target="_blank" rel="noopener">mn90:12.6–12.12</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn90/vi/minh_chau" target="_blank" rel="noopener">mn90/vi/minh_chau</a>)</span>
@@ -149,6 +159,7 @@ Vua đáp: ngọn lửa với ngọn lửa, màu sắc với màu sắc, ánh s�
 Vua hỏi sang một hướng khác: có chư Thiên không? Phật hỏi lại ý vua muốn hỏi gì; vua nói rõ mình muốn biết chư Thiên ấy có **sanh lại** tại đây hay không. Câu trả lời xoay quanh một chữ: **não hại tâm**.
 
 <div class="kinh"><div class="kinh-head">Chư Thiên nào sanh lại - MN90 13</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">किं पन, भन्ते, अत्थि देवा’’ति? ‘‘किं पन त्वं, महाराज, एवं वदेसि – ‘किं पन, भन्ते, अत्थि देवा’’’ति? ‘‘यदि वा ते, भन्ते, देवा आगन्तारो इत्थत्तं यदि वा अनागन्तारो इत्थत्तं’’? ‘‘ये ते, महाराज, देवा सब्याबज्झा ते देवा आगन्तारो इत्थत्तं, ये ते देवा अब्याबज्झा ते देवा अनागन्तारो इत्थत्त’’न्ति।</p>
 <p class="pali">Kiṁ pana, bhante, atthi devā”ti? “Kiṁ pana tvaṁ, mahārāja, evaṁ vadesi: ‘kiṁ pana, bhante, atthi devā’”ti? “Yadi vā te, bhante, devā āgantāro itthattaṁ yadi vā anāgantāro itthattaṁ”? “Ye te, mahārāja, devā sabyābajjhā te devā āgantāro itthattaṁ, ye te devā abyābajjhā te devā anāgantāro itthattan”ti.</p>
 <p class="viet">—Bạch Thế Tôn, Thế Tôn thuyết có nhân duyên, Thế Tôn thuyết liên hệ đến nhân duyên. Bạch Thế Tôn, nhưng có chư Thiên không?</p>
 <p class="viet">—Bạch Thế Tôn, không biết chư Thiên ấy có sanh lại tại đây không hay không sanh lại tại đây?</p>
@@ -161,6 +172,7 @@ Vua hỏi sang một hướng khác: có chư Thiên không? Phật hỏi lại 
 Nghe vậy, tướng quân Viḍūḍabha chen vào gạn: chư Thiên còn não hại tâm (còn sanh lại) có thể đánh đuổi, trục xuất chư Thiên không còn não hại tâm (không sanh lại) ra khỏi chỗ của họ chăng? Lúc này tôn giả Ānanda khởi một ý nghĩ rồi lên tiếng — chi tiết khiến đoạn kinh rất sống.
 
 <div class="kinh"><div class="kinh-head">Ý nghĩ của Ānanda - MN90 14</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">अथ खो आयस्मतो आनन्दस्स एतदहोसि – ‘‘अयं खो विटटूभो सेनापति रञ्‍ञो पसेनदिस्स कोसलस्स पुत्तो; अहं भगवतो पुत्तो। अयं खो कालो यं पुत्तो पुत्तेन मन्तेय्या’’ति। अथ खो आयस्मा आनन्दो विटटूभं सेनापतिं आमन्तेसि – ‘‘तेन हि, सेनापति, तं येवेत्थ पटिपुच्छिस्सामि; यथा ते खमेय्य तथा नं ब्याकरेय्यासि।</p>
 <p class="pali">Atha kho āyasmato ānandassa etadahosi: “ayaṁ kho viṭaṭūbho senāpati rañño pasenadissa kosalassa putto; ahaṁ bhagavato putto. Ayaṁ kho kālo yaṁ putto puttena manteyyā”ti. Atha kho āyasmā ānando viṭaṭūbhaṁ senāpatiṁ āmantesi: “tena hi, senāpati, taññevettha paṭipucchissāmi; yathā te khameyya tathā naṁ byākareyyāsi.</p>
 <p class="viet">Tôn giả Ānanda khởi lên ý nghĩ như sau: “Tướng quân Vidudabha này là con vua Pasenadi nước Kosala , ta là con Thế Tôn. Nay đã đến thời người con nói chuyện với người con”. Rồi Tôn giả Ānanda nói với tướng quân Vidudabha</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn90/pli/ms" target="_blank" rel="noopener">mn90:14.3–14.8</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn90/vi/minh_chau" target="_blank" rel="noopener">mn90/vi/minh_chau</a>)</span>
@@ -169,6 +181,7 @@ Nghe vậy, tướng quân Viḍūḍabha chen vào gạn: chư Thiên còn não
 Ānanda hỏi vặn Viḍūḍabha theo từng bước: trong lãnh thổ vua Pasenadi cai trị, vua có đuổi được một Sa-môn hay Bà-la-môn ra khỏi đó không? Có. Còn **ngoài** lãnh thổ vua không cai trị thì sao? Không. Tướng quân có từng nghe nói đến chư Thiên ở cõi trời Ba mươi ba (Đao Lợi) không? Có. Vậy vua Pasenadi có đuổi được [chư Thiên cõi Đao Lợi](/tra-cuu/tavatimsa/) không?
 
 <div class="kinh"><div class="kinh-head">Vua không thấy nổi chư Thiên - MN90 14</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘दस्सनम्पि, भो, राजा पसेनदि कोसलो देवे तावतिंसे नप्पहोति, कुतो पन तम्हा ठाना चावेस्सति वा पब्बाजेस्सति वा’’ति? ‘‘एवमेव खो, सेनापति, ये ते देवा सब्याबज्झा आगन्तारो इत्थत्तं ते देवा, ये ते देवा अब्याबज्झा अनागन्तारो इत्थत्तं ते देवे दस्सनायपि नप्पहोन्ति; कुतो पन तम्हा ठाना चावेस्सन्ति वा पब्बाजेस्सन्ति वा’’ति?</p>
 <p class="pali">“Dassanampi, bho, rājā pasenadi kosalo deve tāvatiṁse nappahoti, kuto pana tamhā ṭhānā cāvessati vā pabbājessati vā”ti? “Evameva kho, senāpati, ye te devā sabyābajjhā āgantāro itthattaṁ te devā, ye te devā abyābajjhā anāgantāro itthattaṁ te deve dassanāyapi nappahonti; kuto pana tamhā ṭhānā cāvessanti vā pabbājessanti vā”ti?</p>
 <p class="viet">—Thưa Tôn giả, vua Pasenadi nước Kosala không thể thấy chư Thiên ở cõi trời Ba mươi ba, làm sao vua lại có thể đánh đuổi hay trục xuất chư Thiên ở cõi trời Ba mươi ba ra khỏi chỗ ấy?</p>
 <p class="viet">—Cũng vậy, này Tướng quân, chư Thiên có não hại tâm, sanh lại tại đây, không có thể thấy được chư Thiên không có não hại tâm, không sanh lại tại đây, làm sao lại có thể đánh đuổi hay tẩn xuất chư Thiên không có não hại tâm, không sanh lại tại đây ra khỏi chỗ ấy được?</p>
@@ -179,9 +192,10 @@ Lập luận gọn mà sắc: vua còn không **thấy** nổi chư Thiên Đao 
 
 ## Câu hỏi 4: có Phạm thiên không?
 
-Bấy giờ vua mới hỏi vị Tỷ-kheo vừa nói là ai; Phật cho biết tên là Ānanda. Vua buột lời tán thán — chơi chữ trên chính cái tên (*ānanda* nghĩa là niềm vui): "Thật hân hoan thay! Thật hoan hỷ thay!" Rồi vua hỏi tiếp, lần này về Phạm thiên, và câu trả lời lặp đúng khuôn của câu hỏi về chư Thiên.
+Bấy giờ vua mới hỏi vị Tỷ-kheo vừa nói là ai; Phật cho biết tên là Ānanda. Vua buột lời tán thán — chơi chữ trên chính cái tên (<span class="deva" lang="pi-Deva">आनन्द</span> *ānanda* nghĩa là niềm vui): "Thật hân hoan thay! Thật hoan hỷ thay!" Rồi vua hỏi tiếp, lần này về Phạm thiên, và câu trả lời lặp đúng khuôn của câu hỏi về chư Thiên.
 
 <div class="kinh"><div class="kinh-head">Có Phạm thiên không - MN90 15</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘कोनामो अयं, भन्ते, भिक्खू’’ति? ‘‘आनन्दो नाम, महाराजा’’ति। ‘‘आनन्दो वत, भो, आनन्दरूपो वत, भो! हेतुरूपं, भन्ते, आयस्मा आनन्दो आह; सहेतुरूपं, भन्ते, आयस्मा आनन्दो आह। किं पन, भन्ते, अत्थि ब्रह्मा’’ति? ‘‘किं पन त्वं, महाराज, एवं वदेसि – ‘किं पन, भन्ते, अत्थि ब्रह्मा’’’ति? ‘‘यदि वा सो, भन्ते, ब्रह्मा आगन्ता इत्थत्तं, यदि वा अनागन्ता इत्थत्त’’न्ति? ‘‘यो सो, महाराज, ब्रह्मा सब्याबज्झो सो ब्रह्मा आगन्ता इत्थत्तं, यो सो ब्रह्मा अब्याबज्झो सो ब्रह्मा अनागन्ता इत्थत्त’’न्ति।</p>
 <p class="pali">“konāmo ayaṁ, bhante, bhikkhū”ti? “Ānando nāma, mahārājā”ti. “Ānando vata bho, ānandarūpo vata bho. Heturūpaṁ, bhante, āyasmā ānando āha; saheturūpaṁ, bhante, āyasmā ānando āha. Kiṁ pana, bhante, atthi brahmā”ti? “Kiṁ pana tvaṁ, mahārāja, evaṁ vadesi: ‘kiṁ pana, bhante, atthi brahmā’”ti? “Yadi vā so, bhante, brahmā āgantā itthattaṁ, yadi vā anāgantā itthattan”ti? “Yo so, mahārāja, brahmā sabyābajjho so brahmā āgantā itthattaṁ, yo so brahmā abyābajjho so brahmā anāgantā itthattan”ti.</p>
 <p class="viet">—Bạch Thế Tôn, Tỷ-kheo ấy tên gọi là gì?</p>
 <p class="viet">—Thưa Ðại vương, tên là Ānanda !</p>
@@ -198,6 +212,7 @@ Phạm thiên cũng vậy: còn não hại tâm thì còn trở lại cõi này,
 Giữa lúc ấy có người báo Bà-la-môn Sañjaya dòng họ Ākāsa đã tới. Vua quay sang hỏi chính Sañjaya: ai đã phổ biến câu chuyện trong nội cung? Sañjaya đổ cho tướng quân Viḍūḍabha; Viḍūḍabha lập tức đẩy ngược lại cho Sañjaya.
 
 <div class="kinh"><div class="kinh-head">Ai khơi chuyện - MN90 16</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘को नु खो, ब्राह्मण, इमं कथावत्थुं राजन्तेपुरे अब्भुदाहासी’’ति? ‘‘विटटूभो, महाराज, सेनापती’’ति। विटटूभो सेनापति एवमाह – ‘‘सञ्‍जयो, महाराज, ब्राह्मणो आकासगोत्तो’’ति।</p>
 <p class="pali">“ko nu kho, brāhmaṇa, imaṁ kathāvatthuṁ rājantepure abbhudāhāsī”ti? “Viṭaṭūbho, mahārāja, senāpatī”ti. Viṭaṭūbho senāpati evamāha: “sañjayo, mahārāja, brāhmaṇo ākāsagotto”ti.</p>
 <p class="viet">—Này Bà-la-môn, ai phổ biến câu chuyện này trong nội cung?</p>
 <p class="viet">—Tâu Ðại vương, tướng quân Vidudabha.</p>
@@ -209,9 +224,10 @@ Kinh để nguyên cảnh đổ qua đẩy lại ấy mà không phân xử. The
 
 ## Vua Pasenadi tổng kết và cáo từ
 
-Một người báo đã đến giờ dùng xe. Vua bèn tự điểm lại **bốn điều** mình đã hỏi và đều được Phật giải đáp vừa ý: nhất thiết trí, sự thanh tịnh của bốn giai cấp, chư Thiên (*adhideva*), và Phạm thiên (*adhibrahmā*). Đây chính là bộ khung của cả bài kinh, do chính người hỏi tóm lại.
+Một người báo đã đến giờ dùng xe. Vua bèn tự điểm lại **bốn điều** mình đã hỏi và đều được Phật giải đáp vừa ý: nhất thiết trí, sự thanh tịnh của bốn giai cấp, chư Thiên (*adhideva*), và Phạm thiên (<span class="deva" lang="pi-Deva">अधिब्रह्मा</span> *adhibrahmā*). Đây chính là bộ khung của cả bài kinh, do chính người hỏi tóm lại.
 
 <div class="kinh"><div class="kinh-head">Vua tổng kết - MN90 17</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘सब्बञ्‍ञुतं मयं, भन्ते, भगवन्तं अपुच्छिम्हा, सब्बञ्‍ञुतं भगवा ब्याकासि; तञ्‍च पनम्हाकं रुच्‍चति चेव खमति च, तेन चम्हा अत्तमना। चातुवण्णिसुद्धिं मयं, भन्ते, भगवन्तं अपुच्छिम्हा, चातुवण्णिसुद्धिं भगवा ब्याकासि; तञ्‍च पनम्हाकं रुच्‍चति चेव खमति च, तेन चम्हा अत्तमना। अधिदेवे मयं, भन्ते, भगवन्तं अपुच्छिम्हा, अधिदेवे भगवा ब्याकासि; तञ्‍च पनम्हाकं रुच्‍चति चेव खमति च, तेन चम्हा अत्तमना। अधिब्रह्मानं मयं, भन्ते, भगवन्तं अपुच्छिम्हा, अधिब्रह्मानं भगवा ब्याकासि; तञ्‍च पनम्हाकं रुच्‍चति चेव खमति च, तेन चम्हा अत्तमना। यं यदेव च मयं भगवन्तं अपुच्छिम्हा तं तदेव भगवा ब्याकासि; तञ्‍च पनम्हाकं रुच्‍चति चेव खमति च, तेन चम्हा अत्तमना। हन्द, च दानि मयं, भन्ते, गच्छाम; बहुकिच्‍चा मयं बहुकरणीया’’ति। ‘‘यस्सदानि त्वं, महाराज, कालं मञ्‍ञसी’’ति।</p>
 <p class="pali">“sabbaññutaṁ mayaṁ, bhante, bhagavantaṁ apucchimhā, sabbaññutaṁ bhagavā byākāsi; tañca panamhākaṁ ruccati ceva khamati ca, tena camhā attamanā. Cātuvaṇṇisuddhiṁ mayaṁ, bhante, bhagavantaṁ apucchimhā, cātuvaṇṇisuddhiṁ bhagavā byākāsi; tañca panamhākaṁ ruccati ceva khamati ca, tena camhā attamanā. Adhideve mayaṁ, bhante, bhagavantaṁ apucchimhā, adhideve bhagavā byākāsi; tañca panamhākaṁ ruccati ceva khamati ca, tena camhā attamanā. Adhibrahmānaṁ mayaṁ, bhante, bhagavantaṁ apucchimhā, adhibrahmānaṁ bhagavā byākāsi; tañca panamhākaṁ ruccati ceva khamati ca, tena camhā attamanā. Yaṁ yadeva ca mayaṁ bhagavantaṁ apucchimhā taṁ tadeva bhagavā byākāsi; tañca panamhākaṁ ruccati ceva khamati ca, tena camhā attamanā. Handa ca dāni mayaṁ, bhante, gacchāma; bahukiccā mayaṁ bahukaraṇīyā”ti. “Yassadāni tvaṁ, mahārāja, kālaṁ maññasī”ti.</p>
 <p class="viet">—Bạch Thế Tôn, chúng con đã hỏi Thế Tôn về nhất thiết trí. Thế Tôn đã trả lời về nhất thiết trí. Câu trả lời ấy làm cho chúng con thoải mái, được chúng con chấp nhận, nên chúng con hoan hỷ. Bạch Thế Tôn, chúng con đã hỏi Thế Tôn về sự thanh tịnh của bốn giai cấp. Thế Tôn đã trả lời cho chúng con về sự thanh tịnh của bốn giai cấp. Câu trả lời ấy làm cho chúng con thoải mái, được chúng con chấp nhận, nên chúng con hoan hỷ. Bạch Thế Tôn, chúng con hỏi Thế Tôn về chư Thiên (Adhideve) và Thế Tôn đã trả lời về chư Thiên. Câu trả lời ấy làm cho chúng con thoải mái, được chúng con chấp nhận nên chúng con hoan hỷ. Bạch Thế Tôn, chúng con hỏi Thế Tôn về Phạm thiên và Thế Tôn đã trả lời về Phạm thiên. Câu trả lời ấy làm cho chúng con thoải mái, được chúng con chấp nhận nên làm chúng con hoan hỷ. Bạch Thế Tôn, và những điều gì chúng con hỏi Thế Tôn, vấn đề ấy Thế Tôn đã trả lời, và câu trả lời ấy làm cho chúng con thoải mái, được chúng con chấp nhận nên chúng con hoan hỷ. Bạch Thế Tôn, nay chúng con phải đi. Chúng con có nhiều công việc, có nhiều phận sự phải làm.</p>
 <p class="viet">—Ðại vương hãy làm những gì Ðại vương nghĩ là hợp thời.</p>
@@ -223,12 +239,13 @@ Một người báo đã đến giờ dùng xe. Vua bèn tự điểm lại **b�
 Vua hoan hỷ, tín thọ lời Phật, đứng dậy đảnh lễ, giữ thân bên hữu hướng về Ngài rồi ra đi — đúng cách cáo từ của một người kính trọng bậc thầy.
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MN90 18</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">अथ खो राजा पसेनदि कोसलो भगवतो भासितं अभिनन्दित्वा अनुमोदित्वा उट्ठायासना भगवन्तं अभिवादेत्वा पदक्खिणं कत्वा पक्‍कामीति।</p>
 <p class="pali">Atha kho rājā pasenadi kosalo bhagavato bhāsitaṁ abhinanditvā anumoditvā uṭṭhāyāsanā bhagavantaṁ abhivādetvā padakkhiṇaṁ katvā pakkāmīti.</p>
 <p class="viet">Rồi vua Pasenadi nước Kosala hoan hỷ, tín thọ lời Thế Tôn dạy, từ chỗ ngồi đứng dậy, đảnh lễ Thế Tôn, thân bên hữu hướng về Ngài rồi ra đi.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn90/pli/ms" target="_blank" rel="noopener">mn90:18.1</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn90/vi/minh_chau" target="_blank" rel="noopener">mn90/vi/minh_chau</a>)</span>
 </div></div>
 
-Tiếp theo lời ấy là dòng kết thúc kinh — *"Kinh Kaṇṇakatthala, bài thứ mười, chấm dứt; Phẩm Vua, phẩm thứ tư, chấm dứt"* — rồi bài kệ tóm (*uddāna*) điểm tên mười bài của Phẩm Vua, trong đó Kaṇṇakatthala là bài cuối cùng:
+Tiếp theo lời ấy là dòng kết thúc kinh — *"Kinh Kaṇṇakatthala, bài thứ mười, chấm dứt; Phẩm Vua, phẩm thứ tư, chấm dứt"* — rồi bài kệ tóm (<span class="deva" lang="pi-Deva">उद्दान</span> *uddāna*) điểm tên mười bài của Phẩm Vua, trong đó Kaṇṇakatthala là bài cuối cùng:
 
 <div class="kinh"><div class="kinh-head">Kệ tóm Phẩm Vua - MN90 18–19</div><div class="kinh-body">
 <p class="pali">Kaṇṇakatthalasuttaṁ niṭṭhitaṁ dasamaṁ. Rājavaggo niṭṭhito catuttho. Tassuddānaṁ Ghaṭikāro raṭṭhapālo, maghadevo madhuriyaṁ; Bodhi aṅgulimālo ca, piyajātaṁ bāhitikaṁ; Dhammacetiyasuttañca, dasamaṁ kaṇṇakatthalaṁ.</p>
@@ -241,7 +258,7 @@ Tiếp theo lời ấy là dòng kết thúc kinh — *"Kinh Kaṇṇakatthala, 
 
 **2. Thước đo không nằm ở dòng dõi.** Câu hỏi về bốn giai cấp được vua đẩy từ "đời này" sang "đời sau", và Phật đáp bằng năm tinh cần chi — những điều kiện của tu tập, ai cũng có thể gây dựng. Chuỗi ba chặng dựng nên một bậc thang: hai giai cấp "tối thượng" chỉ là chuyện xã giao; khác nhau thật sự là ở **nỗ lực** (con vật được điều phục mới tới đích); và khi đã tinh cần chân chánh thì **giải thoát không khác** (lửa từ củi nào cũng là lửa). Với một ông vua và một thính chúng nặng óc giai cấp, đây là câu trả lời đi thẳng vào gốc.
 
-**3. "Não hại tâm" mới là ranh giới.** Hai câu hỏi về chư Thiên và Phạm thiên nhận cùng một đáp án: còn *sabyābajjha* (còn khổ não trong tâm) thì còn trở lại cõi này; *abyābajjha* (hết khổ não) thì không. Thần hay phạm thiên, địa vị cao tới đâu, cũng được phân định bằng cái tâm — chứ không bằng tầng trời đang ở. Lập luận này ăn khớp với phần bốn giai cấp: ở đâu thì cao–thấp cũng do phẩm chất bên trong.
+**3. "Não hại tâm" mới là ranh giới.** Hai câu hỏi về chư Thiên và Phạm thiên nhận cùng một đáp án: còn <span class="deva" lang="pi-Deva">सब्याबज्झ</span> *sabyābajjha* (còn khổ não trong tâm) thì còn trở lại cõi này; <span class="deva" lang="pi-Deva">अब्याबज्झ</span> *abyābajjha* (hết khổ não) thì không. Thần hay phạm thiên, địa vị cao tới đâu, cũng được phân định bằng cái tâm — chứ không bằng tầng trời đang ở. Lập luận này ăn khớp với phần bốn giai cấp: ở đâu thì cao–thấp cũng do phẩm chất bên trong.
 
 **4. Ānanda và nghệ thuật hỏi vặn.** Thay vì đáp thẳng câu gạn của Viḍūḍabha, Ānanda dẫn người đối thoại tự đi đến kết luận bằng một chuỗi câu hỏi về điều ông ta đã biết: quyền của vua chỉ tới ranh giới lãnh thổ, và vua còn chẳng thấy nổi chư Thiên Đao Lợi. Từ cái quen thuộc, ông ta buộc phải thừa nhận cái chưa quen. Chi tiết "con vua nói chuyện với con Phật" cho thấy ngài chọn thời điểm và tư thế đối thoại rất khéo.
 
@@ -249,7 +266,7 @@ Tiếp theo lời ấy là dòng kết thúc kinh — *"Kinh Kaṇṇakatthala, 
 
 Theo danh mục tương đương của SuttaCentral, MN90 có một bản song song **đầy đủ** trong Hán tạng là **[Trung A-hàm 212 — Kinh Nhất Thiết Trí (MA212)](/blog/ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh/)** — cùng một cuộc gặp giữa vua Pasenadi / Ba-tư-nặc và Đức Phật. Bản Hán khác bản Pāḷi ở vài điểm: Phật dời sang ngôi nhà lớn hướng Đông để vua gõ cửa; hai bà tên Hiền và Nguyệt (thay Somā và Sakulā); bốn giai cấp ghi là Sát-lị / Bà-la-môn / Cư sĩ / Công sư; câu hỏi giai cấp được tách thành nhiều vế (thêm ví dụ bốn sự chế ngự voi–ngựa–bò–người); và lời tổng kết của vua không kể riêng vế chư Thiên. Ngoài MA212, danh mục SuttaCentral không nêu bản song song nào khác cho bài kinh này.
 
-Phần Chú giải dẫn trong bài lấy từ bản Thái–Việt (*Papañcasūdanī*, kinh số 90) trên sudhamma.net; bản web không ghi số trang nên các chỗ dẫn chỉ ghi "theo Chú giải". Kho Chú giải Trung Bộ bản Việt của site hiện mới có các kinh đầu, phần MN90 **chưa đối chiếu** với bản PDF đầy đủ.
+Phần Chú giải dẫn trong bài lấy từ bản Thái–Việt (<span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī*, kinh số 90) trên sudhamma.net; bản web không ghi số trang nên các chỗ dẫn chỉ ghi "theo Chú giải". Kho Chú giải Trung Bộ bản Việt của site hiện mới có các kinh đầu, phần MN90 **chưa đối chiếu** với bản PDF đầy đủ.
 
 ## Tra cứu trong bài
 
@@ -266,7 +283,7 @@ Phần Chú giải dẫn trong bài lấy từ bản Thái–Việt (*Papañcas�
 
 - Pāḷi (Mahāsaṅgīti): [suttacentral.net/mn90/pli/ms](https://suttacentral.net/mn90/pli/ms)
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn90/vi/minh_chau](https://suttacentral.net/mn90/vi/minh_chau)
-- English — Bhikkhu Sujato, *At Kaṇṇakatthala*: [suttacentral.net/mn90/en/sujato](https://suttacentral.net/mn90/en/sujato)
+- English — Bhikkhu Sujato, <span class="deva" lang="pi-Deva">अत् कण्णकत्थल</span> *At Kaṇṇakatthala*: [suttacentral.net/mn90/en/sujato](https://suttacentral.net/mn90/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn90](https://suttacentral.net/mn90) (API parallels, tra ngày 25/10/2026) — Hán tạng: [Trung A-hàm 212 (MA212)](/blog/ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh/).
 - Chú giải (Papañcasūdanī), bản Thái–Việt — [Giải thích Kinh Kaṇṇakatthala (sudhamma.net)](https://sudhamma.net/chu-giai-thai-viet/kinh-so-90-giai-thich-kinh-ka%e1%b9%87%e1%b9%87akatthala.html).
 - Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (kho Chú giải của site mới có các kinh đầu; phần MN90 chưa đối chiếu với bản PDF này).
