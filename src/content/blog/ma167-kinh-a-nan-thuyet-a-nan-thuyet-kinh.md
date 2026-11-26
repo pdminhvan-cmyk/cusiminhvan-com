@@ -12,18 +12,19 @@ source: "SuttaCentral — Trung A-hàm 167 (A-nan Thuyết Kinh), Hán tạng Ta
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Tại [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng lâm](/tra-cuu/ky-vien/) thuộc [vườn Cấp cô độc](/tra-cuu/anathapindika/), [Tôn giả A-nan](/tra-cuu/ananda/) đem bài kệ **Bạt-địa-la-đế** (Pāḷi: *bhaddekaratta*, tức [Nhất Dạ Hiền Giả](/tra-cuu/nhat-da-hien-gia/)) và ý nghĩa của nó giảng cho chư Tỳ-kheo tụ họp ở giảng đường lúc ban đêm. Hừng sáng, một Tỳ-kheo đem chuyện bạch lên [Đức Phật](/tra-cuu/duc-phat/); Ngài cho người đi triệu A-nan đến mà hỏi lại từ đầu. A-nan đọc bài kệ dạy sống trọn vẹn với hiện tại — quá khứ đã qua, tương lai chưa đến — rồi **biệt thuyết sáu vế**: truy niệm và không truy niệm quá khứ, mong cầu và không mong cầu tương lai, chấp thọ và không chấp thọ pháp hiện tại, mỗi vế rà đủ [năm uẩn](/tra-cuu/ngu-uan/). Nghe xong, Thế Tôn khen "Lành thay" và xác nhận A-nan là người đệ tử "có mắt, có trí, có nghĩa, có pháp". Đây là bản Hán (<span class="han">阿難說經</span>) tương đương [MN132 - Kinh A-nan Nhất Dạ Hiền Giả](/blog/mn132-kinh-a-nan-nhat-da-hien-gia-anandabhaddekaratta/).
+> **Tóm tắt nhanh:** Tại [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng lâm](/tra-cuu/ky-vien/) thuộc [vườn Cấp cô độc](/tra-cuu/anathapindika/), [Tôn giả A-nan](/tra-cuu/ananda/) đem bài kệ **Bạt-địa-la-đế** (Pāḷi: *bhaddekaratta*, tức [Nhất Dạ Hiền Giả](/tra-cuu/nhat-da-hien-gia/)) và ý nghĩa của nó giảng cho chư Tỳ-kheo tụ họp ở giảng đường lúc ban đêm. Hừng sáng, một Tỳ-kheo đem chuyện bạch lên [Đức Phật](/tra-cuu/duc-phat/); Ngài cho người đi triệu A-nan đến mà hỏi lại từ đầu. A-nan đọc bài kệ dạy sống trọn vẹn với hiện tại — quá khứ đã qua, tương lai chưa đến — rồi **biệt thuyết sáu vế**: truy niệm và không truy niệm quá khứ, mong cầu và không mong cầu tương lai, chấp thọ và không chấp thọ pháp hiện tại, mỗi vế rà đủ [năm uẩn](/tra-cuu/ngu-uan/). Nghe xong, Thế Tôn khen "Lành thay" và xác nhận A-nan là người đệ tử "có mắt, có trí, có nghĩa, có pháp". Đây là bản Hán (<span class="han">阿難說經</span> <span class="hanviet-inline">(A-nan thuyết kinh)</span>) tương đương [MN132 - Kinh A-nan Nhất Dạ Hiền Giả](/blog/mn132-kinh-a-nan-nhat-da-hien-gia-anandabhaddekaratta/).
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN132 - Kinh A-nan Nhất Dạ Hiền Giả (Ānandabhaddekaratta)](/blog/mn132-kinh-a-nan-nhat-da-hien-gia-anandabhaddekaratta/). Ở cả hai bản, Đức Phật đều không có mặt lúc A-nan giảng; khác biệt lớn nhất là ở bản Pāḷi, chiều đến chính Ngài xuất thiền đi tới hội trường hỏi ai vừa giảng, nghe A-nan trình bày lại rồi **tự mình lặp lại trọn bài kệ cùng sáu vế** (trong đó vế hiện tại chuyển sang hai mươi thân kiến), còn bản Hán này thì Phật chỉ nghe một Tỳ-kheo bạch lại lúc hừng sáng, cho triệu A-nan đến hỏi, sau khi ấn khả thì **không lặp lại**, và vế hiện tại vẫn giữ công thức buông "hoan lạc – ham muốn – đắm trước – an trú" như hai thời kia.
 
 ## Bối cảnh
 
-Kinh mở ra ở [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng lâm](/tra-cuu/ky-vien/) (Kỳ-đà lâm) thuộc [vườn Cấp cô độc](/tra-cuu/anathapindika/). Nhân vật chính là [Tôn giả A-nan](/tra-cuu/ananda/) — thị giả của Phật — đang đứng lớp cho chư Tỳ-kheo. Bài này thuộc **Phẩm Căn Bản Phân Biệt** (<span class="han">根本分別品</span>) của Trung A-hàm; toàn kinh vỏn vẹn **772 chữ** (<span class="han">七百七十二字</span>) theo ghi chú cuối bản Hán, do ngài Cồ-đàm Tăng-già-đề-bà (Gautama Saṁghadeva) dịch sang Hán vào đời Đông Tấn (397–398).
+Kinh mở ra ở [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng lâm](/tra-cuu/ky-vien/) (Kỳ-đà lâm) thuộc [vườn Cấp cô độc](/tra-cuu/anathapindika/). Nhân vật chính là [Tôn giả A-nan](/tra-cuu/ananda/) — thị giả của Phật — đang đứng lớp cho chư Tỳ-kheo. Bài này thuộc **Phẩm Căn Bản Phân Biệt** (<span class="han">根本分別品</span> <span class="hanviet-inline">(căn bản phân biệt phẩm)</span>) của Trung A-hàm; toàn kinh vỏn vẹn **772 chữ** (<span class="han">七百七十二字</span> <span class="hanviet-inline">(thất bách thất thập nhị tự)</span>) theo ghi chú cuối bản Hán, do ngài Cồ-đàm Tăng-già-đề-bà (Gautama Saṁghadeva) dịch sang Hán vào đời Đông Tấn (397–398).
 
 Điểm đáng chú ý ngay ở câu mở: A-nan giảng "bài kệ Bạt-địa-la-đế và ý nghĩa của nó" (phần kệ tụng và phần phân tích) cho chư Tỳ-kheo **vào lúc ban đêm** — và lúc ấy Đức Phật không có mặt trong hội.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 167 ¶1–2</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊舍衛國，在勝林給孤獨園。爾時，尊者阿難為諸比丘夜集講堂，說跋地羅帝偈及其義也。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Xá-vệ quốc, tại thắng lâm Cấp Cô Độc viên. Nhĩ thời, tôn giả A-nan vị chư Tỳ-kheo dạ tập giảng đường, thuyết Bạt-địa-la-đế kệ cập kỳ nghĩa dã.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng lâm, vườn Cấp cô độc.</p>
 <p class="viet">Bấy giờ, Tôn giả A-nan nói bài kệ Bạt-địa-la-đế kệ và ý nghĩa của nó cho các Tỳ-kheo đang tụ họp tại giảng đường vào lúc ban đêm.</p>
@@ -38,6 +39,7 @@ Khác với bản Pāḷi (nơi chính Đức Phật xế chiều đến hội t
 
 <div class="kinh"><div class="kinh-head">Lời bạch lúc hừng sáng - MA 167 ¶3–4</div><div class="kinh-body">
 <p class="han">爾時，有一比丘過夜平旦，往詣佛所，稽首作禮，却坐一面，白曰：「世尊！彼尊者阿難為諸比丘夜集講堂，說跋地羅帝偈及其義也。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, hữu nhất Tỳ-kheo quá dạ bình đán, vãng nghệ Phật sở, khể thủ tác lễ, khước tọa nhất diện, bạch viết: “Thế Tôn! Bỉ tôn giả A-nan vị chư Tỳ-kheo dạ tập giảng đường, thuyết Bạt-địa-la-đế kệ cập kỳ nghĩa dã.</p>
 <p class="viet">Bấy giờ đêm đã qua, trời hừng sáng, có một Tỳ-kheo đi đến chỗ Đức Phật, cúi đầu đảnh lễ rồi ngồi xuống một bên mà bạch Phật, rằng:<br>“Bạch Đức Thế Tôn, Tôn giả A-nan có nói bài kệ Bạt-địa-la-đế kệ và ý nghĩa của nó cho các Tỳ-kheo tụ tập tại giảng đường vào lúc ban đêm.</p>
 <span class="kinh-cite">MA 167 - T26 0700a02–a05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma167/vi/tue_sy" target="_blank" rel="noopener">ma167/vi/tue_sy</a>)</span>
 </div></div>
@@ -48,6 +50,7 @@ Nghe vậy, Đức Thế Tôn bảo một vị Tỳ-kheo đi đến chỗ A-nan 
 
 <div class="kinh"><div class="kinh-head">Phật hỏi A-nan - MA 167 ¶9</div><div class="kinh-body">
 <p class="han">阿難！汝實為諸比丘夜集講堂，說跋地羅帝偈及其義耶？」尊者阿難答曰：「唯然。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan! Nhữ thật vị chư Tỳ-kheo dạ tập giảng đường, thuyết Bạt-địa-la-đế kệ cập kỳ nghĩa da?” Tôn giả A-nan đáp viết: “Duy nhiên.</p>
 <p class="viet">Này A-nan, có quả thật ông có nói bài kệ Bạt-địa-la-đế kệ cho các Tỳ-kheo tụ họp tại giảng đường vào lúc ban đêm chăng?”<br>Tôn giả A-nan đáp:<br>“Thật vậy, bạch Thế Tôn.</p>
 <span class="kinh-cite">MA 167 - T26 0700a10–a12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma167/vi/tue_sy" target="_blank" rel="noopener">ma167/vi/tue_sy</a>)</span>
 </div></div>
@@ -58,6 +61,7 @@ Nghe vậy, Đức Thế Tôn bảo một vị Tỳ-kheo đi đến chỗ A-nan 
 
 <div class="kinh"><div class="kinh-head">Bài kệ Bạt-địa-la-đế - MA 167 ¶10</div><div class="kinh-body">
 <p class="han">慎莫念過去，亦勿願未來，過去事已滅，未來復未至。現在所有法，彼亦當為思，念無有堅強，慧者覺如是。為作聖人行，孰知愁於死，我要不會彼，大苦災患終。如是行精進，晝夜無懈怠，是故常當說，跋地羅帝偈。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thận mạc niệm quá khứ, diệc vật nguyện vị lai, quá khứ sự dĩ diệt, vị lai phục vị chí. Hiện tại sở hữu pháp, bỉ diệc đương vi tư, niệm vô hữu kiên cường, tuệ giả giác như thị. Vi tác thánh nhân hành, thục tri sầu ư tử, ngã yếu bất hội bỉ, đại khổ tai hoạn chung. Như thị hành tinh tiến, trú dạ vô giải đãi, thị cố thường đương thuyết, Bạt-địa-la-đế kệ.</p>
 <p class="viet">Cẩn thận, đừng nghĩ quá khứ;<br>Tương lai cũng chớ mong cầu.<br>Quá khứ đã qua, đã mất,<br>Tương lai chưa đến, còn xa.<br>Hiện tại những gì đang có<br>Thì nên quán sát suy tư.<br>Niệm niệm mong manh không chắc,<br>Người khôn biết vậy nên tu.<br>Nếu có làm theo hạnh Thánh,<br>Ai hay nỗi chết ưu sầu.<br>Nhất định tránh xa sự chết;<br>Hiểm nguy, khổ lớn dứt trừ.<br>Như vậy thực hành tinh tấn,<br>Ngày đêm không chút biếng lười.<br>Vì vậy phải thường tụng đọc<br>Bạt-địa-la-đế kệ này.</p>
 <span class="kinh-cite">MA 167 - T26 0700a15–a22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma167/vi/tue_sy" target="_blank" rel="noopener">ma167/vi/tue_sy</a>)</span>
 </div></div>
@@ -74,6 +78,7 @@ Sau bài kệ, Phật hỏi A-nan từng vế, và A-nan tự đáp — đủ **
 
 <div class="kinh"><div class="kinh-head">Khung mẫu: truy niệm quá khứ - MA 167 ¶11–12</div><div class="kinh-body">
 <p class="han">阿難！云何比丘念過去耶？」尊者阿難答曰：「世尊！若有比丘樂過去色，欲、著、住，樂過去覺、想、行、識，欲、著、住，如是比丘念過去也。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan! Vân hà Tỳ-kheo niệm quá khứ da?” Tôn giả A-nan đáp viết: “Thế Tôn! Nhược hữu Tỳ-kheo lạc quá khứ sắc, dục, trước, trụ, lạc quá khứ giác, tưởng, hành, thức, dục, trước, trụ, như thị Tỳ-kheo niệm quá khứ dã.</p>
 <p class="viet">Này A-nan, thế nào là Tỳ-kheo truy niệm quá khứ?”<br>Tôn giả A-nan đáp:<br>“Thế Tôn, Tỳ-kheo hoan lạc sắc quá khứ, ham muốn, đắm trước, an trú. Hoan lạc thọ, tưởng, hành, thức quá khứ, ham muốn, đắm trước, an trú. Như vậy, đó là Tỳ-kheo truy niệm quá khứ.</p>
 <span class="kinh-cite">MA 167 - T26 0700a23–a26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma167/vi/tue_sy" target="_blank" rel="noopener">ma167/vi/tue_sy</a>)</span>
 </div></div>
@@ -90,11 +95,12 @@ Phủ định của vế 1: thêm chữ "không" vào từng động tác — **
 
 <div class="kinh"><div class="kinh-head">Không truy niệm quá khứ - MA 167 ¶13–14</div><div class="kinh-body">
 <p class="han">阿難！云何比丘不念過去？」尊者阿難答曰：「世尊！若比丘不樂過去色，不欲、不著、不住，不樂過去覺、想、行、識，不欲、不著、不住，如是比丘不念過去。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan! Vân hà Tỳ-kheo bất niệm quá khứ?” Tôn giả A-nan đáp viết: “Thế Tôn! Nhược Tỳ-kheo bất lạc quá khứ sắc, bất dục, bất trước, bất trụ, bất lạc quá khứ giác, tưởng, hành, thức, bất dục, bất trước, bất trụ, như thị Tỳ-kheo bất niệm quá khứ.</p>
 <p class="viet">A-nan, thế nào là Tỳ-kheo không truy niệm quá khứ?”<br>Tôn giả A-nan đáp:<br>“Thế Tôn, Tỳ-kheo không hoan lạc sắc quá khứ, không ham muốn, không đắm trước, không an trú. Không hoan lạc thọ, tưởng, hành, thức quá khứ, ham muốn, đắm trước, an trú. Như vậy gọi là Tỳ-kheo không truy niệm quá khứ.</p>
 <span class="kinh-cite">MA 167 - T26 0700a26–a29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma167/vi/tue_sy" target="_blank" rel="noopener">ma167/vi/tue_sy</a>)</span>
 </div></div>
 
-*Lưu ý bản dịch:* ở vế này, câu Việt ghi "Không hoan lạc thọ, tưởng, hành, thức quá khứ, **ham muốn, đắm trước, an trú**" — thiếu chữ "không" ở ba động tác sau; Hán là <span class="han">不樂過去覺、想、行、識，不欲、不著、不住</span> (đều có <span class="han">不</span> = "không"), tức "không ham muốn, không đắm trước, không an trú". Theo mạch kinh, cả năm uẩn đều phải phủ định đủ bốn động tác.
+*Lưu ý bản dịch:* ở vế này, câu Việt ghi "Không hoan lạc thọ, tưởng, hành, thức quá khứ, **ham muốn, đắm trước, an trú**" — thiếu chữ "không" ở ba động tác sau; Hán là <span class="han">不樂過去覺、想、行、識，不欲、不著、不住</span> <span class="hanviet-inline">(bất lạc quá khứ giác, tưởng, hành, thức, bất dục, bất trước, bất trụ)</span> (đều có <span class="han">不</span> <span class="hanviet-inline">(bất)</span> = "không"), tức "không ham muốn, không đắm trước, không an trú". Theo mạch kinh, cả năm uẩn đều phải phủ định đủ bốn động tác.
 
 ### 3. Mong cầu tương lai (¶15–16)
 
@@ -102,6 +108,7 @@ Khung chuyển sang thì tương lai: hoan lạc **sắc… thức ở tương l
 
 <div class="kinh"><div class="kinh-head">Mong cầu tương lai - MA 167 ¶15–16</div><div class="kinh-body">
 <p class="han">阿難！云何比丘願未來耶？」尊者阿難答曰：「世尊！若比丘樂未來色，欲、著、住，樂未來覺、想、行、識，欲、著、住，如是比丘願未來也。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan! Vân hà Tỳ-kheo nguyện vị lai da?” Tôn giả A-nan đáp viết: “Thế Tôn! Nhược Tỳ-kheo lạc vị lai sắc, dục, trước, trụ, lạc vị lai giác, tưởng, hành, thức, dục, trước, trụ, như thị Tỳ-kheo nguyện vị lai dã.</p>
 <p class="viet">A-nan, thế nào là Tỳ-kheo mong cầu tương lai?”<br>Tôn giả A-nan đáp:<br>“Thế Tôn, Tỳ-kheo hoan lạc sắc ở tương lai, ham muốn, đắm trước, an trú. Hoan lạc thọ, tưởng, hành, thức tương lai, ham muốn, đắm trước, an trú. Như vậy gọi là Tỳ-kheo mong cầu tương lai.</p>
 <span class="kinh-cite">MA 167 - T26 0700b01–b04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma167/vi/tue_sy" target="_blank" rel="noopener">ma167/vi/tue_sy</a>)</span>
 </div></div>
@@ -116,11 +123,12 @@ Khung chuyển sang thì tương lai: hoan lạc **sắc… thức ở tương l
 
 <div class="kinh"><div class="kinh-head">Chấp thọ pháp hiện tại - MA 167 ¶19–20</div><div class="kinh-body">
 <p class="han">阿難！云何比丘受現在法？」尊者阿難答曰：「世尊！若比丘樂現在色，欲、著、住，樂現在覺、想、行、識，欲、著、住，如是比丘受現在法。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan! Vân hà Tỳ-kheo thọ hiện tại pháp?” Tôn giả A-nan đáp viết: “Thế Tôn! Nhược Tỳ-kheo lạc hiện tại sắc, dục, trước, trụ, lạc hiện tại giác, tưởng, hành, thức, dục, trước, trụ, như thị Tỳ-kheo thọ hiện tại pháp.</p>
 <p class="viet">A-nan, thế nào là Tỳ-kheo chấp thủ pháp hiện tại?”<br>Tôn giả A-nan đáp:<br>“Thế Tôn, Tỳ-kheo hoan lạc sắc ở hiện tại, ham muốn, đắm trước, an trú. Hoan lạc thọ, tưởng, hành, thức ở hiện tại, ham muốn, đắm trước, an trú. Như vậy gọi là Tỳ-kheo chấp thọ pháp hiện tại.</p>
 <span class="kinh-cite">MA 167 - T26 0700b08–b11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma167/vi/tue_sy" target="_blank" rel="noopener">ma167/vi/tue_sy</a>)</span>
 </div></div>
 
-*Lưu ý bản dịch:* câu hỏi của Phật dùng chữ "chấp **thủ** pháp hiện tại", còn câu kết của A-nan lại ghi "chấp **thọ** pháp hiện tại"; Hán cả hai chỗ đều là <span class="han">受現在法</span> (<span class="han">受</span> = "thọ/nhận").
+*Lưu ý bản dịch:* câu hỏi của Phật dùng chữ "chấp **thủ** pháp hiện tại", còn câu kết của A-nan lại ghi "chấp **thọ** pháp hiện tại"; Hán cả hai chỗ đều là <span class="han">受現在法</span> <span class="hanviet-inline">(thọ hiện tại pháp)</span> (<span class="han">受</span> = "thọ/nhận").
 
 ### 6. Không chấp thọ pháp hiện tại (¶21–22)
 
@@ -128,11 +136,12 @@ Vế đúng cuối cùng: không hoan lạc, không ham muốn, không đắm tr
 
 <div class="kinh"><div class="kinh-head">Không chấp thọ pháp hiện tại - MA 167 ¶21–22</div><div class="kinh-body">
 <p class="han">阿難！云何比丘不受現在法？」尊者阿難答曰：「世尊！若比丘不樂現在色，不欲、不著、不住，不樂現在覺、想、行、識，不欲、不著、不住，如是比丘不受現在法。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan! Vân hà Tỳ-kheo bất thọ hiện tại pháp?” Tôn giả A-nan đáp viết: “Thế Tôn! Nhược Tỳ-kheo bất lạc hiện tại sắc, bất dục, bất trước, bất trụ, bất lạc hiện tại giác, tưởng, hành, thức, bất dục, bất trước, bất trụ, như thị Tỳ-kheo bất thọ hiện tại pháp.</p>
 <p class="viet">A-nan, thế nào là Tỳ-kheo không chấp thọ pháp hiện tại?”<br>Tôn giả A-nan đáp:<br>“Thế Tôn, Tỳ-kheo không hoan lạc sắc ở hiện tại, không ham muốn, không đắm trước, không an trú. Không hoan lạc thọ, tưởng, hành, thức ở hiện tại, không ham muốn, không đắm trước, không an trú. Như vậy gọi là Tỳ-kheo không chấp thọ pháp hiện tại.</p>
 <span class="kinh-cite">MA 167 - T26 0700b11–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma167/vi/tue_sy" target="_blank" rel="noopener">ma167/vi/tue_sy</a>)</span>
 </div></div>
 
-*Lưu ý bản dịch:* ngay sau câu này, bản Hán còn một câu A-nan tự kết: <span class="han">世尊！我以如是為諸比丘夜集講堂，說跋地羅帝偈及其義也</span> ("Bạch Thế Tôn, con đã vì chư Tỳ-kheo tụ ở giảng đường ban đêm mà giảng bài kệ Bạt-địa-la-đế và ý nghĩa của nó như vậy") — bản dịch Việt lược câu này.
+*Lưu ý bản dịch:* ngay sau câu này, bản Hán còn một câu A-nan tự kết: <span class="han">世尊！我以如是為諸比丘夜集講堂，說跋地羅帝偈及其義也</span> <span class="hanviet-inline">(Thế Tôn! Ngã dĩ như thị vị chư Tỳ-kheo dạ tập giảng đường, thuyết Bạt-địa-la-đế kệ cập kỳ nghĩa dã)</span> ("Bạch Thế Tôn, con đã vì chư Tỳ-kheo tụ ở giảng đường ban đêm mà giảng bài kệ Bạt-địa-la-đế và ý nghĩa của nó như vậy") — bản dịch Việt lược câu này.
 
 ### Bảng tổng hợp sáu vế
 
@@ -151,6 +160,7 @@ Nghe A-nan trình bày xong, Đức Thế Tôn quay sang bảo chư Tỳ-kheo, t
 
 <div class="kinh"><div class="kinh-head">Phật tán thán - MA 167 ¶23–24</div><div class="kinh-body">
 <p class="han">善哉！善哉！我弟子中有眼、有智、有義、有法。所以者何？謂弟子在師面前如是句、如是文廣說此義，實如阿難比丘所說，汝等應當如是受持。所以者何？此說觀義應如是也。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiện tai! Thiện tai! Ngã đệ tử trung hữu nhãn, hữu trí, hữu nghĩa, hữu pháp. Sở dĩ giả hà? Vị đệ tử tại sư diện tiền như thị cú, như thị văn quảng thuyết thử nghĩa, thật như A-nan Tỳ-kheo sở thuyết, nhữ đẳng ưng đương như thị thọ trì. Sở dĩ giả hà? Thử thuyết quán nghĩa ưng như thị dã.</p>
 <p class="viet">Lành thay! Lành thay! Đệ tử của Ta là người có mắt, có trí, có nghĩa, có pháp. Vì sao vậy? Vì là đệ tử, ngay trước mặt Tôn sư, mà diễn rộng ý nghĩa của văn cú như vậy. Đúng như những gì Tỳ-kheo A-nan đã nói, các ngươi hãy nên như vậy mà thọ trì. Vì sao vậy? Lời nói ấy và quán nghĩa đó phải như vậy.</p>
 <span class="kinh-cite">MA 167 - T26 0700b17–b21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma167/vi/tue_sy" target="_blank" rel="noopener">ma167/vi/tue_sy</a>)</span>
 </div></div>
@@ -163,6 +173,7 @@ Phật thuyết như vậy; Tôn giả A-nan và chư Tỳ-kheo nghe xong hoan h
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MA 167 ¶25</div><div class="kinh-body">
 <p class="han">佛說如是。尊者阿難及諸比丘，聞佛所說，歡喜奉行。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Tôn giả A-nan cập chư Tỳ-kheo, văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy, Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
 <span class="kinh-cite">MA 167 - T26 0700b21–b22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma167/vi/tue_sy" target="_blank" rel="noopener">ma167/vi/tue_sy</a>)</span>
 </div></div>
@@ -171,7 +182,7 @@ Phật thuyết như vậy; Tôn giả A-nan và chư Tỳ-kheo nghe xong hoan h
 
 **Vì sao gọi là "Bạt-địa-la-đế".** Bản Hán không dịch nghĩa mà **phiên âm** chữ Pāḷi *bhaddekaratta* thành "Bạt-địa-la-đế" (<span class="han">跋地羅帝</span>); HT. [Thích Minh Châu](/tra-cuu/thich-minh-chau/) trong bản Pāḷi dịch là "[Nhất Dạ Hiền Giả](/tra-cuu/nhat-da-hien-gia/)". Dù để nguyên âm hay dịch nghĩa, cái lõi bài kệ không đổi: đừng đuổi theo quá khứ đã mất, chớ mong cầu tương lai chưa đến, chỉ tỉnh giác quán sát pháp **hiện tại** — vì "niệm niệm mong manh không chắc" ([vô thường](/tra-cuu/vo-thuong/)), và cái chết có thể đến bất cứ lúc nào.
 
-**Một bài pháp do đệ tử giảng, được Phật xác nhận.** Điểm đặc sắc của cả MA167 lẫn MN132 là bài giảng không phải do Phật nói trước, mà do A-nan đứng lớp; Phật chỉ **ấn khả**. Lời khen trong bản Hán rất cô đọng: người đệ tử ấy "có mắt, có trí, có nghĩa, có pháp" (<span class="han">有眼、有智、有義、有法</span>) — thấy đúng, hiểu đúng, nắm được ý và nắm được pháp. Với một vị đa văn như A-nan, đây là sự thừa nhận đáng giá.
+**Một bài pháp do đệ tử giảng, được Phật xác nhận.** Điểm đặc sắc của cả MA167 lẫn MN132 là bài giảng không phải do Phật nói trước, mà do A-nan đứng lớp; Phật chỉ **ấn khả**. Lời khen trong bản Hán rất cô đọng: người đệ tử ấy "có mắt, có trí, có nghĩa, có pháp" (<span class="han">有眼、有智、有義、有法</span> <span class="hanviet-inline">(hữu nhãn, hữu trí, hữu nghĩa, hữu pháp)</span>) — thấy đúng, hiểu đúng, nắm được ý và nắm được pháp. Với một vị đa văn như A-nan, đây là sự thừa nhận đáng giá.
 
 **Sáu vế là một phép tu, không phải lý thuyết.** "Truy niệm quá khứ" không phải là nhớ lại — ký ức vẫn còn — mà là **hoan lạc, ham muốn, đắm trước, an trú** nơi năm uẩn đã qua; "mong cầu tương lai" cũng vậy với cái chưa đến. Buông được bốn động tác ấy thì tâm không bị quá khứ kéo lui hay tương lai lôi tới, mà an trú trong hiện tại.
 
