@@ -89,17 +89,17 @@ Cảnh Phật nhấn ngón chân xuống đất và cả cõi hiện ra trang ng
 
 ## Đọc tiếp
 
-- Các phần khác đang được biên soạn.
+- Phần sau: [Kinh Duy-Ma-Cật - Phẩm Phương Tiện (phần 2/13)](/blog/duy-ma-cat-02-pham-phuong-tien-t475/)
 
 ## Mục lục Kinh Duy-Ma-Cật
 
 1. **Phần 1. Phật Quốc** (bài này)
-2. Phần 2. Phương Tiện *(sắp đăng)*
-3. Phần 3. Đệ Tử *(sắp đăng)*
-4. Phần 4. Bồ Tát *(sắp đăng)*
-5. Phần 5. Văn Thù Thăm Bệnh *(sắp đăng)*
-6. Phần 6. Bất Tư Nghì *(sắp đăng)*
-7. Phần 7. Quán Chúng Sinh *(sắp đăng)*
+2. [Phần 2. Phương Tiện](/blog/duy-ma-cat-02-pham-phuong-tien-t475/)
+3. [Phần 3. Đệ Tử](/blog/duy-ma-cat-03-pham-de-tu-t475/)
+4. [Phần 4. Bồ Tát](/blog/duy-ma-cat-04-pham-bo-tat-t475/)
+5. [Phần 5. Văn Thù Thăm Bệnh](/blog/duy-ma-cat-05-pham-van-thu-tham-benh-t475/)
+6. [Phần 6. Bất Tư Nghì](/blog/duy-ma-cat-06-pham-bat-tu-nghi-t475/)
+7. [Phần 7. Quán Chúng Sinh](/blog/duy-ma-cat-07-pham-quan-chung-sinh-t475/)
 8. Phần 8. Phật Đạo *(sắp đăng)*
 9. Phần 9. Nhập Pháp Môn Bất Nhị *(sắp đăng)*
 10. Phần 10. Hương Tích Phật *(sắp đăng)*
