@@ -1,40 +1,27 @@
-NEXT: batch-10: làm 25 bài (mn136-dai-kinh-nghiep-phan-biet.md… / ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh.md…) rồi build→preview→prod→verify→push
+NEXT: batch-11: làm 12 bài (mn151-kinh-khat-thuc-thanh-tinh-pindapataparisuddhi.md… / sa280-kinh-tan-dau-thanh.md…) rồi build→preview→prod→verify→push
 # Ledger — cusiminhvan.com: Devanagari (Pāḷi) + phiên âm Hán-Việt (A-hàm)
 
 Repo: `workspace-builtwebsite/cusiminhvan-com`, branch `sample-deva-hanviet`. Chỉ deploy `--branch=preview-sample`. Chưa merge main.
 
 <!-- AUTO-START (cycle.js ghi, đừng sửa tay) -->
-## Trạng thái chạy liên tục (cập nhật 2026-11-26T06:53:17.637Z)
-- Đợt hiện tại: batch-10 — phase **merge**. Chuỗi lỗi liền: 0.
+## Trạng thái chạy liên tục (cập nhật 2026-11-26T07:02:43.215Z)
+- Đợt hiện tại: batch-11 — phase **merge**. Chuỗi lỗi liền: 0.
 - State đầy đủ (resume): `state.json`. Resume: `node scripts/cycle.js` (tự tiếp tục đúng phase; bài status done không làm lại).
 
 | Bài | Trạng thái | Commit | Lúc | Ghi chú |
 |---|---|---|---|---|
-| mn136-dai-kinh-nghiep-phan-biet.md | done | 3374e02 | 2026-11-26T06:48:56.838Z | khối 23, bỏ 2, inline 2 |
-| mn137-kinh-phan-biet-sau-xu-salayatanavibhanga.md | done | c97c109 | 2026-11-26T06:48:57.955Z | khối 20, bỏ 3, inline 23 |
-| mn138-kinh-tong-thuyet-va-biet-thuyet-uddesavibhanga.md | done | 0d2fe42 | 2026-11-26T06:48:58.845Z | khối 15, bỏ 1, inline 10 |
-| mn139-kinh-vo-tranh-phan-biet-aranavibhanga.md | done | af17083 | 2026-11-26T06:48:59.684Z | khối 21, bỏ 2, inline 82 |
-| mn140-kinh-gioi-phan-biet-dhatuvibhanga.md | done | 2fbfc37 | 2026-11-26T06:49:00.668Z | khối 27, bỏ 4, inline 16 |
-| mn141-kinh-phan-biet-ve-su-that-saccavibhanga.md | done | f1ba870 | 2026-11-26T06:49:01.654Z | khối 19, bỏ 5, inline 16 |
-| mn142-kinh-phan-biet-cung-duong-dakkhinavibhanga.md | done | 67d4a3a | 2026-11-26T06:49:02.733Z | khối 13, bỏ 2, inline 90 |
-| mn143-kinh-giao-gioi-cap-co-doc-anathapindikovada.md | done | adb09ac | 2026-11-26T06:49:03.759Z | khối 25, bỏ 0, inline 58 |
-| mn144-kinh-giao-gioi-channa-channovada.md | done | 26ca3a9 | 2026-11-26T06:49:04.763Z | khối 14, bỏ 0, inline 14 |
-| mn145-kinh-giao-gioi-phu-lau-na-punnovada.md | done | 42a0d0e | 2026-11-26T06:49:05.801Z | khối 10, bỏ 1, inline 15 |
-| mn146-kinh-giao-gioi-nandaka-nandakovada.md | done | e53021d | 2026-11-26T06:49:06.794Z | khối 15, bỏ 1, inline 3 |
-| mn147-tieu-kinh-giao-gioi-la-hau-la-cularahulovada.md | done | 2f7f659 | 2026-11-26T06:49:07.764Z | khối 14, bỏ 1, inline 45 |
-| mn148-kinh-sau-sau-chachakka.md | done | 52abf28 | 2026-11-26T06:49:08.775Z | khối 15, bỏ 4, inline 17 |
-| mn149-dai-kinh-sau-xu-mahasalayatanika.md | done | 6b1926e | 2026-11-26T06:49:09.771Z | khối 10, bỏ 3, inline 28 |
-| mn150-kinh-noi-cho-dan-nagaravinda-nagaravindeyya.md | done | ef4254f | 2026-11-26T06:49:10.660Z | khối 6, bỏ 0, inline 1 |
-| ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh.md | done | fbcc71a | 2026-11-26T06:49:12.056Z | khối 26, inline 15, tạm 5, □ 0 |
-| ma213-kinh-phap-trang-nghiem.md | done | 5b180dc | 2026-11-26T06:49:13.613Z | khối 21, inline 37, tạm 10, □ 0 |
-| ma214-kinh-ti-ha-de-ti-ha-de-kinh.md | done | bca7e72 | 2026-11-26T06:49:15.027Z | khối 18, inline 17, tạm 4, □ 0 |
-| ma216-kinh-ai-sanh-ai-sanh-kinh.md | done | 31ec42f | 2026-11-26T06:49:16.960Z | khối 16, inline 19, tạm 7, □ 1 |
-| ma217-kinh-bat-thanh-bat-thanh-kinh.md | done | ffb8893 | 2026-11-26T06:49:19.035Z | khối 11, inline 8, tạm 3, □ 1 |
-| ma221-kinh-tien-du-tien-du-kinh.md | done | 9a26081 | 2026-11-26T06:49:20.601Z | khối 15, inline 33, tạm 3, □ 0 |
-| sa58-kinh-am-can.md | done | 652a95c | 2026-11-26T06:49:22.046Z | khối 14, inline 8, tạm 4, □ 0 |
-| sa110-kinh-tat-gia.md | done | 2da7b0c | 2026-11-26T06:49:23.592Z | khối 22, inline 2, tạm 15, □ 1 |
-| sa236-kinh-thanh-tinh-khat-thuc-tru.md | done | 77b0cc2 | 2026-11-26T06:49:25.020Z | khối 5, inline 7, tạm 2, □ 0 |
-| sa276-kinh-nan-da-thuyet-phap.md | done | 0fe0a42 | 2026-11-26T06:49:26.886Z | khối 13, inline 6, tạm 6, □ 0 |
+| mn151-kinh-khat-thuc-thanh-tinh-pindapataparisuddhi.md | done | f99d373 | 2026-11-26T06:58:37.116Z | khối 12, bỏ 0, inline 25 |
+| mn152-kinh-can-tu-tap-indriyabhavana.md | done | 90d7f83 | 2026-11-26T06:58:37.982Z | khối 12, bỏ 3, inline 20 |
+| sa280-kinh-tan-dau-thanh.md | done | e5569c2 | 2026-11-26T06:58:39.331Z | khối 8, inline 4, tạm 3, □ 0 |
+| sa282-kinh-chu-can-tu.md | done | 658ff47 | 2026-11-26T06:58:40.723Z | khối 14, inline 16, tạm 3, □ 1 |
+| sa304-kinh-luc-luc.md | done | c011b61 | 2026-11-26T06:58:42.014Z | khối 7, inline 10, tạm 2, □ 0 |
+| sa305-kinh-luc-nhap-xu.md | done | 1dec143 | 2026-11-26T06:58:43.252Z | khối 7, inline 11, tạm 3, □ 0 |
+| sa311-kinh-phu-lan-na.md | done | 2c314e5 | 2026-11-26T06:58:44.692Z | khối 12, inline 5, tạm 4, □ 0 |
+| sa344-kinh-cau-hi-la.md | done | 2273d3a | 2026-11-26T06:58:46.236Z | khối 13, inline 3, tạm 2, □ 0 |
+| sa548-kinh-ma-thau-la.md | done | 4e837d4 | 2026-11-26T06:58:47.645Z | khối 14, inline 8, tạm 2, □ 0 |
+| sa803-kinh-an-na-ban-na-niem.md | done | 6112dab | 2026-11-26T06:58:49.306Z | khối 8, inline 8, tạm 2, □ 0 |
+| sa962-kinh-kien.md | done | 93e5a8e | 2026-11-26T06:58:50.758Z | khối 14, inline 5, tạm 4, □ 0 |
+| sa964-kinh-xuat-gia.md | done | f189d9e | 2026-11-26T06:58:52.525Z | khối 18, inline 4, tạm 3, □ 0 |
 
 ### Các đợt (chạy liên tục)
 - batch-4: done — OK 23 bài, fix 2 bài (tag pre-batch-4)
@@ -43,13 +30,14 @@ Repo: `workspace-builtwebsite/cusiminhvan-com`, branch `sample-deva-hanviet`. Ch
 - batch-7: done — OK 25 bài, fix 0 bài (tag pre-batch-7)
 - batch-8: done — OK 25 bài, fix 0 bài (tag pre-batch-8)
 - batch-9: done — OK 25 bài, fix 0 bài (tag pre-batch-9)
-- batch-10: merge
+- batch-10: done — OK 25 bài, fix 0 bài (tag pre-batch-10)
+- batch-11: merge
 
 ### Bỏ qua vĩnh viễn
 - mn0-gioi-thieu-tong-quan-kinh-trung-bo-majjhima-nikaya.md: batch-4: không thêm gì
 - ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh.md: batch-4: countErr 1
 
-### OPEN ITEMS — chữ □ / âm tạm đang trên production (2026-11-26T06:48:02.612Z)
+### OPEN ITEMS — chữ □ / âm tạm đang trên production (2026-11-26T06:57:47.685Z)
 - ma100-kinh-kho-am-kho-am-kinh.md: □ 鉾×1 | tạm: 陰=ấm (phân vân), 姉=chị (chỉ có Unihan/corpus), 妹=muội (chỉ có Unihan/corpus), 矟=sáo (đa âm ngoài bảng), 格=cách (đa âm ngoài bảng), 吹=xuy (đa âm ngoài bảng), 角=giác (đa âm ngoài bảng), 融=dung (đa âm ngoài bảng), 刺=thích (phân vân), 澆=kiêu (phân vân), 覆=phú (phân vân)
 - ma101-kinh-tang-thuong-tam-tang-thuong-tam-kinh.md: □ 膖×1 | tạm: 拼=bính (phân vân), 臭=xú (đa âm ngoài bảng)
 - ma102-kinh-niem-niem-kinh.md:  | tạm: 填=điền (đa âm ngoài bảng)
@@ -103,6 +91,12 @@ Repo: `workspace-builtwebsite/cusiminhvan-com`, branch `sample-deva-hanviet`. Ch
 - ma208-kinh-tien-mao-tien-mao-kinh.md: □ 飃×2 | tạm: 慮=lự (đa âm ngoài bảng), 遲=trì (đa âm ngoài bảng), 西=tây (đa âm ngoài bảng), 藉=tạ (đa âm ngoài bảng)
 - ma209-kinh-ti-ma-na-tu-ti-ma-na-tu-kinh.md:  | tạm: 西=tây (đa âm ngoài bảng), 藉=tạ (đa âm ngoài bảng), 易=dị (phân vân)
 - ma210-kinh-ty-kheo-ni-phap-lac-phap-lac-ty-kheo-ni-kinh.md:  | tạm: 佉=khư (không có trong nguồn nào (□)), 陰=ấm (phân vân), 易=dịch (phân vân)
+- ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh.md:  | tạm: 刺=thích (phân vân), 姉=chị (chỉ có Unihan/corpus), 妹=muội (chỉ có Unihan/corpus), 攢=toàn (đa âm ngoài bảng), 西=tây (đa âm ngoài bảng)
+- ma213-kinh-phap-trang-nghiem.md:  | tạm: 婁=lâu (đa âm ngoài bảng), 許=hứa (đa âm ngoài bảng), 欬=khái (đa âm ngoài bảng), 屣=tỉ (đa âm ngoài bảng), 姉=chị (chỉ có Unihan/corpus), 妹=muội (chỉ có Unihan/corpus), 罷=bãi (đa âm ngoài bảng), 易=dịch (phân vân), 鼾=hãn (đa âm ngoài bảng), 汙=ô (đa âm ngoài bảng)
+- ma214-kinh-ti-ha-de-ti-ha-de-kinh.md:  | tạm: 荼=đồ (đa âm ngoài bảng), 頗=phả (phân vân), 呰=tử (phân vân), 枓=rẫu (chỉ có Unihan/corpus)
+- ma216-kinh-ai-sanh-ai-sanh-kinh.md: □ 塜×1 | tạm: 彷=phảng (đa âm ngoài bảng), 惋=oản (đa âm ngoài bảng), 裸=khỏa (đa âm ngoài bảng), 妹=muội (chỉ có Unihan/corpus), 易=dịch (phân vân), 荼=đồ (đa âm ngoài bảng)
+- ma217-kinh-bat-thanh-bat-thanh-kinh.md: □ 鷄×2 | tạm: 販=phiến (đa âm ngoài bảng), 頗=phả (phân vân)
+- ma221-kinh-tien-du-tien-du-kinh.md:  | tạm: 頗=phả (phân vân), 西=tây (đa âm ngoài bảng), 陰=ấm (phân vân)
 - ma27-kinh-pham-chi-da-nhien-pham-chi-da-nhien-kinh.md:  | tạm: 餟=chuyết (phân vân), 刺=thích (phân vân)
 - ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh.md: □ 訜×1 | tạm: 呰=tử (phân vân), 易=dịch (phân vân)
 - ma30-kinh-tuong-tich-du-tuong-tich-du-kinh.md:  | tạm: 陰=ấm (phân vân), 易=dịch (phân vân), 覆=phú (phân vân), 嫜=chương (phân vân), 掣=xế (phân vân)
@@ -125,7 +119,11 @@ Repo: `workspace-builtwebsite/cusiminhvan-com`, branch `sample-deva-hanviet`. Ch
 - ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh.md:  | tạm: 漬=tí (phân vân), 浣=hoán (đa âm ngoài bảng)
 - ma98-kinh-niem-xu-niem-xu-kinh.md: □ 髖×1 粖×1 | tạm: 拼=bính (phân vân), 漬=tí (phân vân), 覆=phú (phân vân), 蔓=mạn (phân vân), 鵄=si (phân vân), 膞=chuyên (phân vân), 臾=du (đa âm ngoài bảng), 朝=triều (đa âm ngoài bảng)
 - ma99-kinh-kho-uan-kho-uan-kinh.md: □ 鉾×1 ［composite］×1 髖×2 | tạm: 陰=ấm (phân vân), 姉=chị (chỉ có Unihan/corpus), 妹=muội (chỉ có Unihan/corpus), 矟=sáo (đa âm ngoài bảng), 格=cách (đa âm ngoài bảng), 吹=xuy (đa âm ngoài bảng), 角=giác (đa âm ngoài bảng), 融=dung (đa âm ngoài bảng), 刺=thích (phân vân), 澆=kiêu (phân vân), 覆=phú (phân vân), 鵄=si (phân vân)
-- Tổng: □ 78 chỗ, âm tạm 299 chữ-bài.
+- sa110-kinh-tat-gia.md: □ ［composite］×1 | tạm: 每=mỗi (đa âm ngoài bảng), 折=chiết (đa âm ngoài bảng), 陰=ấm (phân vân), 刺=thích (phân vân), 茇=bạt (đa âm ngoài bảng), 沽=cô (đa âm ngoài bảng), 滓=chỉ (phân vân), 織=chức (đa âm ngoài bảng), 臭=xú (đa âm ngoài bảng), 擯=bấn (đa âm ngoài bảng), 剽=phiếu (đa âm ngoài bảng), 巨=cự (đa âm ngoài bảng), 近=cận (đa âm ngoài bảng), 免=miễn (đa âm ngoài bảng), 西=tây (đa âm ngoài bảng)
+- sa236-kinh-thanh-tinh-khat-thuc-tru.md:  | tạm: 朝=triều (đa âm ngoài bảng), 頗=phả (phân vân)
+- sa276-kinh-nan-da-thuyet-phap.md:  | tạm: 純=thuần (đa âm ngoài bảng), 妹=muội (chỉ có Unihan/corpus), 膏=cao (đa âm ngoài bảng), 易=dịch (phân vân), 覆=phú (phân vân), 陰=ấm (phân vân)
+- sa58-kinh-am-can.md:  | tạm: 陰=ấm (phân vân), 關=quan (đa âm ngoài bảng), 近=cận (đa âm ngoài bảng), 易=dịch (phân vân)
+- Tổng: □ 82 chỗ, âm tạm 356 chữ-bài.
 <!-- AUTO-END -->
 
 ## Quy chuẩn (Vũ đã duyệt)
@@ -941,3 +939,34 @@ Repo: `workspace-builtwebsite/cusiminhvan-com`, branch `sample-deva-hanviet`. Ch
 
 ### Chữ đa âm dùng âm mặc định (ngoài quy tắc từ ghép) — số lần
 若×188 行×145 說×137 為×103 見×81 便×68 當×62 處×49 著×36 識×35 觀×32 復×31 從×30 樂×27 惡×25 相×25 間×23 種×18 應×18 長×18 解×17 難×15 施×14 易×14 那×13 將×12 稱×9 調×8 宿×8 重×8 更×6 差×6 少×6 乘×6 分×6 好×5 屬×4 數×4 要×4 度×3 量×3 傳×1 會×1 覆×1
+
+## Đợt 11 (batch-11, chạy liên tục)
+
+| Bài | Khối thêm | Khối bỏ qua | Inline thêm | Strip=main |
+|---|---|---|---|---|
+| mn151-kinh-khat-thuc-thanh-tinh-pindapataparisuddhi.md | 12 | 0 | 25 | ✔ |
+| mn152-kinh-can-tu-tap-indriyabhavana.md | 12 | 3 | 20 | ✔ |
+| sa280-kinh-tan-dau-thanh.md | 8 | 0 | 4 | ✔ |
+| sa282-kinh-chu-can-tu.md | 14 | 0 | 16 | ✔ |
+| sa304-kinh-luc-luc.md | 7 | 0 | 10 | ✔ |
+| sa305-kinh-luc-nhap-xu.md | 7 | 0 | 11 | ✔ |
+| sa311-kinh-phu-lan-na.md | 12 | 0 | 5 | ✔ |
+| sa344-kinh-cau-hi-la.md | 13 | 0 | 3 | ✔ |
+| sa548-kinh-ma-thau-la.md | 14 | 0 | 8 | ✔ |
+| sa803-kinh-an-na-ban-na-niem.md | 8 | 0 | 8 | ✔ |
+| sa962-kinh-kien.md | 14 | 0 | 5 | ✔ |
+| sa964-kinh-xuat-gia.md | 18 | 0 | 4 | ✔ |
+
+### Đoạn Pāḷi bỏ qua (3)
+- mn152-kinh-can-tu-tap-indriyabhavana.md: «Seyyathāpi, ānanda, īsakampoṇe padumapalāse udakap…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn152-kinh-can-tu-tap-indriyabhavana.md: «Indriyabhāvanāsuttaṁ niṭṭhitaṁ dasamaṁ. Saḷāyatana…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn152-kinh-can-tu-tap-indriyabhavana.md: «Uparipaṇṇāsakaṁ samattaṁ. Tīhi paṇṇāsakehi paṭimaṇ…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+
+### Chữ Hán phân vân (đã phiên tạm)
+渧=đế, 陰=ấm, 頗=phả
+
+### Chữ không có trong từ điển (đánh dấu □ trong phiên âm)
+隣 ×2
+
+### Chữ đa âm dùng âm mặc định (ngoài quy tắc từ ghép) — số lần
+見×86 若×77 說×66 行×57 那×54 應×50 當×42 處×41 識×37 樂×34 種×34 為×31 著×24 復×23 觀×16 間×15 惡×13 分×10 重×9 差×8 相×8 度×7 便×5 從×5 少×4 調×3 好×3 更×3 解×3 和×3 長×2 會×1 量×1 齊×1 宿×1
