@@ -47,7 +47,7 @@ Tôn giả lấy riêng **Khổ đế** mà mổ xẻ: khổ là sanh, già, b�
 
 <div class="kinh"><div class="kinh-head">Khổ đế, năm thủ uẩn, bốn đại - MA 30 ¶6-9</div><div class="kinh-body">
 <p class="han">諸賢！云何苦聖諦？謂生苦、老苦、病苦、死苦、怨憎會苦、愛別離苦、所求不得苦、略五盛陰苦。「諸賢！云何五盛陰？謂色盛陰，覺、想、行、識盛陰。諸賢！云何色盛陰？謂有色，彼一切四大及四大造。諸賢！云何四大？謂地界，水、火、風界。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Vân hà Khổ Thánh đế? Vị sinh khổ, lão khổ, bệnh khổ, tử khổ, oán tăng hội khổ, ái biệt ly khổ, sở cầu bất đắc khổ, lược ngũ thịnh ấm khổ. “Chư Hiền! Vân hà ngũ thịnh ấm? Vị sắc thịnh ấm, giác, tưởng, hành, thức thịnh ấm. Chư Hiền! Vân hà sắc thịnh ấm? Vị hữu sắc, bỉ nhất thiết tứ đại cập tứ đại tạo. Chư Hiền! Vân hà tứ đại? Vị địa giới, thủy, hoả, phong giới.</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Vân hà Khổ Thánh đế? Vị sinh khổ, lão khổ, bệnh khổ, tử khổ, oán tăng hội khổ, ái biệt ly khổ, sở cầu bất đắc khổ, lược ngũ thịnh ấm khổ. “Chư Hiền! Vân hà ngũ thịnh ấm? Vị sắc thịnh ấm, giác, tưởng, hành, thức thịnh ấm. Chư Hiền! Vân hà sắc thịnh ấm? Vị hữu sắc, bỉ nhất thiết tứ đại cập tứ đại tạo. Chư Hiền! Vân hà tứ đại? Vị địa giới, thủy, hỏa, phong giới.</p>
 <p class="viet">Này Chư Hiền, thế nào là Khổ Thánh đế? Đó là, sanh khổ, già khổ, bệnh khổ, chết khổ, oán ghét mà tự hội là khổ, thương yêu mà biệt ly là khổ, mong cầu mà không được là khổ, nói tóm lược năm thủ uẩn là khổ.<br>“Này Chư Hiền, những gì là năm thủ uẩn? Đó là sắc thủ uẩn, thọ, tưởng hành và thức thủ uẩn.<br>“Này Chư Hiền, cái gì là sắc thủ uẩn? Những gì có sắc, tất cả đều là bốn đại và bốn đại tạo.<br>“Này Chư Hiền, những gì là bốn đại? Đó là địa giới, thủy giới, hỏa giới và phong giới.</p>
 <span class="kinh-cite">MA 30 - T26 0464b28–0464c04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma30/vi/tue_sy" target="_blank" rel="noopener">ma30/vi/tue_sy</a>)</span>
 </div></div>
@@ -107,14 +107,14 @@ Nội thủy giới là phần **lỏng**: óc, não, nước mắt, mồ hôi, 
 
 <div class="kinh"><div class="kinh-head">Nội thủy giới - MA 30 ¶17</div><div class="kinh-body">
 <p class="han">諸賢！云何水界？諸賢！謂水界有二，有內水界，有外水界。諸賢！云何內水界？謂內身中在，內所攝水，水性潤，內之所受。此為云何？謂腦、腦根，淚、汗、涕、唾、膿、血、肪、髓、涎、膽、小便，如是比此身中餘在，內所攝水，水性潤，內之所受，諸賢！是謂內水界。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Vân hà thủy giới? Chư Hiền! Vị thủy giới hữu nhị, hữu nội thủy giới, hữu ngoại thủy giới. Chư Hiền! Vân hà nội thủy giới? Vị nội thân trung tại, nội sở nhiếp thủy, thủy tính nhuận, nội chi sở thọ. Thử vi vân hà? Vị não, não căn, lệ, hãn, thế, thoá, nùng, huyết, phương, tuỷ, tiên, đảm, tiểu tiện, như thị tỳ thử thân trung dư tại, nội sở nhiếp thủy, thủy tính nhuận, nội chi sở thọ, Chư Hiền! Thị vị nội thủy giới.</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Vân hà thủy giới? Chư Hiền! Vị thủy giới hữu nhị, hữu nội thủy giới, hữu ngoại thủy giới. Chư Hiền! Vân hà nội thủy giới? Vị nội thân trung tại, nội sở nhiếp thủy, thủy tính nhuận, nội chi sở thọ. Thử vi vân hà? Vị não, não căn, lệ, hãn, thế, thóa, nùng, huyết, phương, tuỷ, tiên, đảm, tiểu tiện, như thị tỳ thử thân trung dư tại, nội sở nhiếp thủy, thủy tính nhuận, nội chi sở thọ, Chư Hiền! Thị vị nội thủy giới.</p>
 <p class="viet">Này Chư Hiền, cái gì là thủy giới? Chư Hiền, thủy giới có hai; có nội thủy giới và có ngoại thủy giới. Chư Hiền, cái gì là nội thủy giới? Đó là ở trong thân, được thâu nhiếp bên trong thân, những gì là nước, thuộc về nước, ẩm ướt, bị chấp thủ bên trong. Đó là những gì? Đó là mỡ, óc, nước mắt, mồ hôi, nước mũi, nước miếng, mủ, máu, tủy, nước dãi, nước tiểu, tất cả những chất khác tương tự như vậy ở trong thân, được thâu nhiếp bên trong thân, những gì là nước, thuộc về nước, ẩm ướt, bị chấp thủ bên trong. Này Chư Hiền, đó là nội thủy giới.</p>
 <span class="kinh-cite">MA 30 - T26 0465a24–0465b01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma30/vi/tue_sy" target="_blank" rel="noopener">ma30/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ngoại thủy giới: hỏa tai làm tiêu diệt - MA 30 ¶18</div><div class="kinh-body">
 <p class="han">諸賢！外水界者，謂大是，淨是，不憎惡是，諸賢！有時火災，是時滅外水界。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Ngoại thủy giới giả, vị đại thị, tịnh thị, bất tăng ố thị, Chư Hiền! Hữu thời hoả tai, thị thời diệt ngoại thủy giới.</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Ngoại thủy giới giả, vị đại thị, tịnh thị, bất tăng ố thị, Chư Hiền! Hữu thời hỏa tai, thị thời diệt ngoại thủy giới.</p>
 <p class="viet">Này Chư Hiền, ngoại thủy giới, đó là lớn, là tịnh, là không đáng tởm. “Này Chư Hiền, có lúc bị hỏa tai, khi ấy ngoại thủy giới tiêu diệt.</p>
 <span class="kinh-cite">MA 30 - T26 0465b01–b02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma30/vi/tue_sy" target="_blank" rel="noopener">ma30/vi/tue_sy</a>)</span>
 </div></div>
@@ -127,14 +127,14 @@ Nội hỏa giới là cái **nóng**: thân nóng hấp, nóng bức, ấm áp,
 
 <div class="kinh"><div class="kinh-head">Nội hỏa giới - MA 30 ¶23</div><div class="kinh-body">
 <p class="han">諸賢！云何火界？諸賢！謂火界有二，有內火界，有外火界。諸賢！云何內火界？謂內身中在，內所攝火，火性熱，內之所受。此為云何？謂暖身、熱身、煩悶、溫壯、消化飲食，如是比此身中餘在，內所攝火，火性熱，內之所受，諸賢！是謂內火界。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Vân hà hoả giới? Chư Hiền! Vị hoả giới hữu nhị, hữu nội hoả giới, hữu ngoại hoả giới. Chư Hiền! Vân hà nội hoả giới? Vị nội thân trung tại, nội sở nhiếp hoả, hoả tính nhiệt, nội chi sở thọ. Thử vi vân hà? Vị noãn thân, nhiệt thân, phiền muộn, ôn tráng, tiêu hóa ẩm thực, như thị tỳ thử thân trung dư tại, nội sở nhiếp hoả, hoả tính nhiệt, nội chi sở thọ, Chư Hiền! Thị vị nội hoả giới.</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Vân hà hỏa giới? Chư Hiền! Vị hỏa giới hữu nhị, hữu nội hỏa giới, hữu ngoại hỏa giới. Chư Hiền! Vân hà nội hỏa giới? Vị nội thân trung tại, nội sở nhiếp hỏa, hỏa tính nhiệt, nội chi sở thọ. Thử vi vân hà? Vị noãn thân, nhiệt thân, phiền muộn, ôn tráng, tiêu hóa ẩm thực, như thị tỳ thử thân trung dư tại, nội sở nhiếp hỏa, hỏa tính nhiệt, nội chi sở thọ, Chư Hiền! Thị vị nội hỏa giới.</p>
 <p class="viet">Này Chư Hiền, thế nào là hỏa giới? Này Chư Hiền, hỏa giới có hai; có nội hỏa giới và có ngoại hỏa giới. Này Chư Hiền, thế nào là nội hỏa giới? Đó là ở trong thân, được thâu nhiếp ở trong thân, những gì là lửa, có tính chất nóng, được chấp thủ trong thân. Đó là những gì? Đó là, thân nóng hấp, thân nóng bức, bức rức, ấm áp, và sự tiêu hóa ẩm thực, tất cả những chất khác tương tự như vậy ở trong thân, được thâu nhiếp bên trong thân, thuộc tính nóng, được chấp thủ bên trong. Này Chư Hiền, đó là nội hỏa giới.</p>
 <span class="kinh-cite">MA 30 - T26 0465c14–c19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma30/vi/tue_sy" target="_blank" rel="noopener">ma30/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ngoại hỏa giới: thiêu rụi rồi tắt, người tìm lửa - MA 30 ¶24-25</div><div class="kinh-body">
 <p class="han">諸賢！外火界者，謂大是，淨是，不憎惡是。諸賢！有時外火界起，起已燒村邑、城郭、山林、曠野，燒彼已，或至道、至水，無受而滅。諸賢！外火界滅後，人民求火，或鑽木截竹，或以珠燧。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Ngoại hoả giới giả, vị đại thị, tịnh thị, bất tăng ố thị. Chư Hiền! Hữu thời ngoại hoả giới khởi, khởi dĩ thiêu thôn ấp, thành quách, sơn lâm, khoáng dã, thiêu bỉ dĩ, hoặc chí đạo, chí thủy, vô thọ nhi diệt. Chư Hiền! Ngoại hoả giới diệt hậu, nhân dân cầu hoả, hoặc toản mộc tiệt trúc, hoặc dĩ châu toại.</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Ngoại hỏa giới giả, vị đại thị, tịnh thị, bất tăng ố thị. Chư Hiền! Hữu thời ngoại hỏa giới khởi, khởi dĩ thiêu thôn ấp, thành quách, sơn lâm, khoáng dã, thiêu bỉ dĩ, hoặc chí đạo, chí thủy, vô thọ nhi diệt. Chư Hiền! Ngoại hỏa giới diệt hậu, nhân dân cầu hỏa, hoặc toản mộc tiệt trúc, hoặc dĩ châu toại.</p>
 <p class="viet">Này Chư Hiền, ngoại hỏa giới, đó là lớn, là tịnh, là không đáng tởm.<br>“Này Chư Hiền, có lúc khi ngoại hỏa giới phát khởi, nó đốt cháy thôn ấp, thành quách, núi rừng, đồng ruộng; cháy như vậy rồi lan đến đường cái, đến sông nước, cho đến khi không còn gì cháy mới tắt. Chư Hiền, sau khi ngoại hỏa giới diệt, nhân dân muốn lấy lửa hoặc dùng gỗ hay tre cọ vào nhau, hoặc dùng đá lửa bằng châu ngọc.</p>
 <span class="kinh-cite">MA 30 - T26 0465c19–c23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma30/vi/tue_sy" target="_blank" rel="noopener">ma30/vi/tue_sy</a>)</span>
 </div></div>

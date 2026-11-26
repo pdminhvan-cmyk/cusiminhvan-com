@@ -28,7 +28,7 @@ Trong bản Hán, tên Tôn giả là **La-vân** (<span class="han">羅云</spa
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 14 ¶1–3</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊王舍城，在竹林迦蘭哆園。爾時，尊者羅云亦遊王舍城溫泉林中。於是，世尊過夜平旦，著衣持鉢入王舍城而行乞食，乞食已竟，至溫泉林羅云住處。尊者羅云遙見佛來，即便往迎，取佛衣鉢，為敷坐具，汲水洗足，佛洗足已，坐羅云座。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Vương Xá thành, tại Trúc Lâm Ca-lan-đa viên. Nhĩ thời, tôn giả La-vân diệc du Vương Xá thành ôn tuyền lâm trung. Ư thị, Thế Tôn quá dạ bình đán, trước y trì bát nhập Vương Xá thành nhi hành khất thực, khất thực dĩ cánh, chí ôn tuyền lâm La-vân trụ xứ. Tôn giả La-vân dao kiến Phật lai, tức tiện vãng nghênh, thủ Phật y bát, vi phu tọa cụ, cấp thủy tẩy túc, Phật tẩy túc dĩ, tọa La-vân toà.</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Vương Xá thành, tại Trúc Lâm Ca-lan-đa viên. Nhĩ thời, tôn giả La-vân diệc du Vương Xá thành ôn tuyền lâm trung. Ư thị, Thế Tôn quá dạ bình đán, trước y trì bát nhập Vương Xá thành nhi hành khất thực, khất thực dĩ cánh, chí ôn tuyền lâm La-vân trụ xứ. Tôn giả La-vân dao kiến Phật lai, tức tiện vãng nghênh, thủ Phật y bát, vi phu tọa cụ, cấp thủy tẩy túc, Phật tẩy túc dĩ, tọa La-vân tọa.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại thành Vương xá, trong rừng Trúc Lâm, vườn Ca-lan-đa.</p>
 <p class="viet">Bấy giờ Tôn giả La-hầu-la cũng ở tại thành Vương Xá, trong rừng Ôn tuyền.</p>
@@ -164,7 +164,7 @@ Lưu ý bản dịch: bản Việt kê các bộ phận hơi khác chữ Hán �
 
 <div class="kinh"><div class="kinh-head">Bài kệ thứ nhất - MA 14 ¶16</div><div class="kinh-body">
 <p class="han">於是，世尊即說頌曰：「人犯一法，謂妄言是，不畏後世，無惡不作。寧噉鐵丸，其熱如火，不以犯戒，受世信施。若畏於苦，不愛念者，於隱顯處，莫作惡業。若不善業，已作今作，終不得脫，亦無避處。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Thế Tôn tức thuyết tụng viết: “Nhân phạm nhất pháp, vị vọng ngôn thị, bất úy hậu thế, vô ác bất tác. Ninh đạm thiết hoàn, kỳ nhiệt như hoả, bất dĩ phạm giới, thọ thế tín thí. Nhược úy ư khổ, bất ái niệm giả, ư ổn hiển xứ, mạc tác ác nghiệp. Nhược bất thiện nghiệp, dĩ tác kim tác, chung bất đắc thoát, diệc vô tị xứ.”</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Thế Tôn tức thuyết tụng viết: “Nhân phạm nhất pháp, vị vọng ngôn thị, bất úy hậu thế, vô ác bất tác. Ninh đạm thiết hoàn, kỳ nhiệt như hỏa, bất dĩ phạm giới, thọ thế tín thí. Nhược úy ư khổ, bất ái niệm giả, ư ổn hiển xứ, mạc tác ác nghiệp. Nhược bất thiện nghiệp, dĩ tác kim tác, chung bất đắc thoát, diệc vô tị xứ.”</p>
 <p class="viet">Rồi thì Đức Thế Tôn nói bài tụng rằng:<br>Kẻ nào phạm một pháp,<br>Pháp đó là nói dối:<br>Nó không sợ đời sau;<br>Không chừa sự dữ nào.<br>Thà nuốt viên sắt cháy,<br>Nó nóng như lửa đỏ;<br>Chứ không nên phạm giới<br>Mà nhận đời cúng thí.<br>Nếu biết sợ khổ sở,<br>Không thích nghĩ tưởng đến;<br>Chỗ sáng, hay kín đáo<br>Chớ tạo tác nghiệp ác.<br>Nếu tạo nghiệp bất thiện,<br>Đã làm, nay đang làm,<br>Trọn không giải thoát được<br>Cũng không có chỗ tránh.</p>
 <span class="kinh-cite">MA 14 - T26 0436b27–0436c06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
 </div></div>

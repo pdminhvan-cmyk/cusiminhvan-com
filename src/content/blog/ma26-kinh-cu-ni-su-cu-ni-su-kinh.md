@@ -148,7 +148,7 @@ Hai vị Tôn giả cùng khen tán lẫn nhau, tán thán "Lành thay!", rồi 
 
 <div class="kinh"><div class="kinh-head">Kết kinh và bài kệ - MA 26 ¶20</div><div class="kinh-body">
 <p class="han">如是二尊更相稱說，讚歎善哉，聞所說已，從座起去。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị nhị tôn cánh tương xưng thuyết, tán thán thiện tai, văn sở thuyết dĩ, tùng toà khởi khứ.</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị nhị tôn cánh tương xưng thuyết, tán thán thiện tai, văn sở thuyết dĩ, tùng tọa khởi khứ.</p>
 <p class="viet">Như vậy hai vị Tôn giả cùng khen tán lẫn nhau, tán thán “Lành thay!” Sau khi nghe những điều được nói, từ chỗ ngồi đứng dậy mà đi.</p>
 <p class="han">敬重、無調笑不畜生論、慠護根、食知足精進、正念智知時、亦善坐論律阿毘曇及說息解脫漏盡通亦然</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Kính trọng, vô điều tiếu bất súc sinh luận, ngạo hộ căn, thực tri túc tinh tiến, chính niệm trí tri thời, diệc thiện tọa luận luật a Tỳ-đàm cập thuyết tức giải thoát lậu tận thông diệc nhiên</p>
