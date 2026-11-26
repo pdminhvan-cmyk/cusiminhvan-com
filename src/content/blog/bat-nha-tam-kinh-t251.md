@@ -4,17 +4,16 @@ description: "Bài kinh Đại Thừa ngắn nhất mà phổ biến nhất tron
 pubDate: 2026-11-26T02:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
-tags: ["kinh đại thừa", "tâm kinh", "bát-nhã", "t251", "huyền trang", "quán tự tại", "tánh không", "ngũ uẩn"]
+tags: ["kinh đại thừa", "tâm kinh", "thích trí thủ", "bát-nhã", "t251", "huyền trang", "quán tự tại", "tánh không", "ngũ uẩn"]
 work: "Bát-nhã Ba-la-mật-đa Tâm Kinh (般若波羅蜜多心經)"
 heroImage: "/images/posts/dai-thua-tam-kinh-hero-v1.webp"
 heroAlt: "Bát-nhã Tâm Kinh — chữ Hán 般若波羅蜜多心經, nhãn Đại Thừa"
-source: "CBETA, T08, no. 251 (Huyền Trang dịch) · Phạn văn bản ngắn: DSBC / GRETIL (ed. P.L. Vaidya 1961)"
+source: "CBETA, T08, no. 251 (Huyền Trang dịch) · Bản Việt HT. Thích Trí Thủ · Phạn văn bản ngắn: DSBC / GRETIL (ed. P.L. Vaidya 1961)"
 draft: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">般若波羅蜜多心經</span> <span class="hanviet-inline">(Bát-nhã Ba-la-mật-đa Tâm Kinh)</span> là bản kinh rất ngắn — bản Huyền Trang dịch chỉ khoảng 260 chữ Hán — nhưng được tụng hằng ngày trong hầu hết chùa Việt. Kinh kể rằng [Bồ-tát](/tra-cuu/bo-tat/) Quán Tự Tại ([Quán Thế Âm](/tra-cuu/quan-the-am/)) khi thực hành sâu [Bát-nhã](/tra-cuu/bat-nha/) thì thấy rõ [năm uẩn](/tra-cuu/ngu-uan/) đều không, rồi giảng cho [Xá-lợi Tử](/tra-cuu/sariputta/) rằng sắc không khác không, không không khác sắc; trong cái thấy ấy không còn chỗ để bám, nên tâm không vướng ngại, không sợ hãi và đi tới [Niết-bàn](/tra-cuu/niet-ban/). Kinh khép lại bằng câu chú "yết-đế yết-đế".
 
-> 📌 **Ghi chú bản dịch:** chưa tìm được nguyên văn bản Việt dịch Tâm Kinh của HT. Thích Trí Tịnh từ nguồn đối chiếu được (thư viện có bài "Tâm Kinh Trực Thuyết" ghi tên Ngài nhưng trang nguồn chặn truy cập tự động, chưa kiểm được chữ). Vì vậy các khối trích dưới đây **để trống phần bản dịch Trí Tịnh**, chỉ có *Tạm dịch nghĩa* do Cư sĩ Minh Vân soạn để người đọc nắm ý — không phải bản dịch chính thức.
 
 ## Bối cảnh
 
@@ -24,14 +23,15 @@ Bản được tụng phổ biến nhất là bản Hán của Pháp sư [Huyề
 
 Phạn văn của Tâm Kinh cũng có hai truyền bản: **bản ngắn** (*saṃkṣiptamātṛkā*) và **bản dài** (*vistaramātṛkā*). Bản Huyền Trang tương ứng với **bản ngắn** — không có khung tự sự ở đầu và cuối. Tuy vậy câu chữ hai bên không trùng từng câu: chẳng hạn câu <span class="han">度一切苦厄</span> <span class="hanviet-inline">(độ nhất thiết khổ ách)</span> không có trong bản Phạn ngắn của Vaidya. Vì thế bài này đặt Phạn văn thành **khối đối chiếu riêng** ở cuối phần kinh, không ghép từng câu với chữ Hán.
 
+Bản Việt trích trong bài là của **HT. Thích Trí Thủ** (1909–1984), dịch từ bản Huyền Trang; mỗi khối trích ghi rõ xuất xứ.
+
 ## Quán Tự Tại soi thấy năm uẩn đều không
 
 <div class="kinh"><div class="kinh-head">Mở đầu - T251 ¶1</div><div class="kinh-body">
 <p class="han">觀自在菩薩行深般若波羅蜜多時，照見五蘊皆空，度一切苦厄。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Quán Tự Tại Bồ-tát hành thâm Bát-nhã Ba-la-mật-đa thời, chiếu kiến ngũ uẩn giai không, độ nhất thiết khổ ách.</p>
-<p class="viet"><em>Bản dịch HT. Thích Trí Tịnh: (chưa có — chưa đối chiếu được nguyên văn từ nguồn đáng tin).</em></p>
-<p class="viet"><em>Tạm dịch nghĩa (Cư sĩ Minh Vân):</em> Bồ-tát Quán Tự Tại, khi thực hành sâu Bát-nhã Ba-la-mật-đa, soi thấy năm uẩn đều không, vượt qua mọi khổ ách.</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 251, p. 848c06–c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0251_001" target="_blank" rel="noopener">CBETA T0251</a>) · Bản dịch HT. Thích Trí Tịnh: chưa có · Tạm dịch nghĩa: Cư sĩ Minh Vân</span>
+<p class="viet">Bồ tát Quán tự tại khi hành Bát nhã ba la mật đa sâu xa soi thấy năm uẩn đều không, vượt qua mọi khổ ách.</p>
+<span class="kinh-cite">Hán: CBETA, T08, no. 251, p. 848c06–c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0251_001" target="_blank" rel="noopener">CBETA T0251</a>) · Bản dịch HT. Thích Trí Thủ (nguồn: <a href="https://daibaothapmandalataythien.org/bat-nha-ba-la-mat-da-tam-kinh-viet-dich-htthich-tri-thu" target="_blank" rel="noopener">daibaothapmandalataythien.org</a>)</span>
 </div></div>
 
 Câu mở đầu đã chứa cả bài kinh. Có ba chữ đáng dừng lại.
@@ -47,9 +47,8 @@ Câu mở đầu đã chứa cả bài kinh. Có ba chữ đáng dừng lại.
 <div class="kinh"><div class="kinh-head">Sắc và không - T251 ¶2</div><div class="kinh-body">
 <p class="han">舍利子！色不異空，空不異色，色即是空，空即是色；受、想、行、識，亦復如是。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Xá-lợi Tử! Sắc bất dị không, không bất dị sắc, sắc tức thị không, không tức thị sắc; thọ, tưởng, hành, thức, diệc phục như thị.</p>
-<p class="viet"><em>Bản dịch HT. Thích Trí Tịnh: (chưa có).</em></p>
-<p class="viet"><em>Tạm dịch nghĩa (Cư sĩ Minh Vân):</em> Này Xá-lợi Tử! Sắc không khác không, không không khác sắc; sắc chính là không, không chính là sắc. Thọ, tưởng, hành, thức cũng đều như vậy.</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 251, p. 848c07–c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0251_001" target="_blank" rel="noopener">CBETA T0251</a>) · Bản dịch HT. Thích Trí Tịnh: chưa có · Tạm dịch nghĩa: Cư sĩ Minh Vân</span>
+<p class="viet">Xá Lợi Tử! Sắc chẳng khác không, không chẳng khác sắc; sắc tức là không, không tức là sắc; thọ, tưởng, hành, thức cũng lại như vậy.</p>
+<span class="kinh-cite">Hán: CBETA, T08, no. 251, p. 848c07–c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0251_001" target="_blank" rel="noopener">CBETA T0251</a>) · Bản dịch HT. Thích Trí Thủ (nguồn: <a href="https://daibaothapmandalataythien.org/bat-nha-ba-la-mat-da-tam-kinh-viet-dich-htthich-tri-thu" target="_blank" rel="noopener">daibaothapmandalataythien.org</a>)</span>
 </div></div>
 
 Đây là câu nổi tiếng nhất của Tâm Kinh, và cũng dễ bị hiểu sai nhất.
@@ -65,9 +64,8 @@ Vì vậy "không" ở đây không phải hư vô. Cái bàn vẫn là cái bà
 <div class="kinh"><div class="kinh-head">Không sinh không diệt - T251 ¶3</div><div class="kinh-body">
 <p class="han">舍利子！是諸法空相，不生不滅，不垢不淨，不增不減。是故，空中無色，無受、想、行、識；無眼、耳、鼻、舌、身、意；無色、聲、香、味、觸、法；無眼界，乃至無意識界；無無明亦無無明盡，乃至無老死亦無老死盡；無苦、集、滅、道；無智，亦無得。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Xá-lợi Tử! Thị chư pháp không tướng, bất sinh bất diệt, bất cấu bất tịnh, bất tăng bất giảm. Thị cố, không trung vô sắc, vô thọ, tưởng, hành, thức; vô nhãn, nhĩ, tỷ, thiệt, thân, ý; vô sắc, thanh, hương, vị, xúc, pháp; vô nhãn giới, nãi chí vô ý thức giới; vô vô minh diệc vô vô minh tận, nãi chí vô lão tử diệc vô lão tử tận; vô khổ, tập, diệt, đạo; vô trí, diệc vô đắc.</p>
-<p class="viet"><em>Bản dịch HT. Thích Trí Tịnh: (chưa có).</em></p>
-<p class="viet"><em>Tạm dịch nghĩa (Cư sĩ Minh Vân):</em> Này Xá-lợi Tử! Tướng không của các pháp là không sinh không diệt, không nhơ không sạch, không thêm không bớt. Cho nên trong cái không ấy không có sắc, không có thọ, tưởng, hành, thức; không có mắt, tai, mũi, lưỡi, thân, ý; không có sắc, thanh, hương, vị, xúc, pháp; không có nhãn giới cho đến không có ý thức giới; không có vô minh cũng không có chỗ hết vô minh, cho đến không có già chết cũng không có chỗ hết già chết; không có khổ, tập, diệt, đạo; không có trí, cũng không có chứng đắc.</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 251, p. 848c09–c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0251_001" target="_blank" rel="noopener">CBETA T0251</a>) · Bản dịch HT. Thích Trí Tịnh: chưa có · Tạm dịch nghĩa: Cư sĩ Minh Vân</span>
+<p class="viet">Xá Lợi Tử! Tướng không các pháp đây, chẳng sanh chẳng diệt, chẳng dơ chẳng sạch, chẳng thêm chẳng bớt. Cho nên, trong không, không sắc, không thọ, tưởng, hành, thức; không mắt, tai, mũi, lưỡi, thân, ý; không sắc, thanh, hương, vị, xúc, pháp; không nhãn giới cho đến không ý thức giới; không vô minh cũng không vô minh hết; cho đến không già chết, cũng không già chết hết; không khổ, tập, diệt, đạo; không trí cũng không đắc.</p>
+<span class="kinh-cite">Hán: CBETA, T08, no. 251, p. 848c09–c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0251_001" target="_blank" rel="noopener">CBETA T0251</a>) · Bản dịch HT. Thích Trí Thủ (nguồn: <a href="https://daibaothapmandalataythien.org/bat-nha-ba-la-mat-da-tam-kinh-viet-dich-htthich-tri-thu" target="_blank" rel="noopener">daibaothapmandalataythien.org</a>)</span>
 </div></div>
 
 Đoạn này đọc lên như một chuỗi phủ định dài, nhưng thứ tự của nó không ngẫu nhiên. Kinh lần lượt đi qua **những bảng phân loại căn bản của giáo lý Phật giáo**:
@@ -90,9 +88,8 @@ Câu "vô trí diệc vô đắc" — không có trí, cũng không có gì đ�
 <div class="kinh"><div class="kinh-head">Tâm không quái ngại - T251 ¶4</div><div class="kinh-body">
 <p class="han">以無所得故，菩提薩埵依般若波羅蜜多故，心無罣礙；無罣礙故，無有恐怖，遠離顛倒夢想，究竟涅槃。三世諸佛依般若波羅蜜多故，得阿耨多羅三藐三菩提。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dĩ vô sở đắc cố, Bồ-đề-tát-đỏa y Bát-nhã Ba-la-mật-đa cố, tâm vô quái ngại; vô quái ngại cố, vô hữu khủng bố, viễn ly điên đảo mộng tưởng, cứu cánh Niết-bàn. Tam thế chư Phật y Bát-nhã Ba-la-mật-đa cố, đắc A-nậu-đa-la Tam-miệu Tam-bồ-đề.</p>
-<p class="viet"><em>Bản dịch HT. Thích Trí Tịnh: (chưa có).</em></p>
-<p class="viet"><em>Tạm dịch nghĩa (Cư sĩ Minh Vân):</em> Vì không có chỗ đắc, Bồ-tát nương Bát-nhã Ba-la-mật-đa nên tâm không vướng ngại; vì không vướng ngại nên không sợ hãi, xa lìa mộng tưởng điên đảo, rốt ráo Niết-bàn. Chư Phật ba đời cũng nương Bát-nhã Ba-la-mật-đa mà đạt Vô thượng Chánh đẳng Chánh giác.</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 251, p. 848c13–c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0251_001" target="_blank" rel="noopener">CBETA T0251</a>) · Bản dịch HT. Thích Trí Tịnh: chưa có · Tạm dịch nghĩa: Cư sĩ Minh Vân</span>
+<p class="viet">Bởi không sở đắc, Bồ tát nương Bát nhã ba la mật đa, nên tâm không mắc ngại; vì không mắc ngại nên không sợ hãi, xa lìa mộng tưởng điên đảo, rốt ráo niết bàn. Chư Phật ba đời nương Bát nhã ba la mật đa nên chứng a nậu đa la tam miệu tam bồ đề.</p>
+<span class="kinh-cite">Hán: CBETA, T08, no. 251, p. 848c13–c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0251_001" target="_blank" rel="noopener">CBETA T0251</a>) · Bản dịch HT. Thích Trí Thủ (nguồn: <a href="https://daibaothapmandalataythien.org/bat-nha-ba-la-mat-da-tam-kinh-viet-dich-htthich-tri-thu" target="_blank" rel="noopener">daibaothapmandalataythien.org</a>)</span>
 </div></div>
 
 Sau phần phủ định là phần kết quả, và nó rất cụ thể: **tâm không vướng ngại → không sợ hãi → xa lìa điên đảo mộng tưởng → Niết-bàn**. Chuỗi này cho thấy Tâm Kinh không phải một bài triết lý trừu tượng. Nỗi sợ nảy sinh khi có cái gì đó để mất; khi thấy rõ không có cái "tôi" cố định nào để giữ, nỗi sợ ấy không còn chỗ bám.
@@ -106,9 +103,9 @@ Sau phần phủ định là phần kết quả, và nó rất cụ thể: **tâ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cố tri Bát-nhã Ba-la-mật-đa thị đại thần chú, thị đại minh chú, thị vô thượng chú, thị vô đẳng đẳng chú, năng trừ nhất thiết khổ, chân thật bất hư, cố thuyết Bát-nhã Ba-la-mật-đa chú. Tức thuyết chú viết:</p>
 <p class="han">揭帝揭帝　般羅揭帝　般羅僧揭帝　菩提莎婆訶</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Yết-đế yết-đế ba-la yết-đế ba-la-tăng yết-đế bồ-đề ta-bà-ha</p>
-<p class="viet"><em>Bản dịch HT. Thích Trí Tịnh: (chưa có).</em></p>
-<p class="viet"><em>Tạm dịch nghĩa (Cư sĩ Minh Vân):</em> Vậy nên biết Bát-nhã Ba-la-mật-đa là đại thần chú, là đại minh chú, là vô thượng chú, là vô đẳng đẳng chú, trừ được mọi khổ, chân thật không hư dối. Vì thế nói chú Bát-nhã Ba-la-mật-đa, liền nói chú rằng: (câu chú giữ nguyên âm, không dịch).</p>
-<span class="kinh-cite">Hán: CBETA, T08, no. 251, p. 848c17–c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0251_001" target="_blank" rel="noopener">CBETA T0251</a>) — Taishō viết <span class="han">揭帝</span>, các bản khác viết <span class="han">揭諦</span> (theo hiệu khám CBETA) · Bản dịch HT. Thích Trí Tịnh: chưa có · Tạm dịch nghĩa: Cư sĩ Minh Vân</span>
+<p class="viet">Nên biết Bát nhã ba la mật đa là chú thần lớn, là chú minh lớn, là chú vô thượng, là chú không gì sánh bằng, trừ hết mọi khổ ách, chắc thật vì không dối.</p>
+<p class="viet">Nên nói chú Bát nhã ba la mật đa, nên nói chú rằng: Yết đế, Yết đế, Ba la Yết đế, Ba la tăng Yết đế, Bồ đề, Tát bà ha.</p>
+<span class="kinh-cite">Hán: CBETA, T08, no. 251, p. 848c17–c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0251_001" target="_blank" rel="noopener">CBETA T0251</a>) — Taishō viết <span class="han">揭帝</span>, các bản khác viết <span class="han">揭諦</span> (theo hiệu khám CBETA) · Bản dịch HT. Thích Trí Thủ (nguồn: <a href="https://daibaothapmandalataythien.org/bat-nha-ba-la-mat-da-tam-kinh-viet-dich-htthich-tri-thu" target="_blank" rel="noopener">daibaothapmandalataythien.org</a>)</span>
 </div></div>
 
 Theo truyền thống, chú được giữ nguyên âm chứ không dịch — Huyền Trang tự đặt ra nguyên tắc "ngũ chủng bất phiên" (năm loại không dịch), trong đó có thần chú. Tuy vậy, câu chú này có Phạn văn rõ ràng: *gate gate pāragate pārasaṃgate bodhi svāhā*. Chữ *gate* là "đã đi"; *pāragate* là "đã đi qua bờ bên kia"; *pārasaṃgate* là "đã cùng đi hẳn qua bờ bên kia"; *bodhi* là giác ngộ; *svāhā* là tiếng tán thán kết thúc lời chú. Đọc theo nghĩa, câu chú tóm lại đúng con đường mà bài kinh vừa trình bày.
@@ -180,5 +177,5 @@ Khác biệt cần ghi nhận: kinh Nikāya nói các pháp hữu vi là vô th�
 
 - **Hán văn:** CBETA, T08, no. 251, 般若波羅蜜多心經, 唐 玄奘譯, p. 848c — <a href="https://cbetaonline.dila.edu.tw/zh/T0251_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0251_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA; bỏ các ngoặc kép mở không đóng.
 - **Phạn văn (bản ngắn):** DSBC — <a href="http://dsbcproject.org/canon-text/content/401/1829" target="_blank" rel="noopener">Devanagari</a>; GRETIL — <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_prajJApAramitAhRdayasUtrasaMkSiptamAtRkA.txt" target="_blank" rel="noopener">IAST</a> (ed. P.L. Vaidya 1961).
-- **Bản Việt:** chưa có bản HT. Thích Trí Tịnh đối chiếu được; phần tạm dịch nghĩa do Cư sĩ Minh Vân soạn.
+- **Bản Việt:** HT. Thích Trí Thủ dịch từ bản Huyền Trang, phần "Dịch nghĩa" trong *Bát-nhã Ba-la-mật-đa Tâm Kinh* (dịch và chú giải) — <a href="https://daibaothapmandalataythien.org/bat-nha-ba-la-mat-da-tam-kinh-viet-dich-htthich-tri-thu" target="_blank" rel="noopener">daibaothapmandalataythien.org</a>. Chính tả giữ theo nguồn.
 - **Phiên âm Hán-Việt:** theo âm tụng phổ biến trong chùa Việt cho các thuật ngữ phiên âm Phạn (Bát-nhã, Ba-la-mật-đa, yết-đế…), phần còn lại theo từ điển Hán-Việt.
