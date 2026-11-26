@@ -18,10 +18,11 @@ draft: false
 
 ## Bối cảnh
 
-Kinh <span class="han">心穢經</span> (*Tâm Uế Kinh*) là bài thứ **206** của Trung A-hàm (<span class="han">中阿含經</span>), thuộc quyển 56, phẩm **Bô-lợi-đa** (<span class="han">晡利多品</span>); cuối kinh ghi <span class="han">心穢經第五竟（一千三百九十九字）</span> — "hết Kinh Tâm Uế, bài thứ năm [của phẩm], 1.399 chữ". Bản Hán do Cù-đàm Tăng-già-đề-bà (Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); ở đây dùng bản Việt của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/). Giống nhiều bài "cương yếu", kinh không có câu chuyện dẫn nhập: Thế Tôn đang trú tại nước Xá-vệ (<span class="han">舍衛國</span>, Sāvatthī), trong rừng Thắng Lâm (<span class="han">勝林</span>, tức Kỳ-đà-lâm / Jetavana), vườn Cấp Cô Độc, chủ động gọi chúng Tỳ-kheo và thuyết thẳng một bài pháp liệt kê.
+Kinh <span class="han">心穢經</span> (*Tâm Uế Kinh*) là bài thứ **206** của Trung A-hàm (<span class="han">中阿含經</span> <span class="hanviet-inline">(Trung A-hàm kinh)</span>), thuộc quyển 56, phẩm **Bô-lợi-đa** (<span class="han">晡利多品</span> <span class="hanviet-inline">(Bô-lợi-đa phẩm)</span>); cuối kinh ghi <span class="han">心穢經第五竟（一千三百九十九字）</span> <span class="hanviet-inline">(tâm uế kinh đệ ngũ cánh (nhất thiên tam bách cửu thập cửu tự))</span> — "hết Kinh Tâm Uế, bài thứ năm [của phẩm], 1.399 chữ". Bản Hán do Cù-đàm Tăng-già-đề-bà (Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); ở đây dùng bản Việt của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/). Giống nhiều bài "cương yếu", kinh không có câu chuyện dẫn nhập: Thế Tôn đang trú tại nước Xá-vệ (<span class="han">舍衛國</span> <span class="hanviet-inline">(Xá-vệ quốc)</span>, Sāvatthī), trong rừng Thắng Lâm (<span class="han">勝林</span>, tức Kỳ-đà-lâm / Jetavana), vườn Cấp Cô Độc, chủ động gọi chúng Tỳ-kheo và thuyết thẳng một bài pháp liệt kê.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 206 ¶1–2</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊舍衛國，在勝林給孤獨園。爾時，世尊告諸比丘：</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Xá-vệ quốc, tại Thắng Lâm Cấp Cô Độc viên. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo:</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
 <p class="viet">Bấy giờ Thế Tôn nói với các Tỳ-kheo rằng:</p>
@@ -30,10 +31,11 @@ Kinh <span class="han">心穢經</span> (*Tâm Uế Kinh*) là bài thứ **206*
 
 ## Luận đề: còn mười chướng thì pháp tất thối
 
-Vào đề, Thế Tôn nêu ngay kết luận: hễ Tỳ-kheo hay Tỳ-kheo-ni nào **không nhổ sạch năm thứ tạp uế trong tâm** (<span class="han">心穢</span>, năm chỗ tâm bị dơ bẩn, bế tắc) và **không cởi bỏ năm sự trói buộc trong tâm** (<span class="han">心縛</span>, năm sợi dây buộc tâm) thì người ấy "được nói đến với pháp tất thối" — tức là pháp ắt phải thối lui, tu không lớn nổi. Cả bài về sau chỉ triển khai và lật ngược đúng một mệnh đề này.
+Vào đề, Thế Tôn nêu ngay kết luận: hễ Tỳ-kheo hay Tỳ-kheo-ni nào **không nhổ sạch năm thứ tạp uế trong tâm** (<span class="han">心穢</span> <span class="hanviet-inline">(tâm uế)</span>, năm chỗ tâm bị dơ bẩn, bế tắc) và **không cởi bỏ năm sự trói buộc trong tâm** (<span class="han">心縛</span> <span class="hanviet-inline">(tâm phược)</span>, năm sợi dây buộc tâm) thì người ấy "được nói đến với pháp tất thối" — tức là pháp ắt phải thối lui, tu không lớn nổi. Cả bài về sau chỉ triển khai và lật ngược đúng một mệnh đề này.
 
 <div class="kinh"><div class="kinh-head">Luận đề - MA 206 ¶3</div><div class="kinh-body">
 <p class="han">「若比丘、比丘尼不拔心中五穢，不解心中五縛者，是為比丘、比丘尼說必退法。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhược Tỳ-kheo, Tỳ-kheo-ni bất bạt tâm trung ngũ uế, bất giải tâm trung ngũ phược giả, thị vi Tỳ-kheo, Tỳ-kheo-ni thuyết tất thoái pháp.</p>
 <p class="viet">“Nếu Tỳ-kheo hay Tỳ-kheo-ni nào không nhổ sạch năm thứ tạp uế trong tâm, không cởi bỏ năm sự trói buộc trong tâm, thì Tỳ-kheo hay Tỳ-kheo-ni đó được nói đến với pháp tất thối.</p>
 <span class="kinh-cite">MA 206 - T26 0780b17–b19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma206/vi/tue_sy" target="_blank" rel="noopener">ma206/vi/tue_sy</a>)</span>
 </div></div>
@@ -44,12 +46,13 @@ Năm tâm uế được bản Hán nói theo lối **nén**: chỉ mô tả đ�
 
 <div class="kinh"><div class="kinh-head">Năm tâm uế chưa nhổ - MA 206 ¶4–5</div><div class="kinh-body">
 <p class="han">云何不拔心中五穢？或有一疑世尊，猶豫、不開意、不解意、意不靖。若有一疑世尊，猶豫、不開意、不解意、意不靖者，是謂不拔第一心穢，謂於世尊也，如是法、戒、教。若有諸梵行，世尊所稱譽，彼便責數、輕易、觸嬈、侵害，不開意、不解意、意不靖，是謂第五不拔心中穢，謂於梵行也。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà bất bạt tâm trung ngũ uế? Hoặc hữu nhất nghi Thế Tôn, do dự, bất khai ý, bất giải ý, ý bất tĩnh. Nhược hữu nhất nghi Thế Tôn, do dự, bất khai ý, bất giải ý, ý bất tĩnh giả, thị vị bất bạt đệ nhất tâm uế, vị ư Thế Tôn dã, như thị pháp, giới, giáo. Nhược hữu chư phạm hạnh, Thế Tôn sở xưng dự, bỉ tiện trách số, khinh dịch, xúc nhiễu, xâm hại, bất khai ý, bất giải ý, ý bất tĩnh, thị vị đệ ngũ bất bạt tâm trung uế, vị ư phạm hạnh dã.</p>
 <p class="viet">“Thế nào là không nhổ sạch năm thứ tạp uế trong tâm?</p>
 <p class="viet">“Ở đây có một hạng người hòai nghi Thế Tôn, do dự, không ngộ nhập, không quyết đoán, không tịnh tín. Nếu hạng người nào hòai nghi Thế Tôn, do dự, không ngộ nhập, không quyết đoán, không tịnh tín; người đó gọi là không nhổ sạch loại tâm tạp uế thứ nhất, nghĩa là đối với Thế Tôn. Cũng vậy, đối với Chánh pháp, đối với học giới, đối với giáo huấn, hoặc đối với những vị đồng phạm hạnh được Thế Tôn khen ngợi mà sân nhuế, mạ lỵ, lăng nhục, xúc não, xâm hại, không ngộ nhập, không quyết đoán, không tịnh tín, đó là loại tâm tạp uế thứ năm không được nhổ sạch, nghĩa là đối với các vị đồng phạm hanh.</p>
 <span class="kinh-cite">MA 206 - T26 0780b19–b26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma206/vi/tue_sy" target="_blank" rel="noopener">ma206/vi/tue_sy</a>)</span>
 </div></div>
 
-Năm đối tượng của tâm uế, theo thứ tự bản Hán (<span class="han">世尊、法、戒、教、梵行</span>):
+Năm đối tượng của tâm uế, theo thứ tự bản Hán (<span class="han">世尊、法、戒、教、梵行</span> <span class="hanviet-inline">(Thế Tôn, pháp, giới, giáo, phạm hạnh)</span>):
 
 ### 1. Hoài nghi Thế Tôn
 Nghi ngờ chính bậc Đạo Sư — kim thân, ân đức và trí giác của Phật — khiến tâm do dự, không đặt nổi lòng tin căn bản. (Khung trích ở trên.)
@@ -81,6 +84,7 @@ Năm tâm phược (<span class="han">心縛</span>) được bản Hán tả **
 
 <div class="kinh"><div class="kinh-head">Khuôn chung năm tâm phược, vế thân - MA 206 ¶6–7</div><div class="kinh-body">
 <p class="han">云何不解心中五縛？或有一身不離染、不離欲、不離愛、不離渴。若有身不離染、不離欲、不離愛、不離渴者，彼心不趣向，不靖、不住、不解，自方便斷燕坐。若有此心不趣向，不靖、不住、不解，自方便斷燕坐者，是謂第一不解心縛，謂身也。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà bất giải tâm trung ngũ phược? Hoặc hữu nhất thân bất ly nhiễm, bất ly dục, bất ly ái, bất ly khát. Nhược hữu thân bất ly nhiễm, bất ly dục, bất ly ái, bất ly khát giả, bỉ tâm bất thú hướng, bất tĩnh, bất trụ, bất giải, tự phương tiện đoạn yến tọa. Nhược hữu thử tâm bất thú hướng, bất tĩnh, bất trụ, bất giải, tự phương tiện đoạn yến tọa giả, thị vị đệ nhất bất giải tâm phược, vị thân dã.</p>
 <p class="viet">“Thế nào là không cởi bỏ năm sự trói buộc trong tâm?</p>
 <p class="viet">“Ở đây có một hạng người mà thân chưa ly nhiễm, chưa ly dục, chưa ly khát, chưa ly ái. Nếu ai mà thân chưa ly nhiễm, không ly dục, không ly ái, không ly khát, người ấy tâm không thú hướng, không tịnh tín, không an trụ, không thắng giải trong nỗ lực tinh tấn, và chuyên cần tĩnh tọa. Nếu ai có tâm này, không thú hướng, không tịnh tín, không an trụ, không thắng giải trong nỗ lực tinh tấn và chuyên cần tĩnh tọa đó gọi là tâm phược thứ nhất, nghĩa là nơi thân.</p>
 <span class="kinh-cite">MA 206 - T26 0780b26–0780c02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma206/vi/tue_sy" target="_blank" rel="noopener">ma206/vi/tue_sy</a>)</span>
@@ -97,6 +101,7 @@ Vế ba khác nội dung: đối với **lời được nói tương ưng với 
 
 <div class="kinh"><div class="kinh-head">Trói buộc nơi thuyết - MA 206 ¶9</div><div class="kinh-body">
 <p class="han">復次，有一所說聖義相應，柔軟無疑蓋，謂說戒、說定、說慧、說解脫、說解脫知見、說損、說不聚會、說少欲、說知足、說斷、說無欲、說滅、說燕坐、說緣起，如是比丘，沙門所說者，彼心不趣向，不靖、不住、不解，自方便斷燕坐。若有此心不趣向，不靖、不住、不解，自方便斷燕坐者，是謂第三不解心縛，謂說也。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục thứ, hữu nhất sở thuyết thánh nghĩa tương ưng, nhu nhuyễn vô nghi cái, vị thuyết giới, thuyết định, thuyết tuệ, thuyết giải thoát, thuyết giải thoát tri kiến, thuyết tổn, thuyết bất tụ hội, thuyết thiểu dục, thuyết tri túc, thuyết đoạn, thuyết vô dục, thuyết diệt, thuyết yến tọa, thuyết duyên khởi, như thị Tỳ-kheo, Sa-môn sở thuyết giả, bỉ tâm bất thú hướng, bất tĩnh, bất trụ, bất giải, tự phương tiện đoạn yến tọa. Nhược hữu thử tâm bất thú hướng, bất tĩnh, bất trụ, bất giải, tự phương tiện đoạn yến tọa giả, thị vị đệ tam bất giải tâm phược, vị thuyết dã.</p>
 <p class="viet">“Lại nữa, có một hạng người, đối với điều được nói tương ưng với Thánh nghĩa, nhu nhuyến, không triền cái, mà nghi hoặc; nghĩa là nói về giới, định, giải thoát, giải thoát tri kiến, nói về tổn giảm, nói về sự không tụ hội, nói về sự thiếu dục, nói về diệt, nói về tĩnh tọa nói về duyên khởi; những điều như vậy được Tỳ-kheo hay Sa-môn nói, nhưng tâm không thú hướng, không tịnh tín, không an trụ, không thắng giải trong nỗ lực tinh tấn và chuyên cần tĩnh tọa. Nếu ai có tâm này, không thú hướng, không tịnh tín, không an trụ, không thắng giải, không tinh tấn, không tĩnh tọa, đó gọi là loại tâm phược thứ ba, nghĩa là đối với thuyết.</p>
 <span class="kinh-cite">MA 206 - T26 0780c08–c15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma206/vi/tue_sy" target="_blank" rel="noopener">ma206/vi/tue_sy</a>)</span>
 </div></div>
@@ -106,6 +111,7 @@ Thường **tụ hội** chung với đạo hay tục, náo loạn, kiêu xa, kh
 
 <div class="kinh"><div class="kinh-head">Trói buộc nơi tụ hội - MA 206 ¶10</div><div class="kinh-body">
 <p class="han">復次，數道俗共會，調亂、憍慠、不學問。若有數道俗共會，調亂、憍慠、不學問者，彼心不趣向、不靖、不住、不解，自方便斷燕坐。若此心不趣向，不靖、不住、不解，自方便斷燕坐者，是謂第四不解心縛，謂聚會也。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục thứ, số đạo tục cộng hội, điều loạn, kiêu ngạo, bất học vấn. Nhược hữu số đạo tục cộng hội, điều loạn, kiêu ngạo, bất học vấn giả, bỉ tâm bất thú hướng, bất tĩnh, bất trụ, bất giải, tự phương tiện đoạn yến tọa. Nhược thử tâm bất thú hướng, bất tĩnh, bất trụ, bất giải, tự phương tiện đoạn yến tọa giả, thị vị đệ tứ bất giải tâm phược, vị tụ hội dã.</p>
 <p class="viet">“Lại nữa, thường tụ hội chung với đạo hay tục, náo loạn, kiêu xa, không học hỏi. Nếu ai thường tụ hội chung với đạo hay tục, náo loạn, kiêu xa, không học hỏi, người ấy tâm không thú hướng, không tịnh tín, không an trụ, không thắng giải trong nỗ lực tinh cần và chuyên cần tĩnh tọa. Nếu ai có tâm này không thú hướng, không tịnh tín, không an trụ, không thắng giải trong nỗ lực tinh tấn và chuyên cần tĩnh tọa, thì đó gọi là loại tâm phược thứ tư, nghĩa là đối với sự tụ hội.</p>
 <span class="kinh-cite">MA 206 - T26 0780c15–c20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma206/vi/tue_sy" target="_blank" rel="noopener">ma206/vi/tue_sy</a>)</span>
 </div></div>
@@ -115,6 +121,7 @@ Vế năm vi tế: với **một ít sở đắc** mà nửa đường **dừng 
 
 <div class="kinh"><div class="kinh-head">Trói buộc nơi thăng tiến - MA 206 ¶11</div><div class="kinh-body">
 <p class="han">復次，少有所得故，於其中間住，不復求昇進。若有少所得故，於其中間住，不復求昇進者，彼心不趣向，不靖、不住、不解，自方便斷燕坐。若此心不趣向，不靖、不住、不解，自方便斷燕坐者，是謂第五不解心縛，謂昇進也。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục thứ, thiểu hữu sở đắc cố, ư kỳ trung gian trụ, bất phục cầu thăng tiến. Nhược hữu thiểu sở đắc cố, ư kỳ trung gian trụ, bất phục cầu thăng tiến giả, bỉ tâm bất thú hướng, bất tĩnh, bất trụ, bất giải, tự phương tiện đoạn yến tọa. Nhược thử tâm bất thú hướng, bất tĩnh, bất trụ, bất giải, tự phương tiện đoạn yến tọa giả, thị vị đệ ngũ bất giải tâm phược, vị thăng tiến dã.</p>
 <p class="viet">“Lại nữa, với một ít sở đắc mà nửa đường dừng lại không mong cầu thăng tiến. Nếu ai với một ít sở đắc mà nửa đường dừng lại không mong cầu thăng tiến, người đấy tâm không thú hướng, không tịnh tín, không an trụ, không thắng giải trong nỗ lực tinh tấn, và chuyên cần tĩnh tọa. Nếu ai có tâm này, không thú hướng, không tịnh tín, không an trụ, không thắng giải trong nỗ lực tinh tấn, và chuyên cần tĩnh tọa, đó gọi là tâm phược thứ năm, nghĩa là đối với sự thăng tiến.</p>
 <span class="kinh-cite">MA 206 - T26 0780c20–c25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma206/vi/tue_sy" target="_blank" rel="noopener">ma206/vi/tue_sy</a>)</span>
 </div></div>
@@ -134,6 +141,7 @@ Dưới đây trích vế đầu của chiều khéo cởi (nơi thân) để th
 
 <div class="kinh"><div class="kinh-head">Khéo cởi năm tâm phược, vế thân - MA 206 ¶15–16</div><div class="kinh-body">
 <p class="han">云何解心中五縛？或有一身離染、離欲、離愛、離渴。若有身離染、離欲、離愛、離渴者，彼心趣向，靖、住、解，自方便斷燕坐。若有此心趣向，靖、住、解，自方便斷燕坐者，是謂第一解心中縛，謂身也。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà giải tâm trung ngũ phược? Hoặc hữu nhất thân ly nhiễm, ly dục, ly ái, ly khát. Nhược hữu thân ly nhiễm, ly dục, ly ái, ly khát giả, bỉ tâm thú hướng, tĩnh, trụ, giải, tự phương tiện đoạn yến tọa. Nhược hữu thử tâm thú hướng, tĩnh, trụ, giải, tự phương tiện đoạn yến tọa giả, thị vị đệ nhất giải tâm trung phược, vị thân dã.</p>
 <p class="viet">“Thế nào là khéo cởi mở năm thứ trói buộc trong tâm?</p>
 <p class="viet">“Ở đây có một hạng người mà thân ly nhiễm, ly dục, ly ái, ly khát. Nếu ai mà thân ly nhiễm, ly dục, ly ái, ly khát, người ấy có tâm thú hướng, tịnh tín, an trụ, thắng giải, nỗ lực tinh tấn, chuyên cần tĩnh tọa. Đó gọi là hạng người thứ nhất khéo cởi mở sự trói buộc trong tâm, nghĩa là đối với thân.</p>
 <span class="kinh-cite">MA 206 - T26 0781a06–a11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma206/vi/tue_sy" target="_blank" rel="noopener">ma206/vi/tue_sy</a>)</span>
@@ -145,22 +153,26 @@ Giữa bài, kinh chèn một cặp mệnh đề **bản lề**. Trước hết 
 
 <div class="kinh"><div class="kinh-head">Từ tất thối sang thanh tịnh - MA 206 ¶12–13</div><div class="kinh-body">
 <p class="han">若有比丘、比丘尼不拔此心中五穢，及不解此心中五縛者，是謂比丘、比丘尼必退法也。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu Tỳ-kheo, Tỳ-kheo-ni bất bạt thử tâm trung ngũ uế, cập bất giải thử tâm trung ngũ phược giả, thị vị Tỳ-kheo, Tỳ-kheo-ni tất thoái pháp dã.</p>
 <p class="viet">“Nếu Tỳ-kheo hay Tỳ-kheo-ni nào không nhổ sạch năm thứ tạp uế trong tâm, và khéo cởi mở năm thứ trói buộc trong tâm, thì Tỳ-kheo hay Tỳ-kheo-ni ấy được nói đến với pháp tất thối vậy.</p>
 <p class="han">若有比丘、比丘尼善拔心中五穢，善解心中五縛者，是謂比丘、比丘尼清淨法。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu Tỳ-kheo, Tỳ-kheo-ni thiện bạt tâm trung ngũ uế, thiện giải tâm trung ngũ phược giả, thị vị Tỳ-kheo, Tỳ-kheo-ni thanh tịnh pháp.</p>
 <p class="viet">“Nếu Tỳ-kheo hay Tỳ-kheo-ni nào khéo nhổ sạch năm thứ tạp uế trong tâm, và khéo cởi mở năm thứ trói buộc trong tâm, Tỳ-kheo hay Tỳ-kheo-ni ấy được nói đến với pháp thanh tịnh.</p>
 <span class="kinh-cite">MA 206 - T26 0780c25–c29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma206/vi/tue_sy" target="_blank" rel="noopener">ma206/vi/tue_sy</a>)</span>
 </div></div>
 
-*Ghi chú đối chiếu (§6.4):* ở vế đầu, nguyên văn Hán chép <span class="han">不拔此心中五穢，及不解此心中五縛</span> — "**không** nhổ năm uế, **và không** cởi năm phược" → tất thối, tức lặp lại luận đề ¶3. Bản Việt Tuệ Sỹ ghi "và **khéo cởi mở**" ở chỗ <span class="han">不解</span> (không cởi), nên nhiều khả năng là chỗ lệch bản dịch; theo Hán thì phải hiểu là "không cởi".
+*Ghi chú đối chiếu (§6.4):* ở vế đầu, nguyên văn Hán chép <span class="han">不拔此心中五穢，及不解此心中五縛</span> <span class="hanviet-inline">(bất bạt thử tâm trung ngũ uế, cập bất giải thử tâm trung ngũ phược)</span> — "**không** nhổ năm uế, **và không** cởi năm phược" → tất thối, tức lặp lại luận đề ¶3. Bản Việt Tuệ Sỹ ghi "và **khéo cởi mở**" ở chỗ <span class="han">不解</span> <span class="hanviet-inline">(bất giải)</span> (không cởi), nên nhiều khả năng là chỗ lệch bản dịch; theo Hán thì phải hiểu là "không cởi".
 
 ## Mười chi và mười lăm pháp
 
-Khéo nhổ năm tâm uế, khéo cởi năm tâm phược — ấy là **mười chi** đã an trụ. Trên nền ấy, vị Tỳ-kheo tu thêm **năm pháp**: bốn như ý túc (<span class="han">如意足</span> — dục định, tinh tấn định, tâm định, tư duy định, mỗi thứ "thành tựu đoạn như ý túc, y viễn ly, y vô dục, y diệt, y xả, thú hướng phi phẩm") cộng với **kham nhiệm** (<span class="han">堪任</span>, sức chịu đựng — kiên cường) là thứ năm. Mười chi cộng năm pháp thành **mười lăm pháp**; đủ mười lăm pháp ấy thì chắc chắn đạt đến tri, đến kiến, đến Chánh đẳng chánh giác, đến cửa cam lồ, cận trụ [Niết-bàn](/tra-cuu/niet-ban/).
+Khéo nhổ năm tâm uế, khéo cởi năm tâm phược — ấy là **mười chi** đã an trụ. Trên nền ấy, vị Tỳ-kheo tu thêm **năm pháp**: bốn như ý túc (<span class="han">如意足</span> — dục định, tinh tấn định, tâm định, tư duy định, mỗi thứ "thành tựu đoạn như ý túc, y viễn ly, y vô dục, y diệt, y xả, thú hướng phi phẩm") cộng với **kham nhiệm** (<span class="han">堪任</span> <span class="hanviet-inline">(kham nhậm)</span>, sức chịu đựng — kiên cường) là thứ năm. Mười chi cộng năm pháp thành **mười lăm pháp**; đủ mười lăm pháp ấy thì chắc chắn đạt đến tri, đến kiến, đến Chánh đẳng chánh giác, đến cửa cam lồ, cận trụ [Niết-bàn](/tra-cuu/niet-ban/).
 
 <div class="kinh"><div class="kinh-head">Mười chi, mười lăm pháp - MA 206 ¶21–22</div><div class="kinh-body">
 <p class="han">若有比丘、比丘尼善拔此心中五穢，及善解此心中五縛者，是謂比丘、比丘尼清淨法。彼住此十支已，復修習五法。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu Tỳ-kheo, Tỳ-kheo-ni thiện bạt thử tâm trung ngũ uế, cập thiện giải thử tâm trung ngũ phược giả, thị vị Tỳ-kheo, Tỳ-kheo-ni thanh tịnh pháp. Bỉ trụ thử thập chi dĩ, phục tu tập ngũ pháp.</p>
 <p class="viet">“Nếu Tỳ-kheo hay Tỳ-kheo-ni nào khéo nhổ sạch năm thứ tạp uế trong tâm khéo cởi mở năm thứ trói buộc trong tâm, Tỳ-kheo hay Tỳ-kheo-ni ấy được nói đến với pháp thanh tịnh. Vị ấy an trụ nơi mười chi này rồi, lại tu tập thêm năm pháp. Thế nào là năm?</p>
 <p class="han">云何為五？修欲定心成就斷如意足，依離、依無欲、依滅、依捨，趣向非品，修精進定、心定、思惟定成就斷如意足，依離、依無欲、依滅、依捨，趣向非品，堪任第五，彼成就此堪任等十五法。成就自受者，必知必見，必正盡覺，至甘露門，近住涅槃，我說無不至涅槃。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà vi ngũ? Tu dục định tâm thành tựu đoạn như ý túc, y ly, y vô dục, y diệt, y xả, thú hướng phi phẩm, tu tinh tiến định, tâm định, tư duy định thành tựu đoạn như ý túc, y ly, y vô dục, y diệt, y xả, thú hướng phi phẩm, kham nhậm đệ ngũ, bỉ thành tựu thử kham nhậm đẳng thập ngũ pháp. Thành tựu tự thọ giả, tất tri tất kiến, tất chính tận giác, chí cam lộ môn, cận trụ Niết-bàn, ngã thuyết vô bất chí Niết-bàn.</p>
 <p class="viet">“Tu dục định thành tựu đoạn như ý túc, y viễn ly, y vô dục, y diệt, y xả, thú hướng phi phẩm. Tu tinh tấn định, tâm định, tư duy định thành tựu đoạn như ý túc, y viễn ly, y vô dục, y diệt y xả, thú hướng phi phẩm, và kham nhiệm là thứ năm. Vị ấy thành tựu kham nhiệm cho đến mười lăm pháp này thành tựu tự thọ, chắc chắn đạt đến tri, đến kiến, đến Chánh đẳng chánh giác, đến cửa cam lồ, cận trụ Niết-bàn. Ta nói không có sự kiện không đi đến Niết-bàn.</p>
 <span class="kinh-cite">MA 206 - T26 0781b02–b11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma206/vi/tue_sy" target="_blank" rel="noopener">ma206/vi/tue_sy</a>)</span>
 </div></div>
@@ -175,6 +187,7 @@ Cộng sổ: **năm** (tâm uế đã nhổ) + **năm** (tâm phược đã cở
 
 <div class="kinh"><div class="kinh-head">Ảnh dụ gà ấp trứng - MA 206 ¶23</div><div class="kinh-body">
 <p class="han">猶如雞生十卵，或十二，隨時覆蓋，隨時溫暖，隨時看視，雞設有放逸者，彼中或雞子以［此／束］以足，啄破其卵，自安隱出者，彼為第一。如是比丘成就此堪任等十五法自受者，必知必見，必正盡覺，必至甘露門，近住涅槃，我說無不得涅槃。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như kê sinh thập noãn, hoặc thập nhị, tùy thời phú cái, tùy thời ôn noãn, tùy thời khán thị, kê thiết hữu phóng dật giả, bỉ trung hoặc kê tử dĩ □ dĩ túc, trác phá kỳ noãn, tự an ổn xuất giả, bỉ vi đệ nhất. Như thị Tỳ-kheo thành tựu thử kham nhậm đẳng thập ngũ pháp tự thọ giả, tất tri tất kiến, tất chính tận giác, tất chí cam lộ môn, cận trụ Niết-bàn, ngã thuyết vô bất đắc Niết-bàn.</p>
 <p class="viet">“Cũng như gà sanh mười trứng, hoặc mười hai trứng, luôn luôn ấp ủ, luôn luôn sưởi ấm, luôn luôn trông chừng. Giả sử con gà mái ấy buông trôi, nhưng bên trong đã có gà con, nó sẽ lấy chân mà chọi, lấy mỏ mà mổ vỏ trứng, tự nó bình an chui ra. Nó là con gà con đệ nhất. Cũng vậy, Tỳ-kheo thành tựu, kham nhiệm cho đến mười lăm pháp này, tự thọ, chắc chắn đạt đến tri kiến, đến chánh đẳng giác, đến cửa cam lồ, cận trụ Niết-bàn. Ta nói, không có sự kiện không đi đến Niết-bàn.</p>
 <span class="kinh-cite">MA 206 - T26 0781b11–b17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma206/vi/tue_sy" target="_blank" rel="noopener">ma206/vi/tue_sy</a>)</span>
 </div></div>
@@ -185,6 +198,7 @@ Cộng sổ: **năm** (tâm uế đã nhổ) + **năm** (tâm phược đã cở
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MA 206 ¶24</div><div class="kinh-body">
 <p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
 <span class="kinh-cite">MA 206 - T26 0781b17–b18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma206/vi/tue_sy" target="_blank" rel="noopener">ma206/vi/tue_sy</a>)</span>
 </div></div>
@@ -209,13 +223,13 @@ Hai bản cùng cấu trúc "năm tâm uế/hoang vu + năm tâm phược/triề
 
 | Điểm | MA206 (Hán) | MN16 (Pāḷi) |
 |---|---|---|
-| Tên | Tâm Uế (<span class="han">心穢經</span>) | Tâm Hoang Vu (*Cetokhila*) |
+| Tên | Tâm Uế (<span class="han">心穢經</span> <span class="hanviet-inline">(tâm uế kinh)</span>) | Tâm Hoang Vu (*Cetokhila*) |
 | Nơi thuyết | Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc | Sāvatthī, Jetavana, vườn Cấp Cô Độc (trùng) |
 | Năm tâm uế | Thế Tôn · Chánh pháp · học giới · giáo huấn · đồng phạm hạnh (sân) | Đạo Sư · Pháp · [Tăng](/tra-cuu/tang-gia/) · học pháp · đồng tu (phẫn nộ) |
 | Khác ở tâm uế | có "giới" và "giáo", **không có "Tăng"** | có "Tăng (Saṅgha)", không tách "giới/giáo" |
 | Năm tâm phược | thân · dục · thuyết · tụ hội · thăng tiến | dục · thân · sắc · ăn–ngủ · mong sinh thiên |
 | Khác ở tâm phược | **khác hẳn**, chỉ chung thân + dục | ba mục còn lại là sắc, ăn–ngủ, mong sinh thiên |
-| Yếu tố thứ 5 (sau 4 như ý túc) | kham nhiệm (<span class="han">堪任</span>) | nỗ lực (*ussoḷhi*) |
+| Yếu tố thứ 5 (sau 4 như ý túc) | kham nhiệm (<span class="han">堪任</span> <span class="hanviet-inline">(kham nhậm)</span>) | nỗ lực (*ussoḷhi*) |
 | Ảnh dụ gà | mười hoặc mười hai trứng | tám, mười hoặc mười hai trứng |
 
 Điểm đáng chú ý nhất: **năm tâm phược** của hai truyền thống gần như là hai danh sách khác nhau — bản Pāḷi nhấn vào năm thứ *tham ái* (dục, thân, sắc, ăn ngủ, mong sinh thiên), còn bản Hán gom các chướng *đời sống tu* (dính thân, dính dục, nghi lời pháp, ham tụ hội, tự mãn). Bản Hán cũng gộp "giới" và "giáo" vào năm tâm uế thay cho "Tăng". Đây là chỗ hai bộ phái kết tập khác nhau; bài này giữ nguyên bản Hán, không "sửa" cho giống Pāḷi.
