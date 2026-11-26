@@ -21,6 +21,7 @@ draft: false
 Khác với nhiều kinh có câu chuyện dẫn nhập dài, Vatthasutta mở đầu rất gọn: Thế Tôn đang ở [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), trong rừng [Kỳ-đà](/tra-cuu/ky-vien/) (Jetavana) thuộc tinh xá ông [Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc), rồi Ngài gọi các Tỷ-kheo và nói ngay vào ví dụ. "Vatthasutta" nghĩa là "Kinh (về) tấm vải" (*vattha* = tấm vải, y phục) — tên kinh lấy từ ảnh dụ mở đầu.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN7 1</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">एवं मे सुतं – एकं समयं भगवा सावत्थियं विहरति जेतवने अनाथपिण्डिकस्स आरामे। तत्र खो भगवा भिक्खू आमन्तेसि – ‘‘भिक्खवो’’ति। ‘‘भदन्ते’’ति ते भिक्खू भगवतो पच्‍चस्सोसुं। भगवा एतदवोच</p>
 <p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tatra kho bhagavā bhikkhū āmantesi: “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:</p>
 <p class="viet">Như vầy tôi nghe.</p>
 <p class="viet">Một thời Thế Tôn ở Sāvatthi (Xá-vệ), tại Jetavana (Kỳ-đà Lâm), vườn ông Anāthapiṇḍika (Cấp Cô Ðộc). Lúc bấy giờ Thế Tôn gọi các Tỷ-kheo: “Này các Tỷ-kheo”.:” Bạch Thế Tôn”, các vị Tỷ-kheo ấy vâng đáp Thế Tôn. Thế Tôn nói như sau</p>
@@ -29,7 +30,7 @@ Khác với nhiều kinh có câu chuyện dẫn nhập dài, Vatthasutta mở �
 
 ## Ví dụ tấm vải
 
-Hình ảnh trung tâm của kinh đặt ngay ở đoạn thứ hai. Một người thợ nhuộm cầm tấm vải **cấu uế, nhiễm bụi** đem nhúng vào bất cứ thuốc nhuộm nào — xanh, vàng, đỏ, hay tía — màu lên vẫn xấu, vẫn không sạch; lý do không nằm ở thuốc nhuộm mà ở chính **tấm vải không trong sạch**. Ngược lại, tấm vải **thanh tịnh, trong sạch** nhúng vào màu nào cũng lên tươi, lên sạch. Đức Phật chốt ngay vế so sánh: tâm cấu uế thì **cõi ác chờ đợi** (*duggati pāṭikaṅkhā*), tâm không cấu uế thì **cõi thiện chờ đợi** (*sugati pāṭikaṅkhā*).
+Hình ảnh trung tâm của kinh đặt ngay ở đoạn thứ hai. Một người thợ nhuộm cầm tấm vải **cấu uế, nhiễm bụi** đem nhúng vào bất cứ thuốc nhuộm nào — xanh, vàng, đỏ, hay tía — màu lên vẫn xấu, vẫn không sạch; lý do không nằm ở thuốc nhuộm mà ở chính **tấm vải không trong sạch**. Ngược lại, tấm vải **thanh tịnh, trong sạch** nhúng vào màu nào cũng lên tươi, lên sạch. Đức Phật chốt ngay vế so sánh: tâm cấu uế thì **cõi ác chờ đợi** (<span class="deva" lang="pi-Deva">दुग्गति पाटिकङ्खा</span> *duggati pāṭikaṅkhā*), tâm không cấu uế thì **cõi thiện chờ đợi** (<span class="deva" lang="pi-Deva">सुगति पाटिकङ्खा</span> *sugati pāṭikaṅkhā*).
 
 <div class="kinh"><div class="kinh-head">Ví dụ tấm vải - MN7 2</div><div class="kinh-body">
 <p class="pali">“Seyyathāpi, bhikkhave, vatthaṁ saṅkiliṭṭhaṁ malaggahitaṁ; tamenaṁ rajako yasmiṁ yasmiṁ raṅgajāte upasaṁhareyya—yadi nīlakāya yadi pītakāya yadi lohitakāya yadi mañjiṭṭhakāya durattavaṇṇamevassa aparisuddhavaṇṇamevassa. Taṁ kissa hetu? Aparisuddhattā, bhikkhave, vatthassa. Evameva kho, bhikkhave, citte saṅkiliṭṭhe, duggati pāṭikaṅkhā. Seyyathāpi, bhikkhave, vatthaṁ parisuddhaṁ pariyodātaṁ; tamenaṁ rajako yasmiṁ yasmiṁ raṅgajāte upasaṁhareyya—yadi nīlakāya yadi pītakāya yadi lohitakāya yadi mañjiṭṭhakāya—surattavaṇṇamevassa parisuddhavaṇṇamevassa. Taṁ kissa hetu? Parisuddhattā, bhikkhave, vatthassa. Evameva kho, bhikkhave, citte asaṅkiliṭṭhe, sugati pāṭikaṅkhā.</p>
@@ -41,9 +42,10 @@ Hình ảnh trung tâm của kinh đặt ngay ở đoạn thứ hai. Một ngư�
 
 ## Mười sáu cấu uế của tâm
 
-"Cấu uế của tâm" dịch chữ *cittassa upakkilesa* — những [tùy phiền não](/tra-cuu/tuy-phien-nao/) làm tâm vẩn đục, mất đi sự sáng. Đức Phật kê đủ **mười sáu thứ**, theo đúng thứ tự Pāḷi.
+"Cấu uế của tâm" dịch chữ <span class="deva" lang="pi-Deva">चित्तस्स उपक्किलेस</span> *cittassa upakkilesa* — những [tùy phiền não](/tra-cuu/tuy-phien-nao/) làm tâm vẩn đục, mất đi sự sáng. Đức Phật kê đủ **mười sáu thứ**, theo đúng thứ tự Pāḷi.
 
 <div class="kinh"><div class="kinh-head">Mười sáu cấu uế - MN7 3</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘कतमे च, भिक्खवे, चित्तस्स उपक्‍किलेसा? अभिज्झाविसमलोभो चित्तस्स उपक्‍किलेसो, ब्यापादो चित्तस्स उपक्‍किलेसो, कोधो चित्तस्स उपक्‍किलेसो, उपनाहो चित्तस्स उपक्‍किलेसो, मक्खो चित्तस्स उपक्‍किलेसो, पळासो चित्तस्स उपक्‍किलेसो, इस्सा चित्तस्स उपक्‍किलेसो, मच्छरियं चित्तस्स उपक्‍किलेसो, माया चित्तस्स उपक्‍किलेसो, साठेय्यं चित्तस्स उपक्‍किलेसो, थम्भो चित्तस्स उपक्‍किलेसो, सारम्भो चित्तस्स उपक्‍किलेसो, मानो चित्तस्स उपक्‍किलेसो, अतिमानो चित्तस्स उपक्‍किलेसो, मदो चित्तस्स उपक्‍किलेसो, पमादो चित्तस्स उपक्‍किलेसो।</p>
 <p class="pali">Katame ca, bhikkhave, cittassa upakkilesā? Abhijjhāvisamalobho cittassa upakkileso, byāpādo cittassa upakkileso, kodho cittassa upakkileso, upanāho cittassa upakkileso, makkho cittassa upakkileso, paḷāso cittassa upakkileso, issā cittassa upakkileso, macchariyaṁ cittassa upakkileso, māyā cittassa upakkileso, sāṭheyyaṁ cittassa upakkileso, thambho cittassa upakkileso, sārambho cittassa upakkileso, māno cittassa upakkileso, atimāno cittassa upakkileso, mado cittassa upakkileso, pamādo cittassa upakkileso.</p>
 <p class="viet">Và này các Tỷ-kheo, thế nào là những cấu uế của tâm? Tham dục, tà tham là cấu uế của tâm, sân là cấu uế của tâm, phẫn là cấu uế của tâm, hận là cấu uế của tâm, hư ngụy, não hại, tật đố, xan tham, man trá, khi cuống, ngoan cố, cấp tháo, quá mạn, kiêu, phóng dật là cấu uế của tâm.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn7/pli/ms" target="_blank" rel="noopener">mn7:3.1–3.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn7/vi/minh_chau" target="_blank" rel="noopener">mn7/vi/minh_chau</a>)</span>
@@ -53,40 +55,42 @@ Hình ảnh trung tâm của kinh đặt ngay ở đoạn thứ hai. Một ngư�
 
 | # | Pāḷi | Bản Việt (Minh Châu) |
 |---|---|---|
-| 1 | *abhijjhāvisamalobha* | tham dục, tà tham |
-| 2 | *byāpāda* | sân |
+| 1 | <span class="deva" lang="pi-Deva">अभिज्झाविसमलोभ</span> *abhijjhāvisamalobha* | tham dục, tà tham |
+| 2 | <span class="deva" lang="pi-Deva">ब्यापाद</span> *byāpāda* | sân |
 | 3 | *kodha* | phẫn |
-| 4 | *upanāha* | hận |
+| 4 | <span class="deva" lang="pi-Deva">उपनाह</span> *upanāha* | hận |
 | 5 | *makkha* | hư ngụy (gièm pha, phủi ơn) |
-| 6 | *paḷāsa* | não hại (ganh đua, lấn lướt) |
-| 7 | *issā* | tật đố (ganh tị) |
+| 6 | <span class="deva" lang="pi-Deva">पळास</span> *paḷāsa* | não hại (ganh đua, lấn lướt) |
+| 7 | <span class="deva" lang="pi-Deva">इस्सा</span> *issā* | tật đố (ganh tị) |
 | 8 | *macchariya* | xan tham (bỏn xẻn) |
-| 9 | *māyā* | man trá (giả dối) |
-| 10 | *sāṭheyya* | khi cuống (khoe khoang, lừa phỉnh) |
+| 9 | <span class="deva" lang="pi-Deva">माया</span> *māyā* | man trá (giả dối) |
+| 10 | <span class="deva" lang="pi-Deva">साठेय्य</span> *sāṭheyya* | khi cuống (khoe khoang, lừa phỉnh) |
 | 11 | *thambha* | ngoan cố (ương ngạnh) |
-| 12 | *sārambha* | cấp tháo (hung hăng, tranh đua) |
-| 13 | *māna* | mạn |
-| 14 | *atimāna* | quá mạn |
+| 12 | <span class="deva" lang="pi-Deva">सारम्भ</span> *sārambha* | cấp tháo (hung hăng, tranh đua) |
+| 13 | <span class="deva" lang="pi-Deva">मान</span> *māna* | mạn |
+| 14 | <span class="deva" lang="pi-Deva">अतिमान</span> *atimāna* | quá mạn |
 | 15 | *mada* | kiêu (đam mê, ngã mạn kiêu căng) |
-| 16 | *pamāda* | phóng dật |
+| 16 | <span class="deva" lang="pi-Deva">पमाद</span> *pamāda* | phóng dật |
 
-*Ghi chú đối chiếu bản dịch: ở đoạn liệt kê nguyên văn trên, bản Việt của HT. Thích Minh Châu lược mất chữ **mạn** (*māna*) — chỉ nêu mười lăm tên; bảng trên kê đủ mười sáu theo thứ tự Pāḷi. Riêng *māna* ("mạn") vẫn hiện diện ở đoạn "biết → đoạn trừ" ngay bên dưới.*
+*Ghi chú đối chiếu bản dịch: ở đoạn liệt kê nguyên văn trên, bản Việt của HT. Thích Minh Châu lược mất chữ **mạn** (<span class="deva" lang="pi-Deva">मान</span> *māna*) — chỉ nêu mười lăm tên; bảng trên kê đủ mười sáu theo thứ tự Pāḷi. Riêng <span class="deva" lang="pi-Deva">मान</span> *māna* ("mạn") vẫn hiện diện ở đoạn "biết → đoạn trừ" ngay bên dưới.*
 
 Với **mỗi** cấu uế ấy, vị Tỷ-kheo tu tập theo một khuôn hai nhịp: *biết* "đây là cấu uế của tâm" rồi *đoạn trừ* (*iti viditvā … pajahati*) nó. Kinh nhắc lại đủ mười sáu tên một lần nữa trong khuôn "biết → đoạn trừ" này.
 
 <div class="kinh"><div class="kinh-head">Biết rồi đoạn trừ - MN7 4</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘स खो सो, भिक्खवे, भिक्खु ‘अभिज्झाविसमलोभो चित्तस्स उपक्‍किलेसो’ति – इति विदित्वा अभिज्झाविसमलोभं चित्तस्स उपक्‍किलेसं पजहति; ‘ब्यापादो चित्तस्स उपक्‍किलेसो’ति – इति विदित्वा ब्यापादं चित्तस्स उपक्‍किलेसं पजहति; ‘कोधो चित्तस्स उपक्‍किलेसो’ति – इति विदित्वा कोधं चित्तस्स उपक्‍किलेसं पजहति; ‘उपनाहो चित्तस्स उपक्‍किलेसो’ति – इति विदित्वा उपनाहं चित्तस्स उपक्‍किलेसं पजहति; ‘मक्खो चित्तस्स उपक्‍किलेसो’ति – इति विदित्वा मक्खं चित्तस्स उपक्‍किलेसं पजहति; ‘पळासो चित्तस्स उपक्‍किलेसो’ति – इति विदित्वा पळासं चित्तस्स उपक्‍किलेसं पजहति; ‘इस्सा चित्तस्स उपक्‍किलेसो’ति – इति विदित्वा इस्सं चित्तस्स उपक्‍किलेसं पजहति; ‘मच्छरियं चित्तस्स उपक्‍किलेसो’ति – इति विदित्वा मच्छरियं चित्तस्स उपक्‍किलेसं पजहति; ‘माया चित्तस्स उपक्‍किलेसो’ति – इति विदित्वा मायं चित्तस्स उपक्‍किलेसं पजहति; ‘साठेय्यं चित्तस्स उपक्‍किलेसो’ति – इति विदित्वा साठेय्यं चित्तस्स उपक्‍किलेसं पजहति; ‘थम्भो चित्तस्स उपक्‍किलेसो’ति – इति विदित्वा थम्भं चित्तस्स उपक्‍किलेसं पजहति; ‘सारम्भो चित्तस्स उपक्‍किलेसो’ति – इति विदित्वा सारम्भं चित्तस्स उपक्‍किलेसं पजहति; ‘मानो चित्तस्स उपक्‍किलेसो’ति – इति विदित्वा मानं चित्तस्स उपक्‍किलेसं पजहति; ‘अतिमानो चित्तस्स उपक्‍किलेसो’ति – इति विदित्वा अतिमानं चित्तस्स उपक्‍किलेसं पजहति; ‘मदो चित्तस्स उपक्‍किलेसो’ति – इति विदित्वा मदं चित्तस्स उपक्‍किलेसं पजहति; ‘पमादो चित्तस्स उपक्‍किलेसो’ति – इति विदित्वा पमादं चित्तस्स उपक्‍किलेसं पजहति।</p>
 <p class="pali">Sa kho so, bhikkhave, bhikkhu ‘abhijjhāvisamalobho cittassa upakkileso’ti—iti viditvā abhijjhāvisamalobhaṁ cittassa upakkilesaṁ pajahati; ‘byāpādo cittassa upakkileso’ti— iti viditvā byāpādaṁ cittassa upakkilesaṁ pajahati; ‘kodho cittassa upakkileso’ti— iti viditvā kodhaṁ cittassa upakkilesaṁ pajahati; ‘upanāho cittassa upakkileso’ti— iti viditvā upanāhaṁ cittassa upakkilesaṁ pajahati; ‘makkho cittassa upakkileso’ti— iti viditvā makkhaṁ cittassa upakkilesaṁ pajahati; ‘paḷāso cittassa upakkileso’ti— iti viditvā paḷāsaṁ cittassa upakkilesaṁ pajahati; ‘issā cittassa upakkileso’ti— iti viditvā issaṁ cittassa upakkilesaṁ pajahati; ‘macchariyaṁ cittassa upakkileso’ti— iti viditvā macchariyaṁ cittassa upakkilesaṁ pajahati; ‘māyā cittassa upakkileso’ti— iti viditvā māyaṁ cittassa upakkilesaṁ pajahati; ‘sāṭheyyaṁ cittassa upakkileso’ti— iti viditvā sāṭheyyaṁ cittassa upakkilesaṁ pajahati; ‘thambho cittassa upakkileso’ti— iti viditvā thambhaṁ cittassa upakkilesaṁ pajahati; ‘sārambho cittassa upakkileso’ti— iti viditvā sārambhaṁ cittassa upakkilesaṁ pajahati; ‘māno cittassa upakkileso’ti— iti viditvā mānaṁ cittassa upakkilesaṁ pajahati; ‘atimāno cittassa upakkileso’ti— iti viditvā atimānaṁ cittassa upakkilesaṁ pajahati; ‘mado cittassa upakkileso’ti— iti viditvā madaṁ cittassa upakkilesaṁ pajahati; ‘pamādo cittassa upakkileso’ti— iti viditvā pamādaṁ cittassa upakkilesaṁ pajahati.</p>
 <p class="viet">Này các Tỷ-kheo, Tỷ-kheo nào nghĩ rằng: “Tham dục, tà tham là cấu uế của tâm” và sau khi biết vậy, vị ấy đoạn trừ tham dục, tà tham cấu uế của tâm; nghĩ rằng: “Sân là cấu uế của tâm”, và sau khi biết vậy, vị ấy đoạn trừ sân, cấu uế của tâm; phẫn … hận … hư ngụy … não hại, tật đố, xan tham, man trá, khi cuống … ngoan cố … cấp tháo … mạn … quá mạn … kiêu; nghĩ rằng: “Phóng dật là cấu uế của tâm” thì sau khi biết vậy, vị ấy đoạn trừ phóng dật, cấu uế của tâm.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn7/pli/ms" target="_blank" rel="noopener">mn7:4.1–4.31</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn7/vi/minh_chau" target="_blank" rel="noopener">mn7/vi/minh_chau</a>)</span>
 </div></div>
 
-Đến khi từng cấu uế đã **được diệt trừ** (*pahīno hoti*) — kinh lặp lại danh sách mười sáu lần thứ ba, lần này ở thể "đã được đoạn trừ" (§5) — thì vị ấy bước sang một trạng thái mới: lòng tin bất động nơi Tam Bảo.
+Đến khi từng cấu uế đã **được diệt trừ** (<span class="deva" lang="pi-Deva">पहीनो होति</span> *pahīno hoti*) — kinh lặp lại danh sách mười sáu lần thứ ba, lần này ở thể "đã được đoạn trừ" (§5) — thì vị ấy bước sang một trạng thái mới: lòng tin bất động nơi Tam Bảo.
 
 ## Lòng tin bất động nơi Tam Bảo
 
-Khi tâm đã sạch cấu uế, vị Tỷ-kheo **thành tựu lòng tin bất động** (*aveccappasāda* — lòng tin "tuyệt đối", không lay chuyển) nơi [Tam Bảo](/tra-cuu/tam-bao/): nơi Phật qua mười hiệu, nơi Pháp qua sáu đức ("thiết thực hiện tại, không có thời gian, đến để mà thấy…"), và nơi Tăng là "bốn đôi tám vị", phước điền vô thượng ở đời.
+Khi tâm đã sạch cấu uế, vị Tỷ-kheo **thành tựu lòng tin bất động** (<span class="deva" lang="pi-Deva">अवेच्चप्पसाद</span> *aveccappasāda* — lòng tin "tuyệt đối", không lay chuyển) nơi [Tam Bảo](/tra-cuu/tam-bao/): nơi Phật qua mười hiệu, nơi Pháp qua sáu đức ("thiết thực hiện tại, không có thời gian, đến để mà thấy…"), và nơi Tăng là "bốn đôi tám vị", phước điền vô thượng ở đời.
 
 <div class="kinh"><div class="kinh-head">Lòng tin bất động - MN7 5–7</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘सो बुद्धे अवेच्‍चप्पसादेन समन्‍नागतो होति – ‘इतिपि सो भगवा अरहं सम्मासम्बुद्धो विज्‍जाचरणसम्पन्‍नो सुगतो लोकविदू अनुत्तरो पुरिसदम्मसारथि सत्था देवमनुस्सानं बुद्धो भगवा’ति; धम्मे अवेच्‍चप्पसादेन समन्‍नागतो होति – ‘स्वाक्खातो भगवता धम्मो सन्दिट्ठिको अकालिको एहिपस्सिको ओपनेय्यिको पच्‍चत्तं वेदितब्बो विञ्‍ञूही’ति; सङ्घे अवेच्‍चप्पसादेन समन्‍नागतो होति – ‘सुप्पटिपन्‍नो भगवतो सावकसङ्घो, उजुप्पटिपन्‍नो भगवतो सावकसङ्घो, ञायप्पटिपन्‍नो भगवतो सावकसङ्घो, सामीचिप्पटिपन्‍नो भगवतो सावकसङ्घो, यदिदं चत्तारि पुरिसयुगानि, अट्ठ पुरिसपुग्गला। एस भगवतो सावकसङ्घो आहुनेय्यो पाहुनेय्यो दक्खिणेय्यो अञ्‍जलिकरणीयो, अनुत्तरं पुञ्‍ञक्खेत्तं लोकस्सा’ति।</p>
 <p class="pali">So buddhe aveccappasādena samannāgato hoti: ‘itipi so bhagavā arahaṁ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṁ buddho bhagavā’ti; dhamme aveccappasādena samannāgato hoti: ‘svākkhāto bhagavatā dhammo sandiṭṭhiko akāliko ehipassiko opaneyyiko paccattaṁ veditabbo viññūhī’ti; saṅghe aveccappasādena samannāgato hoti: ‘suppaṭipanno bhagavato sāvakasaṅgho, ujuppaṭipanno bhagavato sāvakasaṅgho, ñāyappaṭipanno bhagavato sāvakasaṅgho, sāmīcippaṭipanno bhagavato sāvakasaṅgho, yadidaṁ cattāri purisayugāni, aṭṭha purisapuggalā. Esa bhagavato sāvakasaṅgho āhuneyyo pāhuneyyo dakkhiṇeyyo añjalikaraṇīyo, anuttaraṁ puññakkhettaṁ lokassā’ti.</p>
 <p class="viet">Tỷ-kheo ấy thành tựu lòng tin tuyệt đối đối với Phật: Ngài là bậc Thế Tôn, A-la-hán, Chánh Ðẳng Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Ðiều Ngự Trượng Phu, Vô Thượng Sĩ, Thiên Nhân Sư, Phật, Thế Tôn.</p>
 <p class="viet">Vị ấy thành tựu lòng tin tuyệt đối đối với Pháp: Pháp được Thế Tôn khéo thuyết giảng, thiết thực hiện tại, không có thời gian, đến để mà thấy, có khả năng hướng thượng, được người có trí chứng hiểu.</p>
@@ -96,9 +100,10 @@ Khi tâm đã sạch cấu uế, vị Tỷ-kheo **thành tựu lòng tin bất �
 
 ## Khuôn chung: hỷ lạc dẫn đến thiền định
 
-Từ chỗ xả ly cấu uế và lòng tin bất động ấy mở ra một **chuỗi tâm lý** lặp đi lặp lại bốn lần — khuôn chung của đoạn này. Trích nguyên văn một lần ở đây (lấy nhịp đầu, "lòng tin nơi Phật", làm mẫu): quán niệm "ta đã có lòng tin" → **chứng nghĩa tín thọ, pháp tín thọ** → **hân hoan** (*pāmojja*) → **hỷ** (*pīti*) → **thân khinh an** (*passaddhi*) → **lạc thọ** (*sukha*) → **tâm được thiền định** (*samādhi*).
+Từ chỗ xả ly cấu uế và lòng tin bất động ấy mở ra một **chuỗi tâm lý** lặp đi lặp lại bốn lần — khuôn chung của đoạn này. Trích nguyên văn một lần ở đây (lấy nhịp đầu, "lòng tin nơi Phật", làm mẫu): quán niệm "ta đã có lòng tin" → **chứng nghĩa tín thọ, pháp tín thọ** → **hân hoan** (<span class="deva" lang="pi-Deva">पामोज्ज</span> *pāmojja*) → **hỷ** (<span class="deva" lang="pi-Deva">पीति</span> *pīti*) → **thân khinh an** (*passaddhi*) → **lạc thọ** (*sukha*) → **tâm được thiền định** (<span class="deva" lang="pi-Deva">समाधि</span> *samādhi*).
 
 <div class="kinh"><div class="kinh-head">Khuôn hỷ lạc - MN7 8</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘यथोधि खो पनस्स चत्तं होति वन्तं मुत्तं पहीनं पटिनिस्सट्ठं, सो ‘बुद्धे अवेच्‍चप्पसादेन समन्‍नागतोम्ही’ति लभति अत्थवेदं, लभति धम्मवेदं, लभति धम्मूपसंहितं पामोज्‍जं। पमुदितस्स पीति जायति, पीतिमनस्स कायो पस्सम्भति, पस्सद्धकायो सुखं वेदेति, सुखिनो चित्तं समाधियति;</p>
 <p class="pali">Yathodhi kho panassa cattaṁ hoti vantaṁ muttaṁ pahīnaṁ paṭinissaṭṭhaṁ, so ‘buddhe aveccappasādena samannāgatomhī’ti labhati atthavedaṁ, labhati dhammavedaṁ, labhati dhammūpasaṁhitaṁ pāmojjaṁ. Pamuditassa pīti jāyati, pītimanassa kāyo passambhati, passaddhakāyo sukhaṁ vedeti, sukhino cittaṁ samādhiyati;</p>
 <p class="viet">Ðến giai đoạn này, đối với vị ấy có sự từ bỏ, có sự diệt trừ, có sự giải thoát, có sự đoạn trừ, có sự xả ly. Vị ấy tự nghĩ: “Ta thành tựu lòng tin tuyệt đối đối với Thế Tôn”, và chứng được nghĩa tín thọ, chứng được pháp tín thọ, chứng được hân hoan liên hệ đến pháp; từ hân hoan, hỷ sanh; từ hỷ, thân được khinh an; thân khinh an, cảm giác được lạc thọ; với lạc thọ, tâm được Thiền định.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn7/pli/ms" target="_blank" rel="noopener">mn7:8.1–8.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn7/vi/minh_chau" target="_blank" rel="noopener">mn7/vi/minh_chau</a>)</span>
@@ -108,7 +113,7 @@ Cùng một chuỗi ấy được lặp lại y nguyên với **ba đối tượ
 
 ## Ăn gạo thơm cũng không chướng ngại
 
-Một hệ quả bất ngờ: vị Tỷ-kheo đã có **giới như vậy, pháp như vậy, tuệ như vậy** thì dù có ăn cơm gạo thơm, hạt đen nhặt bỏ, với nhiều món canh món ăn, điều đó cũng **không trở thành chướng ngại** cho vị ấy. Đức Phật nhắc lại ví dụ tấm vải ở một vế mới: tấm vải dơ gặp **nước sạch** thì trở nên trong sạch, vàng thô bỏ vào **lò lửa** (*ukkāmukha*) thì thành vàng ròng — người có đạo lực thì vật thực tốt không làm hư đạo.
+Một hệ quả bất ngờ: vị Tỷ-kheo đã có **giới như vậy, pháp như vậy, tuệ như vậy** thì dù có ăn cơm gạo thơm, hạt đen nhặt bỏ, với nhiều món canh món ăn, điều đó cũng **không trở thành chướng ngại** cho vị ấy. Đức Phật nhắc lại ví dụ tấm vải ở một vế mới: tấm vải dơ gặp **nước sạch** thì trở nên trong sạch, vàng thô bỏ vào **lò lửa** (<span class="deva" lang="pi-Deva">उक्कामुख</span> *ukkāmukha*) thì thành vàng ròng — người có đạo lực thì vật thực tốt không làm hư đạo.
 
 <div class="kinh"><div class="kinh-head">Không chướng ngại - MN7 12</div><div class="kinh-body">
 <p class="pali">Sa kho so, bhikkhave, bhikkhu evaṁsīlo evaṁdhammo evaṁpañño sālīnañcepi piṇḍapātaṁ bhuñjati vicitakāḷakaṁ anekasūpaṁ anekabyañjanaṁ, nevassa taṁ hoti antarāyāya. Seyyathāpi, bhikkhave, vatthaṁ saṅkiliṭṭhaṁ malaggahitaṁ acchodakaṁ āgamma parisuddhaṁ hoti pariyodātaṁ, ukkāmukhaṁ vā panāgamma jātarūpaṁ parisuddhaṁ hoti pariyodātaṁ; evameva kho, bhikkhave, bhikkhu evaṁsīlo evaṁdhammo evaṁpañño sālīnañcepi piṇḍapātaṁ bhuñjati vicitakāḷakaṁ anekasūpaṁ anekabyañjanaṁ, nevassa taṁ hoti antarāyāya.</p>
@@ -118,15 +123,17 @@ Một hệ quả bất ngờ: vị Tỷ-kheo đã có **giới như vậy, pháp
 
 ## Bốn phạm trú: từ, bi, hỷ, xả
 
-Tiếp đó, vị ấy an trú **bốn phạm trú** (*brahmavihāra*, bốn vô lượng tâm): biến mãn khắp mười phương với tâm **từ** (*mettā*), rồi **bi** (*karuṇā*), **hỷ** (*muditā*), và **xả** (*upekkhā*) — mỗi tâm đều "quảng đại, vô biên, không hận, không sân". Bản Pāḷi trích đủ nhịp đầu (tâm từ) và nhịp cuối (tâm xả); hai nhịp giữa (bi và hỷ) được ghi gọn *"…pe…"* (bản Việt: "… như trên …"), nghĩa là biến mãn y hệt như tâm từ, chỉ đổi tên tâm.
+Tiếp đó, vị ấy an trú **bốn phạm trú** (<span class="deva" lang="pi-Deva">ब्रह्मविहार</span> *brahmavihāra*, bốn vô lượng tâm): biến mãn khắp mười phương với tâm **từ** (<span class="deva" lang="pi-Deva">मेत्ता</span> *mettā*), rồi **bi** (<span class="deva" lang="pi-Deva">करुणा</span> *karuṇā*), **hỷ** (<span class="deva" lang="pi-Deva">मुदिता</span> *muditā*), và **xả** (<span class="deva" lang="pi-Deva">उपेक्खा</span> *upekkhā*) — mỗi tâm đều "quảng đại, vô biên, không hận, không sân". Bản Pāḷi trích đủ nhịp đầu (tâm từ) và nhịp cuối (tâm xả); hai nhịp giữa (bi và hỷ) được ghi gọn *"…pe…"* (bản Việt: "… như trên …"), nghĩa là biến mãn y hệt như tâm từ, chỉ đổi tên tâm.
 
 <div class="kinh"><div class="kinh-head">Tâm từ - MN7 13</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘सो मेत्तासहगतेन चेतसा एकं दिसं फरित्वा विहरति, तथा दुतियं, तथा ततियं, तथा चतुत्थं। इति उद्धमधो तिरियं सब्बधि सब्बत्तताय सब्बावन्तं लोकं मेत्तासहगतेन चेतसा विपुलेन महग्गतेन अप्पमाणेन अवेरेन अब्यापज्‍जेन फरित्वा विहरति;</p>
 <p class="pali">So mettāsahagatena cetasā ekaṁ disaṁ pharitvā viharati, tathā dutiyaṁ, tathā tatiyaṁ, tathā catutthaṁ. Iti uddhamadho tiriyaṁ sabbadhi sabbattatāya sabbāvantaṁ lokaṁ mettāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati;</p>
 <p class="viet">Vị ấy an trú, biến mãn một phương với tâm câu hữu với từ, cũng vậy phương thứ hai, cũng vậy phương thứ ba, cũng vậy phương thứ tư. Như vậy, cùng khắp thế giới, trên dưới bề ngang, hết thảy phương xứ, cùng khắp vô biên giới, vị ấy an trú biến mãn với tâm câu hữu với từ, quảng đại, vô biên, không hận, không sân.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn7/pli/ms" target="_blank" rel="noopener">mn7:13.1</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn7/vi/minh_chau" target="_blank" rel="noopener">mn7/vi/minh_chau</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tâm xả - MN7 16</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">उपेक्खासहगतेन चेतसा एकं दिसं फरित्वा विहरति, तथा दुतियं, तथा ततियं, तथा चतुत्थं। इति उद्धमधो तिरियं सब्बधि सब्बत्तताय सब्बावन्तं लोकं उपेक्खासहगतेन चेतसा विपुलेन महग्गतेन अप्पमाणेन अवेरेन अब्यापज्‍जेन फरित्वा विहरति।</p>
 <p class="pali">upekkhāsahagatena cetasā ekaṁ disaṁ pharitvā viharati, tathā dutiyaṁ, tathā tatiyaṁ, tathā catutthaṁ. Iti uddhamadho tiriyaṁ sabbadhi sabbattatāya sabbāvantaṁ lokaṁ upekkhāsahagatena cetasā vipulena mahaggatena appamāṇena averena abyāpajjena pharitvā viharati.</p>
 <p class="viet">biến mãn một phương với tâm câu hữu với xả, cũng vậy phương thứ hai, cũng vậy phương thứ ba, cũng vậy phương thứ tư. Như vậy, cùng khắp thế giới, trên dưới bề ngang, hết thảy phương xứ, cùng khắp vô biên giới, vị ấy an trú biến mãn với tâm câu hữu với xả, quảng đại vô biên, không hận, không sân.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn7/pli/ms" target="_blank" rel="noopener">mn7:16.1</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn7/vi/minh_chau" target="_blank" rel="noopener">mn7/vi/minh_chau</a>)</span>
@@ -137,6 +144,7 @@ Tiếp đó, vị ấy an trú **bốn phạm trú** (*brahmavihāra*, bốn vô
 Sau bốn phạm trú, vị ấy tuệ tri: **"Có cái này, có cái hạ liệt, có cái cao thượng, có sự giải thoát vượt qua các tưởng."** Nhờ biết như vậy, thấy như vậy, tâm giải thoát khỏi **dục lậu, hữu lậu, vô minh lậu**; trí khởi lên "sanh đã tận, phạm hạnh đã thành…". Và đây là câu **chốt của cả bài giảng**, cũng là chiếc bản lề nối sang đoạn sau: vị ấy được gọi là **"Tỷ-kheo đã được tắm rửa với sự tắm rửa nội tâm"** (*sināto antarena sinānena*).
 
 <div class="kinh"><div class="kinh-head">Tắm rửa nội tâm - MN7 17–18</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘सो ‘अत्थि इदं, अत्थि हीनं, अत्थि पणीतं, अत्थि इमस्स सञ्‍ञागतस्स उत्तरिं निस्सरण’न्ति पजानाति। तस्स एवं जानतो एवं पस्सतो कामासवापि चित्तं विमुच्‍चति, भवासवापि चित्तं विमुच्‍चति, अविज्‍जासवापि चित्तं विमुच्‍चति। विमुत्तस्मिं विमुत्तमिति ञाणं होति। ‘खीणा जाति, वुसितं ब्रह्मचरियं, कतं करणीयं, नापरं इत्थत्ताया’ति पजानाति। अयं वुच्‍चति, भिक्खवे – ‘भिक्खु सिनातो अन्तरेन सिनानेना’’’ति।</p>
 <p class="pali">So ‘atthi idaṁ, atthi hīnaṁ, atthi paṇītaṁ, atthi imassa saññāgatassa uttari nissaraṇan’ti pajānāti. Tassa evaṁ jānato evaṁ passato kāmāsavāpi cittaṁ vimuccati, bhavāsavāpi cittaṁ vimuccati, avijjāsavāpi cittaṁ vimuccati. Vimuttasmiṁ vimuttamiti ñāṇaṁ hoti. ‘Khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyā’ti pajānāti. Ayaṁ vuccati, bhikkhave: ‘bhikkhu sināto antarena sinānenā’”ti.</p>
 <p class="viet">Vị ấy biết: “Có cái này, có cái hạ liệt, có cái cao thượng, có sự giải thoát vượt qua các tưởng”.</p>
 <p class="viet">Do vị ấy biết như vậy, thấy như vậy, tâm được giải thoát khỏi dục lậu, tâm được giải thoát khỏi hữu lậu, tâm được giải thoát khỏi vô minh lậu. Ðối với tự thân đã giải thoát, trí khởi lên: “Ta đã giải thoát, sanh đã tận, phạm hạnh đã thành, những việc nên làm đã làm, không còn trở lui trạng thái này nữa”. Này các Tỷ-kheo, Tỷ-kheo ấy được gọi là Tỷ-kheo đã được tắm rửa với sự tắm rửa nội tâm.</p>
@@ -148,6 +156,7 @@ Sau bốn phạm trú, vị ấy tuệ tri: **"Có cái này, có cái hạ li�
 Đúng lúc ấy, Bà-la-môn [Sundarika Bhāradvāja](/tra-cuu/sundarika-bharadvaja/) đang ngồi không xa Thế Tôn — và chữ "tắm rửa nội tâm" vừa thốt ra đã chạm đúng chỗ ông tâm đắc. Ông hỏi Ngài có đi tắm [sông Bāhukā](/tra-cuu/song-bahuka/) không. Thế Tôn không đáp có hay không, mà hỏi ngược: "Sông Bāhukā là gì? Sông Bāhukā có làm được lợi ích gì?" Vị Bà-la-môn liền ca tụng: nhiều người tin con sông ấy **có khả năng giải thoát, đem lại công đức**, và đã gội sạch ác nghiệp ở đó.
 
 <div class="kinh"><div class="kinh-head">Hỏi về sông Bāhukā - MN7 19</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">तेन खो पन समयेन सुन्दरिकभारद्वाजो ब्राह्मणो भगवतो अविदूरे निसिन्‍नो होति। अथ खो सुन्दरिकभारद्वाजो ब्राह्मणो भगवन्तं एतदवोच – ‘‘गच्छति पन भवं गोतमो बाहुकं नदिं सिनायितु’’न्ति? ‘‘किं, ब्राह्मण, बाहुकाय नदिया? किं बाहुका नदी करिस्सती’’ति? ‘‘लोक्खसम्मता हि, भो गोतम, बाहुका नदी बहुजनस्स, पुञ्‍ञसम्मता हि, भो गोतम, बाहुका नदी बहुजनस्स, बाहुकाय पन नदिया बहुजनो पापकम्मं कतं पवाहेती’’ति।</p>
 <p class="pali">Tena kho pana samayena sundarikabhāradvājo brāhmaṇo bhagavato avidūre nisinno hoti. Atha kho sundarikabhāradvājo brāhmaṇo bhagavantaṁ etadavoca: “gacchati pana bhavaṁ gotamo bāhukaṁ nadiṁ sināyitun”ti? “Kiṁ, brāhmaṇa, bāhukāya nadiyā? Kiṁ bāhukā nadī karissatī”ti? “Lokkhasammatā hi, bho gotama, bāhukā nadī bahujanassa, puññasammatā hi, bho gotama, bāhukā nadī bahujanassa, bāhukāya pana nadiyā bahujano pāpakammaṁ kataṁ pavāhetī”ti.</p>
 <p class="viet">Lúc bấy giờ, Bà-la-môn Sundarika Bhāradvāja đang ngồi không xa Thế Tôn. Rồi Bà-la-môn Sundarika Bhāradvāja bạch Thế Tôn</p>
 <p class="viet">Tôn giả Gotama có đi đến sông Bahuka để tắm rửa không?</p>
@@ -161,6 +170,7 @@ Sau bốn phạm trú, vị ấy tuệ tri: **"Có cái này, có cái hạ li�
 Thế Tôn đáp bằng một loạt kệ. Ngài kể tên bảy con sông thiêng (Bāhukā, Adhikakkā, Gayā, Sundarikā, Sarassatī, Payāga, Bāhumatī) rồi khẳng định: **kẻ ngu dầu thường tắm, ác nghiệp không rửa sạch**. Nước không thể tẩy "nghiệp đen" của kẻ gây tội. Với người **sống thanh tịnh** thì ngày nào cũng là ngày tốt, ngày lành. Và lời dạy then chốt: hãy **"tắm ở đây"** — tức ngay trong giới hạnh — làm cho mọi loài chúng sanh được an ổn; nếu không nói dối, không hại chúng sanh, không lấy của không cho, có lòng tin và không bỏn xẻn, thì đi đến Gayā làm gì, Gayā chỉ là một giếng nước.
 
 <div class="kinh"><div class="kinh-head">Bài kệ - MN7 20</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">अथ खो भगवा सुन्दरिकभारद्वाजं ब्राह्मणं गाथाहि अज्झभासि – ‘‘बाहुकं अधिकक्‍कञ्‍च, गयं सुन्दरिकं मपि। सरस्सतिं पयागञ्‍च, अथो बाहुमतिं नदिं। निच्‍चम्पि बालो पक्खन्दो, कण्हकम्मो न सुज्झति॥ ‘‘किं सुन्दरिका करिस्सति, किं पयागा किं बाहुका नदी। वेरिं कतकिब्बिसं नरं, न हि नं सोधये पापकम्मिनं॥ ‘‘सुद्धस्स वे सदा फग्गु, सुद्धस्सुपोसथो सदा। सुद्धस्स सुचिकम्मस्स, सदा सम्पज्‍जते वतं। इधेव सिनाहि ब्राह्मण, सब्बभूतेसु करोहि खेमतं॥ ‘‘सचे मुसा न भणसि, सचे पाणं न हिंससि। सचे अदिन्‍नं नादियसि, सद्दहानो अमच्छरी। किं काहसि गयं गन्त्वा, उदपानोपि ते गया’’ति॥</p>
 <p class="pali">Atha kho bhagavā sundarikabhāradvājaṁ brāhmaṇaṁ gāthāhi ajjhabhāsi: “Bāhukaṁ adhikakkañca, gayaṁ sundarikaṁ mapi; Sarassatiṁ payāgañca, atho bāhumatiṁ nadiṁ; Niccampi bālo pakkhando, kaṇhakammo na sujjhati. Kiṁ sundarikā karissati, Kiṁ payāgā kiṁ bāhukā nadī; Veriṁ katakibbisaṁ naraṁ, Na hi naṁ sodhaye pāpakamminaṁ. Suddhassa ve sadā phaggu, Suddhassuposatho sadā; Suddhassa sucikammassa, Sadā sampajjate vataṁ; Idheva sināhi brāhmaṇa, Sabbabhūtesu karohi khemataṁ. Sace musā na bhaṇasi, sace pāṇaṁ na hiṁsasi; Sace adinnaṁ nādiyasi, saddahāno amaccharī; Kiṁ kāhasi gayaṁ gantvā, udapānopi te gayā”ti.</p>
 <p class="viet">Rồi Thế Tôn nói lên những bài kệ sau đây cho Bà-la-môn Sundarika Bhāradvāja :</p>
 <p class="viet">Trong sông Bàhukà<br>Tại Adhikakkà,<br>Tại cả sông Gayà<br>Và Sundarikà,<br>Tại Sarassatì<br>Và tại Payàna,<br>Tại Bàhumatì,<br>Kẻ ngu dầu thường tắm,<br>Ác nghiệp không rửa sạch.</p>
@@ -177,6 +187,7 @@ Thế Tôn đáp bằng một loạt kệ. Ngài kể tên bảy con sông thiê
 Nghe bài kệ, Bà-la-môn Sundarika Bhāradvāja thốt lên lời tán thán quen thuộc — như dựng đứng vật bị lật úp, như phơi bày vật bị che kín, như chỉ đường cho kẻ lạc, như đem đèn vào bóng tối — rồi xin **quy y Phật, Pháp, Tăng** và cầu được xuất gia, thọ đại giới.
 
 <div class="kinh"><div class="kinh-head">Quy y - MN7 21</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">एवं वुत्ते, सुन्दरिकभारद्वाजो ब्राह्मणो भगवन्तं एतदवोच – ‘‘अभिक्‍कन्तं, भो गोतम, अभिक्‍कन्तं, भो गोतम! सेय्यथापि, भो गोतम, निक्‍कुज्‍जितं वा उक्‍कुज्‍जेय्य, पटिच्छन्‍नं वा विवरेय्य, मूळ्हस्स वा मग्गं आचिक्खेय्य, अन्धकारे वा तेलपज्‍जोतं धारेय्य – चक्खुमन्तो रूपानि दक्खन्तीति; एवमेवं भोता गोतमेन अनेकपरियायेन धम्मो पकासितो। एसाहं भवन्तं गोतमं सरणं गच्छामि धम्मञ्‍च भिक्खुसङ्घञ्‍च। लभेय्याहं भोतो गोतमस्स सन्तिके पब्बज्‍जं, लभेय्यं उपसम्पद’’न्ति।</p>
 <p class="pali">Evaṁ vutte, sundarikabhāradvājo brāhmaṇo bhagavantaṁ etadavoca: “abhikkantaṁ, bho gotama, abhikkantaṁ, bho gotama. Seyyathāpi, bho gotama, nikkujjitaṁ vā ukkujjeyya, paṭicchannaṁ vā vivareyya, mūḷhassa vā maggaṁ ācikkheyya, andhakāre vā telapajjotaṁ dhāreyya—cakkhumanto rūpāni dakkhantīti; evamevaṁ bhotā gotamena anekapariyāyena dhammo pakāsito. Esāhaṁ bhavantaṁ gotamaṁ saraṇaṁ gacchāmi dhammañca bhikkhusaṅghañca. Labheyyāhaṁ bhoto gotamassa santike pabbajjaṁ, labheyyaṁ upasampadan”ti.</p>
 <p class="viet">Khi được nghe nói vậy, Bà-la-môn Sundarika Bhāradvāja bạch Thế Tôn</p>
 <p class="viet">Thật vi diệu thay, Tôn giả Gotama ! Thật vi diệu thay, Tôn giả Gotama ! Tôn giả Gotama , như người dựng đứng lại những gì bị quăng ngã xuống, phơi bày ra những gì bị che kín, chỉ đường cho kẻ bị lạc hướng, đem đèn sáng vào trong bóng tối, để những ai có mắt có thể thấy sắc. Cũng vậy Chánh pháp đã được Tôn giả Gotama dùng nhiều phương tiện trình bày. Nay con quy y Tôn giả Gotama , quy y Pháp và quy y Tăng. Mong con được xuất gia với Tôn giả Gotama ! Mong con được thọ đại giới!</p>
@@ -197,7 +208,7 @@ Vị Bà-la-môn được xuất gia và thọ đại giới. Sống độc cư,
 
 **1. Tấm vải là một ví dụ về sự khả nhiễm — và khả tịnh — của tâm.** Theo [Chú giải](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (Papañcasūdanī, tr. 199), sở dĩ Đức Phật lấy tấm vải *bị lấm lem* làm ví dụ (chứ không phải sợi lông dê vốn đen tự nhiên) là để cho thấy **nỗ lực gột rửa có kết quả lớn**: vải dơ giặt sạch lại trắng, vì bản chất nó vốn trắng; cũng vậy, tâm vốn sáng (*pabhassara*) nhưng bị "các phiền não từ ngoài vào" làm vẩn đục, nên công phu thanh lọc không hề vô ích.
 
-**2. Mười sáu cấu uế đi theo một trật tự có dụng ý.** Chú giải (tr. 202) lý giải vì sao tham (*abhijjhā-visamalobha*) được kể trước: "vì tham sanh khởi trước các pháp khác". Chú giải còn phân mười sáu cấu uế theo tầng đạo đoạn trừ — sáu thứ (makkha, palāsa, issā, macchariya, māyā, sāṭheyya) đoạn bằng Tu-đà-hoàn đạo; bốn thứ (byāpāda, kodha, upanāha, pamāda) bằng A-na-hàm đạo; sáu thứ (abhijjhā, thambha, sārambha, māna, atimāna, mada) bằng A-la-hán đạo — **chưa đối chiếu** chi tiết trong bài này, chỉ dẫn lại để thấy kinh không dừng ở việc liệt kê.
+**2. Mười sáu cấu uế đi theo một trật tự có dụng ý.** Chú giải (tr. 202) lý giải vì sao tham (<span class="deva" lang="pi-Deva">अभिज्झा-विसमलोभ</span> *abhijjhā-visamalobha*) được kể trước: "vì tham sanh khởi trước các pháp khác". Chú giải còn phân mười sáu cấu uế theo tầng đạo đoạn trừ — sáu thứ (makkha, palāsa, issā, macchariya, māyā, sāṭheyya) đoạn bằng Tu-đà-hoàn đạo; bốn thứ (byāpāda, kodha, upanāha, pamāda) bằng A-na-hàm đạo; sáu thứ (abhijjhā, thambha, sārambha, māna, atimāna, mada) bằng A-la-hán đạo — **chưa đối chiếu** chi tiết trong bài này, chỉ dẫn lại để thấy kinh không dừng ở việc liệt kê.
 
 **3. "Tắm rửa nội tâm" là trục của toàn kinh.** Mạch kinh đi từ ví dụ tấm vải (tâm sạch/dơ) đến câu "Tỷ-kheo đã được tắm rửa với sự tắm rửa nội tâm" rồi mới gặp Bà-la-môn Sundarika — người tin rằng tắm nước sông thiêng rửa được tội. Chính cái tên ông ("Sundarika" = tên dòng sông ông tin là tẩy được ác pháp, theo Chú giải tr. 207) làm cho cuộc gặp thành một đối thoại cố ý: nghi lễ tắm sông **không** đụng đến nghiệp; cái tẩy sạch được tâm là giới hạnh và tâm từ ("hãy khiến mọi loài chúng sanh được an ổn").
 

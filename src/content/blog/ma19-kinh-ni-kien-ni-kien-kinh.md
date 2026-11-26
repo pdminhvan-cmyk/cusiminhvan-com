@@ -18,10 +18,11 @@ draft: false
 
 ## Bối cảnh
 
-Kinh Ni-kiền (<span class="han">尼乾經</span>, *Ni-kiền kinh*) là bài thứ 19 của Trung A-hàm, do ngài Tăng-già-đề-bà (Saṅghadeva) Hán dịch đời Đông Tấn (397–398), bản Việt của HT. Tuệ Sỹ. Bài mở ra bằng câu quen thuộc "Tôi nghe như vầy". Như nhiều kinh giảng thẳng cho hàng xuất gia, ở đây không có người ngoài đến hỏi: Thế Tôn trú giữa [những người họ Thích](/tra-cuu/sakka/) tại một thị trấn tên **Thiên ấp**, và chính Ngài gọi chư Tỳ-kheo rồi nêu vấn đề. Toàn bài là lời Ngài **thuật lại** cuộc đối đáp trước đó với các du sĩ **Ni-kiền** — tức phái lõa thể *Nigaṇṭha* mà bản Pāḷi gọi là Ni-kiền-tử — rồi đặt bên nhau hai nẻo: khổ hạnh vô ích và tinh cần có kết quả.
+Kinh Ni-kiền (<span class="han">尼乾經</span> <span class="hanviet-inline">(ni can kinh)</span>, *Ni-kiền kinh*) là bài thứ 19 của Trung A-hàm, do ngài Tăng-già-đề-bà (Saṅghadeva) Hán dịch đời Đông Tấn (397–398), bản Việt của HT. Tuệ Sỹ. Bài mở ra bằng câu quen thuộc "Tôi nghe như vầy". Như nhiều kinh giảng thẳng cho hàng xuất gia, ở đây không có người ngoài đến hỏi: Thế Tôn trú giữa [những người họ Thích](/tra-cuu/sakka/) tại một thị trấn tên **Thiên ấp**, và chính Ngài gọi chư Tỳ-kheo rồi nêu vấn đề. Toàn bài là lời Ngài **thuật lại** cuộc đối đáp trước đó với các du sĩ **Ni-kiền** — tức phái lõa thể *Nigaṇṭha* mà bản Pāḷi gọi là Ni-kiền-tử — rồi đặt bên nhau hai nẻo: khổ hạnh vô ích và tinh cần có kết quả.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 19 ¶1–2</div><div class="kinh-body">
 <p class="han">一時，佛遊釋羇瘦，在天邑中。爾時，世尊告諸比丘：</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thời, Phật du thích ky sấu, tại thiên ấp trung. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo:</p>
 <p class="viet">Một thời Phật sống giữa những người họ Thích, trong Thiên ấp.<br>Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo rằng:</p>
 <span class="kinh-cite">MA 19 - T26 0442c01–c02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
@@ -32,6 +33,7 @@ Chủ trương mà Thế Tôn nêu ra là một **lý thuyết về nghiệp**: 
 
 <div class="kinh"><div class="kinh-head">Học thuyết Ni-kiền - MA 19 ¶3</div><div class="kinh-body">
 <p class="han">諸尼乾等如是見、如是說，謂人所受皆因本作，若其故業因苦行滅，不造新者，則諸業盡，諸業盡已，則得苦盡，得苦盡已，則得苦邊。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư ni can đẳng như thị kiến, như thị thuyết, vị nhân sở thọ giai nhân bản tác, nhược kỳ cố nghiệp nhân khổ hạnh diệt, bất tạo tân giả, tắc chư nghiệp tận, chư nghiệp tận dĩ, tắc đắc khổ tận, đắc khổ tận dĩ, tắc đắc khổ biên.</p>
 <p class="viet">“Các Ni-kiền thấy như vậy, nói như vậy: ‘Những gì mà con người cảm thọ đều do nhân đã tạo tác từ trước. Nếu những nghiệp cũ của chúng do nhân khổ hành mà diệt và không tạo tác cái mới nữa, thì các nghiệp ấy dứt sạch. Các nghiệp đã dứt sạch thì các khổ được dứt sạch. Các khổ đã được dứt sạch thì đã đạt đến khổ biên ’.</p>
 <span class="kinh-cite">MA 19 - T26 0442c02–c05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
@@ -42,6 +44,7 @@ Thế Tôn thuật: Ngài đến các Ni-kiền, hỏi lại cho chắc rằng h
 
 <div class="kinh"><div class="kinh-head">Hỏi về tịnh trí - MA 19 ¶6</div><div class="kinh-body">
 <p class="han">我復問彼尼乾：『汝等自有淨智，我為本有，我為本無，我為本作惡，為不作惡，我為爾所苦盡，為爾所苦不盡，若盡已，便得盡，即於現世斷諸不善，得眾善法，修習作證耶？』彼答我言：『不也。瞿曇！』</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã phục vấn bỉ ni can: ‘Nhữ đẳng tự hữu tịnh trí, ngã vị bản hữu, ngã vị bản vô, ngã vị bản tác ác, vi bất tác ác, ngã vị nhĩ sở khổ tận, vi nhĩ sở khổ bất tận, nhược tận dĩ, tiện đắc tận, tức ư hiện thế đoạn chư bất thiện, đắc chúng thiện pháp, tu tập tác chứng da?’ Bỉ đáp ngã ngôn: ‘Bất dã. Cù-đàm!’</p>
 <p class="viet">“—Các vị tự có tịnh trí hay không, để biết rằng, trước kia ta có hay không có? Trước kia ta tạo ác hay không tạo ác? Ta chừng ấy khổ đã diệt tận, hay chừng ấy khổ chưa diệt tận; và nếu chừng ấy đã diệt tận thì sẽ diệt tận tất cả? Chính ngay trong đời hiện tại mà đoạn các pháp bất thiện và tạo tác các thiện pháp, tu tập và tác chứng chăng?’</p>
 <p class="viet">“—Không phải vậy, Cù-đàm!</p>
 <span class="kinh-cite">MA 19 - T26 0442c09–c14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
@@ -53,6 +56,7 @@ Thế Tôn thuật: Ngài đến các Ni-kiền, hỏi lại cho chắc rằng h
 
 <div class="kinh"><div class="kinh-head">Ví dụ mũi tên tẩm độc - MA 19 ¶9</div><div class="kinh-body">
 <p class="han">尼乾！猶如有人身被毒箭，因被毒箭則生極苦，彼為親屬憐念愍傷，欲饒益安隱故，即呼拔箭金醫。箭金醫來，便以利刀而為開瘡，因開瘡時，復生極苦，既開瘡已，而求箭金，求箭金時，復生極苦，求得金已，即便拔出，因拔出時，復生極苦，拔金出已，薄瘡纏裹，因裹瘡時，復生極苦，彼於拔箭金後，得力無患，不壞諸根，平復如故。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ni can! Do như hữu nhân thân bị độc tiễn, nhân bị độc tiễn tắc sinh cực khổ, bỉ vi thân thuộc liên niệm mẫn thương, dục nhiêu ích an ổn cố, tức hô bạt tiễn kim y. Tiễn kim y lai, tiện dĩ lợi đao nhi vi khai sang, nhân khai sang thời, phục sinh cực khổ, ký khai sang dĩ, nhi cầu tiễn kim, cầu tiễn kim thời, phục sinh cực khổ, cầu đắc kim dĩ, tức tiện bạt xuất, nhân bạt xuất thời, phục sinh cực khổ, bạt kim xuất dĩ, bạc sang triền khỏa, nhân khỏa sang thời, phục sinh cực khổ, bỉ ư bạt tiễn kim hậu, đắc lực vô hoạn, bất hoại chư căn, bình phục như cố.</p>
 <p class="viet">“Này Ni-kiền, cũng như có người mà thân thể bị trúng tên độc. Vì trúng tên độc nên rất đau đớn. Người ấy được quyến thuộc yêu mến xót thương, muốn đem lại sự thiện ích, an ổn, nên lập tức mời vị y sư nhổ tên đến. Vị y sư liền lấy dao bén để giải phẫu vết thương; do sự phẫu thuật vết thương nên lại rất đau đớn. Sau khi giải phẫu vết thương, liền tìm mũi tên; khi tìm mũi tên, lại càng rất đau đớn. Tìm được mũi tên, liền lập tức nhổ ra; lúc nhổ ra y lại càng đau đớn thêm. Nhổ mũi tên ra rồi, đậy vết thương lại và băng bó. Khi băng bó vết thương, lại càng đau đớn hơn. Sau khi nhổ được mũi tên ra, người ấy khỏe mạnh, không bệnh hoạn, các căn không hư hoại, bình phục như cũ.</p>
 <span class="kinh-cite">MA 19 - T26 0442c28–0443a07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
@@ -65,6 +69,7 @@ Thế Tôn chuyển sang kinh nghiệm thực của chính họ. Ngài hỏi the
 
 <div class="kinh"><div class="kinh-head">Ba mức khổ hành - MA 19 ¶16</div><div class="kinh-body">
 <p class="han">是為諸尼乾有上斷、上苦行，爾時諸尼乾則生上苦；有中斷、中苦行，爾時諸尼乾則生中苦；有下斷、下苦行，爾時諸尼乾則生下苦。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị vi chư ni can hữu thượng đoạn, thượng khổ hạnh, nhĩ thời chư ni can tắc sinh thượng khổ; hữu trung đoạn, trung khổ hạnh, nhĩ thời chư ni can tắc sinh trung khổ; hữu hạ đoạn, hạ khổ hạnh, nhĩ thời chư ni can tắc sinh hạ khổ.</p>
 <p class="viet">“—Như vậy là, nếu các vị Ni-kiền có sự tinh cần bậc thượng, có sự khổ hành bậc thượng; bấy giờ các Ni-kiền có phát sanh sự khổ bậc thượng. Nếu có sự tinh cần bậc trung, có sự khổ hành bậc trung; bấy giờ các Ni-kiền có phát sanh sự khổ bậc trung. Nếu có sự tinh cần bậc hạ, có sự khổ hành bậc hạï; bấy giờ các Ni-kiền có phát sanh sự khổ bậc hạ.</p>
 <span class="kinh-cite">MA 19 - T26 0443a29–0443b03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
@@ -81,6 +86,7 @@ Thế Tôn đưa một chuỗi câu hỏi theo **cùng một khuôn**: một ngh
 
 <div class="kinh"><div class="kinh-head">Khuôn: nghiệp lạc báo - MA 19 ¶19</div><div class="kinh-body">
 <p class="han">若有樂報業，彼業寧可因斷、因苦行，轉作苦報耶？』彼答我言：『不也。瞿曇！』</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu lạc báo nghiệp, bỉ nghiệp ninh khả nhân đoạn, nhân khổ hạnh, chuyển tác khổ báo da?’ Bỉ đáp ngã ngôn: ‘Bất dã. Cù-đàm!’</p>
 <p class="viet">“—Các vị Ni-kiền, nếu có nghiệp mang lại lạc báo thì nghiệp ấy có thể nào nhân sự tinh cần và nhân sự khổ hành mà chuyển thành khổ báo chăng? Họ trả lời Ta rằng:<br>“—Không thể, thưa Cù-đàm!</p>
 <span class="kinh-cite">MA 19 - T26 0443b13–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
@@ -95,6 +101,7 @@ Kết luận của chuỗi hỏi: vì khổ hành chẳng đổi được cách 
 
 <div class="kinh"><div class="kinh-head">Kết: nỗ lực là hư vọng - MA 19 ¶24</div><div class="kinh-body">
 <p class="han">是為樂報業，彼業不可因斷、因苦行，轉作苦報。諸尼乾！苦報業，彼業不可因斷、因苦行，轉作樂報。諸尼乾！現法報業，彼業不可因斷、因苦行，轉作後生報。諸尼乾！後生報業，彼業不可因斷、因苦行，轉作現法報。諸尼乾！不熟業，彼業不可因斷、因苦行，轉作熟報。諸尼乾！熟報業，彼業不可因斷、因苦行，轉作異者。以是故，諸尼乾！虛妄方便，空斷無獲。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị vi lạc báo nghiệp, bỉ nghiệp bất khả nhân đoạn, nhân khổ hạnh, chuyển tác khổ báo. Chư ni can! Khổ báo nghiệp, bỉ nghiệp bất khả nhân đoạn, nhân khổ hạnh, chuyển tác lạc báo. Chư ni can! Hiện pháp báo nghiệp, bỉ nghiệp bất khả nhân đoạn, nhân khổ hạnh, chuyển tác hậu sinh báo. Chư ni can! Hậu sinh báo nghiệp, bỉ nghiệp bất khả nhân đoạn, nhân khổ hạnh, chuyển tác hiện pháp báo. Chư ni can! Bất thục nghiệp, bỉ nghiệp bất khả nhân đoạn, nhân khổ hạnh, chuyển tác thục báo. Chư ni can! Thục báo nghiệp, bỉ nghiệp bất khả nhân đoạn, nhân khổ hạnh, chuyển tác dị giả. Dĩ thị cố, chư ni can! Hư vọng phương tiện, không đoạn vô hoạch.</p>
 <p class="viet">“—Các vị Ni-kiền, đó là lạc nghiệp báo, nghiệp ấy không thể nhân sự tinh cần và nhân sự khổ hành, mà chuyển thành khổ báo được. Này các Ni-kiền, khổ báo nghiệp; nghiệp ấy không thể nhân sự tinh cần hay nhân sự khổ hành mà chuyển thành lạc báo được. Này các Ni-kiền, hiện pháp báo nghiệp; nghiệp ấy không thể nhân sự tinh tấn và nhân sự khổ hành mà chuyển thành hậu sanh báo được. Này các Ni-kiền, hậu sanh nghiệp báo; nghiệp ấy không thể nhân sự tinh cần và nhân sự khổ hành mà chuyển thành hiện pháp báo được. Này các Ni-kiền, nghiệp không chín, nghiệp ấy không thể nhân sự tinh cần và nhân sự khổ hành mà chuyển thành quả báo chín. Này các Ni-kiền, nghiệp báo chín; nghiệp ấy không thể nhân sự tinh cần và nhân sự khổ hành mà chuyển đổi thành khác đi được. Vì vậy, này các Ni-kiền, sự nỗ lực của quý vị là hư vọng, sự tinh cần ấy là trống rỗng, chẳng đạt được gì cả.</p>
 <span class="kinh-cite">MA 19 - T26 0443b25–0443c04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
@@ -105,12 +112,14 @@ Bị dồn, các Ni-kiền viện đến uy tín của thầy: họ có tôn sư
 
 <div class="kinh"><div class="kinh-head">Viện dẫn Thân Tử Ni-kiền - MA 19 ¶25</div><div class="kinh-body">
 <p class="han">我有尊師，名親子尼乾，作如是說：「諸尼乾！汝等若本作惡業，彼業皆可因此苦行而得滅盡，若今護身、口、意，因此不復更作惡業也。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã hữu tôn sư, danh Thân Tử ni can, tác như thị thuyết: “Chư ni can! Nhữ đẳng nhược bản tác ác nghiệp, bỉ nghiệp giai khả nhân thử khổ hạnh nhi đắc diệt tận, nhược kim hộ thân, khẩu, ý, nhân thử bất phục cánh tác ác nghiệp dã.”</p>
 <p class="viet">“Thưa Cù-đàm, chúng tôi có tôn sư tên là Thân Tử Ni-kiền có nói thế này: ‘Các Ni-kiền, nếu các ngươi trước kia đã tạo tác ác nghiệp; những nghiệp ấy đều có thể nhân sự khổ hành này mà bị diệt tận. Nếu nay hộ trì thân, khẩu, ý; nhân đó không còn tạo ác nghiệp nữa’.</p>
 <span class="kinh-cite">MA 19 - T26 0443c05–c08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Năm pháp hai quả báo - MA 19 ¶28</div><div class="kinh-body">
 <p class="han">有五種法現世二報，信、樂、聞、念、見善觀</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu ngũ chủng pháp hiện thế nhị báo, tín, lạc, văn, niệm, kiến thiện quán</p>
 <p class="viet">“—Có năm pháp đem lại hai quả báo trong hiện tại này. Đó là tín, lạc, văn, niệm, kiến thiện quán.</p>
 <span class="kinh-cite">MA 19 - T26 0443c11–c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
@@ -121,6 +130,7 @@ Thế Tôn tổng kết bằng **năm điều đáng khiển trách, đáng ghê
 
 <div class="kinh"><div class="kinh-head">Điều đáng ghê tởm thứ nhất - MA 19 ¶31</div><div class="kinh-body">
 <p class="han">今此眾生所受苦樂皆因本作，若爾者，諸尼乾等本作惡業。所以者何？因彼故，諸尼乾於今受極重苦，是謂尼乾第一可憎惡。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Kim thử chúng sinh sở thọ khổ lạc giai nhân bản tác, nhược nhĩ giả, chư ni can đẳng bản tác ác nghiệp. Sở dĩ giả hà? Nhân bỉ cố, chư ni can ư kim thọ cực trọng khổ, thị vị ni can đệ nhất khả tăng ố.</p>
 <p class="viet">“Nay những điều khổ, lạc mà chúng sanh này cảm thọ đều do sự tạo tác trước kia Nếu đúng như vậy thì các Ni-kiền trước kia tạo các ác nghiệp. Bởi thế nên nay các Ni-kiền phải thọ khổ cực trọng đại. Đó là điều đáng ghê tởm thứ nhất của các Ni-kiền.</p>
 <span class="kinh-cite">MA 19 - T26 0443c19–c22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
@@ -141,6 +151,7 @@ Thế Tôn tổng kết bằng **năm điều đáng khiển trách, đáng ghê
 
 <div class="kinh"><div class="kinh-head">Pháp không ai hàng phục - MA 19 ¶37</div><div class="kinh-body">
 <p class="han">我所自知、自覺法為汝說者，若沙門、梵志，若天、魔、梵及餘世間皆無能伏，皆無能穢，皆無能制。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã sở tự tri, tự giác pháp vị nhữ thuyết giả, nhược Sa-môn, Phạm chí, nhược thiên, ma, phạm cập dư thế gian giai vô năng phục, giai vô năng uế, giai vô năng chế.</p>
 <p class="viet">“Pháp mà ta tự tri, tự giác và nói cho các vị, dù là Sa-môn, Bà-la-môn, hoặc Thiên, Ma, Phạm và những kẻ khác trên thế gian đều không thể hàng phục được, đều không thể chế ngự được.</p>
 <span class="kinh-cite">MA 19 - T26 0444a08–a10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
@@ -151,6 +162,7 @@ Thế nào là tinh cần có kết quả? Vị Tỳ-kheo **xả bỏ thân nghi
 
 <div class="kinh"><div class="kinh-head">Xả bất thiện, tu thiện - MA 19 ¶39</div><div class="kinh-body">
 <p class="han">若有比丘捨身不善業，修身善業，捨口、意不善業，修口、意善業，彼於未來苦，便自知我無未來苦，如法得樂而不棄捨。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu Tỳ-kheo xả thân bất thiện nghiệp, tu thân thiện nghiệp, xả khẩu, ý bất thiện nghiệp, tu khẩu, ý thiện nghiệp, bỉ ư vị lai khổ, tiện tự tri ngã vô vị lai khổ, như pháp đắc lạc nhi bất khí xả.</p>
 <p class="viet">“Nếu có Tỳ-kheo xả bỏ thân nghiệp bất thiện để tu thiện nghiệp nơi thân; xả bỏ khẩu, ý nghiệp bất thiện, tu thiện nghiệp nơi khẩu, ý. Vị đó đối với sự khổ đời vị lai mà tự biết rằng ta sẽ không có khổ đời vị lai, được sự an lạc như pháp mà không xả bỏ.</p>
 <span class="kinh-cite">MA 19 - T26 0444a12–a15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
@@ -159,6 +171,7 @@ Ngài minh họa bằng ảnh dụ **người thợ làm tên**: thợ dùng k�
 
 <div class="kinh"><div class="kinh-head">Ví dụ thợ làm tên - MA 19 ¶41</div><div class="kinh-body">
 <p class="han">猶如箭工用檢撓箭，其箭已直，不復用檢。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như tiễn công dụng kiểm nạo tiễn, kỳ tiễn dĩ trực, bất phục dụng kiểm.</p>
 <p class="viet">“Này Tỳ-kheo, cũng như người thợ làm tên, dùng kềm để uốn tên. Khi cây tên đã thẳng thì không còn dùng kềm nữa.</p>
 <span class="kinh-cite">MA 19 - T26 0444a24–a25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
@@ -169,12 +182,14 @@ Một ảnh dụ nữa cho thấy khổ chấm dứt là nhờ **đoạn tham**,
 
 <div class="kinh"><div class="kinh-head">Còn tham luyến thì khổ - MA 19 ¶42</div><div class="kinh-body">
 <p class="han">猶如有人愛念、染著、敬待彼女，然彼女人更與他語，共相問訊，往來止宿，其人因是身心生苦惱，極憂慼耶？</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như hữu nhân ái niệm, nhiễm trước, kính đãi bỉ nữ, nhiên bỉ nữ nhân cánh dữ tha ngữ, cộng tương vấn tấn, vãng lai chỉ túc, kỳ nhân nhân thị thân tâm sinh khổ não, cực ưu thích da?</p>
 <p class="viet">“Này Tỳ-kheo, cũng như có người thương nhớ, say đắm, trông chờ săn đón một người nữ kia, nhưng người nữ ấy lại nói chuyện với một người khác, thăm hỏi lẫn nhau, qua lại chung chạ. Người ấy do đó mà thân tâm phát sinh khổ não, buồn rầu không?”</p>
 <span class="kinh-cite">MA 19 - T26 0444b03–b05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Hết tham thì hết khổ - MA 19 ¶45</div><div class="kinh-body">
 <p class="han">其人於女無復愛念、染著之情，若彼女人故與他語，共相問訊，往來止宿，若使其人因此身心復生苦惱極憂慼者，是處不然。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Kỳ nhân ư nữ vô phục ái niệm, nhiễm trước chi tình, nhược bỉ nữ nhân cố dữ tha ngữ, cộng tương vấn tấn, vãng lai chỉ túc, nhược sử kỳ nhân nhân thử thân tâm phục sinh khổ não cực ưu thích giả, thị xứ bất nhiên.</p>
 <p class="viet">“Vì sao thế? Vì người ấy đối với nữ nhân kia không còn tình thương nhớ say đắm nữa. Giả sử nữ nhân kia vẫn còn nói chuyện với người khác, thăm hỏi lẫn nhau, qua lại chung chạ; nếu cho rằng người kia vì thế mà thân tâm lại còn sanh khởi khổ não, rất buồn rầu, điều ấy không đúng.</p>
 <span class="kinh-cite">MA 19 - T26 0444b16–b19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
@@ -185,6 +200,7 @@ Vị Tỳ-kheo lại nghĩ: những nhân có thể đoạn khổ thì ta đã �
 
 <div class="kinh"><div class="kinh-head">Đoạn dục và trừ năm triền cái - MA 19 ¶47</div><div class="kinh-body">
 <p class="han">彼復作是念：『若有所因，斷其苦者，我便已斷，然我於欲猶故未斷，我今寧可求斷於欲。』便求斷欲。彼為斷欲故，獨住遠離，在無事處，或至樹下空安靜處，山巖石室、露地穰積，或至林中，或在塚間，彼已在無事處，或至樹下空安靜處，敷尼師檀，結加趺坐，正身正願，反念不向，斷除貪伺，心無有諍，見他財物諸生活具不起貪伺，欲令我得，彼於貪伺淨除其心。如是，瞋恚、睡眠、掉悔，斷疑、度惑，於諸善法無有猶豫，彼於疑惑淨除其心。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ phục tác thị niệm: ‘Nhược hữu sở nhân, đoạn kỳ khổ giả, ngã tiện dĩ đoạn, nhiên ngã ư dục do cố vị đoạn, ngã kim ninh khả cầu đoạn ư dục.’ Tiện cầu đoạn dục. Bỉ vi đoạn dục cố, độc trụ viễn ly, tại vô sự xứ, hoặc chí thụ hạ không an tĩnh xứ, sơn nham thạch thất, lộ địa nhương tích, hoặc chí lâm trung, hoặc tại trủng gian, bỉ dĩ tại vô sự xứ, hoặc chí thụ hạ không an tĩnh xứ, phu ni-sư-đàn, kết già phu tọa, chính thân chính nguyện, phản niệm bất hướng, đoạn trừ tham tứ, tâm vô hữu tránh, kiến tha tài vật chư sinh hoạt cụ bất khởi tham tứ, dục lệnh ngã đắc, bỉ ư tham tứ tịnh trừ kỳ tâm. Như thị, sân khuể, thụy miên, trạo hối, đoạn nghi, độ hoặc, ư chư thiện pháp vô hữu do dự, bỉ ư nghi hoặc tịnh trừ kỳ tâm.</p>
 <p class="viet">“Vị ấy lại nghĩ như thế này: ‘Nếu có những nguyên nhân để đoạn trừ các khổ não kia, ta liền đã đoạn trừ rồi, nhưng đối với dục ta vẫn còn như cũ chớ chưa đoạn được. Nay ta hãy tìm cách đoạn được dục. Vị ấy vì để đoạn dục, bèn sống cô độc, ẩn dật nơi rừng vắng, hoặc đến dưới bóng cây, nơi vắng vẻ, sườn núi, động đá, đất trống, lùm cây, hoặc đi vào rừng sâu, hoặc ở giữa bãi tha ma. Khi vị ấy đã sống nơi rừng vắng rồi, hoặc là đến dưới bóng cây, nơi vắng vẻ yên lặng, trải ni-sư-đàn, ngồi kiết già, dựng thân ngay thẳng, phản tỉnh không hướng ý niệm ra ngoài đoạn trừ tham lam, tâm không còn não hại; thấy của cải và tư cụ sinh sống của người khác, không còn móng khởi tham lam, muốn sao cho được về mình. Vị ấy đối với tham lam đã tịnh trừ tâm ý. Cũng vậy, đối với sân nhuế, tùy miên, trạo hối, đoạn trừ nghi, vượt qua hoặc, không còn do dự đối với các thiện pháp, vị ấy đối với nghi đã tịnh trừ tâm ý.</p>
 <span class="kinh-cite">MA 19 - T26 0444b24–0444c05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
@@ -193,6 +209,7 @@ Vị Tỳ-kheo lại nghĩ: những nhân có thể đoạn khổ thì ta đã �
 
 <div class="kinh"><div class="kinh-head">Cho đến Tứ thiền - MA 19 ¶48</div><div class="kinh-body">
 <p class="han">彼已斷此五蓋、心穢、慧羸，離欲、離惡不善之法，至得第四禪成就遊。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ dĩ đoạn thử ngũ cái, tâm uế, tuệ luy, ly dục, ly ác bất thiện chi pháp, chí đắc đệ tứ thiền thành tựu du.</p>
 <p class="viet">“Vị ấy đã đoạn trừ năm triền cái vốn làm tâm cấu uế, tuệ yếu kém, rồi ly dục, ly ác bất thiện pháp, cho đến chứng Tứ thiền, thành tựu và an trụ.</p>
 <span class="kinh-cite">MA 19 - T26 0444c05–c07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
@@ -203,6 +220,7 @@ Từ tâm định tĩnh, thanh tịnh, bất động ấy, vị ấy hướng th
 
 <div class="kinh"><div class="kinh-head">Lậu tận trí và giải thoát - MA 19 ¶49</div><div class="kinh-body">
 <p class="han">彼得如是定，心清淨，無穢無煩，柔軟善住，得不動心，趣向漏盡智通作證，彼便知此苦如真，知此苦習、知此苦滅、知此苦滅道如真，亦知此漏如真，知此漏習、知此漏滅、知此漏滅道如真，彼如是知、如是見已，則欲漏心解脫，有漏、無明漏心解脫，解脫已，便知解脫，生已盡，梵行已立，所作已辦，不更受有，知如真。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ đắc như thị định, tâm thanh tịnh, vô uế vô phiền, nhu nhuyễn thiện trụ, đắc bất động tâm, thú hướng lậu tận trí thông tác chứng, bỉ tiện tri thử khổ như chân, tri thử khổ tập, tri thử khổ diệt, tri thử khổ diệt đạo như chân, diệc tri thử lậu như chân, tri thử lậu tập, tri thử lậu diệt, tri thử lậu diệt đạo như chân, bỉ như thị tri, như thị kiến dĩ, tắc dục lậu tâm giải thoát, hữu lậu, vô minh lậu tâm giải thoát, giải thoát dĩ, tiện tri giải thoát, sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh thọ hữu, tri như chân.</p>
 <p class="viet">“Vị ấy đạt được tịnh tâm thanh tịnh, không cấu uế và không phiền nhọc như vậy, nhu nhuyến và khéo léo an trụ, chứng đắc tâm bất động, hướng thẳng đến lậu tận trí thông. Vị ấy biết như thật rằng: ‘Đây là Khổ’, ‘đây là Khổ tập’, ‘đây là Khổ diệt’, và biết như thật ‘đây là Khổ diệt đạo’. Cũng biết như thật rằng: Đây là lậu, đây là lậu tập, đây là lậu diệt, biết như thật đây là lậu diệt đạo. Vị ấy biết như vậy, thấy như vậy thì tâm giải thoát khỏi dục lậu, hữu lậu, tâm giải thoát vô minh lậu. Giải thoát rồi liền biết là giải thoát, biết như thật rằng: ‘Sự sanh đã hết, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’.</p>
 <span class="kinh-cite">MA 19 - T26 0444c07–c14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
@@ -213,6 +231,7 @@ Như Lai với chánh tâm giải thoát như vậy thành tựu **năm điều 
 
 <div class="kinh"><div class="kinh-head">Điều tán thán thứ nhất - MA 19 ¶51</div><div class="kinh-body">
 <p class="han">彼眾生者，所受苦樂皆因本作，若爾者，如來本有妙業，因彼故，如來於今聖無漏樂，寂靜止息而得樂覺，是謂如來得第一稱譽。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ chúng sinh giả, sở thọ khổ lạc giai nhân bản tác, nhược nhĩ giả, Như Lai bản hữu diệu nghiệp, nhân bỉ cố, Như Lai ư kim thánh vô lậu lạc, tịch tĩnh chỉ tức nhi đắc lạc giác, thị vị Như Lai đắc đệ nhất xưng dự.</p>
 <p class="viet">“Chúng sanh kia thọ lãnh khổ vui đều do sự tạo tác trước kia. Nếu đúng như vậy thì Như Lai vốn có nghiệp vi diệu từ trước. Bởi vậy nên nay Như Lai mới có sự an lạc vô lậu của bậc Thánh, tịch tịnh, tĩnh chỉ, cảm thọ lạc. Đó là điều xưng tán thứ nhất mà Như Lai đạt được.</p>
 <span class="kinh-cite">MA 19 - T26 0444c16–c19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
@@ -233,6 +252,7 @@ Bản Hán còn có một đoạn mà bản Pāḷi không có. Thế Tôn nói 
 
 <div class="kinh"><div class="kinh-head">Năm nhân duyên tâm sanh ưu khổ - MA 19 ¶57</div><div class="kinh-body">
 <p class="han">有五因緣，心生憂苦。云何為五？婬欲纏者，因婬欲纏故，心生憂苦。如是，瞋恚、睡眠、掉悔、疑惑纏者，因疑惑纏故，心生憂苦。是謂五因緣，心生憂苦。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu ngũ nhân duyên, tâm sinh ưu khổ. Vân hà vi ngũ? Dâm dục triền giả, nhân dâm dục triền cố, tâm sinh ưu khổ. Như thị, sân khuể, thụy miên, trạo hối, nghi hoặc triền giả, nhân nghi hoặc triền cố, tâm sinh ưu khổ. Thị vị ngũ nhân duyên, tâm sinh ưu khổ.</p>
 <p class="viet">“Có năm nhân duyên làm cho tâm sanh ưu khổ. Những gì là năm? Đó là dâm dục triền, do dâm dục quấn chặt nên tâm sanh ưu khổ. Cũng vậy, đối với sân nhuế, thụy miên, trạo hối, nghi hoặc. Do nghi hoặc quấn chặt, nên tâm sanh ưu khổ. Đó là năm nhân duyên làm tâm sanh ưu khổ.</p>
 <span class="kinh-cite">MA 19 - T26 0445a05–a08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
@@ -241,6 +261,7 @@ Và **năm nhân duyên để tâm diệt ưu khổ**: trừ được mỗi tri�
 
 <div class="kinh"><div class="kinh-head">Năm nhân duyên tâm diệt ưu khổ - MA 19 ¶58</div><div class="kinh-body">
 <p class="han">有五因緣，心滅憂苦。云何為五？若婬欲纏者，因婬欲纏故，心生憂苦，除婬欲纏已，憂苦便滅，因婬欲纏，心生憂苦，於現法中而得究竟，無煩無熱，常住不變，是聖所知、聖所見。如是，瞋恚、睡眠、掉悔，若疑惑纏者，因疑惑纏故，心生憂苦，除疑惑纏已，憂苦便滅，因疑惑纏，心生憂苦，於現法中而得究竟，無煩無熱，常住不變，是聖所知、聖所見。是謂五因緣，心滅憂苦。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu ngũ nhân duyên, tâm diệt ưu khổ. Vân hà vi ngũ? Nhược dâm dục triền giả, nhân dâm dục triền cố, tâm sinh ưu khổ, trừ dâm dục triền dĩ, ưu khổ tiện diệt, nhân dâm dục triền, tâm sinh ưu khổ, ư hiện pháp trung nhi đắc cứu cánh, vô phiền vô nhiệt, thường trụ bất biến, thị thánh sở tri, thánh sở kiến. Như thị, sân khuể, thụy miên, trạo hối, nhược nghi hoặc triền giả, nhân nghi hoặc triền cố, tâm sinh ưu khổ, trừ nghi hoặc triền dĩ, ưu khổ tiện diệt, nhân nghi hoặc triền, tâm sinh ưu khổ, ư hiện pháp trung nhi đắc cứu cánh, vô phiền vô nhiệt, thường trụ bất biến, thị thánh sở tri, thánh sở kiến. Thị vị ngũ nhân duyên, tâm diệt ưu khổ.</p>
 <p class="viet">“Có năm nhân duyên để tâm diệt ưu khổ. Những gì là năm? Như do dâm dục triền nên tâm sinh ưu khổ, trừ dâm dục triền rồi thì ưu khổ liền bị tiêu diệt. Vì dâm dục triền nên tâm sanh ra ưu khổ, ngay trong đời hiện tại mà chứng đắc cứu cánh, không phiền, không nhiệt và bền vững không biến đổi; đó là sở tri của bậc Thánh, sở kiến của bậc Thánh. Cũng vậy, với sân nhuế, thùy miên, nghi hoặc triền; do nghi hoặc quấn chặt nên tâm sanh ra ưu khổ. Nếu trừ được nghi hoặc triền rồi thì ưu khổ liền bị tiêu diệt. Vì nghi hoặc quấn chặt nên tâm sanh ra ưu khổ, trong đời hiện tại mà chứng đắc cứu cánh, không phiền, không nhiệt, thường trụ bất biến. Đó là sở tri của bậc Thánh, sở kiến của bậc Thánh. Ấy là năm nhân duyên để tâm diệt trừ ưu khổ.</p>
 <span class="kinh-cite">MA 19 - T26 0445a08–a17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
@@ -251,6 +272,7 @@ Sau cùng, Thế Tôn nêu thêm một pháp khác cũng "ngay trong đời hi�
 
 <div class="kinh"><div class="kinh-head">Tám chi Thánh đạo - MA 19 ¶59</div><div class="kinh-body">
 <p class="han">謂八支聖道，正見乃至正定，是為八。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vị bát chi thánh đạo, chính kiến nãi chí chính định, thị vi bát.</p>
 <p class="viet">“Lại nữa, còn có pháp khác ngay trong đời hiện tại mà chứng đắc cứu cánh, không phiền, không nhiệt, bền vững không biến đổi, là sở tri của bậc Thánh, là sở kiến của bậc Thánh. Thế nào là còn có pháp khác ngay trong đời hiện tại mà chứng đắc cứu cánh không phiền, không nhiệt, thường trụ và bất biến, là sở tri của bậc Thánh, sở kiến của bậc Thánh? Đó là tám chi thánh đạo, tức từ chánh kiến đến chánh định.</p>
 <span class="kinh-cite">MA 19 - T26 0445a20–a21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>
@@ -261,6 +283,7 @@ Thế Tôn thuyết như vậy; chư Tỳ-kheo sau khi nghe, hoan hỷ phụng h
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MA 19 ¶60</div><div class="kinh-body">
 <p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
 <span class="kinh-cite">MA 19 - T26 0445a22–a23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma19/vi/tue_sy" target="_blank" rel="noopener">ma19/vi/tue_sy</a>)</span>
 </div></div>

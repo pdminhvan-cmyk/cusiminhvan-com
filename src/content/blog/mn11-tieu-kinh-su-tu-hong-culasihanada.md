@@ -18,9 +18,10 @@ draft: false
 
 ## Bối cảnh
 
-Khác với nhiều bài kinh mở đầu bằng một câu chuyện hay một người đến hỏi, [Tiểu Kinh Sư Tử Hống](/tra-cuu/su-tu-hong/) bắt đầu bằng chính lời Thế Tôn gọi chúng Tỷ-kheo và tuyên bố ngay. Trong kinh, "Sa-môn" (*samaṇa*) không chỉ là người xuất gia nói chung, mà — theo [Chú giải](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — chỉ **bốn hạng Thánh**: Tu-đà-hoàn (Sa-môn thứ nhất), Tư-đà-hàm (thứ hai), A-na-hàm (thứ ba), [A-la-hán](/tra-cuu/a-la-han/) (thứ tư). "Tiếng rống sư tử" (*sīhanāda*) là lối nói chỉ lời tuyên bố mạnh mẽ, dứt khoát, không chút sợ hãi.
+Khác với nhiều bài kinh mở đầu bằng một câu chuyện hay một người đến hỏi, [Tiểu Kinh Sư Tử Hống](/tra-cuu/su-tu-hong/) bắt đầu bằng chính lời Thế Tôn gọi chúng Tỷ-kheo và tuyên bố ngay. Trong kinh, "Sa-môn" (*samaṇa*) không chỉ là người xuất gia nói chung, mà — theo [Chú giải](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — chỉ **bốn hạng Thánh**: Tu-đà-hoàn (Sa-môn thứ nhất), Tư-đà-hàm (thứ hai), A-na-hàm (thứ ba), [A-la-hán](/tra-cuu/a-la-han/) (thứ tư). "Tiếng rống sư tử" (<span class="deva" lang="pi-Deva">सीहनाद</span> *sīhanāda*) là lối nói chỉ lời tuyên bố mạnh mẽ, dứt khoát, không chút sợ hãi.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN11 1</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">एवं मे सुतं – एकं समयं भगवा सावत्थियं विहरति जेतवने अनाथपिण्डिकस्स आरामे। तत्र खो भगवा भिक्खू आमन्तेसि – ‘‘भिक्खवो’’ति। ‘‘भदन्ते’’ति ते भिक्खू भगवतो पच्‍चस्सोसुं। भगवा एतदवोच</p>
 <p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tatra kho bhagavā bhikkhū āmantesi: “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:</p>
 <p class="viet">Như vầy tôi nghe.</p>
 <p class="viet">Một thời Thế Tôn ở Sāvatthi (Xá-vệ), tại Jetavana (Kỳ-đà Lâm), trong vườn ông Anāthapiṇḍika (Cấp Cô Ðộc). Ở đây, Thế Tôn gọi các Tỷ-kheo: “Này các Tỷ-kheo.” —“ Bạch Thế Tôn,” những Tỷ-kheo ấy vâng đáp Thế Tôn. Thế Tôn thuyết như sau</p>
@@ -34,6 +35,7 @@ Theo Chú giải (tr. 345–347), duyên khởi của kinh là: khi [Đức Ph�
 Lời tuyên bố mở đầu vừa là đề tài, vừa là kết luận của cả bài. Thế Tôn không bảo các Tỷ-kheo kiêu mạn, mà dạy cách tuyên bố **chân chánh** — có căn cứ, có phương pháp.
 
 <div class="kinh"><div class="kinh-head">Tiếng rống sư tử - MN11 2</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘इधेव, भिक्खवे, समणो, इध दुतियो समणो, इध ततियो समणो, इध चतुत्थो समणो; सुञ्‍ञा परप्पवादा समणेभि अञ्‍ञेहीति। एवमेतं, भिक्खवे, सम्मा सीहनादं नदथ।</p>
 <p class="pali">“Idheva, bhikkhave, samaṇo, idha dutiyo samaṇo, idha tatiyo samaṇo, idha catuttho samaṇo; suññā parappavādā samaṇebhi aññehīti. Evametaṁ, bhikkhave, sammā sīhanādaṁ nadatha.</p>
 <p class="viet">Này các Tỷ-kheo, chỉ ở đây là có Sa-môn thứ nhất; ở đây là có Sa-môn thứ hai; ở đây là có Sa-môn thứ ba; ở đây là có Sa-môn thứ tư; các ngoại đạo khác không có Sa-môn. Này các Tỷ-kheo, các Ông hãy chân chánh rống tiếng rống sư tử như vậy.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn11/pli/ms" target="_blank" rel="noopener">mn11:2.1–2.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn11/vi/minh_chau" target="_blank" rel="noopener">mn11/vi/minh_chau</a>)</span>
@@ -43,21 +45,23 @@ Lời tuyên bố mở đầu vừa là đề tài, vừa là kết luận của
 
 ## Bốn pháp làm chỗ nương tựa
 
-Thế Tôn lường trước: ngoại đạo sẽ hỏi "chư Tôn giả có tin tưởng gì, có sức lực gì" (*assāsa, bala* — niềm tin và sức mạnh, theo Chú giải) mà dám tuyên bố như vậy? Câu trả lời là **bốn pháp** mà người trong giáo pháp này tự thấy nơi mình. Theo Chú giải (tr. 351–352), bốn pháp ấy chính là **bốn chi phần của bậc Tu-đà-hoàn**: tịnh tín bất động nơi Phật, nơi Pháp, nơi Tăng (ở đây diễn thành lòng thương mến giữa các pháp hữu), và giới hạnh được bậc Thánh yêu mến.
+Thế Tôn lường trước: ngoại đạo sẽ hỏi "chư Tôn giả có tin tưởng gì, có sức lực gì" (<span class="deva" lang="pi-Deva">अस्सास, बल</span> *assāsa, bala* — niềm tin và sức mạnh, theo Chú giải) mà dám tuyên bố như vậy? Câu trả lời là **bốn pháp** mà người trong giáo pháp này tự thấy nơi mình. Theo Chú giải (tr. 351–352), bốn pháp ấy chính là **bốn chi phần của bậc Tu-đà-hoàn**: tịnh tín bất động nơi Phật, nơi Pháp, nơi Tăng (ở đây diễn thành lòng thương mến giữa các pháp hữu), và giới hạnh được bậc Thánh yêu mến.
 
 <div class="kinh"><div class="kinh-head">Bốn pháp - MN11 3</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">कतमे चत्तारो? अत्थि खो नो, आवुसो, सत्थरि पसादो, अत्थि धम्मे पसादो, अत्थि सीलेसु परिपूरकारिता; सहधम्मिका खो पन पिया मनापा – गहट्ठा चेव पब्बजिता च।</p>
 <p class="pali">Katame cattāro? Atthi kho no, āvuso, satthari pasādo, atthi dhamme pasādo, atthi sīlesu paripūrakāritā; sahadhammikā kho pana piyā manāpā— gahaṭṭhā ceva pabbajitā ca.</p>
 <p class="viet">Thế nào là bốn? Chư Hiền, chúng tôi có lòng tin bậc Ðạo Sư, có lòng tin Pháp, có sự thành tựu viên mãn các Giới luật, và những pháp hữu của chúng tôi, những người cư sĩ và những người xuất gia, được chúng tôi thương, chúng tôi mến.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn11/pli/ms" target="_blank" rel="noopener">mn11:3.9–3.12</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn11/vi/minh_chau" target="_blank" rel="noopener">mn11/vi/minh_chau</a>)</span>
 </div></div>
 
-Bốn pháp đó là: (1) lòng tin bậc Đạo Sư (*satthari pasāda*), (2) lòng tin Pháp (*dhamme pasāda*), (3) thành tựu viên mãn các giới luật (*sīlesu paripūrakāritā*), (4) sự thương mến đối với những pháp hữu (*sahadhammikā piyā manāpā*) — cả người cư sĩ lẫn người xuất gia.
+Bốn pháp đó là: (1) lòng tin bậc Đạo Sư (<span class="deva" lang="pi-Deva">सत्थरि पसाद</span> *satthari pasāda*), (2) lòng tin Pháp (<span class="deva" lang="pi-Deva">धम्मे पसाद</span> *dhamme pasāda*), (3) thành tựu viên mãn các giới luật (<span class="deva" lang="pi-Deva">सीलेसु परिपूरकारिता</span> *sīlesu paripūrakāritā*), (4) sự thương mến đối với những pháp hữu (<span class="deva" lang="pi-Deva">सहधम्मिका पिया मनापा</span> *sahadhammikā piyā manāpā*) — cả người cư sĩ lẫn người xuất gia.
 
 ## "Chúng tôi cũng có bốn pháp ấy": lời phản bác của ngoại đạo
 
 Điểm tinh tế của kinh: ngoại đạo không dễ bị bắt bí. Họ đáp lại rằng mình cũng có lòng tin bậc Đạo Sư (của họ), lòng tin Pháp (của họ), cũng thành tựu giới luật (của họ), cũng thương mến các pháp hữu của họ. Vậy "có sự sai biệt gì, có sự đặc thù gì, có sự khác biệt gì giữa quý vị và chúng tôi?" — một câu hỏi đặt hai bên ngang hàng nhau, như Chú giải ví "tựa như vàng được chia thành hai phần" (tr. 352).
 
 <div class="kinh"><div class="kinh-head">Ngoại đạo phản bác - MN11 4</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘अम्हाकम्पि खो, आवुसो, अत्थि सत्थरि पसादो यो अम्हाकं सत्था, अम्हाकम्पि अत्थि धम्मे पसादो यो अम्हाकं धम्मो, मयम्पि सीलेसु परिपूरकारिनो यानि अम्हाकं सीलानि, अम्हाकम्पि सहधम्मिका पिया मनापा – गहट्ठा चेव पब्बजिता च। इध नो, आवुसो, को विसेसो को अधिप्पयासो किं नानाकरणं यदिदं तुम्हाकञ्‍चेव अम्हाकञ्‍चा’ति?</p>
 <p class="pali">‘amhākampi kho, āvuso, atthi satthari pasādo yo amhākaṁ satthā, amhākampi atthi dhamme pasādo yo amhākaṁ dhammo, mayampi sīlesu paripūrakārino yāni amhākaṁ sīlāni, amhākampi sahadhammikā piyā manāpā— gahaṭṭhā ceva pabbajitā ca. Idha no, āvuso, ko viseso ko adhippayāso kiṁ nānākaraṇaṁ yadidaṁ tumhākañceva amhākañcā’ti?</p>
 <p class="viet">Chư Hiền, chúng tôi cũng có lòng tin bậc Ðạo Sư, vị ấy là Ðạo Sư của chúng tôi. Chúng tôi có lòng tin Pháp, Pháp ấy là Pháp của chúng tôi, chúng tôi thành tựu viên mãn các Giới luật, những Giới luật ấy là Giới luật của chúng tôi. Và những pháp hữu của chúng tôi, những người cư sĩ và cả những người xuất gia, được chúng tôi thương, được chúng tôi mến. Chư Hiền, như vậy có sự sai biệt gì, có sự đặc thù gì, có sự khác biệt gì giữa quý vị và chúng tôi?</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn11/pli/ms" target="_blank" rel="noopener">mn11:4.2–4.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn11/vi/minh_chau" target="_blank" rel="noopener">mn11/vi/minh_chau</a>)</span>
@@ -65,7 +69,7 @@ Bốn pháp đó là: (1) lòng tin bậc Đạo Sư (*satthari pasāda*), (2) l
 
 ## Khuôn chung: chín câu hỏi phân định cứu cánh
 
-Thế Tôn không trả lời bằng cách khoe giáo pháp mình hơn, mà dạy các Tỷ-kheo **đặt chín câu hỏi** để ngoại đạo tự trả lời. Chuỗi câu hỏi theo một khuôn lặp: hỏi về **cứu cánh** (*niṭṭhā* — mục tiêu tối hậu) rồi gạn dần từng điều kiện. Khối dưới trích khuôn ấy một lần (câu mở "cứu cánh là một hay đa diện" và cặp đầu "cho người có tham hay ly tham"); tám cặp còn lại chỉ đổi phẩm chất được hỏi.
+Thế Tôn không trả lời bằng cách khoe giáo pháp mình hơn, mà dạy các Tỷ-kheo **đặt chín câu hỏi** để ngoại đạo tự trả lời. Chuỗi câu hỏi theo một khuôn lặp: hỏi về **cứu cánh** (<span class="deva" lang="pi-Deva">निट्ठा</span> *niṭṭhā* — mục tiêu tối hậu) rồi gạn dần từng điều kiện. Khối dưới trích khuôn ấy một lần (câu mở "cứu cánh là một hay đa diện" và cặp đầu "cho người có tham hay ly tham"); tám cặp còn lại chỉ đổi phẩm chất được hỏi.
 
 1. Cứu cánh là **một** hay đa diện? → một, không đa diện.
 2. Cứu cánh ấy cho người **có tham** hay **ly tham**? → cho người ly tham.
@@ -78,6 +82,7 @@ Thế Tôn không trả lời bằng cách khoe giáo pháp mình hơn, mà dạ
 9. … cho người ưa hý luận hay không ưa [hý luận](/tra-cuu/hy-luan-papanca/)? → cho người không ưa hý luận.
 
 <div class="kinh"><div class="kinh-head">Khuôn chung chín câu hỏi - MN11 5</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘एवंवादिनो, भिक्खवे, अञ्‍ञतित्थिया परिब्बाजका एवमस्सु वचनीया – ‘किं पनावुसो, एका निट्ठा, उदाहु पुथु निट्ठा’ति? सम्मा ब्याकरमाना, भिक्खवे, अञ्‍ञतित्थिया परिब्बाजका एवं ब्याकरेय्युं – ‘एकावुसो, निट्ठा, न पुथु निट्ठा’ति। ‘‘‘सा पनावुसो, निट्ठा सरागस्स उदाहु वीतरागस्सा’ति? सम्मा ब्याकरमाना, भिक्खवे, अञ्‍ञतित्थिया परिब्बाजका एवं ब्याकरेय्युं – ‘वीतरागस्सावुसो, सा निट्ठा, न सा निट्ठा सरागस्सा’ति।</p>
 <p class="pali">Evaṁvādino, bhikkhave, aññatitthiyā paribbājakā evamassu vacanīyā: ‘kiṁ panāvuso, ekā niṭṭhā, udāhu puthu niṭṭhā’ti? Sammā byākaramānā, bhikkhave, aññatitthiyā paribbājakā evaṁ byākareyyuṁ: ‘ekāvuso, niṭṭhā, na puthu niṭṭhā’ti. ‘Sā panāvuso, niṭṭhā sarāgassa udāhu vītarāgassā’ti? Sammā byākaramānā, bhikkhave, aññatitthiyā paribbājakā evaṁ byākareyyuṁ: ‘vītarāgassāvuso, sā niṭṭhā, na sā niṭṭhā sarāgassā’ti.</p>
 <p class="viet">Chư Tỷ-kheo, nếu được các Du sĩ ngoại đạo nói như vậy, cần phải trả lời họ như sau: “Chư Hiền, cứu cánh là một hay cứu cánh là đa diện?” Nếu trả lời đứng đắn, các Du sĩ ngoại đạo phải trả lời: “Chư Hiền, cứu cánh là một, cứu cánh không phải đa diện”.:” Chư Hiền, cứu cánh ấy cho người có tham, hay cho người không tham?” Nếu trả lời đứng đắn, các Du sĩ ngoại đạo phải trả lời: “Chư Hiền, cứu cánh ấy cho người không tham, không phải cho người có tham</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn11/pli/ms" target="_blank" rel="noopener">mn11:5.1–5.7</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn11/vi/minh_chau" target="_blank" rel="noopener">mn11/vi/minh_chau</a>)</span>
@@ -96,14 +101,15 @@ Thế Tôn không trả lời bằng cách khoe giáo pháp mình hơn, mà dạ
 | 5 | có ái / ly ái | *sataṇha / vītataṇha* | người **ly ái** |
 | 6 | có chấp thủ / không chấp thủ | *saupādāna / anupādāna* | người **không chấp thủ** |
 | 7 | có trí / không trí | *viddasu / aviddasu* | người **có trí** |
-| 8 | thuận–nghịch ứng / không | *anuruddhappaṭiviruddha* | người **không thuận–nghịch ứng** |
+| 8 | thuận–nghịch ứng / không | <span class="deva" lang="pi-Deva">अनुरुद्धप्पटिविरुद्ध</span> *anuruddhappaṭiviruddha* | người **không thuận–nghịch ứng** |
 | 9 | ưa / không ưa hý luận | *papañcārāma / nippapañcārāma* | người **không ưa hý luận** |
 
 ## Hai loại tri kiến: hữu kiến và phi hữu kiến
 
-Từ chuỗi câu hỏi, Thế Tôn chuyển sang gốc rễ tà kiến. Có **hai loại tri kiến**: [hữu kiến](/tra-cuu/huu-kien-phi-huu-kien/) (*bhavadiṭṭhi* — cái thấy thường hằng) và phi hữu kiến (*vibhavadiṭṭhi* — cái thấy đoạn diệt). Ai chấp một bên thì chống đối bên kia; hai bên trói buộc lẫn nhau trong tranh luận bất tận.
+Từ chuỗi câu hỏi, Thế Tôn chuyển sang gốc rễ tà kiến. Có **hai loại tri kiến**: [hữu kiến](/tra-cuu/huu-kien-phi-huu-kien/) (<span class="deva" lang="pi-Deva">भवदिट्ठि</span> *bhavadiṭṭhi* — cái thấy thường hằng) và phi hữu kiến (<span class="deva" lang="pi-Deva">विभवदिट्ठि</span> *vibhavadiṭṭhi* — cái thấy đoạn diệt). Ai chấp một bên thì chống đối bên kia; hai bên trói buộc lẫn nhau trong tranh luận bất tận.
 
 <div class="kinh"><div class="kinh-head">Hai loại tri kiến - MN11 6</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘द्वेमा, भिक्खवे, दिट्ठियो – भवदिट्ठि च विभवदिट्ठि च। ये हि केचि, भिक्खवे, समणा वा ब्राह्मणा वा भवदिट्ठिं अल्‍लीना भवदिट्ठिं उपगता भवदिट्ठिं अज्झोसिता, विभवदिट्ठिया ते पटिविरुद्धा। ये हि केचि, भिक्खवे, समणा वा ब्राह्मणा वा विभवदिट्ठिं अल्‍लीना विभवदिट्ठिं उपगता विभवदिट्ठिं अज्झोसिता, भवदिट्ठिया ते पटिविरुद्धा।</p>
 <p class="pali">Dvemā, bhikkhave, diṭṭhiyo— bhavadiṭṭhi ca vibhavadiṭṭhi ca. Ye hi keci, bhikkhave, samaṇā vā brāhmaṇā vā bhavadiṭṭhiṁ allīnā bhavadiṭṭhiṁ upagatā bhavadiṭṭhiṁ ajjhositā, vibhavadiṭṭhiyā te paṭiviruddhā. Ye hi keci, bhikkhave, samaṇā vā brāhmaṇā vā vibhavadiṭṭhiṁ allīnā vibhavadiṭṭhiṁ upagatā vibhavadiṭṭhiṁ ajjhositā, bhavadiṭṭhiyā te paṭiviruddhā.</p>
 <p class="viet">Chư Tỷ-kheo, có hai loại tri kiến này: hữu kiến và phi hữu kiến. Chư Tỷ-kheo, những Sa-môn hay Bà-la-môn nào chấp trước hữu kiến, thân thiết hữu kiến, cố chấp hữu kiến; những vị ấy bị chướng ngại đối với phi hữu kiến. Chư Tỷ-kheo, những Sa-môn hay Bà-la-môn nào chấp trước phi hữu kiến, thân thiết phi hữu kiến, cố chấp phi hữu kiến; những vị ấy bị chướng ngại bởi hữu kiến.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn11/pli/ms" target="_blank" rel="noopener">mn11:6.1–6.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn11/vi/minh_chau" target="_blank" rel="noopener">mn11/vi/minh_chau</a>)</span>
@@ -114,12 +120,14 @@ Từ chuỗi câu hỏi, Thế Tôn chuyển sang gốc rễ tà kiến. Có **h
 Hai khối dưới là một cặp đối xứng. Ai **không như thật tuệ tri** sự tập khởi, đoạn diệt, [vị ngọt, nguy hiểm và xuất ly](/tra-cuu/assada-adinava-nissarana/) của hai loại kiến ấy thì còn tham–sân–si–ái–chấp thủ, không trí, còn thuận–nghịch ứng, còn ưa hý luận — nên không thoát khỏi sanh, già, chết, sầu, bi, khổ, ưu, não. Ai **như thật tuệ tri** thì ngược lại, giải thoát khỏi đau khổ.
 
 <div class="kinh"><div class="kinh-head">Không liễu tri hai kiến - MN11 7</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">ये हि केचि, भिक्खवे, समणा वा ब्राह्मणा वा इमासं द्विन्‍नं दिट्ठीनं समुदयञ्‍च अत्थङ्गमञ्‍च अस्सादञ्‍च आदीनवञ्‍च निस्सरणञ्‍च यथाभूतं नप्पजानन्ति, ‘ते सरागा ते सदोसा ते समोहा ते सतण्हा ते सउपादाना ते अविद्दसुनो ते अनुरुद्धप्पटिविरुद्धा ते पपञ्‍चारामा पपञ्‍चरतिनो; ते न परिमुच्‍चन्ति जातिया जराय मरणेन सोकेहि परिदेवेहि दुक्खेहि दोमनस्सेहि उपायासेहि; न परिमुच्‍चन्ति दुक्खस्मा’ति वदामि।</p>
 <p class="pali">Ye hi keci, bhikkhave, samaṇā vā brāhmaṇā vā imāsaṁ dvinnaṁ diṭṭhīnaṁ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ nappajānanti, te sarāgā te sadosā te samohā te sataṇhā te saupādānā te aviddasuno te anuruddhappaṭiviruddhā te papañcārāmā papañcaratino; te na parimuccanti jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi; ‘na parimuccanti dukkhasmā’ti vadāmi.</p>
 <p class="viet">Chư Tỷ-kheo, những Sa-môn hay Bà-la-môn nào không như thật tuệ tri sự tập khởi và sự đoạn diệt của hai loại kiến này, vị ngọt, sự nguy hiểm và sự xuất ly của chúng, những vị này là những vị có tham, có sân, có si, có ái, có chấp thủ, không có trí, có thuận ứng, có nghịch ứng, có ưa hý luận, có thích hý luận; những vị ấy không giải thoát khỏi sanh, già, chết, sầu, bi, khổ, ưu, não. Ta nói những vị ấy không giải thoát khỏi đau khổ.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn11/pli/ms" target="_blank" rel="noopener">mn11:7.1–7.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn11/vi/minh_chau" target="_blank" rel="noopener">mn11/vi/minh_chau</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Liễu tri hai kiến - MN11 8</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">ये च खो केचि, भिक्खवे, समणा वा ब्राह्मणा वा इमासं द्विन्‍नं दिट्ठीनं समुदयञ्‍च अत्थङ्गमञ्‍च अस्सादञ्‍च आदीनवञ्‍च निस्सरणञ्‍च यथाभूतं पजानन्ति, ‘ते वीतरागा ते वीतदोसा ते वीतमोहा ते वीततण्हा ते अनुपादाना ते विद्दसुनो ते अननुरुद्धअप्पटिविरुद्धा ते निप्पपञ्‍चारामा निप्पपञ्‍चरतिनो; ते परिमुच्‍चन्ति जातिया जराय मरणेन सोकेहि परिदेवेहि दुक्खेहि दोमनस्सेहि उपायासेहि; परिमुच्‍चन्ति दुक्खस्मा’ति वदामि।</p>
 <p class="pali">Ye ca kho keci, bhikkhave, samaṇā vā brāhmaṇā vā imāsaṁ dvinnaṁ diṭṭhīnaṁ samudayañca atthaṅgamañca assādañca ādīnavañca nissaraṇañca yathābhūtaṁ pajānanti, te vītarāgā te vītadosā te vītamohā te vītataṇhā te anupādānā te viddasuno te ananuruddhaappaṭiviruddhā te nippapañcārāmā nippapañcaratino; te parimuccanti jātiyā jarāya maraṇena sokehi paridevehi dukkhehi domanassehi upāyāsehi; ‘parimuccanti dukkhasmā’ti vadāmi.</p>
 <p class="viet">Chư Tỷ-kheo, những Sa-môn hay Bà-la-môn nào như thật tuệ tri sự tập khởi và sự đoạn diệt của hai loại kiến này, vị ngọt, sự nguy hiểm, và sự xuất ly của chúng; những vị này là những vị không tham, không sân, không si, không ái, không chấp thủ, có trí, không có thuận ứng, không có nghịch ứng, không ưa hý luận, không thích hý luận; những vị ấy giải thoát khỏi sanh, già, chết, sầu, bi, khổ, ưu, não. Ta nói những vị ấy giải thoát khỏi đau khổ.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn11/pli/ms" target="_blank" rel="noopener">mn11:8.1–8.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn11/vi/minh_chau" target="_blank" rel="noopener">mn11/vi/minh_chau</a>)</span>
@@ -127,21 +135,23 @@ Hai khối dưới là một cặp đối xứng. Ai **không như thật tuệ 
 
 ## Bốn chấp thủ
 
-Thế Tôn nêu rõ **bốn chấp thủ** (*upādāna*) — bốn cách tâm bám níu làm nhiên liệu cho khổ.
+Thế Tôn nêu rõ **bốn chấp thủ** (<span class="deva" lang="pi-Deva">उपादान</span> *upādāna*) — bốn cách tâm bám níu làm nhiên liệu cho khổ.
 
 <div class="kinh"><div class="kinh-head">Bốn chấp thủ - MN11 9</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘चत्तारिमानि, भिक्खवे, उपादानानि। कतमानि चत्तारि? कामुपादानं, दिट्ठुपादानं, सीलब्बतुपादानं, अत्तवादुपादानं।</p>
 <p class="pali">Cattārimāni, bhikkhave, upādānāni. Katamāni cattāri? Kāmupādānaṁ, diṭṭhupādānaṁ, sīlabbatupādānaṁ, attavādupādānaṁ.</p>
 <p class="viet">Chư Tỷ-kheo, có bốn chấp thủ. Thế nào là bốn? Dục thủ, kiến thủ, giới cấm thủ, ngã luận thủ.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn11/pli/ms" target="_blank" rel="noopener">mn11:9.1–9.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn11/vi/minh_chau" target="_blank" rel="noopener">mn11/vi/minh_chau</a>)</span>
 </div></div>
 
-Bốn thủ ấy là: **dục thủ** (*kāmupādāna* — bám vào dục lạc), **kiến thủ** (*diṭṭhupādāna* — bám vào quan điểm), **giới cấm thủ** (*sīlabbatupādāna* — bám vào giới cấm, nghi lễ), và **[ngã luận thủ](/tra-cuu/than-nga/)** (*attavādupādāna* — bám vào học thuyết về một cái ngã). Thủ cuối cùng này sẽ là điểm phân định quyết định ở phần sau.
+Bốn thủ ấy là: **dục thủ** (<span class="deva" lang="pi-Deva">कामुपादान</span> *kāmupādāna* — bám vào dục lạc), **kiến thủ** (<span class="deva" lang="pi-Deva">दिट्ठुपादान</span> *diṭṭhupādāna* — bám vào quan điểm), **giới cấm thủ** (<span class="deva" lang="pi-Deva">सीलब्बतुपादान</span> *sīlabbatupādāna* — bám vào giới cấm, nghi lễ), và **[ngã luận thủ](/tra-cuu/than-nga/)** (<span class="deva" lang="pi-Deva">अत्तवादुपादान</span> *attavādupādāna* — bám vào học thuyết về một cái ngã). Thủ cuối cùng này sẽ là điểm phân định quyết định ở phần sau.
 
 ## Khuôn chung: ba hạng tự xưng liễu tri nhưng còn thiếu
 
 Kinh dựng một khuôn lặp ba lần: có những Sa-môn, Bà-la-môn **tự xưng liễu tri tất cả thủ** nhưng thực ra chỉ hiển thị được một phần. Khối dưới trích khuôn ấy ở hạng thứ nhất; hai hạng sau chỉ khác ở số thủ hiển thị được. Điểm chung xuyên suốt: **không ai trong ba hạng hiển thị được sự liễu tri về ngã luận thủ**.
 
 <div class="kinh"><div class="kinh-head">Khuôn chung ba hạng - MN11 10</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">सन्ति, भिक्खवे, एके समणब्राह्मणा सब्बुपादानपरिञ्‍ञावादा पटिजानमाना। ते न सम्मा सब्बुपादानपरिञ्‍ञं पञ्‍ञपेन्ति – कामुपादानस्स परिञ्‍ञं पञ्‍ञपेन्ति, न दिट्ठुपादानस्स परिञ्‍ञं पञ्‍ञपेन्ति, न सीलब्बतुपादानस्स परिञ्‍ञं पञ्‍ञपेन्ति, न अत्तवादुपादानस्स परिञ्‍ञं पञ्‍ञपेन्ति। तं किस्स हेतु? इमानि हि ते भोन्तो समणब्राह्मणा तीणि ठानानि यथाभूतं नप्पजानन्ति।</p>
 <p class="pali">Santi, bhikkhave, eke samaṇabrāhmaṇā sabbupādānapariññāvādā paṭijānamānā. Te na sammā sabbupādānapariññaṁ paññapenti— kāmupādānassa pariññaṁ paññapenti, na diṭṭhupādānassa pariññaṁ paññapenti, na sīlabbatupādānassa pariññaṁ paññapenti, na attavādupādānassa pariññaṁ paññapenti. Taṁ kissa hetu? Imāni hi te bhonto samaṇabrāhmaṇā tīṇi ṭhānāni yathābhūtaṁ nappajānanti.</p>
 <p class="viet">Chư Tỷ-kheo, có những Sa-môn, Bà-la-môn tuy tự xưng liễu tri tất cả thủ, nhưng không chân chánh hiển thị sự liễu tri tất cả thủ; họ hiển thị sự liễu tri về dục thủ, nhưng không hiển thị sự liễu tri về kiến thủ, về giới cấm thủ, về ngã luận thủ. Vì sao vậy? Những Hiền giả Sa-môn, Bà-la-môn ấy không như thật tuệ tri ba sự.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn11/pli/ms" target="_blank" rel="noopener">mn11:10.1–10.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn11/vi/minh_chau" target="_blank" rel="noopener">mn11/vi/minh_chau</a>)</span>
@@ -156,6 +166,7 @@ Hạng thứ nhất chỉ hiển thị sự liễu tri về **dục thủ**, nh�
 Hạng thứ hai hiển thị sự liễu tri về **dục thủ và kiến thủ**, nhưng không hiển thị về giới cấm thủ và ngã luận thủ, vì không như thật tuệ tri **hai sự**.
 
 <div class="kinh"><div class="kinh-head">Hạng thứ hai - MN11 11</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">कामुपादानस्स परिञ्‍ञं पञ्‍ञपेन्ति, दिट्ठुपादानस्स परिञ्‍ञं पञ्‍ञपेन्ति, न सीलब्बतुपादानस्स परिञ्‍ञं पञ्‍ञपेन्ति, न अत्तवादुपादानस्स परिञ्‍ञं पञ्‍ञपेन्ति। तं किस्स हेतु? इमानि हि ते भोन्तो समणब्राह्मणा द्वे ठानानि यथाभूतं नप्पजानन्ति।</p>
 <p class="pali">kāmupādānassa pariññaṁ paññapenti, diṭṭhupādānassa pariññaṁ paññapenti, na sīlabbatupādānassa pariññaṁ paññapenti, na attavādupādānassa pariññaṁ paññapenti. Taṁ kissa hetu? Imāni hi te bhonto samaṇabrāhmaṇā dve ṭhānāni yathābhūtaṁ nappajānanti.</p>
 <p class="viet">Họ hiển thị sự liễu tri về dục thủ, sự liễu tri về kiến thủ nhưng không hiển thị sự liễu tri về giới cấm thủ, sự liễu tri về ngã luận thủ. Vì sao vậy? Những Hiền giả Sa-môn, Bà-la-môn ấy không như thật tuệ tri hai sự.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn11/pli/ms" target="_blank" rel="noopener">mn11:11.3–11.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn11/vi/minh_chau" target="_blank" rel="noopener">mn11/vi/minh_chau</a>)</span>
@@ -166,6 +177,7 @@ Hạng thứ hai hiển thị sự liễu tri về **dục thủ và kiến th�
 Hạng thứ ba hiển thị sự liễu tri về **dục thủ, kiến thủ và giới cấm thủ**, nhưng vẫn không hiển thị về ngã luận thủ, vì không như thật tuệ tri **một sự** — chính là ngã luận thủ.
 
 <div class="kinh"><div class="kinh-head">Hạng thứ ba - MN11 12</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">कामुपादानस्स परिञ्‍ञं पञ्‍ञपेन्ति, दिट्ठुपादानस्स परिञ्‍ञं पञ्‍ञपेन्ति, सीलब्बतुपादानस्स परिञ्‍ञं पञ्‍ञपेन्ति, न अत्तवादुपादानस्स परिञ्‍ञं पञ्‍ञपेन्ति। तं किस्स हेतु? इमञ्हि ते भोन्तो समणब्राह्मणा एकं ठानं यथाभूतं नप्पजानन्ति।</p>
 <p class="pali">kāmupādānassa pariññaṁ paññapenti, diṭṭhupādānassa pariññaṁ paññapenti, sīlabbatupādānassa pariññaṁ paññapenti, na attavādupādānassa pariññaṁ paññapenti. Taṁ kissa hetu? Imañhi te bhonto samaṇabrāhmaṇā ekaṁ ṭhānaṁ yathābhūtaṁ nappajānanti.</p>
 <p class="viet">Họ hiển thị sự liễu tri về dục thủ, sự liễu tri về kiến thủ, sự liễu tri về giới cấm thủ, nhưng không hiển thị sự liễu tri về ngã luận thủ. Vì sao vậy? Những Hiền giả Sa-môn, Bà-la-môn ấy không như thật tuệ tri một sự.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn11/pli/ms" target="_blank" rel="noopener">mn11:12.3–12.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn11/vi/minh_chau" target="_blank" rel="noopener">mn11/vi/minh_chau</a>)</span>
@@ -187,6 +199,7 @@ Hạng thứ ba hiển thị sự liễu tri về **dục thủ, kiến thủ v�
 Trong một Pháp và Luật mà vị Đạo Sư không liễu tri trọn bốn thủ như vậy, thì mọi tịnh tín — nơi Đạo Sư, nơi Pháp, nơi giới luật, nơi pháp hữu — đều "không hoàn toàn", vì đó là giáo pháp "không khéo thuyết giảng, không khéo hiển thị, không hướng thượng, không dẫn đến tịch tịnh, không được bậc Chánh Đẳng Giác hiển thị".
 
 <div class="kinh"><div class="kinh-head">Giáo pháp vụng thuyết - MN11 13</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘एवरूपे खो, भिक्खवे, धम्मविनये यो सत्थरि पसादो सो न सम्मग्गतो अक्खायति; यो धम्मे पसादो सो न सम्मग्गतो अक्खायति; या सीलेसु परिपूरकारिता सा न सम्मग्गता अक्खायति; या सहधम्मिकेसु पियमनापता सा न सम्मग्गता अक्खायति। तं किस्स हेतु? एवञ्हेतं, भिक्खवे, होति यथा तं दुरक्खाते धम्मविनये दुप्पवेदिते अनिय्यानिके अनुपसमसंवत्तनिके असम्मासम्बुद्धप्पवेदिते।</p>
 <p class="pali">Evarūpe kho, bhikkhave, dhammavinaye yo satthari pasādo so na sammaggato akkhāyati; yo dhamme pasādo so na sammaggato akkhāyati; yā sīlesu paripūrakāritā sā na sammaggatā akkhāyati; yā sahadhammikesu piyamanāpatā sā na sammaggatā akkhāyati. Taṁ kissa hetu? Evañhetaṁ, bhikkhave, hoti yathā taṁ durakkhāte dhammavinaye duppavedite aniyyānike anupasamasaṁvattanike asammāsambuddhappavedite.</p>
 <p class="viet">Chư Tỷ-kheo, trong Pháp và Luật như vậy, nếu có tịnh tín đối với Ðạo Sư, tịnh tín ấy được xem là không hoàn toàn; nếu có tịnh tín đối với Pháp, tịnh tín ấy được xem là không hoàn toàn; nếu có thành tựu viên mãn các Giới luật, sự thành tựu ấy được xem là không hoàn toàn; nếu có sự thương mến đối với những pháp hữu, sự thương mến ấy được xem là không hoàn toàn. Vì sao vậy? Chư Tỷ-kheo, sự tình là như vậy, trong một Pháp và Luật không khéo thuyết giảng, không khéo hiển thị, không có hướng thượng, không dẫn đến tịch tịnh, không được bậc Chánh Ðẳng Giác hiển thị.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn11/pli/ms" target="_blank" rel="noopener">mn11:13.1–13.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn11/vi/minh_chau" target="_blank" rel="noopener">mn11/vi/minh_chau</a>)</span>
@@ -197,6 +210,7 @@ Trong một Pháp và Luật mà vị Đạo Sư không liễu tri trọn bốn 
 Ngược lại, chỉ [Như Lai](/tra-cuu/nhu-lai/), bậc [A-la-hán](/tra-cuu/a-la-han/), Chánh Đẳng Giác, mới tự xưng và **chân chánh hiển thị sự liễu tri trọn vẹn cả bốn thủ** — kể cả ngã luận thủ mà không một học thuyết nào ngoài giáo pháp này chạm tới được.
 
 <div class="kinh"><div class="kinh-head">Như Lai liễu tri trọn - MN11 14</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘तथागतो च खो, भिक्खवे, अरहं सम्मासम्बुद्धो सब्बुपादानपरिञ्‍ञावादो पटिजानमानो सम्मा सब्बुपादानपरिञ्‍ञं पञ्‍ञपेति – कामुपादानस्स परिञ्‍ञं पञ्‍ञपेति, दिट्ठुपादानस्स परिञ्‍ञं पञ्‍ञपेति, सीलब्बतुपादानस्स परिञ्‍ञं पञ्‍ञपेति, अत्तवादुपादानस्स परिञ्‍ञं पञ्‍ञपेति।</p>
 <p class="pali">Tathāgato ca kho, bhikkhave, arahaṁ sammāsambuddho sabbupādānapariññāvādo paṭijānamāno sammā sabbupādānapariññaṁ paññapeti— kāmupādānassa pariññaṁ paññapeti, diṭṭhupādānassa pariññaṁ paññapeti, sīlabbatupādānassa pariññaṁ paññapeti, attavādupādānassa pariññaṁ paññapeti.</p>
 <p class="viet">Và Như Tỷ-kheo, bậc Như Lai, A-la-hán, Chánh Ðẳng Giác tự xưng liễu tri tất cả thủ, chân chánh hiển thị sự liễu tri tất cả thủ. Như Lai hiển thị sự liễu tri về dục thủ, sự liễu tri về kiến thủ, sự liễu tri về giới cấm thủ, sự liễu tri về ngã luận thủ.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn11/pli/ms" target="_blank" rel="noopener">mn11:14.1–14.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn11/vi/minh_chau" target="_blank" rel="noopener">mn11/vi/minh_chau</a>)</span>
@@ -207,6 +221,7 @@ Ngược lại, chỉ [Như Lai](/tra-cuu/nhu-lai/), bậc [A-la-hán](/tra-cuu/
 Trong một Pháp và Luật như vậy — khéo thuyết giảng, hướng thượng, dẫn đến tịch tịnh, do bậc Chánh Đẳng Giác hiển thị — thì tịnh tín nơi Đạo Sư, nơi Pháp, nơi giới luật, nơi pháp hữu đều được xem là "hoàn toàn".
 
 <div class="kinh"><div class="kinh-head">Giáo pháp khéo thuyết - MN11 15</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">एवरूपे खो, भिक्खवे, धम्मविनये यो सत्थरि पसादो सो सम्मग्गतो अक्खायति; यो धम्मे पसादो सो सम्मग्गतो अक्खायति; या सीलेसु परिपूरकारिता सा सम्मग्गता अक्खायति; या सहधम्मिकेसु पियमनापता सा सम्मग्गता अक्खायति। तं किस्स हेतु? एवञ्हेतं, भिक्खवे, होति यथा तं स्वाक्खाते धम्मविनये सुप्पवेदिते निय्यानिके उपसमसंवत्तनिके सम्मासम्बुद्धप्पवेदिते।</p>
 <p class="pali">Evarūpe kho, bhikkhave, dhammavinaye yo satthari pasādo so sammaggato akkhāyati; yo dhamme pasādo so sammaggato akkhāyati; yā sīlesu paripūrakāritā sā sammaggatā akkhāyati; yā sahadhammikesu piyamanāpatā sā sammaggatā akkhāyati. Taṁ kissa hetu? Evañhetaṁ, bhikkhave, hoti yathā taṁ svākkhāte dhammavinaye suppavedite niyyānike upasamasaṁvattanike sammāsambuddhappavedite.</p>
 <p class="viet">Chư Tỷ-kheo, trong Pháp và Luật như vậy, nếu có tịnh tín đối với bậc Ðạo Sư, tịnh tín ấy được xem là hoàn toàn; nếu có tịnh tín đối với Pháp, tịnh tín ấy được xem là hoàn toàn; nếu có thành tựu viên mãn các Giới luật, sự thành tựu ấy được xem là hoàn toàn; nếu có sự thương mến đối với các pháp hữu, sự thương mến ấy được xem là hoàn toàn. Vì sao vậy? Chư Tỷ-kheo, sự tình là như vậy, trong một Pháp và Luật khéo thuyết giảng, khéo hiển thị, có hướng thượng, dẫn đến tịch tịnh, được bậc Chánh Ðẳng Giác hiển thị.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn11/pli/ms" target="_blank" rel="noopener">mn11:15.1–15.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn11/vi/minh_chau" target="_blank" rel="noopener">mn11/vi/minh_chau</a>)</span>
@@ -217,6 +232,7 @@ Trong một Pháp và Luật như vậy — khéo thuyết giảng, hướng th�
 Cuối bài giảng, Thế Tôn truy nguyên bốn thủ theo chuỗi [duyên khởi](/tra-cuu/duyen-khoi/): bốn thủ lấy **ái** làm nhân; ái lấy **thọ**; thọ lấy **xúc**; xúc lấy **sáu nhập**; sáu nhập lấy **danh sắc**; danh sắc lấy **thức**; thức lấy **hành**; hành lấy **vô minh**. Gốc rễ sau cùng là vô minh.
 
 <div class="kinh"><div class="kinh-head">Chuỗi duyên khởi của bốn thủ - MN11 16</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘इमे च, भिक्खवे, चत्तारो उपादाना। किंनिदाना किंसमुदया किंजातिका किंपभवा? इमे चत्तारो उपादाना तण्हानिदाना तण्हासमुदया तण्हाजातिका तण्हापभवा। तण्हा चायं, भिक्खवे, किंनिदाना किंसमुदया किंजातिका किंपभवा? तण्हा वेदनानिदाना वेदनासमुदया वेदनाजातिका वेदनापभवा। वेदना चायं, भिक्खवे, किंनिदाना किंसमुदया किंजातिका किंपभवा? वेदना फस्सनिदाना फस्ससमुदया फस्सजातिका फस्सपभवा। फस्सो चायं, भिक्खवे, किंनिदानो किंसमुदयो किंजातिको किंपभवो? फस्सो सळायतननिदानो सळायतनसमुदयो सळायतनजातिको सळायतनपभवो। सळायतनञ्‍चिदं, भिक्खवे, किंनिदानं किंसमुदयं किंजातिकं किंपभवं? सळायतनं नामरूपनिदानं नामरूपसमुदयं नामरूपजातिकं नामरूपपभवं। नामरूपञ्‍चिदं, भिक्खवे, किंनिदानं किंसमुदयं किंजातिकं किंपभवं? नामरूपं विञ्‍ञाणनिदानं विञ्‍ञाणसमुदयं विञ्‍ञाणजातिकं विञ्‍ञाणपभवं। विञ्‍ञाणञ्‍चिदं, भिक्खवे, किंनिदानं किंसमुदयं किंजातिकं किंपभवं? विञ्‍ञाणं सङ्खारनिदानं सङ्खारसमुदयं सङ्खारजातिकं सङ्खारपभवं। सङ्खारा चिमे, भिक्खवे, किंनिदाना किंसमुदया किंजातिका किंपभवा? सङ्खारा अविज्‍जानिदाना अविज्‍जासमुदया अविज्‍जाजातिका अविज्‍जापभवा।</p>
 <p class="pali">Ime ca, bhikkhave, cattāro upādānā. Kiṁnidānā kiṁsamudayā kiṁjātikā kiṁpabhavā? Ime cattāro upādānā taṇhānidānā taṇhāsamudayā taṇhājātikā taṇhāpabhavā. Taṇhā cāyaṁ, bhikkhave, kiṁnidānā kiṁsamudayā kiṁjātikā kiṁpabhavā? Taṇhā vedanānidānā vedanāsamudayā vedanājātikā vedanāpabhavā. Vedanā cāyaṁ, bhikkhave, kiṁnidānā kiṁsamudayā kiṁjātikā kiṁpabhavā? Vedanā phassanidānā phassasamudayā phassajātikā phassapabhavā. Phasso cāyaṁ, bhikkhave, kiṁnidāno kiṁsamudayo kiṁjātiko kiṁpabhavo? Phasso saḷāyatananidāno saḷāyatanasamudayo saḷāyatanajātiko saḷāyatanapabhavo. Saḷāyatanañcidaṁ, bhikkhave, kiṁnidānaṁ kiṁsamudayaṁ kiṁjātikaṁ kiṁpabhavaṁ? Saḷāyatanaṁ nāmarūpanidānaṁ nāmarūpasamudayaṁ nāmarūpajātikaṁ nāmarūpapabhavaṁ. Nāmarūpañcidaṁ, bhikkhave, kiṁnidānaṁ kiṁsamudayaṁ kiṁjātikaṁ kiṁpabhavaṁ? Nāmarūpaṁ viññāṇanidānaṁ viññāṇasamudayaṁ viññāṇajātikaṁ viññāṇapabhavaṁ. Viññāṇañcidaṁ, bhikkhave, kiṁnidānaṁ kiṁsamudayaṁ kiṁjātikaṁ kiṁpabhavaṁ? Viññāṇaṁ saṅkhāranidānaṁ saṅkhārasamudayaṁ saṅkhārajātikaṁ saṅkhārapabhavaṁ. Saṅkhārā cime, bhikkhave, kiṁnidānā kiṁsamudayā kiṁjātikā kiṁpabhavā? Saṅkhārā avijjānidānā avijjāsamudayā avijjājātikā avijjāpabhavā.</p>
 <p class="viet">Chư Tỷ-kheo, bốn loại chấp thủ này, lấy gì làm duyên, lấy gì làm tập khởi, lấy gì làm chủng, lấy gì làm nhân? Bốn loại chấp thủ này lấy ái làm duyên, lấy ái làm tập khởi, lấy ái làm chủng, lấy ái làm nhân. Chư Tỷ-kheo, ái này lấy gì làm duyên, lấy gì làm tập khởi, lấy gì làm chủng, lấy gì làm nhân? Chư Tỷ-kheo, ái này lấy thọ làm duyên, lấy thọ làm tập khởi, lấy thọ làm chủng, lấy thọ làm nhân. Chư Tỷ-kheo, thọ này lấy gì làm duyên, lấy gì làm tập khởi, lấy gì làm chủng, lấy gì làm nhân? Chư Tỷ-kheo, thọ này lấy xúc làm duyên, lấy xúc làm tập khởi, lấy xúc làm chủng, lấy xúc làm nhân. Chư Tỷ-kheo, xúc này lấy gì làm duyên … lấy gì làm nhân? Chư Tỷ-kheo, xúc này lấy sáu nhập làm duyên … lấy sáu nhập làm nhân. Chư Tỷ-kheo, sáu nhập này lấy gì làm duyên … lấy gì làm nhân? Chư Tỷ-kheo, sáu nhập này lấy danh sắc làm duyên … lấy danh sắc làm nhân. Chư Tỷ-kheo, danh sắc này lấy gì làm duyên … lấy gì làm nhân? Chư Tỷ-kheo, danh sắc này lấy thức làm duyên … lấy thức làm nhân. Chư Tỷ-kheo, thức này lấy gì làm duyên … lấy gì làm nhân? Chư Tỷ-kheo, thức này lấy hành làm duyên … lấy hành làm nhân. Chư Tỷ-kheo, hành này lấy gì làm duyên … lấy gì làm nhân? Chư Tỷ-kheo, hành này lấy vô minh làm duyên … lấy vô minh làm nhân.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn11/pli/ms" target="_blank" rel="noopener">mn11:16.1–16.16</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn11/vi/minh_chau" target="_blank" rel="noopener">mn11/vi/minh_chau</a>)</span>
@@ -224,13 +240,14 @@ Cuối bài giảng, Thế Tôn truy nguyên bốn thủ theo chuỗi [duyên kh
 
 <img src="/images/posts/mn11-duyen-khoi-v1.webp" alt="Sơ đồ chuỗi duyên khởi trong MN11: bốn thủ ← ái ← thọ ← xúc ← sáu nhập ← danh sắc ← thức ← hành ← vô minh" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
-Chuỗi gồm chín mắt xích nối bốn thủ về tận vô minh: **bốn thủ ← ái (*taṇhā*) ← thọ (*vedanā*) ← xúc (*phassa*) ← sáu nhập (*saḷāyatana*) ← danh sắc (*nāmarūpa*) ← thức (*viññāṇa*) ← hành (*saṅkhāra*) ← vô minh (*avijjā*)**.
+Chuỗi gồm chín mắt xích nối bốn thủ về tận vô minh: **bốn thủ ← ái (<span class="deva" lang="pi-Deva">तण्हा</span> *taṇhā*) ← thọ (<span class="deva" lang="pi-Deva">वेदना</span> *vedanā*) ← xúc (*phassa*) ← sáu nhập (<span class="deva" lang="pi-Deva">सळायतन</span> *saḷāyatana*) ← danh sắc (<span class="deva" lang="pi-Deva">नामरूप</span> *nāmarūpa*) ← thức (*viññāṇa*) ← hành (<span class="deva" lang="pi-Deva">सङ्खार</span> *saṅkhāra*) ← vô minh (<span class="deva" lang="pi-Deva">अविज्जा</span> *avijjā*)**.
 
 ## Đoạn vô minh, minh sinh: không chấp thủ, chứng Niết-bàn
 
 Khi một Tỷ-kheo đã đoạn trừ vô minh và làm minh sinh khởi, vị ấy không còn chấp thủ bốn thủ; nhờ không chấp thủ nên không tháo động; nhờ không tháo động nên tự thân chứng [Niết-bàn](/tra-cuu/niet-ban/), và tuệ tri: "Sanh đã tận, phạm hạnh đã thành, việc nên làm đã làm, không còn trở lui trạng thái này nữa."
 
 <div class="kinh"><div class="kinh-head">Đoạn vô minh, minh sinh - MN11 17</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘यतो च खो, भिक्खवे, भिक्खुनो अविज्‍जा पहीना होति विज्‍जा उप्पन्‍ना, सो अविज्‍जाविरागा विज्‍जुप्पादा नेव कामुपादानं उपादियति, न दिट्ठुपादानं उपादियति, न सीलब्बतुपादानं उपादियति, न अत्तवादुपादानं उपादियति। अनुपादियं न परितस्सति, अपरितस्सं पच्‍चत्तञ्‍ञेव परिनिब्बायति। ‘खीणा जाति, वुसितं ब्रह्मचरियं, कतं करणीयं, नापरं इत्थत्ताया’ति पजानाती’’ति।</p>
 <p class="pali">Yato ca kho, bhikkhave, bhikkhuno avijjā pahīnā hoti vijjā uppannā, so avijjāvirāgā vijjuppādā neva kāmupādānaṁ upādiyati, na diṭṭhupādānaṁ upādiyati, na sīlabbatupādānaṁ upādiyati, na attavādupādānaṁ upādiyati. Anupādiyaṁ na paritassati, aparitassaṁ paccattaññeva parinibbāyati. ‘Khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyā’ti pajānātī”ti.</p>
 <p class="viet">Và Chư Tỷ-kheo, khi một Tỷ-kheo đã đoạn trừ vô minh, đã làm minh sanh khởi, vị ấy do vô minh được đoạn trừ, do minh sanh khởi, nên không chấp thủ dục thủ, không chấp thủ kiến thủ, không chấp thủ giới cấm thủ, không chấp thủ ngã luận thủ. Nhờ không chấp thủ nên không tháo động, nhờ không tháo động, nên tự thân chứng được Niết-bàn; vị ấy tuệ tri: “Sanh đã tận, phạm hạnh đã thành, việc nên làm đã làm, không còn trở lui trạng thái này nữa</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn11/pli/ms" target="_blank" rel="noopener">mn11:17.1–17.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn11/vi/minh_chau" target="_blank" rel="noopener">mn11/vi/minh_chau</a>)</span>
@@ -241,6 +258,7 @@ Khi một Tỷ-kheo đã đoạn trừ vô minh và làm minh sinh khởi, vị 
 Kinh khép lại bằng câu quen thuộc: chúng Tỷ-kheo hoan hỷ, tín thọ lời Thế Tôn dạy.
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MN11 17</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">इदमवोच भगवा। अत्तमना ते भिक्खू भगवतो भासितं अभिनन्दुन्ति।</p>
 <p class="pali">Idamavoca bhagavā. Attamanā te bhikkhū bhagavato bhāsitaṁ abhinandunti.</p>
 <p class="viet">Thế Tôn thuyết giảng như vậy. Các Tỷ-kheo ấy hoan hỷ, tín thọ lời dạy của Thế Tôn.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn11/pli/ms" target="_blank" rel="noopener">mn11:17.4–17.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn11/vi/minh_chau" target="_blank" rel="noopener">mn11/vi/minh_chau</a>)</span>
@@ -248,7 +266,7 @@ Kinh khép lại bằng câu quen thuộc: chúng Tỷ-kheo hoan hỷ, tín th�
 
 ## Giải thích
 
-**1. "Tiếng rống sư tử" không phải tự hào, mà là tuyên bố có căn cứ.** Nhan đề kinh dễ gây hiểu lầm rằng đạo Phật tự cho mình độc tôn. Nhưng kinh không dừng ở câu tuyên bố; nó lập tức tự đặt cho mình câu chất vấn của ngoại đạo ("dựa vào đâu?") rồi trả lời bằng pháp, bằng lý. "Chân chánh rống tiếng rống sư tử" (*sammā sīhanādaṁ nadatha*) — theo Chú giải — nghĩa là rống "với nhân, với phương pháp, bằng hành động", chứ không phải lớn tiếng suông.
+**1. "Tiếng rống sư tử" không phải tự hào, mà là tuyên bố có căn cứ.** Nhan đề kinh dễ gây hiểu lầm rằng đạo Phật tự cho mình độc tôn. Nhưng kinh không dừng ở câu tuyên bố; nó lập tức tự đặt cho mình câu chất vấn của ngoại đạo ("dựa vào đâu?") rồi trả lời bằng pháp, bằng lý. "Chân chánh rống tiếng rống sư tử" (<span class="deva" lang="pi-Deva">सम्मा सीहनादं नदथ</span> *sammā sīhanādaṁ nadatha*) — theo Chú giải — nghĩa là rống "với nhân, với phương pháp, bằng hành động", chứ không phải lớn tiếng suông.
 
 **2. Vì sao "Sa-môn" chỉ có trong giáo pháp này?** Chú giải (tr. 348–349) dẫn lời Phật dạy Subhadda trong [Kinh Đại Bát Niết-bàn](https://suttacentral.net/dn16): nơi nào không có Thánh đạo tám ngành, nơi đó không có Sa-môn thứ nhất đến thứ tư. "Sa-môn" ở đây là từ chỉ bốn Thánh quả (Tu-đà-hoàn đến A-la-hán), chứ không phải người mặc áo tu nói chung. Lời tuyên bố vì vậy là một mệnh đề về **con đường**, không phải về danh xưng hay giáo đoàn.
 
