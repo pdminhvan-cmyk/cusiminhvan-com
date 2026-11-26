@@ -18,10 +18,11 @@ draft: false
 
 ## Bối cảnh
 
-Kinh này rất ngắn — bản Hán vỏn vẹn 1137 chữ, nằm ở quyển 20 của *Trung A-hàm*, thuộc phẩm <span class="han">長壽王品</span> (phẩm Trường Thọ Vương), do ngài Tuệ Sỹ dịch. Khác với phần lớn kinh khác, cuộc đối thoại ở đây không xảy ra giữa một hội chúng đông đảo mà là một buổi "thăm riêng": Đức Phật ở nước Bà-kì-sấu (Pāḷi *Bhaggā*, giữa những người Bhagga), còn Tôn giả Mục-kiền-liên thì ở một nơi khác — làng Thiện tri thức (*Kallavāḷamutta*) thuộc nước Ma-kiệt-đà. Theo cước chú của dịch giả, đây là lúc Tôn giả vừa mới xuất gia; bảy ngày sau buổi dạy này, Ngài đắc quả A-la-hán. Vì vậy cảnh gà gật trong kinh là cảnh một hành giả còn đang vật lộn với những chướng ngại đầu đời tu.
+Kinh này rất ngắn — bản Hán vỏn vẹn 1137 chữ, nằm ở quyển 20 của *Trung A-hàm*, thuộc phẩm <span class="han">長壽王品</span> <span class="hanviet-inline">(trường thọ vương phẩm)</span> (phẩm Trường Thọ Vương), do ngài Tuệ Sỹ dịch. Khác với phần lớn kinh khác, cuộc đối thoại ở đây không xảy ra giữa một hội chúng đông đảo mà là một buổi "thăm riêng": Đức Phật ở nước Bà-kì-sấu (Pāḷi *Bhaggā*, giữa những người Bhagga), còn Tôn giả Mục-kiền-liên thì ở một nơi khác — làng Thiện tri thức (*Kallavāḷamutta*) thuộc nước Ma-kiệt-đà. Theo cước chú của dịch giả, đây là lúc Tôn giả vừa mới xuất gia; bảy ngày sau buổi dạy này, Ngài đắc quả A-la-hán. Vì vậy cảnh gà gật trong kinh là cảnh một hành giả còn đang vật lộn với những chướng ngại đầu đời tu.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 83 ¶1–2</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊婆耆瘦，在鼉山怖林鹿野園中。爾時，尊者大目揵連遊摩竭國，在善知識村中。於是，尊者大目揵連獨安靜處宴坐思惟而便睡眠。世尊遙知尊者大目揵連獨安靜處宴坐思惟而便睡眠。世尊知已，即入如其像定，以如其像定，猶若力士屈申臂頃，從婆耆瘦鼉山怖林鹿野園中忽沒不現，往摩竭國善知識村尊者大目揵連前。於是，世尊從定而寤，告曰：</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du bà kỳ sấu, tại đà sơn bố lâm lộc dã viên trung. Nhĩ thời, tôn giả đại Mục-kiền-liên du ma kiệt quốc, tại thiện tri thức thôn trung. Ư thị, tôn giả đại Mục-kiền-liên độc an tĩnh xứ yến tọa tư duy nhi tiện thụy miên. Thế Tôn dao tri tôn giả đại Mục-kiền-liên độc an tĩnh xứ yến tọa tư duy nhi tiện thụy miên. Thế Tôn tri dĩ, tức nhập như kỳ tượng định, dĩ như kỳ tượng định, do nhược lực sĩ khuất thân tý khoảnh, tùng bà kỳ sấu đà sơn bố lâm lộc dã viên trung hốt một bất hiện, vãng ma kiệt quốc thiện tri thức thôn tôn giả đại Mục-kiền-liên tiền. Ư thị, Thế Tôn tùng định nhi ngụ, cáo viết:</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại nước Bà-kì-sấu, ở rừng Bố trong núi Ngạc, trong vườn Lộc dã.</p>
 <p class="viet">Bấy giờ Tôn giả Đại Mục-kiền-liên ở tại nước Ma-kiệt-đà, trong làng Thiện tri thức. Lúc ấy, Tôn giả Đại Mục-kiền-liên sống riêng một mình nơi yên tĩnh, ngồi tĩnh tọa tư duy nhưng mắc phải chứng buồn ngủ. Đức Thế Tôn ở xa biết Tôn giả Đại Mục-kiền-liên sống riêng một mình nơi yên tĩnh, ngồi tĩnh tọa tư duy và mắc phải chứng buồn ngủ. Đức Thế Tôn biết như vậy, Ngài liền như vậy mà nhập định. Do định như vậy, trong khoảnh khắc, như người lực sĩ co duỗi cánh tay, từ Bà-kì-sấu, rừng Bố trong núi Ngạc, trong vườn Lộc dã, Đức Thế Tôn bỗng biến mất khỏi chỗ đó, qua đến nước Ma-kiệt-đà, thôn Thiện tri thức, trước mặt Tôn giả Đại Mục-kiền-liên. Rồi Đức Thế Tôn xuất định và nói rằng:</p>
@@ -36,6 +37,7 @@ Vừa xuất định, Thế Tôn gọi thẳng vào chỗ yếu, lặp lại hai
 
 <div class="kinh"><div class="kinh-head">Thế Tôn gọi Mục-kiền-liên - MA 83 ¶3</div><div class="kinh-body">
 <p class="han">「大目揵連！汝著睡眠。大目揵連！汝著睡眠。」尊者大目揵連白世尊曰：「唯然。世尊！」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Đại Mục-kiền-liên! Nhữ trước thụy miên. Đại Mục-kiền-liên! Nhữ trước thụy miên.” Tôn giả đại Mục-kiền-liên bạch Thế Tôn viết: “Duy nhiên. Thế Tôn!”</p>
 <p class="viet">Này Đại Mục-kiền-liên, ngươi đang bị buồn ngủ chi phối. Này Đại Mục-kiền-liên, ngươi đang bị buồn ngủ chi phối.”</p>
 <p class="viet">Tôn giả Đại Mục-kiền-liên bạch Thế Tôn:<br>“Quả thật vậy, bạch Đức Thế Tôn”.</p>
 <span class="kinh-cite">MA 83 - T26 0559c09–c10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma83/vi/tue_sy" target="_blank" rel="noopener">ma83/vi/tue_sy</a>)</span>
@@ -53,6 +55,7 @@ Cách nhẹ nhất: nếu một đề mục thiền (bản Hán: "sở tướng"
 
 <div class="kinh"><div class="kinh-head">Cách 1 — khung chung - MA 83 ¶4</div><div class="kinh-body">
 <p class="han">大目揵連！如所相著睡眠，汝莫修彼相，亦莫廣布，如是睡眠便可得滅。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đại Mục-kiền-liên! Như sở tương trước thụy miên, nhữ mạc tu bỉ tương, diệc mạc quảng bố, như thị thụy miên tiện khả đắc diệt.</p>
 <p class="viet">Này Đại Mục-kiền-liên, nếu như sở tướng nào gây buồn ngủ, ngươi chớ tu tập tướng ấy và cũng đừng phát triển nó. Như vậy, chứng buồn ngủ mới có thể được diệt trừ.</p>
 <span class="kinh-cite">MA 83 - T26 0559c11–c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma83/vi/tue_sy" target="_blank" rel="noopener">ma83/vi/tue_sy</a>)</span>
 </div></div>
@@ -71,7 +74,7 @@ Nếu còn buồn ngủ, hãy thọ trì pháp ấy mà tâm suy niệm, tâm su
 
 ### 5. Day hai lỗ tai
 
-Chuyển sang tác động thân: dùng hai tay day (bản Hán <span class="han">捫摸</span> — mằn mò; Pāḷi chỉ việc vặn hoặc kéo) hai lỗ tai cho tỉnh. *(Khung trích ở trên.)*
+Chuyển sang tác động thân: dùng hai tay day (bản Hán <span class="han">捫摸</span> <span class="hanviet-inline">(môn mạc)</span> — mằn mò; Pāḷi chỉ việc vặn hoặc kéo) hai lỗ tai cho tỉnh. *(Khung trích ở trên.)*
 
 ### 6. Dội nước lạnh
 
@@ -95,6 +98,7 @@ Cách cuối cùng, khi đã dùng hết các cách trên: cho phép thân nằm
 
 <div class="kinh"><div class="kinh-head">Cách 10 — nằm nghỉ chánh niệm - MA 83 ¶13</div><div class="kinh-body">
 <p class="han">當還入室，四疊優多羅僧以敷床上，襞僧伽梨作枕，右脇而臥，足足相累，心作明想，立正念正智，常欲起想。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương hoàn nhập thất, tứ điệp ưu đa la tăng dĩ phu sàng thượng, bích tăng-già-lê tác chẩm, hữu hiếp nhi ngọa, túc túc tương lụy, tâm tác minh tưởng, lập chính niệm chính trí, thường dục khởi tưởng.</p>
 <p class="viet">hãy trở vào thất, gấp y uất-đa-la-tăng bốn lớp trải trên giường, gấp tăng-già-lê làm gối, nằm hông bên phải, hai chân chồng lên nhau, khởi tưởng ánh sang, lập chánh niệm chánh trí và luôn luôn khởi ý tưởng muốn trỗi dậy.</p>
 <span class="kinh-cite">MA 83 - T26 0560a01–a04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma83/vi/tue_sy" target="_blank" rel="noopener">ma83/vi/tue_sy</a>)</span>
 </div></div>
@@ -122,6 +126,7 @@ Ngay trong lời dạy cách nằm nghỉ, Phật gài sẵn một lời răn: n
 
 <div class="kinh"><div class="kinh-head">Dẫn vào: đừng ham lạc, bàn về tụ hội - MA 83 ¶13</div><div class="kinh-body">
 <p class="han">大目揵連！莫計床樂眠臥安快，莫貪財利，莫著名譽。所以者何？我說一切法不可與會，亦說與會。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đại Mục-kiền-liên! Mạc kế sàng lạc miên ngọa an khoái, mạc tham tài lợi, mạc trước danh dự. Sở dĩ giả hà? Ngã thuyết nhất thiết pháp bất khả dữ hội, diệc thuyết dữ hội.</p>
 <p class="viet">đừng ham lạc thú giường nệm, đừng ham lạc thú ngủ nghỉ, đừng ham tài lợi, đừng đắm trước danh dự. Lý do vì sao? Vì Ta nói: ‘Tất cả pháp không nên tụ hội’, và cũng nói, ‘Nên tụ hội’.</p>
 <span class="kinh-cite">MA 83 - T26 0560a04–a06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma83/vi/tue_sy" target="_blank" rel="noopener">ma83/vi/tue_sy</a>)</span>
 </div></div>
@@ -130,6 +135,7 @@ Pháp **không nên tụ hội** là sự câu hội giữa đạo và tục. V�
 
 <div class="kinh"><div class="kinh-head">Pháp không nên tụ hội - MA 83 ¶14</div><div class="kinh-body">
 <p class="han">我說何法不可與會？大目揵連！若道俗法共合會者，我說此法不可與會。大目揵連！若道俗法共合會者，便多有所說，若多有所說者，則便有調，若有調者，便心不息。大目揵連！若心不息者，便心離定。大目揵連！是故我說不可與會。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã thuyết hà pháp bất khả dữ hội? Đại Mục-kiền-liên! Nhược đạo-tục pháp cộng hợp hội giả, ngã thuyết thử pháp bất khả dữ hội. Đại Mục-kiền-liên! Nhược đạo-tục pháp cộng hợp hội giả, tiện đa hữu sở thuyết, nhược đa hữu sở thuyết giả, tắc tiện hữu điều, nhược hữu điều giả, tiện tâm bất tức. Đại Mục-kiền-liên! Nhược tâm bất tức giả, tiện tâm ly định. Đại Mục-kiền-liên! Thị cố ngã thuyết bất khả dữ hội.</p>
 <p class="viet">Này Đại Mục-kiền-liên, Ta nói pháp gì không nên tụ hội? Này Đại Mục-kiền-liên, nếu pháp đạo và tục mà cùng tụ hội, Ta nói pháp này không nên tụ hội. Này Đại Mục-kiền-liên, nếu pháp đạo và tục mà cùng tụ hội thì có nhiều điều phải nói. Nếu có nhiều điều phải nói thì có trạo cử. Nếu có trạo cử thì tâm không tịch tĩnh. Này Đại Mục-kiền-liên, nếu tâm không tịch tĩnh thì tâm rời xa định. Này Đại Mục-kiền-liên, do đó Ta nói là không thể tụ hội.</p>
 <span class="kinh-cite">MA 83 - T26 0560a07–a12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma83/vi/tue_sy" target="_blank" rel="noopener">ma83/vi/tue_sy</a>)</span>
 </div></div>
@@ -138,6 +144,7 @@ Ngược lại, pháp **nên tụ hội** là ở chỗ rừng vắng không vi�
 
 <div class="kinh"><div class="kinh-head">Pháp nên tụ hội - MA 83 ¶15</div><div class="kinh-body">
 <p class="han">我說何法可與共會？大目揵連！彼無事處，我說此法可與共會，山林樹下空安靜處，高巖石室寂無音聲，遠離，無惡，無有人民，隨順宴坐。大目揵連！我說此法可與共會。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã thuyết hà pháp khả dữ cộng hội? Đại Mục-kiền-liên! Bỉ vô sự xứ, ngã thuyết thử pháp khả dữ cộng hội, sơn lâm thụ hạ không an tĩnh xứ, cao nham thạch thất tịch vô âm thanh, viễn ly, vô ác, vô hữu nhân dân, tùy thuận yến tọa. Đại Mục-kiền-liên! Ngã thuyết thử pháp khả dữ cộng hội.</p>
 <p class="viet">Này Đại Mục-kiền-liên, Ta nói pháp gì nên cùng tụ hội? Này Đại Mục-kiền-liên, ở nơi rừng vắng kia, Ta nói pháp này nên cùng tụ hội: núi rừng, dưới cây, chỗ an tĩnh không nhàn, núi cao, hang đá, vắng bặt âm thanh, viễn ly, không ác, không người, có thể tùy thuận mà tĩnh tọa. Này Đại Mục-kiền-liên, Ta nói pháp này nên cùng tụ hội.</p>
 <span class="kinh-cite">MA 83 - T26 0560a12–a16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma83/vi/tue_sy" target="_blank" rel="noopener">ma83/vi/tue_sy</a>)</span>
 </div></div>
@@ -148,6 +155,7 @@ Phật dặn tiếp về chuyện đi xin ăn. Trước khi vào làng, phải k
 
 <div class="kinh"><div class="kinh-head">Nhàm tởm lợi dưỡng khi khất thực - MA 83 ¶16</div><div class="kinh-body">
 <p class="han">「大目揵連！汝若入村行乞食者，當以厭利，厭供養、恭敬，汝若於利、供養、恭敬心作厭已，便入村乞食。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Đại Mục-kiền-liên! Nhữ nhược nhập thôn hành khất thực giả, đương dĩ yếm lợi, yếm cúng dường, cung kính, nhữ nhược ư lợi, cúng dường, cung kính tâm tác yếm dĩ, tiện nhập thôn khất thực.</p>
 <p class="viet">nếu ngươi đi vào làng khất thực, hãy nhàm tởm lợi lộc, nhàm tởm sự cúng dường, cung kính. Đối với lợi lộc, cúng dường, cung kính, khi tâm ngươi đã phát khởi sự nhàm tởm rồi mới vào làng khất thực.</p>
 <span class="kinh-cite">MA 83 - T26 0560a16–a19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma83/vi/tue_sy" target="_blank" rel="noopener">ma83/vi/tue_sy</a>)</span>
 </div></div>
@@ -156,6 +164,7 @@ Lại dặn: đừng đem "ý cao đại" vào làng. Vì nhà trưởng giả c
 
 <div class="kinh"><div class="kinh-head">Đừng đem ý cao đại - MA 83 ¶17</div><div class="kinh-body">
 <p class="han">莫以高大意入村乞食。所以者何？諸長者家有如是事，比丘來乞食，令長者不作意，比丘便作是念：『誰壞我長者家？所以者何？我入長者家，長者不作意。』因是生憂，因憂生調，因調生心不息，因心不息，心便離定。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Mạc dĩ cao đại ý nhập thôn khất thực. Sở dĩ giả hà? Chư trưởng giả gia hữu như thị sự, Tỳ-kheo lai khất thực, lệnh trưởng giả bất tác ý, Tỳ-kheo tiện tác thị niệm: ‘Thùy hoại ngã trưởng giả gia? Sở dĩ giả hà? Ngã nhập trưởng giả gia, trưởng giả bất tác ý.’ Nhân thị sinh ưu, nhân ưu sinh điều, nhân điều sinh tâm bất tức, nhân tâm bất tức, tâm tiện ly định.</p>
 <p class="viet">đừng đem ý cao đại mà vào làng khất thực. Vì sao? Vì nhà trưởng giả có công việc gì đó, Tỳ-kheo đến khất thực khiến trưởng giả không chú ý. Tỳ-kheo liền nghĩ rằng: ‘Ai phá hoại ta ở nhà trưởng giả? Vì sao? Vì ta vào nhà trưởng giả khất thực mà trưởng giả không chú ý”. Nhân đó sanh ưu sầu, nhân ưu sầu mà sanh trạo cử, nhân trạo cử mà tâm không tịch tĩnh, nhân tâm không tịch tĩnh nên tâm rời xa định.</p>
 <span class="kinh-cite">MA 83 - T26 0560a19–a24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma83/vi/tue_sy" target="_blank" rel="noopener">ma83/vi/tue_sy</a>)</span>
 </div></div>
@@ -166,6 +175,7 @@ Chỗ cuối của lời khuyên là về cách giảng pháp. Thứ nhất: đ�
 
 <div class="kinh"><div class="kinh-head">Thuyết pháp đừng vì tranh luận - MA 83 ¶18</div><div class="kinh-body">
 <p class="han">汝說法時莫以諍說，若諍說者，便多有所說，因多說故，則便生調，因生調故，便心不息，因心不息故，便心離定。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ thuyết pháp thời mạc dĩ tránh thuyết, nhược tránh thuyết giả, tiện đa hữu sở thuyết, nhân đa thuyết cố, tắc tiện sinh điều, nhân sinh điều cố, tiện tâm bất tức, nhân tâm bất tức cố, tiện tâm ly định.</p>
 <p class="viet">khi ngươi thuyết pháp, đừng vì tranh luận. Nếu có tranh luận thì có nhiều lời, nhân nhiều lời mà có trạo cử, nhân trạo cử mà tâm không tịch tĩnh, nhân tâm không tịch tĩnh nên tâm rời xa định.</p>
 <span class="kinh-cite">MA 83 - T26 0560a24–a27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma83/vi/tue_sy" target="_blank" rel="noopener">ma83/vi/tue_sy</a>)</span>
 </div></div>
@@ -174,6 +184,7 @@ Thứ hai, về khí lực khi giảng: đừng nói to, nói mạnh "như sư t
 
 <div class="kinh"><div class="kinh-head">Hạ ý thuyết pháp - MA 83 ¶19–20</div><div class="kinh-body">
 <p class="han">汝說法時莫強，說法如師子。大目揵連！汝說法時，下意說法，捨力、滅力、破壞於力，當以不強，說法如師子。大目揵連！當學如是。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ thuyết pháp thời mạc cường, thuyết pháp như sư tử. Đại Mục-kiền-liên! Nhữ thuyết pháp thời, hạ ý thuyết pháp, xả lực, diệt lực, phá hoại ư lực, đương dĩ bất cường, thuyết pháp như sư tử. Đại Mục-kiền-liên! Đương học như thị.”</p>
 <p class="viet">khi ngươi thuyết pháp đừng nói to, nói mạnh, như sư tử. Này Đại Mục-kiền-liên, khi ngươi thuyết pháp hãy hạ ý mà thuyết pháp, không ráng sức, tiêu diệt sức, dẹp bỏ sức, hãy thuyết pháp bằng sự không dùng cường lực, như sư tử.</p>
 <p class="viet">“Này Đại Mục-kiền-liên, hãy học như vậy”.</p>
 <span class="kinh-cite">MA 83 - T26 0560a27–0560b01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma83/vi/tue_sy" target="_blank" rel="noopener">ma83/vi/tue_sy</a>)</span>
@@ -185,6 +196,7 @@ Nghe xong, Tôn giả không dừng ở chuyện trừ buồn ngủ mà hỏi th
 
 <div class="kinh"><div class="kinh-head">Mục-kiền-liên thưa hỏi - MA 83 ¶21–22</div><div class="kinh-body">
 <p class="han">爾時，尊者大目揵連即從坐起，偏袒著衣，叉手向佛，白曰：「世尊！云何比丘得至究竟，究竟白淨、究竟梵行、究竟梵行訖？」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả đại Mục-kiền-liên tức tùng tọa khởi, thiên đản trước y, xoa thủ hướng Phật, bạch viết: “Thế Tôn! Vân hà Tỳ-kheo đắc chí cứu cánh, cứu cánh bạch tịnh, cứu cánh phạm hạnh, cứu cánh phạm hạnh ngật?”</p>
 <p class="viet">Bấy giờ Tôn giả Đại Mục-kiền-liên rời chỗ ngồi đứng dậy, trịch áo vai phải, chắp tay hướng Phật, bạch rằng:</p>
 <p class="viet">Bạch Đức Thế Tôn, thế nào là Tỳ-kheo đến chỗ cứu cánh, cứu cánh bạch tịnh, cứu cánh phạm hạnh và cứu cánh phạm hạnh cùng tột?”</p>
 <span class="kinh-cite">MA 83 - T26 0560b01–b04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma83/vi/tue_sy" target="_blank" rel="noopener">ma83/vi/tue_sy</a>)</span>
@@ -196,6 +208,7 @@ Nghe xong, Tôn giả không dừng ở chuyện trừ buồn ngủ mà hỏi th
 
 <div class="kinh"><div class="kinh-head">Quán thọ đến Niết-bàn - MA 83 ¶23</div><div class="kinh-body">
 <p class="han">比丘若覺樂、覺苦、覺不苦不樂者，彼此覺觀無常、觀興衰、觀斷、觀無欲、觀滅、觀捨。彼此覺觀無常、觀興衰、觀斷、觀無欲、觀滅、觀捨已，不受此世；因不受世已，便不疲勞；因不疲勞已，便般涅槃，生已盡，梵行已立，所作已辦，不更受有，知如真。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo nhược giác lạc, giác khổ, giác bất khổ bất lạc giả, bỉ thử giác quán vô thường, quán hưng suy, quán đoạn, quán vô dục, quán diệt, quán xả. Bỉ thử giác quán vô thường, quán hưng suy, quán đoạn, quán vô dục, quán diệt, quán xả dĩ, bất thọ thử thế; nhân bất thọ thế dĩ, tiện bất bì lao; nhân bất bì lao dĩ, tiện Bát-niết-bàn, sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh thọ hữu, tri như chân.</p>
 <p class="viet">Tỳ-kheo khi đã thọ lạc, cảm thọ khổ, cảm thọ không lạc không khổ, vị ấy ở nơi các cảm thọ này mà quán vô thường, quán hưng suy, quán đoạn, quán vô dục, quán diệt, quán xả. Sau khi ở nơi các cảm thọ này mà quán vô thường, quán hưng suy, quán đoạn, quán vô dục, quán diệt, quán xả, vị ấy không chấp thủ cái gì cả trong đời này, do không chấp gì thủ đời này mà không bị nhọc nhằn, do không bị nhọc nhằn nên nhập Niết-bàn, biết một cách như thật rằng: ‘Sự sanh đã dứt, phạm hạnh đã vững, điều đáng làm đã làm xong, không còn tái sanh nữa’.</p>
 <span class="kinh-cite">MA 83 - T26 0560b04–b10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma83/vi/tue_sy" target="_blank" rel="noopener">ma83/vi/tue_sy</a>)</span>
 </div></div>
@@ -204,6 +217,7 @@ Và Phật chốt lại: chính như vậy là Tỳ-kheo đạt đến chỗ c�
 
 <div class="kinh"><div class="kinh-head">Chốt lại cứu cánh phạm hạnh - MA 83 ¶24</div><div class="kinh-body">
 <p class="han">如是比丘得至究竟，究竟白淨、究竟梵行、究竟梵行訖。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị Tỳ-kheo đắc chí cứu cánh, cứu cánh bạch tịnh, cứu cánh phạm hạnh, cứu cánh phạm hạnh ngật.”</p>
 <p class="viet">như vậy là Tỳ-kheo đạt đến chỗ cứu cánh, cứu cánh bạch tịnh, cứu cánh phạm hạnh và cứu cánh phạm hạnh cùng tột”.</p>
 <span class="kinh-cite">MA 83 - T26 0560b10–b12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma83/vi/tue_sy" target="_blank" rel="noopener">ma83/vi/tue_sy</a>)</span>
 </div></div>
@@ -214,6 +228,7 @@ Bài kinh khép lại gọn gàng bằng công thức hoan hỷ quen thuộc: Ph
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MA 83 ¶25</div><div class="kinh-body">
 <p class="han">佛說如是。尊者大目揵連聞佛所說，歡喜奉行。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Tôn giả đại Mục-kiền-liên văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy. Tôn giả Đại Mục-kiền-liên nghe Phật thuyết, hoan hỷ phụng hành.</p>
 <span class="kinh-cite">MA 83 - T26 0560b12–b13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma83/vi/tue_sy" target="_blank" rel="noopener">ma83/vi/tue_sy</a>)</span>
 </div></div>
@@ -229,7 +244,7 @@ Chỗ sâu nhất nằm ở câu trả lời cuối. Khi Tôn giả hỏi về c
 ## Đối chiếu các tạng
 
 - **Bản Pāḷi tương đương đầy đủ:** không phải MN37, mà là **AN 7.61** — *Pacalāyamānasutta* ("Kinh Gà Gật / Nodding"), thuộc Chương Bảy Pháp của [Tăng Chi Bộ](https://suttacentral.net/an7.61/pli/ms). Bản này kể trọn cùng một cuộc gặp (Phật dạy Mục-kiền-liên cách trừ buồn ngủ, bàn về tụ hội, khất thực, thuyết pháp, rồi câu hỏi về ái tận giải thoát). Đây là bản ngoài kho corpus của trang nên **chưa đối chiếu từng câu**; về đại thể, khung và thứ tự trùng khớp với MA83.
-- **Bản Hán độc lập:** **T 47** <span class="han">離睡經</span> (*Kinh Lìa Ngủ*, Taishō i 837a) — một bản dịch Hán khác của cùng bài kinh, cũng **chưa đối chiếu** trong khuôn khổ bài này.
+- **Bản Hán độc lập:** **T 47** <span class="han">離睡經</span> <span class="hanviet-inline">(ly thụy kinh)</span> (*Kinh Lìa Ngủ*, Taishō i 837a) — một bản dịch Hán khác của cùng bài kinh, cũng **chưa đối chiếu** trong khuôn khổ bài này.
 - **Song tạng một phần (đã đăng):** **MN37** - [Tiểu Kinh Đoạn Tận Ái](/blog/mn37-tieu-kinh-doan-tan-ai-culatanhasankhaya/) (*Cūḷataṇhāsaṅkhaya Sutta*). SuttaCentral xếp MN37 là bản tương đương của **riêng đoạn cuối** MA83 (phần cứu cánh phạm hạnh / ái tận giải thoát, ¶23–24), chứ không phải cả bài. Công thức quán thọ ở MA83 ¶23 chính là lời Phật đáp Thiên chủ Sakka mở đầu MN37; nhưng MN37 dựng quanh câu ấy một khung tự sự hoàn toàn khác (Sakka hỏi, Mục-kiền-liên lên cõi trời Ba mươi ba rung chuyển Tối Thắng Điện để thử lại), còn MA83 đặt câu ấy ở cuối một bài dạy về buồn ngủ. Vì vậy hai bài **chỉ trùng ở lõi giáo lý sau cùng**, khác hẳn bối cảnh và toàn bộ phần thân.
 - **Bản Hán tăng-nhất tương đương đoạn cuối:** **EA 19.3** <span class="han">斷愛</span> ("Lời khuyến thỉnh của Thiên Đế Thích"), thuộc *Tăng Nhất A-hàm* — cũng ứng với đoạn ái tận giải thoát; **chưa đối chiếu**.
 
