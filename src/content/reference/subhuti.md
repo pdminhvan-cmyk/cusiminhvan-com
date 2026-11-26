@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Subhūti", "Tu-bồ-đề", "Subhuti", "須菩提"]
 summary: "Vị Tỷ-kheo được Đức Phật nêu trong MN139 là người đang đi con đường vô tránh; theo Chú giải, ngài đứng đầu các vị sống vô tránh và các vị xứng đáng thọ nhận cúng dường."
 posts:
+  - slug: "phap-hoa-04-pham-tin-giai-t262"
+    title: "Kinh Pháp Hoa phẩm 4: Phẩm Tín Giải - Người con cùng khổ (T262)"
   - slug: "kim-cang-bat-nha-05-nhu-mong-huyen-t235"
     title: "Kinh Kim Cang Bát-nhã (T235) - Bài 5: Như mộng, như huyễn"
   - slug: "kim-cang-bat-nha-04-cuu-canh-vo-nga-t235"
