@@ -4,6 +4,8 @@ type: tac-pham
 aliases: ["大方廣圓覺修多羅了義經","Đại Phương Quảng Viên Giác Tu-đa-la Liễu Nghĩa Kinh","Viên Giác Kinh","圓覺經"]
 summary: "Đại Phương Quảng Viên Giác Tu-đa-la Liễu Nghĩa Kinh - kinh Đại Thừa 1 quyển 12 chương, Phật-đà-đa-la dịch đời Đường (T842). Mười hai vị Bồ-tát lần lượt hỏi về tánh giác tròn đủ, vô minh như hoa đốm trong hư không, và các phương tiện tu Chỉ - Quán - Thiền na."
 posts:
+  - slug: "vien-giac-03-chuong-pho-nhan-t842"
+    title: "Kinh Viên Giác chương 3: Phổ Nhãn - Quán thân tứ đại, mài gương hết bụi (T842)"
   - slug: "vien-giac-02-chuong-pho-hien-t842"
     title: "Kinh Viên Giác chương 2: Phổ Hiền - Lấy huyễn tu huyễn, củi hết lửa tắt (T842)"
   - slug: "vien-giac-01-chuong-van-thu-su-loi-t842"
