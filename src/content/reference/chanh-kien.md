@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["Chánh kiến", "sammādiṭṭhi", "正見"]
 summary: "Chi thứ nhất của Bát Chánh Đạo: cái thấy đúng — biết tà là tà, chánh là chánh; trong MN117 là chi “đi hàng đầu” của cả con đường."
 posts:
+  - slug: "phap-hoa-27-pham-dieu-trang-nghiem-vuong-t262"
+    title: "Kinh Pháp Hoa phẩm 27: Phẩm Diệu Trang Nghiêm Vương Bổn Sự - Thiện tri thức là nhân duyên lớn (T262)"
   - slug: "thap-thien-nghiep-dao-t600"
     title: "Kinh Thập Thiện Nghiệp Đạo (T600) - Mười nghiệp lành là mặt đất của mọi pháp"
   - slug: "sa1042-kinh-be-la-ma"

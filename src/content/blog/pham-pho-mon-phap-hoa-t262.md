@@ -148,6 +148,7 @@ Trong Kinh Pháp Hoa, phẩm này đứng trong nhóm các phẩm về hạnh ng
 ## Đọc tiếp
 
 - Phẩm trước: [Kinh Pháp Hoa - Phẩm Diệu Âm Bồ-tát (phẩm 24/28)](/blog/phap-hoa-24-pham-dieu-am-t262/)
+- Phẩm sau: [Kinh Pháp Hoa - Phẩm Đà-la-ni (phẩm 26/28)](/blog/phap-hoa-26-pham-da-la-ni-t262/)
 
 ## Mục lục Kinh Pháp Hoa
 
@@ -176,6 +177,6 @@ Trong Kinh Pháp Hoa, phẩm này đứng trong nhóm các phẩm về hạnh ng
 23. [Phẩm 23. Dược Vương Bồ-tát Bổn Sự](/blog/phap-hoa-23-pham-duoc-vuong-t262/)
 24. [Phẩm 24. Diệu Âm Bồ-tát](/blog/phap-hoa-24-pham-dieu-am-t262/)
 25. **Phẩm 25. Phổ Môn** (bài này)
-26. Phẩm 26. Đà-la-ni *(sắp đăng)*
-27. Phẩm 27. Diệu Trang Nghiêm Vương Bổn Sự *(sắp đăng)*
-28. Phẩm 28. Phổ Hiền Bồ-tát Khuyến Phát *(sắp đăng)*
+26. [Phẩm 26. Đà-la-ni](/blog/phap-hoa-26-pham-da-la-ni-t262/)
+27. [Phẩm 27. Diệu Trang Nghiêm Vương Bổn Sự](/blog/phap-hoa-27-pham-dieu-trang-nghiem-vuong-t262/)
+28. [Phẩm 28. Phổ Hiền Bồ-tát Khuyến Phát](/blog/phap-hoa-28-pham-pho-hien-khuyen-phat-t262/)
