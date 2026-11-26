@@ -1630,7 +1630,7 @@
 "諳":{"tc":["am"],"readings":["am"],"chosen":"am","source":"thieuchuu"},
 "鋤":{"tc":["sừ"],"readings":["sừ"],"chosen":"sừ","source":"thieuchuu"},
 "沃":{"tc":["ốc"],"readings":["ốc","óc"],"chosen":"ốc","source":"thieuchuu"},
-"溉":{"readings":["cái","khái"],"chosen":"cái","source":"hvdic","pending":"đa âm ngoài bảng (hvdic: cái/khái)","hvdicTried":"2026-11-26","hvdic":["cái","khái"]},
+"溉":{"readings":["cái","khái"],"chosen":"cái","source":"hvdic","hvdicTried":"2026-11-26","hvdic":["cái","khái"],"pending":"đa âm ngoài bảng"},
 "禾":{"tc":["hòa"],"readings":["hòa"],"chosen":"hòa","source":"thieuchuu"},
 "權":{"tc":["quyền"],"readings":["quyền"],"chosen":"quyền","source":"thieuchuu"},
 "茂":{"tc":["mậu"],"readings":["mậu"],"chosen":"mậu","source":"thieuchuu"},

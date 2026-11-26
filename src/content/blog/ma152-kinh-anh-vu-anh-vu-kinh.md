@@ -12,18 +12,19 @@ source: "SuttaCentral — MA 152 鸚鵡經 (Taishō T26, tr. 666c–670a) + bả
 draft: false
 ---
 
-> **Tóm tắt nhanh:** <span class="han">鸚鵡經</span> (*Kinh Anh Vũ*) là bài **Trung A-hàm 152** của Hán tạng, tương đương [Kinh Subha (MN99)](/blog/mn99-kinh-subha-subha/). Tại [Vương Xá](/tra-cuu/vuong-xa/), trong rừng Trúc (vườn Ca-lan-đa), thanh niên Bà-la-môn Anh Vũ Ma-nạp Đô-đề Tử (<span class="han">鸚鵡摩納都題子</span>, Pāḷi: [Subha Todeyyaputta](/tra-cuu/subha/)) đến hỏi [Đức Phật](/tra-cuu/duc-phat/) hai điều: phải chăng chỉ người tại gia mới "hiểu biết đúng pháp" và mới có công đức lớn? Thế Tôn đáp "sự kiện không nhất định", chuyển trọng tâm từ **vị thế** sang **tà hạnh hay chánh hạnh**. Khi Anh Vũ kể **năm pháp tạo phước** của Bà-la-môn (chân đế, tụng tập, nhiệt hành, khổ hạnh, phạm hạnh), Thế Tôn vạch ra không một ai — kể cả mười Bà-la-môn cổ — từng tự chứng quả của chúng, nên lời ấy như một **đám người mù dắt nhau**. Anh Vũ nổi giận, viện dẫn thầy [Phất-ca-sa-sa-la](/tra-cuu/phat-ca-sa-sa-la/); Thế Tôn dùng ví dụ **người mù bẩm sinh** và **năm pháp che lấp tâm** để chỉ ra cái sai. Cuối cùng Ngài chuyển năm pháp thành chuyện **từ tâm mà khởi**, dạy [tứ vô lượng tâm](/tra-cuu/tu-vo-luong-tam/) đưa đến làm Trời và [Phạm thiên](/tra-cuu/pham-thien/). Anh Vũ xin quy y [Tam Bảo](/tra-cuu/tam-bao/).
+> **Tóm tắt nhanh:** <span class="han">鸚鵡經</span> <span class="hanviet-inline">(Anh Vũ kinh)</span> (*Kinh Anh Vũ*) là bài **Trung A-hàm 152** của Hán tạng, tương đương [Kinh Subha (MN99)](/blog/mn99-kinh-subha-subha/). Tại [Vương Xá](/tra-cuu/vuong-xa/), trong rừng Trúc (vườn Ca-lan-đa), thanh niên Bà-la-môn Anh Vũ Ma-nạp Đô-đề Tử (<span class="han">鸚鵡摩納都題子</span>, Pāḷi: [Subha Todeyyaputta](/tra-cuu/subha/)) đến hỏi [Đức Phật](/tra-cuu/duc-phat/) hai điều: phải chăng chỉ người tại gia mới "hiểu biết đúng pháp" và mới có công đức lớn? Thế Tôn đáp "sự kiện không nhất định", chuyển trọng tâm từ **vị thế** sang **tà hạnh hay chánh hạnh**. Khi Anh Vũ kể **năm pháp tạo phước** của Bà-la-môn (chân đế, tụng tập, nhiệt hành, khổ hạnh, phạm hạnh), Thế Tôn vạch ra không một ai — kể cả mười Bà-la-môn cổ — từng tự chứng quả của chúng, nên lời ấy như một **đám người mù dắt nhau**. Anh Vũ nổi giận, viện dẫn thầy [Phất-ca-sa-sa-la](/tra-cuu/phat-ca-sa-sa-la/); Thế Tôn dùng ví dụ **người mù bẩm sinh** và **năm pháp che lấp tâm** để chỉ ra cái sai. Cuối cùng Ngài chuyển năm pháp thành chuyện **từ tâm mà khởi**, dạy [tứ vô lượng tâm](/tra-cuu/tu-vo-luong-tam/) đưa đến làm Trời và [Phạm thiên](/tra-cuu/pham-thien/). Anh Vũ xin quy y [Tam Bảo](/tra-cuu/tam-bao/).
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN99 - Kinh Subha (Subha Sutta)](/blog/mn99-kinh-subha-subha/). Khác lớn nhất: bản Hán đặt ở **Vương Xá** (không phải Xá-vệ), thêm đoạn hỏi về **sinh làm Trời** trước khi hỏi về Phạm thiên, và **kết ngay ở lời quy y của Anh Vũ** — không có đoạn Bà-la-môn Jānussoṇi thốt lời cảm hứng như bản Pāḷi.
 
 ## Bối cảnh
 
-Kinh thuộc **phẩm Phạm Chí** (<span class="han">梵志品</span>) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">鸚鵡經第一竟（四千五百六十一字）</span> — "hết Kinh Anh Vũ, bài thứ nhất (4.561 chữ)". Nơi thuyết là thành [Vương Xá](/tra-cuu/vuong-xa/) (<span class="han">王舍城</span>, Rājagaha), trong rừng Trúc, vườn Ca-lan-đa (<span class="han">竹林加蘭哆園</span>, Veḷuvana Kalandakanivāpa) — khác với bản Pāḷi MN99 đặt ở Xá-vệ, Kỳ-đà-lâm.
+Kinh thuộc **phẩm Phạm Chí** (<span class="han">梵志品</span> <span class="hanviet-inline">(phạm chí phẩm)</span>) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">鸚鵡經第一竟（四千五百六十一字）</span> <span class="hanviet-inline">(Anh Vũ kinh đệ nhất cánh (tứ thiên ngũ bách lục thập nhất tự))</span> — "hết Kinh Anh Vũ, bài thứ nhất (4.561 chữ)". Nơi thuyết là thành [Vương Xá](/tra-cuu/vuong-xa/) (<span class="han">王舍城</span> <span class="hanviet-inline">(Vương Xá thành)</span>, Rājagaha), trong rừng Trúc, vườn Ca-lan-đa (<span class="han">竹林加蘭哆園</span> <span class="hanviet-inline">(trúc Lâm gia lan đa viên)</span>, Veḷuvana Kalandakanivāpa) — khác với bản Pāḷi MN99 đặt ở Xá-vệ, Kỳ-đà-lâm.
 
 Nhân vật chính mang một tên ba phần: **Anh Vũ** (<span class="han">鸚鵡</span>, "chim vẹt") là tên riêng; **Ma-nạp** (<span class="han">摩納</span>, phiên âm *māṇava*) nghĩa là thanh niên Bà-la-môn đang theo học; **Đô-đề Tử** (<span class="han">都題子</span>) là "con của Đô-đề" (Todeyya). Đây cũng là nhân vật Subha Todeyyaputta trong bản Pāḷi; kinh không gọi "Subha" mà dùng tên "Anh Vũ". Suốt bài, Anh Vũ gọi Phật là "Cù-đàm" (<span class="han">瞿曇</span>), cách xưng hô của người ngoài đạo, cho đến gần cuối mới đổi sang "Thế Tôn", "Thiện Thệ".
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 152 ¶1–2</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊王舍城，在竹林加蘭哆園。爾時，鸚鵡摩納都題子少有所為，往至王舍城，寄宿居士家。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Vương Xá thành, tại Trúc Lâm gia lan đa viên. Nhĩ thời, Anh Vũ Ma-nạp Đô-đề tử thiểu hữu sở vi, vãng chí Vương Xá thành, ký túc cư sĩ gia.</p>
 <p class="viet">Tôi nghe như vầy.</p>
 <p class="viet">Một thời Phật trú thành Vương xá, ở trong rừng Trúc, vườn Ca-lan-đa.</p>
 <p class="viet">Bấy giờ, Ma-nạp Anh Vũ, con trai ông Đô-đề, có một ít việc phải làm nên đến trọ tại nhà một người cư sĩ trong thành Vương xá. Tại đây, Ma-nạp Anh Vũ con trai ông Đô-đề nói với người cư sĩ mà mình ngủ trọ:</p>
@@ -34,6 +35,7 @@ Có việc phải làm nên Anh Vũ đến trọ nhà một cư sĩ trong thành
 
 <div class="kinh"><div class="kinh-head">Gặp Thế Tôn - MA 152 ¶7–9</div><div class="kinh-body">
 <p class="han">於是，鸚鵡摩納從所寄宿居士家出，往詣竹林加蘭哆園。鸚鵡摩納遙見世尊在樹林間，端政姝好，猶星中月，光耀煒曄，晃若金山，相好具足，威神巍巍，諸根寂定，無有蔽礙，成就調御，息心靜默。見已，便前往詣佛所，共相問訊，却坐一面，白曰：「瞿曇！欲有所問，聽乃敢陳？」世尊告曰：「恣汝所問。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Anh Vũ Ma-nạp tùng sở ký túc cư sĩ gia xuất, vãng nghệ Trúc Lâm gia lan đa viên. Anh Vũ Ma-nạp dao kiến Thế Tôn tại thụ lâm gian, đoan chính xu hảo, do tinh trung nguyệt, quang diệu vĩ diệp, hoảng nhược kim sơn, tướng hảo cụ túc, uy thần nguy nguy, chư căn tịch định, vô hữu tế ngại, thành tựu điều ngự, tức tâm tĩnh mặc. Kiến dĩ, tiện tiền vãng nghệ Phật sở, cộng tương vấn tấn, khước tọa nhất diện, bạch viết: “Cù-đàm! Dục hữu sở vấn, thính nãi cảm trần?” Thế Tôn cáo viết: “Tứ nhữ sở vấn.</p>
 <p class="viet">Khi ấy, Ma-nạp Anh Vũ liền rời khỏi chỗ trọ, nhà cư sĩ, thẳng đến rừng Trúc, vườn Ca-lan-đa. Ma-nạp Anh Vũ từ xa trông thấy Đức Thế Tôn ở giữa rừng cây, tướng mạo đoan chánh, đẹp đẽ khác thường, như ánh trăng giữa rừng sao sáng chói, lóng lánh như khối núi vàng, đầy đủ tướng tốt, vòi vọi oai nghi, các căn vắng lặng, an định, không một mảy may ngăn ngại, hoàn toàn tự chế ngự, lắng tâm tĩnh mặc.</p>
 <p class="viet">Sau khi thấy như thế, Ma-nạp liền đến trước Phật và bạch:<br>“Bạch Cù-đàm, con có điều muốn hỏi, mong Ngài nghe cho con mới dám trình bày.”</p>
 <p class="viet">“Này Ma-nạp, muốn hỏi, cứ tùy ý.”</p>
@@ -44,10 +46,11 @@ Có việc phải làm nên Anh Vũ đến trọ nhà một cư sĩ trong thành
 
 ## Tại gia hay xuất gia: "sự kiện không nhất định"
 
-Câu hỏi thứ nhất của Anh Vũ lặp lại một chủ trương quen thuộc của Bà-la-môn: chỉ người **tại gia** mới "được hiểu biết tốt, biết đúng như pháp", người xuất gia thì không. Thế Tôn không gật cũng không lắc: Ngài đáp "**sự kiện đó không nhất định**" (<span class="han">此事不定</span>) — đúng tinh thần phân tích mà bản Pāḷi gọi là *vibhajjavāda*.
+Câu hỏi thứ nhất của Anh Vũ lặp lại một chủ trương quen thuộc của Bà-la-môn: chỉ người **tại gia** mới "được hiểu biết tốt, biết đúng như pháp", người xuất gia thì không. Thế Tôn không gật cũng không lắc: Ngài đáp "**sự kiện đó không nhất định**" (<span class="han">此事不定</span> <span class="hanviet-inline">(thử sự bất định)</span>) — đúng tinh thần phân tích mà bản Pāḷi gọi là *vibhajjavāda*.
 
 <div class="kinh"><div class="kinh-head">Câu hỏi thứ nhất - MA 152 ¶10–11</div><div class="kinh-body">
 <p class="han">瞿曇！如我所聞，若在家者，便得善解，則知如法，出家學道者，則不然也。我問瞿曇此事云何？」世尊告曰：「此事不定。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cù-đàm! Như ngã sở văn, nhược tại gia giả, tiện đắc thiện giải, tắc tri như pháp, xuất gia học đạo giả, tắc bất nhiên dã. Ngã vấn Cù-đàm thử sự vân hà?” Thế Tôn cáo viết: “Thử sự bất định.</p>
 <p class="viet">“Bạch Cù-đàm, như con được nghe, ‘Nếu sống tại gia thì được hiểu biết tốt, biết đúng như pháp. Người xuất gia học đạo thì không như vậy.’ Con xin hỏi Cù-đàm, việc đó như thế nào?”</p>
 <p class="viet">“Này Ma-nạp, sự kiện đó không nhất định.”</p>
 <span class="kinh-cite">MA 152 - T26 0667a18–a21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
@@ -57,6 +60,7 @@ Câu hỏi thứ nhất của Anh Vũ lặp lại một chủ trương quen thu�
 
 <div class="kinh"><div class="kinh-head">Tà hạnh và chánh hạnh - MA 152 ¶14–16</div><div class="kinh-body">
 <p class="han">摩納！若有在家及出家學道行邪行者，我不稱彼。所以者何？若有在家及出家學道行邪行者，不得善解，不知如法。是故，摩納！若有在家及出家學道行邪行者，我不稱彼。摩納！若有在家及出家學道行正行者，我稱說彼。所以者何？若有在家及出家學道行正行者，必得善解，則知如法。是故，摩納！若有在家及出家學道行正行者，我稱說彼。摩納！我如是說，說此二法，如是分別，如是顯示。若有沙門梵志有力堅固深入，一向專著，而說此為真諦，餘者虛妄。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ma-nạp! Nhược hữu tại gia cập xuất gia học đạo hành tà hành giả, ngã bất xưng bỉ. Sở dĩ giả hà? Nhược hữu tại gia cập xuất gia học đạo hành tà hành giả, bất đắc thiện giải, bất tri như pháp. Thị cố, Ma-nạp! Nhược hữu tại gia cập xuất gia học đạo hành tà hành giả, ngã bất xưng bỉ. Ma-nạp! Nhược hữu tại gia cập xuất gia học đạo hành chính hạnh giả, ngã xưng thuyết bỉ. Sở dĩ giả hà? Nhược hữu tại gia cập xuất gia học đạo hành chính hạnh giả, tất đắc thiện giải, tắc tri như pháp. Thị cố, Ma-nạp! Nhược hữu tại gia cập xuất gia học đạo hành chính hạnh giả, ngã xưng thuyết bỉ. Ma-nạp! Ngã như thị thuyết, thuyết thử nhị pháp, như thị phân biệt, như thị hiển thị. Nhược hữu Sa-môn Phạm chí hữu lực kiên cố thâm nhập, nhất hướng chuyên trước, nhi thuyết thử vi chân đế, dư giả hư vọng.”</p>
 <p class="viet">“Này Ma-nạp, nếu có kẻ tại gia hoặc xuất gia học đạo nào làm điều tà hạnh; Ta không khen ngợi người đó. Vì sao vậy? Nếu có kẻ tại gia hoặc xuất gia học đạo làm điều tà hạnh, kẻ ấy không được hiểu biết tốt, không biết đúng như pháp. Do đó, này Ma-nạp, nếu những kẻ tại gia hoặc xuất gia học đạo làm điều tà hạnh, Ta không khen ngợi kẻ ấy.</p>
 <p class="viet">“Này Ma-nạp, nếu có kẻ tại gia hoặc xuất gia học đạo nào thực hành chánh hạnh, Ta khen ngợi người đó. Vì sao vậy? Nếu có kẻ tại gia hoặc xuất gia học đạo thực hành chánh hạnh, kẻ ấy chắc chắn được hiểu biết tốt, biết đúng như pháp. Do đó, này Ma-nạp, nếu kẻ tại gia hoặc xuất gia học đạo thực hành chánh hạnh, Ta khen ngợi kẻ ấy.</p>
 <p class="viet">“Này Ma-nạp, Ta nói như vậy, nói về hai pháp ấy, phân biệt như vậy, hiển thị như vậy. Nhưng nếu có Sa-môn, Bà-la-môn nào có năng lực, thâm nhập kiên cố, chấp chặt theo một chiều, vị ấy sẽ nói rằng, ‘Đây là chân thật, ngoài ra là hư vọng.’”</p>
@@ -69,15 +73,17 @@ Câu hỏi thứ hai cũng tuyệt đối hoá: người tại gia "có lợi í
 
 <div class="kinh"><div class="kinh-head">Câu hỏi thứ hai - MA 152 ¶17–18</div><div class="kinh-body">
 <p class="han">瞿曇！如我所聞，若在家者，便有大利，有大功德，出家學道者，則不然也。我問瞿曇此事云何？」世尊告曰：「此事不定。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cù-đàm! Như ngã sở văn, nhược tại gia giả, tiện hữu đại lợi, hữu đại công đức, xuất gia học đạo giả, tắc bất nhiên dã. Ngã vấn Cù-đàm thử sự vân hà?” Thế Tôn cáo viết: “Thử sự bất định.</p>
 <p class="viet">“Bạch Cù-đàm, như con được nghe, ‘Nếu ai sống tại gia thì có lợi ích lớn, có công đức lớn; người xuất gia học đạo thì không như vậy.’ Con xin hỏi Cù-đàm, sự kiện ấy như thế nào?”</p>
 <p class="viet">“Này Ma-nạp, sự kiện ấy không nhất định.”</p>
 <span class="kinh-cite">MA 152 - T26 0667b06–b09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
 
-Ngài ví người **tại gia** như nghề **làm ruộng** (<span class="han">田作</span>) — nhiều tai hoạn, nhiều đấu tranh, nhiều oán thù; người **xuất gia** như nghề **buôn bán** (<span class="han">治生</span>) — ít tai hoạn, ít đấu tranh, ít oán thù. Nhưng dù nhiều việc hay ít việc, hễ **làm điều sai quấy** thì không được quả lớn, hễ **làm điều chân chánh** thì được quả lớn. Bốn vế đủ cả: tại gia + tà → quả nhỏ; xuất gia + tà → quả nhỏ; tại gia + chánh → quả lớn; xuất gia + chánh → quả lớn.
+Ngài ví người **tại gia** như nghề **làm ruộng** (<span class="han">田作</span> <span class="hanviet-inline">(điền tác)</span>) — nhiều tai hoạn, nhiều đấu tranh, nhiều oán thù; người **xuất gia** như nghề **buôn bán** (<span class="han">治生</span> <span class="hanviet-inline">(trị sinh)</span>) — ít tai hoạn, ít đấu tranh, ít oán thù. Nhưng dù nhiều việc hay ít việc, hễ **làm điều sai quấy** thì không được quả lớn, hễ **làm điều chân chánh** thì được quả lớn. Bốn vế đủ cả: tại gia + tà → quả nhỏ; xuất gia + tà → quả nhỏ; tại gia + chánh → quả lớn; xuất gia + chánh → quả lớn.
 
 <div class="kinh"><div class="kinh-head">Khuôn bốn trường hợp (vế đầu) - MA 152 ¶21</div><div class="kinh-body">
 <p class="han">摩納！若在家者，有大災患，有大鬪諍，有大怨憎，行邪行者，不得大果，無大功德。猶如田作，有大災患，有大鬪諍，有大怨憎，行邪行者，不得大果，無大功德。如是，摩納！若在家者亦復如是。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ma-nạp! Nhược tại gia giả, hữu đại tai hoạn, hữu đại đấu tránh, hữu đại oán tăng, hành tà hành giả, bất đắc đại quả, vô đại công đức. Do như điền tác, hữu đại tai hoạn, hữu đại đấu tránh, hữu đại oán tăng, hành tà hành giả, bất đắc đại quả, vô đại công đức. Như thị, Ma-nạp! Nhược tại gia giả diệc phục như thị.</p>
 <p class="viet">“Này Ma-nạp, nếu sống tại gia có tai hoạn lớn, có đấu tranh lớn, có oán thù lớn, nhưng lại làm điều sai quấy, thì sẽ không được quả báo lớn, không được công đức lớn. Ví như người làm ruộng, có tai hoạn lớn, có đấu tranh lớn, có oán ghét lớn, lại làm điều sai quấy, thì sẽ không được quả báo lớn, không được công đức lớn. Như vậy, này Ma-nạp, người sống tại gia cũng lại như thế.</p>
 <span class="kinh-cite">MA 152 - T26 0667b12–b16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
@@ -103,6 +109,7 @@ Anh Vũ chuyển sang nói về **năm pháp** mà các Bà-la-môn chủ trươ
 
 <div class="kinh"><div class="kinh-head">Năm pháp - MA 152 ¶29</div><div class="kinh-body">
 <p class="han">梵志施設第一真諦法，有大果報，有大功德，作福得善；第二誦習，第三熱行，第四苦行。瞿曇！梵志施設第五梵行，有大果報，有大功德作福得善。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phạm chí thí thiết đệ nhất chân đế pháp, hữu đại quả báo, hữu đại công đức, tác phúc đắc thiện; đệ nhị tụng tập, đệ tam nhiệt hành, đệ tứ khổ hạnh. Cù-đàm! Phạm chí thí thiết đệ ngũ phạm hạnh, hữu đại quả báo, hữu đại công đức tác phúc đắc thiện.</p>
 <p class="viet">“Bạch Cù-đàm, mong Ngài khéo nghe cho. Bạch Cù-đàm, Bà-la-môn chủ trương thứ nhất là pháp chân đế, có quả báo lớn, có công đức lớn, tạo phước được thiện; pháp thứ hai là tụng tập; pháp thứ ba là Nhiệt hành; pháp thứ tư là Khổ hạnh. Bạch Cù-đàm, Bà-la-môn chủ trương pháp thứ năm là Phạm hạnh có quả báo lớn, có công đức lớn, tạo phước, được thiện.”</p>
 <span class="kinh-cite">MA 152 - T26 0667c10–c13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
@@ -111,6 +118,7 @@ Thế Tôn không bác năm pháp, mà truy nguồn **thẩm quyền** của ch�
 
 <div class="kinh"><div class="kinh-head">Có ai tự chứng không - MA 152 ¶30</div><div class="kinh-body">
 <p class="han">若有梵志施設五法，有大果報，有大功德，作福得善。彼梵志中頗有一梵志作如是說：『我此五法，於現法中自知自覺，自作證已，施設果耶？』</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu Phạm chí thí thiết ngũ pháp, hữu đại quả báo, hữu đại công đức, tác phúc đắc thiện. Bỉ Phạm chí trung phả hữu nhất Phạm chí tác như thị thuyết: ‘Ngã thử ngũ pháp, ư hiện pháp trung tự tri tự giác, tự tác chứng dĩ, thí thiết quả da?’</p>
 <p class="viet">“Nếu các Bà-la-môn chủ trương năm pháp này có quả báo lớn, có công đức lớn, tạo phước, được thiện; vậy trong số những Bà-la-môn ấy, có Bà-la-môn nào nói như thế này: ‘Tôi đối với năm pháp này, ngay trong đời hiện tại, sau khi đã tự tri, tự giác, tự tác chứng, tôi nói lên kết quả của chúng’?”</p>
 <span class="kinh-cite">MA 152 - T26 0667c14–c17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
@@ -123,6 +131,7 @@ Thế Tôn nêu đích danh **mười vị Bà-la-môn thời xưa** đã tụng
 
 <div class="kinh"><div class="kinh-head">Mười Bà-la-môn cổ - MA 152 ¶32</div><div class="kinh-body">
 <p class="han">若昔有梵志壽終命過，誦持經書，流布經書，誦習典經：一曰夜吒，二曰婆摩，三曰婆摩提婆，四曰毗奢蜜哆羅，五曰夜婆陀揵尼，六曰應疑羅婆，七曰婆私吒，八曰迦葉，九曰婆羅婆，十曰婆惒。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược tích hữu Phạm chí thọ chung mạng quá, tụng trì kinh thư, lưu bố kinh thư, tụng tập điển kinh: nhất viết Dạ-tra, nhị viết Bà-ma, tam viết Bà-ma-đề-bà, tứ viết Tỳ-xa-mật-đa-la, ngũ viết Dạ-bà-đà-kiền-ni, lục viết ưng nghi la bà, thất viết Bà-tư-tra, bát viết Ca-diếp, cửu viết Bà-la-bà, thập viết Bà-hòa.</p>
 <p class="viet">“Này Ma-nạp, xưa kia có những Bà-la-môn tuổi thọ hết, mạng chung, đã tụng trì kinh thư, đã truyền bá kinh thư, đã tụng tập kinh điển: một là Dạ-tra, hai là Bà-ma, ba là Bà-ma-đề-bà, bốn là Tỳ-xa-mật-đa-la, năm là Dạ-bà-đà-kiền-ni, sáu là Ứng-nghi-la-bà, bảy là Bà-tư-tra, tám là Ca-diếp, chín là Bà-la-bà, mười là Bà-hòa.</p>
 <span class="kinh-cite">MA 152 - T26 0667c21–c26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
@@ -131,6 +140,7 @@ Anh Vũ thừa nhận: không một ai, "các Bà-la-môn ấy **do tin mà th�
 
 <div class="kinh"><div class="kinh-head">Đám người mù - MA 152 ¶37</div><div class="kinh-body">
 <p class="han">猶眾盲兒各相扶持，彼在前者，不見於後，亦不見中。彼在中者，不見於前，亦不見後。彼在後者，不見於中，亦不見前。摩納！所說諸梵志輩亦復如是。摩納！前說信而後復說聞。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do chúng manh nhi các tương phù trì, bỉ tại tiền giả, bất kiến ư hậu, diệc bất kiến trung. Bỉ tại trung giả, bất kiến ư tiền, diệc bất kiến hậu. Bỉ tại hậu giả, bất kiến ư trung, diệc bất kiến tiền. Ma-nạp! Sở thuyết chư Phạm chí bối diệc phục như thị. Ma-nạp! Tiền thuyết tín nhi hậu phục thuyết văn.</p>
 <p class="viet">“Ví như một đám người mù dắt nhau, người trước không thấy người ở sau, cũng không thấy người ở giữa; người giữa không thấy người ở trước, cũng không thấy người ở sau; người ở sau không thấy người ở giữa, cũng không thấy người ở trước. Này Ma-nạp, Ta nói các Bà-la-môn cũng như vậy. Này Ma-nạp, trước ngươi nói là do tin, sau đó ngươi nói là do nghe.”</p>
 <span class="kinh-cite">MA 152 - T26 0668a14–a19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
@@ -141,6 +151,7 @@ Bị ví với đám người mù, Anh Vũ **tức giận**, hằn học, phỉ 
 
 <div class="kinh"><div class="kinh-head">Viện dẫn lời thầy - MA 152 ¶39</div><div class="kinh-body">
 <p class="han">有一梵志，名弗袈裟裟羅，姓直清淨化，彼作是說：『若有沙門、梵志，於人上法有知有見，現我得者。我聞是已，便大笑之，意不相可，虛妄不真，亦不如法。云何人生人中，自說得人上法？若於人上法言我知我見者，此事不然。』</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu nhất Phạm chí, danh Phất-ca-sa-sa-la, tính trực thanh tịnh hóa, bỉ tác thị thuyết: ‘Nhược hữu Sa-môn, Phạm chí, ư nhân thượng pháp hữu tri hữu kiến, hiện ngã đắc giả. Ngã văn thị dĩ, tiện đại tiếu chi, ý bất tương khả, hư vọng bất chân, diệc bất như pháp. Vân hà nhân sinh nhân trung, tự thuyết đắc nhân thượng pháp? Nhược ư nhân thượng pháp ngôn ngã tri ngã kiến giả, thử sự bất nhiên.’</p>
 <p class="viet">“Này Cù-đàm, có một Bà-la-môn tên là Phất-ca-sa-sa-la, thuộc chủng tánh thuần khiết, không gián đoạn, nói như thế này: ‘Nếu có Sa-môn, Bà-la-môn nào cho rằng mình đã thấy, đã biết, đã chứng đắc pháp Thượng nhân; sau khi nghe như vậy, Ta bèn cả cười, không thể chấp nhận được. Đó là sự láo khoét, không chân thật, không đúng như pháp. Làm sao con người sanh trong loài người mà tự nói là được pháp Thượng nhân? Nếu ai nói rằng: Tôi biết, tôi thấy pháp Thượng nhân, thì sự kiện ấy là không hợp lý.”</p>
 <span class="kinh-cite">MA 152 - T26 0668a21–a27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
@@ -151,6 +162,7 @@ Thế Tôn biết Anh Vũ đang phẫn nộ, liền phản vấn: liệu Phất-
 
 <div class="kinh"><div class="kinh-head">Không biết tâm nữ tỳ - MA 152 ¶42</div><div class="kinh-body">
 <p class="han">梵志弗袈裟裟羅，姓直清淨化，自有一婢，名曰不尼，尚不能知心之所念，況復欲知一切沙門、梵志心之所念耶？若使知者，終無是處。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phạm chí Phất-ca-sa-sa-la, tính trực thanh tịnh hóa, tự hữu nhất tỳ, danh viết Bất-ni, thượng bất năng tri tâm chi sở niệm, huống phục dục tri nhất thiết Sa-môn, Phạm chí tâm chi sở niệm da? Nhược sử tri giả, chung vô thị xứ.</p>
 <p class="viet">“Bạch Cù-đàm, Bà-la-môn Phất-ca-sa-sa-la, thuộc chủng tánh thuần khiết, không gián đoạn, có một nữ tỳ tên là Bất-ni. Nhưng đối với tâm niệm của nữ tỳ này, ông ấy còn không thể biết, huống nữa là biết tâm tư của tất cả Sa-môn, Bà-la-môn! Nếu cho rằng ông ấy biết, thì sự kiện này không thể có.”</p>
 <span class="kinh-cite">MA 152 - T26 0668b13–b16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
@@ -161,6 +173,7 @@ Thế Tôn biết Anh Vũ đang phẫn nộ, liền phản vấn: liệu Phất-
 
 <div class="kinh"><div class="kinh-head">Người mù bẩm sinh - MA 152 ¶43</div><div class="kinh-body">
 <p class="han">猶人生盲，彼作是說：『無黑白色，亦無見黑白色者。無好惡色，亦無見好惡色。無長短色，亦無見長短色。無近遠色，亦無見近遠色。無麤細色，亦無見麤細色。我初不見不知，是故無色。』彼生盲人作如是說，為真實耶？</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do nhân sinh manh, bỉ tác thị thuyết: ‘Vô hắc bạch sắc, diệc vô kiến hắc bạch sắc giả. Vô hiếu ố sắc, diệc vô kiến hiếu ố sắc. Vô trường đoản sắc, diệc vô kiến trường đoản sắc. Vô cận viễn sắc, diệc vô kiến cận viễn sắc. Vô thô tế sắc, diệc vô kiến thô tế sắc. Ngã sơ bất kiến bất tri, thị cố vô sắc.’ Bỉ sinh manh nhân tác như thị thuyết, vi chân thật da?</p>
 <p class="viet">“Cũng như người sanh ra đã mù; người ấy nói như thế này, ‘Không có màu đen, màu trắng, cũng không có sự thấy màu đen, màu trắng; không có sắc tốt, sắc xấu, cũng không có sự thấy sắc tốt, sắc xấu; không có sắc ngắn, sắc dài, cũng không có sự thấy sắc ngắn, sắc dài; không có sắc gần, sắc xa, cũng không có sự thấy sắc gần, sắc xa; không có sắc thô, sắc tế, cũng không có sự thấy sắc thô, sắc tế; vì ta không bao giờ thấy, không bao giờ biết, cho nên nói không có màu sắc.’ Người mù bẩm sinh kia nói như vậy là đúng sự thật chăng?”</p>
 <span class="kinh-cite">MA 152 - T26 0668b17–b22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
@@ -173,6 +186,7 @@ Thế Tôn đặt một thước đo: lời của các Bà-la-môn cổ — như
 
 <div class="kinh"><div class="kinh-head">Ba cặp khả – chân – cao - MA 152 ¶47</div><div class="kinh-body">
 <p class="han">欲令可，莫令不可，欲令真，莫令不真，欲令高，莫令下。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dục lệnh khả, mạc lệnh bất khả, dục lệnh chân, mạc lệnh bất chân, dục lệnh cao, mạc lệnh hạ.</p>
 <p class="viet">họ mong được chấp nhận, không mong không được chấp nhận; mong là chân thật, không mong không phải là chân thật; mong là sự cao thượng, không mong là sự thấp hèn.”</p>
 <span class="kinh-cite">MA 152 - T26 0668c09–c10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
@@ -185,6 +199,7 @@ Thế Tôn nêu lý do sâu hơn vì sao Phất-ca-sa-sa-la không thể biết:
 
 <div class="kinh"><div class="kinh-head">Năm pháp che lấp - MA 152 ¶49</div><div class="kinh-body">
 <p class="han">復次，摩納！有五法作障礙，作覆蓋，作盲無目，能滅智慧，唐自疲勞，不得涅槃。云何為五？摩納！欲第一法作障礙，作覆蓋，作盲無目，能滅智慧，唐自疲勞，不得涅槃。摩納！恚、身見、戒取，疑第五法作障礙，作覆蓋，作盲無目，能滅智慧，唐自疲勞，不得涅槃。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục thứ, Ma-nạp! Hữu ngũ pháp tác chướng ngại, tác phú cái, tác manh vô mục, năng diệt trí tuệ, đường tự bì lao, bất đắc Niết-bàn. Vân hà vi ngũ? Ma-nạp! Dục đệ nhất pháp tác chướng ngại, tác phú cái, tác manh vô mục, năng diệt trí tuệ, đường tự bì lao, bất đắc Niết-bàn. Ma-nạp! Khuể, thân kiến, giới thủ, nghi đệ ngũ pháp tác chướng ngại, tác phú cái, tác manh vô mục, năng diệt trí tuệ, đường tự bì lao, bất đắc Niết-bàn.</p>
 <p class="viet">“Lại nữa, này Ma-nạp, có năm pháp gây chướng ngại, gây che lấp, làm cho mù, không có mắt, có thể diệt mất trí tuệ, gây ra sự nhọc nhằn vô ích, không chứng đắc Niết-bàn. Những gì là năm? Này Ma-nạp, pháp thứ nhất là dục, gây chướng ngại, gây che lấp, làm cho mù, không có mắt, có thể diệt mất trí tuệ, gây ra sự nhọc nhằn vô ích, không chứng đắc Niết-bàn. Này Ma-nạp, sân nhuế, thân kiến, giới thủ và thứ năm là nghi, gây chướng ngại, gây che lấp làm cho mù, không có mắt, có thể diệt mất trí tuệ, gây ra sự nhọc nhằn vô ích, không chứng đắc Niết-bàn.</p>
 <span class="kinh-cite">MA 152 - T26 0668c14–c20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
@@ -195,21 +210,23 @@ Lại nữa, Thế Tôn nêu **năm công đức của dục** — khả ái, kh
 
 <div class="kinh"><div class="kinh-head">Năm công đức của dục - MA 152 ¶52</div><div class="kinh-body">
 <p class="han">復次，摩納！有五欲功德，愛念意樂，彼有愛色欲相應，甚可於樂。云何為五？目知色，耳知聲，鼻知香，舌知味，身知觸。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục thứ, Ma-nạp! Hữu ngũ dục công đức, ái niệm ý lạc, bỉ hữu ái sắc dục tương ưng, thậm khả ư lạc. Vân hà vi ngũ? Mục tri sắc, nhĩ tri thanh, tỵ tri hương, thiệt tri vị, thân tri xúc.</p>
 <p class="viet">“Lại nữa, này Ma-nạp, có năm công đức của dục, khả ái, khả niệm, khả ý, khả lạc, có khát ái liên hệ sắc dục, rất đáng ham muốn. Những gì là năm? Là sắc được thấy bởi mắt, tiếng được nghe bởi tai, hương được ngửi bởi mũi, vị được nếm bởi lưỡi, xúc được biết bởi thân.</p>
 <span class="kinh-cite">MA 152 - T26 0668c28–0669a02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ngọn lửa có củi và không củi
 
-Thế Tôn hỏi: ngọn lửa cháy **nhờ cỏ cây** với ngọn lửa cháy **không nhờ cỏ cây**, thứ nào sáng đẹp nhất? Anh Vũ đáp: lửa không nhờ cỏ cây thì không thể có, "chỉ có thể có **do sức mạnh của như ý túc**" (<span class="han">如意足力</span>) — và chính thứ lửa ấy mới sáng nhất. Thế Tôn mượn ảnh dụ: **hỷ lạc do dục, do pháp ác bất thiện** đem lại thì như lửa phải nhờ cỏ cây — không đạt được xả lạc, tịch tĩnh; còn **hỷ lạc do ly dục, từ các pháp thiện** thì như lửa cháy không cần cỏ cây — đưa đến xả, lạc và tịch tĩnh.
+Thế Tôn hỏi: ngọn lửa cháy **nhờ cỏ cây** với ngọn lửa cháy **không nhờ cỏ cây**, thứ nào sáng đẹp nhất? Anh Vũ đáp: lửa không nhờ cỏ cây thì không thể có, "chỉ có thể có **do sức mạnh của như ý túc**" (<span class="han">如意足力</span> <span class="hanviet-inline">(như ý túc lực)</span>) — và chính thứ lửa ấy mới sáng nhất. Thế Tôn mượn ảnh dụ: **hỷ lạc do dục, do pháp ác bất thiện** đem lại thì như lửa phải nhờ cỏ cây — không đạt được xả lạc, tịch tĩnh; còn **hỷ lạc do ly dục, từ các pháp thiện** thì như lửa cháy không cần cỏ cây — đưa đến xả, lạc và tịch tĩnh.
 
 <div class="kinh"><div class="kinh-head">Hỷ do ly dục - MA 152 ¶56</div><div class="kinh-body">
 <p class="han">如因草木而然火者，如是眾生所生喜樂，謂因欲、惡不善之法，不得捨樂及於止息。摩納！如離草木而然火者，如是眾生所生捨樂，謂因離欲，從諸善法而得捨樂及於止息。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như nhân thảo mộc nhi nhiên hỏa giả, như thị chúng sinh sở sinh hỷ lạc, vị nhân dục, ác bất thiện chi pháp, bất đắc xả lạc cập ư chỉ tức. Ma-nạp! Như ly thảo mộc nhi nhiên hỏa giả, như thị chúng sinh sở sinh xả lạc, vị nhân ly dục, tùng chư thiện pháp nhi đắc xả lạc cập ư chỉ tức.</p>
 <p class="viet">“Này Ma-nạp, ở đây Ta giả thiết rằng, cũng như thứ lửa do cỏ cây mà được đốt cháy, sự phát sanh hỷ lạc của chúng sanh cũng vậy, là do dục, do pháp ác, bất thiện, không đạt được lạc do xả và tịch tĩnh. Này Ma-nạp, cũng như thứ lửa không do cỏ, cây mà được đốt cháy; sự phát sanh xả, lạc của chúng sanh cũng vậy, là do ly dục, từ các pháp thiện, không đạt được xả, lạc và tịch tĩnh.”</p>
 <span class="kinh-cite">MA 152 - T26 0669a12–a16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
 
-*Ghi chú bản dịch: ở vế sau, bản Việt (Tuệ Sỹ) chép "không đạt được xả, lạc và tịch tĩnh", nhưng nguyên văn Hán là <span class="han">從諸善法而得捨樂及於止息</span> — <span class="han">而得</span> nghĩa là "mà **được**". Tức hỷ xả do ly dục, từ các pháp thiện thì **đạt được** xả, lạc và tịch tĩnh (như phần diễn giải ngay trên); chữ "không" ở vế ly dục là chỗ lệch của bản Việt so với Hán.*
+*Ghi chú bản dịch: ở vế sau, bản Việt (Tuệ Sỹ) chép "không đạt được xả, lạc và tịch tĩnh", nhưng nguyên văn Hán là <span class="han">從諸善法而得捨樂及於止息</span> <span class="hanviet-inline">(tùng chư thiện pháp nhi đắc xả lạc cập ư chỉ tức)</span> — <span class="han">而得</span> <span class="hanviet-inline">(nhi đắc)</span> nghĩa là "mà **được**". Tức hỷ xả do ly dục, từ các pháp thiện thì **đạt được** xả, lạc và tịch tĩnh (như phần diễn giải ngay trên); chữ "không" ở vế ly dục là chỗ lệch của bản Việt so với Hán.*
 
 ## Bố thí vì lòng thương xót: pháp tạo phước thứ sáu
 
@@ -217,14 +234,16 @@ Thế Tôn đưa ra một tình huống về **tế đàn**: một Bà-la-môn l
 
 <div class="kinh"><div class="kinh-head">Tế đàn và bốn phương - MA 152 ¶57</div><div class="kinh-body">
 <p class="han">摩納！於意云何？有一梵志作齋行施，或從東方有剎利童子來，彼作是說：『我於其中得第一座、第一澡水、第一飲食。』彼於其中不得第一座、第一澡水、第一飲食，便生怨恨而懷憎嫉。或從南方有梵志童子來，彼作是說：『我於其中得淨妙食。』彼於其中不得淨妙食，便生怨恨而懷憎嫉。或從西方有居士童子來，彼作是說：『我於其中得豐饒食。』彼於其中不得豐饒食，便生怨恨而懷憎嫉。或從北方有工師童子來，彼作是說：『我於其中得豐足食。』彼於其中不得豐足食，便生怨恨而懷憎嫉。摩納！彼諸梵志行如是施，施設何等報耶？</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ma-nạp! Ư ý vân hà? Hữu nhất Phạm chí tác trai hành thí, hoặc tùng đông phương hữu Sát-lợi đồng tử lai, bỉ tác thị thuyết: ‘Ngã ư kỳ trung đắc đệ nhất tọa, đệ nhất táo thủy, đệ nhất ẩm thực.’ Bỉ ư kỳ trung bất đắc đệ nhất tọa, đệ nhất táo thủy, đệ nhất ẩm thực, tiện sinh oán hận nhi hoài tăng tật. Hoặc tùng nam phương hữu Phạm chí đồng tử lai, bỉ tác thị thuyết: ‘Ngã ư kỳ trung đắc tịnh diệu thực.’ Bỉ ư kỳ trung bất đắc tịnh diệu thực, tiện sinh oán hận nhi hoài tăng tật. Hoặc tùng tây phương hữu cư sĩ đồng tử lai, bỉ tác thị thuyết: ‘Ngã ư kỳ trung đắc phong nhiêu thực.’ Bỉ ư kỳ trung bất đắc phong nhiêu thực, tiện sinh oán hận nhi hoài tăng tật. Hoặc tùng bắc phương hữu công sư đồng tử lai, bỉ tác thị thuyết: ‘Ngã ư kỳ trung đắc phong túc thực.’ Bỉ ư kỳ trung bất đắc phong túc thực, tiện sinh oán hận nhi hoài tăng tật. Ma-nạp! Bỉ chư Phạm chí hành như thị thí, thí thiết hà đẳng báo da?</p>
 <p class="viet">“Này Ma-nạp, ở đây, một Bà-la-môn lễ trai tự, hành bố thí, nhưng có một đồng tử Sát-lị từ phương Đông đến nói như vầy, ‘Ta ở trong đây được chỗ ngồi bậc nhất, nước rửa bậc nhất, ăn uống bậc nhất.’ Nhưng vì ở đó không được chỗ ngồi bậc nhất, nước rửa bậc nhất, nó bèn sanh oán hận, ôm lòng ganh ghét. Hoặc từ phương Nam có đồng tử Bà-la-môn đến, nói như vầy, ‘Ta ở trong đây được thức ăn tịnh diệu.’ Nhưng ở đó không được thức ăn tịnh diệu, nó bèn sanh oán hận, ôm lòng ganh ghét. Hoặc từ phương Tây có đồng tử Cư sĩ đến nói như vầy, ‘Ta ở trong đây được thức ăn dồi dào.’ Nhưng ở đó không được thức ăn dồi dào, nó bèn sanh oán hận, ôm lòng ganh ghét. Hoặc từ phương Bắc có đồng tử Công sư đến nói như vầy, ‘Ta ở trong đây ăn no đủ.’ Nhưng ở đó không được ăn no đủ, nó bèn sanh oán hận, ôm lòng ganh ghét. Này Ma-nạp, các vị Bà-la-môn ấy thực hành sự bố thí như vậy, sẽ giả thiết những báo ứng nào?”</p>
 <span class="kinh-cite">MA 152 - T26 0669a17–a29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
 
-Anh Vũ đáp: Bà-la-môn **không** bố thí với cái tâm khiến người khác oán hận; họ bố thí **vì lòng thương xót** (<span class="han">愍傷心</span>), và do lòng thương xót ấy mà được đại phước.
+Anh Vũ đáp: Bà-la-môn **không** bố thí với cái tâm khiến người khác oán hận; họ bố thí **vì lòng thương xót** (<span class="han">愍傷心</span> <span class="hanviet-inline">(mẫn thương tâm)</span>), và do lòng thương xót ấy mà được đại phước.
 
 <div class="kinh"><div class="kinh-head">Bố thí vì thương xót - MA 152 ¶58</div><div class="kinh-body">
 <p class="han">梵志以愍傷心而行於施，以愍傷心而行施已，便得大福。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phạm chí dĩ mẫn thương tâm nhi hành ư thí, dĩ mẫn thương tâm nhi hành thí dĩ, tiện đắc đại phúc.</p>
 <p class="viet">“Bạch Cù-đàm, Bà-la-môn không thực hành bố thí với tâm như vậy, khiến người khác oán hận, ôm lòng ganh ghét. Cù-đàm nên biết, Bà-la-môn hành sự bố thí vì do tâm thương xót; do tâm thương xót mà hành sự bố thí thì được đại phước.”</p>
 <span class="kinh-cite">MA 152 - T26 0669b02–b04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
@@ -233,10 +252,11 @@ Thế Tôn liền chốt: như vậy thì lòng thương xót (bố thí) chính
 
 ## Năm pháp có nhiều nơi người xuất gia
 
-Thế Tôn hỏi: năm pháp ấy thấy nhiều ở người tại gia hay người xuất gia? Lần này chính Anh Vũ — người mở đầu bằng chủ trương "tại gia mới thành tựu" — phải đáp **ngược lại**: năm pháp có nhiều ở người **xuất gia**, ít ở người tại gia; vì tại gia nhiều việc, nhiều kết hận, nhiều ganh ghét nên không thủ hộ được sự **thành thật** (<span class="han">誠諦</span>), còn xuất gia ít việc nên giữ được.
+Thế Tôn hỏi: năm pháp ấy thấy nhiều ở người tại gia hay người xuất gia? Lần này chính Anh Vũ — người mở đầu bằng chủ trương "tại gia mới thành tựu" — phải đáp **ngược lại**: năm pháp có nhiều ở người **xuất gia**, ít ở người tại gia; vì tại gia nhiều việc, nhiều kết hận, nhiều ganh ghét nên không thủ hộ được sự **thành thật** (<span class="han">誠諦</span> <span class="hanviet-inline">(thành đế)</span>), còn xuất gia ít việc nên giữ được.
 
 <div class="kinh"><div class="kinh-head">Năm pháp nơi người xuất gia - MA 152 ¶61</div><div class="kinh-body">
 <p class="han">瞿曇！若有梵志施設五法，有大果報，有大功德，作福得善，我見此法多在出家學道，非在家也。所以者何？在家者多事，多有所作，多有結恨，多有憎諍，彼不能得守護誠諦。瞿曇！出家學道者少事，少有所作，少有結恨，少有憎諍，彼必能得守護誠諦。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cù-đàm! Nhược hữu Phạm chí thí thiết ngũ pháp, hữu đại quả báo, hữu đại công đức, tác phúc đắc thiện, ngã kiến thử pháp đa tại xuất gia học đạo, phi tại gia dã. Sở dĩ giả hà? Tại gia giả đa sự, đa hữu sở tác, đa hữu kết hận, đa hữu tăng tránh, bỉ bất năng đắc thủ hộ thành đế. Cù-đàm! Xuất gia học đạo giả thiểu sự, thiểu hữu sở tác, thiểu hữu kết hận, thiểu hữu tăng tránh, bỉ tất năng đắc thủ hộ thành đế.</p>
 <p class="viet">“Bạch Cù-đàm, nếu có Bà-la-môn chủ trương năm pháp có quả báo lớn, có công đức lớn, tạo phước, được thiện; thì con thấy pháp ấy phần nhiều ở sự xuất gia học đạo, chứ không phải ở tại gia. Vì sao? Vì tại gia có nhiều công việc, có nhiều bổn phận phải làm, có nhiều kết hận, có nhiều ganh ghét đấu tranh, không có thể thành tựu sự thủ hộ, sự thành thật. Bạch Cù-đàm, người xuất gia học đạo ít công việc, ít bổn phận phải làm, ít có kết hận, ít có ganh ghét, nên có thể thành tựu sự thủ hộ, sự thành thật.</p>
 <span class="kinh-cite">MA 152 - T26 0669b09–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
@@ -245,10 +265,11 @@ Chàng nói rõ thêm: vì tại gia nhiều việc nên không được hành b
 
 ## Năm pháp "từ tâm mà khởi"
 
-Đến đây Thế Tôn làm điều quan trọng nhất: Ngài **không bác** năm pháp, mà đặt lại chỗ đứng cho chúng. Năm pháp ấy — Ngài nói — là chuyện **từ tâm mà khởi** (<span class="han">從心起</span>): cái tâm **không kết, không oán, không sân nhuế, không tranh chấp**.
+Đến đây Thế Tôn làm điều quan trọng nhất: Ngài **không bác** năm pháp, mà đặt lại chỗ đứng cho chúng. Năm pháp ấy — Ngài nói — là chuyện **từ tâm mà khởi** (<span class="han">從心起</span> <span class="hanviet-inline">(tùng tâm khởi)</span>): cái tâm **không kết, không oán, không sân nhuế, không tranh chấp**.
 
 <div class="kinh"><div class="kinh-head">Từ tâm mà khởi - MA 152 ¶64</div><div class="kinh-body">
 <p class="han">若有梵志施設五法，有大果報，有大功德，作福得善者，我說是從心起。云何為心？若心無結、無怨、無恚、無諍，為修彼故。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu Phạm chí thí thiết ngũ pháp, hữu đại quả báo, hữu đại công đức, tác phúc đắc thiện giả, ngã thuyết thị tùng tâm khởi. Vân hà vi tâm? Nhược tâm vô kết, vô oán, vô khuể, vô tránh, vi tu bỉ cố.</p>
 <p class="viet">“Này Ma-nạp, nếu có Bà-la-môn chủ trương năm pháp có quả báo lớn, có công đức lớn, tạo phước, được thiện, Ta nói sự kiện ấy từ tâm mà khởi. Thế nào gọi là từ tâm mà khởi? Nếu tâm không kết, không oán không sân nhuế, không tranh chấp là do tu tập những pháp ấy.</p>
 <span class="kinh-cite">MA 152 - T26 0669b23–b26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
@@ -261,6 +282,7 @@ Con đường nuôi lớn cái tâm vô lượng là tu tập [tứ vô lượng
 
 <div class="kinh"><div class="kinh-head">Bốn phạm trú - MA 152 ¶66</div><div class="kinh-body">
 <p class="han">彼心與慈俱，遍滿一方成就遊。如是二三四方、四維上下，普周一切，心與慈俱，無結、無怨、無恚、無諍，極廣甚大，無量善修，遍滿一切世間成就遊。如是悲、喜心與捨俱，無結、無怨、無恚、無諍，極廣甚大，無量善修，遍滿一切世間成就遊。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ tâm dữ từ câu, biến mãn nhất phương thành tựu du. Như thị nhị tam tứ phương, tứ duy thượng hạ, phổ chu nhất thiết, tâm dữ từ câu, vô kết, vô oán, vô khuể, vô tránh, cực quảng thậm đại, vô lượng thiện tu, biến mãn nhất thiết thế gian thành tựu du. Như thị bi, hỷ tâm dữ xả câu, vô kết, vô oán, vô khuể, vô tránh, cực quảng thậm đại, vô lượng thiện tu, biến mãn nhất thiết thế gian thành tựu du.</p>
 <p class="viet">tâm ấy đi đôi với từ, biến mãn một phương, thành tựu an trụ; cũng vậy, hai, ba, bốn phương, tứ duy, trên dưới, bao trùm tất cả, tâm đi đôi với từ, không kết, không oán, không sân nhuế, không tranh chấp, rất rộng, rất lớn, vô lượng, khéo tu tập, biến mãn tất cả thế gian, thành tựu an trụ; cũng vậy, với bi và hỷ. Tâm đi đôi với xả, không kết, không oán, không sân nhuế, không tranh chấp, rất rộng, rất lớn, vô lượng, khéo tu tập, biến mãn tất cả thế gian, thành tựu an trụ.</p>
 <span class="kinh-cite">MA 152 - T26 0669c05–c10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
@@ -276,6 +298,7 @@ Thế Tôn minh hoạ sức lan của cái tâm vô lượng bằng ảnh dụ *
 
 <div class="kinh"><div class="kinh-head">Người thổi tù và - MA 152 ¶67</div><div class="kinh-body">
 <p class="han">摩納！猶如有人善吹於螺，彼若有方未曾聞者，彼於夜半而登高山，極力吹螺，出微妙聲，遍滿四方。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ma-nạp! Do như hữu nhân thiện xuy ư loa, bỉ nhược hữu phương vị tằng văn giả, bỉ ư dạ bán nhi đăng cao sơn, cực lực xuy loa, xuất vi diệu thanh, biến mãn tứ phương.</p>
 <p class="viet">“Này Ma-nạp, cũng như có người khéo thổi tù và. Nếu có phương nào chưa nghe được, người ấy vào lúc nửa đêm, leo lên núi cao, đem hết sức thổi tù và, phát ra âm thanh vi diệu, biến mãn cả bốn phương;</p>
 <span class="kinh-cite">MA 152 - T26 0669c10–c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
@@ -286,6 +309,7 @@ Bản Hán có thêm một đoạn mà MN99 không có: Thế Tôn hỏi về **
 
 <div class="kinh"><div class="kinh-head">Cầu làm Trời - MA 152 ¶68</div><div class="kinh-body">
 <p class="han">若有求天，要求天上故，便行貪伺相應心，令我作天及餘天。若有求天，要求天上故，便無結、無怨、無恚、無諍，無量極廣善修，心定意解，遍滿成就遊，令我作天及餘天。汝觀於彼，誰得作天及餘天耶？</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu cầu thiên, yếu cầu thiên thượng cố, tiện hành tham tứ tương ưng tâm, lệnh ngã tác thiên cập dư thiên. Nhược hữu cầu thiên, yếu cầu thiên thượng cố, tiện vô kết, vô oán, vô khuể, vô tránh, vô lượng cực quảng thiện tu, tâm định ý giải, biến mãn thành tựu du, lệnh ngã tác thiên cập dư thiên. Nhữ quán ư bỉ, thùy đắc tác thiên cập dư thiên da?</p>
 <p class="viet">“Này Ma-nạp, ý ngươi nghĩ sao? Ở đây, có người cầu làm Trời. Vì để sanh lên trời, nên người ấy thực hành tâm tương ưng với tham lam, và nghĩ rằng, ‘Mong ta làm vị Trời này, hay vị Trời khác.’ Lại có người cầu làm Trời; vì để sanh lên trời, nên không kết, không oán, không sân nhuế, không tranh chấp, rất rộng, rất lớn, vô lượng, khéo tu tập, tâm định, ý xác quyết, biến mãn, thành tựu an trụ, và nghĩ rằng. ‘Mong ta làm vị Trời này, hay vị Trời khác.’ Ngươi xem các người đó, ai được làm vị Trời này hay vị Trời khác?”</p>
 <span class="kinh-cite">MA 152 - T26 0669c18–c23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
@@ -294,10 +318,11 @@ Thế Tôn lặp đúng câu hỏi ấy cho người **cầu Phạm thiên**, v�
 
 ## Con đường đến Phạm thiên: ví dụ thôn Na-la-ca-la
 
-Anh Vũ hỏi thẳng: Cù-đàm có biết **con đường dẫn đến Phạm thiên** không? Thế Tôn đáp bằng ví dụ **thôn Na-la-ca-la** (<span class="han">那羅歌邏村</span>) ở gần hội chúng: nếu sai một người đến đó rồi về, khi được hỏi đường, người ấy có đứng im không đáp được chăng? Anh Vũ nhận là đáp được. Thế Tôn nói: ngay cả người ấy đôi khi còn có thể lúng túng; nhưng **Như Lai** thì khi được hỏi về Phạm thiên giới và con đường đến đó, không hề có một khoảnh khắc im lặng không trả lời được.
+Anh Vũ hỏi thẳng: Cù-đàm có biết **con đường dẫn đến Phạm thiên** không? Thế Tôn đáp bằng ví dụ **thôn Na-la-ca-la** (<span class="han">那羅歌邏村</span> <span class="hanviet-inline">(Na-la-ca-la thôn)</span>) ở gần hội chúng: nếu sai một người đến đó rồi về, khi được hỏi đường, người ấy có đứng im không đáp được chăng? Anh Vũ nhận là đáp được. Thế Tôn nói: ngay cả người ấy đôi khi còn có thể lúng túng; nhưng **Như Lai** thì khi được hỏi về Phạm thiên giới và con đường đến đó, không hề có một khoảnh khắc im lặng không trả lời được.
 
 <div class="kinh"><div class="kinh-head">Ví dụ thôn Na-la-ca-la - MA 152 ¶75</div><div class="kinh-body">
 <p class="han">彼人往返於那羅歌邏村，問道路事，乃可得住而不能答。若問如來、無所著、等正覺梵道跡者，終不暫住而不能答。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ nhân vãng phản ư Na-la-ca-la thôn, vấn đạo lộ sự, nãi khả đắc trụ nhi bất năng đáp. Nhược vấn Như Lai, vô sở trước, đẳng chính giác phạm đạo tích giả, chung bất tạm trụ nhi bất năng đáp.</p>
 <p class="viet">“Này Ma-nạp, người ấy đi và về nơi thôn Na-la-ca-la, khi được hỏi về đường đi, có thể đứng im, không biết trả lời. Nhưng nếu hỏi Như Lai, Vô Sở Trước Đẳng Chánh Giác về con đường dẫn đến Phạm thiên thì hoàn toàn không có sự kiện giây lát im lặng, không biết trả lời.”</p>
 <span class="kinh-cite">MA 152 - T26 0670a16–a18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
@@ -308,6 +333,7 @@ Nghe đến đó, Anh Vũ tán thán: Sa-môn Cù-đàm không chấp trước n
 
 <div class="kinh"><div class="kinh-head">Quy y - MA 152 ¶76–77</div><div class="kinh-body">
 <p class="han">沙門瞿曇！無著天祠，此事具足，謂問梵道跡能速答故。世尊！我已知。善逝！我已解。世尊！我今自歸於佛、法及比丘眾，唯願世尊受我為優婆塞，從今日始，終身自歸，乃至命盡。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sa-môn Cù-đàm! Vô trước thiên từ, thử sự cụ túc, vị vấn phạm đạo tích năng tốc đáp cố. Thế Tôn! Ngã dĩ tri. Thiện Thệ! Ngã dĩ giải. Thế Tôn! Ngã kim tự quy ư Phật, pháp cập Tỳ-kheo chúng, duy nguyện Thế Tôn thọ ngã vị Ưu-bà-tắc, tùng kim nhật thủy, chung thân tự quy, nãi chí mạng tận.</p>
 <p class="viet">“Sa-môn Cù-đàm không chấp trước nơi sự tế tự chư Thiên; sự kiện ấy đã trọn đủ. Bởi vì khi được hỏi về con đường dẫn đến Phạm thiên thì Ngài có thể trả lời nhanh chóng.</p>
 <p class="viet">“Bạch Thế Tôn, con đã hiểu. Bạch Thiện Thệ, con đã rõ. Nay con xin tự quy y Phật, Pháp và Tỳ-kheo Tăng. Mong Thế Tôn nhận con làm Ư-bà-tắc, kể từ hôm nay quy y cho đến lúc mạng chung.”</p>
 <span class="kinh-cite">MA 152 - T26 0670a19–a23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
@@ -319,6 +345,7 @@ Khác với bản Pāḷi (kết bằng lời cảm hứng của Bà-la-môn Jā
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MA 152 ¶78</div><div class="kinh-body">
 <p class="han">佛說如是。鸚鵡摩納聞佛所說，歡喜奉行。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Anh Vũ Ma-nạp văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Đức Phật thuyết như vậy, Ma-nạp Anh Vũ sau khi nghe Phật dạy, hoan hỷ phụng hành.</p>
 <span class="kinh-cite">MA 152 - T26 0670a23–a24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma152/vi/tue_sy" target="_blank" rel="noopener">ma152/vi/tue_sy</a>)</span>
 </div></div>
@@ -337,7 +364,7 @@ Khác với bản Pāḷi (kết bằng lời cảm hứng của Bà-la-môn Jā
 
 **5. Từ "làm Trời" đến "Phạm thiên".** Bản Hán thêm một nấc mà MN99 không nêu: không chỉ sinh Phạm thiên, mà cả sinh làm Trời cũng vậy — điều quyết định không phải lời cầu khấn (tâm tham cầu), mà là cái tâm không kết, không oán đã thực sự được tu tập. Lời khấn không đưa ai lên trời; cái tâm vô lượng mới đưa.
 
-**6. Vì sao "như ý túc".** Ở ảnh dụ ngọn lửa, bản Hán nói lửa cháy không cần cỏ cây chỉ có thể có "do sức như ý túc" (<span class="han">如意足力</span>, *iddhipāda* — thần túc). Chi tiết này nhấn rằng hỷ lạc do ly dục không phải chuyện tự nhiên dễ dàng, mà là thành quả của một tâm đã tu tập, như năng lực siêu nhiên phải do công phu mà thành.
+**6. Vì sao "như ý túc".** Ở ảnh dụ ngọn lửa, bản Hán nói lửa cháy không cần cỏ cây chỉ có thể có "do sức như ý túc" (<span class="han">如意足力</span> <span class="hanviet-inline">(như ý túc lực)</span>, *iddhipāda* — thần túc). Chi tiết này nhấn rằng hỷ lạc do ly dục không phải chuyện tự nhiên dễ dàng, mà là thành quả của một tâm đã tu tập, như năng lực siêu nhiên phải do công phu mà thành.
 
 ## Đối chiếu các tạng
 
@@ -352,11 +379,11 @@ Cần phân biệt: **MA170 (Kinh Anh Vũ)** đã đăng trên trang là bản H
 | Người hỏi | <span class="han">鸚鵡摩納都題子</span> Anh Vũ Ma-nạp Đô-đề Tử | Subha Todeyyaputta |
 | Nơi chốn | Vương Xá, rừng Trúc, vườn Ca-lan-đa | Xá-vệ, Kỳ-đà-lâm (Jetavana) |
 | Năm pháp tế tự | chân đế, tụng tập, nhiệt hành, khổ hạnh, phạm hạnh | chân thực, khổ hạnh, phạm hạnh, tụng đọc, **thí xả** |
-| Pháp thứ sáu | bố thí vì lòng thương xót (<span class="han">愍傷心</span>) | lòng ái mẫn (*anukampā*) |
+| Pháp thứ sáu | bố thí vì lòng thương xót (<span class="han">愍傷心</span> <span class="hanviet-inline">(mẫn thương tâm)</span>) | lòng ái mẫn (*anukampā*) |
 | Năm pháp che tâm | dục, sân, **thân kiến, giới thủ**, nghi | năm triền cái: tham dục, sân, **hôn trầm thụy miên, trạo hối**, nghi |
 | Thước đo lời nói | ba cặp: khả / chân / cao | bốn: được chấp nhận, suy tư, cân nhắc, liên hệ mục đích |
 | Cầu sinh thiên | **làm Trời rồi Phạm thiên** (hai hạng) | chỉ Phạm thiên |
-| Ngọn lửa không củi | do **như ý túc** (<span class="han">如意足力</span>) | trừ phi dùng thần thông |
+| Ngọn lửa không củi | do **như ý túc** (<span class="han">如意足力</span> <span class="hanviet-inline">(như ý túc lực)</span>) | trừ phi dùng thần thông |
 | Tên mười cổ đức | Dạ-tra … Bà-hòa (phiên âm Hán) | Aṭṭhaka … Bhagu (Pāḷi) |
 | Kết kinh | Anh Vũ quy y → "hoan hỷ phụng hành"; **không có Jānussoṇi** | 4 ảnh dụ + quy y + **Jānussoṇi thốt lời cảm hứng** |
 
