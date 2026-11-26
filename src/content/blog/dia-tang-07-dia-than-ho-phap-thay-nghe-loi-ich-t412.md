@@ -121,6 +121,7 @@ Kinh nói: người bệnh nặng nếu nghiệp còn thọ thì mau lành, nế
 ## Đọc tiếp
 
 - Phần trước: [Kinh Địa Tạng - Xưng danh hiệu Phật và công đức bố thí (phần 6/8)](/blog/dia-tang-06-xung-danh-hieu-phat-cong-duc-bo-thi-t412/)
+- Phần sau: [Kinh Địa Tạng - Giao phó cho trời người (phần 8/8)](/blog/dia-tang-08-giao-pho-cho-troi-nguoi-t412/)
 
 ## Mục lục Kinh Địa Tạng
 
@@ -131,7 +132,7 @@ Kinh nói: người bệnh nặng nếu nghiệp còn thọ thì mau lành, nế
 5. [Phần 5. Lợi ích kẻ còn người mất và Diêm La tán thán](/blog/dia-tang-05-loi-ich-ton-vong-diem-la-t412/)
 6. [Phần 6. Xưng danh hiệu Phật và công đức bố thí](/blog/dia-tang-06-xung-danh-hieu-phat-cong-duc-bo-thi-t412/)
 7. **Phần 7. Địa thần hộ pháp và thấy nghe được lợi ích** (bài này)
-8. Phần 8. Giao phó cho trời người *(sắp đăng)*
+8. [Phần 8. Giao phó cho trời người](/blog/dia-tang-08-giao-pho-cho-troi-nguoi-t412/)
 
 ## Nguồn tham khảo
 

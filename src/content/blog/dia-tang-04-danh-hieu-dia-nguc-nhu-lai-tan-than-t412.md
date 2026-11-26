@@ -146,6 +146,7 @@ Những ngày trai trong tháng tương ứng với ngày Bố-tát (uposatha) t
 ## Đọc tiếp
 
 - Phần trước: [Kinh Địa Tạng - Nghiệp cảm của chúng sinh cõi Diêm-phù (phần 3/8)](/blog/dia-tang-03-nghiep-cam-chung-sinh-diem-phu-t412/)
+- Phần sau: [Kinh Địa Tạng - Lợi ích kẻ còn người mất và Diêm La tán thán (phần 5/8)](/blog/dia-tang-05-loi-ich-ton-vong-diem-la-t412/)
 
 ## Mục lục Kinh Địa Tạng
 
@@ -153,10 +154,10 @@ Những ngày trai trong tháng tương ứng với ngày Bố-tát (uposatha) t
 2. [Phần 2. Phân thân tập hội và nghiệp duyên chúng sinh](/blog/dia-tang-02-phan-than-tap-hoi-nghiep-duyen-t412/)
 3. [Phần 3. Nghiệp cảm của chúng sinh cõi Diêm-phù](/blog/dia-tang-03-nghiep-cam-chung-sinh-diem-phu-t412/)
 4. **Phần 4. Danh hiệu địa ngục và Như Lai tán thán** (bài này)
-5. Phần 5. Lợi ích kẻ còn người mất và Diêm La tán thán *(sắp đăng)*
-6. Phần 6. Xưng danh hiệu Phật và công đức bố thí *(sắp đăng)*
-7. Phần 7. Địa thần hộ pháp và thấy nghe được lợi ích *(sắp đăng)*
-8. Phần 8. Giao phó cho trời người *(sắp đăng)*
+5. [Phần 5. Lợi ích kẻ còn người mất và Diêm La tán thán](/blog/dia-tang-05-loi-ich-ton-vong-diem-la-t412/)
+6. [Phần 6. Xưng danh hiệu Phật và công đức bố thí](/blog/dia-tang-06-xung-danh-hieu-phat-cong-duc-bo-thi-t412/)
+7. [Phần 7. Địa thần hộ pháp và thấy nghe được lợi ích](/blog/dia-tang-07-dia-than-ho-phap-thay-nghe-loi-ich-t412/)
+8. [Phần 8. Giao phó cho trời người](/blog/dia-tang-08-giao-pho-cho-troi-nguoi-t412/)
 
 ## Nguồn tham khảo
 

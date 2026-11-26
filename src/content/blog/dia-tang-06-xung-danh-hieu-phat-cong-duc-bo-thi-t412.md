@@ -99,6 +99,7 @@ Kinh nhiều lần so sánh: hồi hướng cho riêng mình hay quyến thuộc
 ## Đọc tiếp
 
 - Phần trước: [Kinh Địa Tạng - Lợi ích kẻ còn người mất và Diêm La tán thán (phần 5/8)](/blog/dia-tang-05-loi-ich-ton-vong-diem-la-t412/)
+- Phần sau: [Kinh Địa Tạng - Địa thần hộ pháp và thấy nghe được lợi ích (phần 7/8)](/blog/dia-tang-07-dia-than-ho-phap-thay-nghe-loi-ich-t412/)
 
 ## Mục lục Kinh Địa Tạng
 
@@ -108,8 +109,8 @@ Kinh nhiều lần so sánh: hồi hướng cho riêng mình hay quyến thuộc
 4. [Phần 4. Danh hiệu địa ngục và Như Lai tán thán](/blog/dia-tang-04-danh-hieu-dia-nguc-nhu-lai-tan-than-t412/)
 5. [Phần 5. Lợi ích kẻ còn người mất và Diêm La tán thán](/blog/dia-tang-05-loi-ich-ton-vong-diem-la-t412/)
 6. **Phần 6. Xưng danh hiệu Phật và công đức bố thí** (bài này)
-7. Phần 7. Địa thần hộ pháp và thấy nghe được lợi ích *(sắp đăng)*
-8. Phần 8. Giao phó cho trời người *(sắp đăng)*
+7. [Phần 7. Địa thần hộ pháp và thấy nghe được lợi ích](/blog/dia-tang-07-dia-than-ho-phap-thay-nghe-loi-ich-t412/)
+8. [Phần 8. Giao phó cho trời người](/blog/dia-tang-08-giao-pho-cho-troi-nguoi-t412/)
 
 ## Nguồn tham khảo
 
