@@ -82,14 +82,15 @@ Bảy điều đầu phần lớn hướng vào việc tự tu: thấy vô thư�
 
 ## Ý nghĩa
 
-Tám điều có thể đọc như một lộ trình ngắn:
+Tám điều có thể đặt cạnh những giáo lý nền tảng rất rõ:
 
-- **Thấy đúng** (điều 1): vô thường, khổ, vô ngã.
-- **Sống giản dị** (điều 2, 3, 7): ít muốn, biết đủ, không nhiễm năm dục.
-- **Nỗ lực và học hỏi** (điều 4, 5): tinh tấn, nghe nhiều để tăng trí tuệ.
-- **Mở lòng** (điều 6, 8): bố thí, bình đẳng oán thân, phát tâm độ tất cả.
+- **Điều 1** là ba pháp ấn **vô thường, khổ, vô ngã** ([Pháp Cú 277](/blog/phap-cu-277-tat-ca-hanh-vo-thuong/)–[279](/blog/phap-cu-279-tat-ca-phap-vo-nga/)) và giáo lý **năm uẩn** (SN 22.59). "Tâm là nguồn ác" gần với [Pháp Cú 1](/blog/phap-cu-1-tam-dan-dau-cac-phap-nghiep-ac/): ý dẫn đầu các pháp.
+- **Điều 2, 3, 7**: ít muốn, biết đủ, xa năm dục là thực hành **Tập đế** ngược chiều: khổ khởi từ ái (SN 56.11), bớt ái thì bớt khổ. [Đại kinh Khổ uẩn (MN 13)](/blog/mn13-dai-kinh-kho-uan-mahadukkhakkhandha/) phân tích vị ngọt, nguy hiểm và sự xuất ly của dục.
+- **Điều 4**: tinh tấn phá phiền não là **chánh tinh tấn** trong Bát chánh đạo; [Kinh Tất cả lậu hoặc (MN 2)](/blog/mn2-kinh-tat-ca-cac-lau-hoac-sabbasava/) chỉ ra bảy cách đoạn lậu hoặc.
+- **Điều 5**: học rộng để tăng tuệ, gần với **văn, tư, tu**.
+- **Điều 6, 8**: bố thí, bình đẳng oán thân, độ khắp chúng sinh là **bốn tâm vô lượng** ([MN 7](/blog/mn7-kinh-vi-du-tam-vai-vattha/)) mở rộng thành nguyện Bồ-tát.
 
-Vì ngắn gọn, kinh rất hợp để tụng thuộc lòng và mang theo trong đời sống hằng ngày, đúng như câu mở đầu: "ngày đêm chí tâm tụng niệm".
+Tên "đại nhân giác" có gốc rõ trong AN 8.30: tám suy niệm của bậc đại nhân mà Phật xác nhận với ngài A-na-luật. Tụng kinh này vì vậy không phải để cầu phước, mà để mỗi ngày soi lại đời mình theo tám điều ấy.
 
 ## Đối chiếu
 

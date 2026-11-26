@@ -126,14 +126,14 @@ Câu này cũng nối thẳng về câu hỏi ban đầu của Tu-bồ-đề ở
 
 ## Ý nghĩa
 
-Phần 6–10 của Kim Cang lần lượt gỡ những chỗ bám tinh tế hơn so với Bài 1:
+Phần 6–10 của Kim Cang đi sâu một bước: không chỉ buông cái tôi, mà buông cả chỗ bám vào giáo pháp và quả vị.
 
-- **Bám giáo pháp** → giáo pháp như chiếc bè, dùng để qua sông.
-- **Bám ý niệm giác ngộ** → không có pháp cố định để đắc hay để nói.
-- **Bám danh hiệu tu chứng** → bậc thánh không tự nghĩ "ta đã đắc".
-- **Bám công trình tốt đẹp** → trang nghiêm mà không coi là của mình.
+- **Chiếc bè** là ví dụ có gốc trực tiếp trong [Kinh Ví dụ con rắn (MN 22)](/blog/mn22-kinh-vi-du-con-ran-alagaddupama/): người qua sông nhờ bè, đến bờ rồi không vác bè đi. Kim Cang dẫn lại đúng ý ấy: "pháp còn phải bỏ, huống là phi pháp".
+- **Không có pháp cố định để đắc** là hệ quả của **Duyên khởi**: mọi pháp do duyên hợp, không có tự tánh để nắm ([MA 30](/blog/ma30-kinh-tuong-tich-du-tuong-tich-du-kinh/)).
+- **Bốn quả Thanh văn không nghĩ "ta đắc"**: trong kinh Pāḷi, bậc A-la-hán đã đoạn ngã mạn (*asmimāna*), nên không còn "ta là người đắc". [Kinh Pháp môn căn bản (MN 1)](/blog/mn1-kinh-phap-mon-can-ban/) cho thấy bậc giác ngộ biết đất là đất mà "không tưởng tri" mình trong đó.
+- **Ưng vô sở trụ nhi sinh kỳ tâm** có thể hiểu qua **Tứ niệm xứ**: thấy rõ sắc, thanh, hương, vị... đến rồi đi, không dính theo ([MN 10](/blog/mn10-kinh-niem-xu-satipatthana/)). Tâm vẫn sinh, vẫn biết, vẫn làm, nhưng không trụ.
 
-Điểm chung: cái gì càng quý — giáo pháp, giác ngộ, quả vị, công đức — thì càng dễ trở thành chỗ bám kín đáo nhất. Với người tại gia, có thể thử quan sát điều này trong việc thiện của chính mình: khi làm một việc tốt, tâm có muốn được gọi là "người tốt" không? Khi tu tập lâu năm, có muốn được coi là "người tu giỏi" không? Thấy được những mong muốn ấy mà không trách mình, chỉ nhẹ nhàng buông, chính là tập "vô sở trụ" trong đời thường.
+Ý nghĩa thực tập: học pháp để sống nhẹ hơn, không để có thêm một thứ để tự hào hay tranh cãi.
 
 ## Đối chiếu
 

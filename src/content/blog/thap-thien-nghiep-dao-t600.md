@@ -87,10 +87,15 @@ Ví dụ kết gói lại toàn bộ kinh. Thành phố, làng mạc, cây cỏ,
 
 ## Ý nghĩa
 
-- **Tâm tạo nghiệp, mà không có "người làm"**: nhân quả và vô ngã đi cùng nhau.
-- **Một pháp**: ngày đêm nghĩ đến điều lành, để điều lành lớn lên trong từng niệm.
-- **Mười điều lành là nền**, không phải bậc thấp để vượt qua.
-- **Hồi hướng** biến mỗi việc lành thường ngày thành một phần của con đường thành Phật.
+Kinh Thập Thiện đặt nền đạo đức trên hai giáo lý cốt lõi: **nghiệp** và **vô ngã**.
+
+- **Hình sắc khác nhau do nghiệp**: [Tiểu kinh Nghiệp phân biệt (MN 135)](/blog/mn135-tieu-kinh-nghiep-phan-biet/) (tương đương [MA 170](/blog/ma170-kinh-anh-vu/)) giải thích vì sao người sống lâu, người chết yểu, người đẹp, người xấu: "chúng sinh là chủ nhân của nghiệp". Kinh Thập Thiện nói cùng ý với Long vương.
+- **Có nghiệp mà không có người làm**: đây là chỗ rất gần Kinh Đệ nhất nghĩa không (SA 335): "có nghiệp báo mà không có người tác". Nghiệp vận hành theo **Duyên khởi**, không cần một tự ngã thường còn.
+- **Mười nghiệp thiện** chính là khung trong [Kinh Saleyyaka (MN 41)](/blog/mn41-kinh-saleyyaka-saleyyaka/), chia theo thân, khẩu, ý; chúng tương ứng với **chánh nghiệp, chánh ngữ, chánh tư duy, chánh kiến** trong Bát chánh đạo.
+- **Một pháp: ngày đêm nghĩ điều lành**: [Kinh Song tầm (MN 19)](/blog/mn19-kinh-song-tam-dvedhavitakka/) dạy chia tư duy làm hai loại, nuôi loại lành, bỏ loại bất thiện; [MN 20](/blog/mn20-kinh-an-tru-tam-vitakkasanthana/) dạy cách thay thế ý nghĩ xấu. Đây là **chánh tinh tấn**.
+- **Mặt đất**: [Đại kinh Giáo giới La-hầu-la (MN 62)](/blog/mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada/) dạy tu tâm như đất, nhận mọi thứ mà không phản ứng; Kinh Thập Thiện dùng đất theo nghĩa nền móng.
+
+Mười điều lành vì vậy không phải điều kiện để được phước hay tránh họa, mà là nền để tâm đủ yên cho định và tuệ phát sinh.
 
 ## Đối chiếu
 

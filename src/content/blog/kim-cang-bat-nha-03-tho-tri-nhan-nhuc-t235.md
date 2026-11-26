@@ -106,13 +106,13 @@ Ví dụ này cho thấy "không trụ" không làm người ta mờ đi hay th�
 
 ## Ý nghĩa
 
-Phần 11–14 chuyển trọng tâm của Kim Cang từ "phước" sang "thấy":
+Phần 11–14 nối Bát-nhã với hai đức hạnh rất cụ thể: thọ trì và nhẫn nhục.
 
-- **Phước của sự hiểu** lớn hơn phước vật chất, vì một cái thấy đúng thay đổi được cả đời người và truyền được cho người khác.
-- **Tên gọi** — kể cả tên kinh — là phương tiện, không phải thực thể để bám.
-- **Thật tướng** không phải một hình ảnh mới, mà là thấy mọi hình ảnh đều không cố định.
-- **Nhẫn nhục** thật sự không đến từ sức chịu đựng của một cái ta, mà từ chỗ cái ta không còn đứng ra để bị tổn thương.
-- **Không trụ** làm cho mắt sáng hơn, không làm cho tâm trống rỗng.
+- **Phước của việc thọ trì kinh** được so với bảy báu đầy cõi. Điều kinh muốn nói không phải là tụng kinh để lấy phước, mà là: **hiểu và sống theo** một bài kệ thì giá trị hơn mọi của cải, vì chỉ trí tuệ mới chuyển được khổ. [Pháp Cú 100](/blog/phap-cu-100-mot-loi-co-ich-hon-ngan-loi-vo-nghia/) nói cùng ý: một lời có ích hơn ngàn lời vô nghĩa.
+- **Nhẫn nhục không thấy có ta**: chuyện vua Ca-lợi rất gần với [Kinh Ví dụ cái cưa (MN 21)](/blog/mn21-kinh-vi-du-cai-cua-kakacupama/): dù bị cưa từng chi thể, nếu khởi tâm ác thì "không phải là người làm theo lời Ta". Kim Cang giải thích vì sao làm được: không còn tướng ngã thì không còn ai để bị nhục.
+- **Người vào chỗ tối, người có mắt sáng** là hình ảnh của **chánh kiến**, chi đầu tiên của Bát chánh đạo ([MN 9](/blog/mn9-kinh-chanh-tri-kien-sammaditthi/)). Bố thí với tâm chấp thì vẫn tối; với tâm không chấp thì thấy rõ.
+
+Nhẫn ở đây không phải nén chịu, mà là thấy rõ cơn giận cũng do duyên sinh, như [MN 20](/blog/mn20-kinh-an-tru-tam-vitakkasanthana/) dạy các cách chuyển hóa tư duy bất thiện.
 
 ## Đối chiếu
 

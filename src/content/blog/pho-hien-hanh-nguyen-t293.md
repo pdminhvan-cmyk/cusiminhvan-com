@@ -97,11 +97,15 @@ Nội dung hồi hướng rất cụ thể: mong chúng sinh an lạc, không b�
 
 ## Ý nghĩa
 
-Phẩm Phổ Hiền Hạnh Nguyện thường được xem là bản tóm lược thực hành của cả Kinh Hoa Nghiêm. Nếu phần lớn Hoa Nghiêm mô tả những cảnh giới bao la khó hình dung, thì phẩm này đưa tất cả về mười việc làm, và ba điểm đáng giữ:
+Mười hạnh nguyện có thể đọc như một bản đồ Đại Thừa đặt trên nền giáo lý chung:
 
-- **Hạnh đi cùng nguyện.** Nguyện không phải mơ ước suông; mỗi nguyện là một việc làm cụ thể bằng thân, khẩu, ý.
-- **Không có điểm dừng.** Nguyện chỉ hết khi hư không và phiền não chúng sinh hết, tức là không bao giờ.
-- **Chúng sinh ở trung tâm.** Phụng sự chúng sinh là cúng dường chư Phật; quả Bồ-đề thuộc về chúng sinh.
+- **Hạnh đi cùng nguyện**: mỗi nguyện là việc làm bằng thân, khẩu, ý, tức là **Giới** được mở rộng. [Kinh Giáo giới La-hầu-la ở rừng Am-bà-la (MN 61)](/blog/mn61-ambalatthikarahulovadasutta/) dạy soi xét từng hành động thân, khẩu, ý như soi gương; Phổ Hiền dạy hướng cả ba nghiệp ấy về chư Phật và chúng sinh.
+- **Không có điểm dừng**: tâm trải khắp "hư không giới" rất gần với **bốn tâm vô lượng** trong kinh Pāḷi, từ, bi, hỷ, xả trải khắp bốn phương "không hạn lượng" ([MN 7](/blog/mn7-kinh-vi-du-tam-vai-vattha/)). Nguyện thứ năm, **tùy hỷ**, chính là tâm hỷ.
+- **Chúng sinh là gốc rễ**: ví dụ cây Bồ-đề giữa sa mạc nói rằng không có chúng sinh thì không có Bồ-đề. Ý ấy gần với lời Phật trong ví dụ người nhào lộn (SN 47.19): giữ mình là giữ người, giữ người là giữ mình.
+- **Cúng dường bằng pháp là hơn hết**: trong DN 16, Phật nói người thực hành pháp đúng pháp mới là tôn kính Như Lai cao nhất. Lễ bái, cúng dường vì vậy không phải để cầu phước, mà để nuôi dưỡng tâm kính và tâm buông.
+- **Hồi hướng**: không giữ công đức cho riêng mình là một cách tập buông **ngã sở**, thứ "của tôi" mà [MN 22](/blog/mn22-kinh-vi-du-con-ran-alagaddupama/) dạy phải buông.
+
+Điểm đáng giữ: Phổ Hiền không phải một cảnh giới xa xôi, mà là thái độ sống mỗi ngày, kính người, mừng cái tốt của người, và làm việc lành không đòi điểm dừng.
 
 ## Đối chiếu
 

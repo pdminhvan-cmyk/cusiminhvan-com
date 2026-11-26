@@ -101,13 +101,15 @@ Câu kết của kinh giống như nhiều kinh khác: Xá-lợi-phất, các T�
 
 ## Ý nghĩa
 
-Truyền thống Tịnh độ thường tóm Kinh A-di-đà vào ba chữ **Tín – Nguyện – Hạnh**, và cả ba đều có trong nửa sau của kinh:
+Truyền thống Tịnh độ tóm Kinh A-di-đà vào ba chữ **Tín, Nguyện, Hạnh**. Đọc cạnh giáo lý nền tảng, ba chữ ấy không xa lạ:
 
-- **Tín**: tin lời Đức Thích Ca và chư Phật sáu phương — những vị "hiện tướng lưỡi rộng dài", tức không bao giờ nói dối.
-- **Nguyện**: phát nguyện sinh về Cực Lạc — kinh khuyên điều này ít nhất ba lần, và nói nguyện ở thì nào thì "sinh" ở thì ấy.
-- **Hạnh**: chấp trì danh hiệu đến nhất tâm bất loạn.
+- **Tín**: niềm tin trong đạo Phật là tin có kiểm chứng, như Phật khuyên quan sát người thầy trước khi tin ([Kinh Tư sát (MN 47)](/blog/mn47-kinh-tu-sat-vimamsaka/)). Chư Phật "hiện tướng lưỡi rộng dài" là biểu tượng của lời chân thật, không phải lời hứa ban phát.
+- **Nguyện**: một hướng tâm rõ ràng, gần với **chánh tư duy** trong Bát chánh đạo.
+- **Hạnh**: chấp trì danh hiệu đến **nhất tâm bất loạn** là một pháp tu **định**. Kinh Pāḷi dạy niệm Phật (*buddhānussati*) như một trong sáu tùy niệm làm tâm lắng dịu (AN 6.10); [MN 20](/blog/mn20-kinh-an-tru-tam-vitakkasanthana/) dạy cách đưa tâm tán loạn trở về. Cái khó không nằm ở câu niệm, mà ở chữ "bất loạn".
 
-Với người không hành trì Tịnh độ, kinh vẫn có những điều gần gũi: một phép tu giữ tâm vào một đối tượng duy nhất; mong ước có một cái tâm tỉnh táo, không điên đảo khi lâm chung; và sự thừa nhận thẳng thắn rằng chúng ta đang sống giữa một thời đại nhiều "vẩn đục" — nên càng cần một điểm tựa vững chắc cho tâm.
+**Tâm không điên đảo lúc lâm chung** là điều Phật giáo mọi truyền thống đều coi trọng. Trong [Kinh Giáo giới Cấp Cô Độc (MN 143)](/blog/mn143-kinh-giao-gioi-cap-co-doc-anathapindikovada/), ngài Xá-lợi-phất giúp ông Cấp Cô Độc lúc hấp hối bằng cách hướng tâm buông chấp từng căn, từng uẩn. Sự an ổn lúc chết đến từ tâm đã được tập luyện, không đến từ một nghi thức.
+
+**Đời ác năm trược** là cách nói khác của **Khổ đế** trong bối cảnh xã hội; "pháp khó tin" là lời thừa nhận rằng giữa thời nhiễu loạn, giữ được nhất tâm là việc khó. Vì vậy niệm Phật hiểu đúng không phải tụng để cầu phước hay tránh họa, mà là một con đường luyện tâm, như [Pháp Cú 35](/blog/phap-cu-35-dieu-phuc-tam-dem-lai-an-lac/) nói: điều phục tâm đem lại an lạc.
 
 ## Đối chiếu
 

@@ -112,13 +112,14 @@ Phần 19 (Pháp giới thông hóa) kết lại bằng một câu ngắn về p
 
 ## Ý nghĩa
 
-Phần 15–19 là chỗ Kim Cang quay lại soi vào chính người tu:
+Phần 15–19 hỏi lại câu hỏi đầu kinh, nhưng lần này nhắm vào chính người tu.
 
-- **Bị khinh chê** không phải bằng chứng con đường sai; có thể nhận lấy nhẹ nhàng như nghiệp cũ đang trả.
-- **Câu hỏi lặp lại** cho thấy cái hiểu cũng có thể trở thành chỗ bám; lần này phải buông cả hình ảnh "ta là người phát tâm".
-- **Như Lai là nghĩa như** — không phải một cái gì đạt được, mà là sự thật vốn có nơi mọi pháp.
-- **Bồ-tát thật** là người thông đạt vô ngã, không phải người tuyên bố "ta sẽ độ chúng sinh".
-- **Tâm ba thời không nắm được** — vì vậy cũng không có gì để giữ chặt hay sợ hãi.
+- **Không có pháp gọi là Bồ-tát**: sau khi buông chấp đối tượng, kinh buông luôn chủ thể. Đây là **vô ngã** trọn vẹn, như Phật dạy trong [MN 22](/blog/mn22-kinh-vi-du-con-ran-alagaddupama/): không có gì trong năm uẩn đáng gọi là "tự ngã của tôi".
+- **Như Lai là nghĩa như của các pháp**: "như" (*tathatā*) là thực tại đúng như nó là. Kinh Pāḷi dùng chữ gần tương tự khi nói về **Duyên khởi**: tính "như vậy, không sai khác" của các duyên (SN 12.20).
+- **Ba thời tâm bất khả đắc**: tâm quá khứ đã qua, tương lai chưa đến, hiện tại không dừng. [Kinh Nhất dạ hiền giả (MN 131)](/blog/mn131-kinh-nhat-da-hien-gia-bhaddekaratta/) dạy: đừng truy tìm quá khứ, đừng ước vọng tương lai, quán pháp hiện tại ngay tại đây. Hai kinh gặp nhau ở chỗ: không có một "cái tâm" cố định nào để nắm.
+- **Bị khinh chê mà nghiệp được tiêu** nên hiểu theo luật **nhân quả** chứ không như phép màu: nhẫn chịu không oán trách thì không gieo thêm nghiệp mới ([Pháp Cú 5](/blog/phap-cu-5-han-thu-khong-dut-han-thu/)).
+
+Lời mời thực tập: thử quan sát một ý nghĩ từ lúc khởi đến lúc tan, như Tứ niệm xứ dạy, sẽ thấy "tâm bất khả đắc" rất cụ thể.
 
 ## Đối chiếu
 

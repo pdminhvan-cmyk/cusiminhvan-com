@@ -142,13 +142,14 @@ Vài chỗ khác nhau dễ thấy giữa hai bản: Phạn văn mở đầu bằ
 
 ## Ý nghĩa
 
-Tâm Kinh thường được hiểu như một lời nói về "cái không", nhưng đọc kỹ thì trục của bài kinh là **sự buông bỏ chỗ bám**. Bồ-tát thấy năm uẩn không có tự tánh; vì vậy không có gì để chiếm giữ — ngay cả giáo pháp, ngay cả trí tuệ. Khi không còn gì để chiếm giữ, tâm không vướng ngại, và không còn sợ.
+Tâm Kinh dễ bị đọc như một chuỗi phủ định huyền bí. Đặt cạnh kinh điển Pāḷi và A-hàm, nó lại rất gần với những gì Đức Phật dạy từ bài pháp thứ hai.
 
-Với người tụng kinh hằng ngày, có thể dùng ba câu làm chỗ dừng để quán:
+- **Năm uẩn đều không** là bước tiếp nối của giáo lý **vô ngã**. Trong Kinh Vô Ngã Tướng (SN 22.59), Phật hỏi từng uẩn: sắc là thường hay vô thường? Cái gì vô thường, khổ, biến đổi thì có nên xem là "của tôi, là tôi" không? [Đại kinh Mãn nguyệt (MN 109)](/blog/mn109-dai-kinh-man-nguyet-mahapunnama/) và [Kinh Ví dụ con rắn (MN 22)](/blog/mn22-kinh-vi-du-con-ran-alagaddupama/) lặp lại cùng câu hỏi ấy. "Chiếu kiến ngũ uẩn giai không" là thấy tận cùng điều đó.
+- **Không** không phải là "không có gì", mà là **không có tự tánh riêng, vì do duyên mà có**. Đây chính là **Duyên khởi**: [Kinh Tượng tích dụ (MA 30)](/blog/ma30-kinh-tuong-tich-du-tuong-tich-du-kinh/) và [MN 28](/blog/mn28-dai-kinh-du-dau-chan-voi-mahahatthipadopama/) nói "ai thấy duyên khởi là thấy Pháp". Luận Trung quán (24.18) về sau nói gọn: pháp do nhân duyên sinh, đó gọi là không.
+- **"Vô khổ, tập, diệt, đạo"** không phủ nhận Tứ đế. Nó nhắc rằng ngay cả giáo pháp cũng là chiếc bè, dùng để qua sông chứ không để vác theo (MN 22).
+- **Tâm không vướng ngại, không sợ hãi** là kết quả của tuệ, đúng trình tự **Giới, Định, Tuệ**. Bát-nhã không phải một lý thuyết để tin, mà là một cách nhìn để tập.
 
-- *Chiếu kiến ngũ uẩn giai không* — lúc khó chịu, nhìn xem cơn khó chịu ấy gồm những gì: cảm giác nào, ý nghĩ nào, phản ứng nào. Khi tách ra được, nó bớt là một khối đè nặng.
-- *Sắc tức thị không* — không cần đi tìm sự an ổn ở một nơi khác; nó nằm ngay trong cách nhìn lại cái đang có.
-- *Tâm vô quái ngại* — đánh giá việc tu không qua việc hiểu được bao nhiêu, mà qua việc tâm còn vướng và sợ đến đâu.
+Với người học, có thể bắt đầu rất gần: khi một cảm giác khó chịu khởi lên, quán nó như [Kinh Niệm xứ (MN 10)](/blog/mn10-kinh-niem-xu-satipatthana/) dạy, thấy nó sinh, nó diệt, không phải "tôi". Đó là một chút "chiếu kiến ngũ uẩn giai không" trong đời thường.
 
 ## Đối chiếu
 

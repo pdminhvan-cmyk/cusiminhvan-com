@@ -116,6 +116,17 @@ Qua năm bài, Kinh Kim Cang đi từ một buổi sáng khất thực bình th�
 4. **Soi lại người tu**: không có pháp gọi là Bồ-tát; tâm ba thời không nắm được. ([Bài 4](/blog/kim-cang-bat-nha-04-cuu-canh-vo-nga-t235/))
 5. **Kết**: không thấy Như Lai qua sắc, thanh; không rơi vào đoạn diệt; quán mọi pháp hữu vi như mộng huyễn. (bài này)
 
+## Ý nghĩa
+
+Phần cuối Kim Cang gói toàn bộ giáo lý vào bài kệ sáu ví dụ, và bài kệ ấy có gốc rất rõ trong kinh Nguyên thủy.
+
+- **Như mộng, huyễn, bọt, bóng, sương, chớp** nhắc ngay đến Kinh Bọt nước (SN 22.95, tương đương SA 265): sắc như đống bọt, thọ như bong bóng nước, tưởng như ảo ảnh, hành như thân cây chuối, thức như trò ảo thuật. Cả hai đều chỉ về **vô thường, khổ, vô ngã** ([Pháp Cú 277](/blog/phap-cu-277-tat-ca-hanh-vo-thuong/)–[279](/blog/phap-cu-279-tat-ca-phap-vo-nga/)); [Pháp Cú 170](/blog/phap-cu-170-nhin-doi-nhu-bot-nuoc-than-chet-khong-thay/) cũng dạy nhìn đời như bọt nước.
+- **Không thấy Như Lai qua sắc, thanh**: tương ứng lời Phật với Vakkali (SN 22.87), "ai thấy Pháp là thấy Ta".
+- **Không rơi vào đoạn diệt**: Kim Cang tự chặn hiểu lầm "không" là hư vô. Phật Nguyên thủy cũng tránh cả thường kiến lẫn đoạn kiến, đi con đường giữa của **Duyên khởi** (SN 12.15).
+- **"Ưng tác như thị quán"**: kệ kết là một chữ **quán**, một pháp tu chứ không phải một kết luận triết học, gần với phần quán sinh diệt trong [Kinh Niệm xứ (MN 10)](/blog/mn10-kinh-niem-xu-satipatthana/).
+
+Đọc vậy, Kim Cang không xa rời Tứ đế: thấy rõ hữu vi như mộng là thấy Khổ đế; buông chấp là con đường; tâm không trụ là sự an ổn.
+
 ## Đối chiếu
 
 *(tham khảo)*

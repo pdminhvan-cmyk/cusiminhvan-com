@@ -157,13 +157,14 @@ Khối dưới đây là **nguyên văn Phạn** của Vajracchedikā Prajñāp�
 
 ## Ý nghĩa
 
-Phần mở đầu Kim Cang trả lời một câu hỏi thực tế: **người muốn sống theo lý tưởng giác ngộ thì đặt tâm ở đâu?** Câu trả lời của kinh gồm ba bước nối nhau:
+Phần mở đầu Kinh Kim Cang trả lời một câu hỏi rất thực tế: tâm nên an trụ ở đâu, và làm sao hàng phục nó? Câu trả lời gắn chặt với giáo lý nền tảng.
 
-- **Nguyện rộng mà không chấp** — muốn lợi ích cho tất cả, nhưng không dựng nên một cái "ta là người giúp".
-- **Làm mà không trụ** — bố thí, giúp người, làm việc thiện, mà không để tâm dừng lại trên món đồ, người nhận, hay ý niệm về công đức.
-- **Thấy mà không bám tướng** — kể cả với Phật, với thầy, với giáo pháp: kính trọng hình tướng nhưng không lẫn hình tướng với sự thật.
+- **Độ chúng sinh mà không thấy chúng sinh được độ** là **vô ngã** áp dụng vào lòng từ bi. Kinh Pāḷi dạy không chấp năm uẩn là "tôi, của tôi" (SN 22.59; [MN 22](/blog/mn22-kinh-vi-du-con-ran-alagaddupama/)); Kim Cang mở rộng: cũng đừng chấp có "người được tôi giúp". Khi bỏ được bốn tướng ngã, nhân, chúng sinh, thọ giả, việc giúp người không còn nuôi lớn cái tôi.
+- **Bố thí không trụ tướng** gần với lời dạy về buông chấp thủ đối với cả điều thiện: [MN 22](/blog/mn22-kinh-vi-du-con-ran-alagaddupama/) ví giáo pháp như chiếc bè, "pháp còn phải bỏ".
+- **Không thấy Như Lai qua thân tướng** tương ứng với lời Phật nói với Vakkali (SN 22.87): "Ai thấy Pháp là thấy Ta". Như Lai không phải một hình tướng để bám, mà là sự thật để thấy.
+- Cảnh mở đầu, khất thực, rửa chân, trải tọa cụ, là **Giới** và **chánh niệm** trong đời thường, như [Kinh Niệm xứ (MN 10)](/blog/mn10-kinh-niem-xu-satipatthana/) dạy tỉnh giác khi đi, đứng, ăn, mặc.
 
-Với người tại gia, có thể bắt đầu nhỏ: sau một việc làm tốt, để ý xem tâm có quay lại "đòi" một điều gì không — lời cảm ơn, sự công nhận, cảm giác mình tốt hơn người khác. Thấy được cái "đòi" ấy là đã bắt đầu thấy điều kinh gọi là "trụ tướng".
+Vì vậy, "an trụ tâm" trong Kim Cang không phải tìm một chỗ đứng cố định, mà là tập làm việc thiện với một cái tâm không bám.
 
 ## Đối chiếu
 
