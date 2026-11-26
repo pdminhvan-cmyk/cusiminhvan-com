@@ -4,6 +4,8 @@ type: tac-pham
 aliases: ["地藏經","地藏菩薩本願經","Địa Tạng Bồ Tát Bổn Nguyện Kinh","Kṣitigarbha Sūtra"]
 summary: "Địa Tạng Bồ Tát Bổn Nguyện Kinh - kinh Đại Thừa 2 quyển, 13 phẩm, bản Hán ghi do Thực-xoa-nan-đà dịch đời Đường (T412). Đức Phật thuyết trên cung trời Đao Lợi vì thân mẫu, kể tiền thân và đại nguyện của Bồ-tát Địa Tạng, giảng về nghiệp báo, hiếu đạo và lợi ích của việc làm lành cho người còn kẻ mất."
 posts:
+  - slug: "dia-tang-04-danh-hieu-dia-nguc-nhu-lai-tan-than-t412"
+    title: "Kinh Địa Tạng phần 4: Danh hiệu địa ngục và Như Lai tán thán (T412)"
   - slug: "dia-tang-03-nghiep-cam-chung-sinh-diem-phu-t412"
     title: "Kinh Địa Tạng phần 3: Nghiệp cảm của chúng sinh cõi Diêm-phù (T412)"
   - slug: "dia-tang-02-phan-than-tap-hoi-nghiep-duyen-t412"
