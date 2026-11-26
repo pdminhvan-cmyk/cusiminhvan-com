@@ -169,3 +169,13 @@ img { max-width: 100%; height: auto; }
 .pali { font-style: italic; }
 /* 2026-10-17: link/URL dai khong lam tran ngang tren dien thoai */
 .prose a, .prose code { overflow-wrap: anywhere; word-break: break-word; }
+
+/* Pháp Cú: Kệ trước / Kệ sau */
+.pc-nav{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:1.6rem 0 .6rem}
+.pc-nav a{display:block;background:var(--bg-soft);border:1px solid var(--border);border-radius:10px;padding:10px 14px;color:var(--fg);text-decoration:none;font-size:.92rem;line-height:1.4}
+.pc-nav a span{display:block;font-size:.78rem;font-weight:600;color:var(--accent-deep);margin-bottom:2px}
+.pc-nav a:hover{border-color:var(--accent)}
+.pc-nav .pc-next{text-align:right}
+.pc-index-link{text-align:center;margin:.4rem 0 1rem}
+.pc-index-link:empty{display:none}
+@media(max-width:600px){.pc-nav{grid-template-columns:1fr}.pc-nav .pc-next{text-align:left}}

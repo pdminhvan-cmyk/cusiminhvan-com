@@ -3,6 +3,7 @@
     { "href": "/", "label": "Trang chủ" },
     { "href": "/blog", "label": "Bài viết" },
     { "href": "/blog/category/kinh-dien", "label": "Tam Tạng Thánh Điển" },
+    { "href": "/blog/subcategory/kinh-phap-cu", "label": "Pháp Cú" },
     { "href": "/thuat-ngu", "label": "Tra cứu" },
     { "href": "/gioi-thieu", "label": "Giới thiệu" }
   ],

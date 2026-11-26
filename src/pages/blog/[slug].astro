@@ -23,6 +23,18 @@ const related = allPosts
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
   .slice(0, 10);
 
+// Pháp Cú: Kệ trước / Kệ sau theo số kệ đầu tiên trong slug
+const verseNum = (s: string) => { const m = s.match(/^phap-cu-(\d+)/); return m ? parseInt(m[1], 10) : null; };
+let pcPrev: any = null, pcNext: any = null;
+if (verseNum(post.slug) !== null) {
+  const pcList = allPosts
+    .filter((p) => verseNum(p.slug) !== null)
+    .sort((a, b) => verseNum(a.slug)! - verseNum(b.slug)! || a.slug.localeCompare(b.slug));
+  const i = pcList.findIndex((p) => p.slug === post.slug);
+  pcPrev = i > 0 ? pcList[i - 1] : null;
+  pcNext = i >= 0 && i < pcList.length - 1 ? pcList[i + 1] : null;
+}
+
 const shareText = encodeURIComponent(data.title);
 const shareUrl = encodeURIComponent(url);
 const share = {
@@ -86,6 +98,14 @@ if (data.faq.length > 0) {
       <a class="share-btn" href={share.x} target="_blank" rel="noopener">X</a>
       <a class="share-btn" href={share.telegram} target="_blank" rel="noopener">Telegram</a>
     </div>
+
+    {(pcPrev || pcNext) && (
+      <nav class="pc-nav" aria-label="Kệ trước / Kệ sau">
+        {pcPrev ? <a class="pc-prev" href={`/blog/${pcPrev.slug}/`}><span>← Kệ trước</span>{pcPrev.data.title}</a> : <span></span>}
+        {pcNext ? <a class="pc-next" href={`/blog/${pcNext.slug}/`}><span>Kệ sau →</span>{pcNext.data.title}</a> : <span></span>}
+      </nav>
+    )}
+    <p class="pc-index-link">{verseNum(post.slug) !== null && <a href="/blog/subcategory/kinh-phap-cu/">📜 Mục lục Kinh Pháp Cú</a>}</p>
 
     {data.faq.length > 0 && (
       <section class="faq">

@@ -11,8 +11,30 @@ const { Content } = await e.render();
 const TYPE = { 'thuat-ngu': '📖 Thuật ngữ', 'dia-danh': '🗺️ Địa danh', 'nhan-vat': '👤 Nhân vật', 'thoi-diem': '🕰️ Thời điểm', 'tac-pham': '📚 Tác phẩm', 'tac-gia': '✍️ Tác giả', 'giang-su': '🧑‍🏫 Giảng sư' };
 const d = e.data;
 const allTypes = [...new Set([d.type, ...((d.types) || [])])];
+const termUrl = `https://cusiminhvan.com/tra-cuu/${e.slug}/`;
+const jsonld = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'DefinedTerm',
+    name: d.term,
+    description: d.summary,
+    url: termUrl,
+    inLanguage: 'vi-VN',
+    ...(d.aliases && d.aliases.length ? { alternateName: d.aliases } : {}),
+    inDefinedTermSet: { '@type': 'DefinedTermSet', name: 'Tra cứu Phật học - Cư sĩ Minh Vân', url: 'https://cusiminhvan.com/thuat-ngu/' },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: 'https://cusiminhvan.com' },
+      { '@type': 'ListItem', position: 2, name: 'Tra cứu', item: 'https://cusiminhvan.com/thuat-ngu/' },
+      { '@type': 'ListItem', position: 3, name: d.term, item: termUrl },
+    ],
+  },
+];
 ---
-<BaseLayout title={d.term} description={d.summary} image={d.image} type="profile">
+<BaseLayout title={d.term} description={d.summary} image={d.image} type="profile" jsonld={jsonld}>
   <article class="container prose" style="max-width:760px;margin:36px auto">
     <p style="margin:0 0 4px"><a href="/thuat-ngu/">← Tra cứu</a> · {allTypes.map((t) => <span class="badge" style="margin-right:6px">{TYPE[t]}</span>)}</p>
     <h1 style="margin:.2rem 0">{d.term}</h1>

@@ -28,3 +28,4 @@ User-agent: meta-externalagent
 Allow: /
 
 Sitemap: https://cusiminhvan.com/sitemap.xml
+Sitemap: https://cusiminhvan.com/sitemap-index.xml
