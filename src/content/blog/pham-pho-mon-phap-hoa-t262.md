@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-dai-thua"
 tags: ["kinh đại thừa", "pháp hoa", "phổ môn", "t262", "quán thế âm", "cưu-ma-la-thập", "thích trí tịnh", "vô úy thí"]
 work: "Diệu Pháp Liên Hoa Kinh (妙法蓮華經) - phẩm 25"
-heroImage: "/images/posts/dai-thua-pho-mon-hero-v1.webp"
+heroImage: "/images/posts/dai-thua-pho-mon-hero-v3.webp"
 heroAlt: "Phẩm Phổ Môn — chữ Hán 觀世音菩薩普門品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Cưu-ma-la-thập dịch; kệ tụng: Xà-na-quật-đa) · Bản Việt HT. Thích Trí Tịnh"
 draft: false

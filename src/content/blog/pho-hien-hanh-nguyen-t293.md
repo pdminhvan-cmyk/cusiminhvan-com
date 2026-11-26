@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-dai-thua"
 tags: ["kinh đại thừa", "hoa nghiêm", "phổ hiền", "hạnh nguyện", "thập đại nguyện", "t293", "hằng thuận chúng sinh", "hồi hướng", "thích trí tịnh"]
 work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh, phẩm Nhập Bất Tư Nghì Giải Thoát Cảnh Giới Phổ Hiền Hạnh Nguyện (大方廣佛華嚴經·普賢行願品)"
-heroImage: "/images/posts/dai-thua-pho-hien-hero-v1.webp"
+heroImage: "/images/posts/dai-thua-pho-hien-hero-v3.webp"
 heroAlt: "Phẩm Phổ Hiền Hạnh Nguyện — chữ Hán 普賢行願, nhãn Đại Thừa"
 source: "CBETA, T10, no. 293, quyển 40 (Bát-nhã dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false

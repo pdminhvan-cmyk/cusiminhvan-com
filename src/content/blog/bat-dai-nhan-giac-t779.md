@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-dai-thua"
 tags: ["kinh đại thừa", "bát đại nhân giác", "t779", "an thế cao", "vô thường", "thiểu dục", "tri túc", "tinh tấn", "nguyên thuận"]
 work: "Phật Thuyết Bát Đại Nhân Giác Kinh (佛說八大人覺經)"
-heroImage: "/images/posts/dai-thua-bat-dai-nhan-giac-hero-v1.webp"
+heroImage: "/images/posts/dai-thua-bat-dai-nhan-giac-hero-v3.webp"
 heroAlt: "Kinh Bát Đại Nhân Giác — chữ Hán 八大人覺, nhãn Đại Thừa"
 source: "CBETA, T17, no. 779 (An Thế Cao dịch) · Bản Việt Nguyên Thuận"
 draft: false

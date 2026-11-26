@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-dai-thua"
 tags: ["kinh đại thừa", "a-di-đà", "tịnh độ", "cực lạc", "t366", "cưu-ma-la-thập", "xá-lợi-phất", "thích trí tịnh"]
 work: "Phật Thuyết A-di-đà Kinh (佛說阿彌陀經)"
-heroImage: "/images/posts/dai-thua-a-di-da-01-hero-v1.webp"
+heroImage: "/images/posts/dai-thua-a-di-da-01-hero-v3.webp"
 heroAlt: "Kinh A-di-đà bài 1 — chữ Hán 阿彌陀經, nhãn Đại Thừa"
 source: "CBETA, T12, no. 366 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
