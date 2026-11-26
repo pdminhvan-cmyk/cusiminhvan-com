@@ -109,17 +109,18 @@ Câu hỏi này cho thấy kinh ý thức rõ vấn đề đạo đức của "p
 ## Đọc tiếp
 
 - Phẩm trước: [Kinh Pháp Hoa - Phẩm Phương Tiện (phẩm 2/28)](/blog/phap-hoa-02-pham-phuong-tien-t262/)
+- Phẩm sau: [Kinh Pháp Hoa - Phẩm Tín Giải (phẩm 4/28)](/blog/phap-hoa-04-pham-tin-giai-t262/)
 
 ## Mục lục Kinh Pháp Hoa
 
 1. [Phẩm 1. Tựa](/blog/phap-hoa-01-pham-tua-t262/)
 2. [Phẩm 2. Phương Tiện](/blog/phap-hoa-02-pham-phuong-tien-t262/)
 3. **Phẩm 3. Thí Dụ** (bài này)
-4. Phẩm 4. Tín Giải *(sắp đăng)*
-5. Phẩm 5. Dược Thảo Dụ *(sắp đăng)*
-6. Phẩm 6. Thọ Ký *(sắp đăng)*
-7. Phẩm 7. Hóa Thành Dụ *(sắp đăng)*
-8. Phẩm 8. Ngũ Bá Đệ Tử Thọ Ký *(sắp đăng)*
+4. [Phẩm 4. Tín Giải](/blog/phap-hoa-04-pham-tin-giai-t262/)
+5. [Phẩm 5. Dược Thảo Dụ](/blog/phap-hoa-05-pham-duoc-thao-du-t262/)
+6. [Phẩm 6. Thọ Ký](/blog/phap-hoa-06-pham-tho-ky-t262/)
+7. [Phẩm 7. Hóa Thành Dụ](/blog/phap-hoa-07-pham-hoa-thanh-du-t262/)
+8. [Phẩm 8. Ngũ Bá Đệ Tử Thọ Ký](/blog/phap-hoa-08-pham-ngu-ba-de-tu-tho-ky-t262/)
 9. [Phẩm 9. Thọ Học Vô Học Nhơn Ký](/blog/phap-hoa-09-pham-tho-hoc-vo-hoc-nhon-ky-t262/)
 10. [Phẩm 10. Pháp Sư](/blog/phap-hoa-10-pham-phap-su-t262/)
 11. [Phẩm 11. Hiện Bửu Tháp](/blog/phap-hoa-11-pham-hien-buu-thap-t262/)
@@ -128,14 +129,14 @@ Câu hỏi này cho thấy kinh ý thức rõ vấn đề đạo đức của "p
 14. [Phẩm 14. An Lạc Hạnh](/blog/phap-hoa-14-pham-an-lac-hanh-t262/)
 15. [Phẩm 15. Tùng Địa Dũng Xuất](/blog/phap-hoa-15-pham-tung-dia-dung-xuat-t262/)
 16. [Phẩm 16. Như Lai Thọ Lượng](/blog/phap-hoa-16-pham-nhu-lai-tho-luong-t262/)
-17. Phẩm 17. Phân Biệt Công Đức *(sắp đăng)*
-18. Phẩm 18. Tùy Hỷ Công Đức *(sắp đăng)*
-19. Phẩm 19. Pháp Sư Công Đức *(sắp đăng)*
-20. Phẩm 20. Thường Bất Khinh Bồ-tát *(sắp đăng)*
-21. Phẩm 21. Như Lai Thần Lực *(sắp đăng)*
-22. Phẩm 22. Chúc Lụy *(sắp đăng)*
-23. Phẩm 23. Dược Vương Bồ-tát Bổn Sự *(sắp đăng)*
-24. Phẩm 24. Diệu Âm Bồ-tát *(sắp đăng)*
+17. [Phẩm 17. Phân Biệt Công Đức](/blog/phap-hoa-17-pham-phan-biet-cong-duc-t262/)
+18. [Phẩm 18. Tùy Hỷ Công Đức](/blog/phap-hoa-18-pham-tuy-hy-cong-duc-t262/)
+19. [Phẩm 19. Pháp Sư Công Đức](/blog/phap-hoa-19-pham-phap-su-cong-duc-t262/)
+20. [Phẩm 20. Thường Bất Khinh Bồ-tát](/blog/phap-hoa-20-pham-thuong-bat-khinh-t262/)
+21. [Phẩm 21. Như Lai Thần Lực](/blog/phap-hoa-21-pham-nhu-lai-than-luc-t262/)
+22. [Phẩm 22. Chúc Lụy](/blog/phap-hoa-22-pham-chuc-luy-t262/)
+23. [Phẩm 23. Dược Vương Bồ-tát Bổn Sự](/blog/phap-hoa-23-pham-duoc-vuong-t262/)
+24. [Phẩm 24. Diệu Âm Bồ-tát](/blog/phap-hoa-24-pham-dieu-am-t262/)
 25. [Phẩm 25. Phổ Môn](/blog/pham-pho-mon-phap-hoa-t262/)
 26. Phẩm 26. Đà-la-ni *(sắp đăng)*
 27. Phẩm 27. Diệu Trang Nghiêm Vương Bổn Sự *(sắp đăng)*

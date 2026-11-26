@@ -1,0 +1,119 @@
+---
+title: "Kinh Pháp Hoa phẩm 20: Phẩm Thường Bất Khinh Bồ-tát - Không dám khinh ai, vì ai cũng sẽ thành Phật (T262)"
+description: "Phẩm Thường Bất Khinh Bồ-tát Kinh Pháp Hoa: vị tỳ-kheo lễ lạy mọi người, bị mắng chửi đánh đập vẫn không giận, chính là tiền thân Đức Phật Thích-ca. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pali."
+pubDate: 2026-11-26T12:50:00-06:00
+category: "kinh-dien"
+subcategory: "kinh-dai-thua"
+tags: ["kinh đại thừa", "pháp hoa", "t262", "thường bất khinh", "nhẫn nhục", "phật tánh", "cưu-ma-la-thập", "thích trí tịnh"]
+work: "Diệu Pháp Liên Hoa Kinh (妙法蓮華經) - phẩm 20"
+heroImage: "/images/posts/dai-thua-phap-hoa-20-hero-v1.webp"
+heroAlt: "Kinh Pháp Hoa phần 20/28 - chữ Hán 常不輕菩薩品, nhãn Đại Thừa"
+source: "CBETA, T09, no. 262 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
+draft: false
+---
+
+> **Tóm tắt nhanh:** <span class="han">常不輕菩薩品</span> <span class="hanviet-inline">(Thường Bất Khinh Bồ-tát phẩm)</span> kể chuyện một tỳ-kheo trong thời tượng pháp, gặp ai cũng lễ lạy và nói: "Tôi rất kính quý vị, không dám khinh mạn, vì quý vị đều tu đạo Bồ-tát, sẽ thành Phật." Bị mắng, bị ném đá, ngài vẫn nói câu ấy. Đức Phật cho biết vị đó chính là tiền thân Ngài. Đây là phẩm dễ thực hành nhất của Pháp Hoa: kính người, nhẫn nhục, không đáp trả.
+
+## Bối cảnh
+
+Đức Phật nói với Bồ-tát Đắc Đại Thế. Câu chuyện xảy ra sau khi chánh pháp của Phật Oai Âm Vương đã diệt, trong thời tượng pháp, khi "tỳ-kheo tăng thượng mạn có thế lực lớn".
+
+Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ.
+
+Lời của Thường Bất Khinh trong Hán văn là hai mươi bốn chữ: <span class="han">我深敬汝等，不敢輕慢。所以者何？汝等皆行菩薩道，當得作佛。</span> - "Tôi rất kính quý vị, chẳng dám khinh mạn. Vì sao? Quý vị đều tu hành đạo Bồ-tát, sẽ được làm Phật" (bản dịch HT. Thích Trí Tịnh, <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-20-thuong-bat-khinh-bo-tat/" target="_blank" rel="noopener">daithua.com</a>).
+
+## Thời tượng pháp
+
+<div class="kinh"><div class="kinh-head">Tỳ-kheo tên Thường Bất Khinh - T262 phẩm 20</div><div class="kinh-body">
+<p class="han">最初威音王如來既已滅度，正法滅後，於像法中，增上慢比丘有大勢力。爾時有一菩薩比丘名常不輕。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tối sơ uy âm vương Như Lai ký dĩ diệt độ, chính pháp diệt hậu, ư tượng pháp trung, tăng thượng mạn Tỳ-kheo hữu đại thế lực. Nhĩ thời hữu nhất Bồ-tát Tỳ-kheo danh thường bất khinh.</p>
+<p class="viet">Đức Oai Âm Vương Như Lai, đầu hết diệt độ rồi, sau lúc Chánh pháp đã diệt trong đời tượng pháp những Tỳ kheo tăng thượng mạn có thế lực lớn.</p>
+<p class="viet">Bấy giờ, có vị Bồ tát Tỳ kheo tên là Thường Bất Khinh.</p>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 50c14-c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-20-thuong-bat-khinh-bo-tat/" target="_blank" rel="noopener">daithua.com</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
+</div></div>
+
+Bối cảnh đáng để ý: không phải thời Phật còn tại thế, mà thời chánh pháp đã suy, người tu "tăng thượng mạn" - tự cho mình đã chứng - lại có thế lực. Kinh Pali cũng có những bài nói về sự suy thoái của Chánh pháp khi người ta không còn tôn kính Phật, Pháp, Tăng, giới học và định. Thường Bất Khinh không tranh luận với ai; ngài chọn một hạnh duy nhất là kính trọng, và chính hạnh ấy làm lộ ra tâm mạn của người đối diện.
+
+## Bị mắng mà không giận
+
+<div class="kinh"><div class="kinh-head">Nhẫn và sáu căn thanh tịnh - T262 phẩm 20 - T262 phẩm 20</div><div class="kinh-body">
+<p class="han">以其常作是語故，增上慢比丘、比丘尼、優婆塞、優婆夷，號之為常不輕。是比丘臨欲終時，於虛空中，具聞威音王佛先所說法華經二十千萬億偈，悉能受持，即得如上眼根清淨、耳鼻舌身意根清淨。得是六根清淨已，更增壽命二百萬億那由他歲，廣為人說是法華經。於時增上慢四眾——比丘、比丘尼、優婆塞、優婆夷——輕賤是人，為作不輕名者，見其得大神通力、樂說辯力、大善寂力，聞其所說，皆信伏隨從。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dĩ kỳ thường tác thị ngữ cố, tăng thượng mạn Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di, hiệu chi vi thường bất khinh. Thị Tỳ-kheo lâm dục chung thời, ư hư không trung, cụ văn uy âm vương Phật tiên sở thuyết Pháp-Hoa kinh nhị thập thiên vạn ức kệ, tất năng thọ trì, tức đắc như thượng nhãn căn thanh tịnh, nhĩ tỷ thiệt thân ý căn thanh tịnh. Đắc thị lục căn thanh tịnh dĩ, cánh tăng thọ mạng nhị bách vạn ức na-do-tha tuế, quảng vi nhân thuyết thị Pháp-Hoa kinh. Ư thời tăng thượng mạn tứ chúng: Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di: khinh tiện thị nhân, vi tác bất khinh danh giả, kiến kỳ đắc đại thần thông lực, lạc thuyết biện lực, đại thiện tịch lực, văn kỳ sở thuyết, giai tín phục tùy tùng.</p>
+<p class="viet">Bởi ông thường nói lời đó, nên hàng tăng thượng mạn Tỳ kheo, Tỳ kheo ni, Ưu bà tắc, Ưu bà di gọi ông là Thường Bất Khinh.</p>
+<p class="viet">Vị Tỳ kheo đó lúc sắp chết, nơi giữa hư không nghe trọn hai mươi nghìn muôn ức bài kệ kinh Pháp Hoa của Đức Oai Âm Vương Phật đã nói thuở trước, nghe xong đều có thể thọ trì, liền được Nhãn căn thanh tịnh, nhĩ, tỹ, thiệt, thân cùng Ý căn thanh tịnh như trên. Được Lục căn thanh tịnh đó rồi lại sống thêm hai trăm muôn ức na do tha tuổi, rộng vì người nói kinh Pháp Hoa đó.</p>
+<p class="viet">Lúc đó hàng tăng thượng mạn Tỳ kheo, Tỳ kheo ni, Ưu bà tắc, Ưu bà di khinh tiện vị đó đặt cho tên Bất Khinh nay, thấy vị đó được sức thần thông lớn, đức nhạo thuyết biện, sức đại thiện tịch nghe vị đó nói pháp đều tin phục tùy tùng.</p>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 51a01-a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-20-thuong-bat-khinh-bo-tat/" target="_blank" rel="noopener">daithua.com</a>)</span>
+</div></div>
+
+Kinh nói ngài "thường bị mắng nhiếc chẳng sanh lòng giận hờn", bị ném đá thì chạy tránh xa rồi vẫn nói. Không đứng yên chịu đòn, cũng không đánh trả - một kiểu nhẫn rất tỉnh táo. Kinh Ví dụ cái cưa ([MN 21](/blog/mn21-kinh-vi-du-cai-cua-kakacupama/)) dạy: dù bị kẻ cướp cưa tay chân, ai khởi tâm hận là chưa làm theo lời Phật; hãy giữ tâm từ trùm khắp. Đáng chú ý: sáu căn thanh tịnh ở [phẩm 19](/blog/phap-hoa-19-pham-phap-su-cong-duc-t262/) đến với ngài sau cả một đời nhẫn nhục, không phải trước.
+
+## Chính là thân ta
+
+<div class="kinh"><div class="kinh-head">Thường Bất Khinh là tiền thân Phật - T262 phẩm 20</div><div class="kinh-body">
+<p class="han">得大勢！於意云何？爾時常不輕菩薩豈異人乎？則我身是。若我於宿世不受持讀誦此經、為他人說者，不能疾得阿耨多羅三藐三菩提。我於先佛所，受持讀誦此經、為人說故，疾得阿耨多羅三藐三菩提。得大勢！彼時四眾——比丘、比丘尼、優婆塞、優婆夷——以瞋恚意輕賤我故，二百億劫常不值佛、不聞法、不見僧，千劫於阿鼻地獄受大苦惱。畢是罪已，復遇常不輕菩薩，教化阿耨多羅三藐三菩提。得大勢，於汝意云何？爾時四眾常輕是菩薩者，豈異人乎？今此會中跋陀婆羅等五百菩薩、師子月等五百比丘、尼思佛等五百優婆塞，皆於阿耨多羅三藐三菩提不退轉者是。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đắc đại thế! Ư ý vân hà? Nhĩ thời thường bất khinh Bồ-tát khởi dị nhân hồ? Tắc ngã thân thị. Nhược ngã ư túc thế bất thọ trì độc tụng thử kinh, vi tha nhân thuyết giả, bất năng tật đắc A-nậu-đa-la Tam-miệu Tam-bồ-đề. Ngã ư tiên Phật sở, thọ trì độc tụng thử kinh, vi nhân thuyết cố, tật đắc A-nậu-đa-la Tam-miệu Tam-bồ-đề. Đắc đại thế! Bỉ thời tứ chúng: Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di: dĩ sân khuể ý khinh tiện ngã cố, nhị bách ức kiếp thường bất trị Phật, bất văn pháp, bất kiến tăng, thiên kiếp ư A-tỳ địa ngục thọ đại khổ não. Tất thị tội dĩ, phục ngộ thường bất khinh Bồ-tát, giáo hóa A-nậu-đa-la Tam-miệu Tam-bồ-đề. Đắc đại thế, ư nhữ ý vân hà? Nhĩ thời tứ chúng thường khinh thị Bồ-tát giả, khởi dị nhân hồ? Kim thử hội trung bạt đà bà la đẳng ngũ bách Bồ-tát, sư tử nguyệt đẳng ngũ bách Tỳ-kheo, ni tư Phật đẳng ngũ bách Ưu-bà-tắc, giai ư A-nậu-đa-la Tam-miệu Tam-bồ-đề bất thoái chuyển giả thị.</p>
+<p class="viet">Đắc Đại Thế! Ý ông nghĩ sao? Thường Bất Khinh Bồ tát thuở đó đâu phải người nào lạ, chính thân ta đó. Nếu ta ở đời trước chẳng thọ trì đọc tụng kinh này, vì người khác giải nói đó, thời chẳng có thể mau được Vô thượng Chánh đẳng Chánh giác.</p>
+<p class="viet">Do ta ở chổ các Đức Phật thuở trước thọ trì đọc tụng kinh này vì người khác nói, nên mau được Vô thượng Chánh đẳng Chánh giác.</p>
+<p class="viet">Đắc Đại Thế! Thuở đó bốn chúng Tỳ kheo, Tỳ kheo ni, Ưu ba tắc, Ưu bà di, do lòng giận hờn khinh tiện ta, nên trong hai trăm ức kiếp thường chẳng gặp Phật, chẳng nghe pháp, chẳng thấy Tăng, nghìn kiếp ở địa ngục A Tỳ chịu khổ não lớn. Hết tội đó rồi lại gặp Thường Bất Khinh Bồ tát giáo hoá đạo Vô thượng Chánh đẳng Chánh giác.</p>
+<p class="viet">Đắc Đại Thế! Ý ông nghĩ sao? Bốn chúng thường khinh vị Bồ tát thuở đó đâu phải người nào lạ chính là nay trong hội này bọn ông Bạt Bà Bà La năm trăm vị Bồ tát, bọn ông Sư Tử Nguyệt năm trăm vị Tỳ kheo, bọn ông Ni Tư Phật năm trăm Ưu bà tắc, đều bất thối chuyển ở nơi đạo Vô thượng Chánh đẳng Chánh giác.</p>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 51a21-b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-20-thuong-bat-khinh-bo-tat/" target="_blank" rel="noopener">daithua.com</a>)</span>
+</div></div>
+
+Những người khinh ngài phải chịu khổ lâu dài - kinh nói theo luật nhân quả quen thuộc: tâm sân và khinh mạn tự đóng cửa với Phật, Pháp, Tăng. Nhưng câu chuyện không dừng ở trừng phạt: chính những người ấy về sau được ngài giáo hóa, và nay đang ngồi trong hội. Lòng tin "ai cũng sẽ thành Phật" không phải lời khen xã giao, mà là cách nhìn con người theo khả năng chuyển hóa của họ - [vô ngã](/tra-cuu/vo-nga/) nên không ai bị đóng khung mãi trong lỗi lầm hiện tại.
+
+## Ý nghĩa
+
+- **Kính người là một pháp tu:** nhìn người theo khả năng giác ngộ của họ, không theo lỗi lầm hiện tại.
+- **Nhẫn có trí:** không đánh trả, cũng không tự hủy - tránh xa mà tâm vẫn không hận (MN 21).
+- **Mạn là chướng lớn nhất:** người tăng thượng mạn tự đóng cửa với Pháp, không cần ai trừng phạt.
+- **Tâm từ không chọn người:** chính người từng khinh ngài lại trở thành người được độ.
+
+## Tra cứu trong bài
+
+- [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)
+- [Bồ-tát](/tra-cuu/bo-tat/)
+- [Từ bi](/tra-cuu/tu-bi/)
+- [Vô ngã](/tra-cuu/vo-nga/)
+- [Đại Thừa](/tra-cuu/dai-thua/)
+
+## Đọc tiếp
+
+- Phẩm trước: [Kinh Pháp Hoa - Phẩm Pháp Sư Công Đức (phẩm 19/28)](/blog/phap-hoa-19-pham-phap-su-cong-duc-t262/)
+- Phẩm sau: [Kinh Pháp Hoa - Phẩm Như Lai Thần Lực (phẩm 21/28)](/blog/phap-hoa-21-pham-nhu-lai-than-luc-t262/)
+
+## Mục lục Kinh Pháp Hoa
+
+1. [Phẩm 1. Tựa](/blog/phap-hoa-01-pham-tua-t262/)
+2. [Phẩm 2. Phương Tiện](/blog/phap-hoa-02-pham-phuong-tien-t262/)
+3. [Phẩm 3. Thí Dụ](/blog/phap-hoa-03-pham-thi-du-t262/)
+4. [Phẩm 4. Tín Giải](/blog/phap-hoa-04-pham-tin-giai-t262/)
+5. [Phẩm 5. Dược Thảo Dụ](/blog/phap-hoa-05-pham-duoc-thao-du-t262/)
+6. [Phẩm 6. Thọ Ký](/blog/phap-hoa-06-pham-tho-ky-t262/)
+7. [Phẩm 7. Hóa Thành Dụ](/blog/phap-hoa-07-pham-hoa-thanh-du-t262/)
+8. [Phẩm 8. Ngũ Bá Đệ Tử Thọ Ký](/blog/phap-hoa-08-pham-ngu-ba-de-tu-tho-ky-t262/)
+9. [Phẩm 9. Thọ Học Vô Học Nhơn Ký](/blog/phap-hoa-09-pham-tho-hoc-vo-hoc-nhon-ky-t262/)
+10. [Phẩm 10. Pháp Sư](/blog/phap-hoa-10-pham-phap-su-t262/)
+11. [Phẩm 11. Hiện Bửu Tháp](/blog/phap-hoa-11-pham-hien-buu-thap-t262/)
+12. [Phẩm 12. Đề-bà-đạt-đa](/blog/phap-hoa-12-pham-de-ba-dat-da-t262/)
+13. [Phẩm 13. Trì](/blog/phap-hoa-13-pham-tri-t262/)
+14. [Phẩm 14. An Lạc Hạnh](/blog/phap-hoa-14-pham-an-lac-hanh-t262/)
+15. [Phẩm 15. Tùng Địa Dũng Xuất](/blog/phap-hoa-15-pham-tung-dia-dung-xuat-t262/)
+16. [Phẩm 16. Như Lai Thọ Lượng](/blog/phap-hoa-16-pham-nhu-lai-tho-luong-t262/)
+17. [Phẩm 17. Phân Biệt Công Đức](/blog/phap-hoa-17-pham-phan-biet-cong-duc-t262/)
+18. [Phẩm 18. Tùy Hỷ Công Đức](/blog/phap-hoa-18-pham-tuy-hy-cong-duc-t262/)
+19. [Phẩm 19. Pháp Sư Công Đức](/blog/phap-hoa-19-pham-phap-su-cong-duc-t262/)
+20. **Phẩm 20. Thường Bất Khinh Bồ-tát** (bài này)
+21. [Phẩm 21. Như Lai Thần Lực](/blog/phap-hoa-21-pham-nhu-lai-than-luc-t262/)
+22. [Phẩm 22. Chúc Lụy](/blog/phap-hoa-22-pham-chuc-luy-t262/)
+23. [Phẩm 23. Dược Vương Bồ-tát Bổn Sự](/blog/phap-hoa-23-pham-duoc-vuong-t262/)
+24. [Phẩm 24. Diệu Âm Bồ-tát](/blog/phap-hoa-24-pham-dieu-am-t262/)
+25. [Phẩm 25. Phổ Môn](/blog/pham-pho-mon-phap-hoa-t262/)
+26. Phẩm 26. Đà-la-ni *(sắp đăng)*
+27. Phẩm 27. Diệu Trang Nghiêm Vương Bổn Sự *(sắp đăng)*
+28. Phẩm 28. Phổ Hiền Bồ-tát Khuyến Phát *(sắp đăng)*
+
+## Nguồn tham khảo
+
+- **Hán văn:** CBETA, T09, no. 262, 妙法蓮華經, 常不輕菩薩品, quyển 6, phẩm 20 - <a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0262_006</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Diệu Pháp Liên Hoa, phẩm 20 - trích từ <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-20-thuong-bat-khinh-bo-tat/" target="_blank" rel="noopener">daithua.com</a> (ghi theo ấn bản Phật Học Viện Quốc Tế 1988). Chính tả giữ theo nguồn.
+- **Đối chiếu:** MN 21 Kakacūpama (Ví dụ cái cưa).
