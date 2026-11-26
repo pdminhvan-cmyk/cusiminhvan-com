@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-dai-thua"
 tags: ["kinh đại thừa", "tâm kinh", "thích trí thủ", "bát-nhã", "t251", "huyền trang", "quán tự tại", "tánh không", "ngũ uẩn"]
 work: "Bát-nhã Ba-la-mật-đa Tâm Kinh (般若波羅蜜多心經)"
-heroImage: "/images/posts/dai-thua-tam-kinh-hero-v1.webp"
+heroImage: "/images/posts/dai-thua-tam-kinh-hero-v3.webp"
 heroAlt: "Bát-nhã Tâm Kinh — chữ Hán 般若波羅蜜多心經, nhãn Đại Thừa"
 source: "CBETA, T08, no. 251 (Huyền Trang dịch) · Bản Việt HT. Thích Trí Thủ · Phạn văn bản ngắn: DSBC / GRETIL (ed. P.L. Vaidya 1961)"
 draft: false

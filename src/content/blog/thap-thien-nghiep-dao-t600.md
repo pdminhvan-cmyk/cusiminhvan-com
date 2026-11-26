@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-dai-thua"
 tags: ["kinh đại thừa", "thập thiện", "mười nghiệp lành", "t600", "thật-xoa-nan-đà", "nhân quả", "nghiệp", "long vương", "linh sơn pháp bảo"]
 work: "Thập Thiện Nghiệp Đạo Kinh (十善業道經)"
-heroImage: "/images/posts/dai-thua-thap-thien-hero-v1.webp"
+heroImage: "/images/posts/dai-thua-thap-thien-hero-v3.webp"
 heroAlt: "Kinh Thập Thiện Nghiệp Đạo — chữ Hán 十善業道, nhãn Đại Thừa"
 source: "CBETA, T15, no. 600 (Thật-xoa-nan-đà dịch) · Bản Việt Linh Sơn Pháp Bảo Đại Tạng Kinh"
 draft: false

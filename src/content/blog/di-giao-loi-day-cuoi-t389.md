@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-dai-thua"
 tags: ["kinh đại thừa", "di giáo", "t389", "cưu-ma-la-thập", "giới", "chế tâm", "tinh tấn", "vô thường", "thích trí quang"]
 work: "Phật Thùy Bát-niết-bàn Lược Thuyết Giáo Giới Kinh (佛垂般涅槃略說教誡經), thường gọi Phật Di Giáo Kinh (佛遺教經)"
-heroImage: "/images/posts/dai-thua-di-giao-hero-v1.webp"
+heroImage: "/images/posts/dai-thua-di-giao-hero-v3.webp"
 heroAlt: "Kinh Di Giáo — chữ Hán 佛遺教經, nhãn Đại Thừa"
 source: "CBETA, T12, no. 389 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Quang"
 draft: false

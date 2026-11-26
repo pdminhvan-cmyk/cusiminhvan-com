@@ -6,7 +6,7 @@ category: "kinh-dien"
 subcategory: "kinh-dai-thua"
 tags: ["kinh đại thừa", "kim cang", "bát-nhã", "t235", "cưu-ma-la-thập", "tu-bồ-đề", "vô trụ", "bố thí", "thích trí tịnh"]
 work: "Kim Cang Bát-nhã Ba-la-mật Kinh (金剛般若波羅蜜經)"
-heroImage: "/images/posts/dai-thua-kim-cang-01-hero-v1.webp"
+heroImage: "/images/posts/dai-thua-kim-cang-01-hero-v3.webp"
 heroAlt: "Kinh Kim Cang Bát-nhã — chữ Hán 金剛般若波羅蜜經, nhãn Đại Thừa"
 source: "CBETA, T08, no. 235 (Cưu-ma-la-thập dịch) · Phạn văn Vajracchedikā: DSBC / GRETIL (ed. P.L. Vaidya 1961) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
