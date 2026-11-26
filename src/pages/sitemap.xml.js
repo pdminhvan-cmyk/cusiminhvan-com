@@ -1,5 +1,6 @@
 import { getCollection } from 'astro:content';
 import { site, categories } from '../config';
+import { groupDaiThua } from '../lib/daithua';
 
 export async function GET() {
   const posts = await getCollection('blog', ({ data }) => !data.draft);
@@ -19,6 +20,10 @@ export async function GET() {
   const subs = [...new Set(posts.map((p) => p.data.subcategory).filter(Boolean))];
   for (const s of subs) {
     urls.push({ loc: `${site.url}/blog/subcategory/${s}/`, priority: '0.6', lastmod: now });
+  }
+  // trang bo Kinh Dai Thua
+  for (const g of groupDaiThua(posts.filter((p) => p.data.subcategory === 'kinh-dai-thua'))) {
+    urls.push({ loc: `${site.url}/blog/kinh-dai-thua/${g.slug}/`, priority: '0.7', lastmod: now });
   }
   for (const post of posts) {
     const lm = (post.data.updatedDate ?? post.data.pubDate);
