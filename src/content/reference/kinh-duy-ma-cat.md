@@ -4,6 +4,8 @@ type: tac-pham
 aliases: ["Vimalakīrtinirdeśa","維摩詰所說經","Duy-ma-cật Sở Thuyết Kinh","Tịnh Danh Kinh","Bất Khả Tư Nghị Giải Thoát Kinh"]
 summary: "Duy-ma-cật Sở Thuyết Kinh - kinh Đại Thừa xoay quanh cư sĩ Duy-ma-cật ở thành Tỳ-da-ly; bản Hán phổ biến của Cưu-ma-la-thập (T475, 3 quyển 14 phẩm). Chủ đề: tâm tịnh thì cõi tịnh, bệnh của Bồ-tát vì chúng sanh bệnh, pháp môn bất nhị."
 posts:
+  - slug: "duy-ma-cat-04-pham-bo-tat-t475"
+    title: "Kinh Duy-ma-cật phẩm 4: Phẩm Bồ Tát - Trực tâm là đạo tràng, một ngọn đèn thắp nghìn đèn (T475)"
   - slug: "duy-ma-cat-03-pham-de-tu-t475"
     title: "Kinh Duy-ma-cật phẩm 3: Phẩm Đệ Tử - Mười vị đại đệ tử và những bài học bị chất vấn (T475)"
   - slug: "duy-ma-cat-02-pham-phuong-tien-t475"
