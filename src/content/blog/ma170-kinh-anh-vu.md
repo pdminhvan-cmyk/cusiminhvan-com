@@ -13,19 +13,19 @@ source: "SuttaCentral — MA 170 鸚鵡經 (Taishō T26, tr. 703c–706b) + bả
 draft: false
 ---
 
-> **Tóm tắt nhanh:** <span class="han">鸚鵡經</span> (*Kinh Anh Vũ*) là bài **Trung A-hàm 170** của Hán tạng, tương đương [Tiểu Kinh Nghiệp Phân Biệt (MN135)](/blog/mn135-tieu-kinh-nghiep-phan-biet/). Tại [Xá-vệ](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) khất thực qua nhà thanh niên Bà-la-môn Anh Vũ Ma-nạp Đô-đề Tử (<span class="han">鸚鵡摩納都提子</span>, Pāḷi: [Subha Todeyyaputta](/tra-cuu/subha/)); con chó trắng nhà ấy sủa Ngài, bị Ngài nói một câu thì bỏ giường xuống nằm buồn. Ma-nạp giận, đến chất vấn, và được biết con chó là cha mình — ông Đô-đề, vì [tăng thượng mạn](/tra-cuu/kieu-man/) mà sinh làm chó. Con chó qua ba lần thử và chỉ ra kho báu cha chôn giấu; Ma-nạp tin phục, trở lại hỏi vì sao người với người cao thấp khác nhau. Thế Tôn giảng [nghiệp](/tra-cuu/nghiep/) qua **bảy cặp – mười bốn vế**, và Ma-nạp quy y [Tam Bảo](/tra-cuu/tam-bao/).
+> **Tóm tắt nhanh:** <span class="han">鸚鵡經</span> <span class="hanviet-inline">(Anh Vũ kinh)</span> (*Kinh Anh Vũ*) là bài **Trung A-hàm 170** của Hán tạng, tương đương [Tiểu Kinh Nghiệp Phân Biệt (MN135)](/blog/mn135-tieu-kinh-nghiep-phan-biet/). Tại [Xá-vệ](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) khất thực qua nhà thanh niên Bà-la-môn Anh Vũ Ma-nạp Đô-đề Tử (<span class="han">鸚鵡摩納都提子</span>, Pāḷi: [Subha Todeyyaputta](/tra-cuu/subha/)); con chó trắng nhà ấy sủa Ngài, bị Ngài nói một câu thì bỏ giường xuống nằm buồn. Ma-nạp giận, đến chất vấn, và được biết con chó là cha mình — ông Đô-đề, vì [tăng thượng mạn](/tra-cuu/kieu-man/) mà sinh làm chó. Con chó qua ba lần thử và chỉ ra kho báu cha chôn giấu; Ma-nạp tin phục, trở lại hỏi vì sao người với người cao thấp khác nhau. Thế Tôn giảng [nghiệp](/tra-cuu/nghiep/) qua **bảy cặp – mười bốn vế**, và Ma-nạp quy y [Tam Bảo](/tra-cuu/tam-bao/).
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN135 - Tiểu Kinh Nghiệp Phân Biệt (Cūḷakammavibhaṅga Sutta)](/blog/mn135-tieu-kinh-nghiep-phan-biet/). Bản Pāḷi không có chuyện con chó trắng; phần giáo lý bảy cặp thì trùng khớp.
 
 ## Bối cảnh
 
-Kinh thuộc quyển 44, phẩm **Căn Bản Phân Biệt** (<span class="han">根本分別品</span>) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">鸚鵡經第九竟（三千四百六十五字）</span> — "hết Kinh Anh Vũ, bài thứ chín (3.465 chữ)". Nơi thuyết là nước Xá-vệ (<span class="han">舍衛國</span>, Sāvatthī), rừng Thắng Lâm (<span class="han">勝林</span>, tức [Kỳ-đà-lâm](/tra-cuu/ky-vien/), Jetavana), vườn Cấp Cô Độc.
+Kinh thuộc quyển 44, phẩm **Căn Bản Phân Biệt** (<span class="han">根本分別品</span> <span class="hanviet-inline">(căn bản phân biệt phẩm)</span>) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">鸚鵡經第九竟（三千四百六十五字）</span> <span class="hanviet-inline">(Anh Vũ kinh đệ cửu cánh (tam thiên tứ bách lục thập ngũ tự))</span> — "hết Kinh Anh Vũ, bài thứ chín (3.465 chữ)". Nơi thuyết là nước Xá-vệ (<span class="han">舍衛國</span> <span class="hanviet-inline">(Xá-vệ quốc)</span>, Sāvatthī), rừng Thắng Lâm (<span class="han">勝林</span>, tức [Kỳ-đà-lâm](/tra-cuu/ky-vien/), Jetavana), vườn Cấp Cô Độc.
 
 Nhân vật chính được gọi bằng một tên dài có ba phần: **Anh Vũ** (<span class="han">鸚鵡</span>, "chim vẹt") là tên riêng; **Ma-nạp** (<span class="han">摩納</span>, phiên âm *māṇava*) nghĩa là thanh niên Bà-la-môn; **Đô-đề Tử** (<span class="han">都提子</span>) là "con của Đô-đề" (Todeyya). Tên "Anh Vũ" có lẽ phản ánh một dạng tên gốc Ấn như Sanskrit *Śuka* ("con vẹt") thay vì Pāḷi *Subha* — điều này **chưa đối chiếu** với bản Sanskrit.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 170 ¶1</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊舍衛國，在勝林給孤獨園。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: Nhất thời, Phật du Xá-vệ quốc, tại Thắng Lâm Cấp Cô Độc viên.</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Xá-vệ quốc, tại Thắng Lâm Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
 <span class="kinh-cite">MA 170 - T26 0703c23–c24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
@@ -47,15 +47,15 @@ Sáng sớm, Thế Tôn đắp y mang bát vào thành khất thực, đi qua nh
 <span class="kinh-cite">MA 170 - T26 0703c24–0704a02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
-Câu Hán của Thế Tôn là <span class="han">汝不應爾，謂汝從呧至吠</span>. Chữ <span class="han">呧</span> có nghĩa là mắng nhiếc; câu có thể hiểu là "ngươi đi từ chỗ mắng nhiếc đến chỗ sủa" — một lời nhắc đến thói quen của con chó từ đời trước, mà về sau người đọc mới hiểu. Bản Việt dịch là "Nhà ngươi hết ó rồi lại sủa".
+Câu Hán của Thế Tôn là <span class="han">汝不應爾，謂汝從呧至吠</span> <span class="hanviet-inline">(nhữ bất ưng nhĩ, vị nhữ tùng để chí phệ)</span>. Chữ <span class="han">呧</span> <span class="hanviet-inline">(để)</span> có nghĩa là mắng nhiếc; câu có thể hiểu là "ngươi đi từ chỗ mắng nhiếc đến chỗ sủa" — một lời nhắc đến thói quen của con chó từ đời trước, mà về sau người đọc mới hiểu. Bản Việt dịch là "Nhà ngươi hết ó rồi lại sủa".
 
 ## Ma-nạp về nhà và nổi giận
 
-Về nhà, Ma-nạp thấy chó nằm buồn bên đống cây, hỏi người nhà ai đã quấy nó. Người nhà thưa: không ai quấy cả, chỉ có Sa-môn Cù-đàm đến khất thực, chó chạy ra sủa, Sa-môn nói với nó câu ấy nên nó giận. Ma-nạp nghe xong nổi giận, muốn **vu khống, hủy báng, hạ nhục** (<span class="han">誣、謗、墮</span>) Thế Tôn, liền ra khỏi thành đến Thắng Lâm.
+Về nhà, Ma-nạp thấy chó nằm buồn bên đống cây, hỏi người nhà ai đã quấy nó. Người nhà thưa: không ai quấy cả, chỉ có Sa-môn Cù-đàm đến khất thực, chó chạy ra sủa, Sa-môn nói với nó câu ấy nên nó giận. Ma-nạp nghe xong nổi giận, muốn **vu khống, hủy báng, hạ nhục** (<span class="han">誣、謗、墮</span> <span class="hanviet-inline">(vu, báng, đọa)</span>) Thế Tôn, liền ra khỏi thành đến Thắng Lâm.
 
 <div class="kinh"><div class="kinh-head">Người nhà kể lại - MA 170 ¶6–9</div><div class="kinh-body">
 <p class="han">鸚鵡摩納都提子於後還家，見己白狗極大瞋恚，從床來下，至木聚邊憂慼愁臥，問家人曰：「誰觸嬈我狗，令極大瞋恚，從床來下，至木聚邊憂慼愁臥？」家人答曰：「我等都無觸嬈白狗，令大瞋恚，從床來下，至木聚邊憂慼愁臥。摩納！當知今日沙門瞿曇來此乞食，白狗見已，便逐吠之。沙門瞿曇語白狗曰：『汝不應爾，謂汝從呧至吠。』因是，摩納！故令白狗極大瞋恚，從床來下，至木聚邊憂慼愁臥。」鸚鵡摩納都提子聞已，便大瞋恚，欲誣世尊，欲謗世尊，欲墮世尊。如是誣、謗、墮沙門瞿曇，即從舍衛出，往詣勝林給孤獨園。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Anh Vũ Ma-nạp Đô-đề Tử ư hậu hoàn gia, kiến kỷ bạch cẩu cực đại sân khuể, tùng sàng lai hạ, chí mộc tụ biên ưu thích sầu ngọa, vấn gia nhân viết: “Thùy xúc nhiễu ngã cẩu, linh cực đại sân khuể, tùng sàng lai hạ, chí mộc tụ biên ưu thích sầu ngọa?” Gia nhân đáp viết: “Ngã đẳng đô vô xúc nhiễu bạch cẩu, linh đại sân khuể, tùng sàng lai hạ, chí mộc tụ biên ưu thích sầu ngọa. Ma-nạp! Đương tri kim nhật Sa-môn Cù-đàm lai thử khất thực, bạch cẩu kiến dĩ, tiện trục phệ chi. Sa-môn Cù-đàm ngữ bạch cẩu viết: ‘Nhữ bất ưng nhĩ, vị nhữ tùng để chí phệ.’ Nhân thị, Ma-nạp! Cố linh bạch cẩu cực đại sân khuể, tùng sàng lai hạ, chí mộc tụ biên ưu thích sầu ngọa.” Anh Vũ Ma-nạp Đô-đề Tử văn dĩ, tiện đại sân khuể, dục vu Thế Tôn, dục báng Thế Tôn, dục đọa Thế Tôn. Như thị vu, báng, đọa Sa-môn Cù-đàm, tức tùng Xá-vệ xuất, vãng nghệ Thắng Lâm Cấp Cô Độc viên.</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Anh Vũ Ma-nạp Đô-đề Tử ư hậu hoàn gia, kiến kỷ bạch cẩu cực đại sân khuể, tùng sàng lai hạ, chí mộc tụ biên ưu thích sầu ngọa, vấn gia nhân viết: “Thùy xúc nhiễu ngã cẩu, lệnh cực đại sân khuể, tùng sàng lai hạ, chí mộc tụ biên ưu thích sầu ngọa?” Gia nhân đáp viết: “Ngã đẳng đô vô xúc nhiễu bạch cẩu, lệnh đại sân khuể, tùng sàng lai hạ, chí mộc tụ biên ưu thích sầu ngọa. Ma-nạp! Đương tri kim nhật Sa-môn Cù-đàm lai thử khất thực, bạch cẩu kiến dĩ, tiện trục phệ chi. Sa-môn Cù-đàm ngữ bạch cẩu viết: ‘Nhữ bất ưng nhĩ, vị nhữ tùng để chí phệ.’ Nhân thị, Ma-nạp! Cố lệnh bạch cẩu cực đại sân khuể, tùng sàng lai hạ, chí mộc tụ biên ưu thích sầu ngọa.” Anh Vũ Ma-nạp Đô-đề Tử văn dĩ, tiện đại sân khuể, dục vu Thế Tôn, dục báng Thế Tôn, dục đọa Thế Tôn. Như thị vu, báng, đọa Sa-môn Cù-đàm, tức tùng Xá-vệ xuất, vãng nghệ Thắng Lâm Cấp Cô Độc viên.</p>
 <p class="viet">Sau đó, Anh Vũ Ma-nạp Đô-đề Tử trở về nhà, thấy chó trắng có vẻ giận dữ, đã từ trên giường nhảy xuống, đến bên lùm cây nằm buồn thiểu não, ông mới hỏi người nhà rằng:</p>
 <p class="viet">“Ai quấy rầy con chó của tôi, khiến nó rất đổi giận dữ, từ trên giường nhảy xuống, đến bên lùm cây nằm buồn thiểu não vậy?”</p>
 <p class="viet">“Chúng tôi không ai quấy rầy con chó trắng cả, khiến nó rất đổi giận dữ, từ trên giường nhảy xuống, đến bên lùm cây nằm buồn thiểu não. Ma-nạp nên biết, ngày nay có Sa-môn Cù-đàm đến đây khất thực, con chó trắng thấy liền chạy tới sủa. Sa-môn Cù-đàm nói với con chó trắng rằng, ‘Ngươi không nên làm như vậy. Nhà ngươi hết ó rồi lại sủa.’ Này Ma-nạp, do vậy nên khiến con chó trắng rất đổi giận dữ, từ trên giường nhảy xuống, đến bên lùm cây nằm buồn thiểu não.”</p>
@@ -83,7 +83,7 @@ Ma-nạp đến hỏi thẳng: hôm nay Sa-môn Cù-đàm có đến nhà tôi k
 
 <div class="kinh"><div class="kinh-head">Chất vấn - MA 170 ¶13–16</div><div class="kinh-body">
 <p class="han">於是，鸚鵡摩納都提子往詣佛所，語世尊曰：「沙門瞿曇！今至我家乞食來耶？」世尊答曰：「我今往至汝家乞食。」「瞿曇！向我白狗說何等事，令我白狗極大瞋恚，從床來下，至木聚邊憂慼愁臥？」世尊答曰：「我今平旦著衣持鉢，入舍衛乞食，展轉往詣汝家乞食，於是白狗遙見我來，見已而吠。我語白狗：『汝不應爾，謂汝從呧至吠。』是故白狗極大瞋恚，從床來下，至木聚邊憂慼愁臥。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Anh Vũ Ma-nạp Đô-đề Tử vãng nghệ Phật sở, ngữ Thế Tôn viết: “Sa-môn Cù-đàm! Kim chí ngã gia khất thực lai da?” Thế Tôn đáp viết: “Ngã kim vãng chí nhữ gia khất thực.” “Cù-đàm! Hướng ngã bạch cẩu thuyết hà đẳng sự, linh ngã bạch cẩu cực đại sân khuể, tùng sàng lai hạ, chí mộc tụ biên ưu thích sầu ngọa?” Thế Tôn đáp viết: “Ngã kim bình đán trước y trì bát, nhập Xá-vệ khất thực, triển chuyển vãng nghệ nhữ gia khất thực, ư thị bạch cẩu dao kiến ngã lai, kiến dĩ nhi phệ. Ngã ngữ bạch cẩu: ‘Nhữ bất ưng nhĩ, vị nhữ tùng để chí phệ.’ Thị cố bạch cẩu cực đại sân khuể, tùng sàng lai hạ, chí mộc tụ biên ưu thích sầu ngọa.”</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Anh Vũ Ma-nạp Đô-đề Tử vãng nghệ Phật sở, ngữ Thế Tôn viết: “Sa-môn Cù-đàm! Kim chí ngã gia khất thực lai da?” Thế Tôn đáp viết: “Ngã kim vãng chí nhữ gia khất thực.” “Cù-đàm! Hướng ngã bạch cẩu thuyết hà đẳng sự, lệnh ngã bạch cẩu cực đại sân khuể, tùng sàng lai hạ, chí mộc tụ biên ưu thích sầu ngọa?” Thế Tôn đáp viết: “Ngã kim bình đán trước y trì bát, nhập Xá-vệ khất thực, triển chuyển vãng nghệ nhữ gia khất thực, ư thị bạch cẩu dao kiến ngã lai, kiến dĩ nhi phệ. Ngã ngữ bạch cẩu: ‘Nhữ bất ưng nhĩ, vị nhữ tùng để chí phệ.’ Thị cố bạch cẩu cực đại sân khuể, tùng sàng lai hạ, chí mộc tụ biên ưu thích sầu ngọa.”</p>
 <p class="viet">Rồi Anh Vũ Ma-nạp Đô-đề Tử đến chỗ Đức Phật, nói với Thế Tôn rằng:</p>
 <p class="viet">“Hôm nay Sa-môn Cù-đàm có đến nhà tôi khất thực phải không?”</p>
 <p class="viet">“Hôm nay Ta có đến nhà ông khất thực.”</p>
@@ -109,7 +109,7 @@ Ma-nạp hỏi: con chó trắng đời trước là gì của tôi? Thế Tôn 
 
 ## Đô-đề và tăng thượng mạn
 
-Ma-nạp càng giận gấp bội, cãi lại: cha tôi là Đô-đề **bố thí lớn, thiết những cuộc tế tự lớn** (<span class="han">大行布施，作大齋祠</span>), chết đi nhất định sinh lên **Phạm thiên** — cớ sao lại sinh vào loài chó hạ tiện? Thế Tôn đáp: chính vì **tăng thượng mạn** (<span class="han">增上慢</span>) ấy mà cha ông sinh làm chó. Rồi Ngài nói một bài kệ về sáu nơi tái sinh của người Bà-la-môn (Phạm chí) tăng thượng mạn.
+Ma-nạp càng giận gấp bội, cãi lại: cha tôi là Đô-đề **bố thí lớn, thiết những cuộc tế tự lớn** (<span class="han">大行布施，作大齋祠</span> <span class="hanviet-inline">(đại hành bố thí, tác đại trai từ)</span>), chết đi nhất định sinh lên **Phạm thiên** — cớ sao lại sinh vào loài chó hạ tiện? Thế Tôn đáp: chính vì **tăng thượng mạn** (<span class="han">增上慢</span>) ấy mà cha ông sinh làm chó. Rồi Ngài nói một bài kệ về sáu nơi tái sinh của người Bà-la-môn (Phạm chí) tăng thượng mạn.
 
 <div class="kinh"><div class="kinh-head">Tăng thượng mạn và bài kệ - MA 170 ¶23–25</div><div class="kinh-body">
 <p class="han">鸚鵡摩納聞是語已，倍極大恚，欲誣世尊，欲謗世尊，欲墮世尊。如是誣、謗、墮沙門瞿曇，語世尊曰：「我父都提大行布施，作大齋祠，身壞命終，正生梵天。何因何緣，乃生於此下賤狗中？」世尊告曰：「汝父都提以此增上慢，是故生於下賤狗中。</p>
@@ -123,7 +123,7 @@ Ma-nạp càng giận gấp bội, cãi lại: cha tôi là Đô-đề **bố th
 <span class="kinh-cite">MA 170 - T26 0704b08–b16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
-Sáu nơi theo nguyên văn Hán: **gà** (<span class="han">雞</span>), **chó** (<span class="han">狗</span>), **heo** (<span class="han">猪</span>), **sói/chó rừng** (<span class="han">犲</span>), **lừa** (<span class="han">驢</span>) là năm, **địa ngục** là sáu. (Bản Việt đổi chỗ "chó, gà" cho hợp vần; thứ tự Hán là "gà, chó".) Câu chuyện vì vậy đã là một bài học nghiệp trước khi bài giảng chính bắt đầu: người cha tin rằng bố thí, tế tự lớn chắc chắn đưa mình lên Phạm thiên — chính sự tự mãn ấy đưa ông xuống làm con chó nằm trên giường của con trai mình.
+Sáu nơi theo nguyên văn Hán: **gà** (<span class="han">雞</span> <span class="hanviet-inline">(kê)</span>), **chó** (<span class="han">狗</span> <span class="hanviet-inline">(cẩu)</span>), **heo** (<span class="han">猪</span> <span class="hanviet-inline">(trư)</span>), **sói/chó rừng** (<span class="han">犲</span> <span class="hanviet-inline">(sài)</span>), **lừa** (<span class="han">驢</span> <span class="hanviet-inline">(lư)</span>) là năm, **địa ngục** là sáu. (Bản Việt đổi chỗ "chó, gà" cho hợp vần; thứ tự Hán là "gà, chó".) Câu chuyện vì vậy đã là một bài học nghiệp trước khi bài giảng chính bắt đầu: người cha tin rằng bố thí, tế tự lớn chắc chắn đưa mình lên Phạm thiên — chính sự tự mãn ấy đưa ông xuống làm con chó nằm trên giường của con trai mình.
 
 ## Ba lời thử và kho báu
 
@@ -192,21 +192,21 @@ Ma-nạp đến chào hỏi, ngồi một bên. Thế Tôn hỏi lại: lời Ta
 
 | # | Hán | Vế thấp | Vế cao |
 |---|---|---|---|
-| 1 | <span class="han">短壽・長壽</span> | chết yểu | sống lâu |
-| 2 | <span class="han">多病・少病</span> | nhiều bệnh | ít bệnh |
-| 3 | <span class="han">不端正・端正</span> | không đoan chánh | đoan chánh |
-| 4 | <span class="han">無威德・有威德</span> | không oai đức | có oai đức |
-| 5 | <span class="han">卑賤族・尊貴族</span> | dòng dõi ti tiện | dòng dõi tôn quý |
-| 6 | <span class="han">無財物・有財物</span> | nghèo hèn | giàu có |
-| 7 | <span class="han">惡智・善智</span> | ác trí | thiện trí |
+| 1 | <span class="han">短壽・長壽</span> <span class="hanviet-inline">(đoản thọ · trường thọ)</span> | chết yểu | sống lâu |
+| 2 | <span class="han">多病・少病</span> <span class="hanviet-inline">(đa bệnh · thiểu bệnh)</span> | nhiều bệnh | ít bệnh |
+| 3 | <span class="han">不端正・端正</span> <span class="hanviet-inline">(bất đoan chính · đoan chính)</span> | không đoan chánh | đoan chánh |
+| 4 | <span class="han">無威德・有威德</span> <span class="hanviet-inline">(vô uy đức · hữu uy đức)</span> | không oai đức | có oai đức |
+| 5 | <span class="han">卑賤族・尊貴族</span> <span class="hanviet-inline">(ti tiện tộc · tôn quý tộc)</span> | dòng dõi ti tiện | dòng dõi tôn quý |
+| 6 | <span class="han">無財物・有財物</span> <span class="hanviet-inline">(vô tài vật · hữu tài vật)</span> | nghèo hèn | giàu có |
+| 7 | <span class="han">惡智・善智</span> <span class="hanviet-inline">(ác trí · thiện trí)</span> | ác trí | thiện trí |
 
 ## Lời đáp vắn tắt và lời xin giảng rộng
 
-Thế Tôn đáp gọn: chúng sinh **do chính hành nghiệp của mình** (<span class="han">因自行業</span>), do nghiệp mà nhận quả báo, duyên nơi nghiệp, y nơi nghiệp, tùy theo chỗ của nghiệp (<span class="han">業處</span>) mà có cao thấp, tốt đẹp hay không tốt đẹp. Ma-nạp thưa lời ấy vắn tắt quá, xin giảng rộng; Thế Tôn bảo lắng nghe và suy nghĩ kỹ.
+Thế Tôn đáp gọn: chúng sinh **do chính hành nghiệp của mình** (<span class="han">因自行業</span> <span class="hanviet-inline">(nhân tự hành nghiệp)</span>), do nghiệp mà nhận quả báo, duyên nơi nghiệp, y nơi nghiệp, tùy theo chỗ của nghiệp (<span class="han">業處</span> <span class="hanviet-inline">(nghiệp xứ)</span>) mà có cao thấp, tốt đẹp hay không tốt đẹp. Ma-nạp thưa lời ấy vắn tắt quá, xin giảng rộng; Thế Tôn bảo lắng nghe và suy nghĩ kỹ.
 
 <div class="kinh"><div class="kinh-head">Lời đáp vắn tắt - MA 170 ¶42–45</div><div class="kinh-body">
 <p class="han">彼眾生者，因自行業，因業得報，緣業、依業、業處，眾生隨其高下處妙不妙。」鸚鵡摩納白世尊曰：「沙門瞿曇所說至略，不廣分別，我不能知，願沙門瞿曇為我廣說，令得知義。」世尊告曰：「摩納！諦聽，善思念之，我當為汝廣分別說。」鸚鵡摩納白曰：「唯然。當受教聽。」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ chúng sinh giả, nhân tự hành nghiệp, nhân nghiệp đắc báo, duyên nghiệp, y nghiệp, nghiệp xứ, chúng sinh tùy kỳ cao hạ xứ diệu bất diệu.” Anh Vũ Ma-nạp bạch Thế Tôn viết: “Sa-môn Cù-đàm sở thuyết chí lược, bất quảng phân biệt, ngã bất năng tri, nguyện Sa-môn Cù-đàm vị ngã quảng thuyết, linh đắc tri nghĩa.” Thế Tôn cáo viết: “Ma-nạp! Đế thính, thiện tư niệm chi, ngã đương vị nhữ quảng phân biệt thuyết.” Anh Vũ Ma-nạp bạch viết: “Duy nhiên. Đương thọ giáo thính.”</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ chúng sinh giả, nhân tự hành nghiệp, nhân nghiệp đắc báo, duyên nghiệp, y nghiệp, nghiệp xứ, chúng sinh tùy kỳ cao hạ xứ diệu bất diệu.” Anh Vũ Ma-nạp bạch Thế Tôn viết: “Sa-môn Cù-đàm sở thuyết chí lược, bất quảng phân biệt, ngã bất năng tri, nguyện Sa-môn Cù-đàm vị ngã quảng thuyết, lệnh đắc tri nghĩa.” Thế Tôn cáo viết: “Ma-nạp! Đế thính, thiện tư niệm chi, ngã đương vị nhữ quảng phân biệt thuyết.” Anh Vũ Ma-nạp bạch viết: “Duy nhiên. Đương thọ giáo thính.”</p>
 <p class="viet">“Chúng sanh kia do nơi hành nghiệp của chính mình, nhân bởi nghiệp mà thọ báo, duyên vào nghiệp, y nơi nghiệp, tùy theo nơi nghiệp xứ có cao thấp mà chúng sanh có tốt đẹp hay không tốt đẹp.”</p>
 <p class="viet">Anh Vũ Ma-nạp Đô-đề Tử bạch Thế Tôn rằng:</p>
 <p class="viet">“Sa-môn Cù-đàm nói vắn tắt quá, không phân biệt một cách rộng rãi, tôi không thể hiểu hết được. Mong Sa-môn Cù-đàm nói một cách rộng rãi cho tôi nghe để tôi được hiểu rõ ý nghĩa.”</p>
@@ -219,7 +219,7 @@ Thế Tôn đáp gọn: chúng sinh **do chính hành nghiệp của mình** (<s
 
 ## Khuôn chung của mười bốn vế
 
-Mỗi vế đều mở bằng một câu hỏi của chính Thế Tôn — "Này Ma-nạp, do nhân gì, duyên gì mà kẻ nam hay người nữ…?" — rồi đi theo khuôn: (1) mô tả nghiệp; (2) "người ấy thọ nghiệp này, tạo tác đầy đủ rồi"; (3) thân hoại mạng chung **sinh vào địa ngục** (vế xấu) hay **sinh lên cõi trời** (vế tốt); (4) **mãn kiếp rồi trở lại nhân gian**, mang đặc điểm tương ứng; (5) "Vì sao vậy? Con đường này đưa đến…"; (6) câu kết riêng của bản Hán: **"Ma-nạp nên biết, nghiệp này có quả báo như vậy"** (<span class="han">摩納！當知此業有如是報也</span>). Khuôn trích nguyên văn một lần dưới đây (vế đầu); các cặp sau chỉ trích phần khác.
+Mỗi vế đều mở bằng một câu hỏi của chính Thế Tôn — "Này Ma-nạp, do nhân gì, duyên gì mà kẻ nam hay người nữ…?" — rồi đi theo khuôn: (1) mô tả nghiệp; (2) "người ấy thọ nghiệp này, tạo tác đầy đủ rồi"; (3) thân hoại mạng chung **sinh vào địa ngục** (vế xấu) hay **sinh lên cõi trời** (vế tốt); (4) **mãn kiếp rồi trở lại nhân gian**, mang đặc điểm tương ứng; (5) "Vì sao vậy? Con đường này đưa đến…"; (6) câu kết riêng của bản Hán: **"Ma-nạp nên biết, nghiệp này có quả báo như vậy"** (<span class="han">摩納！當知此業有如是報也</span> <span class="hanviet-inline">(Ma-nạp! Đương tri thử nghiệp hữu như thị báo dã)</span>). Khuôn trích nguyên văn một lần dưới đây (vế đầu); các cặp sau chỉ trích phần khác.
 
 <div class="kinh"><div class="kinh-head">Khuôn mẫu một vế - MA 170 ¶46</div><div class="kinh-body">
 <p class="han">佛言：「摩納！何因、何緣男子女人壽命極短？若有男子女人殺生凶弊，極惡飲血，害意著惡，無有慈心於諸眾生乃至蜫蟲，彼受此業，作具足已，身壞命終，必至惡處，生地獄中，來生人間，壽命極短。所以者何？此道受短壽，謂男子女人殺生凶弊，極惡飲血。摩納！當知此業有如是報也。</p>
@@ -236,7 +236,7 @@ Mỗi vế đều mở bằng một câu hỏi của chính Thế Tôn — "Này
 
 ### 1. Sát sanh → đoản thọ · Lìa sát → trường thọ
 
-Người sát sanh được tả: hung dữ, cực ác, **uống máu** (<span class="han">飲血</span>), ý ác hại, không có lòng từ với chúng sinh **cho đến loài côn trùng** (<span class="han">乃至蜫蟲</span>). Vế tốt: lìa sát, đoạn sát, **bỏ dao gậy**, có tàm có quý, có tâm từ bi, làm lợi ích cho tất cả cho đến loài côn trùng.
+Người sát sanh được tả: hung dữ, cực ác, **uống máu** (<span class="han">飲血</span> <span class="hanviet-inline">(ẩm huyết)</span>), ý ác hại, không có lòng từ với chúng sinh **cho đến loài côn trùng** (<span class="han">乃至蜫蟲</span> <span class="hanviet-inline">(nãi chí côn trùng)</span>). Vế tốt: lìa sát, đoạn sát, **bỏ dao gậy**, có tàm có quý, có tâm từ bi, làm lợi ích cho tất cả cho đến loài côn trùng.
 
 <div class="kinh"><div class="kinh-head">Cặp 1 - MA 170 ¶46–47</div><div class="kinh-body">
 <p class="han">若有男子女人殺生凶弊，極惡飲血，害意著惡，無有慈心於諸眾生乃至蜫蟲</p>
@@ -250,7 +250,7 @@ Người sát sanh được tả: hung dữ, cực ác, **uống máu** (<span c
 
 ### 2. Nhiễu hại chúng sinh → nhiều bệnh · Không nhiễu hại → không bệnh
 
-Ba thứ dùng để làm hại: **tay nắm** (<span class="han">手拳</span>), **cây đá** (<span class="han">木石</span>), **dao gậy** (<span class="han">刀杖</span>). Quả vế tốt trong bản Hán là **không có bệnh** (<span class="han">無有疾病</span>), mạnh hơn chữ "ít bệnh" của Pāḷi. (Lưu ý: ở câu kết vế tốt, bản Việt ghi "nghĩa là kẻ nam hay người nữ nào nhiễu hại chúng sanh" — sót chữ "không"; Hán là <span class="han">不觸嬈眾生</span>.)
+Ba thứ dùng để làm hại: **tay nắm** (<span class="han">手拳</span> <span class="hanviet-inline">(thủ quyền)</span>), **cây đá** (<span class="han">木石</span> <span class="hanviet-inline">(mộc thạch)</span>), **dao gậy** (<span class="han">刀杖</span> <span class="hanviet-inline">(đao trượng)</span>). Quả vế tốt trong bản Hán là **không có bệnh** (<span class="han">無有疾病</span> <span class="hanviet-inline">(vô hữu tật bệnh)</span>), mạnh hơn chữ "ít bệnh" của Pāḷi. (Lưu ý: ở câu kết vế tốt, bản Việt ghi "nghĩa là kẻ nam hay người nữ nào nhiễu hại chúng sanh" — sót chữ "không"; Hán là <span class="han">不觸嬈眾生</span> <span class="hanviet-inline">(bất xúc nhiễu chúng sinh)</span>.)
 
 <div class="kinh"><div class="kinh-head">Cặp 2 - MA 170 ¶48–49</div><div class="kinh-body">
 <p class="han">若有男子女人觸嬈眾生，彼或以手拳，或以木石，或以刀杖觸嬈眾生，彼受此業，作具足已，身壞命終，必至惡處，生地獄中，來生人間，多有疾病。</p>
@@ -265,7 +265,7 @@ Ba thứ dùng để làm hại: **tay nắm** (<span class="han">手拳</span>)
 
 ### 3. Nóng nảy → hình không đoan chánh · Không nóng nảy → đoan chánh
 
-Người "tánh nóng nảy, nhiều bực dọc" (<span class="han">急性多惱</span>) thì **nghe chút ít** (<span class="han">少所聞</span>) đã nổi giận, ganh ghét sinh lo buồn, gây tranh chấp. Người không nóng nảy thì **nghe lời êm ái hay thô cứng** (<span class="han">柔軟麤強言</span>) đều không giận. Quả: hình thể không đoan chánh / đoan chánh.
+Người "tánh nóng nảy, nhiều bực dọc" (<span class="han">急性多惱</span> <span class="hanviet-inline">(cấp tính đa não)</span>) thì **nghe chút ít** (<span class="han">少所聞</span> <span class="hanviet-inline">(thiểu sở văn)</span>) đã nổi giận, ganh ghét sinh lo buồn, gây tranh chấp. Người không nóng nảy thì **nghe lời êm ái hay thô cứng** (<span class="han">柔軟麤強言</span> <span class="hanviet-inline">(nhu nhuyễn thô cường ngôn)</span>) đều không giận. Quả: hình thể không đoan chánh / đoan chánh.
 
 <div class="kinh"><div class="kinh-head">Cặp 3 - MA 170 ¶50–51</div><div class="kinh-body">
 <p class="han">若有男子女人急性多惱，彼少所聞，便大瞋恚，憎嫉生憂，廣生諍怒</p>
@@ -279,21 +279,21 @@ Người "tánh nóng nảy, nhiều bực dọc" (<span class="han">急性多�
 
 ### 4. Tật đố → không oai đức · Không tật đố → oai đức lớn
 
-Bản Hán tả lòng tật đố bằng **hai nét**: thấy người khác được **cung kính, cúng dường** thì ganh; thấy người khác **có của** thì muốn của ấy về mình (<span class="han">若見他有物，欲令我得</span>) — nét thứ hai này Pāḷi không có. Quả: không oai đức (<span class="han">無有威德</span>) / oai đức lớn (<span class="han">有大威德</span>).
+Bản Hán tả lòng tật đố bằng **hai nét**: thấy người khác được **cung kính, cúng dường** thì ganh; thấy người khác **có của** thì muốn của ấy về mình (<span class="han">若見他有物，欲令我得</span> <span class="hanviet-inline">(nhược kiến tha hữu vật, dục lệnh ngã đắc)</span>) — nét thứ hai này Pāḷi không có. Quả: không oai đức (<span class="han">無有威德</span> <span class="hanviet-inline">(vô hữu uy đức)</span>) / oai đức lớn (<span class="han">有大威德</span> <span class="hanviet-inline">(hữu đại uy đức)</span>).
 
 <div class="kinh"><div class="kinh-head">Cặp 4 - MA 170 ¶52–53</div><div class="kinh-body">
 <p class="han">若有男子女人內懷嫉妬，彼見他得供養恭敬，便生嫉妬，若見他有物，欲令我得</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu nam tử nữ nhân nội hoài tật đố, bỉ kiến tha đắc cúng dường cung kính, tiện sinh tật đố, nhược kiến tha hữu vật, dục linh ngã đắc</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu nam tử nữ nhân nội hoài tật đố, bỉ kiến tha đắc cúng dường cung kính, tiện sinh tật đố, nhược kiến tha hữu vật, dục lệnh ngã đắc</p>
 <p class="viet">Nếu có kẻ nam hay người nữ nào bên trong ôm lòng tật đố; người ấy thấy kẻ khác được cung kính, cúng dường liền sanh lòng tật đố; nếu thấy kẻ khác có của thì muốn làm sao của ấy được về mình.</p>
 <p class="han">若有男子女人不懷嫉妬，彼見他得供養恭敬，不生嫉妬，若見他有物，不欲令我得</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu nam tử nữ nhân bất hoài tật đố, bỉ kiến tha đắc cúng dường cung kính, bất sinh tật đố, nhược kiến tha hữu vật, bất dục linh ngã đắc</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu nam tử nữ nhân bất hoài tật đố, bỉ kiến tha đắc cúng dường cung kính, bất sinh tật đố, nhược kiến tha hữu vật, bất dục lệnh ngã đắc</p>
 <p class="viet">Nếu có kẻ nam hay người nữ không ôm lòng tật đố, người ấy thấy kẻ khác được cung kính cúng dường không sanh lòng tật đố. Nếu thấy kẻ khác có của, không có lòng ham muốn của ấy được về ta.</p>
 <span class="kinh-cite">MA 170 - T26 0705b14–b22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 5. Kiêu mạn → dòng dõi ti tiện · Không kiêu mạn → dòng dõi tôn quý
 
-Ở bản Hán, cặp **dòng dõi** đứng thứ năm (trước cặp của cải). Người kiêu ngạo đại mạn (<span class="han">憍慠大慢</span>) bỏ **tám việc** với người xứng đáng: (1) đáng kính không kính <span class="han">可敬不敬</span>, (2) đáng trọng không trọng, (3) đáng quý không quý, (4) đáng phụng thờ không phụng thờ, (5) đáng cúng dường không cúng dường, (6) đáng nhường lối không nhường lối, (7) đáng nhường chỗ ngồi không nhường, (8) đáng chắp tay lễ bái thăm hỏi không chắp tay lễ bái thăm hỏi. Vế tốt làm đủ tám việc.
+Ở bản Hán, cặp **dòng dõi** đứng thứ năm (trước cặp của cải). Người kiêu ngạo đại mạn (<span class="han">憍慠大慢</span>) bỏ **tám việc** với người xứng đáng: (1) đáng kính không kính <span class="han">可敬不敬</span> <span class="hanviet-inline">(khả kính bất kính)</span>, (2) đáng trọng không trọng, (3) đáng quý không quý, (4) đáng phụng thờ không phụng thờ, (5) đáng cúng dường không cúng dường, (6) đáng nhường lối không nhường lối, (7) đáng nhường chỗ ngồi không nhường, (8) đáng chắp tay lễ bái thăm hỏi không chắp tay lễ bái thăm hỏi. Vế tốt làm đủ tám việc.
 
 <div class="kinh"><div class="kinh-head">Cặp 5 - MA 170 ¶54–55</div><div class="kinh-body">
 <p class="han">若有男子女人憍慠大慢，彼可敬不敬，可重不重，可貴不貴，可奉不奉，可供養不供養，可與道不與道，可與坐不與坐，可叉手向禮拜問訊不叉手向禮拜問訊</p>
@@ -307,7 +307,7 @@ Bản Hán tả lòng tật đố bằng **hai nét**: thấy người khác đ�
 
 ### 6. Không bố thí → không của cải · Bố thí → nhiều của cải
 
-Hai điểm riêng: người nhận không chỉ là **Sa-môn, Phạm chí** (<span class="han">沙門、梵志</span>) mà cả **người nghèo cùng, cô độc, kẻ từ xa đến xin** (<span class="han">貧窮、孤獨、遠來乞者</span>); vật thí gồm: đồ ăn uống <span class="han">飲食</span>, áo mền <span class="han">衣被</span>, vòng hoa <span class="han">華鬘</span>, hương thoa <span class="han">塗香</span>, nhà cửa <span class="han">屋舍</span>, giường chõng <span class="han">床榻</span>, đèn sáng <span class="han">明燈</span>, và **người sai dịch** <span class="han">給使</span>. Vế xấu còn được nói gọn là "không làm thí chủ, không hành bố thí".
+Hai điểm riêng: người nhận không chỉ là **Sa-môn, Phạm chí** (<span class="han">沙門、梵志</span>) mà cả **người nghèo cùng, cô độc, kẻ từ xa đến xin** (<span class="han">貧窮、孤獨、遠來乞者</span> <span class="hanviet-inline">(bần cùng, cô độc, viễn lai khất giả)</span>); vật thí gồm: đồ ăn uống <span class="han">飲食</span> <span class="hanviet-inline">(ẩm thực)</span>, áo mền <span class="han">衣被</span> <span class="hanviet-inline">(y bị)</span>, vòng hoa <span class="han">華鬘</span> <span class="hanviet-inline">(hoa man)</span>, hương thoa <span class="han">塗香</span> <span class="hanviet-inline">(đồ hương)</span>, nhà cửa <span class="han">屋舍</span> <span class="hanviet-inline">(ốc xá)</span>, giường chõng <span class="han">床榻</span> <span class="hanviet-inline">(sàng tháp)</span>, đèn sáng <span class="han">明燈</span> <span class="hanviet-inline">(minh đăng)</span>, và **người sai dịch** <span class="han">給使</span> <span class="hanviet-inline">(cấp sử)</span>. Vế xấu còn được nói gọn là "không làm thí chủ, không hành bố thí".
 
 <div class="kinh"><div class="kinh-head">Cặp 6 - MA 170 ¶56–57</div><div class="kinh-body">
 <p class="han">若有男子女人不作施主，不行布施，彼不施與沙門、梵志、貧窮、孤獨、遠來乞者飲食、衣被、華鬘、塗香、屋舍、床榻、明燈、給使</p>
@@ -321,7 +321,7 @@ Hai điểm riêng: người nhận không chỉ là **Sa-môn, Phạm chí** (<
 
 ### 7. Không thường đến hỏi → trí kém · Thường đến hỏi và làm theo → trí tốt
 
-Cặp cuối có ba điểm khác Pāḷi: (a) nói **"thường, nhiều lần"** đến hỏi (<span class="han">數數往詣</span>), hỏi các Sa-môn, Phạm chí **có danh đức**; (b) các câu hỏi: thế nào là thiện – bất thiện, tội – không tội, vi diệu – không vi diệu, **trắng – đen, trắng đen từ đâu sinh**, nghĩa nào **báo hiện đời** (<span class="han">現世報</span>), nghĩa nào **báo đời sau** (<span class="han">後世報</span>); (c) vế xấu gồm cả người **hỏi mà không làm** (<span class="han">設問不行</span>), vế tốt là **hỏi rồi làm được** (<span class="han">問已能行</span>). (Bản Việt dịch <span class="han">後世報</span> thành hai câu "quả báo vị lai" và "quả báo hậu thế"; nguyên Hán chỉ có hai vế hiện đời – đời sau.)
+Cặp cuối có ba điểm khác Pāḷi: (a) nói **"thường, nhiều lần"** đến hỏi (<span class="han">數數往詣</span> <span class="hanviet-inline">(sác sác vãng nghệ)</span>), hỏi các Sa-môn, Phạm chí **có danh đức**; (b) các câu hỏi: thế nào là thiện – bất thiện, tội – không tội, vi diệu – không vi diệu, **trắng – đen, trắng đen từ đâu sinh**, nghĩa nào **báo hiện đời** (<span class="han">現世報</span> <span class="hanviet-inline">(hiện thế báo)</span>), nghĩa nào **báo đời sau** (<span class="han">後世報</span> <span class="hanviet-inline">(hậu thế báo)</span>); (c) vế xấu gồm cả người **hỏi mà không làm** (<span class="han">設問不行</span> <span class="hanviet-inline">(thiết vấn bất hành)</span>), vế tốt là **hỏi rồi làm được** (<span class="han">問已能行</span> <span class="hanviet-inline">(vấn dĩ năng hành)</span>). (Bản Việt dịch <span class="han">後世報</span> <span class="hanviet-inline">(hậu thế báo)</span> thành hai câu "quả báo vị lai" và "quả báo hậu thế"; nguyên Hán chỉ có hai vế hiện đời – đời sau.)
 
 <div class="kinh"><div class="kinh-head">Cặp 7 - MA 170 ¶58–59</div><div class="kinh-body">
 <p class="han">若有男子女人不數數往詣彼問事，彼若有名德沙門、梵志，不往詣彼，隨時問義：『諸尊！何者為善，何者不善？何者為罪，何者非罪？何者為妙，何者不妙？何者為白，何者為黑？白黑從何生？何義現世報，何義後世報？』設問不行</p>
@@ -339,16 +339,16 @@ Cặp cuối có ba điểm khác Pāḷi: (a) nói **"thường, nhiều lần"
 | Cặp | Nghiệp bất thiện → địa ngục → nhân gian | Nghiệp thiện → cõi trời → nhân gian |
 |---|---|---|
 | 1 | sát sanh, uống máu, không từ tâm đến côn trùng → **đoản thọ** <span class="han">短壽</span> | lìa sát, bỏ dao gậy, tàm quý, từ bi → **trường thọ** <span class="han">長壽</span> |
-| 2 | nhiễu hại bằng tay, cây đá, dao gậy → **nhiều bệnh** <span class="han">多疾病</span> | không nhiễu hại → **không bệnh** <span class="han">無有疾病</span> |
-| 3 | nóng nảy, nghe chút đã giận → **không đoan chánh** <span class="han">不端正</span> | nghe êm hay thô đều không giận → **đoan chánh** <span class="han">端正</span> |
-| 4 | ganh với cung kính cúng dường người khác được, muốn của người về mình → **không oai đức** <span class="han">無威德</span> | không ganh, không tham của người → **oai đức lớn** <span class="han">大威德</span> |
-| 5 | kiêu mạn, bỏ tám việc kính người đáng kính → **dòng ti tiện** <span class="han">卑賤族</span> | làm đủ tám việc → **dòng tôn quý** <span class="han">尊貴族</span> |
-| 6 | không thí cho Sa-môn, Phạm chí, người nghèo, cô độc, khách xin → **không của cải** <span class="han">無財物</span> | bố thí tám nhóm vật → **nhiều của cải** <span class="han">多財物</span> |
-| 7 | không thường đến hỏi, hoặc hỏi mà không làm → **ác trí** <span class="han">惡智慧</span> | thường đến hỏi, hỏi xong làm theo → **thiện trí** <span class="han">善智慧</span> |
+| 2 | nhiễu hại bằng tay, cây đá, dao gậy → **nhiều bệnh** <span class="han">多疾病</span> <span class="hanviet-inline">(đa tật bệnh)</span> | không nhiễu hại → **không bệnh** <span class="han">無有疾病</span> <span class="hanviet-inline">(vô hữu tật bệnh)</span> |
+| 3 | nóng nảy, nghe chút đã giận → **không đoan chánh** <span class="han">不端正</span> <span class="hanviet-inline">(bất đoan chính)</span> | nghe êm hay thô đều không giận → **đoan chánh** <span class="han">端正</span> <span class="hanviet-inline">(đoan chính)</span> |
+| 4 | ganh với cung kính cúng dường người khác được, muốn của người về mình → **không oai đức** <span class="han">無威德</span> <span class="hanviet-inline">(vô uy đức)</span> | không ganh, không tham của người → **oai đức lớn** <span class="han">大威德</span> <span class="hanviet-inline">(đại uy đức)</span> |
+| 5 | kiêu mạn, bỏ tám việc kính người đáng kính → **dòng ti tiện** <span class="han">卑賤族</span> <span class="hanviet-inline">(ti tiện tộc)</span> | làm đủ tám việc → **dòng tôn quý** <span class="han">尊貴族</span> <span class="hanviet-inline">(tôn quý tộc)</span> |
+| 6 | không thí cho Sa-môn, Phạm chí, người nghèo, cô độc, khách xin → **không của cải** <span class="han">無財物</span> <span class="hanviet-inline">(vô tài vật)</span> | bố thí tám nhóm vật → **nhiều của cải** <span class="han">多財物</span> <span class="hanviet-inline">(đa tài vật)</span> |
+| 7 | không thường đến hỏi, hoặc hỏi mà không làm → **ác trí** <span class="han">惡智慧</span> <span class="hanviet-inline">(ác trí tuệ)</span> | thường đến hỏi, hỏi xong làm theo → **thiện trí** <span class="han">善智慧</span> <span class="hanviet-inline">(thiện trí tuệ)</span> |
 
 ## Tổng kết: nghiệp tương ứng tất được quả tương ứng
 
-Thế Tôn gom cả mười bốn vế theo một công thức: **tạo nghiệp tương ứng với đoản thọ thì tất được đoản thọ** (<span class="han">作短壽相應業必得短壽</span>)… cho đến trí tuệ tốt đẹp — kê đủ mười bốn, theo đúng thứ tự đã giảng. Rồi Ngài nhắc lại nguyên câu trả lời vắn tắt ban đầu: "đó là điều Ta đã nói từ trước".
+Thế Tôn gom cả mười bốn vế theo một công thức: **tạo nghiệp tương ứng với đoản thọ thì tất được đoản thọ** (<span class="han">作短壽相應業必得短壽</span> <span class="hanviet-inline">(tác đoản thọ tương ưng nghiệp tất đắc đoản thọ)</span>)… cho đến trí tuệ tốt đẹp — kê đủ mười bốn, theo đúng thứ tự đã giảng. Rồi Ngài nhắc lại nguyên câu trả lời vắn tắt ban đầu: "đó là điều Ta đã nói từ trước".
 
 <div class="kinh"><div class="kinh-head">Tổng kết - MA 170 ¶60–61</div><div class="kinh-body">
 <p class="han">摩納！當知作短壽相應業必得短壽，作長壽相應業必得長壽，作多疾病相應業必得多疾病，作少疾病相應業必得少疾病，作不端正相應業必得不端正，作端正相應業必得端正，作無威德相應業必得無威德，作威德相應業必得威德，作卑賤族相應業必得卑賤族，作尊貴族相應業必得尊貴族，作無財物相應業必得無財物，作多財物相應業必得多財物，作惡智慧相應業必得惡智慧，作善智慧相應業必得善智慧。摩納！此是我前所說，眾生因自行業，因業得報，緣業、依業，業處眾生隨其高下處妙不妙。」</p>
@@ -364,7 +364,7 @@ Lần đầu tiên trong kinh, Ma-nạp gọi Phật là **Thế Tôn** (<span c
 
 <div class="kinh"><div class="kinh-head">Quy y và kết kinh - MA 170 ¶62–63</div><div class="kinh-body">
 <p class="han">鸚鵡摩納都提子白曰：「世尊！我已解。善逝！我已知。世尊！我今自歸於佛、法及比丘眾，唯願世尊受我為優婆塞，從今日始，終身自歸，乃至命盡。世尊！從今日入都提家，如入此舍衛地優婆塞家，令都提家長夜得利義，得饒益安隱快樂。」佛說如是。鸚鵡摩納都提子及無量眾，聞佛所說，歡喜奉行。</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Anh Vũ Ma-nạp Đô-đề Tử bạch viết: “Thế Tôn! Ngã dĩ giải. Thiện Thệ! Ngã dĩ tri. Thế Tôn! Ngã kim tự quy ư Phật, pháp cập Tỳ-kheo chúng, duy nguyện Thế Tôn thọ ngã vi Ưu-bà-tắc, tùng kim nhật thủy, chung thân tự quy, nãi chí mạng tận. Thế Tôn! Tùng kim nhật nhập Đô-đề gia, như nhập thử Xá-vệ địa Ưu-bà-tắc gia, linh Đô-đề gia trường dạ đắc lợi nghĩa, đắc nhiêu ích an ổn khoái lạc.” Phật thuyết như thị. Anh Vũ Ma-nạp Đô-đề Tử cập vô lượng chúng, văn Phật sở thuyết, hoan hỷ phụng hành.</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Anh Vũ Ma-nạp Đô-đề Tử bạch viết: “Thế Tôn! Ngã dĩ giải. Thiện Thệ! Ngã dĩ tri. Thế Tôn! Ngã kim tự quy ư Phật, pháp cập Tỳ-kheo chúng, duy nguyện Thế Tôn thọ ngã vi Ưu-bà-tắc, tùng kim nhật thủy, chung thân tự quy, nãi chí mạng tận. Thế Tôn! Tùng kim nhật nhập Đô-đề gia, như nhập thử Xá-vệ địa Ưu-bà-tắc gia, lệnh Đô-đề gia trường dạ đắc lợi nghĩa, đắc nhiêu ích an ổn khoái lạc.” Phật thuyết như thị. Anh Vũ Ma-nạp Đô-đề Tử cập vô lượng chúng, văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">“Bạch Thế Tôn, con đã hiểu! Bạch Thiện Thệ, con đã hiểu! Thế Tôn, nay con tự quy y Phật, quy y Pháp và Chúng Tỳ-kheo. Cúi xin Đức Thế Tôn nhận con làm Ưu-bà-tắc. Kể từ ngày nay, trọn đời tự quy y cho đến tận mạng. Bạch Đức Thế Tôn, bắt đầu ngày nay, mong Ngài vào nhà Đô-đề như vào nhà Ưu-bà-tắc khác tại Xá-vệ, để cho nhà Đô-đề được lợi nghĩa, được lợi ích an ổn, khoái lạc lâu dài.”</p>
 <p class="viet">Phật thuyết như vậy. Anh Vũ Ma-nạp Đô-đề Tử và vô lượng chúng sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
 <span class="kinh-cite">MA 170 - T26 0706b04–b10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
@@ -378,7 +378,7 @@ Lần đầu tiên trong kinh, Ma-nạp gọi Phật là **Thế Tôn** (<span c
 
 **3. Kiểm chứng chứ không bắt tin.** Khi Ma-nạp không tin, Thế Tôn không bảo "hãy tin Ta", mà đưa ra ba phép thử có thể kiểm tra tại nhà. Đức tin của Ma-nạp đến **sau** kiểm chứng ("những lời Sa-môn Cù-đàm nói đều không hư dối, chắc thật, như thật"), và chỉ khi đó chàng mới hỏi đến câu hỏi lớn.
 
-**4. Hỏi rồi phải làm.** Điểm sâu nhất của bản Hán nằm ở cặp thứ bảy: <span class="han">設問不行</span> — hỏi mà không làm, kết quả vẫn như không hỏi. Trí tuệ trong kinh không phải kiến thức thu thập, mà là hiểu biết đã được sống.
+**4. Hỏi rồi phải làm.** Điểm sâu nhất của bản Hán nằm ở cặp thứ bảy: <span class="han">設問不行</span> <span class="hanviet-inline">(thiết vấn bất hành)</span> — hỏi mà không làm, kết quả vẫn như không hỏi. Trí tuệ trong kinh không phải kiến thức thu thập, mà là hiểu biết đã được sống.
 
 **5. Bố thí không cứu được kiêu mạn.** Ông Đô-đề làm việc thiện lớn (bố thí, tế tự) nhưng mang tâm tự mãn rằng mình chắc chắn lên Phạm thiên. Kinh không phủ nhận bố thí (cặp thứ sáu vẫn dạy bố thí đưa đến giàu có), mà chỉ ra rằng một việc lành không xoá được một tâm xấu đang chi phối người làm.
 
