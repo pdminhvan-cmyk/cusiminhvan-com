@@ -1,29 +1,81 @@
 ---
 import { site } from '../config';
-// Menu đầu trang: sửa trong src/data/menu.json (cusi-admin sửa file này)
+// Menu đầu trang: sửa trong src/data/menu.json (cusi-admin sửa file này).
+// Mỗi mục: { href?, label, children?[] } — tối đa 3 cấp. Mục có children: desktop = dropdown, mobile = <details>.
 import menu from '../data/menu.json';
 const path = Astro.url.pathname;
-const links = menu.links;
-function isActive(href: string) {
+type Item = { href?: string; label: string; children?: Item[] };
+const links = menu.links as Item[];
+function isActive(href?: string) {
+  if (!href) return false;
   const cur = path.replace(/\/$/, '');
   const clean = href.replace(/\/$/, '');
-  if (clean === '') return cur === '';
+  if (clean === '' || clean === '/blog') return cur === clean;
   return cur === clean || cur.startsWith(clean + '/');
 }
+const anyActive = (l: Item): boolean => isActive(l.href) || (l.children || []).some(anyActive);
 ---
 <header class="site-header">
   <div class="container nav">
     <a href="/" class="brand" aria-label={site.name}>
       <img src="/logo.png" alt={site.name} width="48" height="48" class="brand-logo" />
     </a>
-    <nav class="nav-links">
-      {links.map((l) => (
-        <a href={l.href} class={isActive(l.href) ? 'active' : ''}>{l.label}</a>
-      ))}
+    <nav class="nav-links" aria-label="Menu chính">
+      <ul class="menu">
+        {links.map((l) => l.children?.length ? (
+          <li class={`has-sub${anyActive(l) ? ' in' : ''}`}>
+            <a href={l.href || '#'} aria-haspopup="true" class={anyActive(l) ? 'active' : ''}>{l.label} <span class="caret" aria-hidden="true">▾</span></a>
+            <ul class="sub">
+              {l.children.map((c) => (
+                <li class={c.children?.length ? 'has-sub2' : ''}>
+                  {c.href ? <a href={c.href} class={isActive(c.href) ? 'active' : ''}>{c.label}</a> : <span class="nav-group" tabindex="0">{c.label}</span>}
+                  {c.children?.length && <ul class="sub2">{c.children.map((d) => <li>{d.href ? <a href={d.href} class={isActive(d.href) ? 'active' : ''}>{d.label}</a> : <span class="nav-group" tabindex="0">{d.label}</span>}</li>)}</ul>}
+                </li>
+              ))}
+            </ul>
+          </li>
+        ) : (
+          <li><a href={l.href} class={isActive(l.href) ? 'active' : ''}>{l.label}</a></li>
+        ))}
+      </ul>
       <a href={menu.search.href} class="nav-search" aria-label="Tìm kiếm">{menu.search.label}</a>
+    </nav>
+    <div class="nav-mobile-bar">
+      <a href={menu.search.href} class="nav-search" aria-label="Tìm kiếm">{menu.search.label}</a>
+      <button type="button" class="nav-toggle" aria-label="Mở menu" aria-expanded="false" aria-controls="nav-drawer">☰</button>
+    </div>
+  </div>
+  <div id="nav-drawer" class="nav-drawer" hidden>
+    <nav aria-label="Menu chính (di động)">
+      <ul>
+        {links.map((l) => l.children?.length ? (
+          <li><details open={anyActive(l)}>
+            <summary class={anyActive(l) ? 'active' : ''}>{l.label}</summary>
+            <ul>
+              {l.href && <li><a href={l.href}>Tất cả: {l.label}</a></li>}
+              {l.children.map((c) => c.children?.length ? (
+                <li><details open={anyActive(c)}>
+                  <summary>{c.label}</summary>
+                  <ul>{c.children.map((d) => <li>{d.href ? <a href={d.href} class={isActive(d.href) ? 'active' : ''}>{d.label}</a> : <span class="nav-group" tabindex="0">{d.label}</span>}</li>)}</ul>
+                </details></li>
+              ) : <li>{c.href ? <a href={c.href} class={isActive(c.href) ? 'active' : ''}>{c.label}</a> : <span class="nav-group" tabindex="0">{c.label}</span>}</li>)}
+            </ul>
+          </details></li>
+        ) : (
+          <li>{l.href ? <a href={l.href} class={isActive(l.href) ? 'active' : ''}>{l.label}</a> : <span class="nav-group" tabindex="0">{l.label}</span>}</li>
+        ))}
+      </ul>
     </nav>
   </div>
 </header>
+<script is:inline>
+  (()=>{const b=document.querySelector('.nav-toggle'),d=document.getElementById('nav-drawer');if(!b||!d)return;
+  const set=o=>{d.hidden=!o;b.setAttribute('aria-expanded',o);b.textContent=o?'✕':'☰';document.body.classList.toggle('nav-open',o)};
+  b.addEventListener('click',()=>set(d.hidden));
+  d.addEventListener('click',e=>{if(e.target===d||e.target.closest('a'))set(false)});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!d.hidden){set(false);b.focus()}});
+  addEventListener('resize',()=>{if(innerWidth>768)set(false)});})();
+</script>
 <style>
   .brand { display: inline-flex; align-items: center; gap: 10px; }
   .brand-logo { border-radius: 50%; display: block; }

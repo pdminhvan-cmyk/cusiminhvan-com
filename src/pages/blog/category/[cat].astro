@@ -11,6 +11,8 @@ const { cat } = Astro.props;
 const posts = (await getCollection('blog', ({ data }) => !data.draft))
   .filter((p) => p.data.category === cat.slug)
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const allPosts = await getCollection('blog', ({ data }) => !data.draft);
+const CUR = Astro.props.cat?.slug;
 ---
 <BaseLayout title={cat.name} description={cat.desc} image={`/images/categories/${cat.slug}-hero.jpg`}>
   <section class="section container">
@@ -21,7 +23,7 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
     </div>
     <div class="filter">
       <a href="/blog">Tất cả</a>
-      {categories.map((c) => <a href={`/blog/category/${c.slug}/`} class={c.slug === cat.slug ? 'active' : ''}>{c.name}</a>)}
+      {categories.filter((c) => c.slug === CUR || allPosts.some((p) => p.data.category === c.slug)).map((c) => <a href={`/blog/category/${c.slug}/`} class={c.slug === cat.slug ? 'active' : ''}>{c.name}</a>)}
     </div>
     {subcategories[cat.slug] && (
       <div class="filter" style="margin-top:-6px">

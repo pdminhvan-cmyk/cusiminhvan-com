@@ -1,12 +1,30 @@
 {
   "links": [
-    { "href": "/", "label": "Trang chủ" },
-    { "href": "/blog", "label": "Bài viết" },
-    { "href": "/blog/category/kinh-dien", "label": "Tam Tạng Thánh Điển" },
-    { "href": "/blog/subcategory/kinh-phap-cu", "label": "Pháp Cú" },
-    { "href": "/blog/subcategory/kinh-dai-thua", "label": "Đại Thừa" },
-    { "href": "/thuat-ngu", "label": "Tra cứu" },
-    { "href": "/gioi-thieu", "label": "Giới thiệu" }
+    { "href": "/blog/category/kinh-dien/", "label": "Tam Tạng", "children": [
+      { "label": "Nikāya", "children": [
+        { "href": "/blog/subcategory/kinh-trung-bo/", "label": "Kinh Trung Bộ" },
+        { "href": "/blog/subcategory/kinh-phap-cu/", "label": "Kinh Pháp Cú" }
+      ] },
+      { "label": "A-hàm", "children": [
+        { "href": "/blog/subcategory/trung-a-ham/", "label": "Trung A-hàm" },
+        { "href": "/blog/subcategory/tap-a-ham/", "label": "Tạp A-hàm" }
+      ] },
+      { "href": "/blog/subcategory/kinh-dai-thua/", "label": "Kinh Đại Thừa" }
+    ] },
+    { "href": "/blog/subcategory/kinh-phap-cu/", "label": "Pháp Cú" },
+    { "href": "/tra-cuu/", "label": "Thuật ngữ", "children": [
+      { "href": "/tra-cuu/nhom/thuat-ngu/", "label": "Giáo lý" },
+      { "href": "/tra-cuu/nhom/nhan-vat/", "label": "Nhân vật" },
+      { "href": "/tra-cuu/nhom/dia-danh/", "label": "Địa danh" },
+      { "href": "/tra-cuu/nhom/tac-pham/", "label": "Tác phẩm & tác giả" },
+      { "href": "/tra-cuu/", "label": "Tra A–Z" }
+    ] },
+    { "href": "/blog/category/kien-thuc-bo-tro/", "label": "Kiến thức", "children": [
+      { "href": "/blog/subcategory/khai-luan-phat-hoc/", "label": "Khái luận Phật học" },
+      { "href": "/blog/subcategory/lich-su-phat-giao-viet-nam/", "label": "Lịch sử PGVN" }
+    ] },
+    { "href": "/blog/", "label": "Bài mới" },
+    { "href": "/gioi-thieu/", "label": "Giới thiệu" }
   ],
-  "search": { "href": "/tim-kiem", "label": "🔍 Tìm" }
+  "search": { "href": "/tim-kiem/", "label": "🔍" }
 }
