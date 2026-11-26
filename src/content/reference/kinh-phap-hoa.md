@@ -4,6 +4,8 @@ type: tac-pham
 aliases: ["Saddharmapuṇḍarīka","妙法蓮華經","Diệu Pháp Liên Hoa","Lotus Sutra"]
 summary: "Diệu Pháp Liên Hoa Kinh — kinh Đại Thừa nền tảng ở Đông Á; bản Hán phổ biến của Cưu-ma-la-thập (T262, 28 phẩm). Phẩm 25 Phổ Môn nói về Bồ-tát Quán Thế Âm."
 posts:
+  - slug: "phap-hoa-13-pham-tri-t262"
+    title: "Kinh Pháp Hoa phẩm 13: Phẩm Trì - Lời thệ nhẫn nhục giữ kinh trong đời ác (T262)"
   - slug: "phap-hoa-11-pham-hien-buu-thap-t262"
     title: "Kinh Pháp Hoa phẩm 11: Phẩm Hiện Bửu Tháp - Tháp báu hiện giữa hư không (T262)"
   - slug: "phap-hoa-10-pham-phap-su-t262"
