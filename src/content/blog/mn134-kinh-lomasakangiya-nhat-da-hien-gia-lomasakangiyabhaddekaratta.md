@@ -18,9 +18,10 @@ draft: false
 
 ## Bối cảnh
 
-Khác ba kinh cùng nhóm, [MN131 — Nhất Dạ Hiền Giả](/blog/mn131-kinh-nhat-da-hien-gia-bhaddekaratta/) được chính [Đức Phật](/tra-cuu/duc-phat/) nói thẳng cho chúng Tỷ-kheo, còn MN134 mở đầu bằng **một câu chuyện**: Thế Tôn đang ở [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), tại [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), tịnh xá ông Anāthapiṇḍika (Cấp Cô Độc); nhưng nhân vật mở màn lại là Tôn giả **Lomasakaṅgiya**, đang trú tận [Kapilavatthu](/tra-cuu/kapilavatthu/) (Ca-tỳ-la-vệ) giữa dòng họ Sakya, ở tịnh xá Nigrodha (Ni-câu-luật). Hai chữ trục của bài kinh xuất hiện ngay: *uddesa* — bản Việt dịch **tổng thuyết**, tức "mẫu đề" nói vắn tắt (ở đây là bài kệ); và *vibhaṅga* — **biệt thuyết**, phần giải nghĩa chi tiết mẫu đề ấy.
+Khác ba kinh cùng nhóm, [MN131 — Nhất Dạ Hiền Giả](/blog/mn131-kinh-nhat-da-hien-gia-bhaddekaratta/) được chính [Đức Phật](/tra-cuu/duc-phat/) nói thẳng cho chúng Tỷ-kheo, còn MN134 mở đầu bằng **một câu chuyện**: Thế Tôn đang ở [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), tại [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), tịnh xá ông Anāthapiṇḍika (Cấp Cô Độc); nhưng nhân vật mở màn lại là Tôn giả **Lomasakaṅgiya**, đang trú tận [Kapilavatthu](/tra-cuu/kapilavatthu/) (Ca-tỳ-la-vệ) giữa dòng họ Sakya, ở tịnh xá Nigrodha (Ni-câu-luật). Hai chữ trục của bài kinh xuất hiện ngay: *uddesa* — bản Việt dịch **tổng thuyết**, tức "mẫu đề" nói vắn tắt (ở đây là bài kệ); và <span class="deva" lang="pi-Deva">विभङ्ग</span> *vibhaṅga* — **biệt thuyết**, phần giải nghĩa chi tiết mẫu đề ấy.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN134 1</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">एवं मे सुतं – एकं समयं भगवा सावत्थियं विहरति जेतवने अनाथपिण्डिकस्स आरामे। तेन खो पन समयेन आयस्मा लोमसकङ्गियो सक्‍केसु विहरति कपिलवत्थुस्मिं निग्रोधारामे।</p>
 <p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tena kho pana samayena āyasmā lomasakaṅgiyo sakkesu viharati kapilavatthusmiṁ nigrodhārāme.</p>
 <p class="viet">Như vầy tôi nghe.</p>
 <p class="viet">Một thời, Thế Tôn trú ở Sāvatthi (Xá-vệ), Jetavana (Kỳ-đà Lâm), tại tinh xá ông Anāthapiṇḍika (Cấp Cô Ðộc).</p>
@@ -35,6 +36,7 @@ Khác ba kinh cùng nhóm, [MN131 — Nhất Dạ Hiền Giả](/blog/mn131-kinh
 Ngay khi đêm vừa mãn, Thiên tử **Candana** với dung sắc thù thắng chói sáng khắp vùng tịnh xá Nigrodha hiện xuống, đứng một bên Tôn giả Lomasakaṅgiya và nêu câu hỏi mở đầu — vị ấy có thọ trì tổng thuyết và biệt thuyết "Nhất Dạ Hiền Giả" không.
 
 <div class="kinh"><div class="kinh-head">Candana xuất hiện - MN134 2</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">अथ खो चन्दनो देवपुत्तो अभिक्‍कन्ताय रत्तिया अभिक्‍कन्तवण्णो केवलकप्पं निग्रोधारामं ओभासेत्वा येनायस्मा लोमसकङ्गियो तेनुपसङ्कमि; उपसङ्कमित्वा एकमन्तं अट्ठासि। एकमन्तं ठितो खो चन्दनो देवपुत्तो आयस्मन्तं लोमसकङ्गियं एतदवोच – ‘‘धारेसि त्वं, भिक्खु, भद्देकरत्तस्स उद्देसञ्‍च विभङ्गञ्‍चा’’ति?</p>
 <p class="pali">Atha kho candano devaputto abhikkantāya rattiyā abhikkantavaṇṇo kevalakappaṁ nigrodhārāmaṁ obhāsetvā yenāyasmā lomasakaṅgiyo tenupasaṅkami; upasaṅkamitvā ekamantaṁ aṭṭhāsi. Ekamantaṁ ṭhito kho candano devaputto āyasmantaṁ lomasakaṅgiyaṁ etadavoca: “dhāresi tvaṁ, bhikkhu, bhaddekarattassa uddesañca vibhaṅgañcā”ti?</p>
 <p class="viet">Rồi Thiên tử Candana sau khi đêm vừa mãn, với dung sắc thù thắng chói sáng cả vùng tinh xá Nigrodha, đi đến Tôn giả Lomasakangiya, sau khi đến liền đứng một bên. Ðứng một bên, Thiên tử Candana thưa với Tôn giả Lomasakangiya</p>
 <p class="viet">—Này Tỷ-kheo, Ngài có thọ trì tổng thuyết và biệt thuyết về Nhứt Dạ Hiền Giả không?</p>
@@ -46,6 +48,7 @@ Cuộc đối đáp đi qua bốn nhịp: Tôn giả không thuộc tổng/biệ
 <img src="/images/posts/mn134-candana-dem-v1.webp" alt="Minh hoạ: Thiên tử Candana dung sắc chói sáng hiện xuống bên một vị Tỷ-kheo ngồi trong rừng Nigrodha giữa đêm khuya" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 <div class="kinh"><div class="kinh-head">Bốn nhịp đối đáp - MN134 2</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘न खो अहं, आवुसो, धारेमि भद्देकरत्तस्स उद्देसञ्‍च विभङ्गञ्‍च। त्वं पनावुसो, धारेसि भद्देकरत्तस्स उद्देसञ्‍च विभङ्गञ्‍चा’’ति? ‘‘अहम्पि खो, भिक्खु, न धारेमि भद्देकरत्तस्स उद्देसञ्‍च विभङ्गञ्‍च। धारेसि पन त्वं, भिक्खु, भद्देकरत्तियो गाथा’’ति? ‘‘न खो अहं, आवुसो, धारेमि भद्देकरत्तियो गाथा। त्वं पनावुसो, धारेसि भद्देकरत्तियो गाथा’’ति? ‘‘धारेमि खो अहं, भिक्खु, भद्देकरत्तियो गाथा’’ति। ‘‘यथा कथं पन त्वं, आवुसो, धारेसि भद्देकरत्तियो गाथा’’ति? ‘‘एकमिदं, भिक्खु, समयं भगवा देवेसु तावतिंसेसु विहरति पारिच्छत्तकमूले पण्डुकम्बलसिलायं। तत्र भगवा देवानं तावतिंसानं भद्देकरत्तस्स उद्देसञ्‍च विभङ्गञ्‍च अभासि</p>
 <p class="pali">“Na kho ahaṁ, āvuso, dhāremi bhaddekarattassa uddesañca vibhaṅgañca. Tvaṁ panāvuso, dhāresi bhaddekarattassa uddesañca vibhaṅgañcā”ti? “Ahampi kho, bhikkhu, na dhāremi bhaddekarattassa uddesañca vibhaṅgañca. Dhāresi pana tvaṁ, bhikkhu, bhaddekarattiyo gāthā”ti? “Na kho ahaṁ, āvuso, dhāremi bhaddekarattiyo gāthā. Tvaṁ panāvuso, dhāresi bhaddekarattiyo gāthā”ti? “Dhāremi kho ahaṁ, bhikkhu, bhaddekarattiyo gāthā”ti. “Yathā kathaṁ pana tvaṁ, āvuso, dhāresi bhaddekarattiyo gāthā”ti? “Ekamidaṁ, bhikkhu, samayaṁ bhagavā devesu tāvatiṁsesu viharati pāricchattakamūle paṇḍukambalasilāyaṁ. Tatra bhagavā devānaṁ tāvatiṁsānaṁ bhaddekarattassa uddesañca vibhaṅgañca abhāsi:</p>
 <p class="viet">—Này Hiền giả, tôi không thọ trì tổng thuyết và biệt thuyết về Nhứt Dạ Hiền Giả. Này Hiền giả, Hiền giả có thọ trì tổng thuyết và biệt thuyết về Nhứt Dạ Hiền Giả không?</p>
 <p class="viet">—Này Tỷ-kheo, tôi cũng không thọ trì tổng thuyết và biệt thuyết về Nhứt Dạ Hiền Giả. Nhưng này Tỷ-kheo, Ngài có thọ trì bài kệ về Nhứt Dạ Hiền Giả không?</p>
@@ -71,6 +74,7 @@ Candana đọc lại bài kệ mười sáu dòng. Đây chính là **tổng thu
 Candana xác nhận mình chỉ thọ trì được bài kệ như vậy, rồi ba lần thúc giục Tôn giả hãy **học, học cho thuần thục, và thọ trì** tổng thuyết lẫn biệt thuyết — vì bài ấy "liên hệ đến mục đích, là căn bản của Phạm hạnh". Nói xong, Thiên tử biến mất ngay tại chỗ (phần Tôn giả thuật lại ở dưới nhắc rõ chi tiết này).
 
 <div class="kinh"><div class="kinh-head">Lời khuyến học - MN134 4</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘एवं खो अहं, भिक्खु, धारेमि भद्देकरत्तियो गाथा। उग्गण्हाहि त्वं, भिक्खु, भद्देकरत्तस्स उद्देसञ्‍च विभङ्गञ्‍च; परियापुणाहि त्वं, भिक्खु, भद्देकरत्तस्स उद्देसञ्‍च विभङ्गञ्‍च; धारेहि त्वं, भिक्खु, भद्देकरत्तस्स उद्देसञ्‍च विभङ्गञ्‍च। अत्थसंहितो, भिक्खु, भद्देकरत्तस्स उद्देसो च विभङ्गो च आदिब्रह्मचरियको’’ति।</p>
 <p class="pali">Evaṁ kho ahaṁ, bhikkhu, dhāremi bhaddekarattiyo gāthā. Uggaṇhāhi tvaṁ, bhikkhu, bhaddekarattassa uddesañca vibhaṅgañca; pariyāpuṇāhi tvaṁ, bhikkhu, bhaddekarattassa uddesañca vibhaṅgañca; dhārehi tvaṁ, bhikkhu, bhaddekarattassa uddesañca vibhaṅgañca. Atthasaṁhito, bhikkhu, bhaddekarattassa uddeso ca vibhaṅgo ca ādibrahmacariyako”ti.</p>
 <p class="viet">Này Tỷ-kheo, tôi thọ trì về bài kệ Nhứt Dạ Hiền Giả như vậy. Này Tỷ-kheo, hãy học tổng thuyết và biệt thuyết về Nhứt Dạ Hiền Giả. Này Tỷ-kheo, hãy học cho thuần thục tổng thuyết và biệt thuyết về Nhứt Dạ Hiền Giả. Này Tỷ-kheo, hãy thọ trì tổng thuyết và biệt thuyết về Nhứt Dạ Hiền Giả. Vì rằng này Tỷ-kheo, tổng thuyết và biệt thuyết về Nhứt Dạ Hiền Giả liên hệ đến mục đích, là căn bản của Phạm hạnh.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn134/pli/ms" target="_blank" rel="noopener">mn134:4.1–4.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn134/vi/minh_chau" target="_blank" rel="noopener">mn134/vi/minh_chau</a>)</span>
@@ -81,6 +85,7 @@ Candana xác nhận mình chỉ thọ trì được bài kệ như vậy, rồi 
 Ngay sau đêm ấy, Tôn giả dọn dẹp sàng tọa, lấy y bát, tuần tự du hành về [Sāvatthī](/tra-cuu/savatthi/), đến đảnh lễ Thế Tôn rồi ngồi xuống một bên.
 
 <div class="kinh"><div class="kinh-head">Trở về Sāvatthī - MN134 5</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">अथ खो आयस्मा लोमसकङ्गियो तस्सा रत्तिया अच्‍चयेन सेनासनं संसामेत्वा पत्तचीवरमादाय येन सावत्थि तेन चारिकं पक्‍कामि। अनुपुब्बेन चारिकं चरमानो येन सावत्थि जेतवनं अनाथपिण्डिकस्स आरामो येन भगवा तेनुपसङ्कमि; उपसङ्कमित्वा भगवन्तं अभिवादेत्वा एकमन्तं निसीदि। एकमन्तं निसिन्‍नो खो आयस्मा लोमसकङ्गियो भगवन्तं एतदवोच</p>
 <p class="pali">Atha kho āyasmā lomasakaṅgiyo tassā rattiyā accayena senāsanaṁ saṁsāmetvā pattacīvaramādāya yena sāvatthi tena cārikaṁ pakkāmi. Anupubbena cārikaṁ caramāno yena sāvatthi jetavanaṁ anāthapiṇḍikassa ārāmo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi. Ekamantaṁ nisinno kho āyasmā lomasakaṅgiyo bhagavantaṁ etadavoca:</p>
 <p class="viet">Rồi Tôn giả Lomasakangiya, sau khi đêm ấy đã mãn, dọn dẹp sàng tọa, lấy y áo và lên đường đi đến Sāvatthi . Tuần tự du hành, Tôn giả đi đến Sāvatthi , Jetavana , tinh xá ông Anāthapiṇḍika , đi đến Thế Tôn, sau khi đến đảnh lễ Thế Tôn rồi ngồi xuống một bên. Ngồi xuống một bên, Tôn giả Lomasakangiya bạch Thế Tôn:</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn134/pli/ms" target="_blank" rel="noopener">mn134:5.1–5.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn134/vi/minh_chau" target="_blank" rel="noopener">mn134/vi/minh_chau</a>)</span>
@@ -89,6 +94,7 @@ Ngay sau đêm ấy, Tôn giả dọn dẹp sàng tọa, lấy y bát, tuần t�
 Tôn giả thuật lại đầy đủ cuộc gặp Thiên tử (bản kinh rút gọn đoạn thuật này bằng "…pe…", vì lặp lại y nguyên cuộc đối đáp đã dẫn ở trên: cả hai không thuộc tổng/biệt thuyết, Candana đọc bài kệ, khuyên học rồi biến mất), sau đó thưa lời thỉnh cầu:
 
 <div class="kinh"><div class="kinh-head">Lời thỉnh cầu - MN134 5</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">इदमवोच, भन्ते, सो देवपुत्तो; इदं वत्वा तत्थेवन्तरधायि। साधु मे, भन्ते, भगवा भद्देकरत्तस्स उद्देसञ्‍च विभङ्गञ्‍च देसेतू’’ति।</p>
 <p class="pali">Idamavoca, bhante, so devaputto. Idaṁ vatvā tatthevantaradhāyi. Sādhu me, bhante, bhagavā bhaddekarattassa uddesañca vibhaṅgañca desetū”ti.</p>
 <p class="viet">Bạch Thế Tôn, Thiên tử ấy nói như vậy. Nói như vậy xong, vị ấy biến mất tại đấy. Lành thay, bạch Thế Tôn, nếu Thế Tôn giảng cho con tổng thuyết và biệt thuyết về bài kệ Nhứt Dạ Hiền Giả.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn134/pli/ms" target="_blank" rel="noopener">mn134:5.26–5.28</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn134/vi/minh_chau" target="_blank" rel="noopener">mn134/vi/minh_chau</a>)</span>
@@ -99,6 +105,7 @@ Tôn giả thuật lại đầy đủ cuộc gặp Thiên tử (bản kinh rút 
 Trước khi giảng, Phật hỏi Tôn giả có biết vị Thiên tử ấy không. Tôn giả thưa không. Phật cho biết đó là Thiên tử **Candana** — một vị "chú tâm, tác ý, tập trung nội tâm, lóng tai nghe pháp", rồi bảo Tôn giả nghe và suy nghiệm kỹ.
 
 <div class="kinh"><div class="kinh-head">Phật nói về Candana - MN134 6</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘जानासि पन त्वं, भिक्खु, तं देवपुत्त’’न्ति? ‘‘न खो अहं, भन्ते, जानामि तं देवपुत्त’’न्ति। ‘‘चन्दनो नाम सो, भिक्खु, देवपुत्तो। चन्दनो, भिक्खु, देवपुत्तो अट्ठिं कत्वा मनसिकत्वा सब्बचेतसा समन्‍नाहरित्वा ओहितसोतो धम्मं सुणाति। तेन हि, भिक्खु, सुणाहि, साधुकं मनसि करोहि; भासिस्सामी’’ति। ‘‘एवं, भन्ते’’ति खो आयस्मा लोमसकङ्गियो भगवतो पच्‍चस्सोसि। भगवा एतदवोच</p>
 <p class="pali">“Jānāsi pana tvaṁ, bhikkhu, taṁ devaputtan”ti? “Na kho ahaṁ, bhante, jānāmi taṁ devaputtan”ti. “Candano nāma so, bhikkhu, devaputto. Candano, bhikkhu, devaputto aṭṭhiṁ katvā manasikatvā sabbacetasā samannāharitvā ohitasoto dhammaṁ suṇāti. Tena hi, bhikkhu, suṇāhi, sādhukaṁ manasi karohi; bhāsissāmī”ti. “Evaṁ, bhante”ti kho āyasmā lomasakaṅgiyo bhagavato paccassosi. Bhagavā etadavoca:</p>
 <p class="viet">—Này Tỷ-kheo, Ông có biết Thiên tử ấy không? Bạch Thế Tôn, con không biết Thiên tử ấy.</p>
 <p class="viet">—Này Tỷ-kheo, Thiên tử ấy tên là Candana. Này Tỷ-kheo, Candana là Thiên tử, sau khi chú tâm, sau khi tác ý, sau khi tập trung nội tâm, lóng tai nghe pháp. Vậy này Tỷ-kheo, hãy nghe và suy nghiệm kỹ, Ta sẽ nói.</p>
@@ -120,13 +127,13 @@ Phật đọc lại đúng bài kệ mười sáu dòng mà Candana đã tụng 
 
 Sang phần **biệt thuyết**, Phật lấy từng cụm chữ của bài kệ ra giải nghĩa. Ba câu đầu ("quá khứ không truy tìm · tương lai không ước vọng · chỉ có pháp hiện tại, tuệ quán chính ở đây") được mổ thành **ba thời**, mỗi thời Phật đặt hai câu hỏi ngược nhau — thế nào là rơi vào lỗi, thế nào là thoát khỏi lỗi — nên có đúng **sáu đoạn**: quá khứ (có / không truy tìm), tương lai (có / không ước vọng), hiện tại (bị / không bị lôi cuốn).
 
-Vì bài kệ và phần phân tích này trùng khít với kinh đầu nhóm, **bản Pāḷi của MN134 rút gọn toàn bộ sáu đoạn bằng "…pe…"** (chỉ ghi câu hỏi và câu kết của mỗi đoạn), trong khi bản Việt của HT. Thích Minh Châu chép **đầy đủ**. Phần Pāḷi khai triển từng chữ (năm uẩn, hai mươi cách chấp ngã) xem trọn ở bài [MN131 — Nhất Dạ Hiền Giả](/blog/mn131-kinh-nhat-da-hien-gia-bhaddekaratta/). Bốn đoạn đầu (quá khứ, tương lai) đi theo cùng một khuôn: nêu một trong [năm uẩn](/tra-cuu/ngu-uan/) ở thời đó, rồi **truy tìm** (hoặc *không* truy tìm) **sự hân hoan** (*nandī*) trong uẩn ấy, lần lượt đủ sắc – thọ – tưởng – hành – thức.
+Vì bài kệ và phần phân tích này trùng khít với kinh đầu nhóm, **bản Pāḷi của MN134 rút gọn toàn bộ sáu đoạn bằng "…pe…"** (chỉ ghi câu hỏi và câu kết của mỗi đoạn), trong khi bản Việt của HT. Thích Minh Châu chép **đầy đủ**. Phần Pāḷi khai triển từng chữ (năm uẩn, hai mươi cách chấp ngã) xem trọn ở bài [MN131 — Nhất Dạ Hiền Giả](/blog/mn131-kinh-nhat-da-hien-gia-bhaddekaratta/). Bốn đoạn đầu (quá khứ, tương lai) đi theo cùng một khuôn: nêu một trong [năm uẩn](/tra-cuu/ngu-uan/) ở thời đó, rồi **truy tìm** (hoặc *không* truy tìm) **sự hân hoan** (<span class="deva" lang="pi-Deva">नन्दी</span> *nandī*) trong uẩn ấy, lần lượt đủ sắc – thọ – tưởng – hành – thức.
 
 <img src="/images/posts/mn134-ba-thoi-v1.webp" alt="Sơ đồ ba thời trong Kinh Nhất Dạ Hiền Giả: quá khứ (truy tìm / không truy tìm), tương lai (ước vọng / không ước vọng), hiện tại (bị lôi cuốn / không bị lôi cuốn), quán trên năm uẩn" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 ### 1. Truy tìm quá khứ
 
-Truy tìm quá khứ là **đem lòng hân hoan** đặt vào năm uẩn mình từng có — "sắc của tôi khi xưa là như thế", rồi thích thú, luyến tiếc trong đó (thì quá khứ: *ahosiṁ*, "tôi đã từng là").
+Truy tìm quá khứ là **đem lòng hân hoan** đặt vào năm uẩn mình từng có — "sắc của tôi khi xưa là như thế", rồi thích thú, luyến tiếc trong đó (thì quá khứ: <span class="deva" lang="pi-Deva">अहोसिं</span> *ahosiṁ*, "tôi đã từng là").
 
 <div class="kinh"><div class="kinh-head">Truy tìm quá khứ - MN134 8–13</div><div class="kinh-body">
 <p class="pali">Kathañca, bhikkhu, atītaṁ anvāgameti …pe… evaṁ kho, bhikkhu, atītaṁ anvāgameti.</p>
@@ -166,9 +173,10 @@ Vế "không" của tương lai: vẫn là lời "mong rằng sẽ là…" nhưn
 
 ### 5. Bị lôi cuốn trong pháp hiện tại
 
-Hai đoạn hiện tại **đổi hẳn khuôn**: không còn nói "truy tìm hân hoan" mà nói về **chấp ngã** nơi năm uẩn đang có mặt — tức [thân kiến](/tra-cuu/than-kien/) (*sakkāyadiṭṭhi*). "Bị lôi cuốn" là lỗi của kẻ [vô văn phàm phu](/tra-cuu/puthujjana/) không học pháp bậc Thánh, pháp bậc [Chân nhân](/tra-cuu/chan-nhan-sappurisa/): với mỗi uẩn, vị ấy quán theo **bốn cách** — (1) uẩn là tự ngã, (2) tự ngã có uẩn, (3) uẩn trong tự ngã, (4) tự ngã trong uẩn. Bốn cách nhân năm uẩn thành **hai mươi cách chấp ngã**.
+Hai đoạn hiện tại **đổi hẳn khuôn**: không còn nói "truy tìm hân hoan" mà nói về **chấp ngã** nơi năm uẩn đang có mặt — tức [thân kiến](/tra-cuu/than-kien/) (<span class="deva" lang="pi-Deva">सक्कायदिट्ठि</span> *sakkāyadiṭṭhi*). "Bị lôi cuốn" là lỗi của kẻ [vô văn phàm phu](/tra-cuu/puthujjana/) không học pháp bậc Thánh, pháp bậc [Chân nhân](/tra-cuu/chan-nhan-sappurisa/): với mỗi uẩn, vị ấy quán theo **bốn cách** — (1) uẩn là tự ngã, (2) tự ngã có uẩn, (3) uẩn trong tự ngã, (4) tự ngã trong uẩn. Bốn cách nhân năm uẩn thành **hai mươi cách chấp ngã**.
 
 <div class="kinh"><div class="kinh-head">Bị lôi cuốn hiện tại - MN134 8–13</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">कथञ्‍च, भिक्खु, पच्‍चुप्पन्‍नेसु धम्मेसु संहीरति…पे॰… एवं खो, भिक्खु, पच्‍चुप्पन्‍नेसु धम्मेसु संहीरति।</p>
 <p class="pali">Kathañca, bhikkhu, paccuppannesu dhammesu saṁhīrati …pe… evaṁ kho, bhikkhu, paccuppannesu dhammesu saṁhīrati.</p>
 <p class="viet">Và này Tỷ-kheo, như thế nào là bị lôi cuốn trong các pháp hiện tại? Ở đây, này Tỷ-kheo, có kẻ vô văn phàm phu không đi đến các bậc Thánh, không thuần thục pháp các bậc Thánh, không tu tập pháp các bậc Thánh; không đi đến các bậc Chân nhân, không thuần thục pháp các bậc Chân nhân, không tu tập pháp các bậc Chân nhân; quán sắc là tự ngã, hay quán tự ngã là có sắc, hay quán sắc là trong tự ngã, hay quán tự ngã là trong sắc; hay vị ấy quán thọ là tự ngã, hay quán tự ngã là có thọ, hay quán thọ là trong tự ngã, hay quán tự ngã là trong thọ; hay vị ấy quán tưởng là tự ngã, hay quán tự ngã là có tưởng, hay vị ấy quán tưởng là trong tự ngã, hay quán tự ngã là trong tưởng; hay vị ấy quán hành là tự ngã, hay vị ấy quán tự ngã là có hành, hay vị ấy quán hành là trong tự ngã, hay vị ấy quán tự ngã là trong hành; hay vị ấy quán thức là tự ngã, hay quán tự ngã là có thức, hay quán thức là trong tự ngã, hay quán tự ngã là trong thức. Như vậy, này Tỷ-kheo, là bị lôi cuốn trong các pháp hiện tại.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn134/pli/ms" target="_blank" rel="noopener">mn134:8-13.9–8-13.10</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn134/vi/minh_chau" target="_blank" rel="noopener">mn134/vi/minh_chau</a>)</span>
@@ -181,6 +189,7 @@ Hai đoạn hiện tại **đổi hẳn khuôn**: không còn nói "truy tìm h�
 Vế đối lại là bậc [Đa văn Thánh đệ tử](/tra-cuu/chan-nhan-sappurisa/) có học pháp bậc Thánh: **không** quán bất cứ uẩn nào theo bốn cách chấp ngã ấy.
 
 <div class="kinh"><div class="kinh-head">Không bị lôi cuốn hiện tại - MN134 8–13</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">कथञ्‍च, भिक्खु, पच्‍चुप्पन्‍नेसु धम्मेसु न संहीरति…पे॰… एवं खो, भिक्खु, पच्‍चुप्पन्‍नेसु धम्मेसु न संहीरति।</p>
 <p class="pali">Kathañca, bhikkhu, paccuppannesu dhammesu na saṁhīrati …pe… evaṁ kho, bhikkhu, paccuppannesu dhammesu na saṁhīrati.</p>
 <p class="viet">Và này Tỷ-kheo, thế nào là không bị lôi cuốn trong các pháp hiện tại? Ở đây, này Tỷ-kheo, có vị Ða văn Thánh đệ tử đi đến các bậc Thánh, thuần thục pháp các bậc Thánh, tu tập pháp các bậc Thánh, đi đến các bậc Chân nhân, thuần thục pháp các bậc Chân nhân, tu tập pháp các bậc Chân nhân. Vị này không quán sắc là tự ngã, không quán tự ngã là có sắc, không quán sắc là trong tự ngã, không quán tự ngã trong sắc; không quán thọ … không quán tưởng … không quán hành … không quán thức là tự ngã, không quán tự ngã là có thức, không quán thức trong tự ngã, không quán tự ngã trong thức. Như vậy, này Tỷ-kheo, là không bị lôi cuốn trong các pháp hiện tại.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn134/pli/ms" target="_blank" rel="noopener">mn134:8-13.11–8-13.12</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn134/vi/minh_chau" target="_blank" rel="noopener">mn134/vi/minh_chau</a>)</span>
@@ -190,9 +199,9 @@ Vế đối lại là bậc [Đa văn Thánh đệ tử](/tra-cuu/chan-nhan-sapp
 
 | # | Thời | Vế "lỗi" | Vế "thoát lỗi" | Khuôn |
 |---|---|---|---|---|
-| 1–2 | Quá khứ | truy tìm quá khứ (đem hân hoan vào "tôi đã là…") | không truy tìm quá khứ | hân hoan (*nandī*) trên 5 uẩn |
-| 3–4 | Tương lai | ước vọng tương lai (đem hân hoan vào "mong tôi sẽ là…") | không ước vọng tương lai | hân hoan (*nandī*) trên 5 uẩn |
-| 5–6 | Hiện tại | bị lôi cuốn (20 cách chấp ngã nơi 5 uẩn) | không bị lôi cuốn | thân kiến (*sakkāyadiṭṭhi*): 4 cách × 5 uẩn |
+| 1–2 | Quá khứ | truy tìm quá khứ (đem hân hoan vào "tôi đã là…") | không truy tìm quá khứ | hân hoan (<span class="deva" lang="pi-Deva">नन्दी</span> *nandī*) trên 5 uẩn |
+| 3–4 | Tương lai | ước vọng tương lai (đem hân hoan vào "mong tôi sẽ là…") | không ước vọng tương lai | hân hoan (<span class="deva" lang="pi-Deva">नन्दी</span> *nandī*) trên 5 uẩn |
+| 5–6 | Hiện tại | bị lôi cuốn (20 cách chấp ngã nơi 5 uẩn) | không bị lôi cuốn | thân kiến (<span class="deva" lang="pi-Deva">सक्कायदिट्ठि</span> *sakkāyadiṭṭhi*): 4 cách × 5 uẩn |
 
 ## Bài kệ nhắc lại
 
@@ -209,6 +218,7 @@ Giải nghĩa xong sáu đoạn, Phật **đọc lại nguyên văn bài kệ** 
 Kinh khép lại bằng câu Tôn giả Lomasakaṅgiya hoan hỷ, tín thọ lời Phật dạy.
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MN134 14</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">इदमवोच भगवा। अत्तमनो आयस्मा लोमसकङ्गियो भगवतो भासितं अभिनन्दीति।</p>
 <p class="pali">Idamavoca bhagavā. Attamano āyasmā lomasakaṅgiyo bhagavato bhāsitaṁ abhinandīti.</p>
 <p class="viet">Thế Tôn thuyết giảng như vậy. Tôn giả Lomasakangiya hoan hỷ tín thọ lời Thế Tôn dạy.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn134/pli/ms" target="_blank" rel="noopener">mn134:14.17–14.18</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn134/vi/minh_chau" target="_blank" rel="noopener">mn134/vi/minh_chau</a>)</span>
@@ -218,9 +228,9 @@ Kinh khép lại bằng câu Tôn giả Lomasakaṅgiya hoan hỷ, tín thọ l�
 
 **1. Vì sao một Thiên tử lại đi học kinh.** Nét riêng của MN134 nằm ở khung tự sự: người khơi lên bài kinh không phải một Tỷ-kheo mà là Thiên tử Candana. Theo Chú giải (Papañcasūdanī), Candana vốn là một cận sự nam giàu có thời Đức Phật Kassapa, nhờ cúng dường Tam bảo mà sanh thiên, vẫn giữ tên cũ. Điều đáng chú ý: ngay một vị trời cũng **chỉ nhớ được bài kệ mà quên mất phần giảng** — Chú giải giải thích do đời sống cõi trời nhiều dục lạc chi phối nên "quên dần bài kinh theo tuần tự, chỉ còn nhớ bài kệ". Chi tiết ấy làm nổi lời Phật khen Candana là người "lóng tai nghe pháp": nghe pháp chăm chú mới là điều hiếm, kể cả ở cõi trời.
 
-**2. Ba thời, ba thứ phiền não.** Bài kệ gói một phép tu rất gọn: cái đã qua thì *đã đoạn tận*, cái chưa đến thì *chưa đến*, nên chỉ có hiện tại là chỗ tuệ quán làm việc. Ba thời ứng với ba cái bẫy của tâm — **nuối tiếc** quá khứ, **mơ tưởng** tương lai, **chấp thủ** hiện tại — và phần biệt thuyết xử lý chúng bằng hai bộ từ khác nhau: quá khứ, tương lai nói về *nandī* (lòng **hân hoan, luyến ái**); hiện tại nói về cái **chấp ngã** nơi năm uẩn đang có ([thân kiến](/tra-cuu/than-kien/)).
+**2. Ba thời, ba thứ phiền não.** Bài kệ gói một phép tu rất gọn: cái đã qua thì *đã đoạn tận*, cái chưa đến thì *chưa đến*, nên chỉ có hiện tại là chỗ tuệ quán làm việc. Ba thời ứng với ba cái bẫy của tâm — **nuối tiếc** quá khứ, **mơ tưởng** tương lai, **chấp thủ** hiện tại — và phần biệt thuyết xử lý chúng bằng hai bộ từ khác nhau: quá khứ, tương lai nói về <span class="deva" lang="pi-Deva">नन्दी</span> *nandī* (lòng **hân hoan, luyến ái**); hiện tại nói về cái **chấp ngã** nơi năm uẩn đang có ([thân kiến](/tra-cuu/than-kien/)).
 
-**3. "Hôm nay nhiệt tâm làm, ai biết chết ngày mai".** Đây là nhịp mạnh nhất của bài kệ. *Ātappa* ("nhiệt tâm") là tinh tấn thiêu đốt phiền não, phải khởi **ngay hôm nay**, không hẹn "để mai"; còn "đại quân thần chết" (*mahāsena maccu*) là vô số nhân duyên gây chết mà con người *không thể điều đình* — không lấy tình thân, của cải hay binh lực xin Thần Chết hoãn lại. Chính cái chết bất định làm cho tu tập hiện tại trở nên khẩn thiết.
+**3. "Hôm nay nhiệt tâm làm, ai biết chết ngày mai".** Đây là nhịp mạnh nhất của bài kệ. *Ātappa* ("nhiệt tâm") là tinh tấn thiêu đốt phiền não, phải khởi **ngay hôm nay**, không hẹn "để mai"; còn "đại quân thần chết" (<span class="deva" lang="pi-Deva">महासेन मच्चु</span> *mahāsena maccu*) là vô số nhân duyên gây chết mà con người *không thể điều đình* — không lấy tình thân, của cải hay binh lực xin Thần Chết hoãn lại. Chính cái chết bất định làm cho tu tập hiện tại trở nên khẩn thiết.
 
 **4. Tổng thuyết và biệt thuyết.** Cả bài kinh là một cặp *uddesa–vibhaṅga*: một bài kệ ngắn (mẫu đề), rồi lời giải nghĩa bài kệ ấy. Candana chỉ nắm được nửa đầu (bài kệ); Phật bổ túc nửa sau (phần phân tích sáu đoạn) để Tôn giả thọ trì trọn vẹn — đúng như Candana đã nhắc: tổng thuyết và biệt thuyết mới "liên hệ đến mục đích, là căn bản của Phạm hạnh".
 
