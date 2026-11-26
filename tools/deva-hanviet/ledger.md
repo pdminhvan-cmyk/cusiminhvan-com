@@ -195,8 +195,25 @@ Repo: `workspace-builtwebsite/cusiminhvan-com`, branch `sample-deva-hanviet`. Ch
 見×159 若×139 為×116 行×108 處×96 復×95 長×86 便×82 說×81 當×69 樂×62 著×58 觀×45 惡×40 種×38 從×33 量×33 難×31 相×30 少×26 稱×25 要×22 解×18 更×16 施×14 間×14 覆×11 調×9 數×9 乘×9 屬×8 和×8 應×7 好×7 藏×7 那×6 度×5 識×5 齊×5 重×4 差×4 降×4 分×4 將×3 會×2 易×1 宿×1
 
 - Production: merge sample-deva-hanviet → main (9e01620, --no-ff), deploy prod + push GitHub 2026-11-25. Gồm MN1–15, MN135, MA9–32 (10 bài), MA170.
-- Đợt 2 chưa production (branch batch-2, preview-sample).
-- Tiếp theo: MN31–45; MA sau MA81 theo thứ tự (MA/SA tăng dần).
+- Đợt 2: production 2026-11-25 (merge 614364c, tag pre-batch-2=9e01620). Verify mn21/ma72 OK, 404 OK, pushed.
+- Đợt 3: production 2026-11-25 (batch 37ede51, merge e91fbc5, tag pre-batch-3). 24 bài (MN31–45 + MA83,85,87,89,91,93,98,99,100). Preview 24/24 OK, prod 3 bài + 404 OK. Lần deploy prod đầu bị Cloudflare 503 (site không đổi), thử lại OK. Lưu ý: lần đó lệnh đã push GitHub trước bước verify; từ giờ push chỉ chạy sau verify.
+  - **ma88 bỏ qua**: bài gốc có `<p class="han"><p class="han">…</p></p>` lồng nhau (17 chỗ) nên số âm ≠ số chữ (countErr 17), fail-closed. Cần Vũ cho phép sửa markup gốc.
+  - □ tạm trong production: 髖粖楯塢鉾煮 + ［composite］ (ma98/99/100); crawler đang tra.
+- Revert 1 lệnh: `git checkout main; git reset --hard pre-batch-N` (hoặc `git revert -m1 <merge>`) → build → deploy.
+- **Tiếp theo**: MN46–60; MA từ ma101 (ma101,102,103,…); còn lại sa58 (chưa làm, số nhỏ), ma88 (chờ). Còn: 107 MN, 88 MA/SA (2026-11-25).
+
+## DB Hán-Việt + crawler (2026-11-25 23:30)
+- `data/hanviet-db.json` = nguồn âm của hanviet.js. Build: `node scripts/build-db.js <các bài MA/SA>` (đã chạy cho toàn bộ MA/SA: 2054 chữ). Thứ tự chọn: polyphone-context default > manual (manual/manual2/EXTRA) > hvdic 1 âm > Thiều Chửu 1 âm > âm cũ nếu thuộc danh sách TC > TC âm đầu (pending) > Unihan (pending) > □ (pending).
+- Nguồn offline: **Thiều Chửu, Hán Việt tự điển** (CC0) qua github.com/catusf/tudien `dict/TudienThienChuu.tab` → `data/thieuchuu.tab` (9.898 chữ). Đã thấy là nguồn chính mà OpenCidian dùng.
+- Ghi DB: `scripts/db.js` (lockfile `hanviet-db.json.lock` + ghi tmp→rename). Batch/build-db/crawler đều qua đây.
+- hanviet.js: thoát exit 3 nếu chữ của bài chưa có trong DB → chạy build-db.js trước. Log mới `dbPending` = chữ dùng âm tạm.
+- So với production đợt 2 (ma72): DB cho 3 khác biệt (dường→dưỡng, trường→trưởng, tương→tướng, theo bảng polyphone). Bài đã lên không sửa lại (quy tắc chỉ thêm).
+- **Crawler** `scripts/hvdic-crawler.js`: chỉ tra chữ `pending` chưa có hvdic (ưu tiên □ > phân vân > đa âm > Unihan). Lúc khởi động có 195 chữ: □ 43, phân vân 32, đa âm ngoài bảng 107, chỉ Unihan 13. Mỗi request cách 45–60 s → ~3 giờ nếu không bị chặn. Gặp trang chặn → ngủ 6 h, thử lại 1 lần, vẫn chặn → thoát (task chạy lại). Lockfile `data/crawler.lock`. Đa âm hvdic vẫn để pending cho Vũ chọn (không tự chọn).
+  - Trạng thái: `data/crawler-status.json` (pid, lần chạy cuối, remaining, state running|blocked|done|error); log `data/crawler.log`.
+  - Xem: `Get-Content data\crawler-status.json; Get-Content data\crawler.log -Tail 20`
+  - Dừng: `Stop-Process -Id (Get-Content data\crawler.lock)`; xoá task khi xong dự án: `Unregister-ScheduledTask -TaskName cmv-hvdic-crawler -Confirm:$false`
+  - Scheduled Task `cmv-hvdic-crawler` (SYSTEM, lúc khởi động máy + mỗi 6 h, IgnoreNew + lockfile). Lần chạy đầu PID 13208 (2026-11-25 23:33 CST); hvdic đã hết chặn.
+  - Sau khi crawler xong: chạy lại `node scripts/build-db.js` không cần (crawler tự cập nhật chosen); chữ □ đã có âm thì bài ma98/99/100 cần chạy lại từ bản main gốc (chờ Vũ).
 
 ## Quy tắc mới (Vũ, 2026-11-25 22:52)
 - **Nguồn âm chuẩn: hvdic.thivien.net.** Tra bằng HTTP fetch (scripts/hvdic.js), KHÔNG trình duyệt; parse chỉ dòng 'Âm Hán Việt' (không lấy Âm Nôm; unit-test scripts/hvdic.test.js); cache data/hvdic-cache.json; nhịp chậm. Site CHẶN khi tra dồn (bị từ chối sau ~90 request ở 1.1 s) → script tự dừng khi gặp trang chặn, không cache trang chặn; dùng GAP_MS=8000 trở lên.
@@ -207,3 +224,73 @@ Repo: `workspace-builtwebsite/cusiminhvan-com`, branch `sample-deva-hanviet`. Ch
 - Bị chặn IP sau ~90 request (nhịp 1.1 s). Thử lại sau 10 phút vẫn chặn. Cache hợp lệ: 93/1466 chữ (đã xoá trang chặn khỏi cache). Unit-test parser đạt trên dữ liệu fetch trước khi bị chặn.
 - Tiếp tục: chờ vài giờ, chạy GAP_MS=8000–10000 node scripts/hvdic.js <bài>; script tự dừng khi gặp trang chặn.
 - hanviet.js từ chối áp khi cache hvdic thiếu chữ (exit 3); chỉ bỏ qua bằng ALLOW_PARTIAL_HVDIC=1.
+
+## Đợt 3 (production 2026-11-25): MN31-45, MA83-100 (9 bài; ma88 bỏ qua)
+
+| Bài | Khối thêm | Khối bỏ qua | Inline thêm | Strip=main |
+|---|---|---|---|---|
+| mn31-tieu-kinh-rung-sung-bo.md | 18 | 5 | 12 | ✔ |
+| mn32-dai-kinh-rung-sung-bo-mahagosinga.md | 14 | 0 | 3 | ✔ |
+| mn33-dai-kinh-nguoi-chan-bo-mahagopalaka.md | 15 | 2 | 4 | ✔ |
+| mn34-tieu-kinh-nguoi-chan-bo-culagopalaka.md | 9 | 1 | 12 | ✔ |
+| mn35-tieu-kinh-saccaka-culasaccaka.md | 29 | 1 | 6 | ✔ |
+| mn36-dai-kinh-saccaka-mahasaccaka.md | 41 | 4 | 20 | ✔ |
+| mn37-tieu-kinh-doan-tan-ai-culatanhasankhaya.md | 12 | 2 | 23 | ✔ |
+| mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya.md | 24 | 6 | 11 | ✔ |
+| mn39-dai-kinh-xom-ngua-mahaassapura.md | 16 | 5 | 21 | ✔ |
+| mn40-tieu-kinh-xom-ngua-culaassapura.md | 12 | 1 | 15 | ✔ |
+| mn41-kinh-saleyyaka-saleyyaka.md | 19 | 0 | 79 | ✔ |
+| mn42-kinh-veranjaka-veranjaka.md | 17 | 1 | 45 | ✔ |
+| mn43-dai-kinh-phuong-quang-mahavedalla.md | 31 | 1 | 61 | ✔ |
+| mn44-tieu-kinh-phuong-quang-culavedalla.md | 17 | 0 | 8 | ✔ |
+| mn45-tieu-kinh-phap-hanh-culadhammasamadana.md | 8 | 0 | 9 | ✔ |
+| ma83-kinh-truong-lao-thuong-ton-thuy-mien.md | 15 | 0 | 3 | ✔ |
+| ma85-kinh-chan-nhan-chan-nhan-kinh.md | 16 | 0 | 45 | ✔ |
+| ma87-kinh-ue-pham-kinh.md | 24 | 0 | 8 | ✔ |
+| ma88-kinh-cau-phap-cau-phap-kinh.md | 17 | 0 | 4 | ✔ |
+| ma89-kinh-ty-kheo-thinh-ty-kheo-thinh-kinh.md | 12 | 0 | 21 | ✔ |
+| ma91-kinh-chu-na-van-kien-chu-na-van-kien-kinh.md | 17 | 0 | 14 | ✔ |
+| ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh.md | 13 | 0 | 17 | ✔ |
+| ma98-kinh-niem-xu-niem-xu-kinh.md | 31 | 0 | 6 | ✔ |
+| ma99-kinh-kho-uan-kho-uan-kinh.md | 26 | 0 | 46 | ✔ |
+| ma100-kinh-kho-am-kho-am-kinh.md | 24 | 0 | 7 | ✔ |
+
+### Đoạn Pāḷi bỏ qua (29)
+- mn31-tieu-kinh-rung-sung-bo.md: «Āyasmāpi kho nandiyo …pe… āyasmāpi kho kimilo bhag…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn31-tieu-kinh-rung-sung-bo.md: «Idha mayaṁ, bhante, yāvadeva ākaṅkhāma vivicceva k…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn31-tieu-kinh-rung-sung-bo.md: «Idha mayaṁ, bhante, yāvadeva ākaṅkhāma sabbaso ākā…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn31-tieu-kinh-rung-sung-bo.md: «Atha kho dīgho parajano yakkho yena bhagavā tenupa…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn31-tieu-kinh-rung-sung-bo.md: «Sabbe cepi, dīgha, khattiyā ete tayo kulaputte pas…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn33-dai-kinh-nguoi-chan-bo-mahagopalaka.md: «Kathañca, bhikkhave, bhikkhu na āsāṭikaṁ hāretā ho…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn33-dai-kinh-nguoi-chan-bo-mahagopalaka.md: «Kathañca, bhikkhave, bhikkhu na vaṇaṁ paṭicchādetā…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn34-tieu-kinh-nguoi-chan-bo-culagopalaka.md: «Seyyathāpi, bhikkhave, ye te usabhā gopitaro gopar…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn35-tieu-kinh-saccaka-culasaccaka.md: «“Kittāvatā pana, bho gotama, bhikkhu arahaṁ hoti k…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn36-dai-kinh-saccaka-mahasaccaka.md: «“Kinti pana te, aggivessana, kāyabhāvanā sutā”ti? …» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn36-dai-kinh-saccaka-mahasaccaka.md: «Tassa mayhaṁ, aggivessana, etadahosi: ‘na kho āḷār…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn36-dai-kinh-saccaka-mahasaccaka.md: «Apissu maṁ, aggivessana, devatā disvā evamāhaṁsu: …» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn36-dai-kinh-saccaka-mahasaccaka.md: «“Yassa kassaci, aggivessana, ye āsavā saṅkilesikā …» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn37-tieu-kinh-doan-tan-ai-culatanhasankhaya.md: «Tena kho pana samayena āyasmā mahāmoggallāno bhaga…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn37-tieu-kinh-doan-tan-ai-culatanhasankhaya.md: «Evaṁ vutte, mārisa moggallāna, bhagavā maṁ etadavo…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya.md: «“Imañce tumhe, bhikkhave, diṭṭhiṁ evaṁ parisuddhaṁ…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya.md: «Ime ca, bhikkhave, cattāro āhārā kiṁnidānā kiṁsamu…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya.md: «Avijjāya tveva asesavirāganirodhā saṅkhāranirodho,…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya.md: «So cakkhunā rūpaṁ disvā na nimittaggāhī hoti nānub…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya.md: «So pacchābhattaṁ piṇḍapātapaṭikkanto nisīdati pall…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya.md: «So ime pañca nīvaraṇe pahāya cetaso upakkilese pañ…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn39-dai-kinh-xom-ngua-mahaassapura.md: «‘Indriyesu guttadvārā bhavissāma; cakkhunā rūpaṁ d…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn39-dai-kinh-xom-ngua-mahaassapura.md: «So abhijjhaṁ loke pahāya vigatābhijjhena cetasā vi…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn39-dai-kinh-xom-ngua-mahaassapura.md: «So evaṁ samāhite citte parisuddhe pariyodāte anaṅg…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn39-dai-kinh-xom-ngua-mahaassapura.md: «So evaṁ samāhite citte parisuddhe pariyodāte anaṅg…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn39-dai-kinh-xom-ngua-mahaassapura.md: «So evaṁ samāhite citte parisuddhe pariyodāte anaṅg…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn40-tieu-kinh-xom-ngua-culaassapura.md: «Seyyathāpi, bhikkhave, pokkharaṇī acchodakā sātoda…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn42-kinh-veranjaka-veranjaka.md: «Ākaṅkheyya ce, gahapatayo, dhammacārī samacārī: ‘a…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn43-dai-kinh-phuong-quang-mahavedalla.md: «“Yvāyaṁ, āvuso, mato kālaṅkato, yo cāyaṁ bhikkhu s…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+
+### Chữ Hán phân vân (đã phiên tạm)
+覆=phú, 易=dịch, 漬=tí, 拼=bính, 蔓=mạn, 鵄=si, 膞=chuyên, 陰=ấm, 刺=thích, 澆=kiêu
+
+### Chữ không có trong từ điển (đánh dấu □ trong phiên âm)
+髖 ×3, 粖 ×1, 楯 ×6, 塢 ×2, 鉾 ×2, 煮 ×2, ［composite］ ×2
+
+### Chữ đa âm dùng âm mặc định (ngoài quy tắc từ ghép) — số lần
+若×137 樂×108 為×101 說×92 便×90 惡×80 行×76 處×67 見×41 著×40 復×38 當×35 從×33 觀×31 相×26 種×21 要×18 調×16 覆×16 量×15 間×14 重×14 長×12 更×11 那×11 會×10 識×9 度×9 稱×8 數×7 應×7 好×7 解×7 難×7 施×6 藏×6 少×5 易×4 將×4 分×2 齊×1 和×1 差×1 屬×1 宿×1

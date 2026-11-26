@@ -30,8 +30,12 @@ for(const c in HVC){const r=(HVC[c].r||[]).map(fixTone);if(!r.length)continue;
   PENDING[c]={old:M[c],hvdic:r,inList:r.includes(M[c])};}
 for(const c in PC){if(c.startsWith('_'))continue;for(const [w,v] of Object.entries(PC[c].words||{}))if(!PROPER.has(w))WORDS[w]=v}
 // fail-fast: refuse to apply with a partial hvdic cache (half-migrated readings)
-if(process.argv[2]!=='--dump'&&!process.env.ALLOW_PARTIAL_HVDIC){const t=fs.readFileSync(process.argv[2],'utf8');const miss=new Set();for(const m of t.matchAll(/class="han">([^<]*)</g))for(const c of m[1])if(/\p{Script=Han}/u.test(c)&&!HVC[c])miss.add(c);if(miss.size){console.error('HVDIC CACHE INCOMPLETE: '+miss.size+' chars missing — run scripts/hvdic.js first');process.exit(3)}}
-if(process.argv[2]==='--dump'){fs.writeFileSync(process.argv[3],JSON.stringify({OLD_M,M,PENDING}),'utf8');process.exit(0)}
+if(process.argv[2]==='--dump'){fs.writeFileSync(process.argv[3],JSON.stringify({OLD_M,M,PENDING,SRC,WORDS}),'utf8');process.exit(0)}
+// ---- DB layer (Vũ 2026-11-25 23:17): data/hanviet-db.json (manual > polyphone > hvdic > Thiều Chửu) is the reading source.
+const HDB=require('./db').read();const DBPEND={};
+for(const c in HDB){const e=HDB[c];if(e.chosen)M[c]=e.chosen;if(e.pending)DBPEND[c]=e.pending}
+// fail-fast: every Hán char of the post must be in the DB (run build-db.js <post> first)
+{const t=fs.readFileSync(process.argv[2],'utf8');const miss=new Set();for(const m of t.matchAll(/class="han">([^<]*)</g))for(const c of m[1])if(/\p{Script=Han}/u.test(c)&&!HDB[c])miss.add(c);if(miss.size){console.error('HANVIET DB INCOMPLETE: '+miss.size+' chars missing — run scripts/build-db.js <post> first');process.exit(3)}}
 const POLY=new Set([...'行樂數說重長降更便調傳度著那若見量間處少好難種當觀要會將宿稱施識藏解乘分從應相惡復為齊差屬和易參覆率']);
 const P={'：':':','，':',','。':'.','、':',','「':'“','」':'”','『':'‘','』':'’','？':'?','！':'!','；':';','（':'(','）':')','・':' ·','…':'…','—':'—','《':'“','》':'”','〔':'(','〕':')'};
 const OPEN=new Set(['“','‘','(']);
@@ -58,7 +62,7 @@ const NAME=new Map(),CAPS=new Map();
  for(const [k,v] of CAPS){if(NAME.has(k)||v.n<2)continue;const re=new RegExp('(^|[^\\p{L}])'+k.replace(/ /g,' ')+'(?![\\p{L}])','gu');let lowerSeen=false;let mm;const B=body.replace(/\s+/g,' ');
    const re2=new RegExp('(?<![\\p{L}])'+v.f.split(' ').map(w=>w.toLowerCase()).join(' ')+'(?![\\p{L}])','gu');for(const x of B.matchAll(re2)){const pre=B.slice(Math.max(0,x.index-3),x.index);if(!/(^|[.!?:“"]\s*)$/.test(pre))lowerSeen=true}
    if(!lowerSeen)NAME.set(k,v.f)}}
-const log={file:path.basename(F),blocks:0,inline:0,inlineSkipped:0,unknown:{},poly:{},auto:{},doubt:{},countErr:[]};
+const log={file:path.basename(F),blocks:0,inline:0,inlineSkipped:0,unknown:{},poly:{},auto:{},doubt:{},dbPending:{},countErr:[]};
 function hv(s){
   s=s.replace(/［[^］]*］/g,'⦿');
   const toks=[];let i=0;const arr=[...s];
@@ -74,6 +78,7 @@ function hv(s){
     else if(POLY.has(c))log.poly[c]=(log.poly[c]||0)+1;
     if(r!=='□'&&SRC[c]!=='manual')log.auto[c]=r;
     if(DOUBT.has(c))log.doubt[c]=r;
+    if(DBPEND[c])log.dbPending[c]=r+' ('+DBPEND[c]+')';
     toks.push({w:[r],han:c});i++;
   }
   // merge consecutive syllable tokens into runs, then apply name casing (longest n-gram from post text)

@@ -16,6 +16,10 @@ Repo: `workspace-builtwebsite/cusiminhvan-com`. Project: `workspace-main-agents/
   - Tên riêng/thuật ngữ cố định: `WORDS` trong hanviet.js; chữ ghép hiếm ［…］ → □ nếu không tra được.
 - `node scripts/hvdiff.js <bài…>` → `hv-diff.md` (theo CHỮ: âm cũ | mới | số lần | ví dụ; danh sách chờ Vũ).
 
+## 1b. DB (thay cho bước hvdic, từ 2026-11-25 23:30)
+- `node scripts/build-db.js <đường dẫn các bài MA/SA>` → nạp chữ mới vào `data/hanviet-db.json` (manual > polyphone > hvdic > Thiều Chửu offline). KHÔNG tra hvdic hàng loạt; chữ khó do crawler nền tra (xem ledger "DB Hán-Việt + crawler").
+- Ghi DB chỉ qua `scripts/db.js` (lock + atomic).
+
 ## 2. Áp
 - `node scripts/batch.js dotN <file…>` (tên file trong src/content/blog; mn* → pali.js, ma*/sa* → hanviet.js). Batch tự kiểm strip = main 100%; hanviet kiểm số âm = số chữ (countErr phải 0).
 - Chạy lại một bài MA: `git checkout main -- <file>` rồi batch lại (script không chèn trùng nhưng sẽ không sửa âm cũ).
@@ -26,7 +30,9 @@ Repo: `workspace-builtwebsite/cusiminhvan-com`. Project: `workspace-main-agents/
 - `node scripts/ledger.js "<tiêu đề đợt>" log-dotN-mn.json log-dotN-ma.json`; cập nhật dòng "Tiếp theo". Commit.
 - Ghi file bằng edit tool / node fs (utf8). Cấm Set-Content/Out-File. Tìm bằng ripgrep.
 
-## 4. Production (chỉ khi Vũ duyệt)
+## 4. Production — FAIL-CLOSED
+Bất kỳ lỗi nào (strip-check, countErr≠0, build exit≠0, curl preview) → dừng, KHÔNG deploy; bỏ riêng bài lỗi (`git checkout main -- <file>`) thì được, ghi ledger. Trước merge: `git tag pre-batch-N main`. Wrangler lỗi → không push; thử lại 1 lần. Push chỉ sau khi verify xong.
+ (chỉ khi Vũ duyệt)
 `git checkout main; git merge --no-ff batch-N`; build; wrangler `--branch=main`; chờ 60 s; curl 3 bài + `/does-not-exist` = 404; `git push origin main`.
 
 ## Lưu ý
