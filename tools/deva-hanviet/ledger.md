@@ -1,50 +1,80 @@
-NEXT: batch-4: làm 25 bài (mn0-gioi-thieu-tong-quan-kinh-trung-bo-majjhima-nikaya.md… / ma88-kinh-cau-phap-cau-phap-kinh.md…) rồi build→preview→prod→verify→push
+NEXT: batch-5: làm 25 bài (mn60-kinh-khong-gi-chuyen-huong.md… / ma133-kinh-uu-ba-ly-uu-ba-ly-kinh.md…) rồi build→preview→prod→verify→push
 # Ledger — cusiminhvan.com: Devanagari (Pāḷi) + phiên âm Hán-Việt (A-hàm)
 
 Repo: `workspace-builtwebsite/cusiminhvan-com`, branch `sample-deva-hanviet`. Chỉ deploy `--branch=preview-sample`. Chưa merge main.
 
 <!-- AUTO-START (cycle.js ghi, đừng sửa tay) -->
-## Trạng thái chạy liên tục (cập nhật 2026-11-26T05:51:18.503Z)
-- Đợt hiện tại: batch-4 — phase **merge**. Chuỗi lỗi liền: 0.
+## Trạng thái chạy liên tục (cập nhật 2026-11-26T06:01:15.006Z)
+- Đợt hiện tại: batch-5 — phase **merge**. Chuỗi lỗi liền: 0.
 - State đầy đủ (resume): `state.json`. Resume: `node scripts/cycle.js` (tự tiếp tục đúng phase; bài status done không làm lại).
 
 | Bài | Trạng thái | Commit | Lúc | Ghi chú |
 |---|---|---|---|---|
-| mn0-gioi-thieu-tong-quan-kinh-trung-bo-majjhima-nikaya.md | skipped |  | 2026-11-26T05:46:46.279Z | không thêm gì |
-| mn46-dai-kinh-phap-hanh-mahadhammasamadana.md | done | fe0afcc | 2026-11-26T05:46:48.090Z | khối 13, bỏ 1, inline 11 |
-| mn47-kinh-tu-sat-vimamsaka.md | done | ae0b54f | 2026-11-26T05:46:49.100Z | khối 13, bỏ 1, inline 18 |
-| mn48-kinh-kosambiya.md | done | 2211cb3 | 2026-11-26T05:46:50.367Z | khối 22, bỏ 1, inline 35 |
-| mn49-kinh-pham-thien-cau-thinh-brahmanimantanika.md | done | 45bb395 | 2026-11-26T05:46:51.448Z | khối 16, bỏ 3, inline 9 |
-| mn50-kinh-hang-ma-maratajjaniya.md | done | b76f31e | 2026-11-26T05:46:52.498Z | khối 22, bỏ 2, inline 8 |
-| mn51-kinh-kandaraka-kandaraka.md | done | d6454d7 | 2026-11-26T05:46:53.606Z | khối 25, bỏ 1, inline 4 |
-| mn52-kinh-bat-thanh-atthakanagara.md | done | 6ad8478 | 2026-11-26T05:46:54.695Z | khối 13, bỏ 2, inline 24 |
-| mn53-kinh-huu-hoc-sekha.md | done | 4662bb1 | 2026-11-26T05:46:55.985Z | khối 15, bỏ 5, inline 30 |
-| mn54-kinh-potaliya-potaliya.md | done | 242bceb | 2026-11-26T05:46:57.184Z | khối 13, bỏ 6, inline 30 |
-| mn55-kinh-jivaka-jivaka.md | done | e529097 | 2026-11-26T05:46:58.556Z | khối 9, bỏ 1, inline 28 |
-| mn56-kinh-uu-ba-ly-upali.md | done | 293c31c | 2026-11-26T05:46:59.777Z | khối 28, bỏ 2, inline 8 |
-| mn57-kinh-hanh-con-cho.md | done | ffa7dcc | 2026-11-26T05:47:01.189Z | khối 17, bỏ 1, inline 25 |
-| mn58-kinh-vuong-tu-vo-uy-abhayarajakumara.md | done | 3ec941f | 2026-11-26T05:47:03.093Z | khối 19, bỏ 0, inline 71 |
-| mn59-kinh-nhieu-cam-tho-bahuvedaniya.md | done | f831b7d | 2026-11-26T05:47:04.868Z | khối 14, bỏ 4, inline 4 |
-| ma88-kinh-cau-phap-cau-phap-kinh.md | done | 089b130 | 2026-11-26T05:47:07.637Z | sửa 17 <p> lồng (text-content 100% trùng); khối 17, inline 4, tạm 4, □ 0 |
-| ma101-kinh-tang-thuong-tam-tang-thuong-tam-kinh.md | done | a3ccf5b | 2026-11-26T05:47:09.836Z | khối 14, inline 9, tạm 3, □ 1 |
-| ma102-kinh-niem-niem-kinh.md | done | c7e880e | 2026-11-26T05:47:11.700Z | khối 20, inline 2, tạm 1, □ 0 |
-| ma103-kinh-su-tu-hong-su-tu-hong-kinh.md | done | a9ca21d | 2026-11-26T05:47:13.617Z | khối 18, inline 30, tạm 0, □ 0 |
-| ma105-kinh-nguyen-nguyen-kinh.md | done | 37cf7dd | 2026-11-26T05:47:15.185Z | khối 17, inline 15, tạm 0, □ 0 |
-| ma106-kinh-tuong.md | done | 0f640a2 | 2026-11-26T05:47:16.770Z | khối 11, inline 58, tạm 0, □ 0 |
-| ma109-kinh-tu-quan-tam-tu-quan-tam-kinh.md | done | 8fa9fda | 2026-11-26T05:47:18.257Z | khối 12, inline 50, tạm 0, □ 0 |
-| ma115-kinh-mat-hoan-du-mat-hoan-du-kinh.md | done | 99b2ef2 | 2026-11-26T05:47:20.019Z | khối 13, inline 20, tạm 1, □ 0 |
-| ma131-kinh-hang-ma-hang-ma-kinh.md | done | 222f2c4 | 2026-11-26T05:47:21.975Z | khối 24, inline 12, tạm 7, □ 1 |
-| ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh.md | skipped |  | 2026-11-26T05:47:23.490Z | countErr 1 |
+| mn60-kinh-khong-gi-chuyen-huong.md | done | d9dae4a | 2026-11-26T05:57:02.043Z | khối 15, bỏ 3, inline 2 |
+| mn61-ambalatthikarahulovadasutta.md | done | 12227ac | 2026-11-26T05:57:03.161Z | khối 33, bỏ 1, inline 70 |
+| mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada.md | done | 6475911 | 2026-11-26T05:57:04.568Z | khối 26, bỏ 1, inline 148 |
+| mn63-tieu-kinh-malunkya-culamalukya.md | done | b6292b5 | 2026-11-26T05:57:05.728Z | khối 12, bỏ 0, inline 26 |
+| mn64-dai-kinh-malunkya-mahamalukya.md | done | e9dd928 | 2026-11-26T05:57:07.195Z | khối 12, bỏ 2, inline 21 |
+| mn65-kinh-bhaddali-bhaddali.md | done | 7e4c8ac | 2026-11-26T05:57:08.256Z | khối 27, bỏ 2, inline 23 |
+| mn66-kinh-vi-du-con-chim-cay-latukikopama.md | done | 5fd07e0 | 2026-11-26T05:57:09.311Z | khối 18, bỏ 4, inline 9 |
+| mn67-kinh-catuma-catuma.md | done | 8b25ce9 | 2026-11-26T05:57:10.365Z | khối 14, bỏ 1, inline 18 |
+| mn68-kinh-nalakapana-nalakapana.md | done | 42d0b82 | 2026-11-26T05:57:11.377Z | khối 13, bỏ 1, inline 20 |
+| mn69-kinh-gulisani-goliyani.md | done | 611de6a | 2026-11-26T05:57:12.548Z | khối 7, bỏ 0, inline 49 |
+| mn70-kinh-kitagiri-kitagiri.md | done | 7777dc5 | 2026-11-26T05:57:13.814Z | khối 16, bỏ 1, inline 7 |
+| mn71-kinh-day-vacchagotta-ve-tam-minh-tevijjavaccha.md | done | adf7c22 | 2026-11-26T05:57:14.974Z | khối 12, bỏ 2, inline 11 |
+| mn72-kinh-day-vacchagotta-ve-lua-aggivaccha.md | done | d9d0878 | 2026-11-26T05:57:15.995Z | khối 12, bỏ 2, inline 34 |
+| mn73-dai-kinh-vaccaghotta-mahavaccha.md | done | 35ee5f4 | 2026-11-26T05:57:17.102Z | khối 16, bỏ 7, inline 10 |
+| mn74-kinh-truong-trao-dighanakha.md | done | 902a8ed | 2026-11-26T05:57:18.186Z | khối 13, bỏ 0, inline 3 |
+| ma133-kinh-uu-ba-ly-uu-ba-ly-kinh.md | done | 4a08a8e | 2026-11-26T05:57:19.800Z | khối 28, inline 3, tạm 8, □ 1 |
+| ma144-kinh-toan-so-muc-kien-lien-toan-so-muc-kien-lien-kinh.md | done | 8bb75aa | 2026-11-26T05:57:21.536Z | khối 17, inline 8, tạm 3, □ 1 |
+| ma145-kinh-cu-mac-muc-kien-lien-cu-mac-muc-kien-lien-kinh.md | done | f6681b1 | 2026-11-26T05:57:23.039Z | khối 36, inline 4, tạm 3, □ 0 |
+| ma146-kinh-tuong-tich-du-tuong-tich-du-kinh.md | done | c4a94d7 | 2026-11-26T05:57:24.877Z | khối 25, inline 12, tạm 8, □ 1 |
+| ma150-kinh-uat-sau-ca-la-uat-sau-ca-la-kinh.md | done | 7a3a310 | 2026-11-26T05:57:27.236Z | khối 13, inline 15, tạm 2, □ 0 |
+| ma151-kinh-pham-chi-a-nhiep-hoa-pham-chi-a-nhiep-hoa-kinh.md | done | 3738379 | 2026-11-26T05:57:28.913Z | khối 27, inline 7, tạm 2, □ 1 |
+| ma152-kinh-anh-vu-anh-vu-kinh.md | done | 09cd80d | 2026-11-26T05:57:30.413Z | khối 27, inline 18, tạm 6, □ 0 |
+| ma153-kinh-man-nhan-de-man-nhan-de-kinh.md | done | bf9b112 | 2026-11-26T05:57:32.102Z | khối 32, inline 7, tạm 10, □ 0 |
+| ma161-kinh-pham-ma-pham-ma-kinh.md | done | a10730c | 2026-11-26T05:57:33.668Z | khối 21, inline 0, tạm 11, □ 1 |
+| ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh.md | done | 37a7244 | 2026-11-26T05:57:35.270Z | khối 36, inline 6, tạm 4, □ 1 |
 
 ### Các đợt (chạy liên tục)
-- batch-4: merge
+- batch-4: done — OK 23 bài, fix 2 bài (tag pre-batch-4)
+- batch-5: merge
 
 ### Bỏ qua vĩnh viễn
 - mn0-gioi-thieu-tong-quan-kinh-trung-bo-majjhima-nikaya.md: batch-4: không thêm gì
 - ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh.md: batch-4: countErr 1
 
-### OPEN ITEMS — chữ □ / âm tạm đang trên production (-)
-- Tổng: □ 0 chỗ, âm tạm 0 chữ-bài.
+### OPEN ITEMS — chữ □ / âm tạm đang trên production (2026-11-26T05:56:03.587Z)
+- ma100-kinh-kho-am-kho-am-kinh.md: □ 鉾×1 | tạm: 陰=ấm (phân vân), 姉=chị (chỉ có Unihan/corpus), 妹=muội (chỉ có Unihan/corpus), 矟=sáo (đa âm ngoài bảng), 格=cách (đa âm ngoài bảng), 吹=xuy (đa âm ngoài bảng), 角=giác (đa âm ngoài bảng), 融=dung (đa âm ngoài bảng), 刺=thích (phân vân), 澆=kiêu (phân vân), 覆=phú (phân vân)
+- ma101-kinh-tang-thuong-tam-tang-thuong-tam-kinh.md: □ 膖×1 | tạm: 拼=bính (phân vân), 臭=xú (đa âm ngoài bảng)
+- ma102-kinh-niem-niem-kinh.md:  | tạm: 填=điền (đa âm ngoài bảng)
+- ma115-kinh-mat-hoan-du-mat-hoan-du-kinh.md:  | tạm: 讀=độc (đa âm ngoài bảng)
+- ma131-kinh-hang-ma-hang-ma-kinh.md: □ ［composite］×1 | tạm: 妹=muội (chỉ có Unihan/corpus), 拾=thập (đa âm ngoài bảng), 覆=phú (phân vân), 刺=thích (phân vân), 頗=phả (phân vân), 滑=hoạt (đa âm ngoài bảng), 易=dịch (phân vân)
+- ma14-kinh-la-hau-la-la-van-kinh.md:  | tạm: 覆=phú (phân vân), 髂=khách (phân vân), 易=dịch (phân vân)
+- ma170-kinh-anh-vu.md: □ ［composite］×1 | tạm: 呧=để (phân vân), 掊=bầu (phân vân)
+- ma27-kinh-pham-chi-da-nhien-pham-chi-da-nhien-kinh.md:  | tạm: 餟=chuyết (phân vân), 刺=thích (phân vân)
+- ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh.md: □ 訜×1 | tạm: 呰=tử (phân vân), 易=dịch (phân vân)
+- ma30-kinh-tuong-tich-du-tuong-tich-du-kinh.md:  | tạm: 陰=ấm (phân vân), 易=dịch (phân vân), 覆=phú (phân vân), 嫜=chương (phân vân), 掣=xế (phân vân)
+- ma31-kinh-phan-biet-thanh-de-phan-biet-thanh-de-kinh.md: □ ［composite］×1 | tạm: 陰=ấm (phân vân), 啤=bì (phân vân)
+- ma32-kinh-vi-tang-huu-phap-vi-tang-huu-phap-kinh.md:  | tạm: 覆=phú (phân vân)
+- ma34-kinh-bac-cau-la-bac-cau-la-kinh.md:  | tạm: 頗=phả (phân vân)
+- ma63-kinh-ti-ba-lang-ky-ti-ba-lang-ky-kinh.md: □ ［composite］×1 | tạm: 鍬=thiêu (phân vân), 豍=tỳ (phân vân), 頗=phả (phân vân), 覆=phú (phân vân)
+- ma64-kinh-thien-su-thien-su-kinh.md: □ ［composite］×1 | tạm: 渧=đế (phân vân), 頗=phả (phân vân), 埀=thùy (phân vân), 軁=lũ (phân vân), 鵄=si (phân vân), 刺=thích (phân vân), 澆=kiêu (phân vân), 覆=phú (phân vân), 膞=chuyên (phân vân), 臗=khoan (phân vân), 鍱=diệp (phân vân), 撲=phác (phân vân)
+- ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh.md: □ ［composite］×1 | tạm: 曒=kiểu (phân vân), 婇=thể (phân vân), 綖=diên (phân vân)
+- ma72-dai-nghiep-phan-biet.md: □ ［composite］×1 | tạm: 蔓=mạn (phân vân), 覆=phú (phân vân), 頗=phả (phân vân)
+- ma75-kinh-tinh-bat-dong-dao-tinh-bat-dong-dao-kinh.md:  | tạm: 易=dịch (phân vân)
+- ma77-kinh-sa-ke-de-tam-toc-tanh-tu-sa-ke-de-tam-toc-tanh-tu-kinh.md:  | tạm: 頗=phả (phân vân), 覆=phú (phân vân)
+- ma78-kinh-pham-thien-thinh-phat-pham-thien-thinh-phat-kinh.md:  | tạm: 呰=tử (phân vân)
+- ma79-kinh-huu-thang-thien-huu-thang-thien-kinh.md:  | tạm: 漬=tí (phân vân), 澆=kiêu (phân vân), 滓=chỉ (phân vân)
+- ma81-kinh-niem-than-niem-than-kinh.md:  | tạm: 拼=bính (phân vân), 漬=tí (phân vân), 覆=phú (phân vân), 鵄=si (phân vân), 臗=khoan (phân vân)
+- ma83-kinh-truong-lao-thuong-ton-thuy-mien.md:  | tạm: 累=lụy (đa âm ngoài bảng)
+- ma87-kinh-ue-pham-kinh.md:  | tạm: 揩=khai (đa âm ngoài bảng), 覆=phú (phân vân), 近=cận (đa âm ngoài bảng), 薝=đảm (đa âm ngoài bảng)
+- ma88-kinh-cau-phap-cau-phap-kinh.md:  | tạm: 麗=lệ (đa âm ngoài bảng), 近=cận (đa âm ngoài bảng), 易=dịch (phân vân), 累=lụy (đa âm ngoài bảng)
+- ma9-kinh-that-xa-that-xa-kinh.md: □ ［composite］×1
+- ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh.md:  | tạm: 漬=tí (phân vân), 浣=hoán (đa âm ngoài bảng)
+- ma98-kinh-niem-xu-niem-xu-kinh.md: □ 髖×1 粖×1 | tạm: 拼=bính (phân vân), 漬=tí (phân vân), 覆=phú (phân vân), 蔓=mạn (phân vân), 鵄=si (phân vân), 膞=chuyên (phân vân), 臾=du (đa âm ngoài bảng), 朝=triều (đa âm ngoài bảng)
+- ma99-kinh-kho-uan-kho-uan-kinh.md: □ 鉾×1 ［composite］×1 髖×2 | tạm: 陰=ấm (phân vân), 姉=chị (chỉ có Unihan/corpus), 妹=muội (chỉ có Unihan/corpus), 矟=sáo (đa âm ngoài bảng), 格=cách (đa âm ngoài bảng), 吹=xuy (đa âm ngoài bảng), 角=giác (đa âm ngoài bảng), 融=dung (đa âm ngoài bảng), 刺=thích (phân vân), 澆=kiêu (phân vân), 覆=phú (phân vân), 鵄=si (phân vân)
+- Tổng: □ 17 chỗ, âm tạm 105 chữ-bài.
 <!-- AUTO-END -->
 
 ## Quy chuẩn (Vũ đã duyệt)
@@ -408,3 +438,71 @@ Repo: `workspace-builtwebsite/cusiminhvan-com`, branch `sample-deva-hanviet`. Ch
 
 ### Chữ đa âm dùng âm mặc định (ngoài quy tắc từ ghép) — số lần
 若×99 便×92 說×86 樂×82 為×70 行×68 觀×68 惡×66 見×59 當×51 處×44 復×43 施×36 著×35 更×29 從×20 量×18 間×17 相×13 識×12 應×11 種×8 稱×7 分×7 易×6 少×5 數×4 長×4 解×3 將×3 會×3 覆×3 難×3 要×2 那×2 和×2 降×2 好×1 屬×1 差×1 宿×1 重×1 調×1
+
+## Đợt 5 (batch-5, chạy liên tục)
+
+| Bài | Khối thêm | Khối bỏ qua | Inline thêm | Strip=main |
+|---|---|---|---|---|
+| mn60-kinh-khong-gi-chuyen-huong.md | 15 | 3 | 2 | ✔ |
+| mn61-ambalatthikarahulovadasutta.md | 33 | 1 | 70 | ✔ |
+| mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada.md | 26 | 1 | 148 | ✔ |
+| mn63-tieu-kinh-malunkya-culamalukya.md | 12 | 0 | 26 | ✔ |
+| mn64-dai-kinh-malunkya-mahamalukya.md | 12 | 2 | 21 | ✔ |
+| mn65-kinh-bhaddali-bhaddali.md | 27 | 2 | 23 | ✔ |
+| mn66-kinh-vi-du-con-chim-cay-latukikopama.md | 18 | 4 | 9 | ✔ |
+| mn67-kinh-catuma-catuma.md | 14 | 1 | 18 | ✔ |
+| mn68-kinh-nalakapana-nalakapana.md | 13 | 1 | 20 | ✔ |
+| mn69-kinh-gulisani-goliyani.md | 7 | 0 | 49 | ✔ |
+| mn70-kinh-kitagiri-kitagiri.md | 16 | 1 | 7 | ✔ |
+| mn71-kinh-day-vacchagotta-ve-tam-minh-tevijjavaccha.md | 12 | 2 | 11 | ✔ |
+| mn72-kinh-day-vacchagotta-ve-lua-aggivaccha.md | 12 | 2 | 34 | ✔ |
+| mn73-dai-kinh-vaccaghotta-mahavaccha.md | 16 | 7 | 10 | ✔ |
+| mn74-kinh-truong-trao-dighanakha.md | 13 | 0 | 3 | ✔ |
+| ma133-kinh-uu-ba-ly-uu-ba-ly-kinh.md | 28 | 0 | 3 | ✔ |
+| ma144-kinh-toan-so-muc-kien-lien-toan-so-muc-kien-lien-kinh.md | 17 | 0 | 8 | ✔ |
+| ma145-kinh-cu-mac-muc-kien-lien-cu-mac-muc-kien-lien-kinh.md | 36 | 0 | 4 | ✔ |
+| ma146-kinh-tuong-tich-du-tuong-tich-du-kinh.md | 25 | 0 | 12 | ✔ |
+| ma150-kinh-uat-sau-ca-la-uat-sau-ca-la-kinh.md | 13 | 0 | 15 | ✔ |
+| ma151-kinh-pham-chi-a-nhiep-hoa-pham-chi-a-nhiep-hoa-kinh.md | 27 | 0 | 7 | ✔ |
+| ma152-kinh-anh-vu-anh-vu-kinh.md | 27 | 0 | 18 | ✔ |
+| ma153-kinh-man-nhan-de-man-nhan-de-kinh.md | 32 | 0 | 7 | ✔ |
+| ma161-kinh-pham-ma-pham-ma-kinh.md | 21 | 0 | 0 | ✔ |
+| ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh.md | 36 | 0 | 6 | ✔ |
+
+### Đoạn Pāḷi bỏ qua (27)
+- mn60-kinh-khong-gi-chuyen-huong.md: «Santi, gahapatayo, eke samaṇabrāhmaṇā evaṁvādino e…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn60-kinh-khong-gi-chuyen-huong.md: «Katamo ca, gahapatayo, puggalo nevattantapo nāttap…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn60-kinh-khong-gi-chuyen-huong.md: «So evaṁ samāhite citte parisuddhe pariyodāte anaṅg…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn61-ambalatthikarahulovadasutta.md: «Karontenapi te, rāhula, vācāya kammaṁ tadeva te va…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada.md: «Atha kho bhagavā apaloketvā āyasmantaṁ rāhulaṁ āma…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn64-dai-kinh-malunkya-mahamalukya.md: «Yo, ānanda, maggo yā paṭipadā pañcannaṁ orambhāgiy…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn64-dai-kinh-malunkya-mahamalukya.md: «Puna caparaṁ, ānanda, bhikkhu vitakkavicārānaṁ vūp…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn65-kinh-bhaddali-bhaddali.md: «So evaṁ samāhite citte parisuddhe pariyodāte anaṅg…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn65-kinh-bhaddali-bhaddali.md: «So evaṁ samāhite citte parisuddhe pariyodāte anaṅg…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn66-kinh-vi-du-con-chim-cay-latukikopama.md: «Idha panudāyi, ekacce kulaputtā ‘idaṁ pajahathā’ti…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn66-kinh-vi-du-con-chim-cay-latukikopama.md: «Idhudāyi, bhikkhu vivicceva kāmehi …pe… paṭhamaṁ j…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn66-kinh-vi-du-con-chim-cay-latukikopama.md: «Idhudāyi, bhikkhu vivicceva kāmehi …pe… paṭhamaṁ j…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn66-kinh-vi-du-con-chim-cay-latukikopama.md: «Idhudāyi, bhikkhu vivicceva kāmehi …pe… paṭhamaṁ j…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn67-kinh-catuma-catuma.md: «Atha kho brahmā sahampati bhagavato cetasā cetopar…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn68-kinh-nalakapana-nalakapana.md: «“Sādhu sādhu, anuruddhā. Tathāgatassa, anuruddhā, …» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn70-kinh-kitagiri-kitagiri.md: «Idamavoca bhagavā. Attamanā te bhikkhū bhagavato b…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn71-kinh-day-vacchagotta-ve-tam-minh-tevijjavaccha.md: «Ahañhi, vaccha, yāvadeva ākaṅkhāmi anekavihitaṁ pu…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn71-kinh-day-vacchagotta-ve-tam-minh-tevijjavaccha.md: «Ahañhi, vaccha, yāvadeva ākaṅkhāmi dibbena cakkhun…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn72-kinh-day-vacchagotta-ve-lua-aggivaccha.md: «“Sace te, vaccha, purato so aggi nibbāyeyya, jāney…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn72-kinh-day-vacchagotta-ve-lua-aggivaccha.md: «Abhikkantaṁ, bho gotama …pe… upāsakaṁ maṁ bhavaṁ g…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn73-dai-kinh-vaccaghotta-mahavaccha.md: «“dīgharattāhaṁ bhotā gotamena sahakathī. Sādhu me …» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn73-dai-kinh-vaccaghotta-mahavaccha.md: «Yato kho, vaccha, bhikkhuno taṇhā pahīnā hoti ucch…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn73-dai-kinh-vaccaghotta-mahavaccha.md: «Abhikkantaṁ, bho gotama …pe… esāhaṁ bhavantaṁ gota…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn73-dai-kinh-vaccaghotta-mahavaccha.md: «“Tena hi tvaṁ, vaccha, dve dhamme uttari bhāvehi—s…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn73-dai-kinh-vaccaghotta-mahavaccha.md: «So tvaṁ, vaccha, yāvadeva ākaṅkhissasi: ‘anekavihi…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn73-dai-kinh-vaccaghotta-mahavaccha.md: «So tvaṁ, vaccha, yāvadeva ākaṅkhissasi: ‘anekavihi…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+- mn73-dai-kinh-vaccaghotta-mahavaccha.md: «Atha kho āyasmā vacchagotto bhagavato bhāsitaṁ abh…» — không căn khớp chắc chắn với VRI (lệch >6% từ hoặc mốc đầu/cuối không khớp)
+
+### Chữ Hán phân vân (đã phiên tạm)
+頗=phả, 呰=tử, 易=dịch, 綖=diên, 覆=phú, 陰=ấm, 刺=thích, 掣=xế
+
+### Chữ không có trong từ điển (đánh dấu □ trong phiên âm)
+［composite］ ×10, 燷 ×1
+
+### Chữ đa âm dùng âm mặc định (ngoài quy tắc từ ghép) — số lần
+若×160 說×152 為×147 行×117 見×112 樂×87 處×77 施×67 便×57 從×55 相×54 著×54 復×51 惡×44 稱×42 當×39 種×39 觀×35 長×25 重×24 識×22 更×22 間×21 量×20 解×18 好×15 應×15 那×14 調×14 數×14 難×11 少×11 會×11 覆×11 要×11 度×6 將×5 易×5 和×5 乘×5 宿×5 藏×5 差×3 齊×3 分×3 屬×1 傳×1
