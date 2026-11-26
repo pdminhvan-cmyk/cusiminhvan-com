@@ -3,6 +3,8 @@ term: "Tứ Diệu Đế"
 type: thuat-ngu
 summary: "Bốn chân lý cao quý: Khổ, Tập (nguyên nhân khổ), Diệt (chấm dứt khổ), Đạo (con đường diệt khổ). Nền tảng giáo lý nhà Phật."
 posts:
+  - slug: "phap-hoa-07-pham-hoa-thanh-du-t262"
+    title: "Kinh Pháp Hoa phẩm 7: Phẩm Hóa Thành Dụ - Thành hóa giữa đường hiểm (T262)"
   - slug: "sa1077-kinh-giac"
     title: "SA1077 - Kinh Giặc (Tạp A-hàm 1077, tương đương MN86)"
   - slug: "sa962-kinh-kien"

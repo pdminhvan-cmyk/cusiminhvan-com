@@ -3,6 +3,8 @@ term: "Duyên khởi"
 type: thuat-ngu
 summary: "Nguyên lý mọi sự vật phát sinh do các điều kiện (nhân duyên) tương tác; cái này có nên cái kia có."
 posts:
+  - slug: "phap-hoa-07-pham-hoa-thanh-du-t262"
+    title: "Kinh Pháp Hoa phẩm 7: Phẩm Hóa Thành Dụ - Thành hóa giữa đường hiểm (T262)"
   - slug: "sa58-kinh-am-can"
     title: "SA58 - Kinh Ấm Căn (Tạp A-hàm 58, tương đương MN109)"
   - slug: "ma181-kinh-da-gioi-da-gioi-kinh"
