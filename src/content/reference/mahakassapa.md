@@ -3,6 +3,8 @@ term: "Tôn giả Mahā Kassapa"
 type: nhan-vat
 summary: "Đại đệ tử của Đức Phật, bậc đầu-đà (khổ hạnh) đệ nhất; trong MN32 nêu lý tưởng tự hành và tán thán hạnh đầu-đà."
 posts:
+  - slug: "phap-hoa-05-pham-duoc-thao-du-t262"
+    title: "Kinh Pháp Hoa phẩm 5: Phẩm Dược Thảo Dụ - Một trận mưa, muôn loài cây (T262)"
   - slug: "phap-hoa-04-pham-tin-giai-t262"
     title: "Kinh Pháp Hoa phẩm 4: Phẩm Tín Giải - Người con cùng khổ (T262)"
   - slug: "ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh"
