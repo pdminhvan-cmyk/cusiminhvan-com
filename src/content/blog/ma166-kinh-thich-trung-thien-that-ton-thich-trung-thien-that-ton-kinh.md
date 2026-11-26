@@ -18,10 +18,11 @@ draft: false
 
 ## Bối cảnh
 
-Bài kinh này là bài thứ năm trong phẩm **Căn bản phân biệt** (<span class="han">根本分別品</span>) của [Trung A-hàm](/tra-cuu/thich-tue-sy/), do HT. Thích Tuệ Sỹ dịch; nguyên bản Hán <span class="han">釋中禪室尊經</span> nằm trong Taishō tập 26, cuối kinh ghi rõ số chữ là một ngàn năm trăm ba mươi sáu (<span class="han">千五百三十六字</span>). Khác với ba kinh cùng nhóm *Bhaddekaratta* được chính [Đức Phật](/tra-cuu/duc-phat/) nói thẳng cho chúng Tỳ-kheo, MA166 mở đầu bằng **một câu chuyện**: Thế Tôn đang ở [Xá-vệ](/tra-cuu/savatthi/), trong rừng Thắng lâm, vườn Cấp cô độc; nhưng nhân vật mở màn là Tôn giả [Lô-di-cường-kỳ](/tra-cuu/lomasakangiya/) (Pāḷi: *Lomasakaṅgiya*), đang trú giữa dòng họ Thích tại "thiền thất Vô sự" — mà theo cước chú của dịch giả, bản Pāḷi gọi là tịnh xá Nigrodha (vườn cây Ni-câu-loại) ở Ca-tỳ-la-vệ.
+Bài kinh này là bài thứ năm trong phẩm **Căn bản phân biệt** (<span class="han">根本分別品</span> <span class="hanviet-inline">(căn bản phân biệt phẩm)</span>) của [Trung A-hàm](/tra-cuu/thich-tue-sy/), do HT. Thích Tuệ Sỹ dịch; nguyên bản Hán <span class="han">釋中禪室尊經</span> <span class="hanviet-inline">(thích trung thiền thất tôn kinh)</span> nằm trong Taishō tập 26, cuối kinh ghi rõ số chữ là một ngàn năm trăm ba mươi sáu (<span class="han">千五百三十六字</span> <span class="hanviet-inline">(thiên ngũ bách tam thập lục tự)</span>). Khác với ba kinh cùng nhóm *Bhaddekaratta* được chính [Đức Phật](/tra-cuu/duc-phat/) nói thẳng cho chúng Tỳ-kheo, MA166 mở đầu bằng **một câu chuyện**: Thế Tôn đang ở [Xá-vệ](/tra-cuu/savatthi/), trong rừng Thắng lâm, vườn Cấp cô độc; nhưng nhân vật mở màn là Tôn giả [Lô-di-cường-kỳ](/tra-cuu/lomasakangiya/) (Pāḷi: *Lomasakaṅgiya*), đang trú giữa dòng họ Thích tại "thiền thất Vô sự" — mà theo cước chú của dịch giả, bản Pāḷi gọi là tịnh xá Nigrodha (vườn cây Ni-câu-loại) ở Ca-tỳ-la-vệ.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 166 ¶1-3</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊舍衛國，在勝林給孤獨園。爾時，尊者盧夷強耆遊於釋中，在無事禪室。於是，尊者盧夷強耆夜將向旦，從彼禪室出，在露地禪室蔭中，於繩床上敷尼師檀，結跏趺坐。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Xá-vệ quốc, tại thắng lâm Cấp Cô Độc viên. Nhĩ thời, tôn giả lư di Cường-kỳ du ư thích trung, tại vô sự thiền thất. Ư thị, tôn giả lư di Cường-kỳ dạ tương hướng đán, tùng bỉ thiền thất xuất, tại lộ địa thiền thất ấm trung, ư thằng sàng thượng phu ni-sư-đàn, kết già phu tọa.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng lâm, vườn Cấp cô độc.<br>Bấy giờ, Tôn giả Lô-di-cường-kỳ cũng ở giữa những người họ Thích tại thiền thất Vô sự.<br>Khi ấy, vào lúc trời gần sáng, Tôn giả Lô-di-cường-kỳ từ thiền thất kia đi ra, đến một khoảng đất trống nằm trong bóng thiền thất, trải ni-sư-đàn lên trên chõng rồi ngồi kiết già.</p>
 <span class="kinh-cite">MA 166 - T26 0698c05–c09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma166/vi/tue_sy" target="_blank" rel="noopener">ma166/vi/tue_sy</a>)</span>
@@ -35,6 +36,7 @@ Vào lúc trời gần sáng, một vị thiên thần "hình dáng rất đẹp
 
 <div class="kinh"><div class="kinh-head">Thiên thần xuất hiện và câu hỏi - MA 166 ¶4-9</div><div class="kinh-body">
 <p class="han">爾時，有一天形體極妙，色像巍巍，夜將向旦，往詣尊者盧夷強耆所，稽首作禮，却住一面。彼天色像威神極妙，光明普照於其禪室。彼天却住於一面已，白尊者盧夷強耆曰：「比丘！受持跋地羅帝偈及其義耶？」尊者盧夷強耆答彼天曰：「我不受持跋地羅帝偈，亦不受義。」尋問彼天：「汝受持跋地羅帝偈及其義耶？」彼天答曰：「我受持跋地羅帝偈，然不受義。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, hữu nhất thiên hình thể cực diệu, sắc tượng nguy nguy, dạ tương hướng đán, vãng nghệ tôn giả lư di Cường-kỳ sở, khể thủ tác lễ, khước trụ nhất diện. Bỉ thiên sắc tượng uy thần cực diệu, quang minh phổ chiếu ư kỳ thiền thất. Bỉ thiên khước trụ ư nhất diện dĩ, bạch tôn giả lư di Cường-kỳ viết: “Tỳ-kheo! Thọ trì Bạt-địa-la-đế kệ cập kỳ nghĩa da?” Tôn giả lư di Cường-kỳ đáp bỉ thiên viết: “Ngã bất thọ trì Bạt-địa-la-đế kệ, diệc bất thọ nghĩa.” Tầm vấn bỉ thiên: “Nhữ thọ trì Bạt-địa-la-đế kệ cập kỳ nghĩa da?” Bỉ thiên đáp viết: “Ngã thọ trì Bạt-địa-la-đế kệ, nhiên bất thọ nghĩa.”</p>
 <p class="viet">Bấy giờ có một vị thiên thần hình dáng rất đẹp, sắc đẹp nguy nguy, vào lúc trời gần sáng, đi đến chỗ Tôn giả Lô-di-cường-kỳ, cúi đầu đảnh lễ rồi đứng qua một bên. Sắc tượng và uy thần của bị trời này rất là thù diệu, ánh sáng chói khắp cả thiền thất. Sau khi đứng qua một bên, vị trời này thưa với Tôn giả Lô-di-cường-kỳ rằng:<br>“Này Tỳ-kheo, thầy có thuộc bài kệ Bạt-địa-la-đế và ý nghĩa của nó chăng?”<br>Tôn giả Lô-di-cường-kỳ trả lời vị thiên thần ấy rằng:<br>“Tôi không có thuộc bài kệ Bạt-địa-la-đế và cũng không hiểu ý nghĩa của nó.”<br>Rồi Tôn giả hỏi lại:<br>“Người có thọ trì bài kệ Bạt-địa-la-đế và ý nghĩa của nó chăng?”<br>Thiên thần trả lời:<br>“Tôi có thọ trì bài kệ Bạt-địa-la-đế nhưng ý nghĩa thì không hiểu.</p>
 <span class="kinh-cite">MA 166 - T26 0698c09–c17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma166/vi/tue_sy" target="_blank" rel="noopener">ma166/vi/tue_sy</a>)</span>
 </div></div>
@@ -45,7 +47,9 @@ Tôn giả gạn hỏi vì sao thọ trì được bài kệ mà lại không hi
 
 <div class="kinh"><div class="kinh-head">Bài kệ Bạt-địa-la-đế - MA 166 ¶12</div><div class="kinh-body">
 <p class="han">一時，世尊遊王舍城，住竹林迦蘭哆園。爾時，世尊為諸比丘說跋地羅帝偈：</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thời, Thế Tôn du Vương Xá thành, trụ Trúc Lâm Ca-lan-đa viên. Nhĩ thời, Thế Tôn vị chư Tỳ-kheo thuyết Bạt-địa-la-đế kệ:</p>
 <p class="han">慎莫念過去，亦勿願未來，過去事已滅，未來復未至。現在所有法，彼亦當為思，念無有堅強，慧者覺如是。若學聖人行，孰知愁於死，我要不會彼，大苦災患終。如是行精勤，晝夜無懈怠，是故常當說，跋地羅帝偈。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thận mạc niệm quá khứ, diệc vật nguyện vị lai, quá khứ sự dĩ diệt, vị lai phục vị chí. Hiện tại sở hữu pháp, bỉ diệc đương vi tư, niệm vô hữu kiên cường, tuệ giả giác như thị. Nhược học thánh nhân hành, thục tri sầu ư tử, ngã yếu bất hội bỉ, đại khổ tai hoạn chung. Như thị hành tinh cần, trú dạ vô giải đãi, thị cố thường đương thuyết, Bạt-địa-la-đế kệ.</p>
 <p class="viet">Một thời, Đức Thế Tôn trú trong thành Vương xá, trú tại Trúc lâm, vườn Ca-lan-đa. Bấy giờ, Đức Thế Tôn nói cho các Tỳ-kheo nghe bài kệ Tôn giả Lô-di-cường-kỳ như vầy:</p>
 <p class="viet">Cẩn thận, đừng nghĩ quá khứ;<br>Tương lai cũng chớ mong cầu.<br>Quá khứ đã qua, đã mất,<br>Tương lai chưa đến, còn xa.<br>Hiện tại những gì đang có<br>Thì nên quán sát suy tư.<br>Niệm niệm mong manh không chắc,<br>Người khôn biết vậy nên tu.<br>Nếu có làm theo hạnh Thánh,<br>Ai hay nỗi chết ưu sầu.<br>Nhất định tránh xa sự chết;<br>Hiểm nguy, khổ lớn dứt trừ.<br>Như vậy thực hành tinh tấn,<br>Ngày đêm không chút biếng lười.<br>Vì vậy phải thường tụng đọc<br>Bạt-địa-la-đế kệ này.</p>
 <span class="kinh-cite">MA 166 - T26 0698c19–c29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma166/vi/tue_sy" target="_blank" rel="noopener">ma166/vi/tue_sy</a>)</span>
@@ -53,10 +57,11 @@ Tôn giả gạn hỏi vì sao thọ trì được bài kệ mà lại không hi
 
 ## Thiên thần khuyên tìm Phật rồi biến mất
 
-Khi được hỏi vậy thì **ai** mới thọ trì được cả bài kệ lẫn nghĩa, vị trời chỉ thẳng về Đức Phật đang trú tại Xá-vệ và khuyên Tôn giả hãy tìm gặp Ngài mà học. *(Lưu ý lệch bản dịch: nguyên văn Hán ở câu này ghi* <span class="han">佛遊舍衛國，在勝林給孤獨園</span> *— Phật đang ở Xá-vệ, tại Thắng lâm, vườn Cấp cô độc, khớp với bối cảnh kinh vì ngay sau đó Tôn giả về Xá-vệ gặp Phật; nhưng bản Việt lại dịch thành "trú trong thành Vương xá, tại Trúc lâm, vườn Ca-lan-đa" — trùng với nơi Phật giảng kệ lần đầu. Ở đây lấy theo bản Hán là Xá-vệ.)* Lý do vị trời đưa ra rất trọng: bài kệ Bạt-địa-la-đế "có pháp có nghĩa, là căn bản phạm hạnh, hướng đến trí tuệ, hướng đến giác ngộ, hướng đến Niết-bàn" — nên một thiện nam tử chí tín, lìa bỏ gia đình học đạo, cần phải khéo thọ trì đọc tụng. Nói xong, vị trời đảnh lễ dưới chân Tôn giả, nhiễu quanh ba vòng rồi biến mất tại chỗ.
+Khi được hỏi vậy thì **ai** mới thọ trì được cả bài kệ lẫn nghĩa, vị trời chỉ thẳng về Đức Phật đang trú tại Xá-vệ và khuyên Tôn giả hãy tìm gặp Ngài mà học. *(Lưu ý lệch bản dịch: nguyên văn Hán ở câu này ghi* <span class="han">佛遊舍衛國，在勝林給孤獨園</span> <span class="hanviet-inline">(phật du Xá-vệ quốc, tại thắng lâm Cấp Cô Độc viên)</span> *— Phật đang ở Xá-vệ, tại Thắng lâm, vườn Cấp cô độc, khớp với bối cảnh kinh vì ngay sau đó Tôn giả về Xá-vệ gặp Phật; nhưng bản Việt lại dịch thành "trú trong thành Vương xá, tại Trúc lâm, vườn Ca-lan-đa" — trùng với nơi Phật giảng kệ lần đầu. Ở đây lấy theo bản Hán là Xá-vệ.)* Lý do vị trời đưa ra rất trọng: bài kệ Bạt-địa-la-đế "có pháp có nghĩa, là căn bản phạm hạnh, hướng đến trí tuệ, hướng đến giác ngộ, hướng đến Niết-bàn" — nên một thiện nam tử chí tín, lìa bỏ gia đình học đạo, cần phải khéo thọ trì đọc tụng. Nói xong, vị trời đảnh lễ dưới chân Tôn giả, nhiễu quanh ba vòng rồi biến mất tại chỗ.
 
 <div class="kinh"><div class="kinh-head">Khuyên tìm Phật rồi biến mất - MA 166 ¶14-16</div><div class="kinh-body">
 <p class="han">尊者盧夷強耆復問彼天：「誰受持跋地羅帝偈及其義耶？」彼天答曰：「佛遊舍衛國，在勝林給孤獨園，彼受持跋地羅帝偈及其義也。比丘！可往面從世尊，善受持誦跋地羅帝偈及其義也。所以者何？跋地羅帝偈及其義者，有義有法，為梵行本，趣智、趣覺、趣於涅槃，族姓者至信、捨家、無家、學道，當以跋地羅帝偈及其義善受持誦。」彼天說如是，稽首尊者盧夷強耆足，繞三匝已，即彼處沒。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả lư di Cường-kỳ phục vấn bỉ thiên: “Thùy thọ trì Bạt-địa-la-đế kệ cập kỳ nghĩa da?” Bỉ thiên đáp viết: “Phật du Xá-vệ quốc, tại thắng lâm Cấp Cô Độc viên, bỉ thọ trì Bạt-địa-la-đế kệ cập kỳ nghĩa dã. Tỳ-kheo! Khả vãng diện tùng Thế Tôn, thiện thọ trì tụng Bạt-địa-la-đế kệ cập kỳ nghĩa dã. Sở dĩ giả hà? Bạt-địa-la-đế kệ cập kỳ nghĩa giả, hữu nghĩa hữu pháp, vi phạm hạnh bản, thú trí, thú giác, thú ư Niết-bàn, tộc tính giả chí tín, xả gia, vô gia, học đạo, đương dĩ Bạt-địa-la-đế kệ cập kỳ nghĩa thiện thọ trì tụng.” Bỉ thiên thuyết như thị, khể thủ tôn giả lư di Cường-kỳ túc, nhiễu tam táp dĩ, tức bỉ xứ một.</p>
 <p class="viet">Vậy thì ai thọ trì bài kệ Bạt-địa-la-đế và ý nghĩa của nó?<br>Thiên thần kia đáp:<br>“Đức Thế Tôn đang trú trong thành Vương xá này, tại Trúc lâm, vườn Ca-lan-đa. Chính Ngài thuộc bài kệ Bạt-địa-la-đế. Này Tỳ-kheo, thầy nên gặp Thế Tôn và từ Ngài mà ghi nhớ và thuộc kỹ, thọ trì bài kệ Bạt-địa-la-đế. Vì sao vậy? Vì bài kệ Bạt-địa-la-đế đó có pháp có nghĩa, là căn bản phạm hạnh, hướng đến trí tuệ, hướng đến giác ngộ, hướng đến Niết-bàn. Một thiện nam tử chí tín, lìa bỏ gia đình, sống không gia đình học đạo, cần phải khéo thọ trì đọc tụng bài kệ Bạt-địa-la-đế này.”<br>Thiên thần kia nói như vậy, và sau khi cúi đầu đảnh lễ dưới chân của Tôn giả Lô-di-cường-kỳ, nhiễu quanh Tôn giả ba vòng rồi biến mất khỏi chỗ đó.</p>
 <span class="kinh-cite">MA 166 - T26 0699a02–a11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma166/vi/tue_sy" target="_blank" rel="noopener">ma166/vi/tue_sy</a>)</span>
 </div></div>
@@ -67,16 +72,18 @@ Khi được hỏi vậy thì **ai** mới thọ trì được cả bài kệ l�
 
 <div class="kinh"><div class="kinh-head">Về Xá-vệ và đến thưa Phật - MA 166 ¶17-18</div><div class="kinh-body">
 <p class="han">天沒不久，於是，尊者盧夷強耆在釋中受夏坐訖。過三月已，補治衣竟，攝衣持鉢，往詣舍衛國，展轉進前，至舍衛國，住勝林給孤獨園。爾時，尊者盧夷強耆往詣佛所，稽首作禮，却坐一面，白曰：</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiên một bất cửu, ư thị, tôn giả lư di Cường-kỳ tại thích trung thọ hạ tọa ngật. Quá tam nguyệt dĩ, bổ trị y cánh, nhiếp y trì bát, vãng nghệ Xá-vệ quốc, triển chuyển tiến tiền, chí Xá-vệ quốc, trụ thắng lâm Cấp Cô Độc viên. Nhĩ thời, tôn giả lư di Cường-kỳ vãng nghệ Phật sở, khể thủ tác lễ, khước tọa nhất diện, bạch viết:</p>
 <p class="viet">Chẳng bao lâu sau khi vị thiên thần biến mất, Tôn giả Lô-di-cường-kỳ, ở giữa dòng họ Thích, ba tháng an cư mùa mưa đã qua, khâu vá y cũng đã xong, đắp y ôm bát đi vào nước Xá-vệ. Tôn giả lần hồi tiến về phía trước, đến nước Xá-vệ, trụ tại rừng Thắng, trong vườn Cấp cô độc.<br>Bấy giờ, Tôn giả Lô-di-cường-kỳ đi đến chỗ Đức Phật, cúi đầu đảnh lễ rồi ngồi một bên mà bạch Phật rằng:</p>
 <span class="kinh-cite">MA 166 - T26 0699a11–a15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma166/vi/tue_sy" target="_blank" rel="noopener">ma166/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Phật cho biết đó là thiên thần Ban-na
 
-Trước khi giảng, Phật hỏi Tôn giả có biết vị thiên thần ấy từ đâu đến và tên gì không. Tôn giả thưa không biết. Phật cho biết đó là thiên thần tên **Ban-na** (<span class="han">般那</span>), làm **tướng quân cõi trời Tam thập tam**. Theo cước chú của dịch giả, Ban-na chính là vị mà truyền thống Pāḷi gọi là Candana (xem mục [Đối chiếu](#đối-chiếu-các-tạng)).
+Trước khi giảng, Phật hỏi Tôn giả có biết vị thiên thần ấy từ đâu đến và tên gì không. Tôn giả thưa không biết. Phật cho biết đó là thiên thần tên **Ban-na** (<span class="han">般那</span> <span class="hanviet-inline">(bàn na)</span>), làm **tướng quân cõi trời Tam thập tam**. Theo cước chú của dịch giả, Ban-na chính là vị mà truyền thống Pāḷi gọi là Candana (xem mục [Đối chiếu](#đối-chiếu-các-tạng)).
 
 <div class="kinh"><div class="kinh-head">Thiên thần tên Ban-na - MA 166 ¶21-24</div><div class="kinh-body">
 <p class="han">於是，世尊問尊者盧夷強耆：「汝知彼天從何處來？彼天名何耶？」尊者盧夷強耆答曰：「世尊！我不知彼天從何處來，亦不知名也。」世尊告曰：「強耆！彼天子名般那，為三十三天軍將。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Thế Tôn vấn tôn giả lư di Cường-kỳ: “Nhữ tri bỉ thiên tùng hà xứ lai? Bỉ thiên danh hà da?” Tôn giả lư di Cường-kỳ đáp viết: “Thế Tôn! Ngã bất tri bỉ thiên tùng hà xứ lai, diệc bất tri danh dã.” Thế Tôn cáo viết: “Cường-kỳ! Bỉ thiên tử danh bàn na, vi tam thập tam thiên quân tương.</p>
 <p class="viet">Khi ấy, Đức Thế Tôn hỏi Tôn giả Lô-di-cường-kỳ rằng:<br>“Ngươi biết vị thiên thần kia từ đâu đến chăng? Vị thiên thần kia tên là gì chăng?”<br>Tôn giả Lô-di-cường-kỳ trả lời rằng:<br>“Bạch Đức Thế Tôn, con không biết vị thiên thần kia từ đâu tới, cũng không biết tên vị ấy là gì.”<br>Đức Thế Tôn bảo rằng:<br>“Này Cường-kỳ, vị thiên thần kia tên là Ban-na, làm tướng quân cõi trời Tam thập tam.</p>
 <span class="kinh-cite">MA 166 - T26 0699b18–b22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma166/vi/tue_sy" target="_blank" rel="noopener">ma166/vi/tue_sy</a>)</span>
 </div></div>
@@ -87,12 +94,14 @@ Nghe vậy, Tôn giả nắm lấy cơ hội, thưa rằng "nay thật đúng l�
 
 <div class="kinh"><div class="kinh-head">Lời thỉnh và Phật nhận lời - MA 166 ¶25-27</div><div class="kinh-body">
 <p class="han">彼時，尊者盧夷強耆白曰：「世尊！今正是時。善逝！今正是時。若世尊為諸比丘說跋地羅帝偈及其義者，諸比丘從世尊聞已，當善受持。」世尊告曰：「強耆！諦聽，善思念之，我當為汝廣說其義。」尊者盧夷強耆白曰：「唯然。當受教聽。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ thời, tôn giả lư di Cường-kỳ bạch viết: “Thế Tôn! Kim chính thị thời. Thiện Thệ! Kim chính thị thời. Nhược Thế Tôn vị chư Tỳ-kheo thuyết Bạt-địa-la-đế kệ cập kỳ nghĩa giả, chư Tỳ-kheo tùng Thế Tôn văn dĩ, đương thiện thọ trì.” Thế Tôn cáo viết: “Cường-kỳ! Đế thính, thiện tư niệm chi, ngã đương vị nhữ quảng thuyết kỳ nghĩa.” Tôn giả lư di Cường-kỳ bạch viết: “Duy nhiên. Đương thọ giáo thính.</p>
 <p class="viet">Lúc ấy, Tôn giả Lô-di-cường-kỳ bạch rằng:<br>“Bạch Thế Tôn, nay thật đúng lúc! Bạch Thiện Thệ, nay thật đúng lúc, nếu Thế Tôn nói cho các Tỳ-kheo nghe bài kệ Bạt-địa-la-đế và ý nghĩa của nó thì các Tỳ-kheo sau khi nghe xong sẽ khéo thọ trì.”<br>Đức Thế Tôn bảo rằng:<br>“Này Cường-kỳ, hãy nghe kỹ và suy nghĩ kỹ! Ta sẽ nói ý nghĩa bài kệ một cách rộng rãi cho ông nghe.”<br>Tôn giả Lô-di-cường-kỳ bạch rằng:<br>“Xin vâng, con xin chấp thuận lời dạy.</p>
 <span class="kinh-cite">MA 166 - T26 0699b22–b27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma166/vi/tue_sy" target="_blank" rel="noopener">ma166/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bài kệ do Phật đọc - MA 166 ¶27</div><div class="kinh-body">
 <p class="han">慎莫念過去，亦勿願未來，過去事已滅，未來復未至。現在所有法，彼亦當為思，念無有堅強，慧者覺如是。若作聖人行，孰知愁於死，我要不會彼，大苦災患終。如是行精勤，晝夜無懈怠，是故常當說，跋地羅帝偈。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thận mạc niệm quá khứ, diệc vật nguyện vị lai, quá khứ sự dĩ diệt, vị lai phục vị chí. Hiện tại sở hữu pháp, bỉ diệc đương vi tư, niệm vô hữu kiên cường, tuệ giả giác như thị. Nhược tác thánh nhân hành, thục tri sầu ư tử, ngã yếu bất hội bỉ, đại khổ tai hoạn chung. Như thị hành tinh cần, trú dạ vô giải đãi, thị cố thường đương thuyết, Bạt-địa-la-đế kệ.</p>
 <p class="viet">Cẩn thận, đừng nghĩ quá khứ;<br>Tương lai cũng chớ mong cầu.<br>Quá khứ đã qua, đã mất,<br>Tương lai chưa đến, còn xa.<br>Hiện tại những gì đang có<br>Thì nên quán sát suy tư.<br>Niệm niệm mong manh không chắc,<br>Người khôn biết vậy nên tu.<br>Nếu có làm theo hạnh Thánh,<br>Ai hay nỗi chết ưu sầu.<br>Nhất định tránh xa sự chết;<br>Hiểm nguy, khổ lớn dứt trừ.<br>Như vậy thực hành tinh tấn,<br>Ngày đêm không chút biếng lười.<br>Vì vậy phải thường tụng đọc<br>Bạt-địa-la-đế kệ này.</p>
 <span class="kinh-cite">MA 166 - T26 0699b29–0699c07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma166/vi/tue_sy" target="_blank" rel="noopener">ma166/vi/tue_sy</a>)</span>
 </div></div>
@@ -111,16 +120,18 @@ Truy niệm quá khứ là đem lòng **hoan lạc, ham muốn, đắm trước*
 
 <div class="kinh"><div class="kinh-head">Truy niệm quá khứ - MA 166 ¶28</div><div class="kinh-body">
 <p class="han">強耆！云何比丘念過去耶？若比丘樂過去色，欲、著、住，樂過去覺、想、行、識，欲、著、住，如是比丘念過去也。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cường-kỳ! Vân hà Tỳ-kheo niệm quá khứ da? Nhược Tỳ-kheo lạc quá khứ sắc, dục, trước, trụ, lạc quá khứ giác, tưởng, hành, thức, dục, trước, trụ, như thị Tỳ-kheo niệm quá khứ dã.</p>
 <p class="viet">Này Cường-kỳ, thế nào là Tỳ-kheo truy niệm quá khứ? Tỳ-kheo hoan lạc sắc quá khứ, ham muốn, đắm trước, an trú. Tỳ kheo hoan lạc thọ, tưởng, hành, thức quá khứ, ham muốn, đắm trước, an trú. Như vậy, đó là Tỳ-kheo truy niệm quá khứ.</p>
 <span class="kinh-cite">MA 166 - T26 0699c08–c10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma166/vi/tue_sy" target="_blank" rel="noopener">ma166/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 2. Không truy niệm quá khứ
 
-Vế đối lại chỉ thêm chữ **"không"**: cũng thấy năm uẩn quá khứ nhưng không hoan lạc, không ham muốn, không đắm trước, không an trú trong đó. *(Lưu ý: ở vế này, bản dịch Việt phần "thọ, tưởng, hành, thức" ghi "ham muốn, đắm trước, an trú" — rơi mất chữ "không"; nguyên văn Hán là* <span class="han">不欲、不著、不住</span> *— "không ham muốn, không đắm trước, không an trú".)*
+Vế đối lại chỉ thêm chữ **"không"**: cũng thấy năm uẩn quá khứ nhưng không hoan lạc, không ham muốn, không đắm trước, không an trú trong đó. *(Lưu ý: ở vế này, bản dịch Việt phần "thọ, tưởng, hành, thức" ghi "ham muốn, đắm trước, an trú" — rơi mất chữ "không"; nguyên văn Hán là* <span class="han">不欲、不著、不住</span> <span class="hanviet-inline">(bất dục, bất trước, bất trụ)</span> *— "không ham muốn, không đắm trước, không an trú".)*
 
 <div class="kinh"><div class="kinh-head">Không truy niệm quá khứ - MA 166 ¶29</div><div class="kinh-body">
 <p class="han">強耆！云何比丘不念過去？若比丘不樂過去色，不欲、不著、不住，不樂過去覺、想、行、識，不欲、不著、不住，如是比丘不念過去。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cường-kỳ! Vân hà Tỳ-kheo bất niệm quá khứ? Nhược Tỳ-kheo bất lạc quá khứ sắc, bất dục, bất trước, bất trụ, bất lạc quá khứ giác, tưởng, hành, thức, bất dục, bất trước, bất trụ, như thị Tỳ-kheo bất niệm quá khứ.</p>
 <p class="viet">Này Cường-kỳ, thế nào là Tỳ-kheo không truy niệm quá khứ? Tỳ-kheo không hoan lạc sắc quá khứ, không ham muốn, không đắm trước, không an trú. Tỳ kheo không hoan lạc thọ, tưởng, hành, thức quá khứ, ham muốn, đắm trước, an trú. Như vậy gọi là Tỳ-kheo không truy niệm quá khứ.</p>
 <span class="kinh-cite">MA 166 - T26 0699c10–c13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma166/vi/tue_sy" target="_blank" rel="noopener">ma166/vi/tue_sy</a>)</span>
 </div></div>
@@ -131,6 +142,7 @@ Chuyển sang tương lai, khuôn giữ nguyên nhưng đổi thì: hoan lạc, 
 
 <div class="kinh"><div class="kinh-head">Mong cầu tương lai - MA 166 ¶30</div><div class="kinh-body">
 <p class="han">強耆！云何比丘願未來耶？若比丘樂未來色，欲、著、住，樂未來覺、想、行、識，欲、著、住，如是比丘願未來也。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cường-kỳ! Vân hà Tỳ-kheo nguyện vị lai da? Nhược Tỳ-kheo lạc vị lai sắc, dục, trước, trụ, lạc vị lai giác, tưởng, hành, thức, dục, trước, trụ, như thị Tỳ-kheo nguyện vị lai dã.</p>
 <p class="viet">Này Cường-kỳ, thế nào là Tỳ-kheo mong cầu tương lai? Tỳ-kheo hoan lạc sắc ở tương lai, ham muốn, đắm trước, an trú. Tỳ kheo hoan lạc thọ, tưởng, hành, thức tương lai, ham muốn, đắm trước, an trú. Như vậy gọi là Tỳ-kheo mong cầu tương lai.</p>
 <span class="kinh-cite">MA 166 - T26 0699c13–c15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma166/vi/tue_sy" target="_blank" rel="noopener">ma166/vi/tue_sy</a>)</span>
 </div></div>
@@ -141,6 +153,7 @@ Vế "không" của tương lai: không hoan lạc, không ham muốn, không đ
 
 <div class="kinh"><div class="kinh-head">Không mong cầu tương lai - MA 166 ¶31</div><div class="kinh-body">
 <p class="han">強耆！云何比丘不願未來？若比丘不樂未來色，不欲、不著、不住，不樂未來覺、想、行、識，不欲、不著、不住，如是比丘不願未來。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cường-kỳ! Vân hà Tỳ-kheo bất nguyện vị lai? Nhược Tỳ-kheo bất lạc vị lai sắc, bất dục, bất trước, bất trụ, bất lạc vị lai giác, tưởng, hành, thức, bất dục, bất trước, bất trụ, như thị Tỳ-kheo bất nguyện vị lai.</p>
 <p class="viet">Này Cường-kỳ, sao gọi là Tỳ-kheo không mong cầu tương lai? Tỳ-kheo không hoan lạc sắc ở tương lai, không ham muốn, không đắm trước, không an trú. Không hoan lạc giác, tưởng, hành, thức tương lai, sẽ không ham muốn, không đắm trước, không an trúù. Như vậy gọi là Tỳ-kheo không mong cầu tương lai.</p>
 <span class="kinh-cite">MA 166 - T26 0699c15–c18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma166/vi/tue_sy" target="_blank" rel="noopener">ma166/vi/tue_sy</a>)</span>
 </div></div>
@@ -151,6 +164,7 @@ Vế "không" của tương lai: không hoan lạc, không ham muốn, không đ
 
 <div class="kinh"><div class="kinh-head">Chấp thủ pháp hiện tại - MA 166 ¶32</div><div class="kinh-body">
 <p class="han">強耆！云何比丘受現在法？若比丘樂現在色，欲、著、住，樂現在覺、想、行、識，欲、著、住，如是比丘受現在法。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cường-kỳ! Vân hà Tỳ-kheo thọ hiện tại pháp? Nhược Tỳ-kheo lạc hiện tại sắc, dục, trước, trụ, lạc hiện tại giác, tưởng, hành, thức, dục, trước, trụ, như thị Tỳ-kheo thọ hiện tại pháp.</p>
 <p class="viet">Này Cường-kỳ, thế nào gọi là Tỳ-kheo chấp thủ pháp hiện tại? Tỳ-kheo hoan lạc sắc ở hiện tại, ham muốn, đắm trước, an trú. Hoan lạc thọ, tưởng, hành, thức ở hiện tại, ham muốn, đắm trước, an trú. Như vậy gọi là Tỳ-kheo chấp thọ pháp hiện tại.</p>
 <span class="kinh-cite">MA 166 - T26 0699c18–c21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma166/vi/tue_sy" target="_blank" rel="noopener">ma166/vi/tue_sy</a>)</span>
 </div></div>
@@ -161,6 +175,7 @@ Vế cuối khép lại: không hoan lạc, không ham muốn, không đắm tr�
 
 <div class="kinh"><div class="kinh-head">Không chấp thọ pháp hiện tại - MA 166 ¶33</div><div class="kinh-body">
 <p class="han">強耆！云何比丘不受現在法？若比丘不樂現在色，不欲、不著、不住，不樂現在覺、想、行、識，不欲、不著、不住，如是比丘不受現在法。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cường-kỳ! Vân hà Tỳ-kheo bất thọ hiện tại pháp? Nhược Tỳ-kheo bất lạc hiện tại sắc, bất dục, bất trước, bất trụ, bất lạc hiện tại giác, tưởng, hành, thức, bất dục, bất trước, bất trụ, như thị Tỳ-kheo bất thọ hiện tại pháp.</p>
 <p class="viet">Này Cường-kỳ, thế nào gọi là Tỳ-kheo không chấp thọ pháp hiện tại? Tỳ-kheo không hoan lạc sắc ở hiện tại, không ham muốn, không đắm trước, không an trúù. Không hoan lạc thọ, tưởng, hành, thức ở hiện tại, không ham muốn, không đắm trước, không an trú. Như vậy gọi là Tỳ-kheo không chấp thọ pháp hiện tại.</p>
 <span class="kinh-cite">MA 166 - T26 0699c21–c24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma166/vi/tue_sy" target="_blank" rel="noopener">ma166/vi/tue_sy</a>)</span>
 </div></div>
@@ -179,6 +194,7 @@ Kinh khép lại bằng câu quen thuộc của Trung A-hàm: Phật thuyết xo
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MA 166 ¶34</div><div class="kinh-body">
 <p class="han">佛說如是。尊者盧夷強耆及諸比丘，聞佛所說，歡喜奉行。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Tôn giả lư di Cường-kỳ cập chư Tỳ-kheo, văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy. Tôn giả Lô-di-cường-kỳ và các Tỳ-kheo nghe Phật thuyết, hoan hỷ phụng hành.</p>
 <span class="kinh-cite">MA 166 - T26 0699c24–c25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma166/vi/tue_sy" target="_blank" rel="noopener">ma166/vi/tue_sy</a>)</span>
 </div></div>
@@ -201,13 +217,13 @@ Theo danh mục bản song song của SuttaCentral, MA166 có **một bản Pā�
 
 | Điểm | MA166 (Hán) | MN134 (Pāḷi) |
 |---|---|---|
-| Vị trời | Ban-na (<span class="han">般那</span>), tướng quân cõi Tam thập tam thiên | [Candana](/tra-cuu/candana/), một thiên tử được khen chăm nghe pháp |
+| Vị trời | Ban-na (<span class="han">般那</span> <span class="hanviet-inline">(bàn na)</span>), tướng quân cõi Tam thập tam thiên | [Candana](/tra-cuu/candana/), một thiên tử được khen chăm nghe pháp |
 | Nơi Phật giảng kệ lần đầu | Vương xá, Trúc lâm (vườn Ca-lan-đa) | Cõi Tam thập tam thiên, dưới cây Pārichattaka, trên đá Paṇḍukambala |
 | Phần hiện tại trong biệt thuyết | giữ nguyên khuôn hoan lạc năm uẩn | đổi sang hai mươi cách chấp ngã ([thân kiến](/tra-cuu/than-kien/)) |
 | Lời thuật lại của Tôn giả cho Phật | chép đầy đủ, lặp nguyên văn | rút gọn bằng "…pe…" |
 | Lời kệ | 16 câu (vd "Nếu có làm theo hạnh Thánh / Ai hay nỗi chết ưu sầu") | 16 dòng (vd "Hôm nay nhiệt tâm làm / Ai biết chết ngày mai") |
 
-Theo cước chú của dịch giả Tuệ Sỹ, thiên thần **Ban-na** (<span class="han">般那</span>) trong bản Hán được đồng nhất với **Candana** của bản Pāḷi — cùng một nhân vật, chỉ khác cách phiên âm; cước chú này dẫn theo *Dictionary of Pāḷi Proper Names* (nguồn thứ cấp, **chưa đối chiếu bản gốc** tiếng Anh). Điểm khác cốt lõi về giáo lý là cách xử lý thời hiện tại: bản Hán coi "chấp thủ hiện tại" vẫn là lòng hoan lạc – đắm trước năm uẩn, trong khi bản Pāḷi mổ xẻ nó thành hai mươi cách chấp ngã. Ngoài MN134, danh mục SuttaCentral cho MA166 **không liệt kê** bản tương đương nào khác trong các tạng đã tra.
+Theo cước chú của dịch giả Tuệ Sỹ, thiên thần **Ban-na** (<span class="han">般那</span> <span class="hanviet-inline">(bàn na)</span>) trong bản Hán được đồng nhất với **Candana** của bản Pāḷi — cùng một nhân vật, chỉ khác cách phiên âm; cước chú này dẫn theo *Dictionary of Pāḷi Proper Names* (nguồn thứ cấp, **chưa đối chiếu bản gốc** tiếng Anh). Điểm khác cốt lõi về giáo lý là cách xử lý thời hiện tại: bản Hán coi "chấp thủ hiện tại" vẫn là lòng hoan lạc – đắm trước năm uẩn, trong khi bản Pāḷi mổ xẻ nó thành hai mươi cách chấp ngã. Ngoài MN134, danh mục SuttaCentral cho MA166 **không liệt kê** bản tương đương nào khác trong các tạng đã tra.
 
 ## Tra cứu trong bài
 
