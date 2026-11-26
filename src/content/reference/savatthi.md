@@ -3,6 +3,8 @@ term: "Sāvatthī (Xá-vệ)"
 type: dia-danh
 summary: "Kinh đô nước Kosala; nơi có Kỳ Viên tịnh xá, bối cảnh nhiều bài kinh."
 posts:
+  - slug: "a-di-da-01-cuc-lac-t366"
+    title: "Kinh A-di-đà (T366) - Bài 1: Cõi Cực Lạc và danh hiệu A-di-đà"
   - slug: "kim-cang-bat-nha-01-phap-hoi-t235"
     title: "Kinh Kim Cang Bát-nhã (T235) - Bài 1: Pháp hội và câu hỏi an trụ tâm"
   - slug: "sa236-kinh-thanh-tinh-khat-thuc-tru"

@@ -4,6 +4,14 @@ type: thuat-ngu
 aliases: ["Prajñā","Paññā","般若","trí tuệ","Bát nhã"]
 summary: "Phiên âm Hán của Sanskrit prajñā (Pāḷi paññā) — trí tuệ thấy rõ thực tướng các pháp; trong Đại Thừa là “Bát-nhã Ba-la-mật”, trí tuệ đưa qua bờ bên kia, trung tâm của hệ kinh Bát-nhã."
 posts:
+  - slug: "kim-cang-bat-nha-05-nhu-mong-huyen-t235"
+    title: "Kinh Kim Cang Bát-nhã (T235) - Bài 5: Như mộng, như huyễn"
+  - slug: "kim-cang-bat-nha-04-cuu-canh-vo-nga-t235"
+    title: "Kinh Kim Cang Bát-nhã (T235) - Bài 4: Không có pháp gọi là Bồ-tát"
+  - slug: "kim-cang-bat-nha-03-tho-tri-nhan-nhuc-t235"
+    title: "Kinh Kim Cang Bát-nhã (T235) - Bài 3: Thọ trì kinh và nhẫn nhục ba-la-mật"
+  - slug: "kim-cang-bat-nha-02-chiec-be-vo-tru-t235"
+    title: "Kinh Kim Cang Bát-nhã (T235) - Bài 2: Chiếc bè và tâm không chỗ trụ"
   - slug: "bat-nha-tam-kinh-t251"
     title: "Bát-nhã Ba-la-mật-đa Tâm Kinh (T251, Huyền Trang dịch)"
   - slug: "kim-cang-bat-nha-01-phap-hoi-t235"

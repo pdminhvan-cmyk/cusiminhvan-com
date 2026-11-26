@@ -188,6 +188,10 @@ Với người tại gia, có thể bắt đầu nhỏ: sau một việc làm t�
 - [Đại Thừa](/tra-cuu/dai-thua/)
 - [Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
 
+## Đọc tiếp
+
+- Bài sau: [Kinh Kim Cang - Bài 2: Chiếc bè và tâm không chỗ trụ](/blog/kim-cang-bat-nha-02-chiec-be-vo-tru-t235/)
+
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T08, no. 235, 金剛般若波羅蜜經, 姚秦 鳩摩羅什譯, p. 748c20–749a25 — <a href="https://cbetaonline.dila.edu.tw/zh/T0235_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0235_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
