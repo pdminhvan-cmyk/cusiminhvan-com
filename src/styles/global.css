@@ -208,3 +208,33 @@ img { max-width: 100%; height: auto; }
   .nav-links { flex: 1 1 auto; min-width: 0; flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; white-space: nowrap; }
   .nav-links::-webkit-scrollbar { display: none; }
 }
+
+/* === Kinh Dai Thua: the bo kinh + trang bo === */
+.series-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.4rem}
+.series-card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;color:var(--fg);transition:transform .2s,box-shadow .2s}
+.series-card:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(0,0,0,.08)}
+.series-card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.series-card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.series-card h3{margin:0;font-size:1.2rem}
+.series-han{font-family:"MS Song","Noto Serif SC",serif;color:var(--accent);font-size:.95rem;letter-spacing:.05em}
+.series-han-lg{font-size:1.3rem;margin:.2rem 0}
+.series-meta{color:var(--fg-soft);font-size:.88rem;line-height:1.5}
+.series-go{margin-top:auto;padding-top:8px;color:var(--accent);font-weight:600;font-size:.92rem}
+.series-crumb{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:.92rem;margin-bottom:12px;color:var(--fg-soft)}
+.series-toc{list-style:none;padding:0;margin:0 auto 2.2rem;max-width:820px;background:var(--card);border:1px solid var(--border);border-radius:14px;columns:2;column-gap:24px;padding:14px 18px}
+.series-toc li{break-inside:avoid}
+.series-toc a{display:flex;gap:10px;padding:7px 0;color:var(--fg);font-size:.93rem;line-height:1.4;border-bottom:1px dashed var(--border)}
+.series-toc a:hover{color:var(--accent)}
+.series-toc-n{flex:0 0 1.8em;color:var(--accent);font-weight:700;text-align:right}
+.series-nav{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;margin-top:2.4rem}
+.series-nav a{border:1px solid var(--border);border-radius:12px;padding:10px 14px;background:var(--card);color:var(--fg);font-size:.92rem;line-height:1.35}
+.series-nav a:hover{border-color:var(--accent)}
+.series-nav small{display:block;color:var(--accent);font-weight:600}
+.series-next{text-align:right}
+.series-all{text-align:center;white-space:nowrap}
+@media (max-width:700px){
+  .series-toc{columns:1}
+  .series-nav{grid-template-columns:1fr 1fr}
+  .series-all{grid-column:1/-1;grid-row:2}
+  .series-nav>span{display:none}
+}

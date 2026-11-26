@@ -3,6 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PostCard from '../../../components/PostCard.astro';
 import { allSubcategories, bySuttaOrder } from '../../../config';
 import { getCollection } from 'astro:content';
+import { groupDaiThua, translatorOf } from '../../../lib/daithua';
 
 export async function getStaticPaths() {
   return allSubcategories.map((s) => ({ params: { sub: s.slug }, props: { sub: s } }));
@@ -11,6 +12,7 @@ const { sub } = Astro.props;
 const posts = (await getCollection('blog', ({ data }) => !data.draft))
   .filter((p) => p.data.subcategory === sub.slug)
   .sort(bySuttaOrder);
+const groups = sub.slug === 'kinh-dai-thua' ? groupDaiThua(posts) : null;
 ---
 <BaseLayout title={sub.name} description={sub.desc} image={`/images/categories/${sub.slug}-hero.jpg`}>
   <section class="section container">
@@ -22,7 +24,19 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
     <div class="filter">
       <a href="/blog/category/kinh-dien/">← Tam Tạng Thánh Điển</a>
     </div>
-    {posts.length > 0 ? (
+    {groups ? (
+      <div class="series-grid">{groups.map((g) => (
+        <a class="series-card" href={`/blog/kinh-dai-thua/${g.slug}/`}>
+          {g.posts[0].data.heroImage && <img src={g.posts[0].data.heroImage} alt={g.name} width="400" height="225" loading="lazy" decoding="async" />}
+          <div class="series-card-body">
+            <div class="series-han">{g.han}</div>
+            <h3>{g.name}</h3>
+            <div class="series-meta"><strong>{g.posts.length}</strong> {g.unit === 'kinh' ? 'kinh' : 'bài'}{g.unit !== 'kinh' && translatorOf(g.posts[0].data.source) ? ` · ${translatorOf(g.posts[0].data.source)}` : ''}</div>
+            <span class="series-go">Xem mục lục →</span>
+          </div>
+        </a>
+      ))}</div>
+    ) : posts.length > 0 ? (
       <div class="post-cards">{posts.map((post) => <PostCard post={post} />)}</div>
     ) : (
       <p class="sub" style="text-align:center">Chưa có bài trong mục này…</p>

@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PostCard from '../../../components/PostCard.astro';
+import { getCollection } from 'astro:content';
+import { groupDaiThua, translatorOf } from '../../../lib/daithua';
+
+export async function getStaticPaths() {
+  const posts = (await getCollection('blog', ({ data }) => !data.draft)).filter((p) => p.data.subcategory === 'kinh-dai-thua');
+  const groups = groupDaiThua(posts);
+  return groups.map((g, i) => ({
+    params: { bo: g.slug },
+    props: { g, prev: groups[i - 1] ?? null, next: groups[i + 1] ?? null, idx: i + 1, total: groups.length },
+  }));
+}
+const { g, prev, next, idx, total } = Astro.props;
+const tr = translatorOf(g.posts[0].data.source);
+const desc = `${g.name} (${g.han}) — ${g.posts.length} ${g.unit === 'kinh' ? 'kinh' : 'bài'} trên Cư Sĩ Minh Văn: nguyên văn Hán, phiên âm, bản Việt và giải thích.${tr ? ' ' + tr + '.' : ''}`;
+---
+<BaseLayout title={g.name} description={desc} image={g.posts[0].data.heroImage}>
+  <section class="section container">
+    <nav class="series-crumb"><a href="/blog/subcategory/kinh-dai-thua/">← Tất cả bộ Kinh Đại Thừa</a><span>Bộ {idx}/{total}</span></nav>
+    <div class="section-head">
+      <div class="eyebrow">Kinh Đại Thừa</div>
+      <h2>{g.name}</h2>
+      <p class="series-han series-han-lg">{g.han}</p>
+      <p class="sub">{g.posts.length} {g.unit === 'kinh' ? 'kinh' : 'bài'}{tr && g.unit !== 'kinh' ? ` · ${tr}` : ''}</p>
+    </div>
+    <ol class="series-toc">
+      {g.posts.map((p, i) => (
+        <li><a href={`/blog/${p.slug}/`}><span class="series-toc-n">{i + 1}</span><span>{p.data.title}</span></a></li>
+      ))}
+    </ol>
+    <div class="post-cards">{g.posts.map((post) => <PostCard post={post} />)}</div>
+    <nav class="series-nav">
+      {prev ? <a class="series-prev" href={`/blog/kinh-dai-thua/${prev.slug}/`}><small>← Bộ trước</small>{prev.name}</a> : <span></span>}
+      <a class="series-all" href="/blog/subcategory/kinh-dai-thua/">Danh sách bộ kinh</a>
+      {next ? <a class="series-next" href={`/blog/kinh-dai-thua/${next.slug}/`}><small>Bộ sau →</small>{next.name}</a> : <span></span>}
+    </nav>
+  </section>
+</BaseLayout>
