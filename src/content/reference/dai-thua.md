@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["Mahāyāna","大乘","Đại thừa"]
 summary: "“Cỗ xe lớn” — truyền thống Phật giáo đặt lý tưởng Bồ-tát (cầu giác ngộ để độ tất cả chúng sinh) làm trung tâm; kinh điển gồm hệ Bát-nhã, Pháp Hoa, Hoa Nghiêm, Tịnh Độ…"
 posts:
+  - slug: "di-giao-loi-day-cuoi-t389"
+    title: "Kinh Di Giáo (T389) - Lời dạy cuối cùng của Đức Phật"
   - slug: "pho-hien-hanh-nguyen-t293"
     title: "Phẩm Phổ Hiền Hạnh Nguyện (T293, quyển 40) - Mười đại nguyện của Bồ-tát Phổ Hiền"
   - slug: "a-di-da-01-cuc-lac-t366"

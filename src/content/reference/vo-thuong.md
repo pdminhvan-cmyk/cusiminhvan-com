@@ -3,6 +3,8 @@ term: "Vô thường (anicca)"
 type: thuat-ngu
 summary: "Mọi sự vật, hiện tượng đều luôn biến đổi, không cố định. Một trong ba đặc tướng của vạn pháp."
 posts:
+  - slug: "di-giao-loi-day-cuoi-t389"
+    title: "Kinh Di Giáo (T389) - Lời dạy cuối cùng của Đức Phật"
   - slug: "sa276-kinh-nan-da-thuyet-phap"
     title: "SA276 - Kinh Nan-đà Thuyết Pháp (Tạp A-hàm 276, tương đương MN146)"
   - slug: "sa58-kinh-am-can"
