@@ -1,0 +1,142 @@
+---
+title: "Phẩm Phổ Môn - Kinh Pháp Hoa phẩm 25 (T262, Cưu-ma-la-thập dịch)"
+description: "Vì sao Bồ-tát tên là Quán Thế Âm? Phẩm Phổ Môn kể việc xưng danh thoát nạn, lìa tham sân si và ứng hiện nhiều thân để nói pháp. Hán CBETA, bản dịch HT. Thích Trí Tịnh và giải thích từng đoạn."
+pubDate: 2026-11-26T02:20:00-06:00
+category: "kinh-dien"
+subcategory: "kinh-dai-thua"
+tags: ["kinh đại thừa", "pháp hoa", "phổ môn", "t262", "quán thế âm", "cưu-ma-la-thập", "thích trí tịnh", "vô úy thí"]
+work: "Diệu Pháp Liên Hoa Kinh (妙法蓮華經) - phẩm 25"
+heroImage: "/images/posts/dai-thua-pho-mon-hero-v1.webp"
+heroAlt: "Phẩm Phổ Môn — chữ Hán 觀世音菩薩普門品, nhãn Đại Thừa"
+source: "CBETA, T09, no. 262 (Cưu-ma-la-thập dịch; kệ tụng: Xà-na-quật-đa) · Bản Việt HT. Thích Trí Tịnh"
+draft: false
+---
+
+> **Tóm tắt nhanh:** <span class="han">觀世音菩薩普門品</span> <span class="hanviet-inline">(Quán Thế Âm Bồ-tát Phổ Môn phẩm)</span> là phẩm thứ 25 của [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/) — phẩm được tụng riêng nhiều nhất trong chùa Việt. Bồ-tát Vô Tận Ý hỏi vì sao [Bồ-tát](/tra-cuu/bo-tat/) [Quán Thế Âm](/tra-cuu/quan-the-am/) có tên ấy. Đức Phật đáp: chúng sinh gặp khổ nạn mà một lòng xưng danh, Bồ-tát liền "quán âm thanh ấy" và họ được thoát; ai nhiều tham, sân, si mà thường niệm kính Bồ-tát thì được lìa; và Bồ-tát hiện nhiều thân khác nhau — thân Phật, Duyên giác, Thanh văn, Phạm vương… — tùy người cần thân nào để được độ. "Phổ môn" là cửa mở khắp mọi phía.
+
+## Bối cảnh
+
+[Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/) (*Saddharmapuṇḍarīka*, "Hoa sen Chánh pháp") là một trong những kinh nền tảng của [Đại Thừa](/tra-cuu/dai-thua/) ở Đông Á. Bản Hán phổ biến là *Diệu Pháp Liên Hoa Kinh* (<span class="han">妙法蓮華經</span>) do [Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/) dịch năm 406, số **T262** trong Đại Chánh tạng (tập 9).
+
+Phẩm Phổ Môn trong T262 có một lịch sử văn bản đáng chú ý: phần văn xuôi (trường hàng) là của Cưu-ma-la-thập, còn phần **kệ tụng** (trùng tụng) ở cuối phẩm vốn không có trong bản dịch của ngài, được bổ sung từ bản dịch của Xà-na-quật-đa (<span class="han">闍那崛多</span>, Jñānagupta) đời Tùy. Đầu phẩm trong bản CBETA ghi rõ: <span class="han">姚秦三藏法師鳩摩羅什譯長行，隋北天竺沙門闍那崛多譯重頌</span>. Phẩm này còn được lưu hành như một kinh riêng, gọi là "Quán Âm kinh" hay "Phổ Môn kinh".
+
+Bản Việt trích dưới đây là của **HT. Thích Trí Tịnh**, dịch từ T262. Mỗi khối trích ghi rõ xuất xứ bản dịch. Phẩm Phổ Môn không có bản Phạn được dẫn ở đây: bài này chỉ dùng Hán và Việt.
+
+## Vì sao gọi là Quán Thế Âm
+
+<div class="kinh"><div class="kinh-head">Nhân duyên tên gọi - T262 phẩm 25 ¶1</div><div class="kinh-body">
+<p class="han">爾時，無盡意菩薩即從座起，偏袒右肩，合掌向佛而作是言：世尊！觀世音菩薩以何因緣名觀世音？佛告無盡意菩薩：善男子！若有無量百千萬億眾生受諸苦惱，聞是觀世音菩薩，一心稱名，觀世音菩薩即時觀其音聲，皆得解脫。若有持是觀世音菩薩名者，設入大火，火不能燒，由是菩薩威神力故。若為大水所漂，稱其名號，即得淺處。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Vô Tận Ý Bồ-tát tức tùng tọa khởi, thiên đản hữu kiên, hợp chưởng hướng Phật nhi tác thị ngôn: Thế Tôn! Quán Thế Âm Bồ-tát dĩ hà nhân duyên danh Quán Thế Âm? Phật cáo Vô Tận Ý Bồ-tát: Thiện nam tử! Nhược hữu vô lượng bách thiên vạn ức chúng sinh thọ chư khổ não, văn thị Quán Thế Âm Bồ-tát, nhất tâm xưng danh, Quán Thế Âm Bồ-tát tức thời quán kỳ âm thanh, giai đắc giải thoát. Nhược hữu trì thị Quán Thế Âm Bồ-tát danh giả, thiết nhập đại hỏa, hỏa bất năng thiêu, do thị Bồ-tát uy thần lực cố. Nhược vi đại thủy sở phiêu, xưng kỳ danh hiệu, tức đắc thiển xứ.</p>
+<p class="viet">Lúc bấy giờ, Ngài Vô Tận Ý Bồ tát liền từ chỗ ngồi đứng dậy trịch áo bày vai hữu, chấp tay hướng Phật mà bạch rằng:</p>
+<p class="viet">Thế Tôn! Ngài Quán Thế Âm Bồ tát do nhân duyên gì mà tên là Quán Thế Âm?</p>
+<p class="viet">Phật bảo ngài Vô Tận Ý Bồ tát:</p>
+<p class="viet">Thiện nam tử! Nếu có vô lượng trăm nghìn muôn ức chúng sanh chịu các khổ não, nghe Quán Thế Âm Bồ tát này một lòng xưng danh.</p>
+<p class="viet">Quán Thế Âm Bồ tát tức thì xem xét tiếng tăm kia, đều được giải thoát.</p>
+<p class="viet">Nếu có người trì danh hiệu Quán Thế Âm Bồ tát này, dầu vào trong lửa lớn, lửa chẳng cháy được, vì do sức uy thần của Bồ tát này được như vậy.</p>
+<p class="viet">Nếu bị nước lớn làm trôi, xưng danh hiệu Bồ tát này liền được chỗ cạn.</p>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 56c03–c11 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">daithua.com</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
+</div></div>
+
+Tên <span class="han">觀世音</span> gồm ba chữ: *quán* (nhìn sâu, lắng nghe), *thế* (cõi đời), *âm* (âm thanh). Câu trả lời của Phật giải thích tên ấy trực tiếp: chúng sinh khổ não **xưng danh**, Bồ-tát **quán âm thanh** ấy, họ được **giải thoát**. Điều đáng để ý là động từ "quán" được dùng cho âm thanh — người ta thường "nghe" tiếng, còn ở đây tiếng kêu khổ được "nhìn thấu". Nhiều nhà chú giải đọc đó là sự lắng nghe trọn vẹn, không chỉ bằng tai.
+
+Phần đầu phẩm kể ra nhiều nạn: lửa lớn, nước cuốn, gió đen thổi thuyền vào nước quỷ La-sát, dao gậy, gông cùm, giặc cướp. Truyền thống chú giải Đông Á có hai lối đọc song song. Một là đọc theo nghĩa đen, như lời hứa về sự che chở — đó là niềm tin của nhiều thế hệ Phật tử. Hai là đọc như hình ảnh của tâm: lửa là sân hận, nước là tham ái, gông cùm là những ràng buộc ta tự mang. Hai lối đọc không loại trừ nhau; điểm chung là chữ **"nhất tâm"** — một lòng — đứng trước việc xưng danh.
+
+## Vô úy thí: bố thí sự không sợ hãi
+
+<div class="kinh"><div class="kinh-head">Đoàn thương nhân gặp giặc - T262 phẩm 25 ¶2</div><div class="kinh-body">
+<p class="han">若三千大千國土滿中怨賊，有一商主將諸商人，齎持重寶經過嶮路。其中一人作是唱言：諸善男子！勿得恐怖！汝等應當一心稱觀世音菩薩名號。是菩薩能以無畏施於眾生。汝等若稱名者，於此怨賊當得解脫。眾商人聞，俱發聲言：南無觀世音菩薩。稱其名故，即得解脫。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược tam thiên đại thiên quốc thổ mãn trung oán tặc, hữu nhất thương chủ tương chư thương nhân, tê trì trọng bảo kinh quá hiểm lộ. Kỳ trung nhất nhân tác thị xướng ngôn: Chư thiện nam tử! Vật đắc khủng bố! Nhữ đẳng ưng đương nhất tâm xưng Quán Thế Âm Bồ-tát danh hiệu. Thị Bồ-tát năng dĩ vô úy thí ư chúng sinh. Nhữ đẳng nhược xưng danh giả, ư thử oán tặc đương đắc giải thoát. Chúng thương nhân văn, câu phát thanh ngôn: Nam-mô Quán Thế Âm Bồ-tát. Xưng kỳ danh cố, tức đắc giải thoát.</p>
+<p class="viet">Nếu kẻ oán tặc đầy trong cõi Tam thiên Đại thiên, có một vị thương chủ dắt các người buôn đem theo nhiều của báu, trải qua nơi đường hiểm trở, trong đó có một người xướng rằng:</p>
+<p class="viet">Các Thiện nam tử! Chớ nên sợ sệt, các ông nên phải một lòng xưng danh hiệu Quán Thế Âm Bồ tát, vị Bồ tát đó hay đem pháp vô úy thí cho chúng sanh, các ông nếu xưng danh hiệu thì sẽ được thoát khỏi oán tặc nầy.</p>
+<p class="viet">Các người buôn nghe rồi, đều lên tiếng xưng rằng:</p>
+<p class="viet">Nam Mô Quán Thế Âm Bồ Tát!</p>
+<p class="viet">Vì xưng danh hiệu Bồ tát nên liền được thoát khỏi.</p>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 56c22–c29 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">daithua.com</a>)</span>
+</div></div>
+
+Đoạn này có một chi tiết hay bị bỏ qua: người đứng ra trấn an cả đoàn là **một người trong đoàn**, không phải Bồ-tát hiện ra. Người ấy nói hai điều — "chớ sợ" và "hãy một lòng xưng danh" — và cả đoàn cùng cất tiếng. Câu chuyện vì vậy cũng là hình ảnh một cộng đồng giữ được bình tĩnh nhờ một người vững tâm.
+
+Chữ quan trọng nhất ở đây là **vô úy thí** (<span class="han">無畏施</span>): bố thí sự không sợ hãi. Trong ba loại bố thí mà các kinh luận Đại Thừa hay nhắc — tài thí (của cải), pháp thí (giáo pháp), vô úy thí — đây là loại gắn với Quán Thế Âm. Vì thế Bồ-tát còn được gọi là "Thí Vô Úy giả" (người ban sự không sợ). Với người học Phật, đây là một việc có thể làm được: có mặt bên người đang hoảng sợ, giữ cho mình vững để người khác bớt sợ.
+
+## Lìa tham, sân, si
+
+<div class="kinh"><div class="kinh-head">Ba độc - T262 phẩm 25 ¶3</div><div class="kinh-body">
+<p class="han">無盡意！觀世音菩薩摩訶薩威神之力，巍巍如是。若有眾生多於婬欲，常念恭敬觀世音菩薩，便得離欲。若多瞋恚，常念恭敬觀世音菩薩，便得離瞋。若多愚癡，常念恭敬觀世音菩薩，便得離癡。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vô Tận Ý! Quán Thế Âm Bồ-tát ma-ha-tát uy thần chi lực, nguy nguy như thị. Nhược hữu chúng sinh đa ư dâm dục, thường niệm cung kính Quán Thế Âm Bồ-tát, tiện đắc ly dục. Nhược đa sân khuể, thường niệm cung kính Quán Thế Âm Bồ-tát, tiện đắc ly sân. Nhược đa ngu si, thường niệm cung kính Quán Thế Âm Bồ-tát, tiện đắc ly si.</p>
+<p class="viet">Vô Tận Ý! Quán Thế Âm Bồ tát sức oai thần to lớn như thế.</p>
+<p class="viet">Nếu có chúng sanh nào nhiều lòng dâm dục, thường cung kính niệm Quán Thế Âm Bồ tát, liền được ly dục.</p>
+<p class="viet">Nếu người nhiều giận hờn, thường cung kính niệm Quán Thế Âm Bồ tát, liền được lìa lòng giận.</p>
+<p class="viet">Nếu người nhiều ngu si, thường cung kính niệm Quán Thế Âm Bồ tát, liền được lìa ngu si.</p>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 56c29–57a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">daithua.com</a>)</span>
+</div></div>
+
+Sau các nạn bên ngoài, kinh chuyển vào trong: dâm dục (tham), sân hận, ngu si — ba gốc rễ bất thiện mà kinh điển mọi truyền thống đều nói đến. Chữ dùng ở đây là "thường niệm cung kính" (<span class="han">常念恭敬</span>): không phải xưng danh một lần lúc nguy cấp, mà là một sự nhớ nghĩ đều đặn, kèm lòng kính.
+
+Có thể hiểu cơ chế này một cách giản dị: khi tâm thường hướng về một hình ảnh của lòng từ bi lắng nghe, chỗ cho tham, sân, si chiếm giữ hẹp lại. Đây cũng là chỗ phẩm Phổ Môn gặp giáo lý chung của đạo Phật — giải thoát cuối cùng là giải thoát khỏi phiền não trong tâm.
+
+## Ứng hiện nhiều thân để nói pháp
+
+<div class="kinh"><div class="kinh-head">Phổ môn thị hiện - T262 phẩm 25 ¶4</div><div class="kinh-body">
+<p class="han">無盡意菩薩白佛言：世尊！觀世音菩薩云何遊此娑婆世界？云何而為眾生說法？方便之力，其事云何？佛告無盡意菩薩：善男子！若有國土眾生應以佛身得度者，觀世音菩薩即現佛身而為說法；應以辟支佛身得度者，即現辟支佛身而為說法；應以聲聞身得度者，即現聲聞身而為說法；</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vô Tận Ý Bồ-tát bạch Phật ngôn: Thế Tôn! Quán Thế Âm Bồ-tát vân hà du thử Ta-bà thế giới? Vân hà nhi vị chúng sinh thuyết pháp? Phương tiện chi lực, kỳ sự vân hà? Phật cáo Vô Tận Ý Bồ-tát: Thiện nam tử! Nhược hữu quốc thổ chúng sinh ưng dĩ Phật thân đắc độ giả, Quán Thế Âm Bồ-tát tức hiện Phật thân nhi vị thuyết pháp; ưng dĩ Bích-chi Phật thân đắc độ giả, tức hiện Bích-chi Phật thân nhi vị thuyết pháp; ưng dĩ Thanh văn thân đắc độ giả, tức hiện Thanh văn thân nhi vị thuyết pháp;</p>
+<p class="viet">Ngài Vô Tận Ý Bồ tát bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Quán Thế Âm Bồ tát dạo đi trong cõi Ta Bà như thế nào?</p>
+<p class="viet">Sức phương tiện đó như thế nào?</p>
+<p class="viet">Phật bảo Vô Tận Ý Bồ tát:</p>
+<p class="viet">Thiện nam tử! Nếu có chúng sanh trong quốc độ nào đáng dùng thân Phật được độ thoát thời Quán Thế Âm Bồ tát liền hiện thân Phật vì đó nói pháp.</p>
+<p class="viet">Người đáng dùng thân Duyên giác được độ thoát, liền hiện thân Duyên giác mà vì đó nói pháp.</p>
+<p class="viet">Người đáng dùng thân Thanh văn được độ thoát, liền hiện thân Thanh văn mà vì đó nói pháp.</p>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 57a20–a26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép; trích đến thân Thanh văn) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">daithua.com</a>) — bản đăng tại nguồn này không có câu tương ứng với vế Hán <span class="han">云何而為眾生說法</span> ("vì chúng sinh nói pháp như thế nào"); giữ nguyên theo nguồn, chưa đối chiếu được ấn bản in.</span>
+</div></div>
+
+Đây là đoạn cho phẩm kinh cái tên "Phổ Môn": cửa mở khắp. Kinh liệt kê ba mươi ba thân (theo cách đếm phổ biến) mà Quán Thế Âm ứng hiện — từ thân Phật, Duyên giác (Bích-chi Phật), Thanh văn, đến Phạm vương, Đế Thích, tướng quân, trưởng giả, cư sĩ, quan chức, Bà-la-môn, Tỳ-kheo, Tỳ-kheo-ni, phụ nữ, đồng nam, đồng nữ, và cả các loài trời, rồng, dạ-xoa…
+
+Ý chính nằm ở cấu trúc lặp lại: **"ưng dĩ … thân đắc độ giả, tức hiện … thân nhi vị thuyết pháp"** — ai cần thân nào để được độ thì hiện thân ấy mà nói pháp. Bồ-tát không đòi người nghe phải đến với mình theo một hình thức cố định; Ngài đi đến với họ trong hình dáng họ có thể đón nhận. Đó là ý nghĩa của **phương tiện** (*upāya*), một chủ đề xuyên suốt Kinh Pháp Hoa.
+
+Điều này cũng giải thích vì sao Quán Thế Âm ở Đông Á có nhiều hình tượng khác nhau. Kinh không nói về hình tượng; nhưng logic "tùy người mà hiện thân" mở đường cho sự đa dạng ấy.
+
+<img src="/images/posts/dai-thua-pho-mon-ba-tang.webp" alt="Sơ đồ: ba tầng nội dung phẩm Phổ Môn — xưng danh thoát nạn, lìa tham sân si, ứng hiện nhiều thân" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+
+## Kệ tụng cuối phẩm
+
+<div class="kinh"><div class="kinh-head">Trùng tụng (bản Xà-na-quật-đa) - T262 phẩm 25, cuối</div><div class="kinh-body">
+<p class="han">觀世音淨聖，於苦惱死厄，能為作依怙，具一切功德，慈眼視眾生，福聚海無量，是故應頂禮。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Quán Thế Âm tịnh thánh, ư khổ não tử ách, năng vi tác y hỗ, cụ nhất thiết công đức, từ nhãn thị chúng sinh, phúc tụ hải vô lượng, thị cố ưng đảnh lễ.</p>
+<p class="viet">Quán Âm bậc tịnh thánh<br>Nơi khổ não nạn chết<br>Hay vì làm nương cậy.<br>Đủ tất cả công đức<br>Mắt lành trông chúng sanh<br>Biển phước lớn không lường<br>Cho nên phải đảnh lễ.</p>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 58a28–b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) — kệ do Xà-na-quật-đa dịch, bổ sung vào bản Cưu-ma-la-thập · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">daithua.com</a>)</span>
+</div></div>
+
+Bốn câu cuối — *cụ nhất thiết công đức, từ nhãn thị chúng sinh, phúc tụ hải vô lượng, thị cố ưng đảnh lễ* — là bài kệ quen thuộc trong các khóa lễ cầu an. Hình ảnh trung tâm là **"từ nhãn"** (<span class="han">慈眼</span>): đôi mắt từ bi nhìn chúng sinh. Nó khép lại phẩm kinh bằng chính chữ "quán" ở tên Bồ-tát: nhìn đời bằng lòng thương.
+
+## Ý nghĩa
+
+Phẩm Phổ Môn có thể đọc ở ba tầng, và cả ba đều có chỗ đứng trong truyền thống:
+
+- **Niềm tin và sự che chở**: lời Phật hứa rằng tiếng kêu khổ được lắng nghe. Với nhiều người, đó là chỗ dựa thật trong lúc khó khăn.
+- **Thực tập trong tâm**: các nạn lửa, nước, gông cùm, giặc cướp cũng là hình ảnh của phiền não; "thường niệm cung kính" là nuôi dưỡng một hướng tâm đối lập với tham, sân, si.
+- **Lý tưởng hành động**: Quán Thế Âm là hình mẫu của người lắng nghe và đáp lại — ban sự không sợ, và đến với mỗi người theo cách người ấy cần. Theo nghĩa này, người học Phật không chỉ cầu Quán Thế Âm mà còn tập *làm* Quán Thế Âm trong phạm vi nhỏ của mình.
+
+## Đối chiếu
+
+*(tham khảo)* Bồ-tát Quán Thế Âm (*Avalokiteśvara*) không xuất hiện trong tạng Pāḷi hay các bộ A-hàm; phẩm này không có bản tương đương Nguyên thủy. Một số điểm gần gũi về ý:
+
+- **Ba độc tham, sân, si** và việc lìa chúng là giáo lý chung — xem [Kinh Chánh Tri Kiến (MN9)](/blog/mn9-kinh-chanh-tri-kien-sammaditthi/) về ba bất thiện căn (tham, sân, si).
+- **Niệm để vượt sợ hãi**: kinh Pāḷi *Dhajagga Sutta* (SN 11.3) dạy Tỳ-kheo khi sợ hãi nơi rừng vắng thì niệm Phật, Pháp, Tăng để nỗi sợ tan biến — gần với ý "xưng danh, nhất tâm" ở đây.
+- **Từ bi**: xem mục [Từ bi](/tra-cuu/tu-bi/).
+
+Trong Kinh Pháp Hoa, phẩm này đứng trong nhóm các phẩm về hạnh nguyện Bồ-tát ở cuối kinh; cùng Quán Thế Âm còn có hình ảnh Bồ-tát trong Tâm Kinh dưới tên Quán Tự Tại — xem bài [Bát-nhã Ba-la-mật-đa Tâm Kinh](/blog/bat-nha-tam-kinh-t251/).
+
+## Tra cứu trong bài
+
+- [Quán Thế Âm](/tra-cuu/quan-the-am/)
+- [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)
+- [Bồ-tát](/tra-cuu/bo-tat/)
+- [Từ bi](/tra-cuu/tu-bi/)
+- [Đại Thừa](/tra-cuu/dai-thua/)
+- [Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
+
+## Nguồn tham khảo
+
+- **Hán văn:** CBETA, T09, no. 262, 妙法蓮華經 卷7, 觀世音菩薩普門品第二十五, 姚秦 鳩摩羅什譯 (kệ: 隋 闍那崛多譯), p. 56c–58b — <a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0262_007</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Diệu Pháp Liên Hoa, phẩm 25 — trích từ <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">daithua.com</a> (ghi theo ấn bản Phật Học Viện Quốc Tế 1988); đối chiếu cùng câu chữ và tên dịch giả tại <a href="https://namo84000.wordpress.com/2012/05/27/kinh-dieu-phap-lien-hoa-pham-quan-the-am-bo-tat-pho-mon-thu-25/" target="_blank" rel="noopener">namo84000</a>. Chính tả giữ theo nguồn.
+- **Phạn văn:** không dẫn (bài mẫu chỉ dùng Hán – Việt).

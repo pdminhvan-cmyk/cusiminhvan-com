@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["không tánh", "suññatā", "sunnata", "tánh không", "an trú không", "suññatāvihāra"]
 summary: "'Không' theo nghĩa thấy đúng như thật: cái gì không có thì nhận là không, cái còn lại thì nhận là có — không phải hư vô. MN121 dạy cách đi dần vào Không."
 posts:
+  - slug: "bat-nha-tam-kinh-t251"
+    title: "Bát-nhã Ba-la-mật-đa Tâm Kinh (T251, Huyền Trang dịch)"
   - slug: "sa236-kinh-thanh-tinh-khat-thuc-tru"
     title: "SA236 - Kinh Thanh Tịnh Khất Thực Trụ (Tạp A-hàm 236, tương đương MN151)"
   - slug: "ma190-kinh-tieu-khong-tieu-khong-kinh"

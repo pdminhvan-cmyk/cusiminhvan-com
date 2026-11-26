@@ -1,0 +1,29 @@
+---
+term: "Kinh Pháp Hoa (Saddharmapuṇḍarīka)"
+type: tac-pham
+aliases: ["Saddharmapuṇḍarīka","妙法蓮華經","Diệu Pháp Liên Hoa","Lotus Sutra"]
+summary: "Diệu Pháp Liên Hoa Kinh — kinh Đại Thừa nền tảng ở Đông Á; bản Hán phổ biến của Cưu-ma-la-thập (T262, 28 phẩm). Phẩm 25 Phổ Môn nói về Bồ-tát Quán Thế Âm."
+posts:
+  - slug: "pham-pho-mon-phap-hoa-t262"
+    title: "Phẩm Phổ Môn - Kinh Pháp Hoa phẩm 25 (T262, Cưu-ma-la-thập dịch)"
+related:
+  - label: "Quán Thế Âm"
+    url: "/tra-cuu/quan-the-am/"
+  - label: "Phẩm Phổ Môn (T262)"
+    url: "/blog/pham-pho-mon-phap-hoa-t262/"
+updated: 2026-11-26
+---
+
+## Giới thiệu
+
+**Kinh Pháp Hoa** (*Saddharmapuṇḍarīka-sūtra*, "kinh Hoa sen Chánh pháp") là một trong những kinh Đại Thừa có ảnh hưởng lớn nhất ở Trung Hoa, Nhật Bản, Triều Tiên và Việt Nam. Bản Hán phổ biến là *Diệu Pháp Liên Hoa Kinh* (<span class="han">妙法蓮華經</span>) do Cưu-ma-la-thập dịch năm 406, số T262, 7 quyển 28 phẩm.
+
+## Chủ đề chính
+
+- **Nhất thừa**: ba thừa (Thanh văn, Duyên giác, Bồ-tát) đều là phương tiện dẫn về một Phật thừa.
+- **Phương tiện** (*upāya*): Phật dùng nhiều cách khác nhau tùy căn cơ.
+- **Hạnh Bồ-tát**: các phẩm cuối nói về Bồ-tát Thường Bất Khinh, Dược Vương, Diệu Âm, Quán Thế Âm (phẩm 25 Phổ Môn), Phổ Hiền.
+
+## Bản Việt
+
+Bản dịch Việt phổ biến của HT. Thích Trí Tịnh, dịch từ bản Cưu-ma-la-thập.
