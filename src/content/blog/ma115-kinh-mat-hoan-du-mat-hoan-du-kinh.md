@@ -14,14 +14,15 @@ draft: false
 
 > **Tóm tắt nhanh:** Tại [Ca-duy-la-vệ](/tra-cuu/kapilavatthu/), một người họ Thích tên Chấp Trượng (Gậy cầm tay) chống gậy đến hỏi xẵng [Đức Phật](/tra-cuu/duc-phat/): "Ngài lấy gì làm tông chỉ, thuyết giảng pháp gì?" Thế Tôn đáp bằng một câu không nhận lấy lập trường nào để tranh cãi — không đấu tranh với ai, ly dục, thanh tịnh, "cũng không có tưởng" — nghe xong người kia "không cho là phải, không cho là trái", lắc đầu bỏ đi. Chiều, Thế Tôn thuật lại cho chúng Tỳ-kheo và nói **một lời dạy vắn tắt** rồi vào tịnh thất, không giải nghĩa. Chúng Tăng tìm đến [Tôn giả Đại Ca-chiên-diên](/tra-cuu/mahakaccana/) xin giảng rộng. Ngài lần ra **sáu mắt xích**: duyên căn–cảnh sinh thức, ba sự hòa hiệp là **xúc**, rồi xúc → thọ → tưởng → tư → niệm → **phân biệt**; và chỉ khi *có* căn mới "giả thiết" được cả chuỗi ấy, *không* căn thì không — đó chính là chỗ "tận cùng [biên tế khổ](/tra-cuu/tuy-mien/)". Thế Tôn ấn khả, rồi ví pháp môn như chiếc **bánh mật** nếm đâu cũng ngọt, đặt tên kinh là "Mật hoàn dụ". Đây là bản Hán tương đương của [MN18](/blog/mn18-kinh-mat-hoan-madhupindika/).
 
-> 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN18 - Kinh Mật Hoàn (Madhupiṇḍika Sutta)](/blog/mn18-kinh-mat-hoan-madhupindika/). Bản Hán chèn thêm một mắt xích "niệm" (<span class="han">念</span>) trong chuỗi tâm và diễn chỗ chấm dứt bằng cụm "tận cùng biên tế khổ" (<span class="han">是說苦邊</span>) thay cho "đoạn tận bảy tùy miên không còn dư tàn" của bản Pāḷi.
+> 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN18 - Kinh Mật Hoàn (Madhupiṇḍika Sutta)](/blog/mn18-kinh-mat-hoan-madhupindika/). Bản Hán chèn thêm một mắt xích "niệm" (<span class="han">念</span>) trong chuỗi tâm và diễn chỗ chấm dứt bằng cụm "tận cùng biên tế khổ" (<span class="han">是說苦邊</span> <span class="hanviet-inline">(thị thuyết khổ biên)</span>) thay cho "đoạn tận bảy tùy miên không còn dư tàn" của bản Pāḷi.
 
 ## Bối cảnh
 
-Kinh thuộc **phẩm Lâm** (<span class="han">林品</span>, chương 10) của Trung A-hàm, bản Việt do HT. [Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch; nguyên bản Hán khép lại ghi rõ "hai nghìn hai trăm bảy mươi hai chữ". Mở đầu, Thế Tôn trú tại Thích-ki-sấu, ở [Ca-duy-la-vệ](/tra-cuu/kapilavatthu/) (Kapilavatthu) — quê hương dòng họ Thích. Sau buổi khất thực, Ngài mang ni-sư-đàn (tọa cụ) vào rừng trúc chùa Thích-ca (<span class="han">竹林釋迦寺</span>), đi sâu vào Đại Lâm, trải tọa cụ dưới một gốc cây ngồi kiết già.
+Kinh thuộc **phẩm Lâm** (<span class="han">林品</span> <span class="hanviet-inline">(lâm phẩm)</span>, chương 10) của Trung A-hàm, bản Việt do HT. [Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch; nguyên bản Hán khép lại ghi rõ "hai nghìn hai trăm bảy mươi hai chữ". Mở đầu, Thế Tôn trú tại Thích-ki-sấu, ở [Ca-duy-la-vệ](/tra-cuu/kapilavatthu/) (Kapilavatthu) — quê hương dòng họ Thích. Sau buổi khất thực, Ngài mang ni-sư-đàn (tọa cụ) vào rừng trúc chùa Thích-ca (<span class="han">竹林釋迦寺</span> <span class="hanviet-inline">(trúc Lâm Thích-ca tự)</span>), đi sâu vào Đại Lâm, trải tọa cụ dưới một gốc cây ngồi kiết già.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 115 ¶1-2</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊釋羇瘦，在迦維羅衛。爾時，世尊過夜平旦，著衣持鉢，為乞食故，入迦維羅衛。食訖，中後收舉衣鉢，澡洗手足，以尼師壇著於肩上，往詣竹林釋迦寺中，入彼大林，至一樹下敷尼師檀，結加趺坐。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du thích ky sấu, tại Ca-duy-la-vệ. Nhĩ thời, Thế Tôn quá dạ bình đán, trước y trì bát, vi khất thực cố, nhập Ca-duy-la-vệ. Thực ngật, trung hậu thu cử y bát, táo tẩy thủ túc, dĩ ni-sư-đàn trước ư kiên thượng, vãng nghệ Trúc Lâm Thích-ca tự trung, nhập bỉ Đại Lâm, chí nhất thụ hạ phu ni-sư-đàn, kết già phu tọa.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú Thích-ki-sấu, ở tại Ca-duy-la-vệ.</p>
 <p class="viet">Bấy giờ sau khi đêm tối qua, vào buổi sáng sớm, Đức Thế Tôn đắp y, ôm bát, vào Ca-tì-la-vệ khấtthực. Sau khi ăn xong, sau buổi trưa, thâu cất y bát, rửa tay chân, rồi lấy ni-sư-đàn vắt lên vai, đi đến rừng trúc trong chùa Thích-ca, rồi Ngài đi vào Đại lâm, đến dưới một gốc cây, trải ni-sư-đàn ngồi kiết già.</p>
@@ -30,10 +31,11 @@ Kinh thuộc **phẩm Lâm** (<span class="han">林品</span>, chương 10) củ
 
 ## Chấp Trượng Thích hỏi, Thế Tôn đáp
 
-Chính ở chỗ vắng ấy, một người họ Thích có tên **Chấp Trượng** (<span class="han">執杖釋</span> — "người cầm gậy", tương đương Daṇḍapāṇi/Gậy cầm tay của bản Pāḷi) chống gậy ung dung tìm tới sau bữa trưa, chỉ chào hỏi xã giao rồi chống gậy đứng trước Phật mà hỏi. Câu hỏi không nhằm cầu học mà như một lời thăm dò: Sa-môn Cù-đàm lấy gì làm **tông chỉ** (<span class="han">宗本</span>), thuyết giảng những pháp gì? Thế Tôn đáp bằng một lời khép lại mọi ngõ tranh cãi: nếu cả thế gian — chư Thiên, [Ma](/tra-cuu/ma-vuong/), Phạm, Sa-môn, Bà-la-môn, từ người đến trời — đều **không đấu tranh**, tu tập ly dục, thanh tịnh phạm hạnh, lìa bỏ siểm khúc, dứt trừ truy hối, không đắm trước nơi hữu và phi hữu, "cũng không có tưởng" — đó là tông chỉ của Ngài.
+Chính ở chỗ vắng ấy, một người họ Thích có tên **Chấp Trượng** (<span class="han">執杖釋</span> <span class="hanviet-inline">(Chấp Trượng Thích)</span> — "người cầm gậy", tương đương Daṇḍapāṇi/Gậy cầm tay của bản Pāḷi) chống gậy ung dung tìm tới sau bữa trưa, chỉ chào hỏi xã giao rồi chống gậy đứng trước Phật mà hỏi. Câu hỏi không nhằm cầu học mà như một lời thăm dò: Sa-môn Cù-đàm lấy gì làm **tông chỉ** (<span class="han">宗本</span> <span class="hanviet-inline">(tông bản)</span>), thuyết giảng những pháp gì? Thế Tôn đáp bằng một lời khép lại mọi ngõ tranh cãi: nếu cả thế gian — chư Thiên, [Ma](/tra-cuu/ma-vuong/), Phạm, Sa-môn, Bà-la-môn, từ người đến trời — đều **không đấu tranh**, tu tập ly dục, thanh tịnh phạm hạnh, lìa bỏ siểm khúc, dứt trừ truy hối, không đắm trước nơi hữu và phi hữu, "cũng không có tưởng" — đó là tông chỉ của Ngài.
 
 <div class="kinh"><div class="kinh-head">Câu hỏi và lời đáp - MA 115 ¶4-5</div><div class="kinh-body">
 <p class="han">沙門瞿曇！以何為宗本？說何等法？」世尊答曰：「釋！若一切世間，天及魔、梵、沙門、梵志，從人至天，使不鬪諍，修習離欲清淨梵志，捨離諂曲，除悔，不著有、非有，亦無想，是我宗本；說亦如是。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sa-môn Cù-đàm! Dĩ hà vi tông bản? Thuyết hà đẳng pháp?” Thế Tôn đáp viết: “Thích! Nhược nhất thiết thế gian, thiên cập ma, phạm, Sa-môn, Phạm chí, tùng nhân chí thiên, sử bất đấu tránh, tu tập ly dục thanh tịnh Phạm chí, xả ly siểm khúc, trừ hối, bất trước hữu, phi hữu, diệc vô tưởng, thị ngã tông bản; thuyết diệc như thị.”</p>
 <p class="viet">“Sa-môn Cù-đàm, Ngài lấy gì làm tông chỉ? Và thuyết giảng những pháp gì?”</p>
 <p class="viet">“Này người họ Thích, nếu tất cả chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, từ người đến trời trên thế gian này đều không đấu tranh, mà tu tập ly dục, thanh tịnh phạm hạnh, lìa bỏ siểm khúc, dứt trừ truy hối, không đắm trước nơi hữu, phi hữu, cũng không có tưởng. Đó là tông chỉ của Ta. Pháp Ta thuyết giảng cũng như vậy”.</p>
 <span class="kinh-cite">MA 115 - T26 0603b17–b22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma115/vi/tue_sy" target="_blank" rel="noopener">ma115/vi/tue_sy</a>)</span>
@@ -43,10 +45,11 @@ Chính ở chỗ vắng ấy, một người họ Thích có tên **Chấp Trư�
 
 ## Chấp Trượng Thích bỏ đi, Thế Tôn thuật lại
 
-Câu đáp ấy không cho người đối thoại chỗ nào để bắt bẻ. Chấp Trượng Thích **"không cho là phải, không cho là trái"** (<span class="han">不是不非</span>) — một cử chỉ lửng lơ của người không hiểu mà cũng không muốn hiểu — rồi lắc đầu bỏ đi.
+Câu đáp ấy không cho người đối thoại chỗ nào để bắt bẻ. Chấp Trượng Thích **"không cho là phải, không cho là trái"** (<span class="han">不是不非</span> <span class="hanviet-inline">(bất thị bất phi)</span>) — một cử chỉ lửng lơ của người không hiểu mà cũng không muốn hiểu — rồi lắc đầu bỏ đi.
 
 <div class="kinh"><div class="kinh-head">Chấp Trượng Thích bỏ đi - MA 115 ¶6</div><div class="kinh-body">
 <p class="han">於是，執杖釋聞佛所說，不是不非，執杖釋奮頭而去。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Chấp Trượng Thích văn Phật sở thuyết, bất thị bất phi, Chấp Trượng Thích phấn đầu nhi khứ.</p>
 <p class="viet">Khi ấy, Chấp Trượng Thích nghe Đức Phật nói, không cho là phải, không cho là trái. Chấp Trượng Thích lắc đầu rồi bỏ đi.</p>
 <span class="kinh-cite">MA 115 - T26 0603b22–b23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma115/vi/tue_sy" target="_blank" rel="noopener">ma115/vi/tue_sy</a>)</span>
 </div></div>
@@ -55,15 +58,16 @@ Câu đáp ấy không cho người đối thoại chỗ nào để bắt bẻ. 
 
 ## Lời dạy vắn tắt về "biên tế khổ"
 
-Nghe xong, một Tỳ-kheo đứng dậy, trịch áo bày vai phải, chắp tay thưa hỏi lại từng điều trong lời đáp: thế nào là cả thế gian đều không đấu tranh, thế nào là tu tập ly dục được thanh tịnh, thế nào là lìa siểm khúc, dứt truy hối, không đắm hữu – phi hữu, "cũng không có tưởng"? Câu trả lời của Thế Tôn — phần cốt tủy của cả bài kinh — chỉ vỏn vẹn mấy dòng, nêu điều kiện để đi đến chỗ **"tận cùng biên tế khổ"** (<span class="han">是說苦邊</span>) và điểm mặt bảy **sử** (<span class="han">使</span> — tức bảy [tùy miên](/tra-cuu/tuy-mien/): dục, nhuế/sân, hữu, mạn, vô minh, kiến, nghi) cùng cả chuỗi phiền não bên ngoài.
+Nghe xong, một Tỳ-kheo đứng dậy, trịch áo bày vai phải, chắp tay thưa hỏi lại từng điều trong lời đáp: thế nào là cả thế gian đều không đấu tranh, thế nào là tu tập ly dục được thanh tịnh, thế nào là lìa siểm khúc, dứt truy hối, không đắm hữu – phi hữu, "cũng không có tưởng"? Câu trả lời của Thế Tôn — phần cốt tủy của cả bài kinh — chỉ vỏn vẹn mấy dòng, nêu điều kiện để đi đến chỗ **"tận cùng biên tế khổ"** (<span class="han">是說苦邊</span> <span class="hanviet-inline">(thị thuyết khổ biên)</span>) và điểm mặt bảy **sử** (<span class="han">使</span> — tức bảy [tùy miên](/tra-cuu/tuy-mien/): dục, nhuế/sân, hữu, mạn, vô minh, kiến, nghi) cùng cả chuỗi phiền não bên ngoài.
 
 <div class="kinh"><div class="kinh-head">Lời dạy vắn tắt - MA 115 ¶11</div><div class="kinh-body">
 <p class="han">比丘！若人所因念，出家學道，思想修習，及過去、未來、今現在法，不愛、不樂、不著、不住，是說苦邊欲使，恚使、有使、慢使、無明使、見使、疑使、鬪諍、憎嫉、諛諂、欺誑、妄言、兩舌及無量惡不善之法，是說苦邊。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo! Nhược nhân sở nhân niệm, xuất gia học đạo, tư tưởng tu tập, cập quá khứ, vị lai, kim hiện tại pháp, bất ái, bất lạc, bất trước, bất trụ, thị thuyết khổ biên dục sử, khuể sử, hữu sử, mạn sử, vô minh sử, kiến sử, nghi sử, đấu tránh, tăng tật, du siểm, khi cuống, vọng ngôn, lưỡng thiệt cập vô lượng ác bất thiện chi pháp, thị thuyết khổ biên.”</p>
 <p class="viet">“Tỳ-kheo, nếu người đối với hý luận nhân đó mà xuất gia học đạo, tu tập tư tưởng, và đối với pháp hiện tại, quá khứ và vị lai, mà không ái, không lạc, không đắm trước, không trụ, đó gọi là tận cùng sự khổ. Dục sử, nhuế sử, hữu sử, mạn sử, vô minh sử, kiến sử, nghi sử, đấu tranh, thù nghịch, siểm nịnh, lừa bịp, nói dối, nói hai lưỡi và vô lượng pháp ác bất thiện khác, đó gọi là biên tế khổ”.</p>
 <span class="kinh-cite">MA 115 - T26 0603c12–c16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma115/vi/tue_sy" target="_blank" rel="noopener">ma115/vi/tue_sy</a>)</span>
 </div></div>
 
-Nói xong, Thế Tôn liền từ chỗ ngồi đứng dậy, đi vào tịnh thất tĩnh tọa, **không giải thích gì thêm**. *Ghi chú bản dịch:* nguyên văn Hán ¶11 là <span class="han">若人所因念</span> ("nếu do nơi [cái] mà người ấy nhân đó khởi niệm") — **không** có chữ <span class="han">戲論</span> (hý luận); bản Việt của Tuệ Sỹ thêm cụm "đối với hý luận nhân đó" để nối mạch với phần giảng rộng phía sau, nên người đọc cần biết "hý luận" ở câu này là chữ của dịch giả bổ sung, **chưa đối chiếu** chú giải để xác định sát nghĩa gốc.
+Nói xong, Thế Tôn liền từ chỗ ngồi đứng dậy, đi vào tịnh thất tĩnh tọa, **không giải thích gì thêm**. *Ghi chú bản dịch:* nguyên văn Hán ¶11 là <span class="han">若人所因念</span> <span class="hanviet-inline">(nhược nhân sở nhân niệm)</span> ("nếu do nơi [cái] mà người ấy nhân đó khởi niệm") — **không** có chữ <span class="han">戲論</span> <span class="hanviet-inline">(hí luận)</span> (hý luận); bản Việt của Tuệ Sỹ thêm cụm "đối với hý luận nhân đó" để nối mạch với phần giảng rộng phía sau, nên người đọc cần biết "hý luận" ở câu này là chữ của dịch giả bổ sung, **chưa đối chiếu** chú giải để xác định sát nghĩa gốc.
 
 ## Chúng Tăng tìm đến Tôn giả Đại Ca-chiên-diên
 
@@ -71,18 +75,20 @@ Thế Tôn đi rồi, các Tỳ-kheo bối rối vì lời dạy quá cô đọn
 
 <div class="kinh"><div class="kinh-head">Ví dụ lõi cây - MA 115 ¶20</div><div class="kinh-body">
 <p class="han">猶如有人欲得求實，為求實故，持斧入林，彼見大樹成根、莖、節、枝、葉、華、實，彼人不觸根、莖、節、實，但觸枝、葉。諸賢所說亦復如是，世尊現在，捨來就我而問此義。所以者何？諸賢！當知世尊是眼、是智、是義、是法、法主、法將，說真諦義，現一切義由彼世尊。諸賢應往詣世尊所而問此義：『世尊！此云何？此何義？』如世尊說者，諸賢等當善受持。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như hữu nhân dục đắc cầu thật, vi cầu thật cố, trì phủ nhập lâm, bỉ kiến đại thụ thành căn, hành, tiết, chi, diệp, hoa, thật, bỉ nhân bất xúc căn, hành, tiết, thật, đãn xúc chi, diệp. Chư Hiền sở thuyết diệc phục như thị, Thế Tôn hiện tại, xả lai tựu ngã nhi vấn thử nghĩa. Sở dĩ giả hà? Chư Hiền! Đương tri Thế Tôn thị nhãn, thị trí, thị nghĩa, thị pháp, Pháp Chủ, pháp tương, thuyết chân đế nghĩa, hiện nhất thiết nghĩa do bỉ Thế Tôn. Chư Hiền ưng vãng nghệ Thế Tôn sở nhi vấn thử nghĩa: ‘Thế Tôn! Thử vân hà? Thử hà nghĩa?’ Như Thế Tôn thuyết giả, Chư Hiền đẳng đương thiện thọ trì.”</p>
 <p class="viet">“Này Chư Hiền, ví như có người tìm lõi cây. Vì muốn tìm lõi cây nên người ấy cầm búa vào rừng. Người ấy thấy cây đại thọ đã thành rễ, thân, cành, nhánh, lá, hoa và lõi. Người ấy không đụng đến rễ, thân, cành, lõi, mà chỉ đụng đến nhánh và lá. Những điều Chư Hiền nói cũng giống như vậy. Đức Thế Tôn đang ở đây mà Chư Hiền lại bỏ Ngài đến tôi để hỏi nghĩa này. Vì sao vậy? Này Chư Hiền, nên biết, Đức Thế Tôn là vị có mắt, là vị có trí. Ngài là Pháp, là vị Pháp Chủ, là Pháp tướng, là vịc nói nghĩa chân đế, hiển hiện tất cả nghĩa. Do đó Chư Hiền nên đi đến chỗ Đức Thế Tôn mà hỏi nghĩa này, rằng: ‘Bạch Thế Tôn, điều này là thế nào? Điều này có nghĩa gì?’ Nếu như Đức Thế Tôn có nói gì thì Chư Hiền hãy khéo léo nhận lãnh và ghi nhớ”.</p>
 <span class="kinh-cite">MA 115 - T26 0604a14–a22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma115/vi/tue_sy" target="_blank" rel="noopener">ma115/vi/tue_sy</a>)</span>
 </div></div>
 
-Trong ảnh dụ ấy, Ngài tán thán Thế Tôn là bậc **có mắt**, **có trí**, là nghĩa, là Pháp, là **Pháp Chủ** (<span class="han">法主</span>), **Pháp tướng** (<span class="han">法將</span>), vị nói nghĩa chân đế, hiển hiện tất cả nghĩa. Các Tỳ-kheo đồng ý rằng đáng lẽ nên hỏi Thế Tôn, nhưng vẫn nài Ngài giảng, và Đại Ca-chiên-diên nhận lời.
+Trong ảnh dụ ấy, Ngài tán thán Thế Tôn là bậc **có mắt**, **có trí**, là nghĩa, là Pháp, là **Pháp Chủ** (<span class="han">法主</span>), **Pháp tướng** (<span class="han">法將</span> <span class="hanviet-inline">(pháp tương)</span>), vị nói nghĩa chân đế, hiển hiện tất cả nghĩa. Các Tỳ-kheo đồng ý rằng đáng lẽ nên hỏi Thế Tôn, nhưng vẫn nài Ngài giảng, và Đại Ca-chiên-diên nhận lời.
 
 ## Chuỗi tâm: từ xúc đến phân biệt
 
-Đây là phần giải rộng. Đại Ca-chiên-diên không giảng trừu tượng mà truy ngay vào tiến trình nhận thức qua **sáu căn**. Lấy con mắt làm mẫu: duyên con mắt và sắc mà sinh nhãn thức; **ba sự hòa hiệp là xúc**; rồi xúc → **thọ** (<span class="han">覺</span>) → **tưởng** (<span class="han">想</span>) → **tư** (<span class="han">思</span>) → **niệm** (<span class="han">念</span>) → **phân biệt** (<span class="han">分別</span>). So với bản Pāḷi (xúc → thọ → tưởng → suy tầm → hý luận, bốn bước sau xúc), bản Hán có **năm bước**, chèn thêm một mắt xích "niệm" trước "phân biệt".
+Đây là phần giải rộng. Đại Ca-chiên-diên không giảng trừu tượng mà truy ngay vào tiến trình nhận thức qua **sáu căn**. Lấy con mắt làm mẫu: duyên con mắt và sắc mà sinh nhãn thức; **ba sự hòa hiệp là xúc**; rồi xúc → **thọ** (<span class="han">覺</span> <span class="hanviet-inline">(giác)</span>) → **tưởng** (<span class="han">想</span>) → **tư** (<span class="han">思</span>) → **niệm** (<span class="han">念</span>) → **phân biệt** (<span class="han">分別</span>). So với bản Pāḷi (xúc → thọ → tưởng → suy tầm → hý luận, bốn bước sau xúc), bản Hán có **năm bước**, chèn thêm một mắt xích "niệm" trước "phân biệt".
 
 <div class="kinh"><div class="kinh-head">Chuỗi sinh phân biệt (con mắt) - MA 115 ¶24</div><div class="kinh-body">
 <p class="han">緣眼及色，生眼識，三事共會，便有更觸，緣更觸便有所覺，若所覺便想，若所想便思，若所思便念，若所念便分別。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Duyên nhãn cập sắc, sinh nhãn thức, tam sự cộng hội, tiện hữu cánh xúc, duyên cánh xúc tiện hữu sở giác, nhược sở giác tiện tưởng, nhược sở tưởng tiện tư, nhược sở tư tiện niệm, nhược sở niệm tiện phân biệt.</p>
 <p class="viet">“Này Chư Hiền, duyên nhãn và sắc mà sanh nhãn thức. Hòa hiệp ba sự này là xúc. Do duyên xúc nên có cảm thọ. Có cảm thọ thì có tưởng. Có tưởng thì có tư duy. Có tư duy thì có niệm. Có niệm thì có phân biệt.</p>
 <span class="kinh-cite">MA 115 - T26 0604b02–b05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma115/vi/tue_sy" target="_blank" rel="noopener">ma115/vi/tue_sy</a>)</span>
 </div></div>
@@ -91,6 +97,7 @@ Từ "niệm" ấy mà Tỳ-kheo "xuất gia học đạo, tu tập tư tưởng
 
 <div class="kinh"><div class="kinh-head">Chuỗi sinh phân biệt (tai mũi lưỡi thân, ý) - MA 115 ¶26</div><div class="kinh-body">
 <p class="han">如是耳、鼻、舌、身緣意及法，生意識，三事共會，便有更觸，緣更觸便有所覺，若所覺便想，若所想便思，若所思便念，若所念便分別。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị nhĩ, tỵ, thiệt, thân duyên ý cập pháp, sinh ý thức, tam sự cộng hội, tiện hữu cánh xúc, duyên cánh xúc tiện hữu sở giác, nhược sở giác tiện tưởng, nhược sở tưởng tiện tư, nhược sở tư tiện niệm, nhược sở niệm tiện phân biệt.</p>
 <p class="viet">“Với tai, mũi, lưỡi, thân cũng vậy. Duyên ý và pháp mà phát sanh ý thức. Ba sự cùng tụ hội liền có xúc. Do duyên xúc nên có cảm thọ. Có cảm thọ thì có tưởng. Có tưởng thì có tư duy. Có tư duy thì có suy niệm. Có suy niệm thì có phân biệt.</p>
 <span class="kinh-cite">MA 115 - T26 0604b09–b12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma115/vi/tue_sy" target="_blank" rel="noopener">ma115/vi/tue_sy</a>)</span>
 </div></div>
@@ -99,10 +106,11 @@ Từ "niệm" ấy mà Tỳ-kheo "xuất gia học đạo, tu tập tư tưởng
 
 ## Có căn thì giả thiết được, không căn thì không
 
-Để cho thấy cả chuỗi ấy là **pháp duyên sinh** chứ không tự có, Đại Ca-chiên-diên nói tiếp hai vế đối nhau, xoay quanh chữ **giả thiết** (<span class="han">施設</span> — sự chế định, nói đến; tương đương *paññatti*/"thi thiết" của bản Pāḷi). Vế nghịch: nếu **trừ** con mắt, trừ sắc, trừ nhãn thức mà vẫn muốn giả thiết có xúc thì "điều này không thể có"; không giả thiết được xúc thì cũng không giả thiết được thọ, rồi niệm, rồi việc xuất gia học đạo.
+Để cho thấy cả chuỗi ấy là **pháp duyên sinh** chứ không tự có, Đại Ca-chiên-diên nói tiếp hai vế đối nhau, xoay quanh chữ **giả thiết** (<span class="han">施設</span> <span class="hanviet-inline">(thí thiết)</span> — sự chế định, nói đến; tương đương *paññatti*/"thi thiết" của bản Pāḷi). Vế nghịch: nếu **trừ** con mắt, trừ sắc, trừ nhãn thức mà vẫn muốn giả thiết có xúc thì "điều này không thể có"; không giả thiết được xúc thì cũng không giả thiết được thọ, rồi niệm, rồi việc xuất gia học đạo.
 
 <div class="kinh"><div class="kinh-head">Không căn thì không giả thiết được (con mắt) - MA 115 ¶27</div><div class="kinh-body">
 <p class="han">除眼、除色、除眼識，有更觸施設更觸者，是處不然。若不施設更觸，有覺施設覺者，是處不然。若不施設覺，有施設念、出家學道、思想修習者，是處不然。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Trừ nhãn, trừ sắc, trừ nhãn thức, hữu cánh xúc thí thiết cánh xúc giả, thị xứ bất nhiên. Nhược bất thí thiết cánh xúc, hữu giác thí thiết giác giả, thị xứ bất nhiên. Nhược bất thí thiết giác, hữu thí thiết niệm, xuất gia học đạo, tư tưởng tu tập giả, thị xứ bất nhiên.</p>
 <p class="viet">“Này Chư Hiền, Tỳ-kheo trừ con mắt, trừ sắc, trừ nhãn thức mà có xúc, mà giả thiết có xúc, điều này không thể có. Nếu không giả thiết có xúc mà giả thiết có cảm thọ, điều ấy kkhông xảy ra. Nếu không giả thiết cảm thọ mà giả thiết có suy niệm rồi xuất gia học đạo, tu tập tư tưởng, điều này không thể có.</p>
 <span class="kinh-cite">MA 115 - T26 0604b17–b20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma115/vi/tue_sy" target="_blank" rel="noopener">ma115/vi/tue_sy</a>)</span>
 </div></div>
@@ -111,6 +119,7 @@ Vế thuận lật ngược lại: **do** con mắt, do sắc, do nhãn thức m
 
 <div class="kinh"><div class="kinh-head">Có căn thì giả thiết được (con mắt) - MA 115 ¶28</div><div class="kinh-body">
 <p class="han">因眼、因色、因眼識，有更觸施設更觸者，必有此處。因施設更觸，有覺施設覺者，必有此處。因施設覺，有施設念、出家學道、思想修習者，必有此處。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhân nhãn, nhân sắc, nhân nhãn thức, hữu cánh xúc thí thiết cánh xúc giả, tất hữu thử xứ. Nhân thí thiết cánh xúc, hữu giác thí thiết giác giả, tất hữu thử xứ. Nhân thí thiết giác, hữu thí thiết niệm, xuất gia học đạo, tư tưởng tu tập giả, tất hữu thử xứ.</p>
 <p class="viet">“Này Chư Hiền, do con mắt, do sắc, do nhãn thức mà có xúc, giả thiết có xúc, điều này có thật. Do giả thiết xúc mà có thọ, giả thiết có thọ, điều này có thật. Do giả thiết thọ mà giả thiết có suy niệm rồi xuất gia học đạo, tu tập tư tưởng, điều này có thật.</p>
 <span class="kinh-cite">MA 115 - T26 0604b25–b28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma115/vi/tue_sy" target="_blank" rel="noopener">ma115/vi/tue_sy</a>)</span>
 </div></div>
@@ -123,6 +132,7 @@ Giảng xong, Đại Ca-chiên-diên nhắc lại nguyên văn lời dạy vắn
 
 <div class="kinh"><div class="kinh-head">Thế Tôn ấn khả - MA 115 ¶34</div><div class="kinh-body">
 <p class="han">善哉！善哉！我弟子中有眼、有智、有法、有義。所以者何？謂師為弟子略說此義，不廣分別，彼弟子以此句、以此文而廣說之。如迦旃延比丘所說，汝等應當如是受持。所以者何？以說觀義，應如是也。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiện tai! Thiện tai! Ngã đệ tử trung hữu nhãn, hữu trí, hữu pháp, hữu nghĩa. Sở dĩ giả hà? Vị sư vi đệ tử lược thuyết thử nghĩa, bất quảng phân biệt, bỉ đệ tử dĩ thử cú, dĩ thử văn nhi quảng thuyết chi. Như Ca-chiên-diên Tỳ-kheo sở thuyết, nhữ đẳng ưng đương như thị thọ trì. Sở dĩ giả hà? Dĩ thuyết quán nghĩa, ưng như thị dã.</p>
 <p class="viet">“Lành thay! Lành thay! Trong hàng đệ tử của Ta, có vị là bậc có mắt, có trí, có pháp, có nghĩa. Vì sao? Vì khi Tôn sư nói nghĩa này cho họ từ một cách vắn tắt, không phân biệt một cách rộng rãi, mà vị đệ tử kia đã diễn rộng ra những câu ấy, văn ấy. Đúng như những gì Tỳ-kheo Đại Ca-chiên-diên đã nói, các ngươi hãy nên nhận lãnh rồi ghi nhớ như vậy. Vì sao vậy? Vì nói, quán nghĩa phải như vậy.</p>
 <span class="kinh-cite">MA 115 - T26 0604c17–c22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma115/vi/tue_sy" target="_blank" rel="noopener">ma115/vi/tue_sy</a>)</span>
 </div></div>
@@ -133,14 +143,16 @@ Rồi Thế Tôn dâng lên một ảnh dụ đẹp để nói về chính pháp
 
 <div class="kinh"><div class="kinh-head">Ví dụ bánh mật - MA 115 ¶35</div><div class="kinh-body">
 <p class="han">猶如有人因行無事處、山林樹間，忽得蜜丸，隨彼所食而得其味，如是族姓子於我此正法、律，隨彼所觀而得其味，觀眼得味，觀耳、鼻、舌、身，觀意得味。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như hữu nhân nhân hành vô sự xứ, sơn lâm thụ gian, hốt đắc Mật Hoàn, tùy bỉ sở thực nhi đắc kỳ vị, như thị tộc tính tử ư ngã thử chính pháp, luật, tùy bỉ sở quán nhi đắc kỳ vị, quán nhãn đắc vị, quán nhĩ, tỵ, thiệt, thân, quán ý đắc vị.”</p>
 <p class="viet">“Này các Tỳ-kheo, ví như có người do đi đến chỗ rừng vắng, trong rừng sâu, giữa những cây cối, bỗng nhiên gặp được bánh mật, vị ấy ăn, thưởng thức vị ngọt. Thiện nam tử cũng giống như vậy, ở trong Pháp Luật chân chánh này của Ta, tùy theo những gì được quán sát, vị ấy thưởng thức được vị ngọt của nó. Quán sát con mắt, thưởng thức được vị ngọt. Quán sát tai, mũi, lưỡi, thân, quán sát ý thưởng thức được vị ngọt”.</p>
 <span class="kinh-cite">MA 115 - T26 0604c22–c25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma115/vi/tue_sy" target="_blank" rel="noopener">ma115/vi/tue_sy</a>)</span>
 </div></div>
 
-Bấy giờ Tôn giả [A-nan](/tra-cuu/ananda/) đang **cầm quạt hầu** (<span class="han">執拂</span>) Thế Tôn, liền chắp tay hỏi pháp môn này tên gì, phải phụng trì ra sao. Thế Tôn đặt tên: pháp **"Mật hoàn dụ"** (<span class="han">蜜丸喻</span> — ảnh dụ chiếc bánh mật). Ngài còn dặn chúng Tỳ-kheo phải thường **tụng đọc** pháp môn này, vì nó "có pháp, có nghĩa, là căn bản phạm hạnh", dẫn đến trí thông, đến giác ngộ, đưa đến [Niết-bàn](/tra-cuu/niet-ban/).
+Bấy giờ Tôn giả [A-nan](/tra-cuu/ananda/) đang **cầm quạt hầu** (<span class="han">執拂</span> <span class="hanviet-inline">(chấp phất)</span>) Thế Tôn, liền chắp tay hỏi pháp môn này tên gì, phải phụng trì ra sao. Thế Tôn đặt tên: pháp **"Mật hoàn dụ"** (<span class="han">蜜丸喻</span> — ảnh dụ chiếc bánh mật). Ngài còn dặn chúng Tỳ-kheo phải thường **tụng đọc** pháp môn này, vì nó "có pháp, có nghĩa, là căn bản phạm hạnh", dẫn đến trí thông, đến giác ngộ, đưa đến [Niết-bàn](/tra-cuu/niet-ban/).
 
 <div class="kinh"><div class="kinh-head">Lời khuyên tụng đọc - MA 115 ¶39</div><div class="kinh-body">
 <p class="han">汝等受此蜜丸喻法，當諷誦讀。所以者何？比丘！此蜜丸喻有法有義，梵行之本，趣通趣覺，趣於涅槃。若族姓子剃除鬚髮，著袈裟衣，至信、捨家、無家、學道者，當善受持此蜜丸喻。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ đẳng thọ thử Mật Hoàn dụ pháp, đương phúng tụng độc. Sở dĩ giả hà? Tỳ-kheo! Thử Mật Hoàn dụ hữu pháp hữu nghĩa, phạm hạnh chi bản, thú thông thú giác, thú ư Niết-bàn. Nhược tộc tính tử thế trừ tu phát, trước ca-sa y, chí tín, xả gia, vô gia, học đạo giả, đương thiện thọ trì thử Mật Hoàn dụ.</p>
 <p class="viet">“Các ngươi hãy nhận lãnh pháp ‘Mật hoàn dụ’ này, phải thường tụng đọc. Vì sao vậy? Này các Tỳ-kheo, pháp “Mật hoàn dụ” này có pháp, có nghĩa, là căn bản phạm hạnh, dẫn đến trí thông, dẫn đến giác ngộ, đưa đến Niết-bàn. Thiện nam tử cạo bỏ râu tóc, khoác áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình học đạo, hãy nên khéo léo nhận lãnh, ghi nhớ pháp ‘Mật hoàn dụ’ này”.</p>
 <span class="kinh-cite">MA 115 - T26 0604c29–0605a04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma115/vi/tue_sy" target="_blank" rel="noopener">ma115/vi/tue_sy</a>)</span>
 </div></div>
@@ -149,6 +161,7 @@ Bấy giờ Tôn giả [A-nan](/tra-cuu/ananda/) đang **cầm quạt hầu** (<
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MA 115 ¶40</div><div class="kinh-body">
 <p class="han">佛說如是。尊者阿難及諸比丘聞佛所說，歡喜奉行。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Tôn giả A-nan cập chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy. Tôn giả A-nan và các Tỳ-kheo sau khi nghe lời Phật thuyết, hoan hỷ phụng hành.</p>
 <span class="kinh-cite">MA 115 - T26 0605a04–a06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma115/vi/tue_sy" target="_blank" rel="noopener">ma115/vi/tue_sy</a>)</span>
 </div></div>
@@ -157,13 +170,13 @@ Bấy giờ Tôn giả [A-nan](/tra-cuu/ananda/) đang **cầm quạt hầu** (<
 
 **1. "Phân biệt" và chỗ của papañca.** Ở vị trí mà bản Pāḷi dùng *papañca* (bản Việt MN18 dịch "hý luận"), bản Hán MA115 dùng <span class="han">分別</span> (phân biệt) làm mắt xích cuối của chuỗi tâm. Chuỗi Hán lại dài hơn một bước: sau "tư" (<span class="han">思</span>, tương đương *vitakka*/suy tầm) còn chèn "niệm" (<span class="han">念</span>) trước khi tới "phân biệt". Đây là khác biệt về số mắt xích đáng chú ý nhất giữa hai bản, dù mạch ý — từ xúc mà cả chuỗi tâm triển khai rồi quay lại chi phối con người — vẫn như nhau.
 
-**2. "Tận cùng biên tế khổ".** Bản Hán diễn chỗ chấm dứt bằng cụm **"tận cùng biên tế khổ"** (<span class="han">是說苦邊</span> — "đó gọi là biên/bờ mé của khổ"), gắn liền với việc "xuất gia học đạo, tu tập tư tưởng" và buông mọi ái lạc đắm trụ đối với pháp ba thời. Bản Pāḷi MN18 thì nói thẳng vào việc **đoạn tận bảy tùy miên** "không còn dư tàn". Hai cách diễn, một đích: dứt khổ ngay nơi cái nguồn.
+**2. "Tận cùng biên tế khổ".** Bản Hán diễn chỗ chấm dứt bằng cụm **"tận cùng biên tế khổ"** (<span class="han">是說苦邊</span> <span class="hanviet-inline">(thị thuyết khổ biên)</span> — "đó gọi là biên/bờ mé của khổ"), gắn liền với việc "xuất gia học đạo, tu tập tư tưởng" và buông mọi ái lạc đắm trụ đối với pháp ba thời. Bản Pāḷi MN18 thì nói thẳng vào việc **đoạn tận bảy tùy miên** "không còn dư tàn". Hai cách diễn, một đích: dứt khổ ngay nơi cái nguồn.
 
 **3. Bảy "sử" là bảy tùy miên.** Danh sách Hán — dục sử, nhuế sử, hữu sử, mạn sử, vô minh sử, kiến sử, nghi sử (<span class="han">使</span> = "sai khiến", dịch chữ *anusaya*) — chính là bảy [tùy miên](/tra-cuu/tuy-mien/) của bản Pāḷi (tham, sân, kiến, nghi, mạn, hữu tham, vô minh). Kèm theo là chuỗi phiền não thô bên ngoài: đấu tranh, thù nghịch, siểm nịnh, lừa bịp, nói dối, nói hai lưỡi.
 
-**4. "Giả thiết" là lý duyên khởi.** Hai vế "trừ căn thì không, do căn thì có" dùng chữ **giả thiết** (<span class="han">施設</span>, *paññatti* — sự chế định, nói đến). Đại Ca-chiên-diên chứng minh: chỉ khi hội đủ căn – cảnh – thức mới "giả thiết" được xúc, và từ đó mới có thọ, niệm; thiếu điều kiện thì cả chuỗi không có chỗ hiển lộ. Đây là cách diễn khác của [lý duyên khởi](/tra-cuu/duyen-khoi/): các pháp tâm lý không tự hữu, chỉ sinh khi đủ duyên.
+**4. "Giả thiết" là lý duyên khởi.** Hai vế "trừ căn thì không, do căn thì có" dùng chữ **giả thiết** (<span class="han">施設</span> <span class="hanviet-inline">(thí thiết)</span>, *paññatti* — sự chế định, nói đến). Đại Ca-chiên-diên chứng minh: chỉ khi hội đủ căn – cảnh – thức mới "giả thiết" được xúc, và từ đó mới có thọ, niệm; thiếu điều kiện thì cả chuỗi không có chỗ hiển lộ. Đây là cách diễn khác của [lý duyên khởi](/tra-cuu/duyen-khoi/): các pháp tâm lý không tự hữu, chỉ sinh khi đủ duyên.
 
-**5. Ghi chú về chữ "hý luận" ở ¶11.** Như đã nêu cạnh khối trích, câu Hán <span class="han">若人所因念</span> không có chữ <span class="han">戲論</span>; "hý luận" trong câu Việt ¶11 là chữ dịch giả bổ sung cho mạch văn. Trong phần giảng rộng của Đại Ca-chiên-diên (¶24–26), chữ tương ứng với *papañca* của bản Pāḷi là <span class="han">分別</span> (phân biệt), không phải một thuật ngữ "hý luận" riêng. Người đọc nên để ý điểm này khi so hai bản.
+**5. Ghi chú về chữ "hý luận" ở ¶11.** Như đã nêu cạnh khối trích, câu Hán <span class="han">若人所因念</span> <span class="hanviet-inline">(nhược nhân sở nhân niệm)</span> không có chữ <span class="han">戲論</span> <span class="hanviet-inline">(hí luận)</span>; "hý luận" trong câu Việt ¶11 là chữ dịch giả bổ sung cho mạch văn. Trong phần giảng rộng của Đại Ca-chiên-diên (¶24–26), chữ tương ứng với *papañca* của bản Pāḷi là <span class="han">分別</span> (phân biệt), không phải một thuật ngữ "hý luận" riêng. Người đọc nên để ý điểm này khi so hai bản.
 
 **6. Vì sao chọn Đại Ca-chiên-diên.** Ngài là vị nổi tiếng về tài **phân biệt rộng** nghĩa lý một lời dạy vắn tắt, nên được cả Thế Tôn lẫn các đồng phạm hạnh có trí khen ngợi. Ảnh dụ lõi cây vừa là lời khiêm tốn, vừa là bài học về thái độ cầu pháp: nên hỏi ngay nơi cái gốc khi còn có thể.
 
@@ -177,10 +190,10 @@ Theo danh mục tương đương của SuttaCentral, MA115 có bản song song �
 |---|---|---|
 | Tên người hỏi | <span class="han">執杖釋</span> Chấp Trượng Thích (người cầm gậy) | Daṇḍapāṇi (Gậy cầm tay), họ Thích |
 | Nơi chốn | Thích-ki-sấu, Ca-duy-la-vệ, rừng trúc chùa Thích-ca, Đại Lâm | Kapilavatthu, vườn Nigrodha, rừng Đại Lâm |
-| Phản ứng người hỏi | nghe xong **"không cho là phải, không cho là trái"** (<span class="han">不是不非</span>), lắc đầu rồi đi | lắc đầu, lè lưỡi, trán nổi **ba đường nhăn**, chống gậy đi |
+| Phản ứng người hỏi | nghe xong **"không cho là phải, không cho là trái"** (<span class="han">不是不非</span> <span class="hanviet-inline">(bất thị bất phi)</span>), lắc đầu rồi đi | lắc đầu, lè lưỡi, trán nổi **ba đường nhăn**, chống gậy đi |
 | Chuỗi tâm sau xúc | thọ → tưởng → **tư** (<span class="han">思</span>) → **niệm** (<span class="han">念</span>) → **phân biệt** (<span class="han">分別</span>) — năm bước | thọ → tưởng → **suy tầm** (vitakka) → **hý luận** (papañca) — bốn bước |
-| Cách diễn "chấm dứt" | "**tận cùng biên tế khổ**" (<span class="han">是說苦邊</span>); gắn với "xuất gia học đạo, tu tập tư tưởng" | "đoạn tận bảy tùy miên… **không còn dư tàn**" |
-| A-nan hỏi tên | **đang cầm quạt hầu** (<span class="han">執拂</span>) Phật thì hỏi | hỏi sau khi nghe Thế Tôn khen Mahākaccāna |
+| Cách diễn "chấm dứt" | "**tận cùng biên tế khổ**" (<span class="han">是說苦邊</span> <span class="hanviet-inline">(thị thuyết khổ biên)</span>); gắn với "xuất gia học đạo, tu tập tư tưởng" | "đoạn tận bảy tùy miên… **không còn dư tàn**" |
+| A-nan hỏi tên | **đang cầm quạt hầu** (<span class="han">執拂</span> <span class="hanviet-inline">(chấp phất)</span>) Phật thì hỏi | hỏi sau khi nghe Thế Tôn khen Mahākaccāna |
 | Phần kết | đặt tên "Mật hoàn dụ" + thêm lời khuyên **tụng đọc** vì pháp này "đưa đến Niết-bàn" | đặt tên "Mật hoàn", Ānanda hoan hỷ tín thọ (không có lời khuyên tụng đọc) |
 
 Hai điểm đáng chú ý: ở bản Hán, chuỗi tâm dài hơn một bước — chèn "niệm" (<span class="han">念</span>) giữa "tư" và "phân biệt" — và đoạn kết MA115 có thêm lời Thế Tôn khuyên chúng Tỳ-kheo thọ trì, tụng đọc pháp môn này, chi tiết không có trong chánh văn MN18.
