@@ -18,17 +18,18 @@ draft: false
 
 ## Bối cảnh
 
-Kinh thuộc quyển 51, phẩm Đại (phẩm thứ 16) của [Trung A-hàm](/tra-cuu/kitagiri/), bản Hán <span class="han">中阿含經</span> do Tăng-già-đề-bà (Saṅghadeva) dịch đời Đông Tấn (397–398), bản Việt của HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/); cuối kinh ghi <span class="han">阿濕貝經第四竟（四千一百九十九字）</span> — "Kinh A-thấp-bối, bài thứ tư, hết, bốn ngàn một trăm chín mươi chín chữ". Mở đầu, [Đức Phật](/tra-cuu/duc-phat/) đang du hành nước Ca-thi (Kāsi) cùng đại chúng Tỳ-kheo, dừng chân một nơi và đặt ra nếp sống **một ngày chỉ ăn một lần** (<span class="han">日一食</span>), nêu ngay các lợi ích tự thân: vô vi vô cầu, không bệnh không đau, thân thể nhẹ nhàng, khí lực dồi dào, an ổn khoái lạc.
+Kinh thuộc quyển 51, phẩm Đại (phẩm thứ 16) của [Trung A-hàm](/tra-cuu/kitagiri/), bản Hán <span class="han">中阿含經</span> <span class="hanviet-inline">(Trung A-hàm kinh)</span> do Tăng-già-đề-bà (Saṅghadeva) dịch đời Đông Tấn (397–398), bản Việt của HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/); cuối kinh ghi <span class="han">阿濕貝經第四竟（四千一百九十九字）</span> <span class="hanviet-inline">(A-thấp-bối kinh đệ tứ cánh (tứ thiên nhất bách cửu thập cửu tự))</span> — "Kinh A-thấp-bối, bài thứ tư, hết, bốn ngàn một trăm chín mươi chín chữ". Mở đầu, [Đức Phật](/tra-cuu/duc-phat/) đang du hành nước Ca-thi (Kāsi) cùng đại chúng Tỳ-kheo, dừng chân một nơi và đặt ra nếp sống **một ngày chỉ ăn một lần** (<span class="han">日一食</span> <span class="hanviet-inline">(nhật nhất thực)</span>), nêu ngay các lợi ích tự thân: vô vi vô cầu, không bệnh không đau, thân thể nhẹ nhàng, khí lực dồi dào, an ổn khoái lạc.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 195 ¶1-3</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊迦尸國，與大比丘眾俱，遊在一處，告諸比丘：「我日一食，日一食已，無為無求，無有病痛，身體輕便，氣力康強，安隱快樂。汝等亦應日一食，日一食已，無為無求，無有病痛，身體輕便，氣力康強，安隱快樂。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Ca-thi quốc, dữ đại Tỳ-kheo chúng câu, du tại nhất xứ, cáo chư Tỳ-kheo: “Ngã nhật nhất thực, nhật nhất thực dĩ, vô vi vô cầu, vô hữu bệnh thống, thân thể khinh tiện, khí lực khang cường, an ổn khoái lạc. Nhữ đẳng diệc ưng nhật nhất thực, nhật nhất thực dĩ, vô vi vô cầu, vô hữu bệnh thống, thân thể khinh tiện, khí lực khang cường, an ổn khoái lạc.”</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Phật trú tại nước Ca-thi cùng với đại chúng Tỳ-kheo.</p>
 <p class="viet">Trong lúc dừng chân tại một nơi, Đức Phật nói với các Tỳ-kheo rằng:<br>“Ta một ngày chỉ ăn một lần. Một ngày chỉ ăn một lần xong, vô vi vô cầu, không bệnh không đau, thân thể nhẹ nhàng, khí lực dồi dào, an ổn khoái lạc. Các ngươi cũng nên một ngày chỉ ăn một lần. Một ngày chỉ ăn một lần xong, vô vi, vô cầu, không bệnh không đau, thân thể nhẹ nhàng, khí lực dồi dào, an ổn khoái lạc.</p>
 <span class="kinh-cite">MA 195 - T26 0749c03–c08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma195/vi/tue_sy" target="_blank" rel="noopener">ma195/vi/tue_sy</a>)</span>
 </div></div>
 
-Thế Tôn thi thiết giới một-ngày-một-bữa cho chúng Tỳ-kheo; đại chúng đều phụng trì học giới ấy cùng các pháp vi diệu trong cảnh giới của Ngài. Rồi Ngài lần hồi đi đến Ca-la-lại (Kīṭāgiri), trú trong rừng Thi-nhiếp-hòa (<span class="han">尸攝和林</span>) ở phía Bắc thôn Ca-la-lại.
+Thế Tôn thi thiết giới một-ngày-một-bữa cho chúng Tỳ-kheo; đại chúng đều phụng trì học giới ấy cùng các pháp vi diệu trong cảnh giới của Ngài. Rồi Ngài lần hồi đi đến Ca-la-lại (Kīṭāgiri), trú trong rừng Thi-nhiếp-hòa (<span class="han">尸攝和林</span> <span class="hanviet-inline">(Thi-nhiếp-hòa lâm)</span>) ở phía Bắc thôn Ca-la-lại.
 
 <img src="/images/posts/ma195-canh-ca-la-lai-v1.webp" alt="Minh hoạ: Đức Phật ngồi dưới tán cây bên thôn Ca-la-lại, ôn tồn gạn hỏi hai Tỳ-kheo A-thấp-bối và Phất-na-bà-tu đang chắp tay đứng, chung quanh có các Tỳ-kheo ngồi nghe" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
@@ -38,11 +39,12 @@ Tại Ca-la-lại lúc ấy có hai Tỳ-kheo [A-thấp-bối và Phất-na-bà-
 
 <div class="kinh"><div class="kinh-head">Lời từ chối - MA 195 ¶8</div><div class="kinh-body">
 <p class="han">諸賢！我等朝食、暮食、晝食、過中食。朝食、暮食、晝食、過中食已，無為無求，無有病痛，身體輕便，氣力康強，安隱快樂，我等何緣捨現而須待後？</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư hiền! Ngã đẳng triều thực, mộ thực, trú thực, quá trung thực. Triều thực, mộ thực, trú thực, quá trung thực dĩ, vô vi vô cầu, vô hữu bệnh thống, thân thể khinh tiện, khí lực khang cường, an ổn khoái lạc, ngã đẳng hà duyên xả hiện nhi tu đãi hậu?</p>
 <p class="viet">Này chư Hiền, chúng tôi sáng ăn, chiều ăn, tối ăn, quá ngọ ăn. Vì sáng ăn, chiều ăn, tối ăn, quá ngọ ăn, xong rồi, vô vi, vô cầu, không có đau bệnh, thân thể nhẹ nhàng, khí lực dồi dào, an ổn khoái lạc. Chúng tôi vì duyên do gì mà bỏ hiện tại để phải chờ đợi cái mai sau?</p>
 <span class="kinh-cite">MA 195 - T26 0749c27–0750a02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma195/vi/tue_sy" target="_blank" rel="noopener">ma195/vi/tue_sy</a>)</span>
 </div></div>
 
-Câu "bỏ hiện tại để chờ đợi cái mai sau" (<span class="han">捨現而須待後</span>) là nút thắt của cả kinh: hai vị cho rằng lợi ích thấy ngay (ăn no, khỏe) đáng tin hơn lợi ích "về sau". Họ nói như thế **ba lần** (<span class="han">再三</span>); chúng Tỳ-kheo không sao làm họ trừ bỏ **ác tà kiến**, đành rời chỗ ngồi bỏ đi, rồi đến đảnh lễ Thế Tôn, thuật lại đầu đuôi — lặp đủ lời khuyên và lời từ chối ba lần — và thưa rằng họ không thể khuyến hóa được hai vị nên mới bỏ về.
+Câu "bỏ hiện tại để chờ đợi cái mai sau" (<span class="han">捨現而須待後</span> <span class="hanviet-inline">(xả hiện nhi tu đãi hậu)</span>) là nút thắt của cả kinh: hai vị cho rằng lợi ích thấy ngay (ăn no, khỏe) đáng tin hơn lợi ích "về sau". Họ nói như thế **ba lần** (<span class="han">再三</span> <span class="hanviet-inline">(tái tam)</span>); chúng Tỳ-kheo không sao làm họ trừ bỏ **ác tà kiến**, đành rời chỗ ngồi bỏ đi, rồi đến đảnh lễ Thế Tôn, thuật lại đầu đuôi — lặp đủ lời khuyên và lời từ chối ba lần — và thưa rằng họ không thể khuyến hóa được hai vị nên mới bỏ về.
 
 ## Thế Tôn cho gọi và gạn hỏi
 
@@ -50,6 +52,7 @@ Nghe trình, Thế Tôn sai một Tỳ-kheo nhân danh Ngài đi gọi hai vị.
 
 <div class="kinh"><div class="kinh-head">Cho gọi - MA 195 ¶13-14</div><div class="kinh-body">
 <p class="han">世尊聞已，告一比丘：「汝往至阿濕貝、弗那婆修比丘所，語如是曰：『阿濕貝！弗那婆修！世尊呼汝等。』」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn văn dĩ, cáo nhất Tỳ-kheo: “Nhữ vãng chí A-thấp-bối, Phất-na-bà-tu Tỳ-kheo sở, ngữ như thị viết: ‘A-thấp-bối! Phất-na-bà-tu! Thế Tôn hô nhữ đẳng.’”</p>
 <p class="viet">Ngươi đến chỗ A-thấp-bối và Phất-na-bà-tu mà nói như thế này: ‘Này A-thấp-bối và Phất-na-bà-tu, Đức Thế Tôn gọi các thầy.</p>
 <span class="kinh-cite">MA 195 - T26 0750a27–a29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma195/vi/tue_sy" target="_blank" rel="noopener">ma195/vi/tue_sy</a>)</span>
 </div></div>
@@ -62,8 +65,10 @@ Thế Tôn hỏi trước: phải chăng các ngươi hiểu pháp Ta dạy **m�
 
 <div class="kinh"><div class="kinh-head">Lối hiểu một chiều - MA 195 ¶20-21</div><div class="kinh-body">
 <p class="han">汝等知說如是法。若有覺樂覺者，彼覺樂覺已，惡不善法轉增，善法轉減。若有覺苦覺者，彼覺苦覺已，惡不善法轉減，善法轉增耶？</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ đẳng tri thuyết như thị pháp. Nhược hữu giác lạc giác giả, bỉ giác lạc giác dĩ, ác bất thiện pháp chuyển tăng, thiện pháp chuyển giảm. Nhược hữu giác khổ giác giả, bỉ giác khổ giác dĩ, ác bất thiện pháp chuyển giảm, thiện pháp chuyển tăng da?</p>
 <p class="viet">Này A-thấp-bối và Phất-na-bà-tu, các ngươi có hiểu biết pháp Ta nói như vầy: ‘Nếu ai có cảm thọ về cảm thọ lạc, và khi người ấy cảm thọ về cảm thọ lạc rồi, thì các pháp ác bất thiện tăng trưởng, các pháp thiện lại giảm? Nếu ai cảm thọ về cảm thọ khổ, và khi cảm thọ về cảm thọ khổ rồi, pháp ác bất thiện giảm và các thiện pháp sanh trưởng?</p>
 <p class="han">唯然。我等如是知世尊說法。若有覺樂覺者，彼覺樂覺已，不善法轉增，善法轉減。若有覺苦覺者，彼覺苦覺已，不善法轉減，善法轉增。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Duy nhiên. Ngã đẳng như thị tri Thế Tôn thuyết pháp. Nhược hữu giác lạc giác giả, bỉ giác lạc giác dĩ, bất thiện pháp chuyển tăng, thiện pháp chuyển giảm. Nhược hữu giác khổ giác giả, bỉ giác khổ giác dĩ, bất thiện pháp chuyển giảm, thiện pháp chuyển tăng.</p>
 <p class="viet">Quả vậy, bạch Thế Tôn. Chúng con biết Đức Thế Tôn nói pháp như vậy, ‘Nếu ai có cảm thọ về cảm thọ lạc, và khi đã cảm thọ về cảm thọ lạc rồi, pháp ác bất thiện tăng trưởng và thiện pháp tổn giảm. Nếu ai cảm thọ về cảm thọ khổ, và khi đã cảm thọ về cảm thọ khổ rồi thì pháp ác bất thiện giảm và pháp thiện tăng trưởng.</p>
 <span class="kinh-cite">MA 195 - T26 0750b24–0750c02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma195/vi/tue_sy" target="_blank" rel="noopener">ma195/vi/tue_sy</a>)</span>
 </div></div>
@@ -72,6 +77,7 @@ Thế Tôn hỏi trước: phải chăng các ngươi hiểu pháp Ta dạy **m�
 
 <div class="kinh"><div class="kinh-head">Thế Tôn quở - MA 195 ¶22-23</div><div class="kinh-body">
 <p class="han">汝等癡人！何由知我如是說法？汝等癡人！從何口聞知如是說法？汝等癡人！我不一向說，汝等一向受持。汝等癡人！為眾多比丘語時，應如是如法答：『我等未知，當問諸比丘！』」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ đẳng si nhân! Hà do tri ngã như thị thuyết pháp? Nhữ đẳng si nhân! Tùng hà khẩu văn tri như thị thuyết pháp? Nhữ đẳng si nhân! Ngã bất nhất hướng thuyết, nhữ đẳng nhất hướng thọ trì. Nhữ đẳng si nhân! Vi chúng đa Tỳ-kheo ngữ thời, ưng như thị như pháp đáp: ‘Ngã đẳng vị tri, đương vấn chư Tỳ-kheo!’”</p>
 <p class="viet">Các ngươi là người ngu. Do đâu mà các ngươi biết ta nói pháp như vậy? Các ngươi là người ngu. Từ miệng ai mà các ngươi biết Ta nói pháp như vậy? Các ngươi là người ngu. Ta không nói một chiều, mà các ngươi lại thọ trì một chiều. Các ngươi là người ngu. Khi nào được các Tỳ-kheo hỏi, các ngươi phải đáp đúng như pháp rằng, ‘Chúng tôi chưa biết, sẽ hỏi lại các Tỳ-kheo.</p>
 <span class="kinh-cite">MA 195 - T26 0750c03–c07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma195/vi/tue_sy" target="_blank" rel="noopener">ma195/vi/tue_sy</a>)</span>
 </div></div>
@@ -80,6 +86,7 @@ Rồi Ngài quay sang hỏi **chúng Tỳ-kheo** có hiểu một chiều như t
 
 <div class="kinh"><div class="kinh-head">Bốn vế đúng - MA 195 ¶26</div><div class="kinh-body">
 <p class="han">我等如是知世尊說法，或有覺樂覺者，惡不善法轉增，善法轉減。或有覺樂覺者，惡不善法轉減，善法轉增。或有覺苦覺者，惡不善法轉增，善法轉減。或有覺苦覺者，惡不善法轉減，善法轉增。世尊！我等如是知世尊所說法。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã đẳng như thị tri Thế Tôn thuyết pháp, hoặc hữu giác lạc giác giả, ác bất thiện pháp chuyển tăng, thiện pháp chuyển giảm. Hoặc hữu giác lạc giác giả, ác bất thiện pháp chuyển giảm, thiện pháp chuyển tăng. Hoặc hữu giác khổ giác giả, ác bất thiện pháp chuyển tăng, thiện pháp chuyển giảm. Hoặc hữu giác khổ giác giả, ác bất thiện pháp chuyển giảm, thiện pháp chuyển tăng. Thế Tôn! Ngã đẳng như thị tri Thế Tôn sở thuyết pháp.</p>
 <p class="viet">Hoặc có cảm thọ về cảm thọ lạc thì ác pháp, bất thiện pháp tăng trưởng, pháp thiện lại giảm. Hoặc có cảm thọ về cảm thọ lạc, mà pháp ác bất thiện lại giảm, pháp thiện lại tăng trưởng. Hoặc có cảm thọ về cảm thọ khổ, nên pháp ác bất thiện lại tăng trưởng, pháp thiện lại tổn giảm. Hoặc có cảm thọ về cảm thọ khổ nên pháp ác bất thiện tổn giảm và pháp thiện tăng trưởng.</p>
 <span class="kinh-cite">MA 195 - T26 0750c12–c17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma195/vi/tue_sy" target="_blank" rel="noopener">ma195/vi/tue_sy</a>)</span>
 </div></div>
@@ -94,13 +101,15 @@ Ngài giải thích vì sao Ngài có quyền bảo "hãy đoạn" hay "hãy tu"
 
 <div class="kinh"><div class="kinh-head">Phản chứng và xác chứng (thọ lạc) - MA 195 ¶29, 31</div><div class="kinh-body">
 <p class="han">若我不知如真，不見、不解、不得、不正盡覺者，或有樂覺者，不善法轉增，善法轉減，我不應說斷樂覺。若我不知如真，不見、不解、不得、不正盡覺者，或有樂覺者，惡不善法轉減，善法轉增，我不應說修樂覺。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ngã bất tri như chân, bất kiến, bất giải, bất đắc, bất chính tận giác giả, hoặc hữu lạc giác giả, bất thiện pháp chuyển tăng, thiện pháp chuyển giảm, ngã bất ưng thuyết đoạn lạc giác. Nhược ngã bất tri như chân, bất kiến, bất giải, bất đắc, bất chính tận giác giả, hoặc hữu lạc giác giả, ác bất thiện pháp chuyển giảm, thiện pháp chuyển tăng, ngã bất ưng thuyết tu lạc giác.</p>
 <p class="viet">Nếu Ta không biết như thật, không thấy, không hiểu rõ, không chứng đắc, không giác ngộ cứu cánh; thì hoặc đối với một người có cảm thọ lạc mà pháp ác bất thiện giảm, pháp thiện tăng trưởng, Ta không nên nói hãy đoạn trừ cảm thọ lạc ấy. Nếu Ta không biết như thật, không thấy, không hiểu rõ, không chứng đắc, không chứng ngộ cứu cánh; thì hoặc đối với một người có cảm thọ lạc mà pháp ác bất thiện giảm, pháp thiện lại tăng trưởng, Ta không nên nói hãy tu tập cảm thọ lạc.</p>
 <p class="han">若我知如真，見、解、得、正盡覺者，或有樂覺者，惡不善法轉增，善法轉減，是故我說斷樂覺。若我知如真，見、解、得、正盡覺者，或有樂覺，惡不善法轉減，善法轉增，是故我說修樂覺。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ngã tri như chân, kiến, giải, đắc, chính tận giác giả, hoặc hữu lạc giác giả, ác bất thiện pháp chuyển tăng, thiện pháp chuyển giảm, thị cố ngã thuyết đoạn lạc giác. Nhược ngã tri như chân, kiến, giải, đắc, chính tận giác giả, hoặc hữu lạc giác, ác bất thiện pháp chuyển giảm, thiện pháp chuyển tăng, thị cố ngã thuyết tu lạc giác.</p>
 <p class="viet">Do bởi Ta biết như thật, thấy rõ, hiểu rõ, chứng đắc, giác ngộ cứu cánh; hoặc đối với một người có cảm thọ lạc, mà pháp ác bất thiện lại tăng, pháp thiện lại giảm, cho nên ta nói hãy đoạn trừ cảm thọ lạc. Do bởi Ta biết như thật, thấy rõ, hiểu rõ, chứng đắc, giác ngộ cứu cánh; hoặc đối với một người có cảm thọ lạc mà pháp ác bất thiện lại giảm, pháp thiện lại tăng trưởng, cho nên Ta nói hãy tu cảm thọ lạc.</p>
 <span class="kinh-cite">MA 195 - T26 0750c27–0751a12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma195/vi/tue_sy" target="_blank" rel="noopener">ma195/vi/tue_sy</a>)</span>
 </div></div>
 
-Lưu ý bản dịch Việt ở vế phản chứng đầu ghi "đối với một người có cảm thọ lạc mà pháp ác bất thiện **giảm**, pháp thiện **tăng trưởng**, Ta không nên nói hãy **đoạn trừ** cảm thọ lạc" — chữ "giảm/tăng" ở đây là lệch so với nguyên văn Hán: Hán ghép <span class="han">斷樂覺</span> ("đoạn lạc thọ") với <span class="han">不善法轉增，善法轉減</span> ("bất thiện **tăng**, thiện **giảm**"). Theo mạch lập luận (và đối chiếu câu xác chứng ¶31 ngay dưới), vế đáng "đoạn" phải là loại cảm thọ *nuôi lớn bất thiện*; vế đáng "tu" mới là loại *nuôi lớn thiện*. Khổ thọ (¶30, ¶32) cũng theo đúng khuôn phản chứng ấy: loại nuôi bất thiện thì đoạn, loại nuôi thiện thì tu.
+Lưu ý bản dịch Việt ở vế phản chứng đầu ghi "đối với một người có cảm thọ lạc mà pháp ác bất thiện **giảm**, pháp thiện **tăng trưởng**, Ta không nên nói hãy **đoạn trừ** cảm thọ lạc" — chữ "giảm/tăng" ở đây là lệch so với nguyên văn Hán: Hán ghép <span class="han">斷樂覺</span> <span class="hanviet-inline">(đoạn lạc giác)</span> ("đoạn lạc thọ") với <span class="han">不善法轉增，善法轉減</span> <span class="hanviet-inline">(bất thiện pháp chuyển tăng, thiện pháp chuyển giảm)</span> ("bất thiện **tăng**, thiện **giảm**"). Theo mạch lập luận (và đối chiếu câu xác chứng ¶31 ngay dưới), vế đáng "đoạn" phải là loại cảm thọ *nuôi lớn bất thiện*; vế đáng "tu" mới là loại *nuôi lớn thiện*. Khổ thọ (¶30, ¶32) cũng theo đúng khuôn phản chứng ấy: loại nuôi bất thiện thì đoạn, loại nuôi thiện thì tu.
 
 ## Thân lạc, thân khổ, tâm lạc, tâm khổ — tu hay không tu
 
@@ -108,8 +117,10 @@ Khác với bản Pāḷi (xét ba thọ), bản Hán triển khai theo **bốn 
 
 <div class="kinh"><div class="kinh-head">Bốn phạm trù thân/tâm - MA 195 ¶33-34</div><div class="kinh-body">
 <p class="han">我不說修一切身樂，亦不說莫修一切身樂。我不說修一切身苦，亦不說莫修一切身苦。我不說修一切心樂，亦不說莫修一切心樂。我不說修一切心苦，亦不說莫修一切心苦。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã bất thuyết tu nhất thiết thân lạc, diệc bất thuyết mạc tu nhất thiết thân lạc. Ngã bất thuyết tu nhất thiết thân khổ, diệc bất thuyết mạc tu nhất thiết thân khổ. Ngã bất thuyết tu nhất thiết tâm lạc, diệc bất thuyết mạc tu nhất thiết tâm lạc. Ngã bất thuyết tu nhất thiết tâm khổ, diệc bất thuyết mạc tu nhất thiết tâm khổ.</p>
 <p class="viet">Ta không nói tu tập tất cả thân lạc, cũng không nói không nên tu tập tất cả thân lạc. Ta không nói tu tập tất cả thân khổ, cũng không nói không nên tu tập tất cả thân khổ. Ta không nói tu tập tất cả tâm lạc, cũng không nói không nên tu tập tất cả về tâm lạc. Ta không nói tu tập tất cả tâm khổ, cũng không nói không nên tu tập tất cả tâm khổ.</p>
 <p class="han">云何身樂我說不修？若修身樂，惡不善法轉增，善法轉減者，如是身樂我說不修。云何身樂我說修耶？若修身樂，惡不善法轉減，善法轉增者，如是身樂我說修也。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà thân lạc ngã thuyết bất tu? Nhược tu thân lạc, ác bất thiện pháp chuyển tăng, thiện pháp chuyển giảm giả, như thị thân lạc ngã thuyết bất tu. Vân hà thân lạc ngã thuyết tu da? Nhược tu thân lạc, ác bất thiện pháp chuyển giảm, thiện pháp chuyển tăng giả, như thị thân lạc ngã thuyết tu dã.</p>
 <p class="viet">Thế nào là thân lạc mà ta nói là không tu? Nếu tu thân lạc mà pháp ác bất thiện tăng trưởng, pháp thiện lại giảm, thì thân lạc như vậy ta nói không nên tu. Thế nào là thân lạc mà Ta nói hãy tu? Nếu tu thân lạc mà pháp ác bất thiện giảm, thiện pháp tăng trưởng, thân lạc như vậy ta nói hãy tu.</p>
 <span class="kinh-cite">MA 195 - T26 0751a17–a25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma195/vi/tue_sy" target="_blank" rel="noopener">ma195/vi/tue_sy</a>)</span>
 </div></div>
@@ -129,28 +140,31 @@ Mỗi phạm trù đều dùng chung một phép thử: *tu nó mà bất thiệ
 
 ## Khuôn chung của bảy hạng người
 
-Từ chuyện cảm thọ, Thế Tôn nói rộng về nỗ lực tu tập: Ngài **không** nói mọi Tỳ-kheo đều còn phải "hành không phóng dật" (<span class="han">行無放逸</span>), cũng **không** nói mọi vị đều không cần.
+Từ chuyện cảm thọ, Thế Tôn nói rộng về nỗ lực tu tập: Ngài **không** nói mọi Tỳ-kheo đều còn phải "hành không phóng dật" (<span class="han">行無放逸</span> <span class="hanviet-inline">(hành vô phóng dật)</span>), cũng **không** nói mọi vị đều không cần.
 
 <div class="kinh"><div class="kinh-head">Không nói tất cả - MA 195 ¶37</div><div class="kinh-body">
 <p class="han">我不說一切比丘行無放逸，亦復不說一切比丘不行無放逸。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã bất thuyết nhất thiết Tỳ-kheo hành vô phóng dật, diệc phục bất thuyết nhất thiết Tỳ-kheo bất hành vô phóng dật.</p>
 <p class="viet">Ta không nói tất cả Tỳ-kheo đều thực hành sự không phóng dật, cũng không nói tất cả các Tỳ-kheo đều không thực hành sự không phóng dật.</p>
 <span class="kinh-cite">MA 195 - T26 0751b11–b13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma195/vi/tue_sy" target="_blank" rel="noopener">ma195/vi/tue_sy</a>)</span>
 </div></div>
 
-Ngài phân **bảy hạng người**, định nghĩa theo một khuôn chung: có hay không **thân chứng tám giải thoát** (<span class="han">八解脫</span>), lậu hoặc đã đoạn tận *hoàn toàn* nhờ tuệ kiến hay chưa, kèm lòng tin và mức tuệ quán. Hai hạng đầu đã xong việc nên **không** còn cần hành không phóng dật; năm hạng sau **vẫn còn** phải tinh cần. Dưới đây trích khuôn ở hạng đầu — bậc câu giải thoát.
+Ngài phân **bảy hạng người**, định nghĩa theo một khuôn chung: có hay không **thân chứng tám giải thoát** (<span class="han">八解脫</span> <span class="hanviet-inline">(bát giải thoát)</span>), lậu hoặc đã đoạn tận *hoàn toàn* nhờ tuệ kiến hay chưa, kèm lòng tin và mức tuệ quán. Hai hạng đầu đã xong việc nên **không** còn cần hành không phóng dật; năm hạng sau **vẫn còn** phải tinh cần. Dưới đây trích khuôn ở hạng đầu — bậc câu giải thoát.
 
 <div class="kinh"><div class="kinh-head">Bậc câu giải thoát - MA 195 ¶38</div><div class="kinh-body">
 <p class="han">云何比丘我說不行無放逸？若有比丘俱解脫者。云何比丘有俱解脫？若有比丘八解脫身觸成就遊，已慧見諸漏已盡已知，如是比丘有俱解脫，此比丘我說不行無放逸。所以者何？此賢者本已行無放逸，若此賢者本有放逸者，終無是處，是故我說此比丘不行無放逸。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà Tỳ-kheo ngã thuyết bất hành vô phóng dật? Nhược hữu Tỳ-kheo câu giải thoát giả. Vân hà Tỳ-kheo hữu câu giải thoát? Nhược hữu Tỳ-kheo bát giải thoát thân xúc thành tựu du, dĩ tuệ kiến chư lậu dĩ tận dĩ tri, như thị Tỳ-kheo hữu câu giải thoát, thử Tỳ-kheo ngã thuyết bất hành vô phóng dật. Sở dĩ giả hà? Thử hiền giả bản dĩ hành vô phóng dật, nhược thử hiền giả bản hữu phóng dật giả, chung vô thị xứ, thị cố ngã thuyết thử Tỳ-kheo bất hành vô phóng dật.</p>
 <p class="viet">Thế nào là Tỳ-kheo không thực hành sự không phóng dật? Nếu có vị Tỳ-kheo nào chứng câu giải thoát. Thế nào là Tỳ-kheo có câu giải thoát? Nếu có Tỳ-kheo đối với tám giải thoát, thân đã chứng, thành tựu an trụ, do tuệ kiến mà các lậu đã diệt tận, đã biết rõ. Như vậy là Tỳ-kheo có câu giải thoát. Vị Tỳ-kheo này ta nói thực hành sự không phóng dật. Nếu Hiền giả này vốn có phóng dật thì điều ấy không bao giờ có. Vì vậy, Ta nói vị Tỳ-kheo này không thực hành sự không phóng dật.</p>
 <span class="kinh-cite">MA 195 - T26 0751b13–b19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma195/vi/tue_sy" target="_blank" rel="noopener">ma195/vi/tue_sy</a>)</span>
 </div></div>
 
-Lưu ý bản dịch Việt trong khối trên có một chỗ tự mâu thuẫn: giữa đoạn ghi "Vị Tỳ-kheo này **ta nói thực hành** sự không phóng dật", nhưng câu kết lại ghi "Ta nói vị Tỳ-kheo này **không thực hành** sự không phóng dật". Nguyên văn Hán cả hai lần đều là <span class="han">不行無放逸</span> ("không hành không phóng dật"), tức **không còn cần** tinh cần nữa, vì <span class="han">本已行無放逸</span> — "vốn đã hành không phóng dật", việc đã làm xong. Câu "ta nói thực hành" ở giữa là chỗ sót chữ "không" của bản dịch; nghĩa đúng (đối chiếu Pāḷi MN70 *na appamādena karaṇīyaṁ*) là bậc câu giải thoát **không còn việc phải làm** nhờ không phóng dật.
+Lưu ý bản dịch Việt trong khối trên có một chỗ tự mâu thuẫn: giữa đoạn ghi "Vị Tỳ-kheo này **ta nói thực hành** sự không phóng dật", nhưng câu kết lại ghi "Ta nói vị Tỳ-kheo này **không thực hành** sự không phóng dật". Nguyên văn Hán cả hai lần đều là <span class="han">不行無放逸</span> <span class="hanviet-inline">(bất hành vô phóng dật)</span> ("không hành không phóng dật"), tức **không còn cần** tinh cần nữa, vì <span class="han">本已行無放逸</span> <span class="hanviet-inline">(bản dĩ hành vô phóng dật)</span> — "vốn đã hành không phóng dật", việc đã làm xong. Câu "ta nói thực hành" ở giữa là chỗ sót chữ "không" của bản dịch; nghĩa đúng (đối chiếu Pāḷi MN70 *na appamādena karaṇīyaṁ*) là bậc câu giải thoát **không còn việc phải làm** nhờ không phóng dật.
 
 Với hạng thứ ba trở đi, Thế Tôn nói vị ấy **còn phải** hành không phóng dật, vì còn một quả để đạt — như bậc thân chứng dưới đây:
 
 <div class="kinh"><div class="kinh-head">Bậc thân chứng - MA 195 ¶40</div><div class="kinh-body">
 <p class="han">云何比丘我為說行無放逸？若有比丘非俱解脫亦非慧解脫，而有身證。云何比丘而有身證？若有比丘八解脫身觸成就遊，不以慧見諸漏已盡已知，如是比丘而有身證。此比丘我為說行無放逸</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà Tỳ-kheo ngã vị thuyết hành vô phóng dật? Nhược hữu Tỳ-kheo phi câu giải thoát diệc phi tuệ giải thoát, nhi hữu thân chứng. Vân hà Tỳ-kheo nhi hữu thân chứng? Nhược hữu Tỳ-kheo bát giải thoát thân xúc thành tựu du, bất dĩ tuệ kiến chư lậu dĩ tận dĩ tri, như thị Tỳ-kheo nhi hữu thân chứng. Thử Tỳ-kheo ngã vị thuyết hành vô phóng dật</p>
 <p class="viet">Này các Tỳ-kheo, tại sao Ta nói thành tựu sự không phóng dật? Hoặc Tỳ-kheo không có câu giải thoát, cũng không có tuệ giải thoát mà có thân chứng. Thế nào là Tỳ-kheo có thân chứng? Tỳ-kheo đối với tám giải thoát, đã tự thân tác chứng, thành tựu an trụ, không do tuệ kiến mà các lậu đã diệt tận, đã biết rõ. Như vậy là Tỳ-kheo có thân chứng. Tỳ-kheo này Ta nói thực hành sự không phóng dật.</p>
 <span class="kinh-cite">MA 195 - T26 0751b26–0751c02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma195/vi/tue_sy" target="_blank" rel="noopener">ma195/vi/tue_sy</a>)</span>
 </div></div>
@@ -170,13 +184,13 @@ Thân chứng tám giải thoát nhưng **không** do tuệ kiến đoạn tận
 Không thân chứng, nhưng tín tâm quyết định nơi Phật–Pháp–Tăng, tùy pháp được nghe mà do tuệ có **tăng thượng quán, tăng thượng nhẫn**. → **Còn** phải tinh cần.
 
 ### 5. Bậc tín giải thoát (*saddhāvimutta*)
-Như kiến đáo, nhưng do tuệ chỉ "quán và nhẫn, **không bằng kiến đáo**" (<span class="han">不如見到</span>). → **Còn** phải tinh cần.
+Như kiến đáo, nhưng do tuệ chỉ "quán và nhẫn, **không bằng kiến đáo**" (<span class="han">不如見到</span> <span class="hanviet-inline">(bất như kiến đáo)</span>). → **Còn** phải tinh cần.
 
 ### 6. Bậc (tùy) pháp hành (*dhammānusārī*)
 Tín tâm quyết định Phật–Pháp–Tăng, do tuệ có tăng thượng quán, tăng thượng nhẫn. → **Còn** phải tinh cần; trong **hai quả** chắc được một — cứu cánh trí ngay hiện tại, nếu còn hữu dư thì đắc [A-na-hàm](/tra-cuu/bat-lai/).
 
 ### 7. Bậc (tùy) tín hành (*saddhānusārī*)
-Như pháp hành, nhưng do tuệ chỉ "quán và nhẫn, **không như pháp hành**" (<span class="han">不如法行</span>). → **Còn** phải tinh cần; cũng trong hai quả được một.
+Như pháp hành, nhưng do tuệ chỉ "quán và nhẫn, **không như pháp hành**" (<span class="han">不如法行</span> <span class="hanviet-inline">(bất như pháp hành)</span>). → **Còn** phải tinh cần; cũng trong hai quả được một.
 
 ### Bảng tổng hợp bảy hạng người
 
@@ -196,8 +210,10 @@ Thế Tôn khẳng định **cứu cánh trí** (<span class="han">究竟智</sp
 
 <div class="kinh"><div class="kinh-head">Tuần tự học hành - MA 195 ¶45-46</div><div class="kinh-body">
 <p class="han">我不說一切諸比丘得究竟智，亦復不說一切諸比丘初得究竟智，然漸漸習學趣迹，受教受訶，然後諸比丘得究竟智。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã bất thuyết nhất thiết chư Tỳ-kheo đắc cứu cánh trí, diệc phục bất thuyết nhất thiết chư Tỳ-kheo sơ đắc cứu cánh trí, nhiên tiệm tiệm tập học thú tích, thọ giáo thọ ha, nhiên hậu chư Tỳ-kheo đắc cứu cánh trí.</p>
 <p class="viet">Ta không nói tất cả Tỳ-kheo được cứu cánh trí, cũng không nói tất cả các Tỳ-kheo ngay từ đầu được cứu cánh trí, song tuần tự học tập và thực hành, nhận lãnh giáo huấn, chịu khiển trách, sau đó các Tỳ-kheo mới được cứu cánh trí</p>
 <p class="han">或有信者便往詣，往詣已便奉習，奉習已便一心聽法，一心聽法已便持法，持法已便思惟，思惟已便平量，平量已便觀察，賢聖弟子觀察已，身諦作證，慧增上觀</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hoặc hữu tín giả tiện vãng nghệ, vãng nghệ dĩ tiện phụng tập, phụng tập dĩ tiện nhất tâm thính pháp, nhất tâm thính pháp dĩ tiện trì pháp, trì pháp dĩ tiện tư duy, tư duy dĩ tiện bình lượng, bình lượng dĩ tiện quán sát, hiền thánh đệ tử quán sát dĩ, thân đế tác chứng, tuệ tăng thượng quán</p>
 <p class="viet">Hoặc có tín giả liền tìm đến. Tìm đến rồi liền phụng sự; phụng sự rồi liền nhất tâm nghe pháp; nhất tâm nghe pháp rồi liền thọ trì pháp; thọ trì pháp rồi liền tư duy về pháp; tư duy về pháp rồi liền chấp nhận; chấp nhận rồi liền quán sát về pháp. Đệ tử Hiền Thánh quán sát về pháp rồi thì tự thân tác chứng chân đế, và do tuệ có tăng thượng quán.</p>
 <span class="kinh-cite">MA 195 - T26 0752a26–0752b06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma195/vi/tue_sy" target="_blank" rel="noopener">ma195/vi/tue_sy</a>)</span>
 </div></div>
@@ -210,16 +226,19 @@ Thế Tôn nêu có một pháp gọi là **tứ cú** (<span class="han">四句
 
 <div class="kinh"><div class="kinh-head">Tứ cú và lời thoái thác - MA 195 ¶47-48</div><div class="kinh-body">
 <p class="han">有法名四句，我欲為汝說，汝等欲知耶？</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu pháp danh tứ cú, ngã dục vị nhữ thuyết, nhữ đẳng dục tri da?</p>
 <p class="viet">có pháp được gọi là tứ cú, Ta nói cho các ngươi nghe, các ngươi có muốn biết không?</p>
 <p class="han">世尊！我等是誰？何由知法？</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn! Ngã đẳng thị thùy? Hà do tri pháp?</p>
 <p class="viet">Chúng con là hạng người nào và do đâu hiểu được pháp?</p>
 <span class="kinh-cite">MA 195 - T26 0752b11–b13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma195/vi/tue_sy" target="_blank" rel="noopener">ma195/vi/tue_sy</a>)</span>
 </div></div>
 
-Thấy hai vị si mê đã "vượt quá sự chỉ dạy của Ta, cách biệt pháp luật quá xa", Thế Tôn **thầm nghĩ** (<span class="han">便作是念</span> — ở bản Hán là lời tự nghĩ, không nói ra, khác bản Pāḷi nói thẳng): ngay một bậc đạo sư còn tham đắm vật dục mà đệ tử cũng không nên phóng dật, huống chi Ngài là bậc không tham đắm, viễn ly vật dục. Người đệ tử có lòng tin nên nghĩ "Thế Tôn là Thầy ta, ta là đệ tử"; ai nhiều phần hành trong **cảnh giới của Thế Tôn** (<span class="han">世尊境界</span>) thì đi khắp bốn phương đều được an lạc.
+Thấy hai vị si mê đã "vượt quá sự chỉ dạy của Ta, cách biệt pháp luật quá xa", Thế Tôn **thầm nghĩ** (<span class="han">便作是念</span> <span class="hanviet-inline">(tiện tác thị niệm)</span> — ở bản Hán là lời tự nghĩ, không nói ra, khác bản Pāḷi nói thẳng): ngay một bậc đạo sư còn tham đắm vật dục mà đệ tử cũng không nên phóng dật, huống chi Ngài là bậc không tham đắm, viễn ly vật dục. Người đệ tử có lòng tin nên nghĩ "Thế Tôn là Thầy ta, ta là đệ tử"; ai nhiều phần hành trong **cảnh giới của Thế Tôn** (<span class="han">世尊境界</span> <span class="hanviet-inline">(Thế Tôn cảnh giới)</span>) thì đi khắp bốn phương đều được an lạc.
 
 <div class="kinh"><div class="kinh-head">Đi bốn phương đều an lạc - MA 195 ¶49</div><div class="kinh-body">
 <p class="han">若遊東方，必得安樂，無眾苦患；若遊南方、西方、北方者，必得安樂，無眾苦患。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược du đông phương, tất đắc an lạc, vô chúng khổ hoạn; nhược du nam phương, tây phương, bắc phương giả, tất đắc an lạc, vô chúng khổ hoạn.</p>
 <p class="viet">Nếu trú ở phương Đông, chắc chắn sẽ được an lạc, không có chỗ khổ hoạn. Nếu trụ ở phương Nam, phương Tây và phương Bắc, chắc chắn sẽ được an lạc, không có các khổ hoạn.</p>
 <span class="kinh-cite">MA 195 - T26 0752b21–b23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma195/vi/tue_sy" target="_blank" rel="noopener">ma195/vi/tue_sy</a>)</span>
 </div></div>
@@ -230,15 +249,16 @@ Người đệ tử ấy, thiện pháp ngày đêm tăng trưởng không suy t
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MA 195 ¶50</div><div class="kinh-body">
 <p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy, các Tỳ-kheo nghe Phật thuyết, hoan hỷ phụng hành.</p>
 <span class="kinh-cite">MA 195 - T26 0752c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma195/vi/tue_sy" target="_blank" rel="noopener">ma195/vi/tue_sy</a>)</span>
 </div></div>
 
-Sau câu kết, bản Hán còn ghi dòng kết thúc kinh <span class="han">阿濕貝經第四竟（四千一百九十九字）</span> — "Kinh A-thấp-bối, bài thứ tư, hết, bốn ngàn một trăm chín mươi chín chữ" — rồi dòng kết quyển <span class="han">中阿含經卷第五十一</span>. Đây là ghi chú của người kết tập, không thuộc nội dung thuyết giảng.
+Sau câu kết, bản Hán còn ghi dòng kết thúc kinh <span class="han">阿濕貝經第四竟（四千一百九十九字）</span> <span class="hanviet-inline">(A-thấp-bối kinh đệ tứ cánh (tứ thiên nhất bách cửu thập cửu tự))</span> — "Kinh A-thấp-bối, bài thứ tư, hết, bốn ngàn một trăm chín mươi chín chữ" — rồi dòng kết quyển <span class="han">中阿含經卷第五十一</span> <span class="hanviet-inline">(Trung A-hàm kinh quyển đệ ngũ thập nhất)</span>. Đây là ghi chú của người kết tập, không thuộc nội dung thuyết giảng.
 
 ## Giải thích
 
-**1. Lý lẽ "thấy ngay thì tin được" bị bẻ ở đâu.** Hai Tỳ-kheo biện minh việc ăn bốn thời bằng một cảm thọ: ăn no thì thấy khỏe, an ổn ngay bây giờ. Thế Tôn không phủ nhận cảm giác ấy có thật, mà chỉ ra nó không phải thước đo. Mấu chốt nằm ở chỗ Ngài "không nói một chiều" (<span class="han">不一向</span>): không hề dạy rằng hễ thọ lạc là bất thiện tăng, hễ thọ khổ là thiện tăng. Cùng một thọ lạc, phải xét nó đang nuôi lớn điều gì rồi mới biết nên giữ hay nên bỏ.
+**1. Lý lẽ "thấy ngay thì tin được" bị bẻ ở đâu.** Hai Tỳ-kheo biện minh việc ăn bốn thời bằng một cảm thọ: ăn no thì thấy khỏe, an ổn ngay bây giờ. Thế Tôn không phủ nhận cảm giác ấy có thật, mà chỉ ra nó không phải thước đo. Mấu chốt nằm ở chỗ Ngài "không nói một chiều" (<span class="han">不一向</span> <span class="hanviet-inline">(bất nhất hướng)</span>): không hề dạy rằng hễ thọ lạc là bất thiện tăng, hễ thọ khổ là thiện tăng. Cùng một thọ lạc, phải xét nó đang nuôi lớn điều gì rồi mới biết nên giữ hay nên bỏ.
 
 **2. Thân–tâm, lạc–khổ: bốn phạm trù, không gộp thành quy tắc máy móc.** Dễ hiểu lầm rằng "lạc nên giữ, khổ nên bỏ". Kinh nói ngược lại cái máy móc đó: có thân lạc, tâm lạc phải bỏ (khi nuôi bất thiện) và có thân khổ, tâm khổ nên tu (khi nuôi thiện). Bản Hán triển khai bốn phạm trù thân/tâm × lạc/khổ, nơi bản Pāḷi xét ba thọ (lạc, khổ, bất khổ bất lạc) — hai cách chia khác nhau nhưng cùng một nguyên tắc: lấy sự tăng/giảm của thiện pháp làm chuẩn.
 
@@ -250,7 +270,7 @@ Sau câu kết, bản Hán còn ghi dòng kết thúc kinh <span class="han">阿
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MA195 (<span class="han">阿濕貝經</span>) là bản song song trong Hán tạng của **[MN70 - Kinh Kīṭāgiri](/blog/mn70-kinh-kitagiri-kitagiri/)** (Trung Bộ, Pāḷi). Đây là **tương đương đầy đủ**: cùng bối cảnh hai Tỳ-kheo Assaji (A-thấp-bối) và Punabbasuka (Phất-na-bà-tu) ở Kīṭāgiri (Ca-la-lại) cãi lệnh thọ thực, cùng lõi giáo lý "cảm thọ không một chiều", cùng khung bảy hạng người và tu tập tuần tự. Đã đối chiếu chi tiết với bản Việt (HT. Thích Minh Châu cho MN70; HT. Tuệ Sỹ cho MA195); phần Pāḷi Mahāsaṅgīti đã đọc qua bản dịch. Các bản khác (nếu có) **chưa đối chiếu**.
+Theo danh mục tương đương của SuttaCentral, MA195 (<span class="han">阿濕貝經</span> <span class="hanviet-inline">(A-thấp-bối kinh)</span>) là bản song song trong Hán tạng của **[MN70 - Kinh Kīṭāgiri](/blog/mn70-kinh-kitagiri-kitagiri/)** (Trung Bộ, Pāḷi). Đây là **tương đương đầy đủ**: cùng bối cảnh hai Tỳ-kheo Assaji (A-thấp-bối) và Punabbasuka (Phất-na-bà-tu) ở Kīṭāgiri (Ca-la-lại) cãi lệnh thọ thực, cùng lõi giáo lý "cảm thọ không một chiều", cùng khung bảy hạng người và tu tập tuần tự. Đã đối chiếu chi tiết với bản Việt (HT. Thích Minh Châu cho MN70; HT. Tuệ Sỹ cho MA195); phần Pāḷi Mahāsaṅgīti đã đọc qua bản dịch. Các bản khác (nếu có) **chưa đối chiếu**.
 
 <img src="/images/posts/ma195-doi-chieu-v1.webp" alt="Sơ đồ đối chiếu MA195 và MN70: giống nhau ở bối cảnh và bảy hạng người; khác ở giới thọ thực, cách phân tích cảm thọ, và đoạn tứ cú cuối kinh" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
@@ -261,7 +281,7 @@ Theo danh mục tương đương của SuttaCentral, MA195 (<span class="han">�
 | Giới thọ thực | **một ngày chỉ ăn một lần**; hai vị ăn bốn thời: sáng, chiều, tối, quá ngọ | **từ bỏ ăn ban đêm**; hai vị ăn chiều, sáng, ban ngày, phi thời |
 | Lợi ích nêu | vô vi vô cầu, không bệnh đau, thân nhẹ, khí lực dồi dào, an ổn | ít bệnh, ít não, khinh an, có sức lực, an trú (năm điều) |
 | Phân tích cảm thọ | **bốn vế** (lạc, khổ) + **bốn phạm trù thân/tâm × lạc/khổ** | **sáu lời dạy** cho ba thọ (lạc, khổ, bất khổ bất lạc) |
-| Mốc "giải thoát" | **tám giải thoát** (<span class="han">八解脫</span>) | tịch tịnh giải thoát vượt khỏi sắc và vô sắc |
+| Mốc "giải thoát" | **tám giải thoát** (<span class="han">八解脫</span> <span class="hanviet-inline">(bát giải thoát)</span>) | tịch tịnh giải thoát vượt khỏi sắc và vô sắc |
 | Bảy hạng người | đủ bảy (câu/tuệ giải thoát, thân chứng, kiến đáo, tín giải thoát, pháp hành, tín hành) | đủ bảy (cùng danh sách) |
 | Đoạn "tứ cú" cuối | Phật **thầm nghĩ**; hình ảnh **đi bốn phương** trong "cảnh giới của Thế Tôn" | Phật **nói ra**; hình ảnh "dầu chỉ còn da, gân, xương" |
 | Kết quả | hai quả được một: cứu cánh trí / A-na-hàm | hai quả: Chánh trí / Bất hoàn |
@@ -281,7 +301,7 @@ Theo danh mục tương đương của SuttaCentral, MA195 (<span class="han">�
 
 ## Nguồn tham khảo
 
-- Nguyên văn Hán (Taishō, <span class="han">中阿含經</span> T26, kinh 195 <span class="han">阿濕貝經</span>): [MA 195 — SuttaCentral](https://suttacentral.net/ma195/lzh/taisho)
+- Nguyên văn Hán (Taishō, <span class="han">中阿含經</span> <span class="hanviet-inline">(Trung A-hàm kinh)</span> T26, kinh 195 <span class="han">阿濕貝經</span> <span class="hanviet-inline">(A-thấp-bối kinh)</span>): [MA 195 — SuttaCentral](https://suttacentral.net/ma195/lzh/taisho)
 - Bản Việt — HT. Tuệ Sỹ dịch: [SuttaCentral](https://suttacentral.net/ma195/vi/tue_sy)
 - Bài song tạng (Pāḷi) đã đăng: [MN70 - Kinh Kīṭāgiri](/blog/mn70-kinh-kitagiri-kitagiri/)
 - Danh mục kinh tương đương: [MA 195 — parallels (SuttaCentral)](https://suttacentral.net/ma195) (tra ngày 01/11/2026; Pāḷi tương đương MN70)
