@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["tàm quý", "hiri", "ottappa", "hiri-ottappa", "tàm và quý"]
 summary: "Hai pháp thiện làm nền giới hạnh: tàm là tự hổ thẹn với điều ác, quý là ghê sợ quả báo của điều ác."
 posts:
+  - slug: "thang-man-04-nhat-thua-quy-y-rot-rao-t353"
+    title: "Kinh Thắng Man phần 4: Nhất thừa và quy y rốt ráo (T353)"
   - slug: "ma161-kinh-pham-ma-pham-ma-kinh"
     title: "MA161 - Kinh Phạm-ma (Trung A-hàm 161, tương đương MN91)"
   - slug: "ma63-kinh-ti-ba-lang-ky-ti-ba-lang-ky-kinh"
