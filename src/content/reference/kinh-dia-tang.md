@@ -1,0 +1,24 @@
+---
+term: "Kinh Địa Tạng"
+type: tac-pham
+aliases: ["地藏經","地藏菩薩本願經","Địa Tạng Bồ Tát Bổn Nguyện Kinh","Kṣitigarbha Sūtra"]
+summary: "Địa Tạng Bồ Tát Bổn Nguyện Kinh - kinh Đại Thừa 2 quyển, 13 phẩm, bản Hán ghi do Thực-xoa-nan-đà dịch đời Đường (T412). Đức Phật thuyết trên cung trời Đao Lợi vì thân mẫu, kể tiền thân và đại nguyện của Bồ-tát Địa Tạng, giảng về nghiệp báo, hiếu đạo và lợi ích của việc làm lành cho người còn kẻ mất."
+posts:
+  - slug: "dia-tang-01-than-thong-cung-troi-dao-loi-t412"
+    title: "Kinh Địa Tạng phần 1: Thần thông trên cung trời Đao Lợi (T412)"
+---
+
+## Giới thiệu
+
+**Kinh Địa Tạng** (<span class="han">地藏菩薩本願經</span>), số T412 trong Đại Chánh tạng, 2 quyển, 13 phẩm. Đức Phật lên cung trời Đao Lợi thuyết pháp cho thân mẫu Ma-da, kể các tiền thân của Bồ-tát Địa Tạng: con ông trưởng giả, thánh nữ Bà-la-môn, cô gái Quang Mục, đều phát nguyện từ lòng thương cha mẹ và chúng sinh khổ.
+
+## Chủ đề chính
+
+- **Hiếu đạo:** các tiền thân của Địa Tạng đều khởi nguyện từ lòng thương mẹ.
+- **Nghiệp và quả:** cảnh khổ là quả do nghiệp tự gây, gần với MN 129, MN 130, MN 135.
+- **Nguyện lực như pháp tu:** không bỏ rơi chúng sinh nào, dù chỉ có một chút thiện căn.
+- **Làm lành cho người mất:** người làm phước được phần lớn nhất; trong tang lễ không nên sát sinh.
+
+## Bản Việt
+
+Loạt bài trên trang dùng bản dịch của HT. Thích Trí Tịnh.
