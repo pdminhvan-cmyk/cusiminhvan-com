@@ -3,6 +3,8 @@ term: "Như Lai (Tathāgata)"
 type: nhan-vat
 summary: "Danh hiệu Đức Phật tự xưng; trong MN1 là hạng thứ tư — đã liễu tri mọi pháp."
 posts:
+  - slug: "pho-hien-hanh-nguyen-t293"
+    title: "Phẩm Phổ Hiền Hạnh Nguyện (T293, quyển 40) - Mười đại nguyện của Bồ-tát Phổ Hiền"
   - slug: "kim-cang-bat-nha-05-nhu-mong-huyen-t235"
     title: "Kinh Kim Cang Bát-nhã (T235) - Bài 5: Như mộng, như huyễn"
   - slug: "kim-cang-bat-nha-04-cuu-canh-vo-nga-t235"
