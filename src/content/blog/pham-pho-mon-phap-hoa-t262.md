@@ -144,3 +144,7 @@ Trong Kinh Pháp Hoa, phẩm này đứng trong nhóm các phẩm về hạnh ng
 - **Hán văn:** CBETA, T09, no. 262, 妙法蓮華經 卷7, 觀世音菩薩普門品第二十五, 姚秦 鳩摩羅什譯 (kệ: 隋 闍那崛多譯), p. 56c–58b — <a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0262_007</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
 - **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Diệu Pháp Liên Hoa, phẩm 25 — trích từ <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">daithua.com</a> (ghi theo ấn bản Phật Học Viện Quốc Tế 1988); đối chiếu cùng câu chữ và tên dịch giả tại <a href="https://namo84000.wordpress.com/2012/05/27/kinh-dieu-phap-lien-hoa-pham-quan-the-am-bo-tat-pho-mon-thu-25/" target="_blank" rel="noopener">namo84000</a>. Chính tả giữ theo nguồn.
 - **Phạn văn:** không dẫn (bài mẫu chỉ dùng Hán – Việt).
+
+## Đọc tiếp
+
+- Phẩm trước (đã đăng): [Kinh Pháp Hoa - Phẩm Như Lai Thọ Lượng (phẩm 16/28)](/blog/phap-hoa-16-pham-nhu-lai-tho-luong-t262/)
