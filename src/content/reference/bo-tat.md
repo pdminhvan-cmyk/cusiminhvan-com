@@ -4,6 +4,8 @@ type: thuat-ngu
 aliases: ["Bodhisatta", "Bồ tát", "bậc giác hữu tình"]
 summary: "Pāḷi bodhisatta — chỉ bậc đang hướng đến giác ngộ; trong kinh Nikāya thường chỉ Đức Phật trong giai đoạn TRƯỚC khi thành đạo."
 posts:
+  - slug: "phap-hoa-17-pham-phan-biet-cong-duc-t262"
+    title: "Kinh Pháp Hoa phẩm 17: Phẩm Phân Biệt Công Đức - Một niệm tin hiểu và người hành trì giữa đời (T262)"
   - slug: "phap-hoa-15-pham-tung-dia-dung-xuat-t262"
     title: "Kinh Pháp Hoa phẩm 15: Phẩm Tùng Địa Dũng Xuất - Bồ-tát từ đất vọt lên (T262)"
   - slug: "thap-thien-nghiep-dao-t600"
