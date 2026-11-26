@@ -1002,3 +1002,5 @@ Repo: `workspace-builtwebsite/cusiminhvan-com`, branch `sample-deva-hanviet`. Ch
 
 ### Chữ đa âm dùng âm mặc định (ngoài quy tắc từ ghép) — số lần
 見×65 行×45 說×44 為×40 若×33 相×28 觀×27 度×26 樂×23 處×23 惡×17 復×15 識×15 那×14 種×13 當×13 長×10 著×8 從×8 間×7 少×6 難×6 分×5 覆×5 好×5 調×3 解×3 便×3 稱×3 齊×2 量×2 宿×2 應×2 更×1 乘×1 將×1 施×1 重×1
+
+- 2026-11-26: Kinh Dai Thua chuyen sang hien thi theo BO KINH: /blog/subcategory/kinh-dai-thua/ = luoi 9 the bo (Phap Hoa 28 gom Pho Mon, Kim Cang 5, Duy-ma 13, Vien Giac 12, Dia Tang 8, Thang Man 5, Duoc Su 3, A-di-da 2, Kinh ngan 5); trang bo /blog/kinh-dai-thua/<bo>/ (muc luc + bai + bo truoc/sau + ve danh sach). Bo moi: them vao src/lib/daithua.ts. Tag pre-daithua-16, merge f3d1784, prod verified.
