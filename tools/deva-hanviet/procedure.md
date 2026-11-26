@@ -1,7 +1,13 @@
 # Quy trình mỗi đợt (cho sub-agent mới, brief ngắn)
 
 Repo: `workspace-builtwebsite/cusiminhvan-com`. Project: `workspace-main-agents/projects/cusiminhvan-deva-hanviet/`.
-Đọc `ledger.md` (quy chuẩn + bài đã làm + "Tiếp theo"). KHÔNG production nếu Vũ chưa duyệt.
+Đọc `ledger.md` (dòng đầu `NEXT:` + mục AUTO "Trạng thái chạy liên tục" + OPEN ITEMS).
+
+## CHẠY LIÊN TỤC (Vũ, 2026-11-25 23:38) — `node scripts/cycle.js`
+- Mỗi lần chạy = 1 đợt (15 MN + 10 MA/SA kế tiếp), resume được (state.json; bài `done` có commit riêng `batch-N: <file>` nên không thêm trùng).
+- Đợt đạt TOÀN BỘ kiểm tra → production luôn, không chờ duyệt. Được sửa MARKUP gốc (thẻ lồng) nếu text-content trước/sau trùng 100%.
+- Thứ tự (fail-closed): từng bài (build-db → apply → strip-check 100% → số âm = số chữ → commit → ledger) → fixtemp (thay □/âm tạm bằng âm hvdic 1 âm, chỉ trong phần THÊM) → `npm run build` → preview + curl mọi bài → tag `pre-batch-N` → merge main → build → wrangler prod → **VERIFY production (3 bài + 404) RỒI MỚI `git push`**. Verify lỗi → rollback main về tag + deploy lại, KHÔNG push.
+- Bài lỗi → bỏ riêng bài (ghi `skipFiles`). Đợt lỗi → bỏ đợt; 2 đợt liền lỗi → DỪNG.
 
 ## 0. Chuẩn bị
 1. `git checkout main && git pull`; `git checkout -b batch-N`.
