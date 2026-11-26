@@ -4,6 +4,12 @@ type: thuat-ngu
 aliases: ["Mahāyāna","大乘","Đại thừa"]
 summary: "“Cỗ xe lớn” — truyền thống Phật giáo đặt lý tưởng Bồ-tát (cầu giác ngộ để độ tất cả chúng sinh) làm trung tâm; kinh điển gồm hệ Bát-nhã, Pháp Hoa, Hoa Nghiêm, Tịnh Độ…"
 posts:
+  - slug: "phap-hoa-28-pham-pho-hien-khuyen-phat-t262"
+    title: "Kinh Pháp Hoa phẩm 28: Phẩm Phổ Hiền Bồ-tát Khuyến Phát - Bốn pháp và hạnh Phổ Hiền (T262)"
+  - slug: "phap-hoa-26-pham-da-la-ni-t262"
+    title: "Kinh Pháp Hoa phẩm 26: Phẩm Đà-la-ni - Giữ gìn người hành trì Chánh pháp (T262)"
+  - slug: "phap-hoa-27-pham-dieu-trang-nghiem-vuong-t262"
+    title: "Kinh Pháp Hoa phẩm 27: Phẩm Diệu Trang Nghiêm Vương Bổn Sự - Thiện tri thức là nhân duyên lớn (T262)"
   - slug: "thap-thien-nghiep-dao-t600"
     title: "Kinh Thập Thiện Nghiệp Đạo (T600) - Mười nghiệp lành là mặt đất của mọi pháp"
   - slug: "bat-dai-nhan-giac-t779"

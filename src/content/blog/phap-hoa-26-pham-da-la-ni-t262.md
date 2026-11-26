@@ -1,0 +1,133 @@
+---
+title: "Kinh Pháp Hoa phẩm 26: Phẩm Đà-la-ni - Giữ gìn người hành trì Chánh pháp (T262)"
+description: "Phẩm Đà-la-ni Kinh Pháp Hoa: phước của người thọ trì dù một bài kệ bốn câu; các Bồ-tát, Thiên vương, La-sát nữ phát nguyện ủng hộ người nói pháp. Đà-la-ni là 'nắm giữ': Pháp giữ gìn người sống theo Pháp. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pali."
+pubDate: 2026-11-26T14:00:00-06:00
+category: "kinh-dien"
+subcategory: "kinh-dai-thua"
+tags: ["kinh đại thừa", "pháp hoa", "t262", "đà-la-ni", "hộ trì", "thọ trì", "cưu-ma-la-thập", "thích trí tịnh"]
+work: "Diệu Pháp Liên Hoa Kinh (妙法蓮華經) - phẩm 26"
+heroImage: "/images/posts/dai-thua-phap-hoa-26-hero-v1.webp"
+heroAlt: "Kinh Pháp Hoa phần 26/28 - chữ Hán 陀羅尼品, nhãn Đại Thừa"
+source: "CBETA, T09, no. 262 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
+draft: false
+---
+
+> **Tóm tắt nhanh:** <span class="han">陀羅尼品</span> <span class="hanviet-inline">(Đà-la-ni phẩm)</span> mở bằng một câu hỏi: người thọ trì kinh được phước bao nhiêu? Phật trả lời: thọ trì, hiểu nghĩa và làm theo dù chỉ một bài kệ bốn câu cũng hơn cúng dường vô số Phật. Rồi Dược Vương, Dõng Thí, hai vị Thiên vương và mười La-sát nữ lần lượt nói thần chú, nguyện che chở người nói pháp. Bài này không trích phần chú (vốn là âm phiên, không dịch nghĩa), mà đọc phẩm như một bài học về "nắm giữ" Pháp.
+
+## Bối cảnh
+
+Phẩm 26 nằm trong quyển 7 của T262, ngay sau [Phổ Môn](/blog/pham-pho-mon-phap-hoa-t262/). Chữ <span class="han">陀羅尼</span> phiên âm từ Phạn *dhāraṇī*, gốc động từ *dhṛ*: nắm giữ, gìn giữ - cùng gốc với chữ *dhamma* (Pháp). Truyền thống giải thích đà-la-ni là "tổng trì": nắm giữ điều thiện không để mất, ngăn giữ điều ác không cho sinh.
+
+Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ.
+
+## Phước của người thọ trì
+
+<div class="kinh"><div class="kinh-head">Câu hỏi của Dược Vương - T262 phẩm 26</div><div class="kinh-body">
+<p class="han">爾時，藥王菩薩即從座起，偏袒右肩，合掌向佛，而白佛言：世尊！若善男子、善女人，有能受持法華經者——若讀誦通利，若書寫經卷——得幾所福？佛告藥王：若有善男子、善女人，供養八百萬億那由他恒河沙等諸佛。於汝意云何？其所得福，寧為多不？甚多，世尊。佛言：若善男子、善女人，能於是經，乃至受持一四句偈，讀誦、解義、如說修行，功德甚多。爾時藥王菩薩白佛言：世尊！我今當與說法者陀羅尼呪，以守護之。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, dược vương Bồ-tát tức tùng tọa khởi, thiên đản hữu kiên, hợp chưởng hướng Phật, nhi bạch Phật ngôn: Thế Tôn! Nhược thiện nam tử, thiện nữ nhân, hữu năng thọ trì Pháp-Hoa kinh giả: nhược độc tụng thông lợi, nhược thư tả kinh quyển: đắc kỷ sở phúc? Phật cáo dược vương: Nhược hữu thiện nam tử, thiện nữ nhân, cúng dưỡng bát bách vạn ức na-do-tha Hằng hà sa đẳng chư Phật. Ư nhữ ý vân hà? Kỳ sở đắc phúc, ninh vi đa phủ? Thậm đa, Thế Tôn. Phật ngôn: Nhược thiện nam tử, thiện nữ nhân, năng ư thị kinh, nãi chí thọ trì nhất tứ cú kệ, độc tụng, giải nghĩa, như thuyết tu hành, công đức thậm đa. Nhĩ thời dược vương Bồ-tát bạch Phật ngôn: Thế Tôn! Ngã kim đương dữ thuyết pháp giả đà la ni chú, dĩ thủ hộ chi.</p>
+<p class="viet">Lúc bấy giờ, Ngài Dược Vương Bồ tát liền từ chỗ ngồi đứng dậy, trệch áo bày vai hữu chấp tay hướng Phật mà bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Nếu có Thiện nam tử, Thiện nữ nhơn hay thọ trì được kinh Pháp Hoa này, hoặc đọc tụng thông lẹ, hoặc biên chép quyển kinh, được bao nhiêu phước đức?</p>
+<p class="viet">Phật bảo Ngài Dược Vương:</p>
+<p class="viet">Nếu có Thiện nam tử, Thiện nữ nhơn cúng dường 800 muôn ức na do tha hằng hà sa các Đức Phật.</p>
+<p class="viet">Ý ông nghĩ sao? Người đó được phước đức có nhiều chăng?</p>
+<p class="viet">Đáp:</p>
+<p class="viet">Thưa Thế Tôn! Rất nhiều.</p>
+<p class="viet">Phật nói:</p>
+<p class="viet">Nếu có Thiện nam tử, Thiện nữ nhơn ở nơi kinh này có thể thọ trì nhẫn đến một bài kệ bốn câu đọc tụng giải nghĩa, đúng như lời mà tu hành thì công đức rất nhiều.</p>
+<p class="viet">Lúc đó, Ngài Dược Vương Bồ tát bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Con nay sẽ cho người nói kinh Pháp Hoa chú Đà la ni để giữ gìn đó.</p>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 58b09-b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-22-da-la-ni/" target="_blank" rel="noopener">daithua.com</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
+</div></div>
+
+Điều kiện Phật nêu rất cụ thể: thọ trì, đọc tụng, **hiểu nghĩa** và **làm đúng như lời dạy** (như thuyết tu hành). Phước không nằm ở số trang kinh, mà ở chỗ lời dạy đi vào đời sống. Kinh Pali có cùng tinh thần: người thuộc nhiều kinh mà không thực hành thì như kẻ chăn bò đếm bò cho người khác (Dhp 19-20); còn người nghe ít mà sống đúng Pháp mới là người "thấm Pháp". [MN 22](/blog/mn22-kinh-vi-du-con-ran-alagaddupama/) còn cảnh báo: học Pháp mà không quán sát ý nghĩa bằng trí tuệ thì như bắt rắn đằng đuôi.
+
+## Ai hủy người nói pháp là hủy chư Phật
+
+<div class="kinh"><div class="kinh-head">Lời của Trì Quốc Thiên vương - T262 phẩm 26</div><div class="kinh-body">
+<p class="han">世尊！是陀羅尼神呪，四十二億諸佛所說，若有侵毀此法師者，則為侵毀是諸佛已。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn! Thị đà la ni thần chú, tứ thập nhị ức chư Phật sở thuyết, nhược hữu xâm hủy thử pháp sư giả, tắc vi xâm hủy thị chư Phật dĩ.</p>
+<p class="viet">Thế Tôn! Thần chú Đà la ni này là của bốn mươi hai ức các Đức Phật nói, nếu có người xâm hủy vị Pháp sư này thì là xâm hủy các Đức Phật đó rồi.</p>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 59a20-a21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-22-da-la-ni/" target="_blank" rel="noopener">daithua.com</a>)</span>
+</div></div>
+
+Câu này lặp lại sau mỗi lần nói chú. Ý chính không phải là một lời đe dọa, mà là sự đồng nhất: người đang truyền Pháp là nơi Pháp còn sống, nên làm hại họ là làm hại chính dòng Pháp mà chư Phật để lại. Trong kinh Pali cũng có cảnh các vị Tứ Đại Thiên vương đến dâng bài kệ hộ trì cho tăng ni, cư sĩ tu tập nơi rừng vắng - kinh Āṭānāṭiya (DN 32). Hình ảnh các vị trời hộ pháp xuất hiện ở cả hai truyền thống, như biểu tượng cho sự nâng đỡ tự nhiên dành cho người sống thiện.
+
+## Những La-sát nữ quay về hộ pháp
+
+<div class="kinh"><div class="kinh-head">Lời nguyện và lời khen - T262 phẩm 26</div><div class="kinh-body">
+<p class="han">諸羅剎女說此偈已，白佛言：世尊！我等亦當身自擁護受持、讀誦、修行是經者，令得安隱，離諸衰患，消眾毒藥。佛告諸羅剎女：善哉，善哉！汝等但能擁護受持法華名者，福不可量，何況擁護具足受持，供養經卷——華、香、瓔珞，末香、塗香、燒香，幡蓋、伎樂；燃種種燈：酥燈、油燈、諸香油燈、蘇摩那華油燈、瞻蔔華油燈、婆師迦華油燈、優鉢羅華油燈，如是等百千種供養者。睪帝！汝等及眷屬應當擁護如是法師。說是陀羅尼品時，六萬八千人得無生法忍。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư La-sát nữ thuyết thử kệ dĩ, bạch Phật ngôn: Thế Tôn! Ngã đẳng diệc đương thân tự ủng hộ thọ trì, độc tụng, tu hành thị kinh giả, lệnh đắc an ổn, ly chư suy hoạn, tiêu chúng độc dược. Phật cáo chư La-sát nữ: Thiện tai, thiện tai! Nhữ đẳng đãn năng ủng hộ thọ trì Pháp-Hoa danh giả, phúc bất khả lượng, hà huống ủng hộ cụ túc thọ trì, cúng dưỡng kinh quyển: hoa, hương, anh lạc, mạt hương, đồ hương, thiêu hương, phan cái, kỹ lạc; nhiên chủng chủng đăng: Tô đăng, du đăng, chư hương du đăng, tô ma na hoa du đăng, chiêm bặc hoa du đăng, bà sư ca hoa du đăng, ưu bát la hoa du đăng, như thị đẳng bách thiên chủng cúng dưỡng giả. Cao đế! Nhữ đẳng cập quyến thuộc ưng đương ủng hộ như thị pháp sư. Thuyết thị đà la ni phẩm thời, lục vạn bát thiên nhân đắc vô sinh pháp nhẫn.</p>
+<p class="viet">Những La sát nữ nói kệ đó rồi, bạch Phật rằng:</p>
+<p class="viet">Thế Tôn! Chúng con cũng sẽ tự mình ủng hộ người thọ trì đọc tụng tu hành kinh này, làm cho được an ổn, lìa các sự khổ hoạn, tiêu các thuốc độc.</p>
+<p class="viet">Phật bảo các La sát nữ:</p>
+<p class="viet">Hay thay! Hay thay! Các người chỉ có thể ủng hộ người thọ trì tên kinh Pháp Hoa phước chẳng thể lường được rồi, huống là ủng hộ người thọ trì toàn bộ cúng dường quyển kinh, hoa hương, chuỗi ngọc, hương bột, hương xoa, hương đốt, phan, lọng, kỹ nhạc, thắp các thứ đèn: đèn nến, đèn dầu, các thứ đèn dầu thơm, đèn dầu hoa Tô na ma, đèn dầu hoa chiêm bặc, đèn dầu hoa Bà sư ca, đèn dầu hoa Ưu bát la, nghìn trăm thứ cúng dường như thế.</p>
+<p class="viet">Cao Đế! Các người cùng quyến thuộc phải nên ủng hộ những Pháp sư như thế.</p>
+<p class="viet">Lúc nói phẩm Đà la ni này, có sáu muôn tám nghìn người được Vô sanh Pháp nhẫn.</p>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 59b17-b27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-22-da-la-ni/" target="_blank" rel="noopener">daithua.com</a>)</span>
+</div></div>
+
+La-sát nữ vốn là loài hút "tinh khí" chúng sanh; ở đây họ cùng Quỷ Tử Mẫu đến trước Phật nguyện bảo vệ người trì kinh. Đọc theo nghĩa tu tập, đây là hình ảnh của sự chuyển hóa: chính những năng lượng dữ dằn, đáng sợ trong tâm, khi được Pháp điều phục, trở thành sức giữ gìn. Kinh Pali kể chuyện Đức Phật điều phục dạ-xoa Āḷavaka bằng câu trả lời về đức tin, tinh tấn và trí tuệ (Snp 1.10, SN 10.12) - không bằng phép lạ, mà bằng Pháp.
+
+Lời Phật đáp cũng đáng chú ý: ủng hộ người chỉ giữ tên kinh đã có phước, huống là người "thọ trì đầy đủ". Sự hộ trì thật nhất là Pháp được sống trọn vẹn. Kệ Theragāthā nói gọn: "Pháp hộ trì người sống theo Pháp" (*dhammo have rakkhati dhammacāriṃ*, Thag 303).
+
+## Đà-la-ni: nắm giữ, không phải bùa chú
+
+Thần chú trong phẩm này là âm phiên, các bản Hán không dịch nghĩa. Truyền thống Đại Thừa vẫn trì tụng như một phương tiện nhiếp tâm. Nhưng nếu hiểu chú như bùa trừ tà, đổi lấy an toàn mà không cần sửa mình, thì đã đi ngược điều chính phẩm này dạy: phước đến từ "như thuyết tu hành".
+
+Hiểu theo gốc chữ, đà-la-ni gần với **niệm** (*sati*) trong kinh Pali: khả năng giữ điều thiện trong tâm, không để quên mất. Kinh Pali dạy: tự hộ trì mình bằng tu tập niệm xứ là hộ trì người khác, hộ trì người khác bằng nhẫn nại, từ tâm là hộ trì mình (SN 47.19 Sedaka). Lời khuyên dùng tâm từ để được che chở cũng có trong AN 4.67 và kinh Từ Bi (Snp 1.8). Đó là "thần chú" mà ai cũng trì được.
+
+## Ý nghĩa
+
+- **Phước từ thực hành:** hiểu nghĩa và làm theo dù một bài kệ bốn câu (Dhp 19-20, [MN 22](/blog/mn22-kinh-vi-du-con-ran-alagaddupama/)).
+- **Người nói pháp là nơi Pháp sống:** kính trọng, bảo vệ người truyền Pháp chân chánh.
+- **Chuyển hóa sức dữ:** năng lượng đáng sợ khi được điều phục thành sức giữ gìn (SN 10.12).
+- **Đà-la-ni là nắm giữ:** gần với chánh niệm; Pháp hộ trì người sống theo Pháp (Thag 303, SN 47.19).
+
+## Tra cứu trong bài
+
+- [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)
+- [Bồ-tát](/tra-cuu/bo-tat/)
+- [Bát chánh đạo](/tra-cuu/bat-chanh-dao/)
+- [Đại Thừa](/tra-cuu/dai-thua/)
+
+## Đọc tiếp
+
+- Phẩm trước: [Kinh Pháp Hoa - Phẩm Phổ Môn (phẩm 25/28)](/blog/pham-pho-mon-phap-hoa-t262/)
+- Phẩm sau: [Kinh Pháp Hoa - Phẩm Diệu Trang Nghiêm Vương Bổn Sự (phẩm 27/28)](/blog/phap-hoa-27-pham-dieu-trang-nghiem-vuong-t262/)
+
+## Mục lục Kinh Pháp Hoa
+
+1. [Phẩm 1. Tựa](/blog/phap-hoa-01-pham-tua-t262/)
+2. [Phẩm 2. Phương Tiện](/blog/phap-hoa-02-pham-phuong-tien-t262/)
+3. [Phẩm 3. Thí Dụ](/blog/phap-hoa-03-pham-thi-du-t262/)
+4. [Phẩm 4. Tín Giải](/blog/phap-hoa-04-pham-tin-giai-t262/)
+5. [Phẩm 5. Dược Thảo Dụ](/blog/phap-hoa-05-pham-duoc-thao-du-t262/)
+6. [Phẩm 6. Thọ Ký](/blog/phap-hoa-06-pham-tho-ky-t262/)
+7. [Phẩm 7. Hóa Thành Dụ](/blog/phap-hoa-07-pham-hoa-thanh-du-t262/)
+8. [Phẩm 8. Ngũ Bá Đệ Tử Thọ Ký](/blog/phap-hoa-08-pham-ngu-ba-de-tu-tho-ky-t262/)
+9. [Phẩm 9. Thọ Học Vô Học Nhơn Ký](/blog/phap-hoa-09-pham-tho-hoc-vo-hoc-nhon-ky-t262/)
+10. [Phẩm 10. Pháp Sư](/blog/phap-hoa-10-pham-phap-su-t262/)
+11. [Phẩm 11. Hiện Bửu Tháp](/blog/phap-hoa-11-pham-hien-buu-thap-t262/)
+12. [Phẩm 12. Đề-bà-đạt-đa](/blog/phap-hoa-12-pham-de-ba-dat-da-t262/)
+13. [Phẩm 13. Trì](/blog/phap-hoa-13-pham-tri-t262/)
+14. [Phẩm 14. An Lạc Hạnh](/blog/phap-hoa-14-pham-an-lac-hanh-t262/)
+15. [Phẩm 15. Tùng Địa Dũng Xuất](/blog/phap-hoa-15-pham-tung-dia-dung-xuat-t262/)
+16. [Phẩm 16. Như Lai Thọ Lượng](/blog/phap-hoa-16-pham-nhu-lai-tho-luong-t262/)
+17. [Phẩm 17. Phân Biệt Công Đức](/blog/phap-hoa-17-pham-phan-biet-cong-duc-t262/)
+18. [Phẩm 18. Tùy Hỷ Công Đức](/blog/phap-hoa-18-pham-tuy-hy-cong-duc-t262/)
+19. [Phẩm 19. Pháp Sư Công Đức](/blog/phap-hoa-19-pham-phap-su-cong-duc-t262/)
+20. [Phẩm 20. Thường Bất Khinh Bồ-tát](/blog/phap-hoa-20-pham-thuong-bat-khinh-t262/)
+21. [Phẩm 21. Như Lai Thần Lực](/blog/phap-hoa-21-pham-nhu-lai-than-luc-t262/)
+22. [Phẩm 22. Chúc Lụy](/blog/phap-hoa-22-pham-chuc-luy-t262/)
+23. [Phẩm 23. Dược Vương Bồ-tát Bổn Sự](/blog/phap-hoa-23-pham-duoc-vuong-t262/)
+24. [Phẩm 24. Diệu Âm Bồ-tát](/blog/phap-hoa-24-pham-dieu-am-t262/)
+25. [Phẩm 25. Phổ Môn](/blog/pham-pho-mon-phap-hoa-t262/)
+26. **Phẩm 26. Đà-la-ni** (bài này)
+27. [Phẩm 27. Diệu Trang Nghiêm Vương Bổn Sự](/blog/phap-hoa-27-pham-dieu-trang-nghiem-vuong-t262/)
+28. [Phẩm 28. Phổ Hiền Bồ-tát Khuyến Phát](/blog/phap-hoa-28-pham-pho-hien-khuyen-phat-t262/)
+
+## Nguồn tham khảo
+
+- **Hán văn:** CBETA, T09, no. 262, 妙法蓮華經, 陀羅尼品, quyển 7, phẩm 26 - <a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0262_007</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch, Kinh Diệu Pháp Liên Hoa, phẩm Đà-la-ni (daithua.com đánh số phẩm 22 theo bản Việt) - trích từ <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-22-da-la-ni/" target="_blank" rel="noopener">daithua.com</a> (ghi theo ấn bản Phật Học Viện Quốc Tế 1988). Chính tả giữ theo nguồn.
+- **Đối chiếu:** Dhp 19-20, MN 22 Alagaddūpama, DN 32 Āṭānāṭiya, SN 10.12 / Snp 1.10 Āḷavaka, Thag 303, SN 47.19 Sedaka, AN 4.67 Ahirāja, Snp 1.8 Karaṇīyametta.

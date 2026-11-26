@@ -118,9 +118,9 @@ Thí dụ có ba nhân vật: đoàn người mỏi mệt, vị đạo sư "nh�
 23. [Phẩm 23. Dược Vương Bồ-tát Bổn Sự](/blog/phap-hoa-23-pham-duoc-vuong-t262/)
 24. [Phẩm 24. Diệu Âm Bồ-tát](/blog/phap-hoa-24-pham-dieu-am-t262/)
 25. [Phẩm 25. Phổ Môn](/blog/pham-pho-mon-phap-hoa-t262/)
-26. Phẩm 26. Đà-la-ni *(sắp đăng)*
-27. Phẩm 27. Diệu Trang Nghiêm Vương Bổn Sự *(sắp đăng)*
-28. Phẩm 28. Phổ Hiền Bồ-tát Khuyến Phát *(sắp đăng)*
+26. [Phẩm 26. Đà-la-ni](/blog/phap-hoa-26-pham-da-la-ni-t262/)
+27. [Phẩm 27. Diệu Trang Nghiêm Vương Bổn Sự](/blog/phap-hoa-27-pham-dieu-trang-nghiem-vuong-t262/)
+28. [Phẩm 28. Phổ Hiền Bồ-tát Khuyến Phát](/blog/phap-hoa-28-pham-pho-hien-khuyen-phat-t262/)
 
 ## Nguồn tham khảo
 
