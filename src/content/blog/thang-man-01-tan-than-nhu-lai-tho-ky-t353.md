@@ -98,15 +98,15 @@ Cõi Phổ Quang được mô tả không có ác đạo, không già bệnh. N�
 
 ## Đọc tiếp
 
-- Các phần khác đang được biên soạn.
+- Phần sau: [Kinh Thắng Man - Mười đại thọ và nhiếp thọ chánh pháp (phần 2/5)](/blog/thang-man-02-muoi-dai-tho-nhiep-tho-chanh-phap-t353/)
 
 ## Mục lục Kinh Thắng Man
 
 1. **Phần 1. Tán thán Như Lai và được thọ ký** (bài này)
-2. Phần 2. Mười đại thọ và nhiếp thọ chánh pháp *(sắp đăng)*
-3. Phần 3. Hai thứ chết và vô minh trụ địa *(sắp đăng)*
-4. Phần 4. Nhất thừa và quy y rốt ráo *(sắp đăng)*
-5. Phần 5. Như Lai tạng, một đế và một chỗ nương *(sắp đăng)*
+2. [Phần 2. Mười đại thọ và nhiếp thọ chánh pháp](/blog/thang-man-02-muoi-dai-tho-nhiep-tho-chanh-phap-t353/)
+3. [Phần 3. Hai thứ chết và vô minh trụ địa](/blog/thang-man-03-hai-thu-chet-vo-minh-tru-dia-t353/)
+4. [Phần 4. Nhất thừa và quy y rốt ráo](/blog/thang-man-04-nhat-thua-quy-y-rot-rao-t353/)
+5. [Phần 5. Như Lai tạng, một đế và một chỗ nương](/blog/thang-man-05-nhu-lai-tang-nhat-de-nhat-y-t353/)
 
 ## Nguồn tham khảo
 

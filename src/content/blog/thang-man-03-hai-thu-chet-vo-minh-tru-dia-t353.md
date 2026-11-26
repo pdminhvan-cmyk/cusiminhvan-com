@@ -140,14 +140,15 @@ Ví dụ hạt giống nương đất: đất hư thì cây theo đó mà hư. K
 ## Đọc tiếp
 
 - Phần trước: [Kinh Thắng Man - Mười đại thọ và nhiếp thọ chánh pháp (phần 2/5)](/blog/thang-man-02-muoi-dai-tho-nhiep-tho-chanh-phap-t353/)
+- Phần sau: [Kinh Thắng Man - Nhất thừa và quy y rốt ráo (phần 4/5)](/blog/thang-man-04-nhat-thua-quy-y-rot-rao-t353/)
 
 ## Mục lục Kinh Thắng Man
 
 1. [Phần 1. Tán thán Như Lai và được thọ ký](/blog/thang-man-01-tan-than-nhu-lai-tho-ky-t353/)
 2. [Phần 2. Mười đại thọ và nhiếp thọ chánh pháp](/blog/thang-man-02-muoi-dai-tho-nhiep-tho-chanh-phap-t353/)
 3. **Phần 3. Hai thứ chết và vô minh trụ địa** (bài này)
-4. Phần 4. Nhất thừa và quy y rốt ráo *(sắp đăng)*
-5. Phần 5. Như Lai tạng, một đế và một chỗ nương *(sắp đăng)*
+4. [Phần 4. Nhất thừa và quy y rốt ráo](/blog/thang-man-04-nhat-thua-quy-y-rot-rao-t353/)
+5. [Phần 5. Như Lai tạng, một đế và một chỗ nương](/blog/thang-man-05-nhu-lai-tang-nhat-de-nhat-y-t353/)
 
 ## Nguồn tham khảo
 

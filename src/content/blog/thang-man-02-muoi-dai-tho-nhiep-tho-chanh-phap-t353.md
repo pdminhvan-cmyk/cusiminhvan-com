@@ -94,14 +94,15 @@ Câu "Phật là cội gốc của chánh pháp, là nơi nương tựa của ch
 ## Đọc tiếp
 
 - Phần trước: [Kinh Thắng Man - Tán thán Như Lai và được thọ ký (phần 1/5)](/blog/thang-man-01-tan-than-nhu-lai-tho-ky-t353/)
+- Phần sau: [Kinh Thắng Man - Hai thứ chết và vô minh trụ địa (phần 3/5)](/blog/thang-man-03-hai-thu-chet-vo-minh-tru-dia-t353/)
 
 ## Mục lục Kinh Thắng Man
 
 1. [Phần 1. Tán thán Như Lai và được thọ ký](/blog/thang-man-01-tan-than-nhu-lai-tho-ky-t353/)
 2. **Phần 2. Mười đại thọ và nhiếp thọ chánh pháp** (bài này)
-3. Phần 3. Hai thứ chết và vô minh trụ địa *(sắp đăng)*
-4. Phần 4. Nhất thừa và quy y rốt ráo *(sắp đăng)*
-5. Phần 5. Như Lai tạng, một đế và một chỗ nương *(sắp đăng)*
+3. [Phần 3. Hai thứ chết và vô minh trụ địa](/blog/thang-man-03-hai-thu-chet-vo-minh-tru-dia-t353/)
+4. [Phần 4. Nhất thừa và quy y rốt ráo](/blog/thang-man-04-nhat-thua-quy-y-rot-rao-t353/)
+5. [Phần 5. Như Lai tạng, một đế và một chỗ nương](/blog/thang-man-05-nhu-lai-tang-nhat-de-nhat-y-t353/)
 
 ## Nguồn tham khảo
 

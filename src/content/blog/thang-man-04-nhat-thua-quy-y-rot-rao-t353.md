@@ -95,6 +95,7 @@ Câu then chốt: hàng Nhị thừa "tự biết mình còn chỗ dư", nên ti
 ## Đọc tiếp
 
 - Phần trước: [Kinh Thắng Man - Hai thứ chết và vô minh trụ địa (phần 3/5)](/blog/thang-man-03-hai-thu-chet-vo-minh-tru-dia-t353/)
+- Phần sau: [Kinh Thắng Man - Như Lai tạng, một đế và một chỗ nương (phần 5/5)](/blog/thang-man-05-nhu-lai-tang-nhat-de-nhat-y-t353/)
 
 ## Mục lục Kinh Thắng Man
 
@@ -102,7 +103,7 @@ Câu then chốt: hàng Nhị thừa "tự biết mình còn chỗ dư", nên ti
 2. [Phần 2. Mười đại thọ và nhiếp thọ chánh pháp](/blog/thang-man-02-muoi-dai-tho-nhiep-tho-chanh-phap-t353/)
 3. [Phần 3. Hai thứ chết và vô minh trụ địa](/blog/thang-man-03-hai-thu-chet-vo-minh-tru-dia-t353/)
 4. **Phần 4. Nhất thừa và quy y rốt ráo** (bài này)
-5. Phần 5. Như Lai tạng, một đế và một chỗ nương *(sắp đăng)*
+5. [Phần 5. Như Lai tạng, một đế và một chỗ nương](/blog/thang-man-05-nhu-lai-tang-nhat-de-nhat-y-t353/)
 
 ## Nguồn tham khảo
 
