@@ -1508,7 +1508,7 @@
 "吹":{"tc":["xuy","xúy"],"readings":["xuy","xúy"],"chosen":"xuy","source":"thieuchuu","pending":"đa âm ngoài bảng"},
 "角":{"tc":["giác","giốc"],"readings":["giác","giốc"],"chosen":"giác","source":"thieuchuu","pending":"đa âm ngoài bảng"},
 "槌":{"tc":["chùy"],"readings":["chùy","duì"],"chosen":"chùy","source":"thieuchuu"},
-"鉾":{"readings":[],"chosen":null,"source":"none","pending":"không có trong nguồn nào (□)","hvdicTried":"2026-11-26"},
+"鉾":{"readings":[],"chosen":null,"source":"none","hvdicTried":"2026-11-26","pending":"không có trong nguồn nào (□)"},
 "戟":{"tc":["kích"],"readings":["kích"],"chosen":"kích","source":"thieuchuu"},
 "弩":{"tc":["nỗ"],"readings":["nỗ","nỏ"],"chosen":"nỗ","source":"thieuchuu"},
 "融":{"tc":["dung","dong"],"readings":["dung","dong"],"chosen":"dung","source":"thieuchuu","pending":"đa âm ngoài bảng"},
