@@ -118,13 +118,13 @@ Bài kệ gói lại toàn chương: tánh giác như hư không, "bình đẳng
 3. [Chương 3. Phổ Nhãn](/blog/vien-giac-03-chuong-pho-nhan-t842/)
 4. [Chương 4. Kim Cang Tạng](/blog/vien-giac-04-chuong-kim-cang-tang-t842/)
 5. [Chương 5. Di Lặc](/blog/vien-giac-05-chuong-di-lac-t842/)
-6. Chương 6. Thanh Tịnh Tuệ *(sắp đăng)*
-7. Chương 7. Oai Đức Tự Tại *(sắp đăng)*
-8. Chương 8. Biện Âm *(sắp đăng)*
-9. Chương 9. Tịnh Chư Nghiệp Chướng *(sắp đăng)*
-10. Chương 10. Phổ Giác *(sắp đăng)*
-11. Chương 11. Viên Giác *(sắp đăng)*
-12. Chương 12. Hiền Thiện Thủ *(sắp đăng)*
+6. [Chương 6. Thanh Tịnh Tuệ](/blog/vien-giac-06-chuong-thanh-tinh-tue-t842/)
+7. [Chương 7. Oai Đức Tự Tại](/blog/vien-giac-07-chuong-oai-duc-tu-tai-t842/)
+8. [Chương 8. Biện Âm](/blog/vien-giac-08-chuong-bien-am-t842/)
+9. [Chương 9. Tịnh Chư Nghiệp Chướng](/blog/vien-giac-09-chuong-tinh-chu-nghiep-chuong-t842/)
+10. [Chương 10. Phổ Giác](/blog/vien-giac-10-chuong-pho-giac-t842/)
+11. [Chương 11. Viên Giác](/blog/vien-giac-11-chuong-vien-giac-t842/)
+12. [Chương 12. Hiền Thiện Thủ](/blog/vien-giac-12-chuong-hien-thien-thu-t842/)
 
 ## Nguồn tham khảo
 
