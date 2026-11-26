@@ -41,7 +41,7 @@ Người được Phật gọi tên suốt kinh là **Xá-lợi-phất**, vị �
 
 Ba điểm đáng chú ý trong đoạn mở đầu:
 
-- **"Hiện tại thuyết pháp"** (<span class="han">今現在說法</span>): Đức Phật A-di-đà không phải nhân vật của quá khứ hay tương lai, mà *đang* nói pháp. Đây là nền tảng của niềm tin Tịnh độ: có một vị Phật hiện đang giáo hóa ở một thế giới khác.
+- **"Hiện tại thuyết pháp"** (<span class="han">今現在說法</span>): Đức Phật A-di-đà không phải nhân vật của quá khứ hay tương lai, mà *đang* nói pháp. Đây là nền tảng của niềm tin Tịnh độ: có một vị Phật hiện đang giáo hóa. Điều kinh nhấn mạnh là chữ "thuyết pháp": Cực Lạc được định nghĩa bằng việc có Phật đang dạy, không phải bằng sự sung sướng.
 - **Tên Cực Lạc** (<span class="han">極樂</span>, Sanskrit *Sukhāvatī*, "nơi có hạnh phúc") được giải thích ngay: không có các khổ, chỉ có các vui. Trong bối cảnh giáo lý, "không khổ" ở đây được hiểu là không có những điều kiện khiến người tu bị thoái lui — không đói rét, không ác đạo, không bị chướng ngại tu tập.
 - **Con số bảy** lặp lại liên tục: bảy lớp lan can, bảy lớp lưới, bảy hàng cây, ao bảy báu. Truyền thống chú giải thường đọc các hình ảnh này theo nghĩa biểu trưng (vd. bảy lớp tương ứng với bảy giác chi), nhưng đó là cách hiểu đời sau, kinh văn không tự giải thích.
 
@@ -106,14 +106,14 @@ Lý do cuối cùng này đáng chú ý: kinh không nói "hãy về đó để 
 
 ## Ý nghĩa
 
-Nửa đầu Kinh A-di-đà vẽ ra một thế giới, nhưng có thể đọc như một **bản đồ về điều kiện tu tập lý tưởng**:
+Nửa đầu Kinh A-di-đà dễ được đọc như mô tả một cõi trời vật chất, nơi chỉ cần cầu xin là được hưởng. Đọc kỹ, kinh lại đưa mọi hình ảnh về **pháp tu**:
 
-- **Không có khổ làm chướng ngại** — không đói nghèo, không ác đạo, không sợ hãi.
-- **Môi trường nhắc nhở chánh niệm** — tiếng chim, tiếng gió đều là tiếng pháp.
-- **Nếp sống có kỷ luật và rộng mở** — sáng đi cúng dường mười phương Phật, ăn xong kinh hành.
-- **Thầy và bạn tốt nhất** — một vị Phật vô lượng quang, vô lượng thọ, và các bậc bất thoái chuyển.
+- **Cực Lạc là "không có các khổ"**: đây là ngôn ngữ của **Diệt đế**. Cái vui kinh nói không phải là thỏa mãn dục lạc, vì kinh Pāḷi đã chỉ rõ dục lạc là nguồn khổ ([Đại kinh Khổ uẩn (MN 13)](/blog/mn13-dai-kinh-kho-uan-mahadukkhakkhandha/)); mà là một môi trường không còn chướng ngại cho tu tập.
+- **Chim và gió nói năm căn, năm lực, bảy giác chi, tám chánh đạo**: tức là các phẩm trợ đạo, cốt lõi của con đường trong kinh Nikāya và A-hàm. [Kinh Nhập tức xuất tức niệm (MN 118)](/blog/mn118-kinh-nhap-tuc-xuat-tuc-niem-anapanassati/) chỉ ra cách bảy giác chi được tu đầy đủ từ chánh niệm hơi thở. Âm thanh ở Cực Lạc "nhắc niệm Phật, Pháp, Tăng": giá trị của nó nằm ở chỗ đánh thức chánh niệm.
+- **Mọi trang nghiêm đều do công đức thành tựu**: đó là luật **nghiệp và quả**, như [Pháp Cú 1](/blog/phap-cu-1-tam-dan-dau-cac-phap-nghiep-ac/)–[2](/blog/phap-cu-2-tam-dan-dau-cac-phap-nghiep-thien/) nói "ý dẫn đầu các pháp". Cảnh giới tốt đẹp là kết quả của tâm và hạnh, không tự nhiên mà có.
+- **Sống cùng bậc thượng thiện nhân**: bạn lành là "toàn bộ đời sống phạm hạnh" (SN 45.2).
 
-Người không đặt nặng việc vãng sinh vẫn có thể học từ hình ảnh này: tự hỏi trong đời sống của mình, đâu là "ao bảy báu", đâu là "tiếng chim nói pháp", và mình có thể làm gì để môi trường quanh mình — gia đình, nơi làm việc — gần hơn với một chỗ dễ tu tập.
+Truyền thống Tịnh độ tin Cực Lạc là một cõi do nguyện lực Phật A-di-đà thành tựu; các thiền sư thì nói "tâm tịnh thì cõi tịnh". Dù theo cách hiểu nào, kinh đều hướng người đọc về cùng một việc: làm cho tâm mình thanh tịnh, và tạo quanh mình những điều kiện dễ tu tập.
 
 [Bài 2](/blog/a-di-da-02-chap-tri-danh-hieu-t366/) sẽ đi qua nửa sau của kinh: pháp môn **chấp trì danh hiệu**, chư Phật sáu phương cùng khen ngợi, và vì sao đây là "pháp khó tin".
 

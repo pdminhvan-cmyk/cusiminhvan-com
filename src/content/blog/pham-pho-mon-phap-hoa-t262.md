@@ -39,7 +39,7 @@ Bản Việt trích dưới đây là của **HT. Thích Trí Tịnh**, dịch t
 
 Tên <span class="han">觀世音</span> gồm ba chữ: *quán* (nhìn sâu, lắng nghe), *thế* (cõi đời), *âm* (âm thanh). Câu trả lời của Phật giải thích tên ấy trực tiếp: chúng sinh khổ não **xưng danh**, Bồ-tát **quán âm thanh** ấy, họ được **giải thoát**. Điều đáng để ý là động từ "quán" được dùng cho âm thanh — người ta thường "nghe" tiếng, còn ở đây tiếng kêu khổ được "nhìn thấu". Nhiều nhà chú giải đọc đó là sự lắng nghe trọn vẹn, không chỉ bằng tai.
 
-Phần đầu phẩm kể ra nhiều nạn: lửa lớn, nước cuốn, gió đen thổi thuyền vào nước quỷ La-sát, dao gậy, gông cùm, giặc cướp. Truyền thống chú giải Đông Á có hai lối đọc song song. Một là đọc theo nghĩa đen, như lời hứa về sự che chở — đó là niềm tin của nhiều thế hệ Phật tử. Hai là đọc như hình ảnh của tâm: lửa là sân hận, nước là tham ái, gông cùm là những ràng buộc ta tự mang. Hai lối đọc không loại trừ nhau; điểm chung là chữ **"nhất tâm"** — một lòng — đứng trước việc xưng danh.
+Phần đầu phẩm kể ra nhiều nạn: lửa lớn, nước cuốn, gió đen thổi thuyền vào nước quỷ La-sát, dao gậy, gông cùm, giặc cướp. Truyền thống chú giải Đông Á có hai lối đọc song song. Một là đọc theo nghĩa đen, như lời hứa về sự che chở, và đó là niềm tin của nhiều thế hệ Phật tử. Hai là đọc như hình ảnh của tâm: lửa là sân hận, nước là tham ái, gông cùm là những ràng buộc ta tự mang. Các nhà chú giải coi trọng lối đọc thứ hai vì nó đưa về tu tập: điều kiện kinh đặt ra là **"nhất tâm"**, một lòng, tức là một trạng thái tâm phải tự mình tập, không phải một câu thần chú để đổi lấy sự che chở.
 
 ## Vô úy thí: bố thí sự không sợ hãi
 
@@ -110,11 +110,15 @@ Bốn câu cuối — *cụ nhất thiết công đức, từ nhãn thị chúng
 
 ## Ý nghĩa
 
-Phẩm Phổ Môn có thể đọc ở ba tầng, và cả ba đều có chỗ đứng trong truyền thống:
+Phẩm Phổ Môn dễ bị hiểu thành chuyện cầu một vị thần cứu nạn. Đặt cạnh giáo lý nền tảng, phẩm kinh hiện ra như một bài học về **từ bi và chánh niệm**.
 
-- **Niềm tin và sự che chở**: lời Phật hứa rằng tiếng kêu khổ được lắng nghe. Với nhiều người, đó là chỗ dựa thật trong lúc khó khăn.
-- **Thực tập trong tâm**: các nạn lửa, nước, gông cùm, giặc cướp cũng là hình ảnh của phiền não; "thường niệm cung kính" là nuôi dưỡng một hướng tâm đối lập với tham, sân, si.
-- **Lý tưởng hành động**: Quán Thế Âm là hình mẫu của người lắng nghe và đáp lại — ban sự không sợ, và đến với mỗi người theo cách người ấy cần. Theo nghĩa này, người học Phật không chỉ cầu Quán Thế Âm mà còn tập *làm* Quán Thế Âm trong phạm vi nhỏ của mình.
+- **Tên Quán Thế Âm** là một pháp tu: "quán" là nhìn sâu, lắng nghe trọn vẹn. Đó là tinh thần của [Tứ niệm xứ (MN 10)](/blog/mn10-kinh-niem-xu-satipatthana/): biết rõ khổ đang có mặt, trong mình và trong người.
+- **Các nạn lửa, nước, gông cùm** tương ứng với ba độc: tham, sân, si là "lửa" theo Kinh Lửa cháy (SN 35.28), và [MN 9](/blog/mn9-kinh-chanh-tri-kien-sammaditthi/) gọi chúng là ba bất thiện căn. "Thường niệm cung kính" mà lìa được tham, sân, si chính là nuôi dưỡng **chánh niệm** và **chánh tinh tấn** trong Bát chánh đạo.
+- **Vô úy thí**: kinh Pāḷi nói người giữ giới không sát sinh là "ban sự không sợ hãi" cho vô lượng chúng sinh (AN 8.39). Không sợ hãi đến từ giới và tâm vững, không phải từ một sự ban phát bên ngoài.
+- **Ứng hiện nhiều thân** là bài học về **phương tiện**: Phật cũng dạy mỗi người theo căn cơ, như [MN 41](/blog/mn41-kinh-saleyyaka-saleyyaka/) giảng mười nghiệp cho dân làng, [MN 118](/blog/mn118-kinh-nhap-tuc-xuat-tuc-niem-anapanassati/) dạy hơi thở cho Tăng chúng.
+- **Tự hộ và hộ tha**: trong ví dụ người nhào lộn (SN 47.19), Phật dạy giữ mình bằng chánh niệm là giữ người, giữ người bằng nhẫn và từ là giữ mình.
+
+Truyền thống vẫn giữ niềm tin vào sự gia hộ của Bồ-tát, và đó là chỗ dựa thật của nhiều người. Nhưng hướng chính của phẩm kinh là: người học Phật không chỉ cầu Quán Thế Âm, mà tập lắng nghe, tập không sợ hãi và tập đem lại sự không sợ hãi cho người khác.
 
 ## Đối chiếu
 

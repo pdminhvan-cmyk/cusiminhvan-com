@@ -89,12 +89,15 @@ Lời sau cùng rất ngắn: hãy một lòng cầu đạo; mọi pháp động
 
 ## Ý nghĩa
 
-Kinh Di Giáo được tụng đọc nhiều trong các tự viện vì nó gói cả con đường tu vào những lời dặn giản dị:
+Kinh Di Giáo gần như là bản tóm tắt **Giới, Định, Tuệ** trong một đêm:
 
-- **Giới là thầy**: khi không còn người thầy trước mặt, giới là chỗ dựa.
-- **Tâm là chủ**: chế tâm một chỗ thì không việc gì không thành.
-- **Đều đặn hơn mạnh mẽ**: nước nhỏ chảy mãi xuyên được đá.
-- **Vô thường là lý do để tinh tấn**, không phải để buồn.
+- **Giới là thầy**: tương ứng lời Phật trong DN 16, "Pháp và Luật sẽ là Đạo Sư của các ông". [Kinh Thừa tự pháp (MN 3)](/blog/mn3-kinh-thua-tu-phap-dhammadayada/) cũng dặn làm người thừa tự Pháp, không thừa tự tài vật.
+- **Chế tâm một chỗ**: đây là **Định**, và hình ảnh người chăn trâu giữ gậy gần với [Kinh Song tầm (MN 19)](/blog/mn19-kinh-song-tam-dvedhavitakka/), nơi Phật kể mình như người chăn bò canh không cho bò vào ruộng lúa. [Pháp Cú 33–34](/blog/phap-cu-33-34-tam-lay-dong-nhu-ca-mac-can/) và [35](/blog/phap-cu-35-dieu-phuc-tam-dem-lai-an-lac/) nói cùng ý.
+- **Nhẫn trước sự cắt xẻ thân thể**: rất gần [Kinh Ví dụ cái cưa (MN 21)](/blog/mn21-kinh-vi-du-cai-cua-kakacupama/).
+- **Tinh tấn như nước nhỏ xuyên đá** là **chánh tinh tấn**; [Pháp Cú 112](/blog/phap-cu-112-mot-ngay-tinh-tan-hon-tram-nam-luoi-bieng/) nói một ngày tinh tấn hơn trăm năm lười biếng.
+- **Có hợp thì có tan**: đây là **Tuệ** thấy vô thường. Phật không an ủi bằng hứa hẹn, mà bằng sự thật, đúng tinh thần lời cuối trong DN 16: các pháp hữu vi có tính hoại diệt, hãy tinh tấn.
+
+Kinh Di Giáo cho thấy Đại Thừa và Nguyên thủy dùng chung một nền: sau khi Phật diệt độ, chỗ nương không phải một nhân vật, mà là giới và pháp được thực hành.
 
 ## Đối chiếu
 
