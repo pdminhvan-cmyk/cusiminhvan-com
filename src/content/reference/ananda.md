@@ -3,6 +3,8 @@ term: "Tôn giả Ānanda"
 type: nhan-vat
 summary: "Thị giả thân cận của Đức Phật; bạch Phật câu chuyện trong MN136."
 posts:
+  - slug: "phap-hoa-09-pham-tho-hoc-vo-hoc-nhon-ky-t262"
+    title: "Kinh Pháp Hoa phẩm 9: Phẩm Thọ Học Vô Học Nhơn Ký - A-nan và La-hầu-la được thọ ký (T262)"
   - slug: "sa282-kinh-chu-can-tu"
     title: "SA282 - Kinh Chư Căn Tu"
   - slug: "sa276-kinh-nan-da-thuyet-phap"

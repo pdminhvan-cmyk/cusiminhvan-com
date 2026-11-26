@@ -129,14 +129,14 @@ Cách hiểu cân bằng là: con đường của Thanh văn không bị xem nh�
 6. Phẩm 6. Thọ Ký *(sắp đăng)*
 7. Phẩm 7. Hóa Thành Dụ *(sắp đăng)*
 8. Phẩm 8. Ngũ Bá Đệ Tử Thọ Ký *(sắp đăng)*
-9. Phẩm 9. Thọ Học Vô Học Nhơn Ký *(sắp đăng)*
-10. Phẩm 10. Pháp Sư *(sắp đăng)*
-11. Phẩm 11. Hiện Bửu Tháp *(sắp đăng)*
-12. Phẩm 12. Đề-bà-đạt-đa *(sắp đăng)*
-13. Phẩm 13. Trì *(sắp đăng)*
-14. Phẩm 14. An Lạc Hạnh *(sắp đăng)*
-15. Phẩm 15. Tùng Địa Dũng Xuất *(sắp đăng)*
-16. Phẩm 16. Như Lai Thọ Lượng *(sắp đăng)*
+9. [Phẩm 9. Thọ Học Vô Học Nhơn Ký](/blog/phap-hoa-09-pham-tho-hoc-vo-hoc-nhon-ky-t262/)
+10. [Phẩm 10. Pháp Sư](/blog/phap-hoa-10-pham-phap-su-t262/)
+11. [Phẩm 11. Hiện Bửu Tháp](/blog/phap-hoa-11-pham-hien-buu-thap-t262/)
+12. [Phẩm 12. Đề-bà-đạt-đa](/blog/phap-hoa-12-pham-de-ba-dat-da-t262/)
+13. [Phẩm 13. Trì](/blog/phap-hoa-13-pham-tri-t262/)
+14. [Phẩm 14. An Lạc Hạnh](/blog/phap-hoa-14-pham-an-lac-hanh-t262/)
+15. [Phẩm 15. Tùng Địa Dũng Xuất](/blog/phap-hoa-15-pham-tung-dia-dung-xuat-t262/)
+16. [Phẩm 16. Như Lai Thọ Lượng](/blog/phap-hoa-16-pham-nhu-lai-tho-luong-t262/)
 17. Phẩm 17. Phân Biệt Công Đức *(sắp đăng)*
 18. Phẩm 18. Tùy Hỷ Công Đức *(sắp đăng)*
 19. Phẩm 19. Pháp Sư Công Đức *(sắp đăng)*
