@@ -78,6 +78,7 @@ Lý do Đức Phật "thị hiện" Niết-bàn được nói rõ trong phẩm: 
 ## Đọc tiếp
 
 - Phẩm trước: [Kinh Pháp Hoa - Phẩm Tùng Địa Dũng Xuất (phẩm 15/28)](/blog/phap-hoa-15-pham-tung-dia-dung-xuat-t262/)
+- Phẩm sau (đã đăng): [Phẩm Phổ Môn (phẩm 25/28)](/blog/pham-pho-mon-phap-hoa-t262/)
 
 ## Mục lục Kinh Pháp Hoa
 
