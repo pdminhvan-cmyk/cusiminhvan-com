@@ -3,6 +3,8 @@ term: "Từ bi"
 type: thuat-ngu
 summary: "Từ (mang lại an vui) và Bi (làm vơi khổ đau) cho chúng sinh — phẩm chất cốt lõi của người tu."
 posts:
+  - slug: "pho-hien-hanh-nguyen-t293"
+    title: "Phẩm Phổ Hiền Hạnh Nguyện (T293, quyển 40) - Mười đại nguyện của Bồ-tát Phổ Hiền"
   - slug: "pham-pho-mon-phap-hoa-t262"
     title: "Phẩm Phổ Môn - Kinh Pháp Hoa phẩm 25 (T262, Cưu-ma-la-thập dịch)"
   - slug: "ma79-kinh-huu-thang-thien-huu-thang-thien-kinh"
