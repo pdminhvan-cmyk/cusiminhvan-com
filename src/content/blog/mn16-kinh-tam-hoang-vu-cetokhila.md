@@ -12,7 +12,7 @@ source: "SuttaCentral — MN 16 (Cetokhilasutta), Pāḷi Mahāsaṅgīti + bả
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), [Đức Phật](/tra-cuu/duc-phat/) dạy các Tỷ-kheo một quy luật đơn giản: còn mang **năm tâm hoang vu** (*cetokhila* — những chỗ "chai cứng, hoang hoá" của tâm) và còn bị trói bởi **năm tâm triền phược** (*cetasovinibandha* — năm sợi dây buộc tâm) thì "không thể lớn mạnh, trưởng thành, hưng thịnh trong Pháp và Luật này". Năm tâm hoang vu là nghi ngờ bậc Đạo Sư, nghi Pháp, nghi [Tăng](/tra-cuu/tang-gia/), nghi học pháp, và phẫn nộ với người đồng tu. Năm tâm triền phược là còn tham với dục, với thân, với sắc, ham ăn ngủ, và tu chỉ để mong sinh lên cõi trời. Nhổ sạch mười chướng ấy rồi tu bốn như ý túc (*iddhipāda*) cộng với nỗ lực — **mười lăm yếu tố** — thì có khả năng giác ngộ, đạt [Niết-bàn](/tra-cuu/niet-ban/), vô thượng an ổn khỏi các ách phược. Phật ví người ấy như gà mái ấp trứng đủ ngày: khỏi cần mong, gà con cũng tự mổ vỏ chui ra an toàn.
+> **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), [Đức Phật](/tra-cuu/duc-phat/) dạy các Tỷ-kheo một quy luật đơn giản: còn mang **năm tâm hoang vu** (*cetokhila* — những chỗ "chai cứng, hoang hoá" của tâm) và còn bị trói bởi **năm tâm triền phược** (*cetasovinibandha* — năm sợi dây buộc tâm) thì "không thể lớn mạnh, trưởng thành, hưng thịnh trong Pháp và Luật này". Năm tâm hoang vu là nghi ngờ bậc Đạo Sư, nghi Pháp, nghi [Tăng](/tra-cuu/tang-gia/), nghi học pháp, và phẫn nộ với người đồng tu. Năm tâm triền phược là còn tham với dục, với thân, với sắc, ham ăn ngủ, và tu chỉ để mong sinh lên cõi trời. Nhổ sạch mười chướng ấy rồi tu bốn như ý túc (<span class="deva" lang="pi-Deva">इद्धिपाद</span> *iddhipāda*) cộng với nỗ lực — **mười lăm yếu tố** — thì có khả năng giác ngộ, đạt [Niết-bàn](/tra-cuu/niet-ban/), vô thượng an ổn khỏi các ách phược. Phật ví người ấy như gà mái ấp trứng đủ ngày: khỏi cần mong, gà con cũng tự mổ vỏ chui ra an toàn.
 
 > 🔗 **Song tạng:** Bản **Hán** tương đương — [MA206 - Kinh Tâm Uế (Trung A-hàm 206)](/blog/ma206-kinh-tam-ue-tam-ue-kinh/). Khác lớn nhất: năm *tâm triền phược* bản Pāḷi (dục, thân, sắc, ăn–ngủ, mong sinh thiên) gần như không trùng năm *tâm phược* bản Hán (thân, dục, thuyết, tụ hội, thăng tiến) — chỉ chung hai mục thân và dục.
 
@@ -21,13 +21,14 @@ draft: false
 Kinh này không có câu chuyện dẫn nhập, không có người thứ ba đến hỏi. Thế Tôn đang trú tại rừng Kỳ-đà (Jetavana), trong tinh xá ông [Cấp Cô Độc](/tra-cuu/anathapindika/) (Anāthapiṇḍika) ở thành Xá-vệ, chủ động gọi chúng Tỷ-kheo lại và thuyết một bài pháp ngắn, hoàn toàn theo lối liệt kê — đúng dạng những bài kinh "cương yếu" dễ học thuộc.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN16 1</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">एवं मे सुतं – एकं समयं भगवा सावत्थियं विहरति जेतवने अनाथपिण्डिकस्स आरामे। तत्र खो भगवा भिक्खू आमन्तेसि – ‘‘भिक्खवो’’ति। ‘‘भदन्ते’’ति ते भिक्खू भगवतो पच्‍चस्सोसुं। भगवा एतदवोच</p>
 <p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tatra kho bhagavā bhikkhū āmantesi: “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:</p>
 <p class="viet">Như vầy tôi nghe.</p>
 <p class="viet">Một thời, Thế Tôn ở Sāvatthi (Xá-vệ), tại Jetavana (Kỳ-đà Lâm), vườn ông Anāthapiṇḍika (Cấp Cô Ðộc). Ở đây, Thế Tôn gọi các Tỷ-kheo: “Này chư Tỷ-kheo”.:” Thưa vâng, bạch Thế Tôn”, các Tỷ-kheo ấy vâng đáp Thế Tôn. Thế Tôn thuyết giảng như sau</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn16/pli/ms" target="_blank" rel="noopener">mn16:1.1–1.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn16/vi/minh_chau" target="_blank" rel="noopener">mn16/vi/minh_chau</a>)</span>
 </div></div>
 
-Tên kinh — *Cetokhila* — ghép từ *ceto* (tâm) và *khila*. Theo Chú giải (Papañcasūdanī, bản Việt, tr. 412), *khila* chỉ "tính chất của tâm cứng rắn (*thaddhabhāva*), tâm như rác rưởi (*kacavarabhāva*), tâm giống như gốc cây (*khāṇukabhāva*)" — tức những chỗ tâm bị đóng chặt, chai sạn, không cho thiện pháp và trí tuệ sinh khởi. Bản Việt của HT. [Thích Minh Châu](/tra-cuu/thich-minh-chau/) dịch là "tâm hoang vu"; một số bản gọi là "tâm đóng chặt". Còn *cetasovinibandha* là "sự ràng buộc tâm, trói buộc tâm giống như nắm chặt bàn tay" (Chú giải, tr. 412) — nên dịch "tâm triền phược".
+Tên kinh — *Cetokhila* — ghép từ *ceto* (tâm) và *khila*. Theo Chú giải (Papañcasūdanī, bản Việt, tr. 412), *khila* chỉ "tính chất của tâm cứng rắn (<span class="deva" lang="pi-Deva">थद्धभाव</span> *thaddhabhāva*), tâm như rác rưởi (<span class="deva" lang="pi-Deva">कचवरभाव</span> *kacavarabhāva*), tâm giống như gốc cây (<span class="deva" lang="pi-Deva">खाणुकभाव</span> *khāṇukabhāva*)" — tức những chỗ tâm bị đóng chặt, chai sạn, không cho thiện pháp và trí tuệ sinh khởi. Bản Việt của HT. [Thích Minh Châu](/tra-cuu/thich-minh-chau/) dịch là "tâm hoang vu"; một số bản gọi là "tâm đóng chặt". Còn *cetasovinibandha* là "sự ràng buộc tâm, trói buộc tâm giống như nắm chặt bàn tay" (Chú giải, tr. 412) — nên dịch "tâm triền phược".
 
 ## Luận đề: mười chướng ngại khiến tu hành không lớn nổi
 
@@ -39,17 +40,18 @@ Vào đề, Thế Tôn nêu ngay kết luận trước, rồi mới mổ xẻ. C
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn16/pli/ms" target="_blank" rel="noopener">mn16:2.1</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn16/vi/minh_chau" target="_blank" rel="noopener">mn16/vi/minh_chau</a>)</span>
 </div></div>
 
-Ba chữ *vuddhi, virūḷhi, vepulla* ("lớn mạnh, trưởng thành, hưng thịnh") theo Chú giải (tr. 412) chỉ sự phát triển "bằng giới, tăng trưởng bởi đạo, quảng đại bởi quả và Niết-bàn". Nói cách khác: đây là điều kiện tiên quyết — gỡ xong mười cái vướng này thì con đường mới có chỗ tiến.
+Ba chữ <span class="deva" lang="pi-Deva">वुद्धि, विरूळ्हि, वेपुल्ल</span> *vuddhi, virūḷhi, vepulla* ("lớn mạnh, trưởng thành, hưng thịnh") theo Chú giải (tr. 412) chỉ sự phát triển "bằng giới, tăng trưởng bởi đạo, quảng đại bởi quả và Niết-bàn". Nói cách khác: đây là điều kiện tiên quyết — gỡ xong mười cái vướng này thì con đường mới có chỗ tiến.
 
 ## Khuôn chung của năm tâm hoang vu
 
 Cả năm tâm hoang vu được nói theo **một khuôn chung ba nhịp**. Khuôn này trích nguyên văn một lần ở đây (lấy vế đầu — nghi ngờ bậc Đạo Sư — làm mẫu); bốn vế sau chỉ nhắc phần khác nhau.
 
-1. **Chỗ chai cứng:** nghi ngờ (*kaṅkhati*), do dự (*vicikicchati*), không quyết đoán (*nādhimuccati*), không tịnh tín (*na sampasīdati*) — đối với một trong các đối tượng.
-2. **Hậu quả trên tâm:** "tâm vị này không hướng về nỗ lực (*ātappa*), chuyên cần (*anuyoga*), kiên trì (*sātacca*), tinh tấn (*padhāna*)".
+1. **Chỗ chai cứng:** nghi ngờ (<span class="deva" lang="pi-Deva">कङ्खति</span> *kaṅkhati*), do dự (<span class="deva" lang="pi-Deva">विचिकिच्छति</span> *vicikicchati*), không quyết đoán (<span class="deva" lang="pi-Deva">नाधिमुच्चति</span> *nādhimuccati*), không tịnh tín (<span class="deva" lang="pi-Deva">न सम्पसीदति</span> *na sampasīdati*) — đối với một trong các đối tượng.
+2. **Hậu quả trên tâm:** "tâm vị này không hướng về nỗ lực (<span class="deva" lang="pi-Deva">आतप्प</span> *ātappa*), chuyên cần (*anuyoga*), kiên trì (<span class="deva" lang="pi-Deva">सातच्च</span> *sātacca*), tinh tấn (<span class="deva" lang="pi-Deva">पधान</span> *padhāna*)".
 3. **Kết vế:** "như vậy là tâm hoang vu thứ … chưa được diệt trừ".
 
 <div class="kinh"><div class="kinh-head">Khuôn chung năm tâm hoang vu - MN16 3</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘कतमास्स पञ्‍च चेतोखिला अप्पहीना होन्ति? इध, भिक्खवे, भिक्खु सत्थरि कङ्खति विचिकिच्छति नाधिमुच्‍चति न सम्पसीदति। यो सो, भिक्खवे, भिक्खु सत्थरि कङ्खति विचिकिच्छति नाधिमुच्‍चति न सम्पसीदति तस्स चित्तं न नमति आतप्पाय अनुयोगाय सातच्‍चाय पधानाय। यस्स चित्तं न नमति आतप्पाय अनुयोगाय सातच्‍चाय पधानाय, एवमस्सायं पठमो चेतोखिलो अप्पहीनो होति।</p>
 <p class="pali">Katamāssa pañca cetokhilā appahīnā honti? Idha, bhikkhave, bhikkhu satthari kaṅkhati vicikicchati nādhimuccati na sampasīdati. Yo so, bhikkhave, bhikkhu satthari kaṅkhati vicikicchati nādhimuccati na sampasīdati tassa cittaṁ na namati ātappāya anuyogāya sātaccāya padhānāya. Yassa cittaṁ na namati ātappāya anuyogāya sātaccāya padhānāya, evamassāyaṁ paṭhamo cetokhilo appahīno hoti.</p>
 <p class="viet">Thế nào là năm tâm hoang vu chưa được đoạn trừ? Chư Tỷ-kheo, ở đây, Tỷ-kheo nghi ngờ bậc Ðạo Sư, do dự, không quyết đoán, không có tịnh tín. Chư Tỷ-kheo, Tỷ-kheo nào nghi ngờ bậc Ðạo Sư, do dự, không quyết đoán, không có tịnh tín, thời tâm vị này không hướng về nỗ lực, chuyên cần, kiên trì, tinh tấn. Nếu tâm của ai không hướng về nỗ lực, chuyên cần, kiên trì, tinh tấn, như vậy là tâm hoang vu thứ nhất chưa được diệt trừ.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn16/pli/ms" target="_blank" rel="noopener">mn16:3.1–3.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn16/vi/minh_chau" target="_blank" rel="noopener">mn16/vi/minh_chau</a>)</span>
@@ -78,12 +80,13 @@ Cùng khuôn, đổi sang **học pháp** — ngờ tăng thượng giới, tăn
 Vế thứ năm **không phải là nghi ngờ** mà là một tâm khác: phẫn nộ với các vị đồng phạm hạnh, không hoan hỷ, tâm chống đối, cứng rắn (*āhatacitto khilajāto*). Hậu quả thì vẫn vậy — tâm không hướng về tinh tấn.
 
 <div class="kinh"><div class="kinh-head">Phẫn nộ với đồng phạm hạnh - MN16 7</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘पुन चपरं, भिक्खवे, भिक्खु सब्रह्मचारीसु कुपितो होति अनत्तमनो आहतचित्तो खिलजातो। यो सो, भिक्खवे, भिक्खु सब्रह्मचारीसु कुपितो होति अनत्तमनो आहतचित्तो खिलजातो, तस्स चित्तं न नमति आतप्पाय अनुयोगाय सातच्‍चाय पधानाय। यस्स चित्तं न नमति आतप्पाय अनुयोगाय सातच्‍चाय पधानाय, एवमस्सायं पञ्‍चमो चेतोखिलो अप्पहीनो होति।</p>
 <p class="pali">Puna caparaṁ, bhikkhave, bhikkhu sabrahmacārīsu kupito hoti anattamano āhatacitto khilajāto. Yo so, bhikkhave, bhikkhu sabrahmacārīsu kupito hoti anattamano āhatacitto khilajāto, tassa cittaṁ na namati ātappāya anuyogāya sātaccāya padhānāya. Yassa cittaṁ na namati ātappāya anuyogāya sātaccāya padhānāya, evamassāyaṁ pañcamo cetokhilo appahīno hoti.</p>
 <p class="viet">Và lại nữa, chư Tỷ-kheo, Tỷ-kheo phẫn nộ đối với các đồng phạm hạnh, không có hoan hỷ, tâm tư chống đối, cứng rắn. Chư Tỷ-kheo, Tỷ-kheo nào phẫn nộ đối với các vị đồng phạm hạnh, không có hoan hỷ, tâm tư chống đối, cứng rắn, thời tâm của vị này không hướng về nỗ lực, chuyên cần, kiên trì, tinh tấn. Nếu tâm của ai không hướng về nỗ lực, chuyên cần, kiên trì, tinh tấn, như vậy là tâm hoang vu thứ năm chưa được diệt trừ.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn16/pli/ms" target="_blank" rel="noopener">mn16:7.1–7.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn16/vi/minh_chau" target="_blank" rel="noopener">mn16/vi/minh_chau</a>)</span>
 </div></div>
 
-Kết nhóm, kinh chốt: "Như vậy là năm tâm hoang vu chưa được diệt trừ" (*Imāssa pañca cetokhilā appahīnā honti*, §7.4 / SC 8).
+Kết nhóm, kinh chốt: "Như vậy là năm tâm hoang vu chưa được diệt trừ" (<span class="deva" lang="pi-Deva">इमास्स पञ्च चेतोखिला अप्पहीना होन्ति</span> *Imāssa pañca cetokhilā appahīnā honti*, §7.4 / SC 8).
 
 ### Bảng tổng hợp năm tâm hoang vu
 
@@ -99,9 +102,10 @@ Kết nhóm, kinh chốt: "Như vậy là năm tâm hoang vu chưa được di�
 
 ## Khuôn chung của năm tâm triền phược
 
-Năm triền phược cũng theo **một khuôn chung**: "với [đối tượng], không phải không tham ái…" → tâm không hướng tinh tấn → "chưa được đoạn tận". Vế đầu (dục) nêu đủ **sáu chữ** mô tả tâm chưa buông: không phải không tham ái (*avītarāga*), không phải không dục cầu (*avigatacchanda*), không ái luyến (*avigatapema*), không khao khát (*avigatapipāsa*), không nhiệt tình (*avigatapariḷāha*), không khát ái (*avigatataṇha*).
+Năm triền phược cũng theo **một khuôn chung**: "với [đối tượng], không phải không tham ái…" → tâm không hướng tinh tấn → "chưa được đoạn tận". Vế đầu (dục) nêu đủ **sáu chữ** mô tả tâm chưa buông: không phải không tham ái (<span class="deva" lang="pi-Deva">अवीतराग</span> *avītarāga*), không phải không dục cầu (*avigatacchanda*), không ái luyến (*avigatapema*), không khao khát (<span class="deva" lang="pi-Deva">अविगतपिपास</span> *avigatapipāsa*), không nhiệt tình (<span class="deva" lang="pi-Deva">अविगतपरिळाह</span> *avigatapariḷāha*), không khát ái (<span class="deva" lang="pi-Deva">अविगततण्ह</span> *avigatataṇha*).
 
 <div class="kinh"><div class="kinh-head">Khuôn chung năm tâm triền phược - MN16 8</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘कतमास्स पञ्‍च चेतसोविनिबन्धा असमुच्छिन्‍ना होन्ति? इध, भिक्खवे, भिक्खु कामे अवीतरागो होति अविगतच्छन्दो अविगतपेमो अविगतपिपासो अविगतपरिळाहो अविगततण्हो। यो सो, भिक्खवे, भिक्खु कामे अवीतरागो होति अविगतच्छन्दो अविगतपेमो अविगतपिपासो अविगतपरिळाहो अविगततण्हो, तस्स चित्तं न नमति आतप्पाय अनुयोगाय सातच्‍चाय पधानाय। यस्स चित्तं न नमति आतप्पाय अनुयोगाय सातच्‍चाय पधानाय, एवमस्सायं पठमो चेतसोविनिबन्धो असमुच्छिन्‍नो होति।</p>
 <p class="pali">Katamāssa pañca cetasovinibandhā asamucchinnā honti? Idha, bhikkhave, bhikkhu kāme avītarāgo hoti avigatacchando avigatapemo avigatapipāso avigatapariḷāho avigatataṇho. Yo so, bhikkhave, bhikkhu kāme avītarāgo hoti avigatacchando avigatapemo avigatapipāso avigatapariḷāho avigatataṇho, tassa cittaṁ na namati ātappāya anuyogāya sātaccāya padhānāya. Yassa cittaṁ na namati ātappāya anuyogāya sātaccāya padhānāya, evamassāyaṁ paṭhamo cetasovinibandho asamucchinno hoti.</p>
 <p class="viet">Thế nào là năm tâm triền phược chưa được đoạn tận? Chư Tỷ-kheo, ở đây, Tỷ-kheo, đối với những dục, không phải không tham ái, không phải không dục cầu, không phải không ái luyến, không phải không khao khát, không phải không nhiệt tình, không phải không khát ái. Chư Tỷ-kheo, vị Tỷ-kheo nào đối với những dục, không phải không tham ái … không phải không khát ái, tâm của vị ấy không hướng về nỗ lực, chuyên cần, kiên trì, tinh tấn. Nếu tâm của ai không hướng về nỗ lực, chuyên cần, kiên trì, tinh tấn, như vậy là tâm triền phược thứ nhất chưa được đoạn tận.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn16/pli/ms" target="_blank" rel="noopener">mn16:8.1–8.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn16/vi/minh_chau" target="_blank" rel="noopener">mn16/vi/minh_chau</a>)</span>
@@ -109,7 +113,7 @@ Năm triền phược cũng theo **một khuôn chung**: "với [đối tượng
 
 ### 1. Tham ái đối với các dục (*kāme avītarāgo*)
 
-Vế mẫu đã trích ở trên. "Dục" (*kāma*) gồm cả vật dục (*vatthukāma*) lẫn phiền não dục (*kilesakāma*) — theo Chú giải, tr. 412. (Khung trích ở trên.)
+Vế mẫu đã trích ở trên. "Dục" (<span class="deva" lang="pi-Deva">काम</span> *kāma*) gồm cả vật dục (<span class="deva" lang="pi-Deva">वत्थुकाम</span> *vatthukāma*) lẫn phiền não dục (<span class="deva" lang="pi-Deva">किलेसकाम</span> *kilesakāma*) — theo Chú giải, tr. 412. (Khung trích ở trên.)
 
 ### 2. Tham ái đối với tự thân (*kāye avītarāgo*)
 
@@ -124,6 +128,7 @@ Cùng khuôn, đổi sang **sắc** (sắc ngoại phần — Chú giải, tr. 4
 Vế thứ tư khác nội dung: "ăn cho đến thỏa thê, cho đến bụng chứa đầy", rồi thiên nặng về **ba thứ khoái lạc** — khoái lạc về sàng tọa (*seyyasukha*), khoái lạc về ngủ nghỉ (*passasukha*), khoái lạc về thụy miên (*middhasukha*).
 
 <div class="kinh"><div class="kinh-head">Ham ăn ngủ - MN16 11</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘पुन चपरं, भिक्खवे, भिक्खु यावदत्थं उदरावदेहकं भुञ्‍जित्वा सेय्यसुखं पस्ससुखं मिद्धसुखं अनुयुत्तो विहरति। यो सो, भिक्खवे, भिक्खु यावदत्थं उदरावदेहकं भुञ्‍जित्वा सेय्यसुखं पस्ससुखं मिद्धसुखं अनुयुत्तो विहरति, तस्स चित्तं न नमति आतप्पाय अनुयोगाय सातच्‍चाय पधानाय। यस्स चित्तं न नमति आतप्पाय अनुयोगाय सातच्‍चाय पधानाय, एवमस्सायं चतुत्थो चेतसोविनिबन्धो असमुच्छिन्‍नो होति।</p>
 <p class="pali">Puna caparaṁ, bhikkhave, bhikkhu yāvadatthaṁ udarāvadehakaṁ bhuñjitvā seyyasukhaṁ passasukhaṁ middhasukhaṁ anuyutto viharati. Yo so, bhikkhave, bhikkhu yāvadatthaṁ udarāvadehakaṁ bhuñjitvā seyyasukhaṁ passasukhaṁ middhasukhaṁ anuyutto viharati, tassa cittaṁ na namati ātappāya anuyogāya sātaccāya padhānāya. Yassa cittaṁ na namati ātappāya anuyogāya sātaccāya padhānāya, evamassāyaṁ catuttho cetasovinibandho asamucchinno hoti.</p>
 <p class="viet">Và lại nữa, chư Tỷ-kheo, Tỷ-kheo nào ăn cho đến thỏa thê, cho đến bụng chứa đầy, sống thiên nặng về khoái lạc về sàng tọa, khoái lạc về ngủ nghỉ, khoái lạc về thụy miên. Chư Tỷ-kheo, Tỷ-kheo nào ăn cho đến thỏa thê cho đến bụng chứa đầy … (như trên) … như vậy là tâm triền phược thứ tư chưa được đoạn tận.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn16/pli/ms" target="_blank" rel="noopener">mn16:11.1–11.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn16/vi/minh_chau" target="_blank" rel="noopener">mn16/vi/minh_chau</a>)</span>
@@ -136,6 +141,7 @@ Vế thứ tư khác nội dung: "ăn cho đến thỏa thê, cho đến bụng 
 Vế thứ năm vi tế nhất: vẫn **sống phạm hạnh**, vẫn giữ giới và khổ hạnh — nhưng với **động cơ** mong được sinh làm chư Thiên. Chính cái mong cầu hữu ấy cột tâm lại, khiến nó không hướng đến giải thoát.
 
 <div class="kinh"><div class="kinh-head">Mong sinh thiên giới - MN16 12</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘पुन चपरं, भिक्खवे, भिक्खु अञ्‍ञतरं देवनिकायं पणिधाय ब्रह्मचरियं चरति – ‘इमिनाहं सीलेन वा वतेन वा तपेन वा ब्रह्मचरियेन वा देवो वा भविस्सामि देवञ्‍ञतरो वा’ति। यो सो, भिक्खवे, भिक्खु अञ्‍ञतरं देवनिकायं पणिधाय ब्रह्मचरियं चरति – ‘इमिनाहं सीलेन वा वतेन वा तपेन वा ब्रह्मचरियेन वा देवो वा भविस्सामि देवञ्‍ञतरो वा’ति, तस्स चित्तं न नमति आतप्पाय अनुयोगाय सातच्‍चाय पधानाय। यस्स चित्तं न नमति आतप्पाय अनुयोगाय सातच्‍चाय पधानाय, एवमस्सायं पञ्‍चमो चेतसोविनिबन्धो असमुच्छिन्‍नो होति।</p>
 <p class="pali">Puna caparaṁ, bhikkhave, bhikkhu aññataraṁ devanikāyaṁ paṇidhāya brahmacariyaṁ carati: ‘imināhaṁ sīlena vā vatena vā tapena vā brahmacariyena vā devo vā bhavissāmi devaññataro vā’ti. Yo so, bhikkhave, bhikkhu aññataraṁ devanikāyaṁ paṇidhāya brahmacariyaṁ carati: ‘imināhaṁ sīlena vā vatena vā tapena vā brahmacariyena vā devo vā bhavissāmi devaññataro vā’ti, tassa cittaṁ na namati ātappāya anuyogāya sātaccāya padhānāya. Yassa cittaṁ na namati ātappāya anuyogāya sātaccāya padhānāya, evamassāyaṁ pañcamo cetasovinibandho asamucchinno hoti.</p>
 <p class="viet">Và lại nữa, chư Tỷ-kheo, Tỷ-kheo nào sống phạm hạnh với mong cầu được sanh thiên giới với ý nghĩ: “Ta với giới này, với hạnh này, với khổ hạnh này hay với phạm hạnh này sẽ được sanh làm chư Thiên này hay chư Thiên khác”. Chư Tỷ-kheo, Tỷ-kheo nào sống phạm hạnh … (như trên) … như vậy là tâm triền phược thứ năm chưa được đoạn tận.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn16/pli/ms" target="_blank" rel="noopener">mn16:12.1–12.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn16/vi/minh_chau" target="_blank" rel="noopener">mn16/vi/minh_chau</a>)</span>
@@ -145,7 +151,7 @@ Kết nhóm: "Như vậy là năm tâm triền phược chưa được đoạn t
 
 ### Bảng tổng hợp năm tâm triền phược
 
-Năm triền phược cũng được nói lại theo **thể phủ định** ở §20–24 — "còn tham ái" thành "ly tham" (*vītarāga*), "ăn no ham ngủ" thành "không ăn no, không ham ngủ nghỉ", "mong sinh thiên" thành "không mong sinh thiên":
+Năm triền phược cũng được nói lại theo **thể phủ định** ở §20–24 — "còn tham ái" thành "ly tham" (<span class="deva" lang="pi-Deva">वीतराग</span> *vītarāga*), "ăn no ham ngủ" thành "không ăn no, không ham ngủ nghỉ", "mong sinh thiên" thành "không mong sinh thiên":
 
 | # | Đối tượng | Chiều "chưa đoạn" (§8–12) | Chiều "đã đoạn" (§20–24) |
 |---|---|---|---|
@@ -168,6 +174,7 @@ Năm triền phược cũng được nói lại theo **thể phủ định** ở
 Sau mệnh đề bản lề, kinh kể lại **đúng mười vế trên theo thể phủ định** (§15–24): không nghi Đạo Sư, không nghi Pháp, không nghi Tăng, không nghi học pháp, không phẫn nộ; rồi ly tham với dục, với thân, với sắc, không ham ăn ngủ, không tu để mong sinh thiên. Mỗi vế đổi "tâm không hướng" thành "tâm **hướng về** nỗ lực, chuyên cần, kiên trì, tinh tấn", và đổi "chưa diệt / chưa đoạn" thành "đã diệt / đã đoạn". Để thấy chiều "đã" ngay trong lời kinh, dưới đây là vế đầu của năm tâm triền phược được đoạn tận — ly tham đối với các dục:
 
 <div class="kinh"><div class="kinh-head">Năm tâm triền phược đã đoạn, vế dục - MN16 20</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘कतमास्स पञ्‍च चेतसोविनिबन्धा सुसमुच्छिन्‍ना होन्ति? इध, भिक्खवे, भिक्खु कामे वीतरागो होति विगतच्छन्दो विगतपेमो विगतपिपासो विगतपरिळाहो विगततण्हो। यो सो, भिक्खवे, भिक्खु कामे वीतरागो होति विगतच्छन्दो विगतपेमो विगतपिपासो विगतपरिळाहो विगततण्हो, तस्स चित्तं नमति आतप्पाय अनुयोगाय सातच्‍चाय पधानाय। यस्स चित्तं नमति आतप्पाय अनुयोगाय सातच्‍चाय पधानाय, एवमस्सायं पठमो चेतसोविनिबन्धो सुसमुच्छिन्‍नो होति।</p>
 <p class="pali">Katamāssa pañca cetasovinibandhā susamucchinnā honti? Idha, bhikkhave, bhikkhu kāme vītarāgo hoti vigatacchando vigatapemo vigatapipāso vigatapariḷāho vigatataṇho. Yo so, bhikkhave, bhikkhu kāme vītarāgo hoti vigatacchando vigatapemo vigatapipāso vigatapariḷāho vigatataṇho, tassa cittaṁ namati ātappāya anuyogāya sātaccāya padhānāya. Yassa cittaṁ namati ātappāya anuyogāya sātaccāya padhānāya, evamassāyaṁ paṭhamo cetasovinibandho susamucchinno hoti.</p>
 <p class="viet">Thế nào là năm tâm triền phược đã được đoạn tận?</p>
 <p class="viet">Chư Tỷ-kheo, ở đây, Tỷ-kheo đối với những dục không có tham ái, không có dục cầu, không có ái luyến, không có khao khát, không có nhiệt tình, không có khát ái. Chư Tỷ-kheo, Tỷ-kheo nào đối với những dục không có tham ái, không có dục cầu, không có ái luyến, không có khao khát, không có nhiệt tình, không có khát ái, tâm vị ấy hướng về nỗ lực, chuyên cần, kiên trì, tinh tấn, như vậy là tâm triền phược thứ nhất đã được đoạn tận.</p>
@@ -180,17 +187,19 @@ Kết lại, kinh chốt: ai đã diệt năm tâm hoang vu và đã đoạn nă
 
 ## Mười lăm yếu tố và bốn như ý túc
 
-Diệt mười chướng mới là dọn đất. Trên nền đất ấy, vị Tỷ-kheo tu tập **bốn như ý túc** (*iddhipāda* — bốn nền tảng của thần lực/thành tựu), mỗi thứ "câu hữu với [Thiền định](/tra-cuu/thien-jhana/), tinh cần hành", cộng thêm **nỗ lực (*ussoḷhi*) là thứ năm**.
+Diệt mười chướng mới là dọn đất. Trên nền đất ấy, vị Tỷ-kheo tu tập **bốn như ý túc** (<span class="deva" lang="pi-Deva">इद्धिपाद</span> *iddhipāda* — bốn nền tảng của thần lực/thành tựu), mỗi thứ "câu hữu với [Thiền định](/tra-cuu/thien-jhana/), tinh cần hành", cộng thêm **nỗ lực (<span class="deva" lang="pi-Deva">उस्सोळ्हि</span> *ussoḷhi*) là thứ năm**.
 
 <div class="kinh"><div class="kinh-head">Bốn như ý túc - MN16 26</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘सो छन्दसमाधिपधानसङ्खारसमन्‍नागतं इद्धिपादं भावेति, वीरियसमाधिपधानसङ्खारसमन्‍नागतं इद्धिपादं भावेति, चित्तसमाधिपधानसङ्खारसमन्‍नागतं इद्धिपादं भावेति, वीमंसासमाधिपधानसङ्खारसमन्‍नागतं इद्धिपादं भावेति, उस्सोळ्हीयेव पञ्‍चमी।</p>
 <p class="pali">So chandasamādhipadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti, vīriyasamādhipadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti, cittasamādhipadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti, vīmaṁsāsamādhipadhānasaṅkhārasamannāgataṁ iddhipādaṁ bhāveti, ussoḷhīyeva pañcamī.</p>
 <p class="viet">Vị này tu tập như ý túc câu hữu với dục Thiền định, tinh cần hành; tu tập như ý túc câu hữu với tinh tấn Thiền định, tinh cần hành; tu tập như ý túc câu hữu với tâm Thiền định, tinh cần hành; tu tập như ý túc câu hữu với tư duy Thiền định, tinh cần hành; với nỗ lực là thứ năm.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn16/pli/ms" target="_blank" rel="noopener">mn16:26.1–26.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn16/vi/minh_chau" target="_blank" rel="noopener">mn16/vi/minh_chau</a>)</span>
 </div></div>
 
-Cộng sổ: **năm** (diệt năm tâm hoang vu) + **năm** (đoạn năm tâm triền phược) + **bốn** (bốn như ý túc) + **một** (nỗ lực) = **mười lăm pháp** (*pannarasaṅga*). Đủ mười lăm pháp ấy thì "có khả năng" (*bhabba*) — không phải chắc chắn tức khắc, mà là *đủ điều kiện* — để phá vỡ (vô minh), để chánh giác, để đạt vô thượng an ổn khỏi các ách phược (*yogakkhema*, một tên gọi của [Niết-bàn](/tra-cuu/niet-ban/)).
+Cộng sổ: **năm** (diệt năm tâm hoang vu) + **năm** (đoạn năm tâm triền phược) + **bốn** (bốn như ý túc) + **một** (nỗ lực) = **mười lăm pháp** (<span class="deva" lang="pi-Deva">पन्नरसङ्ग</span> *pannarasaṅga*). Đủ mười lăm pháp ấy thì "có khả năng" (*bhabba*) — không phải chắc chắn tức khắc, mà là *đủ điều kiện* — để phá vỡ (vô minh), để chánh giác, để đạt vô thượng an ổn khỏi các ách phược (*yogakkhema*, một tên gọi của [Niết-bàn](/tra-cuu/niet-ban/)).
 
 <div class="kinh"><div class="kinh-head">Đủ mười lăm pháp - MN16 27.1</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">स खो सो, भिक्खवे, एवं उस्सोळ्हीपन्‍नरसङ्गसमन्‍नागतो भिक्खु भब्बो अभिनिब्बिदाय, भब्बो सम्बोधाय, भब्बो अनुत्तरस्स योगक्खेमस्स अधिगमाय।</p>
 <p class="pali">Sa kho so, bhikkhave, evaṁ ussoḷhipannarasaṅgasamannāgato bhikkhu bhabbo abhinibbidāya, bhabbo sambodhāya, bhabbo anuttarassa yogakkhemassa adhigamāya.</p>
 <p class="viet">Chư Tỷ-kheo, Tỷ-kheo nào đầy đủ mười lăm pháp kể cả nỗ lực, thời có đủ khả năng để phá vỡ, có đủ khả năng để chánh giác, có đủ khả năng để đạt thành vô thượng an ổn khỏi các ách phược.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn16/pli/ms" target="_blank" rel="noopener">mn16:27.1</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn16/vi/minh_chau" target="_blank" rel="noopener">mn16/vi/minh_chau</a>)</span>
@@ -203,6 +212,7 @@ Cộng sổ: **năm** (diệt năm tâm hoang vu) + **năm** (đoạn năm tâm 
 Để chốt bài, Thế Tôn đưa ra một hình ảnh đời thường: gà mái ấp trứng. Điều cốt lõi là **gà mái không cần mong ước** cho con nở; chỉ cần làm đủ ba việc — ấp cho hơi ấm, ủ đều, ấp dưỡng tốt — thì khi trứng đủ ngày, gà con **tự** mổ vỏ chui ra an toàn.
 
 <div class="kinh"><div class="kinh-head">Ảnh dụ gà ấp trứng - MN16 27.2–27.7</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">सेय्यथापि, भिक्खवे, कुक्‍कुटिया अण्डानि अट्ठ वा दस वा द्वादस वा। तानस्सु कुक्‍कुटिया सम्मा अधिसयितानि सम्मा परिसेदितानि सम्मा परिभावितानि। किञ्‍चापि तस्सा कुक्‍कुटिया न एवं इच्छा उप्पज्‍जेय्य – ‘अहो वतिमे कुक्‍कुटपोतका पादनखसिखाय वा मुखतुण्डकेन वा अण्डकोसं पदालेत्वा सोत्थिना अभिनिब्भिज्‍जेय्यु’न्ति। अथ खो भब्बाव ते कुक्‍कुटपोतका पादनखसिखाय वा मुखतुण्डकेन वा अण्डकोसं पदालेत्वा सोत्थिना अभिनिब्भिज्‍जितुं। एवमेव खो, भिक्खवे, एवं उस्सोळ्हिपन्‍नरसङ्गसमन्‍नागतो भिक्खु भब्बो अभिनिब्बिदाय, भब्बो सम्बोधाय, भब्बो अनुत्तरस्स योगक्खेमस्स अधिगमाया’’ति।</p>
 <p class="pali">Seyyathāpi, bhikkhave, kukkuṭiyā aṇḍāni aṭṭha vā dasa vā dvādasa vā. Tānassu kukkuṭiyā sammā adhisayitāni sammā pariseditāni sammā paribhāvitāni. Kiñcāpi tassā kukkuṭiyā na evaṁ icchā uppajjeyya: ‘aho vatime kukkuṭapotakā pādanakhasikhāya vā mukhatuṇḍakena vā aṇḍakosaṁ padāletvā sotthinā abhinibbhijjeyyun’ti. Atha kho bhabbāva te kukkuṭapotakā pādanakhasikhāya vā mukhatuṇḍakena vā aṇḍakosaṁ padāletvā sotthinā abhinibbhijjituṁ. Evameva kho, bhikkhave, evaṁ ussoḷhipannarasaṅgasamannāgato bhikkhu bhabbo abhinibbidāya, bhabbo sambodhāya, bhabbo anuttarassa yogakkhemassa adhigamāyā”ti.</p>
 <p class="viet">Chư Tỷ-kheo, như có khoảng tám, mười hay mười hai cái trứng của con gà mái, những trứng này được con gà mái khéo ấp, ngồi lên trên, khéo ấp nóng, khéo ấp dưỡng, thời dầu cho con gà mái không khởi lên sự mong ước: “Mong rằng những con gà con của ta, sau khi đâm thủng vỏ trứng với móng chân nhọn của chúng, hay với mỏ của chúng, có thể thoát ra một cách yên ổn”, những con gà con ấy, sau khi đâm thủng vỏ trứng với móng chân nhọn của chúng hay với mỏ của chúng, có khả năng thoát ra một cách yên ổn. Chư Tỷ-kheo, cũng vậy, Tỷ-kheo đầy đủ mười lăm pháp, kể cả nỗ lực, thời có đủ khả năng để phá vỡ, có đủ khả năng để chánh giác, có đủ khả năng để đạt thành vô thượng an ổn khỏi các ách phược.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn16/pli/ms" target="_blank" rel="noopener">mn16:27.2–27.7</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn16/vi/minh_chau" target="_blank" rel="noopener">mn16/vi/minh_chau</a>)</span>
@@ -210,17 +220,18 @@ Cộng sổ: **năm** (diệt năm tâm hoang vu) + **năm** (đoạn năm tâm 
 
 <img src="/images/posts/mn16-ga-ap-trung-v1.webp" alt="Minh hoạ: gà mái ấp ổ trứng trong rơm, một vài quả trứng đang nứt và gà con ló ra — ảnh dụ của Kinh Tâm Hoang Vu" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
-Theo Chú giải (tr. 413–414), ảnh dụ được đọc chi tiết: ba việc của gà mái ví với ba tùy quán (*anupassanā*) của vị Tỷ-kheo; vỏ trứng là vô minh; móng chân và mỏ nhọn của gà con là minh sát tuệ sắc bén; đến lúc đủ duyên, vị Tỷ-kheo "phá vỡ vỏ trứng là vô minh bằng A-la-hán đạo". Điểm nhấn giáo lý: khi mười lăm yếu tố đã đủ, **giải thoát đến như một hệ quả tự nhiên** — không phải do nguyện ước mà do nhân duyên đã chín.
+Theo Chú giải (tr. 413–414), ảnh dụ được đọc chi tiết: ba việc của gà mái ví với ba tùy quán (<span class="deva" lang="pi-Deva">अनुपस्सना</span> *anupassanā*) của vị Tỷ-kheo; vỏ trứng là vô minh; móng chân và mỏ nhọn của gà con là minh sát tuệ sắc bén; đến lúc đủ duyên, vị Tỷ-kheo "phá vỡ vỏ trứng là vô minh bằng A-la-hán đạo". Điểm nhấn giáo lý: khi mười lăm yếu tố đã đủ, **giải thoát đến như một hệ quả tự nhiên** — không phải do nguyện ước mà do nhân duyên đã chín.
 
 ## Kết kinh
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MN16 27.8–27.9</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">इदमवोच भगवा। अत्तमना ते भिक्खू भगवतो भासितं अभिनन्दुन्ति।</p>
 <p class="pali">Idamavoca bhagavā. Attamanā te bhikkhū bhagavato bhāsitaṁ abhinandunti.</p>
 <p class="viet">Thế Tôn thuyết giảng như vậy. Các Tỷ-kheo ấy hoan hỷ, tín thọ lời dạy của Thế Tôn.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn16/pli/ms" target="_blank" rel="noopener">mn16:27.8–27.9</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn16/vi/minh_chau" target="_blank" rel="noopener">mn16/vi/minh_chau</a>)</span>
 </div></div>
 
-Dòng kết của bản Pāḷi ghi: *Cetokhilasuttaṁ niṭṭhitaṁ chaṭṭhaṁ* — "Kinh Tâm Hoang Vu, bài thứ sáu [của phẩm đầu Trung Bộ]".
+Dòng kết của bản Pāḷi ghi: <span class="deva" lang="pi-Deva">चेतोखिलसुत्तं निट्ठितं छट्ठं</span> *Cetokhilasuttaṁ niṭṭhitaṁ chaṭṭhaṁ* — "Kinh Tâm Hoang Vu, bài thứ sáu [của phẩm đầu Trung Bộ]".
 
 ## Giải thích
 

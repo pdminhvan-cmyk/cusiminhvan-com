@@ -16,11 +16,12 @@ draft: false
 
 ## Bối cảnh
 
-Kinh được giảng tại [Sāvatthī](/tra-cuu/savatthi/), ở Jetavana (Kỳ-đà Lâm), khu vườn của ông [Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc). Không có nhân vật phụ hay câu chuyện dẫn nhập: [Đức Phật](/tra-cuu/duc-phat/) gọi các Tỷ-kheo và báo trước sẽ giảng một **"pháp môn về khu rừng"** (*vanapatthapariyāya*) — tức cách xét một trú xứ để quyết định đi hay ở. Theo Chú giải (tr. 416–417), *vanapatthaṃ upanissāya viharati* nghĩa là "sống nương tựa trú xứ trong khu rừng rậm, tránh tiếp xúc với người, để thực hành Sa-môn pháp".
+Kinh được giảng tại [Sāvatthī](/tra-cuu/savatthi/), ở Jetavana (Kỳ-đà Lâm), khu vườn của ông [Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc). Không có nhân vật phụ hay câu chuyện dẫn nhập: [Đức Phật](/tra-cuu/duc-phat/) gọi các Tỷ-kheo và báo trước sẽ giảng một **"pháp môn về khu rừng"** (<span class="deva" lang="pi-Deva">वनपत्थपरियाय</span> *vanapatthapariyāya*) — tức cách xét một trú xứ để quyết định đi hay ở. Theo Chú giải (tr. 416–417), <span class="deva" lang="pi-Deva">वनपत्थं उपनिस्साय विहरति</span> *vanapatthaṃ upanissāya viharati* nghĩa là "sống nương tựa trú xứ trong khu rừng rậm, tránh tiếp xúc với người, để thực hành Sa-môn pháp".
 
 <img src="/images/posts/mn17-ben-bia-rung-v1.webp" alt="Minh hoạ: vị tu sĩ bên bìa khu rừng rậm lúc hừng đông, cân nhắc nên ở lại hay ra đi — Kinh Khu Rừng, MN17" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN17 1–2</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">एवं मे सुतं – एकं समयं भगवा सावत्थियं विहरति जेतवने अनाथपिण्डिकस्स आरामे। तत्र खो भगवा भिक्खू आमन्तेसि – ‘‘भिक्खवो’’ति। ‘‘भदन्ते’’ति ते भिक्खू भगवतो पच्‍चस्सोसुं। भगवा एतदवोच – ‘‘वनपत्थपरियायं वो, भिक्खवे, देसेस्सामि, तं सुणाथ, साधुकं मनसिकरोथ, भासिस्सामी’’ति। ‘‘एवं, भन्ते’’ति खो ते भिक्खू भगवतो पच्‍चस्सोसुं। भगवा एतदवोच</p>
 <p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tatra kho bhagavā bhikkhū āmantesi: “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca: “vanapatthapariyāyaṁ vo, bhikkhave, desessāmi, taṁ suṇātha, sādhukaṁ manasikarotha, bhāsissāmī”ti. “Evaṁ, bhante”ti kho te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Thế Tôn ở Sāvatthi (Xá-vệ), tại Jetavana (Kỳ-đà Lâm), vườn ông Anāthapiṇḍika (Cấp Cô Ðộc). Ở đây, Thế Tôn gọi các Tỷ-kheo: “Này các Tỷ-kheo”. “Bạch Thế Tôn”, các Tỷ-kheo ấy vâng đáp Thế Tôn. Thế Tôn nói như sau: “Chư Tỷ-kheo, Ta sẽ giảng cho các Người pháp môn về khu rừng. Hãy nghe và suy nghiệm kỹ, Ta sẽ giảng”.:” Thưa vâng, bạch Thế Tôn”. Những Tỷ-kheo ấy vâng đáp Thế Tôn. Thế Tôn thuyết giảng như sau</p>
@@ -48,7 +49,7 @@ Niệm không an trú, tâm không định, lậu hoặc không đoạn, lại t
 
 ### 2. Không tiến bộ, vật dụng dễ kiếm — cân nhắc rồi rời
 
-Đây là trường hợp dễ mắc kẹt: đời sống sung túc níu chân. Nhưng vì **không có tiến bộ**, vị Tỷ-kheo nhắc lại lý do mình xuất gia — không phải để tìm cái ăn cái mặc — rồi **vẫn ra đi**, chỉ khác là "với suy tính" (*saṅkhāpi*, sau khi cân nhắc) chứ không gấp gáp như trường hợp 1.
+Đây là trường hợp dễ mắc kẹt: đời sống sung túc níu chân. Nhưng vì **không có tiến bộ**, vị Tỷ-kheo nhắc lại lý do mình xuất gia — không phải để tìm cái ăn cái mặc — rồi **vẫn ra đi**, chỉ khác là "với suy tính" (<span class="deva" lang="pi-Deva">सङ्खापि</span> *saṅkhāpi*, sau khi cân nhắc) chứ không gấp gáp như trường hợp 1.
 
 <div class="kinh"><div class="kinh-head">Trường hợp 2 - MN17 4</div><div class="kinh-body">
 <p class="pali">Idha pana, bhikkhave, bhikkhu aññataraṁ vanapatthaṁ upanissāya viharati. Tassa taṁ vanapatthaṁ upanissāya viharato anupaṭṭhitā ceva sati na upaṭṭhāti, asamāhitañca cittaṁ na samādhiyati, aparikkhīṇā ca āsavā na parikkhayaṁ gacchanti, ananuppattañca anuttaraṁ yogakkhemaṁ nānupāpuṇāti. Ye ca kho ime pabbajitena jīvitaparikkhārā samudānetabbā—cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārā—te appakasirena samudāgacchanti. Tena, bhikkhave, bhikkhunā iti paṭisañcikkhitabbaṁ: ‘ahaṁ kho imaṁ vanapatthaṁ upanissāya viharāmi. Tassa me imaṁ vanapatthaṁ upanissāya viharato anupaṭṭhitā ceva sati na upaṭṭhāti asamāhitañca cittaṁ na samādhiyati, aparikkhīṇā ca āsavā na parikkhayaṁ gacchanti, ananuppattañca anuttaraṁ yogakkhemaṁ nānupāpuṇāmi. Ye ca kho ime pabbajitena jīvitaparikkhārā samudānetabbā—cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārā—te appakasirena samudāgacchanti. Na kho panāhaṁ cīvarahetu agārasmā anagāriyaṁ pabbajito na piṇḍapātahetu …pe… na senāsanahetu …pe… na gilānappaccayabhesajjaparikkhārahetu agārasmā anagāriyaṁ pabbajito. Atha ca pana me imaṁ vanapatthaṁ upanissāya viharato anupaṭṭhitā ceva sati na upaṭṭhāti, asamāhitañca cittaṁ na samādhiyati, aparikkhīṇā ca āsavā na parikkhayaṁ gacchanti, ananuppattañca anuttaraṁ yogakkhemaṁ nānupāpuṇāmī’ti. Tena, bhikkhave, bhikkhunā saṅkhāpi tamhā vanapatthā pakkamitabbaṁ, na vatthabbaṁ.</p>
@@ -106,7 +107,7 @@ Trú xứ thứ sáu không phải một nơi chốn mà là **một con ngườ
 
 ### 1. Không tiến bộ, vật dụng khó kiếm — bỏ đi ngay, không cần từ giã
 
-Giống trường hợp 1 của khu rừng, nhưng thêm chi tiết: **không phải xin phép** (*anāpucchā*), cứ bỏ người ấy mà đi ngay trong đêm hay trong ngày, cũng không cần theo sát.
+Giống trường hợp 1 của khu rừng, nhưng thêm chi tiết: **không phải xin phép** (<span class="deva" lang="pi-Deva">अनापुच्छा</span> *anāpucchā*), cứ bỏ người ấy mà đi ngay trong đêm hay trong ngày, cũng không cần theo sát.
 
 <div class="kinh"><div class="kinh-head">Một người — trường hợp 1 - MN17 23</div><div class="kinh-body">
 <p class="pali">aññataraṁ puggalaṁ upanissāya viharati. Tassa taṁ puggalaṁ upanissāya viharato anupaṭṭhitā ceva sati na upaṭṭhāti, asamāhitañca cittaṁ na samādhiyati, aparikkhīṇā ca āsavā na parikkhayaṁ gacchanti, ananuppattañca anuttaraṁ yogakkhemaṁ nānupāpuṇāti. Ye ca kho ime pabbajitena jīvitaparikkhārā samudānetabbā—cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārā—te kasirena samudāgacchanti. Tena, bhikkhave, bhikkhunā iti paṭisañcikkhitabbaṁ: ‘ahaṁ kho imaṁ puggalaṁ upanissāya viharāmi. Tassa me imaṁ puggalaṁ upanissāya viharato anupaṭṭhitā ceva sati na upaṭṭhāti, asamāhitañca cittaṁ na samādhiyati, aparikkhīṇā ca āsavā na parikkhayaṁ gacchanti, ananuppattañca anuttaraṁ yogakkhemaṁ nānupāpuṇāmi. Ye ca kho ime pabbajitena jīvitaparikkhārā samudānetabbā—cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārā—te kasirena samudāgacchantī’ti. Tena, bhikkhave, bhikkhunā rattibhāgaṁ vā divasabhāgaṁ vā so puggalo anāpucchā pakkamitabbaṁ, nānubandhitabbo.</p>
@@ -124,7 +125,7 @@ Vì người ấy chu cấp vật dụng đầy đủ, nên tuy không tu tiến
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn17/pli/ms" target="_blank" rel="noopener">mn17:24.1–24.9</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn17/vi/minh_chau" target="_blank" rel="noopener">mn17/vi/minh_chau</a>)</span>
 </div></div>
 
-Lưu ý bản dịch Việt: câu cuối trường hợp này ghi "cần phải bỏ người ấy mà đi, **không có xin phép**". Nhưng Pāḷi §24.9 là *saṅkhāpi so puggalo **āpucchā** pakkamitabbaṁ* — "sau khi cân nhắc, **từ giã rồi** mới ra đi" — trái với trường hợp 1 (*anāpucchā*, §23.7, "không phải xin phép"). Bản Anh (Bhikkhu Sujato) cũng dịch "having taken leave". Chú giải (tr. 417, mục [197]) xác nhận: "cần phải **xin phép** người ấy, rồi rời khỏi". Vậy sắc thái gốc là: trường hợp 1 rời ngay không cần từ giã, trường hợp 2 vì mang ơn vật dụng nên **phải từ giã** trước khi rời — chỗ khác biệt này bị bản dịch Việt làm mờ.
+Lưu ý bản dịch Việt: câu cuối trường hợp này ghi "cần phải bỏ người ấy mà đi, **không có xin phép**". Nhưng Pāḷi §24.9 là *saṅkhāpi so puggalo **āpucchā** pakkamitabbaṁ* — "sau khi cân nhắc, **từ giã rồi** mới ra đi" — trái với trường hợp 1 (<span class="deva" lang="pi-Deva">अनापुच्छा</span> *anāpucchā*, §23.7, "không phải xin phép"). Bản Anh (Bhikkhu Sujato) cũng dịch "having taken leave". Chú giải (tr. 417, mục [197]) xác nhận: "cần phải **xin phép** người ấy, rồi rời khỏi". Vậy sắc thái gốc là: trường hợp 1 rời ngay không cần từ giã, trường hợp 2 vì mang ơn vật dụng nên **phải từ giã** trước khi rời — chỗ khác biệt này bị bản dịch Việt làm mờ.
 
 ### 3. Có tiến bộ, vật dụng khó kiếm — theo sát người ấy
 
@@ -138,7 +139,7 @@ Người ấy giúp mình tu tiến dù đời sống thiếu thốn. Như trư�
 
 ### 4. Có tiến bộ, vật dụng dễ kiếm — theo trọn đời, dầu bị xua đuổi
 
-Đỉnh điểm của bài kinh. Với người vừa giúp mình tu tiến vừa đủ nuôi sống, vị Tỷ-kheo phải **trọn đời theo sát, không được bỏ đi — dầu cho có bị xua đuổi** (*api panujjamānena*). Đây là điều năm trú xứ trước (vốn là nơi chốn) không có: một con người quý giá đến thế thì phải bám giữ đến cùng.
+Đỉnh điểm của bài kinh. Với người vừa giúp mình tu tiến vừa đủ nuôi sống, vị Tỷ-kheo phải **trọn đời theo sát, không được bỏ đi — dầu cho có bị xua đuổi** (<span class="deva" lang="pi-Deva">अपि पनुज्जमानेन</span> *api panujjamānena*). Đây là điều năm trú xứ trước (vốn là nơi chốn) không có: một con người quý giá đến thế thì phải bám giữ đến cùng.
 
 <div class="kinh"><div class="kinh-head">Một người — trường hợp 4 - MN17 26</div><div class="kinh-body">
 <p class="pali">Idha pana, bhikkhave, bhikkhu aññataraṁ puggalaṁ upanissāya viharati. Tassa taṁ puggalaṁ upanissāya viharato anupaṭṭhitā ceva sati upaṭṭhāti, asamāhitañca cittaṁ samādhiyati, aparikkhīṇā ca āsavā parikkhayaṁ gacchanti, ananuppattañca anuttaraṁ yogakkhemaṁ anupāpuṇāti. Ye ca kho ime pabbajitena jīvitaparikkhārā samudānetabbā—cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārā—te appakasirena samudāgacchanti. Tena, bhikkhave, bhikkhunā iti paṭisañcikkhitabbaṁ: ‘ahaṁ kho imaṁ puggalaṁ upanissāya viharāmi. Tassa me imaṁ puggalaṁ upanissāya viharato anupaṭṭhitā ceva sati upaṭṭhāti, asamāhitañca cittaṁ samādhiyati, aparikkhīṇā ca āsavā parikkhayaṁ gacchanti, ananuppattañca anuttaraṁ yogakkhemaṁ anupāpuṇāmi. Ye ca kho ime pabbajitena jīvitaparikkhārā samudānetabbā—cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārā—te appakasirena samudāgacchantī’ti. Tena, bhikkhave, bhikkhunā yāvajīvampi so puggalo anubandhitabbo, na pakkamitabbaṁ, api panujjamānenapī”ti.</p>
@@ -160,6 +161,7 @@ Người ấy giúp mình tu tiến dù đời sống thiếu thốn. Như trư�
 Bài kinh khép lại ngắn gọn, không có đoạn tán thán hay nhân vật phụ: các Tỷ-kheo nghe xong hoan hỷ, tín thọ.
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MN17 26</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">इदमवोच भगवा। अत्तमना ते भिक्खू भगवतो भासितं अभिनन्दुन्ति।</p>
 <p class="pali">Idamavoca bhagavā. Attamanā te bhikkhū bhagavato bhāsitaṁ abhinandunti.</p>
 <p class="viet">Thế Tôn thuyết giảng như vậy. Những Tỷ-kheo ấy hoan hỷ, tín thọ lời dạy của Thế Tôn.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn17/pli/ms" target="_blank" rel="noopener">mn17:26.8–26.9</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn17/vi/minh_chau" target="_blank" rel="noopener">mn17/vi/minh_chau</a>)</span>
@@ -171,7 +173,7 @@ Sức mạnh của bài kinh nằm ở **thứ tự ưu tiên** mà nó cài s�
 
 Câu tự nhắc "không phải vì y phục, đồ ăn khất thực, sàng tọa, dược phẩm mà ta xuất gia" chỉ xuất hiện ở **hai trường hợp lệch** (2 và 3) — nơi hai trục kéo về hai hướng. Nó đóng vai trò "điểm tựa quyết định": gạt yếu tố vật chất ra để tâm theo đúng trục tu tập. Hai trường hợp còn lại (cả xấu hoặc cả tốt) thì khỏi phải cân nhắc.
 
-Phần sâu nhất là **trú xứ thứ sáu — một con người**. Bốn trú xứ "nơi chốn" cộng với làng/thị trấn/đô thị/quốc gia đều vô tri; nhưng một vị thầy, một người bạn tu có thể là điều kiện sống còn cho sự giải thoát của mình. Vì thế trường hợp tốt nhất không dừng ở "ở trọn đời" như với khu rừng, mà đẩy tới **"theo trọn đời, dầu bị xua đuổi"**. Chú giải (tr. 417, mục [198]) minh hoạ chữ *api panujjamānena* rất cụ thể: cho dù người ấy mang đến cả trăm bó củi, trăm thau nước, trăm bao cát mà xua, hoặc nói thẳng "đừng ở đây nữa", thì vị Tỷ-kheo vẫn nên **xin lỗi, xin phép được ở lại** với người ấy cho đến trọn đời. Một nơi chốn có thể rời, nhưng một thiện tri thức hiếm hoi thì không được buông.
+Phần sâu nhất là **trú xứ thứ sáu — một con người**. Bốn trú xứ "nơi chốn" cộng với làng/thị trấn/đô thị/quốc gia đều vô tri; nhưng một vị thầy, một người bạn tu có thể là điều kiện sống còn cho sự giải thoát của mình. Vì thế trường hợp tốt nhất không dừng ở "ở trọn đời" như với khu rừng, mà đẩy tới **"theo trọn đời, dầu bị xua đuổi"**. Chú giải (tr. 417, mục [198]) minh hoạ chữ <span class="deva" lang="pi-Deva">अपि पनुज्जमानेन</span> *api panujjamānena* rất cụ thể: cho dù người ấy mang đến cả trăm bó củi, trăm thau nước, trăm bao cát mà xua, hoặc nói thẳng "đừng ở đây nữa", thì vị Tỷ-kheo vẫn nên **xin lỗi, xin phép được ở lại** với người ấy cho đến trọn đời. Một nơi chốn có thể rời, nhưng một thiện tri thức hiếm hoi thì không được buông.
 
 ## Đối chiếu các tạng
 

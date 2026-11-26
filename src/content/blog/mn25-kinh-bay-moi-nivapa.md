@@ -18,9 +18,10 @@ draft: false
 
 ## Bối cảnh
 
-Một thời [Đức Phật](/tra-cuu/duc-phat/) trú tại [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), ở [Jetavana](/tra-cuu/ky-vien/) (rừng Kỳ-đà), ngôi vườn ông [Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc) dâng cúng. Ngài gọi các Tỷ-kheo và mở lời bằng một hình ảnh quen thuộc của đời sống săn bắt thời ấy: người thợ săn gieo mồi cho nai. Bản Việt của HT. [Thích Minh Châu](/tra-cuu/thich-minh-chau/) đặt tên kinh là *Kinh Bẫy mồi*; tên Pāḷi *Nivāpa* nghĩa là "đồ mồi gieo ra" — thứ cỏ ngon người thợ săn trồng sẵn để dụ thú.
+Một thời [Đức Phật](/tra-cuu/duc-phat/) trú tại [Sāvatthī](/tra-cuu/savatthi/) (Xá-vệ), ở [Jetavana](/tra-cuu/ky-vien/) (rừng Kỳ-đà), ngôi vườn ông [Anāthapiṇḍika](/tra-cuu/anathapindika/) (Cấp Cô Độc) dâng cúng. Ngài gọi các Tỷ-kheo và mở lời bằng một hình ảnh quen thuộc của đời sống săn bắt thời ấy: người thợ săn gieo mồi cho nai. Bản Việt của HT. [Thích Minh Châu](/tra-cuu/thich-minh-chau/) đặt tên kinh là *Kinh Bẫy mồi*; tên Pāḷi <span class="deva" lang="pi-Deva">निवाप</span> *Nivāpa* nghĩa là "đồ mồi gieo ra" — thứ cỏ ngon người thợ săn trồng sẵn để dụ thú.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN25 1</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">एवं मे सुतं – एकं समयं भगवा सावत्थियं विहरति जेतवने अनाथपिण्डिकस्स आरामे। तत्र खो भगवा भिक्खू आमन्तेसि – ‘‘भिक्खवो’’ति। ‘‘भदन्ते’’ति ते भिक्खू भगवतो पच्‍चस्सोसुं। भगवा एतदवोच</p>
 <p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tatra kho bhagavā bhikkhū āmantesi: “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:</p>
 <p class="viet">Như vầy tôi nghe.</p>
 <p class="viet">Một thời Thế Tôn ở Sāvatthi , tại Jetavana , vườn ông Anāthapiṇḍika (Cấp Cô Ðộc). Ở đây, Thế Tôn gọi các Tỷ-kheo: “Này các Tỷ-kheo”.:” Bạch Thế Tôn”, các Tỷ-kheo ấy vâng đáp Thế Tôn. Thế Tôn thuyết giảng như sau</p>
@@ -32,6 +33,7 @@ Một thời [Đức Phật](/tra-cuu/duc-phat/) trú tại [Sāvatthī](/tra-cu
 Trước hết Đức Phật nêu **ý đồ** của người thợ săn. Ông gieo đồ mồi *không* phải mong đàn nai sống lâu, tốt đẹp; ông gieo để nai xâm nhập, tham đắm ăn, rồi **mê loạn → phóng dật → trở thành vật bị làm theo ý người ta muốn**. Đó là bốn bước của một cái bẫy: miếng ăn ngon dẫn tới buông lung, buông lung dẫn tới mất tự chủ.
 
 <div class="kinh"><div class="kinh-head">Ý đồ người thợ săn - MN25 2</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘न, भिक्खवे, नेवापिको निवापं निवपति मिगजातानं – ‘इमं मे निवापं निवुत्तं मिगजाता परिभुञ्‍जन्ता दीघायुका वण्णवन्तो चिरं दीघमद्धानं यापेन्तू’ति। एवञ्‍च खो, भिक्खवे, नेवापिको निवापं निवपति मिगजातानं – ‘इमं मे निवापं निवुत्तं मिगजाता अनुपखज्‍ज मुच्छिता भोजनानि भुञ्‍जिस्सन्ति, अनुपखज्‍ज मुच्छिता भोजनानि भुञ्‍जमाना मदं आपज्‍जिस्सन्ति, मत्ता समाना पमादं आपज्‍जिस्सन्ति, पमत्ता समाना यथाकामकरणीया भविस्सन्ति इमस्मिं निवापे’ति।</p>
 <p class="pali">“Na, bhikkhave, nevāpiko nivāpaṁ nivapati migajātānaṁ: ‘imaṁ me nivāpaṁ nivuttaṁ migajātā paribhuñjantā dīghāyukā vaṇṇavanto ciraṁ dīghamaddhānaṁ yāpentū’ti. Evañca kho, bhikkhave, nevāpiko nivāpaṁ nivapati migajātānaṁ: ‘imaṁ me nivāpaṁ nivuttaṁ migajātā anupakhajja mucchitā bhojanāni bhuñjissanti, anupakhajja mucchitā bhojanāni bhuñjamānā madaṁ āpajjissanti, mattā samānā pamādaṁ āpajjissanti, pamattā samānā yathākāmakaraṇīyā bhavissanti imasmiṁ nivāpe’ti.</p>
 <p class="viet">Chư Tỷ-kheo, người thợ săn bẫy mồi khi gieo đồ mồi cho đàn nai không nghĩ rằng: “Ta gieo đồ mồi này cho đoàn nai ăn để đàn ấy được sống lâu, được tốt đẹp thêm và được nuôi dưỡng lâu dài hơn”. Chư Tỷ-kheo, người thợ săn bẫy mồi khi gieo đồ mồi cho đàn nai nghĩ rằng: “Ta gieo đồ mồi này cho đàn nai, để đàn này xâm nhập, tham đắm ăn các món ăn. Sau khi xâm nhập, tham đắm ăn các món ăn, chúng trở thành mê loạn; do mê loạn, chúng trở thành phóng dật; do phóng dật chúng trở thành những vật bị làm theo ý người ta muốn, giữa các đồ mồi này”.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn25/pli/ms" target="_blank" rel="noopener">mn25:2.1–2.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn25/vi/minh_chau" target="_blank" rel="noopener">mn25/vi/minh_chau</a>)</span>
@@ -46,6 +48,7 @@ Bốn đàn nai lần lượt đối phó với đồ mồi theo bốn cách kh�
 Đàn đầu tiên cứ xông vào ăn. Chúng xâm nhập, tham đắm, nên **mê loạn**; do mê loạn nên **phóng dật**; do phóng dật nên **bị làm theo ý người ta muốn** — không thoát khỏi như ý lực của người thợ săn.
 
 <div class="kinh"><div class="kinh-head">Đàn nai thứ nhất - MN25 3</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘तत्र, भिक्खवे, पठमा मिगजाता अमुं निवापं निवुत्तं नेवापिकस्स अनुपखज्‍ज मुच्छिता भोजनानि भुञ्‍जिंसु, ते तत्थ अनुपखज्‍ज मुच्छिता भोजनानि भुञ्‍जमाना मदं आपज्‍जिंसु, मत्ता समाना पमादं आपज्‍जिंसु, पमत्ता समाना यथाकामकरणीया अहेसुं नेवापिकस्स अमुस्मिं निवापे। एवञ्हि ते, भिक्खवे, पठमा मिगजाता न परिमुच्‍चिंसु नेवापिकस्स इद्धानुभावा।</p>
 <p class="pali">Tatra, bhikkhave, paṭhamā migajātā amuṁ nivāpaṁ nivuttaṁ nevāpikassa anupakhajja mucchitā bhojanāni bhuñjiṁsu, te tattha anupakhajja mucchitā bhojanāni bhuñjamānā madaṁ āpajjiṁsu, mattā samānā pamādaṁ āpajjiṁsu, pamattā samānā yathākāmakaraṇīyā ahesuṁ nevāpikassa amusmiṁ nivāpe. Evañhi te, bhikkhave, paṭhamā migajātā na parimucciṁsu nevāpikassa iddhānubhāvā.</p>
 <p class="viet">Ở đây, này các Tỷ-kheo, đàn nai đầu tiên xâm nhập, tham đắm, ăn các đồ mồi này do người thợ săn bẫy mồi gieo ra. Chúng xâm nhập, tham đắm ăn các đồ mồi, nên trở thành mê loạn. Do mê loạn, chúng trở thành phóng dật. Do phóng dật, chúng trở thành những vật bị làm theo ý người ta muốn giữa các đồ mồi này của người thợ săn bẫy mồi. Chư Tỷ-kheo, như vậy đàn nai đầu tiên này không thoát khỏi như ý lực của người thợ săn bẫy mồi.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn25/pli/ms" target="_blank" rel="noopener">mn25:3.1–3.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn25/vi/minh_chau" target="_blank" rel="noopener">mn25/vi/minh_chau</a>)</span>
@@ -99,12 +102,13 @@ Bốn đàn nai lần lượt đối phó với đồ mồi theo bốn cách kh�
 Đức Phật tự giải mã bốn hình ảnh. Đây là chìa khóa để đọc toàn bộ phần sau: ẩn dụ không nói về nai, mà về người tu đối diện với dục lạc và [Ác ma](/tra-cuu/ma-vuong/).
 
 <div class="kinh"><div class="kinh-head">Giải mã ẩn dụ - MN25 7</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘उपमा खो मे अयं, भिक्खवे, कता अत्थस्स विञ्‍ञापनाय। अयं चेवेत्थ अत्थो – निवापोति खो, भिक्खवे, पञ्‍चन्‍नेतं कामगुणानं अधिवचनं। नेवापिकोति खो, भिक्खवे, मारस्सेतं पापिमतो अधिवचनं। नेवापिकपरिसाति खो, भिक्खवे, मारपरिसायेतं अधिवचनं। मिगजाताति खो, भिक्खवे, समणब्राह्मणानमेतं अधिवचनं।</p>
 <p class="pali">Upamā kho me ayaṁ, bhikkhave, katā atthassa viññāpanāya. Ayaṁ cevettha attho— nivāpoti kho, bhikkhave, pañcannetaṁ kāmaguṇānaṁ adhivacanaṁ. Nevāpikoti kho, bhikkhave, mārassetaṁ pāpimato adhivacanaṁ. Nevāpikaparisāti kho, bhikkhave, māraparisāyetaṁ adhivacanaṁ. Migajātāti kho, bhikkhave, samaṇabrāhmaṇānametaṁ adhivacanaṁ.</p>
 <p class="viet">Này các Tỷ-kheo, tỷ dụ này được Ta dùng để giải thích ý nghĩa. Và ý nghĩa ở đây là như sau: Chư Tỷ-kheo, đồ mồi đồng nghĩa với năm dục trưởng dưỡng. Chư Tỷ-kheo, người thợ săn bẫy mồi đồng nghĩa với Ác ma. Chư Tỷ-kheo, các quyến thuộc của người thợ săn bẫy mồi đồng nghĩa với quyến thuộc của Ác ma. Chư Tỷ-kheo, các đàn nai đồng nghĩa với các Sa-môn, Bà-la-môn.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn25/pli/ms" target="_blank" rel="noopener">mn25:7.1–7.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn25/vi/minh_chau" target="_blank" rel="noopener">mn25/vi/minh_chau</a>)</span>
 </div></div>
 
-- **Đồ mồi** = năm dục trưởng dưỡng (*pañca kāmaguṇā*) — sắc, thanh, hương, vị, xúc khả ái.
+- **Đồ mồi** = năm dục trưởng dưỡng (<span class="deva" lang="pi-Deva">पञ्च कामगुणा</span> *pañca kāmaguṇā*) — sắc, thanh, hương, vị, xúc khả ái.
 - **Người thợ săn** = [Ác ma](/tra-cuu/ma-vuong/) (Māra).
 - **Quyến thuộc người thợ săn** = quyến thuộc của Ác ma.
 - **Đàn nai** = các Sa-môn, Bà-la-môn (người tu hành).
@@ -118,6 +122,7 @@ Bốn hạng người tu lặp lại y hệt số phận bốn đàn nai, chỉ 
 Giống đàn nai đầu: xâm nhập, tham đắm đồ mồi của Ác ma cùng các vật dụng thế gian, rồi mê loạn, phóng dật, bị làm theo ý Ác ma — không thoát.
 
 <div class="kinh"><div class="kinh-head">Hạng Sa-môn, Bà-la-môn thứ nhất - MN25 8</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘तत्र, भिक्खवे, पठमा समणब्राह्मणा अमुं निवापं निवुत्तं मारस्स अमूनि च लोकामिसानि अनुपखज्‍ज मुच्छिता भोजनानि भुञ्‍जिंसु। ते तत्थ अनुपखज्‍ज मुच्छिता भोजनानि भुञ्‍जमाना मदं आपज्‍जिंसु, मत्ता समाना पमादं आपज्‍जिंसु, पमत्ता समाना यथाकामकरणीया अहेसुं मारस्स अमुस्मिं निवापे अमुस्मिञ्‍च लोकामिसे। एवञ्हि ते, भिक्खवे, पठमा समणब्राह्मणा न परिमुच्‍चिंसु मारस्स इद्धानुभावा। सेय्यथापि ते, भिक्खवे, पठमा मिगजाता तथूपमे अहं इमे पठमे समणब्राह्मणे वदामि।</p>
 <p class="pali">Tatra, bhikkhave, paṭhamā samaṇabrāhmaṇā amuṁ nivāpaṁ nivuttaṁ mārassa amūni ca lokāmisāni anupakhajja mucchitā bhojanāni bhuñjiṁsu. Te tattha anupakhajja mucchitā bhojanāni bhuñjamānā madaṁ āpajjiṁsu, mattā samānā pamādaṁ āpajjiṁsu, pamattā samānā yathākāmakaraṇīyā ahesuṁ mārassa amusmiṁ nivāpe amusmiñca lokāmise. Evañhi te, bhikkhave, paṭhamā samaṇabrāhmaṇā na parimucciṁsu mārassa iddhānubhāvā. Seyyathāpi te, bhikkhave, paṭhamā migajātā tathūpame ahaṁ ime paṭhame samaṇabrāhmaṇe vadāmi.</p>
 <p class="viet">Ở đây, này các Tỷ-kheo, hạng Sa-môn, Bà-la-môn đầu tiên xâm nhập, tham đắm ăn các đồ mồi do Ác ma gieo ra và các vật dụng thế gian. Ở đây, họ xâm nhập, tham đắm ăn các món ăn, nên trở thành mê loạn; vì mê loạn, họ trở thành phóng dật; vì phóng dật, họ trở thành những người bị làm theo ý Ác ma muốn giữa các đồ mồi này và giữa các vật dụng thế gian. Như vậy, này các Tỷ-kheo, hạng Sa-môn, Bà-la-môn đầu tiên này không thoát được như ý lực của Ác ma. Này các Tỷ-kheo, Ta nói hạng Sa-môn, Bà-la-môn đầu tiên này giống như đàn nai đầu tiên trong thí dụ.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn25/pli/ms" target="_blank" rel="noopener">mn25:8.1–8.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn25/vi/minh_chau" target="_blank" rel="noopener">mn25/vi/minh_chau</a>)</span>
@@ -125,7 +130,7 @@ Giống đàn nai đầu: xâm nhập, tham đắm đồ mồi của Ác ma cùn
 
 ### 2. Hạng thứ hai
 
-Hạng này từ bỏ đồ mồi và vật dụng thế gian, vào rừng **ép xác khổ hạnh** — kinh kể đủ một danh sách thức ăn thô: cỏ lúa, lúa tắc, gạo lức, hột cải Nīvāra, da vụn, trấu, nước bột gạo, hột vừng, cỏ, phân bò, trái và rễ cây rừng, trái cây rụng. Nhưng cuối hạ, thân kiệt sức, **tâm giải thoát** (*cetovimutti* — chí nguyện sống trong rừng, theo [Chú giải](/tra-cuu/thich-minh-chau/), tr. 541) cũng kiệt theo, nên họ quay lại đồ mồi và bị bắt — như đàn nai thứ hai.
+Hạng này từ bỏ đồ mồi và vật dụng thế gian, vào rừng **ép xác khổ hạnh** — kinh kể đủ một danh sách thức ăn thô: cỏ lúa, lúa tắc, gạo lức, hột cải Nīvāra, da vụn, trấu, nước bột gạo, hột vừng, cỏ, phân bò, trái và rễ cây rừng, trái cây rụng. Nhưng cuối hạ, thân kiệt sức, **tâm giải thoát** (<span class="deva" lang="pi-Deva">चेतोविमुत्ति</span> *cetovimutti* — chí nguyện sống trong rừng, theo [Chú giải](/tra-cuu/thich-minh-chau/), tr. 541) cũng kiệt theo, nên họ quay lại đồ mồi và bị bắt — như đàn nai thứ hai.
 
 <div class="kinh"><div class="kinh-head">Hạng Sa-môn, Bà-la-môn thứ hai - MN25 9</div><div class="kinh-body">
 <p class="pali">Yannūna mayaṁ sabbaso nivāpabhojanā lokāmisā paṭivirameyyāma, bhayabhogā paṭiviratā araññāyatanāni ajjhogāhetvā vihareyyāmā’ti. Te sabbaso nivāpabhojanā lokāmisā paṭiviramiṁsu, bhayabhogā paṭiviratā araññāyatanāni ajjhogāhetvā vihareyyāmāti. Te sabbaso nivāpabhojanā lokāmisā paṭiviramiṁsu, bhayabhogā paṭiviratā araññāyatanāni ajjhogāhetvā vihariṁsu. Te tattha sākabhakkhāpi ahesuṁ, sāmākabhakkhāpi ahesuṁ, nīvārabhakkhāpi ahesuṁ, daddulabhakkhāpi ahesuṁ, haṭabhakkhāpi ahesuṁ, kaṇabhakkhāpi ahesuṁ, ācāmabhakkhāpi ahesuṁ, piññākabhakkhāpi ahesuṁ, tiṇabhakkhāpi ahesuṁ, gomayabhakkhāpi ahesuṁ, vanamūlaphalāhārā yāpesuṁ pavattaphalabhojī. Tesaṁ gimhānaṁ pacchime māse, tiṇodakasaṅkhaye, adhimattakasimānaṁ patto kāyo hoti. Tesaṁ adhimattakasimānaṁ pattakāyānaṁ balavīriyaṁ parihāyi. Balavīriye parihīne cetovimutti parihāyi. Cetovimuttiyā parihīnāya tameva nivāpaṁ nivuttaṁ mārassa paccāgamiṁsu tāni ca lokāmisāni.</p>
@@ -172,12 +177,13 @@ Vậy "nơi Ác ma không thể đến được" là đâu? Không phải một 
 Ly dục, ly ác bất thiện pháp; hỷ lạc **do ly dục sanh**, có tầm có tứ. Đây là lần khung điệp được nói đủ.
 
 <div class="kinh"><div class="kinh-head">Thiền thứ nhất - MN25 12</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘कथञ्‍च, भिक्खवे, अगति मारस्स च मारपरिसाय च? इध, भिक्खवे, भिक्खु विविच्‍चेव कामेहि विविच्‍च अकुसलेहि धम्मेहि सवितक्‍कं सविचारं विवेकजं पीतिसुखं पठमं झानं उपसम्पज्‍ज विहरति। अयं वुच्‍चति, भिक्खवे, भिक्खु अन्धमकासि मारं, अपदं वधित्वा मारचक्खुं अदस्सनं गतो पापिमतो।</p>
 <p class="pali">Kathañca, bhikkhave, agati mārassa ca māraparisāya ca? Idha, bhikkhave, bhikkhu vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṁ savicāraṁ vivekajaṁ pītisukhaṁ paṭhamaṁ jhānaṁ upasampajja viharati. Ayaṁ vuccati, bhikkhave, bhikkhu andhamakāsi māraṁ, apadaṁ vadhitvā māracakkhuṁ adassanaṁ gato pāpimato.</p>
 <p class="viet">Này các Tỷ-kheo, sao gọi là Ác ma và Ác ma quyến thuộc không thể đến được? Ở đây, này các Tỷ-kheo, Tỷ-kheo ly dục, ly ác bất thiện pháp chứng và trú Thiền thứ nhất, một trạng thái hỷ lạc do ly dục sanh, có tầm có tứ. Này các Tỷ-kheo, như vậy gọi là Tỷ-kheo làm Ác ma mù mắt, đoạn tuyệt mắt của Ác ma, không còn dấu tích, khiến Ác ma không thấy đường đi lối về.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn25/pli/ms" target="_blank" rel="noopener">mn25:12.1–12.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn25/vi/minh_chau" target="_blank" rel="noopener">mn25/vi/minh_chau</a>)</span>
 </div></div>
 
-Lưu ý bản dịch: "hỷ lạc do ly dục sanh" dịch Pāḷi *vivekajaṁ pītisukhaṁ* — *viveka* là **viễn ly** (sự tách lìa), ở đây là lìa dục và lìa pháp bất thiện; bản Việt gọn thành "ly dục".
+Lưu ý bản dịch: "hỷ lạc do ly dục sanh" dịch Pāḷi <span class="deva" lang="pi-Deva">विवेकजं पीतिसुखं</span> *vivekajaṁ pītisukhaṁ* — *viveka* là **viễn ly** (sự tách lìa), ở đây là lìa dục và lìa pháp bất thiện; bản Việt gọn thành "ly dục".
 
 ### 2. Thiền thứ hai
 
@@ -227,6 +233,7 @@ Vượt lên sắc tưởng, hành giả lần lượt vào bốn xứ vô sắc
 Bậc chót vượt khác hẳn: vượt lên Phi tưởng phi phi tưởng xứ, **chứng và trú Diệt thọ tưởng định**; rồi "**thấy với trí tuệ**, các lậu hoặc được diệt trừ" — đây là chỗ khác biệt quyết định, vì chỉ bậc này mới có tuệ giác đoạn tận [lậu hoặc](/tra-cuu/lau-hoac/). Vị ấy **đã vượt khỏi tham trước ở đời**.
 
 <div class="kinh"><div class="kinh-head">Diệt thọ tưởng định - MN25 20</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘पुन चपरं, भिक्खवे, भिक्खु सब्बसो नेवसञ्‍ञानासञ्‍ञायतनं समतिक्‍कम्म सञ्‍ञावेदयितनिरोधं उपसम्पज्‍ज विहरति। पञ्‍ञाय चस्स दिस्वा आसवा परिक्खीणा होन्ति। अयं वुच्‍चति, भिक्खवे, भिक्खु अन्धमकासि मारं, अपदं वधित्वा मारचक्खुं अदस्सनं गतो पापिमतो तिण्णो लोके विसत्तिक’’न्ति।</p>
 <p class="pali">Puna caparaṁ, bhikkhave, bhikkhu sabbaso nevasaññānāsaññāyatanaṁ samatikkamma saññāvedayitanirodhaṁ upasampajja viharati. Paññāya cassa disvā āsavā parikkhīṇā honti. Ayaṁ vuccati, bhikkhave, bhikkhu andhamakāsi māraṁ, apadaṁ vadhitvā māracakkhuṁ adassanaṁ gato pāpimato tiṇṇo loke visattikan”ti.</p>
 <p class="viet">Lại nữa, này các Tỷ-kheo, Tỷ-kheo vượt lên mọi Phi tưởng phi phi tưởng xứ, chứng và trú Diệt thọ tưởng (định), sau khi thấy (mọi vật) với trí tuệ, các lậu hoặc được diệt trừ. Này các Tỷ-kheo, như vậy gọi là Tỷ-kheo làm Ác mà mù mắt, đoạn tuyệt mắt của Ác ma, không còn dấu tích, khiến Ác ma không thấy đường đi lối về. Vị ấy đã vượt khỏi tham trước ở đời.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn25/pli/ms" target="_blank" rel="noopener">mn25:20.1–20.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn25/vi/minh_chau" target="_blank" rel="noopener">mn25/vi/minh_chau</a>)</span>
@@ -255,6 +262,7 @@ Lưu ý bản in bản Việt ở đoạn này có lỗi chính tả "làm Ác *
 Thế Tôn thuyết giảng xong, các Tỷ-kheo hoan hỷ tín thọ lời Ngài dạy.
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MN25 20</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">इदमवोच भगवा। अत्तमना ते भिक्खू भगवतो भासितं अभिनन्दुन्ति।</p>
 <p class="pali">Idamavoca bhagavā. Attamanā te bhikkhū bhagavato bhāsitaṁ abhinandunti.</p>
 <p class="viet">Thế Tôn thuyết giảng như vậy. Các Tỷ-kheo ấy hoan hỷ tín thọ lời Thế Tôn dạy.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn25/pli/ms" target="_blank" rel="noopener">mn25:20.3–20.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn25/vi/minh_chau" target="_blank" rel="noopener">mn25/vi/minh_chau</a>)</span>
