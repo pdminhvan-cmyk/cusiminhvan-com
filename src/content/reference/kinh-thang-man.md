@@ -4,6 +4,8 @@ type: tac-pham
 aliases: ["勝鬘經","勝鬘師子吼一乘大方便方廣經","Thắng Man Sư Tử Hống Nhất Thừa Đại Phương Tiện Phương Quảng Kinh","Śrīmālādevī Siṃhanāda Sūtra"]
 summary: "Thắng Man Sư Tử Hống Nhất Thừa Đại Phương Tiện Phương Quảng Kinh - kinh Đại Thừa 1 quyển, 15 chương, Cầu-na-bạt-đà-la dịch năm 436 (T353). Hoàng hậu Thắng Man tán thán Như Lai, phát mười đại thọ, ba đại nguyện, nói về nhiếp thọ chánh pháp, Nhất thừa, vô minh trụ địa và Như Lai tạng."
 posts:
+  - slug: "thang-man-03-hai-thu-chet-vo-minh-tru-dia-t353"
+    title: "Kinh Thắng Man phần 3: Hai thứ chết và vô minh trụ địa (T353)"
   - slug: "thang-man-02-muoi-dai-tho-nhiep-tho-chanh-phap-t353"
     title: "Kinh Thắng Man phần 2: Mười đại thọ và nhiếp thọ chánh pháp (T353)"
   - slug: "thang-man-01-tan-than-nhu-lai-tho-ky-t353"
