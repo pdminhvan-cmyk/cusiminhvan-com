@@ -18,10 +18,11 @@ draft: false
 
 ## Bối cảnh
 
-Kinh xảy ra tại [Xá-vệ](/tra-cuu/savatthi/) (Sāvatthī), trong [rừng Thắng Lâm](/tra-cuu/ky-vien/) — tên Hán của Kỳ-đà-lâm (Jetavana) — nơi [vườn của ông Cấp Cô Độc](/tra-cuu/anathapindika/). Đây là bản Hán tạng thuộc phẩm Phạm Chí (<span class="han">梵志品</span>) của *Trung A-hàm*, do ngài Tăng-già-đề-bà (Saṅghadeva) dịch đời Đông Tấn, bản Việt của HT. Tuệ Sỹ; cuối kinh ghi số chữ Hán là bốn ngàn bốn trăm mười ba chữ. Mở đầu nêu bối cảnh một nhóm đông Bà-la-môn nước Câu-tát-la nhóm họp bàn luận.
+Kinh xảy ra tại [Xá-vệ](/tra-cuu/savatthi/) (Sāvatthī), trong [rừng Thắng Lâm](/tra-cuu/ky-vien/) — tên Hán của Kỳ-đà-lâm (Jetavana) — nơi [vườn của ông Cấp Cô Độc](/tra-cuu/anathapindika/). Đây là bản Hán tạng thuộc phẩm Phạm Chí (<span class="han">梵志品</span> <span class="hanviet-inline">(phạm chí phẩm)</span>) của *Trung A-hàm*, do ngài Tăng-già-đề-bà (Saṅghadeva) dịch đời Đông Tấn, bản Việt của HT. Tuệ Sỹ; cuối kinh ghi số chữ Hán là bốn ngàn bốn trăm mười ba chữ. Mở đầu nêu bối cảnh một nhóm đông Bà-la-môn nước Câu-tát-la nhóm họp bàn luận.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 151 ¶1</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊舍衛國，在勝林給孤獨園。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Xá-vệ quốc, tại Thắng Lâm Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
 <span class="kinh-cite">MA 151 - T26 0663b27–b28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
@@ -31,14 +32,16 @@ Những Bà-la-môn ấy nhắc lại một tín điều quen thuộc của truy
 
 <div class="kinh"><div class="kinh-head">Tín điều bốn mệnh đề - MA 151 ¶3</div><div class="kinh-body">
 <p class="han">梵志種勝，餘者不如；梵志種白，餘者皆黑；梵志得清淨，非梵志不得清淨；梵志梵天子，從彼口生，梵梵所化，而沙門瞿曇說四種姓皆悉清淨，施設顯示。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phạm chí chủng thắng, dư giả bất như; Phạm chí chủng bạch, dư giả giai hắc; Phạm chí đắc thanh tịnh, phi Phạm chí bất đắc thanh tịnh; Phạm chí Phạm Thiên tử, tùng bỉ khẩu sinh, phạm phạm sở hóa, nhi Sa-môn Cù-đàm thuyết tứ chủng tính giai tất thanh tịnh, thí thiết hiển thị.</p>
 <p class="viet">“Dòng Bà-la-môn là hơn hết, ngoài ra không ai bằng. Dòng Bà-la-môn trắng, ngoài ra đều là đen. Bà-la-môn được thanh tịnh, không phải Bà-la-môn thì không được thanh tịnh. Bà-la-môn con Phạm thiên, sinh từ miệng Phạm thiên, được hóa sanh bởi Phạm thiên. Nhưng Sa-môn Cù-đàm nói, bốn chủng tánh thảy đều thanh tịnh. Ông tuyên bố như vậy, hiển thị như vậy.</p>
 <span class="kinh-cite">MA 151 - T26 0663b29–0663c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
 
-Họ bàn chọn người đủ tư cách đến cật vấn Đức Phật, và nhắm tới **A-nhiếp-hòa-la-diên-da-na Ma-nạp** (<span class="han">阿攝惒邏延多那摩納</span>) — chính là [Assalāyana](/tra-cuu/assalayana/) trong bản Pāḷi — vì ông "được cha mẹ sinh ra với sự thọ sanh thanh tịnh cho đến bảy đời cha mẹ, không dứt tuyệt dòng họ", lại "nghe nhiều hiểu rộng, đọc thuộc bốn kinh điển, thấu suốt nhân duyên, chánh văn, hí truyện thứ năm và cú thuyết". Nhưng chính Ma-nạp lại ngần ngại: ông nói Đức Phật thuyết pháp đúng như pháp, mà người nói đúng pháp thì không thể cật vấn.
+Họ bàn chọn người đủ tư cách đến cật vấn Đức Phật, và nhắm tới **A-nhiếp-hòa-la-diên-da-na Ma-nạp** (<span class="han">阿攝惒邏延多那摩納</span> <span class="hanviet-inline">(A-nhiếp-hòa la diên đa na Ma-nạp)</span>) — chính là [Assalāyana](/tra-cuu/assalayana/) trong bản Pāḷi — vì ông "được cha mẹ sinh ra với sự thọ sanh thanh tịnh cho đến bảy đời cha mẹ, không dứt tuyệt dòng họ", lại "nghe nhiều hiểu rộng, đọc thuộc bốn kinh điển, thấu suốt nhân duyên, chánh văn, hí truyện thứ năm và cú thuyết". Nhưng chính Ma-nạp lại ngần ngại: ông nói Đức Phật thuyết pháp đúng như pháp, mà người nói đúng pháp thì không thể cật vấn.
 
 <div class="kinh"><div class="kinh-head">A-nhiếp-hòa do dự - MA 151 ¶9</div><div class="kinh-body">
 <p class="han">沙門瞿曇如法說法，若如法說法者，不可難詰也。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sa-môn Cù-đàm như pháp thuyết pháp, nhược như pháp thuyết pháp giả, bất khả nan cật dã.</p>
 <p class="viet">“Này Chư Hiền, Sa-môn Cù-đàm đúng như pháp mà thuyết pháp. Nếu đúng như pháp mà thuyết pháp thì không thể cật vấn.</p>
 <span class="kinh-cite">MA 151 - T26 0663c28–c29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
@@ -53,12 +56,14 @@ Từ đây, cuộc đối thoại chạy theo **một khuôn lặp lại sáu l�
 
 <div class="kinh"><div class="kinh-head">Điệp khúc của Đức Phật - MA 151 ¶20</div><div class="kinh-body">
 <p class="han">如是。摩納！梵志若正趣者，彼得善解，自知如法；剎利、居士、工師若正趣者，亦得善解，自知如法。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị. Ma-nạp! Phạm chí nhược chính thú giả, bỉ đắc thiện giải, tự tri như pháp; Sát-lợi, cư sĩ, công sư nhược chính thú giả, diệc đắc thiện giải, tự tri như pháp.</p>
 <p class="viet">Như vậy, này Ma-nạp, nếu Bà-la-môn có thú hướng chân chánh thì Bà-la-môn ấy được hiểu biết rõ và tự tri đúng như pháp. Sát-lị, Cư sĩ hay Công sư nếu hướng đến chân chánh cũng được sự hiểu biết khéo léo và tự tri đúng như pháp.</p>
 <span class="kinh-cite">MA 151 - T26 0664a22–a24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Lời tán thán của Ma-nạp - MA 151 ¶22</div><div class="kinh-body">
 <p class="han">瞿曇！甚奇！甚特！快說此喻。但諸梵志作如是說</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cù-đàm! Thậm kỳ! Thậm đặc! Khoái thuyết thử dụ. Đãn chư Phạm chí tác như thị thuyết</p>
 <p class="viet">thật là kỳ diệu, thật là hy hữu, thật là thích thú với ví dụ này. Nhưng các Bà-la-môn vẫn nói như thế này</p>
 <span class="kinh-cite">MA 151 - T26 0664a25–a26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
@@ -71,12 +76,14 @@ Ví dụ thứ nhất là một quan sát xã hội. Ở hai nước biên đị
 
 <div class="kinh"><div class="kinh-head">Dư-ni và Kiếm-phù - MA 151 ¶17</div><div class="kinh-body">
 <p class="han">頗聞餘尼及劒浮國有二種姓，大家及奴，大家作奴，奴作大家耶？</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phả văn Dư-ni cập Kiếm-phù quốc hữu nhị chủng tính, đại gia cập nô, đại gia tác nô, nô tác đại gia da?</p>
 <p class="viet">ngươi có nghe nói ở nước Dư-ni và Kiếm-phù chỉ có hai chủng tánh là chủ nhân và tôi tớ; sau khi làm chủ nhân, lại trở thành tôi tớ; sau khi làm tôi tớ lại trở thành chủ nhân chăng?</p>
 <span class="kinh-cite">MA 151 - T26 0664a18–a20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Ma-nạp xác nhận - MA 151 ¶19</div><div class="kinh-body">
 <p class="han">我聞餘尼及劒浮國有二種姓，大家及奴，大家作奴，奴作大家也。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn Dư-ni cập Kiếm-phù quốc hữu nhị chủng tính, đại gia cập nô, đại gia tác nô, nô tác đại gia dã.</p>
 <p class="viet">con nghe tại hai nước Dư-ni và Kiếm-phù có hai chủng tánh, chủ nhân và tôi tớ; chủ nhân làm tôi tớ, tôi tớ làm chủ nhân.</p>
 <span class="kinh-cite">MA 151 - T26 0664a21–a22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
@@ -87,6 +94,7 @@ Ví dụ thứ hai chuyển sang một hình ảnh trừu tượng: phải chăn
 
 <div class="kinh"><div class="kinh-head">Hư không - MA 151 ¶23</div><div class="kinh-body">
 <p class="han">頗獨有梵志於此虛空不著不縛，不觸不礙；剎利、居士、工師為不然耶？</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phả độc hữu Phạm chí ư thử hư không bất trước bất phược, bất xúc bất ngại; Sát-lợi, cư sĩ, công sư vi bất nhiên da?</p>
 <p class="viet">Phải chăng chỉ độc nhất có Bà-la-môn đối với hư không này mà không bị dính, không bị trói, không bị xúc chạm, không bị ngăn ngại; còn Sát-lị, Cư sĩ hay Công sư thì không như vậy sao?</p>
 <span class="kinh-cite">MA 151 - T26 0664a29–0664b02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
@@ -97,6 +105,7 @@ Ví dụ thứ ba chạm tới năng lực tâm linh: có phải chỉ Bà-la-m�
 
 <div class="kinh"><div class="kinh-head">Từ tâm - MA 151 ¶29</div><div class="kinh-body">
 <p class="han">頗獨有梵志能行慈心，無結無怨，無恚無諍；剎利、居士、工師不然耶？</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phả độc hữu Phạm chí năng hành từ tâm, vô kết vô oán, vô khuể vô tránh; Sát-lợi, cư sĩ, công sư bất nhiên da?</p>
 <p class="viet">Phải chăng chỉ có Bà-la-môn mới có thể hành từ tâm, không kết, không oán, không nhuế, không tránh? Còn Sát-lị, Cư sĩ hay Công sư thì không như vậy?</p>
 <span class="kinh-cite">MA 151 - T26 0664b11–b13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
@@ -107,6 +116,7 @@ Ví dụ thứ tư là chuyện đời thường. Giả sử bảo người thu�
 
 <div class="kinh"><div class="kinh-head">Đậu tắm rửa sạch - MA 151 ¶37</div><div class="kinh-body">
 <p class="han">彼一切百種人皆能持澡豆至水洗浴，去垢極淨。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ nhất thiết bách chủng nhân giai năng trì táo đậu chí thủy tẩy dục, khứ cấu cực tịnh.</p>
 <p class="viet">tất cả mọi người trong trăm chủng tộc khác nhau ấy đều có thể mang đậu tắm đến nước mà tắm rửa thật sạch các cấu bẩn.</p>
 <span class="kinh-cite">MA 151 - T26 0664c01–c02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
@@ -117,6 +127,7 @@ Ví dụ thứ năm sắc hơn. Người dòng cao được bảo lấy **nhánh
 
 <div class="kinh"><div class="kinh-head">Lửa từ mọi loại gỗ - MA 151 ¶43</div><div class="kinh-body">
 <p class="han">彼一切百種人皆能以若干種木用作火母，以鑽鑽之，生火長養。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ nhất thiết bách chủng nhân giai năng dĩ nhược can chủng mộc dụng tác hỏa mẫu, dĩ toản toản chi, sinh hỏa trưởng dưỡng.</p>
 <p class="viet">tất cả những người trong một trăm chủng tộc khác nhau kia đều có thể dùng bất cứ loại gỗ nào làm mồi lửa, rồ lấy dùi mà dùi cho phát ra lửa và cháy lớn lên.</p>
 <span class="kinh-cite">MA 151 - T26 0664c20–c21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
@@ -127,11 +138,12 @@ Ví dụ thứ sáu đẩy hình ảnh lửa tới cùng: những ngọn lửa n
 
 <div class="kinh"><div class="kinh-head">Mọi ngọn lửa đều cháy sáng - MA 151 ¶49</div><div class="kinh-body">
 <p class="han">但彼一切火皆有［火＊僉］、有色、有熱、有光，皆能作火事。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đãn bỉ nhất thiết hỏa giai hữu □, hữu sắc, hữu nhiệt, hữu quang, giai năng tác hỏa sự.</p>
 <p class="viet">nhưng tất cả những thứ lửa kia đều có ngọn, có màu sắc, có sức nóng, có ánh sáng, đều có thể dùng vào các công việc do lửa đem lại.</p>
 <span class="kinh-cite">MA 151 - T26 0665a12–a13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
 
-*(Trong nguyên văn Hán, chữ chỉ "ngọn lửa" là một chữ hiếm, bản Taishō ghi bằng ký hiệu ghép <span class="han">［火＊僉］</span> — tức bộ <span class="han">火</span> ghép với <span class="han">僉</span>; bản Việt của Tuệ Sỹ dịch là "ngọn".)*
+*(Trong nguyên văn Hán, chữ chỉ "ngọn lửa" là một chữ hiếm, bản Taishō ghi bằng ký hiệu ghép <span class="han">［火＊僉］</span> <span class="hanviet-inline">(□)</span> — tức bộ <span class="han">火</span> <span class="hanviet-inline">(hỏa)</span> ghép với <span class="han">僉</span> <span class="hanviet-inline">(thiêm)</span>; bản Việt của Tuệ Sỹ dịch là "ngọn".)*
 
 ### Bảng tổng hợp sáu lần cật vấn
 
@@ -150,6 +162,7 @@ Sau sáu ví dụ, Đức Phật rút ra nguyên tắc: thân này thọ sanh v�
 
 <div class="kinh"><div class="kinh-head">Thân gọi tên như lửa gọi theo củi - MA 151 ¶54</div><div class="kinh-body">
 <p class="han">猶若如火，隨所生者，即彼之數；若因木生者，即木火數；若因草糞薪生者，即薪火數。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do nhược như hỏa, tùy sở sinh giả, tức bỉ chi số; nhược nhân mộc sinh giả, tức mộc hỏa số; nhược nhân thảo phẩn tân sinh giả, tức tân hỏa số.</p>
 <p class="viet">cũng như tùy theo lửa được phát sanh như thế nào thì được kể thuộc loại đó, tức đó là tên gọi của lửa. Nếu nhân nơi cây mà phát sanh thì nó được kể là loại lửa cây. Nếu nhân nơi cỏ rác hay củi mà phát sanh thì nó được kể là loại lửa cỏ, lửa rác, lửa củi.</p>
 <span class="kinh-cite">MA 151 - T26 0665a23–a25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
@@ -164,12 +177,14 @@ Nếu con gái Sát-lị cùng con trai Bà-la-môn sinh con, đứa con — dù
 
 <div class="kinh"><div class="kinh-head">Con gái Sát-lị và con trai Bà-la-môn - MA 151 ¶56</div><div class="kinh-body">
 <p class="han">若剎利女與梵志男共合會者，彼因合會，後便生子，或似父，或似母，或不似父母，汝云何說？彼為剎利，為梵志耶？</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Sát-lợi nữ dữ Phạm chí nam cộng hợp hội giả, bỉ nhân hợp hội, hậu tiện sinh tử, hoặc tự phụ, hoặc tự mẫu, hoặc bất tự phụ mẫu, nhữ vân hà thuyết? Bỉ vi Sát-lợi, vi Phạm chí da?</p>
 <p class="viet">Nếu con gái của Sát-lị cùng con trai của Bà-la-môn hiệp hội với nhau, họ do sự hiệp hội ấy mà sau đó sanh con, hoặc giống cha nó, hoặc giống mẹ nó, hoặc không giống cả hai. Ý ngươi nghĩ sao? Đứa trẻ kia là Sát-lị chăng? Là Bà-la-môn chăng?</p>
 <span class="kinh-cite">MA 151 - T26 0665a28–0665b01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chỉ là "thân khác" - MA 151 ¶58</div><div class="kinh-body">
 <p class="han">我不說彼剎利，亦不說梵志。瞿曇！我但說彼他身。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã bất thuyết bỉ Sát-lợi, diệc bất thuyết Phạm chí. Cù-đàm! Ngã đãn thuyết bỉ tha thân.</p>
 <p class="viet">Con không nói là Sát-lị, cũng không nói là Bà-la-môn. Bạch Cù-đàm, con chỉ nói là thân khác</p>
 <span class="kinh-cite">MA 151 - T26 0665b04–b05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
@@ -180,6 +195,7 @@ Nếu con gái Sát-lị cùng con trai Bà-la-môn sinh con, đứa con — dù
 
 <div class="kinh"><div class="kinh-head">Đảo vai cha mẹ - MA 151 ¶60</div><div class="kinh-body">
 <p class="han">若梵志女與剎利男共合會者，彼因合會，後便生子，或似父，或似母，或不似父母，汝云何說？彼為梵志，為剎利耶？</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Phạm chí nữ dữ Sát-lợi nam cộng hợp hội giả, bỉ nhân hợp hội, hậu tiện sinh tử, hoặc tự phụ, hoặc tự mẫu, hoặc bất tự phụ mẫu, nhữ vân hà thuyết? Bỉ vi Phạm chí, vi Sát-lợi da?</p>
 <p class="viet">nếu con gái của Bà-la-môn cùng con trai của Sát-lị hiệp hội với nhau, do sự hiệp hội này mà sau đó sanh con, hoặc giống cha nó, hoặc giống mẹ nó, hoặc không giống cả hai. Ý ngươi nghĩ sao? Đứa trẻ kia là Bà-la-môn chăng? Là Sát-lị chăng?</p>
 <span class="kinh-cite">MA 151 - T26 0665b08–b11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
@@ -190,22 +206,25 @@ Nếu con gái Sát-lị cùng con trai Bà-la-môn sinh con, đứa con — dù
 
 <div class="kinh"><div class="kinh-head">Ngựa, lừa và con la - MA 151 ¶64</div><div class="kinh-body">
 <p class="han">若人有眾多草馬，放一父驢，於中一草馬與父驢共合會，彼因合會，後便生駒，汝云何說？彼為驢，為馬耶？</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược nhân hữu chúng đa thảo mã, phóng nhất phụ lư, ư trung nhất thảo mã dữ phụ lư cộng hợp hội, bỉ nhân hợp hội, hậu tiện sinh câu, nhữ vân hà thuyết? Bỉ vi lư, vi mã da?</p>
 <p class="viet">Nếu một người có nhiều ngựa cái, người ấy thả một con lừa đực vào trong đám ngựa cái ấy, chúng cùng con lừa đực hiệp hội, do sự hiệp hội ấy mà sau đó sanh con ngựa câu. Ý ngươi nghĩ sao? Nó là con lừa chăng? Là con ngựa chăng?</p>
 <span class="kinh-cite">MA 151 - T26 0665b18–b20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Con chỉ nói nó là con la - MA 151 ¶66</div><div class="kinh-body">
 <p class="han">我不說彼驢，亦不說馬，瞿曇！我但說彼騾也。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã bất thuyết bỉ lư, diệc bất thuyết mã, Cù-đàm! Ngã đãn thuyết bỉ loa dã.</p>
 <p class="viet">Con không nói nó là lừa, cũng không nói nó là ngựa. Bạch Cù-đàm, con chỉ nói nó là con la.</p>
 <span class="kinh-cite">MA 151 - T26 0665b22–b23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Chuyện ẩn sĩ A-tư-la Đề-tì-la
 
-Đức Phật kể một tiền lệ. Thuở xưa có nhiều vị Tiên nhân sống trên chỗ cao của rừng vắng, cũng ôm đúng ác kiến "Bà-la-môn là hơn hết". Ẩn sĩ **A-tư-la Đề-tì-la** (<span class="han">阿私羅…提鞞邏</span>, tức [Asita Devala](/tra-cuu/asita-devala/) trong bản Pāḷi) nghe vậy, bèn khoác áo ca-sa, quấn khăn lên đầu, chống gậy cầm lọng, mang guốc vải trắng, không theo cửa mà vào, đi kinh hành nơi tịnh thất của họ. Một Tiên nhân thấy lạ, báo cho cả nhóm; họ kéo đến dùng thần chú trù yếm "Ngươi hãy thành tro!" — nhưng càng trù, ông càng rạng rỡ, thân thể càng xinh tươi.
+Đức Phật kể một tiền lệ. Thuở xưa có nhiều vị Tiên nhân sống trên chỗ cao của rừng vắng, cũng ôm đúng ác kiến "Bà-la-môn là hơn hết". Ẩn sĩ **A-tư-la Đề-tì-la** (<span class="han">阿私羅…提鞞邏</span> <span class="hanviet-inline">(A-tư-la… Đề-bệ-la)</span>, tức [Asita Devala](/tra-cuu/asita-devala/) trong bản Pāḷi) nghe vậy, bèn khoác áo ca-sa, quấn khăn lên đầu, chống gậy cầm lọng, mang guốc vải trắng, không theo cửa mà vào, đi kinh hành nơi tịnh thất của họ. Một Tiên nhân thấy lạ, báo cho cả nhóm; họ kéo đến dùng thần chú trù yếm "Ngươi hãy thành tro!" — nhưng càng trù, ông càng rạng rỡ, thân thể càng xinh tươi.
 
 <div class="kinh"><div class="kinh-head">Lời trù yếm vô hiệu - MA 151 ¶70</div><div class="kinh-body">
 <p class="han">即往詣彼阿私羅仙人提鞞邏所，到已，共呪：『汝作灰，汝作灰。』如其呪法呪之，汝作灰汝作灰者，如是如是，光顏益好，身體悅澤。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tức vãng nghệ bỉ A-tư-la Tiên nhân Đề-bệ-la sở, đáo dĩ, cộng chú: ‘Nhữ tác hôi, nhữ tác hôi.’ Như kỳ chú pháp chú chi, nhữ tác hôi nhữ tác hôi giả, như thị như thị, quang nhan ích hảo, thân thể duyệt trạch.</p>
 <p class="viet">Rồi số đông các Tiên nhân sống chung trên chỗ cao của khu rừng vắng bèn đến chỗ A-tư-la Tiên nhân Đề-bệ-la. Đến rồi, dùng thần chú: ‘Ngươi hãy thành tro! Ngươi hãy thành tro!’, như vậy, như vậy... rồi, nhưng vị ấy sắc mặt càng thêm rạng rỡ, thân thể càng xinh tươi.</p>
 <span class="kinh-cite">MA 151 - T26 0665c14–c16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
@@ -214,6 +233,7 @@ Thấy lạ, họ hỏi danh; ông xưng chính là A-tư-la Đề-tì-la mà h�
 
 <div class="kinh"><div class="kinh-head">Ba sự hội đủ mà thọ thai - MA 151 ¶84</div><div class="kinh-body">
 <p class="han">以三事等合會受胎，父母合會，無滿堪耐，香陰已至。阿私羅！此事等會，入於母胎。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dĩ tam sự đẳng hợp hội thọ thai, phụ mẫu hợp hội, vô mãn kham nại, hương ấm dĩ chí. A-tư-la! Thử sự đẳng hội, nhập ư mẫu thai.</p>
 <p class="viet">Do ba sự hiệp hội mà thọ thai, là sự hiệp hội của cha mẹ, thời gian người mẹ có thể thọ thai và hương ấm đã đến. Này A-tư-la Tiên nhân Đề-tì-la, phải hội đủ ba sự này mà có sự nhập thai mẹ.</p>
 <span class="kinh-cite">MA 151 - T26 0666a10–a12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
@@ -222,6 +242,7 @@ Thấy lạ, họ hỏi danh; ông xưng chính là A-tư-la Đề-tì-la mà h�
 
 <div class="kinh"><div class="kinh-head">Áp vào Ma-nạp - MA 151 ¶89</div><div class="kinh-body">
 <p class="han">彼住無事高處眾多仙人為阿私羅仙人提鞞邏如是善教善訶，不能施設清淨梵志，況汝師徒著皮草衣？</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ trụ vô sự cao xứ chúng đa tiên nhân vi A-tư-la Tiên nhân Đề-bệ-la như thị thiện giáo thiện ha, bất năng thí thiết thanh tịnh Phạm chí, huống nhữ sư đồ trước bì thảo y?</p>
 <p class="viet">các Tiên nhân cùng sống chung với nhau trên chỗ cao của rừng vắng kia bị A-tư-la Tiên nhân Đề-tì-la khéo dạy, khéo quở trách nên không thể chủ trương Bà-la-môn là thanh tịnh, huống nữa là các thầy trò ngươi, những người luống mặc áo da, áo cỏ.</p>
 <span class="kinh-cite">MA 151 - T26 0666a22–a24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
@@ -236,6 +257,7 @@ Tình huống đầu: trong bốn người con, hai ham học hỏi, hai không 
 
 <div class="kinh"><div class="kinh-head">Ưu tiên người ham học - MA 151 ¶92</div><div class="kinh-body">
 <p class="han">有一梵志作齋行施，彼有四兒，二好學問，二不學問。於摩納意云何？彼梵志為先施誰第一座、第一澡水、第一食耶？</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu nhất Phạm chí tác trai hành thí, bỉ hữu tứ nhi, nhị hảo học vấn, nhị bất học vấn. Ư Ma-nạp ý vân hà? Bỉ Phạm chí vi tiên thí thùy đệ nhất tọa, đệ nhất táo thủy, đệ nhất thực da?</p>
 <p class="viet">có Bà-la-môn trai tự, bố thí; người này có bốn người con, hai đứa ham học hỏi, hai đứa không học hỏi. Ý Ma-nạp nghĩ sao? Người Bà-la-môn này sẽ dành cho ai trước tiên chỗ ngồi bậc nhất, nước tắm bậc nhất và thức ăn bậc nhất?</p>
 <span class="kinh-cite">MA 151 - T26 0666a28–0666b02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
@@ -246,6 +268,7 @@ Tình huống thứ hai siết thêm: hai người con ham học nhưng **không
 
 <div class="kinh"><div class="kinh-head">Chọn người tinh tấn thiện pháp - MA 151 ¶95</div><div class="kinh-body">
 <p class="han">二好學問，然不精進，喜行惡法，二不學問，然好精進，喜行妙法。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhị hảo học vấn, nhiên bất tinh tiến, hỷ hành ác pháp, nhị bất học vấn, nhiên hảo tinh tiến, hỷ hành diệu pháp.</p>
 <p class="viet">hai đứa ham học hỏi nhưng không tinh tấn, thích làm việc ác; còn hai đứa kia tuy không học hỏi, nhưng rất tinh tấn, thích làm việc thiện.</p>
 <span class="kinh-cite">MA 151 - T26 0666b06–b07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
@@ -254,6 +277,7 @@ Tình huống thứ hai siết thêm: hai người con ham học nhưng **không
 
 <div class="kinh"><div class="kinh-head">Bốn chủng tánh đều thanh tịnh - MA 151 ¶98</div><div class="kinh-body">
 <p class="han">汝先稱歎學問，後稱歎持戒。摩納！我說四種姓皆悉清淨施設顯示，汝亦說四種姓皆悉清淨施設顯示。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ tiên xưng thán học vấn, hậu xưng thán trì giới. Ma-nạp! Ngã thuyết tứ chủng tính giai tất thanh tịnh thí thiết hiển thị, nhữ diệc thuyết tứ chủng tính giai tất thanh tịnh thí thiết hiển thị.</p>
 <p class="viet">trước kia ngươi khen ngợi sự học hỏi, sau đó ngươi khen ngợi sự trì giới. Này Ma-nạp, như vậy Ta nói bốn chủng tánh thảy đều thanh tịnh, Ta tuyên bố và hiển thị, ngươi cũng nói bốn chủng tánh này đều thanh tịnh, tuyên bố và hiển thị.</p>
 <span class="kinh-cite">MA 151 - T26 0666b12–b14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
@@ -264,6 +288,7 @@ Ma-nạp liền đứng dậy định cúi lễ dưới chân Phật. Cả đạ
 
 <div class="kinh"><div class="kinh-head">Đại chúng tán thán - MA 151 ¶101</div><div class="kinh-body">
 <p class="han">沙門瞿曇甚奇！甚特！有大如意足，有大威德，有大福祐，有大威神。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sa-môn Cù-đàm thậm kỳ! Thậm đặc! Hữu đại như ý túc, hữu đại uy đức, hữu đại phúc hựu, hữu đại uy thần.</p>
 <p class="viet">Sa-môn Cù-đàm thật kỳ diệu thay, thật hy hữu thay, có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần.</p>
 <span class="kinh-cite">MA 151 - T26 0666b16–b18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
@@ -276,6 +301,7 @@ Khác với bản Pāḷi (kết bằng lời quy y), bản Hán còn thêm mộ
 
 <div class="kinh"><div class="kinh-head">Lời khiển trách - MA 151 ¶108</div><div class="kinh-body">
 <p class="han">欲伏沙門瞿曇，而反為沙門瞿曇所降伏還。猶如有人，為眼入林中，而反失眼還。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dục phục Sa-môn Cù-đàm, nhi phản vi Sa-môn Cù-đàm sở hàng phục hoàn. Do như hữu nhân, vi nhãn nhập lâm trung, nhi phản thất nhãn hoàn.</p>
 <p class="viet">Muốn khuất phục Sa-môn Cù-đàm, ngược lại bị Sa-môn Cù-đàm hàng phục mà trở về. Cũng như một người đi vào rừng để tìm con mắt, nhưng ngươi lại bị mất con mắt mà trở về.</p>
 <span class="kinh-cite">MA 151 - T26 0666c01–c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
@@ -286,6 +312,7 @@ Ma-nạp không cãi lại mà điềm tĩnh nhắc lại điều ông đã nói
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MA 151 ¶111</div><div class="kinh-body">
 <p class="han">佛說如是。阿攝惒邏延多那摩納聞佛所說，歡喜奉行。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. A-nhiếp-hòa la diên đa na Ma-nạp văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy. A-nhiếp-hòa-la-diên-da-na Ma-nạp nghe Phâït thuyết, hoan hỷ phụng hành.</p>
 <span class="kinh-cite">MA 151 - T26 0666c11–c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma151/vi/tue_sy" target="_blank" rel="noopener">ma151/vi/tue_sy</a>)</span>
 </div></div>
@@ -334,7 +361,7 @@ Bản Hán giữ các tên theo âm Hán-Việt (Dư-ni, Kiếm-phù, A-tư-la �
 
 ## Nguồn tham khảo
 
-- Nguyên văn Hán (Taishō T26, <span class="han">中阿含梵志阿攝惒經</span>): [SuttaCentral — MA 151 (Hán tạng)](https://suttacentral.net/ma151/lzh/sct)
+- Nguyên văn Hán (Taishō T26, <span class="han">中阿含梵志阿攝惒經</span> <span class="hanviet-inline">(Trung A-hàm Phạm chí A-nhiếp-hòa kinh)</span>): [SuttaCentral — MA 151 (Hán tạng)](https://suttacentral.net/ma151/lzh/sct)
 - Bản Việt — HT. Tuệ Sỹ dịch: [SuttaCentral — ma151/vi/tue_sy](https://suttacentral.net/ma151/vi/tue_sy)
 - Bản Pāḷi tương đương — MN93 (Mahāsaṅgīti): [suttacentral.net/mn93/pli/ms](https://suttacentral.net/mn93/pli/ms)
 - Bài song tạng trên cusiminhvan.com: [MN93 - Kinh Assalāyana](/blog/mn93-kinh-assalayana-assalayana/)
