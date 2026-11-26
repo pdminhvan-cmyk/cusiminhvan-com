@@ -19,6 +19,7 @@ draft: false
 Kinh xảy ra ở Icchānaṅgala, một ngôi làng Bà-la-môn ở nước Kosala, nơi Thế Tôn đang trú trong khu rừng gần làng. Lúc ấy có nhiều đại Bà-la-môn giàu có tụ về đây, trong đó có [Caṅkī](/tra-cuu/canki/) và [Jānussoṇi](/tra-cuu/janussoni/) — những cái tên quen thuộc trong các kinh khác — cùng Pokkharasāti, Tārukkha và Todeyya. Theo Chú giải, các vị này cứ sáu tháng lại hội về Icchānaṅgala một lần để "tịnh khiết chú thuật" (học lại thần chú Vệ-đà).
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN98 1–2</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">एवं मे सुतं – एकं समयं भगवा इच्छानङ्गले विहरति इच्छानङ्गलवनसण्डे। तेन खो पन समयेन सम्बहुला अभिञ्‍ञाता अभिञ्‍ञाता ब्राह्मणमहासाला इच्छानङ्गले पटिवसन्ति, सेय्यथिदं – चङ्की ब्राह्मणो, तारुक्खो ब्राह्मणो, पोक्खरसाति ब्राह्मणो, जाणुस्सोणि ब्राह्मणो, तोदेय्यो ब्राह्मणो, अञ्‍ञे च अभिञ्‍ञाता अभिञ्‍ञाता ब्राह्मणमहासाला।</p>
 <p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā icchānaṅgale viharati icchānaṅgalavanasaṇḍe. Tena kho pana samayena sambahulā abhiññātā abhiññātā brāhmaṇamahāsālā icchānaṅgale paṭivasanti, seyyathidaṁ— caṅkī brāhmaṇo, tārukkho brāhmaṇo, pokkharasāti brāhmaṇo, jāṇussoṇi brāhmaṇo, todeyyo brāhmaṇo, aññe ca abhiññātā abhiññātā brāhmaṇamahāsālā.</p>
 <p class="viet">Như vầy tôi nghe.</p>
 <p class="viet">Một thời Thế Tôn trú ở Icchanankala (Y-xa-năng -gia-la), tại khu rừng Icchanankala.</p>
@@ -33,6 +34,7 @@ Kinh xảy ra ở Icchānaṅgala, một ngôi làng Bà-la-môn ở nước Kos
 Hai thanh niên của hai trường phái — [Vāseṭṭha](/tra-cuu/vasettha/) và [Bhāradvāja](/tra-cuu/bharadvaja/) — nhân một buổi đi bộ mà nổ ra câu hỏi: "Thế nào là một vị Bà-la-môn?" Bhāradvāja giữ quan điểm cổ truyền: phải *thiện sanh* cả bên cha lẫn bên mẹ, huyết thống không tì vết suốt bảy đời tổ phụ. Vāseṭṭha thì cho rằng chỉ cần *có giới hạnh và thành tựu các cấm giới* là đủ.
 
 <div class="kinh"><div class="kinh-head">Hai quan điểm - MN98 3</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘यतो खो, भो, उभतो सुजातो मातितो च पितितो च संसुद्धगहणिको याव सत्तमा पितामहयुगा अक्खित्तो अनुपक्‍कुट्ठो जातिवादेन – एत्तावता खो, भो, ब्राह्मणो होती’’ति। वासेट्ठो माणवो एवमाह – ‘‘यतो खो, भो, सीलवा च होति वत्तसम्पन्‍नो च – एत्तावता खो, भो, ब्राह्मणो होती’’ति।</p>
 <p class="pali">“yato kho, bho, ubhato sujāto mātito ca pitito ca saṁsuddhagahaṇiko yāva sattamā pitāmahayugā akkhitto anupakkuṭṭho jātivādena— ettāvatā kho, bho, brāhmaṇo hotī”ti. Vāseṭṭho māṇavo evamāha: “yato kho, bho, sīlavā ca hoti vattasampanno ca— ettāvatā kho, bho, brāhmaṇo hotī”ti.</p>
 <p class="viet">—Nếu ai thiện sanh từ mẫu hệ và phụ hệ, huyết thống thanh tịnh cho đến bảy đời tổ phụ, không bị một vết nhơ nào, không bị một dèm pha nào về vấn đề huyết thống thọ sanh, như vậy là làm một vị Bà-la-môn.</p>
 <p class="viet">—Nếu ai có giới hạnh và thành tựu các cấm giới, như vậy là một vị Bà-la-môn.</p>
@@ -46,6 +48,7 @@ Không ai thuyết phục được ai. Vāseṭṭha bèn rủ bạn: Sa-môn Go
 Trong kệ mở đầu, Vāseṭṭha tự giới thiệu: cả hai đều là bậc thông thạo *cả ba tập Vệ-đà*, một người là đệ tử của Bà-la-môn Pokkharasāti, người kia của Tārukkha; văn cú, văn phạm, thuyết giảng đều "giống bậc Ðạo sư". Rồi anh nêu đúng chỗ bế tắc: Bhāradvāja bảo do *thọ sanh*, còn anh bảo do *hành động*. Anh ví Đức Phật như vầng trăng tròn được quần chúng chấp tay chiêm ngưỡng, và khẩn cầu bậc "Pháp nhãn thế gian" phân xử.
 
 <div class="kinh"><div class="kinh-head">Chỗ tranh luận - MN98 7</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">तेसं नो जातिवादस्मिं, विवादो अत्थि गोतम॥ ‘‘जातिया ब्राह्मणो होति, भारद्वाजो इति भासति। अहञ्‍च कम्मुना ब्रूमि, एवं जानाहि चक्खुम॥</p>
 <p class="pali">Tesaṁ no jātivādasmiṁ, vivādo atthi gotama. Jātiyā brāhmaṇo hoti, bhāradvājo iti bhāsati; Ahañca kammunā brūmi, evaṁ jānāhi cakkhuma.</p>
 <p class="viet">Tôn giả Gotama ,<br>Giữa hai người chúng con<br>Có sự tranh luận này,<br>Về huyết thống thọ sanh.</p>
 <p class="viet">Bhāradvāja nói:<br>“Chính do sự thọ sanh”.<br>Con nói: “Do hành động,<br>Mới thành Bà-la-môn”.</p>
@@ -53,6 +56,7 @@ Trong kệ mở đầu, Vāseṭṭha tự giới thiệu: cả hai đều là b
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Lời thỉnh cầu - MN98 7</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘चक्खुं लोके समुप्पन्‍नं, मयं पुच्छाम गोतमं। जातिया ब्राह्मणो होति, उदाहु भवति कम्मुना। अजानतं नो पब्रूहि, यथा जानेमु ब्राह्मण’’न्ति॥</p>
 <p class="pali">Cakkhuṁ loke samuppannaṁ, mayaṁ pucchāma gotamaṁ; Jātiyā brāhmaṇo hoti, udāhu bhavati kammunā; Ajānataṁ no pabrūhi, yathā jānemu brāhmaṇan”ti.</p>
 <p class="viet">Chúng con đến hỏi Ngài,<br>Bậc Pháp nhãn thế gian,<br>Bà-la-môn do sanh,<br>Hay chính do hành động?<br>Chúng con không được biết,<br>Hãy nói chúng con biết.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn98/pli/ms" target="_blank" rel="noopener">mn98:7.23–7.28</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn98/vi/minh_chau" target="_blank" rel="noopener">mn98/vi/minh_chau</a>)</span>
@@ -63,6 +67,7 @@ Trong kệ mở đầu, Vāseṭṭha tự giới thiệu: cả hai đều là b
 Đức Phật không trả lời thẳng "có" hay "không", mà dẫn người hỏi đi từ sinh học. Ngài hứa giảng "thuận thứ và như thật" sự phân loại của muôn loài: ở cỏ cây và loài vật, mỗi loài quả thật có *tướng do thọ sanh* (liṅgaṁ jātimayaṁ) riêng, nên "do sanh, có dị loại". Khuôn này lặp lại y hệt cho sáu nhóm; dưới đây trích vế mở đầu (cỏ và cây) làm mẫu.
 
 <div class="kinh"><div class="kinh-head">Khuôn: phân loại do thọ sanh - MN98 8</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘तेसं वो अहं ब्यक्खिस्सं, (वासेट्ठाति भगवा) अनुपुब्बं यथातथं। जातिविभङ्गं पाणानं, अञ्‍ञमञ्‍ञाहि जातियो॥ ‘‘तिणरुक्खेपि जानाथ, न चापि पटिजानरे। लिङ्गं जातिमयं तेसं, अञ्‍ञमञ्‍ञा हि जातियो॥</p>
 <p class="pali">“Tesaṁ vo ahaṁ byakkhissaṁ, (vāseṭṭhāti bhagavā) Anupubbaṁ yathātathaṁ; Jātivibhaṅgaṁ pāṇānaṁ, Aññamaññāhi jātiyo. Tiṇarukkhepi jānātha, na cāpi paṭijānare; Liṅgaṁ jātimayaṁ tesaṁ, aññamaññā hi jātiyo.</p>
 <p class="viet">Này Ông Vasettha,<br>Ta trả lời cho Ông,<br>Thuận thứ và như thật,<br>Sự phân loại do sanh,<br>Của các loại hữu tình,<br>Chính do sự sanh đẻ,<br>Do sanh, có dị loại.</p>
 <p class="viet">Hãy xem cỏ và cây,<br>Dầu chúng không nhận thức,<br>Chúng có tướng thọ sanh,<br>Do sanh, có dị loại.</p>
@@ -98,6 +103,7 @@ Các loại chim có cánh bay trên trời. (Khung trích ở trên.)
 Đến đây Đức Phật lật ngược: ở muôn loài thì "tướng do sanh" là thật, nhưng ở loài người thì *không có* một tướng do sanh nào như thế. Ngài kê một loạt bộ phận thân thể — tóc, tai, mắt, miệng, mũi, môi, mày, cổ, nách, bụng, lưng, ngực, vú, tay, chân, ngón, móng, cổ chân, vế, cho tới sắc da và giọng tiếng — và khẳng định: chẳng chỗ nào trên thân người làm nên "nòi Bà-la-môn" như cái sừng làm nên con bò. Khác biệt giữa người với người chỉ là *tùy danh xưng* — cách gọi quy ước.
 
 <div class="kinh"><div class="kinh-head">Thân người không có tướng nòi - MN98 9</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘यथा एतासु जातीसु, लिङ्गं जातिमयं पुथु। एवं नत्थि मनुस्सेसु, लिङ्गं जातिमयं पुथु॥ ‘‘न केसेहि न सीसेहि, न कण्णेहि न अक्खीहि। न मुखेन न नासाय, न ओट्ठेहि भमूहि वा॥ ‘‘न गीवाय न अंसेहि, न उदरेन न पिट्ठिया। न सोणिया न उरसा, न सम्बाधे न मेथुने ॥ ‘‘न हत्थेहि न पादेहि, नङ्गुलीहि नखेहि वा। न जङ्घाहि न ऊरूहि, न वण्णेन सरेन वा। लिङ्गं जातिमयं नेव, यथा अञ्‍ञासु जातिसु॥ ‘‘पच्‍चत्तञ्‍च सरीरेसु, मनुस्सेस्वेतं न विज्‍जति। वोकारञ्‍च मनुस्सेसु, समञ्‍ञाय पवुच्‍चति॥</p>
 <p class="pali">Yathā etāsu jātīsu, liṅgaṁ jātimayaṁ puthu; Evaṁ natthi manussesu, liṅgaṁ jātimayaṁ puthu. Na kesehi na sīsehi, na kaṇṇehi na akkhīhi; Na mukhena na nāsāya, na oṭṭhehi bhamūhi vā. Na gīvāya na aṁsehi, na udarena na piṭṭhiyā; Na soṇiyā na urasā, na sambādhe na methune. Na hatthehi na pādehi, naṅgulīhi nakhehi vā; Na jaṅghāhi na ūrūhi, na vaṇṇena sarena vā; Liṅgaṁ jātimayaṁ neva, yathā aññāsu jātisu. Paccattañca sarīresu, manussesvetaṁ na vijjati; Vokārañca manussesu, samaññāya pavuccati.</p>
 <p class="viet">Tùy theo sự thọ sanh,<br>Chúng có tướng tùy sanh.<br>Trong thế giới loài Người,<br>Tướng sanh không có nhiều.</p>
 <p class="viet">Không ở đầu mái tóc,<br>Không ở tai, ở mắt,<br>Không ở miệng, ở mũi,<br>Không ở môi, ở mày,<br>Không ở cổ, ở nách,<br>Không ở bụng, ở lưng,<br>Không ở ngực, ở vú,<br>Không âm hộ, hành dâm.</p>
@@ -111,6 +117,7 @@ Các loại chim có cánh bay trên trời. (Khung trích ở trên.)
 Nếu thân thể không định ra Bà-la-môn, thì cái gì? Đức Phật chỉ ra: con người được phân biệt bằng *việc họ làm*. Ngài lần lượt gọi tên tám hạng theo nghề — và mỗi lần đều kết "không phải Bà-la-môn". Khuôn lặp tám lần; trích vế đầu (người chăn bò, làm ruộng) làm mẫu.
 
 <div class="kinh"><div class="kinh-head">Khuôn: sống bằng nghề gì - MN98 10</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘यो हि कोचि मनुस्सेसु, गोरक्खं उपजीवति। एवं वासेट्ठ जानाहि, कस्सको सो न ब्राह्मणो॥</p>
 <p class="pali">Yo hi koci manussesu, gorakkhaṁ upajīvati; Evaṁ vāseṭṭha jānāhi, kassako so na brāhmaṇo.</p>
 <p class="viet">Ðối người tự sinh sống.<br>Chăn bò, lo ruộng đất,<br>Vasettha hãy biết,<br>Kẻ ấy là nông phu,<br>Không phải Bà-la-môn.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn98/pli/ms" target="_blank" rel="noopener">mn98:10.1–10.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn98/vi/minh_chau" target="_blank" rel="noopener">mn98/vi/minh_chau</a>)</span>
@@ -148,9 +155,10 @@ Ai thọ hưởng làng mạc, quốc độ — là vua chúa. (Khung trích ở
 
 ## Khuôn chung: các hạng được Phật gọi là Bà-la-môn chân chính
 
-Sau khi phủ nhận huyết thống, Đức Phật mới dựng lại nghĩa đích thực của chữ *brāhmaṇa*. Ngài tuyên bố: không gọi ai là Bà-la-môn chỉ vì sinh ra từ bụng mẹ nào; kẻ còn sở hữu, còn bám víu thì chỉ là người "được xưng là ngài" (*bhovādi*). Người *không còn gì, không nắm giữ gì* mới được Ngài gọi là Bà-la-môn. Rồi Ngài trải một loạt kệ, mỗi kệ một phẩm chất của bậc đã giải thoát, đều kết bằng điệp khúc "Kẻ ấy Ta mới gọi, Chánh danh Bà-la-môn" — tất cả hai mươi tám hạng. Đây chính là phẩm *Brāhmaṇavagga* song hành với Kinh Pháp Cú (Dhp 383–423). Trích vế đầu làm khung:
+Sau khi phủ nhận huyết thống, Đức Phật mới dựng lại nghĩa đích thực của chữ *brāhmaṇa*. Ngài tuyên bố: không gọi ai là Bà-la-môn chỉ vì sinh ra từ bụng mẹ nào; kẻ còn sở hữu, còn bám víu thì chỉ là người "được xưng là ngài" (<span class="deva" lang="pi-Deva">भोवादि</span> *bhovādi*). Người *không còn gì, không nắm giữ gì* mới được Ngài gọi là Bà-la-môn. Rồi Ngài trải một loạt kệ, mỗi kệ một phẩm chất của bậc đã giải thoát, đều kết bằng điệp khúc "Kẻ ấy Ta mới gọi, Chánh danh Bà-la-môn" — tất cả hai mươi tám hạng. Đây chính là phẩm <span class="deva" lang="pi-Deva">ब्राह्मणवग्ग</span> *Brāhmaṇavagga* song hành với Kinh Pháp Cú (Dhp 383–423). Trích vế đầu làm khung:
 
 <div class="kinh"><div class="kinh-head">Khung: thế nào là Bà-la-môn - MN98 11</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘न चाहं ब्राह्मणं ब्रूमि, योनिजं मत्तिसम्भवं। भोवादि नाम सो होति, सचे होति सकिञ्‍चनो। अकिञ्‍चनं अनादानं, तमहं ब्रूमि ब्राह्मणं॥</p>
 <p class="pali">Na cāhaṁ brāhmaṇaṁ brūmi, yonijaṁ mattisambhavaṁ; Bhovādi nāma so hoti, sace hoti sakiñcano; Akiñcanaṁ anādānaṁ, tamahaṁ brūmi brāhmaṇaṁ.</p>
 <p class="viet">Và Ta không có gọi,<br>Kẻ ấy Bà-la-môn.<br>Chỉ vì do thọ sanh,<br>Dầu vị ấy cao sang,<br>Dầu vị ấy giàu có,<br>Nhưng còn ham thế lợi.</p>
 <p class="viet">Không tham lam thế lợi,<br>Không chấp thủ sở hữu,<br>Kẻ ấy Ta mới gọi,<br>Chánh danh Bà-la-môn.</p>
@@ -162,6 +170,7 @@ Sau khi phủ nhận huyết thống, Đức Phật mới dựng lại nghĩa đ
 Nhẫn nhục trước nhiếc mắng, đánh trói mà không sân:
 
 <div class="kinh"><div class="kinh-head">Nhẫn lực - MN98 11</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘अक्‍कोसं वधबन्धञ्‍च, अदुट्ठो यो तितिक्खति। खन्तीबलं बलानीकं, तमहं ब्रूमि ब्राह्मणं॥</p>
 <p class="pali">Akkosaṁ vadhabandhañca, aduṭṭho yo titikkhati; Khantībalaṁ balānīkaṁ, tamahaṁ brūmi brāhmaṇaṁ.</p>
 <p class="viet">Ai không lỗi, chịu đựng,<br>Nhiếc mắng cùng đánh trói,<br>Trang bị với nhẫn lực,<br>Kẻ ấy Ta mới gọi,<br>Chánh danh Bà-la-môn.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn98/pli/ms" target="_blank" rel="noopener">mn98:11.15–11.18</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn98/vi/minh_chau" target="_blank" rel="noopener">mn98/vi/minh_chau</a>)</span>
@@ -170,6 +179,7 @@ Nhẫn nhục trước nhiếc mắng, đánh trói mà không sân:
 Không dính dục vọng như nước trượt khỏi lá sen:
 
 <div class="kinh"><div class="kinh-head">Như nước trên lá sen - MN98 11</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘वारिपोक्खरपत्तेव, आरग्गेरिव सासपो। यो न लिम्पति कामेसु, तमहं ब्रूमि ब्राह्मणं॥</p>
 <p class="pali">Vāripokkharapatteva, āraggeriva sāsapo; Yo na limpati kāmesu, tamahaṁ brūmi brāhmaṇaṁ.</p>
 <p class="viet">Như nước trên lá sen,<br>Hột cải trên đỉnh nhọn,<br>Không tham luyến dục vọng,<br>Kẻ ấy Ta mới gọi,<br>Chánh danh Bà-la-môn.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn98/pli/ms" target="_blank" rel="noopener">mn98:11.23–11.26</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn98/vi/minh_chau" target="_blank" rel="noopener">mn98/vi/minh_chau</a>)</span>
@@ -178,6 +188,7 @@ Không dính dục vọng như nước trượt khỏi lá sen:
 Thanh tịnh, sáng như trăng, đoạn hết hỷ và hữu:
 
 <div class="kinh"><div class="kinh-head">Sáng như trăng - MN98 11</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘चन्दं व विमलं सुद्धं, विप्पसन्‍नं अनाविलं। नन्दीभवपरिक्खीणं, तमहं ब्रूमि ब्राह्मणं॥</p>
 <p class="pali">Candaṁ va vimalaṁ suddhaṁ, vippasannaṁ anāvilaṁ; Nandībhavaparikkhīṇaṁ, tamahaṁ brūmi brāhmaṇaṁ.</p>
 <p class="viet">Ai không uế, thanh tịnh,<br>Không gợn, sáng như trăng,<br>Hỷ, hữu được đoạn trừ,<br>Kẻ ấy Ta mới gọi,<br>Chánh danh Bà-la-môn.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn98/pli/ms" target="_blank" rel="noopener">mn98:11.71–11.74</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn98/vi/minh_chau" target="_blank" rel="noopener">mn98/vi/minh_chau</a>)</span>
@@ -225,6 +236,7 @@ Hai mươi tám vế, theo đúng thứ tự kệ (SC 38–65), mỗi vế một
 Chốt lại cuộc tranh luận, Đức Phật nói thẳng: "tên" và "gia tộc" chỉ là *tục danh, thông danh* (samaññā) — do thế gian thỏa thuận đặt ra chỗ này chỗ kia. Cái tà kiến "Bà-la-môn do sanh" là chấp trước lâu đời của kẻ không hiểu. Sự thật là *do hành động* (kamma): cũng một chữ "do nghiệp" ấy mà thành Bà-la-môn hay phi Bà-la-môn, thành nông phu, công thợ, lái buôn, nô bộc, ăn trộm, nhà binh, tế quan hay vua chúa.
 
 <div class="kinh"><div class="kinh-head">Chỉ là tục danh - MN98 12</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘समञ्‍ञा हेसा लोकस्मिं, नामगोत्तं पकप्पितं। सम्मुच्‍चा समुदागतं, तत्थ तत्थ पकप्पितं॥ ‘‘दीघरत्तानुसयितं, दिट्ठिगतमजानतं। अजानन्ता नो पब्रुन्ति, जातिया होति ब्राह्मणो॥ ‘‘न जच्‍चा ब्राह्मणो होति, न जच्‍चा होति अब्राह्मणो। कम्मुना ब्राह्मणो होति, कम्मुना होति अब्राह्मणो</p>
 <p class="pali">Samaññā hesā lokasmiṁ, nāmagottaṁ pakappitaṁ; Sammuccā samudāgataṁ, tattha tattha pakappitaṁ. Dīgharattānusayitaṁ, diṭṭhigatamajānataṁ; Ajānantā no pabrunti, jātiyā hoti brāhmaṇo. Na jaccā brāhmaṇo hoti, na jaccā hoti abrāhmaṇo; Kammunā brāhmaṇo hoti, kammunā hoti abrāhmaṇo.</p>
 <p class="viet">Ðiều thế giới cho gọi,<br>Là “tên” và “gia tộc”,<br>Chỉ tục danh, thông danh,<br>Danh từ khởi nhiều chỗ.</p>
 <p class="viet">Ðã lâu đời chấp trước,<br>Tà kiến của kẻ ngu,<br>Kẻ ngu tự tuyên bố,<br>Bà-la-môn do sanh.</p>
@@ -238,6 +250,7 @@ Chốt lại cuộc tranh luận, Đức Phật nói thẳng: "tên" và "gia t�
 Vì sao "do nghiệp"? Vì kẻ trí thấy hành động *như thật*, thấy [lý duyên khởi](/tra-cuu/duyen-khoi/) và biết rõ [nghiệp](/tra-cuu/nghiep/) dị thục. Đức Phật khép bài giảng bằng ảnh dụ cô đọng: nghiệp kéo thế gian đi "như trục xe quay bánh". Và con đường thành Bà-la-môn tối thượng không nằm ở dòng máu mà ở *khổ hạnh, Phạm hạnh, tiết chế, chế ngự* — kẻ thành tựu ba minh, an tịnh, dứt tái sanh mới là bậc mà cả Phạm thiên lẫn [Thiên chủ Sakka](/tra-cuu/sakka/) phải nhận biết.
 
 <div class="kinh"><div class="kinh-head">Do nghiệp mà luân chuyển - MN98 13</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘एवमेतं यथाभूतं, कम्मं पस्सन्ति पण्डिता। पटिच्‍चसमुप्पाददस्सा, कम्मविपाककोविदा॥ ‘‘कम्मुना वत्तति लोको, कम्मुना वत्तति पजा। कम्मनिबन्धना सत्ता, रथस्साणीव यायतो॥ ‘‘तपेन ब्रह्मचरियेन, संयमेन दमेन च। एतेन ब्राह्मणो होति, एतं ब्राह्मणमुत्तमं॥ ‘‘तीहि विज्‍जाहि सम्पन्‍नो, सन्तो खीणपुनब्भवो। एवं वासेट्ठ जानाहि, ब्रह्मा सक्‍को विजानत’’न्ति॥</p>
 <p class="pali">Evametaṁ yathābhūtaṁ, kammaṁ passanti paṇḍitā; Paṭiccasamuppādadassā, kammavipākakovidā. Kammunā vattati loko, kammunā vattati pajā; Kammanibandhanā sattā, rathassāṇīva yāyato. Tapena brahmacariyena, saṁyamena damena ca; Etena brāhmaṇo hoti, etaṁ brāhmaṇamuttamaṁ. Tīhi vijjāhi sampanno, santo khīṇapunabbhavo; Evaṁ vāseṭṭha jānāhi, brahmā sakko vijānatan”ti.</p>
 <p class="viet">Kẻ trí thấy hành động,<br>Như thật là như vậy.<br>Thấy rõ lý duyên khởi,<br>Biết rõ nghiệp dị thục.</p>
 <p class="viet">Do nghiệp, đời luân chuyển<br>Do nghiệp, người luân hồi.<br>Nghiệp trói buộc chúng sanh,<br>Như trục xe quay bánh.</p>
@@ -251,6 +264,7 @@ Vì sao "do nghiệp"? Vì kẻ trí thấy hành động *như thật*, thấy 
 Nghe trọn bài kệ, hai thanh niên thốt lên lời tán thán quen thuộc — như người dựng lại vật bị quăng ngã, phơi bày vật bị che kín, chỉ đường cho kẻ lạc hướng, cầm đèn vào chỗ tối — rồi xin quy y Phật, Pháp, Tăng và được nhận làm cư sĩ trọn đời.
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MN98 14</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">एवं वुत्ते, वासेट्ठभारद्वाजा माणवा भगवन्तं एतदवोचुं – ‘‘अभिक्‍कन्तं, भो गोतम, अभिक्‍कन्तं, भो गोतम! सेय्यथापि, भो गोतम, निक्‍कुज्‍जितं वा उक्‍कुज्‍जेय्य, पटिच्छन्‍नं वा विवरेय्य, मूळ्हस्स वा मग्गं आचिक्खेय्य, अन्धकारे वा तेलपज्‍जोतं धारेय्य – चक्खुमन्तो रूपानि दक्खन्तीति – एवमेवं भोता गोतमेन अनेकपरियायेन धम्मो पकासितो। एते मयं भवन्तं गोतमं सरणं गच्छाम धम्मञ्‍च भिक्खुसङ्घञ्‍च। उपासके नो भवं गोतमो धारेतु अज्‍जतग्गे पाणुपेतं सरणं गते’’ति।</p>
 <p class="pali">Evaṁ vutte, vāseṭṭhabhāradvājā māṇavā bhagavantaṁ etadavocuṁ: “abhikkantaṁ, bho gotama, abhikkantaṁ, bho gotama. Seyyathāpi, bho gotama, nikkujjitaṁ vā ukkujjeyya, paṭicchannaṁ vā vivareyya, mūḷhassa vā maggaṁ ācikkheyya, andhakāre vā telapajjotaṁ dhāreyya ‘cakkhumanto rūpāni dakkhantī’ti; evamevaṁ bhotā gotamena anekapariyāyena dhammo pakāsito. Ete mayaṁ bhavantaṁ gotamaṁ saraṇaṁ gacchāma dhammañca bhikkhusaṅghañca. Upāsake no bhavaṁ gotamo dhāretu ajjatagge pāṇupetaṁ saraṇaṁ gate”ti.</p>
 <p class="viet">Khi được nghe nói vậy, hai thanh niên Bà-la-môn Vasettha và Bhāradvāja bạch Thế Tôn</p>
 <p class="viet">—Thật vi diệu thay, tôn giả Gotama ! Thật vi diệu thay, Tôn giả Gotama ! Như người dựng đứng lại những gì bị quăng ngã xuống, phơi bày ra những gì bị che kín, chỉ đường cho người bị lạc hướng, đem đèn sáng vào trong bóng tối để những ai có mắt có thể thấy sắc; cũng vậy, Chánh pháp đã được Thế Tôn dùng nhiều phương tiện trình bày, giải thích. Thưa Tôn giả Gotama , nay con xin quy y Tôn giả Gotama , quy y Pháp và quy y chúng Tỷ-kheo. Mong Tôn giả Gotama nhận chúng con làm cư sĩ, từ nay cho đến mạng chung, chúng con trọn đời quy ngưỡng.</p>
@@ -259,16 +273,16 @@ Nghe trọn bài kệ, hai thanh niên thốt lên lời tán thán quen thuộc
 
 ## Giải thích
 
-**Vì sao Đức Phật đi vòng qua cỏ cây và muông thú?** Ngài hứa giảng "thuận thứ" (anupubbaṁ) — tức theo lớp lang. Trước hết thừa nhận một sự thật ai cũng thấy: giữa các loài sinh vật, "tướng do sanh" (liṅgaṁ jātimayaṁ) là có thật — con cá khác con chim, cây cọ khác cây dừa, không cần ai xác nhận cũng phân biệt được. Nhưng chính khi đặt loài người cạnh muông thú, điểm gãy lộ ra: trên thân người *không* có một dấu hiệu sinh học nào tương ứng để tách "nòi Bà-la-môn" khỏi "nòi" khác. Vậy cái "giai cấp" ấy không nằm trong máu thịt — nó chỉ là *samaññā*, danh xưng quy ước. Theo Chú giải (Papañcasūdanī), đây là cách Ngài "chặn đứng quan điểm của Bhāradvāja" trước khi dựng lại định nghĩa mới.
+**Vì sao Đức Phật đi vòng qua cỏ cây và muông thú?** Ngài hứa giảng "thuận thứ" (anupubbaṁ) — tức theo lớp lang. Trước hết thừa nhận một sự thật ai cũng thấy: giữa các loài sinh vật, "tướng do sanh" (liṅgaṁ jātimayaṁ) là có thật — con cá khác con chim, cây cọ khác cây dừa, không cần ai xác nhận cũng phân biệt được. Nhưng chính khi đặt loài người cạnh muông thú, điểm gãy lộ ra: trên thân người *không* có một dấu hiệu sinh học nào tương ứng để tách "nòi Bà-la-môn" khỏi "nòi" khác. Vậy cái "giai cấp" ấy không nằm trong máu thịt — nó chỉ là <span class="deva" lang="pi-Deva">समञ्ञा</span> *samaññā*, danh xưng quy ước. Theo Chú giải (Papañcasūdanī), đây là cách Ngài "chặn đứng quan điểm của Bhāradvāja" trước khi dựng lại định nghĩa mới.
 
 **"Do hành động" nghĩa là gì?** Dễ hiểu lầm rằng Đức Phật chỉ nói về nghề nghiệp. Thực ra kinh có hai lớp. Lớp thứ nhất (tám nghề) cho thấy ngay trong đời sống thế tục, người ta vẫn được gọi tên theo *việc làm* chứ không theo dòng dõi — một người sinh nhà Bà-la-môn mà đi buôn thì là thương nhân. Lớp thứ hai, cũng là lớp cốt tủy: chữ "Bà-la-môn" chân chính được chuyển hẳn sang nghĩa đạo đức – giải thoát. Hai mươi tám vế không mô tả một giai cấp mà mô tả một bậc *đã đoạn tận phiền não* — nói cách khác, chính là vị A-la-hán. Vì thế "kamma" ở đây vừa là hành vi hằng ngày vừa là nghiệp thiện trong ý nghĩa tu tập (khổ hạnh, Phạm hạnh, tiết chế, chế ngự) đưa đến ba minh.
 
-**Một lưu ý về bản dịch.** Bản Việt của HT. Thích Minh Châu dịch *tiêu đề* kinh là "Kinh Vāsaṭṭha" (một chữ ā), còn tên Pāḷi chuẩn là *Vāseṭṭhasutta*; trong thân kệ, danh xưng nhân vật được phiên là "Vasettha". Bài này giữ nguyên chữ của bản dịch trong các khối trích, và dùng "Vāseṭṭha" ở phần diễn giải.
+**Một lưu ý về bản dịch.** Bản Việt của HT. Thích Minh Châu dịch *tiêu đề* kinh là "Kinh Vāsaṭṭha" (một chữ ā), còn tên Pāḷi chuẩn là <span class="deva" lang="pi-Deva">वासेट्ठसुत्त</span> *Vāseṭṭhasutta*; trong thân kệ, danh xưng nhân vật được phiên là "Vasettha". Bài này giữ nguyên chữ của bản dịch trong các khối trích, và dùng "Vāseṭṭha" ở phần diễn giải.
 
 ## Đối chiếu các tạng
 
-- **Bản Pāḷi trùng khớp:** Toàn bộ kinh này xuất hiện lần thứ hai trong Tiểu Bộ, tại [Kinh Tập — Snp 3.9 *Vāseṭṭhasutta*](https://suttacentral.net/snp3.9/pli/ms) (cùng tên, cùng các bài kệ). Đây là trường hợp một bản kinh nằm ở hai bộ; bài này **chưa đối chiếu** chi tiết từng câu vì Snp nằm ngoài kho tư liệu đang dùng.
-- **Phần kệ "Chánh danh Bà-la-môn" (§11):** song hành với phẩm *Brāhmaṇavagga* của Kinh Pháp Cú ([Dhp 383–423](https://suttacentral.net/dhp383-423/pli/ms)) và các bản Pháp Cú Hán tạng (T210 phẩm 35, T212 phẩm 34, T213 phẩm 33), bản Gāndhārī và Sanskrit Udānavarga 33. **Chưa đối chiếu** chi tiết.
+- **Bản Pāḷi trùng khớp:** Toàn bộ kinh này xuất hiện lần thứ hai trong Tiểu Bộ, tại [Kinh Tập — Snp 3.9 <span class="deva" lang="pi-Deva">वासेट्ठसुत्त</span> *Vāseṭṭhasutta*](https://suttacentral.net/snp3.9/pli/ms) (cùng tên, cùng các bài kệ). Đây là trường hợp một bản kinh nằm ở hai bộ; bài này **chưa đối chiếu** chi tiết từng câu vì Snp nằm ngoài kho tư liệu đang dùng.
+- **Phần kệ "Chánh danh Bà-la-môn" (§11):** song hành với phẩm <span class="deva" lang="pi-Deva">ब्राह्मणवग्ग</span> *Brāhmaṇavagga* của Kinh Pháp Cú ([Dhp 383–423](https://suttacentral.net/dhp383-423/pli/ms)) và các bản Pháp Cú Hán tạng (T210 phẩm 35, T212 phẩm 34, T213 phẩm 33), bản Gāndhārī và Sanskrit Udānavarga 33. **Chưa đối chiếu** chi tiết.
 - **Không có bản Trung A-hàm (Hán tạng) tương đương** riêng cho MN98 trong danh mục SuttaCentral, nên bài này không có mục song tạng Pāḷi–Hán.
 
 ## Tra cứu trong bài
