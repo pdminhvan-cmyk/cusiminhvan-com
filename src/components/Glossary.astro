@@ -1,0 +1,41 @@
+---
+// Danh sách tra cứu dùng chung: /tra-cuu/ (tất cả) và /tra-cuu/nhom/<nhom>/ (lọc theo nhóm)
+import { getCollection } from 'astro:content';
+import { TYPES, GROUPS } from '../lib/glossary';
+interface Props { only?: string[]; current?: string }
+const { only, current } = Astro.props;
+const entries = await getCollection('reference');
+const has = (e, k) => e.data.type === k || (e.data.types || []).includes(k);
+const shown = TYPES.filter((t) => !only || only.includes(t.key));
+const byType = (k) => entries.filter((e) => has(e, k)).sort((a, b) => a.data.term.localeCompare(b.data.term, 'vi'));
+const groups = GROUPS.filter((g) => entries.some((e) => g.types.some((k) => has(e, k))));
+---
+<input id="q" type="text" placeholder="Gõ để lọc nhanh…" style="width:100%;padding:11px 14px;border:1px solid var(--border,#ccc);border-radius:8px;font-size:1rem;margin-bottom:8px" oninput="filterGlossary(this.value)" />
+<div class="filter" style="margin-bottom:10px">
+  <a href="/tra-cuu/" class={!current ? 'active' : ''}>Tất cả</a>
+  {groups.map((g) => <a href={`/tra-cuu/nhom/${g.slug}/`} class={current === g.slug ? 'active' : ''}>{g.icon} {g.label}</a>)}
+</div>
+{shown.map((t) => {
+  const items = byType(t.key);
+  if (!items.length) return null;
+  return (
+    <div class="gloss-section" id={t.key} style="margin-top:28px">
+      <h3 style="border-bottom:2px solid var(--accent,#c9a86a);padding-bottom:6px">{t.icon} {t.label} <span class="sub" style="font-weight:400">({items.length})</span></h3>
+      {items.map((e) => (
+        <div class="gloss-item" data-term={`${e.data.term} ${e.data.summary}`.toLowerCase()} style="border-bottom:1px solid var(--border,#eee);padding:.9rem 0">
+          <a href={`/tra-cuu/${e.slug}/`} style="font-weight:700;color:var(--accent-deep,#6b4f2a)">{e.data.term} </a>
+          <p style="margin:.3rem 0 0;color:var(--fg-soft,#555)">{e.data.summary}</p>
+        </div>
+      ))}
+    </div>
+  );
+})}
+<p id="noresult" class="sub" style="display:none;text-align:center;margin-top:20px">Không tìm thấy mục phù hợp.</p>
+<script is:inline>
+  function filterGlossary(q){
+    q=(q||'').trim().toLowerCase(); let any=false;
+    document.querySelectorAll('.gloss-item').forEach(el=>{ const ok=!q||el.dataset.term.includes(q); el.style.display=ok?'':'none'; if(ok)any=true; });
+    document.querySelectorAll('.gloss-section').forEach(sec=>{ const vis=[...sec.querySelectorAll('.gloss-item')].some(el=>el.style.display!=='none'); sec.style.display=vis?'':'none'; });
+    document.getElementById('noresult').style.display=any?'none':'';
+  }
+</script>

@@ -6,17 +6,18 @@ import { getCollection } from 'astro:content';
 
 const posts = (await getCollection('blog', ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const allPosts = posts; const CUR = '';
 ---
 <BaseLayout title="Bài viết" description="Luận giải Phật học, tu tập và kinh điển tại thư viện Khất Sĩ.">
   <section class="section container">
     <div class="section-head">
       <div class="eyebrow">Thư viện</div>
       <h2>Tất cả bài viết</h2>
-      <p class="sub">Tam Tạng Thánh Điển · Kiến thức bổ trợ · Video chia sẻ</p>
+      <p class="sub">Tam Tạng Thánh Điển · Kiến thức bổ trợ</p>
     </div>
     <div class="filter">
       <a href="/blog" class="active">Tất cả</a>
-      {categories.map((c) => <a href={`/blog/category/${c.slug}/`}>{c.name}</a>)}
+      {categories.filter((c) => c.slug === CUR || allPosts.some((p) => p.data.category === c.slug)).map((c) => <a href={`/blog/category/${c.slug}/`}>{c.name}</a>)}
     </div>
     {posts.length > 0 ? (
       <div class="post-cards">
