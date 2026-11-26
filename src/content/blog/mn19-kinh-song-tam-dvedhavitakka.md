@@ -21,26 +21,28 @@ draft: false
 Kinh này không có người thứ ba đến hỏi, không có câu chuyện dẫn nhập. Thế Tôn đang trú tại rừng Kỳ-đà (Jetavana), tinh xá ông [Cấp Cô Độc](/tra-cuu/anathapindika/) (Anāthapiṇḍika) ở thành Xá-vệ, chủ động gọi chúng Tỷ-kheo và kể lại một **đoạn tự truyện hiếm hoi**: những gì xảy ra trong tâm Ngài *khi còn là Bồ-tát*, trước ngày thành đạo.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN19 1</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">एवं मे सुतं – एकं समयं भगवा सावत्थियं विहरति जेतवने अनाथपिण्डिकस्स आरामे। तत्र खो भगवा भिक्खू आमन्तेसि – ‘‘भिक्खवो’’ति। ‘‘भदन्ते’’ति ते भिक्खू भगवतो पच्‍चस्सोसुं। भगवा एतदवोच</p>
 <p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme. Tatra kho bhagavā bhikkhū āmantesi: “bhikkhavo”ti. “Bhadante”ti te bhikkhū bhagavato paccassosuṁ. Bhagavā etadavoca:</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Thế Tôn ở Sāvatthi (Xá-vệ), tại Jetavana (Kỳ-đà Lâm), vườn ông Anāthapiṇḍika (Cấp Cô Ðộc). Tại đây, Thế Tôn gọi các Tỷ-kheo: “Chư Tỷ-kheo”.:” Thưa vâng”, các Tỷ-kheo ấy vâng đáp Thế Tôn. Thế Tôn thuyết giảng như sau</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn19/pli/ms" target="_blank" rel="noopener">mn19:1.1–1.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn19/vi/minh_chau" target="_blank" rel="noopener">mn19/vi/minh_chau</a>)</span>
 </div></div>
 
-Tên kinh — *Dvedhāvitakka* — ghép *dvedhā* ("hai phần, chia đôi") với *vitakka* ("[suy tầm](/tra-cuu/suy-tam/)", ý nghĩ) — nên HT. [Thích Minh Châu](/tra-cuu/thich-minh-chau/) dịch là **"Song tầm"** (hai loại suy tầm); Bhikkhu Sujato dịch *Two Kinds of Thought*. Theo Chú giải (Papañcasūdanī, bản Việt, tr. 426), "chia tầm ra làm hai phần" nghĩa là **chia thành hai nhóm**: nhóm bất thiện (dục–sân–hại) và nhóm thiện (xuất ly–vô sân–vô hại). Chú giải còn ghi rằng suốt sáu năm khổ hạnh, các suy tầm bất thiện của Bồ-tát "khởi lên nhanh chóng do xao lãng niệm", nên Ngài quyết định chia đôi và chế ngự chúng "giống như siết chặt cổ một con rắn hổ mang rồi tóm lấy nó" (Chú giải, tr. 426).
+Tên kinh — <span class="deva" lang="pi-Deva">द्वेधावितक्क</span> *Dvedhāvitakka* — ghép <span class="deva" lang="pi-Deva">द्वेधा</span> *dvedhā* ("hai phần, chia đôi") với *vitakka* ("[suy tầm](/tra-cuu/suy-tam/)", ý nghĩ) — nên HT. [Thích Minh Châu](/tra-cuu/thich-minh-chau/) dịch là **"Song tầm"** (hai loại suy tầm); Bhikkhu Sujato dịch *Two Kinds of Thought*. Theo Chú giải (Papañcasūdanī, bản Việt, tr. 426), "chia tầm ra làm hai phần" nghĩa là **chia thành hai nhóm**: nhóm bất thiện (dục–sân–hại) và nhóm thiện (xuất ly–vô sân–vô hại). Chú giải còn ghi rằng suốt sáu năm khổ hạnh, các suy tầm bất thiện của Bồ-tát "khởi lên nhanh chóng do xao lãng niệm", nên Ngài quyết định chia đôi và chế ngự chúng "giống như siết chặt cổ một con rắn hổ mang rồi tóm lấy nó" (Chú giải, tr. 426).
 
 ## Phân hai suy tầm
 
 Mở đầu bài pháp, Thế Tôn nêu ngay **phương pháp** đã dùng: chia mọi ý nghĩ thành hai phần để quan sát riêng. Đây là khung tư tưởng chi phối cả bài — mọi diễn tiến về sau đều nằm trong hai nhóm này.
 
 <div class="kinh"><div class="kinh-head">Chia hai suy tầm - MN19 2</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘पुब्बेव मे, भिक्खवे, सम्बोधा अनभिसम्बुद्धस्स बोधिसत्तस्सेव सतो एतदहोसि – ‘यंनूनाहं द्विधा कत्वा द्विधा कत्वा वितक्‍के विहरेय्य’न्ति। सो खो अहं, भिक्खवे, यो चायं कामवितक्‍को यो च ब्यापादवितक्‍को यो च विहिंसावितक्‍को – इमं एकं भागमकासिं; यो चायं नेक्खम्मवितक्‍को यो च अब्यापादवितक्‍को यो च अविहिंसावितक्‍को – इमं दुतियं भागमकासिं।</p>
 <p class="pali">“Pubbeva me, bhikkhave, sambodhā anabhisambuddhassa bodhisattasseva sato etadahosi: ‘yannūnāhaṁ dvidhā katvā dvidhā katvā vitakke vihareyyan’ti. So kho ahaṁ, bhikkhave, yo cāyaṁ kāmavitakko yo ca byāpādavitakko yo ca vihiṁsāvitakko— imaṁ ekaṁ bhāgamakāsiṁ; yo cāyaṁ nekkhammavitakko yo ca abyāpādavitakko yo ca avihiṁsāvitakko— imaṁ dutiyaṁ bhāgamakāsiṁ.</p>
 <p class="viet">Chư Tỷ-kheo, trước khi Ta giác ngộ, khi chưa thành Chánh Giác và còn là Bồ-tát, Ta suy nghĩ như sau: “Ta sống suy tư và chia hai suy tầm”. Chư Tỷ-kheo, phàm có dục tầm nào, sân tầm nào, hại tầm nào, Ta phân thành phần thứ nhất; phàm có ly dục tầm nào, vô sân tầm nào, vô hại tầm nào, Ta phân thành phần thứ hai.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn19/pli/ms" target="_blank" rel="noopener">mn19:2.1–2.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn19/vi/minh_chau" target="_blank" rel="noopener">mn19/vi/minh_chau</a>)</span>
 </div></div>
 
-- **Phần thứ nhất (bất thiện):** dục tầm (*kāmavitakka*), sân tầm (*byāpādavitakka*), hại tầm (*vihiṃsāvitakka*).
-- **Phần thứ hai (thiện):** ly dục tầm (*nekkhammavitakka*), vô sân tầm (*abyāpādavitakka*), vô hại tầm (*avihiṃsāvitakka*).
+- **Phần thứ nhất (bất thiện):** dục tầm (<span class="deva" lang="pi-Deva">कामवितक्क</span> *kāmavitakka*), sân tầm (<span class="deva" lang="pi-Deva">ब्यापादवितक्क</span> *byāpādavitakka*), hại tầm (<span class="deva" lang="pi-Deva">विहिंसावितक्क</span> *vihiṃsāvitakka*).
+- **Phần thứ hai (thiện):** ly dục tầm (*nekkhammavitakka*), vô sân tầm (<span class="deva" lang="pi-Deva">अब्यापादवितक्क</span> *abyāpādavitakka*), vô hại tầm (<span class="deva" lang="pi-Deva">अविहिंसावितक्क</span> *avihiṃsāvitakka*).
 
 <img src="/images/posts/mn19-song-tam-v1.webp" alt="Sơ đồ song tầm trong MN19: ba suy tầm bất thiện (dục, sân, hại) đối lại ba suy tầm thiện (ly dục, vô sân, vô hại), mỗi nhóm kèm hệ quả" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
@@ -53,6 +55,7 @@ Cả ba suy tầm bất thiện được xử lý theo **một khuôn chung ba n
 3. **Đoạn trừ:** cứ mỗi lần suy xét một nguy hại là suy tầm **biến mất**; nhờ vậy "tiếp tục trừ bỏ, xả ly và đoạn tận".
 
 <div class="kinh"><div class="kinh-head">Khuôn chung ba bất thiện tầm, vế dục tầm - MN19 3</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘तस्स मय्हं, भिक्खवे, एवं अप्पमत्तस्स आतापिनो पहितत्तस्स विहरतो उप्पज्‍जति कामवितक्‍को। सो एवं पजानामि – ‘उप्पन्‍नो खो मे अयं कामवितक्‍को। सो च खो अत्तब्याबाधायपि संवत्तति, परब्याबाधायपि संवत्तति, उभयब्याबाधायपि संवत्तति, पञ्‍ञानिरोधिको विघातपक्खिको अनिब्बानसंवत्तनिको’। ‘अत्तब्याबाधाय संवत्तती’तिपि मे, भिक्खवे, पटिसञ्‍चिक्खतो अब्भत्थं गच्छति; ‘परब्याबाधाय संवत्तती’तिपि मे, भिक्खवे, पटिसञ्‍चिक्खतो अब्भत्थं गच्छति; ‘उभयब्याबाधाय संवत्तती’तिपि मे, भिक्खवे, पटिसञ्‍चिक्खतो अब्भत्थं गच्छति; ‘पञ्‍ञानिरोधिको विघातपक्खिको अनिब्बानसंवत्तनिको’तिपि मे, भिक्खवे, पटिसञ्‍चिक्खतो अब्भत्थं गच्छति। सो खो अहं, भिक्खवे, उप्पन्‍नुप्पन्‍नं कामवितक्‍कं पजहमेव विनोदमेव ब्यन्तमेव नं अकासिं।</p>
 <p class="pali">Tassa mayhaṁ, bhikkhave, evaṁ appamattassa ātāpino pahitattassa viharato uppajjati kāmavitakko. So evaṁ pajānāmi: ‘uppanno kho me ayaṁ kāmavitakko. So ca kho attabyābādhāyapi saṁvattati, parabyābādhāyapi saṁvattati, ubhayabyābādhāyapi saṁvattati, paññānirodhiko vighātapakkhiko anibbānasaṁvattaniko’. ‘Attabyābādhāya saṁvattatī’tipi me, bhikkhave, paṭisañcikkhato abbhatthaṁ gacchati; ‘parabyābādhāya saṁvattatī’tipi me, bhikkhave, paṭisañcikkhato abbhatthaṁ gacchati; ‘ubhayabyābādhāya saṁvattatī’tipi me, bhikkhave, paṭisañcikkhato abbhatthaṁ gacchati; ‘paññānirodhiko vighātapakkhiko anibbānasaṁvattaniko’tipi me, bhikkhave, paṭisañcikkhato abbhatthaṁ gacchati. So kho ahaṁ, bhikkhave, uppannuppannaṁ kāmavitakkaṁ pajahameva vinodameva byantameva naṁ akāsiṁ.</p>
 <p class="viet">Chư Tỷ-kheo, rồi Ta sống không phóng dật, nhiệt tâm, tinh cần. Khi dục tầm khởi lên, Ta tuệ tri: “Dục tầm này khởi lên nơi Ta, và dục tầm này đưa đến tự hại, đưa đến hại người, đưa đến hại cả hai, diệt trí tuệ, dự phần vào phiền não, không đưa đến Niết-bàn”. Chư Tỷ-kheo, khi Ta suy tư: “Dục tầm này đưa đến tự hại”, dục tầm được biến mất, Chư Tỷ-kheo, khi Ta suy tư: “Dục tầm đưa đến hại người”, dục tầm được biến mất. Chư Tỷ-kheo, khi Ta suy tư: “Dục tầm đưa đến hại cả hai”, dục tầm được biến mất. Chư Tỷ-kheo, khi Ta suy tư: “Dục tầm diệt trí tuệ, dự phần vào phiền não, không đưa đến Niết-bàn”, dục tầm được biến mất. Chư Tỷ-kheo, như vậy Ta tiếp tục trừ bỏ, xả ly và đoạn tận dục tầm.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn19/pli/ms" target="_blank" rel="noopener">mn19:3.1–3.9</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn19/vi/minh_chau" target="_blank" rel="noopener">mn19/vi/minh_chau</a>)</span>
@@ -71,6 +74,7 @@ Cùng khuôn, đổi đối tượng sang **sân tầm** — ý nghĩ phối h�
 Cùng khuôn, đổi sang **hại tầm** — ý nghĩ muốn làm hại, gây tổn thương. Bản Việt gộp sân tầm và hại tầm vào một đoạn, nói đủ hại tầm làm mẫu:
 
 <div class="kinh"><div class="kinh-head">Sân tầm và hại tầm - MN19 4–5</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘तस्स मय्हं, भिक्खवे, एवं अप्पमत्तस्स आतापिनो पहितत्तस्स विहरतो उप्पज्‍जति ब्यापादवितक्‍को…पे॰… उप्पज्‍जति विहिंसावितक्‍को। सो एवं पजानामि – ‘उप्पन्‍नो खो मे अयं विहिंसावितक्‍को। सो च खो अत्तब्याबाधायपि संवत्तति, परब्याबाधायपि संवत्तति, उभयब्याबाधायपि संवत्तति, पञ्‍ञानिरोधिको विघातपक्खिको अनिब्बानसंवत्तनिको’। ‘अत्तब्याबाधाय संवत्तती’तिपि मे, भिक्खवे, पटिसञ्‍चिक्खतो अब्भत्थं गच्छति; ‘परब्याबाधाय संवत्तती’तिपि मे, भिक्खवे, पटिसञ्‍चिक्खतो अब्भत्थं गच्छति; ‘उभयब्याबाधाय संवत्तती’तिपि मे, भिक्खवे, पटिसञ्‍चिक्खतो अब्भत्थं गच्छति; ‘पञ्‍ञानिरोधिको विघातपक्खिको अनिब्बानसंवत्तनिको’तिपि मे, भिक्खवे, पटिसञ्‍चिक्खतो अब्भत्थं गच्छति। सो खो अहं, भिक्खवे, उप्पन्‍नुप्पन्‍नं विहिंसावितक्‍कं पजहमेव विनोदमेव ब्यन्तमेव नं अकासिं।</p>
 <p class="pali">Tassa mayhaṁ, bhikkhave, evaṁ appamattassa ātāpino pahitattassa viharato uppajjati byāpādavitakko …pe… uppajjati vihiṁsāvitakko. So evaṁ pajānāmi: ‘uppanno kho me ayaṁ vihiṁsāvitakko. So ca kho attabyābādhāyapi saṁvattati, parabyābādhāyapi saṁvattati, ubhayabyābādhāyapi saṁvattati, paññānirodhiko vighātapakkhiko anibbānasaṁvattaniko’. ‘Attabyābādhāya saṁvattatī’tipi me, bhikkhave, paṭisañcikkhato abbhatthaṁ gacchati; ‘parabyābādhāya saṁvattatī’tipi me, bhikkhave, paṭisañcikkhato abbhatthaṁ gacchati; ‘ubhayabyābādhāya saṁvattatī’tipi me, bhikkhave, paṭisañcikkhato abbhatthaṁ gacchati; ‘paññānirodhiko vighātapakkhiko anibbānasaṁvattaniko’tipi me, bhikkhave, paṭisañcikkhato abbhatthaṁ gacchati. So kho ahaṁ, bhikkhave, uppannuppannaṁ vihiṁsāvitakkaṁ pajahameva vinodameva byantameva naṁ akāsiṁ.</p>
 <p class="viet">Chư Tỷ-kheo, trong khi Ta sống không phóng dật, nhiệt tâm, tinh cần, sân tầm khởi lên … (như trên) … hại tầm khởi lên. Ta tuệ tri: “Hại tầm này khởi lên nơi Ta, và hại tầm này đưa đến tự hại, đưa đến hại người, đưa đến hại cả hai, diệt trí tuệ, dự phần vào phiền não, không đưa đến Niết-bàn”. Chư Tỷ-kheo, khi Ta suy tư: “Hại tầm này đưa đến tự hại” … “Hại tầm diệt trí tuệ, dự phần vào phiền não, không đưa đến Niết-bàn”, hại tầm biến mất. Chư Tỷ-kheo, như vậy Ta tiếp tục trừ bỏ, xả ly và đoạn tận hại tầm.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn19/pli/ms" target="_blank" rel="noopener">mn19:4-5.1–4-5.10</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn19/vi/minh_chau" target="_blank" rel="noopener">mn19/vi/minh_chau</a>)</span>
@@ -91,6 +95,7 @@ Sau khi nêu cách đoạn trừ, Thế Tôn rút ra **một quy luật của t�
 Để diễn tả việc **canh giữ nghiêm ngặt** nhóm bất thiện, Thế Tôn đưa ra ảnh dụ thứ nhất: cuối mùa mưa, sang thu, lúa đã trổ hạt — người chăn bò phải cầm roi đánh bò hai bên, chế ngự, ngăn chận, vì nếu bò ăn lúa người thì chủ sẽ bị chết, tù, đánh, trách (bốn nỗi sợ). Cũng vậy, Ngài thấy rõ **nguy hại – hạ liệt – uế nhiễm** của pháp bất thiện nên canh giữ tâm sát sao.
 
 <div class="kinh"><div class="kinh-head">Người chăn bò mùa lúa trổ - MN19 7</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">सेय्यथापि, भिक्खवे, वस्सानं पच्छिमे मासे सरदसमये किट्ठसम्बाधे गोपालको गावो रक्खेय्य। सो ता गावो ततो ततो दण्डेन आकोटेय्य पटिकोटेय्य सन्‍निरुन्धेय्य सन्‍निवारेय्य। तं किस्स हेतु? पस्सति हि सो, भिक्खवे, गोपालको ततोनिदानं वधं वा बन्धनं वा जानिं वा गरहं वा। एवमेव खो अहं, भिक्खवे, अद्दसं अकुसलानं धम्मानं आदीनवं ओकारं संकिलेसं, कुसलानं धम्मानं नेक्खम्मे आनिसंसं वोदानपक्खं।</p>
 <p class="pali">Seyyathāpi, bhikkhave, vassānaṁ pacchime māse saradasamaye kiṭṭhasambādhe gopālako gāvo rakkheyya. So tā gāvo tato tato daṇḍena ākoṭeyya paṭikoṭeyya sannirundheyya sannivāreyya. Taṁ kissa hetu? Passati hi so, bhikkhave, gopālako tatonidānaṁ vadhaṁ vā bandhanaṁ vā jāniṁ vā garahaṁ vā. Evameva kho ahaṁ, bhikkhave, addasaṁ akusalānaṁ dhammānaṁ ādīnavaṁ okāraṁ saṅkilesaṁ, kusalānaṁ dhammānaṁ nekkhamme ānisaṁsaṁ vodānapakkhaṁ.</p>
 <p class="viet">Chư Tỷ-kheo, ví như vào cuối tháng mùa mưa, về mùa thu, khi lúa đã trổ hạt, một người mục đồng chăn giữ bò, cầm roi đánh các con bò bên này, đánh bên kia, chế ngự chúng, ngăn chận chúng. Vì sao vậy? Chư Tỷ-kheo, vì người mục đồng thấy do nhân duyên này, đưa đến sự chết, sự tù tội, sự đánh đập hay sự trách móc. Chư Tỷ-kheo, cũng vậy, Ta đã thấy sự nguy hại, sự hạ liệt, sự uế nhiễm của các pháp bất thiện, và thấy sự viễn ly, sự lợi ích, sự thanh tịnh của các thiện pháp.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn19/pli/ms" target="_blank" rel="noopener">mn19:7.1–7.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn19/vi/minh_chau" target="_blank" rel="noopener">mn19/vi/minh_chau</a>)</span>
@@ -118,11 +123,11 @@ Vế mẫu đã trích ở trên. Theo Chú giải (tr. 428), ly dục tầm (v�
 
 ### 2. Vô sân tầm (*abyāpādavitakka*)
 
-Cùng khuôn, đổi sang **vô sân tầm** — ý nghĩ không giận dữ, lấy tâm từ (*mettā*) làm nền (Chú giải, tr. 426). Bản Việt nói gọn ("…như trên…") chung với vô hại tầm ở khối dưới. (Khung trích ở trên.)
+Cùng khuôn, đổi sang **vô sân tầm** — ý nghĩ không giận dữ, lấy tâm từ (<span class="deva" lang="pi-Deva">मेत्ता</span> *mettā*) làm nền (Chú giải, tr. 426). Bản Việt nói gọn ("…như trên…") chung với vô hại tầm ở khối dưới. (Khung trích ở trên.)
 
 ### 3. Vô hại tầm (*avihiṃsāvitakka*)
 
-Cùng khuôn, đổi sang **vô hại tầm** — ý nghĩ không gây tổn thương, lấy tâm bi (*karuṇā*) làm nền (Chú giải, tr. 426). Bản Việt gộp vô sân và vô hại tầm vào một đoạn, nói đủ vô hại tầm làm mẫu:
+Cùng khuôn, đổi sang **vô hại tầm** — ý nghĩ không gây tổn thương, lấy tâm bi (<span class="deva" lang="pi-Deva">करुणा</span> *karuṇā*) làm nền (Chú giải, tr. 426). Bản Việt gộp vô sân và vô hại tầm vào một đoạn, nói đủ vô hại tầm làm mẫu:
 
 <div class="kinh"><div class="kinh-head">Vô sân tầm và vô hại tầm - MN19 9–10</div><div class="kinh-body">
 <p class="pali">Tassa mayhaṁ, bhikkhave, evaṁ appamattassa ātāpino pahitattassa viharato uppajjati abyāpādavitakko …pe… uppajjati avihiṁsāvitakko. So evaṁ pajānāmi: ‘uppanno kho me ayaṁ avihiṁsāvitakko. So ca kho nevattabyābādhāya saṁvattati, na parabyābādhāya saṁvattati, na ubhayabyābādhāya saṁvattati, paññāvuddhiko avighātapakkhiko nibbānasaṁvattaniko’. Rattiñcepi naṁ, bhikkhave, anuvitakkeyyaṁ anuvicāreyyaṁ, neva tatonidānaṁ bhayaṁ samanupassāmi. Divasañcepi naṁ, bhikkhave, anuvitakkeyyaṁ anuvicāreyyaṁ, neva tatonidānaṁ bhayaṁ samanupassāmi. Rattindivañcepi naṁ, bhikkhave, anuvitakkeyyaṁ anuvicāreyyaṁ, neva tatonidānaṁ bhayaṁ samanupassāmi. Api ca kho me aticiraṁ anuvitakkayato anuvicārayato kāyo kilameyya. Kāye kilante cittaṁ ūhaññeyya. Ūhate citte ārā cittaṁ samādhimhāti. So kho ahaṁ, bhikkhave, ajjhattameva cittaṁ saṇṭhapemi, sannisādemi, ekodiṁ karomi samādahāmi. Taṁ kissa hetu? ‘Mā me cittaṁ ūhaññī’ti.</p>
@@ -134,9 +139,9 @@ Cùng khuôn, đổi sang **vô hại tầm** — ý nghĩ không gây tổn th�
 
 | # | Nhóm bất thiện (đoạn trừ) | Nhóm thiện (để yên, chỉ gom tâm) |
 |---|---|---|
-| 1 | Dục tầm (*kāmavitakka*) | Ly dục tầm (*nekkhammavitakka*) |
-| 2 | Sân tầm (*byāpādavitakka*) | Vô sân tầm (*abyāpādavitakka*) |
-| 3 | Hại tầm (*vihiṃsāvitakka*) | Vô hại tầm (*avihiṃsāvitakka*) |
+| 1 | Dục tầm (<span class="deva" lang="pi-Deva">कामवितक्क</span> *kāmavitakka*) | Ly dục tầm (*nekkhammavitakka*) |
+| 2 | Sân tầm (<span class="deva" lang="pi-Deva">ब्यापादवितक्क</span> *byāpādavitakka*) | Vô sân tầm (<span class="deva" lang="pi-Deva">अब्यापादवितक्क</span> *abyāpādavitakka*) |
+| 3 | Hại tầm (<span class="deva" lang="pi-Deva">विहिंसावितक्क</span> *vihiṃsāvitakka*) | Vô hại tầm (<span class="deva" lang="pi-Deva">अविहिंसावितक्क</span> *avihiṃsāvitakka*) |
 | Hệ quả | tự hại, hại người, hại cả hai; diệt trí tuệ, dự phần phiền não, **không** đưa đến Niết-bàn | không hại mình/người/cả hai; **tăng trưởng** trí tuệ, không dự phiền não, **đưa đến** Niết-bàn |
 
 ## Tâm nghiêng về phía ta nghĩ nhiều (nhóm thiện)
@@ -144,6 +149,7 @@ Cùng khuôn, đổi sang **vô hại tầm** — ý nghĩ không gây tổn th�
 Quy luật của tâm được lặp lại cho **chiều thiện**: nghĩ nhiều về ly dục / vô sân / vô hại tầm thì tâm bỏ dần dục / sân / hại tầm và nghiêng về phía thiện.
 
 <div class="kinh"><div class="kinh-head">Khuynh hướng của tâm, chiều thiện - MN19 11</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘यञ्‍ञदेव, भिक्खवे, भिक्खु बहुलमनुवितक्‍केति अनुविचारेति, तथा तथा नति होति चेतसो। नेक्खम्मवितक्‍कञ्‍चे, भिक्खवे, भिक्खु बहुलमनुवितक्‍केति अनुविचारेति, पहासि कामवितक्‍कं, नेक्खम्मवितक्‍कं बहुलमकासि, तस्सं तं नेक्खम्मवितक्‍काय चित्तं नमति। अब्यापादवितक्‍कञ्‍चे, भिक्खवे…पे॰… अविहिंसावितक्‍कञ्‍चे, भिक्खवे, भिक्खु बहुलमनुवितक्‍केति अनुविचारेति, पहासि विहिंसावितक्‍कं, अविहिंसावितक्‍कं बहुलमकासि, तस्स तं अविहिंसावितक्‍काय चित्तं नमति।</p>
 <p class="pali">Yaññadeva, bhikkhave, bhikkhu bahulamanuvitakketi anuvicāreti, tathā tathā nati hoti cetaso. Nekkhammavitakkañce, bhikkhave, bhikkhu bahulamanuvitakketi anuvicāreti, pahāsi kāmavitakkaṁ, nekkhammavitakkaṁ bahulamakāsi, tassaṁ taṁ nekkhammavitakkāya cittaṁ namati. Abyāpādavitakkañce, bhikkhave …pe… avihiṁsāvitakkañce, bhikkhave, bhikkhu bahulamanuvitakketi anuvicāreti, pahāsi vihiṁsāvitakkaṁ, avihiṁsāvitakkaṁ bahulamakāsi, tassa taṁ avihiṁsāvitakkāya cittaṁ namati.</p>
 <p class="viet">Chư Tỷ-kheo, nếu vị Tỷ-kheo suy tư, quán sát nhiều về vấn đề gì thời tâm sanh khuynh hướng đối với vấn đề ấy. Chư Tỷ-kheo, nếu Tỷ-kheo suy tư, quán sát nhiều về ly dục tầm, vị ấy từ bỏ dục tầm. Khi tâm đã đặt nặng về ly dục tầm, tâm vị ấy có khuynh hướng về ly dục tầm. Chư Tỷ-kheo, nếu Tỷ-kheo suy tư, quán sát nhiều về vô sân tầm … (như trên) … nếu Tỷ-kheo suy tư, quán sát nhiều về bất hại tầm, vị ấy từ bỏ hại tầm. Khi tâm đã đặt nặng về bất hại tầm, thời tâm vị ấy có khuynh hướng về bất hại tầm.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn19/pli/ms" target="_blank" rel="noopener">mn19:11.1–11.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn19/vi/minh_chau" target="_blank" rel="noopener">mn19/vi/minh_chau</a>)</span>
@@ -154,6 +160,7 @@ Quy luật của tâm được lặp lại cho **chiều thiện**: nghĩ nhiề
 Ảnh dụ thứ hai đối lại ảnh dụ thứ nhất: cuối mùa hè, **lúa gạo đã cất vào kho** — người chăn bò không cần đánh đập, chỉ đứng dưới gốc cây hay ngoài trời mà **giữ niệm** "đây là những con bò" là đủ. Cũng vậy, với nhóm thiện Ngài chỉ cần giữ niệm "đây là những pháp". Hai ảnh dụ cùng một người chăn bò nhưng **hai thái độ**: mùa lúa trổ thì nghiêm ngặt (chế ngự bất thiện), mùa lúa gặt rồi thì buông lỏng (an trú thiện).
 
 <div class="kinh"><div class="kinh-head">Người chăn bò mùa lúa đã gặt - MN19 12</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">सेय्यथापि, भिक्खवे, गिम्हानं पच्छिमे मासे सब्बसस्सेसु गामन्तसम्भतेसु गोपालको गावो रक्खेय्य, तस्स रुक्खमूलगतस्स वा अब्भोकासगतस्स वा सतिकरणीयमेव होति – ‘एता गावो’ति। एवमेवं खो, भिक्खवे, सतिकरणीयमेव अहोसि – ‘एते धम्मा’ति।</p>
 <p class="pali">Seyyathāpi, bhikkhave, gimhānaṁ pacchime māse sabbasassesu gāmantasambhatesu gopālako gāvo rakkheyya, tassa rukkhamūlagatassa vā abbhokāsagatassa vā satikaraṇīyameva hoti: ‘etā gāvo’ti. Evamevaṁ kho, bhikkhave, satikaraṇīyameva ahosi: ‘ete dhammā’ti.</p>
 <p class="viet">Chư Tỷ-kheo, ví như vào cuối tháng hè, khi tất cả lúa gạo đã cất vào kho thóc, một người mục đồng chăn giữ các con bò. Khi người mục đồng ở dưới gốc cây hay ở ngoài trời, người ấy có thể nghĩ đến có việc cần phải làm, và người ấy nghĩ: “Ðây là những con bò”. Chư Tỷ-kheo, cũng vậy ở đây, có việc cần phải làm, và Ta nghĩ: “Ðây là những pháp”.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn19/pli/ms" target="_blank" rel="noopener">mn19:12.1–12.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn19/vi/minh_chau" target="_blank" rel="noopener">mn19/vi/minh_chau</a>)</span>
@@ -164,6 +171,7 @@ Quy luật của tâm được lặp lại cho **chiều thiện**: nghĩ nhiề
 Khi suy tầm đã được điều phục, tâm Bồ-tát trở nên vững vàng — tiền đề để nhập định.
 
 <div class="kinh"><div class="kinh-head">Phát tâm tinh tấn - MN19 13</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘आरद्धं खो पन मे, भिक्खवे, वीरियं अहोसि असल्‍लीनं, उपट्ठिता सति असम्मुट्ठा, पस्सद्धो कायो असारद्धो, समाहितं चित्तं एकग्गं।</p>
 <p class="pali">Āraddhaṁ kho pana me, bhikkhave, vīriyaṁ ahosi asallīnaṁ, upaṭṭhitā sati asammuṭṭhā, passaddho kāyo asāraddho, samāhitaṁ cittaṁ ekaggaṁ.</p>
 <p class="viet">Chư Tỷ-kheo, Ta phát tâm dõng mãnh, tinh tấn, không có tiêu cực, niệm không tán loạn được an trú, thân được khinh an, không có cuồng nhiệt, tâm được định tĩnh nhất tâm.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn19/pli/ms" target="_blank" rel="noopener">mn19:13.1</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn19/vi/minh_chau" target="_blank" rel="noopener">mn19/vi/minh_chau</a>)</span>
@@ -172,12 +180,16 @@ Khi suy tầm đã được điều phục, tâm Bồ-tát trở nên vững và
 Từ nền ấy, Ngài tuần tự chứng **bốn thiền** (bản Việt gộp cả bốn vào một đoạn): Sơ thiền (ly dục, hỷ lạc do ly dục sanh, **có tầm có tứ**) → Nhị thiền (diệt tầm tứ, hỷ lạc do định sanh, nội tĩnh nhất tâm) → Tam thiền (ly hỷ trú xả, xả niệm lạc trú) → Tứ thiền (xả lạc xả khổ, **xả niệm thanh tịnh**). Đáng lưu ý: chính *tầm* (*vitakka*) — chủ đề của bài — còn hiện diện ở Sơ thiền và **vắng bặt** từ Nhị thiền trở lên.
 
 <div class="kinh"><div class="kinh-head">Bốn thiền - MN19 14–17</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">सो खो अहं, भिक्खवे, विविच्‍चेव कामेहि विविच्‍च अकुसलेहि धम्मेहि सवितक्‍कं सविचारं विवेकजं पीतिसुखं पठमं झानं उपसम्पज्‍ज विहासिं।</p>
 <p class="pali">So kho ahaṁ, bhikkhave, vivicceva kāmehi vivicca akusalehi dhammehi savitakkaṁ savicāraṁ vivekajaṁ pītisukhaṁ paṭhamaṁ jhānaṁ upasampajja vihāsiṁ.</p>
 <p class="viet">Chư Tỷ-kheo, Ta ly dục, ly ác, bất thiện pháp, chứng và trú Thiền thứ nhất, một trạng thái hỷ lạc do ly dục sanh, có tầm, có tứ.</p>
+<p class="pali-deva" lang="pi-Deva">वितक्‍कविचारानं वूपसमा अज्झत्तं सम्पसादनं चेतसो एकोदिभावं अवितक्‍कं अविचारं समाधिजं पीतिसुखं दुतियं झानं उपसम्पज्‍ज विहासिं।</p>
 <p class="pali">Vitakkavicārānaṁ vūpasamā ajjhattaṁ sampasādanaṁ cetaso ekodibhāvaṁ avitakkaṁ avicāraṁ samādhijaṁ pītisukhaṁ dutiyaṁ jhānaṁ upasampajja vihāsiṁ.</p>
 <p class="viet">Diệt tầm và tứ, Ta chứng và trú Thiền thứ hai, một trạng thái hỷ lạc do định sanh, không tầm không tứ, nội tĩnh nhất tâm.</p>
+<p class="pali-deva" lang="pi-Deva">पीतिया च विरागा उपेक्खको च विहासिं सतो च सम्पजानो, सुखञ्‍च कायेन पटिसंवेदेसिं, यं तं अरिया आचिक्खन्ति ‘उपेक्खको सतिमा सुखविहारी’ति, ततियं झानं उपसम्पज्‍ज विहासिं।</p>
 <p class="pali">Pītiyā ca virāgā upekkhako ca vihāsiṁ sato ca sampajāno, sukhañca kāyena paṭisaṁvedesiṁ, yaṁ taṁ ariyā ācikkhanti ‘upekkhako satimā sukhavihārī’ti, tatiyaṁ jhānaṁ upasampajja vihāsiṁ.</p>
 <p class="viet">Ly hỷ trú xả, chánh niệm tỉnh giác, thân cảm sự lạc thọ mà các bậc Thánh gọi là xả niệm lạc trú, Ta chứng và an trú Thiền thứ ba.</p>
+<p class="pali-deva" lang="pi-Deva">सुखस्स च पहाना दुक्खस्स च पहाना पुब्बेव सोमनस्सदोमनस्सानं अत्थङ्गमा अदुक्खमसुखं उपेक्खासतिपारिसुद्धिं चतुत्थं झानं उपसम्पज्‍ज विहासिं।</p>
 <p class="pali">Sukhassa ca pahānā dukkhassa ca pahānā pubbeva somanassadomanassānaṁ atthaṅgamā adukkhamasukhaṁ upekkhāsatipārisuddhiṁ catutthaṁ jhānaṁ upasampajja vihāsiṁ.</p>
 <p class="viet">Xả lạc xả khổ, diệt hỷ ưu đã cảm thọ trước, Ta chứng và trú Thiền thứ tư, không khổ, không lạc, xả niệm thanh tịnh.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn19/pli/ms" target="_blank" rel="noopener">mn19:14.1–17.1</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn19/vi/minh_chau" target="_blank" rel="noopener">mn19/vi/minh_chau</a>)</span>
@@ -185,7 +197,7 @@ Từ nền ấy, Ngài tuần tự chứng **bốn thiền** (bản Việt gộp
 
 ## Ba minh trong ba canh đêm
 
-Trên nền Tứ thiền "định tĩnh, thuần tịnh, không cấu nhiễm… vững chắc, bình thản", Bồ-tát lần lượt chứng **[ba minh](/tra-cuu/tam-minh/)** (*tevijjā*) theo ba canh của đêm thành đạo.
+Trên nền Tứ thiền "định tĩnh, thuần tịnh, không cấu nhiễm… vững chắc, bình thản", Bồ-tát lần lượt chứng **[ba minh](/tra-cuu/tam-minh/)** (<span class="deva" lang="pi-Deva">तेविज्जा</span> *tevijjā*) theo ba canh của đêm thành đạo.
 
 ### Minh thứ nhất — Túc mạng minh (canh đầu)
 
@@ -198,6 +210,7 @@ Nhớ lại vô số đời sống quá khứ — một đời, hai đời… tr
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chứng minh thứ nhất, canh đầu - MN19 19</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">अयं खो मे, भिक्खवे, रत्तिया पठमे यामे पठमा विज्‍जा अधिगता; अविज्‍जा विहता विज्‍जा उप्पन्‍ना; तमो विहतो आलोको उप्पन्‍नो; यथा तं अप्पमत्तस्स आतापिनो पहितत्तस्स विहरतो।</p>
 <p class="pali">Ayaṁ kho me, bhikkhave, rattiyā paṭhame yāme paṭhamā vijjā adhigatā; avijjā vihatā vijjā uppannā; tamo vihato āloko uppanno; yathā taṁ appamattassa ātāpino pahitattassa viharato.</p>
 <p class="viet">Chư Tỷ-kheo, trong đêm canh đầu Ta chứng được minh thứ nhất, vô minh diệt, minh sanh; bóng tối diệt, ánh sáng sanh, trong khi Ta sống không phóng dật, nhiệt tâm, tinh cần.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn19/pli/ms" target="_blank" rel="noopener">mn19:19.1–19.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn19/vi/minh_chau" target="_blank" rel="noopener">mn19/vi/minh_chau</a>)</span>
@@ -215,6 +228,7 @@ Với thiên nhãn thanh tịnh siêu nhân, thấy chúng sanh chết đây san
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chứng minh thứ hai, canh giữa - MN19 21</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">अयं खो मे, भिक्खवे, रत्तिया मज्झिमे यामे दुतिया विज्‍जा अधिगता; अविज्‍जा विहता विज्‍जा उप्पन्‍ना; तमो विहतो आलोको उप्पन्‍नो; यथा तं अप्पमत्तस्स आतापिनो पहितत्तस्स विहरतो।</p>
 <p class="pali">Ayaṁ kho me, bhikkhave, rattiyā majjhime yāme dutiyā vijjā adhigatā; avijjā vihatā vijjā uppannā; tamo vihato āloko uppanno; yathā taṁ appamattassa ātāpino pahitattassa viharato.</p>
 <p class="viet">Chư Tỷ-kheo, trong đêm canh giữa, Ta chứng được minh thứ hai, vô minh diệt, minh sanh; bóng tối diệt, ánh sáng sanh, trong khi Ta sống không phóng dật, nhiệt tâm, tinh cần.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn19/pli/ms" target="_blank" rel="noopener">mn19:21.1–21.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn19/vi/minh_chau" target="_blank" rel="noopener">mn19/vi/minh_chau</a>)</span>
@@ -225,6 +239,7 @@ Với thiên nhãn thanh tịnh siêu nhân, thấy chúng sanh chết đây san
 Hướng tâm đến lậu tận trí, Ngài thắng tri như thật **[Bốn Thánh Đế](/tra-cuu/tu-dieu-de/)** (khổ, nguyên nhân khổ, khổ diệt, con đường diệt khổ) và bốn điều tương tự về **các lậu hoặc** (lậu, nguyên nhân lậu, lậu diệt, con đường diệt lậu).
 
 <div class="kinh"><div class="kinh-head">Lậu tận minh - MN19 22–23</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘सो एवं समाहिते चित्ते परिसुद्धे परियोदाते अनङ्गणे विगतूपक्‍किलेसे मुदुभूते कम्मनिये ठिते आनेञ्‍जप्पत्ते आसवानं खयञाणाय चित्तं अभिनिन्‍नामेसिं। सो ‘इदं दुक्ख’न्ति यथाभूतं अब्भञ्‍ञासिं, ‘अयं दुक्खसमुदयो’ति यथाभूतं अब्भञ्‍ञासिं, ‘अयं दुक्खनिरोधो’ति यथाभूतं अब्भञ्‍ञासिं, ‘अयं दुक्खनिरोधगामिनी पटिपदा’ति यथाभूतं अब्भञ्‍ञासिं। ‘इमे आसवा’ति यथाभूतं अब्भञ्‍ञासिं, ‘अयं आसवसमुदयो’ति यथाभूतं अब्भञ्‍ञासिं, ‘अयं आसवनिरोधो’ति यथाभूतं अब्भञ्‍ञासिं, ‘अयं आसवनिरोधगामिनी पटिपदा’ति यथाभूतं अब्भञ्‍ञासिं।</p>
 <p class="pali">So evaṁ samāhite citte parisuddhe pariyodāte anaṅgaṇe vigatūpakkilese mudubhūte kammaniye ṭhite āneñjappatte āsavānaṁ khayañāṇāya cittaṁ abhininnāmesiṁ. So ‘idaṁ dukkhan’ti yathābhūtaṁ abbhaññāsiṁ, ‘ayaṁ dukkhasamudayo’ti yathābhūtaṁ abbhaññāsiṁ, ‘ayaṁ dukkhanirodho’ti yathābhūtaṁ abbhaññāsiṁ, ‘ayaṁ dukkhanirodhagāminī paṭipadā’ti yathābhūtaṁ abbhaññāsiṁ. ‘Ime āsavā’ti yathābhūtaṁ abbhaññāsiṁ, ‘ayaṁ āsavasamudayo’ti yathābhūtaṁ abbhaññāsiṁ, ‘ayaṁ āsavanirodho’ti yathābhūtaṁ abbhaññāsiṁ, ‘ayaṁ āsavanirodhagāminī paṭipadā’ti yathābhūtaṁ abbhaññāsiṁ.</p>
 <p class="viet">Với tâm định tĩnh, thuần tịnh, không cấu nhiễm, không phiền não, nhu nhuyến, dễ sử dụng, vững chắc, bình thản như vậy, Ta dẫn tâm, hướng tâm đến lậu tận trí. Ta thắng tri như thật: “Ðây là khổ”, thắng tri như thật: “Ðây là nguyên nhân của khổ”, thắng tri như thật: “Ðây là khổ diệt”, thắng tri như thật: “Ðây là con đường đưa đến khổ diệt”, thắng tri như thật: “Ðây là những lậu hoặc”, thắng tri như thật: “Ðây là nguyên nhân các lậu hoặc”, thắng tri như thật: “Ðây là các lậu hoặc diệt”, thắng tri như thật: “Ðây là con đường đưa đến các lậu hoặc diệt”.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn19/pli/ms" target="_blank" rel="noopener">mn19:22.1–23.1</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn19/vi/minh_chau" target="_blank" rel="noopener">mn19/vi/minh_chau</a>)</span>
@@ -233,12 +248,14 @@ Hướng tâm đến lậu tận trí, Ngài thắng tri như thật **[Bốn Th
 Nhờ thấy biết như vậy, tâm Ngài giải thoát khỏi ba lậu (dục lậu, hữu lậu, vô minh lậu) và khởi lên trí giải thoát "Sanh đã tận, phạm hạnh đã thành…".
 
 <div class="kinh"><div class="kinh-head">Tâm giải thoát - MN19 23</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">तस्स मे एवं जानतो एवं पस्सतो कामासवापि चित्तं विमुच्‍चित्थ, भवासवापि चित्तं विमुच्‍चित्थ, अविज्‍जासवापि चित्तं विमुच्‍चित्थ, विमुत्तस्मिं विमुत्तमिति ञाणं अहोसि – ‘खीणा जाति, वुसितं ब्रह्मचरियं, कतं करणीयं, नापरं इत्थत्ताया’ति अब्भञ्‍ञासिं।</p>
 <p class="pali">Tassa me evaṁ jānato evaṁ passato kāmāsavāpi cittaṁ vimuccittha, bhavāsavāpi cittaṁ vimuccittha, avijjāsavāpi cittaṁ vimuccittha, vimuttasmiṁ vimuttamiti ñāṇaṁ ahosi: ‘khīṇā jāti, vusitaṁ brahmacariyaṁ, kataṁ karaṇīyaṁ, nāparaṁ itthattāyā’ti abbhaññāsiṁ.</p>
 <p class="viet">Nhờ biết như vậy, nhờ thấy như vậy, tâm của Ta thoát khỏi dục lậu, thoát khỏi hữu lậu, thoát khỏi vô minh lậu. Ðối với tự thân đã giải thoát như vậy, khởi lên trí hiểu biết: Ta đã giải thoát. Ta đã thắng tri: “Sanh đã tận, phạm hạnh đã thành, việc cần làm đã làm, không còn trở lui trạng thái này nữa”.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn19/pli/ms" target="_blank" rel="noopener">mn19:23.2–23.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn19/vi/minh_chau" target="_blank" rel="noopener">mn19/vi/minh_chau</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Chứng minh thứ ba, canh cuối - MN19 24</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">अयं खो मे, भिक्खवे, रत्तिया पच्छिमे यामे ततिया विज्‍जा अधिगता; अविज्‍जा विहता विज्‍जा उप्पन्‍ना; तमो विहतो आलोको उप्पन्‍नो; यथा तं अप्पमत्तस्स आतापिनो पहितत्तस्स विहरतो।</p>
 <p class="pali">Ayaṁ kho me, bhikkhave, rattiyā pacchime yāme tatiyā vijjā adhigatā; avijjā vihatā vijjā uppannā; tamo vihato āloko uppanno; yathā taṁ appamattassa ātāpino pahitattassa viharato.</p>
 <p class="viet">Chư Tỷ-kheo, trong đêm canh ba, Ta chứng được minh thứ ba, vô minh diệt, minh sanh; bóng tối diệt, ánh sáng sanh, trong khi Ta sống không phóng dật nhiệt tâm tinh cần.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn19/pli/ms" target="_blank" rel="noopener">mn19:24.1–24.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn19/vi/minh_chau" target="_blank" rel="noopener">mn19/vi/minh_chau</a>)</span>
@@ -249,6 +266,7 @@ Nhờ thấy biết như vậy, tâm Ngài giải thoát khỏi ba lậu (dục 
 Thế Tôn khép phần giáo lý bằng ảnh dụ thứ ba. Trong khu rừng rậm có **hồ nước lớn thâm sâu** và một **đoàn nai lớn** sống gần. Có hai người lần lượt đến: một người **ác ý** bịt con đường an ổn, mở con đường nguy hiểm, đặt con mồi đực và con mồi cái — khiến đoàn nai gặp ách nạn, hao mòn; một người **thiện ý** làm ngược lại — mở đường an ổn, đóng đường nguy hiểm, bỏ hai con mồi — khiến đoàn nai tăng trưởng, hưng thịnh.
 
 <div class="kinh"><div class="kinh-head">Ảnh dụ đoàn nai - MN19 25</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘सेय्यथापि, भिक्खवे, अरञ्‍ञे पवने महन्तं निन्‍नं पल्‍ललं। तमेनं महामिगसङ्घो उपनिस्साय विहरेय्य। तस्स कोचिदेव पुरिसो उप्पज्‍जेय्य अनत्थकामो अहितकामो अयोगक्खेमकामो। सो य्वास्स मग्गो खेमो सोवत्थिको पीतिगमनीयो तं मग्गं पिदहेय्य, विवरेय्य कुम्मग्गं, ओदहेय्य ओकचरं, ठपेय्य ओकचारिकं। एवञ्हि सो, भिक्खवे, महामिगसङ्घो अपरेन समयेन अनयब्यसनं आपज्‍जेय्य। तस्सेव खो पन, भिक्खवे, महतो मिगसङ्घस्स कोचिदेव पुरिसो उप्पज्‍जेय्य अत्थकामो हितकामो योगक्खेमकामो। सो य्वास्स मग्गो खेमो सोवत्थिको पीतिगमनीयो तं मग्गं विवरेय्य, पिदहेय्य कुम्मग्गं, ऊहनेय्य ओकचरं, नासेय्य ओकचारिकं। एवञ्हि सो, भिक्खवे, महामिगसङ्घो अपरेन समयेन वुद्धिं विरूळ्हिं वेपुल्‍लं आपज्‍जेय्य।</p>
 <p class="pali">Seyyathāpi, bhikkhave, araññe pavane mahantaṁ ninnaṁ pallalaṁ. Tamenaṁ mahāmigasaṅgho upanissāya vihareyya. Tassa kocideva puriso uppajjeyya anatthakāmo ahitakāmo ayogakkhemakāmo. So yvāssa maggo khemo sovatthiko pītigamanīyo taṁ maggaṁ pidaheyya, vivareyya kummaggaṁ, odaheyya okacaraṁ, ṭhapeyya okacārikaṁ. Evañhi so, bhikkhave, mahāmigasaṅgho aparena samayena anayabyasanaṁ āpajjeyya. Tasseva kho pana, bhikkhave, mahato migasaṅghassa kocideva puriso uppajjeyya atthakāmo hitakāmo yogakkhemakāmo. So yvāssa maggo khemo sovatthiko pītigamanīyo taṁ maggaṁ vivareyya, pidaheyya kummaggaṁ, ūhaneyya okacaraṁ, nāseyya okacārikaṁ. Evañhi so, bhikkhave, mahāmigasaṅgho aparena samayena vuddhiṁ virūḷhiṁ vepullaṁ āpajjeyya.</p>
 <p class="viet">Chư Tỷ-kheo, giống như trong khu rừng rậm rạp có một hồ nước lớn thâm sâu, và một đoàn nai lớn sống gần một bên. Có một người đến, không muốn chúng được lợi ích, không muốn chúng được hạnh phúc, không muốn chúng được an ổn khỏi các ách nạn. Nếu có con đường nào được yên ổn, được an toàn, đưa đến hoan hỷ, người ấy sẽ chận đóng con đường này lại, sẽ mở con đường nguy hiểm, sẽ đặt con mồi đực, sẽ đặt con mồi cái. Chư Tỷ-kheo, như vậy, sau một thời gian đoàn nai lớn ấy gặp ách nạn và hao mòn dần. Chư Tỷ-kheo, có một người đến, muốn đoàn nai ấy được lợi ích, muốn chúng được hạnh phúc, muốn chúng được an ổn khỏi các ách nạn. Nếu có con đường nào được yên ổn, được an toàn, người ấy sẽ mở con đường này, sẽ đóng con đường nguy hiểm lại, sẽ đem con mồi đực đi, sẽ hủy bỏ con mồi cái. Chư Tỷ-kheo, như vậy đoàn nai lớn ấy sau một thời gian sẽ được tăng trưởng, hưng thịnh, thành mãn.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn19/pli/ms" target="_blank" rel="noopener">mn19:25.1–25.8</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn19/vi/minh_chau" target="_blank" rel="noopener">mn19/vi/minh_chau</a>)</span>
@@ -259,6 +277,7 @@ Thế Tôn khép phần giáo lý bằng ảnh dụ thứ ba. Trong khu rừng r
 Khác với nhiều ảnh dụ để người nghe tự hiểu, ở đây Thế Tôn **tự giải từng chi tiết** — tám biểu tượng ứng với tám ý nghĩa:
 
 <div class="kinh"><div class="kinh-head">Giải nghĩa ảnh dụ đoàn nai - MN19 26</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘उपमा खो मे अयं, भिक्खवे, कता अत्थस्स विञ्‍ञापनाय। अयं चेवेत्थ अत्थो – महन्तं निन्‍नं पल्‍ललन्ति खो, भिक्खवे, कामानमेतं अधिवचनं। महामिगसङ्घोति खो, भिक्खवे, सत्तानमेतं अधिवचनं। पुरिसो अनत्थकामो अहितकामो अयोगक्खेमकामोति खो, भिक्खवे, मारस्सेतं पापिमतो अधिवचनं। कुम्मग्गोति खो, भिक्खवे, अट्ठङ्गिकस्सेतं मिच्छामग्गस्स अधिवचनं, सेय्यथिदं – मिच्छादिट्ठिया मिच्छासङ्कप्पस्स मिच्छावाचाय मिच्छाकम्मन्तस्स मिच्छाआजीवस्स मिच्छावायामस्स मिच्छासतिया मिच्छासमाधिस्स। ओकचरोति खो, भिक्खवे, नन्दीरागस्सेतं अधिवचनं। ओकचारिकाति खो, भिक्खवे, अविज्‍जायेतं अधिवचनं। पुरिसो अत्थकामो हितकामो योगक्खेमकामोति खो, भिक्खवे, तथागतस्सेतं अधिवचनं अरहतो सम्मासम्बुद्धस्स। खेमो मग्गो सोवत्थिको पीतिगमनीयोति खो, भिक्खवे, अरियस्सेतं अट्ठङ्गिकस्स मग्गस्स अधिवचनं, सेय्यथिदं – सम्मादिट्ठिया सम्मासङ्कप्पस्स सम्मावाचाय सम्माकम्मन्तस्स सम्माआजीवस्स सम्मावायामस्स सम्मासतिया सम्मासमाधिस्स।</p>
 <p class="pali">Upamā kho me ayaṁ, bhikkhave, katā atthassa viññāpanāya. Ayaṁ cevettha attho— mahantaṁ ninnaṁ pallalanti kho, bhikkhave, kāmānametaṁ adhivacanaṁ. Mahāmigasaṅghoti kho, bhikkhave, sattānametaṁ adhivacanaṁ. Puriso anatthakāmo ahitakāmo ayogakkhemakāmoti kho, bhikkhave, mārassetaṁ pāpimato adhivacanaṁ. Kummaggoti kho, bhikkhave, aṭṭhaṅgikassetaṁ micchāmaggassa adhivacanaṁ, seyyathidaṁ— micchādiṭṭhiyā micchāsaṅkappassa micchāvācāya micchākammantassa micchāājīvassa micchāvāyāmassa micchāsatiyā micchāsamādhissa. Okacaroti kho, bhikkhave, nandīrāgassetaṁ adhivacanaṁ. Okacārikāti kho, bhikkhave, avijjāyetaṁ adhivacanaṁ. Puriso atthakāmo hitakāmo yogakkhemakāmoti kho, bhikkhave, tathāgatassetaṁ adhivacanaṁ arahato sammāsambuddhassa. Khemo maggo sovatthiko pītigamanīyoti kho, bhikkhave, ariyassetaṁ aṭṭhaṅgikassa maggassa adhivacanaṁ, seyyathidaṁ— sammādiṭṭhiyā sammāsaṅkappassa sammāvācāya sammākammantassa sammāājīvassa sammāvāyāmassa sammāsatiyā sammāsamādhissa.</p>
 <p class="viet">Chư Tỷ-kheo, Ta nói ví dụ ấy để giải thích ý nghĩa như sau: Chư Tỷ-kheo, hồ nước lớn, thâm sâu chỉ cho các dục. Chư Tỷ-kheo, đoàn nai lớn chỉ cho các loài hữu tình. Chư Tỷ-kheo, con người không muốn chúng được lợi ích, không muốn chúng được hạnh phúc, không muốn chúng được an ổn khỏi các ách nạn chỉ cho ác ma. Chư Tỷ-kheo, con đường nguy hiểm chỉ cho con đường tà đạo có tám ngành, tức là tà tri kiến, tà tư duy, tà ngữ, tà nghiệp, tà mạng, tà tinh tấn, tà niệm, tà định. Chư Tỷ-kheo, con mồi đực chỉ cho hỷ và tham. Chư Tỷ-kheo, con mồi cái chỉ cho vô minh. Chư Tỷ-kheo, còn người muốn chúng được lợi ích, muốn chúng được hạnh phúc, muốn chúng được an ổn khỏi các ách nạn chỉ cho Như Lai, bậc A-la-hán, Chánh Ðẳng Giác. Con đường yên ổn, an toàn, đưa đến hoan hỷ chỉ cho con đường Thánh đạo Tám ngành, tức là Chánh tri kiến, Chánh tư duy, Chánh ngữ, Chánh nghiệp, Chánh mạng, Chánh tinh tấn, Chánh niệm, Chánh định.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn19/pli/ms" target="_blank" rel="noopener">mn19:26.1–26.12</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn19/vi/minh_chau" target="_blank" rel="noopener">mn19/vi/minh_chau</a>)</span>
@@ -282,6 +301,7 @@ Khác với nhiều ảnh dụ để người nghe tự hiểu, ở đây Thế 
 Chốt ảnh dụ, Thế Tôn xác nhận chính Ngài là "người thiện ý" ấy: đã mở con đường an ổn, đóng đường nguy hiểm, mang con mồi đực đi, hủy con mồi cái. Việc một bậc Đạo Sư cần làm cho đệ tử **vì lòng thương tưởng**, Ngài đã làm xong — phần còn lại là sự tinh tấn của mỗi người.
 
 <div class="kinh"><div class="kinh-head">Lời giáo huấn cuối - MN19 26–27</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">‘‘इति खो, भिक्खवे, विवटो मया खेमो मग्गो सोवत्थिको पीतिगमनीयो, पिहितो कुम्मग्गो, ऊहतो ओकचरो, नासिता ओकचारिका। यं, भिक्खवे, सत्थारा करणीयं सावकानं हितेसिना अनुकम्पकेन अनुकम्पं उपादाय, कतं वो तं मया। एतानि, भिक्खवे, रुक्खमूलानि, एतानि सुञ्‍ञागारानि; झायथ, भिक्खवे, मा पमादत्थ; मा पच्छा विप्पटिसारिनो अहुवत्थ। अयं वो अम्हाकं अनुसासनी’’ति।</p>
 <p class="pali">Iti kho, bhikkhave, vivaṭo mayā khemo maggo sovatthiko pītigamanīyo, pihito kummaggo, ūhato okacaro, nāsitā okacārikā. Yaṁ, bhikkhave, satthārā karaṇīyaṁ sāvakānaṁ hitesinā anukampakena anukampaṁ upādāya, kataṁ vo taṁ mayā. Etāni, bhikkhave, rukkhamūlāni, etāni suññāgārāni; jhāyatha, bhikkhave, mā pamādattha; mā pacchā vippaṭisārino ahuvattha. Ayaṁ vo amhākaṁ anusāsanī”ti.</p>
 <p class="viet">Chư Tỷ-kheo, như vậy Ta mở con đường yên ổn, an toàn, đưa đến hoan hỷ, Ta đóng con đường nguy hiểm, Ta mang đi con mồi đực, Ta hủy bỏ con mồi cái. Chư Tỷ-kheo, những gì vị Ðạo Sư cần phải làm cho các đệ tử vì lòng thương tưởng họ, những điều ấy Ta đã làm, vì lòng thương tưởng các Người. Chư Tỷ-kheo, đây là các gốc cây, đây là các chỗ trống. Hãy Thiền định, chớ có phóng dật, chớ có hối tiếc về sau. Ðó là lời giáo huấn của Ta.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn19/pli/ms" target="_blank" rel="noopener">mn19:26.13–27.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn19/vi/minh_chau" target="_blank" rel="noopener">mn19/vi/minh_chau</a>)</span>
@@ -290,12 +310,13 @@ Chốt ảnh dụ, Thế Tôn xác nhận chính Ngài là "người thiện ý"
 ## Kết kinh
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MN19 27</div><div class="kinh-body">
+<p class="pali-deva" lang="pi-Deva">इदमवोच भगवा। अत्तमना ते भिक्खू भगवतो भासितं अभिनन्दुन्ति।</p>
 <p class="pali">Idamavoca bhagavā. Attamanā te bhikkhū bhagavato bhāsitaṁ abhinandunti.</p>
 <p class="viet">Thế Tôn thuyết giảng như vậy. Các Tỷ-kheo ấy hoan hỷ, tín thọ lời dạy của Thế Tôn.</p>
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn19/pli/ms" target="_blank" rel="noopener">mn19:27.3–27.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn19/vi/minh_chau" target="_blank" rel="noopener">mn19/vi/minh_chau</a>)</span>
 </div></div>
 
-Dòng kết bản Pāḷi ghi: *Dvedhāvitakkasuttaṁ niṭṭhitaṁ navamaṁ* — "Kinh Song Tầm, bài thứ chín [của phẩm đầu Trung Bộ]".
+Dòng kết bản Pāḷi ghi: <span class="deva" lang="pi-Deva">द्वेधावितक्कसुत्तं निट्ठितं नवमं</span> *Dvedhāvitakkasuttaṁ niṭṭhitaṁ navamaṁ* — "Kinh Song Tầm, bài thứ chín [của phẩm đầu Trung Bộ]".
 
 ## Giải thích
 
@@ -305,7 +326,7 @@ Dòng kết bản Pāḷi ghi: *Dvedhāvitakkasuttaṁ niṭṭhitaṁ navamaṁ
 
 **3. Quy luật "tâm nghiêng về phía ta nghĩ nhiều".** Câu *"phàm suy tư, quán sát nhiều về điều gì thì tâm có khuynh hướng về điều ấy"* (§6, §11) là hạt nhân tâm lý học của bài: thói quen tư duy định hình khuynh hướng của tâm. Nghĩ nhiều điều bất thiện thì tâm ngả về bất thiện, và ngược lại — nên việc *chọn nuôi ý nghĩ nào* là việc tu hằng ngày.
 
-**4. Hai ảnh dụ mục đồng đối xứng.** Cùng một người chăn bò nhưng hai mùa, hai cách: **mùa lúa trổ** (ruộng đầy lúa, bò dễ phá) phải canh gắt — ứng với giai đoạn đầu còn nhiều bất thiện tầm; **mùa lúa đã gặt** (kho đã đầy, không sợ bò phá) chỉ cần giữ niệm nhẹ nhàng — ứng với khi tâm đã thuần, thiện tầm an trú. Theo Chú giải (tr. 428–429), thiền chứng (*samāpatti*) và tuệ quán nâng đỡ lẫn nhau "như chiếc khiên với người lính" và "như toa xe trên bờ, con thuyền dưới sông".
+**4. Hai ảnh dụ mục đồng đối xứng.** Cùng một người chăn bò nhưng hai mùa, hai cách: **mùa lúa trổ** (ruộng đầy lúa, bò dễ phá) phải canh gắt — ứng với giai đoạn đầu còn nhiều bất thiện tầm; **mùa lúa đã gặt** (kho đã đầy, không sợ bò phá) chỉ cần giữ niệm nhẹ nhàng — ứng với khi tâm đã thuần, thiện tầm an trú. Theo Chú giải (tr. 428–429), thiền chứng (<span class="deva" lang="pi-Deva">समापत्ति</span> *samāpatti*) và tuệ quán nâng đỡ lẫn nhau "như chiếc khiên với người lính" và "như toa xe trên bờ, con thuyền dưới sông".
 
 **5. Vì sao con mồi đực là "hỷ và tham", con mồi cái là "vô minh".** Trong ảnh dụ đoàn nai, thợ săn dùng con mồi để dụ nai rời đàn. Chú giải (tr. 431) đọc rất kỹ: con nai rừng *say đắm* con mồi cái (ái/vô minh) rồi *ganh ghét* con mồi đực (hỷ–tham), mê mải đến mức "liếm cả lưỡi giáo cũng không biết" — hình ảnh chúng sanh bị dục lạc và vô minh dẫn tới chỗ chết trong vòng luân hồi. Māra chính là "người ác ý" bịt đường giải thoát.
 
