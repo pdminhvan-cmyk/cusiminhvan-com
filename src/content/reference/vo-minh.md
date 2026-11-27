@@ -45,5 +45,9 @@ relatedTerms: ["thap-nhi-nhan-duyen", "hanh-sankhara", "tu-dieu-de", "lau-hoac",
 
 Các truyền thống Đại Thừa giữ vô minh ở đầu mười hai nhân duyên và thường nói thêm về vô minh như sự không thấy tánh Không của các pháp, chấp có ngã và có pháp thật. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
 
+### Trong 10 kiết sử
+
+Vô minh là kiết sử thứ mười, cuối năm thượng phần theo Kinh Các Kiết Sử ([AN 10.13](https://suttacentral.net/an10.13/vi/minh_chau)); đoạn tận ở quả [A-la-hán](/tra-cuu/a-la-han/). Xem [bảng 10 kiết sử](/tra-cuu/kiet-su/) và [Tứ thánh quả](/tra-cuu/tu-thanh-qua/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

@@ -32,5 +32,9 @@ updated: 2026-10-31
 
 **Đối chiếu ngôn ngữ.** Pāḷi *māna, atimāna* · Sanskrit *māna, adhimāna* · Hán <span class="han">慢、增上慢</span> · English *conceit, arrogance*.
 
+### Trong 10 kiết sử
+
+Mạn là kiết sử thứ tám (thứ ba trong năm thượng phần) theo Kinh Các Kiết Sử ([AN 10.13](https://suttacentral.net/an10.13/vi/minh_chau)); đoạn tận ở quả [A-la-hán](/tra-cuu/a-la-han/). Xem [bảng 10 kiết sử](/tra-cuu/kiet-su/) và [Tứ thánh quả](/tra-cuu/tu-thanh-qua/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn135), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

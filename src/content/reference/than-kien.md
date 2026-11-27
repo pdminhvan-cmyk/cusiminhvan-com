@@ -34,5 +34,9 @@ Thân kiến là **kiết sử** đầu tiên trong ba kiết sử (thân kiến
 
 **Đối chiếu ngôn ngữ.** Pāḷi *sakkāyadiṭṭhi* · Việt "thân kiến" (HT. Thích Minh Châu) · Hán <span class="han">身見</span> (Trung A-hàm 210, "hữu thân kiến").
 
+### Trong 10 kiết sử
+
+Thân kiến là kiết sử thứ nhất trong năm hạ phần theo Kinh Các Kiết Sử ([AN 10.13](https://suttacentral.net/an10.13/vi/minh_chau)); đoạn tận ở quả [Dự lưu](/tra-cuu/du-luu/). Xem [bảng 10 kiết sử](/tra-cuu/kiet-su/) và [Tứ thánh quả](/tra-cuu/tu-thanh-qua/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral — MN 44](https://suttacentral.net/mn44), đoạn mn44:7–8.

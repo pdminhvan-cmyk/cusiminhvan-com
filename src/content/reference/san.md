@@ -1,0 +1,50 @@
+---
+term: "Sân"
+aliases: ["Sân hận", "Sân khuể", "Sân kiết sử", "san", "byāpāda", "paṭigha", "Ill Will", "Aversion", "瞋"]
+seoTitle: "Sân (byāpāda) là gì? Kiết sử thứ năm, đoạn tận ở Bất lai"
+seoDescription: "Sân (byāpāda) là gì: kiết sử cuối trong năm hạ phần kiết sử (AN 10.13), lòng sân đối với các loài hữu tình; sân tùy miên (MN 64); Bất lai đoạn tận."
+hanViet: "Sân"
+type: thuat-ngu
+image: "/images/posts/tra-cuu-san-hero-v1.webp"
+group: phien-nao
+summary: "Kiết sử thứ năm trong năm hạ phần kiết sử: lòng sân hận, ác ý đối với chúng sanh; Nhất lai làm mỏng, Bất lai đoạn tận."
+posts: []
+related: []
+updated: 2026-11-27
+pali: "byāpāda"
+brahmi: "𑀩𑁆𑀬𑀸𑀧𑀸𑀤"
+sanskrit: "vyāpāda"
+devanagari: "व्यापाद"
+siddham: "𑖪𑖿𑖧𑖯𑖢𑖯𑖟"
+english: "Ill Will"
+han: "瞋"
+definition: |
+  **Sân** là chữ Hán 瞋 (Sân), nghĩa là giận dữ, dịch Pāḷi *byāpāda* (ác ý, muốn hại; nơi khác dùng *paṭigha* là chống đối); Sanskrit *vyāpāda*. Tiếng Anh: *Ill Will*.
+
+  Sân là kiết sử thứ năm, cuối cùng trong năm hạ phần [kiết sử](/tra-cuu/kiet-su/). Kinh Các Kiết Sử kể: "Thân kiến, nghi, giới cấm thủ, dục tham, sân. Ðây là năm hạ phần kiết sử" (Tăng Chi Bộ, [AN 10.13](https://suttacentral.net/an10.13/vi/minh_chau), HT. Thích Minh Châu dịch).
+
+  Sân cũng là một trong ba độc tham, sân, si, và một trong [năm triền cái](/tra-cuu/nam-trien-cai/).
+origin: |
+  Cùng với [dục tham](/tra-cuu/duc-tham/), sân được bậc [Bất lai](/tra-cuu/bat-lai/) đoạn tận ([Tứ thánh quả](/tra-cuu/tu-thanh-qua/)). Đại Kinh Māluṅkyaputta hỏi: đứa trẻ nằm ngửa không có các loài hữu tình, thời từ đâu khởi lên lòng sân? Vậy mà "Sân tùy miên thật sự sống tiềm tàng trong nó" ([MN 64](https://suttacentral.net/mn64/vi/minh_chau), HT. Thích Minh Châu dịch).
+sources:
+  - kinh: "AN 10.13 - Kinh Các Kiết Sử"
+    ref: "mười kiết sử"
+    url: "https://suttacentral.net/an10.13/vi/minh_chau"
+  - kinh: "SN 45.179 - Kinh Hạ Phần Kiết Sử"
+    ref: "tu Bát Chánh Đạo để đoạn"
+    url: "https://suttacentral.net/sn45.179/vi/minh_chau"
+  - kinh: "MN 64 - Đại Kinh Māluṅkyaputta"
+    ref: "năm hạ phần kiết sử"
+    url: "https://suttacentral.net/mn64/vi/minh_chau"
+  - kinh: "DN 33 - Kinh Phúng Tụng"
+    ref: "năm hạ phần kiết sử"
+    url: "https://suttacentral.net/dn33/vi/minh_chau"
+relatedTerms: ["kiet-su", "duc-tham", "bat-lai", "nam-trien-cai", "tu-vo-luong-tam"]
+---
+
+### Sân trong cái nhìn Đại Thừa
+
+Đại Thừa xếp sân vào sáu phiền não căn bản và nói nhẫn nhục là pháp đối trị. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

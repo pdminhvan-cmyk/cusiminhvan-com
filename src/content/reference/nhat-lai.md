@@ -31,8 +31,8 @@ updated: 2026-10-24
 
 ### Điều kiện chứng quả Nhất lai
 
-- **Đoạn tận:** ba [kiết sử](/tra-cuu/kiet-su/) như Dự lưu ([thân kiến](/tra-cuu/than-kien/), nghi, giới cấm thủ), và làm mỏng tham, sân, si. Kinh Ví Dụ Con Rắn nói: "những Tỷ-kheo nào đã đoạn trừ ba kiết sử, đã làm cho muội lược tham sân si, thì tất cả những vị ấy thành bậc Nhất lai, chỉ đến đời này một lần nữa sẽ diệt tận khổ đau" ([MN 22](https://suttacentral.net/mn22/vi/minh_chau), HT. Thích Minh Châu dịch). Cùng ý trong [MN 6](https://suttacentral.net/mn6/vi/minh_chau), [MN 118](https://suttacentral.net/mn118/vi/minh_chau), [DN 6](https://suttacentral.net/dn6/vi/minh_chau), [AN 3.86](https://suttacentral.net/an3.86/vi/minh_chau).
-- **Còn lại:** dục tham và sân vẫn còn nhưng đã mỏng; năm thượng phần kiết sử sắc ái, vô sắc ái, [mạn](/tra-cuu/kieu-man/), trạo cử, [vô minh](/tra-cuu/vo-minh/) còn nguyên ([AN 10.13](https://suttacentral.net/an10.13/vi/minh_chau), HT. Thích Minh Châu dịch).
+- **Đoạn tận:** ba [kiết sử](/tra-cuu/kiet-su/) như Dự lưu ([thân kiến](/tra-cuu/than-kien/), [nghi](/tra-cuu/nghi/), [giới cấm thủ](/tra-cuu/gioi-cam-thu/)), và làm mỏng tham, sân, si. Kinh Ví Dụ Con Rắn nói: "những Tỷ-kheo nào đã đoạn trừ ba kiết sử, đã làm cho muội lược tham sân si, thì tất cả những vị ấy thành bậc Nhất lai, chỉ đến đời này một lần nữa sẽ diệt tận khổ đau" ([MN 22](https://suttacentral.net/mn22/vi/minh_chau), HT. Thích Minh Châu dịch). Cùng ý trong [MN 6](https://suttacentral.net/mn6/vi/minh_chau), [MN 118](https://suttacentral.net/mn118/vi/minh_chau), [DN 6](https://suttacentral.net/dn6/vi/minh_chau), [AN 3.86](https://suttacentral.net/an3.86/vi/minh_chau).
+- **Còn lại:** [dục tham](/tra-cuu/duc-tham/) và [sân](/tra-cuu/san/) vẫn còn nhưng đã mỏng; năm thượng phần kiết sử [sắc ái](/tra-cuu/sac-ai/), [vô sắc ái](/tra-cuu/vo-sac-ai/), [mạn](/tra-cuu/kieu-man/), [trạo cử](/tra-cuu/trao-cu/), [vô minh](/tra-cuu/vo-minh/) còn nguyên ([AN 10.13](https://suttacentral.net/an10.13/vi/minh_chau), HT. Thích Minh Châu dịch).
 - **Tái sanh:** chỉ trở lại đời này một lần nữa rồi đoạn tận khổ đau.
 
 Xem bảng so sánh bốn quả tại [Tứ thánh quả](/tra-cuu/tu-thanh-qua/).
