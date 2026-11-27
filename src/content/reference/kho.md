@@ -1,8 +1,13 @@
 ---
-term: "Khổ (dukkha)"
+term: "Khổ"
+aliases: ["Khổ (dukkha)", "dukkha", "duḥkha", "Suffering", "苦"]
+seoTitle: "Khổ (dukkha) là gì? Khổ Thánh đế theo kinh Nikāya"
+seoDescription: "Khổ (dukkha) là gì: sanh già bệnh chết, oán gặp nhau, ái biệt ly, tóm lại năm thủ uẩn là khổ (SN 56.11); ví dụ nước mắt nhiều hơn bốn biển (SN 15.3)."
+hanViet: "Khổ"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-kho-hero-v1.webp"
 group: nen-tang
-summary: "Sự bất toại nguyện, khổ đau vốn có trong đời sống do tham ái và bám chấp."
+summary: "Sự bất toại, không vừa ý của đời sống có chấp thủ; Thánh đế thứ nhất trong Tứ Diệu Đế."
 posts:
   - slug: "sa58-kinh-am-can"
     title: "SA58 - Kinh Ấm Căn (Tạp A-hàm 58, tương đương MN109)"
@@ -27,30 +32,57 @@ related:
     url: "/tra-cuu/tu-dieu-de/"
   - label: "Vị ngọt – nguy hiểm – xuất ly"
     url: "/tra-cuu/assada-adinava-nissarana/"
-updated: 2026-10-18
+updated: 2026-11-26
+pali: "dukkha"
+sanskrit: "duḥkha"
+brahmi: "𑀤𑀼𑀓𑁆𑀔"
+devanagari: "दुःख"
+siddham: "𑖟𑖲𑖾𑖏"
+english: "Suffering (unsatisfactoriness)"
+han: "苦"
+definition: |
+  **Khổ** là chữ Hán 苦 (Khổ), dịch Pāḷi *dukkha* (Sanskrit *duḥkha*). Chữ *dukkha* đối với *sukha* (lạc, dễ chịu). Ngoài đau đớn thân tâm, nó còn chỉ cái không vừa ý, không bền, không làm ta thỏa mãn được. Tiếng Anh dịch *suffering* hay *unsatisfactoriness*.
+
+  Khổ nghĩa là gì theo kinh? Bài pháp đầu tiên định nghĩa rất cụ thể:
+
+  > Ðây là Thánh đế về Khổ, này các Tỷ-kheo. Sanh là khổ, già là khổ, bệnh là khổ, chết là khổ, sầu, bi, khổ, ưu, não là khổ, oán gặp nhau là khổ, ái biệt ly là khổ, cầu không được là khổ. Tóm lại, năm thủ uẩn là khổ.
+
+  (Tương Ưng Bộ, [SN 56.11](https://suttacentral.net/sn56.11/vi/minh_chau), HT. Thích Minh Châu dịch.) Câu cuối là chỗ then chốt: khổ không chỉ là vài biến cố xấu mà là chính năm uẩn khi còn bị nắm giữ.
+
+  Kinh cũng phân ba lớp khổ (SN 38.14): khổ vì đau đớn (*dukkha-dukkhatā*), khổ vì các hành (*saṅkhāra-dukkhatā*), khổ vì biến hoại (*vipariṇāma-dukkhatā*). Lạc thọ cũng thuộc lớp thứ ba, vì nó đổi thay.
+origin: |
+  Khổ là đế thứ nhất trong bốn sự thật mà Đức Phật giảng cho năm vị Tỷ-kheo ở Isipatana ([SN 56.11](https://suttacentral.net/sn56.11/vi/minh_chau)). Ngài nói rõ khổ đế cần được *hiểu biết* trọn vẹn, khác với tập đế cần đoạn, diệt đế cần chứng, đạo đế cần tu.
+
+  Đạo Phật vì thế hay bị gọi là bi quan. Thật ra kinh nói khổ như thầy thuốc nói bệnh: nói để chữa, và ngay sau đó là con đường chấm dứt khổ.
+stories:
+  - title: "Nước mắt và bốn biển lớn"
+    summary: |
+      Ở Sāvatthi, Đức Phật hỏi các Tỷ-kheo cái gì nhiều hơn: nước trong bốn biển lớn, hay "dòng nước mắt tuôn chảy do các Ông than van, khóc lóc, phải hội ngộ với những gì không ưa, phải biệt ly với những gì mình thích, khi các Ông phải lưu chuyển luân hồi trong thời gian dài này" (HT. Thích Minh Châu dịch). Các vị đáp nước mắt nhiều hơn. Ngài kể ra những lần mất mẹ, mất cha, mất con, mất tài sản, rồi kết rằng như vậy đã đủ để nhàm chán các hành, ly tham, giải thoát.
+    ref: "SN 15.3 - Kinh Nước Mắt"
+sources:
+  - kinh: "SN 56.11 - Kinh Chuyển Pháp Luân"
+    ref: "định nghĩa khổ đế"
+    url: "https://suttacentral.net/sn56.11/vi/minh_chau"
+  - kinh: "SN 15.3 - Kinh Nước Mắt"
+    ref: "ví dụ bốn biển"
+    url: "https://suttacentral.net/sn15.3/vi/minh_chau"
+  - kinh: "SN 38.14 - Kinh Khổ"
+    ref: "ba loại khổ"
+    url: "https://suttacentral.net/sn38.14/vi/minh_chau"
+  - kinh: "Bát-nhã Tâm Kinh (T251)"
+    ref: "độ nhất thiết khổ ách"
+    url: "/blog/bat-nha-tam-kinh-t251/"
+relatedTerms: ["tu-dieu-de", "vo-thuong", "ngu-uan", "kho-hanh", "niet-ban"]
 ---
 
-**Khổ** (Pāḷi: *dukkha*) là sự bất toại nguyện, khổ đau vốn có trong đời sống do tham ái và bám chấp; là Thánh đế thứ nhất trong [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/).
+### Khổ trong cái nhìn Đại Thừa
 
-## Định nghĩa trong kinh
+*Bát-nhã Tâm Kinh* (T251, Huyền Trang dịch) mở đầu bằng việc Bồ-tát Quán Tự Tại
 
-Trong bài pháp đầu tiên (Kinh Chuyển Pháp Luân, SN 56.11), Đức Phật định nghĩa: "Sanh là khổ, già là khổ, bệnh là khổ, chết là khổ, sầu, bi, khổ, ưu, não là khổ, oán gặp nhau là khổ, ái biệt ly là khổ, cầu không được là khổ. Tóm lại, năm thủ uẩn là khổ" (bản Việt HT. Thích Minh Châu).
+> 照見五蘊皆空，度一切苦厄。
+> *(Chiếu kiến ngũ uẩn giai không, độ nhất thiết khổ ách.)*
 
-Kinh Khổ (SN 38.14) phân ra **ba khổ tánh**:
-- **Khổ khổ** (*dukkha-dukkhatā*): đau đớn thân tâm thông thường.
-- **Hoại khổ** (*vipariṇāma-dukkhatā*): khổ vì cái vui đổi thay, mất đi.
-- **Hành khổ** (*saṅkhāra-dukkhatā*): tính bất toàn, vô thường của mọi pháp do duyên tạo thành.
+(T08n0251, tr. 848c06-07; xem [bài Tâm Kinh](/blog/bat-nha-tam-kinh-t251/).) Kinh Nikāya nói năm thủ uẩn là khổ; Tâm Kinh nói thấy năm uẩn là không thì qua được khổ. Hai cách nói cùng nhắm vào năm uẩn, chỉ khác chỗ nhấn.
 
-Ngay sau định nghĩa, kinh luôn chỉ ra rằng khổ **có nguyên nhân** (ái), **có thể chấm dứt** (Niết-bàn) và **có con đường** (Bát chánh đạo). Vì vậy "đời là khổ" là một *nhận định* như lời chẩn bệnh của thầy thuốc, không phải một *thái độ* bi quan (TS. Thích Viên Trí, *Khái luận về Phật học*, tr. 14–16).
-
-## Đối chiếu ngôn ngữ
-
-| Pāḷi | Sanskrit | Hán | English |
-|---|---|---|---|
-| dukkha | duḥkha | 苦 (khổ) | suffering, unsatisfactoriness, stress |
-
-## Nguồn tra cứu chính thức
-
-- SN 56.11: [Pāḷi](https://suttacentral.net/sn56.11/pli/ms) · [Việt — HT. Thích Minh Châu](https://suttacentral.net/sn56.11/vi/minh_chau)
-- SN 38.14: [Pāḷi](https://suttacentral.net/sn38.14/pli/ms) · [Việt — HT. Thích Minh Châu](https://suttacentral.net/sn38.14/vi/minh_chau)
-- [Digital Pāḷi Dictionary — dukkha](https://www.dpdict.net/?q=dukkha) · Nyanatiloka, *Buddhist Dictionary*, mục "dukkha".
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
