@@ -68,5 +68,16 @@ relatedTerms: ["chanh-niem", "bat-chanh-dao", "niem-hoi-tho", "tho-vedana", "ngu
 
 Trong truyền thống Đại Thừa, bốn niệm xứ đứng đầu ba mươi bảy phẩm trợ đạo; cách giải phổ biến là quán thân bất tịnh, thọ là khổ, tâm vô thường, pháp vô ngã, và văn hệ Bát-nhã đọc thêm qua tánh Không. Thiền tông về sau hay nói "niệm" như sự tỉnh biết thường trực, nhưng gốc của nó vẫn là bốn niệm xứ này.
 
+### Các chi của Bốn niệm xứ
+
+| # | Chi |
+|---|---|
+| 1 | Thân niệm xứ |
+| 2 | Thọ niệm xứ |
+| 3 | Tâm niệm xứ |
+| 4 | Pháp niệm xứ |
+
+Bốn niệm xứ là một trong bảy nhóm của [37 phẩm trợ đạo](/tra-cuu/pham-tro-dao/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

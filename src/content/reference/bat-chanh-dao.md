@@ -89,5 +89,20 @@ relatedTerms: ["tu-dieu-de", "trung-dao", "chanh-kien", "chanh-niem", "chanh-din
 
 Đại Thừa vẫn giữ Bát Chánh Đạo trong ba mươi bảy phẩm trợ đạo. Trong truyền thống Đại Thừa, Bồ-tát cũng tu ba mươi bảy phẩm, nhưng tu với cái nhìn tánh Không và hồi hướng về Phật quả. Chỗ khác nhau nằm ở động cơ và cái nhìn, không ở danh sách tám chi.
 
+### Các chi của Bát Chánh Đạo
+
+| # | Chi |
+|---|---|
+| 1 | [Chánh kiến](/tra-cuu/chanh-kien/) |
+| 2 | [Chánh tư duy](/tra-cuu/chanh-tu-duy/) |
+| 3 | [Chánh ngữ](/tra-cuu/chanh-ngu/) |
+| 4 | [Chánh nghiệp](/tra-cuu/chanh-nghiep/) |
+| 5 | [Chánh mạng](/tra-cuu/chanh-mang/) |
+| 6 | [Chánh tinh tấn](/tra-cuu/chanh-tinh-tan/) |
+| 7 | [Chánh niệm](/tra-cuu/chanh-niem/) |
+| 8 | [Chánh định](/tra-cuu/chanh-dinh/) |
+
+Bát Chánh Đạo là một trong bảy nhóm của [37 phẩm trợ đạo](/tra-cuu/pham-tro-dao/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

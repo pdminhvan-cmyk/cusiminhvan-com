@@ -1,9 +1,13 @@
 ---
-term: "Ba mươi bảy phẩm trợ đạo (bodhipakkhiyā dhammā)"
+term: "Ba mươi bảy phẩm trợ đạo"
+aliases: ["37 phẩm trợ đạo", "Ba mươi bảy phẩm trợ đạo (bodhipakkhiyā dhammā)", "Tam thập thất đạo phẩm", "Ba mươi bảy bồ-đề phần", "pham tro dao", "bodhipakkhiyā dhammā", "bodhipakṣa dharma", "Thirty-seven Factors of Awakening", "三十七道品"]
+seoTitle: "Ba mươi bảy phẩm trợ đạo là gì? Bảy nhóm, 37 pháp"
+seoDescription: "Ba mươi bảy phẩm trợ đạo là gì: bốn niệm xứ, bốn chánh cần, bốn như ý túc, năm căn, năm lực, bảy giác chi, Bát Chánh Đạo; lời dặn ở Vesālī (DN 16)."
+hanViet: "Tam thập thất đạo phẩm"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-pham-tro-dao-hero-v1.webp"
 group: tu-tap
-aliases: ["pham tro dao", "37 phẩm trợ đạo", "ba mươi bảy phẩm trợ đạo", "bodhipakkhiya", "bodhipakkhiyā dhammā", "phần bồ đề", "bồ đề phần"]
-summary: "Nhóm ba mươi bảy pháp 'thuộc phần giác ngộ' mà Đức Phật dạy với thượng trí: 4 niệm xứ, 4 chánh cần, 4 như ý túc, 5 căn, 5 lực, 7 giác chi, Thánh đạo tám ngành. MN103 nêu đủ bảy nhóm này là chỗ Tăng-già phải cùng học trong hòa hợp."
+summary: "Bảy nhóm pháp, cộng lại ba mươi bảy, thuộc về phần giác ngộ: 4 niệm xứ, 4 chánh cần, 4 như ý túc, 5 căn, 5 lực, 7 giác chi, Bát Chánh Đạo."
 posts:
   - slug: "ma196-kinh-chau-na-chu-na-kinh"
     title: "MA196 - Kinh Châu-na (Trung A-hàm 196)"
@@ -16,24 +20,57 @@ related:
     url: "/tra-cuu/chanh-niem/"
   - label: "Tứ diệu đế"
     url: "/tra-cuu/tu-dieu-de/"
-updated: 2026-10-26
+updated: 2026-11-27
+pali: "bodhipakkhiyā dhammā"
+sanskrit: "bodhipakṣa dharma"
+brahmi: "𑀩𑁄𑀥𑀺𑀧𑀓𑁆𑀔𑀺𑀬𑀸 𑀥𑀫𑁆𑀫𑀸"
+devanagari: "बोधिपक्ष धर्म"
+siddham: "𑖤𑖺𑖠𑖰𑖢𑖎𑖿𑖬 𑖠𑖨𑖿𑖦"
+english: "Thirty-seven Factors of Awakening"
+han: "三十七道品"
+definition: |
+  **Ba mươi bảy phẩm trợ đạo** là cách gọi Việt của chữ Hán 三十七道品 (Tam thập thất đạo phẩm), còn gọi 三十七菩提分法 (Tam thập thất bồ-đề phần pháp). Pāḷi là *bodhipakkhiyā dhammā*: *bodhi* là giác ngộ, *pakkhiya* là thuộc về phía, về phần. Tức là những pháp đứng về phía giác ngộ. Tiếng Anh: *Thirty-seven Factors of Awakening*.
+
+  Ba mươi bảy phẩm trợ đạo gồm bảy nhóm: bốn niệm xứ, bốn chánh cần, bốn như ý túc, năm căn, năm lực, bảy giác chi và Thánh đạo tám ngành. Cộng lại 4 + 4 + 4 + 5 + 5 + 7 + 8 = 37. Con số 37 là cách đếm của truyền thống; trong kinh, Đức Phật thường chỉ kể tên bảy nhóm.
+
+  Nhiều chi lặp lại giữa các nhóm. Tinh tấn có mặt trong chánh cần, như ý túc, căn, lực, giác chi và chánh đạo. Niệm, định, tuệ cũng vậy. Nên 37 không phải 37 thứ khác nhau, mà là vài phẩm chất được nhìn từ nhiều góc độ tu tập.
+origin: |
+  Bảy nhóm này xuất hiện nhiều lần trong Nikāya như một bản tóm tắt toàn bộ pháp hành. Trong Kinh Nghĩ Như Thế Nào ([MN 103](/blog/mn103-kinh-nghi-nhu-the-nao-kinti/)), Đức Phật nêu đúng bảy nhóm ấy làm chỗ chúng Tăng phải cùng học trong hòa hợp, không tranh cãi. Trong Đại Kinh Sakuludāyi ([MN 77](/blog/mn77-dai-kinh-sakaludayin-mahasakuludayi/)), Ngài kể bảy nhóm này trong số những pháp đã giảng, nhờ đó các đệ tử đạt đến cứu cánh thắng trí. Tương Ưng Bộ dành riêng cho mỗi nhóm một tương ưng: SN 47 (niệm xứ), SN 49 (chánh cần), SN 51 (như ý túc), SN 48 (căn), SN 50 (lực), SN 46 (giác chi), SN 45 (đạo).
+
+  Bảng dưới đây dẫn tới trang riêng của từng chi. Những chi chưa có trang sẽ được bổ sung dần.
+stories:
+  - title: "Lời dặn ở Vesālī trước khi nhập diệt"
+    summary: |
+      Ba tháng trước khi nhập diệt, sau khi xả bỏ thọ hành ở điện Cāpāla, Đức Phật bảo Tôn giả Ānanda tập họp các Tỷ-kheo sống quanh Vesālī tại giảng đường Trùng Các. Ngài dạy: "Chính là Bốn Niệm xứ, Bốn Chánh cần, Bốn Thần túc, Năm Căn, Năm Lực, Bảy Bồ-đề phần, Tám Thánh đạo phần" là những pháp do Ngài chứng ngộ và giảng dạy, mà các đệ tử "phải khéo học hỏi, thực chứng, tu tập và truyền rộng để cho phạm hạnh được trường tồn, vĩnh cửu" ([DN 16](https://suttacentral.net/dn16/vi/minh_chau), HT. Thích Minh Châu dịch). Bảy nhóm ấy chính là ba mươi bảy phẩm trợ đạo.
+    ref: "DN 16 - Kinh Đại Bát-niết-bàn"
+sources:
+  - kinh: "DN 16 - Kinh Đại Bát-niết-bàn"
+    ref: "lời dặn ở Vesālī"
+    url: "https://suttacentral.net/dn16/vi/minh_chau"
+  - kinh: "MN 103 - Kinh Nghĩ Như Thế Nào"
+    ref: "bảy nhóm pháp cùng học trong hòa hợp"
+    url: "/blog/mn103-kinh-nghi-nhu-the-nao-kinti/"
+  - kinh: "MN 77 - Đại Kinh Sakuludāyi"
+    ref: "bảy nhóm pháp đưa đến thắng trí"
+    url: "/blog/mn77-dai-kinh-sakaludayin-mahasakuludayi/"
+relatedTerms: ["bat-chanh-dao", "tu-niem-xu", "that-giac-chi", "chanh-niem", "chanh-tinh-tan"]
 ---
 
-**Định nghĩa.** *Bodhipakkhiyā dhammā* — "những pháp thuộc phần giác ngộ" (*bodhi*: giác ngộ; *pakkhiya*: thuộc về phần). Truyền thống gom thành **bảy nhóm, cộng lại đủ ba mươi bảy pháp**. Đây là những pháp Đức Phật nhiều lần nói là do Ngài **tự chứng với thượng trí** (*abhiññā*) rồi giảng dạy; trong [Kinh Nghĩ Như Thế Nào (MN103)](/blog/mn103-kinh-nghi-nhu-the-nao-kinti/), chính nhóm pháp này được nêu ra như chỗ mà toàn thể Tăng-già phải **cùng học trong hòa đồng, hoan hỷ, không cãi lộn**.
+### Bảng 37 phẩm trợ đạo
 
-**Bảy nhóm (37 pháp).**
+| Nhóm | Các chi |
+|---|---|
+| [Bốn niệm xứ](/tra-cuu/tu-niem-xu/) (4) | Thân niệm xứ, Thọ niệm xứ, Tâm niệm xứ, Pháp niệm xứ |
+| Bốn chánh cần (4) | Luật nghi cần, Đoạn cần, Tu cần, Tùy hộ cần |
+| Bốn như ý túc (4) | Dục như ý túc, Tinh tấn như ý túc, Tâm như ý túc, Tư duy như ý túc |
+| Năm căn (5) | Tín, Tinh tấn, [Niệm](/tra-cuu/chanh-niem/), [Định](/tra-cuu/chanh-dinh/), Tuệ |
+| Năm lực (5) | Tín, Tinh tấn, [Niệm](/tra-cuu/chanh-niem/), [Định](/tra-cuu/chanh-dinh/), Tuệ |
+| [Bảy giác chi](/tra-cuu/that-giac-chi/) (7) | Niệm, Trạch pháp, Tinh tấn, Hỷ, Khinh an, Định, Xả |
+| [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/) (8) | [Chánh kiến](/tra-cuu/chanh-kien/), [Chánh tư duy](/tra-cuu/chanh-tu-duy/), [Chánh ngữ](/tra-cuu/chanh-ngu/), [Chánh nghiệp](/tra-cuu/chanh-nghiep/), [Chánh mạng](/tra-cuu/chanh-mang/), [Chánh tinh tấn](/tra-cuu/chanh-tinh-tan/), [Chánh niệm](/tra-cuu/chanh-niem/), [Chánh định](/tra-cuu/chanh-dinh/) |
 
-1. **Bốn niệm xứ** (*cattāro satipaṭṭhānā*) — quán thân, thọ, tâm, pháp.
-2. **Bốn chánh cần** (*cattāro sammappadhānā*) — ngăn ác chưa sanh, trừ ác đã sanh, sanh thiện chưa sanh, nuôi thiện đã sanh.
-3. **Bốn như ý túc** (*cattāro iddhipādā*) — dục, tấn, tâm, tư duy (thẩm).
-4. **Năm căn** (*pañcindriyāni*) — tín, tấn, niệm, định, tuệ.
-5. **Năm lực** (*pañca balāni*) — tín, tấn, niệm, định, tuệ (ở mức vững không bị lay chuyển).
-6. **Bảy giác chi** (*satta bojjhaṅgā*, bảy bồ đề phần) — niệm, trạch pháp, tinh tấn, hỷ, khinh an, định, xả.
-7. **Thánh đạo tám ngành** (*ariyo aṭṭhaṅgiko maggo*) — chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định.
+### Ba mươi bảy phẩm trợ đạo trong cái nhìn Đại Thừa
 
-4 + 4 + 4 + 5 + 5 + 7 + 8 = **37**.
-
-**Đối chiếu ngôn ngữ.** Pāḷi *bodhipakkhiyā dhammā* · Sanskrit *bodhipakṣa / bodhipakṣika dharma* · Hán <span class="han">三十七菩提分法</span> / <span class="han">三十七道品</span> (ba mươi bảy bồ-đề-phần pháp / ba mươi bảy đạo phẩm) · English *the thirty-seven qualities leading to awakening*.
+Truyền thống Đại Thừa giữ nguyên bảy nhóm này dưới tên 三十七道品 (Tam thập thất đạo phẩm) và xem chúng là pháp chung cho cả Thanh văn lẫn Bồ-tát; điểm khác là Bồ-tát tu chúng với tâm Bồ-đề và quán tánh Không. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral — MN103](https://suttacentral.net/mn103), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Danh mục bảy nhóm theo cách trình bày phổ biến trong Nikāya.
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
