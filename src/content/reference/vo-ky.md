@@ -1,6 +1,7 @@
 ---
 term: "Vô ký (abyākata)"
 type: thuat-ngu
+group: nen-tang
 aliases: ["abyākata", "avyākata", "vô ký", "không tuyên bố", "câu hỏi vô ký", "dasa abyākatavatthūni"]
 summary: "Những vấn đề Đức Phật gác lại, không tuyên bố, vì không đưa đến đoạn khổ — không phải vì Ngài không biết."
 posts:

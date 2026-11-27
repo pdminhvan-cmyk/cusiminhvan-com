@@ -1,6 +1,7 @@
 ---
 term: "Năm triền cái (pañca nīvaraṇa)"
 type: thuat-ngu
+group: phien-nao
 aliases: ["năm triền cái", "ngũ cái", "nīvaraṇa", "triền cái", "五蓋"]
 summary: "Năm pháp ngăn che tâm, cản trở định và tuệ: tham dục, sân hận, hôn trầm thụy miên, trạo cử hối tiếc, nghi ngờ."
 posts:

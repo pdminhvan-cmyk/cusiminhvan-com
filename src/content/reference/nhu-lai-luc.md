@@ -1,6 +1,7 @@
 ---
 term: "Mười Như Lai lực (dasa tathāgatabalāni)"
 type: thuat-ngu
+group: qua-vi
 summary: "Mười trí lực riêng của một bậc Chánh Đẳng Giác, nhờ đó Như Lai cất tiếng rống sư tử giữa các hội chúng."
 posts:
   - slug: "mn12-dai-kinh-su-tu-hong-mahasihanada"

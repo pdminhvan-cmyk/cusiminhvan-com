@@ -1,6 +1,7 @@
 ---
 term: "Khổ hạnh (dukkarakārikā)"
 type: thuat-ngu
+group: tu-tap
 aliases: ["khổ hạnh", "ép xác", "dukkarakārikā", "苦行"]
 summary: "Lối tu hành hạ thân xác (nhịn ăn, nín thở…) phổ biến ở Ấn Độ thời Đức Phật; Bồ-tát thực hành sáu năm rồi từ bỏ vì không đưa đến giác ngộ."
 posts:

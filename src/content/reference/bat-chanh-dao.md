@@ -1,6 +1,7 @@
 ---
 term: "Bát Chánh Đạo"
 type: thuat-ngu
+group: tu-tap
 summary: "Con đường tám nhánh dẫn đến giải thoát: chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định."
 posts:
   - slug: "sa1043-kinh-be-la-ma"

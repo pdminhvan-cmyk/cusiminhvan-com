@@ -1,6 +1,7 @@
 ---
 term: "Nghĩ tưởng (maññanā / maññati)"
 type: thuat-ngu
+group: than-tam
 summary: "Thao tác tâm cài thêm \"tôi / của tôi\" vào đối tượng sau khi tri giác; theo MN1 là gốc sinh chấp thủ và khổ."
 posts:
   - slug: "ma106-kinh-tuong"

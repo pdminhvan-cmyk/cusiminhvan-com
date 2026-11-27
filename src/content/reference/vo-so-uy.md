@@ -1,6 +1,7 @@
 ---
 term: "Bốn pháp vô sở úy (vesārajja)"
 type: thuat-ngu
+group: qua-vi
 summary: "Bốn điều khiến Như Lai hoàn toàn không khiếp sợ khi tuyên bố về sự giác ngộ của mình trước mọi hội chúng."
 posts:
   - slug: "mn12-dai-kinh-su-tu-hong-mahasihanada"

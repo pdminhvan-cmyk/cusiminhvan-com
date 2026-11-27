@@ -1,6 +1,7 @@
 ---
 term: "Hộ trì chân lý (saccānurakkhaṇā)"
 type: "thuat-ngu"
+group: tang-doan
 aliases: ["saccānurakkhaṇā", "saccānurakkhana", "giữ gìn chân lý", "preservation of truth"]
 summary: "Tầng đầu trong ba tầng chân lý của MN95: nói đúng mức chỗ mình dựa ('đây là niềm tin của tôi') mà không kết luận một chiều 'chỉ đây là thật, ngoài ra là sai'."
 posts:

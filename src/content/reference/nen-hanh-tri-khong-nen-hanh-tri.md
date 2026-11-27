@@ -1,6 +1,7 @@
 ---
 term: "Nên hành trì – không nên hành trì (sevitabba – asevitabba)"
 type: thuat-ngu
+group: tu-tap
 aliases: ["Nên hành trì, không nên hành trì", "sevitabba", "asevitabba", "Sevitabbāsevitabba", "nên thân cận, không nên thân cận"]
 summary: "Thước đo Đức Phật dạy trong MN114: điều gì khi theo mà các pháp bất thiện tăng, thiện giảm thì không nên theo; điều gì khi theo mà bất thiện giảm, thiện tăng thì nên theo."
 posts:

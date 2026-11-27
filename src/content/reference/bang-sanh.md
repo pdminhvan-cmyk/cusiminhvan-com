@@ -1,6 +1,7 @@
 ---
 term: "Bàng sanh (tiracchānayoni)"
 type: "thuat-ngu"
+group: nghiep-coi
 aliases: ["tiracchānayoni", "súc sanh", "loài bàng sanh", "cõi thú"]
 summary: "Cảnh giới loài vật — một trong các đọa xứ; kinh phân theo thức ăn và nơi sống, nơi 'chỉ có ăn lẫn nhau và ăn thịt kẻ yếu', không có pháp hành thiện hành."
 posts:

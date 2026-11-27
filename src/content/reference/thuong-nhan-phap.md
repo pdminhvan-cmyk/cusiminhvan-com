@@ -1,6 +1,7 @@
 ---
 term: "Pháp thượng nhân (uttari manussadhamma)"
 type: thuat-ngu
+group: qua-vi
 summary: "Pháp vượt trên người thường: thiền chứng, tri kiến thù thắng xứng đáng bậc Thánh."
 posts:
   - slug: "ma26-kinh-cu-ni-su-cu-ni-su-kinh"

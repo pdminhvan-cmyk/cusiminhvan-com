@@ -1,6 +1,7 @@
 ---
 term: "Pháp là chỗ nương tựa (dhammappaṭisaraṇa)"
 type: thuat-ngu
+group: tang-doan
 summary: "Sau khi Phật diệt độ, Tăng-già nương tựa nơi Pháp–Luật chứ không nơi một cá nhân kế vị."
 posts:
   - slug: "ma145-kinh-cu-mac-muc-kien-lien-cu-mac-muc-kien-lien-kinh"

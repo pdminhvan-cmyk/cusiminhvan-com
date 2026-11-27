@@ -1,6 +1,7 @@
 ---
 term: "Chánh niệm (sati)"
 type: thuat-ngu
+group: tu-tap
 summary: "Sự tỉnh giác, có mặt trọn vẹn với hiện tại một cách không phán xét."
 posts:
   - slug: "ma81-kinh-niem-than-niem-than-kinh"

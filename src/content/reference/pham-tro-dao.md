@@ -1,6 +1,7 @@
 ---
 term: "Ba mươi bảy phẩm trợ đạo (bodhipakkhiyā dhammā)"
 type: thuat-ngu
+group: tu-tap
 aliases: ["pham tro dao", "37 phẩm trợ đạo", "ba mươi bảy phẩm trợ đạo", "bodhipakkhiya", "bodhipakkhiyā dhammā", "phần bồ đề", "bồ đề phần"]
 summary: "Nhóm ba mươi bảy pháp 'thuộc phần giác ngộ' mà Đức Phật dạy với thượng trí: 4 niệm xứ, 4 chánh cần, 4 như ý túc, 5 căn, 5 lực, 7 giác chi, Thánh đạo tám ngành. MN103 nêu đủ bảy nhóm này là chỗ Tăng-già phải cùng học trong hòa hợp."
 posts:

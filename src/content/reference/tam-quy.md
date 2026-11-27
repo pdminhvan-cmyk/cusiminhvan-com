@@ -1,6 +1,7 @@
 ---
 term: "Tàm quý (hiri-ottappa)"
 type: thuat-ngu
+group: tu-tap
 aliases: ["tàm quý", "hiri", "ottappa", "hiri-ottappa", "tàm và quý"]
 summary: "Hai pháp thiện làm nền giới hạnh: tàm là tự hổ thẹn với điều ác, quý là ghê sợ quả báo của điều ác."
 posts:

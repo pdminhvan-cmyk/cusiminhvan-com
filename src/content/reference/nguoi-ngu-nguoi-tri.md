@@ -1,6 +1,7 @@
 ---
 term: "Người ngu và người trí (bāla–paṇḍita)"
 type: "thuat-ngu"
+group: qua-vi
 aliases: ["bāla", "paṇḍita", "kẻ ngu", "bậc trí", "hiền ngu"]
 summary: "Hai hạng người trong kinh điển Pāḷi, phân biệt không theo học thức mà theo ba nghiệp: kẻ ngu nghĩ–nói–làm ác, bậc trí nghĩ–nói–làm thiện."
 posts:

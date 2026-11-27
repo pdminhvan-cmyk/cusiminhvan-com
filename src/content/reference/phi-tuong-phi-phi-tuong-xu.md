@@ -1,6 +1,7 @@
 ---
 term: "Phi tưởng phi phi tưởng xứ (nevasaññānāsaññāyatana)"
 type: thuat-ngu
+group: tu-tap
 aliases: ["phi tưởng phi phi tưởng xứ", "nevasaññānāsaññāyatana", "nevasannanasannayatana", "phi tưởng phi phi tưởng"]
 summary: "Tầng thiền vô sắc cao nhất; MN106 gọi là 'thủ trước tối thượng' — cái đáng-nắm-nhất mà người tu thiền có thể vẫn chấp vào."
 posts:

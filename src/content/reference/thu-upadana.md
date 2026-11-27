@@ -1,6 +1,7 @@
 ---
 term: "Bốn chấp thủ (upādāna)"
 type: thuat-ngu
+group: phien-nao
 aliases: ["upādāna", "chấp thủ", "thủ", "bốn thủ", "tứ thủ"]
 summary: "Bốn cách tâm bám níu làm nhiên liệu cho khổ: dục thủ, kiến thủ, giới cấm thủ, ngã luận thủ."
 posts:

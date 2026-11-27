@@ -1,6 +1,7 @@
 ---
 term: "Thiền (jhāna)"
 type: thuat-ngu
+group: tu-tap
 summary: "Các tầng định sâu: từ Thiền thứ nhất (có tầm có tứ, hỷ lạc do ly dục sanh) đến Thiền thứ tư (xả niệm thanh tịnh)."
 posts:
   - slug: "sa1042-kinh-be-la-ma"

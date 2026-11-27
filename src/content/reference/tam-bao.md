@@ -1,6 +1,7 @@
 ---
 term: "Tam bảo (Phật – Pháp – Tăng)"
 type: thuat-ngu
+group: tang-doan
 summary: "Ba ngôi báu mà người Phật tử quy y: Đức Phật, Chánh pháp và Tăng đoàn."
 posts:
   - slug: "sa1043-kinh-be-la-ma"

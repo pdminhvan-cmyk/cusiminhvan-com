@@ -1,6 +1,7 @@
 ---
 term: "Hương ấm (gandhabba)"
 type: "thuat-ngu"
+group: nghiep-coi
 aliases: ["gandhabba", "huong am", "càn-thát-bà nhập thai", "thức tái sinh nhập thai"]
 summary: "Trong ngữ cảnh nhập thai, gandhabba (bản Việt dịch 'hương ấm') là điều kiện thứ ba để thọ thai: cha mẹ giao hợp, người mẹ trong thời có thể thọ thai, và gandhabba hiện hữu. MN93 dùng điểm này để bác thuyết giai cấp: không ai biết gandhabba sắp nhập thai thuộc giai cấp nào."
 posts:

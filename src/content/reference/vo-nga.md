@@ -1,6 +1,7 @@
 ---
 term: "Vô ngã (anattā)"
 type: thuat-ngu
+group: nen-tang
 summary: "Không có một cái \"tôi\" thường hằng, độc lập. Mọi thứ do duyên hợp mà thành."
 posts:
   - slug: "thang-man-05-nhu-lai-tang-nhat-de-nhat-y-t353"

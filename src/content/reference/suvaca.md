@@ -1,6 +1,7 @@
 ---
 term: "Dễ dạy (suvaca)"
 type: thuat-ngu
+group: tang-doan
 summary: "Người dễ nói, dễ khuyên dạy. Theo MN21, dễ dạy thật là dễ dạy vì kính Pháp, không phải vì được y áo, đồ ăn, chỗ ở, thuốc men."
 posts:
   - slug: "mn21-kinh-vi-du-cai-cua-kakacupama"

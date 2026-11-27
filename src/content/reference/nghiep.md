@@ -1,6 +1,7 @@
 ---
 term: "Nghiệp (kamma)"
 type: thuat-ngu
+group: nghiep-coi
 summary: "Hành động có chủ ý (thân–khẩu–ý) và năng lực tạo quả của nó; nền tảng MN135."
 posts:
   - slug: "sa1077-kinh-giac"

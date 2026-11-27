@@ -1,6 +1,7 @@
 ---
 term: "Đại Thừa (Mahāyāna)"
 type: thuat-ngu
+group: dai-thua
 aliases: ["Mahāyāna","大乘","Đại thừa"]
 summary: "“Cỗ xe lớn” — truyền thống Phật giáo đặt lý tưởng Bồ-tát (cầu giác ngộ để độ tất cả chúng sinh) làm trung tâm; kinh điển gồm hệ Bát-nhã, Pháp Hoa, Hoa Nghiêm, Tịnh Độ…"
 posts:

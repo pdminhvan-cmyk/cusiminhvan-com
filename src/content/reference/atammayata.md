@@ -1,6 +1,7 @@
 ---
 term: "Atammayatā (vô tham ái, không bị cái ấy quy định)"
 type: "thuat-ngu"
+group: nen-tang
 aliases: ["atammayata", "vô tham ái", "không do cái ấy tạo thành"]
 summary: "Thái độ không nhận bất cứ kinh nghiệm nào — kể cả thiền chứng cao nhất — làm 'của ta'. MN113 dạy bậc chân nhân lấy atammayatā làm chỗ nương để thiền định không thành nền cho ngã mạn."
 posts:

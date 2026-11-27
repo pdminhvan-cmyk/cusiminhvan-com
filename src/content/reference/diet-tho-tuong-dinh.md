@@ -1,6 +1,7 @@
 ---
 term: "Diệt thọ tưởng định (saññāvedayitanirodha)"
 type: thuat-ngu
+group: tu-tap
 aliases: ["diệt thọ tưởng định", "diệt tận định", "saññāvedayitanirodha", "diệt thọ tưởng"]
 summary: "Sự diệt của tưởng và thọ — thiền chứng cao nhất, vào không do ý chí mà do tâm đã tu tập; ba hành lặng và sống lại theo trật tự ngược nhau."
 posts:

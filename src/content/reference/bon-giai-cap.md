@@ -1,6 +1,7 @@
 ---
 term: "Bốn giai cấp (cattāro vaṇṇā)"
 type: "thuat-ngu"
+group: tang-doan
 aliases: ["bốn giai cấp", "bốn chủng tánh", "cattaro vanna", "vaṇṇa", "tứ tánh"]
 summary: "Bốn giai cấp trong xã hội Ấn Độ cổ: Bà-la-môn (tư tế), Sát-đế-lỵ (vua chúa – võ sĩ), Phệ-xá (nông – thương), Thủ-đà (lao dịch); Đức Phật bác việc lấy dòng dõi làm thước đo giá trị con người."
 posts:

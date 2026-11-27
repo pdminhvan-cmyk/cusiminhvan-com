@@ -1,6 +1,7 @@
 ---
 term: "Thọ (vedanā)"
 type: thuat-ngu
+group: than-tam
 aliases: ["thọ", "cảm thọ", "vedanā", "lạc thọ", "khổ thọ", "bất khổ bất lạc thọ"]
 summary: "Cảm giác dễ chịu, khó chịu hay trung tính khởi lên khi căn gặp cảnh; Thế Tôn phân tích thọ theo nhiều cách: 2, 3, 5, 6, 18, 36, 108."
 posts:

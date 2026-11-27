@@ -1,6 +1,7 @@
 ---
 term: "Thân kiến (sakkāyadiṭṭhi)"
 type: thuat-ngu
+group: phien-nao
 aliases: ["thân kiến", "sakkāyadiṭṭhi", "sakkaya ditthi", "hai mươi thân kiến"]
 summary: "Kiến chấp năm uẩn là ngã / của ngã, theo bốn cách cho mỗi uẩn — thành hai mươi vế; là kiết sử đầu tiên bị đoạn khi chứng Dự Lưu."
 posts:

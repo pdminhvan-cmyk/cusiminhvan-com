@@ -1,6 +1,7 @@
 ---
 term: "Mười khả hỷ pháp (dasa pasādanīyā dhammā)"
 type: thuat-ngu
+group: tang-doan
 summary: "Mười phẩm chất khiến người ta đặt niềm tin, nương tựa nơi một Tỳ-kheo — tiêu chuẩn Ānanda nêu trong MN108."
 posts:
   - slug: "ma145-kinh-cu-mac-muc-kien-lien-cu-mac-muc-kien-lien-kinh"

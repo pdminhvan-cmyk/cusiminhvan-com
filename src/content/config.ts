@@ -28,6 +28,7 @@ const reference = defineCollection({
     term: z.string(),
     type: z.enum(['thuat-ngu', 'dia-danh', 'nhan-vat', 'thoi-diem', 'tac-pham', 'tac-gia', 'giang-su']),
     types: z.array(z.enum(['thuat-ngu', 'dia-danh', 'nhan-vat', 'thoi-diem', 'tac-pham', 'tac-gia', 'giang-su'])).default([]),
+    group: z.string().optional(),   // nhóm con Giáo lý (slug, xem TERM_GROUPS)
     image: z.string().optional(),
     aliases: z.array(z.string()).default([]),
     summary: z.string(),            // mô tả ngắn (hiện ở trang tra cứu)

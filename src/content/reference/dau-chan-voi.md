@@ -1,6 +1,7 @@
 ---
 term: "Dấu chân voi (hatthipadopama)"
 type: "thuat-ngu"
+group: tu-tap
 aliases: ["hatthipadopama", "dấu chân voi", "ví dụ dấu chân voi", "tượng tích dụ"]
 summary: "Ẩn dụ của hai kinh 'dấu chân voi' (MN27, MN28): như dấu chân voi thâu nhiếp mọi dấu chân loài khác, một pháp/một lộ trình thâu nhiếp phần còn lại — và lòng tin chỉ viên mãn khi tự mình đi hết dấu."
 posts:

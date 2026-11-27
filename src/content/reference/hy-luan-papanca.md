@@ -1,6 +1,7 @@
 ---
 term: "Hý luận (papañca)"
 type: thuat-ngu
+group: than-tam
 aliases: ["papañca", "hý luận", "vọng tưởng hý luận", "papañcārāma"]
 summary: "Sự khuếch tán của tâm thành vọng tưởng, tranh biện; gốc từ ái, mạn và tà kiến."
 posts:

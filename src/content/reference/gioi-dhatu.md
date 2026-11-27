@@ -1,6 +1,7 @@
 ---
 term: "Giới (dhātu)"
 type: "thuat-ngu"
+group: than-tam
 aliases: ["dhātu", "dhatu", "giới", "yếu tố", "element"]
 summary: "Thành phần, yếu tố cấu thành thân tâm và thế giới; MN115 nêu sáu cách chia — 18, 6, 6, 6, 3, 2 — cộng 41 giới."
 posts:

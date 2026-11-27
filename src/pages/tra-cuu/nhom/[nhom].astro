@@ -18,6 +18,6 @@ const { g } = Astro.props;
       <h2>{g.icon} {g.label}</h2>
       <p class="sub">{g.desc}</p>
     </div>
-    <Glossary only={g.types} current={g.slug} />
+    <Glossary only={g.types} current={g.slug} byGroup={g.slug === 'thuat-ngu'} />
   </section>
 </BaseLayout>
