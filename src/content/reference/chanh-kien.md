@@ -1,9 +1,13 @@
 ---
-term: "Chánh kiến (sammādiṭṭhi)"
+term: "Chánh kiến"
+aliases: ["Chánh kiến (sammādiṭṭhi)", "Chánh tri kiến", "sammādiṭṭhi", "samyagdṛṣṭi", "Right View", "正見"]
+seoTitle: "Chánh kiến là gì? Chi đầu của Bát Chánh Đạo"
+seoDescription: "Chánh kiến (sammādiṭṭhi) là gì: trí về khổ, khổ tập, khổ diệt và con đường (SN 45.8); chánh kiến đi hàng đầu (MN 117); bài giảng của Sāriputta MN 9."
+hanViet: "Chánh kiến"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-chanh-kien-hero-v1.webp"
 group: tu-tap
-aliases: ["Chánh kiến", "sammādiṭṭhi", "正見"]
-summary: "Chi thứ nhất của Bát Chánh Đạo: cái thấy đúng — biết tà là tà, chánh là chánh; trong MN117 là chi “đi hàng đầu” của cả con đường."
+summary: "Cái thấy đúng: trí về khổ, nguyên nhân của khổ, sự diệt khổ và con đường; chi đầu tiên và dẫn đường của Bát Chánh Đạo."
 posts:
   - slug: "phap-hoa-27-pham-dieu-trang-nghiem-vuong-t262"
     title: "Kinh Pháp Hoa phẩm 27: Phẩm Diệu Trang Nghiêm Vương Bổn Sự - Thiện tri thức là nhân duyên lớn (T262)"
@@ -32,21 +36,44 @@ related:
     url: "https://suttacentral.net/mn117/pli/ms"
   - label: "MN 9 — Kinh Chánh Tri Kiến (SuttaCentral)"
     url: "https://suttacentral.net/mn9/vi/minh_chau"
-updated: 2026-10-20
+updated: 2026-11-27
+pali: "sammādiṭṭhi"
+sanskrit: "samyagdṛṣṭi"
+brahmi: "𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺"
+devanagari: "सम्यग्दृष्टि"
+siddham: "𑖭𑖦𑖿𑖧𑖐𑖿𑖟𑖴𑖬𑖿𑖘𑖰"
+english: "Right View"
+han: "正見"
+definition: |
+  **Chánh kiến** là chữ Hán 正見 (Chánh kiến), dịch Pāḷi *sammādiṭṭhi* (Sanskrit *samyagdṛṣṭi*). *Sammā* là đúng, trọn vẹn; *diṭṭhi* là cái thấy, quan điểm. Bản Việt của HT. Thích Minh Châu thường dịch là "chánh tri kiến". Tiếng Anh: *Right View*.
+
+  Chánh kiến nghĩa là gì? Kinh Phân Tích trả lời gọn: "chính là trí về khổ, trí về khổ tập, trí về khổ diệt, trí về con đường đưa đến khổ diệt" (Tương Ưng Bộ, [SN 45.8](https://suttacentral.net/sn45.8/vi/minh_chau), HT. Thích Minh Châu dịch). Nói cách khác, chánh kiến là thấy rõ Tứ Thánh Đế.
+
+  Chánh kiến không chỉ là học thuộc giáo lý. Trong Đại Kinh Bốn Mươi, Đức Phật nói "chánh kiến đi hàng đầu", rồi giải thích: "Tuệ tri tà kiến là tà kiến, tuệ tri chánh kiến là chánh kiến" ([MN 117](/blog/mn117-dai-kinh-bon-muoi-mahacattarisaka/), [bản HT. Thích Minh Châu](https://suttacentral.net/mn117/vi/minh_chau)). Biết đâu là cái thấy sai cũng thuộc về cái thấy đúng.
+origin: |
+  Đại Kinh Bốn Mươi ([MN 117](/blog/mn117-dai-kinh-bon-muoi-mahacattarisaka/)) phân chánh kiến làm hai tầng: tầng còn hữu lậu, tin có nghiệp và quả của nghiệp, có đời này đời sau; và tầng siêu thế của bậc Thánh. Kinh cũng cho thấy chánh kiến đứng trước và soi đường cho chánh tư duy, chánh ngữ, chánh nghiệp. Trong [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/), nó vừa là điểm khởi đầu vừa là cái được hoàn thiện ở cuối.
+stories:
+  - title: "Bài giảng của Tôn giả Sāriputta"
+    summary: |
+      Tôn giả Sāriputta mở lời với chúng Tỷ-kheo: "Chư Hiền, chánh tri kiến, chánh tri kiến, được gọi là như vậy." Ngài hỏi đến mức nào thì một Thánh đệ tử có chánh tri kiến. Các Tỷ-kheo đáp: "Chúng tôi từ xa đến để được hiểu ý nghĩa lời nói ấy từ Tôn giả Sāriputta" ([MN 9](https://suttacentral.net/mn9/vi/minh_chau), HT. Thích Minh Châu dịch). Từ đó Ngài giảng nhiều lối vào chánh kiến: thiện và bất thiện, các loại thức ăn, bốn sự thật, từng chi duyên khởi, và các lậu hoặc.
+    ref: "MN 9 - Kinh Chánh Tri Kiến"
+    slug: "mn9-kinh-chanh-tri-kien-sammaditthi"
+sources:
+  - kinh: "SN 45.8 - Kinh Phân Tích"
+    ref: "định nghĩa chánh tri kiến"
+    url: "https://suttacentral.net/sn45.8/vi/minh_chau"
+  - kinh: "MN 117 - Đại Kinh Bốn Mươi"
+    ref: "chánh kiến đi hàng đầu"
+    url: "/blog/mn117-dai-kinh-bon-muoi-mahacattarisaka/"
+  - kinh: "MN 9 - Kinh Chánh Tri Kiến"
+    ref: "bài giảng của Sāriputta"
+    url: "/blog/mn9-kinh-chanh-tri-kien-sammaditthi/"
+relatedTerms: ["bat-chanh-dao", "tu-dieu-de", "chanh-niem", "chanh-dinh", "duyen-khoi"]
 ---
 
-**Định nghĩa.** *Sammādiṭṭhi* — "cái thấy đúng", chi thứ nhất của [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/). Đối lại là tà kiến (*micchādiṭṭhi*).
+### Chánh kiến trong cái nhìn Đại Thừa
 
-**Trong MN117 (Đại Kinh Bốn Mươi).** Chánh kiến "đi hàng đầu" (*pubbaṅgamā*) theo ba nghĩa:
-- **Biết phân biệt**: với từng chi kiến, tư duy, ngữ, nghiệp, mạng, "tuệ tri tà là tà, chánh là chánh" — sự tuệ tri ấy chính là chánh kiến.
-- **Mắt xích đầu**: từ chánh kiến sinh chánh tư duy, rồi lần lượt đến chánh định, chánh trí, chánh giải thoát (mười chi của bậc A-la-hán).
-- **Đối trị**: nơi người có chánh kiến, tà kiến và các ác pháp do nó sinh ra bị tiêu mòn.
-
-Kinh chia chánh kiến làm **hai loại**: (1) *hữu lậu, thuộc phước báo, đưa đến quả sanh y* — tin có bố thí, có quả nghiệp thiện ác, có đời này đời khác, có cha mẹ, có hóa sanh, có Sa-môn chân chánh; (2) *Thánh, vô lậu, siêu thế, thuộc đạo chi* — chính trí tuệ (tuệ căn, tuệ lực, trạch pháp giác chi) nơi người đang tu Thánh đạo. Tà kiến là mười điều "không có" đối lại. Chánh kiến cùng chánh tinh tấn và chánh niệm là ba pháp "chạy vòng quanh" mỗi chi.
-
-**Trong MA189 (Kinh Thánh Đạo, bản Hán tương đương MN117).** Câu "trong các chi ấy, chánh kiến đứng ngay hàng đầu" (<span class="han">彼中正見最在其前</span>) khép chuỗi sinh khởi ở đầu kinh, và câu "vì thế chánh kiến đứng hàng đầu" (<span class="han">是故正見最在前也</span>) được lặp sau mỗi chi kiến, chí, ngữ, nghiệp, mạng. Tà kiến là các điều "không có": bố thí, trai tự, chú thuyết, nghiệp thiện ác, quả báo nghiệp, đời này đời sau, cha, mẹ, bậc chân nhân tự chứng — bản Hán không có mục "hóa sanh" và không chia chánh kiến làm hai loại hữu lậu / siêu thế. Chánh kiến đứng đầu chuỗi sinh khởi "chánh kiến sinh chánh chí…" và đoạn trừ tà kiến cùng vô lượng ác pháp do tà kiến sinh.
-
-**Đối chiếu ngôn ngữ.** Pāḷi *sammādiṭṭhi* · Sanskrit **samyagdṛṣṭi** · Hán <span class="han">正見</span> · English *right view* (Sujato, Bodhi).
+Truyền thống Đại Thừa giữ chánh kiến làm chi đầu của Bát Chánh Đạo, đồng thời mở rộng nó thành cái thấy về tánh Không: thấy các pháp do duyên sinh nên không có tự tánh, kể cả các quan điểm. Ý ấy gần với lời MN 117 rằng biết tà kiến là tà kiến cũng là chánh kiến. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral — MN 117](https://suttacentral.net/mn117), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
