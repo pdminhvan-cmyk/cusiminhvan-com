@@ -1,0 +1,52 @@
+---
+term: "Luân hồi"
+aliases: ["Sanh tử luân hồi", "Vòng luân hồi", "Luân chuyển", "Samsara", "Cycle of rebirth", "saṃsāra", "saṃsāra", "Saṃsāra (cycle of rebirth)", "輪迴"]
+seoTitle: "Luân hồi là gì? Vòng sanh tử vô thỉ theo kinh Phật"
+seoDescription: "Luân hồi là gì: vòng lưu chuyển sanh tử của chúng sanh bị vô minh che, tham ái trói (Pali saṃsāra); kinh SN 15.1 nói khởi điểm không thể nêu rõ."
+hanViet: "Luân hồi"
+type: thuat-ngu
+image: "/images/posts/tra-cuu-luan-hoi-hero-v1.webp"
+group: nen-tang
+summary: "Vòng lưu chuyển sanh tử không có khởi điểm của chúng sanh, do vô minh và tham ái dẫn dắt; chấm dứt khi chứng Niết-bàn."
+posts: []
+related: []
+updated: 2026-11-27
+pali: "saṃsāra"
+brahmi: "𑀲𑀁𑀲𑀸𑀭"
+sanskrit: "saṃsāra"
+devanagari: "संसार"
+siddham: "𑖭𑖽𑖭𑖯𑖨"
+english: "Saṃsāra (cycle of rebirth)"
+han: "輪迴"
+definition: |
+  **Luân hồi** (Pali, Sanskrit *saṃsāra*, chữ Hán 輪迴 (Luân hồi)) nghĩa là xoay vòng, trôi chảy mãi. *Saṃsāra* gốc từ *sam-sṛ*, cùng trôi đi; chữ Hán ví như bánh xe quay.
+
+  Luân hồi là gì? Là sự nối tiếp sanh, già, chết qua nhiều đời do [nghiệp](/tra-cuu/nghiep/) dẫn dắt, mà gốc là [vô minh](/tra-cuu/vo-minh/) và tham ái, như [mười hai nhân duyên](/tra-cuu/thap-nhi-nhan-duyen/) trình bày. Ra khỏi vòng ấy là [Niết-bàn](/tra-cuu/niet-ban/).
+origin: |
+  Tương Ưng Bộ có cả một chương *Vô Thỉ*. Kinh mở đầu: "Vô thỉ là luân hồi này, này các Tỷ-kheo, khởi điểm không thể nêu rõ đối với lưu chuyển luân hồi của các chúng sanh bị vô minh che đậy, bị tham ái trói buộc" ([SN 15.1](https://suttacentral.net/sn15.1/vi/minh_chau)).
+
+  Kinh không dừng ở việc tả, mà nêu mục đích: biết luân hồi dài như vậy "là vừa đủ để các Ông nhàm chán, là vừa đủ để các Ông từ bỏ, là vừa đủ để các Ông giải thoát đối với tất cả các hành" ([SN 15.1](https://suttacentral.net/sn15.1/vi/minh_chau)).
+stories:
+  - title: "Nước mắt nhiều hơn bốn biển (SN 15.3)"
+    summary: |
+      Phật hỏi các Tỷ-kheo: dòng nước mắt đã chảy khi than khóc, gặp điều không ưa, xa điều mình thích, trong thời gian dài luân chuyển, với nước trong bốn biển lớn, cái nào nhiều hơn? Các Tỷ-kheo đáp nước mắt nhiều hơn, và Phật khen: "Lành thay, lành thay, này các Tỷ-kheo!" ([SN 15.3](https://suttacentral.net/sn15.3/vi/minh_chau)). Rồi Ngài kể: mẹ chết, con chết, con gái chết, bà con gặp tai họa, bao lần như vậy.
+    ref: "Tương Ưng Bộ, Kinh Nước Mắt (SN 15.3)"
+sources:
+  - kinh: "Tương Ưng Bộ, Kinh Cỏ Và Cây (SN 15.1)"
+    ref: "chương Vô Thỉ"
+    url: "https://suttacentral.net/sn15.1/vi/minh_chau"
+  - kinh: "Tương Ưng Bộ, Kinh Nước Mắt (SN 15.3)"
+    ref: ""
+    url: "https://suttacentral.net/sn15.3/vi/minh_chau"
+relatedTerms: ["kiep", "a-tang-ky", "vo-minh", "nghiep", "luc-dao", "thap-nhi-nhan-duyen", "kho", "niet-ban", "hang-ha-sa"]
+---
+
+### Luân hồi trong cái nhìn Đại Thừa
+
+Đại Thừa nhấn mạnh luân hồi và Niết-bàn không phải hai nơi xa nhau: mê thì là sanh tử, ngộ thì là giải thoát, như ý [bất nhị](/tra-cuu/bat-nhi/). Lục Tổ nói tự tánh mê là chúng sanh, tự tánh giác là Phật ([T2008, tr. 352b](https://cbetaonline.dila.edu.tw/zh/T2008_001)).
+
+> *Lưu ý khi đọc:* Kinh dạy về luân hồi để buông bỏ, không phải để đoán tiền kiếp hay sợ hãi. Ngay trong một ngày, tâm cũng sanh diệt theo [sáu cõi](/tra-cuu/luc-dao/): giận là địa ngục, si là súc sanh. Thấy vậy là thấy chỗ cần tu.
+
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
