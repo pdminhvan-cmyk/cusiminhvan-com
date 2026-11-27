@@ -22,5 +22,7 @@ updated: 2026-10-28
 
 **Đối chiếu ngôn ngữ.** Pāḷi *upekkhā* · Sanskrit *upekṣā* · bản Anh *equanimity* (Sujato, Bodhi).
 
+**Hai nghĩa xả khác.** Xả trong bốn tâm vô lượng: [Tứ vô lượng tâm](/tra-cuu/tu-vo-luong-tam/), cùng [Từ](/tra-cuu/tu-metta/), [Bi](/tra-cuu/bi-karuna/), [Hỷ](/tra-cuu/hy-mudita/). Xả là chi thứ bảy của giác ngộ: [Xả giác chi](/tra-cuu/xa-giac-chi/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn152), [Digital Pāḷi Dictionary](https://www.dpdict.net/).
