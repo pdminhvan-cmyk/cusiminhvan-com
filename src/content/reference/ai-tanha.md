@@ -1,0 +1,52 @@
+---
+term: "Ái"
+aliases: ["Ái (taṇhā)", "Tham ái", "Khát ái", "Ái dục", "ai", "taṇhā", "tṛṣṇā", "Craving", "愛"]
+seoTitle: "Ái (taṇhā) là gì? Chi thứ tám của 12 nhân duyên"
+seoDescription: "Ái (taṇhā) là gì: sáu ái sắc, thanh, hương, vị, xúc, pháp (SN 12.2); dục ái, hữu ái, phi hữu ái là Khổ tập (SN 56.11); thọ duyên ái, ái duyên thủ."
+hanViet: "Ái"
+type: thuat-ngu
+image: "/images/posts/tra-cuu-ai-tanha-hero-v1.webp"
+group: phien-nao
+summary: "Chi thứ tám của mười hai nhân duyên: khát ái đối với sáu cảnh; thọ duyên ái, ái duyên thủ; cũng là nguyên nhân khổ trong Tứ Diệu Đế."
+posts: []
+related: []
+updated: 2026-11-27
+pali: "taṇhā"
+sanskrit: "tṛṣṇā"
+brahmi: "𑀢𑀡𑁆𑀳𑀸"
+devanagari: "तृष्णा"
+siddham: "𑖝𑖴𑖬𑖿𑖜𑖯"
+english: "Craving"
+han: "愛"
+definition: |
+  **Ái** là chữ Hán 愛 (Ái), dịch Pāḷi *taṇhā* (Sanskrit *tṛṣṇā*), nghĩa gốc là khát. Vì vậy còn gọi là khát ái. Tiếng Anh: *Craving*.
+
+  Ái nghĩa là gì? Kinh Phân Biệt chia theo sáu cảnh: "có sáu ái này: sắc ái, thanh ái, hương ái, vị ái, xúc ái, pháp ái" (Tương Ưng Bộ, [SN 12.2](https://suttacentral.net/sn12.2/vi/minh_chau), HT. Thích Minh Châu dịch). Kinh Chuyển Pháp Luân chia theo đối tượng mong cầu: Khổ tập "chính là ái này đưa đến tái sanh, câu hữu với hỷ và tham, tìm cầu hỷ lạc chỗ này chỗ kia. Tức là dục ái, hữu ái, phi hữu ái." ([SN 56.11](https://suttacentral.net/sn56.11/vi/minh_chau), HT. Thích Minh Châu dịch.)
+
+  Ái không giống thương yêu theo nghĩa thường ngày. Nó là cái khát không dừng, luôn đòi thêm hoặc đòi khác đi.
+origin: |
+  Trong [mười hai nhân duyên](/tra-cuu/thap-nhi-nhan-duyen/), [thọ](/tra-cuu/tho-vedana/) duyên ái, ái duyên thủ ([SN 12.2](https://suttacentral.net/sn12.2/vi/minh_chau)). Kinh Thức Ăn (SN 12.11) nói: "Ái do thọ làm nhân, do thọ tập khởi, do thọ tác sanh, do thọ làm cho hiện hữu." ([SN 12.11](https://suttacentral.net/sn12.11/vi/minh_chau), HT. Thích Minh Châu dịch.) Khoảng giữa thọ và ái là chỗ người tu có thể chặn chuỗi: thọ vẫn khởi, nhưng không thành ái.
+
+  Ái cũng là sự thật thứ hai trong [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/). Kinh Đại Duyên ([DN 15](https://suttacentral.net/dn15/vi/minh_chau)) còn chỉ ra một nhánh khác: "Do duyên ái, tầm cầu sanh", rồi từ tầm cầu dẫn tới được lợi, chấp giữ, tranh cãi.
+sources:
+  - kinh: "SN 12.2 - Kinh Phân Biệt"
+    ref: "định nghĩa ái"
+    url: "https://suttacentral.net/sn12.2/vi/minh_chau"
+  - kinh: "SN 56.11 - Kinh Chuyển Pháp Luân"
+    ref: "ba loại ái"
+    url: "https://suttacentral.net/sn56.11/vi/minh_chau"
+  - kinh: "SN 12.11 - Kinh Thức Ăn"
+    ref: "ái do thọ làm nhân"
+    url: "https://suttacentral.net/sn12.11/vi/minh_chau"
+  - kinh: "MN 38 - Đại Kinh Đoạn Tận Ái"
+    ref: "thọ duyên ái"
+    url: "/blog/mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya/"
+relatedTerms: ["thap-nhi-nhan-duyen", "tho-vedana", "thu-upadana", "tu-dieu-de", "ai-tan-giai-thoat"]
+---
+
+### Ái trong cái nhìn Đại Thừa
+
+Các truyền thống Đại Thừa giữ ái là gốc của luân hồi, và phân biệt ái nhiễm ô với lòng từ bi của Bồ-tát. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

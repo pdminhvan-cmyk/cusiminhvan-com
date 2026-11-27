@@ -1,0 +1,49 @@
+---
+term: "Vô minh"
+aliases: ["Vô minh (avijjā)", "Si mê", "vo minh", "avijjā", "avidyā", "Ignorance", "無明"]
+seoTitle: "Vô minh là gì? Chi đầu tiên của 12 nhân duyên"
+seoDescription: "Vô minh (avijjā) là gì: không rõ biết Khổ, Khổ tập, Khổ diệt và con đường đưa đến Khổ diệt (SN 12.2, MN 9); chi đầu của thập nhị nhân duyên, duyên cho hành."
+hanViet: "Vô minh"
+type: thuat-ngu
+image: "/images/posts/tra-cuu-vo-minh-hero-v1.webp"
+group: phien-nao
+summary: "Chi đầu của mười hai nhân duyên: không rõ biết bốn sự thật về khổ; vô minh duyên hành."
+posts: []
+related: []
+updated: 2026-11-27
+pali: "avijjā"
+sanskrit: "avidyā"
+brahmi: "𑀅𑀯𑀺𑀚𑁆𑀚𑀸"
+devanagari: "अविद्या"
+siddham: "𑖀𑖪𑖰𑖟𑖿𑖧𑖯"
+english: "Ignorance"
+han: "無明"
+definition: |
+  **Vô minh** là chữ Hán 無明 (Vô minh), dịch Pāḷi *avijjā* (Sanskrit *avidyā*). *Vijjā* là minh, sự hiểu biết sáng rõ; tiền tố *a-* phủ định. Vậy vô minh là thiếu cái biết sáng rõ ấy. Tiếng Anh thường dịch *Ignorance*.
+
+  Vô minh nghĩa là gì? Kinh Phân Biệt định nghĩa: "không rõ biết Khổ, không rõ biết Khổ tập, không rõ biết Khổ diệt, không rõ biết Con đường đưa đến Khổ diệt" (Tương Ưng Bộ, [SN 12.2](https://suttacentral.net/sn12.2/vi/minh_chau), HT. Thích Minh Châu dịch). Tức là không thấy [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/).
+
+  Như vậy vô minh không phải là thiếu học hay thiếu thông tin. Người học rộng vẫn có thể vô minh theo nghĩa này, nếu chưa thấy rõ khổ và đường ra khỏi khổ.
+origin: |
+  Vô minh đứng đầu [mười hai nhân duyên](/tra-cuu/thap-nhi-nhan-duyen/): "vô minh duyên hành" ([SN 12.2](https://suttacentral.net/sn12.2/vi/minh_chau)). Kinh cũng nói đường ngược lại: do ly tham, đoạn diệt vô minh hoàn toàn thì hành diệt, rồi cả chuỗi diệt theo.
+
+  Vô minh đứng đầu nhưng không phải nguyên nhân đầu tiên của vũ trụ. Trong Kinh Chánh Tri Kiến ([MN 9](/blog/mn9-kinh-chanh-tri-kien-sammaditthi/)), Tôn giả Sāriputta cũng định nghĩa vô minh là "Sự không tuệ tri về khổ, không tuệ tri về khổ tập, không tuệ tri về khổ diệt, không tuệ tri về con đường đưa đến khổ diệt" ([bản HT. Thích Minh Châu](https://suttacentral.net/mn9/vi/minh_chau)), rồi nói vô minh cũng có chỗ tập khởi của nó là các lậu hoặc. Vô minh vì thế cũng là một pháp do duyên mà có, và có thể diệt.
+sources:
+  - kinh: "SN 12.2 - Kinh Phân Biệt"
+    ref: "định nghĩa vô minh"
+    url: "https://suttacentral.net/sn12.2/vi/minh_chau"
+  - kinh: "MN 9 - Kinh Chánh Tri Kiến"
+    ref: "vô minh và tập khởi của vô minh"
+    url: "/blog/mn9-kinh-chanh-tri-kien-sammaditthi/"
+  - kinh: "MN 38 - Đại Kinh Đoạn Tận Ái"
+    ref: "vô minh duyên hành"
+    url: "/blog/mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya/"
+relatedTerms: ["thap-nhi-nhan-duyen", "hanh-sankhara", "tu-dieu-de", "lau-hoac", "duyen-khoi"]
+---
+
+### Vô minh trong cái nhìn Đại Thừa
+
+Các truyền thống Đại Thừa giữ vô minh ở đầu mười hai nhân duyên và thường nói thêm về vô minh như sự không thấy tánh Không của các pháp, chấp có ngã và có pháp thật. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
