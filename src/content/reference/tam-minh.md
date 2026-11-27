@@ -33,5 +33,7 @@ updated: 2026-10-15
 
 **Đối chiếu ngôn ngữ.** Pāḷi *tevijjā* (pubbenivāsānussatiñāṇa, cutūpapātañāṇa, āsavakkhayañāṇa) · Sanskrit *trividyā* · Hán **三明** · English *the three knowledges*.
 
+**Liên quan.** Ba minh trùng với ba thông cuối của [Lục thông](/tra-cuu/luc-thong/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral — MN26](https://suttacentral.net/mn26), [SuttaCentral — MN36](https://suttacentral.net/mn36), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

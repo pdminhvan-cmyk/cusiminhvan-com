@@ -29,5 +29,7 @@ Trong [MN129 - Kinh Hiền Ngu](/blog/mn129-kinh-hien-ngu-balapandita/), Đức 
 
 **Đối chiếu ngôn ngữ.** Pāḷi *niraya* · English *hell* (Sujato) · Hán 地獄.
 
+**Trong Lục đạo.** Địa ngục là đường thấp nhất trong năm sanh thú (MN 12); xem [Lục đạo](/tra-cuu/luc-dao/), [Ngạ quỷ](/tra-cuu/nga-quy/), [Bàng sanh](/tra-cuu/bang-sanh/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral — MN 129](https://suttacentral.net/mn129).
