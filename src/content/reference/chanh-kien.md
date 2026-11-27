@@ -45,7 +45,7 @@ siddham: "𑖭𑖦𑖿𑖧𑖐𑖿𑖟𑖴𑖬𑖿𑖘𑖰"
 english: "Right View"
 han: "正見"
 definition: |
-  **Chánh kiến** là chữ Hán 正見 (Chánh (chính) kiến), dịch Pāḷi *sammādiṭṭhi* (Sanskrit *samyagdṛṣṭi*). *Sammā* là đúng, trọn vẹn; *diṭṭhi* là cái thấy, quan điểm. Bản Việt của HT. Thích Minh Châu thường dịch là "chánh tri kiến". Tiếng Anh: *Right View*.
+  **Chánh kiến** là chữ Hán 正見 (Chánh (chính) kiến), dịch Pāḷi *sammādiṭṭhi* (Sanskrit *samyagdṛṣṭi*). *Sammā* là đúng, trọn vẹn; *diṭṭhi* là cái thấy, quan điểm. Bản Việt của HT. Thích Minh Châu thường dịch là *chánh tri kiến*. Tiếng Anh: *Right View*.
 
   Chánh kiến nghĩa là gì? Kinh Phân Tích trả lời gọn: "chính là trí về khổ, trí về khổ tập, trí về khổ diệt, trí về con đường đưa đến khổ diệt" (Tương Ưng Bộ, [SN 45.8](https://suttacentral.net/sn45.8/vi/minh_chau), HT. Thích Minh Châu dịch). Nói cách khác, chánh kiến là thấy rõ Tứ Thánh Đế.
 
