@@ -33,12 +33,15 @@ posts:
   - slug: "khai-luan-xuat-gia-den-thanh-dao"
     title: "Từ xuất gia đến thành đạo: bài học cho người cư sĩ"
 related: []
-aliases: ["Tứ Thánh Đế", "Bốn Sự Thật Cao Quý"]
+aliases: ["Tứ Thánh Đế", "Tứ Đế", "Bốn Sự Thật Cao Quý", "Four Noble Truths"]
+seoTitle: "Tứ Diệu Đế (Tứ Thánh Đế) là gì? Khổ, Tập, Diệt, Đạo"
+seoDescription: "Tứ Diệu Đế (Tứ Thánh Đế, Four Noble Truths) là gì: Khổ, Tập, Diệt, Đạo theo Kinh Chuyển Pháp Luân SN 56.11, ba chuyển mười hai hành tướng, Trung Luận."
 pali: "cattāri ariyasaccāni"
 sanskrit: "catvāri āryasatyāni"
 han: "四聖諦"
+hanViet: "Tứ Thánh Đế"
 definition: |
-  *Sacca* là "sự thật", cái đúng như nó đang là. *Ariya* nghĩa là "cao quý", "thuộc về bậc Thánh". Ghép lại, *ariyasacca* được các bản Việt dịch là Thánh đế; chữ Hán 諦 (đế) cũng mang nghĩa chân thật, xét cho tận. Con số bốn chỉ bốn mặt của một vấn đề duy nhất: khổ đau của con người và lối ra.
+  Tứ Diệu Đế, còn gọi Tứ Thánh Đế (tiếng Anh: *Four Noble Truths*), dịch từ Pāḷi *cattāri ariyasaccāni*. *Sacca* là "sự thật", cái đúng như nó đang là. *Ariya* nghĩa là "cao quý", "thuộc về bậc Thánh". Ghép lại, *ariyasacca* được các bản Việt dịch là Thánh đế; chữ Hán 諦 (đế) cũng mang nghĩa chân thật, xét cho tận. Con số bốn chỉ bốn mặt của một vấn đề duy nhất: khổ đau của con người và lối ra.
 
   **Khổ** (*dukkha*): sinh, già, bệnh, chết; gần cái mình ghét, xa cái mình thương; cầu không được. Tóm lại, năm thủ uẩn là khổ. **Tập** (*samudaya*): nguyên nhân của khổ là ái (*taṇhā*), cái khát khao dẫn đến tái sinh, gồm dục ái, hữu ái và phi hữu ái. **Diệt** (*nirodha*): ái được đoạn tận không còn dư sót, đó là sự chấm dứt khổ, tức Niết-bàn. **Đạo** (*magga*): con đường đưa đến chỗ khổ diệt, tức Bát Chánh Đạo, từ chánh tri kiến đến chánh định.
 
@@ -52,7 +55,7 @@ origin: |
 
   *(Tương Ưng Bộ, SN 56.11, HT. Thích Minh Châu dịch — [nguồn SuttaCentral](https://suttacentral.net/sn56.11/vi/minh_chau).)*
 
-  Bản Hán tương đương là *Chuyển Pháp Luân Kinh* trong Tạp A-hàm (SA 379, T99). Kinh *Phân Biệt Về Sự Thật* (MN 141) về sau do Tôn giả Sāriputta giảng rộng từng đế một, ngay tại Isipatana.
+  Bản Hán tương đương là 轉法輪經 (*Chuyển Pháp Luân Kinh*) trong Tạp A-hàm ([SA 379](https://suttacentral.net/sa379), T99). Kinh *Phân Biệt Về Sự Thật* ([MN 141](/blog/mn141-kinh-phan-biet-ve-su-that-saccavibhanga/)) về sau do Tôn giả Sāriputta giảng rộng từng đế một, ngay tại Isipatana.
 stories:
   - title: "Koṇḍañña: người đầu tiên thấy pháp"
     summary: |
@@ -82,12 +85,14 @@ relatedTerms: ["kho", "bat-chanh-dao", "duyen-khoi", "niet-ban", "kieu-tran-nhu"
 updated: 2026-11-26
 ---
 
-### Đại Thừa nhìn nhận
+### Tứ Diệu Đế trong cái nhìn Đại Thừa
 
-Kinh điển Đại Thừa giữ nguyên Tứ Đế nhưng đặt nó vào một tầng hiểu khác. *Trung Luận* (*Mūlamadhyamakakārikā*) của Bồ-tát Long Thọ có hẳn một phẩm, phẩm 24 "Quán Tứ Đế" (觀四諦品). Ở đó người phản biện cho rằng nếu tất cả đều không thì Tứ Đế cũng không còn. Long Thọ đáp ngược lại: chính vì các pháp không có tự tánh nên khổ mới sinh, mới diệt được và đạo mới tu được. Nếu khổ có tự tánh cố định thì không ai thoát ra nổi.
+Kinh điển Đại Thừa giữ nguyên Tứ Đế nhưng đặt nó vào một tầng hiểu khác. *Trung Luận* 中論 (Trung Luận; *Mūlamadhyamakakārikā*) của Bồ-tát Long Thọ có hẳn một phẩm, phẩm 24 觀四諦品 (Quán Tứ Đế phẩm). Ở đó người phản biện cho rằng nếu tất cả đều không thì Tứ Đế cũng không còn. Long Thọ đáp ngược lại: chính vì các pháp không có tự tánh nên khổ mới sinh, mới diệt được và đạo mới tu được. Nếu khổ có tự tánh cố định thì không ai thoát ra nổi.
 
 Câu kệ nổi tiếng nhất của phẩm này (bản Hán Cưu-ma-la-thập, T1564, tr. 33b11):
 
 > 眾因緣生法，我說即是無，亦為是假名，亦是中道義。
+>
+> *(Chúng nhân duyên sinh pháp, ngã thuyết tức thị vô, diệc vi thị giả danh, diệc thị trung đạo nghĩa.)*
 
 Tạm dịch: các pháp do nhân duyên sinh, ta nói đó là không, cũng là giả danh, cũng là nghĩa Trung Đạo. Như vậy Trung Đạo, điều Đức Phật nói đầu tiên tại Isipatana, được Long Thọ đọc lại qua lăng kính Tánh Không.

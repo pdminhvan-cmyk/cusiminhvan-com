@@ -1,5 +1,9 @@
 ---
-term: "Niết-bàn (nibbāna)"
+term: "Niết-bàn"
+aliases: ["Nibbāna", "Nirvana", "Niết-bàn (nibbāna)", "Diệt độ", "Tịch diệt"]
+seoTitle: "Niết-bàn (nibbāna) là gì? Ý nghĩa theo kinh Nikāya"
+seoDescription: "Niết-bàn (nibbāna) là gì: sự đoạn tận tham, sân, si theo SN 38.1, Niết-bàn hữu dư y và vô dư y, ví dụ ngọn lửa tắt trong MN 72 và phẩm 25 Trung Luận."
+hanViet: "Niết-bàn"
 type: thuat-ngu
 group: nen-tang
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
@@ -50,17 +54,17 @@ pali: "nibbāna"
 sanskrit: "nirvāṇa (निर्वाण)"
 han: "涅槃"
 definition: |
-  Chữ *nibbāna* gắn với động từ *nibbāti*, "tắt", "nguội đi", như ngọn lửa hết nhiên liệu hay hơi nóng dịu xuống. Hán dịch âm là 涅槃 (Niết-bàn), có khi dịch nghĩa là 滅度 (diệt độ) hay 寂滅 (tịch diệt). Bản dịch Anh của Bhikkhu Sujato chọn chữ *extinguishment*, sự dập tắt.
+  Niết-bàn là âm Hán Việt của chữ Pāḷi *nibbāna* (Sanskrit *nirvāṇa*). Chữ *nibbāna* gắn với động từ *nibbāti*, "tắt", "nguội đi", như ngọn lửa hết nhiên liệu hay hơi nóng dịu xuống. Hán dịch âm là 涅槃 (Niết-bàn), có khi dịch nghĩa là 滅度 (diệt độ) hay 寂滅 (tịch diệt). Bản dịch Anh của Bhikkhu Sujato chọn chữ *extinguishment*, sự dập tắt.
 
-  Cái được dập tắt là gì thì kinh nói rõ. Khi du sĩ Jambukhādaka hỏi Tôn giả Sāriputta Niết-bàn là gì, Tôn giả đáp: sự đoạn tận tham, đoạn tận sân, đoạn tận si, đó gọi là Niết-bàn (Tương Ưng Bộ, SN 38.1). Như vậy Niết-bàn trước hết không phải một nơi chốn hay một cõi trời, mà là sự chấm dứt của ba ngọn lửa trong tâm.
+  Cái được dập tắt là gì thì kinh nói rõ. Khi du sĩ Jambukhādaka hỏi Tôn giả Sāriputta Niết-bàn là gì, Tôn giả đáp: sự đoạn tận tham, đoạn tận sân, đoạn tận si, đó gọi là Niết-bàn (Tương Ưng Bộ, [SN 38.1](https://suttacentral.net/sn38.1)). Như vậy Niết-bàn trước hết không phải một nơi chốn hay một cõi trời, mà là sự chấm dứt của ba ngọn lửa trong tâm.
 
-  Trong Tứ Đế, Niết-bàn chính là Diệt đế, điều cần được chứng ngộ. Kinh *Phật Tự Thuyết* (Udāna 8.3) dùng một cách nói khác: có cái không sinh, không hữu, không tạo tác, không hữu vi; nếu không có cái ấy thì không có lối thoát ra khỏi cái sinh, cái hữu vi. Vì thế Niết-bàn được xếp vào pháp vô vi (*asaṅkhata*), không do duyên tạo thành.
+  Trong Tứ Đế, Niết-bàn chính là Diệt đế, điều cần được chứng ngộ. Kinh *Phật Tự Thuyết* ([Udāna 8.3](https://suttacentral.net/ud8.3)) dùng một cách nói khác: có cái không sinh, không hữu, không tạo tác, không hữu vi; nếu không có cái ấy thì không có lối thoát ra khỏi cái sinh, cái hữu vi. Vì thế Niết-bàn được xếp vào pháp vô vi (*asaṅkhata*), không do duyên tạo thành.
 
-  Kinh *Như Thị Thuyết* (Itivuttaka 44) phân hai loại: Niết-bàn còn dư y (*sa-upādisesa*), khi vị A-la-hán đã đoạn tận phiền não nhưng năm căn vẫn còn, vẫn cảm thọ vui khổ; và Niết-bàn không dư y (*anupādisesa*), khi thân ấy chấm dứt và mọi cảm thọ trở nên mát lạnh.
+  Kinh *Như Thị Thuyết* ([Itivuttaka 44](https://suttacentral.net/iti44)) phân hai loại: Niết-bàn còn dư y (*sa-upādisesa*), khi vị A-la-hán đã đoạn tận phiền não nhưng năm căn vẫn còn, vẫn cảm thọ vui khổ; và Niết-bàn không dư y (*anupādisesa*), khi thân ấy chấm dứt và mọi cảm thọ trở nên mát lạnh.
 origin: |
-  Niết-bàn không phải thuật ngữ do Phật giáo đặt ra; chữ này đã có trong ngôn ngữ thời ấy. Kinh *Thánh Cầu* (MN 26) kể lại rằng chính Bồ-tát ra đi tìm cầu "cái vô sanh, vô thượng an ổn khỏi các khổ ách, Niết-bàn" (bản HT. Thích Minh Châu, [SuttaCentral](https://suttacentral.net/mn26/vi/minh_chau)), qua hai vị thầy Āḷāra Kālāma và Uddaka Rāmaputta, rồi rời bỏ cả hai vì thiền chứng của họ chưa đưa đến Niết-bàn.
+  Niết-bàn không phải thuật ngữ do Phật giáo đặt ra; chữ này đã có trong ngôn ngữ thời ấy. Kinh *Thánh Cầu* ([MN 26](/blog/mn26-kinh-thanh-cau-pasarasi/)) kể lại rằng chính Bồ-tát ra đi tìm cầu "cái vô sanh, vô thượng an ổn khỏi các khổ ách, Niết-bàn" (bản HT. Thích Minh Châu, [SuttaCentral](https://suttacentral.net/mn26/vi/minh_chau)), qua hai vị thầy Āḷāra Kālāma và Uddaka Rāmaputta, rồi rời bỏ cả hai vì thiền chứng của họ chưa đưa đến Niết-bàn.
 
-  Ngay ở *Kinh Pháp Môn Căn Bản* (MN 1), bài đầu Trung Bộ, Niết-bàn còn được liệt kê trong số những đối tượng mà kẻ phàm phu có thể đem ra "tưởng tri" và chấp thủ. Ghi chú này cho thấy kinh rất dè dặt: ngay cả mục tiêu cao nhất cũng có thể thành một khái niệm để bám.
+  Ngay ở *Kinh Pháp Môn Căn Bản* ([MN 1](/blog/mn1-kinh-phap-mon-can-ban/)), bài đầu Trung Bộ, Niết-bàn còn được liệt kê trong số những đối tượng mà kẻ phàm phu có thể đem ra "tưởng tri" và chấp thủ. Ghi chú này cho thấy kinh rất dè dặt: ngay cả mục tiêu cao nhất cũng có thể thành một khái niệm để bám.
 stories:
   - title: "Ngọn lửa tắt đi về đâu?"
     summary: |
@@ -89,9 +93,9 @@ sources:
 relatedTerms: ["tu-dieu-de", "duyen-khoi", "ai-tan-giai-thoat", "vacchagotta", "khong-tanh", "vo-nga"]
 ---
 
-### Đại Thừa nhìn nhận
+### Niết-bàn trong cái nhìn Đại Thừa
 
-*Trung Luận* của Bồ-tát Long Thọ dành phẩm 25 "Quán Niết-bàn" (觀涅槃品) cho đề tài này. Long Thọ xét lần lượt bốn khả năng: Niết-bàn là có, là không, vừa có vừa không, chẳng phải có chẳng phải không, và bác cả bốn, tương tự cách Đức Phật không nhận bốn câu hỏi của Vacchagotta trong MN 72. Ông đi đến kết luận nổi tiếng rằng giữa Niết-bàn và thế gian không có mảy may khác biệt (涅槃與世間，無有少分別, kệ 25.19, bản Hán Cưu-ma-la-thập, T1564, tr. 36a04). Ý không phải đời này đã là Niết-bàn, mà cả hai đều không có tự tánh: Niết-bàn là thấy ra thế gian vốn không, chứ không phải chạy đến một nơi khác.
+*Trung Luận* 中論 (Trung Luận) của Bồ-tát Long Thọ dành phẩm 25 觀涅槃品 (Quán Niết-bàn phẩm) cho đề tài này. Long Thọ xét lần lượt bốn khả năng: Niết-bàn là có, là không, vừa có vừa không, chẳng phải có chẳng phải không, và bác cả bốn, tương tự cách Đức Phật không nhận bốn câu hỏi của Vacchagotta trong [MN 72](/blog/mn72-kinh-day-vacchagotta-ve-lua-aggivaccha/). Ông đi đến kết luận nổi tiếng rằng giữa Niết-bàn và thế gian không có mảy may khác biệt: 涅槃與世間，無有少分別 (Niết-bàn dữ thế gian, vô hữu thiểu phân biệt; kệ 25.19, bản Hán Cưu-ma-la-thập, T1564, tr. 36a04). Ý không phải đời này đã là Niết-bàn, mà cả hai đều không có tự tánh: Niết-bàn là thấy ra thế gian vốn không, chứ không phải chạy đến một nơi khác.
 
 **Ghi chú từ MN1.** Ngay cả Niết-bàn cũng có thể bị phàm phu biến thành đối tượng để [nghĩ tưởng](/tra-cuu/mannana) và chấp thủ — cảnh tỉnh: đừng *bám* vào cả khái niệm cao quý nhất.
 

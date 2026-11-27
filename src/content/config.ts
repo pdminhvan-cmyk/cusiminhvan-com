@@ -39,6 +39,9 @@ const reference = defineCollection({
     pali: z.string().optional(),
     sanskrit: z.string().optional(),
     han: z.string().optional(),
+    hanViet: z.string().optional(),        // âm Hán Việt của han
+    seoTitle: z.string().optional(),       // ≤60 ký tự, từ khoá đứng đầu
+    seoDescription: z.string().optional(), // 140–160 ký tự, chứa từ khoá
     definition: z.string().optional(),
     origin: z.string().optional(),
     sources: z.array(z.object({ kinh: z.string(), ref: z.string().optional(), url: z.string().optional() })).default([]),

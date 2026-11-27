@@ -11,9 +11,10 @@ interface Props {
   type?: string;
   jsonld?: object[];
   noindex?: boolean;
+  seoTitle?: string;
 }
-const { title, description, image = '/og-default.png', type = 'website', jsonld = [], noindex = false } = Astro.props;
-const fullTitle = title ? `${title} · ${site.name}` : `${site.name} — ${site.tagline}`;
+const { title, description, image = '/og-default.png', type = 'website', jsonld = [], noindex = false, seoTitle } = Astro.props;
+const fullTitle = seoTitle ? seoTitle : title ? `${title} · ${site.name}` : `${site.name} — ${site.tagline}`;
 const desc = description ?? site.description;
 const canonical = new URL(Astro.url.pathname, site.url).href;
 const ogImage = new URL(image, site.url).href;
