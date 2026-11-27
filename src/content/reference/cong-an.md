@@ -16,7 +16,7 @@ brahmi: ""
 english: "Kōan"
 han: "公案"
 definition: |
-  **Công án** là những mẩu vấn đáp, hành động của các thiền sư được ghi lại làm đề tham cứu trong [Thiền tông](/tra-cuu/thien-tong/). Chữ Hán 公案 (Công án), nghĩa đen là án văn nơi công đường. Tiếng Anh: *Kōan*.
+  **Công án** là những mẩu vấn đáp, hành động của các thiền sư được ghi lại làm đề tham cứu trong [Thiền tông](/tra-cuu/thien-tong/). Chữ Hán 公案 (Công án). Tiếng Anh: *Kōan*.
 
   Công án là gì? Tập Vô Môn Quan (T2005) gồm 48 tắc, mở đầu bằng công án chữ Vô:
 
