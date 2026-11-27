@@ -45,7 +45,7 @@ siddham: "𑖭𑖦𑖿𑖧𑖐𑖿𑖟𑖴𑖬𑖿𑖘𑖰"
 english: "Right View"
 han: "正見"
 definition: |
-  **Chánh kiến** là chữ Hán 正見 (Chánh (chính) kiến), dịch Pāḷi *sammādiṭṭhi* (Sanskrit *samyagdṛṣṭi*). *Sammā* là đúng, trọn vẹn; *diṭṭhi* là cái thấy, quan điểm. Bản Việt của HT. Thích Minh Châu thường dịch là "chánh tri kiến". Tiếng Anh: *Right View*.
+  **Chánh kiến** là chữ Hán 正見 (Chánh (chính) kiến), dịch Pāḷi *sammādiṭṭhi* (Sanskrit *samyagdṛṣṭi*). *Sammā* là đúng, trọn vẹn; *diṭṭhi* là cái thấy, quan điểm. Bản Việt của HT. Thích Minh Châu thường dịch là *chánh tri kiến*. Tiếng Anh: *Right View*.
 
   Chánh kiến nghĩa là gì? Kinh Phân Tích trả lời gọn: "chính là trí về khổ, trí về khổ tập, trí về khổ diệt, trí về con đường đưa đến khổ diệt" (Tương Ưng Bộ, [SN 45.8](https://suttacentral.net/sn45.8/vi/minh_chau), HT. Thích Minh Châu dịch). Nói cách khác, chánh kiến là thấy rõ Tứ Thánh Đế.
 
@@ -74,6 +74,8 @@ relatedTerms: ["bat-chanh-dao", "tu-dieu-de", "chanh-niem", "chanh-dinh", "duyen
 ### Chánh kiến trong cái nhìn Đại Thừa
 
 Truyền thống Đại Thừa giữ chánh kiến làm chi đầu của Bát Chánh Đạo, đồng thời mở rộng nó thành cái thấy về tánh Không: thấy các pháp do duyên sinh nên không có tự tánh, kể cả các quan điểm. Ý ấy gần với lời MN 117 rằng biết tà kiến là tà kiến cũng là chánh kiến. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
+
+**Liên quan.** Đối nghịch của chánh kiến: [Tà kiến](/tra-cuu/ta-kien/).
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

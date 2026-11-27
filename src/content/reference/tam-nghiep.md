@@ -58,5 +58,7 @@ relatedTerms: ["nghiep", "thap-thien-nghiep-dao", "chanh-nghiep", "chanh-ngu", "
 | Ý nghiệp | 意業 (Ý nghiệp) | tham dục, sân, tà kiến | không tham, không sân, chánh kiến |
 
 
+**Liên quan.** Gốc của ba nghiệp bất thiện: [Tam độc](/tra-cuu/tam-doc/) (tham, sân, si).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

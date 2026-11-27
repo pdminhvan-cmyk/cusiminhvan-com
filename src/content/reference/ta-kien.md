@@ -1,0 +1,50 @@
+---
+term: "Tà kiến"
+aliases: ["Tà kiến", "Kiến chấp sai", "Không có bố thí", "Thấy sai", "ta kien", "micchā diṭṭhi", "Wrong view", "micchādiṭṭhi", "mithyādṛṣṭi", "Wrong View", "邪見"]
+seoTitle: "Tà kiến là gì? Ý nghiệp bất thiện nặng (AN 1.308, MN 117)"
+seoDescription: "Tà kiến (micchādiṭṭhi) là gì: thấy không có bố thí, không có quả nghiệp, không đời sau (MN 117); ý nghiệp bất thiện thứ ba; không pháp nào làm ác tăng bằng nó."
+hanViet: "Tà kiến"
+type: thuat-ngu
+image: "/images/posts/tra-cuu-ta-kien-hero-v1.webp"
+group: phien-nao
+summary: "Cái thấy sai lạc phủ nhận nghiệp và quả, đời này đời sau; ý nghiệp bất thiện thứ ba trong mười nghiệp đạo, là đối nghịch của chánh kiến."
+posts: []
+related: []
+updated: 2026-11-27
+pali: "micchādiṭṭhi"
+brahmi: "𑀫𑀺𑀘𑁆𑀙𑀸𑀤𑀺𑀝𑁆𑀞𑀺"
+sanskrit: "mithyādṛṣṭi"
+devanagari: "मिथ्यादृष्टि"
+siddham: "𑖦𑖰𑖞𑖿𑖧𑖯𑖟𑖴𑖬𑖿𑖘𑖰"
+english: "Wrong View"
+han: "邪見"
+definition: |
+  **Tà kiến** là chữ Hán 邪見 (Tà kiến), cái thấy lệch. Pāḷi *micchādiṭṭhi* (*micchā* là sai, *diṭṭhi* là thấy, quan điểm), Sanskrit *mithyādṛṣṭi*. Tiếng Anh: *Wrong View*.
+
+  Tà kiến nghĩa là gì? Đại Kinh Bốn Mươi ([MN 117](/blog/mn117-dai-kinh-bon-muoi-mahacattarisaka/)) định nghĩa: "Không có bố thí, không có cúng dường, không có tế tự, không có quả báo các nghiệp thiện ác, không có đời này, không có đời khác, không có mẹ, không có cha, không có các loại hóa sanh" (Trung Bộ, [MN 117](/blog/mn117-dai-kinh-bon-muoi-mahacattarisaka/), HT. Thích Minh Châu dịch). Đây là ý nghiệp bất thiện thứ ba trong [Mười nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/).
+origin: |
+  Vì sao một cái thấy lại được coi là nghiệp nặng? Kinh trong Tăng Chi Bộ chương Một Pháp ([AN 1.308](https://suttacentral.net/an1.308/vi/minh_chau)) nói: "Ta không thấy một pháp nào khác, này các Tỷ-kheo, do pháp ấy, các pháp bất thiện chưa sanh được sanh khởi, và các pháp bất thiện đã sanh đi đến tăng trưởng, quảng đại, này các Tỷ-kheo, như tà kiến" (Tăng Chi Bộ, [AN 1.308](https://suttacentral.net/an1.308/vi/minh_chau), HT. Thích Minh Châu dịch). Người không tin có quả của nghiệp thì không còn lý do để giữ giới.
+
+  Kinh Tà Kiến ([AN 10.104](https://suttacentral.net/an10.104/vi/minh_chau)) ví với hạt giống cây nimba hay mướp đắng gieo vào đất ướt: mọi chất nó hút từ đất, từ nước đều thành vị đắng. Người có tà kiến thì thân, khẩu, ý nghiệp làm theo kiến ấy đều đưa đến khổ. "Vì sao? Này các Tỷ-kheo, vì tà kiến là ác" (Tăng Chi Bộ, [AN 10.104](https://suttacentral.net/an10.104/vi/minh_chau), HT. Thích Minh Châu dịch).
+
+  MN 117 đặt chánh kiến đi hàng đầu Bát chánh đạo, và chánh kiến bắt đầu bằng việc nhận ra tà kiến: "Tuệ tri tà kiến là tà kiến, tuệ tri chánh kiến là chánh kiến" (Trung Bộ, [MN 117](/blog/mn117-dai-kinh-bon-muoi-mahacattarisaka/), HT. Thích Minh Châu dịch). Theo AN 1.308, tà kiến sanh và tăng do không như lý tác ý.
+
+  Phân biệt: tà kiến trong mười nghiệp đạo là tà kiến phủ nhận nghiệp quả. [Thân kiến](/tra-cuu/than-kien/) (chấp có tự ngã trong năm uẩn) là một loại kiến khác, thuộc kiết sử. Gốc của tà kiến là [si](/tra-cuu/si/).
+sources:
+  - kinh: "MN 117 - Đại Kinh Bốn Mươi"
+    ref: "định nghĩa tà kiến, chánh kiến đi đầu"
+    url: "/blog/mn117-dai-kinh-bon-muoi-mahacattarisaka/"
+  - kinh: "AN 1.308 - Kinh Tà Kiến (Một Pháp)"
+    ref: "không pháp nào như tà kiến"
+    url: "https://suttacentral.net/an1.308/vi/minh_chau"
+  - kinh: "AN 10.104 - Kinh Tà Kiến"
+    ref: "ví dụ hạt giống đắng"
+    url: "https://suttacentral.net/an10.104/vi/minh_chau"
+  - kinh: "MN 41 - Kinh Sāleyyaka"
+    ref: "tà kiến trong mười nghiệp đạo"
+    url: "/blog/mn41-kinh-saleyyaka-saleyyaka/"
+relatedTerms: ["chanh-kien", "si", "tam-doc", "thap-thien-nghiep-dao", "than-kien", "nghiep", "tam-nghiep"]
+---
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

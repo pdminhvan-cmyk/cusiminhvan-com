@@ -51,5 +51,7 @@ Trong truyền thống Đại Thừa, bốn lỗi của lời nói được xế
 
 **Liên quan.** Giới thứ tư của Ngũ giới: [Không vọng ngữ](/tra-cuu/bat-vong-ngu/).
 
+**Liên quan.** Bốn khẩu nghiệp bất thiện chánh ngữ từ bỏ: [Không vọng ngữ](/tra-cuu/bat-vong-ngu/) · [Nói hai lưỡi](/tra-cuu/luong-thiet/) · [Ác khẩu](/tra-cuu/ac-khau/) · [Ỷ ngữ](/tra-cuu/y-ngu/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
