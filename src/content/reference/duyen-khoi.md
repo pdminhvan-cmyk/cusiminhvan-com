@@ -30,13 +30,17 @@ han: "緣起"
 definition: |
   *Paṭicca* nghĩa là "nương vào", "tùy thuộc"; *samuppāda* là "cùng sinh khởi". Duyên khởi vì vậy là sự sinh khởi có điều kiện: không có gì tự mình có mặt, mọi hiện tượng đều nương vào những cái khác mà thành. Chữ Hán 緣起 giữ đúng cấu trúc ấy: 緣 là duyên, điều kiện; 起 là khởi lên.
 
-  Kinh thường nêu nguyên lý bằng bốn câu ngắn (vd. MN 38): cái này có thì cái kia có, cái này sinh thì cái kia sinh; cái này không có thì cái kia không có, cái này diệt thì cái kia diệt.
+  Trong MN 38, Đức Phật tóm nguyên lý ấy:
+
+  > "Cái này có nên cái kia có, cái này sanh nên cái kia sanh."
+
+  *(Trung Bộ, MN 38, HT. Thích Minh Châu dịch — [nguồn SuttaCentral](https://suttacentral.net/mn38/vi/minh_chau).)* Chiều ngược lại cũng được nêu: cái này không có thì cái kia không có, cái này diệt thì cái kia diệt.
 
   Áp vào đời sống con người, nguyên lý ấy thành chuỗi mười hai chi: vô minh duyên hành, hành duyên thức, thức duyên danh sắc, danh sắc duyên sáu xứ, sáu xứ duyên xúc, xúc duyên thọ, thọ duyên ái, ái duyên thủ, thủ duyên hữu, hữu duyên sanh, sanh duyên già chết, sầu bi khổ ưu não. Đi theo chiều thuận là cách khổ sinh ra; đi theo chiều nghịch, vô minh diệt thì hành diệt, cho đến già chết diệt, là cách khổ chấm dứt. Hai chiều này chính là Tập đế và Diệt đế nhìn kỹ hơn.
 
   Điều đáng để ý là Duyên khởi bỏ qua cả hai câu hỏi "ai tạo ra khổ" và "khổ có tự nhiên mà có không". Kinh chỉ ra những điều kiện đang vận hành, và cho thấy cắt điều kiện thì kết quả không còn.
 origin: |
-  Kinh *Thánh Cầu* (MN 26) ghi lại suy nghĩ của Đức Phật ngay sau khi thành đạo: pháp Ngài chứng được thâm sâu, khó thấy, và với một thế gian ưa thích ái dục thì lý duyên khởi là điều khó thấy. Vì vậy ban đầu Ngài nghiêng về chỗ không thuyết giảng, cho đến khi Phạm thiên Sahampati đến thỉnh cầu.
+  Kinh *Thánh Cầu* (MN 26) ghi lại suy nghĩ của Đức Phật ngay sau khi thành đạo: pháp Ngài chứng được thâm sâu, khó thấy, và với một thế gian ưa thích ái dục thì "thật khó mà thấy được định lý Idapaccàyata Paticcasamuppada (Y Tánh Duyên Khởi Pháp)" (bản HT. Thích Minh Châu, [SuttaCentral](https://suttacentral.net/mn26/vi/minh_chau)). Vì vậy ban đầu Ngài nghiêng về chỗ không thuyết giảng, cho đến khi Phạm thiên Sahampati đến thỉnh cầu.
 
   Trong các bộ Nikāya, giáo lý này được trình bày nhiều nhất ở Tương Ưng Nhân Duyên (Nidāna Saṃyutta, SN 12), với rất nhiều biến thể ngắn. *Đại Kinh Đoạn Tận Ái* (MN 38) dùng Duyên khởi để sửa tà kiến của tỳ-kheo Sāti, người cho rằng chính cái thức này lưu chuyển từ đời này sang đời khác. Đức Phật bác bỏ: thức sinh khởi do duyên, không có duyên thì thức không sinh.
 
@@ -69,6 +73,10 @@ updated: 2026-11-26
 
 ### Đại Thừa nhìn nhận
 
-Với truyền thống Trung Quán, Duyên khởi và Tánh Không là một. Bài kệ quy kính mở đầu *Trung Luận* của Bồ-tát Long Thọ (bản Hán Cưu-ma-la-thập, T1564) đảnh lễ Đức Phật là người đã giảng nhân duyên với tám cái "chẳng": "Chẳng sinh cũng chẳng diệt, chẳng thường cũng chẳng đoạn, chẳng một cũng chẳng khác, chẳng đến cũng chẳng đi."
+Với truyền thống Trung Quán, Duyên khởi và Tánh Không là một. Bài kệ quy kính mở đầu *Trung Luận* của Bồ-tát Long Thọ (bản Hán Cưu-ma-la-thập, T1564) đảnh lễ Đức Phật là người đã giảng nhân duyên với tám cái "chẳng" (T1564, tr. 1b14):
 
-Đến phẩm 24, Long Thọ nói thẳng: các pháp do nhân duyên sinh, ta nói đó là không. Một vật có mặt nhờ điều kiện thì không có tự tánh riêng; không có tự tánh, gọi là không. Đây là chỗ nối giữa Nikāya và Bát-nhã: cùng một quan sát về điều kiện, một bên nhấn mạnh sự sinh diệt, một bên nhấn mạnh sự không có tự thể.
+> 不生亦不滅，不常亦不斷，不一亦不異，不來亦不出。
+
+Tạm dịch: "Chẳng sinh cũng chẳng diệt, chẳng thường cũng chẳng đoạn, chẳng một cũng chẳng khác, chẳng đến cũng chẳng đi."
+
+Đến phẩm 24, Long Thọ nói thẳng: các pháp do nhân duyên sinh, ta nói đó là không (眾因緣生法，我說即是無). Một vật có mặt nhờ điều kiện thì không có tự tánh riêng; không có tự tánh, gọi là không. Đây là chỗ nối giữa Nikāya và Bát-nhã: cùng một quan sát về điều kiện, một bên nhấn mạnh sự sinh diệt, một bên nhấn mạnh sự không có tự thể.

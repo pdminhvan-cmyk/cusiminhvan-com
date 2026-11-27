@@ -296,3 +296,10 @@ img { max-width: 100%; height: auto; }
 .term-body h3{color:var(--accent,#8a5a1f)}
 .term-box p,.term-box li{text-align:left;hyphens:auto}
 @media (max-width:600px){.term-box{padding:12px 14px}.term-names{gap:4px 12px}}
+
+.term-body{border:1px solid var(--line,#e6dfd3);border-radius:12px;padding:16px 20px;margin:0 0 16px;background:var(--card,#fffdf8)}
+.term-body:empty{display:none}
+.term-body h3{font-size:1.15rem;margin:0 0 .6rem;padding-bottom:.4rem;border-bottom:1px solid var(--line,#e6dfd3)}
+.term-body p,.term-body li{text-align:left;line-height:1.75}
+.term-body blockquote{margin:.8rem 0;padding:.5rem 1rem;border-left:3px solid var(--accent,#8a5a1f);background:rgba(138,90,31,.06)}
+@media (max-width:600px){.term-body{padding:12px 14px}}

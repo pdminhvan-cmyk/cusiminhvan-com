@@ -58,7 +58,7 @@ definition: |
 
   Kinh *Như Thị Thuyết* (Itivuttaka 44) phân hai loại: Niết-bàn còn dư y (*sa-upādisesa*), khi vị A-la-hán đã đoạn tận phiền não nhưng năm căn vẫn còn, vẫn cảm thọ vui khổ; và Niết-bàn không dư y (*anupādisesa*), khi thân ấy chấm dứt và mọi cảm thọ trở nên mát lạnh.
 origin: |
-  Niết-bàn không phải thuật ngữ do Phật giáo đặt ra; chữ này đã có trong ngôn ngữ thời ấy. Kinh *Thánh Cầu* (MN 26) kể lại rằng chính Bồ-tát ra đi tìm "vô thượng an ổn, khỏi các khổ ách, tức Niết-bàn", qua hai vị thầy Āḷāra Kālāma và Uddaka Rāmaputta, rồi rời bỏ cả hai vì thiền chứng của họ chưa đưa đến Niết-bàn.
+  Niết-bàn không phải thuật ngữ do Phật giáo đặt ra; chữ này đã có trong ngôn ngữ thời ấy. Kinh *Thánh Cầu* (MN 26) kể lại rằng chính Bồ-tát ra đi tìm cầu "cái vô sanh, vô thượng an ổn khỏi các khổ ách, Niết-bàn" (bản HT. Thích Minh Châu, [SuttaCentral](https://suttacentral.net/mn26/vi/minh_chau)), qua hai vị thầy Āḷāra Kālāma và Uddaka Rāmaputta, rồi rời bỏ cả hai vì thiền chứng của họ chưa đưa đến Niết-bàn.
 
   Ngay ở *Kinh Pháp Môn Căn Bản* (MN 1), bài đầu Trung Bộ, Niết-bàn còn được liệt kê trong số những đối tượng mà kẻ phàm phu có thể đem ra "tưởng tri" và chấp thủ. Ghi chú này cho thấy kinh rất dè dặt: ngay cả mục tiêu cao nhất cũng có thể thành một khái niệm để bám.
 stories:
@@ -91,7 +91,7 @@ relatedTerms: ["tu-dieu-de", "duyen-khoi", "ai-tan-giai-thoat", "vacchagotta", "
 
 ### Đại Thừa nhìn nhận
 
-*Trung Luận* của Bồ-tát Long Thọ dành phẩm 25 "Quán Niết-bàn" (觀涅槃品) cho đề tài này. Long Thọ xét lần lượt bốn khả năng: Niết-bàn là có, là không, vừa có vừa không, chẳng phải có chẳng phải không, và bác cả bốn, tương tự cách Đức Phật không nhận bốn câu hỏi của Vacchagotta trong MN 72. Ông đi đến kết luận nổi tiếng rằng giữa Niết-bàn và thế gian không có mảy may khác biệt (kệ 25.19, bản Hán Cưu-ma-la-thập, T1564). Ý không phải đời này đã là Niết-bàn, mà cả hai đều không có tự tánh: Niết-bàn là thấy ra thế gian vốn không, chứ không phải chạy đến một nơi khác.
+*Trung Luận* của Bồ-tát Long Thọ dành phẩm 25 "Quán Niết-bàn" (觀涅槃品) cho đề tài này. Long Thọ xét lần lượt bốn khả năng: Niết-bàn là có, là không, vừa có vừa không, chẳng phải có chẳng phải không, và bác cả bốn, tương tự cách Đức Phật không nhận bốn câu hỏi của Vacchagotta trong MN 72. Ông đi đến kết luận nổi tiếng rằng giữa Niết-bàn và thế gian không có mảy may khác biệt (涅槃與世間，無有少分別, kệ 25.19, bản Hán Cưu-ma-la-thập, T1564, tr. 36a04). Ý không phải đời này đã là Niết-bàn, mà cả hai đều không có tự tánh: Niết-bàn là thấy ra thế gian vốn không, chứ không phải chạy đến một nơi khác.
 
 **Ghi chú từ MN1.** Ngay cả Niết-bàn cũng có thể bị phàm phu biến thành đối tượng để [nghĩ tưởng](/tra-cuu/mannana) và chấp thủ — cảnh tỉnh: đừng *bám* vào cả khái niệm cao quý nhất.
 
