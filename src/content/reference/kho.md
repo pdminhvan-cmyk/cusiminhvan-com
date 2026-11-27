@@ -49,7 +49,7 @@ definition: |
 
   (Tương Ưng Bộ, [SN 56.11](https://suttacentral.net/sn56.11/vi/minh_chau), HT. Thích Minh Châu dịch.) Câu cuối là chỗ then chốt: khổ không chỉ là vài biến cố xấu mà là chính năm uẩn khi còn bị nắm giữ.
 
-  Kinh cũng phân ba lớp khổ (SN 38.14): khổ vì đau đớn (*dukkha-dukkhatā*), khổ vì các hành (*saṅkhāra-dukkhatā*), khổ vì biến hoại (*vipariṇāma-dukkhatā*). Lạc thọ cũng thuộc lớp thứ ba, vì nó đổi thay.
+  Kinh cũng nói "có ba khổ tánh này, này Hiền giả, khổ khổ tánh, hành khổ tánh, hoại khổ tánh" (HT. Thích Minh Châu dịch, [SN 38.14](https://suttacentral.net/sn38.14/vi/minh_chau)): *dukkha-dukkhatā*, *saṅkhāra-dukkhatā*, *vipariṇāma-dukkhatā*.
 origin: |
   Khổ là đế thứ nhất trong bốn sự thật mà Đức Phật giảng cho năm vị Tỷ-kheo ở Isipatana ([SN 56.11](https://suttacentral.net/sn56.11/vi/minh_chau)). Ngài nói rõ khổ đế cần được *hiểu biết* trọn vẹn, khác với tập đế cần đoạn, diệt đế cần chứng, đạo đế cần tu.
 
