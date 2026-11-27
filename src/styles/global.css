@@ -312,3 +312,15 @@ img { max-width: 100%; height: auto; }
 .term-deva{font-family:"Nirmala UI","Noto Sans Devanagari","Mangal",sans-serif;font-size:1.15rem}
 .term-hero{margin:.6rem 0 1rem;border-radius:10px;overflow:hidden;aspect-ratio:1200/630;background:#2b231e}
 .term-hero img{display:block;width:100%;height:100%;object-fit:cover}
+
+/* Tim kiem chung (components/Search.astro) */
+.usearch { margin: 0 auto 18px; max-width: 860px; }
+.usearch-q { width: 100%; box-sizing: border-box; padding: 12px 16px; font-size: 1.05rem; border: 2px solid var(--accent, #c8912e); border-radius: 10px; background: var(--bg, #fff); color: inherit; }
+.usearch-meta { margin: 8px 2px; font-size: .92rem; color: var(--fg-soft, #555); }
+.usearch-g h3 { margin: 18px 0 6px; padding-bottom: 4px; border-bottom: 2px solid var(--accent, #c8912e); font-size: 1.05rem; }
+.usearch-g h3 span { font-weight: 400; opacity: .7; }
+.usearch-it { display: block; padding: 9px 4px; border-bottom: 1px solid var(--border, #eee); text-decoration: none; color: inherit; text-align: left; }
+.usearch-it:hover { background: rgba(200,145,46,.08); }
+.usearch-it b { color: var(--accent-deep, #a5741f); }
+.usearch-it small { display: block; font-size: .82rem; opacity: .75; }
+.usearch-it span { display: block; font-size: .9rem; color: var(--fg-soft, #555); }

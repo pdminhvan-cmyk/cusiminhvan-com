@@ -1,0 +1,49 @@
+---
+// Ô tìm kiếm chung (trang chủ, /tra-cuu/, /tim-kiem/): tìm trong /search-index.json, hiện TẤT CẢ kết quả, nhóm theo loại
+interface Props { full?: boolean }
+const { full } = Astro.props;
+---
+<div class="usearch" data-full={full ? '1' : ''}>
+  <input type="search" class="usearch-q" placeholder="Tìm thuật ngữ, bài kinh… (có/không dấu, chữ Hán, Pāḷi)" aria-label="Tìm kiếm" autocomplete="off" />
+  <div class="usearch-meta"></div>
+  <div class="usearch-res"></div>
+</div>
+<script is:inline>
+(() => {
+  if (window.__usearch) return; window.__usearch = 1;
+  const norm = (s) => (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[đĐ]/g, 'd').toLowerCase()
+    .replace(/[-–—_·,.;:()"'“”/]+/g, ' ').replace(/([a-z])\s+(\d)/g, '$1$2').replace(/\s+/g, ' ').trim();
+  const esc = (s) => (s || '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  let data = null, loading = null;
+  const load = () => loading || (loading = fetch('/search-index.json').then((r) => r.json()).then((d) => {
+    data = d.map((it) => ({ ...it, nt: norm(it.t), nh: norm(it.t + ' ' + it.x + ' ' + it.s + ' ' + (it.k || '')) })); return data; }));
+  const match = (h, toks) => toks.every((k) => /\d$/.test(k) ? new RegExp(reEsc(k) + '(?!\\d)').test(h) : h.includes(k));
+  const isPost = (g) => g.startsWith('Bài viết');
+  document.querySelectorAll('.usearch').forEach((box) => {
+    const inp = box.querySelector('.usearch-q'), meta = box.querySelector('.usearch-meta'), res = box.querySelector('.usearch-res');
+    const full = box.dataset.full === '1';
+    const run = async () => {
+      const q = inp.value.trim();
+      if (full) history.replaceState(null, '', q ? '?q=' + encodeURIComponent(q) : location.pathname);
+      if (!q) { meta.textContent = ''; res.innerHTML = ''; return; }
+      await load(); if (inp.value.trim() !== q) return;
+      const nq = norm(q), toks = nq.split(' ').filter(Boolean);
+      // Ưu tiên khớp nguyên cụm; nếu không có kết quả mới khớp từng từ
+      let pool = data.filter((it) => match(it.nh, [nq]));
+      if (!pool.length && toks.length > 1) pool = data.filter((it) => match(it.nh, toks));
+      const hits = pool.map((it) => ({ it, sc: it.nt === nq ? 0 : it.nt.startsWith(nq) ? 1 : it.nt.includes(nq) ? 2 : match(it.nt, toks) ? 3 : 4 }));
+      const groups = new Map();
+      hits.sort((a, b) => a.sc - b.sc).forEach(({ it }) => { if (!groups.has(it.g)) groups.set(it.g, []); groups.get(it.g).push(it); });
+      const order = [...groups.keys()].sort((a, b) => isPost(a) - isPost(b));
+      meta.innerHTML = hits.length ? `<b>${hits.length}</b> kết quả cho “${esc(q)}”: ` + order.map((g) => `${esc(g)} (${groups.get(g).length})`).join(' · ')
+        + (full ? '' : ` — <a href="/tim-kiem/?q=${encodeURIComponent(q)}">mở trang tìm kiếm</a>`) : `Không tìm thấy kết quả cho “${esc(q)}”.`;
+      res.innerHTML = order.map((g) => `<div class="usearch-g"><h3>${esc(g)} <span>(${groups.get(g).length})</span></h3>` + groups.get(g).map((it) =>
+        `<a class="usearch-it" href="${it.u}"><b>${esc(it.t)}</b>${it.x && !isPost(it.g) ? `<small>${esc(it.x)}</small>` : ''}<span>${esc(it.s)}</span></a>`).join('') + '</div>').join('');
+    };
+    let tm; inp.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(run, 150); });
+    inp.addEventListener('focus', load, { once: true });
+    if (full) { const q = new URLSearchParams(location.search).get('q'); if (q) { inp.value = q; run(); } }
+  });
+})();
+</script>

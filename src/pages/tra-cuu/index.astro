@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Glossary from '../../components/Glossary.astro';
+import Search from '../../components/Search.astro';
 ---
 <BaseLayout title="Tra cứu" description="Tra cứu Phật học: thuật ngữ, địa danh, nhân vật, thời điểm, tác phẩm, tác giả, giảng sư - mỗi mục một trang riêng, trích từ các bài trên cusiminhvan.com.">
   <section class="section container" style="max-width:860px">
@@ -9,6 +10,7 @@ import Glossary from '../../components/Glossary.astro';
       <h2>Tra cứu Phật học</h2>
       <p class="sub">Thuật ngữ · Địa danh · Nhân vật · Thời điểm · Tác phẩm · Tác giả · Giảng sư - bấm vào mỗi mục để xem trang chi tiết</p>
     </div>
+    <Search />
     <Glossary />
   </section>
 </BaseLayout>
