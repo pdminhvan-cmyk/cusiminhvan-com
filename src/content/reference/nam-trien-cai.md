@@ -1,9 +1,13 @@
 ---
-term: "Năm triền cái (pañca nīvaraṇa)"
+term: "Năm triền cái"
+aliases: ["Ngũ cái", "Năm triền cái (pañca nīvaraṇāni)", "nīvaraṇa", "Five Hindrances", "五蓋"]
+seoTitle: "Năm triền cái là gì? Năm chướng ngại che lấp tâm"
+seoDescription: "Năm triền cái (nīvaraṇa) là gì: dục tham, sân, hôn trầm thụy miên, trạo hối, nghi; năm ví dụ bát nước trong SN 46.55 và năm ví dụ thoát nợ, khỏi bệnh MN 39."
+hanViet: "Ngũ cái"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-nam-trien-cai-hero-v1.webp"
 group: phien-nao
-aliases: ["năm triền cái", "ngũ cái", "nīvaraṇa", "triền cái", "五蓋"]
-summary: "Năm pháp ngăn che tâm, cản trở định và tuệ: tham dục, sân hận, hôn trầm thụy miên, trạo cử hối tiếc, nghi ngờ."
+summary: "Năm thứ che lấp tâm, làm trí tuệ yếu và định không thành: dục tham, sân, hôn trầm thụy miên, trạo hối, nghi."
 posts:
   - slug: "sa803-kinh-an-na-ban-na-niem"
     title: "SA803 - Kinh An-na-ban-na Niệm"
@@ -16,14 +20,41 @@ posts:
 related:
   - label: "MN39 - Đại Kinh Xóm Ngựa"
     url: "/blog/mn39-dai-kinh-xom-ngua-mahaassapura/"
-updated: 2026-10-24
+updated: 2026-11-27
+pali: "pañca nīvaraṇāni"
+sanskrit: "pañca nīvaraṇāni"
+brahmi: "𑀦𑀻𑀯𑀭𑀡"
+devanagari: "नीवरण"
+siddham: "𑖡𑖱𑖪𑖨𑖜"
+english: "Five Hindrances"
+han: "五蓋"
+definition: |
+  **Năm triền cái** là cách gọi Việt của chữ Hán 五蓋 (Ngũ cái), dịch Pāḷi *pañca nīvaraṇāni*. *Nīvaraṇa* là cái che, cái chắn. Chữ "triền" (trói buộc) và "cái" (che đậy) gộp lại nói cả hai tác dụng. Tiếng Anh: *Five Hindrances*.
+
+  Năm triền cái gồm: **dục tham** (*kāmacchanda*), **sân** (*byāpāda*), **hôn trầm thụy miên** (*thīnamiddha*), **trạo hối** (*uddhaccakukkucca*), **nghi** (*vicikicchā*). Năm triền cái nghĩa là gì trong thực hành? Đó là năm thứ khiến tâm không thấy rõ, nên phải lắng chúng xuống trước khi vào [thiền](/tra-cuu/thien-jhana/).
+origin: |
+  Trong lộ trình tu của Đại Kinh Xóm Ngựa ([MN 39](/blog/mn39-dai-kinh-xom-ngua-mahaassapura/)), vị Tỷ-kheo ngồi nơi thanh vắng gột rửa năm triền cái rồi mới chứng bốn thiền. Kinh tả niềm vui khi buông chúng bằng năm ví dụ: như trả xong nợ, khỏi bệnh, ra khỏi ngục, thoát cảnh nô lệ, qua khỏi sa mạc. Bản Hán [SA 803](/blog/sa803-kinh-an-na-ban-na-niem/) cũng đặt việc đoạn năm cái trước mười sáu bước niệm hơi thở.
+stories:
+  - title: "Bát nước và khuôn mặt"
+    summary: |
+      Bà-la-môn Saṅgārava hỏi vì sao có lúc các chú thuật học thuộc lâu ngày lại không nhớ ra. Đức Phật dùng năm ví dụ về một bát nước mà người có mắt muốn soi mặt: nước pha màu (dục tham), nước "được lửa đun sôi, sôi lên sùng sục" (sân), nước "bị rong rêu che phủ" (hôn trầm thụy miên), nước bị gió thổi nổi sóng (trạo hối), nước bị khuấy đục đặt trong bóng tối (nghi). Bát nước nào cũng không cho thấy mặt mình ([SN 46.55](https://suttacentral.net/sn46.55/vi/minh_chau), HT. Thích Minh Châu dịch). Khi năm cái vắng, nước trong lại và khuôn mặt hiện ra.
+    ref: "SN 46.55 - Kinh Saṅgārava"
+sources:
+  - kinh: "SN 46.55 - Kinh Saṅgārava"
+    ref: "năm ví dụ bát nước"
+    url: "https://suttacentral.net/sn46.55/vi/minh_chau"
+  - kinh: "MN 39 - Đại Kinh Xóm Ngựa"
+    ref: "gột rửa năm triền cái"
+    url: "/blog/mn39-dai-kinh-xom-ngua-mahaassapura/"
+  - kinh: "SA 803 - Kinh An-na-ban-na Niệm"
+    ref: "đoạn năm cái trước khi tu"
+    url: "/blog/sa803-kinh-an-na-ban-na-niem/"
+relatedTerms: ["thien-jhana", "chanh-dinh", "tuy-phien-nao", "niem-hoi-tho", "that-giac-chi"]
 ---
 
-**Định nghĩa.** *Pañca nīvaraṇa* — **năm triền cái** (năm pháp "ngăn che" tâm), phải được đoạn trừ trước khi vào thiền định: (1) **tham dục** (*kāmacchanda*); (2) **sân hận** (*byāpāda*); (3) **hôn trầm thụy miên** (*thīna-middha*); (4) **trạo cử hối tiếc** (*uddhacca-kukkucca*); (5) **nghi ngờ** (*vicikicchā*).
+### Năm triền cái trong cái nhìn Đại Thừa
 
-**Vai trò trong kinh.** Trong [Đại kinh Xóm Ngựa (MN39)](/blog/mn39-dai-kinh-xom-ngua-mahaassapura/), sau khi viên mãn giới hạnh, vị Tỳ-kheo tìm chỗ thanh vắng và **gột rửa năm triền cái** rồi mới chứng [bốn tầng thiền](/tra-cuu/thien-jhana/). Kinh dùng **năm ví dụ** cho niềm vui khi buông được chúng: như trả hết nợ, khỏi bệnh, ra khỏi ngục, thoát cảnh nô lệ, qua khỏi sa mạc — và theo Chú giải, từng ví dụ ấy ứng với từng triền cái.
-
-**Đối chiếu ngôn ngữ.** Pāḷi *pañca nīvaraṇāni* · Hán **五蓋** (*ngũ cái*) · English *the five hindrances*.
+Các bộ luận thiền Đại Thừa vẫn giữ năm cái như chướng ngại phải trừ trước khi tu chỉ quán; truyền thống Thiên Thai xếp việc bỏ năm cái vào phần chuẩn bị của người học thiền. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral — MN39](https://suttacentral.net/mn39), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
