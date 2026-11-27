@@ -13,7 +13,7 @@ const tg = [...TERM_GROUPS.filter((g) => !termGroup || g.slug === termGroup), ..
   .map((g) => ({ ...g, items: terms.filter((e) => (e.data.group || '') === g.slug) })).filter((g) => g.items.length);
 const groups = GROUPS.filter((g) => entries.some((e) => g.types.some((k) => has(e, k))));
 ---
-<input id="q" type="text" placeholder="Gõ để lọc nhanh…" style="width:100%;padding:11px 14px;border:1px solid var(--border,#ccc);border-radius:8px;font-size:1rem;margin-bottom:8px" oninput="filterGlossary(this.value)" />
+<input id="q" type="text" placeholder="Lọc nhanh danh sách bên dưới…" style="width:100%;padding:11px 14px;border:1px solid var(--border,#ccc);border-radius:8px;font-size:1rem;margin-bottom:8px" oninput="filterGlossary(this.value)" />
 <div class="filter" style="margin-bottom:10px">
   <a href="/tra-cuu/" class={!current ? 'active' : ''}>Tất cả</a>
   {groups.map((g) => <a href={`/tra-cuu/nhom/${g.slug}/`} class={current === g.slug ? 'active' : ''}>{g.icon} {g.label}</a>)}

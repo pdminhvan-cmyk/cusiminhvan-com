@@ -1,6 +1,7 @@
 ﻿---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
+import Search from '../components/Search.astro';
 import { site, allSubcategories } from '../config';
 import { getCollection } from 'astro:content';
 
@@ -22,6 +23,8 @@ const blocks = [...allSubcategories]
     <p class="quote-src">— Kinh Pháp Cú (Dhammapada 183) · <span class="pali">Sabbapāpassa akaraṇaṁ…</span></p>
   </section>
 
+
+  <section class="section container" style="padding-bottom:0"><Search /></section>
 
   <section class="section container home-blocks">
     {blocks.map(({ sub, posts }) => (
