@@ -1,0 +1,50 @@
+---
+term: "Tham"
+aliases: ["Tham lam", "Lòng tham", "Tham ái", "Tham dục", "Tham căn", "Không tham", "lobha", "abhijjhā", "Covetousness", "Greed", "lobha · abhijjhā", "lobha · abhidhyā", "Greed", "貪"]
+seoTitle: "Tham (lobha) là gì? Căn bản bất thiện thứ nhất (AN 3.69)"
+seoDescription: "Tham (lobha, abhijjhā) là gì: căn bản bất thiện đầu trong tam độc (AN 3.69); ý nghiệp mong tài vật người thành của mình (MN 41); Kinh Kālāma hỏi tham đem gì."
+hanViet: "Tham"
+type: thuat-ngu
+image: "/images/posts/tra-cuu-tham-hero-v1.webp"
+group: phien-nao
+summary: "Lòng muốn chiếm hữu, căn bản bất thiện thứ nhất trong tam độc; trong mười nghiệp đạo là ý nghiệp mong tài vật của người khác thành của mình."
+posts: []
+related: []
+updated: 2026-11-27
+pali: "lobha · abhijjhā"
+brahmi: "𑀮𑁄𑀪  𑀅𑀪𑀺𑀚𑁆𑀛𑀸"
+sanskrit: "lobha · abhidhyā"
+devanagari: "लोभ  अभिध्या"
+siddham: "𑖩𑖺𑖥  𑖀𑖥𑖰𑖠𑖿𑖧𑖯"
+english: "Greed"
+han: "貪"
+definition: |
+  **Tham** là chữ Hán 貪 (Tham). Pāḷi có hai chữ: *lobha* (tham, căn bản bất thiện) và *abhijjhā* (tham đắm, ý nghiệp tham trong mười nghiệp đạo); Sanskrit *lobha*, *abhidhyā*. Tiếng Anh: *Greed*, *Covetousness*.
+
+  Tham nghĩa là gì? Kinh Các Căn Bản Bất Thiện ([AN 3.69](https://suttacentral.net/an3.69/vi/minh_chau)) nói: "Tham là căn bản bất thiện, sân là căn bản bất thiện, si là căn bản bất thiện", và "Cái gì là tham, này các Tỷ-kheo, cái ấy bất thiện" (Tăng Chi Bộ, [AN 3.69](https://suttacentral.net/an3.69/vi/minh_chau), HT. Thích Minh Châu dịch). Tham là độc thứ nhất trong [Tam độc](/tra-cuu/tam-doc/).
+origin: |
+  Trong [Mười nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/), tham là ý nghiệp bất thiện đầu tiên. Kinh Sāleyyaka ([MN 41](/blog/mn41-kinh-saleyyaka-saleyyaka/)) tả người có tham ái, tham lam tài vật kẻ khác, nghĩ rằng: "Ôi, mong rằng mọi tài vật của người khác trở thành của mình!" (Trung Bộ, [MN 41](/blog/mn41-kinh-saleyyaka-saleyyaka/), HT. Thích Minh Châu dịch). Chưa làm gì bằng tay hay miệng, nhưng ý ấy đã là nghiệp.
+
+  AN 3.69 chỉ ra tham sanh ra việc ác như thế nào: người "bị lòng tham chinh phục, tâm không được tự chủ" thì làm người khác đau khổ bằng sát hại, trói buộc, tịch thu tài sản, dựa trên ý nghĩ "Ta là sức mạnh, ta có sức mạnh" (Tăng Chi Bộ, [AN 3.69](https://suttacentral.net/an3.69/vi/minh_chau), HT. Thích Minh Châu dịch). Kinh Kālāma ([AN 3.65](https://suttacentral.net/an3.65/vi/minh_chau)) hỏi thẳng người nghe: "Lòng tham khởi lên trong nội tâm người nào, khởi lên như vậy là đưa lại hạnh phúc hay bất hạnh?" Họ đáp: bất hạnh (Tăng Chi Bộ, [AN 3.65](https://suttacentral.net/an3.65/vi/minh_chau), HT. Thích Minh Châu dịch). Ở đây Đức Phật không bắt tin, mà mời tự quan sát.
+
+  Kinh Nguyên Nhân ([AN 3.34](https://suttacentral.net/an3.34/vi/minh_chau)) nói "Tham là nguyên nhân khởi lên các nghiệp", và nghiệp làm vì tham giống hạt giống tốt gieo vào ruộng tốt, sẽ lớn lên và cho quả (Tăng Chi Bộ, [AN 3.34](https://suttacentral.net/an3.34/vi/minh_chau), HT. Thích Minh Châu dịch). Mặt đối nghịch là không tham (*alobha*), căn bản thiện thứ nhất, thể hiện qua bố thí và buông xả.
+
+  Phân biệt: [Dục tham](/tra-cuu/duc-tham/) (*kāmacchanda*, *kāmarāga*) là tham đắm các dục, một triền cái và một kiết sử; trang này nói tham theo nghĩa rộng, gốc của bất thiện.
+sources:
+  - kinh: "AN 3.69 - Kinh Các Căn Bản Bất Thiện"
+    ref: "tham là căn bản bất thiện"
+    url: "https://suttacentral.net/an3.69/vi/minh_chau"
+  - kinh: "MN 41 - Kinh Sāleyyaka"
+    ref: "ý nghiệp tham"
+    url: "/blog/mn41-kinh-saleyyaka-saleyyaka/"
+  - kinh: "AN 3.65 - Kinh Kālāma"
+    ref: "tham đưa lại hạnh phúc hay bất hạnh"
+    url: "https://suttacentral.net/an3.65/vi/minh_chau"
+  - kinh: "AN 3.34 - Kinh Nguyên Nhân"
+    ref: "tham là nguyên nhân khởi nghiệp"
+    url: "https://suttacentral.net/an3.34/vi/minh_chau"
+relatedTerms: ["tam-doc", "san", "si", "duc-tham", "thap-thien-nghiep-dao", "ai-tanha", "niet-ban"]
+---
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
