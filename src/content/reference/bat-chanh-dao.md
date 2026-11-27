@@ -1,8 +1,13 @@
 ---
 term: "Bát Chánh Đạo"
+aliases: ["Bát Thánh đạo", "Thánh đạo tám ngành", "ariyo aṭṭhaṅgiko maggo", "āryāṣṭāṅgamārga", "Noble Eightfold Path", "八正道"]
+seoTitle: "Bát Chánh Đạo là gì? Tám chi phần theo kinh Nikāya"
+seoDescription: "Bát Chánh Đạo là gì: chánh tri kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định theo SN 45.8 và DN 16."
+hanViet: "Bát chánh đạo"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-bat-chanh-dao-hero-v1.webp"
 group: tu-tap
-summary: "Con đường tám nhánh dẫn đến giải thoát: chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định."
+summary: "Con đường tám nhánh đưa đến diệt khổ: chánh tri kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định."
 posts:
   - slug: "sa1043-kinh-be-la-ma"
     title: "SA1043 - Kinh Bề-la-ma (Tạp A-hàm 1043, tương đương MN42)"
@@ -39,8 +44,50 @@ posts:
   - slug: "ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh"
     title: "MA169 - Kinh Câu-lâu-sấu Vô Tránh"
 related: []
+updated: 2026-11-26
+pali: "ariyo aṭṭhaṅgiko maggo"
+sanskrit: "āryāṣṭāṅgamārga"
+brahmi: "𑀅𑀭𑀺𑀬𑁄 𑀅𑀝𑁆𑀞𑀗𑁆𑀕𑀺𑀓𑁄 𑀫𑀕𑁆𑀕𑁄"
+devanagari: "आर्याष्टाङ्गमार्ग"
+siddham: "𑖁𑖨𑖿𑖧𑖯𑖬𑖿𑖘𑖯𑖒𑖿𑖐𑖦𑖯𑖨𑖿𑖐"
+english: "Noble Eightfold Path"
+han: "八正道"
+definition: |
+  **Bát Chánh Đạo** (Hán 八正道, Bát chánh đạo) dịch Pāḷi *ariyo aṭṭhaṅgiko maggo*, "con đường Thánh có tám chi" (Sanskrit *āryāṣṭāṅgamārga*). HT. Thích Minh Châu thường dịch là Thánh đạo tám ngành. Tiếng Anh: *Noble Eightfold Path*.
+
+  Bát Chánh Đạo nghĩa là gì? Đó là đạo đế, sự thật thứ tư: con đường đưa đến khổ diệt. Kinh Phân Tích định nghĩa từng chi, mở đầu bằng chi thứ nhất:
+
+  > Và này các Tỷ-kheo, thế nào là chánh tri kiến? Này các Tỷ-kheo, chính là trí về khổ, trí về khổ tập, trí về khổ diệt, trí về con đường đưa đến khổ diệt.
+
+  (Tương Ưng Bộ, [SN 45.8](https://suttacentral.net/sn45.8/vi/minh_chau), HT. Thích Minh Châu dịch.) Như vậy chánh kiến lấy chính Tứ Diệu Đế làm nội dung. Tám chi thường được gom thành ba học: giới (chánh ngữ, chánh nghiệp, chánh mạng), định (chánh tinh tấn, chánh niệm, chánh định), tuệ (chánh kiến, chánh tư duy). Tám chi không phải tám bậc thang nối nhau mà cùng tu một lúc.
+origin: |
+  Bát Chánh Đạo xuất hiện ngay trong bài pháp đầu tiên ([SN 56.11](https://suttacentral.net/sn56.11/vi/minh_chau)), như nội dung của Trung đạo: tránh đắm dục và tránh khổ hạnh, con đường ở giữa chính là tám chi này. Cả Tương Ưng Đạo (SN 45) chuyên về nó.
+
+  Kinh Niệm Xứ ([MN 10](/blog/mn10-kinh-niem-xu-satipatthana/)) khi nói về pháp quán Tứ Đế cũng liệt lại đủ tám chi.
+stories:
+  - title: "Subhadda, đệ tử cuối cùng"
+    summary: |
+      Đêm Đức Phật sắp nhập diệt, du sĩ Subhadda đến hỏi trong các giáo chủ thời ấy ai thật sự chứng ngộ. Ngài không bàn về các vị kia mà đáp: "Này Subhadda, trong pháp luật nào không có Bát Thánh đạo, thời ở đây không có đệ nhất Sa-môn, ở đây cũng không có đệ nhị Sa-môn, cũng không có đệ tam Sa-môn, cũng không có đệ tứ Sa-môn" (HT. Thích Minh Châu dịch). Subhadda xin xuất gia và là vị đệ tử cuối cùng Ngài độ.
+    ref: "DN 16 - Kinh Đại Bát-niết-bàn"
+sources:
+  - kinh: "SN 45.8 - Kinh Phân Tích"
+    ref: "định nghĩa tám chi"
+    url: "https://suttacentral.net/sn45.8/vi/minh_chau"
+  - kinh: "SN 56.11 - Kinh Chuyển Pháp Luân"
+    ref: "Trung đạo là tám chi"
+    url: "https://suttacentral.net/sn56.11/vi/minh_chau"
+  - kinh: "DN 16 - Kinh Đại Bát-niết-bàn"
+    ref: "lời dạy Subhadda"
+    url: "https://suttacentral.net/dn16/vi/minh_chau"
+  - kinh: "MN 10 - Kinh Niệm Xứ"
+    ref: "quán Tứ Đế"
+    url: "/blog/mn10-kinh-niem-xu-satipatthana/"
+relatedTerms: ["tu-dieu-de", "trung-dao", "chanh-kien", "chanh-niem", "chanh-dinh", "tu-niem-xu"]
 ---
 
-Con đường tám nhánh dẫn đến giải thoát: chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định.
+### Bát Chánh Đạo trong cái nhìn Đại Thừa
 
-*Mục này đang được mở rộng.*
+Đại Thừa vẫn giữ Bát Chánh Đạo trong ba mươi bảy phẩm trợ đạo. *Đại Trí Độ Luận* (T1509) giải ba mươi bảy phẩm này và cho rằng Bồ-tát cũng tu chúng, nhưng tu với tâm không chấp và hồi hướng về Phật quả, không dừng ở Niết-bàn riêng mình. Chỗ khác nhau nằm ở động cơ và cái nhìn tánh Không, không ở danh sách tám chi.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

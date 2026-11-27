@@ -1,8 +1,13 @@
 ---
-term: "Bốn niệm xứ (cattāro satipaṭṭhānā)"
+term: "Tứ niệm xứ"
+aliases: ["Bốn niệm xứ", "Bốn niệm xứ (cattāro satipaṭṭhānā)", "satipaṭṭhāna", "smṛtyupasthāna", "Four Foundations of Mindfulness", "四念處"]
+seoTitle: "Tứ niệm xứ là gì? Bốn niệm xứ theo Kinh Niệm Xứ MN 10"
+seoDescription: "Tứ niệm xứ (satipaṭṭhāna) là gì: quán thân, thọ, tâm, pháp theo Kinh Niệm Xứ MN 10, con đường độc nhất; ví dụ người nhào lộn và đệ tử SN 47.19."
+hanViet: "Tứ niệm xứ"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-tu-niem-xu-hero-v1.webp"
 group: tu-tap
-summary: "Bốn chỗ an trú chánh niệm — thân, thọ, tâm, pháp; nền tảng của thiền quán. Trong MN118, mười sáu bước niệm hơi thở được trình bày là làm viên mãn bốn niệm xứ."
+summary: "Bốn chỗ an trú chánh niệm: quán thân trên thân, thọ trên thọ, tâm trên tâm, pháp trên pháp."
 posts:
   - slug: "sa276-kinh-nan-da-thuyet-phap"
     title: "SA276 - Kinh Nan-đà Thuyết Pháp (Tạp A-hàm 276, tương đương MN146)"
@@ -23,14 +28,45 @@ related:
     url: "/tra-cuu/niem-hoi-tho/"
   - label: "Bảy giác chi"
     url: "/tra-cuu/that-giac-chi/"
-updated: 2026-10-26
+updated: 2026-11-26
+pali: "satipaṭṭhāna"
+sanskrit: "smṛtyupasthāna"
+brahmi: "𑀲𑀢𑀺𑀧𑀝𑁆𑀞𑀸𑀦"
+devanagari: "स्मृत्युपस्थान"
+siddham: "𑖭𑖿𑖦𑖴𑖝𑖿𑖧𑖲𑖢𑖭𑖿𑖞𑖯𑖡"
+english: "Four Foundations of Mindfulness"
+han: "四念處"
+definition: |
+  **Tứ niệm xứ** (Hán 四念處, Tứ niệm xứ) dịch Pāḷi *cattāro satipaṭṭhānā* (Sanskrit *smṛtyupasthāna*). *Sati* là niệm, nhớ biết; *paṭṭhāna* (hay *upaṭṭhāna*) là thiết lập, an trú. Tiếng Anh: *Four Foundations of Mindfulness* hay *Establishments of Mindfulness*.
+
+  Tứ niệm xứ nghĩa là gì? Kinh Niệm Xứ mở đầu:
+
+  > —Này các Tỷ-kheo, đây là con đường độc nhất đưa đến thanh tịnh cho chúng sanh, vượt khỏi sầu não, diệt trừ khổ ưu, thành tựu chánh trí, chứng ngộ Niết-bàn. Ðó là Bốn Niệm xứ.
+
+  ([MN 10](/blog/mn10-kinh-niem-xu-satipatthana/), [bản HT. Thích Minh Châu](https://suttacentral.net/mn10/vi/minh_chau).) Bốn đối tượng là thân (*kāya*), thọ (*vedanā*), tâm (*citta*), pháp (*dhamma*). Mỗi đối tượng được quán "nhiệt tâm, tỉnh giác, chánh niệm để chế ngự tham ưu ở đời". Tứ niệm xứ chính là chi chánh niệm trong Bát Chánh Đạo.
+origin: |
+  Đức Phật giảng Kinh Niệm Xứ tại Kammāsadhamma, thị trấn của người Kuru ([MN 10](/blog/mn10-kinh-niem-xu-satipatthana/)); bản Hán tương đương là Trung A-hàm 98 ([MA 98](/blog/ma98-kinh-niem-xu-niem-xu-kinh/)). Phần quán thân gồm hơi thở, bốn oai nghi, tỉnh giác, ba mươi hai thể trược, tứ đại và chín giai đoạn tử thi. Cả Tương Ưng Niệm Xứ (SN 47) mở rộng thêm.
+stories:
+  - title: "Người nhào lộn và đệ tử"
+    summary: |
+      Một người nhào lộn dựng cây tre, bảo đệ tử Medakathālikā leo lên đứng trên vai mình, rồi nói: "Ông hộ trì cho ta và ta sẽ hộ trì cho Ông" (HT. Thích Minh Châu dịch). Người đệ tử cãi lại: mỗi người hãy tự giữ mình thì mới biểu diễn an toàn. Đức Phật nói người đệ tử nói đúng: tự hộ trì mình là hộ trì người, và cách tự hộ trì là tu tập bốn niệm xứ.
+    ref: "SN 47.19 - Kinh Sedaka"
+sources:
+  - kinh: "MN 10 - Kinh Niệm Xứ"
+    ref: "con đường độc nhất"
+    url: "/blog/mn10-kinh-niem-xu-satipatthana/"
+  - kinh: "MA 98 - Kinh Niệm Xứ (Trung A-hàm)"
+    ref: "bản Hán tương đương"
+    url: "/blog/ma98-kinh-niem-xu-niem-xu-kinh/"
+  - kinh: "SN 47.19 - Kinh Sedaka"
+    ref: "ví dụ người nhào lộn"
+    url: "https://suttacentral.net/sn47.19/vi/minh_chau"
+relatedTerms: ["chanh-niem", "bat-chanh-dao", "niem-hoi-tho", "tho-vedana", "ngu-uan"]
 ---
 
-**Định nghĩa.** *Satipaṭṭhāna* — *sati* (niệm) + *upaṭṭhāna* (sự an trú, thiết lập): chỗ thiết lập chánh niệm. Bốn niệm xứ là bốn phạm vi để an trú niệm: **thân** (*kāya*), **thọ** (*vedanā*), **tâm** (*citta*) và **pháp** (*dhamma*). Ở mỗi niệm xứ, hành giả "trú, nhiệt tâm, tỉnh giác, chánh niệm để chế ngự tham ưu ở đời" (*ātāpī sampajāno satimā vineyya loke abhijjhādomanassaṁ*).
+### Tứ niệm xứ trong cái nhìn Đại Thừa
 
-**Trong MN118.** Đức Phật dạy mười sáu bước [niệm hơi thở](/tra-cuu/niem-hoi-tho/) được chia thành bốn nhóm, mỗi nhóm bốn bước ứng vào một niệm xứ: nhóm 1 (hơi thở dài–ngắn, cảm giác toàn thân, an tịnh thân hành) là **thân quán thân** — vì "hơi thở vô, hơi thở ra là một loại thân"; nhóm 2 (hỷ, lạc, tâm hành, an tịnh tâm hành) là **thọ quán thọ**; nhóm 3 (cảm giác tâm, hân hoan, định tĩnh, giải thoát) là **tâm quán tâm**; nhóm 4 (quán vô thường, ly tham, đoạn diệt, từ bỏ) là **pháp quán pháp**. Xem [MN118 — Kinh Nhập Tức Xuất Tức Niệm](/blog/mn118-kinh-nhap-tuc-xuat-tuc-niem-anapanassati/).
-
-**Đối chiếu ngôn ngữ.** Pāḷi *cattāro satipaṭṭhānā* · Sanskrit *catvāri smṛtyupasthānāni* · English *four kinds of mindfulness meditation / four establishments of mindfulness*.
+*Đại Trí Độ Luận* (T1509) xếp bốn niệm xứ đầu ba mươi bảy phẩm trợ đạo và đọc chúng qua lăng kính Bát-nhã: quán thân bất tịnh, thọ là khổ, tâm vô thường, pháp vô ngã, rồi đến chỗ không thấy có thân, thọ, tâm, pháp để chấp. Thiền tông về sau hay nói "niệm" như sự tỉnh biết thường trực, nhưng gốc của nó vẫn là bốn niệm xứ này.
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn10), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Kinh gốc về bốn niệm xứ: MN10 (Satipaṭṭhāna Sutta).
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

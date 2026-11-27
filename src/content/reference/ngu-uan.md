@@ -1,8 +1,13 @@
 ---
-term: "Năm uẩn (sắc, thọ, tưởng, hành, thức)"
+term: "Năm uẩn"
+aliases: ["Ngũ uẩn", "Năm uẩn (sắc, thọ, tưởng, hành, thức)", "pañcakkhandha", "pañcaskandha", "Five Aggregates", "五蘊"]
+seoTitle: "Năm uẩn (ngũ uẩn) là gì? Sắc, thọ, tưởng, hành, thức"
+seoDescription: "Năm uẩn (ngũ uẩn, pañcakkhandha) là gì: sắc, thọ, tưởng, hành, thức theo SN 22.48; phân biệt năm uẩn và năm thủ uẩn, ví dụ đống bọt nước SN 22.95."
+hanViet: "Ngũ uẩn"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-ngu-uan-hero-v1.webp"
 group: than-tam
-summary: "Năm nhóm làm nên con người theo cách phân tích của kinh: sắc, thọ, tưởng, hành, thức — tất cả đều được quán 'không phải của ta, không phải là ta, không phải tự ngã của ta'."
+summary: "Năm nhóm làm nên một con người: sắc, thọ, tưởng, hành, thức. Khi bị chấp thủ thì gọi là năm thủ uẩn, và đó là khổ."
 posts:
   - slug: "bat-nha-tam-kinh-t251"
     title: "Bát-nhã Ba-la-mật-đa Tâm Kinh (T251, Huyền Trang dịch)"
@@ -41,14 +46,50 @@ related:
     url: "/blog/mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada/"
   - label: "Vô ngã"
     url: "/tra-cuu/vo-nga/"
-updated: 2026-10-18
+updated: 2026-11-26
+pali: "pañcakkhandhā"
+sanskrit: "pañcaskandha"
+brahmi: "𑀧𑀜𑁆𑀘𑀓𑁆𑀔𑀦𑁆𑀥𑀸"
+devanagari: "पञ्चस्कन्ध"
+siddham: "𑖢𑖗𑖿𑖓𑖭𑖿𑖎𑖡𑖿𑖠"
+english: "Five Aggregates"
+han: "五蘊"
+definition: |
+  **Năm uẩn** (Hán 五蘊, Ngũ uẩn) dịch Pāḷi *pañcakkhandhā* (Sanskrit *pañcaskandha*). *Khandha* nghĩa là đống, khối, nhóm; chữ Hán 蘊 (uẩn) cũng là gom chứa. Tiếng Anh dịch *five aggregates*. Năm nhóm ấy là sắc (*rūpa*), thọ (*vedanā*), tưởng (*saññā*), hành (*saṅkhārā*) và thức (*viññāṇa*).
+
+  Năm uẩn nghĩa là gì theo kinh? Mỗi uẩn gom tất cả các trường hợp của nó:
+
+  > Này các Tỷ-kheo, phàm có sắc gì quá khứ, vị lai, hiện tại, thuộc nội hay ngoại, thô hay tế, liệt hay thắng, xa hay gần; đây gọi là sắc uẩn.
+
+  (Tương Ưng Bộ, [SN 22.48](https://suttacentral.net/sn22.48/vi/minh_chau), HT. Thích Minh Châu dịch.) Cũng kinh này phân biệt năm uẩn với năm thủ uẩn (*pañcupādānakkhandhā*): uẩn nào còn đi kèm lậu hoặc, còn bị chấp thủ thì là thủ uẩn. Khổ đế nói "năm thủ uẩn là khổ", không nói chỉ năm uẩn.
+origin: |
+  Năm uẩn là khung phân tích dùng khắp Tương Ưng Bộ, cả một Tương Ưng Uẩn (SN 22) dành cho nó. Đức Phật dùng năm uẩn để trả lời câu hỏi "cái tôi ở đâu": tìm trong sắc, thọ, tưởng, hành, thức đều không thấy một chủ thể thường còn ([SN 22.59](https://suttacentral.net/sn22.59/vi/minh_chau)).
+
+  Kinh Mãn Nguyệt Đại Kinh ([MN 109](/blog/mn109-dai-kinh-man-nguyet-mahapunnama/)) cho biết nhân duyên của từng uẩn: bốn đại là duyên của sắc, xúc là duyên của thọ, tưởng, hành, danh sắc là duyên của thức.
+stories:
+  - title: "Đống bọt trên sông Hằng"
+    summary: |
+      Ở Ayojjhā bên bờ sông Hằng, Đức Phật chỉ đống bọt nước trôi trên sông: người có mắt nhìn kỹ sẽ thấy nó "trống không, rỗng không, không có lõi cứng" (HT. Thích Minh Châu dịch). Ngài ví sắc như đống bọt, thọ như bong bóng nước mưa, tưởng như ảo ảnh mùa nóng, hành như thân cây chuối không lõi, thức như trò ảo thuật.
+    ref: "SN 22.95 - Kinh Bọt Nước"
+sources:
+  - kinh: "SN 22.48 - Kinh Các Uẩn"
+    ref: "năm uẩn và năm thủ uẩn"
+    url: "https://suttacentral.net/sn22.48/vi/minh_chau"
+  - kinh: "SN 22.95 - Kinh Bọt Nước"
+    ref: "năm ví dụ"
+    url: "https://suttacentral.net/sn22.95/vi/minh_chau"
+  - kinh: "MN 109 - Đại Kinh Mãn Nguyệt"
+    ref: "nhân duyên các uẩn"
+    url: "/blog/mn109-dai-kinh-man-nguyet-mahapunnama/"
+  - kinh: "Bát-nhã Tâm Kinh (T251)"
+    ref: "ngũ uẩn giai không"
+    url: "/blog/bat-nha-tam-kinh-t251/"
+relatedTerms: ["vo-nga", "kho", "vo-thuong", "tho-vedana", "tu-dai"]
 ---
 
-**Định nghĩa.** *Khandha* — "uẩn", nghĩa là nhóm, khối. Năm uẩn là **sắc** (*rūpa*, phần vật chất), **thọ** (*vedanā*, cảm giác), **tưởng** (*saññā*, nhận biết), **hành** (*saṅkhārā*, các tạo tác của tâm) và **thức** (*viññāṇa*).
+### Năm uẩn trong cái nhìn Đại Thừa
 
-**Trong MN62.** Giữa đường khất thực, Thế Tôn dạy Rāhula: bất cứ sắc nào — quá khứ, vị lai, hiện tại; trong hay ngoài; thô hay tế; thấp kém hay cao quý; xa hay gần — đều phải được thấy như thật "cái này không phải của ta, cái này không phải là ta, cái này không phải tự ngã của ta". Rāhula hỏi "chỉ sắc thôi sao?", và Thế Tôn đáp: cả thọ, tưởng, hành, thức. Xem [Đại Kinh Giáo Giới La-hầu-la](/blog/mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada/) và [Vô ngã](/tra-cuu/vo-nga/).
-
-**Đối chiếu ngôn ngữ.** Pāḷi *pañcakkhandha* (*rūpa, vedanā, saññā, saṅkhārā, viññāṇa*) · Sanskrit *pañcaskandha* · Hán <span class="han">五陰</span> (cách gọi trong Trung A-hàm) · English *five aggregates*.
+*Bát-nhã Tâm Kinh* (T251) lấy năm uẩn làm đối tượng quán chính: 照見五蘊皆空 (chiếu kiến ngũ uẩn giai không), rồi 色不異空，空不異色 (sắc bất dị không, không bất dị sắc) (T08n0251, tr. 848c06-08; xem [bài Tâm Kinh](/blog/bat-nha-tam-kinh-t251/)). Bọt nước của SN 22.95 và chữ Không của Bát-nhã cùng chỉ một điều: năm uẩn không có lõi.
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn62), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
