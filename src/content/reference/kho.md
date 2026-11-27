@@ -5,7 +5,7 @@ seoTitle: "Khổ (dukkha) là gì? Khổ Thánh đế theo kinh Nikāya"
 seoDescription: "Khổ (dukkha) là gì: sanh già bệnh chết, oán gặp nhau, ái biệt ly, tóm lại năm thủ uẩn là khổ (SN 56.11); ví dụ nước mắt nhiều hơn bốn biển (SN 15.3)."
 hanViet: "Khổ"
 type: thuat-ngu
-image: "/images/posts/tra-cuu-kho-hero-v1.webp"
+image: "/images/posts/tra-cuu-kho-hero-v2.webp"
 group: nen-tang
 summary: "Sự bất toại, không vừa ý của đời sống có chấp thủ; Thánh đế thứ nhất trong Tứ Diệu Đế."
 posts:

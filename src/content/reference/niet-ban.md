@@ -5,7 +5,7 @@ seoTitle: "Niết-bàn (nibbāna) là gì? Ý nghĩa theo kinh Nikāya"
 seoDescription: "Niết-bàn (nibbāna) là gì: sự đoạn tận tham, sân, si theo SN 38.1, Niết-bàn hữu dư y và vô dư y, ví dụ ngọn lửa tắt trong MN 72 và phẩm 25 Trung Luận."
 hanViet: "Niết-bàn"
 type: thuat-ngu
-image: "/images/posts/tra-cuu-niet-ban-hero-v1.webp"
+image: "/images/posts/tra-cuu-niet-ban-hero-v2.webp"
 group: nen-tang
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:

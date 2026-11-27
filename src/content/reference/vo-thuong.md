@@ -5,7 +5,7 @@ seoTitle: "Vô thường (anicca) là gì? Nghĩa theo kinh Nikāya"
 seoDescription: "Vô thường (anicca) là gì: sắc thọ tưởng hành thức đều biến đổi, theo SN 22.59 và lời dạy cuối cùng trong DN 16; vô thường dẫn đến khổ và vô ngã."
 hanViet: "Vô thường"
 type: thuat-ngu
-image: "/images/posts/tra-cuu-vo-thuong-hero-v1.webp"
+image: "/images/posts/tra-cuu-vo-thuong-hero-v2.webp"
 group: nen-tang
 summary: "Mọi pháp hữu vi đều sinh rồi diệt, không đứng yên. Đặc tướng thứ nhất trong ba tướng: vô thường, khổ, vô ngã."
 posts:

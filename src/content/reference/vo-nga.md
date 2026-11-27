@@ -5,7 +5,7 @@ seoTitle: "Vô ngã (anattā) là gì? Nghĩa theo Kinh Vô Ngã Tướng"
 seoDescription: "Vô ngã (anattā) là gì: năm uẩn không phải tự ngã vì không làm chủ được (SN 22.59); vì sao Đức Phật im lặng trước câu hỏi có tự ngã không (SN 44.10)."
 hanViet: "Vô ngã"
 type: thuat-ngu
-image: "/images/posts/tra-cuu-vo-nga-hero-v1.webp"
+image: "/images/posts/tra-cuu-vo-nga-hero-v2.webp"
 group: nen-tang
 summary: "Không có một cái tôi thường hằng, làm chủ được, trong năm uẩn hay ngoài năm uẩn. Đặc tướng thứ ba trong ba tướng."
 posts:

@@ -5,7 +5,7 @@ seoTitle: "Tứ niệm xứ là gì? Bốn niệm xứ theo Kinh Niệm Xứ MN 
 seoDescription: "Tứ niệm xứ (satipaṭṭhāna) là gì: quán thân, thọ, tâm, pháp theo Kinh Niệm Xứ MN 10, con đường độc nhất; ví dụ người nhào lộn và đệ tử SN 47.19."
 hanViet: "Tứ niệm xứ"
 type: thuat-ngu
-image: "/images/posts/tra-cuu-tu-niem-xu-hero-v1.webp"
+image: "/images/posts/tra-cuu-tu-niem-xu-hero-v2.webp"
 group: tu-tap
 summary: "Bốn chỗ an trú chánh niệm: quán thân trên thân, thọ trên thọ, tâm trên tâm, pháp trên pháp."
 posts:
