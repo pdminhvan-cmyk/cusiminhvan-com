@@ -1,9 +1,13 @@
 ---
-term: "Thân kiến (sakkāyadiṭṭhi)"
+term: "Thân kiến"
+aliases: ["Thân kiến (sakkāyadiṭṭhi)", "Hữu thân kiến", "Hai mươi thân kiến", "sakkaya ditthi", "than kien", "Personality view", "sakkāyadiṭṭhi", "satkāyadṛṣṭi", "Identity View", "身見"]
+seoTitle: "Thân kiến là gì? Hai mươi cách chấp năm uẩn là ngã (MN 44)"
+seoDescription: "Thân kiến (sakkāyadiṭṭhi) là gì: chấp năm uẩn là tự ngã theo bốn cách, thành hai mươi thân kiến (MN 44); kiết sử đầu tiên, đoạn ở quả Dự lưu."
+hanViet: "Thân kiến"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-than-kien-hero-v1.webp"
 group: phien-nao
-aliases: ["thân kiến", "sakkāyadiṭṭhi", "sakkaya ditthi", "hai mươi thân kiến"]
-summary: "Kiến chấp năm uẩn là ngã / của ngã, theo bốn cách cho mỗi uẩn — thành hai mươi vế; là kiết sử đầu tiên bị đoạn khi chứng Dự Lưu."
+summary: "Cái thấy sai cho rằng năm uẩn là tự ngã hay thuộc về tự ngã. Mỗi uẩn bị chấp theo bốn cách, thành hai mươi thân kiến; đoạn tận ở quả Dự lưu."
 posts:
   - slug: "sa58-kinh-am-can"
     title: "SA58 - Kinh Ấm Căn (Tạp A-hàm 58, tương đương MN109)"
@@ -18,25 +22,43 @@ posts:
 related:
   - label: "MN44 — Tiểu Kinh Phương Quảng"
     url: "/blog/mn44-tieu-kinh-phuong-quang-culavedalla/"
-updated: 2026-10-31
+updated: 2026-11-27
+pali: "sakkāyadiṭṭhi"
+brahmi: "𑀲𑀓𑁆𑀓𑀸𑀬𑀤𑀺𑀝𑁆𑀞𑀺"
+sanskrit: "satkāyadṛṣṭi"
+devanagari: "सत्कायदृष्टि"
+siddham: "𑖭𑖝𑖿𑖎𑖯𑖧𑖟𑖴𑖬𑖿𑖘𑖰"
+english: "Identity View"
+han: "身見"
+definition: |
+  **Thân kiến** là chữ Hán 身見 (Thân kiến), cái thấy về thân; Hán tạng cũng gọi 有身見 (Hữu thân kiến). Pāḷi *sakkāyadiṭṭhi*: *sakkāya* là thân đang có (năm thủ uẩn), *diṭṭhi* là kiến. Tiếng Anh: *Identity View*.
+
+  Thân kiến nghĩa là gì? Trong Tiểu Kinh Phương Quảng ([MN 44](https://suttacentral.net/mn44/vi/minh_chau)), Tỷ-kheo-ni Dhammadinnā trả lời cư sĩ Visākha rằng kẻ vô văn phàm phu "xem sắc là tự ngã hay xem tự ngã là có sắc, hay xem sắc là trong tự ngã hay xem tự ngã là trong sắc", rồi cũng vậy với thọ, tưởng, hành, thức (Trung Bộ, [MN 44](https://suttacentral.net/mn44/vi/minh_chau), HT. Thích Minh Châu dịch). Năm uẩn nhân bốn cách thành hai mươi thân kiến.
+origin: |
+  Cùng kinh ấy, vị Đa văn Thánh đệ tử đến yết kiến các bậc Thánh, thuần thục và tu tập pháp các bậc Thánh, nên không xem năm uẩn theo bốn cách ấy; đó là không phải thân kiến ([MN 44](https://suttacentral.net/mn44/vi/minh_chau)). Thân kiến không dứt nhờ lý luận, mà nhờ thấy đúng.
+
+  Thân kiến là kiết sử thứ nhất trong năm hạ phần kiết sử; vị chứng quả [Dự lưu](/tra-cuu/du-luu/) đã đoạn nó. Nhưng đoạn thân kiến chưa phải là hết mọi cảm giác "tôi là": phần vi tế ấy là [Mạn](/tra-cuu/kieu-man/), chỉ dứt ở quả [A-la-hán](/tra-cuu/a-la-han/).
+
+  ### Trong 10 kiết sử
+
+  Thân kiến là kiết sử thứ nhất trong năm hạ phần theo Kinh Các Kiết Sử ([AN 10.13](https://suttacentral.net/an10.13/vi/minh_chau)); đoạn tận ở quả Dự lưu. Xem [bảng 10 kiết sử](/tra-cuu/kiet-su/) và [Tứ thánh quả](/tra-cuu/tu-thanh-qua/).
+stories:
+  - title: "Gia chủ Nakulapitā: thân bệnh mà tâm không bệnh"
+    summary: |
+      Gia chủ Nakulapitā đã già, thân luôn ốm đau, đến xin Thế Tôn giáo giới. Ngài dạy ông học tập như sau: "Dầu cho thân tôi có bịnh, tâm sẽ không bị bịnh". Ông đến hỏi Tôn giả Sāriputta lời ấy nghĩa là gì. Tôn giả giải thích: kẻ vô văn phàm phu quán sắc như là tự ngã và bị ám ảnh "Sắc là ta, sắc là của ta", nên khi sắc biến hoại, đổi khác thì khởi lên sầu, bi, khổ, ưu, não; đó là thân bệnh và tâm bệnh. Vị Thánh đệ tử không quán như vậy, nên thân có bệnh mà tâm không bệnh (Tương Ưng Bộ, [SN 22.1](https://suttacentral.net/sn22.1/vi/minh_chau), HT. Thích Minh Châu dịch).
+    ref: "SN 22.1 - Kinh Nakulapitā"
+sources:
+  - kinh: "MN 44 - Tiểu Kinh Phương Quảng"
+    ref: "thế nào là thân kiến"
+    url: "https://suttacentral.net/mn44/vi/minh_chau"
+  - kinh: "SN 22.1 - Kinh Nakulapitā"
+    ref: "thân bệnh, tâm không bệnh"
+    url: "https://suttacentral.net/sn22.1/vi/minh_chau"
+  - kinh: "AN 10.13 - Kinh Các Kiết Sử"
+    ref: "năm hạ phần kiết sử"
+    url: "https://suttacentral.net/an10.13/vi/minh_chau"
+relatedTerms: ["ngu-uan", "kiet-su", "du-luu", "kieu-man", "vo-nga", "ta-kien", "nghi", "gioi-cam-thu", "tu-thanh-qua"]
 ---
 
-**Thân kiến** (*sakkāyadiṭṭhi*) là kiến chấp về "tự thân" — cái thấy sai lầm rằng [năm uẩn](/tra-cuu/ngu-uan/) là một cái ngã hoặc thuộc về ngã. Theo [MN44 — Tiểu Kinh Phương Quảng](/blog/mn44-tieu-kinh-phuong-quang-culavedalla/), thân kiến sinh khởi khi kẻ vô văn phàm phu nhìn **mỗi một** trong năm uẩn theo **bốn cách**:
-
-1. xem uẩn ấy **là** tự ngã;
-2. xem tự ngã **có** uẩn ấy;
-3. xem uẩn ấy **ở trong** tự ngã;
-4. xem tự ngã **ở trong** uẩn ấy.
-
-Năm uẩn (sắc, thọ, tưởng, hành, thức) nhân với bốn lối chấp thành **hai mươi thân kiến**. Vị Đa văn Thánh đệ tử không còn nhìn năm uẩn theo bốn cách ấy, nên "không có thân kiến". Kinh nhấn mạnh thân kiến dứt do **thấy đúng** (thân cận bậc Thánh, thuần thục và tu tập Thánh pháp), chứ không phải do lý luận.
-
-Thân kiến là **kiết sử** đầu tiên trong ba kiết sử (thân kiến, hoài nghi, giới cấm thủ) bị đoạn trừ khi chứng quả [Dự Lưu](/tra-cuu/du-luu/).
-
-**Đối chiếu ngôn ngữ.** Pāḷi *sakkāyadiṭṭhi* · Việt "thân kiến" (HT. Thích Minh Châu) · Hán <span class="han">身見</span> (Trung A-hàm 210, "hữu thân kiến").
-
-### Trong 10 kiết sử
-
-Thân kiến là kiết sử thứ nhất trong năm hạ phần theo Kinh Các Kiết Sử ([AN 10.13](https://suttacentral.net/an10.13/vi/minh_chau)); đoạn tận ở quả [Dự lưu](/tra-cuu/du-luu/). Xem [bảng 10 kiết sử](/tra-cuu/kiet-su/) và [Tứ thánh quả](/tra-cuu/tu-thanh-qua/).
-
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral — MN 44](https://suttacentral.net/mn44), đoạn mn44:7–8.
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
