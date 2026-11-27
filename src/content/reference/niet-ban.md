@@ -64,7 +64,7 @@ origin: |
 stories:
   - title: "Ngọn lửa tắt đi về đâu?"
     summary: |
-      Du sĩ Vacchagotta hỏi Đức Phật: một vị Như Lai tâm đã giải thoát thì sau khi chết sinh về đâu? Đức Phật không nhận câu "có sinh", "không sinh", "vừa sinh vừa không sinh" hay "không phải sinh cũng không phải không sinh". Ngài hỏi lại: nếu có ngọn lửa cháy trước mặt ông, ông có biết không? Nếu lửa tắt, ông có biết không? Và nếu có người hỏi lửa đã tắt ấy đi về phương nào, đông, tây, nam hay bắc, ông trả lời sao? Vacchagotta đáp câu hỏi ấy không thích hợp: lửa cháy nhờ cỏ củi, hết cỏ củi thì gọi là tắt. Đức Phật nói vị Như Lai cũng vậy, sâu thẳm, khó đo lường như biển lớn.
+      Du sĩ Vacchagotta hỏi Đức Phật: một vị Như Lai tâm đã giải thoát thì sau khi chết sinh về đâu? Đức Phật không nhận cả bốn cách nói: có sinh, không sinh, vừa sinh vừa không sinh, hay không phải cả hai. Ngài hỏi lại: nếu có ngọn lửa cháy trước mặt ông, ông có biết không? Nếu lửa tắt, ông có biết không? Và nếu có người hỏi lửa đã tắt ấy đi về phương nào, đông, tây, nam hay bắc, ông trả lời sao? Vacchagotta đáp câu hỏi ấy không thích hợp: lửa cháy nhờ cỏ củi, hết cỏ củi thì gọi là tắt. Đức Phật nói vị Như Lai cũng vậy, sâu thẳm, khó đo lường như biển lớn.
     ref: "MN 72 – Kinh Dạy Vacchagotta Về Lửa"
     slug: "mn72-kinh-day-vacchagotta-ve-lua-aggivaccha"
   - title: "Đi tìm vô thượng an ổn"

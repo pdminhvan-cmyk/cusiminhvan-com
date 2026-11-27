@@ -46,7 +46,7 @@ origin: |
 
   Trong *Đại Kinh Dụ Dấu Chân Voi* (MN 28), Tôn giả Sāriputta dẫn lại lời Thế Tôn rằng ai thấy lý duyên khởi là thấy Pháp, ai thấy Pháp là thấy lý duyên khởi.
 stories:
-  - title: "Ānanda: “Thật rõ ràng đối với con”"
+  - title: "Ānanda và lý duyên khởi thâm sâu"
     summary: |
       Mở đầu *Kinh Đại Duyên* (*Mahānidāna Sutta*, DN 15), Tôn giả Ānanda thưa với Đức Phật rằng lý duyên khởi tuy thâm sâu nhưng với ông lại hiện ra rất rõ ràng. Đức Phật bảo ông chớ nói như vậy: chính vì không hiểu, không thấu suốt pháp này mà chúng sinh rối như cuộn chỉ, như tổ chim, không ra khỏi luân hồi. Rồi Ngài giảng lại từng chi, lần ngược từ già chết về đến danh sắc và thức, cho thấy hai chi này nương nhau.
     ref: "DN 15 – Trường Bộ, Kinh Đại Duyên"
