@@ -48,5 +48,7 @@ relatedTerms: ["kiet-su", "duc-tham", "bat-lai", "nam-trien-cai", "tu-vo-luong-t
 
 **Trong Tam độc.** Sân là căn bản bất thiện thứ hai, cùng [Tham](/tra-cuu/tham/) và [Si](/tra-cuu/si/); xem [Tam độc](/tra-cuu/tam-doc/).
 
+**Trong Năm triền cái.** Sân là triền cái thứ hai; xem [Năm triền cái](/tra-cuu/nam-trien-cai/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
