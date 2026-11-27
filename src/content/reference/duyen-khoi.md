@@ -40,11 +40,11 @@ definition: |
 
   Điều đáng để ý là Duyên khởi bỏ qua cả hai câu hỏi "ai tạo ra khổ" và "khổ có tự nhiên mà có không". Kinh chỉ ra những điều kiện đang vận hành, và cho thấy cắt điều kiện thì kết quả không còn.
 origin: |
-  Kinh *Thánh Cầu* (MN 26) ghi lại suy nghĩ của Đức Phật ngay sau khi thành đạo: pháp Ngài chứng được thâm sâu, khó thấy, và với một thế gian ưa thích ái dục thì "y tánh duyên khởi" là điều khó thấy. Vì vậy ban đầu Ngài nghiêng về chỗ không thuyết giảng, cho đến khi Phạm thiên Sahampati đến thỉnh cầu.
+  Kinh *Thánh Cầu* (MN 26) ghi lại suy nghĩ của Đức Phật ngay sau khi thành đạo: pháp Ngài chứng được thâm sâu, khó thấy, và với một thế gian ưa thích ái dục thì lý duyên khởi là điều khó thấy. Vì vậy ban đầu Ngài nghiêng về chỗ không thuyết giảng, cho đến khi Phạm thiên Sahampati đến thỉnh cầu.
 
   Trong các bộ Nikāya, giáo lý này được trình bày nhiều nhất ở Tương Ưng Nhân Duyên (Nidāna Saṃyutta, SN 12), với rất nhiều biến thể ngắn. *Đại Kinh Đoạn Tận Ái* (MN 38) dùng Duyên khởi để sửa tà kiến của tỳ-kheo Sāti, người cho rằng chính cái thức này lưu chuyển từ đời này sang đời khác. Đức Phật bác bỏ: thức sinh khởi do duyên, không có duyên thì thức không sinh.
 
-  Trong *Đại Kinh Dụ Dấu Chân Voi* (MN 28), Tôn giả Sāriputta dẫn lại lời Thế Tôn: "Ai thấy lý duyên khởi, người ấy thấy Pháp; ai thấy Pháp, người ấy thấy lý duyên khởi."
+  Trong *Đại Kinh Dụ Dấu Chân Voi* (MN 28), Tôn giả Sāriputta dẫn lại lời Thế Tôn rằng ai thấy lý duyên khởi là thấy Pháp, ai thấy Pháp là thấy lý duyên khởi.
 stories:
   - title: "Ānanda: “Thật rõ ràng đối với con”"
     summary: |
@@ -79,4 +79,4 @@ Với truyền thống Trung Quán, Duyên khởi và Tánh Không là một. B�
 
 Tạm dịch: "Chẳng sinh cũng chẳng diệt, chẳng thường cũng chẳng đoạn, chẳng một cũng chẳng khác, chẳng đến cũng chẳng đi."
 
-Đến phẩm 24, Long Thọ nói thẳng: các pháp do nhân duyên sinh, ta nói đó là không (眾因緣生法，我說即是無). Một vật có mặt nhờ điều kiện thì không có tự tánh riêng; không có tự tánh, gọi là không. Đây là chỗ nối giữa Nikāya và Bát-nhã: cùng một quan sát về điều kiện, một bên nhấn mạnh sự sinh diệt, một bên nhấn mạnh sự không có tự thể.
+Đến phẩm 24, Long Thọ nói thẳng: các pháp do nhân duyên sinh, ta nói đó là không. Một vật có mặt nhờ điều kiện thì không có tự tánh riêng; không có tự tánh, gọi là không. Đây là chỗ nối giữa Nikāya và Bát-nhã: cùng một quan sát về điều kiện, một bên nhấn mạnh sự sinh diệt, một bên nhấn mạnh sự không có tự thể.
