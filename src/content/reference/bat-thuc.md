@@ -54,5 +54,9 @@ relatedTerms: ["luc-thuc", "thuc-vinnana", "tam-tanh", "a-lai-da-thuc", "mat-na-
 Tám thức là khung của Duy Thức học. Từ đó luận lập [tam tánh](/tra-cuu/tam-tanh/) và [tam vô tánh](/tra-cuu/tam-vo-tanh/) để nói rằng ngã và pháp không có thật thể ngoài thức. Đối chiếu với Vi Diệu Pháp Pāḷi, nơi thức được phân tích thành [89 tâm](/tra-cuu/tam-citta/).
 
 
+### Trang chi tiết năm thức đầu
+
+Xem [tiền ngũ thức](/tra-cuu/tien-ngu-thuc/) (tụng 15).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

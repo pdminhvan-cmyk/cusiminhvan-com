@@ -50,5 +50,15 @@ relatedTerms: ["thuc-vinnana", "luc-thuc", "bat-thuc", "thien-jhana", "tam-so-52
 Duy Thức học chia thức theo cách khác, thành [tám thức](/tra-cuu/bat-thuc/) với ba năng biến. Hai hệ thống đều phân tích tâm để thấy không có cái ngã đứng sau.
 
 
+### Các nhóm tâm (trang chi tiết)
+
+- [12 tâm bất thiện](/tra-cuu/tam-bat-thien-12/)
+- [18 tâm vô nhân](/tra-cuu/tam-vo-nhan-18/)
+- [24 tâm tịnh hảo dục giới](/tra-cuu/tam-tinh-hao-duc-gioi-24/)
+- [15 tâm sắc giới](/tra-cuu/tam-sac-gioi/)
+- [12 tâm vô sắc giới](/tra-cuu/tam-vo-sac-gioi/)
+- [8 (40) tâm siêu thế](/tra-cuu/tam-sieu-the/)
+- [Lộ trình tâm](/tra-cuu/lo-trinh-tam/)
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
