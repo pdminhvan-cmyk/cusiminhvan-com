@@ -60,9 +60,9 @@ relatedTerms: ["du-luu", "nhat-lai", "bat-lai", "a-la-han", "kiet-su", "bay-hang
 
 | Quả | Đoạn tận | Còn lại | Tái sanh |
 |---|---|---|---|
-| [Dự lưu](/tra-cuu/du-luu/) | 3 kiết sử: [thân kiến](/tra-cuu/than-kien/), nghi, giới cấm thủ | dục tham, sân; 5 thượng phần | tối đa 7 lần giữa chư Thiên và loài người |
-| [Nhất lai](/tra-cuu/nhat-lai/) | 3 kiết sử trên; tham, sân, si mỏng | dục tham, sân (đã mỏng); 5 thượng phần | trở lại đời này 1 lần |
-| [Bất lai](/tra-cuu/bat-lai/) | 5 hạ phần: [thân kiến](/tra-cuu/than-kien/), nghi, giới cấm thủ, dục tham, sân | 5 thượng phần: sắc ái, vô sắc ái, [mạn](/tra-cuu/kieu-man/), trạo cử, [vô minh](/tra-cuu/vo-minh/) | không trở lại cõi dục; hóa sanh cõi trên (Tịnh cư thiên) |
+| [Dự lưu](/tra-cuu/du-luu/) | 3 kiết sử: [thân kiến](/tra-cuu/than-kien/), [nghi](/tra-cuu/nghi/), [giới cấm thủ](/tra-cuu/gioi-cam-thu/) | dục tham, [sân](/tra-cuu/san/); 5 thượng phần | tối đa 7 lần giữa chư Thiên và loài người |
+| [Nhất lai](/tra-cuu/nhat-lai/) | 3 kiết sử trên; tham, sân, si mỏng | dục tham, [sân](/tra-cuu/san/) (đã mỏng); 5 thượng phần | trở lại đời này 1 lần |
+| [Bất lai](/tra-cuu/bat-lai/) | 5 hạ phần: [thân kiến](/tra-cuu/than-kien/), [nghi](/tra-cuu/nghi/), [giới cấm thủ](/tra-cuu/gioi-cam-thu/), dục tham, [sân](/tra-cuu/san/) | 5 thượng phần: sắc ái, vô sắc ái, [mạn](/tra-cuu/kieu-man/), trạo cử, [vô minh](/tra-cuu/vo-minh/) | không trở lại cõi dục; hóa sanh cõi trên (Tịnh cư thiên) |
 | [A-la-hán](/tra-cuu/a-la-han/) | 10 kiết sử (thêm 5 thượng phần) | không còn | không còn tái sanh |
 
 Danh sách mười kiết sử theo [AN 10.13](https://suttacentral.net/an10.13/vi/minh_chau); xem trang [Thập kiết sử](/tra-cuu/kiet-su/).
