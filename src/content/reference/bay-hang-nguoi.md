@@ -25,7 +25,7 @@ updated: 2026-10-25
 6. **Tùy pháp hành** (*dhammānusārī*) — lậu chưa tận, chấp nhận pháp bằng tuệ, có năm căn.
 7. **Tùy tín hành** (*saddhānusārī*) — lậu chưa tận, đủ lòng tin và lòng thương Như Lai, có năm căn.
 
-Hai hạng đầu "không còn việc phải làm nhờ không phóng dật"; năm hạng sau vẫn "còn việc phải làm".
+Với hai hạng đầu, Đức Phật nói "không có sự việc cần phải làm, nhờ không phóng dật"; với các vị còn hữu học, Ngài nói "có sự việc cần phải làm, nhờ không phóng dật" (Trung Bộ, [MN 70](/blog/mn70-kinh-kitagiri-kitagiri/), HT. Thích Minh Châu dịch).
 
 **Đối chiếu ngôn ngữ.** Pāḷi *satta puggalā*. Danh sách này cũng xuất hiện trong [MN65](https://suttacentral.net/mn65) và được hệ thống hóa trong Puggalapaññatti (Bộ Nhân Chế Định).
 

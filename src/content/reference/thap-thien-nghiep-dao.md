@@ -31,5 +31,7 @@ updated: 2026-10-20
 
 **Đối chiếu ngôn ngữ.** Pāḷi *dasa kusalakammapatha* / *dasa akusalakammapatha* · Sanskrit *daśa kuśalakarmapatha* · English *ten (un)wholesome courses of action* (Anālayo).
 
+**Liên quan.** Mười nghiệp đạo chia theo [Tam nghiệp](/tra-cuu/tam-nghiep/) (thân 3, khẩu 4, ý 3). Bốn giới đầu của [Ngũ giới](/tra-cuu/ngu-gioi/) trùng với bốn nghiệp đạo: [Không sát sanh](/tra-cuu/bat-sat-sanh/) · [Không trộm cắp](/tra-cuu/bat-du-dao/) · [Không tà dâm](/tra-cuu/bat-ta-dam/) · [Không vọng ngữ](/tra-cuu/bat-vong-ngu/); giới thứ năm là [Không uống rượu](/tra-cuu/bat-am-tuu/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral — MN 41](https://suttacentral.net/mn41), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka).

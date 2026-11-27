@@ -25,5 +25,7 @@ updated: 2026-10-25
 
 **Đối chiếu ngôn ngữ.** Pāḷi *uposatha* · Hán <span class="han">布薩</span> (bố-tát) · English *sabbath / observance day*.
 
+**Liên quan.** Năm giới căn bản: [Ngũ giới](/tra-cuu/ngu-gioi/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn83), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán mang tính tham khảo học thuật.
