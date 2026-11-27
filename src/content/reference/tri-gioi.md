@@ -1,0 +1,57 @@
+---
+term: "Trì giới (sīla)"
+aliases: ["Giới ba-la-mật", "Trì giới ba-la-mật", "Thi-la", "sila", "sīla pāramī", "tri gioi", "Morality", "Ethical conduct", "sīla", "śīla", "Virtue", "持戒"]
+seoTitle: "Trì giới (sīla) là gì? Ba-la-mật thứ hai, ví dụ bò yak"
+seoDescription: "Trì giới (sīla) là gì: ba-la-mật thứ hai, giữ giới như bò yak giữ đuôi (Bv 2); năm giới là năm đại thí đem không sợ hãi cho chúng sanh (AN 8.39)."
+hanViet: "Trì giới"
+type: thuat-ngu
+image: "/images/posts/tra-cuu-tri-gioi-hero-v1.webp"
+group: dai-thua
+summary: "Giữ giới trọn vẹn như giữ mạng sống; ba-la-mật thứ hai."
+posts: []
+related: []
+updated: 2026-11-27
+pali: "sīla"
+brahmi: "𑀲𑀻𑀮"
+sanskrit: "śīla"
+devanagari: "शील"
+siddham: "𑖫𑖱𑖩"
+english: "Virtue"
+han: "持戒"
+definition: |
+  **Trì giới** là chữ Hán 持戒 (Trì giới), nghĩa là giữ giới; Pāḷi *sīla*, Sanskrit *śīla*. Tiếng Anh: *Virtue*.
+
+  Trì giới là gì? Theo Phật Sử ([Bv 2](https://suttacentral.net/bv2/pli/ms)), đạo sĩ Sumedha, tiền thân của đức Phật Gotama, sau khi được Phật Dīpaṅkara (Nhiên Đăng) thọ ký, ngồi xét xem pháp nào làm nên quả Phật và tìm ra mười pháp. Trì giới là pháp thứ hai. Ví dụ là con bò yak (*camarī*) khi đuôi vướng vào đâu thì thà chết chứ không làm đứt đuôi: "Parirakkha sabbadā sīlaṁ, Camarī viya vāladhiṁ", hãy luôn giữ giới như bò yak giữ đuôi (Phật Sử ([Bv 2](https://suttacentral.net/bv2/pli/ms), Pāḷi)).
+origin: |
+  Trong kinh Nikāya, giới cơ bản của người tại gia là [năm giới](/tra-cuu/ngu-gioi/). Kinh Nguồn Nước Công Đức ([AN 8.39](https://suttacentral.net/an8.39/vi/minh_chau)) gọi năm giới là năm đại thí: người giữ giới "đem cho không sợ hãi cho vô lượng chúng sanh" (Tăng Chi Bộ, [AN 8.39](https://suttacentral.net/an8.39/vi/minh_chau), HT. Thích Minh Châu dịch). Giới cũng là học thứ nhất trong [Tam học](/tra-cuu/tam-hoc/) giới, định, tuệ.
+
+  Bên Đại Thừa, trì giới là ba-la-mật thứ hai trong lục độ; các luận thường chia ba loại giới (nhiếp luật nghi, nhiếp thiện pháp, nhiêu ích hữu tình). Ở đây chỉ nêu ý chung, chưa dẫn số quyển.
+sources:
+  - kinh: "Bv 2 - Phật Sử"
+    ref: "sīla-pāramī (Pāḷi)"
+    url: "https://suttacentral.net/bv2/pli/ms"
+  - kinh: "AN 8.39 - Nguồn Nước Công Đức"
+    ref: "năm giới là năm đại thí"
+    url: "https://suttacentral.net/an8.39/vi/minh_chau"
+relatedTerms: ["ba-la-mat", "bo-thi", "xuat-ly", "nhan-nhuc", "chan-that", "quyet-dinh", "bat-nha", "tinh-tan", "tu-metta", "upekkha", "bo-tat", "ngu-gioi", "tam-hoc", "bat-sat-sanh"]
+---
+
+### Bảng mười ba-la-mật (Bv 2)
+
+| # | Ba-la-mật | Pāḷi | Ví dụ trong Bv 2 |
+|---|---|---|---|
+| 1 | [Bố thí](/tra-cuu/bo-thi/) | *dāna* | bình nước úp ngược, đổ hết nước |
+| 2 | **Trì giới** | *sīla* | con bò yak giữ cái đuôi |
+| 3 | [Xuất ly](/tra-cuu/xuat-ly/) | *nekkhamma* | người tù lâu năm chỉ tìm lối ra |
+| 4 | [Trí tuệ](/tra-cuu/bat-nha/) | *paññā* | Tỷ-kheo khất thực không bỏ nhà nào |
+| 5 | [Tinh tấn](/tra-cuu/tinh-tan/) | *vīriya* | sư tử không chùn sức |
+| 6 | [Nhẫn nại](/tra-cuu/nhan-nhuc/) | *khanti* | đất chịu mọi thứ sạch, dơ |
+| 7 | [Chân thật](/tra-cuu/chan-that/) | *sacca* | sao mai không rời quỹ đạo |
+| 8 | [Quyết định](/tra-cuu/quyet-dinh/) | *adhiṭṭhāna* | núi đá đứng yên trước gió |
+| 9 | [Tâm từ](/tra-cuu/tu-metta/) | *mettā* | nước mát cho người thiện lẫn ác |
+| 10 | [Xả](/tra-cuu/upekkha/) | *upekkhā* | đất nhận sạch, dơ đều như nhau |
+
+
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
