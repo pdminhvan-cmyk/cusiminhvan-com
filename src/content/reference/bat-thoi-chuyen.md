@@ -2,7 +2,7 @@
 term: "Bất thối chuyển"
 aliases: ["Bất thoái chuyển", "Bất thối", "A-bệ-bạt-trí", "Không thối lui", "Avaivartika", "Avinivartaniya", "Irreversible", "avaivartika", "Non-retrogression", "不退轉"]
 seoTitle: "Bất thối chuyển là gì? Không còn lui sụt trên đường giác ngộ"
-seoDescription: "Bất thối chuyển là gì: không còn lui sụt trên đường giác ngộ; kinh A-di-đà (T366) nói người nghe kinh không thối chuyển; kinh Pali nói Dự lưu chắc chắn giác ngộ."
+seoDescription: "Bất thối chuyển là gì: không còn lui sụt trên đường giác ngộ; kinh A-di-đà (T366) nói người nghe kinh không thối chuyển; kinh Pali: Dự lưu chắc chắn giác ngộ."
 hanViet: "Bất thối (thoái) chuyển"
 type: thuat-ngu
 image: "/images/posts/tra-cuu-bat-thoi-chuyen-hero-v1.webp"
