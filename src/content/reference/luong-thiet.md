@@ -23,7 +23,7 @@ definition: |
 
   Nói hai lưỡi nghĩa là gì? Kinh Sāleyyaka ([MN 41](/blog/mn41-kinh-saleyyaka-saleyyaka/)) tả: người ấy nghe điều gì ở chỗ này thì đến chỗ kia nói cho người ta chia rẽ, và cứ thế: "người ấy ly gián những kẻ hòa hợp hay xúi dục những kẻ ly gián, ưa thích phá hoại, vui thích phá hoại" (Trung Bộ, [MN 41](/blog/mn41-kinh-saleyyaka-saleyyaka/), HT. Thích Minh Châu dịch). Đây là khẩu nghiệp bất thiện thứ hai trong [Mười nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/); từ bỏ nó thuộc [Chánh ngữ](/tra-cuu/chanh-ngu/).
 origin: |
-  Điều làm cho lời nói thành "hai lưỡi" không phải là nội dung sai, mà là ý định: lời ấy có thể đúng sự thật nhưng được mang đi để chia rẽ. Vì vậy nó tách riêng khỏi nói láo trong mười nghiệp đạo.
+  Điều làm cho lời nói thành *hai lưỡi* không phải là nội dung sai, mà là ý định: lời ấy có thể đúng sự thật nhưng được mang đi để chia rẽ. Vì vậy nó tách riêng khỏi nói láo trong mười nghiệp đạo.
 
   Mặt thiện được MN 41 tả bằng việc làm tích cực, không chỉ là im lặng: "người ấy sống hòa hợp những kẻ ly gián, tăng trưởng những kẻ hòa hợp, ưa thích hòa hợp, vui thích hòa hợp, thích thú hòa hợp, nói những lời đưa đến hòa hợp" (Trung Bộ, [MN 41](/blog/mn41-kinh-saleyyaka-saleyyaka/), HT. Thích Minh Châu dịch). Kinh Chánh Tri Kiến ([MN 9](/blog/mn9-kinh-chanh-tri-kien-sammaditthi/)) xếp "nói hai lưỡi là bất thiện" và từ bỏ nó là thiện, gốc của bất thiện là [tham, sân, si](/tra-cuu/tam-doc/) (Trung Bộ, [MN 9](/blog/mn9-kinh-chanh-tri-kien-sammaditthi/), HT. Thích Minh Châu dịch).
 
