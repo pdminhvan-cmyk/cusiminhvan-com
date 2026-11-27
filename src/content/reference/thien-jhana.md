@@ -64,14 +64,6 @@ definition: |
   **Thiền (jhāna)** là chữ Pāḷi *jhāna*, Sanskrit *dhyāna*; Hán phiên âm 禪那 (Thiền-na), gọi tắt 禪 (Thiền). Tiếng Anh: *Meditative Absorption*.
 
   Thiền nghĩa là gì trong kinh? Đó là bốn tầng [định](/tra-cuu/chanh-dinh/), đi vào sau khi đã bỏ [năm triền cái](/tra-cuu/nam-trien-cai/). Kinh Sa-môn Quả ([DN 2](https://suttacentral.net/dn2/vi/minh_chau)) tả bước chuyển: tâm hân hoan, hỷ sanh, thân khinh an, lạc sanh, rồi "Tỷ-kheo ly dục, ly ác pháp, chứng và trú thiền thứ nhất" (Trường Bộ, [DN 2](https://suttacentral.net/dn2/vi/minh_chau), HT. Thích Minh Châu dịch). Mỗi tầng sau buông bớt một chi thô hơn của tầng trước.
-
-  | Tầng | Pháp thuộc tầng thiền (MN 111) | Ví dụ (DN 2, MN 39) |
-  |---|---|---|
-  | [Sơ thiền](/tra-cuu/so-thien/) | tầm, tứ, hỷ, lạc, nhứt tâm | người hầu tắm nhồi bột tắm |
-  | [Nhị thiền](/tra-cuu/nhi-thien/) | nội tĩnh, hỷ, lạc, nhứt tâm | hồ nước có suối ngầm |
-  | [Tam thiền](/tra-cuu/tam-thien/) | xả, lạc, niệm, tỉnh giác, nhứt tâm | sen ngập trong nước |
-  | [Thiền thứ tư](/tra-cuu/tu-thien/) | xả, bất khổ bất lạc, niệm thanh tịnh, nhứt tâm | vải trắng trùm thân |
-
 origin: |
   Kinh Bất Đoạn ([MN 111](/blog/mn111-kinh-bat-doan-anupada/)) kể Tôn giả [Sāriputta](/tra-cuu/sariputta/) đi qua từng tầng và biết rõ các pháp trong tầng ấy khởi lên, an trú, đoạn diệt. Ở mỗi tầng, ngài biết: "Còn có sự giải thoát hơn thế nữa" (Trung Bộ, [MN 111](/blog/mn111-kinh-bat-doan-anupada/), HT. Thích Minh Châu dịch). Thiền vì vậy không phải chỗ dừng.
 
@@ -102,6 +94,16 @@ sources:
     url: "https://suttacentral.net/an9.36/vi/minh_chau"
 relatedTerms: ["so-thien", "nhi-thien", "tam-thien", "tu-thien", "tu-vo-sac", "chanh-dinh", "nam-trien-cai", "upekkha", "lau-hoac", "chi-quan", "khong-vo-bien-xu", "tam-gioi"]
 ---
+
+### Bảng bốn thiền
+
+| Tầng | Pháp thuộc tầng thiền (MN 111) | Ví dụ (DN 2, MN 39) |
+|---|---|---|
+| [Sơ thiền](/tra-cuu/so-thien/) | tầm, tứ, hỷ, lạc, nhứt tâm | người hầu tắm nhồi bột tắm |
+| [Nhị thiền](/tra-cuu/nhi-thien/) | nội tĩnh, hỷ, lạc, nhứt tâm | hồ nước có suối ngầm |
+| [Tam thiền](/tra-cuu/tam-thien/) | xả, lạc, niệm, tỉnh giác, nhứt tâm | sen ngập trong nước |
+| [Thiền thứ tư](/tra-cuu/tu-thien/) | xả, bất khổ bất lạc, niệm thanh tịnh, nhứt tâm | vải trắng trùm thân |
+
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

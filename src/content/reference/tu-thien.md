@@ -19,14 +19,6 @@ definition: |
   **Thiền thứ tư (Tứ thiền)** là chữ Hán 第四禪 (Đệ tứ thiền), Pāḷi *catuttha jhāna*. Tiếng Anh: *Fourth Jhāna*. Chữ *Tứ thiền* cũng hay dùng để gọi chung cả bốn thiền; trang này nói về tầng thứ tư.
 
   Thiền thứ tư là gì? Kinh Bất Đoạn ([MN 111](/blog/mn111-kinh-bat-doan-anupada/)): "xả lạc, xả khổ, diệt hỷ ưu đã cảm thọ trước, chứng và trú Thiền thứ tư, không khổ, không lạc, xả niệm, thanh tịnh" (Trung Bộ, [MN 111](/blog/mn111-kinh-bat-doan-anupada/), HT. Thích Minh Châu dịch). Thọ còn lại là bất khổ bất lạc; niệm trong sạch nhờ [xả](/tra-cuu/upekkha/).
-
-  | Tầng | Pháp thuộc tầng thiền (MN 111) | Ví dụ (DN 2, MN 39) |
-  |---|---|---|
-  | [Sơ thiền](/tra-cuu/so-thien/) | tầm, tứ, hỷ, lạc, nhứt tâm | người hầu tắm nhồi bột tắm |
-  | [Nhị thiền](/tra-cuu/nhi-thien/) | nội tĩnh, hỷ, lạc, nhứt tâm | hồ nước có suối ngầm |
-  | [Tam thiền](/tra-cuu/tam-thien/) | xả, lạc, niệm, tỉnh giác, nhứt tâm | sen ngập trong nước |
-  | **Thiền thứ tư** | xả, bất khổ bất lạc, niệm thanh tịnh, nhứt tâm | vải trắng trùm thân |
-
 origin: |
   Kinh Sa-môn Quả ([DN 2](https://suttacentral.net/dn2/vi/minh_chau)) ví thiền thứ tư: "như một người ngồi, dùng tấm vải trắng trùm đầu, không một chỗ nào trên toàn thân không được vải trắng ấy che thấu" (Trường Bộ, [DN 2](https://suttacentral.net/dn2/vi/minh_chau), HT. Thích Minh Châu dịch). Tâm thuần tịnh trong sáng phủ khắp thân.
 
@@ -48,6 +40,16 @@ sources:
     url: "/blog/mn111-kinh-bat-doan-anupada/"
 relatedTerms: ["thien-jhana", "so-thien", "nhi-thien", "tam-thien", "tu-thien", "tu-vo-sac", "chanh-dinh", "nam-trien-cai", "upekkha", "lau-hoac", "chi-quan", "tam-minh", "luc-thong"]
 ---
+
+### Bảng bốn thiền
+
+| Tầng | Pháp thuộc tầng thiền (MN 111) | Ví dụ (DN 2, MN 39) |
+|---|---|---|
+| [Sơ thiền](/tra-cuu/so-thien/) | tầm, tứ, hỷ, lạc, nhứt tâm | người hầu tắm nhồi bột tắm |
+| [Nhị thiền](/tra-cuu/nhi-thien/) | nội tĩnh, hỷ, lạc, nhứt tâm | hồ nước có suối ngầm |
+| [Tam thiền](/tra-cuu/tam-thien/) | xả, lạc, niệm, tỉnh giác, nhứt tâm | sen ngập trong nước |
+| **Thiền thứ tư** | xả, bất khổ bất lạc, niệm thanh tịnh, nhứt tâm | vải trắng trùm thân |
+
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

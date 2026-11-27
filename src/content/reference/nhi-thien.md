@@ -19,14 +19,6 @@ definition: |
   **Nhị thiền** là chữ Hán 二禪 (Nhị thiền), Pāḷi *dutiya jhāna*, nghĩa là thiền thứ hai. Tiếng Anh: *Second Jhāna*.
 
   Nhị thiền là gì? Kinh Bất Đoạn ([MN 111](/blog/mn111-kinh-bat-doan-anupada/)): "diệt tầm và tứ, chứng đạt và an trú Thiền thứ hai, một trạng thái hỷ lạc do định sanh, không tầm không tứ, nội tĩnh nhứt tâm" (Trung Bộ, [MN 111](/blog/mn111-kinh-bat-doan-anupada/), HT. Thích Minh Châu dịch). Hỷ lạc của sơ thiền do ly dục sanh; ở đây hỷ lạc do định sanh.
-
-  | Tầng | Pháp thuộc tầng thiền (MN 111) | Ví dụ (DN 2, MN 39) |
-  |---|---|---|
-  | [Sơ thiền](/tra-cuu/so-thien/) | tầm, tứ, hỷ, lạc, nhứt tâm | người hầu tắm nhồi bột tắm |
-  | **Nhị thiền** | nội tĩnh, hỷ, lạc, nhứt tâm | hồ nước có suối ngầm |
-  | [Tam thiền](/tra-cuu/tam-thien/) | xả, lạc, niệm, tỉnh giác, nhứt tâm | sen ngập trong nước |
-  | [Thiền thứ tư](/tra-cuu/tu-thien/) | xả, bất khổ bất lạc, niệm thanh tịnh, nhứt tâm | vải trắng trùm thân |
-
 origin: |
   Kinh Sa-môn Quả ([DN 2](https://suttacentral.net/dn2/vi/minh_chau)) ví nhị thiền như hồ nước không có lỗ chảy ra bốn phương, có suối mát từ trong phun lên: "Suối nước mát từ hồ nước ấy phun ra thấm nhuần, tẩm ướt, làm cho sung mãn tràn đầy hồ nước ấy" (Trường Bộ, [DN 2](https://suttacentral.net/dn2/vi/minh_chau), HT. Thích Minh Châu dịch). Nước không đến từ ngoài vào như bột tắm phải nhồi; nó dâng từ bên trong.
 
@@ -48,6 +40,16 @@ sources:
     url: "/blog/mn111-kinh-bat-doan-anupada/"
 relatedTerms: ["thien-jhana", "so-thien", "nhi-thien", "tam-thien", "tu-thien", "tu-vo-sac", "chanh-dinh", "nam-trien-cai", "upekkha", "lau-hoac", "chi-quan", "hy-giac-chi"]
 ---
+
+### Bảng bốn thiền
+
+| Tầng | Pháp thuộc tầng thiền (MN 111) | Ví dụ (DN 2, MN 39) |
+|---|---|---|
+| [Sơ thiền](/tra-cuu/so-thien/) | tầm, tứ, hỷ, lạc, nhứt tâm | người hầu tắm nhồi bột tắm |
+| **Nhị thiền** | nội tĩnh, hỷ, lạc, nhứt tâm | hồ nước có suối ngầm |
+| [Tam thiền](/tra-cuu/tam-thien/) | xả, lạc, niệm, tỉnh giác, nhứt tâm | sen ngập trong nước |
+| [Thiền thứ tư](/tra-cuu/tu-thien/) | xả, bất khổ bất lạc, niệm thanh tịnh, nhứt tâm | vải trắng trùm thân |
+
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

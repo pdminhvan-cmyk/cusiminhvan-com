@@ -19,14 +19,6 @@ definition: |
   **Tứ vô sắc định** là chữ Hán 四無色定 (Tứ vô sắc định), chỉ bốn tầng định không sắc (Pāḷi *āruppa*, nghĩa là không thuộc sắc). Tiếng Anh: *Four Formless Attainments*.
 
   Tứ vô sắc định gồm những gì? Sau [thiền thứ tư](/tra-cuu/tu-thien/), hành giả vượt lên sắc tưởng hoàn toàn. Kinh Bất Đoạn ([MN 111](/blog/mn111-kinh-bat-doan-anupada/)) kể Tôn giả Sāriputta "vượt lên hoàn toàn sắc tưởng, diệt trừ mọi chướng ngại tưởng, không tác ý đối với dị tưởng" để vào Không vô biên xứ (Trung Bộ, [MN 111](/blog/mn111-kinh-bat-doan-anupada/), HT. Thích Minh Châu dịch), rồi tiếp ba xứ cao hơn.
-
-  | Xứ | Đối tượng (MN 111, MN 26) | Trang |
-  |---|---|---|
-  | Không vô biên xứ | hư không là vô biên | [Không vô biên xứ](/tra-cuu/khong-vo-bien-xu/) |
-  | Thức vô biên xứ | thức là vô biên | [Thức vô biên xứ](/tra-cuu/thuc-vo-bien-xu/) |
-  | Vô sở hữu xứ | không có vật gì | [Vô sở hữu xứ](/tra-cuu/vo-so-huu-xu/) |
-  | Phi tưởng phi phi tưởng xứ | (vượt Vô sở hữu xứ) | [Phi tưởng phi phi tưởng xứ](/tra-cuu/phi-tuong-phi-phi-tuong-xu/) |
-
 origin: |
   Kinh Thánh Cầu ([MN 26](/blog/mn26-kinh-thanh-cau-pasarasi/)) xếp bốn xứ này vào chín bậc an trú vượt khỏi tầm mắt Ác ma, và kể bậc cao nhất của mỗi xứ do ai dạy. Bốn xứ là cảnh giới của [Vô sắc giới](/tra-cuu/tam-gioi/); nếu chấp vào đó thì vẫn còn trong ba cõi.
 
@@ -52,6 +44,16 @@ sources:
     url: "https://suttacentral.net/an9.36/vi/minh_chau"
 relatedTerms: ["thien-jhana", "tu-thien", "khong-vo-bien-xu", "thuc-vo-bien-xu", "vo-so-huu-xu", "phi-tuong-phi-phi-tuong-xu", "diet-tho-tuong-dinh", "tam-gioi", "lau-hoac"]
 ---
+
+### Bảng bốn xứ vô sắc
+
+| Xứ | Đối tượng (MN 111, MN 26) | Trang |
+|---|---|---|
+| Không vô biên xứ | hư không là vô biên | [Không vô biên xứ](/tra-cuu/khong-vo-bien-xu/) |
+| Thức vô biên xứ | thức là vô biên | [Thức vô biên xứ](/tra-cuu/thuc-vo-bien-xu/) |
+| Vô sở hữu xứ | không có vật gì | [Vô sở hữu xứ](/tra-cuu/vo-so-huu-xu/) |
+| Phi tưởng phi phi tưởng xứ | (vượt Vô sở hữu xứ) | [Phi tưởng phi phi tưởng xứ](/tra-cuu/phi-tuong-phi-phi-tuong-xu/) |
+
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
