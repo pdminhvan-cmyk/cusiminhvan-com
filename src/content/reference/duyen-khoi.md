@@ -79,6 +79,8 @@ relatedTerms: ["tu-dieu-de", "khong-tanh", "vo-nga", "ngu-uan", "thu-upadana", "
 updated: 2026-11-26
 ---
 
+Xem bảng đủ mười hai chi và trang riêng của từng chi tại [Thập nhị nhân duyên](/tra-cuu/thap-nhi-nhan-duyen/).
+
 ### Duyên khởi trong cái nhìn Đại Thừa
 
 Với truyền thống Trung Quán, Duyên khởi và Tánh Không là một. Bài kệ quy kính mở đầu *Trung Luận* 中論 (Trung Luận) của Bồ-tát Long Thọ (bản Hán Cưu-ma-la-thập, T1564) đảnh lễ Đức Phật là người đã giảng nhân duyên với tám cái "chẳng" (T1564, tr. 1b14):
