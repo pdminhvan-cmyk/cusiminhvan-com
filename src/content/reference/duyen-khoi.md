@@ -1,6 +1,7 @@
 ---
 term: "Duyên khởi"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-duyen-khoi-hero-v1.webp"
 group: nen-tang
 summary: "Nguyên lý mọi sự vật phát sinh do các điều kiện (nhân duyên) tương tác; cái này có nên cái kia có."
 posts:
