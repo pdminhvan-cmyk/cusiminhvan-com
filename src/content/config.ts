@@ -35,6 +35,15 @@ const reference = defineCollection({
     posts: z.array(z.object({ slug: z.string(), title: z.string() })).default([]),  // bài có đề cập
     related: z.array(z.object({ label: z.string(), url: z.string() })).default([]), // kinh/bài liên quan
     updated: z.coerce.date().optional(),
+    // Mở rộng (tùy chọn) — mục cũ không cần
+    pali: z.string().optional(),
+    sanskrit: z.string().optional(),
+    han: z.string().optional(),
+    definition: z.string().optional(),
+    origin: z.string().optional(),
+    sources: z.array(z.object({ kinh: z.string(), ref: z.string().optional(), url: z.string().optional() })).default([]),
+    stories: z.array(z.object({ title: z.string(), summary: z.string(), ref: z.string().optional(), slug: z.string().optional() })).default([]),
+    relatedTerms: z.array(z.string()).default([]),
   }),
 });
 

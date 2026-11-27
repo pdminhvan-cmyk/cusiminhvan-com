@@ -10,6 +10,12 @@ const { e } = Astro.props;
 const { Content } = await e.render();
 const TYPE = { 'thuat-ngu': '📖 Thuật ngữ', 'dia-danh': '🗺️ Địa danh', 'nhan-vat': '👤 Nhân vật', 'thoi-diem': '🕰️ Thời điểm', 'tac-pham': '📚 Tác phẩm', 'tac-gia': '✍️ Tác giả', 'giang-su': '🧑‍🏫 Giảng sư' };
 const d = e.data;
+const ext = !!(d.definition || d.origin || d.stories.length || d.pali);
+const allRef = await getCollection('reference');
+const relTerms = d.relatedTerms.map((s) => allRef.find((x) => x.slug === s)).filter(Boolean);
+const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const inline = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>').replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>');
+const md = (s) => s.trim().split(/\n\s*\n/).map((p) => p.startsWith('> ') ? `<blockquote>${inline(p.replace(/^> ?/gm, ''))}</blockquote>` : `<p>${inline(p)}</p>`).join('');
 const allTypes = [...new Set([d.type, ...((d.types) || [])])];
 const termUrl = `https://cusiminhvan.com/tra-cuu/${e.slug}/`;
 const jsonld = [
@@ -40,7 +46,33 @@ const jsonld = [
     <h1 style="margin:.2rem 0">{d.term}</h1>
     {d.aliases && d.aliases.length ? <p class="sub" style="margin-top:0">Còn gọi: {d.aliases.join(' · ')}</p> : null}
     <p class="lead" style="font-size:1.1rem;color:var(--fg-soft,#555)">{d.summary}</p>
-    <div style="margin:1.2rem 0"><Content /></div>
+    {ext ? (
+      <div class="term-ext">
+        {(d.pali || d.sanskrit || d.han) ? (
+          <section class="term-box"><h2>Tên gọi</h2>
+            <dl class="term-names">
+              {d.pali ? <><dt>Pāḷi</dt><dd><i>{d.pali}</i></dd></> : null}
+              {d.sanskrit ? <><dt>Sanskrit</dt><dd><i>{d.sanskrit}</i></dd></> : null}
+              {d.han ? <><dt>Hán</dt><dd class="term-han">{d.han}</dd></> : null}
+            </dl>
+          </section>) : null}
+        {d.definition ? <section class="term-box"><h2>Nghĩa</h2><Fragment set:html={md(d.definition)} /></section> : null}
+        {d.origin ? <section class="term-box"><h2>Bối cảnh</h2><Fragment set:html={md(d.origin)} /></section> : null}
+        {d.stories.length ? (
+          <section class="term-box"><h2>Câu chuyện</h2>
+            {d.stories.map((s) => <div class="term-story"><h3>{s.slug ? <a href={`/blog/${s.slug}/`}>{s.title}</a> : s.title}</h3><Fragment set:html={md(s.summary)} />{s.ref ? <p class="term-ref">Nguồn: {s.ref}</p> : null}</div>)}
+          </section>) : null}
+        <div class="term-body"><Content /></div>
+        {d.sources.length ? (
+          <section class="term-box"><h2>Kinh liên quan</h2>
+            <ul>{d.sources.map((s) => <li>{s.url ? <a href={s.url}>{s.kinh}</a> : s.kinh}{s.ref ? <span class="term-ref"> — {s.ref}</span> : null}</li>)}</ul>
+          </section>) : null}
+        {relTerms.length ? (
+          <section class="term-box"><h2>Thuật ngữ liên quan</h2>
+            <p class="term-chips">{relTerms.map((r) => <a class="term-chip" href={`/tra-cuu/${r.slug}/`}>{r.data.term}</a>)}</p>
+          </section>) : null}
+      </div>
+    ) : <div style="margin:1.2rem 0"><Content /></div>}
 
     {d.posts && d.posts.length ? (
       <div class="kinh" style="margin-top:1.5rem"><div class="kinh-head">📄 Xuất hiện trong bài</div><div class="kinh-body">

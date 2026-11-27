@@ -33,8 +33,61 @@ posts:
   - slug: "khai-luan-xuat-gia-den-thanh-dao"
     title: "Từ xuất gia đến thành đạo: bài học cho người cư sĩ"
 related: []
+aliases: ["Tứ Thánh Đế", "Bốn Sự Thật Cao Quý"]
+pali: "cattāri ariyasaccāni"
+sanskrit: "catvāri āryasatyāni"
+han: "四聖諦"
+definition: |
+  *Sacca* là "sự thật", cái đúng như nó đang là. *Ariya* nghĩa là "cao quý", "thuộc về bậc Thánh". Ghép lại, *ariyasacca* được các bản Việt dịch là Thánh đế; chữ Hán 諦 (đế) cũng mang nghĩa chân thật, xét cho tận. Con số bốn chỉ bốn mặt của một vấn đề duy nhất: khổ đau của con người và lối ra.
+
+  **Khổ** (*dukkha*): sinh, già, bệnh, chết; gần cái mình ghét, xa cái mình thương; cầu không được. Tóm lại, năm thủ uẩn là khổ. **Tập** (*samudaya*): nguyên nhân của khổ là ái (*taṇhā*), cái khát khao dẫn đến tái sinh, gồm dục ái, hữu ái và phi hữu ái. **Diệt** (*nirodha*): ái được đoạn tận không còn dư sót, đó là sự chấm dứt khổ, tức Niết-bàn. **Đạo** (*magga*): con đường đưa đến chỗ khổ diệt, tức Bát Chánh Đạo, từ chánh tri kiến đến chánh định.
+
+  Kinh không trình bày bốn điều như bốn mệnh đề để tin. Mỗi đế đi kèm một việc phải làm: Khổ cần được *liễu tri* (hiểu trọn), Tập cần được *đoạn trừ*, Diệt cần được *chứng ngộ*, Đạo cần được *tu tập*. Vì thế người học thường nói Tứ Đế giống cách thầy thuốc làm việc: nhận ra bệnh, tìm ra nguyên nhân, biết bệnh có thể khỏi, rồi uống thuốc. Hình ảnh thầy thuốc này là cách giảng phổ biến về sau, kinh SN 56.11 không dùng nó.
+origin: |
+  Theo *Kinh Chuyển Pháp Luân* (*Dhammacakkappavattana Sutta*, Tương Ưng Bộ SN 56.11), sau khi thành đạo, Đức Phật đến vườn Lộc Uyển ở Isipatana, gần Bārāṇasī, và giảng cho năm vị tỳ-kheo từng tu khổ hạnh với Ngài. Bài giảng mở đầu bằng việc tránh hai cực đoan, đắm say dục lạc và hành hạ thân xác, để chỉ ra Trung Đạo. Ngay sau đó là bốn Thánh đế.
+
+  Trong cùng bài kinh, Đức Phật nói về "ba chuyển, mười hai hành tướng": với mỗi đế, Ngài biết *đây là* Khổ, biết Khổ *cần được* liễu tri, và biết Khổ *đã được* liễu tri; ba lớp ấy nhân với bốn đế thành mười hai. Ngài tuyên bố rằng chừng nào tri kiến về mười hai hành tướng ấy chưa thật sự thanh tịnh, Ngài chưa tự nhận đã chứng Vô thượng Chánh đẳng giác.
+
+  > "Này các Tỷ-kheo, đây là Thánh đế về Khổ: sanh là khổ, già là khổ, bệnh là khổ, chết là khổ…"
+
+  *(Tương Ưng Bộ, SN 56.11, HT. Thích Minh Châu dịch.)*
+
+  Bản Hán tương đương là *Chuyển Pháp Luân Kinh* trong Tạp A-hàm (SA 379, T99). Kinh *Phân Biệt Về Sự Thật* (MN 141) về sau do Tôn giả Sāriputta giảng rộng từng đế một, ngay tại Isipatana.
+stories:
+  - title: "Koṇḍañña: người đầu tiên thấy pháp"
+    summary: |
+      Khi bài pháp kết thúc, Tôn giả Koṇḍañña khởi lên pháp nhãn ly trần, vô cấu: "Phàm cái gì có tính chất sanh khởi, tất cả đều có tính chất đoạn diệt." Kinh kể Đức Phật thốt lên "Koṇḍañña đã hiểu", và từ đó vị này được gọi là Aññāsi Koṇḍañña, Koṇḍañña-người-đã-hiểu. Chư thiên từ cõi đất lên đến cõi Phạm thiên lần lượt truyền tiếng rằng bánh xe pháp đã được chuyển tại Isipatana.
+    ref: "SN 56.11"
+  - title: "Đi tìm năm người bạn cũ"
+    summary: |
+      Kinh *Thánh Cầu* kể lại đoạn trước đó: Đức Phật cân nhắc nên giảng cho ai trước, nghĩ đến hai vị thầy cũ thì biết họ đã qua đời, rồi nhớ đến năm tỳ-kheo ở Isipatana. Trên đường đi Ngài gặp du sĩ Upaka. Khi thấy Ngài từ xa, năm vị hẹn nhau không đứng dậy chào, nhưng khi Ngài đến gần thì không giữ được lời hẹn.
+    ref: "MN 26"
+    slug: "mn26-kinh-thanh-cau-pasarasi"
+sources:
+  - kinh: "MN 141 – Kinh Phân Biệt Về Sự Thật"
+    ref: "Sāriputta giảng rộng Tứ Đế"
+    url: "/blog/mn141-kinh-phan-biet-ve-su-that-saccavibhanga/"
+  - kinh: "MN 26 – Kinh Thánh Cầu"
+    ref: "từ thành đạo đến Isipatana"
+    url: "/blog/mn26-kinh-thanh-cau-pasarasi/"
+  - kinh: "MN 9 – Kinh Chánh Tri Kiến"
+    ref: "chánh kiến là hiểu Khổ, Tập, Diệt, Đạo"
+    url: "/blog/mn9-kinh-chanh-tri-kien-sammaditthi/"
+  - kinh: "MN 28 – Đại Kinh Dụ Dấu Chân Voi"
+    ref: "mọi thiện pháp đều thâu nhiếp trong Tứ Đế"
+    url: "/blog/mn28-dai-kinh-du-dau-chan-voi-mahahatthipadopama/"
+  - kinh: "SN 56.11 – Kinh Chuyển Pháp Luân (Pāḷi, SuttaCentral)"
+    url: "https://suttacentral.net/sn56.11/pli/ms"
+relatedTerms: ["kho", "bat-chanh-dao", "duyen-khoi", "niet-ban", "kieu-tran-nhu", "ba-la-nai", "ngu-uan"]
+updated: 2026-11-26
 ---
 
-Bốn chân lý cao quý: Khổ, Tập (nguyên nhân khổ), Diệt (chấm dứt khổ), Đạo (con đường diệt khổ). Nền tảng giáo lý nhà Phật.
+### Đại Thừa nhìn nhận
 
-*Mục này đang được mở rộng.*
+Kinh điển Đại Thừa giữ nguyên Tứ Đế nhưng đặt nó vào một tầng hiểu khác. *Trung Luận* (*Mūlamadhyamakakārikā*) của Bồ-tát Long Thọ có hẳn một phẩm, phẩm 24 "Quán Tứ Đế" (觀四諦品). Ở đó người phản biện cho rằng nếu tất cả đều không thì Tứ Đế cũng không còn. Long Thọ đáp ngược lại: chính vì các pháp không có tự tánh nên khổ mới sinh, mới diệt được và đạo mới tu được. Nếu khổ có tự tánh cố định thì không ai thoát ra nổi.
+
+Câu kệ nổi tiếng nhất của phẩm này, theo bản dịch Hán của Cưu-ma-la-thập (T1564):
+
+> 眾因緣生法，我說即是無，亦為是假名，亦是中道義。
+
+Tạm dịch: "Các pháp do nhân duyên sinh, ta nói đó là không, cũng là giả danh, cũng là nghĩa Trung Đạo." Như vậy Trung Đạo, điều Đức Phật nói đầu tiên tại Isipatana, được Long Thọ đọc lại qua lăng kính Tánh Không.
