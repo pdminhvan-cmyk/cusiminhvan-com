@@ -45,5 +45,7 @@ Thấy đủ năm mặt ấy, hành giả buông mà không nắm giữ — gọ
 
 **Đối chiếu ngôn ngữ.** Pāḷi *channaṁ phassāyatanānaṁ* · Việt "sáu xúc xứ" (HT. Thích Minh Châu) · Anh "the six fields of contact" (Bhikkhu Sujato).
 
+**Liên quan.** Xem [Lục căn](/tra-cuu/luc-can/) (sáu nội xứ) và [Lục trần](/tra-cuu/luc-tran/) (sáu ngoại xứ).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral — MN 102](https://suttacentral.net/mn102), đoạn mn102:25.
