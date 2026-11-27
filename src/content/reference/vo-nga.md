@@ -1,8 +1,13 @@
 ---
-term: "Vô ngã (anattā)"
+term: "Vô ngã"
+aliases: ["Vô ngã (anattā)", "anattā", "anātman", "Non-self", "無我"]
+seoTitle: "Vô ngã (anattā) là gì? Nghĩa theo Kinh Vô Ngã Tướng"
+seoDescription: "Vô ngã (anattā) là gì: năm uẩn không phải tự ngã vì không làm chủ được (SN 22.59); vì sao Đức Phật im lặng trước câu hỏi có tự ngã không (SN 44.10)."
+hanViet: "Vô ngã"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-vo-nga-hero-v1.webp"
 group: nen-tang
-summary: "Không có một cái \"tôi\" thường hằng, độc lập. Mọi thứ do duyên hợp mà thành."
+summary: "Không có một cái tôi thường hằng, làm chủ được, trong năm uẩn hay ngoài năm uẩn. Đặc tướng thứ ba trong ba tướng."
 posts:
   - slug: "thang-man-05-nhu-lai-tang-nhat-de-nhat-y-t353"
     title: "Kinh Thắng Man phần 5: Như Lai tạng, một đế và một chỗ nương (T353)"
@@ -47,8 +52,60 @@ posts:
   - slug: "mn147-tieu-kinh-giao-gioi-la-hau-la-cularahulovada"
     title: "MN147 — Tiểu Kinh Giáo Giới La-hầu-la"
 related: []
+updated: 2026-11-26
+pali: "anattā"
+sanskrit: "anātman"
+brahmi: "𑀅𑀦𑀢𑁆𑀢𑀸"
+devanagari: "अनात्मन्"
+siddham: "𑖀𑖡𑖯𑖝𑖿𑖦𑖡𑖿"
+english: "Non-self"
+han: "無我"
+definition: |
+  **Vô ngã** là chữ Hán 無我 (Vô ngã), dịch Pāḷi *anattā* (Sanskrit *anātman*): *an-* phủ định cộng *attā*, "tự ngã", cái tôi bền vững mà các trường phái Bà-la-môn gọi là *ātman*. Tiếng Anh dịch *non-self* hay *not-self*.
+
+  Vô ngã nghĩa là gì? Kinh không mở đầu bằng một tuyên bố "không có linh hồn". Kinh lập luận từ chỗ không làm chủ được:
+
+  > Và này các Tỷ-kheo, vì sắc là vô ngã. Do vậy sắc đi đến bệnh hoạn, và không thể có được các sắc: "Mong rằng sắc của tôi như thế này! Mong rằng sắc của tôi chẳng phải như thế này!"
+
+  (Tương Ưng Bộ, [SN 22.59](https://suttacentral.net/sn22.59/vi/minh_chau), HT. Thích Minh Châu dịch.) Nếu sắc là ta, ta đã bảo được nó đừng bệnh. Lập luận ấy lặp lại cho thọ, tưởng, hành, thức. Cái gì vô thường, khổ, chịu biến hoại thì không hợp lý khi xem là "của tôi, là tôi, là tự ngã của tôi".
+origin: |
+  Vô ngã là chủ đề bài kinh thứ hai Đức Phật giảng sau thành đạo, gọi là Kinh Vô Ngã Tướng (*Anattalakkhaṇa Sutta*, [SN 22.59](https://suttacentral.net/sn22.59/vi/minh_chau)). Bối cảnh tư tưởng thời ấy rất quan trọng: các Upaniṣad dạy *ātman* đồng nhất với Phạm thiên. Đức Phật không thêm một thuyết về tự ngã mà chỉ cho người nghe tự xét từng uẩn.
+
+  Ngài cũng tránh cả câu trả lời "không có tự ngã" khi nó dễ bị hiểu thành đoạn kiến, như câu chuyện với du sĩ Vacchagotta bên dưới.
+stories:
+  - title: "Sự im lặng trước Vacchagotta"
+    summary: |
+      Du sĩ Vacchagotta hỏi: "Thưa Tôn giả Gotama, có tự ngã không?" Đức Phật im lặng. Ông hỏi có phải không có tự ngã, Ngài vẫn im lặng, và ông bỏ đi. Tôn giả Ānanda hỏi lý do. Ngài giải thích: đáp có tự ngã là đứng về phía thường kiến; đáp không có tự ngã là đứng về phía đoạn kiến, và Vacchagotta vốn đang hoang mang sẽ càng hoang mang hơn.
+    ref: "SN 44.10 - Kinh Ānanda (Atthattā)"
+  - title: "Saccaka và quyền của nhà vua"
+    summary: |
+      Saccaka, người nổi tiếng hay tranh luận ở Vesālī, khẳng định sắc là tự ngã của ông. Đức Phật hỏi lại: một vị vua có quyền trong lãnh thổ mình; vậy ông có quyền bảo sắc hãy như thế này, đừng như thế kia không? Saccaka không trả lời được và phải thừa nhận.
+    ref: "MN 35 - Tiểu Kinh Saccaka"
+    slug: "mn35-tieu-kinh-saccaka-culasaccaka"
+sources:
+  - kinh: "SN 22.59 - Kinh Vô Ngã Tướng"
+    ref: "lập luận không làm chủ"
+    url: "https://suttacentral.net/sn22.59/vi/minh_chau"
+  - kinh: "SN 44.10 - Kinh Ānanda"
+    ref: "im lặng trước Vacchagotta"
+    url: "https://suttacentral.net/sn44.10/vi/minh_chau"
+  - kinh: "MN 35 - Tiểu Kinh Saccaka"
+    ref: "tranh luận về sắc là ngã"
+    url: "/blog/mn35-tieu-kinh-saccaka-culasaccaka/"
+  - kinh: "MN 22 - Kinh Ví Dụ Con Rắn"
+    ref: "sáu tà kiến về ngã"
+    url: "/blog/mn22-kinh-vi-du-con-ran-alagaddupama/"
+relatedTerms: ["vo-thuong", "kho", "ngu-uan", "khong-tanh", "duyen-khoi"]
 ---
 
-Không có một cái "tôi" thường hằng, độc lập. Mọi thứ do duyên hợp mà thành.
+### Vô ngã trong cái nhìn Đại Thừa
 
-*Mục này đang được mở rộng.*
+Đại Thừa mở rộng vô ngã từ con người sang mọi pháp: nhân vô ngã và pháp vô ngã. *Trung Luận* của Long Thọ (T1564, Cưu-ma-la-thập dịch) nói pháp do nhiều duyên sinh ra thì không có tự tánh:
+
+> 眾因緣生法，我說即是無，亦為是假名，亦是中道義。
+> *(Chúng nhân duyên sanh pháp, ngã thuyết tức thị vô, diệc vi thị giả danh, diệc thị trung đạo nghĩa.)*
+
+(Phẩm 24, T30n1564, tr. 33b11-12.) Vô ngã của kinh Nikāya, ở đây, được đọc thành tánh Không của mọi pháp.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
