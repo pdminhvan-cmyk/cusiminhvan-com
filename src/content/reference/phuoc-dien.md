@@ -1,0 +1,47 @@
+---
+term: "Phước điền"
+aliases: ["Ruộng phước", "Phúc điền", "Vô thượng phước điền", "Puññakkhetta", "Punyaksetra", "Field of merit", "puññakkhetta", "puṇyakṣetra", "Field of merit", "福田"]
+seoTitle: "Phước điền là gì? Ruộng phước theo kinh Phật"
+seoDescription: "Phước điền là gì: ruộng phước, nơi gieo bố thí sanh quả lành; kinh AN 3.70 gọi chúng đệ tử Phật là phước điền vô thượng; MN 142 nói bốn sự thanh tịnh."
+hanViet: "Phước điền"
+type: thuat-ngu
+image: "/images/posts/tra-cuu-phuoc-dien-hero-v1.webp"
+group: nen-tang
+summary: "Ruộng phước: người hay chỗ mà sự cúng dường, bố thí vào đó sanh nhiều quả lành; nổi bật nhất là Tăng già."
+posts: []
+related: []
+updated: 2026-11-27
+pali: "puññakkhetta"
+brahmi: "𑀧𑀼𑀜𑁆𑀜𑀓𑁆𑀔𑁂𑀢𑁆𑀢"
+sanskrit: "puṇyakṣetra"
+devanagari: "पुण्यक्षेत्र"
+siddham: "𑖢𑖲𑖜𑖿𑖧𑖎𑖿𑖬𑖸𑖝𑖿𑖨"
+english: "Field of merit"
+han: "福田"
+definition: |
+  **Phước điền** (Pali *puññakkhetta*, Sanskrit *puṇyakṣetra*, chữ Hán 福田 (Phước điền)) nghĩa là ruộng phước. *Puñña* là phước, *khetta* là ruộng.
+
+  Phước điền là gì? Kinh ví việc [bố thí](/tra-cuu/bo-thi/) như gieo hạt: cùng một hạt, ruộng tốt thì lúa nhiều. Ruộng tốt ở đây là người có giới đức, nhất là Tăng già trong [Tam bảo](/tra-cuu/tam-bao/).
+origin: |
+  Khi niệm Tăng, kinh dạy quán chúng đệ tử Phật là bậc đáng cung kính, đáng cúng dường, "là phước điền vô thượng ở đời" ([AN 3.70](https://suttacentral.net/an3.70/vi/minh_chau)).
+
+  Kinh Phân Biệt Cúng Dường kể mười bốn hạng người nhận, từ Như Lai trở xuống. Ngay với người đang trên đường chứng Dự lưu, "cúng dường này có hy vọng đem lại vô số vô lượng công đức" ([MN 142](https://suttacentral.net/mn142/vi/minh_chau)). Rồi Phật nói "có bốn sự thanh tịnh của các loại cúng dường" ([MN 142](https://suttacentral.net/mn142/vi/minh_chau)): thanh tịnh do người cho, do người nhận, do cả hai, hoặc không do bên nào. Như vậy phước không chỉ ở ruộng, mà còn ở tâm và giới của người gieo.
+sources:
+  - kinh: "Tăng Chi Bộ, Kinh Các Loại Trai Giới (AN 3.70)"
+    ref: "phần niệm Tăng"
+    url: "https://suttacentral.net/an3.70/vi/minh_chau"
+  - kinh: "Trung Bộ, Kinh Phân Biệt Cúng Dường (MN 142)"
+    ref: "mười bốn hạng người nhận, bốn sự thanh tịnh"
+    url: "https://suttacentral.net/mn142/vi/minh_chau"
+relatedTerms: ["cong-duc", "bo-thi", "tam-bao", "tang-gia", "tu-thanh-qua", "du-luu", "uposatha", "hoi-huong"]
+---
+
+### Phước điền trong cái nhìn Đại Thừa
+
+Truyền thống Hán tạng mở rộng chữ phước điền: cha mẹ, thầy, người nghèo bệnh cũng là ruộng phước, vì kính và thương đều làm tâm lành lớn lên. Ý này hợp với lời MN 142 rằng phước tùy cả người cho lẫn người nhận.
+
+> *Lưu ý khi đọc:* Phước điền không có nghĩa là cúng nhiều tiền cho người được xem là cao quý để đổi lấy may mắn. Kinh nhấn mạnh tâm trong sạch và giới hạnh; ruộng tốt mà gieo bằng tâm tham thì quả cũng không lành.
+
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
