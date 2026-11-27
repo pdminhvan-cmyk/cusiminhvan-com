@@ -2,7 +2,7 @@
 term: "Nghiệp"
 aliases: ["Nghiệp (kamma)", "kamma", "karma", "karman", "Karma", "業"]
 seoTitle: "Nghiệp (kamma) là gì? Nghĩa theo kinh Nikāya"
-seoDescription: "Nghiệp (kamma) là gì: tư tâm sở là nghiệp (AN 6.63), chúng sanh là chủ nhân của nghiệp, thừa tự của nghiệp (MN 135); vì sao người sinh ra khác nhau."
+seoDescription: "Nghiệp (kamma) là gì: suy tư (cetanā) là nghiệp (AN 6.63), chúng sanh là chủ nhân của nghiệp, thừa tự của nghiệp (MN 135); vì sao người sinh ra khác nhau."
 hanViet: "Nghiệp"
 type: thuat-ngu
 image: "/images/posts/tra-cuu-nghiep-hero-v1.webp"
@@ -57,15 +57,19 @@ han: "業"
 definition: |
   **Nghiệp** là chữ Hán 業 (Nghiệp), dịch Pāḷi *kamma* (Sanskrit *karman*, gốc động từ *kṛ*, "làm"). Nghĩa đen chỉ là việc làm. Tiếng Anh giữ nguyên *karma*.
 
-  Nghiệp nghĩa là gì trong đạo Phật? Thời Đức Phật, *karman* thường chỉ nghi lễ tế tự của Bà-la-môn, còn phái Kỳ-na thì xem mọi hành động, kể cả vô ý, đều tạo nghiệp. Đức Phật đổi trọng tâm vào tâm: trong Tăng Chi Bộ ([AN 6.63](https://suttacentral.net/an6.63/vi/minh_chau)), Ngài tuyên bố chính tư tâm sở (*cetanā*, ý muốn, chủ ý) là nghiệp; có chủ ý rồi mới hành động bằng thân, lời, ý.
+  Nghiệp nghĩa là gì trong đạo Phật? Đức Phật đặt trọng tâm vào chủ ý. Trong Tăng Chi Bộ, Ngài dạy:
 
-  Nghiệp vì vậy không phải số mệnh. Cùng bài kinh dạy phải biết nghiệp, nguồn gốc nghiệp, các loại nghiệp, quả của nghiệp, sự đoạn diệt nghiệp, và con đường đoạn diệt nghiệp là Bát Chánh Đạo. Có quả, nhưng cũng có lối ra.
+  > Này các Tỷ-kheo, Ta tuyên bố rằng suy tư là nghiệp; sau khi suy tư, tạo nghiệp về thân, về lời, về ý.
+
+  (Tăng Chi Bộ, [AN 6.63](https://suttacentral.net/an6.63/vi/minh_chau), HT. Thích Minh Châu dịch; Pāḷi: *Cetanāhaṁ, bhikkhave, kammaṁ vadāmi*, [AN 6.63](https://suttacentral.net/an6.63/pli/ms).) "Suy tư" ở đây là *cetanā*, tức tư, chủ ý.
+
+  Nghiệp vì vậy không phải số mệnh. Cùng bài kinh dạy phải biết các nghiệp, các nghiệp sanh khởi (do xúc), các nghiệp sai biệt (đưa đến địa ngục, bàng sanh, ngạ quỷ, loài Người, chư Thiên), các nghiệp dị thục (ngay đời hiện tại, đời sau, hay một đời sau nữa), nghiệp đoạn diệt (xúc đoạn diệt), và con đường đưa đến nghiệp đoạn diệt là Thánh đạo tám ngành. Có quả, nhưng cũng có lối ra.
 origin: |
   Thập thiện và thập ác nghiệp đạo là cách kinh phân loại nghiệp theo thân, khẩu, ý (xem [Thập thiện nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/)). Tiểu Kinh Nghiệp Phân Biệt ([MN 135](/blog/mn135-tieu-kinh-nghiep-phan-biet/)) giải thích vì sao người sinh ra khác nhau, còn Trung A-hàm 171 ([MA 171](/blog/ma171-dai-nghiep-phan-biet/)) cảnh báo đừng suy diễn máy móc: có người làm ác mà sinh cõi lành, vì nghiệp khác chín trước.
 stories:
   - title: "Câu hỏi của thanh niên Subha"
     summary: |
-      Thanh niên Subha, con trai Bà-la-môn Todeyya, hỏi vì sao loài người có người yểu, người thọ, người nhiều bệnh, người ít bệnh, người xấu, người đẹp, người nghèo, người giàu. Đức Phật đáp ngắn: "các loài hữu tình là chủ nhân của nghiệp, là thừa tự của nghiệp. Nghiệp là thai tạng, nghiệp là quyến thuộc, nghiệp là điểm tựa" (HT. Thích Minh Châu dịch). Rồi Ngài giảng từng cặp: sát sinh đưa đến yểu mạng, không sát sinh đưa đến sống lâu, và cứ thế.
+      Thanh niên Subha, con trai Bà-la-môn Todeyya, hỏi vì sao loài người có người yểu, người thọ, người nhiều bệnh, người ít bệnh, người xấu, người đẹp, người nghèo, người giàu. Đức Phật đáp ngắn: "các loài hữu tình là chủ nhân của nghiệp, là thừa tự của nghiệp. Nghiệp là thai tạng, nghiệp là quyến thuộc, nghiệp là điểm tựa" (HT. Thích Minh Châu dịch, [MN 135](https://suttacentral.net/mn135/vi/minh_chau)). Rồi Ngài giảng từng cặp: sát sinh đưa đến yểu mạng, không sát sinh đưa đến sống lâu, và cứ thế.
     ref: "MN 135 - Tiểu Kinh Nghiệp Phân Biệt"
     slug: "mn135-tieu-kinh-nghiep-phan-biet"
 sources:
@@ -76,14 +80,14 @@ sources:
     ref: "nghiệp chín không theo đường thẳng"
     url: "/blog/ma171-dai-nghiep-phan-biet/"
   - kinh: "AN 6.63 - Kinh Quyết Trạch"
-    ref: "tư tâm sở là nghiệp"
+    ref: "suy tư là nghiệp"
     url: "https://suttacentral.net/an6.63/vi/minh_chau"
 relatedTerms: ["thap-thien-nghiep-dao", "bat-chanh-dao", "duyen-khoi", "vo-nga"]
 ---
 
 ### Nghiệp trong cái nhìn Đại Thừa
 
-Duy Thức học giải thích nghiệp bằng hạt giống (chủng tử, 種子): hành động có chủ ý gieo hạt vào thức A-lại-da, đủ duyên thì hạt khởi thành quả. *Thành Duy Thức Luận* (T1585) dùng mô hình này để trả lời câu hỏi mà vô ngã đặt ra: không có cái tôi thường còn thì nghiệp được giữ ở đâu. Đó là một cách giải thích về sau, kinh Nikāya không dùng khái niệm A-lại-da.
+Duy Thức học giải thích nghiệp bằng hạt giống (chủng tử, 種子): hành động có chủ ý gieo hạt vào thức A-lại-da, đủ duyên thì hạt khởi thành quả. Các luận Duy Thức (như *Thành Duy Thức Luận*, T1585) dùng mô hình này cho câu hỏi mà vô ngã đặt ra: không có cái tôi thường còn thì nghiệp được giữ ở đâu. Đó là một cách giải thích về sau, kinh Nikāya không dùng khái niệm A-lại-da.
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

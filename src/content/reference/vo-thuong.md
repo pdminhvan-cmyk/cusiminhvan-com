@@ -61,11 +61,11 @@ origin: |
 stories:
   - title: "Lời cuối cùng ở Kusinārā"
     summary: |
-      Đêm cuối cùng giữa hai cây sāla, Đức Phật hỏi chúng Tỷ-kheo đến ba lần xem còn ai nghi ngờ gì về Phật, Pháp, Tăng hay con đường không. Không ai lên tiếng. Ngài nói lời dặn sau chót: "Các pháp hữu vi là vô thường, hãy tinh tấn, chớ có phóng dật". Kinh ghi: "Ðó là lời cuối cùng Như Lai." (HT. Thích Minh Châu dịch.) Rồi Ngài nhập các tầng thiền và diệt độ.
+      Đêm cuối cùng giữa hai cây sāla, Đức Phật hỏi chúng Tỷ-kheo đến ba lần xem còn ai nghi ngờ gì về Phật, Pháp, Tăng hay con đường không. Không ai lên tiếng. Ngài nói lời dặn sau chót: "Các pháp hữu vi là vô thường, hãy tinh tấn, chớ có phóng dật". Kinh ghi: "Ðó là lời cuối cùng Như Lai." (HT. Thích Minh Châu dịch, [DN 16](https://suttacentral.net/dn16/vi/minh_chau).) Rồi Ngài nhập các tầng thiền và diệt độ.
     ref: "DN 16 - Kinh Đại Bát-niết-bàn"
   - title: "Năm vị Tỷ-kheo đầu tiên"
     summary: |
-      Ở Isipatana, Đức Phật hỏi năm vị Tỷ-kheo từng uẩn một là thường hay vô thường, khổ hay lạc, có nên xem là "của tôi" không. Các vị đều đáp đúng. Bài kinh khép lại khi cả năm vị chứng quả A-la-hán.
+      Ở Isipatana, Đức Phật hỏi năm vị Tỷ-kheo từng uẩn một là thường hay vô thường, khổ hay lạc, có nên xem là "của tôi" không. Các vị đều đáp đúng. Kinh ghi: trong khi lời dạy được nói lên, tâm của nhóm năm vị Tỷ-kheo được giải thoát khỏi các lậu hoặc, không có chấp thủ.
     ref: "SN 22.59 - Kinh Vô Ngã Tướng"
 sources:
   - kinh: "SN 22.59 - Kinh Vô Ngã Tướng"

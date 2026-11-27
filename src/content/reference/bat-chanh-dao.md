@@ -67,7 +67,7 @@ origin: |
 stories:
   - title: "Subhadda, đệ tử cuối cùng"
     summary: |
-      Đêm Đức Phật sắp nhập diệt, du sĩ Subhadda đến hỏi trong các giáo chủ thời ấy ai thật sự chứng ngộ. Ngài không bàn về các vị kia mà đáp: "Này Subhadda, trong pháp luật nào không có Bát Thánh đạo, thời ở đây không có đệ nhất Sa-môn, ở đây cũng không có đệ nhị Sa-môn, cũng không có đệ tam Sa-môn, cũng không có đệ tứ Sa-môn" (HT. Thích Minh Châu dịch). Subhadda xin xuất gia và là vị đệ tử cuối cùng Ngài độ.
+      Đêm Đức Phật sắp nhập diệt, du sĩ Subhadda đến hỏi trong các giáo chủ thời ấy ai thật sự chứng ngộ. Ngài không bàn về các vị kia mà đáp: "Này Subhadda, trong pháp luật nào không có Bát Thánh đạo, thời ở đây không có đệ nhất Sa-môn, ở đây cũng không có đệ nhị Sa-môn, cũng không có đệ tam Sa-môn, cũng không có đệ tứ Sa-môn" (HT. Thích Minh Châu dịch, [DN 16](https://suttacentral.net/dn16/vi/minh_chau)). Subhadda được xuất gia, thọ đại giới, không bao lâu chứng quả, và kinh gọi ông là vị đệ tử cuối cùng được Thế Tôn tế độ.
     ref: "DN 16 - Kinh Đại Bát-niết-bàn"
 sources:
   - kinh: "SN 45.8 - Kinh Phân Tích"
@@ -87,7 +87,7 @@ relatedTerms: ["tu-dieu-de", "trung-dao", "chanh-kien", "chanh-niem", "chanh-din
 
 ### Bát Chánh Đạo trong cái nhìn Đại Thừa
 
-Đại Thừa vẫn giữ Bát Chánh Đạo trong ba mươi bảy phẩm trợ đạo. *Đại Trí Độ Luận* (T1509) giải ba mươi bảy phẩm này và cho rằng Bồ-tát cũng tu chúng, nhưng tu với tâm không chấp và hồi hướng về Phật quả, không dừng ở Niết-bàn riêng mình. Chỗ khác nhau nằm ở động cơ và cái nhìn tánh Không, không ở danh sách tám chi.
+Đại Thừa vẫn giữ Bát Chánh Đạo trong ba mươi bảy phẩm trợ đạo. Trong truyền thống Đại Thừa, Bồ-tát cũng tu ba mươi bảy phẩm, nhưng tu với cái nhìn tánh Không và hồi hướng về Phật quả. Chỗ khác nhau nằm ở động cơ và cái nhìn, không ở danh sách tám chi.
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
