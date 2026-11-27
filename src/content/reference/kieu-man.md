@@ -1,8 +1,13 @@
 ---
-term: "Kiêu mạn, tăng thượng mạn (māna)"
-type: "thuat-ngu"
+term: "Mạn"
+aliases: ["Kiêu mạn", "Kiêu mạn, tăng thượng mạn (māna)", "Ngã mạn", "Tăng thượng mạn", "atimāna", "asmimāna", "kieu man", "Pride", "māna", "māna", "Conceit", "慢"]
+seoTitle: "Mạn (kiêu mạn) là gì? Ngã mạn \"Tôi là\" (SN 22.89)"
+seoDescription: "Mạn (māna, kiêu mạn) là gì: tâm so sánh, tự cao; kiết sử thứ tám, chỉ A-la-hán đoạn; ví dụ hương hoa sen và tấm vải giặt của Tôn giả Khemaka (SN 22.89)."
+hanViet: "Mạn"
+type: thuat-ngu
+image: "/images/posts/tra-cuu-kieu-man-hero-v1.webp"
 group: phien-nao
-summary: "Tâm tự cao, so mình hơn người; trong MN135 là nhân sinh vào gia đình hạ liệt, trong MA170 là lý do ông Đô-đề tái sinh làm chó."
+summary: "Tâm so sánh, đặt mình hơn người, và gốc sâu hơn là cảm giác \"tôi là\". Kiết sử bậc trên, chỉ đoạn hết ở quả A-la-hán."
 posts:
   - slug: "sa58-kinh-am-can"
     title: "SA58 - Kinh Ấm Căn (Tạp A-hàm 58, tương đương MN109)"
@@ -23,18 +28,43 @@ posts:
 related:
   - label: "Nghiệp"
     url: "/tra-cuu/nghiep/"
-updated: 2026-10-31
+updated: 2026-11-27
+pali: "māna"
+brahmi: "𑀫𑀸𑀦"
+sanskrit: "māna"
+devanagari: "मान"
+siddham: "𑖦𑖯𑖡"
+english: "Conceit"
+han: "慢"
+definition: |
+  **Mạn** là chữ Hán 慢 (Mạn); thường nói kiêu mạn, ngã mạn. Pāḷi *māna*, Sanskrit *māna*. Tiếng Anh: *Conceit*.
+
+  Mạn nghĩa là gì? Ở mức thô, đó là tâm so mình với người rồi đặt mình lên trên. Tiểu Kinh Nghiệp Phân Biệt ([MN 135](https://suttacentral.net/mn135/vi/minh_chau)) tả người "ngạo nghễ, kiêu mạn, không đảnh lễ những người đáng đảnh lễ, không đứng dậy đối với người đáng đứng dậy"; do nghiệp ấy, nếu sinh làm người thì sinh vào gia đình hạ liệt (Trung Bộ, [MN 135](https://suttacentral.net/mn135/vi/minh_chau), HT. Thích Minh Châu dịch).
+origin: |
+  Ở mức vi tế, mạn là cảm giác "tôi là" còn sót lại cả khi tà kiến về ngã đã dứt. Kinh Khemaka ([SN 22.89](https://suttacentral.net/sn22.89/vi/minh_chau)) gọi đó là "Dư tàn kiêu mạn" của vị Thánh đệ tử đã đoạn năm hạ phần kiết sử (Tương Ưng Bộ, [SN 22.89](https://suttacentral.net/sn22.89/vi/minh_chau), HT. Thích Minh Châu dịch). Nó tan dần khi vị ấy sống quán sự sanh diệt trong năm thủ uẩn.
+
+  Vì vậy mạn khác với [Thân kiến](/tra-cuu/than-kien/): thân kiến là một quan điểm và dứt ở quả Dự lưu; mạn là một thói quen của tâm và chỉ dứt ở quả [A-la-hán](/tra-cuu/a-la-han/).
+
+  ### Trong 10 kiết sử
+
+  Mạn là kiết sử thứ tám (thứ ba trong năm thượng phần) theo Kinh Các Kiết Sử ([AN 10.13](https://suttacentral.net/an10.13/vi/minh_chau)); đoạn tận ở quả A-la-hán. Xem [bảng 10 kiết sử](/tra-cuu/kiet-su/) và [Tứ thánh quả](/tra-cuu/tu-thanh-qua/).
+stories:
+  - title: "Tôn giả Khemaka: hương của hoa sen"
+    summary: |
+      Tôn giả Khemaka bị trọng bệnh ở vườn Badarica. Các Trưởng lão nhờ Tôn giả Dāsaka đi lại nhiều lần để hỏi ông. Ông nói mình không thấy cái gì trong năm thủ uẩn là tự ngã, nhưng vẫn còn "Tôi là". Ông ví như hương hoa sen: không thể nói hương thuộc về lá, về sắc hay nhụy, mà "hương là của hoa". Rồi ông ví tấm vải đã giặt sạch vẫn còn mùi nước muối, mùi phân bò; người chủ bỏ nó vào hòm ướp hương thì mùi ấy mới hết. Cũng vậy, dư tàn ngã mạn "Tôi là" đi đến đoạn tận khi vị ấy sống quán sự sanh diệt của năm thủ uẩn (Tương Ưng Bộ, [SN 22.89](https://suttacentral.net/sn22.89/vi/minh_chau), HT. Thích Minh Châu dịch).
+    ref: "SN 22.89 - Kinh Khemaka"
+sources:
+  - kinh: "MN 135 - Tiểu Kinh Nghiệp Phân Biệt"
+    ref: "ngạo nghễ, kiêu mạn và gia đình hạ liệt"
+    url: "https://suttacentral.net/mn135/vi/minh_chau"
+  - kinh: "SN 22.89 - Kinh Khemaka"
+    ref: "dư tàn kiêu mạn \"Tôi là\""
+    url: "https://suttacentral.net/sn22.89/vi/minh_chau"
+  - kinh: "AN 10.13 - Kinh Các Kiết Sử"
+    ref: "năm thượng phần kiết sử"
+    url: "https://suttacentral.net/an10.13/vi/minh_chau"
+relatedTerms: ["kiet-su", "than-kien", "a-la-han", "ngu-uan", "trao-cu", "vo-minh", "nghiep", "tu-thanh-qua"]
 ---
 
-**Định nghĩa.** *Māna* là tâm so sánh và đặt mình lên trên người khác. MN135 tả người kiêu mạn bằng hai chữ *thaddha* (cứng cổ, ngạo nghễ) và *atimānī* (quá mạn), cùng tám việc không làm với người đáng kính: không đảnh lễ, không đứng dậy đón, không mời ngồi, không nhường đường, không tôn trọng, không cung kính, không kính mến, không cúng dường.
-
-**Vai trò trong kinh.** Trong bảy cặp nghiệp – quả của MN135, kiêu mạn đưa đến sinh vào **gia đình hạ liệt**, khiêm cung đưa đến **gia đình cao quý**. Bản Hán MA170 gọi là <span class="han">憍慠大慢</span> (kiêu ngạo đại mạn) và thêm câu chuyện ông Đô-đề: dù bố thí, tế tự lớn, ông tin chắc mình sẽ sinh Phạm thiên; Thế Tôn nói chính vì **tăng thượng mạn** (<span class="han">增上慢</span>) đó mà ông sinh làm con chó trắng trong nhà con trai mình.
-
-**Đối chiếu ngôn ngữ.** Pāḷi *māna, atimāna* · Sanskrit *māna, adhimāna* · Hán <span class="han">慢、增上慢</span> · English *conceit, arrogance*.
-
-### Trong 10 kiết sử
-
-Mạn là kiết sử thứ tám (thứ ba trong năm thượng phần) theo Kinh Các Kiết Sử ([AN 10.13](https://suttacentral.net/an10.13/vi/minh_chau)); đoạn tận ở quả [A-la-hán](/tra-cuu/a-la-han/). Xem [bảng 10 kiết sử](/tra-cuu/kiet-su/) và [Tứ thánh quả](/tra-cuu/tu-thanh-qua/).
-
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn135), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
