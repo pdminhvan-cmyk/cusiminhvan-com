@@ -23,7 +23,7 @@ definition: |
 
   Vô vi là gì trong giáo lý? Trong kinh Pali, vô vi là một tên gọi của [Niết-bàn](/tra-cuu/niet-ban/): chỗ dập tắt [tham](/tra-cuu/tham/), [sân](/tra-cuu/san/), [si](/tra-cuu/si/). Mọi thứ khác đều [vô thường](/tra-cuu/vo-thuong/) vì do duyên.
 origin: |
-  Tương Ưng Vô Vi mở đầu: "thế nào là vô vi? Này các Tỷ-kheo, sự đoạn tận tham, sự đoạn tận sân, sự đoạn tận si" ([SN 43.1](https://suttacentral.net/sn43.1/vi/minh_chau)), và con đường đưa đến vô vi là [thân niệm](/tra-cuu/than-niem-xu/). Kinh SN 43.12 kể thêm nhiều con đường: chỉ và quán, ba định, bốn niệm xứ, bốn chánh cần, cho đến Bát chánh đạo ([SN 43.12](https://suttacentral.net/sn43.12/vi/minh_chau)).
+  Tương Ưng Vô Vi mở đầu: "thế nào là vô vi? Này các Tỷ-kheo, sự đoạn tận tham, sự đoạn tận sân, sự đoạn tận si" ([SN 43.1](https://suttacentral.net/sn43.1/vi/minh_chau)), và con đường đưa đến vô vi là [thân niệm](/tra-cuu/than-niem-xu/). Kinh SN 43.12 kể thêm nhiều con đường khác, mở đầu bằng chỉ và quán ([SN 43.12](https://suttacentral.net/sn43.12/vi/minh_chau)).
 
   Kinh Tăng Chi 3.47 nêu ba tướng vô vi: "Sanh không được trình bày rõ, diệt không được trình bày rõ, sự biến dị khi đang trú không được trình bày rõ" ([AN 3.47](https://suttacentral.net/an3.47/vi/minh_chau)).
 stories:
