@@ -56,8 +56,17 @@ sources:
   - kinh: "MN 62 - Đại Kinh Giáo Giới La-hầu-la"
     ref: "đối trị của từng tâm"
     url: "/blog/mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada/"
-relatedTerms: ["tu-bi", "upekkha", "pham-thien", "bat-chanh-dao", "chanh-dinh"]
+relatedTerms: ["tu-metta", "bi-karuna", "hy-mudita", "upekkha", "tu-bi", "pham-thien", "bat-chanh-dao", "chanh-dinh"]
 ---
+
+### Bảng Tứ vô lượng tâm
+
+| Tâm | Pāḷi | Nội dung | Đối trị (MN 62) |
+|---|---|---|---|
+| [Từ](/tra-cuu/tu-metta/) | *mettā* | mong chúng sanh an vui | sân tâm |
+| [Bi](/tra-cuu/bi-karuna/) | *karuṇā* | mong chúng sanh thoát khổ | hại tâm |
+| [Hỷ](/tra-cuu/hy-mudita/) | *muditā* | vui với điều lành của người | bất lạc |
+| [Xả](/tra-cuu/upekkha/) | *upekkhā* | tâm bình thản, không thiên vị | hận tâm |
 
 ### Tứ vô lượng tâm trong cái nhìn Đại Thừa
 
