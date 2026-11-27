@@ -49,7 +49,7 @@ origin: |
 stories:
   - title: "Người nhào lộn và đệ tử"
     summary: |
-      Một người nhào lộn dựng cây tre, bảo đệ tử Medakathālikā leo lên đứng trên vai mình, rồi nói: "Ông hộ trì cho ta và ta sẽ hộ trì cho Ông" (HT. Thích Minh Châu dịch). Người đệ tử cãi lại: mỗi người hãy tự giữ mình thì mới biểu diễn an toàn. Đức Phật nói người đệ tử nói đúng: tự hộ trì mình là hộ trì người, và cách tự hộ trì là tu tập bốn niệm xứ.
+      Một người nhào lộn dựng cây tre, bảo đệ tử Medakathālikā leo lên đứng trên vai mình, rồi nói: "Ông hộ trì cho ta và ta sẽ hộ trì cho Ông" (HT. Thích Minh Châu dịch, [SN 47.19](https://suttacentral.net/sn47.19/vi/minh_chau)). Người đệ tử thưa lại: thầy nên hộ trì tự ngã thầy, con sẽ hộ trì tự ngã con, như vậy mới trình bày các tiết mục và leo xuống an toàn. Đức Phật nói người đệ tử nói đúng: tự hộ trì mình là hộ trì người, và cách tự hộ trì là tu tập bốn niệm xứ.
     ref: "SN 47.19 - Kinh Sedaka"
 sources:
   - kinh: "MN 10 - Kinh Niệm Xứ"
@@ -66,7 +66,7 @@ relatedTerms: ["chanh-niem", "bat-chanh-dao", "niem-hoi-tho", "tho-vedana", "ngu
 
 ### Tứ niệm xứ trong cái nhìn Đại Thừa
 
-*Đại Trí Độ Luận* (T1509) xếp bốn niệm xứ đầu ba mươi bảy phẩm trợ đạo và đọc chúng qua lăng kính Bát-nhã: quán thân bất tịnh, thọ là khổ, tâm vô thường, pháp vô ngã, rồi đến chỗ không thấy có thân, thọ, tâm, pháp để chấp. Thiền tông về sau hay nói "niệm" như sự tỉnh biết thường trực, nhưng gốc của nó vẫn là bốn niệm xứ này.
+Trong truyền thống Đại Thừa, bốn niệm xứ đứng đầu ba mươi bảy phẩm trợ đạo; cách giải phổ biến là quán thân bất tịnh, thọ là khổ, tâm vô thường, pháp vô ngã, và văn hệ Bát-nhã đọc thêm qua tánh Không. Thiền tông về sau hay nói "niệm" như sự tỉnh biết thường trực, nhưng gốc của nó vẫn là bốn niệm xứ này.
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

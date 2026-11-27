@@ -49,7 +49,7 @@ origin: |
 stories:
   - title: "Dây đàn của Tôn giả Soṇa"
     summary: |
-      Tôn giả Soṇa tinh tấn hết sức mà tâm chưa giải thoát, nghĩ đến chuyện hoàn tục. Đức Phật hỏi Soṇa, vốn giỏi đàn tỳ-bà: dây quá căng thì đàn có phát âm được không, dây quá chùng thì sao? Cả hai đều không. Chỉ khi dây "vặn đúng mức trung bình" (HT. Thích Minh Châu dịch) thì đàn mới dùng được. Tinh tấn cũng vậy. Soṇa làm theo và về sau chứng quả A-la-hán.
+      Tôn giả Soṇa tinh tấn hết sức mà tâm chưa giải thoát, nghĩ đến chuyện hoàn tục. Đức Phật hỏi Soṇa, vốn giỏi đàn tỳ-bà: dây quá căng thì đàn có phát âm được không, dây quá chùng thì sao? Cả hai đều không. Chỉ khi dây "vặn đúng mức trung bình" (HT. Thích Minh Châu dịch, [AN 6.55](https://suttacentral.net/an6.55/vi/minh_chau)) thì đàn mới dùng được. Tinh tấn cũng vậy. Soṇa làm theo và về sau chứng quả A-la-hán.
     ref: "AN 6.55 - Kinh Soṇa"
 sources:
   - kinh: "SN 56.11 - Kinh Chuyển Pháp Luân"

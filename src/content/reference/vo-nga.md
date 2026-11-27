@@ -67,7 +67,7 @@ definition: |
 
   > Và này các Tỷ-kheo, vì sắc là vô ngã. Do vậy sắc đi đến bệnh hoạn, và không thể có được các sắc: "Mong rằng sắc của tôi như thế này! Mong rằng sắc của tôi chẳng phải như thế này!"
 
-  (Tương Ưng Bộ, [SN 22.59](https://suttacentral.net/sn22.59/vi/minh_chau), HT. Thích Minh Châu dịch.) Nếu sắc là ta, ta đã bảo được nó đừng bệnh. Lập luận ấy lặp lại cho thọ, tưởng, hành, thức. Cái gì vô thường, khổ, chịu biến hoại thì không hợp lý khi xem là "của tôi, là tôi, là tự ngã của tôi".
+  (Tương Ưng Bộ, [SN 22.59](https://suttacentral.net/sn22.59/vi/minh_chau), HT. Thích Minh Châu dịch.) Nếu sắc là ta, ta đã bảo được nó đừng bệnh. Lập luận ấy lặp lại cho thọ, tưởng, hành, thức. Cái gì vô thường, khổ, chịu biến hoại thì không hợp lý khi quán cái ấy là: "Cái này là của tôi, cái này là tôi, cái này là tự ngã của tôi" ([SN 22.59](https://suttacentral.net/sn22.59/vi/minh_chau)).
 origin: |
   Vô ngã là chủ đề bài kinh thứ hai Đức Phật giảng sau thành đạo, gọi là Kinh Vô Ngã Tướng (*Anattalakkhaṇa Sutta*, [SN 22.59](https://suttacentral.net/sn22.59/vi/minh_chau)). Bối cảnh tư tưởng thời ấy rất quan trọng: các Upaniṣad dạy *ātman* đồng nhất với Phạm thiên. Đức Phật không thêm một thuyết về tự ngã mà chỉ cho người nghe tự xét từng uẩn.
 
@@ -75,11 +75,11 @@ origin: |
 stories:
   - title: "Sự im lặng trước Vacchagotta"
     summary: |
-      Du sĩ Vacchagotta hỏi: "Thưa Tôn giả Gotama, có tự ngã không?" Đức Phật im lặng. Ông hỏi có phải không có tự ngã, Ngài vẫn im lặng, và ông bỏ đi. Tôn giả Ānanda hỏi lý do. Ngài giải thích: đáp có tự ngã là đứng về phía thường kiến; đáp không có tự ngã là đứng về phía đoạn kiến, và Vacchagotta vốn đang hoang mang sẽ càng hoang mang hơn.
+      Du sĩ Vacchagotta hỏi: "Thưa Tôn giả Gotama, có tự ngã không?" Đức Phật im lặng. Ông hỏi lần thứ hai, Ngài vẫn im lặng, và ông đứng dậy ra đi. Tôn giả Ānanda hỏi lý do. Ngài giải thích: đáp "có tự ngã" là thuộc về phái chấp thường kiến, và không phù hợp với trí "tất cả các pháp là vô ngã"; đáp "không có tự ngã" là thuộc về phái chấp đoạn kiến, và làm cho Vacchagotta "càng ngơ ngác bối rối hơn nữa" (HT. Thích Minh Châu dịch, [SN 44.10](https://suttacentral.net/sn44.10/vi/minh_chau)).
     ref: "SN 44.10 - Kinh Ānanda (Atthattā)"
   - title: "Saccaka và quyền của nhà vua"
     summary: |
-      Saccaka, người nổi tiếng hay tranh luận ở Vesālī, khẳng định sắc là tự ngã của ông. Đức Phật hỏi lại: một vị vua có quyền trong lãnh thổ mình; vậy ông có quyền bảo sắc hãy như thế này, đừng như thế kia không? Saccaka đành thừa nhận vua có quyền ấy; đến câu hỏi về sắc thì ông im lặng, không đáp được.
+      Ở Vesālī, Niganthaputta Saccaka (Aggivessana) nói: "Sắc là tự ngã của ta, thọ là tự ngã của ta, tưởng là tự ngã của ta, hành là tự ngã của ta, thức là tự ngã của ta". Đức Phật hỏi: một vị vua Sát-đế-lị như Pasenadi hay Ajātasattu có quyền hành trong quốc gia mình không? Saccaka thừa nhận có. Ngài hỏi tiếp: ông có quyền hành gì đối với sắc để nói được "Sắc của tôi như thế này, sắc của tôi không phải như thế này" không? Saccaka im lặng hai lần; đến lần thứ ba ông đáp: "Thưa không, Tôn giả Gotama" (HT. Thích Minh Châu dịch, [MN 35](https://suttacentral.net/mn35/vi/minh_chau)).
     ref: "MN 35 - Tiểu Kinh Saccaka"
     slug: "mn35-tieu-kinh-saccaka-culasaccaka"
 sources:

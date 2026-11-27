@@ -69,7 +69,7 @@ origin: |
 stories:
   - title: "Đống bọt trên sông Hằng"
     summary: |
-      Ở Ayojjhā bên bờ sông Hằng, Đức Phật chỉ đống bọt nước trôi trên sông: người có mắt nhìn kỹ sẽ thấy nó "trống không, rỗng không, không có lõi cứng" (HT. Thích Minh Châu dịch). Ngài ví sắc như đống bọt, thọ như bong bóng nước mưa, tưởng như ráng nắng giữa trưa cuối mùa hạ, hành như thân cây chuối không lõi, thức như trò ảo thuật.
+      Ở Ayujjhā trên bờ sông Hằng, Đức Phật lấy ví dụ đống bọt nước lớn sông Hằng mang theo: người có mắt nhìn chuyên chú, như lý quán sát thì thấy nó "trống không, rỗng không, không có lõi cứng" (HT. Thích Minh Châu dịch, [SN 22.95](https://suttacentral.net/sn22.95/vi/minh_chau)). Ngài ví sắc như đống bọt, thọ như bong bóng nước khi trời mưa mùa thu, tưởng như ráng mặt trời giữa trưa tháng cuối mùa hạ, hành như cụm cây chuối không có lõi, thức như trò ảo thuật ở ngã tư đường.
     ref: "SN 22.95 - Kinh Bọt Nước"
 sources:
   - kinh: "SN 22.48 - Kinh Các Uẩn"
