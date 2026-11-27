@@ -53,11 +53,11 @@ relatedTerms: ["ngu-can", "pham-tro-dao", "that-giac-chi", "tam-quy", "chanh-nie
 
 | Lực | Pāḷi | Nội dung (AN 5.14) |
 |---|---|---|
-| Tín lực | *saddhā* | tin sự giác ngộ của Như Lai |
-| [Tấn lực](/tra-cuu/chanh-tinh-tan/) | *viriya* | bốn chánh cần |
+| [Tín lực](/tra-cuu/tin-saddha/) | *saddhā* | tin sự giác ngộ của Như Lai |
+| [Tấn lực](/tra-cuu/tinh-tan/) | *viriya* | bốn chánh cần |
 | [Niệm lực](/tra-cuu/chanh-niem/) | *sati* | bốn niệm xứ |
 | [Định lực](/tra-cuu/chanh-dinh/) | *samādhi* | bốn thiền |
-| Tuệ lực | *paññā* | như thật biết bốn Thánh đế |
+| [Tuệ lực](/tra-cuu/tue-panna/) | *paññā* | như thật biết bốn Thánh đế |
 
 ### Ngũ lực trong cái nhìn Đại Thừa
 

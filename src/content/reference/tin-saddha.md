@@ -1,0 +1,51 @@
+---
+term: "Tín"
+aliases: ["Lòng tin", "Tín căn", "Tín lực", "Niềm tin", "tin saddha", "saddhā", "śraddhā", "Faith", "信"]
+seoTitle: "Tín (saddhā) là gì? Lòng tin trong đạo Phật (SN 48.10)"
+seoDescription: "Tín (saddhā) là gì: đặt lòng tin ở sự giác ngộ của Như Lai (SN 48.10); quán tín căn trong bốn chánh tín (SN 48.8); căn và lực đầu tiên trong Ngũ căn, Ngũ lực."
+hanViet: "Tín"
+type: thuat-ngu
+image: "/images/posts/tra-cuu-tin-saddha-hero-v1.webp"
+group: tu-tap
+summary: "Lòng tin đặt nơi sự giác ngộ của Như Lai; căn và lực đứng đầu trong Ngũ căn, Ngũ lực, được trí tuệ kiểm chứng dần."
+posts: []
+related: []
+updated: 2026-11-27
+pali: "saddhā"
+brahmi: "𑀲𑀤𑁆𑀥𑀸"
+sanskrit: "śraddhā"
+devanagari: "श्रद्धा"
+siddham: "𑖫𑖿𑖨𑖟𑖿𑖠𑖯"
+english: "Faith, Confidence"
+han: "信"
+definition: |
+  **Tín** là chữ Hán 信 (Tín), nghĩa là tin, tin cậy. Pāḷi *saddhā*, Sanskrit *śraddhā*. Tiếng Anh: *Faith*, *Confidence*.
+
+  Tín nghĩa là gì trong kinh? Kinh Phân Tích định nghĩa tín căn: vị Thánh đệ tử có lòng tin, "đặt lòng tin ở sự giác ngộ của Như Lai", tức tin Ngài là bậc Ứng Cúng, Chánh Biến Tri… (Tương Ưng Bộ, [SN 48.10](https://suttacentral.net/sn48.10/vi/minh_chau), HT. Thích Minh Châu dịch). Đối tượng của lòng tin là sự giác ngộ, không phải một lời hứa hay phép lạ.
+origin: |
+  Kinh Cần Phải Quán ([SN 48.8](https://suttacentral.net/sn48.8/vi/minh_chau)) chỉ chỗ để xét tín căn: "cần phải quán tín căn trong bốn chánh tín (Phật, Pháp, Tăng, và Giới)" (Tương Ưng Bộ, [SN 48.8](https://suttacentral.net/sn48.8/vi/minh_chau), HT. Thích Minh Châu dịch). Bốn chánh tín này cũng là bốn chi phần của bậc [Dự lưu](/tra-cuu/du-luu/).
+
+  Tín đứng đầu trong [Ngũ căn](/tra-cuu/ngu-can/) và [Ngũ lực](/tra-cuu/ngu-luc/), nhưng không đứng một mình. Kinh Mallikā ([SN 48.52](https://suttacentral.net/sn48.52/vi/minh_chau)) ví tuệ như xà ngang giữ các kèo nhà; lòng tin chỉ vững khi có trí tuệ đỡ. Tín trái với [nghi](/tra-cuu/nghi/), một trong mười kiết sử.
+stories:
+  - title: "Lòng tin sau khi tự thấy"
+    summary: |
+      Tại Āpana, xứ Aṅga, Thế Tôn hỏi Tôn giả Sāriputta: vị Thánh đệ tử hoàn toàn tin tưởng ở Như Lai có thể còn nghi ngờ Như Lai hay lời dạy của Như Lai không. Tôn giả đáp là không, rồi trình bày năm căn nối nhau: người có lòng tin sẽ tinh tấn, có niệm, được định, rồi rõ biết. Đến cuối, lòng thâm tín sanh khởi: "Những pháp này mà trước kia ta từng được nghe, nay ta trú, tự thân chứng đạt những pháp ấy. Nay với trí tuệ, ta thể nhập chúng, ta thấy chúng rõ ràng". Thế Tôn tán thán: "Lành thay, lành thay, này Sāriputta!" ([SN 48.50](https://suttacentral.net/sn48.50/vi/minh_chau), HT. Thích Minh Châu dịch).
+    ref: "SN 48.50 - Kinh Tín, hay Ngôi Chợ"
+sources:
+  - kinh: "SN 48.10 - Kinh Phân Tích"
+    ref: "định nghĩa tín căn"
+    url: "https://suttacentral.net/sn48.10/vi/minh_chau"
+  - kinh: "SN 48.8 - Kinh Cần Phải Quán"
+    ref: "bốn chánh tín"
+    url: "https://suttacentral.net/sn48.8/vi/minh_chau"
+  - kinh: "SN 48.50 - Kinh Tín, hay Ngôi Chợ"
+    ref: "Sāriputta"
+    url: "https://suttacentral.net/sn48.50/vi/minh_chau"
+  - kinh: "SN 48.52 - Kinh Mallikā"
+    ref: "tuệ như xà ngang"
+    url: "https://suttacentral.net/sn48.52/vi/minh_chau"
+relatedTerms: ["ngu-can", "ngu-luc", "tue-panna", "du-luu", "nghi", "tam-bao"]
+---
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

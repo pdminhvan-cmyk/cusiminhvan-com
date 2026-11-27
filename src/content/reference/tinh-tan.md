@@ -1,0 +1,51 @@
+---
+term: "Tinh tấn"
+aliases: ["Tấn", "Tấn căn", "Tấn lực", "Tinh tấn giác chi", "tinh tan", "viriya", "vīrya", "Energy", "Effort", "精進"]
+seoTitle: "Tinh tấn (viriya) là gì? Nỗ lực đúng mức (SN 48.10, AN 6.55)"
+seoDescription: "Tinh tấn (viriya) là gì: nỗ lực kiên trì, không từ bỏ gánh nặng thiện pháp (SN 48.10); dây đàn không quá căng, không quá chùng (AN 6.55); có ở 5 nhóm đạo phẩm."
+hanViet: "Tinh tấn"
+type: thuat-ngu
+image: "/images/posts/tra-cuu-tinh-tan-hero-v1.webp"
+group: tu-tap
+summary: "Sức nỗ lực bền bỉ đoạn ác, làm thiện; có mặt trong năm nhóm của 37 phẩm trợ đạo, cần giữ ở mức quân bình."
+posts: []
+related: []
+updated: 2026-11-27
+pali: "viriya"
+brahmi: "𑀯𑀺𑀭𑀺𑀬"
+sanskrit: "vīrya"
+devanagari: "वीर्य"
+siddham: "𑖪𑖱𑖨𑖿𑖧"
+english: "Energy, Effort"
+han: "精進"
+definition: |
+  **Tinh tấn** là chữ Hán 精進 (Tinh tấn): *tinh* là thuần, chuyên; *tấn* là tiến tới. Pāḷi *viriya*, Sanskrit *vīrya*. Tiếng Anh: *Energy*, *Effort*.
+
+  Tinh tấn nghĩa là gì? Kinh Phân Tích nói về tấn căn: vị Thánh đệ tử sống tinh cần, đoạn trừ pháp bất thiện, làm đầy đủ thiện pháp, "với nỗ lực kiên trì, tinh tấn, không có từ bỏ gánh nặng đối với thiện pháp" (Tương Ưng Bộ, [SN 48.10](https://suttacentral.net/sn48.10/vi/minh_chau), HT. Thích Minh Châu dịch). Nội dung cụ thể là bốn chánh cần.
+origin: |
+  Trong [37 phẩm trợ đạo](/tra-cuu/pham-tro-dao/), tinh tấn có mặt ở năm nhóm: [chánh tinh tấn](/tra-cuu/chanh-tinh-tan/) của Bát chánh đạo, [Tứ chánh cần](/tra-cuu/tu-chanh-can/), [tinh tấn như ý túc](/tra-cuu/tan-nhu-y-tuc/), tấn căn và tấn lực ([Ngũ căn](/tra-cuu/ngu-can/), [Ngũ lực](/tra-cuu/ngu-luc/)), và tinh tấn giác chi trong [Thất giác chi](/tra-cuu/that-giac-chi/).
+
+  Kinh Lửa ([SN 46.53](https://suttacentral.net/sn46.53/vi/minh_chau)) cho biết lúc nào nên dùng tinh tấn: khi tâm thụ động thì "phải thời là tu tập tinh tấn giác chi", như nhóm lửa nhỏ bằng củi khô; khi tâm dao động thì không phải thời (Tương Ưng Bộ, [SN 46.53](https://suttacentral.net/sn46.53/vi/minh_chau), HT. Thích Minh Châu dịch). Tinh tấn vì vậy không phải càng nhiều càng tốt.
+stories:
+  - title: "Dây đàn của Tôn giả Soṇa"
+    summary: |
+      Tôn giả Soṇa ở rừng Sīta, gần Vương Xá, sống tinh cần mà tâm chưa giải thoát khỏi các lậu hoặc, nên nghĩ đến chuyện hoàn tục. Thế Tôn đến hỏi: khi còn tại gia, thầy giỏi đàn tỳ-bà; dây quá căng hay quá trùng thì đàn có phát âm được không? Soṇa thưa không; chỉ khi dây vặn đúng mức trung bình thì đàn mới dùng được. Thế Tôn dạy: "khi tinh cần tinh tấn quá căng thẳng, thời đưa đến dao động; khi tinh cần tinh tấn quá thụ động, thời đưa đến biếng nhác". Soṇa an trú tinh tấn một cách bình đẳng, không bao lâu chứng A-la-hán (Tăng Chi Bộ, [AN 6.55](https://suttacentral.net/an6.55/vi/minh_chau), HT. Thích Minh Châu dịch).
+    ref: "AN 6.55 - Kinh Sona"
+sources:
+  - kinh: "SN 48.10 - Kinh Phân Tích"
+    ref: "định nghĩa tấn căn"
+    url: "https://suttacentral.net/sn48.10/vi/minh_chau"
+  - kinh: "AN 6.55 - Kinh Sona"
+    ref: "ví dụ dây đàn"
+    url: "https://suttacentral.net/an6.55/vi/minh_chau"
+  - kinh: "SN 46.53 - Kinh Lửa"
+    ref: "lúc nào nên tu tinh tấn"
+    url: "https://suttacentral.net/sn46.53/vi/minh_chau"
+  - kinh: "SN 46.51 - Kinh Món Ăn"
+    ref: "món ăn cho tinh tấn giác chi"
+    url: "https://suttacentral.net/sn46.51/vi/minh_chau"
+relatedTerms: ["chanh-tinh-tan", "tu-chanh-can", "tan-nhu-y-tuc", "ngu-can", "that-giac-chi"]
+---
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
