@@ -1,6 +1,7 @@
 ---
 term: "Tứ đại (địa – thủy – hỏa – phong)"
 type: thuat-ngu
+group: than-tam
 summary: "Bốn yếu tố lớn của sắc pháp: đất, nước, lửa, gió."
 posts:
   - slug: "sa1249-kinh-chan-bo"

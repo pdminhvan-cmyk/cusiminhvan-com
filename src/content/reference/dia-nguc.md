@@ -1,6 +1,7 @@
 ---
 term: "Địa ngục (niraya)"
 type: "thuat-ngu"
+group: nghiep-coi
 aliases: ["niraya", "Đại địa ngục", "mahāniraya", "cõi địa ngục"]
 summary: "Cảnh giới khổ nhất trong các đọa xứ, nơi chúng sanh thọ quả ác nghiệp cho đến khi nghiệp lực tiêu trừ; Đại địa ngục bốn góc bốn cửa, tường sắt nền sắt cháy đỏ."
 posts:

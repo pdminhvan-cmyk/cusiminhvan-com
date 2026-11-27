@@ -1,6 +1,7 @@
 ---
 term: "Hoàn tục (hīnāyāvatta)"
 type: thuat-ngu
+group: tang-doan
 aliases: ["hīnāyāvatta", "từ bỏ học tập", "trở về đời sống thấp kém"]
 summary: "Việc một vị xuất gia từ bỏ học giới, trở lại đời sống tại gia; trong MN67 là hậu quả của bốn điều đáng sợ hãi."
 posts:

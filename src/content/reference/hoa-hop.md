@@ -1,6 +1,7 @@
 ---
 term: "Hòa hợp (samagga)"
 type: thuat-ngu
+group: tang-doan
 summary: "Sống hòa hợp, hoan hỷ, không tranh cãi, 'như nước với sữa' — nền tảng đời sống Tăng đoàn."
 posts:
   - slug: "ma196-kinh-chau-na-chu-na-kinh"

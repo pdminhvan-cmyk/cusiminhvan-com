@@ -1,6 +1,7 @@
 ---
 term: "Thiên sứ (devadūta)"
 type: thuat-ngu
+group: nghiep-coi
 aliases: ["devadūta", "sứ giả cõi trời", "sứ giả thần chết"]
 summary: "Hình ảnh 'sứ giả' cảnh tỉnh con người về già - bệnh - chết. Trong MN83, sợi tóc bạc là thiên sứ báo tuổi già; Chú giải giải 'deva' ở đây là thần chết (maccu)."
 posts:

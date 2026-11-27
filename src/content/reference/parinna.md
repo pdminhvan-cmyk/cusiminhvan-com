@@ -1,6 +1,7 @@
 ---
 term: "Liễu tri (pariññā)"
 type: thuat-ngu
+group: tu-tap
 summary: "Sự thấu hiểu trọn vẹn một pháp đến mức không còn nghĩ tưởng, chấp thủ."
 posts:
   - slug: "ma99-kinh-kho-uan-kho-uan-kinh"

@@ -1,6 +1,7 @@
 ---
 term: "Năm uẩn (sắc, thọ, tưởng, hành, thức)"
 type: thuat-ngu
+group: than-tam
 summary: "Năm nhóm làm nên con người theo cách phân tích của kinh: sắc, thọ, tưởng, hành, thức — tất cả đều được quán 'không phải của ta, không phải là ta, không phải tự ngã của ta'."
 posts:
   - slug: "bat-nha-tam-kinh-t251"

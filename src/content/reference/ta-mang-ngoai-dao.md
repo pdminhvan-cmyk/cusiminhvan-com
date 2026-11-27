@@ -1,6 +1,7 @@
 ---
 term: "Tà mạng ngoại đạo (Ājīvaka)"
 type: thuat-ngu
+group: tang-doan
 aliases: ["ājīvaka", "ajivaka", "tà mạng ngoại đạo", "tà mệnh ngoại đạo"]
 summary: "Một giáo phái khổ hạnh lang thang thời Đức Phật, do Makkhali Gosāla cầm đầu, chủ trương định mệnh (niyati) và phủ nhận tác dụng của nghiệp."
 posts:

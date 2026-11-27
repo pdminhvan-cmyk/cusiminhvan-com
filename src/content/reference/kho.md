@@ -1,6 +1,7 @@
 ---
 term: "Khổ (dukkha)"
 type: thuat-ngu
+group: nen-tang
 summary: "Sự bất toại nguyện, khổ đau vốn có trong đời sống do tham ái và bám chấp."
 posts:
   - slug: "sa58-kinh-am-can"

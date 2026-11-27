@@ -1,6 +1,7 @@
 ---
 term: "Pháp môn (pariyāya)"
 type: thuat-ngu
+group: nen-tang
 aliases: ["pháp môn", "pariyāya", "tùy pháp môn"]
 summary: "Một cách trình bày, một phương diện để nói về pháp; cùng một sự thật có thể được nói theo nhiều pháp môn mà không mâu thuẫn."
 posts:

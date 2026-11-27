@@ -1,6 +1,7 @@
 ---
 term: "Bất động (āneñja)"
 type: thuat-ngu
+group: tu-tap
 aliases: ["bất động", "āneñja", "anenja", "aneñja", "bất động thiền"]
 summary: "Āneñja = 'không lay động' — trạng thái định vững chắc từ Tứ thiền và các tầng vô sắc đầu; MN106 nêu ba hành đạo thuận lợi cho Bất động."
 posts:

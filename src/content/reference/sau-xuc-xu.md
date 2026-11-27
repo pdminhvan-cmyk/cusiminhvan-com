@@ -1,6 +1,7 @@
 ---
 term: "Sáu xúc xứ (channaṁ phassāyatanānaṁ)"
 type: thuat-ngu
+group: than-tam
 aliases: ["sáu xúc xứ", "lục xúc xứ", "phassāyatana", "sáu xứ xúc chạm", "channaṁ phassāyatanānaṁ"]
 summary: "Sáu cửa tiếp xúc giữa căn và trần (mắt, tai, mũi, lưỡi, thân, ý); liễu tri tập khởi – đoạn diệt – vị ngọt – nguy hiểm – xuất ly của chúng là chỗ Như Lai chỉ ra giải thoát không chấp thủ."
 posts:

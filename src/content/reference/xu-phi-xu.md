@@ -1,6 +1,7 @@
 ---
 term: "Xứ phi xứ (ṭhānāṭhāna)"
 type: "thuat-ngu"
+group: nghiep-coi
 aliases: ["ṭhānāṭhāna", "thanathana", "thị xứ phi xứ", "có thể và không thể", "possible and impossible"]
 summary: "Cái có thể xảy ra và cái không thể xảy ra; MN115 kê các điều không thể (28 điều theo cách đếm của Anālayo), như người thành tựu chánh kiến xem một hành là thường, hay ác hành cho quả khả ái."
 posts:

@@ -1,6 +1,7 @@
 ---
 term: "Nhất Dạ Hiền Giả (bhaddekaratta)"
 type: thuat-ngu
+group: tu-tap
 aliases: ["nhất dạ hiền giả", "nhứt dạ hiền giả", "bhaddekaratta", "bhaddekaratta sutta", "một đêm an lành", "one fine night"]
 summary: "Bài kệ cốt tủy dạy sống trọn vẹn tỉnh giác: không truy tìm quá khứ, không ước vọng tương lai, chỉ tuệ quán pháp hiện tại; là lõi chung của nhóm kinh MN131–134."
 posts:

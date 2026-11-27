@@ -1,6 +1,7 @@
 ---
 term: "A-la-hán (arahant / khīṇāsava)"
 type: thuat-ngu
+group: qua-vi
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
   - slug: "a-di-da-01-cuc-lac-t366"

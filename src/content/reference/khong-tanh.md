@@ -1,6 +1,7 @@
 ---
 term: "Không tánh (suññatā)"
 type: thuat-ngu
+group: nen-tang
 aliases: ["không tánh", "suññatā", "sunnata", "tánh không", "an trú không", "suññatāvihāra"]
 summary: "'Không' theo nghĩa thấy đúng như thật: cái gì không có thì nhận là không, cái còn lại thì nhận là có — không phải hư vô. MN121 dạy cách đi dần vào Không."
 posts:

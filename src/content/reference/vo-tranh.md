@@ -1,6 +1,7 @@
 ---
 term: "Vô tránh (araṇa)"
 type: thuat-ngu
+group: tang-doan
 aliases: ["vô tránh", "hữu tránh", "araṇa", "saraṇa", "araṇavibhaṅga", "vô tranh"]
 summary: "Araṇa — không tranh chấp, không bụi phiền não; đối lại là saraṇa (hữu tránh). Chủ đề của Kinh Vô Tránh Phân Biệt (MN139), nơi Đức Phật xếp mười chín pháp thành hữu tránh và vô tránh."
 posts:

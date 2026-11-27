@@ -1,6 +1,7 @@
 ---
 term: "Niết-bàn (nibbāna)"
 type: thuat-ngu
+group: nen-tang
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
   - slug: "di-giao-loi-day-cuoi-t389"

@@ -1,6 +1,7 @@
 ---
 term: "Vị ngọt – nguy hiểm – xuất ly (assāda – ādīnava – nissaraṇa)"
 type: thuat-ngu
+group: nen-tang
 summary: "Bộ ba cách nhìn như thật mà Đức Phật dùng để xét các dục, các sắc và các cảm thọ: thấy vị ngọt (cái vui có thật), thấy nguy hiểm (mặt trái, sự biến hoại) và thấy lối ra (điều phục, đoạn trừ dục tham)."
 posts:
   - slug: "ma103-kinh-su-tu-hong-su-tu-hong-kinh"

@@ -1,6 +1,7 @@
 ---
 term: "Điều ngự địa (dantabhūmi)"
 type: thuat-ngu
+group: tu-tap
 aliases: ["dantabhūmi", "điều phục địa", "cảnh giới của bậc đã điều phục", "調御地"]
 summary: "Dantabhūmi (danta: đã được điều phục/thuần + bhūmi: đất, địa vị, cảnh giới) — 'điều phục địa', cảnh giới mà một con thú hay một con người khéo điều phục đạt tới. Là tên và ẩn dụ trung tâm của MN125."
 posts:

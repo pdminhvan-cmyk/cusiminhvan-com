@@ -1,6 +1,7 @@
 ---
 term: "Hy hữu vị tằng hữu (acchariya-abbhuta)"
 type: thuat-ngu
+group: qua-vi
 aliases: ["acchariya abbhuta", "acchariyabbhuta", "pháp hy hữu", "pháp vị tằng hữu"]
 summary: "Hai tiếng Pāḷi acchariya (hy hữu, kỳ diệu) và abbhuta (vị tằng hữu, chưa từng có) — lời tán thán điều phi thường đáng kinh ngạc."
 posts:

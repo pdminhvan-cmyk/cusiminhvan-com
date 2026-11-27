@@ -1,6 +1,7 @@
 ---
 term: "Bố-tát (uposatha)"
 type: thuat-ngu
+group: tu-tap
 aliases: ["uposatha", "bố-tát", "trai giới", "bát quan trai giới", "ngày trai"]
 summary: "Ngày trai giới định kỳ (14, 15 và mồng 8 mỗi nửa tháng) để giữ giới và tu tập. Trong MN83, các vua dòng Maghadeva đều 'hành trì lễ Uposatha' như dấu hiệu của bậc pháp vương."
 posts:

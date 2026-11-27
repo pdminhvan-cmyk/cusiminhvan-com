@@ -1,6 +1,7 @@
 ---
 term: "Tiếng rống sư tử (sīhanāda)"
 type: thuat-ngu
+group: qua-vi
 aliases: ["sīhanāda", "sư tử hống", "tiếng rống con sư tử"]
 summary: "Lối nói chỉ lời tuyên bố mạnh mẽ, dứt khoát và không chút sợ hãi của Đức Phật hay bậc Thánh đệ tử."
 posts:

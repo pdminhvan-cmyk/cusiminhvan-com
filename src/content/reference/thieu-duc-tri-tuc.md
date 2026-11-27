@@ -1,6 +1,7 @@
 ---
 term: "Thiểu dục tri túc"
 type: thuat-ngu
+group: tu-tap
 summary: "Ít ham muốn và biết đủ — nếp sống giản dị giúp tâm an, giảm khổ."
 posts:
   - slug: "phap-hoa-28-pham-pho-hien-khuyen-phat-t262"

@@ -1,6 +1,7 @@
 ---
 term: "Chánh kiến (sammādiṭṭhi)"
 type: thuat-ngu
+group: tu-tap
 aliases: ["Chánh kiến", "sammādiṭṭhi", "正見"]
 summary: "Chi thứ nhất của Bát Chánh Đạo: cái thấy đúng — biết tà là tà, chánh là chánh; trong MN117 là chi “đi hàng đầu” của cả con đường."
 posts:

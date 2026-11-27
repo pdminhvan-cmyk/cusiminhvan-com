@@ -1,6 +1,7 @@
 ---
 term: "Bát-nhã (Prajñā)"
 type: thuat-ngu
+group: dai-thua
 aliases: ["Prajñā","Paññā","般若","trí tuệ","Bát nhã"]
 summary: "Phiên âm Hán của Sanskrit prajñā (Pāḷi paññā) — trí tuệ thấy rõ thực tướng các pháp; trong Đại Thừa là “Bát-nhã Ba-la-mật”, trí tuệ đưa qua bờ bên kia, trung tâm của hệ kinh Bát-nhã."
 posts:

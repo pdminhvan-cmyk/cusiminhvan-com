@@ -1,6 +1,7 @@
 ---
 term: "Vô sở hữu xứ (ākiñcaññāyatana)"
 type: thuat-ngu
+group: tu-tap
 aliases: ["vô sở hữu xứ", "ākiñcaññāyatana", "akincannayatana", "vô sở hữu"]
 summary: "Tầng thiền vô sắc thứ ba — 'không có gì cả'; MN106 nêu ba hành đạo thuận lợi đưa đến Vô sở hữu xứ."
 posts:

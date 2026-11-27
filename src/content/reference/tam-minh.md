@@ -1,6 +1,7 @@
 ---
 term: "Ba minh (tevijjā)"
 type: thuat-ngu
+group: qua-vi
 aliases: ["tam minh", "tevijjā", "三明"]
 summary: "Ba trí chứng được trong đêm thành đạo: Túc mạng minh, Thiên nhãn minh (sanh tử trí) và Lậu tận minh."
 posts:

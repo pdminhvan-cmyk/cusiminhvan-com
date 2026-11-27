@@ -1,6 +1,7 @@
 ---
 term: "Ba mươi hai Đại nhân tướng"
 type: "thuat-ngu"
+group: qua-vi
 aliases: ["Đại nhân tướng", "32 tướng tốt", "dvattiṁsa mahāpurisalakkhaṇa"]
 summary: "Ba mươi hai tướng của bậc Đại nhân theo tướng pháp Bà-la-môn; ai đủ thì làm Chuyển luân Thánh vương hoặc thành Phật."
 posts:

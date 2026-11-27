@@ -1,6 +1,7 @@
 ---
 term: "Tự thân (sakkāya)"
 type: thuat-ngu
+group: than-tam
 aliases: ["tự thân", "sakkāya", "sakkaya", "hữu thân"]
 summary: "Chính là năm thủ uẩn; MN44 soi tự thân qua bốn góc tập khởi–diệt–đạo, đúng khuôn Tứ Diệu Đế."
 posts:

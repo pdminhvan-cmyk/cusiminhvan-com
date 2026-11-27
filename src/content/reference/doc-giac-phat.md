@@ -1,6 +1,7 @@
 ---
 term: "Độc Giác Phật (Paccekabuddha)"
 type: thuat-ngu
+group: qua-vi
 aliases: ["Paccekabuddha", "Bích Chi Phật", "Duyên Giác"]
 summary: "Bậc tự mình giác ngộ Bốn Thánh đế, không nhờ thầy và vào thời không có giáo pháp của một vị Chánh Đẳng Giác; nhưng không lập giáo đoàn, không chuyển pháp luân rộng rãi."
 posts:

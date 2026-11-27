@@ -1,6 +1,6 @@
 import { getCollection } from 'astro:content';
 import { site, categories } from '../config';
-import { GROUPS } from '../lib/glossary';
+import { GROUPS, TERM_GROUPS } from '../lib/glossary';
 import { groupDaiThua } from '../lib/daithua';
 
 export async function GET() {
@@ -32,6 +32,9 @@ export async function GET() {
   }
   for (const g of GROUPS.filter((g) => refs.some((r) => g.types.includes(r.data.type) || (r.data.types || []).some((t) => g.types.includes(t))))) {
     urls.push({ loc: `${site.url}/tra-cuu/nhom/${g.slug}/`, priority: '0.6', lastmod: now });
+  }
+  for (const g of TERM_GROUPS.filter((g) => refs.some((r) => r.data.group === g.slug))) {
+    urls.push({ loc: `${site.url}/tra-cuu/giao-ly/${g.slug}/`, priority: '0.6', lastmod: now });
   }
   // trang tra cuu (reference)
   for (const r of refs) {

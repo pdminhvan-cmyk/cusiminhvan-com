@@ -1,6 +1,7 @@
 ---
 term: "Bậc chân nhân (sappurisa) và người bất chánh (asappurisa)"
 type: thuat-ngu
+group: qua-vi
 aliases: ["sappurisa", "asappurisa", "bậc chân nhân", "người chơn chánh", "người bất chánh"]
 summary: "Sappurisa: người chơn chánh/bậc chân nhân; asappurisa: người bất chánh. MN110 định nghĩa hai hạng qua đúng tám phương diện giống nhau (pháp nền, bạn hữu, suy tư, tư lường, lời nói, việc làm, kiến, bố thí)."
 posts:

@@ -1,6 +1,7 @@
 ---
 term: "Mười nghiệp đạo (thập thiện / thập ác)"
 type: thuat-ngu
+group: nghiep-coi
 aliases: ["Mười nghiệp đạo", "Thập thiện nghiệp đạo", "Thập thiện", "Thập ác", "kammapatha", "dasa kusalakammapatha"]
 summary: "Mười việc nơi thân (3), lời (4), ý (3): làm phía bất thiện dẫn xuống cõi dữ, giữ phía thiện mở đường lên cõi lành; trình bày chi tiết trong MN41 Kinh Sāleyyaka."
 posts:

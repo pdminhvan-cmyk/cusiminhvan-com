@@ -1,6 +1,7 @@
 ---
 term: "Tăng-già (Saṅgha) — Tăng đoàn"
 type: thuat-ngu
+group: tang-doan
 summary: "Đoàn thể đệ tử xuất gia của Đức Phật, ngôi thứ ba trong Tam bảo; bản chất là thanh tịnh và hòa hợp."
 posts:
   - slug: "sa1249-kinh-chan-bo"

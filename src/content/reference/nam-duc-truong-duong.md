@@ -1,6 +1,7 @@
 ---
 term: "Năm dục trưởng dưỡng (pañca kāmaguṇā)"
 type: thuat-ngu
+group: phien-nao
 aliases: ["pañca kāmaguṇā", "năm dục", "kāmaguṇa", "năm loại dục lạc"]
 summary: "Năm đối tượng của dục lạc qua năm giác quan (sắc, thanh, hương, vị, xúc); trong MN67 là ý nghĩa của 'sợ hãi về nước xoáy'."
 posts:

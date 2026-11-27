@@ -1,6 +1,7 @@
 ---
 term: "Chủ nhân của nghiệp (kammassaka)"
 type: thuat-ngu
+group: nghiep-coi
 summary: "Nguyên lý: chúng sinh sở hữu và thừa tự chính nghiệp mình tạo."
 posts:
   - slug: "mn135-tieu-kinh-nghiep-phan-biet"

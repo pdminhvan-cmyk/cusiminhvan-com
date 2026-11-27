@@ -1,6 +1,7 @@
 ---
 term: "Lục hòa (sáu pháp hòa kính)"
 type: thuat-ngu
+group: tang-doan
 summary: "Sáu pháp cần ghi nhớ giúp Tăng đoàn hòa hợp: thân, khẩu, ý từ hòa; lợi hòa; giới hòa; kiến hòa."
 posts:
   - slug: "ma196-kinh-chau-na-chu-na-kinh"

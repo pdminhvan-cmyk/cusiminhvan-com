@@ -15,3 +15,15 @@ export const GROUPS = [
   { slug: 'tac-pham', label: 'Tác phẩm & tác giả', icon: '📚', types: ['tac-pham', 'tac-gia'], desc: 'Tác phẩm, tác giả Phật học' },
   { slug: 'thoi-diem', label: 'Thời điểm', icon: '🕰️', types: ['thoi-diem'], desc: 'Mốc thời điểm lịch sử' },
 ];
+
+// Nhóm con của Giáo lý: /tra-cuu/giao-ly/<slug>/ (trường group trong frontmatter)
+export const TERM_GROUPS = [
+  { slug: 'nen-tang', label: 'Nền tảng', desc: 'Tứ Đế, Duyên khởi, Tam tướng, Niết-bàn' },
+  { slug: 'than-tam', label: 'Thân tâm', desc: 'Uẩn, xứ, giới, thọ, tưởng' },
+  { slug: 'phien-nao', label: 'Phiền não & tà kiến', desc: 'Lậu hoặc, kiết sử, triền cái, chấp thủ, tà kiến' },
+  { slug: 'nghiep-coi', label: 'Nghiệp & cõi tái sinh', desc: 'Nghiệp, nghiệp đạo, các cõi tái sinh' },
+  { slug: 'tu-tap', label: 'Tu tập giới – định – tuệ', desc: 'Bát Chánh Đạo, niệm xứ, thiền, phạm trú' },
+  { slug: 'qua-vi', label: 'Quả vị & bậc thánh', desc: 'Bốn quả thánh, phàm phu, Như Lai lực' },
+  { slug: 'tang-doan', label: 'Tăng đoàn & xã hội', desc: 'Tam bảo, Tăng-già, hòa hợp, giai cấp' },
+  { slug: 'dai-thua', label: 'Đại Thừa', desc: 'Thuật ngữ Đại Thừa: Bồ-tát, Bát-nhã' },
+];

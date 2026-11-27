@@ -1,6 +1,7 @@
 ---
 term: "Kiêu mạn, tăng thượng mạn (māna)"
 type: "thuat-ngu"
+group: phien-nao
 summary: "Tâm tự cao, so mình hơn người; trong MN135 là nhân sinh vào gia đình hạ liệt, trong MA170 là lý do ông Đô-đề tái sinh làm chó."
 posts:
   - slug: "sa58-kinh-am-can"

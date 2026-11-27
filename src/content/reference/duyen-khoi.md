@@ -1,6 +1,7 @@
 ---
 term: "Duyên khởi"
 type: thuat-ngu
+group: nen-tang
 summary: "Nguyên lý mọi sự vật phát sinh do các điều kiện (nhân duyên) tương tác; cái này có nên cái kia có."
 posts:
   - slug: "phap-hoa-07-pham-hoa-thanh-du-t262"

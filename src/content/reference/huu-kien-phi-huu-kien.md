@@ -1,6 +1,7 @@
 ---
 term: "Hữu kiến & phi hữu kiến (bhavadiṭṭhi / vibhavadiṭṭhi)"
 type: thuat-ngu
+group: phien-nao
 aliases: ["bhavadiṭṭhi", "vibhavadiṭṭhi", "hữu kiến", "phi hữu kiến", "thường kiến", "đoạn kiến"]
 summary: "Hai thái cực tà kiến: hữu kiến (thường hằng) và phi hữu kiến (đoạn diệt); chấp một bên thì chống đối bên kia."
 posts:

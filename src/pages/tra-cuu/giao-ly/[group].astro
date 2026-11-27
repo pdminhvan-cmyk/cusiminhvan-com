@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Glossary from '../../../components/Glossary.astro';
+import { TERM_GROUPS } from '../../../lib/glossary';
+export function getStaticPaths() {
+  return TERM_GROUPS.map((g) => ({ params: { group: g.slug }, props: { g } }));
+}
+const { g } = Astro.props;
+---
+<BaseLayout title={`${g.label} - Giáo lý - Tra cứu`} description={`Thuật ngữ giáo lý nhóm ${g.label}: ${g.desc} - tra cứu Phật học trên cusiminhvan.com.`}>
+  <section class="section container" style="max-width:860px">
+    <div class="section-head">
+      <div class="eyebrow"><a href="/tra-cuu/">Tra cứu</a> › <a href="/tra-cuu/nhom/thuat-ngu/">Giáo lý</a></div>
+      <h2>{g.label}</h2>
+      <p class="sub">{g.desc}</p>
+    </div>
+    <Glossary only={['thuat-ngu']} current="thuat-ngu" termGroup={g.slug} />
+  </section>
+</BaseLayout>

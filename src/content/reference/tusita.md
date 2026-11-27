@@ -1,6 +1,7 @@
 ---
 term: "Cõi Tusita (Đâu-suất)"
 type: thuat-ngu
+group: nghiep-coi
 aliases: ["Tusita", "Đâu-suất", "Đâu-suất thiên"]
 summary: "Một cõi trời thuộc Dục giới; nơi ông Cấp Cô Độc tái sinh sau khi mệnh chung (MN143)."
 posts:

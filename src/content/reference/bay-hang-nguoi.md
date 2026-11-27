@@ -1,6 +1,7 @@
 ---
 term: "Bảy hạng người (satta puggalā)"
 type: thuat-ngu
+group: qua-vi
 aliases: ["satta puggala", "bảy hạng người", "bảy bậc"]
 summary: "Bảy hạng người tu hành mà Đức Phật nêu trong MN70: câu phần giải thoát, tuệ giải thoát, thân chứng, kiến đáo, tín giải thoát, tùy pháp hành, tùy tín hành — phân theo việc có thân chứng thiền vô sắc, mức đoạn lậu hoặc, và tín/tuệ."
 posts:

@@ -1,6 +1,7 @@
 ---
 term: "Trung đạo (majjhimā paṭipadā)"
 type: thuat-ngu
+group: nen-tang
 aliases: ["Trung đạo", "majjhimā paṭipadā", "中道"]
 summary: "Con đường tránh hai cực đoan — đắm say dục lạc và hành hạ thân xác (khổ hạnh) — mà Đức Phật khám phá trước đêm thành đạo; cụ thể hóa thành Bát chánh đạo."
 posts:

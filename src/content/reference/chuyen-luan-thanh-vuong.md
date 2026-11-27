@@ -1,6 +1,7 @@
 ---
 term: "Chuyển luân Thánh vương (cakkavatti)"
 type: "thuat-ngu"
+group: tang-doan
 aliases: ["Chuyển Luân Vương", "cakkavatti", "Chuyển luân Thánh vương"]
 summary: "Vị vua lý tưởng cai trị bằng Chánh pháp, đủ bảy món báu; một trong hai con đường của bậc có đủ ba mươi hai Đại nhân tướng."
 posts:

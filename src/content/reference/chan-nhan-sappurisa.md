@@ -1,6 +1,7 @@
 ---
 term: "Chân nhân (sappurisa)"
 type: "thuat-ngu"
+group: qua-vi
 aliases: ["sappurisa", "bậc chân nhân", "pháp chân nhân", "phi chân nhân", "asappurisa"]
 summary: "Bậc chân chính — người tốt thật. MN113 đối lập pháp chân nhân (sappurisadhamma) với pháp phi chân nhân (asappurisadhamma) qua một dấu hiệu: có lấy ưu điểm của mình ra khen mình chê người hay không."
 posts:

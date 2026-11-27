@@ -1,6 +1,7 @@
 ---
 term: "Tưởng tri (saññā)"
 type: thuat-ngu
+group: than-tam
 summary: "Sự nhận biết/gán nhãn đối tượng (\"đất là đất\"); một trong năm uẩn."
 posts:
   - slug: "sa58-kinh-am-can"

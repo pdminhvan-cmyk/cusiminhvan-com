@@ -1,6 +1,7 @@
 ---
 term: "Sáu mươi hai tà kiến (Kinh Phạm Võng)"
 type: thuat-ngu
+group: phien-nao
 aliases: ["62 tà kiến", "sáu mươi hai tà kiến", "Phạm Võng", "Brahmajāla", "lưới Phạm thiên", "dvāsaṭṭhi diṭṭhiyo"]
 summary: "Toàn bộ các quan điểm suy đoán về tự ngã và thế giới, gom thành sáu mươi hai loại trong Kinh Phạm Võng (DN1): mười tám luận chấp về quá khứ và bốn mươi bốn về tương lai."
 posts:
