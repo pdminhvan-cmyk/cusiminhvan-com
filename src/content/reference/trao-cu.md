@@ -41,5 +41,7 @@ relatedTerms: ["kiet-su", "nam-trien-cai", "a-la-han", "kieu-man", "vo-minh"]
 
 Luận Đại Thừa xếp trạo cử vào các tùy phiền não. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
 
+**Phân biệt.** Trạo cử trong năm triền cái đi chung với hối quá: xem [Trạo hối](/tra-cuu/trao-hoi/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

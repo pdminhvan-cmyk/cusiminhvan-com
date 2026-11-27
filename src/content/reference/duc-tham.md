@@ -46,5 +46,7 @@ relatedTerms: ["kiet-su", "san", "bat-lai", "nam-trien-cai", "ai-tanha"]
 
 Đại Thừa xếp tham vào sáu phiền não căn bản. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
 
+**Liên quan.** Ở vai trò chướng ngại thiền định: xem [Tham dục cái](/tra-cuu/duc-trien-cai/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

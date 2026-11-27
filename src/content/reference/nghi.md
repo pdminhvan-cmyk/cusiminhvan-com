@@ -53,5 +53,7 @@ relatedTerms: ["kiet-su", "than-kien", "gioi-cam-thu", "du-luu", "nam-trien-cai"
 
 Luận Đại Thừa xếp nghi vào sáu phiền não căn bản. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
 
+**Trong Năm triền cái.** Nghi cũng là triền cái thứ năm; xem [Năm triền cái](/tra-cuu/nam-trien-cai/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
