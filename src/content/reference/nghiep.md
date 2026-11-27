@@ -2,7 +2,7 @@
 term: "Nghiệp"
 aliases: ["Nghiệp (kamma)", "kamma", "karma", "karman", "Karma", "業"]
 seoTitle: "Nghiệp (kamma) là gì? Nghĩa theo kinh Nikāya"
-seoDescription: "Nghiệp (kamma) là gì: "suy tư (cetanā) là nghiệp" (AN 6.63), chúng sanh là chủ nhân của nghiệp, thừa tự của nghiệp (MN 135); vì sao người sinh ra khác nhau."
+seoDescription: "Nghiệp (kamma) là gì: suy tư (cetanā) là nghiệp (AN 6.63), chúng sanh là chủ nhân của nghiệp, thừa tự của nghiệp (MN 135); vì sao người sinh ra khác nhau."
 hanViet: "Nghiệp"
 type: thuat-ngu
 image: "/images/posts/tra-cuu-nghiep-hero-v1.webp"
