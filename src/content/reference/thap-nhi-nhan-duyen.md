@@ -62,9 +62,9 @@ relatedTerms: ["duyen-khoi", "vo-minh", "ai-tanha", "tho-vedana", "tu-dieu-de"]
 | 7 | [Thọ](/tra-cuu/tho-vedana/) | *vedanā* | sáu thọ do sáu xúc sanh |
 | 8 | [Ái](/tra-cuu/ai-tanha/) | *taṇhā* | sáu ái: sắc, thanh, hương, vị, xúc, pháp |
 | 9 | [Thủ](/tra-cuu/thu-upadana/) | *upādāna* | bốn thủ: dục, kiến, giới cấm, ngã luận |
-| 10 | Hữu | *bhava* | ba hữu: dục hữu, sắc hữu, vô sắc hữu |
-| 11 | Sanh | *jāti* | sanh, sự xuất hiện các uẩn |
-| 12 | Lão tử | *jarāmaraṇa* | già yếu và chết, các uẩn hư hoại |
+| 10 | [Hữu](/tra-cuu/huu-bhava/) | *bhava* | ba hữu: dục hữu, sắc hữu, vô sắc hữu |
+| 11 | [Sanh](/tra-cuu/sanh-jati/) | *jāti* | sanh, sự xuất hiện các uẩn |
+| 12 | [Lão tử](/tra-cuu/lao-tu/) | *jarāmaraṇa* | già yếu và chết, các uẩn hư hoại |
 
 ### Thập nhị nhân duyên trong cái nhìn Đại Thừa
 
