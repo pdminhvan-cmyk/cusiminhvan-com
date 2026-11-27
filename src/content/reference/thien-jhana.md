@@ -1,8 +1,13 @@
 ---
 term: "Thiền (jhāna)"
+aliases: ["Thiền", "Thiền-na", "Tứ thiền", "Bốn thiền", "Thiền định", "jhana", "thien", "Jhāna absorption", "jhāna", "dhyāna", "Meditative Absorption", "禪那"]
+seoTitle: "Thiền (jhāna) là gì? Bốn tầng thiền theo DN 2, MN 111"
+seoDescription: "Thiền (jhāna) là gì: bốn tầng định lắng dần tầm tứ, hỷ, lạc đến xả niệm thanh tịnh; bốn ví dụ bột tắm, hồ nước, sen, vải trắng (DN 2, MN 39, MN 111)."
+hanViet: "Thiền-na"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-thien-jhana-hero-v1.webp"
 group: tu-tap
-summary: "Các tầng định sâu: từ Thiền thứ nhất (có tầm có tứ, hỷ lạc do ly dục sanh) đến Thiền thứ tư (xả niệm thanh tịnh)."
+summary: "Bốn tầng định sâu: sơ thiền có tầm có tứ, rồi lần lượt lắng tầm tứ, ly hỷ, xả lạc, đến thiền thứ tư xả niệm thanh tịnh."
 posts:
   - slug: "sa1042-kinh-be-la-ma"
     title: "SA1042 - Kinh Bề-la-ma (Tạp A-hàm 1042, tương đương MN41)"
@@ -47,14 +52,58 @@ related:
     url: "/blog/mn31-tieu-kinh-rung-sung-bo/"
   - label: "MA185 — Kinh Ngưu Giác Sa-la Lâm"
     url: "/blog/ma185-kinh-nguu-giac-sa-la-lam/"
-updated: 2026-10-21
+updated: 2026-11-27
+pali: "jhāna"
+brahmi: "𑀛𑀸𑀦"
+sanskrit: "dhyāna"
+devanagari: "ध्यान"
+siddham: "𑖠𑖿𑖧𑖯𑖡"
+english: "Meditative Absorption"
+han: "禪那"
+definition: |
+  **Thiền (jhāna)** là chữ Pāḷi *jhāna*, Sanskrit *dhyāna*; Hán phiên âm 禪那 (Thiền-na), gọi tắt 禪 (Thiền). Tiếng Anh: *Meditative Absorption*.
+
+  Thiền nghĩa là gì trong kinh? Đó là bốn tầng [định](/tra-cuu/chanh-dinh/), đi vào sau khi đã bỏ [năm triền cái](/tra-cuu/nam-trien-cai/). Kinh Sa-môn Quả ([DN 2](https://suttacentral.net/dn2/vi/minh_chau)) tả bước chuyển: tâm hân hoan, hỷ sanh, thân khinh an, lạc sanh, rồi "Tỷ-kheo ly dục, ly ác pháp, chứng và trú thiền thứ nhất" (Trường Bộ, [DN 2](https://suttacentral.net/dn2/vi/minh_chau), HT. Thích Minh Châu dịch). Mỗi tầng sau buông bớt một chi thô hơn của tầng trước.
+origin: |
+  Kinh Bất Đoạn ([MN 111](/blog/mn111-kinh-bat-doan-anupada/)) kể Tôn giả [Sāriputta](/tra-cuu/sariputta/) đi qua từng tầng và biết rõ các pháp trong tầng ấy khởi lên, an trú, đoạn diệt. Ở mỗi tầng, ngài biết: "Còn có sự giải thoát hơn thế nữa" (Trung Bộ, [MN 111](/blog/mn111-kinh-bat-doan-anupada/), HT. Thích Minh Châu dịch). Thiền vì vậy không phải chỗ dừng.
+
+  Kinh Thiền ([AN 9.36](https://suttacentral.net/an9.36/vi/minh_chau)) nói rõ thiền là chỗ y chỉ để đoạn lậu hoặc: "Y chỉ nơi sơ Thiền, các lậu hoặc được diệt tận" (Tăng Chi Bộ, [AN 9.36](https://suttacentral.net/an9.36/vi/minh_chau), HT. Thích Minh Châu dịch). Trú trong thiền, vị ấy quán năm uẩn là vô thường, khổ, vô ngã, rồi hướng tâm đến Niết-bàn; như người tập bắn trên hình nộm bằng cỏ rồi thành người bắn giỏi. Xem [Lậu hoặc](/tra-cuu/lau-hoac/), [Chỉ quán](/tra-cuu/chi-quan/).
+
+  Trên bốn thiền còn bốn tầng định không sắc, xem [Tứ vô sắc định](/tra-cuu/tu-vo-sac/).
+stories:
+  - title: "Thái tử dưới gốc cây diêm-phù-đề"
+    summary: |
+      Sau sáu năm khổ hạnh không đạt, Bồ-tát nhớ lại một ngày thơ ấu: phụ thân dòng Sakka đang cày, còn Ngài ngồi dưới bóng mát cây diêm-phù-đề và chứng sơ thiền. Ngài tự hỏi: "Ðạo lộ này có thể đưa đến giác ngộ chăng?" Và ý thức khởi lên: "Ðây là đạo lộ đưa đến giác ngộ" (Trung Bộ, [MN 36](/blog/mn36-dai-kinh-saccaka-mahasaccaka/), HT. Thích Minh Châu dịch). Từ đó Ngài thôi khổ hạnh, ăn uống lại để có sức tu thiền.
+    ref: "MN 36 - Đại Kinh Saccaka"
+    slug: "mn36-dai-kinh-saccaka-mahasaccaka"
+sources:
+  - kinh: "DN 2 - Kinh Sa-môn Quả"
+    ref: "bốn thiền và bốn ví dụ"
+    url: "https://suttacentral.net/dn2/vi/minh_chau"
+  - kinh: "MN 39 - Đại Kinh Xóm Ngựa"
+    ref: "bốn ví dụ"
+    url: "/blog/mn39-dai-kinh-xom-ngua-mahaassapura/"
+  - kinh: "MN 111 - Kinh Bất Đoạn"
+    ref: "các pháp trong từng tầng thiền"
+    url: "/blog/mn111-kinh-bat-doan-anupada/"
+  - kinh: "MN 36 - Đại Kinh Saccaka"
+    ref: "sơ thiền dưới cây diêm-phù-đề"
+    url: "/blog/mn36-dai-kinh-saccaka-mahasaccaka/"
+  - kinh: "AN 9.36 - Kinh Thiền"
+    ref: "y chỉ thiền đoạn lậu hoặc"
+    url: "https://suttacentral.net/an9.36/vi/minh_chau"
+relatedTerms: ["so-thien", "nhi-thien", "tam-thien", "tu-thien", "tu-vo-sac", "chanh-dinh", "nam-trien-cai", "upekkha", "lau-hoac", "chi-quan", "khong-vo-bien-xu", "tam-gioi"]
 ---
 
-**Định nghĩa.** *Jhāna* — trạng thái tâm định tĩnh sâu. Thiền thứ nhất: ly dục, ly bất thiện pháp, có tầm có tứ, hỷ lạc do ly dục sanh; các tầng sau lần lượt lắng tầm tứ, ly hỷ, đến xả niệm thanh tịnh.
+### Bảng bốn thiền
 
-**Vai trò trong kinh.** Trong [MN31](/blog/mn31-tieu-kinh-rung-sung-bo/), ba vị trình bày từng tầng thiền như các bậc "vượt qua sự an trú kia".
+| Tầng | Pháp thuộc tầng thiền (MN 111) | Ví dụ (DN 2, MN 39) |
+|---|---|---|
+| [Sơ thiền](/tra-cuu/so-thien/) | tầm, tứ, hỷ, lạc, nhứt tâm | người hầu tắm nhồi bột tắm |
+| [Nhị thiền](/tra-cuu/nhi-thien/) | nội tĩnh, hỷ, lạc, nhứt tâm | hồ nước có suối ngầm |
+| [Tam thiền](/tra-cuu/tam-thien/) | xả, lạc, niệm, tỉnh giác, nhứt tâm | sen ngập trong nước |
+| [Thiền thứ tư](/tra-cuu/tu-thien/) | xả, bất khổ bất lạc, niệm thanh tịnh, nhứt tâm | vải trắng trùm thân |
 
-**Đối chiếu ngôn ngữ.** Pāḷi *jhāna* · Sanskrit *dhyāna* · Hán **禪 (thiền) / 禪那** · English *absorption, meditation*.
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn31), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
