@@ -1,8 +1,13 @@
 ---
-term: "Niệm hơi thở (ānāpānassati)"
+term: "Niệm hơi thở"
+aliases: ["Niệm hơi thở vô, hơi thở ra", "Quán niệm hơi thở", "An-na-ban-na", "ānāpānassati", "ānāpānasmṛti", "Mindfulness of Breathing", "安那般那念"]
+seoTitle: "Niệm hơi thở là gì? Ānāpānassati theo kinh Nikāya"
+seoDescription: "Niệm hơi thở (ānāpānassati) là gì: mười sáu bước MN 118 và MN 62; ví dụ cơn mưa trái mùa dập bụi cuối mùa hạ ở Vesālī (SN 54.9)."
+hanViet: "An-na-ban-na niệm"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-niem-hoi-tho-hero-v1.webp"
 group: tu-tap
-summary: "Pháp tu chánh niệm trên hơi thở vô, hơi thở ra; trong MN62 được trình bày thành mười sáu bước, 'tu tập, làm cho sung mãn thì được quả lớn, lợi ích lớn'."
+summary: "Pháp tu giữ niệm trên hơi thở vào ra, gồm mười sáu bước đi qua thân, thọ, tâm, pháp, làm viên mãn bốn niệm xứ và bảy giác chi."
 posts:
   - slug: "sa803-kinh-an-na-ban-na-niem"
     title: "SA803 - Kinh An-na-ban-na Niệm"
@@ -17,14 +22,44 @@ related:
     url: "https://suttacentral.net/mn118/vi/minh_chau"
   - label: "Chánh niệm"
     url: "/tra-cuu/chanh-niem/"
-updated: 2026-10-18
+updated: 2026-11-27
+pali: "ānāpānassati"
+sanskrit: "ānāpānasmṛti"
+brahmi: "𑀆𑀦𑀸𑀧𑀸𑀦𑀲𑁆𑀲𑀢𑀺"
+devanagari: "आनापानस्मृति"
+siddham: "𑖁𑖡𑖯𑖢𑖯𑖡𑖭𑖿𑖦𑖴𑖝𑖰"
+english: "Mindfulness of Breathing"
+han: "安那般那念"
+definition: |
+  **Niệm hơi thở** dịch Pāḷi *ānāpānassati* (Sanskrit *ānāpānasmṛti*): *āna* là thở vào, *apāna* là thở ra, *sati* là niệm. Hán phiên âm 安那般那念 (An-na-ban-na niệm), gọi tắt An-ban. Tiếng Anh: *Mindfulness of Breathing*.
+
+  Niệm hơi thở nghĩa là gì? Người tu đến khu rừng, gốc cây hay nhà trống, ngồi kiết-già, lưng thẳng, an trú niệm trước mặt, rồi biết rõ từng hơi thở vào, thở ra. Từ đó đi qua **mười sáu bước**: biết hơi thở dài, ngắn, cảm giác toàn thân, an tịnh thân hành; cảm giác hỷ, lạc, tâm hành; cảm giác tâm, làm tâm hân hoan, định, giải thoát; quán vô thường, ly tham, đoạn diệt, từ bỏ.
+origin: |
+  Kinh Nhập Tức Xuất Tức Niệm ([MN 118](/blog/mn118-kinh-nhap-tuc-xuat-tuc-niem-anapanassati/)) chia mười sáu bước thành bốn nhóm ứng với [bốn niệm xứ](/tra-cuu/tu-niem-xu/), rồi cho thấy chúng làm viên mãn [bảy giác chi](/tra-cuu/that-giac-chi/), minh và giải thoát. Đức Phật cũng dạy pháp này cho Rāhula ([MN 62](/blog/mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada/)). Bản Hán tương đương là [SA 803](/blog/sa803-kinh-an-na-ban-na-niem/).
+stories:
+  - title: "Cơn mưa trái mùa ở Vesālī"
+    summary: |
+      Ở Đại Lâm, Vesālī, Đức Phật giảng về bất tịnh rồi vào nhập thất nửa tháng. Nhiều Tỷ-kheo tu quán bất tịnh đến mức nhàm chán thân mình và tìm đến con dao. Ra khỏi thất, thấy chúng Tăng thưa đi, Ngài hỏi Tôn giả Ānanda và được biết sự việc. Ngài bảo Ānanda tập họp các Tỷ-kheo quanh Vesālī tại giảng đường rồi dạy định niệm hơi thở, với ví dụ: "trong cuối mùa hạ, bụi nhớp bay lên và một đám mưa lớn trái mùa lập tức làm chúng biến mất, tịnh chỉ" ([SN 54.9](https://suttacentral.net/sn54.9/vi/minh_chau), HT. Thích Minh Châu dịch). Định này tịch tịnh, thù diệu, làm các pháp bất thiện đã sanh lắng xuống lập tức.
+    ref: "SN 54.9 - Kinh Vesālī"
+sources:
+  - kinh: "MN 118 - Kinh Nhập Tức Xuất Tức Niệm"
+    ref: "mười sáu bước"
+    url: "/blog/mn118-kinh-nhap-tuc-xuat-tuc-niem-anapanassati/"
+  - kinh: "MN 62 - Đại Kinh Giáo Giới La-hầu-la"
+    ref: "dạy Rāhula"
+    url: "/blog/mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada/"
+  - kinh: "SN 54.9 - Kinh Vesālī"
+    ref: "ví dụ cơn mưa trái mùa"
+    url: "https://suttacentral.net/sn54.9/vi/minh_chau"
+  - kinh: "SA 803 - Kinh An-na-ban-na Niệm"
+    ref: "bản Hán"
+    url: "/blog/sa803-kinh-an-na-ban-na-niem/"
+relatedTerms: ["tu-niem-xu", "chanh-niem", "that-giac-chi", "rahula", "nam-trien-cai"]
 ---
 
-**Định nghĩa.** *Ānāpānassati* — *āna* (hơi thở vào) + *apāna* (hơi thở ra) + *sati* (niệm): niệm hơi thở vô, hơi thở ra. Bản Việt HT. Thích Minh Châu dịch là "nhập tức xuất tức niệm", "niệm hơi thở vô, hơi thở ra".
+### Niệm hơi thở trong cái nhìn Đại Thừa
 
-**Trong MN62.** Tôn giả Sāriputta khuyên Rāhula tu pháp này; buổi chiều Rāhula đến hỏi Thế Tôn cách tu. Thế Tôn dạy: đến khu rừng, gốc cây hay ngôi nhà trống, ngồi kiết già, lưng thẳng, an trú niệm trước mặt, rồi đi qua **mười sáu bước** — biết hơi thở dài, ngắn; cảm giác toàn thân; làm an tịnh thân hành; cảm giác hỷ, lạc, tâm hành; làm an tịnh tâm hành; cảm giác tâm; làm cho tâm hân hoan, định, giải thoát; quán vô thường, ly tham, đoạn diệt, từ bỏ. Kinh kết: người tu như vậy thì cả những hơi thở cuối cùng cũng diệt đi trong sự biết rõ. Xem [Đại Kinh Giáo Giới La-hầu-la](/blog/mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada/).
-
-**Đối chiếu ngôn ngữ.** Pāḷi *ānāpānassati* · Sanskrit *ānāpānasmṛti* · Hán <span class="han">安般</span> (trong Tăng Nhất A-hàm 17.1, theo Anālayo) · English *mindfulness of breathing*.
+Pháp An-ban vào Trung Hoa rất sớm, qua bản dịch *An ban thủ ý kinh* của An Thế Cao; Khương Tăng Hội viết bài tựa cho kinh này. Các truyền thống thiền Đại Thừa về sau, như Thiên Thai với pháp đếm hơi thở (sổ tức), vẫn dùng hơi thở làm cửa vào định. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn62), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
