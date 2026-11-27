@@ -18,7 +18,7 @@ const inline = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').re
 const md = (s) => s.trim().split(/\n\s*\n/).map((p) => p.startsWith('> ') ? `<blockquote>${inline(p.replace(/^> ?/gm, ''))}</blockquote>` : `<p>${inline(p)}</p>`).join('');
 const allTypes = [...new Set([d.type, ...((d.types) || [])])];
 const termUrl = `https://cusiminhvan.com/tra-cuu/${e.slug}/`;
-const altNames = [...(d.aliases || []), d.pali, d.sanskrit, d.han].filter(Boolean);
+const altNames = [...(d.aliases || []), d.pali, d.sanskrit, d.han, d.english].filter(Boolean);
 const jsonld = [
   {
     '@context': 'https://schema.org',
@@ -46,6 +46,7 @@ const jsonld = [
     <p style="margin:0 0 4px"><a href="/tra-cuu/">← Tra cứu</a> · {allTypes.map((t) => <span class="badge" style="margin-right:6px">{TYPE[t]}</span>)}</p>
     <h1 style="margin:.2rem 0">{d.term}</h1>
     {d.aliases && d.aliases.length ? <p class="sub" style="margin-top:0">Còn gọi: {d.aliases.join(' · ')}</p> : null}
+    {ext && d.image ? <figure class="term-hero"><img src={d.image} alt={`${d.term}${d.pali ? ' (' + d.pali + ')' : ''}`} width="1200" height="630" fetchpriority="high" /></figure> : null}
     <p class="lead" style="font-size:1.1rem;color:var(--fg-soft,#555)">{ext ? <><strong>{d.term}</strong>: </> : null}{d.summary}</p>
     {ext ? (
       <div class="term-ext">
@@ -53,7 +54,11 @@ const jsonld = [
           <section class="term-box"><h2>Tên gọi</h2>
             <dl class="term-names">
               {d.pali ? <><dt>Pāḷi</dt><dd><i>{d.pali}</i></dd></> : null}
+              {d.brahmi ? <><dt>Pāḷi (chữ Brāhmī)</dt><dd><span class="term-brahmi" lang="pi-Brah">{d.brahmi}</span></dd></> : null}
               {d.sanskrit ? <><dt>Sanskrit</dt><dd><i>{d.sanskrit}</i></dd></> : null}
+              {d.devanagari ? <><dt>Sanskrit (Devanagari)</dt><dd><span class="term-deva" lang="sa-Deva">{d.devanagari}</span></dd></> : null}
+              {d.siddham ? <><dt>Sanskrit (chữ Siddhaṃ)</dt><dd><span class="term-siddham" lang="sa-Sidd">{d.siddham}</span></dd></> : null}
+              {d.english ? <><dt>English</dt><dd>{d.english}</dd></> : null}
               {d.han ? <><dt>Hán</dt><dd><span class="term-han">{d.han}</span>{d.hanViet ? ` (${d.hanViet})` : null}</dd></> : null}
             </dl>
           </section>) : null}

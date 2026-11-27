@@ -38,6 +38,11 @@ const reference = defineCollection({
     // Mở rộng (tùy chọn) — mục cũ không cần
     pali: z.string().optional(),
     sanskrit: z.string().optional(),
+    // Chữ cổ: chuyển tự máy từ IAST bằng Aksharamukha (py 2.3), KHÔNG đánh tay
+    brahmi: z.string().optional(),         // Pāḷi chữ Brāhmī (từ pali)
+    siddham: z.string().optional(),        // Sanskrit chữ Siddhaṃ (từ sanskrit)
+    devanagari: z.string().optional(),     // Sanskrit Devanagari (từ sanskrit)
+    english: z.string().optional(),        // thuật ngữ tiếng Anh chuẩn
     han: z.string().optional(),
     hanViet: z.string().optional(),        // âm Hán Việt của han
     seoTitle: z.string().optional(),       // ≤60 ký tự, từ khoá đứng đầu

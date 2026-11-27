@@ -1,6 +1,7 @@
 ---
 term: "Tứ Diệu Đế"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-tu-dieu-de-hero-v1.webp"
 group: nen-tang
 summary: "Bốn chân lý cao quý: Khổ, Tập (nguyên nhân khổ), Diệt (chấm dứt khổ), Đạo (con đường diệt khổ). Nền tảng giáo lý nhà Phật."
 posts:
@@ -38,6 +39,10 @@ seoTitle: "Tứ Diệu Đế (Tứ Thánh Đế) là gì? Khổ, Tập, Diệt, 
 seoDescription: "Tứ Diệu Đế (Tứ Thánh Đế, Four Noble Truths) là gì: Khổ, Tập, Diệt, Đạo theo Kinh Chuyển Pháp Luân SN 56.11, ba chuyển mười hai hành tướng, Trung Luận."
 pali: "cattāri ariyasaccāni"
 sanskrit: "catvāri āryasatyāni"
+brahmi: "𑀘𑀢𑁆𑀢𑀸𑀭𑀺 𑀅𑀭𑀺𑀬𑀲𑀘𑁆𑀘𑀸𑀦𑀺"
+devanagari: "चत्वारि आर्यसत्यानि"
+siddham: "𑖓𑖝𑖿𑖪𑖯𑖨𑖰 𑖁𑖨𑖿𑖧𑖭𑖝𑖿𑖧𑖯𑖡𑖰"
+english: "Four Noble Truths"
 han: "四聖諦"
 hanViet: "Tứ Thánh Đế"
 definition: |

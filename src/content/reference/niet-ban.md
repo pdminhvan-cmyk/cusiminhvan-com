@@ -5,6 +5,7 @@ seoTitle: "Niết-bàn (nibbāna) là gì? Ý nghĩa theo kinh Nikāya"
 seoDescription: "Niết-bàn (nibbāna) là gì: sự đoạn tận tham, sân, si theo SN 38.1, Niết-bàn hữu dư y và vô dư y, ví dụ ngọn lửa tắt trong MN 72 và phẩm 25 Trung Luận."
 hanViet: "Niết-bàn"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-niet-ban-hero-v1.webp"
 group: nen-tang
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
@@ -51,7 +52,11 @@ related:
     url: "https://www.dpdict.net/"
 updated: 2026-11-26
 pali: "nibbāna"
-sanskrit: "nirvāṇa (निर्वाण)"
+sanskrit: "nirvāṇa"
+brahmi: "𑀦𑀺𑀩𑁆𑀩𑀸𑀦"
+devanagari: "निर्वाण"
+siddham: "𑖡𑖰𑖨𑖿𑖪𑖯𑖜"
+english: "Nirvana"
 han: "涅槃"
 definition: |
   Niết-bàn là âm Hán Việt của chữ Pāḷi *nibbāna* (Sanskrit *nirvāṇa*). Chữ *nibbāna* gắn với động từ *nibbāti*, "tắt", "nguội đi", như ngọn lửa hết nhiên liệu hay hơi nóng dịu xuống. Hán dịch âm là 涅槃 (Niết-bàn), có khi dịch nghĩa là 滅度 (diệt độ) hay 寂滅 (tịch diệt). Bản dịch Anh của Bhikkhu Sujato chọn chữ *extinguishment*, sự dập tắt.
