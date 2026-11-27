@@ -91,5 +91,17 @@ relatedTerms: ["vo-nga", "kho", "vo-thuong", "tho-vedana", "tu-dai"]
 
 *Bát-nhã Tâm Kinh* (T251) lấy năm uẩn làm đối tượng quán chính: 照見五蘊皆空 (chiếu kiến ngũ uẩn giai không), rồi 色不異空，空不異色 (sắc bất dị không, không bất dị sắc) (T08n0251, tr. 848c06-08; xem [bài Tâm Kinh](/blog/bat-nha-tam-kinh-t251/)). Bọt nước của SN 22.95 và chữ Không của Bát-nhã cùng chỉ một điều: năm uẩn không có lõi.
 
+### Bảng năm uẩn
+
+| Uẩn | Chữ Hán | Pāḷi | Vì sao gọi tên ấy (SN 22.79) |
+|---|---|---|---|
+| [Sắc](/tra-cuu/sac-uan/) | 色蘊 (Sắc uẩn) | *rūpa* | bị thay đổi bởi lạnh, nóng, đói, khát |
+| [Thọ](/tra-cuu/tho-vedana/) | 受蘊 (Thọ uẩn) | *vedanā* | được cảm thọ: lạc, khổ, phi khổ phi lạc |
+| [Tưởng](/tra-cuu/sanna/) | 想蘊 (Tưởng uẩn) | *saññā* | nhận rõ màu xanh, vàng, đỏ, trắng |
+| [Hành](/tra-cuu/hanh-sankhara/) | 行蘊 (Hành uẩn) | *saṅkhāra* | làm cho hiện hành pháp hữu vi |
+| [Thức](/tra-cuu/thuc-vinnana/) | 識蘊 (Thức uẩn) | *viññāṇa* | rõ biết chua, đắng, cay, ngọt |
+
+Nguồn: [SN 22.79](https://suttacentral.net/sn22.79/vi/minh_chau) (HT. Thích Minh Châu dịch).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

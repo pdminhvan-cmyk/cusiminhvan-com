@@ -43,7 +43,9 @@ Thấy đủ năm mặt ấy, hành giả buông mà không nắm giữ — gọ
 
 Điểm cốt yếu: giải thoát của Như Lai khác về **cơ chế** so với mọi tà kiến — không dừng ở một chỗ để nhận "ta an ổn", mà quán thẳng vào nơi kinh nghiệm phát sinh ([năm uẩn](/tra-cuu/ngu-uan/) qua sáu cửa xúc) rồi xả ly.
 
-**Đối chiếu ngôn ngữ.** Pāḷi *channaṁ phassāyatanānaṁ* · Việt "sáu xúc xứ" (HT. Thích Minh Châu) · Anh "the six fields of contact" (Bhikkhu Sujato).
+**Đối chiếu ngôn ngữ.** Pāḷi *channaṁ phassāyatanānaṁ* · Việt *sáu xúc xứ* (HT. Thích Minh Châu) · Anh "the six fields of contact" (Bhikkhu Sujato).
+
+**Liên quan.** Xem [Lục căn](/tra-cuu/luc-can/) (sáu nội xứ) và [Lục trần](/tra-cuu/luc-tran/) (sáu ngoại xứ).
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral — MN 102](https://suttacentral.net/mn102), đoạn mn102:25.
