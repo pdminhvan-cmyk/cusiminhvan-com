@@ -1,0 +1,77 @@
+---
+term: "Bố thí (dāna)"
+aliases: ["Bố thí ba-la-mật", "Thí", "Cho", "Đàn-na", "dana", "dāna pāramī", "bo thi", "Giving", "dāna", "dāna", "Generosity", "布施"]
+seoTitle: "Bố thí (dāna) là gì? Ba-la-mật thứ nhất, kinh AN 8.37"
+seoDescription: "Bố thí (dāna) là gì: ba-la-mật thứ nhất; năm lợi ích (AN 5.35), tám cách cho của bậc chân nhân (AN 8.37), năm đại thí là năm giới (AN 8.39), Kim Cang."
+hanViet: "Bố thí"
+type: thuat-ngu
+image: "/images/posts/tra-cuu-bo-thi-hero-v1.webp"
+group: dai-thua
+summary: "Cho ra vật chất, sự không sợ hãi hay pháp; ba-la-mật thứ nhất, cho mà không giữ lại."
+posts: []
+related: []
+updated: 2026-11-27
+pali: "dāna"
+brahmi: "𑀤𑀸𑀦"
+sanskrit: "dāna"
+devanagari: "दान"
+siddham: "𑖟𑖯𑖡"
+english: "Generosity"
+han: "布施"
+definition: |
+  **Bố thí** là chữ Hán 布施 (Bố thí), Pāḷi và Sanskrit *dāna*. Tiếng Anh: *Generosity*.
+
+  Bố thí là gì? Đó là cho ra. Kinh Lợi Ích và Bố Thí ([AN 5.35](https://suttacentral.net/an5.35/vi/minh_chau)) kể năm lợi ích, đầu tiên là "Ðược nhiều người ái mộ, ưa thích" (Tăng Chi Bộ, [AN 5.35](https://suttacentral.net/an5.35/vi/minh_chau), HT. Thích Minh Châu dịch). Kinh Người Chân Nhân ([AN 8.37](https://suttacentral.net/an8.37/vi/minh_chau)) dạy cách cho: "Cho vật trong sạch; cho vật thù diệu; cho đúng thời; cho vật thích ứng" (Tăng Chi Bộ, [AN 8.37](https://suttacentral.net/an8.37/vi/minh_chau), HT. Thích Minh Châu dịch), rồi cho cẩn thận, cho luôn luôn, tâm tịnh tín, cho xong thì hoan hỷ.
+origin: |
+  Theo Phật Sử ([Bv 2](https://suttacentral.net/bv2/pli/ms)), đạo sĩ Sumedha, tiền thân của đức Phật Gotama, sau khi được Phật Dīpaṅkara (Nhiên Đăng) thọ ký, ngồi xét xem pháp nào làm nên quả Phật và tìm ra mười pháp. Bố thí là pháp thứ nhất. Ví dụ là bình nước úp ngược: "Dadāhi dānaṁ nissesaṁ, kumbho viya adhokato" (Phật Sử ([Bv 2](https://suttacentral.net/bv2/pli/ms), Pāḷi)).
+
+  Kinh Nguồn Nước Công Đức ([AN 8.39](https://suttacentral.net/an8.39/vi/minh_chau)) gọi năm giới là "có năm bố thí này, là đại bố thí" (Tăng Chi Bộ, [AN 8.39](https://suttacentral.net/an8.39/vi/minh_chau), HT. Thích Minh Châu dịch): người bỏ sát sanh "đem cho không sợ hãi cho vô lượng chúng sanh". Vì vậy bố thí và [Trì giới](/tra-cuu/tri-gioi/) gặp nhau. Về người nhận và quả, xem [Cúng dường](/tra-cuu/dakkhina/).
+
+  Kinh Kim Cang (T235) dạy Bồ-tát bố thí không trụ tướng: "菩薩於法應無所住行於布施" (Bồ-tát ư pháp ưng vô sở trụ hành ư bố thí: Bồ-tát đối với pháp nên không chỗ trụ mà làm việc bố thí) ([CBETA T235, tr. 749a](https://cbetaonline.dila.edu.tw/zh/T0235_001)).
+stories:
+  - title: "Bà Mahāpajāpati và cặp y mới"
+    summary: |
+      Bà [Mahāpajāpati Gotamī](/tra-cuu/mahapajapati-gotami/), người dưỡng mẫu, tự cắt và dệt một cặp y mới dâng đức Phật. Ba lần Ngài đáp: "Này Gotama, hãy cúng dường Tăng chúng" (Trung Bộ, [MN 142](/blog/mn142-kinh-phan-biet-cung-duong-dakkhinavibhanga/), HT. Thích Minh Châu dịch). Rồi Ngài giảng mười bốn hạng người nhận, từ Như Lai đến loài vật: "Bố thí các loại bàng sanh là cúng dường thứ mười bốn".
+    ref: "MN 142 - Kinh Phân Biệt Cúng Dường"
+    slug: "mn142-kinh-phan-biet-cung-duong-dakkhinavibhanga"
+sources:
+  - kinh: "AN 5.35 - Lợi Ích và Bố Thí"
+    ref: "năm lợi ích"
+    url: "https://suttacentral.net/an5.35/vi/minh_chau"
+  - kinh: "AN 8.37 - Người Chân Nhân"
+    ref: "tám cách bố thí"
+    url: "https://suttacentral.net/an8.37/vi/minh_chau"
+  - kinh: "AN 8.39 - Nguồn Nước Công Đức"
+    ref: "năm đại thí"
+    url: "https://suttacentral.net/an8.39/vi/minh_chau"
+  - kinh: "MN 142 - Kinh Phân Biệt Cúng Dường"
+    ref: "mười bốn hạng người nhận"
+    url: "/blog/mn142-kinh-phan-biet-cung-duong-dakkhinavibhanga/"
+  - kinh: "Bv 2 - Phật Sử"
+    ref: "dāna-pāramī (Pāḷi)"
+    url: "https://suttacentral.net/bv2/pli/ms"
+  - kinh: "T235 - Kinh Kim Cang"
+    ref: "bố thí không trụ tướng"
+    url: "https://cbetaonline.dila.edu.tw/zh/T0235_001"
+relatedTerms: ["ba-la-mat", "tri-gioi", "xuat-ly", "nhan-nhuc", "chan-that", "quyet-dinh", "bat-nha", "tinh-tan", "tu-metta", "upekkha", "bo-tat", "dakkhina", "ngu-gioi"]
+---
+
+### Bảng mười ba-la-mật (Bv 2)
+
+| # | Ba-la-mật | Pāḷi | Ví dụ trong Bv 2 |
+|---|---|---|---|
+| 1 | **Bố thí** | *dāna* | bình nước úp ngược, đổ hết nước |
+| 2 | [Trì giới](/tra-cuu/tri-gioi/) | *sīla* | con bò yak giữ cái đuôi |
+| 3 | [Xuất ly](/tra-cuu/xuat-ly/) | *nekkhamma* | người tù lâu năm chỉ tìm lối ra |
+| 4 | [Trí tuệ](/tra-cuu/bat-nha/) | *paññā* | Tỷ-kheo khất thực không bỏ nhà nào |
+| 5 | [Tinh tấn](/tra-cuu/tinh-tan/) | *vīriya* | sư tử không chùn sức |
+| 6 | [Nhẫn nại](/tra-cuu/nhan-nhuc/) | *khanti* | đất chịu mọi thứ sạch, dơ |
+| 7 | [Chân thật](/tra-cuu/chan-that/) | *sacca* | sao mai không rời quỹ đạo |
+| 8 | [Quyết định](/tra-cuu/quyet-dinh/) | *adhiṭṭhāna* | núi đá đứng yên trước gió |
+| 9 | [Tâm từ](/tra-cuu/tu-metta/) | *mettā* | nước mát cho người thiện lẫn ác |
+| 10 | [Xả](/tra-cuu/upekkha/) | *upekkhā* | đất nhận sạch, dơ đều như nhau |
+
+
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
