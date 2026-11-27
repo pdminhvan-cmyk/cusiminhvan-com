@@ -1,9 +1,13 @@
 ---
-term: "Bốn chấp thủ (upādāna)"
+term: "Thủ"
+aliases: ["Thủ (upādāna)", "Chấp thủ", "Bốn chấp thủ", "Bốn thủ", "Tứ thủ", "thu", "upādāna", "Clinging", "Grasping", "取"]
+seoTitle: "Thủ (upādāna) là gì? Chi thứ chín của 12 nhân duyên"
+seoDescription: "Thủ (upādāna) là gì: bốn thủ gồm dục thủ, kiến thủ, giới cấm thủ, ngã luận thủ (SN 12.2, MN 11); ái duyên thủ, thủ duyên hữu trong mười hai nhân duyên."
+hanViet: "Thủ"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-thu-upadana-hero-v1.webp"
 group: phien-nao
-aliases: ["upādāna", "chấp thủ", "thủ", "bốn thủ", "tứ thủ"]
-summary: "Bốn cách tâm bám níu làm nhiên liệu cho khổ: dục thủ, kiến thủ, giới cấm thủ, ngã luận thủ."
+summary: "Chi thứ chín của mười hai nhân duyên: bốn cách bám níu là dục thủ, kiến thủ, giới cấm thủ, ngã luận thủ; ái duyên thủ, thủ duyên hữu."
 posts:
   - slug: "sa58-kinh-am-can"
     title: "SA58 - Kinh Ấm Căn (Tạp A-hàm 58, tương đương MN109)"
@@ -26,19 +30,45 @@ related:
     url: "https://suttacentral.net/mn11/en/sujato"
   - label: "Digital Pāḷi Dictionary: upādāna"
     url: "https://www.dpdict.net/"
-updated: 2026-10-23
+updated: 2026-11-27
+pali: "upādāna"
+sanskrit: "upādāna"
+brahmi: "𑀉𑀧𑀸𑀤𑀸𑀦"
+devanagari: "उपादान"
+siddham: "𑖄𑖢𑖯𑖟𑖯𑖡"
+english: "Clinging"
+han: "取"
+definition: |
+  **Thủ** là chữ Hán 取 (Thủ), nghĩa là nắm lấy, dịch Pāḷi và Sanskrit *upādāna*. Trong tiếng Pāḷi, *upādāna* còn có nghĩa là nhiên liệu, thứ giữ cho lửa cháy. Tiếng Anh: *Clinging* hoặc *Grasping*.
+
+  Thủ nghĩa là gì? Kinh Phân Biệt định nghĩa: "có bốn thủ này: dục thủ, kiến thủ, giới cấm thủ, ngã luận thủ" (Tương Ưng Bộ, [SN 12.2](https://suttacentral.net/sn12.2/vi/minh_chau), HT. Thích Minh Châu dịch).
+
+  - **Dục thủ**: bám vào các dục lạc của năm giác quan.
+  - **Kiến thủ**: bám vào quan điểm, chủ thuyết.
+  - **Giới cấm thủ**: bám vào giới cấm, nghi lễ như thể tự chúng đưa đến giải thoát.
+  - **Ngã luận thủ**: bám vào thuyết có một [tự ngã](/tra-cuu/than-nga/).
+
+  Ái là muốn; thủ là nắm chặt cái mình muốn, kể cả nắm chặt một ý kiến về chính mình.
+origin: |
+  Trong [mười hai nhân duyên](/tra-cuu/thap-nhi-nhan-duyen/), [ái](/tra-cuu/ai-tanha/) duyên thủ, thủ duyên [hữu](/tra-cuu/huu-bhava/) ([SN 12.2](https://suttacentral.net/sn12.2/vi/minh_chau)). Tiểu Kinh Sư Tử Hống ([MN 11](/blog/mn11-tieu-kinh-su-tu-hong-culasihanada/)) nói rõ gốc của thủ: "Bốn loại chấp thủ này lấy ái làm duyên, lấy ái làm tập khởi, lấy ái làm chủng, lấy ái làm nhân" ([bản HT. Thích Minh Châu](https://suttacentral.net/mn11/vi/minh_chau)), rồi lần ngược lên tới vô minh.
+
+  Cũng kinh ấy nói có những Sa-môn, Bà-la-môn tự xưng liễu tri tất cả thủ, nhưng chỉ hiển thị liễu tri về dục thủ, hoặc thêm kiến thủ, giới cấm thủ; không ai hiển thị liễu tri về ngã luận thủ. Chỉ Như Lai hiển thị liễu tri đủ bốn. Khi vô minh đã đoạn, vị Tỷ-kheo "không chấp thủ dục thủ, không chấp thủ kiến thủ, không chấp thủ giới cấm thủ, không chấp thủ ngã luận thủ" ([MN 11](https://suttacentral.net/mn11/vi/minh_chau)), và nhờ không chấp thủ mà tự thân chứng Niết-bàn.
+sources:
+  - kinh: "SN 12.2 - Kinh Phân Biệt"
+    ref: "định nghĩa bốn thủ"
+    url: "https://suttacentral.net/sn12.2/vi/minh_chau"
+  - kinh: "MN 11 - Tiểu Kinh Sư Tử Hống"
+    ref: "bốn thủ lấy ái làm duyên"
+    url: "/blog/mn11-tieu-kinh-su-tu-hong-culasihanada/"
+  - kinh: "MN 38 - Đại Kinh Đoạn Tận Ái"
+    ref: "ái duyên thủ"
+    url: "/blog/mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya/"
+relatedTerms: ["thap-nhi-nhan-duyen", "ai-tanha", "huu-bhava", "than-nga", "than-kien"]
 ---
 
-**Định nghĩa.** *Upādāna* — "chấp thủ, bám níu" — nghĩa đen là "nhiên liệu" (như dầu nuôi ngọn lửa). Trong [duyên khởi](/tra-cuu/duyen-khoi/), thủ do ái (*taṇhā*) làm duyên và là duyên cho hữu (*bhava*). Kinh tạng kê **bốn thủ**:
+### Thủ trong cái nhìn Đại Thừa
 
-1. **Dục thủ** (*kāmupādāna*) — bám vào các dục lạc của năm giác quan.
-2. **Kiến thủ** (*diṭṭhupādāna*) — bám vào quan điểm, chủ thuyết.
-3. **Giới cấm thủ** (*sīlabbatupādāna*) — bám vào giới cấm, nghi lễ, khổ hạnh như thể tự chúng đưa đến giải thoát.
-4. **Ngã luận thủ** (*attavādupādāna*) — bám vào học thuyết về một [tự ngã](/tra-cuu/than-nga/) thường hằng.
-
-**Trong MN11.** Bốn thủ là trục của bài kinh. Mọi học thuyết ngoài giáo pháp này, theo kinh, chỉ liễu tri (hiểu trọn để đoạn) được tối đa ba thủ đầu; **không ai vượt nổi ngã luận thủ** vì thiếu tuệ [vô ngã](/tra-cuu/vo-nga/). Chỉ Như Lai [liễu tri](/tra-cuu/parinna/) trọn vẹn cả bốn. Kinh còn lần ngược bốn thủ về tận vô minh.
-
-**Đối chiếu ngôn ngữ.** Pāḷi *upādāna* · Sanskrit **upādāna** · Hán **取** (thủ) · English *grasping / clinging* (Bodhi, Sujato).
+Các truyền thống Đại Thừa giữ bốn thủ trong mười hai nhân duyên; Trung Quán nói buông thủ là không nắm lấy cả có lẫn không. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn11), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
