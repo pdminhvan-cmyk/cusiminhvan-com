@@ -50,5 +50,7 @@ updated: 2026-10-20
 
 **Đối chiếu ngôn ngữ.** Pāḷi *mettā / karuṇā* · Sanskrit *maitrī / karuṇā* · Hán **慈 / 悲 (từ / bi)** · English *loving-kindness / compassion*.
 
+**Trang riêng.** [Từ (mettā)](/tra-cuu/tu-metta/) · [Bi (karuṇā)](/tra-cuu/bi-karuna/) · [Hỷ (muditā)](/tra-cuu/hy-mudita/) · [Tứ vô lượng tâm](/tra-cuu/tu-vo-luong-tam/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn31), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

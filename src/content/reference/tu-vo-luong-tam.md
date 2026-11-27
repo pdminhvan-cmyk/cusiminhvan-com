@@ -35,11 +35,11 @@ siddham: "𑖀𑖢𑖿𑖨𑖦𑖯𑖜"
 english: "Four Immeasurables"
 han: "四無量心"
 definition: |
-  **Tứ vô lượng tâm** là chữ Hán 四無量心 (Tứ vô lượng tâm), dịch Pāḷi *appamaññā* (Sanskrit *apramāṇa*): "không đo lường được". Bốn tâm cũng được gọi là *brahmavihāra*, bốn Phạm trú, chỗ ở của Phạm thiên. Tiếng Anh: *Four Immeasurables*.
+  **Tứ vô lượng tâm** là chữ Hán 四無量心 (Tứ vô lượng tâm), dịch Pāḷi *appamaññā* (Sanskrit *apramāṇa*), nghĩa là không đo lường được. Bốn tâm cũng được gọi là *brahmavihāra*, bốn Phạm trú, chỗ ở của Phạm thiên. Tiếng Anh: *Four Immeasurables*.
 
   Bốn tâm là **từ** (*mettā*, mong chúng sanh an vui), **bi** (*karuṇā*, mong chúng sanh thoát khổ), **hỷ** (*muditā*, vui với điều lành của người), **xả** (*upekkhā*, tâm bình thản, không thiên vị). Tứ vô lượng tâm nghĩa là gì? Là bốn tâm ấy được trải ra không giới hạn, một phương, hai phương, cho đến khắp thế giới, như kinh [MN 7](/blog/mn7-kinh-vi-du-tam-vai-vattha/) mô tả.
 origin: |
-  Trong Đại Kinh Giáo Giới La-hầu-la ([MN 62](/blog/mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada/)), mỗi tâm có một đối trị riêng: từ đoạn sân, bi đoạn hại, hỷ đoạn bất lạc, xả đoạn chống đối. Kinh Makhādeva ([MN 83](/blog/mn83-kinh-makhadeva-maghadeva/)) cho thấy giới hạn của chúng: tu bốn Phạm trú đưa đến cõi Phạm thiên, chưa phải Niết-bàn, nếu không đi cùng [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/).
+  Trong Đại Kinh Giáo Giới La-hầu-la ([MN 62](/blog/mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada/)), mỗi tâm có một đối trị riêng: từ đoạn sân, bi đoạn hại, hỷ đoạn bất lạc, xả đoạn hận tâm. Kinh Makhādeva ([MN 83](/blog/mn83-kinh-makhadeva-maghadeva/)) cho thấy giới hạn của chúng: tu bốn Phạm trú đưa đến cõi Phạm thiên, chưa phải Niết-bàn, nếu không đi cùng [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/).
 stories:
   - title: "Bà Vedehikā và nữ tỳ Kālī"
     summary: |
@@ -56,8 +56,17 @@ sources:
   - kinh: "MN 62 - Đại Kinh Giáo Giới La-hầu-la"
     ref: "đối trị của từng tâm"
     url: "/blog/mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada/"
-relatedTerms: ["tu-bi", "upekkha", "pham-thien", "bat-chanh-dao", "chanh-dinh"]
+relatedTerms: ["tu-metta", "bi-karuna", "hy-mudita", "upekkha", "tu-bi", "pham-thien", "bat-chanh-dao", "chanh-dinh"]
 ---
+
+### Bảng Tứ vô lượng tâm
+
+| Tâm | Pāḷi | Nội dung | Đối trị (MN 62) |
+|---|---|---|---|
+| [Từ](/tra-cuu/tu-metta/) | *mettā* | mong chúng sanh an vui | sân tâm |
+| [Bi](/tra-cuu/bi-karuna/) | *karuṇā* | mong chúng sanh thoát khổ | hại tâm |
+| [Hỷ](/tra-cuu/hy-mudita/) | *muditā* | vui với điều lành của người | bất lạc |
+| [Xả](/tra-cuu/upekkha/) | *upekkhā* | tâm bình thản, không thiên vị | hận tâm |
 
 ### Tứ vô lượng tâm trong cái nhìn Đại Thừa
 
