@@ -1,8 +1,13 @@
 ---
-term: "Vô thường (anicca)"
+term: "Vô thường"
+aliases: ["Vô thường (anicca)", "anicca", "anitya", "Impermanence", "無常"]
+seoTitle: "Vô thường (anicca) là gì? Nghĩa theo kinh Nikāya"
+seoDescription: "Vô thường (anicca) là gì: sắc thọ tưởng hành thức đều biến đổi, theo SN 22.59 và lời dạy cuối cùng trong DN 16; vô thường dẫn đến khổ và vô ngã."
+hanViet: "Vô thường"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-vo-thuong-hero-v1.webp"
 group: nen-tang
-summary: "Mọi sự vật, hiện tượng đều luôn biến đổi, không cố định. Một trong ba đặc tướng của vạn pháp."
+summary: "Mọi pháp hữu vi đều sinh rồi diệt, không đứng yên. Đặc tướng thứ nhất trong ba tướng: vô thường, khổ, vô ngã."
 posts:
   - slug: "bat-dai-nhan-giac-t779"
     title: "Kinh Bát Đại Nhân Giác (T779) - Tám điều giác ngộ của bậc đại nhân"
@@ -31,8 +36,58 @@ posts:
   - slug: "mn147-tieu-kinh-giao-gioi-la-hau-la-cularahulovada"
     title: "MN147 — Tiểu Kinh Giáo Giới La-hầu-la"
 related: []
+updated: 2026-11-26
+pali: "anicca"
+sanskrit: "anitya"
+brahmi: "𑀅𑀦𑀺𑀘𑁆𑀘"
+devanagari: "अनित्य"
+siddham: "𑖀𑖡𑖰𑖝𑖿𑖧"
+english: "Impermanence"
+han: "無常"
+definition: |
+  **Vô thường** là chữ Hán 無常 (Vô thường) dịch từ Pāḷi *anicca* (Sanskrit *anitya*): tiền tố phủ định *a-* ghép với *nicca*, "thường còn", "bền vững". Nghĩa đen là không thường còn. Tiếng Anh thường dịch *impermanence*.
+
+  Vô thường nghĩa là gì trong kinh? Không phải một nhận xét chung chung rằng đời thay đổi. Kinh áp chữ này vào từng uẩn cụ thể: sắc, thọ, tưởng, hành, thức. Cái gì do duyên mà sinh thì cũng do duyên mà diệt, nên kinh gọi chung là các pháp hữu vi (*saṅkhata*).
+
+  Vô thường cũng là bậc thềm đầu của một chuỗi quán. Trong bài kinh thứ hai sau khi thành đạo, Đức Phật hỏi năm vị Tỷ-kheo:
+
+  > Sắc là thường hay vô thường? —Là vô thường, bạch Thế Tôn! —Cái gì vô thường là khổ hay lạc? —Là khổ, bạch Thế Tôn.
+
+  (Tương Ưng Bộ, [SN 22.59](https://suttacentral.net/sn22.59/vi/minh_chau), HT. Thích Minh Châu dịch.) Từ vô thường suy ra khổ, từ khổ suy ra không thể nhận cái ấy là "của tôi", "là tôi". Ba tướng vì vậy đi liền nhau.
+origin: |
+  Trong Kinh Vô Ngã Tướng ([SN 22.59](https://suttacentral.net/sn22.59/vi/minh_chau)), Đức Phật dạy năm vị Tỷ-kheo ở vườn Lộc Uyển xét lần lượt năm uẩn qua câu hỏi thường hay vô thường. Kinh ghi rằng nghe xong, tâm năm vị được giải thoát khỏi các lậu hoặc.
+
+  Vô thường còn là lời nhắc sau cùng. Kinh Đại Bát-niết-bàn ([DN 16](https://suttacentral.net/dn16/vi/minh_chau)) ghi lại lời dặn của Đức Phật trước khi nhập diệt, cũng là kết luận của cả một đời thuyết pháp.
+stories:
+  - title: "Lời cuối cùng ở Kusinārā"
+    summary: |
+      Đêm cuối cùng giữa hai cây sāla, Đức Phật hỏi chúng Tỷ-kheo đến ba lần xem còn ai nghi ngờ gì về Phật, Pháp, Tăng hay con đường không. Không ai lên tiếng. Ngài nói lời dặn sau chót: "Các pháp hữu vi là vô thường, hãy tinh tấn, chớ có phóng dật". Kinh ghi: "Ðó là lời cuối cùng Như Lai." (HT. Thích Minh Châu dịch.) Rồi Ngài nhập các tầng thiền và diệt độ.
+    ref: "DN 16 - Kinh Đại Bát-niết-bàn"
+  - title: "Năm vị Tỷ-kheo đầu tiên"
+    summary: |
+      Ở Isipatana, Đức Phật hỏi năm vị Tỷ-kheo từng uẩn một là thường hay vô thường, khổ hay lạc, có nên xem là "của tôi" không. Các vị đều đáp đúng. Bài kinh khép lại khi cả năm vị chứng quả A-la-hán.
+    ref: "SN 22.59 - Kinh Vô Ngã Tướng"
+sources:
+  - kinh: "SN 22.59 - Kinh Vô Ngã Tướng"
+    ref: "sắc thường hay vô thường"
+    url: "https://suttacentral.net/sn22.59/vi/minh_chau"
+  - kinh: "DN 16 - Kinh Đại Bát-niết-bàn"
+    ref: "lời cuối cùng"
+    url: "https://suttacentral.net/dn16/vi/minh_chau"
+  - kinh: "MN 22 - Kinh Ví Dụ Con Rắn"
+    ref: "quán năm uẩn vô thường"
+    url: "/blog/mn22-kinh-vi-du-con-ran-alagaddupama/"
+relatedTerms: ["kho", "vo-nga", "ngu-uan", "duyen-khoi", "niet-ban"]
 ---
 
-Mọi sự vật, hiện tượng đều luôn biến đổi, không cố định. Một trong ba đặc tướng của vạn pháp.
+### Vô thường trong cái nhìn Đại Thừa
 
-*Mục này đang được mở rộng.*
+*Kinh Kim Cang* (T235, Cưu-ma-la-thập dịch) khép lại bằng bài kệ quán vô thường quen thuộc:
+
+> 一切有為法，如夢、幻、泡、影，如露亦如電，應作如是觀。
+> *(Nhất thiết hữu vi pháp, như mộng, huyễn, bào, ảnh, như lộ diệc như điện, ưng tác như thị quán.)*
+
+(T08n0235, tr. 752b28-29; xem [bài Kim Cang 5](/blog/kim-cang-bat-nha-05-nhu-mong-huyen-t235/).) Sáu hình ảnh mộng, huyễn, bọt, bóng, sương, chớp cùng nói một ý với kinh Nikāya: pháp hữu vi không có chỗ đứng yên. Đại Thừa đi thêm một bước, dùng vô thường làm cửa vào tánh Không.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
