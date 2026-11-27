@@ -33,7 +33,7 @@ siddham: "𑖭𑖦𑖿𑖧𑖎𑖿𑖭𑖿𑖦𑖴𑖝𑖰"
 english: "Right Mindfulness"
 han: "正念"
 definition: |
-  **Chánh niệm** là chữ Hán 正念 (Chánh niệm), dịch Pāḷi *sammāsati* (Sanskrit *samyaksmṛti*). *Sati* vốn nghĩa là nhớ; trong thiền nó là sự nhớ biết, giữ tâm có mặt với cái đang xảy ra. Tiếng Anh: *Right Mindfulness*.
+  **Chánh niệm** là chữ Hán 正念 (Chánh (chính) niệm), dịch Pāḷi *sammāsati* (Sanskrit *samyaksmṛti*). *Sati* vốn nghĩa là nhớ; trong thiền nó là sự nhớ biết, giữ tâm có mặt với cái đang xảy ra. Tiếng Anh: *Right Mindfulness*.
 
   Chánh niệm nghĩa là gì theo kinh? Kinh Phân Tích định nghĩa bằng bốn niệm xứ: "Tỷ-kheo sống quán thân trên thân, nhiệt tâm, tỉnh giác, chánh niệm, với mục đích điều phục tham ưu ở đời" (Tương Ưng Bộ, [SN 45.8](https://suttacentral.net/sn45.8/vi/minh_chau), HT. Thích Minh Châu dịch), và cũng vậy với thọ, tâm, pháp.
 

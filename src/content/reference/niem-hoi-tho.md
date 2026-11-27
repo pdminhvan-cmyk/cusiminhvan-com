@@ -31,7 +31,7 @@ siddham: "𑖁𑖡𑖯𑖢𑖯𑖡𑖭𑖿𑖦𑖴𑖝𑖰"
 english: "Mindfulness of Breathing"
 han: "安那般那念"
 definition: |
-  **Niệm hơi thở** dịch Pāḷi *ānāpānassati* (Sanskrit *ānāpānasmṛti*): *āna* là thở vào, *apāna* là thở ra, *sati* là niệm. Hán phiên âm 安那般那念 (An-na-ban-na niệm), gọi tắt An-ban. Tiếng Anh: *Mindfulness of Breathing*.
+  **Niệm hơi thở** dịch Pāḷi *ānāpānassati* (Sanskrit *ānāpānasmṛti*): *āna* là thở vào, *apāna* là thở ra, *sati* là niệm. Hán phiên âm 安那般那念 (An-na-ban (bàn)-na niệm), gọi tắt An-ban. Tiếng Anh: *Mindfulness of Breathing*.
 
   Niệm hơi thở nghĩa là gì? Người tu đến khu rừng, gốc cây hay nhà trống, ngồi kiết-già, lưng thẳng, an trú niệm trước mặt, rồi biết rõ từng hơi thở vào, thở ra. Từ đó đi qua **mười sáu bước**: biết hơi thở dài, ngắn, cảm giác toàn thân, an tịnh thân hành; cảm giác hỷ, lạc, tâm hành; cảm giác tâm, làm tâm hân hoan, định, giải thoát; quán vô thường, ly tham, đoạn diệt, từ bỏ.
 origin: |

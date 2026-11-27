@@ -33,7 +33,7 @@ siddham: "𑖭𑖦𑖿𑖧𑖎𑖿𑖭𑖦𑖯𑖠𑖰"
 english: "Right Concentration"
 han: "正定"
 definition: |
-  **Chánh định** là chữ Hán 正定 (Chánh định), dịch Pāḷi *sammāsamādhi* (Sanskrit *samyaksamādhi*). *Samādhi* là sự gom tâm lại, tâm an trú trên một đối tượng. Tiếng Anh: *Right Concentration*.
+  **Chánh định** là chữ Hán 正定 (Chánh (chính) định), dịch Pāḷi *sammāsamādhi* (Sanskrit *samyaksamādhi*). *Samādhi* là sự gom tâm lại, tâm an trú trên một đối tượng. Tiếng Anh: *Right Concentration*.
 
   Chánh định nghĩa là gì? Kinh Phân Tích định nghĩa bằng bốn tầng [thiền](/tra-cuu/thien-jhana/), mở đầu: "Tỷ-kheo ly dục, ly pháp bất thiện, chứng và trú Thiền thứ nhất, một trạng thái hỷ lạc do ly dục sanh, có tầm, có tứ" (Tương Ưng Bộ, [SN 45.8](https://suttacentral.net/sn45.8/vi/minh_chau), HT. Thích Minh Châu dịch). Tiếp theo là thiền thứ hai, thứ ba, và thiền thứ tư "xả niệm thanh tịnh".
 

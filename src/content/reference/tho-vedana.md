@@ -33,7 +33,7 @@ siddham: "𑖪𑖸𑖟𑖡𑖯"
 english: "Feeling (feeling tone)"
 han: "受"
 definition: |
-  **Thọ** là chữ Hán 受 (Thọ), dịch Pāḷi và Sanskrit *vedanā*, từ gốc *vid* (biết, cảm biết). Đây không phải cảm xúc phức tạp như giận hay thương, mà là sắc thái dễ chịu, khó chịu hay trung tính của một kinh nghiệm. Tiếng Anh: *feeling* hay *feeling tone*.
+  **Thọ** là chữ Hán 受 (Thọ (thụ)), dịch Pāḷi và Sanskrit *vedanā*, từ gốc *vid* (biết, cảm biết). Đây không phải cảm xúc phức tạp như giận hay thương, mà là sắc thái dễ chịu, khó chịu hay trung tính của một kinh nghiệm. Tiếng Anh: *feeling* hay *feeling tone*.
 
   Thọ nghĩa là gì trong kinh? Thường chia ba: **lạc thọ**, **khổ thọ**, **bất khổ bất lạc thọ**. Trong [Kinh Nhiều Cảm Thọ (MN 59)](/blog/mn59-kinh-nhieu-cam-tho-bahuvedaniya/), Đức Phật cho biết có thể nói hai thọ, ba thọ, năm, sáu, cho đến một trăm lẻ tám thọ, tùy pháp môn; các cách đếm ấy không mâu thuẫn nhau.
 
