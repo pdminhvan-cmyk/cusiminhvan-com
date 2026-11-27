@@ -43,6 +43,16 @@ updated: 2026-10-31
 
 **Bốn chi phần Dự lưu.** Ở bản Pāḷi tương đương SN 55.26, lời khen ấy là *cattāri sotāpattiyaṅgāni dasahākārehi vibhajissatī* — "phân tích bốn chi phần Dự lưu (*sotāpattiyaṅga*) theo mười cách"; bài giảng ở đó mở đầu bằng ba tịnh tín bất động (*aveccappasāda*) đối với Phật, Pháp, Tăng, cộng với giới bậc Thánh ưa thích (*ariyakantāni sīlāni*). Dịch giả Tuệ Sỹ đoán "bốn" trong MA28 là bốn Dự lưu chi khác: “1/ Thân cận thiện xứ, 2/ Kiến văn chánh pháp, 3/ Như lý tác ý, 4/ Pháp tùy pháp hành” (*Trung A-hàm* I, tr. 216, chú thích 21).
 
+### Điều kiện chứng quả Dự lưu
+
+- **Đoạn tận:** ba [kiết sử](/tra-cuu/kiet-su/) đầu là [thân kiến](/tra-cuu/than-kien/), nghi, giới cấm thủ. Kinh Ví Dụ Con Rắn nói: "những Tỷ-kheo nào đoạn trừ ba kiết sử, thì tất cả những vị ấy trở thành bậc Dự lưu, không còn bị đọa lạc ác thú, quyết định hướng đến chánh giác" ([MN 22](https://suttacentral.net/mn22/vi/minh_chau), HT. Thích Minh Châu dịch). Cùng ý trong [MN 6](https://suttacentral.net/mn6/vi/minh_chau), [MN 118](https://suttacentral.net/mn118/vi/minh_chau), [DN 6](https://suttacentral.net/dn6/vi/minh_chau), [AN 3.86](https://suttacentral.net/an3.86/vi/minh_chau).
+- **Còn lại:** hai hạ phần kiết sử dục tham và sân (chưa làm mỏng), cùng năm thượng phần kiết sử sắc ái, vô sắc ái, [mạn](/tra-cuu/kieu-man/), trạo cử, [vô minh](/tra-cuu/vo-minh/) ([AN 10.13](https://suttacentral.net/an10.13/vi/minh_chau), HT. Thích Minh Châu dịch).
+- **Tái sanh:** không còn đọa ác thú; bậc thấp nhất trong hàng Dự lưu là "Tối đa phải sanh lại bảy lần, sau khi dong ruỗi, luân chuyển tối đa bảy lần giữa chư Thiên và loài người, rồi đoạn tận khổ đau" ([AN 3.88](https://suttacentral.net/an3.88/vi/minh_chau), HT. Thích Minh Châu dịch).
+- **Các chi dự lưu (con đường đi vào):** Tôn giả Sāriputta trả lời Đức Phật: "Thân cận bậc Chân nhân, bạch Thế Tôn, là Dự lưu phần. Nghe diệu pháp là Dự lưu phần. Như lý tác ý là Dự lưu phần. Thực hành pháp và tùy pháp là Dự lưu phần." ([SN 55.5](https://suttacentral.net/sn55.5/vi/minh_chau), HT. Thích Minh Châu dịch.)
+- **Bốn pháp của người đã dự lưu:** lòng tin bất động đối với đức Phật, đối với Pháp, đối với chúng Tăng, và thành tựu "các giới được các bậc Thánh ái kính" ([SN 55.1](https://suttacentral.net/sn55.1/vi/minh_chau), HT. Thích Minh Châu dịch).
+
+Xem bảng so sánh bốn quả tại [Tứ thánh quả](/tra-cuu/tu-thanh-qua/).
+
 **Đối chiếu ngôn ngữ.** Pāḷi *sotāpanna* · Sanskrit *srotaāpanna* · Hán <span class="han">須陀洹</span> / <span class="han">預流</span> · English *stream-enterer*.
 
 ---

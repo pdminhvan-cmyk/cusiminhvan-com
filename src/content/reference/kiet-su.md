@@ -44,5 +44,7 @@ updated: 2026-10-31
 
 **Đối chiếu ngôn ngữ.** Pāḷi *saṁyojana* · Sanskrit *saṁyojana* · Hán <span class="han">結使</span> / <span class="han">結</span> · English *fetter*.
 
+**Kiết sử và bốn quả.** Dự lưu đoạn ba kiết sử đầu, Nhất lai làm mỏng tham, sân, si, Bất lai đoạn năm hạ phần, A-la-hán đoạn cả mười. Xem bảng so sánh tại [Tứ thánh quả](/tra-cuu/tu-thanh-qua/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn34), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka).
