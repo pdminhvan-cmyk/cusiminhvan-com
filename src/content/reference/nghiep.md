@@ -1,8 +1,13 @@
 ---
-term: "Nghiệp (kamma)"
+term: "Nghiệp"
+aliases: ["Nghiệp (kamma)", "kamma", "karma", "karman", "Karma", "業"]
+seoTitle: "Nghiệp (kamma) là gì? Nghĩa theo kinh Nikāya"
+seoDescription: "Nghiệp (kamma) là gì: tư tâm sở là nghiệp (AN 6.63), chúng sanh là chủ nhân của nghiệp, thừa tự của nghiệp (MN 135); vì sao người sinh ra khác nhau."
+hanViet: "Nghiệp"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-nghiep-hero-v1.webp"
 group: nghiep-coi
-summary: "Hành động có chủ ý (thân–khẩu–ý) và năng lực tạo quả của nó; nền tảng MN135."
+summary: "Hành động có chủ ý qua thân, khẩu, ý và quả báo của nó; chúng sanh là chủ nhân và thừa tự của nghiệp."
 posts:
   - slug: "sa1077-kinh-giac"
     title: "SA1077 - Kinh Giặc (Tạp A-hàm 1077, tương đương MN86)"
@@ -41,14 +46,44 @@ related:
     url: "https://suttacentral.net/an6.63/en/sujato"
   - label: "Digital Pāḷi Dictionary: kamma"
     url: "https://www.dpdict.net/"
-updated: 2026-10-20
+updated: 2026-11-26
+pali: "kamma"
+sanskrit: "karman"
+brahmi: "𑀓𑀫𑁆𑀫"
+devanagari: "कर्मन्"
+siddham: "𑖎𑖨𑖿𑖦𑖡𑖿"
+english: "Karma (intentional action)"
+han: "業"
+definition: |
+  **Nghiệp** là chữ Hán 業 (Nghiệp), dịch Pāḷi *kamma* (Sanskrit *karman*, gốc động từ *kṛ*, "làm"). Nghĩa đen chỉ là việc làm. Tiếng Anh giữ nguyên *karma*.
+
+  Nghiệp nghĩa là gì trong đạo Phật? Thời Đức Phật, *karman* thường chỉ nghi lễ tế tự của Bà-la-môn, còn phái Kỳ-na thì xem mọi hành động, kể cả vô ý, đều tạo nghiệp. Đức Phật đổi trọng tâm vào tâm: trong Tăng Chi Bộ ([AN 6.63](https://suttacentral.net/an6.63/vi/minh_chau)), Ngài tuyên bố chính tư tâm sở (*cetanā*, ý muốn, chủ ý) là nghiệp; có chủ ý rồi mới hành động bằng thân, lời, ý.
+
+  Nghiệp vì vậy không phải số mệnh. Cùng bài kinh dạy phải biết nghiệp, nguồn gốc nghiệp, các loại nghiệp, quả của nghiệp, sự đoạn diệt nghiệp, và con đường đoạn diệt nghiệp là Bát Chánh Đạo. Có quả, nhưng cũng có lối ra.
+origin: |
+  Thập thiện và thập ác nghiệp đạo là cách kinh phân loại nghiệp theo thân, khẩu, ý (xem [Thập thiện nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/)). Tiểu Kinh Nghiệp Phân Biệt ([MN 135](/blog/mn135-tieu-kinh-nghiep-phan-biet/)) giải thích vì sao người sinh ra khác nhau, còn Trung A-hàm 171 ([MA 171](/blog/ma171-dai-nghiep-phan-biet/)) cảnh báo đừng suy diễn máy móc: có người làm ác mà sinh cõi lành, vì nghiệp khác chín trước.
+stories:
+  - title: "Câu hỏi của thanh niên Subha"
+    summary: |
+      Thanh niên Subha, con trai Bà-la-môn Todeyya, hỏi vì sao loài người có người yểu, người thọ, người nhiều bệnh, người ít bệnh, người xấu, người đẹp, người nghèo, người giàu. Đức Phật đáp ngắn: "các loài hữu tình là chủ nhân của nghiệp, là thừa tự của nghiệp. Nghiệp là thai tạng, nghiệp là quyến thuộc, nghiệp là điểm tựa" (HT. Thích Minh Châu dịch). Rồi Ngài giảng từng cặp: sát sinh đưa đến yểu mạng, không sát sinh đưa đến sống lâu, và cứ thế.
+    ref: "MN 135 - Tiểu Kinh Nghiệp Phân Biệt"
+    slug: "mn135-tieu-kinh-nghiep-phan-biet"
+sources:
+  - kinh: "MN 135 - Tiểu Kinh Nghiệp Phân Biệt"
+    ref: "chủ nhân của nghiệp"
+    url: "/blog/mn135-tieu-kinh-nghiep-phan-biet/"
+  - kinh: "MA 171 - Kinh Đại Nghiệp Phân Biệt"
+    ref: "nghiệp chín không theo đường thẳng"
+    url: "/blog/ma171-dai-nghiep-phan-biet/"
+  - kinh: "AN 6.63 - Kinh Quyết Trạch"
+    ref: "tư tâm sở là nghiệp"
+    url: "https://suttacentral.net/an6.63/vi/minh_chau"
+relatedTerms: ["thap-thien-nghiep-dao", "bat-chanh-dao", "duyen-khoi", "vo-nga"]
 ---
 
-**Định nghĩa.** *Kamma* nghĩa đen là "hành động". Đức Phật định nghĩa cốt lõi là **sự cố ý** (*cetanā*): "Này các Tỷ-kheo, Ta nói ý muốn (tư/cetanā) là nghiệp" (AN 6.63). Nghiệp biểu hiện qua **ba cửa**: thân, khẩu, ý.
+### Nghiệp trong cái nhìn Đại Thừa
 
-**Vai trò trong MN135.** Nghiệp giải thích vì sao chúng sinh khác nhau — "[chúng sinh là chủ nhân của nghiệp](/tra-cuu/kammassaka)". Đây là **đạo đức nhân quả có tính giáo dục**, không phải định mệnh: ta chuyển hóa đời mình bằng cách chọn nghiệp lành.
-
-**Đối chiếu ngôn ngữ.** Pāḷi *kamma* · Sanskrit **karma** (कर्म) · Hán **業** (nghiệp) · English *action / deed / kamma*.
+Duy Thức học giải thích nghiệp bằng hạt giống (chủng tử, 種子): hành động có chủ ý gieo hạt vào thức A-lại-da, đủ duyên thì hạt khởi thành quả. *Thành Duy Thức Luận* (T1585) dùng mô hình này để trả lời câu hỏi mà vô ngã đặt ra: không có cái tôi thường còn thì nghiệp được giữ ở đâu. Đó là một cách giải thích về sau, kinh Nikāya không dùng khái niệm A-lại-da.
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn135), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
