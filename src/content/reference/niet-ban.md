@@ -45,12 +45,53 @@ related:
     url: "https://suttacentral.net/mn1/pli/ms"
   - label: "Digital Pāḷi Dictionary: nibbāna"
     url: "https://www.dpdict.net/"
-updated: 2026-10-20
+updated: 2026-11-26
+pali: "nibbāna"
+sanskrit: "nirvāṇa (निर्वाण)"
+han: "涅槃"
+definition: |
+  Chữ *nibbāna* gắn với động từ *nibbāti*, "tắt", "nguội đi", như ngọn lửa hết nhiên liệu hay hơi nóng dịu xuống. Hán dịch âm là 涅槃 (Niết-bàn), có khi dịch nghĩa là 滅度 (diệt độ) hay 寂滅 (tịch diệt). Bản dịch Anh của Bhikkhu Sujato chọn chữ *extinguishment*, sự dập tắt.
+
+  Cái được dập tắt là gì thì kinh nói rõ. Khi du sĩ Jambukhādaka hỏi Tôn giả Sāriputta Niết-bàn là gì, Tôn giả đáp: sự đoạn tận tham, đoạn tận sân, đoạn tận si, đó gọi là Niết-bàn (Tương Ưng Bộ, SN 38.1). Như vậy Niết-bàn trước hết không phải một nơi chốn hay một cõi trời, mà là sự chấm dứt của ba ngọn lửa trong tâm.
+
+  Trong Tứ Đế, Niết-bàn chính là Diệt đế, điều cần được chứng ngộ. Kinh *Phật Tự Thuyết* (Udāna 8.3) dùng một cách nói khác: có cái không sinh, không hữu, không tạo tác, không hữu vi; nếu không có cái ấy thì không có lối thoát ra khỏi cái sinh, cái hữu vi. Vì thế Niết-bàn được xếp vào pháp vô vi (*asaṅkhata*), không do duyên tạo thành.
+
+  Kinh *Như Thị Thuyết* (Itivuttaka 44) phân hai loại: Niết-bàn còn dư y (*sa-upādisesa*), khi vị A-la-hán đã đoạn tận phiền não nhưng năm căn vẫn còn, vẫn cảm thọ vui khổ; và Niết-bàn không dư y (*anupādisesa*), khi thân ấy chấm dứt và mọi cảm thọ trở nên mát lạnh.
+origin: |
+  Niết-bàn không phải thuật ngữ do Phật giáo đặt ra; chữ này đã có trong ngôn ngữ thời ấy. Kinh *Thánh Cầu* (MN 26) kể lại rằng chính Bồ-tát ra đi tìm "vô thượng an ổn, khỏi các khổ ách, tức Niết-bàn", qua hai vị thầy Āḷāra Kālāma và Uddaka Rāmaputta, rồi rời bỏ cả hai vì thiền chứng của họ chưa đưa đến Niết-bàn.
+
+  Ngay ở *Kinh Pháp Môn Căn Bản* (MN 1), bài đầu Trung Bộ, Niết-bàn còn được liệt kê trong số những đối tượng mà kẻ phàm phu có thể đem ra "tưởng tri" và chấp thủ. Ghi chú này cho thấy kinh rất dè dặt: ngay cả mục tiêu cao nhất cũng có thể thành một khái niệm để bám.
+stories:
+  - title: "Ngọn lửa tắt đi về đâu?"
+    summary: |
+      Du sĩ Vacchagotta hỏi Đức Phật: một vị Như Lai tâm đã giải thoát thì sau khi chết sinh về đâu? Đức Phật không nhận câu "có sinh", "không sinh", "vừa sinh vừa không sinh" hay "không phải sinh cũng không phải không sinh". Ngài hỏi lại: nếu có ngọn lửa cháy trước mặt ông, ông có biết không? Nếu lửa tắt, ông có biết không? Và nếu có người hỏi lửa đã tắt ấy đi về phương nào, đông, tây, nam hay bắc, ông trả lời sao? Vacchagotta đáp câu hỏi ấy không thích hợp: lửa cháy nhờ cỏ củi, hết cỏ củi thì gọi là tắt. Đức Phật nói vị Như Lai cũng vậy, sâu thẳm, khó đo lường như biển lớn.
+    ref: "MN 72 – Kinh Dạy Vacchagotta Về Lửa"
+    slug: "mn72-kinh-day-vacchagotta-ve-lua-aggivaccha"
+  - title: "Đi tìm vô thượng an ổn"
+    summary: |
+      Trước khi thành đạo, Bồ-tát học với Āḷāra Kālāma đến Vô sở hữu xứ, với Uddaka Rāmaputta đến Phi tưởng phi phi tưởng xứ. Ngài thấy các pháp ấy không đưa đến yểm ly, đoạn diệt, Niết-bàn nên lại ra đi, cuối cùng ngồi dưới cội cây ở Uruvelā và chứng được điều mình tìm.
+    ref: "MN 26 – Kinh Thánh Cầu"
+    slug: "mn26-kinh-thanh-cau-pasarasi"
+sources:
+  - kinh: "MN 72 – Kinh Dạy Vacchagotta Về Lửa"
+    ref: "ví dụ ngọn lửa tắt"
+    url: "/blog/mn72-kinh-day-vacchagotta-ve-lua-aggivaccha/"
+  - kinh: "MN 26 – Kinh Thánh Cầu"
+    ref: "tìm cầu vô thượng an ổn"
+    url: "/blog/mn26-kinh-thanh-cau-pasarasi/"
+  - kinh: "MN 1 – Kinh Pháp Môn Căn Bản"
+    ref: "đừng chấp cả Niết-bàn"
+    url: "/blog/mn1-kinh-phap-mon-can-ban/"
+  - kinh: "MN 38 – Đại Kinh Đoạn Tận Ái"
+    url: "/blog/mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya/"
+  - kinh: "SN 38.1 – Câu hỏi của Jambukhādaka (Pāḷi, SuttaCentral)"
+    url: "https://suttacentral.net/sn38.1/pli/ms"
+relatedTerms: ["tu-dieu-de", "duyen-khoi", "ai-tan-giai-thoat", "vacchagotta", "khong-tanh", "vo-nga"]
 ---
 
-**Định nghĩa.** *Nibbāna* — nghĩa đen "dập tắt" (ngọn lửa tham–sân–si); sự giải thoát tối hậu, vô vi.
+### Đại Thừa nhìn nhận
 
-**Đối chiếu ngôn ngữ.** Pāḷi *nibbāna* · Sanskrit **nirvāṇa** (निर्वाण) · Hán **涅槃** · English *Nibbāna/extinguishment* (Sujato dịch "extinguishment").
+*Trung Luận* của Bồ-tát Long Thọ dành phẩm 25 "Quán Niết-bàn" (觀涅槃品) cho đề tài này. Long Thọ xét lần lượt bốn khả năng: Niết-bàn là có, là không, vừa có vừa không, chẳng phải có chẳng phải không, và bác cả bốn, tương tự cách Đức Phật không nhận bốn câu hỏi của Vacchagotta trong MN 72. Ông đi đến kết luận nổi tiếng rằng giữa Niết-bàn và thế gian không có mảy may khác biệt (涅槃與世間，無有少分別, kệ 25.19, bản Hán Cưu-ma-la-thập, T1564). Ý không phải đời này đã là Niết-bàn, mà cả hai đều không có tự tánh: Niết-bàn là thấy ra thế gian vốn không, chứ không phải chạy đến một nơi khác.
 
 **Ghi chú từ MN1.** Ngay cả Niết-bàn cũng có thể bị phàm phu biến thành đối tượng để [nghĩ tưởng](/tra-cuu/mannana) và chấp thủ — cảnh tỉnh: đừng *bám* vào cả khái niệm cao quý nhất.
 
