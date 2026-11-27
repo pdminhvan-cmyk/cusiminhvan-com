@@ -5,7 +5,7 @@ seoTitle: "Bát Chánh Đạo là gì? Tám chi phần theo kinh Nikāya"
 seoDescription: "Bát Chánh Đạo là gì: chánh tri kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định theo SN 45.8 và DN 16."
 hanViet: "Bát chánh đạo"
 type: thuat-ngu
-image: "/images/posts/tra-cuu-bat-chanh-dao-hero-v1.webp"
+image: "/images/posts/tra-cuu-bat-chanh-dao-hero-v2.webp"
 group: tu-tap
 summary: "Con đường tám nhánh đưa đến diệt khổ: chánh tri kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định."
 posts:

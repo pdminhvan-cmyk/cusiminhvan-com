@@ -5,7 +5,7 @@ seoTitle: "Năm uẩn (ngũ uẩn) là gì? Sắc, thọ, tưởng, hành, thứ
 seoDescription: "Năm uẩn (ngũ uẩn, pañcakkhandha) là gì: sắc, thọ, tưởng, hành, thức theo SN 22.48; phân biệt năm uẩn và năm thủ uẩn, ví dụ đống bọt nước SN 22.95."
 hanViet: "Ngũ uẩn"
 type: thuat-ngu
-image: "/images/posts/tra-cuu-ngu-uan-hero-v1.webp"
+image: "/images/posts/tra-cuu-ngu-uan-hero-v2.webp"
 group: than-tam
 summary: "Năm nhóm làm nên một con người: sắc, thọ, tưởng, hành, thức. Khi bị chấp thủ thì gọi là năm thủ uẩn, và đó là khổ."
 posts:

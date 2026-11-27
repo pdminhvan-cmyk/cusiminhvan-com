@@ -1,7 +1,7 @@
 ---
 term: "Tứ Diệu Đế"
 type: thuat-ngu
-image: "/images/posts/tra-cuu-tu-dieu-de-hero-v1.webp"
+image: "/images/posts/tra-cuu-tu-dieu-de-hero-v2.webp"
 group: nen-tang
 summary: "Bốn chân lý cao quý: Khổ, Tập (nguyên nhân khổ), Diệt (chấm dứt khổ), Đạo (con đường diệt khổ). Nền tảng giáo lý nhà Phật."
 posts:

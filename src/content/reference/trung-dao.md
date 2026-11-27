@@ -5,7 +5,7 @@ seoTitle: "Trung đạo là gì? Con đường giữa theo kinh Nikāya"
 seoDescription: "Trung đạo là gì: tránh hai cực đoan đắm dục và khổ hạnh (SN 56.11), xa lìa có và không (SN 12.15); ví dụ dây đàn của Tôn giả Soṇa (AN 6.55)."
 hanViet: "Trung đạo"
 type: thuat-ngu
-image: "/images/posts/tra-cuu-trung-dao-hero-v1.webp"
+image: "/images/posts/tra-cuu-trung-dao-hero-v2.webp"
 group: nen-tang
 summary: "Con đường giữa, xa lìa hai cực đoan đắm dục và khổ hạnh; về kiến giải thì xa lìa có và không."
 posts:

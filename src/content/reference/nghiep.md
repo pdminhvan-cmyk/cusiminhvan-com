@@ -5,7 +5,7 @@ seoTitle: "Nghiệp (kamma) là gì? Nghĩa theo kinh Nikāya"
 seoDescription: "Nghiệp (kamma) là gì: suy tư (cetanā) là nghiệp (AN 6.63), chúng sanh là chủ nhân của nghiệp, thừa tự của nghiệp (MN 135); vì sao người sinh ra khác nhau."
 hanViet: "Nghiệp"
 type: thuat-ngu
-image: "/images/posts/tra-cuu-nghiep-hero-v1.webp"
+image: "/images/posts/tra-cuu-nghiep-hero-v2.webp"
 group: nghiep-coi
 summary: "Hành động có chủ ý qua thân, khẩu, ý và quả báo của nó; chúng sanh là chủ nhân và thừa tự của nghiệp."
 posts:
