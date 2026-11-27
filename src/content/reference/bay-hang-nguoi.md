@@ -29,5 +29,7 @@ Hai hạng đầu "không còn việc phải làm nhờ không phóng dật"; n�
 
 **Đối chiếu ngôn ngữ.** Pāḷi *satta puggalā*. Danh sách này cũng xuất hiện trong [MN65](https://suttacentral.net/mn65) và được hệ thống hóa trong Puggalapaññatti (Bộ Nhân Chế Định).
 
+**Liên quan.** Bốn hướng bốn quả: [Tứ thánh quả](/tra-cuu/tu-thanh-qua/) · [Dự lưu](/tra-cuu/du-luu/) · [Nhất lai](/tra-cuu/nhat-lai/) · [Bất lai](/tra-cuu/bat-lai/) · [A-la-hán](/tra-cuu/a-la-han/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn70) (Pāḷi + các bản dịch); Chú giải Trung Bộ Kinh (Papañcasūdanī). Đối chiếu Abhidhamma mang tính tham khảo học thuật.

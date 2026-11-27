@@ -71,5 +71,7 @@ Danh sách mười kiết sử theo [AN 10.13](https://suttacentral.net/an10.13/
 
 Kinh điển Đại Thừa vẫn nhắc bốn quả Thanh văn, như Kinh Kim Cang hỏi Tu-bồ-đề về Tu-đà-hoàn, Tư-đà-hàm, A-na-hàm, A-la-hán. Phần này chỉ nêu ý chung, chưa dẫn vị trí cụ thể.
 
+**Bảy hạng người.** Ngoài cách chia bốn hướng bốn quả, Kinh Kīṭāgiri (MN 70) phân người tu thành bảy hạng theo tín, tuệ và thân chứng: xem [Bảy hạng người](/tra-cuu/bay-hang-nguoi/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

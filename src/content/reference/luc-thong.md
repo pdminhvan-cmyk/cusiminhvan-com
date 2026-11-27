@@ -1,0 +1,54 @@
+---
+term: "Lục thông"
+aliases: ["Sáu thắng trí", "Sáu thần thông", "Lục thần thông", "luc thong", "abhiññā", "chaḷabhiññā", "ṣaḍabhijñā", "Six Higher Knowledges", "六通"]
+seoTitle: "Lục thông là gì? Sáu thắng trí trong Kinh Ước Nguyện (MN 6)"
+seoDescription: "Lục thông là gì: thần túc, thiên nhĩ, tha tâm, túc mạng, thiên nhãn, lậu tận; Kinh Ước Nguyện (MN 6) đặt mỗi thông trên nền giới luật và thiền định."
+hanViet: "Lục thông"
+type: thuat-ngu
+image: "/images/posts/tra-cuu-luc-thong-hero-v1.webp"
+group: qua-vi
+summary: "Sáu thắng trí: thần túc, thiên nhĩ, tha tâm, túc mạng, thiên nhãn và lậu tận; thông thứ sáu, lậu tận, là giải thoát."
+posts: []
+related: []
+updated: 2026-11-27
+pali: "chaḷabhiññā"
+brahmi: "𑀙𑀴𑀪𑀺𑀜𑁆𑀜𑀸"
+sanskrit: "ṣaḍabhijñā"
+devanagari: "षडभिज्ञा"
+siddham: "𑖬𑖚𑖥𑖰𑖕𑖿𑖗𑖯"
+english: "Six Higher Knowledges"
+han: "六通"
+definition: |
+  **Lục thông** là chữ Hán 六通 (Lục thông), sáu loại thắng trí. Pāḷi *chaḷabhiññā* (*cha* là sáu, *abhiññā* là thắng trí, sự biết vượt trội), Sanskrit *ṣaḍabhijñā*. Tiếng Anh: *Six Higher Knowledges*.
+
+  Lục thông nghĩa là gì? Là sáu năng lực của tâm đã định: 神足通 (Thần túc thông), 天耳通 (Thiên nhĩ thông), 他心通 (Tha tâm thông), 宿命通 (Túc mạng (mệnh) thông), 天眼通 (Thiên nhãn thông) và 漏盡通 (Lậu tận thông). Thông thứ sáu, đoạn tận lậu hoặc, là chỗ đạt đến của bậc [A-la-hán](/tra-cuu/a-la-han/).
+origin: |
+  Kinh Ước Nguyện ([MN 6](/blog/mn6-kinh-uoc-nguyen-akankheyya/)) nêu từng thông như một ước nguyện của vị Tỷ-kheo. Nguyện thứ nhất: "Mong rằng ta chứng được các loại thần thông!" Nguyện thiên nhĩ: nghe "hai loại tiếng, chư Thiên và loài Người, ở xa hay ở gần". Tiếp theo là biết tâm người khác, nhớ các đời quá khứ, thấy chúng sanh chết đi sanh lại tùy theo nghiệp. Nguyện cuối là chứng "tâm giải thoát, tuệ giải thoát không có lậu hoặc" (Trung Bộ, [MN 6](/blog/mn6-kinh-uoc-nguyen-akankheyya/), HT. Thích Minh Châu dịch).
+
+  Điều đáng chú ý là sau mỗi ước nguyện, kinh lặp lại cùng một điều kiện: vị ấy phải sống viên mãn giới luật, nội tâm tịch tịnh, không gián đoạn thiền định, thành tựu quán hạnh. Thần thông không phải mục tiêu riêng, mà là kết quả phụ của con đường giới, định, tuệ. Kinh Sa-môn Quả ([DN 2](https://suttacentral.net/dn2/vi/minh_chau)) cũng kể các thông này theo thứ tự, sau khi tâm đã định tĩnh, nhu nhuyến, dễ sử dụng.
+
+  Ba thông cuối (túc mạng, thiên nhãn, lậu tận) trùng với [Ba minh](/tra-cuu/tam-minh/), ba trí Đức Phật chứng trong đêm thành đạo. Thiên nhãn thấy chúng sanh tái sanh trong các cõi của [Lục đạo](/tra-cuu/luc-dao/).
+sources:
+  - kinh: "MN 6 - Kinh Ước Nguyện"
+    ref: "sáu ước nguyện, mỗi nguyện cần giới định"
+    url: "/blog/mn6-kinh-uoc-nguyen-akankheyya/"
+  - kinh: "DN 2 - Kinh Sa-môn Quả"
+    ref: "thứ tự các thông sau thiền"
+    url: "https://suttacentral.net/dn2/vi/minh_chau"
+relatedTerms: ["tam-minh", "a-la-han", "thien-jhana", "lau-hoac", "tu-nhu-y-tuc", "luc-dao"]
+---
+
+### Bảng Lục thông
+
+| Thông | Chữ Hán | Nội dung (theo MN 6) |
+|---|---|---|
+| Thần túc thông | 神足通 (Thần túc thông) | một thân hiện nhiều thân, đi qua vách, đi trên nước, bay trên hư không |
+| Thiên nhĩ thông | 天耳通 (Thiên nhĩ thông) | nghe tiếng chư Thiên và loài Người, xa hay gần |
+| Tha tâm thông | 他心通 (Tha tâm thông) | biết tâm có tham hay không tham, có sân, có si, định hay tán loạn |
+| Túc mạng (mệnh) thông | 宿命通 (Túc mạng (mệnh) thông) | nhớ nhiều đời quá khứ, tên, dòng họ, khổ lạc, tuổi thọ |
+| Thiên nhãn thông | 天眼通 (Thiên nhãn thông) | thấy chúng sanh chết và sanh tùy theo hạnh nghiệp |
+| Lậu tận thông | 漏盡通 (Lậu tận thông) | đoạn trừ các lậu hoặc, tâm giải thoát, tuệ giải thoát |
+
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

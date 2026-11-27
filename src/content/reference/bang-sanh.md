@@ -23,5 +23,7 @@ Trong [MN129 - Kinh Hiền Ngu](/blog/mn129-kinh-hien-ngu-balapandita/), Đức 
 
 **Đối chiếu ngôn ngữ.** Pāḷi *tiracchānayoni* · English *the animal realm* (Sujato) · Hán 畜生.
 
+**Trong Lục đạo.** Xem [Lục đạo](/tra-cuu/luc-dao/), [Địa ngục](/tra-cuu/dia-nguc/), [Ngạ quỷ](/tra-cuu/nga-quy/), [Cõi người](/tra-cuu/coi-nguoi/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral — MN 129](https://suttacentral.net/mn129).
