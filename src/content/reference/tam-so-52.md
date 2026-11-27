@@ -57,5 +57,9 @@ Duy Thức học kể 51 tâm sở trong sáu nhóm. Tụng 9 *Duy Thức Tam Th
 Các tụng 10-14 kể đủ: 5 biến hành, 5 biệt cảnh, 11 thiện, 6 phiền não, 20 tùy phiền não, 4 bất định ([T1586, tr. 60b-60c](https://cbetaonline.dila.edu.tw/zh/T1586_001)).
 
 
+### Cách đếm Duy Thức
+
+Xem [51 tâm sở](/tra-cuu/tam-so-51/) và [phiền não căn bản](/tra-cuu/phien-nao-can-ban/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
