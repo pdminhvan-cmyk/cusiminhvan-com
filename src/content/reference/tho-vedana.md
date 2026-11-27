@@ -1,9 +1,13 @@
 ---
 term: "Thọ (vedanā)"
+aliases: ["Thọ", "Cảm thọ", "vedanā", "Feeling", "受"]
+seoTitle: "Thọ (vedanā) là gì? Ba thọ và ví dụ hai mũi tên"
+seoDescription: "Thọ (vedanā) là gì: lạc thọ, khổ thọ, bất khổ bất lạc thọ; ví dụ hai mũi tên trong SN 36.6, người trí chỉ cảm thọ về thân, không thêm thọ về tâm."
+hanViet: "Thọ"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-tho-vedana-hero-v1.webp"
 group: than-tam
-aliases: ["thọ", "cảm thọ", "vedanā", "lạc thọ", "khổ thọ", "bất khổ bất lạc thọ"]
-summary: "Cảm giác dễ chịu, khó chịu hay trung tính khởi lên khi căn gặp cảnh; Thế Tôn phân tích thọ theo nhiều cách: 2, 3, 5, 6, 18, 36, 108."
+summary: "Cảm giác đi kèm mọi kinh nghiệm: lạc, khổ, hoặc không khổ không lạc; uẩn thứ hai trong năm uẩn và lãnh vực thứ hai của bốn niệm xứ."
 posts:
   - slug: "sa58-kinh-am-can"
     title: "SA58 - Kinh Ấm Căn (Tạp A-hàm 58, tương đương MN109)"
@@ -20,17 +24,43 @@ posts:
 related:
   - label: "MN59 — Kinh Nhiều Cảm Thọ"
     url: "/blog/mn59-kinh-nhieu-cam-tho-bahuvedaniya/"
-updated: 2026-10-24
+updated: 2026-11-27
+pali: "vedanā"
+sanskrit: "vedanā"
+brahmi: "𑀯𑁂𑀤𑀦𑀸"
+devanagari: "वेदना"
+siddham: "𑖪𑖸𑖟𑖡𑖯"
+english: "Feeling (feeling tone)"
+han: "受"
+definition: |
+  **Thọ** là chữ Hán 受 (Thọ), dịch Pāḷi và Sanskrit *vedanā*, từ gốc *vid* (biết, cảm biết). Đây không phải cảm xúc phức tạp như giận hay thương, mà là sắc thái dễ chịu, khó chịu hay trung tính của một kinh nghiệm. Tiếng Anh: *feeling* hay *feeling tone*.
+
+  Thọ nghĩa là gì trong kinh? Thường chia ba: **lạc thọ**, **khổ thọ**, **bất khổ bất lạc thọ**. Trong [Kinh Nhiều Cảm Thọ (MN 59)](/blog/mn59-kinh-nhieu-cam-tho-bahuvedaniya/), Đức Phật cho biết có thể nói hai thọ, ba thọ, năm, sáu, cho đến một trăm lẻ tám thọ, tùy pháp môn; các cách đếm ấy không mâu thuẫn nhau.
+
+  Thọ là uẩn thứ hai trong [năm uẩn](/tra-cuu/ngu-uan/), là chi thứ bảy của [duyên khởi](/tra-cuu/duyen-khoi/) (xúc duyên thọ, thọ duyên ái), và là lãnh vực thứ hai của [bốn niệm xứ](/tra-cuu/tu-niem-xu/).
+origin: |
+  Tiểu Kinh Phương Quảng ([MN 44](/blog/mn44-tieu-kinh-phuong-quang-culavedalla/)) nói mỗi thọ có tùy miên của nó: tham ở lạc thọ, sân ở khổ thọ, vô minh ở thọ trung tính. Chỗ thọ chuyển thành ái là mắt xích mà người tu có thể cắt, vì vậy kinh luôn dạy quán thọ: thấy nó sinh, thấy nó diệt, không chạy theo.
+stories:
+  - title: "Mũi tên thứ hai"
+    summary: |
+      Đức Phật ví người phàm khi gặp khổ thọ như người bị bắn một mũi tên rồi bị bắn tiếp mũi tên thứ hai: người ấy than khóc, đấm ngực, sân hận, rồi tìm lối thoát trong dục lạc; như vậy "người ấy cảm giác cảm thọ cả hai mũi tên". Còn bậc Thánh đệ tử chỉ trúng một mũi tên: "Vị ấy cảm giác chỉ một cảm thọ, cảm thọ về thân, không phải cảm thọ về tâm" ([SN 36.6](https://suttacentral.net/sn36.6/vi/minh_chau), HT. Thích Minh Châu dịch).
+    ref: "SN 36.6 - Kinh Mũi Tên"
+sources:
+  - kinh: "SN 36.6 - Kinh Mũi Tên"
+    ref: "ví dụ hai mũi tên"
+    url: "https://suttacentral.net/sn36.6/vi/minh_chau"
+  - kinh: "MN 59 - Kinh Nhiều Cảm Thọ"
+    ref: "các cách phân loại thọ"
+    url: "/blog/mn59-kinh-nhieu-cam-tho-bahuvedaniya/"
+  - kinh: "MN 44 - Tiểu Kinh Phương Quảng"
+    ref: "thọ và tùy miên"
+    url: "/blog/mn44-tieu-kinh-phuong-quang-culavedalla/"
+relatedTerms: ["ngu-uan", "tu-niem-xu", "duyen-khoi", "kho", "vo-thuong"]
 ---
 
-**Thọ** (*vedanā*) là cảm giác đi kèm mỗi kinh nghiệm: **lạc thọ** (dễ chịu), **khổ thọ** (khó chịu) và **bất khổ bất lạc thọ** (trung tính). Trong [MN59 — Kinh Nhiều Cảm Thọ](/blog/mn59-kinh-nhieu-cam-tho-bahuvedaniya/), Thế Tôn cho biết có thể nói về thọ theo **bảy pháp môn** khác nhau, nên các con số khác nhau không mâu thuẫn:
+### Thọ trong cái nhìn Đại Thừa
 
-- **2 thọ** — thọ nơi thân và thọ nơi ý.
-- **3 thọ** — lạc, khổ, bất khổ bất lạc.
-- **5 thọ** — theo năm quyền (lạc, khổ, hỷ, ưu, xả).
-- **6 thọ** — sáu thọ sinh từ sáu xúc (mắt, tai, mũi, lưỡi, thân, ý).
-- **18 thọ** — mười tám "ý hành" (quán xét) khi căn gặp cảnh.
-- **36 thọ** — sáu hỷ, sáu ưu, sáu xả, mỗi loại chia liên hệ tại gia và liên hệ xuất ly.
-- **108 thọ** — 36 thọ nhân cho ba thời quá khứ, hiện tại, vị lai.
+Đại Thừa xếp thọ vào năm uẩn và cũng quán nó là không. *Bát-nhã Tâm Kinh* nói thọ, tưởng, hành, thức cũng như sắc, đều không có tự tánh. Các luận Duy Thức thì xếp thọ vào năm tâm sở biến hành, luôn có mặt với mọi tâm. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
 
-(Chi tiết từng cách đếm: theo Chú giải *Papañcasūdanī* của MN59.)
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
