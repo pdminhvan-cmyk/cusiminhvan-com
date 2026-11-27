@@ -87,5 +87,7 @@ relatedTerms: ["tam-nghiep", "nghiep", "ngu-gioi", "bat-sat-sanh", "bat-du-dao",
 **Liên quan.** Mười nghiệp đạo chia theo [Tam nghiệp](/tra-cuu/tam-nghiep/) (thân 3, khẩu 4, ý 3). Bốn giới đầu của [Ngũ giới](/tra-cuu/ngu-gioi/) trùng với bốn nghiệp đạo: [Không sát sanh](/tra-cuu/bat-sat-sanh/) · [Không trộm cắp](/tra-cuu/bat-du-dao/) · [Không tà dâm](/tra-cuu/bat-ta-dam/) · [Không vọng ngữ](/tra-cuu/bat-vong-ngu/); giới thứ năm là [Không uống rượu](/tra-cuu/bat-am-tuu/).
 
 
+**Mười nghiệp đạo bất thiện có trang riêng.** Khẩu: [Nói hai lưỡi](/tra-cuu/luong-thiet/) · [Ác khẩu](/tra-cuu/ac-khau/) · [Ỷ ngữ](/tra-cuu/y-ngu/). Ý: [Tham](/tra-cuu/tham/) · [Sân](/tra-cuu/san/) · [Tà kiến](/tra-cuu/ta-kien/). Gốc của cả mười: [Tam độc](/tra-cuu/tam-doc/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

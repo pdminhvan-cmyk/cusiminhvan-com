@@ -75,5 +75,7 @@ relatedTerms: ["bat-chanh-dao", "tu-dieu-de", "chanh-niem", "chanh-dinh", "duyen
 
 Truyền thống Đại Thừa giữ chánh kiến làm chi đầu của Bát Chánh Đạo, đồng thời mở rộng nó thành cái thấy về tánh Không: thấy các pháp do duyên sinh nên không có tự tánh, kể cả các quan điểm. Ý ấy gần với lời MN 117 rằng biết tà kiến là tà kiến cũng là chánh kiến. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
 
+**Liên quan.** Đối nghịch của chánh kiến: [Tà kiến](/tra-cuu/ta-kien/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

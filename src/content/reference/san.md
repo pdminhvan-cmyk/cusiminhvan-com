@@ -46,5 +46,7 @@ relatedTerms: ["kiet-su", "duc-tham", "bat-lai", "nam-trien-cai", "tu-vo-luong-t
 
 Đại Thừa xếp sân vào sáu phiền não căn bản và nói nhẫn nhục là pháp đối trị. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
 
+**Trong Tam độc.** Sân là căn bản bất thiện thứ hai, cùng [Tham](/tra-cuu/tham/) và [Si](/tra-cuu/si/); xem [Tam độc](/tra-cuu/tam-doc/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

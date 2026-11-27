@@ -49,5 +49,7 @@ Các truyền thống Đại Thừa giữ vô minh ở đầu mười hai nhân 
 
 Vô minh là kiết sử thứ mười, cuối năm thượng phần theo Kinh Các Kiết Sử ([AN 10.13](https://suttacentral.net/an10.13/vi/minh_chau)); đoạn tận ở quả [A-la-hán](/tra-cuu/a-la-han/). Xem [bảng 10 kiết sử](/tra-cuu/kiet-su/) và [Tứ thánh quả](/tra-cuu/tu-thanh-qua/).
 
+**Liên quan.** Si (*moha*), căn bản bất thiện thứ ba trong [Tam độc](/tra-cuu/tam-doc/): xem [Si](/tra-cuu/si/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
