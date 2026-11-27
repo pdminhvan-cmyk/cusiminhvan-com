@@ -35,7 +35,7 @@ siddham: "𑖀𑖢𑖿𑖨𑖦𑖯𑖜"
 english: "Four Immeasurables"
 han: "四無量心"
 definition: |
-  **Tứ vô lượng tâm** là chữ Hán 四無量心 (Tứ vô lượng tâm), dịch Pāḷi *appamaññā* (Sanskrit *apramāṇa*): "không đo lường được". Bốn tâm cũng được gọi là *brahmavihāra*, bốn Phạm trú, chỗ ở của Phạm thiên. Tiếng Anh: *Four Immeasurables*.
+  **Tứ vô lượng tâm** là chữ Hán 四無量心 (Tứ vô lượng tâm), dịch Pāḷi *appamaññā* (Sanskrit *apramāṇa*), nghĩa là không đo lường được. Bốn tâm cũng được gọi là *brahmavihāra*, bốn Phạm trú, chỗ ở của Phạm thiên. Tiếng Anh: *Four Immeasurables*.
 
   Bốn tâm là **từ** (*mettā*, mong chúng sanh an vui), **bi** (*karuṇā*, mong chúng sanh thoát khổ), **hỷ** (*muditā*, vui với điều lành của người), **xả** (*upekkhā*, tâm bình thản, không thiên vị). Tứ vô lượng tâm nghĩa là gì? Là bốn tâm ấy được trải ra không giới hạn, một phương, hai phương, cho đến khắp thế giới, như kinh [MN 7](/blog/mn7-kinh-vi-du-tam-vai-vattha/) mô tả.
 origin: |
