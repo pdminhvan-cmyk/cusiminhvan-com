@@ -39,7 +39,7 @@ definition: |
 
   Bốn tâm là **từ** (*mettā*, mong chúng sanh an vui), **bi** (*karuṇā*, mong chúng sanh thoát khổ), **hỷ** (*muditā*, vui với điều lành của người), **xả** (*upekkhā*, tâm bình thản, không thiên vị). Tứ vô lượng tâm nghĩa là gì? Là bốn tâm ấy được trải ra không giới hạn, một phương, hai phương, cho đến khắp thế giới, như kinh [MN 7](/blog/mn7-kinh-vi-du-tam-vai-vattha/) mô tả.
 origin: |
-  Trong Đại Kinh Giáo Giới La-hầu-la ([MN 62](/blog/mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada/)), mỗi tâm có một đối trị riêng: từ đoạn sân, bi đoạn hại, hỷ đoạn bất lạc, xả đoạn chống đối. Kinh Makhādeva ([MN 83](/blog/mn83-kinh-makhadeva-maghadeva/)) cho thấy giới hạn của chúng: tu bốn Phạm trú đưa đến cõi Phạm thiên, chưa phải Niết-bàn, nếu không đi cùng [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/).
+  Trong Đại Kinh Giáo Giới La-hầu-la ([MN 62](/blog/mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada/)), mỗi tâm có một đối trị riêng: từ đoạn sân, bi đoạn hại, hỷ đoạn bất lạc, xả đoạn hận tâm. Kinh Makhādeva ([MN 83](/blog/mn83-kinh-makhadeva-maghadeva/)) cho thấy giới hạn của chúng: tu bốn Phạm trú đưa đến cõi Phạm thiên, chưa phải Niết-bàn, nếu không đi cùng [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/).
 stories:
   - title: "Bà Vedehikā và nữ tỳ Kālī"
     summary: |
