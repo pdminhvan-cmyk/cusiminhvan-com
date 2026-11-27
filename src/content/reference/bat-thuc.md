@@ -58,5 +58,9 @@ Tám thức là khung của Duy Thức học. Từ đó luận lập [tam tánh]
 
 Xem [tiền ngũ thức](/tra-cuu/tien-ngu-thuc/) (tụng 15).
 
+### Tám thức chuyển thành bốn trí
+
+Xem [chuyển thức thành trí](/tra-cuu/chuyen-thuc-thanh-tri/) và [năm vị tu Duy Thức](/tra-cuu/duy-thuc-ngu-vi/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

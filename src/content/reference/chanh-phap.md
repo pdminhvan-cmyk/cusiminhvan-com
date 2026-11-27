@@ -1,0 +1,47 @@
+---
+term: "Chánh pháp (Diệu pháp)"
+aliases: ["Chánh pháp", "Chính pháp", "Diệu pháp", "Tượng pháp", "saddhamma", "saddharma", "True Dharma", "Good Dharma", "saddhamma", "saddharma", "True Dharma", "正法"]
+seoTitle: "Chánh pháp là gì? Diệu pháp và tượng pháp trong kinh"
+seoDescription: "Chánh pháp là gì: giáo pháp chân thật của Đức Phật, Pāḷi saddhamma; kinh SN 16.13 nói năm pháp giữ Chánh pháp bền vững và tượng pháp làm Chánh pháp biến mất."
+hanViet: "Chánh (chính) pháp"
+type: thuat-ngu
+image: "/images/posts/tra-cuu-chanh-phap-hero-v1.webp"
+group: nen-tang
+summary: "Giáo pháp chân chánh của Đức Phật (saddhamma); kinh nói Chánh pháp còn hay mất là do bốn chúng có kính trọng Phật, Pháp, Tăng, học giới và thiền định."
+posts: []
+related: []
+updated: 2026-11-27
+pali: "saddhamma"
+brahmi: "𑀲𑀤𑁆𑀥𑀫𑁆𑀫"
+sanskrit: "saddharma"
+devanagari: "सद्धर्म"
+siddham: "𑖭𑖟𑖿𑖠𑖨𑖿𑖦"
+english: "True Dharma"
+han: "正法"
+definition: |
+  **Chánh pháp** dịch từ Pāḷi *saddhamma* (Sanskrit *saddharma*): *sad* là chân thật, tốt; *dhamma* là pháp. HT. Thích Minh Châu thường dịch là *diệu pháp*. Chữ Hán 正法 (Chánh (chính) pháp). Tiếng Anh: *True Dharma*.
+
+  Chánh pháp là gì? Là giáo pháp chân thật Đức Phật dạy, một trong [Tam bảo](/tra-cuu/tam-bao/). Kinh không nói Chánh pháp mất vì đất, nước, lửa, gió, mà vì người: "khi nào các người ngu có mặt, chính họ làm diệu pháp biến mất" (Tương Ưng Bộ, [SN 16.13](https://suttacentral.net/sn16.13/vi/minh_chau), HT. Thích Minh Châu dịch).
+origin: |
+  Cũng kinh ấy nêu năm điều giữ Chánh pháp: Tỷ-kheo, Tỷ-kheo-ni, nam cư sĩ, nữ cư sĩ sống kính trọng, tùy thuận bậc Đạo Sư, Chánh pháp, chúng Tăng, học giới và thiền định. Ngược lại năm điều ấy là năm *thối pháp* (Tương Ưng Bộ, [SN 16.13](https://suttacentral.net/sn16.13/vi/minh_chau), HT. Thích Minh Châu dịch).
+
+  Từ *tượng pháp* (*saddhammapatirūpaka*, pháp giống như Chánh pháp) trong kinh này về sau được truyền thống Hán tạng dùng để gọi một thời kỳ sau Chánh pháp.
+stories:
+  - title: "Đại Ca-diếp hỏi vì sao người chứng ít đi"
+    summary: |
+      Tôn giả Mahākassapa hỏi vì sao xưa học giới ít mà nhiều Tỷ-kheo chứng chánh trí, nay học giới nhiều mà người chứng ít. Đức Phật dạy: "Ví như, này Kassapa , vàng (thật) không biến mất khi nào vàng giả chưa hiện ra ở đời" ([SN 16.13](https://suttacentral.net/sn16.13/vi/minh_chau)). Diệu pháp cũng vậy: tượng pháp hiện ra thì diệu pháp biến mất.
+    ref: "Tương Ưng Bộ, SN 16.13"
+sources:
+  - kinh: "Tương Ưng Bộ, Tượng Pháp (SN 16.13)"
+    ref: "Saddhammappatirūpaka"
+    url: "https://suttacentral.net/sn16.13/vi/minh_chau"
+relatedTerms: ["tam-bao", "tam-hoc", "bat-chanh-dao", "tu-dieu-de", "tam-phap-an", "thien-tri-thuc"]
+---
+
+### Chánh pháp trong cái nhìn Đại Thừa
+
+Kinh *Diệu Pháp Liên Hoa* (*Saddharmapuṇḍarīka*) mang chính chữ *saddharma* trong tên; xem [kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/). Thuyết ba thời Chánh pháp, Tượng pháp, Mạt pháp là cách chia của truyền thống Hán tạng, kinh Pāḷi không chia như vậy.
+
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

@@ -37,5 +37,9 @@ Sau khi đoạn trừ, tâm được định tĩnh, Ngài tu tập định theo 
 
 **Đối chiếu ngôn ngữ.** Pāḷi *upakkilesa* · Sanskrit *upakleśa* · Hán **隨煩惱 (tùy phiền não)** · English *imperfections / corruptions of the mind*.
 
+### Trong 51 tâm sở Duy Thức
+
+Xem [51 tâm sở](/tra-cuu/tam-so-51/) và [phiền não căn bản](/tra-cuu/phien-nao-can-ban/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral — MN 128](https://suttacentral.net/mn128), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

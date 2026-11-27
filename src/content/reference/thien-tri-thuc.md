@@ -1,0 +1,45 @@
+---
+term: "Thiện tri thức (bạn lành)"
+aliases: ["Thiện tri thức", "Bạn lành", "Thiện hữu", "Thiện bạn hữu", "kalyāṇamitta", "kalyāṇamitra", "Spiritual friend", "Good friend", "kalyāṇamitta", "kalyāṇamitra", "Spiritual friend", "善知識"]
+seoTitle: "Thiện tri thức là gì? Bạn lành là toàn bộ Phạm hạnh"
+seoDescription: "Thiện tri thức là gì: người bạn lành dẫn ta vào đạo, Pāḷi kalyāṇamitta; trong SN 45.2 Đức Phật dạy thiện bạn hữu là toàn bộ Phạm hạnh, không phải một nửa."
+hanViet: "Thiện tri thức"
+type: thuat-ngu
+image: "/images/posts/tra-cuu-thien-tri-thuc-hero-v1.webp"
+group: tu-tap
+summary: "Bạn lành (kalyāṇamitta) giúp ta tu Bát Chánh Đạo; Đức Phật dạy đó là toàn bộ đời sống Phạm hạnh và tự nhận mình là bạn lành của chúng sanh."
+posts: []
+related: []
+updated: 2026-11-27
+pali: "kalyāṇamitta"
+brahmi: "𑀓𑀮𑁆𑀬𑀸𑀡𑀫𑀺𑀢𑁆𑀢"
+sanskrit: "kalyāṇamitra"
+devanagari: "कल्याणमित्र"
+siddham: "𑖎𑖩𑖿𑖧𑖯𑖜𑖦𑖰𑖝𑖿𑖨"
+english: "Spiritual friend"
+han: "善知識"
+definition: |
+  **Thiện tri thức** dịch từ Pāḷi *kalyāṇamitta* (Sanskrit *kalyāṇamitra*): *kalyāṇa* là tốt lành, *mitta* là bạn. HT. Thích Minh Châu dịch là *thiện bạn hữu*. Chữ Hán 善知識 (Thiện tri thức). Tiếng Anh: *Spiritual friend*.
+
+  Thiện tri thức là gì? Là người bạn lành giúp ta tu [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/). Đức Phật nói rõ vai trò ấy: "Do Ta lấy thiện làm bạn hữu, này Ānanda , nên các chúng sanh bị sanh được giải thoát khỏi sanh" (Tương Ưng Bộ, [SN 45.2](https://suttacentral.net/sn45.2/vi/minh_chau), HT. Thích Minh Châu dịch).
+origin: |
+  Trong kinh, có bạn lành thì Tỷ-kheo tu tám chi Thánh đạo, mỗi chi liên hệ đến viễn ly, ly tham, đoạn diệt, hướng đến từ bỏ (Tương Ưng Bộ, [SN 45.2](https://suttacentral.net/sn45.2/vi/minh_chau), HT. Thích Minh Châu dịch). Như vậy bạn lành không chỉ là người tốt bụng, mà là người đưa ta vào đường tu.
+stories:
+  - title: "A-nan nói bạn lành là một nửa Phạm hạnh"
+    summary: |
+      Tại thị trấn Sakkara của dòng Sakka, tôn giả Ānanda thưa rằng thiện bạn hữu là một nửa Phạm hạnh. Đức Phật bảo: "Chớ có nói vậy, này Ānanda" và dạy rằng "Toàn bộ Phạm hạnh này, này Ānanda , là thiện bạn hữu, thiện bạn đãng, thiện thân tình" ([SN 45.2](https://suttacentral.net/sn45.2/vi/minh_chau)).
+    ref: "Tương Ưng Bộ, SN 45.2"
+sources:
+  - kinh: "Tương Ưng Bộ, Một Nửa (SN 45.2)"
+    ref: "Upaḍḍha"
+    url: "https://suttacentral.net/sn45.2/vi/minh_chau"
+relatedTerms: ["bat-chanh-dao", "chanh-phap", "tam-bao", "chanh-kien", "tam-hoc"]
+---
+
+### Thiện tri thức trong cái nhìn Đại Thừa
+
+Phẩm Nhập Pháp Giới kinh Hoa Nghiêm kể đồng tử Thiện Tài đi tham vấn nhiều thiện tri thức; xem [Bồ-đề tâm](/tra-cuu/bo-de-tam/) (T279 q78).
+
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
