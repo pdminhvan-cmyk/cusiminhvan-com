@@ -72,10 +72,10 @@ Trong truyền thống Đại Thừa, bốn niệm xứ đứng đầu ba mươi
 
 | # | Chi |
 |---|---|
-| 1 | Thân niệm xứ |
-| 2 | Thọ niệm xứ |
-| 3 | Tâm niệm xứ |
-| 4 | Pháp niệm xứ |
+| 1 | [Thân niệm xứ](/tra-cuu/than-niem-xu/) |
+| 2 | [Thọ niệm xứ](/tra-cuu/tho-niem-xu/) |
+| 3 | [Tâm niệm xứ](/tra-cuu/tam-niem-xu/) |
+| 4 | [Pháp niệm xứ](/tra-cuu/phap-niem-xu/) |
 
 Bốn niệm xứ là một trong bảy nhóm của [37 phẩm trợ đạo](/tra-cuu/pham-tro-dao/).
 

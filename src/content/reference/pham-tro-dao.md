@@ -60,8 +60,8 @@ relatedTerms: ["bat-chanh-dao", "tu-niem-xu", "that-giac-chi", "chanh-niem", "ch
 
 | Nhóm | Các chi |
 |---|---|
-| [Bốn niệm xứ](/tra-cuu/tu-niem-xu/) (4) | Thân niệm xứ, Thọ niệm xứ, Tâm niệm xứ, Pháp niệm xứ |
-| Bốn chánh cần (4) | Luật nghi cần, Đoạn cần, Tu cần, Tùy hộ cần |
+| [Bốn niệm xứ](/tra-cuu/tu-niem-xu/) (4) | [Thân niệm xứ](/tra-cuu/than-niem-xu/), [Thọ niệm xứ](/tra-cuu/tho-niem-xu/), [Tâm niệm xứ](/tra-cuu/tam-niem-xu/), [Pháp niệm xứ](/tra-cuu/phap-niem-xu/) |
+| [Bốn chánh cần](/tra-cuu/tu-chanh-can/) (4) | [Luật nghi cần](/tra-cuu/luat-nghi-can/), [Đoạn cần](/tra-cuu/doan-can/), [Tu cần](/tra-cuu/tu-can/), [Tùy hộ cần](/tra-cuu/tuy-ho-can/) |
 | Bốn như ý túc (4) | Dục như ý túc, Tinh tấn như ý túc, Tâm như ý túc, Tư duy như ý túc |
 | Năm căn (5) | Tín, Tinh tấn, [Niệm](/tra-cuu/chanh-niem/), [Định](/tra-cuu/chanh-dinh/), Tuệ |
 | Năm lực (5) | Tín, Tinh tấn, [Niệm](/tra-cuu/chanh-niem/), [Định](/tra-cuu/chanh-dinh/), Tuệ |
