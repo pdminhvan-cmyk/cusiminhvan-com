@@ -64,7 +64,7 @@ updated: 2026-10-20
 
 ### Điều kiện chứng quả A-la-hán
 
-- **Đoạn tận:** cả mười [kiết sử](/tra-cuu/kiet-su/); ngoài năm hạ phần đã đoạn từ quả Bất lai, nay đoạn nốt năm thượng phần: sắc ái, vô sắc ái, [mạn](/tra-cuu/kieu-man/), trạo cử, [vô minh](/tra-cuu/vo-minh/) ([AN 10.13](https://suttacentral.net/an10.13/vi/minh_chau), HT. Thích Minh Châu dịch). Kinh Ví Dụ Con Rắn tả bậc A-la-hán: "các lậu hoặc đã tận, tu hành thành mãn, việc nên làm đã làm, gánh nặng đã đặt xuống, lý tưởng đã thành đạt, hữu kiết sử đã đoạn trừ, được giải thoát nhờ chánh trí" ([MN 22](https://suttacentral.net/mn22/vi/minh_chau), HT. Thích Minh Châu dịch).
+- **Đoạn tận:** cả mười [kiết sử](/tra-cuu/kiet-su/); ngoài năm hạ phần đã đoạn từ quả Bất lai, nay đoạn nốt năm thượng phần: [sắc ái](/tra-cuu/sac-ai/), [vô sắc ái](/tra-cuu/vo-sac-ai/), [mạn](/tra-cuu/kieu-man/), [trạo cử](/tra-cuu/trao-cu/), [vô minh](/tra-cuu/vo-minh/) ([AN 10.13](https://suttacentral.net/an10.13/vi/minh_chau), HT. Thích Minh Châu dịch). Kinh Ví Dụ Con Rắn tả bậc A-la-hán: "các lậu hoặc đã tận, tu hành thành mãn, việc nên làm đã làm, gánh nặng đã đặt xuống, lý tưởng đã thành đạt, hữu kiết sử đã đoạn trừ, được giải thoát nhờ chánh trí" ([MN 22](https://suttacentral.net/mn22/vi/minh_chau), HT. Thích Minh Châu dịch).
 - **Còn lại:** không còn kiết sử nào.
 - **Tái sanh:** không còn tái sanh. Vị ấy biết: "Sanh đã tận, phạm hạnh đã thành, những gì nên làm đã làm, không còn trở lui tại đây với một đời sống khác" ([MN 22](https://suttacentral.net/mn22/vi/minh_chau)).
 
