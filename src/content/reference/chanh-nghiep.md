@@ -25,7 +25,7 @@ definition: |
 
   Chữ *kammanta* khác với *kamma* ([nghiệp](/tra-cuu/nghiep/) nói chung). Chánh nghiệp chỉ phần việc làm của thân, còn lời nói thuộc [chánh ngữ](/tra-cuu/chanh-ngu/).
 origin: |
-  Ba điều của chánh nghiệp trùng với ba giới đầu của [năm giới](/tra-cuu/ngu-gioi/) và ba thân nghiệp trong mười nghiệp đạo. Trong [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/), nó đứng cùng chánh ngữ và chánh mạng trong phần giới. Đại Kinh Bốn Mươi ([MN 117](/blog/mn117-dai-kinh-bon-muoi-mahacattarisaka/)) dạy rằng chánh kiến, chánh tinh tấn, chánh niệm "chạy vòng theo" chánh nghiệp: biết tà nghiệp là tà, cố gắng bỏ nó, giữ niệm để sống trong chánh nghiệp.
+  Ba điều của chánh nghiệp trùng với ba giới đầu của năm giới và ba thân nghiệp trong mười nghiệp đạo. Trong [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/), nó đứng cùng chánh ngữ và chánh mạng trong phần giới. Đại Kinh Bốn Mươi ([MN 117](/blog/mn117-dai-kinh-bon-muoi-mahacattarisaka/)) dạy rằng chánh kiến, chánh tinh tấn, chánh niệm "chạy vòng theo" chánh nghiệp: biết tà nghiệp là tà, cố gắng bỏ nó, giữ niệm để sống trong chánh nghiệp.
 sources:
   - kinh: "SN 45.8 - Kinh Phân Tích"
     ref: "định nghĩa chánh nghiệp"

@@ -36,7 +36,7 @@ sources:
   - kinh: "AN 5.177 - Kinh Người Buôn Bán"
     ref: "năm nghề không nên làm"
     url: "https://suttacentral.net/an5.177/vi/minh_chau"
-relatedTerms: ["bat-chanh-dao", "chanh-nghiep", "chanh-ngu", "ngu-gioi", "pham-tro-dao"]
+relatedTerms: ["bat-chanh-dao", "chanh-nghiep", "chanh-ngu", "nghiep", "pham-tro-dao"]
 ---
 
 ### Chánh mạng trong cái nhìn Đại Thừa
