@@ -286,7 +286,7 @@ img { max-width: 100%; height: auto; }
 .term-names{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0}
 .term-names dt{font-weight:600;color:var(--fg-soft,#666)}
 .term-names dd{margin:0}
-.term-han{font-family:"MS Song","Noto Serif SC",serif;font-size:1.25rem;letter-spacing:.08em}
+.term-han{font-family:"MS Song","Noto Serif SC",serif;font-size:1.5rem;letter-spacing:.1em;line-height:1.2}
 .term-story+.term-story{border-top:1px dashed var(--line,#e6dfd3);margin-top:.8rem}
 .term-ref{font-size:.88rem;color:var(--fg-soft,#777)}
 .term-box ul{margin:0;padding-left:1.2rem}
@@ -294,4 +294,5 @@ img { max-width: 100%; height: auto; }
 .term-chips{display:flex;flex-wrap:wrap;gap:8px}
 .term-chip{display:inline-block;padding:4px 12px;border:1px solid var(--accent,#8a5a1f);border-radius:999px;text-decoration:none;font-size:.92rem}
 .term-body h3{color:var(--accent,#8a5a1f)}
-@media (max-width:600px){.term-box{padding:12px 14px}}
+.term-box p,.term-box li{text-align:left;hyphens:auto}
+@media (max-width:600px){.term-box{padding:12px 14px}.term-names{gap:4px 12px}}
