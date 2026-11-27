@@ -1,9 +1,9 @@
 ---
 term: "Bốn pháp chân đế (paramattha)"
-aliases: ["Tứ pháp chân đế", "Pháp chân đế", "Chân đế", "Thực tính pháp", "paramattha", "paramattha dhamma", "Ultimate realities", "Ultimate reality", "Four ultimates", "paramattha dhamma", "Ultimate realities", "真諦"]
+aliases: ["Tứ pháp chân đế", "Pháp chân đế", "Chân đế", "Thực tính pháp", "paramattha", "paramattha dhamma", "Ultimate realities", "Ultimate reality", "Four ultimates", "paramattha dhamma", "Ultimate realities"]
 seoTitle: "Bốn pháp chân đế là gì? Tâm, tâm sở, sắc, Niết-bàn"
 seoDescription: "Bốn pháp chân đế là gì: tâm, tâm sở, sắc và Niết-bàn, những pháp có thật tánh trong Vi Diệu Pháp, khác chế định như người, xe; theo CMA chương I."
-hanViet: "Chân đế"
+hanViet: ""
 type: thuat-ngu
 image: "/images/posts/tra-cuu-tu-phap-chan-de-hero-v1.webp"
 group: than-tam
@@ -14,7 +14,7 @@ updated: 2026-11-27
 pali: "paramattha dhamma"
 brahmi: "𑀧𑀭𑀫𑀢𑁆𑀣 𑀥𑀫𑁆𑀫"
 english: "Ultimate realities"
-han: "真諦"
+han: ""
 definition: |
   **Bốn pháp chân đế** dịch từ Pāḷi *paramattha dhamma*: *parama* là tối hậu, *attha* là nghĩa, thực tại. Tiếng Anh: *Ultimate realities*.
 
