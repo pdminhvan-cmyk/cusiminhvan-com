@@ -65,7 +65,7 @@ relatedTerms: ["bat-chanh-dao", "tu-niem-xu", "that-giac-chi", "chanh-niem", "ch
 | [Bốn như ý túc](/tra-cuu/tu-nhu-y-tuc/) (4) | [Dục như ý túc](/tra-cuu/duc-nhu-y-tuc/), [Tinh tấn như ý túc](/tra-cuu/tan-nhu-y-tuc/), [Tâm như ý túc](/tra-cuu/tam-nhu-y-tuc/), [Tư duy như ý túc](/tra-cuu/quan-nhu-y-tuc/) |
 | [Năm căn](/tra-cuu/ngu-can/) (5) | [Tín](/tra-cuu/tin-saddha/), [Tinh tấn](/tra-cuu/tinh-tan/), [Niệm](/tra-cuu/chanh-niem/), [Định](/tra-cuu/chanh-dinh/), [Tuệ](/tra-cuu/tue-panna/) |
 | [Năm lực](/tra-cuu/ngu-luc/) (5) | [Tín](/tra-cuu/tin-saddha/), [Tinh tấn](/tra-cuu/tinh-tan/), [Niệm](/tra-cuu/chanh-niem/), [Định](/tra-cuu/chanh-dinh/), [Tuệ](/tra-cuu/tue-panna/) |
-| [Bảy giác chi](/tra-cuu/that-giac-chi/) (7) | [Niệm](/tra-cuu/niem-giac-chi/), [Trạch pháp](/tra-cuu/trach-phap-giac-chi/), Tinh tấn, [Hỷ](/tra-cuu/hy-giac-chi/), [Khinh an](/tra-cuu/khinh-an-giac-chi/), Định, Xả |
+| [Bảy giác chi](/tra-cuu/that-giac-chi/) (7) | [Niệm](/tra-cuu/niem-giac-chi/), [Trạch pháp](/tra-cuu/trach-phap-giac-chi/), Tinh tấn, [Hỷ](/tra-cuu/hy-giac-chi/), [Khinh an](/tra-cuu/khinh-an-giac-chi/), [Định](/tra-cuu/dinh-giac-chi/), [Xả](/tra-cuu/xa-giac-chi/) |
 | [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/) (8) | [Chánh kiến](/tra-cuu/chanh-kien/), [Chánh tư duy](/tra-cuu/chanh-tu-duy/), [Chánh ngữ](/tra-cuu/chanh-ngu/), [Chánh nghiệp](/tra-cuu/chanh-nghiep/), [Chánh mạng](/tra-cuu/chanh-mang/), [Chánh tinh tấn](/tra-cuu/chanh-tinh-tan/), [Chánh niệm](/tra-cuu/chanh-niem/), [Chánh định](/tra-cuu/chanh-dinh/) |
 
 ### Ba mươi bảy phẩm trợ đạo trong cái nhìn Đại Thừa

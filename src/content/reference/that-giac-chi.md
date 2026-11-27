@@ -77,8 +77,8 @@ relatedTerms: ["pham-tro-dao", "tu-niem-xu", "niem-hoi-tho", "nam-trien-cai", "n
 | [Tinh tấn giác chi](/tra-cuu/tinh-tan/) | *viriya* | quán sát pháp, tinh tấn không thụ động | khi tâm thụ động |
 | [Hỷ giác chi](/tra-cuu/hy-giac-chi/) | *pīti* | tinh tấn, hỷ không liên hệ vật chất | khi tâm thụ động |
 | [Khinh an giác chi](/tra-cuu/khinh-an-giac-chi/) | *passaddhi* | ý hoan hỷ, thân tâm khinh an | khi tâm dao động |
-| Định giác chi | *samādhi* | thân khinh an, có lạc, tâm định | khi tâm dao động |
-| Xả giác chi | *upekkhā* | tâm định, khéo trú xả | khi tâm dao động |
+| [Định giác chi](/tra-cuu/dinh-giac-chi/) | *samādhi* | thân khinh an, có lạc, tâm định | khi tâm dao động |
+| [Xả giác chi](/tra-cuu/xa-giac-chi/) | *upekkhā* | tâm định, khéo trú xả | khi tâm dao động |
 
 ### Thất giác chi trong cái nhìn Đại Thừa
 
