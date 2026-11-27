@@ -29,7 +29,7 @@ siddham: "𑖡𑖱𑖪𑖨𑖜"
 english: "Five Hindrances"
 han: "五蓋"
 definition: |
-  **Năm triền cái** là cách gọi Việt của chữ Hán 五蓋 (Ngũ cái), dịch Pāḷi *pañca nīvaraṇāni*. *Nīvaraṇa* là cái che, cái chắn. Chữ "triền" (trói buộc) và "cái" (che đậy) gộp lại nói cả hai tác dụng. Tiếng Anh: *Five Hindrances*.
+  **Năm triền cái** là cách gọi Việt của chữ Hán 五蓋 (Ngũ cái), dịch Pāḷi *pañca nīvaraṇāni*. *Nīvaraṇa* là cái che, cái chắn. Chữ *triền* (trói buộc) và *cái* (che đậy) gộp lại nói cả hai tác dụng. Tiếng Anh: *Five Hindrances*.
 
   Năm triền cái gồm: **dục tham** (*kāmacchanda*), **sân** (*byāpāda*), **hôn trầm thụy miên** (*thīnamiddha*), **trạo hối** (*uddhaccakukkucca*), **nghi** (*vicikicchā*). Năm triền cái nghĩa là gì trong thực hành? Đó là năm thứ khiến tâm không thấy rõ, nên phải lắng chúng xuống trước khi vào [thiền](/tra-cuu/thien-jhana/).
 origin: |
