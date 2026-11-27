@@ -57,7 +57,7 @@ origin: |
 stories:
   - title: "Nước mắt và bốn biển lớn"
     summary: |
-      Ở Sāvatthi, Đức Phật hỏi các Tỷ-kheo cái gì nhiều hơn: nước trong bốn biển lớn, hay "dòng nước mắt tuôn chảy do các Ông than van, khóc lóc, phải hội ngộ với những gì không ưa, phải biệt ly với những gì mình thích, khi các Ông phải lưu chuyển luân hồi trong thời gian dài này" (HT. Thích Minh Châu dịch). Các vị đáp nước mắt nhiều hơn. Ngài kể ra những lần mất mẹ, mất cha, mất con, mất tài sản, rồi kết rằng như vậy đã đủ để nhàm chán các hành, ly tham, giải thoát.
+      Ở Sāvatthi, Đức Phật hỏi các Tỷ-kheo cái gì nhiều hơn: nước trong bốn biển lớn, hay "dòng nước mắt tuôn chảy do các Ông than van, khóc lóc, phải hội ngộ với những gì không ưa, phải biệt ly với những gì mình thích, khi các Ông phải lưu chuyển luân hồi trong thời gian dài này" (HT. Thích Minh Châu dịch). Các vị đáp nước mắt nhiều hơn. Ngài kể ra những lần mất mẹ, mất con gái, mất bà con, chịu bệnh tật, rồi kết rằng như vậy là vừa đủ để nhàm chán, từ bỏ, giải thoát đối với tất cả các hành.
     ref: "SN 15.3 - Kinh Nước Mắt"
 sources:
   - kinh: "SN 56.11 - Kinh Chuyển Pháp Luân"

@@ -79,7 +79,7 @@ stories:
     ref: "SN 44.10 - Kinh Ānanda (Atthattā)"
   - title: "Saccaka và quyền của nhà vua"
     summary: |
-      Saccaka, người nổi tiếng hay tranh luận ở Vesālī, khẳng định sắc là tự ngã của ông. Đức Phật hỏi lại: một vị vua có quyền trong lãnh thổ mình; vậy ông có quyền bảo sắc hãy như thế này, đừng như thế kia không? Saccaka không trả lời được và phải thừa nhận.
+      Saccaka, người nổi tiếng hay tranh luận ở Vesālī, khẳng định sắc là tự ngã của ông. Đức Phật hỏi lại: một vị vua có quyền trong lãnh thổ mình; vậy ông có quyền bảo sắc hãy như thế này, đừng như thế kia không? Saccaka đành thừa nhận vua có quyền ấy; đến câu hỏi về sắc thì ông im lặng, không đáp được.
     ref: "MN 35 - Tiểu Kinh Saccaka"
     slug: "mn35-tieu-kinh-saccaka-culasaccaka"
 sources:
