@@ -1,9 +1,13 @@
 ---
 term: "Không tánh (suññatā)"
+aliases: ["Không tánh", "Tánh không", "Tính không", "An trú Không", "suññatā", "sunnata", "suññatāvihāra", "khong tanh", "suññatā", "śūnyatā", "Emptiness", "空性"]
+seoTitle: "Không tánh (suññatā) là gì? An trú Không theo MN 121"
+seoDescription: "Không tánh (suññatā) là gì: thấy cái không có là không, cái còn lại là có, thật có, không điên đảo (MN 121); Tâm kinh: sắc tức thị không (T251)."
+hanViet: "Không tánh (tính)"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-khong-tanh-hero-v1.webp"
 group: nen-tang
-aliases: ["không tánh", "suññatā", "sunnata", "tánh không", "an trú không", "suññatāvihāra"]
-summary: "'Không' theo nghĩa thấy đúng như thật: cái gì không có thì nhận là không, cái còn lại thì nhận là có — không phải hư vô. MN121 dạy cách đi dần vào Không."
+summary: "Không theo nghĩa thấy đúng như thật: cái gì không có thì nhận là không, cái còn lại thì biết là có. Không phải hư vô."
 posts:
   - slug: "duy-ma-cat-13-pham-phap-cung-duong-chuc-luy-t475"
     title: "Kinh Duy-ma-cật phẩm 13-14: Phẩm Pháp Cúng Dường và Phẩm Chúc Lụy - Sống đúng pháp là cúng dường cao nhất (T475)"
@@ -28,14 +32,53 @@ posts:
 related:
   - label: "MN121 — Kinh Tiểu Không"
     url: "/blog/mn121-kinh-tieu-khong-culasunnata/"
-updated: 2026-10-26
+updated: 2026-11-27
+pali: "suññatā"
+brahmi: "𑀲𑀼𑀜𑁆𑀜𑀢𑀸"
+sanskrit: "śūnyatā"
+devanagari: "शून्यता"
+siddham: "𑖫𑖳𑖡𑖿𑖧𑖝𑖯"
+english: "Emptiness"
+han: "空性"
+definition: |
+  **Không tánh** là chữ Hán 空性 (Không tánh (tính)), Pāḷi *suññatā*, Sanskrit *śūnyatā*; *suñña* là trống, không có. Tiếng Anh: *Emptiness*.
+
+  Không tánh nghĩa là gì trong kinh Pāḷi? Kinh Tiểu Không ([MN 121](/blog/mn121-kinh-tieu-khong-culasunnata/)) cho một công thức: "cái gì không có mặt ở đây, vị ấy xem cái ấy là không có. Nhưng đối với cái còn lại, ở đây, vị ấy tuệ tri" rằng cái kia có, cái này có (Trung Bộ, [MN 121](/blog/mn121-kinh-tieu-khong-culasunnata/), HT. Thích Minh Châu dịch). Thấy như vậy gọi là "thật có, không điên đảo, sự thực hiện hoàn toàn thanh tịnh, không tánh". Không ở đây là vắng mặt một cái gì đó, không phải hư vô.
+origin: |
+  MN 121 lấy chính nơi Đức Phật đang ở làm ví dụ: "lâu đài Lộc Mẫu này không có voi, bò, ngựa", không có vàng bạc, không có đàn ông đàn bà tụ hội, "và chỉ có một cái không phải không, tức là sự nhất trí (ekattam) do duyên chúng Tỷ-kheo" (Trung Bộ, [MN 121](/blog/mn121-kinh-tieu-khong-culasunnata/), HT. Thích Minh Châu dịch).
+
+  Từ đó kinh dắt đi từng bậc: bỏ thôn tưởng, nhân tưởng, chỉ tác ý lâm tưởng; rồi địa tưởng, các xứ vô sắc, vô tướng tâm định, đến chỗ đoạn tận [lậu hoặc](/tra-cuu/lau-hoac/). Mỗi bậc đều thấy theo cùng công thức: cái gì vắng thì biết là vắng, cái gì còn thì biết là còn.
+
+  Kinh Bọt Nước ([SN 22.95](https://suttacentral.net/sn22.95/vi/minh_chau)) nhìn năm uẩn theo cùng tinh thần: sắc như đống bọt nước trên sông Hằng, thọ như bong bóng nước mưa, tưởng như ráng mặt trời giữa trưa, hành như cụm chuối, thức như trò ảo thuật nơi ngã tư; quán kỹ thì thấy chúng trống rỗng, không có lõi. Xem [Vô ngã](/tra-cuu/vo-nga/).
+stories:
+  - title: "Ānanda hỏi lại lời Phật ở Nagaraka"
+    summary: |
+      Một buổi chiều ở lâu đài Lộc Mẫu, Tôn giả [Ānanda](/tra-cuu/ananda/) từ chỗ độc cư đến hỏi Thế Tôn: ở thị trấn Nagaraka của dòng Sakka, con từng nghe Thế Tôn nói "Này Ānanda, Ta nhờ an trú không, nên nay an trú rất nhiều". Ānanda hỏi mình nghe và nhớ có đúng không. Thế Tôn xác nhận: "Thật vậy, này Ānanda, điều Ông đã nghe là nghe đúng, ghi nhớ đúng, tác ý đúng, thọ trì đúng" (Trung Bộ, [MN 121](/blog/mn121-kinh-tieu-khong-culasunnata/), HT. Thích Minh Châu dịch), rồi giảng cách đi vào Không từng bậc, bắt đầu bằng ví dụ chính lâu đài nơi hai thầy trò đang ở.
+    ref: "MN 121 - Kinh Tiểu Không"
+    slug: "mn121-kinh-tieu-khong-culasunnata"
+sources:
+  - kinh: "MN 121 - Kinh Tiểu Không"
+    ref: "công thức không tánh, an trú Không"
+    url: "/blog/mn121-kinh-tieu-khong-culasunnata/"
+  - kinh: "SN 22.95 - Kinh Bọt Nước"
+    ref: "năm uẩn trống rỗng"
+    url: "https://suttacentral.net/sn22.95/vi/minh_chau"
+  - kinh: "T251 - Bát-nhã Tâm Kinh"
+    ref: "sắc tức thị không"
+    url: "/blog/bat-nha-tam-kinh-t251/"
+relatedTerms: ["vo-nga", "niet-ban", "lau-hoac", "ngu-uan", "bat-nha", "dai-thua", "vo-thuong"]
 ---
 
-**Không tánh** (*suññatā*, HT. Thích Minh Châu dịch "Không tánh" hay "tánh Không") trong Kinh tạng Nikāya trước hết là một **cách thấy đúng như thật** (*yathābhucca*), không phải một học thuyết hư vô. Công thức lõi, lặp lại trong [MN121 — Kinh Tiểu Không](/blog/mn121-kinh-tieu-khong-culasunnata/), là: *"cái gì không có mặt ở đây thì xem là không; nhưng đối với cái còn lại thì biết là có — cái kia có, cái này có"*. Thấy như vậy gọi là "thật có, không điên đảo, hoàn toàn thanh tịnh".
+### Không tánh trong cái nhìn Đại Thừa
 
-**An trú Không.** Đức Phật tự nói Ngài "nhờ an trú Không nên nay an trú rất nhiều" (*suññatāvihārena bahulaṁ viharāmi*). MN121 trình bày **sự đi dần vào Không** (*suññatāvakkanti*) qua một chuỗi chặng — từ lâm tưởng, địa tưởng, bốn xứ vô sắc, đến Vô tướng tâm định và sau cùng là giải thoát, đoạn tận [lậu hoặc](/tra-cuu/lau-hoac/) — gọi là **cứu cánh vô thượng thanh tịnh Không tánh** (*paramānuttarā suññatā*).
+Bát-nhã Ba-la-mật-đa Tâm Kinh ([T251](/blog/bat-nha-tam-kinh-t251/), Huyền Trang dịch) nói về năm uẩn:
 
-**Phân biệt.** "Không" (*suññatā*) còn được kể là một trong bốn tâm giải thoát (cùng vô lượng, vô sở hữu, vô tướng); khi nhìn theo chỗ đoạn tận tham–sân–si nơi bậc [A-la-hán](/tra-cuu/a-la-han/) thì cả bốn gặp nhau ở "bất động tâm giải thoát". Không tánh rốt ráo chỉ về [Niết-bàn](/tra-cuu/niet-ban/), cũng là một nẻo của giáo lý [vô ngã](/tra-cuu/vo-nga/).
+> "色不異空，空不異色，色即是空，空即是色" ([CBETA T251](https://cbetaonline.dila.edu.tw/zh/T0251_001))
+>
+> *(Sắc bất dị không, không bất dị sắc, sắc tức thị không, không tức thị sắc.)*
+
+Thọ, tưởng, hành, thức cũng vậy. Đại Thừa mở rộng chữ Không từ chỗ vắng mặt tự ngã sang mọi pháp. Xem [Bát-nhã](/tra-cuu/bat-nha/).
+
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral — MN 121](https://suttacentral.net/mn121), đoạn mn121:4–13.
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
