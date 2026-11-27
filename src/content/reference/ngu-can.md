@@ -53,11 +53,11 @@ relatedTerms: ["ngu-luc", "pham-tro-dao", "tu-chanh-can", "tu-niem-xu", "chanh-d
 
 | Căn | Pāḷi | Nội dung (SN 48.10) |
 |---|---|---|
-| Tín căn | *saddhā* | tin sự giác ngộ của Như Lai |
-| [Tấn căn](/tra-cuu/chanh-tinh-tan/) | *viriya* | bốn chánh cần |
+| [Tín căn](/tra-cuu/tin-saddha/) | *saddhā* | tin sự giác ngộ của Như Lai |
+| [Tấn căn](/tra-cuu/tinh-tan/) | *viriya* | bốn chánh cần |
 | [Niệm căn](/tra-cuu/chanh-niem/) | *sati* | bốn niệm xứ |
 | [Định căn](/tra-cuu/chanh-dinh/) | *samādhi* | bốn thiền |
-| Tuệ căn | *paññā* | như thật biết bốn Thánh đế |
+| [Tuệ căn](/tra-cuu/tue-panna/) | *paññā* | như thật biết bốn Thánh đế |
 
 ### Ngũ căn trong cái nhìn Đại Thừa
 
