@@ -46,5 +46,24 @@ updated: 2026-10-31
 
 **Kiết sử và bốn quả.** Dự lưu đoạn ba kiết sử đầu, Nhất lai làm mỏng tham, sân, si, Bất lai đoạn năm hạ phần, A-la-hán đoạn cả mười. Xem bảng so sánh tại [Tứ thánh quả](/tra-cuu/tu-thanh-qua/).
 
+### Bảng 10 kiết sử
+
+| # | Kiết sử | Pāḷi | Hán (âm HV) | Nghĩa ngắn | Đoạn ở quả |
+|---|---|---|---|---|---|
+| | **Năm hạ phần kiết sử** (*orambhāgiya*) | | | trói vào cõi dục | |
+| 1 | [Thân kiến](/tra-cuu/than-kien/) | *sakkāyadiṭṭhi* | 身見 (Thân kiến) | chấp năm uẩn là ta, của ta | [Dự lưu](/tra-cuu/du-luu/) |
+| 2 | [Nghi](/tra-cuu/nghi/) | *vicikicchā* | 疑 (Nghi) | ngờ vực Phật, Pháp, Tăng, con đường | [Dự lưu](/tra-cuu/du-luu/) |
+| 3 | [Giới cấm thủ](/tra-cuu/gioi-cam-thu/) | *sīlabbataparāmāsa* | 戒禁取 (Giới cấm thủ) | chấp nghi lễ, cấm hạnh là giải thoát | [Dự lưu](/tra-cuu/du-luu/) |
+| 4 | [Dục tham](/tra-cuu/duc-tham/) | *kāmacchanda* | 欲貪 (Dục tham) | tham đắm năm dục | [Bất lai](/tra-cuu/bat-lai/) (Nhất lai làm mỏng) |
+| 5 | [Sân](/tra-cuu/san/) | *byāpāda* | 瞋 (Sân) | ác ý, sân hận | [Bất lai](/tra-cuu/bat-lai/) (Nhất lai làm mỏng) |
+| | **Năm thượng phần kiết sử** (*uddhambhāgiya*) | | | trói vào cõi sắc, vô sắc | |
+| 6 | [Sắc ái](/tra-cuu/sac-ai/) | *rūparāga* | 色愛 (Sắc ái) | ái luyến cõi sắc | [A-la-hán](/tra-cuu/a-la-han/) |
+| 7 | [Vô sắc ái](/tra-cuu/vo-sac-ai/) | *arūparāga* | 無色愛 (Vô sắc ái) | ái luyến cõi vô sắc | [A-la-hán](/tra-cuu/a-la-han/) |
+| 8 | [Mạn](/tra-cuu/kieu-man/) | *māna* | 慢 (Mạn) | so sánh ta hơn, bằng, kém | [A-la-hán](/tra-cuu/a-la-han/) |
+| 9 | [Trạo cử](/tra-cuu/trao-cu/) | *uddhacca* | 掉舉 (Trạo cử) | tâm dao động vi tế | [A-la-hán](/tra-cuu/a-la-han/) |
+| 10 | [Vô minh](/tra-cuu/vo-minh/) | *avijjā* | 無明 (Vô minh) | không biết Tứ đế | [A-la-hán](/tra-cuu/a-la-han/) |
+
+Nguồn: [AN 10.13](https://suttacentral.net/an10.13/vi/minh_chau) (mười kiết sử), [SN 45.179](https://suttacentral.net/sn45.179/vi/minh_chau) và [SN 45.180](https://suttacentral.net/sn45.180/vi/minh_chau) (tu Bát Chánh Đạo để đoạn năm hạ phần, năm thượng phần), [MN 64](https://suttacentral.net/mn64/vi/minh_chau) (năm hạ phần kiết sử và tùy miên), [DN 33](https://suttacentral.net/dn33/vi/minh_chau) (Kinh Phúng Tụng). Bản HT. Thích Minh Châu dịch. Quả vị: xem [Tứ thánh quả](/tra-cuu/tu-thanh-qua/), [Dự lưu](/tra-cuu/du-luu/), [Nhất lai](/tra-cuu/nhat-lai/), [Bất lai](/tra-cuu/bat-lai/), [A-la-hán](/tra-cuu/a-la-han/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/mn34), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka).
