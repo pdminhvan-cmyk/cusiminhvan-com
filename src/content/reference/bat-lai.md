@@ -39,6 +39,14 @@ updated: 2026-10-24
 
 **Trong MN34.** [Tiểu Kinh Người Chăn Bò](/blog/mn34-tieu-kinh-nguoi-chan-bo-culagopalaka/) ví bậc Bất lai với **"những con bò đực lớn mạnh, những con bò đực có huấn luyện"** vượt dòng sông Hằng an toàn: "những Tỷ-kheo sau khi đoạn trừ năm hạ phần kiết sử, được hóa sanh, ở tại đấy nhập Niết-bàn, không còn phải trở lại thế giới này nữa".
 
+### Điều kiện chứng quả Bất lai
+
+- **Đoạn tận:** cả năm hạ phần [kiết sử](/tra-cuu/kiet-su/): [thân kiến](/tra-cuu/than-kien/), nghi, giới cấm thủ, dục tham, sân ([AN 10.13](https://suttacentral.net/an10.13/vi/minh_chau), HT. Thích Minh Châu dịch). Kinh Ví Dụ Con Rắn nói: "những Tỷ-kheo nào đã đoạn trừ năm hạ phần kiết sử, thì những vị này thành các vị hóa sanh, nhập diệt tại đây, không còn phải trở lui vào đời này nữa" ([MN 22](https://suttacentral.net/mn22/vi/minh_chau), HT. Thích Minh Châu dịch). Cùng ý trong [MN 6](https://suttacentral.net/mn6/vi/minh_chau), [MN 118](https://suttacentral.net/mn118/vi/minh_chau), [DN 6](https://suttacentral.net/dn6/vi/minh_chau), [AN 3.86](https://suttacentral.net/an3.86/vi/minh_chau).
+- **Còn lại:** năm thượng phần kiết sử sắc ái, vô sắc ái, [mạn](/tra-cuu/kieu-man/), trạo cử, [vô minh](/tra-cuu/vo-minh/).
+- **Tái sanh:** không trở lại cõi dục; hóa sanh ở cõi trên và nhập Niết-bàn tại đó. [AN 3.88](https://suttacentral.net/an3.88/vi/minh_chau) kể các hạng Bất lai: Trung gian Bát-Niết-bàn, Tổn hại Bát-Niết-bàn, Vô hành Bát-Niết-bàn, Hữu hành Bát-Niết-bàn, và "bậc Thượng lưu, chứng đạt Sắc cứu kính thiên". Truyền thống chú giải gọi nhóm năm cõi cao nhất của sắc giới (gồm Sắc cứu kính thiên) là Tịnh cư thiên (*suddhāvāsa*).
+
+Xem bảng so sánh bốn quả tại [Tứ thánh quả](/tra-cuu/tu-thanh-qua/).
+
 **Đối chiếu ngôn ngữ.** Pāḷi *anāgāmī* · Sanskrit *anāgāmin* · Hán <span class="han">阿那含</span> / <span class="han">不還</span> · English *non-returner*.
 
 ---
