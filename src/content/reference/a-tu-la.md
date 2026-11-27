@@ -19,7 +19,7 @@ siddham: "𑖀𑖭𑖲𑖨"
 english: "Asura"
 han: "阿修羅"
 definition: |
-  **A-tu-la** là phiên âm Hán 阿修羅 (A-tu-la) của Pāḷi và Sanskrit *asura*. Tiếng Anh: *Asura*. Bản dịch HT. Thích Minh Châu viết "Asùra (A-tu-la)".
+  **A-tu-la** là phiên âm Hán 阿修羅 (A-tu-la) của Pāḷi và Sanskrit *asura*. Tiếng Anh: *Asura*. Bản dịch HT. Thích Minh Châu viết "Asùra (A-tu-la)" ([SN 11.1](https://suttacentral.net/sn11.1/vi/minh_chau)).
 
   A-tu-la nghĩa là gì trong kinh? Tương Ưng Sakka (SN 11) nhiều lần mở đầu: "cuộc chiến xảy ra giữa chư Thiên và các Asura, rất là khốc liệt" (Tương Ưng Bộ, [SN 11.4](https://suttacentral.net/sn11.4/vi/minh_chau), HT. Thích Minh Châu dịch). A-tu-la có vua, có thành, có quân; đối thủ của họ là chư Thiên [cõi Ba mươi ba](/tra-cuu/tavatimsa/) do [Thiên chủ Sakka](/tra-cuu/sakka/) cai trị.
 origin: |
