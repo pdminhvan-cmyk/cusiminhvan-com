@@ -56,5 +56,17 @@ relatedTerms: ["thien-jhana", "chanh-dinh", "tuy-phien-nao", "niem-hoi-tho", "th
 
 Các bộ luận thiền Đại Thừa vẫn giữ năm cái như chướng ngại phải trừ trước khi tu chỉ quán; truyền thống Thiên Thai xếp việc bỏ năm cái vào phần chuẩn bị của người học thiền. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
 
+### Bảng năm triền cái
+
+| Triền cái | Chữ Hán | Pāḷi | Món ăn (SN 46.51) | Đối trị (SN 46.51) | Bát nước (AN 5.193) |
+|---|---|---|---|---|---|
+| [Tham dục](/tra-cuu/duc-trien-cai/) | 貪欲 (Tham dục) | *kāmacchanda* | tịnh tướng | bất tịnh tướng | pha thuốc nhuộm |
+| [Sân](/tra-cuu/san/) | 瞋恚 (Sân khuể) | *byāpāda* | chướng ngại tướng | từ tâm giải thoát | đun sôi |
+| [Hôn trầm thụy miên](/tra-cuu/hon-tram-thuy-mien/) | 惛沈睡眠 (Hôn trầm thụy miên) | *thīnamiddha* | biếng nhác, ăn quá no, tâm uể oải | phát cần, tinh cần, dõng mãnh | phủ rong rêu |
+| [Trạo hối](/tra-cuu/trao-hoi/) | 掉悔 (Trạo hối) | *uddhaccakukkucca* | tâm chưa chỉ tịnh | tâm chỉ tịnh | gió thổi nổi sóng |
+| [Nghi](/tra-cuu/nghi/) | 疑 (Nghi) | *vicikicchā* | pháp trú xứ của nghi | phân biệt thiện, bất thiện | khuấy đục, để trong tối |
+
+Nguồn: [SN 46.51](https://suttacentral.net/sn46.51/vi/minh_chau), [AN 5.193](https://suttacentral.net/an5.193/vi/minh_chau) (HT. Thích Minh Châu dịch). Trong cả năm trường hợp, SN 46.51 đặt điều kiện ở phi như lý tác ý hay như lý tác ý.
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
