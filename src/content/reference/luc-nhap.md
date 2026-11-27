@@ -43,5 +43,7 @@ relatedTerms: ["thap-nhi-nhan-duyen", "danh-sac", "xuc", "sau-xuc-xu", "vo-nga"]
 
 Kinh điển Đại Thừa dùng phổ biến cả hai chữ 六入 (Lục nhập) và 六處 (Lục xứ (xử)), và Bát-nhã quán sáu căn đều không có tự tánh. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
 
+**Liên quan.** Sáu căn và đối tượng của chúng: xem [Lục căn](/tra-cuu/luc-can/) và [Lục trần](/tra-cuu/luc-tran/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
