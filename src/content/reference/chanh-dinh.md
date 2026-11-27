@@ -1,9 +1,13 @@
 ---
-term: "Chánh định (sammāsamādhi)"
+term: "Chánh định"
+aliases: ["Chánh định (sammāsamādhi)", "sammāsamādhi", "samyaksamādhi", "Right Concentration", "正定"]
+seoTitle: "Chánh định là gì? Bốn thiền và Thánh chánh định"
+seoDescription: "Chánh định (sammāsamādhi) là gì: bốn thiền theo SN 45.8; nhất tâm có bảy chi tư trợ (MN 117); ký ức thiền thứ nhất dưới cây diêm-phù-đề của Bồ-tát (MN 36)."
+hanViet: "Chánh định"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-chanh-dinh-hero-v1.webp"
 group: tu-tap
-aliases: ["Chánh định", "Thánh chánh định", "sammāsamādhi", "正定"]
-summary: "Chi thứ tám của Bát Chánh Đạo; MN117 định nghĩa Thánh chánh định là sự nhất tâm có bảy chi kia làm tư trợ."
+summary: "Chi thứ tám của Bát Chánh Đạo: tâm định nhất được nâng đỡ bởi bảy chi kia, được kinh mô tả bằng bốn thiền."
 posts:
   - slug: "ma31-kinh-phan-biet-thanh-de-phan-biet-thanh-de-kinh"
     title: "MA31 - Kinh Phân Biệt Thánh Đế (Trung A-hàm 31, tương đương MN141)"
@@ -20,16 +24,44 @@ related:
     url: "/blog/mn117-dai-kinh-bon-muoi-mahacattarisaka/"
   - label: "MN 117 — Pāḷi (SuttaCentral)"
     url: "https://suttacentral.net/mn117/pli/ms"
-updated: 2026-10-19
+updated: 2026-11-27
+pali: "sammāsamādhi"
+sanskrit: "samyaksamādhi"
+brahmi: "𑀲𑀫𑁆𑀫𑀸𑀲𑀫𑀸𑀥𑀺"
+devanagari: "सम्यक्समाधि"
+siddham: "𑖭𑖦𑖿𑖧𑖎𑖿𑖭𑖦𑖯𑖠𑖰"
+english: "Right Concentration"
+han: "正定"
+definition: |
+  **Chánh định** là chữ Hán 正定 (Chánh định), dịch Pāḷi *sammāsamādhi* (Sanskrit *samyaksamādhi*). *Samādhi* là sự gom tâm lại, tâm an trú trên một đối tượng. Tiếng Anh: *Right Concentration*.
+
+  Chánh định nghĩa là gì? Kinh Phân Tích định nghĩa bằng bốn tầng [thiền](/tra-cuu/thien-jhana/), mở đầu: "Tỷ-kheo ly dục, ly pháp bất thiện, chứng và trú Thiền thứ nhất, một trạng thái hỷ lạc do ly dục sanh, có tầm, có tứ" (Tương Ưng Bộ, [SN 45.8](https://suttacentral.net/sn45.8/vi/minh_chau), HT. Thích Minh Châu dịch). Tiếp theo là thiền thứ hai, thứ ba, và thiền thứ tư "xả niệm thanh tịnh".
+
+  Định nào cũng là định, nhưng không phải định nào cũng "chánh". Đại Kinh Bốn Mươi nói: "phàm có nhất tâm nào (ekaggata) được tư trợ với bảy chi phần này, này các Tỷ-kheo, như vậy gọi là Thánh chánh định cùng với các cận duyên và các tư trợ" ([MN 117](/blog/mn117-dai-kinh-bon-muoi-mahacattarisaka/), [bản HT. Thích Minh Châu](https://suttacentral.net/mn117/vi/minh_chau)). Bảy chi ấy là bảy chi còn lại của Bát Chánh Đạo.
+origin: |
+  Chánh định là chi cuối của [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/). Nó không đứng riêng: chánh kiến dẫn đường, chánh niệm giữ nền, và định làm cho tuệ thấy rõ. Đại Kinh Xóm Ngựa ([MN 39](/blog/mn39-dai-kinh-xom-ngua-mahaassapura/)) xếp bốn thiền sau giới hạnh, thu thúc các căn và đoạn [năm triền cái](/tra-cuu/nam-trien-cai/), trước ba minh.
+stories:
+  - title: "Bóng mát cây diêm-phù-đề"
+    summary: |
+      Sau nhiều năm khổ hạnh đến kiệt sức mà không chứng được gì, Bồ-tát nhớ lại thời thơ ấu: "trong khi phụ thân Ta, thuộc giòng Sakka (Thích-ca) đang cày và Ta đang ngồi dưới bóng mát cây diêm-phù-đề (jambu), Ta ly dục, ly pháp bất thiện, chứng và trú Thiền thứ nhất" ([MN 36](https://suttacentral.net/mn36/vi/minh_chau), HT. Thích Minh Châu dịch). Ngài nhận ra đó là con đường đưa đến giác ngộ, và tự hỏi có nên sợ lạc thọ ấy không. Câu trả lời: không sợ, vì đó là lạc ly dục, ly pháp bất thiện. Ngài ăn uống trở lại để có sức tu thiền.
+    ref: "MN 36 - Đại Kinh Saccaka"
+    slug: "mn36-dai-kinh-saccaka-mahasaccaka"
+sources:
+  - kinh: "SN 45.8 - Kinh Phân Tích"
+    ref: "bốn thiền là chánh định"
+    url: "https://suttacentral.net/sn45.8/vi/minh_chau"
+  - kinh: "MN 117 - Đại Kinh Bốn Mươi"
+    ref: "định có bảy chi tư trợ"
+    url: "/blog/mn117-dai-kinh-bon-muoi-mahacattarisaka/"
+  - kinh: "MN 36 - Đại Kinh Saccaka"
+    ref: "ký ức thiền thứ nhất"
+    url: "/blog/mn36-dai-kinh-saccaka-mahasaccaka/"
+relatedTerms: ["thien-jhana", "bat-chanh-dao", "chanh-niem", "nam-trien-cai", "chi-quan"]
 ---
 
-**Định nghĩa.** *Sammāsamādhi* — "định đúng", chi thứ tám của [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/). Nhiều kinh định nghĩa chánh định bằng bốn tầng [thiền](/tra-cuu/thien-jhana/).
+### Chánh định trong cái nhìn Đại Thừa
 
-**Trong MN117 (Đại Kinh Bốn Mươi).** Kinh định nghĩa **Thánh chánh định** (*ariya sammāsamādhi*) "có cận duyên, có tư trợ" (*saupanisa, saparikkhāra*) là sự **nhất tâm** (*cittassa ekaggatā*) được bảy chi kia tư trợ: chánh kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm. Theo Chú giải, chánh định ở đây là định của Đạo (*maggasamādhi*). Kinh cũng nêu đối nghịch của nó là tà định (*micchāsamādhi*), bị tiêu mòn nơi người có chánh định. Bản Hán tương đương MA189 thì định nghĩa thêm chánh định theo bốn thiền.
-
-**Trong MA189 (Kinh Thánh Đạo, bản Hán tương đương MN117).** Kinh gọi Thánh chánh định (<span class="han">聖正定</span>) là "một con đường" làm chúng sanh thanh tịnh, có bảy chi làm "tập, trợ, cụ" (<span class="han">習、助、具</span>), và chánh niệm sinh chánh định; về sau kinh định nghĩa thêm chánh định (<span class="han">正定</span>) là ly dục, ly ác bất thiện pháp cho đến Tứ thiền.
-
-**Đối chiếu ngôn ngữ.** Pāḷi *sammāsamādhi* · Sanskrit **samyaksamādhi** · Hán <span class="han">正定</span> (MA189: <span class="han">聖正定</span> Thánh chánh định) · English *right immersion* (Sujato) / *right concentration* (Bodhi).
+Trong các truyền thống Đại Thừa, định là một trong sáu ba-la-mật (thiền định) và luôn đi đôi với tuệ (bát-nhã). Định không nhằm hưởng lạc thiền mà để làm chỗ dựa cho tuệ thấy tánh Không và cho hạnh độ sinh. Ý định cần có tuệ đi kèm khớp với chữ "Thánh chánh định" có bảy chi tư trợ của MN 117. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
 
 ---
-*Nguồn tra cứu chính thức:* [SuttaCentral — MN 117](https://suttacentral.net/mn117), [Digital Pāḷi Dictionary](https://www.dpdict.net/), *Buddhist Dictionary* (Nyanatiloka). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

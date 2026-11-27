@@ -1,8 +1,13 @@
 ---
-term: "Chánh niệm (sati)"
+term: "Chánh niệm"
+aliases: ["Chánh niệm (sammāsati)", "sammāsati", "samyaksmṛti", "Right Mindfulness", "正念"]
+seoTitle: "Chánh niệm là gì? Chánh niệm theo kinh Nikāya"
+seoDescription: "Chánh niệm (sammāsati) là gì: quán thân, thọ, tâm, pháp, nhiệt tâm, tỉnh giác (SN 45.8); ví dụ người bưng bát dầu đi qua đám đông xem hoa hậu (SN 47.20)."
+hanViet: "Chánh niệm"
 type: thuat-ngu
+image: "/images/posts/tra-cuu-chanh-niem-hero-v1.webp"
 group: tu-tap
-summary: "Sự tỉnh giác, có mặt trọn vẹn với hiện tại một cách không phán xét."
+summary: "Chi thứ bảy của Bát Chánh Đạo: sống quán thân, thọ, tâm, pháp với nhiệt tâm, tỉnh giác, điều phục tham ưu ở đời."
 posts:
   - slug: "ma81-kinh-niem-than-niem-than-kinh"
     title: "MA81 - Kinh Niệm Thân"
@@ -19,8 +24,43 @@ posts:
   - slug: "ma14-kinh-la-hau-la-la-van-kinh"
     title: "MA14 — Kinh La-hầu-la"
 related: []
+updated: 2026-11-27
+pali: "sammāsati"
+sanskrit: "samyaksmṛti"
+brahmi: "𑀲𑀫𑁆𑀫𑀸𑀲𑀢𑀺"
+devanagari: "सम्यक्स्मृति"
+siddham: "𑖭𑖦𑖿𑖧𑖎𑖿𑖭𑖿𑖦𑖴𑖝𑖰"
+english: "Right Mindfulness"
+han: "正念"
+definition: |
+  **Chánh niệm** là chữ Hán 正念 (Chánh niệm), dịch Pāḷi *sammāsati* (Sanskrit *samyaksmṛti*). *Sati* vốn nghĩa là nhớ; trong thiền nó là sự nhớ biết, giữ tâm có mặt với cái đang xảy ra. Tiếng Anh: *Right Mindfulness*.
+
+  Chánh niệm nghĩa là gì theo kinh? Kinh Phân Tích định nghĩa bằng bốn niệm xứ: "Tỷ-kheo sống quán thân trên thân, nhiệt tâm, tỉnh giác, chánh niệm, với mục đích điều phục tham ưu ở đời" (Tương Ưng Bộ, [SN 45.8](https://suttacentral.net/sn45.8/vi/minh_chau), HT. Thích Minh Châu dịch), và cũng vậy với thọ, tâm, pháp.
+
+  Vậy chánh niệm không phải chú ý chung chung. Nó có đối tượng (thân, thọ, tâm, pháp), có phẩm chất đi kèm (nhiệt tâm, tỉnh giác) và có hướng đi (bớt tham ưu). Chi tiết xem [Tứ niệm xứ](/tra-cuu/tu-niem-xu/).
+origin: |
+  Chánh niệm là chi thứ bảy của [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/), đứng ngay trước chánh định. Kinh Niệm Xứ ([MN 10](/blog/mn10-kinh-niem-xu-satipatthana/)) triển khai đầy đủ bốn lãnh vực quán, còn Tương Ưng Niệm Xứ (SN 47) gom nhiều bài ngắn, trong đó có những ví dụ dễ nhớ về cách giữ niệm giữa đời thường.
+stories:
+  - title: "Bát dầu giữa đám đông"
+    summary: |
+      Đám đông tụ lại xem cô gái hoa hậu của quốc độ múa hát. Một người được trao bát dầu đầy, phải bưng đi vòng quanh đám đông ấy; sau lưng có người giơ kiếm: "Tại chỗ nào làm đổ một ít dầu, tại chỗ ấy, đầu Ông bị rơi xuống." Đức Phật hỏi người ấy có thể lơ là bát dầu mà phóng tâm ra ngoài không. Các Tỷ-kheo đáp không. Ngài giải: "cái bát đầy dầu là đồng nghĩa với thân hành niệm" ([SN 47.20](https://suttacentral.net/sn47.20/vi/minh_chau), HT. Thích Minh Châu dịch).
+    ref: "SN 47.20 - Kinh Quốc Độ"
+sources:
+  - kinh: "SN 45.8 - Kinh Phân Tích"
+    ref: "định nghĩa chánh niệm"
+    url: "https://suttacentral.net/sn45.8/vi/minh_chau"
+  - kinh: "SN 47.20 - Kinh Quốc Độ"
+    ref: "ví dụ bát dầu"
+    url: "https://suttacentral.net/sn47.20/vi/minh_chau"
+  - kinh: "MN 10 - Kinh Niệm Xứ"
+    ref: "bốn niệm xứ"
+    url: "/blog/mn10-kinh-niem-xu-satipatthana/"
+relatedTerms: ["tu-niem-xu", "bat-chanh-dao", "niem-hoi-tho", "chanh-dinh", "chanh-kien"]
 ---
 
-Sự tỉnh giác, có mặt trọn vẹn với hiện tại một cách không phán xét.
+### Chánh niệm trong cái nhìn Đại Thừa
 
-*Mục này đang được mở rộng.*
+Các truyền thống Đại Thừa và Thiền tông dùng chữ "niệm" rất rộng, từ niệm Phật đến sự tỉnh biết trong từng việc làm. Gốc vẫn là bốn niệm xứ; điểm khác là Đại Thừa thường quán bốn lãnh vực ấy dưới ánh sáng tánh Không, không thấy có thân, thọ, tâm, pháp nào để nắm giữ. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
