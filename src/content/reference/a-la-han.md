@@ -62,6 +62,14 @@ updated: 2026-10-20
 
 **Định nghĩa.** *Arahant* — "bậc xứng đáng", đã đoạn tận lậu hoặc (*khīṇāsava*), việc nên làm đã làm, không còn tái sinh.
 
+### Điều kiện chứng quả A-la-hán
+
+- **Đoạn tận:** cả mười [kiết sử](/tra-cuu/kiet-su/); ngoài năm hạ phần đã đoạn từ quả Bất lai, nay đoạn nốt năm thượng phần: sắc ái, vô sắc ái, [mạn](/tra-cuu/kieu-man/), trạo cử, [vô minh](/tra-cuu/vo-minh/) ([AN 10.13](https://suttacentral.net/an10.13/vi/minh_chau), HT. Thích Minh Châu dịch). Kinh Ví Dụ Con Rắn tả bậc A-la-hán: "các lậu hoặc đã tận, tu hành thành mãn, việc nên làm đã làm, gánh nặng đã đặt xuống, lý tưởng đã thành đạt, hữu kiết sử đã đoạn trừ, được giải thoát nhờ chánh trí" ([MN 22](https://suttacentral.net/mn22/vi/minh_chau), HT. Thích Minh Châu dịch).
+- **Còn lại:** không còn kiết sử nào.
+- **Tái sanh:** không còn tái sanh. Vị ấy biết: "Sanh đã tận, phạm hạnh đã thành, những gì nên làm đã làm, không còn trở lui tại đây với một đời sống khác" ([MN 22](https://suttacentral.net/mn22/vi/minh_chau)).
+
+Xem bảng so sánh bốn quả tại [Tứ thánh quả](/tra-cuu/tu-thanh-qua/).
+
 **Đối chiếu ngôn ngữ.** Pāḷi *arahant / khīṇāsava* · Sanskrit **arhat** (अर्हत्) · Hán **阿羅漢 / 漏盡** · English *arahant / one with taints destroyed*.
 
 **Trong MN1.** Hạng thứ ba: thắng tri mà **không** [nghĩ tưởng](/tra-cuu/mannana), vì tham–sân–si đã dứt.
