@@ -35,6 +35,23 @@ const reference = defineCollection({
     posts: z.array(z.object({ slug: z.string(), title: z.string() })).default([]),  // bài có đề cập
     related: z.array(z.object({ label: z.string(), url: z.string() })).default([]), // kinh/bài liên quan
     updated: z.coerce.date().optional(),
+    // Mở rộng (tùy chọn) — mục cũ không cần
+    pali: z.string().optional(),
+    sanskrit: z.string().optional(),
+    // Chữ cổ: chuyển tự máy từ IAST bằng Aksharamukha (py 2.3), KHÔNG đánh tay
+    brahmi: z.string().optional(),         // Pāḷi chữ Brāhmī (từ pali)
+    siddham: z.string().optional(),        // Sanskrit chữ Siddhaṃ (từ sanskrit)
+    devanagari: z.string().optional(),     // Sanskrit Devanagari (từ sanskrit)
+    english: z.string().optional(),        // thuật ngữ tiếng Anh chuẩn
+    han: z.string().optional(),
+    hanViet: z.string().optional(),        // âm Hán Việt của han
+    seoTitle: z.string().optional(),       // ≤60 ký tự, từ khoá đứng đầu
+    seoDescription: z.string().optional(), // 140–160 ký tự, chứa từ khoá
+    definition: z.string().optional(),
+    origin: z.string().optional(),
+    sources: z.array(z.object({ kinh: z.string(), ref: z.string().optional(), url: z.string().optional() })).default([]),
+    stories: z.array(z.object({ title: z.string(), summary: z.string(), ref: z.string().optional(), slug: z.string().optional() })).default([]),
+    relatedTerms: z.array(z.string()).default([]),
   }),
 });
 

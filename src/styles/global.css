@@ -275,3 +275,40 @@ img { max-width: 100%; height: auto; }
 .tg-block h3 a{color:inherit;text-decoration:none}
 .tg-block h3 .sub{font-weight:400}
 .tg-desc{margin:.3rem 0 0;font-size:.9rem}
+
+/* ===== Thuật ngữ mở rộng (/tra-cuu/[slug]) ===== */
+.term-ext{margin:1.4rem 0}
+.term-box{border:1px solid var(--line,#e6dfd3);border-radius:12px;padding:16px 20px;margin:0 0 16px;background:var(--card,#fffdf8)}
+.term-box h2{font-size:1.15rem;margin:0 0 .6rem;padding-bottom:.4rem;border-bottom:1px solid var(--line,#e6dfd3);color:var(--accent,#8a5a1f)}
+.term-box h3{font-size:1rem;margin:.6rem 0 .3rem}
+.term-box p{margin:.5rem 0;line-height:1.75}
+.term-box blockquote{margin:.8rem 0;padding:.5rem 1rem;border-left:3px solid var(--accent,#8a5a1f);background:rgba(138,90,31,.06);font-style:italic}
+.term-names{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0}
+.term-names dt{font-weight:600;color:var(--fg-soft,#666)}
+.term-names dd{margin:0}
+.term-han{font-family:"MS Song","Noto Serif SC",serif;font-size:1.5rem;letter-spacing:.1em;line-height:1.2}
+.term-story+.term-story{border-top:1px dashed var(--line,#e6dfd3);margin-top:.8rem}
+.term-ref{font-size:.88rem;color:var(--fg-soft,#777)}
+.term-box ul{margin:0;padding-left:1.2rem}
+.term-box li{margin:.3rem 0}
+.term-chips{display:flex;flex-wrap:wrap;gap:8px}
+.term-chip{display:inline-block;padding:4px 12px;border:1px solid var(--accent,#8a5a1f);border-radius:999px;text-decoration:none;font-size:.92rem}
+.term-body h3{color:var(--accent,#8a5a1f)}
+.term-box p,.term-box li{text-align:left;hyphens:auto}
+@media (max-width:600px){.term-box{padding:12px 14px}.term-names{gap:4px 12px}}
+
+.term-body{border:1px solid var(--line,#e6dfd3);border-radius:12px;padding:16px 20px;margin:0 0 16px;background:var(--card,#fffdf8)}
+.term-body:empty{display:none}
+.term-body h3{font-size:1.15rem;margin:0 0 .6rem;padding-bottom:.4rem;border-bottom:1px solid var(--line,#e6dfd3)}
+.term-body p,.term-body li{text-align:left;line-height:1.75}
+.term-body blockquote{margin:.8rem 0;padding:.5rem 1rem;border-left:3px solid var(--accent,#8a5a1f);background:rgba(138,90,31,.06)}
+@media (max-width:600px){.term-body{padding:12px 14px}}
+
+/* Tên gọi chữ cổ (Noto Sans Brahmi/Siddham, Google Fonts OFL, tự host; unicode-range => chỉ tải khi trang có ký tự đó) */
+@font-face{font-family:"Noto Sans Brahmi";src:url(/fonts/noto-sans-brahmi.woff2) format("woff2");font-display:swap;unicode-range:U+200C-200D,U+25CC,U+11000-1107F}
+@font-face{font-family:"Noto Sans Siddham";src:url(/fonts/noto-sans-siddham.woff2) format("woff2");font-display:swap;unicode-range:U+200C-200D,U+25CC,U+11580-115FF}
+.term-brahmi{font-family:"Noto Sans Brahmi",sans-serif;font-size:1.35rem;line-height:1.5}
+.term-siddham{font-family:"Noto Sans Siddham",sans-serif;font-size:1.45rem;line-height:1.5}
+.term-deva{font-family:"Nirmala UI","Noto Sans Devanagari","Mangal",sans-serif;font-size:1.15rem}
+.term-hero{margin:.6rem 0 1rem;border-radius:10px;overflow:hidden;aspect-ratio:1200/630;background:#2b231e}
+.term-hero img{display:block;width:100%;height:100%;object-fit:cover}
