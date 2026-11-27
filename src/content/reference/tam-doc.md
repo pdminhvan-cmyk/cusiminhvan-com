@@ -21,7 +21,7 @@ han: "三毒"
 definition: |
   **Tam độc** là chữ Hán 三毒 (Tam độc), ba thứ độc: 貪 (Tham), 瞋 (Sân), 癡 (Si). Trong kinh Pāḷi gọi là ba căn bản bất thiện, *tīṇi akusalamūlāni*: *lobha*, *dosa*, *moha*; Sanskrit *trīṇi akuśalamūlāni*. Tiếng Anh: *Three Poisons*, *Three Unwholesome Roots*.
 
-  Tam độc nghĩa là gì? Kinh Các Căn Bản Bất Thiện ([AN 3.69](https://suttacentral.net/an3.69/vi/minh_chau)) nói: "có ba căn bản bất thiện này. Thế nào là ba? Tham là căn bản bất thiện, sân là căn bản bất thiện, si là căn bản bất thiện" (Tăng Chi Bộ, [AN 3.69](https://suttacentral.net/an3.69/vi/minh_chau), HT. Thích Minh Châu dịch). Chữ "độc" là cách gọi của truyền thống Hán; kinh Pāḷi gọi là "gốc rễ", vì mọi việc ác đều mọc từ đó.
+  Tam độc nghĩa là gì? Kinh Các Căn Bản Bất Thiện ([AN 3.69](https://suttacentral.net/an3.69/vi/minh_chau)) nói: "có ba căn bản bất thiện này. Thế nào là ba? Tham là căn bản bất thiện, sân là căn bản bất thiện, si là căn bản bất thiện" (Tăng Chi Bộ, [AN 3.69](https://suttacentral.net/an3.69/vi/minh_chau), HT. Thích Minh Châu dịch). Chữ *độc* là cách gọi của truyền thống Hán; kinh Pāḷi gọi là *gốc rễ*, vì mọi việc ác đều mọc từ đó.
 origin: |
   AN 3.69 tả người bị ba gốc ấy chi phối giống cây sāla "bị bao trùm bởi ba loại tầm gởi", đi đến tổn hại. Người đoạn trừ được thì như người cầm cuốc chặt đứt rễ tầm gởi, chẻ nhỏ, phơi khô, đốt thành tro, đổ xuống dòng nước chảy: ác pháp do tham, sân, si sanh "bị cắt đứt gốc từ rễ" (Tăng Chi Bộ, [AN 3.69](https://suttacentral.net/an3.69/vi/minh_chau), HT. Thích Minh Châu dịch).
 
