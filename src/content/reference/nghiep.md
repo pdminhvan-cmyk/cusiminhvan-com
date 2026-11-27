@@ -89,5 +89,7 @@ relatedTerms: ["thap-thien-nghiep-dao", "bat-chanh-dao", "duyen-khoi", "vo-nga"]
 
 Duy Thức học giải thích nghiệp bằng hạt giống (chủng tử, 種子): hành động có chủ ý gieo hạt vào thức A-lại-da, đủ duyên thì hạt khởi thành quả. Các luận Duy Thức (như *Thành Duy Thức Luận*, T1585) dùng mô hình này cho câu hỏi mà vô ngã đặt ra: không có cái tôi thường còn thì nghiệp được giữ ở đâu. Đó là một cách giải thích về sau, kinh Nikāya không dùng khái niệm A-lại-da.
 
+**Liên quan.** Ba cửa của nghiệp: [Tam nghiệp](/tra-cuu/tam-nghiep/) (thân, khẩu, ý). Giới căn bản của người cư sĩ: [Ngũ giới](/tra-cuu/ngu-gioi/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

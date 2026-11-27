@@ -49,5 +49,7 @@ relatedTerms: ["bat-chanh-dao", "chanh-tu-duy", "chanh-nghiep", "chanh-mang", "t
 
 Trong truyền thống Đại Thừa, bốn lỗi của lời nói được xếp trong mười nghiệp đạo, và giới Bồ-tát xem lời nói là phương tiện để độ người. Ái ngữ, lời nói dịu dàng có lợi cho người, là một trong bốn nhiếp pháp. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
 
+**Liên quan.** Giới thứ tư của Ngũ giới: [Không vọng ngữ](/tra-cuu/bat-vong-ngu/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

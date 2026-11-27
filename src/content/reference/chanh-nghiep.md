@@ -43,5 +43,7 @@ relatedTerms: ["bat-chanh-dao", "chanh-ngu", "chanh-mang", "nghiep", "thap-thien
 
 Đại Thừa giữ ba thân nghiệp thiện như nền giới chung, và mở rộng chúng trong giới Bồ-tát: không chỉ tránh giết hại mà còn che chở sự sống, không chỉ tránh lấy của mà còn bố thí. Phần này chỉ nêu ý chung của truyền thống Đại Thừa, chưa dẫn vị trí cụ thể trong luận.
 
+**Liên quan.** Ba giới đầu của [Ngũ giới](/tra-cuu/ngu-gioi/): [Không sát sanh](/tra-cuu/bat-sat-sanh/) · [Không trộm cắp](/tra-cuu/bat-du-dao/) · [Không tà dâm](/tra-cuu/bat-ta-dam/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
