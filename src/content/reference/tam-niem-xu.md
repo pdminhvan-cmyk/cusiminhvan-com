@@ -25,7 +25,7 @@ definition: |
 
   Chỗ khó của pháp này là không sửa tâm ngay, chỉ biết rõ trạng thái của tâm lúc ấy.
 origin: |
-  Kinh Niệm Xứ ([MN 10](/blog/mn10-kinh-niem-xu-satipatthana/)) kể từng cặp: có tham, không tham; có sân, không sân; có si, không si; thâu nhiếp, tán loạn; quảng đại, không quảng đại; hữu hạn, vô thượng; định, không định; giải thoát, không giải thoát. Ba cặp đầu ứng với [tam độc](/tra-cuu/tham-san-si/) nếu trang có, còn các cặp sau nói về mức độ định và giải thoát của tâm.
+  Kinh Niệm Xứ ([MN 10](/blog/mn10-kinh-niem-xu-satipatthana/)) kể từng cặp: có tham, không tham; có sân, không sân; có si, không si; thâu nhiếp, tán loạn; quảng đại, không quảng đại; hữu hạn, vô thượng; định, không định; giải thoát, không giải thoát. Ba cặp đầu ứng với ba độc tham, sân, si; còn các cặp sau nói về mức độ định và giải thoát của tâm.
 
   Kết đoạn vẫn là điệp khúc: quán tánh sanh khởi, diệt tận trên tâm, sống không nương tựa, không chấp trước.
 stories:
