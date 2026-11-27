@@ -30,11 +30,7 @@ han: "緣起"
 definition: |
   *Paṭicca* nghĩa là "nương vào", "tùy thuộc"; *samuppāda* là "cùng sinh khởi". Duyên khởi vì vậy là sự sinh khởi có điều kiện: không có gì tự mình có mặt, mọi hiện tượng đều nương vào những cái khác mà thành. Chữ Hán 緣起 giữ đúng cấu trúc ấy: 緣 là duyên, điều kiện; 起 là khởi lên.
 
-  Kinh thường nêu nguyên lý bằng bốn câu ngắn:
-
-  > "Cái này có, cái kia có; cái này sanh, cái kia sanh; cái này không có, cái kia không có; cái này diệt, cái kia diệt."
-
-  *(Trung Bộ, MN 38, HT. Thích Minh Châu dịch.)*
+  Kinh thường nêu nguyên lý bằng bốn câu ngắn (vd. MN 38): cái này có thì cái kia có, cái này sinh thì cái kia sinh; cái này không có thì cái kia không có, cái này diệt thì cái kia diệt.
 
   Áp vào đời sống con người, nguyên lý ấy thành chuỗi mười hai chi: vô minh duyên hành, hành duyên thức, thức duyên danh sắc, danh sắc duyên sáu xứ, sáu xứ duyên xúc, xúc duyên thọ, thọ duyên ái, ái duyên thủ, thủ duyên hữu, hữu duyên sanh, sanh duyên già chết, sầu bi khổ ưu não. Đi theo chiều thuận là cách khổ sinh ra; đi theo chiều nghịch, vô minh diệt thì hành diệt, cho đến già chết diệt, là cách khổ chấm dứt. Hai chiều này chính là Tập đế và Diệt đế nhìn kỹ hơn.
 
@@ -73,10 +69,6 @@ updated: 2026-11-26
 
 ### Đại Thừa nhìn nhận
 
-Với truyền thống Trung Quán, Duyên khởi và Tánh Không là một. Bài kệ quy kính mở đầu *Trung Luận* của Bồ-tát Long Thọ (bản Hán Cưu-ma-la-thập, T1564) đảnh lễ Đức Phật là người đã giảng nhân duyên với tám cái "chẳng":
-
-> 不生亦不滅，不常亦不斷，不一亦不異，不來亦不出。
-
-Tạm dịch: "Chẳng sinh cũng chẳng diệt, chẳng thường cũng chẳng đoạn, chẳng một cũng chẳng khác, chẳng đến cũng chẳng đi."
+Với truyền thống Trung Quán, Duyên khởi và Tánh Không là một. Bài kệ quy kính mở đầu *Trung Luận* của Bồ-tát Long Thọ (bản Hán Cưu-ma-la-thập, T1564) đảnh lễ Đức Phật là người đã giảng nhân duyên với tám cái "chẳng": "Chẳng sinh cũng chẳng diệt, chẳng thường cũng chẳng đoạn, chẳng một cũng chẳng khác, chẳng đến cũng chẳng đi."
 
 Đến phẩm 24, Long Thọ nói thẳng: các pháp do nhân duyên sinh, ta nói đó là không. Một vật có mặt nhờ điều kiện thì không có tự tánh riêng; không có tự tánh, gọi là không. Đây là chỗ nối giữa Nikāya và Bát-nhã: cùng một quan sát về điều kiện, một bên nhấn mạnh sự sinh diệt, một bên nhấn mạnh sự không có tự thể.

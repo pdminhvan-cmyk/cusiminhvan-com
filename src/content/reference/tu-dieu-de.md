@@ -48,10 +48,6 @@ origin: |
 
   Trong cùng bài kinh, Đức Phật nói về "ba chuyển, mười hai hành tướng": với mỗi đế, Ngài biết *đây là* Khổ, biết Khổ *cần được* liễu tri, và biết Khổ *đã được* liễu tri; ba lớp ấy nhân với bốn đế thành mười hai. Ngài tuyên bố rằng chừng nào tri kiến về mười hai hành tướng ấy chưa thật sự thanh tịnh, Ngài chưa tự nhận đã chứng Vô thượng Chánh đẳng giác.
 
-  > "Này các Tỷ-kheo, đây là Thánh đế về Khổ: sanh là khổ, già là khổ, bệnh là khổ, chết là khổ…"
-
-  *(Tương Ưng Bộ, SN 56.11, HT. Thích Minh Châu dịch.)*
-
   Bản Hán tương đương là *Chuyển Pháp Luân Kinh* trong Tạp A-hàm (SA 379, T99). Kinh *Phân Biệt Về Sự Thật* (MN 141) về sau do Tôn giả Sāriputta giảng rộng từng đế một, ngay tại Isipatana.
 stories:
   - title: "Koṇḍañña: người đầu tiên thấy pháp"
@@ -86,8 +82,4 @@ updated: 2026-11-26
 
 Kinh điển Đại Thừa giữ nguyên Tứ Đế nhưng đặt nó vào một tầng hiểu khác. *Trung Luận* (*Mūlamadhyamakakārikā*) của Bồ-tát Long Thọ có hẳn một phẩm, phẩm 24 "Quán Tứ Đế" (觀四諦品). Ở đó người phản biện cho rằng nếu tất cả đều không thì Tứ Đế cũng không còn. Long Thọ đáp ngược lại: chính vì các pháp không có tự tánh nên khổ mới sinh, mới diệt được và đạo mới tu được. Nếu khổ có tự tánh cố định thì không ai thoát ra nổi.
 
-Câu kệ nổi tiếng nhất của phẩm này, theo bản dịch Hán của Cưu-ma-la-thập (T1564):
-
-> 眾因緣生法，我說即是無，亦為是假名，亦是中道義。
-
-Tạm dịch: "Các pháp do nhân duyên sinh, ta nói đó là không, cũng là giả danh, cũng là nghĩa Trung Đạo." Như vậy Trung Đạo, điều Đức Phật nói đầu tiên tại Isipatana, được Long Thọ đọc lại qua lăng kính Tánh Không.
+Câu kệ nổi tiếng nhất của phẩm này (bản Hán Cưu-ma-la-thập, T1564) có ý: các pháp do nhân duyên sinh, ta nói đó là không, cũng là giả danh, cũng là nghĩa Trung Đạo. Như vậy Trung Đạo, điều Đức Phật nói đầu tiên tại Isipatana, được Long Thọ đọc lại qua lăng kính Tánh Không.
