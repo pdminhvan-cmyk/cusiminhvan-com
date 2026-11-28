@@ -1,6 +1,6 @@
 ---
 term: "Chánh tư duy"
-aliases: ["Chánh tư duy (sammāsaṅkappa)", "Chánh tư", "sammāsaṅkappa", "samyaksaṃkalpa", "Right Intention", "Right Resolve", "正思惟"]
+aliases: ["Chánh tư duy (sammāsaṅkappa)", "Chánh tư", "sammāsaṅkappa", "samyaksaṃkalpa", "Right Intention", "Right Resolve", "正思惟", "Tam tư duy", "Ba thiện tư duy", "Ba thiện tầm", "Ly dục tầm", "Vô sân tầm", "Vô hại tầm"]
 seoTitle: "Chánh tư duy là gì? Chi thứ hai của Bát Chánh Đạo"
 seoDescription: "Chánh tư duy (sammāsaṅkappa) là gì: xuất ly tư duy, vô sân tư duy, vô hại tư duy (SN 45.8); Bồ-tát chia hai loại tầm và ví dụ người chăn bò (MN 19)."
 hanViet: "Chánh tư duy"
