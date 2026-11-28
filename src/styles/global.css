@@ -283,9 +283,9 @@ img { max-width: 100%; height: auto; }
 .term-box h3{font-size:1rem;margin:.6rem 0 .3rem}
 .term-box p{margin:.5rem 0;line-height:1.75}
 .term-box blockquote{margin:.8rem 0;padding:.5rem 1rem;border-left:3px solid var(--accent,#8a5a1f);background:rgba(138,90,31,.06);font-style:italic}
-.term-names{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;margin:0}
+.term-names{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 16px;margin:0}
 .term-names dt{font-weight:600;color:var(--fg-soft,#666)}
-.term-names dd{margin:0}
+.term-names dd{margin:0;min-width:0;overflow-wrap:anywhere}
 .term-han{font-family:"MS Song","Noto Serif SC",serif;font-size:1.5rem;letter-spacing:.1em;line-height:1.2}
 .term-story+.term-story{border-top:1px dashed var(--line,#e6dfd3);margin-top:.8rem}
 .term-ref{font-size:.88rem;color:var(--fg-soft,#777)}
