@@ -2,6 +2,7 @@
 title: "Tái ông thất mã: nguyên văn Hoài Nam Tử và bài học"
 description: "Tái ông thất mã là ngụ ngôn trong Hoài Nam Tử, thiên Nhân gian huấn: nguyên văn, âm Hán Việt, bản dịch sát nghĩa và điểm gặp gỡ với lời Phật dạy về vô thường."
 pubDate: 2026-11-28T19:30:00+07:00
+updatedDate: 2026-11-28T08:15:18-06:00
 category: "kien-thuc-bo-tro"
 subcategory: "truyen-ke-ke-tho"
 tags: ["ngụ ngôn", "truyện tích", "vô thường", "bát phong", "họa phúc"]
@@ -26,30 +27,69 @@ draft: false
 
 ## Câu chuyện
 
-Gần biên ải có một nhà, người trong nhà giỏi xem thuật số. Một hôm con ngựa của nhà ấy vô cớ chạy mất sang đất Hồ. Xóm giềng kéo đến chia buồn. Người cha nói: "Biết đâu đó lại chẳng là phúc?"
+### Vòng thứ nhất: mất ngựa
 
-Vài tháng sau, con ngựa trở về, dắt theo một con tuấn mã của người Hồ. Xóm giềng đến chúc mừng. Người cha nói: "Biết đâu đó lại chẳng thành họa?"
+Ở gần biên ải phía bắc có một nhà, người trong nhà giỏi xem thuật số. Nhà ấy nuôi ngựa. Một hôm, chẳng vì cớ gì, con ngựa sổng chuồng, chạy thẳng qua biên giới sang đất Hồ. Ngựa đã sang bên kia ải thì coi như mất hẳn.
 
-Nhà nhiều ngựa tốt, người con thích cưỡi, ngã gãy xương đùi. Xóm giềng lại đến chia buồn. Người cha vẫn nói: "Biết đâu đó lại chẳng là phúc?"
+Xóm giềng nghe tin, kéo nhau đến chia buồn. Một con ngựa thời ấy là cả một gia tài. Người cha nghe họ an ủi xong, chỉ nói:
 
-Một năm sau, người Hồ kéo quân lớn vào biên ải. Trai tráng đều phải cầm cung ra trận; người ở gần biên ải chết mười phần đến chín. Riêng người con vì bị què nên không phải đi lính, cha con cùng được toàn mạng.
+"Biết đâu chuyện này lại chẳng là phúc?"
+
+Hàng xóm chẳng hiểu ông nghĩ gì. Mất của mà bảo là phúc.
+
+### Vòng thứ hai: ngựa về, dắt theo tuấn mã
+
+Ở được vài tháng, con ngựa bỗng trở về. Nó không về một mình mà dẫn theo một con tuấn mã của người Hồ, giống ngựa phương bắc khỏe và đẹp hơn hẳn ngựa trong vùng.
+
+Lần này xóm giềng kéo đến chúc mừng: mất một con, được lại hai, mà con mới còn là ngựa quý. Người cha lại nói:
+
+"Biết đâu chuyện này lại chẳng thành họa?"
+
+Người ta lại thấy ông lạ. Đang được mà lo.
+
+### Vòng thứ ba: con trai ngã gãy chân
+
+Nhà giàu thêm ngựa tốt. Người con trai vốn thích cưỡi ngựa, nay có tuấn mã Hồ thì càng ham. Một hôm cưỡi, anh ngã từ lưng ngựa xuống, gãy xương đùi, thành tật, đi khập khiễng.
+
+Cái họa ông lo hôm trước đã đến thật, và đến từ chính con ngựa quý mọi người vừa chúc mừng. Xóm giềng lại kéo đến chia buồn. Người cha vẫn nói:
+
+"Biết đâu chuyện này lại chẳng là phúc?"
+
+### Vòng thứ tư: giặc Hồ tràn vào ải
+
+Ở được một năm, người Hồ kéo quân lớn tràn vào biên ải. Trai tráng trong vùng đều phải giương cung ra trận. Những người sống gần biên ải, mười người chết chín.
+
+Riêng người con trai nhà ấy, vì què chân nên không phải ra trận. Cha con nhờ vậy cùng được toàn mạng.
+
+Đến đây mạch truyện khép lại: cái mất ngựa đem về ngựa quý, ngựa quý gây ra gãy chân, gãy chân lại cứu một mạng người giữa lúc mười người chết chín. Mỗi lần xóm giềng vội vui hay vội buồn, thì việc kế tiếp lại lật ngược điều họ vừa tin. Hoài Nam Tử tự kết luận:
+
+> "Cố phúc chi vi họa, họa chi vi phúc, hóa bất khả cực, thâm bất khả trắc dã."
+> (Cho nên phúc hóa thành họa, họa hóa thành phúc, sự biến hóa không có chỗ cùng, sâu xa không thể lường được.)
+
+Đó là ý mà đời sau gói lại thành câu "trong họa có phúc, trong phúc có họa".
 
 ## Nguyên văn
 
-<div class="kinh"><div class="kinh-head">Hoài Nam Tử, Nhân gian huấn (trích)</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Hoài Nam Tử, Nhân gian huấn (trọn đoạn truyện)</div><div class="kinh-body">
 <p><span class="han">近塞上之人有善術者，馬無故亡而入胡，人皆弔之。其父曰：「此何遽不為福乎！」</span></p>
 <p><span class="hanviet-inline">(Cận tái thượng chi nhân hữu thiện thuật giả, mã vô cố vong nhi nhập Hồ, nhân giai điếu chi. Kỳ phụ viết: "Thử hà cự bất vi phúc hồ!")</span></p>
 <p class="viet">Ở gần biên ải có người giỏi thuật số, ngựa vô cớ chạy mất vào đất Hồ, mọi người đều đến chia buồn. Người cha nói: "Điều này sao biết lại chẳng là phúc!"</p>
 <p><span class="han">居數月，其馬將胡駿馬而歸，人皆賀之。其父曰：「此何遽不能為禍乎！」</span></p>
 <p><span class="hanviet-inline">(Cư sổ nguyệt, kỳ mã tương Hồ tuấn mã nhi quy, nhân giai hạ chi. Kỳ phụ viết: "Thử hà cự bất năng vi họa hồ!")</span></p>
 <p class="viet">Ở được vài tháng, con ngựa dẫn tuấn mã của người Hồ trở về, mọi người đều đến chúc mừng. Người cha nói: "Điều này sao biết lại chẳng thành họa!"</p>
+<p><span class="han">家富良馬，其子好騎，墮而折其髀，人皆弔之。其父曰：「此何遽不為福乎！」</span></p>
+<p><span class="hanviet-inline">(Gia phú lương mã, kỳ tử hiếu kỵ, đọa nhi chiết kỳ bễ, nhân giai điếu chi. Kỳ phụ viết: "Thử hà cự bất vi phúc hồ!")</span></p>
+<p class="viet">Nhà giàu ngựa tốt, người con thích cưỡi, ngã gãy xương đùi, mọi người đều đến chia buồn. Người cha nói: "Điều này sao biết lại chẳng là phúc!"</p>
+<p><span class="han">居一年，胡人大入塞，丁壯者引弦而戰，近塞之人，死者十九，此獨以跛之故，父子相保。</span></p>
+<p><span class="hanviet-inline">(Cư nhất niên, Hồ nhân đại nhập tái, đinh tráng giả dẫn huyền nhi chiến, cận tái chi nhân, tử giả thập cửu, thử độc dĩ bả chi cố, phụ tử tương bảo.)</span></p>
+<p class="viet">Ở được một năm, người Hồ kéo đại quân vào biên ải, trai tráng đều giương cung ra trận, người ở gần biên ải chết mười phần chín; riêng người này vì què nên cha con cùng được bảo toàn.</p>
 <p><span class="han">故福之為禍，禍之為福，化不可極，深不可測也。</span></p>
 <p><span class="hanviet-inline">(Cố phúc chi vi họa, họa chi vi phúc, hóa bất khả cực, thâm bất khả trắc dã.)</span></p>
 <p class="viet">Cho nên phúc hóa thành họa, họa hóa thành phúc, sự biến hóa không có chỗ cùng, sâu xa không thể lường được.</p>
 <span class="kinh-cite">Nguyên văn: <a href="https://zh.wikisource.org/wiki/%E6%B7%AE%E5%8D%97%E5%AD%90/%E4%BA%BA%E9%96%93%E8%A8%93" target="_blank" rel="noopener">Wikisource, Hoài Nam Tử/Nhân gian huấn</a> · Âm Hán Việt và bản dịch: bản dịch của Cư sĩ Minh Vân site</span>
 </div></div>
 
-Ghi chú từ ngữ: *hà cự* là "sao biết được, há đâu"; *điếu* là chia buồn; *hạ* là chúc mừng; *bễ* (trong câu "đọa nhi chiết kỳ bễ") là xương đùi. Thành ngữ "Tái ông thất mã, an tri phi phúc" (ông lão biên ải mất ngựa, sao biết chẳng phải phúc) là cách nói rút gọn của đời sau, không có nguyên câu trong Hoài Nam Tử.
+Ghi chú từ ngữ: *hà cự* là "sao biết được, há đâu"; *điếu* là chia buồn; *hạ* là chúc mừng; *bễ* là xương đùi; *bả* là què; *thập cửu* là mười phần chín. Thành ngữ "Tái ông thất mã, an tri phi phúc" (ông lão biên ải mất ngựa, sao biết chẳng phải phúc) là cách nói rút gọn của đời sau, không có nguyên câu trong Hoài Nam Tử.
 
 ## Bài học
 

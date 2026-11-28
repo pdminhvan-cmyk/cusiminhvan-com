@@ -2,6 +2,7 @@
 title: "Tô Đông Pha và Phật Ấn: chuyện đai ngọc, bát phong"
 description: "Tô Đông Pha và thiền sư Phật Ấn: chuyện đai ngọc chép trong Ngũ đăng hội nguyên, giai thoại bát phong xuy bất động truyền khẩu, nguyên văn và bài học."
 pubDate: 2026-11-28T19:40:00+07:00
+updatedDate: 2026-11-28T08:15:18-06:00
 category: "kien-thuc-bo-tro"
 subcategory: "truyen-ke-ke-tho"
 tags: ["thiền thoại", "kệ thiền sư", "bát phong", "tô đông pha", "cư sĩ", "tứ đại"]
@@ -26,25 +27,38 @@ draft: false
 
 ## Câu chuyện thứ nhất: chiếc đai ngọc (có ghi chép)
 
-Một hôm thiền sư Phật Ấn đang cùng học trò vào thất thì Tô Đông Pha đến. Sư nói: "Ở đây không có chỗ ngồi, cư sĩ đến làm gì?" Đông Pha đáp đùa: "Tạm mượn tứ đại của Phật Ấn làm chỗ ngồi."
+Một hôm, thiền sư Phật Ấn đang cùng học trò vào thất tham vấn thì cư sĩ Tô Đông Pha bước tới trước mặt. Trong thất chật, chỗ nào cũng đã có người.
 
-Sư nói: "Sơn tăng có một câu hỏi. Cư sĩ đáp được thì mời ngồi; không đáp được thì nộp chiếc đai ngọc đeo bên hông." Đông Pha vui vẻ nhận lời. Sư hỏi: "Cư sĩ vừa nói mượn tứ đại của sơn tăng làm chỗ ngồi. Nhưng tứ đại của sơn tăng vốn không, năm ấm chẳng có, cư sĩ ngồi vào chỗ nào?"
+Sư nói: "Ở đây không có chỗ ngồi. Cư sĩ đến đây làm gì?"
 
-Đông Pha không đáp được, bèn để lại đai ngọc. Sư tặng lại một tấm áo nạp, và Đông Pha làm kệ ghi lại chuyện này.
+Đông Pha vốn giỏi biện luận, liền đáp đùa bằng ngôn ngữ nhà Phật: "Tạm mượn tứ đại của Phật Ấn làm chỗ ngồi." Tứ đại là đất, nước, lửa, gió, bốn yếu tố làm nên thân người. Ý ông: không có ghế thì ngồi lên chính thân của sư.
+
+Sư không cười, mà đặt điều kiện: "Sơn tăng có một câu hỏi. Cư sĩ đáp được thì mời ngồi. Đáp không được thì nộp chiếc đai ngọc đeo bên hông."
+
+Đai ngọc là vật quý, dấu hiệu phẩm hàm của quan lại. Đông Pha vui vẻ nhận: "Xin mời hỏi."
+
+Sư hỏi: "Cư sĩ vừa nói tạm mượn tứ đại của sơn tăng làm chỗ ngồi. Nhưng tứ đại của sơn tăng vốn không, năm uẩn chẳng có. Vậy cư sĩ ngồi vào chỗ nào?"
+
+Câu hỏi lấy chính lời đùa của Đông Pha mà vặn lại. Nếu thân này thật có, Đông Pha phải giải thích vì sao lại nói thân vô ngã; nếu thân này vốn không, thì chẳng có gì để ngồi lên. Đông Pha không đáp được.
+
+Ông giữ lời, cởi đai ngọc để lại. Sư đáp lễ bằng một tấm áo nạp Vân Sơn, áo vá của nhà tu. Đông Pha làm kệ ghi chuyện ấy, mở đầu: "Trăm nghìn ngọn đèn hợp thành một ánh sáng, thảy đều là diệu Pháp vương nhiều như cát sông Hằng. Vì thế Đông Pha chẳng dám tiếc, mượn tứ đại của ông làm giường thiền." Trong kệ ông còn tự cười mình: thân bệnh khó đeo nổi đai ngọc, căn cơ chậm nên vẫn rơi trước mũi tên cơ phong của thiền sư; và chiếc đai này đã qua tay bao người như quán trọ, đến tay ta rồi cũng sẽ đi.
 
 ## Nguyên văn
 
 <div class="kinh"><div class="kinh-head">Ngũ đăng hội nguyên, quyển 16, mục thiền sư Phật Ấn (trích)</div><div class="kinh-body">
-<p><span class="han">師曰。此間無坐榻。居士來此作甚麼。士曰。暫借佛印四大為坐榻。</span></p>
+<p><span class="han">師曰：「此間無坐榻，居士來此作甚麼？」士曰：「暫借佛印四大為坐榻。」</span></p>
 <p><span class="hanviet-inline">(Sư viết: "Thử gian vô tọa tháp, cư sĩ lai thử tác thậm ma?" Sĩ viết: "Tạm tá Phật Ấn tứ đại vi tọa tháp.")</span></p>
 <p class="viet">Sư nói: "Ở đây không có chỗ ngồi, cư sĩ đến đây làm gì?" Cư sĩ nói: "Tạm mượn tứ đại của Phật Ấn làm chỗ ngồi."</p>
-<p><span class="han">祇如山僧四大本空。五陰非有。居士向甚麼處坐。士不能答。遂留玉帶。</span></p>
-<p><span class="hanviet-inline">(Chỉ như sơn tăng tứ đại bản không, ngũ ấm phi hữu, cư sĩ hướng thậm ma xứ tọa? Sĩ bất năng đáp, toại lưu ngọc đới.)</span></p>
-<p class="viet">"Nhưng tứ đại của sơn tăng vốn không, năm ấm chẳng có, cư sĩ ngồi vào chỗ nào?" Cư sĩ không đáp được, bèn để lại đai ngọc.</p>
-<p><span class="han">百千燈作一燈光。盡是恒沙妙法王。是故東坡不敢惜。借君四大作禪牀。</span></p>
+<p><span class="han">師曰：「山僧有一問，居士若道得，即請坐；道不得，即輸腰下玉帶子。」</span></p>
+<p><span class="hanviet-inline">(Sư viết: "Sơn tăng hữu nhất vấn, cư sĩ nhược đạo đắc, tức thỉnh tọa; đạo bất đắc, tức thâu yêu hạ ngọc đới tử.")</span></p>
+<p class="viet">Sư nói: "Sơn tăng có một câu hỏi. Cư sĩ nếu nói được thì mời ngồi; nói không được thì nộp đai ngọc dưới hông."</p>
+<p><span class="han">祇如山僧四大本空，五陰非有，居士向甚麼處坐？士不能答，遂留玉帶。師却贈以雲山衲衣。</span></p>
+<p><span class="hanviet-inline">(Chỉ như sơn tăng tứ đại bổn không, ngũ ấm phi hữu, cư sĩ hướng thậm ma xứ tọa? Sĩ bất năng đáp, toại lưu ngọc đới. Sư khước tặng dĩ Vân Sơn nạp y.)</span></p>
+<p class="viet">"Nhưng tứ đại của sơn tăng vốn không, năm ấm chẳng có, cư sĩ ngồi vào chỗ nào?" Cư sĩ không đáp được, bèn để lại đai ngọc. Sư lại tặng tấm áo nạp Vân Sơn.</p>
+<p><span class="han">百千燈作一燈光，盡是恒沙妙法王。是故東坡不敢惜，借君四大作禪牀。</span></p>
 <p><span class="hanviet-inline">(Bách thiên đăng tác nhất đăng quang, tận thị hằng sa diệu Pháp vương. Thị cố Đông Pha bất cảm tích, tá quân tứ đại tác thiền sàng.)</span></p>
 <p class="viet">Trăm nghìn ngọn đèn hợp thành một ánh sáng, thảy đều là diệu Pháp vương nhiều như cát sông Hằng. Vì thế Đông Pha chẳng dám tiếc, mượn tứ đại của ông làm giường thiền.</p>
-<span class="kinh-cite">Nguyên văn: <a href="https://cbetaonline.dila.edu.tw/zh/X1565_016" target="_blank" rel="noopener">CBETA X80n1565, Ngũ đăng hội nguyên q.16, tr. 328</a> · Âm Hán Việt và bản dịch: bản dịch của Cư sĩ Minh Vân site</span>
+<span class="kinh-cite">Nguyên văn: <a href="https://cbetaonline.dila.edu.tw/zh/X1565_016" target="_blank" rel="noopener">CBETA X80n1565, Ngũ đăng hội nguyên q.16, tr. 331c</a> · Âm Hán Việt và bản dịch: bản dịch của Cư sĩ Minh Vân site</span>
 </div></div>
 
 ## Câu chuyện thứ hai: bát phong xuy bất động (giai thoại truyền khẩu)

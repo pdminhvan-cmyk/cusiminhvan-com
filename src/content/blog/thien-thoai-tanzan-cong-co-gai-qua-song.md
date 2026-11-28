@@ -3,6 +3,7 @@ title: "Hai thiền sư cõng cô gái qua đường lầy: thiền thoại Tanz
 seoTitle: "Thiền sư cõng cô gái qua đường lầy: chuyện Tanzan"
 description: "Thiền thoại hai thiền sư cõng cô gái: Tanzan bế cô qua đường lầy, Ekido day dứt suốt buổi. Câu chuyện, nguồn gốc và bài học buông bỏ theo lời Phật."
 pubDate: 2026-11-28T19:50:00+07:00
+updatedDate: 2026-11-28T08:15:18-06:00
 category: "kien-thuc-bo-tro"
 subcategory: "truyen-ke-ke-tho"
 tags: ["thiền thoại", "thiền nhật bản", "buông bỏ", "chánh niệm", "giới luật"]
@@ -27,17 +28,33 @@ draft: false
 
 ## Câu chuyện
 
-Tanzan và Ekido cùng đi trên một con đường đất. Mưa vẫn còn rơi, đường lầy lội.
+### Con đường lầy và cô gái mặc kimono lụa
 
-Đến một khúc quanh, họ gặp một cô gái xinh đẹp mặc kimono lụa thắt đai, đứng lúng túng không qua được chỗ lầy. Tanzan nói ngay: "Nào, cô gái", rồi bế cô lên, đưa qua chỗ bùn.
+Có lần hai thiền sư Tanzan và Ekido cùng đi chung trên một con đường đất. Mưa vẫn đang trút xuống nặng hạt, mặt đường lầy lội.
 
-Ekido im lặng suốt quãng đường còn lại. Tối đến, khi đã vào một ngôi chùa để nghỉ chân, Ekido không nhịn được nữa: "Người tu chúng ta không đến gần nữ giới, nhất là người trẻ đẹp. Như vậy nguy hiểm lắm. Sao huynh lại làm thế?"
+Đến một khúc quanh, họ gặp một cô gái xinh đẹp mặc kimono lụa, thắt đai lưng, đứng trước ngã đường ngập bùn, không sao bước qua được. Bước xuống là bộ áo lụa sẽ hỏng.
 
-Tanzan đáp, đại ý: "Tôi đã để cô ấy lại ở chỗ ấy rồi. Còn huynh, huynh vẫn đang bế cô ấy sao?"
+Tanzan không chần chừ. Ông nói ngay: "Nào, cô gái." Rồi ông bế cô lên tay, đưa qua chỗ bùn lầy, đặt xuống bên kia.
+
+Rồi hai người lại đi tiếp.
+
+### Ekido im lặng đến tận tối
+
+Từ lúc ấy Ekido không nói thêm một lời nào. Suốt quãng đường còn lại ông im lặng. Mãi đến đêm, khi hai người tới một ngôi chùa xin nghỉ trọ, Ekido mới không nén được nữa:
+
+"Người tu chúng ta không đến gần nữ giới, nhất là người còn trẻ và xinh đẹp. Như vậy nguy hiểm lắm. Sao huynh lại làm thế?"
+
+### Câu trả lời của Tanzan
+
+Tanzan đáp:
+
+"Tôi đã để cô gái lại ở chỗ ấy rồi. Còn huynh, huynh vẫn đang bế cô ấy sao?"
+
+Người bế cô gái thật là Tanzan, nhưng ông bế đúng một quãng bùn rồi đặt xuống. Người không hề chạm vào cô là Ekido, vậy mà ông mang cô theo suốt đường đi, suốt cả buổi chiều, đến tận chỗ nghỉ đêm.
 
 ## Nguyên văn
 
-Truyện không có nguyên văn Hán. Bản sớm nhất chúng tôi kiểm được là bản tiếng Anh "Muddy Road", truyện số 14 trong *101 Zen Stories*. Vì lý do bản quyền, chúng tôi chỉ kể lại theo ý; người đọc có thể đối chiếu [bản tiếng Anh](https://nkanaev.github.io/zen101/en/014/).
+Truyện không có nguyên văn Hán. Bản sớm nhất chúng tôi kiểm được là bản tiếng Anh "Muddy Road", truyện số 14 trong *101 Zen Stories*. Vì lý do bản quyền, chúng tôi chỉ kể lại theo ý bằng lời của mình, không chép hay dịch nguyên văn; người đọc có thể đối chiếu [bản tiếng Anh](https://nkanaev.github.io/zen101/en/014/).
 
 ## Bài học
 

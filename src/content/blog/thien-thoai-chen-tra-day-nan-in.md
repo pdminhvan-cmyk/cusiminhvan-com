@@ -2,6 +2,7 @@
 title: "Chén trà đầy: thiền thoại Nan-in và bài học tâm rỗng"
 description: "Chén trà đầy là thiền thoại về thiền sư Nan-in rót trà tràn chén cho vị giáo sư: câu chuyện, nguồn gốc giai thoại và bài học buông kiến chấp."
 pubDate: 2026-11-28T19:45:00+07:00
+updatedDate: 2026-11-28T08:15:18-06:00
 category: "kien-thuc-bo-tro"
 subcategory: "truyen-ke-ke-tho"
 tags: ["thiền thoại", "thiền nhật bản", "kiến chấp", "tâm rỗng", "học phật"]
@@ -26,17 +27,31 @@ draft: false
 
 ## Câu chuyện
 
-Có một vị giáo sư đại học tìm đến thiền sư Nan-in để hỏi về Thiền. Hẳn ông đã đọc nhiều, đã có sẵn những nhận định của riêng mình.
+### Vị khách đến hỏi về Thiền
 
-Nan-in mời trà. Sư rót vào chén khách, chén đã đầy mà sư vẫn tiếp tục rót. Trà tràn ra đĩa, ra bàn.
+Nan-in là một thiền sư Nhật sống vào thời Minh Trị (1868-1912). Một hôm có vị giáo sư đại học tìm đến, nói muốn hỏi cho rõ Thiền là gì.
 
-Vị giáo sư nhìn một lúc thì không nhịn được nữa: "Đầy rồi, không rót thêm được nữa đâu!"
+Nan-in không giảng ngay. Sư mời khách uống trà.
 
-Nan-in đặt ấm xuống và nói, đại ý: "Ông cũng như chén trà này, đã đầy những ý kiến và suy đoán của mình. Nếu ông không đổ chén của mình trước, tôi làm sao chỉ cho ông Thiền được?"
+### Chén trà tràn
+
+Sư cầm ấm rót vào chén của khách. Chén đầy. Sư vẫn tiếp tục rót. Trà dâng lên miệng chén, tràn ra ngoài, chảy xuống, mà tay sư vẫn nghiêng ấm.
+
+Vị giáo sư ngồi nhìn trà tràn, một lúc, rồi thêm một lúc nữa, cho đến khi không nhịn được nữa, phải kêu lên:
+
+"Đầy rồi! Không rót thêm vào được nữa đâu!"
+
+### Lời của Nan-in
+
+Lúc ấy Nan-in mới nói:
+
+"Ông cũng như chén trà này. Ông đã đầy ắp những ý kiến và suy đoán của chính mình. Nếu ông không đổ cạn chén của mình trước, tôi làm sao chỉ cho ông Thiền được?"
+
+Vị giáo sư đến để hỏi, nhưng điều ông thật sự mang theo là những gì ông đã nghĩ sẵn. Nan-in không tranh luận với những ý kiến ấy. Sư chỉ cho ông thấy tận mắt: một cái chén đã đầy thì rót thêm bao nhiêu cũng chỉ tràn ra ngoài.
 
 ## Nguyên văn
 
-Truyện không có nguyên văn Hán. Bản sớm nhất chúng tôi kiểm được là bản tiếng Anh "A Cup of Tea", truyện số 1 trong *101 Zen Stories*. Vì lý do bản quyền, chúng tôi không dịch lại toàn văn mà chỉ kể theo ý; người đọc có thể đối chiếu [bản tiếng Anh](https://nkanaev.github.io/zen101/en/001/).
+Truyện không có nguyên văn Hán. Bản sớm nhất chúng tôi kiểm được là bản tiếng Anh "A Cup of Tea", truyện số 1 trong *101 Zen Stories*. Vì lý do bản quyền, chúng tôi không dịch lại toàn văn mà chỉ kể theo ý bằng lời của mình; người đọc có thể đối chiếu [bản tiếng Anh](https://nkanaev.github.io/zen101/en/001/).
 
 ## Bài học
 
