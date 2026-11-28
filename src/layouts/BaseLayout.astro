@@ -11,6 +11,7 @@ interface Props {
   type?: string;
   jsonld?: object[];
   noindex?: boolean;
+  canonicalPath?: string; // canonical trỏ về trang khác (vd hub)
   seoTitle?: string;
   cjk?: boolean;          // nạp font Hán (Noto Serif SC + LXGW WenKai TC) — chỉ trang có chữ Hán
   deva?: boolean;         // nạp Noto Serif Devanagari
@@ -19,10 +20,10 @@ interface Props {
   preloadSizes?: string;
   robots?: string;        // vd "noindex,follow" (vẫn giữ canonical)
 }
-const { title, description, image = '/og-default.png', type = 'website', jsonld = [], noindex = false, seoTitle, cjk = false, deva = false, preloadImage, preloadSrcset, preloadSizes, robots } = Astro.props;
+const { title, description, image = '/og-default.png', type = 'website', jsonld = [], noindex = false, seoTitle, cjk = false, deva = false, preloadImage, preloadSrcset, preloadSizes, robots, canonicalPath } = Astro.props;
 const fullTitle = seoTitle ? seoTitle : title ? `${title} · ${site.name}` : `${site.name} — ${site.tagline}`;
 const desc = description ?? site.description;
-const canonical = new URL(Astro.url.pathname, site.url).href;
+const canonical = new URL(canonicalPath ?? Astro.url.pathname, site.url).href;
 const ogImage = new URL(image, site.url).href;
 
 const baseJsonld = [

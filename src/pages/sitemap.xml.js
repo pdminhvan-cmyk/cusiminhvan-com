@@ -65,7 +65,9 @@ export async function GET() {
     const ps = posts.filter((p) => p.data.category === c.slug);
     if (ps.length) add(`/blog/category/${c.slug}/`, maxDate(ps.map(postLm)));
   }
-  const subs = [...new Set(posts.map((p) => p.data.subcategory).filter(Boolean))];
+  // 4 subcategory đã có hub: canonical -> hub, không đưa vào sitemap
+  const hubSubs = new Set(['kinh-trung-bo', 'trung-a-ham', 'kinh-phap-cu', 'khai-luan-phat-hoc']);
+  const subs = [...new Set(posts.map((p) => p.data.subcategory).filter(Boolean))].filter((s) => !hubSubs.has(s));
   for (const s of subs) {
     add(`/blog/subcategory/${s}/`, maxDate(posts.filter((p) => p.data.subcategory === s).map(postLm)));
   }
