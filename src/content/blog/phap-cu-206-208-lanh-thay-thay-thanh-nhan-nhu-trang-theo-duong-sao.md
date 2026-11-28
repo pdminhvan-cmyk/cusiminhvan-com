@@ -1,5 +1,6 @@
 ---
 title: "Lành thay thấy thánh nhân, như trăng theo đường sao (Pháp Cú 206-208)"
+seoTitle: "Pháp Cú 206-208: Lành thay thấy thánh nhân"
 description: "Pháp Cú 206-208: trời Đế Thích xuống săn sóc Đức Phật lúc bệnh; Ngài dạy gần bậc thánh là an lạc, sống với kẻ ngu như sống với kẻ thù, hãy theo người trí."
 pubDate: 2026-11-18T07:40:00-06:00
 category: "kinh-dien"

@@ -1,6 +1,7 @@
 ---
 title: "Kinh Duy-ma-cật phẩm 9: Phẩm Nhập Pháp Môn Bất Nhị - Sự im lặng của Duy-ma-cật (T475)"
-description: "Phẩm Nhập Pháp Môn Bất Nhị Kinh Duy-ma-cật: ba mươi mốt Bồ-tát nói về các cặp đối đãi, Văn Thù nói lìa ngôn thuyết, Duy-ma-cật im lặng. Hán CBETA T475, bản dịch HT. Thích Duy Lực, đối chiếu kinh Pali."
+seoTitle: "Duy-ma-cật phẩm 9 Pháp Môn Bất Nhị: Sự im lặng"
+description: "Phẩm Nhập Pháp Môn Bất Nhị Kinh Duy-ma-cật: ba mươi mốt Bồ-tát nói về các cặp đối đãi, Văn Thù nói lìa ngôn thuyết, Duy-ma-cật im lặng."
 pubDate: 2026-11-26T13:50:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

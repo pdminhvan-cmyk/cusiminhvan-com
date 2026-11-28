@@ -1,6 +1,6 @@
 ---
 title: "Ước vọng pháp ly ngôn - vị Trưởng lão A-na-hàm (Pháp Cú 218)"
-description: "Pháp Cú 218: một Trưởng lão chứng A-na-hàm vì ngượng mà không nói với đệ tử, mất đi họ khóc than; Đức Phật cho biết thầy đã thoát ngũ dục, xứng gọi bậc Thượng Lưu."
+description: "Pháp Cú 218: Trưởng lão chứng A-na-hàm vì ngượng không nói với đệ tử; Đức Phật cho biết thầy đã thoát ngũ dục, xứng gọi bậc Thượng Lưu."
 pubDate: 2026-11-18T09:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

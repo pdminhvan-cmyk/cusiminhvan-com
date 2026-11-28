@@ -1,6 +1,7 @@
 ---
 title: "Kinh Thắng Man phần 3: Hai thứ chết và vô minh trụ địa (T353)"
-description: "Thắng Man nói về Đại thừa như nguồn của mọi thiện pháp, hai thứ chết (phần đoạn và biến dịch), bốn trụ địa phiền não và vô minh trụ địa, lớp vô minh vi tế nhất. Hán CBETA T353, bản dịch HT. Thích Đức Niệm, đối chiếu kinh Pali về lậu hoặc, tùy miên và Niết-bàn một vị."
+seoTitle: "Kinh Thắng Man phần 3: Hai thứ chết và vô minh trụ địa"
+description: "Thắng Man nói về Đại thừa như nguồn của mọi thiện pháp, hai thứ chết (phần đoạn và biến dịch), bốn trụ địa phiền não và vô minh trụ địa, lớp vô minh vi tế nhất."
 pubDate: 2026-11-26T15:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

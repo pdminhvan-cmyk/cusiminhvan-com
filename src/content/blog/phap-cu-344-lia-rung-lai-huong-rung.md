@@ -1,6 +1,6 @@
 ---
 title: "Lìa rừng lại hướng rừng (Pháp Cú 344)"
-description: "Pháp Cú 344: một tỳ-kheo đệ tử ngài Đại Ca-diếp hoàn tục vì mê đồ trang sức, sa vào trộm cướp, bị đem ra pháp trường; nhờ thiền định và lời kệ của Phật mà được giải thoát."
+description: "Pháp Cú 344: tỳ-kheo hoàn tục vì mê trang sức, sa vào trộm cướp, bị đem ra pháp trường; nhờ thiền định và lời kệ của Phật mà được giải thoát."
 pubDate: 2026-11-18T18:15:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

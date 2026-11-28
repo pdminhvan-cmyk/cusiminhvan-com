@@ -1,6 +1,6 @@
 ---
 title: "Vượt đường nguy hiểm (Pháp Cú 414)"
-description: "Pháp Cú 414: Tôn giả Sīvali phải nằm bảy năm trong bụng mẹ, bà Suppavāsā dòng Câu-lợi; các Tỳ-kheo cảm thán nỗi khổ ấy, Đức Phật dạy nay Ngài đã thoát hết các khổ, đạt Niết-bàn an lạc."
+description: "Pháp Cú 414: Tôn giả Sīvali nằm bảy năm trong bụng mẹ; các tỳ-kheo cảm thán nỗi khổ ấy, Đức Phật dạy nay Ngài đã thoát hết khổ, đạt Niết-bàn an lạc."
 pubDate: 2026-11-18T21:06:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

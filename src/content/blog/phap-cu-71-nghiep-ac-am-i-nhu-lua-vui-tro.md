@@ -1,6 +1,6 @@
 ---
 title: "Nghiệp ác âm ỉ như lửa vùi dưới tro (Pháp Cú 71)"
-description: "Pháp Cú 71 và con ngạ quỷ mình rắn Tôn giả Mục-kiền-liên thấy trên núi Linh Thứu: nghiệp ác không trổ quả liền như sữa chẳng đông ngay, mà âm ỉ theo kẻ ngu như lửa vùi dưới tro."
+description: "Pháp Cú 71 và ngạ quỷ mình rắn trên núi Linh Thứu: nghiệp ác không trổ quả liền như sữa chẳng đông ngay, mà âm ỉ theo kẻ ngu như lửa vùi tro."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,6 +1,6 @@
 ---
 title: "Kính lễ người dạy pháp (Pháp Cú 392)"
-description: "Pháp Cú 392: Tôn giả Xá-lợi-phất mỗi ngày hướng về nơi Tôn giả Ác Bệ ở mà chắp tay kính lễ; các Tỳ-kheo tưởng ông lễ bốn phương. Đức Phật dạy hãy kính người cho mình biết chánh pháp như phạm chí thờ lửa."
+description: "Pháp Cú 392: Tôn giả Xá-lợi-phất mỗi ngày hướng về nơi Tôn giả Ác Bệ ở mà chắp tay kính lễ; các Tỳ-kheo tưởng ông lễ bốn phương."
 pubDate: 2026-11-18T19:02:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

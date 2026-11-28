@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 2: Phẩm Phương Tiện - Một Phật thừa (T262)"
-description: "Phẩm Phương Tiện Kinh Pháp Hoa: trí tuệ Phật khó hiểu, mười 'như thị', năm nghìn người tăng thượng mạn rời hội, Phật ra đời vì một đại sự nhân duyên: khai thị ngộ nhập tri kiến Phật; chỉ có một Phật thừa. Hán CBETA, bản dịch HT. Thích Trí Tịnh, giải thích từng đoạn."
+seoTitle: "Kinh Pháp Hoa phẩm 2 Phương Tiện - Một Phật thừa"
+description: "Phẩm Phương Tiện Kinh Pháp Hoa: mười “như thị”, Phật ra đời vì một đại sự nhân duyên khai thị ngộ nhập tri kiến Phật; chỉ có một Phật thừa."
 pubDate: 2026-11-26T10:05:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

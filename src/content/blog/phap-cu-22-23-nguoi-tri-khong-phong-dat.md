@@ -1,6 +1,6 @@
 ---
 title: "Người trí không phóng dật (Pháp Cú 22-23)"
-description: "Pháp Cú 22-23: hai bài kệ Đức Phật nói tiếp theo kệ 21, nhân cái chết của hoàng hậu Sāmāvatī cùng các cung nữ: người trí hoan hỷ trong không phóng dật, kiên trì thiền định và đạt an tịnh vô thượng."
+description: "Pháp Cú 22–23, nhân cái chết của hoàng hậu Sāmāvatī: người trí hoan hỷ trong không phóng dật, kiên trì thiền định và đạt an tịnh vô thượng."
 pubDate: 2026-11-18T21:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

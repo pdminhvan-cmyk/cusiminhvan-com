@@ -1,5 +1,6 @@
 ---
 title: "Khổ hạnh của kẻ ngu không bằng một phần người liễu pháp (Pháp Cú 70)"
+seoTitle: "Pháp Cú 70: Khổ hạnh kẻ ngu không bằng người liễu pháp"
 description: "Pháp Cú 70 và tích truyện đạo sĩ lõa thể Jambuka: 55 năm khổ hạnh ăn phẩn rồi được Phật độ — khổ hạnh của kẻ ngu không bằng một phần mười sáu người liễu pháp."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"

@@ -1,6 +1,6 @@
 ---
 title: "Không khinh điều mình được (Pháp Cú 365-366)"
-description: "Pháp Cú 365-366: một tỳ-kheo ở lại vài ngày với nhóm Đề-bà-đạt-đa vì vật thực cúng dường; Đức Phật dạy tỳ-kheo không khinh điều mình được, không ganh điều người khác được."
+description: "Pháp Cú 365–366: tỳ-kheo ở lại với nhóm Đề-bà-đạt-đa vì vật thực cúng dường; Đức Phật dạy không khinh điều mình được, không ganh điều người khác được."
 pubDate: 2026-11-18T21:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

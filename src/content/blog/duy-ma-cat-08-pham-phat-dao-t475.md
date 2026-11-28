@@ -1,6 +1,7 @@
 ---
 title: "Kinh Duy-ma-cật phẩm 8: Phẩm Phật Đạo - Phiền não là hạt giống Như Lai (T475)"
-description: "Phẩm Phật Đạo Kinh Duy-ma-cật: Bồ-tát đi vào phi đạo mà thông đạt Phật đạo; sen mọc từ bùn, phiền não là hạt giống Như Lai; bài kệ trí là mẹ, phương tiện là cha. Hán CBETA T475, bản dịch HT. Thích Duy Lực, đối chiếu kinh Pali."
+seoTitle: "Duy-ma-cật phẩm 8 Phật Đạo: Phiền não là hạt giống Như Lai"
+description: "Phẩm Phật Đạo Kinh Duy-ma-cật: Bồ-tát đi vào phi đạo mà thông đạt Phật đạo; sen mọc từ bùn, phiền não là hạt giống Như Lai. Hán CBETA T475."
 pubDate: 2026-11-26T13:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

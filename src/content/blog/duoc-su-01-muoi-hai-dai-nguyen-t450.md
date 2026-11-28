@@ -1,6 +1,7 @@
 ---
 title: "Kinh Dược Sư phần 1: Mười hai đại nguyện và cõi Tịnh Lưu Ly (T450)"
-description: "Phần mở đầu Kinh Dược Sư bản Huyền Trang: Văn Thù thỉnh hỏi, mười hai đại nguyện của Phật Dược Sư Lưu Ly Quang và cõi Tịnh Lưu Ly, đọc như hình ảnh của tâm trong sáng và hạnh nguyện chữa lành. Hán CBETA T450, bản dịch HT. Thích Trí Quang, đối chiếu kinh Pali."
+seoTitle: "Kinh Dược Sư phần 1: Mười hai đại nguyện và cõi Tịnh Lưu Ly"
+description: "Mở đầu Kinh Dược Sư (Huyền Trang dịch): Văn Thù thỉnh hỏi, mười hai đại nguyện của Phật Dược Sư Lưu Ly Quang và cõi Tịnh Lưu Ly. Bản HT. Thích Trí Quang."
 pubDate: 2026-11-26T14:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

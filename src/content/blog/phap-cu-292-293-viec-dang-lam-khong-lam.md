@@ -1,6 +1,6 @@
 ---
 title: "Việc đáng làm, không làm (Pháp Cú 292-293)"
-description: "Pháp Cú 292-293: các tỳ-kheo ở Bhaddiya mải trang trí dép đẹp mà bỏ bê học, giới, định, tuệ; Đức Phật dạy bỏ việc đáng làm thì lậu hoặc tăng, thường niệm thân và làm đúng việc thì lậu hoặc tiêu trừ."
+description: "Pháp Cú 292–293: tỳ-kheo mải trang trí dép đẹp mà bỏ bê giới, định, tuệ; bỏ việc đáng làm thì lậu hoặc tăng, thường niệm thân thì lậu hoặc tiêu trừ."
 pubDate: 2026-11-18T11:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,5 +1,6 @@
 ---
 title: "MN123 - Kinh Hy Hữu Vị Tằng Hữu Pháp (Acchariyaabbhuta Sutta)"
+seoTitle: "MN123 - Kinh Hy Hữu Vị Tằng Hữu Pháp (Acchariyaabbhuta)"
 description: "Ānanda thuật lại mười chín điều hy hữu quanh lúc Bồ-tát nhập thai và đản sanh; nhưng Thế Tôn chỉ ra một pháp hy hữu khác mới thật sự đáng thọ trì."
 pubDate: 2026-10-26T09:00:00+07:00
 category: "kinh-dien"

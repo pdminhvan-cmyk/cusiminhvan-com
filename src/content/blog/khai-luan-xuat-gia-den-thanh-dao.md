@@ -1,5 +1,6 @@
 ---
 title: "Từ xuất gia đến thành đạo: Đức Phật để lại bài học gì cho người cư sĩ?"
+seoTitle: "Từ xuất gia đến thành đạo: bài học cho người cư sĩ"
 description: "Từ thái tử đến Bồ-tát ép xác rồi tìm ra Trung đạo: hành trình xuất gia, học hai vị thầy, sáu năm khổ hạnh đến đêm thành đạo với ba minh (MN 26, MN 36)."
 pubDate: 2026-10-15T22:30:00-05:00
 updatedDate: 2026-10-17T14:09:00+07:00

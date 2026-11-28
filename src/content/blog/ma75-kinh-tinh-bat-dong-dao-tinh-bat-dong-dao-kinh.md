@@ -1,5 +1,6 @@
 ---
 title: "MA75 - Kinh Tịnh Bất Động Đạo (Trung A-hàm 75, tương đương MN106)"
+seoTitle: "MA75 - Kinh Tịnh Bất Động Đạo (tương đương MN106)"
 description: "Ba đạo lộ đưa đến Bất động, ba đến Vô sở hữu xứ, một đến Vô tưởng — nhưng A-nan hỏi: được xả rồi vẫn có thể không giải thoát, vì sao?"
 pubDate: 2026-11-02T10:30:00+07:00
 category: "kinh-dien"

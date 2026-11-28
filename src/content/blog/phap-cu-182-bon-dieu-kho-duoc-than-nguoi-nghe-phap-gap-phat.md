@@ -1,6 +1,7 @@
 ---
 title: "Bốn điều khó: được thân người, nghe Chánh pháp, gặp Phật (Pháp Cú 182)"
-description: "Pháp Cú 182 và tích truyện Long vương Erakapatta — vị Sa-môn đọa làm rồng, chờ suốt hai đời Phật mới nghe lại được một câu kinh. Thân người và Chánh pháp khó gặp đến thế."
+seoTitle: "Pháp Cú 182: Bốn điều khó được"
+description: "Pháp Cú 182 và tích truyện Long vương Erakapatta — vị Sa-môn đọa làm rồng, chờ suốt hai đời Phật mới nghe lại được một câu kinh."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

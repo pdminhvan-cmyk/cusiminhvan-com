@@ -1,5 +1,6 @@
 ---
 title: "“Đời là khổ” — Đạo Phật bi quan, yếm thế hay nhìn đời như thật?"
+seoTitle: "“Đời là khổ”: Đạo Phật bi quan hay nhìn đời như thật?"
 description: "“Đời là khổ” là nhận định đúng–sai, không phải thái độ bi quan. Vì sao Phật giáo vẫn thừa nhận vị ngọt của đời, theo SN 56.11 và MN 13?"
 pubDate: 2026-10-15T23:30:00-05:00
 updatedDate: 2026-10-17T14:09:00+07:00

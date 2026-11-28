@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 15: Phẩm Tùng Địa Dũng Xuất - Bồ-tát từ đất vọt lên (T262)"
-description: "Phẩm Tùng Địa Dũng Xuất Kinh Pháp Hoa: Đức Phật từ chối Bồ-tát phương khác, vô số Bồ-tát từ dưới đất cõi Ta-bà vọt lên; Di-lặc nghi: người hai mươi lăm tuổi chỉ ông già trăm tuổi bảo là con. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pali."
+seoTitle: "Pháp Hoa phẩm 15 Tùng Địa Dũng Xuất: Bồ-tát từ đất lên"
+description: "Phẩm Tùng Địa Dũng Xuất Kinh Pháp Hoa: vô số Bồ-tát từ đất cõi Ta-bà vọt lên; Di-lặc nghi như người hai mươi lăm tuổi chỉ ông già trăm tuổi là con."
 pubDate: 2026-11-26T12:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

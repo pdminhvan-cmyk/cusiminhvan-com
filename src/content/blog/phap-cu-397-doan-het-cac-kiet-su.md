@@ -1,6 +1,6 @@
 ---
 title: "Đoạn hết các kiết sử (Pháp Cú 397)"
-description: "Pháp Cú 397: các Tỳ-kheo cho rằng Tỳ-kheo Uggasena nói dối khi bảo mình không sợ; Đức Phật dạy người đã dứt mọi ràng buộc thì không còn sợ hãi, và người như vậy Ta gọi là Bà-la-môn."
+description: "Pháp Cú 397: tỳ-kheo cho rằng Uggasena nói dối khi bảo mình không sợ; người đã dứt mọi ràng buộc thì không còn sợ hãi, Ta gọi là Bà-la-môn."
 pubDate: 2026-11-18T19:32:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

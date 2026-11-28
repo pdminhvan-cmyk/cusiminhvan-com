@@ -1,6 +1,6 @@
 ---
 title: "Sống độc thân, ít dục (Pháp Cú 404)"
-description: "Pháp Cú 404: Trưởng lão Tissa ở trong hang núi bị vị thần hang kiếm cớ trách là “thầy lang”, nhân đó tự xét giới hạnh thanh tịnh và chứng A-la-hán; Đức Phật dạy vị ấy không giao du cả tại gia lẫn xuất gia, sống độc thân, ít dục."
+description: "Pháp Cú 404: Trưởng lão Tissa bị thần hang trách là “thầy lang”, tự xét giới thanh tịnh mà chứng A-la-hán; người không giao du, sống ít dục là Bà-la-môn."
 pubDate: 2026-11-18T19:56:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

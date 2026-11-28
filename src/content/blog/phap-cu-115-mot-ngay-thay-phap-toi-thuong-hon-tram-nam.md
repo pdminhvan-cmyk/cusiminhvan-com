@@ -1,5 +1,6 @@
 ---
 title: "Một ngày thấy pháp tối thượng hơn trăm năm mù loà (Pháp Cú 115)"
+seoTitle: "Pháp Cú 115: Một ngày thấy pháp tối thượng"
 description: "Pháp Cú 115 và tích truyện bà lão Bahuputtikā — người mẹ bị con cái bỏ rơi, xuất gia lúc tuổi già, một đêm tinh tấn thấy được pháp tối thượng."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"

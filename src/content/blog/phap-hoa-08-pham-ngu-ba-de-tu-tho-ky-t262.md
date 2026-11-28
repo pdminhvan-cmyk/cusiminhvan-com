@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 8: Phẩm Ngũ Bá Đệ Tử Thọ Ký - Viên ngọc trong chéo áo (T262)"
-description: "Phẩm Ngũ Bá Đệ Tử Thọ Ký Kinh Pháp Hoa: Phú-lâu-na được thọ ký, năm trăm A-la-hán được thọ ký, và thí dụ viên ngọc vô giá cột trong áo người say. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pāli."
+seoTitle: "Pháp Hoa phẩm 8: Viên ngọc trong chéo áo"
+description: "Phẩm Ngũ Bá Đệ Tử Thọ Ký Kinh Pháp Hoa: Phú-lâu-na được thọ ký, năm trăm A-la-hán được thọ ký, và thí dụ viên ngọc vô giá cột trong áo người say."
 pubDate: 2026-11-26T10:50:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

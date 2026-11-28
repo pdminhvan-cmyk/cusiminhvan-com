@@ -1,5 +1,6 @@
 ---
 title: "Nói dối, bác bỏ đời sau thì không ác nào không dám (Pháp Cú 176)"
+seoTitle: "Pháp Cú 176: Nói dối thì không ác nào không dám"
 description: "Pháp Cú 176 và tích truyện nàng Ciñcā độn bụng vu khống Đức Phật rồi bị đất nuốt: người bỏ sự thật, quen vọng ngữ, bác bỏ đời sau thì không ác nào không dám."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"

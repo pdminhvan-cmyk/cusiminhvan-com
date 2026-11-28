@@ -1,6 +1,6 @@
 ---
 title: "Nội tâm toàn phiền não (Pháp Cú 394)"
-description: "Pháp Cú 394: một Bà-la-môn gian xảo ở Tỳ-xá-ly treo ngược mình trên cây đòi của; Đức Phật kể chuyện tiền thân nhà ẩn tu giả dối và kỳ đà chúa: bện tóc, mặc da dê có ích gì khi nội tâm đầy phiền não."
+description: "Pháp Cú 394: Bà-la-môn giả tu treo ngược mình đòi của; bện tóc, mặc da dê có ích gì khi nội tâm đầy phiền não — tiền thân ẩn sĩ giả và kỳ đà chúa."
 pubDate: 2026-11-18T19:06:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,6 +1,7 @@
 ---
 title: "Kinh Viên Giác chương 1: Văn Thù Sư Lợi - Vô minh như hoa đốm trong hư không (T842)"
-description: "Chương Văn Thù Kinh Viên Giác: nhân địa tu hành của Như Lai là biết vô minh như hoa đốm giữa hư không, không có thật thể như cảnh trong mộng. Hán CBETA T842, bản dịch HT. Thích Thanh Từ, đối chiếu kinh Pali."
+seoTitle: "Viên Giác chương 1 Văn Thù: Vô minh như hoa đốm hư không"
+description: "Chương Văn Thù Kinh Viên Giác: nhân địa tu hành của Như Lai là biết vô minh như hoa đốm giữa hư không, không có thật thể như cảnh trong mộng."
 pubDate: 2026-11-26T14:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

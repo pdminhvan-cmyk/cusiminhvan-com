@@ -1,6 +1,7 @@
 ---
 title: "Tâm đi xa, đi một mình — chế ngự tâm thì thoát Ma (Pháp Cú 37)"
-description: "Pháp Cú 37 và tích truyện chú tiểu Tăng Hộ ngồi quạt hầu thầy mà mơ tưởng viển vông đến mức vung gậy — bài học về cái tâm đi xa, không hình thể, ẩn trong hang sâu."
+seoTitle: "Pháp Cú 37: Tâm đi xa, chế ngự tâm thì thoát Ma"
+description: "Pháp Cú 37 và tích chú tiểu Tăng Hộ quạt hầu thầy mà mơ tưởng viển vông đến vung gậy — bài học về cái tâm đi xa, không hình thể, ẩn trong hang sâu."
 pubDate: 2026-11-16T07:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

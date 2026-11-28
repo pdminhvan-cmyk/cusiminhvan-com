@@ -1,6 +1,6 @@
 ---
 title: "Bốn nạn chờ kẻ theo vợ người (Pháp Cú 309-310)"
-description: "Pháp Cú 309-310: Khema, cháu ông Cấp Cô Độc, nhiều lần bị bắt vì đeo đuổi vợ người; Đức Phật chỉ ra bốn nạn: mắc họa, ngủ không yên, bị chê, đọa địa ngục. Vậy chớ theo vợ người."
+description: "Pháp Cú 309-310: Khema, cháu ông Cấp Cô Độc, nhiều lần bị bắt vì đeo đuổi vợ người; Đức Phật chỉ ra bốn nạn: mắc họa, ngủ không yên, bị chê, đọa địa ngục."
 pubDate: 2026-11-18T12:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

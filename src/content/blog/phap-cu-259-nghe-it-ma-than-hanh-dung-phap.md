@@ -1,6 +1,6 @@
 ---
 title: "Nghe ít mà thân hành đúng pháp (Pháp Cú 259)"
-description: "Pháp Cú 259: Trưởng lão Nhất Cú chỉ thuộc một bài kệ mà chư thiên tán thán; Đức Phật dạy không phải nói nhiều mới là trì pháp, mà là người nghe ít nhưng sống đúng pháp."
+description: "Pháp Cú 259: Trưởng lão Nhất Cú chỉ thuộc một bài kệ mà chư thiên tán thán; không phải nói nhiều mới là trì pháp, mà là nghe ít nhưng sống đúng pháp."
 pubDate: 2026-11-18T10:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

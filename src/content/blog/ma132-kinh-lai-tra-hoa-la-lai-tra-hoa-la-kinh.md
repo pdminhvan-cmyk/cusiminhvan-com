@@ -1,5 +1,6 @@
 ---
 title: "MA132 - Kinh Lại-tra-hòa-la (Trung A-hàm 132, tương đương MN82)"
+seoTitle: "MA132 - Kinh Lại-tra-hòa-la (tương đương MN82)"
 description: "Công tử Lại-tra-hòa-la nhịn ăn ép cha mẹ cho đi tu, đắc A-la-hán, rồi khước từ cả kho vàng lẫn vợ cũ và giảng vua Câu-lao-bà bốn sự thật thế gian."
 pubDate: 2026-11-02T00:30:00+07:00
 category: "kinh-dien"

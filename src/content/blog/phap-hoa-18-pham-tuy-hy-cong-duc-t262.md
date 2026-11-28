@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 18: Phẩm Tùy Hỷ Công Đức - Người thứ năm mươi nghe kinh và vui theo (T262)"
-description: "Phẩm Tùy Hỷ Công Đức Kinh Pháp Hoa: công đức của người thứ năm mươi nghe kinh mà tùy hỷ, hơn cả đại thí chủ; khuyên một người đi nghe pháp. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pali."
+seoTitle: "Pháp Hoa phẩm 18 Tùy Hỷ Công Đức: Người thứ năm mươi"
+description: "Phẩm Tùy Hỷ Công Đức Kinh Pháp Hoa: công đức của người thứ năm mươi nghe kinh mà tùy hỷ, hơn cả đại thí chủ; khuyên một người đi nghe pháp."
 pubDate: 2026-11-26T12:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

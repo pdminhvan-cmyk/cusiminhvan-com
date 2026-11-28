@@ -1,6 +1,6 @@
 ---
 title: "Khi cần không nỗ lực, sao tìm được chánh đạo (Pháp Cú 280)"
-description: "Pháp Cú 280: một tỳ-kheo trẻ lười biếng, hẹn lần hồi trong khi bạn đồng tu đắc quả; đêm cố thức bù thì té gãy chân. Đức Phật dạy: khi cần mà không nỗ lực, trí tuệ thụ động, sao tìm được chánh đạo?"
+description: "Pháp Cú 280: một tỳ-kheo trẻ lười biếng, hẹn lần hồi trong khi bạn đồng tu đắc quả; đêm cố thức bù thì té gãy chân."
 pubDate: 2026-11-18T11:35:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

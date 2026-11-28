@@ -1,6 +1,6 @@
 ---
 title: "Thường trú hai pháp (Pháp Cú 384)"
-description: "Pháp Cú 384: Tôn giả Xá-lợi-phất hỏi Đức Phật về hai pháp thường được nhắc đến; Ngài đáp đó là thiền định và trí tuệ, người thường trú hai pháp này đến được bờ bên kia, mọi kiết sử dứt sạch."
+description: "Pháp Cú 384: Xá-lợi-phất hỏi về hai pháp thường được nhắc; Đức Phật đáp là thiền định và trí tuệ, người trú hai pháp này đến bờ kia, kiết sử dứt sạch."
 pubDate: 2026-11-18T18:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

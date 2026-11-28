@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 5: Phẩm Dược Thảo Dụ - Một trận mưa, muôn loài cây (T262)"
-description: "Phẩm Dược Thảo Dụ Kinh Pháp Hoa: một đám mây lớn mưa đều khắp, cỏ thuốc và cây lớn nhỏ tùy loại mà hấp thụ khác nhau; pháp Phật một tướng một vị là vị giải thoát. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pāḷi."
+seoTitle: "Pháp Hoa phẩm 5 Dược Thảo Dụ: Một trận mưa, muôn cây"
+description: "Phẩm Dược Thảo Dụ Kinh Pháp Hoa: một trận mưa đều khắp, cỏ cây lớn nhỏ tùy loại hấp thụ; pháp Phật một tướng một vị là vị giải thoát."
 pubDate: 2026-11-26T10:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

@@ -1,6 +1,6 @@
 ---
 title: "Chớ mong cầu thành tựu bằng phi pháp (Pháp Cú 84)"
-description: "Pháp Cú 84 và chuyện Trưởng lão Dhammika: một bậc A-la-hán vẫn còn vương chút tình với vợ con. Bậc trí không vì mình, vì người mà cầu con cái, tài sản, vương quốc bằng đường phi pháp."
+description: "Pháp Cú 84 và Trưởng lão Dhammika: bậc trí không vì mình, vì người mà cầu con cái, tài sản, vương quốc bằng đường phi pháp, không mong thành công bất chính."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

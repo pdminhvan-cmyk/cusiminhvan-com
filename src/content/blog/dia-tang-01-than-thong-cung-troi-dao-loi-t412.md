@@ -1,6 +1,7 @@
 ---
 title: "Kinh Địa Tạng phần 1: Thần thông trên cung trời Đao Lợi (T412)"
-description: "Phẩm mở đầu Kinh Địa Tạng: pháp hội trên cung trời Đao Lợi, tiền thân Địa Tạng là con ông trưởng giả và thánh nữ Bà-la-môn cứu mẹ. Đọc như câu chuyện về hiếu đạo, nghiệp và nguyện lực. Hán CBETA T412, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pali và A-hàm."
+seoTitle: "Kinh Địa Tạng phần 1: Thần thông trên cung trời Đao Lợi"
+description: "Phẩm mở đầu Kinh Địa Tạng: pháp hội trên cung trời Đao Lợi, tiền thân Địa Tạng là con ông trưởng giả và thánh nữ Bà-la-môn cứu mẹ."
 pubDate: 2026-11-26T16:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

@@ -1,5 +1,6 @@
 ---
 title: "Phật giáo Việt Nam thời kỳ Khương Tăng Hội: sử liệu nói gì, học giả nghĩ gì?"
+seoTitle: "Phật giáo Việt Nam thời Khương Tăng Hội: sử liệu nói gì?"
 description: "Khương Tăng Hội xuất gia ở Giao Chỉ, năm 247 sang Kiến Nghiệp dựng chùa Kiến Sơ: hai bản tiểu sử cổ nói gì, và học giả còn tranh luận những điểm nào?"
 pubDate: 2026-10-17T23:30:00+07:00
 category: "kien-thuc-bo-tro"

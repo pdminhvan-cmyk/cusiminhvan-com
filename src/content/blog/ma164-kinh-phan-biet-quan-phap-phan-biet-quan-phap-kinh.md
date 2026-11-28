@@ -1,5 +1,6 @@
 ---
 title: "MA164 - Kinh Phân Biệt Quán Pháp (Trung A-hàm 164, tương đương MN138)"
+seoTitle: "MA164 - Kinh Phân Biệt Quán Pháp (tương đương MN138)"
 description: "Phật đọc một lời quán vắn tắt rồi vào tĩnh thất; Tôn giả Đại Ca-chiên-diên khai triển thành ba lớp quán tâm, và chính Phật xác nhận là đúng."
 pubDate: 2026-11-07T09:00:00+07:00
 category: "kinh-dien"

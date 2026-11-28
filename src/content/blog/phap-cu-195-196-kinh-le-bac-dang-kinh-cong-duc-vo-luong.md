@@ -1,5 +1,6 @@
 ---
 title: "Kính lễ bậc đáng kính, công đức không thể lường (Pháp Cú 195-196)"
+seoTitle: "Pháp Cú 195-196: Kính lễ bậc đáng kính"
 description: "Pháp Cú 195-196 và tích ngôi đền thờ Phật Ca-diếp: kính lễ bậc đã vượt hý luận, dứt sầu bi, tịch tịnh vô úy — thì công đức ấy không ai đong đếm được."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"

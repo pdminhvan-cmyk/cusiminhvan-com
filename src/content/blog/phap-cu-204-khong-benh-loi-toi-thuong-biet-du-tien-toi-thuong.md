@@ -1,5 +1,6 @@
 ---
 title: "Không bệnh lợi tối thượng, biết đủ tiền tối thượng (Pháp Cú 204)"
+seoTitle: "Pháp Cú 204: Không bệnh lợi tối thượng, biết đủ là giàu"
 description: "Pháp Cú 204: vua Ba-tư-nặc ăn quá độ, nhờ một câu kệ bớt dần từng chén cơm mà khỏe lại; Đức Phật dạy không bệnh, biết đủ, thành tín và Niết-bàn là tối thượng."
 pubDate: 2026-11-18T07:20:00-06:00
 category: "kinh-dien"

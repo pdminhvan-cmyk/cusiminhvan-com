@@ -1,6 +1,6 @@
 ---
 title: "Vui thay, bạn lúc cần (Pháp Cú 331-333)"
-description: "Pháp Cú 331-333: Ma vương xúi Đức Phật đứng ra cai trị, hóa núi Tuyết thành vàng; Ngài từ chối và nói ba kệ về những niềm vui chân thật: bạn lúc cần, biết đủ, giới, tín, tuệ."
+description: "Pháp Cú 331–333: Ma vương xúi Đức Phật đứng ra cai trị; Ngài từ chối và nói ba kệ về niềm vui chân thật: bạn lúc cần, biết đủ, giới, tín và tuệ."
 pubDate: 2026-11-18T18:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

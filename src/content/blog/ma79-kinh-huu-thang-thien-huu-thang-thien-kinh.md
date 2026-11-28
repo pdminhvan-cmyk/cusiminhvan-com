@@ -1,5 +1,6 @@
 ---
 title: "MA79 - Kinh Hữu Thắng Thiên (Trung A-hàm 79, tương đương MN127)"
+seoTitle: "MA79 - Kinh Hữu Thắng Thiên (tương đương MN127)"
 description: "Cùng sinh một cõi trời, vì sao vị hào quang rực rỡ, vị lại mờ tối? Tôn giả A-na-luật-đà giảng về ba loài Quang thiên và nhân khiến chúng hơn kém nhau."
 pubDate: 2026-11-06T09:00:00+07:00
 category: "kinh-dien"

@@ -1,6 +1,6 @@
 ---
 title: "Một câu kệ có ích hơn ngàn câu vô nghĩa (Pháp Cú 101)"
-description: "Pháp Cú 101 và tích truyện Tôn giả Bāhiya quấn y vỏ cây — người nghe đúng một câu pháp ngắn liền chứng A-la-hán giữa đường khất thực, minh chứng cho giá trị của một lời có ích."
+description: "Pháp Cú 101 và tích Tôn giả Bāhiya quấn y vỏ cây: nghe đúng một câu pháp ngắn liền chứng A-la-hán giữa đường, giá trị của một lời có ích."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

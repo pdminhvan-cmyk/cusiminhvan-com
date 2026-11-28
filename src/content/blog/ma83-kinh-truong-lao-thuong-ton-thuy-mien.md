@@ -1,5 +1,6 @@
 ---
 title: "MA83 - Kinh Trưởng Lão Thượng Tôn Thụy Miên (Trung A-hàm 83, tương đương MN37)"
+seoTitle: "MA83 - Kinh Trưởng Lão Thượng Tôn Thụy Miên (≈ MN37)"
 description: "Mục-kiền-liên mới xuất gia, ngồi thiền mà cứ gà gật; Đức Phật từ xa hiện đến chỉ cho mười cách đánh thức tâm, rồi dạy tránh tụ hội, lợi dưỡng và tranh luận."
 pubDate: 2026-11-01T07:00:00+07:00
 category: "kinh-dien"

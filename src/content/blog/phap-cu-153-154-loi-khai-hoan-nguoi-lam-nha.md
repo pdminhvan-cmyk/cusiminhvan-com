@@ -1,6 +1,7 @@
 ---
 title: "Lời khải hoàn: Ta đã thấy ngươi, kẻ làm nhà (Pháp Cú 153-154)"
-description: "Pháp Cú 153-154 là lời cảm hứng (udāna) Đức Phật thốt ra ngay khi thành đạo dưới cội bồ-đề: sau vô lượng kiếp truy tìm, Ngài đã thấy 'kẻ làm nhà' — tham ái — và phá tan nó."
+seoTitle: "Pháp Cú 153-154: Ta đã thấy ngươi, kẻ làm nhà"
+description: "Pháp Cú 153–154, lời cảm hứng Đức Phật thốt ra khi thành đạo: sau vô lượng kiếp truy tìm, Ngài đã thấy “kẻ làm nhà” — tham ái — và phá tan nó."
 pubDate: 2026-11-15T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

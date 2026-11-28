@@ -1,6 +1,6 @@
 ---
 title: "Phân biệt chân với phi-chân (Pháp Cú 11–12)"
-description: "Pháp Cú 11–12 và tích truyện du sĩ Sañjaya — thầy cũ của Xá-lợi-phất và Mục-kiền-liên: vì chấp phi-chân là chân, tà tư duy giữ ông lại bên ngoài con đường giải thoát."
+description: "Pháp Cú 11–12 và tích du sĩ Sañjaya, thầy cũ của Xá-lợi-phất và Mục-kiền-liên: chấp phi-chân là chân, tà tư duy giữ ông ngoài con đường giải thoát."
 pubDate: 2026-11-15T10:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

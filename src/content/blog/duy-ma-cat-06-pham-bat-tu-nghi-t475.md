@@ -1,6 +1,7 @@
 ---
 title: "Kinh Duy-ma-cật phẩm 6: Phẩm Bất Tư Nghì - Cầu pháp thì không cầu gì, núi Tu-di trong hạt cải (T475)"
-description: "Phẩm Bất Tư Nghì Kinh Duy-ma-cật: người cầu pháp không cầu nơi uẩn, xứ, giới; pháp môn giải thoát Bất Khả Tư Nghì với hình ảnh núi Tu-di vào hạt cải. Hán CBETA T475, bản dịch HT. Thích Duy Lực, đối chiếu kinh Pali."
+seoTitle: "Duy-ma-cật phẩm 6 Bất Tư Nghì: Tu-di trong hạt cải"
+description: "Phẩm Bất Tư Nghì Kinh Duy-ma-cật: người cầu pháp không cầu nơi uẩn, xứ, giới; pháp môn giải thoát Bất Khả Tư Nghì với hình ảnh núi Tu-di vào hạt cải."
 pubDate: 2026-11-26T13:25:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

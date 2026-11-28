@@ -1,6 +1,6 @@
 ---
 title: "Chớ có đập Phạm chí (Pháp Cú 389-390)"
-description: "Pháp Cú 389-390: một Bà-la-môn ngoại đạo đấm vào lưng Tôn giả Xá-lợi-phất để thử, Tôn giả không giận, còn đến nhà ông thọ thực; Đức Phật dạy chớ đập bậc Phạm chí, và Phạm chí chớ đập lại."
+description: "Pháp Cú 389–390: Bà-la-môn đấm lưng Tôn giả Xá-lợi-phất để thử, Tôn giả không giận; Đức Phật dạy chớ đập bậc Phạm chí, và Phạm chí chớ đập lại."
 pubDate: 2026-11-18T18:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

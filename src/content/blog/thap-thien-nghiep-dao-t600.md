@@ -1,6 +1,7 @@
 ---
 title: "Kinh Thập Thiện Nghiệp Đạo (T600) - Mười nghiệp lành là mặt đất của mọi pháp"
-description: "Kinh Thập Thiện Nghiệp Đạo (Thật-xoa-nan-đà dịch): Đức Phật dạy Long vương Ta-kiệt-la rằng mọi hình sắc đều do tâm tạo nghiệp, một pháp dứt khổ các đường ác là ngày đêm nghĩ đến điều lành, mười nghiệp thiện, quả báo của việc không sát sinh, và ví dụ mặt đất. Hán CBETA, bản dịch Linh Sơn Pháp Bảo Đại Tạng Kinh và giải thích."
+seoTitle: "Kinh Thập Thiện Nghiệp Đạo: Mười nghiệp lành"
+description: "Kinh Thập Thiện Nghiệp Đạo: Đức Phật dạy Long vương Ta-kiệt-la mọi hình sắc do tâm tạo nghiệp; ngày đêm nghĩ điều lành, mười nghiệp thiện như mặt đất."
 pubDate: 2026-11-26T06:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

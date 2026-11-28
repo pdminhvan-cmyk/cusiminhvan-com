@@ -1,6 +1,7 @@
 ---
 title: "Ba việc lành đến gần thiên giới - Mục-kiền-liên hỏi chư thiên (Pháp Cú 224)"
-description: "Pháp Cú 224: Tôn giả Mục-kiền-liên hỏi chư thiên vì sao được sanh lên cõi trời; câu trả lời là những việc rất nhỏ. Nói thật, không phẫn nộ, cho dù ít khi được xin - ba việc ấy đưa người đến gần chư thiên."
+seoTitle: "Pháp Cú 224: Ba việc lành đến gần thiên giới"
+description: "Pháp Cú 224: Tôn giả Mục-kiền-liên hỏi chư thiên vì sao được sanh lên cõi trời; câu trả lời là những việc rất nhỏ."
 pubDate: 2026-11-18T10:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

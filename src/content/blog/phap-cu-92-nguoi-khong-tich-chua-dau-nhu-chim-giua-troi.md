@@ -1,6 +1,6 @@
 ---
 title: "Người không tích chứa, dấu như chim giữa trời (Pháp Cú 92)"
-description: "Pháp Cú 92 và tích truyện Tôn giả Belaṭṭhasīsa cất cơm khô để dành: người không chất chứa, ăn uống biết liễu tri, lấy Không và Vô tướng làm hành xứ — dấu các ngài khó tìm như dấu chim giữa hư không."
+description: "Pháp Cú 92 và Tôn giả Belaṭṭhasīsa: người không chất chứa, ăn uống biết liễu tri, lấy Không, Vô tướng làm hành xứ — dấu khó tìm như chim giữa trời."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

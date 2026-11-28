@@ -1,6 +1,6 @@
 ---
 title: "Gieo khổ cho người, không thoát hận thù (Pháp Cú 291)"
-description: "Pháp Cú 291: cô gái ăn trứng gà và con gà mái kết oán, năm trăm kiếp ăn nuốt lẫn nhau; Đức Phật dạy ai gieo khổ cho người để mong vui cho mình sẽ bị hận thù buộc ràng, không sao thoát được."
+description: "Pháp Cú 291: cô gái ăn trứng và con gà mái kết oán năm trăm kiếp; ai gieo khổ cho người để mong vui cho mình sẽ bị hận thù buộc ràng không thoát."
 pubDate: 2026-11-18T11:35:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

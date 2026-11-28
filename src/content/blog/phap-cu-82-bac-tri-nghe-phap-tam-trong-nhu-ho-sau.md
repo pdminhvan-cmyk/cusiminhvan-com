@@ -1,6 +1,6 @@
 ---
 title: "Bậc trí nghe pháp, tâm trong như hồ sâu (Pháp Cú 82)"
-description: "Pháp Cú 82 và chuyện mẹ nàng Kāṇā: một cô gái nổi giận chửi rủa chư Tăng vì mất chồng, rồi lặng lại nghe Phật thuyết pháp và chứng Dự lưu — tâm bậc trí trong như hồ nước sâu không gợn."
+description: "Pháp Cú 82 và mẹ nàng Kāṇā: cô gái giận chửi chư Tăng rồi nghe pháp chứng Dự lưu — tâm bậc trí nghe pháp trong như hồ nước sâu không gợn."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

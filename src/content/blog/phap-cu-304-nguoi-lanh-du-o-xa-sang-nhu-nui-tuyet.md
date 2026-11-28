@@ -1,6 +1,6 @@
 ---
 title: "Người lành dù ở xa, sáng như núi tuyết (Pháp Cú 304)"
-description: "Pháp Cú 304: nàng Cūḷasubhaddā, con gái ông Cấp Cô Độc, từ thành xa tung hoa lài lên hư không thỉnh Phật; Đức Phật dạy người lành dù ở xa vẫn sáng tỏ như núi tuyết, người ác ở gần như tên bắn trong đêm."
+description: "Pháp Cú 304: nàng Cūḷasubhaddā từ thành xa tung hoa lài thỉnh Phật; người lành dù ở xa vẫn sáng như núi tuyết, người ác ở gần như tên bắn trong đêm."
 pubDate: 2026-11-18T11:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

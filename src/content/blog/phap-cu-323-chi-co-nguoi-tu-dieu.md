@@ -1,6 +1,6 @@
 ---
 title: "Chỉ có người tự điều đến đích (Pháp Cú 323)"
-description: "Pháp Cú 323: một tỳ-kheo vốn là quản tượng mách cách luyện voi bên sông Aciravatī; Đức Phật dạy không loài cưỡi nào đưa người đến Niết-bàn, chỉ người tự điều mới đến đích nhờ điều phục."
+description: "Pháp Cú 323: tỳ-kheo vốn là quản tượng khoe cách luyện voi; không loài cưỡi nào đưa người đến Niết-bàn, chỉ người tự điều phục mới đến đích."
 pubDate: 2026-11-18T12:50:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

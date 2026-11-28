@@ -1,6 +1,7 @@
 ---
 title: "Phẩm Phổ Hiền Hạnh Nguyện (T293, quyển 40) - Mười đại nguyện của Bồ-tát Phổ Hiền"
-description: "Phẩm Phổ Hiền Hạnh Nguyện, quyển cuối Kinh Hoa Nghiêm bản 40 quyển (Bát-nhã dịch): mười hạnh nguyện rộng lớn, nguyện lễ kính chư Phật, nguyện hằng thuận chúng sinh với ví dụ cây Bồ-đề giữa sa mạc, và nguyện hồi hướng khắp tất cả. Hán CBETA, bản dịch HT. Thích Trí Tịnh và giải thích."
+seoTitle: "Phẩm Phổ Hiền Hạnh Nguyện: Mười đại nguyện Phổ Hiền"
+description: "Phẩm Phổ Hiền Hạnh Nguyện, Kinh Hoa Nghiêm 40 quyển: mười hạnh nguyện, từ lễ kính chư Phật, hằng thuận chúng sinh đến hồi hướng khắp tất cả."
 pubDate: 2026-11-26T05:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

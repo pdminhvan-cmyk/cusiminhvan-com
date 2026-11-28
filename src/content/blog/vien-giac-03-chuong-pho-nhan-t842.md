@@ -1,6 +1,7 @@
 ---
 title: "Kinh Viên Giác chương 3: Phổ Nhãn - Quán thân tứ đại, mài gương hết bụi (T842)"
-description: "Chương Phổ Nhãn Kinh Viên Giác: người mới học tu Xa-ma-tha, giữ giới, ngồi yên quán thân do bốn đại hợp thành, tâm do sáu trần mà có; huyễn diệt như mài gương hết bụi. Hán CBETA T842, bản dịch HT. Thích Thanh Từ, đối chiếu kinh Pali."
+seoTitle: "Viên Giác chương 3 Phổ Nhãn: Quán thân tứ đại"
+description: "Chương Phổ Nhãn Kinh Viên Giác: người mới học tu Xa-ma-tha, quán thân do bốn đại hợp thành, tâm do sáu trần mà có; huyễn diệt như mài gương hết bụi."
 pubDate: 2026-11-26T14:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

@@ -95,7 +95,7 @@ if (data.faq.length > 0) {
   });
 }
 ---
-<BaseLayout title={data.title} description={data.description} image={cover} type="article" jsonld={jsonld} cjk={needCjk} deva={needDeva} preloadImage={cover}>
+<BaseLayout title={data.title} seoTitle={data.seoTitle ?? (`${data.title} · ${site.name}`.length <= 60 ? undefined : data.title)} description={data.description} image={cover} type="article" jsonld={jsonld} cjk={needCjk} deva={needDeva} preloadImage={cover}>
   <article class="article" data-pagefind-body>
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Trang chủ</a> › <a href={crumbUrl}>{crumbName}</a></nav>
     <div class="meta">

@@ -1,6 +1,6 @@
 ---
 title: "Chớ tự tin khi lậu hoặc chưa diệt (Pháp Cú 271-272)"
-description: "Pháp Cú 271-272: vài tỳ-kheo đủ giới hạnh, học rộng, đắc thiền nghĩ rằng quả A-la-hán lúc nào cũng chứng được; Đức Phật dạy chớ tự mãn khi lậu hoặc chưa diệt tận."
+description: "Pháp Cú 271–272: vài tỳ-kheo đủ giới, học rộng, đắc thiền nghĩ quả A-la-hán lúc nào cũng chứng được; Đức Phật dạy chớ tự mãn khi lậu hoặc chưa diệt."
 pubDate: 2026-11-18T11:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

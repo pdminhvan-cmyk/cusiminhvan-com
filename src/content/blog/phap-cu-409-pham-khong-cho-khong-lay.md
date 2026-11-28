@@ -1,6 +1,6 @@
 ---
 title: "Phàm không cho không lấy (Pháp Cú 409)"
-description: "Pháp Cú 409: một vị Tỳ-kheo A-la-hán nhặt tấm vải tưởng là đồ bỏ, bị người Bà-la-môn mắng là lấy trộm và trả lại ngay; Đức Phật dạy người dứt lậu hoặc không lấy vật của người khác, dù dài ngắn, lớn nhỏ, đẹp xấu."
+description: "Pháp Cú 409: tỳ-kheo A-la-hán nhặt tấm vải tưởng đồ bỏ, bị mắng lấy trộm; người dứt lậu hoặc không lấy vật của người, dù dài ngắn, lớn nhỏ, đẹp xấu."
 pubDate: 2026-11-18T20:36:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

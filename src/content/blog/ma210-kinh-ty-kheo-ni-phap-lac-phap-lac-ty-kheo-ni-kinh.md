@@ -1,5 +1,6 @@
 ---
 title: "MA210 - Kinh Tỳ-kheo-ni Pháp Lạc (Trung A-hàm 210, tương đương MN44)"
+seoTitle: "MA210 - Kinh Tỳ-kheo-ni Pháp Lạc (tương đương MN44)"
 description: "Nữ cư sĩ Tì-xá-khư hỏi, ni sư Pháp Lạc đáp trọn từ năm thủ uẩn đến Niết-bàn; rồi chính ni sư đến hỏi Phật xem mình có nói sai, và được Ngài ấn chứng."
 pubDate: 2026-11-01T09:00:00+07:00
 category: "kinh-dien"

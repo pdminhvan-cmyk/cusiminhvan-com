@@ -1,6 +1,7 @@
 ---
 title: "Kinh Địa Tạng phần 7: Địa thần hộ pháp và thấy nghe được lợi ích (T412)"
-description: "Phẩm 11 và 12 Kinh Địa Tạng: Kiên Lao Địa Thần nói mười lợi ích nơi có kinh tượng Địa Tạng; Quán Thế Âm thỉnh hỏi, Đức Phật nói lợi ích của việc thấy, nghe, nhớ nghĩ, kể cả cho người con mồ côi tìm lại cha mẹ. Đọc như biểu tượng của tâm vững như đất. Hán CBETA T412, bản dịch HT. Thích Trí Tịnh."
+seoTitle: "Kinh Địa Tạng phần 7: Địa thần hộ pháp, lợi ích thấy nghe"
+description: "Phẩm 11–12 Kinh Địa Tạng: Kiên Lao Địa Thần nói mười lợi ích nơi có kinh tượng; Quán Thế Âm thỉnh hỏi lợi ích của thấy, nghe, nhớ nghĩ Địa Tạng."
 pubDate: 2026-11-26T17:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

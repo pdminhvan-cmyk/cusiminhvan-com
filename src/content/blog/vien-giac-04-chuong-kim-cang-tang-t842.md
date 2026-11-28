@@ -1,6 +1,7 @@
 ---
 title: "Kinh Viên Giác chương 4: Kim Cang Tạng - Vàng đã luyện không trở lại thành quặng (T842)"
-description: "Chương Kim Cang Tạng Kinh Viên Giác: nếu chúng sanh vốn thành Phật thì vô minh từ đâu? Phật chỉ ra câu hỏi khởi từ tâm luân hồi, như mắt chớp thấy nước động; vàng đã luyện không trở lại thành quặng. Hán CBETA T842, bản dịch HT. Thích Thanh Từ, đối chiếu kinh Pali."
+seoTitle: "Viên Giác chương 4 Kim Cang Tạng: Vàng đã luyện"
+description: "Chương Kim Cang Tạng Kinh Viên Giác: chúng sinh vốn thành Phật thì vô minh từ đâu? Câu hỏi khởi từ tâm luân hồi; vàng đã luyện không thành quặng lại."
 pubDate: 2026-11-26T14:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

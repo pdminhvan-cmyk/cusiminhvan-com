@@ -1,5 +1,6 @@
 ---
 title: "MA32 - Kinh Vị Tằng Hữu Pháp (Trung A-hàm 32, tương đương MN123)"
+seoTitle: "MA32 - Kinh Vị Tằng Hữu Pháp (tương đương MN123)"
 description: "Tôn giả A-nan thuật hai mươi bốn pháp vị tằng hữu quanh sự đản sanh và đời hành đạo của Phật; nhưng Thế Tôn chỉ ra pháp hy hữu thật sự nằm ở chỗ khác."
 pubDate: 2026-11-06T09:00:00+07:00
 category: "kinh-dien"

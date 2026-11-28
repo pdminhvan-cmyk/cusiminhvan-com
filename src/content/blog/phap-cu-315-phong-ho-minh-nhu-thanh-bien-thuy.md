@@ -1,6 +1,6 @@
 ---
 title: "Phòng hộ mình như thành biên thùy (Pháp Cú 315)"
-description: "Pháp Cú 315: các tỳ-kheo an cư ở thị trấn biên giới gặp lúc trộm cướp quấy phá; Đức Phật dạy hãy phòng hộ mình như thành biên thùy được canh giữ trong ngoài, sát-na chớ buông lung."
+description: "Pháp Cú 315: tỳ-kheo an cư ở biên giới gặp trộm cướp; hãy phòng hộ mình như thành biên thùy canh giữ trong ngoài, một sát-na cũng chớ buông lung."
 pubDate: 2026-11-18T12:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

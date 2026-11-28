@@ -1,6 +1,6 @@
 ---
 title: "Bỏ trượng, đối chúng sanh (Pháp Cú 405)"
-description: "Pháp Cú 405: một Tỳ-kheo vừa chứng A-la-hán trên đường về bị một người chồng ghen đánh oan, mà không giận; Đức Phật dạy người đã dứt lậu hoặc buông bỏ gậy gộc, không giết, không bảo giết."
+description: "Pháp Cú 405: tỳ-kheo vừa chứng A-la-hán bị người chồng ghen đánh oan mà không giận; người dứt lậu hoặc buông bỏ gậy gộc, không giết, không bảo giết."
 pubDate: 2026-11-18T19:58:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

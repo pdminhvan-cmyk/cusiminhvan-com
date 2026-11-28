@@ -1,5 +1,6 @@
 ---
 title: "MA27 - Kinh Phạm Chí Đà-nhiên (Trung A-hàm 27, tương đương MN97)"
+seoTitle: "MA27 - Kinh Phạm Chí Đà-nhiên (tương đương MN97)"
 description: "Bà-la-môn Đà-nhiên ỷ thế vua bóc lột dân; Tôn giả Xá-lợi-phất vặn lại: làm ác vì ai, một mình ông gánh địa ngục, không một người thân nào đỡ thay được."
 pubDate: 2026-11-02T10:30:00+07:00
 category: "kinh-dien"

@@ -1,6 +1,6 @@
 ---
 title: "Đoạn ái, bỏ nhà xuất gia (Pháp Cú 416)"
-description: "Pháp Cú 416: hai vị chưởng khố giàu có Jaṭila và Jotika xuất gia, đắc A-la-hán; khi bị các Tỳ-kheo cho là nói dối vì bảo không còn tiếc nhớ tài sản, Đức Phật xác nhận các vị đã đoạn tận ái."
+description: "Pháp Cú 416: hai chưởng khố Jaṭila và Jotika xuất gia đắc A-la-hán, bị nghi nói dối vì không tiếc tài sản; Đức Phật xác nhận các vị đã đoạn tận ái."
 pubDate: 2026-11-18T21:02:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

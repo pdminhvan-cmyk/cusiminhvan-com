@@ -1,6 +1,6 @@
 ---
 title: "Tu thiền, trí tuệ sanh (Pháp Cú 282)"
-description: "Pháp Cú 282: Trưởng lão Poṭṭhila thông Tam tạng nhưng bị Đức Phật gọi là “Poṭṭhila rỗng”; ông vào rừng học với một sa-di bảy tuổi. Đức Phật dạy tu thiền thì trí tuệ sanh, bỏ thiền thì trí tuệ diệt."
+description: "Pháp Cú 282: Trưởng lão Poṭṭhila thông Tam tạng nhưng bị Đức Phật gọi là “Poṭṭhila rỗng”; ông vào rừng học với một sa-di bảy tuổi."
 pubDate: 2026-11-18T11:45:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

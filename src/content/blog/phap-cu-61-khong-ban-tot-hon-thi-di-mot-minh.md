@@ -1,6 +1,6 @@
 ---
 title: "Không bạn tốt hơn thì đi một mình (Pháp Cú 61)"
-description: "Pháp Cú 61 và tích truyện người đệ tử ngỗ nghịch của Tôn giả Đại Ca-diếp: nếu không gặp được bạn đồng hành hơn mình hay bằng mình, thà vững vàng đi một mình, chớ kết bạn với kẻ ngu."
+description: "Pháp Cú 61 và tích đệ tử ngỗ nghịch của Đại Ca-diếp: không gặp bạn hơn mình hay bằng mình, thà vững vàng đi một mình, chớ kết bạn kẻ ngu."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

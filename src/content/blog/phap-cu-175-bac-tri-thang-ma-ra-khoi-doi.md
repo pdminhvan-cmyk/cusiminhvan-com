@@ -1,6 +1,6 @@
 ---
 title: "Bậc trí thắng Ma, ra khỏi đời (Pháp Cú 175)"
-description: "Pháp Cú 175 và chuyện ba mươi vị tỳ-kheo đắc A-la-hán rồi theo đường hư không bay đi: như thiên nga bay lối mặt trời, bậc trí thắng Ma vương cùng quân binh mà vượt khỏi thế gian."
+description: "Pháp Cú 175 và chuyện ba mươi vị A-la-hán bay theo đường hư không: như thiên nga bay lối mặt trời, bậc trí thắng Ma quân mà vượt khỏi thế gian."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

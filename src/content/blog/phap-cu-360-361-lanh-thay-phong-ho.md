@@ -1,6 +1,6 @@
 ---
 title: "Lành thay, phòng hộ (Pháp Cú 360-361)"
-description: "Pháp Cú 360-361: năm vị tỳ-kheo, mỗi vị giữ một căn, tranh nhau căn mình khó giữ nhất; Đức Phật dạy mọi căn đều khó phòng hộ, tỳ-kheo phòng hộ tất cả thì thoát mọi khổ đau."
+description: "Pháp Cú 360–361: năm tỳ-kheo tranh nhau căn mình giữ khó nhất; Đức Phật dạy mọi căn đều khó phòng hộ, tỳ-kheo phòng hộ tất cả thì thoát mọi khổ."
 pubDate: 2026-11-18T20:05:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

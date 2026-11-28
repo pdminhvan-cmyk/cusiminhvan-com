@@ -1,5 +1,6 @@
 ---
 title: "MA213 - Kinh Pháp Trang Nghiêm (Trung A-hàm 213, tương đương MN89)"
+seoTitle: "MA213 - Kinh Pháp Trang Nghiêm (tương đương MN89)"
 description: "Vua Ba-tư-nặc tám mươi tuổi cởi năm nghi trượng vào gặp Phật, kể mười một điều khiến ông tin — bản Hán có người ngáy giữa pháp hội và A-nan cầm phất."
 pubDate: 2026-10-18T16:30:00+07:00
 category: "kinh-dien"

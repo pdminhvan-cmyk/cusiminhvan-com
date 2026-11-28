@@ -1,6 +1,6 @@
 ---
 title: "Thân này thân cuối cùng (Pháp Cú 351-352)"
-description: "Pháp Cú 351-352: Ma vương hóa voi chúa quấn vòi lên đầu Sa-di La-hầu-la đang nằm ngủ trước hương thất; Đức Phật dạy bậc đã tới đích, lìa ái thì không sợ gì, thân này là thân cuối cùng."
+description: "Pháp Cú 351–352: Ma vương hóa voi chúa dọa Sa-di La-hầu-la; bậc đã tới đích, lìa ái thì không sợ gì, thân này là thân cuối cùng."
 pubDate: 2026-11-18T19:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

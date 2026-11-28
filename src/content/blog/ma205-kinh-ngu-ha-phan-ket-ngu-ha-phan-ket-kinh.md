@@ -1,5 +1,6 @@
 ---
 title: "MA205 - Kinh Ngũ Hạ Phần Kết (Trung A-hàm 205, tương đương MN64)"
+seoTitle: "MA205 - Kinh Ngũ Hạ Phần Kết (tương đương MN64)"
 description: "Man Đồng tử kể đúng tên năm hạ phần kết mà vẫn bị Phật quở; rồi Ngài dạy phải nương đạo mới đoạn được — như đẽo cây tìm lõi, như kết bè vượt dòng nước lũ."
 pubDate: 2026-11-01T14:15:00+07:00
 category: "kinh-dien"

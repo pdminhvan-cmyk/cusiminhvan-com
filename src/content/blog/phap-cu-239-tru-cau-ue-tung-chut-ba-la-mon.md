@@ -1,6 +1,7 @@
 ---
 title: "Trừ cấu uế từng chút một - người bà-la-môn dọn chỗ đắp y (Pháp Cú 239)"
-description: "Pháp Cú 239: một bà-la-môn thấy chư tăng đắp y ướt sương, dính bụi, đổ mồ hôi, dầm mưa - nên lần lượt rẫy cỏ, rải cát, dựng lều, rồi xây nhà. Đức Phật dạy: người trí gột cấu uế nơi mình dần dần, từng chút, như thợ luyện bạc."
+seoTitle: "Pháp Cú 239: Trừ cấu uế từng chút một"
+description: "Pháp Cú 239: một bà-la-môn thấy chư tăng đắp y ướt sương, dính bụi, đổ mồ hôi, dầm mưa - nên lần lượt rẫy cỏ, rải cát, dựng lều, rồi xây nhà."
 pubDate: 2026-11-18T10:43:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

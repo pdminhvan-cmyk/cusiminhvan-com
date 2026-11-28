@@ -1,5 +1,6 @@
 ---
 title: "MA167 - Kinh A-nan Thuyết (Trung A-hàm 167, tương đương MN132)"
+seoTitle: "MA167 - Kinh A-nan Thuyết (tương đương MN132)"
 description: "A-nan giảng bài kệ Bạt-địa-la-đế giữa đêm; sáng ra Phật mới hay, liền cho gọi đệ tử đến hỏi lại rồi ấn khả: đừng nhớ quá khứ, chớ mong tương lai."
 pubDate: 2026-11-06T09:00:00+07:00
 category: "kinh-dien"

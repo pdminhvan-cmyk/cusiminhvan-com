@@ -1,6 +1,6 @@
 ---
 title: "Không ai che chở khi tử thần đến (Pháp Cú 288-289)"
-description: "Pháp Cú 288-289: Đức Phật dạy Paṭācārā rằng khi tử thần đến, con cái, cha mẹ, bà con đều không che chở được; biết vậy, bậc trí giữ giới và mau làm sạch con đường đến Niết-bàn."
+description: "Pháp Cú 288–289 dạy Paṭācārā: khi tử thần đến, con cái, cha mẹ, bà con đều không che chở được; bậc trí giữ giới, mau làm sạch đường đến Niết-bàn."
 pubDate: 2026-11-18T10:50:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

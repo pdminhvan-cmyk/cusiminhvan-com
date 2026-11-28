@@ -1,6 +1,6 @@
 ---
 title: "Trói buộc thật bền (Pháp Cú 345-346)"
-description: "Pháp Cú 345-346: các tỳ-kheo thấy tù nhân bị gông cùm ở Xá-vệ, hỏi Phật có gì trói chặt hơn; Ngài dạy lòng tham châu báu, vợ con mới là xiềng xích bền nhất, người trí cắt bỏ được."
+description: "Pháp Cú 345–346: thấy tù nhân bị gông cùm, tỳ-kheo hỏi có gì trói chặt hơn; Đức Phật dạy lòng tham châu báu, vợ con là xiềng xích bền nhất, người trí cắt bỏ."
 pubDate: 2026-11-18T18:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

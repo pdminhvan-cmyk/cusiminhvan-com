@@ -1,5 +1,6 @@
 ---
 title: "Ôm oán thì hận không nguôi, buông oán thì hận tự tắt (Pháp Cú 3–4)"
+seoTitle: "Pháp Cú 3-4: Ôm oán thì hận không nguôi"
 description: "Pháp Cú 3–4 và tích truyện Trưởng lão Tissa kiêu mạn ôm oán: cứ nhẩm 'nó mắng tôi, đánh tôi' thì hận không nguôi, buông cái ý ấy thì hận tự lặng."
 pubDate: 2026-11-15T07:00:00-06:00
 category: "kinh-dien"

@@ -1,6 +1,6 @@
 ---
 title: "Như lụt trôi làng ngủ (Pháp Cú 287)"
-description: "Pháp Cú 287: Kisāgotamī tìm hạt cải ở nhà chưa từng có người chết mà không thấy; Đức Phật dạy người đắm say con cái, súc vật sẽ bị tử thần bắt đi như lũ cuốn làng đang ngủ."
+description: "Pháp Cú 287: Kisāgotamī tìm hạt cải ở nhà chưa từng có người chết; người đắm say con cái, súc vật bị tử thần bắt đi như lũ cuốn làng đang ngủ."
 pubDate: 2026-11-18T10:45:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

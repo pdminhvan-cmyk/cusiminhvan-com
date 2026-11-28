@@ -1,5 +1,6 @@
 ---
 title: "SA280 - Kinh Tần-đầu Thành (Tạp A-hàm 280, tương đương MN150)"
+seoTitle: "SA280 - Kinh Tần-đầu Thành (tương đương MN150)"
 description: "Phật trao dân thành Tần-đầu một thước đo tự xét: Sa-môn đã lìa tham nơi sáu căn, sống viễn ly nơi rừng vắng mới thật đáng cung kính, cúng dường."
 pubDate: 2026-11-11T09:00:00+07:00
 category: "kinh-dien"

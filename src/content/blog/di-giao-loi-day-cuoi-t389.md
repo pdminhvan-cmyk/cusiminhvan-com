@@ -1,6 +1,6 @@
 ---
 title: "Kinh Di Giáo (T389) - Lời dạy cuối cùng của Đức Phật"
-description: "Kinh Di Giáo (Phật Thùy Bát-niết-bàn Lược Thuyết Giáo Giới Kinh, Cưu-ma-la-thập dịch): đêm cuối trong rừng Sa-la, Đức Phật dạy lấy giới làm thầy, chế tâm một chỗ, tinh tấn như nước nhỏ xuyên đá, và vô thường: có hợp thì có tan. Hán CBETA, bản dịch HT. Thích Trí Quang và giải thích."
+description: "Kinh Di Giáo: đêm cuối trong rừng Sa-la, Đức Phật dạy lấy giới làm thầy, chế tâm một chỗ, tinh tấn như nước nhỏ xuyên đá, có hợp thì có tan."
 pubDate: 2026-11-26T05:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

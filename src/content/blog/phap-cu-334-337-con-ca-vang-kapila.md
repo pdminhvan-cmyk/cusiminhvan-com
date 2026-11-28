@@ -1,6 +1,6 @@
 ---
 title: "Con cá vàng Kapila (Pháp Cú 334-337)"
-description: "Pháp Cú 334-337: tỳ-kheo Kapila thời Phật Ca-diếp học rộng mà kiêu mạn, nhục mạ đồng tu, đời này làm cá vàng miệng hôi; Đức Phật dạy ái tăng như dây leo, hãy nhổ tận gốc."
+description: "Pháp Cú 334–337: tỳ-kheo Kapila học rộng mà kiêu mạn, nhục mạ đồng tu, đời sau làm cá vàng miệng hôi; ái tăng như dây leo, hãy nhổ tận gốc."
 pubDate: 2026-11-18T18:05:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

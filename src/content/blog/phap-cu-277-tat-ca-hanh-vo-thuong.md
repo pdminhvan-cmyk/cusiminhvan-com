@@ -1,6 +1,6 @@
 ---
 title: "Tất cả hành vô thường (Pháp Cú 277)"
-description: "Pháp Cú 277: năm trăm tỳ-kheo tu trong rừng chưa chứng quả, trở về xin đề mục khác; Đức Phật dạy quán vô thường: khi lấy tuệ thấy mọi hành vô thường thì nhàm chán khổ, đó là đường thanh tịnh."
+description: "Pháp Cú 277: năm trăm tỳ-kheo tu rừng chưa chứng quả xin đề mục khác; Đức Phật dạy lấy tuệ thấy mọi hành vô thường thì nhàm chán khổ, đó là đường thanh tịnh."
 pubDate: 2026-11-18T11:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

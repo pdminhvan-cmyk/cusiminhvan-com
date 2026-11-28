@@ -1,6 +1,6 @@
 ---
 title: "Bậc chánh niệm như thiên nga rời ao (Pháp Cú 91)"
-description: "Pháp Cú 91 và tích truyện Trưởng lão Đại Ca-diếp bị chê là bám trú xứ — Đức Phật dạy bậc chánh niệm luôn tinh cần, không đắm nơi nào, như thiên nga rời ao hồ, bỏ sau mọi chỗ ở."
+description: "Pháp Cú 91 và Đại Ca-diếp bị chê bám trú xứ: bậc chánh niệm luôn tinh cần, không đắm nơi nào, như thiên nga rời ao hồ, bỏ sau mọi chỗ ở."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

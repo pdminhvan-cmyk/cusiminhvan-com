@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 21: Phẩm Như Lai Thần Lực - Chỗ nào hành trì, chỗ ấy là đạo tràng (T262)"
-description: "Phẩm Như Lai Thần Lực Kinh Pháp Hoa: các Bồ-tát từ đất vọt lên phát nguyện hoằng kinh; Như Lai hiện thần lực; chỗ nào thọ trì, như thuyết tu hành, chỗ ấy là đạo tràng. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pali."
+seoTitle: "Pháp Hoa phẩm 21 Như Lai Thần Lực: Chỗ hành trì là đạo tràng"
+description: "Phẩm Như Lai Thần Lực Kinh Pháp Hoa: Bồ-tát từ đất vọt lên phát nguyện hoằng kinh; chỗ nào thọ trì, như thuyết tu hành, chỗ ấy là đạo tràng."
 pubDate: 2026-11-26T13:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

@@ -1,6 +1,6 @@
 ---
 title: "Người làm lành hoan hỷ cả hai đời (Pháp Cú 16)"
-description: "Pháp Cú 16 và tích truyện cư sĩ Dhammika — người giữ giới, bố thí trọn đời; lúc lâm chung thấy thiên xa từ cõi trời đến đón, nhắc chư Tăng khoan dừng tụng kinh. Vì sao người làm lành vui cả đời này lẫn đời sau."
+description: "Pháp Cú 16 và tích truyện cư sĩ Dhammika — người giữ giới, bố thí trọn đời; lúc lâm chung thấy thiên xa từ cõi trời đến đón, nhắc chư Tăng khoan dừng tụng kinh."
 pubDate: 2026-11-15T10:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

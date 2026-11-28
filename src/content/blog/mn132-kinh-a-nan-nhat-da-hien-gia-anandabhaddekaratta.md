@@ -1,5 +1,6 @@
 ---
 title: "MN132 - Kinh A-nan Nhất Dạ Hiền Giả (Ānandabhaddekaratta Sutta)"
+seoTitle: "MN132 - Kinh A-nan Nhất Dạ Hiền Giả (Ānandabhaddekaratta)"
 description: "Tôn giả A-nan giảng pháp, Đức Phật lặng nghe rồi ấn khả: đừng đuổi theo quá khứ, chớ mơ tưởng tương lai, chỉ quán rõ pháp hiện tại — ấy là Nhất Dạ Hiền Giả."
 pubDate: 2026-10-27T09:00:00+07:00
 category: "kinh-dien"

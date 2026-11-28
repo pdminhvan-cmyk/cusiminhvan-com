@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 13: Phẩm Trì - Lời thệ nhẫn nhục giữ kinh trong đời ác (T262)"
-description: "Phẩm Trì (Khuyến Trì) Kinh Pháp Hoa: các Bồ-tát và A-la-hán thệ nguyện giữ kinh sau khi Phật diệt độ; Đại Ái Đạo và Da-du-đà-la được thọ ký; bài kệ mặc giáp nhẫn nhục. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pali."
+seoTitle: "Pháp Hoa phẩm 13 Trì: Thệ nhẫn nhục giữ kinh đời ác"
+description: "Phẩm Trì Kinh Pháp Hoa: Bồ-tát và A-la-hán thệ nguyện giữ kinh sau Phật diệt độ; Đại Ái Đạo, Da-du-đà-la được thọ ký; kệ mặc giáp nhẫn nhục."
 pubDate: 2026-11-26T11:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

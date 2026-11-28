@@ -1,6 +1,6 @@
 ---
 title: "Còn sát hại sinh linh, đâu gọi là Hiền thánh (Pháp Cú 270)"
-description: "Pháp Cú 270: người đánh cá tên Ariya (Cao Quý) mong được Đức Phật hỏi tên; Ngài dạy người còn sát hại sinh linh không thể gọi là Hiền thánh, không hại mọi hữu tình mới xứng với tên ấy."
+description: "Pháp Cú 270: người đánh cá tên Ariya (Cao Quý) mong được Phật hỏi tên; còn sát hại sinh linh thì không gọi là Hiền thánh, không hại hữu tình mới xứng."
 pubDate: 2026-11-18T11:05:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

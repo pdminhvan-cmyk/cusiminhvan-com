@@ -1,6 +1,7 @@
 ---
 title: "Bậc hiền không hại ai - vợ chồng Bà-la-môn ở Sāketa (Pháp Cú 225)"
-description: "Pháp Cú 225: một cặp vợ chồng Bà-la-môn ở Sāketa gọi Đức Phật là 'con', vì trong nhiều đời quá khứ họ từng là cha mẹ Ngài. Họ chứng A-la-hán rồi nhập diệt; bậc hiền không hại ai, thân thường chế ngự, đạt cảnh bất tử, không còn ưu sầu."
+seoTitle: "Pháp Cú 225: Bậc hiền không hại ai"
+description: "Pháp Cú 225: một cặp vợ chồng Bà-la-môn ở Sāketa gọi Đức Phật là 'con', vì trong nhiều đời quá khứ họ từng là cha mẹ Ngài."
 pubDate: 2026-11-18T10:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

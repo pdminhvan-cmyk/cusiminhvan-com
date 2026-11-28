@@ -1,6 +1,6 @@
 ---
 title: "Lấy nhẫn làm quân lực (Pháp Cú 399)"
-description: "Pháp Cú 399: bốn anh em Bà-la-môn dòng Bhāradvāja lần lượt đến mắng chửi Đức Phật rồi đều xuất gia, chứng A-la-hán; Ngài dạy người không ác ý, nhẫn chịu phỉ báng, đánh, phạt hình là Bà-la-môn."
+description: "Pháp Cú 399: bốn anh em Bhāradvāja mắng chửi Đức Phật rồi xuất gia, chứng quả; người không ác ý, nhẫn chịu phỉ báng, đánh, phạt là Bà-la-môn."
 pubDate: 2026-11-18T19:36:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,6 +1,6 @@
 ---
 title: "Một ngày tinh tấn hơn trăm năm lười biếng (Pháp Cú 112)"
-description: "Pháp Cú 112 và tích truyện Trưởng lão Sappadāsa — vị tỳ-kheo chán nản tìm cái chết, rồi trong khoảnh khắc kề dao vào cổ bỗng quán giới mình thanh tịnh mà đắc A-la-hán."
+description: "Pháp Cú 112 và tích Trưởng lão Sappadāsa: vị tỳ-kheo chán nản tìm cái chết, khi kề dao vào cổ quán giới mình thanh tịnh mà đắc A-la-hán."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

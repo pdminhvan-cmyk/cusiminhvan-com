@@ -1,5 +1,6 @@
 ---
 title: "MN134 - Kinh Lomasakaṅgiya Nhất Dạ Hiền Giả (Lomasakaṅgiya Bhaddekaratta Sutta)"
+seoTitle: "MN134 - Kinh Lomasakaṅgiya Nhất Dạ Hiền Giả"
 description: "Một Thiên tử hiện xuống giữa đêm, chỉ thuộc bài kệ mà quên lời giảng — nhờ đó Tôn giả Lomasakaṅgiya tìm về hỏi Phật bài kệ Nhất Dạ Hiền Giả."
 pubDate: 2026-10-28T09:00:00+07:00
 category: "kinh-dien"

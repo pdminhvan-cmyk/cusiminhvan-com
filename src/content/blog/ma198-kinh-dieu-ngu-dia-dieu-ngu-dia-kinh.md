@@ -1,5 +1,6 @@
 ---
 title: "MA198 - Kinh Điều Ngự Địa (Trung A-hàm 198, tương đương MN125)"
+seoTitle: "MA198 - Kinh Điều Ngự Địa (tương đương MN125)"
 description: "Vương tử Kì-bà-tiên-na quả quyết không thể có chuyện Tỳ-kheo tinh cần mà đắc nhất tâm; Đức Phật đáp bằng ẩn dụ điều phục voi rừng — bản Hán của MN125."
 pubDate: 2026-11-06T19:15:00+07:00
 category: "kinh-dien"

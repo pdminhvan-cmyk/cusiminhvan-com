@@ -1,6 +1,6 @@
 ---
 title: "Ở đời không ai không bị chê - cư sĩ Atula (Pháp Cú 227-230)"
-description: "Pháp Cú 227-230: cư sĩ Atula dẫn năm trăm bạn đi nghe pháp, chê Tôn giả Revata im lặng, chê Tôn giả Xá-lợi-phất nói nhiều, chê Tôn giả A-nan nói ít. Đức Phật dạy: xưa nay ai cũng bị chê; chỉ lời khen của bậc trí sau khi xét kỹ mới đáng kể."
+description: "Pháp Cú 227-230: cư sĩ Atula dẫn năm trăm bạn đi nghe pháp, chê Tôn giả Revata im lặng, chê Tôn giả Xá-lợi-phất nói nhiều, chê Tôn giả A-nan nói ít."
 pubDate: 2026-11-18T10:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,6 +1,7 @@
 ---
 title: "Kinh Địa Tạng phần 5: Lợi ích kẻ còn người mất và Diêm La tán thán (T412)"
-description: "Phẩm 7 và 8 Kinh Địa Tạng: người mang nghiệp như kẻ đội đá đi trong bùn, lời dạy chớ sát sinh trong tang lễ, bảy phần công đức người sống được sáu; Diêm La hỏi vì sao chúng sinh chưa thoát, ví dụ người lạc đường. Hán CBETA T412, bản dịch HT. Thích Trí Tịnh."
+seoTitle: "Kinh Địa Tạng phần 5: Lợi ích kẻ còn người mất"
+description: "Phẩm 7–8 Kinh Địa Tạng: người mang nghiệp như đội đá đi trong bùn, chớ sát sinh trong tang lễ, bảy phần công đức người sống được sáu; Diêm La thưa hỏi."
 pubDate: 2026-11-26T16:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

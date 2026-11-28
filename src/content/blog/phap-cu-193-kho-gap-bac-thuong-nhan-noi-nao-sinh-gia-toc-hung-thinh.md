@@ -1,6 +1,7 @@
 ---
 title: "Khó gặp bậc thượng nhân — nơi nào bậc trí sinh, gia tộc ấy an lạc (Pháp Cú 193)"
-description: "Pháp Cú 193 và câu hỏi của Tôn giả A-nan: bậc thượng nhân sinh ở đâu? Đức Phật dạy bậc trí khó gặp, không sinh khắp mọi nơi; nơi nào vị ấy ra đời, gia tộc ấy hưng thịnh an lạc."
+seoTitle: "Pháp Cú 193: Khó gặp bậc thượng nhân"
+description: "Pháp Cú 193 và câu hỏi của A-nan: bậc thượng nhân khó gặp, không sinh khắp mọi nơi; nơi nào vị ấy ra đời, gia tộc ấy hưng thịnh an lạc."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

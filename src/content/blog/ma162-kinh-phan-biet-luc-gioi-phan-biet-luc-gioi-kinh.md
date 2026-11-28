@@ -1,5 +1,6 @@
 ---
 title: "MA162 - Kinh Phân Biệt Lục Giới (Trung A-hàm 162, tương đương MN140)"
+seoTitle: "MA162 - Kinh Phân Biệt Lục Giới (tương đương MN140)"
 description: "Một tỳ-kheo ngủ nhờ phòng gốm hoá ra là Đức Phật; chỉ một đêm, Ngài mổ xẻ con người thành sáu giới trống rỗng, đưa Phất-ca-la-sa-lợi tới pháp nhãn."
 pubDate: 2026-11-07T09:30:00+07:00
 category: "kinh-dien"

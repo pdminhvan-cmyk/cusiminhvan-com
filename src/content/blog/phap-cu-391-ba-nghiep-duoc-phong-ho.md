@@ -1,6 +1,6 @@
 ---
 title: "Ba nghiệp được phòng hộ (Pháp Cú 391)"
-description: "Pháp Cú 391: có Tỳ-kheo ni bàn tán rằng bà Ma-ha Ba-xà-ba-đề không có thầy tế độ; Đức Phật dạy chính Ngài đã trao Bát kỉnh pháp cho bà, và người không làm ác nơi thân, miệng, ý mới là Bà-la-môn."
+description: "Pháp Cú 391: lời bàn tán về thầy tế độ của bà Ma-ha Ba-xà-ba-đề; người không làm ác nơi thân, miệng, ý mới là Bà-la-môn, Đức Phật dạy."
 pubDate: 2026-11-18T19:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

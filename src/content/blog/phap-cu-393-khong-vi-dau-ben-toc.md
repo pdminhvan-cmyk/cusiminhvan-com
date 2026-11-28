@@ -1,6 +1,6 @@
 ---
 title: "Không vì đầu bện tóc (Pháp Cú 393)"
-description: "Pháp Cú 393: một Bà-la-môn bện tóc nghĩ mình thuộc dòng dõi thuần túy nên đáng được gọi là Bà-la-môn; Đức Phật dạy không vì tóc bện hay chủng tộc, ai thật chân, chánh, tịnh mới gọi Bà-la-môn."
+description: "Pháp Cú 393: Bà-la-môn bện tóc tự hào dòng dõi; Đức Phật dạy không vì tóc bện hay chủng tộc, ai thật chân, chánh, tịnh mới gọi là Bà-la-môn."
 pubDate: 2026-11-18T19:04:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

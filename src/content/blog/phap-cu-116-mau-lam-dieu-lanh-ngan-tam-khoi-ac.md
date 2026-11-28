@@ -1,6 +1,6 @@
 ---
 title: "Mau làm điều lành, ngăn tâm khởi ác (Pháp Cú 116)"
-description: "Pháp Cú 116 và tích truyện Bà-la-môn Một Áo: giằng co suốt hai canh mới dám cúng tấm choàng duy nhất — vì sao việc lành chần chừ thì phước cũng đến chậm, và tâm dễ ngả về điều ác."
+description: "Pháp Cú 116 và tích Bà-la-môn Một Áo: giằng co hai canh mới dám cúng tấm choàng duy nhất — việc lành chần chừ thì tâm dễ ngả về điều ác."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,6 +1,6 @@
 ---
 title: "Đã làm điều lành, hãy làm thêm (Pháp Cú 118)"
-description: "Pháp Cú 118 và tích truyện thiên nữ Làjà cúng bỏng ngô cho Tôn giả Đại Ca-diếp rồi sinh lên cõi trời: đã làm điều lành hãy làm thêm, vì chứa chất điều lành là an vui."
+description: "Pháp Cú 118 và tích thiên nữ Lājā cúng bỏng ngô cho Tôn giả Đại Ca-diếp rồi sinh thiên: đã làm điều lành hãy làm thêm, chứa điều lành là an vui."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

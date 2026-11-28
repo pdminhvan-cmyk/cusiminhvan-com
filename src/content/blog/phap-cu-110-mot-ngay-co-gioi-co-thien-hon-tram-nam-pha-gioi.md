@@ -1,5 +1,6 @@
 ---
 title: "Một ngày có giới, có thiền hơn trăm năm phá giới (Pháp Cú 110)"
+seoTitle: "Pháp Cú 110: Một ngày có giới hơn trăm năm phá giới"
 description: "Pháp Cú 110 và tích truyện sa-di Saṅkicca bảy tuổi hàng phục 500 tướng cướp: vì sao một ngày sống có giới, có thiền định quý hơn trăm năm sống buông thả."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"

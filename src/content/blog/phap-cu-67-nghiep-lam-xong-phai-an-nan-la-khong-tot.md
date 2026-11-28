@@ -1,5 +1,6 @@
 ---
 title: "Nghiệp làm xong mà phải ăn năn là nghiệp không tốt (Pháp Cú 67)"
+seoTitle: "Pháp Cú 67: Làm xong phải ăn năn là nghiệp không tốt"
 description: "Pháp Cú 67 và tích truyện người nông phu bị vu oan trộm của: nghiệp nào làm xong mà về sau phải khóc than, đẫm lệ lãnh chịu quả, nghiệp ấy vốn làm không tốt."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"

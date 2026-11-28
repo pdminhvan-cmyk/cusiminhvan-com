@@ -1,6 +1,7 @@
 ---
 title: "Kinh Viên Giác chương 12: Hiền Thiện Thủ - Tên kinh, công đức và lời hộ trì (T842)"
-description: "Chương Hiền Thiện Thủ, chương cuối Kinh Viên Giác: năm tên của kinh; kinh đốn giáo mà vẫn nhiếp người tu tiệm; pháp thí hơn tài thí; Kim Cang, Phạm vương, quỷ vương nguyện hộ trì người tu. Hán CBETA T842, bản dịch HT. Thích Thanh Từ, đối chiếu kinh Pali."
+seoTitle: "Viên Giác chương 12 Hiền Thiện Thủ: Tên kinh, công đức"
+description: "Chương Hiền Thiện Thủ, chương cuối Kinh Viên Giác: năm tên của kinh, đốn giáo mà nhiếp người tu tiệm, pháp thí hơn tài thí, chư thiên nguyện hộ trì."
 pubDate: 2026-11-26T16:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

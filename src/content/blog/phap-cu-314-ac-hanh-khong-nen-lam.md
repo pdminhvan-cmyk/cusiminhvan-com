@@ -1,6 +1,6 @@
 ---
 title: "Ác hạnh không nên làm, thiện hạnh ắt nên làm (Pháp Cú 314)"
-description: "Pháp Cú 314: người vợ ghen hành hạ nữ tỳ rồi rủ chồng đi nghe pháp để che giấu; Đức Phật dạy ác hạnh không nên làm vì làm xong chịu khổ lụy, thiện hạnh nên làm vì làm xong không ăn năn."
+description: "Pháp Cú 314: người vợ ghen hành hạ nữ tỳ rồi đi nghe pháp để che giấu; ác hạnh làm xong chịu khổ lụy, thiện hạnh làm xong không phải ăn năn."
 pubDate: 2026-11-18T12:50:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

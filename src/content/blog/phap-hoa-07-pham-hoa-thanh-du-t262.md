@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 7: Phẩm Hóa Thành Dụ - Thành hóa giữa đường hiểm (T262)"
-description: "Phẩm Hóa Thành Dụ Kinh Pháp Hoa: chuyện Phật Đại Thông Trí Thắng chuyển pháp Tứ đế, Mười hai nhân duyên, và thí dụ vị đạo sư hóa ra một thành để đoàn người mỏi mệt nghỉ chân trước khi đến chỗ báu. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pāli."
+seoTitle: "Pháp Hoa phẩm 7 Hóa Thành Dụ: Thành hóa giữa đường hiểm"
+description: "Phẩm Hóa Thành Dụ Kinh Pháp Hoa: Phật Đại Thông Trí Thắng chuyển pháp luân, và thí dụ đạo sư hóa thành để đoàn người mỏi mệt nghỉ chân trước khi đến chỗ báu."
 pubDate: 2026-11-26T10:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

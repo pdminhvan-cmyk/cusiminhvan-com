@@ -1,6 +1,7 @@
 ---
 title: "Kẻ keo kiệt không sinh thiên, bậc trí tùy hỷ bố thí (Pháp Cú 177)"
-description: "Pháp Cú 177 và cuộc đại thí vô song của vua Ba-tư-nặc: kẻ keo kiệt không sinh thiên giới, kẻ ngu không tán thán bố thí, còn bậc trí tùy hỷ việc cho đi nên an vui đời sau."
+seoTitle: "Pháp Cú 177: Keo kiệt không sinh thiên, trí tùy hỷ bố thí"
+description: "Pháp Cú 177 và cuộc đại thí vô song của vua Ba-tư-nặc: kẻ keo kiệt không sinh thiên, kẻ ngu không tán thán bố thí, bậc trí tùy hỷ nên an vui đời sau."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

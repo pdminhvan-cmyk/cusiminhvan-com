@@ -1,6 +1,6 @@
 ---
 title: "Tỉnh giữa người ngủ, tiến như tuấn mã (Pháp Cú 29)"
-description: "Pháp Cú 29 và tích truyện hai tỳ-kheo bạn — một siêng một lười cùng vào rừng tu: người tinh cần giữa đám phóng dật, tỉnh giữa người ngủ, vượt lên như tuấn mã bỏ lại con ngựa hèn."
+description: "Pháp Cú 29 và tích hai tỳ-kheo một siêng một lười: tinh cần giữa đám phóng dật, tỉnh giữa người ngủ, vượt lên như tuấn mã bỏ lại ngựa hèn."
 pubDate: 2026-11-15T21:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

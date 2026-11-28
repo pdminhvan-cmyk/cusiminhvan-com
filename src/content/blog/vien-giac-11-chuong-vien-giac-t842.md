@@ -1,6 +1,7 @@
 ---
 title: "Kinh Viên Giác chương 11: Viên Giác - Lập đạo tràng, an cư và ba pháp quán khởi đầu (T842)"
-description: "Chương Viên Giác của Kinh Viên Giác: người đời sau lập kỳ tu 120, 100 hoặc 80 ngày, sám hối ba tuần, an cư ba tháng; bước đầu của Chỉ, Quán, Thiền (đếm hơi thở); không giữ các cảnh giới lạ. Hán CBETA T842, bản dịch HT. Thích Thanh Từ, đối chiếu kinh Pali."
+seoTitle: "Viên Giác chương 11: Lập đạo tràng, an cư, ba pháp quán"
+description: "Chương Viên Giác của Kinh Viên Giác: lập kỳ tu 120, 100 hoặc 80 ngày, sám hối, an cư ba tháng; bước đầu Chỉ, Quán, Thiền và không giữ cảnh giới lạ."
 pubDate: 2026-11-26T16:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

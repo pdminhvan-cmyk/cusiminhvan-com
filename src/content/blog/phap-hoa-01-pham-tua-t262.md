@@ -1,6 +1,6 @@
 ---
 title: "Kinh Pháp Hoa phẩm 1: Phẩm Tựa - Điềm lành mở đầu (T262)"
-description: "Phẩm Tựa Kinh Pháp Hoa: Đức Phật nhập định, phóng ánh sáng giữa chân mày; Văn Thù kể chuyện Phật Nhật Nguyệt Đăng Minh, pháp Tứ đế, Mười hai nhân duyên, Sáu ba-la-mật và người đệ tử Cầu Danh. Hán CBETA, bản dịch HT. Thích Trí Tịnh, giải thích từng đoạn."
+description: "Phẩm Tựa Kinh Pháp Hoa: Đức Phật nhập định phóng hào quang; Văn Thù kể chuyện Phật Nhật Nguyệt Đăng Minh và đệ tử Cầu Danh. Bản HT. Thích Trí Tịnh."
 pubDate: 2026-11-26T10:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

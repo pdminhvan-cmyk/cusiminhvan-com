@@ -1,6 +1,6 @@
 ---
 title: "Người bỏ rơi tham sân (Pháp Cú 407)"
-description: "Pháp Cú 407: Tôn giả Đại Bàn-đặc đuổi em là Châu-lợi-bàn-đặc ra khỏi tinh xá, các Tỳ-kheo cho rằng bậc lậu tận vẫn còn sân; Đức Phật dạy Ngài làm vậy vì Chánh pháp, tham sân mạn đã rơi như hột cải trên đầu kim."
+description: "Pháp Cú 407: Đại Bàn-đặc đuổi em ra khỏi tinh xá, bị nghi còn sân; Đức Phật dạy Ngài làm vì Chánh pháp, tham sân mạn đã rơi như hột cải đầu kim."
 pubDate: 2026-11-18T20:32:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

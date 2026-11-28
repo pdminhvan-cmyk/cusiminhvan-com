@@ -1,5 +1,6 @@
 ---
 title: "Phá giới tự hại mình như dây leo bóp nghẹt cây sa-la (Pháp Cú 162)"
+seoTitle: "Pháp Cú 162: Phá giới như dây leo bóp nghẹt cây sa-la"
 description: "Pháp Cú 162 và chuyện Đề-bà-đạt-đa phá hòa hợp Tăng, mưu hại Phật: kẻ phá giới cực độ tự tay làm hại chính mình, đúng như điều kẻ thù mong ước."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"

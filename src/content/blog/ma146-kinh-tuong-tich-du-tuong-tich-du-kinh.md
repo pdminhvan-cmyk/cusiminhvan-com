@@ -1,5 +1,6 @@
 ---
 title: "MA146 - Kinh Tượng Tích Dụ (Trung A-hàm 146, tương đương MN27)"
+seoTitle: "MA146 - Kinh Tượng Tích Dụ (tương đương MN27)"
 description: "Dị học Ti-lô mới thấy 'bốn cú nghĩa' đã quả quyết Phật là Như Lai. Phật bảo dấu chân voi ấy chưa trọn — phải lần đến cùng mới thật thấy voi."
 pubDate: 2026-10-31T09:00:00+07:00
 category: "kinh-dien"

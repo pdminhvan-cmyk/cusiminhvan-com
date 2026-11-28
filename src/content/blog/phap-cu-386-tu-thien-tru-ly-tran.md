@@ -1,6 +1,6 @@
 ---
 title: "Tu thiền, trú ly trần (Pháp Cú 386)"
-description: "Pháp Cú 386: một người Bà-la-môn nghĩ mình sinh trong dòng Bà-la-môn nên cũng đáng được Đức Phật gọi như các đệ tử; Ngài dạy chỉ gọi người tu thiền, vô lậu, đạt đích tối thượng là Bà-la-môn."
+description: "Pháp Cú 386: người sinh dòng Bà-la-môn muốn được Phật gọi là Bà-la-môn; Ngài dạy chỉ người tu thiền, vô lậu, đạt đích tối thượng mới xứng danh ấy."
 pubDate: 2026-11-18T18:05:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

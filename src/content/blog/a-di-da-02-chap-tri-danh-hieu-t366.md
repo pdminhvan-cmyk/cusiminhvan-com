@@ -1,6 +1,7 @@
 ---
 title: "Kinh A-di-đà (T366) - Bài 2: Chấp trì danh hiệu và pháp khó tin"
-description: "Nửa sau Kinh A-di-đà bản Cưu-ma-la-thập: không thể dùng chút ít thiện căn phước đức mà sinh về Cực Lạc; chấp trì danh hiệu một lòng không loạn; chư Phật sáu phương cùng khuyên tin; vì sao gọi là kinh 'được chư Phật hộ niệm'; và pháp khó tin giữa đời ác năm trược. Hán CBETA, bản dịch HT. Thích Trí Tịnh và giải thích."
+seoTitle: "Kinh A-di-đà - Bài 2: Chấp trì danh hiệu và pháp khó tin"
+description: "Nửa sau Kinh A-di-đà: không thể dùng chút ít thiện căn mà sinh Cực Lạc, chấp trì danh hiệu nhất tâm, chư Phật sáu phương khuyên tin pháp khó tin."
 pubDate: 2026-11-26T04:50:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

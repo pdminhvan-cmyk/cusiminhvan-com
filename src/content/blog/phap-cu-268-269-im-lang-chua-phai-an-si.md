@@ -1,6 +1,6 @@
 ---
 title: "Im lặng chưa phải là ẩn sĩ (Pháp Cú 268-269)"
-description: "Pháp Cú 268-269: ngoại đạo chê các tỳ-kheo nói lời chúc lành nơi bữa thọ thực; Đức Phật dạy im lặng mà ngu si chưa phải ẩn sĩ, người từ bỏ ác pháp, hiểu cả hai đời mới thật là ẩn sĩ."
+description: "Pháp Cú 268–269: ngoại đạo chê tỳ-kheo nói lời chúc lành khi thọ thực; im lặng mà ngu si chưa phải ẩn sĩ, người từ bỏ ác pháp mới thật là ẩn sĩ."
 pubDate: 2026-11-18T11:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

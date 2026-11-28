@@ -1,6 +1,6 @@
 ---
 title: "Ai biết được đời trước (Pháp Cú 423)"
-description: "Pháp Cú 423 - bài kệ cuối cùng của Kinh Pháp Cú: Bà-la-môn Devahita cúng nước nóng khi Đức Phật khó ở, rồi hỏi bố thí ai thì được phước lớn; Đức Phật dạy về bậc Bà-la-môn chân thật."
+description: "Pháp Cú 423, kệ cuối Kinh Pháp Cú: Devahita cúng nước nóng khi Đức Phật khó ở, hỏi bố thí ai được phước lớn; Đức Phật dạy về Bà-la-môn chân thật."
 pubDate: 2026-11-18T21:12:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,6 +1,6 @@
 ---
 title: "Bậc mâu-ni khất thực như ong hút mật (Pháp Cú 49)"
-description: "Pháp Cú 49 và tích truyện phú ông keo kiệt Kosiya: Tôn giả Mục-kiền-liên hoá độ ông mà không làm phiền của cải nhà ông — như con ong lấy mật, không hại sắc hương của hoa."
+description: "Pháp Cú 49 và tích phú ông keo kiệt Kosiya được Mục-kiền-liên hóa độ mà không phiền của cải — như con ong lấy mật, không hại sắc hương hoa."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,6 +1,7 @@
 ---
 title: "Kinh Địa Tạng phần 4: Danh hiệu địa ngục và Như Lai tán thán (T412)"
-description: "Phẩm 5 và 6 Kinh Địa Tạng: Phổ Hiền hỏi danh hiệu các ngục, lời dạy chớ khinh ác nhỏ; Đức Phật tán thán Địa Tạng, nói lợi ích của lòng kính và việc trợ niệm bên giường người bệnh. Đọc theo nghiệp quả và chánh niệm. Hán CBETA T412, bản dịch HT. Thích Trí Tịnh."
+seoTitle: "Kinh Địa Tạng phần 4: Danh hiệu địa ngục và Như Lai tán thán"
+description: "Phẩm 5–6 Kinh Địa Tạng: Phổ Hiền hỏi danh hiệu các ngục, lời dạy chớ khinh ác nhỏ, lợi ích của lòng kính và trợ niệm bên giường người bệnh."
 pubDate: 2026-11-26T16:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

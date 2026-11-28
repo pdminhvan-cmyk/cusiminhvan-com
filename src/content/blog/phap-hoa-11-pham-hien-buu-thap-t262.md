@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 11: Phẩm Hiện Bửu Tháp - Tháp báu hiện giữa hư không (T262)"
-description: "Phẩm Hiện Bửu Tháp Kinh Pháp Hoa: tháp bảy báu của Phật Đa Bảo từ đất vọt lên, Phật Thích Ca mở cửa tháp, hai Đức Phật ngồi chung một tòa. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pali."
+seoTitle: "Pháp Hoa phẩm 11 Hiện Bửu Tháp: Tháp báu giữa hư không"
+description: "Phẩm Hiện Bửu Tháp Kinh Pháp Hoa: tháp bảy báu của Phật Đa Bảo từ đất vọt lên, Phật Thích Ca mở cửa tháp, hai Đức Phật ngồi chung một tòa."
 pubDate: 2026-11-26T11:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

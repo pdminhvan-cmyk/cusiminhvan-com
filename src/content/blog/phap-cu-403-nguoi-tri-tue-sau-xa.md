@@ -1,6 +1,6 @@
 ---
 title: "Người trí tuệ sâu xa (Pháp Cú 403)"
-description: "Pháp Cú 403: Tỳ-kheo-ni Khemā bay đến đảnh lễ Đức Phật rồi lui ra khi thấy Đế Thích; Đức Phật cho biết bà là bậc trí tuệ đệ nhất, khéo biết đạo và phi đạo, rồi nói bài kệ này."
+description: "Pháp Cú 403: Tỳ-kheo-ni Khemā bay đến đảnh lễ Phật rồi lui ra khi thấy Đế Thích; bà là bậc trí tuệ đệ nhất, khéo biết đạo và phi đạo."
 pubDate: 2026-11-18T19:54:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

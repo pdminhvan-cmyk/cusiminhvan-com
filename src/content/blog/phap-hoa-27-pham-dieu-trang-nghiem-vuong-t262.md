@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 27: Phẩm Diệu Trang Nghiêm Vương Bổn Sự - Thiện tri thức là nhân duyên lớn (T262)"
-description: "Phẩm Diệu Trang Nghiêm Vương Kinh Pháp Hoa: hai người con dẫn vua cha từ tà kiến về chánh kiến; Phật khó gặp như rùa mù gặp bộng cây nổi; thiện tri thức là nhân duyên lớn. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pali."
+seoTitle: "Pháp Hoa phẩm 27: Diệu Trang Nghiêm Vương Bổn Sự"
+description: "Phẩm Diệu Trang Nghiêm Vương Kinh Pháp Hoa: hai người con dẫn vua cha về chánh kiến; Phật khó gặp như rùa mù gặp bộng cây; thiện tri thức là nhân duyên lớn."
 pubDate: 2026-11-26T14:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

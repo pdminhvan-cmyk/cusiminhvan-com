@@ -1,6 +1,6 @@
 ---
 title: "Ta gọi ai thầy Ta? (Pháp Cú 353)"
-description: "Pháp Cú 353: trên đường đến Ba-la-nại sau khi thành đạo, Đức Phật gặp du sĩ Upaka hỏi ai là thầy Ngài; Ngài đáp bằng bài kệ: đã tự mình chứng biết, Ta gọi ai là thầy?"
+description: "Pháp Cú 353: sau thành đạo, du sĩ Upaka hỏi ai là thầy Đức Phật; Ngài đáp bằng bài kệ: đã tự mình chứng biết tất cả, Ta còn gọi ai là thầy?"
 pubDate: 2026-11-18T19:15:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

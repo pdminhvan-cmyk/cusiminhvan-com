@@ -1,6 +1,6 @@
 ---
 title: "Một ngày có trí, có thiền hơn trăm năm ngu si (Pháp Cú 111)"
-description: "Pháp Cú 111 và tích truyện Trưởng lão Khāṇu-Koṇḍañña ngồi thiền bất động như gốc cây: sống trăm năm ngu si, tán loạn không bằng một ngày có trí tuệ và thiền định."
+description: "Pháp Cú 111 và tích Trưởng lão Khāṇu-Koṇḍañña ngồi thiền bất động như gốc cây: trăm năm ngu si không bằng một ngày có trí tuệ, thiền định."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 17: Phẩm Phân Biệt Công Đức - Một niệm tin hiểu và người hành trì giữa đời (T262)"
-description: "Phẩm Phân Biệt Công Đức Kinh Pháp Hoa: lợi ích của người nghe Như Lai thọ lượng, một niệm tín giải hơn năm ba-la-mật, người hành trì là tháp sống. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pali."
+seoTitle: "Pháp Hoa phẩm 17 Phân Biệt Công Đức: Một niệm tin hiểu"
+description: "Phẩm Phân Biệt Công Đức Kinh Pháp Hoa: lợi ích của người nghe Như Lai thọ lượng, một niệm tín giải hơn năm ba-la-mật, người hành trì là tháp sống."
 pubDate: 2026-11-26T12:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

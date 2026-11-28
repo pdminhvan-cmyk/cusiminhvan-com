@@ -1,5 +1,6 @@
 ---
 title: "MN133 - Kinh Đại Ca-chiên-diên Nhất Dạ Hiền Giả (Mahākaccānabhaddekaratta Sutta)"
+seoTitle: "MN133 - Kinh Đại Ca-chiên-diên Nhất Dạ Hiền Giả"
 description: "Đức Phật đọc bài kệ Nhất Dạ Hiền Giả rồi lặng lẽ vào tịnh xá; chính Tôn giả Đại Ca-chiên-diên khai mở ý nghĩa qua sáu căn, và được Phật ấn khả."
 pubDate: 2026-10-27T09:00:00+07:00
 category: "kinh-dien"

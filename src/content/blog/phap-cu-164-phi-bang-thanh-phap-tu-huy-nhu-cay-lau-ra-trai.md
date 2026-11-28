@@ -1,5 +1,6 @@
 ---
 title: "Phỉ báng Thánh pháp, tự chuốc diệt vong như cây lau ra trái (Pháp Cú 164)"
+seoTitle: "Pháp Cú 164: Phỉ báng Thánh pháp như cây lau ra trái"
 description: "Pháp Cú 164 và tích truyện Trưởng lão Kāla — sợ mất người hộ độ, ông ngăn bà tín nữ nghe Phật rồi vì tà kiến phỉ báng Thánh pháp, tự hoại như cây lau ra trái."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"

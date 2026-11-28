@@ -1,6 +1,6 @@
 ---
 title: "Tâm hướng chánh làm điều tốt hơn cả mẹ cha (Pháp Cú 43)"
-description: "Pháp Cú 43 và tích truyện chàng Soreyya khởi tà niệm liền biến thành nữ, sám hối phục nam rồi xuất gia đắc đạo: tâm hướng chánh đem lại điều tốt đẹp hơn cả mẹ cha."
+description: "Pháp Cú 43 và tích chàng Soreyya khởi tà niệm liền hóa nữ, sám hối rồi xuất gia đắc đạo: tâm hướng chánh đem lại điều tốt đẹp hơn cả mẹ cha."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

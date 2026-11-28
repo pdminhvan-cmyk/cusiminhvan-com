@@ -1,6 +1,7 @@
 ---
 title: "Kinh Duy-ma-cật phẩm 12: Phẩm Thấy Phật A-súc - Quán Như Lai như quán thật tướng thân (T475)"
-description: "Phẩm Thấy Phật A-súc (Bất Động Như Lai) Kinh Duy-ma-cật: quán Như Lai như quán thật tướng của thân; mặt trời mọc không hợp với bóng tối; cõi Diệu Hỷ hiện trong bàn tay. Hán CBETA T475, bản dịch HT. Thích Duy Lực, đối chiếu kinh Pali."
+seoTitle: "Duy-ma-cật phẩm 12 Thấy Phật A-súc: Quán Như Lai"
+description: "Phẩm Thấy Phật A-súc Kinh Duy-ma-cật: quán Như Lai như quán thật tướng của thân; cõi Diệu Hỷ hiện trong bàn tay. Hán CBETA T475, bản HT. Thích Duy Lực."
 pubDate: 2026-11-26T14:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

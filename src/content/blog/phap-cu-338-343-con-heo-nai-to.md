@@ -1,6 +1,6 @@
 ---
 title: "Con heo nái tơ (Pháp Cú 338-343)"
-description: "Pháp Cú 338-343: thấy một con heo nái tơ ở Vương-xá, Đức Phật mỉm cười, kể các kiếp lên xuống của nó; Ngài dạy cây chặt mà gốc còn thì mọc lại, ái tùy miên chưa nhổ thì khổ còn sanh."
+description: "Pháp Cú 338–343: Đức Phật mỉm cười trước con heo nái tơ, kể các kiếp lên xuống của nó; cây chặt mà gốc còn thì mọc lại, ái chưa nhổ thì khổ còn sinh."
 pubDate: 2026-11-18T18:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

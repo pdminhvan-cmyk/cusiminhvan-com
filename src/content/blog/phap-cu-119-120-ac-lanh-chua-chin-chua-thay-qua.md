@@ -1,6 +1,6 @@
 ---
 title: "Ác và lành chưa chín thì chưa thấy quả (Pháp Cú 119–120)"
-description: "Pháp Cú 119–120 và tích truyện Cấp Cô Độc: kẻ ác vẫn thấy an lành khi ác chưa chín, người lành vẫn gặp trắc trở khi thiện chưa chín — quả chỉ hiện khi nghiệp đã muồi."
+description: "Pháp Cú 119–120 và tích Cấp Cô Độc: kẻ ác vẫn thấy an lành khi ác chưa chín, người lành vẫn gặp trắc trở khi thiện chưa chín — quả hiện khi nghiệp muồi."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

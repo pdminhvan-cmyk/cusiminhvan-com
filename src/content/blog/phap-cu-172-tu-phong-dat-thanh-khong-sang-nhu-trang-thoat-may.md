@@ -1,6 +1,7 @@
 ---
 title: "Từ phóng dật thành không phóng dật, sáng như trăng thoát mây (Pháp Cú 172)"
-description: "Pháp Cú 172 và chuyện Trưởng lão Sammajjana suốt ngày cầm chổi quét sân: khi đổi cái siêng bề ngoài lấy sự tỉnh giác bên trong, người xưa buông lung bỗng chói sáng như trăng ra khỏi mây."
+seoTitle: "Pháp Cú 172: Sáng như trăng thoát mây"
+description: "Pháp Cú 172 và chuyện Trưởng lão Sammajjana suốt ngày quét sân: đổi siêng năng bề ngoài lấy tỉnh giác bên trong, người buông lung sáng như trăng thoát mây."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

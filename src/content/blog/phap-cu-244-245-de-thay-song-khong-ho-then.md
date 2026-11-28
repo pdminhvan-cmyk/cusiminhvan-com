@@ -1,6 +1,6 @@
 ---
 title: "Dễ thay sống không hổ thẹn (Pháp Cú 244-245)"
-description: "Pháp Cú 244-245: Tỳ-kheo Culla Sāri được thức ăn ngon nhờ chữa bệnh, mời một vị Tôn giả nhưng vị ấy lặng lẽ đi qua; Đức Phật dạy sống không biết hổ thẹn thì dễ, sống có tàm quý và trong sạch thì khó."
+description: "Pháp Cú 244–245: Culla Sāri được thức ăn nhờ chữa bệnh; Đức Phật dạy sống không biết hổ thẹn thì dễ, sống có tàm quý và trong sạch thì khó."
 pubDate: 2026-11-18T11:05:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,6 +1,6 @@
 ---
 title: "Không một sở hữu gì (Pháp Cú 421)"
-description: "Pháp Cú 421: cư sĩ Visākha hỏi vợ cũ là Tỳ-kheo-ni Dhammadinnā về các quả vị; Đức Phật khen Dhammadinnā khéo nói và dạy người không sở hữu, không nắm giữ quá khứ, hiện tại, vị lai là Bà-la-môn."
+description: "Pháp Cú 421: Visākha hỏi vợ cũ là Tỳ-kheo-ni Dhammadinnā về các quả vị; người không nắm giữ quá khứ, hiện tại, vị lai là Bà-la-môn."
 pubDate: 2026-11-18T21:08:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

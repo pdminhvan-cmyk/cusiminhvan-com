@@ -1,6 +1,6 @@
 ---
 title: "Tâm bất định thì trí tuệ không viên mãn (Pháp Cú 38-39)"
-description: "Pháp Cú 38-39 và tích truyện Cittahattha — người bảy lần ra vào cửa đạo vì tâm chao động; tâm chưa an trú thì tuệ chưa tròn, tâm hết thấm dục hết sân thì không còn sợ hãi."
+description: "Pháp Cú 38–39 và tích Cittahattha bảy lần ra vào cửa đạo: tâm chưa an trú thì tuệ chưa tròn, tâm hết thấm dục, hết sân thì không còn sợ hãi."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

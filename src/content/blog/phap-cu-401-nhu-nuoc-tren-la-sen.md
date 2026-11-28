@@ -1,6 +1,6 @@
 ---
 title: "Như nước trên lá sen (Pháp Cú 401)"
-description: "Pháp Cú 401: các Tỳ-kheo bàn rằng bậc đã dứt lậu hoặc vẫn còn mang thân máu thịt nên còn ưa dục lạc; Đức Phật dạy người đã sạch ái dục không dính dục lạc, như nước trên lá sen, như hột cải trên đầu kim."
+description: "Pháp Cú 401: bậc lậu tận còn thân máu thịt có ưa dục lạc? Người sạch ái dục không dính dục lạc, như nước trên lá sen, như hột cải đầu kim."
 pubDate: 2026-11-18T19:50:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,5 +1,6 @@
 ---
 title: "Tự thắng mình — chiến thắng không ai đoạt nổi (Pháp Cú 104-105)"
+seoTitle: "Pháp Cú 104-105: Tự thắng mình, chiến thắng tối thượng"
 description: "Pháp Cú 104-105 và chuyện bà-la-môn cờ bạc: thắng người thì nay được mai thua, chỉ tự thắng phiền não của mình mới là chiến thắng không ai đoạt lại được."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"

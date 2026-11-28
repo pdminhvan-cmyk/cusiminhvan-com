@@ -1,6 +1,6 @@
 ---
 title: "Quả Dự lưu hơn làm bá chủ cõi đất (Pháp Cú 178)"
-description: "Pháp Cú 178 và chuyện công tử Kāla con ông Cấp Cô Độc, được cha dùng tiền dụ đi nghe pháp rồi bất ngờ chứng Dự lưu — quả vị mà Đức Phật nói hơn cả ngôi bá chủ cõi đất lẫn sinh thiên."
+description: "Pháp Cú 178 và chuyện Kāla con ông Cấp Cô Độc được cha dùng tiền dụ đi nghe pháp rồi chứng Dự lưu — quả vị hơn cả ngôi bá chủ cõi đất lẫn sinh thiên."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

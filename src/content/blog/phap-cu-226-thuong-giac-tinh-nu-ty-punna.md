@@ -1,6 +1,6 @@
 ---
 title: "Những người thường giác tỉnh - nữ tỳ Puṇṇā (Pháp Cú 226)"
-description: "Pháp Cú 226: nữ tỳ Puṇṇā giã gạo đến khuya, thấy chư Tăng còn đi lại trên núi, nghĩ rằng các thầy bệnh hay bị quấy rầy. Sáng sau, Đức Phật thọ chiếc bánh cám của nàng và dạy: người thường giác tỉnh, ngày đêm tu học, hướng Niết-bàn thì lậu hoặc tiêu."
+description: "Pháp Cú 226: nữ tỳ Puṇṇā giã gạo đến khuya, thấy chư Tăng còn đi lại trên núi, nghĩ rằng các thầy bệnh hay bị quấy rầy."
 pubDate: 2026-11-18T10:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

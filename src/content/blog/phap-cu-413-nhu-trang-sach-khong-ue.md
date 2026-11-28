@@ -1,6 +1,6 @@
 ---
 title: "Như trăng, sạch không uế (Pháp Cú 413)"
-description: "Pháp Cú 413: Nguyệt Quang (Candābha) sinh ra có vòng hào quang quanh rốn nhờ phước cúng dường đĩa mặt trăng bằng gỗ đàn hương ở tháp Phật Ca-diếp; xuất gia để học “chú thuật”, Ngài chứng A-la-hán và không còn tham đắm thế gian."
+description: "Pháp Cú 413: Nguyệt Quang sinh ra có hào quang quanh rốn nhờ phước cúng dường tháp Phật Ca-diếp; xuất gia, chứng A-la-hán, không còn tham đắm thế gian."
 pubDate: 2026-11-18T21:04:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

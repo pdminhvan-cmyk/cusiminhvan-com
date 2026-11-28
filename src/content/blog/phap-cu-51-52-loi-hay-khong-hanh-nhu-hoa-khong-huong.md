@@ -1,5 +1,6 @@
 ---
 title: "Lời hay mà không làm, như hoa đẹp mà không hương (Pháp Cú 51–52)"
+seoTitle: "Pháp Cú 51-52: Lời hay không làm như hoa không hương"
 description: "Pháp Cú 51–52 và chuyện cư sĩ Chattapāṇi uyên bác mà khiêm cung: lời khéo nói chỉ kết trái khi có thực hành, như đóa hoa đẹp phải có thêm hương mới trọn vẹn."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"

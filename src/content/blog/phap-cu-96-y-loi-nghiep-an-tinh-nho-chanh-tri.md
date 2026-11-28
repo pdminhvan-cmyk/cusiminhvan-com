@@ -1,5 +1,6 @@
 ---
 title: "Ý an, lời an, nghiệp an — nhờ chánh trí giải thoát (Pháp Cú 96)"
+seoTitle: "Pháp Cú 96: Ý an, lời an, nghiệp an"
 description: "Pháp Cú 96 và chú sa-di bảy tuổi của Trưởng lão Kosambi Tissa: bị đánh mù một mắt vẫn không một niệm sân — ý, lời, nghiệp an tịnh của bậc giải thoát."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"

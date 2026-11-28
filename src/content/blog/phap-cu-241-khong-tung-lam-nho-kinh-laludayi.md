@@ -1,6 +1,7 @@
 ---
 title: "Không tụng làm nhớp kinh - thầy Lāḷudāyī lên pháp tòa (Pháp Cú 241)"
-description: "Pháp Cú 241: nghe thiện tín khen hai Tôn giả Xá-lợi-phất và Mục-kiền-liên, thầy Udāyī cho rằng mình giảng còn hay hơn; bốn lần được mời lên pháp tòa mà không nói được câu nào. Đức Phật dạy: không tụng làm nhơ kinh, không siêng làm nhơ nhà, biếng nhác làm nhơ sắc, phóng dật làm nhơ người canh giữ."
+seoTitle: "Pháp Cú 241: Không tụng làm nhớp kinh"
+description: "Pháp Cú 241: thầy Udāyī tưởng mình giảng hay hơn hai vị đại đệ tử, bốn lần lên pháp tòa không nói được gì; không tụng làm nhơ kinh, phóng dật làm nhơ người."
 pubDate: 2026-11-18T10:45:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

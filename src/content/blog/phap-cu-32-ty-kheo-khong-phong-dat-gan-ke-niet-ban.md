@@ -1,6 +1,6 @@
 ---
 title: "Tỳ-kheo không phóng dật đã gần kề Niết-bàn (Pháp Cú 32)"
-description: "Pháp Cú 32 và tích truyện Trưởng lão Tissa ở phố chợ — vị tỳ-kheo sống thiểu dục tri túc, chỉ nhận vừa đủ để nuôi mạng: vì sao người ưa không phóng dật thì không thể thối đọa."
+description: "Pháp Cú 32 và tích Trưởng lão Tissa ở phố chợ, sống thiểu dục tri túc: vì sao người ưa không phóng dật thì không thể thối đọa, gần với Niết-bàn."
 pubDate: 2026-11-15T10:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

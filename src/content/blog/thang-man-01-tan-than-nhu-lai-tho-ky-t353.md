@@ -1,6 +1,7 @@
 ---
 title: "Kinh Thắng Man phần 1: Tán thán Như Lai và được thọ ký (T353)"
-description: "Phần mở đầu Kinh Thắng Man: hoàng hậu Thắng Man nhận thư của cha mẹ, khởi niềm tin, tán thán Như Lai và được Phật thọ ký. Đọc như con đường từ nghe pháp đến tín tâm có hiểu biết. Hán CBETA T353, bản dịch HT. Thích Đức Niệm, đối chiếu kinh Pali và A-hàm."
+seoTitle: "Kinh Thắng Man phần 1: Tán thán Như Lai và được thọ ký"
+description: "Phần mở đầu Kinh Thắng Man: hoàng hậu Thắng Man nhận thư của cha mẹ, khởi niềm tin, tán thán Như Lai và được Phật thọ ký."
 pubDate: 2026-11-26T15:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

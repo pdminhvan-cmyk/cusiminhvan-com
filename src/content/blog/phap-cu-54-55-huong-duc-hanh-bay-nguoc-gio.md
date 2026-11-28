@@ -1,6 +1,6 @@
 ---
 title: "Hương người đức hạnh bay ngược gió (Pháp Cú 54-55)"
-description: "Tôn giả A-nan hỏi Đức Phật có thứ hương nào bay ngược gió. Pháp Cú 54-55: hương hoa chỉ xuôi gió, nhưng hương giới đức của người lành tỏa khắp mọi phương — và là hương tối thượng."
+description: "Pháp Cú 54–55: A-nan hỏi có hương nào bay ngược gió; hương hoa chỉ xuôi gió, hương giới đức của người lành tỏa khắp mọi phương, là hương tối thượng."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

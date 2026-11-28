@@ -1,5 +1,6 @@
 ---
 title: "MA145 - Kinh Cù-mặc Mục-kiền-liên (Trung A-hàm 145, tương đương MN108)"
+seoTitle: "MA145 - Kinh Cù-mặc Mục-kiền-liên (tương đương MN108)"
 description: "Sau khi Phật diệt độ, Tăng-già nương tựa vào đâu? Tôn giả A-nan đáp đại thần Vũ Thế: không ai kế vị — chỗ nương là Pháp và mười pháp đáng tôn kính."
 pubDate: 2026-11-02T16:15:00+07:00
 category: "kinh-dien"

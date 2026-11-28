@@ -1,6 +1,7 @@
 ---
 title: "Nỗ lực, chánh niệm, sống chân chánh — tiếng lành ngày tăng trưởng (Pháp Cú 24)"
-description: "Pháp Cú 24 và tích truyện Kumbhaghosaka — chàng trai giấu kho vàng lớn mà vẫn đi làm thuê sống bằng sức mình; nỗ lực, chánh niệm, sống chân chánh làm tiếng lành tăng trưởng."
+seoTitle: "Pháp Cú 24: Nỗ lực, chánh niệm, tiếng lành tăng trưởng"
+description: "Pháp Cú 24 và tích Kumbhaghosaka giấu kho vàng mà vẫn đi làm thuê sống bằng sức mình: nỗ lực, chánh niệm, sống chân chánh thì tiếng lành tăng trưởng."
 pubDate: 2026-11-15T10:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

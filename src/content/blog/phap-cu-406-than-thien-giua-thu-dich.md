@@ -1,6 +1,6 @@
 ---
 title: "Thân thiện giữa thù địch (Pháp Cú 406)"
-description: "Pháp Cú 406: bốn vị Sa-di bảy tuổi đã chứng A-la-hán bị vợ một Bà-la-môn khinh rẻ, để ngồi đói từ sáng mà không hề giận; Đức Phật dạy người đã dứt lậu hoặc không chống lại kẻ chống đối mình."
+description: "Pháp Cú 406: bốn Sa-di A-la-hán bị vợ Bà-la-môn để ngồi đói mà không giận; người đã dứt lậu hoặc không chống lại kẻ chống đối mình."
 pubDate: 2026-11-18T20:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,6 +1,7 @@
 ---
 title: "Kinh Dược Sư phần 2: Nghe danh hiệu, chuyển hóa ác nghiệp (T450)"
-description: "Phần giữa Kinh Dược Sư bản Huyền Trang: người keo kiệt, phá giới, ganh ghét, gây hấn, nhờ nhớ danh hiệu Phật Dược Sư mà quay về điều thiện; Văn Thù nguyện hộ trì kinh; pháp cúng dường với tâm từ bi hỷ xả. Hán CBETA T450, bản dịch HT. Thích Trí Quang, đối chiếu kinh Pali."
+seoTitle: "Kinh Dược Sư phần 2: Nghe danh hiệu, chuyển hóa ác nghiệp"
+description: "Phần giữa Kinh Dược Sư: người keo kiệt, phá giới, ganh ghét nhờ nhớ danh hiệu Phật Dược Sư mà quay về điều thiện; Văn Thù nguyện hộ trì kinh."
 pubDate: 2026-11-26T14:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

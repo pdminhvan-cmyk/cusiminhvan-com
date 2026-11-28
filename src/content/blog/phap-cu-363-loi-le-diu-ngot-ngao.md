@@ -1,6 +1,6 @@
 ---
 title: "Lời lẽ dịu ngọt ngào (Pháp Cú 363)"
-description: "Pháp Cú 363: tỳ-kheo Kokālika phỉ báng hai Tôn giả Xá-lợi-phất, Mục-kiền-liên mà bị đọa; Đức Phật kể chuyện con rùa ham nói và dạy tỳ-kheo chế ngự miệng thì lời lẽ dịu ngọt."
+description: "Pháp Cú 363: Kokālika phỉ báng hai vị đại đệ tử mà bị đọa; Đức Phật kể chuyện con rùa ham nói, dạy tỳ-kheo chế ngự miệng thì lời lẽ dịu ngọt."
 pubDate: 2026-11-18T20:15:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

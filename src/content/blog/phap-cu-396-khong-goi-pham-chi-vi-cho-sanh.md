@@ -1,6 +1,6 @@
 ---
 title: "Không gọi Phạm chí vì chỗ sanh (Pháp Cú 396)"
-description: "Pháp Cú 396: một người Bà-la-môn nghĩ mình sinh trong dòng Bà-la-môn nên đáng được Đức Phật gọi là Bà-la-môn; Ngài dạy Ta không gọi ai là Bà-la-môn vì sinh ra từ mẹ nào, mà vì không còn phiền não, chấp trước."
+description: "Pháp Cú 396: không vì sinh từ mẹ nào mà gọi là Bà-la-môn, Đức Phật chỉ gọi người không còn phiền não, không chấp trước là Bà-la-môn."
 pubDate: 2026-11-18T19:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

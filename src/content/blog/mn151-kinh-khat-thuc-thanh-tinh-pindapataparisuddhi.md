@@ -1,5 +1,6 @@
 ---
 title: "MN151 - Kinh Khất Thực Thanh Tịnh (Piṇḍapātapārisuddhi Sutta)"
+seoTitle: "MN151 - Kinh Khất Thực Thanh Tịnh (Piṇḍapātapārisuddhi)"
 description: "Vì sao bữa khất thực 'thanh tịnh' hay không lại nằm ở tâm người đi chứ không ở thức ăn? Phật dạy Xá-lợi-phất khuôn tự soi mười ba đề mục, suy xét lại mỗi ngày."
 pubDate: 2026-10-28T09:00:00+07:00
 updatedDate: 2026-11-11T21:30:00+07:00

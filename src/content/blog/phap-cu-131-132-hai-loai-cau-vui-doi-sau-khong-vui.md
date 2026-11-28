@@ -1,6 +1,6 @@
 ---
 title: "Cầu vui cho mình mà hại loài khác (Pháp Cú 131-132)"
-description: "Pháp Cú 131-132 và tích bọn trẻ đánh rắn: ai mong hạnh phúc cho mình mà cầm gậy hại chúng sanh — vốn cũng mong hạnh phúc — thì đời sau không được vui; ai không hại thì đời sau được vui."
+description: "Pháp Cú 131–132 và tích bọn trẻ đánh rắn: ai mong hạnh phúc cho mình mà cầm gậy hại chúng sinh cũng mong hạnh phúc, thì đời sau không được vui."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

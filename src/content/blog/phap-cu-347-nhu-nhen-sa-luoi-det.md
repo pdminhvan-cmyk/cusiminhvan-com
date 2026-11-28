@@ -1,6 +1,6 @@
 ---
 title: "Như nhện sa lưới dệt (Pháp Cú 347)"
-description: "Pháp Cú 347: hoàng hậu Khemā tự hào nhan sắc, tránh gặp Phật; đến Trúc Lâm, bà thấy một thiếu nữ tuyệt đẹp già đi trước mắt, nghe kệ về con nhện sa lưới mình dệt mà chứng A-la-hán."
+description: "Pháp Cú 347: hoàng hậu Khemā tự hào nhan sắc, thấy thiếu nữ tuyệt đẹp già đi trước mắt, nghe kệ về con nhện sa lưới mình dệt mà chứng A-la-hán."
 pubDate: 2026-11-18T19:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

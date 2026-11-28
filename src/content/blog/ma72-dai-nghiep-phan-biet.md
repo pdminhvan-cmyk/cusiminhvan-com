@@ -1,5 +1,6 @@
 ---
 title: "MA72 — Kinh Trường Thọ Vương Bổn Khởi (Trung A-hàm 72, tương đương MN128)"
+seoTitle: "MA72 — Kinh Trường Thọ Vương Bổn Khởi (tương đương MN128)"
 description: "Gươm đã kề cổ kẻ giết cha, Trường Sanh nhớ lời trăng trối 'chớ khởi oán kết' mà tra gươm vào vỏ — Phật kể cho Tăng Câu-xá-di đang cãi nhau."
 pubDate: 2026-10-16T07:30:00-05:00
 updatedDate: 2026-10-17T14:09:00+07:00

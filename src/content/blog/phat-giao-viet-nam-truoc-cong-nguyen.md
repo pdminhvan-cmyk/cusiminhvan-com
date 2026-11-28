@@ -1,5 +1,6 @@
 ---
 title: "Phật giáo Việt Nam trước Công nguyên: sử liệu nói gì, học giả nghĩ gì?"
+seoTitle: "Phật giáo Việt Nam trước Công nguyên: sử liệu nói gì?"
 description: "Chử Đồng Tử học đạo với nhà sư Phật Quang, tháp vua A-dục ở Giao Chỉ: sử liệu nào đỡ được giả thuyết Phật giáo đến đất Việt trước Công nguyên?"
 pubDate: 2026-10-17T18:30:00+07:00
 category: "kien-thuc-bo-tro"

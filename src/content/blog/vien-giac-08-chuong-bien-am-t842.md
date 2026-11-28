@@ -1,6 +1,7 @@
 ---
 title: "Kinh Viên Giác chương 8: Biện Âm - Hai mươi lăm định luân (T842)"
-description: "Chương Biện Âm Kinh Viên Giác: ba pháp Chỉ, Quán, Thiền-na phối hợp trước sau thành hai mươi lăm cách tu (định luân); tu riêng, tu trước sau, tu đồng thời, và viên tu. Hán CBETA T842, bản dịch HT. Thích Thanh Từ, đối chiếu kinh Pali."
+seoTitle: "Kinh Viên Giác chương 8: Biện Âm - Hai mươi lăm định luân"
+description: "Chương Biện Âm Kinh Viên Giác: ba pháp Chỉ, Quán, Thiền-na phối hợp trước sau thành hai mươi lăm định luân: tu riêng, trước sau, đồng thời và viên tu."
 pubDate: 2026-11-26T15:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

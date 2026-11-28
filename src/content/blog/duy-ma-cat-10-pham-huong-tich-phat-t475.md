@@ -1,6 +1,7 @@
 ---
 title: "Kinh Duy-ma-cật phẩm 10: Phẩm Hương Tích Phật - Bát cơm thơm và mười điều lành của cõi Ta-bà (T475)"
-description: "Phẩm Hương Tích Phật Kinh Duy-ma-cật: bát cơm thơm từ cõi Chúng Hương ăn mãi không hết; Phật Thích-ca dùng lời cương quyết vì chúng sanh khó dạy; cõi Ta-bà có mười pháp lành mà tịnh độ không có. Hán CBETA T475, bản dịch HT. Thích Duy Lực."
+seoTitle: "Duy-ma-cật phẩm 10 Hương Tích Phật: Bát cơm thơm"
+description: "Phẩm Hương Tích Phật Kinh Duy-ma-cật: bát cơm thơm cõi Chúng Hương ăn mãi không hết; cõi Ta-bà có mười pháp lành mà tịnh độ khác không có."
 pubDate: 2026-11-26T14:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

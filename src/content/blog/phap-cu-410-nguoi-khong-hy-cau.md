@@ -1,6 +1,6 @@
 ---
 title: "Người không có hy cầu (Pháp Cú 410)"
-description: "Pháp Cú 410: Tôn giả Xá-lợi-phất dặn các Tỳ-kheo gửi giúp phẩm vật cúng dường còn lại, bị nghi là còn tham; Đức Phật dạy Ngài chỉ mong thí chủ không mất phước và các Tỳ-kheo trẻ không mất lợi dưỡng."
+description: "Pháp Cú 410: Xá-lợi-phất dặn gửi giúp phẩm vật còn lại, bị nghi còn tham; Ngài chỉ mong thí chủ không mất phước, tỳ-kheo trẻ không mất lợi dưỡng."
 pubDate: 2026-11-18T20:38:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

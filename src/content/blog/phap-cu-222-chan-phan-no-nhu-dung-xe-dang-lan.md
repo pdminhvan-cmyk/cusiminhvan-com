@@ -1,6 +1,7 @@
 ---
 title: "Chận phẫn nộ như dừng xe đang lăn - nữ thần cây (Pháp Cú 222)"
-description: "Pháp Cú 222: một vị Tỳ-kheo chặt cây làm tay đứa con của nữ thần cây bị thương; bà giơ tay định giết rồi kìm lại. Đức Phật khen: ai chận được cơn giận như dừng xe đang lăn, đó mới là người đánh xe."
+seoTitle: "Pháp Cú 222: Chận phẫn nộ như dừng xe đang lăn"
+description: "Pháp Cú 222: một vị Tỳ-kheo chặt cây làm tay đứa con của nữ thần cây bị thương; bà giơ tay định giết rồi kìm lại."
 pubDate: 2026-11-18T10:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

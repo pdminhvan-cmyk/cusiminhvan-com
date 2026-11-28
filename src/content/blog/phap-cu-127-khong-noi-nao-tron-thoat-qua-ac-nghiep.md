@@ -1,6 +1,6 @@
 ---
 title: "Không nơi nào trốn thoát quả ác nghiệp (Pháp Cú 127)"
-description: "Pháp Cú 127 và tích truyện ba nhóm tỳ-kheo chứng kiến ba cảnh nghiệp báo — con quạ cháy, thiếu phụ chìm biển, bảy vị kẹt trong động đá: không chỗ nào trốn được quả ác đã gieo."
+description: "Pháp Cú 127 và tích ba cảnh nghiệp báo — con quạ cháy, thiếu phụ chìm biển, bảy vị kẹt trong động: không chỗ nào trốn được quả ác đã gieo."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

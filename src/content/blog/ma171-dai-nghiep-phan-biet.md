@@ -1,5 +1,6 @@
 ---
 title: "MA171 - Kinh Phân Biệt Đại Nghiệp (Trung A-hàm 171, tương đương MN136)"
+seoTitle: "MA171 - Kinh Phân Biệt Đại Nghiệp (tương đương MN136)"
 description: "Bản Hán tương đương MN136: vì sao người ác có khi sinh thiên, người thiện có khi đọa? Bốn loại quả cho thấy nghiệp quả không phải điều mắt thấy liền tin được."
 pubDate: 2026-10-15T09:38:12.064Z
 updatedDate: 2026-10-17T14:09:00+07:00

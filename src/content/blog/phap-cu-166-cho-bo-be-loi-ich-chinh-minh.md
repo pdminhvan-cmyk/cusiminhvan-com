@@ -1,6 +1,6 @@
 ---
 title: "Chớ bỏ bê lợi ích chính mình (Pháp Cú 166)"
-description: "Pháp Cú 166 và Trưởng lão Attadattha — khi Phật báo sắp nhập Niết-bàn, chúng Tăng quây quần bên Ngài, riêng ông lặng lẽ đi thiền để kịp chứng A-la-hán. Đừng vì lợi người mà quên lợi ích chân thật của mình."
+description: "Pháp Cú 166 và Trưởng lão Attadattha — khi Phật báo sắp nhập Niết-bàn, chúng Tăng quây quần bên Ngài, riêng ông lặng lẽ đi thiền để kịp chứng A-la-hán."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,5 +1,6 @@
 ---
 title: "Ý dẫn đầu các pháp — nghiệp thiện kéo an lạc theo (Pháp Cú 2)"
+seoTitle: "Pháp Cú 2: Ý dẫn đầu các pháp, an lạc theo sau"
 description: "Pháp Cú 2 và tích truyện Maṭṭhakuṇḍalī: chàng trai phút cuối khởi niệm tịnh tín với Đức Phật mà sinh thiên — ý thanh tịnh thì an lạc theo như bóng theo hình."
 pubDate: 2026-11-15T10:00:00-06:00
 category: "kinh-dien"

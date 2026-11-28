@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 24: Phẩm Diệu Âm Bồ-tát - Hiện nhiều thân để nói pháp cho từng người (T262)"
-description: "Phẩm Diệu Âm Bồ-tát Kinh Pháp Hoa: chớ khinh cõi Ta-bà; lời hỏi thăm chúng sanh dễ độ chăng; tam-muội hiện tất cả sắc thân, tùy người mà hiện thân nói pháp. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pali."
+seoTitle: "Pháp Hoa phẩm 24: Diệu Âm Bồ-tát hiện nhiều thân"
+description: "Phẩm Diệu Âm Bồ-tát Kinh Pháp Hoa: chớ khinh cõi Ta-bà; lời hỏi thăm chúng sanh dễ độ chăng; tam-muội hiện tất cả sắc thân, tùy người mà hiện thân nói pháp."
 pubDate: 2026-11-26T13:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

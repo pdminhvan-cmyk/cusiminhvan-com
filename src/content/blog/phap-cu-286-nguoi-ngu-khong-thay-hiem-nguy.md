@@ -1,6 +1,6 @@
 ---
 title: "Người ngu không thấy hiểm nguy (Pháp Cú 286)"
-description: "Pháp Cú 286: phú thương Mahādhana định ở lại cả năm để bán vải mà không biết mình chỉ còn bảy ngày; Đức Phật dạy người ngu tính chuyện mùa mưa, mùa đông, mùa hạ mà không thấy hiểm nguy."
+description: "Pháp Cú 286: phú thương Mahādhana định ở lại cả năm bán vải mà không biết chỉ còn bảy ngày; người ngu tính chuyện mùa mưa, mùa hạ mà không thấy hiểm nguy."
 pubDate: 2026-11-18T10:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

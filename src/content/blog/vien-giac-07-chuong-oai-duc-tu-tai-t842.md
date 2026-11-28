@@ -1,6 +1,7 @@
 ---
 title: "Kinh Viên Giác chương 7: Oai Đức Tự Tại - Ba pháp tu Chỉ, Quán, Thiền-na (T842)"
-description: "Chương Oai Đức Tự Tại Kinh Viên Giác: thành lớn có bốn cửa, phương tiện vô lượng nhưng gom về ba: Xa-ma-tha (chỉ, như gương), Tam-ma-bát-đề (quán, như mầm), Thiền-na (tịch diệt, như tiếng chuông). Hán CBETA T842, bản dịch HT. Thích Thanh Từ, đối chiếu kinh Pali."
+seoTitle: "Viên Giác chương 7 Oai Đức Tự Tại: Chỉ, Quán, Thiền-na"
+description: "Chương Oai Đức Tự Tại Kinh Viên Giác: phương tiện vô lượng gom về ba: Xa-ma-tha (như gương), Tam-ma-bát-đề (như mầm), Thiền-na (như tiếng chuông)."
 pubDate: 2026-11-26T15:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

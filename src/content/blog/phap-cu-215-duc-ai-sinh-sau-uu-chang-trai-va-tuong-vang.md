@@ -1,6 +1,7 @@
 ---
 title: "Dục ái sinh sầu ưu - chàng trai và pho tượng vàng (Pháp Cú 215)"
-description: "Pháp Cú 215: Anitthigandha chỉ chịu cưới cô gái đẹp như tượng vàng; tìm được rồi thì cô mất trên đường về, chàng sầu như núi đè; Đức Phật dạy dục ái sinh sầu ưu."
+seoTitle: "Pháp Cú 215: Dục ái sinh sầu ưu, chàng trai và tượng vàng"
+description: "Pháp Cú 215: Anitthigandha chỉ chịu cưới cô gái đẹp như tượng vàng, cô mất trên đường về, chàng sầu như núi đè; Đức Phật dạy dục ái sinh sầu ưu."
 pubDate: 2026-11-18T08:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

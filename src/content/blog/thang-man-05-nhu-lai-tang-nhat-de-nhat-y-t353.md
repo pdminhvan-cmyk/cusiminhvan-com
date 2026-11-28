@@ -1,6 +1,7 @@
 ---
 title: "Kinh Thắng Man phần 5: Như Lai tạng, một đế và một chỗ nương (T353)"
-description: "Thắng Man nói về Như Lai tạng: pháp thân chưa lìa phiền não gọi là Như Lai tạng; không và bất không Như Lai tạng; diệt đế là đế duy nhất thường trụ; bốn điên đảo và chánh kiến; sanh tử nương Như Lai tạng. Hán CBETA T353, bản dịch HT. Thích Đức Niệm, đối chiếu kinh Pali về tâm sáng chói (AN 1.51-52)."
+seoTitle: "Kinh Thắng Man phần 5: Như Lai tạng, một đế và một chỗ nương"
+description: "Kinh Thắng Man về Như Lai tạng: pháp thân chưa lìa phiền não, không và bất không Như Lai tạng, diệt đế là đế duy nhất thường trụ. Bản HT. Thích Đức Niệm."
 pubDate: 2026-11-26T15:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

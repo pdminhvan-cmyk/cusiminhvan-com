@@ -1,6 +1,6 @@
 ---
 title: "Độc thân thiền trong rừng (Pháp Cú 395)"
-description: "Pháp Cú 395: Tỳ-kheo ni Kisā Gotamī đến viếng Đức Phật, thấy trời Đế Thích liền quay lui; Đức Phật giới thiệu bà là người hạnh đầu-đà bậc nhất và nói kệ về người mặc áo đống rác, thiền một mình trong rừng."
+description: "Pháp Cú 395: Đức Phật giới thiệu Tỳ-kheo ni Kisā Gotamī bậc nhất hạnh đầu-đà, nói kệ về người mặc áo đống rác, gầy gò, thiền một mình trong rừng."
 pubDate: 2026-11-18T19:08:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

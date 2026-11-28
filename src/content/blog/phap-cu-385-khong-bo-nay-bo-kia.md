@@ -1,6 +1,6 @@
 ---
 title: "Không bờ này, bờ kia (Pháp Cú 385)"
-description: "Pháp Cú 385: Ma vương giả dạng đến hỏi Đức Phật “bờ bên kia” là gì; Ngài nhận ra và dạy chỉ người thoát khỏi tham dục mới đạt đến đó - người không bờ này, bờ kia, lìa khổ, không trói buộc."
+description: "Pháp Cú 385: Ma vương giả dạng hỏi “bờ bên kia” là gì; Đức Phật dạy người không bờ này, bờ kia, lìa khổ, không trói buộc mới là Bà-la-môn."
 pubDate: 2026-11-18T18:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

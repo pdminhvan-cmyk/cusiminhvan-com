@@ -1,6 +1,6 @@
 ---
 title: "Hãy giữ ba nghiệp tịnh (Pháp Cú 281)"
-description: "Pháp Cú 281: Tôn giả Mục-kiền-liên mỉm cười khi thấy con ngạ quỷ đầu heo - kiếp trước là vị giảng sư chia rẽ hai huynh đệ. Đức Phật dạy giữ lời nói, ý và thân trong sạch, ấy là con đường bậc thánh dạy."
+description: "Pháp Cú 281: Tôn giả Mục-kiền-liên mỉm cười khi thấy con ngạ quỷ đầu heo - kiếp trước là vị giảng sư chia rẽ hai huynh đệ."
 pubDate: 2026-11-18T11:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

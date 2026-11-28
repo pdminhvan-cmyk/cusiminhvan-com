@@ -1,6 +1,7 @@
 ---
 title: "Kinh Viên Giác chương 9: Tịnh Chư Nghiệp Chướng - Bốn tướng ngã, nhân, chúng sanh, thọ mạng (T842)"
-description: "Chương Tịnh Chư Nghiệp Chướng Kinh Viên Giác: tánh giác vốn sạch sao lại nhiễm? Vì chấp bốn tướng ngã, nhân, chúng sanh, thọ mạng, vi tế đến cả cái chứng, cái ngộ; nhận giặc làm con; nói bệnh làm pháp. Hán CBETA T842, bản dịch HT. Thích Thanh Từ, đối chiếu kinh Pali."
+seoTitle: "Viên Giác chương 9 Tịnh Chư Nghiệp Chướng: Bốn tướng"
+description: "Chương Tịnh Chư Nghiệp Chướng Kinh Viên Giác: tánh giác vốn sạch sao lại nhiễm? Vì chấp bốn tướng ngã, nhân, chúng sinh, thọ mạng, vi tế đến cả cái chứng."
 pubDate: 2026-11-26T15:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

@@ -1,6 +1,7 @@
 ---
 title: "Kinh Kim Cang Bát-nhã (T235) - Bài 2: Chiếc bè và tâm không chỗ trụ"
-description: "Kinh Kim Cang phần 6–10 (bản Cưu-ma-la-thập): lòng tin đời sau, pháp như chiếc bè, không có pháp cố định để đắc, bốn quả Thanh văn không tự cho mình đắc, và câu 'ưng vô sở trụ nhi sinh kỳ tâm'. Hán CBETA, bản dịch HT. Thích Trí Tịnh và giải thích."
+seoTitle: "Kinh Kim Cang Bát-nhã - Bài 2: Chiếc bè và tâm không chỗ trụ"
+description: "Kinh Kim Cang phần 6–10: lòng tin đời sau, pháp như chiếc bè, không có pháp cố định để đắc, và câu “ưng vô sở trụ nhi sinh kỳ tâm”. Bản HT. Trí Tịnh."
 pubDate: 2026-11-26T04:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

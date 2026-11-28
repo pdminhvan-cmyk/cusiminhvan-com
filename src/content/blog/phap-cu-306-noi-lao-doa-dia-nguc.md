@@ -1,6 +1,6 @@
 ---
 title: "Nói láo đọa địa ngục (Pháp Cú 306)"
-description: "Pháp Cú 306: các ngoại đạo dùng nữ du sĩ Sundarī để vu khống Đức Phật rồi thuê người giết nàng; Ngài dạy kẻ nói láo và kẻ làm mà nói không làm, cả hai chết đi đều đọa địa ngục như nhau."
+description: "Pháp Cú 306: ngoại đạo dùng nữ du sĩ Sundarī vu khống Đức Phật rồi giết nàng; kẻ nói láo và kẻ làm mà nói không làm, chết đi đều đọa địa ngục."
 pubDate: 2026-11-18T11:50:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

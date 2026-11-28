@@ -1,5 +1,6 @@
 ---
 title: "Bậc Giác Ngộ vô dấu vết, ma không thể dẫn đi (Pháp Cú 179-180)"
+seoTitle: "Pháp Cú 179-180: Bậc Giác Ngộ vô dấu vết"
 description: "Pháp Cú 179-180 và tích ba con gái Ma vương cám dỗ Đức Phật bất thành: bậc đã dứt sạch tham ái, không để lại dấu vết — thì lấy dấu nào mà dẫn Ngài đi?"
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"

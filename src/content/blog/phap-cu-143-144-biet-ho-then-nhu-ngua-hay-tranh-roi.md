@@ -1,6 +1,7 @@
 ---
 title: "Biết hổ thẹn, tự chế như ngựa hiền tránh roi (Pháp Cú 143-144)"
-description: "Pháp Cú 143-144 và chuyện Trưởng lão Pilotika — người khoác lại tấm giẻ rách cũ để tự nhắc mình xấu hổ, rồi nhờ chính nỗi hổ thẹn ấy mà tự điều phục, chứng A-la-hán."
+seoTitle: "Pháp Cú 143-144: Biết hổ thẹn như ngựa hiền tránh roi"
+description: "Pháp Cú 143–144 và chuyện Trưởng lão Pilotika khoác lại tấm giẻ rách cũ để tự nhắc mình hổ thẹn, nhờ đó tự điều phục mà chứng A-la-hán."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

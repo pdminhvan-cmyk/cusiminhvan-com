@@ -1,6 +1,6 @@
 ---
 title: "Kẻ ngu bị nghiệp mình thiêu đốt như lửa (Pháp Cú 136)"
-description: "Pháp Cú 136 và tích truyện ngạ quỷ mình trăn Mục-kiền-liên thấy trên núi Linh Thứu: kẻ ngu làm ác mà không tự biết, để rồi chính nghiệp của mình thiêu đốt mình như lửa."
+description: "Pháp Cú 136 và tích ngạ quỷ mình trăn trên núi Linh Thứu: kẻ ngu làm ác mà không tự biết, rồi chính nghiệp của mình thiêu đốt mình như lửa."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

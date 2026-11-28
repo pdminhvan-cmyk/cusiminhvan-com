@@ -1,5 +1,6 @@
 ---
 title: "MA67 - Kinh Đại Thiên Nại Lâm (Trung A-hàm 67, tương đương MN83)"
+seoTitle: "MA67 - Kinh Đại Thiên Nại Lâm (tương đương MN83)"
 description: "Vua Đại Thiên — Chuyển luân vương đủ bảy báu — thấy sợi tóc bạc đầu liền coi là thiên sứ mà xuất gia; cuối kinh, Phật tiết lộ chính Ngài là vua ấy."
 pubDate: 2026-11-02T00:30:00+07:00
 category: "kinh-dien"

@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 28: Phẩm Phổ Hiền Bồ-tát Khuyến Phát - Bốn pháp và hạnh Phổ Hiền (T262)"
-description: "Phẩm Phổ Hiền Bồ-tát Khuyến Phát, phẩm cuối Kinh Pháp Hoa: bốn pháp để được kinh sau khi Phật diệt độ; voi trắng sáu ngà hiện đến người tụng kinh; người tu hạnh Phổ Hiền ít muốn biết đủ, không bị ba độc não hại. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pali."
+seoTitle: "Pháp Hoa phẩm 28: Phổ Hiền Bồ-tát Khuyến Phát"
+description: "Phẩm Phổ Hiền Khuyến Phát, phẩm cuối Kinh Pháp Hoa: bốn pháp để được kinh sau Phật diệt độ; voi trắng sáu ngà hiện đến người tụng kinh."
 pubDate: 2026-11-26T14:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

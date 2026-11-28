@@ -1,6 +1,7 @@
 ---
 title: "Kinh Địa Tạng phần 6: Xưng danh hiệu Phật và công đức bố thí (T412)"
-description: "Phẩm 9 và 10 Kinh Địa Tạng: nhớ danh hiệu chư Phật quá khứ, lời dặn bên người lâm chung; so sánh công đức bố thí cho người nghèo, người bệnh, người tàn tật và hồi hướng pháp giới. Đọc theo niệm Phật như niệm ân đức và bố thí ba-la-mật. Hán CBETA T412, bản dịch HT. Thích Trí Tịnh."
+seoTitle: "Kinh Địa Tạng phần 6: Xưng danh hiệu Phật và công đức bố thí"
+description: "Phẩm 9–10 Kinh Địa Tạng: nhớ danh hiệu chư Phật quá khứ, lời dặn bên người lâm chung, công đức bố thí cho người nghèo, bệnh, tàn tật và hồi hướng."
 pubDate: 2026-11-26T16:50:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

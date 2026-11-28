@@ -1,5 +1,6 @@
 ---
 title: "MA166 - Kinh Thích Trung Thiền Thất Tôn (Trung A-hàm 166, tương đương MN134)"
+seoTitle: "MA166 - Kinh Thích Trung Thiền Thất Tôn (tương đương MN134)"
 description: "Một thiên thần làm tướng quân cõi trời chỉ thuộc bài kệ mà quên mất nghĩa, nhờ vậy Tôn giả Lô-di-cường-kỳ tìm về hỏi Phật bài kệ Bạt-địa-la-đế."
 pubDate: 2026-11-07T09:00:00+07:00
 category: "kinh-dien"

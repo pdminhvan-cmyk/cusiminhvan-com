@@ -1,6 +1,6 @@
 ---
 title: "Nói lên lời ôn hòa (Pháp Cú 408)"
-description: "Pháp Cú 408: Tôn giả Pilindavaccha quen gọi người khác bằng lời lẽ thô lỗ; Đức Phật cho biết đó chỉ do sức mạnh tập khí qua năm trăm kiếp sinh trong nhà Bà-la-môn, chứ không phải lòng hận ghét, rồi dạy về lời ôn hòa, chân thật."
+description: "Pháp Cú 408: Tôn giả Pilindavaccha quen gọi người bằng lời thô do tập khí năm trăm kiếp, không phải hận ghét; Đức Phật dạy về lời ôn hòa, chân thật."
 pubDate: 2026-11-18T20:34:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

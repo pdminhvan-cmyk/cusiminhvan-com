@@ -1,6 +1,6 @@
 ---
 title: "Bỏ lạc nhỏ, thấy lạc lớn (Pháp Cú 290)"
-description: "Pháp Cú 290: cuộc cung nghinh Đức Phật hai bờ sông Hằng bắt nguồn từ việc nhỏ thuở xưa, nhổ cỏ, rải cát quanh tháp một vị Độc Giác; bậc trí bỏ lạc nhỏ vì thấy lạc lớn hơn."
+description: "Pháp Cú 290: cuộc cung nghinh Đức Phật bên sông Hằng bắt nguồn từ việc nhỏ quét tháp Độc Giác thuở xưa; bậc trí bỏ lạc nhỏ vì thấy lạc lớn hơn."
 pubDate: 2026-11-18T11:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

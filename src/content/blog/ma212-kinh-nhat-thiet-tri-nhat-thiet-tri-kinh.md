@@ -1,5 +1,6 @@
 ---
 title: "MA212 - Kinh Nhất Thiết Trí (Trung A-hàm 212, tương đương MN90)"
+seoTitle: "MA212 - Kinh Nhất Thiết Trí (tương đương MN90)"
 description: "Vua Ba-tư-nặc mang bảy câu hỏi đến Phật — toàn tri, bốn chủng tộc, chư Thiên, Phạm thiên — rồi tôn giả A-nan bẻ gãy một viên tướng bằng chuyện trời Đao Lợi."
 pubDate: 2026-11-02T09:00:00+07:00
 category: "kinh-dien"

@@ -1,6 +1,6 @@
 ---
 title: "Như đất, như hồ không bùn — hết luân hồi (Pháp Cú 95)"
-description: "Pháp Cú 95 và chuyện Tôn giả Xá-lợi-phất bị vu oan là đã đánh người: một lời cáo gian chạm vào Ngài mà tâm không gợn sân, như đất nhận cả sạch lẫn dơ, như hồ lặng không bùn."
+description: "Pháp Cú 95 và Xá-lợi-phất bị vu oan đánh người: tâm Ngài không gợn sân, như đất nhận cả sạch lẫn dơ, như hồ lặng không bùn."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

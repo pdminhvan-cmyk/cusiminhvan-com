@@ -1,6 +1,6 @@
 ---
 title: "Kinh Thắng Man phần 4: Nhất thừa và quy y rốt ráo (T353)"
-description: "Thắng Man nói ba thừa quy về một thừa, Nhất thừa là pháp thân, Như Lai là chỗ quy y thường trụ, và thánh đế là điều Như Lai tự giác ngộ rồi mở bày cho thế gian. Hán CBETA T353, bản dịch HT. Thích Đức Niệm, đối chiếu kinh Pali về quy y và Tứ đế."
+description: "Thắng Man nói ba thừa quy về một thừa, Nhất thừa là pháp thân, Như Lai là chỗ quy y thường trụ, và thánh đế là điều Như Lai tự giác ngộ rồi mở bày cho thế gian."
 pubDate: 2026-11-26T15:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

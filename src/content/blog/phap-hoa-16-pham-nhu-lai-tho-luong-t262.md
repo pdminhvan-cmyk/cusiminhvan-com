@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 16: Phẩm Như Lai Thọ Lượng - Lương y và những người con uống lầm thuốc độc (T262)"
-description: "Phẩm Như Lai Thọ Lượng Kinh Pháp Hoa: Đức Phật thành đạo từ vô lượng kiếp; thí dụ lương y giả báo tin chết để các con tỉnh ngộ chịu uống thuốc. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pali."
+seoTitle: "Pháp Hoa phẩm 16 Như Lai Thọ Lượng: Lương y và các con"
+description: "Phẩm Như Lai Thọ Lượng Kinh Pháp Hoa: Đức Phật thành đạo từ vô lượng kiếp; thí dụ lương y giả báo tin chết để các con tỉnh ngộ chịu uống thuốc."
 pubDate: 2026-11-26T12:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

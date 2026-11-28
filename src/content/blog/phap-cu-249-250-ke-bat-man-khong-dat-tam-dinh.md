@@ -1,6 +1,7 @@
 ---
 title: "Kẻ bất mãn người khác được ăn uống không đạt tâm định (Pháp Cú 249-250)"
-description: "Pháp Cú 249-250: chú Sa-di Tissa chê bai mọi phẩm vật cúng dường mà lại khoe khoang bà con mình; Đức Phật dạy người ta bố thí tùy tín tâm, ai bất mãn chuyện người khác được ăn uống thì ngày đêm không đạt tâm định."
+seoTitle: "Pháp Cú 249-250: Bất mãn người khác thì không định tâm"
+description: "Pháp Cú 249–250: Sa-di Tissa chê mọi phẩm vật cúng dường; Đức Phật dạy người bố thí tùy tín tâm, ai bất mãn chuyện người khác được ăn thì không đạt định."
 pubDate: 2026-11-18T11:15:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

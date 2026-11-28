@@ -1,6 +1,7 @@
 ---
 title: "Nhẫn nhục tối thượng và giáo giới chung của chư Phật (Pháp Cú 184-185)"
-description: "Pháp Cú 184-185 và câu hỏi của Tôn giả A-nan: nhẫn nhục là khổ hạnh tối thượng, Niết-bàn là tối thượng, và nếp sống chế ngự làm nên giáo giới chung của chư Phật."
+seoTitle: "Pháp Cú 184-185: Nhẫn nhục tối thượng, giáo giới chư Phật"
+description: "Pháp Cú 184–185 và câu hỏi của A-nan: nhẫn nhục là khổ hạnh tối thượng, Niết-bàn là tối thượng, nếp sống chế ngự là giáo giới chung của chư Phật."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

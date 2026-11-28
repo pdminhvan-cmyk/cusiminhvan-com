@@ -1,6 +1,6 @@
 ---
 title: "Bạc đầu chưa phải là trưởng lão (Pháp Cú 260-261)"
-description: "Pháp Cú 260-261: ba mươi vị tỳ-kheo tưởng Tôn giả Lakuṇṭaka Bhaddiya là sa-di vì dáng nhỏ; Đức Phật dạy tuổi cao tóc bạc chưa làm nên trưởng lão, chân thật và không cấu uế mới xứng danh."
+description: "Pháp Cú 260–261: tỳ-kheo tưởng Tôn giả Lakuṇṭaka Bhaddiya là sa-di vì dáng nhỏ; tuổi cao tóc bạc chưa làm nên trưởng lão, chân thật không cấu uế mới xứng."
 pubDate: 2026-11-18T10:05:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,5 +1,6 @@
 ---
 title: "Hái hoa dục lạc chưa thỏa, đã bị Thần chết chế ngự (Pháp Cú 48)"
+seoTitle: "Pháp Cú 48: Hái hoa dục lạc chưa thỏa đã chết"
 description: "Pháp Cú 48 và tích truyện nàng Patipūjikā — người mải hái hoa cõi trời, một kiếp người chỉ bằng một buổi; các dục chưa thỏa thì Thần chết đã mang đi."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"

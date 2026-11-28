@@ -1,6 +1,6 @@
 ---
 title: "Không đáng hổ lại hổ (Pháp Cú 316-317)"
-description: "Pháp Cú 316-317: các tỳ-kheo bàn về lối che thân của phái Ni-kiền-tử; Đức Phật dạy hổ thẹn và sợ hãi đặt sai chỗ là do chấp nhận tà kiến, khiến chúng sanh đi vào ác thú."
+description: "Pháp Cú 316–317: tỳ-kheo bàn về lối che thân của phái Ni-kiền-tử; hổ thẹn và sợ hãi đặt sai chỗ là do tà kiến, khiến chúng sinh đi vào ác thú."
 pubDate: 2026-11-18T12:35:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

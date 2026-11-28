@@ -1,6 +1,6 @@
 ---
 title: "Gặp bậc trí chỉ lỗi như chỉ cho kho báu (Pháp Cú 76)"
-description: "Pháp Cú 76 và tích truyện Tôn giả Rādha — người Bà-la-môn nghèo khiêm hạ nghe lời chỉ lỗi mà đắc A-la-hán: vì sao nên thân cận bậc trí chịu khó vạch lỗi cho mình."
+description: "Pháp Cú 76 và tích Tôn giả Rādha khiêm hạ nghe chỉ lỗi mà đắc A-la-hán: vì sao nên thân cận bậc trí chịu khó vạch lỗi cho mình như chỉ kho báu."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

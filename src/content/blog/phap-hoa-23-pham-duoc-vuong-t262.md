@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 23: Phẩm Dược Vương Bồ-tát Bổn Sự - Pháp cúng dường và cách đọc chuyện đốt thân (T262)"
-description: "Phẩm Dược Vương Bồ-tát Bổn Sự Kinh Pháp Hoa: chuyện Nhất Thiết Chúng Sanh Hỷ Kiến đốt thân cúng dường, pháp cúng dường là thí bậc nhất, kinh như thuyền qua sông. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pali."
+seoTitle: "Pháp Hoa phẩm 23: Dược Vương Bồ-tát Bổn Sự"
+description: "Phẩm Dược Vương Bồ-tát Bổn Sự Kinh Pháp Hoa: chuyện Hỷ Kiến đốt thân cúng dường, pháp cúng dường là thí bậc nhất, kinh như thuyền qua sông."
 pubDate: 2026-11-26T13:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

@@ -1,6 +1,6 @@
 ---
 title: "Tự mình là nơi nương tựa của mình (Pháp Cú 160)"
-description: "Pháp Cú 160 và chuyện mẹ con Trưởng lão Kumārakassapa: suốt mười hai năm người mẹ khóc nhớ con, cho đến khi mỗi người tự điều phục mình mà đắc đạo — nơi nương tựa thật sự nằm ở chính mình."
+description: "Pháp Cú 160 và chuyện mẹ con Trưởng lão Kumārakassapa: mười hai năm mẹ khóc nhớ con, đến khi mỗi người tự điều phục mà đắc đạo — tự mình là chỗ nương."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

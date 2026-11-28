@@ -1,6 +1,6 @@
 ---
 title: "Người tín tâm, đến đâu cũng được kính (Pháp Cú 303)"
-description: "Pháp Cú 303: cư sĩ Citta được trọng vọng không chỉ khi đến hầu Phật; Đức Phật dạy người có tín tâm, đủ giới hạnh, danh xưng và tài sản thì đến chỗ nào cũng được cung kính."
+description: "Pháp Cú 303: cư sĩ Citta được trọng vọng ở mọi nơi; Đức Phật dạy người có tín tâm, đủ giới hạnh, danh xưng và tài sản thì đến đâu cũng được cung kính."
 pubDate: 2026-11-18T11:35:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

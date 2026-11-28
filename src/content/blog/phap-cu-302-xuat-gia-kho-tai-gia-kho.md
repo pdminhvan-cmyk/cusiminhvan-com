@@ -1,6 +1,6 @@
 ---
 title: "Xuất gia khó, tại gia cũng khó (Pháp Cú 302)"
-description: "Pháp Cú 302: vị tỳ-kheo vốn là hoàng tử Bạt-kỳ buồn tủi trong rừng đêm hội Tỳ-xá-ly; Đức Phật chỉ ra năm nỗi khổ: xuất gia khó, tại gia khó, sống chung người không hợp, trôi lăn luân hồi."
+description: "Pháp Cú 302: tỳ-kheo vốn là hoàng tử Bạt-kỳ buồn tủi đêm hội Tỳ-xá-ly; Đức Phật chỉ năm nỗi khổ: xuất gia khó, tại gia khó, sống chung không hợp, luân hồi."
 pubDate: 2026-11-18T11:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

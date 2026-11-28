@@ -1,5 +1,6 @@
 ---
 title: "MA179 - Kinh Ngũ Chi Vật Chủ (Trung A-hàm 179, tương đương MN78)"
+seoTitle: "MA179 - Kinh Ngũ Chi Vật Chủ (tương đương MN78)"
 description: "Du sĩ Văn-kì Tử bảo ai không làm bốn điều ác đã là bậc Sa-môn tối thượng. Đức Phật bác: vậy trẻ sơ sanh nằm ngửa cũng thế — rồi chỉ mười chi mới đủ."
 pubDate: 2026-11-01T09:00:00+07:00
 category: "kinh-dien"

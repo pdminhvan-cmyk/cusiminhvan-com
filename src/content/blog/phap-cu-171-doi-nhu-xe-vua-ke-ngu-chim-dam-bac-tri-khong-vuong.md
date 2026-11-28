@@ -1,6 +1,7 @@
 ---
 title: "Đời như cỗ xe vua: kẻ ngu chìm đắm, bậc trí không vướng (Pháp Cú 171)"
-description: "Pháp Cú 171 và tích truyện hoàng tử Vô Úy mất nàng vũ nữ yêu quý: thế gian lộng lẫy như xe vua, kẻ ngu chìm trong đó, còn người trí nhìn thấu nên không vướng mắc."
+seoTitle: "Pháp Cú 171: Đời như cỗ xe vua, bậc trí không vướng"
+description: "Pháp Cú 171 và tích hoàng tử Vô Úy mất nàng vũ nữ: thế gian lộng lẫy như xe vua, kẻ ngu chìm trong đó, người trí nhìn thấu nên không vướng mắc."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

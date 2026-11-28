@@ -1,6 +1,7 @@
 ---
 title: "Nhờ không phóng dật, chàng Magha thành Thiên chủ Đế Thích (Pháp Cú 30)"
-description: "Pháp Cú 30 và chàng Magha: nhờ siêng năng dọn đất, bắc cầu, dựng nhà nghỉ và giữ tâm từ mà không phóng dật, chàng sinh làm Thiên chủ Đế Thích — không phóng dật được khen, phóng dật thường bị trách."
+seoTitle: "Pháp Cú 30: Magha thành Đế Thích nhờ không phóng dật"
+description: "Pháp Cú 30 và chàng Magha: siêng dọn đất, bắc cầu, giữ tâm từ mà sinh làm Đế Thích — không phóng dật được khen, phóng dật thường bị chê trách."
 pubDate: 2026-11-15T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

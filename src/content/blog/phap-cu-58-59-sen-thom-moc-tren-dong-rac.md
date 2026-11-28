@@ -1,6 +1,6 @@
 ---
 title: "Hoa sen thơm mọc trên đống rác (Pháp Cú 58-59)"
-description: "Pháp Cú 58-59 và tích truyện Sirigutta — Garahadinna: hai người bạn, hai lần đào hố hại nhau, và đoá sen nở giữa hầm than đỏ, soi tỏ lời kệ về người đệ tử Phật sáng ngời giữa đám phàm phu mù loà."
+description: "Pháp Cú 58–59 và tích Sirigutta, Garahadinna đào hố hại nhau, đóa sen nở giữa hầm than: đệ tử Phật sáng ngời giữa đám phàm phu mù lòa."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

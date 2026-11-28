@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 20: Phẩm Thường Bất Khinh Bồ-tát - Không dám khinh ai, vì ai cũng sẽ thành Phật (T262)"
-description: "Phẩm Thường Bất Khinh Bồ-tát Kinh Pháp Hoa: vị tỳ-kheo lễ lạy mọi người, bị mắng chửi đánh đập vẫn không giận, chính là tiền thân Đức Phật Thích-ca. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pali."
+seoTitle: "Pháp Hoa phẩm 20: Thường Bất Khinh, không dám khinh ai"
+description: "Phẩm Thường Bất Khinh Bồ-tát Kinh Pháp Hoa: vị tỳ-kheo lễ lạy mọi người, bị mắng chửi đánh đập vẫn không giận, chính là tiền thân Đức Phật Thích-ca."
 pubDate: 2026-11-26T12:50:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

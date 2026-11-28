@@ -1,5 +1,6 @@
 ---
 title: "MA194 - Kinh Bạt-đà-hòa-lợi (Trung A-hàm 194, tương đương MN65)"
+seoTitle: "MA194 - Kinh Bạt-đà-hòa-lợi (tương đương MN65)"
 description: "Không giữ nổi giới ăn một bữa, Tôn giả Bạt-đà-hòa-lợi trốn mặt Đức Phật trọn một mùa mưa; lời sám hối muộn mở ra bài giảng về thấy lỗi, chế giới và lương mã."
 pubDate: 2026-11-01T09:00:00+07:00
 category: "kinh-dien"

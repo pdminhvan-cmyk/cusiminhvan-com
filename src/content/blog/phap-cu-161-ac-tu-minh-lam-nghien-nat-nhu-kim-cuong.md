@@ -1,6 +1,6 @@
 ---
 title: "Điều ác tự mình làm, nghiền nát như kim cương (Pháp Cú 161)"
-description: "Pháp Cú 161 và tích truyện cư sĩ Mahākāla — người giữ bát quan trai bị vu oan đánh chết: nghiệp ác do chính mình tạo, tự mình sinh, nghiền nát kẻ ngu như kim cương nghiền viên ngọc."
+description: "Pháp Cú 161 và tích cư sĩ Mahākāla giữ bát quan trai bị vu oan đánh chết: nghiệp ác tự mình tạo nghiền nát kẻ ngu như kim cương nghiền ngọc."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

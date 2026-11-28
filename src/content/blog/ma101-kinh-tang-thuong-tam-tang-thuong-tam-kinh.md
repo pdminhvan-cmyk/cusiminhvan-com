@@ -1,5 +1,6 @@
 ---
 title: "MA101 - Kinh Tăng Thượng Tâm (Trung A-hàm 101, tương đương MN20)"
+seoTitle: "MA101 - Kinh Tăng Thượng Tâm (tương đương MN20)"
 description: "Ý nghĩ xấu cứ trồi lên khi hành thiền? Trung A-hàm 101 dạy năm tướng đối trị dùng lần lượt — từ đổi đối tượng, quán xác chết, đến nghiến răng nhiếp phục tâm."
 pubDate: 2026-10-31T09:00:00+07:00
 category: "kinh-dien"

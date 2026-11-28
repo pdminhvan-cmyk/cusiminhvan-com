@@ -1,6 +1,6 @@
 ---
 title: "Vô minh là vết nhơ tối thượng (Pháp Cú 242-243)"
-description: "Pháp Cú 242-243: một thanh niên quý tộc xấu hổ vì vợ ngoại tình, lâu không dám đến hầu Phật; Đức Phật dạy tà hạnh, xan tham, ác pháp đều là vết nhơ, nhưng vô minh là vết nhơ tối thượng."
+description: "Pháp Cú 242–243: thanh niên xấu hổ vì vợ ngoại tình; Đức Phật dạy tà hạnh, xan tham đều là vết nhơ, nhưng vô minh là vết nhơ tối thượng."
 pubDate: 2026-11-18T11:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

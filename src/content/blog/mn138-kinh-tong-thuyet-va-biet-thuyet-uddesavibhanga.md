@@ -1,5 +1,6 @@
 ---
 title: "MN138 - Kinh Tổng Thuyết và Biệt Thuyết (Uddesavibhaṅga Sutta)"
+seoTitle: "MN138 - Kinh Tổng Thuyết và Biệt Thuyết (Uddesavibhaṅga)"
 description: "Đức Phật đọc một lời dạy vắn tắt về thức rồi vào tịnh thất; Tôn giả Mahākaccāna khai triển thành ba cặp quán, và chính Phật ấn chứng là đúng."
 pubDate: 2026-10-28T09:00:00+07:00
 category: "kinh-dien"

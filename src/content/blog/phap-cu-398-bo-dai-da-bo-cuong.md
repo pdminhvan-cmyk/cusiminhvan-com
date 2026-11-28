@@ -1,6 +1,6 @@
 ---
 title: "Bỏ đai da, bỏ cương (Pháp Cú 398)"
-description: "Pháp Cú 398: hai người Bà-la-môn thi sức kéo của hai con bò bên bờ sông Aciravatī, dây thừng đứt; Đức Phật dạy dây bên ngoài ai cũng cắt được, Sa-môn phải cắt dây giận dữ và tham dục bên trong."
+description: "Pháp Cú 398: hai Bà-la-môn thi sức kéo của bò, dây thừng đứt; dây bên ngoài ai cũng cắt được, Sa-môn phải cắt dây giận dữ và tham dục bên trong."
 pubDate: 2026-11-18T19:34:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

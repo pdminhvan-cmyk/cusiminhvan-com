@@ -1,6 +1,7 @@
 ---
 title: "Kinh Dược Sư phần 3: Bồ-tát Cứu Thoát, đèn tục mạng và mười hai Dược-xoa (T450)"
-description: "Phần cuối Kinh Dược Sư bản Huyền Trang: A-nan và niềm tin, Bồ-tát Cứu Thoát nói về phan đèn tục mạng, chín thứ chết oan, mười hai Dược-xoa đại tướng nguyện hộ trì, tên kinh. Đọc như lời dạy về chăm sóc, chánh tín và đời sống không buông lung. Hán CBETA T450, bản dịch HT. Thích Trí Quang."
+seoTitle: "Kinh Dược Sư phần 3: Bồ-tát Cứu Thoát và đèn tục mạng"
+description: "Phần cuối Kinh Dược Sư: Bồ-tát Cứu Thoát nói phan đèn tục mạng, chín thứ chết oan, mười hai Dược-xoa đại tướng hộ trì. Bản HT. Thích Trí Quang."
 pubDate: 2026-11-26T14:50:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

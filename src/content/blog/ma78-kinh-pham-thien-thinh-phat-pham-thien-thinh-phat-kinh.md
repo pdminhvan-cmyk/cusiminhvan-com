@@ -1,5 +1,6 @@
 ---
 title: "MA78 - Kinh Phạm Thiên Thỉnh Phật (Trung A-hàm 78, tương đương MN49)"
+seoTitle: "MA78 - Kinh Phạm Thiên Thỉnh Phật (tương đương MN49)"
 description: "Một Phạm thiên tin cõi mình là thường hằng, tối thượng. Đức Phật lên tận nơi vạch tà kiến, lột mặt Ma Ba-tuần giả dạng, rồi thắng luôn cuộc đấu ẩn thân."
 pubDate: 2026-11-01T05:30:00+07:00
 category: "kinh-dien"

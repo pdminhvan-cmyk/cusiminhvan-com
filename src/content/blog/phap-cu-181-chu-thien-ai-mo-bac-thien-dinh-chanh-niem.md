@@ -1,6 +1,7 @@
 ---
 title: "Chư thiên ái mộ bậc chuyên thiền định, chánh niệm (Pháp Cú 181)"
-description: "Pháp Cú 181 và tích Phật từ cung trời Đao Lợi hạ xuống Saṅkassa sau ba tháng thuyết Vi Diệu Pháp cho Phật mẫu: vì sao đến chư thiên cũng ngưỡng mộ bậc trí vui trong thiền định, an tịnh xuất ly."
+seoTitle: "Pháp Cú 181: Chư thiên ái mộ bậc thiền định, chánh niệm"
+description: "Pháp Cú 181 và tích Đức Phật từ cung trời Đao Lợi hạ xuống Saṅkassa: vì sao chư thiên cũng ngưỡng mộ bậc trí vui trong thiền định, an tịnh xuất ly."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,6 +1,6 @@
 ---
 title: "Tụng nhiều mà không hành như kẻ chăn bò (Pháp Cú 19-20)"
-description: "Pháp Cú 19-20 và tích truyện hai tỳ-kheo bạn: một vị thuộc làu Tam tạng mà phóng dật, một vị ít học mà hành trì đắc A-la-hán — tụng nhiều không hành thì như kẻ chăn bò đếm bò cho người."
+description: "Pháp Cú 19–20 và tích hai tỳ-kheo: một vị thuộc làu Tam tạng mà phóng dật, một vị ít học mà hành trì đắc quả — tụng nhiều không hành như chăn bò thuê."
 pubDate: 2026-11-15T10:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

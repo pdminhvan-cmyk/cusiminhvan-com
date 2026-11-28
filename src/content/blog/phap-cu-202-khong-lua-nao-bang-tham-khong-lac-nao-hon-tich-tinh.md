@@ -1,5 +1,6 @@
 ---
 title: "Không lửa nào bằng tham, không lạc nào hơn tịch tịnh (Pháp Cú 202)"
+seoTitle: "Pháp Cú 202: Không lửa nào bằng tham"
 description: "Pháp Cú 202 và chú rể động tâm giữa hôn lễ: Đức Phật che mắt chàng, rồi chỉ ra bốn thứ không gì sánh được — lửa tham, ác sân, khổ năm uẩn, lạc Niết-bàn."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"

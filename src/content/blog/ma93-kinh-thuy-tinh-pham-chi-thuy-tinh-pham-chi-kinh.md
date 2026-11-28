@@ -1,5 +1,6 @@
 ---
 title: "MA93 - Kinh Thủy Tịnh Phạm Chí (Trung A-hàm 93, tương đương MN7)"
+seoTitle: "MA93 - Kinh Thủy Tịnh Phạm Chí (tương đương MN7)"
 description: "Người Bà-la-môn tin tắm sông thiêng rửa sạch tội lỗi. Đức Phật vừa thành đạo bên sông Ni-liên-nhiên chỉ ra: chỉ gột rửa nội tâm mới sạch, chẳng phải nước."
 pubDate: 2026-10-31T09:30:00+07:00
 category: "kinh-dien"

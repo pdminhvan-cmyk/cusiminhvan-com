@@ -1,6 +1,7 @@
 ---
 title: "Kính lễ bậc trưởng thượng, bốn pháp tăng trưởng (Pháp Cú 109)"
-description: "Pháp Cú 109 và tích truyện cậu bé Āyuvaḍḍhana — đứa trẻ bị báo chỉ sống bảy ngày, được kéo dài mạng sống đến trăm hai mươi tuổi nhờ đảnh lễ Đức Phật và chúng Tăng."
+seoTitle: "Pháp Cú 109: Kính lễ bậc trưởng thượng, bốn pháp tăng"
+description: "Pháp Cú 109 và tích cậu bé Āyuvaḍḍhana: bị báo chỉ sống bảy ngày, được thêm mạng sống đến trăm hai mươi tuổi nhờ đảnh lễ Đức Phật và chúng Tăng."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

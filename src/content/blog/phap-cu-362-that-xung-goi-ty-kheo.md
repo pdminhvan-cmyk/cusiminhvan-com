@@ -1,6 +1,6 @@
 ---
 title: "Thật xứng gọi tỳ-kheo (Pháp Cú 362)"
-description: "Pháp Cú 362: một tỳ-kheo trẻ ném đá trúng mắt con chim bay qua sông Aciravatī; Đức Phật kể tiền thân vua xứ Kuru giữ năm giới và dạy người chế ngự tay chân, lời nói mới xứng gọi tỳ-kheo."
+description: "Pháp Cú 362: tỳ-kheo trẻ ném đá trúng mắt chim; Đức Phật kể tiền thân vua xứ Kuru giữ năm giới, dạy người chế ngự tay chân, lời nói mới xứng tỳ-kheo."
 pubDate: 2026-11-18T20:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

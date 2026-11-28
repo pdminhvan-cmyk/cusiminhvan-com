@@ -1,6 +1,6 @@
 ---
 title: "Ma vương không tìm ra dấu bậc giải thoát (Pháp Cú 57)"
-description: "Pháp Cú 57 và chuyện Tôn giả Godhika nhập Niết-bàn: Ma vương tung khói đen đi khắp các phương tìm thức tái sinh của ngài mà không thấy — vì người giới đức viên mãn, giải thoát nhờ chánh trí, không để lại dấu vết nào."
+description: "Pháp Cú 57 và Tôn giả Godhika nhập Niết-bàn: Ma vương tìm khắp nơi không thấy thức tái sinh — người giới đức, giải thoát nhờ chánh trí, không để dấu vết."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

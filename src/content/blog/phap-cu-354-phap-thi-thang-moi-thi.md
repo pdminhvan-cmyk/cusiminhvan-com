@@ -1,6 +1,6 @@
 ---
 title: "Pháp thí thắng mọi thí (Pháp Cú 354)"
-description: "Pháp Cú 354 và tích truyện Đế-thích hỏi pháp: bốn câu hỏi chư thiên tìm suốt mười hai năm không ai đáp, chỉ Đức Phật trả lời — pháp thí, pháp vị, pháp hỷ là hơn hết, và ái diệt thắng mọi khổ."
+description: "Pháp Cú 354: bốn câu hỏi chư thiên tìm mười hai năm không ai đáp, Đức Phật trả lời — pháp thí, pháp vị, pháp hỷ là hơn hết, ái diệt thắng mọi khổ."
 pubDate: 2026-11-15T10:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

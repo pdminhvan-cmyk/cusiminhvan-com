@@ -1,6 +1,7 @@
 ---
 title: "Kinh Duy-ma-cật phẩm 11: Phẩm Hạnh Bồ Tát - Không tận hữu vi, không trụ vô vi (T475)"
-description: "Phẩm Hạnh Bồ Tát Kinh Duy-ma-cật: mọi oai nghi của chư Phật đều là Phật sự; pháp môn tận và vô tận giải thoát: Bồ-tát không bỏ hữu vi, không trụ vô vi. Hán CBETA T475, bản dịch HT. Thích Duy Lực, đối chiếu kinh Pali."
+seoTitle: "Duy-ma-cật phẩm 11 Hạnh Bồ Tát: Không tận hữu vi"
+description: "Phẩm Hạnh Bồ Tát Kinh Duy-ma-cật: mọi oai nghi của chư Phật đều là Phật sự; pháp môn tận và vô tận giải thoát: Bồ-tát không bỏ hữu vi, không trụ vô vi."
 pubDate: 2026-11-26T14:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

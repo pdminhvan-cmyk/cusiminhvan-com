@@ -1,6 +1,6 @@
 ---
 title: "Tỳ-kheo trú từ bi (Pháp Cú 368-376)"
-description: "Pháp Cú 368-376: nhờ lòng mẹ Tôn giả Sona Kutikanna một mực nghe pháp, đảng cướp chín trăm người trả lại tài sản và xin xuất gia; Đức Phật nói chín bài kệ về từ bi, thiền và tuệ."
+description: "Pháp Cú 368–376: nhờ mẹ Tôn giả Sona một mực nghe pháp, chín trăm tên cướp trả của và xin xuất gia; Đức Phật nói chín bài kệ về từ bi, thiền và tuệ."
 pubDate: 2026-11-18T21:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

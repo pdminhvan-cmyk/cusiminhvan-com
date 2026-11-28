@@ -1,6 +1,6 @@
 ---
 title: "Chớ theo pháp hạ liệt, chớ nối dài luân hồi (Pháp Cú 167)"
-description: "Pháp Cú 167 và tích truyện vị tỳ-kheo trẻ ở nhà bà Visākhā: một nụ cười hướng về dục lạc cũng là pháp hạ liệt — chớ phóng dật, chớ theo tà kiến, đừng làm kẻ kéo dài thế gian."
+description: "Pháp Cú 167 và tích vị tỳ-kheo trẻ ở nhà bà Visākhā: một nụ cười hướng về dục lạc cũng là pháp hạ liệt — chớ phóng dật, chớ theo tà kiến."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

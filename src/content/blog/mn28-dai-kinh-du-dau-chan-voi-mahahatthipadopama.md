@@ -1,5 +1,6 @@
 ---
 title: "MN28 - Đại Kinh Ví Dụ Dấu Chân Voi (Mahāhatthipadopama Sutta)"
+seoTitle: "MN28 - Đại Kinh Ví Dụ Dấu Chân Voi (Mahāhatthipadopama)"
 description: "Tôn giả Xá-lợi-phất ví mọi thiện pháp như muôn dấu chân lọt trong dấu chân voi, rồi chẻ thân thành bốn đại, dạy giữ tâm bất động trước mắng chửi và đòn roi."
 pubDate: 2026-10-24T01:06:00+07:00
 category: "kinh-dien"

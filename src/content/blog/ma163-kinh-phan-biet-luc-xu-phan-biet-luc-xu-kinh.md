@@ -1,5 +1,6 @@
 ---
 title: "MA163 - Kinh Phân Biệt Lục Xứ (Trung A-hàm 163, tương đương MN137)"
+seoTitle: "MA163 - Kinh Phân Biệt Lục Xứ (tương đương MN137)"
 description: "Cùng một bài giảng về sáu xứ, vì sao bản Hán gọi là ‘ba mươi sáu đao kiếm’, thêm đề mục ‘vô lượng thuyết pháp’ và sắp ba niệm trụ khác hẳn bản Pāḷi?"
 pubDate: 2026-11-07T09:00:00+07:00
 category: "kinh-dien"

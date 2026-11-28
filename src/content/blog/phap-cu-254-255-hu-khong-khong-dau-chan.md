@@ -1,6 +1,6 @@
 ---
 title: "Hư không, không dấu chân (Pháp Cú 254-255)"
-description: "Pháp Cú 254-255: du sĩ Subhadda đến hỏi khi Đức Phật sắp nhập diệt ở Câu-thi-na; Ngài dạy hư không không dấu chân, ngoài đây không sa-môn, các hành không thường trú."
+description: "Pháp Cú 254–255: du sĩ Subhadda đến hỏi khi Đức Phật sắp nhập diệt; hư không không dấu chân, ngoài đây không sa-môn, các hành không thường trú."
 pubDate: 2026-11-18T12:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

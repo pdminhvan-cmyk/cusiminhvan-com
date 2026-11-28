@@ -1,6 +1,7 @@
 ---
 title: "Giữ thân, giữ lời, giữ ý - nhóm Lục quần tỳ-kheo (Pháp Cú 231-234)"
-description: "Pháp Cú 231-234: nhóm Lục quần tỳ-kheo mang guốc gỗ, cầm gậy đi lại ồn ào trên phiến đá. Đức Phật dạy tỳ-kheo phải giữ gìn thân, lời và ý; bậc trí khéo bảo vệ cả ba nghiệp."
+seoTitle: "Pháp Cú 231-234: Giữ thân, giữ lời, giữ ý"
+description: "Pháp Cú 231–234: nhóm Lục quần tỳ-kheo mang guốc gỗ đi lại ồn ào; Đức Phật dạy giữ gìn thân, lời và ý — bậc trí khéo bảo vệ cả ba nghiệp."
 pubDate: 2026-11-18T10:41:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

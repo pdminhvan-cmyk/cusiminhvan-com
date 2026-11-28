@@ -1,5 +1,6 @@
 ---
 title: "MN71 - Kinh Dạy Vacchagotta về Tam Minh (Tevijjavaccha Sutta)"
+seoTitle: "MN71 - Kinh Dạy Vacchagotta về Tam Minh (Tevijjavaccha)"
 description: "Vacchagotta nghe đồn Sa-môn Gotama là bậc nhất thiết trí, tri kiến thường trực. Đức Phật đính chính: hãy gọi Ta là bậc có ba minh."
 pubDate: 2026-10-25T09:00:00+07:00
 category: "kinh-dien"

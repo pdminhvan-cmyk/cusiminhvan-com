@@ -1,5 +1,6 @@
 ---
 title: "MA77 - Kinh Sa-kê-đế Tam Tộc Tánh Tử (Trung A-hàm 77, tương đương MN68)"
+seoTitle: "MA77 - Kinh Sa-kê-đế Tam Tộc Tánh Tử (tương đương MN68)"
 description: "Ba vị vương tôn trẻ mới xuất gia ở Sa-kê-đế; vì sao Như Lai thọ ký chỗ tái sinh của đệ tử đã khuất — bản Hán của MN68, có thêm phần vì sao sống nơi rừng vắng."
 pubDate: 2026-11-01T14:15:00+07:00
 category: "kinh-dien"

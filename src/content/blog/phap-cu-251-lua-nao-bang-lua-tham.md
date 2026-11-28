@@ -1,6 +1,6 @@
 ---
 title: "Lửa nào bằng lửa tham (Pháp Cú 251)"
-description: "Pháp Cú 251: năm cư sĩ ngồi nghe pháp, bốn người ngủ gục, bới đất, lay cành, ngó trời, chỉ một người chăm chú; Đức Phật giải thích cho A-nan và dạy không lửa nào bằng tham, không chấp nào bằng sân, không lưới nào bằng si, không sông nào bằng ái."
+description: "Pháp Cú 251: năm cư sĩ nghe pháp, bốn người lơ đễnh, một người chăm chú; không lửa nào bằng tham, không chấp nào bằng sân, không sông nào bằng ái."
 pubDate: 2026-11-18T11:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,6 +1,6 @@
 ---
 title: "Không nhiễm cả thiện ác (Pháp Cú 412)"
-description: "Pháp Cú 412: các Tỳ-kheo khen Revata có phước lớn vì dựng được năm trăm chỗ ở cho năm trăm Tỳ-kheo; Đức Phật dạy Revata chẳng có phước hay vô phước, vì vị ấy đã buông bỏ cả hai."
+description: "Pháp Cú 412: tỳ-kheo khen Revata có phước lớn vì dựng năm trăm chỗ ở; Đức Phật dạy Revata không còn phước hay vô phước, vì đã buông bỏ cả hai."
 pubDate: 2026-11-18T21:02:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,6 +1,6 @@
 ---
 title: "Như trăng thoát khỏi mây (Pháp Cú 382)"
-description: "Pháp Cú 382: Sa-di Sumana bảy tuổi, đệ tử Tôn giả A-na-luật, bay đi lấy nước hồ Anotatta theo lời Đức Phật; Ngài dạy tỳ-kheo tuy nhỏ tuổi mà siêng tu thì soi sáng thế gian như trăng thoát khỏi mây."
+description: "Pháp Cú 382: Sa-di Sumana bảy tuổi bay đi lấy nước hồ Anotatta; tỳ-kheo tuy nhỏ tuổi mà siêng tu thì soi sáng thế gian như trăng thoát khỏi mây."
 pubDate: 2026-11-18T18:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

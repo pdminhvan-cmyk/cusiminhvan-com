@@ -1,5 +1,6 @@
 ---
 title: "Người khuyên ngăn điều ác được người lành thương (Pháp Cú 77)"
+seoTitle: "Pháp Cú 77: Khuyên ngăn điều ác được người lành thương"
 description: "Pháp Cú 77 và nhóm tỳ-kheo Assaji-Punabbasuka hư hỏng ở Kīṭāgiri: người khéo khuyên dạy, ngăn điều ác thì được người lành thương mến, còn kẻ xấu thì ghét bỏ."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"

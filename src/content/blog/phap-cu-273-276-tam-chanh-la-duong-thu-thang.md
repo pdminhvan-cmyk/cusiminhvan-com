@@ -1,6 +1,6 @@
 ---
 title: "Tám chánh là đường thù thắng (Pháp Cú 273-276)"
-description: "Pháp Cú 273-276: năm trăm tỳ-kheo ngồi bàn về đường sá gồ ghề, bằng phẳng; Đức Phật dạy con đường đáng bàn là Tám chánh đạo, đường duy nhất đưa đến thanh tịnh và đoạn tận khổ đau."
+description: "Pháp Cú 273–276: tỳ-kheo bàn về đường sá gồ ghề, bằng phẳng; Đức Phật dạy con đường đáng bàn là Tám chánh đạo, đường duy nhất đến thanh tịnh, hết khổ."
 pubDate: 2026-11-18T11:15:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

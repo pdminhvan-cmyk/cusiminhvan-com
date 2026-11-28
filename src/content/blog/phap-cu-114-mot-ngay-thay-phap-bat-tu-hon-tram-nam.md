@@ -1,5 +1,6 @@
 ---
 title: "Một ngày thấy pháp Bất tử hơn trăm năm không thấy (Pháp Cú 114)"
+seoTitle: "Pháp Cú 114: Một ngày thấy pháp Bất tử"
 description: "Pháp Cú 114 và chuyện bà Kisā Gotamī ôm con chết đi tìm hạt cải — đi hết thành không nhà nào chưa từng có người mất, bà hiểu cái chết là chung của muôn loài."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"

@@ -1,5 +1,6 @@
 ---
 title: "Người ngu gần bậc trí như muỗng không biết vị canh (Pháp Cú 64)"
+seoTitle: "Pháp Cú 64: Người ngu như muỗng không biết vị canh"
 description: "Pháp Cú 64 và tích truyện Trưởng lão Udāyi bị bẽ mặt: kẻ ngu dù trọn đời thân cận người trí vẫn không thấm Chánh pháp, như muỗng múc canh mà chẳng biết vị."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"

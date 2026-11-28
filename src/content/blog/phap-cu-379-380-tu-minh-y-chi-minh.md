@@ -1,6 +1,6 @@
 ---
 title: "Tự mình y chỉ mình (Pháp Cú 379-380)"
-description: "Pháp Cú 379-380: Trưởng lão Thợ Cày mỗi lần chán nản lại ra gốc cây nhìn chiếc khố rách và cái cày cũ để tự khiển trách mình, rồi chứng A-la-hán; Đức Phật dạy tự mình chỉ trích mình, tự mình điều phục mình."
+description: "Pháp Cú 379–380: Trưởng lão Thợ Cày nhìn chiếc khố rách, cái cày cũ để tự khiển trách rồi chứng A-la-hán; tự mình chỉ trích mình, tự mình điều phục mình."
 pubDate: 2026-11-18T18:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

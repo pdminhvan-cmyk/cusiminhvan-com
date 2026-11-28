@@ -1,6 +1,6 @@
 ---
 title: "Vượt mọi trói buộc (Pháp Cú 417-418)"
-description: "Pháp Cú 417-418: một Tỳ-kheo vốn là diễn viên kịch câm, sau khi đắc A-la-hán, được hỏi có tiếc đời cũ không; Đức Phật dạy vị ấy đã thoát mọi buộc ràng, đã bỏ điều ưa, điều ghét."
+description: "Pháp Cú 417–418: tỳ-kheo vốn là diễn viên kịch câm, đắc A-la-hán, được hỏi có tiếc đời cũ; vị ấy đã thoát buộc ràng, đã bỏ điều ưa và điều ghét."
 pubDate: 2026-11-18T21:04:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

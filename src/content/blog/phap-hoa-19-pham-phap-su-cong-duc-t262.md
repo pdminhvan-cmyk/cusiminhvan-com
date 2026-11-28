@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 19: Phẩm Pháp Sư Công Đức - Sáu căn thanh tịnh của người trì kinh (T262)"
-description: "Phẩm Pháp Sư Công Đức Kinh Pháp Hoa: người thọ trì, đọc tụng, giải nói, biên chép kinh được sáu căn thanh tịnh; lời nói đời thường đều thuận chánh pháp. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pali và A-hàm."
+seoTitle: "Pháp Hoa phẩm 19 Pháp Sư Công Đức: Sáu căn thanh tịnh"
+description: "Phẩm Pháp Sư Công Đức Kinh Pháp Hoa: người thọ trì, đọc tụng, giải nói, biên chép kinh được sáu căn thanh tịnh; lời nói đời thường đều thuận chánh pháp."
 pubDate: 2026-11-26T12:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

@@ -1,6 +1,6 @@
 ---
 title: "Giết mẹ cha, Phạm chí vô ưu (Pháp Cú 294-295)"
-description: "Pháp Cú 294-295: Đức Phật chỉ Tôn giả Lakuṇṭaka Bhaddiya và nói vị ấy đã giết mẹ cha mà thoát khổ; Chú giải giải mẹ là ái, cha là mạn, hai vua là thường kiến và đoạn kiến."
+description: "Pháp Cú 294–295: “giết mẹ cha mà thoát khổ” — Chú giải giải mẹ là ái, cha là mạn, hai vua là thường kiến và đoạn kiến; tích Tôn giả Lakuṇṭaka Bhaddiya."
 pubDate: 2026-11-18T11:45:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

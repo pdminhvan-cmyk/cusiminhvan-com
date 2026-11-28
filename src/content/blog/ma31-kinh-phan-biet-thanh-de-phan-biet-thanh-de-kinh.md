@@ -1,5 +1,6 @@
 ---
 title: "MA31 - Kinh Phân Biệt Thánh Đế (Trung A-hàm 31, tương đương MN141)"
+seoTitle: "MA31 - Kinh Phân Biệt Thánh Đế (tương đương MN141)"
 description: "Phật chỉ nêu đề rồi vào tịnh thất; chính Tôn giả Xá-lợi-phất chẻ nhỏ Tứ Thánh đế — kể cả oán tắng hội, ái biệt ly và danh sách bệnh mà bản Pāḷi MN141 lược."
 pubDate: 2026-11-07T09:30:00+07:00
 category: "kinh-dien"

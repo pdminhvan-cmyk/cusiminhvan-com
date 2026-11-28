@@ -1,6 +1,7 @@
 ---
 title: "Kinh Duy-ma-cật phẩm 5: Phẩm Văn Thù Thăm Bệnh - Chúng sanh bệnh nên Bồ-tát bệnh (T475)"
-description: "Phẩm Văn Thù Sư Lợi Thăm Bệnh Kinh Duy-ma-cật: bệnh của Bồ-tát khởi từ đại bi, cách an ủi người bệnh, và quán thân do các pháp hòa hợp, không có ngã. Hán CBETA T475, bản dịch HT. Thích Duy Lực, đối chiếu kinh Pali."
+seoTitle: "Duy-ma-cật phẩm 5 Văn Thù Thăm Bệnh: Bồ-tát bệnh"
+description: "Phẩm Văn Thù Sư Lợi Thăm Bệnh Kinh Duy-ma-cật: bệnh của Bồ-tát khởi từ đại bi, cách an ủi người bệnh, và quán thân do các pháp hòa hợp, không có ngã."
 pubDate: 2026-11-26T13:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

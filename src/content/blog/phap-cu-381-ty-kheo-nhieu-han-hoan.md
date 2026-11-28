@@ -1,6 +1,6 @@
 ---
 title: "Tỳ-kheo nhiều hân hoan (Pháp Cú 381)"
-description: "Pháp Cú 381: Trưởng lão Vakkali chỉ mải ngắm thân tướng Đức Phật, bị Ngài cho rời đi, buồn khổ định gieo mình từ núi Linh Thứu; Đức Phật hiện ra, nói kệ về tỳ-kheo nhiều hân hoan, tịnh tín giáo pháp."
+description: "Pháp Cú 381: Trưởng lão Vakkali mải ngắm thân tướng Phật, buồn khổ định gieo mình từ núi Linh Thứu; Đức Phật nói kệ về tỳ-kheo hân hoan, tịnh tín giáo pháp."
 pubDate: 2026-11-18T18:05:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

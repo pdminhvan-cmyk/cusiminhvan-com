@@ -1,6 +1,6 @@
 ---
 title: "Xứng danh bậc tịch tịnh (Pháp Cú 378)"
-description: "Pháp Cú 378: Trưởng lão Santakāya đi đứng điềm tĩnh, không bao giờ ngáp lớn hay vung tay chân; Đức Phật dạy tỳ-kheo thân tịnh, lời tịnh, bỏ thế vật mới xứng danh bậc tịch tịnh."
+description: "Pháp Cú 378: Trưởng lão Santakāya đi đứng điềm tĩnh; Đức Phật dạy tỳ-kheo thân tịnh, lời tịnh, tâm an, bỏ thế vật mới xứng danh bậc tịch tịnh."
 pubDate: 2026-11-18T21:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

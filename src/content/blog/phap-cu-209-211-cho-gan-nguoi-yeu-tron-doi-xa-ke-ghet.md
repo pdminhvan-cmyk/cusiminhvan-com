@@ -1,6 +1,6 @@
 ---
 title: "Chớ gần người yêu, trọn đời xa kẻ ghét (Pháp Cú 209-211)"
-description: "Pháp Cú 209-211: ba cha mẹ con cùng xuất gia mà vẫn không rời nhau; Đức Phật dạy yêu không gặp là khổ, oán phải gặp cũng đau, ai không yêu ghét thì không ràng buộc."
+description: "Pháp Cú 209–211: ba cha mẹ con xuất gia vẫn không rời nhau; Đức Phật dạy yêu mà xa là khổ, oán phải gặp cũng đau, không yêu ghét thì không ràng buộc."
 pubDate: 2026-11-18T08:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

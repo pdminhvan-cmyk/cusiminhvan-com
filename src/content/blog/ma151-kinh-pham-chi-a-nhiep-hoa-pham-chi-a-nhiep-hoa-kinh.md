@@ -1,5 +1,6 @@
 ---
 title: "MA151 - Kinh Phạm Chí A-Nhiếp-Hòa (Trung A-hàm 151, tương đương MN93)"
+seoTitle: "MA151 - Kinh Phạm Chí A-Nhiếp-Hòa (tương đương MN93)"
 description: "Một thanh niên Bà-la-môn bảy đời dòng thuần được cử đi bắt bẻ Đức Phật về đặc quyền giai cấp, nhưng từng ví dụ một lại khiến chính anh bác bỏ niềm tin ấy."
 pubDate: 2026-11-02T09:00:00+07:00
 category: "kinh-dien"

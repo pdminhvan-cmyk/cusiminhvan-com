@@ -1,6 +1,7 @@
 ---
 title: "Kinh Duy-ma-cật phẩm 1: Phẩm Phật Quốc - Tâm tịnh thì cõi Phật tịnh (T475)"
-description: "Phẩm Phật Quốc Kinh Duy-ma-cật: chúng sanh là cõi Phật của Bồ-tát, trực tâm là tịnh độ, tâm tịnh thì cõi Phật tịnh. Hán CBETA T475, bản dịch HT. Thích Duy Lực, đối chiếu kinh Pali."
+seoTitle: "Kinh Duy-ma-cật phẩm 1 Phật Quốc: Tâm tịnh, cõi Phật tịnh"
+description: "Phẩm Phật Quốc Kinh Duy-ma-cật: chúng sanh là cõi Phật của Bồ-tát, trực tâm là tịnh độ, tâm tịnh thì cõi Phật tịnh. Hán CBETA T475, bản dịch HT."
 pubDate: 2026-11-26T13:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

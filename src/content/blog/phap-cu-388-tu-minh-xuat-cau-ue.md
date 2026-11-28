@@ -1,6 +1,6 @@
 ---
 title: "Tự mình xuất cấu uế (Pháp Cú 388)"
-description: "Pháp Cú 388: một người Bà-la-môn xuất gia ngoài Tăng đoàn muốn được gọi như đệ tử Đức Phật; Ngài dạy dứt ác gọi Phạm chí, tịnh hạnh gọi Sa-môn, tự mình xuất cấu uế nên gọi bậc xuất gia."
+description: "Pháp Cú 388: dứt ác gọi Phạm chí, tịnh hạnh gọi Sa-môn, tự mình xuất cấu uế gọi bậc xuất gia — lời Đức Phật dạy người Bà-la-môn xuất gia ngoại đạo."
 pubDate: 2026-11-18T18:15:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

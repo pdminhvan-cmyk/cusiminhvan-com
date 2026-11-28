@@ -1,6 +1,6 @@
 ---
 title: "Ta như voi giữa trận (Pháp Cú 320-322)"
-description: "Pháp Cú 320-322: Màgandiyà mướn người chửi mắng Đức Phật, Tôn giả A-nan xin đi nơi khác; Ngài dạy như voi giữa trận hứng chịu tên rơi, Ngài chịu đựng mọi phỉ báng, và người tự điều phục là tối thượng."
+description: "Pháp Cú 320–322: Māgandiyā mướn người chửi mắng Đức Phật; như voi giữa trận hứng chịu tên rơi, Ngài nhẫn mọi phỉ báng, người tự điều phục là tối thượng."
 pubDate: 2026-11-18T12:45:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

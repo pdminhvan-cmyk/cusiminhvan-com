@@ -1,6 +1,6 @@
 ---
 title: "Kẻ hay bắt lỗi, lậu hoặc càng tăng (Pháp Cú 253)"
-description: "Pháp Cú 253: một vị Tỳ-kheo chuyên soi lỗi cách đắp y của người khác; Đức Phật dạy ai chỉ thấy lỗi người, thường sinh chỉ trích thì lậu hoặc tăng, xa sự diệt lậu hoặc."
+description: "Pháp Cú 253: tỳ-kheo chuyên soi lỗi cách đắp y của người khác; Đức Phật dạy ai chỉ thấy lỗi người thì lậu hoặc tăng, xa sự diệt lậu hoặc."
 pubDate: 2026-11-18T12:05:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

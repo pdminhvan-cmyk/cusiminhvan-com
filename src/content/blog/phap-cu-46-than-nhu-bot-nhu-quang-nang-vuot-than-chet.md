@@ -1,6 +1,7 @@
 ---
 title: "Thân như bọt nước, như quáng nắng — vượt tầm mắt Thần chết (Pháp Cú 46)"
-description: "Pháp Cú 46 và tích truyện vị tỳ-kheo quán ảo ảnh quáng nắng: thấy thân như bọt nước, ngộ thân như huyễn mà bẻ gãy mũi tên hoa của Ma, vượt khỏi tầm mắt Thần chết."
+seoTitle: "Pháp Cú 46: Thân như bọt nước, như quáng nắng"
+description: "Pháp Cú 46 và tích tỳ-kheo quán quáng nắng: thấy thân như bọt nước, như huyễn, bẻ gãy mũi tên hoa của Ma, vượt khỏi tầm mắt Thần chết."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

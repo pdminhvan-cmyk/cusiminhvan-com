@@ -1,5 +1,6 @@
 ---
 title: "Người trí giữ không phóng dật như tài sản quý (Pháp Cú 26-27)"
+seoTitle: "Pháp Cú 26-27: Giữ không phóng dật như tài sản quý"
 description: "Pháp Cú 26-27 và lễ hội 'ngày sao của kẻ ngu' ở Xá-vệ: kẻ ngu đắm phóng dật suốt bảy ngày, còn người trí giữ sự không phóng dật như giữ kho báu quý nhất."
 pubDate: 2026-11-15T09:00:00-06:00
 category: "kinh-dien"

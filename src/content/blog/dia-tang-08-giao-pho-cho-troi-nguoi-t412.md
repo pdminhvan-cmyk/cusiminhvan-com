@@ -1,6 +1,6 @@
 ---
 title: "Kinh Địa Tạng phần 8: Giao phó cho trời người (T412)"
-description: "Phẩm 13, phẩm cuối Kinh Địa Tạng: Đức Phật xoa đầu Địa Tạng, giao phó chúng sinh trời người, dặn chớ để ai có chút thiện căn rơi vào đường ác; Hư Không Tạng hỏi, Phật nói hai mươi tám và bảy điều lợi. Đọc như lời trao truyền một hạnh nguyện. Hán CBETA T412, bản dịch HT. Thích Trí Tịnh."
+description: "Phẩm 13, phẩm cuối Kinh Địa Tạng: Đức Phật xoa đầu Địa Tạng phó chúc chúng sinh, dặn chớ để ai có chút thiện căn rơi đường ác. Bản HT. Thích Trí Tịnh."
 pubDate: 2026-11-26T17:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

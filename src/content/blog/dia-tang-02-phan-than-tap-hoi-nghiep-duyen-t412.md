@@ -1,6 +1,7 @@
 ---
 title: "Kinh Địa Tạng phần 2: Phân thân tập hội và nghiệp duyên chúng sinh (T412)"
-description: "Phẩm 2 và 3 Kinh Địa Tạng: các phân thân Địa Tạng tụ hội, Đức Phật phó chúc chúng sinh cang cường; Ma-da phu nhân hỏi về nghiệp báo và ngục Vô Gián. Đọc như bài học về nghiệp và quả, không như bản đồ địa ngục. Hán CBETA T412, bản dịch HT. Thích Trí Tịnh."
+seoTitle: "Kinh Địa Tạng phần 2: Phân thân tập hội, nghiệp duyên"
+description: "Phẩm 2 và 3 Kinh Địa Tạng: các phân thân Địa Tạng tụ hội, Đức Phật phó chúc chúng sinh cang cường; Ma-da phu nhân hỏi về nghiệp báo và ngục Vô Gián."
 pubDate: 2026-11-26T16:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

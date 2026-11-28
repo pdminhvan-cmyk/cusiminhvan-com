@@ -1,6 +1,7 @@
 ---
 title: "Kinh Duy-ma-cật phẩm 3: Phẩm Đệ Tử - Mười vị đại đệ tử và những bài học bị chất vấn (T475)"
-description: "Phẩm Đệ Tử Kinh Duy-ma-cật: Xá-lợi-phất, Ưu-ba-li, A-nan lần lượt từ chối đi thăm bệnh vì từng bị Duy-ma-cật chất vấn về tĩnh tọa, tội tánh và thân Như Lai. Hán CBETA T475, bản dịch HT. Thích Duy Lực, đối chiếu kinh Pali."
+seoTitle: "Duy-ma-cật phẩm 3 Đệ Tử: Mười đại đệ tử bị chất vấn"
+description: "Phẩm Đệ Tử Kinh Duy-ma-cật: Xá-lợi-phất, Ưu-ba-li, A-nan lần lượt từ chối đi thăm bệnh vì từng bị Duy-ma-cật chất vấn về tĩnh tọa, tội tánh và thân Như Lai."
 pubDate: 2026-11-26T13:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

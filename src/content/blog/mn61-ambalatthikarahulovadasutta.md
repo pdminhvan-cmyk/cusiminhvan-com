@@ -1,5 +1,6 @@
 ---
 title: "MN61 - Kinh Giáo Giới La-hầu-la ở Rừng Āmala (Ambalaṭṭhika-rāhulovāda Sutta)"
+seoTitle: "MN61 - Kinh Giáo Giới La-hầu-la ở Rừng Āmala"
 description: "Một chậu nước rửa chân, một con voi chiến và một tấm gương: Đức Phật dạy La-hầu-la đừng nói dối, dù chỉ nói đùa, và soát lại mọi việc mình làm."
 pubDate: 2026-10-18T18:00:00+07:00
 category: "kinh-dien"

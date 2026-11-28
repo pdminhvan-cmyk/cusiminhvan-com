@@ -1,5 +1,6 @@
 ---
 title: "MA192 - Kinh Ca-lâu-Ô-đà-di (Trung A-hàm 192, tương đương MN66)"
+seoTitle: "MA192 - Kinh Ca-lâu-Ô-đà-di (tương đương MN66)"
 description: "Cùng một việc nhỏ phải bỏ: với kẻ ngu si nó trói chặt như ruồi dính nước mũi, với người thiện nó lỏng như xích trói voi chúa — mạnh yếu là do lòng."
 pubDate: 2026-11-01T09:00:00+07:00
 category: "kinh-dien"

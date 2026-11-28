@@ -1,5 +1,6 @@
 ---
 title: "Nếu biết tự ngã là thân thiết, hãy khéo bảo vệ mình (Pháp Cú 157)"
+seoTitle: "Pháp Cú 157: Biết thương mình, hãy khéo bảo vệ mình"
 description: "Pháp Cú 157 và chuyện hoàng tử Bodhi: người thợ mộc thoát chết nhờ con chim gỗ, và lời Phật — ai thương mình hãy tỉnh thức giữ mình cho được một trong ba canh."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"

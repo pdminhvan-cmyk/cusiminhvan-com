@@ -1,6 +1,7 @@
 ---
 title: "Kinh Viên Giác chương 10: Phổ Giác - Chọn thầy chánh kiến và lìa bốn bệnh tu (T842)"
-description: "Chương Phổ Giác Kinh Viên Giác: đời sau nên tìm thầy có chánh tri kiến; lìa bốn bệnh tu tập là tác, nhậm, chỉ, diệt; xem oan gia như cha mẹ; phát tâm không chấp người giác. Hán CBETA T842, bản dịch HT. Thích Thanh Từ, đối chiếu kinh Pali."
+seoTitle: "Viên Giác chương 10 Phổ Giác: Chọn thầy, lìa bốn bệnh"
+description: "Chương Phổ Giác Kinh Viên Giác: đời sau nên tìm thầy chánh tri kiến; lìa bốn bệnh tu tập là tác, nhậm, chỉ, diệt; xem oan gia như cha mẹ."
 pubDate: 2026-11-26T15:50:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

@@ -1,6 +1,6 @@
 ---
 title: "Nghiệp làm xong không ăn năn là nghiệp tốt lành (Pháp Cú 68)"
-description: "Pháp Cú 68 và tích người kết tràng hoa Sumana liều mạng đem hoa cúng Phật: nghiệp nào làm xong không hối tiếc, nhớ lại chỉ thấy hoan hỷ, nghiệp ấy mới là tốt lành."
+description: "Pháp Cú 68 và tích người kết tràng hoa Sumana liều mạng cúng hoa: nghiệp làm xong không hối tiếc, nhớ lại thấy hoan hỷ, nghiệp ấy mới tốt lành."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

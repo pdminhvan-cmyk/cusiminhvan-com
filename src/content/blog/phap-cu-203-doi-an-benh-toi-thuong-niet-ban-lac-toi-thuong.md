@@ -1,5 +1,6 @@
 ---
 title: "Đói ăn là bệnh tối thượng, Niết-bàn là lạc tối thượng (Pháp Cú 203)"
+seoTitle: "Pháp Cú 203: Đói ăn là bệnh, Niết-bàn là lạc tối thượng"
 description: "Pháp Cú 203: Đức Phật đi ba mươi dặm vì một nông dân nghèo, cho anh ăn no rồi mới thuyết Tứ đế — vì đói là bệnh nặng nhất, Niết-bàn là vui cao nhất."
 pubDate: 2026-11-18T07:10:00-06:00
 category: "kinh-dien"

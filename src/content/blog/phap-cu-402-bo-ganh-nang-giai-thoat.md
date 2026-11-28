@@ -1,6 +1,6 @@
 ---
 title: "Bỏ gánh nặng, giải thoát (Pháp Cú 402)"
-description: "Pháp Cú 402: người nô lệ của một Bà-la-môn xuất gia và chứng A-la-hán; khi người chủ níu y vị ấy ở cổng thành, Đức Phật nói gánh nặng của người ấy đã đặt xuống, rồi dạy bài kệ về người bỏ gánh nặng, giải thoát."
+description: "Pháp Cú 402: người nô lệ xuất gia chứng A-la-hán bị chủ níu y; Đức Phật nói gánh nặng của vị ấy đã đặt xuống, kệ về người bỏ gánh, giải thoát."
 pubDate: 2026-11-18T19:52:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

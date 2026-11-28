@@ -1,6 +1,6 @@
 ---
 title: "Tinh tấn đoạn dòng (Pháp Cú 383)"
-description: "Pháp Cú 383: một Bà-la-môn hoan hỷ cúng dường, gọi mọi tỳ-kheo là A-la-hán khiến các vị ngại không đến; Đức Phật dạy hãy tinh tấn đoạn dòng, bỏ dục lạc, biết các hành đoạn diệt."
+description: "Pháp Cú 383: Bà-la-môn gọi mọi tỳ-kheo là A-la-hán khiến các vị ngại đến; Đức Phật dạy hãy tinh tấn đoạn dòng, bỏ dục lạc, biết các hành đoạn diệt."
 pubDate: 2026-11-18T18:15:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

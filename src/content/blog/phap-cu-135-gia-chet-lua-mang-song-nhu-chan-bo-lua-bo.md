@@ -1,5 +1,6 @@
 ---
 title: "Già và chết lùa mạng sống như người chăn bò lùa bò (Pháp Cú 135)"
+seoTitle: "Pháp Cú 135: Già và chết lùa mạng sống như chăn bò"
 description: "Pháp Cú 135 và tích truyện 500 nữ cư sĩ giữ bát quan trai: như người chăn bò cầm gậy lùa bò ra bãi cỏ, già và chết cũng lùa mạng sống của chúng sinh đi."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"

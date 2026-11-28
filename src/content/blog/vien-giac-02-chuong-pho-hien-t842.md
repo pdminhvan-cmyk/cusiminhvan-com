@@ -1,6 +1,7 @@
 ---
 title: "Kinh Viên Giác chương 2: Phổ Hiền - Lấy huyễn tu huyễn, củi hết lửa tắt (T842)"
-description: "Chương Phổ Hiền Kinh Viên Giác: nếu thân tâm đều huyễn thì lấy gì tu? Phật dạy lìa huyễn từng lớp, như hai thanh củi cọ nhau sinh lửa, củi hết thì lửa tắt mà không rơi vào đoạn diệt. Hán CBETA T842, bản dịch HT. Thích Thanh Từ, đối chiếu kinh Pali."
+seoTitle: "Viên Giác chương 2 Phổ Hiền: Lấy huyễn tu huyễn"
+description: "Chương Phổ Hiền Kinh Viên Giác: thân tâm đều huyễn thì lấy gì tu? Lìa huyễn từng lớp, như hai thanh củi cọ nhau sinh lửa, củi hết thì lửa tắt."
 pubDate: 2026-11-26T14:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

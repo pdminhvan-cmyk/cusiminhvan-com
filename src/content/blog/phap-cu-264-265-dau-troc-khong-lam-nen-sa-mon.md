@@ -1,6 +1,6 @@
 ---
 title: "Đầu trọc không làm nên Sa-môn (Pháp Cú 264-265)"
-description: "Pháp Cú 264-265: Tỳ-kheo Hatthaka thua tranh luận thì hẹn giờ rồi đến sớm, tuyên bố đối phương sợ bỏ chạy; Đức Phật dạy đầu trọc không làm nên Sa-môn, lắng dịu điều ác mới là Sa-môn."
+description: "Pháp Cú 264–265: tỳ-kheo Hatthaka thua tranh luận rồi dối là đối phương bỏ chạy; đầu trọc không làm nên Sa-môn, lắng dịu điều ác mới là Sa-môn."
 pubDate: 2026-11-18T10:15:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

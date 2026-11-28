@@ -1,5 +1,6 @@
 ---
 title: "SA276 - Kinh Nan-đà Thuyết Pháp (Tạp A-hàm 276, tương đương MN146)"
+seoTitle: "SA276 - Kinh Nan-đà Thuyết Pháp (tương đương MN146)"
 description: "Một Tôn giả không muốn nhận phiên dạy ni, lại giảng cho năm trăm Tỳ-kheo-ni thấy sáu xứ đều vô ngã — và phải dạy hai lần như trăng mới tròn."
 pubDate: 2026-11-11T21:30:00+07:00
 category: "kinh-dien"

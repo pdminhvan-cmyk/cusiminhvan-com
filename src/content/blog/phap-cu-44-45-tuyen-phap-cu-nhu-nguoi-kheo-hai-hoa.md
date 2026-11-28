@@ -1,6 +1,6 @@
 ---
 title: "Tuyển chọn Pháp cú như người khéo hái hoa (Pháp Cú 44-45)"
-description: "Năm trăm tỳ-kheo ngồi bàn chuyện đất đai làng này làng nọ; Đức Phật xoay họ về mảnh đất bên trong, rồi hỏi và tự đáp: ai chinh phục quả đất, cõi Dạ-ma và thiên giới — chính bậc hữu học khéo tuyển Pháp cú như thợ hái hoa."
+description: "Năm trăm tỳ-kheo bàn chuyện đất đai; Đức Phật xoay họ về mảnh đất bên trong: bậc hữu học chinh phục quả đất, khéo tuyển Pháp cú như thợ hái hoa."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

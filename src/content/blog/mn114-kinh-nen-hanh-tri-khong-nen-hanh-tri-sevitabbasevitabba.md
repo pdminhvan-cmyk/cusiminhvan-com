@@ -1,5 +1,6 @@
 ---
 title: "MN114 - Kinh Nên Hành Trì, Không Nên Hành Trì (Sevitabbāsevitabba Sutta)"
+seoTitle: "MN114 - Kinh Nên Hành Trì, Không Nên Hành Trì"
 description: "Cùng một tấm y, một bữa ăn, một ngôi làng, một người bạn — nên gần hay nên tránh? Đức Phật chỉ dùng một thước đo, và Sāriputta mở nó ra thành ba lượt giảng."
 pubDate: 2026-10-20T23:50:00+07:00
 category: "kinh-dien"

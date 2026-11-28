@@ -1,5 +1,6 @@
 ---
 title: "MA169 - Kinh Câu-lâu-sấu Vô Tránh (Trung A-hàm 169, tương đương MN139)"
+seoTitle: "MA169 - Kinh Câu-lâu-sấu Vô Tránh (tương đương MN139)"
 description: "Năm cái tên cho cùng một món đồ, và một lời dặn lạ: đừng khen ai ngay trước mặt. Bản Hán của Kinh Vô Tránh dạy nói về pháp, đừng phán xét con người."
 pubDate: 2026-10-21T18:00:00+07:00
 category: "kinh-dien"

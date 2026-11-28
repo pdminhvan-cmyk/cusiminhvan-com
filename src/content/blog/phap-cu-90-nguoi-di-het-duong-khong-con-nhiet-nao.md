@@ -1,6 +1,6 @@
 ---
 title: "Người đã đi hết đường, không còn nhiệt não (Pháp Cú 90)"
-description: "Pháp Cú 90 và câu hỏi của lương y Jīvaka về vết thương nơi chân Phật — người đã đi hết đường, hết sầu, cởi mọi trói buộc thì trong thân tâm không còn cái nóng nào cháy nữa."
+description: "Pháp Cú 90 và câu hỏi của lương y Jīvaka: người đã đi hết đường, hết sầu, cởi mọi trói buộc thì thân tâm không còn cái nóng nào thiêu đốt."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

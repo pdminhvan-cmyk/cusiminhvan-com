@@ -1,5 +1,6 @@
 ---
 title: "MA91 - Kinh Chu-na Vấn Kiến (Trung A-hàm 91, tương đương MN8)"
+seoTitle: "MA91 - Kinh Chu-na Vấn Kiến (tương đương MN8)"
 description: "Tôn giả Đại Chu-na hỏi cách dứt sạch kiến chấp; Đức Phật đáp thiền định chưa phải tiệm tổn, cốt tủy là mười hai điều tự mài mòn phiền não qua năm pháp."
 pubDate: 2026-10-31T09:00:00+07:00
 category: "kinh-dien"

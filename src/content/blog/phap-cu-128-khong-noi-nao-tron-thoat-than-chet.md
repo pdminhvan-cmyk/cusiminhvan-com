@@ -1,6 +1,6 @@
 ---
 title: "Không nơi nào trốn thoát Thần Chết (Pháp Cú 128)"
-description: "Pháp Cú 128 và tích truyện vua Suppabuddha chặn đường Đức Phật rồi bị đất rút: trên trời, giữa biển, trong hang núi — không chỗ nào đứng đó mà thoát được cái chết."
+description: "Pháp Cú 128 và tích vua Suppabuddha chặn đường Đức Phật rồi bị đất rút: trên trời, giữa biển, trong hang núi, không chỗ nào thoát được cái chết."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

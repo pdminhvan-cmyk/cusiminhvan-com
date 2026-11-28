@@ -1,6 +1,7 @@
 ---
 title: "Kinh Kim Cang Bát-nhã (T235) - Bài 1: Pháp hội và câu hỏi an trụ tâm"
-description: "Mở đầu Kinh Kim Cang bản Cưu-ma-la-thập: Đức Phật khất thực, trải tòa ngồi; Tu-bồ-đề hỏi phải an trụ và hàng phục tâm thế nào. Hán CBETA, Phạn văn Vajracchedikā (DSBC/GRETIL), bản dịch HT. Thích Trí Tịnh và giải thích."
+seoTitle: "Kinh Kim Cang Bài 1: Pháp hội và câu hỏi an trụ tâm"
+description: "Mở đầu Kinh Kim Cang bản Cưu-ma-la-thập: Đức Phật khất thực, trải tòa ngồi; Tu-bồ-đề hỏi phải an trụ và hàng phục tâm thế nào."
 pubDate: 2026-11-26T02:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

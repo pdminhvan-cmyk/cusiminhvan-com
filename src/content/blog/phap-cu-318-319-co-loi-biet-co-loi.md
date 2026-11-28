@@ -1,6 +1,6 @@
 ---
 title: "Có lỗi, biết có lỗi (Pháp Cú 318-319)"
-description: "Pháp Cú 318-319: trẻ con nhà ngoại đạo được Đức Phật giảng pháp và quy y, cha mẹ chúng về sau cũng đến nghe pháp; Ngài dạy thấy lỗi sai chỗ do tà kiến đi ác thú, biết đúng lỗi và không lỗi do chánh kiến đi cõi lành."
+description: "Pháp Cú 318–319: trẻ nhà ngoại đạo được nghe pháp, quy y, rồi cha mẹ theo; thấy lỗi sai chỗ do tà kiến đi ác thú, biết đúng lỗi do chánh kiến đi cõi lành."
 pubDate: 2026-11-18T12:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

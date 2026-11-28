@@ -1,6 +1,7 @@
 ---
 title: "Như sét từ sắt sinh - tỳ-kheo Tissa và tấm y mới (Pháp Cú 240)"
-description: "Pháp Cú 240: tỳ-kheo Tissa quý tấm y mới do chị gái dệt lại, chết đêm trước ngày đắp và tái sinh làm con rận trong chính tấm y. Đức Phật dạy: như gỉ sét sinh từ sắt lại ăn mòn sắt, nghiệp của chính mình dẫn người buông lung đến cõi khổ."
+seoTitle: "Pháp Cú 240: Như sét từ sắt sinh, tỳ-kheo Tissa"
+description: "Pháp Cú 240: tỳ-kheo Tissa quý tấm y mới do chị gái dệt lại, chết đêm trước ngày đắp và tái sinh làm con rận trong chính tấm y."
 pubDate: 2026-11-18T10:44:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

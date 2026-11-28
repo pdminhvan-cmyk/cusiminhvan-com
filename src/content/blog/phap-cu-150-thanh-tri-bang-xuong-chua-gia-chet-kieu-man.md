@@ -1,5 +1,6 @@
 ---
 title: "Thành trì bằng xương — nơi cất chứa già, chết, kiêu mạn (Pháp Cú 150)"
+seoTitle: "Pháp Cú 150: Thành trì bằng xương"
 description: "Pháp Cú 150 và tích truyện Tỳ-kheo-ni Rūpanandā tuyệt sắc: Đức Phật hóa hiện mỹ nhân rồi để nàng già nua trước mắt, chỉ ra thân chỉ là thành dựng bằng xương."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"

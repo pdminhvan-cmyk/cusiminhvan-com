@@ -1,5 +1,6 @@
 ---
 title: "SA803 - Kinh An-na-ban-na Niệm (Tạp A-hàm 803, tương đương MN118)"
+seoTitle: "SA803 - Kinh An-na-ban-na Niệm (tương đương MN118)"
 description: "Một pháp gọn trong hơi thở: ngồi cột niệm trước mặt, buông năm triền cái, theo mười sáu bước niệm hơi thở vào–ra đến khi quán vô thường, tâm giải thoát."
 pubDate: 2026-11-11T10:00:00+07:00
 category: "kinh-dien"

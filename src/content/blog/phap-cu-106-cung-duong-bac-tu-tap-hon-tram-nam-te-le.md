@@ -1,6 +1,6 @@
 ---
 title: "Cúng dường bậc tu tập hơn trăm năm tế lễ (Pháp Cú 106)"
-description: "Pháp Cú 106 và tích truyện người cậu bà-la-môn của Tôn giả Xá-lợi-phất: tháng tháng bỏ ngàn đồng tế lễ suốt trăm năm không bằng một khoảnh khắc cúng dường bậc tu tập tự thân."
+description: "Pháp Cú 106: tháng tháng bỏ ngàn đồng tế lễ suốt trăm năm không bằng một khoảnh khắc cúng dường bậc tu tập — tích người cậu của Xá-lợi-phất."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

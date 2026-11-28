@@ -1,5 +1,6 @@
 ---
 title: "Phật giáo Việt Nam thời kỳ Mâu Tử: Lý hoặc luận nói gì, học giả nghĩ gì?"
+seoTitle: "Phật giáo Việt Nam thời Mâu Tử: Lý hoặc luận nói gì?"
 description: "Lý hoặc luận của Mâu Tử viết ở Giao Chỉ cuối Hán hay là ngụy tác đời sau? 37 điều hỏi đáp nói gì về Phật, hiếu đạo, sinh tử và Phật giáo Giao Chỉ?"
 pubDate: 2026-10-17T22:30:00+07:00
 category: "kien-thuc-bo-tro"

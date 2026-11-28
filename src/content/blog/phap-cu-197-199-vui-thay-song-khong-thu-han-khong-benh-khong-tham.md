@@ -1,5 +1,6 @@
 ---
 title: "Vui thay, sống giữa thù hận mà không thù hận (Pháp Cú 197–199)"
+seoTitle: "Pháp Cú 197-199: Sống giữa thù hận mà không thù hận"
 description: "Thích-ca và Koliya sắp chém nhau vì tranh nước sông Rohiṇī; Đức Phật hòa giải rồi nói ba kệ Pháp Cú 197–199: vui thay, sống giữa thù hận mà không thù hận."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"

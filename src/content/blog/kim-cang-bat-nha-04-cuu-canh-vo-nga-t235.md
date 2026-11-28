@@ -1,6 +1,7 @@
 ---
 title: "Kinh Kim Cang Bát-nhã (T235) - Bài 4: Không có pháp gọi là Bồ-tát"
-description: "Kinh Kim Cang phần 15–19 (bản Cưu-ma-la-thập): thọ trì kinh mà bị khinh chê, câu hỏi an trụ tâm được hỏi lại lần hai, thọ ký của Phật Nhiên Đăng, 'Như Lai là nghĩa như của các pháp', và ba thời tâm bất khả đắc. Hán CBETA, bản dịch HT. Thích Trí Tịnh và giải thích."
+seoTitle: "Kinh Kim Cang Bát-nhã - Bài 4: Không có pháp gọi là Bồ-tát"
+description: "Kinh Kim Cang phần 15–19: thọ trì kinh mà bị khinh chê, câu hỏi an trụ tâm lần hai, thọ ký của Phật Nhiên Đăng và ba thời tâm bất khả đắc."
 pubDate: 2026-11-26T04:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

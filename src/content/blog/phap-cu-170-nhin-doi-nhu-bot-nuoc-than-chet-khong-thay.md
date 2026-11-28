@@ -1,5 +1,6 @@
 ---
 title: "Nhìn đời như bọt nước, Thần chết không thấy được (Pháp Cú 170)"
+seoTitle: "Pháp Cú 170: Nhìn đời như bọt nước"
 description: "Pháp Cú 170 và tích năm trăm tỳ-kheo tu quán: khi thấy đời mong manh như bọt nước, như quáng nắng, họ chứng A-la-hán — và Thần chết không còn tìm ra họ."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"

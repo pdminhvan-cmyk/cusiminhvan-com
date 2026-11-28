@@ -1,6 +1,6 @@
 ---
 title: "Ái luyến sinh sầu ưu - bà Visākhā khóc cháu (Pháp Cú 213)"
-description: "Pháp Cú 213: bà Visākhā khóc thương cô cháu Dattā vừa mất; Đức Phật hỏi bà có muốn mọi người ở Xá-vệ đều thân như cháu không, rồi chỉ rằng sầu và sợ sinh từ ái luyến."
+description: "Pháp Cú 213: bà Visākhā khóc thương cô cháu Dattā vừa mất; Đức Phật hỏi bà có muốn ai ở Xá-vệ cũng thân như cháu, rồi chỉ sầu sợ sinh từ ái luyến."
 pubDate: 2026-11-18T08:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

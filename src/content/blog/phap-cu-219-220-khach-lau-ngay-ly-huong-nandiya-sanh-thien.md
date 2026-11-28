@@ -1,5 +1,6 @@
 ---
 title: "Khách lâu ngày ly hương - Nandiya được sanh thiên (Pháp Cú 219-220)"
+seoTitle: "Pháp Cú 219-220: Nandiya được sanh thiên"
 description: "Pháp Cú 219-220: Nandiya dựng tinh xá ở Lộc Uyển, cung điện liền hiện trên cõi trời; Đức Phật dạy phước nghiệp đón người làm lành như thân nhân đón khách xa về."
 pubDate: 2026-11-18T09:30:00-06:00
 category: "kinh-dien"

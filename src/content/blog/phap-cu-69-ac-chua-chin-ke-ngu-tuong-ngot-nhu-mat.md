@@ -1,6 +1,6 @@
 ---
 title: "Khi ác chưa chín, kẻ ngu tưởng ngọt như mật (Pháp Cú 69)"
-description: "Pháp Cú 69 và tích truyện Tỳ-kheo-ni Liên Hoa Sắc bị cưỡng bức: vì sao điều ác lúc chưa trổ quả thì ngọt như mật, nhưng khi nghiệp chín muồi lại kéo theo khổ đau."
+description: "Pháp Cú 69 và tích Tỳ-kheo-ni Liên Hoa Sắc: vì sao điều ác lúc chưa trổ quả ngọt như mật, nhưng khi nghiệp chín muồi lại kéo theo khổ đau."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,5 +1,6 @@
 ---
 title: "Tỳ-kheo không phóng dật, tiến như lửa thiêu kiết sử (Pháp Cú 31)"
+seoTitle: "Pháp Cú 31: Tỳ-kheo không phóng dật như lửa thiêu kiết sử"
 description: "Pháp Cú 31 và tích truyện vị tỳ-kheo quán đám cháy rừng: lửa lan tới đâu thiêu sạch cỏ cây tới đó, như lửa tuệ của người không phóng dật thiêu kiết sử lớn nhỏ."
 pubDate: 2026-11-15T10:00:00-06:00
 category: "kinh-dien"

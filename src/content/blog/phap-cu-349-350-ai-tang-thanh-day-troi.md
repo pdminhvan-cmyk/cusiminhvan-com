@@ -1,6 +1,6 @@
 ---
 title: "Ái tăng thành dây trói (Pháp Cú 349-350)"
-description: "Pháp Cú 349-350: một tỳ-kheo trẻ thấy chán đời tu vì cô gái nhà đàn việt; Đức Phật kể tiền thân chàng xạ thủ Cūḷadhanuggaha và dạy ái do tà niệm lớn dần, quán bất tịnh thì cắt đứt dây Ma."
+description: "Pháp Cú 349–350: tỳ-kheo trẻ chán đời tu vì cô gái nhà đàn việt; ái do tà niệm lớn dần, quán bất tịnh thì cắt đứt dây Ma — tiền thân Cūḷadhanuggaha."
 pubDate: 2026-11-18T19:05:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

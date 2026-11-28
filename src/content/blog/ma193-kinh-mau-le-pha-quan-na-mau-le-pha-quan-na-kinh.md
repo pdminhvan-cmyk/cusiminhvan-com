@@ -1,5 +1,6 @@
 ---
 title: "MA193 - Kinh Mâu-lê-phá-quần-na (Trung A-hàm 193, tương đương MN21)"
+seoTitle: "MA193 - Kinh Mâu-lê-phá-quần-na (tương đương MN21)"
 description: "Nữ tỳ ngủ tới xế chiều, bà chủ nổi tiếng hiền liền cầm gậy đánh vỡ đầu. Bản Hán của Kinh Ví Dụ Cái Cưa dạy rải từ, bi, hỷ, xả cho cả kẻ cưa mình."
 pubDate: 2026-10-20T23:00:00+07:00
 category: "kinh-dien"

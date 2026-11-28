@@ -1,6 +1,6 @@
 ---
 title: "Đừng nhìn lỗi người, hãy tự xét mình (Pháp Cú 50)"
-description: "Pháp Cú 50 và tích truyện nữ cư sĩ kính tin ẩn sĩ lõa thể Pàthika: khi lời mạ lị làm bà tán loạn, Đức Phật dạy chớ bận tâm lỗi người, chỉ nên nhìn lại việc mình."
+description: "Pháp Cú 50 và tích nữ cư sĩ kính tin ẩn sĩ Pāthika: khi lời mạ lị làm bà tán loạn, Đức Phật dạy chớ bận tâm lỗi người, chỉ nhìn lại việc mình."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,6 +1,6 @@
 ---
 title: "Bỏ pháp đen, tu pháp trắng, đến Niết-bàn (Pháp Cú 87-88-89)"
-description: "Pháp Cú 87-88-89 và năm trăm tỳ-kheo khách mùa mưa: bỏ pháp đen tu pháp trắng, gột sạch cấu uế tâm, khéo tu bảy giác chi, thành bậc lậu tận Niết-bàn ngay trong đời."
+description: "Pháp Cú 87–89 và năm trăm tỳ-kheo khách: bỏ pháp đen tu pháp trắng, gột cấu uế tâm, tu bảy giác chi, thành bậc lậu tận Niết-bàn ngay đời này."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

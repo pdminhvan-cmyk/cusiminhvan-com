@@ -1,6 +1,6 @@
 ---
 title: "Như cỏ sa vụng nắm, tất đứt tay (Pháp Cú 311-313)"
-description: "Pháp Cú 311-313: một tỳ-kheo tự phụ coi nhẹ việc làm đứt cỏ rồi nhổ cả bụi cỏ; Đức Phật dạy hạnh sa-môn tà vạy như cỏ sa nắm vụng đứt tay, việc cần làm phải làm hết sức."
+description: "Pháp Cú 311–313: tỳ-kheo coi nhẹ việc làm đứt cỏ; hạnh sa-môn tà vạy như cỏ sa nắm vụng đứt tay, việc cần làm phải làm hết sức mình."
 pubDate: 2026-11-18T12:45:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

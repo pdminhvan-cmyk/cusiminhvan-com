@@ -1,5 +1,6 @@
 ---
 title: "MA150 - Kinh Uất-sấu-ca-la (Trung A-hàm 150, tương đương MN96)"
+seoTitle: "MA150 - Kinh Uất-sấu-ca-la (tương đương MN96)"
 description: "Bà-la-môn Uất-sấu-ca-la cho rằng mỗi giai cấp có một kiểu phụng sự và một thứ tài sản riêng. Đức Phật đáp: hơn kém do nết hạnh, không do dòng dõi."
 pubDate: 2026-11-02T05:00:00+07:00
 category: "kinh-dien"

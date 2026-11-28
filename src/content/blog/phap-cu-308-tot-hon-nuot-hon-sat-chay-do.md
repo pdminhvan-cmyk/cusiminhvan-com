@@ -1,6 +1,6 @@
 ---
 title: "Tốt hơn nuốt hòn sắt cháy đỏ (Pháp Cú 308)"
-description: "Pháp Cú 308: các tỳ-kheo bên sông Vaggumudā khen nhau chứng quả để được cúng dường thức ăn ngon; Đức Phật dạy thà nuốt hòn sắt cháy đỏ còn hơn người ác giới ăn đồ ăn của quốc độ."
+description: "Pháp Cú 308: tỳ-kheo khen nhau chứng quả để được cúng dường; thà nuốt hòn sắt cháy đỏ còn hơn người ác giới ăn đồ ăn của quốc độ."
 pubDate: 2026-11-18T12:35:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

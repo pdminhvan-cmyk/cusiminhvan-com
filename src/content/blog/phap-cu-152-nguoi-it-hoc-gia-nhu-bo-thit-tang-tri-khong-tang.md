@@ -1,5 +1,6 @@
 ---
 title: "Người ít học, lớn già như con bò — thịt tăng mà trí không tăng (Pháp Cú 152)"
+seoTitle: "Pháp Cú 152: Người ít học lớn già như con bò"
 description: "Pháp Cú 152 và tích truyện Trưởng lão Lāḷudāyī hay nói pháp sai chỗ: người ít nghe kém học thì lớn già như con bò đực — chỉ thịt tăng chứ trí tuệ không tăng."
 pubDate: 2026-11-16T10:00:00-06:00
 category: "kinh-dien"

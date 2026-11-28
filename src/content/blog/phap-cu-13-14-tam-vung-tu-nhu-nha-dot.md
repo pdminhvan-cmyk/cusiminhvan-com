@@ -1,5 +1,6 @@
 ---
 title: "Tâm vụng tu như nhà dột, tâm khéo tu như nhà lợp kín (Pháp Cú 13-14)"
+seoTitle: "Pháp Cú 13-14: Tâm vụng tu như nhà dột"
 description: "Pháp Cú 13-14 và tích truyện Tôn giả Nan-đà: tâm chưa tu như ngôi nhà vụng lợp để tham dục dột vào, tâm khéo tu như nhà lợp kín mưa dục không thấm."
 pubDate: 2026-11-15T10:00:00-06:00
 category: "kinh-dien"

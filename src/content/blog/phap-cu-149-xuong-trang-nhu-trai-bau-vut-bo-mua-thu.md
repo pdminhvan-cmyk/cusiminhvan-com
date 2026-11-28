@@ -1,6 +1,6 @@
 ---
 title: "Xương trắng như trái bầu vứt bỏ mùa thu (Pháp Cú 149)"
-description: "Pháp Cú 149 và tích truyện nhóm tỳ-kheo tăng thượng mạn: tưởng đã hết tham ái mà đứng trước xác người mới chết dục vẫn khởi — Đức Phật chỉ cho họ thấy nắm xương tàn."
+description: "Pháp Cú 149 và tích nhóm tỳ-kheo tăng thượng mạn: tưởng đã hết tham ái, đứng trước xác người mới chết dục vẫn khởi; Đức Phật chỉ nắm xương tàn."
 pubDate: 2026-11-16T10:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,6 +1,6 @@
 ---
 title: "Tay không thương tích thì độc không ngấm (Pháp Cú 124)"
-description: "Pháp Cú 124 và tích thợ săn Kukkuṭamitta: vì sao người vợ đã chứng Dự lưu vẫn trao cung lưới cho chồng mà không mang tội — bàn tay lành lặn thì cầm thuốc độc cũng chẳng hề gì."
+description: "Pháp Cú 124 và tích thợ săn Kukkuṭamitta: vì sao người vợ chứng Dự lưu trao cung lưới cho chồng mà không mang tội — tay lành cầm thuốc độc chẳng hề gì."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

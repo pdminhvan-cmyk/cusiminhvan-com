@@ -1,6 +1,6 @@
 ---
 title: "Thế nào mới xứng danh pháp trụ (Pháp Cú 256-257)"
-description: "Pháp Cú 256-257: các Tỳ-kheo trú mưa thấy quan xử án nhận hối lộ; Đức Phật dạy xử sự chuyên chế không phải pháp trụ, người trí phân biệt chánh tà, công bằng mới xứng danh."
+description: "Pháp Cú 256–257: các tỳ-kheo thấy quan xử án nhận hối lộ; Đức Phật dạy xử chuyên chế không phải pháp trụ, người trí phân biệt chánh tà, xử công bằng."
 pubDate: 2026-11-18T12:15:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

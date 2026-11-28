@@ -1,6 +1,6 @@
 ---
 title: "Thân già cỗi, ổ bệnh tật, sống kết bằng chết (Pháp Cú 148)"
-description: "Pháp Cú 148 và tích truyện ni cô Uttarā thọ 120 tuổi vấp ngã bên đường — Đức Phật chỉ cho bà thấy tấm thân già nua này là ổ tật bệnh, mong manh, rồi tan rã, vì sống rốt cuộc chấm dứt bằng cái chết."
+description: "Pháp Cú 148 và tích ni cô Uttarā 120 tuổi vấp ngã bên đường: Đức Phật chỉ thân già này là ổ tật bệnh, mong manh, vì sống rốt cuộc chấm dứt bằng chết."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,6 +1,6 @@
 ---
 title: "Hận thù không dứt được hận thù (Pháp Cú 5)"
-description: "Pháp Cú 5 và tích truyện nàng dạ-xoa Kāḷī — mối oán báo kéo dài qua nhiều kiếp, và câu kệ Đức Phật dùng để cắt đứt nó: oán không bao giờ dứt bằng oán, chỉ dứt bằng không-oán."
+description: "Pháp Cú 5 và tích nàng dạ-xoa Kāḷī: mối oán kéo dài nhiều kiếp được cắt đứt bằng câu kệ — oán không dứt bằng oán, chỉ dứt bằng không-oán."
 pubDate: 2026-11-15T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

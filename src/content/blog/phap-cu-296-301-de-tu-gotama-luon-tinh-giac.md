@@ -1,6 +1,6 @@
 ---
 title: "Đệ tử Gotama luôn tự tỉnh giác (Pháp Cú 296-301)"
-description: "Pháp Cú 296-301: cậu bé con người bán củi ngủ một mình ngoài bãi tha ma, nhờ thói quen niệm Phật mà thoát nạn; Đức Phật dạy đệ tử Gotama ngày đêm niệm Phật, Pháp, Tăng, niệm thân, vui bất hại và tu tập."
+description: "Pháp Cú 296–301: cậu bé con người bán củi ngủ ngoài bãi tha ma nhờ niệm Phật mà thoát nạn; đệ tử Gotama ngày đêm niệm Phật, Pháp, Tăng và niệm thân."
 pubDate: 2026-11-18T11:50:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

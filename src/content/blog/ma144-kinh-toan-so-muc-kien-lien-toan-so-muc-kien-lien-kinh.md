@@ -1,5 +1,6 @@
 ---
 title: "MA144 - Kinh Toán Số Mục-kiền-liên (Trung A-hàm 144, tương đương MN107)"
+seoTitle: "MA144 - Kinh Toán Số Mục-kiền-liên (tương đương MN107)"
 description: "Toán số Mục-kiền-liên hỏi Phật: tu giải thoát có tuần tự từng bậc như đếm số không? Phật đáp bằng bảy bước tu nối nhau và ví dụ con đường đến Vương xá."
 pubDate: 2026-11-02T09:00:00+07:00
 category: "kinh-dien"

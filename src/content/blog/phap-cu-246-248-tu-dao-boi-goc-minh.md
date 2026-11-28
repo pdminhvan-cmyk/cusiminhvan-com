@@ -1,6 +1,6 @@
 ---
 title: "Tự đào bới gốc mình (Pháp Cú 246-248)"
-description: "Pháp Cú 246-248: năm trăm cư sĩ, mỗi người giữ một giới, cãi nhau xem giới nào khó nhất; Đức Phật dạy giới nào cũng khó giữ, và ai phạm năm điều ác thì ngay đời này tự đào bới gốc rễ của mình."
+description: "Pháp Cú 246–248: năm trăm cư sĩ cãi nhau giới nào khó giữ nhất; Đức Phật dạy giới nào cũng khó, ai phạm năm điều ác thì tự đào gốc rễ mình ngay đời này."
 pubDate: 2026-11-18T11:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

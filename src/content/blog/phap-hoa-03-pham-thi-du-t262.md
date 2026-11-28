@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 3: Phẩm Thí Dụ - Nhà lửa và ba cỗ xe (T262)"
-description: "Phẩm Thí Dụ Kinh Pháp Hoa: ông trưởng giả, ngôi nhà đang cháy, những đứa trẻ mải chơi, lời hứa ba thứ xe dê, hươu, trâu và chiếc xe lớn trâu trắng. Hán CBETA, bản dịch HT. Thích Trí Tịnh, giải thích theo Tứ đế và giáo lý nền tảng."
+seoTitle: "Kinh Pháp Hoa phẩm 3 Thí Dụ - Nhà lửa và ba cỗ xe"
+description: "Phẩm Thí Dụ Kinh Pháp Hoa: ông trưởng giả, ngôi nhà đang cháy, những đứa trẻ mải chơi, lời hứa ba thứ xe dê, hươu, trâu và chiếc xe lớn trâu trắng."
 pubDate: 2026-11-26T10:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

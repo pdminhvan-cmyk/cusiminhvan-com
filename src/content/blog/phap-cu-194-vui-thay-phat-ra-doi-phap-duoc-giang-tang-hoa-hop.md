@@ -1,5 +1,6 @@
 ---
 title: "Vui thay, Phật ra đời — Pháp được giảng — Tăng hòa hợp (Pháp Cú 194)"
+seoTitle: "Pháp Cú 194: Vui thay Phật ra đời, Tăng hòa hợp"
 description: "Pháp Cú 194: 500 vị tỳ-kheo bàn điều gì là an lạc thật. Đức Phật chỉ ba niềm vui không buộc khổ — Phật ra đời, Pháp được giảng, Tăng hòa hợp."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"

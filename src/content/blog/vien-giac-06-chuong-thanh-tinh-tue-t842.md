@@ -1,6 +1,7 @@
 ---
 title: "Kinh Viên Giác chương 6: Thanh Tịnh Tuệ - Bốn bậc tùy thuận tánh giác (T842)"
-description: "Chương Thanh Tịnh Tuệ Kinh Viên Giác: tánh giác không thủ không chứng; bốn bậc tùy thuận (phàm phu, Bồ-tát chưa nhập địa, đã nhập địa, Như Lai); kinh như ngón tay chỉ mặt trăng. Hán CBETA T842, bản dịch HT. Thích Thanh Từ, đối chiếu kinh Pali."
+seoTitle: "Viên Giác chương 6 Thanh Tịnh Tuệ: Bốn bậc tùy thuận"
+description: "Chương Thanh Tịnh Tuệ Kinh Viên Giác: tánh giác không thủ không chứng; bốn bậc tùy thuận từ phàm phu đến Như Lai; kinh như ngón tay chỉ mặt trăng."
 pubDate: 2026-11-26T15:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

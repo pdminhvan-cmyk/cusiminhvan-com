@@ -1,6 +1,6 @@
 ---
 title: "Người trí gần bậc trí, mau hiểu Chánh pháp (Pháp Cú 65)"
-description: "Pháp Cú 65 và tích truyện ba mươi vị tỳ-kheo xứ Pàtheyyaka chứng A-la-hán chỉ sau một thời pháp: người có trí dù thân cận bậc trí trong chốc lát cũng mau thấu pháp, như lưỡi biết ngay vị canh."
+description: "Pháp Cú 65 và ba mươi tỳ-kheo Pāṭheyyaka chứng quả sau một thời pháp: người trí thân cận bậc trí chốc lát cũng thấu pháp, như lưỡi biết vị canh."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,6 +1,6 @@
 ---
 title: "Tự cắt dây ái dục (Pháp Cú 285)"
-description: "Pháp Cú 285: vị tỳ-kheo trẻ xuất thân thợ bạc nhìn đóa sen vàng héo úa mà thấy vô thường; Đức Phật dạy hãy tự cắt ái như tay bẻ sen thu, tu đạo tịch tịnh dẫn đến Niết-bàn."
+description: "Pháp Cú 285: tỳ-kheo trẻ xuất thân thợ bạc nhìn sen vàng héo úa mà thấy vô thường; hãy tự cắt ái như tay bẻ sen thu, tu đạo tịch tịnh đến Niết-bàn."
 pubDate: 2026-11-18T10:35:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

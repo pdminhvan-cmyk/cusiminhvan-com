@@ -1,6 +1,7 @@
 ---
 title: "Kinh Viên Giác chương 5: Di Lặc - Ái là gốc luân hồi, hai chướng và năm tánh (T842)"
-description: "Chương Di Lặc Kinh Viên Giác: gốc luân hồi là ái dục; hai chướng (lý chướng, sự chướng) và năm chủng tánh; muốn ra khỏi luân hồi trước phải đoạn tham dục, trừ khát ái, gặp thầy chân chánh. Hán CBETA T842, bản dịch HT. Thích Thanh Từ, đối chiếu kinh Pali."
+seoTitle: "Viên Giác chương 5 Di Lặc: Ái là gốc luân hồi"
+description: "Chương Di Lặc Kinh Viên Giác: gốc luân hồi là ái dục; hai chướng và năm chủng tánh; muốn ra khỏi luân hồi trước phải đoạn tham dục, gặp thầy chân chánh."
 pubDate: 2026-11-26T14:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

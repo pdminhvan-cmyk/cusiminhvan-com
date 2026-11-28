@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 22: Phẩm Chúc Lụy - Ba lần xoa đầu và lời phó chúc (T262)"
-description: "Phẩm Chúc Lụy Kinh Pháp Hoa (T262 phẩm 22): Đức Phật ba lần xoa đầu các Bồ-tát, phó chúc pháp; Như Lai là đại thí chủ không bỏn sẻn. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pali."
+seoTitle: "Pháp Hoa phẩm 22 Chúc Lụy: Ba lần xoa đầu phó chúc"
+description: "Phẩm Chúc Lụy Kinh Pháp Hoa (T262 phẩm 22): Đức Phật ba lần xoa đầu các Bồ-tát, phó chúc pháp; Như Lai là đại thí chủ không bỏn sẻn. Hán CBETA, bản dịch HT."
 pubDate: 2026-11-26T13:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

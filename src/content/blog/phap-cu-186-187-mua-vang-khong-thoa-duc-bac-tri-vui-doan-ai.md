@@ -1,6 +1,6 @@
 ---
 title: "Mưa vàng cũng không thỏa lòng dục (Pháp Cú 186-187)"
-description: "Pháp Cú 186-187 và tích vị tỳ-kheo chán nản vì 100 đồng vàng thừa kế: dù mưa tiền vàng cũng không no được lòng dục; đệ tử bậc Chánh giác chỉ vui trong sự đoạn tận ái."
+description: "Pháp Cú 186–187 và tích vị tỳ-kheo chán nản vì 100 đồng vàng thừa kế: mưa tiền vàng cũng không no lòng dục; đệ tử Phật chỉ vui trong đoạn tận ái."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

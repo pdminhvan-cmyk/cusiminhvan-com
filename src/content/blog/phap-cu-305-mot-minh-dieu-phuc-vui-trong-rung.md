@@ -1,6 +1,6 @@
 ---
 title: "Một mình điều phục, vui trong rừng sâu (Pháp Cú 305)"
-description: "Pháp Cú 305: Trưởng lão Ekavihārī nổi tiếng đi, đứng, ngồi một mình; Đức Phật khen hạnh độc cư: ngồi nằm một mình, đi một mình không mệt mỏi, tự điều phục, sống an vui nơi rừng sâu."
+description: "Pháp Cú 305: Trưởng lão Ekavihārī đi đứng ngồi một mình; Đức Phật khen hạnh độc cư: một mình không mệt mỏi, tự điều phục, an vui nơi rừng sâu."
 pubDate: 2026-11-18T11:45:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

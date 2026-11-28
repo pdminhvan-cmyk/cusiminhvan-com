@@ -1,6 +1,6 @@
 ---
 title: "Kinh Kim Cang Bát-nhã (T235) - Bài 5: Như mộng, như huyễn"
-description: "Kinh Kim Cang phần 20–32, phần kết (bản Cưu-ma-la-thập): thuyết pháp mà không có pháp để nói, kệ 'nhược dĩ sắc kiến ngã', không rơi vào đoạn diệt, Như Lai không đến không đi, và bài kệ 'nhất thiết hữu vi pháp, như mộng huyễn bào ảnh'. Hán CBETA, bản dịch HT. Thích Trí Tịnh và giải thích."
+description: "Kinh Kim Cang phần 20–32: thuyết pháp mà không pháp để nói, kệ “nhược dĩ sắc kiến ngã” và “nhất thiết hữu vi pháp, như mộng huyễn bào ảnh”."
 pubDate: 2026-11-26T04:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

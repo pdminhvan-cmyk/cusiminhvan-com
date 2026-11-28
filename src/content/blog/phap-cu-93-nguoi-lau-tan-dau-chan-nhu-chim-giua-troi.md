@@ -1,5 +1,6 @@
 ---
 title: "Dấu chân người lậu tận khó tìm như chim giữa trời (Pháp Cú 93)"
+seoTitle: "Pháp Cú 93: Dấu chân người lậu tận như chim giữa trời"
 description: "Pháp Cú 93 và chuyện Tôn giả Anuruddha: người dứt sạch lậu hoặc, không tham đắm miếng ăn, lấy Không và Vô tướng làm hành xứ, dấu vết khó dò như chim giữa trời."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"

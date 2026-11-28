@@ -1,6 +1,6 @@
 ---
 title: "Nói lưu loát chưa phải người hiền thiện (Pháp Cú 262-263)"
-description: "Pháp Cú 262-263: vài vị tỳ-kheo giỏi giảng muốn được học trò hầu hạ nên xin Phật ra lệnh; Ngài dạy nói lưu loát, sắc mặt đẹp không làm nên người hiền thiện nếu còn ganh, tham, dối trá."
+description: "Pháp Cú 262–263: vài tỳ-kheo giỏi giảng muốn được học trò hầu hạ; nói lưu loát, sắc mặt đẹp không làm nên người hiền thiện nếu còn ganh, tham, dối trá."
 pubDate: 2026-11-18T10:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

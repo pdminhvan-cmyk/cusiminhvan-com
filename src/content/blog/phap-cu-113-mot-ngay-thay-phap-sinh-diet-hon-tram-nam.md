@@ -1,5 +1,6 @@
 ---
 title: "Một ngày thấy pháp sinh diệt hơn trăm năm không thấy (Pháp Cú 113)"
+seoTitle: "Pháp Cú 113: Một ngày thấy pháp sinh diệt"
 description: "Pháp Cú 113 và tích truyện bà Paṭācārā mất sạch người thân rồi tỉnh ngộ: sống trăm năm không thấy pháp sinh diệt, chẳng bằng một ngày thấy được."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"

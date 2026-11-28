@@ -1,6 +1,7 @@
 ---
 title: "Kinh Duy-ma-cật phẩm 7: Phẩm Quán Chúng Sinh - Hạnh Từ chân thật và thiên nữ rải hoa (T475)"
-description: "Phẩm Quán Chúng Sinh Kinh Duy-ma-cật: quán chúng sanh như trăng trong nước mà vẫn hành Từ chân thật; hoa trời dính áo người còn tập khí; tất cả pháp không phải nam, không phải nữ. Hán CBETA T475, bản dịch HT. Thích Duy Lực, đối chiếu kinh Pali."
+seoTitle: "Duy-ma-cật phẩm 7 Quán Chúng Sinh: Thiên nữ rải hoa"
+description: "Phẩm Quán Chúng Sinh Kinh Duy-ma-cật: quán chúng sinh như trăng trong nước mà vẫn hành Từ chân thật; hoa trời dính áo người còn tập khí."
 pubDate: 2026-11-26T13:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

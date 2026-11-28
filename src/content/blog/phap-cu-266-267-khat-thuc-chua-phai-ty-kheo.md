@@ -1,6 +1,6 @@
 ---
 title: "Khất thực chưa phải là Tỳ-kheo (Pháp Cú 266-267)"
-description: "Pháp Cú 266-267: một Bà-la-môn đi xin ăn đòi Đức Phật gọi mình là tỳ-kheo; Ngài dạy chỉ khất thực nhờ người chưa phải tỳ-kheo, người vượt qua thiện ác, sống phạm hạnh mới xứng danh."
+description: "Pháp Cú 266–267: Bà-la-môn đi xin ăn đòi được gọi là tỳ-kheo; chỉ khất thực chưa phải tỳ-kheo, người vượt thiện ác, sống phạm hạnh mới xứng danh."
 pubDate: 2026-11-18T10:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,6 +1,6 @@
 ---
 title: "Đốn rừng ái dục (Pháp Cú 283-284)"
-description: "Pháp Cú 283-284: các vị tỳ-kheo già khóc thương nữ thí chủ cũ; Đức Phật dạy hãy đốn cả rừng ái dục, vì còn chút ái chưa cắt thì tâm vẫn bị buộc ràng như bê con bám mẹ."
+description: "Pháp Cú 283–284: tỳ-kheo già khóc thương nữ thí chủ cũ; hãy đốn cả rừng ái dục, còn chút ái chưa cắt thì tâm vẫn bị buộc như bê con bám mẹ."
 pubDate: 2026-11-18T10:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

@@ -1,6 +1,6 @@
 ---
 title: "Hãy tự làm hòn đảo - người con của đồ tể (Pháp Cú 235-238)"
-description: "Pháp Cú 235-238: người đồ tể mổ bò chết thảm, đứa con bỏ trốn, thành thợ bạc, sống đến già không làm việc lành. Các con mời Đức Phật cúng dường hồi hướng; Ngài dạy ông lão: đời như lá úa, đường dài thiếu tư lương, hãy tự làm hòn đảo cho mình."
+description: "Pháp Cú 235-238: người đồ tể mổ bò chết thảm, đứa con bỏ trốn, thành thợ bạc, sống đến già không làm việc lành."
 pubDate: 2026-11-18T10:42:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

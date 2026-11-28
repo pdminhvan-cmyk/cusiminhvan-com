@@ -1,6 +1,6 @@
 ---
 title: "Ai ở đời, đoạn dục (Pháp Cú 415)"
-description: "Pháp Cú 415: Tỳ-kheo Sundarasamudda (Mỹ Hải) bị một cô gái giang hồ được cha mẹ ông nhờ dụ về, dẫn lên tầng lầu thứ bảy để quyến rũ; Đức Phật từ Kỳ Viên hiện thân dạy, và ông chứng A-la-hán."
+description: "Pháp Cú 415: tỳ-kheo Sundarasamudda bị cô gái giang hồ quyến rũ trên lầu bảy; Đức Phật từ Kỳ Viên hiện thân dạy, và vị ấy chứng A-la-hán."
 pubDate: 2026-11-18T21:08:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

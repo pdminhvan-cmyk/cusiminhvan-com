@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 10: Phẩm Pháp Sư - Nhà, áo và tòa Như Lai (T262)"
-description: "Phẩm Pháp Sư Kinh Pháp Hoa: người thọ trì, giảng nói kinh; thí dụ đào giếng nơi gò cao; vào nhà Như Lai (từ bi), mặc áo Như Lai (nhu hòa nhẫn nhục), ngồi tòa Như Lai (các pháp không). Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pali."
+seoTitle: "Kinh Pháp Hoa phẩm 10 Pháp Sư - Nhà, áo và tòa Như Lai"
+description: "Phẩm Pháp Sư Kinh Pháp Hoa: người thọ trì, giảng kinh vào nhà Như Lai (từ bi), mặc áo Như Lai (nhẫn nhục), ngồi tòa Như Lai (các pháp không)."
 pubDate: 2026-11-26T11:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

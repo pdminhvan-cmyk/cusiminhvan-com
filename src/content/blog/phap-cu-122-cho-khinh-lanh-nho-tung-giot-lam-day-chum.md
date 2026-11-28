@@ -1,5 +1,6 @@
 ---
 title: "Chớ khinh điều lành nhỏ, từng giọt làm đầy chum (Pháp Cú 122)"
+seoTitle: "Pháp Cú 122: Chớ khinh điều lành nhỏ"
 description: "Pháp Cú 122 và tích truyện Bá hộ Chân Mèo keo kiệt: đừng coi thường việc lành nhỏ cho rằng 'nó chẳng đến mình' — như giọt nước nhỏ mãi cũng làm đầy chum."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"

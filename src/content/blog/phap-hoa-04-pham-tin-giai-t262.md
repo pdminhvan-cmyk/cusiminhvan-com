@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 4: Phẩm Tín Giải - Người con cùng khổ (T262)"
-description: "Phẩm Tín Giải Kinh Pháp Hoa: bốn vị đại đệ tử kể thí dụ người con bỏ nhà ra đi, trở về làm thuê hốt phân cho chính cha mình suốt hai mươi năm, rồi được trao toàn bộ gia tài. Hán CBETA, bản dịch HT. Thích Trí Tịnh, giải thích theo giáo lý nền tảng."
+seoTitle: "Kinh Pháp Hoa phẩm 4 Tín Giải - Người con cùng khổ"
+description: "Phẩm Tín Giải Kinh Pháp Hoa: thí dụ người con bỏ nhà đi, về làm thuê hốt phân cho cha suốt hai mươi năm, rồi được trao toàn bộ gia tài."
 pubDate: 2026-11-26T10:15:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

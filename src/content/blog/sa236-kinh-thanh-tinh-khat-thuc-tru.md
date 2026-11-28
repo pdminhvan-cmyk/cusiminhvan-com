@@ -1,5 +1,6 @@
 ---
 title: "SA236 - Kinh Thanh Tịnh Khất Thực Trụ (Tạp A-hàm 236, tương đương MN151)"
+seoTitle: "SA236 - Kinh Thanh Tịnh Khất Thực Trụ (tương đương MN151)"
 description: "Xá-lợi-phất an trú 'Không tam-muội', được Phật khen là thiền bậc thượng tọa; từ đó Ngài dạy khuôn tự soi mắt thấy sắc để mỗi vòng khất thực hóa thanh tịnh."
 pubDate: 2026-11-11T21:30:00+07:00
 category: "kinh-dien"

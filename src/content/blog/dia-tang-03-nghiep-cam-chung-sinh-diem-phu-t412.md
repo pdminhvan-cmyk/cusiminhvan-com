@@ -1,6 +1,7 @@
 ---
 title: "Kinh Địa Tạng phần 3: Nghiệp cảm của chúng sinh cõi Diêm-phù (T412)"
-description: "Phẩm 4 Kinh Địa Tạng: hai vị vua phát nguyện, cô gái Quang Mục cứu mẹ, và danh sách tùy bệnh cho thuốc: mỗi nghiệp xấu được chỉ rõ quả của nó. Đọc như giáo lý nghiệp quả và hiếu đạo. Hán CBETA T412, bản dịch HT. Thích Trí Tịnh, đối chiếu MN 135."
+seoTitle: "Kinh Địa Tạng phần 3: Nghiệp cảm của chúng sinh cõi Diêm-phù"
+description: "Phẩm 4 Kinh Địa Tạng: hai vị vua phát nguyện, cô gái Quang Mục cứu mẹ, và danh sách tùy bệnh cho thuốc: mỗi nghiệp xấu được chỉ rõ quả của nó."
 pubDate: 2026-11-26T16:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

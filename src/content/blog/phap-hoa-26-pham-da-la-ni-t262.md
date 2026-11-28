@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 26: Phẩm Đà-la-ni - Giữ gìn người hành trì Chánh pháp (T262)"
-description: "Phẩm Đà-la-ni Kinh Pháp Hoa: phước của người thọ trì dù một bài kệ bốn câu; các Bồ-tát, Thiên vương, La-sát nữ phát nguyện ủng hộ người nói pháp. Đà-la-ni là 'nắm giữ': Pháp giữ gìn người sống theo Pháp. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pali."
+seoTitle: "Pháp Hoa phẩm 26 Đà-la-ni: Giữ gìn người hành trì"
+description: "Phẩm Đà-la-ni Kinh Pháp Hoa: phước của người thọ trì dù một bài kệ bốn câu; các Bồ-tát, Thiên vương, La-sát nữ phát nguyện ủng hộ người nói pháp."
 pubDate: 2026-11-26T14:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

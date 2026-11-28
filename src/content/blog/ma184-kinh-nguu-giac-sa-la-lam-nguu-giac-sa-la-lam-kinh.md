@@ -1,5 +1,6 @@
 ---
 title: "MA184 - Kinh Ngưu Giác Sa-la Lâm (Trung A-hàm 184, tương đương MN32)"
+seoTitle: "MA184 - Kinh Ngưu Giác Sa-la Lâm (tương đương MN32)"
 description: "Bảy đại đệ tử, mỗi vị nêu một hạng Tỳ-kheo làm rực sáng rừng Ngưu giác sa-la; Thế Tôn ấn chứng tất cả rồi chỉ ra lý tưởng của riêng Ngài."
 pubDate: 2026-11-01T09:00:00+07:00
 category: "kinh-dien"

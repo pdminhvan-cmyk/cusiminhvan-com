@@ -1,6 +1,6 @@
 ---
 title: "Không chấp Ta, của Ta (Pháp Cú 367)"
-description: "Pháp Cú 367: người Bà-la-môn cúng dường năm lần phần đầu tiên của vụ lúa hỏi thế nào là tỳ-kheo; Đức Phật dạy người không chấp danh sắc là ta, của ta mới xứng danh tỳ-kheo."
+description: "Pháp Cú 367: Bà-la-môn cúng dường năm lần phần lúa đầu vụ hỏi thế nào là tỳ-kheo; Đức Phật dạy người không chấp danh sắc là ta, của ta mới xứng danh."
 pubDate: 2026-11-18T21:05:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

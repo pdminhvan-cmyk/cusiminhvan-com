@@ -1,6 +1,6 @@
 ---
 title: "Tâm lay động như cá mắc cạn (Pháp Cú 33-34)"
-description: "Pháp Cú 33-34 và tích truyện Tôn giả Meghiya: bỏ Phật vào vườn xoài tu một mình mà tâm bị ba tà tư duy thiêu đốt — tâm lay động khó giữ, người trí uốn thẳng nó như thợ tên, và nó quẫy như cá bị quăng lên bờ."
+description: "Pháp Cú 33–34 và tích Tôn giả Meghiya vào vườn xoài tu một mình bị tà tư duy thiêu đốt: tâm lay động khó giữ, người trí uốn thẳng nó như thợ làm tên."
 pubDate: 2026-11-15T07:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

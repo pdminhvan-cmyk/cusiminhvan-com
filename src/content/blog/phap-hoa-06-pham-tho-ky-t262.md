@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 6: Phẩm Thọ Ký - Như người đói gặp cỗ vua (T262)"
-description: "Phẩm Thọ Ký Kinh Pháp Hoa: Đức Phật thọ ký cho Ca-diếp, Tu-bồ-đề, Ca-chiên-diên, Mục-kiền-liên; các vị xin thọ ký như người đói từ xứ đói đến gặp cỗ vua mà chưa dám ăn. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pāli."
+seoTitle: "Kinh Pháp Hoa phẩm 6 Thọ Ký - Như người đói gặp cỗ vua"
+description: "Phẩm Thọ Ký Kinh Pháp Hoa: Ca-diếp, Tu-bồ-đề, Ca-chiên-diên, Mục-kiền-liên được thọ ký, như người đói gặp cỗ vua mà chưa dám ăn."
 pubDate: 2026-11-26T10:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

@@ -1,6 +1,7 @@
 ---
 title: "Kinh Kim Cang Bát-nhã (T235) - Bài 3: Thọ trì kinh và nhẫn nhục ba-la-mật"
-description: "Kinh Kim Cang phần 11–14 (bản Cưu-ma-la-thập): tên kinh, Tu-bồ-đề rơi lệ khi hiểu nghĩa kinh, chuyện vua Ca-lợi và nhẫn nhục không thấy có ta, ví dụ người vào chỗ tối và người có mắt sáng. Hán CBETA, bản dịch HT. Thích Trí Tịnh và giải thích."
+seoTitle: "Kinh Kim Cang Bài 3: Thọ trì kinh và nhẫn nhục ba-la-mật"
+description: "Kinh Kim Cang phần 11–14: Tu-bồ-đề rơi lệ khi hiểu nghĩa kinh, chuyện vua Ca-lợi và nhẫn nhục không thấy có ta, ví dụ người có mắt sáng."
 pubDate: 2026-11-26T04:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

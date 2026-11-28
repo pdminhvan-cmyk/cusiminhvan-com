@@ -1,5 +1,6 @@
 ---
 title: "MA165 - Kinh Ôn Tuyền Lâm Thiên (Trung A-hàm 165, tương đương MN133)"
+seoTitle: "MA165 - Kinh Ôn Tuyền Lâm Thiên (tương đương MN133)"
 description: "Bản Hán của Kinh Nhất Dạ Hiền Giả: thiên thần Chánh Điện nhắc Tam-di-đề học kệ, Phật đọc xong lặng vào thất, Tôn giả Đại Ca-chiên-diên giải rộng qua sáu căn."
 pubDate: 2026-11-07T09:00:00+07:00
 category: "kinh-dien"

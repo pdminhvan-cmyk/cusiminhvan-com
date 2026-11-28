@@ -1,5 +1,6 @@
 ---
 title: "Quy y Tam Bảo và Bốn Thánh Đế mới là nơi nương tựa an ổn (Pháp Cú 188–192)"
+seoTitle: "Pháp Cú 188-192: Quy y Tam Bảo, nơi nương tựa an ổn"
 description: "Pháp Cú 188–192 và tích truyện Bà-la-môn Aggidatta: nương núi rừng cây cối không thoát khổ, chỉ quy y Phật–Pháp–Tăng và thấy rõ Tứ Đế mới an ổn tối thượng."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"

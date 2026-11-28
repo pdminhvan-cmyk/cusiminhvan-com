@@ -1,6 +1,6 @@
 ---
 title: "Như hoa Vassika (Pháp Cú 377)"
-description: "Pháp Cú 377: năm trăm tỳ-kheo hành thiền trong rừng thấy hoa lài sáng nở chiều rụng, quyết tâm diệt tham sân si; Đức Phật dạy hãy buông tham sân như hoa vassika rũ cánh úa tàn."
+description: "Pháp Cú 377: tỳ-kheo hành thiền trong rừng thấy hoa lài sáng nở chiều rụng; Đức Phật dạy hãy buông tham sân như hoa vassika rũ cánh úa tàn."
 pubDate: 2026-11-18T21:15:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

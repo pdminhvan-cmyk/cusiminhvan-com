@@ -1,6 +1,7 @@
 ---
 title: "Đủ giới đức, chánh kiến - Tôn giả Ca-diếp được cúng bánh (Pháp Cú 217)"
-description: "Pháp Cú 217: năm trăm thanh niên mang bánh đi ngang Đức Phật không mời ai, gặp Tôn giả Ca-diếp liền dâng hết; Ngài dạy người đủ giới đức được quần chúng ái kính."
+seoTitle: "Pháp Cú 217: Đủ giới đức, chánh kiến, Ca-diếp được cúng"
+description: "Pháp Cú 217: năm trăm thanh niên mang bánh đi ngang Đức Phật không mời, gặp Tôn giả Ca-diếp liền dâng hết; người đủ giới đức được quần chúng ái kính."
 pubDate: 2026-11-18T09:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

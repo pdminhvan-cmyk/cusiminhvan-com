@@ -1,6 +1,6 @@
 ---
 title: "Tất cả hành khổ đau (Pháp Cú 278)"
-description: "Pháp Cú 278: năm trăm tỳ-kheo tu trong rừng chưa đắc quả; Đức Phật dạy quán khổ tướng - với tuệ thấy tất cả hành là khổ thì nhàm chán đau khổ, đó là con đường thanh tịnh."
+description: "Pháp Cú 278: năm trăm tỳ-kheo tu rừng chưa đắc quả; Đức Phật dạy quán khổ tướng — với tuệ thấy tất cả hành là khổ thì nhàm chán, đó là đường thanh tịnh."
 pubDate: 2026-11-18T11:25:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

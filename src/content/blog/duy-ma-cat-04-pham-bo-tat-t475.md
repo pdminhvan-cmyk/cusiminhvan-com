@@ -1,6 +1,7 @@
 ---
 title: "Kinh Duy-ma-cật phẩm 4: Phẩm Bồ Tát - Trực tâm là đạo tràng, một ngọn đèn thắp nghìn đèn (T475)"
-description: "Phẩm Bồ Tát Kinh Duy-ma-cật: trực tâm là đạo tràng, pháp môn Vô Tận Đăng cho các thiên nữ, và bố thí bình đẳng cho người ăn xin nghèo nhất. Hán CBETA T475, bản dịch HT. Thích Duy Lực, đối chiếu kinh Pali."
+seoTitle: "Duy-ma-cật phẩm 4 Bồ Tát: Trực tâm là đạo tràng"
+description: "Phẩm Bồ Tát Kinh Duy-ma-cật: trực tâm là đạo tràng, pháp môn Vô Tận Đăng cho các thiên nữ, và bố thí bình đẳng cho người ăn xin nghèo nhất."
 pubDate: 2026-11-26T13:15:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

@@ -1,6 +1,6 @@
 ---
 title: "Một đường lợi dưỡng, một nẻo Niết-bàn (Pháp Cú 75)"
-description: "Pháp Cú 75 và chuyện sa-di Tissa ở rừng: lợi dưỡng cung kính là một con đường, Niết-bàn là một nẻo khác — người đệ tử Phật biết rõ thì buông cung kính mà tu hạnh viễn ly."
+description: "Pháp Cú 75 và sa-di Tissa ở rừng: lợi dưỡng cung kính là một đường, Niết-bàn là nẻo khác — đệ tử Phật buông cung kính mà tu hạnh viễn ly."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

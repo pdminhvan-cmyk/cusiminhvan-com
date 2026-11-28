@@ -1,6 +1,6 @@
 ---
 title: "Cái tài của kẻ ngu chỉ sinh ra để hại nó (Pháp Cú 72)"
-description: "Pháp Cú 72 và tích ngạ quỷ bị búa đập đầu: kẻ ngu học tài bắn sạn rồi giết một vị Phật Độc Giác — cái 'tài trí' ấy chỉ sinh để hại nó, phá phước và đập vỡ đầu nó."
+description: "Pháp Cú 72 và tích ngạ quỷ bị búa đập đầu: kẻ ngu học tài bắn sạn rồi giết vị Độc Giác — cái “tài trí” ấy chỉ sinh ra để hại chính nó."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

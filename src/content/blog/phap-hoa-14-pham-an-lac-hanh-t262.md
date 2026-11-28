@@ -1,6 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 14: Phẩm An Lạc Hạnh - Bốn hạnh an lạc và viên ngọc trong búi tóc (T262)"
-description: "Phẩm An Lạc Hạnh Kinh Pháp Hoa: Bồ-tát giữ kinh trong đời ác nhờ bốn hạnh an lạc - chỗ hành và chỗ gần gũi, lời nói, tâm ý, thệ nguyện; thí dụ viên minh châu trong búi tóc vua. Hán CBETA, bản dịch HT. Thích Trí Tịnh, đối chiếu kinh Pali."
+seoTitle: "Pháp Hoa phẩm 14 An Lạc Hạnh: Bốn hạnh an lạc"
+description: "Phẩm An Lạc Hạnh Kinh Pháp Hoa: Bồ-tát giữ kinh trong đời ác nhờ bốn hạnh an lạc; thí dụ viên minh châu trong búi tóc vua. Bản HT. Thích Trí Tịnh."
 pubDate: 2026-11-26T11:50:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

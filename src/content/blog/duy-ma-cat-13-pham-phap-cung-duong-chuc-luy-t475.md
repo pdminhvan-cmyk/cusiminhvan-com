@@ -1,6 +1,7 @@
 ---
 title: "Kinh Duy-ma-cật phẩm 13-14: Phẩm Pháp Cúng Dường và Phẩm Chúc Lụy - Sống đúng pháp là cúng dường cao nhất (T475)"
-description: "Phẩm Pháp Cúng Dường và Phẩm Chúc Lụy Kinh Duy-ma-cật: chuyện vương tử Nguyệt Cái, pháp cúng dường là quán mười hai nhân duyên và y nghĩa không y ngữ; lời dặn Di-lặc về hai hạng Bồ-tát sơ học. Hán CBETA T475, bản dịch HT. Thích Duy Lực."
+seoTitle: "Duy-ma-cật phẩm 13-14: Pháp cúng dường và Chúc Lụy"
+description: "Phẩm Pháp Cúng Dường và Chúc Lụy Kinh Duy-ma-cật: chuyện vương tử Nguyệt Cái, pháp cúng dường là quán mười hai nhân duyên, lời dặn Di-lặc."
 pubDate: 2026-11-26T14:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"

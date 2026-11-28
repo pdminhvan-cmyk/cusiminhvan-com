@@ -1,6 +1,6 @@
 ---
 title: "Thân này rồi nằm trên đất như khúc gỗ (Pháp Cú 41)"
-description: "Pháp Cú 41 và tích truyện Trưởng lão Tissa thân lở loét hôi thối bị đồng tu bỏ rơi — Đức Phật tự tay nấu nước tắm rửa rồi dạy về thân vô thường như khúc gỗ vô dụng."
+description: "Pháp Cú 41 và tích Trưởng lão Tissa thân lở loét bị đồng tu bỏ rơi; Đức Phật tự tay nấu nước tắm rửa, dạy thân vô thường như khúc gỗ vô dụng."
 pubDate: 2026-11-16T09:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

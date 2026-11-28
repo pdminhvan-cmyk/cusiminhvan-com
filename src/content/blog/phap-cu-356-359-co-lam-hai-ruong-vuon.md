@@ -1,6 +1,6 @@
 ---
 title: "Cỏ làm hại ruộng vườn (Pháp Cú 356-359)"
-description: "Pháp Cú 356-359: Aṅkura bố thí rất nhiều suốt thời gian dài, Indaka chỉ cúng một muỗng cơm cho Tôn giả A-na-luật mà được phước lớn hơn; Đức Phật dạy bố thí người ly tham, sân, si, dục thì được quả lớn."
+description: "Pháp Cú 356–359: Indaka cúng một muỗng cơm cho Tôn giả A-na-luật được phước hơn Aṅkura bố thí lâu dài; bố thí người ly tham, sân, si thì được quả lớn."
 pubDate: 2026-11-18T20:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"
