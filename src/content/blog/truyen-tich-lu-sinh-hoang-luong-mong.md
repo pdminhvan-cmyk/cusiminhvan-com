@@ -132,4 +132,4 @@ Truyện gốc mang màu Đạo gia, nhưng hình ảnh "đời như mộng" r�
 
 ## Nguồn tham khảo
 
-- Thẩm Ký Tế, *Chẩm trung ký* (truyền kỳ đời Đường). Bài diễn ý, chưa đối chiếu nguyên văn trực tuyến.
+- Thẩm Ký Tế, *Chẩm trung ký* (truyền kỳ đời Đường). Nguyên văn đối chiếu Wikisource (zh.wikisource.org/wiki/枕中記), kiểm 28/11/2026.
