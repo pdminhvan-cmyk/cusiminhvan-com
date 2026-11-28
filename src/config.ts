@@ -48,6 +48,7 @@ export const subcategories: Record<string, { slug: string; name: string; desc: s
     { slug: 'tieng-han-co', name: 'Tiếng Hán cổ', desc: 'Tiếng Hán cổ (文言) để đọc kinh điển Hán tạng: chữ, ngữ pháp, thuật ngữ.' },
     { slug: 'tieng-pali', name: 'Tiếng Pāḷi', desc: 'Tiếng Pāḷi để đọc kinh điển Nam truyền: chữ viết, ngữ pháp, từ vựng.' },
     { slug: 'lich-su-ton-giao-the-gioi', name: 'Lịch sử Tôn giáo Thế giới', desc: 'Nghiên cứu về các tôn giáo trên thế giới' },
+    { slug: 'truyen-ke-ke-tho', name: 'Truyện kể – Kệ – Thơ', desc: 'Truyện tích, ngụ ngôn, thiền thoại, kệ và thơ Phật giáo ngoài Kinh tạng, có nguồn gốc và đối chiếu lời Phật dạy.' },
   ],
 };
 
