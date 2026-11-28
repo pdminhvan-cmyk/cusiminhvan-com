@@ -1,0 +1,53 @@
+---
+term: "Bát giải thoát (tám giải thoát)"
+aliases: ["Bát giải thoát", "Tám giải thoát", "Bát bối xả", "Diệt thọ tưởng", "Vimokkha", "Attha vimokkha", "Vimoksa", "Eight liberations", "Eight deliverances", "八背捨", "aṭṭha vimokkhā", "aṣṭa vimokṣa", "Eight liberations", "八解脫"]
+seoTitle: "Bát giải thoát là gì? Tám giải thoát theo kinh AN 8.66"
+seoDescription: "Bát giải thoát là gì: tám tầng định vượt dần sắc tưởng; kinh AN 8.66 kể từ có sắc thấy các sắc, qua bốn xứ vô sắc, đến chứng và an trú Diệt thọ tưởng."
+hanViet: "Bát giải thoát"
+type: thuat-ngu
+image: "/images/posts/tra-cuu-bat-giai-thoat-hero-v1.webp"
+group: tu-tap
+summary: "Tám tầng thiền định giải thoát dần khỏi sắc tưởng: ba giải thoát liên hệ sắc, bốn xứ vô sắc, và cuối cùng là Diệt thọ tưởng định."
+posts: []
+related: []
+updated: 2026-11-27
+pali: "aṭṭha vimokkhā"
+brahmi: "𑀅𑀝𑁆𑀞 𑀯𑀺𑀫𑁄𑀓𑁆𑀔𑀸"
+sanskrit: "aṣṭa vimokṣa"
+devanagari: "अष्ट विमोक्ष"
+siddham: "𑖀𑖬𑖿𑖘 𑖪𑖰𑖦𑖺𑖎𑖿𑖬"
+english: "Eight liberations"
+han: "八解脫"
+definition: |
+  **Bát giải thoát** (chữ Hán 八解脫 (Bát giải thoát), cũng dịch 八背捨 (bát bối xả)) dịch từ Pali *aṭṭha vimokkhā*, Sanskrit *aṣṭa vimokṣa*: tám sự thoát ra. Chữ giải thoát ở đây là thoát khỏi một loại tưởng trói tâm, chưa phải [giải thoát](/tra-cuu/giai-thoat/) rốt ráo.
+
+  Bát giải thoát là gì? Là tám nấc [định](/tra-cuu/chanh-dinh/): ba nấc đầu còn làm việc với sắc, bốn nấc sau là [bốn xứ vô sắc](/tra-cuu/tu-vo-sac/), nấc thứ tám là [Diệt thọ tưởng định](/tra-cuu/diet-tho-tuong-dinh/).
+origin: |
+  Kinh Tăng Chi 8.66 kể đủ tám, bắt đầu từ tự mình có sắc, thấy các sắc, và kết thúc: vượt khỏi hoàn toàn Phi tưởng phi phi tưởng xứ, "chứng và trú Diệt thọ tưởng. Đó là giải thoát thứ tám" ([AN 8.66](https://suttacentral.net/an8.66/vi/minh_chau)).
+sources:
+  - kinh: "Tăng Chi Bộ, Các Giải Thoát (AN 8.66)"
+    ref: "tám giải thoát"
+    url: "https://suttacentral.net/an8.66/vi/minh_chau"
+relatedTerms: ["tu-vo-sac", "diet-tho-tuong-dinh", "cuu-thu-de-dinh", "khong-vo-bien-xu", "thuc-vo-bien-xu", "vo-so-huu-xu", "phi-tuong-phi-phi-tuong-xu", "giai-thoat", "chanh-dinh"]
+---
+
+### Tám giải thoát (AN 8.66)
+
+| Thứ | Giải thoát |
+|---|---|
+| 1 | Tự mình có sắc, thấy các sắc |
+| 2 | Tưởng nội sắc là vô sắc, thấy các ngoại sắc |
+| 3 | Chú tâm trên suy tưởng sắc là tịnh |
+| 4 | [Không vô biên xứ](/tra-cuu/khong-vo-bien-xu/) |
+| 5 | [Thức vô biên xứ](/tra-cuu/thuc-vo-bien-xu/) |
+| 6 | [Vô sở hữu xứ](/tra-cuu/vo-so-huu-xu/) |
+| 7 | [Phi tưởng phi phi tưởng xứ](/tra-cuu/phi-tuong-phi-phi-tuong-xu/) |
+| 8 | [Diệt thọ tưởng](/tra-cuu/diet-tho-tuong-dinh/) |
+
+So với [Cửu thứ đệ định](/tra-cuu/cuu-thu-de-dinh/), bát giải thoát thay bốn thiền sắc giới bằng ba giải thoát liên hệ sắc. Chữ 八背捨 ghi theo cách dịch thường gặp, chưa đối chiếu CBETA.
+
+> *Lưu ý khi đọc:* Bát giải thoát là những tầng định cao, không phải tám bước bắt buộc cho mọi người. Kinh dạy giải thoát rốt ráo nhờ tuệ đoạn lậu hoặc.
+
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
