@@ -9,7 +9,7 @@ author: "Thẩm Ký Tế (đời Đường)"
 work: "Chẩm trung ký (Hoàng lương mộng, Hàm Đan mộng)"
 heroImage: "/images/posts/truyen-tich-lu-sinh-hoang-luong-mong-hero-v1.webp"
 heroAlt: "Người nằm ngủ trên chõng tre trong quán nhỏ dưới chân núi, minh họa giấc mộng Hoàng Lương của Lư Sinh"
-source: "Nguyên văn Chẩm trung ký (Thẩm Ký Tế): bản chép tại Quốc học trị yếu học tập võng, http://leachin.blogspot.com/2013/04/blog-post_15.html (theo Quốc học trị yếu, Cổ văn trị yếu q.4), kiểm 28/11/2026. Âm Hán Việt và bản dịch: bản dịch của Cư sĩ Minh Vân site."
+source: "Nguyên văn Chẩm trung ký (Thẩm Ký Tế): bản chép tại Quốc học trị yếu học tập võng, http://leachin.blogspot.com/2013/04/blog-post_15.html (theo Quốc học trị yếu, Cổ văn trị yếu q.4), kiểm 28/11/2026; chưa đối chiếu được bản Wikisource/ctext (bị chặn truy cập), mới khớp với các bản chép thứ cấp. Âm Hán Việt và bản dịch: bản dịch của Cư sĩ Minh Vân site."
 faq:
   - q: "Giấc mộng Hoàng Lương và giấc mộng Hàm Đan có khác nhau không?"
     a: "Là một truyện. Hoàng lương là nồi kê vàng chủ quán đang nấu; Hàm Đan là nơi có quán trọ. Tên gốc của truyện là Chẩm trung ký (Chuyện trong chiếc gối) của Thẩm Ký Tế đời Đường."
