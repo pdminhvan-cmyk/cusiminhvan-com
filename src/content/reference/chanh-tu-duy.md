@@ -25,7 +25,7 @@ definition: |
 
   Như vậy chánh tư duy không phải nghĩ nhiều hay nghĩ giỏi. Nó là chiều hướng của ý: buông dục thay vì bám, thương thay vì giận, che chở thay vì làm hại.
 origin: |
-  Trong [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/), chánh tư duy đứng sau [chánh kiến](/tra-cuu/chanh-kien/). Thấy đúng thì ý hướng mới đúng, và ý hướng đúng sẽ dẫn lời nói, việc làm. Đại Kinh Bốn Mươi ([MN 117](/blog/mn117-dai-kinh-bon-muoi-mahacattarisaka/)) cho thấy ba chi chánh kiến, chánh tinh tấn, chánh niệm "chạy theo, chạy vòng theo chánh tư duy": biết tà tư duy là tà, gắng bỏ nó, và giữ niệm để an trú trong chánh tư duy.
+  Trong [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/), chánh tư duy đứng sau [chánh kiến](/tra-cuu/chanh-kien/). Thấy đúng thì ý hướng mới đúng, và ý hướng đúng sẽ dẫn lời nói, việc làm. Đại Kinh Bốn Mươi ([MN 117](/blog/mn117-dai-kinh-bon-muoi-mahacattarisaka/)) cho thấy ba chi chánh kiến, chánh tinh tấn, chánh niệm đều chạy theo, vây quanh chánh tư duy: biết tà tư duy là tà, gắng bỏ nó, và giữ niệm để an trú trong chánh tư duy.
 stories:
   - title: "Bồ-tát chia ý nghĩ làm hai phần"
     summary: |
