@@ -14,6 +14,10 @@ const blocks = [...allSubcategories]
   .sort((a, b) => rank(a.slug) - rank(b.slug))
   .map((sub) => ({ sub, posts: allPosts.filter((p) => p.data.subcategory === sub.slug).slice(0, 4) }))
   .filter((b) => b.posts.length > 0);
+// Khối Thuật ngữ: 8 mục type thuat-ngu, cập nhật mới nhất (không hiện chữ Hán).
+const terms = (await getCollection('reference', ({ data }) => data.type === 'thuat-ngu' || data.types.includes('thuat-ngu')))
+  .sort((a, b) => (b.data.updated?.valueOf() ?? 0) - (a.data.updated?.valueOf() ?? 0) || a.data.term.localeCompare(b.data.term, 'vi'))
+  .slice(0, 8);
 ---
 <BaseLayout image="/og-home-minhvan.jpg" cjk={true}>
   <section class="hero">
@@ -38,6 +42,20 @@ const blocks = [...allSubcategories]
         </div>
       </div>
     ))}
+    {terms.length > 0 && (
+      <div class="home-block home-terms">
+        <div class="home-block-head">
+          <h2>Thuật ngữ</h2>
+          <a class="home-block-all" href="/tra-cuu/nhom/thuat-ngu/">Xem tất cả →</a>
+        </div>
+        <ul class="home-term-list">
+          {terms.map((t) => (
+            <li><a href={`/tra-cuu/${t.slug}/`}><strong>{t.data.term}</strong>{t.data.pali && <span class="pali"> · {t.data.pali}</span>}</a>
+              <p>{t.data.summary}</p></li>
+          ))}
+        </ul>
+      </div>
+    )}
     <div class="btn-row" style="margin-top:28px">
       <a href="/blog" class="btn ghost">Xem tất cả bài viết</a>
     </div>
