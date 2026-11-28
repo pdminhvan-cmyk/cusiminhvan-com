@@ -1,6 +1,6 @@
 ---
 term: "Bát phong"
-aliases: ["Tám ngọn gió", "Tám pháp thế gian", "Thế gian pháp", "Lợi suy hủy dự xưng cơ khổ lạc", "bat phong", "lokadhamma", "世間法", "Eight worldly winds", "aṭṭha lokadhammā", "Eight Worldly Conditions", "八風"]
+aliases: ["Tám ngọn gió", "Tám pháp thế gian", "Thế gian pháp", "Lợi suy hủy dự xưng cơ khổ lạc", "bat phong", "lokadhamma", "世間法", "Eight worldly winds", "aṭṭha lokadhammā", "Eight Worldly Conditions", "八風", "Bát thế pháp", "Tám thế pháp", "八世法"]
 seoTitle: "Bát phong là gì? Tám pháp thế gian trong AN 8.5, AN 8.6"
 seoDescription: "Bát phong là gì: tám pháp thế gian (lợi dưỡng và không, danh vọng và không, tán thán và chỉ trích, lạc và khổ) tùy chuyển thế giới, theo AN 8.5 và AN 8.6."
 hanViet: "Bát phong"

@@ -1,6 +1,6 @@
 ---
 term: "Thọ (vedanā)"
-aliases: ["Thọ", "Cảm thọ", "vedanā", "Feeling", "受"]
+aliases: ["Thọ", "Cảm thọ", "vedanā", "Feeling", "受", "Ba thọ", "Tam thọ", "三受"]
 seoTitle: "Thọ (vedanā) là gì? Ba thọ và ví dụ hai mũi tên"
 seoDescription: "Thọ (vedanā) là gì: lạc thọ, khổ thọ, bất khổ bất lạc thọ; ví dụ hai mũi tên trong SN 36.6, người trí chỉ cảm thọ về thân, không thêm thọ về tâm."
 hanViet: "Thọ"
