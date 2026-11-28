@@ -80,7 +80,7 @@ const fontCss = [
     {fontCss.map((href) => (
       <link rel="stylesheet" href={href} media="print" onload="this.media='all'" />
     ))}
-    <noscript>{fontCss.map((href) => <link rel="stylesheet" href={href} />)}</noscript>
+    <Fragment set:html={`<noscript>${fontCss.map((href) => `<link rel="stylesheet" href="${href.replace(/&/g, "&amp;")}">`).join("")}</noscript>`} />
     {allJsonld.map((obj) => (
       <script type="application/ld+json" set:html={JSON.stringify(obj)} />
     ))}
