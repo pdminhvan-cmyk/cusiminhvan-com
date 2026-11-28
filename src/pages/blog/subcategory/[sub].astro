@@ -4,6 +4,7 @@ import PostCard from '../../../components/PostCard.astro';
 import { allSubcategories, bySuttaOrder } from '../../../config';
 import { getCollection } from 'astro:content';
 import { groupDaiThua, translatorOf } from '../../../lib/daithua';
+import { hubOf } from '../../../lib/series';
 
 export async function getStaticPaths() {
   return allSubcategories.map((s) => ({ params: { sub: s.slug }, props: { sub: s } }));
@@ -12,6 +13,7 @@ const { sub } = Astro.props;
 const posts = (await getCollection('blog', ({ data }) => !data.draft))
   .filter((p) => p.data.subcategory === sub.slug)
   .sort(bySuttaOrder);
+const hub = hubOf(sub.slug);
 const groups = sub.slug === 'kinh-dai-thua' ? groupDaiThua(posts) : null;
 ---
 <BaseLayout title={sub.name} description={sub.desc} image={`/images/categories/${sub.slug}-hero.jpg`} cjk={sub.slug !== 'kinh-trung-bo'}>
@@ -23,6 +25,7 @@ const groups = sub.slug === 'kinh-dai-thua' ? groupDaiThua(posts) : null;
     </div>
     <div class="filter">
       <a href="/blog/category/kinh-dien/">← Tam Tạng Thánh Điển</a>
+      {hub && <a href={hub.path}>📜 Mục lục {hub.short} →</a>}
     </div>
     {groups ? (
       <div class="series-grid">{groups.map((g) => (

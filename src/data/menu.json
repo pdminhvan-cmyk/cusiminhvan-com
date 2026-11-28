@@ -8,11 +8,11 @@
           "label": "Nikāya",
           "children": [
             {
-              "href": "/blog/subcategory/kinh-trung-bo/",
+              "href": "/kinh-trung-bo/",
               "label": "Kinh Trung Bộ"
             },
             {
-              "href": "/blog/subcategory/kinh-phap-cu/",
+              "href": "/kinh-phap-cu/",
               "label": "Kinh Pháp Cú"
             }
           ]
@@ -21,7 +21,7 @@
           "label": "A-hàm",
           "children": [
             {
-              "href": "/blog/subcategory/trung-a-ham/",
+              "href": "/trung-a-ham/",
               "label": "Trung A-hàm"
             },
             {
@@ -37,7 +37,7 @@
       ]
     },
     {
-      "href": "/blog/subcategory/kinh-phap-cu/",
+      "href": "/kinh-phap-cu/",
       "label": "Pháp Cú"
     },
     {
@@ -105,7 +105,7 @@
       "label": "Kiến thức",
       "children": [
         {
-          "href": "/blog/subcategory/khai-luan-phat-hoc/",
+          "href": "/khai-luan/",
           "label": "Khái luận Phật học"
         },
         {

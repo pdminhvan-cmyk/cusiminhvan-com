@@ -4,6 +4,8 @@ import { getCollection } from 'astro:content';
 import { site, categoryName } from '../../config';
 import { formatDate, isoDate, readingTime, slugify, collectTags } from '../../utils';
 import Playlist from '../../components/Playlist.astro';
+import { subcategoryName } from '../../config';
+import { hubOf, seriesSort, buildParallels, dhpNum as verseNum } from '../../lib/series';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => !data.draft);
@@ -22,22 +24,34 @@ const needCjk = /[\u3400-\u9fff\uf900-\ufaff]/.test(textAll);
 const needDeva = /[\u0900-\u097f]/.test(textAll);
 
 const allPosts = await getCollection('blog', ({ data }) => !data.draft);
-const related = allPosts
-  .filter((p) => p.data.category === data.category && p.slug !== post.slug)
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
-  .slice(0, 10);
+const hub = hubOf(data.subcategory);
+const subName = data.subcategory ? subcategoryName(data.subcategory) : null;
+const crumbUrl = hub ? hub.path : data.subcategory ? `/blog/subcategory/${data.subcategory}/` : `/blog/category/${data.category}/`;
+const crumbName = hub ? hub.short : subName ?? categoryName(data.category);
 
-// Pháp Cú: Kệ trước / Kệ sau theo số kệ đầu tiên trong slug
-const verseNum = (s: string) => { const m = s.match(/^phap-cu-(\d+)/); return m ? parseInt(m[1], 10) : null; };
+// Bài trước / bài sau trong cùng bộ (subcategory), theo số kinh / số kệ
+const isPc = verseNum(post.slug) !== null;
 let pcPrev: any = null, pcNext: any = null;
-if (verseNum(post.slug) !== null) {
-  const pcList = allPosts
-    .filter((p) => verseNum(p.slug) !== null)
-    .sort((a, b) => verseNum(a.slug)! - verseNum(b.slug)! || a.slug.localeCompare(b.slug));
-  const i = pcList.findIndex((p) => p.slug === post.slug);
-  pcPrev = i > 0 ? pcList[i - 1] : null;
-  pcNext = i >= 0 && i < pcList.length - 1 ? pcList[i + 1] : null;
-}
+const series = data.subcategory ? allPosts.filter((p) => p.data.subcategory === data.subcategory).sort(seriesSort) : [];
+const si = series.findIndex((p) => p.slug === post.slug);
+if (si >= 0) { pcPrev = si > 0 ? series[si - 1] : null; pcNext = si < series.length - 1 ? series[si + 1] : null; }
+const navWord = isPc ? 'Kệ' : data.category === 'kinh-dien' ? 'Kinh' : 'Bài';
+
+// Kinh tương đương MN <-> MA (suy từ "tương đương MNx" trong bài MA)
+const { ma2mn, mn2ma } = buildParallels(allPosts);
+const parallels: any[] = ma2mn.get(post.slug) || mn2ma.get(post.slug) || [];
+
+// Liên quan: cùng bộ (gần số kinh) -> chung tag -> cùng category mới nhất
+const myTags = new Set(data.tags);
+const used = new Set([post.slug, pcPrev?.slug, pcNext?.slug, ...parallels.map((p) => p.slug)]);
+const near = si >= 0 ? [...series.slice(Math.max(0, si - 4), si), ...series.slice(si + 1, si + 6)].filter((p) => !used.has(p.slug)) : [];
+const byTag = allPosts
+  .filter((p) => !used.has(p.slug) && p.data.subcategory !== data.subcategory)
+  .map((p) => ({ p, n: p.data.tags.filter((t) => myTags.has(t)).length }))
+  .filter((x) => x.n > 0).sort((a, b) => b.n - a.n).map((x) => x.p);
+const sameCat = allPosts.filter((p) => p.data.category === data.category && !used.has(p.slug)).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const related: any[] = [];
+for (const p of [...near.slice(0, 6), ...byTag, ...near.slice(6), ...sameCat]) { if (related.length >= 10) break; if (!related.some((r) => r.slug === p.slug)) related.push(p); }
 
 const shareText = encodeURIComponent(data.title);
 const shareUrl = encodeURIComponent(url);
@@ -56,7 +70,8 @@ const jsonld: object[] = [
     inLanguage: 'vi-VN',
     datePublished: isoDate(data.pubDate),
     dateModified: isoDate(data.updatedDate ?? data.pubDate),
-    author: { '@type': 'Organization', name: site.name, url: site.url },
+    author: { '@type': 'Person', name: site.name, alternateName: 'Nguyễn Ngọc Vũ', url: new URL('/gioi-thieu/', site.url).href, sameAs: [...site.network.map((n: any) => n.url), ...Object.values(site.social)] },
+    ...(hub ? { isPartOf: { '@type': 'CollectionPage', name: hub.name, url: new URL(hub.path, site.url).href } } : {}),
     publisher: { '@type': 'Organization', name: site.name, url: site.url },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     articleSection: categoryName(data.category),
@@ -66,8 +81,8 @@ const jsonld: object[] = [
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: site.url },
-      { '@type': 'ListItem', position: 2, name: 'Bài viết', item: new URL('/blog/', site.url).href },
+      { '@type': 'ListItem', position: 1, name: 'Trang chủ', item: site.url + '/' },
+      { '@type': 'ListItem', position: 2, name: crumbName, item: new URL(crumbUrl, site.url).href },
       { '@type': 'ListItem', position: 3, name: data.title, item: url },
     ],
   },
@@ -82,6 +97,7 @@ if (data.faq.length > 0) {
 ---
 <BaseLayout title={data.title} description={data.description} image={cover} type="article" jsonld={jsonld} cjk={needCjk} deva={needDeva} preloadImage={cover}>
   <article class="article" data-pagefind-body>
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Trang chủ</a> › <a href={crumbUrl}>{crumbName}</a></nav>
     <div class="meta">
       <a href={`/blog/category/${data.category}/`} class="cat">{categoryName(data.category)}</a>
       <span>{formatDate(data.pubDate)}</span>
@@ -104,12 +120,18 @@ if (data.faq.length > 0) {
     </div>
 
     {(pcPrev || pcNext) && (
-      <nav class="pc-nav" aria-label="Kệ trước / Kệ sau">
-        {pcPrev ? <a class="pc-prev" href={`/blog/${pcPrev.slug}/`}><span>← Kệ trước</span>{pcPrev.data.title}</a> : <span></span>}
-        {pcNext ? <a class="pc-next" href={`/blog/${pcNext.slug}/`}><span>Kệ sau →</span>{pcNext.data.title}</a> : <span></span>}
+      <nav class="pc-nav" aria-label={`${navWord} trước / ${navWord} sau`}>
+        {pcPrev ? <a class="pc-prev" href={`/blog/${pcPrev.slug}/`}><span>← {navWord} trước</span>{pcPrev.data.title}</a> : <span></span>}
+        {pcNext ? <a class="pc-next" href={`/blog/${pcNext.slug}/`}><span>{navWord} sau →</span>{pcNext.data.title}</a> : <span></span>}
       </nav>
     )}
-    <p class="pc-index-link">{verseNum(post.slug) !== null && <a href="/blog/subcategory/kinh-phap-cu/">📜 Mục lục Kinh Pháp Cú</a>}</p>
+    {parallels.length > 0 && (
+      <aside class="parallels">
+        <h2>Kinh tương đương</h2>
+        <ul>{parallels.map((q) => <li><a href={`/blog/${q.slug}/`}>{q.data.title}</a></li>)}</ul>
+      </aside>
+    )}
+    {hub && <p class="pc-index-link"><a href={hub.path}>📜 Mục lục {hub.short}</a></p>}
 
     {data.faq.length > 0 && (
       <section class="faq">
@@ -130,6 +152,9 @@ if (data.faq.length > 0) {
   </article>
 
   <style>
+    .breadcrumb { font-size: .88rem; color: var(--muted, #777); margin-bottom: .5rem; }
+    .parallels { margin-top: 1.6rem; padding: 1rem 1.2rem; background: var(--bg-soft); border: 1px solid var(--border); border-radius: 10px; }
+    .parallels h2 { font-size: 1.1rem; margin: 0 0 .4rem; }
     .lib-tags { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 1.6rem; }
     .lib-tag { display: inline-flex; align-items: center; gap: 6px; background: var(--bg-soft); border: 1px solid var(--border); border-radius: 999px; padding: 5px 14px; font-size: 0.9rem; color: var(--fg); }
     .lib-tag:hover { border-color: var(--accent); color: var(--accent-deep); }
@@ -138,7 +163,7 @@ if (data.faq.length > 0) {
 
   {related.length > 0 && (
     <section class="related">
-      <h2>Bài cùng chủ đề</h2>
+      <h2>Bài liên quan</h2>
       <div class="post-cards">
         {related.map((p) => (
           <a class="post-card" href={`/blog/${p.slug}/`}>

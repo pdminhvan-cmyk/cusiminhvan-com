@@ -55,7 +55,7 @@ export async function GET() {
     ['/kinh-phap-cu/', (p) => p.data.subcategory === 'kinh-phap-cu'],
     ['/khai-luan/', (p) => p.data.subcategory === 'khai-luan-phat-hoc'],
   ];
-  const HUBS_LIVE = false;
+  const HUBS_LIVE = true;
   if (HUBS_LIVE) for (const [path, fn] of hubDefs) {
     const ps = posts.filter(fn);
     if (ps.length) add(path, maxDate(ps.map(postLm)));
