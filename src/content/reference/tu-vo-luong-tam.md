@@ -2,7 +2,7 @@
 term: "Tứ vô lượng tâm"
 aliases: ["Bốn tâm vô lượng", "Bốn Phạm trú", "Từ bi hỷ xả", "appamaññā", "brahmavihāra", "apramāṇa", "Four Immeasurables", "四無量心"]
 seoTitle: "Tứ vô lượng tâm là gì? Từ, bi, hỷ, xả theo kinh"
-seoDescription: "Tứ vô lượng tâm (appamaññā) là gì: từ, bi, hỷ, xả trải khắp không hạn lượng; chuyện bà Vedehikā và nữ tỳ Kālī, ví dụ cái cưa trong MN 21."
+seoDescription: "Tứ vô lượng tâm (appamaññā) là gì: từ, bi, hỷ, xả trải khắp các phương, không hạn lượng; chuyện bà Vedehikā và nữ tỳ Kālī, ví dụ cái cưa trong MN 21."
 hanViet: "Tứ vô lượng tâm"
 type: thuat-ngu
 image: "/images/posts/tra-cuu-tu-vo-luong-tam-hero-v1.webp"
@@ -26,7 +26,7 @@ related:
     url: "/tra-cuu/tu-bi/"
   - label: "Thánh đạo Tám ngành"
     url: "/tra-cuu/bat-chanh-dao/"
-updated: 2026-11-27
+updated: 2026-11-28
 pali: "catasso appamaññā"
 sanskrit: "catvāri apramāṇāni"
 brahmi: "𑀅𑀧𑁆𑀧𑀫𑀜𑁆𑀜𑀸"

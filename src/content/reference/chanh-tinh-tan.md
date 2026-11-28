@@ -2,7 +2,7 @@
 term: "Chánh tinh tấn"
 aliases: ["Chánh tinh tấn (sammāvāyāma)", "Chánh cần", "sammāvāyāma", "samyagvyāyāma", "Right Effort", "正精進"]
 seoTitle: "Chánh tinh tấn là gì? Chi thứ sáu của Bát Chánh Đạo"
-seoDescription: "Chánh tinh tấn (sammāvāyāma) là gì: bốn chánh cần, ngăn và trừ ác, sanh và giữ thiện (SN 45.8, AN 4.13); ví dụ dây đàn không căng không chùng của Soṇa (AN 6.55)."
+seoDescription: "Chánh tinh tấn (sammāvāyāma) là gì: bốn chánh cần, ngăn và trừ ác, sanh và giữ thiện (SN 45.8, AN 4.13); ví dụ dây đàn không căng không chùng (AN 6.55)."
 hanViet: "Chánh tinh tấn"
 type: thuat-ngu
 image: "/images/posts/tra-cuu-chanh-tinh-tan-hero-v1.webp"
@@ -10,7 +10,7 @@ group: tu-tap
 summary: "Chi thứ sáu của Bát Chánh Đạo: nỗ lực ngăn ác chưa sanh, trừ ác đã sanh, làm sanh thiện chưa sanh, giữ và tăng trưởng thiện đã sanh."
 posts: []
 related: []
-updated: 2026-11-27
+updated: 2026-11-28
 pali: "sammāvāyāma"
 sanskrit: "samyagvyāyāma"
 brahmi: "𑀲𑀫𑁆𑀫𑀸𑀯𑀸𑀬𑀸𑀫"

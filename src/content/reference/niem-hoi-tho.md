@@ -2,7 +2,7 @@
 term: "Niệm hơi thở"
 aliases: ["Niệm hơi thở vô, hơi thở ra", "Quán niệm hơi thở", "An-na-ban-na", "ānāpānassati", "ānāpānasmṛti", "Mindfulness of Breathing", "安那般那念"]
 seoTitle: "Niệm hơi thở là gì? Ānāpānassati theo kinh Nikāya"
-seoDescription: "Niệm hơi thở (ānāpānassati) là gì: mười sáu bước MN 118 và MN 62; ví dụ cơn mưa trái mùa dập bụi cuối mùa hạ ở Vesālī (SN 54.9)."
+seoDescription: "Niệm hơi thở (ānāpānassati) là gì: mười sáu bước thực hành trong MN 118 và MN 62; ví dụ cơn mưa trái mùa dập bụi cuối mùa hạ ở Vesālī (SN 54.9)."
 hanViet: "An-na-ban-na niệm"
 type: thuat-ngu
 image: "/images/posts/tra-cuu-niem-hoi-tho-hero-v1.webp"
@@ -22,7 +22,7 @@ related:
     url: "https://suttacentral.net/mn118/vi/minh_chau"
   - label: "Chánh niệm"
     url: "/tra-cuu/chanh-niem/"
-updated: 2026-11-27
+updated: 2026-11-28
 pali: "ānāpānassati"
 sanskrit: "ānāpānasmṛti"
 brahmi: "𑀆𑀦𑀸𑀧𑀸𑀦𑀲𑁆𑀲𑀢𑀺"

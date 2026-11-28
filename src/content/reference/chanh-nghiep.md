@@ -2,7 +2,7 @@
 term: "Chánh nghiệp"
 aliases: ["Chánh nghiệp (sammākammanta)", "Hành động chân chánh", "sammākammanta", "samyakkarmānta", "Right Action", "正業"]
 seoTitle: "Chánh nghiệp là gì? Chi thứ tư của Bát Chánh Đạo"
-seoDescription: "Chánh nghiệp (sammākammanta) là gì: từ bỏ sát sanh, lấy của không cho, phi Phạm hạnh (SN 45.8); tà nghiệp và hai tầng chánh nghiệp trong Đại Kinh Bốn Mươi MN 117."
+seoDescription: "Chánh nghiệp (sammākammanta) là gì: từ bỏ sát sanh, lấy của không cho, phi Phạm hạnh (SN 45.8); tà nghiệp và hai tầng chánh nghiệp trong MN 117."
 hanViet: "Chánh nghiệp"
 type: thuat-ngu
 image: "/images/posts/tra-cuu-chanh-nghiep-hero-v1.webp"
@@ -10,7 +10,7 @@ group: tu-tap
 summary: "Chi thứ tư của Bát Chánh Đạo: việc làm của thân trong sạch, từ bỏ sát sanh, lấy của không cho và phi Phạm hạnh (với cư sĩ là tà hạnh trong các dục)."
 posts: []
 related: []
-updated: 2026-11-27
+updated: 2026-11-28
 pali: "sammākammanta"
 sanskrit: "samyakkarmānta"
 brahmi: "𑀲𑀫𑁆𑀫𑀸𑀓𑀫𑁆𑀫𑀦𑁆𑀢"
