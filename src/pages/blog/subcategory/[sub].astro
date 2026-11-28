@@ -14,7 +14,7 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
   .sort(bySuttaOrder);
 const groups = sub.slug === 'kinh-dai-thua' ? groupDaiThua(posts) : null;
 ---
-<BaseLayout title={sub.name} description={sub.desc} image={`/images/categories/${sub.slug}-hero.jpg`}>
+<BaseLayout title={sub.name} description={sub.desc} image={`/images/categories/${sub.slug}-hero.jpg`} cjk={sub.slug !== 'kinh-trung-bo'}>
   <section class="section container">
     <div class="section-head">
       <div class="eyebrow">Tam Tạng Thánh Điển</div>

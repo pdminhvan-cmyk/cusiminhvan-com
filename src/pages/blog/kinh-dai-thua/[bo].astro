@@ -16,7 +16,7 @@ const { g, prev, next, idx, total } = Astro.props;
 const tr = translatorOf(g.posts[0].data.source);
 const desc = `${g.name} (${g.han}) — ${g.posts.length} ${g.unit === 'kinh' ? 'kinh' : 'bài'} trên Cư Sĩ Minh Văn: nguyên văn Hán, phiên âm, bản Việt và giải thích.${tr ? ' ' + tr + '.' : ''}`;
 ---
-<BaseLayout title={g.name} description={desc} image={g.posts[0].data.heroImage}>
+<BaseLayout title={g.name} description={desc} image={g.posts[0].data.heroImage} cjk={true}>
   <section class="section container">
     <nav class="series-crumb"><a href="/blog/subcategory/kinh-dai-thua/">← Tất cả bộ Kinh Đại Thừa</a><span>Bộ {idx}/{total}</span></nav>
     <div class="section-head">

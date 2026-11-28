@@ -1,4 +1,4 @@
-﻿---
+---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
 import Search from '../components/Search.astro';
@@ -15,7 +15,7 @@ const blocks = [...allSubcategories]
   .map((sub) => ({ sub, posts: allPosts.filter((p) => p.data.subcategory === sub.slug).slice(0, 4) }))
   .filter((b) => b.posts.length > 0);
 ---
-<BaseLayout image="/og-home-minhvan.jpg">
+<BaseLayout image="/og-home-minhvan.jpg" cjk={true}>
   <section class="hero">
     <h1 class="hero-h1">Cư sĩ Minh Vân — Ghi chép & luận giải Phật học</h1>
     <p class="quote">"Không làm mọi điều ác,<br/>Thành tựu các hạnh lành,<br/>Tâm ý giữ trong sạch,<br/>Chính lời chư Phật dạy."</p>

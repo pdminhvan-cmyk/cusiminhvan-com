@@ -1,6 +1,7 @@
 # cusiminhvan.com — cho phép mọi bot, bao gồm AI crawlers (chiến lược GEO/AIO)
 User-agent: *
 Allow: /
+Disallow: /cdn-cgi/
 
 # Cho phép tường minh các AI bot đọc nội dung để trích dẫn/answer
 User-agent: GPTBot

@@ -12,8 +12,14 @@ interface Props {
   jsonld?: object[];
   noindex?: boolean;
   seoTitle?: string;
+  cjk?: boolean;          // nạp font Hán (Noto Serif SC + LXGW WenKai TC) — chỉ trang có chữ Hán
+  deva?: boolean;         // nạp Noto Serif Devanagari
+  preloadImage?: string;  // ảnh LCP (hero) → preload fetchpriority=high
+  preloadSrcset?: string;
+  preloadSizes?: string;
+  robots?: string;        // vd "noindex,follow" (vẫn giữ canonical)
 }
-const { title, description, image = '/og-default.png', type = 'website', jsonld = [], noindex = false, seoTitle } = Astro.props;
+const { title, description, image = '/og-default.png', type = 'website', jsonld = [], noindex = false, seoTitle, cjk = false, deva = false, preloadImage, preloadSrcset, preloadSizes, robots } = Astro.props;
 const fullTitle = seoTitle ? seoTitle : title ? `${title} · ${site.name}` : `${site.name} — ${site.tagline}`;
 const desc = description ?? site.description;
 const canonical = new URL(Astro.url.pathname, site.url).href;
@@ -37,6 +43,13 @@ const baseJsonld = [
   },
 ];
 const allJsonld = [...baseJsonld, ...jsonld];
+// Font: CSS Google Fonts nạp KHÔNG chặn render (media=print → all, display=swap).
+// Font Hán / Devanagari chỉ nạp ở trang cần (prop cjk / deva).
+const fontCss = [
+  'https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&family=Noto+Serif:ital,wght@0,400;0,600;1,400&display=swap',
+  ...(cjk ? ['https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600&family=LXGW+WenKai+TC&display=swap'] : []),
+  ...(deva ? ['https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600&display=swap'] : []),
+];
 ---
 <!doctype html>
 <html lang="vi">
@@ -48,6 +61,7 @@ const allJsonld = [...baseJsonld, ...jsonld];
     <title>{fullTitle}</title>
     <meta name="description" content={desc} />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    {!noindex && robots && <meta name="robots" content={robots} />}
     <meta property="og:type" content={type} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={desc} />
@@ -62,8 +76,11 @@ const allJsonld = [...baseJsonld, ...jsonld];
     <link rel="alternate" type="application/rss+xml" title={site.name} href="/rss.xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Serif+SC:wght@400;600&family=LXGW+WenKai+TC&display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600&display=swap" rel="stylesheet" />
+    {preloadImage && <link rel="preload" as="image" href={preloadImage} imagesrcset={preloadSrcset} imagesizes={preloadSizes} fetchpriority="high" />}
+    {fontCss.map((href) => (
+      <link rel="stylesheet" href={href} media="print" onload="this.media='all'" />
+    ))}
+    <noscript>{fontCss.map((href) => <link rel="stylesheet" href={href} />)}</noscript>
     {allJsonld.map((obj) => (
       <script type="application/ld+json" set:html={JSON.stringify(obj)} />
     ))}

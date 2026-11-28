@@ -16,6 +16,10 @@ const mins = readingTime(post.body);
 const url = new URL(`/blog/${post.slug}/`, site.url).href;
 const cover = data.heroImage;
 const libTags = collectTags(data);
+// font theo noi dung: chi nap font Han / Devanagari khi bai co chu do
+const textAll = post.body + ' ' + data.title + ' ' + (data.work ?? '');
+const needCjk = /[\u3400-\u9fff\uf900-\ufaff]/.test(textAll);
+const needDeva = /[\u0900-\u097f]/.test(textAll);
 
 const allPosts = await getCollection('blog', ({ data }) => !data.draft);
 const related = allPosts
@@ -76,14 +80,14 @@ if (data.faq.length > 0) {
   });
 }
 ---
-<BaseLayout title={data.title} description={data.description} image={cover} type="article" jsonld={jsonld}>
+<BaseLayout title={data.title} description={data.description} image={cover} type="article" jsonld={jsonld} cjk={needCjk} deva={needDeva} preloadImage={cover}>
   <article class="article" data-pagefind-body>
     <div class="meta">
       <a href={`/blog/category/${data.category}/`} class="cat">{categoryName(data.category)}</a>
       <span>{formatDate(data.pubDate)}</span>
     </div>
     <h1>{data.title}</h1>
-    {cover && <img class="hero-img" src={cover} alt={data.heroAlt ?? data.title} width="1200" height="675" loading="eager" />}
+    {cover && <img class="hero-img" src={cover} alt={data.heroAlt ?? data.title} width="1200" height="675" loading="eager" fetchpriority="high" decoding="async" />}
     {data.youtubePlaylist && <Playlist id={data.youtubePlaylist} title={data.title} />}
     <div class="prose">
       <Content />

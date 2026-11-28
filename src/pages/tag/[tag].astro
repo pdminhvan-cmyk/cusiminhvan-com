@@ -21,7 +21,7 @@ export async function getStaticPaths() {
 }
 const { label, kind, posts } = Astro.props;
 ---
-<BaseLayout title={`${label}`} description={`Các bài viết, kinh sách và pháp âm liên quan đến ${kind.toLowerCase()}: ${label} — thư viện Khất Sĩ.`}>
+<BaseLayout title={`${label}`} description={`Các bài viết, kinh sách và pháp âm liên quan đến ${kind.toLowerCase()}: ${label} — thư viện Khất Sĩ.`} robots={posts.length < 3 ? 'noindex,follow' : undefined}>
   <section class="section container">
     <div class="section-head">
       <div class="eyebrow">{kind}</div>
