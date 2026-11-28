@@ -2,7 +2,7 @@
 term: "Suy tầm (vitakka)"
 type: thuat-ngu
 group: than-tam
-aliases: ["tầm", "vitakka", "song tầm", "dvedhāvitakka", "尋"]
+aliases: ["tầm", "vitakka", "song tầm", "dvedhāvitakka", "尋", "Ba bất thiện tầm", "Ba ác tầm", "Dục tầm", "Sân tầm", "Hại tầm"]
 summary: "Vitakka — niệm tưởng, ý nghĩ khởi lên và hướng tâm đến một đối tượng; MN19 chia suy tầm thành hai loại: bất thiện (dục, sân, hại) và thiện (ly dục, vô sân, vô hại)."
 posts:
   - slug: "sa1249-kinh-chan-bo"

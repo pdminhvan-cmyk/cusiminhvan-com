@@ -1,6 +1,6 @@
 ---
 term: "Tứ niệm xứ"
-aliases: ["Bốn niệm xứ", "Bốn niệm xứ (cattāro satipaṭṭhānā)", "satipaṭṭhāna", "smṛtyupasthāna", "Four Foundations of Mindfulness", "四念處"]
+aliases: ["Bốn niệm xứ", "Bốn niệm xứ (cattāro satipaṭṭhānā)", "satipaṭṭhāna", "smṛtyupasthāna", "Four Foundations of Mindfulness", "四念處", "Tứ niệm trụ", "Bốn niệm trụ", "四念住"]
 seoTitle: "Tứ niệm xứ là gì? Bốn niệm xứ theo Kinh Niệm Xứ MN 10"
 seoDescription: "Tứ niệm xứ (satipaṭṭhāna) là gì: quán thân, thọ, tâm, pháp theo Kinh Niệm Xứ MN 10, con đường độc nhất; ví dụ người nhào lộn và đệ tử SN 47.19."
 hanViet: "Tứ niệm xứ"
