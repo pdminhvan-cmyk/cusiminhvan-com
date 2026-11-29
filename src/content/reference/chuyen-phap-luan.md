@@ -1,6 +1,6 @@
 ---
 term: "Chuyển pháp luân (bài pháp đầu tiên)"
-aliases: ["Chuyển pháp luân", "Chuyển Pháp Luân", "Kinh Chuyển Pháp Luân", "Pháp luân", "Ba chuyển mười hai hành tướng", "Tam chuyển thập nhị hành", "Dhammacakkappavattana", "Dharmacakra", "Turning the wheel of Dhamma", "First sermon", "法輪", "dhammacakkappavattana", "dharmacakrapravartana", "Turning the wheel of Dhamma", "轉法輪"]
+aliases: ["Chuyển pháp luân", "Chuyển Pháp Luân", "Kinh Chuyển Pháp Luân", "Pháp luân", "Ba chuyển mười hai hành tướng", "Tam chuyển thập nhị hành", "Dhammacakkappavattana", "Dharmacakra", "Turning the wheel of Dhamma", "First sermon", "法輪", "dhammacakkappavattana", "dharmacakrapravartana", "Turning the wheel of Dhamma", "轉法輪", "Tam chuyển pháp luân", "Ba chuyển pháp luân", "Tiparivatta"]
 seoTitle: "Chuyển pháp luân là gì? Bài pháp đầu tiên ở Vườn Nai"
 seoDescription: "Chuyển pháp luân là gì: bài pháp đầu tiên Đức Phật giảng cho năm Tỷ-kheo tại Vườn Nai: trung đạo, Tứ diệu đế với ba chuyển mười hai hành tướng (SN 56.11)."
 hanViet: "Chuyển pháp luân"
@@ -53,6 +53,10 @@ Bốn đế nhân ba chuyển thành mười hai hành tướng. Chữ Hán 法�
 
 > *Lưu ý khi đọc:* Pháp luân không phải bánh xe vật chất hay bùa hộ thân. Đó là hình ảnh giáo pháp lan truyền và chuyển hóa người nghe.
 
+
+### Phân biệt với "tam thời" của kinh Giải Thâm Mật
+
+Ba chuyển ở trên là ba lớp hiểu biết trong cùng bài pháp đầu tiên (SN 56.11). Kinh Giải Thâm Mật dùng hình ảnh ba lần chuyển pháp luân theo nghĩa khác: ba thời kỳ giáo pháp. Xem [Tam thời giáo](/tra-cuu/tam-thoi-giao/) và tổng quan [Phán giáo](/tra-cuu/phan-giao/).
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

@@ -81,3 +81,7 @@ updated: 2026-11-26
 ## Bản Việt
 
 Bản dịch Việt phổ biến của HT. Thích Trí Tịnh, dịch từ bản Cưu-ma-la-thập.
+
+### Kinh Pháp Hoa trong phán giáo Thiên Thai
+
+Tông Thiên Thai xếp kinh Pháp Hoa vào thời thứ năm, cùng Niết-bàn, và gọi là viên giáo. Đây là phán giáo của tông này, không phải lời kinh. Xem [Ngũ thời bát giáo](/tra-cuu/ngu-thoi-bat-giao/), [Ngũ thời](/tra-cuu/ngu-thoi/), [Phán giáo](/tra-cuu/phan-giao/).
