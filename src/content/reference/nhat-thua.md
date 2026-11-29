@@ -46,5 +46,9 @@ Kệ phẩm Phương Tiện tóm lại rằng trong mười phương cõi Phật
 > *Lưu ý khi đọc:* Nhất thừa không có nghĩa coi thường lời dạy Nikaya hay các truyền thống khác. Kinh nói ba thừa là phương tiện của chính Phật, tức đều là con đường thật đưa về một đích.
 
 
+### Nhất thừa trong các hệ thống phán giáo
+
+Thiên Thai xem Pháp Hoa là viên giáo "hội ba về một"; Hoa Nghiêm gọi kinh Hoa Nghiêm là "biệt giáo nhất thừa". Xem [Hóa pháp tứ giáo](/tra-cuu/hoa-phap-tu-giao/), [Hoa Nghiêm ngũ giáo](/tra-cuu/hoa-nghiem-ngu-giao/).
+
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.
