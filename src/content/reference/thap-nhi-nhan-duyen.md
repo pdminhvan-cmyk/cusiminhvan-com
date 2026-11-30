@@ -8,9 +8,12 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-thap-nhi-nhan-duyen-hero-v1.webp"
 group: nen-tang
 summary: "Mười hai chi của duyên khởi, từ vô minh đến già chết, cho thấy khổ sanh lên ra sao và diệt đi ra sao."
+posts:
+  - slug: "sn12-15-kinh-ca-chien-dien"
+    title: "SN12.15 - Kinh Ca-chiên-diên (Kaccānagotta, tương đương SA301)"
 posts: []
 related: []
-updated: 2026-11-27
+updated: 2026-11-30
 pali: "dvādasaṅga paṭiccasamuppāda"
 sanskrit: "dvādaśāṅga pratītyasamutpāda"
 brahmi: "𑀧𑀝𑀺𑀘𑁆𑀘𑀲𑀫𑀼𑀧𑁆𑀧𑀸𑀤"

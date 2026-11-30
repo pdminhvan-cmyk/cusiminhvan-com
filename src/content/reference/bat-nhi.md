@@ -8,9 +8,12 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-bat-nhi-hero-v1.webp"
 group: dai-thua
 summary: "Không chia các pháp thành hai mặt đối đãi (ta-người, sanh-diệt, phiền não-bồ-đề); cửa vào thật tướng trong kinh Duy-ma-cật."
+posts:
+  - slug: "sn12-15-kinh-ca-chien-dien"
+    title: "SN12.15 - Kinh Ca-chiên-diên (Kaccānagotta, tương đương SA301)"
 posts: []
 related: []
-updated: 2026-11-27
+updated: 2026-11-30
 pali: ""
 brahmi: ""
 sanskrit: "advaya"
