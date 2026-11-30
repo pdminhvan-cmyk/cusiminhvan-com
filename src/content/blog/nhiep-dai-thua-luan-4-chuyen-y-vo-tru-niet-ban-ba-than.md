@@ -5,7 +5,7 @@ description: "Nhiếp Đại thừa luận của Vô Trước, bài 4: quả đo
 pubDate: 2026-11-30T12:13:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
-tags: ["kinh đại thừa", "vô trước", "duy thức", "huyền trang", "nhiep-dai-thua"]
+tags: ["kinh đại thừa", "vo-truoc", "duy thức", "huyền trang", "nhiep-dai-thua"]
 work: "Nhiếp Đại thừa luận bản (攝大乘論本), T1594 - phần Quả đoạn và Quả trí"
 heroImage: "/images/posts/luan-nhiep-dai-thua-04-hero-v1.webp"
 heroAlt: "Nhiếp Đại thừa luận bài 4 - một đóa sen trắng trên mặt hồ lặng dưới vầng trăng, tranh mực nâu nhạt"

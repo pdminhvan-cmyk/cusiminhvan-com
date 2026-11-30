@@ -5,7 +5,7 @@ description: "Nhiếp Đại thừa luận của Vô Trước, bài 1: mười �
 pubDate: 2026-11-30T12:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
-tags: ["kinh đại thừa", "vô trước", "duy thức", "huyền trang", "nhiep-dai-thua"]
+tags: ["kinh đại thừa", "vo-truoc", "duy thức", "huyền trang", "nhiep-dai-thua"]
 work: "Nhiếp Đại thừa luận bản (攝大乘論本), T1594 - phần Tổng nêu cương yếu và Sở tri y"
 heroImage: "/images/posts/luan-nhiep-dai-thua-01-hero-v1.webp"
 heroAlt: "Nhiếp Đại thừa luận bài 1 - sân chùa với nhiều chum vại xếp hàng trong sương, tranh mực nâu nhạt"

@@ -5,7 +5,7 @@ description: "Nhiếp Đại thừa luận của Vô Trước, bài 2: tướng 
 pubDate: 2026-11-30T12:11:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
-tags: ["kinh đại thừa", "vô trước", "duy thức", "huyền trang", "nhiep-dai-thua"]
+tags: ["kinh đại thừa", "vo-truoc", "duy thức", "huyền trang", "nhiep-dai-thua"]
 work: "Nhiếp Đại thừa luận bản (攝大乘論本), T1594 - phần Sở tri tướng"
 heroImage: "/images/posts/luan-nhiep-dai-thua-02-hero-v1.webp"
 heroAlt: "Nhiếp Đại thừa luận bài 2 - ruộng bậc thang dưới trăng, đất và nước lấp lánh, tranh mực nâu"
