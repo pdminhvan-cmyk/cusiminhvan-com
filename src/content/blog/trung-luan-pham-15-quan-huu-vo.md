@@ -97,12 +97,16 @@ Chữ quan trọng là <span class="han">定</span> <span class="hanviet-inline"
 - Phần trước: [Trung luận phẩm 1: Quán nhân duyên](/blog/trung-luan-pham-1-quan-nhan-duyen/)
 - Phần sau: [Trung luận phẩm 24: Quán Tứ đế](/blog/trung-luan-pham-24-quan-tu-de/)
 
-## Mục lục Trung luận (đợt 1)
+## Mục lục Trung luận trên trang
 
 1. [Phẩm 1. Quán nhân duyên: bát bất và bốn duyên](/blog/trung-luan-pham-1-quan-nhan-duyen/)
-2. **Phẩm 15. Quán hữu vô: lìa có và lìa không** (bài này)
-3. [Phẩm 24. Quán Tứ đế: nhị đế, không, giả, trung](/blog/trung-luan-pham-24-quan-tu-de/)
-4. [Phẩm 26. Quán thập nhị nhân duyên](/blog/trung-luan-pham-26-quan-thap-nhi-nhan-duyen/)
+2. [Phẩm 2. Quán khứ lai: đi rồi, chưa đi, đang đi](/blog/trung-luan-pham-2-quan-khu-lai/)
+3. **Phẩm 15. Quán hữu vô: lìa có và lìa không** (bài này)
+4. [Phẩm 18. Quán pháp: vô ngã và thật tướng](/blog/trung-luan-pham-18-quan-phap/)
+5. [Phẩm 24. Quán Tứ đế: nhị đế, không, giả, trung](/blog/trung-luan-pham-24-quan-tu-de/)
+6. [Phẩm 25. Quán Niết-bàn: không có cũng không không](/blog/trung-luan-pham-25-quan-niet-ban/)
+7. [Phẩm 26. Quán thập nhị nhân duyên](/blog/trung-luan-pham-26-quan-thap-nhi-nhan-duyen/)
+8. [Phẩm 27. Quán tà kiến và kệ đảnh lễ](/blog/trung-luan-pham-27-quan-ta-kien/)
 
 ## Nguồn tham khảo
 
