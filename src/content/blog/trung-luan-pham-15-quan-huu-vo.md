@@ -49,7 +49,7 @@ Hai kệ đầu đặt định nghĩa: tự tánh là cái *không tạo tác* v
 <span class="kinh-cite">Hán: CBETA, T30n1564, q.3, p.20a23-a24 và p.20b01-b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_003" target="_blank" rel="noopener">CBETA T1564_003</a>) · Phạn: Mūlamadhyamakakārikā 15.7 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-huu-vo/" target="_blank" rel="noopener">langmai.org</a>; chính tả giữ theo nguồn)</span>
 </div></div>
 
-Bản Phạn 15.7 nói rõ: trong lời dạy cho Kātyāyana (<em>kātyāyanāvavāde</em>), đức Thế Tôn, bậc thấu rõ có và không, đã bác bỏ cả *có* lẫn *không*. Bài kinh ấy trong Pāḷi là SN 12.15 Kaccānagotta, đọc được bản dịch HT. Thích Minh Châu tại <a href="https://suttacentral.net/sn12.15/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral</a>. Kinh dạy rằng ai thấy như thật sự tập khởi của thế gian thì không còn chấp *không có*, ai thấy sự đoạn diệt của thế gian thì không còn chấp *có*; Như Lai nói pháp ở giữa, bằng [duyên khởi](/tra-cuu/duyen-khoi/). Long Thọ đọc bài kinh này như chứng cứ rằng Trung Quán chỉ là trình bày lại [trung đạo](/tra-cuu/trung-dao/) của A-hàm.
+Bản Phạn 15.7 nói rõ: trong lời dạy cho Kātyāyana (<em>kātyāyanāvavāde</em>), đức Thế Tôn, bậc thấu rõ có và không, đã bác bỏ cả *có* lẫn *không*. Bài kinh ấy trong Pāḷi là [SN12.15 - Kinh Ca-chiên-diên (Kaccānagotta)](/blog/sn12-15-kinh-ca-chien-dien/), bản dịch HT. Thích Minh Châu (nguồn: <a href="https://suttacentral.net/sn12.15/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral</a>). Kinh dạy rằng ai thấy như thật sự tập khởi của thế gian thì không còn chấp *không có*, ai thấy sự đoạn diệt của thế gian thì không còn chấp *có*; Như Lai nói pháp ở giữa, bằng [duyên khởi](/tra-cuu/duyen-khoi/). Long Thọ đọc bài kinh này như chứng cứ rằng Trung Quán chỉ là trình bày lại [trung đạo](/tra-cuu/trung-dao/) của A-hàm.
 
 ## Kệ 10-11: thường kiến và đoạn kiến
 
@@ -74,7 +74,7 @@ Chữ quan trọng là <span class="han">定</span> <span class="hanviet-inline"
 
 ## Đối chiếu kinh Nikāya và A-hàm
 
-- SN 12.15 Kaccānagotta (Tạp A-hàm 301) là bài kinh được phẩm này dẫn; trang chưa có bài riêng, xem tóm lược ở mục [Trung đạo](/tra-cuu/trung-dao/) và [Bất nhị](/tra-cuu/bat-nhi/), bản dịch đầy đủ ở <a href="https://suttacentral.net/sn12.15/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral</a>.
+- [SN12.15 - Kinh Ca-chiên-diên (Kaccānagotta, tương đương Tạp A-hàm 301)](/blog/sn12-15-kinh-ca-chien-dien/) là bài kinh được phẩm này dẫn: bài riêng có nguyên văn Pāḷi, bản Việt và đối chiếu SA 301; xem thêm mục [Trung đạo](/tra-cuu/trung-dao/) và [Bất nhị](/tra-cuu/bat-nhi/). Nguồn bản dịch: <a href="https://suttacentral.net/sn12.15/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral</a>.
 - [MN 72 - Kinh dạy Vacchagotta về lửa](/blog/mn72-kinh-day-vacchagotta-ve-lua-aggivaccha/): du sĩ Vacchagotta hỏi thế giới thường hay vô thường, Như Lai sau khi chết có hay không; đức Phật không nhận bên nào, và dùng ví dụ ngọn lửa tắt không đi về hướng nào. Cùng tinh thần không nương vào *có* hay *không*.
 - Trang [Hữu kiến và phi hữu kiến](/tra-cuu/huu-kien-phi-huu-kien/) giải thích hai tà kiến mà kệ 10-11 gọi là chấp thường và chấp đoạn.
 

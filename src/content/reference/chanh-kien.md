@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-chanh-kien-hero-v1.webp"
 group: tu-tap
 summary: "Cái thấy đúng: trí về khổ, nguyên nhân của khổ, sự diệt khổ và con đường; chi đầu tiên và dẫn đường của Bát Chánh Đạo."
 posts:
+  - slug: "sn12-15-kinh-ca-chien-dien"
+    title: "SN12.15 - Kinh Ca-chiên-diên (Kaccānagotta, tương đương SA301)"
   - slug: "phap-hoa-27-pham-dieu-trang-nghiem-vuong-t262"
     title: "Kinh Pháp Hoa phẩm 27: Phẩm Diệu Trang Nghiêm Vương Bổn Sự - Thiện tri thức là nhân duyên lớn (T262)"
   - slug: "thap-thien-nghiep-dao-t600"
@@ -36,7 +38,7 @@ related:
     url: "https://suttacentral.net/mn117/pli/ms"
   - label: "MN 9 — Kinh Chánh Tri Kiến (SuttaCentral)"
     url: "https://suttacentral.net/mn9/vi/minh_chau"
-updated: 2026-11-27
+updated: 2026-11-30
 pali: "sammādiṭṭhi"
 sanskrit: "samyagdṛṣṭi"
 brahmi: "𑀲𑀫𑁆𑀫𑀸𑀤𑀺𑀝𑁆𑀞𑀺"
