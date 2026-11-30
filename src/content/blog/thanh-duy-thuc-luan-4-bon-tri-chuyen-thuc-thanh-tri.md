@@ -7,7 +7,7 @@ category: "kinh-dien"
 subcategory: "kinh-dai-thua"
 tags: ["kinh-dai-thua", "thanh-duy-thuc-luan", "duy-thuc", "huyen-trang"]
 work: "Thành duy thức luận (成唯識論), T1585 - quyển 10"
-heroImage: "/images/posts/luan-thanh-duy-thuc-04-hero-v1.webp"
+heroImage: "/images/posts/luan-thanh-duy-thuc-04-hero-v2.webp"
 heroAlt: "Thành duy thức luận bài 4 - tấm gương tròn trên bàn cạnh cửa sổ nhìn ra núi, tranh mực nâu nhạt"
 faq:
   - { q: "Bốn trí trong Thành duy thức luận là gì?", a: "Đại viên cảnh trí, Bình đẳng tánh trí, Diệu quán sát trí và Thành sở tác trí. Luận gọi đầy đủ là bốn tâm phẩm tương ưng với bốn trí." }
