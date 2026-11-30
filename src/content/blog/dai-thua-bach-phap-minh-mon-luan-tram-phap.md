@@ -5,7 +5,7 @@ description: "Đại thừa Bách pháp minh môn luận của Thế Thân: tră
 pubDate: 2026-11-30T03:43:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
-tags: ["kinh đại thừa", "thế thân", "duy thức", "tâm sở", "vô ngã", "huyền trang"]
+tags: ["kinh đại thừa", "thế thân", "duy thức", "vô ngã", "huyền trang"]
 work: "Đại Thừa Bách Pháp Minh Môn Luận (大乘百法明門論), T1614"
 heroImage: "/images/posts/luan-bach-phap-01-hero-v1.webp"
 heroAlt: "Đại thừa Bách pháp minh môn luận - cổng treo chuông bên hồ nước, núi xa, tranh thủy mặc"
