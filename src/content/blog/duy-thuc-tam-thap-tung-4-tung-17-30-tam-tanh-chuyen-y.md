@@ -131,6 +131,7 @@ Tụng 27 là lời cảnh tỉnh đáng nhớ: ngay cả khái niệm *duy th�
 ## Đọc tiếp
 
 - Phần trước: [Duy thức tam thập tụng 3: Tụng 5-16, Mạt-na và sáu thức](/blog/duy-thuc-tam-thap-tung-3-tung-5-16-mat-na-va-sau-thuc/)
+- Đọc thêm luận Trung Quán: [Trung luận phẩm 24: Quán Tứ đế](/blog/trung-luan-pham-24-quan-tu-de/)
 
 ## Mục lục Duy thức tam thập tụng
 
