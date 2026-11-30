@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-trung-dao-hero-v2.webp"
 group: nen-tang
 summary: "Con đường giữa, xa lìa hai cực đoan đắm dục và khổ hạnh; về kiến giải thì xa lìa có và không."
 posts:
+  - slug: "sn12-15-kinh-ca-chien-dien"
+    title: "SN12.15 - Kinh Ca-chiên-diên (Kaccānagotta, tương đương SA301)"
   - slug: "ma204-kinh-la-ma-la-ma-kinh"
     title: "MA204 - Kinh La-ma (Trung A-hàm 204, tương đương MN26)"
   - slug: "ma100-kinh-kho-am-kho-am-kinh"
@@ -26,7 +28,7 @@ related:
     url: "/blog/khai-luan-xuat-gia-den-thanh-dao/"
   - label: "MN26 — Kinh Thánh cầu (SuttaCentral)"
     url: "https://suttacentral.net/mn26/vi/minh_chau"
-updated: 2026-11-26
+updated: 2026-11-30
 pali: "majjhimā paṭipadā"
 sanskrit: "madhyamā pratipad"
 brahmi: "𑀫𑀚𑁆𑀛𑀺𑀫𑀸 𑀧𑀝𑀺𑀧𑀤𑀸"
