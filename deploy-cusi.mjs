@@ -9,7 +9,8 @@ import os from 'node:os';
 const HERE = path.dirname(new URL(import.meta.url).pathname.replace(/^\//, ''));
 const ROOT = path.resolve(HERE, '..');
 const run = (c, o = {}) => execSync(c, { stdio: 'pipe', encoding: 'utf8', cwd: HERE, ...o }).trim();
-const sh  = (c, o = {}) => { console.log('$ ' + c); return execSync(c, { stdio: 'inherit', cwd: HERE, ...o }); };
+// stderr con -> stdout: PowerShell 5.1 (khi goi kem 2>&1) coi moi dong stderr (git progress, canh bao wrangler) la loi -> exit 1 du deploy OK
+const sh  = (c, o = {}) => { console.log('$ ' + c); return execSync(c, { stdio: ['inherit', 'inherit', 1], cwd: HERE, ...o }); };
 
 // 0) nap token tu .env-autoblog
 const envf = path.join(ROOT, '.env-autoblog');
