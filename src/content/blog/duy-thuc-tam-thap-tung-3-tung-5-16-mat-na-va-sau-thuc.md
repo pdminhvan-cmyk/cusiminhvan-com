@@ -4,7 +4,7 @@ description: "Tụng 5-16 Duy thức tam thập tụng: Mạt-na luôn chấp ng
 pubDate: 2026-11-30T01:50:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
-tags: ["kinh đại thừa", "thế thân", "duy thức", "thức", "tâm sở", "thích thiện hoa", "duy-thuc-tam-thap-tung"]
+tags: ["kinh đại thừa", "thế thân", "duy thức", "thức", "thích thiện hoa", "duy-thuc-tam-thap-tung"]
 work: "Duy Thức Tam Thập Luận Tụng (唯識三十論頌), T1586 - tụng 5-16"
 heroImage: "/images/posts/luan-duy-thuc-03-hero-v1.webp"
 heroAlt: "Duy thức tam thập tụng bài 3 - con thuyền nhỏ và ngọn đèn trên mặt nước mờ sương, sóng nương nơi nước"

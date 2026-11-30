@@ -137,12 +137,16 @@ Kệ kết của phẩm trả lại chính chủ đề Tứ đế: ai thấy duy
 - Phần sau: [Trung luận phẩm 26: Quán thập nhị nhân duyên](/blog/trung-luan-pham-26-quan-thap-nhi-nhan-duyen/)
 - Đọc thêm Duy thức: [Duy thức tam thập tụng 4: Tụng 17-30, ba tánh và chuyển y](/blog/duy-thuc-tam-thap-tung-4-tung-17-30-tam-tanh-chuyen-y/)
 
-## Mục lục Trung luận (đợt 1)
+## Mục lục Trung luận trên trang
 
 1. [Phẩm 1. Quán nhân duyên: bát bất và bốn duyên](/blog/trung-luan-pham-1-quan-nhan-duyen/)
-2. [Phẩm 15. Quán hữu vô: lìa có và lìa không](/blog/trung-luan-pham-15-quan-huu-vo/)
-3. **Phẩm 24. Quán Tứ đế: nhị đế, không, giả, trung** (bài này)
-4. [Phẩm 26. Quán thập nhị nhân duyên](/blog/trung-luan-pham-26-quan-thap-nhi-nhan-duyen/)
+2. [Phẩm 2. Quán khứ lai: đi rồi, chưa đi, đang đi](/blog/trung-luan-pham-2-quan-khu-lai/)
+3. [Phẩm 15. Quán hữu vô: lìa có và lìa không](/blog/trung-luan-pham-15-quan-huu-vo/)
+4. [Phẩm 18. Quán pháp: vô ngã và thật tướng](/blog/trung-luan-pham-18-quan-phap/)
+5. **Phẩm 24. Quán Tứ đế: nhị đế, không, giả, trung** (bài này)
+6. [Phẩm 25. Quán Niết-bàn: không có cũng không không](/blog/trung-luan-pham-25-quan-niet-ban/)
+7. [Phẩm 26. Quán thập nhị nhân duyên](/blog/trung-luan-pham-26-quan-thap-nhi-nhan-duyen/)
+8. [Phẩm 27. Quán tà kiến và kệ đảnh lễ](/blog/trung-luan-pham-27-quan-ta-kien/)
 
 ## Nguồn tham khảo
 
