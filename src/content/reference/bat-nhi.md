@@ -11,7 +11,6 @@ summary: "Không chia các pháp thành hai mặt đối đãi (ta-người, san
 posts:
   - slug: "sn12-15-kinh-ca-chien-dien"
     title: "SN12.15 - Kinh Ca-chiên-diên (Kaccānagotta, tương đương SA301)"
-posts: []
 related: []
 updated: 2026-11-30
 pali: ""
