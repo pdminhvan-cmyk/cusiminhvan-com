@@ -107,6 +107,8 @@ Kinh tạng không nói tám thức, nhưng nói rất rõ rằng thức không 
 3. [Phần 3. Tụng 5-16: Mạt-na và sáu thức](/blog/duy-thuc-tam-thap-tung-3-tung-5-16-mat-na-va-sau-thuc/)
 4. [Phần 4. Tụng 17-30: ba tánh và chuyển y](/blog/duy-thuc-tam-thap-tung-4-tung-17-30-tam-tanh-chuyen-y/)
 
+Đọc tiếp các luận Duy thức khác: [Nhị thập luận 1. Tụng 1-6: giấc mộng và bốn vấn nạn](/blog/duy-thuc-nhi-thap-luan-1-tung-1-6-giac-mong/) · [Nhị thập luận 2. Tụng 7-14: mật ý và cực vi](/blog/duy-thuc-nhi-thap-luan-2-tung-7-14-mat-y-cuc-vi/) · [Nhị thập luận 3. Tụng 15-23: hiện lượng, mộng và ý nghiệp](/blog/duy-thuc-nhi-thap-luan-3-tung-15-23-hien-luong-y-nghiep/) · [Bách pháp minh môn luận: trăm pháp và hai vô ngã](/blog/dai-thua-bach-phap-minh-mon-luan-tram-phap/)
+
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T31, no. 1586, 唯識三十論頌, Thế Thân tạo, Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1586_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược số thứ tự tụng và dấu ngoặc kép.
