@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN81 - Kinh Ghaṭikāra](/blog/mn81-kinh-ghatikara-ghatikara/). Khác lớn nhất: bản Hán kết bằng đoạn Phật đối chiếu dài — "bấy giờ (làm Ưu-đa-la) thuyết pháp **chưa rốt ráo**" với "nay đã **rốt ráo**, thoát mọi khổ" — vốn không có trong MN81; và bản Hán **không** tuyên bố thợ gốm là bậc [Bất Lai](/tra-cuu/bat-lai/) như Pāḷi.
 
+## Phẩm Vương tương ưng trên site
+
+[MA58 - Kinh Thất Bảo](/blog/ma58-kinh-that-bao-that-bao-kinh/) · [MA59 - Kinh Tam Thập Nhị Tướng](/blog/ma59-kinh-tam-thap-nhi-tuong-tam-thap-nhi-tuong-kinh/) · [MA60 - Kinh Tứ Châu](/blog/ma60-kinh-tu-chau-tu-chau-kinh/) · [MA61 - Kinh Ngưu Phẩn Dụ](/blog/ma61-kinh-nguu-phan-du-nguu-phan-du-kinh/) · [MA62 - Kinh Tần-tì-sa-la Vương Nghinh Phật](/blog/ma62-kinh-tan-ti-sa-la-vuong-nghinh-phat-tan-ti-sa-la-vuong-nghinh-phat-kinh/) · **MA63 - Kinh Tì-bà-lăng-kỳ** · [MA64 - Kinh Thiên Sứ](/blog/ma64-kinh-thien-su-thien-su-kinh/) · [MA65 - Kinh Ô Điểu Dụ](/blog/ma65-kinh-o-dieu-du-o-dieu-du-kinh/) · [MA66 - Kinh Thuyết Bổn](/blog/ma66-kinh-thuyet-bon-thuyet-bon-kinh/) · [MA67 - Kinh Đại Thiên Nại Lâm](/blog/ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh/) · [MA68 - Kinh Đại Thiện Kiến Vương](/blog/ma68-kinh-dai-thien-kien-vuong-dai-thien-kien-vuong-kinh/) · [MA69 - Kinh Tam Thập Dụ](/blog/ma69-kinh-tam-thap-du-tam-thap-du-kinh/) · [MA70 - Kinh Chuyển Luân Vương](/blog/ma70-kinh-chuyen-luan-vuong-chuyen-luan-vuong-kinh/) · MA71 (chưa có bài)
+
+Phẩm trước, phẩm Tập tương ưng (MA42-57): bắt đầu từ [MA42 - Kinh Hà Nghĩa](/blog/ma42-kinh-ha-nghia-ha-nghia-kinh/).
+
 ## Bối cảnh
 
 Khác với phần lớn các kinh mở ra trong một tịnh xá, kinh này bắt đầu ngay trên đường. Đức Phật đang du hành giữa dân chúng [Câu-tát-la](/tra-cuu/savatthi/) cùng đại chúng Tỳ-kheo thì giữa đường **mỉm cười rạng rỡ**. [Tôn giả A-nan](/tra-cuu/ananda/) để ý — bậc Như Lai không cười suông — nên chắp tay hỏi nhân duyên.

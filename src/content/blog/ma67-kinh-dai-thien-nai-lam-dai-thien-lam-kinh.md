@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN83 - Kinh Makhàdeva (Maghadeva Sutta)](/blog/mn83-kinh-makhadeva-maghadeva/). Bản Hán dựng vua Đại Thiên thành **Chuyển luân vương** đủ bảy báu và bốn như ý túc (MN83 không có); nếp tu cũ ở MN83 là tứ Phạm trú đưa lên Phạm thiên, còn MA67 chỉ nói "thuyết pháp chưa rốt ráo", và không có đoạn hoàng tử Kaḷāra Janaka cắt đứt dòng.
 
+## Phẩm Vương tương ưng trên site
+
+[MA58 - Kinh Thất Bảo](/blog/ma58-kinh-that-bao-that-bao-kinh/) · [MA59 - Kinh Tam Thập Nhị Tướng](/blog/ma59-kinh-tam-thap-nhi-tuong-tam-thap-nhi-tuong-kinh/) · [MA60 - Kinh Tứ Châu](/blog/ma60-kinh-tu-chau-tu-chau-kinh/) · [MA61 - Kinh Ngưu Phẩn Dụ](/blog/ma61-kinh-nguu-phan-du-nguu-phan-du-kinh/) · [MA62 - Kinh Tần-tì-sa-la Vương Nghinh Phật](/blog/ma62-kinh-tan-ti-sa-la-vuong-nghinh-phat-tan-ti-sa-la-vuong-nghinh-phat-kinh/) · [MA63 - Kinh Tì-bà-lăng-kỳ](/blog/ma63-kinh-ti-ba-lang-ky-ti-ba-lang-ky-kinh/) · [MA64 - Kinh Thiên Sứ](/blog/ma64-kinh-thien-su-thien-su-kinh/) · [MA65 - Kinh Ô Điểu Dụ](/blog/ma65-kinh-o-dieu-du-o-dieu-du-kinh/) · [MA66 - Kinh Thuyết Bổn](/blog/ma66-kinh-thuyet-bon-thuyet-bon-kinh/) · **MA67 - Kinh Đại Thiên Nại Lâm** · [MA68 - Kinh Đại Thiện Kiến Vương](/blog/ma68-kinh-dai-thien-kien-vuong-dai-thien-kien-vuong-kinh/) · [MA69 - Kinh Tam Thập Dụ](/blog/ma69-kinh-tam-thap-du-tam-thap-du-kinh/) · [MA70 - Kinh Chuyển Luân Vương](/blog/ma70-kinh-chuyen-luan-vuong-chuyen-luan-vuong-kinh/) · MA71 (chưa có bài)
+
+Phẩm trước, phẩm Tập tương ưng (MA42-57): bắt đầu từ [MA42 - Kinh Hà Nghĩa](/blog/ma42-kinh-ha-nghia-ha-nghia-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc quyển 14, phẩm **Vương tương ứng** (<span class="han">王相應品</span> <span class="hanviet-inline">(vương tương ưng phẩm)</span>) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">大天［木＊奈］林經第三竟（四千七百三十九字）</span> <span class="hanviet-inline">(Đại Thiên □ lâm kinh đệ tam cánh (tứ thiên thất bách Tam Thập cửu tự))</span> — "hết Kinh Đại Thiên Nại Lâm, bài thứ ba (4.739 chữ)". Nhan đề <span class="han">大天［木＊奈］林</span> <span class="hanviet-inline">(Đại Thiên □ lâm)</span> nghĩa là "rừng Nại của vua Đại Thiên": chữ <span class="han">［木＊奈］</span> <span class="hanviet-inline">(□)</span> (nại) chỉ cây xoài, nên bản Việt dịch là **rừng xoài Đại Thiên**. Nơi thuyết là nước Tì-đà-đề (<span class="han">鞞陀提</span> <span class="hanviet-inline">(bệ đà đề)</span>, Videha), thành [Di-tát-la](/tra-cuu/mithila/) (<span class="han">彌薩羅</span>, Mithilā).
