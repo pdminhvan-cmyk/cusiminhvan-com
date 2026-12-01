@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung-a-ham", "ma149", "pham-pham-chi", "han-tang", "sa-mon", "niet-ban", "sanh-van", "sat-li"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含), T26 - kinh số 149"
-heroImage: "/images/posts/ma149-hero-v1.webp"
-heroAlt: "Vị vương giả ngồi tĩnh tọa - Kinh Hà Dục, Trung A-hàm 149"
+heroImage: "/images/posts/ma149-hero-v2.webp"
+heroAlt: "Vị Sa-môn khất thực đi về tịnh xá trong núi - Kinh Hà Dục, Trung A-hàm 149"
 faq:
   - { q: "Kinh Hà Dục (MA149) nói về điều gì?", a: "Bà-la-môn Sanh Văn hỏi sáu hạng người: Sát-lị, cư sĩ, phụ nữ, kẻ trộm, Bà-la-môn và Sa-môn. Với mỗi hạng, ông hỏi năm điều: mong gì, hành gì, lập bằng gì, nương vào gì, lấy gì làm đích." }
   - { q: "Sa-môn mong cầu gì theo kinh này?", a: "Phật đáp Sa-môn mong được chân đế, hành nơi trí tuệ, lập bằng giới, nương nơi vô xứ, lấy Niết-bàn làm đích." }
