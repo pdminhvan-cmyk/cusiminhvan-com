@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương đầy đủ — [MN14 - Tiểu Kinh Khổ Uẩn (Cūḷadukkhakkhandha Sutta)](/blog/mn14-tieu-kinh-kho-uan-culadukkhakkhandha/). Khác lớn nhất: bản Hán **không có** đoạn Bồ-tát tự thuật "thấy nguy hiểm thôi chưa đủ, phải chứng hỷ lạc ly dục" (bản lề của MN14) lẫn **năm câu hỏi** vạch chỗ "không biết" của Ni-kiền, mà gói lối ra vào một kết luận ngắn: biết đúng như thật thì "đạt xả, lạc, vô thượng tịch tĩnh", không còn bị dục làm thoái chuyển.
 
+## Phẩm Nhân trên site
+
+[MA97 - Kinh Đại Nhân](/blog/ma97-kinh-dai-nhan-dai-nhan-kinh/) · [MA98 - Kinh Niệm Xứ](/blog/ma98-kinh-niem-xu-niem-xu-kinh/) · [MA99 - Kinh Khổ Uẩn](/blog/ma99-kinh-kho-uan-kho-uan-kinh/) · **MA100 - Kinh Khổ Ấm** · [MA101 - Kinh Tăng Thượng Tâm](/blog/ma101-kinh-tang-thuong-tam-tang-thuong-tam-kinh/) · [MA102 - Kinh Niệm](/blog/ma102-kinh-niem-niem-kinh/) · [MA103 - Kinh Sư Tử Hống](/blog/ma103-kinh-su-tu-hong-su-tu-hong-kinh/) · [MA104 - Kinh Ưu-đàm-bà-la](/blog/ma104-kinh-uu-dam-ba-la-uu-dam-ba-la-kinh/) · [MA105 - Kinh Nguyện](/blog/ma105-kinh-nguyen-nguyen-kinh/) · [MA106 - Kinh Tưởng](/blog/ma106-kinh-tuong/)
+
+Phẩm trước, phẩm Uế (MA87-96): bắt đầu từ [MA87 - Kinh Uế Phẩm](/blog/ma87-kinh-ue-pham-kinh/), kết thúc ở [MA96 - Kinh Vô](/blog/ma96-kinh-vo-vo-kinh/). Phẩm kế tiếp, phẩm Lâm (MA107-116): bắt đầu từ [MA107 - Kinh Lâm (1)](/blog/ma107-kinh-lam-1-lam-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc **Nhân phẩm** (<span class="han">因品</span>, quyển 25) của Trung A-hàm, Hán dịch do ngài Tăng-già-đề-bà (Saṅghadeva) thực hiện đời Đông Tấn, bản Việt của HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/); cuối kinh ghi đây là "Kinh Khổ Ấm" thứ tư trong phẩm, dài 2254 chữ. Bối cảnh mở ra tại nước Thích-ki-sấu (Sakka), trong vườn Ni-câu-loại (Nigrodha) ở [Ca-duy-la-vệ](/tra-cuu/kapilavatthu/) — quê hương dòng họ Thích-ca. Người đến hỏi là **Thích Ma-ha-nam** ([Mahānāma](/tra-cuu/mahanama/)), một cư sĩ lớn trong hoàng tộc; sau bữa ăn trưa ông tìm đến, đảnh lễ dưới chân [Đức Phật](/tra-cuu/duc-phat/) rồi ngồi sang một bên mà thưa chuyện.

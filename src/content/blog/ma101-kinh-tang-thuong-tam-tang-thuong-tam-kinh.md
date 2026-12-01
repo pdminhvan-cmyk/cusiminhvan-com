@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN20 - Kinh An Trú Tầm (Vitakkasaṇṭhāna Sutta)](/blog/mn20-kinh-an-tru-tam-vitakkasanthana/). Bản Hán dùng ảnh dụ thợ mộc đẽo cây cho thẳng (thay cái nêm của Pāḷi), thêm một lời hỏi–đáp ở cách thứ ba, và kết ở chỗ "làm chủ dòng suy niệm" chứ không nối sang đoạn đoạn khát ái, chấm dứt khổ như bản Pāḷi.
 
+## Phẩm Nhân trên site
+
+[MA97 - Kinh Đại Nhân](/blog/ma97-kinh-dai-nhan-dai-nhan-kinh/) · [MA98 - Kinh Niệm Xứ](/blog/ma98-kinh-niem-xu-niem-xu-kinh/) · [MA99 - Kinh Khổ Uẩn](/blog/ma99-kinh-kho-uan-kho-uan-kinh/) · [MA100 - Kinh Khổ Ấm](/blog/ma100-kinh-kho-am-kho-am-kinh/) · **MA101 - Kinh Tăng Thượng Tâm** · [MA102 - Kinh Niệm](/blog/ma102-kinh-niem-niem-kinh/) · [MA103 - Kinh Sư Tử Hống](/blog/ma103-kinh-su-tu-hong-su-tu-hong-kinh/) · [MA104 - Kinh Ưu-đàm-bà-la](/blog/ma104-kinh-uu-dam-ba-la-uu-dam-ba-la-kinh/) · [MA105 - Kinh Nguyện](/blog/ma105-kinh-nguyen-nguyen-kinh/) · [MA106 - Kinh Tưởng](/blog/ma106-kinh-tuong/)
+
+Phẩm trước, phẩm Uế (MA87-96): bắt đầu từ [MA87 - Kinh Uế Phẩm](/blog/ma87-kinh-ue-pham-kinh/), kết thúc ở [MA96 - Kinh Vô](/blog/ma96-kinh-vo-vo-kinh/). Phẩm kế tiếp, phẩm Lâm (MA107-116): bắt đầu từ [MA107 - Kinh Lâm (1)](/blog/ma107-kinh-lam-1-lam-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc phẩm **Nhân** (<span class="han">因品</span> <span class="hanviet-inline">(nhân phẩm)</span>) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">增上心經第五竟（千四百五十六字）</span> <span class="hanviet-inline">(tăng thượng tâm kinh đệ ngũ cánh (thiên tứ bách ngũ thập lục tự))</span> — "hết Kinh Tăng Thượng Tâm, bài thứ năm (1.456 chữ)". Nơi thuyết là nước [Xá-vệ](/tra-cuu/savatthi/) (<span class="han">舍衛國</span> <span class="hanviet-inline">(Xá-vệ quốc)</span>, Sāvatthī), trong [rừng Thắng Lâm, vườn Cấp Cô Độc](/tra-cuu/ky-vien/) (<span class="han">勝林給孤獨園</span> <span class="hanviet-inline">(Thắng Lâm Cấp Cô Độc viên)</span>, tức Kỳ-đà-lâm, Jetavana).

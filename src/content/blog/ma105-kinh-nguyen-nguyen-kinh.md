@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN6 - Kinh Ước Nguyện (Ākaṅkheyya Sutta)](/blog/mn6-kinh-uoc-nguyen-akankheyya/). Khác lớn nhất: bản Hán gói lời dạy trong **một câu chuyện** — một Tỳ-kheo cụ thể mong Phật để mắt, rồi cuối kinh vị ấy **đắc A-la-hán**; bản Pāḷi chỉ là lời dạy chung cho chúng Tỳ-kheo, không nhân vật, không đoạn kết chứng đắc, và tách danh sách thành **mười bảy** ước nguyện (bản Hán gộp các thắng trí nên còn ít vế hơn).
 
+## Phẩm Nhân trên site
+
+[MA97 - Kinh Đại Nhân](/blog/ma97-kinh-dai-nhan-dai-nhan-kinh/) · [MA98 - Kinh Niệm Xứ](/blog/ma98-kinh-niem-xu-niem-xu-kinh/) · [MA99 - Kinh Khổ Uẩn](/blog/ma99-kinh-kho-uan-kho-uan-kinh/) · [MA100 - Kinh Khổ Ấm](/blog/ma100-kinh-kho-am-kho-am-kinh/) · [MA101 - Kinh Tăng Thượng Tâm](/blog/ma101-kinh-tang-thuong-tam-tang-thuong-tam-kinh/) · [MA102 - Kinh Niệm](/blog/ma102-kinh-niem-niem-kinh/) · [MA103 - Kinh Sư Tử Hống](/blog/ma103-kinh-su-tu-hong-su-tu-hong-kinh/) · [MA104 - Kinh Ưu-đàm-bà-la](/blog/ma104-kinh-uu-dam-ba-la-uu-dam-ba-la-kinh/) · **MA105 - Kinh Nguyện** · [MA106 - Kinh Tưởng](/blog/ma106-kinh-tuong/)
+
+Phẩm trước, phẩm Uế (MA87-96): bắt đầu từ [MA87 - Kinh Uế Phẩm](/blog/ma87-kinh-ue-pham-kinh/), kết thúc ở [MA96 - Kinh Vô](/blog/ma96-kinh-vo-vo-kinh/). Phẩm kế tiếp, phẩm Lâm (MA107-116): bắt đầu từ [MA107 - Kinh Lâm (1)](/blog/ma107-kinh-lam-1-lam-kinh/).
+
 ## Bối cảnh
 
 Một thời [Đức Phật](/tra-cuu/duc-phat/) trú tại nước [Xá-vệ](/tra-cuu/savatthi/) (<span class="han">舍衛國</span> <span class="hanviet-inline">(Xá-vệ quốc)</span>), trong **rừng Thắng Lâm, vườn Cấp Cô Độc** (<span class="han">勝林給孤獨園</span> <span class="hanviet-inline">(Thắng Lâm Cấp Cô Độc viên)</span> — tức [Kỳ-viên](/tra-cuu/ky-vien/) của ông [Cấp Cô Độc](/tra-cuu/anathapindika/)).

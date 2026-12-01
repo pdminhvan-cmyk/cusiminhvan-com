@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN1 - Kinh Pháp Môn Căn Bản (Mūlapariyāya Sutta)](/blog/mn1-kinh-phap-mon-can-ban/). Bản Pāḷi chia **tám tầng** (phàm phu, hữu học, A-la-hán ×4, Như Lai ×2), dùng bốn cách "nghĩ tưởng" (*maññati*), có thêm Niết-bàn ở cuối danh sách và kết bằng câu các Tỳ-kheo **không** hoan hỷ.
 
+## Phẩm Nhân trên site
+
+[MA97 - Kinh Đại Nhân](/blog/ma97-kinh-dai-nhan-dai-nhan-kinh/) · [MA98 - Kinh Niệm Xứ](/blog/ma98-kinh-niem-xu-niem-xu-kinh/) · [MA99 - Kinh Khổ Uẩn](/blog/ma99-kinh-kho-uan-kho-uan-kinh/) · [MA100 - Kinh Khổ Ấm](/blog/ma100-kinh-kho-am-kho-am-kinh/) · [MA101 - Kinh Tăng Thượng Tâm](/blog/ma101-kinh-tang-thuong-tam-tang-thuong-tam-kinh/) · [MA102 - Kinh Niệm](/blog/ma102-kinh-niem-niem-kinh/) · [MA103 - Kinh Sư Tử Hống](/blog/ma103-kinh-su-tu-hong-su-tu-hong-kinh/) · [MA104 - Kinh Ưu-đàm-bà-la](/blog/ma104-kinh-uu-dam-ba-la-uu-dam-ba-la-kinh/) · [MA105 - Kinh Nguyện](/blog/ma105-kinh-nguyen-nguyen-kinh/) · **MA106 - Kinh Tưởng**
+
+Phẩm trước, phẩm Uế (MA87-96): bắt đầu từ [MA87 - Kinh Uế Phẩm](/blog/ma87-kinh-ue-pham-kinh/), kết thúc ở [MA96 - Kinh Vô](/blog/ma96-kinh-vo-vo-kinh/). Phẩm kế tiếp, phẩm Lâm (MA107-116): bắt đầu từ [MA107 - Kinh Lâm (1)](/blog/ma107-kinh-lam-1-lam-kinh/).
+
 ## Bối cảnh
 
 Một thời [Đức Phật](/tra-cuu/duc-phat/) trú tại nước [Xá-vệ](/tra-cuu/savatthi/) (<span class="han">舍衛國</span> <span class="hanviet-inline">(Xá-vệ quốc)</span>), trong rừng Thắng Lâm, vườn Cấp Cô Độc (<span class="han">勝林給孤獨園</span> <span class="hanviet-inline">(Thắng Lâm Cấp Cô Độc viên)</span> — tức [Kỳ-viên](/tra-cuu/ky-vien/)). Kinh không có người hỏi, không có sự kiện mở đầu: Thế Tôn trực tiếp bảo các Tỳ-kheo.

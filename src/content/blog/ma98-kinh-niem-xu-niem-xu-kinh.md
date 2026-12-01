@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN10 - Kinh Niệm Xứ (Satipaṭṭhāna Sutta)](/blog/mn10-kinh-niem-xu-satipatthana/). Bản Hán xếp quán thân thành **mười tám cách** (thêm bốn thiền, quang minh tưởng, sáu giới) và quán pháp chỉ có **ba nhóm** — không có năm thủ uẩn lẫn Bốn Thánh đế như bản Pāḷi.
 
+## Phẩm Nhân trên site
+
+[MA97 - Kinh Đại Nhân](/blog/ma97-kinh-dai-nhan-dai-nhan-kinh/) · **MA98 - Kinh Niệm Xứ** · [MA99 - Kinh Khổ Uẩn](/blog/ma99-kinh-kho-uan-kho-uan-kinh/) · [MA100 - Kinh Khổ Ấm](/blog/ma100-kinh-kho-am-kho-am-kinh/) · [MA101 - Kinh Tăng Thượng Tâm](/blog/ma101-kinh-tang-thuong-tam-tang-thuong-tam-kinh/) · [MA102 - Kinh Niệm](/blog/ma102-kinh-niem-niem-kinh/) · [MA103 - Kinh Sư Tử Hống](/blog/ma103-kinh-su-tu-hong-su-tu-hong-kinh/) · [MA104 - Kinh Ưu-đàm-bà-la](/blog/ma104-kinh-uu-dam-ba-la-uu-dam-ba-la-kinh/) · [MA105 - Kinh Nguyện](/blog/ma105-kinh-nguyen-nguyen-kinh/) · [MA106 - Kinh Tưởng](/blog/ma106-kinh-tuong/)
+
+Phẩm trước, phẩm Uế (MA87-96): bắt đầu từ [MA87 - Kinh Uế Phẩm](/blog/ma87-kinh-ue-pham-kinh/), kết thúc ở [MA96 - Kinh Vô](/blog/ma96-kinh-vo-vo-kinh/). Phẩm kế tiếp, phẩm Lâm (MA107-116): bắt đầu từ [MA107 - Kinh Lâm (1)](/blog/ma107-kinh-lam-1-lam-kinh/).
+
 ## Bối cảnh
 
 Kinh được Phật giảng tại <span class="han">拘樓瘦</span> (Câu-lâu-sấu), ở đô ấp <span class="han">劒磨瑟曇</span> (Kiếm-ma-sắt-đàm) của xứ [Câu-lâu](/tra-cuu/kuru/) — cùng địa điểm với bản Pāḷi [MN10](/blog/mn10-kinh-niem-xu-satipatthana/). Bản Hán do Tam Tạng Cù-đàm Tăng-già-đề-bà (Gautama Saṅghadeva) dịch đời Đông Tấn (397–398), nằm trong quyển 24 Trung A-hàm, phẩm Nhân (<span class="han">因品</span> <span class="hanviet-inline">(nhân phẩm)</span>), Taishō T26 tr. 582b–584b; cuối kinh ghi số chữ <span class="han">三千一百三十七字</span> <span class="hanviet-inline">(tam thiên nhất bách tam thập thất tự)</span> (3.137 chữ). Mở đầu không có người thưa hỏi: [Thế Tôn](/tra-cuu/duc-phat/) chủ động gọi chư Tỳ-kheo và thuyết thẳng.

@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN19 - Kinh Song Tầm (Dvedhāvitakka Sutta)](/blog/mn19-kinh-song-tam-dvedhavitakka/). Khác lớn nhất: phần chứng đắc, MA102 chuyển chủ ngữ sang "một Tỳ-kheo" nói chung và chỉ kể **lậu tận minh** (lược túc mạng minh và thiên nhãn minh), trong khi MN19 kể đủ **[ba minh](/tra-cuu/tam-minh/)** của chính Bồ-tát trong ba canh đêm thành đạo.
 
+## Phẩm Nhân trên site
+
+[MA97 - Kinh Đại Nhân](/blog/ma97-kinh-dai-nhan-dai-nhan-kinh/) · [MA98 - Kinh Niệm Xứ](/blog/ma98-kinh-niem-xu-niem-xu-kinh/) · [MA99 - Kinh Khổ Uẩn](/blog/ma99-kinh-kho-uan-kho-uan-kinh/) · [MA100 - Kinh Khổ Ấm](/blog/ma100-kinh-kho-am-kho-am-kinh/) · [MA101 - Kinh Tăng Thượng Tâm](/blog/ma101-kinh-tang-thuong-tam-tang-thuong-tam-kinh/) · **MA102 - Kinh Niệm** · [MA103 - Kinh Sư Tử Hống](/blog/ma103-kinh-su-tu-hong-su-tu-hong-kinh/) · [MA104 - Kinh Ưu-đàm-bà-la](/blog/ma104-kinh-uu-dam-ba-la-uu-dam-ba-la-kinh/) · [MA105 - Kinh Nguyện](/blog/ma105-kinh-nguyen-nguyen-kinh/) · [MA106 - Kinh Tưởng](/blog/ma106-kinh-tuong/)
+
+Phẩm trước, phẩm Uế (MA87-96): bắt đầu từ [MA87 - Kinh Uế Phẩm](/blog/ma87-kinh-ue-pham-kinh/), kết thúc ở [MA96 - Kinh Vô](/blog/ma96-kinh-vo-vo-kinh/). Phẩm kế tiếp, phẩm Lâm (MA107-116): bắt đầu từ [MA107 - Kinh Lâm (1)](/blog/ma107-kinh-lam-1-lam-kinh/).
+
 ## Bối cảnh
 
 Giống Kinh Song Tầm bên Pāḷi, kinh này không có người thứ ba đến hỏi và không có câu chuyện dẫn nhập: Thế Tôn đang trú tại nước Xá-vệ, trong rừng Thắng Lâm (Jetavana), vườn ông Cấp Cô Độc (Anāthapiṇḍika), chủ động gọi chúng Tỳ-kheo và kể lại một **đoạn tự thuật** về những gì xảy ra trong tâm Ngài *khi còn là Bồ-tát*, trước ngày thành đạo.
