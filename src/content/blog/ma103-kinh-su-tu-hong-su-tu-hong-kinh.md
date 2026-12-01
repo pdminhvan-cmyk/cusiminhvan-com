@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN11 - Tiểu Kinh Sư Tử Hống (Cūḷasīhanāda Sutta)](/blog/mn11-tieu-kinh-su-tu-hong-culasihanada/). Bản Hán đặt tại xứ [Câu-lâu](/tra-cuu/kuru/) (Kiếm-ma-sắt-đàm) thay vì Xá-vệ, nêu **bảy điều** gạn hỏi cứu cánh (bản Pāḷi có chín câu) và ở đoạn cuối chỉ truy bốn thủ về thẳng **vô minh**, không trải đủ chuỗi mười hai [duyên khởi](/tra-cuu/duyen-khoi/) (ái → thọ → xúc…) như MN11.
 
+## Phẩm Nhân trên site
+
+[MA97 - Kinh Đại Nhân](/blog/ma97-kinh-dai-nhan-dai-nhan-kinh/) · [MA98 - Kinh Niệm Xứ](/blog/ma98-kinh-niem-xu-niem-xu-kinh/) · [MA99 - Kinh Khổ Uẩn](/blog/ma99-kinh-kho-uan-kho-uan-kinh/) · [MA100 - Kinh Khổ Ấm](/blog/ma100-kinh-kho-am-kho-am-kinh/) · [MA101 - Kinh Tăng Thượng Tâm](/blog/ma101-kinh-tang-thuong-tam-tang-thuong-tam-kinh/) · [MA102 - Kinh Niệm](/blog/ma102-kinh-niem-niem-kinh/) · **MA103 - Kinh Sư Tử Hống** · [MA104 - Kinh Ưu-đàm-bà-la](/blog/ma104-kinh-uu-dam-ba-la-uu-dam-ba-la-kinh/) · [MA105 - Kinh Nguyện](/blog/ma105-kinh-nguyen-nguyen-kinh/) · [MA106 - Kinh Tưởng](/blog/ma106-kinh-tuong/)
+
+Phẩm trước, phẩm Uế (MA87-96): bắt đầu từ [MA87 - Kinh Uế Phẩm](/blog/ma87-kinh-ue-pham-kinh/), kết thúc ở [MA96 - Kinh Vô](/blog/ma96-kinh-vo-vo-kinh/). Phẩm kế tiếp, phẩm Lâm (MA107-116): bắt đầu từ [MA107 - Kinh Lâm (1)](/blog/ma107-kinh-lam-1-lam-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc quyển 26, phẩm **Nhân** (<span class="han">因品</span> <span class="hanviet-inline">(nhân phẩm)</span>) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">師子吼經第七竟（一千六百九十字）</span> <span class="hanviet-inline">(Sư Tử Hống kinh đệ thất cánh (nhất thiên lục bách cửu thập tự))</span> — "hết Kinh Sư Tử Hống, bài thứ bảy (1.690 chữ)". Khác với bản Pāḷi [MN11](/blog/mn11-tieu-kinh-su-tu-hong-culasihanada/) đặt tại Xá-vệ, nơi thuyết của bản Hán là xứ [Câu-lâu](/tra-cuu/kuru/) (<span class="han">拘樓瘦</span> <span class="hanviet-inline">(Câu-lâu-sấu)</span>, Kuru), tại [Kiếm-ma-sắt-đàm](/tra-cuu/kammasadhamma/) (<span class="han">劒磨瑟曇</span>, Kammāssadhamma) — một đô ấp của người Câu-lâu.

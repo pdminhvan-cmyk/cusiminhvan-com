@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN18 - Kinh Mật Hoàn (Madhupiṇḍika Sutta)](/blog/mn18-kinh-mat-hoan-madhupindika/). Bản Hán chèn thêm một mắt xích "niệm" (<span class="han">念</span>) trong chuỗi tâm và diễn chỗ chấm dứt bằng cụm "tận cùng biên tế khổ" (<span class="han">是說苦邊</span> <span class="hanviet-inline">(thị thuyết khổ biên)</span>) thay cho "đoạn tận bảy tùy miên không còn dư tàn" của bản Pāḷi.
 
+## Phẩm Lâm trên site
+
+[MA107 - Kinh Lâm (1)](/blog/ma107-kinh-lam-1-lam-kinh/) · MA108 - Kinh Lâm (2) (chưa có bài) · [MA109 - Kinh Tự Quán Tâm (1)](/blog/ma109-kinh-tu-quan-tam-tu-quan-tam-kinh/) · MA110 - Kinh Tự Quán Tâm (2) (chưa có bài) · MA111 - Kinh Đạt Phạm Hạnh (chưa có bài) · MA112 - Kinh A-nô-ba (chưa có bài) · MA113 - Kinh Chư Pháp Bổn (chưa có bài) · MA114 - Kinh Ưu-đà-la (chưa có bài) · **MA115 - Kinh Mật Hoàn Dụ** · MA116 - Kinh Cù-đàm-di (chưa có bài)
+
+Phẩm trước, phẩm Nhân (MA97-106): bắt đầu từ [MA97 - Kinh Đại Nhân](/blog/ma97-kinh-dai-nhan-dai-nhan-kinh/), kết thúc ở [MA106 - Kinh Tưởng](/blog/ma106-kinh-tuong/). Phẩm kế tiếp bắt đầu từ MA117 (chưa có bài).
+
 ## Bối cảnh
 
 Kinh thuộc **phẩm Lâm** (<span class="han">林品</span> <span class="hanviet-inline">(lâm phẩm)</span>, chương 10) của Trung A-hàm, bản Việt do HT. [Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch; nguyên bản Hán khép lại ghi rõ "hai nghìn hai trăm bảy mươi hai chữ". Mở đầu, Thế Tôn trú tại Thích-ki-sấu, ở [Ca-duy-la-vệ](/tra-cuu/kapilavatthu/) (Kapilavatthu) — quê hương dòng họ Thích. Sau buổi khất thực, Ngài mang ni-sư-đàn (tọa cụ) vào rừng trúc chùa Thích-ca (<span class="han">竹林釋迦寺</span> <span class="hanviet-inline">(trúc Lâm Thích-ca tự)</span>), đi sâu vào Đại Lâm, trải tọa cụ dưới một gốc cây ngồi kiết già.

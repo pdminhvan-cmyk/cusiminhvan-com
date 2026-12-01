@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** SuttaCentral xếp [MN114 - Kinh Nên Hành Trì, Không Nên Hành Trì (Sevitabbāsevitabba Sutta)](/blog/mn114-kinh-nen-hanh-tri-khong-nen-hanh-tri-sevitabbasevitabba/) vào hàng tương đương, nhưng MN114 **chỉ trùng phần sau** của MA109 (y, ăn uống, giường chõng, thôn ấp, con người — nên hay không nên), và ở MN114 phần ấy gồm tám điều, do Đức Phật nói vắn tắt rồi Tôn giả Sāriputta giảng rộng; phần chính của MA109 — tự xét đã được chỉ, được quán hay chưa — không có trong MN114. Bản Pāḷi tương đương trọn kinh là **AN 10.54** (*Samatha Sutta*, Tăng Chi Bộ) — xem [Đối chiếu](#đối-chiếu-các-tạng).
 
+## Phẩm Lâm trên site
+
+[MA107 - Kinh Lâm (1)](/blog/ma107-kinh-lam-1-lam-kinh/) · MA108 - Kinh Lâm (2) (chưa có bài) · **MA109 - Kinh Tự Quán Tâm (1)** · MA110 - Kinh Tự Quán Tâm (2) (chưa có bài) · MA111 - Kinh Đạt Phạm Hạnh (chưa có bài) · MA112 - Kinh A-nô-ba (chưa có bài) · MA113 - Kinh Chư Pháp Bổn (chưa có bài) · MA114 - Kinh Ưu-đà-la (chưa có bài) · [MA115 - Kinh Mật Hoàn Dụ](/blog/ma115-kinh-mat-hoan-du-mat-hoan-du-kinh/) · MA116 - Kinh Cù-đàm-di (chưa có bài)
+
+Phẩm trước, phẩm Nhân (MA97-106): bắt đầu từ [MA97 - Kinh Đại Nhân](/blog/ma97-kinh-dai-nhan-dai-nhan-kinh/), kết thúc ở [MA106 - Kinh Tưởng](/blog/ma106-kinh-tuong/). Phẩm kế tiếp bắt đầu từ MA117 (chưa có bài).
+
 ## Bối cảnh
 
 Kinh là bài thứ ba (<span class="han">自觀心經第三竟</span> <span class="hanviet-inline">(tự quán tâm kinh đệ tam cánh)</span>) của phẩm **Lâm** (<span class="han">林品</span> <span class="hanviet-inline">(lâm phẩm)</span>; bản Hán ghi <span class="han">林品第五</span> <span class="hanviet-inline">(lâm phẩm đệ ngũ)</span>, gồm mười kinh, thuộc tụng thứ hai <span class="han">第二小土城誦</span> <span class="hanviet-inline">(đệ nhị tiểu thổ thành tụng)</span>), nằm trong quyển 27 (<span class="han">中阿含經卷第二十七</span> <span class="hanviet-inline">(Trung A-hàm kinh quyển đệ nhị thập thất)</span>, quyển này mở đầu từ MA107). Cuối kinh ghi kinh dài 635 chữ (<span class="han">六百三十五字</span> <span class="hanviet-inline">(lục bách tam thập ngũ tự)</span>) — một trong những bài ngắn của Trung A-hàm. Bản Hán do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398). Bản Việt dùng ở đây là của HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/); bản Việt ghi tên kinh là "Kinh Tự Quán Tâm (I)", vì kinh kế tiếp, MA110, cũng mang tên <span class="han">自觀心經</span> <span class="hanviet-inline">(tự quán tâm kinh)</span> (bài thứ tư của phẩm).
