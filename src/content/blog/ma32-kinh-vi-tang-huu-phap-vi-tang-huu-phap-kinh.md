@@ -366,6 +366,10 @@ Theo danh mục song hành của SuttaCentral, bản Pāḷi tương đương c�
 
 <!-- coverage: ¶1=Bối cảnh (mở đầu), ¶2=Bối cảnh (A-nan thưa thỉnh), ¶3=Khuôn chung + Pháp 1, ¶4=Pháp 2, ¶5=Pháp 3, ¶6=Pháp 4 (hào quang nhập thai), ¶7=Pháp 5, ¶8=Pháp 6, ¶9=Pháp 7, ¶10=Pháp 8 (hào quang ra thai), ¶11=Pháp 9, ¶12=Pháp 10, ¶13=Pháp 11, ¶14=Pháp 12 (bảy bước), ¶15=Pháp 13, ¶16=Pháp 14, ¶17=Pháp 15, ¶18=Pháp 16 (phần 1, diêm-phù), ¶19=Pháp 16 (phần 2, Bạch Tịnh tán thán), ¶20=Pháp 17, ¶21=Pháp 18 (con khỉ), ¶22=Pháp 19, ¶23=Pháp 20, ¶24=Pháp 21 (không nghe sấm sét), ¶25=Pháp 22, ¶26=Pháp 23 (Ma vương), ¶27=Pháp 24, ¶28=Lời Phật dạy thêm (thọ/tư tưởng), ¶29=Kết kinh -->
 
+## Phẩm Vị Tằng Hữu Pháp trên site
+
+**MA32 - Kinh Vị Tằng Hữu Pháp** · [MA33 - Kinh Thị Giả](/blog/ma33-kinh-thi-gia-thi-gia-kinh/) · [MA34 - Kinh Bạc-câu-la](/blog/ma34-kinh-bac-cau-la-bac-cau-la-kinh/) · [MA35 - Kinh A-tu-la](/blog/ma35-kinh-a-tu-la-a-tu-la-kinh/) · MA36 - Kinh Địa Động (chưa có bài) · MA37 - Kinh Chiêm-ba (chưa có bài) · MA38 - Kinh Úc-già Trưởng Giả (1) (chưa có bài) · MA39 - Kinh Úc-già Trưởng Giả (2) (chưa có bài) · MA40 - Kinh Thủ Trưởng Giả (1) (chưa có bài) · MA41 - Kinh Thủ Trưởng Giả (2) (chưa có bài)
+
 ## Nguồn tham khảo
 - Nguyên văn Hán: [MA 32 — SuttaCentral (Taishō T26)](https://suttacentral.net/ma32/lzh/taisho)
 - Bản Việt: [Tuệ Sỹ — SuttaCentral](https://suttacentral.net/ma32/vi/tue_sy)
