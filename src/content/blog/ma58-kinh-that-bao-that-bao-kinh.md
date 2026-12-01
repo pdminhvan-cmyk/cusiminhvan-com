@@ -24,7 +24,7 @@ draft: false
 
 ## Phẩm Vương tương ưng trên site
 
-**MA58 - Kinh Thất Bảo** · [MA59 - Kinh Tam Thập Nhị Tướng](/blog/ma59-kinh-tam-thap-nhi-tuong-tam-thap-nhi-tuong-kinh/) · MA60-62 (chưa có bài) · [MA63 - Kinh Tì-bà-lăng-kỳ](/blog/ma63-kinh-ti-ba-lang-ky-ti-ba-lang-ky-kinh/) · [MA64 - Kinh Thiên Sứ](/blog/ma64-kinh-thien-su-thien-su-kinh/) · MA65-66 (chưa có bài) · [MA67 - Kinh Đại Thiên Nại Lâm](/blog/ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh/) · MA68-71 (chưa có bài)
+**MA58 - Kinh Thất Bảo** · [MA59 - Kinh Tam Thập Nhị Tướng](/blog/ma59-kinh-tam-thap-nhi-tuong-tam-thap-nhi-tuong-kinh/) · [MA60 - Kinh Tứ Châu](/blog/ma60-kinh-tu-chau-tu-chau-kinh/) · [MA61 - Kinh Ngưu Phẩn Dụ](/blog/ma61-kinh-nguu-phan-du-nguu-phan-du-kinh/) · [MA62 - Kinh Tần-tì-sa-la Vương Nghinh Phật](/blog/ma62-kinh-tan-ti-sa-la-vuong-nghinh-phat-tan-ti-sa-la-vuong-nghinh-phat-kinh/) · [MA63 - Kinh Tì-bà-lăng-kỳ](/blog/ma63-kinh-ti-ba-lang-ky-ti-ba-lang-ky-kinh/) · [MA64 - Kinh Thiên Sứ](/blog/ma64-kinh-thien-su-thien-su-kinh/) · [MA65 - Kinh Ô Điểu Dụ](/blog/ma65-kinh-o-dieu-du-o-dieu-du-kinh/) · MA66 (chưa có bài) · [MA67 - Kinh Đại Thiên Nại Lâm](/blog/ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh/) · MA68-71 (chưa có bài)
 
 Phẩm trước, phẩm Tập tương ưng (MA42-57): bắt đầu từ [MA42 - Kinh Hà Nghĩa](/blog/ma42-kinh-ha-nghia-ha-nghia-kinh/).
 
