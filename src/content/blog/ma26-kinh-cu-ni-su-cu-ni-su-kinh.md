@@ -199,6 +199,10 @@ Các pháp mà bản Pāḷi có nhưng bản Hán không tách thành mục ri�
 
 <!-- da-soat: ¶5=điều 2 (不調笑而不躁擾) kể ở "### 2" + Bảng tổng hợp dòng 2; ¶6=điều 3 (不畜生論) ở "### 3" + bảng 3; ¶7=điều 4 (不憍慠及少言說) ở "### 4" + bảng 4; ¶8=điều 5 (護諸根) ở "### 5" + bảng 5; ¶9=điều 6 (食知止足) ở "### 6" + bảng 6; ¶10=điều 7 (精進而不懈怠) ở "### 7" + bảng 7; ¶11=điều 8 (正念及正智) ở "### 8" + bảng 8; ¶12=điều 9 (知時及善時, không khất thực quá sớm/về quá trễ) ở "### 9" + bảng 9; ¶13=điều 10 (知坐及善坐, không lấn chỗ Trưởng lão) ở "### 10" + bảng 10; ¶15=điều 12 (息解脫，離色至無色定) ở "### 12" (biến thể có người đến hỏi) + bảng 12; ¶16=điều 13 (漏盡智通) ở "### 13" (biến thể có người đến hỏi) + bảng 13. Mười một điều này đi theo đúng khung đã trích ở ¶4 (khung thường) và ¶14 (biến thể có người đến hỏi), chỉ khác tên điều và lời bị chê — đã nêu tên điều Hán + nghĩa trong từng "###" và trong Bảng tổng hợp. -->
 
+## Phẩm Xá-lê-tử tương ứng trên site
+
+[MA21 - Kinh Đẳng Tâm](/blog/ma21-kinh-dang-tam-dang-tam-kinh/) · [MA22 - Kinh Thành Tựu Giới](/blog/ma22-kinh-thanh-tuu-gioi-thanh-tuu-gioi-kinh/) · [MA23 - Kinh Trí](/blog/ma23-kinh-tri-tri-kinh/) · [MA24 - Kinh Sư Tử Hống](/blog/ma24-kinh-su-tu-hong-su-tu-hong-kinh/) · MA25 - Kinh Thủy Dụ (chưa có bài) · **MA26 - Kinh Cù-ni-sư** · [MA27 - Kinh Phạm Chí Đà-nhiên](/blog/ma27-kinh-pham-chi-da-nhien-pham-chi-da-nhien-kinh/) · [MA28 - Kinh Giáo Hóa Bịnh](/blog/ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh/) · MA29 - Kinh Đại Câu-hy-la (chưa có bài) · [MA30 - Kinh Tượng Tích Dụ](/blog/ma30-kinh-tuong-tich-du-tuong-tich-du-kinh/) · [MA31 - Kinh Phân Biệt Thánh Đế](/blog/ma31-kinh-phan-biet-thanh-de-phan-biet-thanh-de-kinh/)
+
 ## Nguồn tham khảo
 
 - Hán — Trung A-hàm 26, Taishō T26 (CBETA): [suttacentral.net/ma26/lzh/taisho](https://suttacentral.net/ma26/lzh/taisho)
