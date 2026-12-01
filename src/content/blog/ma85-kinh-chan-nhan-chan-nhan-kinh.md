@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN113 - Kinh Chân Nhân (Sappurisa Sutta)](/blog/mn113-kinh-chan-nhan-sappurisa/). Bản Pāḷi nêu mười tám điều ngoại duyên và lên đỉnh ở **Diệt thọ tưởng định**; bản Hán MA85 gọn hơn (tám điều ngoại duyên) và kết bằng **bài kệ tóm**, không có đoạn Diệt thọ tưởng định.
 
+## Phẩm Trường Thọ Vương trên site
+
+[MA72 - Kinh Trường Thọ Vương Bổn Khởi](/blog/ma72-dai-nghiep-phan-biet/) · [MA73 - Kinh Thiên](/blog/ma73-kinh-thien-thien-kinh/) · [MA74 - Kinh Bát Niệm](/blog/ma74-kinh-bat-niem-bat-niem-kinh/) · [MA75 - Kinh Tịnh Bất Động Đạo](/blog/ma75-kinh-tinh-bat-dong-dao-tinh-bat-dong-dao-kinh/) · [MA76 - Kinh Úc-già-chi-la](/blog/ma76-kinh-uc-gia-chi-la-uc-gia-chi-la-kinh/) · [MA77 - Kinh Sa-kê-đế Tam Tộc Tánh Tử](/blog/ma77-kinh-sa-ke-de-tam-toc-tanh-tu-sa-ke-de-tam-toc-tanh-tu-kinh/) · [MA78 - Kinh Phạm Thiên Thỉnh Phật](/blog/ma78-kinh-pham-thien-thinh-phat-pham-thien-thinh-phat-kinh/) · [MA79 - Kinh Hữu Thắng Thiên](/blog/ma79-kinh-huu-thang-thien-huu-thang-thien-kinh/) · [MA80 - Kinh Ca-hi-na](/blog/ma80-kinh-ca-hi-na-ca-hi-na-kinh/) · [MA81 - Kinh Niệm Thân](/blog/ma81-kinh-niem-than-niem-than-kinh/) · [MA82 - Kinh Chi-ly-di-lê](/blog/ma82-kinh-chi-ly-di-le-chi-ly-di-le-kinh/) · [MA83 - Kinh Trưởng Lão Thượng Tôn Thụy Miên](/blog/ma83-kinh-truong-lao-thuong-ton-thuy-mien/) · [MA84 - Kinh Vô Thích](/blog/ma84-kinh-vo-thich-vo-thich-kinh/) · **MA85 - Kinh Chân Nhân** · [MA86 - Kinh Thuyết Xứ](/blog/ma86-kinh-thuyet-xu-thuyet-xu-kinh/)
+
+Phẩm trước, phẩm Vương tương ưng (MA58-71): bắt đầu từ [MA58 - Kinh Thất Bảo](/blog/ma58-kinh-that-bao-that-bao-kinh/), kết thúc ở [MA71 - Kinh Tì-tứ](/blog/ma71-kinh-ti-tu-ti-tu-kinh/). Phẩm kế tiếp, phẩm Uế (từ MA87): bắt đầu từ [MA87 - Kinh Uế Phẩm](/blog/ma87-kinh-ue-pham-kinh/).
+
 ## Bối cảnh
 
 Kinh mở đầu rất gọn, không có câu chuyện dẫn nhập: [Đức Phật](/tra-cuu/duc-phat/) trú tại nước [Xá-vệ](/tra-cuu/savatthi/) (Śrāvastī), trong **rừng Thắng Lâm** (<span class="han">勝林</span> — tức Kỳ-đà-lâm, [Jetavana](/tra-cuu/ky-vien/)), vườn [Cấp Cô Độc](/tra-cuu/anathapindika/), rồi Ngài gọi các Tỳ-kheo và nêu ngay đề mục: Ta sẽ nói *pháp chân nhân* (<span class="han">真人法</span> <span class="hanviet-inline">(chân nhân pháp)</span>) và *pháp không phải chân nhân* (<span class="han">不真人法</span> <span class="hanviet-inline">(bất chân nhân pháp)</span>). Toàn kinh là một chuỗi đối chiếu: cùng một điều kiện (xuất thân, tài năng, hạnh tu, thiền chứng), kẻ phi chân nhân biến nó thành cớ tự cao, bậc chân nhân thì không.
