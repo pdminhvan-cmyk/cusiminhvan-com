@@ -18,7 +18,7 @@ draft: false
 
 ## Phẩm Lâm trên site
 
-[MA107 - Kinh Lâm (1)](/blog/ma107-kinh-lam-1-lam-kinh/) · MA108 - Kinh Lâm (2) (chưa có bài) · **MA109 - Kinh Tự Quán Tâm (1)** · MA110 - Kinh Tự Quán Tâm (2) (chưa có bài) · MA111 - Kinh Đạt Phạm Hạnh (chưa có bài) · MA112 - Kinh A-nô-ba (chưa có bài) · MA113 - Kinh Chư Pháp Bổn (chưa có bài) · MA114 - Kinh Ưu-đà-la (chưa có bài) · [MA115 - Kinh Mật Hoàn Dụ](/blog/ma115-kinh-mat-hoan-du-mat-hoan-du-kinh/) · MA116 - Kinh Cù-đàm-di (chưa có bài)
+[MA107 - Kinh Lâm (1)](/blog/ma107-kinh-lam-1-lam-kinh/) · [MA108 - Kinh Lâm (2)](/blog/ma108-kinh-lam-2-lam-kinh/) · **MA109 - Kinh Tự Quán Tâm (1)** · [MA110 - Kinh Tự Quán Tâm (2)](/blog/ma110-kinh-tu-quan-tam-2-tu-quan-tam-kinh/) · [MA111 - Kinh Đạt Phạm Hạnh](/blog/ma111-kinh-dat-pham-hanh-dat-pham-hanh-kinh/) · [MA112 - Kinh A-nô-ba](/blog/ma112-kinh-a-no-ba-a-no-ba-kinh/) · MA113 - Kinh Chư Pháp Bổn (chưa có bài) · MA114 - Kinh Ưu-đà-la (chưa có bài) · [MA115 - Kinh Mật Hoàn Dụ](/blog/ma115-kinh-mat-hoan-du-mat-hoan-du-kinh/) · MA116 - Kinh Cù-đàm-di (chưa có bài)
 
 Phẩm trước, phẩm Nhân (MA97-106): bắt đầu từ [MA97 - Kinh Đại Nhân](/blog/ma97-kinh-dai-nhan-dai-nhan-kinh/), kết thúc ở [MA106 - Kinh Tưởng](/blog/ma106-kinh-tuong/). Phẩm kế tiếp bắt đầu từ MA117 (chưa có bài).
 
