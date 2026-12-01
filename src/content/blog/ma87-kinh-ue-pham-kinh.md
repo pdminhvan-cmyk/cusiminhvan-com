@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN5 - Kinh Không Uế Nhiễm (Anaṅgaṇa Sutta)](/blog/mn5-kinh-khong-ue-nhiem-anangana/). Khác lớn nhất: bản Hán đặt buổi giảng ở Bà-kì-sấu (không phải Sāvatthī), người hỏi là hai Tỳ-kheo vô danh (Mục-kiền-liên chỉ xuất hiện ở ví dụ cuối), ảnh dụ là "mâm đồng" đựng **phẩn** (không phải "bát đồng" đựng xác chết), và kể **mười một** mong cầu (thêm "được vua biết đến").
 
+## Phẩm Uế trên site
+
+**MA87 - Kinh Uế Phẩm** · [MA88 - Kinh Cầu Pháp](/blog/ma88-kinh-cau-phap-cau-phap-kinh/) · [MA89 - Kinh Tỳ-kheo Thỉnh](/blog/ma89-kinh-ty-kheo-thinh-ty-kheo-thinh-kinh/) · [MA90 - Kinh Tri Pháp](/blog/ma90-kinh-tri-phap-tri-phap-kinh/) · [MA91 - Kinh Chu-na Vấn Kiến](/blog/ma91-kinh-chu-na-van-kien-chu-na-van-kien-kinh/) · [MA92 - Kinh Thanh Bạch Liên Hoa Dụ](/blog/ma92-kinh-thanh-bach-lien-hoa-du-thanh-bach-lien-hoa-du-kinh/) · [MA93 - Kinh Thủy Tịnh Phạm Chí](/blog/ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh/) · [MA94 - Kinh Hắc Tỳ-kheo](/blog/ma94-kinh-hac-ty-kheo-hac-ty-kheo-kinh/) · [MA95 - Kinh Trụ Pháp](/blog/ma95-kinh-tru-phap-tru-phap-kinh/) · MA96 - Kinh Vô (chưa có bài)
+
+Phẩm trước, phẩm Trường Thọ Vương (MA72-86): bắt đầu từ [MA72 - Kinh Trường Thọ Vương Bản Khởi](/blog/ma72-dai-nghiep-phan-biet/), kết thúc ở [MA86 - Kinh Thuyết Xứ](/blog/ma86-kinh-thuyet-xu-thuyet-xu-kinh/). Phẩm kế tiếp, phẩm Nhân (MA97-106): MA97 chưa có bài; đã có [MA98 - Kinh Niệm Xứ](/blog/ma98-kinh-niem-xu-niem-xu-kinh/).
+
 ## Bối cảnh
 
 Giống bản Pāḷi, bài kinh này không do Đức Phật thuyết trực tiếp mà do **[Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/)** (Hán: <span class="han">舍梨子</span>, Xá-lê Tử) giảng cho chúng Tỳ-kheo. Nhưng nơi chốn thì khác hẳn MN5: không phải Kỳ Viên ở Sāvatthī, mà tại **Bà-kì-sấu** (<span class="han">婆奇瘦</span> <span class="hanviet-inline">(bà kỳ sấu)</span>), **trong núi Ngạc rừng Bố** (<span class="han">鼉山怖林</span> <span class="hanviet-inline">(đà sơn bố lâm)</span>), **vườn Lộc dã** (<span class="han">鹿野園</span> <span class="hanviet-inline">(lộc dã viên)</span>) — một trú xứ xuất hiện trong nhiều kinh khác. Lối xưng hô "Chư Hiền", "Hiền giả" là cách gọi thân mật, bình đẳng giữa các Tỳ-kheo đồng phạm hạnh.

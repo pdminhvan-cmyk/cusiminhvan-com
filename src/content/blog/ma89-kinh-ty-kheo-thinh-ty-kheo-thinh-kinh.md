@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN15 - Kinh Tư Lượng (Anumāna Sutta)](/blog/mn15-kinh-tu-luong-anumana/). Khác lớn nhất: bản Hán kéo dài qua ảnh dụ soi gương tới trọn chuỗi **hoan hỷ → định tâm → thấy như thật → giải thoát**, còn MN15 dừng ở ảnh dụ gương với lời "hoan hỷ, ngày đêm tu học thiện pháp".
 
+## Phẩm Uế trên site
+
+[MA87 - Kinh Uế Phẩm](/blog/ma87-kinh-ue-pham-kinh/) · [MA88 - Kinh Cầu Pháp](/blog/ma88-kinh-cau-phap-cau-phap-kinh/) · **MA89 - Kinh Tỳ-kheo Thỉnh** · [MA90 - Kinh Tri Pháp](/blog/ma90-kinh-tri-phap-tri-phap-kinh/) · [MA91 - Kinh Chu-na Vấn Kiến](/blog/ma91-kinh-chu-na-van-kien-chu-na-van-kien-kinh/) · [MA92 - Kinh Thanh Bạch Liên Hoa Dụ](/blog/ma92-kinh-thanh-bach-lien-hoa-du-thanh-bach-lien-hoa-du-kinh/) · [MA93 - Kinh Thủy Tịnh Phạm Chí](/blog/ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh/) · [MA94 - Kinh Hắc Tỳ-kheo](/blog/ma94-kinh-hac-ty-kheo-hac-ty-kheo-kinh/) · [MA95 - Kinh Trụ Pháp](/blog/ma95-kinh-tru-phap-tru-phap-kinh/) · MA96 - Kinh Vô (chưa có bài)
+
+Phẩm trước, phẩm Trường Thọ Vương (MA72-86): bắt đầu từ [MA72 - Kinh Trường Thọ Vương Bản Khởi](/blog/ma72-dai-nghiep-phan-biet/), kết thúc ở [MA86 - Kinh Thuyết Xứ](/blog/ma86-kinh-thuyet-xu-thuyet-xu-kinh/). Phẩm kế tiếp, phẩm Nhân (MA97-106): MA97 chưa có bài; đã có [MA98 - Kinh Niệm Xứ](/blog/ma98-kinh-niem-xu-niem-xu-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc quyển 23, phẩm **Uế** (<span class="han">穢品</span> <span class="hanviet-inline">(uế phẩm)</span>) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối bài ghi <span class="han">比丘請經第三竟（千五百六十三字）</span> <span class="hanviet-inline">(Tỳ-kheo thỉnh kinh đệ tam cánh (thiên ngũ bách lục thập tam tự))</span> — "hết Kinh Tỳ-kheo Thỉnh, bài thứ ba (1.563 chữ)". Bối cảnh đặt tại [thành Vương Xá](/tra-cuu/rajagaha/), trong **rừng Trúc, vườn Ca-lan-đa** ([Veḷuvana](/tra-cuu/veluvana/)), nhằm mùa **an cư** (kết hạ). Người giảng không phải [Đức Phật](/tra-cuu/duc-phat/) mà là [Tôn giả Đại Mục-kiền-liên](/tra-cuu/moggallana/), bậc thần thông đệ nhất — giống bản Pāḷi MN15, đây là một bài hiếm do đại đệ tử thuyết. Ngài gọi chúng là "Chư Hiền" (<span class="han">諸賢</span>).
