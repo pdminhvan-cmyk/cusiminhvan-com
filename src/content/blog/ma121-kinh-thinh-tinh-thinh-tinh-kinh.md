@@ -1,0 +1,130 @@
+---
+title: "MA121 - Kinh Thỉnh Tỉnh (Trung A-hàm 121, tương đương SN8.7)"
+seoTitle: "MA121 - Kinh Thỉnh Tỉnh: Ngày tự tứ của năm trăm vị"
+description: "Ngày rằm tự tứ, Tôn giả Xá-lợi-phất hỏi Phật có phiền gì về thân, khẩu, ý của mình và năm trăm tỳ-kheo. Trung A-hàm 121, tương đương SN8.7, EA32.5."
+pubDate: 2026-12-01T08:00:00-06:00
+category: "kinh-dien"
+subcategory: "trung-a-ham"
+tags: ["trung-a-ham", "ma121", "dai-pham", "han-tang", "sn8-7", "ea32-5", "tu-tu", "xa-loi-phat"]
+work: "Madhyama Āgama (Trung A-hàm 中阿含), T26 - kinh số 121"
+heroImage: "/images/posts/ma121-hero-v1.webp"
+heroAlt: "Đại chúng tỳ-kheo ngày tự tứ - Kinh Thỉnh Tỉnh, Trung A-hàm 121"
+faq:
+  - { q: "Kinh Thỉnh Tỉnh kể chuyện gì?", a: "Ngày rằm cuối mùa an cư tại Vương-xá, Phật ngồi trước năm trăm tỳ-kheo trong lễ tự tứ. Tôn giả Xá-lợi-phất hỏi Phật có phiền gì về thân, khẩu, ý của mình không. Phật khen trí tuệ của Tôn giả, và nói không phiền gì về năm trăm vị." }
+  - { q: "Năm trăm tỳ-kheo chứng đắc thế nào?", a: "Theo kinh: chín mươi vị được ba minh đạt, chín mươi vị được câu giải thoát, các vị còn lại được tuệ giải thoát. Phật nói chúng này không có cành lá, chỉ có lõi chắc thật." }
+  - { q: "Tên kinh 請請 đọc thế nào?", a: "CBETA ghi chữ 請 thứ hai đọc theo phiên thiết 慈井反. Bản Việt của HT. Thích Tuệ Sỹ đặt tên là Kinh Thỉnh Tỉnh. Lễ này tương ứng với tự tứ (pavāraṇā)." }
+  - { q: "MA121 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral: SN8.7 (Tương Ưng Bộ), EA32.5 (Tăng Nhất A-hàm), SA1212 (Tạp A-hàm), T61, T62, T63 và hai bản SF16, SF73. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
+source: "CBETA T26 (Trung A-hàm), quyển 29, kinh số 121 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** <span class="han">請請經</span> <span class="hanviet-inline">(thỉnh thỉnh kinh)</span> (*Kinh Thỉnh Tỉnh*). Ngày rằm [tự tứ](/tra-cuu/tu-tu/), Phật tự nhận là vô thượng y vương và gọi các tỳ-kheo là con chân chánh. Tôn giả Xá-lợi-phất thỉnh Phật chỉ lỗi; Phật khen trí tuệ Tôn giả và chứng nhận năm trăm vị. Tôn giả Bàng-kỳ-xá nói kệ tán thán.
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi MA121 tương đương **SN8.7** (Tương Ưng Bộ), **EA32.5** (Tăng Nhất A-hàm), **SA1212** (Tạp A-hàm), các bản Hán đơn T61, T62, T63 và hai bản SF16, SF73 (xem [suttacentral.net/ma121](https://suttacentral.net/ma121)). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
+
+## Đại phẩm trên site
+
+[MA117 - Kinh Nhu Nhuyến](/blog/ma117-kinh-nhu-nhuyen-nhu-nhuyen-kinh/) · [MA118 - Kinh Long Tượng](/blog/ma118-kinh-long-tuong-long-tuong-kinh/) · [MA119 - Kinh Thuyết Xứ](/blog/ma119-kinh-thuyet-xu-thuyet-xu-kinh/) · [MA120 - Kinh Thuyết Vô Thường](/blog/ma120-kinh-thuyet-vo-thuong-thuyet-vo-thuong-kinh/) · **MA121 - Kinh Thỉnh Tỉnh** · MA122 (chưa có bài) · MA123 (chưa có bài) · MA124 (chưa có bài) · MA125 (chưa có bài) · MA126 (chưa có bài) · MA127 (chưa có bài) · MA128 (chưa có bài) · MA129 (chưa có bài) · MA130 (chưa có bài) · [MA131 - Kinh Hàng Ma](/blog/ma131-kinh-hang-ma-hang-ma-kinh/) · [MA132 - Kinh Lại-tra-hòa-la](/blog/ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh/) · [MA133 - Kinh Ưu-ba-ly](/blog/ma133-kinh-uu-ba-ly-uu-ba-ly-kinh/) · MA134 (chưa có bài) · MA135 (chưa có bài) · MA136 (chưa có bài) · MA137 (chưa có bài) · MA138 (chưa có bài) · MA139 (chưa có bài) · MA140 (chưa có bài) · MA141 (chưa có bài)
+
+Phẩm trước, phẩm Lâm (MA107-116): bắt đầu từ [MA107 - Kinh Lâm (1)](/blog/ma107-kinh-lam-1-lam-kinh/), kết thúc ở [MA116 - Kinh Cù-đàm-di](/blog/ma116-kinh-cu-dam-di-cu-dam-di-kinh/). Phẩm kế tiếp, phẩm Phạm Chí, bắt đầu từ MA142 (chưa có bài).
+
+## Bối cảnh
+
+Phật ở thành Vương-xá, rừng Trúc, vườn Ca-lan-đa, an cư mùa mưa cùng năm trăm tỳ-kheo. CBETA ghi cuối kinh: <span class="han">請請經第五竟</span> <span class="hanviet-inline">(thỉnh thỉnh kinh đệ ngũ cánh)</span>, 1013 chữ. Đây là kinh thứ năm của Đại phẩm, sau [MA120 Kinh Thuyết Vô Thường](/blog/ma120-kinh-thuyet-vo-thuong-thuyet-vo-thuong-kinh/).
+
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+
+## Lời Phật trước đại chúng
+
+<div class="kinh"><div class="kinh-head">Vô thượng y vương - MA 121</div><div class="kinh-body">
+<p class="han">我是梵志，而得滅訖，無上醫王，我今受身，最是後邊。我是梵志，得滅訖後，無上醫王，我今受身，最是後邊。謂汝等輩是我真子，從口而生，法法所化。謂汝等輩是我真子，從口而生，法法所化，汝當教化，轉相教訶。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã thị Phạm-chí, nhi đắc diệt ngật, vô thượng y vương (vượng), ngã kim thọ thân, tối thị hậu biên. Ngã thị Phạm-chí, đắc diệt ngật hậu, vô thượng y vương, ngã kim thọ thân, tối thị hậu biên. Vị nhữ đẳng bối thị ngã chân tử, tùng (thung, tung, tòng, túng, tụng) khẩu nhi sinh, pháp pháp sở hóa. Vị nhữ đẳng bối thị ngã chân tử, tùng khẩu nhi sinh, pháp pháp sở hóa, nhữ đương (đáng) giáo hóa, chuyển tương (tướng) giáo ha. ”</p>
+<p class="viet">Ta là Bà-la-môn, đã chứng đắc tịch diệt, thành Vô Thượng Y Vương, thọ thân này của Ta là thân tối hậu. Ta là Bà-la-môn, sau khi đã chứng đắc tịch diệt, thành Vô Thượng Y Vương, thọ thân này của Ta là thân tối hậu, thì các ngươi là con chân chánh của Ta, thọ sanh từ miệng, hóa sanh từ pháp. Các ngươi là con chân chánh của Ta, thọ sanh từ miệng, hóa sanh từ pháp, thì các ngươi hãy dạy dỗ lẫn nhau, răn dạy lẫn nhau.”</p>
+<span class="kinh-cite">MA 121 - T26 0610a13–a18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma121/vi/tue_sy" target="_blank" rel="noopener">ma121/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
+</div></div>
+
+## Phật khen Tôn giả Xá-lợi-phất
+
+<div class="kinh"><div class="kinh-head">Ta chuyển pháp luân, thầy cũng chuyển - MA 121</div><div class="kinh-body">
+<p class="han">彼時，世尊告曰：「舍梨子！我不嫌汝身、口、意行。所以者何？舍梨子！汝有聰慧、大慧、速慧、捷慧、利慧、廣慧、深慧、出要慧、明達慧。舍梨子！汝成就實慧。舍梨子！猶轉輪王而有太子，不越教已，則便受拜父王所傳，而能復傳。如是，舍梨子！我所轉法輪，汝復能轉。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ thời, Thế Tôn cáo viết: “Xá lê tử! Ngã bất hiềm nhữ thân, khẩu, ý hành (hạnh, hàng, hạng). Sở dĩ giả hà? Xá lê tử! Nhữ hữu thông tuệ, đại tuệ, tốc tuệ, tiệp tuệ, lợi tuệ, quảng tuệ, thâm tuệ, xuất yếu (yêu) tuệ, minh đạt tuệ. Xá lê tử! Nhữ thành tựu thật tuệ. Xá lê tử! Do chuyển luân vương (vượng) nhi hữu thái tử, bất việt giáo dĩ, tắc tiện thọ bái phụ vương sở truyền (truyện, truyến), nhi năng phục (phúc) truyền. Như thị, xá lê tử! Ngã sở chuyển pháp luân, nhữ phục năng chuyển.</p>
+<p class="viet">Này Xá-lợi-phất, Ta không phiền gì đối với thân, khẩu, ý hành của thầy cả. Vì sao vậy? Này Xá-lợi-phất, thầy là bậc thông tuệ, đại tuệ, tốc tuệ, tiệp tuệ, lợi tuệ, quảng tuệ, thâm tuệ, xuất yếu tuệ, minh đạt tuệ. Này Xá-lợi-phất, thầy đã thành tựu thật tuệ. Này Xá-lợi-phất, ví như Chuyển luân vương có Thái tử không trái phạm lời khuyên dạy, tất bái lãnh sự truyền thừa của Phụ vương và sau này cũng có thể truyền thừa lại. Cũng vậy, này Xá-lợi-phất, Ta chuyển vận pháp luân, thầy cũng có thể chuyển vận pháp luân.</p>
+<span class="kinh-cite">MA 121 - T26 0610b04–b10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma121/vi/tue_sy" target="_blank" rel="noopener">ma121/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
+</div></div>
+
+## Năm trăm vị không cành lá
+
+<div class="kinh"><div class="kinh-head">Chỉ có lõi chắc thật - MA 121</div><div class="kinh-body">
+<p class="han">舍梨子！此五百比丘，九十比丘得三明達，九十比丘得俱解脫，餘比丘得慧解脫。舍梨子！此眾無枝無葉，亦無節戾，清淨真實，得正住立。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Xá lê tử! Thử ngũ bách Tỳ-kheo, cửu thập Tỳ-kheo đắc tam minh đạt, cửu thập Tỳ-kheo đắc câu giải (giới, giái) thoát, dư Tỳ-kheo đắc tuệ giải thoát. Xá lê tử! Thử chúng vô chi vô diệp, diệc vô tiết lệ, thanh tịnh chân thật, đắc chính trụ lập. ”</p>
+<p class="viet">Này Xá-lợi-phất, trong số năm trăm Tỳ-kheo này, chín mươi Tỳ-kheo đã chứng đắc ba minh đạt; chín mươi Tỳ-kheo đã chứng đắc câu giải thoát; còn các Tỳ-kheo kia đều chứng đắc tuệ giải thoát. Này Xá-lợi-phất, trong chúng này không có nhánh, không có cành lá, cũng không có đốt, mà chỉ có lõi chắc thật, thanh tịnh, đều đã chân chánh trụ vị.”</p>
+<span class="kinh-cite">MA 121 - T26 0610b24–b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma121/vi/tue_sy" target="_blank" rel="noopener">ma121/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
+</div></div>
+
+## Bài kệ của Tôn giả Bàng-kỳ-xá
+
+<div class="kinh"><div class="kinh-head">Hôm nay ngày Rằm tự tứ - MA 121</div><div class="kinh-body">
+<p class="han">今十五請日，集坐五百眾，斷除諸結縛，無礙有盡仙。清淨光明照，解脫一切有，生老病死盡，漏滅所作辦。調悔及疑結，慢有漏已盡，拔斷愛結刺，上醫無復有。勇猛如師子，一切恐畏除，已度於生死，諸漏已滅訖。猶如轉輪王，群臣所圍繞，悉領一切地，乃至於大海。如是勇猛伏，無上商人主，弟子樂恭敬，三達離死怖。一切是佛子，永除枝葉節，轉無上法輪，稽首第一尊。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Kim thập ngũ thỉnh nhật, tập tọa ngũ bách chúng, đoạn trừ chư kết phược, vô ngại hữu tận tiên. Thanh tịnh quang minh chiếu, giải (giới, giái) thoát nhất thiết hữu, sinh lão bệnh tử tận, lậu diệt sở tác biện. Điều (điệu) hối cập nghi kết, mạn hữu lậu dĩ tận, bạt đoạn ái kết thích, thượng y vô phục (phúc) hữu. Dũng mãnh như sư tử, nhất thiết khủng úy trừ, dĩ độ (đạc) ư sinh tử, chư lậu dĩ diệt ngật. Do như chuyển luân vương (vượng), quần thần sở vi nhiễu, tất lĩnh nhất thiết địa, nãi chí ư đại hải. Như thị dũng mãnh phục, vô thượng thương nhân chủ, đệ tử lạc (nhạc, nhạo) cung kính, tam đạt ly tử bố. Nhất thiết thị Phật tử, vĩnh trừ chi diệp tiết, chuyển vô thượng pháp luân, khể thủ đệ nhất tôn. ”</p>
+<p class="viet">Hôm nay ngày Rằm tự tứ,</p>
+<p class="viet">Hội tọa Tăng chúng năm trăm;</p>
+<p class="viet">Đoạn tận buộc ràng kiết sử,</p>
+<p class="viet">Tiên nhân vô ngại vô sanh.</p>
+<p class="viet">Thanh tịnh ngời quang minh,</p>
+<p class="viet">Giải thoát tất cả hữu;</p>
+<p class="viet">Dứt sanh, lão, bệnh, tử;</p>
+<p class="viet">Lậu diệt, việc làm xong.</p>
+<p class="viet">Diệt hối và nghi kết,</p>
+<p class="viet">Mạn, hữu lậu đã trừ,</p>
+<p class="viet">Nhổ tuyệt gai ái kết,</p>
+<p class="viet">Thành Vô thượng Y sư.</p>
+<p class="viet">Dõng mãnh như sư tử,</p>
+<p class="viet">Khủng bố đã dứt trừ,</p>
+<p class="viet">Đã vượt sự sanh tử,</p>
+<p class="viet">Diệt lậu tận, vô dư.</p>
+<p class="viet">Ví như Chuyển luân vương,</p>
+<p class="viet">Quần thần vây xung quanh,</p>
+<p class="viet">Thống lãnh toàn cõi đất,</p>
+<p class="viet">Suốt đại dương vô cùng.</p>
+<p class="viet">Đấng Đại Hùng tối thắng,</p>
+<p class="viet">Bậc Thượng Chủ, Thượng Tôn;</p>
+<p class="viet">Đệ tử hằng cung kính,</p>
+<p class="viet">Tam minh, ngoài tử sanh.</p>
+<p class="viet">Tất cả là con Phật;</p>
+<p class="viet">Cành, lá đã loại bỏ;</p>
+<p class="viet">Chuyển pháp luân vô thượng;</p>
+<p class="viet">Kính lạy Đấng Tối Tôn.</p>
+<span class="kinh-cite">MA 121 - T26 0610c06–c20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma121/vi/tue_sy" target="_blank" rel="noopener">ma121/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_029" target="_blank" rel="noopener">CBETA T0026_029</a></span>
+</div></div>
+
+## Giải thích
+
+**1. Phật cũng tự tứ.** Trong lễ tự tứ, mỗi vị xin đại chúng chỉ lỗi cho mình. Ở đây Phật là người mở lời trước, rồi Tôn giả Xá-lợi-phất thỉnh Phật xét thân, khẩu, ý của mình.
+
+**2. Người con nối pháp.** Phật ví Tôn giả Xá-lợi-phất như thái tử của Chuyển luân vương: nhận điều vua cha truyền và có thể truyền lại, "Ta chuyển vận pháp luân, thầy cũng có thể chuyển vận pháp luân" ([bản Việt](https://suttacentral.net/ma121/vi/tue_sy)).
+
+**3. Ba hạng giải thoát.** Năm trăm vị chia theo [tam minh](/tra-cuu/tam-minh/), câu giải thoát và tuệ giải thoát; tất cả đều là [A-la-hán](/tra-cuu/a-la-han/), trừ một vị đã được thọ ký.
+
+> **Ghi chú đối chiếu:** Bản Hán <span class="han">我是梵志</span> <span class="hanviet-inline">(ngã thị Phạm-chí)</span> được bản Việt trên SuttaCentral ([suttacentral.net/ma121/vi/tue_sy](https://suttacentral.net/ma121/vi/tue_sy)) dịch "Ta là Bà-la-môn". Câu <span class="han">說從解脫相請請時</span> <span class="hanviet-inline">(thuyết (duyệt, thuế) tùng (thung, tung, tòng, túng, tụng) giải (giới, giái) thoát tương (tướng) thỉnh thỉnh thời)</span> được dịch "thuyết Biệt giải thoát vào giờ tự tứ". Đây là lựa chọn của dịch giả, bài giữ nguyên.
+
+## Đối chiếu các tạng
+
+- **Theo SuttaCentral:** MA121 tương đương SN8.7 ([suttacentral.net/sn8.7](https://suttacentral.net/sn8.7)), EA32.5, SA1212, T61, T62, T63, SF16, SF73. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
+
+## Tra cứu trong bài
+
+- **Khái niệm:** [Tự tứ](/tra-cuu/tu-tu/) · [Tam minh](/tra-cuu/tam-minh/) · [A-la-hán](/tra-cuu/a-la-han/) · [Giải thoát](/tra-cuu/giai-thoat/)
+- **Kinh liên quan:** [MA120 - Kinh Thuyết Vô Thường](/blog/ma120-kinh-thuyet-vo-thuong-thuyet-vo-thuong-kinh/) · [MA118 - Kinh Long Tượng](/blog/ma118-kinh-long-tuong-long-tuong-kinh/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Mục lục:** [Trung A-hàm](/trung-a-ham/)
+
+<!-- coverage: ¶1=lời Phật (trích), ¶2=khen Xá-lợi-phất (trích), ¶3=năm trăm vị (trích), kệ (trích) -->
+
+<!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
+
+## Nguồn tham khảo
+
+- Hán: Trung A-hàm, T26, quyển 29, kinh số 121: [CBETA T0026_029](https://cbetaonline.dila.edu.tw/zh/T0026_029)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma121/vi/tue_sy](https://suttacentral.net/ma121/vi/tue_sy)
+- Danh mục kinh tương đương: [suttacentral.net/ma121](https://suttacentral.net/ma121)
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
