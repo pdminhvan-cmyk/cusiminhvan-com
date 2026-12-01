@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN75 - Kinh Māgaṇḍiya (Māgaṇḍiya Sutta)](/blog/mn75-kinh-magandiya-magandiya/). Điểm khác lớn nhất: bản Hán kết thúc bằng một bài giảng **[Bốn Thánh đế](/tra-cuu/tu-dieu-de/)** rành mạch, và Man-nhàn-đề đắc pháp nhãn rồi được thọ "thiện lai Tỳ-kheo", chứng A-la-hán **ngay tại chỗ** — không có chi tiết biệt trú bốn tháng/bốn năm như MN75.
 
+## Phẩm Phạm Chí (phần sau) trên site
+
+[MA152 - Kinh Anh Vũ](/blog/ma152-kinh-anh-vu-anh-vu-kinh/) · **MA153 - Kinh Man-nhàn-đề** · [MA154 - Kinh Bà-la-bà Đường](/blog/ma154-kinh-ba-la-ba-duong-ba-la-ba-duong-kinh/) · [MA155 - Kinh Tu-đạt-đa](/blog/ma155-kinh-tu-dat-da-tu-dat-da-kinh/) · MA156 (chưa có bài) · MA157 (chưa có bài) · MA158 (chưa có bài) · MA159 (chưa có bài) · MA160 (chưa có bài) · [MA161 - Kinh Phạm-ma](/blog/ma161-kinh-pham-ma-pham-ma-kinh/)
+
+Phần trước, phẩm Phạm Chí (MA142-151): bắt đầu từ [MA142 - Kinh Vũ Thế](/blog/ma142-kinh-vu-the-vu-the-kinh/), kết thúc ở [MA151 - Kinh Phạm Chí A-nhiếp-hòa](/blog/ma151-kinh-pham-chi-a-nhiep-hoa-pham-chi-a-nhiep-hoa-kinh/). Phẩm kế tiếp, phẩm Căn Bản Phân Biệt (từ MA162): bắt đầu từ [MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/).
+
 ## Bối cảnh
 
 Kinh là bài **thứ 153** của Trung A-hàm, thuộc quyển 38, **phẩm Phạm Chí** (<span class="han">梵志品</span> <span class="hanviet-inline">(phạm chí phẩm)</span>); cuối kinh ghi <span class="han">鬚閑提經第二竟（四千一百二十一字）</span> <span class="hanviet-inline">(tu nhàn đề kinh đệ nhị cánh (tứ thiên nhất bách nhị thập nhất tự))</span> — "hết Kinh Man-nhàn-đề, bài thứ hai (4.121 chữ)". Bản Hán do Cù-đàm Tăng-già-đề-bà (Gautama Saṅghadeva) dịch đời Đông Tấn (397–398), bản Việt của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/).

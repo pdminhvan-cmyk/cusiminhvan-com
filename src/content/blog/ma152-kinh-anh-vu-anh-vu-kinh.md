@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN99 - Kinh Subha (Subha Sutta)](/blog/mn99-kinh-subha-subha/). Khác lớn nhất: bản Hán đặt ở **Vương Xá** (không phải Xá-vệ), thêm đoạn hỏi về **sinh làm Trời** trước khi hỏi về Phạm thiên, và **kết ngay ở lời quy y của Anh Vũ** — không có đoạn Bà-la-môn Jānussoṇi thốt lời cảm hứng như bản Pāḷi.
 
+## Phẩm Phạm Chí (phần sau) trên site
+
+**MA152 - Kinh Anh Vũ** · [MA153 - Kinh Man-nhàn-đề](/blog/ma153-kinh-man-nhan-de-man-nhan-de-kinh/) · [MA154 - Kinh Bà-la-bà Đường](/blog/ma154-kinh-ba-la-ba-duong-ba-la-ba-duong-kinh/) · [MA155 - Kinh Tu-đạt-đa](/blog/ma155-kinh-tu-dat-da-tu-dat-da-kinh/) · MA156 (chưa có bài) · MA157 (chưa có bài) · MA158 (chưa có bài) · MA159 (chưa có bài) · MA160 (chưa có bài) · [MA161 - Kinh Phạm-ma](/blog/ma161-kinh-pham-ma-pham-ma-kinh/)
+
+Phần trước, phẩm Phạm Chí (MA142-151): bắt đầu từ [MA142 - Kinh Vũ Thế](/blog/ma142-kinh-vu-the-vu-the-kinh/), kết thúc ở [MA151 - Kinh Phạm Chí A-nhiếp-hòa](/blog/ma151-kinh-pham-chi-a-nhiep-hoa-pham-chi-a-nhiep-hoa-kinh/). Phẩm kế tiếp, phẩm Căn Bản Phân Biệt (từ MA162): bắt đầu từ [MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc **phẩm Phạm Chí** (<span class="han">梵志品</span> <span class="hanviet-inline">(phạm chí phẩm)</span>) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">鸚鵡經第一竟（四千五百六十一字）</span> <span class="hanviet-inline">(Anh Vũ kinh đệ nhất cánh (tứ thiên ngũ bách lục thập nhất tự))</span> — "hết Kinh Anh Vũ, bài thứ nhất (4.561 chữ)". Nơi thuyết là thành [Vương Xá](/tra-cuu/vuong-xa/) (<span class="han">王舍城</span> <span class="hanviet-inline">(Vương Xá thành)</span>, Rājagaha), trong rừng Trúc, vườn Ca-lan-đa (<span class="han">竹林加蘭哆園</span> <span class="hanviet-inline">(trúc Lâm gia lan đa viên)</span>, Veḷuvana Kalandakanivāpa) — khác với bản Pāḷi MN99 đặt ở Xá-vệ, Kỳ-đà-lâm.

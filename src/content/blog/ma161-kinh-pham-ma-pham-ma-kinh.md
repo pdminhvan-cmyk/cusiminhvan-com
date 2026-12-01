@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN91 - Kinh Brahmāyu](/blog/mn91-kinh-brahmayu-brahmayu/). Bản Hán cho Ưu-đa-la theo Phật **bốn tháng** thay vì bảy tháng, ghi Phạm-ma **126 tuổi** thay vì 120, và thêm màn đại chúng tán thán Phạm-ma bậc nhất bốn mặt cùng bài kệ chú nguyện sau bữa cúng — những chi tiết bản Pāḷi không có.
 
+## Phẩm Phạm Chí (phần sau) trên site
+
+[MA152 - Kinh Anh Vũ](/blog/ma152-kinh-anh-vu-anh-vu-kinh/) · [MA153 - Kinh Man-nhàn-đề](/blog/ma153-kinh-man-nhan-de-man-nhan-de-kinh/) · [MA154 - Kinh Bà-la-bà Đường](/blog/ma154-kinh-ba-la-ba-duong-ba-la-ba-duong-kinh/) · [MA155 - Kinh Tu-đạt-đa](/blog/ma155-kinh-tu-dat-da-tu-dat-da-kinh/) · MA156 (chưa có bài) · MA157 (chưa có bài) · MA158 (chưa có bài) · MA159 (chưa có bài) · MA160 (chưa có bài) · **MA161 - Kinh Phạm-ma**
+
+Phần trước, phẩm Phạm Chí (MA142-151): bắt đầu từ [MA142 - Kinh Vũ Thế](/blog/ma142-kinh-vu-the-vu-the-kinh/), kết thúc ở [MA151 - Kinh Phạm Chí A-nhiếp-hòa](/blog/ma151-kinh-pham-chi-a-nhiep-hoa-pham-chi-a-nhiep-hoa-kinh/). Phẩm kế tiếp, phẩm Căn Bản Phân Biệt (từ MA162): bắt đầu từ [MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/).
+
 ## Bối cảnh
 
 Kinh xảy ra khi Thế Tôn du hành ở nước **Vi-đề-hi** (Videha) cùng đại chúng Tỳ-kheo. Tại **Di-tát-la** — tức [Mithilā](/tra-cuu/mithila/) — có Bà-la-môn tên **Phạm-ma** (Brahmāyu) giàu có, của cải vô lượng, phong hộ thực ấp do vua A-xà-thế đặc tặng. Ông có một Ma-nạp (thanh niên Bà-la-môn) tên **Ưu-đa-la** (Uttara) thọ sanh thanh tịnh bảy đời, học rộng, tụng thông bốn loại kinh điển Veda.
