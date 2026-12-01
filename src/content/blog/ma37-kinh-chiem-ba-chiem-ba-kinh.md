@@ -24,9 +24,9 @@ draft: false
 
 ## Phẩm Vị Tằng Hữu Pháp trên site
 
-[MA32 - Kinh Vị Tằng Hữu Pháp](/blog/ma32-kinh-vi-tang-huu-phap-vi-tang-huu-phap-kinh/) · [MA33 - Kinh Thị Giả](/blog/ma33-kinh-thi-gia-thi-gia-kinh/) · [MA34 - Kinh Bạc-câu-la](/blog/ma34-kinh-bac-cau-la-bac-cau-la-kinh/) · [MA35 - Kinh A-tu-la](/blog/ma35-kinh-a-tu-la-a-tu-la-kinh/) · [MA36 - Kinh Địa Động](/blog/ma36-kinh-dia-dong-dia-dong-kinh/) · **MA37 - Kinh Chiêm-ba** · [MA38 - Kinh Úc-già Trưởng Giả (1)](/blog/ma38-kinh-uc-gia-truong-gia-1-uc-gia-truong-gia-kinh/) · [MA39 - Kinh Úc-già Trưởng Giả (2)](/blog/ma39-kinh-uc-gia-truong-gia-2-uc-gia-truong-gia-kinh/) · MA40 - Kinh Thủ Trưởng Giả (1) (chưa có bài) · MA41 - Kinh Thủ Trưởng Giả (2) (chưa có bài)
+[MA32 - Kinh Vị Tằng Hữu Pháp](/blog/ma32-kinh-vi-tang-huu-phap-vi-tang-huu-phap-kinh/) · [MA33 - Kinh Thị Giả](/blog/ma33-kinh-thi-gia-thi-gia-kinh/) · [MA34 - Kinh Bạc-câu-la](/blog/ma34-kinh-bac-cau-la-bac-cau-la-kinh/) · [MA35 - Kinh A-tu-la](/blog/ma35-kinh-a-tu-la-a-tu-la-kinh/) · [MA36 - Kinh Địa Động](/blog/ma36-kinh-dia-dong-dia-dong-kinh/) · **MA37 - Kinh Chiêm-ba** · [MA38 - Kinh Úc-già Trưởng Giả (1)](/blog/ma38-kinh-uc-gia-truong-gia-1-uc-gia-truong-gia-kinh/) · [MA39 - Kinh Úc-già Trưởng Giả (2)](/blog/ma39-kinh-uc-gia-truong-gia-2-uc-gia-truong-gia-kinh/) · [MA40 - Kinh Thủ Trưởng Giả (1)](/blog/ma40-kinh-thu-truong-gia-1-thu-truong-gia-kinh/) · [MA41 - Kinh Thủ Trưởng Giả (2)](/blog/ma41-kinh-thu-truong-gia-2-thu-truong-gia-kinh/)
 
-Phẩm trước, phẩm Xá-lê-tử tương ứng (MA21-31): bắt đầu từ [MA21 - Kinh Đẳng Tâm](/blog/ma21-kinh-dang-tam-dang-tam-kinh/).
+Phẩm trước, phẩm Xá-lê-tử tương ứng (MA21-31): bắt đầu từ [MA21 - Kinh Đẳng Tâm](/blog/ma21-kinh-dang-tam-dang-tam-kinh/). Phẩm kế tiếp, phẩm Tập tương ưng (MA42-57): bắt đầu từ [MA42 - Kinh Hà Nghĩa](/blog/ma42-kinh-ha-nghia-ha-nghia-kinh/).
 
 ## Bối cảnh
 
