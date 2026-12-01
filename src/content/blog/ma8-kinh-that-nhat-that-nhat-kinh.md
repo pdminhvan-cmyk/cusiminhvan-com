@@ -26,6 +26,8 @@ draft: false
 
 [MA1 - Kinh Thiện Pháp](/blog/ma1-kinh-thien-phap-thien-phap-kinh/) · [MA2 - Kinh Trú Độ Thọ](/blog/ma2-kinh-tru-do-tho-tru-do-tho-kinh/) · [MA3 - Kinh Thành Dụ](/blog/ma3-kinh-thanh-du-thanh-du-kinh/) · [MA4 - Kinh Thủy Dụ](/blog/ma4-kinh-thuy-du-thuy-du-kinh/) · [MA5 - Kinh Mộc Tích Dụ](/blog/ma5-kinh-moc-tich-du-moc-tich-du-kinh/) · [MA6 - Kinh Thiện Nhân Vãng](/blog/ma6-kinh-thien-nhan-vang-thien-nhan-vang-kinh/) · [MA7 - Kinh Thế Gian Phước](/blog/ma7-kinh-the-gian-phuoc-the-gian-phuoc-kinh/) · **MA8 - Kinh Thất Nhật** · [MA9 - Kinh Thất Xa](/blog/ma9-kinh-that-xa-that-xa-kinh/) · [MA10 - Kinh Lậu Tận](/blog/ma10-kinh-lau-tan-lau-tan-kinh/)
 
+Phẩm kế tiếp, phẩm Nghiệp tương ứng: [MA11 - Kinh Diêm Dụ](/blog/ma11-kinh-diem-du-diem-du-kinh/) · [MA12 - Kinh Hòa-phá](/blog/ma12-kinh-hoa-pha-hoa-pha-kinh/) · [MA13 - Kinh Độ](/blog/ma13-kinh-do-do-kinh/) · [MA15 - Kinh Tư](/blog/ma15-kinh-tu-tu-kinh/)
+
 ## Bối cảnh
 
 Kinh dựng trên một điệp khúc lặp sau mỗi cảnh: <span class="han">一切行無常，不久住法、速變易法、不可猗法</span> <span class="hanviet-inline">(nhất thiết hành (hạnh, hàng, hạng) vô thường, bất cửu trụ pháp, tốc biến dịch (dị) pháp, bất khả y pháp)</span>. Bảy cảnh đi từ nhỏ đến lớn, từ cây cỏ đến cả thế giới, đúng với con số bảy của phẩm. Cuối kinh, bản Hán ghi <span class="han">七日經第八竟</span> <span class="hanviet-inline">(thất nhật kinh đệ bát cánh)</span>, kèm số chữ một nghìn bảy trăm lẻ một.
