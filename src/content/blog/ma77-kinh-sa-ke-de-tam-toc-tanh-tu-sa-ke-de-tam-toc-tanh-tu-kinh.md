@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN68 — Kinh Naḷakapāna](/blog/mn68-kinh-nalakapana-nalakapana/). Bản Hán MA77 này có thêm hai đoạn mà MN68 không có: **vì sao Như Lai sống nơi rừng vắng** (hai mục đích) và phần dạy **kham nhẫn** nhờ ly dục; ngược lại MN68 có ảnh dụ **cây tala chặt ngọn** và bảy pháp xâm chiếm tâm mà MA77 không nêu.
 
+## Phẩm Trường Thọ Vương trên site
+
+[MA72 - Kinh Trường Thọ Vương Bổn Khởi](/blog/ma72-dai-nghiep-phan-biet/) · [MA73 - Kinh Thiên](/blog/ma73-kinh-thien-thien-kinh/) · [MA74 - Kinh Bát Niệm](/blog/ma74-kinh-bat-niem-bat-niem-kinh/) · [MA75 - Kinh Tịnh Bất Động Đạo](/blog/ma75-kinh-tinh-bat-dong-dao-tinh-bat-dong-dao-kinh/) · [MA76 - Kinh Úc-già-chi-la](/blog/ma76-kinh-uc-gia-chi-la-uc-gia-chi-la-kinh/) · **MA77 - Kinh Sa-kê-đế Tam Tộc Tánh Tử** · [MA78 - Kinh Phạm Thiên Thỉnh Phật](/blog/ma78-kinh-pham-thien-thinh-phat-pham-thien-thinh-phat-kinh/) · [MA79 - Kinh Hữu Thắng Thiên](/blog/ma79-kinh-huu-thang-thien-huu-thang-thien-kinh/) · MA80 - Kinh Ca-hi-na (chưa có bài) · [MA81 - Kinh Niệm Thân](/blog/ma81-kinh-niem-than-niem-than-kinh/)
+
+Phẩm trước, phẩm Vương tương ưng (MA58-71): bắt đầu từ [MA58 - Kinh Thất Bảo](/blog/ma58-kinh-that-bao-that-bao-kinh/), kết thúc ở [MA71 - Kinh Tì-tứ](/blog/ma71-kinh-ti-tu-ti-tu-kinh/).
+
 ## Bối cảnh
 
 Kinh xảy ra ở **Sa-kê-đế** (Sāketa, một đô thị xứ Kosala), trong **rừng Thanh** (<span class="han">青林</span> <span class="hanviet-inline">(thanh lâm)</span> — "rừng xanh"). Nhân vật là **ba thiện gia nam tử** (con nhà lành vừa xuất gia vì lòng tin): Tôn giả [A-na-luật-đà](/tra-cuu/anuruddha/) (Anuruddha), Tôn giả [Nan-đề](/tra-cuu/nandiya/) (Nandiya) và Tôn giả [Kim-tì-la](/tra-cuu/kimbila/) (Kimbila) — đều còn thiếu niên, mới vào Chánh pháp chưa lâu. Đây cũng là nhóm ba vị thường đi cùng nhau trong các kinh khác (như [MN31 / MA185 — Rừng Sừng Bò](/blog/mn31-tieu-kinh-rung-sung-bo/)).

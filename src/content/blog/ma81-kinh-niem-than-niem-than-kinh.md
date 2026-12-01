@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN119 — Kinh Thân Hành Niệm](/blog/mn119-kinh-than-hanh-niem-kayagatasati/). Khác lớn nhất: bản Hán kết bằng **mười tám công đức** (khai triển từ Tứ thiền qua bốn quả Thánh đến lục thông) thay cho **mười công đức** của bản Pāḷi, và nêu thêm vài cách niệm thân (đối trị niệm ác, "tâm trị tâm", quang minh tưởng, quán tướng) mà MN119 không có.
 
+## Phẩm Trường Thọ Vương trên site
+
+[MA72 - Kinh Trường Thọ Vương Bổn Khởi](/blog/ma72-dai-nghiep-phan-biet/) · [MA73 - Kinh Thiên](/blog/ma73-kinh-thien-thien-kinh/) · [MA74 - Kinh Bát Niệm](/blog/ma74-kinh-bat-niem-bat-niem-kinh/) · [MA75 - Kinh Tịnh Bất Động Đạo](/blog/ma75-kinh-tinh-bat-dong-dao-tinh-bat-dong-dao-kinh/) · [MA76 - Kinh Úc-già-chi-la](/blog/ma76-kinh-uc-gia-chi-la-uc-gia-chi-la-kinh/) · [MA77 - Kinh Sa-kê-đế Tam Tộc Tánh Tử](/blog/ma77-kinh-sa-ke-de-tam-toc-tanh-tu-sa-ke-de-tam-toc-tanh-tu-kinh/) · [MA78 - Kinh Phạm Thiên Thỉnh Phật](/blog/ma78-kinh-pham-thien-thinh-phat-pham-thien-thinh-phat-kinh/) · [MA79 - Kinh Hữu Thắng Thiên](/blog/ma79-kinh-huu-thang-thien-huu-thang-thien-kinh/) · MA80 - Kinh Ca-hi-na (chưa có bài) · **MA81 - Kinh Niệm Thân**
+
+Phẩm trước, phẩm Vương tương ưng (MA58-71): bắt đầu từ [MA58 - Kinh Thất Bảo](/blog/ma58-kinh-that-bao-that-bao-kinh/), kết thúc ở [MA71 - Kinh Tì-tứ](/blog/ma71-kinh-ti-tu-ti-tu-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc phẩm **Trường Thọ Vương** (<span class="han">長壽王品</span> <span class="hanviet-inline">(trường thọ vương phẩm)</span>, chương 7) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">念身經第十竟（四千二百二十五字）</span> <span class="hanviet-inline">(niệm thân kinh đệ thập cánh (tứ thiên nhị bách nhị thập ngũ tự))</span> — "hết Kinh Niệm Thân, bài thứ mười (4.225 chữ)". Tên kinh <span class="han">念身</span> ("niệm thân") trùng ý với tên Pāḷi *kāyagatāsati* — niệm đi về thân.
