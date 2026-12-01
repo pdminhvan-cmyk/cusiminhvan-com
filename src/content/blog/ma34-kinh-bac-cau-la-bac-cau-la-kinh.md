@@ -241,6 +241,10 @@ Ngoài ra, nhân vật Bạc-câu-la còn được Tăng Chi Bộ (AN 1, phẩm 
 
 <!-- coverage: ¶1-2=Bối cảnh (mở đầu), ¶3-9=Đính chính câu hỏi (dâm dục→dục tưởng), ¶10-12=Điều 1 + khuôn câu điệp (trích mẫu), ¶13=Điều 2 dục tưởng, ¶14=câu điệp, ¶15=Điều 3 y phấn tảo không cống cao, ¶16=câu điệp, ¶17=Điều 4 sáu việc về y, ¶18=câu điệp, ¶19=Điều 5 khất thực không cống cao, ¶20=câu điệp, ¶21=Điều 6 bảy việc khất thực, ¶22=câu điệp, ¶23=Điều 7 Sa-di/bạch y, ¶24=câu điệp, ¶25=Điều 8 không bệnh không thuốc, ¶26=câu điệp, ¶27=Điều 9 không dựa vách cây, ¶28=câu điệp, ¶29=Điều 10 ba minh, ¶30=câu điệp, ¶31-32=Điều 11 nhập Niết-bàn, ¶33=Kết kinh -->
 
+## Phẩm Vị Tằng Hữu Pháp trên site
+
+[MA32 - Kinh Vị Tằng Hữu Pháp](/blog/ma32-kinh-vi-tang-huu-phap-vi-tang-huu-phap-kinh/) · [MA33 - Kinh Thị Giả](/blog/ma33-kinh-thi-gia-thi-gia-kinh/) · **MA34 - Kinh Bạc-câu-la** · [MA35 - Kinh A-tu-la](/blog/ma35-kinh-a-tu-la-a-tu-la-kinh/) · MA36 - Kinh Địa Động (chưa có bài) · MA37 - Kinh Chiêm-ba (chưa có bài) · MA38 - Kinh Úc-già Trưởng Giả (1) (chưa có bài) · MA39 - Kinh Úc-già Trưởng Giả (2) (chưa có bài) · MA40 - Kinh Thủ Trưởng Giả (1) (chưa có bài) · MA41 - Kinh Thủ Trưởng Giả (2) (chưa có bài)
+
 ## Nguồn tham khảo
 
 - Hán — Trung A-hàm 34 (<span class="han">薄拘羅經</span> <span class="hanviet-inline">(Bạc-câu-la kinh)</span>, Taishō T26, tr. 475a13–475c16): [ma34/lzh/taisho (SuttaCentral)](https://suttacentral.net/ma34/lzh/taisho)

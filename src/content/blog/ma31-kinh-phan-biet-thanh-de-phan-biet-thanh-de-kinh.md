@@ -471,7 +471,9 @@ Bản Hán dùng tên các chi đạo theo lối cũ (<span class="han">正志</
 
 ## Phẩm Xá-lê-tử tương ứng trên site
 
-[MA21 - Kinh Đẳng Tâm](/blog/ma21-kinh-dang-tam-dang-tam-kinh/) · [MA22 - Kinh Thành Tựu Giới](/blog/ma22-kinh-thanh-tuu-gioi-thanh-tuu-gioi-kinh/) · [MA23 - Kinh Trí](/blog/ma23-kinh-tri-tri-kinh/) · [MA24 - Kinh Sư Tử Hống](/blog/ma24-kinh-su-tu-hong-su-tu-hong-kinh/) · MA25 - Kinh Thủy Dụ (chưa có bài) · [MA26 - Kinh Cù-ni-sư](/blog/ma26-kinh-cu-ni-su-cu-ni-su-kinh/) · [MA27 - Kinh Phạm Chí Đà-nhiên](/blog/ma27-kinh-pham-chi-da-nhien-pham-chi-da-nhien-kinh/) · [MA28 - Kinh Giáo Hóa Bịnh](/blog/ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh/) · MA29 - Kinh Đại Câu-hy-la (chưa có bài) · [MA30 - Kinh Tượng Tích Dụ](/blog/ma30-kinh-tuong-tich-du-tuong-tich-du-kinh/) · **MA31 - Kinh Phân Biệt Thánh Đế**
+[MA21 - Kinh Đẳng Tâm](/blog/ma21-kinh-dang-tam-dang-tam-kinh/) · [MA22 - Kinh Thành Tựu Giới](/blog/ma22-kinh-thanh-tuu-gioi-thanh-tuu-gioi-kinh/) · [MA23 - Kinh Trí](/blog/ma23-kinh-tri-tri-kinh/) · [MA24 - Kinh Sư Tử Hống](/blog/ma24-kinh-su-tu-hong-su-tu-hong-kinh/) · [MA25 - Kinh Thủy Dụ](/blog/ma25-kinh-thuy-du-thuy-du-kinh/) · [MA26 - Kinh Cù-ni-sư](/blog/ma26-kinh-cu-ni-su-cu-ni-su-kinh/) · [MA27 - Kinh Phạm Chí Đà-nhiên](/blog/ma27-kinh-pham-chi-da-nhien-pham-chi-da-nhien-kinh/) · [MA28 - Kinh Giáo Hóa Bịnh](/blog/ma28-kinh-giao-hoa-binh-giao-hoa-benh-kinh/) · [MA29 - Kinh Đại Câu-hi-la](/blog/ma29-kinh-dai-cau-hi-la-dai-cau-hi-la-kinh/) · [MA30 - Kinh Tượng Tích Dụ](/blog/ma30-kinh-tuong-tich-du-tuong-tich-du-kinh/) · **MA31 - Kinh Phân Biệt Thánh Đế**
+
+Phẩm kế tiếp, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA32 - Kinh Vị Tằng Hữu Pháp](/blog/ma32-kinh-vi-tang-huu-phap-vi-tang-huu-phap-kinh/).
 
 ## Nguồn tham khảo
 
