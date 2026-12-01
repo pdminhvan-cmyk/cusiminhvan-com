@@ -14,7 +14,7 @@ faq:
   - { q: "Đức Phật bác ba thuyết ấy thế nào?", a: "Nếu mọi việc đã được định sẵn hay không có nhân, thì kẻ giết người, trộm cắp, nói dối đều không phải chịu trách nhiệm; người ta không còn ý muốn hay nỗ lực phân biệt nên làm và không nên làm, mất chánh niệm, không thể giáo hóa." }
   - { q: "MA13 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA13 tương đương đầy đủ với AN3.61 (Titthāyatana Sutta, Sở y xứ) trong Tăng Chi Bộ. Không có kinh Trung Bộ tương đương." }
   - { q: "Phần pháp Đức Phật tự nói gồm những gì?", a: "Sáu xứ (mắt, tai, mũi, lưỡi, thân, ý), sáu giới (đất, nước, lửa, gió, không, thức), chuỗi sáu giới sinh sáu xứ, xúc, thọ, và Bốn Thánh đế: khổ, tập, diệt, đạo." }
-source: "CBETA T26 (Trung A-hàm), quyển 3, kinh số 13 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN3.61 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 3, kinh số 13 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN3.61 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Bảy pháp (MA1-10): [MA1 - Kinh Thiện Pháp](/blog/m
 
 Kinh nói tại vườn Cấp Cô Độc, nước Xá-vệ. Tên kinh lấy từ chữ <span class="han">三度處</span> <span class="hanviet-inline">(tam độ (đạc) xứ (xử))</span> ở câu đầu. Cuối kinh, bản Hán ghi <span class="han">度經第三竟</span> <span class="hanviet-inline">(độ (đạc) kinh đệ tam cánh)</span>, một nghìn một trăm tám mươi bốn chữ.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 <div class="kinh"><div class="kinh-head">Ba thuyết - MA 13 ¶1-6</div><div class="kinh-body">
 <p class="han">我聞如是：</p>
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">“Những gì là ba? Hoặc có Sa-môn, Bà-la-môn thấy như vậy, nói như vậy: Tất cả hành vi của con người đều nhân túc mạng định sẵn.</p>
 <p class="viet">“Lại có Sa-môn, Bà-la-môn thấy như vậy, nói như vậy: Tất cả hành vi của con người đều do Đấng Tôn Hựu định sẵn.</p>
 <p class="viet">“Lại có Sa-môn, Bà-la-môn thấy như vậy, nói như vậy: Tất cả hành vi của con người đều vô nhân, vô duyên.</p>
-<span class="kinh-cite">MA 13 - T26 0435a25–b03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma13/vi/tue_sy" target="_blank" rel="noopener">ma13/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 13 - T26 0435a25–b03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma13/vi/tue_sy" target="_blank" rel="noopener">ma13/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 ## Lời bác bỏ
@@ -59,7 +59,7 @@ Ba lời bác dùng chung một khung, chỉ đổi tên thuyết. Bài trích l
 <p class="han">我復語彼：『若如是者，諸賢等皆是殺生。所以者何？以其一切皆因宿命造故。如是，諸賢皆是不與取、邪婬、妄言，乃至邪見。所以者何？以其一切皆因宿命造故。諸賢！若一切皆因宿命造，見如真者，於內因內，作以不作，都無欲、無方便。諸賢！若於作以不作，不知如真者，便失正念、無正智，則無可以教，如沙門法如是說者，乃可以理伏彼沙門、梵志。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã phục (phúc) ngữ bỉ: ‘Nhược như thị giả, chư hiền đẳng giai thị sát sinh. Sở dĩ giả hà? Dĩ kỳ nhất thiết giai nhân túc (tú) mạng tạo cố. Như thị, chư hiền giai thị bất dữ thủ, tà dâm, vọng ngôn, nãi chí tà kiến (hiện). Sở dĩ giả hà? Dĩ kỳ nhất thiết giai nhân túc mạng tạo cố. Chư hiền! Nhược nhất thiết giai nhân túc mạng tạo, kiến như chân giả, ư nội nhân nội, tác dĩ bất tác, đô vô dục, vô phương tiện. Chư hiền! Nhược ư tác dĩ bất tác, bất tri như chân giả, tiện thất chính niệm, vô chính trí, tắc vô khả dĩ giáo, như Sa-môn pháp như thị thuyết (duyệt, thuế) giả, nãi khả dĩ lý phục bỉ Sa-môn, Phạm-chí. ’</p>
 <p class="viet">Ta lại nói với người kia rằng: ‘Nếu quả thật như vậy, các Hiền giả đều là những kẻ sát sanh cả. Vì sao thế? Bởi vì tất cả đều nhân túc mạng định đoạt sẵn. Cũng vậy, Chư Hiền là những kẻ trộm cắp, tà dâm, nói láo cho đến tà kiến. Tại sao thế? Bởi vì tất cả đều nhân túc mạng định đoạt sẵn. Này Chư Hiền, đối với kiến chấp rằng: Tất cả đều nhân túc mạng định đoạt sẵn, mà cho là như thật, như là lõi chắc bên trong, những điều nên hay không nên làm, hoàn toàn không có ý dục, không có phương tiện. Này Chư Hiền, nếu đối với điều nên làm và không nên làm mà không biết đúng như thật thì sẽ mất chánh niệm, không có chánh trí, thì không có cách nào giáo hóa đúng theo pháp của Sa-môn được ’. Nói như vậy mới có thể dùng lý để khuất phục các Sa-môn, Bà-la-môn kia.</p>
-<span class="kinh-cite">MA 13 - T26 0435b07–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma13/vi/tue_sy" target="_blank" rel="noopener">ma13/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 13 - T26 0435b07–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma13/vi/tue_sy" target="_blank" rel="noopener">ma13/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 | Thuyết | Chữ Hán | Hệ quả Đức Phật chỉ ra |
@@ -74,7 +74,7 @@ Ba lời bác dùng chung một khung, chỉ đổi tên thuyết. Bài trích l
 <p class="han">以六界合故，便生母胎，因六界便有六處，因六處便有更樂，因更樂便有覺。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dĩ lục giới hợp cố, tiện sinh mẫu thai, nhân lục giới tiện hữu lục xứ (xử), nhân lục xứ tiện hữu cánh (canh) lạc (nhạc, nhạo), nhân cánh lạc tiện hữu giác (giáo).</p>
 <p class="viet">“Do hòa hiệp của sáu giới nên sanh thai mẹ. Nhân sáu giới mà có sáu xứ; nhân sáu xứ có xúc, nhân xúc mà có thọ.</p>
-<span class="kinh-cite">MA 13 - T26 0435c23–c25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma13/vi/tue_sy" target="_blank" rel="noopener">ma13/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 13 - T26 0435c23–c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma13/vi/tue_sy" target="_blank" rel="noopener">ma13/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 Từ thọ, kinh chuyển sang [Bốn Thánh đế](/tra-cuu/tu-dieu-de/): biết khổ, biết khổ tập, biết khổ diệt, biết con đường diệt khổ là [Bát chánh đạo](/tra-cuu/bat-chanh-dao/).
@@ -88,7 +88,7 @@ Từ thọ, kinh chuyển sang [Bốn Thánh đế](/tra-cuu/tu-dieu-de/): biế
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>
 <p class="viet">“Tỳ-kheo nên biết như thật về Khổ, nên đoạn Khổ tập, nên thực chứng Khổ diệt, nên tu Khổ diệt đạo. Tỳ-kheo nào biết như thật về Khổ, đoạn Khổ tập, thực chứng Khổ diệt, tu Khổ diệt đạo, Tỳ-kheo đó đã tận trừ tất cả lậu, đã giải trừ các kết, có thể bằng chánh trí mà đoạn tận khổ biên”.</p>
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 13 - T26 0436a06–a10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma13/vi/tue_sy" target="_blank" rel="noopener">ma13/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 13 - T26 0436a06–a10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma13/vi/tue_sy" target="_blank" rel="noopener">ma13/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 ## Giải thích
@@ -115,7 +115,7 @@ Từ thọ, kinh chuyển sang [Bốn Thánh đế](/tra-cuu/tu-dieu-de/): biế
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Thuật ngữ:** [Nghiệp](/tra-cuu/nghiep/) · [Sa-môn](/tra-cuu/sa-mon/) · [Tà kiến](/tra-cuu/ta-kien/) · [Xúc](/tra-cuu/xuc/) · [Duyên khởi](/tra-cuu/duyen-khoi/) · [Tứ diệu đế](/tra-cuu/tu-dieu-de/) · [Bát chánh đạo](/tra-cuu/bat-chanh-dao/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-6=Ba thuyết (trích), ¶7=bác túc mạng (trích), ¶8-9=bác tôn hựu, vô nhân (bảng), ¶10-11=sáu xứ, sáu giới (tóm), ¶12=duyên sinh (trích), ¶13-16=Bốn đế (tóm), ¶cuối=kết (trích) -->
@@ -125,7 +125,7 @@ Từ thọ, kinh chuyển sang [Bốn Thánh đế](/tra-cuu/tu-dieu-de/): biế
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 3, kinh số 13: [CBETA T0026_003](https://cbetaonline.dila.edu.tw/zh/T0026_003)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma13/vi/tue_sy](https://suttacentral.net/ma13/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma13/vi/tue_sy](https://suttacentral.net/ma13/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma13](https://suttacentral.net/ma13)
 - Pāḷi tương đương: AN3.61, [suttacentral.net/an3.61](https://suttacentral.net/an3.61)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

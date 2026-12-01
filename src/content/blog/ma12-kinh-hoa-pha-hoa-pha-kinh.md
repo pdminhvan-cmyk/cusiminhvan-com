@@ -14,7 +14,7 @@ faq:
   - { q: "Ví dụ cây và bóng cây có nghĩa gì?", a: "Bóng có là nhờ cây. Chặt gốc, chẻ nhỏ, đốt thành tro rồi rải đi thì bóng mất hẳn vì mất nhân. Cũng vậy, vô minh đã hết, minh đã sinh thì các cảm thọ dừng lại khi thân hoại, không còn gì dẫn sang đời sau." }
   - { q: "MA12 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA12 tương đương đầy đủ với AN4.195 (Vappa Sutta) trong Tăng Chi Bộ. Không có kinh Trung Bộ tương đương." }
   - { q: "Sáu thiện trú xứ là gì?", a: "Khi mắt thấy sắc, tai nghe tiếng, cho đến ý biết pháp, vị Tỳ-kheo đã giải thoát không mừng không lo, an trú xả, chánh niệm, chánh trí. Mỗi căn là một chỗ an trú lành, tổng cộng sáu." }
-source: "CBETA T26 (Trung A-hàm), quyển 3, kinh số 12 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN4.195 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 3, kinh số 12 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN4.195 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Bảy pháp (MA1-10): [MA1 - Kinh Thiện Pháp](/blog/m
 
 Kinh xảy ra ở vườn Ni-câu-loại, Ca-duy-la-vệ, quê nhà dòng Thích. Người đối thoại là một người họ Thích nhưng theo <span class="han">尼乾</span> <span class="hanviet-inline">(ni-kiền)</span>, tức phái của [Ni-kiền Tử](/tra-cuu/nigantha-nataputta/). Cuối kinh, bản Hán ghi <span class="han">惒破經第二竟</span> <span class="hanviet-inline">(hòa-phá kinh đệ nhị cánh)</span>, một nghìn năm trăm lẻ hai chữ.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 <div class="kinh"><div class="kinh-head">Câu hỏi của Mục-kiền-liên - MA 12 ¶1-6</div><div class="kinh-body">
 <p class="han">我聞如是：</p>
@@ -52,7 +52,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">“Này Hòa-phá, ý ông nghĩ sao? Giả sử có Tỳ-kheo thủ hộ thân, miệng, ý; ông thấy có trường hợp nào vị ấy nhân đó mà vị ấy sanh khởi lậu bất thiện dẫn đến đời sau chăng?”</p>
 <p class="viet">Hòa-phá trả lời rằng:</p>
 <p class="viet">“Này Đại Mục-kiền-liên, giả sử có vị Tỳ-kheo thủ hộ thân, miệng, ý; tôi thấy rằng có trường hợp nhân đó mà vị ấy sanh khởi lậu bất thiện dẫn đến đời sau. Này Đại Mục-kiền-liên, giả sử có ai ở đời trước đã làm các hành vi bất thiện, người ấy nhân đó mà sanh khởi lậu bất thiện dẫn đến đời sau”.</p>
-<span class="kinh-cite">MA 12 - T26 0434a14–a25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma12/vi/tue_sy" target="_blank" rel="noopener">ma12/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 12 - T26 0434a14–a25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma12/vi/tue_sy" target="_blank" rel="noopener">ma12/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 ## Đức Phật hỏi lại
@@ -67,7 +67,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">“Này Hòa-phá, cũng như nhân cây mà có bóng. Giả sử có người mang búa thật bén đến chặt đứt rễ cây, chặt nát ra thành nhiều khúc, phá làm mười phần, hoặc trăm phần, đốt cháy thành tro, rồi hoặc để gió thổi bay đi, hoặc mang bỏ vào trong nước. Ý Hòa-phá nghĩ sao? Bóng nhân cây mà có; bóng ấy do đó mà mất hẳn cái nhân của nó, nên tuyệt diệt không còn sanh nữa chăng?”</p>
 <p class="viet">Hòa-phá trả lời rằng:</p>
 <p class="viet">“Đúng như thế, thưa Cù-đàm”.</p>
-<span class="kinh-cite">MA 12 - T26 0434c09–c14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma12/vi/tue_sy" target="_blank" rel="noopener">ma12/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 12 - T26 0434c09–c14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma12/vi/tue_sy" target="_blank" rel="noopener">ma12/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 ## Sáu thiện trú xứ
@@ -86,7 +86,7 @@ Sau ví dụ, Đức Phật nói vị Tỳ-kheo <span class="han">正心解脫</
 <p class="han">「世尊！猶如有人養不良馬，望得其利，徒自疲勞而不獲利。世尊！我亦如是，彼愚癡尼乾不善曉了，不能解知，不識良田而不自審，長夜奉敬供養禮事，望得其利，唐苦無益。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thế Tôn! Do như hữu nhân dưỡng (dượng, dường) bất lương mã, vọng đắc kỳ lợi, đồ tự bì lao nhi bất hoạch lợi. Thế Tôn! Ngã diệc như thị, bỉ ngu si Ni-kiền bất thiện hiểu liễu, bất năng giải (giới, giái) tri, bất thức (chí) lương điền nhi bất tự thẩm, trường (trưởng, trướng) dạ phụng kính cúng (cung) dưỡng lễ sự, vọng đắc kỳ lợi, đường khổ vô ích.</p>
 <p class="viet">“Bạch Thế Tôn, cũng như người nuôi con ngựa dở mà mong có lợi ích. Bạch Thế Tôn, con cũng như vậy. Con vì không hiểu rõ tường tận, không thể giải biết, không biết được ruộng tốt, không suy xét mà cung kính, lễ bái, phụng sự Ni-kiền Tử ngu si kia trong một thời gian dài, mong được lợi ích, nhưng chỉ luống nhọc khổ, vô ích.</p>
-<span class="kinh-cite">MA 12 - T26 0435a11–a15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma12/vi/tue_sy" target="_blank" rel="noopener">ma12/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 12 - T26 0435a11–a15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma12/vi/tue_sy" target="_blank" rel="noopener">ma12/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 ## Giải thích
@@ -112,9 +112,9 @@ Sau ví dụ, Đức Phật nói vị Tỳ-kheo <span class="han">正心解脫</
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Mục-kiền-liên](/tra-cuu/moggallana/) · [Ni-kiền Tử](/tra-cuu/nigantha-nataputta/)
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Mục-kiền-liên](/tra-cuu/moggallana/) · [Ni-kiền Tử](/tra-cuu/nigantha-nataputta/)
 - **Thuật ngữ:** [Nghiệp](/tra-cuu/nghiep/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Vô minh](/tra-cuu/vo-minh/) · [Chánh niệm](/tra-cuu/chanh-niem/) · [Giải thoát](/tra-cuu/giai-thoat/) · [Tam quy y](/tra-cuu/tam-quy-y/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-6=Mở đầu và câu hỏi (trích), ¶7-14=Đức Phật đến và hỏi lại (tóm), ¶15-16=ví dụ cây (trích), ¶17-21=sáu thiện trú xứ (bảng), ¶22-25=ba lần quy y (trích đoạn ngựa) -->
@@ -124,7 +124,7 @@ Sau ví dụ, Đức Phật nói vị Tỳ-kheo <span class="han">正心解脫</
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 3, kinh số 12: [CBETA T0026_003](https://cbetaonline.dila.edu.tw/zh/T0026_003)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma12/vi/tue_sy](https://suttacentral.net/ma12/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma12/vi/tue_sy](https://suttacentral.net/ma12/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma12](https://suttacentral.net/ma12)
 - Pāḷi tương đương: AN4.195, [suttacentral.net/an4.195](https://suttacentral.net/an4.195)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

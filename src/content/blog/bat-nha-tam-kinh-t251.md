@@ -1,5 +1,5 @@
 ---
-title: "Bát-nhã Ba-la-mật-đa Tâm Kinh (T251, Huyền Trang dịch)"
+title: "Bát-nhã Ba-la-mật-đa Tâm Kinh (T251, Ngài Huyền Trang dịch)"
 description: "Bài kinh Đại Thừa phổ biến nhất chùa Việt: Quán Tự Tại quán năm uẩn đều không. Nguyên văn Hán CBETA, Phạn văn bản ngắn, phiên âm và giải thích từng đoạn."
 pubDate: 2026-11-26T02:00:00-06:00
 category: "kinh-dien"
@@ -8,7 +8,7 @@ tags: ["kinh đại thừa", "tâm kinh", "thích trí thủ", "bát-nhã", "t25
 work: "Bát-nhã Ba-la-mật-đa Tâm Kinh (般若波羅蜜多心經)"
 heroImage: "/images/posts/dai-thua-tam-kinh-hero-v3.webp"
 heroAlt: "Bát-nhã Tâm Kinh — chữ Hán 般若波羅蜜多心經, nhãn Đại Thừa"
-source: "CBETA, T08, no. 251 (Huyền Trang dịch) · Bản Việt HT. Thích Trí Thủ · Phạn văn bản ngắn: DSBC / GRETIL (ed. P.L. Vaidya 1961)"
+source: "CBETA, T08, no. 251 (Ngài Huyền Trang dịch) · Bản Việt HT. Thích Trí Thủ · Phạn văn bản ngắn: DSBC / GRETIL (ed. P.L. Vaidya 1961)"
 draft: false
 ---
 
@@ -23,7 +23,7 @@ Bản được tụng phổ biến nhất là bản Hán của Pháp sư [Huyề
 
 Phạn văn của Tâm Kinh cũng có hai truyền bản: **bản ngắn** (*saṃkṣiptamātṛkā*) và **bản dài** (*vistaramātṛkā*). Bản Huyền Trang tương ứng với **bản ngắn** — không có khung tự sự ở đầu và cuối. Tuy vậy câu chữ hai bên không trùng từng câu: chẳng hạn câu <span class="han">度一切苦厄</span> <span class="hanviet-inline">(độ nhất thiết khổ ách)</span> không có trong bản Phạn ngắn của Vaidya. Vì thế bài này đặt Phạn văn thành **khối đối chiếu riêng** ở cuối phần kinh, không ghép từng câu với chữ Hán.
 
-Bản Việt trích trong bài là của **HT. Thích Trí Thủ** (1909–1984), dịch từ bản Huyền Trang; mỗi khối trích ghi rõ xuất xứ.
+Bản Việt trích trong bài là của **HT. Thích Trí Thủ** (1909–1984), dịch từ bản Ngài Huyền Trang; mỗi khối trích ghi rõ xuất xứ.
 
 ## Quán Tự Tại soi thấy năm uẩn đều không
 
@@ -108,13 +108,13 @@ Sau phần phủ định là phần kết quả, và nó rất cụ thể: **tâ
 <span class="kinh-cite">Hán: CBETA, T08, no. 251, p. 848c17–c22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0251_001" target="_blank" rel="noopener">CBETA T0251</a>) — Taishō viết <span class="han">揭帝</span>, các bản khác viết <span class="han">揭諦</span> (theo hiệu khám CBETA) · Bản dịch HT. Thích Trí Thủ (nguồn: <a href="https://daibaothapmandalataythien.org/bat-nha-ba-la-mat-da-tam-kinh-viet-dich-htthich-tri-thu" target="_blank" rel="noopener">daibaothapmandalataythien.org</a>)</span>
 </div></div>
 
-Theo truyền thống, chú được giữ nguyên âm chứ không dịch — Huyền Trang tự đặt ra nguyên tắc "ngũ chủng bất phiên" (năm loại không dịch), trong đó có thần chú. Tuy vậy, câu chú này có Phạn văn rõ ràng: *gate gate pāragate pārasaṃgate bodhi svāhā*. Chữ *gate* là "đã đi"; *pāragate* là "đã đi qua bờ bên kia"; *pārasaṃgate* là "đã cùng đi hẳn qua bờ bên kia"; *bodhi* là giác ngộ; *svāhā* là tiếng tán thán kết thúc lời chú. Đọc theo nghĩa, câu chú tóm lại đúng con đường mà bài kinh vừa trình bày.
+Theo truyền thống, chú được giữ nguyên âm chứ không dịch — Ngài Huyền Trang tự đặt ra nguyên tắc "ngũ chủng bất phiên" (năm loại không dịch), trong đó có thần chú. Tuy vậy, câu chú này có Phạn văn rõ ràng: *gate gate pāragate pārasaṃgate bodhi svāhā*. Chữ *gate* là "đã đi"; *pāragate* là "đã đi qua bờ bên kia"; *pārasaṃgate* là "đã cùng đi hẳn qua bờ bên kia"; *bodhi* là giác ngộ; *svāhā* là tiếng tán thán kết thúc lời chú. Đọc theo nghĩa, câu chú tóm lại đúng con đường mà bài kinh vừa trình bày.
 
 Âm Hán-Việt "yết-đế" là âm tụng phổ biến trong chùa Việt. Bản Taishō dùng <span class="han">般羅</span> ở vế thứ hai và thứ ba (không phải <span class="han">波羅</span> như ở tên kinh), nhưng âm tụng quen vẫn là "ba-la".
 
 ## Đối chiếu Phạn văn (bản ngắn)
 
-Khối dưới đây là **nguyên văn Phạn bản ngắn** (*Prajñāpāramitāhṛdayasūtra, saṃkṣiptamātṛkā*), trích nguyên từ nguồn; Devanagari lấy từ DSBC, chữ Latinh (IAST) lấy từ GRETIL — cả hai dựa trên ấn bản P.L. Vaidya (1961). Đây là truyền bản tương ứng với bản Hán Huyền Trang, nhưng **không khớp từng câu**, nên không đặt xen vào các khối Hán ở trên.
+Khối dưới đây là **nguyên văn Phạn bản ngắn** (*Prajñāpāramitāhṛdayasūtra, saṃkṣiptamātṛkā*), trích nguyên từ nguồn; Devanagari lấy từ DSBC, chữ Latinh (IAST) lấy từ GRETIL — cả hai dựa trên ấn bản P.L. Vaidya (1961). Đây là truyền bản tương ứng với bản Hán Ngài Huyền Trang, nhưng **không khớp từng câu**, nên không đặt xen vào các khối Hán ở trên.
 
 <div class="kinh"><div class="kinh-head">Prajñāpāramitāhṛdayasūtra — bản ngắn (saṃkṣiptamātṛkā)</div><div class="kinh-body">
 <p class="pali-deva" lang="sa-Deva">॥ नमः सर्वज्ञाय॥</p>
@@ -167,16 +167,16 @@ Khác biệt cần ghi nhận: kinh Nikāya nói các pháp hữu vi là vô th�
 - [Tánh không](/tra-cuu/khong-tanh/)
 - [Bồ-tát](/tra-cuu/bo-tat/)
 - [Quán Thế Âm / Quán Tự Tại](/tra-cuu/quan-the-am/)
-- [Xá-lợi-phất (Sāriputta)](/tra-cuu/sariputta/)
+- [Tôn giả Xá-lợi-phất (Sāriputta)](/tra-cuu/sariputta/)
 - [Năm uẩn](/tra-cuu/ngu-uan/)
 - [Niết-bàn](/tra-cuu/niet-ban/)
 - [Vô ngã](/tra-cuu/vo-nga/)
 - [Đại Thừa](/tra-cuu/dai-thua/)
-- [Huyền Trang](/tra-cuu/huyen-trang/)
+- [Ngài Huyền Trang](/tra-cuu/huyen-trang/)
 
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T08, no. 251, 般若波羅蜜多心經, 唐 玄奘譯, p. 848c — <a href="https://cbetaonline.dila.edu.tw/zh/T0251_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0251_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA; bỏ các ngoặc kép mở không đóng.
 - **Phạn văn (bản ngắn):** DSBC — <a href="http://dsbcproject.org/canon-text/content/401/1829" target="_blank" rel="noopener">Devanagari</a>; GRETIL — <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_prajJApAramitAhRdayasUtrasaMkSiptamAtRkA.txt" target="_blank" rel="noopener">IAST</a> (ed. P.L. Vaidya 1961).
-- **Bản Việt:** HT. Thích Trí Thủ dịch từ bản Huyền Trang, phần "Dịch nghĩa" trong *Bát-nhã Ba-la-mật-đa Tâm Kinh* (dịch và chú giải) — <a href="https://daibaothapmandalataythien.org/bat-nha-ba-la-mat-da-tam-kinh-viet-dich-htthich-tri-thu" target="_blank" rel="noopener">daibaothapmandalataythien.org</a>.  Đối chiếu cùng câu chữ và tên dịch giả tại <a href="https://thienphatgiao.org/bat-nha-tam-kinh-ttt/2/" target="_blank" rel="noopener">thienphatgiao.org</a>. Chính tả giữ theo nguồn.
+- **Bản Việt:** HT. Thích Trí Thủ dịch từ bản Ngài Huyền Trang, phần "Dịch nghĩa" trong *Bát-nhã Ba-la-mật-đa Tâm Kinh* (dịch và chú giải) — <a href="https://daibaothapmandalataythien.org/bat-nha-ba-la-mat-da-tam-kinh-viet-dich-htthich-tri-thu" target="_blank" rel="noopener">daibaothapmandalataythien.org</a>.  Đối chiếu cùng câu chữ và tên dịch giả tại <a href="https://thienphatgiao.org/bat-nha-tam-kinh-ttt/2/" target="_blank" rel="noopener">thienphatgiao.org</a>. Chính tả giữ theo nguồn.
 - **Phiên âm Hán-Việt:** theo âm tụng phổ biến trong chùa Việt cho các thuật ngữ phiên âm Phạn (Bát-nhã, Ba-la-mật-đa, yết-đế…), phần còn lại theo từ điển Hán-Việt.

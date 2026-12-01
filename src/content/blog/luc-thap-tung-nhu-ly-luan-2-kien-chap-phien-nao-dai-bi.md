@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao luận nói trước hết phải nói các pháp có?", a: "Bản Hán nói ban đầu nói các pháp có để người học tìm tánh thật nơi cái có; tìm rồi thì thấy tánh cũng không, và không còn dính mắc. Mảnh Phạn tụng 30 nói tương tự: trước nói tất cả đều có, sau nói sự xa lìa." }
   - { q: "Kiến chấp và phiền não sinh từ đâu?", a: "Theo đoạn p.255b28-c02, tham sân rất nặng sinh ra chấp kiến, tranh luận dựng lên từ đó; kiến lại sinh phiền não. Biết rõ nhân ấy thì kiến và phiền não cùng hết. Mảnh Phạn tụng 46-47 gắn điều này với việc chấp nhận có thực thể." }
   - { q: "Luận kết thúc bằng ý gì?", a: "Các kệ bảy chữ cuối bản Hán nói luận này từ đại bi mà ra, và hỏi rằng nếu không lấy đại bi làm chánh nhân thì người trí làm sao sinh được lòng mong cầu pháp." }
-source: "CBETA, T30, no. 1575 (Long Thọ tạo, Thí Hộ dịch) – bản dịch của site; mảnh Phạn GRETIL (Lindtner)"
+source: "CBETA, T30, no. 1575 (Bồ-tát Long Thọ tạo, Thí Hộ dịch) – bản dịch của site; mảnh Phạn GRETIL (Lindtner)"
 draft: false
 ---
 
@@ -21,7 +21,7 @@ draft: false
 
 ## Bối cảnh
 
-Bài 2/2 về *Lục thập tụng như lý luận* (T1575, Long Thọ tạo, Thí Hộ dịch; <a href="https://cbetaonline.dila.edu.tw/zh/T1575_001" target="_blank" rel="noopener">CBETA T1575_001</a>). [Bài 1](/blog/luc-thap-tung-nhu-ly-luan-1-vuot-co-khong-sinh-tu-niet-ban/) đã đi qua lìa có và không, sinh tử và Niết-bàn. Như bài 1, phần Việt là bản dịch của site; tụng Phạn lấy từ các mảnh trên GRETIL (<a href="http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/nagysk_u.htm" target="_blank" rel="noopener">GRETIL, Yuktiṣaṣṭikā (fragments)</a>), đánh số theo Lindtner và đặt cạnh câu Hán theo nội dung.
+Bài 2/2 về *Lục thập tụng như lý luận* (T1575, Bồ-tát Long Thọ tạo, Thí Hộ dịch; <a href="https://cbetaonline.dila.edu.tw/zh/T1575_001" target="_blank" rel="noopener">CBETA T1575_001</a>). [Bài 1](/blog/luc-thap-tung-nhu-ly-luan-1-vuot-co-khong-sinh-tu-niet-ban/) đã đi qua lìa có và không, sinh tử và Niết-bàn. Như bài 1, phần Việt là bản dịch của site; tụng Phạn lấy từ các mảnh trên GRETIL (<a href="http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/nagysk_u.htm" target="_blank" rel="noopener">GRETIL, Yuktiṣaṣṭikā (fragments)</a>), đánh số theo Lindtner và đặt cạnh câu Hán theo nội dung.
 
 ## Trước nói có, sau nói lìa
 

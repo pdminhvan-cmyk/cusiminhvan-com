@@ -1,6 +1,6 @@
 ---
 title: "MN43 - Đại Kinh Phương Quảng (Mahāvedalla Sutta)"
-description: "Hai vị đại đệ tử Mahā Koṭṭhita và Sāriputta vấn đáp một mạch: liệt tuệ, thức, thọ, tưởng, tuổi thọ–hơi nóng, Diệt thọ tưởng định và bốn tâm giải thoát."
+description: "Hai vị đại đệ tử Mahā Koṭṭhita và Tôn giả Sāriputta vấn đáp một mạch: liệt tuệ, thức, thọ, tưởng, tuổi thọ–hơi nóng, Diệt thọ tưởng định và bốn tâm giải thoát."
 pubDate: 2026-10-24T09:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
@@ -63,7 +63,7 @@ Tiếp theo là **thức** (*viññāṇa*): gọi là thức vì nó **thức t
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn43/pli/ms" target="_blank" rel="noopener">mn43:4.1–4.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn43/vi/minh_chau" target="_blank" rel="noopener">mn43/vi/minh_chau</a>)</span>
 </div></div>
 
-Mahā Koṭṭhita liền hỏi một câu tinh tế: tuệ và thức **kết hợp** (<span class="deva" lang="pi-Deva">संसट्ठ</span> *saṁsaṭṭha*) hay **tách rời** (<span class="deva" lang="pi-Deva">विसंसट्ठ</span> *visaṁsaṭṭha*)? Có thể tách chúng ra để nêu chỗ khác nhau không? Sāriputta đáp dứt khoát: hai pháp này **kết hợp, không phải không kết hợp**, và **không thể** tách rời để nêu sai khác — "điều gì tuệ tri được là thức tri được, điều gì thức tri được là tuệ tri được".
+Mahā Koṭṭhita liền hỏi một câu tinh tế: tuệ và thức **kết hợp** (<span class="deva" lang="pi-Deva">संसट्ठ</span> *saṁsaṭṭha*) hay **tách rời** (<span class="deva" lang="pi-Deva">विसंसट्ठ</span> *visaṁsaṭṭha*)? Có thể tách chúng ra để nêu chỗ khác nhau không? Tôn giả Sāriputta đáp dứt khoát: hai pháp này **kết hợp, không phải không kết hợp**, và **không thể** tách rời để nêu sai khác — "điều gì tuệ tri được là thức tri được, điều gì thức tri được là tuệ tri được".
 
 <div class="kinh"><div class="kinh-head">Tuệ và thức kết hợp, không tách rời - MN43 5</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘या चावुसो, पञ्‍ञा यञ्‍च विञ्‍ञाणं – इमे धम्मा संसट्ठा उदाहु विसंसट्ठा? लब्भा च पनिमेसं धम्मानं विनिब्भुजित्वा विनिब्भुजित्वा नानाकरणं पञ्‍ञापेतु’’न्ति? ‘‘या चावुसो, पञ्‍ञा यञ्‍च विञ्‍ञाणं – इमे धम्मा संसट्ठा, नो विसंसट्ठा। न च लब्भा इमेसं धम्मानं विनिब्भुजित्वा विनिब्भुजित्वा नानाकरणं पञ्‍ञापेतुं। यं हावुसो, पजानाति तं विजानाति, यं विजानाति तं पजानाति। तस्मा इमे धम्मा संसट्ठा, नो विसंसट्ठा। न च लब्भा इमेसं धम्मानं विनिब्भुजित्वा विनिब्भुजित्वा नानाकरणं पञ्‍ञापेतु’’न्ति।</p>
@@ -125,7 +125,7 @@ Nhóm này bàn về **ý thức thanh tịnh, tách khỏi năm căn**. Một �
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn43/pli/ms" target="_blank" rel="noopener">mn43:10.1–10.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn43/vi/minh_chau" target="_blank" rel="noopener">mn43/vi/minh_chau</a>)</span>
 </div></div>
 
-Pháp "được đưa đến" ấy nhờ gì mà tuệ tri? Nhờ **tuệ nhãn** (<span class="deva" lang="pi-Deva">पञ्ञाचक्खु</span> *paññācakkhu*). Và **tuệ để làm gì**? Sāriputta nêu ba mục đích: **thắng tri** (<span class="deva" lang="pi-Deva">अभिञ्ञा</span> *abhiññā*, biết rõ), **liễu tri** (<span class="deva" lang="pi-Deva">परिञ्ञा</span> *pariññā*, hiểu trọn), **đoạn tận** (<span class="deva" lang="pi-Deva">पहान</span> *pahāna*, dứt bỏ).
+Pháp "được đưa đến" ấy nhờ gì mà tuệ tri? Nhờ **tuệ nhãn** (<span class="deva" lang="pi-Deva">पञ्ञाचक्खु</span> *paññācakkhu*). Và **tuệ để làm gì**? Tôn giả Sāriputta nêu ba mục đích: **thắng tri** (<span class="deva" lang="pi-Deva">अभिञ्ञा</span> *abhiññā*, biết rõ), **liễu tri** (<span class="deva" lang="pi-Deva">परिञ्ञा</span> *pariññā*, hiểu trọn), **đoạn tận** (<span class="deva" lang="pi-Deva">पहान</span> *pahāna*, dứt bỏ).
 
 <div class="kinh"><div class="kinh-head">Tuệ nhãn và mục đích của tuệ - MN43 11–12</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘नेय्यं पनावुसो, धम्मं केन पजानाती’’ति? ‘‘नेय्यं खो, आवुसो, धम्मं पञ्‍ञाचक्खुना पजानाती’’ति। ‘‘पञ्‍ञा पनावुसो, किमत्थिया’’ति? ‘‘पञ्‍ञा खो, आवुसो, अभिञ्‍ञत्था परिञ्‍ञत्था पहानत्था’’ति।</p>
@@ -233,7 +233,7 @@ Thiền thứ nhất có **năm chi** (năm thiền chi): **tầm, tứ, hỷ, l
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn43/pli/ms" target="_blank" rel="noopener">mn43:21.1–21.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn43/vi/minh_chau" target="_blank" rel="noopener">mn43/vi/minh_chau</a>)</span>
 </div></div>
 
-Hỏi tiếp: năm căn nương gì mà an trú? → **tuổi thọ** (<span class="deva" lang="pi-Deva">आयु</span> *āyu*). Tuổi thọ nương gì? → **hơi nóng** (<span class="deva" lang="pi-Deva">उस्मा</span> *usmā*). Hơi nóng nương gì? → lại **tuổi thọ**. Mahā Koṭṭhita ngạc nhiên vì câu trả lời xoay thành một **vòng hỗ tương**: A nương B mà B lại nương A. Sāriputta giải bằng **ví dụ ngọn đèn dầu**: nơi cây đèn đang cháy, **ánh sáng** hiện ra nhờ **ngọn lửa (tim đèn)**, mà ngọn lửa cũng được thấy nhờ ánh sáng — hai bên nương nhau cùng lúc, tuổi thọ và hơi nóng cũng vậy.
+Hỏi tiếp: năm căn nương gì mà an trú? → **tuổi thọ** (<span class="deva" lang="pi-Deva">आयु</span> *āyu*). Tuổi thọ nương gì? → **hơi nóng** (<span class="deva" lang="pi-Deva">उस्मा</span> *usmā*). Hơi nóng nương gì? → lại **tuổi thọ**. Mahā Koṭṭhita ngạc nhiên vì câu trả lời xoay thành một **vòng hỗ tương**: A nương B mà B lại nương A. Tôn giả Sāriputta giải bằng **ví dụ ngọn đèn dầu**: nơi cây đèn đang cháy, **ánh sáng** hiện ra nhờ **ngọn lửa (tim đèn)**, mà ngọn lửa cũng được thấy nhờ ánh sáng — hai bên nương nhau cùng lúc, tuổi thọ và hơi nóng cũng vậy.
 
 <div class="kinh"><div class="kinh-head">Tuổi thọ và hơi nóng nương nhau - MN43 22</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘पञ्‍चिमानि, आवुसो, इन्द्रियानि, सेय्यथिदं – चक्खुन्द्रियं, सोतिन्द्रियं, घानिन्द्रियं, जिव्हिन्द्रियं, कायिन्द्रियं। इमानि खो, आवुसो, पञ्‍चिन्द्रियानि किं पटिच्‍च तिट्ठन्ती’’ति? ‘‘पञ्‍चिमानि, आवुसो, इन्द्रियानि, सेय्यथिदं – चक्खुन्द्रियं, सोतिन्द्रियं, घानिन्द्रियं, जिव्हिन्द्रियं, कायिन्द्रियं। इमानि खो, आवुसो, पञ्‍चिन्द्रियानि आयुं पटिच्‍च तिट्ठन्ती’’ति। ‘‘आयु पनावुसो, किं पटिच्‍च तिट्ठती’’ति? ‘‘आयु उस्मं पटिच्‍च तिट्ठती’’ति। ‘‘उस्मा पनावुसो, किं पटिच्‍च तिट्ठती’’ति? ‘‘उस्मा आयुं पटिच्‍च तिट्ठती’’ति।</p>
@@ -257,7 +257,7 @@ Hỏi tiếp: năm căn nương gì mà an trú? → **tuổi thọ** (<span cla
 
 ## Pháp thọ hành, cái chết và Diệt thọ tưởng định
 
-**Pháp thọ hành** (<span class="deva" lang="pi-Deva">आयुसङ्खारा</span> *āyusaṅkhārā*, các hành duy trì mạng sống) có phải là **pháp được cảm thọ** (<span class="deva" lang="pi-Deva">वेदनिया धम्मा</span> *vedaniyā dhammā*) không? Sāriputta đáp: **khác nhau**. Bằng chứng: nếu chúng là một, thì không thể nói đến sự **xuất khởi** của vị Tỷ-kheo đã nhập **Diệt thọ tưởng định** (<span class="deva" lang="pi-Deva">सञ्ञावेदयितनिरोध</span> *saññāvedayitanirodha*, định diệt hết thọ và tưởng) — vì trong định ấy cảm thọ đã dừng, nếu mạng sống cũng là cảm thọ thì vị ấy đã chết, không còn xuất định được.
+**Pháp thọ hành** (<span class="deva" lang="pi-Deva">आयुसङ्खारा</span> *āyusaṅkhārā*, các hành duy trì mạng sống) có phải là **pháp được cảm thọ** (<span class="deva" lang="pi-Deva">वेदनिया धम्मा</span> *vedaniyā dhammā*) không? Tôn giả Sāriputta đáp: **khác nhau**. Bằng chứng: nếu chúng là một, thì không thể nói đến sự **xuất khởi** của vị Tỷ-kheo đã nhập **Diệt thọ tưởng định** (<span class="deva" lang="pi-Deva">सञ्ञावेदयितनिरोध</span> *saññāvedayitanirodha*, định diệt hết thọ và tưởng) — vì trong định ấy cảm thọ đã dừng, nếu mạng sống cũng là cảm thọ thì vị ấy đã chết, không còn xuất định được.
 
 <div class="kinh"><div class="kinh-head">Pháp thọ hành khác pháp được cảm thọ - MN43 23</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘तेव नु खो, आवुसो, आयुसङ्खारा, ते वेदनिया धम्मा उदाहु अञ्‍ञे आयुसङ्खारा अञ्‍ञे वेदनिया धम्मा’’ति? ‘‘न खो, आवुसो, तेव आयुसङ्खारा ते वेदनिया धम्मा। ते च हावुसो, आयुसङ्खारा अभविंसु ते वेदनिया धम्मा, न यिदं सञ्‍ञावेदयितनिरोधं समापन्‍नस्स भिक्खुनो वुट्ठानं पञ्‍ञायेथ। यस्मा च खो, आवुसो, अञ्‍ञे आयुसङ्खारा अञ्‍ञे वेदनिया धम्मा, तस्मा सञ्‍ञावेदयितनिरोधं समापन्‍नस्स भिक्खुनो वुट्ठानं पञ्‍ञायती’’ति।</p>
@@ -328,7 +328,7 @@ Riêng **vô tướng tâm giải thoát** (<span class="deva" lang="pi-Deva">�
 
 ### Bốn tâm giải thoát: khi nào khác nghĩa, khi nào chỉ khác tên
 
-Đỉnh của bài kinh là câu hỏi so sánh **bốn tâm giải thoát**: **vô lượng** (<span class="deva" lang="pi-Deva">अप्पमाणा</span> *appamāṇā*), **vô sở hữu** (<span class="deva" lang="pi-Deva">आकिञ्चञ्ञा</span> *ākiñcaññā*), **không** (<span class="deva" lang="pi-Deva">सुञ्ञता</span> *suññatā*), **vô tướng** (<span class="deva" lang="pi-Deva">अनिमित्ता</span> *animittā*) — chúng **nghĩa khác, danh khác**, hay **nghĩa đồng, danh khác**? Sāriputta đáp: có một **pháp môn** (<span class="deva" lang="pi-Deva">परियाय</span> *pariyāya*, cách nhìn) làm chúng khác cả nghĩa lẫn tên; lại có một pháp môn làm chúng **đồng nghĩa, chỉ khác tên**.
+Đỉnh của bài kinh là câu hỏi so sánh **bốn tâm giải thoát**: **vô lượng** (<span class="deva" lang="pi-Deva">अप्पमाणा</span> *appamāṇā*), **vô sở hữu** (<span class="deva" lang="pi-Deva">आकिञ्चञ्ञा</span> *ākiñcaññā*), **không** (<span class="deva" lang="pi-Deva">सुञ्ञता</span> *suññatā*), **vô tướng** (<span class="deva" lang="pi-Deva">अनिमित्ता</span> *animittā*) — chúng **nghĩa khác, danh khác**, hay **nghĩa đồng, danh khác**? Tôn giả Sāriputta đáp: có một **pháp môn** (<span class="deva" lang="pi-Deva">परियाय</span> *pariyāya*, cách nhìn) làm chúng khác cả nghĩa lẫn tên; lại có một pháp môn làm chúng **đồng nghĩa, chỉ khác tên**.
 
 <div class="kinh"><div class="kinh-head">Câu hỏi về bốn tâm giải thoát - MN43 29–30</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘या चायं, आवुसो, अप्पमाणा चेतोविमुत्ति, या च आकिञ्‍चञ्‍ञा चेतोविमुत्ति, या च सुञ्‍ञता चेतोविमुत्ति, या च अनिमित्ता चेतोविमुत्ति – इमे धम्मा नानात्था चेव नानाब्यञ्‍जना च उदाहु एकत्था ब्यञ्‍जनमेव नान’’न्ति? ‘‘या चायं, आवुसो, अप्पमाणा चेतोविमुत्ति, या च आकिञ्‍चञ्‍ञा चेतोविमुत्ति, या च सुञ्‍ञता चेतोविमुत्ति, या च अनिमित्ता चेतोविमुत्ति – अत्थि खो, आवुसो, परियायो यं परियायं आगम्म इमे धम्मा नानात्था चेव नानाब्यञ्‍जना च; अत्थि च खो, आवुसो, परियायो यं परियायं आगम्म इमे धम्मा एकत्था, ब्यञ्‍जनमेव नानं’’।</p>
@@ -414,7 +414,7 @@ Khuôn trích nguyên văn một lần ở vế đầu (tham, sân, si là **ngu
 
 ## Kết kinh
 
-Sāriputta thuyết giảng như vậy; Mahā Koṭṭhita **hoan hỷ, tín thọ** lời Ngài — khép lại một trong những cuộc vấn đáp giáo lý cô đọng nhất của Trung Bộ.
+Tôn giả Sāriputta thuyết giảng như vậy; Mahā Koṭṭhita **hoan hỷ, tín thọ** lời Ngài — khép lại một trong những cuộc vấn đáp giáo lý cô đọng nhất của Trung Bộ.
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MN43 37</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">इदमवोचायस्मा सारिपुत्तो। अत्तमनो आयस्मा महाकोट्ठिको आयस्मतो सारिपुत्तस्स भासितं अभिनन्दीति। महावेदल्‍लसुत्तं निट्ठितं ततियं।</p>
@@ -427,7 +427,7 @@ Sāriputta thuyết giảng như vậy; Mahā Koṭṭhita **hoan hỷ, tín th�
 
 **1. Vì sao gọi là "Phương Quảng" (vedalla).** Tên kinh chỉ một thể loại trong chín thể loại kinh (<span class="deva" lang="pi-Deva">नवङ्ग</span> *navaṅga*): lối **vấn đáp** mà mỗi câu hỏi được giải đáp xong lại khơi ra niềm hoan hỷ và một câu hỏi sâu hơn. Cả bài không có một câu chuyện tự sự nào, chỉ là hỏi và đáp. Theo [Chú giải](/tra-cuu/thich-minh-chau/), đây là loại "hỏi để thông hiểu điều đã thấy" — Mahā Koṭṭhita không hỏi vì mê mờ, mà vì cả hai đều là bậc đại tuệ có thể vừa nêu vấn đề vừa quyết đoán được, nên cuộc đối đáp là chỗ hai ngọn đèn soi chung một pháp (theo Chú giải, tr. 814–815).
 
-**2. Định nghĩa bằng chức năng, không bằng bản thể.** Suốt phần đầu, Sāriputta không mô tả tuệ, thức, thọ, tưởng "là cái gì", mà nói chúng "làm gì": tuệ **tuệ tri**, thức **thức tri**, thọ **cảm thọ**, tưởng **tưởng tri**. Đây là cách nhìn rất đặc trưng của đạo Phật: các [uẩn](/tra-cuu/ngu-uan/) được hiểu như những **tiến trình**, không phải những "vật" cố định — khớp với vô ngã.
+**2. Định nghĩa bằng chức năng, không bằng bản thể.** Suốt phần đầu, Tôn giả Sāriputta không mô tả tuệ, thức, thọ, tưởng "là cái gì", mà nói chúng "làm gì": tuệ **tuệ tri**, thức **thức tri**, thọ **cảm thọ**, tưởng **tưởng tri**. Đây là cách nhìn rất đặc trưng của đạo Phật: các [uẩn](/tra-cuu/ngu-uan/) được hiểu như những **tiến trình**, không phải những "vật" cố định — khớp với vô ngã.
 
 **3. "Kết hợp mà vẫn khác" — chìa khoá hành trì.** Tuệ và thức không tách rời, nhưng thái độ với chúng thì khác: **thức cần được liễu tri** (nhìn rõ để không chấp nó là ta), còn **tuệ cần được tu tập** (nuôi lớn thêm). Cùng một dòng tâm, phần nào buông, phần nào bồi — đó là nghệ thuật của tu tập.
 
@@ -441,11 +441,11 @@ Sāriputta thuyết giảng như vậy; Mahā Koṭṭhita **hoan hỷ, tín th�
 
 Theo danh mục tương đương của SuttaCentral, MN43 có bản Hán tạng **MA 211** (<span class="han">大拘絺羅經</span>, "Kinh Đại Câu-hy-la", Trung A-hàm 211, T i 790b) là bản song song đầy đủ, cùng hai bản Tây Tạng trong *Abhidharmakośa-ṭīkā* (Up 3.064 và Up 9.008). Trang này **chưa đối chiếu** chi tiết với các bản ấy: bản Hán MA211 chưa có bài trên site và chưa mở đối chiếu nguyên văn ở đây, nên mọi nhận định dưới đây chỉ dựa trên chánh văn Pāḷi.
 
-Một lưu ý về nguồn: Akanuma từng xếp **SA 251** (Tạp A-hàm) là bản tương đương, nhưng SuttaCentral ghi rõ SA 251 chỉ nên coi là song song của **SN 22.127–132**, vì ở đó Mahā Koṭṭhita chỉ hỏi Sāriputta về **vô minh** và mặt đối của nó, chứ không bao trùm toàn bộ các chủ đề của MN43 và MA211. Vì vậy bài này không liệt SA 251 vào nhóm song song nội dung.
+Một lưu ý về nguồn: Akanuma từng xếp **SA 251** (Tạp A-hàm) là bản tương đương, nhưng SuttaCentral ghi rõ SA 251 chỉ nên coi là song song của **SN 22.127–132**, vì ở đó Mahā Koṭṭhita chỉ hỏi Tôn giả Sāriputta về **vô minh** và mặt đối của nó, chứ không bao trùm toàn bộ các chủ đề của MN43 và MA211. Vì vậy bài này không liệt SA 251 vào nhóm song song nội dung.
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Mahā Koṭṭhita](/tra-cuu/mahakotthita/) · [Sāriputta](/tra-cuu/sariputta/)
+- **Nhân vật:** [Mahā Koṭṭhita](/tra-cuu/mahakotthita/) · [Tôn giả Sāriputta](/tra-cuu/sariputta/)
 - **Địa danh:** [Sāvatthī (Xá-vệ)](/tra-cuu/savatthi/) · [Kỳ-đà-lâm (Jetavana)](/tra-cuu/ky-vien/) · [Cấp Cô Độc](/tra-cuu/anathapindika/)
 - **Thuật ngữ:** [Bốn Thánh Đế](/tra-cuu/tu-dieu-de/) · [Năm uẩn](/tra-cuu/ngu-uan/) · [Tưởng (saññā)](/tra-cuu/sanna/) · [Thiền (jhāna)](/tra-cuu/thien-jhana/) · [Chánh kiến](/tra-cuu/chanh-kien/) · [Chỉ và Quán](/tra-cuu/chi-quan/) · [Duyên khởi](/tra-cuu/duyen-khoi/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Từ bi](/tra-cuu/tu-bi/) · [Niết-bàn](/tra-cuu/niet-ban/)
 - **Dịch giả:** [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/)

@@ -13,7 +13,7 @@ source: "SuttaCentral — MN 136 (Mahākammavibhaṅga Sutta), Pāḷi Mahāsa�
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Bản "lớn" bổ túc cho [MN135](/blog/mn135-tieu-kinh-nghiep-phan-biet/). Tại [Vương Xá](/tra-cuu/rajagaha/), du sĩ [Potaliputta](/tra-cuu/potaliputta/) hỏi về nghiệp, [Tôn giả Samiddhi](/tra-cuu/samiddhi/) (mới tu ba năm) đáp một chiều: "cố ý tạo nghiệp thì cảm khổ". Samiddhi kể lại với [Tôn giả Ānanda](/tra-cuu/ananda/), Ānanda đưa chuyện lên Phật; Đức Phật quở Samiddhi đáp một chiều một câu hỏi cần phân tích, Udāyī chen vào bào chữa cũng bị quở. Rồi Ngài giảng **đại phân biệt về nghiệp**: **bốn hạng người** (ác→đọa, ác→sinh thiên, thiện→sinh thiên, thiện→đọa), **bốn kiến chấp** của các sa-môn có **thiên nhãn** chỉ thấy một trường hợp rồi quy thành luật, điều Như Lai **chấp nhận và không chấp nhận** nơi mỗi vị, **nguyên nhân thật** của từng trường hợp, và kết bằng **bốn loại nghiệp**. Bài học: **đừng phán xét nghiệp quả một chiều**.
+> **Tóm tắt nhanh:** Bản "lớn" bổ túc cho [MN135](/blog/mn135-tieu-kinh-nghiep-phan-biet/). Tại [Vương Xá](/tra-cuu/rajagaha/), du sĩ [Potaliputta](/tra-cuu/potaliputta/) hỏi về nghiệp, [Tôn giả Samiddhi](/tra-cuu/samiddhi/) (mới tu ba năm) đáp một chiều: "cố ý tạo nghiệp thì cảm khổ". Samiddhi kể lại với [Tôn giả Ānanda](/tra-cuu/ananda/), Tôn giả Ānanda đưa chuyện lên Phật; Đức Phật quở Samiddhi đáp một chiều một câu hỏi cần phân tích, Udāyī chen vào bào chữa cũng bị quở. Rồi Ngài giảng **đại phân biệt về nghiệp**: **bốn hạng người** (ác→đọa, ác→sinh thiên, thiện→sinh thiên, thiện→đọa), **bốn kiến chấp** của các sa-môn có **thiên nhãn** chỉ thấy một trường hợp rồi quy thành luật, điều Như Lai **chấp nhận và không chấp nhận** nơi mỗi vị, **nguyên nhân thật** của từng trường hợp, và kết bằng **bốn loại nghiệp**. Bài học: **đừng phán xét nghiệp quả một chiều**.
 
 > 🔗 **Song tạng:** Bản **Hán tạng** tương đương — [MA171 - Kinh Phân Biệt Đại Nghiệp (<span class="han">分別大業經</span>)](/blog/ma171-dai-nghiep-phan-biet/). Bản Hán có thêm Tôn giả **Đại Châu-na** là người nghe được câu chuyện và thuật lại; người bị quở thứ hai là **A-nan** (không phải Udāyī); và kết bằng **thí dụ bốn loại quả** thay cho "bốn loại nghiệp".
 
@@ -67,7 +67,7 @@ Samiddhi đáp gọn **một chiều**: cảm thọ **khổ**. Potaliputta **kh�
 
 ## Samiddhi kể với Ānanda, hai vị đến trình Thế Tôn
 
-Potaliputta đi chưa lâu, Samiddhi đến gặp Tôn giả Ānanda và kể lại **toàn bộ** cuộc đàm thoại. Ānanda thấy đây là "đề tài cần yết kiến Thế Tôn": "Thế Tôn trả lời chúng ta thế nào, chúng ta hãy như vậy thọ trì." Hai vị đến đảnh lễ, ngồi một bên, và **Ānanda** trình lên Thế Tôn tất cả câu chuyện.
+Potaliputta đi chưa lâu, Samiddhi đến gặp Tôn giả Ānanda và kể lại **toàn bộ** cuộc đàm thoại. Tôn giả Ānanda thấy đây là "đề tài cần yết kiến Thế Tôn": "Thế Tôn trả lời chúng ta thế nào, chúng ta hãy như vậy thọ trì." Hai vị đến đảnh lễ, ngồi một bên, và **Tôn giả Ānanda** trình lên Thế Tôn tất cả câu chuyện.
 
 <div class="kinh"><div class="kinh-head">Ānanda - MN136 3–4</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">अथ खो आयस्मा समिद्धि अचिरपक्‍कन्ते पोतलिपुत्ते परिब्बाजके येनायस्मा आनन्दो तेनुपसङ्कमि; उपसङ्कमित्वा आयस्मता आनन्देन सद्धिं सम्मोदि। सम्मोदनीयं कथं सारणीयं वीतिसारेत्वा एकमन्तं निसीदि। एकमन्तं निसिन्‍नो खो आयस्मा समिद्धि यावतको अहोसि पोतलिपुत्तेन परिब्बाजकेन सद्धिं कथासल्‍लापो तं सब्बं आयस्मतो आनन्दस्स आरोचेसि। एवं वुत्ते, आयस्मा आनन्दो आयस्मन्तं समिद्धिं एतदवोच – ‘‘अत्थि खो इदं, आवुसो समिद्धि, कथापाभतं भगवन्तं दस्सनाय। आयामावुसो समिद्धि, येन भगवा तेनुपसङ्कमिस्साम; उपसङ्कमित्वा एतमत्थं भगवतो आरोचेस्साम। यथा नो भगवा ब्याकरिस्सति तथा नं धारेस्सामा’’ति। ‘‘एवमावुसो’’ति खो आयस्मा समिद्धि आयस्मतो आनन्दस्स पच्‍चस्सोसि। अथ खो आयस्मा च आनन्दो आयस्मा च समिद्धि येन भगवा तेनुपसङ्कमिंसु; उपसङ्कमित्वा भगवन्तं अभिवादेत्वा एकमन्तं निसीदिंसु। एकमन्तं निसिन्‍नो खो आयस्मा आनन्दो यावतको अहोसि आयस्मतो समिद्धिस्स पोतलिपुत्तेन परिब्बाजकेन सद्धिं कथासल्‍लापो तं सब्बं भगवतो आरोचेसि।</p>
@@ -93,7 +93,7 @@ Potaliputta đi chưa lâu, Samiddhi đến gặp Tôn giả Ānanda và kể l�
 
 ## Udāyī chen vào và cũng bị quở
 
-Tôn giả **Udāyī** bào chữa: có lẽ Samiddhi muốn nói "**mọi điều được cảm thọ đều thuộc về khổ**". Đức Phật bảo Ānanda: "Hãy xem con đường sai lạc của kẻ ngu Udāyī; Ta biết ông ta sẽ mở miệng một cách **không như lý**." Potaliputta ngay từ đầu hỏi về **ba thọ**; Samiddhi lẽ ra phải đáp: nghiệp cố ý **đưa đến lạc thọ** thì cảm lạc, **đưa đến khổ thọ** thì cảm khổ, **đưa đến bất khổ bất lạc** thì cảm bất khổ bất lạc — đáp vậy mới là đáp chân chánh. Ngài kết: những du sĩ ngoại đạo ngu si, kém học thì **làm sao hiểu** được đại phân biệt về nghiệp của Như Lai — nhưng nếu các Tỳ-kheo muốn nghe, Ngài sẽ giảng.
+Tôn giả **Udāyī** bào chữa: có lẽ Samiddhi muốn nói "**mọi điều được cảm thọ đều thuộc về khổ**". Đức Phật bảo Tôn giả Ānanda: "Hãy xem con đường sai lạc của kẻ ngu Udāyī; Ta biết ông ta sẽ mở miệng một cách **không như lý**." Potaliputta ngay từ đầu hỏi về **ba thọ**; Samiddhi lẽ ra phải đáp: nghiệp cố ý **đưa đến lạc thọ** thì cảm lạc, **đưa đến khổ thọ** thì cảm khổ, **đưa đến bất khổ bất lạc** thì cảm bất khổ bất lạc — đáp vậy mới là đáp chân chánh. Ngài kết: những du sĩ ngoại đạo ngu si, kém học thì **làm sao hiểu** được đại phân biệt về nghiệp của Như Lai — nhưng nếu các Tỳ-kheo muốn nghe, Ngài sẽ giảng.
 
 <div class="kinh"><div class="kinh-head">Lời bào chữa của Udāyī - MN136 6.1–6.3</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">एवं वुत्ते, आयस्मा उदायी भगवन्तं एतदवोच – ‘‘सचे पन, भन्ते, आयस्मता समिद्धिना इदं सन्धाय भासितं – यं किञ्‍चि वेदयितं तं दुक्खस्मि’’न्ति।</p>
@@ -115,7 +115,7 @@ Tôn giả **Udāyī** bào chữa: có lẽ Samiddhi muốn nói "**mọi đi�
 
 ## Lời thỉnh giảng "đại phân biệt về nghiệp"
 
-Ānanda thỉnh: "Nay đã đến thời, bạch Thiện Thệ." Đức Phật bảo hãy nghe và khéo tác ý; Ānanda vâng đáp.
+Tôn giả Ānanda thỉnh: "Nay đã đến thời, bạch Thiện Thệ." Đức Phật bảo hãy nghe và khéo tác ý; Tôn giả Ānanda vâng đáp.
 
 <div class="kinh"><div class="kinh-head">Lời thỉnh - MN136 7</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘एतस्स, भगवा, कालो, एतस्स, सुगत, कालो यं भगवा महाकम्मविभङ्गं विभजेय्य। भगवतो सुत्वा भिक्खू धारेस्सन्ती’’ति। ‘‘तेन हानन्द, सुणाहि, साधुकं मनसि करोहि; भासिस्सामी’’ति। ‘‘एवं, भन्ते’’ति खो आयस्मा आनन्दो भगवतो पच्‍चस्सोसि। भगवा एतदवोच</p>
@@ -362,7 +362,7 @@ Phần giáo lý cốt lõi (bốn hạng người, bốn kiến chấp của th
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Nghiệp (kamma)](/tra-cuu/nghiep/) · [Chủ nhân của nghiệp](/tra-cuu/kammassaka/)
-- **Nhân vật:** [Samiddhi](/tra-cuu/samiddhi/) · [Potaliputta](/tra-cuu/potaliputta/) · [Ānanda](/tra-cuu/ananda/) · Udāyī · [Đức Phật](/tra-cuu/duc-phat/)
+- **Nhân vật:** [Samiddhi](/tra-cuu/samiddhi/) · [Potaliputta](/tra-cuu/potaliputta/) · [Tôn giả Ānanda](/tra-cuu/ananda/) · Udāyī · [Đức Phật](/tra-cuu/duc-phat/)
 - **Địa danh:** [Rājagaha](/tra-cuu/rajagaha/) · [Veḷuvana (Trúc Lâm)](/tra-cuu/veluvana/)
 
 <!-- coverage: §1=Bối cảnh (khối mở đầu), §2=Potaliputta chất vấn Samiddhi (3 khối: 2.1-6, 2.7-13, 2.14-16), §3-4=Samiddhi kể với Ānanda, §5=Thế Tôn quở Samiddhi, §6=Udāyī chen vào và cũng bị quở, §7=Lời thỉnh, §8=Bốn hạng người, §9=Khuôn chung của bốn kiến chấp (trích khung 1 lần) + Vị 1, §10-12=Vị 2-4 (trích phần khác), §13=Điều Như Lai chấp nhận (trích khung 1 lần), §14-16=Vị 2-4 (trích mệnh đề) + bảng, §17=Nguyên nhân thật (trích khung 1 lần), §18-20=Trường hợp 2-4, §21=Bốn loại nghiệp (21.1) + Kết kinh (21.2-4) -->

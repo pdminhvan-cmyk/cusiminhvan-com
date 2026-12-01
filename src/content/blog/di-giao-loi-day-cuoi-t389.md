@@ -8,11 +8,11 @@ tags: ["kinh đại thừa", "di giáo", "t389", "cưu-ma-la-thập", "giới", 
 work: "Phật Thùy Bát-niết-bàn Lược Thuyết Giáo Giới Kinh (佛垂般涅槃略說教誡經), thường gọi Phật Di Giáo Kinh (佛遺教經)"
 heroImage: "/images/posts/dai-thua-di-giao-hero-v3.webp"
 heroAlt: "Kinh Di Giáo — chữ Hán 佛遺教經, nhãn Đại Thừa"
-source: "CBETA, T12, no. 389 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Quang"
+source: "CBETA, T12, no. 389 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Quang"
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Kinh Di Giáo ghi lại lời dạy sau cùng của Đức Phật, vào nửa đêm trong rừng Sa-la, trước khi Ngài nhập Niết-bàn. Không có thần thông hay cảnh giới bao la; kinh là một chuỗi lời dặn rất cụ thể cho người tu: **lấy giới làm thầy**, giữ năm căn như người chăn trâu giữ gậy, **chế tâm một chỗ thì không việc gì không làm được**, ăn uống như uống thuốc, ít muốn, biết đủ, **tinh tấn như nước nhỏ chảy mãi xuyên đá**, và sau cùng: **có hợp thì có tan**, đừng buồn, hãy tinh tấn. Kinh được Cưu-ma-la-thập dịch, và từ lâu được tụng đọc rộng rãi trong các truyền thống Phật giáo Bắc truyền, nhất là trong các tự viện.
+> **Tóm tắt nhanh:** Kinh Di Giáo ghi lại lời dạy sau cùng của Đức Phật, vào nửa đêm trong rừng Sa-la, trước khi Ngài nhập Niết-bàn. Không có thần thông hay cảnh giới bao la; kinh là một chuỗi lời dặn rất cụ thể cho người tu: **lấy giới làm thầy**, giữ năm căn như người chăn trâu giữ gậy, **chế tâm một chỗ thì không việc gì không làm được**, ăn uống như uống thuốc, ít muốn, biết đủ, **tinh tấn như nước nhỏ chảy mãi xuyên đá**, và sau cùng: **có hợp thì có tan**, đừng buồn, hãy tinh tấn. Kinh được Ngài Cưu-ma-la-thập dịch, và từ lâu được tụng đọc rộng rãi trong các truyền thống Phật giáo Bắc truyền, nhất là trong các tự viện.
 
 ## Bối cảnh
 
@@ -103,7 +103,7 @@ Kinh Di Giáo cho thấy Đại Thừa và Nguyên thủy dùng chung một nề
 
 *(tham khảo)*
 
-- **Pháp và Luật là Đạo Sư**: DN 16 (Mahāparinibbāna Sutta), lời Phật dặn Ānanda.
+- **Pháp và Luật là Đạo Sư**: DN 16 (Mahāparinibbāna Sutta), lời Phật dặn Tôn giả Ānanda.
 - **Lời cuối**: DN 16, *vayadhammā saṅkhārā, appamādena sampādetha*, các pháp hữu vi có tính hoại diệt, hãy tinh tấn.
 - **Tám điều của bậc đại nhân**: AN 8.30 (Anuruddha), tám điều suy niệm của bậc đại nhân, có chỗ trùng với phần giữa kinh này.
 
@@ -113,7 +113,7 @@ Kinh Di Giáo cho thấy Đại Thừa và Nguyên thủy dùng chung một nề
 - [Niết-bàn](/tra-cuu/niet-ban/)
 - [Kiều-trần-như](/tra-cuu/kieu-tran-nhu/)
 - [Vô thường](/tra-cuu/vo-thuong/)
-- [Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
+- [Ngài Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
 - [Đại Thừa](/tra-cuu/dai-thua/)
 
 ## Nguồn tham khảo

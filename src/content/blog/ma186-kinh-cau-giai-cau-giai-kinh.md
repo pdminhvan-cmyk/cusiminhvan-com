@@ -27,7 +27,7 @@ Nhan đề <span class="han">求解</span> (*cầu giải*) nghĩa đen là "tì
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Câu-lâu-sấu Kiếm-ma-sắt-đàm Câu-lâu đô ấp.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú Câu-lâu-sấu, tại đô ấp Kiếm-ma-sắt-đàm, một đô ấp của Câu-lâu.</p>
-<span class="kinh-cite">MA 186 - T26 0731b02–b03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 186 - T26 0731b02–b03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma186-cau-giai-v1.webp" alt="Minh hoạ: Đức Phật ngồi giảng cho chư Tỳ-kheo đang chăm chú lắng nghe trong khu vườn ở xứ Câu-lâu, không khí trầm tĩnh" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -40,7 +40,7 @@ Thế Tôn nêu thẳng nguyên tắc: một người **chỉ duyên nơi ý c�
 <p class="han">爾時，世尊告諸比丘：「緣於彼意，不知他心如真者，彼世尊正盡覺不可知，云何求解於如來乎？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Duyên ư bỉ ý, bất tri tha tâm như chân giả, bỉ Thế Tôn chính tận giác bất khả tri, vân hà cầu giải ư Như Lai hồ?”</p>
 <p class="viet">Bấy giờ Thế Tôn bảo các Tỳ-kheo rằng:<br>“Duyên nơi ý của mình mà không biết như thật về tâm trí của người khác thì không thể biết được sự Giác ngộ Chánh đẳng của Thế Tôn. Vậy làm thế nào để tìm hiểu Như Lai?”</p>
-<span class="kinh-cite">MA 186 - T26 0731b03–b05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 186 - T26 0731b03–b05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
 </div></div>
 
 Chư Tỳ-kheo không gạt đi lời mời "truy xét Thầy" ấy, mà đáp lại bằng một câu rất được trân trọng trong kinh tạng: Thế Tôn là **gốc của pháp, chủ của pháp**, pháp do nơi Thế Tôn mà có — xin chính Ngài giảng rõ. Thế Tôn nhận lời, dạy chư vị lắng nghe và khéo suy nghĩ.
@@ -49,14 +49,14 @@ Chư Tỳ-kheo không gạt đi lời mời "truy xét Thầy" ấy, mà đáp l
 <p class="han">時，諸比丘白世尊曰：「世尊為法本，世尊為法主，法由世尊，唯願說之，我等聞已，得廣知義。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, chư Tỳ-kheo bạch Thế Tôn viết: “Thế Tôn vi pháp bản, Thế Tôn vi pháp chủ, pháp do Thế Tôn, duy nguyện thuyết chi, ngã đẳng văn dĩ, đắc quảng tri nghĩa.”</p>
 <p class="viet">Khi ấy các Tỳ-kheo bạch Thế Tôn rằng:<br>“Bạch Thế Tôn, Thế Tôn là gốc của pháp, Thế Tôn là chủ của pháp, pháp do nơi Thế Tôn mà có. Ngưỡng mong Ngài thuyết cho, chúng con nghe được rồi sẽ thấu rõ nghĩa lý.”</p>
-<span class="kinh-cite">MA 186 - T26 0731b05–b07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 186 - T26 0731b05–b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thế Tôn nhận lời - MA 186 ¶4–5</div><div class="kinh-body">
 <p class="han">佛便告曰：「比丘！諦聽，善思念之，我當為汝具分別說。」時，諸比丘受教而聽。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật tiện cáo viết: “Tỳ-kheo! Đế thính, thiện tư niệm chi, ngã đương vị nhữ cụ phân biệt thuyết.” Thời, chư Tỳ-kheo thọ giáo nhi thính.</p>
 <p class="viet">Phật liền bảo rằng:<br>“Này các Tỳ-kheo, hãy lắng nghe rõ và khéo suy nghĩ! Ta sẽ phân biệt đầy đủ cho các ông nghe.”<br>Bấy giờ các Tỳ-kheo vâng lời mà lắng nghe.</p>
-<span class="kinh-cite">MA 186 - T26 0731b07–b09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 186 - T26 0731b07–b09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Hai sự kiện: sắc được mắt biết, tiếng được tai nghe
@@ -67,7 +67,7 @@ Thế Tôn gom toàn bộ việc truy xét vào **hai sự kiện có thể quan
 <p class="han">世尊告曰：「緣於彼意，不知他心如真者，當以二事求解如來，一者眼知色，二者耳聞聲。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “Duyên ư bỉ ý, bất tri tha tâm như chân giả, đương dĩ nhị sự cầu giải Như Lai, nhất giả nhãn tri sắc, nhị giả nhĩ văn thanh.</p>
 <p class="viet">Thế Tôn bảo rằng:<br>“Duyên nơi ý của mình mà không biết như thật về tâm trí của người khác, phải do hai sự kiện để tìm hiểu Như Lai, một là sắc được biết bởi mắt và hai là tiếng được nghe bởi tai.</p>
-<span class="kinh-cite">MA 186 - T26 0731b09–b11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 186 - T26 0731b09–b11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Khuôn chung của năm bước tìm hiểu
@@ -84,7 +84,7 @@ Khuôn này được trích nguyên văn **một lần** ở đây, lấy bướ
 <p class="han">若有穢污眼、耳知法，是彼尊者為有、為無耶？若求時，則知所有穢污眼、耳知法，彼尊者無。若無此者，當復更求，</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu uế ô nhãn, nhĩ tri pháp, thị bỉ tôn giả vi hữu, vi vô da? Nhược cầu thời, tắc tri sở hữu uế ô nhãn, nhĩ tri pháp, bỉ tôn giả vô. Nhược vô thử giả, đương phục cánh cầu,</p>
 <p class="viet">“Pháp ô nhiễm được biết bởi mắt và tai, có hay không có nơi Tôn giả ấy? Sau khi tìm hiểu, biết rằng pháp ô nhiễm được biết bởi mắt và tai không có nơi Tôn giả ấy. Nếu ở đây không có, lại phải tìm hiểu nữa.</p>
-<span class="kinh-cite">MA 186 - T26 0731b11–b13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 186 - T26 0731b11–b13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma186-nam-buoc-v1.webp" alt="Sơ đồ năm bước cầu giải Như Lai trong MA186: 1 pháp ô nhiễm (không), 2 pháp hỗn tạp (không), 3 pháp bạch tịnh (có), 4 thực hành lâu dài hay tạm thời (lâu dài), 5 nhập thiền vì danh dự lợi nghĩa hay không (không vì tai hoạn) — mỗi bước theo khuôn hỏi, tìm hiểu rồi biết, tìm hiểu tiếp" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -101,7 +101,7 @@ Bước thứ hai tế nhị hơn: **pháp hỗn tạp** (<span class="han">雜<
 <p class="han">若有雜眼、耳知法，是彼尊者為有、為無耶？若求時，則知所有雜眼、耳知法，彼尊者無。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu tạp nhãn, nhĩ tri pháp, thị bỉ tôn giả vi hữu, vi vô da? Nhược cầu thời, tắc tri sở hữu tạp nhãn, nhĩ tri pháp, bỉ tôn giả vô.</p>
 <p class="viet">“Pháp hỗn tạp được biết bởi mắt và tai, có hay không có nơi Tôn giả ấy? Sau khi tìm hiểu, biết rằng những pháp hỗn tạp được biết bởi mắt và tai không có nơi Tôn giả ấy. Nếu ở đây không có, phải tìm hiểu thêm nữa.</p>
-<span class="kinh-cite">MA 186 - T26 0731b14–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 186 - T26 0731b14–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Có pháp bạch tịnh nơi vị ấy không? → Có
@@ -112,7 +112,7 @@ Hai bước trước hỏi điều cần *vắng mặt*; bước này hỏi đi�
 <p class="han">若有白淨眼、耳知法，是彼尊者為有、為無耶？若求時，則知所有白淨眼、耳知法，彼尊者有。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu bạch tịnh nhãn, nhĩ tri pháp, thị bỉ tôn giả vi hữu, vi vô da? Nhược cầu thời, tắc tri sở hữu bạch tịnh nhãn, nhĩ tri pháp, bỉ tôn giả hữu.</p>
 <p class="viet">“Pháp bạch tịnh được biết bởi mắt và tai, có hay không có nơi Tôn giả ấy? Sau khi tìm hiểu, biết rằng pháp bạch tịnh được biết bởi mắt và tai có nói Tôn giả ấy. Nếu ở đây có, lại phải tìm nữa.</p>
-<span class="kinh-cite">MA 186 - T26 0731b16–b18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 186 - T26 0731b16–b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
 </div></div>
 
 *(Lưu ý bản dịch Việt ở câu kết bước này ghi "pháp bạch tịnh được biết bởi mắt và tai **có nói** Tôn giả ấy" — chữ "nói" là lỗi chính tả của bản in, nguyên là "**có nơi** Tôn giả ấy"; Hán là* <span class="han">彼尊者有</span> <span class="hanviet-inline">(bỉ tôn giả hữu)</span> *— "nơi Tôn giả ấy, có".)*
@@ -125,7 +125,7 @@ Thấy có pháp bạch tịnh rồi, vị ấy hỏi tiếp về **bề dày th
 <p class="han">彼尊者為長夜行此法、為暫行耶？若求時，則知彼尊者長夜行此法，不暫行也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ tôn giả vi trường dạ hành thử pháp, vi tạm hành da? Nhược cầu thời, tắc tri bỉ tôn giả trường dạ hành thử pháp, bất tạm hành dã.</p>
 <p class="viet">“Tôn giả ấy đã thực hành pháp ấy lâu dài hay chỉ thực hành tạm thời? Nếu khi tìm hiểu, biết rằng Tôn giả ấy thực hành pháp ấy lâu dài chứ không phải tạm thời. Nếu là thường thực hành, lại phải tìm hiểu thêm nữa.</p>
-<span class="kinh-cite">MA 186 - T26 0731b19–b20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 186 - T26 0731b19–b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 5. Nhập thiền vì danh dự, lợi nghĩa hay không? → Không vì tai hoạn
@@ -136,7 +136,7 @@ Bước cuối xét **động cơ**: Tôn giả ấy nhập thiền định này
 <p class="han">彼尊者為為名譽，為為利義入此禪耶？不為名譽，不為利義入此禪耶？若求時，則知彼尊者非為災患故入此禪也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ tôn giả vi vi danh dự, vi vi lợi nghĩa nhập thử thiền da? Bất vi danh dự, bất vi lợi nghĩa nhập thử thiền da? Nhược cầu thời, tắc tri bỉ tôn giả phi vi tai hoạn cố nhập thử thiền dã.</p>
 <p class="viet">“Tôn giả ấy nhập vào thiền này vì danh dự, vì lợi nghĩa, hay không vì danh dự và lợi nghĩa? Nếu khi tìm hiểu, biết rằng Tôn giả ấy nhập vào thiền này không phải vì tai hoạn.</p>
-<span class="kinh-cite">MA 186 - T26 0731b21–b24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 186 - T26 0731b21–b24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
 </div></div>
 
 *(Lưu ý: câu hỏi của bước này nêu "vì danh dự, vì lợi nghĩa" nhưng câu đáp lại kết bằng chữ* <span class="han">災患</span> *"tai hoạn" — đây là lối diễn của chính bản Hán, không phải sai sót bản dịch; ý là vị ấy nhập thiền không vì những tai hoạn, hệ luỵ do danh lợi đem lại.)*
@@ -159,7 +159,7 @@ Giả sử có người nói: "Tôn giả ấy **hành an lạc không phải v�
 <p class="han">若有作是說：『彼尊者樂行非恐怖，離欲不行欲，欲已盡也。』便應問彼：『賢者！有何行、有何力、有何智，令賢者自正觀如是說，彼尊者樂行非恐怖，離欲不行欲，欲已盡耶？』彼若作是答：『賢者！我不知彼心，亦非餘事知，然彼尊者或獨住，或在眾，或在集會。若有善逝，若為善逝所化為宗主，因食可見彼賢者，我不自知，我從彼尊者聞，面前諮受，我樂行非恐怖，離欲不行欲，欲已盡也。賢者！我有是行、有是力、有是智，令我自正觀如是說，彼尊者樂行不恐怖，離欲不行欲，欲已盡也。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu tác thị thuyết: ‘Bỉ tôn giả lạc hành phi khủng bố, ly dục bất hành dục, dục dĩ tận dã.’ Tiện ưng vấn bỉ: ‘Hiền giả! Hữu hà hành, hữu hà lực, hữu hà trí, lệnh hiền giả tự chính quán như thị thuyết, bỉ tôn giả lạc hành phi khủng bố, ly dục bất hành dục, dục dĩ tận da?’ Bỉ nhược tác thị đáp: ‘Hiền giả! Ngã bất tri bỉ tâm, diệc phi dư sự tri, nhiên bỉ tôn giả hoặc độc trụ, hoặc tại chúng, hoặc tại tập hội. Nhược hữu Thiện Thệ, nhược vi Thiện Thệ sở hóa vi tông chủ, nhân thực khả kiến bỉ hiền giả, ngã bất tự tri, ngã tùng bỉ tôn giả văn, diện tiền ti thọ, ngã lạc hành phi khủng bố, ly dục bất hành dục, dục dĩ tận dã. Hiền giả! Ngã hữu thị hành, hữu thị lực, hữu thị trí, lệnh ngã tự chính quán như thị thuyết, bỉ tôn giả lạc hành bất khủng bố, ly dục bất hành dục, dục dĩ tận dã.’</p>
 <p class="viet">“Nếu có người nói như vầy, ‘Tôn giả ấy hành an lạc không phải vì sợ hãi; ly dục, không hành dục, vì dục đã diệt tận ’, thì nên hỏi người ấy rằng, ‘Này Hiền giả, với hành vi nào, với năng lực nào, với trí tuệ nào để Hiền giả có thể tự mình nhận xét chân chánh rằng, Tôn giả ấy hành an lạc không phải vì sợ hãi; ly dục, không hành dục, vì dục đã diệt tận?’ Nếu người ấy trả lời như vầy, ‘Tôi không biết tâm trí của vị ấy, cũng không phải do sự kiện nào khác mà biết. Nhưng vị Tôn giả ấy, hoặc khi sống một mình, hoặc khi ở giữa đại chúng, hoặc ở giữa chỗ tập họp, nơi đó hoặc có Thiện thệ hay những người thọ hóa bởi Thiện thệ, hoặc là bậc Tông chủ, hoặc là người được thấy bởi vật dục, này Hiền giả, tôi cũng không tự mình hiểu biết vị ấy. Tôi nghe từ chính Tôn giả ấy mà trực tiếp ghi nhận như vầy, ‘Ta hành an lạc không phải vì sợ hãi; ly dục, không hành dục, vì dục đã diệt tận’ Này Hiền giả, với hành vi như vậy, với năng lực như vậy, với trí tuệ như vậy, khiến tôi tự mình nhận xét chân chánh mà nói rằng, ‘Tôn giả ấy hành an lạc không phải vì sợ hãi; ly dục, không hành dục, vì dục đã diệt tận.’</p>
-<span class="kinh-cite">MA 186 - T26 0731b24–0731c06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 186 - T26 0731b24–0731c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Hỏi thẳng chính Như Lai: các pháp ấy có thể diệt tận không
@@ -171,7 +171,7 @@ Quan sát bên ngoài và nghe người khác kể vẫn chưa đủ chắc. Vì
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư trung đương phục vấn bỉ Như Lai pháp. Nhược hữu uế ô nhãn, nhĩ tri pháp, hữu bỉ xứ thử pháp diệt tận vô dư. Nhược hữu tạp nhãn, nhĩ tri pháp, hữu bỉ xứ thử pháp diệt tận vô dư. Nhược hữu bạch tịnh pháp, hữu bỉ xứ thử pháp diệt tận vô dư, Như Lai vị bỉ đáp. Nhược hữu uế ô nhãn, nhĩ tri pháp, hữu bỉ xứ thử pháp diệt tận vô dư. Nhược hữu tạp nhãn, nhĩ tri pháp, hữu bỉ xứ thử pháp diệt tận vô dư. Nhược hữu uế ô nhãn, nhĩ tri pháp, Như Lai diệt đoạn bạt tuyệt căn bản, chung bất phục sinh. Nhược hữu tạp nhãn, nhĩ tri pháp, Như Lai diệt đoạn bạt tuyệt căn bản, chung bất phục sinh. Nhược hữu bạch tịnh pháp, như thị ngã bạch tịnh, như thị cảnh giới, như thị Sa-môn, ngã như thị thành tựu thử chính pháp, luật.</p>
 <p class="viet">“Trong đây lại cần phải hỏi thêm nữa về Như Lai, ‘Nếu có pháp ô nhiễm được biết bởi mắt và tai, có trường hợp pháp ấy bị diệt tận vô dư chăng? Nếu có pháp hỗn tạp được biết bởi mắt và tai, có trường hợp pháp ấy bị diệt tận vô dư chăng? Nếu có pháp bạch tịnh, có trường hợp pháp ấy bị diệt tận vô dư chăng?’ Như Lai bèn trả lời người ấy rằng, ‘Nếu có pháp ô nhiễm được biết bởi mắt và tai, có trường hợp pháp này bị diệt tận vô dư. Nếu có pháp hỗn tạp được biết bởi mắt và tai, có trường hợp pháp này bị diệt tận vô dư.’</p>
 <p class="viet">“Nếu có pháp ô nhiễm được nhận biết bởi mắt và tai, Như Lai diệt tận, đoạn trừ, nhổ tuyệt gốc rễ, không bao giờ sanh khởi trở lại nữa. Nếu có pháp hỗn tạp được biết bởi mắt và tai, Như Lai diệt tận, đoạn trừ, nhổ tuyệt gốc rễ, không bao giờ sanh trở lại nữa. Nếu có pháp bạch tịnh, thì Ta với pháp bạch tịnh như vậy, cảnh giới như vậy, đạo Sa-môn như vậy, Ta như vậy mà thành tựu Chánh pháp luật này.</p>
-<span class="kinh-cite">MA 186 - T26 0731c06–c16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 186 - T26 0731c06–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Đệ tử tịnh tín đến nghe pháp
@@ -182,7 +182,7 @@ Khi đã truy xét đủ, người đệ tử tịnh tín *mới* đến thăm v
 <p class="han">有信弟子往見如來，奉侍如來，從如來聞法，如來為說法，上復上，妙復妙，善除黑白。如來為說法，上復上，妙復妙，善除黑白者，如是如是聞已，知斷一法，於諸法得究竟，靖信世尊，彼世尊正盡覺也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu tín đệ tử vãng kiến Như Lai, phụng thị Như Lai, tùng Như Lai văn pháp, Như Lai vị thuyết pháp, thượng phục thượng, diệu phục diệu, thiện trừ hắc bạch. Như Lai vị thuyết pháp, thượng phục thượng, diệu phục diệu, thiện trừ hắc bạch giả, như thị như thị văn dĩ, tri đoạn nhất pháp, ư chư pháp đắc cứu cánh, tĩnh tín Thế Tôn, bỉ Thế Tôn chính tận giác dã.</p>
 <p class="viet">“Có đệ tử tịnh tín đến thăm viếng Như Lai, phụng sự Như Lai, nghe pháp từ Như Lai, và được Như Lai nói pháp cho, pháp cao siêu càng lúc càng cao siêu, pháp vi diệu càng lúc càng vi diệu, khéo đoạn trừ hắc bạch. Sau khi được Như Lai nói pháp cho nghe, pháp cao siêu càng lúc càng cao siêu, pháp vi diệu càng lúc càng vi diệu, khéo đoạn trừ hắc bạch; nghe như vậy như vậy rồi, vị ấy biết tường tận pháp một, đối với các pháp mà chứng đắc cứu cánh, tịnh tín nơi Thế Tôn, biết rằng ‘Thế Tôn là vị Chánh Đẳng Giác’ vậy.</p>
-<span class="kinh-cite">MA 186 - T26 0731c16–c21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 186 - T26 0731c16–c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Dữ kiện của lòng tịnh tín
@@ -193,7 +193,7 @@ Và nếu lại bị hỏi: dựa vào *hành vi nào, năng lực nào, trí tu
 <p class="han">復應問彼：『賢者！有何行、有何力、有何智，令賢者知斷一法，於諸法得究竟？靖信世尊，彼世尊正盡覺耶？』彼如是答：『賢者！我不知世尊心，亦非餘事知，我因世尊有如是靖信，世尊為我說法，上復上，妙復妙，善除黑白。賢者！如如世尊為我說法者，如是如是我聞，如來為我說法，上復上，妙復妙，善除黑白。如是如是我聞已，知斷一法，於諸法得究竟，靖信世尊，彼世尊正盡覺也。賢者！我有是行、有是力、有是智，令我知斷一法，於諸法得究竟，靖信世尊，彼世尊正盡覺也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục ưng vấn bỉ: ‘Hiền giả! Hữu hà hành, hữu hà lực, hữu hà trí, lệnh hiền giả tri đoạn nhất pháp, ư chư pháp đắc cứu cánh? Tĩnh tín Thế Tôn, bỉ Thế Tôn chính tận giác da?’ Bỉ như thị đáp: ‘Hiền giả! Ngã bất tri Thế Tôn tâm, diệc phi dư sự tri, ngã nhân Thế Tôn hữu như thị tĩnh tín, Thế Tôn vị ngã thuyết pháp, thượng phục thượng, diệu phục diệu, thiện trừ hắc bạch. Hiền giả! Như như Thế Tôn vị ngã thuyết pháp giả, như thị như thị ngã văn, Như Lai vị ngã thuyết pháp, thượng phục thượng, diệu phục diệu, thiện trừ hắc bạch. Như thị như thị ngã văn dĩ, tri đoạn nhất pháp, ư chư pháp đắc cứu cánh, tĩnh tín Thế Tôn, bỉ Thế Tôn chính tận giác dã. Hiền giả! Ngã hữu thị hành, hữu thị lực, hữu thị trí, lệnh ngã tri đoạn nhất pháp, ư chư pháp đắc cứu cánh, tĩnh tín Thế Tôn, bỉ Thế Tôn chính tận giác dã.</p>
 <p class="viet">“Ở đây, lại cần hỏi thêm vị ấy rằng, ‘Này Hiền giả, do hành vi nào, do năng lực nào, do trí tuệ nào để Hiền giả có thể biết tường tận pháp một, đối với các pháp mà chứng đắc cứu cánh, tịnh tín nơi Thế Tôn, biết rằng ‘Thế Tôn là vị Chánh Đẳng Giác?’ Vị ấy sẽ trả lời như vầy, ‘Này Hiền giả, tôi không biết tâm của Thế Tôn, cũng không do sự kiện nào khác mà biết. Tôi do nơi Thế Tôn mà có tịnh tín như vậy. Thế Tôn nói pháp cho tôi nghe, pháp cao siêu càng lúc càng cao siêu, pháp vi diệu càng lúc càng vi diệu, khéo đoạn trừ hắc bạch. Này Hiền giả, như Thế Tôn nói pháp cho tôi nghe, và tôi nghe như vậy như vậy, Như Lai nói pháp cho tôi nghe, pháp cao siêu càng lúc càng cao siêu, pháp vi diệu càng lúc càng vi diệu, khéo đoạn trừ hắc bạch, và tôi nghe như vậy như vậy rồi, biết tường tận pháp một, đối với các pháp mà chứng đắc cứu cánh, tịnh tín nơi Thế Tôn, biết rằng ‘Thế Tôn là vị Chánh Đẳng Giác.’ Này Hiền giả, tôi do hành vi như vậy, năng lực như vậy, trí tuệ như vậy, khiến tôi biết tường tận pháp một, đối với các pháp mà chứng đắc cứu cánh, tịnh tín nơi Thế Tôn, biết rằng ‘Thế Tôn là vị Chánh Đẳng Giác.’’</p>
-<span class="kinh-cite">MA 186 - T26 0731c21–0732a03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 186 - T26 0731c21–0732a03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Tín tương ưng với trí bất hoại
@@ -204,7 +204,7 @@ Thế Tôn khép lại phần dạy: ai có **hành này, lực này, trồng s�
 <p class="han">若有此行、有此力，深著如來信根已立者，是謂信見本不壞智相應，沙門、梵志、天及魔、梵及餘世間無有能奪，如是求解如來，如是正知如來。』」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu thử hành, hữu thử lực, thâm trước Như Lai tín căn dĩ lập giả, thị vị tín kiến bản bất hoại trí tương ưng, Sa-môn, Phạm chí, thiên cập ma, phạm cập dư thế gian vô hữu năng đoạt, như thị cầu giải Như Lai, như thị chính tri Như Lai.’”</p>
 <p class="viet">“Nếu ai có hành này, lực này, trồng sâu gốc rễ tịnh tín nơi Như Lai, tín căn đã vững, thì được gọi là tín tương ưng với trí bất hoại, do thấy được gốc rễ. Sa-môn, Bà-la-môn, Chư thiên, Ma, Phạm và các hàng thế gian khác không thể tước đoạt được. Hãy như vậy mà tìm hiểu Như Lai. Hãy như vậy mà nhận biết chính đáng về Như Lai.”</p>
-<span class="kinh-cite">MA 186 - T26 0732a03–a07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 186 - T26 0732a03–a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -213,7 +213,7 @@ Thế Tôn khép lại phần dạy: ai có **hành này, lực này, trồng s�
 <p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 186 - T26 0732a07–a08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 186 - T26 0732a07–a08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma186/vi/tue_sy" target="_blank" rel="noopener">ma186/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích

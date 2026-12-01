@@ -1,7 +1,7 @@
 ---
 title: "Khó gặp bậc thượng nhân — nơi nào bậc trí sinh, gia tộc ấy an lạc (Pháp Cú 193)"
 seoTitle: "Pháp Cú 193: Khó gặp bậc thượng nhân"
-description: "Pháp Cú 193 và câu hỏi của A-nan: bậc thượng nhân khó gặp, không sinh khắp mọi nơi; nơi nào vị ấy ra đời, gia tộc ấy hưng thịnh an lạc."
+description: "Pháp Cú 193 và câu hỏi của Tôn giả A-nan: bậc thượng nhân khó gặp, không sinh khắp mọi nơi; nơi nào vị ấy ra đời, gia tộc ấy hưng thịnh an lạc."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"
@@ -18,7 +18,7 @@ draft: false
 
 Câu chuyện khởi lên từ một thoáng suy tư rất riêng của Tôn giả A-nan. Một hôm, ngồi nghỉ nơi chỗ ngồi ban ngày, ngài nhớ lại những điều Bậc Đạo Sư từng dạy về các loài thuần chủng: voi quý thì thuộc dòng Chaddanta hay Uposatha, ngựa quý thì thuộc dòng Sindhava hay Valāhaka, bò quý thì thuộc dòng Dakkhiṇāpatha. Mỗi giống cao quý trong loài vật đều có một nguồn gốc nhất định để sinh ra.
 
-Nghĩ đến đó, một câu hỏi tự nhiên nảy lên trong tâm ngài: còn **bậc đại nhân** — con người cao quý nhất, bậc thượng nhân mà cả thế gian trông ngóng — thì giáng sinh vào dòng nào? Không tự mình trả lời, A-nan đứng dậy, đi đến yết kiến Đức Phật, đảnh lễ rồi đem thắc mắc ấy ra bạch hỏi.
+Nghĩ đến đó, một câu hỏi tự nhiên nảy lên trong tâm ngài: còn **bậc đại nhân** — con người cao quý nhất, bậc thượng nhân mà cả thế gian trông ngóng — thì giáng sinh vào dòng nào? Không tự mình trả lời, Tôn giả A-nan đứng dậy, đi đến yết kiến Đức Phật, đảnh lễ rồi đem thắc mắc ấy ra bạch hỏi.
 
 Đức Phật không để câu hỏi treo lơ lửng. Ngài dạy rằng bậc đại nhân không giáng sinh cùng khắp mọi nơi, mà chỉ ra đời ở miền trung tâm của thế giới. Và khi tái sinh, vị ấy cũng không sinh vào gia tộc thấp kém, mà chọn dòng dõi cao quý bậc nhất của thời bấy giờ: dòng hoàng gia (Sát-đế-lỵ) hay dòng Bà-la-môn cao thượng.
 

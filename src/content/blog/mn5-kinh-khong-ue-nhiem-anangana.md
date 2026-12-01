@@ -13,7 +13,7 @@ source: "SuttaCentral — MN 5 (Anaṅgaṇasutta), Pāḷi Mahāsaṅgīti + b�
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Tại [Kỳ Viên](/tra-cuu/ky-vien/) ([Sāvatthī](/tra-cuu/savatthi/)), chính [Tôn giả Sāriputta](/tra-cuu/sariputta/) — chứ không phải Đức Phật — giảng cho chúng Tỷ-kheo về **bốn hạng người**: có hoặc không có "cấu uế" (*aṅgaṇa*), và biết hoặc không biết điều đó. Điều then chốt không phải là sạch hay dơ, mà là **có tự biết hay không**: trong mỗi cặp, người tự biết mình thì hơn, người không tự biết thì kém. Ngài ví mỗi hạng với một **chiếc bát đồng** sạch hoặc bẩn, được lau chùi hay bỏ xó. Khi **Mục-kiền-liên** hỏi "cấu uế" là gì, Ngài đáp: đó là **các ác bất thiện pháp thuộc cảnh giới của dục** — tức những mong cầu vị kỷ: muốn giấu lỗi, muốn được ưu đãi, muốn được cung kính, muốn nhận vật dụng tốt nhất; khi không toại nguyện thì sinh phẫn nộ, bất mãn. Người còn những mong cầu ấy, dù sống khổ hạnh trong rừng, vẫn không được bạn đồng tu kính trọng; người đã dứt, dù ở gần làng, vẫn được kính — như **bát đồng đựng xác chết** so với **bát đồng đựng cơm ngon**. Cuối kinh, Mục-kiền-liên nêu ví dụ **người thợ xe đẽo vành** để tán thán lời Sāriputta, rồi hai bậc đại đệ tử cùng tùy hỷ.
+> **Tóm tắt nhanh:** Tại [Kỳ Viên](/tra-cuu/ky-vien/) ([Sāvatthī](/tra-cuu/savatthi/)), chính [Tôn giả Sāriputta](/tra-cuu/sariputta/) — chứ không phải Đức Phật — giảng cho chúng Tỷ-kheo về **bốn hạng người**: có hoặc không có "cấu uế" (*aṅgaṇa*), và biết hoặc không biết điều đó. Điều then chốt không phải là sạch hay dơ, mà là **có tự biết hay không**: trong mỗi cặp, người tự biết mình thì hơn, người không tự biết thì kém. Ngài ví mỗi hạng với một **chiếc bát đồng** sạch hoặc bẩn, được lau chùi hay bỏ xó. Khi **Mục-kiền-liên** hỏi "cấu uế" là gì, Ngài đáp: đó là **các ác bất thiện pháp thuộc cảnh giới của dục** — tức những mong cầu vị kỷ: muốn giấu lỗi, muốn được ưu đãi, muốn được cung kính, muốn nhận vật dụng tốt nhất; khi không toại nguyện thì sinh phẫn nộ, bất mãn. Người còn những mong cầu ấy, dù sống khổ hạnh trong rừng, vẫn không được bạn đồng tu kính trọng; người đã dứt, dù ở gần làng, vẫn được kính — như **bát đồng đựng xác chết** so với **bát đồng đựng cơm ngon**. Cuối kinh, Tôn giả Mục-kiền-liên nêu ví dụ **người thợ xe đẽo vành** để tán thán lời Tôn giả Sāriputta, rồi hai bậc đại đệ tử cùng tùy hỷ.
 
 > 🔗 **Song tạng:** Bản Hán tương đương — [MA87 - Kinh Uế Phẩm](/blog/ma87-kinh-ue-pham-kinh/). Bản Hán đặt buổi giảng ở Bà-kì-sấu (không phải Sāvatthī), người đứng dậy hỏi là hai Tỳ-kheo vô danh (Mục-kiền-liên chỉ xuất hiện ở ví dụ cuối), ví tâm bằng "**mâm đồng**" đựng **phẩn** thay vì "bát đồng" đựng xác chết, và kể **mười một** mong cầu vị kỷ (thêm "được vua biết đến").
 
@@ -35,7 +35,7 @@ Theo Chú giải (Papañcasūdanī, bản Việt, tr. 154), lời mở đầu "N
 
 ## Bốn hạng người
 
-Sāriputta mở đầu bằng một cách phân loại gọn mà sắc. Ngài nói ở đời có **bốn hạng người**, chia theo hai trục: *có* hay *không có* cấu uế trong tâm, và *như thật tuệ tri* (biết đúng sự thật) hay *không* biết điều đó về mình.
+Tôn giả Sāriputta mở đầu bằng một cách phân loại gọn mà sắc. Ngài nói ở đời có **bốn hạng người**, chia theo hai trục: *có* hay *không có* cấu uế trong tâm, và *như thật tuệ tri* (biết đúng sự thật) hay *không* biết điều đó về mình.
 
 <div class="kinh"><div class="kinh-head">Bốn hạng người - MN5 2</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘चत्तारोमे, आवुसो, पुग्गला सन्तो संविज्‍जमाना लोकस्मिं। कतमे चत्तारो? इधावुसो, एकच्‍चो पुग्गलो साङ्गणोव समानो ‘अत्थि मे अज्झत्तं अङ्गण’न्ति यथाभूतं नप्पजानाति। इध पनावुसो, एकच्‍चो पुग्गलो साङ्गणोव समानो ‘अत्थि मे अज्झत्तं अङ्गण’न्ति यथाभूतं पजानाति। इधावुसो, एकच्‍चो पुग्गलो अनङ्गणोव समानो ‘नत्थि मे अज्झत्तं अङ्गण’न्ति यथाभूतं नप्पजानाति। इध पनावुसो, एकच्‍चो पुग्गलो अनङ्गणोव समानो ‘नत्थि मे अज्झत्तं अङ्गण’न्ति यथाभूतं पजानाति। तत्रावुसो, य्वायं पुग्गलो साङ्गणोव समानो ‘अत्थि मे अज्झत्तं अङ्गण’न्ति यथाभूतं नप्पजानाति, अयं इमेसं द्विन्‍नं पुग्गलानं साङ्गणानंयेव सतं हीनपुरिसो अक्खायति। तत्रावुसो, य्वायं पुग्गलो साङ्गणोव समानो ‘अत्थि मे अज्झत्तं अङ्गण’न्ति यथाभूतं पजानाति, अयं इमेसं द्विन्‍नं पुग्गलानं साङ्गणानंयेव सतं सेट्ठपुरिसो अक्खायति। तत्रावुसो, य्वायं पुग्गलो अनङ्गणोव समानो ‘नत्थि मे अज्झत्तं अङ्गण’न्ति यथाभूतं नप्पजानाति, अयं इमेसं द्विन्‍नं पुग्गलानं अनङ्गणानंयेव सतं हीनपुरिसो अक्खायति। तत्रावुसो, य्वायं पुग्गलो अनङ्गणोव समानो ‘नत्थि मे अज्झत्तं अङ्गण’न्ति यथाभूतं पजानाति, अयं इमेसं द्विन्‍नं पुग्गलानं अनङ्गणानंयेव सतं सेट्ठपुरिसो अक्खायती’’ति।</p>
@@ -62,7 +62,7 @@ Tôn giả Mahāmoggallāna không để lời ấy trôi qua. Ngài hỏi lại
 
 ## Khuôn chung của bốn hạng người
 
-Sāriputta trả lời bằng một **khuôn chung** lặp lại cho cả bốn hạng, chỉ đổi phần cốt lõi. Với mỗi hạng, khuôn ấy gồm ba nhịp:
+Tôn giả Sāriputta trả lời bằng một **khuôn chung** lặp lại cho cả bốn hạng, chỉ đổi phần cốt lõi. Với mỗi hạng, khuôn ấy gồm ba nhịp:
 
 1. **Dự đoán**: với người này "có thể chờ đợi" điều gì — sẽ khởi (hoặc không khởi) ước muốn, cố gắng, tinh tấn để diệt trừ cấu uế; hoặc sẽ (hoặc không) tư niệm tịnh tướng khiến tham nhiễm tâm.
 2. **Chung cục**: người ấy sẽ từ trần trong khi *còn* — hoặc *không còn* — tham, sân, si, cấu uế, tâm ô nhiễm.
@@ -80,7 +80,7 @@ Người này không khởi nỗ lực diệt trừ cấu uế, nên sẽ chết
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn5/pli/ms" target="_blank" rel="noopener">mn5:4.1–4.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn5/vi/minh_chau" target="_blank" rel="noopener">mn5/vi/minh_chau</a>)</span>
 </div></div>
 
-Mục-kiền-liên xác nhận: "Này Hiền giả, sự thật là vậy" (SC 8), rồi Sāriputta nhắc lại kết luận cho hạng này (SC 9). Các hạng sau theo đúng nhịp trên, chỉ đổi phần riêng.
+Tôn giả Mục-kiền-liên xác nhận: "Này Hiền giả, sự thật là vậy" (SC 8), rồi Tôn giả Sāriputta nhắc lại kết luận cho hạng này (SC 9). Các hạng sau theo đúng nhịp trên, chỉ đổi phần riêng.
 
 ### 2. Có cấu uế và tự biết
 
@@ -114,7 +114,7 @@ Người này biết như thật nên **không tư niệm tịnh tướng**; do 
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn5/pli/ms" target="_blank" rel="noopener">mn5:7.1–7.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn5/vi/minh_chau" target="_blank" rel="noopener">mn5/vi/minh_chau</a>)</span>
 </div></div>
 
-Sāriputta khép lại bằng kết luận: chính "biết" hay "không biết" là nhân duyên phân định hơn, kém trong cả hai cặp.
+Tôn giả Sāriputta khép lại bằng kết luận: chính "biết" hay "không biết" là nhân duyên phân định hơn, kém trong cả hai cặp.
 
 <div class="kinh"><div class="kinh-head">Kết luận nhân duyên - MN5 8</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘अयं खो, आवुसो मोग्गल्‍लान, हेतु अयं पच्‍चयो येनिमेसं द्विन्‍नं पुग्गलानं साङ्गणानंयेव सतं एको हीनपुरिसो अक्खायति, एको सेट्ठपुरिसो अक्खायति। अयं पनावुसो मोग्गल्‍लान, हेतु अयं पच्‍चयो येनिमेसं द्विन्‍नं पुग्गलानं अनङ्गणानंयेव सतं एको हीनपुरिसो अक्खायति, एको सेट्ठपुरिसो अक्खायती’’ति।</p>
@@ -136,7 +136,7 @@ Sāriputta khép lại bằng kết luận: chính "biết" hay "không biết" 
 
 ## "Cấu uế" là gì
 
-Đến đây Mục-kiền-liên hỏi thẳng: chữ "cấu uế" (*aṅgaṇa*) là đồng nghĩa với cái gì? Sāriputta định nghĩa dứt khoát: đó là **các ác bất thiện pháp thuộc cảnh giới của dục** (<span class="deva" lang="pi-Deva">पापक अकुसल इच्छावचर</span> *pāpaka akusala icchāvacara*) — nói cách khác, là chính những **mong cầu vị kỷ** khởi lên trong tâm người tu.
+Đến đây Tôn giả Mục-kiền-liên hỏi thẳng: chữ "cấu uế" (*aṅgaṇa*) là đồng nghĩa với cái gì? Tôn giả Sāriputta định nghĩa dứt khoát: đó là **các ác bất thiện pháp thuộc cảnh giới của dục** (<span class="deva" lang="pi-Deva">पापक अकुसल इच्छावचर</span> *pāpaka akusala icchāvacara*) — nói cách khác, là chính những **mong cầu vị kỷ** khởi lên trong tâm người tu.
 
 <div class="kinh"><div class="kinh-head">Định nghĩa "cấu uế" - MN5 9</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘अङ्गणं अङ्गणन्ति, आवुसो, वुच्‍चति। किस्स नु खो एतं, आवुसो, अधिवचनं यदिदं अङ्गण’’न्ति? ‘‘पापकानं खो एतं, आवुसो, अकुसलानं इच्छावचरानं अधिवचनं, यदिदं अङ्गण’’न्ति।</p>
@@ -148,7 +148,7 @@ Sāriputta khép lại bằng kết luận: chính "biết" hay "không biết" 
 
 ## Khuôn chung của các điều ước mang cấu uế
 
-Sāriputta không dừng ở định nghĩa trừu tượng. Ngài kê ra một loạt **mong cầu cụ thể** mà một Tỷ-kheo có thể khởi lên, tất cả theo cùng một khuôn:
+Tôn giả Sāriputta không dừng ở định nghĩa trừu tượng. Ngài kê ra một loạt **mong cầu cụ thể** mà một Tỷ-kheo có thể khởi lên, tất cả theo cùng một khuôn:
 
 1. Tỷ-kheo **khởi lên một ý muốn** vị kỷ ("Mong rằng ta…", "Mong rằng các Tỷ-kheo chớ…");
 2. nhưng **sự việc xảy ra ngược lại** ý muốn ấy;
@@ -180,7 +180,7 @@ Các điều ước còn lại giữ nguyên khuôn ấy, chỉ đổi nội dun
 | 9 | Mong riêng mình được **cung kính, tôn trọng, lễ bái, cúng dường** bởi Tỷ-kheo — và Tỷ-kheo-ni, Nam cư sĩ, Nữ cư sĩ | Tỷ-kheo khác được cúng dường |
 | 10 | Mong riêng mình **nhận được vật dụng tối thắng**: y phục — rồi đồ ăn khất thực, sàng tọa, dược phẩm trị bệnh | Tỷ-kheo khác nhận được |
 
-Sau khi kê đủ, Sāriputta chốt lại — lặp lại định nghĩa ở trên, nay đã có nội dung đầy đủ và cụ thể:
+Sau khi kê đủ, Tôn giả Sāriputta chốt lại — lặp lại định nghĩa ở trên, nay đã có nội dung đầy đủ và cụ thể:
 
 <div class="kinh"><div class="kinh-head">Tổng kết: các pháp ấy là "cấu uế" - MN5 28</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘इमेसं खो एतं, आवुसो, पापकानं अकुसलानं इच्छावचरानं अधिवचनं, यदिदं अङ्गण’’न्ति।</p>
@@ -191,7 +191,7 @@ Sau khi kê đủ, Sāriputta chốt lại — lặp lại định nghĩa ở tr
 
 ## Hai ví dụ bát đồng: ẩn tu mà uế, ở làng mà sạch
 
-Sāriputta đưa ra một hệ quả thực tế, lật ngược cách nhìn thường tình về "người tu giỏi". Một Tỷ-kheo còn những mong cầu vị kỷ chưa dứt — *dù* sống trong rừng núi, khất thực từng nhà, mặc phấn tảo y thô xấu (tức giữ các hạnh khổ hạnh đáng kính) — vẫn **không được** các bạn đồng phạm hạnh cung kính, vì cái uế trong tâm vẫn bị thấy và nghe.
+Tôn giả Sāriputta đưa ra một hệ quả thực tế, lật ngược cách nhìn thường tình về "người tu giỏi". Một Tỷ-kheo còn những mong cầu vị kỷ chưa dứt — *dù* sống trong rừng núi, khất thực từng nhà, mặc phấn tảo y thô xấu (tức giữ các hạnh khổ hạnh đáng kính) — vẫn **không được** các bạn đồng phạm hạnh cung kính, vì cái uế trong tâm vẫn bị thấy và nghe.
 
 <div class="kinh"><div class="kinh-head">Còn cấu uế thì dù ẩn tu vẫn không được kính - MN5 29</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘यस्स कस्सचि, आवुसो, भिक्खुनो इमे पापका अकुसला इच्छावचरा अप्पहीना दिस्सन्ति चेव सूयन्ति च, किञ्‍चापि सो होति आरञ्‍ञिको पन्तसेनासनो पिण्डपातिको सपदानचारी पंसुकूलिको लूखचीवरधरो, अथ खो नं सब्रह्मचारी न चेव सक्‍करोन्ति न गरुं करोन्ति न मानेन्ति न पूजेन्ति।</p>
@@ -229,7 +229,7 @@ Ngược lại, một Tỷ-kheo đã **dứt** những mong cầu ấy — *dù*
 
 ## Ví dụ bánh xe của Mục-kiền-liên
 
-Nghe vậy, Mục-kiền-liên thưa rằng một ví dụ vừa khởi lên nơi mình, và Sāriputta mời Ngài nói.
+Nghe vậy, Tôn giả Mục-kiền-liên thưa rằng một ví dụ vừa khởi lên nơi mình, và Tôn giả Sāriputta mời Ngài nói.
 
 <div class="kinh"><div class="kinh-head">Mục-kiền-liên xin nêu ví dụ - MN5 31</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">एवं वुत्ते, आयस्मा महामोग्गल्‍लानो आयस्मन्तं सारिपुत्तं एतदवोच – ‘‘उपमा मं, आवुसो सारिपुत्त, पटिभाती’’ति। ‘‘पटिभातु तं, आवुसो मोग्गल्‍लाना’’ति।</p>
@@ -240,7 +240,7 @@ Nghe vậy, Mục-kiền-liên thưa rằng một ví dụ vừa khởi lên nơ
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn5/pli/ms" target="_blank" rel="noopener">mn5:31.1–31.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn5/vi/minh_chau" target="_blank" rel="noopener">mn5/vi/minh_chau</a>)</span>
 </div></div>
 
-Ví dụ: một thời Mục-kiền-liên ở thành [Vương Xá](/tra-cuu/rajagaha/) (Rājagaha), tại Giribbaja. Ngài thấy **Samīti**, con một người thợ xe, đang đẽo một vành xe; còn tà mạng ngoại đạo (<span class="deva" lang="pi-Deva">आजीवक</span> *ājīvaka*) **Paṇḍuputta**, vốn trước cũng là con nhà thợ xe, đứng bên cạnh. Trong tâm Paṇḍuputta khởi ý mong Samīti đẽo đi chỗ cong, chỗ méo, chỗ mắt gỗ nào của vành xe — và Samīti cứ đẽo đúng đúng từng chỗ như Paṇḍuputta nghĩ. Paṇḍuputta hoan hỷ thốt lên: "Hình như người này đang đẽo như là với tâm của anh ta, anh ta biết tâm ta vậy".
+Ví dụ: một thời Tôn giả Mục-kiền-liên ở thành [Vương Xá](/tra-cuu/rajagaha/) (Rājagaha), tại Giribbaja. Ngài thấy **Samīti**, con một người thợ xe, đang đẽo một vành xe; còn tà mạng ngoại đạo (<span class="deva" lang="pi-Deva">आजीवक</span> *ājīvaka*) **Paṇḍuputta**, vốn trước cũng là con nhà thợ xe, đứng bên cạnh. Trong tâm Paṇḍuputta khởi ý mong Samīti đẽo đi chỗ cong, chỗ méo, chỗ mắt gỗ nào của vành xe — và Samīti cứ đẽo đúng đúng từng chỗ như Paṇḍuputta nghĩ. Paṇḍuputta hoan hỷ thốt lên: "Hình như người này đang đẽo như là với tâm của anh ta, anh ta biết tâm ta vậy".
 
 <div class="kinh"><div class="kinh-head">Thợ xe Samīti đẽo vành xe đúng ý - MN5 31</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘एकमिदाहं, आवुसो, समयं राजगहे विहरामि गिरिब्बजे। अथ ख्वाहं, आवुसो, पुब्बण्हसमयं निवासेत्वा पत्तचीवरमादाय राजगहं पिण्डाय पाविसिं। तेन खो पन समयेन समीति यानकारपुत्तो रथस्स नेमिं तच्छति। तमेनं पण्डुपुत्तो आजीवको पुराणयानकारपुत्तो पच्‍चुपट्ठितो होति। अथ खो, आवुसो, पण्डुपुत्तस्स आजीवकस्स पुराणयानकारपुत्तस्स एवं चेतसो परिवितक्‍को उदपादि – ‘अहो वतायं समीति यानकारपुत्तो इमिस्सा नेमिया इमञ्‍च वङ्कं इमञ्‍च जिम्हं इमञ्‍च दोसं तच्छेय्य, एवायं नेमि अपगतवङ्का अपगतजिम्हा अपगतदोसा सुद्धा अस्स सारे पतिट्ठिता’ति। यथा यथा खो, आवुसो, पण्डुपुत्तस्स आजीवकस्स पुराणयानकारपुत्तस्स चेतसो परिवितक्‍को होति, तथा तथा समीति यानकारपुत्तो तस्सा नेमिया तञ्‍च वङ्कं तञ्‍च जिम्हं तञ्‍च दोसं तच्छति। अथ खो, आवुसो, पण्डुपुत्तो आजीवको पुराणयानकारपुत्तो अत्तमनो अत्तमनवाचं निच्छारेसि – ‘हदया हदयं मञ्‍ञे अञ्‍ञाय तच्छती’ति।</p>
@@ -251,7 +251,7 @@ Ví dụ: một thời Mục-kiền-liên ở thành [Vương Xá](/tra-cuu/raja
 
 ## Người không lòng tin và người có lòng tin
 
-Mục-kiền-liên áp ví dụ vào hai loại người xuất gia. Với những người **không có lòng tin**, xuất gia chỉ vì kế sinh nhai — gian ngụy, xảo trá, trạo cử, kiêu mạn, lắm lời, không hộ trì các căn, không tiết độ ăn uống, biếng nhác, lãng quên, tán loạn, liệt tuệ — thì pháp môn của Sāriputta "đẽo" đúng ngay tâm họ, như Samīti đẽo vành xe đúng ý Paṇḍuputta.
+Tôn giả Mục-kiền-liên áp ví dụ vào hai loại người xuất gia. Với những người **không có lòng tin**, xuất gia chỉ vì kế sinh nhai — gian ngụy, xảo trá, trạo cử, kiêu mạn, lắm lời, không hộ trì các căn, không tiết độ ăn uống, biếng nhác, lãng quên, tán loạn, liệt tuệ — thì pháp môn của Tôn giả Sāriputta "đẽo" đúng ngay tâm họ, như Samīti đẽo vành xe đúng ý Paṇḍuputta.
 
 <div class="kinh"><div class="kinh-head">Người không có lòng tin - MN5 32</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘एवमेव खो, आवुसो, ये ते पुग्गला अस्सद्धा, जीविकत्था न सद्धा अगारस्मा अनगारियं पब्बजिता, सठा मायाविनो केतबिनो उद्धता उन्‍नळा चपला मुखरा विकिण्णवाचा, इन्द्रियेसु अगुत्तद्वारा, भोजने अमत्तञ्‍ञुनो, जागरियं अननुयुत्ता, सामञ्‍ञे अनपेक्खवन्तो, सिक्खाय न तिब्बगारवा, बाहुलिका साथलिका, ओक्‍कमने पुब्बङ्गमा, पविवेके निक्खित्तधुरा, कुसीता हीनवीरिया मुट्ठस्सती असम्पजाना असमाहिता विब्भन्तचित्ता दुप्पञ्‍ञा एळमूगा, तेसं आयस्मा सारिपुत्तो इमिना धम्मपरियायेन हदया हदयं मञ्‍ञे अञ्‍ञाय तच्छति।</p>
@@ -269,7 +269,7 @@ Còn những **thiện nam tử có lòng tin** mà xuất gia — không gian n
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn5/pli/ms" target="_blank" rel="noopener">mn5:32.2–32.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn5/vi/minh_chau" target="_blank" rel="noopener">mn5/vi/minh_chau</a>)</span>
 </div></div>
 
-Mục-kiền-liên còn ví niềm hoan hỷ ấy với hình ảnh một người trẻ ưa trang sức, vừa gội đầu sạch, được tặng một vòng hoa sen xanh (hay vũ sanh hoa, thiện tư hoa) thì dùng hai tay nâng đặt lên đỉnh đầu — người có lòng tin đón nhận lời pháp trân trọng như thế.
+Tôn giả Mục-kiền-liên còn ví niềm hoan hỷ ấy với hình ảnh một người trẻ ưa trang sức, vừa gội đầu sạch, được tặng một vòng hoa sen xanh (hay vũ sanh hoa, thiện tư hoa) thì dùng hai tay nâng đặt lên đỉnh đầu — người có lòng tin đón nhận lời pháp trân trọng như thế.
 
 <div class="kinh"><div class="kinh-head">Ví dụ vòng hoa trên đỉnh đầu - MN5 33</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">सेय्यथापि, आवुसो, इत्थी वा पुरिसो वा दहरो युवा मण्डनकजातिको सीसंन्हातो उप्पलमालं वा वस्सिकमालं वा अतिमुत्तकमालं वा लभित्वा उभोहि हत्थेहि पटिग्गहेत्वा उत्तमङ्गे सिरस्मिं पतिट्ठपेय्य, एवमेव खो, आवुसो, ये ते कुलपुत्ता सद्धा अगारस्मा अनगारियं पब्बजिता, असठा अमायाविनो अकेतबिनो अनुद्धता अनुन्‍नळा अचपला अमुखरा अविकिण्णवाचा, इन्द्रियेसु गुत्तद्वारा, भोजने मत्तञ्‍ञुनो, जागरियं अनुयुत्ता, सामञ्‍ञे अपेक्खवन्तो, सिक्खाय तिब्बगारवा, न बाहुलिका न साथलिका, ओक्‍कमने निक्खित्तधुरा, पविवेके पुब्बङ्गमा, आरद्धवीरिया पहितत्ता उपट्ठितस्सती सम्पजाना समाहिता एकग्गचित्ता पञ्‍ञवन्तो अनेळमूगा, ते आयस्मतो सारिपुत्तस्स इमं धम्मपरियायं सुत्वा पिवन्ति मञ्‍ञे, घसन्ति मञ्‍ञे वचसा चेव मनसा च – ‘साधु वत, भो, सब्रह्मचारी अकुसला वुट्ठापेत्वा कुसले पतिट्ठापेती’ति।</p>
@@ -280,7 +280,7 @@ Mục-kiền-liên còn ví niềm hoan hỷ ấy với hình ảnh một ngư�
 
 ## Kết kinh
 
-Kinh khép lại không bằng lời hoan hỷ của hội chúng như thường lệ, mà bằng hình ảnh **hai bậc đại đệ tử cùng tùy hỷ** lời thiện thuyết của nhau — Sāriputta và Moggallāna, hai "đại long tượng" (<span class="deva" lang="pi-Deva">महानाग</span> *mahānāga*) trong Tăng-già.
+Kinh khép lại không bằng lời hoan hỷ của hội chúng như thường lệ, mà bằng hình ảnh **hai bậc đại đệ tử cùng tùy hỷ** lời thiện thuyết của nhau — Tôn giả Sāriputta và Tôn giả Moggallāna, hai "đại long tượng" (<span class="deva" lang="pi-Deva">महानाग</span> *mahānāga*) trong Tăng-già.
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MN5 33</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">इतिह ते उभो महानागा अञ्‍ञमञ्‍ञस्स सुभासितं समनुमोदिंसू’’ति। अनङ्गणसुत्तं निट्ठितं पञ्‍चमं।</p>

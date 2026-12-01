@@ -8,7 +8,7 @@ tags: ["trung a-hàm", "ma26", "cù-ni-sư", "gulissāni", "tỳ-kheo rừng nú
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma26-hero-v1.webp"
 heroAlt: "Tôn giả Xá-lợi-phất giảng cho các Tỳ-kheo trong giảng đường ở Trúc Lâm, nhân Tỳ-kheo Cù-ni-sư sống ở rừng — Kinh Cù-ni-sư, Trung A-hàm 26"
-source: "SuttaCentral — MA 26 瞿尼師經 (Taishō T26, tr. 454c–456a) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 26 瞿尼師經 (Taishō T26, tr. 454c–456a) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -29,7 +29,7 @@ Như [MN69](/blog/mn69-kinh-gulisani-goliyani/), đây **không phải** bài do
 <p class="viet">Một thời Phật trú tại thành Vương Xá, trong rừng Trúc Lâm, vườn Ca-lan-đa.</p>
 <p class="viet">Bấy giờ Tỳ-kheo Cù-ni-sư cũng trú tại thành Vương xá, là người sống trong rừng, cười đùa kiêu ngạo, tháo động, không chánh niệm như khỉ vượn. Tỳ-kheo Cù-ni-sư vì có chút việc nên đến thành Vương Xá.</p>
 <p class="viet">Bấy giờ Tôn giả Xá-lợi-phất cùng với chúng Tỳ-kheo sau giờ ăn trưa, vì có chút việc nên vân tập tại giảng đường. Tỳ-kheo Cù-ni-sư sau khi đã làm xong việc trong thành Vương Xá, đi đến giảng đường. Tôn giả Xá-lợi-phất từ đằng xa trong thấy Cù-ni-sư đi đến. Nhân Cù-ni-sư mà bảo các Tỳ-kheo rằng:</p>
-<span class="kinh-cite">MA 26 - T26 0454c26–0455a04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma26/vi/tue_sy" target="_blank" rel="noopener">ma26/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 26 - T26 0454c26–0455a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma26/vi/tue_sy" target="_blank" rel="noopener">ma26/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma26-giang-duong-v1.webp" alt="Minh hoạ: trong giảng đường ở rừng Trúc Lâm, Tôn giả Xá-lợi-phất ngồi giảng cho các Tỳ-kheo, một vị Tỳ-kheo sống ở rừng mang bình bát vừa đến bên cửa" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -49,7 +49,7 @@ Riêng **ba điều cuối** (điều 11–13) có thêm một vế: "*Vì sao t
 <p class="han">諸賢！無事比丘行於無事，當學敬重而隨順觀。諸賢！若無事比丘行於無事，多不敬重，不隨順觀者，則致比丘訶數詰責：『此賢無事，何為行無事？所以者何？此賢無事，行於無事，多不敬重，不隨順觀，若至眾中，亦致比丘訶數詰責。』是故，諸賢！無事比丘行於無事，當學敬重，令隨順觀。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Vô sự Tỳ-kheo hành ư vô sự, đương học kính trọng nhi tùy thuận quán. Chư Hiền! Nhược vô sự Tỳ-kheo hành ư vô sự, đa bất kính trọng, bất tùy thuận quán giả, tắc trí Tỳ-kheo ha số cật trách: ‘Thử hiền vô sự, hà vi hành vô sự? Sở dĩ giả hà? Thử hiền vô sự, hành ư vô sự, đa bất kính trọng, bất tùy thuận quán, nhược chí chúng trung, diệc trí Tỳ-kheo ha số cật trách.’ Thị cố, Chư Hiền! Vô sự Tỳ-kheo hành ư vô sự, đương học kính trọng, lệnh tùy thuận quán.</p>
 <p class="viet">Này Chư Hiền, thầy Tỳ-kheo vô sự, sống ở nơi vô sự, phải học sự kính trọng và biết tùy thuận quán sát. Này Chư Hiền, nếu Tỳ-kheo vô sự, sống ở nơi vô sự mà phần nhiều không kính trọng, không biết tùy thuận quán sát, vị ấy sẽ bị các Tỳ-kheo thường hay chỉ trích, cật vấn: ‘Vị Hiền giả này sống ở nơi vô sự mà làm gì? Vì sao thế? Vị Hiền giả này sống ở nơi vô sự nhưng phần nhiều lại không biết kính trọng, không biết tùy thuận quán sát’. Nếu đến ở trong đại chúng, vị ấy cũng bị các Tỳ-kheo thường hay chỉ trích, cật vấn. Do đó, này Chư Hiền, thầy Tỳ-kheo vô sự, sống ở nơi vô sự, nên học kính trọng và biết tùy thuận quán.</p>
-<span class="kinh-cite">MA 26 - T26 0455a04–a10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma26/vi/tue_sy" target="_blank" rel="noopener">ma26/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 26 - T26 0455a04–a10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma26/vi/tue_sy" target="_blank" rel="noopener">ma26/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 1. Kính trọng và tùy thuận quán sát
@@ -100,7 +100,7 @@ Riêng **ba điều cuối** (điều 11–13) có thêm một vế: "*Vì sao t
 <p class="han">諸賢！無事比丘行於無事，當學共論律、阿毘曇。何以故？諸賢！無事比丘行於無事時，或有來問律、阿毘曇。諸賢！若無事比丘行於無事，不知答律、阿毘曇者，則致比丘訶數詰責：『此賢無事，何為行無事？所以者何？此賢無事，行於無事，不知答律及阿毘曇，若至眾中，亦致比丘訶數詰責。』是故，諸賢！無事比丘行於無事，當學共論律、阿毘曇。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Vô sự Tỳ-kheo hành ư vô sự, đương học cộng luận luật, a Tỳ-đàm. Hà dĩ cố? Chư Hiền! Vô sự Tỳ-kheo hành ư vô sự thời, hoặc hữu lai vấn luật, a Tỳ-đàm. Chư Hiền! Nhược vô sự Tỳ-kheo hành ư vô sự, bất tri đáp luật, a Tỳ-đàm giả, tắc trí Tỳ-kheo ha số cật trách: ‘Thử hiền vô sự, hà vi hành vô sự? Sở dĩ giả hà? Thử hiền vô sự, hành ư vô sự, bất tri đáp luật cập a Tỳ-đàm, nhược chí chúng trung, diệc trí Tỳ-kheo ha số cật trách.’ Thị cố, Chư Hiền! Vô sự Tỳ-kheo hành ư vô sự, đương học cộng luận luật, a Tỳ-đàm.</p>
 <p class="viet">Này Chư Hiền, Tỳ-kheo vô sự, sống ở nơi vô sự, nên học thảo luận về Luật và A-tì-đàm. Vì sao thế. Này Chư Hiền, khi Tỳ-kheo vô sự sống ở nơi vô sự, hoặc có người đến hỏi về Luật và A-tì-đàm. Này Chư Hiền, nếu Tỳ-kheo vô sự sống ở nơi vô sự mà không biết trả lời về Luật và A-tì-đàm, thì làm cho các Tỳ-kheo khác thường chỉ trích cật vấn: ‘Vị Hiền giả này sống ở nơi vô sự mà làm gì? Vì sao thế? Vị Hiền giả vô sự này sống ở nơi vô sự nhưng không biết trả lời về Luật và A-tì-đàm’. Nếu đến ở giữa đại chúng cũng làm cho các Tỳ-kheo thường chỉ trích cật vấn. Do đó, này Chư Hiền, Tỳ-kheo vô sự sống ở nơi vô sự nên học thảo luận về Luật và A-tì-đàm.</p>
-<span class="kinh-cite">MA 26 - T26 0455c13–c21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma26/vi/tue_sy" target="_blank" rel="noopener">ma26/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 26 - T26 0455c13–c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma26/vi/tue_sy" target="_blank" rel="noopener">ma26/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 12. Thảo luận về tịch tĩnh giải thoát, ly sắc đến vô sắc định
@@ -139,7 +139,7 @@ Khi Tôn giả Xá-lợi-phất nói xong, [Tôn giả Đại Mục-kiền-liên
 <p class="han">是時，尊者大目揵連亦在眾中，尊者大目乾連白曰：「尊者舍梨子！但無事比丘行於無事，應學如是法，非謂人間比丘耶？」尊者舍梨子答曰：「尊者大目乾連！無事比丘行於無事，尚學如是法，况復人間比丘耶？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị thời, tôn giả đại Mục-kiền-liên diệc tại chúng trung, tôn giả đại mục can liên bạch viết: “Tôn giả Xá-lê Tử! Đãn vô sự Tỳ-kheo hành ư vô sự, ưng học như thị pháp, phi vị nhân gian Tỳ-kheo da?” Tôn giả Xá-lê Tử đáp viết: “Tôn giả đại mục can liên! Vô sự Tỳ-kheo hành ư vô sự, thượng học như thị pháp, huống phục nhân gian Tỳ-kheo da?</p>
 <p class="viet">Lúc ấy, Tôn giả Đại Mục-kiền-liên cũng hiện diện trong đại chúng. Tôn giả Đại Mục-kiền-liên thưa rằng:<br>“Thưa Tôn giả Xá-lợi-phất, chỉ những Tỳ-kheo vô sự sống ở nơi vô sự mới nên học những pháp như vậy, chứ không phải là những Tỳ-kheo ở giữa người đời sao?”<br>Tôn giả Xá-lợi-phất trả lời rằng:<br>“Tôn giả Đại Mục-kiền-liên, Tỳ-kheo vô sự sống ở nơi vô sự còn nên học những pháp như vậy huống gì là Tỳ-kheo sống giữa nhân gian?</p>
-<span class="kinh-cite">MA 26 - T26 0456a10–a15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma26/vi/tue_sy" target="_blank" rel="noopener">ma26/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 26 - T26 0456a10–a15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma26/vi/tue_sy" target="_blank" rel="noopener">ma26/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -153,7 +153,7 @@ Hai vị Tôn giả cùng khen tán lẫn nhau, tán thán "Lành thay!", rồi 
 <p class="han">敬重、無調笑不畜生論、慠護根、食知足精進、正念智知時、亦善坐論律阿毘曇及說息解脫漏盡通亦然</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Kính trọng, vô điều tiếu bất súc sinh luận, ngạo hộ căn, thực tri túc tinh tiến, chính niệm trí tri thời, diệc thiện tọa luận luật a Tỳ-đàm cập thuyết tức giải thoát lậu tận thông diệc nhiên</p>
 <p class="viet">Kính trọng, không cười cợt,<br>Không phiếm luận, kiêu ngạo,<br>Hộ căn, ăn biết đủ,<br>Tinh tấn, chánh niệm, trí,<br>Biết thời, ngồi đúng chỗ,<br>Thảo luận Luật, Tỳ-đàm,<br>Và tịch tĩnh giải thoát,<br>Lậu tận thông cũng vậy.</p>
-<span class="kinh-cite">MA 26 - T26 0456a15–a20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma26/vi/tue_sy" target="_blank" rel="noopener">ma26/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 26 - T26 0456a15–a20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma26/vi/tue_sy" target="_blank" rel="noopener">ma26/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -193,7 +193,7 @@ Các pháp mà bản Pāḷi có nhưng bản Hán không tách thành mục ri�
 - **Nhân vật:** [Tôn giả Xá-lợi-phất (Sāriputta)](/tra-cuu/sariputta/) · [Tôn giả Mục-kiền-liên (Mahāmoggallāna)](/tra-cuu/moggallana/) · [Đức Phật](/tra-cuu/duc-phat/)
 - **Địa danh:** [Vương Xá (Rājagaha)](/tra-cuu/rajagaha/) · [Trúc Lâm (Veḷuvana)](/tra-cuu/veluvana/)
 - **Thuật ngữ:** [Chánh niệm](/tra-cuu/chanh-niem/) · [Pháp thượng nhân](/tra-cuu/thuong-nhan-phap/) · [A-la-hán](/tra-cuu/a-la-han/) · [Tam Bảo](/tra-cuu/tam-bao/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 
 <!-- coverage: ¶1-3=Bối cảnh (khối Mở đầu: Vương Xá/Trúc Lâm, Cù-ni-sư tâm như khỉ vượn, Xá-lợi-phất nhân đó dạy), ¶4=Khuôn chung (trích khung mẫu điều 1 kính trọng) + Điều 1, ¶5=Điều 2 không cười giỡn, ¶6=Điều 3 không nói đề tài súc sanh, ¶7=Điều 4 không kiêu ngạo ít nói, ¶8=Điều 5 thủ hộ các căn, ¶9=Điều 6 biết đủ ăn uống, ¶10=Điều 7 tinh tấn, ¶11=Điều 8 chánh niệm chánh trí, ¶12=Điều 9 biết thời, ¶13=Điều 10 biết ngồi đúng chỗ, ¶14=Điều 11 Luật và A-tì-đàm (trích biến thể có người đến hỏi), ¶15=Điều 12 tịch tĩnh giải thoát ly sắc đến vô sắc, ¶16=Điều 13 lậu tận trí thông, ¶17-19=Lời Mục-kiền-liên hỏi + Xá-lợi-phất đáp, ¶20=Kết kinh (tán thán, đứng dậy đi) + bài kệ tóm tắt mười ba điều -->
 
@@ -206,7 +206,7 @@ Các pháp mà bản Pāḷi có nhưng bản Hán không tách thành mục ri�
 ## Nguồn tham khảo
 
 - Hán — Trung A-hàm 26, Taishō T26 (CBETA): [suttacentral.net/ma26/lzh/taisho](https://suttacentral.net/ma26/lzh/taisho)
-- Việt — Tuệ Sỹ dịch: [suttacentral.net/ma26/vi/tue_sy](https://suttacentral.net/ma26/vi/tue_sy)
+- Việt — HT. Thích Tuệ Sỹ dịch: [suttacentral.net/ma26/vi/tue_sy](https://suttacentral.net/ma26/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma26](https://suttacentral.net/ma26) (API parallels, tra ngày 01/11/2026)
 - Bản Pāḷi tương đương: [MN69 - Kinh Gulisāni (Goliyāni Sutta)](/blog/mn69-kinh-gulisani-goliyani/) · [suttacentral.net/mn69](https://suttacentral.net/mn69)
 - Chú Giải Trung Bộ Kinh, bản Việt — [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bài này **không** trích nội dung Chú giải; Chú giải của bản Hán Trung A-hàm **chưa đối chiếu**).

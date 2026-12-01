@@ -1,7 +1,7 @@
 ---
 title: "Kinh A-di-đà (T366) - Bài 1: Cõi Cực Lạc và danh hiệu A-di-đà"
 seoTitle: "Kinh A-di-đà - Bài 1: Cõi Cực Lạc và danh hiệu A-di-đà"
-description: "Phần đầu Kinh A-di-đà (Cưu-ma-la-thập dịch): cõi Cực Lạc với ao bảy báu, chim nói pháp, và vì sao Đức Phật ấy hiệu A-di-đà. Hán CBETA, bản HT. Trí Tịnh."
+description: "Phần đầu Kinh A-di-đà (Ngài Cưu-ma-la-thập dịch): cõi Cực Lạc với ao bảy báu, chim nói pháp, và vì sao Đức Phật ấy hiệu A-di-đà. Hán CBETA, bản HT. Trí Tịnh."
 pubDate: 2026-11-26T04:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "a-di-đà", "tịnh độ", "cực lạc", "t366",
 work: "Phật Thuyết A-di-đà Kinh (佛說阿彌陀經)"
 heroImage: "/images/posts/dai-thua-a-di-da-01-hero-v3.webp"
 heroAlt: "Kinh A-di-đà bài 1 — chữ Hán 阿彌陀經, nhãn Đại Thừa"
-source: "CBETA, T12, no. 366 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
+source: "CBETA, T12, no. 366 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 ---
 
@@ -25,9 +25,9 @@ Một điểm đặc biệt: hầu hết kinh được nói ra vì có người 
 
 ## Thính chúng
 
-Kinh mở bằng danh sách đại chúng ở vườn Kỳ thụ Cấp Cô Độc, nước [Xá-vệ](/tra-cuu/savatthi/): một nghìn hai trăm năm mươi vị đại Tỳ-kheo — đều là A-la-hán — với những tên quen thuộc trong kinh Pāḷi như Xá-lợi-phất (Sāriputta), Mục-kiền-liên (Moggallāna), Ma-ha Ca-diếp (Mahākassapa), A-nan-đà (Ānanda), La-hầu-la (Rāhula), A-nậu-lâu-đà (Anuruddha); cùng các Bồ-tát Văn-thù-sư-lợi, A-dật-đa (Di-lặc), và chư thiên do Thích-đề-hoàn-nhân (Đế Thích) dẫn đầu.
+Kinh mở bằng danh sách đại chúng ở vườn Kỳ thụ Cấp Cô Độc, nước [Xá-vệ](/tra-cuu/savatthi/): một nghìn hai trăm năm mươi vị đại Tỳ-kheo — đều là A-la-hán — với những tên quen thuộc trong kinh Pāḷi như Tôn giả Xá-lợi-phất (Sāriputta), Tôn giả Mục-kiền-liên (Moggallāna), Ma-ha Ca-diếp (Mahākassapa), A-nan-đà (Ānanda), La-hầu-la (Rāhula), A-nậu-lâu-đà (Anuruddha); cùng các Bồ-tát Văn-thù-sư-lợi, A-dật-đa (Di-lặc), và chư thiên do Thích-đề-hoàn-nhân (Đế Thích) dẫn đầu.
 
-Người được Phật gọi tên suốt kinh là **Xá-lợi-phất**, vị đệ tử đệ nhất trí tuệ. Có cách hiểu cho rằng: một pháp môn tưởng như đơn giản — niệm danh hiệu Phật — lại được nói cho người trí tuệ bậc nhất, để người nghe đừng xem thường nó.
+Người được Phật gọi tên suốt kinh là **Tôn giả Xá-lợi-phất**, vị đệ tử đệ nhất trí tuệ. Có cách hiểu cho rằng: một pháp môn tưởng như đơn giản — niệm danh hiệu Phật — lại được nói cho người trí tuệ bậc nhất, để người nghe đừng xem thường nó.
 
 ## Thế giới tên là Cực Lạc
 
@@ -129,15 +129,15 @@ Truyền thống Tịnh độ tin Cực Lạc là một cõi do nguyện lực P
 
 ## Tra cứu trong bài
 
-- [Xá-lợi-phất (Sāriputta)](/tra-cuu/sariputta/)
+- [Tôn giả Xá-lợi-phất (Sāriputta)](/tra-cuu/sariputta/)
 - [Xá-vệ (Sāvatthī)](/tra-cuu/savatthi/)
 - [Kỳ Viên (Jetavana)](/tra-cuu/ky-vien/)
 - [Bồ-tát](/tra-cuu/bo-tat/)
 - [A-la-hán](/tra-cuu/a-la-han/)
 - [Đại Thừa](/tra-cuu/dai-thua/)
-- [Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
+- [Ngài Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
 
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T12, no. 366, 佛說阿彌陀經, 姚秦 鳩摩羅什譯, p. 346b28–347b09 — <a href="https://cbetaonline.dila.edu.tw/zh/T0366_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0366_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
-- **Bản Việt:** HT. Thích Trí Tịnh dịch, "Kinh A Di Đà" (Hán dịch: Cưu-ma-la-thập; Việt dịch: HT. Thích Trí Tịnh) — trích từ <a href="https://gdptvietnam.org/kinh-a-di-da.gdpt" target="_blank" rel="noopener">gdptvietnam.org</a>; cùng bản, cùng tên dịch giả tại <a href="https://lienhoatinhvien.vn/kinh-a-di-da-nghia-dich-nghia-thich-tri-tinh/" target="_blank" rel="noopener">Liên Hoa Tịnh Viện</a>. Chính tả giữ theo nguồn.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch, "Kinh A Di Đà" (Hán dịch: Ngài Cưu-ma-la-thập; Việt dịch: HT. Thích Trí Tịnh) — trích từ <a href="https://gdptvietnam.org/kinh-a-di-da.gdpt" target="_blank" rel="noopener">gdptvietnam.org</a>; cùng bản, cùng tên dịch giả tại <a href="https://lienhoatinhvien.vn/kinh-a-di-da-nghia-dich-nghia-thich-tri-tinh/" target="_blank" rel="noopener">Liên Hoa Tịnh Viện</a>. Chính tả giữ theo nguồn.

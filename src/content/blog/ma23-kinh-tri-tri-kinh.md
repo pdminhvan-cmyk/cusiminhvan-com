@@ -1,6 +1,6 @@
 ---
 title: "MA23 - Kinh Trí (Trung A-hàm 23, tương đương SN12.32)"
-seoTitle: "MA23 - Kinh Trí: Xá-lợi-phất đáp về trí giải thoát"
+seoTitle: "MA23 - Kinh Trí: Tôn giả Xá-lợi-phất đáp về trí giải thoát"
 description: "Đức Phật hỏi Xá-lợi-phất: biết thế nào, thấy thế nào mà tự nói đã chứng trí? Xá-lợi-phất đáp ngược theo duyên khởi từ sinh, hữu, thọ đến ái. Kinh Trí, MA23."
 pubDate: 2026-11-30T21:32:00-06:00
 category: "kinh-dien"
@@ -14,7 +14,7 @@ faq:
   - { q: "Xá-lợi-phất trả lời theo thứ tự nào?", a: "Theo bản Hán: sinh do hữu, hữu do thọ (取, chấp thủ), thọ do ái; ái là ham muốn đắm trước trong ba giác (lạc, khổ, không khổ không lạc). Thấy ba giác là vô thường, là khổ thì không còn ham muốn đắm trước." }
   - { q: "MA23 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA23 tương đương đầy đủ với SN12.32 (Kaḷāra Sutta, Tương Ưng Nhân Duyên). Không có kinh Trung Bộ tương đương." }
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma23/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 5. Bài chỉ trích từng đoạn, có ghi trang." }
-source: "CBETA T26 (Trung A-hàm), quyển 5, kinh số 23 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu SN12.32 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 5, kinh số 23 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu SN12.32 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Nghiệp tương ứng (MA11-20): bắt đầu từ [MA1
 
 Đức Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Tỳ-kheo Mâu-lợi-phá-quần-nậu (<span class="han">牟利破群㝹</span> <span class="hanviet-inline">(mâu lợi phá quần (chưa rõ âm Hán Việt))</span>) xả giới bỏ đạo. Tỳ-kheo Hắc Xỉ (<span class="han">黑齒</span> <span class="hanviet-inline">(hắc xỉ)</span>) đem tin đến Xá-lợi-phất. Cuối kinh bản Hán ghi <span class="han">智經第三竟</span> <span class="hanviet-inline">(trí kinh đệ tam cánh)</span>, một nghìn một trăm sáu mươi chín chữ.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Câu hỏi của Hắc Xỉ
 
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">“Tôn giả Xá-lợi-phất đối với những việc trong tương lai thì như thế nào?”</p>
 <p class="viet">Tôn giả Xá-lợi-phất trả lời rằng:</p>
 <p class="viet">“Tôi đối với những việc trong tương lai thì cũng không có gì do dự”.</p>
-<span class="kinh-cite">MA 23 - T26 0451a07–a13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma23/vi/tue_sy" target="_blank" rel="noopener">ma23/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
+<span class="kinh-cite">MA 23 - T26 0451a07–a13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma23/vi/tue_sy" target="_blank" rel="noopener">ma23/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
 </div></div>
 
 Hắc Xỉ đi báo Phật rằng Xá-lợi-phất tự nói đã chứng trí, <span class="han">生已盡，梵行已立</span> <span class="hanviet-inline">(sinh dĩ tận, phạm hạnh (hành, hàng, hạng) dĩ lập)</span>. Đức Phật cho gọi Xá-lợi-phất đến. Lời đáp đầu tiên của Xá-lợi-phất rất lạ:
@@ -66,7 +66,7 @@ Hắc Xỉ đi báo Phật rằng Xá-lợi-phất tự nói đã chứng trí, 
 <p class="han">尊者舍梨子白曰：「世尊！不以此文，不以此句，我但說義。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả xá lê tử bạch viết: “Thế Tôn! Bất dĩ thử văn, bất dĩ thử cú, ngã đãn thuyết (duyệt, thuế) nghĩa. ”</p>
 <p class="viet">“Bạch Thế Tôn, không phải với lời văn ấy, không phải đi với câu ấy mà con nói về nghĩa ấy”.</p>
-<span class="kinh-cite">MA 23 - T26 0451a23–a24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma23/vi/tue_sy" target="_blank" rel="noopener">ma23/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
+<span class="kinh-cite">MA 23 - T26 0451a23–a24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma23/vi/tue_sy" target="_blank" rel="noopener">ma23/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
 </div></div>
 
 ## Chuỗi hỏi đáp
@@ -85,14 +85,14 @@ Hắc Xỉ đi báo Phật rằng Xá-lợi-phất tự nói đã chứng trí, 
 <p class="han">諸賢！謂有三覺，樂覺、苦覺、不苦不樂覺，於中樂欲著者，是謂為愛。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư hiền! Vị hữu tam giác (giáo), lạc (nhạc, nhạo) giác, khổ giác, bất khổ bất lạc giác, ư trung (trúng) lạc dục trước (trứ) giả, thị vị vi (vy, vị) ái.</p>
 <p class="viet">‘Này Chư Hiền, có ba cảm thọ: cảm thọ lạc, cảm thọ khổ, cảm thọ không lạc không khổ. Ở trong đó mà ham muốn, đắm trước, đó gọi là ái’.</p>
-<span class="kinh-cite">MA 23 - T26 0451c15–c16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma23/vi/tue_sy" target="_blank" rel="noopener">ma23/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
+<span class="kinh-cite">MA 23 - T26 0451c15–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma23/vi/tue_sy" target="_blank" rel="noopener">ma23/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thấy ba giác là khổ - MA 23</div><div class="kinh-body">
 <p class="han">諸賢！謂此三覺無常法、苦法、滅法，無常法即是苦，見苦已，便於三覺無樂欲著。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư hiền! Vị thử tam giác (giáo) vô thường pháp, khổ pháp, diệt pháp, vô thường pháp tức thị khổ, kiến (hiện) khổ dĩ, tiện ư tam giác vô lạc (nhạc, nhạo) dục trước (trứ).</p>
 <p class="viet">‘Này Chư Hiền, ba thọ này là pháp vô thường pháp khổ, pháp diệt. Pháp vô thường tức là khổ; thấy khổ rồi liền không còn ham muốn, đắm trước đối với ba thọ’.</p>
-<span class="kinh-cite">MA 23 - T26 0451c25–c27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma23/vi/tue_sy" target="_blank" rel="noopener">ma23/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
+<span class="kinh-cite">MA 23 - T26 0451c25–c27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma23/vi/tue_sy" target="_blank" rel="noopener">ma23/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
 </div></div>
 
 Đức Phật thêm một lời đáp gọn hơn:
@@ -101,7 +101,7 @@ Hắc Xỉ đi báo Phật rằng Xá-lợi-phất tự nói đã chứng trí, 
 <p class="han">舍梨子！此說復有義，可得略答。舍梨子！復有何義，此說可得略答？所覺所為，即皆是苦。舍梨子！是謂復有義，此說可得略答。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Xá lê tử! Thử thuyết (duyệt, thuế) phục (phúc) hữu nghĩa, khả đắc lược đáp. Xá lê tử! Phục hữu hà nghĩa, thử thuyết khả đắc lược đáp? Sở giác (giáo) sở vi (vy, vị), tức giai thị khổ. Xá lê tử! Thị vị phục hữu nghĩa, thử thuyết khả đắc lược đáp. ”</p>
 <p class="viet">“Này Xá-lợi-phất, lời nói này còn có ý nghĩa nữa để lời nói ấy có thể trả lời vắn tắt. Này Xá-lợi-phất, những gì được cảm thọ, những gì được tạo tác, thảy đều là khổ. Này Xá-lợi-phất, đó gọi là còn một ý nghĩa nữa để lời nói ấy có thể được trả lời vắn tắt”.</p>
-<span class="kinh-cite">MA 23 - T26 0452a02–a04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma23/vi/tue_sy" target="_blank" rel="noopener">ma23/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
+<span class="kinh-cite">MA 23 - T26 0452a02–a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma23/vi/tue_sy" target="_blank" rel="noopener">ma23/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
 </div></div>
 
 ## Tiếng rống sư tử và kết kinh
@@ -115,12 +115,12 @@ Hắc Xỉ đi báo Phật rằng Xá-lợi-phất tự nói đã chứng trí, 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) như thị. Tôn giả xá lê tử cập chư Tỳ-kheo, văn Phật sở thuyết, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>
 <p class="viet">Vì sao thế? Này Hắc Xỉ, Tỳ-kheo Xá-lợi-phất đã thấu đạt sâu xa về pháp giới vậy”.</p>
 <p class="viet">Phật thuyết như vậy, Tôn giả Xá-lợi-phất và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 23 - T26 0452b18–b20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma23/vi/tue_sy" target="_blank" rel="noopener">ma23/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
+<span class="kinh-cite">MA 23 - T26 0452b18–b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma23/vi/tue_sy" target="_blank" rel="noopener">ma23/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
 </div></div>
 
 ## Giải thích
 
-**1. Nói nghĩa, không nói chữ.** Xá-lợi-phất không chối, cũng không nhận đúng nguyên câu Hắc Xỉ kể. Ông chỉ nói mình nói về nghĩa. Đức Phật đáp: người thiện nam tùy phương tiện mà nói, đã chứng trí thì nói chứng trí. Rồi Ngài thử bằng câu hỏi, không bằng lời khai.
+**1. Nói nghĩa, không nói chữ.** Tôn giả Xá-lợi-phất không chối, cũng không nhận đúng nguyên câu Hắc Xỉ kể. Ông chỉ nói mình nói về nghĩa. Đức Phật đáp: người thiện nam tùy phương tiện mà nói, đã chứng trí thì nói chứng trí. Rồi Ngài thử bằng câu hỏi, không bằng lời khai.
 
 **2. Chữ 受 trong chuỗi duyên khởi.** Bản Hán viết <span class="han">有者因受</span> <span class="hanviet-inline">(hữu giả nhân thọ)</span>: ở đây 受 ứng với thủ (chấp thủ), không phải thọ. Bản Việt Tuệ Sỹ dịch là "thủ". Còn cảm thọ thì bản Hán dùng chữ 覺 trong <span class="han">三覺</span> <span class="hanviet-inline">(tam giác (giáo))</span>.
 
@@ -142,9 +142,9 @@ Hắc Xỉ đi báo Phật rằng Xá-lợi-phất tự nói đã chứng trí, 
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Xá-lợi-phất](/tra-cuu/sariputta/)
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/)
 - **Thuật ngữ:** [Duyên khởi](/tra-cuu/duyen-khoi/) · [Mười hai nhân duyên](/tra-cuu/thap-nhi-nhan-duyen/) · [Sinh](/tra-cuu/sanh-jati/) · [Hữu](/tra-cuu/huu-bhava/) · [Thủ](/tra-cuu/thu-upadana/) · [Ái](/tra-cuu/ai-tanha/) · [Thọ](/tra-cuu/tho-vedana/) · [Sư tử hống](/tra-cuu/su-tu-hong/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-3=bối cảnh (tóm), ¶4-11=Hắc Xỉ hỏi (trích), ¶12-18=báo Phật, gọi đến (tóm), ¶19-20=không theo văn (trích), ¶21-48=chuỗi hỏi đáp (bảng + trích hai câu ái, ba giác), ¶49-50=đáp vắn tắt (trích), ¶51-55=bội xả, kết (tóm), ¶56-58=sư tử hống (tóm), ¶59-60=kết (trích) -->
@@ -154,7 +154,7 @@ Hắc Xỉ đi báo Phật rằng Xá-lợi-phất tự nói đã chứng trí, 
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 5, kinh số 23: [CBETA T0026_005](https://cbetaonline.dila.edu.tw/zh/T0026_005)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma23/vi/tue_sy](https://suttacentral.net/ma23/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma23/vi/tue_sy](https://suttacentral.net/ma23/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma23](https://suttacentral.net/ma23)
 - Pāḷi tương đương: SN12.32, [suttacentral.net/sn12.32](https://suttacentral.net/sn12.32)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

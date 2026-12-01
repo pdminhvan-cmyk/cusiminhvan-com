@@ -13,7 +13,7 @@ faq:
   - { q: "Câu tam giới duy tâm trong Khởi tín luận nói gì?", a: "Luận nói ba cõi hư ngụy chỉ do tâm tạo, lìa tâm thì không có cảnh giới sáu trần; mọi pháp như bóng trong gương, tâm sinh thì các pháp sinh, tâm diệt thì các pháp diệt." }
   - { q: "Nếu tâm diệt thì làm sao còn tương tục?", a: "Luận trả lời: cái diệt chỉ là tướng của tâm, không phải thể của tâm. Như gió nương nước mà có tướng động; gió dừng thì động diệt, nước không diệt. Vô minh diệt thì tướng tâm diệt theo, tâm trí không diệt." }
   - { q: "Huân tập trong Khởi tín luận là gì?", a: "Huân tập như xông hương vào áo: áo vốn không thơm, xông lâu thì có mùi. Vô minh xông vào chân như nên có tướng nhiễm; chân như xông vào vô minh nên có dụng tịnh. Nhờ vậy cả đường mê lẫn đường tu đều không dứt." }
-source: "CBETA, T32, no. 1666 (Mã Minh tạo, Chân Đế dịch) · Việt: Chân Hiền Tâm dịch và giải (thientruclam.info); đoạn huân tập: bản dịch của trang"
+source: "CBETA, T32, no. 1666 (Bồ-tát Mã Minh tạo, Ngài Chân Đế dịch) · Việt: Chân Hiền Tâm dịch và giải (thientruclam.info); đoạn huân tập: bản dịch của trang"
 draft: false
 ---
 
@@ -21,7 +21,7 @@ draft: false
 
 ## Bối cảnh
 
-Đây là bài 4/6 của loạt Đại thừa khởi tín luận (T1666, Chân Đế dịch). Sau giác và bất giác ở [bài 3](/blog/dai-thua-khoi-tin-luan-3-a-le-da-giac-bat-giac/), luận giải thích *nhân duyên sinh diệt*: tâm, ý, ý thức chuyển ra sao, và vì sao vẫn có thể quay về. Ba khối đầu dùng bản **Chân Hiền Tâm dịch và giải** (thientruclam.info). Trang chưa tìm được bản Việt trực tuyến của Chân Hiền Tâm cho đoạn huân tập, nên hai khối cuối là **bản dịch của trang**, dịch từ chữ Hán CBETA.
+Đây là bài 4/6 của loạt Đại thừa khởi tín luận (T1666, Ngài Chân Đế dịch). Sau giác và bất giác ở [bài 3](/blog/dai-thua-khoi-tin-luan-3-a-le-da-giac-bat-giac/), luận giải thích *nhân duyên sinh diệt*: tâm, ý, ý thức chuyển ra sao, và vì sao vẫn có thể quay về. Ba khối đầu dùng bản **Chân Hiền Tâm dịch và giải** (thientruclam.info). Trang chưa tìm được bản Việt trực tuyến của Chân Hiền Tâm cho đoạn huân tập, nên hai khối cuối là **bản dịch của trang**, dịch từ chữ Hán CBETA.
 
 ## Tâm, ý và năm tên của ý
 

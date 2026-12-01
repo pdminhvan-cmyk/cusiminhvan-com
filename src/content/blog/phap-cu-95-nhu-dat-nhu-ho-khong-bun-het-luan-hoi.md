@@ -1,6 +1,6 @@
 ---
 title: "Như đất, như hồ không bùn — hết luân hồi (Pháp Cú 95)"
-description: "Pháp Cú 95 và Xá-lợi-phất bị vu oan đánh người: tâm Ngài không gợn sân, như đất nhận cả sạch lẫn dơ, như hồ lặng không bùn."
+description: "Pháp Cú 95 và Tôn giả Xá-lợi-phất bị vu oan đánh người: tâm Ngài không gợn sân, như đất nhận cả sạch lẫn dơ, như hồ lặng không bùn."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"
@@ -17,13 +17,13 @@ draft: false
 
 Cuối một mùa an cư, [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) sửa soạn lên đường, đảnh lễ Đức Phật rồi từ giã chúng Tăng. Nhiều Tỳ-kheo đến chào; Ngài gọi tên từng người quen biết mà đáp lễ. Trong số đông ấy có một vị cũng thầm mong được Trưởng lão gọi đến tên mình — nhưng giữa rừng người, Ngài không để ý tới ông. Chút chờ đợi hụt hẫng ấy đủ để lòng ông dấy lên niềm ghét. Rồi khi Trưởng lão đi ngang, viền y của Ngài vô tình chạm phải ông, và cái chạm nhẹ đó làm niềm oán bùng lớn.
 
-Trưởng lão vừa ra khỏi cổng tinh xá, vị ấy liền đến bạch Đức Phật một lời nặng: rằng Xá-lợi-phất cậy mình là Đại đệ tử nên đã đánh ông một cú gần sút lỗ tai, rồi thản nhiên bỏ đi khất thực chẳng một lời xin lỗi. Đức Phật cho gọi Trưởng lão trở lại. Tôn giả Mục-kiền-liên và [A-nan](/tra-cuu/ananda/) biết rõ sự tình, đoán Xá-lợi-phất sắp "rống tiếng rống sư tử", nên tập họp đông đảo chúng Tăng lại để cùng nghe.
+Trưởng lão vừa ra khỏi cổng tinh xá, vị ấy liền đến bạch Đức Phật một lời nặng: rằng Tôn giả Xá-lợi-phất cậy mình là Đại đệ tử nên đã đánh ông một cú gần sút lỗ tai, rồi thản nhiên bỏ đi khất thực chẳng một lời xin lỗi. Đức Phật cho gọi Trưởng lão trở lại. Tôn giả Mục-kiền-liên và [Tôn giả A-nan](/tra-cuu/ananda/) biết rõ sự tình, đoán Tôn giả Xá-lợi-phất sắp "rống tiếng rống sư tử", nên tập họp đông đảo chúng Tăng lại để cùng nghe.
 
 Khi Đức Phật hỏi, Trưởng lão không một lời biện bạch "con không hề đánh". Ngài chỉ thưa: nếu một người chưa an trú nơi thân, người ấy mới có thể làm tổn thương bạn đồng tu rồi bỏ đi không hối. Rồi Ngài kể tâm mình bằng một loạt ví dụ: tâm con như **mặt đất** — người ta ném lên đất vật sạch lẫn vật nhơ, đất chẳng vì thế mà mừng hay giận; như con bò bị cưa sừng, như gã cùng đinh khiêm hạ, như nước, như lửa, như gió, như tấm giẻ lau chùi; thân này con xem như cục thịt mỡ, chịu mọi đè nén mà không chống cự.
 
 Tương truyền, khi Trưởng lão lần lượt phô bày chín lối ví von ấy, đại địa rúng động chín lần cho tới tận mé biển. Nghe Ngài tự sánh mình với tấm giẻ, với kẻ cùng đinh, với cục thịt mỡ, những Tỳ-kheo chưa chứng Sơ quả không cầm được nước mắt, còn các bậc A-la-hán thì tràn ngập pháp hỷ. Vị Tỳ-kheo vu oan nghe xong thì ăn năn tột độ, phủ phục dưới chân Đức Phật nhận tội cáo gian. Đức Phật khuyên Trưởng lão nhận lời sám hối cho ông — để đầu kẻ ấy khỏi vỡ làm bảy mảnh. Trưởng lão cúi mình, chắp tay xin tha thứ cho vị kia, đồng thời xin vị kia cũng tha nếu mình có điều chi khiến ông phiền.
 
-Chúng Tăng tán thán lòng độ lượng hiếm có. Đức Phật nghe vậy liền dạy: không thể có sân hận hay thù ghét nơi một người như Xá-lợi-phất — tâm ông giống như đại địa, như ngưỡng cửa vững chãi, như hồ nước lặng trong. Rồi Ngài nói bài kệ.
+Chúng Tăng tán thán lòng độ lượng hiếm có. Đức Phật nghe vậy liền dạy: không thể có sân hận hay thù ghét nơi một người như Tôn giả Xá-lợi-phất — tâm ông giống như đại địa, như ngưỡng cửa vững chãi, như hồ nước lặng trong. Rồi Ngài nói bài kệ.
 
 *(Tích truyện tóm lược theo Chú giải Pháp Cú — Dhammapada-aṭṭhakathā, chuyện "Trưởng lão Xá-lợi-phất bị cáo gian"; không trích nguyên văn.)*
 

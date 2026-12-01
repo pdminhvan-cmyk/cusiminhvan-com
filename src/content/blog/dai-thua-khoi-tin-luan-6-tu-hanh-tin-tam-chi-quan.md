@@ -14,7 +14,7 @@ faq:
   - { q: "Năm môn tu hành để thành tựu tín tâm là gì?", a: "Thí, giới, nhẫn, tấn và chỉ quán. Đây là sáu ba-la-mật trong đó thiền định và trí tuệ được gộp thành một môn chỉ quán." }
   - { q: "Vì sao luận khuyên tu cả chỉ lẫn quán?", a: "Chỉ tu chỉ thì tâm dễ chìm, sinh lười biếng, không ưa việc lành, xa đại bi; nên cần tu quán. Chỉ đối trị sự dính mắc thế gian của phàm phu, quán đối trị tâm hẹp thiếu đại bi của Nhị thừa; hai môn nương nhau mà thành." }
   - { q: "Khởi tín luận nói gì về niệm Phật A-di-đà?", a: "Với người mới học sợ tín tâm khó thành, luận nêu phương tiện chuyên niệm Phật A-di-đà, hồi hướng thiện căn nguyện sinh về cõi Cực Lạc, thường thấy Phật nên không thối lui." }
-source: "CBETA, T32, no. 1666 (Mã Minh tạo, Chân Đế dịch) · Việt: Chân Hiền Tâm dịch và giải (thientruclam.info)"
+source: "CBETA, T32, no. 1666 (Bồ-tát Mã Minh tạo, Ngài Chân Đế dịch) · Việt: Chân Hiền Tâm dịch và giải (thientruclam.info)"
 draft: false
 ---
 
@@ -22,7 +22,7 @@ draft: false
 
 ## Bối cảnh
 
-Đây là bài 6/6 của loạt Đại thừa khởi tín luận (T1666, Chân Đế dịch), gồm phần thứ tư Tu hành tín tâm (p.581c06-583a21) và phần thứ năm Khuyến tu lợi ích (p.583a22-b16). Phần này viết cho chúng sinh *chưa vào chánh định tụ*, tức người tu mà niềm tin còn có thể lui. Phần Việt là bản **Chân Hiền Tâm dịch và giải** (thientruclam.info).
+Đây là bài 6/6 của loạt Đại thừa khởi tín luận (T1666, Ngài Chân Đế dịch), gồm phần thứ tư Tu hành tín tâm (p.581c06-583a21) và phần thứ năm Khuyến tu lợi ích (p.583a22-b16). Phần này viết cho chúng sinh *chưa vào chánh định tụ*, tức người tu mà niềm tin còn có thể lui. Phần Việt là bản **Chân Hiền Tâm dịch và giải** (thientruclam.info).
 
 ## Bốn tín tâm, năm môn tu
 

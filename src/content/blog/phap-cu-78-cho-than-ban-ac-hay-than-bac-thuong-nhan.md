@@ -11,7 +11,7 @@ heroAlt: "Pháp Cú 78 — Đức Phật khuyên một tỳ-kheo thân cận b�
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Trưởng lão Xa-nặc (Channa) cậy mình từng là người hầu cận [Đức Phật](/tra-cuu/duc-phat/) thuở còn tại gia nên xem thường hai vị Đại đệ tử là Xá-lợi-phất và Mục-kiền-liên. Ba lần được Thế Tôn khiển trách tại [Kỳ Viên](/tra-cuu/ky-vien/) ông vẫn chứng nào tật nấy. Nhân đó Ngài nói Pháp Cú 78: **chớ thân bạn ác, chớ thân kẻ tiểu nhân — hãy thân bạn lành, hãy thân bậc thượng nhân.**
+> **Tóm tắt nhanh:** Trưởng lão Xa-nặc (Channa) cậy mình từng là người hầu cận [Đức Phật](/tra-cuu/duc-phat/) thuở còn tại gia nên xem thường hai vị Đại đệ tử là Tôn giả Xá-lợi-phất và Tôn giả Mục-kiền-liên. Ba lần được Thế Tôn khiển trách tại [Kỳ Viên](/tra-cuu/ky-vien/) ông vẫn chứng nào tật nấy. Nhân đó Ngài nói Pháp Cú 78: **chớ thân bạn ác, chớ thân kẻ tiểu nhân — hãy thân bạn lành, hãy thân bậc thượng nhân.**
 
 ## Câu chuyện: người cậy công mà khinh bạn tốt
 
@@ -19,7 +19,7 @@ Xa-nặc vốn không phải người xa lạ trong Tăng đoàn. Ông tự hào
 
 Từ chỗ tự cao đó, ông buông lời nhục mạ hai vị Đại đệ tử: *"Từ ngày cùng Thế Tôn đại xả ly, tôi chẳng thấy có ai khác, thế mà nay hai Trưởng lão này lại rêu rao 'Ta là Xá-lợi-phất, ta là Mục-kiền-liên, chúng ta là hai Đại đệ tử'."* Lời ấy đến tai chư Tỳ-kheo, rồi đến tai Thế Tôn.
 
-Đức Phật cho gọi Xa-nặc đến khiển trách. Ông im lặng nhận lỗi được một lúc, rồi đâu lại vào đấy — gặp Xá-lợi-phất và Mục-kiền-liên là lại chê bai. Lần thứ hai, lần thứ ba Ngài gọi ông đến, và lần này lời dạy đi thẳng vào gốc bệnh: *"Xa-nặc, hai Đại đệ tử là bạn tốt của ông, là bậc thượng nhân. Hãy làm bạn với những người tốt như thế, và chỉ học tập họ."* Rồi Ngài nói bài kệ.
+Đức Phật cho gọi Xa-nặc đến khiển trách. Ông im lặng nhận lỗi được một lúc, rồi đâu lại vào đấy — gặp Tôn giả Xá-lợi-phất và Tôn giả Mục-kiền-liên là lại chê bai. Lần thứ hai, lần thứ ba Ngài gọi ông đến, và lần này lời dạy đi thẳng vào gốc bệnh: *"Xa-nặc, hai Đại đệ tử là bạn tốt của ông, là bậc thượng nhân. Hãy làm bạn với những người tốt như thế, và chỉ học tập họ."* Rồi Ngài nói bài kệ.
 
 Điều đáng nói là bài kệ không lập tức chuyển hoá được ông. Xa-nặc vẫn tiếp tục như cũ. Thế Tôn biết rõ: *"Bao lâu Ta còn sống, các ông sẽ không dạy nổi Xa-nặc. Nhưng sau khi Ta nhập diệt, các ông sẽ thành công."* Và quả đúng vậy — khi Ngài sắp vào [Niết-bàn](/tra-cuu/niet-ban/), Tôn giả [A-nan](/tra-cuu/ananda/) hỏi phải xử trí Xa-nặc ra sao, Ngài dạy áp dụng hình phạt **mặc tẩn** (brahmadaṇḍa): cả Tăng chúng không ai nói chuyện, không ai chỉ dạy ông nữa. Lần đầu tiên mất đi chỗ dựa để cậy công, Xa-nặc hoảng sợ, buông hết kiêu mạn, một lòng tu tập — và chẳng bao lâu chứng quả [A-la-hán](/tra-cuu/a-la-han/).
 

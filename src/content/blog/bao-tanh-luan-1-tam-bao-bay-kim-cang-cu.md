@@ -21,7 +21,7 @@ draft: false
 
 ## Bối cảnh
 
-*Cứu cánh nhất thừa bảo tánh luận* (T1611, 4 quyển) là bộ luận chính của dòng tư tưởng [Như Lai tạng](/tra-cuu/nhu-lai-tang/). Theo <a href="https://en.wikipedia.org/wiki/Ratnagotravibh%C4%81ga" target="_blank" rel="noopener">Wikipedia, Ratnagotravibhāga</a>, bản Phạn *Ratnagotravibhāga* được Lặc-na-ma-đề (Ratnamati) mang tới Trung Hoa và dịch năm 508; nguồn Hán ghi tác giả là một vị người Ấn (Sāramati phục nguyên), còn truyền thống Tây Tạng gán cho Bồ-tát Di-lặc qua Vô Trước. Bản Hán có hai lớp: quyển 1 là phần kệ gốc gồm 11 phẩm, quyển 2-4 lặp lại kệ và giải thích bằng văn xuôi.
+*Cứu cánh nhất thừa bảo tánh luận* (T1611, 4 quyển) là bộ luận chính của dòng tư tưởng [Như Lai tạng](/tra-cuu/nhu-lai-tang/). Theo <a href="https://en.wikipedia.org/wiki/Ratnagotravibh%C4%81ga" target="_blank" rel="noopener">Wikipedia, Ratnagotravibhāga</a>, bản Phạn *Ratnagotravibhāga* được Lặc-na-ma-đề (Ratnamati) mang tới Trung Hoa và dịch năm 508; nguồn Hán ghi tác giả là một vị người Ấn (Sāramati phục nguyên), còn truyền thống Tây Tạng gán cho Bồ-tát Di-lặc qua Bồ-tát Vô Trước. Bản Hán có hai lớp: quyển 1 là phần kệ gốc gồm 11 phẩm, quyển 2-4 lặp lại kệ và giải thích bằng văn xuôi.
 
 Đây là bài 1/4 của loạt Bảo tánh luận trên trang. Không tìm được bản Việt trọn bộ trên mạng, nên phần Việt trong loạt bài là **bản dịch của site**, dịch sát từ Hán văn CBETA.
 

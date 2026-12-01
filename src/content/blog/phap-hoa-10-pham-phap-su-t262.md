@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "pháp hoa", "t262", "pháp sư", "dược vương"
 work: "Diệu Pháp Liên Hoa Kinh (妙法蓮華經) - phẩm 10"
 heroImage: "/images/posts/dai-thua-phap-hoa-10-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 10/28 - chữ Hán 法師品, nhãn Đại Thừa"
-source: "CBETA, T09, no. 262 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
+source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 ---
 
@@ -31,7 +31,7 @@ Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích gh
 <span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 30c07-c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-10-phap-su/" target="_blank" rel="noopener">daithua.com</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
 </div></div>
 
-Lời hứa này rất rộng: chỉ một niệm tùy hỷ với một câu kinh cũng là hạt giống. Cách đọc theo hướng tu tập là: một câu Pháp được nghe đúng lúc, được vui mừng đón nhận, có thể thay đổi cả hướng đi của một đời người - như vị du sĩ Sāriputta nghe bốn câu kệ về [duyên khởi](/tra-cuu/duyen-khoi/) từ Tôn giả Assaji mà mở mắt Pháp. Điều quan trọng không phải con số "một câu", mà là tâm thật sự đón nhận.
+Lời hứa này rất rộng: chỉ một niệm tùy hỷ với một câu kinh cũng là hạt giống. Cách đọc theo hướng tu tập là: một câu Pháp được nghe đúng lúc, được vui mừng đón nhận, có thể thay đổi cả hướng đi của một đời người - như vị du sĩ Tôn giả Sāriputta nghe bốn câu kệ về [duyên khởi](/tra-cuu/duyen-khoi/) từ Tôn giả Assaji mà mở mắt Pháp. Điều quan trọng không phải con số "một câu", mà là tâm thật sự đón nhận.
 
 ## Đào giếng nơi gò cao
 

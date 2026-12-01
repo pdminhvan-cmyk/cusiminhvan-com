@@ -14,7 +14,7 @@ faq:
   - { q: "Vì sao Thủ Trưởng giả không nhìn Tỳ-sa-môn thiên vương?", a: "Khi Tỳ-sa-môn Đại thiên vương đến nhà báo tin chư thiên khen ngợi, ông im lặng, không nhìn, vì tôn trọng định và giữ gìn định tâm của mình." }
   - { q: "Pháp vị tằng hữu thứ tám của Thủ Trưởng giả là gì?", a: "Ông hỏi lúc Phật khen có người bạch y không, vì không muốn người tin Phật quay sang cung kính lễ bái mình. Nghe vậy, Đức Phật nói ông có pháp thứ tám: vô cầu, vô dục." }
   - { q: "MA40 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA40 tương đương đầy đủ với AN8.24 (Dutiyahatthakasutta). Không có kinh Trung Bộ tương đương." }
-source: "CBETA T26 (Trung A-hàm), quyển 9, kinh số 40 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.24 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 9, kinh số 40 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.24 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Xá-lê-tử tương ứng (MA21-31): bắt đầu từ 
 
 Đức Phật ở A-la-bệ Già-la, trong rừng <span class="han">惒林</span> <span class="hanviet-inline">(hòa lâm)</span>. Thủ Trưởng giả cùng năm trăm đại trưởng giả đến lễ Phật. Đức Phật hỏi ông dùng cách gì để giữ được một hội chúng đông như vậy.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Bốn nhiếp sự
 
@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">“Này Thủ Trưởng giả, nay ông có một chúng rất đông này. Trưởng giả, ông dùng phương pháp gì để nhiếp hộ đại chúng này?”</p>
 <p class="viet">Bấy giờ Thủ Trưởng giả thưa rằng:</p>
 <p class="viet">“Bạch Thế Tôn, có bốn nhiếp sự, như Đức Thế Tôn đã dạy. Một là huệ thí, hai là ái ngôn, ba là lợi hành, bốn là đồng sự. Bạch Thế Tôn, con dùng bốn phương pháp ấy để nhiếp hộ đại chúng này, hoặc là bằng bố thí, hoặc là bằng ái ngôn, hoặc là bằng lợi hành, hoặc là bằng đồng sự.</p>
-<span class="kinh-cite">MA 40 - T26 0482c12–c17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma40/vi/tue_sy" target="_blank" rel="noopener">ma40/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
+<span class="kinh-cite">MA 40 - T26 0482c12–c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma40/vi/tue_sy" target="_blank" rel="noopener">ma40/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
 </div></div>
 
 Đức Phật khen: mọi Sa-môn, Bà-la-môn trong quá khứ, vị lai, hiện tại nhiếp hóa đại chúng như pháp đều không ra ngoài bốn điều này.
@@ -55,7 +55,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="han">到外門已，若有人者，盡為說法，勸發渴仰，成就歡喜；中門、內門及入在內，若有人者盡為說法，勸發渴仰，成就歡喜已，昇堂敷床，結跏趺坐，心與慈俱，遍滿一方成就遊</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đáo ngoại môn dĩ, nhược hữu nhân giả, tận vị (vi, vy) thuyết (duyệt, thuế) pháp, khuyến phát khát ngưỡng, thành tựu hoan hỷ; trung (trúng) môn, nội môn cập nhập tại nội, nhược hữu nhân giả tận vị thuyết pháp, khuyến phát khát ngưỡng, thành tựu hoan hỷ dĩ, thăng đường phu sàng, kết già phu tọa, tâm dữ từ câu, biến mãn nhất phương thành tựu du</p>
 <p class="viet">Trở về nhà, khi từ cổng ngoài, nếu có gặp người nào, ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Khi đến trong cổng ngõ giữa, cổng nhỏ trong nhà và đến bên trong nhà, nếu gặp người nào ông đều thuyết pháp cho, khuyến phát, khát ngưỡng, thành tựu hoan hỷ. Sau khi vào nhà, trải giường, ngồi kiết già, tâm câu hữu với từ, biến mãn một phương, thành tựu và an trụ.</p>
-<span class="kinh-cite">MA 40 - T26 0483a01–a04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma40/vi/tue_sy" target="_blank" rel="noopener">ma40/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
+<span class="kinh-cite">MA 40 - T26 0483a01–a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma40/vi/tue_sy" target="_blank" rel="noopener">ma40/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
 </div></div>
 
 Rồi ông trải tâm từ khắp bốn phương, trên dưới, tiếp đến bi, hỷ, xả. Chư thiên cõi Ba Mươi Ba tụ ở pháp đường khen ngợi ông; Tỳ-sa-môn Đại thiên vương đến tận nhà báo tin.
@@ -66,7 +66,7 @@ Rồi ông trải tâm từ khắp bốn phương, trên dưới, tiếp đến 
 <p class="han">手長者默然不語，不觀、不視毘沙門大天王。所以者何？以尊重定，守護定故</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thủ trưởng (trường, trướng) giả mặc nhiên bất ngữ, bất quán (quan), bất thị Tỳ-sa-môn đại thiên vương (vượng). Sở dĩ giả hà? Dĩ tôn trọng (trùng) định, thủ hộ định cố</p>
 <p class="viet">Bấy giờ Thủ Trưởng giả im lặng không nói gì cả; không ngắm, không nhìn Tỳ-sa-môn Đại thiên vương. Vì sao thế? Vì tôn trọng định tâm và để thủ họ định tâm của mình.</p>
-<span class="kinh-cite">MA 40 - T26 0483b07–b09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma40/vi/tue_sy" target="_blank" rel="noopener">ma40/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
+<span class="kinh-cite">MA 40 - T26 0483b07–b09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma40/vi/tue_sy" target="_blank" rel="noopener">ma40/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
 </div></div>
 
 ## Không muốn người khác biết
@@ -87,14 +87,14 @@ Một [Tỳ-kheo](/tra-cuu/ty-kheo/) đến nhà kể lại lời Phật khen. T
 <p class="viet">“Nếu có người bạch y thì sẽ có sai lầm gì?”</p>
 <p class="viet">Trưởng giả đáp:</p>
 <p class="viet">“Bạch Tôn giả, hoặc có người không tin lời của Đức Thế Tôn; người ấy sẽ ấy sẽ trong lâu dài không được lợi ích, không đợc an ổn, sanh vào chỗ cực ác, thọ vô lượng khổ. Nếu kẻ nào tin lời Đức Thế Tôn người ấy do việc đó sẽ cung kính lễ bái con. Bạch Tôn giả, con cũng không thích được như vậy.</p>
-<span class="kinh-cite">MA 40 - T26 0484b09–b14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma40/vi/tue_sy" target="_blank" rel="noopener">ma40/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
+<span class="kinh-cite">MA 40 - T26 0484b09–b14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma40/vi/tue_sy" target="_blank" rel="noopener">ma40/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Pháp thứ tám - MA 40</div><div class="kinh-body">
 <p class="han">我以是故，稱說手長者有七未曾有法。復次汝等當知，手長者復有第八未曾有法，手長者無求無欲</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã dĩ thị cố, xưng (xứng) thuyết (duyệt, thuế) thủ trưởng (trường, trướng) giả hữu thất vị tằng hữu pháp. Phục (phúc) thứ nhữ đẳng đương (đáng) tri, thủ trưởng giả phục hữu đệ bát vị tằng hữu pháp, thủ trưởng giả vô cầu vô dục</p>
 <p class="viet">“Ta vì cớ ấy mà khen Thủ Trưởng giả có bảy pháp vị tằng hữu. Lại nữa, Thủ Trưởng giả có pháp vị tằng hữu thứ tám là Thủ Trưởng giả vô cầu, vô dục.</p>
-<span class="kinh-cite">MA 40 - T26 0484b23–b25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma40/vi/tue_sy" target="_blank" rel="noopener">ma40/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
+<span class="kinh-cite">MA 40 - T26 0484b23–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma40/vi/tue_sy" target="_blank" rel="noopener">ma40/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
 </div></div>
 
 ## Giải thích
@@ -124,7 +124,7 @@ Ghi chú: ở đoạn mời Tỳ-kheo thọ thực, bản Việt Tuệ Sỹ trê
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tỳ-kheo](/tra-cuu/ty-kheo/) · [Cư sĩ](/tra-cuu/cu-si/)
 - **Thuật ngữ:** [Bốn nhiếp pháp](/tra-cuu/tu-nhiep-phap/) · [Bốn vô lượng tâm](/tra-cuu/tu-vo-luong-tam/) · [Thiểu dục tri túc](/tra-cuu/thieu-duc-tri-tuc/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-3=bối cảnh (tóm), ¶4-5=bốn nhiếp sự (trích), ¶6=Phật khen (tóm), ¶7-9=về nhà, tâm từ (trích + tóm), ¶10-12=chư thiên, Tỳ-sa-môn (tóm), ¶13=im lặng (trích), ¶14-20=Phật khen bảy pháp, Tỳ-kheo kể lại (tóm), ¶21-26=bạch y (trích), ¶27-29=thọ thực, Tỳ-kheo về (tóm), ¶30=pháp thứ tám (trích) -->
@@ -134,7 +134,7 @@ Ghi chú: ở đoạn mời Tỳ-kheo thọ thực, bản Việt Tuệ Sỹ trê
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 9, kinh số 40: [CBETA T0026_009](https://cbetaonline.dila.edu.tw/zh/T0026_009)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma40/vi/tue_sy](https://suttacentral.net/ma40/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma40/vi/tue_sy](https://suttacentral.net/ma40/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma40](https://suttacentral.net/ma40)
 - Pāḷi tương đương: AN8.24, [suttacentral.net/an8.24](https://suttacentral.net/an8.24)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

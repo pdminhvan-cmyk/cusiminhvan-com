@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "pháp hoa", "t262", "dược thảo dụ", "một 
 work: "Diệu Pháp Liên Hoa Kinh (妙法蓮華經) - phẩm 5"
 heroImage: "/images/posts/dai-thua-phap-hoa-05-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 5/28 — chữ Hán 藥草喻品, nhãn Đại Thừa"
-source: "CBETA, T09, no. 262 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
+source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 ---
 
@@ -19,7 +19,7 @@ draft: false
 
 Nếu phẩm Thí Dụ trả lời câu hỏi "vì sao có ba thừa", thì phẩm Dược Thảo Dụ trả lời câu hỏi kế tiếp: nếu chỉ có một pháp, sao người tu lại đạt những kết quả khác nhau? Câu trả lời dùng hình ảnh quen thuộc với một xã hội nông nghiệp: mưa không chọn cây, cây tự nhận nước theo sức mình.
 
-Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ. Bản Hán T262 của Cưu-ma-la-thập kết thúc phẩm này sau phần kệ; một số bản Phạn và bản dịch khác có thêm thí dụ người mù và thầy thuốc, không có trong T262 nên bài không bàn.
+Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ. Bản Hán T262 của Ngài Cưu-ma-la-thập kết thúc phẩm này sau phần kệ; một số bản Phạn và bản dịch khác có thêm thí dụ người mù và thầy thuốc, không có trong T262 nên bài không bàn.
 
 ## Một trận mưa cho mọi loài cây
 
@@ -81,7 +81,7 @@ Kinh Pāḷi nhiều lần nói đến sự khác nhau về căn (*indriya*) c�
 - [Như Lai](/tra-cuu/nhu-lai/)
 - [Niết-bàn](/tra-cuu/niet-ban/)
 - [Đại Thừa](/tra-cuu/dai-thua/)
-- [Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
+- [Ngài Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
 
 ## Đọc tiếp
 

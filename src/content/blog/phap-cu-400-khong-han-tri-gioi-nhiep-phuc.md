@@ -1,6 +1,6 @@
 ---
 title: "Không hận, trì giới, nhiếp phục (Pháp Cú 400)"
-description: "Pháp Cú 400: Xá-lợi-phất bị mẹ mắng nhiếc mà không nói một lời; người không hận, trì giới, nhiếp phục, mang thân cuối cùng là Bà-la-môn."
+description: "Pháp Cú 400: Tôn giả Xá-lợi-phất bị mẹ mắng nhiếc mà không nói một lời; người không hận, trì giới, nhiếp phục, mang thân cuối cùng là Bà-la-môn."
 pubDate: 2026-11-18T19:38:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

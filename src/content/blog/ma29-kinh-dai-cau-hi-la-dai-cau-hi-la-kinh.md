@@ -1,20 +1,20 @@
 ---
 title: "MA29 - Kinh Đại Câu-hi-la (Trung A-hàm 29, tương đương MN9)"
 seoTitle: "MA29 - Kinh Đại Câu-hi-la: tương đương MN9 Chánh Tri Kiến"
-description: "Xá-lợi-phất hỏi, Đại Câu-hi-la đáp mười sáu cách Tỳ-kheo thành tựu chánh kiến: thiện, ác, bốn thực, lậu, khổ và các chi duyên khởi. Tương đương MN9."
+description: "Tôn giả Xá-lợi-phất hỏi, Đại Câu-hi-la đáp mười sáu cách Tỳ-kheo thành tựu chánh kiến: thiện, ác, bốn thực, lậu, khổ và các chi duyên khởi. Tương đương MN9."
 pubDate: 2026-11-30T22:01:00-06:00
 category: "kinh-dien"
 subcategory: "trung-a-ham"
 tags: ["trung-a-ham", "ma29", "pham-xa-le-tu-tuong-ung", "han-tang", "tuong-duong-trung-bo", "mn9", "chanh-kien", "duyen-khoi", "sariputta", "mahakotthita"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含), T26 - kinh số 29"
 heroImage: "/images/posts/ma29-hero-v1.webp"
-heroAlt: "Vị Tỳ-kheo ngồi dưới tán cây trong rừng đưa tay như đang giảng giải, gợi cuộc hỏi đáp giữa Xá-lợi-phất và Đại Câu-hi-la về chánh kiến - Kinh Đại Câu-hi-la, Trung A-hàm 29"
+heroAlt: "Vị Tỳ-kheo ngồi dưới tán cây trong rừng đưa tay như đang giảng giải, gợi cuộc hỏi đáp giữa Tôn giả Xá-lợi-phất và Đại Câu-hi-la về chánh kiến - Kinh Đại Câu-hi-la, Trung A-hàm 29"
 faq:
   - { q: "Kinh Đại Câu-hi-la (MA29) dạy điều gì?", a: "Tôn giả Xá-lợi-phất hỏi Tôn giả Đại Câu-hi-la nhiều lần: nhân điều gì mà Tỳ-kheo thành tựu chánh kiến, được bất hoại tịnh đối với pháp, thể nhập chánh pháp. Mỗi lần Đại Câu-hi-la đáp một cách: biết bất thiện và căn, biết thiện và căn, biết như thật bốn thực, lậu, khổ, rồi lần lượt các chi duyên khởi từ lão tử đến hành." }
   - { q: "MA29 tương đương kinh Trung Bộ nào?", a: "Theo SuttaCentral, MA29 tương đương đầy đủ với MN9, Kinh Chánh Tri Kiến (Sammādiṭṭhi). Ngoài ra còn tương đương AN9.13 và SA344 (Tạp A-hàm). Site có bài MN9 và SA344, có link trong bài." }
   - { q: "MA29 khác MN9 ở chỗ nào?", a: "Trong MN9, Xá-lợi-phất là người giảng cho các Tỳ-kheo; trong MA29, Xá-lợi-phất hỏi và Đại Câu-hi-la đáp. Thứ tự cũng khác: MN9 để lậu ở cuối và có riêng phần vô minh; MA29 đặt lậu ở lần thứ tư và kết bằng câu hỏi khi vô minh đã dứt thì còn làm gì." }
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma29/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 7. Bài chỉ trích từng đoạn, có ghi trang." }
-source: "CBETA T26 (Trung A-hàm), quyển 7, kinh số 29 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu MN9, AN9.13, SA344 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 7, kinh số 29 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu MN9, AN9.13, SA344 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Nghiệp tương ứng (MA11-20): bắt đầu từ [MA1
 
 Đức Phật ở thành Vương Xá, rừng Trúc, vườn Ca-lan-đà. Mở đầu quyển 7. Xế chiều, Xá-lợi-phất xả thiền, đến chỗ Đại Câu-hi-la (<span class="han">大拘絺羅</span> <span class="hanviet-inline">(đại câu hi la)</span>, Pāḷi *Mahākoṭṭhita*) và xin hỏi. Cuối kinh ghi <span class="han">大拘絺羅經第九竟</span> <span class="hanviet-inline">(đại câu hi la kinh đệ cửu cánh)</span>, bốn nghìn không trăm bảy mươi bảy chữ.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Câu hỏi và lần đáp đầu
 
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">“Thế nào là biết bất thiện? Ác hành của thân là bất thiện, ác hành của khẩu là bất thiện, và ác hành của ý là bất thiện. Đó là biết bất thiện.</p>
 <p class="viet">“Thế nào là biết bất thiện căn? Tham là căn của bất thiện, nhuế, và si là căn của bất thiện. Đó là biết căn của bất thiện.</p>
 <p class="viet">“Thưa Tôn giả Xá-lợi-phất, nếu có Tỳ-kheo biết bất thiện và biết căn của bất thiện như vậy, đó là Tỳ-kheo đã thành tựu kiến, được chánh kiến, đối với pháp được bất hoại tịnh, và thể nhập chánh pháp.</p>
-<span class="kinh-cite">MA 29 - T26 0461b25–c09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma29/vi/tue_sy" target="_blank" rel="noopener">ma29/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_007" target="_blank" rel="noopener">CBETA T0026_007</a></span>
+<span class="kinh-cite">MA 29 - T26 0461b25–c09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma29/vi/tue_sy" target="_blank" rel="noopener">ma29/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_007" target="_blank" rel="noopener">CBETA T0026_007</a></span>
 </div></div>
 
 Sau mỗi lần đáp, Xá-lợi-phất khen <span class="han">善哉！善哉！</span> <span class="hanviet-inline">(thiện tai! Thiện tai!)</span> rồi hỏi tiếp: còn điều nào khác nữa chăng? Lần thứ hai Đại Câu-hi-la đáp: biết thiện và căn của thiện, tức vô tham, vô nhuế, vô si.
@@ -74,7 +74,7 @@ Sau mỗi lần đáp, Xá-lợi-phất khen <span class="han">善哉！善哉�
 <p class="viet">“Thế nào là biết như thật về tập của thức ăn? Do ái mới có thức ăn. Đó là biết như thật về tập của thức ăn.</p>
 <p class="viet">“Thế nào là biết như thật về diệt của thức ăn? Ái diệt tức là thức ăn diệt. Đó là biết như thật về diệt của thức ăn.</p>
 <p class="viet">“Thế nào là biết như thật về diệt đạo của thức ăn? Tám chi Thánh đạo, từ chánh kiến cho tới chánh định là tám. Đó là biết như thật về diệt đạo của thức ăn.</p>
-<span class="kinh-cite">MA 29 - T26 0461c24–0462a03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma29/vi/tue_sy" target="_blank" rel="noopener">ma29/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_007" target="_blank" rel="noopener">CBETA T0026_007</a></span>
+<span class="kinh-cite">MA 29 - T26 0461c24–0462a03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma29/vi/tue_sy" target="_blank" rel="noopener">ma29/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_007" target="_blank" rel="noopener">CBETA T0026_007</a></span>
 </div></div>
 
 Từ đây mỗi lần đáp đều theo khuôn bốn bước: biết pháp ấy, biết tập, biết diệt, biết con đường đưa đến diệt, mà con đường luôn là [Thánh đạo tám chi](/tra-cuu/bat-chanh-dao/). Lần lượt là: lậu (do vô minh), khổ (do lão tử), lão tử (do sanh), sanh (do hữu), hữu (do thủ), thủ (do ái), ái (do thọ), thọ, xúc, sáu xứ, danh sắc, thức, hành.
@@ -86,7 +86,7 @@ Từ đây mỗi lần đáp đều theo khuôn bốn bước: biết pháp ấy
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà tri giác (giáo) như chân? Vị hữu tam giác: lạc (nhạc, nhạo) giác, khổ giác, bất khổ bất lạc giác, thị vị tri giác như chân. Vân hà tri giác tập như chân? Vị nhân cánh (canh) lạc tiện hữu giác, thị vị tri giác tập</p>
 <p class="viet">“Thế nào là biết như thật về thọ? Có ba thọ: lạc thọ, khổ thọ và bất lạc bất khổ thọ. Đó là biết như thật về thọ.</p>
 <p class="viet">“Thế nào là biết như thật về tập của thọ? Do xúc mà có thọ. Đó là biết như thật về tập của thọ.</p>
-<span class="kinh-cite">MA 29 - T26 0463b07–b09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma29/vi/tue_sy" target="_blank" rel="noopener">ma29/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_007" target="_blank" rel="noopener">CBETA T0026_007</a></span>
+<span class="kinh-cite">MA 29 - T26 0463b07–b09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma29/vi/tue_sy" target="_blank" rel="noopener">ma29/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_007" target="_blank" rel="noopener">CBETA T0026_007</a></span>
 </div></div>
 
 ## Kết kinh
@@ -107,7 +107,7 @@ Từ đây mỗi lần đáp đều theo khuôn bốn bước: biết pháp ấy
 <p class="viet">“Lành thay, lành thay, Hiền giả Đại Câu-hi-la!”</p>
 <p class="viet">Tôn giả Xá-lợi-phất khen ngợi rồi hoan hỷ phụng hành.</p>
 <p class="viet">Hai vị Tôn giả cùng nhau nói về nghĩa như vậy, thảy đều hoan hỷ phụng hành, từ chỗ ngồi đứng dậy mà đi.</p>
-<span class="kinh-cite">MA 29 - T26 0464b10–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma29/vi/tue_sy" target="_blank" rel="noopener">ma29/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_007" target="_blank" rel="noopener">CBETA T0026_007</a></span>
+<span class="kinh-cite">MA 29 - T26 0464b10–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma29/vi/tue_sy" target="_blank" rel="noopener">ma29/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_007" target="_blank" rel="noopener">CBETA T0026_007</a></span>
 </div></div>
 
 ## Giải thích
@@ -134,13 +134,13 @@ Từ đây mỗi lần đáp đều theo khuôn bốn bước: biết pháp ấy
 | Lậu | lần thứ tư, sau bốn thực | phần cuối cùng (70.1) |
 | Vô minh | chỉ có câu hỏi kết | có phần riêng (65.3) |
 
-Chỗ đáng chú ý: SC xếp AN9.13 là tương đương đầy đủ, nhưng nội dung AN9.13 trong bản SC là Đại Câu-hi-la hỏi Xá-lợi-phất về mục đích của phạm hạnh (1.3), khác hẳn đề tài chánh kiến. Bài ghi lại theo danh mục SC, không tự điều chỉnh.
+Chỗ đáng chú ý: SC xếp AN9.13 là tương đương đầy đủ, nhưng nội dung AN9.13 trong bản SC là Đại Câu-hi-la hỏi Tôn giả Xá-lợi-phất về mục đích của phạm hạnh (1.3), khác hẳn đề tài chánh kiến. Bài ghi lại theo danh mục SC, không tự điều chỉnh.
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Xá-lợi-phất](/tra-cuu/sariputta/)
+- **Nhân vật:** [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/)
 - **Thuật ngữ:** [Chánh kiến](/tra-cuu/chanh-kien/) · [Bốn thực](/tra-cuu/tu-thuc/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Duyên khởi](/tra-cuu/duyen-khoi/) · [Mười hai nhân duyên](/tra-cuu/thap-nhi-nhan-duyen/) · [Bát chánh đạo](/tra-cuu/bat-chanh-dao/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Kinh tương đương trên site:** [MN9](/blog/mn9-kinh-chanh-tri-kien-sammaditthi/) · [SA344](/blog/sa344-kinh-cau-hi-la/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
@@ -151,7 +151,7 @@ Chỗ đáng chú ý: SC xếp AN9.13 là tương đương đầy đủ, nhưng 
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 7, kinh số 29: [CBETA T0026_007](https://cbetaonline.dila.edu.tw/zh/T0026_007)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma29/vi/tue_sy](https://suttacentral.net/ma29/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma29/vi/tue_sy](https://suttacentral.net/ma29/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma29](https://suttacentral.net/ma29)
 - Pāḷi tương đương: MN9, [suttacentral.net/mn9](https://suttacentral.net/mn9) · AN9.13, [suttacentral.net/an9.13](https://suttacentral.net/an9.13)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

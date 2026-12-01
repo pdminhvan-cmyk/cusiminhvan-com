@@ -12,7 +12,7 @@ source: "SuttaCentral — MN 92 (Selasutta), Pāḷi Mahāsaṅgīti + bản Vi�
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Thế Tôn du hành đến thị trấn [Āpaṇa](/tra-cuu/duc-phat/) với một ngàn hai trăm năm mươi Tỷ-kheo. Đạo sĩ bện tóc [Keṇiya](/tra-cuu/keniya/) sửa soạn đại tế đàn cúng dường; bạn ông là [Bà-la-môn Sela](/tra-cuu/sela/) — bậc tinh thông ba Veda, dạy ba trăm thanh niên — vừa nghe tiếng "Phật" liền chấn động. Nhớ lời Thánh điển về **ba mươi hai [Đại nhân tướng](/tra-cuu/dai-nhan-tuong/)** (hễ đủ thì làm [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/) hoặc thành Phật), Sela đến gặp Thế Tôn, soát thấy đủ tướng chỉ trừ hai tướng ẩn; Thế Tôn dùng thần thông cho thấy nốt. Sela tán thán bằng kệ và mời Ngài làm vua; Thế Tôn đáp mình là **Pháp vương vô thượng**, [Sāriputta](/tra-cuu/sariputta/) là người nối chuyển pháp luân. Sela cùng ba trăm thanh niên xin xuất gia; **bảy ngày sau tất cả đều chứng [A-la-hán](/tra-cuu/a-la-han/)**, rồi trở lại đọc kệ đảnh lễ bậc Đạo Sư.
+> **Tóm tắt nhanh:** Thế Tôn du hành đến thị trấn [Āpaṇa](/tra-cuu/duc-phat/) với một ngàn hai trăm năm mươi Tỷ-kheo. Đạo sĩ bện tóc [Keṇiya](/tra-cuu/keniya/) sửa soạn đại tế đàn cúng dường; bạn ông là [Bà-la-môn Sela](/tra-cuu/sela/) — bậc tinh thông ba Veda, dạy ba trăm thanh niên — vừa nghe tiếng "Phật" liền chấn động. Nhớ lời Thánh điển về **ba mươi hai [Đại nhân tướng](/tra-cuu/dai-nhan-tuong/)** (hễ đủ thì làm [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/) hoặc thành Phật), Sela đến gặp Thế Tôn, soát thấy đủ tướng chỉ trừ hai tướng ẩn; Thế Tôn dùng thần thông cho thấy nốt. Sela tán thán bằng kệ và mời Ngài làm vua; Thế Tôn đáp mình là **Pháp vương vô thượng**, [Tôn giả Sāriputta](/tra-cuu/sariputta/) là người nối chuyển pháp luân. Sela cùng ba trăm thanh niên xin xuất gia; **bảy ngày sau tất cả đều chứng [A-la-hán](/tra-cuu/a-la-han/)**, rồi trở lại đọc kệ đảnh lễ bậc Đạo Sư.
 
 ## Bối cảnh
 
@@ -174,7 +174,7 @@ Sela gạn thêm: Ngài tự nhận là bậc Giác giả, bậc Pháp vương c
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn92/pli/ms" target="_blank" rel="noopener">mn92:18.1–18.8</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn92/vi/minh_chau" target="_blank" rel="noopener">mn92/vi/minh_chau</a>)</span>
 </div></div>
 
-Thế Tôn đáp: bánh xe pháp vô thượng do chính Ngài chuyển, và **[Sāriputta](/tra-cuu/sariputta/)**, người thừa tự Như Lai, tiếp nối. Rồi Ngài nêu **ba phận sự đã viên mãn** làm lý do mình là Phật: *điều cần biết đã biết (abhiññeyya), điều cần tu đã tu (bhāvetabba), điều cần bỏ đã bỏ (pahātabba)* — "do vậy Ta là Phật". Ngài khuyên Sela dẹp nghi, vì thấy được một vị Phật ra đời là điều muôn vàn khó gặp; Ngài là **bậc Y vương vô thượng**, Phạm thiên khó sánh, nhiếp phục [ma quân](/tra-cuu/ma-vuong/), sống hoan hỷ không chút sợ hãi.
+Thế Tôn đáp: bánh xe pháp vô thượng do chính Ngài chuyển, và **[Tôn giả Sāriputta](/tra-cuu/sariputta/)**, người thừa tự Như Lai, tiếp nối. Rồi Ngài nêu **ba phận sự đã viên mãn** làm lý do mình là Phật: *điều cần biết đã biết (abhiññeyya), điều cần tu đã tu (bhāvetabba), điều cần bỏ đã bỏ (pahātabba)* — "do vậy Ta là Phật". Ngài khuyên Sela dẹp nghi, vì thấy được một vị Phật ra đời là điều muôn vàn khó gặp; Ngài là **bậc Y vương vô thượng**, Phạm thiên khó sánh, nhiếp phục [ma quân](/tra-cuu/ma-vuong/), sống hoan hỷ không chút sợ hãi.
 
 <div class="kinh"><div class="kinh-head">Sāriputta nối chuyển — Ta là Phật - MN92 19</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘मया पवत्तितं चक्‍कं, (सेलाति भगवा धम्मचक्‍कं अनुत्तरं। सारिपुत्तो अनुवत्तेति, अनुजातो तथागतं॥ ‘‘अभिञ्‍ञेय्यं अभिञ्‍ञातं, भावेतब्बञ्‍च भावितं। पहातब्बं पहीनं मे, तस्मा बुद्धोस्मि ब्राह्मण॥ ‘‘विनयस्सु मयि कङ्खं, अधिमुच्‍चस्सु ब्राह्मण। दुल्‍लभं दस्सनं होति, सम्बुद्धानं अभिण्हसो॥ ‘‘येसं वे दुल्‍लभो लोके, पातुभावो अभिण्हसो। सोहं ब्राह्मण सम्बुद्धो, सल्‍लकत्तो अनुत्तरो॥ ‘‘ब्रह्मभूतो अतितुलो, मारसेनप्पमद्दनो। सब्बामित्ते वसी कत्वा, मोदामि अकुतोभयो’’॥</p>
@@ -297,7 +297,7 @@ Một chi tiết đáng chú ý ở lời tùy hỷ (§26): Thế Tôn mượn �
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Ba mươi hai Đại nhân tướng](/tra-cuu/dai-nhan-tuong/) · [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/) · [Quy y Tam bảo](/tra-cuu/tam-quy/) · [A-la-hán](/tra-cuu/a-la-han/)
-- **Nhân vật:** [Bà-la-môn Sela](/tra-cuu/sela/) · [Keṇiya](/tra-cuu/keniya/) · [Sāriputta](/tra-cuu/sariputta/) · [Đức Phật](/tra-cuu/duc-phat/) · [Vua Seniya Bimbisāra](/tra-cuu/bimbisara/) · [Ma vương](/tra-cuu/ma-vuong/)
+- **Nhân vật:** [Bà-la-môn Sela](/tra-cuu/sela/) · [Keṇiya](/tra-cuu/keniya/) · [Tôn giả Sāriputta](/tra-cuu/sariputta/) · [Đức Phật](/tra-cuu/duc-phat/) · [Vua Seniya Bimbisāra](/tra-cuu/bimbisara/) · [Ma vương](/tra-cuu/ma-vuong/)
 
 <!-- coverage: §1-2=Bối cảnh, §3=Keṇiya thỉnh ba lần, §4=Sửa soạn (5 việc), §5-6=Bà-la-môn Sela, §7-9="Ông nói đức Phật?", §10=Hai con đường (7 món báu), §11=Chỉ ngôi rừng xanh, §12=Như sư tử sống một mình, §13=Soát tướng còn nghi hai tướng, §14=Thần thông hiển hai tướng, §15=Chưa biết có phải Phật, §16=Kệ Sela tán thán, §17=Ta là Pháp vương, §18=Ai là tướng quân, §19=Sāriputta nối chuyển + ba phận sự, §20=Kệ khuyên học trò, §21-22=Học trò và Sela cầu xuất gia, §23=Phạm hạnh khéo giảng, §24=Thọ đại giới, §25=Keṇiya dâng cúng, §26=Kệ tùy hỷ (7 tối thượng), §27=Chứng A-la-hán, §28=Kết kinh -->
 

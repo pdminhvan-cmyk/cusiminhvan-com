@@ -1,5 +1,5 @@
 ---
-title: "Phẩm Phổ Môn - Kinh Pháp Hoa phẩm 25 (T262, Cưu-ma-la-thập dịch)"
+title: "Phẩm Phổ Môn - Kinh Pháp Hoa phẩm 25 (T262, Ngài Cưu-ma-la-thập dịch)"
 seoTitle: "Phẩm Phổ Môn - Kinh Pháp Hoa phẩm 25"
 description: "Vì sao Bồ-tát tên là Quán Thế Âm? Phẩm Phổ Môn kể việc xưng danh thoát nạn, lìa tham sân si và ứng hiện nhiều thân để nói pháp. Hán CBETA, bản dịch HT."
 pubDate: 2026-11-26T02:20:00-06:00
@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "pháp hoa", "phổ môn", "t262", "quán thế âm
 work: "Diệu Pháp Liên Hoa Kinh (妙法蓮華經) - phẩm 25"
 heroImage: "/images/posts/dai-thua-pho-mon-hero-v3.webp"
 heroAlt: "Phẩm Phổ Môn — chữ Hán 觀世音菩薩普門品, nhãn Đại Thừa"
-source: "CBETA, T09, no. 262 (Cưu-ma-la-thập dịch; kệ tụng: Xà-na-quật-đa) · Bản Việt HT. Thích Trí Tịnh"
+source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch; kệ tụng: Xà-na-quật-đa) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 ---
 
@@ -104,7 +104,7 @@ Có thể hiểu cơ chế này một cách giản dị: khi tâm thường hư�
 <p class="han">觀世音淨聖，於苦惱死厄，能為作依怙，具一切功德，慈眼視眾生，福聚海無量，是故應頂禮。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Quán Thế Âm tịnh thánh, ư khổ não tử ách, năng vi tác y hỗ, cụ nhất thiết công đức, từ nhãn thị chúng sinh, phúc tụ hải vô lượng, thị cố ưng đảnh lễ.</p>
 <p class="viet">Quán Âm bậc tịnh thánh<br>Nơi khổ não nạn chết<br>Hay vì làm nương cậy.<br>Đủ tất cả công đức<br>Mắt lành trông chúng sanh<br>Biển phước lớn không lường<br>Cho nên phải đảnh lễ.</p>
-<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 58a28–b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) — kệ do Xà-na-quật-đa dịch, bổ sung vào bản Cưu-ma-la-thập · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">daithua.com</a>)</span>
+<span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 58a28–b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_007" target="_blank" rel="noopener">CBETA T0262, quyển 7</a>; lược dấu ngoặc kép) — kệ do Xà-na-quật-đa dịch, bổ sung vào bản Ngài Cưu-ma-la-thập · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-25-quan-the-am-bo-tat-pho-mon/" target="_blank" rel="noopener">daithua.com</a>)</span>
 </div></div>
 
 Bốn câu cuối — *cụ nhất thiết công đức, từ nhãn thị chúng sinh, phúc tụ hải vô lượng, thị cố ưng đảnh lễ* — là bài kệ quen thuộc trong các khóa lễ cầu an. Hình ảnh trung tâm là **"từ nhãn"** (<span class="han">慈眼</span>): đôi mắt từ bi nhìn chúng sinh. Nó khép lại phẩm kinh bằng chính chữ "quán" ở tên Bồ-tát: nhìn đời bằng lòng thương.
@@ -138,7 +138,7 @@ Trong Kinh Pháp Hoa, phẩm này đứng trong nhóm các phẩm về hạnh ng
 - [Bồ-tát](/tra-cuu/bo-tat/)
 - [Từ bi](/tra-cuu/tu-bi/)
 - [Đại Thừa](/tra-cuu/dai-thua/)
-- [Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
+- [Ngài Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
 
 ## Nguồn tham khảo
 

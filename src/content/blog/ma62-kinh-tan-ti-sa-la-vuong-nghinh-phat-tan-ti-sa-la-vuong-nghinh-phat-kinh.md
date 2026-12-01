@@ -14,7 +14,7 @@ faq:
   - { q: "Năm vật nghi trượng của vua là gì?", a: "Theo bản Hán: kiếm, lọng, thiên quan, phất trần cán ngọc và giày trang sức (劍、蓋、天冠、珠柄拂、嚴飾屣). Vua bỏ hết khi đi bộ đến gặp Phật." }
   - { q: "Phật dùng hình ảnh gì để nói về năm uẩn?", a: "Bọt nước khi trời mưa lớn, hoặc sanh hoặc diệt. Sắc sanh diệt như vậy, thọ, tưởng, hành, thức cũng sanh diệt như vậy." }
   - { q: "MA62 có kinh tương đương không?", a: "Trang /api/parallels của SuttaCentral không ghi kinh tương đương nào cho MA62, kể cả Trung Bộ (MN) và Trường Bộ (DN)." }
-source: "CBETA T26 (Trung A-hàm), quyển 11, kinh số 62 + bản Việt Tuệ Sỹ trên SuttaCentral"
+source: "CBETA T26 (Trung A-hàm), quyển 11, kinh số 62 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Tập tương ưng (MA42-57): bắt đầu từ [MA42 - 
 
 Phật du hành nước Ma-kiệt-đà cùng một ngàn tỳ-kheo, đều là bậc vô trước, trước kia là đạo sĩ bện tóc, đến thành [Vương Xá](/tra-cuu/vuong-xa/). Vua [Tần-tì-sa-la](/tra-cuu/bimbisara/) nghe tin, tập hợp bốn loại quân và đoàn người dài một do-tuần đi đón. Phật tránh đường, ngồi dưới cây ni-câu-loại Thiện Trụ. Kinh dài 2.220 chữ Hán theo ghi chú cuối kinh của CBETA.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
 ## Vua bỏ nghi trượng
 
@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư vương (vượng) Sát-lị dĩ thủy sái đỉnh, đắc vị (vi, vy) nhân chủ, chỉnh ngự đại địa, hữu ngũ nghi thức: nhất giả kiếm, nhị giả cái, tam giả thiên quan (quán), tứ giả châu bính phất, ngũ giả nghiêm sức tỉ, nhất thiết trừ khước, cập tứ chủng (chúng) quân, bộ tiến nghệ Phật. Đáo dĩ tác lễ, tam tự xưng (xứng) danh tính: “Thế Tôn! Ngã thị ma kiệt đà vương tẩy ni tần bệ sa la. ”như thị chí tam.</p>
 <p class="viet">Nếu các vua Sát-lị được rưới nước lên đỉnh đầu để làm bậc Nhân chủ, chỉnh trị cõi đất, có năm loại nghi trượng, một là kiếm, hai là lọng, ba là mũ thiên quan, bốn là phất trần cán ngọc, năm là giầy thêu. Nhưng đến đây Vua cởi bỏ tất cả, cùng với bốn loại quân. Vua đi bộ đến trước Phật, đảnh lễ rồi tự xưng danh tánh ba lần rằng:</p>
 <p class="viet">“Bạch Đức Thế Tôn, tôi là Tẩy-ni Tần-tì-sa-la, Vua nước Ma-kiệt-đà.”</p>
-<span class="kinh-cite">MA 62 - T26 0497b18–b23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma62/vi/tue_sy" target="_blank" rel="noopener">ma62/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
+<span class="kinh-cite">MA 62 - T26 0497b18–b23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma62/vi/tue_sy" target="_blank" rel="noopener">ma62/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
 </div></div>
 
 ## Ca-diếp bỏ thờ lửa
@@ -59,7 +59,7 @@ Người Ma-kiệt-đà phân vân: Sa-môn Cù-đàm học với Uất-tỳ-la 
 <p class="viet">Rồng Vô Thượng đã dạy:</p>
 <p class="viet">Vô vi, thoát hết khổ,</p>
 <p class="viet">Thấy rồi, sanh tử dứt.</p>
-<span class="kinh-cite">MA 62 - T26 0498a04–a08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma62/vi/tue_sy" target="_blank" rel="noopener">ma62/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
+<span class="kinh-cite">MA 62 - T26 0498a04–a08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma62/vi/tue_sy" target="_blank" rel="noopener">ma62/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
 </div></div>
 
 ## Năm uẩn như bọt nước
@@ -70,7 +70,7 @@ Phật nói pháp theo thứ lớp: bố thí, trì giới, sanh thiên, dục l
 <p class="han">大王！猶如大雨時，水上之泡或生或滅。大王！色生滅亦如是，汝當知色生滅。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đại vương (vượng)! Do như đại vũ thời, thủy thượng chi bào hoặc sinh hoặc diệt. Đại vương! Sắc sinh diệt diệc như thị, nhữ đương (đáng) tri sắc sinh diệt.</p>
 <p class="viet">Này Đại vương, giống như khi mưa lớn, trên mặt nước nổi bọt hoặc sanh hoặc diệt. Này Đại vương, sắc sanh diệt cũng như vậy. Đại vương nên biết sắc là pháp sanh diệt.</p>
-<span class="kinh-cite">MA 62 - T26 0498a22–a23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma62/vi/tue_sy" target="_blank" rel="noopener">ma62/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
+<span class="kinh-cite">MA 62 - T26 0498a22–a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma62/vi/tue_sy" target="_blank" rel="noopener">ma62/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
 </div></div>
 
 ## Vua chứng pháp nhãn
@@ -79,7 +79,7 @@ Phật nói pháp theo thứ lớp: bố thí, trì giới, sanh thiên, dục l
 <p class="han">佛說此法時，摩竭陀王洗尼頻鞞娑邏遠塵離垢，諸法法眼生，及八萬天、摩竭陀諸人萬二千，遠塵離垢，諸法法眼生。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) thử pháp thời, ma kiệt đà vương (vượng) tẩy ni tần bệ sa la viễn trần ly cấu, chư pháp pháp nhãn sinh, cập bát vạn thiên, ma kiệt đà chư nhân vạn nhị thiên, viễn trần ly cấu, chư pháp pháp nhãn sinh.</p>
 <p class="viet">Lúc Đức Phật nói pháp này xong, Tẩy-ni Tần-tì-sa-la, vua nước Ma-kiệt-đà xa lìa trần cấu, pháp nhãn về các pháp sanh khởi và tám vạn chư thiên, một vạn hai ngàn người xứ Ma-kiệt-đà xa lìa trần cấu, pháp nhãn về các pháp sanh khởi.</p>
-<span class="kinh-cite">MA 62 - T26 0498c20–c23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma62/vi/tue_sy" target="_blank" rel="noopener">ma62/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
+<span class="kinh-cite">MA 62 - T26 0498c20–c23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma62/vi/tue_sy" target="_blank" rel="noopener">ma62/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
 </div></div>
 
 ## Giải thích
@@ -97,7 +97,7 @@ Phật nói pháp theo thứ lớp: bố thí, trì giới, sanh thiên, dục l
 - **Theo SuttaCentral:** không ghi kinh Pāḷi hay Hán nào tương đương với MA62. Không có kinh Trung Bộ (MN), không có kinh Trường Bộ (DN) tương đương.
 - Vua chuyển luân và các vị vua khác trong cùng phẩm: [MA58](/blog/ma58-kinh-that-bao-that-bao-kinh/), [MA60](/blog/ma60-kinh-tu-chau-tu-chau-kinh/), [MA63 Kinh Tì-bà-lăng-kỳ](/blog/ma63-kinh-ti-ba-lang-ky-ti-ba-lang-ky-kinh/).
 
-| Điểm | MA62 (Hán) | Bản Việt Tuệ Sỹ |
+| Điểm | MA62 (Hán) | Bản Việt HT. Thích Tuệ Sỹ |
 |---|---|---|
 | Tên vua | 洗尼頻鞞娑邏 | Tẩy-ni Tần-tì-sa-la |
 | Hình ảnh năm uẩn | 水上之泡 | trên mặt nước nổi bọt |
@@ -108,7 +108,7 @@ Phật nói pháp theo thứ lớp: bố thí, trì giới, sanh thiên, dục l
 - **Nhân vật:** [Tần-tì-sa-la](/tra-cuu/bimbisara/) · [Như Lai](/tra-cuu/nhu-lai/)
 - **Địa danh:** [Vương Xá](/tra-cuu/vuong-xa/) · [Uruvela](/tra-cuu/uruvela/)
 - **Thuật ngữ:** [Năm uẩn](/tra-cuu/ngu-uan/) · [Vô thường](/tra-cuu/vo-thuong/) · [Vô ngã](/tra-cuu/vo-nga/) · [Duyên khởi](/tra-cuu/duyen-khoi/) · [Tứ diệu đế](/tra-cuu/tu-dieu-de/) · [Tam quy y](/tra-cuu/tam-quy-y/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=Phật đến Vương Xá, vua đón (tóm), ¶2=năm nghi trượng (trích), ¶3=người Ma-kiệt-đà nghi (tóm), ¶4=kệ hỏi đáp thờ lửa (tóm), ¶5=thần thông Ca-diếp (tóm), ¶6=kệ Ca-diếp (trích), ¶7=thuyết thứ lớp (tóm), ¶8=bọt nước (trích), ¶9=vô ngã, duyên khởi (tóm), ¶10=hỏi đáp năm uẩn (tóm), ¶11=pháp nhãn (trích), ¶12=quy y (tóm) -->
@@ -118,6 +118,6 @@ Phật nói pháp theo thứ lớp: bố thí, trì giới, sanh thiên, dục l
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 11, kinh số 62: [CBETA T0026_011](https://cbetaonline.dila.edu.tw/zh/T0026_011)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma62/vi/tue_sy](https://suttacentral.net/ma62/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma62/vi/tue_sy](https://suttacentral.net/ma62/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma62](https://suttacentral.net/ma62)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

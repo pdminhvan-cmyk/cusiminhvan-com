@@ -240,7 +240,7 @@ So sánh gần nhất và chắc chắn nhất là với **MN131** cùng tạng 
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Tôn giả Mahākaccāna (Đại Ca-chiên-diên)](/tra-cuu/mahakaccana/) · [Tôn giả Samiddhi](/tra-cuu/samiddhi/) · [Đức Phật](/tra-cuu/duc-phat/) · [Ānanda](/tra-cuu/ananda/)
+- **Nhân vật:** [Tôn giả Mahākaccāna (Đại Ca-chiên-diên)](/tra-cuu/mahakaccana/) · [Tôn giả Samiddhi](/tra-cuu/samiddhi/) · [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Ānanda](/tra-cuu/ananda/)
 - **Địa danh:** [Rājagaha (Vương Xá)](/tra-cuu/rajagaha/)
 - **Thuật ngữ:** [Sáu xúc xứ (sáu căn – sáu trần)](/tra-cuu/sau-xuc-xu/) · [Năm uẩn](/tra-cuu/ngu-uan/) · [Thân kiến](/tra-cuu/than-kien/) · [Nghiệp](/tra-cuu/nghiep/)
 - **Dịch giả:** [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/)

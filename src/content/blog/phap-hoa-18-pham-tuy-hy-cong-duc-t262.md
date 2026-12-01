@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "pháp hoa", "t262", "tùy hỷ", "hỷ tâm", "ngh
 work: "Diệu Pháp Liên Hoa Kinh (妙法蓮華經) - phẩm 18"
 heroImage: "/images/posts/dai-thua-phap-hoa-18-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 18/28 - chữ Hán 隨喜功德品, nhãn Đại Thừa"
-source: "CBETA, T09, no. 262 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
+source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 ---
 

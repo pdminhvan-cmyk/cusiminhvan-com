@@ -13,7 +13,7 @@ faq:
   - { q: "Khởi tín luận nói có mấy loại ngã kiến?", a: "Hai loại: nhân ngã kiến của phàm phu (luận kể năm cách hiểu lệch về pháp thân, tánh không và Như Lai tạng) và pháp ngã kiến của hàng Nhị thừa, tức thấy năm ấm thật có sinh diệt nên sợ sinh tử, vội nắm lấy Niết-bàn." }
   - { q: "Vì sao luận nói chân như không phải chỉ là không?", a: "Có người nghe kinh nói các pháp rốt ráo không, liền cho rằng chân như, Niết-bàn cũng chỉ là không. Luận đối trị bằng cách nói pháp thân chân như tự thể chẳng không, vì đủ vô lượng tánh công đức." }
   - { q: "Ba tâm khi tín thành tựu phát tâm là gì?", a: "Trực tâm, vì chánh niệm pháp chân như; thâm tâm, vì ưa gom mọi hạnh lành; và đại bi tâm, vì muốn cứu khổ cho tất cả chúng sinh." }
-source: "CBETA, T32, no. 1666 (Mã Minh tạo, Chân Đế dịch) · Việt: Chân Hiền Tâm dịch và giải (thientruclam.info)"
+source: "CBETA, T32, no. 1666 (Bồ-tát Mã Minh tạo, Ngài Chân Đế dịch) · Việt: Chân Hiền Tâm dịch và giải (thientruclam.info)"
 draft: false
 ---
 
@@ -21,7 +21,7 @@ draft: false
 
 ## Bối cảnh
 
-Đây là bài 5/6 của loạt Đại thừa khởi tín luận (T1666, Chân Đế dịch), gồm hai mục sau của phần Giải thích: Đối trị tà chấp (p.579c26-580b14) và Phân biệt tướng phát tâm (p.580b15-581c05). Trước khi vào hai mục này, luận có một câu bản lề: từ môn sinh diệt có thể vào ngay môn chân như, *như người mê cho đông là tây, phương thật không đổi* (p.579c20-c25). Phần Việt là bản **Chân Hiền Tâm dịch và giải** (thientruclam.info).
+Đây là bài 5/6 của loạt Đại thừa khởi tín luận (T1666, Ngài Chân Đế dịch), gồm hai mục sau của phần Giải thích: Đối trị tà chấp (p.579c26-580b14) và Phân biệt tướng phát tâm (p.580b15-581c05). Trước khi vào hai mục này, luận có một câu bản lề: từ môn sinh diệt có thể vào ngay môn chân như, *như người mê cho đông là tây, phương thật không đổi* (p.579c20-c25). Phần Việt là bản **Chân Hiền Tâm dịch và giải** (thientruclam.info).
 
 ## Gốc của tà chấp là ngã kiến
 

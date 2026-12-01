@@ -14,7 +14,7 @@ faq:
   - { q: "Đen có quả đen, trắng có quả trắng nghĩa là gì?", a: "Kinh gọi mười nghiệp đạo bất thiện là đen, có quả báo đen, tự nhiên đi xuống; mười nghiệp đạo thiện là trắng, có quả báo trắng, tự nhiên đi lên. Hướng đi do chính nghiệp, không do lời cầu của người khác." }
   - { q: "MA17 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA17 tương đương đầy đủ với SN42.6 (Asibandhakaputta Sutta) trong Tương Ưng Bộ, tương ưng Thôn trưởng. Không có kinh Trung Bộ tương đương." }
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma17/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 3. Bài chỉ trích từng đoạn, có ghi trang." }
-source: "CBETA T26 (Trung A-hàm), quyển 3, kinh số 17 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu SN42.6 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 3, kinh số 17 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu SN42.6 (SuttaCentral)"
 draft: false
 ---
 
@@ -37,10 +37,10 @@ Phẩm trước, phẩm Bảy pháp (MA1-10): [MA1 - Kinh Thiện Pháp](/blog/m
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A tư la thiên tử già di ni bạch viết: “Thế Tôn! Phạm-chí tự cao, sự nhược can thiên, nhược chúng sinh mạng chung giả, bỉ năng lệnh (linh) tự tại vãng lai thiện xứ (xử), sinh ư thiên thượng, Thế Tôn vi (vy, vị) pháp chủ, duy nguyện Thế Tôn sử chúng sinh mạng chung đắc chí thiện xứ, sinh ư thiên trung (trúng). ”</p>
 <p class="viet">Già-di-ni, con trời A-tư-la bạch Phật rằng:</p>
 <p class="viet">“Bạch Thế Tôn, các người Bà-la-môn tự cao, thờ chừng ấy trời. Họ cho rằng, nếu có chúng sanh nào mạng chung, họ có thể làm cho tự do qua lại các thiện xứ, sanh lên cõi trời. Thế Tôn là Pháp chủ, mong Thế Tôn làm cho chúng sanh khi mạng chung đi đến thiện xứ, sanh lên cõi trời”.</p>
-<span class="kinh-cite">MA 17 - T26 0439c28–0440a02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma17/vi/tue_sy" target="_blank" rel="noopener">ma17/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 17 - T26 0439c28–0440a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma17/vi/tue_sy" target="_blank" rel="noopener">ma17/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Tảng đá dưới vực
 
@@ -50,14 +50,14 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="han">猶去村不遠有深水淵，於彼有人以大重石擲著水中，若眾人來，各叉手向稱歎求索，作如是語：『願石浮出。』伽彌尼！於意云何？此大重石寧為眾人各叉手向稱歎求索，因此緣此，而當出耶？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do khứ thôn bất viễn hữu thâm thủy uyên, ư bỉ hữu nhân dĩ đại trọng (trùng) thạch trịch trước (trứ) thủy trung (trúng), nhược chúng nhân lai, các xoa thủ hướng xưng (xứng) thán cầu sách, tác như thị ngữ: ‘Nguyện thạch phù xuất. ’già di ni! Ư ý vân hà? Thử đại trọng thạch ninh vi (vy, vị) chúng nhân các xoa thủ hướng xưng thán cầu sách, nhân thử duyên thử, nhi đương (đáng) xuất da? ”</p>
 <p class="viet">Này Già-di-ni, cũng như cách thôn không bao xa, có vực nước sâu, nơi đó có một người ôm tảng đá lớn và nặng ném vào trong nước. Nếu có số đông người đến đều chắp tay hướng về tảng đá mà kêu gọi van lơn, nói như thế này: ‘Mong tảng đá nổi lên, mong tảng đá nổi lên’. Này Già-di-ni, ông nghĩ thế nào? Tảng đá lớn nặng ấy có thể nào vì được số đông người đến đều chắp tay hướng về nó và kêu gọi van lơn, nhân việc đó, duyên việc đó mà sẽ nổi lên không?”</p>
-<span class="kinh-cite">MA 17 - T26 0440a20–a24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma17/vi/tue_sy" target="_blank" rel="noopener">ma17/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 17 - T26 0440a20–a24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma17/vi/tue_sy" target="_blank" rel="noopener">ma17/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đen có quả đen - MA 17</div><div class="kinh-body">
 <p class="han">謂此十種不善業道，黑有黑報，自然趣下，必至惡處。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vị thử thập chủng (chúng) bất thiện nghiệp đạo, hắc hữu hắc báo, tự nhiên thú hạ, tất chí ác (ố, ô) xứ (xử).</p>
 <p class="viet">Bởi vì mười loại nghiệp đạo bất thiện này vốn đen, có quả báo đen, tự nhiên đi thẳng xuống, chắc chắn đi đến ác xứ.</p>
-<span class="kinh-cite">MA 17 - T26 0440b01–b02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma17/vi/tue_sy" target="_blank" rel="noopener">ma17/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 17 - T26 0440b01–b02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma17/vi/tue_sy" target="_blank" rel="noopener">ma17/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 ## Bình bơ vỡ
@@ -68,7 +68,7 @@ Chiều ngược lại cũng vậy: người làm mười điều thiện, dù �
 <p class="han">以酥油瓶投水而破，滓瓦沈下，酥油浮上。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dĩ tô du bình đầu thủy nhi phá, chỉ ngõa trầm hạ, tô du phù thượng.</p>
 <p class="viet">Này Già-di-ni, cũng như cách thôn không xa có vực nước sâu, nơi đó có người đem hủ dầu ném vào nước; hủ bị vỡ, sành cặn chìm xuống, dầu bơ nổi lên trên.</p>
-<span class="kinh-cite">MA 17 - T26 0440b23–b24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma17/vi/tue_sy" target="_blank" rel="noopener">ma17/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 17 - T26 0440b23–b24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma17/vi/tue_sy" target="_blank" rel="noopener">ma17/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 Kinh nói rõ cái gì chìm, cái gì nổi. Thân bốn đại tan rã, quạ ăn hay bị đốt, chôn. Còn tâm thì:
@@ -77,7 +77,7 @@ Kinh nói rõ cái gì chìm, cái gì nổi. Thân bốn đại tan rã, quạ 
 <p class="han">彼心、意、識常為信所熏，為精進、多聞、布施、智慧所熏，彼因此緣此，自然昇上，生於善處。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ tâm, ý, thức (chí) thường vi (vy, vị) tín sở huân, vi tinh tiến, đa văn, bố thí (thi, dị, thỉ), trí tuệ sở huân, bỉ nhân thử duyên thử, tự nhiên thăng thượng, sinh ư thiện xứ (xử).</p>
 <p class="viet">Tâm ý thức của người ấy thường được huân tập bởi tín, tinh tấn, đa văn, bố thí, trí tuệ. Người ấy, nhân việc ấy, duyên việc ấy mà tự nhiên thăng lên cao, sanh đến thiện xứ.</p>
-<span class="kinh-cite">MA 17 - T26 0440c01–c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma17/vi/tue_sy" target="_blank" rel="noopener">ma17/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 17 - T26 0440c01–c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma17/vi/tue_sy" target="_blank" rel="noopener">ma17/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 ## Kết kinh
@@ -89,7 +89,7 @@ Kinh nói rõ cái gì chìm, cái gì nổi. Thân bốn đại tan rã, quạ 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) như thị. Già di ni cập chư Tỳ-kheo, văn Phật sở thuyết, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>
 <p class="viet">Thế nào là lại có con đường vườn hoa, con đường thăng tấn, con đường thiện xứ? Đó là Thánh đạo tám chi. Từ chánh kiến cho đến chánh định; đó là tám. Này Già-di-ni, đó là lại có con đường vườn hoa, con đường thăng tấn, con đường thiện xứ”.</p>
 <p class="viet">Đức Phật thuyết như vậy. Già-di-ni và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 17 - T26 0440c08–c13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma17/vi/tue_sy" target="_blank" rel="noopener">ma17/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 17 - T26 0440c08–c13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma17/vi/tue_sy" target="_blank" rel="noopener">ma17/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 ## Giải thích
@@ -121,7 +121,7 @@ Bản Hán xem Già-di-ni là tên riêng của một vị trời con; bản Pā
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Thuật ngữ:** [Nghiệp](/tra-cuu/nghiep/) · [Mười nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/) · [Bát chánh đạo](/tra-cuu/bat-chanh-dao/) · [Địa ngục](/tra-cuu/dia-nguc/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-3=bối cảnh và lời thỉnh (trích), ¶4-8=hỏi đáp mười điều ác (tóm) và ví dụ đá (trích), ¶9=đen có quả đen (trích), ¶10-13=mười điều thiện (tóm), ¶14=bình bơ và tâm được huân (trích), ¶15-17=con đường vườn hoa và kết (trích phần cuối) -->
@@ -131,7 +131,7 @@ Bản Hán xem Già-di-ni là tên riêng của một vị trời con; bản Pā
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 3, kinh số 17: [CBETA T0026_003](https://cbetaonline.dila.edu.tw/zh/T0026_003)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma17/vi/tue_sy](https://suttacentral.net/ma17/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma17/vi/tue_sy](https://suttacentral.net/ma17/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma17](https://suttacentral.net/ma17)
 - Pāḷi tương đương: SN42.6, [suttacentral.net/sn42.6](https://suttacentral.net/sn42.6)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

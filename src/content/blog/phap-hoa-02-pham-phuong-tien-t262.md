@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "pháp hoa", "t262", "phương tiện", "nhất th�
 work: "Diệu Pháp Liên Hoa Kinh (妙法蓮華經) - phẩm 2"
 heroImage: "/images/posts/dai-thua-phap-hoa-02-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 2/28 — chữ Hán 方便品, nhãn Đại Thừa"
-source: "CBETA, T09, no. 262 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
+source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 ---
 
@@ -17,7 +17,7 @@ draft: false
 
 ## Bối cảnh
 
-[Phẩm 1](/blog/phap-hoa-01-pham-tua-t262/) kết thúc khi Văn Thù đoán rằng Đức Phật sắp nói kinh Pháp Hoa. Phẩm 2 bắt đầu đúng lúc Phật từ định đứng dậy. Không giống phần lớn kinh khác, ở đây Phật **tự mở lời** mà không ai thỉnh, rồi lại **ngừng lại**, nói "thôi, chẳng cần nói nữa", để Xá-lợi-phất phải thỉnh ba lần.
+[Phẩm 1](/blog/phap-hoa-01-pham-tua-t262/) kết thúc khi Văn Thù đoán rằng Đức Phật sắp nói kinh Pháp Hoa. Phẩm 2 bắt đầu đúng lúc Phật từ định đứng dậy. Không giống phần lớn kinh khác, ở đây Phật **tự mở lời** mà không ai thỉnh, rồi lại **ngừng lại**, nói "thôi, chẳng cần nói nữa", để Tôn giả Xá-lợi-phất phải thỉnh ba lần.
 
 Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ. Phẩm này rất dài, có nhiều đoạn kệ; bài chỉ trích bốn đoạn văn xuôi cốt lõi.
 
@@ -48,7 +48,7 @@ Kinh Pāḷi cũng mô tả Đức Phật nói pháp theo cách ấy. Trong [Kin
 <span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 5c09–c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_001" target="_blank" rel="noopener">CBETA T0262, quyển 1</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-2-phuong-tien/" target="_blank" rel="noopener">daithua.com</a>)</span>
 </div></div>
 
-Đoạn "mười như thị" (tướng, tánh, thể, lực, tác, nhân, duyên, quả, báo, bổn mạt cứu cánh) chỉ có trong bản dịch của Cưu-ma-la-thập; các bản Phạn và bản dịch khác không liệt kê đúng như vậy. Về sau, tông Thiên Thai lấy đoạn này làm nền cho học thuyết của mình.
+Đoạn "mười như thị" (tướng, tánh, thể, lực, tác, nhân, duyên, quả, báo, bổn mạt cứu cánh) chỉ có trong bản dịch của Ngài Cưu-ma-la-thập; các bản Phạn và bản dịch khác không liệt kê đúng như vậy. Về sau, tông Thiên Thai lấy đoạn này làm nền cho học thuyết của mình.
 
 Không cần đi vào hệ thống triết học ấy, ta vẫn có thể thấy một điều giản dị: một pháp được nhìn qua **nhân, duyên, quả, báo** — tức là nhìn theo [Duyên khởi](/tra-cuu/duyen-khoi/). "Thật tướng" ở đây không phải một thực thể bí ẩn sau sự vật, mà là cái thấy trọn vẹn sự vật đang khởi lên và diễn tiến do điều kiện, như kinh Pāḷi tóm: cái này có thì cái kia có.
 
@@ -109,12 +109,12 @@ Cách hiểu cân bằng là: con đường của Thanh văn không bị xem nh�
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)
-- [Xá-lợi-phất](/tra-cuu/sariputta/)
+- [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/)
 - [Duyên khởi](/tra-cuu/duyen-khoi/)
 - [Kiêu mạn](/tra-cuu/kieu-man/)
 - [Chánh kiến](/tra-cuu/chanh-kien/)
 - [Đại Thừa](/tra-cuu/dai-thua/)
-- [Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
+- [Ngài Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
 
 ## Đọc tiếp
 

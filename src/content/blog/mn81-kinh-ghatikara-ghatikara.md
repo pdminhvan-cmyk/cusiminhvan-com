@@ -12,7 +12,7 @@ source: "SuttaCentral — MN 81 (Ghaṭikārasutta), Pāḷi Mahāsaṅgīti + b
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Đang du hành giữa dân [Kosala](/tra-cuu/savatthi/), Đức Phật dừng bên vệ đường mỉm cười; [Ānanda](/tra-cuu/ananda/) hỏi lý do. Ngài kể: nơi ấy xưa là thị trấn Vebhaliṅga thời [Phật Kassapa](/tra-cuu/kassapa-phat/), có người thợ gốm [Ghaṭīkāra](/tra-cuu/ghatikara/) — đệ tử hộ trì bậc nhất. Ghaṭīkāra ba lần mời, rồi nắm vạt áo, nắm cả tóc vừa gội của bạn mình là [Jotipāla](/tra-cuu/jotipala/) để kéo đi gặp Phật. Jotipāla nghe pháp liền xuất gia. Phật Kassapa kể cho vua Kikī nghe về Ghaṭīkāra: nuôi cha mẹ già mù, không nhận vàng bạc, để gốm cho người tự lấy, ba lần được Phật tin cậy đến lấy cơm và dỡ cỏ nhà mình — một vị [Bất Lai](/tra-cuu/bat-lai/). Cuối kinh Phật tiết lộ: chàng Jotipāla ngày ấy chính là tiền thân của Ngài.
+> **Tóm tắt nhanh:** Đang du hành giữa dân [Kosala](/tra-cuu/savatthi/), Đức Phật dừng bên vệ đường mỉm cười; [Tôn giả Ānanda](/tra-cuu/ananda/) hỏi lý do. Ngài kể: nơi ấy xưa là thị trấn Vebhaliṅga thời [Phật Kassapa](/tra-cuu/kassapa-phat/), có người thợ gốm [Ghaṭīkāra](/tra-cuu/ghatikara/) — đệ tử hộ trì bậc nhất. Ghaṭīkāra ba lần mời, rồi nắm vạt áo, nắm cả tóc vừa gội của bạn mình là [Jotipāla](/tra-cuu/jotipala/) để kéo đi gặp Phật. Jotipāla nghe pháp liền xuất gia. Phật Kassapa kể cho vua Kikī nghe về Ghaṭīkāra: nuôi cha mẹ già mù, không nhận vàng bạc, để gốm cho người tự lấy, ba lần được Phật tin cậy đến lấy cơm và dỡ cỏ nhà mình — một vị [Bất Lai](/tra-cuu/bat-lai/). Cuối kinh Phật tiết lộ: chàng Jotipāla ngày ấy chính là tiền thân của Ngài.
 
 > 🔗 **Song tạng:** Bản Hán tương đương — [MA63 - Kinh Tì-bà-lăng-kỳ](/blog/ma63-kinh-ti-ba-lang-ky-ti-ba-lang-ky-kinh/). Bản Hán gọi tên nhân vật khác (thợ gốm **Nan-đề-bà-la**, thanh niên **Ưu-đa-la**), kể hơn hai mươi nét giới, **không** tuyên bố thợ gốm là bậc Bất Lai, và kết bằng đoạn Phật đối chiếu "xưa chưa rốt ráo / nay đã rốt ráo" dài hơn hẳn.
 
@@ -30,7 +30,7 @@ Khác với phần lớn các kinh mở ra ở một tịnh xá, kinh này bắt
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn81/pli/ms" target="_blank" rel="noopener">mn81:1.1–2.7</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn81/vi/minh_chau" target="_blank" rel="noopener">mn81/vi/minh_chau</a>)</span>
 </div></div>
 
-Đức Phật giải thích: chính tại chỗ này, thuở xưa là thị trấn Vebhaliṅga phồn thịnh, nơi [Phật Kassapa](/tra-cuu/kassapa-phat/) — một vị Phật quá khứ — đã trú, có tu viện và ngồi giảng dạy cho chúng Tỷ-kheo. Nghe vậy, Ānanda gấp tư tấm y tăng-già-lê (<span class="deva" lang="pi-Deva">सङ्घाटि</span> *saṅghāṭi*) trải ra, thỉnh Thế Tôn ngồi xuống để "địa điểm này được hai bậc A-la-hán, Chánh Đẳng Giác sử dụng". Thế Tôn ngồi xuống rồi nhắc lại một lần nữa về Vebhaliṅga và Phật Kassapa.
+Đức Phật giải thích: chính tại chỗ này, thuở xưa là thị trấn Vebhaliṅga phồn thịnh, nơi [Phật Kassapa](/tra-cuu/kassapa-phat/) — một vị Phật quá khứ — đã trú, có tu viện và ngồi giảng dạy cho chúng Tỷ-kheo. Nghe vậy, Tôn giả Ānanda gấp tư tấm y tăng-già-lê (<span class="deva" lang="pi-Deva">सङ्घाटि</span> *saṅghāṭi*) trải ra, thỉnh Thế Tôn ngồi xuống để "địa điểm này được hai bậc A-la-hán, Chánh Đẳng Giác sử dụng". Thế Tôn ngồi xuống rồi nhắc lại một lần nữa về Vebhaliṅga và Phật Kassapa.
 
 <div class="kinh"><div class="kinh-head">Vùng đất của hai vị Phật - MN81 3–4</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘भूतपुब्बं, आनन्द, इमस्मिं पदेसे वेगळिङ्गं नाम गामनिगमो अहोसि इद्धो चेव फीतो च बहुजनो आकिण्णमनुस्सो। वेगळिङ्गं खो, आनन्द, गामनिगमं कस्सपो भगवा अरहं सम्मासम्बुद्धो उपनिस्साय विहासि। इध सुदं, आनन्द, कस्सपस्स भगवतो अरहतो सम्मासम्बुद्धस्स आरामो अहोसि। इध सुदं, आनन्द, कस्सपो भगवा अरहं सम्मासम्बुद्धो निसिन्‍नको भिक्खुसङ्घं ओवदती’’ति। अथ खो आयस्मा आनन्दो चतुग्गुणं सङ्घाटिं पञ्‍ञपेत्वा भगवन्तं एतदवोच – ‘‘तेन हि, भन्ते, भगवा निसीदतु एत्थ। अयं भूमिपदेसो द्वीहि अरहन्तेहि सम्मासम्बुद्धेहि परिभुत्तो भविस्सती’’ति। निसीदि भगवा पञ्‍ञत्ते आसने। निसज्‍ज खो भगवा आयस्मन्तं आनन्दं आमन्तेसि</p>
@@ -242,7 +242,7 @@ Theo Chú giải, Ghaṭīkāra từ chối vì "đã đạt đến sự ít ham
 
 ## Lời Thế Tôn: "Ta chính là Jotipāla"
 
-Kể xong câu chuyện xa xưa, Đức Phật hướng về Ānanda với câu kết bất ngờ — chính là cốt lõi của kinh.
+Kể xong câu chuyện xa xưa, Đức Phật hướng về Tôn giả Ānanda với câu kết bất ngờ — chính là cốt lõi của kinh.
 
 <div class="kinh"><div class="kinh-head">Ta chính là Jotipāla - MN81 23</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">सिया खो पन ते, आनन्द, एवमस्स – ‘अञ्‍ञो नून तेन समयेन जोतिपालो माणवो अहोसी’ति। न खो पनेतं, आनन्द, एवं दट्ठब्बं। अहं तेन समयेन जोतिपालो माणवो अहोसि’’न्ति।</p>

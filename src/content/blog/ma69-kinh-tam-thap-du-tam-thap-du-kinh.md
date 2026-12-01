@@ -14,7 +14,7 @@ faq:
   - { q: "Ví dụ con đường trong kinh là gì?", a: "Vua có con đường bằng phẳng, thẳng đến vườn cảnh. Tỳ-kheo dùng Thánh đạo tám chi làm con đường bằng phẳng, thẳng đến Niết-bàn." }
   - { q: "Câu kết của mỗi ví dụ là gì?", a: "Hai mươi chín ví dụ đầu cùng kết: tỳ-kheo, tỳ-kheo-ni nào thành tựu điều ấy thì bỏ được ác, tu tập điều thiện. Ví dụ thứ ba mươi, tự quán tâm mình, kết bằng việc có thể kính trọng, phụng sự Thế Tôn, Pháp và chúng tỳ-kheo." }
   - { q: "MA69 có kinh tương đương không?", a: "Trang /api/parallels của SuttaCentral không ghi kinh tương đương nào cho MA69, kể cả Trung Bộ (MN) và Trường Bộ (DN)." }
-source: "CBETA T26 (Trung A-hàm), quyển 15, kinh số 69 + bản Việt Tuệ Sỹ trên SuttaCentral"
+source: "CBETA T26 (Trung A-hàm), quyển 15, kinh số 69 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Tập tương ưng (MA42-57): bắt đầu từ [MA42 - 
 
 Phật ở thành [Vương Xá](/tra-cuu/vuong-xa/), rừng Trúc, vườn Ca-lan-đa, an cư mùa mưa cùng đại chúng. Ngày rằm, Phật tụng giới, rồi ngồi trước chúng. Kinh mở đầu quyển 15, là kinh thứ năm của phẩm Vương tương ưng. Ghi chú cuối kinh của CBETA: 2.388 chữ.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
 ## Ai kính trọng được chúng tỳ-kheo?
 
@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">“Này Xá-lợi-phất, chúng Tỳ-kheo tĩnh tọa, im lặng, rất im lặng, không có thụy miên vì đã dứt trừ ấm cái. Chúng Tỳ-kheo ngồi thậm thâm, rất thậm thâm; tịch tĩnh, rất tịch tĩnh; vi diệu, rất vi diệu. Ai là người có thể kính trọng, phụng sự chúng Tỳ-kheo?”</p>
 <p class="viet">Tôn giả Xá-lợi-phất từ chỗ ngồi đứng dậy, kéo lệch vai áo đang mặc, chắp tay hướng về Đức Phật, bạch rằng:</p>
 <p class="viet">“Bạch Thế Tôn, chúng Tỳ-kheo tĩnh tọa, im lặng, rất im lặng, không có thụy miên vì đã trừ ấm cái. Chúng Tỳ-kheo ngồi thậm thâm, rất thậm thâm; tịch tĩnh, rất tịch tĩnh; vi diệu, rất vi diệu như thế. Bạch Thế Tôn, không ai là người có thể kính trọng, phụng sự chúng Tỳ-kheo, chỉ có Đức Thế Tôn mới có thể phụng sự, kính trọng Pháp và chúng Tỳ-kheo cùng với giới, bất phóng dật, bố thí và định. Chỉ có Đức Thế Tôn mới có thể kính trọng, phụng sự mà thôi.”</p>
-<span class="kinh-cite">MA 69 - T26 0518c18–c27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma69/vi/tue_sy" target="_blank" rel="noopener">ma69/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
+<span class="kinh-cite">MA 69 - T26 0518c18–c27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma69/vi/tue_sy" target="_blank" rel="noopener">ma69/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
 </div></div>
 
 ## Ví dụ thứ nhất: đồ trang sức
@@ -53,7 +53,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="han">猶如王及大臣有種種嚴飾具，繒綵錦罽、指環、臂釧、肘瓔、咽鉗、生色珠鬘。舍梨子！如是，比丘、比丘尼以戒德為嚴飾具。舍梨子！若比丘、比丘尼成就戒德為嚴飾具者，便能捨惡，修習於善。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như vương (vượng) cập đại thần hữu chủng (chúng) chủng nghiêm sức cụ, tăng thải cẩm kế, chỉ hoàn, tý xuyến, trửu anh, yết kiềm, sinh sắc châu man. Xá lê tử! Như thị, Tỳ-kheo, Tỳ-kheo ni dĩ giới đức vi (vy, vị) nghiêm sức cụ. Xá lê tử! Nhược Tỳ-kheo, Tỳ-kheo ni thành tựu giới đức vi nghiêm sức cụ giả, tiện năng xả ác (ố, ô), tu tập ư thiện.</p>
 <p class="viet">cũng giống như vua và đại thần có đầy đủ các thứ trang sức, lụa, tơ, gấm, len, nhẫn tay, xuyến cườm tay, chuỗi ngọc khuỷu tay, kiềng đeo cổ, vàng bạc, châu ngọc cài mái tóc. Xá-lợi-phất, Tỳ-kheo, Tỳ-kheo-ni cũng giống như thế, dùng giới đức để làm đồ trang sức. Này Xá-lợi-phất, Tỳ-kheo, Tỳ-kheo-ni nào thành tựu giới đức để dùng làm đồ trang sức, thảy đều có thể xả bỏ điều ác, tu tập điều thiện.</p>
-<span class="kinh-cite">MA 69 - T26 0519a02–a07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma69/vi/tue_sy" target="_blank" rel="noopener">ma69/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
+<span class="kinh-cite">MA 69 - T26 0519a02–a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma69/vi/tue_sy" target="_blank" rel="noopener">ma69/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
 </div></div>
 
 ## Ví dụ thứ hai mươi hai: con đường
@@ -62,7 +62,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="han">猶如王及大臣有好道路，平正坦然，唯趣園觀。舍梨子！如是，比丘、比丘尼以八支聖道為道路，平正坦然，唯趣涅槃。舍梨子！若比丘、比丘尼成就八支聖道以為道路，平正坦然，唯趣涅槃者，便能捨惡，修習於善。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như vương (vượng) cập đại thần hữu hảo (hiếu) đạo lộ, bình chính thản nhiên, duy thú viên quán (quan). Xá lê tử! Như thị, Tỳ-kheo, Tỳ-kheo ni dĩ bát chi thánh đạo vi (vy, vị) đạo lộ, bình chính thản nhiên, duy thú Niết-bàn. Xá lê tử! Nhược Tỳ-kheo, Tỳ-kheo ni thành tựu bát chi thánh đạo dĩ vi đạo lộ, bình chính thản nhiên, duy thú Niết-bàn giả, tiện năng xả ác (ố, ô), tu tập ư thiện.</p>
 <p class="viet">cũng như vua và đại thần có đường đi tốt đẹp, bằng phẳng, ngay ngắn, trực chỉ đến các công viên, thì này Xá-lợi-phất, Tỳ-kheo, Tỳ-kheo-ni dùng Thánh đạo tám chi làm con đường bằng phẳng, ngay ngắn, trực chỉ Niết-bàn cũng giống như thế. Này Xá-lợi-phất, Tỳ-kheo, Tỳ-kheo-ni nào thành tựu Thánh đạo tám chi dùng làm con đường bằng phẳng, ngay ngắn, trực chỉ Niết-bàn, vị ấy liền xả bỏ điều ác, tu tập điều thiện.</p>
-<span class="kinh-cite">MA 69 - T26 0520a02–a07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma69/vi/tue_sy" target="_blank" rel="noopener">ma69/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
+<span class="kinh-cite">MA 69 - T26 0520a02–a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma69/vi/tue_sy" target="_blank" rel="noopener">ma69/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
 </div></div>
 
 ## Ví dụ thứ ba mươi: tắm sạch
@@ -71,7 +71,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="han">猶如王及大臣極淨沐浴，好香塗身，身極清淨。舍梨子！如是，比丘、比丘尼以自觀己心為身極淨。舍梨子！若比丘、比丘尼成就自觀己心為身淨者，便能敬重奉事世尊、法及比丘眾、戒、不放逸、布施及定。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như vương (vượng) cập đại thần cực tịnh mộc dục, hảo (hiếu) hương đồ thân, thân cực thanh tịnh. Xá lê tử! Như thị, Tỳ-kheo, Tỳ-kheo ni dĩ tự quán (quan) kỷ tâm vi (vy, vị) thân cực tịnh. Xá lê tử! Nhược Tỳ-kheo, Tỳ-kheo ni thành tựu tự quán kỷ tâm vi thân tịnh giả, tiện năng kính trọng (trùng) phụng sự Thế Tôn, pháp cập Tỳ-kheo chúng, giới, bất phóng dật, bố thí (thi, dị, thỉ) cập định. ”</p>
 <p class="viet">cũng như vua và đại thần tắm nước trong mát, thoa bột hương tốt khiến thân thể thơm sạch, thì này Xá-lợi-phất, Tỳ-kheo, Tỳ-kheo-ni tự quán tâm mình, khiến cho thân tịch tịnh, cũng giống như thế. Này Xá-lợi-phất, Tỳ-kheo, Tỳ-kheo-ni nào thành tựu việc quán tâm mình, khiến cho thân tịch tịnh, vị ấy có thể kính trọng, phụng sự Thế Tôn, Pháp và Chúng Tỳ-kheo, cùng với giới, bất phóng dật, bố thí và định.”</p>
-<span class="kinh-cite">MA 69 - T26 0520b08–b13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma69/vi/tue_sy" target="_blank" rel="noopener">ma69/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
+<span class="kinh-cite">MA 69 - T26 0520b08–b13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma69/vi/tue_sy" target="_blank" rel="noopener">ma69/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
 </div></div>
 
 ## Giải thích
@@ -100,10 +100,10 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Xá-lợi-phất](/tra-cuu/sariputta/)
+- **Nhân vật:** [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/)
 - **Địa danh:** [Vương Xá](/tra-cuu/vuong-xa/)
 - **Thuật ngữ:** [Bát chánh đạo](/tra-cuu/bat-chanh-dao/) · [Tứ thiền](/tra-cuu/tu-thien/) · [Bất phóng dật](/tra-cuu/bat-phong-dat/) · [Niết-bàn](/tra-cuu/niet-ban/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=rằm tụng giới (tóm), ¶2-4=hỏi đáp với Xá-lợi-phất (trích), ¶5=ví dụ 1 (trích), ¶6-25=ví dụ 2-21 (tóm, bảng), ¶26=ví dụ 22 (trích), ¶27-33=ví dụ 23-29 (tóm), ¶34=ví dụ 30 (trích) -->
@@ -113,6 +113,6 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 15, kinh số 69: [CBETA T0026_015](https://cbetaonline.dila.edu.tw/zh/T0026_015)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma69/vi/tue_sy](https://suttacentral.net/ma69/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma69/vi/tue_sy](https://suttacentral.net/ma69/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma69](https://suttacentral.net/ma69)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

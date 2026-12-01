@@ -14,7 +14,7 @@ faq:
   - { q: "Bảy thiện pháp trong MA3 là gì?", a: "Tín kiên cố, tàm (biết xấu hổ), quý (biết hổ thẹn), tinh tấn, đa văn, chánh niệm và trí tuệ. Chúng lần lượt ứng với vọng gác, hào sâu, đường quanh thành, bốn binh chủng, binh khí, đại tướng giữ cửa và tường cao." }
   - { q: "Bốn tăng thượng tâm là gì?", a: "Là bốn thiền, từ Sơ thiền đến Tứ thiền. Kinh ví chúng với bốn kho lương: nước cỏ củi gỗ, lúa gạo lúa mạch, các loại đậu, và bơ dầu mật đường cá muối thịt khô." }
   - { q: "MA3 tương đương kinh nào?", a: "Theo SuttaCentral, MA3 tương đương AN7.67 (Nagaropama Sutta) trong Tăng Chi Bộ và EA39.4. Không có kinh Trung Bộ tương đương." }
-source: "CBETA T26 (Trung A-hàm), quyển 1, tr. 422c09-424a12 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.67 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 1, tr. 422c09-424a12 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.67 (SuttaCentral)"
 draft: false
 ---
 
@@ -38,7 +38,7 @@ Kinh được thuyết tại nước [Xá-vệ](/tra-cuu/savatthi/), trong [rừ
 <p class="viet">Một thời Đức Phật trú nước Xá-vệ, ở trong Thắng Lâm Lâm vườn Cấp Cô Độc.</p>
 <p class="viet">Bấy giờ Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Như vương thành ở biên giới có đầy đủ điều kiện và bốn thứ lương thực sung túc dễ tìm không khó; do đó vương thành không bị ngoại địch đánh phá, ngoại trừ tự phá hoại từ bên trong.</p>
-<span class="kinh-cite">MA 3 - T26 0422c10–c13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 3 - T26 0422c10–c13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ## Vương thành ở biên giới
@@ -51,7 +51,7 @@ Kinh kê từng điều kiện, mỗi điều đều kết bằng cùng một c�
 <p class="han">「云何王城七事具足？謂王邊城造立樓櫓，築地使堅，不可毀壞，為內安隱，制外怨敵，是謂王城一事具足。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà vương (vượng) thành thất sự cụ túc? Vị vương biên thành tạo lập lâu lỗ, trúc địa sử kiên, bất khả hủy hoại, vi (vy, vị) nội an ổn, chế ngoại oán địch, thị vị vương thành nhất sự cụ túc.</p>
 <p class="viet">“Những gì là bảy điều kiện mà Vương thành có đầy đủ? Đó là vương thành ở biên giới xây cất vọng gác, đắp đất cho chắc không thể phá vỡ, để bên trong được an ổn, chế ngự oán địch bên ngoài. Đó là việc đầy đủ thứ nhất của vương thành.</p>
-<span class="kinh-cite">MA 3 - T26 0422c13–c15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 3 - T26 0422c13–c15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 Điều kiện thứ sáu, vị đại tướng giữ cửa, được tả kỹ nhất:
@@ -60,7 +60,7 @@ Kinh kê từng điều kiện, mỗi điều đều kết bằng cùng một c�
 <p class="han">復次，如王邊城立守門大將，明略智辯，勇毅奇謀，善則聽入，不善則禁，為內安隱，制外怨敵，是謂王城六事具足。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục (phúc) thứ, như vương (vượng) biên thành lập thủ môn đại tướng (tương, thương), minh lược trí biện, dũng nghị kỳ mưu, thiện tắc thính nhập, bất thiện tắc cấm, vi (vy, vị) nội an ổn, chế ngoại oán địch, thị vị vương thành lục sự cụ túc.</p>
 <p class="viet">“Lại nữa, như vương thành ở biên giới lập vị đại tướng trấn thủ, sáng suốt, thao lược, cơ trí, tháo vác, dũng mãnh, cương nghị, giỏi mưu chước, người lành thì cho vào, kẻ không lương thiện thì ngăn cấm, để bên trong được an ổn, chế ngự oán địch bên ngoài. Đó là việc làm đầy đủ thứ sáu của vương thành.</p>
-<span class="kinh-cite">MA 3 - T26 0422c24–c26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 3 - T26 0422c24–c26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ### Bốn thứ lương thực
@@ -75,7 +75,7 @@ Bốn kho lương được kể theo cùng khung lặp với bảy điều kiệ
 <p class="han">「如是，若聖弟子亦得七善法，逮四增上心，易不難得。是故聖弟子不為魔王之所得便，亦不隨惡不善之法，不為染污所染，不復更受生也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị, nhược thánh đệ tử diệc đắc thất thiện pháp, đãi tứ tăng thượng tâm, dị (dịch) bất nan (nạn) đắc. Thị cố thánh đệ tử bất vi (vy, vị) Ma vương (vượng) chi sở đắc tiện, diệc bất tùy ác (ố, ô) bất thiện chi pháp, bất vi nhiễm ô sở nhiễm, bất phục (phúc) cánh (canh) thọ sinh dã.</p>
 <p class="viet">“Cũng vậy, nếu Thánh đệ tử cũng được bảy thiện pháp và bốn tăng thượng tâm, dễ được không khó, vì thế Thánh đệ tử không bị ma vương lung lạc cũng không theo pháp ác bất thiện, không bị ô nhiễm bởi phiền não, không còn thọ sanh trở lại.</p>
-<span class="kinh-cite">MA 3 - T26 0423a11–a14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 3 - T26 0423a11–a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ### Bảy thiện pháp
@@ -86,14 +86,14 @@ Thiện pháp thứ nhất là tín kiên cố; thiện pháp thứ bảy là tr
 <p class="han">「云何聖弟子得七善法？謂聖弟子得堅固信，深著如來，信根已立，終不隨外沙門、梵志，若天、魔、梵及餘世間，是謂聖弟子得一善法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà thánh đệ tử đắc thất thiện pháp? Vị thánh đệ tử đắc kiên cố tín, thâm trước (trứ) Như Lai, tín căn dĩ lập, chung bất tùy ngoại Sa-môn, Phạm-chí, nhược thiên, ma, phạm cập dư thế gian, thị vị thánh đệ tử đắc nhất thiện pháp.</p>
 <p class="viet">“Bảy thiện pháp mà Thánh đệ tử có được là những gì? Đó là Thánh đệ tử có tín kiên cố, tin sâu nơi Như Lai, tín căn đã vững, trọn không tin theo Sa-môn, Bà-la-môn, ngoại đạo, cũng như Thiên ma, Phạm thiên, và các hạng thế gian khác. Đó là Thánh đệ tử được thiện pháp thứ nhất.</p>
-<span class="kinh-cite">MA 3 - T26 0423a14–a17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 3 - T26 0423a14–a17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thiện pháp thứ bảy: trí tuệ - MA 3 ¶22</div><div class="kinh-body">
 <p class="han">復次，聖弟子修行智慧，觀興衰法，得如此智，聖慧明達，分別曉了，以正盡苦，是謂聖弟子得七善法也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục (phúc) thứ, thánh đệ tử tu hành (hạnh, hàng, hạng) trí tuệ, quán (quan) hưng suy pháp, đắc như thử trí, thánh tuệ minh đạt, phân (phận) biệt hiểu liễu, dĩ chính tận khổ, thị vị thánh đệ tử đắc thất thiện pháp dã.</p>
 <p class="viet">“Lại nữa, Thánh đệ tử tu hành trí tuệ, quán sát pháp hưng suy. Do có trí như vậy, bằng sự phân biệt tỏ tường và thấu suôt của trí tuệ bậc Thánh mà chân chánh diệt tận khổ. Đó là thiện pháp thứ bảy mà Thánh đệ tử có được.</p>
-<span class="kinh-cite">MA 3 - T26 0423b02–b04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 3 - T26 0423b02–b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ### Bốn tăng thượng tâm
@@ -108,28 +108,28 @@ Phần cuối kinh ghép lại từng cặp. Dưới đây trích ba cặp: vọ
 <p class="han">如王邊城造立樓櫓，築地使堅，不可毀壞，為內安隱，制外怨敵。如是，聖弟子得堅固信，深著如來，信根已立，終不隨外沙門，梵志，若天、魔、梵及餘世間，是謂聖弟子得信樓櫓，除惡不善，修諸善法也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như vương (vượng) biên thành tạo lập lâu lỗ, trúc địa sử kiên, bất khả hủy hoại, vi (vy, vị) nội an ổn, chế ngoại oán địch. Như thị, thánh đệ tử đắc kiên cố tín, thâm trước (trứ) Như Lai, tín căn dĩ lập, chung bất tùy ngoại Sa-môn, Phạm-chí, nhược thiên, ma, phạm cập dư thế gian, thị vị thánh đệ tử đắc tín lâu lỗ, trừ ác (ố, ô) bất thiện, tu chư thiện pháp dã.</p>
 <p class="viet">“Như vương thành ở biên giới xây cất vọng gác, đắp đất cho chắc không thể phá vỡ, để bên trong được an ổn và chế ngự oán địch bên ngoài. Cũng vậy, Thánh đệ tử có tín kiên cố, tin sâu nơi Như Lai, tín căn đã lập, trọn không theo Sa-môn, Bà-la-môn, Ngoại đạo, cũng như Thiên ma, Phạm thiên và các hạng thế gian khác. Đó là Thánh đệ tử có vọng gác tín tâm để trừ ác và bất thiện, tu các thiện pháp.</p>
-<span class="kinh-cite">MA 3 - T26 0423b19–b23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 3 - T26 0423b19–b23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Đại tướng giữ cửa là niệm - MA 3 ¶33</div><div class="kinh-body">
 <p class="han">「如王邊城立守門大將，明略智辯，勇毅奇謀，善則聽入，不善則禁，為內安隱，制外怨敵。如是，聖弟子常行於念，成就正念，久所曾習，久所曾聞，恒憶不忘，是謂聖弟子得念守門大將，除惡不善，修諸善法也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như vương (vượng) biên thành lập thủ môn đại tướng (tương, thương), minh lược trí biện, dũng nghị kỳ mưu, thiện tắc thính nhập, bất thiện tắc cấm, vi (vy, vị) nội an ổn, chế ngoại oán địch. Như thị, thánh đệ tử thường hành (hạnh, hàng, hạng) ư niệm, thành tựu chính niệm, cửu sở tằng tập, cửu sở tằng văn, hằng ức bất vong, thị vị thánh đệ tử đắc niệm thủ môn đại tướng, trừ ác (ố, ô) bất thiện, tu chư thiện pháp dã.</p>
 <p class="viet">“Như vương thành ở biên giới lập vị đại tướng trấn thủ sáng suốt, thao lược, cơ trí, tháo vác, dũng mãnh, cương nghị, giỏi mưu chước, người hiền thì cho vào, kẻ bất lương thì ngăn cấm, để bên trong được an ổn và chế ngự oán địch bên ngoài. Cũng vậy, Thánh đệ tử luôn sống chánh niệm, thành tựu chánh niệm, những gì đã từng thực tập từ lâu, đã từng nghe từ lâu, nhớ luôn không quên. Đó là Thánh đệ tử có đại tướng trấn thủ niệm để trừ ác và bất thiện, tu các thiện pháp.</p>
-<span class="kinh-cite">MA 3 - T26 0423c14–c19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 3 - T26 0423c14–c19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Bức tường trí tuệ - MA 3 ¶34</div><div class="kinh-body">
 <p class="han">「如王邊城築立高牆，令極牢固，泥塗堊灑，為內安隱，制外怨敵。如是，聖弟子修行智慧，觀興衰法，得如此智，聖慧明達，分別曉了，以正盡苦，是謂聖弟子得智慧牆，除惡不善，修諸善法也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như vương (vượng) biên thành trúc lập cao tường, lệnh (linh) cực lao cố, nê đồ ác sái, vi (vy, vị) nội an ổn, chế ngoại oán địch. Như thị, thánh đệ tử tu hành (hạnh, hàng, hạng) trí tuệ, quán (quan) hưng suy pháp, đắc như thử trí, thánh tuệ minh đạt, phân (phận) biệt hiểu liễu, dĩ chính tận khổ, thị vị thánh đệ tử đắc trí tuệ tường, trừ ác (ố, ô) bất thiện, tu chư thiện pháp dã.</p>
 <p class="viet">“Như vương thành ở biên giới xây đắp tường cao cho thật kiên cố, trét bùn tô đất, để bên trong được an ổn, và chế ngự oán địch bên ngoài. Cũng vậy Thánh đệ tử tu hành trí tuệ, quán pháp hưng suy. Bằng Thánh tuệ phân biệt tỏ tường và thấu suốt mà chân chánh diệt tận khổ. Đó là Thánh đệ tử có bức tường trí tuệ, để trừ ác và bất thiện, tu các thiện pháp.</p>
-<span class="kinh-cite">MA 3 - T26 0423c19–c23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 3 - T26 0423c19–c23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kho nước cỏ củi gỗ là Sơ thiền - MA 3 ¶35</div><div class="kinh-body">
 <p class="han">「如王邊城水草樵木，資有豫備，為內安隱，制外怨敵。如是，聖弟子離欲、離惡不善之法，有覺、有觀，離生喜樂，逮初禪成就遊，樂住無乏，安隱快樂，自致涅槃也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như vương (vượng) biên thành thủy thảo tiều mộc, tư hữu dự bị, vi (vy, vị) nội an ổn, chế ngoại oán địch. Như thị, thánh đệ tử ly dục, ly ác (ố, ô) bất thiện chi pháp, hữu giác (giáo), hữu quán (quan), ly sinh hỷ lạc (nhạc, nhạo), đãi sơ thiền thành tựu du, lạc trụ vô phạp, an ổn khoái lạc, tự trí Niết-bàn dã.</p>
 <p class="viet">“Như vương thành ở biên giới có chuẩn bị sẵn nước, cỏ, củi, gỗ, để bên trong được an ổn và chế ngự oán địch bên ngoài. Cũng vậy, Thánh đệ tử ly dục và ác bất thiện pháp, có tầm có tứ, có hỷ lạc do viễn ly, thành tựu an trụ Sơ thiền, sống an lạc không thiếu thốn, an ổn khoái lạc, tự mình đi đến Niết-bàn.</p>
-<span class="kinh-cite">MA 3 - T26 0423c23–c27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 3 - T26 0423c23–c27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 | Thành biên ải | Thánh đệ tử (MA3) |
@@ -152,7 +152,7 @@ Phần cuối kinh ghép lại từng cặp. Dưới đây trích ba cặp: vọ
 <p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>
 <p class="viet">Phật thuyết như vậy. Các Thầy Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 3 - T26 0424a10–a11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 3 - T26 0424a10–a11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma3/vi/tue_sy" target="_blank" rel="noopener">ma3/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ## Giải thích
@@ -185,7 +185,7 @@ Phần cuối kinh ghép lại từng cặp. Dưới đây trích ba cặp: vọ
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Ma vương](/tra-cuu/ma-vuong/)
 - **Địa danh:** [Xá-vệ](/tra-cuu/savatthi/) · [Rừng Thắng Lâm / Kỳ Viên](/tra-cuu/ky-vien/)
 - **Thuật ngữ:** [Tín](/tra-cuu/tin-saddha/) · [Tinh tấn](/tra-cuu/tinh-tan/) · [Đa văn](/tra-cuu/da-van/) · [Chánh niệm](/tra-cuu/chanh-niem/) · [Trí tuệ](/tra-cuu/tue-panna/) · [Bốn thiền](/tra-cuu/tu-thien/) · [Niết-bàn](/tra-cuu/niet-ban/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-2=Mở đầu, ¶3=Bảy điều kiện (thứ nhất trích), ¶4-7=Bảy điều kiện (bảng), ¶8=Bảy điều kiện (thứ sáu trích), ¶9=Bảy điều kiện (bảng), ¶10-13=Bốn thứ lương thực, ¶14=Bốn thứ lương thực (tổng kết), ¶15=Áp dụ vào Thánh đệ tử, ¶16=Bảy thiện pháp (tín), ¶17-21=Bảy thiện pháp (bảng), ¶22=Bảy thiện pháp (trí tuệ), ¶23-26=Bốn tăng thượng tâm, ¶27=Bốn tăng thượng tâm (tổng kết), ¶28=Ghép cặp vọng gác, ¶29-32=Ghép cặp (bảng), ¶33=Ghép cặp đại tướng, ¶34=Ghép cặp tường cao, ¶35=Ghép cặp Sơ thiền, ¶36-38=Ghép cặp lương thực (bảng), ¶39=Kết kinh -->
@@ -195,7 +195,7 @@ Phần cuối kinh ghép lại từng cặp. Dưới đây trích ba cặp: vọ
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 1, kinh số 3, tr. 422c09-424a12: [CBETA T0026_001](https://cbetaonline.dila.edu.tw/zh/T0026_001)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma3/vi/tue_sy](https://suttacentral.net/ma3/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma3/vi/tue_sy](https://suttacentral.net/ma3/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma3](https://suttacentral.net/ma3)
 - Pāḷi tương đương: AN7.67, [suttacentral.net/an7.67](https://suttacentral.net/an7.67)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

@@ -12,7 +12,7 @@ source: "SuttaCentral — MN 97 (Dhanañjāni Sutta), Pāḷi Mahāsaṅgīti + 
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Tôn giả [Sāriputta](/tra-cuu/sariputta/) nghe tin Bà-la-môn [Dhanañjāni](/tra-cuu/dhananjani/) ở [Vương Xá](/tra-cuu/rajagaha/) sống phóng dật — ỷ thế vua bóc lột dân, ỷ thế dân bóc lột vua — nên tìm đến tận nơi. Dhanañjāni chống chế: còn **mười** bổn phận phải lo (cha mẹ, vợ con, tôi tớ, bạn bè, bà con, tân khách, tổ tiên, chư Thiên, vua chúa, và tấm thân này) nên không thể không phóng dật. Sāriputta vặn hai vòng: **vòng một**, kẻ làm phi pháp *vì* bất cứ ai cũng bị ngục tốt kéo xuống địa ngục, không một người nào gánh thay được; **vòng hai**, vẫn có những nghề đúng pháp để chu toàn cả mười bổn phận ấy mà không phải tạo ác. Ít lâu sau Dhanañjāni mắc trọng bệnh, cho người mời Sāriputta đến; biết ông vốn ái luyến Phạm thiên, Sāriputta lần theo **mười một** cõi (từ địa ngục lên tới Phạm thiên giới) rồi dạy [bốn tâm vô lượng](/tra-cuu/tu-vo-luong-tam/) — từ, bi, hỷ, xả — làm con đường cộng trú với Phạm thiên. Dhanañjāni mệnh chung, sanh lên Phạm thiên giới. Nhưng [Đức Phật](/tra-cuu/duc-phat/) nêu rõ: Sāriputta đã an trú ông vào **Phạm thiên giới thấp kém** rồi bỏ đi *khi còn việc cao hơn cần làm* — một câu hỏi để ngỏ: dừng lại ở cõi trời, hay đưa người ta đi xa hơn tới giải thoát?
+> **Tóm tắt nhanh:** Tôn giả [Sāriputta](/tra-cuu/sariputta/) nghe tin Bà-la-môn [Dhanañjāni](/tra-cuu/dhananjani/) ở [Vương Xá](/tra-cuu/rajagaha/) sống phóng dật — ỷ thế vua bóc lột dân, ỷ thế dân bóc lột vua — nên tìm đến tận nơi. Dhanañjāni chống chế: còn **mười** bổn phận phải lo (cha mẹ, vợ con, tôi tớ, bạn bè, bà con, tân khách, tổ tiên, chư Thiên, vua chúa, và tấm thân này) nên không thể không phóng dật. Tôn giả Sāriputta vặn hai vòng: **vòng một**, kẻ làm phi pháp *vì* bất cứ ai cũng bị ngục tốt kéo xuống địa ngục, không một người nào gánh thay được; **vòng hai**, vẫn có những nghề đúng pháp để chu toàn cả mười bổn phận ấy mà không phải tạo ác. Ít lâu sau Dhanañjāni mắc trọng bệnh, cho người mời Tôn giả Sāriputta đến; biết ông vốn ái luyến Phạm thiên, Tôn giả Sāriputta lần theo **mười một** cõi (từ địa ngục lên tới Phạm thiên giới) rồi dạy [bốn tâm vô lượng](/tra-cuu/tu-vo-luong-tam/) — từ, bi, hỷ, xả — làm con đường cộng trú với Phạm thiên. Dhanañjāni mệnh chung, sanh lên Phạm thiên giới. Nhưng [Đức Phật](/tra-cuu/duc-phat/) nêu rõ: Tôn giả Sāriputta đã an trú ông vào **Phạm thiên giới thấp kém** rồi bỏ đi *khi còn việc cao hơn cần làm* — một câu hỏi để ngỏ: dừng lại ở cõi trời, hay đưa người ta đi xa hơn tới giải thoát?
 
 > 🔗 **Song tạng:** Bản Hán tương đương — [MA27 - Kinh Phạm Chí Đà-nhiên](/blog/ma27-kinh-pham-chi-da-nhien-pham-chi-da-nhien-kinh/). Bản Hán cho Đà-nhiên quy y Tam Bảo ngay lần gặp đầu lúc còn khỏe, vòng một chỉ bốn vế (so với mười bổn phận), và không gọi Phạm thiên là "giới thấp kém".
 
@@ -34,7 +34,7 @@ Kinh là bài thứ bảy của phẩm Bà-la-môn (<span class="deva" lang="pi-
 
 ## Tin về Bà-la-môn Dhanañjāni
 
-Một vị tỳ-kheo an cư mùa mưa ở Vương Xá tìm đến Nam Sơn thăm Sāriputta. Hỏi thăm xong về sức khỏe của Thế Tôn và chúng Tăng, Sāriputta nhắc tới một người quen cũ: Bà-la-môn Dhanañjāni ở cổng Taṇḍulapāla, và hỏi ông ấy có **không phóng dật** (*appamatta*) chăng. Câu trả lời là một bản tường thuật không chút nể nang.
+Một vị tỳ-kheo an cư mùa mưa ở Vương Xá tìm đến Nam Sơn thăm Tôn giả Sāriputta. Hỏi thăm xong về sức khỏe của Thế Tôn và chúng Tăng, Tôn giả Sāriputta nhắc tới một người quen cũ: Bà-la-môn Dhanañjāni ở cổng Taṇḍulapāla, và hỏi ông ấy có **không phóng dật** (*appamatta*) chăng. Câu trả lời là một bản tường thuật không chút nể nang.
 
 <div class="kinh"><div class="kinh-head">Lời vị tỳ-kheo kể - MN97 2</div><div class="kinh-body">
 <p class="pali">“Kuto panāvuso, dhanañjānissa brāhmaṇassa appamādo? Dhanañjāni, āvuso, brāhmaṇo rājānaṁ nissāya brāhmaṇagahapatike vilumpati, brāhmaṇagahapatike nissāya rājānaṁ vilumpati. Yāpissa bhariyā saddhā saddhakulā ānītā sāpi kālaṅkatā; aññāssa bhariyā assaddhā assaddhakulā ānītā”ti.</p>
@@ -42,11 +42,11 @@ Một vị tỳ-kheo an cư mùa mưa ở Vương Xá tìm đến Nam Sơn thăm
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn97/pli/ms" target="_blank" rel="noopener">mn97:2.12–2.15</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn97/vi/minh_chau" target="_blank" rel="noopener">mn97/vi/minh_chau</a>)</span>
 </div></div>
 
-Theo Chú giải (<span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī*), "ỷ thế vua" nghĩa là Dhanañjāni được vua phái đi thu lúa gạo "mà không làm tổn thương dân chúng", nhưng ông thu vét hết, đưa về nhà mình rất nhiều, nộp vào hoàng cung ít ỏi; khi dân kêu than thì ông lấy cớ lệnh vua, khi vua hỏi thì ông đổ cho mùa ruộng ít lúa — hai đầu đều bị ông lợi dụng. Người vợ trước có lòng tin (<span class="deva" lang="pi-Deva">सद्धा</span> *saddhā*) đã mất; người vợ mới không có lòng tin, nên nếp nhà càng rời xa chánh pháp. Nghe vậy Sāriputta nói đó là "tin không tốt lành", và mong có dịp gặp để chuyện trò.
+Theo Chú giải (<span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī*), "ỷ thế vua" nghĩa là Dhanañjāni được vua phái đi thu lúa gạo "mà không làm tổn thương dân chúng", nhưng ông thu vét hết, đưa về nhà mình rất nhiều, nộp vào hoàng cung ít ỏi; khi dân kêu than thì ông lấy cớ lệnh vua, khi vua hỏi thì ông đổ cho mùa ruộng ít lúa — hai đầu đều bị ông lợi dụng. Người vợ trước có lòng tin (<span class="deva" lang="pi-Deva">सद्धा</span> *saddhā*) đã mất; người vợ mới không có lòng tin, nên nếp nhà càng rời xa chánh pháp. Nghe vậy Tôn giả Sāriputta nói đó là "tin không tốt lành", và mong có dịp gặp để chuyện trò.
 
 ## Tôn giả Sāriputta tìm đến
 
-Ở Nam Sơn cho đến khi vừa ý, Sāriputta tuần tự du hành về Vương Xá, cũng trú tại Trúc Lâm. Một buổi sáng, trên đường khất thực trở về, ngài chủ động đi đến chỗ Dhanañjāni đang cho vắt sữa bò ngoài thành. Người Bà-la-môn mời ngài uống sữa tươi chờ đến giờ cơm; Sāriputta từ chối vì đã ăn xong, chỉ hẹn Dhanañjāni ra gốc cây nơi ngài nghỉ trưa.
+Ở Nam Sơn cho đến khi vừa ý, Tôn giả Sāriputta tuần tự du hành về Vương Xá, cũng trú tại Trúc Lâm. Một buổi sáng, trên đường khất thực trở về, ngài chủ động đi đến chỗ Dhanañjāni đang cho vắt sữa bò ngoài thành. Người Bà-la-môn mời ngài uống sữa tươi chờ đến giờ cơm; Tôn giả Sāriputta từ chối vì đã ăn xong, chỉ hẹn Dhanañjāni ra gốc cây nơi ngài nghỉ trưa.
 
 <div class="kinh"><div class="kinh-head">Lời mời sữa - MN97 4</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘इतो, भो सारिपुत्त, पयो, पीयतं ताव भत्तस्स कालो भविस्सती’’ति। ‘‘अलं, ब्राह्मण। कतं मे अज्‍ज भत्तकिच्‍चं। अमुकस्मिं मे रुक्खमूले दिवाविहारो भविस्सति। तत्थ आगच्छेय्यासी’’ति।</p>
@@ -58,7 +58,7 @@ Theo Chú giải (<span class="deva" lang="pi-Deva">पपञ्चसूदन�
 
 ## Mười bổn phận Dhanañjāni viện ra
 
-Ăn sáng xong, Dhanañjāni ra gốc cây. Sāriputta hỏi thẳng câu đã hỏi về ông lúc trước: "Ông có không phóng dật chăng?" Dhanañjāni đáp bằng một danh sách **mười** trách nhiệm — cũng chính là mười cái cớ.
+Ăn sáng xong, Dhanañjāni ra gốc cây. Tôn giả Sāriputta hỏi thẳng câu đã hỏi về ông lúc trước: "Ông có không phóng dật chăng?" Dhanañjāni đáp bằng một danh sách **mười** trách nhiệm — cũng chính là mười cái cớ.
 
 <div class="kinh"><div class="kinh-head">Mười bổn phận - MN97 5</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘कच्‍चासि, धनञ्‍जानि, अप्पमत्तो’’ति? ‘‘कुतो, भो सारिपुत्त, अम्हाकं अप्पमादो येसं नो मातापितरो पोसेतब्बा, पुत्तदारो पोसेतब्बो, दासकम्मकरा पोसेतब्बा, मित्तामच्‍चानं मित्तामच्‍चकरणीयं कातब्बं, ञातिसालोहितानं ञातिसालोहितकरणीयं कातब्बं, अतिथीनं अतिथिकरणीयं कातब्बं, पुब्बपेतानं पुब्बपेतकरणीयं कातब्बं, देवतानं देवताकरणीयं कातब्बं, रञ्‍ञो राजकरणीयं कातब्बं, अयम्पि कायो पीणेतब्बो ब्रूहेतब्बो’’ति?</p>
@@ -68,7 +68,7 @@ Theo Chú giải (<span class="deva" lang="pi-Deva">पपञ्चसूदन�
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn97/pli/ms" target="_blank" rel="noopener">mn97:5.3–5.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn97/vi/minh_chau" target="_blank" rel="noopener">mn97/vi/minh_chau</a>)</span>
 </div></div>
 
-Mười bổn phận theo thứ tự Pāḷi: (1) cha mẹ (<span class="deva" lang="pi-Deva">मातापितु</span> *mātāpitu*), (2) vợ con (<span class="deva" lang="pi-Deva">पुत्तदार</span> *puttadāra*), (3) tôi tớ và người làm (<span class="deva" lang="pi-Deva">दासकम्मकर</span> *dāsakammakara*), (4) bạn bè đồng sự (<span class="deva" lang="pi-Deva">मित्तामच्च</span> *mittāmacca*), (5) bà con huyết thống (<span class="deva" lang="pi-Deva">ञातिसालोहित</span> *ñātisālohita*), (6) tân khách (*atithi*), (7) tổ tiên (*pubbapeta*), (8) chư Thiên (<span class="deva" lang="pi-Deva">देवता</span> *devatā*), (9) vua chúa (<span class="deva" lang="pi-Deva">राज</span> *rāja*), (10) nuôi dưỡng chính tấm thân này (<span class="deva" lang="pi-Deva">कायस्स पीणना-ब्रूहना</span> *kāyassa pīṇanā-brūhanā*). Sāriputta sẽ đưa cả mười điều qua hai vòng vấn đáp.
+Mười bổn phận theo thứ tự Pāḷi: (1) cha mẹ (<span class="deva" lang="pi-Deva">मातापितु</span> *mātāpitu*), (2) vợ con (<span class="deva" lang="pi-Deva">पुत्तदार</span> *puttadāra*), (3) tôi tớ và người làm (<span class="deva" lang="pi-Deva">दासकम्मकर</span> *dāsakammakara*), (4) bạn bè đồng sự (<span class="deva" lang="pi-Deva">मित्तामच्च</span> *mittāmacca*), (5) bà con huyết thống (<span class="deva" lang="pi-Deva">ञातिसालोहित</span> *ñātisālohita*), (6) tân khách (*atithi*), (7) tổ tiên (*pubbapeta*), (8) chư Thiên (<span class="deva" lang="pi-Deva">देवता</span> *devatā*), (9) vua chúa (<span class="deva" lang="pi-Deva">राज</span> *rāja*), (10) nuôi dưỡng chính tấm thân này (<span class="deva" lang="pi-Deva">कायस्स पीणना-ब्रूहना</span> *kāyassa pīṇanā-brūhanā*). Tôn giả Sāriputta sẽ đưa cả mười điều qua hai vòng vấn đáp.
 
 ![Sơ đồ hai vòng vấn đáp của Tôn giả Sāriputta về mười bổn phận trong Kinh Dhanañjāni](/images/posts/mn97-hai-vong-v1.webp)
 
@@ -113,7 +113,7 @@ Vế cuối (vì nuôi dưỡng tấm thân) đổi một chi tiết đáng chú
 
 ## Khuôn chung vòng hai: vẫn có nghề đúng pháp để lo cho họ
 
-Vòng hai hỏi cùng mười điều nhưng theo một cách khác: *vì X mà làm phi pháp, hay vì X mà làm đúng pháp, chánh hạnh — bên nào tốt hơn?* Dhanañjāni luôn đáp: làm đúng pháp tốt hơn. Sāriputta chốt mỗi lần bằng một câu then chốt: **vẫn có những việc làm chính đáng khác** (<span class="deva" lang="pi-Deva">हेतुका धम्मिका कम्मन्ता</span> *hetukā dhammikā kammantā*) đủ sức chu toàn bổn phận ấy mà không phải tạo ác, lại gieo được phước. Dưới đây là vế đầu làm mẫu.
+Vòng hai hỏi cùng mười điều nhưng theo một cách khác: *vì X mà làm phi pháp, hay vì X mà làm đúng pháp, chánh hạnh — bên nào tốt hơn?* Dhanañjāni luôn đáp: làm đúng pháp tốt hơn. Tôn giả Sāriputta chốt mỗi lần bằng một câu then chốt: **vẫn có những việc làm chính đáng khác** (<span class="deva" lang="pi-Deva">हेतुका धम्मिका कम्मन्ता</span> *hetukā dhammikā kammantā*) đủ sức chu toàn bổn phận ấy mà không phải tạo ác, lại gieo được phước. Dưới đây là vế đầu làm mẫu.
 
 <div class="kinh"><div class="kinh-head">Khung vòng hai: vì cha mẹ - MN97 16</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘तं किं मञ्‍ञसि, धनञ्‍जानि, यो वा मातापितूनं हेतु अधम्मचारी विसमचारी अस्स, यो वा मातापितूनं हेतु धम्मचारी समचारी अस्स; कतमं सेय्यो’’ति? ‘‘यो हि, भो सारिपुत्त, मातापितूनं हेतु अधम्मचारी विसमचारी अस्स, न तं सेय्यो; यो च खो, भो सारिपुत्त, मातापितूनं हेतु धम्मचारी समचारी अस्स, तदेवेत्थ सेय्यो। अधम्मचरियाविसमचरियाहि, भो सारिपुत्त, धम्मचरियासमचरिया सेय्यो’’ति। ‘‘अत्थि खो, धनञ्‍जानि, अञ्‍ञेसं हेतुका धम्मिका कम्मन्ता, येहि सक्‍का मातापितरो चेव पोसेतुं, न च पापकम्मं कातुं, पुञ्‍ञञ्‍च पटिपदं पटिपज्‍जितुं।</p>
@@ -161,7 +161,7 @@ Nghe xong, Dhanañjāni hoan hỷ tín thọ, từ chỗ ngồi đứng dậy ra
 
 ## Cơn bệnh và lời nhắn
 
-Ít lâu sau, Dhanañjāni mắc trọng bệnh. Ông sai một người đi đến cả Thế Tôn lẫn Sāriputta, nhân danh ông cúi đầu đảnh lễ, và khẩn khoản xin Sāriputta vì lòng từ bi đến tận trú xá thăm ông.
+Ít lâu sau, Dhanañjāni mắc trọng bệnh. Ông sai một người đi đến cả Thế Tôn lẫn Tôn giả Sāriputta, nhân danh ông cúi đầu đảnh lễ, và khẩn khoản xin Tôn giả Sāriputta vì lòng từ bi đến tận trú xá thăm ông.
 
 <div class="kinh"><div class="kinh-head">Lời nhắn lúc bệnh - MN97 27</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">अथ खो धनञ्‍जानि ब्राह्मणो अपरेन समयेन आबाधिको अहोसि दुक्खितो बाळ्हगिलानो। अथ खो धनञ्‍जानि ब्राह्मणो अञ्‍ञतरं पुरिसं आमन्तेसि – ‘‘एहि त्वं, अम्भो पुरिस, येन भगवा तेनुपसङ्कम; उपसङ्कमित्वा मम वचनेन भगवतो पादे सिरसा वन्दाहि – ‘धनञ्‍जानि, भन्ते, ब्राह्मणो आबाधिको दुक्खितो बाळ्हगिलानो। सो भगवतो पादे सिरसा वन्दती’ति। येन चायस्मा सारिपुत्तो तेनुपसङ्कम; उपसङ्कमित्वा मम वचनेन आयस्मतो सारिपुत्तस्स पादे सिरसा वन्दाहि – ‘धनञ्‍जानि, भन्ते, ब्राह्मणो आबाधिको दुक्खितो बाळ्हगिलानो। सो आयस्मतो सारिपुत्तस्स पादे सिरसा वन्दती’ति। एवञ्‍च वदेहि – ‘साधु किर, भन्ते, आयस्मा सारिपुत्तो येन धनञ्‍जानिस्स ब्राह्मणस्स निवेसनं तेनुपसङ्कमतु अनुकम्पं उपादाया’’’ति।</p>
@@ -171,11 +171,11 @@ Nghe xong, Dhanañjāni hoan hỷ tín thọ, từ chỗ ngồi đứng dậy ra
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn97/pli/ms" target="_blank" rel="noopener">mn97:27.1–27.10</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn97/vi/minh_chau" target="_blank" rel="noopener">mn97/vi/minh_chau</a>)</span>
 </div></div>
 
-Người ấy làm đúng lời: đến đảnh lễ Thế Tôn, rồi đến Sāriputta thưa lại lời nhắn. Sāriputta im lặng nhận lời.
+Người ấy làm đúng lời: đến đảnh lễ Thế Tôn, rồi đến Tôn giả Sāriputta thưa lại lời nhắn. Tôn giả Sāriputta im lặng nhận lời.
 
 ## Sāriputta đến thăm — bốn ngọn đau
 
-Đến nơi, Sāriputta ngồi vào chỗ dọn sẵn và hỏi người bệnh có kham nhẫn, chịu đựng được không, khổ thọ có giảm hay tăng.
+Đến nơi, Tôn giả Sāriputta ngồi vào chỗ dọn sẵn và hỏi người bệnh có kham nhẫn, chịu đựng được không, khổ thọ có giảm hay tăng.
 
 ![Minh hoạ: Tôn giả Sāriputta ngồi bên giường bệnh, giơ tay giảng pháp cho Bà-la-môn Dhanañjāni trong căn nhà đơn sơ](/images/posts/mn97-canh-sickbed-v1.webp)
 
@@ -199,7 +199,7 @@ Dhanañjāni đáp: khổ thọ chỉ tăng không giảm, và tả cơn đau b�
 
 ## Từ địa ngục lên Phạm thiên
 
-Thay vì an ủi suông, Sāriputta dẫn người bệnh đi một "thang cảnh giới": lần lượt hỏi cõi nào tốt hơn cõi nào, từ địa ngục đi lên.
+Thay vì an ủi suông, Tôn giả Sāriputta dẫn người bệnh đi một "thang cảnh giới": lần lượt hỏi cõi nào tốt hơn cõi nào, từ địa ngục đi lên.
 
 <div class="kinh"><div class="kinh-head">Khởi đầu thang cảnh giới - MN97 30</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘तं किं मञ्‍ञसि, धनञ्‍जानि, कतमं सेय्यो – निरयो वा तिरच्छानयोनि वा’’ति? ‘‘निरया, भो सारिपुत्त, तिरच्छानयोनि सेय्यो’’ति।</p>
@@ -220,11 +220,11 @@ Cứ thế từng bậc một: bàng sanh &lt; ngạ quỷ &lt; loài Người &
 
 ![Sơ đồ mười một cảnh giới trong Kinh Dhanañjāni, từ địa ngục đi lên tới Phạm thiên giới](/images/posts/mn97-thang-canh-gioi-v1.webp)
 
-Sāriputta liền nghĩ: các Bà-la-môn này rất ái luyến Phạm thiên giới, vậy hãy giảng cho ông con đường cộng trú với Phạm thiên.
+Tôn giả Sāriputta liền nghĩ: các Bà-la-môn này rất ái luyến Phạm thiên giới, vậy hãy giảng cho ông con đường cộng trú với Phạm thiên.
 
 ## Con đường đến Phạm thiên: bốn tâm vô lượng
 
-Con đường ấy chính là [bốn tâm vô lượng](/tra-cuu/tu-vo-luong-tam/) (<span class="deva" lang="pi-Deva">ब्रह्मविहार</span> *brahmavihāra*). Sāriputta giảng vế đầu — tâm **từ** (<span class="deva" lang="pi-Deva">मेत्ता</span> *mettā*) — đầy đủ.
+Con đường ấy chính là [bốn tâm vô lượng](/tra-cuu/tu-vo-luong-tam/) (<span class="deva" lang="pi-Deva">ब्रह्मविहार</span> *brahmavihāra*). Tôn giả Sāriputta giảng vế đầu — tâm **từ** (<span class="deva" lang="pi-Deva">मेत्ता</span> *mettā*) — đầy đủ.
 
 <div class="kinh"><div class="kinh-head">Tâm từ - MN97 32</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘कतमो च, धनञ्‍जानि, ब्रह्मानं सहब्यताय मग्गो? इध, धनञ्‍जानि, भिक्खु मेत्तासहगतेन चेतसा एकं दिसं फरित्वा विहरति, तथा दुतियं, तथा ततियं, तथा चतुत्थं; इति उद्धमधो तिरियं सब्बधि सब्बत्तताय सब्बावन्तं लोकं मेत्तासहगतेन चेतसा विपुलेन महग्गतेन अप्पमाणेन अवेरेन अब्याबज्झेन फरित्वा विहरति। अयं खो, धनञ्‍जानि, ब्रह्मानं सहब्यताय मग्गो’’।</p>
@@ -242,7 +242,7 @@ Ba tâm còn lại — **bi** (<span class="deva" lang="pi-Deva">करुणा
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn97/pli/ms" target="_blank" rel="noopener">mn97:33-35.1–33-35.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn97/vi/minh_chau" target="_blank" rel="noopener">mn97/vi/minh_chau</a>)</span>
 </div></div>
 
-Nghe xong, Dhanañjāni lại nhờ Sāriputta nhân danh ông đảnh lễ Thế Tôn.
+Nghe xong, Dhanañjāni lại nhờ Tôn giả Sāriputta nhân danh ông đảnh lễ Thế Tôn.
 
 <div class="kinh"><div class="kinh-head">Lời nhờ cuối - MN97 36</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">तेन हि, भो सारिपुत्त, मम वचनेन भगवतो पादे सिरसा वन्दाहि – ‘धनञ्‍जानि, भन्ते, ब्राह्मणो आबाधिको दुक्खितो बाळ्हगिलानो। सो भगवतो पादे सिरसा वन्दती’ति।</p>
@@ -253,7 +253,7 @@ Nghe xong, Dhanañjāni lại nhờ Sāriputta nhân danh ông đảnh lễ Th�
 
 ## Sāriputta ra đi khi còn việc cao hơn
 
-Và đây là chỗ xoáy của bài kinh: Sāriputta an trú người Bà-la-môn vào **Phạm thiên giới thấp kém** rồi đứng dậy ra đi, *dầu còn những cảnh giới cao thượng hơn cần phải chứng*. Dhanañjāni mệnh chung không bao lâu sau đó, sanh lên Phạm thiên giới.
+Và đây là chỗ xoáy của bài kinh: Tôn giả Sāriputta an trú người Bà-la-môn vào **Phạm thiên giới thấp kém** rồi đứng dậy ra đi, *dầu còn những cảnh giới cao thượng hơn cần phải chứng*. Dhanañjāni mệnh chung không bao lâu sau đó, sanh lên Phạm thiên giới.
 
 <div class="kinh"><div class="kinh-head">An trú vào Phạm thiên giới thấp kém - MN97 36</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">अथ खो आयस्मा सारिपुत्तो धनञ्‍जानिं ब्राह्मणं सति उत्तरिकरणीये हीने ब्रह्मलोके पतिट्ठापेत्वा उट्ठायासना पक्‍कामि। अथ खो धनञ्‍जानि ब्राह्मणो अचिरपक्‍कन्ते आयस्मन्ते सारिपुत्ते कालमकासि, ब्रह्मलोकञ्‍च उपपज्‍जि।</p>
@@ -262,11 +262,11 @@ Và đây là chỗ xoáy của bài kinh: Sāriputta an trú người Bà-la-m�
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn97/pli/ms" target="_blank" rel="noopener">mn97:36.4–36.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn97/vi/minh_chau" target="_blank" rel="noopener">mn97/vi/minh_chau</a>)</span>
 </div></div>
 
-Thế Tôn nhắc lại đúng lời ấy với chư Tỳ-kheo: Sāriputta đã an trú Dhanañjāni vào Phạm thiên giới thấp kém rồi ra đi, dầu còn cảnh giới cao hơn cần phải chứng.
+Thế Tôn nhắc lại đúng lời ấy với chư Tỳ-kheo: Tôn giả Sāriputta đã an trú Dhanañjāni vào Phạm thiên giới thấp kém rồi ra đi, dầu còn cảnh giới cao hơn cần phải chứng.
 
 ## Kết kinh
 
-Khi Sāriputta về đến nơi và thuật lại lời đảnh lễ của Dhanañjāni, Thế Tôn hỏi thẳng vì sao chỉ dừng ở Phạm thiên giới thấp kém; Sāriputta trình bày lý do, và Thế Tôn cho biết người Bà-la-môn đã mệnh chung, sanh lên Phạm thiên giới.
+Khi Sāriputta về đến nơi và thuật lại lời đảnh lễ của Dhanañjāni, Thế Tôn hỏi thẳng vì sao chỉ dừng ở Phạm thiên giới thấp kém; Tôn giả Sāriputta trình bày lý do, và Thế Tôn cho biết người Bà-la-môn đã mệnh chung, sanh lên Phạm thiên giới.
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MN97 38</div><div class="kinh-body">
 <p class="pali">“Kiṁ pana tvaṁ, sāriputta, dhanañjāniṁ brāhmaṇaṁ sati uttarikaraṇīye hīne brahmaloke patiṭṭhāpetvā uṭṭhāyāsanā pakkanto”ti? “Mayhaṁ kho, bhante, evaṁ ahosi: ‘ime kho brāhmaṇā brahmalokādhimuttā, yannūnāhaṁ dhanañjānissa brāhmaṇassa brahmānaṁ sahabyatāya maggaṁ deseyyan’”ti. “Kālaṅkato ca, sāriputta, dhanañjāni brāhmaṇo, brahmalokañca upapanno”ti. Dhanañjānisuttaṁ niṭṭhitaṁ sattamaṁ.</p>
@@ -280,14 +280,14 @@ Khi Sāriputta về đến nơi và thuật lại lời đảnh lễ của Dhana
 
 **Hai vòng vấn đáp là một bài về nghiệp và chánh mạng.** Vòng một bác bỏ một ảo tưởng rất đời: rằng làm bậy "vì người thân", "vì bổn phận" thì gánh nặng được chia sẻ. Kinh nói ngược lại — quả của ác nghiệp là của riêng người tạo, không ai (kể cả những người được viện cớ) đỡ thay được; ở vế cuối, ngay cả tấm thân mình cũng chỉ có "những người khác" chứ không phải chính nó đứng ra xin tha. Vòng hai đóng nốt lối thoát còn lại: không thể nói "vì phải lo mười bổn phận nên đành làm phi pháp", bởi **luôn có những nghề chính đáng** (<span class="deva" lang="pi-Deva">धम्मिका कम्मन्ता</span> *dhammikā kammantā*) đủ sức chu toàn từng bổn phận ấy mà không tạo ác, lại tạo phước. Đặt cạnh tiểu sử Dhanañjāni — một người thu thuế vơ vét cả hai đầu vua và dân — thì đây là lời nhắc thẳng vào nghề của ông.
 
-**Thang cảnh giới là phương tiện khéo.** Bên giường bệnh, Sāriputta không ép người sắp chết nghe giáo lý xa lạ, mà dẫn ông đi lên theo chính thứ bậc vũ trụ quan Bà-la-môn, tới khi chạm đúng chỗ tâm ông ái luyến — Phạm thiên giới — rồi trao cho ông con đường tương ứng: bốn tâm vô lượng. Từ, bi, hỷ, xả "biến mãn khắp mười phương, quảng đại, vô biên, không hận, không sân" chính là nhân sanh làm Phạm thiên; đây là cách gặp người học ngay nơi họ đang đứng.
+**Thang cảnh giới là phương tiện khéo.** Bên giường bệnh, Tôn giả Sāriputta không ép người sắp chết nghe giáo lý xa lạ, mà dẫn ông đi lên theo chính thứ bậc vũ trụ quan Bà-la-môn, tới khi chạm đúng chỗ tâm ông ái luyến — Phạm thiên giới — rồi trao cho ông con đường tương ứng: bốn tâm vô lượng. Từ, bi, hỷ, xả "biến mãn khắp mười phương, quảng đại, vô biên, không hận, không sân" chính là nhân sanh làm Phạm thiên; đây là cách gặp người học ngay nơi họ đang đứng.
 
-**Vì sao "thấp kém" và "còn việc cao hơn"?** Kinh hai lần gọi Phạm thiên giới mà Dhanañjāni được an trú là <span class="deva" lang="pi-Deva">हीन</span> *hīna* ("thấp kém") và nói Sāriputta ra đi <span class="deva" lang="pi-Deva">सति उत्तरिकरणीये</span> *sati uttarikaraṇīye* ("khi còn việc cao hơn cần làm"). Cõi Phạm thiên tuy cao trong vòng luân hồi vẫn là hữu vi, vẫn còn tái sanh — chưa phải giải thoát. Theo Chú giải (<span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī*), sau khi nói xong bài pháp bốn câu (bốn tâm vô lượng), Sāriputta "đã không nói đến sự giải thoát với bốn Chân Lý" — tức ngài có thể dẫn người Bà-la-môn đi xa hơn, tới [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/) và đạo quả, nhưng đã dừng lại. Vì vậy Thế Tôn hỏi lại "vì sao". Cần đọc đúng sắc thái: bản kinh không ghi lời quở trách; Thế Tôn nêu rõ sự việc và hỏi lý do, Sāriputta trình bày rằng ông chiều theo chỗ người bệnh ái luyến, và Thế Tôn xác nhận kết quả Dhanañjāni đã sanh Phạm thiên. Điểm bài kinh để lại: ngay cả một cảnh trời cao cũng chưa phải đích đến mà đạo Phật nhắm tới.
+**Vì sao "thấp kém" và "còn việc cao hơn"?** Kinh hai lần gọi Phạm thiên giới mà Dhanañjāni được an trú là <span class="deva" lang="pi-Deva">हीन</span> *hīna* ("thấp kém") và nói Tôn giả Sāriputta ra đi <span class="deva" lang="pi-Deva">सति उत्तरिकरणीये</span> *sati uttarikaraṇīye* ("khi còn việc cao hơn cần làm"). Cõi Phạm thiên tuy cao trong vòng luân hồi vẫn là hữu vi, vẫn còn tái sanh — chưa phải giải thoát. Theo Chú giải (<span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī*), sau khi nói xong bài pháp bốn câu (bốn tâm vô lượng), Tôn giả Sāriputta "đã không nói đến sự giải thoát với bốn Chân Lý" — tức ngài có thể dẫn người Bà-la-môn đi xa hơn, tới [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/) và đạo quả, nhưng đã dừng lại. Vì vậy Thế Tôn hỏi lại "vì sao". Cần đọc đúng sắc thái: bản kinh không ghi lời quở trách; Thế Tôn nêu rõ sự việc và hỏi lý do, Tôn giả Sāriputta trình bày rằng ông chiều theo chỗ người bệnh ái luyến, và Thế Tôn xác nhận kết quả Dhanañjāni đã sanh Phạm thiên. Điểm bài kinh để lại: ngay cả một cảnh trời cao cũng chưa phải đích đến mà đạo Phật nhắm tới.
 
 ## Đối chiếu các tạng
 
 - **Bản Hán tương đương (đầy đủ):** [MA27 - Kinh Phạm Chí Đà-nhiên](/blog/ma27-kinh-pham-chi-da-nhien-pham-chi-da-nhien-kinh/) — <span class="han">梵志陀然經</span> (Trung A-hàm 27). Hai bài **đã đối chiếu chi tiết** với nhau; điểm khác nổi bật của bản Hán: vòng một chỉ **bốn vế** (so với mười bổn phận), Đà-nhiên quy y Tam Bảo ngay lần gặp đầu lúc còn khỏe, Đức Phật tán thán chín thứ trí tuệ của Sāriputta, và không gọi Phạm thiên là "thấp kém".
-- **Điểm nổi bật để đối chiếu về sau:** nơi chốn (Vương Xá, Trúc Lâm); nhân vật trung tâm (Dhanañjāni, một Bà-la-môn thu thuế); hai vòng vấn đáp về mười bổn phận; thang cảnh giới và việc Sāriputta chỉ an trú người bệnh vào Phạm thiên giới "thấp kém". Các truyền thống thường bàn chi tiết Thế Tôn nhắc Sāriputta — mức độ "quở" đậm nhạt khác nhau giữa các bản; bài này bám bản Pāḷi và Chú giải, chưa đối chiếu bản Hán.
+- **Điểm nổi bật để đối chiếu về sau:** nơi chốn (Vương Xá, Trúc Lâm); nhân vật trung tâm (Dhanañjāni, một Bà-la-môn thu thuế); hai vòng vấn đáp về mười bổn phận; thang cảnh giới và việc Tôn giả Sāriputta chỉ an trú người bệnh vào Phạm thiên giới "thấp kém". Các truyền thống thường bàn chi tiết Thế Tôn nhắc Tôn giả Sāriputta — mức độ "quở" đậm nhạt khác nhau giữa các bản; bài này bám bản Pāḷi và Chú giải, chưa đối chiếu bản Hán.
 
 ## Tra cứu trong bài
 

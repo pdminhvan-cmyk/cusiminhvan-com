@@ -13,7 +13,7 @@ faq:
   - { q: "A-lê-da thức trong Khởi tín luận là gì?", a: "Luận nói y nơi Như Lai tạng mà có tâm sinh diệt; cái không sinh diệt hòa hợp với cái sinh diệt, không phải một cũng không phải khác, gọi là A-lê-da thức. Thức này có hai nghĩa: giác và bất giác." }
   - { q: "Bản giác và thủy giác khác nhau thế nào?", a: "Bản giác là tâm thể vốn lìa niệm, đồng với pháp thân Như Lai. Vì có bất giác nên mới nói thủy giác, tức cái giác bắt đầu có khi tu hành; khi thủy giác tới cùng thì đồng với bản giác." }
   - { q: "Ví dụ nước biển và gió trong Khởi tín luận nói gì?", a: "Nước biển gặp gió thì dậy sóng; tướng nước và tướng gió không rời nhau nhưng nước không phải tánh động. Gió ngừng thì sóng lặng mà tánh ướt không mất. Tâm thanh tịnh cũng vậy: vô minh diệt thì tương tục diệt, nhưng trí tánh không hoại." }
-source: "CBETA, T32, no. 1666 (Mã Minh tạo, Chân Đế dịch) · Việt: Chân Hiền Tâm dịch và giải (thientruclam.info)"
+source: "CBETA, T32, no. 1666 (Bồ-tát Mã Minh tạo, Ngài Chân Đế dịch) · Việt: Chân Hiền Tâm dịch và giải (thientruclam.info)"
 draft: false
 ---
 

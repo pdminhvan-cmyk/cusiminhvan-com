@@ -14,7 +14,7 @@ faq:
   - { q: "MA57 khác MA56 ở chỗ nào?", a: "Nội dung lời dạy gần như y hệt MA56, nhưng MA57 không có chuyện Tôn giả Di-hê. Phật nói thẳng với các tỳ-kheo ở Xá-vệ, nên tên kinh là 即為比丘說 (tức vị tỳ-kheo thuyết), tức là nói ngay cho các tỳ-kheo." }
   - { q: "MA57 tương đương kinh Pāḷi nào?", a: "SuttaCentral ghi MA57 tương đương đầy đủ với AN9.1 (Sambodhisutta). Không có kinh Trung Bộ tương đương." }
   - { q: "MA57 thuộc phẩm nào?", a: "MA57 là kinh thứ mười sáu, kinh cuối của phẩm Tập tương ưng (習相應品), quyển 10 Trung A-hàm." }
-source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 57 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN9.1 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 57 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN9.1 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, nói với các tỳ-kheo. Kinh dài 683 chữ Hán theo ghi chú cuối kinh của CBETA, bằng khoảng một nửa [MA56 Kinh Di-hê](/blog/ma56-kinh-di-he-di-he-kinh/), vì bỏ phần chuyện kể.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Pháp thứ nhất: bạn lành
 
@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tâm giải (giới, giái) thoát vị thục, dục lệnh (linh) thục giả, hữu ngũ tập pháp. Vân hà vi (vy, vị) ngũ? Tỳ-kheo! Tự thiện tri thức (chí) dữ thiện tri thức câu, thiện tri thức cộng hòa hợp, tâm giải thoát vị thục, dục lệnh thục giả, thị vị đệ nhất tập pháp.</p>
 <p class="viet">Tâm giải thoát chưa thuần thục mà muốn cho thuần thục, có năm pháp để tu tập. Những gì là năm?</p>
 <p class="viet">“Tỳ-kheo, tự mình là thiện tri thức, cùng sống chung với thiện tri thức và cùng hòa hợp với thiện tri thức. Tâm giải thoát chưa thuần thục mà muốn cho thuần thục thì đó là pháp tu tập thứ nhất.</p>
-<span class="kinh-cite">MA 57 - T26 0492a16–a19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma57/vi/tue_sy" target="_blank" rel="noopener">ma57/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 57 - T26 0492a16–a19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma57/vi/tue_sy" target="_blank" rel="noopener">ma57/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 Pháp thứ hai là giữ giới, pháp thứ ba là được nghe những điều đáng nói.
@@ -53,7 +53,7 @@ Pháp thứ hai là giữ giới, pháp thứ ba là được nghe những đi�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục (phúc) thứ, Tỳ-kheo! Thường hành (hạnh, hàng, hạng) tinh tiến, đoạn ác (ố, ô) bất thiện, tu chư thiện pháp, hằng tự khởi ý, chuyên nhất kiên cố, vị (vi, vy) chư thiện bản, bất xả phương tiện, tâm giải (giới, giái) thoát vị thục, dục lệnh (linh) thục giả, thị vị đệ tứ tập pháp. Phục thứ, Tỳ-kheo! Tu hành trí tuệ, quán (quan) hưng suy pháp, đắc như thử trí, thánh tuệ minh đạt, phân (phận) biệt hiểu liễu, dĩ chính tận khổ, tâm giải thoát vị thục, dục lệnh thục giả, thị vị đệ ngũ tập pháp.</p>
 <p class="viet">Lại nữa, Tỳ-kheo, thường tu hành tinh tấn, đoạn trừ pháp ác bất thiện, tu các pháp thiện, hằng tự sách tấn, chuyên nhất kiên cố; vì mục đích tìm cầu gốc rễ thiện mà không xả bỏ phương tiện. Tâm giải thoát chưa thuần thục mà muốn cho thuần thục thì đó là pháp tu tập thứ tư.</p>
 <p class="viet">“Lại nữa, Tỳ-kheo, tu hành về trí tuệ, quán sát sự hưng thịnh và suy vi của các pháp; chứng trí như vậy, bằng Thánh tuệ minh đạt, phân biệt thấu hiểu, mà chân chánh diệt tận khổ đau. Tâm giải thoát chưa thuần thục mà muốn cho thuần thục thì đó là pháp tu tập thứ năm.</p>
-<span class="kinh-cite">MA 57 - T26 0492a28–b04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma57/vi/tue_sy" target="_blank" rel="noopener">ma57/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 57 - T26 0492a28–b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma57/vi/tue_sy" target="_blank" rel="noopener">ma57/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 ## Bốn pháp tu tiếp và kết
@@ -62,7 +62,7 @@ Pháp thứ hai là giữ giới, pháp thứ ba là được nghe những đi�
 <p class="han">彼有此五習法已，復修四法。云何為四？修惡露，令斷欲；修慈，令斷恚；修息出息入，令斷亂念；修無常想，令斷我慢。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ hữu thử ngũ tập pháp dĩ, phục (phúc) tu tứ pháp. Vân hà vi (vy, vị) tứ? Tu ác (ố, ô) lộ, lệnh (linh) đoạn dục; tu từ, lệnh đoạn khuể; tu tức xuất tức nhập, lệnh đoạn loạn niệm; tu vô thường tưởng, lệnh đoạn ngã mạn.</p>
 <p class="viet">Vị ấy khi đã có năm pháp tu tập như vậy rồi, lại phải tu bốn pháp khác nữa. Những gì là bốn? Tu ố lộ để đoạn trừ dục. Tu từ để đoạn trừ sân nhuế. Tu sổ tức để đoạn trừ tâm niệm tán loạn. Tu vô thường để đoạn trừ ngã mạn.</p>
-<span class="kinh-cite">MA 57 - T26 0492b05–b07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma57/vi/tue_sy" target="_blank" rel="noopener">ma57/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 57 - T26 0492b05–b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma57/vi/tue_sy" target="_blank" rel="noopener">ma57/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 Phần sau lặp lại: ai đã có bạn lành thì chắc chắn có đủ các pháp còn lại. Kinh kết:
@@ -71,7 +71,7 @@ Phần sau lặp lại: ai đã có bạn lành thì chắc chắn có đủ cá
 <p class="han">若比丘得無常想者，必得無我想，若比丘得無我想者，便於現法斷一切我慢，得息、滅、盡、無為、涅槃。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Tỳ-kheo đắc vô thường tưởng giả, tất đắc vô ngã tưởng, nhược Tỳ-kheo đắc vô ngã tưởng giả, tiện ư hiện pháp đoạn nhất thiết ngã mạn, đắc tức, diệt, tận, vô vi (vy, vị), Niết-bàn. ”</p>
 <p class="viet">Nếu Tỳ-kheo nào đắc vô thường tưởng, chắc chắn đắc vô ngã tưởng. Nếu Tỳ-kheo nào đắc vô ngã tưởng thì ngay trong đời hiện tại đoạn hết thảy ngã mạn, chứng đắc tịch tĩnh, diệt tận, vô vi, Niết-bàn”.</p>
-<span class="kinh-cite">MA 57 - T26 0492b25–b27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma57/vi/tue_sy" target="_blank" rel="noopener">ma57/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 57 - T26 0492b25–b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma57/vi/tue_sy" target="_blank" rel="noopener">ma57/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 ## Giải thích
@@ -100,7 +100,7 @@ Phần sau lặp lại: ai đã có bạn lành thì chắc chắn có đủ cá
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Thuật ngữ:** [Thiện tri thức](/tra-cuu/thien-tri-thuc/) · [Tinh tấn](/tra-cuu/tinh-tan/) · [Từ bi](/tra-cuu/tu-bi/) · [Niệm hơi thở](/tra-cuu/niem-hoi-tho/) · [Vô thường](/tra-cuu/vo-thuong/) · [Vô ngã](/tra-cuu/vo-nga/) · [Niết-bàn](/tra-cuu/niet-ban/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=bối cảnh (tóm), ¶2=pháp 1 (trích), pháp 2-3 (tóm), pháp 4-5 (trích), ¶3=bốn pháp (trích), ¶4=lặp có điều kiện (tóm), ¶5=kết (trích) -->
@@ -110,7 +110,7 @@ Phần sau lặp lại: ai đã có bạn lành thì chắc chắn có đủ cá
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 10, kinh số 57: [CBETA T0026_010](https://cbetaonline.dila.edu.tw/zh/T0026_010)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma57/vi/tue_sy](https://suttacentral.net/ma57/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma57/vi/tue_sy](https://suttacentral.net/ma57/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma57](https://suttacentral.net/ma57)
 - Pāḷi tương đương: [suttacentral.net/an9.1](https://suttacentral.net/an9.1)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

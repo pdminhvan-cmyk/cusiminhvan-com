@@ -13,7 +13,7 @@ faq:
   - { q: "Biện trung biên luận là gì?", a: "Là bộ luận Du-già Duy thức gồm phần tụng và phần giải thích. Bản Hán T1600 ghi Bồ-tát Thế Thân tạo, Tam tạng Huyền Trang dịch, ba quyển, bảy phẩm. Truyền thống Tây Tạng gán phần tụng cho Di-lặc, có truyền thống khác gán cho Vô Trước." }
   - { q: "Hư vọng phân biệt có nghĩa là gì trong luận?", a: "Theo phần giải thích, đó là sự phân biệt có cái bị nắm bắt và cái nắm bắt. Cái phân biệt ấy có, nhưng hai thứ nó dựng lên (sở thủ và năng thủ) thì không có thật." }
   - { q: "Vì sao luận nói như vậy là khế hợp trung đạo?", a: "Vì luận nói các pháp không phải hoàn toàn không, cũng không phải hoàn toàn chẳng không: có hư vọng phân biệt và có tánh không, nhưng không có hai thủ. Luận cho rằng cách nói này phù hợp với các kinh Bát-nhã." }
-source: "CBETA, T31, no. 1600 (Thế Thân tạo, Huyền Trang dịch) - bản dịch của site; tụng Phạn GRETIL"
+source: "CBETA, T31, no. 1600 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) - bản dịch của site; tụng Phạn GRETIL"
 draft: false
 ---
 
@@ -45,7 +45,7 @@ Bảy nghĩa này cũng là tên bảy phẩm của bản Hán. Tụng Phạn t�
 <span class="kinh-cite">Hán: CBETA, T31n1600, q.1, p.464b16-b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T1600_001" target="_blank" rel="noopener">CBETA T1600_001</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Tụng Phạn 1.2: *"abhūtaparikalpo 'sti dvayaṃ tatra na vidyate / śūnyatā vidyate tvatra tasyāmapi sa vidyate"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_maitreya-madhyAntavibhAgakArikA.htm" target="_blank" rel="noopener">GRETIL, Madhyāntavibhāgakārikā</a>). *Abhūtaparikalpa* là chữ Huyền Trang dịch là hư vọng phân biệt. Câu kết của đoạn (cái không có thì quán là không, cái còn lại thì biết là có) là cách Du-già hành phái trình bày [tánh không](/tra-cuu/khong-tanh/): không phủ nhận mọi thứ, chỉ phủ nhận hai thủ.
+Tụng Phạn 1.2: *"abhūtaparikalpo 'sti dvayaṃ tatra na vidyate / śūnyatā vidyate tvatra tasyāmapi sa vidyate"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_maitreya-madhyAntavibhAgakArikA.htm" target="_blank" rel="noopener">GRETIL, Madhyāntavibhāgakārikā</a>). *Abhūtaparikalpa* là chữ Ngài Huyền Trang dịch là hư vọng phân biệt. Câu kết của đoạn (cái không có thì quán là không, cái còn lại thì biết là có) là cách Du-già hành phái trình bày [tánh không](/tra-cuu/khong-tanh/): không phủ nhận mọi thứ, chỉ phủ nhận hai thủ.
 
 ## Chẳng không, chẳng phải chẳng không: trung đạo
 

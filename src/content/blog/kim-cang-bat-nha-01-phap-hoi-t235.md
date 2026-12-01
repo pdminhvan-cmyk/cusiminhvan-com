@@ -1,7 +1,7 @@
 ---
 title: "Kinh Kim Cang Bát-nhã (T235) - Bài 1: Pháp hội và câu hỏi an trụ tâm"
 seoTitle: "Kinh Kim Cang Bài 1: Pháp hội và câu hỏi an trụ tâm"
-description: "Mở đầu Kinh Kim Cang bản Cưu-ma-la-thập: Đức Phật khất thực, trải tòa ngồi; Tu-bồ-đề hỏi phải an trụ và hàng phục tâm thế nào."
+description: "Mở đầu Kinh Kim Cang bản Ngài Cưu-ma-la-thập: Đức Phật khất thực, trải tòa ngồi; Tu-bồ-đề hỏi phải an trụ và hàng phục tâm thế nào."
 pubDate: 2026-11-26T02:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "kim cang", "bát-nhã", "t235", "cưu-ma-la-thập
 work: "Kim Cang Bát-nhã Ba-la-mật Kinh (金剛般若波羅蜜經)"
 heroImage: "/images/posts/dai-thua-kim-cang-01-hero-v3.webp"
 heroAlt: "Kinh Kim Cang Bát-nhã — chữ Hán 金剛般若波羅蜜經, nhãn Đại Thừa"
-source: "CBETA, T08, no. 235 (Cưu-ma-la-thập dịch) · Phạn văn Vajracchedikā: DSBC / GRETIL (ed. P.L. Vaidya 1961) · Bản Việt HT. Thích Trí Tịnh"
+source: "CBETA, T08, no. 235 (Ngài Cưu-ma-la-thập dịch) · Phạn văn Vajracchedikā: DSBC / GRETIL (ed. P.L. Vaidya 1961) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 ---
 
@@ -19,9 +19,9 @@ draft: false
 
 Kinh Kim Cang (*Vajracchedikā Prajñāpāramitā*, "Bát-nhã cắt đứt như kim cương") thuộc hệ kinh Bát-nhã của [Đại Thừa](/tra-cuu/dai-thua/). Bản Hán phổ biến nhất là bản của Tam tạng [Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/) (<span class="han">鳩摩羅什</span>, Kumārajīva, 344–413) dịch đời Diêu Tần, số **T235** trong Đại Chánh tạng (tập 8, tr. 748c–752c). Kinh còn năm bản Hán khác (T236–T239 và một phần trong Đại Bát-nhã T220), trong đó có bản của Huyền Trang.
 
-Bản Cưu-ma-la-thập vốn không chia chương. Cách chia **32 phần** mà các bản tụng Việt hay dùng (Pháp hội nhân do, Thiện Hiện khải thỉnh, Đại thừa chánh tông…) là do đời sau thêm vào, theo truyền thống gán cho Thái tử Chiêu Minh nhà Lương; chữ Taishō không có các tiêu đề này. Bài này đi qua phần tương ứng với phần 1–5 theo cách chia ấy.
+Bản Ngài Cưu-ma-la-thập vốn không chia chương. Cách chia **32 phần** mà các bản tụng Việt hay dùng (Pháp hội nhân do, Thiện Hiện khải thỉnh, Đại thừa chánh tông…) là do đời sau thêm vào, theo truyền thống gán cho Thái tử Chiêu Minh nhà Lương; chữ Taishō không có các tiêu đề này. Bài này đi qua phần tương ứng với phần 1–5 theo cách chia ấy.
 
-Bản Việt trích dưới đây là của **HT. Thích Trí Tịnh** (1917–2014), dịch từ bản Cưu-ma-la-thập — bản tụng phổ biến trong chùa miền Nam. Mỗi khối trích ghi rõ xuất xứ bản dịch.
+Bản Việt trích dưới đây là của **HT. Thích Trí Tịnh** (1917–2014), dịch từ bản Ngài Cưu-ma-la-thập — bản tụng phổ biến trong chùa miền Nam. Mỗi khối trích ghi rõ xuất xứ bản dịch.
 
 ## Pháp hội: một ngày bình thường
 
@@ -136,7 +136,7 @@ Cấu trúc "thân tướng, tức phi thân tướng" — "A, tức chẳng ph�
 
 ## Đối chiếu Phạn văn (Vajracchedikā §1–5)
 
-Khối dưới đây là **nguyên văn Phạn** của Vajracchedikā Prajñāpāramitā theo ấn bản P.L. Vaidya (1961), trích nguyên từ nguồn; Devanagari lấy từ DSBC, IAST từ GRETIL. Bản Phạn này là một truyền bản khác với bản gốc mà Cưu-ma-la-thập dùng (vd §1 bản Phạn ghi số Tỳ-kheo là *trayodaśabhir bhikṣuśataiḥ* và thêm "nhiều Bồ-tát Ma-ha-tát"; §1 còn tả Đức Phật ngồi kiết già, giữ chánh niệm; §5 diễn đạt khác câu "phàm sở hữu tướng"). Vì vậy Phạn văn được đặt thành khối riêng; số § là theo ấn bản Vaidya, tương ứng đại thể với phần 1–5 ở trên.
+Khối dưới đây là **nguyên văn Phạn** của Vajracchedikā Prajñāpāramitā theo ấn bản P.L. Vaidya (1961), trích nguyên từ nguồn; Devanagari lấy từ DSBC, IAST từ GRETIL. Bản Phạn này là một truyền bản khác với bản gốc mà Ngài Cưu-ma-la-thập dùng (vd §1 bản Phạn ghi số Tỳ-kheo là *trayodaśabhir bhikṣuśataiḥ* và thêm "nhiều Bồ-tát Ma-ha-tát"; §1 còn tả Đức Phật ngồi kiết già, giữ chánh niệm; §5 diễn đạt khác câu "phàm sở hữu tướng"). Vì vậy Phạn văn được đặt thành khối riêng; số § là theo ấn bản Vaidya, tương ứng đại thể với phần 1–5 ở trên.
 
 <div class="kinh"><div class="kinh-head">Vajracchedikā Prajñāpāramitā — ed. Vaidya, §1–5</div><div class="kinh-body">
 <p class="pali-deva" lang="sa-Deva">॥नमो भगवत्या आर्यप्रज्ञापारमितायै॥</p>
@@ -188,7 +188,7 @@ Vì vậy, "an trụ tâm" trong Kim Cang không phải tìm một chỗ đứng
 - [Vô ngã](/tra-cuu/vo-nga/)
 - [Tướng đại nhân](/tra-cuu/dai-nhan-tuong/)
 - [Đại Thừa](/tra-cuu/dai-thua/)
-- [Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
+- [Ngài Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
 
 ## Đọc tiếp
 

@@ -28,7 +28,7 @@ Kinh thuộc **<span class="han">心品</span> <span class="hanviet-inline">(tâ
 <p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng, vườn Cấp cô độc.</p>
 <p class="viet">Bấy giờ, Ngũ Chi Vật chủ vào buổi sáng sớm rời khỏi nước Xá-vệ, đi đến chỗ Phật để cúng dường lễ bái. Ngũ Chi Vật chủ suy nghĩ: “Dù có đến chỗ Đức Phật thì Đức Thế Tôn và các Tỳ-kheo vẫn còn đang thiền tịnh. Vậy ta hãy đi đến khu vườn của Dị học Nhất Sa-la Mạt-lị.”</p>
 <p class="viet">Rồi thì Ngũ Chi Vật chủ bèn ghé lại chỗ du hí hoan lạc gần hàng cây Cân-đầu-a-lê, đi đến khu vườn Dị học Nhất sa-la Mạt-lị.</p>
-<span class="kinh-cite">MA 179 - T26 0720b01–b07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 179 - T26 0720b01–b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
 </div></div>
 
 Khác với sự thanh vắng mà Vật chủ vừa tránh làm phiền, khu vườn dị học là một chốn huyên náo. Văn-kì Tử đang ngồi giữa đám đông, "lớn tiếng, âm thanh huyên náo", bàn đủ mọi **"đề tài súc sanh"** (chuyện lạc đường đạo): đề tài vua chúa, trộm cướp, đấu tranh, ăn uống, áo chăn, phụ nữ, đàn bà, con gái, dâm nữ, thế gian, tà đạo, chuyện trong biển. Vừa thấy bóng người cư sĩ của Phật từ xa, ông lập tức bảo cả chúng im lặng, vì Vật chủ "ưa thích sự im lặng, ca ngợi sự im lặng".
@@ -40,7 +40,7 @@ Khác với sự thanh vắng mà Vật chủ vừa tránh làm phiền, khu vư
 <p class="viet">Dị học Sa-môn Văn-kì Tử trông thấy Ngũ Chi Vật chủ từ xa đang đi đến, liền ra lệnh bảo chúng của mình im lặng, rằng:</p>
 <p class="viet">“Các người hãy im lặng, đừng nói nữa. Hãy tự thu liễm. Có đệ tử của Sa-môn Cù-đàm là Ngũ Chi Vật chủ sắp đến đây. Trong số những đệ tử tại gia của Sa-môn Cù-đàm ở nước Xá-vệ này không ai hơn được Ngũ Chi Vật chủ. Vì sao vậy? Vì ông ấy ưa thích sự im lặng, ca ngợi sự im lặng. Nếu ông ấy thấy hội chúng đây im lặng, có thể sẽ đến thăm.”</p>
 <p class="viet">Bấy giờ, Dị học Sa-môn Văn-kì Tử bảo hội chúng im lặng rồi, tự mình cũng im lặng.</p>
-<span class="kinh-cite">MA 179 - T26 0720b07–b21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 179 - T26 0720b07–b21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Chủ trương của du sĩ: chỉ cần "không làm" bốn điều
@@ -51,7 +51,7 @@ Khi Ngũ Chi Vật chủ đến nơi, cùng nhau chào hỏi rồi ngồi xuốn
 <p class="han">物主！若有四事，我施設彼成就善、第一善、無上士，得第一義、質直沙門。云何為四？身不作惡業、口不惡言，不行邪命、不念惡念。物主！若有此四事者，我施設彼成就善、第一善、無上士，得第一義、質直沙門。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vật Chủ! Nhược hữu tứ sự, ngã thí thiết bỉ thành tựu thiện, đệ nhất thiện, vô thượng sĩ, đắc đệ nhất nghĩa, chất trực Sa-môn. Vân hà vi tứ? Thân bất tác ác nghiệp, khẩu bất ác ngôn, bất hành tà mạng, bất niệm ác niệm. Vật Chủ! Nhược hữu thử tứ sự giả, ngã thí thiết bỉ thành tựu thiện, đệ nhất thiện, vô thượng sĩ, đắc đệ nhất nghĩa, chất trực Sa-môn.”</p>
 <p class="viet">“Này Vật chủ, nếu có bốn sự, ta tuyên bố rằng người ấy thành tựu thiện, đệ nhất thiện, là bậc Vô thượng sĩ, chứng đắc đệ nhất nghĩa, là Sa-môn chất trực. Những gì là bốn? Là thân không tạo nghiệp ác, miệng không nói ác, không sống bằng tà mạng và không suy niệm niệm ác. Này Vật chủ, nếu có bốn sự này, ta tuyên bố rằng người ấy thành tựu thiện, đệ nhất thiện, bậc Vô thượng sĩ, chứng đắc đệ nhất nghĩa, là Sa-môn chất trực.”</p>
-<span class="kinh-cite">MA 179 - T26 0720b23–b28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 179 - T26 0720b23–b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Vật chủ không khen không chê, về hỏi Phật
@@ -62,7 +62,7 @@ Khi Ngũ Chi Vật chủ đến nơi, cùng nhau chào hỏi rồi ngồi xuốn
 <p class="han">五支物主聞異學沙門文祁子所說，不是不非，從坐起去。「如此所說，我自詣佛，當問此義。」便往詣佛，稽首作禮，却坐一面，與異學沙門文祁子所共論者，盡向佛說。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngũ Chi Vật Chủ văn dị học Sa-môn Văn-kì Tử sở thuyết, bất thị bất phi, tùng tọa khởi khứ. “Như thử sở thuyết, ngã tự nghệ Phật, đương vấn thử nghĩa.” Tiện vãng nghệ Phật, khể thủ tác lễ, khước tọa nhất diện, dữ dị học Sa-môn Văn-kì Tử sở cộng luận giả, tận hướng Phật thuyết.</p>
 <p class="viet">Ngũ Chi Vật chủ nghe Dị học Sa-môn Văn-kì Tử nói, không cho là phải, không cho là trái, từ chỗ ngồi đứng dậy, bước đi với ý niệm: “Với lời như vậy, ta phải đích thân đi đến Thế Tôn thưa hỏi nghĩa này.” Rồi ông đi đến chỗ Phật, cúi đầu đảnh lễ, ngồi xuống một bên, đem những điều đã bàn luận với Dị học Sa-môn Văn-kì Tử thuật lại hết với Đức Phật.</p>
-<span class="kinh-cite">MA 179 - T26 0720b28–0720c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 179 - T26 0720b28–0720c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma179-vatchu-hoi-phat-v1.webp" alt="Minh hoạ: Ngũ Chi Vật chủ — người thợ mộc cư sĩ, bên cạnh tấm ván và dụng cụ nghề mộc — chắp tay thưa hỏi Đức Phật đang tĩnh toạ dưới rừng cây" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -75,7 +75,7 @@ Thế Tôn không phản bác bằng lý luận trừu tượng, mà bằng mộ
 <p class="han">物主！如異學沙門文祁子所說，若當爾者，嬰孩童子支節柔軟，仰向臥眠，亦當成就善、第一善、無上士，得第一義，質直沙門。物主！嬰孩童子尚無身想，況復作身惡業耶？唯能動身。物主！嬰孩童子，尚無口想，況復惡言耶？唯能得啼。物主！嬰孩童子，尚無命想，況復行邪命耶？唯有呻吟。物主！嬰孩童子，尚無念想，況復惡念耶？唯念母乳。物主！若如異學沙門文祁子說者，如是嬰孩童子成就善、第一善、無上士，得第一義、質直沙門。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vật Chủ! Như dị học Sa-môn Văn-kì Tử sở thuyết, nhược đương nhĩ giả, anh hài đồng tử chi tiết nhu nhuyễn, ngưỡng hướng ngọa miên, diệc đương thành tựu thiện, đệ nhất thiện, vô thượng sĩ, đắc đệ nhất nghĩa, chất trực Sa-môn. Vật Chủ! Anh hài đồng tử thượng vô thân tưởng, huống phục tác thân ác nghiệp da? Duy năng động thân. Vật Chủ! Anh hài đồng tử, thượng vô khẩu tưởng, huống phục ác ngôn da? Duy năng đắc đề. Vật Chủ! Anh hài đồng tử, thượng vô mạng tưởng, huống phục hành tà mạng da? Duy hữu thân ngâm. Vật Chủ! Anh hài đồng tử, thượng vô niệm tưởng, huống phục ác niệm da? Duy niệm mẫu nhũ. Vật Chủ! Nhược như dị học Sa-môn Văn-kì Tử thuyết giả, như thị anh hài đồng tử thành tựu thiện, đệ nhất thiện, vô thượng sĩ, đắc đệ nhất nghĩa, chất trực Sa-môn.</p>
 <p class="viet">“Này Vật chủ, theo lời Dị học Sa-môn Văn-kì Tử nói, nếu quả thật như vậy thì trẻ sơ sanh tay chân mềm yếu, nằm ngửa mà ngủ, cũng sẽ thành tựu thiện, đệ nhất thiện, là bậc Vô thượng sĩ, chứng đắc đệ nhất nghĩa, là Sa-môn chất trực.</p>
-<span class="kinh-cite">MA 179 - T26 0720c03–c13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 179 - T26 0720c03–c13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Bốn điều "không làm": chỉ ngang trẻ sơ sanh
@@ -87,7 +87,7 @@ Vì thế Đức Phật kết: người chỉ có bốn điều "không làm" �
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vật Chủ! Nhược hữu tứ sự, ngã thí thiết bỉ thành tựu thiện, đệ nhất thiện, nhiên phi vô thượng sĩ, bất đắc đệ nhất nghĩa, diệc phi chất trực Sa-môn. Vân hà vi tứ? Thân bất tác ác nghiệp, khẩu bất ác ngôn, bất hành tà mạng, bất niệm ác niệm. Vật Chủ! Nhược hữu thử tứ sự, ngã thí thiết bỉ thành tựu thiện, đệ nhất thiện, nhiên phi vô thượng sĩ, bất đắc đệ nhất nghĩa, diệc phi chất trực Sa-môn.</p>
 <p class="viet">“Này Vật chủ, nếu người nào có bốn sự, Ta tuyên bố rằng người ấy thành tựu thiện, đệ nhất thiện, nhưng không phải là bậc Vô thượng sĩ, không thể chứng đắc đệ nhất nghĩa, cũng không phải là Sa-môn chất trực.</p>
 <p class="viet">Những gì là bốn? Là thân không tạo nghiệp ác, miệng không nói ác, không sống tà mạng và không suy niệm niệm ác. Này Vật chủ, nếu người nào có bốn sự, Ta tuyên bố rằng người ấy thành tựu thiện, đệ nhất thiện, nhưng không phải là bậc Vô thượng sĩ, không thể chứng đắc đệ nhất nghĩa, cũng không phải là Sa-môn chất trực.</p>
-<span class="kinh-cite">MA 179 - T26 0720c13–c18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 179 - T26 0720c13–c18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
 </div></div>
 
 ## "Giới" và "niệm": Phật định danh lại
@@ -99,7 +99,7 @@ Trước khi khai triển, Đức Phật định danh hai chữ then chốt: **t
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vật Chủ! Thân nghiệp, khẩu nghiệp giả, ngã thí thiết thị giới; Vật Chủ! Niệm giả, ngã thí thiết thị tâm sở hữu dữ tâm tương tùy.</p>
 <p class="viet">Này Vật chủ, thân nghiệp, khẩu nghiệp, Ta tuyên bố đó là giới.</p>
 <p class="viet">Này Vật chủ, niệm, Ta tuyên bố đó là tâm sở hữu đi theo với tâm.</p>
-<span class="kinh-cite">MA 179 - T26 0720c18–c20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 179 - T26 0720c18–c20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Bốn đề mục cần biết
@@ -113,7 +113,7 @@ Tiếp đó Ngài nêu một **mẫu đề (mātikā)**: với mỗi đề mục
 <p class="viet">Này Vật chủ, Ta nói nên biết giới thiện. Nên biết giới thiện phát sanh từ đâu? Nên biết, giới thiện bị diệt không còn dư tàn ở chỗ nào, bị bại hoại không còn dư tàn ở chỗ nào? Nên biết, đệ tử Hiền thánh làm thế nào để diệt trừ giới thiện?</p>
 <p class="viet">Này Vật chủ, ta nói nên biết niệm bất thiện. Nên biết niệm bất thiện phát sanh từ đâu? Nên biết, niệm bất thiện bị diệt trừ không còn dư tàn ở chỗ nào, bị bại hoại không còn dư tàn ở chỗ nào? Nên biết, đệ tử Hiền thánh làm thế nào để diệt trừ niệm bất thiện?</p>
 <p class="viet">Này Vật chủ, ta nói nên biết niệm thiện. Nên biết niệm thiện phát sanh từ đâu? Nên biết, niệm thiện bị diệt trừ không còn dư tàn ở chỗ nào, bị bại hoại không còn dư tàn ở chỗ nào? Nên biết, Hiền Thánh làm thế nào để diệt trừ niệm thiện?</p>
-<span class="kinh-cite">MA 179 - T26 0720c20–0721a02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 179 - T26 0720c20–0721a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Khuôn chung của bốn đề mục
@@ -129,7 +129,7 @@ Trong bốn vế trên, vế (d) — "đệ tử Hiền Thánh làm thế nào �
 <p class="han">物主！賢聖弟子云何行滅不善戒？若多聞聖弟子觀內身如身，至觀覺、心、法如法，賢聖弟子如是行者，滅不善戒也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vật Chủ! Hiền Thánh đệ tử vân hà hành diệt bất thiện giới? Nhược đa văn thánh đệ tử quán nội thân như thân, chí quán giác, tâm, pháp như pháp, Hiền Thánh đệ tử như thị hành giả, diệt bất thiện giới dã.</p>
 <p class="viet">Này Vật chủ, đệ tử Hiền Thánh làm thế nào diệt trừ giới bất thiện? Đa văn Thánh đệ tử quán nội thân như thân, cho đến quán thọ, tâm, pháp như pháp. Như vậy là Hiền Thánh đệ tử đã diệt trừ giới bất thiện.</p>
-<span class="kinh-cite">MA 179 - T26 0721a09–a12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 179 - T26 0721a09–a12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 1. Giới bất thiện
@@ -142,7 +142,7 @@ Trong bốn vế trên, vế (d) — "đệ tử Hiền Thánh làm thế nào �
 <p class="viet">Này Vật chủ, thế nào gọi là giới bất thiện?<br>“Thân hành bất thiện, miệng, ý hành bất thiện. Đó gọi là giới bất thiện.</p>
 <p class="viet">Này Vật chủ, giới bất thiện này phát sanh từ đâu? Ta nói chỗ phát sanh của chúng, nên biết là phát sanh từ tâm. Tâm là thế nào? Nếu tâm có dục, có nhuế, có si, nên biết giới bất thiện phát sanh từ tâm này.</p>
 <p class="viet">Này Vật chủ, giới bất thiện bị diệt trừ, không còn dư tàn ở chỗ nào, bị bại hoại không còn dư tàn ở chỗ nào? Đa văn Thánh đệ tử xả bỏ nghiệp bất thiện về thân, tu tập nghiệp thiện về thân; xả bỏ nghiệp bất thiện về miệng, ý, tu tập nghiệp thiện về miệng, ý. Đây là giới bất thiện bị diệt trừ không còn dư tàn, bị bại hoại không còn dư tàn.</p>
-<span class="kinh-cite">MA 179 - T26 0721a02–a09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 179 - T26 0721a02–a09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
 </div></div>
 
 Đường tu đưa đến đoạn diệt: Tứ niệm xứ — (Khung trích ở trên.)
@@ -157,7 +157,7 @@ Trong bốn vế trên, vế (d) — "đệ tử Hiền Thánh làm thế nào �
 <p class="viet">Này Vật chủ, thế nào gọi là giới thiện? Thân hành thiện, miệng, ý hành thiện. Đó gọi là giới thiện.</p>
 <p class="viet">Này Vật chủ, giới thiện này phát sanh từ đâu? Ta nói chỗ phát sanh của chúng, nên biết là phát sanh từ tâm. Tâm là thế nào? Nếu tâm không có dục, không có nhuế, không có si, nên biết giới thiện phát sanh từ tâm này.</p>
 <p class="viet">Này Vật chủ, giới thiện bị diệt trừ không còn dư tàn ở chỗ nào, bị bại hoại không còn dư tàn ở chỗ nào. Đa văn Thánh đệ tử hành trì giới mà không dính trước nơi giới, đây là giới thiện bị diệt trừ không còn dư tàn, bị bại hoại không còn dư tàn.</p>
-<span class="kinh-cite">MA 179 - T26 0721a12–a18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 179 - T26 0721a12–a18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
 </div></div>
 
 Đường tu đưa đến đoạn diệt: Tứ niệm xứ — (Khung trích ở trên.)
@@ -174,7 +174,7 @@ Trong bốn vế trên, vế (d) — "đệ tử Hiền Thánh làm thế nào �
 <p class="viet">Này Vật chủ, chúng sanh do tưởng dục giới mà sanh suy niệm bất thiện tương ưng với dục giới.</p>
 <p class="viet">Này Vật chủ, chúng sanh do tưởng nhuế giới, hại giới cho nên sanh suy niệm bất thiện tương ưng với nhuế và hại giới. Nếu có tưởng thì vì nhân nơi tưởng đó cho nên sanh suy niệm bất thiện tương ưng với nhuế, hại giới. Đó là suy niệm bất thiện phát sanh từ tưởng này.</p>
 <p class="viet">Này Vật chủ, suy niệm bất thiện bị diệt trừ không còn dư tàn ở chỗ nào, bị bại hoại không còn dư tàn ở chỗ nào? Đa văn Thánh đệ tử ly dục, ly pháp ác bất thiện, có tầm có tứ, có hỷ lạc do ly dục sanh, chứng đắc Sơ thiền, thành tựu và an trụ, đây là suy niệm bất thiện bị diệt trừ không còn dư tàn, bị bại hoại không còn dư tàn.</p>
-<span class="kinh-cite">MA 179 - T26 0721a20–0721b03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 179 - T26 0721a20–0721b03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
 </div></div>
 
 Đường tu đưa đến đoạn diệt: Tứ niệm xứ — (Khung trích ở trên.)
@@ -191,7 +191,7 @@ Trong bốn vế trên, vế (d) — "đệ tử Hiền Thánh làm thế nào �
 <p class="viet">Này Vật chủ, chúng sanh do tưởng trong vô dục giới cho nên sanh suy niệm thiện tương ưng với vô dục giới.</p>
 <p class="viet">Này Vật chủ, chúng sanh do tưởng trong vô nhuế, vô hại giới cho nên sanh suy niệm thiện tương ưng với vô nhuế, vô hại giới. Nếu có tưởng thì vì nhân nơi tưởng đó cho nên sanh suy niệm thiện tương ưng với vô nhuế, vô hại giới. Đó là suy niệm thiện phát sanh từ tưởng này.</p>
 <p class="viet">Này Vật chủ, suy niệm thiện bị diệt trừ không còn dư tàn ở chỗ nào, bị bại hoại không còn dư tàn ở chỗ nào? Đa văn Thánh đệ tử diệt lạc, diệt khổ, diệt ưu hỷ vốn đã có, không khổ, không lạc, xả, niệm thanh tịnh, chứng đắc Tứ thiền, thành tựu và an trụ, đây là suy niệm thiện bị diệt trừ không còn dư tàn, bị bại hoại không còn dư tàn.</p>
-<span class="kinh-cite">MA 179 - T26 0721b06–b18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 179 - T26 0721b06–b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
 </div></div>
 
 Đường tu đưa đến đoạn diệt: Tứ niệm xứ — (Khung trích ở trên.)
@@ -220,7 +220,7 @@ Khai triển xong bốn đề mục, Đức Phật gom lại bằng **tuệ quá
 <p class="viet">Do tuệ mà quán sát biết như thật giới thiện, biết như thật giới thiện phát sanh từ đâu, biết như thật giới thiện này đã bị diệt trừ không còn dư tàn, bị bại hoại không còn dư tàn. Do tuệ mà quán sát biết như thật như vậy là Hiền Thánh đệ tử đã diệt trừ giới thiện.</p>
 <p class="viet">Do tuệ mà quán sát biết như thật suy niệm bất thiện, biết như thật niệm bất thiện phát sanh từ đâu, biết như thật niệm bất thiện này đã bị diệt trừ không còn dư tàn, bị bại hoại không còn dư tàn. Do tuệ mà quán sát biết như thật. Hiền Thánh đệ tử hành như vậy mà diệt trừ suy niệm bất thiện, biết như thật.</p>
 <p class="viet">Do tuệ mà quán sát biết như thật suy niệm thiện, biết như thật niệm thiện phát sanh từ đâu, biết như thật niệm thiện này đã bị diệt trừ không còn dư tàn, bị bại hoại không còn dư tàn. Do tuệ mà quán sát biết như thật. Hiền Thánh đệ tử hành như vậy mà diệt trừ suy niệm thiện, biết như thật.</p>
-<span class="kinh-cite">MA 179 - T26 0721b21–0721c04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 179 - T26 0721b21–0721c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Bát chánh đạo sanh khởi và tâm giải thoát
@@ -232,7 +232,7 @@ Vì sao tuệ quán lại đưa đến đoạn diệt? Vì **nhân chánh kiến
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sở dĩ giả hà? Nhân chính kiến cố sinh chính chí, nhân chính chí cố sinh chính ngữ, nhân chính ngữ cố sinh chính nghiệp, nhân chính nghiệp cố sinh chính mạng, nhân chính mạng cố sinh chính phương tiện, nhân chính phương tiện cố sinh chính niệm, nhân chính niệm cố sinh chính định. Hiền Thánh đệ tử tâm như thị định dĩ, tiện giải thoát nhất thiết dâm, nộ, si. “Vật Chủ! Hiền Thánh đệ tử như thị chính tâm giải thoát dĩ, tiện tri nhất thiết sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh thọ hữu, tri như chân. Thị vị học kiến tích thành tựu bát chi, lậu tận a la ha thành tựu thập chi.</p>
 <p class="viet">Vì sao vậy? Vì nhân chánh kiến nên sanh chánh tư duy, nhân chánh tư duy nên sanh chánh ngữ, nhân chánh ngữ nên sanh chánh nghiệp, nhân chánh nghiệp nên sanh chánh mạng, nhân chánh mạng nên sanh chánh tinh tấn, nhân chánh tinh tấn nên sanh chánh niệm, nhân chánh niệm nên sanh chánh định. Hiền Thánh đệ tử đã định tâm như vậy rồi, liền giải thoát tất cả dâm, nộ, si.</p>
 <p class="viet">Này Vật chủ, Hiền Thánh đệ tử đã chánh tâm giải thoát như vậy rồi, liền biết như thật rằng ‘Sự sanh đã dứt, phạm hạnh đã vững, điều cần làm đã làm xong, không còn tái sanh nữa.’ Đó gọi là học kiến đạo thành tựu tám chi, và A-la-hán lậu tận đã thành tựu mười chi.</p>
-<span class="kinh-cite">MA 179 - T26 0721c04–c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 179 - T26 0721c04–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Học kiến đạo tám chi, A-la-hán mười chi
@@ -245,7 +245,7 @@ Cuối cùng Đức Phật đếm rõ hai bậc. **Học kiến đạo thành t�
 <p class="viet">Này Vật chủ, thế nào gọi là học kiến đạo thành tựu tám chi? Đó là học chánh kiến cho đến chánh định. Như vậy gọi là học kiến đạo thành tựu tám chi.</p>
 <p class="viet">Thế nào gọi là A-la-hán lậu tận thành tựu mười chi? Đó là vô học chánh kiến cho đến vô học chánh trí. Như vậy gọi là A-la-hán lậu tận thành tựu mười chi.</p>
 <p class="viet">Này Vật chủ, nếu người nào có mười chi, Ta chủ trương rằng người ấy thành tựu thiện, đệ nhất thiện, là bậc Vô thượng sĩ, chứng đắc đệ nhất nghĩa, là Sa-môn chất trực.”</p>
-<span class="kinh-cite">MA 179 - T26 0721c12–c18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 179 - T26 0721c12–c18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -256,7 +256,7 @@ Kinh khép lại gọn: Thế Tôn thuyết xong, Ngũ Chi Vật chủ và các 
 <p class="han">佛說如是。彼五支物主及諸比丘，聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Bỉ Ngũ Chi Vật Chủ cập chư Tỳ-kheo, văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy. Ngũ Chi Vật chủ và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 179 - T26 0721c18–c19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 179 - T26 0721c18–c19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma179/vi/tue_sy" target="_blank" rel="noopener">ma179/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -276,7 +276,7 @@ Theo danh mục tương đương của SuttaCentral, bản song song của MA179
 | Tên kinh | <span class="han">五支物主經</span> <span class="hanviet-inline">(Ngũ Chi Vật Chủ kinh)</span> — đặt theo tên **người** (Ngũ Chi Vật chủ) | *Samaṇamuṇḍika* — đặt theo **tên mẹ du sĩ** (Samaṇamuṇḍikāputta) |
 | Nơi chốn | nước Xá-vệ, **rừng Thắng**, vườn Cấp cô độc | Sāvatthī, Jetavana; du sĩ ở **tinh xá Mallikā** tại Ekasalaka |
 | Danh hiệu đích | "**vô thượng sĩ, đệ nhất nghĩa, chất trực**" | "**vô năng thắng**" (*ayojjha*) |
-| Số dị học | **năm trăm** | **năm trăm** (bản Việt Minh Châu chép "ba trăm") |
+| Số dị học | **năm trăm** | **năm trăm** (bản Việt HT. Thích Minh Châu chép "ba trăm") |
 | Phản ví dụ | trẻ sơ sanh: không tưởng về thân/miệng/niệm/mạng | trẻ sơ sanh: như trên (cùng ý) |
 | Đường tu đoạn diệt (vế d) | **Tứ niệm xứ** (quán thân/thọ/tâm/pháp) | **Bốn chánh cần** (*sammappadhāna*) |
 | "Suy niệm thiện" diệt tận | **Tứ thiền** | **Nhị thiền** |

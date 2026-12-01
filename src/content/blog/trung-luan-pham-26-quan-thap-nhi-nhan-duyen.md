@@ -12,7 +12,7 @@ faq:
   - { q: "Vì sao một bộ luận về tánh không lại trình bày mười hai nhân duyên?", a: "Phẩm 26 cho thấy Trung Quán không bỏ giáo lý A-hàm. Câu hỏi mở đầu phẩm (p.36b18) xin nghe pháp Thanh văn để vào đạo đệ nhất nghĩa, sau khi đã nghe theo Đại thừa. Mười hai chi được nêu đúng thứ tự kinh, không tranh luận, rồi kết bằng sự diệt." }
   - { q: "Bản Hán phẩm 26 có bao nhiêu kệ?", a: "Bản La-thập trong T1564 có 9 kệ năm chữ (p.36b20-c08), trong khi bản Phạn GRETIL có 12 kệ. Bản Hán gộp và lược ý, nên đối chiếu số kệ không khớp từng câu." }
   - { q: "Câu kẻ vô minh tạo hành, người trí không làm nghĩa là gì?", a: "Hành tạo ra đời sau là việc của người còn vô minh. Người trí thấy như thật nên không tạo các hành ấy nữa; vô minh diệt thì chuỗi duyên dừng lại và khối khổ diệt theo." }
-source: "CBETA, T30, no. 1564 (Long Thọ tạo, Thanh Mục thích, Cưu-ma-la-thập dịch) · Bản dịch của trang · Phạn văn GRETIL"
+source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản dịch của trang · Phạn văn GRETIL"
 draft: false
 ---
 
@@ -122,7 +122,7 @@ Bản Phạn 26.10 nói người không biết (*avidvān*) là kẻ tạo tác 
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T30, no. 1564, 中論, Long Thọ tạo, Thanh Mục thích, Cưu-ma-la-thập dịch, quyển 4 - <a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a> (CBETA, CC BY-NC-SA).
+- **Hán văn:** CBETA, T30, no. 1564, 中論, Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch, quyển 4 - <a href="https://cbetaonline.dila.edu.tw/zh/T1564_004" target="_blank" rel="noopener">CBETA T1564_004</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** bản dịch của trang Cư sĩ Minh Vân, dịch sát chữ Hán T1564 (bản Thiền sư Nhất Hạnh trên langmai.org không có phẩm 26).
 - **Phạn văn:** Nāgārjuna, *Mūlamadhyamakakārikā*, nhập liệu Douglas Bachman - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>.
 - **Đối chiếu:** MN 38 Mahātaṇhāsaṅkhaya, MN 9 Sammādiṭṭhi.

@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "duy-ma-cật", "t475", "phật quốc", "tịnh đ
 work: "Duy-ma-cật Sở Thuyết Kinh (維摩詰所說經) - phẩm 1"
 heroImage: "/images/posts/dai-thua-duy-ma-cat-01-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 1/13 - chữ Hán 佛國品, nhãn Đại Thừa"
-source: "CBETA, T14, no. 475 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
+source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
 ---
 
@@ -57,7 +57,7 @@ Câu đầu tiên rất đáng dừng lại: "Tất cả chúng sanh là cõi Ph
 <span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 538c06-c12 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_001" target="_blank" rel="noopener">CBETA T0475, quyển 1</a>) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">phapthihoi.org (PDF)</a>)</span>
 </div></div>
 
-Xá-lợi-phất nêu thắc mắc mà ai cũng có thể có: nếu tâm tịnh thì cõi tịnh, sao thế giới của Phật Thích-ca vẫn đầy gò nổng, gai góc? Phật dùng ví dụ mặt trời và người mù: cái thấy bị giới hạn bởi tâm người thấy. Cùng một hoàn cảnh, người tham sân nhìn ra chỗ thiếu thốn và thù địch; người tâm lắng thì thấy cơ hội tu tập. Kinh Pali có cách nói tương tự: thế giới được "đo" ngay trong tấm thân dài một sải có tưởng và tâm này (SN 2.26 Rohitassa), và [MN 18](/blog/mn18-kinh-mat-hoan-madhupindika/) chỉ ra cách tưởng, tầm và hý luận dựng nên thế giới mà ta tưởng là khách quan.
+Tôn giả Xá-lợi-phất nêu thắc mắc mà ai cũng có thể có: nếu tâm tịnh thì cõi tịnh, sao thế giới của Phật Thích-ca vẫn đầy gò nổng, gai góc? Phật dùng ví dụ mặt trời và người mù: cái thấy bị giới hạn bởi tâm người thấy. Cùng một hoàn cảnh, người tham sân nhìn ra chỗ thiếu thốn và thù địch; người tâm lắng thì thấy cơ hội tu tập. Kinh Pali có cách nói tương tự: thế giới được "đo" ngay trong tấm thân dài một sải có tưởng và tâm này (SN 2.26 Rohitassa), và [MN 18](/blog/mn18-kinh-mat-hoan-madhupindika/) chỉ ra cách tưởng, tầm và hý luận dựng nên thế giới mà ta tưởng là khách quan.
 
 ## Cõi này vẫn thường tịnh
 

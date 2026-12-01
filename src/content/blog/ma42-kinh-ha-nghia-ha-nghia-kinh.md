@@ -14,7 +14,7 @@ faq:
   - { q: "Câu kết của kinh nói gì?", a: "Các pháp hỗ trợ và làm nhân cho nhau; như vậy giới đưa đến chỗ cao tột, tức là đưa từ bờ này đến tận bờ kia." }
   - { q: "MA42 mở đầu phẩm nào?", a: "MA42 là kinh đầu của phẩm Tập tương ưng (習相應品), quyển 10 Trung A-hàm, gồm mười sáu kinh MA42-57." }
   - { q: "MA42 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA42 tương đương đầy đủ với AN11.1 và AN10.1 (Kimatthiyasutta). Không có kinh Trung Bộ tương đương." }
-source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 42 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN11.1, AN10.1 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 42 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN11.1, AN10.1 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Đức Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Buổi chiều, A-nan rời chỗ ngồi thiền đến hỏi Phật. Quyển 10 mở bằng một bài kệ tóm tên mười sáu kinh trong phẩm: <span class="han">何義、不思、念、慚二</span> <span class="hanviet-inline">(hà nghĩa, bất tư (tai, tứ), niệm, tàm nhị)</span>...
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Giữ giới để làm gì
 
@@ -44,10 +44,10 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">Bạch Thế Tôn, giữ giới có mục đích gì?”.</p>
 <p class="viet">Đức Thế Tôn đáp:</p>
 <p class="viet">“Này A-nan, giữ giới có mục đích khiến cho không hối hận. Này A-nan, nếu ai giữ giới, người ấy được sự không hối hận</p>
-<span class="kinh-cite">MA 42 - T26 0485a16–a18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma42/vi/tue_sy" target="_blank" rel="noopener">ma42/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 42 - T26 0485a16–a18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma42/vi/tue_sy" target="_blank" rel="noopener">ma42/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
-A-nan hỏi tiếp từng bậc. Không hối để hân hoan, hân hoan để có hỷ, hỷ để thân an chỉ, an chỉ để cảm thọ lạc, lạc để định tâm.
+Tôn giả A-nan hỏi tiếp từng bậc. Không hối để hân hoan, hân hoan để có hỷ, hỷ để thân an chỉ, an chỉ để cảm thọ lạc, lạc để định tâm.
 
 ## Định để thấy như thật
 
@@ -55,7 +55,7 @@ A-nan hỏi tiếp từng bậc. Không hối để hân hoan, hân hoan để c
 <p class="han">定者，令見如實、知如真義。阿難！若有定者，便得見如實、知如真</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Định giả, lệnh (linh) kiến (hiện) như thật, tri như chân nghĩa. A-nan! Nhược hữu định giả, tiện đắc kiến như thật, tri như chân</p>
 <p class="viet">Này A-nan, định có mục đích là khiến cho thấy như thật, biết như chơn. A-nan, nếu ai có định người ấy thấy như thật, biết như chơn.</p>
-<span class="kinh-cite">MA 42 - T26 0485a29–b01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma42/vi/tue_sy" target="_blank" rel="noopener">ma42/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 42 - T26 0485a29–b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma42/vi/tue_sy" target="_blank" rel="noopener">ma42/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 Thấy như thật thì yếm ly, yếm ly thì vô dục, vô dục thì giải thoát hết thảy dâm, nộ, si.
@@ -68,7 +68,7 @@ Thấy như thật thì yếm ly, yếm ly thì vô dục, vô dục thì giải
 <p class="viet">Cho nên, này A-nan, nhân trì giới mà được không hối hận, nhân không hối hận mà được hân hoan, nhân hân hoan mà được hỷ, nhân hỷ mà được chỉ, nhân chỉ mà được lạc, nhân lạc mà được định.</p>
 <p class="viet">“Này A-nan, Đa văn Thánh đệ tử nhân định mà có tri kiến như thật, nhân có tri kiến như thật mà có yếm ly, nhân có yếm ly mà được vô dục, nhân vô dục mà được giải thoát, nhân giải thoát mà có giải thoát tri kiến, biết đúng như thật rằng: ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’.</p>
 <p class="viet">“Này A-nan, đó chính là các pháp hỗ trợ lẫn nhau, làm nhân cho nhau. Như vậy, giới này đưa đến chỗ cao tột, tức là đưa từ bờ này đến tận bờ kia.</p>
-<span class="kinh-cite">MA 42 - T26 0485b08–b16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma42/vi/tue_sy" target="_blank" rel="noopener">ma42/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 42 - T26 0485b08–b16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma42/vi/tue_sy" target="_blank" rel="noopener">ma42/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 ## Giải thích
@@ -94,9 +94,9 @@ Thấy như thật thì yếm ly, yếm ly thì vô dục, vô dục thì giải
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [A-nan](/tra-cuu/ananda/)
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả A-nan](/tra-cuu/ananda/)
 - **Thuật ngữ:** [Trì giới](/tra-cuu/tri-gioi/) · [Hỷ giác chi](/tra-cuu/hy-giac-chi/) · [Khinh an giác chi](/tra-cuu/khinh-an-giac-chi/) · [Yếm ly](/tra-cuu/yem-ly/) · [Giải thoát](/tra-cuu/giai-thoat/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: kệ tóm + ¶1-2=bối cảnh (tóm), ¶3-4=giới (trích), ¶5-14=các bậc giữa (tóm), ¶15-16=định (trích), ¶17-22=yếm ly, vô dục, giải thoát (tóm), ¶23-25=tóm chuỗi, kết (trích) -->
@@ -106,7 +106,7 @@ Thấy như thật thì yếm ly, yếm ly thì vô dục, vô dục thì giải
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 10, kinh số 42: [CBETA T0026_010](https://cbetaonline.dila.edu.tw/zh/T0026_010)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma42/vi/tue_sy](https://suttacentral.net/ma42/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma42/vi/tue_sy](https://suttacentral.net/ma42/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma42](https://suttacentral.net/ma42)
 - Pāḷi tương đương: AN11.1, AN10.1, [suttacentral.net/an11.1](https://suttacentral.net/an11.1)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

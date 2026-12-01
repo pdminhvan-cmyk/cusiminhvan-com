@@ -14,7 +14,7 @@ faq:
   - { q: "Ví dụ cái cây nói gì?", a: "Cây bị hại vỏ ngoài thì vỏ trong không thành, rồi thân, cán, lõi, đốt, cành, lá, hoa, quả đều không thành. Vỏ ngoài lành thì tất cả đều thành tựu. Tỳ-kheo cũng vậy: có hay không có tàm quý quyết định cả chuỗi phía sau." }
   - { q: "MA46 khác MA45 ở đâu?", a: "Người giảng là Xá-lợi-phất chứ không phải Đức Phật, và có thêm ví dụ cái cây. Bài kinh vì vậy dài 462 chữ, hơn gấp đôi MA45." }
   - { q: "MA46 tương đương kinh Pāḷi nào?", a: "SuttaCentral ghi MA46 tương đương đầy đủ với AN5.168, AN5.24, AN10.3, AN10.4, AN11.3, AN11.4, AN5.21, AN5.22, AN6.50, AN7.65, AN8.81 và SA495. AN5.168 cũng do Sāriputta giảng. Không có kinh Trung Bộ tương đương." }
-source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 46 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.65 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 46 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.65 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Đức Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Người nói với các tỳ-kheo là tôn giả Xá-lợi-phất, gọi họ là "chư hiền".
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Chuỗi tàm quý
 
@@ -44,7 +44,7 @@ Phần đầu lặp lại chuỗi của [MA45 Kinh Tàm Quý (1)](/blog/ma45-kin
 <p class="han">猶如有樹，若害外皮，則內皮不成，內皮不成，則莖、幹、心、節、枝、葉、華、實皆不得成</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như hữu thụ, nhược hại ngoại bì, tắc nội bì bất thành, nội bì bất thành, tắc hành, cán, tâm, tiết, chi, diệp, hoa, thật giai bất đắc thành</p>
 <p class="viet">“Này Chư Hiền, cũng như cây nào mà lớp vỏ ngoài tổn hại thì lớp vỏ trong cũng hư. Vỏ trong hư, nên thân, lõi, nhánh, cành, hoa, lá chắc chắn thảy đều tàn rụi.</p>
-<span class="kinh-cite">MA 46 - T26 0486a29–b02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma46/vi/tue_sy" target="_blank" rel="noopener">ma46/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 46 - T26 0486a29–b02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma46/vi/tue_sy" target="_blank" rel="noopener">ma46/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 ## Cây lành vỏ ngoài
@@ -53,7 +53,7 @@ Phần đầu lặp lại chuỗi của [MA45 Kinh Tàm Quý (1)](/blog/ma45-kin
 <p class="han">猶如有樹，不害外皮，則內皮得成，內皮得成，則莖、幹、心、節、枝、葉、華、實皆得成就</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như hữu thụ, bất hại ngoại bì, tắc nội bì đắc thành, nội bì đắc thành, tắc hành, cán, tâm, tiết, chi, diệp, hoa, thật giai đắc thành tựu</p>
 <p class="viet">“Này Chư Hiền, giống như cây nào mà vỏ ngoài không bị hư tổn thì vỏ trong không bị hư hại. Vỏ trong không hư, nên thân, lõi, cành, nhánh, hoa, lá chắc chắn thảy đều thành tựu.</p>
-<span class="kinh-cite">MA 46 - T26 0486b13–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma46/vi/tue_sy" target="_blank" rel="noopener">ma46/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 46 - T26 0486b13–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma46/vi/tue_sy" target="_blank" rel="noopener">ma46/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 ## Giải thích
@@ -78,9 +78,9 @@ Phần đầu lặp lại chuỗi của [MA45 Kinh Tàm Quý (1)](/blog/ma45-kin
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Xá-lợi-phất](/tra-cuu/sariputta/) · [Đức Phật](/tra-cuu/duc-phat/)
+- **Nhân vật:** [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) · [Đức Phật](/tra-cuu/duc-phat/)
 - **Thuật ngữ:** [Tàm quý](/tra-cuu/tam-quy/) · [Tín](/tra-cuu/tin-saddha/) · [Chánh tư duy](/tra-cuu/chanh-tu-duy/) · [Chánh niệm](/tra-cuu/chanh-niem/) · [Giải thoát](/tra-cuu/giai-thoat/) · [Niết-bàn](/tra-cuu/niet-ban/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=bối cảnh (tóm), ¶2=chuỗi nghịch (tóm), ¶3=ví dụ nghịch (trích), ¶4=áp dụng (tóm), ¶5=chuỗi thuận (tóm), ¶6=ví dụ thuận (trích), ¶7=áp dụng + kết (tóm) -->
@@ -90,7 +90,7 @@ Phần đầu lặp lại chuỗi của [MA45 Kinh Tàm Quý (1)](/blog/ma45-kin
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 10, kinh số 46: [CBETA T0026_010](https://cbetaonline.dila.edu.tw/zh/T0026_010)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma46/vi/tue_sy](https://suttacentral.net/ma46/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma46/vi/tue_sy](https://suttacentral.net/ma46/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma46](https://suttacentral.net/ma46)
 - Pāḷi tương đương: [suttacentral.net/an7.65](https://suttacentral.net/an7.65), [suttacentral.net/an5.168](https://suttacentral.net/an5.168)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

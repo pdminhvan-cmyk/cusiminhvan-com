@@ -14,7 +14,7 @@ faq:
   - { q: "Trong Khởi tín luận, pháp Đại thừa là gì?", a: "Phần Lập nghĩa nói pháp Đại thừa chính là tâm chúng sinh. Tâm này gồm mọi pháp thế gian và xuất thế gian; mặt chân như của tâm chỉ thể Đại thừa, mặt sinh diệt chỉ thể, tướng và dụng của Đại thừa." }
   - { q: "Ba đại thể, tướng, dụng nghĩa là gì?", a: "Thể đại là chân như bình đẳng không tăng không giảm; tướng đại là Như Lai tạng đủ vô lượng tánh công đức; dụng đại là khả năng sinh mọi nhân quả lành thế gian và xuất thế gian." }
   - { q: "Khởi tín luận có thật do Bồ-tát Mã Minh soạn không?", a: "Truyền thống ghi Mã Minh tạo, Chân Đế dịch. Không có bản Phạn nào còn lại, và nhiều học giả hiện đại cho rằng luận được soạn ở Trung Hoa thế kỷ 6; cũng có học giả cho rằng luận dựa trên tư tưởng Như Lai tạng của Ấn Độ." }
-source: "CBETA, T32, no. 1666 (Mã Minh tạo, Chân Đế dịch) · Việt: Chân Hiền Tâm dịch và giải (thientruclam.info)"
+source: "CBETA, T32, no. 1666 (Bồ-tát Mã Minh tạo, Ngài Chân Đế dịch) · Việt: Chân Hiền Tâm dịch và giải (thientruclam.info)"
 draft: false
 ---
 
@@ -24,7 +24,7 @@ draft: false
 
 Đây là bài 1/6 của loạt Đại thừa khởi tín luận. Bản dùng ở đây là T1666 trong Đại Chánh tạng, một quyển, đề *Mã Minh Bồ-tát tạo, Lương Tây Ấn Độ Tam tạng pháp sư Chân Đế dịch*; Taishō còn bản thứ hai T1667 do Thật-xoa-nan-đà dịch. Toàn luận chỉ hơn mười một nghìn chữ Hán nhưng là nền cho Hoa Nghiêm, Thiền và Tịnh độ ở Đông Á. Phần Việt trích từ bản **Chân Hiền Tâm dịch và giải**, đăng trên thientruclam.info; mỗi khối ghi link tới đúng trang nguồn.
 
-**Ghi chú học thuật.** Lời tựa của Trí Khải in kèm bản Chân Đế (T32n1666, p.575a06-b05) kể Mã Minh soạn luận khoảng sáu trăm năm sau Phật nhập diệt và Chân Đế dịch thời nhà Lương. Học giới hiện đại không đồng thuận: không có bản Phạn nào còn lại, nhiều học giả cho rằng luận được soạn tại Trung Hoa thế kỷ 6, có người quy cho Chân Đế hay học trò của ông, có người (như Takasaki Jikidō) nhấn mạnh nguồn gốc Ấn Độ trong tư tưởng Như Lai tạng của luận. Xem tổng hợp ở <a href="https://en.wikipedia.org/wiki/Awakening_of_Faith_in_the_Mahayana" target="_blank" rel="noopener">Wikipedia, Awakening of Faith in the Mahayana</a>. Loạt bài này trình bày luận như một văn bản triết học Phật giáo Đông Á, không tuyên bố tác giả.
+**Ghi chú học thuật.** Lời tựa của Trí Khải in kèm bản Ngài Chân Đế (T32n1666, p.575a06-b05) kể Bồ-tát Mã Minh soạn luận khoảng sáu trăm năm sau Phật nhập diệt và Ngài Chân Đế dịch thời nhà Lương. Học giới hiện đại không đồng thuận: không có bản Phạn nào còn lại, nhiều học giả cho rằng luận được soạn tại Trung Hoa thế kỷ 6, có người quy cho Ngài Chân Đế hay học trò của ông, có người (như Takasaki Jikidō) nhấn mạnh nguồn gốc Ấn Độ trong tư tưởng Như Lai tạng của luận. Xem tổng hợp ở <a href="https://en.wikipedia.org/wiki/Awakening_of_Faith_in_the_Mahayana" target="_blank" rel="noopener">Wikipedia, Awakening of Faith in the Mahayana</a>. Loạt bài này trình bày luận như một văn bản triết học Phật giáo Đông Á, không tuyên bố tác giả.
 
 ## Kệ quy kính
 

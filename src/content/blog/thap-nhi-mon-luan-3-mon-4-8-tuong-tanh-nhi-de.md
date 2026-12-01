@@ -13,7 +13,7 @@ faq:
   - { q: "Vì sao luận nói pháp hữu vi không có tướng?", a: "Sinh, trụ, diệt được coi là tướng của pháp hữu vi. Luận hỏi chính sinh là hữu vi hay vô vi: nếu hữu vi thì sinh lại cần ba tướng khác, nếu vô vi thì không thể làm tướng cho hữu vi. Cả hai đều không đứng được." }
   - { q: "Ví dụ ngọn đèn trong môn 4 nói gì?", a: "Đối phương nói sinh vừa tự sinh vừa sinh cái khác như đèn tự chiếu và chiếu vật. Luận đáp: trong đèn không có tối, chỗ đèn đứng cũng không có tối; phá tối mới gọi là chiếu, vậy đèn chiếu gì?" }
   - { q: "Nếu mọi pháp đều không thì Tứ đế còn không?", a: "Môn 8 nêu đúng câu hỏi này và trả lời bằng hai đế: thế đế và đệ nhất nghĩa đế. Luận cho rằng chính vì các pháp không có tánh cố định nên mới có sinh diệt, khổ, tập, diệt, đạo." }
-source: "CBETA, T30, no. 1568 (Long Thọ tạo, Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Nhất Chân (phapthihoi.org)"
+source: "CBETA, T30, no. 1568 (Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Nhất Chân (phapthihoi.org)"
 draft: false
 ---
 

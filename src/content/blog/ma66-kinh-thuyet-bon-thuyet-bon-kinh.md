@@ -14,7 +14,7 @@ faq:
   - { q: "Vì sao Phật quở A-di-đa?", a: "A-di-đa xin làm Chuyển luân vương tên Loa trong tương lai. Phật gọi đó là 'chết thêm một lần, mong tái sanh nữa', nhưng sau đó vẫn thọ ký A-di-đa sẽ làm vua Loa rồi xuất gia, chứng quả." }
   - { q: "Di-lặc trong kinh này là ai?", a: "Là tỳ-kheo Di-lặc trong chúng. Ông nguyện thành Phật hiệu Di-lặc vào thời người thọ tám vạn tuổi. Phật khen, thọ ký, và cho A-nan lấy tấm y dệt chỉ vàng trao cho Di-lặc." }
   - { q: "MA66 có kinh tương đương không?", a: "Trang /api/parallels của SuttaCentral không ghi kinh tương đương nào cho MA66, kể cả Trung Bộ (MN) và Trường Bộ (DN)." }
-source: "CBETA T26 (Trung A-hàm), quyển 13, kinh số 66 + bản Việt Tuệ Sỹ trên SuttaCentral"
+source: "CBETA T26 (Trung A-hàm), quyển 13, kinh số 66 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Tập tương ưng (MA42-57): bắt đầu từ [MA42 - 
 
 Phật ở [Ba-la-nại](/tra-cuu/ba-la-nai/), vườn Lộc dã, chỗ Tiên nhân ở. Sau bữa trưa, các tỳ-kheo hỏi nhau: với cư sĩ, điều nào hơn, được tỳ-kheo giữ giới đến nhà thọ thực, hay mỗi sáng lời gấp trăm ngàn vạn lần? Kinh là kinh thứ hai của quyển 13, phẩm Vương tương ưng. Ghi chú cuối kinh của CBETA: 4.001 chữ.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
 ## Một bát cơm của người nhặt mót
 
@@ -42,7 +42,7 @@ A-na-luật kể: xưa ở Ba-la-nại gặp năm mất mùa, ông sống bằng
 <p class="han">諸賢！我持捃還到家，捨擔而迴顧視，便見無患辟支佛來追尋我後，如影隨形。我見彼已，便作是念：『我旦出時，見此仙人入城乞食，今此仙人或未得食，我寧可自闕己食，分與此仙人。』作是念已，即持食分與辟支佛，白曰：『仙人！當知此食是我己分，為慈愍故，願哀受之。』時，辟支佛即答我曰：『居士！當知今年災旱、早霜、蟲蟥，五穀不熟，人民荒儉，乞求難得。汝可減半著我鉢中，汝自食半，俱得存命，如是者好。』我復白曰：『仙人！當知我在居家，自有釜竈、有樵薪、有穀米，飲食早晚亦無時節。仙人！當為慈愍我故，盡受此食。』時，辟支佛為慈愍故，便盡受之。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư hiền! Ngã trì quấn (quận) hoàn đáo gia, xả đam (đảm) nhi hồi cố thị, tiện kiến (hiện) vô hoạn bách (bễ, phích, thí, tích, tịch, tỵ) chi Phật lai truy (đôi) tầm ngã hậu, như ảnh tùy hình. Ngã kiến bỉ dĩ, tiện tác thị niệm: ‘Ngã đán xuất thời, kiến thử tiên nhân nhập thành khất thực (tự), kim thử tiên nhân hoặc vị đắc thực, ngã ninh khả tự khuyết (quyết) kỷ thực, phân (phận) dữ thử tiên nhân. ’tác thị niệm dĩ, tức trì thực phân dữ bách chi Phật, bạch viết: ‘Tiên nhân! Đương (đáng) tri thử thực thị ngã kỷ phân, vi (vy, vị) từ mẫn cố, nguyện ai thọ chi. ’thời, bách chi Phật tức đáp ngã viết: ‘Cư sĩ! Đương tri kim niên tai hạn, tảo sương, trùng hoàng, ngũ cốc bất thục, nhân dân hoang kiệm, khất cầu nan (nạn) đắc. Nhữ khả giảm bán trước (trứ) ngã bát trung (trúng), nhữ tự thực bán, câu đắc tồn mạng, như thị giả hảo (hiếu). ’ngã phục (phúc) bạch viết: ‘Tiên nhân! Đương tri ngã tại cư gia, tự hữu phủ táo, hữu tiều tân, hữu cốc mễ, ẩm thực tảo vãn diệc vô thời tiết. Tiên nhân! Đương vi từ mẫn ngã cố, tận thọ thử thực. ’thời, bách chi Phật vi từ mẫn cố, tiện tận thọ chi.</p>
 <p class="viet">“Này Chư Hiền, khi tôi mang đồ lượm mót về đến nhà, bỏ gánh xuống và quay lại nhìn thì thấy Bích-chi-phật Vô Hoạn đi đến, theo sau tôi bén gót, như bóng theo hình. Tôi thấy Ngài, liền nghĩ: ‘Sáng sớm, lúc đi ra, mình thấy vị Tiên nhân này đi vào thành khất thực. Bây giờ vị Tiên nhân này có lẽ chưa có gì ăn. Ta hãy sớt bớt phần ăn của mình cho Tiên nhân này’. Nghĩ như vậy xong, tôi liền mang phần cơm bố thí cho Đức Bích-chi-phật và bạch rằng: ‘Mong Tiên nhân biết cho, cơm này là phần ăn của con. Vì lòng từ mẫn, mong ngài thương xót nhận cho’. Bấy giờ, vị Bích-chi-phật tức thì trả lời tôi rằng: ‘Cư sĩ nên biết, năm nay hạn hán, sương móc và trùng hoàng làm cho ngũ cốc không thể chín được. Nhân dân túng thiếu, kiếm xin khó được. Thí chủ có thể bớt phân nửa bỏ vào trong bát của ta và dùng phân nửa kia, cả hai cùng được sống còn. Như vậy đã là tốt rồi’. Tôi lại thưa rằng: ‘Tiên nhơn, xin biết cho, trong nhà con sẵn có chảo, có bếp, có củi, có thóc gạo, ăn uống sớm muộn cũng chẳng cần đúng giờ giấc. Tiên nhơn, xin hãy thương xót con mà nhận hết thức ăn này’. Bấy giờ Tiên nhân vì lòng từ mẫn mà nhận hết.</p>
-<span class="kinh-cite">MA 66 - T26 0509a07–a20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma66/vi/tue_sy" target="_blank" rel="noopener">ma66/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
+<span class="kinh-cite">MA 66 - T26 0509a07–a20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma66/vi/tue_sy" target="_blank" rel="noopener">ma66/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
 </div></div>
 
 ## Phật quở A-di-đa
@@ -54,7 +54,7 @@ Phật kể về thời người thọ tám vạn tuổi, có vua Loa làm [Chuy
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn ha tôn giả a di đa viết: “Nhữ ngu si nhân! Ưng (ứng) cánh (canh) nhất tử, nhi cầu tái chung.</p>
 <p class="viet">Bấy giờ Đức Thế Tôn quở Tôn giả A-di-đa rằng:</p>
 <p class="viet">“Ngươi là kẻ ngu si, chỉ nên chết thêm một lần, sao lại mong một lần tái sanh nữa?</p>
-<span class="kinh-cite">MA 66 - T26 0510a18–a20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma66/vi/tue_sy" target="_blank" rel="noopener">ma66/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
+<span class="kinh-cite">MA 66 - T26 0510a18–a20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma66/vi/tue_sy" target="_blank" rel="noopener">ma66/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
 </div></div>
 
 ## Phật khen Di-lặc
@@ -66,7 +66,7 @@ Phật nói tiếp: thời ấy sẽ có Phật hiệu Di-lặc. Tỳ-kheo Di-l�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn thán di lặc viết: “Thiện tai, thiện tai! Di lặc! Nhữ phát tâm cực diệu, vị lĩnh đại chúng.</p>
 <p class="viet">Bấy giờ Đức Thế Tôn tán thán Tôn giả Di-lặc rằng:</p>
 <p class="viet">“Lành thay! Lành thay! Di-lặc, ngươi phát tâm cực diệu là dẫn lãnh đại chúng.</p>
-<span class="kinh-cite">MA 66 - T26 0510c27–c28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma66/vi/tue_sy" target="_blank" rel="noopener">ma66/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
+<span class="kinh-cite">MA 66 - T26 0510c27–c28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma66/vi/tue_sy" target="_blank" rel="noopener">ma66/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
 </div></div>
 
 ## Tấm y dệt chỉ vàng
@@ -80,7 +80,7 @@ Phật nói tiếp: thời ấy sẽ có Phật hiệu Di-lặc. Tỳ-kheo Di-l�
 <p class="viet">“Này A-nan, ngươi hãy lấy tấm y được dệt bằng sợi tơ vàng dệt mang lại đây. Nay Ta muốn cho Tỳ-kheo Di-lặc.”</p>
 <p class="viet">Bấy giờ Tôn giả A-nan vâng lời Đức Thế Tôn, liền lấy tấm y được dệt bằng sợi tơ vàng dệt mang lại trao cho Đức Thế Tôn. Sau khi Đức Thế Tôn nhận tấm y được dệt bằng chỉ vàng từ Tôn giả A-nan, Ngài bảo:</p>
 <p class="viet">“Này Di-lặc, ngươi hãy nhận tấm y được dệt bằng chỉ vàng này từ Như Lai mà bố thí cho Phật, Pháp và Đại chúng. Lý do vì sao? Này Di-lặc, các Đức Như Lai Vô Sở Trước, Đẳng Chánh Giác vì muốn cứu hộ thế gian và mong cầu thiện lợi và hữu ích, mong an ổn khoái lạc.”</p>
-<span class="kinh-cite">MA 66 - T26 0511a29–b07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma66/vi/tue_sy" target="_blank" rel="noopener">ma66/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
+<span class="kinh-cite">MA 66 - T26 0511a29–b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma66/vi/tue_sy" target="_blank" rel="noopener">ma66/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
 </div></div>
 
 ## Ma Ba-tuần đến quấy
@@ -96,7 +96,7 @@ Ma ba lần đọc kệ khen cõi vua Loa ở thành Kê-đầu, Phật ba lần
 <p class="viet">Đủ lạc, thường hoan hỷ.</p>
 <p class="viet">Này Ma, ngươi nên biết,</p>
 <p class="viet">Ta đã hàng phục ngươi.</p>
-<span class="kinh-cite">MA 66 - T26 0511c06–c09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma66/vi/tue_sy" target="_blank" rel="noopener">ma66/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
+<span class="kinh-cite">MA 66 - T26 0511c06–c09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma66/vi/tue_sy" target="_blank" rel="noopener">ma66/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
 </div></div>
 
 ## Giải thích
@@ -121,9 +121,9 @@ Ma ba lần đọc kệ khen cõi vua Loa ở thành Kê-đầu, Phật ba lần
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [A-na-luật](/tra-cuu/anuruddha/) · [A-di-đa](/tra-cuu/a-di-da/) · [Di-lặc](/tra-cuu/di-lac/) · [A-nan](/tra-cuu/ananda/) · [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/) · [Độc giác Phật](/tra-cuu/doc-giac-phat/)
+- **Nhân vật:** [A-na-luật](/tra-cuu/anuruddha/) · [A-di-đa](/tra-cuu/a-di-da/) · [Di-lặc](/tra-cuu/di-lac/) · [Tôn giả A-nan](/tra-cuu/ananda/) · [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/) · [Độc giác Phật](/tra-cuu/doc-giac-phat/)
 - **Địa danh:** [Ba-la-nại](/tra-cuu/ba-la-nai/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=tỳ-kheo bàn luận (tóm), ¶2=A-na-luật kể, nhặt mót (tóm), ¶3=nhường cơm (trích), ¶4=quả phước, kệ (tóm), ¶5=Phật nói vị lai, vua Loa (tóm), ¶6=quở A-di-đa (trích), ¶7=thọ ký A-di-đa (tóm), ¶8=khen Di-lặc (trích), ¶9=y chỉ vàng (trích), ¶10=Ma và kệ (trích bài cuối) -->
@@ -133,6 +133,6 @@ Ma ba lần đọc kệ khen cõi vua Loa ở thành Kê-đầu, Phật ba lần
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 13, kinh số 66: [CBETA T0026_013](https://cbetaonline.dila.edu.tw/zh/T0026_013)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma66/vi/tue_sy](https://suttacentral.net/ma66/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma66/vi/tue_sy](https://suttacentral.net/ma66/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma66](https://suttacentral.net/ma66)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

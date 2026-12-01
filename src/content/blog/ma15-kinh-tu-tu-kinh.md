@@ -14,7 +14,7 @@ faq:
   - { q: "Vì sao tên kinh là Tư?", a: "Chữ Tư (思) nghĩa là tác ý, cố ý. Kinh xoay quanh nghiệp cố ý tạo (故作業), tương ứng chữ sañcetanika trong tên kinh Pāḷi AN10.217." }
   - { q: "MA15 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA15 tương đương đầy đủ với AN10.217 (Paṭhamasañcetanika Sutta) trong Tăng Chi Bộ và EA48.1 trong Tăng Nhất A-hàm. Không có kinh Trung Bộ tương đương." }
   - { q: "Tu từ tâm thì nghiệp cũ ra sao?", a: "Theo kinh, khi tâm đã được tu tập rộng lớn vô lượng, nghiệp bất thiện tạo trước kia không thể lôi kéo, không làm nhơ được; quả của chúng có thể chịu trong đời này chứ không theo đến đời sau. Người tu như vậy chắc chắn chứng A-na-hàm hoặc cao hơn." }
-source: "CBETA T26 (Trung A-hàm), quyển 3, kinh số 15 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN10.217 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 3, kinh số 15 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN10.217 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Bảy pháp (MA1-10): [MA1 - Kinh Thiện Pháp](/blog/m
 
 Kinh nói tại vườn Cấp Cô Độc, nước Xá-vệ, không có người hỏi. Tên kinh là chữ <span class="han">思</span> <span class="hanviet-inline">(tư (tai, tứ))</span>, tác ý. Cuối kinh, bản Hán ghi <span class="han">思經第五竟</span> <span class="hanviet-inline">(tư (tai, tứ) kinh đệ ngũ cánh)</span>, một nghìn một trăm bảy mươi bốn chữ.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 <div class="kinh"><div class="kinh-head">Nghiệp cố ý - MA 15 ¶1-3</div><div class="kinh-body">
 <p class="han">我聞如是：</p>
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo rằng.</p>
 <p class="viet">“Nếu kẻ nào cố ý tạo nghiệp, Ta nói rằng kẻ ấy phải thọ lấy quả báo. Hoặc thọ ngay trong đời hiện tại, hoặc thọ vào đời sau. Nếu tạo nghiệp mà không cố ý, Ta nói rằng người ấy không nhất thiết phải thọ quả báo.</p>
 <p class="viet">“Ở đây, thân cố ý tạo ba nghiệp bất thiện, đưa đến khổ quả, thọ khổ quả. Miệng có bốn nghiệp, ý có ba nghiệp bất thiện, đưa đến khổ báo, thọ khổ quả.</p>
-<span class="kinh-cite">MA 15 - T26 0437b25–c01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma15/vi/tue_sy" target="_blank" rel="noopener">ma15/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 15 - T26 0437b25–c01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma15/vi/tue_sy" target="_blank" rel="noopener">ma15/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 ## Mười nghiệp bất thiện
@@ -76,14 +76,14 @@ Ba đoạn kế tiếp giải thích từng nghiệp. Tóm theo bản Việt:
 <p class="viet">“Đa văn Thánh đệ tử xả bỏ nghiệp bất thiện của thân, tu thân thiện nghiệp, xả bỏ nghiệp bất thiện của miệng và ý, tu thiện nghiệp miệng và ý. Đa văn Thánh đệ tử đầy đủ giới đức tinh tấn như vậy, thành tựu tịnh nghiệp nơi thân, thành tựu tịnh nghiệp nơi miệng và ý, lìa sân nhuế, lìa não hại, từ bỏ ngủ nghỉ, không trạo cử và cống cao, đoạn nghi, vượt kiêu mạn, chánh niệm, chánh trí, không còn ngu si, tâm vị ấy đi đôi với từ, biến mãn một phương thành tựu và an trú. Cũng vậy, với hai, ba, bốn phương và tứ duy, thượng, hạ, biến mãn, tâm đi đôi với từ, không thù không oán, không sân nhuế, không não hại, quảng đại, vô biên vô lượng, khéo tu tập biến mãn tất cả thế gian, thành tựu và an trụ. Người kia suy nghĩ rằng: ‘Tâm ta xưa kia vốn nhỏ hẹp, không khéo tu. Tâm ta nay đây khéo tu, quảng đại, vô lượng’. Đa văn Thánh đệ tử đối với tâm vô lượng, khéo tu tập như vậy, nếu trước kia nhân có ác tri thức, vì đã phóng dật mà tạo nghiệp bất thiện, nay những thứ ấy không thể lôi kéo, không thể làm bẩn, không còn đi theo nữa. Giả sử có một trẻ thơ hoặc trai hay gái được sanh ra, liền có thể tu hành từ tâm giải thoát, về sau thân, miệng và ý có còn tạo những nghiệp bất thiện nữa chăng?”</p>
 <p class="viet">Các Tỳ-kheo thưa rằng:</p>
 <p class="viet">“Bạch Thế Tôn, không thể”.</p>
-<span class="kinh-cite">MA 15 - T26 0438a03–a18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma15/vi/tue_sy" target="_blank" rel="noopener">ma15/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 15 - T26 0438a03–a18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma15/vi/tue_sy" target="_blank" rel="noopener">ma15/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Nghiệp cũ không theo đến đời sau - MA 15 ¶10</div><div class="kinh-body">
 <p class="han">是以男女在家、出家，常當勤修慈心解脫，若彼男女在家、出家修慈心解脫者，不持此身往至彼世，但隨心去此。比丘應作是念：『我本放逸，作不善業，是一切今可受報，終不後世。』若有如是行慈心解脫無量善修者，必得阿那含，或復上得。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị dĩ nam nữ tại gia, xuất gia, thường đương (đáng) cần tu từ tâm giải (giới, giái) thoát, nhược bỉ nam nữ tại gia, xuất gia tu từ tâm giải thoát giả, bất trì thử thân vãng chí bỉ thế, đãn tùy tâm khứ thử. Tỳ-kheo ưng (ứng) tác thị niệm: ‘Ngã bản phóng dật, tác bất thiện nghiệp, thị nhất thiết kim khả thọ báo, chung bất hậu thế. ’nhược hữu như thị hành (hạnh, hàng, hạng) từ tâm giải thoát vô lượng (lương) thiện tu giả, tất đắc A-na-hàm, hoặc phục (phúc) thượng đắc.</p>
 <p class="viet">Do đó, người tại gia hay xuất gia, nam hay nữ, thường phải siêng tu từ tâm giải thoát. Nếu người tại gia hay xuất gia, nam hay nữ ấy, tu từ tâm giải thoát, thì không còn mang thân này đi đến đời sau mà chỉ theo tâm đi khỏi cõi này. Tỳ-kheo nên nghĩ như vầy: ‘Ta vốn vì buông lung mà tạo nghiệp bất thiện. Tất cả nghiệp ấy có thể thọ báo trong đời này, chớ không thể đi đến đời sau nữa’. Nếu có người thực hành từ tâm giải thoát rộng lớn vô lượng, khéo tu tập như vậy, chắc chắn chứng quả A-na-hàm, hoặc chứng cao hơn nữa.</p>
-<span class="kinh-cite">MA 15 - T26 0438a18–a24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma15/vi/tue_sy" target="_blank" rel="noopener">ma15/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 15 - T26 0438a18–a24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma15/vi/tue_sy" target="_blank" rel="noopener">ma15/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 Phần còn lại lặp nguyên khung trên cho tâm bi, hỷ, xả, rồi kết kinh.
@@ -114,7 +114,7 @@ Phần còn lại lặp nguyên khung trên cho tâm bi, hỷ, xả, rồi kết
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Thuật ngữ:** [Nghiệp](/tra-cuu/nghiep/) · [Thập thiện nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/) · [Tham](/tra-cuu/tham/) · [Sân](/tra-cuu/san/) · [Tà kiến](/tra-cuu/ta-kien/) · [Tứ vô lượng tâm](/tra-cuu/tu-vo-luong-tam/) · [Từ](/tra-cuu/tu-metta/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-3=Mở đầu (trích), ¶4-6=mười nghiệp (bảng), ¶7-9=tâm từ (trích), ¶10=từ tâm giải thoát (trích), ¶11-14=bi, hỷ, xả lặp khung (tóm), ¶cuối=kết -->
@@ -124,7 +124,7 @@ Phần còn lại lặp nguyên khung trên cho tâm bi, hỷ, xả, rồi kết
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 3, kinh số 15: [CBETA T0026_003](https://cbetaonline.dila.edu.tw/zh/T0026_003)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma15/vi/tue_sy](https://suttacentral.net/ma15/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma15/vi/tue_sy](https://suttacentral.net/ma15/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma15](https://suttacentral.net/ma15)
 - Pāḷi tương đương: AN10.217, [suttacentral.net/an10.217](https://suttacentral.net/an10.217)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

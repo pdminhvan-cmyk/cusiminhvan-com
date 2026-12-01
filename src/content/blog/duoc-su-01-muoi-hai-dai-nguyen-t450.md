@@ -1,7 +1,7 @@
 ---
 title: "Kinh Dược Sư phần 1: Mười hai đại nguyện và cõi Tịnh Lưu Ly (T450)"
 seoTitle: "Kinh Dược Sư phần 1: Mười hai đại nguyện và cõi Tịnh Lưu Ly"
-description: "Mở đầu Kinh Dược Sư (Huyền Trang dịch): Văn Thù thỉnh hỏi, mười hai đại nguyện của Phật Dược Sư Lưu Ly Quang và cõi Tịnh Lưu Ly. Bản HT. Thích Trí Quang."
+description: "Mở đầu Kinh Dược Sư (Ngài Huyền Trang dịch): Văn Thù thỉnh hỏi, mười hai đại nguyện của Phật Dược Sư Lưu Ly Quang và cõi Tịnh Lưu Ly. Bản HT. Thích Trí Quang."
 pubDate: 2026-11-26T14:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "dược sư", "t450", "mười hai đại nguyện
 work: "Dược Sư Lưu Ly Quang Như Lai Bổn Nguyện Công Đức Kinh (藥師琉璃光如來本願功德經) - phần 1"
 heroImage: "/images/posts/dai-thua-duoc-su-01-hero-v1.webp"
 heroAlt: "Kinh Dược Sư phần 1/3 - chữ Hán 十二大願, cảnh thiên nhiên tĩnh lặng, nhãn Đại Thừa"
-source: "CBETA, T14, no. 450 (Huyền Trang dịch) · Bản Việt HT. Thích Trí Quang"
+source: "CBETA, T14, no. 450 (Ngài Huyền Trang dịch) · Bản Việt HT. Thích Trí Quang"
 draft: false
 ---
 
@@ -128,6 +128,6 @@ Cõi Lưu Ly "không có ác đạo, không có tiếng khổ", đất bằng l�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T14, no. 450, 藥師琉璃光如來本願功德經, Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T0450_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0450_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
+- **Hán văn:** CBETA, T14, no. 450, 藥師琉璃光如來本願功德經, Ngài Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T0450_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0450_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
 - **Bản Việt:** HT. Thích Trí Quang dịch, Dược Sư Kinh Sám - trích phần kinh văn từ <a href="https://www.hongnhu.org/duoc-su-kinh-sam/" target="_blank" rel="noopener">hongnhu.org</a>, đối chiếu bản PDF tại <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duoc-Su/Duoc-Su-Kinh-Sam-HT-Tri-Quang-Dich.pdf" target="_blank" rel="noopener">phapthihoi.org</a>. Chỉ trích kinh văn, bỏ số chú thích; chính tả giữ theo nguồn.
 - **Đối chiếu:** MN 61 Ambalaṭṭhikārāhulovāda, Dhammapada 1-2, 204.

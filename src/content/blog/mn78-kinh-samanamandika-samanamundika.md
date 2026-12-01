@@ -201,7 +201,7 @@ Sau khi đã mài bốn đề mục, Đức Phật mới kể ra **mười pháp
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn78/pli/ms" target="_blank" rel="noopener">mn78:14.1–14.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn78/vi/minh_chau" target="_blank" rel="noopener">mn78/vi/minh_chau</a>)</span>
 </div></div>
 
-**Ghi chú lệch dịch:** ở đoạn liệt kê này bản Việt Minh Châu chỉ kê **chín** chi (chánh tri kiến, chánh tư duy, chánh ngữ, chánh mạng, chánh tinh tấn, chánh niệm, chánh định, chánh trí, chánh giải thoát) — **thiếu "vô học chánh nghiệp"** (<span class="deva" lang="pi-Deva">असेख सम्माकम्मन्त</span> *asekha sammākammanta*) so với Pāḷi. Bản Pāḷi liệt kê đủ **mười** chi (có <span class="deva" lang="pi-Deva">सम्माकम्मन्त</span> *sammākammanta*). Bảng và phần giải trên đã kê đủ mười theo Pāḷi.
+**Ghi chú lệch dịch:** ở đoạn liệt kê này bản Việt HT. Thích Minh Châu chỉ kê **chín** chi (chánh tri kiến, chánh tư duy, chánh ngữ, chánh mạng, chánh tinh tấn, chánh niệm, chánh định, chánh trí, chánh giải thoát) — **thiếu "vô học chánh nghiệp"** (<span class="deva" lang="pi-Deva">असेख सम्माकम्मन्त</span> *asekha sammākammanta*) so với Pāḷi. Bản Pāḷi liệt kê đủ **mười** chi (có <span class="deva" lang="pi-Deva">सम्माकम्मन्त</span> *sammākammanta*). Bảng và phần giải trên đã kê đủ mười theo Pāḷi.
 
 ## Kết kinh
 

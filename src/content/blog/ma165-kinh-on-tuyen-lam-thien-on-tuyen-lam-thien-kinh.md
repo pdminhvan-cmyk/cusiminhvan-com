@@ -9,7 +9,7 @@ tags: ["trung a-hàm", "ma165", "nhất dạ hiền giả", "bạt-địa-la-đ�
 work: "Madhyamāgama (Trung A-hàm)"
 heroImage: "/images/posts/ma165-hero-v1.webp"
 heroAlt: "Tôn giả Tam-di-đề bên hồ Ôn tuyền lúc tảng sáng, một thiên thần phát sáng hiện đến — Kinh Ôn Tuyền Lâm Thiên, MA165"
-source: "SuttaCentral — MĀ 165 (溫泉林天經, Trung A-hàm 165), Hán tạng Taishō T26 (0696b24–0698c02), dịch giả Cù-đàm Tăng-già-đề-bà (Gautama Saṅghadeva); bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MĀ 165 (溫泉林天經, Trung A-hàm 165), Hán tạng Taishō T26 (0696b24–0698c02), dịch giả Cù-đàm Tăng-già-đề-bà (Gautama Saṅghadeva); bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -27,7 +27,7 @@ Cảnh mở ra ở [Vương Xá (Rājagaha)](/tra-cuu/rajagaha/), trong **rừng
 <p class="han">我聞如是：一時，佛遊王舍城，在竹林迦蘭哆園。爾時，尊者三彌提亦遊王舍城，住溫泉林。於是，尊者三彌提夜將向旦，從房而出，往詣溫泉，脫衣岸上，入溫泉浴，浴已還出，拭體著衣。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Vương Xá thành, tại Trúc Lâm Ca-lan-đa viên. Nhĩ thời, Tôn giả Tam-di-đề diệc du Vương Xá thành, trụ ôn tuyền lâm. Ư thị, Tôn giả Tam-di-đề dạ tương hướng đán, tùng phòng nhi xuất, vãng nghệ ôn tuyền, thoát y ngạn thượng, nhập ôn tuyền dục, dục dĩ hoàn xuất, thức thể trước y.</p>
 <p class="viet">Một thời Đức Phật trú tại thành Vương xá, trong rừng Trúc, vườn Ca-lan-đa.<br>Bấy giờ, Tôn giả Tam-di-đề cũng đi trú ở thành Vương xá, tại Ôn tuyền tâm.<br>Bấy giờ, đêm gần tàn, trời sắp sáng, Tôn giả Tam-di-đề từ phòng bước ra, đi đến Ôn tuyền, cởi y để trên bờ rồi xuống hồ Ôn tuyền tắm. Sau khi tắm xong, Tôn giả lên bờ lấy khăn lau mình và mặc y vào.</p>
-<span class="kinh-cite">MA 165 - T26 0696b28–0696c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 165 - T26 0696b28–0696c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma165-canh-on-tuyen-v1.webp" alt="Minh hoạ: Tôn giả Tam-di-đề đứng bên hồ nước nóng Ôn tuyền lúc tảng sáng, một thiên thần phát sáng hiện đến bên cạnh" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -42,7 +42,7 @@ Khi ấy có một vị thiên thần thân hình rất đẹp, sắc tướng u
 <p class="han">比丘！受持跋地羅帝偈耶？」尊者三彌提答彼天曰：「我不受持跋地羅帝偈也。」尋問彼天：「汝受持跋地羅帝偈耶？」彼天答曰：「我亦不受持跋地羅帝偈也。」尊者三彌提復問彼天：「誰受持跋地羅帝偈耶？」彼天答曰：「世尊遊此王舍城，在竹林迦蘭哆園，彼受持跋地羅帝偈也。比丘！可往面從世尊，善受持誦跋地羅帝偈。所以者何？跋地羅帝偈者，有法有義，為梵行本，趣智、趣覺、趣於涅槃，族姓者至信、捨家、無家、學道，當以跋地羅帝偈善受持誦。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo! Thọ trì Bạt-địa-la-đế kệ da?” Tôn giả Tam-di-đề đáp bỉ thiên viết: “Ngã bất thọ trì Bạt-địa-la-đế kệ dã.” Tầm vấn bỉ thiên: “Nhữ thọ trì Bạt-địa-la-đế kệ da?” Bỉ thiên đáp viết: “Ngã diệc bất thọ trì Bạt-địa-la-đế kệ dã.” Tôn giả Tam-di-đề phục vấn bỉ thiên: “Thùy thọ trì Bạt-địa-la-đế kệ da?” Bỉ thiên đáp viết: “Thế Tôn du thử Vương Xá thành, tại Trúc Lâm Ca-lan-đa viên, bỉ thọ trì Bạt-địa-la-đế kệ dã. Tỳ-kheo! Khả vãng diện tùng Thế Tôn, thiện thọ trì tụng Bạt-địa-la-đế kệ. Sở dĩ giả hà? Bạt-địa-la-đế kệ giả, hữu pháp hữu nghĩa, vi phạm hạnh bản, thú trí, thú giác, thú ư Niết-bàn, tộc tính giả chí tín, xả gia, vô gia, học đạo, đương dĩ Bạt-địa-la-đế kệ thiện thọ trì tụng.</p>
 <p class="viet">Này Tỳ-kheo, thầy có thuộc bài kệ Bạt-địa-la-đế chăng?<br>Tôn giả Tam-di-đề trả lời vị thiên thần kia rằng:<br>“Tôi không thuộc bài kệ Bạt-địa-la-đế.”<br>Rôi Tôn giả hỏi lại thiên thần:<br>“Nhưng ngài có thuộc bài kệ Bạt-địa-la-đế chăng?”<br>Thiên thần trả lời:<br>“Tôi cũng không thuộc bài kệ Bạt-địa-la-đế.”<br>Tôn giả Tam-di-đề lại hỏi vị thiên thần kia:<br>“Ai thuộc bài kệ Bạt-địa-la-đế?”<br>Thiên thần kia đáp:<br>“Đức Thế Tôn đang trú trong thành Vương xá này, tại Trúc lâm, vườn Ca-lan-đa. Chính Ngài thuộc bài kệ Bạt-địa-la-đế. Này Tỳ-kheo, thầy nên gặp Thế Tôn và từ Ngài mà ghi nhớ và thuộc kỹ, thọ trì bài kệ Bạt-địa-la-đế. Vì sao vậy? Vì bài kệ Bạt-địa-la-đế đó có pháp có nghĩa, là căn bản của phạm hạnh, hướng đến trí tuệ, hướng đến giác ngộ và hướng đến Niết-bàn. Một thiện nam tử chí tín, lìa bỏ gia đình, sống không gia đình học đạo, cần phải khéo thọ trì đọc tụng bài kệ Bạt-địa-la-đế này.</p>
-<span class="kinh-cite">MA 165 - T26 0696c07–c17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 165 - T26 0696c07–c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
 </div></div>
 
 Nói xong, thiên thần đảnh lễ dưới chân Tôn giả, nhiễu quanh ba vòng rồi biến mất tại chỗ.
@@ -55,7 +55,7 @@ Thiên thần vừa biến mất không lâu, Tôn giả Tam-di-đề liền đ�
 <p class="han">三彌提！汝知彼天從何處來？彼天名何耶？」尊者三彌提答曰：「世尊！我不知彼天從何所來，亦不知名也。」世尊告曰：「三彌提！彼天子名正殿，為三十三天軍將。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tam-di-đề! Nhữ tri bỉ thiên tùng hà xứ lai? Bỉ thiên danh hà da?” Tôn giả Tam-di-đề đáp viết: “Thế Tôn! Ngã bất tri bỉ thiên tùng hà sở lai, diệc bất tri danh dã.” Thế Tôn cáo viết: “Tam-di-đề! Bỉ thiên tử danh chính điện, vi tam thập tam thiên quân tương.</p>
 <p class="viet">Này Tam-di-đề, ngươi có biết vị thiên thần kia từ đâu đến chăng? Vị thiên thần kia tên là gì chăng?”<br>“Tôn giả Tam-di-đề đáp rằng:<br>“Bạch Thế Tôn, con không biết vị thiên thần kia từ đâu đến, cũng không biết tên gì.”<br>Đức Thế Tôn bảo:<br>“Này Tam-di-đề, vị thiên thần kia tên là Chánh Điện, làm tướng quân ở cõi trời Tam thập tam thiên.</p>
-<span class="kinh-cite">MA 165 - T26 0697a08–a12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 165 - T26 0697a08–a12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
 </div></div>
 
 Tôn giả Tam-di-đề liền thưa: "nay thật là đúng lúc", xin Thế Tôn nói bài kệ Bạt-địa-la-đế cho các Tỳ-kheo nghe và thọ trì. Phật nhận lời, bảo hãy nghe kỹ và suy nghĩ kỹ; Tôn giả vâng đáp, và các Tỳ-kheo cùng lắng nghe.
@@ -68,7 +68,7 @@ Phần "tổng thuyết" Phật đọc chỉ là **một bài kệ**: cắt đ�
 <p class="han">慎莫念過去，亦勿願未來，過去事已滅，未來復未至。現在所有法，彼亦當為思，念無有堅強，慧者覺如是。若作聖人行，孰知愁於死，我要不會彼，大苦災患終。如是行精勤，晝夜無懈怠，是故常當說，跋地羅帝偈。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thận mạc niệm quá khứ, diệc vật nguyện vị lai, quá khứ sự dĩ diệt, vị lai phục vị chí. Hiện tại sở hữu pháp, bỉ diệc đương vi tư, niệm vô hữu kiên cường, tuệ giả giác như thị. Nhược tác thánh nhân hành, thục tri sầu ư tử, ngã yếu bất hội bỉ, đại khổ tai hoạn chung. Như thị hành tinh cần, trú dạ vô giải đãi, thị cố thường đương thuyết, Bạt-địa-la-đế kệ.</p>
 <p class="viet">Cẩn thận, đừng nghĩ quá khứ;<br>Tương lai cũng chớ mong cầu.<br>Quá khứ đã qua, đã mất,<br>Tương lai chưa đến, còn xa.<br>Hiện tại những gì đang có<br>Thì nên quán sát suy tư.<br>Niệm niệm mong manh không chắc,<br>Người khôn biết vậy nên tu.<br>Nếu có làm theo hạnh Thánh,<br>Ai hay nỗi chết ưu sầu.<br>Nhất định tránh xa sự chết;<br>Hiểm nguy, khổ lớn dứt trừ.<br>Như vậy thực hành tinh tấn,<br>Ngày đêm không chút biếng lười.<br>Vì vậy phải thường tụng đọc<br>Bạt-địa-la-đế kệ này.</p>
-<span class="kinh-cite">MA 165 - T26 0697a18–a25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 165 - T26 0697a18–a25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Phật vào tịnh thất, chúng Tỳ-kheo tìm Tôn giả Đại Ca-chiên-diên
@@ -79,7 +79,7 @@ Phần "tổng thuyết" Phật đọc chỉ là **một bài kệ**: cắt đ�
 <p class="han">佛說如是，即從座起，入室宴坐。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị, tức tùng tọa khởi, nhập thất yến tọa.</p>
 <p class="viet">Sau khi nói bài kệ như vậy, Đức Thế Tôn liền từ chỗ ngồi đứng dậy, đi vào tịnh thất mà tĩnh tọa.</p>
-<span class="kinh-cite">MA 165 - T26 0697a26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 165 - T26 0697a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
 </div></div>
 
 Các Tỳ-kheo còn lại bảo nhau: Thế Tôn chỉ nói vắn tắt lời dạy này, chưa phân biệt rộng rãi, rồi đã vào thất. Họ đọc lại trọn bài kệ một lần nữa, rồi tự hỏi: ai có thể **phân biệt rộng rãi** điều Thế Tôn nói tóm lược? Họ nhớ tới Tôn giả [Đại Ca-chiên-diên](/tra-cuu/mahakaccana/) — bậc thường được Thế Tôn và các đồng phạm hạnh có trí tán thán — nên cùng nhau tìm đến, chào hỏi, ngồi một bên và thuật lại sự việc, thỉnh Ngài vì lòng từ mẫn mà giảng rộng.
@@ -92,7 +92,7 @@ Tôn giả Đại Ca-chiên-diên không nhận lời ngay. Ngài nêu một **t
 <p class="han">諸賢！猶如有人欲得求實，為求實故，持斧入林，彼見大樹成根、莖、節、枝、葉、華、實，彼人不觸根、莖、節、實，但觸枝、葉。諸賢所說亦復如是，世尊現在，捨來就我而問此義。所以者何？諸賢！當知世尊是眼、是智、是義、是法，法主、法將，說真諦義，現一切義由彼世尊</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư hiền! Do như hữu nhân dục đắc cầu thật, vi cầu thật cố, trì phủ nhập lâm, bỉ kiến đại thụ thành căn, hành, tiết, chi, diệp, hoa, thật, bỉ nhân bất xúc căn, hành, tiết, thật, đãn xúc chi, diệp. Chư hiền sở thuyết diệc phục như thị, Thế Tôn hiện tại, xả lai tựu ngã nhi vấn thử nghĩa. Sở dĩ giả hà? Chư hiền! Đương tri Thế Tôn thị nhãn, thị trí, thị nghĩa, thị pháp, pháp chủ, pháp tương, thuyết chân đế nghĩa, hiện nhất thiết nghĩa do bỉ Thế Tôn</p>
 <p class="viet">Này chư Hiền, cũng như người muốn tìm lõi cây. Vì muốn tìm lõi cây nên xách búa vào rừng. Người ấy thấy cây đại thọ có đủ gốc, thân, cành, nhánh, lá, hoa và lõi. Người ấy không đốn gốc, thân, cành và lõi mà chỉ chặt nhánh và lá thôi. Điều chư Hiền nói ra cũng lại như vậy. Đức Thế Tôn còn đó mà chư Hiền lại bỏ đi tìm tôi để hỏi về điều ấy. Vì sao? Chư Hiền nên biết, Thế Tôn là Con Mắt, là Trí, là Nghĩa, là Pháp chủ, là Pháp tướng. Nói nghĩa chân đế, hiển hiện tất cả các nghĩa, đều do Thế Tôn.</p>
-<span class="kinh-cite">MA 165 - T26 0697c02–c08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 165 - T26 0697c02–c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: bản Hán kể **sáu** phẩm hiệu — <span class="han">是眼、是智、是義、是法，法主、法將</span> <span class="hanviet-inline">(thị nhãn, thị trí, thị nghĩa, thị pháp, pháp chủ, pháp tương)</span> (là Mắt, là Trí, là Nghĩa, **là Pháp**, Pháp chủ, Pháp tướng); bản Việt Tuệ Sỹ ở đây lược còn **năm** ("Con Mắt, Trí, Nghĩa, Pháp chủ, Pháp tướng"), bỏ chữ *là Pháp* (<span class="han">是法</span> <span class="hanviet-inline">(thị pháp)</span>). Danh sách này ngắn hơn hẳn **mười một** phẩm hiệu trong bản Pāḷi MN133.
@@ -107,7 +107,7 @@ Tôn giả Đại Ca-chiên-diên triển khai bài kệ thành **sáu cách qu�
 <p class="han">云何比丘念過去耶？諸賢！比丘實有眼知色可喜、意所念，愛色，欲相應，心樂，捫摸本，本即過去也。彼為過去識欲染著，因識欲染著已，則便樂彼，因樂彼已，便念過去。如是耳、鼻、舌、身，實有意知法可喜、意所念，愛法，欲相應，心樂，捫摸本，本即過去也。彼為過去識欲染著，因識欲染著已，則便樂彼，因樂彼已，便念過去。諸賢！如是比丘念過去也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà Tỳ-kheo niệm quá khứ da? Chư hiền! Tỳ-kheo thật hữu nhãn tri sắc khả hỷ, ý sở niệm, ái sắc, dục tương ưng, tâm lạc, môn mạc bản, bản tức quá khứ dã. Bỉ vi quá khứ thức dục nhiễm trước, nhân thức dục nhiễm trước dĩ, tắc tiện lạc bỉ, nhân lạc bỉ dĩ, tiện niệm quá khứ. Như thị nhĩ, tỵ, thiệt, thân, thật hữu ý tri pháp khả hỷ, ý sở niệm, ái pháp, dục tương ưng, tâm lạc, môn mạc bản, bản tức quá khứ dã. Bỉ vi quá khứ thức dục nhiễm trước, nhân thức dục nhiễm trước dĩ, tắc tiện lạc bỉ, nhân lạc bỉ dĩ, tiện niệm quá khứ. Chư hiền! Như thị Tỳ-kheo niệm quá khứ dã.</p>
 <p class="viet">Này chư Hiền, thế nào là Tỳ-kheo truy niệm quá khứ? Này chư Hiền, Tỳ-kheo quả thật có sắc được biết bởi mắt, khả hỷ, xứng ý, sắc ái, tương ưng với dục, tâm lạc, do đó mò tìm cái gốc. Gốc tức quá khứ vậy. Thức quá khứ vị ấy bị nhiễm trước dục. Do thức nhiễm trước dục, vị ấy hoan lạc. Do hoan lạc, vị ấy truy niệm quá khứ. Tai, mũi, lưỡi và thân cũng vậy. Quả thật có sắc được biết bởi mắt, khả hỷ, xứng ý, sắc ái, tương ưng với dục, tâm lạc, do đó mò tìm cái gốc. Gốc tức quá khứ vậy. Thức quá khứ vị ấy bị nhiễm trước dục; do thức nhiễm trước dục, vị ấy hoan lạc. Do hoan lạc, vị ấy truy niệm quá khứ.</p>
-<span class="kinh-cite">MA 165 - T26 0697c19–c27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 165 - T26 0697c19–c27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma165-sau-cach-quan-v1.webp" alt="Sơ đồ sáu cách quán trong MA165: ba thời (quá khứ, vị lai, hiện tại), mỗi thời một vế rơi vào và một vế thoát khỏi, đặt trên sáu căn và sáu trần" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -126,7 +126,7 @@ Vế đối lại chỉ thêm chữ **"không"**: vẫn khởi cùng niệm ấy
 <p class="han">云何比丘不念過去？諸賢！比丘實有眼知色可喜、意所念，愛色，欲相應，心樂，捫摸本，本即過去也。彼為過去識不欲染著，因識不欲染著已，則便不樂彼，因不樂彼已，便不念過去。如是耳、鼻、舌、身，實有意知法可喜、意所念，愛法，欲相應，心樂，捫摸本，本即過去也。彼為過去識不欲染著，因識不欲染著已，則便不樂彼，因不樂彼已，便不念過去。諸賢！如是比丘不念過去也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà Tỳ-kheo bất niệm quá khứ? Chư hiền! Tỳ-kheo thật hữu nhãn tri sắc khả hỷ, ý sở niệm, ái sắc, dục tương ưng, tâm lạc, môn mạc bản, bản tức quá khứ dã. Bỉ vi quá khứ thức bất dục nhiễm trước, nhân thức bất dục nhiễm trước dĩ, tắc tiện bất lạc bỉ, nhân bất lạc bỉ dĩ, tiện bất niệm quá khứ. Như thị nhĩ, tỵ, thiệt, thân, thật hữu ý tri pháp khả hỷ, ý sở niệm, ái pháp, dục tương ưng, tâm lạc, môn mạc bản, bản tức quá khứ dã. Bỉ vi quá khứ thức bất dục nhiễm trước, nhân thức bất dục nhiễm trước dĩ, tắc tiện bất lạc bỉ, nhân bất lạc bỉ dĩ, tiện bất niệm quá khứ. Chư hiền! Như thị Tỳ-kheo bất niệm quá khứ dã.</p>
 <p class="viet">Này chư Hiền, sao gọi là Tỳ-kheo không truy niệm quá khứ? Này chư Hiền, Tỳ-kheo quả thật có sắc được biết bởi mắt, khả hỷ, xứng ý, sắc ái, tương ưng với dục, tâm lạc, do đó mò tìm cái gốc. Gốc tức quá khứ vậy. Thức quá khứ vị ấy không bị nhiễm trước dục; do thức không bị nhiễm trước dục, nên không hoan lạc nơi đó. Do không hoan lạc nơi đó nên không truy niệm quá khứ. Tai, mũi, lưỡi, thân cũng vậy, quả thật có sắc được biết bởi mắt, khả hỷ, ý niệm, sắc ái, tâm lạc tương ưng với dục, tâm mò bắt cái gốc. Gốc tức quá khứ vậy. Thức quá khứ vị ấy không bị nhiễm trước dục; do thức không nhiễm trước dục, vị ấy không hoan lạc. Do không hoan lạc, vị ấy không truy niệm quá khứ.<br>Này chư Hiền, như vậy đó là Tỳ-kheo không truy niệm quá khứ.</p>
-<span class="kinh-cite">MA 165 - T26 0697c28–0698a08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 165 - T26 0697c28–0698a08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Mong ước vị lai
@@ -137,7 +137,7 @@ Chuyển sang vị lai, cơ chế đổi: đối với những gì **chưa đư�
 <p class="han">云何比丘願未來耶？諸賢！比丘若有眼、色、眼識未來者，彼未得欲得，已得心願，因心願已，則便樂彼，因樂彼已，便願未來；如是耳、鼻、舌、身。若有意、法、意識未來者，未得欲得，已得心願，因心願已，則便樂彼，因樂彼已，便願未來。諸賢！如是比丘願未來也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà Tỳ-kheo nguyện vị lai da? Chư hiền! Tỳ-kheo nhược hữu nhãn, sắc, nhãn thức vị lai giả, bỉ vị đắc dục đắc, dĩ đắc tâm nguyện, nhân tâm nguyện dĩ, tắc tiện lạc bỉ, nhân lạc bỉ dĩ, tiện nguyện vị lai; như thị nhĩ, tỵ, thiệt, thân. Nhược hữu ý, pháp, ý thức vị lai giả, vị đắc dục đắc, dĩ đắc tâm nguyện, nhân tâm nguyện dĩ, tắc tiện lạc bỉ, nhân lạc bỉ dĩ, tiện nguyện vị lai. Chư hiền! Như thị Tỳ-kheo nguyện vị lai dã.</p>
 <p class="viet">Này chư Hiền, sao gọi là Tỳ-kheo mong ước vị lai? Này chư Hiền, Tỳ-kheo có mắt, sắc và thức con mắt, đối với vị lai những gì chưa được thì muốn được, đã được rồi thì tâm mong ước. Do tâm mong ước nên hoan lạc nơi đó. Do hoan lạc nên mong ước vị lai. Tai, mắt, nũi, lưỡi, thân cũng như vậy. Đối với vị lai, những gì chưa được thì muốn được. Đã được thì tâm mong ước. Do tâm mong ước nên tâm hoan lạc nơi đó. Do hoan lạc nên mong ước vị lai. Này chư Hiền, như vậy đó là Tỳ-kheo mong ước vị lai.</p>
-<span class="kinh-cite">MA 165 - T26 0698a08–a14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 165 - T26 0698a08–a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 4. Không mong ước vị lai
@@ -148,7 +148,7 @@ Vế "không" của vị lai: cái chưa được **không muốn được**, c�
 <p class="han">云何比丘不願未來？諸賢！比丘若有眼、色、眼識未來者，未得不欲得，已得心不願，因心不願已，則便不樂彼，因不樂彼已，便不願未來；如是耳、鼻、舌、身。若有意、法、意識未來者，未得不欲得，已得心不願，因心不願已，則便不樂彼，因不樂彼已，便不願未來。諸賢！如是比丘不願未來也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà Tỳ-kheo bất nguyện vị lai? Chư hiền! Tỳ-kheo nhược hữu nhãn, sắc, nhãn thức vị lai giả, vị đắc bất dục đắc, dĩ đắc tâm bất nguyện, nhân tâm bất nguyện dĩ, tắc tiện bất lạc bỉ, nhân bất lạc bỉ dĩ, tiện bất nguyện vị lai; như thị nhĩ, tỵ, thiệt, thân. Nhược hữu ý, pháp, ý thức vị lai giả, vị đắc bất dục đắc, dĩ đắc tâm bất nguyện, nhân tâm bất nguyện dĩ, tắc tiện bất lạc bỉ, nhân bất lạc bỉ dĩ, tiện bất nguyện vị lai. Chư hiền! Như thị Tỳ-kheo bất nguyện vị lai dã.</p>
 <p class="viet">Này chư Hiền, sao gọi là Tỳ-kheo không mong ước vị lai? Này chư Hiền, Tỳ-kheo có mắt, sắc và thức con mắt, đối với vị lai những gì chưa được thì không muốn được, đã được rồi thì tâm không mong ước. Do tâm không mong ước nên không hoan lạc nơi đó. Do không hoan lạc nơi đó nên không mong ước vị lai. Này chư Hiền, như vậy đó gọi là Tỳ-kheo mong ước vị lai.</p>
-<span class="kinh-cite">MA 165 - T26 0698a14–a20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 165 - T26 0698a14–a20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
 </div></div>
 
 Ghi chú bản dịch: câu kết của vế này trong bản Việt in nhầm thành "*như vậy đó gọi là Tỳ-kheo mong ước vị lai*" (thiếu chữ **"không"**); theo mạch kinh và bản Hán (<span class="han">諸賢！如是比丘不願未來也</span> <span class="hanviet-inline">(chư hiền! Như thị Tỳ-kheo bất nguyện vị lai dã)</span>) phải là **"không mong ước vị lai"**.
@@ -161,7 +161,7 @@ Thời hiện tại: mắt – sắc – thức con mắt đang có mặt trong 
 <p class="han">云何比丘受現在法？諸賢！比丘若有眼、色、眼識現在者，彼於現在識欲染著，因識欲染著已，則便樂彼，因樂彼已，便受現在法；如是耳、鼻、舌、身。若有意、法、意識現在者，彼於現在識欲染著，因識欲染著已，則便樂彼，因樂彼已，便受現在法。諸賢！如是比丘受現在法也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà Tỳ-kheo thọ hiện tại pháp? Chư hiền! Tỳ-kheo nhược hữu nhãn, sắc, nhãn thức hiện tại giả, bỉ ư hiện tại thức dục nhiễm trước, nhân thức dục nhiễm trước dĩ, tắc tiện lạc bỉ, nhân lạc bỉ dĩ, tiện thọ hiện tại pháp; như thị nhĩ, tỵ, thiệt, thân. Nhược hữu ý, pháp, ý thức hiện tại giả, bỉ ư hiện tại thức dục nhiễm trước, nhân thức dục nhiễm trước dĩ, tắc tiện lạc bỉ, nhân lạc bỉ dĩ, tiện thọ hiện tại pháp. Chư hiền! Như thị Tỳ-kheo thọ hiện tại pháp dã.</p>
 <p class="viet">Này chư Hiền, sao gọi là Tỳ-kheo chấp thủ pháp hiện tại? Này chư Hiền, Tỳ-kheo có mắt, sắc và thức con mắt, đối với hiện tại, vị ấy thức hiện tại bị nhiễm trước dục. Do thức bị nhiễm trước dục nên hoan lạc nơi ấy. Do hoan lạc nên chấp thủ pháp hiện tại. Tai, mũi, lưỡi, thân cũng vậy, có ý, pháp và ý thức, đối với hiện tại, vị ấy thức hiện tại bị nhiễm trước dục. Do bị nhiễm trước dục nên hoan lạc nơi ấy. Do hoan lạc nên chấp thủ pháp hiện tại. Này chư Hiền, như vậy đó là Tỳ-kheo chấp thủ pháp hiện tại.</p>
-<span class="kinh-cite">MA 165 - T26 0698a21–a27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 165 - T26 0698a21–a27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 6. Không chấp thủ pháp hiện tại
@@ -172,7 +172,7 @@ Vế cuối: căn – trần vẫn có mặt trong hiện tại, nhưng **thức
 <p class="han">云何比丘不受現在法。諸賢！比丘若有眼、色、眼識現在者，彼於現在識不欲染著，因識不欲染著已，則便不樂彼，因不樂彼已，便不受現在法；如是耳、鼻、舌、身。若有意、法、意識現在者，彼於現在識不欲染著，因識不欲染著已，則便不樂彼，因不樂彼已，便不受現在法。諸賢！如是比丘不受現在法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà Tỳ-kheo bất thọ hiện tại pháp. Chư hiền! Tỳ-kheo nhược hữu nhãn, sắc, nhãn thức hiện tại giả, bỉ ư hiện tại thức bất dục nhiễm trước, nhân thức bất dục nhiễm trước dĩ, tắc tiện bất lạc bỉ, nhân bất lạc bỉ dĩ, tiện bất thọ hiện tại pháp; như thị nhĩ, tỵ, thiệt, thân. Nhược hữu ý, pháp, ý thức hiện tại giả, bỉ ư hiện tại thức bất dục nhiễm trước, nhân thức bất dục nhiễm trước dĩ, tắc tiện bất lạc bỉ, nhân bất lạc bỉ dĩ, tiện bất thọ hiện tại pháp. Chư hiền! Như thị Tỳ-kheo bất thọ hiện tại pháp.</p>
 <p class="viet">Này chư Hiền, sao gọi là Tỳ-kheo không chấp thủ pháp hiện tại? Này chư Hiền, Tỳ-kheo có mắt, sắc và thức con mắt, đối với hiện tại, vị ấy thức hiện tại không bị nhiễm trước dục. Do thức không bị nhiễm trước dục nên không hoan lạc nơi ấy. Do hoan lạc nên không chấp thủ pháp hiện tại. Tai, mũi, lưỡi, thân cũng vậy, nếu ý, pháp và ý thức, đối với hiện tại, vị ấy thức hiện tại không bị nhiễm trước dục. Do thức không bị nhiễm trước dục nên không hoan lạc nơi ấy. Do không hoan lạc nên không chấp thủ pháp hiện tại. Này chư Hiền, như vậy đó là Tỳ-kheo không chấp thủ pháp hiện tại.</p>
-<span class="kinh-cite">MA 165 - T26 0698a27–0698b05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 165 - T26 0698a27–0698b05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp sáu cách quán
@@ -191,7 +191,7 @@ Giảng xong sáu vế, Tôn giả khép lại đúng cách mở: phần này Th
 <p class="han">此世尊略說，不廣分別，我以此句、以此文廣說如是。諸賢！可往向佛具陳，若如世尊所說義者，諸賢等便可共受持。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử Thế Tôn lược thuyết, bất quảng phân biệt, ngã dĩ thử cú, dĩ thử văn quảng thuyết như thị. Chư hiền! Khả vãng hướng Phật cụ trần, nhược như Thế Tôn sở thuyết nghĩa giả, chư hiền đẳng tiện khả cộng thọ trì.</p>
 <p class="viet">Phần này được Thế Tôn nói vắn tắt mà không phân biệt một cách rộng rãi. Tôi bằng những câu này nói một cách rộng rãi như vậy đó. Này chư Hiền, có thể đến trình bày đầy đủ lên Đức Phật. Nếu Đức Thế Tôn có nói ý nghĩa như thế nào, chư Hiền hãy thọ trì.</p>
-<span class="kinh-cite">MA 165 - T26 0698b16–b18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 165 - T26 0698b16–b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -202,7 +202,7 @@ Các Tỳ-kheo khéo thọ trì, đọc tụng lời Tôn giả, rồi nhiễu q
 <p class="han">世尊聞已，嘆曰：「善哉！善哉！我弟子中有眼、有智、有法、有義。所以者何？謂師為弟子略說此教，不廣分別，彼弟子以此句、以此文而廣說之，如大迦旃延比丘所說，汝等應當如是受持。所以者何？以說觀義應如是也。」佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn văn dĩ, thán viết: “Thiện tai! Thiện tai! Ngã đệ tử trung hữu nhãn, hữu trí, hữu pháp, hữu nghĩa. Sở dĩ giả hà? Vị sư vi đệ tử lược thuyết thử giáo, bất quảng phân biệt, bỉ đệ tử dĩ thử cú, dĩ thử văn nhi quảng thuyết chi, như đại Ca-chiên-diên Tỳ-kheo sở thuyết, nhữ đẳng ưng đương như thị thọ trì. Sở dĩ giả hà? Dĩ thuyết quán nghĩa ưng như thị dã.” Phật thuyết như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Đức Thế Tôn nghe như vậy, liền tán thán rằng:<br>“Lành thay! Lành thay! Trong số đệ tử của Ta, đó là vị có mắt, có trí, có pháp, có nghĩa. Vì sao? Vì Đạo sư nói điều ấy tóm lược, không phân biệt rộng rãi cho các đệ tử, mà đệ tử ấy đã bằng cú như thế, văn như thế để giải thích rộng rãi. Cho nên những gì mà Ca-chiên-diên đã nói, các ngươi hãy thọ trì như vậy. Vì sao? Vì thuyết quán nghĩa phải như vậy.”<br>Phật thuyết như vậy. Các Tỳ-kheo ấy sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 165 - T26 0698b24–0698c01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 165 - T26 0698b24–0698c01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma165/vi/tue_sy" target="_blank" rel="noopener">ma165/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích

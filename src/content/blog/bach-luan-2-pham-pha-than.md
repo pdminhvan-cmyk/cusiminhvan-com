@@ -13,7 +13,7 @@ faq:
   - { q: "Thần trong Bách luận nghĩa là gì?", a: "Thần (神) là cách bản La-thập gọi cái ngã thường còn mà Số luận và Thắng luận chủ trương. Số luận nói thần là chủ, thường, có tướng giác; Thắng luận suy ra có thần từ hơi thở, chớp mắt, mạng sống, ham muốn, khổ vui." }
   - { q: "Luận bác thần bằng cách nào?", a: "Luận hỏi thần và giác là một hay khác. Nếu là một thì giác vô thường nên thần cũng vô thường; nếu thần thường thì phải khác giác, khi ấy giác không còn là tướng của thần." }
   - { q: "Nói không có thần có phải là tà kiến không?", a: "Phái ngoài cho rằng có mà nói không là tà. Luận đáp: nếu có mà nói không thì là tà, nhưng nếu thật không mà nói không thì có lỗi gì; quán xét kỹ thì thật không có thần." }
-source: "CBETA, T30, no. 1569 (Đề-bà tạo, Bà-tẩu khai sĩ thích, Cưu-ma-la-thập dịch) – bản dịch của site"
+source: "CBETA, T30, no. 1569 (Đề-bà tạo, Bà-tẩu khai sĩ thích, Ngài Cưu-ma-la-thập dịch) – bản dịch của site"
 draft: false
 ---
 

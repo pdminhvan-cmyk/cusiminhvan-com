@@ -14,7 +14,7 @@ faq:
   - { q: "Chi-ly-di-lê là gì?", a: "Là tên một loài côn trùng kêu trong rừng vắng, bản Việt Tuệ Sỹ dịch là con dế. Đây là ví dụ cuối: khi vua và quân lính ngủ lại, tiếng ồn át tiếng dế; họ đi rồi tiếng dế lại nghe như cũ." }
   - { q: "Vì sao người đắc thiền lại bỏ đạo?", a: "Theo kinh, người ấy đắc thiền rồi tự an trụ, không cầu tiến thêm, rồi thường tụ họp với bạch y, cười cợt, bàn tán. Tâm sanh dục, thân tâm nóng bức, rồi xả giới bỏ đạo. Kinh nêu lần lượt từ người chưa đắc thiền, qua bốn thiền, đến vô tưởng tâm định." }
   - { q: "MA82 tương đương kinh Pāḷi nào?", a: "Theo /api/parallels của SuttaCentral, MA82 tương đương AN6.60 (Hatthisāriputtasutta, Tăng Chi Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
-source: "CBETA T26 (Trung A-hàm), quyển 20, kinh số 82 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN6.60 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 20, kinh số 82 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN6.60 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Vương tương ưng (MA58-71): bắt đầu từ [MA58 
 
 Phật ở Vương Xá, rừng Trúc. Sau bữa trưa, nhiều tỳ-kheo họp ở giảng đường để giải quyết tranh luận về pháp và luật. Tỳ-kheo Chất-đa-la Tượng Tử chen lời, không đợi người khác nói hết, cũng không cung kính hỏi các vị trưởng lão. Tôn giả Đại Câu-hi-la nhắc ông. Bạn bè ông liền bênh: ông ấy giới đức, đa văn, chỉ có vẻ lười chứ không cống cao. CBETA ghi cuối kinh: 2.447 chữ.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
 ## Ví dụ con bò vào ruộng
 
@@ -43,7 +43,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đáp viết: “Bất dã. Sở dĩ giả hà? Vị bỉ ngưu giả, vi (vy, vị) thằng sở hệ, hoặc đoạn hoặc giải (giới, giái), vi lan sở già, hoặc phá hoặc khiêu xuất, phục (phúc) nhập tha điền, như tiền vô dị. ”</p>
 <p class="viet">“Này Chư Hiền, giống như con bò vào trong ruộng lúa của người, người giữ ruộng bắt được, hoặc lấy dây cột lại, hoặc nhốt trong chuồng. Này Chư Hiền, nếu có người nói rằng: ‘Con bò này không vào ruộng lúa của người khác nữa đâu’. Người kia nói như vậy có đúng chăng?”</p>
 <p class="viet">“Không đúng. Vì sao? Vì nếu con bò bị trói kia, hoặc làm đứt, hoặc làm sút sợi dây trói, hoặc nhảy ra khỏi chuồng, nó cũng lại vào trong ruộng lúa của người khác như trước, chứ không khác gì cả”.</p>
-<span class="kinh-cite">MA 82 - T26 0558a19–a24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_020" target="_blank" rel="noopener">CBETA T0026_020</a></span>
+<span class="kinh-cite">MA 82 - T26 0558a19–a24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_020" target="_blank" rel="noopener">CBETA T0026_020</a></span>
 </div></div>
 
 Con bò ấy giống người chỉ giữ gìn khi đứng trước Phật và các bậc trưởng lão. Vắng các vị ấy, người đó tụ họp với bạch y, tâm sanh dục, rồi xả giới.
@@ -70,7 +70,7 @@ Kinh nêu cùng một khuôn: đắc được một bậc, rồi <span class="ha
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đáp viết: “Bất dã. Sở dĩ giả hà? Bỉ vương (vượng) cập vương đại thần quá dạ bình đán, các tự hoàn quy, bỉ nhược văn tượng thanh, mã thanh, xa thanh, bộ thanh, loa thanh, cổ thanh, tế yêu cổ thanh, kỹ cổ thanh, vũ thanh, ca thanh, sắt thanh, ẩm thực (tự) thanh cố, bất văn chi ly di lê trùng thanh, bỉ ký khứ dĩ, hoàn văn như cố. ”</p>
 <p class="viet">“Này Chư Hiền, ví như ở một khu rừng vắng, người ta nghe tiếng dế kêu. Khi vua hoặc đại thần ngủ đêm tại khu rừng vắng đó, bấy giờ người ta nghe nào là tiếng voi, tiếng ngựa, tiếng xe cộ, tiếng đi bộ, tiếng trống, tiếng trống cơm, tiếng trống kịch, tiếng múa, tiếng hát, tiếng đàn cầm, tiếng ăn uống, chứ không nghe tiếng dế kêu như trước tại khu rừng này nữa. Này Chư Hiền, nếu có lời nói như thế này: ‘Khu rừng kia nhất định không bao giờ nghe được tiếng dế kêu nữa’. Người ấy nói như vậy có đúng chăng?”</p>
 <p class="viet">“Không đúng. Vì sao? Vì vua hoặc đại thần ấy khi qua đã đêm, trời sáng, thảy đều trở về. Nếu chỗ đó vì nghe các tiếng voi, ngựa, xe cộ, đi bộ, tiếng ốc, tiếng trống, trống cơm, trống múa, tiếng múa, ca, tiếng đàn, ăn uống nên không nghe tiếng dế kêu, nhưng khi họ đã đi rồi thì nghe lại như cũ.</p>
-<span class="kinh-cite">MA 82 - T26 0559a27–b08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_020" target="_blank" rel="noopener">CBETA T0026_020</a></span>
+<span class="kinh-cite">MA 82 - T26 0559a27–b08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_020" target="_blank" rel="noopener">CBETA T0026_020</a></span>
 </div></div>
 
 ## Kết thúc
@@ -80,7 +80,7 @@ Kinh nêu cùng một khuôn: đắc được một bậc, rồi <span class="ha
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả đại câu hi la cáo bỉ thân bằng hữu viết: “Chư hiền! Thử sự chính ưng (ứng) nhĩ. Sở dĩ giả hà? Dĩ bất tri như chân, bất kiến (hiện) như chân. Sở dĩ giả hà? Nhân bất tri như chân, bất kiến như chân cố. ”</p>
 <p class="viet">Tôn giả Đại Câu-hi-la bảo các bạn bè quen thân kia rằng:</p>
 <p class="viet">“Này Chư Hiền, việc ấy phải như vậy. Lý do vì sao? Vì do không biết như thật, không thấy như chân nên xảy ra như vậy”.</p>
-<span class="kinh-cite">MA 82 - T26 0559b20–b23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_020" target="_blank" rel="noopener">CBETA T0026_020</a></span>
+<span class="kinh-cite">MA 82 - T26 0559b20–b23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma82/vi/tue_sy" target="_blank" rel="noopener">ma82/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_020" target="_blank" rel="noopener">CBETA T0026_020</a></span>
 </div></div>
 
 ## Giải thích
@@ -99,7 +99,7 @@ Kinh nêu cùng một khuôn: đắc được một bậc, rồi <span class="ha
 
 ## Tra cứu trong bài
 
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=bối cảnh (tóm), ¶2=ví dụ con bò (trích), ¶3-7=năm bậc định (bảng tóm), ¶8=tiếng dế (trích), ¶9=kết (trích) -->
@@ -109,6 +109,6 @@ Kinh nêu cùng một khuôn: đắc được một bậc, rồi <span class="ha
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 20, kinh số 82: [CBETA T0026_020](https://cbetaonline.dila.edu.tw/zh/T0026_020)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma82/vi/tue_sy](https://suttacentral.net/ma82/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma82/vi/tue_sy](https://suttacentral.net/ma82/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma82](https://suttacentral.net/ma82)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

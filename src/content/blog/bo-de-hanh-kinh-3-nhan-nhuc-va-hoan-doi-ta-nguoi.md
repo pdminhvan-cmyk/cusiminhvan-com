@@ -13,7 +13,7 @@ faq:
   - { q: "Phẩm Nhẫn nhục của bản Hán khác bản Phạn ở đâu?", a: "Tụng 6.1 bản Phạn nói một cơn sân phá hủy mọi thiện hạnh tích trong nghìn kiếp. Đoạn mở đầu bản Hán liệt kê các thiện nghiệp như bố thí, trì giới, cúng dường, rồi nói tu nhẫn thì tội sân không đứng được, và thêm ý quán các thể là không, không thấy trong tụng 6.2 bản Phạn." }
   - { q: "Quán ta người bình đẳng là gì?", a: "Là quán rằng ai cũng muốn vui, sợ khổ như mình, nên phải bảo vệ người khác như bảo vệ chính mình, giống như ta bảo vệ cả thân dù thân có tay chân khác nhau." }
   - { q: "Hoán đổi ta người là gì?", a: "Bản Phạn gọi là parātmaparivartana, pháp tối mật: đặt người vào chỗ của ta và ta vào chỗ của người. Bản Hán dịch là tự tha chuyển, gọi là pháp bí mật tối thượng." }
-source: "CBETA, T32, no. 1662 (Thiên Tức Tai dịch) - bản dịch của site; tụng Phạn GRETIL; bản Việt Thích Trí Siêu (thichtrisieu.org)"
+source: "CBETA, T32, no. 1662 (Thiên Tức Tai dịch) - bản dịch của site; tụng Phạn GRETIL; bản Việt HT. Trí Siêu (thichtrisieu.org)"
 draft: false
 ---
 
@@ -21,7 +21,7 @@ draft: false
 
 ## Bối cảnh
 
-Quyển 2 của *Bồ-đề hành kinh* gồm phẩm Nhẫn nhục (thứ tư) và phẩm Tinh tấn (thứ năm); quyển 3 là phẩm Tĩnh lự Bát-nhã (thứ sáu) (<a href="https://cbetaonline.dila.edu.tw/zh/T1662_002" target="_blank" rel="noopener">CBETA T1662_002</a>, <a href="https://cbetaonline.dila.edu.tw/zh/T1662_003" target="_blank" rel="noopener">CBETA T1662_003</a>). Trong bản Phạn, nhẫn nhục là chương 6, còn quán ta người bình đẳng và hoán đổi ta người nằm trong chương 8 (thiền định) (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>). Bản Việt Thích Trí Siêu dịch hai chương này là Nhẫn Nhục (<a href="https://thichtrisieu.org/bo-tat-hanh-06/" target="_blank" rel="noopener">Thích Trí Siêu, Bồ Tát Hạnh chương 6</a>) và Thiền Định (<a href="https://thichtrisieu.org/bo-tat-hanh-08/" target="_blank" rel="noopener">Thích Trí Siêu, Bồ Tát Hạnh chương 8</a>).
+Quyển 2 của *Bồ-đề hành kinh* gồm phẩm Nhẫn nhục (thứ tư) và phẩm Tinh tấn (thứ năm); quyển 3 là phẩm Tĩnh lự Bát-nhã (thứ sáu) (<a href="https://cbetaonline.dila.edu.tw/zh/T1662_002" target="_blank" rel="noopener">CBETA T1662_002</a>, <a href="https://cbetaonline.dila.edu.tw/zh/T1662_003" target="_blank" rel="noopener">CBETA T1662_003</a>). Trong bản Phạn, nhẫn nhục là chương 6, còn quán ta người bình đẳng và hoán đổi ta người nằm trong chương 8 (thiền định) (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>). Bản Việt HT. Trí Siêu dịch hai chương này là Nhẫn Nhục (<a href="https://thichtrisieu.org/bo-tat-hanh-06/" target="_blank" rel="noopener">Thích Trí Siêu, Bồ Tát Hạnh chương 6</a>) và Thiền Định (<a href="https://thichtrisieu.org/bo-tat-hanh-08/" target="_blank" rel="noopener">HT. Trí Siêu, Bồ Tát Hạnh chương 8</a>).
 
 Đây là bài 3/4. Đọc cùng [Nhẫn nhục](/tra-cuu/nhan-nhuc/) và [Tứ vô lượng tâm](/tra-cuu/tu-vo-luong-tam/).
 
@@ -34,7 +34,7 @@ Quyển 2 của *Bồ-đề hành kinh* gồm phẩm Nhẫn nhục (thứ tư) v
 <span class="kinh-cite">Hán: CBETA, T32n1662, q.2, p.547b26-c02 (<a href="https://cbetaonline.dila.edu.tw/zh/T1662_002" target="_blank" rel="noopener">CBETA T1662_002</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Tụng Phạn 6.2: *"na ca dveṣasamaṃ pāpaṃ na ca kṣāntisamaṃ tapaḥ"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>). Bản Thích Trí Siêu dịch tụng 6.1: *"Tất cả hạnh lành tích tụ trong nhiều kiếp như bố thí, lễ Phật, v.v.. chỉ cần một giây phút sân hận thôi cũng đủ đốt cháy tiêu tất cả."* (<a href="https://thichtrisieu.org/bo-tat-hanh-06/" target="_blank" rel="noopener">Thích Trí Siêu, Bồ Tát Hạnh chương 6</a>, tụng 1). Bản Hán giữ danh sách thiện nghiệp và hình ảnh trăm nghìn kiếp, nhưng không nói rõ sân thiêu hủy chúng; thay vào đó là ý tu nhẫn để tội sân không đứng được. Câu *tâm có sân thì không ngủ được* ứng với tụng 6.3 bản Phạn.
+Tụng Phạn 6.2: *"na ca dveṣasamaṃ pāpaṃ na ca kṣāntisamaṃ tapaḥ"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>). Bản HT. Trí Siêu dịch tụng 6.1: *"Tất cả hạnh lành tích tụ trong nhiều kiếp như bố thí, lễ Phật, v.v.. chỉ cần một giây phút sân hận thôi cũng đủ đốt cháy tiêu tất cả."* (<a href="https://thichtrisieu.org/bo-tat-hanh-06/" target="_blank" rel="noopener">HT. Trí Siêu, Bồ Tát Hạnh chương 6</a>, tụng 1). Bản Hán giữ danh sách thiện nghiệp và hình ảnh trăm nghìn kiếp, nhưng không nói rõ sân thiêu hủy chúng; thay vào đó là ý tu nhẫn để tội sân không đứng được. Câu *tâm có sân thì không ngủ được* ứng với tụng 6.3 bản Phạn.
 
 ## Ta và người bình đẳng
 
@@ -45,7 +45,7 @@ Tụng Phạn 6.2: *"na ca dveṣasamaṃ pāpaṃ na ca kṣāntisamaṃ tapa�
 <span class="kinh-cite">Hán: CBETA, T32n1662, q.3, p.554c01-c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T1662_003" target="_blank" rel="noopener">CBETA T1662_003</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Tụng Phạn 8.90 mở đầu bằng *"parātmasamatāmādau bhāvayedevamādarāt"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>), tức trước hết hãy chuyên tâm tu tập sự bình đẳng giữa người và ta. Bản Thích Trí Siêu dịch tụng 8.91: *"Thân người, tuy được cấu tạo bởi nhiều phần khác nhau, nhưng ta luôn bảo vệ"* và xem như một thân (<a href="https://thichtrisieu.org/bo-tat-hanh-08/" target="_blank" rel="noopener">Thích Trí Siêu, Bồ Tát Hạnh chương 8</a>, tụng 91). Câu cuối đoạn Hán (ta thương người thì có mất gì) không thấy tương ứng sát trong hai tụng này; bài dịch theo chữ Hán và để mở.
+Tụng Phạn 8.90 mở đầu bằng *"parātmasamatāmādau bhāvayedevamādarāt"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>), tức trước hết hãy chuyên tâm tu tập sự bình đẳng giữa người và ta. Bản HT. Trí Siêu dịch tụng 8.91: *"Thân người, tuy được cấu tạo bởi nhiều phần khác nhau, nhưng ta luôn bảo vệ"* và xem như một thân (<a href="https://thichtrisieu.org/bo-tat-hanh-08/" target="_blank" rel="noopener">HT. Trí Siêu, Bồ Tát Hạnh chương 8</a>, tụng 91). Câu cuối đoạn Hán (ta thương người thì có mất gì) không thấy tương ứng sát trong hai tụng này; bài dịch theo chữ Hán và để mở.
 
 ## Pháp bí mật: hoán đổi ta người
 
@@ -65,7 +65,7 @@ Tụng Phạn 8.120 dùng chữ *"parātmaparivartanam"* và gọi đó là *"pa
 <span class="kinh-cite">Hán: CBETA, T32n1662, q.3, p.555b15-b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T1662_003" target="_blank" rel="noopener">CBETA T1662_003</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Tụng Phạn 8.129: *"ye kecid duḥkhitā loke sarve te svasukhecchayā"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>). Bản Thích Trí Siêu dịch tụng 8.130: *"Hãy nhìn và so sánh giữa kẻ ngu (trần gian) chỉ biết ích kỷ cá nhân và bậc thánh (Bồ Tát) chuyên làm lợi ích cho kẻ khác."* (<a href="https://thichtrisieu.org/bo-tat-hanh-08/" target="_blank" rel="noopener">Thích Trí Siêu, Bồ Tát Hạnh chương 8</a>, tụng 130). Đây là một trong số ít đoạn bản Hán đi rất sát bản Phạn. Liên hệ [Bồ-tát đạo](/tra-cuu/bo-tat-dao/).
+Tụng Phạn 8.129: *"ye kecid duḥkhitā loke sarve te svasukhecchayā"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>). Bản HT. Trí Siêu dịch tụng 8.130: *"Hãy nhìn và so sánh giữa kẻ ngu (trần gian) chỉ biết ích kỷ cá nhân và bậc thánh (Bồ Tát) chuyên làm lợi ích cho kẻ khác."* (<a href="https://thichtrisieu.org/bo-tat-hanh-08/" target="_blank" rel="noopener">HT. Trí Siêu, Bồ Tát Hạnh chương 8</a>, tụng 130). Đây là một trong số ít đoạn bản Hán đi rất sát bản Phạn. Liên hệ [Bồ-tát đạo](/tra-cuu/bo-tat-dao/).
 
 ## Ý nghĩa
 
@@ -98,5 +98,5 @@ Tụng Phạn 8.129: *"ye kecid duḥkhitā loke sarve te svasukhecchayā"* (<a 
 
 - **Hán văn:** CBETA, T32, no. 1662, quyển 2 <a href="https://cbetaonline.dila.edu.tw/zh/T1662_002" target="_blank" rel="noopener">CBETA T1662_002</a> và quyển 3 <a href="https://cbetaonline.dila.edu.tw/zh/T1662_003" target="_blank" rel="noopener">CBETA T1662_003</a> (CBETA, CC BY-NC-SA).
 - **Phạn văn:** <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>.
-- **Bản Việt đối chiếu:** Thích Trí Siêu dịch, *Bồ Tát Hạnh*, chương 6 <a href="https://thichtrisieu.org/bo-tat-hanh-06/" target="_blank" rel="noopener">Thích Trí Siêu, Bồ Tát Hạnh chương 6</a> và chương 8 <a href="https://thichtrisieu.org/bo-tat-hanh-08/" target="_blank" rel="noopener">Thích Trí Siêu, Bồ Tát Hạnh chương 8</a> (theo bản Phạn/Tạng). Phần dịch câu Hán là bản dịch của site.
+- **Bản Việt đối chiếu:** HT. Trí Siêu dịch, *Bồ Tát Hạnh*, chương 6 <a href="https://thichtrisieu.org/bo-tat-hanh-06/" target="_blank" rel="noopener">Thích Trí Siêu, Bồ Tát Hạnh chương 6</a> và chương 8 <a href="https://thichtrisieu.org/bo-tat-hanh-08/" target="_blank" rel="noopener">HT. Trí Siêu, Bồ Tát Hạnh chương 8</a> (theo bản Phạn/Tạng). Phần dịch câu Hán là bản dịch của site.
 - **Học thuật:** <a href="https://en.wikipedia.org/wiki/Bodhicaryavatara" target="_blank" rel="noopener">Wikipedia, Bodhicaryāvatāra</a>.

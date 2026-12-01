@@ -16,7 +16,7 @@ draft: false
 
 ## Câu chuyện: tấm giẻ rách làm thầy
 
-Chuyện mở đầu bằng một cuộc gặp tình cờ. [Tôn giả Ānanda](/tra-cuu/ananda/) đi đường thì thấy một chàng trai lang thang, áo quần rách bươm, tay cầm miểng sành đi xin ăn. Ngài dừng lại, hỏi sao không đi tu cho đỡ cực hơn kiếp sống này. Chàng trai hỏi lại: ai chịu độ cho con? Ānanda đáp: ta sẽ độ ngươi. Rồi Ngài tự tay tắm rửa, trao cho anh một đề mục thiền quán và cho xuất gia. Tấm vải rách anh từng quấn làm nội y được đem phơi trên một cành cây.
+Chuyện mở đầu bằng một cuộc gặp tình cờ. [Tôn giả Ānanda](/tra-cuu/ananda/) đi đường thì thấy một chàng trai lang thang, áo quần rách bươm, tay cầm miểng sành đi xin ăn. Ngài dừng lại, hỏi sao không đi tu cho đỡ cực hơn kiếp sống này. Chàng trai hỏi lại: ai chịu độ cho con? Tôn giả Ānanda đáp: ta sẽ độ ngươi. Rồi Ngài tự tay tắm rửa, trao cho anh một đề mục thiền quán và cho xuất gia. Tấm vải rách anh từng quấn làm nội y được đem phơi trên một cành cây.
 
 Vào Tăng đoàn, anh — nay là tỳ-kheo Pilotika — được đầy đủ y phục tốt, phẩm vật dồi dào. Thân thể phốp pháp lên, và cùng với đó là sự bất mãn. Anh nghĩ: lang thang khất thực với bộ đồ của đàn-na tín thí thế này thì ích gì, chi bằng về khoác lại bộ đồ cũ cho khỏe. Thế là anh ra cành cây định lấy tấm giẻ rách.
 
@@ -36,7 +36,7 @@ Các tỳ-kheo thấy anh tới lui cành cây hoài, hỏi đi đâu. Anh đáp
     <p class="viet">Thật khó tìm ở đời,<br/>Người biết thẹn, tự chế,<br/>Biết né tránh, chỉ trích,<br/>Như ngựa hiền tránh roi.<br/><br/>Như ngựa hiền chạm roi,<br/>Hãy nhiệt tâm hăng hái,<br/>Với tín, giới, tinh tấn,<br/>Thiền định cùng trạch pháp,<br/>Minh hạnh đủ, chánh niệm,<br/>Đoạn dứt vô lượng khổ.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp129-145/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp129-145/pli/ms</a> (duyên khởi <span class="pali">Pilotikatissattheravatthu</span>) ·
-      Việt: bản dịch Hòa thượng <a href="/tra-cuu/thich-minh-chau/">Thích Minh Châu</a> ·
+      Việt: bản dịch Hòa thượng <a href="/tra-cuu/thich-minh-chau/">HT. Thích Minh Châu</a> ·
       Hán: Pháp Cú kinh 法句經, phẩm Đao Trượng 刀杖品 (T04 no210, T 0565b17-b20).
     </span>
   </div>

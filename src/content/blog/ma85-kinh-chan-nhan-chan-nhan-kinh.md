@@ -8,7 +8,7 @@ tags: ["trung a-hàm", "ma85", "chân nhân", "phi chân nhân", "khen mình ch�
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma85-hero-v1.webp"
 heroAlt: "Hai vị Tỳ-kheo trong rừng Thắng Lâm: một người ngẩng mặt tự mãn vì hạnh tu, một người cúi đầu khiêm hạ — Kinh Chân Nhân, Trung A-hàm 85"
-source: "SuttaCentral — MA 85 真人經 (Taishō T26, tr. 561a–562a) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 85 真人經 (Taishō T26, tr. 561a–562a) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Kinh mở đầu rất gọn, không có câu chuyện dẫn nhập: [Đức Ph�
 <p class="viet">Tôi nghe như vầy.</p>
 <p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm, vườn Cấp Cô Độc.</p>
 <p class="viet">Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:<br>“Ta sẽ nói cho các ngươi nghe về pháp chân nhân, và pháp không phải chân nhân. Hãy lắng nghe, hãy khéo hý luận”.</p>
-<span class="kinh-cite">MA 85 - T26 0561a22–a24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 85 - T26 0561a22–a24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
 </div></div>
 
 *Ghi chú lệch dịch (§6.4):* chữ Hán <span class="han">諦聽，諦聽，善思念之</span> <span class="hanviet-inline">(đế thính, đế thính, thiện tư niệm chi)</span> nghĩa là "lắng nghe, lắng nghe, khéo tư niệm (suy niệm kỹ)"; bản Việt Tuệ Sỹ chép **"Hãy lắng nghe, hãy khéo hý luận"**. Bài giữ nguyên bản dịch trong khối trích và ghi chú tại đây.
@@ -54,7 +54,7 @@ Tám điều ngoại duyên đầu (¶3–¶10) đều theo **một khuôn ba b�
 <p class="han">真人法者作如是觀：『我不因此是豪貴族故，斷婬、怒、癡。』或有一人不是豪貴出家學道，彼行法如法，隨順於法，向法次法，彼因此故，得供養恭敬，如是趣向得真諦法者，不自貴、不賤他，是謂真人法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chân nhân pháp giả tác như thị quán: ‘Ngã bất nhân thử thị hào quý tộc cố, đoạn dâm, nộ, si.’ Hoặc hữu nhất nhân bất thị hào quý xuất gia học đạo, bỉ hành pháp như pháp, tùy thuận ư pháp, hướng pháp thứ pháp, bỉ nhân thử cố, đắc cúng dường cung kính, như thị thú hướng đắc chân đế pháp giả, bất tự quý, bất tiện tha, thị vị chân nhân pháp.</p>
 <p class="viet">Pháp chân nhân xét nghĩ như thế này: ‘Ta không phải nhân bởi dòng dõi hào quý mà đoạn trừ được dâm, nộ, si. Hoặc có người nào đó không phải dòng dõi hào quý mà xuất gia học đạo, người ấy thực hành pháp như pháp, tùy thuận pháp, thực hành pháp tùy pháp, do đó mà được cúng dường, cung kính’. Vị ấy như vậy mà thú hướng sự chứng đắc pháp chân đế nhưng không quý mình, không khinh người. Đó gọi là pháp chân nhân.</p>
-<span class="kinh-cite">MA 85 - T26 0561a25–0561b03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 85 - T26 0561a25–0561b03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 1. Dòng dõi hào quý
@@ -69,7 +69,7 @@ Tám điều ngoại duyên đầu (¶3–¶10) đều theo **một khuôn ba b�
 <p class="han">或有一人端正可愛，餘者不然，彼因端正可愛故，自貴賤他，是謂不真人法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hoặc hữu nhất nhân đoan chính khả ái, dư giả bất nhiên, bỉ nhân đoan chính khả ái cố, tự quý tiện tha, thị vị bất chân nhân pháp.</p>
 <p class="viet">hoặc có người đoan chánh, khả ái, những người khác không được như vậy. Người kia nhân vì mình đoan chánh, khả ái mà quý mình khinh người. Đó gọi là pháp không phải chân nhân.</p>
-<span class="kinh-cite">MA 85 - T26 0561b03–b05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 85 - T26 0561b03–b05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Hùng biện, luận giỏi
@@ -80,7 +80,7 @@ Tám điều ngoại duyên đầu (¶3–¶10) đều theo **một khuôn ba b�
 <p class="han">或有一人才辯工談，餘者不然，彼因才辯工談故，自貴賤他，是謂不真人法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hoặc hữu nhất nhân tài biện công đàm, dư giả bất nhiên, bỉ nhân tài biện công đàm cố, tự quý tiện tha, thị vị bất chân nhân pháp.</p>
 <p class="viet">hoặc có một người hùng biện, luận giỏi, những người khác không được như vậy. Người kia nhân vì hùng biện, luận giỏi mà quý mình khinh người. Đó gọi là điều của kẻ không phải chân nhân.</p>
-<span class="kinh-cite">MA 85 - T26 0561b10–b12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 85 - T26 0561b10–b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 4. Trưởng lão, quen biết vua, nổi tiếng, đại phước
@@ -91,7 +91,7 @@ Tám điều ngoại duyên đầu (¶3–¶10) đều theo **một khuôn ba b�
 <p class="han">或有一人是長老，為王者所識及眾人所知，而有大福，餘者不然，彼因是長老，為王者所識及眾人所知，而有大福故，自貴賤他，是謂不真人法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hoặc hữu nhất nhân thị trưởng lão, vi vương giả sở thức cập chúng nhân sở tri, nhi hữu đại phúc, dư giả bất nhiên, bỉ nhân thị trưởng lão, vi vương giả sở thức cập chúng nhân sở tri, nhi hữu đại phúc cố, tự quý tiện tha, thị vị bất chân nhân pháp.</p>
 <p class="viet">hoặc có người thuộc hàng Trưởng lão, quen biết với vua, nổi tiếng với mọi người và có đại phước, những người khác không được như vậy. Người kia nhân vì là Trưởng lão, vì quen biết với vua, vì nổi tiếng với mọi người và có đại phước mà quý mình khinh người. Đó gọi là pháp không phải chân nhân.</p>
-<span class="kinh-cite">MA 85 - T26 0561b17–b20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 85 - T26 0561b17–b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 5. Tụng kinh, trì luật, học rộng
@@ -102,7 +102,7 @@ Tám điều ngoại duyên đầu (¶3–¶10) đều theo **một khuôn ba b�
 <p class="han">或有一人誦經、持律、學阿毘曇，諳阿含慕，多學經書，餘者不然，彼因諳阿含慕，多學經書故，自貴賤他，是謂不真人法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hoặc hữu nhất nhân tụng kinh, trì luật, học A-tỳ-đàm, am A-hàm mộ, đa học kinh thư, dư giả bất nhiên, bỉ nhân am A-hàm mộ, đa học kinh thư cố, tự quý tiện tha, thị vị bất chân nhân pháp.</p>
 <p class="viet">hoặc có người tụng Kinh, trì Luật, học A-tỳ-đàm, thuộc làu A-hàm, học nhiều kinh sách, người khác không được như vậy. Người kia nhân vì thuộc làu A-hàm, học nhiều kinh sách nên quý mình khinh người. Đó gọi là pháp không phải chân nhân.</p>
-<span class="kinh-cite">MA 85 - T26 0561b26–b29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 85 - T26 0561b26–b29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 6. Hạnh y phấn tảo
@@ -113,7 +113,7 @@ Tám điều ngoại duyên đầu (¶3–¶10) đều theo **một khuôn ba b�
 <p class="han">或有一人著糞掃衣，攝三法服，持不慢衣，餘者不然，彼因持不慢衣故，自貴賤他，是謂不真人法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hoặc hữu nhất nhân trước phẩn tảo y, nhiếp tam pháp phục, trì bất mạn y, dư giả bất nhiên, bỉ nhân trì bất mạn y cố, tự quý tiện tha, thị vị bất chân nhân pháp.</p>
 <p class="viet">hoặc có người mặc y phấn tảo, nhiếp ba pháp phục, trì y bất mạn, người khác không được như vậy. Người kia nhân vì trì y bất mạn nên quý mình khinh người. Đó gọi là pháp không phải chân nhân.</p>
-<span class="kinh-cite">MA 85 - T26 0561c06–c08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 85 - T26 0561c06–c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 7. Hạnh khất thực
@@ -124,7 +124,7 @@ Tám điều ngoại duyên đầu (¶3–¶10) đều theo **một khuôn ba b�
 <p class="han">或有一人常行乞食，飯齊五升，限七家食，或復一食，過中不飲漿，餘者不然，彼因過中不飲漿故，自貴賤他，是謂不真人法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hoặc hữu nhất nhân thường hành khất thực, phạn tề ngũ thăng, hạn thất gia thực, hoặc phục nhất thực, quá trung bất ẩm tương, dư giả bất nhiên, bỉ nhân quá trung bất ẩm tương cố, tự quý tiện tha, thị vị bất chân nhân pháp.</p>
 <p class="viet">hoặc có người thường đi khất thực, cơm chỉ ngang bằng năm thăng, chỉ khất thực hạn cuộc nơi bảy nhà, chỉ ăn một bữa, quá giữa trưa không uống nước trái cây, người khác không được như vậy. Người kia nhân vì quá giữa trưa không uống nước trái cây mà quý mình khinh người. Đó gọi là pháp không phải chân nhân.</p>
-<span class="kinh-cite">MA 85 - T26 0561c13–c16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 85 - T26 0561c13–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 8. Hạnh ở rừng, biết thời
@@ -135,7 +135,7 @@ Tám điều ngoại duyên đầu (¶3–¶10) đều theo **một khuôn ba b�
 <p class="han">或有一人在無事處、山林樹下，或住高巖，或止露地，或處塚間，或能知時，餘者不然，彼因此知時故，自貴賤他，是謂不真人法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hoặc hữu nhất nhân tại vô sự xứ, sơn lâm thụ hạ, hoặc trụ cao nham, hoặc chỉ lộ địa, hoặc xứ trủng gian, hoặc năng tri thời, dư giả bất nhiên, bỉ nhân thử tri thời cố, tự quý tiện tha, thị vị bất chân nhân pháp.</p>
 <p class="viet">hoặc có người ở chỗ rừng vắng sơn lâm, dưới gốc cây, hoặc ở núi cao hay nơi đất trống, hoặc nơi gò mả, hoặc có thể biết thời; người khác không được như vậy. Người kia nhân vì biết thời mà quý mình khinh người. Đó không phải là pháp chân nhân.</p>
-<span class="kinh-cite">MA 85 - T26 0561c21–c24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 85 - T26 0561c21–c24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
 </div></div>
 
 Nghịch lý đáng ngẫm: ngay cả **hạnh khổ hạnh để bớt ngã** — y phấn tảo, khất thực, ở gò mả — cũng có thể bị biến thành huy chương để nuôi ngã. Người tu khổ hạnh rồi khinh người tu "thường", đó đúng là pháp không phải chân nhân.
@@ -168,7 +168,7 @@ Từ **thiền chứng** trở đi (¶11–¶12), vế phi chân nhân vẫn y n
 <p class="han">真人法者作如是觀：『初禪者，世尊說無量種，若有計者是謂愛也。』彼因此故，得供養恭敬，如是趣向得真諦法者，不自貴、不賤他，是謂真人法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chân nhân pháp giả tác như thị quán: ‘Sơ thiền giả, Thế Tôn thuyết vô lượng chủng, nhược hữu kế giả thị vị ái dã.’ Bỉ nhân thử cố, đắc cúng dường cung kính, như thị thú hướng đắc chân đế pháp giả, bất tự quý, bất tiện tha, thị vị chân nhân pháp.</p>
 <p class="viet">Về Sơ thiền, Đức Thế Tôn nói là vô lượng chủng loại, nếu có kế chấp thì gọi là ái vậy. Do đó người ấy được cúng dường cung kính’. Như vậy, vị này thú hướng sự chứng đắc pháp chân đế, nhưng không quý mình, không khinh người. Đó gọi là pháp chân nhân.</p>
-<span class="kinh-cite">MA 85 - T26 0561c29–0562a04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 85 - T26 0561c29–0562a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bốn thiền và bốn định vô sắc
@@ -179,7 +179,7 @@ Sau Sơ thiền, kinh gộp **Nhị–Tam–Tứ thiền** cùng **bốn định
 <p class="han">或有一人得第二、第三、第四禪，得空處、識處、無所有處、非有想非無想處，餘者不然，彼因得非有想非無想處故，自貴賤他，是謂不真人法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hoặc hữu nhất nhân đắc đệ nhị, đệ tam, đệ tứ thiền, đắc không xứ, thức xứ, vô sở hữu xứ, phi hữu tưởng phi vô tưởng xứ, dư giả bất nhiên, bỉ nhân đắc phi hữu tưởng phi vô tưởng xứ cố, tự quý tiện tha, thị vị bất chân nhân pháp.</p>
 <p class="viet">hoặc có người được Nhị, Tam, Tứ thiền; được Không vô biên xứ, Thức vô biên xứ, Vô sở hữu xứ, Phi tưởng phi phi tưởng xứ, người khác không được như vậy. Người kia nhân vì được phi tưởng phi phi tưởng xứ nên quý mình khinh người. Đó gọi là pháp không phải chân nhân.</p>
-<span class="kinh-cite">MA 85 - T26 0562a05–a08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 85 - T26 0562a05–a08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp các bậc thiền chứng
@@ -203,7 +203,7 @@ Khép lại, Thế Tôn khuyên các Tỳ-kheo: sau khi đã biết rõ pháp ch
 <p class="han">諸比丘！是謂真人法、不真人法，汝等當知真人法、不真人法，知真人法、不真人法已，捨離不真人法，學真人法，汝等當學如是。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Tỳ-kheo! Thị vị chân nhân pháp, bất chân nhân pháp, nhữ đẳng đương tri chân nhân pháp, bất chân nhân pháp, tri chân nhân pháp, bất chân nhân pháp dĩ, xả ly bất chân nhân pháp, học chân nhân pháp, nhữ đẳng đương học như thị.”</p>
 <p class="viet">Các ngươi hãy nhận biết pháp chân nhân và pháp không phải chân nhân. Sau khi biết được pháp thượng nhân và pháp không phải chân nhân rồi, hãy dứt bỏ pháp không phải chân nhân và hãy học pháp chân nhân”.</p>
-<span class="kinh-cite">MA 85 - T26 0562a12–a14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 85 - T26 0562a12–a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
 </div></div>
 
 Bản Hán tóm toàn bộ mười đề mục bằng một **bài kệ** (nhiếp tụng) — một nét riêng mà bản Pāḷi MN113 không có:
@@ -212,7 +212,7 @@ Bản Hán tóm toàn bộ mười đề mục bằng một **bài kệ** (nhi�
 <p class="han">豪貴、端正、談長老、誦諸經衣、食、無事、禪四無色在後</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hào quý, đoan chính, đàm trưởng lão, tụng chư kinh y, thực, vô sự, thiền tứ vô sắc tại hậu</p>
 <p class="viet">Giàu, đẹp trai, nói giỏi,<br>Trưởng lão, tụng nhiều kinh,<br>Y, thực, tu núi, thiền,<br>Sau cùng bố vô sắc.</p>
-<span class="kinh-cite">MA 85 - T26 0562a16–a17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 85 - T26 0562a16–a17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
 </div></div>
 
 Bốn dòng kệ tóm đủ mười đề mục theo thứ tự: **giàu** (dòng dõi hào quý), **đẹp trai** (đoan chánh), **nói giỏi** (hùng biện), **Trưởng lão**, **tụng nhiều kinh** (học rộng), **y** (y phấn tảo), **thực** (khất thực), **tu núi** (ở rừng), **thiền** (bốn thiền), và **bố vô sắc** (bốn định vô sắc).
@@ -223,7 +223,7 @@ Bốn dòng kệ tóm đủ mười đề mục theo thứ tự: **giàu** (dòn
 <p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy, các Tỳ-kheo nghe Đức Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 85 - T26 0562a15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 85 - T26 0562a15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma85/vi/tue_sy" target="_blank" rel="noopener">ma85/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -240,7 +240,7 @@ Bốn dòng kệ tóm đủ mười đề mục theo thứ tự: **giàu** (dòn
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, MA85 có bản Pāḷi song song là **[MN113 — Sappurisa Sutta (Kinh Chân Nhân)](/blog/mn113-kinh-chan-nhan-sappurisa/)**, cùng tên, cùng chủ đề "khen mình chê người". Dưới đây đối chiếu dựa trên bản Việt (Tuệ Sỹ cho MA85, HT. Thích Minh Châu cho MN113); **chưa đối chiếu sớ giải gốc của hai truyền bản**.
+Theo danh mục tương đương của SuttaCentral, MA85 có bản Pāḷi song song là **[MN113 — Sappurisa Sutta (Kinh Chân Nhân)](/blog/mn113-kinh-chan-nhan-sappurisa/)**, cùng tên, cùng chủ đề "khen mình chê người". Dưới đây đối chiếu dựa trên bản Việt (HT. Thích Tuệ Sỹ cho MA85, HT. Thích Minh Châu cho MN113); **chưa đối chiếu sớ giải gốc của hai truyền bản**.
 
 | Điểm | MA85 (Hán) | MN113 (Pāḷi) |
 |---|---|---|
@@ -268,7 +268,7 @@ Theo danh mục tương đương của SuttaCentral, MA85 có bản Pāḷi song
 ## Nguồn tham khảo
 
 - Nguyên văn Hán (Taishō T26): [Trung A-hàm 85 — <span class="han">真人經</span> <span class="hanviet-inline">(chân nhân kinh)</span> (SuttaCentral)](https://suttacentral.net/ma85/lzh/taisho)
-- Bản Việt — Tuệ Sỹ dịch: [suttacentral.net/ma85/vi/tue_sy](https://suttacentral.net/ma85/vi/tue_sy)
+- Bản Việt — HT. Thích Tuệ Sỹ dịch: [suttacentral.net/ma85/vi/tue_sy](https://suttacentral.net/ma85/vi/tue_sy)
 - Bản Pāḷi song tạng — MN113 (Mahāsaṅgīti): [suttacentral.net/mn113/pli/ms](https://suttacentral.net/mn113/pli/ms); bài trên trang này: [MN113 - Kinh Chân Nhân (Sappurisa Sutta)](/blog/mn113-kinh-chan-nhan-sappurisa/)
 - Danh mục kinh tương đương: [suttacentral.net/ma85](https://suttacentral.net/ma85) (API parallels, tra ngày 02/11/2026)
 - Âm Hán-Việt tên kinh (<span class="han">真人經</span> → "chân nhân kinh") chuyển bằng bảng `kit/tools/hanviet.json` (bảng Hán-Việt tự soạn, chuyển bằng máy).

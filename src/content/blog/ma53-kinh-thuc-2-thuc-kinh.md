@@ -14,7 +14,7 @@ faq:
   - { q: "MA53 khác MA52 thế nào?", a: "MA52 kể biển cả ăn sông lớn, sông lớn ăn sông nhỏ, cho đến mưa. MA53 bỏ các bậc ấy, nói thẳng biển cả lấy mưa làm thức ăn, rồi tả nước dâng dần. Ví dụ đặt ngay giữa phần hỏi đáp và phần thuận chiều của mỗi chuỗi. CBETA ghi MA53 có 930 chữ, MA52 có 1.833 chữ." }
   - { q: "MA53 tương đương kinh Pāḷi nào?", a: "SuttaCentral ghi MA53 tương đương đầy đủ với AN10.61, AN10.62, MA51, MA52, T36 và T37. Không có kinh Trung Bộ tương đương." }
   - { q: "MA53 thuộc phẩm nào?", a: "MA53 là kinh thứ mười hai của phẩm Tập tương ưng (習相應品), quyển 10 Trung A-hàm." }
-source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 53 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN10.62 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 53 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN10.62 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Đức Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, nói với các tỳ-kheo. Kinh dài 930 chữ Hán theo ghi chú cuối kinh của CBETA, khoảng một nửa MA52.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Phần hỏi đáp chiều ác
 
@@ -44,7 +44,7 @@ Mở đầu giống hệt MA52: không biết được khởi điểm của hữ
 <p class="han">大海亦有食，非無食。何謂大海食？答曰雨為食。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đại hải diệc hữu thực (tự), phi vô thực. Hà vị đại hải thực? Đáp viết vũ vi (vy, vị) thực.</p>
 <p class="viet">Biển cả cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của biển cả là gì? Mưa là thức ăn.</p>
-<span class="kinh-cite">MA 53 - T26 0489b15–b16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma53/vi/tue_sy" target="_blank" rel="noopener">ma53/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 53 - T26 0489b15–b16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma53/vi/tue_sy" target="_blank" rel="noopener">ma53/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 Rồi kinh nói ngay chiều thuận: có đủ người ác thì có đủ thân cận ác tri thức, cứ thế cho đến có đủ hữu ái.
@@ -55,7 +55,7 @@ Rồi kinh nói ngay chiều thuận: có đủ người ác thì có đủ thâ
 <p class="han">如是善人具已，便具親近善知識。具親近善知識已，便具聞善法。具聞善法已，便具生信。具生信已，便具正思惟。具正思惟已，便具正念、正智。具正念、正智已，便具護諸根。具護諸根已，便具三妙行。具三妙行已，便具四念處。具四念處已，便具七覺支。具七覺支已，便具明、解脫。如是此明、解脫展轉具成。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị thiện nhân cụ dĩ, tiện cụ thân cận thiện tri thức (chí). Cụ thân cận thiện tri thức dĩ, tiện cụ văn thiện pháp. Cụ văn thiện pháp dĩ, tiện cụ sinh tín. Cụ sinh tín dĩ, tiện cụ chính tư (tai, tứ) duy. Cụ chính tư duy dĩ, tiện cụ chính niệm, chính trí. Cụ chính niệm, chính trí dĩ, tiện cụ hộ chư căn. Cụ hộ chư căn dĩ, tiện cụ tam diệu hành (hạnh, hàng, hạng). Cụ tam diệu hành dĩ, tiện cụ tứ niệm xứ (xử). Cụ tứ niệm xứ dĩ, tiện cụ thất giác chi. Cụ thất giác chi dĩ, tiện cụ minh, giải (giới, giái) thoát. Như thị thử minh, giải thoát triển chuyển cụ thành. ”</p>
 <p class="viet">Cũng giống như vậy, có đủ người thiện liền có đủ sự thân cận thiện tri thức. Đủ sự thân cận thiện tri thức liền có đủ sự nghe điều thiện. Có đủ sự nghe điều thiện liền có đủ tín. Có đủ tín liền có đủ chánh tư duy. Có đủ chánh tư duy liền có đủ chánh niệm chánh trí. Có đủ chánh niệm chánh trí mới có đủ sự thủ hộ các căn. Có đủ sự thủ hộ các căn liền có đủ ba diệu hành. Có đủ ba diệu hành liền có đủ bốn niệm xứ. Có đủ bốn niệm xứ liền có đủ bảy giác chi. Có đủ bảy giác chi liền đầy đủ minh giải thoát. Như vậy, minh giải thoát này lần lượt được thành tựu toàn vẹn”.</p>
-<span class="kinh-cite">MA 53 - T26 0489c18–c25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma53/vi/tue_sy" target="_blank" rel="noopener">ma53/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 53 - T26 0489c18–c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma53/vi/tue_sy" target="_blank" rel="noopener">ma53/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 ## Giải thích
@@ -84,7 +84,7 @@ Rồi kinh nói ngay chiều thuận: có đủ người ác thì có đủ thâ
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Thuật ngữ:** [Ái](/tra-cuu/ai-tanha/) · [Vô minh](/tra-cuu/vo-minh/) · [Năm triền cái](/tra-cuu/nam-trien-cai/) · [Thiện tri thức](/tra-cuu/thien-tri-thuc/) · [Thất giác chi](/tra-cuu/that-giac-chi/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=bối cảnh (tóm), ¶2=chuỗi ác hỏi đáp (tóm), ¶3=ví dụ biển (trích), ¶4=chuỗi ác thuận (tóm), ¶5=chuỗi thiện hỏi đáp (tóm), ¶6=ví dụ biển lặp (tóm), ¶7=chuỗi thiện thuận + kết (trích) -->
@@ -94,7 +94,7 @@ Rồi kinh nói ngay chiều thuận: có đủ người ác thì có đủ thâ
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 10, kinh số 53: [CBETA T0026_010](https://cbetaonline.dila.edu.tw/zh/T0026_010)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma53/vi/tue_sy](https://suttacentral.net/ma53/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma53/vi/tue_sy](https://suttacentral.net/ma53/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma53](https://suttacentral.net/ma53)
 - Pāḷi tương đương: [suttacentral.net/an10.62](https://suttacentral.net/an10.62) · [suttacentral.net/an10.61](https://suttacentral.net/an10.61)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

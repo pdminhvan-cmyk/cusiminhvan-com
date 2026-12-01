@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "duy-ma-cật", "t475", "pháp cúng dường", "ch
 work: "Duy-ma-cật Sở Thuyết Kinh (維摩詰所說經) - phẩm 13-14"
 heroImage: "/images/posts/dai-thua-duy-ma-cat-13-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 13/13 - chữ Hán 法供養品, đường đê quanh co về làng có tháp, nhãn Đại Thừa"
-source: "CBETA, T14, no. 475 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
+source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
 ---
 
@@ -17,7 +17,7 @@ draft: false
 
 ## Bối cảnh
 
-Sau [phẩm 12](/blog/duy-ma-cat-12-pham-bat-dong-nhu-lai-t475/), kinh khép lại. Trong bản Cưu-ma-la-thập, phẩm 13 (Pháp Cúng Dường) và phẩm 14 (Chúc Lụy) ngắn nên bài này gộp chung.
+Sau [phẩm 12](/blog/duy-ma-cat-12-pham-bat-dong-nhu-lai-t475/), kinh khép lại. Trong bản Ngài Cưu-ma-la-thập, phẩm 13 (Pháp Cúng Dường) và phẩm 14 (Chúc Lụy) ngắn nên bài này gộp chung.
 
 Bản Việt trích là của **HT. Thích Duy Lực**; mỗi khối trích ghi rõ xuất xứ.
 

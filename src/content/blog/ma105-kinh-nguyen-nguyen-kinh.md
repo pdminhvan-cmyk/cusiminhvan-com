@@ -8,7 +8,7 @@ tags: ["trung a-hàm", "ma105", "kinh nguyện", "ước nguyện", "giới", "t
 work: "Madhyama Āgama (Trung A-hàm 中阿含經)"
 heroImage: "/images/posts/ma105-hero-v1.webp"
 heroAlt: "Một Tỳ-kheo lúc xế chiều rời chỗ ngồi thiền đến đảnh lễ Đức Phật trong rừng Thắng Lâm — Kinh Nguyện, Trung A-hàm 105"
-source: "SuttaCentral — MA 105 願經 (Taishō T26, tr. 595c12–596b07) · Việt: Tuệ Sỹ"
+source: "SuttaCentral — MA 105 願經 (Taishō T26, tr. 595c12–596b07) · Việt: HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -25,7 +25,7 @@ Một thời [Đức Phật](/tra-cuu/duc-phat/) trú tại nước [Xá-vệ](/
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Xá-vệ quốc, tại Thắng Lâm Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy.</p>
 <p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
-<span class="kinh-cite">MA 105 - T26 0595c12–c13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 105 - T26 0595c12–c13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
 </div></div>
 
 Khác với [MN6](/blog/mn6-kinh-uoc-nguyen-akankheyya/) — nơi Phật trực tiếp gọi chư Tỳ-kheo mà giảng — bản Hán mở ra bằng **một con người cụ thể**: một Tỳ-kheo sống cô độc nơi vắng vẻ, thiền tọa tư duy, trong lòng khởi lên một niềm mong rất đời thường — ước gì Thế Tôn thăm hỏi, nói chuyện, thuyết pháp cho riêng mình.
@@ -34,7 +34,7 @@ Khác với [MN6](/blog/mn6-kinh-uoc-nguyen-akankheyya/) — nơi Phật trực 
 <p class="han">爾時，有一比丘在遠離獨任，閑居靜處，宴坐思惟，心作是念：「世尊慰勞共我語言，為我說法，得具足戒而不廢禪，成就觀行於空靜處。」於是，比丘作是念已，則於晡時從宴坐起，往詣佛所。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, hữu nhất Tỳ-kheo tại viễn ly độc nhậm, nhàn cư tĩnh xứ, yến tọa tư duy, tâm tác thị niệm: “Thế Tôn úy lao cộng ngã ngữ ngôn, vị ngã thuyết pháp, đắc cụ túc giới nhi bất phế thiền, thành tựu quán hành ư không tĩnh xứ.” Ư thị, Tỳ-kheo tác thị niệm dĩ, tắc ư bô thời tùng yến tọa khởi, vãng nghệ Phật sở.</p>
 <p class="viet">Bấy giờ có một Tỳ-kheo sống cô độc tại một nơi xa vắng, ẩn dật ở chỗ yên tĩnh, thiền tọa tư duy, trong tâm khởi lên ý nghĩ: “Đức Thế Tôn thăm hỏi ta, nói chuyện với ta, thuyết pháp cho ta nghe để ta được giới Cụ túc mà không phế bỏ thiền định, thành tựu quán hạnh, ở nơi không tịnh.”<br>Bấy giờ vào lúc xế, sau khi suy nghĩ như vậy rồi, vị Tỳ-kheo ấy liền từ chỗ thiền tọa đứng dậy, đi đến Đức Phật.</p>
-<span class="kinh-cite">MA 105 - T26 0595c13–c17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 105 - T26 0595c13–c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma105-ti-kheo-den-phat-v1.webp" alt="Minh hoạ: lúc xế chiều, một Tỳ-kheo rời chỗ ngồi thiền trong rừng vắng, đi đến đảnh lễ Đức Phật đang ngồi giữa chư Tăng ở rừng Thắng Lâm" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -56,7 +56,7 @@ Thế Tôn từ xa thấy vị Tỳ-kheo ấy đi đến, **nhân** vị ấy m�
 <p class="han">世尊遙見彼比丘來，因彼比丘故，告諸比丘：「汝等當願世尊慰勞共我語言，為我說法，得具足戒而不廢禪，成就觀行於空靜處。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn dao kiến bỉ Tỳ-kheo lai, nhân bỉ Tỳ-kheo cố, cáo chư Tỳ-kheo: “Nhữ đẳng đương nguyện Thế Tôn úy lao cộng ngã ngữ ngôn, vị ngã thuyết pháp, đắc cụ túc giới nhi bất phế thiền, thành tựu quán hành ư không tĩnh xứ.</p>
 <p class="viet">Đức Thế Tôn nhìn thấy vị Tỳ-kheo ấy từ xa đi đến, nhân nơi Tỳ-kheo ấy, Ngài bảo các vị Tỳ-kheo:<br>“Các ngươi hãy ước nguyện rằng: ‘Đức Thế Tôn thăm hỏi ta, nói chuyện với ta, thuyết pháp cho ta nghe’. Vậy hãy thành tựu giới Cụ túc và không phế bỏ thiền định, thành tựu quán hạnh, ở nơi không tịnh.</p>
-<span class="kinh-cite">MA 105 - T26 0595c17–c20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 105 - T26 0595c17–c20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma105-khuon-chung-v1.webp" alt="Sơ đồ điệp khúc bốn phần sau mỗi ước nguyện trong Kinh Nguyện MA105: thành tựu giới Cụ túc, không phế bỏ thiền định, thành tựu quán hạnh, ở nơi không tịnh" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -79,7 +79,7 @@ Mười hai điều không xếp ngẫu nhiên: chúng đi từ những lợi í
 <p class="han">當願我有親族，令彼因我身壞命終，必昇善處，乃生天上</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương nguyện ngã hữu thân tộc, lệnh bỉ nhân ngã thân hoại mạng chung, tất thăng thiện xứ, nãi sinh thiên thượng</p>
 <p class="viet">Ta có thân tộc. Mong sao kia nhờ ta mà khi thân hoại mạng chung chắc chắn họ được lên chỗ lành, sanh vào cõi trời</p>
-<span class="kinh-cite">MA 105 - T26 0595c20–c22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 105 - T26 0595c20–c22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
 </div></div>
 
 Hướng ra người thân: mong nhờ mình mà **bà con**, khi thân hoại mạng chung, được **lên chỗ lành, sanh cõi trời**. So với MN6, điều này gần với ước nguyện "bà con huyết thống đã mất, nhớ đến ta với tâm hoan hỷ mà được quả lớn" — cả hai đặt điều kiện ngầm: người được nhớ/được nương phải là người có giới.
@@ -90,7 +90,7 @@ Hướng ra người thân: mong nhờ mình mà **bà con**, khi thân hoại m
 <p class="han">當願諸施我衣被、飲食、床榻、湯藥、諸生活具，令彼此施有大功德，有大光明，獲大果報</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương nguyện chư thí ngã y bị, ẩm thực, sàng tháp, thang dược, chư sinh hoạt cụ, lệnh bỉ thử thí hữu đại công đức, hữu đại quang minh, hoạch đại quả báo</p>
 <p class="viet">Các thí chủ cung cấp cho ta y phục, đồ ăn uống, giường chõng, thuốc thang, đủ mọi thứ để nuôi thân. Mong cho kia nhờ sự bố thí này mà có nhiều công đức, có đại quang minh, được nhiều phước báo</p>
-<span class="kinh-cite">MA 105 - T26 0595c23–c25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 105 - T26 0595c23–c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
 </div></div>
 
 Bốn thứ nuôi thân người xuất gia — **y phục, đồ ăn uống, giường chõng, thuốc thang** — kể đủ; mong người bố thí nhờ đó mà **nhiều công đức, có đại quang minh, được nhiều phước báo**. Muốn làm phước điền tốt cho người khác, chính mình phải tròn giới.
@@ -101,7 +101,7 @@ Bốn thứ nuôi thân người xuất gia — **y phục, đồ ăn uống, gi
 <p class="han">當願我能忍飢渴、寒熱、蚊虻、蠅蚤、風日所逼，惡聲、捶杖亦能忍之，身遇諸疾，極為苦痛，至命欲絕，諸不可樂，皆能堪耐</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương nguyện ngã năng nhẫn cơ khát, hàn nhiệt, văn manh, dăng tảo, phong nhật sở bức, ác thanh, chủy trượng diệc năng nhẫn chi, thân ngộ chư tật, cực vi khổ thống, chí mạng dục tuyệt, chư bất khả lạc, giai năng kham nại</p>
 <p class="viet">Mong ta có thể nhẫn chịu được sự đói, khát, nóng, lạnh, muỗi mòng châm chích, sự áp bức của gió, của mặt trời; bị tiếng xấu, bị đánh đập cũng có thể nhẫn chịu; bản thân bị tật bệnh rất là đau khổ, cho đến mạng sống sắp tuyệt, các sự không được vui, ta cũng đều có thể kham nhẫn</p>
-<span class="kinh-cite">MA 105 - T26 0595c26–c29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 105 - T26 0595c26–c29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
 </div></div>
 
 Danh sách khổ kể đủ từng thứ: **đói, khát, nóng, lạnh, muỗi mòng châm chích, sự áp bức của gió và mặt trời; tiếng xấu, đánh đập; tật bệnh đau khổ cho đến khi mạng sống sắp tuyệt**. Mọi điều không vui ấy đều mong kham nhẫn được.
@@ -112,17 +112,17 @@ Danh sách khổ kể đủ từng thứ: **đói, khát, nóng, lạnh, muỗi 
 <p class="han">當願我堪耐不樂，若生不樂，心終不著</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương nguyện ngã kham nại bất lạc, nhược sinh bất lạc, tâm chung bất trước</p>
 <p class="viet">Mong ta kham nhẫn được điều không làm cho vui. Nếu sanh tâm không vui, không bao giờ để dính trước</p>
-<span class="kinh-cite">MA 105 - T26 0596a01–a02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 105 - T26 0596a01–a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
 </div></div>
 
 Từ cái khổ bên ngoài, điều mong quay vào trong: kham nhẫn **điều không làm cho vui** (bất lạc) — nếu tâm không vui khởi lên thì không để nó dính trước.
 
-*Về bản dịch:* ngay sau điều mong này, nguyên văn Hán có **thêm một ước nguyện mà bản Việt của Tuệ Sỹ không dịch** — *kham nhẫn nỗi sợ hãi*:
+*Về bản dịch:* ngay sau điều mong này, nguyên văn Hán có **thêm một ước nguyện mà bản Việt của HT. Thích Tuệ Sỹ không dịch** — *kham nhẫn nỗi sợ hãi*:
 
 <div class="kinh"><div class="kinh-head">Ước nguyện kham nhẫn sợ hãi (chỉ có trong Hán) - MA 105 ¶8</div><div class="kinh-body">
 <p class="han">當願我堪耐恐怖，若生恐怖，心終不著</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương nguyện ngã kham nại khủng bố, nhược sinh khủng bố, tâm chung bất trước</p>
-<span class="kinh-cite">MA 105 - T26 0596a03–a04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 105 - T26 0596a03–a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
 </div></div>
 
 Câu Hán <span class="han">當願我堪耐恐怖，若生恐怖，心終不著</span> <span class="hanviet-inline">(đương nguyện ngã kham nại khủng bố, nhược sinh khủng bố, tâm chung bất trước)</span> nghĩa là "mong ta kham nhẫn được **sự sợ hãi** (<span class="han">恐怖</span> <span class="hanviet-inline">(khủng bố)</span>); nếu sợ hãi khởi lên, không để dính trước" — một vế song song với vế bất lạc. Bản Pāḷi MN6 cũng có ước nguyện riêng "nhiếp phục khiếp đảm và sợ hãi" (*bhayabherava*); như vậy đây là chỗ **bản dịch Việt lược mất** một điều mong, không phải bản Hán thiếu.
@@ -133,7 +133,7 @@ Câu Hán <span class="han">當願我堪耐恐怖，若生恐怖，心終不著<
 <p class="han">當願我若生三惡不善之念，欲念、恚念、害念，為此三惡不善之念，心終不著</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương nguyện ngã nhược sinh tam ác bất thiện chi niệm, dục niệm, khuể niệm, hại niệm, vi thử tam ác bất thiện chi niệm, tâm chung bất trước</p>
 <p class="viet">Nếu ta sanh khởi ba tâm niệm ác bất thiện: niệm dục, niệm nhuế, niệm hại; mong ta không bao giờ để đắm trước với ba niệm ác bất thiện đó</p>
-<span class="kinh-cite">MA 105 - T26 0596a05–a07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 105 - T26 0596a05–a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
 </div></div>
 
 **Ba niệm ác bất thiện** kể đủ: **niệm dục, niệm nhuế** (sân), **niệm hại**. Mong nếu chúng khởi lên thì tâm không bao giờ đắm trước.
@@ -144,7 +144,7 @@ Câu Hán <span class="han">當願我堪耐恐怖，若生恐怖，心終不著<
 <p class="han">當願我離欲、離惡不善之法，至得第四禪成就遊</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương nguyện ngã ly dục, ly ác bất thiện chi pháp, chí đắc đệ tứ thiền thành tựu du</p>
 <p class="viet">Mong ta ly dục, ly pháp ác bất thiện, cho đến chứng đắc Tứ thiền, thành tựu và an trụ</p>
-<span class="kinh-cite">MA 105 - T26 0596a08–a09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 105 - T26 0596a08–a09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
 </div></div>
 
 Lên thiền chứng: **ly dục, ly pháp ác bất thiện, cho đến chứng đắc [Tứ thiền](/tra-cuu/thien-jhana/)**, thành tựu an trụ. Bản Hán gộp cả bốn Thiền vào một điều mong, trong khi MN6 còn nêu riêng "các giải thoát vô sắc" thành một ước nguyện khác.
@@ -155,7 +155,7 @@ Lên thiền chứng: **ly dục, ly pháp ác bất thiện, cho đến chứng
 <p class="han">當願我三結已盡，得須陀洹，不墮惡法，定趣正覺，極受七有，天上人間七往來已，便得苦邊</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương nguyện ngã tam kết dĩ tận, đắc Tu-đà-hoàn, bất đọa ác pháp, định thú chính giác, cực thọ thất hữu, thiên thượng nhân gian thất vãng lai dĩ, tiện đắc khổ biên</p>
 <p class="viet">Mong ta dứt hẳn ba kết, chứng đắc quả Tu-đà-hoàn, không bị rơi xuống pháp ác, quyết định thú hướng đến quả vị Chánh giác, tối đa còn bảy lần ở cõi trời. Sau bảy lần qua lại rồi liền chứng đắc khổ biên</p>
-<span class="kinh-cite">MA 105 - T26 0596a10–a12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 105 - T26 0596a10–a12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
 </div></div>
 
 Bắt đầu loạt Thánh quả. **[Dự lưu](/tra-cuu/du-luu/)** (Tu-đà-hoàn) do **dứt hẳn ba kết**: không rơi xuống pháp ác, quyết định thú hướng Chánh giác, **tối đa còn bảy lần** qua lại cõi trời — cõi người, rồi "chứng đắc khổ biên" (tận cùng của khổ).
@@ -166,7 +166,7 @@ Bắt đầu loạt Thánh quả. **[Dự lưu](/tra-cuu/du-luu/)** (Tu-đà-ho�
 <p class="han">當願我三結已盡，婬、怒、癡薄，得一往來天上人間，一往來已，便得苦邊</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương nguyện ngã tam kết dĩ tận, dâm, nộ, si bạc, đắc nhất vãng lai thiên thượng nhân gian, nhất vãng lai dĩ, tiện đắc khổ biên</p>
 <p class="viet">Mong ta đã dứt hết ba kết, làm mỏng dâm, nộ, si; chỉ còn một lần qua lại ở cõi trời, cõi người. Sau một lần qua lại rồi liền chứng đắc khổ biên</p>
-<span class="kinh-cite">MA 105 - T26 0596a13–a15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 105 - T26 0596a13–a15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
 </div></div>
 
 **Nhứt Lai** ("một lần trở lại"): ngoài ba kết, còn **làm mỏng dâm, nộ, si** (tham, sân, si), nên **chỉ còn một lần** qua lại cõi trời — cõi người rồi chứng đắc khổ biên.
@@ -177,7 +177,7 @@ Bắt đầu loạt Thánh quả. **[Dự lưu](/tra-cuu/du-luu/)** (Tu-đà-ho�
 <p class="han">當願我五下分結盡，生於彼間，便般涅槃，得不退法，不還此世</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương nguyện ngã ngũ hạ phân kết tận, sinh ư bỉ gian, tiện Bát-niết-bàn, đắc bất thoái pháp, bất hoàn thử thế</p>
 <p class="viet">Mong ta dứt hết năm phần kết, sanh vào thế gian kia mà chứng đắc Niết-bàn, được pháp bất thối, không trở lại thế gian này</p>
-<span class="kinh-cite">MA 105 - T26 0596a16–a18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 105 - T26 0596a16–a18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
 </div></div>
 
 **Bất Lai** ("không trở lại"): **dứt hết năm phần kết** (năm hạ phần kiết sử), sanh vào thế gian kia mà chứng đắc **[Niết-bàn](/tra-cuu/niet-ban/)**, được pháp bất thối, không còn trở lại thế gian này.
@@ -188,7 +188,7 @@ Bắt đầu loạt Thánh quả. **[Dự lưu](/tra-cuu/du-luu/)** (Tu-đà-ho�
 <p class="han">當願我息、解脫，離色得無色，如其像定，身作證成就遊，以慧而觀斷漏、知漏</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương nguyện ngã tức, giải thoát, ly sắc đắc vô sắc, như kỳ tượng định, thân tác chứng thành tựu du, dĩ tuệ nhi quán đoạn lậu, tri lậu</p>
 <p class="viet">Mong ta được tịch tịnh giải thoát, ly sắc, chứng đắc vô sắc; với định như vậy, tự thân chứng ngộ, thành tựu và an trụ, do tuệ quán mà đoạn trừ lậu và biến tri lậu</p>
-<span class="kinh-cite">MA 105 - T26 0596a19–a21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 105 - T26 0596a19–a21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
 </div></div>
 
 Mong **tịch tịnh giải thoát, ly sắc, chứng đắc vô sắc**; với định ấy mà tự thân chứng ngộ, rồi **do tuệ quán mà đoạn trừ lậu và biến tri lậu**. Bản Hán đặt việc "đoạn lậu" ngay trong điều mong này, trước khi gom mọi thắng trí vào điều mong cuối.
@@ -199,7 +199,7 @@ Mong **tịch tịnh giải thoát, ly sắc, chứng đắc vô sắc**; với 
 <p class="han">當願我如意足、天耳智、他心智、宿命智、生死智，諸漏已盡而得無漏，心解脫，慧解脫，於現法中自知自覺，自作證成就遊，生已盡，梵行已立，所作已辦，不更受有，知如真</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương nguyện ngã như ý túc, thiên nhĩ trí, tha tâm trí, túc mạng trí, sinh tử trí, chư lậu dĩ tận nhi đắc vô lậu, tâm giải thoát, tuệ giải thoát, ư hiện pháp trung tự tri tự giác, tự tác chứng thành tựu du, sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh thọ hữu, tri như chân</p>
 <p class="viet">Mong ta được như ý túc, thiên nhãn trí, tha tâm trí, túc mạng trí, sanh tử trí, các lậu đã dứt sạch, chứng đắc vô lậu, tâm giải thoát, tuệ giải thoát, ngay trong đời này tự tri tự giác, tự thân chứng ngộ, thành tựu và an trụ, biết một cách như thật rằng ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa</p>
-<span class="kinh-cite">MA 105 - T26 0596a22–a26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 105 - T26 0596a22–a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
 </div></div>
 
 Đỉnh của bài kinh gom tất cả **thắng trí** vào một điều mong: **như ý túc** (thần thông), **thiên nhĩ trí, tha tâm trí, túc mạng trí, sanh tử trí**, và **các lậu đã dứt sạch → vô lậu, tâm giải thoát, tuệ giải thoát**, ngay trong đời này tự tri tự giác, biết như thật "Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa" — tức quả [A-la-hán](/tra-cuu/a-la-han/).
@@ -231,7 +231,7 @@ Mong **tịch tịnh giải thoát, ly sắc, chứng đắc vô sắc**; với 
 <p class="han">於是，彼比丘聞佛所說，善受善持，即從坐起，稽首佛足，繞三匝而去。彼比丘受佛此教，閑居靜處，宴坐思惟，修行精勤，心無放逸。因閑居靜處，宴坐思惟，修行精勤，心無放逸故，若族姓子所為，剃除鬚髮，著袈裟衣，至信、捨家、無家、學道者，唯無上梵行訖，於現法中自知自覺，自作證成就遊，生已盡，梵行已立，所作已辦，不更受有，知如真。彼尊者知法已，至得阿羅訶。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, bỉ Tỳ-kheo văn Phật sở thuyết, thiện thọ thiện trì, tức tùng tọa khởi, khể thủ Phật túc, nhiễu tam táp nhi khứ. Bỉ Tỳ-kheo thọ Phật thử giáo, nhàn cư tĩnh xứ, yến tọa tư duy, tu hành tinh cần, tâm vô phóng dật. Nhân nhàn cư tĩnh xứ, yến tọa tư duy, tu hành tinh cần, tâm vô phóng dật cố, nhược tộc tính tử sở vi, thế trừ tu phát, trước ca-sa y, chí tín, xả gia, vô gia, học đạo giả, duy vô thượng phạm hạnh ngật, ư hiện pháp trung tự tri tự giác, tự tác chứng thành tựu du, sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh thọ hữu, tri như chân. Bỉ tôn giả tri pháp dĩ, chí đắc a la ha.</p>
 <p class="viet">Lúc bấy giờ, Tỳ-kheo ấy sau khi nghe Phật thuyết giảng, khéo thọ lãnh, khéo ghi nhớ, từ chỗ ngồi đứng dậy, cúi đầu đảnh lễ dưới chân Phật, đi nhiễu quanh ba vòng rồi lui ra. Tỳ-kheo ấy lãnh thọ lời Phật dạy, ẩn dật nơi yên tĩnh, thiền tọa tư duy, tu hành tinh cần, tâm không phóng dật. Do ẩn dật những nơi yên tĩnh, thiền tọa tư duy, tu hành tinh cần, tâm không phóng dật để đạt đến mục đích mà thiện nam tử cạo bỏ râu tóc, khoác áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, xuất gia học đạo, là đây chỉ mong thành tựu phạm hạnh vô thượng, ngay trong đời này mà tự tri tự giác, tự thân chứng ngộ, thành tựu và an trụ, biết một cách như thật rằng ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’. Tôn giả ấy đã biết pháp rồi, liền chứng quả A-la-hán.</p>
-<span class="kinh-cite">MA 105 - T26 0596a27–0596b06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 105 - T26 0596a27–0596b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
 </div></div>
 
 Vị ấy đảnh lễ, nhiễu Phật ba vòng rồi lui; **ẩn dật nơi yên tĩnh, thiền tọa tư duy, tu hành tinh cần, tâm không phóng dật** — đúng điệp khúc bốn phần của cả bài kinh — và đạt được mục đích mà người thiện nam cạo bỏ râu tóc, khoác áo ca-sa, lìa nhà xuất gia hằng tìm: **phạm hạnh vô thượng**, tự tri tự giác ngay trong đời này. Rồi kinh khép lại như mọi bài giảng:
@@ -240,7 +240,7 @@ Vị ấy đảnh lễ, nhiễu Phật ba vòng rồi lui; **ẩn dật nơi yê
 <p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 105 - T26 0596b06–b07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 105 - T26 0596b06–b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma105/vi/tue_sy" target="_blank" rel="noopener">ma105/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -283,6 +283,6 @@ Hai bản gặp nhau ở trục chính: **muốn bất cứ điều gì thì vi�
 ## Nguồn tham khảo
 
 - Hán — Trung A-hàm 105 <span class="han">願經</span> <span class="hanviet-inline">(nguyện kinh)</span> (Taishō T26, tr. 595c12–596b07): [suttacentral.net/ma105/lzh/taisho](https://suttacentral.net/ma105/lzh/taisho)
-- Việt — Tuệ Sỹ: [suttacentral.net/ma105/vi/tue_sy](https://suttacentral.net/ma105/vi/tue_sy)
+- Việt — HT. Thích Tuệ Sỹ: [suttacentral.net/ma105/vi/tue_sy](https://suttacentral.net/ma105/vi/tue_sy)
 - Trang kinh & các bản tương đương: [suttacentral.net/ma105](https://suttacentral.net/ma105)
 - Bản Pāḷi tương đương: [MN6 - Kinh Ước Nguyện (Ākaṅkheyya Sutta)](/blog/mn6-kinh-uoc-nguyen-akankheyya/) · [suttacentral.net/mn6](https://suttacentral.net/mn6)

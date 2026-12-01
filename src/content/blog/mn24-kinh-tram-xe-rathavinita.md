@@ -12,7 +12,7 @@ source: "SuttaCentral — MN 24 (Rathavinīta Sutta), Pāḷi Mahāsaṅgīti + 
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Tại rừng Andhavana gần [Sāvatthī](/tra-cuu/savatthi/), Tôn giả [Sāriputta](/tra-cuu/sariputta/) tìm gặp Tôn giả Puṇṇa Mantāniputta — vị được chư Tăng đồng phạm hạnh tán thán là bậc thiểu dục, tri túc ngay trước Đức Phật, và được chính Ngài ấn khả. Sāriputta hỏi dồn từng bước: sống phạm hạnh có phải **vì** giới thanh tịnh, vì tâm thanh tịnh, vì kiến thanh tịnh, và cứ thế đủ bảy pháp — Puṇṇa đều đáp "Không phải vậy". Vậy sống phạm hạnh để làm gì — **vì vô thủ trước Bát-niết-bàn**, nhưng chính từng thanh tịnh một cũng không phải là Bát-niết-bàn ấy. Puṇṇa gỡ nghịch lý bằng ví dụ **bảy trạm xe** của vua [Pasenadi](/tra-cuu/pasenadi/): bảy cỗ xe chỉ là phương tiện nối nhau, không cỗ nào là kinh thành, nhưng nhờ cả bảy mà về tới nơi. Cũng vậy, **bảy thanh tịnh** — giới, tâm, kiến, đoạn nghi, đạo phi đạo tri kiến, đạo tri kiến, tri kiến — chỉ là những chặng đưa tới [Niết-bàn](/tra-cuu/niet-ban/). Cuối kinh hai vị mới biết mình vừa đàm đạo với bậc ngang hàng, cùng tùy hỷ lời nhau.
+> **Tóm tắt nhanh:** Tại rừng Andhavana gần [Sāvatthī](/tra-cuu/savatthi/), Tôn giả [Sāriputta](/tra-cuu/sariputta/) tìm gặp Tôn giả Puṇṇa Mantāniputta — vị được chư Tăng đồng phạm hạnh tán thán là bậc thiểu dục, tri túc ngay trước Đức Phật, và được chính Ngài ấn khả. Tôn giả Sāriputta hỏi dồn từng bước: sống phạm hạnh có phải **vì** giới thanh tịnh, vì tâm thanh tịnh, vì kiến thanh tịnh, và cứ thế đủ bảy pháp — Puṇṇa đều đáp "Không phải vậy". Vậy sống phạm hạnh để làm gì — **vì vô thủ trước Bát-niết-bàn**, nhưng chính từng thanh tịnh một cũng không phải là Bát-niết-bàn ấy. Puṇṇa gỡ nghịch lý bằng ví dụ **bảy trạm xe** của vua [Pasenadi](/tra-cuu/pasenadi/): bảy cỗ xe chỉ là phương tiện nối nhau, không cỗ nào là kinh thành, nhưng nhờ cả bảy mà về tới nơi. Cũng vậy, **bảy thanh tịnh** — giới, tâm, kiến, đoạn nghi, đạo phi đạo tri kiến, đạo tri kiến, tri kiến — chỉ là những chặng đưa tới [Niết-bàn](/tra-cuu/niet-ban/). Cuối kinh hai vị mới biết mình vừa đàm đạo với bậc ngang hàng, cùng tùy hỷ lời nhau.
 
 > 🔗 **Song tạng:** Bản Hán tương đương — [MA9 - Kinh Thất Xa (Trung A-hàm 9)](/blog/ma9-kinh-that-xa-that-xa-kinh/). Bản Hán kể **tám phẩm** (thay vì mười đức) và có thêm cảnh chư Tăng chỉ mặt Tôn giả Puṇṇa ("trắng trẻo, mũi cao như mỏ chim oanh vũ").
 
@@ -70,7 +70,7 @@ Sau khi trú ở Rājagaha vừa ý, Thế Tôn tuần tự đi đến [Sāvatth
 
 ## Sāriputta đi theo vào rừng Andhavana
 
-Một Tỷ-kheo khác đến báo cho Sāriputta biết vị Puṇṇa mà ngài hằng tán dương vừa đi Andhavana nghỉ trưa. Sāriputta vội cầm tọa cụ đi theo sau, "đầu hướng về trước" (<span class="deva" lang="pi-Deva">सीसानुलोकी</span> *sīsānulokī*, chỉ đủ nhìn thấy đầu Tôn giả Puṇṇa để không mất dấu mà cũng không quấy rầy). Tôn giả Puṇṇa vào sâu trong rừng, ngồi dưới một gốc cây; Sāriputta cũng vào, ngồi dưới một gốc cây khác. Đến chiều, Sāriputta xả thiền, đến chào hỏi xã giao rồi ngồi xuống một bên.
+Một Tỷ-kheo khác đến báo cho Tôn giả Sāriputta biết vị Puṇṇa mà ngài hằng tán dương vừa đi Andhavana nghỉ trưa. Tôn giả Sāriputta vội cầm tọa cụ đi theo sau, "đầu hướng về trước" (<span class="deva" lang="pi-Deva">सीसानुलोकी</span> *sīsānulokī*, chỉ đủ nhìn thấy đầu Tôn giả Puṇṇa để không mất dấu mà cũng không quấy rầy). Tôn giả Puṇṇa vào sâu trong rừng, ngồi dưới một gốc cây; Tôn giả Sāriputta cũng vào, ngồi dưới một gốc cây khác. Đến chiều, Tôn giả Sāriputta xả thiền, đến chào hỏi xã giao rồi ngồi xuống một bên.
 
 <div class="kinh"><div class="kinh-head">Đi theo vào rừng và chào hỏi - MN24 6–8</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">अथ खो अञ्‍ञतरो भिक्खु येनायस्मा सारिपुत्तो तेनुपसङ्कमि; उपसङ्कमित्वा आयस्मन्तं सारिपुत्तं एतदवोच – ‘‘यस्स खो त्वं, आवुसो सारिपुत्त, पुण्णस्स नाम भिक्खुनो मन्ताणिपुत्तस्स अभिण्हं कित्तयमानो अहोसि, सो भगवता धम्मिया कथाय सन्दस्सितो समादपितो समुत्तेजितो सम्पहंसितो भगवतो भासितं अभिनन्दित्वा अनुमोदित्वा उट्ठायासना भगवन्तं अभिवादेत्वा पदक्खिणं कत्वा येन अन्धवनं तेन पक्‍कन्तो दिवाविहाराया’’ति। अथ खो आयस्मा सारिपुत्तो तरमानरूपो निसीदनं आदाय आयस्मन्तं पुण्णं मन्ताणिपुत्तं पिट्ठितो पिट्ठितो अनुबन्धि सीसानुलोकी। अथ खो आयस्मा पुण्णो मन्ताणिपुत्तो अन्धवनं अज्झोगाहेत्वा अञ्‍ञतरस्मिं रुक्खमूले दिवाविहारं निसीदि। आयस्मापि खो सारिपुत्तो अन्धवनं अज्झोगाहेत्वा अञ्‍ञतरस्मिं रुक्खमूले दिवाविहारं निसीदि। अथ खो आयस्मा सारिपुत्तो सायन्हसमयं पटिसल्‍लाना वुट्ठितो येनायस्मा पुण्णो मन्ताणिपुत्तो तेनुपसङ्कमि; उपसङ्कमित्वा आयस्मता पुण्णेन मन्ताणिपुत्तेन सद्धिं सम्मोदि। सम्मोदनीयं कथं सारणीयं वीतिसारेत्वा एकमन्तं निसीदि। एकमन्तं निसिन्‍नो खो आयस्मा सारिपुत्तो आयस्मन्तं पुण्णं मन्ताणिपुत्तं एतदवोच</p>
@@ -85,7 +85,7 @@ Một Tỷ-kheo khác đến báo cho Sāriputta biết vị Puṇṇa mà ngài
 
 ## Khuôn chung của bảy thanh tịnh
 
-Sāriputta mở đầu bằng một loạt câu hỏi theo **một khuôn lặp**: "Có phải sống phạm hạnh dưới sự chỉ dạy của Thế Tôn là **vì mục đích** X thanh tịnh?" — lần lượt với bảy thanh tịnh. Puṇṇa đều đáp: "Không phải vậy, Hiền giả." Dưới đây trích khung hỏi–đáp một lần (phạm hạnh và giới thanh tịnh); sáu thanh tịnh còn lại hỏi–đáp y khuôn, chỉ đổi tên pháp.
+Tôn giả Sāriputta mở đầu bằng một loạt câu hỏi theo **một khuôn lặp**: "Có phải sống phạm hạnh dưới sự chỉ dạy của Thế Tôn là **vì mục đích** X thanh tịnh?" — lần lượt với bảy thanh tịnh. Puṇṇa đều đáp: "Không phải vậy, Hiền giả." Dưới đây trích khung hỏi–đáp một lần (phạm hạnh và giới thanh tịnh); sáu thanh tịnh còn lại hỏi–đáp y khuôn, chỉ đổi tên pháp.
 
 <div class="kinh"><div class="kinh-head">Khung hỏi đáp bảy thanh tịnh - MN24 9</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘भगवति नो, आवुसो, ब्रह्मचरियं वुस्सती’’ति? ‘‘एवमावुसो’’ति। ‘‘किं नु खो, आवुसो, सीलविसुद्धत्थं भगवति ब्रह्मचरियं वुस्सती’’ति? ‘‘नो हिदं, आवुसो’’।</p>
@@ -128,7 +128,7 @@ Tri kiến của các Thánh đạo. (Khung trích ở trên.)
 
 ## Mục đích tối hậu: vô thủ trước Bát-niết-bàn
 
-Sau khi Puṇṇa phủ nhận cả bảy, Sāriputta gạn lại: vậy thì sống phạm hạnh dưới sự chỉ dạy của Thế Tôn **nhằm mục đích gì**? Puṇṇa đáp gọn: nhằm **vô thủ trước Bát-niết-bàn** (<span class="deva" lang="pi-Deva">अनुपादापरिनिब्बान</span> *anupādāparinibbāna*) — Niết-bàn không còn chấp thủ, không còn nhiên liệu để nắm giữ.
+Sau khi Puṇṇa phủ nhận cả bảy, Tôn giả Sāriputta gạn lại: vậy thì sống phạm hạnh dưới sự chỉ dạy của Thế Tôn **nhằm mục đích gì**? Puṇṇa đáp gọn: nhằm **vô thủ trước Bát-niết-bàn** (<span class="deva" lang="pi-Deva">अनुपादापरिनिब्बान</span> *anupādāparinibbāna*) — Niết-bàn không còn chấp thủ, không còn nhiên liệu để nắm giữ.
 
 <div class="kinh"><div class="kinh-head">Mục đích vô thủ Bát-niết-bàn - MN24 10</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">किमत्थं चरहावुसो, भगवति ब्रह्मचरियं वुस्सती’’ति? ‘‘अनुपादापरिनिब्बानत्थं खो, आवुसो, भगवति ब्रह्मचरियं वुस्सती’’ति।</p>
@@ -140,7 +140,7 @@ Sau khi Puṇṇa phủ nhận cả bảy, Sāriputta gạn lại: vậy thì s�
 
 ## Không thanh tịnh nào tự nó là Bát-niết-bàn
 
-Sāriputta liền hỏi vòng hai, cũng theo khuôn bảy pháp: **có phải giới thanh tịnh LÀ** vô thủ trước Bát-niết-bàn? ... tri kiến thanh tịnh? Puṇṇa đều đáp "Không phải vậy". Rồi Sāriputta gài thêm một câu then chốt: **có phải cái gì NGOÀI các pháp này** là vô thủ trước Bát-niết-bàn? — Puṇṇa cũng đáp "Không phải vậy".
+Tôn giả Sāriputta liền hỏi vòng hai, cũng theo khuôn bảy pháp: **có phải giới thanh tịnh LÀ** vô thủ trước Bát-niết-bàn? ... tri kiến thanh tịnh? Puṇṇa đều đáp "Không phải vậy". Rồi Sāriputta gài thêm một câu then chốt: **có phải cái gì NGOÀI các pháp này** là vô thủ trước Bát-niết-bàn? — Puṇṇa cũng đáp "Không phải vậy".
 
 <div class="kinh"><div class="kinh-head">Vòng hai: không pháp nào là, cũng không ngoài pháp nào - MN24 11</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘किं नु खो, आवुसो, सीलविसुद्धि अनुपादापरिनिब्बान’’न्ति? ‘‘नो हिदं, आवुसो’’।</p>
@@ -152,7 +152,7 @@ Sāriputta liền hỏi vòng hai, cũng theo khuôn bảy pháp: **có phải g
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn24/pli/ms" target="_blank" rel="noopener">mn24:11.1–11.16</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn24/vi/minh_chau" target="_blank" rel="noopener">mn24/vi/minh_chau</a>)</span>
 </div></div>
 
-Sāriputta nhắc lại cả tám câu đáp "Không phải vậy" rồi hỏi: vậy **ý nghĩa lời nói này cần phải được hiểu như thế nào**?
+Tôn giả Sāriputta nhắc lại cả tám câu đáp "Không phải vậy" rồi hỏi: vậy **ý nghĩa lời nói này cần phải được hiểu như thế nào**?
 
 <div class="kinh"><div class="kinh-head">Vậy phải hiểu thế nào - MN24 12</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘किं पनावुसो, अञ्‍ञत्र इमेहि धम्मेहि अनुपादापरिनिब्बान’न्ति इति पुट्ठो समानो ‘नो हिदं, आवुसो’ति वदेसि। यथाकथं पनावुसो, इमस्स भासितस्स अत्थो दट्ठब्बो’’ति?</p>
@@ -184,7 +184,7 @@ Puṇṇa gỡ nghịch lý bằng lập luận hai nhánh. **Nhánh một:** n�
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn24/pli/ms" target="_blank" rel="noopener">mn24:14.3–14.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn24/vi/minh_chau" target="_blank" rel="noopener">mn24/vi/minh_chau</a>)</span>
 </div></div>
 
-Câu trả lời đúng, theo Sāriputta: vua phải kể đủ cả bảy chặng — nhờ xe thứ nhất tới xe thứ hai, ... nhờ xe thứ bảy tới Sāketa. Không chiếc xe nào **là** Sāketa, nhưng thiếu một chiếc thì không tới được.
+Câu trả lời đúng, theo Tôn giả Sāriputta: vua phải kể đủ cả bảy chặng — nhờ xe thứ nhất tới xe thứ hai, ... nhờ xe thứ bảy tới Sāketa. Không chiếc xe nào **là** Sāketa, nhưng thiếu một chiếc thì không tới được.
 
 <div class="kinh"><div class="kinh-head">Trả lời đúng đắn - MN24 14 (tiếp)</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘एवं ब्याकरमानो खो, आवुसो, राजा पसेनदि कोसलो सम्मा ब्याकरमानो ब्याकरेय्य – ‘इध मे सावत्थियं पटिवसन्तस्स साकेते किञ्‍चिदेव अच्‍चायिकं करणीयं उप्पज्‍जि। तस्स मे अन्तरा च सावत्थिं अन्तरा च साकेतं सत्त रथविनीतानि उपट्ठपेसुं।</p>
@@ -206,7 +206,7 @@ Puṇṇa kết: cũng vậy, giới thanh tịnh chỉ có mục đích đạt 
 
 ## Hai vị hỏi tên nhau
 
-Chỉ đến lúc này Sāriputta mới hỏi tên; Puṇṇa đáp: tên là Puṇṇa, các bạn đồng phạm hạnh gọi là Mantāniputta. Sāriputta tán thán: thật hy hữu, những câu hỏi sâu kín đã được một đệ tử nghe nhiều trả lời từng điểm một — dù chỉ được gặp Tôn giả và đội ngài trên đầu bằng một cuộn vải thôi cũng đã là may mắn.
+Chỉ đến lúc này Tôn giả Sāriputta mới hỏi tên; Puṇṇa đáp: tên là Puṇṇa, các bạn đồng phạm hạnh gọi là Mantāniputta. Tôn giả Sāriputta tán thán: thật hy hữu, những câu hỏi sâu kín đã được một đệ tử nghe nhiều trả lời từng điểm một — dù chỉ được gặp Tôn giả và đội ngài trên đầu bằng một cuộn vải thôi cũng đã là may mắn.
 
 <div class="kinh"><div class="kinh-head">Sāriputta hỏi tên và tán thán - MN24 16</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">एवं वुत्ते, आयस्मा सारिपुत्तो आयस्मन्तं पुण्णं मन्ताणिपुत्तं एतदवोच – ‘‘कोनामो आयस्मा, कथञ्‍च पनायस्मन्तं सब्रह्मचारी जानन्ती’’ति? ‘‘पुण्णोति खो मे, आवुसो, नामं; मन्ताणिपुत्तोति च पन मं सब्रह्मचारी जानन्ती’’ति। ‘‘अच्छरियं, आवुसो, अब्भुतं, आवुसो! यथा तं सुतवता सावकेन सम्मदेव सत्थुसासनं आजानन्तेन, एवमेव आयस्मता पुण्णेन मन्ताणिपुत्तेन गम्भीरा गम्भीरपञ्हा अनुमस्स अनुमस्स ब्याकता। लाभा सब्रह्मचारीनं, सुलद्धलाभा सब्रह्मचारीनं, ये आयस्मन्तं पुण्णं मन्ताणिपुत्तं लभन्ति दस्सनाय, लभन्ति पयिरूपासनाय। चेलण्डुकेन चेपि सब्रह्मचारी आयस्मन्तं पुण्णं मन्ताणिपुत्तं मुद्धना परिहरन्ता लभेय्युं दस्सनाय, लभेय्युं पयिरूपासनाय, तेसम्पि लाभा तेसम्पि सुलद्धं, अम्हाकम्पि लाभा अम्हाकम्पि सुलद्धं, ये मयं आयस्मन्तं पुण्णं मन्ताणिपुत्तं लभाम दस्सनाय, लभाम पयिरूपासनाया’’ति।</p>
@@ -218,7 +218,7 @@ Chỉ đến lúc này Sāriputta mới hỏi tên; Puṇṇa đáp: tên là Pu
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn24/pli/ms" target="_blank" rel="noopener">mn24:16.1–16.9</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn24/vi/minh_chau" target="_blank" rel="noopener">mn24/vi/minh_chau</a>)</span>
 </div></div>
 
-Đến lượt Puṇṇa hỏi tên Sāriputta; nghe đáp "Upatissa, bạn đồng phạm hạnh gọi là Sāriputta", Puṇṇa giật mình: hóa ra bấy giờ mình đang luận bàn với bậc đệ tử được xem **ngang hàng với Đạo Sư** mà không hay — nếu biết, đã chẳng dám nói nhiều như thế.
+Đến lượt Puṇṇa hỏi tên Tôn giả Sāriputta; nghe đáp "Upatissa, bạn đồng phạm hạnh gọi là Sāriputta", Puṇṇa giật mình: hóa ra bấy giờ mình đang luận bàn với bậc đệ tử được xem **ngang hàng với Đạo Sư** mà không hay — nếu biết, đã chẳng dám nói nhiều như thế.
 
 <div class="kinh"><div class="kinh-head">Puṇṇa hỏi tên và kinh ngạc - MN24 17</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">एवं वुत्ते, आयस्मा पुण्णो मन्ताणिपुत्तो आयस्मन्तं सारिपुत्तं एतदवोच – ‘‘को नामो आयस्मा, कथञ्‍च पनायस्मन्तं सब्रह्मचारी जानन्ती’’ति? ‘‘उपतिस्सोति खो मे, आवुसो, नामं; सारिपुत्तोति च पन मं सब्रह्मचारी जानन्ती’’ति। ‘‘सत्थुकप्पेन वत किर, भो, सावकेन सद्धिं मन्तयमाना न जानिम्ह – ‘आयस्मा सारिपुत्तो’ति। सचे हि मयं जानेय्याम ‘आयस्मा सारिपुत्तो’ति, एत्तकम्पि नो नप्पटिभासेय्य। अच्छरियं, आवुसो, अब्भुतं, आवुसो! यथा तं सुतवता सावकेन सम्मदेव सत्थुसासनं आजानन्तेन, एवमेव आयस्मता सारिपुत्तेन गम्भीरा गम्भीरपञ्हा अनुमस्स अनुमस्स पुच्छिता। लाभा सब्रह्मचारीनं सुलद्धलाभा सब्रह्मचारीनं, ये आयस्मन्तं सारिपुत्तं लभन्ति दस्सनाय, लभन्ति पयिरूपासनाय। चेलण्डुकेन चेपि सब्रह्मचारी आयस्मन्तं सारिपुत्तं मुद्धना परिहरन्ता लभेय्युं दस्सनाय, लभेय्युं पयिरूपासनाय, तेसम्पि लाभा तेसम्पि सुलद्धं, अम्हाकम्पि लाभा अम्हाकम्पि सुलद्धं, ये मयं आयस्मन्तं सारिपुत्तं लभाम दस्सनाय, लभाम पयिरूपासनाया’’ति।</p>

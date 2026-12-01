@@ -13,7 +13,7 @@ faq:
   - { q: "Phẩm Phá nhất bác điều gì?", a: "Phái ngoài nói có (hữu), một (nhất) và cái bình là một. Luận chỉ ra nếu vậy thì chỗ nào có hữu cũng là bình, áo và mọi vật đều phải là bình, và bình phải thường như hữu." }
   - { q: "Phẩm Phá dị bác điều gì?", a: "Nếu hữu, nhất và bình khác nhau thì bình không phải có, không phải một; bình mất thì hữu và nhất không cần mất, như người này chết người kia không chết." }
   - { q: "Vì sao ví dụ luôn là cái bình?", a: "Cái bình và cục đất sét là ví dụ quen thuộc của các phái Ấn Độ khi bàn về nhân quả và thuộc tính. Bách luận giữ nguyên ví dụ của đối phương để chỉ ra chỗ mâu thuẫn ngay trong đó." }
-source: "CBETA, T30, no. 1569 (Đề-bà tạo, Bà-tẩu khai sĩ thích, Cưu-ma-la-thập dịch) – bản dịch của site"
+source: "CBETA, T30, no. 1569 (Đề-bà tạo, Bà-tẩu khai sĩ thích, Ngài Cưu-ma-la-thập dịch) – bản dịch của site"
 draft: false
 ---
 

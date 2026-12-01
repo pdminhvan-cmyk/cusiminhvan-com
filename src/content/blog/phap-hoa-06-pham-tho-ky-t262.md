@@ -1,7 +1,7 @@
 ---
 title: "Kinh Pháp Hoa phẩm 6: Phẩm Thọ Ký - Như người đói gặp cỗ vua (T262)"
 seoTitle: "Kinh Pháp Hoa phẩm 6 Thọ Ký - Như người đói gặp cỗ vua"
-description: "Phẩm Thọ Ký Kinh Pháp Hoa: Ca-diếp, Tu-bồ-đề, Ca-chiên-diên, Mục-kiền-liên được thọ ký, như người đói gặp cỗ vua mà chưa dám ăn."
+description: "Phẩm Thọ Ký Kinh Pháp Hoa: Ca-diếp, Tu-bồ-đề, Ca-chiên-diên, Tôn giả Mục-kiền-liên được thọ ký, như người đói gặp cỗ vua mà chưa dám ăn."
 pubDate: 2026-11-26T10:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "pháp hoa", "t262", "thọ ký", "ca-diếp", "tu-
 work: "Diệu Pháp Liên Hoa Kinh (妙法蓮華經) - phẩm 6"
 heroImage: "/images/posts/dai-thua-phap-hoa-06-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 6/28 - chữ Hán 授記品, nhãn Đại Thừa"
-source: "CBETA, T09, no. 262 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
+source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 ---
 
@@ -61,7 +61,7 @@ Tâm lý ấy rất thật: biết điều tốt mà chưa dám nhận, vì quen
 <span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 21a16-a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_003" target="_blank" rel="noopener">CBETA T0262, quyển 3</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-6-tho-ky/" target="_blank" rel="noopener">daithua.com</a>)</span>
 </div></div>
 
-Phật "biết tâm niệm" của các đệ tử rồi mới nói - lời thọ ký đáp đúng nhu cầu của người nghe. [Tu-bồ-đề](/tra-cuu/subhuti/), trong kinh Pāli là vị sống hạnh [vô tránh](/tra-cuu/vo-tranh/) bậc nhất ([MN 139](/blog/mn139-kinh-vo-tranh-phan-biet-aranavibhanga/)), ở đây được báo sẽ thành Phật hiệu Danh Tướng, thường ở giữa hư không vì chúng nói pháp. Tiếp theo, [Ca-chiên-diên](/tra-cuu/mahakaccana/) được thọ ký hiệu Diêm-phù-na-đề Kim Quang, và [Mục-kiền-liên](/tra-cuu/moggallana/) hiệu Đa-ma-la-bạt Chiên-đàn Hương, với cùng một khuôn mẫu.
+Phật "biết tâm niệm" của các đệ tử rồi mới nói - lời thọ ký đáp đúng nhu cầu của người nghe. [Tu-bồ-đề](/tra-cuu/subhuti/), trong kinh Pāli là vị sống hạnh [vô tránh](/tra-cuu/vo-tranh/) bậc nhất ([MN 139](/blog/mn139-kinh-vo-tranh-phan-biet-aranavibhanga/)), ở đây được báo sẽ thành Phật hiệu Danh Tướng, thường ở giữa hư không vì chúng nói pháp. Tiếp theo, [Ca-chiên-diên](/tra-cuu/mahakaccana/) được thọ ký hiệu Diêm-phù-na-đề Kim Quang, và [Tôn giả Mục-kiền-liên](/tra-cuu/moggallana/) hiệu Đa-ma-la-bạt Chiên-đàn Hương, với cùng một khuôn mẫu.
 
 ## Lời hứa với năm trăm đệ tử
 
@@ -87,7 +87,7 @@ Bài kệ kết mở ra hai phẩm sau: "nhân duyên đời trước" giữa Ph
 - [Ma-ha Ca-diếp](/tra-cuu/mahakassapa/)
 - [Tu-bồ-đề](/tra-cuu/subhuti/)
 - [Ca-chiên-diên](/tra-cuu/mahakaccana/)
-- [Mục-kiền-liên](/tra-cuu/moggallana/)
+- [Tôn giả Mục-kiền-liên](/tra-cuu/moggallana/)
 - [Năm triền cái](/tra-cuu/nam-trien-cai/)
 - [Đại Thừa](/tra-cuu/dai-thua/)
 

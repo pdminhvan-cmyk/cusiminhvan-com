@@ -36,7 +36,7 @@ Vua nghe theo, sai sứ đến bạch Phật, xin cử người đến hoàng cu
     <p class="viet">Như bông hoa tươi đẹp,<br/>Có sắc nhưng không hương.<br/>Cũng vậy, lời khéo nói,<br/>Không làm, không kết quả.<br/><br/>Như bông hoa tươi đẹp,<br/>Có sắc lại thêm hương;<br/>Cũng vậy, lời khéo nói,<br/>Có làm, có kết quả.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp44-59/pli/ms</a> (duyên khởi <span class="pali">Chattapāṇiupāsakavatthu</span>) ·
-      Việt: bản dịch Hòa thượng <a href="/tra-cuu/thich-minh-chau/">Thích Minh Châu</a> ·
+      Việt: bản dịch Hòa thượng <a href="/tra-cuu/thich-minh-chau/">HT. Thích Minh Châu</a> ·
       Hán: Pháp Cú kinh 法句經, phẩm Hoa Hương 華香品 (T04 no210, T 0563b05).
     </span>
   </div>

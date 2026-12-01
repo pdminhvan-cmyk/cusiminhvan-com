@@ -14,7 +14,7 @@ faq:
   - { q: "Bảy giai đoạn của cây ứng với gì?", a: "Lá úa là lúc nghĩ đến xuất gia, lá rụng là lúc cạo tóc xuất gia, lá mọc lại là Sơ thiền, kết mạng lưới là Nhị thiền, nụ như mỏ chim là Tam thiền, hoa như cái bát là Tứ thiền, hoa nở tròn trịa là lậu tận, thành A-la-hán." }
   - { q: "MA2 có kinh Trung Bộ tương đương không?", a: "Không. Theo SuttaCentral, MA2 tương đương AN7.69 (Pāricchattaka Sutta) trong Tăng Chi Bộ, EA39.2 và T28 (Viên sinh thụ kinh). Không có kinh Trung Bộ tương đương." }
   - { q: "Chữ Hán và bản Việt lấy từ đâu?", a: "Chữ Hán theo CBETA T26, quyển 1, trang 422a18-422c08. Bản Việt của Tuệ Sỹ trên SuttaCentral (ma2/vi/tue_sy). Bài chỉ trích từng đoạn." }
-source: "CBETA T26 (Trung A-hàm), quyển 1, tr. 422a18-422c08 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.69 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 1, tr. 422a18-422c08 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.69 (SuttaCentral)"
 draft: false
 ---
 
@@ -38,7 +38,7 @@ Kinh được thuyết tại nước [Xá-vệ](/tra-cuu/savatthi/), trong [rừ
 <p class="viet">Một thời Phật trú tại nước Xá-vệ, ở tại Thắng Lâm Lâm trong vườn Cấp Cô Độc.</p>
 <p class="viet">Bấy giờ Phật nói với các Tỳ-kheo:</p>
 <p class="viet">“Nếu lá cây Trú độ ở Tam Thập Tam Thiên úa vàng, lúc đó thiên chúng ở Tam thập thiên vui mừng hớn hở, cho rằng lá cây Trú độ chẳng bao lâu nữa sẽ rụng.</p>
-<span class="kinh-cite">MA 2 - T26 0422a19–a22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma2/vi/tue_sy" target="_blank" rel="noopener">ma2/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 2 - T26 0422a19–a22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma2/vi/tue_sy" target="_blank" rel="noopener">ma2/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ## Bảy chặng của cây Trú độ
@@ -59,7 +59,7 @@ Bản kinh lặp một khuôn cố định: cây ở chặng này, chư thiên v
 <p class="han">若晝度樹已盡敷開，光所照、色所映、香所熏，周百由延，是時，三十三天於中夏四月，以天五欲功德具足而自娛樂，是謂三十三天於晝度樹下集會娛樂也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược trú độ (đạc) thọ dĩ tận phu khai, quang sở chiếu, sắc sở ánh, hương sở huân, chu bách do-diên, thị thời, Tam Thập Tam Thiên ư trung (trúng) hạ tứ nguyệt, dĩ thiên ngũ dục công đức cụ túc nhi tự ngu lạc (nhạc, nhạo), thị vị Tam Thập Tam Thiên ư trú độ thọ hạ tập hội (cối) ngu lạc dã.</p>
 <p class="viet">Khi cây Trú độ nở hoa tròn trịa, nó chiếu ra ánh sáng, màu sắc và tỏa ra mùi thơm trong chu vi trăm do-tuần. Lúc bấy giờ vào tháng tư mùa hạ, các vị Tam Thập Tam Thiên vui đùa với năm món dục lạc cõi trời. Đó là Tam Thập Tam Thiên tập trung dưới cây Trú độ mà hưởng thọ sự hoan lạc.</p>
-<span class="kinh-cite">MA 2 - T26 0422b02–b06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma2/vi/tue_sy" target="_blank" rel="noopener">ma2/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 2 - T26 0422b02–b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma2/vi/tue_sy" target="_blank" rel="noopener">ma2/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ## Đường tu của Thánh đệ tử
@@ -73,7 +73,7 @@ Hai chặng đầu ứng với hai bước rời đời sống gia đình: lúc 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị nghĩa, thánh đệ tử diệc phục (phúc) nhĩ, tư (tai, tứ) niệm xuất gia, thị thời thánh đệ tử danh vi (vy, vị) diệp hoàng, do Tam Thập Tam Thiên trú độ (đạc) thọ diệp nuy (uy, uỷ) hoàng dã. Phục thứ, thánh đệ tử thế trừ tu phát, trước (trứ) ca-sa y, chí tín, xả gia, vô gia, học đạo, thị thời thánh đệ tử danh vi diệp lạc, do Tam Thập Tam Thiên trú độ thọ diệp lạc dã.</p>
 <p class="viet">“Theo ý nghĩa như thế, vị Thánh đệ tử cũng vậy. Khi suy nghĩ đến việc xuất gia, lúc đó vị Thánh đệ tử như là chiếc lá úa vàng, cũng giống như lá cây Trú độ ở cõi Tam Thập Tam Thiên vàng úa.</p>
 <p class="viet">“Lại nữa, khi vị Thánh đệ tử cạo bỏ râu tóc, mặc áo ca-sa, với chí tín, từ bỏ gia đình, sống không gia đình, học đạo; lúc đó vị Thánh đệ tử được gọi là lá rụng, như lá cây Trú độ ở Tam Thập Tam Thiên rụng xuống.</p>
-<span class="kinh-cite">MA 2 - T26 0422b06–b11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma2/vi/tue_sy" target="_blank" rel="noopener">ma2/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 2 - T26 0422b06–b11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma2/vi/tue_sy" target="_blank" rel="noopener">ma2/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ### Bốn thiền
@@ -84,7 +84,7 @@ Bốn chặng giữa ứng với bốn thiền. Bản kinh dùng cùng một cô
 <p class="han">復次，聖弟子離欲、離惡不善之法，有覺、有觀，離生喜樂，得初禪成就遊，是時，聖弟子名葉還生，猶三十三天晝度樹葉還生也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục (phúc) thứ, thánh đệ tử ly dục, ly ác (ố, ô) bất thiện chi pháp, hữu giác (giáo), hữu quán (quan), ly sinh hỷ lạc (nhạc, nhạo), đắc sơ thiền thành tựu du, thị thời, thánh đệ tử danh diệp hoàn sinh, do Tam Thập Tam Thiên trú độ (đạc) thọ diệp hoàn sinh dã.</p>
 <p class="viet">“Lại nữa, khi vị Thánh đệ tử ly dục, ly pháp ác bất thiện, có tầm có tứ, có hỷ và lạc phát sinh do viễn ly, thành tựu và an trụ Sơ thiền; lúc đó vị Thánh đệ tử được gọi là sanh trở lại như lá cây ở Tam Thập Tam Thiên sanh trở lại.</p>
-<span class="kinh-cite">MA 2 - T26 0422b11–b14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma2/vi/tue_sy" target="_blank" rel="noopener">ma2/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 2 - T26 0422b11–b14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma2/vi/tue_sy" target="_blank" rel="noopener">ma2/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 | Chặng của cây | Chặng của người tu (MA2) |
@@ -106,7 +106,7 @@ Chặng cuối là lậu tận. Như chư thiên tụ họp dưới cây Trú đ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục (phúc) thứ, thánh đệ tử chư lậu dĩ tận, tâm giải (giới, giái) thoát, tuệ giải thoát, ư hiện pháp trung (trúng) tự tri tự giác (giáo), tự tác chứng thành tựu du, sinh dĩ tận, phạm hạnh (hành, hàng, hạng) dĩ lập, sở tác dĩ biện, bất cánh (canh) thọ hữu, tri như chân, thị thời, thánh đệ tử danh tận phu khai, do Tam Thập Tam Thiên trú độ (đạc) thọ tận phu khai dã. Bỉ vi (vy, vị) lậu tận A-la-ha Tỳ-kheo, Tam Thập Tam Thiên tập tại Thiện Pháp chính điện, tư ta xưng (xứng) thán: ‘Mỗ tôn đệ tử ư mỗ thôn ấp thế trừ tu phát, trước (trứ) ca-sa y, chí tín, xả gia, vô gia, học đạo, chư lậu dĩ tận, tâm giải thoát, tuệ giải thoát, ư hiện pháp trung tự tri tự giác, tự tác chứng thành tựu du, sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh thọ hữu, tri như chân. ’thị vị lậu tận A-la-ha cộng tập hội (cối) dã, như Tam Thập Tam Thiên trú độ thọ hạ cộng tập hội dã. ”</p>
 <p class="viet">“Lại nữa, khi Thánh đệ tử các lậu đã được diệt tận, tâm giải thoát, tuệ giải thoát, ngay trong đời hiện tại này mà tự tri, tự giác, tự tác chứng, thành tựu an trụ; vị ấy biết một cách như thật rằng ‘Sanh đã hết, phạm hạnh đã vững, điều cần làm đã xong, không còn tái sanh nữa ’. Lúc đó vị Thánh đệ tử được gọi là hoa nở tròn trịa, cũng giống như cây Trú độ ở Tam Thập Tam Thiên nở hoa tròn trịa.</p>
 <p class="viet">Đó là vị Tỳ-kheo lậu tận A-la-hán được Tam Thập Tam Thiên tập hội tại chánh điện Thiện pháp hỏi han khen ngợi rằng: ‘Vị Thánh đệ tử tôn quý đó, ở tại thôn ấp kia, đã cạo bỏ râu tóc, mặc áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, học đạo, các lậu đã hết, tâm giải thoát, tuệ giải thoát, ngay trong đời hiện tại này tự tri, tự giác, tự tác chứng, thành tựu an trụ, biết một cách như thật rằng, sự sanh đã hết, phạm hạnh đã vững, điều cần làm đã làm xong, không còn tái sanh nữa’. Đó là sự tập hội của các A-la-hán lậu tận, như chư thiên Tam Thập Tam Thiên cùng tập hội dưới cây Trú độ vậy”.</p>
-<span class="kinh-cite">MA 2 - T26 0422b23–c06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma2/vi/tue_sy" target="_blank" rel="noopener">ma2/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 2 - T26 0422b23–c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma2/vi/tue_sy" target="_blank" rel="noopener">ma2/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ## Kết kinh
@@ -115,7 +115,7 @@ Chặng cuối là lậu tận. Như chư thiên tụ họp dưới cây Trú đ
 <p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>
 <p class="viet">Phật thuyết như vậy, các vị Tỳ-kheo sau khi nghe những điều Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 2 - T26 0422c06–c07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma2/vi/tue_sy" target="_blank" rel="noopener">ma2/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 2 - T26 0422c06–c07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma2/vi/tue_sy" target="_blank" rel="noopener">ma2/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ## Giải thích
@@ -147,7 +147,7 @@ Chặng cuối là lậu tận. Như chư thiên tụ họp dưới cây Trú đ
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Địa danh:** [Xá-vệ](/tra-cuu/savatthi/) · [Rừng Thắng Lâm / Kỳ Viên](/tra-cuu/ky-vien/) · [Cõi trời Ba Mươi Ba](/tra-cuu/tavatimsa/)
 - **Thuật ngữ:** [Xuất gia](/tra-cuu/xuat-gia/) · [Bốn thiền](/tra-cuu/tu-thien/) · [A-la-hán](/tra-cuu/a-la-han/) · [Lậu hoặc](/tra-cuu/lau-hoac/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-2=Mở đầu và chặng lá úa, ¶3-8=Bảy chặng của cây (danh sách), ¶9=Cây nở hoa tròn trịa, ¶10-11=Nghĩ đến xuất gia và xuất gia, ¶12=Bốn thiền (Sơ thiền trích), ¶13-15=Bốn thiền (bảng), ¶16-17=Hoa nở tròn trịa: lậu tận, ¶18=Kết kinh -->
@@ -157,7 +157,7 @@ Chặng cuối là lậu tận. Như chư thiên tụ họp dưới cây Trú đ
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 1, kinh số 2, tr. 422a18-422c08: [CBETA T0026_001](https://cbetaonline.dila.edu.tw/zh/T0026_001)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma2/vi/tue_sy](https://suttacentral.net/ma2/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma2/vi/tue_sy](https://suttacentral.net/ma2/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma2](https://suttacentral.net/ma2)
 - Pāḷi tương đương: AN7.69, [suttacentral.net/an7.69](https://suttacentral.net/an7.69)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

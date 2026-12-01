@@ -13,7 +13,7 @@ faq:
   - { q: "Mười chân thật trong Biện trung biên luận là gì?", a: "Căn bản, tướng, không điên đảo, nhân quả, thô tế, cực thành, cảnh sở hành của trí tịnh, nhiếp thọ, sai biệt và thiện xảo. Luận nói mười thứ này lập ra để trừ mười loại ngã kiến." }
   - { q: "Ba tự tánh là chân thật theo nghĩa nào?", a: "Biến kế sở chấp thường không có; y tha khởi có mà không thật; viên thành thật vừa có vừa không. Mỗi tánh được nhận là chân thật theo đúng cách nó là, nên gọi là căn bản chân thật." }
   - { q: "Tướng chân thật được hiểu thế nào?", a: "Là khi biết đúng về ba tự tánh thì các kiến chấp tăng ích và tổn giảm đối với pháp, người, năng thủ, sở thủ, có và không đều không còn khởi lên." }
-source: "CBETA, T31, no. 1600 (Thế Thân tạo, Huyền Trang dịch) - bản dịch của site; tụng Phạn GRETIL"
+source: "CBETA, T31, no. 1600 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) - bản dịch của site; tụng Phạn GRETIL"
 draft: false
 ---
 
@@ -34,7 +34,7 @@ Phần Việt là bản dịch của site. Đây là bài 3/4. Ba tự tánh cũ
 <span class="kinh-cite">Hán: CBETA, T31n1600, q.2, p.468c07-c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T1600_002" target="_blank" rel="noopener">CBETA T1600_002</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Tụng Phạn 3.1-3.2 bắt đầu bằng *"mūlalakṣaṇatattvamaviparyāsalakṣaṇam"* và kết bằng *"kauśalyatattvaṃ daśadhā ātmadṛṣṭivipakṣataḥ"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_maitreya-madhyAntavibhAgakArikA.htm" target="_blank" rel="noopener">GRETIL, Madhyāntavibhāgakārikā</a>): chân thật thiện xảo mười thứ, là đối trị ngã kiến. *Tattva* là chữ Huyền Trang dịch là chân thật.
+Tụng Phạn 3.1-3.2 bắt đầu bằng *"mūlalakṣaṇatattvamaviparyāsalakṣaṇam"* và kết bằng *"kauśalyatattvaṃ daśadhā ātmadṛṣṭivipakṣataḥ"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_maitreya-madhyAntavibhAgakArikA.htm" target="_blank" rel="noopener">GRETIL, Madhyāntavibhāgakārikā</a>): chân thật thiện xảo mười thứ, là đối trị ngã kiến. *Tattva* là chữ Ngài Huyền Trang dịch là chân thật.
 
 ## Ba tự tánh là căn bản chân thật
 
@@ -56,7 +56,7 @@ Tụng Phạn 3.3: *"svabhāvastrividho 'sacca nityaṃ saccāpyatattvataḥ / s
 <span class="kinh-cite">Hán: CBETA, T31n1600, q.2, p.469a01-a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T1600_002" target="_blank" rel="noopener">CBETA T1600_002</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Số thủ thú là một cách Huyền Trang dịch chữ pudgala (người, chủ thể luân hồi), cũng phiên là bổ-đặc-già-la. Hai chiều tăng ích (thêm vào cái không có) và tổn giảm (phủ nhận cái có) là cách luận hiểu hai biên mà tên luận nhắc tới.
+Số thủ thú là một cách Ngài Huyền Trang dịch chữ pudgala (người, chủ thể luân hồi), cũng phiên là bổ-đặc-già-la. Hai chiều tăng ích (thêm vào cái không có) và tổn giảm (phủ nhận cái có) là cách luận hiểu hai biên mà tên luận nhắc tới.
 
 ## Các chân thật còn lại (tóm lược)
 

@@ -14,7 +14,7 @@ faq:
   - { q: "Đại sư Thiện Nhãn trong kinh là ai?", a: "Thiện Nhãn là một bậc thầy ngoại đạo thời xưa, đã lìa dục, có thần túc, dạy đệ tử pháp sinh lên Phạm thiên. Đức Phật cho biết đó chính là Ngài trong tiền kiếp, và lời dạy khi ấy chưa rốt ráo, chưa thoát khổ." }
   - { q: "MA8 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA8 tương đương AN7.66 (Sattasūriya Sutta) trong Tăng Chi Bộ, cùng EA40.1 và T30. Không có kinh Trung Bộ tương đương." }
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ đăng trên SuttaCentral (ma8/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 2. Bài chỉ trích từng đoạn, có ghi trang." }
-source: "CBETA T26 (Trung A-hàm), quyển 2, kinh số 8 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.66 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 2, kinh số 8 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.66 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm kế tiếp, phẩm Nghiệp tương ứng: [MA11 - Kinh Diêm Dụ](/blo
 
 Kinh dựng trên một điệp khúc lặp sau mỗi cảnh: <span class="han">一切行無常，不久住法、速變易法、不可猗法</span> <span class="hanviet-inline">(nhất thiết hành (hạnh, hàng, hạng) vô thường, bất cửu trụ pháp, tốc biến dịch (dị) pháp, bất khả y pháp)</span>. Bảy cảnh đi từ nhỏ đến lớn, từ cây cỏ đến cả thế giới, đúng với con số bảy của phẩm. Cuối kinh, bản Hán ghi <span class="han">七日經第八竟</span> <span class="hanviet-inline">(thất nhật kinh đệ bát cánh)</span>, kèm số chữ một nghìn bảy trăm lẻ một.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 <div class="kinh"><div class="kinh-head">Mở đầu và lời tuyên bố vô thường - MA 8 ¶1-3</div><div class="kinh-body">
 <p class="han">我聞如是：</p>
@@ -45,7 +45,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">Một thời Đức Phật trú tại tại nước Tì-xá-li, trong rừng cây Nại thị.</p>
 <p class="viet">Bấy giờ Thế Tôn bảo các Tỳ-kheo rằng:</p>
 <p class="viet">“Tất cả các hành đều vô thường, là pháp không tồn tại lâu dài, pháp chóng đổi thay, pháp không thể nương tựa. Các hành như vậy không nên tham đắm mà phải ghê sợ nhờm tởm, nên tìm sự xả ly, nên tìm giải thoát. Vì sao thế?</p>
-<span class="kinh-cite">MA 8 - T26 0428c08–c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma8/vi/tue_sy" target="_blank" rel="noopener">ma8/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
+<span class="kinh-cite">MA 8 - T26 0428c08–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma8/vi/tue_sy" target="_blank" rel="noopener">ma8/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
 </div></div>
 
 ## Bảy cảnh tan hoại
@@ -68,7 +68,7 @@ Như vậy chỉ có sáu lần mặt trời tăng thêm; cảnh đầu tiên l�
 <p class="han">「復次，有時七日出世，七日出時，一切大地須彌山王洞燃俱熾，合為一㷿；如是七日出時，一切大地須彌山王洞燃俱熾，合為一㷿，風吹火㷿，乃至梵天。是時，晃昱諸天始生天者，不諳世間成敗，不見世間成敗，不知世間成敗，見大火已，皆恐怖毛竪而作是念：『火不來至此耶？火不來至此耶？』前生諸天諳世間成敗，見世間成敗，知世間成敗，見大火已，慰勞諸天曰：『莫得恐怖，火法齊彼，終不至此。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục (phúc) thứ, hữu thời thất nhật xuất thế, thất nhật xuất thời, nhất thiết đại địa Tu-di sơn vương (vượng) động nhiên câu sí, hợp vi (vy, vị) nhất (chưa rõ âm Hán Việt); như thị thất nhật xuất thời, nhất thiết đại địa Tu-di sơn vương động nhiên câu sí, hợp vi nhất (chưa rõ âm Hán Việt), phong xuy hỏa (chưa rõ âm Hán Việt), nãi chí Phạm thiên. Thị thời, Hoảng Dục chư thiên thủy sinh thiên giả, bất am thế gian thành bại, bất kiến (hiện) thế gian thành bại, bất tri thế gian thành bại, kiến đại hỏa dĩ, giai khủng bố mao thụ nhi tác thị niệm: ‘Hỏa bất lai chí thử da? Hỏa bất lai chí thử da? ’tiền sinh chư thiên am thế gian thành bại, kiến thế gian thành bại, tri thế gian thành bại, kiến đại hỏa dĩ, úy lao chư thiên viết: ‘Mạc đắc khủng bố, hỏa pháp tề bỉ, chung bất chí thử. ’</p>
 <p class="viet">“Lại nữa, có lúc bảy mặt trời xuất hiện. Khi bảy mặt trời xuất hiện, tất cả đại địa, núi chúa Tu-di thảy đều phụt cháy bừng bừng, tạo thành một ngọn lửa rực rỡ. Như vậy, khi bảy mặt trời cùng xuất hiện, thì tất cả đại địa và núi chúa Tu-di thảy đều phụt cháy bừng bừng tạo thành một ngọn lửa. Gió thổi ngọn lửa ấy vươn cho đến trời Phạm thiên. Lúc đó, các vị trời Hoảng Dục vừa mới sanh lên cõi này, không rõ thành bại của thế gian. Vì không biết sự thành bại của thế gian, khi thấy ngọn lửa vĩ đại, thảy đều sợ hãi dựng lông mà suy nghĩ như thế này: ‘Lửa không đến đây được chăng? Lửa không đến đây được chăng?’ Các vị trời sinh trước đều biết rõ sự thành bại của thế gian, đều đã thấy việc thành bại của thế gian. Do biết sự thành bại của thế gian, khi thấy ngọn lửa vĩ đại, liền an ủi các vị trời kia rằng: ‘Chớ nên sợ hãi. Lửa cháy chỉ ngang đó, không thể lên đến đây được’.</p>
-<span class="kinh-cite">MA 8 - T26 0429a19–a28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma8/vi/tue_sy" target="_blank" rel="noopener">ma8/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
+<span class="kinh-cite">MA 8 - T26 0429a19–a28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma8/vi/tue_sy" target="_blank" rel="noopener">ma8/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
 </div></div>
 
 Chư thiên mới sinh lên cõi Hoảng Dục chưa từng thấy thế giới thành hoại nên sợ hãi; chư thiên sinh trước đã biết nên trấn an. Ngọn lửa lên đến Phạm thiên nhưng không lên tới cõi ấy.
@@ -81,7 +81,7 @@ Sau bảy cảnh, Đức Phật hỏi ai có thể tin rằng núi Tu-di sẽ s�
 <p class="han">「諸比丘！於意云何？昔善眼大師為外道仙人之所師宗，捨離欲愛，得如意足者，汝謂異人耶？莫作斯念，當知即是我也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư Tỳ-kheo! Ư ý vân hà? Tích Thiện Nhãn đại sư vi (vy, vị) ngoại đạo tiên nhân chi sở sư tông, xả ly dục ái, đắc như ý túc giả, nhữ vị dị nhân da? Mạc tác tư niệm, đương (đáng) tri tức thị ngã dã.</p>
 <p class="viet">“Này các Tỳ-kheo, các ngươi nghĩ sao? Xưa kia đại sư Thiện Nhãn được hàng Tiên nhân ngoại đạo tôn kính là bậc thầy, xả ly dục ái, chứng như ý túc, các ngươi cho là người nào khác chăng? Chớ nghĩ như vậy. Nên biết, đó là Ta vậy.</p>
-<span class="kinh-cite">MA 8 - T26 0429b26–b29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma8/vi/tue_sy" target="_blank" rel="noopener">ma8/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
+<span class="kinh-cite">MA 8 - T26 0429b26–b29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma8/vi/tue_sy" target="_blank" rel="noopener">ma8/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
 </div></div>
 
 ## Kết kinh
@@ -91,7 +91,7 @@ Sau bảy cảnh, Đức Phật hỏi ai có thể tin rằng núi Tu-di sẽ s�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tỳ-kheo! Ngã kim xuất thế, Như Lai, vô sở trước (trứ), đẳng chính giác (giáo), minh hành (hạnh, hàng, hạng) thành vi (vy, vị), thiện thệ, thế gian giải (giới, giái), vô thượng sĩ, đạo pháp ngự, thiên nhân sư, hiệu Phật, chúng hựu; ngã kim tự nhiêu ích, diệc nhiêu ích tha, nhiêu ích đa nhân, mẫn thương thế gian, vị thiên, vị nhân cầu nghĩa cập nhiêu ích, cầu an ổn khoái lạc (nhạc, nhạo); ngã kim thuyết (duyệt, thuế) pháp đắc chí cứu cánh, cứu cánh bạch tịnh, cứu cánh phạm hạnh; cứu cánh phạm hạnh ngật, ngã kim dĩ ly sinh, lão, bệnh, tử, đề khốc, ưu thích, ngã kim dĩ đắc thoát nhất thiết khổ. ”</p>
 <p class="viet">“Này các Tỳ-kheo, Ta nay xuất hiện ở đời, là Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Minh Hành Túc, Thiên Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, gọi là Phật Thế Tôn.</p>
 <p class="viet">“Ta nay đã làm lợi ích cho chính mình, cũng làm lợi ích cho kẻ khác, làm lợi cho mọi người, cảm thương thế gian, mong cầu nghĩa lợi lợi và thiện ích, mong cầu sự an ổn khoái lạc cho trời và người. Nay Ta thuyết pháp đã đạt được chỗ rốt ráo, rốt ráo bạch tịnh, rốt ráo phạm hạnh. Do rốt ráo phạm hạnh, Ta nay đã lìa khỏi sanh, lão, bệnh, tử, khóc than, buồn rầu. Nay Ta đã được giải thoát mọi khổ não”.</p>
-<span class="kinh-cite">MA 8 - T26 0429c19–c26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma8/vi/tue_sy" target="_blank" rel="noopener">ma8/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
+<span class="kinh-cite">MA 8 - T26 0429c19–c26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma8/vi/tue_sy" target="_blank" rel="noopener">ma8/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
 </div></div>
 
 ## Giải thích
@@ -122,7 +122,7 @@ Sau bảy cảnh, Đức Phật hỏi ai có thể tin rằng núi Tu-di sẽ s�
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Địa danh:** [Tì-xá-li (Vesālī)](/tra-cuu/vesali/)
 - **Thuật ngữ:** [Vô thường](/tra-cuu/vo-thuong/) · [Hành](/tra-cuu/hanh-sankhara/) · [Kiếp](/tra-cuu/kiep/) · [Phạm thiên](/tra-cuu/pham-thien/) · [Tứ vô lượng tâm](/tra-cuu/tu-vo-luong-tam/) · [Từ](/tra-cuu/tu-metta/) · [Mười hiệu Như Lai](/tra-cuu/nhu-lai-thap-hieu/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-3=Mở đầu và tuyên bố vô thường (trích), ¶4-8=không mưa đến sáu mặt trời (bảng), ¶9-10=bảy mặt trời (trích ¶9, tóm ¶10), ¶11=ai tin được (tóm), ¶12-14=chuyện Thiện Nhãn (tóm), ¶15-16=Thiện Nhãn là Ta (trích ¶15), ¶17-18=giáo pháp nay (trích), ¶19=kết -->
@@ -132,7 +132,7 @@ Sau bảy cảnh, Đức Phật hỏi ai có thể tin rằng núi Tu-di sẽ s�
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 2, kinh số 8: [CBETA T0026_002](https://cbetaonline.dila.edu.tw/zh/T0026_002)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma8/vi/tue_sy](https://suttacentral.net/ma8/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma8/vi/tue_sy](https://suttacentral.net/ma8/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma8](https://suttacentral.net/ma8)
 - Pāḷi tương đương: AN7.66, [suttacentral.net/an7.66](https://suttacentral.net/an7.66)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

@@ -300,7 +300,7 @@ Theo danh mục tương đương của SuttaCentral (API parallels, tra ngày 18
 
 <img src="/images/posts/mn89-doi-chieu-v1.webp" alt="So sánh MN89 và MA213: nơi chốn, khoảng cách, vật vua trao, cách đảnh lễ, công thức suy luận, các điều riêng của mỗi bản, phần kết có A-nan triệu tập chư Tăng" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
-| Điểm | MN89 (Pāḷi) | MA213 (Hán, Tuệ Sỹ dịch) |
+| Điểm | MN89 (Pāḷi) | MA213 (Hán, HT. Thích Tuệ Sỹ dịch) |
 |---|---|---|
 | Nơi Phật trú | Medāḷupa, thị trấn của dòng Sakya | <span class="han">彌婁離</span> Di-lũ-ly, đô ấp của Thích gia |
 | Người đi cùng | Dīgha Kārāyana | <span class="han">長作</span> Trường Tác |
@@ -322,11 +322,11 @@ Theo danh mục tương đương của SuttaCentral (API parallels, tra ngày 18
 | Điều cuối | cùng Sát-đế-lị, Kosala, 80 tuổi | thêm "con là Quốc vương, Thế Tôn là Pháp vương"; nguyện trọn đời cung kính |
 | Kết | Phật nói ngay với chư tỳ-kheo | A-nan cầm phất đứng hầu, được sai tập họp tỳ-kheo rừng Di-lũ-ly về giảng đường; thêm "dẫn đến trí tuệ, giác ngộ, Niết-bàn" |
 
-Phần cốt lõi giống nhau: một vị vua tám mươi tuổi, cởi bỏ dấu hiệu vương quyền để vào gặp Phật, trình bày niềm tin bằng những điều thấy tận mắt nơi Tăng, và Đức Phật dặn chư Tăng thọ trì những lời ấy. Khác nhau ở cách sắp và nội dung từng điều: theo bảng so sánh của Anālayo, điều "hòa hợp như sữa với nước" và hai hạng Sát-đế-lị, gia chủ của MN89 không có trong MA213, còn MA213 có thêm điều "tỳ-kheo hoàn tục không nói xấu" (vol. 1, p. 513–514, bảng 9.6). Anālayo cũng nhận xét điều này của MA213 không ăn khớp lắm với điều "tỳ-kheo không hoàn tục" đứng ngay sau đó (p. 514). Riêng phần kết, MA213 có thêm [A-nan](/tra-cuu/ananda/) cầm phất đứng hầu Phật và được sai triệu tập chư Tăng; MN89 không nhắc đến A-nan.
+Phần cốt lõi giống nhau: một vị vua tám mươi tuổi, cởi bỏ dấu hiệu vương quyền để vào gặp Phật, trình bày niềm tin bằng những điều thấy tận mắt nơi Tăng, và Đức Phật dặn chư Tăng thọ trì những lời ấy. Khác nhau ở cách sắp và nội dung từng điều: theo bảng so sánh của Anālayo, điều "hòa hợp như sữa với nước" và hai hạng Sát-đế-lị, gia chủ của MN89 không có trong MA213, còn MA213 có thêm điều "tỳ-kheo hoàn tục không nói xấu" (vol. 1, p. 513–514, bảng 9.6). Anālayo cũng nhận xét điều này của MA213 không ăn khớp lắm với điều "tỳ-kheo không hoàn tục" đứng ngay sau đó (p. 514). Riêng phần kết, MA213 có thêm [Tôn giả A-nan](/tra-cuu/ananda/) cầm phất đứng hầu Phật và được sai triệu tập chư Tăng; MN89 không nhắc đến Tôn giả A-nan.
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Vua Pasenadi](/tra-cuu/pasenadi/) · [Đức Phật](/tra-cuu/duc-phat/) · [A-nan](/tra-cuu/ananda/)
+- **Nhân vật:** [Vua Pasenadi](/tra-cuu/pasenadi/) · [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả A-nan](/tra-cuu/ananda/)
 - **Thuật ngữ:** [Tăng-già](/tra-cuu/tang-gia/) · [Hòa hợp](/tra-cuu/hoa-hop/) · [A-la-hán](/tra-cuu/a-la-han/) · [Tam Bảo](/tra-cuu/tam-bao/)
 - **Dịch giả:** [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/) · [HT. Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 
@@ -339,8 +339,8 @@ Phần cốt lõi giống nhau: một vị vua tám mươi tuổi, cởi bỏ d�
 - Bản Anh — Bhikkhu Sujato, *Shrines to the Teaching*: [mn89/en/sujato — SuttaCentral](https://suttacentral.net/mn89/en/sujato)
 - Danh mục kinh tương đương: [MN 89 — SuttaCentral](https://suttacentral.net/mn89) (API parallels, tra ngày 18/10/2026)
 - Bài song tạng trên site: [MA213 — Kinh Pháp Trang Nghiêm (Trung A-hàm 213)](/blog/ma213-kinh-phap-trang-nghiem/)
-- Hán tạng tương đương — Trung A-hàm 213, *Kinh Pháp Trang Nghiêm*: [ma213/lzh/taisho — SuttaCentral](https://suttacentral.net/ma213/lzh/taisho) · bản Việt Tuệ Sỹ: [ma213/vi/tue_sy — SuttaCentral](https://suttacentral.net/ma213/vi/tue_sy)
-- Tuệ Sỹ (dịch, chú), *Kinh Trung A-hàm*, tập III, tr. 905 (chú thích 5), tr. 906 (chú thích 9), tr. 911 (chú thích 14).
+- Hán tạng tương đương — Trung A-hàm 213, *Kinh Pháp Trang Nghiêm*: [ma213/lzh/taisho — SuttaCentral](https://suttacentral.net/ma213/lzh/taisho) · bản Việt HT. Thích Tuệ Sỹ: [ma213/vi/tue_sy — SuttaCentral](https://suttacentral.net/ma213/vi/tue_sy)
+- HT. Thích Tuệ Sỹ (dịch, chú), *Kinh Trung A-hàm*, tập III, tr. 905 (chú thích 5), tr. 906 (chú thích 9), tr. 911 (chú thích 14).
 - Anālayo, *A Comparative Study of the Majjhima-nikāya*, vol. 1, p. 510–519 (Dharma Drum, 2011) — tham khảo đối chiếu.
 - Chú giải: <span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī*, Dhammacetiyasuttavaṇṇanā — Pāḷi bản VRI Chaṭṭha Saṅgāyana, Ps (PTS) III 348–355; bản Việt: [Chú giải Trung Bộ Kinh (bản Thái-Việt), sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/chu-giai-trung-bo-kinh-chu-giai-thai-viet), mục "Giải thích Kinh Pháp Trang Nghiêm" (bản web không có số trang).
 - [Chú Giải Trung Bộ Kinh, bản Việt (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bản PDF chỉ gồm MN1–50; phần MN89 dùng bản Thái-Việt ở dòng trên.

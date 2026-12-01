@@ -14,7 +14,7 @@ faq:
   - { q: "Định viễn ly trong kinh là gì?", a: "Thánh đệ tử lìa mười điều ác, tự thấy mình đã lìa, sinh hân hoan, hỷ, thân an, lạc, được nhất tâm; rồi trải tâm từ, bi, hỷ, xả khắp mọi phương. Với các thuyết trái nhau, vị ấy không cho là đúng, không cho là sai, và được tâm yên lặng bên trong." }
   - { q: "MA20 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA20 tương đương đầy đủ với SN42.13 (Pāṭaliya Sutta) trong Tương Ưng Bộ. Không có kinh Trung Bộ tương đương. Bản Pāḷi gọi phép định này là dhammasamādhi." }
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma20/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 4. Bài chỉ trích từng đoạn, có ghi trang." }
-source: "CBETA T26 (Trung A-hàm), quyển 4, kinh số 20 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu SN42.13 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 4, kinh số 20 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu SN42.13 (SuttaCentral)"
 draft: false
 ---
 
@@ -34,7 +34,7 @@ Phẩm kế tiếp, phẩm Xá-lê-tử tương ứng: [MA21 - Kinh Đẳng Tâm
 
 Đức Phật ở nước Câu-lệ-sấu, trong rừng Thi-nhiếp-hòa phía Bắc Bắc thôn. Ba-la-lao Già-di-ni đến hỏi: người ta nói Sa-môn Cù-đàm biết huyễn thuật nên là kẻ huyễn, nói vậy có đúng không? Đức Phật đáp nói vậy là đúng, nhưng thêm <span class="han">我知彼幻，我自非幻</span> <span class="hanviet-inline">(ngã tri bỉ huyễn, ngã tự phi huyễn)</span>. Ba-la-lao không chịu: đã biết huyễn thì là kẻ huyễn.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Biết mà không làm
 
@@ -45,7 +45,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như Lai hà dĩ bất đắc tri huyễn nhi tự phi huyễn? Sở dĩ giả hà? Ngã tri huyễn, tri huyễn nhân, tri huyễn báo, tri đoạn huyễn. Già di ni! Ngã diệc tri sát sinh, tri sát sinh nhân, tri sát sinh báo, tri đoạn sát sinh. Già di ni! Ngã tri bất dữ thủ, tri bất dữ thủ nhân, tri bất dữ thủ báo, tri đoạn bất dữ thủ. Già di ni! Ngã tri vọng ngôn, tri vọng ngôn nhân, tri vọng ngôn báo, tri đoạn vọng ngôn. Già di ni! Ngã như thị tri, như thị kiến (hiện). Nhược hữu tác thị thuyết (duyệt, thuế), Sa-môn Cù-đàm tri huyễn tức thị huyễn giả, bỉ vị đoạn thử ngữ, văn bỉ tâm, bỉ dục, bỉ nguyện, bỉ văn, bỉ niệm, bỉ quán (quan), như khuất thân tý khoảnh, mạng chung sinh địa ngục trung (trúng). ”</p>
 <p class="viet">Vậy thì vì sao không thể rằng Như Lai biết huyễn thuật, trong khi chính mình không phải là nhà huyễn thuật. Vì sao thế? Ta biết huyễn thuật, biết người huyễn thuật, biết quả báo của huyễn thuật, biết đoạn trừ huyễn thuật.</p>
 <p class="viet">“Này Già-di-ni, Ta cũng biết sát sanh, biết người sát sanh, biết sự đoạn trừ sát sanh. Này Già-di-ni, Ta biết việc lấy của không cho, biết người lấy của không cho, biết quả báo việc lấy của không cho, biết sự đoạn trừ việc lấy của không cho. Này Già-di-ni, Ta biết việc nói dối, biết người nói dối, biết quả báo việc nói dối, biết đoạn trừ sự nói dối. Này Già-di-ni, Ta biết như vậy, thấy như vậy. Ai nói như vầy: ‘Sa-môn Cù-đàm biết huyễn thuật tức là nhà huyễn thuật’, nếu người ấy chưa đoạn trừ lời nói này, mà nghe tâm ấy, dục ấy, nguyện ấy, văn ấy, niệm ấy, quán ấy, thì trong khoảnh khắc như co duỗi cánh tay, mạng chung sanh vào địa ngục</p>
-<span class="kinh-cite">MA 20 - T26 0445c16–c25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
+<span class="kinh-cite">MA 20 - T26 0445c16–c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
 </div></div>
 
 Ba-la-lao sợ hãi, xin sám hối. Đức Phật nhận và nói người biết lỗi, phát lộ, giữ không tái phạm thì <span class="han">長養聖法</span> <span class="hanviet-inline">(trưởng (trường, trướng) dưỡng (dượng, dường) thánh pháp)</span>.
@@ -70,7 +70,7 @@ Ba-la-lao kể ông dựng nhà lớn ở Bắc thôn cho các Sa-môn nghỉ. C
 <p class="han">伽彌尼！有法之定，名曰遠離，汝因此定，可得正念，可得一心。如是，汝於現法便斷疑惑，而得昇進。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Già di ni! Hữu pháp chi định, danh viết viễn ly, nhữ nhân thử định, khả đắc chính niệm, khả đắc nhất tâm. Như thị, nhữ ư hiện pháp tiện đoạn nghi hoặc, nhi đắc thăng tiến. ”</p>
 <p class="viet">Này Già-di-ni, có một pháp định được gọi là “Viễn ly”. Ông nhờ định ấy sẽ có thể được chánh niệm, có thể đạt tới nhất tâm; như vậy, ở trong đời hiện tại ông sẽ đoạn trừ sự nghi hoặc, và được thăng tấn”.</p>
-<span class="kinh-cite">MA 20 - T26 0447a25–a27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
+<span class="kinh-cite">MA 20 - T26 0447a25–a27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
 </div></div>
 
 ## Định viễn ly
@@ -79,7 +79,7 @@ Ba-la-lao kể ông dựng nhà lớn ở Bắc thôn cho các Sa-môn nghỉ. C
 <p class="han">彼於晝日教田作耕稼，至暮放息，入室坐定，過夜曉時而作是念：『我離殺斷殺，斷不與取、邪婬、妄言，至斷邪見，得正見。』彼便自見，我斷十惡業道，念十善業道。彼自見斷十惡業道，念十善業道已，便生歡悅，生歡悅已，便生於喜，生於喜已，便止息身，止息身已，便身覺樂，身覺樂已，便得一心。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ ư trú nhật giáo điền tác canh giá, chí mộ phóng tức, nhập thất tọa định, quá dạ hiểu thời nhi tác thị niệm: ‘Ngã ly sát đoạn sát, đoạn bất dữ thủ, tà dâm, vọng ngôn, chí đoạn tà kiến (hiện), đắc chính kiến. ’bỉ tiện tự kiến, ngã đoạn thập ác (ố, ô) nghiệp đạo, niệm thập thiện nghiệp đạo. Bỉ tự kiến đoạn thập ác nghiệp đạo, niệm thập thiện nghiệp đạo dĩ, tiện sinh hoan duyệt, sinh hoan duyệt dĩ, tiện sinh ư hỷ, sinh ư hỷ dĩ, tiện chỉ tức thân, chỉ tức thân dĩ, tiện thân giác (giáo) lạc (nhạc, nhạo), thân giác lạc dĩ, tiện đắc nhất tâm.</p>
 <p class="viet">Vị ấy ban ngày cày ruộng, và gieo giống; đến chiều nghỉ ngơi và vào nhà ngồi thiền định; qua đêm, lúc hừng sáng suy nghĩ như vầy: ‘Ta xa lìa sự giết, đoạn trừ sự giết; đoạn trừ sự lấy của không cho, tà dâm, nói dối, cho đến đoạn trừ tà kiến và được chánh kiến. Vị ấy liền tự thấy: ‘Ta đã đoạn trừ mười nghiệp đạo ác và niệm mười nghiệp đạo thiện’. Vị ấy sau khi tự thấy: ‘Ta đã đoạn trừ mười nghiệp đạo ác và niệm mười nghiệp đạo thiện’, liền sanh ra hân hoan. Sau khi sanh ra hân hoan liền phát sanh hỷ; sau khi phát sanh hỷ, thân liền an định; sau khi thân được an định, thân liền cảm giác lạc. Sau khi thân cảm giác lạc thì được nhất tâm.</p>
-<span class="kinh-cite">MA 20 - T26 0447b04–b11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
+<span class="kinh-cite">MA 20 - T26 0447b04–b11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
 </div></div>
 
 Được nhất tâm, vị ấy trải tâm từ khắp các phương, rồi nghĩ về thuyết của luận sư thứ nhất:
@@ -88,7 +88,7 @@ Ba-la-lao kể ông dựng nhà lớn ở Bắc thôn cho các Sa-môn nghỉ. C
 <p class="han">若彼沙門、梵志所說真實者，我不犯世怖與不怖，常當慈愍一切世間，我心不與眾生共諍，無濁歡悅。我今得無上人上之法，昇進得安樂居，謂遠離法定。彼沙門、梵志所說，不是不非。』不是不非已，得內心止。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược bỉ Sa-môn, Phạm-chí sở thuyết (duyệt, thuế) chân thật giả, ngã bất phạm thế bố dữ bất bố, thường đương (đáng) từ mẫn nhất thiết thế gian, ngã tâm bất dữ chúng sinh cộng tránh, vô trọc hoan duyệt. Ngã kim đắc vô thượng nhân thượng chi pháp, thăng tiến đắc an lạc (nhạc, nhạo) cư, vị viễn ly pháp định. Bỉ Sa-môn, Phạm-chí sở thuyết, bất thị bất phi. ’bất thị bất phi dĩ, đắc nội tâm chỉ.</p>
 <p class="viet">Nếu những điều mà Sa-môn, Bà-la-môn kia nói ra là chân thật, nhưng ta không xâm phạm đời, dù kẻ sợ hay kẻ không sợ, thường thương mến tất cả thế gian. Tâm ta không cùng thế gian tranh cãi, cũng không có sự hân hoan thô trược. Nay ta được pháp của bậc Vô thượng, thăng tấn đến trú xứ an lạc. Đó là pháp định viễn ly. Những gì Sa-môn, Bà-la-môn kia nói, không cho là đúng, không cho là sai. Sau khi không cho là đúng, không cho là sai, liền được nội tâm tĩnh chỉ.</p>
-<span class="kinh-cite">MA 20 - T26 0447b20–b25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
+<span class="kinh-cite">MA 20 - T26 0447b20–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
 </div></div>
 
 Kinh lặp lại khung này bốn lần, ghép tâm từ với luận sư thứ nhất, tâm bi với luận sư thứ hai, tâm hỷ với luận sư thứ ba, tâm xả với luận sư thứ tư.
@@ -99,7 +99,7 @@ Kinh lặp lại khung này bốn lần, ghép tâm từ với luận sư thứ 
 <p class="han">說此法時，波羅牢伽彌尼遠塵離垢，諸法淨眼生。於是，波羅牢伽彌尼見法、得法，覺白淨法，斷疑度惑，更無餘尊，不復從他，無有猶豫，已住果證，於世尊法得無所畏。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thuyết (duyệt, thuế) thử pháp thời, ba la lao già di ni viễn trần ly cấu, chư pháp tịnh nhãn sinh. Ư thị, ba la lao già di ni kiến (hiện) pháp, đắc pháp, giác (giáo) bạch tịnh pháp, đoạn nghi độ (đạc) hoặc, cánh (canh) vô dư tôn, bất phục (phúc) tùng (thung, tung, tòng, túng, tụng) tha, vô hữu do dự, dĩ trụ quả chứng, ư Thế Tôn pháp đắc vô sở úy.</p>
 <p class="viet">Khi Phật nói bài pháp ấy xong, Già-di-ni viễn ly trần cấu, phát sanh con mắt thanh tịnh thấy rõ các pháp. Lúc đó, Già-di-ni thấy pháp, chứng pháp, giác ngộ pháp bạch tịnh, đoạn nghi, vượt qua hoặc, không còn tôn sùng ai khác, không còn do ai khác, không còn do dự, đã trụ nói quả chứng đạt, được vô sở úy đối với giáo pháp của Thế Tôn</p>
-<span class="kinh-cite">MA 20 - T26 0448b27–c02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
+<span class="kinh-cite">MA 20 - T26 0448b27–c02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma20/vi/tue_sy" target="_blank" rel="noopener">ma20/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
 </div></div>
 
 ## Giải thích
@@ -130,7 +130,7 @@ Kinh lặp lại khung này bốn lần, ghép tâm từ với luận sư thứ 
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Thuật ngữ:** [Nghiệp](/tra-cuu/nghiep/) · [Nghi](/tra-cuu/nghi/) · [Nhất tâm](/tra-cuu/nhat-tam/) · [Bốn tâm vô lượng](/tra-cuu/tu-vo-luong-tam/) · [Địa ngục](/tra-cuu/dia-nguc/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-16=bối cảnh, lời đồn và hỏi đáp (tóm), ¶17-33=ví dụ lính và biết huyễn (tóm + trích), ¶34-37=sám hối (tóm), ¶38-82=ba cặp cảnh quả báo (bảng), ¶83-88=bốn luận sư (tóm), ¶89-90=chớ nghi (trích), ¶91-101=định viễn ly x4 (trích lần 1, tóm 3 lần sau), ¶102-104=kết (trích) -->
@@ -140,7 +140,7 @@ Kinh lặp lại khung này bốn lần, ghép tâm từ với luận sư thứ 
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 4, kinh số 20: [CBETA T0026_004](https://cbetaonline.dila.edu.tw/zh/T0026_004)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma20/vi/tue_sy](https://suttacentral.net/ma20/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma20/vi/tue_sy](https://suttacentral.net/ma20/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma20](https://suttacentral.net/ma20)
 - Pāḷi tương đương: SN42.13, [suttacentral.net/sn42.13](https://suttacentral.net/sn42.13)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

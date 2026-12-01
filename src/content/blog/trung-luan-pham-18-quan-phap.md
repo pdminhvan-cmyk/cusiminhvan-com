@@ -12,7 +12,7 @@ faq:
   - { q: "Phẩm Quán pháp nói gì về cái ngã?", a: "Kệ 1 đặt hai khả năng: nếu ngã là năm ấm thì ngã cũng sinh diệt; nếu ngã khác năm ấm thì không mang tướng của năm ấm. Không có ngã thì cũng không có cái của ngã (ngã sở). Dứt chấp ngã và ngã sở gọi là được trí vô ngã." }
   - { q: "Vì sao chư Phật khi nói có ngã, khi nói vô ngã?", a: "Kệ 6 nói chư Phật có lúc nói ngã, có lúc nói vô ngã, nhưng trong thật tướng các pháp thì không có ngã cũng không có phi ngã. Cả hai cách nói đều là phương tiện; thật tướng không rơi vào bên nào." }
   - { q: "Thật tướng các pháp trong phẩm 18 là gì?", a: "Kệ 7 và 9 mô tả thật tướng là chỗ đường tâm hành và ngôn ngữ dứt, không sinh không diệt, tự biết không do người khác, vắng lặng, không hý luận, không phân biệt." }
-source: "CBETA, T30, no. 1564 (Long Thọ tạo, Thanh Mục thích, Cưu-ma-la-thập dịch) · Bản dịch của trang · Phạn văn GRETIL"
+source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản dịch của trang · Phạn văn GRETIL"
 draft: false
 ---
 

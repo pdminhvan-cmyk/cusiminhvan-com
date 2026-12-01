@@ -1,7 +1,7 @@
 ---
-title: "Kinh Pháp Hoa phẩm 9: Phẩm Thọ Học Vô Học Nhơn Ký - A-nan và La-hầu-la được thọ ký (T262)"
-seoTitle: "Pháp Hoa phẩm 9: A-nan và La-hầu-la được thọ ký"
-description: "Phẩm Thọ Học Vô Học Nhơn Ký Kinh Pháp Hoa: A-nan, La-hầu-la và hai nghìn vị Hữu học, Vô học được thọ ký. Hán CBETA, bản dịch HT."
+title: "Kinh Pháp Hoa phẩm 9: Phẩm Thọ Học Vô Học Nhơn Ký - Tôn giả A-nan và La-hầu-la được thọ ký (T262)"
+seoTitle: "Pháp Hoa phẩm 9: Tôn giả A-nan và La-hầu-la được thọ ký"
+description: "Phẩm Thọ Học Vô Học Nhơn Ký Kinh Pháp Hoa: Tôn giả A-nan, La-hầu-la và hai nghìn vị Hữu học, Vô học được thọ ký. Hán CBETA, bản dịch HT."
 pubDate: 2026-11-26T11:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "pháp hoa", "t262", "thọ ký", "a-nan", "la-hầ
 work: "Diệu Pháp Liên Hoa Kinh (妙法蓮華經) - phẩm 9"
 heroImage: "/images/posts/dai-thua-phap-hoa-09-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 9/28 - chữ Hán 授學無學人記品, nhãn Đại Thừa"
-source: "CBETA, T09, no. 262 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
+source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 ---
 
@@ -17,7 +17,7 @@ draft: false
 
 ## Bối cảnh
 
-Sau [phẩm 8](/blog/phap-hoa-08-pham-ngu-ba-de-tu-tho-ky-t262/) với năm trăm A-la-hán, còn lại những người thân cận nhất: thị giả A-nan và La-hầu-la. Phẩm này cũng trả lời thắc mắc của tám nghìn Bồ-tát mới phát tâm: vì sao Thanh văn lại được thọ ký trước?
+Sau [phẩm 8](/blog/phap-hoa-08-pham-ngu-ba-de-tu-tho-ky-t262/) với năm trăm A-la-hán, còn lại những người thân cận nhất: thị giả Tôn giả A-nan và La-hầu-la. Phẩm này cũng trả lời thắc mắc của tám nghìn Bồ-tát mới phát tâm: vì sao Thanh văn lại được thọ ký trước?
 
 Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ.
 
@@ -33,7 +33,7 @@ Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích gh
 <span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 29c03-c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-9-tho-hoc-vo-hoc-nhon-ky/" target="_blank" rel="noopener">daithua.com</a>, ghi theo ấn bản Phật Học Viện Quốc Tế 1988)</span>
 </div></div>
 
-Trong kinh Pali, A-nan được Đức Phật khen là bậc nhất về nghe nhiều (*bahussuta*), nhớ giữ lời dạy (AN 1.223). Thế nhưng truyền thống cũng ghi rằng đến khi Phật nhập diệt, A-nan vẫn còn là bậc Hữu học; ngài chỉ chứng A-la-hán ngay trước kỳ kết tập. Nghe nhiều là nền móng, nhưng giải thoát cần thêm hành trì - đúng như lộ trình [Giới - Định - Tuệ](/tra-cuu/chanh-niem/).
+Trong kinh Pali, Tôn giả A-nan được Đức Phật khen là bậc nhất về nghe nhiều (*bahussuta*), nhớ giữ lời dạy (AN 1.223). Thế nhưng truyền thống cũng ghi rằng đến khi Phật nhập diệt, Tôn giả A-nan vẫn còn là bậc Hữu học; ngài chỉ chứng A-la-hán ngay trước kỳ kết tập. Nghe nhiều là nền móng, nhưng giải thoát cần thêm hành trì - đúng như lộ trình [Giới - Định - Tuệ](/tra-cuu/chanh-niem/).
 
 ## Vì sao A-nan được thọ ký
 
@@ -85,14 +85,14 @@ Hữu học (*sekha*) là người đã vào dòng nhưng còn phải tu; Vô h�
 ## Ý nghĩa
 
 - **Mỗi người một hạnh:** học rộng, tinh tấn, giữ giới kín đáo - đều là đường vào; cần biết sở trường và chỗ thiếu của mình.
-- **Nghe nhiều chưa đủ:** câu chuyện A-nan nhắc rằng hiểu biết phải được thực hành mới thành giải thoát.
+- **Nghe nhiều chưa đủ:** câu chuyện Tôn giả A-nan nhắc rằng hiểu biết phải được thực hành mới thành giải thoát.
 - **Soi gương mỗi hành động:** bài học của La-hầu-la (MN 61) là phép tu hằng ngày cho bất cứ ai.
 - **Tâm nhu nhuyến:** điều kiện để Pháp thấm vào là tâm lắng dịu, không phải sự mong cầu.
 
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)
-- [A-nan](/tra-cuu/ananda/)
+- [Venerable A-nan](/tra-cuu/ananda/)
 - [La-hầu-la](/tra-cuu/rahula/)
 - [Chánh niệm](/tra-cuu/chanh-niem/)
 - [Đại Thừa](/tra-cuu/dai-thua/)

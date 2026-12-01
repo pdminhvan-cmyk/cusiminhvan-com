@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "kim cang", "bát-nhã", "t235", "cưu-ma-la-thập
 work: "Kim Cang Bát-nhã Ba-la-mật Kinh (金剛般若波羅蜜經)"
 heroImage: "/images/posts/dai-thua-kim-cang-02-hero-v3.webp"
 heroAlt: "Kinh Kim Cang Bát-nhã bài 2 — chữ Hán 應無所住, nhãn Đại Thừa"
-source: "CBETA, T08, no. 235 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
+source: "CBETA, T08, no. 235 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 ---
 
@@ -154,7 +154,7 @@ Phần 6–10 của Kim Cang đi sâu một bước: không chỉ buông cái t�
 - [Niết-bàn](/tra-cuu/niet-ban/)
 - [Vô ngã](/tra-cuu/vo-nga/)
 - [Đại Thừa](/tra-cuu/dai-thua/)
-- [Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
+- [Ngài Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
 
 ## Đọc tiếp
 

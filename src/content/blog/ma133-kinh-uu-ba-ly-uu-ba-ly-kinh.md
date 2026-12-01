@@ -26,7 +26,7 @@ Kinh mở ra ở [Na-nan-đà](/tra-cuu/nalanda/) (Nālandā), trong vườn xo�
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại Na-nan-đà, trong vườn xoài Ba-bà-ly.</p>
 <p class="viet">Lúc bấy giờ có người Ni-kiền là Trường Khổ Hạnh sau giờ ăn trưa, ung dung đi đến chỗ Phật, và sau khi chào hỏi, ngồi xuống một bên.</p>
-<span class="kinh-cite">MA 133 - T26 0628a19–a21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0628a19–a21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 Bài kinh này là một trong 32 quyển của *Trung A-hàm* (bản Việt do HT. Tuệ Sỹ dịch), cuối kinh ghi rõ số chữ bản Hán là sáu ngàn hai trăm sáu mươi ba chữ (<span class="han">六千二百六十三字</span> <span class="hanviet-inline">(lục thiên nhị bách lục thập tam tự)</span>).
@@ -42,7 +42,7 @@ Thế Tôn hỏi Trường Khổ Hạnh: Ni-kiền Thân Tử chủ trương có
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Khổ hạnh Ni-kiền thân tử thí thiết kỷ hành, lệnh bất hành ác nghiệp, bất tác ác nghiệp?” Trường Khổ Hạnh Ni-kiền đáp viết: “Cù-đàm! Ngã tôn sư Ni-kiền thân tử bất vị ngã đẳng thí thiết ư hành, lệnh bất hành ác nghiệp, bất tác ác nghiệp. Đãn vị ngã đẳng thí thiết ư phạt, lệnh bất hành ác nghiệp, bất tác ác nghiệp.” Thế Tôn hựu phục vấn viết: “Khổ hạnh Ni-kiền thân tử thí thiết kỷ phạt, lệnh bất hành ác nghiệp, bất tác ác nghiệp?” Trường Khổ Hạnh Ni-kiền đáp viết: “Cù-đàm! Ngã tôn sư Ni-kiền thân tử vị ngã đẳng bối thí thiết tam phạt, lệnh bất hành ác nghiệp, bất tác ác nghiệp. Vân hà vi tam? Thân phạt, khẩu phạt cập ý phạt dã.</p>
 <p class="viet">“Nhà khổ hạnh Ni-kiền Thân Tử chủ trương có bao nhiêu hành vi để không hành ác nghiệp, không tạo tác ác nghiệp?”</p>
 <p class="viet">Những gì là ba? Đó là sự trừng phạt bằng thân, sự trừng phạt bằng miệng và sự trừng phạt bằng ý.</p>
-<span class="kinh-cite">MA 133 - T26 0628a21–0628b01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0628a21–0628b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 Khi được hỏi trừng phạt nào **nặng nhất**, Trường Khổ Hạnh khẳng định: **thân phạt** là nặng hơn hết, "khẩu phạt thì không phải vậy, ý phạt thì nhẹ nhất". Thế Tôn gạn lại đến **ba lần** — "ông nói thân phạt nặng nhất chăng?" — ba lần Trường Khổ Hạnh đáp y như cũ. Thẩm định xong, Thế Tôn ngồi im lặng.
@@ -54,7 +54,7 @@ Khi được hỏi trừng phạt nào **nặng nhất**, Trường Khổ Hạnh
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã bất thí thiết phạt, lệnh bất hành ác nghiệp, bất tác ác nghiệp. Ngã đãn thí thiết nghiệp, lệnh bất hành ác nghiệp, bất tác ác nghiệp.” Trường Khổ Hạnh Ni-kiền vấn viết: “Cù-đàm thí thiết kỷ nghiệp, lệnh bất hành ác nghiệp, bất tác ác nghiệp.” Thế Tôn hựu phục đáp viết: “Khổ hạnh! Ngã thí thiết tam nghiệp, lệnh bất hành ác nghiệp, bất tác ác nghiệp. Vân hà vi tam? Thân nghiệp, khẩu nghiệp cập ý nghiệp dã.</p>
 <p class="viet">“Này Khổ Hạnh, Ta không giảng thuyết về những trừng phạt để không hành ác nghiệp, không tạo tác ác nghiệp. Ta chỉ giảng thuyết về nghiệp để không hành ác nghiệp, không tạo tác ác nghiệp.”</p>
 <p class="viet">“Này Khổ Hạnh, Ta giảng thuyết về ba nghiệp để không hành ác nghiệp, không tạo tác ác nghiệp. Thế nào là ba? Là thân nghiệp, khẩu nghiệp và ý nghiệp.”</p>
-<span class="kinh-cite">MA 133 - T26 0628b17–b22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0628b17–b22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 Và ở đây **ý nghiệp mới là nặng nhất**, "thân nghiệp và khẩu nghiệp thì không phải vậy". Cũng ba lần gạn hỏi, ba lần Thế Tôn xác nhận. Trường Khổ Hạnh thẩm định ba lần xong, liền đứng dậy, đi nhiễu quanh Thế Tôn ba vòng rồi lui về. Khác biệt tưởng nhỏ — chữ "phạt" đổi thành "nghiệp", "thân" đổi thành "ý" — nhưng nó phân đôi hai cái nhìn về hành động và trách nhiệm đạo đức.
@@ -67,7 +67,7 @@ Trường Khổ Hạnh về chỗ Ni-kiền Thân Tử — khi ấy đang ngồi
 <p class="han">善哉！苦行！謂汝於師行弟子法，所作智辯聰明決定，安隱無畏成就調御，逮大辯才，得甘露幢，於甘露界自作證成就遊。所以者何？謂汝向沙門瞿曇施設身罰為最重，令不行惡業，不作惡業。口罰不然，意罰最下，不及身罰極大甚重。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiện tai! Khổ hạnh! Vị nhữ ư sư hành đệ tử pháp, sở tác trí biện thông minh quyết định, an ổn vô úy thành tựu điều ngự, đãi đại biện tài, đắc cam lộ tràng, ư cam lộ giới tự tác chứng thành tựu du. Sở dĩ giả hà? Vị nhữ hướng Sa-môn Cù-đàm thí thiết thân phạt vi tối trọng, lệnh bất hành ác nghiệp, bất tác ác nghiệp. Khẩu phạt bất nhiên, ý phạt tối hạ, bất cập thân phạt cực đại thậm trọng.</p>
 <p class="viet">“Hay thay Khổ Hạnh! Ngươi đối với Tôn sư đã làm đúng pháp của đệ tử. Ông là người mà việc phải làm được thành biện bằng trí tuệ. Với quyết định thông minh, với sự trầm tĩnh không sợ hãi, hoàn toàn tự tin tưởng, đã đạt đến tài hùng biện, đã bắt được ngọn cờ cam lộ, ở trong cảnh giới cam lộ tự thân chứng ngộ, thành tựu an trụ. Vì sao vậy? Ngươi vừa rồi đối với Sa-môn Cù-đàm mà giảng thuyết thân phạt là nặng nhất để không hành ác nghiệp, không gây ác nghiệp. Khẩu phạt không như vậy. Ý phạt càng kém hơn; không bằng thân phạt rất lớn lao, rất trầm trọng.”</p>
-<span class="kinh-cite">MA 133 - T26 0628c15–c21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0628c15–c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ưu-ba-ly xin đi luận chiến
@@ -78,7 +78,7 @@ Gia chủ Ưu-ba-ly hăng hái xin đi "hàng phục" Sa-môn Cù-đàm. Ông kh
 <p class="han">我亦能至再三審定沙門瞿曇如此事已，隨所牽挽。猶如力士執長髦羊，隨所牽挽。我亦如是，能至再三審定沙門瞿曇如此事已，隨所牽挽。猶如力士手執髦裘，抖擻去塵。我亦如是，能至再三審定沙門瞿曇如此事已，隨所牽挽。猶如沽酒師、沽酒弟子取漉酒囊，著深水中，隨意所欲，隨所牽挽。我亦如是，能至再三審定沙門瞿曇如此事已，隨所牽挽。猶龍象王年滿六十，而以憍傲摩訶能加牙足體具，筋力熾盛，力士將去以水洗髀、洗脊、洗脇、洗腹、洗牙、洗頭及水中戲。我亦如是，能至再三審定沙門瞿曇如此事已，隨其所洗。我往詣沙門瞿曇所，共彼談論，降伏已還。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã diệc năng chí tái tam thẩm định Sa-môn Cù-đàm như thử sự dĩ, tùy sở khiên vãn. Do như lực sĩ chấp trường mao dương, tùy sở khiên vãn. Ngã diệc như thị, năng chí tái tam thẩm định Sa-môn Cù-đàm như thử sự dĩ, tùy sở khiên vãn. Do như lực sĩ thủ chấp mao cừu, đẩu tẩu khứ trần. Ngã diệc như thị, năng chí tái tam thẩm định Sa-môn Cù-đàm như thử sự dĩ, tùy sở khiên vãn. Do như cô tửu sư, cô tửu đệ tử thủ lộc tửu nang, trước thâm thủy trung, tùy ý sở dục, tùy sở khiên vãn. Ngã diệc như thị, năng chí tái tam thẩm định Sa-môn Cù-đàm như thử sự dĩ, tùy sở khiên vãn. Do long tượng vương niên mãn lục thập, nhi dĩ kiêu ngạo ma ha năng gia nha túc thể cụ, cân lực sí thịnh, lực sĩ tương khứ dĩ thủy tẩy bễ, tẩy tích, tẩy hiếp, tẩy phúc, tẩy nha, tẩy đầu cập thủy trung hí. Ngã diệc như thị, năng chí tái tam thẩm định Sa-môn Cù-đàm như thử sự dĩ, tùy kỳ sở tẩy. Ngã vãng nghệ Sa-môn Cù-đàm sở, cộng bỉ đàm luận, hàng phục dĩ hoàn.</p>
 <p class="viet">“Tôi cũng có thể đến thẩm định ba lần Sa-môn Cù-đàm việc như vậy, rồi lôi kéo đi đâu tùy ý. Cũng như người lực sĩ nắm con dê có cái bờm dài rồi lôi kéo đi đâu tùy ý; tôi cũng như vậy, có thể đến thẩm định ba lần Sa-môn Cù-đàm việc như vậy, rồi lôi kéo đi đâu tùy ý. Cũng như người lực sĩ cầm áo lông giũ bụi, tôi cũng như vậy, có thể đến thẩm định lại ba lần với Sa-môn Cù-đàm việc như vậy, rồi lôi kéo đi đâu tùy ý. Tôi cũng như vậy, có thể đến thẩm định lại ba lần với Sa-môn Cù-đàm việc như vậy rồi lôi kéo đi dâu tùy ý. Cũng như người nấu rượu, hay đệ tử của người nấu rượu, lấy cái túi lọc rượu đem để vào trong nước, rồi tùy theo ý muốn, lôi đi đâu tùy ý; tôi cũng như vậy, có thể đến thẩm định ba lần Sa-môn Cù-đàm việc như vậy, rồi lôi kéo đi đâu tùy ý. Cũng như con voi chúa đã sáu mươi tuổi, là một đại long tượng kiêu ngạo, đủ ngà, đủ vóc, gân sức mạnh mẽ, một lực sĩ dẫn đi, lấy nước rửa bắp vế, rửa xương sống, rửa sườn, rửa bụng, rửa răng, rửa đầu và giỡn chơi trong nước; tôi cũng như vậy, có thể đến thẩm định ba lần với Sa-môn Cù-đàm việc như vậy, rồi tùy theo chỗ mà tẩy. Tôi đến chỗ Sa-môn Cù-đàm cùng ông bàn luận, hàng phục xong rồi trở về.”</p>
-<span class="kinh-cite">MA 133 - T26 0628c26–0629a11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0628c26–0629a11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 Ni-kiền Thân Tử chuẩn thuận: "Ta cũng có thể hàng phục Sa-môn Cù-đàm. Ông cũng có thể. Trường Khổ Hạnh cũng có thể vậy."
@@ -92,7 +92,7 @@ Chính Trường Khổ Hạnh lại can: ông không muốn để Ưu-ba-ly đi,
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã bất dục lệnh ưu bà ly cư sĩ vãng nghệ Sa-môn Cù-đàm sở. Sở dĩ giả hà? Sa-môn Cù-đàm tri huyễn hóa chú, năng chú hóa tác đệ tử, Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, ưu bà tư, khủng ưu bà ly cư sĩ thọ Sa-môn Cù-đàm hóa, hóa tác đệ tử.” Ni-kiền thân tử ngữ viết: “Khổ hạnh! Nhược ưu bà ly cư sĩ thọ Sa-môn Cù-đàm hóa tác đệ tử giả, chung vô thị xứ. Nhược Sa-môn Cù-đàm thọ ưu bà ly cư sĩ hóa tác đệ tử giả, tất hữu thị xứ.</p>
 <p class="viet">“Con không muốn để cho Cư sĩ Ưu-ba-ly đi đến chỗ Sa-môn Cù-đàm. Vì sao như vậy? Vì Sa-môn Cù-đàm biết chú huyễn hóa, có thể dùng chú thuật biến hóa làm đệ tử, Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di. Con sợ Cư sĩ Ưu-ba-ly bị Sa-môn Cù-đàm biến hóa, hóa làm đệ tử.”</p>
 <p class="viet">“Khổ Hạnh, Cư sĩ Ưu-ba-ly mà bị Sa-môn Cù-đàm biến hóa, hóa làm đệ tử, việc đó hoàn toàn không có. Sa-môn Cù-đàm bị Cư sĩ Ưu-ba-ly biến hóa làm đệ tử, chắc chắn có việc ấy.”</p>
-<span class="kinh-cite">MA 133 - T26 0629a14–a20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0629a14–a20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 Trường Khổ Hạnh can đến **lần thứ ba**, Ưu-ba-ly cũng nài đến lần thứ ba, và Thân Tử vẫn một mực chuẩn cho đi: "Người đi tùy ý." Ưu-ba-ly cúi đầu sát chân thầy ba lần rồi đi đến chỗ Phật.
@@ -106,7 +106,7 @@ Trường Khổ Hạnh can đến **lần thứ ba**, Ưu-ba-ly cũng nài đế
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cư sĩ! Ngã dục dữ nhữ cộng luận thử sự, nhữ nhược trụ chân đế giả, dĩ chân đế đáp.” Ưu bà ly cư sĩ báo viết: “Cù-đàm! Ngã trụ chân đế, dĩ chân đế đáp. Sa-môn Cù-đàm! Đãn đương dữ ngã cộng luận thử sự.</p>
 <p class="viet">“Cư sĩ, Ta muốn cùng ông bàn luận về việc này. Nếu như ông an trụ trong sự thật, thì bằng sự thật mà đáp.”</p>
 <p class="viet">“Cù-đàm, tôi an trụ trong sự thật, bằng sự thật mà đáp. Sa-môn Cù-đàm, hãy nên cùng tôi bàn luận việc này.”</p>
-<span class="kinh-cite">MA 133 - T26 0629b18–b21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0629b18–b21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Khuôn chung của bốn phép thử
@@ -117,7 +117,7 @@ Thế Tôn không bác lý thuyết bằng lý thuyết, mà dựng **bốn tìn
 <p class="han">居士！汝當思量而後答也。汝之所說，前與後違，後與前違，則不相應。居士！汝在此眾自說：『瞿曇！我住真諦，以真諦答。沙門瞿曇！但當與我共論此事。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cư sĩ! Nhữ đương tư lượng nhi hậu đáp dã. Nhữ chi sở thuyết, tiền dữ hậu vi, hậu dữ tiền vi, tắc bất tương ưng. Cư sĩ! Nhữ tại thử chúng tự thuyết: ‘Cù-đàm! Ngã trụ chân đế, dĩ chân đế đáp. Sa-môn Cù-đàm! Đãn đương dữ ngã cộng luận thử sự.</p>
 <p class="viet">“Cư sĩ, ông nên suy nghĩ rồi trả lời. Những điều nói trước trái với điều sau, sau trái với điều trước, không phù hợp nhau. Cư sĩ, ông ở trong chúng này tự nói: ‘Cù-đàm, tôi an trụ trong sự thật, bằng sự thật mà đáp. Sa-môn Cù-đàm, hãy nên cùng tôi bàn luận việc này’.</p>
-<span class="kinh-cite">MA 133 - T26 0629b28–0629c02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0629b28–0629c02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 1. Giẫm chết côn trùng — cố ý mới thành đại tội
@@ -129,7 +129,7 @@ Thế Tôn hỏi: một Ni-kiền ưa bố thí, chuyên hành trì chú, nhưng
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cư sĩ! Ư ý vân hà? Nhược hữu Ni-kiền lai, hảo hỷ ư bố thí, lạc hành ư bố thí, vô hí, lạc bất hí, vi cực thanh tịnh, cực hành chú dã. Nhược bỉ hành lai thời, đa sát đại tiểu trùng, vân hà? Cư sĩ! Ni-kiền thân tử ư thử sát sinh thí thiết báo da?” Ưu bà ly cư sĩ đáp viết: “Cù-đàm! Nhược tư giả hữu đại tội, nhược vô tư giả vô đại tội dã.</p>
 <p class="viet">“Cư sĩ, ông nghĩ sao? Ở đây nếu Ni-kiền ưa bố thí, thích hành việc bố thí, không hý luận, ưa sự không hý luận, rất thanh tịnh, chuyên hành trì chú. Nếu khi người ấy đi đến đây, đạp chết nhiều côn trùng lớn nhỏ, thì thế nào, Cư sĩ, Ni-kiền Thân Tử đối với việc sát sanh này chủ trương có quả báo ra sao?”</p>
 <p class="viet">“Thưa Cù-đàm, nếu người ấy cố ý thì có tội lớn, nếu không cố ý thì không có tội lớn.”</p>
-<span class="kinh-cite">MA 133 - T26 0629b21–b26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0629b21–b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 2. Uống nước nóng mà chết — cõi Ý Trước thiên
@@ -141,7 +141,7 @@ Một Ni-kiền chỉ uống nước nóng, dứt hẳn nước lạnh (vì sợ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cư sĩ! Ư ý vân hà? Nhược hữu Ni-kiền lai ẩm thang đoạn lãnh thủy, bỉ vô thang thời, tiện dục ẩm lãnh thủy, bất đắc lãnh thủy, bỉ tiện mạng chung. Cư sĩ! Ni-kiền thân tử vân hà khả thuyết bỉ Ni-kiền sở sinh da?” Ưu bà ly cư sĩ đáp viết: “Cù-đàm! Hữu thiên danh Ý Trước, bỉ Ni-kiền mạng chung, nhược Ý Trước tử giả, tất sinh bỉ xứ.</p>
 <p class="viet">“Cư sĩ, ông nghĩ sao? Nếu có Ni-kiền chỉ uống nước nóng, dứt hẳn nước lạnh. Nhưng khi không có nước nóng bèn muốn uống nước lạnh. Không có nước lạnh người ấy liền chết. Này Cư sĩ, Ni-kiền Thân Tử có thể nói thế nào về chỗ thác sanh của Ni-kiền ấy?”</p>
 <p class="viet">“Thưa Cù-đàm, có loại trời gọi là Ý trước. Vị Ni-kiền đó mạng chung, do ý có dính mắc tất sanh vào chỗ ấy.”</p>
-<span class="kinh-cite">MA 133 - T26 0629c03–c07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0629c03–c07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Lưỡi dao và một niệm sân thiêu cả thành
@@ -153,7 +153,7 @@ Thế Tôn hỏi: một người cầm dao bén có thể trong một ngày ché
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cư sĩ! Ư ý vân hà? Nhược sử hữu nhân trì lợi đao lai, bỉ tác thị thuyết: ‘Ngã ư thử na Nan-đà nội nhất thiết chúng sinh, ư nhất nhật trung chước tỏa trảm tiệt, bác liệt tước cát, tác nhất nhục tụ, tác nhất nhục tích.’ Cư sĩ! Ư ý vân hà? Bỉ nhân ninh năng ư thử na Nan-đà nội nhất thiết chúng sinh, ư nhất nhật trung chước tỏa trảm tiệt, bác liệt tước cát, tác nhất nhục tụ, tác nhất nhục tích da?</p>
 <p class="viet">“Cư sĩ, ông nghĩ sao, giả sử có người cầm dao bén tới đây, người ấy nói rằng: ‘Trong một ngày tôi chém đầu, lột da, xẻ thịt tất cả chúng sanh ở trong xứ Na-nan-đà này chất thành đống thịt, làm thành khối thịt’. Cư sĩ, ông nghĩ sao, người ấy có thể trong một ngày mà chém đầu, lột da, xẻ thịt tất cả chúng sanh ở xứ Na-nan-đà này chất thành đống thịt, làm thành một khối thịt không?”</p>
 <p class="viet">“Không thể. Vì sao như vậy? Xứ Na-nan-đà này quá giàu có an vui, nhân dân đông đúc, cho nên người ấy chắc chắn không thể trong một ngày mà chém đầu, lột da, xẻ thịt tất cả chúng sanh chất thành đống thịt, làm thành khối thịt được. Thưa Cù-đàm, người ấy chỉ gây phiền nhọc vô ích.”</p>
-<span class="kinh-cite">MA 133 - T26 0629c11–c16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0629c11–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Một niệm sân thiêu cả nước thành tro - MA 133 ¶67-68</div><div class="kinh-body">
@@ -161,7 +161,7 @@ Thế Tôn hỏi: một người cầm dao bén có thể trong một ngày ché
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cư sĩ! Ư ý vân hà? Nhược hữu Sa-môn, Phạm chí lai, hữu đại như ý túc, hữu đại uy đức, hữu đại phúc hựu, hữu đại uy thần, tâm đắc tự tại, bỉ tác thị thuyết: ‘Ngã dĩ phát nhất sân niệm, lệnh thử nhất thiết na Nan-đà nội thiêu sử thành hôi.’ Cư sĩ! Ư ý vân hà? Bỉ Sa-môn, Phạm chí ninh năng lệnh thử nhất thiết na Nan-đà nội thiêu thành hôi da?” Ưu bà ly cư sĩ đáp viết: “Cù-đàm! Hà đãn nhất na Nan-đà? Hà đãn nhị, tam, tứ? Cù-đàm! Bỉ Sa-môn, Phạm chí hữu đại như ý túc, hữu đại uy đức, hữu đại phúc hựu, hữu đại uy thần, tâm đắc tự tại, nhược phát nhất sân niệm, năng lệnh nhất thiết quốc nhất thiết nhân dân thiêu sử thành hôi, huống nhất na Nan-đà da?</p>
 <p class="viet">“Cư sĩ, ông nghĩ sao, nếu có Sa-môn, Bà-la-môn đến, có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần, tâm được tự tại, người ấy nói như vầy: ‘Ta chỉ khởi một niệm sân, làm cho cả xứ Na-nan-đà này thiêu rụi thành tro’. Này Cư sĩ, ông nghĩ sao? Sa-môn, Bà-la-môn ấy có thể làm cho cả Na-nan-đà này thiêu rụi thành tro không?</p>
 <p class="viet">“Thưa Cù-đàm, đâu phải chỉ một Na-nan-đà, đâu phải chỉ hai hoặc ba, hoặc bốn; mà thưa Cù-đàm, Sa-môn Bà-la-môn kia có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần, tâm được tự tại, nếu khởi lên niệm sân thì có thể làm cho hết thảy các nước, hết thảy nhân dân thiêu rụi thành tro, sá gì một Na-nan-đà?”</p>
-<span class="kinh-cite">MA 133 - T26 0629c21–0630a01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0629c21–0630a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 4. Năm khu rừng hoang
@@ -172,7 +172,7 @@ Cuối cùng, Thế Tôn hỏi Ưu-ba-ly có từng nghe về **năm khu rừng*
 <p class="han">居士！汝頗曾聞大澤無事、麒麟無事、麋鹿無事、靜寂無事、空野無事、無事即無事耶？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cư sĩ! Nhữ phả tằng văn Đại-trạch vô sự, kì lân vô sự, mi lộc vô sự, tĩnh tịch vô sự, không dã vô sự, vô sự tức vô sự da?</p>
 <p class="viet">“Cư sĩ, ông có từng nghe rừng Đại-trạch, rừng Kỳ-lân, rừng Mê-lộc, rừng Tĩnh tịch, rừng Không dã; tại sao những khu rừng ấy là những khu rừng?”<br>Cư sĩ Ưu-ba-ly đáp:<br>“Thưa Cù-đàm, tôi có nghe.”<br>“Cư sĩ, ông nghĩ sao? Vì ai mà rừng Đại-trạch, rừng Kỳ-lân, rừng Mê-lộc, rừng Tĩnh tịch, rừng Không dã, tại sao những khu này là những khu rừng?”</p>
-<span class="kinh-cite">MA 133 - T26 0630a05–a07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0630a05–a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 Ưu-ba-ly thú nhận mình đã bị "bọn Ni-kiền ngu si" lừa dối lâu nay, rồi theo chính điều Thế Tôn vừa chỉ, ông hiểu ra: **chính vì một vị Tiên nhân khởi một niệm sân** mà các khu rừng ấy trở nên hoang vắng. Sức nặng của ý, đến đây, đã quá rõ.
@@ -181,7 +181,7 @@ Cuối cùng, Thế Tôn hỏi Ưu-ba-ly có từng nghe về **năm khu rừng*
 <p class="han">瞿曇！我不默然，我但思惟於此義耳。瞿曇！彼愚癡尼揵不善曉了，不能解知，不識良田，而不自審，長夜欺我，為彼所誤，謂向沙門瞿曇施設身罰最重，令不行惡業，不作惡業，口罰、意罰而不如也。如我從沙門瞿曇所說知義，仙人發一瞋念，能令大澤無事、麒麟無事、麋鹿無事、寂靜無事、空野無事、無事即無事。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cù-đàm! Ngã bất mặc nhiên, ngã đãn tư duy ư thử nghĩa nhĩ. Cù-đàm! Bỉ ngu si Ni-kiền bất thiện hiểu liễu, bất năng giải tri, bất thức lương điền, nhi bất tự thẩm, trường dạ khi ngã, vị bỉ sở ngộ, vị hướng Sa-môn Cù-đàm thí thiết thân phạt tối trọng, lệnh bất hành ác nghiệp, bất tác ác nghiệp, khẩu phạt, ý phạt nhi bất như dã. Như ngã tùng Sa-môn Cù-đàm sở thuyết tri nghĩa, tiên nhân phát nhất sân niệm, năng lệnh Đại-trạch vô sự, kì lân vô sự, mi lộc vô sự, tịch tĩnh vô sự, không dã vô sự, vô sự tức vô sự.</p>
 <p class="viet">“Thưa Cù-đàm, tôi không im lặng. Tôi chỉ suy nghĩ về ý nghĩa này vậy. Thưa Cù-đàm, bọn Ni-kiền ngu si kia không hiểu rõ ràng, không thể giải biết, không biết khoảnh ruộng tốt mà không tự xét, cứ mãi lừa dối tôi, tôi mê lầm vì họ, nghĩa là vì nhắm đến Sa-môn Cù-đàm mà họ chủ trương thân phạt là nặng nhất để không làm ác nghiệp, không gây ác nghiệp, khẩu phạt và ý phạt không bằng. Nếu như theo những điều mà Sa-môn Cù-đàm đã nói, tôi hiểu ý nghĩa rằng, bởi vì Tiên nhân khởi một niệm sân mà có thể làm cho rừng Đại-trạch, rừng Kỳ-lân, rừng Mê-lộc, rừng Tĩnh tịch, rừng Không dã, những khu này trở thành những khu rừng.</p>
-<span class="kinh-cite">MA 133 - T26 0630a14–a22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0630a14–a22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp bốn phép thử
@@ -204,7 +204,7 @@ Thấy rõ sự thật, Ưu-ba-ly xin **quy y Phật, Pháp và chúng Tỳ-kheo
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn! Ngã dĩ tri. Thiện Thệ! Ngã dĩ giải. Ngã kim tự quy ư Phật, pháp cập Tỳ-kheo chúng, duy nguyện Thế Tôn thọ ngã vị Ưu-bà-tắc, tùng kim nhật thủy, chung thân tự quy, nãi chí mạng tận.” Thế Tôn cáo viết: “Cư sĩ! Nhữ mặc nhiên hành, vật đắc tuyên ngôn, như thị thắng nhân mặc nhiên vi thiện.</p>
 <p class="viet">“Bạch Thế Tôn, con đã biết. Bạch Thiện Thệ, con đã hiểu. Hôm nay con xin quy y Phật, Pháp và chúng Tỳ-kheo. Cúi xin Thế Tôn nhận con làm Ưu-bà-tắc. Từ nay về sau, trọn đời con quy y cho đến khi chết”.</p>
 <p class="viet">“Cư sĩ, ông hãy im lặng mà làm, không nên lớn tiếng tuyên bố. Sự im lặng của người thù thắng như vậy là tốt đẹp.”</p>
-<span class="kinh-cite">MA 133 - T26 0630a22–a26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0630a22–a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 ## "Bội phần hoan hỷ": im lặng và vẫn cúng dường Ni-kiền
@@ -215,7 +215,7 @@ Lời dạy khiêm nhường ấy làm Ưu-ba-ly **bội phần hoan hỷ** (n�
 <p class="han">居士！我不如是說：『當施與我，莫施與他。施與我弟子，莫施與他弟子。若施與我者，當得大福，若施與他，不得大福。施與我弟子，當得大福，若施與他弟子，不得大福。』居士！我說如是，施與一切，隨心歡喜，但施與不精進者，不得大福，施與精進者，當得大福。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cư sĩ! Ngã bất như thị thuyết: ‘Đương thí dữ ngã, mạc thí dữ tha. Thí dữ ngã đệ tử, mạc thí dữ tha đệ tử. Nhược thí dữ ngã giả, đương đắc đại phúc, nhược thí dữ tha, bất đắc đại phúc. Thí dữ ngã đệ tử, đương đắc đại phúc, nhược thí dữ tha đệ tử, bất đắc đại phúc.’ Cư sĩ! Ngã thuyết như thị, thí dữ nhất thiết, tùy tâm hoan hỷ, đãn thí dữ bất tinh tiến giả, bất đắc đại phúc, thí dữ tinh tiến giả, đương đắc đại phúc.</p>
 <p class="viet">“Cư sĩ, Ta không nói như thế. Ta không nói rằng: ‘Nên cho Ta chứ đừng cho người khác. Cho đệ tử Ta chứ đừng cho đệ tử người khác. Nếu cho Ta thì phước lớn, nếu cho người khác thì không được phước lớn. Cho đệ tử Ta sẽ được phước lớn, nếu cho đệ tử người khác thì không được phước lớn’. Cư sĩ, Ta nói như thế này: ‘Hãy cho tất cả tùy theo tâm hoan hỷ. Nhưng cho người không tinh tấn không được phước lớn. Cho người tinh tấn sẽ được phước lớn.’”</p>
-<span class="kinh-cite">MA 133 - T26 0630b18–b24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0630b18–b24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 Tấm lòng rộng mở ấy — quy y Tam Bảo mà không cắt đứt sự rộng rãi với người tu truyền thống khác — khiến Ưu-ba-ly **quy y lần thứ hai**.
@@ -228,7 +228,7 @@ Thấy tâm Ưu-ba-ly đã thuần thục, Thế Tôn thuyết pháp **theo th�
 <p class="han">於是，世尊為優婆離居士說法，勸發渴仰，成就歡喜，無量方便為彼說法，勸發渴仰。成就歡喜已，如諸佛法，先說端正法，聞者歡悅，謂說施、說戒、說生天法，毀呰欲為災患，生死為穢，稱歎無欲為妙，道品白淨。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Thế Tôn vi ưu bà ly cư sĩ thuyết pháp, khuyến phát khát ngưỡng, thành tựu hoan hỷ, vô lượng phương tiện vị bỉ thuyết pháp, khuyến phát khát ngưỡng. Thành tựu hoan hỷ dĩ, như chư Phật pháp, tiên thuyết đoan chính pháp, văn giả hoan duyệt, vị thuyết thí, thuyết giới, thuyết sinh thiên pháp, hủy tử dục vi tai hoạn, sinh tử vi uế, xưng thán vô dục vi diệu, đạo phẩm bạch tịnh.</p>
 <p class="viet">Khi ấy Đức Thế Tôn thuyết pháp cho Cư sĩ Ưu-ba-ly, khuyến phát khát ngưỡng, thành tựu hoan hỷ. Sau khi bằng vô lượng phương tiện thuyết pháp, khuyến phát khát ngưỡng, thành tựu hoan hỷ rồi, như pháp của chư Phật, Đức Phật trước hết nói pháp thuận thứ khiến người nghe hoan hỷ, ấy là nói pháp bố thí, trì giới, sanh thiên, chê bai dục là tai hoạn, sanh tử là ô uế; khen vô dục là đạo phẩm vi diệu, là bạch tịnh.</p>
-<span class="kinh-cite">MA 133 - T26 0630b28–0630c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0630b28–0630c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 Như tấm vải trắng dễ thấm màu nhuộm, ngay tại chỗ ngồi Ưu-ba-ly **thấy bốn Thánh đế, thấy pháp, đắc pháp, đoạn nghi, trụ quả chứng**. Rồi ông đứng dậy làm lễ Phật và **quy y lần thứ ba**.
@@ -237,7 +237,7 @@ Như tấm vải trắng dễ thấm màu nhuộm, ngay tại chỗ ngồi Ưu-b
 <p class="han">世尊便為彼說苦、習、滅、道。優婆離居士即於坐中見四聖諦，苦、習、滅、道，猶如白素，易染為色。如是優婆離居士即於坐中見四聖諦，苦、習、滅、道。於是，優婆離居士見法得法，覺白淨法，斷疑度惑，更無餘尊，不復從他，無有猶豫，已住果證，於世尊法得無所畏。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn tiện vị bỉ thuyết khổ, tập, diệt, đạo. Ưu bà ly cư sĩ tức ư tọa trung kiến tứ thánh đế, khổ, tập, diệt, đạo, do như bạch tố, dịch nhiễm vi sắc. Như thị ưu bà ly cư sĩ tức ư tọa trung kiến tứ thánh đế, khổ, tập, diệt, đạo. Ư thị, ưu bà ly cư sĩ kiến pháp đắc pháp, giác bạch tịnh pháp, đoạn nghi độ hoặc, cánh vô dư tôn, bất phục tùng tha, vô hữu do dự, dĩ trụ quả chứng, ư Thế Tôn pháp đắc vô sở úy.</p>
 <p class="viet">Rồi như pháp chánh yếu mà chư Phật đã nói, Đức Thế Tôn liền nói Khổ, Tập, Diệt, Đạo cho ông nghe. Cư sĩ Ưu-ba-ly ngay tại chỗ ngồi đã thấy bốn Thánh đế Khổ, Tập, Diệt, Đạo. Cũng như vải trắng dễ nhuộm sắc màu; cũng vậy, Cư sĩ Ưu-ba-ly ngay tại chỗ ngồi thấy bốn Thánh đế Khổ, Tập, Diệt, Đạo. Ngay khi đó, Cư sĩ Ưu-ba-ly thấy pháp, đắc pháp, biết pháp bạch tịnh, đoạn nghi độ hoặc, không còn tôn thờ ai khác, không theo ai khác, không còn do dự, đã trụ quả chứng. Đối với pháp của Thế Tôn được vô sở úy, liền rời chỗ ngồi đứng dậy làm lễ Đức Phật:</p>
-<span class="kinh-cite">MA 133 - T26 0630c07–c13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0630c07–c13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ưu-ba-ly đóng cửa với Ni-kiền
@@ -248,7 +248,7 @@ Về nhà, Ưu-ba-ly dặn người giữ cửa: từ nay **đóng cửa với c
 <p class="han">汝等當知，我今則為世尊弟子，從今日始，諸尼揵來，莫聽入門，唯聽世尊四眾弟子，比丘、比丘尼、優婆塞、優婆私入。若尼揵來者，當語彼言：『尊者！優婆離居士今受佛化，化作弟子，則不聽諸尼揵入門，唯聽世尊四眾弟子，比丘、比丘尼、優婆塞、優婆私入。若須食者，便可住此，當出食與。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ đẳng đương tri, ngã kim tắc vi Thế Tôn đệ tử, tùng kim nhật thủy, chư Ni-kiền lai, mạc thính nhập môn, duy thính Thế Tôn tứ chúng đệ tử, Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, ưu bà tư nhập. Nhược Ni-kiền lai giả, đương ngữ bỉ ngôn: ‘Tôn giả! Ưu bà ly cư sĩ kim thọ Phật hóa, hóa tác đệ tử, tắc bất thính chư Ni-kiền nhập môn, duy thính Thế Tôn tứ chúng đệ tử, Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, ưu bà tư nhập. Nhược tu thực giả, tiện khả trụ thử, đương xuất thực dữ.</p>
 <p class="viet">“Các ngươi nên biết, nay ta là đệ tử của Đức Thế Tôn. Từ nay về sau, các Ni-kiền tử đến chớ cho vào cửa, chỉ cho bốn chúng đệ tử của Đức Thế Tôn là Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di vào mà thôi. Nếu có Ni-kiền đến thì nói với họ rằng: ‘Tôn giả, Cư sĩ Ưu-ba-ly nay được Phật cải hóa, đã hóa làm đệ tử Phật, nên không cho các Ni-kiền vào cửa, chỉ cho bốn chúng đệ tử của Đức Thế Tôn là Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di vào mà thôi. Nếu người cần thức ăn, hãy đứng đó, sẽ đem thức ăn ra cho.”</p>
-<span class="kinh-cite">MA 133 - T26 0630c17–c24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0630c17–c24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Tin đến tai Ni-kiền — hai lần bị chặn cửa
@@ -259,7 +259,7 @@ Trường Khổ Hạnh nghe tin, chạy đến báo Ni-kiền Thân Tử: "Đây
 <p class="han">尊者！優婆離居士今受佛化，化作弟子，則不聽諸尼揵入門，唯聽世尊四眾弟子，比丘、比丘尼、優婆塞、優婆私入。若須食者，便可住此，當出食與。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả! Ưu bà ly cư sĩ kim thọ Phật hóa, hóa tác đệ tử, tắc bất thính chư Ni-kiền nhập môn, duy thính Thế Tôn tứ chúng đệ tử, Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, ưu bà tư nhập. Nhược tu thực giả, tiện khả trụ thử, đương xuất thực dữ.</p>
 <p class="viet">“Tôn giả, Cư sĩ Ưu-ba-ly nay đã được Phật cải hóa, hóa thành đệ tử Phật rồi, nên không cho các Ni-kiền vào cửa, chỉ cho bốn chúng đệ tử của Thế Tôn là Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di vào thôi. Nếu ngài muốn nhận thức ăn thì nên đứng đó, con sẽ đem thức ra cho.</p>
-<span class="kinh-cite">MA 133 - T26 0630c21–c24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0630c21–c24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 Trường Khổ Hạnh báo lại; Thân Tử vẫn không tin, cuối cùng **đích thân cùng năm trăm Ni-kiền kéo đến** — cũng bị chặn, phải nhờ người giữ cửa vào thưa rằng mình muốn gặp. Ưu-ba-ly sai trải tòa ngồi ở cửa giữa, **tự mình leo lên ngồi kiết già**, rồi mới cho mời thầy cũ vào.
@@ -273,7 +273,7 @@ Trước kia, hễ thấy Thân Tử từ xa, Ưu-ba-ly liền ra đón, lấy c
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cư sĩ! Nhữ ưng nhĩ da? Tự thượng cao tọa, kết già phu tọa, dữ nhân cộng ngữ, như xuất gia giả học đạo vô dị.” Ưu bà ly cư sĩ ngữ viết: “Tôn nhân! Ngã tự hữu vật, dục dữ tiện dữ, bất dữ tiện bất dữ, thử tọa ngã hữu, thị cố ngã ngôn: ‘Hữu tọa, dục tọa tùy ý.’</p>
 <p class="viet">“Cư sĩ, ông làm như vậy phải lẽ chăng? Tự mình lên tòa cao ngồi kiết già cùng nói chuyện với người như người xuất gia học đạo không khác?”</p>
 <p class="viet">“Tôn nhân, tôi có đồ vật của mình, muốn cho thì cho, không cho thì không cho. Chỗ ngồi này là của tôi, cho nên tôi nói có chỗ ngồi, muốn ngồi xin tùy ý.”</p>
-<span class="kinh-cite">MA 133 - T26 0631c04–c08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0631c04–c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 Thân Tử mắng ông "muốn hàng phục Sa-môn Cù-đàm nhưng khi trở về đã bị hàng phục", ví như người vào rừng tìm con mắt mà về bị mất mắt, như người vì khát xuống ao mà trở lên vẫn khát.
@@ -282,7 +282,7 @@ Thân Tử mắng ông "muốn hàng phục Sa-môn Cù-đàm nhưng khi trở v
 <p class="han">居士！何以故爾？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cư sĩ! Hà dĩ cố nhĩ?</p>
 <p class="viet">“Cư sĩ, vì sao như vậy? Muốn hàng phục Sa-môn Cù-đàm nhưng khi trở về đã bị hàng phục. Cũng như có người vào rừng để tìm con mắt, nhưng khi trở về bị mất con mắt. Cũng vậy, Cư sĩ, muốn đến hàng phục Sa-môn Cù-đàm nhưng khi trở về đã bị hàng phục. Cũng như người vì khát mà xuống ao; nhưng trở lên vẫn cứ khát. Cư sĩ cũng như vậy, muốn đi chinh phục Sa-môn Cù-đàm, thì bị chinh phục ngược trở lại. Cư sĩ, vì sao như vậy?”</p>
-<span class="kinh-cite">MA 133 - T26 0631c09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0631c09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Dụ con khỉ và áo Ba-la-nại
@@ -293,7 +293,7 @@ Thân Tử mắng ông "muốn hàng phục Sa-môn Cù-đàm nhưng khi trở v
 <p class="han">獼猴忍受色，不能堪忍擣，若擣則命終，終不可椎打，此是臭穢囊，獼猴滿不淨。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Di hầu nhẫn thọ sắc, bất năng kham nhẫn đảo, nhược đảo tắc mạng chung, chung bất khả chuy đả, thử thị xú uế nang, di hầu mãn bất tịnh.</p>
 <p class="viet">Khỉ nhỏ tiếp nhận sắc,<br>Chứ không thể đảo nhồi.<br>Nếu nhồi, nó sẽ chết;<br>Chịu sao được với chày?<br>Đây là đãy xú uế,<br>Khỉ con đầy bất tịnh.</p>
-<span class="kinh-cite">MA 133 - T26 0632a09–a11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0632a09–a11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 Ngược lại, **chiếc áo Ba-la-nại trắng sạch** thì chịu được cả nhuộm, đập lẫn ủi, càng làm càng mềm mại và sáng đẹp — đó là dụ cho lời dạy của các Đức Như Lai, "chỉ nhuộm trí tuệ, không nhuộm ngu si".
@@ -302,7 +302,7 @@ Ngược lại, **chiếc áo Ba-la-nại trắng sạch** thì chịu được 
 <p class="han">如波羅［木＊奈］衣，白淨忍受色，擣已則柔軟，光色增益好。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như ba la □ y, bạch tịnh nhẫn thọ sắc, đảo dĩ tắc nhu nhuyễn, quang sắc tăng ích hảo.</p>
 <p class="viet">Như vải Ba-la-nại,<br>Trắng sạch, chịu sắc màu;<br>Đập xong thời mềm mại,<br>Sáng chói, càng thêm đẹp.</p>
-<span class="kinh-cite">MA 133 - T26 0632a20–a21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0632a20–a21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 ## "Huyễn thuật" được lật ngược
@@ -313,7 +313,7 @@ Thân Tử gắt: "Ông đã bị Sa-môn Cù-đàm biến hóa bằng chú huy�
 <p class="han">尊人！善幻化呪，極善幻化呪。尊人！彼幻化呪令我父母長夜得利饒益，安隱快樂，及其妻子、奴婢、作使、那難陀國王，及一切世間，天及魔梵、沙門、梵志，從人至天，令彼長夜得利饒益，安隱快樂。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn nhân! Thiện huyễn hóa chú, cực thiện huyễn hóa chú. Tôn nhân! Bỉ huyễn hóa chú lệnh ngã phụ mẫu trường dạ đắc lợi nhiêu ích, an ổn khoái lạc, cập kỳ thê tử, nô tỳ, tác sử, na Nan-đà quốc vương, cập nhất thiết thế gian, thiên cập ma phạm, Sa-môn, Phạm chí, tùng nhân chí thiên, lệnh bỉ trường dạ đắc lợi nhiêu ích, an ổn khoái lạc.</p>
 <p class="viet">“Tôn nhân, thật tốt đẹp loại chú huyễn hóa ấy, rất tốt đẹp loại chú huyễn hóa. Thưa Tôn nhân, loại chú huyễn hóa đó làm cho cha mẹ tôi được lợi ích an ổn, khoái lạc lâu dài; vợ con, nô tỳ, người giúp việc, quốc vương Na-nan-đà và tất cả thế gian, chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, từ người đến trời, làm cho họ được lợi ích an ổn khoái lạc lâu dài.”</p>
-<span class="kinh-cite">MA 133 - T26 0632a26–0632b01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0632a26–0632b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 ## "Vậy ông là đệ tử của ai?" — bài kệ tán thán
@@ -325,7 +325,7 @@ Thân Tử vặn: cả cõi Na-nan-đà đều biết Ưu-ba-ly là đệ tử N
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hùng mãnh ly ngu si, đoạn uế chỉnh hàng phục, vô địch vi diệu tư, học giới thiền trí tuệ. An ổn vô hữu cấu, Phật đệ tử bà ly, đại thánh tu tập dĩ, đắc đức thuyết tự tại. Thiện niệm diệu chính quán, bất cao diệc bất hạ, bất động thường tự tại, Phật đệ tử bà ly. Vô khúc thường tri túc, xả ly xan đắc mãn, tác Sa-môn thành giác, hậu thân tôn đại sĩ. Vô tỳ vô hữu trần, Phật đệ tử bà ly, vô tật bất khả lượng, thậm thâm đắc mâu ni. Thường an ổn dũng mãnh, trụ pháp vi diệu tư, điều ngự thường bất hí, Phật đệ tử bà ly. Đại long lạc trụ cao, kết tận đắc giải thoát, ưng biện tài thanh tịnh, tuệ sinh ly ưu thích. Bất hoàn hữu Thích-ca, Phật đệ tử bà ly, chính khứ thiền tư duy, vô hữu nhiễu thanh tịnh. Thường tiếu vô hữu khuể, lạc ly đắc đệ nhất, vô úy thường chuyên tinh, Phật đệ tử bà ly. Thất tiên vô dữ đẳng, tam đạt đãi đắc phạm, tịnh dục như minh đăng, đắc tức chỉ oán kết. Dũng mãnh cực thanh tịnh, Phật đệ tử bà ly, đắc tức tuệ như địa, đại tuệ trừ thế tham. Khả từ vô thượng nhãn, thượng sĩ vô dữ đẳng, ngự giả vô hữu khuể, Phật đệ tử bà ly. Đoạn vọng vô thượng thiện, thiện điều vô tỳ ngự, vô thượng thường hoan hỷ, vô nghi hữu quang minh. Đoạn mạn vô thượng giác, Phật đệ tử bà ly, đoạn ái vô tỳ giác, vô yên vô hữu □. Như khứ vi Thiện Thệ, vô tỳ vô dữ đẳng, danh xưng dĩ đãi chính, Phật đệ tử bà ly. Thử thị bách nan Phật, bản vị tằng tư duy, ưu bà ly sở thuyết, chư thiên lai chí bỉ. Thiện trợ gia chư biện, như pháp như kỳ nhân, Ni-kiền thân tử vấn, Phật thập lực đệ tử.</p>
 <p class="viet">“Tôn nhân, hãy nghe điều tôi nói đây:</p>
 <p class="viet">Đại Hùng, trừ si ngốc;<br>Diệt uế, hàng phục địch.<br>Vô địch, vi diệu tư,<br>Học giới, thiền, trí tuệ;<br>An ổn không bợn nhơ:<br>Ba-ly đệ tử Phật.<br>Đại Thánh đã tu tập;<br>Thành đức tự tại thuyết.<br>Khéo niệm, quán sát mầu;<br>Không thấp, cũng không cao;<br>Bất động, thường tự tại:<br>Ba-ly đệ tử Phật.<br>Không cong, thường biết đủ;<br>Thỏa mãn, trừ xan tham;<br>Thành Sa-môn giác ngộ,<br>Tôn đại sĩ, hậu thân,<br>Vô tỷ, không nhiễm trần:<br>Ba-ly đệ tử Phật.<br>Bao dung, không ganh ghét;<br>Đấng Tịch Mặc nhiệm mầu,<br>Dũng mãnh, hằng an ổn;<br>Trụ pháp, vi diệu tư,<br>Chế ngự, không hý bỡn;<br>Ba-ly đệ tử Phật.<br>Đại long sống vượt tục,<br>Giải trừ mọi sử kiết,<br>Ưng thanh tịnh biện tài,<br>Tuệ phát, dứt vui buồn;<br>Đức Thích-ca, cõi ngoài;<br>Ba-ly đệ tử Phật.<br>Thiền tư duy Chánh pháp,<br>Thanh tịnh, nhiễu loạn trừ;<br>Thường cười, không hờn giận;<br>Đệ nhất đời viễn ly.<br>Thường chuyên tinh, vô úy:<br>Ba Ly đệ tử Phật.<br>Đấng Thất Tiên vô đẳng,<br>Chứng tịnh hạnh, tam minh.<br>Tắm sạch, như đèn sáng<br>Yên nghỉ, dứt oán kết;<br>Dũng mãnh, cực thanh tịnh:<br>Ba-ly đệ tử Phật.<br>Tịch tĩnh, tuệ như đất;<br>Đại trí, trừ trừ tham lam;<br>Đáng thờ, con mắt siêu;<br>Thượng sỹ không ai sánh;<br>Tự điều ngự, triệt sân;<br>Ba-ly đệ tử Phật.<br>Đoạn dục, vô thượng thiện;<br>Khéo điều ngự vô song;<br>Vô thượng thường hoan hỷ;<br>Trừ nghi, rực sắc quang;<br>Đoạn mạn, vô thượng giác;<br>Ba-ly đệ tử Phật.<br>Đoạn ái, giác tối thượng;<br>Khói tan, lửa đã tắt;<br>Đấng Như Khứ, Thiện Thệ;<br>Đấng Vô Đẳng, Tối Tôn;<br>Đấng Đại Danh, Chân Chánh;<br>Ba-ly đệ tử Phật.<br>Trăm lời tán Phật này,<br>Tự phát, không cần suy.<br>Những sự Ba-ly nói,<br>Chư Thiên đến hội tề.<br>Khéo gia sức hùng biện;<br>Đúng pháp, đúng nhân tài.<br>Ni-kiền thân tử hỏi:<br>‘Đệ tử của Như Lai’.</p>
-<span class="kinh-cite">MA 133 - T26 0632b06–0632c10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0632b06–0632c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 Thân Tử ngỡ ngàng hỏi ông ca ngợi Sa-môn Cù-đàm "với ý gì". Ưu-ba-ly đáp bằng một ví dụ đẹp: như thầy trò người làm tràng hoa, từ **nhiều loại hoa** có thể kết thành những tràng hoa — Như Lai có vô lượng đức đáng xưng tán, nên ông ca ngợi.
@@ -335,7 +335,7 @@ Thân Tử ngỡ ngàng hỏi ông ca ngợi Sa-môn Cù-đàm "với ý gì". �
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cư sĩ! Nhữ dĩ hà ý xưng thán Sa-môn Cù-đàm da?” Ưu bà ly cư sĩ báo viết: “Tôn nhân! Thính ngã thuyết dụ, tuệ giả văn dụ tắc giải kỳ nghĩa. Do thiện man sư, man sư đệ tử, thái chủng chủng hoa, dĩ trường diên kết tác chủng chủng man. Như thị, tôn nhân! Như Lai, vô sở trước, đẳng chính giác hữu vô lượng xưng thán, ngã chi sở tôn, dĩ cố xưng thán.</p>
 <p class="viet">“Cư sĩ, ông ca ngợi Sa-môn Cù-đàm với ý gì?”</p>
 <p class="viet">“Hãy nghe tôi nói dụ, người trí nghe dụ thì hiểu rõ ý nghĩa. Như thầy trò người làm tràng hoa, chọn các loại hoa, dùng dây dài kết làm các loại tràng hoa. Cũng vậy, này Tôn nhân, Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, có vô lượng xưng tán, là đấng tối tôn thờ, nên tôi ca ngợi.”</p>
-<span class="kinh-cite">MA 133 - T26 0632c11–c16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0632c11–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -347,7 +347,7 @@ Ngay khi Ưu-ba-ly nói pháp ấy, ông **xa lìa trần cấu, con mắt pháp
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thuyết thử pháp thời, ưu bà ly cư sĩ viễn trần ly cấu, chư pháp pháp nhãn sinh; Ni-kiền thân tử tức thổ nhiệt huyết, chí ba hòa quốc, dĩ thử ác hoạn, tầm tiện mạng chung. Phật thuyết như thị. Ưu bà ly cư sĩ văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Khi nói pháp này, Cư sĩ Ưu-ba-ly xa lìa trần cấu, phát sanh con mắt pháp thấy các pháp. Ni-kiền Thân Tử liền mửa máu nóng, rồi đến nước Bà-hòa vì bệnh này mà mạng chung.</p>
 <p class="viet">Phật nói như vậy, Cư sĩ Ưu-ba-ly nghe lời Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 133 - T26 0632c16–c19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0632c16–c19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -365,7 +365,7 @@ Ngay khi Ưu-ba-ly nói pháp ấy, ông **xa lìa trần cấu, con mắt pháp
 - **Pāḷi tạng:** bản tương đương đầy đủ là **[MN56 - Kinh Ưu-ba-ly (Upāli Sutta)](/blog/mn56-kinh-uu-ba-ly-upali/)** (Majjhima Nikāya), đã đăng trên cusiminhvan.com. Hai bản kể cùng một câu chuyện, cùng khung "ba phạt / ba nghiệp" và kết thúc bằng việc Nāṭaputta thổ huyết. Theo `index.json` của kho, đây là bản song tạng duy nhất được liệt kê; các bản Hán/Phạn/Tạng lẻ khác (nếu có trong danh mục SuttaCentral) **chưa đối chiếu**.
 - **Những điểm khác giữa hai bản:**
 
-| Điểm | MA133 (Hán — Tuệ Sỹ) | MN56 (Pāḷi — Thích Minh Châu) |
+| Điểm | MA133 (Hán — HT. Thích Tuệ Sỹ) | MN56 (Pāḷi — HT. Thích Minh Châu) |
 |---|---|---|
 | Nhân vật đến trước | Ni-kiền Trường Khổ Hạnh (<span class="han">長苦行</span>) | Dīgha Tapassī (Trường Khổ Hạnh Giả) |
 | Tôn sư Ni-kiền | Ni-kiền Thân Tử (<span class="han">尼揵親子</span>) | Nigaṇṭha Nāṭaputta |

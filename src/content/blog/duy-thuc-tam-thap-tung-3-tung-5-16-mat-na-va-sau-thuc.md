@@ -12,7 +12,7 @@ faq:
   - { q: "Mạt-na thức chấp cái gì làm ngã?", a: "Tụng 5 nói Mạt-na nương nơi A-lại-da và duyên A-lại-da, tức lấy thức thứ tám làm đối tượng mà chấp làm ngã, đi cùng bốn phiền não ngã si, ngã kiến, ngã mạn, ngã ái." }
   - { q: "Sáu nhóm tâm sở trong tụng 9 là gì?", a: "Biến hành, biệt cảnh, thiện, phiền não, tùy phiền não và bất định. Tụng 10-14 liệt kê đủ 51 tâm sở thuộc sáu nhóm này." }
   - { q: "Khi nào ý thức không hiện khởi?", a: "Tụng 16 kể năm trường hợp: sinh vào cõi trời Vô tưởng, hai định vô tâm (vô tưởng định và diệt tận định), ngủ say không mộng và ngất xỉu." }
-source: "CBETA, T31, no. 1586 (Thế Thân tạo, Huyền Trang dịch) · Bản Việt HT. Thích Thiện Hoa (anphat.org)"
+source: "CBETA, T31, no. 1586 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) · Bản Việt HT. Thích Thiện Hoa (anphat.org)"
 draft: false
 ---
 
@@ -135,6 +135,6 @@ Hình ảnh <span class="han">如濤波依水</span> <span class="hanviet-inline
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T31, no. 1586, 唯識三十論頌, Thế Thân tạo, Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1586_001</a> (CBETA, CC BY-NC-SA).
+- **Hán văn:** CBETA, T31, no. 1586, 唯識三十論頌, Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1586_001</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** HT. Thích Thiện Hoa dịch, *Duy thức tam thập tụng* (chánh văn), trong *Duy thức học*, quyển V - <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">anphat.org</a>. Chính tả giữ theo nguồn; chỗ thiếu sót được ghi chú trong bài.
 - **Đối chiếu:** MN 148 Chachakka, MN 43 Mahāvedalla, MN 9 Sammādiṭṭhi.

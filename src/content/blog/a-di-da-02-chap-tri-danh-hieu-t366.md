@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "a-di-đà", "tịnh độ", "niệm phật", "ch�
 work: "Phật Thuyết A-di-đà Kinh (佛說阿彌陀經)"
 heroImage: "/images/posts/dai-thua-a-di-da-02-hero-v3.webp"
 heroAlt: "Kinh A-di-đà bài 2 — chữ Hán 一心不亂, nhãn Đại Thừa"
-source: "CBETA, T12, no. 366 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
+source: "CBETA, T12, no. 366 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 ---
 
@@ -96,7 +96,7 @@ Liền sau đó, kinh nói thêm: ai **đã phát nguyện, đang phát nguyện
 
 Chính trong hoàn cảnh ấy, pháp môn này bị gọi là **"pháp mà tất cả thế gian khó tin"** (<span class="han">一切世間難信之法</span>). Khó tin vì sao? Có thể vì nó quá đơn giản: chỉ niệm danh hiệu mà được sinh về một cõi lý tưởng. Người quen tin rằng mọi thứ đều phải đánh đổi bằng nỗ lực lớn sẽ thấy khó chấp nhận. Nhưng như đoạn chấp trì danh hiệu ở trên đã cho thấy, sự đơn giản ấy **không có nghĩa là dễ**: điều kiện là nhất tâm bất loạn, và một niềm tin, một nguyện lực đủ sâu.
 
-Câu kết của kinh giống như nhiều kinh khác: Xá-lợi-phất, các Tỳ-kheo, trời, người, a-tu-la nghe Phật nói đều vui mừng, tin nhận, đảnh lễ rồi lui ra.
+Câu kết của kinh giống như nhiều kinh khác: Tôn giả Xá-lợi-phất, các Tỳ-kheo, trời, người, a-tu-la nghe Phật nói đều vui mừng, tin nhận, đảnh lễ rồi lui ra.
 
 <img src="/images/posts/dai-thua-a-di-da-02-tin-nguyen-hanh.webp" alt="Sơ đồ: ba yếu tố tín, nguyện, hạnh trong Kinh A-di-đà — tin lời chư Phật sáu phương, nguyện sinh Cực Lạc, chấp trì danh hiệu nhất tâm bất loạn" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
@@ -122,12 +122,12 @@ Truyền thống Tịnh độ tóm Kinh A-di-đà vào ba chữ **Tín, Nguyện
 
 ## Tra cứu trong bài
 
-- [Xá-lợi-phất (Sāriputta)](/tra-cuu/sariputta/)
+- [Tôn giả Xá-lợi-phất (Sāriputta)](/tra-cuu/sariputta/)
 - [Tướng đại nhân](/tra-cuu/dai-nhan-tuong/)
 - [Bồ-tát](/tra-cuu/bo-tat/)
 - [Niết-bàn](/tra-cuu/niet-ban/)
 - [Đại Thừa](/tra-cuu/dai-thua/)
-- [Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
+- [Ngài Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
 
 ## Đọc tiếp
 

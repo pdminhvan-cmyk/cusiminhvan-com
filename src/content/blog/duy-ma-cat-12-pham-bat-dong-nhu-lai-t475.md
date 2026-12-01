@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "duy-ma-cật", "t475", "a-súc", "bất động nh
 work: "Duy-ma-cật Sở Thuyết Kinh (維摩詰所說經) - phẩm 12"
 heroImage: "/images/posts/dai-thua-duy-ma-cat-12-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 12/13 - chữ Hán 見阿閦佛品, mặt trời mọc trên mặt hồ và đàn chim, nhãn Đại Thừa"
-source: "CBETA, T14, no. 475 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
+source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
 ---
 
@@ -47,7 +47,7 @@ Bản Việt trích là của **HT. Thích Duy Lực**; mỗi khối trích ghi 
 <span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 555a25-b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_003" target="_blank" rel="noopener">CBETA T0475, quyển 3</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">phapthihoi.org (PDF)</a>)</span>
 </div></div>
 
-Xá-lợi-phất hỏi một câu rất bình thường: ông từ đâu mất đi mà sinh vào đây? Duy-ma-cật hỏi lại: pháp ông chứng có sanh có mất không? Như người huyễn do nhà ảo thuật làm ra, có ai "chết đi" và "sinh lại" thật đâu. Kinh nói "mất" là tướng tan hoại, "sanh" là tướng tiếp nối - đều là tiến trình chứ không có một cái ta đi qua đi lại. Đây là cách nhìn của Duyên khởi trong kinh Pali: không phải "ai" tái sinh, mà các duyên tiếp nối (SN 12.35 bác cả hai câu hỏi "ai già chết?"). Điều kinh giữ lại rất thực tế: "dù mất mà thiện căn không hết, dù sanh mà ác không tăng".
+Tôn giả Xá-lợi-phất hỏi một câu rất bình thường: ông từ đâu mất đi mà sinh vào đây? Duy-ma-cật hỏi lại: pháp ông chứng có sanh có mất không? Như người huyễn do nhà ảo thuật làm ra, có ai "chết đi" và "sinh lại" thật đâu. Kinh nói "mất" là tướng tan hoại, "sanh" là tướng tiếp nối - đều là tiến trình chứ không có một cái ta đi qua đi lại. Đây là cách nhìn của Duyên khởi trong kinh Pali: không phải "ai" tái sinh, mà các duyên tiếp nối (SN 12.35 bác cả hai câu hỏi "ai già chết?"). Điều kinh giữ lại rất thực tế: "dù mất mà thiện căn không hết, dù sanh mà ác không tăng".
 
 ## Mặt trời không hợp với bóng tối
 
@@ -59,7 +59,7 @@ Xá-lợi-phất hỏi một câu rất bình thường: ông từ đâu mất �
 <span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 555b08-b14 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_003" target="_blank" rel="noopener">CBETA T0475, quyển 3</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">phapthihoi.org (PDF)</a>)</span>
 </div></div>
 
-Được biết Duy-ma-cật đến từ cõi Diệu Hỷ thanh tịnh, Xá-lợi-phất lạ lùng: sao lại bỏ cõi sạch để đến chỗ nhiều sân hận này? Ông hỏi: mặt trời mọc có hòa với bóng tối không? Mặt trời đi qua cõi đời để soi sáng; Bồ-tát sanh vào cõi bất tịnh mà không "hợp" với ngu tối, chỉ để dẹp tối. Kinh Pháp Cú (172-173) có hình ảnh rất gần: người trước buông lung sau tỉnh ngộ "chiếu sáng thế gian như trăng thoát khỏi mây". Phần sau của phẩm kể cõi Diệu Hỷ được đưa vào cõi này như cầm một tràng hoa; Phật nói ai muốn có cõi tịnh như vậy thì "học theo hạnh của Bất Động Như Lai" - tịnh độ là kết quả của hạnh, không phải món quà ban xuống.
+Được biết Duy-ma-cật đến từ cõi Diệu Hỷ thanh tịnh, Tôn giả Xá-lợi-phất lạ lùng: sao lại bỏ cõi sạch để đến chỗ nhiều sân hận này? Ông hỏi: mặt trời mọc có hòa với bóng tối không? Mặt trời đi qua cõi đời để soi sáng; Bồ-tát sanh vào cõi bất tịnh mà không "hợp" với ngu tối, chỉ để dẹp tối. Kinh Pháp Cú (172-173) có hình ảnh rất gần: người trước buông lung sau tỉnh ngộ "chiếu sáng thế gian như trăng thoát khỏi mây". Phần sau của phẩm kể cõi Diệu Hỷ được đưa vào cõi này như cầm một tràng hoa; Phật nói ai muốn có cõi tịnh như vậy thì "học theo hạnh của Bất Động Như Lai" - tịnh độ là kết quả của hạnh, không phải món quà ban xuống.
 
 ## Ý nghĩa
 

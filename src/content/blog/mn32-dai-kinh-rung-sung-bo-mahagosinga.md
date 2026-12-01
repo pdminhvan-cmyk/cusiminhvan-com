@@ -13,13 +13,13 @@ source: "SuttaCentral — MN 32 (Mahāgosiṅga Sutta), Pāḷi Mahāsaṅgīti 
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Một đêm rằm, khu rừng ta-la [Gosinga](/tra-cuu/gosinga/) nở hoa tỏa hương. Năm vị đại đệ tử rủ nhau đến [Tôn giả Sāriputta](/tra-cuu/sariputta/) nghe pháp. Sāriputta hỏi lần lượt từng vị cùng một câu: **hạng Tỷ-kheo nào làm sáng chói khu rừng này?** Sáu câu trả lời thành sáu lý tưởng — [Ānanda](/tra-cuu/ananda/) đa văn, [Revata](/tra-cuu/revata/) ưa tịnh cư, [Anuruddha](/tra-cuu/anuruddha/) thiên nhãn, [Mahā Kassapa](/tra-cuu/mahakassapa/) hạnh đầu-đà, [Mahā Moggallāna](/tra-cuu/moggallana/) đàm luận Abhidhamma, còn Sāriputta thì điều phục được tâm. Cả nhóm đến thưa Thế Tôn, Ngài ấn chứng cả sáu "lần lượt đều khéo trả lời". Sau cùng Ngài nêu lý tưởng thứ bảy của chính mình: vị Tỷ-kheo ngồi kiết-già, **quyết không rời chỗ ngồi cho đến khi tâm giải thoát** các [lậu hoặc](/tra-cuu/lau-hoac/).
+> **Tóm tắt nhanh:** Một đêm rằm, khu rừng ta-la [Gosinga](/tra-cuu/gosinga/) nở hoa tỏa hương. Năm vị đại đệ tử rủ nhau đến [Tôn giả Sāriputta](/tra-cuu/sariputta/) nghe pháp. Tôn giả Sāriputta hỏi lần lượt từng vị cùng một câu: **hạng Tỷ-kheo nào làm sáng chói khu rừng này?** Sáu câu trả lời thành sáu lý tưởng — [Tôn giả Ānanda](/tra-cuu/ananda/) đa văn, [Revata](/tra-cuu/revata/) ưa tịnh cư, [Anuruddha](/tra-cuu/anuruddha/) thiên nhãn, [Mahā Kassapa](/tra-cuu/mahakassapa/) hạnh đầu-đà, [Mahā Moggallāna](/tra-cuu/moggallana/) đàm luận Abhidhamma, còn Tôn giả Sāriputta thì điều phục được tâm. Cả nhóm đến thưa Thế Tôn, Ngài ấn chứng cả sáu "lần lượt đều khéo trả lời". Sau cùng Ngài nêu lý tưởng thứ bảy của chính mình: vị Tỷ-kheo ngồi kiết-già, **quyết không rời chỗ ngồi cho đến khi tâm giải thoát** các [lậu hoặc](/tra-cuu/lau-hoac/).
 
 > 🔗 **Song tạng:** Bản Hán tương đương — [MA184 - Kinh Ngưu Giác Sa-la Lâm](/blog/ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh/). Bản Hán có **bảy** vị đáp (thêm Tôn giả Ca-chiên-diên luận A-tỳ-đàm và Tôn giả Mục-kiền-liên nói về thần thông), còn bản Pāḷi chỉ có sáu.
 
 ## Bối cảnh
 
-Khác với phần lớn các kinh mở đầu bằng thành phố Thế Tôn đi khất thực, Chú giải (tr. 668) lưu ý Đại Kinh Rừng Sừng Bò chỉ nêu **chỗ ở** — khu vườn trong rừng ta-la [Gosinga](/tra-cuu/gosinga/) — vì đây là một "bài kinh lấy rừng làm duyên khởi" (<span class="deva" lang="pi-Deva">अरञ्ञनिदानक</span> *araññanidānaka*). Bấy giờ cùng trú nơi ấy có nhiều Thượng tọa đệ tử nổi tiếng: [Sāriputta](/tra-cuu/sariputta/), [Mahā Moggallāna](/tra-cuu/moggallana/), [Mahā Kassapa](/tra-cuu/mahakassapa/), [Anuruddha](/tra-cuu/anuruddha/), [Revata](/tra-cuu/revata/), [Ānanda](/tra-cuu/ananda/) — đều là những vị mà Chú giải (tr. 669) gọi là "có danh tiếng khắp nơi như mặt trời, mặt trăng giữa trời".
+Khác với phần lớn các kinh mở đầu bằng thành phố Thế Tôn đi khất thực, Chú giải (tr. 668) lưu ý Đại Kinh Rừng Sừng Bò chỉ nêu **chỗ ở** — khu vườn trong rừng ta-la [Gosinga](/tra-cuu/gosinga/) — vì đây là một "bài kinh lấy rừng làm duyên khởi" (<span class="deva" lang="pi-Deva">अरञ्ञनिदानक</span> *araññanidānaka*). Bấy giờ cùng trú nơi ấy có nhiều Thượng tọa đệ tử nổi tiếng: [Tôn giả Sāriputta](/tra-cuu/sariputta/), [Mahā Moggallāna](/tra-cuu/moggallana/), [Mahā Kassapa](/tra-cuu/mahakassapa/), [Anuruddha](/tra-cuu/anuruddha/), [Revata](/tra-cuu/revata/), [Tôn giả Ānanda](/tra-cuu/ananda/) — đều là những vị mà Chú giải (tr. 669) gọi là "có danh tiếng khắp nơi như mặt trời, mặt trăng giữa trời".
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN32 1</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">एवं मे सुतं – एकं समयं भगवा गोसिङ्गसालवनदाये विहरति सम्बहुलेहि अभिञ्‍ञातेहि अभिञ्‍ञातेहि थेरेहि सावकेहि सद्धिं – आयस्मता च सारिपुत्तेन आयस्मता च महामोग्गल्‍लानेन आयस्मता च महाकस्सपेन आयस्मता च अनुरुद्धेन आयस्मता च रेवतेन आयस्मता च आनन्देन, अञ्‍ञेहि च अभिञ्‍ञातेहि अभिञ्‍ञातेहि थेरेहि सावकेहि सद्धिं।</p>
@@ -29,7 +29,7 @@ Khác với phần lớn các kinh mở đầu bằng thành phố Thế Tôn đ
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn32/pli/ms" target="_blank" rel="noopener">mn32:1.1–1.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn32/vi/minh_chau" target="_blank" rel="noopener">mn32/vi/minh_chau</a>)</span>
 </div></div>
 
-Chiều hôm ấy, Tôn giả Mahā Moggallāna xả thiền, rủ Tôn giả Mahā Kassapa cùng đi đến Tôn giả Sāriputta để nghe pháp; Tôn giả Anuruddha cùng đi. Tôn giả Ānanda thấy ba vị đi, liền rủ Tôn giả Revata cùng theo. Cả một đoàn các bậc Thượng nhân lần lượt tìm đến chỗ Sāriputta — một chi tiết nhỏ cho thấy nếp sống "cùng nhau nghe pháp" của Tăng đoàn thời ấy.
+Chiều hôm ấy, Tôn giả Mahā Moggallāna xả thiền, rủ Tôn giả Mahā Kassapa cùng đi đến Tôn giả Sāriputta để nghe pháp; Tôn giả Anuruddha cùng đi. Tôn giả Ānanda thấy ba vị đi, liền rủ Tôn giả Revata cùng theo. Cả một đoàn các bậc Thượng nhân lần lượt tìm đến chỗ Tôn giả Sāriputta — một chi tiết nhỏ cho thấy nếp sống "cùng nhau nghe pháp" của Tăng đoàn thời ấy.
 
 <div class="kinh"><div class="kinh-head">Các Tôn giả rủ nhau đi nghe pháp - MN32 2–3</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">अथ खो आयस्मा महामोग्गल्‍लानो सायन्हसमयं पटिसल्‍लाना वुट्ठितो येनायस्मा महाकस्सपो तेनुपसङ्कमि; उपसङ्कमित्वा आयस्मन्तं महाकस्सपं एतदवोच – ‘‘आयामावुसो, कस्सप, येनायस्मा सारिपुत्तो तेनुपसङ्कमिस्साम धम्मस्सवनाया’’ति। ‘‘एवमावुसो’’ति खो आयस्मा महाकस्सपो आयस्मतो महामोग्गल्‍लानस्स पच्‍चस्सोसि। अथ खो आयस्मा च महामोग्गल्‍लानो आयस्मा च महाकस्सपो आयस्मा च अनुरुद्धो येनायस्मा सारिपुत्तो तेनुपसङ्कमिंसु धम्मस्सवनाय। अद्दसा खो आयस्मा आनन्दो आयस्मन्तञ्‍च महामोग्गल्‍लानं आयस्मन्तञ्‍च महाकस्सपं आयस्मन्तञ्‍च अनुरुद्धं येनायस्मा सारिपुत्तो तेनुपसङ्कमन्ते धम्मस्सवनाय। दिस्वान येनायस्मा रेवतो तेनुपसङ्कमि; उपसङ्कमित्वा आयस्मन्तं रेवतं एतदवोच – ‘‘उपसङ्कमन्ता खो अमू, आवुसो रेवत, सप्पुरिसा येनायस्मा सारिपुत्तो तेन धम्मस्सवनाय। आयामावुसो रेवत, येनायस्मा सारिपुत्तो तेनुपसङ्कमिस्साम धम्मस्सवनाया’’ति। ‘‘एवमावुसो’’ति खो आयस्मा रेवतो आयस्मतो आनन्दस्स पच्‍चस्सोसि। अथ खो आयस्मा च रेवतो आयस्मा च आनन्दो येनायस्मा सारिपुत्तो तेनुपसङ्कमिंसु धम्मस्सवनाय।</p>
@@ -46,7 +46,7 @@ Chiều hôm ấy, Tôn giả Mahā Moggallāna xả thiền, rủ Tôn giả Ma
 
 ## Khuôn chung của sáu câu trả lời
 
-Tôn giả Sāriputta thấy Revata và Ānanda từ xa đến, liền đón Ānanda và mở đầu bằng một **câu hỏi khung** mà về sau Tôn giả lặp lại y hệt với từng vị: tả cảnh rừng Gosinga đêm rằm rồi hỏi "hạng Tỷ-kheo nào có thể làm sáng chói khu rừng này?". Bản kinh chỉ chép đầy đủ câu hỏi ở lần hỏi Ānanda; những lần sau rút gọn bằng "… (như trên) …". Dưới đây trích **một lần** câu hỏi khung ấy.
+Tôn giả Sāriputta thấy Revata và Tôn giả Ānanda từ xa đến, liền đón Tôn giả Ānanda và mở đầu bằng một **câu hỏi khung** mà về sau Tôn giả lặp lại y hệt với từng vị: tả cảnh rừng Gosinga đêm rằm rồi hỏi "hạng Tỷ-kheo nào có thể làm sáng chói khu rừng này?". Bản kinh chỉ chép đầy đủ câu hỏi ở lần hỏi Tôn giả Ānanda; những lần sau rút gọn bằng "… (như trên) …". Dưới đây trích **một lần** câu hỏi khung ấy.
 
 <div class="kinh"><div class="kinh-head">Câu hỏi chung của Tôn giả Sāriputta - MN32 4</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">अद्दसा खो आयस्मा सारिपुत्तो आयस्मन्तञ्‍च रेवतं आयस्मन्तञ्‍च आनन्दं दूरतोव आगच्छन्ते। दिस्वान आयस्मन्तं आनन्दं एतदवोच – ‘‘एतु खो आयस्मा आनन्दो! स्वागतं आयस्मतो आनन्दस्स भगवतो उपट्ठाकस्स भगवतो सन्तिकावचरस्स! रमणीयं, आवुसो आनन्द, गोसिङ्गसालवनं, दोसिना रत्ति, सब्बफालिफुल्‍ला साला, दिब्बा, मञ्‍ञे, गन्धा सम्पवन्ति; कथंरूपेन, आवुसो आनन्द, भिक्खुना गोसिङ्गसालवनं सोभेय्या’’ति?</p>
@@ -60,7 +60,7 @@ Sáu vị trả lời theo sáu hướng, mỗi hướng là một sở trườn
 
 ### 1. Tôn giả Ānanda — bậc đa văn
 
-Ānanda nêu vị Tỷ-kheo **nghe nhiều, gìn giữ và tích tụ điều đã nghe** (*bahussuta*), thấu suốt những pháp "sơ thiện, trung thiện, hậu thiện", rồi **thuyết pháp cho bốn hội chúng** với văn cú viên dung nhằm đoạn trừ mọi [tùy miên](/tra-cuu/tuy-mien/). Đây chính là sở trường khiến Ānanda được tôn là bậc "đa văn đệ nhất".
+Tôn giả Ānanda nêu vị Tỷ-kheo **nghe nhiều, gìn giữ và tích tụ điều đã nghe** (*bahussuta*), thấu suốt những pháp "sơ thiện, trung thiện, hậu thiện", rồi **thuyết pháp cho bốn hội chúng** với văn cú viên dung nhằm đoạn trừ mọi [tùy miên](/tra-cuu/tuy-mien/). Đây chính là sở trường khiến Tôn giả Ānanda được tôn là bậc "đa văn đệ nhất".
 
 <div class="kinh"><div class="kinh-head">Lời Tôn giả Ānanda - MN32 4</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘इधावुसो सारिपुत्त, भिक्खु बहुस्सुतो होति सुतधरो सुतसन्‍निचयो। ये ते धम्मा आदिकल्याणा मज्झेकल्याणा परियोसानकल्याणा सात्था सब्यञ्‍जना; केवलपरिपुण्णं परिसुद्धं ब्रह्मचरियं अभिवदन्ति, तथारूपास्स धम्मा बहुस्सुता होन्ति, धाता, वचसा परिचिता, मनसानुपेक्खिता, दिट्ठिया सुप्पटिविद्धा। सो चतस्सन्‍नं परिसानं धम्मं देसेति परिमण्डलेहि पदब्यञ्‍जनेहि अनुप्पबन्धेहि अनुसयसमुग्घाताय। एवरूपेन खो, आवुसो सारिपुत्त, भिक्खुना गोसिङ्गसालवनं सोभेय्या’’ति।</p>
@@ -71,7 +71,7 @@ Sáu vị trả lời theo sáu hướng, mỗi hướng là một sở trườn
 
 ### 2. Tôn giả Revata — ưa tịnh cư, thành tựu chỉ-quán
 
-Sāriputta hỏi lại Revata đúng câu hỏi khung (kinh ghi "… như trên …"). Revata nêu vị Tỷ-kheo **ưa thích và vui thú đời sống tịnh cư** (<span class="deva" lang="pi-Deva">पटिसल्लान</span> *paṭisallāna*), nội tâm tu tập [chỉ (tịnh chỉ) và quán](/tra-cuu/chi-quan/), không gián đoạn thiền định, "luôn luôn lui tới các chỗ không tịch".
+Tôn giả Sāriputta hỏi lại Revata đúng câu hỏi khung (kinh ghi "… như trên …"). Revata nêu vị Tỷ-kheo **ưa thích và vui thú đời sống tịnh cư** (<span class="deva" lang="pi-Deva">पटिसल्लान</span> *paṭisallāna*), nội tâm tu tập [chỉ (tịnh chỉ) và quán](/tra-cuu/chi-quan/), không gián đoạn thiền định, "luôn luôn lui tới các chỗ không tịch".
 
 <div class="kinh"><div class="kinh-head">Lời Tôn giả Revata - MN32 5</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘इधावुसो सारिपुत्त, भिक्खु पटिसल्‍लानारामो होति पटिसल्‍लानरतो, अज्झत्तं चेतोसमथमनुयुत्तो अनिराकतज्झानो, विपस्सनाय समन्‍नागतो, ब्रूहेता सुञ्‍ञागारानं। एवरूपेन खो, आवुसो सारिपुत्त, भिक्खुना गोसिङ्गसालवनं सोभेय्या’’ति।</p>
@@ -123,7 +123,7 @@ Mười bốn pháp Kassapa vừa tự hành vừa tán thán:
 
 ### 5. Tôn giả Mahā Moggallāna — hai Tỷ-kheo đàm luận Abhidhamma
 
-Moggallāna nêu hình ảnh **hai Tỷ-kheo đàm luận về Abhidhamma** (A-tỳ-đàm): hỏi nhau, đáp được cho nhau mà không dừng lại vì bí, và cuộc đàm luận về pháp cứ thế tiếp tục trôi chảy.
+Tôn giả Moggallāna nêu hình ảnh **hai Tỷ-kheo đàm luận về Abhidhamma** (A-tỳ-đàm): hỏi nhau, đáp được cho nhau mà không dừng lại vì bí, và cuộc đàm luận về pháp cứ thế tiếp tục trôi chảy.
 
 <div class="kinh"><div class="kinh-head">Lời Tôn giả Mahā Moggallāna - MN32 8</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘इधावुसो सारिपुत्त, द्वे भिक्खू अभिधम्मकथं कथेन्ति, ते अञ्‍ञमञ्‍ञं पञ्हं पुच्छन्ति, अञ्‍ञमञ्‍ञस्स पञ्हं पुट्ठा विस्सज्‍जेन्ति, नो च संसादेन्ति, धम्मी च नेसं कथा पवत्तिनी होति। एवरूपेन खो, आवुसो सारिपुत्त, भिक्खुना गोसिङ्गसालवनं सोभेय्या’’ति।</p>
@@ -134,7 +134,7 @@ Moggallāna nêu hình ảnh **hai Tỷ-kheo đàm luận về Abhidhamma** (A-t
 
 ### 6. Tôn giả Sāriputta — điều phục được tâm
 
-Đến lượt Sāriputta, chính Moggallāna hỏi ngược lại Tôn giả câu hỏi khung. Sāriputta nêu vị Tỷ-kheo **điều phục được tâm, không để tâm điều phục mình**: muốn an trú quả nào vào buổi sáng, trưa hay chiều đều được như ý — ví như ông vua có tủ áo nhiều màu, muốn mặc cặp áo nào lúc nào tùy ý.
+Đến lượt Tôn giả Sāriputta, chính Tôn giả Moggallāna hỏi ngược lại Tôn giả câu hỏi khung. Tôn giả Sāriputta nêu vị Tỷ-kheo **điều phục được tâm, không để tâm điều phục mình**: muốn an trú quả nào vào buổi sáng, trưa hay chiều đều được như ý — ví như ông vua có tủ áo nhiều màu, muốn mặc cặp áo nào lúc nào tùy ý.
 
 <div class="kinh"><div class="kinh-head">Lời Tôn giả Sāriputta - MN32 9</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘इधावुसो मोग्गल्‍लान, भिक्खु चित्तं वसं वत्तेति, नो च भिक्खु चित्तस्स वसेन वत्तति। सो याय विहारसमापत्तिया आकङ्खति पुब्बण्हसमयं विहरितुं, ताय विहारसमापत्तिया पुब्बण्हसमयं विहरति; याय विहारसमापत्तिया आकङ्खति मज्झन्हिकसमयं विहरितुं, ताय विहारसमापत्तिया मज्झन्हिकसमयं विहरति; याय विहारसमापत्तिया आकङ्खति सायन्हसमयं विहरितुं, ताय विहारसमापत्तिया सायन्हसमयं विहरति। सेय्यथापि, आवुसो मोग्गल्‍लान, रञ्‍ञो वा राजमहामत्तस्स वा नानारत्तानं दुस्सानं दुस्सकरण्डको पूरो अस्स। सो यञ्‍ञदेव दुस्सयुगं आकङ्खेय्य पुब्बण्हसमयं पारुपितुं, तं तदेव दुस्सयुगं पुब्बण्हसमयं पारुपेय्य; यञ्‍ञदेव दुस्सयुगं आकङ्खेय्य मज्झन्हिकसमयं पारुपितुं, तं तदेव दुस्सयुगं मज्झन्हिकसमयं पारुपेय्य; यञ्‍ञदेव दुस्सयुगं आकङ्खेय्य सायन्हसमयं पारुपितुं, तं तदेव दुस्सयुगं सायन्हसमयं पारुपेय्य। एवमेव खो, आवुसो मोग्गल्‍लान, भिक्खु चित्तं वसं वत्तेति, नो च भिक्खु चित्तस्स वसेन वत्तति। सो याय विहारसमापत्तिया आकङ्खति पुब्बण्हसमयं विहरितुं, ताय विहारसमापत्तिया पुब्बण्हसमयं विहरति; याय विहारसमापत्तिया आकङ्खति मज्झन्हिकसमयं विहरितुं, ताय विहारसमापत्तिया मज्झन्हिकसमयं विहरति; याय विहारसमापत्तिया आकङ्खति सायन्हसमयं विहरितुं, ताय विहारसमापत्तिया सायन्हसमयं विहरति। एवरूपेन खो, आवुसो मोग्गल्‍लान, भिक्खुना गोसिङ्गसालवनं सोभेय्या’’ति।</p>
@@ -158,7 +158,7 @@ Moggallāna nêu hình ảnh **hai Tỷ-kheo đàm luận về Abhidhamma** (A-t
 
 ## Thuật lại với Thế Tôn và lời ấn chứng
 
-Trả lời xong, Sāriputta đề nghị cả nhóm đến thưa Thế Tôn để "Ngài trả lời thế nào, chúng ta thọ trì như vậy".
+Trả lời xong, Tôn giả Sāriputta đề nghị cả nhóm đến thưa Thế Tôn để "Ngài trả lời thế nào, chúng ta thọ trì như vậy".
 
 <div class="kinh"><div class="kinh-head">Cùng đến Thế Tôn - MN32 10</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">अथ खो आयस्मा सारिपुत्तो ते आयस्मन्ते एतदवोच – ‘‘ब्याकतं खो, आवुसो, अम्हेहि सब्बेहेव यथासकं पटिभानं। आयामावुसो, येन भगवा तेनुपसङ्कमिस्साम; उपसङ्कमित्वा एतमत्थं भगवतो आरोचेस्साम। यथा नो भगवा ब्याकरिस्सति तथा नं धारेस्सामा’’ति। ‘‘एवमावुसो’’ति खो ते आयस्मन्तो आयस्मतो सारिपुत्तस्स पच्‍चस्सोसुं। अथ खो ते आयस्मन्तो येन भगवा तेनुपसङ्कमिंसु; उपसङ्कमित्वा भगवन्तं अभिवादेत्वा एकमन्तं निसीदिंसु। एकमन्तं निसिन्‍नो खो आयस्मा सारिपुत्तो भगवन्तं एतदवोच</p>
@@ -167,7 +167,7 @@ Trả lời xong, Sāriputta đề nghị cả nhóm đến thưa Thế Tôn đ�
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn32/pli/ms" target="_blank" rel="noopener">mn32:10.1–10.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn32/vi/minh_chau" target="_blank" rel="noopener">mn32/vi/minh_chau</a>)</span>
 </div></div>
 
-Trước Thế Tôn, Sāriputta **thuật lại từng lời đáp**. Sau mỗi lời, Thế Tôn đáp theo một khuôn cố định: "Lành thay, lành thay, Sāriputta! Nếu trả lời cho được chơn chánh, [vị ấy] phải trả lời như vậy", rồi **lặp lại chính lời đáp** của vị ấy để xác nhận. Dưới đây trích **một lần** khuôn ấn chứng ấy (với lời đáp của Ānanda).
+Trước Thế Tôn, Tôn giả Sāriputta **thuật lại từng lời đáp**. Sau mỗi lời, Thế Tôn đáp theo một khuôn cố định: "Lành thay, lành thay, Sāriputta! Nếu trả lời cho được chơn chánh, [vị ấy] phải trả lời như vậy", rồi **lặp lại chính lời đáp** của vị ấy để xác nhận. Dưới đây trích **một lần** khuôn ấn chứng ấy (với lời đáp của Tôn giả Ānanda).
 
 <div class="kinh"><div class="kinh-head">Thế Tôn ấn chứng (khuôn chung) - MN32 11</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘साधु साधु, सारिपुत्त! यथा तं आनन्दोव सम्मा ब्याकरमानो ब्याकरेय्य। आनन्दो हि, सारिपुत्त, बहुस्सुतो सुतधरो सुतसन्‍निचयो। ये ते धम्मा आदिकल्याणा मज्झेकल्याणा परियोसानकल्याणा सात्था सब्यञ्‍जना; केवलपरिपुण्णं परिसुद्धं ब्रह्मचरियं अभिवदन्ति, तथारूपास्स धम्मा बहुस्सुता होन्ति, धाता, वचसा परिचिता, मनसानुपेक्खिता, दिट्ठिया सुप्पटिविद्धा। सो चतस्सन्‍नं परिसानं धम्मं देसेति परिमण्डलेहि पदब्यञ्‍जनेहि अनुप्पबन्धेहि अनुसयसमुग्घाताया’’ति।</p>
@@ -176,7 +176,7 @@ Trước Thế Tôn, Sāriputta **thuật lại từng lời đáp**. Sau mỗi 
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn32/pli/ms" target="_blank" rel="noopener">mn32:11.12–11.15</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn32/vi/minh_chau" target="_blank" rel="noopener">mn32/vi/minh_chau</a>)</span>
 </div></div>
 
-Với năm vị còn lại, Thế Tôn cũng khen và lặp lại lời đáp — chỉ riêng với Moggallāna, Ngài **không lặp lại** hình ảnh "hai Tỷ-kheo đàm luận" mà nêu thẳng một phẩm chất của chính Tôn giả: "Moggallāna là **bậc thuyết về Chánh pháp**" (*dhammakathiko*).
+Với năm vị còn lại, Thế Tôn cũng khen và lặp lại lời đáp — chỉ riêng với Tôn giả Moggallāna, Ngài **không lặp lại** hình ảnh "hai Tỷ-kheo đàm luận" mà nêu thẳng một phẩm chất của chính Tôn giả: "Moggallāna là **bậc thuyết về Chánh pháp**" (*dhammakathiko*).
 
 <div class="kinh"><div class="kinh-head">Thế Tôn gọi Moggallāna là bậc thuyết Chánh pháp - MN32 15</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘साधु साधु, सारिपुत्त, यथा तं मोग्गल्‍लानोव सम्मा ब्याकरमानो ब्याकरेय्य। मोग्गल्‍लानो हि, सारिपुत्त, धम्मकथिको’’ति।</p>
@@ -185,7 +185,7 @@ Với năm vị còn lại, Thế Tôn cũng khen và lặp lại lời đáp �
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn32/pli/ms" target="_blank" rel="noopener">mn32:15.8–15.9</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn32/vi/minh_chau" target="_blank" rel="noopener">mn32/vi/minh_chau</a>)</span>
 </div></div>
 
-Riêng lời đáp của Sāriputta thì do **Moggallāna** thuật lại (vì ở vòng đầu chính Moggallāna đã hỏi Sāriputta); Thế Tôn khen Moggallāna rồi lặp lại lời "điều phục được tâm" của Sāriputta.
+Riêng lời đáp của Tôn giả Sāriputta thì do **Tôn giả Moggallāna** thuật lại (vì ở vòng đầu chính Tôn giả Moggallāna đã hỏi Tôn giả Sāriputta); Thế Tôn khen Tôn giả Moggallāna rồi lặp lại lời "điều phục được tâm" của Tôn giả Sāriputta.
 
 ### Bảng lời Thế Tôn ấn chứng
 
@@ -200,7 +200,7 @@ Riêng lời đáp của Sāriputta thì do **Moggallāna** thuật lại (vì �
 
 ## Lời đáp của Thế Tôn
 
-Sau cùng Sāriputta hỏi: trong sáu lời ấy, **vị nào đã khéo trả lời?** Thế Tôn đáp: "tất cả đều **lần lượt** khéo trả lời" — mỗi lời đúng theo sở trường của người nói (Pāḷi <span class="deva" lang="pi-Deva">परियायेन</span> *pariyāyena*, "theo từng phương diện"). Rồi Ngài nêu lý tưởng thứ bảy, của chính mình: không phải một tài năng hay pháp môn riêng, mà là **quyết tâm hướng thẳng tới giải thoát** — vị Tỷ-kheo sau khi khất thực về, ngồi kiết-già, lưng thẳng, đặt niệm trước mặt, nguyện **không rời chỗ ngồi cho đến khi tâm giải thoát** các [lậu hoặc](/tra-cuu/lau-hoac/), không còn chấp thủ.
+Sau cùng Tôn giả Sāriputta hỏi: trong sáu lời ấy, **vị nào đã khéo trả lời?** Thế Tôn đáp: "tất cả đều **lần lượt** khéo trả lời" — mỗi lời đúng theo sở trường của người nói (Pāḷi <span class="deva" lang="pi-Deva">परियायेन</span> *pariyāyena*, "theo từng phương diện"). Rồi Ngài nêu lý tưởng thứ bảy, của chính mình: không phải một tài năng hay pháp môn riêng, mà là **quyết tâm hướng thẳng tới giải thoát** — vị Tỷ-kheo sau khi khất thực về, ngồi kiết-già, lưng thẳng, đặt niệm trước mặt, nguyện **không rời chỗ ngồi cho đến khi tâm giải thoát** các [lậu hoặc](/tra-cuu/lau-hoac/), không còn chấp thủ.
 
 <div class="kinh"><div class="kinh-head">Lời đáp của Thế Tôn - MN32 17</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">एवं वुत्ते, आयस्मा सारिपुत्तो भगवन्तं एतदवोच – ‘‘कस्स नु खो, भन्ते, सुभासित’’न्ति? ‘‘सब्बेसं वो, सारिपुत्त, सुभासितं परियायेन। अपि च ममपि सुणाथ यथारूपेन भिक्खुना गोसिङ्गसालवनं सोभेय्य। इध, सारिपुत्त, भिक्खु पच्छाभत्तं पिण्डपातपटिक्‍कन्तो निसीदति पल्‍लङ्कं आभुजित्वा उजुं कायं पणिधाय परिमुखं सतिं उपट्ठपेत्वा – ‘न तावाहं इमं पल्‍लङ्कं भिन्दिस्सामि याव मे नानुपादाय आसवेहि चित्तं विमुच्‍चिस्सती’ति। एवरूपेन खो, सारिपुत्त, भिक्खुना गोसिङ्गसालवनं सोभेय्या’’ति।</p>
@@ -239,7 +239,7 @@ So với [Tiểu Kinh Rừng Sừng Bò (MN31)](/blog/mn31-tieu-kinh-rung-sung-b
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Thiền (jhāna)](/tra-cuu/thien-jhana/) · [Chỉ–quán (samatha–vipassanā)](/tra-cuu/chi-quan/) · [Thiểu dục tri túc](/tra-cuu/thieu-duc-tri-tuc/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Tùy miên](/tra-cuu/tuy-mien/)
-- **Nhân vật:** [Sāriputta](/tra-cuu/sariputta/) · [Mahā Moggallāna](/tra-cuu/moggallana/) · [Mahā Kassapa](/tra-cuu/mahakassapa/) · [Anuruddha](/tra-cuu/anuruddha/) · [Revata](/tra-cuu/revata/) · [Ānanda](/tra-cuu/ananda/) · [Đức Phật](/tra-cuu/duc-phat/)
+- **Nhân vật:** [Tôn giả Sāriputta](/tra-cuu/sariputta/) · [Mahā Moggallāna](/tra-cuu/moggallana/) · [Mahā Kassapa](/tra-cuu/mahakassapa/) · [Anuruddha](/tra-cuu/anuruddha/) · [Revata](/tra-cuu/revata/) · [Tôn giả Ānanda](/tra-cuu/ananda/) · [Đức Phật](/tra-cuu/duc-phat/)
 - **Địa danh:** [Rừng ta-la Gosinga](/tra-cuu/gosinga/)
 
 <!-- coverage: §1=Bối cảnh (mở đầu), §2-3=Bối cảnh (các Tôn giả rủ nhau đi nghe pháp), §4=Khuôn chung (câu hỏi chung trích 1 lần) + 1. Ānanda, §5=2. Revata, §6=3. Anuruddha, §7=4. Mahā Kassapa (14 pháp), §8=5. Mahā Moggallāna, §9=6. Sāriputta (điều phục tâm), §10=Thuật lại với Thế Tôn (cùng đến Thế Tôn), §11=Khuôn chung lời ấn chứng (trích khung Ānanda), §12-14=lặp lời đáp đã trích + Bảng lời ấn chứng, §15=Thế Tôn gọi Moggallāna là bậc thuyết Chánh pháp, §16=Moggallāna thuật lời Sāriputta + ấn chứng (bảng), §17=Lời đáp của Thế Tôn + Kết kinh -->

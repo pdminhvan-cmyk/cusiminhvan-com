@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "pháp hoa", "t262", "thọ ký", "phú-lâu-na", "
 work: "Diệu Pháp Liên Hoa Kinh (妙法蓮華經) - phẩm 8"
 heroImage: "/images/posts/dai-thua-phap-hoa-08-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 8/28 - chữ Hán 五百弟子受記品, nhãn Đại Thừa"
-source: "CBETA, T09, no. 262 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
+source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 ---
 

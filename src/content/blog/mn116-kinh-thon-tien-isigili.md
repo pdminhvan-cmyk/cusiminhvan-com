@@ -80,7 +80,7 @@ Trước hết, Thế Tôn nêu tên **mười ba vị** Độc Giác Phật b�
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn116/pli/ms" target="_blank" rel="noopener">mn116:4.1–4.13</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn116/vi/minh_chau" target="_blank" rel="noopener">mn116/vi/minh_chau</a>)</span>
 </div></div>
 
-| # | Danh hiệu (Pāḷi) | Dịch Hán-Việt (bản Minh Châu) |
+| # | Danh hiệu (Pāḷi) | Dịch Hán-Việt (bản HT. Thích Minh Châu) |
 |---|---|---|
 | 1 | Ariṭṭha | A-lợi-sá |
 | 2 | Upariṭṭha | Bà-lợi-sá |
@@ -164,7 +164,7 @@ Bản Pāḷi kết thúc bằng dòng <span class="deva" lang="pi-Deva">इस�
 
 **Theo Chú giải (Papañcasūdanī).** Bản Sớ giải thuật rằng năm trăm vị Độc Giác Phật ấy vốn là con của bà Padumavatī: trong một kiếp xa, một thiện nữ nhân cúng dường một vị Độc Giác Phật đóa sen cùng năm trăm phần bỏng gạo và nguyện sinh được năm trăm người con; đồng lúc, năm trăm người thợ săn nguyện được làm con bà. Về sau các vị hoàng tử ấy, khi vui chơi bên hồ sen trong ngự uyển, mỗi người ngồi trên một đóa sen quán chiếu lẽ tàn hoại mà chứng trí Độc Giác — với bài kệ "sống đời đơn độc, như sừng loài tê giác". Chính thời ấy các ngài trú trong núi, và cái tên Isigili khởi lên (theo Chú giải).
 
-**Nhiều "tên" trong bài kệ thật ra là lời tán thán.** Cũng theo Chú giải, một số chữ trong kệ không phải danh hiệu mà là lời khen phẩm hạnh: <span class="deva" lang="pi-Deva">मानच्छिदो</span> *Mānacchido* ("người đoạn ngã mạn") là lời tán thán vị **Bandhumā**; <span class="deva" lang="pi-Deva">अन्तिमदेहधारी</span> *antimadehadhārī* ("mang thân cuối cùng") tán thán vị **Bhāradvāja**; *anomanikkama* ("tinh tấn không sút kém") tán thán vị **Sayha**; <span class="deva" lang="pi-Deva">तण्हच्छिदो</span> *taṇhacchido* tán thán vị **Sikharī**; <span class="deva" lang="pi-Deva">वीतराग</span> *vītarāga* tán thán vị **Maṅgala**; *suvimuttacitta* tán thán vị **Kaṇha**. Và câu kết "những vị này và những vị khác" (*ete ca aññe ca*) được giải rằng: vì trong năm trăm vị có nhiều vị trùng tên nhau (như bốn Ānanda, bốn Nanda, bốn Upananda), nên chỉ cần nêu các tên tiêu biểu là đã kể đủ cả năm trăm.
+**Nhiều "tên" trong bài kệ thật ra là lời tán thán.** Cũng theo Chú giải, một số chữ trong kệ không phải danh hiệu mà là lời khen phẩm hạnh: <span class="deva" lang="pi-Deva">मानच्छिदो</span> *Mānacchido* ("người đoạn ngã mạn") là lời tán thán vị **Bandhumā**; <span class="deva" lang="pi-Deva">अन्तिमदेहधारी</span> *antimadehadhārī* ("mang thân cuối cùng") tán thán vị **Bhāradvāja**; *anomanikkama* ("tinh tấn không sút kém") tán thán vị **Sayha**; <span class="deva" lang="pi-Deva">तण्हच्छिदो</span> *taṇhacchido* tán thán vị **Sikharī**; <span class="deva" lang="pi-Deva">वीतराग</span> *vītarāga* tán thán vị **Maṅgala**; *suvimuttacitta* tán thán vị **Kaṇha**. Và câu kết "những vị này và những vị khác" (*ete ca aññe ca*) được giải rằng: vì trong năm trăm vị có nhiều vị trùng tên nhau (như bốn Tôn giả Ānanda, bốn Nanda, bốn Upananda), nên chỉ cần nêu các tên tiêu biểu là đã kể đủ cả năm trăm.
 
 **Vì sao có một bài kinh chỉ để xướng danh?** Toàn bộ kinh không bàn một điểm giáo lý trừu tượng nào; nó bảo tồn ký ức về những bậc đã giác ngộ âm thầm và dạy người sau một thái độ: tôn kính, đảnh lễ các bậc "đã thắng mọi chiến trận, đã đạt bát Niết-bàn", dù các ngài không để lại giáo đoàn hay môn đồ.
 

@@ -1,6 +1,6 @@
 ---
 title: "MN104 - Kinh Làng Sama (Sāmagāma Sutta)"
-description: "Giáo chủ Kỳ-na vừa chết, giáo đoàn liền tan rã vì cãi vã. Phật dạy Ānanda sáu gốc tranh chấp, bảy cách dứt tránh sự và sáu pháp giữ Tăng hòa hợp."
+description: "Giáo chủ Kỳ-na vừa chết, giáo đoàn liền tan rã vì cãi vã. Phật dạy Tôn giả Ānanda sáu gốc tranh chấp, bảy cách dứt tránh sự và sáu pháp giữ Tăng hòa hợp."
 pubDate: 2026-10-26T04:40:00+07:00
 updatedDate: 2026-11-02T10:30:00+07:00
 category: "kinh-dien"
@@ -13,13 +13,13 @@ source: "SuttaCentral — MN 104 Sāmagāmasutta (Pāḷi Mahāsaṅgīti) · Vi
 draft: false
 ---
 
-> **Tóm tắt nhanh:** MN104 giảng tại [Sāmagāma](/tra-cuu/sama-gama/) (Xá-di thôn), trong xứ Sakya. Nhân [Nigaṇṭha Nāṭaputta](/tra-cuu/nigantha-nataputta/) — giáo chủ Kỳ-na — vừa tạ thế khiến đồ chúng **chia hai phái, cãi vã tàn hại nhau**, Sa-di [Cunda](/tra-cuu/cunda/) đem tin về báo Tôn giả [Ānanda](/tra-cuu/ananda/); Ānanda lo "sau khi Thế Tôn nhập diệt, chớ để tranh luận khởi lên giữa [Tăng chúng](/tra-cuu/tang-gia/)". Phật phân biệt: tranh luận về **hoạt mạng, giới bổn** là nhỏ; tranh luận về **con đường, đường hướng tu hành** mới tai hại. Rồi Ngài dạy một "cẩm nang hòa giải" đầy đủ: **sáu căn bản tranh chấp** (gốc gây gãy vỡ), **bốn tránh sự** và **bảy diệt tránh pháp** (cách dứt mỗi loại tránh sự — nền của Luật về <span class="deva" lang="pi-Deva">अधिकरणसमथ</span> *adhikaraṇasamatha*), và sau cùng **sáu pháp khả niệm (hòa kính)** giúp Tăng [hòa hợp](/tra-cuu/hoa-hop/), [không tranh luận](/tra-cuu/vo-tranh/). Đây là bản kinh gốc cho pháp "[sáu pháp hòa kính](/tra-cuu/luc-hoa/)" quen thuộc.
+> **Tóm tắt nhanh:** MN104 giảng tại [Sāmagāma](/tra-cuu/sama-gama/) (Xá-di thôn), trong xứ Sakya. Nhân [Nigaṇṭha Nāṭaputta](/tra-cuu/nigantha-nataputta/) — giáo chủ Kỳ-na — vừa tạ thế khiến đồ chúng **chia hai phái, cãi vã tàn hại nhau**, Sa-di [Cunda](/tra-cuu/cunda/) đem tin về báo Tôn giả [Ānanda](/tra-cuu/ananda/); Tôn giả Ānanda lo "sau khi Thế Tôn nhập diệt, chớ để tranh luận khởi lên giữa [Tăng chúng](/tra-cuu/tang-gia/)". Phật phân biệt: tranh luận về **hoạt mạng, giới bổn** là nhỏ; tranh luận về **con đường, đường hướng tu hành** mới tai hại. Rồi Ngài dạy một "cẩm nang hòa giải" đầy đủ: **sáu căn bản tranh chấp** (gốc gây gãy vỡ), **bốn tránh sự** và **bảy diệt tránh pháp** (cách dứt mỗi loại tránh sự — nền của Luật về <span class="deva" lang="pi-Deva">अधिकरणसमथ</span> *adhikaraṇasamatha*), và sau cùng **sáu pháp khả niệm (hòa kính)** giúp Tăng [hòa hợp](/tra-cuu/hoa-hop/), [không tranh luận](/tra-cuu/vo-tranh/). Đây là bản kinh gốc cho pháp "[sáu pháp hòa kính](/tra-cuu/luc-hoa/)" quen thuộc.
 
 > 🔗 **Song tạng:** Bản Hán tương đương — [MA196 - Kinh Châu-na (Trung A-hàm 196)](/blog/ma196-kinh-chau-na-chu-na-kinh/). Bản Hán thêm ví dụ "cứu lửa cháy đầu, cháy áo" cho sự khẩn thiết phải dứt tránh sự và **không tách riêng "bốn tránh sự"** như bản Pāḷi; nơi chốn cũng khác (Sāmagāma xứ Sakya ↔ thôn Xá-di xứ Bạt-kì).
 
 ## Bối cảnh
 
-Một thời Thế Tôn trú giữa dân **Sakka (Thích Ca)** — bộ tộc của chính Ngài — tại [Sāmagāma](/tra-cuu/sama-gama/) (Xá-di thôn). Bài kinh không do người ngoài đến hỏi, mà khởi từ một **biến cố thời sự**: giáo chủ một giáo phái lớn vừa qua đời và đồ chúng lập tức tan đàn. Người đem tin là Sa-di [Cunda](/tra-cuu/cunda/) — theo Chú giải là em của Tôn giả [Sāriputta](/tra-cuu/sariputta/) — và người tiếp nhận là thị giả [Ānanda](/tra-cuu/ananda/).
+Một thời Thế Tôn trú giữa dân **Sakka (Thích Ca)** — bộ tộc của chính Ngài — tại [Sāmagāma](/tra-cuu/sama-gama/) (Xá-di thôn). Bài kinh không do người ngoài đến hỏi, mà khởi từ một **biến cố thời sự**: giáo chủ một giáo phái lớn vừa qua đời và đồ chúng lập tức tan đàn. Người đem tin là Sa-di [Cunda](/tra-cuu/cunda/) — theo Chú giải là em của Tôn giả [Sāriputta](/tra-cuu/sariputta/) — và người tiếp nhận là thị giả [Tôn giả Ānanda](/tra-cuu/ananda/).
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN104 1</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">एवं मे सुतं – एकं समयं भगवा सक्‍केसु विहरति सामगामे।</p>
@@ -42,11 +42,11 @@ Một thời Thế Tôn trú giữa dân **Sakka (Thích Ca)** — bộ tộc c�
 
 <img src="/images/posts/mn104-ky-na-tranh-chap-v1.webp" alt="Minh hoạ: các tu sĩ Kỳ-na (Nigaṇṭha) cãi vã, chỉ tay công kích nhau sau khi giáo chủ Nigaṇṭha Nāṭaputta tạ thế, đồ chúng chia thành hai phái" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
-Sau khi an cư mùa mưa ở Pāvā, Sa-di Cunda đến [Sāmagāma](/tra-cuu/sama-gama/), đảnh lễ Tôn giả Ānanda và thuật lại toàn bộ sự việc (§3–4). Theo Chú giải, Cunda không đi thẳng tới Đức Phật mà tìm thầy tế độ Ānanda trước, vì tin rằng bậc "đa văn" ấy sẽ khéo bạch chuyện lên Thế Tôn, nhân đó Thế Tôn sẽ thuyết một bài pháp thích hợp.
+Sau khi an cư mùa mưa ở Pāvā, Sa-di Cunda đến [Sāmagāma](/tra-cuu/sama-gama/), đảnh lễ Tôn giả Ānanda và thuật lại toàn bộ sự việc (§3–4). Theo Chú giải, Cunda không đi thẳng tới Đức Phật mà tìm thầy tế độ Tôn giả Ānanda trước, vì tin rằng bậc "đa văn" ấy sẽ khéo bạch chuyện lên Thế Tôn, nhân đó Thế Tôn sẽ thuyết một bài pháp thích hợp.
 
 ## Nỗi lo của Ānanda và lời phân biệt lớn – nhỏ của Phật
 
-Hai thầy trò cùng đến yết kiến Thế Tôn. Trình lại việc xong, Ānanda nói ra điều khiến mình bận lòng — không phải chuyện người ngoài, mà là **tương lai của chính Tăng đoàn** sau khi bậc Đạo Sư không còn:
+Hai thầy trò cùng đến yết kiến Thế Tôn. Trình lại việc xong, Tôn giả Ānanda nói ra điều khiến mình bận lòng — không phải chuyện người ngoài, mà là **tương lai của chính Tăng đoàn** sau khi bậc Đạo Sư không còn:
 
 <div class="kinh"><div class="kinh-head">Nỗi lo của Ānanda - MN104 4</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">तस्स मय्हं, भन्ते, एवं होति – ‘माहेव भगवतो अच्‍चयेन सङ्घे विवादो उप्पज्‍जि; स्वास्स विवादो बहुजनाहिताय बहुजनासुखाय बहुनो जनस्स अनत्थाय अहिताय दुक्खाय देवमनुस्सान’’’न्ति।</p>
@@ -55,7 +55,7 @@ Hai thầy trò cùng đến yết kiến Thế Tôn. Trình lại việc xong, 
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn104/pli/ms" target="_blank" rel="noopener">mn104:4.9–4.11</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn104/vi/minh_chau" target="_blank" rel="noopener">mn104/vi/minh_chau</a>)</span>
 </div></div>
 
-Đức Phật đáp bằng một câu hỏi: trong những pháp Ngài đã **dạy với thượng trí** — [Bốn niệm xứ, Bốn chánh cần, Bốn như ý túc, Năm căn, Năm lực, Bảy Bồ đề phần, Thánh đạo tám ngành](/tra-cuu/bat-chanh-dao/) (tức ba mươi bảy phẩm trợ đạo) — Ānanda có thấy hai Tỷ-kheo nào tuyên bố sai khác không?
+Đức Phật đáp bằng một câu hỏi: trong những pháp Ngài đã **dạy với thượng trí** — [Bốn niệm xứ, Bốn chánh cần, Bốn như ý túc, Năm căn, Năm lực, Bảy Bồ đề phần, Thánh đạo tám ngành](/tra-cuu/bat-chanh-dao/) (tức ba mươi bảy phẩm trợ đạo) — Tôn giả Ānanda có thấy hai Tỷ-kheo nào tuyên bố sai khác không?
 
 <div class="kinh"><div class="kinh-head">Phật hỏi về ba mươi bảy phẩm trợ đạo - MN104 5</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘तं किं मञ्‍ञसि, आनन्द, ये वो मया धम्मा अभिञ्‍ञा देसिता, सेय्यथिदं – चत्तारो सतिपट्ठाना चत्तारो सम्मप्पधाना चत्तारो इद्धिपादा पञ्‍चिन्द्रियानि पञ्‍च बलानि सत्त बोज्झङ्गा अरियो अट्ठङ्गिको मग्गो, पस्ससि नो त्वं, आनन्द, इमेसु धम्मेसु द्वेपि भिक्खू नानावादे’’ति?</p>
@@ -64,7 +64,7 @@ Hai thầy trò cùng đến yết kiến Thế Tôn. Trình lại việc xong, 
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn104/pli/ms" target="_blank" rel="noopener">mn104:5.1–5.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn104/vi/minh_chau" target="_blank" rel="noopener">mn104/vi/minh_chau</a>)</span>
 </div></div>
 
-Ānanda thưa: về những pháp ấy thì **không** có hai Tỷ-kheo tuyên bố sai khác; nhưng vẫn có thể có người, sau khi Thế Tôn nhập diệt, khởi tranh luận **về Tăng thượng hoạt mạng (cách nuôi mạng) hay Tăng thượng giới bổn (pātimokkha)**. Đức Phật liền phân định hai cấp độ tranh luận — và đây là điểm dễ hiểu lệch:
+Tôn giả Ānanda thưa: về những pháp ấy thì **không** có hai Tỷ-kheo tuyên bố sai khác; nhưng vẫn có thể có người, sau khi Thế Tôn nhập diệt, khởi tranh luận **về Tăng thượng hoạt mạng (cách nuôi mạng) hay Tăng thượng giới bổn (pātimokkha)**. Đức Phật liền phân định hai cấp độ tranh luận — và đây là điểm dễ hiểu lệch:
 
 <div class="kinh"><div class="kinh-head">Tranh luận nhỏ và tranh luận lớn - MN104 5</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">अप्पमत्तको सो, आनन्द, विवादो यदिदं – अज्झाजीवे वा अधिपातिमोक्खे वा। मग्गे वा हि, आनन्द, पटिपदाय वा सङ्घे विवादो उप्पज्‍जमानो उप्पज्‍जेय्य; स्वास्स विवादो बहुजनाहिताय बहुजनासुखाय बहुनो जनस्स अनत्थाय अहिताय दुक्खाय देवमनुस्सानं।</p>
@@ -302,7 +302,7 @@ Sống thành tựu **tri kiến thánh thiện, đưa đến xuất ly, dẫn �
 
 ## Kết kinh
 
-Phật hỏi: nếu Ānanda thọ trì sáu pháp khả niệm ấy, còn có lời lẽ tế hay thô nào khiến Ông **không thể kham nhẫn** không? Ānanda thưa không. Phật khuyên hãy thọ trì, "sẽ đưa đến an lạc và hạnh phúc lâu dài":
+Phật hỏi: nếu Tôn giả Ānanda thọ trì sáu pháp khả niệm ấy, còn có lời lẽ tế hay thô nào khiến Ông **không thể kham nhẫn** không? Tôn giả Ānanda thưa không. Phật khuyên hãy thọ trì, "sẽ đưa đến an lạc và hạnh phúc lâu dài":
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MN104 22</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘इमे चे तुम्हे, आनन्द, छ सारणीये धम्मे समादाय वत्तेय्याथ, पस्सथ नो तुम्हे, आनन्द, तं वचनपथं अणुं वा थूलं वा यं तुम्हे नाधिवासेय्याथा’’ति? ‘‘नो हेतं, भन्ते’’। ‘‘तस्मातिहानन्द, इमे छ सारणीये धम्मे समादाय वत्तथ। तं वो भविस्सति दीघरत्तं हिताय सुखाया’’ति। इदमवोच भगवा। अत्तमनो आयस्मा आनन्दो भगवतो भासितं अभिनन्दीति। सामगामसुत्तं निट्ठितं चतुत्थं।</p>

@@ -14,7 +14,7 @@ faq:
   - { q: "Ví dụ người nghèo xưng giàu có ý gì?", a: "Người không có của mà tự xưng giàu, đến lúc cần dùng thì không có vàng bạc, lúa gạo, nô tỳ; bạn bè đến nhà là thấy ngay. Ngược lại, người thật giàu không khoe nhưng lúc cần thì có đủ. Biết pháp thật hay không lộ ra ở chỗ tâm còn phiền não hay đã hướng về Niết-bàn." }
   - { q: "Ai thuyết kinh này?", a: "Kinh do Tôn giả Chu-na nói tại Câu-xá-di, vườn Cù-sư-la, không phải Phật nói. Cuối kinh các tỳ-kheo hoan hỷ phụng hành lời Tôn giả." }
   - { q: "MA90 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, MA90 tương đương AN10.24 (Tăng Chi Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
-source: "CBETA T26 (Trung A-hàm), quyển 23, kinh số 90 + bản Việt Tuệ Sỹ trên SuttaCentral"
+source: "CBETA T26 (Trung A-hàm), quyển 23, kinh số 90 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Trường Thọ Vương (MA72-86): bắt đầu từ [MA
 
 Phật ở Câu-xá-di, vườn Cù-sư-la. Người nói kinh là Tôn giả Chu-na. CBETA ghi cuối kinh: 881 chữ.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
 ## Lời tự xưng của tỳ-kheo
 
@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả Chu-na cáo chư Tỳ-kheo: “Nhược hữu Tỳ-kheo tác như thị thuyết (duyệt, thuế): ‘Ngã tri chư pháp sở khả tri pháp nhi vô tăng tứ. ’nhiên bỉ hiền giả tâm sinh ác (ố, ô) tăng tứ nhi trụ</p>
 <p class="viet">Bấy giờ Tôn giả Chu-na nói với các Tỳ-kheo:</p>
 <p class="viet">“Nếu có Tỳ-kheo nói như thế nầy, ‘Tôi biết các pháp, những pháp được biết ấy không có tham lam’. Nhưng trong tâm Hiền giả kia, ác tham lam đã sanh và tồn tại.</p>
-<span class="kinh-cite">MA 90 - T26 0572c16–c18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma90/vi/tue_sy" target="_blank" rel="noopener">ma90/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
+<span class="kinh-cite">MA 90 - T26 0572c16–c18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma90/vi/tue_sy" target="_blank" rel="noopener">ma90/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
 </div></div>
 
 Kế đó Tôn giả kể một chuỗi phiền não đi cùng: tranh tụng, nhuế hận, sân triền, phú kết, bỏn sẻn, ganh tị, lừa dối, dua nịnh, vô tàm, vô quý, ác dục, ác kiến. Bạn đồng phạm hạnh nhìn vào đó mà biết người ấy chưa thật biết pháp.
@@ -52,7 +52,7 @@ Kế đó Tôn giả kể một chuỗi phiền não đi cùng: tranh tụng, nh
 <p class="han">諸賢！猶人不富自稱說富，亦無國封說有國封，又無畜牧說有畜牧，若欲用時，則無金、銀、真珠、琉璃、水精、琥珀，無畜牧、米穀，亦無奴婢。諸親朋友往詣彼所，而作是說：『汝實不富自稱說富，亦無國封說有國封，又無畜牧說有畜牧，然欲用時，則無金、銀、真珠、琉璃、水精、琥珀，無畜牧、米穀，亦無奴婢。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư hiền! Do nhân bất phú tự xưng (xứng) thuyết (duyệt, thuế) phú, diệc vô quốc phong thuyết hữu quốc phong, hựu vô súc mục thuyết hữu súc mục, nhược dục dụng thời, tắc vô kim, ngân, chân châu, lưu ly, thủy tinh, hổ phách, vô súc mục, mễ cốc, diệc vô nô tỳ. Chư thân bằng hữu vãng nghệ bỉ sở, nhi tác thị thuyết: ‘Nhữ thật bất phú tự xưng thuyết phú, diệc vô quốc phong thuyết hữu quốc phong, hựu vô súc mục thuyết hữu súc mục, nhiên dục dụng thời, tắc vô kim, ngân, chân châu, lưu ly, thủy tinh, hổ phách, vô súc mục, mễ cốc, diệc vô nô tỳ. ’</p>
 <p class="viet">“Này Chư Hiền, như người không giàu mà tự xưng là giàu, cũng không có phong ấp mà nói là có phong ấp. Lại không có súc mục mà nói là có súc mục. Khi muốn tiêu dùng thì không có vàng bạc, chơn châu, lưu ly, thủy tinh, hổ phách; không có súc mục, lúa gạo; cũng không có nô tỳ. Các bằng hữu quen biết đến nhà người ấy mà nói rằng: ‘Anh thật không giàu mà tự xưng là giàu, cũng không có phong ấp mà nói có phong ấp; lại không có súc mục mà nói có súc mục. Khi muốn tiêu dùng thì không có vàng bạc, chơn châu, lưu ly, thủy tinh, hổ phách, không có súc mục, lúa gạo và cũng không có nô tỳ’.</p>
-<span class="kinh-cite">MA 90 - T26 0572c25–0573a03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma90/vi/tue_sy" target="_blank" rel="noopener">ma90/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
+<span class="kinh-cite">MA 90 - T26 0572c25–0573a03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma90/vi/tue_sy" target="_blank" rel="noopener">ma90/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
 </div></div>
 
 ## Ví dụ người giàu không khoe
@@ -61,7 +61,7 @@ Kế đó Tôn giả kể một chuỗi phiền não đi cùng: tranh tụng, nh
 <p class="han">諸賢！猶人大富自說不富，亦有國封說無國封，又有畜牧說無畜牧，若欲用時，則有金、銀、真珠、琉璃、水精、琥珀，有畜牧、米穀，亦有奴婢。諸親朋友往詣彼所，作如是說：『汝實大富自說不富，亦有國封說無國封，又有畜牧說無畜牧，然欲用時，則有金、銀、真珠、琉璃、水精、琥珀，有畜牧、米穀，亦有奴婢。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư hiền! Do nhân đại phú tự thuyết (duyệt, thuế) bất phú, diệc hữu quốc phong thuyết vô quốc phong, hựu hữu súc mục thuyết vô súc mục, nhược dục dụng thời, tắc hữu kim, ngân, chân châu, lưu ly, thủy tinh, hổ phách, hữu súc mục, mễ cốc, diệc hữu nô tỳ. Chư thân bằng hữu vãng nghệ bỉ sở, tác như thị thuyết: ‘Nhữ thật đại phú tự thuyết bất phú, diệc hữu quốc phong thuyết vô quốc phong, hựu hữu súc mục thuyết vô súc mục, nhiên dục dụng thời, tắc hữu kim, ngân, chân châu, lưu ly, thủy tinh, hổ phách, hữu súc mục, mễ cốc, diệc hữu nô tỳ. ’</p>
 <p class="viet">“Này Chư Hiền, như người giàu to mà không nói mình giàu, cũng có phong ấp mà không nói là có phong ấp. Lại có súc mục mà không nói là có súc mục. Nếu lúc muốn tiêu dùng thì có sẵn vàng bạc, chơn châu, lưu ly, thủy tinh, hổ phách; có súc mục, lúa gạo và có nô tỳ. Các bằng hữu quen biết đến nhà người ấy, nói rằng: ‘Anh thật giàu to mà không nói là giàu, cũng có phong ấp mà không nói là có phong ấp. Lại có súc mục mà không nói là có súc mục, nhưng khi muốn dùng thì có sẵn vàng bạc, chơn châu, lưu ly, thủy tinh, hổ phách; có súc mục, lúa gạo và cũng có nô tỳ’.</p>
-<span class="kinh-cite">MA 90 - T26 0573a22–a29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma90/vi/tue_sy" target="_blank" rel="noopener">ma90/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
+<span class="kinh-cite">MA 90 - T26 0573a22–a29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma90/vi/tue_sy" target="_blank" rel="noopener">ma90/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
 </div></div>
 
 ## Bốn trường hợp trong kinh
@@ -90,7 +90,7 @@ Kế đó Tôn giả kể một chuỗi phiền não đi cùng: tranh tụng, nh
 ## Tra cứu trong bài
 
 - **Khái niệm:** [Niết-bàn](/tra-cuu/niet-ban/) · [Tỳ-kheo](/tra-cuu/ty-kheo/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=lời tự xưng (trích), ¶2=người nghèo xưng giàu (trích), ¶3=không xưng mà tâm sạch (tóm), ¶4=người giàu không khoe (trích), ¶5=hướng Niết-bàn (bảng tóm) -->
@@ -100,6 +100,6 @@ Kế đó Tôn giả kể một chuỗi phiền não đi cùng: tranh tụng, nh
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 23, kinh số 90: [CBETA T0026_023](https://cbetaonline.dila.edu.tw/zh/T0026_023)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma90/vi/tue_sy](https://suttacentral.net/ma90/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma90/vi/tue_sy](https://suttacentral.net/ma90/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma90](https://suttacentral.net/ma90)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

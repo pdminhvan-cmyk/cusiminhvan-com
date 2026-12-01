@@ -14,11 +14,11 @@ faq:
   - { q: "Vì sao kinh nói bảy tùy miên?", a: "Vì chia tham làm hai: dục tham (cõi Dục) và hữu tham (hai cõi trên), thành bảy: dục tham, sân, hữu tham, mạn, vô minh, kiến, nghi." }
   - { q: "Kinh lượng bộ hiểu tùy miên thế nào?", a: "Phiền não ở trạng thái ngủ gọi là tùy miên, khi thức (hiện khởi) gọi là triền. Ngủ là chủng tử không hiện hành theo đuổi; chủng tử phiền não là công năng sai biệt trên tự thể, từ phiền não sinh và có thể sinh phiền não. Thế Thân khen đây là thuyết hay nhất." }
   - { q: "Thuyết chủng tử của Kinh lượng bộ liên quan gì đến Duy Thức?", a: "Duy Thức tiếp nhận khái niệm chủng tử và đặt nó trong thức A-lại-da; Thành duy thức luận bàn kỹ sáu nghĩa của chủng tử." }
-source: "CBETA, T29, no. 1558 (Thế Thân tạo, Huyền Trang dịch); Phạn: GRETIL Abhidharmakośakārikā; bản Việt của site"
+source: "CBETA, T29, no. 1558 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch); Phạn: GRETIL Abhidharmakośakārikā; bản Việt của site"
 draft: false
 ---
 
-> **Tóm tắt nhanh:** *Câu-xá luận* phẩm thứ năm nói phiền não dưới tên *tùy miên* (anuśaya): gốc của các hữu, sáu hay bảy loại. Đoạn đáng chú ý nhất là chỗ Thế Thân khen Kinh lượng bộ: tùy miên là phiền não đang ngủ, tức chủng tử.
+> **Tóm tắt nhanh:** *Câu-xá luận* phẩm thứ năm nói phiền não dưới tên *tùy miên* (anuśaya): gốc của các hữu, sáu hay bảy loại. Đoạn đáng chú ý nhất là chỗ Bồ-tát Thế Thân khen Kinh lượng bộ: tùy miên là phiền não đang ngủ, tức chủng tử.
 
 ## Bối cảnh
 
@@ -55,7 +55,7 @@ Bảy tùy miên (anusaya) cũng là danh sách quen thuộc trong kinh Pāḷi.
 <span class="kinh-cite">Hán: CBETA, T29n1558, q.19, p.99a01-a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T1558_019" target="_blank" rel="noopener">CBETA T1558_019</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Hữu bộ (Tì-bà-sa) cho tùy miên là tâm sở tương ưng với tâm; Thế Thân bác lý lẽ ấy rồi kết luận 經部師所說最善 (Kinh bộ sư sở thuyết tối thiện). Đây là chỗ thấy rõ Câu-xá không thuần Hữu bộ. Chữ *chủng tử* (種子) ở đây chính là khái niệm mà Duy Thức sẽ đặt vào thức A-lại-da: xem [Thành duy thức luận 2: sáu nghĩa của chủng tử](/blog/thanh-duy-thuc-luan-2-chung-tu-sau-nghia/) và [Chủng tử](/tra-cuu/chung-tu/).
+Hữu bộ (Tì-bà-sa) cho tùy miên là tâm sở tương ưng với tâm; Bồ-tát Thế Thân bác lý lẽ ấy rồi kết luận 經部師所說最善 (Kinh bộ sư sở thuyết tối thiện). Đây là chỗ thấy rõ Câu-xá không thuần Hữu bộ. Chữ *chủng tử* (種子) ở đây chính là khái niệm mà Duy Thức sẽ đặt vào thức A-lại-da: xem [Thành duy thức luận 2: sáu nghĩa của chủng tử](/blog/thanh-duy-thuc-luan-2-chung-tu-sau-nghia/) và [Chủng tử](/tra-cuu/chung-tu/).
 
 ## Ý nghĩa
 

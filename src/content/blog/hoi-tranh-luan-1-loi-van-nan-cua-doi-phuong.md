@@ -1,7 +1,7 @@
 ---
 title: "Hồi tránh luận 1: Những lời vấn nạn của đối phương"
 seoTitle: "Hồi tránh luận 1: Vấn nạn của đối phương"
-description: "Hồi tránh luận của Long Thọ, phần 1: ai dịch luận sang Hán, đối phương hỏi lời nói không tự thể sao bác được tự thể, ví dụ tiếng chớ và bốn lượng; T1631."
+description: "Hồi tránh luận của Bồ-tát Long Thọ, phần 1: ai dịch luận sang Hán, đối phương hỏi lời nói không tự thể sao bác được tự thể, ví dụ tiếng chớ và bốn lượng; T1631."
 pubDate: 2026-11-30T10:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
@@ -13,7 +13,7 @@ faq:
   - { q: "Hồi tránh luận là gì?", a: "Là luận một quyển, bản Hán ghi Long Thọ tạo, Tỳ-mục-trí-tiên cùng Cù-đàm-lưu-chi dịch (T1631). Luận gồm phần kệ và phần giải thích, trả lời những người phản bác chủ trương mọi pháp không có tự thể." }
   - { q: "Vấn nạn đầu tiên của đối phương là gì?", a: "Nếu mọi pháp đều không có tự thể thì lời nói tuyên bố điều ấy cũng không có tự thể; lời nói không có tự thể thì làm sao ngăn bác được tự thể của các pháp." }
   - { q: "Bốn lượng trong luận là gì?", a: "Là bốn phương tiện nhận biết mà đối phương nêu: hiện lượng (thấy trực tiếp), tỉ lượng (suy luận), A-hàm hay thánh ngôn, và thí dụ (so sánh). Đối phương cho rằng các pháp được xác lập nhờ bốn lượng này." }
-source: "CBETA, T32, no. 1631 (Long Thọ tạo, Tỳ-mục-trí-tiên và Cù-đàm-lưu-chi dịch) – Bản Việt Đỗ Đình Đồng (dieungu.org) và bản dịch của site"
+source: "CBETA, T32, no. 1631 (Bồ-tát Long Thọ tạo, Tỳ-mục-trí-tiên và Cù-đàm-lưu-chi dịch) – Bản Việt cư sĩ Đỗ Đình Đồng (dieungu.org) và bản dịch của site"
 draft: false
 ---
 
@@ -21,9 +21,9 @@ draft: false
 
 ## Bối cảnh
 
-*Hồi tránh luận* (T1631) là luận một quyển, CBETA ghi Long Thọ tạo. Tên luận có nghĩa là xoay ngược lại các lời tranh cãi. Bản Phạn còn với tên *Vigrahavyāvartanī*, có trên GRETIL (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>). Theo lời người dịch Đỗ Đình Đồng (<a href="https://dieungu.org/a18026/trung-luan-va-hoi-tranh-luan-bo-tat-long-tho" target="_blank" rel="noopener">dieungu.org</a>), bản Phạn gồm bảy mươi tụng: hai mươi tụng đầu là phản luận của đối phương, năm mươi tụng sau là lời đáp, và phần giải thích cũng do chính Long Thọ viết.
+*Hồi tránh luận* (T1631) là luận một quyển, CBETA ghi Bồ-tát Long Thọ tạo. Tên luận có nghĩa là xoay ngược lại các lời tranh cãi. Bản Phạn còn với tên *Vigrahavyāvartanī*, có trên GRETIL (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>). Theo lời người dịch cư sĩ Đỗ Đình Đồng (<a href="https://dieungu.org/a18026/trung-luan-va-hoi-tranh-luan-bo-tat-long-tho" target="_blank" rel="noopener">dieungu.org</a>), bản Phạn gồm bảy mươi tụng: hai mươi tụng đầu là phản luận của đối phương, năm mươi tụng sau là lời đáp, và phần giải thích cũng do chính Bồ-tát Long Thọ viết.
 
-Bản Hán chia bốn phần: kệ phần đầu (vấn nạn), kệ phần trên (lời đáp), rồi hai phần giải thích lặp lại từng kệ. Bài này là bài 1/4 trên trang. Phần Việt các kệ trích bản của Đỗ Đình Đồng; ông dịch từ bản Anh, mà bản Anh dịch từ Phạn, nên câu chữ khác bản Hán. Những đoạn văn xuôi chỉ có trong bản Hán là bản dịch của site.
+Bản Hán chia bốn phần: kệ phần đầu (vấn nạn), kệ phần trên (lời đáp), rồi hai phần giải thích lặp lại từng kệ. Bài này là bài 1/4 trên trang. Phần Việt các kệ trích bản của cư sĩ Đỗ Đình Đồng; ông dịch từ bản Anh, mà bản Anh dịch từ Phạn, nên câu chữ khác bản Hán. Những đoạn văn xuôi chỉ có trong bản Hán là bản dịch của site.
 
 ## Ai dịch luận sang Hán
 
@@ -67,7 +67,7 @@ Bản Phạn của tụng này trên GRETIL: *"sarveṣāṃ bhāvānāṃ sarva
 <span class="kinh-cite">Hán: CBETA, T32n1631, p.13c03-c04 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 3 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
 </div></div>
 
-Đối phương đoán trước một cách gỡ: người nói chớ làm ồn thì chính mình cũng đang phát ra tiếng, mà vẫn ngăn được tiếng khác. Họ bác luôn: trong ví dụ ấy tiếng nói là có thật, còn theo chủ trương tánh không thì lời nói không có. Long Thọ sẽ đáp rằng đây không phải ví dụ của ông ([bài 2](/blog/hoi-tranh-luan-2-loi-noi-duyen-sinh-va-nguoi-huyen/)).
+Đối phương đoán trước một cách gỡ: người nói chớ làm ồn thì chính mình cũng đang phát ra tiếng, mà vẫn ngăn được tiếng khác. Họ bác luôn: trong ví dụ ấy tiếng nói là có thật, còn theo chủ trương tánh không thì lời nói không có. Bồ-tát Long Thọ sẽ đáp rằng đây không phải ví dụ của ông ([bài 2](/blog/hoi-tranh-luan-2-loi-noi-duyen-sinh-va-nguoi-huyen/)).
 
 ## Bốn lượng làm chỗ dựa
 
@@ -84,7 +84,7 @@ Các kệ tiếp theo (p.13c11-14a11) thêm những vấn nạn khác: pháp là
 
 ## Đối chiếu kinh Nikaya và A-hàm
 
-- [SN 12.15 Kinh Ca-chiên-diên](/blog/sn12-15-kinh-ca-chien-dien/): thấy sự tập khởi và đoạn diệt của thế gian theo duyên thì không rơi vào có hay không, nền cho cách Long Thọ đáp ở bài 2.
+- [SN 12.15 Kinh Ca-chiên-diên](/blog/sn12-15-kinh-ca-chien-dien/): thấy sự tập khởi và đoạn diệt của thế gian theo duyên thì không rơi vào có hay không, nền cho cách Bồ-tát Long Thọ đáp ở bài 2.
 - [MN 18 Kinh Mật hoàn](/blog/mn18-kinh-mat-hoan-madhupindika/): bàn về hý luận, chỗ khái niệm chồng lên khái niệm, gần với vấn đề lời nói và đối tượng của lời nói.
 
 ## Ý nghĩa
@@ -116,5 +116,5 @@ Các kệ tiếp theo (p.13c11-14a11) thêm những vấn nạn khác: pháp là
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T32, no. 1631, <a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a> (CBETA, CC BY-NC-SA).
-- **Bản Việt:** Đỗ Đình Đồng dịch, *Trung Luận và Hồi Tranh Luận* (2012), <a href="https://dieungu.org/a18026/trung-luan-va-hoi-tranh-luan-bo-tat-long-tho" target="_blank" rel="noopener">dieungu.org</a>, bản PDF <a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>.
+- **Bản Việt:** Cư sĩ Đỗ Đình Đồng dịch, *Trung Luận và Hồi Tranh Luận* (2012), <a href="https://dieungu.org/a18026/trung-luan-va-hoi-tranh-luan-bo-tat-long-tho" target="_blank" rel="noopener">dieungu.org</a>, bản PDF <a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>.
 - **Bản Phạn:** *Vigrahavyāvartanī*, <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>.

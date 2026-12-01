@@ -10,7 +10,7 @@ tags: ["trung a-hàm", "ma171", "phân biệt đại nghiệp", "nghiệp", "há
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma171-hero-v5.webp"
 heroAlt: "Hai vị Tỳ-kheo A-nan và Đại Châu-na quỳ bạch chuyện trước Đức Phật ngồi dưới gốc cây trong rừng Trúc Lâm — Phân Biệt Đại Nghiệp, MA171"
-source: "SuttaCentral — MA 171 分別大業經 (Taishō T26, tr. 706b14–708c29), bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 171 分別大業經 (Taishō T26, tr. 706b14–708c29), bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -27,7 +27,7 @@ Một thời Đức Phật trú tại [Vương Xá](/tra-cuu/rajagaha/) (<span c
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Vương Xá thành, tại Trúc Lâm Ca-lan-đa viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại thành Vương xá, trú trong Trúc lâm, vườn Ca-lan-đà.</p>
-<span class="kinh-cite">MA 171 - T26 0706b14–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0706b14–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 Kinh thuộc **quyển 44**, phẩm **Căn bản phân biệt** (<span class="han">根本分別品</span> <span class="hanviet-inline">(căn bản phân biệt phẩm)</span>) của Trung A-hàm; ghi chú cuối kinh: <span class="han">分別大業經第十竟（三千五百七字）</span> <span class="hanviet-inline">(phân biệt đại nghiệp kinh đệ thập cánh (tam thiên ngũ bách thất tự))</span> — kinh thứ mười của phẩm, 3.507 chữ. Trung A-hàm do Cù-đàm Tăng-già-đề-bà (Saṅghadeva) dịch năm 397–398 đời Đông Tấn. *(Ghi chú cuối bản Việt trên SuttaCentral in nhầm tên bộ thành "KINH TRƯỜNG A-HÀM".)*
@@ -44,7 +44,7 @@ Tôn giả Tam-di-đề cũng ở Vương Xá, trong **thiền thất Vô sự**
 <p class="viet">“Hiền giả Bô-la-đà Tử, muốn hỏi cứ hỏi. Tôi nghe xong sẽ suy nghĩ.”</p>
 <p class="viet">Dị học Bô-la-đà Tử bèn hỏi:</p>
 <p class="viet">“Này Hiền giả Tam-di-đề, tôi trực tiếp nghe từ Sa-môn Cù-đàm, tôi trực tiếp nhận từ Sa-môn Cù-đàm, rằng ‘Thân nghiệp, khẩu nghiệp là hư vọng. Chỉ có ý nghiệp là chơn thật. Có một loại định, Tỳ-kheo vào định đó không còn cảm giác gì.</p>
-<span class="kinh-cite">MA 171 - T26 0706b15–b22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0706b15–b22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 Tam-di-đề bác bỏ: chớ hủy báng Thế Tôn; Thế Tôn đã dùng vô số phương tiện dạy rằng **nghiệp cố ý** đã tạo thành thì **không có chuyện không thọ báo** — hoặc hiện tại, hoặc đời sau; nghiệp **không cố ý** thì Ngài không nói chắc chắn phải thọ báo. Câu gán và câu bác bỏ được **lặp lại ba lần** (khác MN136, chỉ một lần và Samiddhi không dẫn lời Phật về nghiệp cố ý).
@@ -58,7 +58,7 @@ Tam-di-đề bác bỏ: chớ hủy báng Thế Tôn; Thế Tôn đã dùng vô 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dị học phô la đà tử chí tái tam ngữ Tôn giả Tam-di-đề viết: “Hiền Tam-di-đề! Ngã diện tùng Sa-môn Cù-đàm văn, diện tùng Sa-môn Cù-đàm thọ, thân, khẩu nghiệp hư vọng, duy ý nghiệp chân đế, hoặc hữu định, Tỳ-kheo nhập bỉ định vô sở giác.” Tôn giả Tam-di-đề diệc tái tam cáo viết:</p>
 <p class="viet">Dị học Bô-la-đà Tử ba lần nhắc lại câu ấy với Tôn giả Tam-di-đề rằng:</p>
 <p class="viet">Tôn giả Tam-di-đề cũng ba lần đáp:</p>
-<span class="kinh-cite">MA 171 - T26 0706b23–0706c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0706b23–0706c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 *(Bản Việt ở lần đáp thứ ba in "**chó** có hủy báng" — lỗi in của "chớ"; Hán là <span class="han">莫誣謗世尊</span> <span class="hanviet-inline">(mạc vu báng Thế Tôn)</span>.)*
@@ -75,7 +75,7 @@ Rồi Bô-la-đà Tử hỏi câu then chốt: nghiệp cố ý đã thành thì
 <p class="viet">“Hiền giả Bô-la-đà Tử, tôi học đạo trong pháp luật này mới có ba năm.”</p>
 <p class="viet">Lúc ấy, Dị học Bô-la-đà Tử bèn suy nghĩ rằng: “Tỳ-kheo niên thiếu mà vẫn có thể bảo hộ Tôn sư như vậy, huống nữa là vị Thượng tọa cựu học.”</p>
 <p class="viet">Rồi thì Dị học Bô-la-đà Tử nghe Tôn giả Tam-di-đề nói, không cho là phải, cũng không cho là quấy, rời chỗ ngồi, lắc đầu mà đi.</p>
-<span class="kinh-cite">MA 171 - T26 0706c08–c17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0706c08–c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/mn136-hoi-dap-v1.webp" alt="Minh hoạ: dị học Bô-la-đà Tử đứng hỏi chuyện Tôn giả Tam-di-đề đang ngồi thiền trước thiền thất trong rừng Trúc Lâm" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -98,7 +98,7 @@ Khác bản Pāḷi: người thuật lại là **Tôn giả Đại Châu-na** (
 <p class="viet">Tôn giả A-nan thưa:</p>
 <p class="viet">“Bạch Thế Tôn, Thế Tôn sẽ tự nghe hết câu chuyện.”</p>
 <p class="viet">Tôn giả Đại Châu-na thuật lại đầu đuôi cuộc đối thoại giữa Tôn giả Tam-di-đề và Dị học Bô-la-đà Tử cho Phật nghe.</p>
-<span class="kinh-cite">MA 171 - T26 0706c17–0707a05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0706c17–0707a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma171-bach-phat-v1.webp" alt="Minh hoạ: Tôn giả A-nan và Tôn giả Đại Châu-na quỳ chắp tay bạch chuyện trước Đức Phật ngồi dưới gốc cây trong rừng Trúc Lâm" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -112,12 +112,12 @@ Thế Tôn bảo A-nan: Tam-di-đề là người si, không có đạo lý — 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn văn dĩ, cáo viết: “A-nan! Khán Tam-di-đề Tỳ-kheo si nhân vô đạo. Sở dĩ giả hà? Dị học phô la đà tử vấn sự bất định, nhi Tam-di-đề Tỳ-kheo si nhân nhất hướng đáp dã.”</p>
 <p class="viet">Nghe xong, Thế Tôn bảo rằng:</p>
 <p class="viet">“Này A-nan, hãy xem Tỳ-kheo Tam-di-đề là người si, không đạo lý gì. Vì sao? Vấn đề Dị học Bô-la-đà Tử hỏi là bất định mà Tỳ-kheo Tam-di-đề, người ngu si kia chỉ trả lời theo nhất hướng đáp.”</p>
-<span class="kinh-cite">MA 171 - T26 0707a05–a07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0707a05–a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 ## A-nan bào chữa và cũng bị quở
 
-A-nan thưa: nếu Tam-di-đề muốn nói "**những gì được cảm thọ đều là khổ**" thì có lỗi gì? Thế Tôn quở luôn A-nan "cũng không có đạo lý" (bản Pāḷi: người bị quở là Udāyī): Bô-la-đà Tử hỏi trọn **ba thọ** — lạc, khổ, không khổ không lạc; lẽ ra phải đáp: nghiệp cố ý **an lạc** thì thọ báo an lạc, nghiệp **khổ** thì thọ báo khổ, nghiệp **không khổ không lạc** thì thọ báo không khổ không lạc. Đáp vậy thì Bô-la-đà Tử "**mắt còn không dám nhìn**" Tam-di-đề, huống là hỏi chuyện ấy. Ngài kết: nếu A-nan được nghe kinh "Phân biệt đại nghiệp" từ Thế Tôn thì tâm tịnh tín nơi Như Lai càng tăng, được hoan hỷ.
+Tôn giả A-nan thưa: nếu Tam-di-đề muốn nói "**những gì được cảm thọ đều là khổ**" thì có lỗi gì? Thế Tôn quở luôn Tôn giả A-nan "cũng không có đạo lý" (bản Pāḷi: người bị quở là Udāyī): Bô-la-đà Tử hỏi trọn **ba thọ** — lạc, khổ, không khổ không lạc; lẽ ra phải đáp: nghiệp cố ý **an lạc** thì thọ báo an lạc, nghiệp **khổ** thì thọ báo khổ, nghiệp **không khổ không lạc** thì thọ báo không khổ không lạc. Đáp vậy thì Bô-la-đà Tử "**mắt còn không dám nhìn**" Tam-di-đề, huống là hỏi chuyện ấy. Ngài kết: nếu Tôn giả A-nan được nghe kinh "Phân biệt đại nghiệp" từ Thế Tôn thì tâm tịnh tín nơi Như Lai càng tăng, được hoan hỷ.
 
 <div class="kinh"><div class="kinh-head">Quở A-nan - câu đáp đúng về ba thọ - MA 171 ¶27–29</div><div class="kinh-body">
 <p class="han">尊者阿難白曰：「世尊！若三彌提比丘因此事說，所有覺者是苦，當何咎耶？」世尊呵尊者阿難曰：「看！阿難比丘亦復無道。阿難！此三彌提癡人，彼異學哺羅陀子盡問三覺，樂覺、苦覺、不苦不樂覺。阿難！若三彌提癡人為異學哺羅陀子所問，如是答者：『賢哺羅陀子！若故作樂業，作已成者，當受樂報；若故作苦業，作已成者，當受苦報；若故作不苦不樂業，作已成者，當受不苦不樂報。』阿難！若三彌提癡人為異學哺羅陀子所問，如是答者，異學哺羅陀子眼尚不敢視三彌提癡人，況復能問如是事耶？阿難！若汝從世尊問分別大業經者，於如來倍復增上心靖得喜。」</p>
@@ -127,12 +127,12 @@ A-nan thưa: nếu Tam-di-đề muốn nói "**những gì được cảm thọ 
 <p class="viet">Đức Thế Tôn quở Tôn giả A-nan:</p>
 <p class="viet">“Hãy xem Tỳ-kheo A-nan cũng không có đạo lý gì cả. A-nan, kẻ ngu si Tam-di-đề này được Dị học Bô-la-đà Tử kia hỏi tất cả ba cảm thọ, khổ thọ, lạc thọ và không khổ không lạc thọ. A-nan, nếu kẻ ngu si Tam-di-đề được Dị học Bô-la-đà Tử hỏi, nên đáp như vầy, ‘Này Hiền giả Bô-la-đà Tử, nếu cố ý tạo nghiệp an lạc, khi tác đã thành sẽ thọ quả báo an lạc. Nếu cố ý tạo nghiệp khổ, khi tác đã thành, sẽ thọ quả báo khổ. Nếu cố ý tạo nghiệp không khổ không lạc, khi tác đã thành rồi sẽ thọ quả báo không khổ không lạc.’ Này A-nan, nếu kẻ ngu si Tam-di-đề được Dị học Bô-la-đà Tử hỏi và đáp như vậy thì Dị học Bô-la-đà Tử mắt còn không dám nhìn Tam-di-đề ngu si ấy, huống nữa lại có thể hỏi đến chuyện như vậy chăng?</p>
 <p class="viet">“Này A-nan, nếu ngươi từ Thế Tôn mà nghe kinh ‘Phân biệt đại nghiệp’, thì đối với Như Lai lại càng tăng thượng tâm tĩnh, được hoan hỷ.”</p>
-<span class="kinh-cite">MA 171 - T26 0707a07–a21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0707a07–a21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Lời thỉnh giảng kinh "Phân biệt đại nghiệp"
 
-A-nan chắp tay thỉnh: "Nay thật đúng lúc"; Thế Tôn bảo "hãy lắng nghe, suy nghĩ kỹ, Ta sẽ phân biệt đầy đủ"; A-nan vâng; **các Tỳ-kheo** cùng lắng nghe.
+Tôn giả A-nan chắp tay thỉnh: "Nay thật đúng lúc"; Thế Tôn bảo "hãy lắng nghe, suy nghĩ kỹ, Ta sẽ phân biệt đầy đủ"; Tôn giả A-nan vâng; **các Tỳ-kheo** cùng lắng nghe.
 
 <div class="kinh"><div class="kinh-head">Lời thỉnh - MA 171 ¶30–33</div><div class="kinh-body">
 <p class="han">於是，尊者阿難叉手向佛白曰：「世尊！今正是時。善逝！今正是時。若世尊為諸比丘說分別大業經者，諸比丘聞已，當善受持。」世尊告曰：「阿難！諦聽，善思念之，我當為汝具分別說。」尊者阿難白曰：「唯然。」時，諸比丘受教而聽。</p>
@@ -144,7 +144,7 @@ A-nan chắp tay thỉnh: "Nay thật đúng lúc"; Thế Tôn bảo "hãy lắn
 <p class="viet">Tôn giả A-nan thưa:</p>
 <p class="viet">“Kính vâng, bạch Thế Tôn.”</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo vâng lời dạy, lắng nghe.</p>
-<span class="kinh-cite">MA 171 - T26 0707a21–a26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0707a21–a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Bốn hạng người
@@ -157,7 +157,7 @@ Bản Hán nêu bốn hạng theo thứ tự: (1) **không** từ bỏ ác → s
 <p class="viet">Phật nói:</p>
 <p class="viet">“Này A-nan, hoặc có một người không từ bỏ sát sanh, không từ bỏ lấy của không cho, không từ bỏ tà dâm, không từ bỏ nói dối,... cho đến không từ bỏ tà kiến. Với sự không xả ly, không thủ hộ này, thân hoại mạng chung sanh về chỗ lành, sanh lên trời. Này A-nan, hoặc có một người từ bỏ sát sanh, từ bỏ lấy của không cho, từ bỏ tà dâm, từ bỏ nói dối, cho đến từ bỏ tà kiến. Với sự xả ly, sự thủ hộ này, thân hoại mạng chung sanh về chỗ ác, trong địa ngục.</p>
 <p class="viet">“Này A-nan, hoặc có một người không từ bỏ sát sanh, không từ bỏ lấy của không cho, không từ bỏ tà dâm, không từ bỏ nói dối, cho đến không từ bỏ tà kiến. Với sự không xả ly, không thủ hộ này, thân hoại mạng chung sanh về chỗ ác, trong địa ngục. Này A-nan, hoặc có một người từ bỏ sát sanh, từ bỏ lấy của không cho, từ bỏ tà dâm, từ bỏ nói dối, cho đến từ bỏ tà kiến. Với sự xả ly và thủ hộ này, thân hoại mạng chung sanh về chốn lành, trong cõi trời.</p>
-<span class="kinh-cite">MA 171 - T26 0707a26–0707b05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0707a26–0707b05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/mn136-bon-hang-v1.webp" alt="Sơ đồ bốn hạng người (dùng chung với MN136): làm ác mà đọa, làm ác mà sinh thiên, làm thiện mà sinh thiên, làm thiện mà đọa — bản Hán MA171 nêu theo thứ tự ác→trời, thiện→địa ngục, ác→địa ngục, thiện→trời" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -187,7 +187,7 @@ Khung nguyên văn, lấy vị thứ nhất làm mẫu:
 <p class="han">「阿難！若有一不離殺、不與取、邪婬、妄言乃至邪見，此不離、不護已，身壞命終，生善處天中者。若有沙門、梵志得天眼，成就天眼而見彼，見已，作是念：『無身惡行，亦無身惡行報，無口、意惡行，亦無口、意惡行報。所以者何？我見彼不離殺、不與取、邪婬、妄言乃至邪見，此不離、不護已，身壞命終，生善處天中。若更有如是比不離殺、不與取、邪婬、妄言乃至邪見，此不離、不護者，彼一切身壞命終，亦生善處天中。』如是見者，則為正見，異是見者，則彼智趣耶？若所見所知極力捫摸，一向著說，此是真諦，餘皆虛妄。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “A-nan! Nhược hữu nhất bất ly sát, bất dữ thủ, tà dâm, vọng ngôn nãi chí tà kiến, thử bất ly, bất hộ dĩ, thân hoại mạng chung, sinh thiện xứ thiên trung giả. Nhược hữu Sa-môn, Phạm chí đắc thiên nhãn, thành tựu thiên nhãn nhi kiến bỉ, kiến dĩ, tác thị niệm: ‘Vô thân ác hành, diệc vô thân ác hành báo, vô khẩu, ý ác hành, diệc vô khẩu, ý ác hành báo. Sở dĩ giả hà? Ngã kiến bỉ bất ly sát, bất dữ thủ, tà dâm, vọng ngôn nãi chí tà kiến, thử bất ly, bất hộ dĩ, thân hoại mạng chung, sinh thiện xứ thiên trung. Nhược cánh hữu như thị tỳ bất ly sát, bất dữ thủ, tà dâm, vọng ngôn nãi chí tà kiến, thử bất ly, bất hộ giả, bỉ nhất thiết thân hoại mạng chung, diệc sinh thiện xứ thiên trung.’ Như thị kiến giả, tắc vi chính kiến, dị thị kiến giả, tắc bỉ trí thú da? Nhược sở kiến sở tri cực lực môn mạc, nhất hướng trước thuyết, thử thị chân đế, dư giai hư vọng.</p>
 <p class="viet">“Này A-nan, ở đây có người không từ bỏ sát sanh, không từ bỏ lấy của không cho, không từ bỏ tà dâm, không từ bỏ nói dối, cho đến không từ bỏ tà kiến; với sự không xả ly, không thủ hộ này, thân hoại mạng chung, người ấy sanh về chốn lành, trong cõi trời. Nếu có vị Sa-môn, Bà-la-môn chứng được thiên nhãn, thành tựu thiên nhãn mà thấy người kia, thấy rồi bèn tự suy nghĩ rằng, ‘Không có thân ác hành, cũng không có quả báo của thân ác hành. Không có khẩu và ý ác hành, cũng không có quả báo của khẩu và ý ác hành. Vì sao? Ta thấy người kia không từ bỏ sát sanh, không từ bỏ sự lấy của không cho, không từ bỏ tà dâm, không từ bỏ nói dối, cho đến không từ bỏ tà kiến; với sự không xả ly, không thủ hộ này, nhưng khi thân hoại mạng chung sanh về cõi lành, trong cõi trời. Nếu có những trường hợp khác cũng tương tự như vậy, không từ bỏ sát sanh, không từ bỏ không cho mà lấy, không từ bỏ tà dâm, không từ bỏ nói dối, cho đến không từ bỏ tà kiến; với sự không xả ly, không thủ hộ này, kia tất cả khi thân hoại mạng chung nhất định sanh về cõi lành, trong cõi trời. Ai thấy như vậy gọi là chánh kiến. Ai thấy khác đi, trí họ đi về nẻo tà.’ Bất cứ sở tri và sở kiến nào được cực lực mò mẫm, đều chủ trương theo một chiều rằng ‘Đây mới là chân thật, ngoài ra đều hư dối.’</p>
-<span class="kinh-cite">MA 171 - T26 0707b05–b16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0707b05–b16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/mn136-bon-kien-chap-v1.webp" alt="Sơ đồ bốn kiến chấp của sa-môn có thiên nhãn (dùng chung với MN136): mỗi vị thấy một trường hợp rồi quy thành luật chung" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -200,7 +200,7 @@ Khung nguyên văn, lấy vị thứ nhất làm mẫu:
 <p class="han">無身惡行，亦無身惡行報，無口、意惡行，亦無口、意惡行報。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vô thân ác hành, diệc vô thân ác hành báo, vô khẩu, ý ác hành, diệc vô khẩu, ý ác hành báo.</p>
 <p class="viet">‘Không có thân ác hành, cũng không có quả báo của thân ác hành. Không có khẩu và ý ác hành, cũng không có quả báo của khẩu và ý ác hành.</p>
-<span class="kinh-cite">MA 171 - T26 0707b08–b10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0707b08–b10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 2. Thấy người từ bỏ ác mà đọa địa ngục → "không có diệu hành, không có quả báo" (¶37)
@@ -213,7 +213,7 @@ Khung nguyên văn, lấy vị thứ nhất làm mẫu:
 <p class="viet">“Này A-nan, ở đây có người từ bỏ sát sanh, từ bỏ không cho mà lấy, từ bỏ tà dâm, từ bỏ nói dối, cho đến từ bỏ tà kiến; với sự xả ly, thủ hộ này, thân hoại mạng chung sanh về chốn ác, sanh trong địa ngục.</p>
 <p class="viet">“Không có thân diệu hành, không có quả báo của thân diệu hành, không có khẩu và ý diệu hành, cũng không có quả báo của khẩu và ý diệu hành.’</p>
 <p class="viet">Vì sao? Ta thấy người kia từ bỏ sát sanh, từ bỏ sự lấy của không cho từ bỏ tà dâm, không từ bỏ nói dối, cho đến từ bỏ tà kiến; với sự xả ly thủ hộ này, thân hoại mạng chung sanh về chốn ác, sanh trong địa ngục.</p>
-<span class="kinh-cite">MA 171 - T26 0707b17–b21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0707b17–b21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 *(Bản Việt ở câu "Ta thấy người kia từ bỏ sát sanh… từ bỏ tà dâm, **không** từ bỏ nói dối" — chữ "không" là lỗi; Hán là <span class="han">我見彼離殺、不與取、邪婬、妄言</span> <span class="hanviet-inline">(ngã kiến bỉ ly sát, bất dữ thủ, tà dâm, vọng ngôn)</span>, tức từ bỏ cả bốn.)*
@@ -227,7 +227,7 @@ Khung nguyên văn, lấy vị thứ nhất làm mẫu:
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “A-nan! Nhược hữu nhất bất ly sát, bất dữ thủ, tà dâm, vọng ngôn nãi chí tà kiến, thử bất ly, bất hộ dĩ, thân hoại mạng chung, sinh ác xứ địa ngục trung giả. Nhược hữu Sa-môn, Phạm chí đắc thiên nhãn, thành tựu thiên nhãn nhi kiến bỉ, kiến dĩ, tác thị niệm: ‘Hữu thân ác hành, diệc hữu thân ác hành báo, hữu khẩu, ý ác hành, diệc hữu khẩu, ý ác hành báo.</p>
 <p class="viet">“Này A-nan, ở đây có người không từ bỏ sát sanh, không từ bỏ không cho mà lấy, không từ bỏ tà dâm, không từ bỏ nói dối, cho đến không từ bỏ tà kiến; với sự không xả ly, không thủ hộ này, thân hoại mạng chung sanh về chốn ác, sanh trong địa ngục.</p>
 <p class="viet">‘Có thân ác hành, có quả báo của thân ác hành, có khẩu và ý ác hành, cũng không có quả báo của khẩu và ý ác hành.’</p>
-<span class="kinh-cite">MA 171 - T26 0707b28–0707c04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0707b28–0707c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 *(Lưu ý bản dịch Việt: "có khẩu và ý ác hành, cũng **không** có quả báo của khẩu và ý ác hành" — chữ "không" là lỗi; Hán là <span class="han">有口、意惡行，亦有口、意惡行報</span> <span class="hanviet-inline">(hữu khẩu, ý ác hành, diệc hữu khẩu, ý ác hành báo)</span>, "**cũng có** quả báo của khẩu và ý ác hành".)*
@@ -241,7 +241,7 @@ Khung nguyên văn, lấy vị thứ nhất làm mẫu:
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “A-nan! Nhược hữu nhất ly sát, bất dữ thủ, tà dâm, vọng ngôn nãi chí tà kiến, thử ly, hộ dĩ, thân hoại mạng chung, sinh thiện xứ thiên trung giả. Nhược hữu Sa-môn, Phạm chí đắc thiên nhãn, thành tựu thiên nhãn nhi kiến bỉ, kiến dĩ, tác thị niệm: ‘Hữu thân diệu hành, diệc hữu thân diệu hành báo, hữu khẩu, ý diệu hành, diệc hữu khẩu, ý diệu hành báo.</p>
 <p class="viet">“Này A-nan, nếu có một người từ bỏ sát sanh, từ bỏ không cho mà lấy, từ bỏ tà dâm, từ bỏ nói dối, cho đến từ bỏ tà kiến. Với sự xả ly, thủ hộ này, thân hoại mạng chung sanh về chốn lành, sanh trong cõi trời.</p>
 <p class="viet">‘Có thân diệu hành, cũng có quả báo của thân diệu hành; có khẩu và ý diệu hành, cũng có quả báo của khẩu và ý diệu hành.</p>
-<span class="kinh-cite">MA 171 - T26 0707c10–c15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0707c10–c15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Điều Như Lai chấp thuận và không chấp thuận
@@ -252,7 +252,7 @@ Với mỗi vị, Đức Phật tách năm điểm: (a) mệnh đề về hành 
 <p class="han">「阿難！於中若有一沙門、梵志得天眼，成就天眼，作如是說：『無身惡行，亦無身惡行報，無口、意惡行，亦無口、意惡行報。』者，我不聽彼。若作是說：『我見彼不離殺、不與取、邪婬、妄言乃至邪見，此不離、不護已，身壞命終，生善處天中。』我聽彼也。若作是說：『若更有如是比不離殺、不與取、邪婬、妄言，乃至邪見，此不離、不護者，彼一切身壞命終，亦生善處天中。』者，我不聽彼。若作是說：『如是見者，則為正見，異是見者，則彼智趣邪。』者，我不聽彼。若所見所知極力捫摸，一向著說，此是真諦，餘皆虛妄者，我不聽彼。所以者何？阿難！如來知彼人異。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “A-nan! Ư trung nhược hữu nhất Sa-môn, Phạm chí đắc thiên nhãn, thành tựu thiên nhãn, tác như thị thuyết: ‘Vô thân ác hành, diệc vô thân ác hành báo, vô khẩu, ý ác hành, diệc vô khẩu, ý ác hành báo.’ Giả, ngã bất thính bỉ. Nhược tác thị thuyết: ‘Ngã kiến bỉ bất ly sát, bất dữ thủ, tà dâm, vọng ngôn nãi chí tà kiến, thử bất ly, bất hộ dĩ, thân hoại mạng chung, sinh thiện xứ thiên trung.’ Ngã thính bỉ dã. Nhược tác thị thuyết: ‘Nhược cánh hữu như thị tỳ bất ly sát, bất dữ thủ, tà dâm, vọng ngôn, nãi chí tà kiến, thử bất ly, bất hộ giả, bỉ nhất thiết thân hoại mạng chung, diệc sinh thiện xứ thiên trung.’ Giả, ngã bất thính bỉ. Nhược tác thị thuyết: ‘Như thị kiến giả, tắc vi chính kiến, dị thị kiến giả, tắc bỉ trí thú tà.’ Giả, ngã bất thính bỉ. Nhược sở kiến sở tri cực lực môn mạc, nhất hướng trước thuyết, thử thị chân đế, dư giai hư vọng giả, ngã bất thính bỉ. Sở dĩ giả hà? A-nan! Như Lai tri bỉ nhân dị.</p>
 <p class="viet">“Này A-nan, ở trong đó, nếu vị Sa-môn, Bà-la-môn chứng được thiên nhãn, thành tựu thiên nhãn, nói như thế này, ‘Không có thân ác hành, không có quả báo của thân ác hành. Không có khẩu, ý ác hành, không có quả báo của khẩu và ý ác hành.’ Ta không chấp thuận vị ấy. Nếu vị ấy nói như thế này, ‘Ta thấy người kia không từ bỏ sát sanh, không từ bỏ không cho mà lấy, không từ bỏ tà dâm, không từ bỏ nói dối, cho đến không từ bỏ tà kiến; với sự không xả ly, không thủ hộ này, thân hoại mạng chung sanh về chốn lành, sanh lên trời.’ Ta chấp thuận vị ấy. Nếu nói như vầy, ‘Nếu có những trường hợp khác tương tợ như vậy, không từ bỏ sát sanh, không từ bỏ không cho mà lấy, không từ bỏ tà dâm, không từ bỏ nói dối, cho đến không từ bỏ tà kiến; với sự không xả ly, không thủ hộ này, tất cả những người ấy khi thân hoại mạng chung sanh về chỗ lành, sanh lên trời.’ Ta không chấp thuận vị ấy. Nếu có ai nói như vầy, ‘Thấy như vậy mới là chánh kiến, thấy khác là kẻ có trí tà.’ Ta không chấp thuận. Bất cứ sở tri và sở kiến nào được cực lực mò mẫm, chủ trương theo một chiều rằng ‘Đây mới là chân thật, ngoài ra đều hư dối.’ Ta cũng không chấp thuận. Vì sao? Này A-nan, Như Lai biết những người đó là trường hợp khác.</p>
-<span class="kinh-cite">MA 171 - T26 0707c22–0708a05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0707c22–0708a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 Ba vị còn lại chỉ khác ở điểm (a):
@@ -267,7 +267,7 @@ Ba vị còn lại chỉ khác ở điểm (a):
 <p class="han">作如是說：『有身妙行，亦有身妙行報，有口、意妙行，亦有口、意妙行報。』者，我聽彼也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tác như thị thuyết: ‘Hữu thân diệu hành, diệc hữu thân diệu hành báo, hữu khẩu, ý diệu hành, diệc hữu khẩu, ý diệu hành báo.’ Giả, ngã thính bỉ dã.</p>
 <p class="viet">“Này A-nan, trong đó nếu có Sa-môn, Bà-la-môn chứng được thiên nhãn, thành tựu thiên nhãn, nói như thế này, ‘Có thân diệu hành, cũng có quả báo của thân diệu hành; có khẩu, ý diệu hành, cũng có quả báo của khẩu và ý diệu hành.’ Ta chấp thuận vị ấy.</p>
-<span class="kinh-cite">MA 171 - T26 0708a06–0708b04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0708a06–0708b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 *(Chữ Hán <span class="han">聽</span> <span class="hanviet-inline">(thính)</span> ở đây nghĩa là "chấp thuận"; ở ¶43 bản Việt có hai chỗ dịch "Ta cũng **không nghe** họ" thay cho "không chấp thuận" — cùng một chữ <span class="han">不聽</span> <span class="hanviet-inline">(bất thính)</span>.)*
@@ -287,7 +287,7 @@ Ba vị còn lại chỉ khác ở điểm (a):
 <p class="han">「阿難！若有一不離殺、不與取、邪婬、妄言乃至邪見，此不離、不護已，身壞命終，生善處天中者，彼若本作不善業，作已成者，因不離、不護故，彼於現法中受報訖而生於彼，或復因後報故，彼不以此因、不以此緣，身壞命終，生善處天中。或復本作善業，作已成者，因離、護故，未盡應受善處報，彼因此緣此故，身壞命終，生善處天中。或復死時生善心，心所有法正見相應，彼因此緣此，身壞命終，生善處天中。阿難！如來知彼人為如是也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “A-nan! Nhược hữu nhất bất ly sát, bất dữ thủ, tà dâm, vọng ngôn nãi chí tà kiến, thử bất ly, bất hộ dĩ, thân hoại mạng chung, sinh thiện xứ thiên trung giả, bỉ nhược bản tác bất thiện nghiệp, tác dĩ thành giả, nhân bất ly, bất hộ cố, bỉ ư hiện pháp trung thọ báo ngật nhi sinh ư bỉ, hoặc phục nhân hậu báo cố, bỉ bất dĩ thử nhân, bất dĩ thử duyên, thân hoại mạng chung, sinh thiện xứ thiên trung. Hoặc phục bản tác thiện nghiệp, tác dĩ thành giả, nhân ly, hộ cố, vị tận ưng thọ thiện xứ báo, bỉ nhân thử duyên thử cố, thân hoại mạng chung, sinh thiện xứ thiên trung. Hoặc phục tử thời sinh thiện tâm, tâm sở hữu pháp chính kiến tương ưng, bỉ nhân thử duyên thử, thân hoại mạng chung, sinh thiện xứ thiên trung. A-nan! Như Lai tri bỉ nhân vi như thị dã.</p>
 <p class="viet">“Này A-nan, nếu có một người không từ bỏ sát sanh, không từ bỏ lấy của không cho, không từ bỏ tà dâm, không từ bỏ nói dối, cho đến không từ bỏ tà kiến; với sự không xả ly, không thủ hộ này, thân hoại mạng chung sanh về chốn lành, sanh trong cõi trời. Ấy là, nếu trước kia nó đã tạo tác nghiệp bất thiện, tác đã thành rồi, do sự không xả ly, không thủ hộ, cho nên ở trong đời hiện tại thọ báo xong, họ sanh về nơi đó. Hoặc do hậu báo cho nên người kia không vì nhơn này, không vì duyên này mà thân hoại mạng chung sanh về chốn lành, sanh trong cõi trời. Hoặc trước kia đã tạo tác nghiệp thiện, tác đã thành rồi, do xả ly và thủ hộ nên chưa tiêu hết, cần phải được thọ báo ở chốn lành; kia do nhơn này, duyên này cho nên thân hoại mạng chung sanh về chốn lành, sanh trong cõi trời. Hoặc khi chết khởi các tâm, và tâm sở hữu pháp thuộc thiện tương ưng với chánh kiến; kia nhờ nhơn này, duyên này, thân hoại mạng chung sanh về chốn lành, sanh trong cõi trời. A-nan, Như Lai biết người kia là như vậy.</p>
-<span class="kinh-cite">MA 171 - T26 0708b13–b23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0708b13–b23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 1. Không từ bỏ ác mà sinh trời (¶44)
@@ -302,7 +302,7 @@ Ba vị còn lại chỉ khác ở điểm (a):
 <p class="han">「阿難！若有一離殺、不與取、邪婬、妄言乃至邪見，此離、護已，身壞命終，生惡處地獄中者，彼若本作善業，作已成者，因離、護故，彼於現法中受報訖而生於彼。或復因後報故，彼不以此因、不以此緣，身壞命終，生惡處地獄中。或復本作不善業，作已成者，因不離、不護故，未盡應受地獄報，彼因此緣此，身壞命終，生惡處地獄中。或復死時生不善心，心所有法邪見相應，彼因此緣此，身壞命終，生惡處地獄中。阿難！如來知彼人為如是也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “A-nan! Nhược hữu nhất ly sát, bất dữ thủ, tà dâm, vọng ngôn nãi chí tà kiến, thử ly, hộ dĩ, thân hoại mạng chung, sinh ác xứ địa ngục trung giả, bỉ nhược bản tác thiện nghiệp, tác dĩ thành giả, nhân ly, hộ cố, bỉ ư hiện pháp trung thọ báo ngật nhi sinh ư bỉ. Hoặc phục nhân hậu báo cố, bỉ bất dĩ thử nhân, bất dĩ thử duyên, thân hoại mạng chung, sinh ác xứ địa ngục trung. Hoặc phục bản tác bất thiện nghiệp, tác dĩ thành giả, nhân bất ly, bất hộ cố, vị tận ưng thọ địa ngục báo, bỉ nhân thử duyên thử, thân hoại mạng chung, sinh ác xứ địa ngục trung. Hoặc phục tử thời sinh bất thiện tâm, tâm sở hữu pháp tà kiến tương ưng, bỉ nhân thử duyên thử, thân hoại mạng chung, sinh ác xứ địa ngục trung. A-nan! Như Lai tri bỉ nhân vi như thị dã.</p>
 <p class="viet">“Này A-nan, nếu có một người từ bỏ sát sanh, từ bỏ lấy của không cho, từ bỏ tà dâm, từ bỏ nói dối, cho đến từ bỏ tà kiến; với sự xả ly, thủ hộ này, thân hoại mạng chung sanh về nẻo ác, sanh trong địa ngục. Người ấy dp trước kia đã tạo tác nghiệp thiện, tác đã thành rồi, do sự xả ly, thủ hộ cho nên ở trong đời hiện tại họ thọ báo xong, cho nên sanh về nơi đó. Hoặc do bởi hậu báo cho nên họ không vì nhơn này, duyên này mà thân hoại mạng chung sanh về nẻo ác, sanh trong địa ngục. Hoặc trước kia đã tạo tác nghiệp bất thiện, tác đã thành rồi, do không xả ly và không thủ hộ nên chưa tiêu hết, phải thọ báo ở địa ngục; họ do nhơn này, duyên này cho nên thân hoại mạng chung sanh về nẻo ác, sanh trong địa ngục. Hoặc khi chết sanh tâm và các tâm sở hữu pháp bất thiện tương ưng với tà kiến, do nhơn này, duyên này, thân hoại mạng chung sanh về nẻo ác, sanh trong địa ngục. A-nan, Như Lai biết người kia là như vậy.</p>
-<span class="kinh-cite">MA 171 - T26 0708b23–0708c04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0708b23–0708c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Không từ bỏ ác mà đọa (¶46)
@@ -313,7 +313,7 @@ Ba vị còn lại chỉ khác ở điểm (a):
 <p class="han">「阿難！若有一不離殺、不與取、邪婬、妄言乃至邪見，此不離、不護已，身壞命終，生惡處地獄中者，彼即因此緣此，身壞命終，生惡處地獄中。或復本作不善業，作已成者，因不離、不護故，未盡應受地獄報，彼因此緣此，身壞命終，生惡處地獄中。或復死時生不善心，心所有法邪見相應，彼因此緣此，身壞命終，生惡處地獄中。阿難！如來知彼人為如是也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “A-nan! Nhược hữu nhất bất ly sát, bất dữ thủ, tà dâm, vọng ngôn nãi chí tà kiến, thử bất ly, bất hộ dĩ, thân hoại mạng chung, sinh ác xứ địa ngục trung giả, bỉ tức nhân thử duyên thử, thân hoại mạng chung, sinh ác xứ địa ngục trung. Hoặc phục bản tác bất thiện nghiệp, tác dĩ thành giả, nhân bất ly, bất hộ cố, vị tận ưng thọ địa ngục báo, bỉ nhân thử duyên thử, thân hoại mạng chung, sinh ác xứ địa ngục trung. Hoặc phục tử thời sinh bất thiện tâm, tâm sở hữu pháp tà kiến tương ưng, bỉ nhân thử duyên thử, thân hoại mạng chung, sinh ác xứ địa ngục trung. A-nan! Như Lai tri bỉ nhân vi như thị dã.</p>
 <p class="viet">“Này A-nan, nếu có một người không từ bỏ sát sanh, không từ bỏ lấy của không cho, không từ bỏ tà dâm, không từ bỏ nói dối, cho đến không từ bỏ tà kiến; với sự không xả ly, không thủ hộ này, thân hoại mạng chung sanh về nẻo ác, sanh trong địa ngục. Kia do chính nhơn này, duyên này thân hoại mạng chung sanh về nẻo ác, sanh trong địa ngục. Hoặc trước kia đã tạo tác nghiệp bất thiện, tác đã thành rồi, do sự không xả ly, không thủ hộ mà chưa tiêu hết, nên phải thọ báo ở địa ngục; kia do nhơn này, duyên này cho nên thân hoại mạng chung sanh về nẻo ác, sanh trong địa ngục. Hoặc khi chết sanh các tâm và tâm sở hữu pháp bất thiện tương ưng với tà kiến, kia do nhơn này, duyên này, thân hoại mạng chung sanh về nẻo ác, sanh trong địa ngục. A-nan, Như Lai biết người kia là như vậy.</p>
-<span class="kinh-cite">MA 171 - T26 0708c04–c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0708c04–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 4. Từ bỏ ác mà sinh trời (¶47)
@@ -324,7 +324,7 @@ Ba vị còn lại chỉ khác ở điểm (a):
 <p class="han">「阿難！若有一離殺、不與取、邪婬、妄言乃至邪見，此離、護已，身壞命終，生善處天中者，彼即因此緣此，身壞命終，生善處天中。或復本作善業，作已成者，因離、護故，未盡應受報，彼因此緣此，身壞命終，生善處天中。或復死時生善心，心所有法正見相應，彼因此緣此，身壞命終，生善處天中。阿難！如來知彼人為如是也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “A-nan! Nhược hữu nhất ly sát, bất dữ thủ, tà dâm, vọng ngôn nãi chí tà kiến, thử ly, hộ dĩ, thân hoại mạng chung, sinh thiện xứ thiên trung giả, bỉ tức nhân thử duyên thử, thân hoại mạng chung, sinh thiện xứ thiên trung. Hoặc phục bản tác thiện nghiệp, tác dĩ thành giả, nhân ly, hộ cố, vị tận ưng thọ báo, bỉ nhân thử duyên thử, thân hoại mạng chung, sinh thiện xứ thiên trung. Hoặc phục tử thời sinh thiện tâm, tâm sở hữu pháp chính kiến tương ưng, bỉ nhân thử duyên thử, thân hoại mạng chung, sinh thiện xứ thiên trung. A-nan! Như Lai tri bỉ nhân vi như thị dã.</p>
 <p class="viet">“Này A-nan, nếu có một người từ bỏ sát sanh, từ bỏ lấy của không cho, từ bỏ tà dâm, từ bỏ nói dối, cho đến từ bỏ tà kiến; với sự xả ly, thủ hộ này, thân hoại mạng chung sanh về chốn lành, sanh trong cõi trời. Kia nhờ chính nhơn này, duyên này thân hoại mạng chung sanh về chốn lành, sanh trong cõi trời. Hoặc trước kia đã tạo tác nghiệp thiện, tác đã thành rồi, nhờ có xả ly, có thủ hộ mà chưa tiêu hết, phải được thọ báo thiện; kia nhờ nhơn này, duyên này cho nên thân hoại mạng chung sanh về chốn lành, sanh trong cõi trời. Hoặc đến lúc chết sanh các tâm và tâm sở hữu pháp thiện tương ưng với chánh kiến, kia do nhơn này, duyên này, thân hoại mạng chung sanh về chốn lành, sanh trong cõi trời. A-nan, Như Lai biết người kia là như vậy.</p>
-<span class="kinh-cite">MA 171 - T26 0708c12–c20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0708c12–c20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp bốn trường hợp
@@ -346,7 +346,7 @@ Ba vị còn lại chỉ khác ở điểm (a):
 <p class="viet">“Lại nữa, có bốn hạng người. Hoặc có người không có mà tợ như có. Hoặc có mà tợ như không có. Hoặc không có tợ như không có. Hoặc có tợ như có.</p>
 <p class="viet">“Này A-nan, cũng như có bốn loại xoài. Hoặc xoài không chín mà giống như chín. Hoặc chín giống như không chín. Hoặc không chín giống như không chín. Hoặc chín giống như chín.</p>
 <p class="viet">“Cũng vậy A-nan, bốn thứ xoài được thí dụ với người. Hoặc có người không có mà tợ như có. Hoặc có mà tợ như không có. Hoặc không có tợ như không có. Hoặc có tợ như có.”</p>
-<span class="kinh-cite">MA 171 - T26 0708c21–c26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0708c21–c26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 *Về chữ "xoài":* chữ Hán là <span class="han">柰</span> <span class="hanviet-inline">(nại)</span> (CBETA ghép <span class="han">［木＊奈］</span> <span class="hanviet-inline">(□)</span>), vốn chỉ một loại quả như táo / lê dại; bản Việt Tuệ Sỹ dịch là "xoài". **Chưa chắc** chữ này ở đây dịch từ tên quả nào trong bản gốc Ấn Độ — bài giữ cách gọi "bốn loại quả" ở phần lời mình và để nguyên "xoài" trong khối trích.
@@ -357,7 +357,7 @@ Ba vị còn lại chỉ khác ở điểm (a):
 <p class="han">佛說如是。尊者阿難及諸比丘，聞佛所說，歡喜奉行。分別大業經第十竟（三千五百七字）</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Tôn giả A-nan cập chư Tỳ-kheo, văn Phật sở thuyết, hoan hỷ phụng hành. Phân biệt đại nghiệp kinh đệ thập cánh (tam thiên ngũ bách thất tự)</p>
 <p class="viet">Phật thuyết như vậy. Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 171 - T26 0708c27–c29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 171 - T26 0708c27–c29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma171/vi/tue_sy" target="_blank" rel="noopener">ma171/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -386,7 +386,7 @@ SuttaCentral liệt kê cho MA171 ba bản: **[MN136 Mahākammavibhaṅga](/blog
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Nghiệp (kamma)](/tra-cuu/nghiep/) · [Chủ nhân của nghiệp](/tra-cuu/kammassaka/)
-- **Nhân vật:** [Samiddhi (Tam-di-đề)](/tra-cuu/samiddhi/) · [Potaliputta (Bô-la-đà Tử)](/tra-cuu/potaliputta/) · [Ānanda (A-nan)](/tra-cuu/ananda/) · Đại Châu-na · [Đức Phật](/tra-cuu/duc-phat/)
+- **Nhân vật:** [Samiddhi (Tam-di-đề)](/tra-cuu/samiddhi/) · [Potaliputta (Bô-la-đà Tử)](/tra-cuu/potaliputta/) · [Tôn giả Ānanda (A-nan)](/tra-cuu/ananda/) · Đại Châu-na · [Đức Phật](/tra-cuu/duc-phat/)
 - **Địa danh:** [Rājagaha (王舍城)](/tra-cuu/rajagaha/) · [Trúc Lâm (Veḷuvana)](/tra-cuu/veluvana/)
 
 <!-- coverage: ¶1=Bối cảnh (khối mở đầu), ¶2-5=Bô-la-đà Tử chất vấn (xin hỏi, câu gán), ¶6-11=Tam-di-đề bác bỏ ba lần, ¶12-18=Câu đáp một chiều, ba năm, lắc đầu bỏ đi, ¶19-25=Đại Châu-na và A-nan đưa chuyện lên, ¶26=Quở Tam-di-đề, ¶27-29=A-nan bào chữa và bị quở, ¶30-33=Lời thỉnh, ¶34-35=Bốn hạng người, ¶36=Khuôn chung bốn kiến chấp (trích khung 1 lần) + Vị 1, ¶37-39=Vị 2-4, ¶40=Điều Như Lai chấp thuận (trích khung 1 lần), ¶41-43=Vị 2-4 (trích mệnh đề) + bảng, ¶44=Nguyên nhân thật (trích khung 1 lần) + Trường hợp 1, ¶45-47=Trường hợp 2-4, ¶48-50=Bốn hạng người và thí dụ bốn loại quả, ¶51=Kết kinh -->
@@ -394,6 +394,6 @@ SuttaCentral liệt kê cho MA171 ba bản: **[MN136 Mahākammavibhaṅga](/blog
 ## Nguồn tham khảo
 
 - Hán — Trung A-hàm 171 <span class="han">分別大業經</span> <span class="hanviet-inline">(phân biệt đại nghiệp kinh)</span> (Taishō T26, tr. 706b14–708c29): [suttacentral.net/ma171/lzh/taisho](https://suttacentral.net/ma171/lzh/taisho)
-- Việt — Tuệ Sỹ: [suttacentral.net/ma171/vi/tue_sy](https://suttacentral.net/ma171/vi/tue_sy)
+- Việt — HT. Thích Tuệ Sỹ: [suttacentral.net/ma171/vi/tue_sy](https://suttacentral.net/ma171/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma171](https://suttacentral.net/ma171) (API parallels, tra ngày 17/10/2026: MN136, T1509.24b, Up 5.003)
 - Bản Pāḷi tương đương: [MN136](/blog/mn136-dai-kinh-nghiep-phan-biet/) · [suttacentral.net/mn136](https://suttacentral.net/mn136)

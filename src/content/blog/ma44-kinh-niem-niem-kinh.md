@@ -14,7 +14,7 @@ faq:
   - { q: "Kinh này khác MA42 Kinh Hà Nghĩa ở đâu?", a: "MA42 bắt đầu chuỗi từ giới. MA44 đặt chánh niệm chánh trí lên trước, rồi đến hộ các căn, hộ giới, sau đó mới là chuỗi không hối đến giải thoát." }
   - { q: "MA44 tương đương kinh Pāḷi nào?", a: "SuttaCentral ghi MA44 tương đương đầy đủ với nhiều kinh Tăng Chi: AN8.81, AN10.3, AN10.4, AN11.3, AN11.4, AN5.168, AN5.21, AN5.22, AN5.24, AN6.50, AN7.65; và SA495. Kinh gần nhất về nội dung là AN8.81 (Satisampajaññasutta). Không có kinh Trung Bộ tương đương." }
   - { q: "MA44 thuộc phẩm nào?", a: "MA44 là kinh thứ ba của phẩm Tập tương ưng (習相應品), quyển 10 Trung A-hàm." }
-source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 44 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.81 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 44 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.81 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Đức Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, nói với các tỳ-kheo. Kinh chỉ có một đoạn thuận và một đoạn nghịch.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Thiếu chánh niệm thì hại cả chuỗi
 
@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="han">若比丘多忘無正智，便害正念正智</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Tỳ-kheo đa vong vô chính trí, tiện hại chính niệm chính trí</p>
 <p class="viet">“Các Tỳ-kheo nào không chánh niệm, không chánh trí thì chánh niệm bị tổn hại.</p>
-<span class="kinh-cite">MA 44 - T26 0485c24–c25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma44/vi/tue_sy" target="_blank" rel="noopener">ma44/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 44 - T26 0485c24–c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma44/vi/tue_sy" target="_blank" rel="noopener">ma44/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 ## Có chánh niệm thì cả chuỗi được tu tập
@@ -51,7 +51,7 @@ Chiều thuận đi ngược lại: không hay quên, có chánh trí thì tu t�
 <p class="han">若有解脫，便習涅槃。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu giải (giới, giái) thoát, tiện tập Niết-bàn. ”</p>
 <p class="viet">Nếu đã giải thoát liền chứng đắc Niết-bàn.</p>
-<span class="kinh-cite">MA 44 - T26 0486a01–a02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma44/vi/tue_sy" target="_blank" rel="noopener">ma44/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 44 - T26 0486a01–a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma44/vi/tue_sy" target="_blank" rel="noopener">ma44/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 ## Giải thích
@@ -79,7 +79,7 @@ Chiều thuận đi ngược lại: không hay quên, có chánh trí thì tu t�
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Thuật ngữ:** [Chánh niệm](/tra-cuu/chanh-niem/) · [Tỉnh giác](/tra-cuu/tinh-giac/) · [Hộ trì các căn](/tra-cuu/ho-tri-cac-can/) · [Trì giới](/tra-cuu/tri-gioi/) · [Yếm ly](/tra-cuu/yem-ly/) · [Giải thoát](/tra-cuu/giai-thoat/) · [Niết-bàn](/tra-cuu/niet-ban/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=bối cảnh (tóm), ¶2a=chiều nghịch (trích câu đầu, phần còn lại tóm), ¶2b=chiều thuận (tóm, trích câu chốt), ¶3=kết (tóm) -->
@@ -89,7 +89,7 @@ Chiều thuận đi ngược lại: không hay quên, có chánh trí thì tu t�
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 10, kinh số 44: [CBETA T0026_010](https://cbetaonline.dila.edu.tw/zh/T0026_010)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma44/vi/tue_sy](https://suttacentral.net/ma44/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma44/vi/tue_sy](https://suttacentral.net/ma44/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma44](https://suttacentral.net/ma44)
 - Pāḷi tương đương: [suttacentral.net/an8.81](https://suttacentral.net/an8.81)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

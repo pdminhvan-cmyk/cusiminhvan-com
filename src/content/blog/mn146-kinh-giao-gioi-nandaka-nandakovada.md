@@ -30,7 +30,7 @@ Kinh mở ra bằng một lời thỉnh cầu hiếm thấy: chính [Mahāpajāp
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn146/pli/ms" target="_blank" rel="noopener">mn146:1.1–2.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn146/vi/minh_chau" target="_blank" rel="noopener">mn146/vi/minh_chau</a>)</span>
 </div></div>
 
-Lúc ấy các Thượng tọa thay phiên nhau giáo giới Ni chúng. Đến phiên Tôn giả [Nandaka](/tra-cuu/nandaka/) thì ông **không muốn** nhận. Thế Tôn hỏi [Ānanda](/tra-cuu/ananda/) hôm nay đến phiên ai, rồi đích thân gọi Nandaka — và trong lời gọi, Ngài dùng tiếng "Bà-la-môn" (*brāhmaṇa*) để xưng hô với ông (Chú giải trong nguồn không giải thích lý do; **chưa đối chiếu**).
+Lúc ấy các Thượng tọa thay phiên nhau giáo giới Ni chúng. Đến phiên Tôn giả [Nandaka](/tra-cuu/nandaka/) thì ông **không muốn** nhận. Thế Tôn hỏi [Tôn giả Ānanda](/tra-cuu/ananda/) hôm nay đến phiên ai, rồi đích thân gọi Nandaka — và trong lời gọi, Ngài dùng tiếng "Bà-la-môn" (*brāhmaṇa*) để xưng hô với ông (Chú giải trong nguồn không giải thích lý do; **chưa đối chiếu**).
 
 <div class="kinh"><div class="kinh-head">Nandaka được chỉ định - MN146 3–4</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">तेन खो पन समयेन थेरा भिक्खू भिक्खुनियो ओवदन्ति परियायेन। आयस्मा नन्दको न इच्छति भिक्खुनियो ओवदितुं परियायेन। अथ खो भगवा आयस्मन्तं आनन्दं आमन्तेसि – ‘‘कस्स नु खो, आनन्द, अज्‍ज परियायो भिक्खुनियो ओवदितुं परियायेना’’ति? ‘‘सब्बेहेव, भन्ते, कतो परियायो भिक्खुनियो ओवदितुं परियायेन। अयं, भन्ते, आयस्मा नन्दको न इच्छति भिक्खुनियो ओवदितुं परियायेना’’ति। अथ खो भगवा आयस्मन्तं नन्दकं आमन्तेसि – ‘‘ओवद, नन्दक, भिक्खुनियो; अनुसास, नन्दक, भिक्खुनियो; करोहि त्वं, ब्राह्मण, भिक्खुनीनं धम्मिं कथ’’न्ति।</p>
@@ -264,7 +264,7 @@ Lưu ý: bản Hán tương đương ở đây thuộc **Tạp A-hàm**, không 
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Nandaka](/tra-cuu/nandaka/) · [Mahāpajāpatī Gotamī](/tra-cuu/mahapajapati-gotami/) · [Ānanda](/tra-cuu/ananda/) · [Đức Phật](/tra-cuu/duc-phat/)
+- **Nhân vật:** [Nandaka](/tra-cuu/nandaka/) · [Mahāpajāpatī Gotamī](/tra-cuu/mahapajapati-gotami/) · [Tôn giả Ānanda](/tra-cuu/ananda/) · [Đức Phật](/tra-cuu/duc-phat/)
 - **Địa danh:** [Sāvatthī (Xá-vệ)](/tra-cuu/savatthi/) · [Kỳ-đà-lâm (Jetavana)](/tra-cuu/ky-vien/) · [Cấp Cô Độc](/tra-cuu/anathapindika/)
 - **Thuật ngữ:** [Vô thường](/tra-cuu/vo-thuong/) · [Khổ](/tra-cuu/kho/) · [Vô ngã](/tra-cuu/vo-nga/) · [Sáu xúc xứ](/tra-cuu/sau-xuc-xu/) · [Thọ (vedanā)](/tra-cuu/tho-vedana/) · [Bảy giác chi](/tra-cuu/that-giac-chi/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Dự lưu](/tra-cuu/du-luu/) · [Bố-tát (uposatha)](/tra-cuu/uposatha/)
 - **Dịch giả:** [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/)

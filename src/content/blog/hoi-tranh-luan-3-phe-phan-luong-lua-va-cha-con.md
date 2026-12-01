@@ -1,7 +1,7 @@
 ---
 title: "Hồi tránh luận 3: Phê phán lượng, ví dụ lửa và cha con"
 seoTitle: "Hồi tránh luận 3: Lượng, ví dụ lửa và cha con"
-description: "Hồi tránh luận của Long Thọ, phần 3: lượng lấy gì để thành, vì sao lửa không tự chiếu, lượng và sở lượng như cha con không biết ai sinh ai; T1631."
+description: "Hồi tránh luận của Bồ-tát Long Thọ, phần 3: lượng lấy gì để thành, vì sao lửa không tự chiếu, lượng và sở lượng như cha con không biết ai sinh ai; T1631."
 pubDate: 2026-11-30T10:42:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
@@ -13,7 +13,7 @@ faq:
   - { q: "Lượng là gì trong Hồi tránh luận?", a: "Lượng (pramāṇa) là phương tiện nhận biết đúng, như thấy trực tiếp hay suy luận. Đối phương cho rằng các pháp được xác lập nhờ lượng; Long Thọ hỏi ngược lại chính lượng được xác lập bằng gì." }
   - { q: "Vì sao luận nói lửa không tự chiếu?", a: "Cái bình trong bóng tối không thấy được, có lửa chiếu mới thấy. Lửa thì không có lúc nào ở trong bóng tối rồi mới được chiếu, nên nói lửa tự chiếu là không đúng. Luận còn hỏi: nếu lửa tự chiếu thì sao không tự đốt." }
   - { q: "Ví dụ cha con muốn nói gì?", a: "Nếu lượng thành nhờ sở lượng và sở lượng thành nhờ lượng, thì giống như nói cha sinh con và con sinh cha: không biết ai sinh ai, ai là cha ai là con. Hai bên nương nhau như vậy thì không bên nào tự đứng được." }
-source: "CBETA, T32, no. 1631 (Long Thọ tạo, Tỳ-mục-trí-tiên và Cù-đàm-lưu-chi dịch) – Bản Việt Đỗ Đình Đồng (dieungu.org) và bản dịch của site"
+source: "CBETA, T32, no. 1631 (Bồ-tát Long Thọ tạo, Tỳ-mục-trí-tiên và Cù-đàm-lưu-chi dịch) – Bản Việt cư sĩ Đỗ Đình Đồng (dieungu.org) và bản dịch của site"
 draft: false
 ---
 
@@ -21,7 +21,7 @@ draft: false
 
 ## Bối cảnh
 
-Bài 3/4 về *Hồi tránh luận* (T1631). Ở [bài 1](/blog/hoi-tranh-luan-1-loi-van-nan-cua-doi-phuong/), đối phương nói muốn bác một vật thì phải biết nó qua bốn lượng. Ở [bài 2](/blog/hoi-tranh-luan-2-loi-noi-duyen-sinh-va-nguoi-huyen/), Long Thọ nói ông không có tông. Phần này ông không dừng ở đó mà xét chính các lượng. Đây là đoạn dài nhất trong phần lời đáp, tương ứng các tụng 30-51 của bản Phạn theo đánh số của Đỗ Đình Đồng.
+Bài 3/4 về *Hồi tránh luận* (T1631). Ở [bài 1](/blog/hoi-tranh-luan-1-loi-van-nan-cua-doi-phuong/), đối phương nói muốn bác một vật thì phải biết nó qua bốn lượng. Ở [bài 2](/blog/hoi-tranh-luan-2-loi-noi-duyen-sinh-va-nguoi-huyen/), Bồ-tát Long Thọ nói ông không có tông. Phần này ông không dừng ở đó mà xét chính các lượng. Đây là đoạn dài nhất trong phần lời đáp, tương ứng các tụng 30-51 của bản Phạn theo đánh số của cư sĩ Đỗ Đình Đồng.
 
 ## Lượng lấy gì để thành
 
@@ -32,7 +32,7 @@ Bài 3/4 về *Hồi tránh luận* (T1631). Ở [bài 1](/blog/hoi-tranh-luan-1
 <span class="kinh-cite">Hán: CBETA, T32n1631, p.14b04-b07 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Bản Đỗ Đình Đồng tách ý này thành ba tụng (31-33). Tụng 32 nói rõ cái hại của việc lượng cần lượng khác: sẽ có *sự thối lui vô tận*, và khi ấy đầu, giữa, cuối không cái nào thành được. Tụng 33 nói nếu lượng thành mà không cần lượng thì đối phương đã bỏ chính lập trường của mình, và phải giải thích vì sao các đối tượng cần lượng còn lượng thì không.
+Bản cư sĩ Đỗ Đình Đồng tách ý này thành ba tụng (31-33). Tụng 32 nói rõ cái hại của việc lượng cần lượng khác: sẽ có *sự thối lui vô tận*, và khi ấy đầu, giữa, cuối không cái nào thành được. Tụng 33 nói nếu lượng thành mà không cần lượng thì đối phương đã bỏ chính lập trường của mình, và phải giải thích vì sao các đối tượng cần lượng còn lượng thì không.
 
 ## Lửa không tự chiếu
 
@@ -108,5 +108,5 @@ Bốn khả năng bị loại: tự thành, nhờ cái khác, nhờ lượng kh�
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T32, no. 1631, <a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a> (CBETA, CC BY-NC-SA).
-- **Bản Việt:** Đỗ Đình Đồng dịch, *Trung Luận và Hồi Tranh Luận* (2012), <a href="https://dieungu.org/a18026/trung-luan-va-hoi-tranh-luan-bo-tat-long-tho" target="_blank" rel="noopener">dieungu.org</a>, bản PDF <a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>.
+- **Bản Việt:** Cư sĩ Đỗ Đình Đồng dịch, *Trung Luận và Hồi Tranh Luận* (2012), <a href="https://dieungu.org/a18026/trung-luan-va-hoi-tranh-luan-bo-tat-long-tho" target="_blank" rel="noopener">dieungu.org</a>, bản PDF <a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>.
 - **Bản Phạn:** *Vigrahavyāvartanī*, <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>.

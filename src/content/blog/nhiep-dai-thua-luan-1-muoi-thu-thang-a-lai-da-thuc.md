@@ -1,7 +1,7 @@
 ---
 title: "Nhiếp Đại thừa luận 1: Mười điều thù thắng và thức A-lại-da"
 seoTitle: "Nhiếp Đại thừa luận 1: Mười thù thắng, A-lại-da"
-description: "Nhiếp Đại thừa luận của Vô Trước, bài 1: mười điều thù thắng của Đại thừa, bài tụng thức A-lại-da là chỗ nương của mọi pháp và tên gọi A-đà-na; T1594."
+description: "Nhiếp Đại thừa luận của Bồ-tát Vô Trước, bài 1: mười điều thù thắng của Đại thừa, bài tụng thức A-lại-da là chỗ nương của mọi pháp và tên gọi A-đà-na; T1594."
 pubDate: 2026-11-30T12:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
@@ -13,7 +13,7 @@ faq:
   - { q: "Nhiếp Đại thừa luận là gì?", a: "Là bộ luận tóm lược giáo nghĩa Đại thừa theo hệ Du-già Duy thức, bản Hán ghi Bồ-tát Vô Trước tạo. Bản T1594 do ngài Huyền Trang dịch, ba quyển, chia mười phần theo mười điều thù thắng." }
   - { q: "Mười điều thù thắng là gì?", a: "Là chỗ nương của cái cần biết (thức A-lại-da), tướng của cái cần biết (ba tự tánh), ngộ nhập (duy thức tánh), nhân quả của sự ngộ nhập (sáu ba-la-mật), mười địa, giới, định, tuệ, quả đoạn (Niết-bàn vô trụ) và quả trí (ba thân Phật)." }
   - { q: "Vì sao thức này gọi là A-lại-da?", a: "Luận nói các pháp tạp nhiễm có sinh đều được thâu chứa trong thức này với tư cách là quả, thức này thâu chứa chúng với tư cách là nhân; lại vì chúng sinh chấp thức này làm tự ngã, nên gọi là A-lại-da." }
-source: "CBETA, T31, no. 1594 (Vô Trước tạo, Huyền Trang dịch) – bản dịch của site"
+source: "CBETA, T31, no. 1594 (Bồ-tát Vô Trước tạo, Ngài Huyền Trang dịch) – bản dịch của site"
 draft: false
 ---
 
@@ -56,7 +56,7 @@ Luận dẫn hai tụng này từ kinh *A-tỳ-đạt-ma Đại thừa* (p.133b1
 <span class="kinh-cite">Hán: CBETA, T31n1594, q.1, p.133b20-b24 (<a href="https://cbetaonline.dila.edu.tw/zh/T1594_001" target="_blank" rel="noopener">CBETA T1594_001</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Hai nghĩa đầu là quan hệ nhân quả hai chiều giữa thức và các pháp tạp nhiễm; nghĩa thứ ba nói về chấp ngã. Cách giải thích này gần với tụng 2-4 trong [Duy thức tam thập tụng](/blog/duy-thuc-tam-thap-tung-2-tung-3-4-a-lai-da-thuc/) của Thế Thân. Xem thêm [A-lại-da thức](/tra-cuu/a-lai-da-thuc/).
+Hai nghĩa đầu là quan hệ nhân quả hai chiều giữa thức và các pháp tạp nhiễm; nghĩa thứ ba nói về chấp ngã. Cách giải thích này gần với tụng 2-4 trong [Duy thức tam thập tụng](/blog/duy-thuc-tam-thap-tung-2-tung-3-4-a-lai-da-thuc/) của Bồ-tát Thế Thân. Xem thêm [A-lại-da thức](/tra-cuu/a-lai-da-thuc/).
 
 ## Thức A-đà-na
 

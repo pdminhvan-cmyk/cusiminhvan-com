@@ -1,6 +1,6 @@
 ---
 title: "Thể nhập vào bất tử (Pháp Cú 411)"
-description: "Pháp Cú 411: Mục-kiền-liên bị hiểu lầm còn tham; người không còn tham ái, có trí, không nghi hoặc, thể nhập bất tử mới là Bà-la-môn."
+description: "Pháp Cú 411: Tôn giả Mục-kiền-liên bị hiểu lầm còn tham; người không còn tham ái, có trí, không nghi hoặc, thể nhập bất tử mới là Bà-la-môn."
 pubDate: 2026-11-18T21:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

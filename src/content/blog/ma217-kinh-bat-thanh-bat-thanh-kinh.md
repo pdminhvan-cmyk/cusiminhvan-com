@@ -8,11 +8,11 @@ tags: ["trung a-hàm", "ma217", "kinh bát thành", "bát thành", "a-nan", "há
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma217-hero-v2.webp"
 heroAlt: "Cư sĩ Đệ Thập đảnh lễ Tôn giả A-nan bên cao lâu đài quán sông Di hầu — Kinh Bát Thành, Trung A-hàm 217"
-source: "SuttaCentral — MA 217 八城經 (Taishō T26, tr. 802a12–802c26) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 217 八城經 (Taishō T26, tr. 802a12–802c26) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Khác với hầu hết kinh Trung A-hàm, bài này do [Tôn giả A-nan](/tra-cuu/ananda/) thuyết — và thuyết **sau khi Đức Phật nhập Niết-bàn không lâu**. Tại [Tì-xá-li](/tra-cuu/vesali/), [Cư sĩ Đệ Thập](/tra-cuu/dasama/) (Dasama) người thành Bát Thành tìm đến hỏi: Thế Tôn có dạy **một pháp** nào mà Thánh đệ tử an trú vào đó thì dứt sạch [lậu hoặc](/tra-cuu/lau-hoac/), tâm được giải thoát chăng? A-nan đáp "có" — rồi mở ra **mười hai** "pháp môn cam lồ": bốn [thiền](/tra-cuu/thien-jhana/), bốn [vô lượng tâm](/tra-cuu/tu-bi/) (từ, bi, hỷ, xả) và bốn định vô sắc (cho tới phi tưởng phi phi tưởng xứ). Mỗi pháp theo một khuôn: chứng trú rồi "quán pháp như pháp" → hoặc dứt sạch lậu ([A-la-hán](/tra-cuu/a-la-han/)); nếu chưa, thì do ái lạc chính pháp ấy mà đoạn [năm hạ phần kết](/tra-cuu/kiet-su/), hóa sanh nhập [Niết-bàn](/tra-cuu/niet-ban/), thành bậc [Bất lai](/tra-cuu/bat-lai/) không trở lại đời này. Nghe xong, Cư sĩ ví mười hai pháp môn như một ngôi nhà **mười hai cửa** đang cháy, thoát qua cửa nào cũng an toàn; rồi ông thỉnh chúng Tăng hai nơi, mua một ngôi nhà cúng A-nan, và A-nan đem cúng lại cho Chiêu đề tăng.
+> **Tóm tắt nhanh:** Khác với hầu hết kinh Trung A-hàm, bài này do [Tôn giả A-nan](/tra-cuu/ananda/) thuyết — và thuyết **sau khi Đức Phật nhập Niết-bàn không lâu**. Tại [Tì-xá-li](/tra-cuu/vesali/), [Cư sĩ Đệ Thập](/tra-cuu/dasama/) (Dasama) người thành Bát Thành tìm đến hỏi: Thế Tôn có dạy **một pháp** nào mà Thánh đệ tử an trú vào đó thì dứt sạch [lậu hoặc](/tra-cuu/lau-hoac/), tâm được giải thoát chăng? Tôn giả A-nan đáp "có" — rồi mở ra **mười hai** "pháp môn cam lồ": bốn [thiền](/tra-cuu/thien-jhana/), bốn [vô lượng tâm](/tra-cuu/tu-bi/) (từ, bi, hỷ, xả) và bốn định vô sắc (cho tới phi tưởng phi phi tưởng xứ). Mỗi pháp theo một khuôn: chứng trú rồi "quán pháp như pháp" → hoặc dứt sạch lậu ([A-la-hán](/tra-cuu/a-la-han/)); nếu chưa, thì do ái lạc chính pháp ấy mà đoạn [năm hạ phần kết](/tra-cuu/kiet-su/), hóa sanh nhập [Niết-bàn](/tra-cuu/niet-ban/), thành bậc [Bất lai](/tra-cuu/bat-lai/) không trở lại đời này. Nghe xong, Cư sĩ ví mười hai pháp môn như một ngôi nhà **mười hai cửa** đang cháy, thoát qua cửa nào cũng an toàn; rồi ông thỉnh chúng Tăng hai nơi, mua một ngôi nhà cúng Tôn giả A-nan, và Tôn giả A-nan đem cúng lại cho Chiêu đề tăng.
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN52 — Kinh Bát Thành (Aṭṭhakanāgara Sutta)](/blog/mn52-kinh-bat-thanh-atthakanagara/). Điểm khác lớn nhất: bản Pāḷi chỉ nêu **mười một** cửa bất tử (dừng ở Vô sở hữu xứ, ba định vô sắc), còn bản Hán nêu **mười hai** — thêm Phi tưởng phi phi tưởng xứ; bối cảnh cũng khác, MA217 đặt **sau khi Phật nhập Niết-bàn**.
 
@@ -27,16 +27,16 @@ Kinh thuộc phẩm **Lệ** (<span class="han">例品</span> <span class="hanvi
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật Bát-niết-bàn hậu bất cửu, chúng đa thượng tôn danh đức Tỳ-kheo du ba la lợi tử thành, trụ tại kê viên. Thị thời, Đệ Thập cư sĩ Bát Thành trì đa diệu hóa, vãng chí ba la lợi tử thành trị sinh phiến mại. Ư thị, Đệ Thập cư sĩ Bát Thành, bỉ đa diệu hóa, hóa mại tốc thụ, đại đắc tài lợi, hoan hỷ dũng dược, xuất ba la lợi tử thành, vãng nghệ □ viên chúng đa thượng tôn danh đức Tỳ-kheo sở, khể thủ lễ túc, khước tọa nhất diện. Thời, chư thượng tôn danh đức Tỳ-kheo vị bỉ thuyết pháp, khuyến phát khát ngưỡng, thành tựu hoan hỷ, vô lượng phương tiện vị bỉ thuyết pháp, khuyến phát khát ngưỡng, thành tựu hoan hỷ dĩ, mặc nhiên nhi trụ.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời sau khi Phật nhập Niết-bàn không lâu, một số lớn các Tỳ-kheo danh đức, thượng tôn đến thành Ba-lị Tử, trú tại Kê viên.<br>Bấy giờ Cư sĩ Đệ Thập, người ở Bát thành mang nhiều hàng hóa quý đến thành Ba-lị Tử để buôn bán đổi chác. Số hàng hóa đó bán hết rất mau; được lời khá to. Cư sĩ Đệ Thập, người Bát thành, hết sức vui mừng, bèn rời Ba-lị Tử đến Kê viên, tìm đến các Tỳ-kheo Thượng tôn danh đức, cúi đầu lễ sát chân rồi ngồi sang một bên. Các Tỳ-kheo Thượng tôn danh đức thuyết pháp cho Cư sĩ nghe, khuyến phát khát ngưỡng, thành tựu hoan hỷ. Sau khi đã dùng vô lượng phương tiện thuyết pháp cho Cư sĩ, khuyến phát khát ngưỡng, thành tựu hoan hỷ, các Ngài ngồi im lặng.</p>
-<span class="kinh-cite">MA 217 - T26 0802a12–a20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 217 - T26 0802a12–a20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
 </div></div>
 
-Nghe pháp xong, Cư sĩ hỏi thăm nơi ở của Tôn giả A-nan, và được các Thượng tôn chỉ đường: A-nan đang ở [Tì-xá-li](/tra-cuu/vesali/) (Vesālī), bên bờ **sông Di hầu** (Markaṭahrada, "ao Khỉ") trong **cao lâu đài quán** (Kūṭāgārasālā, giảng đường Trùng Các). Cư sĩ lễ tạ, nhiễu quanh ba vòng theo chiều phải rồi lên đường.
+Nghe pháp xong, Cư sĩ hỏi thăm nơi ở của Tôn giả A-nan, và được các Thượng tôn chỉ đường: Tôn giả A-nan đang ở [Tì-xá-li](/tra-cuu/vesali/) (Vesālī), bên bờ **sông Di hầu** (Markaṭahrada, "ao Khỉ") trong **cao lâu đài quán** (Kūṭāgārasālā, giảng đường Trùng Các). Cư sĩ lễ tạ, nhiễu quanh ba vòng theo chiều phải rồi lên đường.
 
 <div class="kinh"><div class="kinh-head">Hỏi nơi ở Tôn giả A-nan - MA 217 ¶3–5</div><div class="kinh-body">
 <p class="han">於是，第十居士八城白曰：「上尊！尊者阿難今在何處？我欲往見。」諸上尊比丘答曰：「居士！尊者阿難今在鞞舍離獼猴江邊高樓臺觀，若欲見者，可往至彼。」爾時，第十居士八城即從坐起，稽首諸上尊比丘足，繞三匝而去</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Đệ Thập cư sĩ Bát Thành bạch viết: “Thượng tôn! Tôn giả A-nan kim tại hà xứ? Ngã dục vãng kiến.” Chư thượng tôn Tỳ-kheo đáp viết: “Cư sĩ! Tôn giả A-nan kim tại Tỳ-xá-ly di hầu giang biên cao lâu đài quán, nhược dục kiến giả, khả vãng chí bỉ.” Nhĩ thời, Đệ Thập cư sĩ Bát Thành tức tùng tọa khởi, khể thủ chư thượng tôn Tỳ-kheo túc, nhiễu tam táp nhi khứ</p>
 <p class="viet">Rồi thì Cư sĩ Đệ Thập, người Bát Thành bạch:<br>“Bạch Thượng tôn, Tôn giả A-nan hiện giờ ở đâu? Con muốn được gặp.”<br>Các Tỳ-kheo Thượng tôn đáp:<br>“Cư sĩ, Tôn giả A-nan đang ở tại thành Tì-xá-li, bên bờ sông Di hầu, trong cao lâu đài quán. Nếu muốn thăm, ông có thể đi đến đó.”<br>Bấy giờ Cư sĩ Đệ Thập, người Bát Thành, rời chỗ ngồi đứng dậy, cúi đầu lễ sát chân các Tỳ-kheo Thượng tôn, nhiễu quanh chiều phải ba vòng rồi đi.</p>
-<span class="kinh-cite">MA 217 - T26 0802a22–a27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 217 - T26 0802a22–a27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Câu hỏi: có một pháp đưa đến tâm giải thoát?
@@ -47,7 +47,7 @@ Nghe pháp xong, Cư sĩ hỏi thăm nơi ở của Tôn giả A-nan, và đư�
 <p class="han">往詣尊者阿難所，稽首禮足，却坐一面，白曰：「尊者阿難！欲有所問，聽我問耶？」尊者阿難告曰：「居士！欲問便問，我聞已當思。」居士問曰：「尊者阿難！世尊、如來、無所著、正盡覺成就慧眼，見第一義，頗說一法，若聖弟子住漏盡無餘，得心解脫耶？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vãng nghệ tôn giả A-nan sở, khể thủ lễ túc, khước tọa nhất diện, bạch viết: “Tôn giả A-nan! Dục hữu sở vấn, thính ngã vấn da?” Tôn giả A-nan cáo viết: “Cư sĩ! Dục vấn tiện vấn, ngã văn dĩ đương tư.” Cư sĩ vấn viết: “Tôn giả A-nan! Thế Tôn, Như Lai, Vô Sở Trước, chính tận giác thành tựu tuệ nhãn, kiến đệ nhất nghĩa, phả thuyết nhất pháp, nhược thánh đệ tử trụ lậu tận vô dư, đắc tâm giải thoát da?”</p>
 <p class="viet">Cư sĩ tìm đến chỗ Tôn giả A-nan, cúi đầu lễ sát chân rồi ngồi xuống một bên và bạch rằng:<br>“Bạch Tôn giả A-nan, con có điều muốn hỏi, Ngài có cho phép chăng?”<br>“Cư sĩ cứ hỏi. Tôi nghe rồi sẽ suy xét.”<br>Cư sĩ hỏi:<br>“Bạch Tôn giả, Đức Thế Tôn, Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Bậc đã thành tựu tuệ nhãn, thấy đệ nhất nghĩa, Ngài có dạy một pháp nào mà Thánh đệ tử nếu an trú vào đó sẽ đoạn trừ các lậu, tâm giải thoát chăng?</p>
-<span class="kinh-cite">MA 217 - T26 0802a27–0802b03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 217 - T26 0802a27–0802b03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
 </div></div>
 
 Tôn giả A-nan xác nhận "có". Cư sĩ liền hỏi tiếp: vậy pháp ấy cụ thể là gì?
@@ -56,13 +56,13 @@ Tôn giả A-nan xác nhận "có". Cư sĩ liền hỏi tiếp: vậy pháp ấ
 <p class="han">尊者阿難答曰：「如是。」居士問曰：「尊者阿難！世尊、如來、無所著、正盡覺成就慧眼，見第一義。云何說有一法，若聖弟子住漏盡無餘，得心解脫耶？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan đáp viết: “Như thị.” Cư sĩ vấn viết: “Tôn giả A-nan! Thế Tôn, Như Lai, Vô Sở Trước, chính tận giác thành tựu tuệ nhãn, kiến đệ nhất nghĩa. Vân hà thuyết hữu nhất pháp, nhược thánh đệ tử trụ lậu tận vô dư, đắc tâm giải thoát da?”</p>
 <p class="viet">Đúng vậy, Đức Thế Tôn có dạy pháp ấy.”<br>Cư sĩ hỏi:<br>“Đức Thế Tôn, Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Bậc đã thành tựu tuệ nhãn, đã thấy đệ nhất nghĩa, Ngài dạy như thế nào về một pháp ấy, mà Thánh đệ tử nếu an trú vào đó sẽ dứt sạch các lậu, tâm giải thoát? Pháp ấy như thế nào?</p>
-<span class="kinh-cite">MA 217 - T26 0802b03–b07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 217 - T26 0802b03–b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
 </div></div>
 
 <!-- da-soat: DANH-SACH-THIEU=co y gom 12 cua thanh 3 khoi (### cua 1-4 / 5-8 / 9-12) + bang tong hop liet ke du 12 muc ben duoi. Khong thieu. -->
 ## Khuôn chung của mười hai pháp môn cam lồ
 
-A-nan không đáp một pháp, mà mở ra **mười hai**. Toàn bộ mười hai pháp môn đều được nói theo **cùng một khuôn**. Điều then chốt: đối tượng tu tập không dừng ở trạng thái thiền định, mà là lấy chính trạng thái ấy làm chỗ đứng để tu quán.
+Tôn giả A-nan không đáp một pháp, mà mở ra **mười hai**. Toàn bộ mười hai pháp môn đều được nói theo **cùng một khuôn**. Điều then chốt: đối tượng tu tập không dừng ở trạng thái thiền định, mà là lấy chính trạng thái ấy làm chỗ đứng để tu quán.
 
 1. **Chứng và trú** một trạng thái: một trong bốn thiền, bốn vô lượng tâm, hoặc bốn định vô sắc.
 2. **Y cứ nơi đây mà "quán pháp như pháp"** (<span class="han">觀法如法</span>) — tức an trú rồi dùng chính trạng thái ấy làm nền cho tuệ quán.
@@ -80,7 +80,7 @@ Khối thứ nhất gồm **bốn thiền**: từ "ly dục, ly ác bất thiệ
 <p class="han">尊者阿難答曰：「居士！多聞聖弟子離欲、離惡不善之法，至得第四禪成就遊。彼依此處，觀法如法，彼依此處，觀法如法，住彼得漏盡者，或有是處。若住彼，不得漏盡者，或因此法，欲法、愛法、樂法、靖法，愛樂歡喜，斷五下分結盡，化生於彼而般涅槃，得不退法，終不還此。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan đáp viết: “Cư sĩ! Đa văn thánh đệ tử ly dục, ly ác bất thiện chi pháp, chí đắc đệ tứ thiền thành tựu du. Bỉ y thử xứ, quán pháp như pháp, bỉ y thử xứ, quán pháp như pháp, trụ bỉ đắc lậu tận giả, hoặc hữu thị xứ. Nhược trụ bỉ, bất đắc lậu tận giả, hoặc nhân thử pháp, dục pháp, ái pháp, lạc pháp, tĩnh pháp, ái lạc hoan hỷ, đoạn ngũ hạ phân kết tận, hóa sinh ư bỉ nhi Bát-niết-bàn, đắc bất thoái pháp, chung bất hoàn thử.</p>
 <p class="viet">Này Cư sĩ, đa văn Thánh đệ tử ly dục, ly ác bất thiện pháp, cho đến chứng đắc đệ Tứ thiền, thành tựu an trú. Vị ấy y cứ nơi đây mà quán pháp như pháp. Hoặc có thể y cứ nơi đây mà quán pháp như pháp, vị ấy an trú vào đó mà dứt sạch các lậu. Nhưng an trú vào đó mà không dứt sạch các lậu, thì nhờ nơi pháp này, do có muốn pháp, yêu pháp, thích pháp, tin tưởng pháp, ái lạc hoan hỷ, vị ấy đoạn trừ năm hạ phần kết, hóa sanh nơi kia mà nhập Niết-bàn, được pháp bất thối, vĩnh viễn không còn trở lại đời này.</p>
-<span class="kinh-cite">MA 217 - T26 0802b07–b13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 217 - T26 0802b07–b13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 2. Bốn vô lượng tâm — cửa 5 đến 8
@@ -91,7 +91,7 @@ Khối thứ hai là **bốn vô lượng tâm** (tứ phạm trú): **từ, bi,
 <p class="han">復次，居士！多聞聖弟子心與慈俱，遍滿一方成就遊。如是二三四方、四維上下，普周一切，心與慈俱，無結無怨，無恚無諍，極廣甚大，無量善修，遍滿一切世間成就遊。如是悲、喜心與捨俱，無結無怨，無恚無諍，極廣甚大，無量善修，遍滿一切世間成就遊。彼依此處，觀法如法，彼依此處，觀法如法，住彼得漏盡者，或有是處，若住彼，不得漏盡者，或因此法，欲法、愛法、樂法、靖法，愛樂歡喜，斷五下分結盡，化生於彼而般涅槃，得不退法，終不還此。是謂如來、無所著、正盡覺成就慧眼，見第一義，說有一法，若聖弟子住漏盡無餘，得心解脫。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục thứ, cư sĩ! Đa văn thánh đệ tử tâm dữ từ câu, biến mãn nhất phương thành tựu du. Như thị nhị tam tứ phương, tứ duy thượng hạ, phổ chu nhất thiết, tâm dữ từ câu, vô kết vô oán, vô khuể vô tránh, cực quảng thậm đại, vô lượng thiện tu, biến mãn nhất thiết thế gian thành tựu du. Như thị bi, hỷ tâm dữ xả câu, vô kết vô oán, vô khuể vô tránh, cực quảng thậm đại, vô lượng thiện tu, biến mãn nhất thiết thế gian thành tựu du. Bỉ y thử xứ, quán pháp như pháp, bỉ y thử xứ, quán pháp như pháp, trụ bỉ đắc lậu tận giả, hoặc hữu thị xứ, nhược trụ bỉ, bất đắc lậu tận giả, hoặc nhân thử pháp, dục pháp, ái pháp, lạc pháp, tĩnh pháp, ái lạc hoan hỷ, đoạn ngũ hạ phân kết tận, hóa sinh ư bỉ nhi Bát-niết-bàn, đắc bất thoái pháp, chung bất hoàn thử. Thị vị Như Lai, Vô Sở Trước, chính tận giác thành tựu tuệ nhãn, kiến đệ nhất nghĩa, thuyết hữu nhất pháp, nhược thánh đệ tử trụ lậu tận vô dư, đắc tâm giải thoát.</p>
 <p class="viet">Lại nữa, Cư sĩ, đa văn Thánh đệ tử, tâm cùng đi đối với từ biến mãn một phương, thành trụ và an trú. Cũng vậy, hai, ba, bốn phương, bốn phương bàng, phương trên và phương dưới khắp cả mọi nơi tâm cùng đi đối với từ, không kết, không oán, không nhuế, không tranh, quảng đại, vô biên, vô lượng, khéo tu tập, viên mãn tất cả thế gian, thành tựu và an trụ. Cũng vậy, tâm đi đối với bi, hỷ và xả, không kết, không oán, không nhuế, không tranh, quảng đại, vô lượng, vô biên khéo tu tập, biến mãn tất cả thế gian, thành tựu và an trụ. Vị ấy cứ y nơi đây mà quán pháp như pháp. Vị ấy hoặc có thể y cứ vào đó mà dứt sạch các dục. Nhưng nếu chưa dứt sạch được các lậu, nhờ pháp này, do yêu pháp, thích pháp, tin tưởng pháp, ái lạc hoan hỷ, vị ấy đoạn trừ ngũ hạ phần kiết, hóa sanh vào cõi kia mà nhập Niết-bàn, được pháp bất thối, vĩnh viễn không còn tái sanh lại đời này nữa. Đây là pháp mà Đức Thế Tôn, Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Bậc thành tựu tuệ nhãn, đã thấy đệ nhất nghĩa, nói rằng, ‘Có một pháp mà nếu đa văn Thánh đệ tử an trú vào đó sẽ dứt sạch các lậu, tâm được giải thoát.</p>
-<span class="kinh-cite">MA 217 - T26 0802b13–b26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 217 - T26 0802b13–b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Bốn định vô sắc — cửa 9 đến 12
@@ -102,7 +102,7 @@ Khối thứ ba là **bốn định vô sắc**: từ "vượt qua tất cả s�
 <p class="han">復次，居士！多聞聖弟子度一切色想，乃至非有想非無想處成就遊。彼於此處，觀法如法，彼於此處，觀法如法，住彼得漏盡者，或有是處。若住彼，不得漏盡者，或因此法，欲法、愛法、樂法、靖法，愛樂歡喜，斷五下分結盡，化生於彼而般涅槃，得不退法，終不還此。是謂如來、無所著、正盡覺成就慧眼，見第一義，說有一法，若聖弟子住漏盡無餘，得心解脫。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục thứ, cư sĩ! Đa văn thánh đệ tử độ nhất thiết sắc tưởng, nãi chí phi hữu tưởng phi vô tưởng xứ thành tựu du. Bỉ ư thử xứ, quán pháp như pháp, bỉ ư thử xứ, quán pháp như pháp, trụ bỉ đắc lậu tận giả, hoặc hữu thị xứ. Nhược trụ bỉ, bất đắc lậu tận giả, hoặc nhân thử pháp, dục pháp, ái pháp, lạc pháp, tĩnh pháp, ái lạc hoan hỷ, đoạn ngũ hạ phân kết tận, hóa sinh ư bỉ nhi Bát-niết-bàn, đắc bất thoái pháp, chung bất hoàn thử. Thị vị Như Lai, Vô Sở Trước, chính tận giác thành tựu tuệ nhãn, kiến đệ nhất nghĩa, thuyết hữu nhất pháp, nhược thánh đệ tử trụ lậu tận vô dư, đắc tâm giải thoát.</p>
 <p class="viet">Lại nữa, Cư sĩ, đa văn Thánh đệ tử vượt qua tất cả sắc tưởng, cho đến phi tưởng phi phi tưởng xứ, thành tựu và an trú, vị ấy ở nơi đây mà quán pháp như pháp, vị ấy hoặc có thể an trú vào đó mà dứt sạch các lậu. Nhưng nếu không dứt sạch các lậu, thì nhờ pháp này, do yêu pháp, thích pháp, tin tưởng pháp, ái lạc, hoan hỷ, vị ấy đoạn trừ ngũ hạ phần kết, hóa sanh nơi kia mà nhập Niết-bàn, được pháp bất thối, vĩnh viễn không còn trở lại đời này nữa. Đây là pháp mà Đức Thế Tôn, Như Lai, Vô Sở Trước, Đẳng Chánh Giác, Bậc đã thành tựu, đã thấy đệ nhất nghĩa, nói rằng, có một pháp mà nếu Đa văn Thánh đệ tử an trụ vào đó sẽ dứt sạch các lậu tâm được giải thoát.</p>
-<span class="kinh-cite">MA 217 - T26 0802b26–0802c05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 217 - T26 0802b26–0802c05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp mười hai pháp môn cam lồ
@@ -134,7 +134,7 @@ Nghe xong, Cư sĩ Đệ Thập đứng dậy, trịch vai áo bên hữu, chấ
 <p class="han">於是，第十居士八城即從坐起，偏袒著衣，叉手白曰：「尊者阿難！甚奇！甚特！我問尊者阿難一甘露門，而尊者阿難一時為我說於十二甘露法門，今此十二甘露法門必隨所依，得安隱出。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Đệ Thập cư sĩ Bát Thành tức tùng tọa khởi, thiên đản trước y, xoa thủ bạch viết: “Tôn giả A-nan! Thậm kỳ! Thậm đặc! Ngã vấn tôn giả A-nan nhất cam lộ môn, nhi tôn giả A-nan nhất thời vị ngã thuyết ư thập nhị cam lộ pháp môn, kim thử thập nhị cam lộ pháp môn tất tùy sở y, đắc an ổn xuất.</p>
 <p class="viet">Bấy giờ Cư sĩ Đệ Thập, người ở Bát thành, liền rời chỗ ngồi đứng dậy, trịch vai áo bên hữu chấp tay bạch rằng:<br>“Kỳ diệu thay! Hy hữu thay, Tôn giả A-nan! Con chỉ hỏi một cánh cửa cam lồ, nhưng Tôn giả đã nói cho con nghe một lần đến mười hai pháp môn cam lồ. Dựa theo pháp môn nào trong mười hai pháp môn ấy tu tập cũng đều được giải thoát an lạc.</p>
-<span class="kinh-cite">MA 217 - T26 0802c05–c09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 217 - T26 0802c05–c09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ảnh dụ ngôi nhà mười hai cửa
@@ -145,20 +145,20 @@ Cư sĩ dựng một ảnh dụ để nói sức mạnh của "nhiều cửa": g
 <p class="han">尊者阿難！猶去村不遠，有大屋舍，開十二戶，若人所為故，入彼屋中。復一人來，不為彼人求義及饒益，不求安隱而燒彼屋。尊者阿難！彼人必得於此十二戶隨所依出，得自安隱。如是我問尊者阿難一甘露門，而尊者阿難一時為我說於十二甘露法門，今此十二甘露法門必隨所依，得安隱出。尊者阿難！梵志法、律中說不善法、律，尚供養師，況復我不供養大師尊者阿難耶？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan! Do khứ thôn bất viễn, hữu đại ốc xá, khai thập nhị hộ, nhược nhân sở vi cố, nhập bỉ ốc trung. Phục nhất nhân lai, bất vị bỉ nhân cầu nghĩa cập nhiêu ích, bất cầu an ổn nhi thiêu bỉ ốc. Tôn giả A-nan! Bỉ nhân tất đắc ư thử thập nhị hộ tùy sở y xuất, đắc tự an ổn. Như thị ngã vấn tôn giả A-nan nhất cam lộ môn, nhi tôn giả A-nan nhất thời vị ngã thuyết ư thập nhị cam lộ pháp môn, kim thử thập nhị cam lộ pháp môn tất tùy sở y, đắc an ổn xuất. Tôn giả A-nan! Phạm chí pháp, luật trung thuyết bất thiện pháp, luật, thượng cúng dường sư, huống phục ngã bất cúng dường đại sư tôn giả A-nan da?”</p>
 <p class="viet">Bạch Tôn giả A-nan, cũng như cách làng không xa, có một ngôi nhà lớn, được mở ra với mười hai cánh cửa. Một người có việc cần nên đã vào trong nhà ấy. Lại có một người khác đứng đó, nhưng không muốn đem lại sự lợi ích và phước lạc, không muốn sự an ổn cho người ấy, nên nổi lửa mà đốt nhà. Bạch Tôn giả A-nan, người ấy có thể do theo một trong mười hai cửa mà ra khỏi ngôi nhà cháy một cách an toàn. Cũng vậy, bạch Tôn giả, con chỉ hỏi một cửa cam lồ mà Ngài nói cho con nghe một lần đến mười hai cửa pháp cam lồ. Y theo một trong mười hai cửa pháp cam lồ này thì có thể được an ổn giải thoát. Bạch Tôn giả A-nan, trong pháp luật của Bà-la-môn nói về pháp luật bất thiện mà còn có sự cúng dường thầy của họ, huống sao con lại không cúng dường bậc Đại sư Tôn giả A-nan.</p>
-<span class="kinh-cite">MA 217 - T26 0802c09–c18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 217 - T26 0802c09–c18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma217-nha-12-cua-v1.webp" alt="Minh hoạ: ngôi nhà lớn mười hai cánh cửa đang bốc cháy, người bên trong thoát ra an toàn qua một cửa — ảnh dụ của Cư sĩ Đệ Thập trong Kinh Bát Thành" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 ## Cư sĩ cúng dường
 
-Ngay trong đêm, Cư sĩ sửa soạn các món ăn thơm ngon; sáng sớm thỉnh chung Tăng hai nơi — **Kê viên** (Pāṭaliputta) và **Tì-xá-li** — hợp lại một chỗ, tự tay dâng nước rửa và thức ăn cho đến khi chúng Tăng no đủ. Sau bữa, ông đem **năm trăm vật phẩm mua một ngôi nhà** cúng riêng cho Tôn giả A-nan; A-nan nhận rồi đem **cúng lại cho Chiêu đề tăng** (Caturdiśa-saṅgha — Tăng mười phương).
+Ngay trong đêm, Cư sĩ sửa soạn các món ăn thơm ngon; sáng sớm thỉnh chung Tăng hai nơi — **Kê viên** (Pāṭaliputta) và **Tì-xá-li** — hợp lại một chỗ, tự tay dâng nước rửa và thức ăn cho đến khi chúng Tăng no đủ. Sau bữa, ông đem **năm trăm vật phẩm mua một ngôi nhà** cúng riêng cho Tôn giả A-nan; Tôn giả A-nan nhận rồi đem **cúng lại cho Chiêu đề tăng** (Caturdiśa-saṅgha — Tăng mười phương).
 
 <div class="kinh"><div class="kinh-head">Cúng dường và hồi thí - MA 217 ¶16</div><div class="kinh-body">
 <p class="han">於是，第十居士八城即於夜中，施設極妙淨美豐饒食噉含消，施設食已，平旦敷座，請鷄園眾及鞞舍離眾皆集一處，自行澡水，則以極妙淨美豐饒食噉含消，手自斟酌，令得飽滿，食訖收器，行澡水竟，持五百種物買屋別施尊者阿難。尊者阿難受已，施與招提僧。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Đệ Thập cư sĩ Bát Thành tức ư dạ trung, thí thiết cực diệu tịnh mỹ phong nhiêu thực đạm hàm tiêu, thí thiết thực dĩ, bình đán phu tọa, thỉnh □ viên chúng cập Tỳ-xá-ly chúng giai tập nhất xứ, tự hành táo thủy, tắc dĩ cực diệu tịnh mỹ phong nhiêu thực đạm hàm tiêu, thủ tự châm chước, lệnh đắc bão mãn, thực ngật thu khí, hành táo thủy cánh, trì ngũ bách chủng vật mãi ốc biệt thí tôn giả A-nan. Tôn giả A-nan thọ dĩ, thí dữ chiêu đề tăng.</p>
 <p class="viet">Rồi ngay trong đêm ấy, Cư sĩ Đệ Thập, người ở Bát thành bày dọn các món ăn thơm ngon, tinh khiết, đầy đủ các loại cứng và mềm; sau khi bày biện thức ăn xong, vào lúc sáng sớm, trải dọn chỗ ngồi Cư sĩ cung thỉnh chúng Tăng ở Kê viên và thành Bệ-xá-li hợp lại, rồi tự tay mình dâng nước rửa, dâng các thức ăn thơm ngon tinh khiết, đầy đủ các loại cứng và mềm; tự tay mời mọc cho đến khi chúng Tăng no đủ, phân chia các thức ăn đầy đủ cho chúng Tăng. Sau khi chúng Tăng thọ thực, thâu bát, rửa tay, Cư sĩ đem năm trăm vật phẩm mua một ngôi nhà cúng riêng cho Tôn giả A-nan. Tôn giả A-nan nhận lãnh, sau đó cúng cho Chiêu đề tăng.</p>
-<span class="kinh-cite">MA 217 - T26 0802c18–c24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 217 - T26 0802c18–c24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -167,12 +167,12 @@ Ngay trong đêm, Cư sĩ sửa soạn các món ăn thơm ngon; sáng sớm th�
 <p class="han">尊者阿難所說如是。第十居士八城聞尊者阿難所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan sở thuyết như thị. Đệ Thập cư sĩ Bát Thành văn tôn giả A-nan sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Tôn giả A-nan thuyết như vậy. Cư sĩ Đệ Thập người ở Bát thành sau khi nghe những gì Tôn giả A-nan thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 217 - T26 0802c24–c26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 217 - T26 0802c24–c26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma217/vi/tue_sy" target="_blank" rel="noopener">ma217/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
 
-**1. Một bài kinh do A-nan thuyết, lại thuyết sau khi Phật diệt độ.** Điều đặc biệt của Kinh Bát Thành là người khai triển "một pháp" cho cư sĩ không phải Đức Phật mà là Tôn giả A-nan. Bản Hán còn nói rõ thời điểm: **sau khi Phật nhập Niết-bàn không lâu** — một chi tiết bản Pāḷi để ngỏ. Điều này cho thấy giáo pháp vẫn được các đại đệ tử gìn giữ và truyền trao y nguyên sau khi bậc Đạo Sư không còn.
+**1. Một bài kinh do Tôn giả A-nan thuyết, lại thuyết sau khi Phật diệt độ.** Điều đặc biệt của Kinh Bát Thành là người khai triển "một pháp" cho cư sĩ không phải Đức Phật mà là Tôn giả A-nan. Bản Hán còn nói rõ thời điểm: **sau khi Phật nhập Niết-bàn không lâu** — một chi tiết bản Pāḷi để ngỏ. Điều này cho thấy giáo pháp vẫn được các đại đệ tử gìn giữ và truyền trao y nguyên sau khi bậc Đạo Sư không còn.
 
 **2. "Quán pháp như pháp" là cửa ra.** Mười hai pháp môn khác nhau ở tầng định, nhưng cửa giải thoát thì chung một: không dừng ở việc chứng và an trú trong định, mà **y cứ trên chính trạng thái ấy để "quán pháp như pháp"** (<span class="han">觀法如法</span>). Bản Hán nói vắn tắt bằng bốn chữ ấy; bản Pāḷi nói rõ hơn — quán chính trạng thái vừa chứng là "pháp hữu vi, do suy tư tác thành, nên vô thường, chịu đoạn diệt". Hai cách nói cùng một hướng: định là chỗ đứng, tuệ quán mới là cửa ra.
 
@@ -202,7 +202,7 @@ Theo danh mục tương đương của SuttaCentral, MA217 có bản song song c
 | Cúng dường | Mua nhà cúng A-nan, A-nan **hồi thí Chiêu đề tăng** | Dựng tăng xá 500 cho A-nan; mỗi vị một cặp y, A-nan ba y |
 | Kết | Hoan hỷ phụng hành | Kinh chấm dứt (không có lời hoan hỷ) |
 
-Hai bản **trùng phần cốt lõi**: cùng câu hỏi "một pháp", cùng khuôn "chứng định → quán → hoặc A-la-hán, hoặc Bất lai", cùng ảnh dụ "nhiều cửa cứu một người". Khác chủ yếu ở **số cửa** (mười hai so với mười một, do nhóm vô sắc), ở bối cảnh (bản Hán đặt sau khi Phật diệt độ), và ở chi tiết cúng dường (bản Hán có việc A-nan hồi thí lại cho Tăng mười phương).
+Hai bản **trùng phần cốt lõi**: cùng câu hỏi "một pháp", cùng khuôn "chứng định → quán → hoặc A-la-hán, hoặc Bất lai", cùng ảnh dụ "nhiều cửa cứu một người". Khác chủ yếu ở **số cửa** (mười hai so với mười một, do nhóm vô sắc), ở bối cảnh (bản Hán đặt sau khi Phật diệt độ), và ở chi tiết cúng dường (bản Hán có việc Tôn giả A-nan hồi thí lại cho Tăng mười phương).
 
 ## Tra cứu trong bài
 
@@ -216,7 +216,7 @@ Hai bản **trùng phần cốt lõi**: cùng câu hỏi "một pháp", cùng kh
 ## Nguồn tham khảo
 
 - Hán — Trung A-hàm 217 (Taishō T26, tr. 802a12–802c26): [ma217/lzh/taisho (SuttaCentral)](https://suttacentral.net/ma217/lzh/taisho)
-- Việt — Tuệ Sỹ: [ma217/vi/tue_sy (SuttaCentral)](https://suttacentral.net/ma217/vi/tue_sy). (Dòng ghi dịch giả cuối bản Việt trên SuttaCentral ghi nhầm "KINH TRƯỜNG A-HÀM"; nội dung là Trung A-hàm.)
+- Việt — HT. Thích Tuệ Sỹ: [ma217/vi/tue_sy (SuttaCentral)](https://suttacentral.net/ma217/vi/tue_sy). (Dòng ghi dịch giả cuối bản Việt trên SuttaCentral ghi nhầm "KINH TRƯỜNG A-HÀM"; nội dung là Trung A-hàm.)
 - Bản Pāḷi tương đương: [MN52 — Kinh Bát Thành](/blog/mn52-kinh-bat-thanh-atthakanagara/) · [mn52 (SuttaCentral)](https://suttacentral.net/mn52)
 - Tăng Chi Bộ tương đương — AN 11.16: [an11.16 (SuttaCentral)](https://suttacentral.net/an11.16)
 - Danh mục tương đương: [parallels ma217 (SuttaCentral)](https://suttacentral.net/ma217)

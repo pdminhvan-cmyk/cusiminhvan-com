@@ -26,7 +26,7 @@ Kinh mở ra tại nước Uất-đầu-tùy-nhã, trong **rừng Phổ cức th
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du uất đầu tùy nhược, tại phổ cức thích lâm.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Phật trú tại nước Uất-đầu-tùy-nhã, trong rừng Phổ cức thích.</p>
-<span class="kinh-cite">MA 212 - T26 0792c14–c15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0792c14–c15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
 Các nhân vật sẽ lần lượt xuất hiện: hai bà **Hiền và Nguyệt** (<span class="han">賢及月</span> <span class="hanviet-inline">(hiền cập nguyệt)</span>, chị em — ở bản Pāḷi là Somā và Sakulā), **Đại tướng Tì-lưu-la** (<span class="han">鞞留羅</span> <span class="hanviet-inline">(bệ lưu la)</span>, Viḍūḍabha — con vua), Bà-la-môn trẻ **Tưởng Niên Thiếu Cát Tường Tử** (<span class="han">想年少吉祥子</span> <span class="hanviet-inline">(Tưởng Niên thiểu Cát Tường Tử)</span>), và [tôn giả A-nan](/tra-cuu/ananda/) hầu bên Phật.
@@ -37,16 +37,16 @@ Các nhân vật sẽ lần lượt xuất hiện: hai bà **Hiền và Nguyệt
 
 Vua sai một người đến chỗ Phật, nhân danh mình thăm hỏi "Thánh thể khương cường, an lạc không tật bệnh" và báo rằng vua muốn đến gặp. Phật đáp lời chúc an ổn rồi nói vua cứ tùy ý đến. Sứ giả ghi nhớ, nhiễu Phật ba vòng lui về.
 
-Một chi tiết chỉ bản Hán mới có: sau khi sứ đi, Phật quay lại bảo A-nan — lúc ấy đang đứng sau quạt hầu — cùng Ngài sang một ngôi nhà lớn **hướng Đông**, mở cửa sổ ra và đóng cửa lớn lại, ngồi vào chỗ kín, vì "hôm nay vua nhất tâm, không loạn động, muốn nghe pháp".
+Một chi tiết chỉ bản Hán mới có: sau khi sứ đi, Phật quay lại bảo Tôn giả A-nan — lúc ấy đang đứng sau quạt hầu — cùng Ngài sang một ngôi nhà lớn **hướng Đông**, mở cửa sổ ra và đóng cửa lớn lại, ngồi vào chỗ kín, vì "hôm nay vua nhất tâm, không loạn động, muốn nghe pháp".
 
 <div class="kinh"><div class="kinh-head">Phật vào nhà hướng Đông - MA 212 ¶7</div><div class="kinh-body">
 <p class="han">阿難！汝來共詣東向大屋，開窓閉戶，住彼密處。今日拘薩羅王波斯匿一心無亂，欲聽受法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan! Nhữ lai cộng nghệ đông hướng đại ốc, khai song bế hộ, trụ bỉ mật xứ. Kim nhật Câu-tát-la vương Ba-tư-nặc nhất tâm vô loạn, dục thính thọ pháp.</p>
 <p class="viet">Này A-nan, ông cùng Ta sang ngôi nhà lớn hướng phía Đông, mở cửa sổ ra và đóng cửa lớn lại, vào trong chỗ kín đáo ấy. Hôm nay Ba-tư-nặc vua nước Câu-tát-la, nhất tâm, không loạn động, muốn nghe và thọ lãnh Chánh pháp.</p>
-<span class="kinh-cite">MA 212 - T26 0793a02–a04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0793a02–a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
-Phật dẫn A-nan sang ngôi nhà ấy, trải ni-sư-đàn, kiết già mà ngồi. Sứ giả trở về báo vua rằng Phật đang chờ; vua truyền người đánh xe sửa soạn xa giá để đến thăm.
+Phật dẫn Tôn giả A-nan sang ngôi nhà ấy, trải ni-sư-đàn, kiết già mà ngồi. Sứ giả trở về báo vua rằng Phật đang chờ; vua truyền người đánh xe sửa soạn xa giá để đến thăm.
 
 ## Hai bà Hiền và Nguyệt nhờ chuyển lời
 
@@ -57,7 +57,7 @@ Phật dẫn A-nan sang ngôi nhà ấy, trải ni-sư-đàn, kiết già mà ng
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, hiền cập nguyệt chị muội dữ Câu-tát-la vương Ba-tư-nặc cộng tọa thực thời, văn kim nhật Câu-tát-la vương Ba-tư-nặc đương vãng kiến Phật, bạch viết: “Đại vương! Nhược kim vãng kiến Thế Tôn giả, nguyện vị ngã đẳng khể thủ Thế Tôn, vấn tấn thánh thể khang cường, an khoái vô bệnh, khởi cư khinh tiện, khí lực như thường da?</p>
 <p class="viet">Bấy giờ chị em Hiền và Nguyệt đang ngồi ăn với Ba-tư-nặc vua nước Câu-tát-la, nghe nói hôm nay Ba-tư-nặc vua nước Câu-tát-la sẽ đến thăm Phật, liền tâu rằng:</p>
 <p class="viet">Tâu Thiên vương, nếu hôm nay ngài đến thăm Đức Thế Tôn, xin thay chúng tôi cúi đầu thăm hỏi Đức Thế Tôn Thánh thể Ngài khỏe mạnh, an lạc, không bệnh tật, đi đứng thoải mái, khí lực như thường chăng?</p>
-<span class="kinh-cite">MA 212 - T26 0793a11–a15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0793a11–a15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Vua vào gặp Phật, chuyển lời hai bà
@@ -68,7 +68,7 @@ Ngoài cửa rừng, một số đông Tỳ-kheo đang kinh hành trên khoảng
 <p class="han">世尊問王：「賢及月姉妹更無人使耶？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn vấn vương: “Hiền cập nguyệt chị muội cánh vô nhân sử da?”</p>
 <p class="viet">Chị em Hiền và Nguyệt không có người sai sao?</p>
-<span class="kinh-cite">MA 212 - T26 0793b02–b03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0793b02–b03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
 Thăm hỏi xong, vua lui ngồi một bên, xin phép được hỏi; Phật bảo cứ tùy ý mà hỏi. Từ đây mở ra chuỗi câu hỏi — và sau mỗi câu đáp, vua đều tán thán theo một **khuôn lặp**: *"Sa-môn Cù-đàm nói như Sư, nói như Thiện sư. Con lại có điều muốn hỏi…"*, rồi Phật đáp *"Đại vương, tùy ý hỏi."*
@@ -84,7 +84,7 @@ Vua thưa rằng có người đồn Sa-môn Cù-đàm từng nói: trong quá k
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đại vương! Ngã bất ức tác như thị thuyết: ‘Bản vô, đương bất hữu, kim hiện diệc vô, nhược hữu dư Sa-môn, Phạm chí nhất thiết tri, nhất thiết kiến giả.</p>
 <p class="viet">Bạch Cù-đàm, con nghe Sa-môn Cù-đàm nói như vầy, ‘Trong quá khứ không có, trong tương lai không có, và hiện tại cũng không có, không có Sa-môn, Bà-la-môn nào là bậc nhất thiết trí, nhất thiết kiến.’ Bạch Cù-đàm, Ngài có nhớ là đã nói như vậy chăng?</p>
 <p class="viet">Đại vương, Ta nhớ là đã không nói như vậy, ‘Trong quá khứ không có, trong tương lai không có, và hiện tại không có, không có Sa-môn, Bà-la-môn nào là bậc nhất thiết trí, nhất thiết kiến.</p>
-<span class="kinh-cite">MA 212 - T26 0793b17–b22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0793b17–b22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
 Để truy gốc tin đồn, vua quay sang Đại tướng Tì-lưu-la đang cầm phất trần hầu sau lưng, hỏi ai là người đầu tiên nói câu ấy; Tì-lưu-la đáp là Tưởng Niên Thiếu Cát Tường Tử. Vua liền sai người đi gọi Cát Tường Tử đến. Rồi vua trở lại nêu một khả năng rất tinh tế với Phật: biết đâu Ngài nói về một điều mà người ta ghi nhớ thành điều khác; vậy chính xác Ngài đã nói gì?
@@ -93,7 +93,7 @@ Vua thưa rằng có người đồn Sa-môn Cù-đàm từng nói: trong quá k
 <p class="han">大王！我憶曾如是說：『本無，當不有，今現亦無，若有餘沙門、梵志一時知一切，一時見一切。』大王！我憶如是說也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đại vương! Ngã ức tằng như thị thuyết: ‘Bản vô, đương bất hữu, kim hiện diệc vô, nhược hữu dư Sa-môn, Phạm chí nhất thời tri nhất thiết, nhất thời kiến nhất thiết.’ Đại vương! Ngã ức như thị thuyết dã.</p>
 <p class="viet">Đại vương, Ta nhớ đã từng nói như vầy, ‘Trong quá khứ không có, trong tương lai không có, trong hiện tại cũng không có, không có Sa-môn, Bà-la-môn nào trong một thời biết tất cả, trong một thời thấy tất cả.’ Này Đại vương, Ta nhớ đã nói như vậy.</p>
-<span class="kinh-cite">MA 212 - T26 0793c05–c08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0793c05–c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
 Khác biệt nằm ở hai chữ **"một thời"** (<span class="han">一時</span> <span class="hanviet-inline">(nhất thời)</span>). Lời đồn bỏ mất hai chữ ấy, biến thành "Phật phủ nhận có toàn tri". Điều Phật thật sự nói là: không ai có thể **trong một thời** — chỉ bằng một lần — mà biết hết và thấy hết mọi điều. Nghe vậy, vua tán thán lần đầu, và từ đây khuôn tán thán ấy lặp lại sau mỗi câu đáp.
@@ -102,7 +102,7 @@ Khác biệt nằm ở hai chữ **"một thời"** (<span class="han">一時</s
 <p class="han">沙門瞿曇所說如師，沙門瞿曇所說如善師。欲更有所問，聽我問耶？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sa-môn Cù-đàm sở thuyết như sư, Sa-môn Cù-đàm sở thuyết như thiện sư. Dục cánh hữu sở vấn, thính ngã vấn da?”</p>
 <p class="viet">Những lời Sa-môn Cù-đàm nói như Sư. Những lời Sa-môn Cù-đàm nói như Thiện sư. Con lại có những điều muốn hỏi, mong Ngài cho phép con hỏi.</p>
-<span class="kinh-cite">MA 212 - T26 0793c09–c10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0793c09–c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Câu hỏi 2: bốn chủng tộc có hơn kém ở đời này?
@@ -116,7 +116,7 @@ Vua hỏi: có bốn chủng tộc — **Sát-lị** (<span class="han">剎利</
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử hữu tứ chủng, Sát-lợi, Phạm chí, cư sĩ, công sư, thử hữu thắng như, hữu sai biệt dã. Sát-lợi, Phạm chí chủng, thử ư nhân gian vi tối thượng đức, cư sĩ, công sư chủng, thử ư nhân gian vi hạ đức dã. Thử hữu tứ chủng, Sát-lợi, Phạm chí, cư sĩ, công sư, thị vị thắng như, thị vị sai biệt.</p>
 <p class="viet">Bạch Cù-đàm, ở đây có bốn chủng tộc, Sát-lị, Bà-la-môn, Cư sĩ, Công sư. Bốn chủng tộc này có sự hơn kém nào không? Và có sự sai biệt nào?</p>
 <p class="viet">Bốn chủng tộc này, Sát-lị, Bà-la-môn, Cư sĩ, Công sư có hơn kém và sai biệt. Hạng Sát-lị, và Bà-la-môn ở trong nhân gian được coi là tối thượng. Hạng Cư sĩ và hạng Công sư ở trong nhân gian được coi là hạ liệt. Trong bốn hạng này, Sát-lị, Bà-la-môn, Cư sĩ và Công sư đó là sự hơn kém và đó là sự sai biệt.</p>
-<span class="kinh-cite">MA 212 - T26 0793c11–c17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0793c11–c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Câu hỏi 3: bốn chủng tộc ở đời sau — năm đoạn chi
@@ -131,7 +131,7 @@ Vua chặn lại ngay: ngài không hỏi chuyện hiện tại mà hỏi chuy�
 <p class="viet">Lại nữa, này Đại vương, đa văn Thánh đệ tử không siểm mị, không dối gạt, chất trực, tự bộc lộ sự chân thật đối với Thế Tôn và các vị phạm hạnh. Đó gọi là đoạn chi thứ ba.</p>
 <p class="viet">Lại nữa, Đại vương, đa văn Thánh đệ tử thường thành tựu hạnh tinh tấn, đoạn trừ ác và bất thiện pháp, siêng tu các thiện pháp, luôn luôn tự sách tấn, chuyên nhất kiên cố, đối với gốc rễ các thiện pháp, không hề từ bỏ phương tiện. Đó gọi là đoạn chi thứ bốn.</p>
 <p class="viet">Lại nữa, Đại vương, đa văn Thánh đệ tử tu hành trí tuệ, quán pháp hưng suy và chứng đắc trí tuệ như vậy, thánh tuệ minh đạt, phân biệt thấu triệt, do đó mà chơn chánh diệt tận. Đó gọi là đoạn chi thứ năm.</p>
-<span class="kinh-cite">MA 212 - T26 0793c28–0794a11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0793c28–0794a11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
 Năm đoạn chi, kể theo thứ tự kinh:
@@ -154,7 +154,7 @@ Vua hỏi tiếp: bốn chủng tộc có hơn kém, sai biệt gì đối với
 <p class="han">若信者所斷，是不信斷者，終無是處。若少病者所斷，是多病斷者，終無是處。若不諂不誑者所斷，是諂誑斷者，終無是處。若精勤者所斷，是懈怠斷者，終無是處。若智慧者所斷，是惡慧斷者，終無是處。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược tín giả sở đoạn, thị bất tín đoạn giả, chung vô thị xứ. Nhược thiểu bệnh giả sở đoạn, thị đa bệnh đoạn giả, chung vô thị xứ. Nhược bất siểm bất cuống giả sở đoạn, thị siểm cuống đoạn giả, chung vô thị xứ. Nhược tinh cần giả sở đoạn, thị giải đãi đoạn giả, chung vô thị xứ. Nhược trí tuệ giả sở đoạn, thị ác tuệ đoạn giả, chung vô thị xứ.</p>
 <p class="viet">Những gì được đoạn bởi tín, và chúng được đoạn bởi bất tín trường hợp đó hoàn toàn không thể có. Những gì được đoạn bởi ít bệnh, mà chúng cũng được đoạn bởi nhiều bệnh, trường hợp đó hoàn toàn không thể có. Những gì được đoạn bởi sự không siểm nịnh, không lừa dối, mà chúng cũng được đoạn bởi siểm nịnh, lừa dối, trường hợp này không thể có. Nếu được đoạn bởi tinh cần mà cũng được đoạn bởi giải đãi; trường hợp này không thể có. Nếu đoạn bởi trí tuệ, mà cũng được đoạn trừ bởi ác tuệ, trường hợp này không thể có.</p>
-<span class="kinh-cite">MA 212 - T26 0794a24–a28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0794a24–a28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
 Phật nêu ví dụ **bốn sự chế ngự** — chế ngự voi, ngựa, bò và người — một hình ảnh bản Pāḷi không có. Trong đó có hai trường hợp cần chế ngự mà không thể, hai trường hợp cần chế ngự mà có thể; chỉ con vật được điều phục mới đạt tới "chỗ của sự điều ngự".
@@ -163,7 +163,7 @@ Phật nêu ví dụ **bốn sự chế ngự** — chế ngự voi, ngựa, bò
 <p class="han">猶如四御，象御、馬御、牛御、人御，彼中二御不可調、不可御，二御可調、可御。大王！於意云何？若此二御不可調、不可御，彼來調地、御地，受御事者，終無是處。若彼二御可調、可御，來至調地、御地，受御事者，必有是處。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như tứ ngự, tượng ngự, mã ngự, ngưu ngự, nhân ngự, bỉ trung nhị ngự bất khả điều, bất khả ngự, nhị ngự khả điều, khả ngự. Đại vương! Ư ý vân hà? Nhược thử nhị ngự bất khả điều, bất khả ngự, bỉ lai điều địa, ngự địa, thọ ngự sự giả, chung vô thị xứ. Nhược bỉ nhị ngự khả điều, khả ngự, lai chí điều địa, ngự địa, thọ ngự sự giả, tất hữu thị xứ.</p>
 <p class="viet">Cũng như bốn sự chế ngự là chế ngự voi, chế ngự ngựa, chế ngự bò và chế ngự người. Trong đó có hai trường hợp cần chế ngự mà không thể chế ngự và hai trường hợp cần chế ngự mà có thể chế ngự. Đại vương, ý ông thế nào? Hai trường hợp cần chế ngự mà không thể chế ngự, con vật không thể chế ngự ấy mà lại đi đến chỗ được điều phục, đi đến được chỗ chế ngự, thọ nhận công việc của sự điều ngự, thì việc này có thể vậy.</p>
-<span class="kinh-cite">MA 212 - T26 0794a28–0794b04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0794a28–0794b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
 Phật lặp lại năm điều trên dưới dạng câu hỏi để vua tự xác nhận, rồi chốt: đó chính là sự hơn kém, sai biệt của bốn chủng tộc **về đoạn hành**.
@@ -176,7 +176,7 @@ Câu gạn cuối của mạch giai cấp: bốn chủng tộc có hơn kém, sa
 <p class="han">猶如東方剎利童子來，彼取乾娑羅木作火母，攢攢生火；南方梵志童子來，彼取乾娑羅木作火母，鑽攢生火；西方居士童子來，彼取乾栴檀木作火母，鑽攢生火；北方工師童子來，彼取乾鉢投摩木作火母，鑽攢生火。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như đông phương Sát-lợi đồng tử lai, bỉ thủ can sa-la mộc tác hỏa mẫu, toàn toàn sinh hỏa; nam phương Phạm chí đồng tử lai, bỉ thủ can sa-la mộc tác hỏa mẫu, toản toàn sinh hỏa; tây phương cư sĩ đồng tử lai, bỉ thủ can chiên-đàn mộc tác hỏa mẫu, toản toàn sinh hỏa; bắc phương công sư đồng tử lai, bỉ thủ can bát-đầu-ma mộc tác hỏa mẫu, toản toàn sinh hỏa.</p>
 <p class="viet">Cũng như một đứa nhỏ dòng Sát-lị từ phương Đông đến lấy sa-la khô làm mồi lửa và cọ xát cho bốc lửa. Một đứa dòng Bà-la-môn từ phương Nam đến nó lấy cây sa-la khô làm mồi lửa và cọ xát cho bốc lửa. Một đứa dòng Cư sĩ từ phương Tây đến, nó lấy chiên-đàn làm mồi và cọ xát cho bốc lửa. Một đứa bé dòng công sư từ phương Bắc đến, nó lấy cây bát-đầu-ma khô làm mồi lửa và cọ xát cho bốc lửa.</p>
-<span class="kinh-cite">MA 212 - T26 0794b18–b23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0794b18–b23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
 Bốn loại củi gắn với bốn chủng tộc theo bốn phương: đứa dòng **Sát-lị** (Đông) và đứa dòng **Bà-la-môn** (Nam) đều lấy củi sa-la, đứa dòng **Cư sĩ** (Tây) lấy chiên-đàn, đứa dòng **Công sư** (Bắc) lấy cây bát-đầu-ma. Vua đáp rằng giữa khói với khói, ngọn lửa với ngọn lửa, sắc lửa với sắc lửa — chẳng có gì sai biệt. Phật chốt lại:
@@ -185,7 +185,7 @@ Bốn loại củi gắn với bốn chủng tộc theo bốn phương: đứa d
 <p class="han">彼一切等等斷，無有勝如、無有差別於斷也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ nhất thiết đẳng đẳng đoạn, vô hữu thắng như, vô hữu sai biệt ư đoạn dã.</p>
 <p class="viet">Cũng vậy, này Đại vương, bốn chủng tộc này, Sát-lị, Bà-la-môn, Cư sĩ và Công sư, chúng hoàn toàn bình đẳng đối với đoạn, không có hơn kém, không có sai biệt đối với đoạn.</p>
-<span class="kinh-cite">MA 212 - T26 0794c03–c04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0794c03–c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
 Dòng dõi làm nên củi; nhưng lửa — tức sự đoạn tận — thì như nhau. Mạch ba câu 3–4–5 vì vậy dựng nên một bậc thang: ai cũng có thể tu (năm đoạn chi), khác nhau ở **nỗ lực** (đoạn hành), và khi đã tu thành thì **giải thoát không khác** (đoạn).
@@ -198,7 +198,7 @@ Vua hỏi sang một hướng khác: **có chư Thiên không?** Phật hỏi l�
 <p class="han">瞿曇！若有天有諍、樂諍者，彼應來此間。若有天無諍、不樂諍者，不應來此間。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cù-đàm! Nhược hữu thiên hữu tránh, lạc tránh giả, bỉ ưng lai thử gian. Nhược hữu thiên vô tránh, bất lạc tránh giả, bất ưng lai thử gian.</p>
 <p class="viet">Bạch Cù-đàm, chư Thiên nào có tranh, ưa tranh thì chư Thiên ấy phải sanh lại thế gian này. Nếu chư Thiên nào không có não hại thì sẽ không sanh lại thế gian này.</p>
-<span class="kinh-cite">MA 212 - T26 0794c09–c11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0794c09–c11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
 (Bản Hán dùng chữ <span class="han">諍</span> <span class="hanviet-inline">(tránh)</span> — *tranh, ưa tranh* — chỗ mà bản Pāḷi là *sabyābajjha / abyābajjha*, "còn / hết não hại tâm"; bản Việt Tuệ Sỹ dịch linh hoạt, lúc "có tranh" lúc "có não hại".) Nghe vậy, Đại tướng Tì-lưu-la chen vào gạn: nếu chư Thiên có tranh đến được thế gian này thì ắt là phước hơn, phạm hạnh hơn, nên "được tự tại" mà đẩy lui, đuổi chư Thiên kia đi.
@@ -207,7 +207,7 @@ Vua hỏi sang một hướng khác: **có chư Thiên không?** Phật hỏi l�
 <p class="han">瞿曇！若有天無諍、不樂諍者不來此間，且置彼天。若有天諍、樂諍來此間者，沙門瞿曇必說彼天福勝、梵行勝，此天得自在退彼天、遣彼天也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cù-đàm! Nhược hữu thiên vô tránh, bất lạc tránh giả bất lai thử gian, thả trí bỉ thiên. Nhược hữu thiên tránh, lạc tránh lai thử gian giả, Sa-môn Cù-đàm tất thuyết bỉ thiên phúc thắng, phạm hạnh thắng, thử thiên đắc tự tại thoái bỉ thiên, khiển bỉ thiên dã.</p>
 <p class="viet">Bạch Cù-đàm, chư Thiên nào không có tranh, không ưa tranh không đến thế gian này, hãy gác lại chư Thiên đó. Giả như chư Thiên nào có tranh, ưa tranh, thì đến thế gian này, Sa-môn Cù-đàm tất phải nói rằng chư Thiên đó có phước hơn, có phạm hạnh hơn. Vì chư Thiên này được tự tại nên đẩy lui chư Thiên kia, đuổi chư Thiên kia đi vậy.</p>
-<span class="kinh-cite">MA 212 - T26 0794c13–c16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0794c13–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
 Lúc này tôn giả A-nan đứng hầu sau Phật khởi một ý nghĩ rồi lên tiếng — chi tiết khiến đoạn kinh rất sống: "con vua nói chuyện với con Phật".
@@ -216,10 +216,10 @@ Lúc này tôn giả A-nan đứng hầu sau Phật khởi một ý nghĩ rồi 
 <p class="han">此鞞留羅大將是拘薩羅王波斯匿子，我是世尊子，今正是時，子子共論。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử bệ lưu la đại tương thị Câu-tát-la vương Ba-tư-nặc tử, ngã thị Thế Tôn tử, kim chính thị thời, tử tử cộng luận.</p>
 <p class="viet">Đại tướng Tì-lưu-la này là con của Ba-tư-nặc vua nước Câu-tát-la, còn ta là con của Đức Thế Tôn. Bây giờ chính là lúc con và con thảo luận.</p>
-<span class="kinh-cite">MA 212 - T26 0794c18–c19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0794c18–c19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
-A-nan hỏi vặn Tì-lưu-la theo từng bước: trong ranh giới vua Ba-tư-nặc cai trị, vua có đuổi được người phước đức hơn không? — Được. Còn **ngoài** ranh giới, nơi giáo lệnh không truyền tới? — Không. Tướng quân có nghe nói đến [chư Thiên cõi Tam thập tam thiên](/tra-cuu/tavatimsa/) không? — Có. Vậy vua có đuổi được chư Thiên ở đó không?
+Tôn giả A-nan hỏi vặn Tì-lưu-la theo từng bước: trong ranh giới vua Ba-tư-nặc cai trị, vua có đuổi được người phước đức hơn không? — Được. Còn **ngoài** ranh giới, nơi giáo lệnh không truyền tới? — Không. Tướng quân có nghe nói đến [chư Thiên cõi Tam thập tam thiên](/tra-cuu/tavatimsa/) không? — Có. Vậy vua có đuổi được chư Thiên ở đó không?
 
 <div class="kinh"><div class="kinh-head">Vua không thấy nổi chư Thiên - MA 212 ¶89–90</div><div class="kinh-body">
 <p class="han">沙門！拘薩羅王波斯匿尚不能得見三十三天，況復退遣耶？退遣彼三十三天者，終無是處。</p>
@@ -228,30 +228,30 @@ A-nan hỏi vặn Tì-lưu-la theo từng bước: trong ranh giới vua Ba-tư-
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị, đại tương! Nhược hữu thiên vô tránh, bất lạc tránh bất lai thử gian giả, thử thiên phúc thắng, phạm hạnh thắng. Nhược hữu thử thiên tránh, lạc tránh lai thử gian giả, thử thiên ư bỉ thiên thượng bất năng đắc kiến, huống phục thiên thiên khiển thoái da? Nhược thoái khiển bỉ giả, chung vô thị xứ.</p>
 <p class="viet">Này Sa-môn, Ba-tư-nặc vua nước Câu-tát-la còn không thể thấy được chư Thiên ở Tam thập tam thiên, huống gì lại đuổi họ ra khỏi chỗ đó? Đuổi chư Thiên ở Tam thập tam thiên, việc ấy chắc chắn không thể có vậy.</p>
 <p class="viet">Cũng vậy, này Đại tướng, nếu có chư Thiên nào không tranh, không ưa tranh, không đến thế gian này. Chư Thiên ấy có phước đức hơn và có phạm hạnh hơn. Nếu có chư Thiên nào có tranh, ưa tranh, sanh đến thế gian này, chư Thiên này đối với chư Thiên kia còn không thể thấy được huống gì đánh đuổi ư? Việc đánh đuổi chư Thiên, chắc chắn không thể có.</p>
-<span class="kinh-cite">MA 212 - T26 0795a08–a14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0795a08–a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
-Lập luận gọn mà sắc: vua còn không **thấy** nổi chư Thiên Tam thập tam thiên, nói gì đến chuyện đuổi họ; cũng vậy, hạng chư Thiên còn tranh vốn chẳng thấy được hạng đã hết tranh, nên "đánh đuổi, trục xuất" là chuyện không thể đặt ra. A-nan mượn việc thế gian (ranh giới lãnh thổ của vua) để soi tỏ việc xuất thế.
+Lập luận gọn mà sắc: vua còn không **thấy** nổi chư Thiên Tam thập tam thiên, nói gì đến chuyện đuổi họ; cũng vậy, hạng chư Thiên còn tranh vốn chẳng thấy được hạng đã hết tranh, nên "đánh đuổi, trục xuất" là chuyện không thể đặt ra. Tôn giả A-nan mượn việc thế gian (ranh giới lãnh thổ của vua) để soi tỏ việc xuất thế.
 
 ## Câu hỏi 7: có Phạm thiên không?
 
-Bấy giờ vua mới hỏi vị Tỷ-kheo vừa nói là ai; Phật cho biết tên là A-nan, thị giả của Ngài.
+Bấy giờ vua mới hỏi vị Tỷ-kheo vừa nói là ai; Phật cho biết tên là Tôn giả A-nan, thị giả của Ngài.
 
 <div class="kinh"><div class="kinh-head">Tên A-nan - MA 212 ¶91–92</div><div class="kinh-body">
 <p class="han">瞿曇！此沙門名何等耶？」世尊答曰：「大王！此比丘名阿難，是我侍者。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cù-đàm! Thử Sa-môn danh hà đẳng da?” Thế Tôn đáp viết: “Đại vương! Thử Tỳ-kheo danh A-nan, thị ngã thị giả.</p>
 <p class="viet">Bạch Cù-đàm, Sa-môn này tên gì?</p>
 <p class="viet">Này Đại vương, Tỳ-kheo này tên là A-nan, đó là thị giả của Ta.</p>
-<span class="kinh-cite">MA 212 - T26 0795a15–a16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0795a15–a16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
-Vua tán thán A-nan "nói như Sư, như Thiện sư" rồi hỏi tiếp: **có Phạm thiên không?** Phật đáp bằng một câu để ngỏ mà sâu: nếu Ta chủ trương có Phạm thiên thì đó là **Phạm thanh tịnh**.
+Vua tán thán Tôn giả A-nan "nói như Sư, như Thiện sư" rồi hỏi tiếp: **có Phạm thiên không?** Phật đáp bằng một câu để ngỏ mà sâu: nếu Ta chủ trương có Phạm thiên thì đó là **Phạm thanh tịnh**.
 
 <div class="kinh"><div class="kinh-head">Có Phạm thiên không - MA 212 ¶96</div><div class="kinh-body">
 <p class="han">大王！何意問有梵耶？大王！若我施設有梵，彼梵清淨。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đại vương! Hà ý vấn hữu phạm da? Đại vương! Nhược ngã thí thiết hữu phạm, bỉ phạm thanh tịnh.</p>
 <p class="viet">Này Đại vương, Đại vương hỏi ‘có Phạm thiên không’ với ý gì? Này Đại vương, nếu Ta chủ trương có Phạm thiên thì đó là Phạm thanh tịnh.</p>
-<span class="kinh-cite">MA 212 - T26 0795a20–a22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0795a20–a22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
 Bản Hán dừng câu hỏi Phạm thiên ở đây, không khai triển thêm như câu hỏi về chư Thiên — một chỗ khác với bản Pāḷi (vốn lặp lại đủ khuôn "còn / hết não hại tâm" cho Phạm thiên).
@@ -267,7 +267,7 @@ Giữa lúc Phật và vua đang luận về Phạm thiên, người sứ giả 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiên vương! Thử Tưởng Niên thiểu Cát Tường Tử tiền thuyết dã.</p>
 <p class="viet">Tâu Thiên vương, chính Đại tướng Tì-lưu-la là người đã nói trước tiên.</p>
 <p class="viet">Tâu Thiên vương, chính Tưởng Niên Thiếu Cát Tường Tử là người nói trước.</p>
-<span class="kinh-cite">MA 212 - T26 0795a29–0795b02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0795a29–0795b02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
 Kinh để nguyên cảnh hai người cãi qua cãi lại mà không phân xử. Ngay lúc ấy, người đánh xe sửa soạn xa giá xong, đến báo đã tới giờ.
@@ -280,7 +280,7 @@ Vua bèn tự điểm lại những điều mình đã hỏi và đều được
 <p class="han">我問瞿曇一切知事，沙門瞿曇答我一切知事。我問沙門瞿曇四種清淨，沙門瞿曇答我四種清淨。我問沙門瞿曇所得，沙門瞿曇答我所得。我問沙門瞿曇有梵，沙門瞿曇答我有梵。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã vấn Cù-đàm nhất thiết tri sự, Sa-môn Cù-đàm đáp ngã nhất thiết tri sự. Ngã vấn Sa-môn Cù-đàm tứ chủng thanh tịnh, Sa-môn Cù-đàm đáp ngã tứ chủng thanh tịnh. Ngã vấn Sa-môn Cù-đàm sở đắc, Sa-môn Cù-đàm đáp ngã sở đắc. Ngã vấn Sa-môn Cù-đàm hữu phạm, Sa-môn Cù-đàm đáp ngã hữu phạm.</p>
 <p class="viet">Con hỏi Cù-đàm về Nhất thiết trí, Sa-môn Cù-đàm đã trả lời con về Nhất thiết trí. Con hỏi Sa-môn Cù-đàm về bốn chủng tánh thanh tịnh; Sa-môn Cù-đàm đã trả lời con về bốn chủng tánh thanh tịnh. Con hỏi Sa-môn Cù-đàm về sở đắc, Sa-môn Cù-đàm đã trả lời con về sở đắc. Con hỏi Sa-môn Cù-đàm có Phạm thiên hay không, Sa-môn Cù-đàm đã trả lời cho con có Phạm thiên.</p>
-<span class="kinh-cite">MA 212 - T26 0795b05–b09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0795b05–b09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
 Vua thưa hôm nay còn nhiều việc, xin kiếu từ; Phật bảo ngài cứ làm những gì nghĩ là đúng thời. Vua ghi nhớ kỹ lời Phật, đứng dậy, đi quanh Thế Tôn ba vòng rồi ra về.
@@ -291,7 +291,7 @@ Vua thưa hôm nay còn nhiều việc, xin kiếu từ; Phật bảo ngài cứ
 <p class="han">佛說如是。拘薩羅王波斯匿、尊者阿難及一切大眾，聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Câu-tát-la vương Ba-tư-nặc, tôn giả A-nan cập nhất thiết đại chúng, văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật nói như vậy. Ba-tư-nặc vua nước Câu-tát-la, Tôn giả A-nan và tất cả đại chúng nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 212 - T26 0795b13–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 212 - T26 0795b13–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma212/vi/tue_sy" target="_blank" rel="noopener">ma212/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -302,7 +302,7 @@ Vua thưa hôm nay còn nhiều việc, xin kiếu từ; Phật bảo ngài cứ
 
 **3. "Tranh" hay "não hại" mới là ranh giới.** Hai câu hỏi về chư Thiên và Phạm thiên xoay quanh một tiêu chuẩn: còn <span class="han">諍</span> <span class="hanviet-inline">(tránh)</span> (tranh, não hại trong tâm) thì còn trở lại cõi này; hết thì không. Thần hay phạm thiên, địa vị cao tới đâu, cũng được phân định bằng cái tâm — chứ không bằng tầng trời đang ở. Lập luận này ăn khớp với phần bốn chủng tộc: cao–thấp đều do phẩm chất bên trong.
 
-**4. A-nan và nghệ thuật hỏi vặn.** Thay vì đáp thẳng câu gạn của Tì-lưu-la, A-nan dẫn người đối thoại tự đi đến kết luận bằng một chuỗi câu hỏi về điều ông ta đã biết: quyền của vua chỉ tới ranh giới lãnh thổ, và vua còn chẳng thấy nổi chư Thiên Tam thập tam thiên. Từ cái quen thuộc, ông ta buộc phải thừa nhận cái chưa quen. Chi tiết "con vua nói chuyện với con Phật" cho thấy ngài chọn thời điểm và tư thế đối thoại rất khéo.
+**4. Tôn giả A-nan và nghệ thuật hỏi vặn.** Thay vì đáp thẳng câu gạn của Tì-lưu-la, Tôn giả A-nan dẫn người đối thoại tự đi đến kết luận bằng một chuỗi câu hỏi về điều ông ta đã biết: quyền của vua chỉ tới ranh giới lãnh thổ, và vua còn chẳng thấy nổi chư Thiên Tam thập tam thiên. Từ cái quen thuộc, ông ta buộc phải thừa nhận cái chưa quen. Chi tiết "con vua nói chuyện với con Phật" cho thấy ngài chọn thời điểm và tư thế đối thoại rất khéo.
 
 ## Đối chiếu các tạng
 

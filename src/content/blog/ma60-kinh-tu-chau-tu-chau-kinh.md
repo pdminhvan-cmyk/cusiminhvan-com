@@ -14,7 +14,7 @@ faq:
   - { q: "Bốn châu trong kinh là những châu nào?", a: "Diêm-phù (閻浮洲), Cù-đà-ni ở phương Tây, Phất-bà-tì-đà-đề ở phương Đông và Uất-đan-viết ở phương Bắc, theo cách gọi của bản Hán và bản Việt Tuệ Sỹ." }
   - { q: "Vua Đảnh Sanh là ai?", a: "Cuối kinh, Phật nói vua Đảnh Sanh thuở xưa chính là Ngài. Khi ấy Ngài nói pháp chưa đến chỗ rốt ráo; nay thành Phật thì nói pháp rốt ráo và đã thoát mọi khổ." }
   - { q: "MA60 có kinh tương đương không?", a: "Trang /api/parallels của SuttaCentral không ghi kinh tương đương nào cho MA60, kể cả Trung Bộ (MN) và Trường Bộ (DN)." }
-source: "CBETA T26 (Trung A-hàm), quyển 11, kinh số 60 + bản Việt Tuệ Sỹ trên SuttaCentral"
+source: "CBETA T26 (Trung A-hàm), quyển 11, kinh số 60 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
 ---
 
@@ -30,9 +30,9 @@ Phẩm trước, phẩm Tập tương ưng (MA42-57): bắt đầu từ [MA42 - 
 
 ## Bối cảnh
 
-Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Tôn giả [A-nan](/tra-cuu/ananda/) ngồi một mình và nghĩ: người đời thỏa mãn với dục, nhàm chán dục cho đến chết, thật khó tìm. Buổi chiều, A-nan đến thưa lại với Phật. Kinh dài 2.353 chữ Hán theo ghi chú cuối kinh của CBETA.
+Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Tôn giả [A-nan](/tra-cuu/ananda/) ngồi một mình và nghĩ: người đời thỏa mãn với dục, nhàm chán dục cho đến chết, thật khó tìm. Buổi chiều, Tôn giả A-nan đến thưa lại với Phật. Kinh dài 2.353 chữ Hán theo ghi chú cuối kinh của CBETA.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
 ## Phật xác nhận và giới thiệu vua Đảnh Sanh
 
@@ -42,7 +42,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">Phật bảo A-nan:</p>
 <p class="viet">“Đúng như vậy, đúng như vậy! Người đời thật hiếm, ít ai có thể thỏa mãn ở nơi dục; ít ai có sự nhờm tởm, ghê sợ dục cho đến chết. Người đời mà có sự thỏa mãn ở nơi dục, nhàm tởm, ghê sợ cho đến chết, quả là quá khó kiếm!</p>
 <p class="viet">“Nhưng này A-nan, trong thế gian, những người đối với dục mà không thỏa mãn, không nhờm tởm, ghê sợ cho đến chết thì thật quá nhiều! Thật quá nhiều! Vì sao? Này A-nan, trong đời quá khứ, có vua tên là Đảnh Sanh làm Chuyển luân vương, thông minh trí tuệ, có bốn loại quân, ngự trị thiên hạ, tự do tự tại, là Pháp vương hành động theo chánh pháp, thành tựu bảy báu. Bảy báu ấy là: xe báu, voi báu, ngựa báu, ngọc báu, nữ báu, cư sĩ báu và tướng quân báu. Đó là bảy báu. Vị ấy có đủ một ngàn người con trai, mặt mày khôi ngô, dõng mãnh, không khiếp sợ, nhiếp phục được người khác. Vị ấy thống lãnh khắp cả cõi đất này cho đến biển cả, không dùng đao gậy, chỉ dùng pháp trị hóa, khiến cho an lạc.</p>
-<span class="kinh-cite">MA 60 - T26 0494b20–c04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma60/vi/tue_sy" target="_blank" rel="noopener">ma60/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
+<span class="kinh-cite">MA 60 - T26 0494b20–c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma60/vi/tue_sy" target="_blank" rel="noopener">ma60/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
 </div></div>
 
 ## Ý muốn đuổi Đế Thích
@@ -56,7 +56,7 @@ Vua lần lượt có mưa báu bảy ngày, châu Cù-đà-ni, châu Phất-bà
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “A-nan! Bỉ đỉnh sinh vương (vượng) thích phát thử niệm, bất giác dĩ hạ tại Diêm-phù châu, tiện thất như ý túc, sinh cực trọng (trùng) bệnh.</p>
 <p class="viet">Nay có lẽ ta đuổi Thiên đế Thích đi, cướp lấy phân nửa chỗ ngồi ấy mà làm vua loài trời và loài người, tự do tự tại.</p>
 <p class="viet">“Này A-nan, vua Đảnh Sanh vừa khởi ý niệm như vậy, bất giác rơi xuống châu Diêm-phù, liền mất như ý túc, nhuốm bệnh, đau nguy kịch.</p>
-<span class="kinh-cite">MA 60 - T26 0495c01–c04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma60/vi/tue_sy" target="_blank" rel="noopener">ma60/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
+<span class="kinh-cite">MA 60 - T26 0495c01–c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma60/vi/tue_sy" target="_blank" rel="noopener">ma60/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
 </div></div>
 
 ## Bài tụng của Thế Tôn
@@ -76,7 +76,7 @@ Vua lần lượt có mưa báu bảy ngày, châu Cù-đà-ni, châu Phất-bà
 <p class="viet">Chẳng cho đó là vui.</p>
 <p class="viet">Dứt ái, không đắm dục;</p>
 <p class="viet">Là đệ tử Chánh giác.</p>
-<span class="kinh-cite">MA 60 - T26 0495c22–c28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma60/vi/tue_sy" target="_blank" rel="noopener">ma60/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
+<span class="kinh-cite">MA 60 - T26 0495c22–c28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma60/vi/tue_sy" target="_blank" rel="noopener">ma60/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
 </div></div>
 
 ## Vua Đảnh Sanh là ai
@@ -85,7 +85,7 @@ Vua lần lượt có mưa báu bảy ngày, châu Cù-đà-ni, châu Phất-bà
 <p class="han">阿難！昔頂生王，汝謂異人耶？莫作斯念，當知即是我也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan! Tích đỉnh sinh vương (vượng), nhữ vị dị nhân da? Mạc tác tư niệm, đương (đáng) tri tức thị ngã dã.</p>
 <p class="viet">vua Đảnh Sanh ngày xưa ấy, Ông cho là ai khác chăng? Chớ nghĩ như vậy. Nên biết rằng, vị ấy chính là Ta vậy.</p>
-<span class="kinh-cite">MA 60 - T26 0495c28–c29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma60/vi/tue_sy" target="_blank" rel="noopener">ma60/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
+<span class="kinh-cite">MA 60 - T26 0495c28–c29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma60/vi/tue_sy" target="_blank" rel="noopener">ma60/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
 </div></div>
 
 ## Giải thích
@@ -103,7 +103,7 @@ Vua lần lượt có mưa báu bảy ngày, châu Cù-đà-ni, châu Phất-bà
 - **Theo SuttaCentral:** không ghi kinh Pāḷi hay Hán nào tương đương với MA60. Không có kinh Trung Bộ (MN), không có kinh Trường Bộ (DN) tương đương.
 - Trong cùng phẩm, vua chuyển luân cũng xuất hiện ở [MA58](/blog/ma58-kinh-that-bao-that-bao-kinh/) và [MA67 Kinh Đại Thiện Nại Lâm](/blog/ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh/).
 
-| Điểm | MA60 (Hán) | Bản Việt Tuệ Sỹ |
+| Điểm | MA60 (Hán) | Bản Việt HT. Thích Tuệ Sỹ |
 |---|---|---|
 | Tên vua | 頂生王 | Đảnh Sanh |
 | Châu phương Bắc | 欝單曰 | Uất-đan-viết |
@@ -111,10 +111,10 @@ Vua lần lượt có mưa báu bảy ngày, châu Cù-đà-ni, châu Phất-bà
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [A-nan](/tra-cuu/ananda/) · [Thiên đế Thích](/tra-cuu/sakka/) · [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/) · [Như Lai](/tra-cuu/nhu-lai/)
+- **Nhân vật:** [Tôn giả A-nan](/tra-cuu/ananda/) · [Thiên đế Thích](/tra-cuu/sakka/) · [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/) · [Như Lai](/tra-cuu/nhu-lai/)
 - **Cõi:** [Tam thập tam thiên](/tra-cuu/tavatimsa/)
 - **Thuật ngữ:** [Năm dục](/tra-cuu/nam-duc-truong-duong/) · [Tham dục](/tra-cuu/duc-tham/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=bối cảnh A-nan (tóm), ¶2=Phật xác nhận + vua Đảnh Sanh (trích), ¶3-8=mưa báu, ba châu, cõi trời (tóm), ¶9=ý đuổi Đế Thích (trích), ¶10=lời trăn trối (tóm), ¶11=tụng (trích), ¶12=chính là Ta (trích) -->
@@ -124,6 +124,6 @@ Vua lần lượt có mưa báu bảy ngày, châu Cù-đà-ni, châu Phất-bà
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 11, kinh số 60: [CBETA T0026_011](https://cbetaonline.dila.edu.tw/zh/T0026_011)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma60/vi/tue_sy](https://suttacentral.net/ma60/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma60/vi/tue_sy](https://suttacentral.net/ma60/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma60](https://suttacentral.net/ma60)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

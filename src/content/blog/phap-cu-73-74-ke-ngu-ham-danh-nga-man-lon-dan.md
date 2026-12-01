@@ -11,13 +11,13 @@ heroAlt: "Pháp Cú 73-74 — vị tỳ-kheo kiêu mạn đứng trước nhà c
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Trưởng lão Sudhamma trụ trì ngôi tịnh xá do cư sĩ [Citta] dựng ở Macchikāsaṇḍa, quen được xem như "chủ" ở đó. Khi Citta thỉnh hai vị Đại đệ tử [Sāriputta](/tra-cuu/sariputta/) và [Moggallāna](/tra-cuu/moggallana/) rồi mới mời ông, lòng ganh tị nổi lên: ông chê bai, bỏ đi, rồi phải lặn lội xin lỗi. [Đức Phật](/tra-cuu/duc-phat/) dạy hai câu **Pháp Cú 73-74**: kẻ ngu ham hư danh, ham ngồi trên các tỳ-kheo, ham quyền trong trú xứ, muốn cả người tại gia lẫn xuất gia đều phục tùng mình — **dục vọng và ngã mạn cứ thế lớn dần**.
+> **Tóm tắt nhanh:** Trưởng lão Sudhamma trụ trì ngôi tịnh xá do cư sĩ [Citta] dựng ở Macchikāsaṇḍa, quen được xem như "chủ" ở đó. Khi Citta thỉnh hai vị Đại đệ tử [Tôn giả Sāriputta](/tra-cuu/sariputta/) và [Tôn giả Moggallāna](/tra-cuu/moggallana/) rồi mới mời ông, lòng ganh tị nổi lên: ông chê bai, bỏ đi, rồi phải lặn lội xin lỗi. [Đức Phật](/tra-cuu/duc-phat/) dạy hai câu **Pháp Cú 73-74**: kẻ ngu ham hư danh, ham ngồi trên các tỳ-kheo, ham quyền trong trú xứ, muốn cả người tại gia lẫn xuất gia đều phục tùng mình — **dục vọng và ngã mạn cứ thế lớn dần**.
 
 ## Câu chuyện: khi "chùa của tôi" trở thành cái bẫy
 
 Ở thị trấn Macchikāsaṇḍa có một trưởng giả tên Citta. Một lần gặp Trưởng lão Mahānāma đi khất thực, cảm mến phong thái của Ngài, ông thỉnh về nhà cúng dường, nghe pháp và chứng quả Dự lưu ngay trong bữa ăn. Lòng tin đã vững, Citta dâng cả khu vườn Ambāṭaka của mình, dựng lên một ngôi tịnh xá khang trang, cửa mở rộng đón tỳ-kheo bốn phương. Vị tăng thường trú, cai quản trú xứ ấy, là **Trưởng lão Sudhamma**.
 
-Tiếng lành về đức hạnh của Citta vang xa đến mức hai vị Đại đệ tử của Đức Phật — [Sāriputta](/tra-cuu/sariputta/) và [Moggallāna](/tra-cuu/moggallana/) — tìm đến thăm. Citta mừng rỡ, đi nửa dặm nghênh đón, nghe Tôn giả Sāriputta thuyết một thời pháp ngắn và chứng thêm quả thứ hai. Ông cung kính thỉnh hai Ngài hôm sau về nhà thọ thực. Xong, ông mới sang mời Trưởng lão Sudhamma cùng dự.
+Tiếng lành về đức hạnh của Citta vang xa đến mức hai vị Đại đệ tử của Đức Phật — [Tôn giả Sāriputta](/tra-cuu/sariputta/) và [Tôn giả Moggallāna](/tra-cuu/moggallana/) — tìm đến thăm. Citta mừng rỡ, đi nửa dặm nghênh đón, nghe Tôn giả Sāriputta thuyết một thời pháp ngắn và chứng thêm quả thứ hai. Ông cung kính thỉnh hai Ngài hôm sau về nhà thọ thực. Xong, ông mới sang mời Trưởng lão Sudhamma cùng dự.
 
 Đáng lẽ đó là một lời mời bình thường. Nhưng Sudhamma thấy mình bị mời *sau* hai vị khách — như thể ông không còn là người quan trọng nhất ở chính trú xứ của mình. Lòng ông sôi lên. Ông từ chối, dù Citta nài nỉ ba lần. Sáng hôm sau, ông vẫn khoác y ôm bát đến — không để thọ thực, mà để dò xem gia chủ cúng dường ra sao. Nhìn khắp mâm cỗ thịnh soạn, ông buông một câu khích bác: *"Món ăn tuyệt đấy, nhưng còn thiếu một thứ — bánh mè."* Câu nói chạm tự ái gia chủ; hai bên lời qua tiếng lại. Sudhamma giận dỗi: *"Đây là nhà của ông, tôi đi."*
 

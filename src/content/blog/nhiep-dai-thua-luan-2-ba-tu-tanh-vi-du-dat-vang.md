@@ -13,7 +13,7 @@ faq:
   - { q: "Ba tự tánh trong Nhiếp Đại thừa luận là gì?", a: "Là y tha khởi (các thức hư vọng phân biệt sinh từ chủng tử trong A-lại-da), biến kế sở chấp (cái hiện ra như có đối tượng trong chỗ chỉ có thức) và viên thành thật (ngay nơi y tha khởi, tướng giống đối tượng ấy vĩnh viễn không có)." }
   - { q: "Ví dụ quặng đất có vàng nói gì?", a: "Trong quặng có địa giới, đất và vàng. Đất không thật mà hiện ra, vàng thật mà chưa thấy; khi lửa nung thì đất không hiện, vàng hiện. Thức y tha khởi cũng vậy: chưa có lửa trí vô phân biệt thì biến kế hiện, có rồi thì viên thành thật hiện." }
   - { q: "Y tha khởi thuộc phần nhiễm hay tịnh?", a: "Luận nói y tha khởi có cả hai phần: phần biến kế sở chấp là tạp nhiễm, phần viên thành thật là thanh tịnh; vì thế y tha khởi được gọi là cả hai phần." }
-source: "CBETA, T31, no. 1594 (Vô Trước tạo, Huyền Trang dịch) – bản dịch của site"
+source: "CBETA, T31, no. 1594 (Bồ-tát Vô Trước tạo, Ngài Huyền Trang dịch) – bản dịch của site"
 draft: false
 ---
 

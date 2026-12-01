@@ -8,7 +8,7 @@ tags: ["trung a-hàm", "ma209", "ti-ma-na-tu", "vekhanasa", "sắc tối thượ
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma209-hero-v1.webp"
 heroAlt: "Dị học Tì-ma-na-tu đối đáp với Đức Phật, phía xa một dải ánh sáng từ con đom đóm đến mặt trời — Kinh Tì-ma-na-tu, Trung A-hàm 209"
-source: "SuttaCentral — MA 209 鞞摩那修經 (Taishō T26, tr. 786b–788a) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 209 鞞摩那修經 (Taishō T26, tr. 786b–788a) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -27,7 +27,7 @@ Nhân vật đến gặp Thế Tôn là một **dị học** (<span class="han">
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Xá-vệ quốc, tại Thắng Lâm Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
-<span class="kinh-cite">MA 209 - T26 0786b14–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 209 - T26 0786b14–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/mn80-vekhanassa-doi-dap-v1.webp" alt="Minh hoạ: du sĩ Tì-ma-na-tu đứng đối đáp với Đức Phật, phía xa là một dải nguồn sáng từ con đom đóm đến mặt trăng" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -47,7 +47,7 @@ Vừa đến sau giữa trưa, chưa hỏi gì, Tì-ma-na-tu đã buột miệng
 <p class="han">異學鞞摩那修答曰：「瞿曇！若色更無有色最上、最妙、最勝，瞿曇！彼色最勝，彼色最上。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dị học bệ ma na tu đáp viết: “Cù-đàm! Nhược sắc cánh vô hữu sắc tối thượng, tối diệu, tối thắng, Cù-đàm! Bỉ sắc tối thắng, bỉ sắc tối thượng.”</p>
 <p class="viet">“Bạch Cù-đàm, nếu sắc nào không có sắc khác tối thượng, tối diệu, tối thắng hơn, Cù-đàm, sắc đó là tối thượng, sắc đó là tối thắng.”</p>
-<span class="kinh-cite">MA 209 - T26 0786b15–b19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 209 - T26 0786b15–b19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ví dụ cô gái đẹp trong nước: lời nói không cơ sở
@@ -59,7 +59,7 @@ Thế Tôn chỉ cho Tì-ma-na-tu thấy lời ông chỉ "kêu" mà rỗng, b�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “Ca-chiên! Do như hữu nhân tác như thị thuyết: ‘Nhược thử quốc trung hữu nữ tối diệu, ngã dục đắc bỉ.’ Bỉ nhược hữu nhân như thị vấn giả: ‘Quân tri quốc trung hữu nữ tối diệu, như thị tính, như thị danh, như thị sinh da? Vi trường đoản thô tế, vi bạch, hắc, vi bất bạch bất hắc? Vi Sát-lợi nữ, vi Phạm chí, cư sĩ, công sư nữ? Vi đông phương, nam phương, tây phương, bắc phương da?’ Bỉ nhân đáp viết: ‘Ngã bất tri dã.’ Phục vấn bỉ nhân: ‘Quân bất tri, bất kiến quốc trung hữu nữ tối diệu, như thị tính, như thị danh, như thị sinh, trường đoản thô tế, bạch, hắc, bất bạch bất hắc, Sát-lợi nữ, Phạm chí, cư sĩ, công sư nữ, đông phương, nam phương, tây phương, bắc phương giả, nhi tác thị thuyết: “Ngã dục đắc bỉ nữ da?”’ Như thị. Ca-chiên! Nhữ tác thị thuyết: ‘Bỉ diệu sắc tối diệu sắc, bỉ sắc tối thắng, bỉ sắc tối thượng.’ Vấn nhữ bỉ sắc, nhiên bất tri dã.”</p>
 <p class="viet">“Ca-chiên, cũng như có người nói như vầy, ‘Nếu trong nước có người con gái rất đẹp, ta muốn được người con gái đó.’ Nếu có người hỏi người đó như vầy, ‘Ông biết trong nước có người con gái rất đẹp, nhưng có biết cô ấy tên gì, họ gì, sanh sống như thế nào? Là cao hay thấp, thô hay tế, trắng hay đen, hoặc không trắng không đen, là con gái Sát-lị, con gái Bà-ma-môn, Cư sĩ, hay người thợ, ở phương Đông, phương Tây, phương Nam phương Bắc?’ Người đó đáp, ‘Tôi không biết.’ Người kia lại hỏi, ‘Ông không biết, không thấy trong nước có người con gái rất đẹp, tên họ như vậy, sanh sống như vậy, dài, ngắn, thô, tế, trắng, đen, không trắng không đen, con gái Sát-lị, con gái Bà-ma-môn, Cư sĩ, hay người thợ, ở phương Đông, phương Tây, phương Nam hay phương Bắc, mà lại nói như vầy, ‘Ta muốn được người con gái đó được ư’?”</p>
 <p class="viet">“Cũng vậy, Ca-chiên, ông nói như vầy, ‘Sắc kia là vi diệu, tối vi diệu; sắc kia là tối thắng; sắc kia là tối thượng.’ Nhưng khi hỏi sắc đó thì ông lại không biết.”</p>
-<span class="kinh-cite">MA 209 - T26 0786b19–0786c02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 209 - T26 0786b19–0786c02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Tử ma kim tinh: sắc cực diệu mà Ca-chiên đưa ra
@@ -70,7 +70,7 @@ Bị dồn, Tì-ma-na-tu đưa ra một hình ảnh cụ thể: "sắc tối th�
 <p class="han">異學鞞摩那修白曰：「瞿曇！猶如紫磨，極妙金精，金師善磨，瑩治令淨，藉以白練，安著日中，其色極妙，光明照耀。如是，瞿曇！我說彼妙色最妙色，彼色最勝，彼色最上。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dị học bệ ma na tu bạch viết: “Cù-đàm! Do như tử ma, cực diệu kim tinh, kim sư thiện ma, oánh trị lệnh tịnh, tạ dĩ bạch luyện, an trước nhật trung, kỳ sắc cực diệu, quang minh chiếu diệu. Như thị, Cù-đàm! Ngã thuyết bỉ diệu sắc tối diệu sắc, bỉ sắc tối thắng, bỉ sắc tối thượng.”</p>
 <p class="viet">“Bạch Cù-đàm, cũng như tinh vàng tử ma là thứ cực diệu, người thợ vàng khéo mài dũa, sửa sang khiến cho trong suốt, nhờ dùng tấm lụa trắng đem giữa nắng, sắc của nó cực diệu, ánh sáng chiếu sáng lấp lánh. Cũng vậy, bạch Cù-đàm, tôi nói ‘Sắc kia là vi diệu, tối vi diệu; sắc kia là tối thắng; sắc kia là tối thượng.’”</p>
-<span class="kinh-cite">MA 209 - T26 0786c02–c06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 209 - T26 0786c02–c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Khuôn chung của sáu lần so sánh ánh sáng
@@ -91,7 +91,7 @@ Khuôn này trích nguyên văn **một lần** ở nấc đầu — chính tử
 <p class="han">異學鞞摩那修答曰：「瞿曇！螢火光明於紫磨金精光明，最上、為最勝也。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dị học bệ ma na tu đáp viết: “Cù-đàm! Huỳnh hỏa quang minh ư tử ma kim tinh quang minh, tối thượng, vi tối thắng dã.”</p>
 <p class="viet">“Bạch Cù-đàm, ánh sáng con đom đóm đối với ánh sáng của vàng ròng tử ma thì ánh sáng đom đóm tối thượng, tối thắng.”</p>
-<span class="kinh-cite">MA 209 - T26 0786c06–c11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 209 - T26 0786c06–c11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma209-bac-thang-anh-sang-v1.webp" alt="Sơ đồ bảy nấc ánh sáng trong MA209: tử ma kim tinh thấp nhất, rồi con đom đóm, ngọn đèn dầu, đống lửa lớn, sao Thái bạch, mặt trăng, cao nhất là mặt trời giữa trưa" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -140,7 +140,7 @@ Lên tới mặt trời rồi, Thế Tôn mở thêm một tầng: còn **rất 
 <p class="han">迦旃！多有諸天，今此日月雖有大如意足，有大威德，有大福祐，有大威神，然其光明故不及諸天光明也。我昔曾與諸天共集，共彼論事，我之所說，可彼天意，然我不作是說，彼妙色最妙色，彼色最勝，彼色最上。迦旃！而汝於螢火蟲光色最弊最醜，說彼妙色最妙色，彼色最勝，彼色最上，問已不知。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ca-chiên! Đa hữu Chư Thiên, kim thử nhật nguyệt tuy hữu đại như ý túc, hữu đại uy đức, hữu đại phúc hựu, hữu đại uy thần, nhiên kỳ quang minh cố bất cập Chư Thiên quang minh dã. Ngã tích tằng dữ Chư Thiên cộng tập, cộng bỉ luận sự, ngã chi sở thuyết, khả bỉ thiên ý, nhiên ngã bất tác thị thuyết, bỉ diệu sắc tối diệu sắc, bỉ sắc tối thắng, bỉ sắc tối thượng. Ca-chiên! Nhi nhữ ư huỳnh hỏa trùng quang sắc tối tệ tối xú, thuyết bỉ diệu sắc tối diệu sắc, bỉ sắc tối thắng, bỉ sắc tối thượng, vấn dĩ bất tri.”</p>
 <p class="viet">“Ca-chiên, có rất nhiều chư Thiên, nay ánh sáng của mặt trời và ánh sáng của mặt trăng này tuy có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần, nhưng ánh sáng đó cũng không bằng ánh sáng của chư Thiên. Ta ngày xưa đã từng cùng chư Thiên tụ tập luận sự. Những điều Ta nói đều vừa ý chư Thiên ấy, nhưng Ta không nói, ‘Sắc vượt quá sắc, sắc đó tối thắng, sắc đó tối thượng.’ Này Ca-chiên, còn ông, với lửa đóm, lửa sâu, sắc rất tệ xấu mà nói ‘Sắc kia là vi diệu, tối vi diệu; sắc kia là tối thắng; sắc kia là tối thượng.’ Và khi được hỏi lại nói không biết.”</p>
-<span class="kinh-cite">MA 209 - T26 0787a06–a13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 209 - T26 0787a06–a13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Năm công đức của dục và cái "tối thắng" hợp ý từng người
@@ -151,14 +151,14 @@ Bị quở trách giữa mặt, Tì-ma-na-tu buồn bã, cúi đầu im lặng, 
 <p class="han">於是，異學鞞摩那修為世尊面訶責已，內懷憂慼，低頭默然，失辯無言，如有所伺。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, dị học bệ ma na tu vi Thế Tôn diện ha trách dĩ, nội hoài ưu thích, đê đầu mặc nhiên, thất biện vô ngôn, như hữu sở tứ.</p>
 <p class="viet">Ngay lúc đó dị học Tì-ma-na-tu bị Thế Tôn quở trách trước mặt trong lòng buồn bã, cúi đầu im lặng, không còn lời nào biện bạch.</p>
-<span class="kinh-cite">MA 209 - T26 0787a13–a15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 209 - T26 0787a13–a15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Năm công đức của dục - MA 209 ¶21</div><div class="kinh-body">
 <p class="han">復令歡悅，告曰：「迦旃！有五欲功德，可喜、意、令樂欲相應樂，眼知色，耳知聲，鼻知香，舌知味，身知觸。迦旃！色或有愛者，或不愛者。若有一人，彼於此色可意、稱意、樂意、足意、滿願意，彼於餘色雖最上、最勝，而不欲、不思、不願、不求，彼於此色最勝、最上。迦旃！如是聲、香、味、觸，迦旃！觸或有愛者，或不愛者。若有一人，彼於此觸可意、稱意、樂意、足意、滿願意。彼於餘觸雖最上、最勝，而不欲、不思、不願、不求。彼於此觸最勝、最上。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục lệnh hoan duyệt, cáo viết: “Ca-chiên! Hữu ngũ dục công đức, khả hỷ, ý, lệnh lạc dục tương ưng lạc, nhãn tri sắc, nhĩ tri thanh, tỵ tri hương, thiệt tri vị, thân tri xúc. Ca-chiên! Sắc hoặc hữu ái giả, hoặc bất ái giả. Nhược hữu nhất nhân, bỉ ư thử sắc khả ý, xưng ý, lạc ý, túc ý, mãn nguyện ý, bỉ ư dư sắc tuy tối thượng, tối thắng, nhi bất dục, bất tư, bất nguyện, bất cầu, bỉ ư thử sắc tối thắng, tối thượng. Ca-chiên! Như thị thanh, hương, vị, xúc, Ca-chiên! Xúc hoặc hữu ái giả, hoặc bất ái giả. Nhược hữu nhất nhân, bỉ ư thử xúc khả ý, xưng ý, lạc ý, túc ý, mãn nguyện ý. Bỉ ư dư xúc tuy tối thượng, tối thắng, nhi bất dục, bất tư, bất nguyện, bất cầu. Bỉ ư thử xúc tối thắng, tối thượng.”</p>
 <p class="viet">“Này Ca-chiên, có năm công đức của dục, khả hỷ, khả ái, khả niệm, khả ái, có lạc tương ưng với dục. Sắc nhận biét bởi mắt, tiếng nhận biết bởi tai, hương nhận biết bởi mũi, vị nhận biết bởi lưỡi, xúc chạm biết bởi thân. Này Ca-chiên, sắc hoặc có ái, hoặc không ái. Nếu có một người đối với sắc này mà khả ý, xứng ý, thích ý, thỏa ý, mãn nguyện ý, người ấy đối với sắc khác dù tối thượng, tối thắng vẫn không ham muốn, không tư duy, không nguyện cầu. Người đó cho sắc này là tối thắng tối thượng. Này Ca-chiên, thanh, hương, vị, xúc cũng lại như vậy. Này Ca-chiên, xúc hoặc có ái, hoặc không ái. Nếu có một người đối với xúc này mà khả ý, xứng ý, thích ý, thỏa ý, mãn nguyện ý, người đó đối với những xúc khác, dù tối thượng, tối thắng vẫn không ham muốn, không tư duy, không nguyện, không cần. Người đó cho xúc này là tối thượng, tối thắng vậy.”</p>
-<span class="kinh-cite">MA 209 - T26 0787a16–a26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 209 - T26 0787a16–a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Lời khen vội "dục lạc đệ nhất"
@@ -170,7 +170,7 @@ Tì-ma-na-tu lập tức chấp tay tán thán, nhưng ông **hiểu lệch**: �
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, dị học bệ ma na tu xoa thủ hướng Phật, bạch viết: “Cù-đàm! Thậm kỳ! Thậm đặc! Sa-môn Cù-đàm vị ngã vô lượng phương tiện thuyết dục lạc, dục lạc đệ nhất. Cù-đàm! Do như nhân thảo hỏa nhiên mộc hỏa, nhân mộc hỏa nhiên thảo hỏa, như thị Sa-môn Cù-đàm vị ngã vô lượng phương tiện thuyết dục lạc, dục lạc đệ nhất.”</p>
 <p class="viet">Bấy giờ Dị học Tì-ma-na-tu chấp tay hướng về Phật bạch rằng:</p>
 <p class="viet">“Bạch Cù-đàm! Thật kỳ diệu thay! Thật hy hữu thay. Sa-môn Cù-đàm vì tôi mà dùng vô lượng phương tiện nói, ‘Dục lạc, dục lạc đệ nhất’. Bạch Cù-đàm, cũng như do lửa cỏ mà đốt lửa cây, do lửa cây mà đốt lửa cỏ. Cũng vậy, Sa-môn Cù-đàm vì tôi mà dùng vô lượng phương tiện, nói: ‘Dục lạc, dục lạc đệ nhất.’”</p>
-<span class="kinh-cite">MA 209 - T26 0787a26–0787b01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 209 - T26 0787a26–0787b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Lời cảnh báo: chỉ bậc lậu tận mới thấu
@@ -182,7 +182,7 @@ Thế Tôn chặn lại ngay: "Thôi! Thôi!" — ông vì lâu ngày có **sở
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “Chỉ! Chỉ! Ca-chiên! Nhữ trường dạ dị kiến, dị nhẫn, dị lạc, dị dục, dị ý cố, bất đắc tận tri ngã sở thuyết nghĩa. Ca-chiên! Vị ngã đệ tử sơ dạ hậu dạ thường bất miên ngọa, chính định chính ý, tu tập đạo phẩm, sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh thọ hữu, tri như chân, bỉ tận tri ngã sở thuyết.”</p>
 <p class="viet">“Thôi! Thôi! Này Ca-chiên! Ông là người trong lâu dài có sở kiến dị biệt, nhẫn thọ dị biệt, sở thích dị biệt, ý dục dị biệt, ý hướng dị biệt, cho nên không thấu triệt ý nghĩa những điều Ta nói.</p>
 <p class="viet">“Này Ca-chiên, đệ tử Ta đầu hôm và cuối đêm thường không nằm ngủ, mà chánh định, chánh ý, tu tập đạo phẩm, biết như thật ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa.’ Những người ấy mới thấu triệt những điều Ta nói.”</p>
-<span class="kinh-cite">MA 209 - T26 0787b01–b06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 209 - T26 0787b01–b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Tì-ma-na-tu phẫn nộ và lời vu báng
@@ -194,7 +194,7 @@ Bị nói là "khó thấu được", Tì-ma-na-tu tự ái, **nổi giận, ghe
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, dị học bệ ma na tu hướng Phật sân khuể, sinh tăng tật, bất khả, dục vu báng Thế Tôn, dục đọa Thế Tôn, như thị vu báng Thế Tôn, như thị đọa Thế Tôn, ngữ viết: “Cù-đàm! Hữu Sa-môn, Phạm chí, bất tri thế tiền tế, bất tri thế hậu tế, bất tri vô cùng sinh tử, nhi ký thuyết đắc cứu cánh trí, sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh thọ hữu, tri như chân. Cù-đàm! Ngã như thị niệm: ‘Vân hà thử Sa-môn, Phạm chí, bất tri thế tiền tế, diệc bất tri thế hậu tế, bất tri vô cùng sinh tử, nhi ký thuyết đắc cứu cánh trí, sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh thọ hữu, tri như chân da?’”</p>
 <p class="viet">Ngay lúc đó dị học Tì-ma-na-tu nổi giận đối với Phật, nổi ghen ghét, không vừa ý, muốn vu báng Thế Tôn, muốn hạ nhục Thế Tôn, và ông vu báng Thế Tôn như vầy, hạ nhục Thế Tôn như vầy:</p>
 <p class="viet">“Cù-đàm, có Sa-môn, Bà-ma-môn, không biết biên tế đời trước, không biết biên tế đời sau, không biết sanh tử vô cùng mà tự cho là chứng đắc Cứu cánh trí, biết như thật rằng ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa.’ Cù-đàm, tôi nghĩ như vầy, ‘Vì sao Sa-môn, Bà-ma-môn này không biết biên tế đời trước, không biết biên tế đời sau, không biết sanh tử vô cùng mà tự cho là chứng đắc Cứu cánh trí, biết như thật ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’?”</p>
-<span class="kinh-cite">MA 209 - T26 0787b06–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 209 - T26 0787b06–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Khuôn chung của ba ảnh dụ "ngọn lửa tự tắt"
@@ -205,7 +205,7 @@ Thế Tôn không nổi giận. Ngài **nhận tiền đề** của Tì-ma-na-tu
 <p class="han">世尊知已，告曰：「迦旃！若有沙門、梵志，不知世前際，不知世後際，不知無窮生死，而記說得究竟智，生已盡，梵行已立，所作已辦，不更受有，知如真者，彼應如是說：『置世前際，置世後際。』迦旃！我如是說：『置世前際，置世後際。』設不憶一生，我弟子比丘來，不諛諂、無欺誑、質直，我教化之，若隨我教化，如是行者，必得知正法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn tri dĩ, cáo viết: “Ca-chiên! Nhược hữu Sa-môn, Phạm chí, bất tri thế tiền tế, bất tri thế hậu tế, bất tri vô cùng sinh tử, nhi ký thuyết đắc cứu cánh trí, sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh thọ hữu, tri như chân giả, bỉ ưng như thị thuyết: ‘Trí thế tiền tế, trí thế hậu tế.’ Ca-chiên! Ngã như thị thuyết: ‘Trí thế tiền tế, trí thế hậu tế.’ Thiết bất ức nhất sinh, ngã đệ tử Tỳ-kheo lai, bất du siểm, vô khi cuống, chất trực, ngã giáo hóa chi, nhược tùy ngã giáo hóa, như thị hành giả, tất đắc tri chính pháp.</p>
 <p class="viet">“Này Ca-chiên, nếu có Sa-môn, Bà-ma-môn nào không biết biên tế đời trước, không biết biên tế đời sau, không biết sanh tử vô cùng mà tự cho là chứng đắc Cứu cánh trí, biết như thật ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’; thì hãy nói với người đó như vầy, ‘Hãy gác qua biên tế đời trước, hãy gác qua biên tế đời sau.’ Này Ca-chiên, Ta cũng nói như vầy, ‘Hãy gác qua biên tế đời trước, hãy gác qua biên tế đời sau, giả sử không nhớ đến một đời.’ Khi đệ tử Tỳ-kheo của Ta đến; đó là nngười không nịnh hót, không lừa gạt, mà thẳng thắng, Ta giáo hóa họ. Nếu cứ theo sự giáo hóa của Ta mà thực hành đúng như vậy, nhất định biết được Chánh pháp.</p>
-<span class="kinh-cite">MA 209 - T26 0787b24–0787c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 209 - T26 0787b24–0787c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 1. Đứa trẻ cởi trói — không nhớ lúc bị trói
@@ -216,7 +216,7 @@ Như một đứa trẻ nhỏ còn yếu, nằm ngửa, bị cha mẹ buộc tay
 <p class="han">迦旃！猶如嬰孩童子，少年柔軟，仰向臥，父母縛彼手足，彼於後轉大，諸根成就，父母解彼手足，彼唯憶解縛時，不憶縛時也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ca-chiên! Do như anh hài đồng tử, thiếu niên nhu nhuyễn, ngưỡng hướng ngọa, phụ mẫu phược bỉ thủ túc, bỉ ư hậu chuyển đại, chư căn thành tựu, phụ mẫu giải bỉ thủ túc, bỉ duy ức giải phược thời, bất ức phược thời dã.</p>
 <p class="viet">“Này Ca-chiên, cũng như một đứa trẻ nhỏ thân còn yếu, nằm ngửa. Cha mẹ nó buộc tay chân nó lại. Đứa bé đó sau lớn lên, các căn thành tựu, cha mẹ lại cởi trói tay chân cho nó ra. Nó chỉ nhớ khi được cởi trói, chớ không nhớ khi bị trói.</p>
-<span class="kinh-cite">MA 209 - T26 0787c03–c06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 209 - T26 0787c03–c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 2. Ngọn đèn hết dầu — tự tắt
@@ -227,7 +227,7 @@ Như ngọn đèn do dầu và tim mà cháy; không ai thêm dầu, không ai t
 <p class="han">迦旃！譬若因油因炷而燃燈也，無人益油，亦不易炷者，前油已盡，後不更益，無所受已，自速滅也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ca-chiên! Thí nhược nhân du nhân chú nhi nhiên đăng dã, vô nhân ích du, diệc bất dị chú giả, tiền du dĩ tận, hậu bất cánh ích, vô sở thọ dĩ, tự tốc diệt dã.</p>
 <p class="viet">“Này Ca-chiên, cũng như do dầu, do tim, mà đốt đèn, không có người thêm dầu, không có người đổi tim, dầu trước đã hết, sau lại không rót thêm thì không thể còn, mà chóng tự tắt vậy.</p>
-<span class="kinh-cite">MA 209 - T26 0787c10–c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 209 - T26 0787c10–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Đống lửa hết củi — tự tắt
@@ -238,7 +238,7 @@ Như mười, hai mươi cho đến sáu mươi đống cây cùng bùng cháy; 
 <p class="han">迦旃！猶如十木聚，二十、三十、四十、五十、六十木聚，以火燒之，洞然俱熾，遂見火焰，後無有人更益草、木、糠、糞掃者，前薪已盡，後不更益，無所受已，自速滅也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ca-chiên! Do như thập mộc tụ, nhị thập, tam thập, tứ thập, ngũ thập, lục thập mộc tụ, dĩ hỏa thiêu chi, động nhiên câu sí, toại kiến hỏa diễm, hậu vô hữu nhân cánh ích thảo, mộc, khang, phẩn tảo giả, tiền tân dĩ tận, hậu bất cánh ích, vô sở thọ dĩ, tự tốc diệt dã.</p>
 <p class="viet">“Này Ca-chiên, cũng như có mười đống cây, hoặc hai mươi, ba mươi, bốn mươi, năm mươi hay sáu mươi đống cây, dùng lửa mà đốt, tất cả đều bùng cháy. Khi ấy ngọn lửa được thấy. Đống lửa ấy nếu không có người thêm cỏ cây, hoặc đổ thêm vỏ trấu vào; củi trước đã hết, cũi sau không được thêm nữa, thì lửa không thể còn mà chóng tự tắt vậy.</p>
-<span class="kinh-cite">MA 209 - T26 0787c15–c19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 209 - T26 0787c15–c19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp ba ảnh dụ
@@ -258,7 +258,7 @@ Ngay khi nghe pháp này, Tì-ma-na-tu **xa lìa trần cấu, pháp nhãn phát
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thuyết thử pháp thời, dị học bệ ma na tu viễn trần ly cấu, chư pháp pháp nhãn sinh. Ư thị, dị học bệ ma na tu kiến pháp đắc pháp, giác bạch tịnh pháp, cánh vô dư tôn, bất phục do tha, đoạn nghi độ hoặc, vô hữu do dự, dĩ trụ quả chứng, ư Thế Tôn pháp đắc vô sở úy, khể thủ Phật túc, bạch viết: “Thế Tôn! Nguyện đắc tùng Phật xuất gia học đạo, thọ cụ túc, đắc Tỳ-kheo, hành phạm hạnh.”</p>
 <p class="viet">Khi thuyết pháp này Dị học Tì-ma-na-tu xa lìa trần cấu, pháp nhãn của các pháp phát sanh. Lúc đó, Dị học Tì-ma-na-tu thấy pháp, chứng pháp, giác ngộ bạch tịnh pháp, không còn thấy ai hơn, lại không do kẻ khác mà độ nghi, đoạn hoặc, không còn do dự, đã an trú quả chứng đối với pháp của Thế Tôn, chứng được vô sở úy, cúi đầu sát chân Phật mà thưa rằng:</p>
 <p class="viet">“Bạch Thế Tôn, con xin được theo Phật xuất gia học đạo, thọ giới cụ túc, được làm Tỳ-kheo, thực hành phạm hạnh.”</p>
-<span class="kinh-cite">MA 209 - T26 0787c23–c29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 209 - T26 0787c23–c29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
 </div></div>
 
 Thế Tôn ấn chứng bằng lời **"Thiện lai Tỳ-kheo"** (<span class="han">善哉！比丘</span> <span class="hanviet-inline">(thiện tai! Tỳ-kheo)</span>); Tì-ma-na-tu xuất gia, thọ cụ túc, biết pháp thấy pháp, cho đến **chứng được quả vị A-la-hán**.
@@ -267,7 +267,7 @@ Thế Tôn ấn chứng bằng lời **"Thiện lai Tỳ-kheo"** (<span class="h
 <p class="han">世尊告曰：「善哉！比丘！行梵行也。」異學從佛得出家學道，即受具足，得比丘，行梵行。尊者鞞摩那修出家學道，受具足已，知法見法，乃至得阿羅訶。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “Thiện tai! Tỳ-kheo! Hành phạm hạnh dã.” Dị học tùng Phật đắc xuất gia học đạo, tức thọ cụ túc, đắc Tỳ-kheo, hành phạm hạnh. Tôn giả bệ ma na tu xuất gia học đạo, thọ cụ túc dĩ, tri pháp kiến pháp, nãi chí đắc a la ha.</p>
 <p class="viet">“Thiện lai Tỳ-kheo, hãy hành phạm hạnh! Dị học được theo Phật xuất gia học đạo, thọ cụ túc giới, được làm Tỳ-kheo, thực hành phạm hạnh. Tôn giả Tì-ma-na-tu xuất gia học đạo, thọ giới cụ túc rồi, biết pháp, thấy pháp, cho đến chứng được quả vị A-la-hán.</p>
-<span class="kinh-cite">MA 209 - T26 0787c29–0788a03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 209 - T26 0787c29–0788a03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -278,7 +278,7 @@ Kinh khép bằng câu quen thuộc của Hán tạng: Phật thuyết như vậ
 <p class="han">佛說如是。尊者鞞摩那修及諸比丘，聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Tôn giả bệ ma na tu cập chư Tỳ-kheo, văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy. Tôn giả Tì-ma-na-tu và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 209 - T26 0788a03–a05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 209 - T26 0788a03–a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma209/vi/tue_sy" target="_blank" rel="noopener">ma209/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -328,7 +328,7 @@ Các bản ngoài kho (Sanskrit, Tây Tạng…) nếu SuttaCentral có liệt k
 ## Nguồn tham khảo
 
 - Hán (Taishō T26, <span class="han">鞞摩那修經</span> <span class="hanviet-inline">(bệ ma na tu kinh)</span>): [suttacentral.net/ma209/lzh/taisho](https://suttacentral.net/ma209/lzh/taisho)
-- Việt — Tuệ Sỹ dịch (Kinh Trung A-hàm): [suttacentral.net/ma209/vi/tue_sy](https://suttacentral.net/ma209/vi/tue_sy)
+- Việt — HT. Thích Tuệ Sỹ dịch (Kinh Trung A-hàm): [suttacentral.net/ma209/vi/tue_sy](https://suttacentral.net/ma209/vi/tue_sy)
 - Bản Pāḷi song tạng — [MN80 - Kinh Vekhanassa](/blog/mn80-kinh-vekhanassa-vekhanasa/) (Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu)
 - Chú Giải Trung Bộ Kinh, bản Việt (*Papañcasūdanī*): [chugiaitrungbokinh.pdf (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài chỉ dẫn **một ý** của Chú giải Pāḷi (dục tối thượng lạc = Niết-bàn) để đối chiếu với bản Pāḷi MN80; Chú giải này thuộc tạng Pāḷi, **chưa đối chiếu** số trang và không áp cho bản Hán.
 - Danh mục kinh tương đương: [suttacentral.net/ma209](https://suttacentral.net/ma209) (API parallels, tra ngày 02/11/2026)

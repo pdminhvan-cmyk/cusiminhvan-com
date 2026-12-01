@@ -13,7 +13,7 @@ faq:
   - { q: "Thập nhị môn luận là gì?", a: "Là bộ luận một quyển, bản Hán ghi Long Thọ tạo, Cưu-ma-la-thập dịch (T1568). Luận dùng mười hai cửa quán để đi vào nghĩa không, cùng Trung luận và Bách luận làm nền cho tông Tam luận." }
   - { q: "Vì sao luận nói chỉ giải thích nghĩa không?", a: "Luận cho rằng nghĩa sâu của Đại thừa là không; thông đạt nghĩa này là thông đạt Đại thừa, đầy đủ sáu ba-la-mật, nên chỉ giải nghĩa không qua mười hai môn." }
   - { q: "Ví dụ cỏ bồ và chiếu muốn nói gì?", a: "Nếu chiếu có là nhờ cỏ bồ thì hai thứ là một thể, không thể gọi là khác; nếu là khác thì không thể nói nhờ cỏ bồ mà có chiếu. Cỏ bồ cũng do nhiều duyên nên không có tự tánh để làm thể cho chiếu." }
-source: "CBETA, T30, no. 1568 (Long Thọ tạo, Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Nhất Chân (phapthihoi.org)"
+source: "CBETA, T30, no. 1568 (Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Nhất Chân (phapthihoi.org)"
 draft: false
 ---
 
@@ -21,7 +21,7 @@ draft: false
 
 ## Bối cảnh
 
-*Thập nhị môn luận* (T1568) là luận một quyển, CBETA ghi Long Thọ tạo, Cưu-ma-la-thập dịch thời Dao Tần. Cùng *Trung luận* và *Bách luận*, đây là một trong ba bộ luận căn bản của tông Tam luận. Phần văn xuôi giải thích do ai viết thì có nhiều ý kiến: Cát Tạng cho là Long Thọ tự giải, có người cho là Thanh Mục, như Wikipedia tiếng Việt tóm lược (<a href="https://vi.wikipedia.org/wiki/Th%E1%BA%ADp_nh%E1%BB%8B_m%C3%B4n_lu%E1%BA%ADn" target="_blank" rel="noopener">Wikipedia tiếng Việt, Thập nhị môn luận</a>). Bài này là bài 1/4 trên trang; bản Việt trích từ bản dịch của HT. Thích Nhất Chân.
+*Thập nhị môn luận* (T1568) là luận một quyển, CBETA ghi Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch thời Dao Tần. Cùng *Trung luận* và *Bách luận*, đây là một trong ba bộ luận căn bản của tông Tam luận. Phần văn xuôi giải thích do ai viết thì có nhiều ý kiến: Cát Tạng cho là Bồ-tát Long Thọ tự giải, có người cho là Thanh Mục, như Wikipedia tiếng Việt tóm lược (<a href="https://vi.wikipedia.org/wiki/Th%E1%BA%ADp_nh%E1%BB%8B_m%C3%B4n_lu%E1%BA%ADn" target="_blank" rel="noopener">Wikipedia tiếng Việt, Thập nhị môn luận</a>). Bài này là bài 1/4 trên trang; bản Việt trích từ bản dịch của HT. Thích Nhất Chân.
 
 Luận không chia phẩm mà chia *môn* (cửa). Mỗi môn mở bằng một bài kệ ngắn rồi biện luận theo lối hỏi đáp. Phần lớn các môn kết lại bằng cùng một chuỗi: pháp hữu vi không, nên pháp vô vi không, nên ngã cũng không.
 
@@ -91,7 +91,7 @@ Ví dụ lửa và củi (<span class="han">可然</span>, vật đốt được
 - [Không tánh](/tra-cuu/khong-tanh/)
 - [Duyên khởi](/tra-cuu/duyen-khoi/)
 - [Vô vi](/tra-cuu/vo-vi/)
-- [Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
+- [Ngài Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
 
 ## Đọc tiếp
 

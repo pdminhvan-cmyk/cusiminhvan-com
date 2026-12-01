@@ -14,7 +14,7 @@ faq:
   - { q: "Bản Việt và bản Hán có khác nhau không?", a: "Có một chỗ. Bản Hán CBETA viết phạm giới thì hại 'không hối'. Bản Việt Tuệ Sỹ trên SuttaCentral viết phạm giới thì tổn hại việc thủ hộ các căn, rồi mới đến thủ hộ giới, không hối hận. Bài ghi nguyên cả hai để người đọc đối chiếu." }
   - { q: "MA47 khác MA42 Kinh Hà Nghĩa thế nào?", a: "Hai kinh cùng chuỗi bắt đầu từ giới. MA42 là A-nan hỏi từng bậc 'để làm gì'; MA47 là Đức Phật nói thẳng hai chiều hại và tu tập, ngắn chỉ 110 chữ." }
   - { q: "MA47 tương đương kinh Pāḷi nào?", a: "SuttaCentral ghi MA47 tương đương đầy đủ với AN10.3, AN11.3, AN10.4, AN11.4, AN5.168, AN5.21, AN5.22, AN5.24, AN6.50, AN7.65, AN8.81 và SA495. Gần nhất về nội dung là AN10.3 (Paṭhamaupanisasutta). Không có kinh Trung Bộ tương đương." }
-source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 47 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN10.3 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 47 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN10.3 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Đức Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, nói với các tỳ-kheo.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Phạm giới thì hại cả chuỗi
 
@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="han">若比丘犯戒，便害不悔、歡悅、喜、止、樂、定、見如實、知如真、厭、無欲、解脫，若無解脫，便害涅槃</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Tỳ-kheo phạm giới, tiện hại bất hối, hoan duyệt, hỷ, chỉ, lạc (nhạc, nhạo), định, kiến (hiện) như thật, tri như chân, yếm, vô dục, giải (giới, giái) thoát, nhược vô giải thoát, tiện hại Niết-bàn</p>
 <p class="viet">“Tỳ-kheo nào phạm giới tất làm tổn hại việc thủ hộ các căn. Thủ hộ giới thì không hối hận, hân hoan, hỷ, an chỉ, lạc, định, tri kiến như thật, yếm ly, vô dục, giải thoát. Nếu không giải thoát thì làm tổn hại Niết-bàn.</p>
-<span class="kinh-cite">MA 47 - T26 0486b25–b27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma47/vi/tue_sy" target="_blank" rel="noopener">ma47/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 47 - T26 0486b25–b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma47/vi/tue_sy" target="_blank" rel="noopener">ma47/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 Ghi chú: bản Hán đi thẳng từ "phạm giới" sang "hại không hối". Bản Việt trên SuttaCentral thêm "thủ hộ các căn" và "thủ hộ giới" ở giữa; bài giữ nguyên cả hai bản như trích ở trên.
@@ -53,7 +53,7 @@ Chiều thuận ngược với chiều nghịch: tỳ-kheo giữ giới thì tu 
 <p class="han">若有解脫，便習涅槃</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu giải (giới, giái) thoát, tiện tập Niết-bàn</p>
 <p class="viet">Nếu đã giải thoát thì liền đắc Niết-bàn.</p>
-<span class="kinh-cite">MA 47 - T26 0486b29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma47/vi/tue_sy" target="_blank" rel="noopener">ma47/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 47 - T26 0486b29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma47/vi/tue_sy" target="_blank" rel="noopener">ma47/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 ## Giải thích
@@ -79,7 +79,7 @@ Chiều thuận ngược với chiều nghịch: tỳ-kheo giữ giới thì tu 
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Thuật ngữ:** [Trì giới](/tra-cuu/tri-gioi/) · [Hỷ giác chi](/tra-cuu/hy-giac-chi/) · [Khinh an giác chi](/tra-cuu/khinh-an-giac-chi/) · [Yếm ly](/tra-cuu/yem-ly/) · [Giải thoát](/tra-cuu/giai-thoat/) · [Niết-bàn](/tra-cuu/niet-ban/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=bối cảnh (tóm), ¶2a=chiều nghịch (trích), ¶2b=chiều thuận (tóm, trích câu chốt), ¶3=kết (tóm) -->
@@ -89,7 +89,7 @@ Chiều thuận ngược với chiều nghịch: tỳ-kheo giữ giới thì tu 
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 10, kinh số 47: [CBETA T0026_010](https://cbetaonline.dila.edu.tw/zh/T0026_010)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma47/vi/tue_sy](https://suttacentral.net/ma47/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma47/vi/tue_sy](https://suttacentral.net/ma47/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma47](https://suttacentral.net/ma47)
 - Pāḷi tương đương: [suttacentral.net/an10.3](https://suttacentral.net/an10.3)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

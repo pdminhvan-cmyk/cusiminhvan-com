@@ -14,7 +14,7 @@ faq:
   - { q: "Năm phần pháp thân trong kinh là gì?", a: "Kinh nêu giới thân, định thân, tuệ thân, giải thoát thân và giải thoát tri kiến thân. Bậc trước có đủ thì bậc sau mới có thể đủ." }
   - { q: "MA49 tương đương kinh Pāḷi nào?", a: "SuttaCentral ghi MA49 tương đương đầy đủ với AN5.21, AN10.3, AN10.4, AN11.3, AN11.4, AN5.168, AN5.22, AN5.24, AN6.50, AN7.65, AN8.81 và SA495. AN5.21 và AN5.22 có cùng mở đầu về sự cung kính. Không có kinh Trung Bộ tương đương." }
   - { q: "MA49 thuộc phẩm nào?", a: "MA49 là kinh thứ tám của phẩm Tập tương ưng (習相應品), quyển 10 Trung A-hàm." }
-source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 49 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN5.21, AN5.22 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 49 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN5.21, AN5.22 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Đức Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, nói với các tỳ-kheo. Kinh dùng hai khuôn câu <span class="han">必無是處</span> <span class="hanviet-inline">(tất vô thị xứ (xử))</span> và <span class="han">必有是處</span> <span class="hanviet-inline">(tất hữu thị xứ (xử))</span>, Tuệ Sỹ dịch là không thể xảy ra và chắc chắn xảy ra.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Không cung kính thì không đủ giới, định
 
@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="han">比丘當行恭敬及善觀，敬重諸梵行人。若比丘不行恭敬、不善觀、不敬重諸梵行已，具威儀法者，必無是處。不具威儀法已，具學法者，必無是處。不具學法已，具戒身者，必無是處。不具戒身已，具定身者，必無是處。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo đương (đáng) hành (hạnh, hàng, hạng) cung kính cập thiện quán (quan), kính trọng (trùng) chư phạm hạnh nhân. Nhược Tỳ-kheo bất hành cung kính, bất thiện quán, bất kính trọng chư phạm hạnh dĩ, cụ uy nghi pháp giả, tất vô thị xứ (xử). Bất cụ uy nghi pháp dĩ, cụ học pháp giả, tất vô thị xứ. Bất cụ học pháp dĩ, cụ giới thân giả, tất vô thị xứ. Bất cụ giới thân dĩ, cụ định thân giả, tất vô thị xứ.</p>
 <p class="viet">Tỳ-kheo nên thực hành hạnh cung kính và khéo quán sát, kính trọng các đồng phạm hạnh. Tỳ-kheo không thực hành hạnh cung kính, không khéo quán sát, không kính trọng các đồng phạm hạnh, mà pháp oai nghi đầy đủ, điều đó không thể xảy ra. Pháp oai nghi không đầy đủ mà học pháp đầy đủ, điều đó không thể xảy ra. Học pháp không đầy đủ mà giới thân đầy đủ, điều đó không thể xảy ra. Giới thân không đầy đủ mà định thân đầy đủ, điều đó không thể xảy ra.</p>
-<span class="kinh-cite">MA 49 - T26 0486c24–c29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma49/vi/tue_sy" target="_blank" rel="noopener">ma49/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 49 - T26 0486c24–c29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma49/vi/tue_sy" target="_blank" rel="noopener">ma49/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 Chuỗi đi tiếp: không đủ định thân thì không đủ tuệ thân, rồi giải thoát thân, giải thoát tri kiến thân, Niết-bàn.
@@ -51,7 +51,7 @@ Chuỗi đi tiếp: không đủ định thân thì không đủ tuệ thân, r�
 <p class="han">若比丘行恭敬及善觀，敬重諸梵行已，具威儀法者，必有是處。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Tỳ-kheo hành (hạnh, hàng, hạng) cung kính cập thiện quán (quan), kính trọng (trùng) chư phạm hạnh dĩ, cụ uy nghi pháp giả, tất hữu thị xứ (xử).</p>
 <p class="viet">Tỳ-kheo thực hành hạnh cung kính và khéo quán sát, kính trọng các đồng phạm hạnh nên pháp oai nghi đầy đủ, điều đó chắc chắn xảy ra.</p>
-<span class="kinh-cite">MA 49 - T26 0487a04–a06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma49/vi/tue_sy" target="_blank" rel="noopener">ma49/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 49 - T26 0487a04–a06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma49/vi/tue_sy" target="_blank" rel="noopener">ma49/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 ## Giải thích
@@ -78,7 +78,7 @@ Chuỗi đi tiếp: không đủ định thân thì không đủ tuệ thân, r�
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Thuật ngữ:** [Tam học](/tra-cuu/tam-hoc/) · [Trì giới](/tra-cuu/tri-gioi/) · [Chánh định](/tra-cuu/chanh-dinh/) · [Giải thoát](/tra-cuu/giai-thoat/) · [Niết-bàn](/tra-cuu/niet-ban/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=bối cảnh (tóm), ¶2=chiều nghịch (trích phần đầu, phần sau tóm), ¶3=chiều thuận (trích câu đầu, phần còn lại tóm), ¶4=kết (tóm) -->
@@ -88,7 +88,7 @@ Chuỗi đi tiếp: không đủ định thân thì không đủ tuệ thân, r�
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 10, kinh số 49: [CBETA T0026_010](https://cbetaonline.dila.edu.tw/zh/T0026_010)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma49/vi/tue_sy](https://suttacentral.net/ma49/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma49/vi/tue_sy](https://suttacentral.net/ma49/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma49](https://suttacentral.net/ma49)
 - Pāḷi tương đương: [suttacentral.net/an5.21](https://suttacentral.net/an5.21) · [suttacentral.net/an5.22](https://suttacentral.net/an5.22)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

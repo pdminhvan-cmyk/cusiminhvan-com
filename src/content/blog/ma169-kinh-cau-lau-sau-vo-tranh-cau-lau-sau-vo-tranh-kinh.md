@@ -9,7 +9,7 @@ tags: ["trung a-hàm", "ma169", "câu lâu sấu vô tránh kinh", "vô tránh",
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma169-hero-v1.webp"
 heroAlt: "Đức Phật ngồi trên tòa cỏ dưới gốc đa lớn bên một thị trấn xứ Câu-lâu, chư Tỳ-kheo ngồi chắp tay nghe pháp — Kinh Câu-lâu-sấu Vô Tránh, Trung A-hàm 169"
-source: "SuttaCentral — MA 169 拘樓瘦無諍經 (Taishō T26, tr. 701b–703c) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 169 拘樓瘦無諍經 (Taishō T26, tr. 701b–703c) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -33,7 +33,7 @@ Kinh không có người hỏi, không có câu chuyện dẫn nhập: Thế Tô
 <p class="viet">Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo rằng:</p>
 <p class="viet">“Nay Ta sẽ nói pháp cho các ngươi nghe. Pháp ấy vi diệu ở phần đầu, vi diệu ở quảng giữa và đoạn cuối cũng vi diệu, có nghĩa, có văn, đầy đủ thanh tịnh, hiển hiện phạm hạnh, gọi là kinh ‘Phân biệt vô tránh.’ Các ngươi hãy lắng nghe và suy nghĩ kỹ.”</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo vâng lời, lắng nghe.</p>
-<span class="kinh-cite">MA 169 - T26 0701b24–b28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0701b24–b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma169-giang-phap-v1.webp" alt="Minh hoạ: Đức Phật ngồi kiết già trên tòa cỏ dưới gốc đa lớn, một tay giơ lên giảng pháp; chư Tỳ-kheo đắp y nâu ngồi thành vòng chắp tay lắng nghe; phía sau là con đường đất và những mái nhà tranh của một thị trấn xứ Câu-lâu, vài người dân ôm bình gốm đi ngang" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -47,7 +47,7 @@ Lời đầu tiên của Đức Phật là một đoạn tổng thuyết gồm *
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngôn: “Mạc cầu dục lạc, cực hạ tiện nghiệp, vi phàm phu hành. Diệc mạc cầu tự thân khổ hạnh, chí khổ phi thánh hành, vô nghĩa tương ưng, ly thử nhị biên, tắc hữu trung đạo, thành nhãn thành trí, tự tại thành định, thú trí, thú giác, thú ư Niết-bàn. Hữu xưng, hữu ky, hữu vô xưng, vô ky nhi vị thuyết pháp. Quyết định ư tề, quyết định tri dĩ, sở hữu nội lạc thường cầu bỉ dã. Mạc tương đạo thuyết, diệc mạc diện tiền xưng dự, tề hạn thuyết, mạc cầu tề hạn, tùy quốc tục pháp, mạc thị mạc phi, thử phân biệt vô tránh kinh sự.</p>
 <p class="viet">Phật dạy:</p>
 <p class="viet">“Đừng nên mong cầu dục lạc, là nghiệp vô cùng hèn hạ, là hành vi của phàm phu. Cũng đừng mong cầu tự thân khổ hành, rất khổ, không phải Thánh hạnh, không tương ưng với nghĩa. Xa lìa hai cực đoan này thì có trung đạo, tác thành con mắt, tác thành trí tự tại, tác thành định, đưa đến trí, đưa đến giác ngộ, đưa đến Niết-bàn. Có tán thán và chỉ trích, có sự không tán thán và không chỉ trích, mà chỉ nói pháp. Quyết định đúng mức và sau khi đã biết quyết định, thường tùy cầu sự lạc nào đã có bên trong. Đừng nói lời ám chỉ, cũng đừng đối mặt khen ngợi; nói vừa phải chứ đừng quá giới hạn; tùy theo phong tục địa phương, đừng nói thị, đừng nói phi. Đó là những vấn đề của kinh ‘Phân biệt vô tránh.’</p>
-<span class="kinh-cite">MA 169 - T26 0701b28–0701c06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0701b28–0701c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma169-bay-de-muc-v1.webp" alt="Sơ đồ bảy đề mục của Kinh Câu-lâu-sấu Vô Tránh MA169 kèm chữ Hán: hai cực đoan, Trung đạo, khen chê và thuyết pháp, phán định đúng mức và cầu lạc bên trong, đừng nói ám chỉ và đừng khen trước mặt, nói vừa phải, tùy phong tục đừng nói thị nói phi" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -77,7 +77,7 @@ Sau tổng thuyết, Đức Phật giải lần lượt từng đề mục (¶6�
 <p class="han">莫求欲樂、極下賤業，為凡夫行，亦莫求自身苦行，至苦非聖行，無義相應者。此何因說？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Mạc cầu dục lạc, cực hạ tiện nghiệp, vi phàm phu hành, diệc mạc cầu tự thân khổ hạnh, chí khổ phi thánh hành, vô nghĩa tương ưng giả. Thử hà nhân thuyết?</p>
 <p class="viet">“‘Đừng nên mong cầu dục lạc, là nghiệp vô cùng hèn hạ, là hành vi của phàm phu. Cũng đừng mong cầu tự thân khổ hạnh, rất khổ, không tương ưng với cứu cánh.’ Vấn đề này được nói lên với nguyên nhân nào?</p>
-<span class="kinh-cite">MA 169 - T26 0701c07–c08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0701c07–c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 Bốn chữ đi kèm suốt kinh là thước đo chung: có khổ (<span class="han">有苦</span> <span class="hanviet-inline">(hữu khổ)</span>), có phiền nhọc (<span class="han">有煩</span> <span class="hanviet-inline">(hữu phiền)</span>), có nóng bức (<span class="han">有熱</span> <span class="hanviet-inline">(hữu nhiệt)</span>), có ưu sầu (<span class="han">有憂慼</span> <span class="hanviet-inline">(hữu ưu thích)</span>); điều gì mang bốn thứ ấy là "tà hạnh" (<span class="han">邪行</span> <span class="hanviet-inline">(tà hành)</span>), điều gì không mang là "chánh hạnh" (<span class="han">正行</span> <span class="hanviet-inline">(chính hạnh)</span>). Bản Pāḷi dùng bốn chữ tương tự (*sadukkha, saupaghāta, saupāyāsa, sapariḷāha*) và gọi là tà đạo / chánh đạo (*micchāpaṭipadā / sammāpaṭipadā*).
@@ -93,7 +93,7 @@ Phần giải rất ngắn: kinh chỉ nói cầu dục lạc là "một cực �
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Mạc cầu dục lạc, cực hạ tiện nghiệp, vi phàm phu hành, thị thuyết nhất biên, diệc mạc cầu tự thân khổ hạnh, chí khổ phi thánh hành, vô nghĩa tương ưng giả, thị thuyết nhị biên. Mạc cầu dục lạc, cực hạ tiện nghiệp, vi phàm phu hành, diệc mạc cầu tự thân khổ hạnh, chí khổ phi thánh hành, vô nghĩa tương ưng giả, nhân thử cố thuyết.</p>
 <p class="viet">Ở đây, ‘Đừng nên mong cầu dục lạc, là nghiệp vô cùng hèn hạ, là hành vi của phàm phu.’ Đây là nói về một một cực đoan. ‘Cũng đừng mong cầu tự thân khổ hạnh, rất khổ, không tương ưng với nghĩa.’ Đây là nói về một cực đoan nữa.</p>
 <p class="viet">Do bởi sự kiện này mà nói ‘Đừng nên mong cầu dục lạc, là nghiệp vô cùng hèn hạ, là hành vi của phàm phu. Cũng đừng mong cầu tự thân khổ hạnh, rất khổ, không tương ưng với nghĩa.’</p>
-<span class="kinh-cite">MA 169 - T26 0701c09–c13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0701c09–c13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 2. Trung đạo là Thánh đạo tám chi
@@ -105,7 +105,7 @@ Con đường giữa, lìa hai cực đoan, có **sáu công năng**: "tác thà
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Ly thử nhị biên, tắc hữu trung đạo, thành nhãn thành trí, tự tại thành định, thú trí, thú giác, thú Niết-bàn giả. Thử hà nhân thuyết? Hữu thánh đạo bát chi, chính kiến nãi chí chính định, thị vị vi bát. Ly thử nhị biên, tắc hữu trung đạo, thành nhãn thành trí, tự tại thành định, thú trí, thú giác, thú Niết-bàn giả, nhân thử cố thuyết.</p>
 <p class="viet">“‘Xa lìa hai cực đoan này thì có trung đạo, tác thành con mắt, tác thành trí tự tại, tác thành định, đưa đến trí, đưa đến giác ngộ, đưa đến Niết-bàn.’ Vấn đề này được nói lên với những nguyên nhân nào? Ở đây, Thánh đạo tám chi, từ chánh kiến cho đến chánh định, gọi là tám.</p>
 <p class="viet">Do bởi sự kiện này mà nói ‘Xa lìa hai cực đoan này thì có trung đạo, tác thành con mắt, tác thành trí tự tại, tác thành định, đưa đến trí, đưa đến giác ngộ, đưa đến Niết-bàn.’</p>
-<span class="kinh-cite">MA 169 - T26 0701c13–c17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0701c13–c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Khen chê con người hay chỉ thuyết pháp
@@ -121,7 +121,7 @@ Cách thứ nhất là **khen chê mà không thuyết pháp**. Mỗi câu đi t
 <p class="han">「自身苦行，至苦非聖行，無義相應，此法有苦、有煩、有熱、有憂慼邪行，彼知此已，則便自譏。所以者何？彼沙門、梵志所可畏苦，剃除鬚髮，著袈裟衣，至信、捨家、無家、學道者，彼沙門、梵志復抱此苦，是故彼一切有苦、有煩、有熱、有憂慼邪行。彼知此已，是故便自譏。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tự thân khổ hạnh, chí khổ phi thánh hành, vô nghĩa tương ưng, thử pháp hữu khổ, hữu phiền, hữu nhiệt, hữu ưu thích tà hành, bỉ tri thử dĩ, tắc tiện tự ky. Sở dĩ giả hà? Bỉ Sa-môn, Phạm chí sở khả úy khổ, thế trừ tu phát, trước ca-sa y, chí tín, xả gia, vô gia, học đạo giả, bỉ Sa-môn, Phạm chí phục bão thử khổ, thị cố bỉ nhất thiết hữu khổ, hữu phiền, hữu nhiệt, hữu ưu thích tà hành. Bỉ tri thử dĩ, thị cố tiện tự ky.</p>
 <p class="viet">“‘Tự thân khổ hành, rất khổ, không tương ưng với nghĩa. Pháp này có khổ, có phiền nhọc, có nóng bức, có ưu sầu, là tà hạnh.’ Vị ấy biết điều đó rồi, tự chỉ trích mình. Vì sao? Vì Sa-môn Bà-la-môn kia sợ hãi sự khổ nên cạo bỏ râu tóc, mặc áo ca-sa, chí tín, từ bỏ gia đình, sống không gia đình, xuất gia học đạo. Nhưng Sa-môn Bà-la-môn này lại ôm cái khổ này nữa, cho nên họ nhất thiết có khổ, có phiền nhọc, có nóng bức, có ưu sầu, tà hạnh. Vị ấy đã biết điều này cho nên tự chỉ trích mình.</p>
-<span class="kinh-cite">MA 169 - T26 0701c17–0702a01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0701c17–0702a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 Bản Việt dịch <span class="han">自譏</span> <span class="hanviet-inline">(tự ky)</span>, <span class="han">自稱</span> <span class="hanviet-inline">(tự xưng)</span> là "tự chỉ trích mình", "tự tán thán". Nhưng ngay tại chữ ấy, Tuệ Sỹ ghi câu Pāḷi tương ứng *iti vadaṃ itth’ eke apasādeti*, "vị ấy chỉ trích **một số người** bằng lời lẽ như vậy" (chú 13); Anālayo cũng hiểu vế nội lạc của bản Hán là nói "những ai không cầu lạc bên trong đều đi sai đường", tức là **chê người khác** (tr. 794). Lời được nói ra — "người đó nhất thiết có khổ…" — cũng là lời phán xét người. Vì vậy chưa chắc bản Hán nói khác bản Pāḷi ở điểm "ai bị khen chê" (**chưa đối chiếu** thêm).
@@ -133,7 +133,7 @@ Bản Việt dịch <span class="han">自譏</span> <span class="hanviet-inline"
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu kết bất tận, thử pháp hữu khổ, hữu phiền, hữu nhiệt, hữu ưu thích tà hành, bỉ tri thử dĩ, tắc tiện tự ky. Sở dĩ giả hà? Nhược hữu kết bất tận giả, bỉ hữu diệc bất tận. Thị cố bỉ nhất thiết hữu phiền, hữu nhiệt, hữu ưu thích tà hành, bỉ tri thử dĩ, thị cố tiện tự ky dã. Hữu kết tận giả, thử pháp vô khổ, vô phiền, vô nhiệt, vô ưu thích chính hạnh, bỉ tri thử dĩ, tắc tiện tự xưng. Sở dĩ giả hà? Nhược hữu kết tận giả, bỉ hữu diệc tận, thị cố bỉ nhất thiết vô khổ, vô phiền, vô nhiệt, vô ưu thích chính hạnh, bỉ tri thử dĩ, thị cố tiện tự xưng dã.</p>
 <p class="viet">“‘Kết sử hữu không được đoạn tận; pháp này có khổ, có phiền nhọc, có nóng bức, có ưu sầu, là tà hạnh.’ Vị ấy biết điều đó rồi, tự chỉ trích mình. Vì sao? Vì nếu với người nào mà kết sử hữu không đoạn tận thì sự hữu kia cũng không bị đoạn tận, cho nên người đó nhất thiết có phiền nhọc, có nóng bức, có ưu sầu, tà hạnh. Vị ấy đã biết điều này cho nên tự chỉ trích mình.</p>
 <p class="viet">“‘Kết sử hữu đã đoạn tận; pháp này không có khổ, không phiền nhọc, không nóng bức, không ưu sầu, chánh hạnh.’ Vị ấy đã biết điều này rồi, tự tán thán. Vì sao? Vì nếu với người nào mà kết sử hữu đoạn tận thì sự hữu kia cũng bị đoạn đận, cho nên người đó nhất thiết không khổ, không phiền nhọc, không nóng bức, không ưu sầu, là chánh hạnh.Vị ấy đã biết điều đó, cho nên tự tán thán.</p>
-<span class="kinh-cite">MA 169 - T26 0702a01–a09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0702a01–a09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 Đề tài thứ tư — **cầu hay không cầu lạc bên trong** — chỉ có ở bản Hán. Theo Anālayo, nhờ đề tài này mà bản Hán bắc cầu sang đề mục kế tiếp, vốn chính là việc cầu lạc bên trong (tr. 794). Lời giải ở đây khá vắn: người không cầu lạc bên trong thì "cũng không cầu bên trong" (<span class="han">彼亦不求內</span> <span class="hanviet-inline">(bỉ diệc bất cầu nội)</span>), người cầu thì "cũng mong cầu bên trong". Đoạn kết gọi tên cả hai cách: "có tán thán, có chỉ trích mà không thuyết pháp" và "không tán thán, không chỉ trích mà thuyết pháp".
@@ -144,7 +144,7 @@ Bản Việt dịch <span class="han">自譏</span> <span class="hanviet-inline"
 <p class="viet">“‘Không mong cầu sự lạc bên trong; pháp ấy có khổ, có phiền nhọc, có nóng bức, có ưu sầu, tà hạnh.’ Vị ấy biết điều này rồi, tự chỉ trích mình. Vì sao? Vì nếu người nào không mong cầu sự lạc bên trong, cũng không cầu bên trong, cho nên người đó nhất thiết có khổ, có phiền nhọc, có nóng bức, có ưu sầu, tà hạnh. Vị ấy biết điều này rồi, tự chỉ trích mình.</p>
 <p class="viet">“‘Mong cầu sự lạc bên trong; pháp này không có khổ, không có phiền nhọc, không có nóng bức, không có ưu sầu, là chánh hạnh.’ Vị ấy biết điều này rồi, tự tán thán. Vì sao? Vì nếu người nào mong cầu sự lạc bên trong, thì cũng mong cầu bên trong. Cho nên người đó không có khổ, không có phiền nhọc, không có nóng bức, không có ưu sầu, là chánh hạnh. Vị ấy biết điều đó cho nên tự tán thán.</p>
 <p class="viet">“Như vậy gọi là ‘Có tán thán, có chỉ trích mà không thuyết pháp. Không tán thán, không chỉ trích mà thuyết pháp.’</p>
-<span class="kinh-cite">MA 169 - T26 0702a09–a19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0702a09–a19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 Cách thứ hai là **không khen chê mà thuyết pháp**. Cũng sáu câu ấy, nhưng "vị ấy biết điều này rồi **liền thuyết pháp**" (<span class="han">則便說法</span> <span class="hanviet-inline">(tắc tiện thuyết pháp)</span>). Vì sao? "Vị ấy **không nói như vầy**" (<span class="han">彼不如是說</span> <span class="hanviet-inline">(bỉ bất như thị thuyết)</span>) — không nói câu quy kết "người nào… thì người ấy nhất thiết…" — mà chỉ nói "**chỉ có pháp** khổ, có phiền nhọc…" (<span class="han">唯有苦法</span> <span class="hanviet-inline">(duy hữu khổ pháp)</span>) hay "chỉ có pháp không khổ…" (<span class="han">唯無苦法</span> <span class="hanviet-inline">(duy vô khổ pháp)</span>): nói về pháp, không nói về người. Ở đề tài dục lạc, bản Việt đóng ngoặc ngay sau "Dục là vô thường, là khổ, là pháp hoại diệt", nên đọc như thể vị ấy không nói rằng dục là vô thường; trong bản Hán, chữ "không nói như vầy" đứng trước nguyên câu lý do giống hệt ở phần khen chê — "dục là vô thường… nên họ thảy đều có khổ…" — nên theo người viết, điều vị ấy không nói là cả câu quy kết ấy. Câu <span class="han">不達此法</span> <span class="hanviet-inline">(bất đạt thử pháp)</span> bản Việt dịch "không thấu đạt pháp này"; ý câu này trong mạch văn **chưa rõ**.
@@ -153,7 +153,7 @@ Cách thứ hai là **không khen chê mà thuyết pháp**. Cũng sáu câu ấ
 <p class="han">「云何不稱不譏而為說法？若欲相應與喜樂俱，極下賤業，為凡夫行，此法有苦、有煩、有熱、有憂慼邪行，彼知此已，則便說法。所以者何？彼不如是說，欲無常、苦、磨滅法，彼知欲無常已，是故彼一切有苦、有煩、有熱、有憂慼邪行，不達此法，唯有苦法，有煩、有熱、有憂慼邪行。彼知此已，是故便說法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà bất xưng bất ky nhi vị thuyết pháp? Nhược dục tương ưng dữ hỷ lạc câu, cực hạ tiện nghiệp, vi phàm phu hành, thử pháp hữu khổ, hữu phiền, hữu nhiệt, hữu ưu thích tà hành, bỉ tri thử dĩ, tắc tiện thuyết pháp. Sở dĩ giả hà? Bỉ bất như thị thuyết, dục vô thường, khổ, ma diệt pháp, bỉ tri dục vô thường dĩ, thị cố bỉ nhất thiết hữu khổ, hữu phiền, hữu nhiệt, hữu ưu thích tà hành, bất đạt thử pháp, duy hữu khổ pháp, hữu phiền, hữu nhiệt, hữu ưu thích tà hành. Bỉ tri thử dĩ, thị cố tiện thuyết pháp.</p>
 <p class="viet">“Thế nào là ‘Không tán thán, không chỉ trích mà thuyết pháp’? ‘Nếu có lạc tương ưng với dục, cùng đi với hỷ, là nghiệp rất hèn hạ, là hành vi của phàm phu, thì pháp ấy có khổ, có phiền nhọc, có nóng bức, có ưu sầu, tà hạnh.’ Vị ấy biết điều này rồi liền thuyết pháp. Vì sao? Vị ấy không nói như vầy, ‘Dục là vô thường, là khổ, là pháp hoại diệt.’ Vị ấy đã biết dục là vô thường cho nên nhất thiết pháp ấy có khổ, có phiền nhọc, có nóng bức, có ưu sầu, tà hạnh. Không thấu đạt pháp này chỉ có pháp khổ, có phiền nhọc, có nóng bức, có ưu sầu, tà hạnh. Vị ấy biết điều đó cho nên thuyết pháp.</p>
-<span class="kinh-cite">MA 169 - T26 0702a19–a26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0702a19–a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 Năm câu còn lại đi đúng khuôn ấy: khổ hạnh, kết sử chưa đoạn, kết sử đã đoạn, không cầu và cầu lạc bên trong — mỗi câu "không nói như vầy" rồi chỉ nói về pháp. Riêng ở câu khổ hạnh, điều "không nói" trong bản Hán chỉ là câu nêu pháp lặp lại (<span class="han">彼不如是說，自身苦行…此法有苦</span> <span class="hanviet-inline">(bỉ bất như thị thuyết, tự thân khổ hạnh… thử pháp hữu khổ)</span>), không có vế quy kết người "họ thảy đều…" như các câu khác. (Ở câu kết sử chưa đoạn, bản Việt đổi chữ "nóng bức, ưu sầu" thành "nghiệt não, buồn rầu"; bản Hán vẫn là <span class="han">有熱、有憂慼</span> <span class="hanviet-inline">(hữu nhiệt, hữu ưu thích)</span>.)
@@ -164,7 +164,7 @@ Năm câu còn lại đi đúng khuôn ấy: khổ hạnh, kết sử chưa đo�
 <p class="viet">“‘Tự thân khổ hạnh, rất khổ, không tương ưng với nghĩa; pháp này có khổ, có phiền nhọc, có nóng bức, có ưu sầu, thuộc về tà hạnh.’ Vị ấy biết điều này rồi, liền nói pháp. Vì sao vậy? Vị ấy không nói như vầy, ‘Tự thân khổ hạnh, rất khổ, không tương ưng với nghĩa; pháp này có khổ, có phiền nhọc, có nóng bức, có ưu sầu, thuộc về tà hạnh.’ Không thấu đạt pháp này, chỉ có pháp khổ, có phiền nhọc, có nóng bức, có ưu sầu, thuộc về tà hạnh. Vị ấy biết điều đó cho nên thuyết pháp.’</p>
 <p class="viet">“‘Kết sử hữu không được đoạn tận; pháp này có khổ, có phiền nhọc, có nóng bức, có ưu sầu, là tà hạnh.’ Vị ấy biết điều này rồi liền thuyết pháp. Vì sao vậy? Vị ấy không nói như vầy, ‘Nếu người nào kết sử hữu không đoạn tận thì sự hữu kia cũng không đoạn tận, cho nên người ấy nhất định phải khổ, có phiền nhọc, có nóng bức, có ưu sầu, thuộc về tà hạnh.’ Không thấu suốt pháp này, chỉ có pháp khổ, có phiền nhọc, có nghiệt não, có buồn rầu, là tà hạnh. Vị ấy đã biết điều đó cho nên thuyết pháp.</p>
 <p class="viet">“‘Kết sử hữu đã đoạn tận; pháp này không có khổ, không phiền nhọc, không nóng bức, không ưu sầu, chánh hạnh.’ Vị ấy đã biết điều này rồi, liền nói pháp. Vì sao? Vị ấy không nói như vầy, ‘Nếu người nào kết sử hữu đã đoạn tận thì sự hữu kia cũng đoạn tận, cho nên người ấy nhất thiết không có khổ, không có phiền nhọc, không có nóng bức, không có ưu sầu, thuộc về chánh hạnh.’ Không thấu đạt pháp này chỉ có pháp không khổ, không có phiền nhọc, không có nóng bức, không có ưu sầu, thuộc về chánh hạnh. Vị ấy biết điều đó cho nên thuyết pháp.</p>
-<span class="kinh-cite">MA 169 - T26 0702a26–0702b13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0702a26–0702b13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thuyết pháp về lạc bên trong - MA 169 ¶19–21</div><div class="kinh-body">
@@ -173,7 +173,7 @@ Năm câu còn lại đi đúng khuôn ấy: khổ hạnh, kết sử chưa đo�
 <p class="viet">“‘Không mong cầu sự lạc bên trong; pháp này có khổ, có phiền nhọc, có nóng bức, có ưu sầu, thuộc về tà hạnh.’ Vị ấy biết điều này rồi liền thuyết pháp. Vì sao vậy? Vị ấy không nói như vầy, ‘Nếu người nào không mong cầu sự lạc bên trong thì cũng không mong cầu bên trong, cho nên người ấy nhất thiết có khổ, có phiền nhọc, có nóng bức, có ưu sầu, thuộc về tà hạnh.’ Không thấu đạt pháp này, chỉ có pháp khổ, có phiền nhọc, có nóng bức, có ưu sầu, thuộc về tà hạnh. Vị ấy biết điều đó cho nên thuyết pháp.</p>
 <p class="viet">“‘Mong cầu sự lạc bên trong; pháp này không có khổ, không có phiền nhọc, không có nóng bức, không có ưu sầu, thuộc về chánh hạnh.’ Vị ấy biết điều này rồi liền thuyết pháp. Vì sao vậy? Vị ấy không nói như vầy, ‘Nếu người nào có mong cầu sự lạc bên trong, thì cũng mong cầu bên trong cho nên người đó nhất thiết không có khổ, không có phiền nhọc, không có nóng bức, không có ưu sầu, thuộc về chánh hạnh.’ Không thấu đạt pháp này, chỉ có pháp không khổ, không có phiền nhọc, không có nóng bức, không có ưu sầu, thuộc về chánh hạnh. Vị ấy biết điều đó cho nên thuyết pháp.</p>
 <p class="viet">“Như vậy là ‘không tán thán, không chỉ trích mà thuyết pháp.’ Vấn đề đó được nói với nguyên nhân như vậy.</p>
-<span class="kinh-cite">MA 169 - T26 0702b14–b26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0702b14–b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma169-khen-che-v1.webp" alt="Sơ đồ sáu câu khen chê và sáu câu thuyết pháp trong MA169: dục lạc, khổ hạnh, kết sử chưa đoạn, kết sử đã đoạn, không cầu nội lạc, cầu nội lạc — bên trái lời khen chê con người, bên phải lời chỉ nói về pháp" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -197,7 +197,7 @@ Năm câu còn lại đi đúng khuôn ấy: khổ hạnh, kết sử chưa đo�
 <p class="viet">“‘Quyết định đúng mức, và sau khi đã biết quyết định, hãy mong cầu sự lạc nào đã có bên trong.’ Vấn đề này được nói lên với nguyên nhân nào?</p>
 <p class="viet">“Có sự lạc không phải sự lạc của bậc Thánh, mà là lạc của phàm phu, là gốc của bệnh, là gốc của ung nhọt, gốc của mũi tên châm chích, có thức ăn, thuộc sanh tử, không đáng tu, không đáng tập, không đáng phát triển. Ta nói điều ấy không đáng tu tập.</p>
 <p class="viet">“Có sự lạc của bậc Thánh, là sự lạc của vô dục, sự lạc của ly dục, sự lạc của tịch tĩnh, là lạc của chánh giác, không có thức ăn, không thuộc sanh tử, nên tu, nên tập, nên phát triển. Ta nói điều ấy nên tu được vậy.</p>
-<span class="kinh-cite">MA 169 - T26 0702b26–0702c04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0702b26–0702c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 Rồi kinh định nghĩa: lạc phàm phu là "hỷ lạc nào do năm công đức của dục mà sanh" (<span class="han">五欲功德</span> <span class="hanviet-inline">(ngũ dục công đức)</span>, tức năm dục; bản Hán không kê từng thứ, bản Pāḷi kê đủ sắc, tiếng, hương, vị, xúc); lạc bậc Thánh là khi Tỳ-kheo "ly dục, ly ác bất thiện pháp, cho đến chứng [Tứ thiền](/tra-cuu/thien-jhana/), thành tựu an trụ". Bản Hán không có tên "uế lạc" (*mīḷhasukha*) mà bản Pāḷi dùng cho dục lạc (Anālayo, tr. 795, chú 183). (Bản Việt "sant tử" là lỗi chép của "sanh tử".)
@@ -208,7 +208,7 @@ Rồi kinh định nghĩa: lạc phàm phu là "hỷ lạc nào do năm công đ
 <p class="viet">“Sao gọi là ‘Có sự lạc không phải là Thánh lạc mà là phàm phu lạc, là gốc của bệnh, là gốc của ung nhọt, gốc của mũi tên châm chích, có thức ăn, thuộc sanh tử, không nên tu, không nên tập, không nên phát triển. Ta nói điều ấy không nên tu tập’? Hỷ lạc nào do năm công đức của dục mà sanh, sự lạc ấy là lạc của phàm phu, không phải là lạc của bậc Thánh, là gốc của bệnh, là gốc của ung nhọt, gốc của mũi tên châm chích, có thức ăn, thuộc sanh tử, không nên tu, không nên tập, không nên phát triển. Ta nói điều ấy không nên tu tập vậy.</p>
 <p class="viet">“Sao gọi là ‘Có sự lạc của bậc Thánh, là lạc của vô dục, là lạc của ly dục, lạc của tịch tĩnh, là lạc của chánh giác, không có thức ăn, không thuộc sanh tử, nên tu nên tập, nên phát triển. Ta nói điều ấy nên tu vậy.’ Ở đây Tỳ-kheo ly dục, ly ác bất thiện pháp, cho đến chứng Tứ thiền, thành tựu an trụ. Sự lạc này là lạc của bậc Thánh, sự lạc của vô dục, là lạc của ly dục, lạc của tịch tĩnh, là lạc của chánh giác, không có thức ăn, không thuộc sant tử, nên tu nên tập, nên phát triển. Ta nói điều ấy nên tu vậy.</p>
 <p class="viet">“‘Quyết định đúng mức, sau khi đã biết quyết định hãy mong cầu sự lạc nào đã có bên trong.’ Vấn đề này được nói lên với nguyên nhân như vậy.</p>
-<span class="kinh-cite">MA 169 - T26 0702c04–c17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0702c04–c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 5. Lời ám chỉ và lời khen trước mặt
@@ -223,7 +223,7 @@ Vế "đừng đối mặt khen ngợi" (<span class="han">面前稱譽</span> <
 <p class="viet">“‘Không nên nói lời ám chỉ, cũng không nên đối mặt tán thán’, vấn đề này được nói lên với nguyên nhân nào?</p>
 <p class="viet">“Có lời nói ám chỉ mà không chân thật, hư dối, không tương ưng với nghĩa. Cũng có lời nói ám chỉ mà chân thật, không hư vọng, tương ưng với nghĩa. Trong này nếu lời nói ám chỉ nào mà không chân thật, hư vọng, không tương ưng với nghĩa, nhất định không nói những lời như vậy. Trong này nếu có lời nói ám chỉ nào mà chân thật, không hư vọng, không tương ưng với cứu cánh, cũng hãy học đừng nói như vậy. Ở đây nếu có lời nói ám chỉ nào mà chân thật, không hư vọng, tương ưng với nghĩa thì hãy nên biết thời, chánh trí, chánh niệm để cho thành tựu lời nói ấy.</p>
 <p class="viet">“Như vậy, ‘Đừng nói lời ám chỉ, cũng đừng đối mặt khen ngợi’, vấn đề này được nói lên với nguyên nhân như vậy.</p>
-<span class="kinh-cite">MA 169 - T26 0702c17–c26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0702c17–c26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 6. Nói vừa phải, đừng quá giới hạn
@@ -236,7 +236,7 @@ Vế "đừng đối mặt khen ngợi" (<span class="han">面前稱譽</span> <
 <p class="viet">“‘Nói vừa phải, chứ đừng quá giới hạn’, vấn đề này được nói lên với nguyên nhân nào?</p>
 <p class="viet">“Nói quá giới hạn thì thân phiền nhọc, niệm hay quên, tâm mệt mỏi, tiếng bị hư mà hướng đến trí thì không được tự tại. Nói vừa phải thì thân không phiền nhọc, niệm không ưa quên, tâm không mệt mỏi, tiếng nói không bị hư, hướng đến trí thì được tự tại.</p>
 <p class="viet">“‘Nói vừa phải, đừng nói quá giới hạn’, vấn đề này được nói lên với nguyên nhân như vậy.</p>
-<span class="kinh-cite">MA 169 - T26 0702c26–0703a02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0702c26–0703a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 7. Tùy phong tục địa phương, không thị không phi
@@ -249,7 +249,7 @@ Ví dụ là một món đồ đựng: cùng một vật, ở mỗi nơi ngườ
 <p class="viet">“‘Tùy theo phong tục địa phương, đừng nói thị, đừng nói phi’, vấn đề này được nói lên với nguyên nhân nào? Thế nào là thị và phi tùy theo phong tục địa phương? Ở địa phương này, ở nhân gian này, sự kiện này hoặc được nói là ‘cái chậu’, hoặc nói là ‘cái khay’, hoặc nói là ‘cái ô’, hoặc nói là ‘cái chén’, hoặc nói là ‘đồ đạc’; hay nói là cái khay, hay nói là cái ô, hay nói là cái chén, hay nói là đồ đạc; mỗi nơi tùy theo khả năng mà nói một mực rằng, ‘Đây là sự thực, ngoài ra là láo cả.’ Như vậy, đó là tùy theo phong tục địa phương mà nói thị hay phi vậy.</p>
 <p class="viet">“Sao gọi là ‘Tùy phong tục địa phương, không thị không phi’? Ở địa phương này, ở nhân gian này, sự kiện này hoặc được nói là ‘cái chậu’, hoặc nói là ‘cái khay’, hoặc nói là ‘cái ô’, hoặc nói là ‘cái chén’, hoặc nói là ‘đồ đạc’, và ở địa phương kia, nhân gian kia, sự kiện kia, hoặc nói là ‘cái chậu’, hoặc nói là ‘cái khay’, hoặc nói là ‘cái ô’, hoặc nói là ‘cái chén’, hoặc nói là ‘đồ đạc.’ Với sự việc này hay sự việc kia, không tùy khả năng, không nói với một mực rằng ‘Đây là sự thật, ngoài ra đều láo cả’, như vậy là tùy phong tục địa phương không nói thị không nói phi.</p>
 <p class="viet">“‘Tùy phong tục địa phương, đừng nói thị, đừng nói phi’, vấn đề này được nói lên với nguyên nhân như vậy.</p>
-<span class="kinh-cite">MA 169 - T26 0703a02–a15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0703a02–a15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/mn139-cai-bat-v1.webp" alt="Minh hoạ (dùng chung với bài MN139): ở ngã tư một làng Ấn Độ xưa, mấy người từ các xứ khác nhau đứng quanh chiếc bàn có một cái bát đất, mỗi người chỉ tay gọi nó một tên; bên lề đường một vị Tỷ-kheo ôm bình bát đứng lặng lẽ lắng nghe" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -279,7 +279,7 @@ Giải xong bảy đề mục, Đức Phật nêu cặp "pháp hữu tránh và 
 <p class="han">「有諍法、無諍法。云何有諍法？云何無諍法？若欲相應與喜樂俱，極下賤業，為凡夫行，此法有諍。以何等故此法有諍？此法有苦、有煩、有熱、有憂慼邪行，是故此法則有諍也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Hữu tránh pháp, vô tránh pháp. Vân hà hữu tránh pháp? Vân hà vô tránh pháp? Nhược dục tương ưng dữ hỷ lạc câu, cực hạ tiện nghiệp, vi phàm phu hành, thử pháp hữu tránh. Dĩ hà đẳng cố thử pháp hữu tránh? Thử pháp hữu khổ, hữu phiền, hữu nhiệt, hữu ưu thích tà hành, thị cố thử pháp tắc hữu tránh dã.</p>
 <p class="viet">“‘Pháp hữu tránh và pháp vô tránh.’ Sao gọi là pháp hữu tránh? Nếu có lạc gì tương ưng với dục, cùng đi với hỷ, là nghiệp rất hèn hạ, là hành vi phàm phu, pháp này là hữu tránh. Vì những sự kiện gì mà pháp này là hữu tránh? Vì pháp này có khổ, có phiền nhọc, có nóng bức, có ưu sầu, thuộc về tà hạnh, cho nên nói pháp này là hữu tránh.</p>
-<span class="kinh-cite">MA 169 - T26 0703a15–a19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0703a15–a19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma169-16-phap-v1.webp" alt="Sơ đồ mười sáu pháp trong MA169: chín pháp hữu tránh bên trái và bảy pháp vô tránh bên phải, xếp theo bảy nhóm: dục lạc và khổ hạnh với Trung đạo, kết sử hữu, lạc bên trong, hai loại lạc, lời ám chỉ, cách nói, phong tục" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -297,7 +297,7 @@ Pháp 1 (lạc tương ưng với dục, cùng đi với hỷ — hữu tránh) 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược tự thân khổ hạnh, chí khổ phi thánh hành, vô nghĩa tương ưng, thử pháp hữu tránh. Dĩ hà đẳng cố thử pháp hữu tránh? Thử pháp hữu khổ, hữu phiền, hữu nhiệt, hữu ưu thích tà hành, thị cố thử pháp tắc hữu tránh dã. Ly thử nhị biên, tắc hữu trung đạo, thành nhãn thành trí, tự tại thành định, thú trí, thú giác, thú ư Niết-bàn, thử pháp vô tránh. Dĩ hà đẳng cố thử pháp vô tránh? Thử pháp vô khổ, vô phiền, vô nhiệt, vô ưu thích chính hạnh, thị cố thử pháp tắc vô tránh dã.</p>
 <p class="viet">Nếu tự thân khổ hạnh, rất khổ, không phải chánh hạnh, không tương ưng với nghĩa, thì pháp này là hữu tránh. Vì pháp này có khổ, có phiền nhọc, có nóng bức, có ưu sầu, thuộc về tà hạnh, cho nên nói pháp này là hữu tránh.</p>
 <p class="viet">“Xa lìa hai cực đoan ấy, có trung đạo, tác thành con mắt, tác thành trí tự tại, thành định, đưa đến trí tuệ, đưa đến giác ngộ và Niết-bàn, pháp này là vô tránh. Vì những sự kiện nào mà pháp này là vô tránh? Vì pháp này không khổ, không phiền nhọc, không nóng bức, không ưu sầu, thuộc về chánh hạnh, cho nên nói pháp này là vô tránh.</p>
-<span class="kinh-cite">MA 169 - T26 0703a19–a26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0703a19–a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 4–5. Kết sử hữu chưa đoạn và đã diệt tận
@@ -309,7 +309,7 @@ Kết sử hữu chưa đoạn tận — hữu tránh; kết sử hữu diệt t
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Hữu kết bất tận, thử pháp hữu tránh. Dĩ hà đẳng cố thử pháp hữu tránh? Thử pháp hữu khổ, hữu phiền, hữu nhiệt, hữu ưu thích tà hành, thị cố thử pháp tắc hữu tránh dã. Hữu kết diệt tận, thử pháp vô tránh. Dĩ hà đẳng cố thử pháp vô tránh? Thử pháp vô khổ, vô phiền, vô nhiệt, vô ưu thích chính hạnh, thị cố thử pháp tắc vô tránh dã.</p>
 <p class="viet">“Kết sử hữu mà không đoạn tận, pháp này là hữu tránh. Vì những sự kiện nào mà nói pháp này là hữu tránh? Vì pháp này có khổ, có phiền nhọc, có nóng bức, có ưu sầu, thuộc về tà hạnh, cho nên nói pháp này là hữu tránh.</p>
 <p class="viet">“Kết sử hữu diệt tận, pháp này là vô tránh. Vì những sự kiện nào mà nói pháp này là vô tránh? Vì pháp này không khổ, không phiền nhọc, không nóng bức, không ưu sầu, thuộc chánh hạnh, cho nên nói pháp này không tranh chấp, không mong cầu nội lạc.</p>
-<span class="kinh-cite">MA 169 - T26 0703a26–0703b02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0703a26–0703b02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 6–7. Không cầu và cầu lạc bên trong
@@ -321,7 +321,7 @@ Không cầu nội lạc — hữu tránh; mong cầu nội lạc — vô tránh
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Bất cầu nội lạc, thử pháp hữu tránh. Dĩ hà đẳng cố thử pháp hữu tránh? Thử pháp hữu khổ, hữu phiền, hữu nhiệt, hữu ưu thích tà hành, thị cố thử pháp tắc hữu tránh dã. Cầu ư nội lạc, thử pháp vô tránh. Dĩ hà đẳng cố thử pháp vô tránh? Thử pháp vô khổ, vô phiền, vô nhiệt, vô ưu thích chính hạnh, thị cố thử pháp tắc vô tránh dã.</p>
 <p class="viet">“Không cầu nội lạc, pháp ấy là hữu tránh. Vì những sự kiện nào mà gọi pháp ấy là hữu tránh? Vì pháp này có khổ, có phiền nhọc, có nóng bức, có ưu sầu, thuộc về tà hạnh, nên nói pháp này là hữu tránh.</p>
 <p class="viet">“Mong cầu ở nội lạc, pháp này là vô tránh. Vì những sự kiện nào mà nói pháp này là vô tránh? Vì pháp này không khổ, không phiền nhọc, không nóng bức, không ưu sầu, thuộc về chánh hạnh, cho nên nói pháp này là vô tránh.</p>
-<span class="kinh-cite">MA 169 - T26 0703b02–b06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0703b02–b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 8–9. Lạc phàm phu và lạc bậc Thánh
@@ -333,7 +333,7 @@ Lạc phàm phu — gốc của bệnh, ung nhọt, mũi tên, có thức ăn, t
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Ư trung nhược hữu lạc, phi thánh lạc thị phàm phu lạc, bệnh bản, ung bản, tiễn thích chi bản, hữu thực hữu sinh tử, bất khả tu, bất khả tập, bất khả quảng bố, ngã thuyết ư bỉ tắc bất khả tu, thử pháp hữu tránh. Dĩ hà đẳng cố thử pháp hữu tránh? Thử pháp hữu khổ, hữu phiền, hữu nhiệt, hữu ưu thích tà hành, thị cố thử pháp tắc hữu tránh dã. Ư trung nhược hữu lạc, thị thánh lạc, vô dục lạc, ly lạc, tức lạc, chính giác chi lạc, vô thực vô sinh tử, khả tu, khả tập, khả quảng bố, ngã thuyết ư bỉ tắc khả tu dã, thử pháp vô tránh. Dĩ hà đẳng cố thử pháp vô tránh? Thử pháp vô khổ, vô phiền, vô nhiệt, vô ưu thích chính hạnh, thị cố thử pháp tắc vô tránh dã.</p>
 <p class="viet">“Trong đó, nếu có sự lạc nào không phải là Thánh lạc mà là phàm phu lạc, là gốc của bệnh, gốc của ung nhọt, gốc của mũi tên châm chích, có thức ăn, thuộc sanh tử, không nên tu, không nên tập, không nên phát triển. Ta nói pháp ấy không nên tu. Pháp này là hữu tránh. Vì những sự kiện nào mà nói pháp này là hữu tránh? Vì pháp này có khổ, có phiền nhọc, có nóng bức, có ưu sầu, thuộc về tà hạnh, cho nên nói pháp này là hữu tránh.</p>
 <p class="viet">“Trong đó nếu có sự lạc nào là lạc của bậc Thánh, sự lạc nào của vô dục, lạc do ly dục, lạc của tịch tịnh, của chánh giác, không thức ăn, không thuộc sanh tử, nên tu nên tập, nên phát triển. Ta nói pháp ấy nên tu, pháp này là pháp vô tránh. Vì những sự kiện nào mà nói pháp này là vô tránh? Vì pháp này không khổ, không có phiền nhọc, không có nóng bức, không có ưu sầu, thuộc về chánh hạnh, cho nên nói pháp này là vô tránh.</p>
-<span class="kinh-cite">MA 169 - T26 0703b06–b16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0703b06–b16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 10–12. Ba loại lời ám chỉ
@@ -345,7 +345,7 @@ Lời ám chỉ không chân thật, hư vọng, vô nghĩa — hữu tránh; ch
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Ư trung nhược hữu đạo thuyết bất chân thật, hư vọng, vô nghĩa tương ưng, thử pháp hữu tránh. Dĩ hà đẳng cố thử pháp hữu tránh? Thử pháp hữu khổ, hữu phiền, hữu nhiệt, hữu ưu thích tà hành, thị cố thử pháp tắc hữu tránh dã. Ư trung nhược hữu đạo thuyết chân thật, bất hư vọng, vô nghĩa tương ưng, thử pháp hữu tránh. Dĩ hà đẳng cố thử pháp hữu tránh? Thử pháp hữu khổ, hữu phiền, hữu nhiệt, hữu ưu thích tà hành, thị cố thử pháp tắc hữu tránh dã. Ư trung nhược hữu đạo thuyết chân thật, bất hư vọng, dữ nghĩa tương ưng, thử pháp vô tránh. Dĩ hà đẳng cố thử pháp vô tránh? Thử pháp vô khổ, vô phiền, vô nhiệt, vô ưu thích chính hạnh, thị cố thử pháp tắc vô tránh dã.</p>
 <p class="viet">“Trong đó nếu có lời nói ám chỉ mà không chân thật, dối láo, không tương ưng với cứu cánh, pháp này là hữu tránh. Vì những sự kiện nào mà nói pháp này là hữu tránh? Vì pháp này có khổ, có phiền nhọc, có nóng bức, có ưu sầu, thuộc về tà hạnh, cho nên nói pháp này là hữu tránh.</p>
 <p class="viet">“Trong đó, nếu có lời nói ám chỉ mà chân thật, không dối láo, tương ưng với cứu cánh, pháp ấy là vô tránh. Vì sự kiện nào mà nói pháp ấy là vô tránh? Vì pháp này không khổ, không có phiền nhọc, không có nóng bức, không có ưu sầu, thuộc về chánh hạnh, cho nên nói pháp này là vô tránh.</p>
-<span class="kinh-cite">MA 169 - T26 0703b16–b25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0703b16–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 13–14. Không nói vừa phải và nói vừa phải
@@ -357,7 +357,7 @@ Không nói vừa phải — hữu tránh; nói vừa phải — vô tránh. (�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vô tề hạn thuyết giả, thử pháp hữu tránh. Dĩ hà đẳng cố thử pháp hữu tránh? Thử pháp hữu khổ, hữu phiền, hữu nhiệt, hữu ưu thích tà hành, thị cố thử pháp tắc hữu tránh dã. Tề hạn thuyết giả, thử pháp vô tránh. Dĩ hà đẳng cố thử pháp vô tránh? Thử pháp vô khổ, vô phiền, vô nhiệt, vô ưu thích chính hạnh, thị cố thử pháp tắc vô tránh dã.</p>
 <p class="viet">“Không nói vừa phải; pháp này là hữu tránh. Vì những sự kiện nào mà nói pháp này là hữu tránh? Vì pháp này có khổ, có phiền nhọc, có nóng bức, có ưu sầu, thuộc về tà hạnh, cho nên nói pháp này là tranh chấp.</p>
 <p class="viet">“Nói vừa phải, pháp này là vô tránh. Vì những sự kiện nào mà nói pháp này là vô tránh? Vì pháp này không khổ, không có phiền nhọc, không có nóng bức, không có ưu sầu, thuộc về chánh hạnh, cho nên nói pháp này là vô tránh.</p>
-<span class="kinh-cite">MA 169 - T26 0703b25–0703c01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0703b25–0703c01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 15–16. Thị phi và không thị không phi
@@ -369,7 +369,7 @@ Theo phong tục địa phương mà nói thị, nói phi — hữu tránh; tùy
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tùy quốc tục pháp, thị cập phi, thử pháp hữu tránh. Dĩ hà đẳng cố thử pháp hữu tránh? Thử pháp hữu khổ, hữu phiền, hữu nhiệt, hữu ưu thích tà hành, thị cố thử pháp tắc hữu tránh dã. Tùy quốc tục pháp, bất thị bất phi, thử pháp vô tránh. Dĩ hà đẳng cố thử pháp vô tránh? Thử pháp vô khổ, vô phiền, vô nhiệt, vô ưu thích chính hạnh, thị cố thử pháp tắc vô tránh dã.</p>
 <p class="viet">“Thị và phi theo phong tục địa phương, pháp này là hữu tránh. Vì những sự kiện nào mà nói pháp này là hữu tránh? Vì pháp này có khổ, có phiền nhọc, có nóng bức, có ưu sầu, thuộc về tà hạnh, cho nên pháp này có tranh chấp.</p>
 <p class="viet">“Tùy phong tục địa phương, không nói thị không nói phi, pháp này là vô tránh. Vì những sự kiện nào mà nói pháp này là vô tránh? Vì pháp này không khổ, không có phiền nhọc, không có nóng bức, không có ưu sầu, thuộc về chánh hạnh, cho nên nói pháp này là vô tránh.</p>
-<span class="kinh-cite">MA 169 - T26 0703c01–c06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0703c01–c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp 16 pháp
@@ -405,7 +405,7 @@ Sau đó bản Hán có thêm một bài kệ bốn câu mà bản Pāḷi khôn
 <p class="viet">“Đó gọi là tránh pháp. Các ngươi nên biết pháp tránh và pháp vô tránh. Đã biết pháp tránh và pháp vô tránh thì nên xả bỏ pháp tránh, tu tập pháp vô tránh. Các ngươi cần phải học như vậy.</p>
 <p class="viet">“Như vậy thiện nam tử Tu-bồ-đề do đạo vô tránh mà về sau biết được pháp như pháp.”</p>
 <p class="viet">Biết pháp Như chơn thật<br>Tu-bồ-đề thuyết kệ<br>Thực hành chơn không này<br>Bỏ đây, trụ tịch tịnh.</p>
-<span class="kinh-cite">MA 169 - T26 0703c06–c11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0703c06–c11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -416,7 +416,7 @@ Kinh khép lại bằng công thức quen thuộc của Trung A-hàm: Phật thu
 <p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy, các Tỳ-kheo nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 169 - T26 0703c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 169 - T26 0703c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma169/vi/tue_sy" target="_blank" rel="noopener">ma169/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -427,7 +427,7 @@ Kinh khép lại bằng công thức quen thuộc của Trung A-hàm: Phật thu
 
 **3. Ba câu hỏi trước khi nói.** Đề mục 5 cho một bảng soát gọn: lời này có chân thật không? có tương ưng với nghĩa không? đã đúng thời chưa? Lời chân thật mà vô nghĩa cũng phải "học đừng nói". Bản Hán thêm hai chữ cho trường hợp đáng nói: "chánh trí, chánh niệm". Còn lời dặn "đừng đối mặt khen ngợi" thì kinh không giải; người viết hiểu nó cùng tinh thần với đề mục 3 — khen một người ngay trước mặt cũng là một cách đem người ra làm chủ đề — nhưng đó chỉ là cách hiểu, kinh không nói.
 
-**4. Nói vừa phải cũng là giữ niệm.** Trong năm cái hại của lời nói quá giới hạn, bản Hán có "niệm hay quên" — cái hại cho chính người nói, không chỉ cho người nghe. Tuệ Sỹ chú thêm phía người nghe: nói nhanh quá thì "người nghe không kịp hiểu".
+**4. Nói vừa phải cũng là giữ niệm.** Trong năm cái hại của lời nói quá giới hạn, bản Hán có "niệm hay quên" — cái hại cho chính người nói, không chỉ cho người nghe. HT. Thích Tuệ Sỹ chú thêm phía người nghe: nói nhanh quá thì "người nghe không kịp hiểu".
 
 **5. Năm cái tên của một món đồ.** Câu người chấp nói ra — "Đây là sự thực, ngoài ra là láo cả" — ứng với công thức *idameva saccaṁ, moghamaññaṁ* mà chính MN139 dùng ở đoạn tương ứng về tên gọi địa phương; kinh Pāḷi cũng dùng công thức ấy để tả người chấp kiến, chẳng hạn trong [Đại Kinh Nghiệp Phân Biệt (MN136)](/blog/mn136-dai-kinh-nghiep-phan-biet/). Từ chuyện cái chén đến chuyện quan điểm, cơ chế giống nhau: lấy cái quen của mình làm chân lý duy nhất. Người "không thị không phi" vẫn biết đó là cái chén, chỉ không biến tên gọi thành chỗ đứng để cãi.
 
@@ -477,7 +477,7 @@ Tóm lại, khung giáo lý trùng khớp: hai cực đoan và Trung đạo, khe
 
 - Hán — Trung A-hàm 169, <span class="han">拘樓瘦無諍經</span> <span class="hanviet-inline">(Câu-lâu-sấu Vô Tránh kinh)</span>, Taishō T26, tr. 701b–703c (CBETA): [ma169/lzh/taisho — SuttaCentral](https://suttacentral.net/ma169/lzh/taisho)
 - Việt — HT. Tuệ Sỹ dịch: [ma169/vi/tue_sy — SuttaCentral](https://suttacentral.net/ma169/vi/tue_sy)
-- Tuệ Sỹ (dịch, chú), *Kinh Trung A-hàm*, tập III, "169. Kinh Câu-lâu-sấu Vô Tránh", tr. ~465–474, cước chú 1–21 (bản có cước chú).
+- HT. Thích Tuệ Sỹ (dịch, chú), *Kinh Trung A-hàm*, tập III, "169. Kinh Câu-lâu-sấu Vô Tránh", tr. ~465–474, cước chú 1–21 (bản có cước chú).
 - Danh mục kinh tương đương: [MA 169 — SuttaCentral](https://suttacentral.net/ma169) (API parallels, tra ngày 21/10/2026).
 - Bản Pāḷi tương đương — MN 139 *Araṇavibhaṅga Sutta*: [mn139 Pāḷi — SuttaCentral](https://suttacentral.net/mn139/pli/ms) · bản Việt HT. Thích Minh Châu: [mn139/vi/minh_chau — SuttaCentral](https://suttacentral.net/mn139/vi/minh_chau) · bài trên site: [MN139 - Kinh Vô Tránh Phân Biệt](/blog/mn139-kinh-vo-tranh-phan-biet-aranavibhanga/)
 - Anālayo, *A Comparative Study of the Majjhima-nikāya*, vol. 2, tr. 793–797, chú 173–190 (Dharma Drum, 2011) — thứ cấp; các ý về mảnh Sanskrit, bản Tây Tạng và *Vyākhyāyukti* đều dẫn qua sách này, **chưa đối chiếu** bản gốc.

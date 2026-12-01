@@ -48,7 +48,7 @@ Thế Tôn hỏi Uttara: Bà-la-môn Pārāsariya có dạy đệ tử về căn
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn152/pli/ms" target="_blank" rel="noopener">mn152:3.1–3.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn152/vi/minh_chau" target="_blank" rel="noopener">mn152/vi/minh_chau</a>)</span>
 </div></div>
 
-Tôn giả Ānanda thỉnh Thế Tôn thuyết, "các vị Tỷ-kheo sẽ thọ trì" (SC11). Thế Tôn dặn "hãy nghe và suy nghiệm kỹ" (SC12), Ānanda vâng đáp (SC13–14), rồi Ngài giảng. Toàn bộ phần sau được trình bày qua **ba hạng người**: bậc Thánh tu căn viên mãn, vị hữu học còn trên đường, và bậc Thánh làm chủ tưởng.
+Tôn giả Ānanda thỉnh Thế Tôn thuyết, "các vị Tỷ-kheo sẽ thọ trì" (SC11). Thế Tôn dặn "hãy nghe và suy nghiệm kỹ" (SC12), Tôn giả Ānanda vâng đáp (SC13–14), rồi Ngài giảng. Toàn bộ phần sau được trình bày qua **ba hạng người**: bậc Thánh tu căn viên mãn, vị hữu học còn trên đường, và bậc Thánh làm chủ tưởng.
 
 ## Khuôn chung của sáu căn
 

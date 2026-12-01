@@ -1,6 +1,6 @@
 ---
 title: "Hương người đức hạnh bay ngược gió (Pháp Cú 54-55)"
-description: "Pháp Cú 54–55: A-nan hỏi có hương nào bay ngược gió; hương hoa chỉ xuôi gió, hương giới đức của người lành tỏa khắp mọi phương, là hương tối thượng."
+description: "Pháp Cú 54–55: Tôn giả A-nan hỏi có hương nào bay ngược gió; hương hoa chỉ xuôi gió, hương giới đức của người lành tỏa khắp mọi phương, là hương tối thượng."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"
@@ -35,7 +35,7 @@ Thứ hương ấy không mọc trên cây. Ở bất cứ làng mạc hay phố
     <p class="viet">Hương các loại hoa thơm<br/>Không ngược bay chiều gió<br/>Nhưng hương người đức hạnh<br/>Ngược gió khắp tung bay<br/>Chỉ có bậc chân nhân<br/>Tỏa khắp mọi phương trời.<br/><br/>Hoa chiên đàn, già la,<br/>Hoa sen, hoa vũ quý,<br/>Giữa những hương hoa ấy,<br/>Giới hương là vô thượng.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp44-59/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp44-59/pli/ms</a> (duyên khởi <span class="pali">Ānandattherapañhavatthu</span>) ·
-      Việt: bản dịch Hòa thượng <a href="/tra-cuu/thich-minh-chau/">Thích Minh Châu</a> ·
+      Việt: bản dịch Hòa thượng <a href="/tra-cuu/thich-minh-chau/">HT. Thích Minh Châu</a> ·
       Hán: Pháp Cú kinh 法句經, phẩm Hoa Hương 華香品 (T04 no210, T 0563b09).
     </span>
   </div>

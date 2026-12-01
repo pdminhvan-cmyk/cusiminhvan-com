@@ -13,7 +13,7 @@ faq:
   - { q: "Bản Hán nói về hai đế như thế nào?", a: "Bản Phạn tụng 9.2 nói hai đế là saṃvṛti (thế tục) và paramārtha (thắng nghĩa), và chân lý không phải đối tượng của trí phân biệt. Bản Hán diễn thành hai pháp chân như và thế gian, không giữ vế sau." }
   - { q: "Vì sao nói tâm không tự thấy tâm?", a: "Vì như lưỡi kiếm dù bén cũng không tự chặt mình. Trong bản Phạn đây là lời dẫn kinh để phê phán chủ trương tâm tự chứng; bản Hán thêm ví dụ ngọn đèn phá tối mà không nói là tự chiếu." }
   - { q: "Lời nguyện cuối của Bồ-đề hành kinh là gì?", a: "Nguyện trụ như Văn-thù, hoặc trong hư không hoặc trong thế gian, để phá khổ thế gian; khổ của thế gian ta nhận hết, điều lành của thế gian thì mong chúng sinh được niềm vui của Bồ-tát. Bản Phạn tụng 10.55 là câu nổi tiếng: còn hư không, còn chúng sinh thì ta còn ở lại." }
-source: "CBETA, T32, no. 1662 (Thiên Tức Tai dịch) - bản dịch của site; tụng Phạn GRETIL; bản Việt Thích Trí Siêu (thichtrisieu.org)"
+source: "CBETA, T32, no. 1662 (Thiên Tức Tai dịch) - bản dịch của site; tụng Phạn GRETIL; bản Việt HT. Trí Siêu (thichtrisieu.org)"
 draft: false
 ---
 
@@ -21,7 +21,7 @@ draft: false
 
 ## Bối cảnh
 
-Quyển 4 của *Bồ-đề hành kinh* gồm phẩm Bát-nhã (thứ bảy) và phẩm Hồi hướng (thứ tám) (<a href="https://cbetaonline.dila.edu.tw/zh/T1662_004" target="_blank" rel="noopener">CBETA T1662_004</a>). Hai phẩm này ứng với chương 9 (trí tuệ) và chương 10 (hồi hướng) của bản Phạn (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>). Bản Việt Thích Trí Siêu dịch chương 9 là Trí Huệ (<a href="https://thichtrisieu.org/bo-tat-hanh-09/" target="_blank" rel="noopener">Thích Trí Siêu, Bồ Tát Hạnh chương 9</a>); chương 10 lúc soạn bài không truy cập được trên thichtrisieu.org, nên phần ấy chỉ đối chiếu bản Phạn.
+Quyển 4 của *Bồ-đề hành kinh* gồm phẩm Bát-nhã (thứ bảy) và phẩm Hồi hướng (thứ tám) (<a href="https://cbetaonline.dila.edu.tw/zh/T1662_004" target="_blank" rel="noopener">CBETA T1662_004</a>). Hai phẩm này ứng với chương 9 (trí tuệ) và chương 10 (hồi hướng) của bản Phạn (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>). Bản Việt Thích Trí Siêu dịch chương 9 là Trí Huệ (<a href="https://thichtrisieu.org/bo-tat-hanh-09/" target="_blank" rel="noopener">HT. Trí Siêu, Bồ Tát Hạnh chương 9</a>); chương 10 lúc soạn bài không truy cập được trên thichtrisieu.org, nên phần ấy chỉ đối chiếu bản Phạn.
 
 Chương 9 bản Phạn là phần lập luận Trung quán dài và khó. Bài chỉ chọn hai chỗ bản Hán còn bám được ý. Đây là bài 4/4; nên đọc cùng [Trung luận phẩm 24](/blog/trung-luan-pham-24-quan-tu-de/) về hai đế.
 
@@ -45,7 +45,7 @@ Tụng Phạn 9.2: *"saṃvṛtiḥ paramārthaśca satyadvayamidaṃ mataṃ"* 
 <span class="kinh-cite">Hán: CBETA, T32n1662, q.4, p.557a28-b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T1662_004" target="_blank" rel="noopener">CBETA T1662_004</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Tụng Phạn 9.17 dẫn lời Phật *"cittaṃ cittaṃ na paśyati"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>), tâm không thấy tâm. Bản Thích Trí Siêu dịch tụng 17-18: *"Tâm không thể thấy tâm cũng như lưỡi gươm không thể tự chặt nó được."* (<a href="https://thichtrisieu.org/bo-tat-hanh-09/" target="_blank" rel="noopener">Thích Trí Siêu, Bồ Tát Hạnh chương 9</a>, tụng 17-18). Trong bản Phạn, nửa sau tụng 9.18 là lời phản bác của đối phương (tâm như ngọn đèn tự soi sáng mình); bản Hán viết thẳng rằng đèn không được gọi là tự chiếu, tức gộp luôn ý trả lời. Đây là cuộc tranh luận giữa Trung quán và chủ trương tự chứng của Du-già hành phái; xem [Biện trung biên luận 1](/blog/bien-trung-bien-luan-1-hu-vong-phan-biet-va-trung-dao/) để thấy cách nhìn của phía Duy thức.
+Tụng Phạn 9.17 dẫn lời Phật *"cittaṃ cittaṃ na paśyati"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>), tâm không thấy tâm. Bản HT. Trí Siêu dịch tụng 17-18: *"Tâm không thể thấy tâm cũng như lưỡi gươm không thể tự chặt nó được."* (<a href="https://thichtrisieu.org/bo-tat-hanh-09/" target="_blank" rel="noopener">HT. Trí Siêu, Bồ Tát Hạnh chương 9</a>, tụng 17-18). Trong bản Phạn, nửa sau tụng 9.18 là lời phản bác của đối phương (tâm như ngọn đèn tự soi sáng mình); bản Hán viết thẳng rằng đèn không được gọi là tự chiếu, tức gộp luôn ý trả lời. Đây là cuộc tranh luận giữa Trung quán và chủ trương tự chứng của Du-già hành phái; xem [Biện trung biên luận 1](/blog/bien-trung-bien-luan-1-hu-vong-phan-biet-va-trung-dao/) để thấy cách nhìn của phía Duy thức.
 
 ## Hồi hướng: nhận khổ thế gian
 
@@ -88,5 +88,5 @@ Tụng Phạn 9.17 dẫn lời Phật *"cittaṃ cittaṃ na paśyati"* (<a href
 
 - **Hán văn:** CBETA, T32, no. 1662, quyển 4, <a href="https://cbetaonline.dila.edu.tw/zh/T1662_004" target="_blank" rel="noopener">CBETA T1662_004</a> (CBETA, CC BY-NC-SA).
 - **Phạn văn:** <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>.
-- **Bản Việt đối chiếu:** Thích Trí Siêu dịch, *Bồ Tát Hạnh*, chương 9, <a href="https://thichtrisieu.org/bo-tat-hanh-09/" target="_blank" rel="noopener">Thích Trí Siêu, Bồ Tát Hạnh chương 9</a> (theo bản Phạn/Tạng); chương 10 chưa truy cập được. Phần dịch câu Hán và tụng 10.55-56 là bản dịch của site.
+- **Bản Việt đối chiếu:** HT. Trí Siêu dịch, *Bồ Tát Hạnh*, chương 9, <a href="https://thichtrisieu.org/bo-tat-hanh-09/" target="_blank" rel="noopener">HT. Trí Siêu, Bồ Tát Hạnh chương 9</a> (theo bản Phạn/Tạng); chương 10 chưa truy cập được. Phần dịch câu Hán và tụng 10.55-56 là bản dịch của site.
 - **Học thuật:** <a href="https://en.wikipedia.org/wiki/Bodhicaryavatara" target="_blank" rel="noopener">Wikipedia, Bodhicaryāvatāra</a>.

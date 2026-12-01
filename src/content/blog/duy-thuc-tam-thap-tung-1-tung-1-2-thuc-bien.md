@@ -12,7 +12,7 @@ faq:
   - { q: "Duy thức tam thập tụng do ai soạn và ai dịch sang chữ Hán?", a: "Luận do Bồ-tát Thế Thân (Vasubandhu) soạn; bản chữ Hán T1586 do ngài Huyền Trang dịch vào đời Đường. Bản Việt trích trong bài là của HT. Thích Thiện Hoa." }
   - { q: "Ba thức năng biến là gì?", a: "Là thức dị thục (A-lại-da, thức thứ tám), thức tư lương (Mạt-na, thức thứ bảy) và thức liễu biệt cảnh (sáu thức từ nhãn thức đến ý thức)." }
   - { q: "Duy thức có phải nói rằng thế giới không có gì cả?", a: "Không. Tụng 1 nói ngã và pháp là giả thuyết, tức là tên gọi đặt trên những gì thức biến hiện. Cái bị phủ nhận là ngã và pháp có thực thể độc lập ngoài thức, không phải phủ nhận kinh nghiệm." }
-source: "CBETA, T31, no. 1586 (Thế Thân tạo, Huyền Trang dịch) · Bản Việt HT. Thích Thiện Hoa (anphat.org)"
+source: "CBETA, T31, no. 1586 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) · Bản Việt HT. Thích Thiện Hoa (anphat.org)"
 draft: false
 ---
 
@@ -20,7 +20,7 @@ draft: false
 
 ## Bối cảnh
 
-*Duy thức tam thập tụng* (Triṃśikā) là tác phẩm ngắn của Bồ-tát Thế Thân (Vasubandhu, khoảng thế kỷ IV-V), gồm ba mươi bài tụng, mỗi tụng bốn câu năm chữ trong bản Hán. Bản Hán trong Đại Chánh tạng là T1586, do ngài [Huyền Trang](/tra-cuu/huyen-trang/) dịch. Hộ Pháp và các luận sư khác chú giải ba mươi tụng này; Huyền Trang tổng hợp lại thành bộ *Thành duy thức luận* (T1585), nền tảng của tông [Duy thức](/tra-cuu/duy-thuc/) ở Trung Hoa.
+*Duy thức tam thập tụng* (Triṃśikā) là tác phẩm ngắn của Bồ-tát Thế Thân (Vasubandhu, khoảng thế kỷ IV-V), gồm ba mươi bài tụng, mỗi tụng bốn câu năm chữ trong bản Hán. Bản Hán trong Đại Chánh tạng là T1586, do ngài [Huyền Trang](/tra-cuu/huyen-trang/) dịch. Hộ Pháp và các luận sư khác chú giải ba mươi tụng này; Ngài Huyền Trang tổng hợp lại thành bộ *Thành duy thức luận* (T1585), nền tảng của tông [Duy thức](/tra-cuu/duy-thuc/) ở Trung Hoa.
 
 Bài này là phần 1/4 của loạt Duy thức tam thập tụng trên trang. Bản Việt trích là của **HT. Thích Thiện Hoa** (trong bộ *Duy thức học*, quyển V); đoạn dẫn nhập của bản Hán, bản Việt không có, nên do trang tự dịch và ghi rõ. Chữ Hán theo CBETA; phiên âm Hán-Việt do trang biên soạn.
 
@@ -94,7 +94,7 @@ Kinh tạng không nói tám thức, nhưng nói rất rõ rằng thức không 
 - [Tiền ngũ thức](/tra-cuu/tien-ngu-thuc/)
 - [Ý thức](/tra-cuu/y-thuc/)
 - [Vô ngã](/tra-cuu/vo-nga/)
-- [Huyền Trang](/tra-cuu/huyen-trang/)
+- [Ngài Huyền Trang](/tra-cuu/huyen-trang/)
 
 ## Đọc tiếp
 
@@ -111,6 +111,6 @@ Kinh tạng không nói tám thức, nhưng nói rất rõ rằng thức không 
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T31, no. 1586, 唯識三十論頌, Thế Thân tạo, Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1586_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược số thứ tự tụng và dấu ngoặc kép.
+- **Hán văn:** CBETA, T31, no. 1586, 唯識三十論頌, Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1586_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược số thứ tự tụng và dấu ngoặc kép.
 - **Bản Việt:** HT. Thích Thiện Hoa dịch, *Duy thức tam thập tụng* (chánh văn), trong *Duy thức học*, quyển V - <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">anphat.org</a>. Chỉ trích phần dịch nghĩa các tụng; chính tả giữ theo nguồn. Đoạn dẫn nhập p. 60a20-a26 do trang tự dịch.
 - **Đối chiếu:** MN 38 Mahātaṇhāsaṅkhaya, MN 43 Mahāvedalla.

@@ -12,7 +12,7 @@ source: "SuttaCentral — MN 26 (Pāsarāsi Sutta), Pāḷi Mahāsaṅgīti + b�
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) nhận lời [Ānanda](/tra-cuu/ananda/) đến tịnh thất Bà-la-môn Rammaka và nói với các Tỷ-kheo về **hai loại tầm cầu**: *phi Thánh cầu* (tự mình bị sanh, già, bệnh, chết, sầu, ô nhiễm mà lại đi tìm chính những thứ bị như vậy) và *Thánh cầu* (biết rõ nguy hại của chúng nên tìm cái vô sanh, vô thượng an ổn, [Niết-bàn](/tra-cuu/niet-ban/)). Rồi Ngài kể lại **chính cuộc đời mình** như một mẫu Thánh cầu: thuở trẻ rời nhà xuất gia, học tới **Vô sở hữu xứ** với [Āḷāra Kālāma](/tra-cuu/alara-kalama/) và **Phi tưởng phi phi tưởng xứ** với [Uddaka Rāmaputta](/tra-cuu/uddaka-ramaputta/) nhưng thấy chưa tới Niết-bàn nên bỏ đi; tự tinh tấn tại [Uruvelā](/tra-cuu/uruvela/) và chứng ngộ. Pháp quá sâu khiến Ngài **do dự thuyết giảng**, cho tới khi Phạm thiên Sahampati thỉnh cầu. Ngài quyết định dạy **nhóm năm Tỷ-kheo** ở Lộc Uyển, gặp tà mạng Upaka trên đường, rồi thuyết phục được năm vị. Bài kinh khép lại bằng **năm dục** với ba hình ảnh con nai và **chín bậc thiền chứng** đưa hành giả vượt khỏi tầm mắt Ác ma.
+> **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) nhận lời [Tôn giả Ānanda](/tra-cuu/ananda/) đến tịnh thất Bà-la-môn Rammaka và nói với các Tỷ-kheo về **hai loại tầm cầu**: *phi Thánh cầu* (tự mình bị sanh, già, bệnh, chết, sầu, ô nhiễm mà lại đi tìm chính những thứ bị như vậy) và *Thánh cầu* (biết rõ nguy hại của chúng nên tìm cái vô sanh, vô thượng an ổn, [Niết-bàn](/tra-cuu/niet-ban/)). Rồi Ngài kể lại **chính cuộc đời mình** như một mẫu Thánh cầu: thuở trẻ rời nhà xuất gia, học tới **Vô sở hữu xứ** với [Āḷāra Kālāma](/tra-cuu/alara-kalama/) và **Phi tưởng phi phi tưởng xứ** với [Uddaka Rāmaputta](/tra-cuu/uddaka-ramaputta/) nhưng thấy chưa tới Niết-bàn nên bỏ đi; tự tinh tấn tại [Uruvelā](/tra-cuu/uruvela/) và chứng ngộ. Pháp quá sâu khiến Ngài **do dự thuyết giảng**, cho tới khi Phạm thiên Sahampati thỉnh cầu. Ngài quyết định dạy **nhóm năm Tỷ-kheo** ở Lộc Uyển, gặp tà mạng Upaka trên đường, rồi thuyết phục được năm vị. Bài kinh khép lại bằng **năm dục** với ba hình ảnh con nai và **chín bậc thiền chứng** đưa hành giả vượt khỏi tầm mắt Ác ma.
 
 > 🔗 **Song tạng:** Bản Hán tương đương — [MA204 - Kinh La-ma (Trung A-hàm 204)](/blog/ma204-kinh-la-ma-la-ma-kinh/). Bản Hán lược cảnh Phạm thiên Sahampati thỉnh pháp và ví dụ hoa sen, nhưng ghi rõ tuổi xuất gia (hai mươi chín) và phần cuối chỉ dừng ở Tứ thiền thay vì đủ chín bậc thiền chứng.
 
@@ -20,7 +20,7 @@ draft: false
 
 Kinh này có tên Pāḷi là <span class="deva" lang="pi-Deva">पासरासिसुत्त</span> *Pāsarāsisutta* — "Kinh Đống Bẫy", lấy từ hình ảnh con nai nằm sập trên đống bẫy ở cuối kinh — nhưng quen thuộc hơn với tên **Ariyapariyesanā**, "Thánh cầu". Dòng kết ghi <span class="deva" lang="pi-Deva">पासरासिसुत्तं निट्ठितं छट्ठं</span> *"Pāsarāsisuttaṁ niṭṭhitaṁ chaṭṭhaṁ"*, bài thứ sáu của phẩm Ví Dụ (Opammavagga) — phẩm thứ ba của nhóm năm mươi kinh đầu (Mūlapaṇṇāsa) Trung Bộ. Điều khiến kinh này đặc biệt: đây là một trong số rất ít bài **chính Đức Phật tự thuật lại con đường từ lúc rời nhà cho đến khi chuyển Pháp luân**, bằng ngôi thứ nhất.
 
-Mở đầu không phải là một câu hỏi, mà là một buổi sáng ở Sāvatthī: một số đông Tỷ-kheo ngỏ ý với Tôn giả Ānanda rằng đã lâu chưa được tận mặt nghe Thế Tôn thuyết pháp, và Ānanda bày cách — hãy đến tịnh thất của Bà-la-môn Rammaka.
+Mở đầu không phải là một câu hỏi, mà là một buổi sáng ở Sāvatthī: một số đông Tỷ-kheo ngỏ ý với Tôn giả Ānanda rằng đã lâu chưa được tận mặt nghe Thế Tôn thuyết pháp, và Tôn giả Ānanda bày cách — hãy đến tịnh thất của Bà-la-môn Rammaka.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN26 1–2</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">एवं मे सुतं – एकं समयं भगवा सावत्थियं विहरति जेतवने अनाथपिण्डिकस्स आरामे। अथ खो भगवा पुब्बण्हसमयं निवासेत्वा पत्तचीवरमादाय सावत्थिं पिण्डाय पाविसि। अथ खो सम्बहुला भिक्खू येनायस्मा आनन्दो तेनुपसङ्कमिंसु; उपसङ्कमित्वा आयस्मन्तं आनन्दं एतदवोचुं – ‘‘चिरस्सुता नो, आवुसो आनन्द, भगवतो सम्मुखा धम्मी कथा। साधु मयं, आवुसो आनन्द, लभेय्याम भगवतो सम्मुखा धम्मिं कथं सवनाया’’ति। ‘‘तेन हायस्मन्तो येन रम्मकस्स ब्राह्मणस्स अस्समो तेनुपसङ्कमथ; अप्पेव नाम लभेय्याथ भगवतो सम्मुखा धम्मिं कथं सवनाया’’ति। ‘‘एवमावुसो’’ति खो ते भिक्खू आयस्मतो आनन्दस्स पच्‍चस्सोसुं।</p>
@@ -34,7 +34,7 @@ Mở đầu không phải là một câu hỏi, mà là một buổi sáng ở S
 
 <img src="/images/posts/mn26-canh-neranjara-v1.webp" alt="Minh hoạ: vị Sa-môn trẻ ngồi kiết già bên dòng sông trong giữa rừng Uruvelā lúc rạng đông" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
-Buổi trưa hôm ấy, Thế Tôn cùng Ānanda sang nghỉ ở Pubbārāma (Lộc Mẫu giảng đường); chiều, từ Thiền tịnh đứng dậy, Ngài ra bến Pubbakoṭṭhaka rửa tay chân. Chính lúc đó Ānanda thưa rằng tịnh thất của Bà-la-môn Rammaka ở gần, lại khả ái khả lạc, xin Ngài vì lòng từ bi ghé đến; Thế Tôn im lặng nhận lời. Khi Ngài tới nơi, các Tỷ-kheo đang hội họp luận pháp; Ngài đứng chờ ngoài cửa cho đến khi họ nói xong, đằng hắng rồi gõ cửa, bước vào ngồi xuống và hỏi họ đang bàn chuyện gì.
+Buổi trưa hôm ấy, Thế Tôn cùng Tôn giả Ānanda sang nghỉ ở Pubbārāma (Lộc Mẫu giảng đường); chiều, từ Thiền tịnh đứng dậy, Ngài ra bến Pubbakoṭṭhaka rửa tay chân. Chính lúc đó Tôn giả Ānanda thưa rằng tịnh thất của Bà-la-môn Rammaka ở gần, lại khả ái khả lạc, xin Ngài vì lòng từ bi ghé đến; Thế Tôn im lặng nhận lời. Khi Ngài tới nơi, các Tỷ-kheo đang hội họp luận pháp; Ngài đứng chờ ngoài cửa cho đến khi họ nói xong, đằng hắng rồi gõ cửa, bước vào ngồi xuống và hỏi họ đang bàn chuyện gì.
 
 <div class="kinh"><div class="kinh-head">Hai việc của người tu - MN26 4</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">निसज्‍ज खो भगवा भिक्खू आमन्तेसि – ‘‘कायनुत्थ, भिक्खवे, एतरहि कथाय सन्‍निसिन्‍ना? का च पन वो अन्तराकथा विप्पकता’’ति? ‘‘भगवन्तमेव खो नो, भन्ते, आरब्भ धम्मी कथा विप्पकता, अथ भगवा अनुप्पत्तो’’ति। ‘‘साधु, भिक्खवे! एतं खो, भिक्खवे, तुम्हाकं पतिरूपं कुलपुत्तानं सद्धा अगारस्मा अनगारियं पब्बजितानं यं तुम्हे धम्मिया कथाय सन्‍निसीदेय्याथ। सन्‍निपतितानं वो, भिक्खवे, द्वयं करणीयं – धम्मी वा कथा, अरियो वा तुण्हीभावो’’।</p>
@@ -405,7 +405,7 @@ Lưu ý: bản Pāḷi MN26 **không** kể chi tiết sáu năm khổ hạnh ha
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Ānanda](/tra-cuu/ananda/) · [Āḷāra Kālāma](/tra-cuu/alara-kalama/) · [Uddaka Rāmaputta](/tra-cuu/uddaka-ramaputta/) · [Anāthapiṇḍika](/tra-cuu/anathapindika/)
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Ānanda](/tra-cuu/ananda/) · [Āḷāra Kālāma](/tra-cuu/alara-kalama/) · [Uddaka Rāmaputta](/tra-cuu/uddaka-ramaputta/) · [Anāthapiṇḍika](/tra-cuu/anathapindika/)
 - **Địa danh:** [Sāvatthī (Xá-vệ)](/tra-cuu/savatthi/) · [Kỳ-đà-lâm (Jetavana)](/tra-cuu/ky-vien/) · [Uruvelā](/tra-cuu/uruvela/)
 - **Thuật ngữ:** [Niết-bàn](/tra-cuu/niet-ban/) · [Thiền (jhāna)](/tra-cuu/thien-jhana/) · [Duyên khởi](/tra-cuu/duyen-khoi/) · [Ác ma (Māra)](/tra-cuu/ma-vuong/)
 - **Dịch giả:** [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/)

@@ -28,7 +28,7 @@ Mở đầu không phải một buổi thuyết pháp mà là một người cha
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng, vườn Cấp cô độc.</p>
 <p class="viet">Bấy giờ có một người Bà-la-môn, độc nhất chỉ có một đứa con, trong lòng hết sức ái niệm, tâm ý khắng khít, chiều chuộng, nhìn hoài không chán. Bỗng nhiên đứa con mạng chung. Sau khi đứa con mạng chung, người Bà-la-môn ấy ưu sầu, không thể ăn uống được, không mặc áo xiêm, cũng không bôi hương; chỉ biết đi ra bãi tha ma mà khóc, nhớ tưởng chỗ con nằm.</p>
-<span class="kinh-cite">MA 216 - T26 0800c21–c25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 216 - T26 0800c21–c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma216-ba-la-mon-khoc-v1.webp" alt="Minh hoạ: người Bà-la-môn mất con một quỳ khóc bên bãi tha ma rồi tìm đến Đức Phật trong rừng Thắng, vườn Cấp Cô Độc — Kinh Ái Sanh, MA216" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -43,7 +43,7 @@ Thế Tôn hỏi vì sao các căn ông đổi khác; người Bà-la-môn kể 
 <p class="viet">Rồi Bà-la-môn lang thang khắp nơi, đi đến chỗ Phật, chào hỏi xong, ngồi xuống một bên. Thế Tôn hỏi:</p>
 <p class="viet">Ông nay vì sao mà các căn không trụ nơi tâm mình?</p>
 <p class="viet">Tôi làm sao các căn có thể an trụ nơi tâm mình được? Vì sao vậy? Chỉ có một đứa con độc nhất, trong lòng hết sức ái niệm, tâm ý khắng khít, chìu chuộng, nhìn hoài không chán. Bỗng nhiên nó mạng chung. Sau khi nó mạng chung, tôi ưu sầu không thể ăn uống được, không mặc áo xiêm, cũng không bôi hương; chỉ biết đi ra bãi tha ma mà khóc nhớ tưởng chỗ con nằm.</p>
-<span class="kinh-cite">MA 216 - T26 0800c25–0801a03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 216 - T26 0800c25–0801a03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ái sanh thì sầu bi hay hỷ lạc?
@@ -58,7 +58,7 @@ Thế Tôn hỏi vì sao các căn ông đổi khác; người Bà-la-môn kể 
 <p class="viet">Thật vậy, Bà-la-môn! Thật vậy, Bà-la-môn! Khi ái sanh thì cũng phát sanh những sầu bi, khóc than, ưu khổ, phiền muộn, ảo não.</p>
 <p class="viet">Cù-đàm, sao lại nói khi ái sanh thì cũng phát sanh những sầu bi, khóc than, ưu khổ, phiền muộn, ảo não? Cù-đàm nên biết, khi ái sanh thì hỷ cũng sanh, tâm hoan lạc.</p>
 <p class="viet">Lúc bấy giờ Bà-la-môn nghe những lời Phật nói, không cho là phải, mà chỉ bác bỏ, rồi rời chỗ ngồi đứng dậy, lắc đầu bỏ đi.</p>
-<span class="kinh-cite">MA 216 - T26 0801a03–a12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 216 - T26 0801a03–a12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Những người đánh bạc đồng tình
@@ -71,7 +71,7 @@ Trước cổng rừng Thắng (<span class="han">勝林</span> <span class="han
 <p class="viet">Bấy giờ ở trước cổng Thắng lâm, có một số thị dân đang đánh bạc. Bà-la-môn từ xa trông thấy, bèn nghĩ rằng, ‘Trong đời nếu có những người thông minh trí tuệ, cũng không thể hơn được những kẻ đánh bạc. Ta hãy đến đó. Những gì vừa được thảo luận với Cù-đàm ta sẽ kể lại hết cho họ nghe.’ Rồi Bà-la-môn đi đến số đông những người đánh bạc ấy, và đem những gì vừa được thảo luận với Thế Tôn kể lại cho họ nghe.</p>
 <p class="viet">Này Bà-la-môn, sao lại nói khi ái sanh thì cũng phát sanh những sầu bi, khóc than, ưu khổ, phiền muộn, ảo não? Bà-la-môn nên biết khi ái sanh, thì hỷ cũng sanh, tâm hoan lạc.</p>
 <p class="viet">Bà-la-môn nghe xong, bèn nghĩ rằng, “Điều mà con bạc nói thật hết sức phù hợp với ta.” Rồi gật đầu mà đi.</p>
-<span class="kinh-cite">MA 216 - T26 0801a13–a22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 216 - T26 0801a13–a22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Lời đồn vào Vương cung
@@ -84,7 +84,7 @@ Câu chuyện lan dần cho đến lọt vào Vương cung. Vua [Ba-tư-nặc](/
 <p class="viet">Rồi thì vấn đề này lần lượt truyền rộng ra, cho đến lọt vào Vương cung. Ba-tư-nặc vua nước Câu-tát-la nghe đồn Sa-môn Cù-đàm nói như vậy, “Nếu khi ái sanh, thì cũng phát sanh những sầu bi khóc than, ưu khổ, phiền muộn ảo não.” Vua bèn nói với hoàng hậu Mạt-lỵ rằng:</p>
 <p class="viet">Tôi nghe đồn Sa-môn Cù-đàm nói như vầy, ‘Nếu khi ái sanh thì cũng phát sanh những sầu bi, khóc than, ưu khổ, phiền muộn, ảo não.</p>
 <p class="viet">Hoàng hậu nghe xong, thưa rằng:<br>“Thật vậy, Đại vương! Thật vậy, Đại vương! Nếu khi ái sanh thì cũng phát sanh những sầu bi, khóc than, ưu khổ, phiền muộn, ảo não.</p>
-<span class="kinh-cite">MA 216 - T26 0801a22–a28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 216 - T26 0801a22–a28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
 </div></div>
 
 Nhà vua mỉa bà cái gì Cù-đàm nói cũng gật, như trò gật theo thầy. Mạt-lỵ không cãi mà hiến kế: nếu không tin thì đích thân đến hỏi, hay sai sứ đi.
@@ -94,7 +94,7 @@ Nhà vua mỉa bà cái gì Cù-đàm nói cũng gật, như trò gật theo th�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Câu-tát-la vương Ba-tư-nặc ngữ mạt lợi hoàng hậu viết: “Văn sư tông thuyết, đệ tử tất đồng, Sa-môn Cù-đàm thị nhữ sư, cố tác như thị thuyết, nhữ thị bỉ đệ tử, cố tác như thị thuyết: ‘Nhược ái sinh thời, tiện sinh sầu thích, đề khốc, ưu khổ, phiền oản, áo não.’” Mạt lợi hoàng hậu bạch viết: “Đại vương! Nhược bất tín giả, khả tự vãng vấn, diệc khả khiển sử.”</p>
 <p class="viet">Ba-tư-nặc vua nước Câu-tát-la nói với hoàng hậu Mạt-lỵ rằng:<br>“Nghe Tôn sư nói gì thì đệ tử nhất định đồng ý. Sa-môn Cù-đàm là Tôn sư của bà cho nên bà nói như vậy. Bà là đệ tử của Ngài cho nên bà nói như vậy, ‘Nếu khi ái sanh thì cũng phát sanh những sầu bi, khóc than, ưu khổ, phiền muộn, ảo não.</p>
 <p class="viet">Hoàng hậu Mạt-lỵ thưa rằng:<br>“Đại vương, nếu không tin, hãy đích thân đến mà hỏi, hay hãy sai sứ đi.</p>
-<span class="kinh-cite">MA 216 - T26 0801a28–0801b04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 216 - T26 0801a28–0801b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Vua sai Na-lị-ương-già đi hỏi
@@ -105,7 +105,7 @@ Vua cho gọi Bà-la-môn Na-lị-ương-già, dặn đến hỏi thăm sức kh
 <p class="han">於是，拘薩羅王波斯匿即告那利鴦伽梵志曰：「汝往沙門瞿曇所，為我問訊沙門瞿曇聖體康強，安快無病，起居輕便，氣力如常耶？作如是語：『拘薩羅王波斯匿問訊聖體康強，安快無病，起居輕便，氣力如常耶？』沙門瞿曇實如是說：『若愛生時，便生愁慼、啼哭、憂苦、煩惋、懊惱耶？』那利鴦伽！若沙門瞿曇有所說者，汝當善受持誦。所以者何？如是之人，終不妄言。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Câu-tát-la vương Ba-tư-nặc tức cáo na lợi ương già Phạm chí viết: “Nhữ vãng Sa-môn Cù-đàm sở, vị ngã vấn tấn Sa-môn Cù-đàm thánh thể khang cường, an khoái vô bệnh, khởi cư khinh tiện, khí lực như thường da? Tác như thị ngữ: ‘Câu-tát-la vương Ba-tư-nặc vấn tấn thánh thể khang cường, an khoái vô bệnh, khởi cư khinh tiện, khí lực như thường da?’ Sa-môn Cù-đàm thật như thị thuyết: ‘Nhược ái sinh thời, tiện sinh sầu thích, đề khốc, ưu khổ, phiền oản, áo não da?’ Na lợi ương già! Nhược Sa-môn Cù-đàm hữu sở thuyết giả, nhữ đương thiện thọ trì tụng. Sở dĩ giả hà? Như thị chi nhân, chung bất vọng ngôn.”</p>
 <p class="viet">Rồi Ba-tư-nặc vua nước Câu-tát-la bèn gọi Bà-la-môn Na-lị-ương-già đến bảo rằng:<br>“Ngươi đi đến chỗ Sa-môn Cù-đàm, thay ta mà hỏi Sa-môn Cù-đàm Thánh thể, khỏe mạnh, bình an, không bệnh, đi đứng thoải mái, khí lực bình thường chăng? Rồi nói như vầy, ‘Ba-tư-nặc vua nước Câu-tát-la có lời thăm hỏi Thánh thể khỏe mạnh, bình an, không bệnh, đi đứng thoải mái, khí lực bình thường chăng? Sa-môn Cù-đàm có thật sự nói rằng, ‘Nếu khi ái sanh thì cũng sanh những sầu bi, khóc than, ưu khổ, phiền muộn, ảo não’ chăng?’ Này Na-lị-ương-già, nếu Sa-môn Cù-đàm có nói những gì, ngươi hãy khéo ghi nhớ và thuộc kỹ. Vì sao? Vì những người như vậy không bao giờ nói dối.</p>
-<span class="kinh-cite">MA 216 - T26 0801b04–b13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 216 - T26 0801b04–b13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
 </div></div>
 
 Na-lị-ương-già vâng lời, đến chỗ Phật, chuyển lời hỏi thăm của vua và hỏi lại câu "ái sanh thì sầu bi cũng sanh" ấy.
@@ -115,7 +115,7 @@ Na-lị-ương-già vâng lời, đến chỗ Phật, chuyển lời hỏi thăm
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Na lợi ương già Phạm chí thọ vương giáo dĩ, tức nghệ Phật sở, cộng tương vấn tấn, khước tọa nhất diện, bạch viết: “Cù-đàm! Câu-tát-la vương Ba-tư-nặc vấn tấn thánh thể khang cường, an khoái vô bệnh, khởi cư khinh tiện, khí lực như thường da? Sa-môn Cù-đàm thật như thị thuyết: ‘Nhược ái sinh thời, tiện sinh sầu thích, đề khốc, ưu khổ, phiền oản, áo não da?’”</p>
 <p class="viet">Bà-la-môn Na-lị-ương-già vâng lời vua, đi đến chỗ Phật, chào hỏi xong, ngồi sang một bên, bạch rằng:</p>
 <p class="viet">Bạch Cù-đàm, Ba-tư-nặc vua nước Câu-tát-la có lời hỏi thăm Thánh thể mạnh khỏe, bình an, không bệnh, đi đứng thoải mái, khí lực bình thường chăng? Sa-môn Cù-đàm có thật sự nói như vầy, ‘Nếu khi ái sanh, thì cũng sanh những sầu bi, khóc than, ưu khổ, phiền muộn, ảo não chăng?</p>
-<span class="kinh-cite">MA 216 - T26 0801b13–b17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 216 - T26 0801b13–b17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Khuôn chung của ba ví dụ
@@ -132,7 +132,7 @@ Dưới đây trích khuôn một lần ở ví dụ thứ nhất; hai ví dụ 
 <p class="han">世尊告曰：「那利鴦伽！我今問汝，隨所解答。那利鴦伽！於意云何？若使有人，母命終者，彼人發狂，心大錯亂，脫衣裸形，隨路遍走，作如是說：『諸賢！見我母耶？諸賢！見我母耶？』那利鴦伽！以此事故可知，若愛生時，便生愁慼、啼哭、憂苦、煩惋、懊惱。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “Na lợi ương già! Ngã kim vấn nhữ, tùy sở giải đáp. Na lợi ương già! Ư ý vân hà? Nhược sử hữu nhân, mẫu mạng chung giả, bỉ nhân phát cuồng, tâm đại thác loạn, thoát y khỏa hình, tùy lộ biến tẩu, tác như thị thuyết: ‘Chư hiền! Kiến ngã mẫu da? Chư hiền! Kiến ngã mẫu da?’ Na lợi ương già! Dĩ thử sự cố khả tri, nhược ái sinh thời, tiện sinh sầu thích, đề khốc, ưu khổ, phiền oản, áo não.</p>
 <p class="viet">Này Na-lị-ương-già, Ta nay hỏi ông, hãy tùy theo sự hiểu biết mà trả lời. Na-lị-ương-già, ý ông nghĩ sao? Giả sử có một người đàn bà đã chết. Người ấy phát cuồng, loạn trí, cởi áo cởi quần, trần truồng mà chạy rong khắp các ngõ đường, nói như vầy, ‘Này các người, có thấy mẹ tôi chăng? Này các người có thấy mẹ tôi chăng?’ Này Na-lị-ương-già, do sự kiện này mà biết rằng, ‘Nếu khi ái sanh, thì cũng sanh sầu bi, khóc than, ưu khổ, phiền muộn, ảo não.</p>
-<span class="kinh-cite">MA 216 - T26 0801b17–b23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 216 - T26 0801b17–b23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma216-ba-vi-du-v1.webp" alt="Sơ đồ ba ví dụ trong Kinh Ái Sanh MA216: người mất mẹ phát cuồng; người mất cha, anh, chị, em và con dâu; người chồng giết vợ rồi tự sát" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -149,7 +149,7 @@ Ví dụ hai gộp một danh sách thân nhân rồi mới tới người khi�
 <p class="han">如是父、兄、姊、妹也，兒婦命終，彼人發狂，心大錯亂，脫衣裸形，隨路遍走，作如是說：『諸賢！見我兒婦耶？諸賢！見我兒婦耶？』那利鴦伽！以此事故可知，若愛生時，便生愁慼、啼哭、憂苦、煩惋、懊惱。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị phụ, huynh, tỉ, muội dã, nhi phụ mạng chung, bỉ nhân phát cuồng, tâm đại thác loạn, thoát y khỏa hình, tùy lộ biến tẩu, tác như thị thuyết: ‘Chư hiền! Kiến ngã nhi phụ da? Chư hiền! Kiến ngã nhi phụ da?’ Na lợi ương già! Dĩ thử sự cố khả tri, nhược ái sinh thời, tiện sinh sầu thích, đề khốc, ưu khổ, phiền oản, áo não.</p>
 <p class="viet">Cũng vậy, nếu cha chết, anh, chị, em chết, con cái chết, vợ chết, người ấy phát sanh cuồng, loạn trí, cởi áo cởi quần, trần truồng chạy rong khắp cả ngõ đường, nói rằng, ‘Này các ngài, có thấy vợ tôi chăng? Này các ngài, có thấy vợ tôi chăng?’ Này Na-lị-ương-già, do sự kiện này mà biết rằng, ‘Nếu ái sanh thì cũng sanh những sầu bi, khóc than, ưu khổ, phiền muộn, ảo não.</p>
-<span class="kinh-cite">MA 216 - T26 0801b23–b28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 216 - T26 0801b23–b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
 </div></div>
 
 *Lưu ý bản dịch (§6.4):* bản Việt HT. Tuệ Sỹ dịch <span class="han">兒婦</span> <span class="hanviet-inline">(nhi phụ)</span> thành **"vợ"** và thêm "con cái" vào danh sách; nhưng <span class="han">兒婦</span> <span class="hanviet-inline">(nhi phụ)</span> theo nghĩa thông dụng là **con dâu**, còn danh sách Hán chỉ có <span class="han">父、兄、姊、妹</span> <span class="hanviet-inline">(phụ, huynh, tỉ, muội)</span> (cha, anh, chị, em gái). Điểm này **chưa đối chiếu** được chú giải Hán nên giữ nguyên bản dịch đã in, chỉ ghi chú nghĩa chữ gốc; ở bản Pāḷi tương đương (MN87), hai vế tách riêng là người đàn bà mất **chồng** và người đàn ông mất **vợ**.
@@ -162,7 +162,7 @@ Ví dụ ba khác hẳn: một người đàn bà về thăm gia đình, bị th
 <p class="han">那利鴦伽！昔有一人，婦暫歸家，彼諸親族欲奪更嫁。彼女聞之，即便速疾還至夫家，語其夫曰：『君！今當知我親族強欲奪君婦嫁與他人，欲作何計？』於是，彼人即執婦臂，將入屋中，作如是語：『俱至後世，俱至後世，便以利刀斫殺其婦，并自害己。』那利鴦伽！以此事故可知，若愛生時，便生愁慼、啼哭、憂苦、煩惋、懊惱。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Na lợi ương già! Tích hữu nhất nhân, phụ tạm quy gia, bỉ chư thân tộc dục đoạt cánh giá. Bỉ nữ văn chi, tức tiện tốc tật hoàn chí phu gia, ngữ kỳ phu viết: ‘Quân! Kim đương tri ngã thân tộc cường dục đoạt quân phụ giá dữ tha nhân, dục tác hà kế?’ Ư thị, bỉ nhân tức chấp phụ tý, tương nhập ốc trung, tác như thị ngữ: ‘Câu chí hậu thế, câu chí hậu thế, tiện dĩ lợi đao chước sát kỳ phụ, tịnh tự hại kỷ.’ Na lợi ương già! Dĩ thử sự cố khả tri, nhược ái sinh thời, tiện sinh sầu thích, đề khốc, ưu khổ, phiền oản, áo não.”</p>
 <p class="viet">Này Na-lị-ương-già, thuở xưa có một người đàn bà về thăm gia đình. Các thân tộc của người này muốn cưỡng bức cải giá. Người đàn bà ấy tức tốc trở về nhà chồng, nói với chồng rằng, ‘Này ông, hãy biết cho, thân tộc của tôi muốn cướp vợ của ông để gả cho người khác. Ông có mưu kế gì chăng?’ Người ấy bèn nắm cánh tay của bà vợ dẫn vào trong nhà, nói rằng, ‘Chết chung, sang đời khác với nhau! Chết chung, sang đời khác với nhau!’ Rồi lấy con dao bén chém chết vợ và mình cũng tự sát luôn. Này Na-lị-ương-già, do sự kiện này mà biết rằng, ‘Nếu ái sanh thì cũng sanh những sầu bi, khóc than, ưu khổ, phiền muộn, ảo não.</p>
-<span class="kinh-cite">MA 216 - T26 0801b28–0801c06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 216 - T26 0801b28–0801c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp ba ví dụ
@@ -182,7 +182,7 @@ Na-lị-ương-già khéo ghi nhớ, đi quanh ba vòng rồi về tâu lại vu
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Na lợi ương già Phạm chí văn Phật sở thuyết, thiện thọ trì tụng, tức tùng tọa khởi, nhiễu tam táp nhi khứ, hoàn chí Câu-tát-la vương Ba-tư-nặc sở, bạch viết: “Thiên vương! Sa-môn Cù-đàm thật như thị thuyết: ‘Nhược ái sinh thời, tiện sinh sầu thích, đề khốc, ưu khổ, phiền oản, áo não.’”</p>
 <p class="viet">Bà-la-môn Na-lị-ương-già sau khi nghe những điều Phật nói, khéo ghi nhớ và thuộc kỹ, rồi rời chỗ ngồi đứng dậy, đi quanh ba vòng, rồi trở về.</p>
 <p class="viet">Về đến Ba-tư-nặc vua nước Câu-tát-la tâu rằng:<br>“Tâu Thiên vương, Sa-môn Cù-đàm quả thực có nói rằng, ‘Nếu khi ái sanh, thì cũng sanh những sầu bi, khóc than, ưu khổ, phiền muộn, ảo não.</p>
-<span class="kinh-cite">MA 216 - T26 0801c06–c10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 216 - T26 0801c06–c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Khuôn chung của cuộc vấn đáp
@@ -206,7 +206,7 @@ Trích khuôn một lần ở vòng đầu (Đại tướng Tì-lưu-la); hai v�
 <p class="viet">Nếu Đại tướng Tì-lưu-la bị biến dịch, đổi khác, Đại vương sẽ như thế nào?</p>
 <p class="viet">Mạt-lỵ, nếu Đại tướng Tì-lưu-la bị biến dịch, đổi khác, tôi tất sanh sầu bi, khóc than, ưu khổ, phiền muộn, ảo não.</p>
 <p class="viet">Do sự kiện này mà biết rằng, ‘Nếu khi ái sanh thì cũng sanh những sầu bi, khóc than, ưu khổ, phiền muộn, ảo não.</p>
-<span class="kinh-cite">MA 216 - T26 0801c12–c18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 216 - T26 0801c12–c18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 1. Đại tướng Tì-lưu-la
@@ -225,7 +225,7 @@ Vòng hai gộp **năm** đối tượng vua thương: đại thần Thi-lị-a-
 <p class="viet">Nước Ca-thi và Câu-tát-la bị biến dịch, đổi khác, Vương sẽ ra sao?</p>
 <p class="viet">Mạt-lỵ, tôi được hưởng thụ thỏa mãn năm thứ công đức của dục là do ở hai nước này. Nếu Ca-thi và Câu-tát-la mà bị biến dịch, đổi khác, mạng sống của tôi cũng không, nói gì đến những sầu bi, khóc than ưu khổ, phiền muộn, ảo não?</p>
 <p class="viet">Do sự kiện này mà biết rằng, ‘Nếu khi ái sanh, thì cũng sanh những sầu bi, khóc than, ưu khổ, phiền muộn, ảo não.</p>
-<span class="kinh-cite">MA 216 - T26 0801c18–c27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 216 - T26 0801c18–c27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Chính hoàng hậu Mạt-lỵ
@@ -240,7 +240,7 @@ Vòng cuối Mạt-lỵ hỏi về **chính mình** — và vua cũng thừa nh�
 <p class="viet">Nếu một khi tôi bị biến dịch, đổi khác, Vương sẽ ra sao?</p>
 <p class="viet">Mạt-lỵ, nếu một khi bà bị biến dịch, đổi khác, tôi tất sanh sầu bi, khóc than, ưu khổ, phiền muộn, ảo não.</p>
 <p class="viet">Do sự kiện này mà biết rằng, ‘Nếu khi ái sanh thì cũng sanh những sầu bi, khóc than, ưu khổ, phiền muộn, ảo não.</p>
-<span class="kinh-cite">MA 216 - T26 0801c27–0802a03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 216 - T26 0801c27–0802a03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp ba vòng vấn đáp
@@ -260,7 +260,7 @@ Ba vòng đã đủ. Nhà vua nhận Sa-môn Cù-đàm là Thầy, tự quy y Ph
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Câu-tát-la vương Ba-tư-nặc ngữ viết: “Mạt lợi! Tùng kim nhật khứ, Sa-môn Cù-đàm nhân thử sự thị ngã sư, ngã thị bỉ đệ tử. Mạt lợi! Ngã kim tự quy ư Phật, pháp cập Tỳ-kheo chúng, duy nguyện Thế Tôn thọ ngã vị Ưu-bà-tắc, tùng kim nhật thủy, chung thân tự quy, nãi chí mạng tận.” Phật thuyết như thị. Câu-tát-la vương Ba-tư-nặc cập mạt lợi hoàng hậu, văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Này Mạt-lỵ, kể từ hôm nay, Sa-môn Cù-đàm, do sự kiện này là Thầy của tôi, tôi là đệ tử của Ngài. Này Mạt-lỵ, tôi nay tự quy y Phật, Pháp và Tỳ-kheo Tăng. Cúi mong Đức Thế Tôn nhận con làm Ưu-bà-tắc, kể từ hôm nay trọn đời tự quy cho đến tận mạng.</p>
 <p class="viet">Phật thuyết như vậy, Ba-tư-nặc vua nước Câu-tát-la và hoàng hậu Mạt-lỵ sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 216 - T26 0802a03–a09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 216 - T26 0802a03–a09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma216/vi/tue_sy" target="_blank" rel="noopener">ma216/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích

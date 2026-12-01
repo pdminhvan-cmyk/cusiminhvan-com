@@ -1,7 +1,7 @@
 ---
 title: "Nhiếp Đại thừa luận 3: Ngộ nhập duy thức, ví dụ dây và rắn"
 seoTitle: "Nhiếp Đại thừa luận 3: Ngộ nhập duy thức, dây và rắn"
-description: "Nhiếp Đại thừa luận của Vô Trước, bài 3: ai ngộ nhập duy thức, bốn tầm tư, ví dụ thấy dây trong tối tưởng là rắn và cách ngộ nhập cả ba tự tánh; T1594."
+description: "Nhiếp Đại thừa luận của Bồ-tát Vô Trước, bài 3: ai ngộ nhập duy thức, bốn tầm tư, ví dụ thấy dây trong tối tưởng là rắn và cách ngộ nhập cả ba tự tánh; T1594."
 pubDate: 2026-11-30T12:12:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
@@ -13,7 +13,7 @@ faq:
   - { q: "Ai có thể ngộ nhập tướng của cái cần biết?", a: "Luận nói đó là Bồ-tát có dòng tương tục được huân tập bởi sự nghe nhiều giáo pháp Đại thừa, đã gặp và phụng sự vô lượng chư Phật, có thắng giải quyết định, đã tích tập căn lành và đủ tư lương phước trí." }
   - { q: "Ví dụ dây và rắn nói gì?", a: "Trong tối thấy sợi dây tưởng là rắn; biết không có rắn thì cái biết rắn mất, cái biết dây còn. Phân tích kỹ thì dây cũng chỉ là sắc hương vị xúc, nên cái biết dây cũng phải mất. Cũng vậy, sau khi trừ cái thấy đối tượng, cả ý tưởng chỉ có thức cũng phải bỏ." }
   - { q: "Bốn tầm tư là gì?", a: "Là tìm xét danh, nghĩa, tự tánh và sai biệt đều chỉ là ý ngôn, chỉ là giả lập. Cùng với bốn như thật biến trí, đây là cách luận nói để ngộ nhập duy thức tánh." }
-source: "CBETA, T31, no. 1594 (Vô Trước tạo, Huyền Trang dịch) – bản dịch của site"
+source: "CBETA, T31, no. 1594 (Bồ-tát Vô Trước tạo, Ngài Huyền Trang dịch) – bản dịch của site"
 draft: false
 ---
 

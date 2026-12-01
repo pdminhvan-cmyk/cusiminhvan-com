@@ -13,13 +13,13 @@ source: "SuttaCentral — MN 132 (Ānandabhaddekaratta Sutta), Pāḷi Mahāsa�
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà lâm](/tra-cuu/ky-vien/), [Tôn giả A-nan](/tra-cuu/ananda/) đang giảng pháp cho chư Tỷ-kheo ở hội trường. [Đức Phật](/tra-cuu/duc-phat/) xuất thiền đi đến, hỏi ai vừa giảng, rồi bảo chính A-nan trình bày lại. A-nan đọc **bài kệ Nhất Dạ Hiền Giả** (phần tổng thuyết) rồi **phân tích sáu cách** (biệt thuyết): truy tìm và không truy tìm quá khứ, ước vọng và không ước vọng tương lai, bị lôi cuốn và không bị lôi cuốn trong các pháp hiện tại — chạy đủ qua [năm uẩn](/tra-cuu/ngu-uan/). Nghe xong, Thế Tôn khen "Lành thay" và tự mình lặp lại y nguyên bài kệ cùng sáu cách ấy. Đây là bài hiếm hoi trong Trung Bộ mà một bài kệ cốt tủy được chính đệ tử giảng và được Phật ấn khả từng chữ.
+> **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà lâm](/tra-cuu/ky-vien/), [Tôn giả A-nan](/tra-cuu/ananda/) đang giảng pháp cho chư Tỷ-kheo ở hội trường. [Đức Phật](/tra-cuu/duc-phat/) xuất thiền đi đến, hỏi ai vừa giảng, rồi bảo chính Tôn giả A-nan trình bày lại. Tôn giả A-nan đọc **bài kệ Nhất Dạ Hiền Giả** (phần tổng thuyết) rồi **phân tích sáu cách** (biệt thuyết): truy tìm và không truy tìm quá khứ, ước vọng và không ước vọng tương lai, bị lôi cuốn và không bị lôi cuốn trong các pháp hiện tại — chạy đủ qua [năm uẩn](/tra-cuu/ngu-uan/). Nghe xong, Thế Tôn khen "Lành thay" và tự mình lặp lại y nguyên bài kệ cùng sáu cách ấy. Đây là bài hiếm hoi trong Trung Bộ mà một bài kệ cốt tủy được chính đệ tử giảng và được Phật ấn khả từng chữ.
 
 > 🔗 **Song tạng:** Bản Hán tương đương — [MA167 - Kinh A-nan Thuyết](/blog/ma167-kinh-a-nan-thuyet-a-nan-thuyet-kinh/). Bản Hán ngắn hơn: Đức Phật vắng mặt lúc A-nan giảng (ban đêm), chỉ nghe một Tỳ-kheo kể lại lúc hừng sáng rồi cho triệu A-nan, và sau khi ấn khả thì không lặp lại bài kệ; vế hiện tại cũng giữ công thức "hoan lạc – ham muốn – đắm trước – an trú" chứ không chuyển sang hai mươi thân kiến như bản Pāḷi này.
 
 ## Bối cảnh
 
-Khác với [MN131 — Kinh Nhất Dạ Hiền Giả](https://suttacentral.net/mn131) do chính Đức Phật tuyên thuyết, bài kinh này mở ra bằng một cảnh đời thường trong tăng chúng: [Tôn giả A-nan](/tra-cuu/ananda/) — thị giả của Phật — đang đứng lớp cho các Tỷ-kheo tại hội trường (<span class="deva" lang="pi-Deva">उपट्ठानसाला</span> *upaṭṭhānasālā*), "thuyết thị, khích lệ, làm cho phấn khởi, làm cho hoan hỷ". A-nan gọi chư Tỷ-kheo là <span class="deva" lang="pi-Deva">आवुसो</span> *āvuso* ("này các Hiền giả", cách một vị tỳ-kheo gọi huynh đệ), còn với Phật thì xưng "con" và thưa "bạch Thế Tôn".
+Khác với [MN131 — Kinh Nhất Dạ Hiền Giả](https://suttacentral.net/mn131) do chính Đức Phật tuyên thuyết, bài kinh này mở ra bằng một cảnh đời thường trong tăng chúng: [Tôn giả A-nan](/tra-cuu/ananda/) — thị giả của Phật — đang đứng lớp cho các Tỷ-kheo tại hội trường (<span class="deva" lang="pi-Deva">उपट्ठानसाला</span> *upaṭṭhānasālā*), "thuyết thị, khích lệ, làm cho phấn khởi, làm cho hoan hỷ". Tôn giả A-nan gọi chư Tỷ-kheo là <span class="deva" lang="pi-Deva">आवुसो</span> *āvuso* ("này các Hiền giả", cách một vị tỳ-kheo gọi huynh đệ), còn với Phật thì xưng "con" và thưa "bạch Thế Tôn".
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN132 1</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">एवं मे सुतं – एकं समयं भगवा सावत्थियं विहरति जेतवने अनाथपिण्डिकस्स आरामे। तेन खो पन समयेन आयस्मा आनन्दो उपट्ठानसालायं भिक्खूनं धम्मिया कथाय सन्दस्सेति समादपेति समुत्तेजेति सम्पहंसेति, भद्देकरत्तस्स उद्देसञ्‍च विभङ्गञ्‍च भासति। अथ खो भगवा सायन्हसमयं पटिसल्‍लाना वुट्ठितो येनुपट्ठानसाला तेनुपसङ्कमि; उपसङ्कमित्वा पञ्‍ञत्ते आसने निसीदि। निसज्‍ज खो भगवा भिक्खू आमन्तेसि</p>
@@ -32,11 +32,11 @@ Khác với [MN131 — Kinh Nhất Dạ Hiền Giả](https://suttacentral.net/m
 
 <img src="/images/posts/mn132-ananda-giang-phap-v1.webp" alt="Minh hoạ: Tôn giả A-nan giảng pháp cho chư Tỷ-kheo trong hội trường, Đức Phật vừa đến ngồi nghe lúc chiều tà" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
-Vào buổi chiều, Thế Tôn từ thiền tịnh độc cư đứng dậy, đi đến hội trường và ngồi vào chỗ đã soạn. Ngài hỏi chư Tỷ-kheo: ai vừa thuyết pháp, ai đã giảng "Nhất Dạ Hiền Giả, tổng thuyết và biệt thuyết"? Chư Tỷ-kheo thưa: đó là Tôn giả A-nan. Phật liền quay sang hỏi chính A-nan: "Nhưng như thế nào, này A-nan, ông đã giảng tổng thuyết và biệt thuyết?" — mở đường cho A-nan trình bày lại toàn bộ bài giảng.
+Vào buổi chiều, Thế Tôn từ thiền tịnh độc cư đứng dậy, đi đến hội trường và ngồi vào chỗ đã soạn. Ngài hỏi chư Tỷ-kheo: ai vừa thuyết pháp, ai đã giảng "Nhất Dạ Hiền Giả, tổng thuyết và biệt thuyết"? Chư Tỷ-kheo thưa: đó là Tôn giả A-nan. Phật liền quay sang hỏi chính Tôn giả A-nan: "Nhưng như thế nào, này A-nan, ông đã giảng tổng thuyết và biệt thuyết?" — mở đường cho Tôn giả A-nan trình bày lại toàn bộ bài giảng.
 
 ## Lời tổng thuyết (bài kệ Nhất Dạ Hiền Giả)
 
-"Tổng thuyết" (*uddesa*) là phần nêu gọn — ở đây là một bài kệ cô đọng toàn bộ pháp hành; "biệt thuyết" (<span class="deva" lang="pi-Deva">विभङ्ग</span> *vibhaṅga*) là phần giải rộng từng vế. A-nan đáp "Ðúng vậy, bạch Thế Tôn" rồi đọc bài kệ. Bài kệ dựng trên ba thời: quá khứ **đã đoạn tận**, tương lai **chưa đến**, nên chỉ còn **pháp hiện tại** để tuệ quán ngay tại đây; và một lời thúc giục khẩn thiết — "Hôm nay nhiệt tâm làm, ai biết chết ngày mai?", bởi không ai điều đình được với "đại quân thần chết".
+"Tổng thuyết" (*uddesa*) là phần nêu gọn — ở đây là một bài kệ cô đọng toàn bộ pháp hành; "biệt thuyết" (<span class="deva" lang="pi-Deva">विभङ्ग</span> *vibhaṅga*) là phần giải rộng từng vế. Tôn giả A-nan đáp "Ðúng vậy, bạch Thế Tôn" rồi đọc bài kệ. Bài kệ dựng trên ba thời: quá khứ **đã đoạn tận**, tương lai **chưa đến**, nên chỉ còn **pháp hiện tại** để tuệ quán ngay tại đây; và một lời thúc giục khẩn thiết — "Hôm nay nhiệt tâm làm, ai biết chết ngày mai?", bởi không ai điều đình được với "đại quân thần chết".
 
 <div class="kinh"><div class="kinh-head">Bài kệ tổng thuyết - MN132 3</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘एवं खो अहं, भन्ते, भिक्खूनं धम्मिया कथाय सन्दस्सेसिं समादपेसिं समुत्तेजेसिं सम्पहंसेसिं, भद्देकरत्तस्स उद्देसञ्‍च विभङ्गञ्‍च अभासिं – ‘‘अतीतं नान्वागमेय्य, नप्पटिकङ्खे अनागतं। यदतीतं पहीनं तं, अप्पत्तञ्‍च अनागतं॥ ‘‘पच्‍चुप्पन्‍नञ्‍च यो धम्मं, तत्थ तत्थ विपस्सति। असंहीरं असंकुप्पं, तं विद्वा मनुब्रूहये॥ ‘‘अज्‍जेव किच्‍चमातप्पं, को जञ्‍ञा मरणं सुवे। न हि नो सङ्गरं तेन, महासेनेन मच्‍चुना॥ ‘‘एवं विहारिं आतापिं, अहोरत्तमतन्दितं। तं वे भद्देकरत्तोति, सन्तो आचिक्खते मुनि’’॥</p>
@@ -48,7 +48,7 @@ Vào buổi chiều, Thế Tôn từ thiền tịnh độc cư đứng dậy, đ
 
 ## Khuôn chung của sáu cách biệt thuyết
 
-Sang phần biệt thuyết, A-nan tự đặt câu hỏi "Thế nào là…?" rồi tự đáp, cho đủ **sáu cách** — chính là ba thời, mỗi thời một vế sai và một vế đúng:
+Sang phần biệt thuyết, Tôn giả A-nan tự đặt câu hỏi "Thế nào là…?" rồi tự đáp, cho đủ **sáu cách** — chính là ba thời, mỗi thời một vế sai và một vế đúng:
 
 1. mỗi vế mở bằng "Và này các Hiền giả, thế nào là…?";
 2. rồi rà lần lượt qua đủ [năm uẩn](/tra-cuu/ngu-uan/) — sắc, thọ, tưởng, hành, thức;
@@ -123,7 +123,7 @@ Vị **đa văn Thánh đệ tử** thân cận bậc Thánh, thuần thục và
 
 ## Phật ấn khả và lặp lại
 
-Khép phần biệt thuyết, A-nan đọc lại bài kệ một lần nữa rồi thưa: "Như vậy, bạch Thế Tôn, con đã… giảng Nhứt Dạ Hiền Giả, tổng thuyết và biệt thuyết." Đức Phật tán thán hai lần "Lành thay":
+Khép phần biệt thuyết, Tôn giả A-nan đọc lại bài kệ một lần nữa rồi thưa: "Như vậy, bạch Thế Tôn, con đã… giảng Nhứt Dạ Hiền Giả, tổng thuyết và biệt thuyết." Đức Phật tán thán hai lần "Lành thay":
 
 <div class="kinh"><div class="kinh-head">Phật ấn khả - MN132 11</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘साधु, साधु, आनन्द! साधु खो त्वं, आनन्द, भिक्खूनं धम्मिया कथाय सन्दस्सेसि समादपेसि समुत्तेजेसि सम्पहंसेसि, भद्देकरत्तस्स उद्देसञ्‍च विभङ्गञ्‍च अभासि</p>
@@ -132,7 +132,7 @@ Khép phần biệt thuyết, A-nan đọc lại bài kệ một lần nữa r�
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn132/pli/ms" target="_blank" rel="noopener">mn132:11.2–11.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn132/vi/minh_chau" target="_blank" rel="noopener">mn132/vi/minh_chau</a>)</span>
 </div></div>
 
-Theo Chú giải, lời "Lành thay, ông đã làm sáng tỏ cho chư Tỷ-kheo" là Phật khen pháp thoại mà trưởng lão thuyết giảng "với câu cú và văn tự mềm mại và trong sáng". Rồi chính Thế Tôn mở lại bài kệ và lặp lại đầy đủ sáu cách biệt thuyết đúng y như A-nan vừa trình bày, chỉ đổi cách xưng hô từ "này các Hiền giả" sang "này Ānanda" — như một dấu ấn khả trọn vẹn: không chỉ khen, mà tự mình nói lại nguyên văn.
+Theo Chú giải, lời "Lành thay, ông đã làm sáng tỏ cho chư Tỷ-kheo" là Phật khen pháp thoại mà trưởng lão thuyết giảng "với câu cú và văn tự mềm mại và trong sáng". Rồi chính Thế Tôn mở lại bài kệ và lặp lại đầy đủ sáu cách biệt thuyết đúng y như Tôn giả A-nan vừa trình bày, chỉ đổi cách xưng hô từ "này các Hiền giả" sang "này Ānanda" — như một dấu ấn khả trọn vẹn: không chỉ khen, mà tự mình nói lại nguyên văn.
 
 ## Kết kinh
 
@@ -153,7 +153,7 @@ Theo Chú giải, lời "Lành thay, ông đã làm sáng tỏ cho chư Tỷ-khe
 
 **Vì sao hiện tại lại là thân kiến, không phải "hân hoan".** Hai thời quá khứ – tương lai nói về <span class="deva" lang="pi-Deva">नन्दी</span> *nandī* (truy tìm hân hoan nơi cái đã qua / chưa đến). Nhưng với hiện tại, cái trực tiếp trói buộc không phải là mơ tưởng mà là **cái thấy sai về chính mình ngay lúc này** — [thân kiến](/tra-cuu/than-kien/), chấp [năm uẩn](/tra-cuu/ngu-uan/) là ngã theo bốn cách, thành hai mươi vế. "Không bị lôi cuốn" vì thế không phải là dửng dưng, mà là có mặt với hiện tại bằng tuệ quán vô ngã.
 
-**Một bài kinh do đệ tử giảng.** Trong bốn bài cùng chủ đề (xem phần Đối chiếu), đây là bản do A-nan đứng giảng và được Phật ấn khả. Theo Chú giải, khi Phật hỏi "ai vậy?", ngài biết rõ nhưng vẫn hỏi "nhằm mục đích đặt ra vấn đề"; và cụm "ngài xuất khỏi chỗ thiền tịnh" được giải là xuất khỏi sự thể nhập thánh quả (<span class="deva" lang="pi-Deva">फलसमापत्ति</span> *phalasamāpatti*).
+**Một bài kinh do đệ tử giảng.** Trong bốn bài cùng chủ đề (xem phần Đối chiếu), đây là bản do Tôn giả A-nan đứng giảng và được Phật ấn khả. Theo Chú giải, khi Phật hỏi "ai vậy?", ngài biết rõ nhưng vẫn hỏi "nhằm mục đích đặt ra vấn đề"; và cụm "ngài xuất khỏi chỗ thiền tịnh" được giải là xuất khỏi sự thể nhập thánh quả (<span class="deva" lang="pi-Deva">फलसमापत्ति</span> *phalasamāpatti*).
 
 ## Đối chiếu các tạng
 

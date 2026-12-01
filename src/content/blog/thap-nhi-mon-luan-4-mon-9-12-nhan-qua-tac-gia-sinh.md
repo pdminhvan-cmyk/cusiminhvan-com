@@ -13,7 +13,7 @@ faq:
   - { q: "Môn Quán tác giả xét điều gì?", a: "Môn 10 xét bốn cách khổ có thể được tạo ra: tự làm, người khác làm, cả hai cùng làm, không do nhân. Luận cho rằng cả bốn đều không thể có, nên không thể nói khổ có tự tánh." }
   - { q: "Nhân quả ba thời nghĩa là gì?", a: "Môn 11 hỏi nhân có trước quả, sau quả hay cùng lúc với quả. Có trước thì lúc ấy chưa có gì để làm nhân cho; có sau thì quả đã thành, cần gì nhân; cùng lúc thì như hai sừng trâu mọc cùng lúc, không cái nào làm nhân cho cái nào." }
   - { q: "Thập nhị môn luận kết thúc bằng gì?", a: "Bằng môn Quán sinh: đã sinh, chưa sinh và đang sinh đều không sinh. Sinh không thành thì trụ, diệt cũng không thành; hữu vi, vô vi, chúng sinh đều không thành, nên tất cả pháp vô sinh, rốt ráo không tịch." }
-source: "CBETA, T30, no. 1568 (Long Thọ tạo, Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Nhất Chân (phapthihoi.org)"
+source: "CBETA, T30, no. 1568 (Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Nhất Chân (phapthihoi.org)"
 draft: false
 ---
 

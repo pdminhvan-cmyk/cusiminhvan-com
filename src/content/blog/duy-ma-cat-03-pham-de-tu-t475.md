@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "duy-ma-cật", "t475", "đệ tử", "xá-lợi-ph
 work: "Duy-ma-cật Sở Thuyết Kinh (維摩詰所說經) - phẩm 3"
 heroImage: "/images/posts/dai-thua-duy-ma-cat-03-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 3/13 - chữ Hán 弟子品, nhãn Đại Thừa"
-source: "CBETA, T14, no. 475 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
+source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
 ---
 
@@ -33,7 +33,7 @@ Bản Việt trích là của **HT. Thích Duy Lực**; mỗi khối trích ghi 
 <span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 539c17-c27 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_001" target="_blank" rel="noopener">CBETA T0475, quyển 1</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">phapthihoi.org (PDF)</a>, Từ Ân Thiền Đường 1991)</span>
 </div></div>
 
-Duy-ma-cật không chê việc ngồi thiền; ông chỉ nói "không hẳn ngồi đó mới là tĩnh tọa". Thiền đúng nghĩa là tâm không bị cuốn theo ba cõi, định mà vẫn đi đứng nằm ngồi, không bỏ đạo mà vẫn làm việc đời, không đoạn phiền não mà vào Niết-bàn. Kinh Pali cũng không giới hạn chánh niệm trong tư thế ngồi: [MN 10](/blog/mn10-kinh-niem-xu-satipatthana/) dạy biết rõ khi đi, đứng, nằm, ngồi, khi co duỗi tay chân, ăn uống. Và chính Xá-lợi-phất trong [MN 151](/blog/mn151-kinh-khat-thuc-thanh-tinh-pindapataparisuddhi/) được Phật khen vì thường an trú "Không" ngay cả trên đường đi khất thực.
+Duy-ma-cật không chê việc ngồi thiền; ông chỉ nói "không hẳn ngồi đó mới là tĩnh tọa". Thiền đúng nghĩa là tâm không bị cuốn theo ba cõi, định mà vẫn đi đứng nằm ngồi, không bỏ đạo mà vẫn làm việc đời, không đoạn phiền não mà vào Niết-bàn. Kinh Pali cũng không giới hạn chánh niệm trong tư thế ngồi: [MN 10](/blog/mn10-kinh-niem-xu-satipatthana/) dạy biết rõ khi đi, đứng, nằm, ngồi, khi co duỗi tay chân, ăn uống. Và chính Tôn giả Xá-lợi-phất trong [MN 151](/blog/mn151-kinh-khat-thuc-thanh-tinh-pindapataparisuddhi/) được Phật khen vì thường an trú "Không" ngay cả trên đường đi khất thực.
 
 ## Ưu-ba-li: tội tánh không ở trong, ngoài, giữa
 
@@ -74,7 +74,7 @@ Duy-ma-cật không chê việc ngồi thiền; ông chỉ nói "không hẳn ng
 <span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 542a01-a25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_001" target="_blank" rel="noopener">CBETA T0475, quyển 1</a>) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">phapthihoi.org (PDF)</a>)</span>
 </div></div>
 
-Câu chuyện này dễ gây hiểu lầm nếu đọc theo nghĩa đen, như thể Phật không thể bệnh. Kinh Pali ghi rõ Đức Phật có lúc đau lưng, và khi tám mươi tuổi Ngài tự ví thân mình như cỗ xe cũ phải chằng buộc mới đi được (DN 16). Chính kinh Duy-ma-cật cũng để tiếng nói trên không trung xác nhận: Phật ra đời giữa đời ngũ trược nên "thị hiện" pháp như vậy, A-nan cứ lấy sữa. Điều Duy-ma-cật muốn A-nan thấy là tầng sâu hơn: thân sắc thì già bệnh như mọi thân, còn cái làm nên Như Lai là Pháp thân - Phật có danh hiệu "thân là Pháp" (*dhammakāya*, DN 27). Cả hai tầng đều thật; nhầm tầng này với tầng kia mới là chỗ cần sửa.
+Câu chuyện này dễ gây hiểu lầm nếu đọc theo nghĩa đen, như thể Phật không thể bệnh. Kinh Pali ghi rõ Đức Phật có lúc đau lưng, và khi tám mươi tuổi Ngài tự ví thân mình như cỗ xe cũ phải chằng buộc mới đi được (DN 16). Chính kinh Duy-ma-cật cũng để tiếng nói trên không trung xác nhận: Phật ra đời giữa đời ngũ trược nên "thị hiện" pháp như vậy, Tôn giả A-nan cứ lấy sữa. Điều Duy-ma-cật muốn Tôn giả A-nan thấy là tầng sâu hơn: thân sắc thì già bệnh như mọi thân, còn cái làm nên Như Lai là Pháp thân - Phật có danh hiệu "thân là Pháp" (*dhammakāya*, DN 27). Cả hai tầng đều thật; nhầm tầng này với tầng kia mới là chỗ cần sửa.
 
 ## Ý nghĩa
 

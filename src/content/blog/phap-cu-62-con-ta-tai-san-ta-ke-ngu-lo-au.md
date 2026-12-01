@@ -11,17 +11,17 @@ heroAlt: "Pháp Cú 62 — một ông phú hộ ôm giữ kho vàng trong đêm,
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Chưởng khố A-nan ở [Xá-vệ](/tra-cuu/savatthi/) giàu tới tám trăm triệu nhưng keo kiệt khét tiếng, nửa tháng một lần lại dặn con "có của chớ cho ai, phải kiếm thêm nữa". Chết đi, ông tái sinh làm đứa bé ăn mày dị dạng trong xóm nghèo sát thành, rồi một ngày lần về đúng ngôi nhà cũ của chính mình. [Đức Phật](/tra-cuu/duc-phat/) dùng chuyện ấy nói kệ Pháp Cú 62: **"Con tôi, tài sản tôi" — người ngu cứ thế mà khổ; tự ta còn chẳng phải của ta, lấy đâu ra con, lấy đâu ra của.**
+> **Tóm tắt nhanh:** Chưởng khố Tôn giả A-nan ở [Xá-vệ](/tra-cuu/savatthi/) giàu tới tám trăm triệu nhưng keo kiệt khét tiếng, nửa tháng một lần lại dặn con "có của chớ cho ai, phải kiếm thêm nữa". Chết đi, ông tái sinh làm đứa bé ăn mày dị dạng trong xóm nghèo sát thành, rồi một ngày lần về đúng ngôi nhà cũ của chính mình. [Đức Phật](/tra-cuu/duc-phat/) dùng chuyện ấy nói kệ Pháp Cú 62: **"Con tôi, tài sản tôi" — người ngu cứ thế mà khổ; tự ta còn chẳng phải của ta, lấy đâu ra con, lấy đâu ra của.**
 
 ## Câu chuyện: ông phú hộ trở về gõ cửa nhà mình
 
-Ở Xá-vệ có một vị chưởng khố tên A-nan, gia sản lên tới tám trăm triệu. Giàu thì giàu thật, nhưng ông nổi tiếng keo kiệt bậc nhất. Cứ nửa tháng một lần, ông lại triệu tập cả thân tộc để dặn con trai Mūlasiri đúng ba điều: đừng tưởng tám trăm triệu là nhiều, có của thì chớ bao giờ cho ai, và luôn luôn ráng kiếm thêm — vì tiền để lọt qua kẽ tay, dù từng chút, rồi cũng bay sạch. Ông lấy con kiến tha mồi, con ong hút mật ra làm gương chăm chỉ giữ của.
+Ở Xá-vệ có một vị chưởng khố tên Tôn giả A-nan, gia sản lên tới tám trăm triệu. Giàu thì giàu thật, nhưng ông nổi tiếng keo kiệt bậc nhất. Cứ nửa tháng một lần, ông lại triệu tập cả thân tộc để dặn con trai Mūlasiri đúng ba điều: đừng tưởng tám trăm triệu là nhiều, có của thì chớ bao giờ cho ai, và luôn luôn ráng kiếm thêm — vì tiền để lọt qua kẽ tay, dù từng chút, rồi cũng bay sạch. Ông lấy con kiến tha mồi, con ong hút mật ra làm gương chăm chỉ giữ của.
 
 Ít lâu sau, ông chỉ cho con trai chỗ chôn năm kho của cải rồi qua đời, để lại cái tiếng ô danh vì thói bủn xỉn. Nghiệp keo kiệt đưa ông đầu thai vào một xóm Chiên-đà-la nghèo khổ, cả ngàn gia đình làm thuê, ngay kế bên thành Xá-vệ. Lạ thay, từ ngày người mẹ mang thai ông, cả xóm bỗng làm lụng mà chẳng kiếm nổi một hột cơm. Họ bảo nhau phải có kẻ vận đen trong đám, dò ra, rồi đuổi mẹ ông đi.
 
 Người mẹ vất vả lắm mới sinh được đứa con — tay chân mặt mũi đều lệch lạc, trông quái dị như một con quỷ đen. Vậy mà bà vẫn không nỡ bỏ. Đến tuổi đi xin được, bà đặt vào tay con một miếng sành, bảo con tự vào thành khất thực vì mẹ không còn nuôi nổi. Đứa bé lần từng nhà, và rồi — như có gì dẫn lối — nó bước thẳng vào ngôi nhà mà kiếp trước chính nó là chủ. Qua ba gian phòng chẳng ai thấy; đến gian thứ tư, mấy đứa con nhỏ của Mūlasiri hoảng sợ khóc thét. Gia nhân xúm lại đánh đuổi "quái vật", quăng nó ra đống rác.
 
-Vừa lúc ấy, Đức Phật đi khất thực cùng Trưởng lão Ānanda, dừng ngay trước cửa nhà đó. Nghe Trưởng lão hỏi, Ngài kể lại ngọn nguồn. Mūlasiri được gọi tới, nhưng nhìn mãi vẫn không nhận ra kẻ ăn mày là ai. Đức Phật bảo: "Đó là cha ngươi." Mūlasiri không tin. Thế là Ngài bảo đứa bé — tức chưởng khố A-nan kiếp trước — chỉ chỗ năm kho của cải đã chôn. Nó chỉ đúng không sai một kho. Mūlasiri bàng hoàng, tin chắc, rồi xin quy y. Ngay đó, Đức Phật nói lên bài kệ.
+Vừa lúc ấy, Đức Phật đi khất thực cùng Trưởng lão Ānanda, dừng ngay trước cửa nhà đó. Nghe Trưởng lão hỏi, Ngài kể lại ngọn nguồn. Mūlasiri được gọi tới, nhưng nhìn mãi vẫn không nhận ra kẻ ăn mày là ai. Đức Phật bảo: "Đó là cha ngươi." Mūlasiri không tin. Thế là Ngài bảo đứa bé — tức chưởng khố Tôn giả A-nan kiếp trước — chỉ chỗ năm kho của cải đã chôn. Nó chỉ đúng không sai một kho. Mūlasiri bàng hoàng, tin chắc, rồi xin quy y. Ngay đó, Đức Phật nói lên bài kệ.
 
 *(Tích truyện tóm lược theo Chú giải Pháp Cú — Dhammapada-aṭṭhakathā, chuyện "Chưởng khố A-nan" (Ānandaseṭṭhi); không trích nguyên văn.)*
 

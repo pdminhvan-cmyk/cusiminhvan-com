@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "dược sư", "t450", "cứu thoát", "tục mạn
 work: "Dược Sư Lưu Ly Quang Như Lai Bổn Nguyện Công Đức Kinh (藥師琉璃光如來本願功德經) - phần 3"
 heroImage: "/images/posts/dai-thua-duoc-su-03-hero-v1.webp"
 heroAlt: "Kinh Dược Sư phần 3/3 - chữ Hán 續命燈, cảnh thiên nhiên tĩnh lặng, nhãn Đại Thừa"
-source: "CBETA, T14, no. 450 (Huyền Trang dịch) · Bản Việt HT. Thích Trí Quang"
+source: "CBETA, T14, no. 450 (Ngài Huyền Trang dịch) · Bản Việt HT. Thích Trí Quang"
 draft: false
 ---
 
@@ -17,7 +17,7 @@ draft: false
 
 ## Bối cảnh
 
-Phần này có ba nhân vật: A-nan (người nghe nhiều mà vẫn phải tin bằng trí), Bồ-tát Cứu Thoát (người chỉ cách giúp người bệnh), và mười hai vị đại tướng Dược-xoa (những sức mạnh hung dữ đã quy y, nay nguyện bảo hộ). Hình ảnh "Diêm vương ghi sổ" là lối nói của văn hóa thời ấy về luật nghiệp: không ai ghi sổ hộ, chính hành vi để lại dấu vết.
+Phần này có ba nhân vật: Tôn giả A-nan (người nghe nhiều mà vẫn phải tin bằng trí), Bồ-tát Cứu Thoát (người chỉ cách giúp người bệnh), và mười hai vị đại tướng Dược-xoa (những sức mạnh hung dữ đã quy y, nay nguyện bảo hộ). Hình ảnh "Diêm vương ghi sổ" là lối nói của văn hóa thời ấy về luật nghiệp: không ai ghi sổ hộ, chính hành vi để lại dấu vết.
 
 Bản Việt trích là của **HT. Thích Trí Quang**, mỗi khối ghi rõ xuất xứ.
 
@@ -30,7 +30,7 @@ Bản Việt trích là của **HT. Thích Trí Quang**, mỗi khối ghi rõ xu
 <span class="kinh-cite">Hán: CBETA, T14, no. 450, p. 407a17-b09 (<a href="https://cbetaonline.dila.edu.tw/zh/T0450_001" target="_blank" rel="noopener">CBETA T0450</a>; lược dấu ngoặc kép) · Bản dịch HT. Thích Trí Quang (nguồn: <a href="https://www.hongnhu.org/duoc-su-kinh-sam/" target="_blank" rel="noopener">hongnhu.org</a>)</span>
 </div></div>
 
-A-nan nói thẳng điều nhiều người nghĩ: chỉ niệm một danh hiệu mà được bấy nhiêu lợi ích sao? Phật không bắt tin mù quáng; Ngài nói đây là "chỗ thâm sâu khó tin". Lời nhắc "thân người khó được, tin kính Tam bảo khó được" gần với kinh Pali về con rùa mù và lỗ ách (SN 56.47). Niềm tin ở đây là chánh tín, loại tin dẫn đến tu tập, như [Pháp Cú 160](/blog/phap-cu-160-tu-minh-la-noi-nuong-tua-cua-minh/) nhắc: tự mình là chỗ nương của mình.
+Tôn giả A-nan nói thẳng điều nhiều người nghĩ: chỉ niệm một danh hiệu mà được bấy nhiêu lợi ích sao? Phật không bắt tin mù quáng; Ngài nói đây là "chỗ thâm sâu khó tin". Lời nhắc "thân người khó được, tin kính Tam bảo khó được" gần với kinh Pali về con rùa mù và lỗ ách (SN 56.47). Niềm tin ở đây là chánh tín, loại tin dẫn đến tu tập, như [Pháp Cú 160](/blog/phap-cu-160-tu-minh-la-noi-nuong-tua-cua-minh/) nhắc: tự mình là chỗ nương của mình.
 
 ## Bồ-tát Cứu Thoát và người bệnh nặng
 
@@ -117,6 +117,6 @@ Kinh có ba tên; tên thứ ba "Bạt trừ hết thảy nghiệp chướng" n�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T14, no. 450, 藥師琉璃光如來本願功德經, Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T0450_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0450_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
+- **Hán văn:** CBETA, T14, no. 450, 藥師琉璃光如來本願功德經, Ngài Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T0450_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0450_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
 - **Bản Việt:** HT. Thích Trí Quang dịch, Dược Sư Kinh Sám - trích phần kinh văn từ <a href="https://www.hongnhu.org/duoc-su-kinh-sam/" target="_blank" rel="noopener">hongnhu.org</a>, đối chiếu bản PDF tại <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duoc-Su/Duoc-Su-Kinh-Sam-HT-Tri-Quang-Dich.pdf" target="_blank" rel="noopener">phapthihoi.org</a>. Chỉ trích kinh văn, bỏ số chú thích; chính tả giữ theo nguồn.
 - **Đối chiếu:** SN 56.47 Yuga, DN 16 Mahāparinibbāna, Dhammapada 25, 160, 165, 223.

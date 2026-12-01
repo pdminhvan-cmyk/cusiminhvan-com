@@ -12,7 +12,7 @@ faq:
   - { q: "Phẩm Quán hữu vô bàn về điều gì?", a: "Về tự tánh (svabhāva). Long Thọ cho thấy tự tánh mà do duyên tạo thì mâu thuẫn, vì tự tánh phải không tạo tác và không nương cái khác. Từ đó các ý niệm tha tánh, có và không đều không đứng được." }
   - { q: "Kinh Ca-chiên-diên mà phẩm 15 nhắc tới là kinh nào?", a: "Là bài kinh đức Phật dạy Kaccānagotta, trong Pāḷi là SN 12.15, trong Hán tạng là Tạp A-hàm 301. Kinh dạy chánh kiến lìa hai bên có và không, nói pháp theo trung đạo bằng duyên khởi." }
   - { q: "Vì sao chấp có là thường, chấp không là đoạn?", a: "Nếu pháp quyết định có tự tánh thì nó không thể mất, đó là thường kiến. Nếu trước có mà nay không thì cái có tự tánh ấy đã bị cắt đứt, đó là đoạn kiến. Người trí không nương vào cả hai." }
-source: "CBETA, T30, no. 1564 (Long Thọ tạo, Thanh Mục thích, Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh (langmai.org) · Phạn văn GRETIL"
+source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh (langmai.org) · Phạn văn GRETIL"
 draft: false
 ---
 
@@ -49,7 +49,7 @@ Hai kệ đầu đặt định nghĩa: tự tánh là cái *không tạo tác* v
 <span class="kinh-cite">Hán: CBETA, T30n1564, q.3, p.20a23-a24 và p.20b01-b02 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_003" target="_blank" rel="noopener">CBETA T1564_003</a>) · Phạn: Mūlamadhyamakakārikā 15.7 (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>) · Bản dịch Thiền sư Nhất Hạnh (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-huu-vo/" target="_blank" rel="noopener">langmai.org</a>; chính tả giữ theo nguồn)</span>
 </div></div>
 
-Bản Phạn 15.7 nói rõ: trong lời dạy cho Kātyāyana (<em>kātyāyanāvavāde</em>), đức Thế Tôn, bậc thấu rõ có và không, đã bác bỏ cả *có* lẫn *không*. Bài kinh ấy trong Pāḷi là [SN12.15 - Kinh Ca-chiên-diên (Kaccānagotta)](/blog/sn12-15-kinh-ca-chien-dien/), bản dịch HT. Thích Minh Châu (nguồn: <a href="https://suttacentral.net/sn12.15/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral</a>). Kinh dạy rằng ai thấy như thật sự tập khởi của thế gian thì không còn chấp *không có*, ai thấy sự đoạn diệt của thế gian thì không còn chấp *có*; Như Lai nói pháp ở giữa, bằng [duyên khởi](/tra-cuu/duyen-khoi/). Long Thọ đọc bài kinh này như chứng cứ rằng Trung Quán chỉ là trình bày lại [trung đạo](/tra-cuu/trung-dao/) của A-hàm.
+Bản Phạn 15.7 nói rõ: trong lời dạy cho Kātyāyana (<em>kātyāyanāvavāde</em>), đức Thế Tôn, bậc thấu rõ có và không, đã bác bỏ cả *có* lẫn *không*. Bài kinh ấy trong Pāḷi là [SN12.15 - Kinh Ca-chiên-diên (Kaccānagotta)](/blog/sn12-15-kinh-ca-chien-dien/), bản dịch HT. Thích Minh Châu (nguồn: <a href="https://suttacentral.net/sn12.15/vi/minh_chau" target="_blank" rel="noopener">SuttaCentral</a>). Kinh dạy rằng ai thấy như thật sự tập khởi của thế gian thì không còn chấp *không có*, ai thấy sự đoạn diệt của thế gian thì không còn chấp *có*; Như Lai nói pháp ở giữa, bằng [duyên khởi](/tra-cuu/duyen-khoi/). Bồ-tát Long Thọ đọc bài kinh này như chứng cứ rằng Trung Quán chỉ là trình bày lại [trung đạo](/tra-cuu/trung-dao/) của A-hàm.
 
 ## Kệ 10-11: thường kiến và đoạn kiến
 
@@ -81,7 +81,7 @@ Chữ quan trọng là <span class="han">定</span> <span class="hanviet-inline"
 ## Ý nghĩa
 
 - **Tự tánh là gốc của chấp có, chấp không:** buông ý niệm tự tánh thì cặp có và không mất chỗ bám.
-- **Trung Quán đứng trên A-hàm:** phẩm 15 là bằng chứng Long Thọ tự xem mình giải thích lời Phật, không lập giáo lý mới.
+- **Trung Quán đứng trên A-hàm:** phẩm 15 là bằng chứng Bồ-tát Long Thọ tự xem mình giải thích lời Phật, không lập giáo lý mới.
 - **Lìa hai bên không phải lưng chừng:** trung đạo ở đây không là điểm giữa của có và không, mà là thấy duyên khởi nên không cần đến cả hai.
 
 ## Tra cứu trong bài
@@ -110,7 +110,7 @@ Chữ quan trọng là <span class="han">定</span> <span class="hanviet-inline"
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T30, no. 1564, 中論, Long Thọ tạo, Thanh Mục thích, Cưu-ma-la-thập dịch, quyển 3 - <a href="https://cbetaonline.dila.edu.tw/zh/T1564_003" target="_blank" rel="noopener">CBETA T1564_003</a> (CBETA, CC BY-NC-SA).
+- **Hán văn:** CBETA, T30, no. 1564, 中論, Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch, quyển 3 - <a href="https://cbetaonline.dila.edu.tw/zh/T1564_003" target="_blank" rel="noopener">CBETA T1564_003</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** Thiền sư Nhất Hạnh, *Đập vỡ vỏ hồ đào*, phẩm Quán hữu vô - <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-huu-vo/" target="_blank" rel="noopener">langmai.org</a>.
 - **Phạn văn:** Nāgārjuna, *Mūlamadhyamakakārikā*, nhập liệu Douglas Bachman - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>.
 - **Đối chiếu:** SN 12.15 Kaccānagotta (bản Việt HT. Thích Minh Châu, SuttaCentral), MN 72 Aggivacchagotta.

@@ -1,6 +1,6 @@
 ---
 title: "MA28 - Kinh Giáo Hóa Bịnh (Trung A-hàm 28)"
-description: "Cấp Cô Độc nằm chờ chết. Xá-lợi-phất nói mười lần “chớ sợ”, ông ngồi dậy khỏi bệnh, rồi kể lại đêm tối ở cổng thành Vương Xá khi lần đầu đi gặp Phật."
+description: "Cấp Cô Độc nằm chờ chết. Tôn giả Xá-lợi-phất nói mười lần “chớ sợ”, ông ngồi dậy khỏi bệnh, rồi kể lại đêm tối ở cổng thành Vương Xá khi lần đầu đi gặp Phật."
 pubDate: 2026-10-19T09:00:00+07:00
 category: "kinh-dien"
 subcategory: "trung-a-ham"
@@ -8,7 +8,7 @@ tags: ["trung a-hàm", "ma28", "giáo hóa bịnh kinh", "cấp cô độc", "an
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma28-hero-v1.webp"
 heroAlt: "Tôn giả Xá-lợi-phất ngồi bên giường bệnh của Trưởng giả Cấp Cô Độc — Kinh Giáo Hóa Bịnh, Trung A-hàm 28"
-source: "SuttaCentral — MA 28 教化病經 (Taishō T26, tr. 458b–461b) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 28 教化病經 (Taishō T26, tr. 458b–461b) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -27,7 +27,7 @@ Nơi thuyết là nước Xá-vệ (<span class="han">舍衛國</span> <span cla
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Xá-vệ quốc, tại Thắng Lâm Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm Lâm Lâm, vườn Cấp Cô Độc.</p>
-<span class="kinh-cite">MA 28 - T26 0458c01–c02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0458c01–c02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 (Bản Việt ghi "rừng Thắng Lâm Lâm Lâm" — chữ "Lâm" bị lặp khi chép; Hán chỉ có <span class="han">勝林</span>, "rừng Thắng Lâm".)
@@ -43,7 +43,7 @@ Trưởng giả mang bệnh nguy kịch (<span class="han">疾病危篤</span> <
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, trưởng giả Cấp Cô Độc tật bệnh nguy đốc, ư thị, trưởng giả Cấp Cô Độc cáo nhất sử nhân: “Nhữ vãng nghệ Phật, vị ngã khể thủ lễ Thế Tôn túc, vấn tấn Thế Tôn, thánh thể khang cường, an khoái vô bệnh, khởi cư khinh tiện, khí lực như thường da? Tác như thị ngữ: ‘Trưởng giả Cấp Cô Độc khể thủ Phật túc, vấn tấn Thế Tôn: “Thánh thể khang cường, an khoái vô bệnh, khởi cư khinh tiện, khí lực như thường da?”’ Nhữ ký vị ngã vấn tấn Phật dĩ, vãng nghệ tôn giả Xá-lê Tử sở, vị ngã khể thủ lễ bỉ túc dĩ, vấn tấn tôn giả, thánh thể khang cường, an khoái vô bệnh, khởi cư khinh tiện, khí lực như thường bất? Tác như thị ngữ: ‘Trưởng giả Cấp Cô Độc khể thủ tôn giả Xá-lê Tử túc, vấn tấn tôn giả: “Thánh thể khang cường, an khoái vô bệnh, khởi cư khinh tiện, khí lực như thường bất?” Tôn giả Xá-lê Tử! Trưởng giả Cấp Cô Độc tật bệnh cực khốn, kim chí nguy đốc, trưởng giả Cấp Cô Độc chí tâm dục kiến tôn giả Xá-lê Tử, nhiên thể chí luy phạp, vô lực khả lai nghệ tôn giả Xá-lê Tử sở. Thiện tai! Tôn giả Xá-lê Tử! Vi từ mẫn cố, nguyện vãng chí trưởng giả Cấp Cô Độc gia.’”</p>
 <p class="viet">Bấy giờ Trưởng giả Cấp Cô Độc mang bệnh nguy kịch. Trưởng giả bảo người giúp việc rằng:</p>
 <p class="viet">“Ngươi hãy đi đến chỗ Đức Phật, vì ta mà đảnh lễ dưới chân Đức Thế Tôn hỏi thăm sức khỏe, xem Thánh thể có được an khang, khỏe mạnh, không bệnh tật, đi đứng thoải mái, khí lực có được bình thường không? Rồi nói như vầy: ‘Trưởng giả Cấp Cô Độc cúi đầu đảnh lễ dưới chân Phật, thăm hỏi Đức Thế Tôn Thánh thể có được an khang, khỏe mạnh, không bệnh tật, đi đứng thoải mái, khí lực có được bình thường không?’ Sau khi ngươi đã vì ta mà thăm hỏi Đức Thế Tôn rồi, hãy đi đến chỗ Tôn giả Xá-lợi-phất, hãy vì ta mà đảnh lễ dưới chân ngài rồi hỏi thăm Tôn giả xem Thánh thể có được an khang, khỏe mạnh, không bệnh tật, đi đứng thoải mái, khí lực có được bình thường không? Rồi nói như vầy: ‘Trưởng giả Cấp Cô Độc cúi đầu đảnh lễ dưới chân Tôn giả Xá-lợi-phất, thăm hỏi Thánh thể có được an khang, khỏe mạnh, không bệnh tật, đi đứng thoải mái, khí lực có được bình thường không? Bạch Tôn giả Xá-lợi-phất, Trưởng giả Cấp Cô Độc đang mang bệnh tật rất ngặt, nay đã đến hồi nguy kịch. Trưởng giả Cấp Cô Độc với tâm chí thiết rất muốn được gặp Tôn giả Xá-lợi-phất, nhưng cơ thể quá yếu đuối không còn chút khí lực để đi đến chỗ Tôn giả Xá-lợi-phất được. Lành thay, Tôn giả Xá-lợi-phất, xin ngài hãy vì lòng từ, mong ngài đến nhà Trưởng giả Cấp Cô Độc.’”</p>
-<span class="kinh-cite">MA 28 - T26 0458c02–c16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0458c02–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 Người ấy đến Phật, đảnh lễ, đứng một bên, nói lại lời hỏi thăm. Thế Tôn đáp bằng một lời chúc: mong trưởng giả an ổn khoái lạc, và mong cả trời, người, a-tu-la, càn-thát-bà, la-sát cùng các loài khác được thân an ổn khoái lạc.
@@ -55,12 +55,12 @@ Người ấy đến Phật, đảnh lễ, đứng một bên, nói lại lời 
 <p class="viet">“Bạch Thế Tôn, Trưởng giả Cấp Cô Độc cúi đầu đảnh lễ dưới chân Phật, thăm hỏi Đức Thế Tôn Thánh thể có được an khang, khỏe mạnh, không bệnh tật, đi đứng thoải mái, khí lực có được bình thường không?”</p>
 <p class="viet">Đức Thế Tôn bảo sứ giả rằng:</p>
 <p class="viet">“Mong cho Trưởng giả Cấp Cô Độc an hưởng khoái lạc. Mong cho Chư Thiên, A-tu-la, Càn-thát-bà, La-sát và các chủng loại khác, thân thể được an ổn khoái lạc”.</p>
-<span class="kinh-cite">MA 28 - T26 0458c17–c22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0458c17–c22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý: bản Việt kể "Chư Thiên, A-tu-la, Càn-thát-bà, La-sát" — sót "người"; Hán là <span class="han">令天及人、阿修羅、揵塔惒、羅剎</span> <span class="hanviet-inline">(lệnh thiên cập nhân, A-tu-la, kiền tháp hòa, la-sát)</span>, "trời **và người**, a-tu-la, càn-thát-hòa, la-sát". Học giả Anālayo ghi nhận lời chúc này là một khuôn văn lặp lại nhiều lần trong Trung A-hàm, còn bản Pāḷi tương đương SN 55.26 không có — Anālayo, *A Comparative Study of the Majjhima-nikāya*, vol. 1, tr. 521, chú 383, thứ cấp.)
 
-Người ấy ghi nhớ, đảnh lễ, đi quanh Phật ba vòng rồi đến chỗ Xá-lợi-phất, ngồi một bên, nói lại lời hỏi thăm và lời thỉnh. Tôn giả im lặng nhận lời; sứ giả đi quanh ba vòng rồi về.
+Người ấy ghi nhớ, đảnh lễ, đi quanh Phật ba vòng rồi đến chỗ Tôn giả Xá-lợi-phất, ngồi một bên, nói lại lời hỏi thăm và lời thỉnh. Tôn giả im lặng nhận lời; sứ giả đi quanh ba vòng rồi về.
 
 <div class="kinh"><div class="kinh-head">Xá-lợi-phất nhận lời - MA 28 ¶7–9</div><div class="kinh-body">
 <p class="han">於是，使人聞佛所說，善受善持，稽首佛足，繞三匝而去，往詣尊者舍梨子所，稽首禮足，却坐一面，白曰：「尊者舍梨子！長者給孤獨稽首尊者舍梨子足，問訊尊者：『聖體康強，安快無病，起居輕便，氣力如常不？』尊者舍梨子！長者給孤獨疾病極困，今至危篤，長者給孤獨至心欲見尊者舍梨子，然體至羸乏，無力可來詣尊者舍梨子所。善哉！尊者舍梨子！為慈愍故，往詣長者給孤獨家。」尊者舍梨子即為彼故，默然而受。於是，使人知尊者舍梨子默然受已，即從坐起，稽首作禮，繞三匝而去。</p>
@@ -68,7 +68,7 @@ Người ấy ghi nhớ, đảnh lễ, đi quanh Phật ba vòng rồi đến ch
 <p class="viet">Người giúp việc nghe Phật dạy như thế, ghi nhớ kỹ, cúi đầu đảnh lễ dưới chân Phật, đi quanh ba vòng, rồi đi đến Tôn giả Xá-lợi-phất, cúi đầu đảnh lễ rồi ngồi sang một bên và thưa rằng:</p>
 <p class="viet">“Bạch Tôn giả Xá-lợi-phất, Trưởng giả Cấp Cô Độc cúi đầu đảnh lễ dưới chân ngài, xin thăm hỏi Tôn giả Thánh thể có được an khang, khỏe mạnh, không bệnh tật, đi đứng thoải mái, khí lực có được bình thường không? Bạch Tôn giả Xá-lợi-phất, Trưởng giả Cấp Cô Độc đang mang bệnh tật rất hiểm nghèo, nay đã đến hồi nguy kịch. Trưởng giả Cấp Cô Độc với tâm chí thiết rất muốn được gặp Tôn giả Xá-lợi-phất, nhưng cơ thể quá yếu đuối, không còn chút khí lực để đi đến chỗ Tôn giả Xá-lợi-phất được. Lành thay, Tôn giả Xá-lợi-phất, xin ngài hãy vì lòng từ, mong ngài đến nhà Trưởng giả Cấp Cô Độc”.</p>
 <p class="viet">Tôn giả Xá-lợi-phất liền im lặng nhận lời. Bấy giờ sứ giả biết Tôn giả Xá-lợi-phất đã im lặng nhận lời, bèn rời chỗ ngồi đứng dậy, đi quanh ba vòng rồi ra về.</p>
-<span class="kinh-cite">MA 28 - T26 0458c22–0459a04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0458c22–0459a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Xá-lợi-phất đến thăm bệnh
@@ -84,7 +84,7 @@ Sáng hôm sau, Tôn giả khoác y, ôm bát đến nhà trưởng giả (kinh 
 <p class="viet">“Bệnh trạng của Trưởng giả hôm nay thế nào? Ăn uống được nhiều ít? Sự đau đớn giảm dần không đến nỗi tăng thêm chăng?”</p>
 <p class="viet">Trưởng giả Cấp Cô Độc trả lời rằng:</p>
 <p class="viet">“Bệnh tình của con rất nguy kịch, ăn uống chẳng được gì cả. Sự đau đớn chỉ tăng thêm chứ không thấy giảm bớt chút nào”.</p>
-<span class="kinh-cite">MA 28 - T26 0459a04–a12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0459a04–a12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 (Chữ "lhỏi giường" trong bản Việt là lỗi gõ của "khỏi giường"; Hán <span class="han">便欲從床而起</span> <span class="hanviet-inline">(tiện dục tùng sàng nhi khởi)</span>, "muốn từ giường ngồi dậy".)
@@ -106,7 +106,7 @@ Nghe ông đáp xong, Tôn giả nói ngay một bài pháp. Bài pháp gồm **
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả Xá-lê Tử cáo viết: “Trưởng giả mạc bố! Trưởng giả mạc bố! Sở dĩ giả hà? Nhược ngu si phàm phu thành tựu bất tín, thân hoại mạng chung, thú chí ác xứ, sinh địa ngục trung. Trưởng giả kim nhật vô hữu bất tín, duy hữu thượng tín, trưởng giả nhân thượng tín cố, hoặc diệt khổ thống, sinh cực khoái lạc, nhân thượng tín cố, hoặc đắc Tư-đà-hàm quả, hoặc A-na-hàm quả, trưởng giả bản dĩ đắc Tu-đà-hoàn.</p>
 <p class="viet">Tôn giả Xá-lợi-phất bảo rằng:</p>
 <p class="viet">“Này Trưởng giả chớ sợ. Vì sao vậy? Vì nếu là kẻ phàm phu ngu si, thành tựu bất tín, thì khi thân hoại mạng chung sẽ đi thẳng đến ác xứ, sanh vào địa ngục. Còn Trưởng giả ngày nay không hề có sự bất tín, mà chỉ có sự thượng tín. Do thượng tín ấy Trưởng giả sẽ diệt được sự đau nhức khổ sở, lại sanh ra khoái lạc vô cùng; hoặc do thượng tín ấy sẽ chứng quả Tư-đà-hàm hay quả A-na-hàm, vì Trưởng giả vốn đã chứng quả Tu-đà-hoàn.</p>
-<span class="kinh-cite">MA 28 - T26 0459a12–a17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0459a12–a17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma28-muoi-loi-cho-so-v1.webp" alt="Sơ đồ mười lời chớ sợ trong MA28: khuôn năm bước và mười cặp — bất tín/thượng tín, ác giới/thiện giới, không đa văn/đa văn, xan tham/huệ thí, ác tuệ/thiện tuệ, tà kiến/chánh kiến, tà chí/chánh chí, tà giải/chánh giải, tà thoát/chánh thoát, tà trí/chánh trí" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -123,7 +123,7 @@ Phàm phu "thành tựu bất tín" (<span class="han">成就不信</span>); tr�
 <p class="han">若愚癡凡夫因惡戒故，身壞命終，趣至惡處，生地獄中。長者無有惡戒，唯有善戒，</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ngu si phàm phu nhân ác giới cố, thân hoại mạng chung, thú chí ác xứ, sinh địa ngục trung. Trưởng giả vô hữu ác giới, duy hữu thiện giới,</p>
 <p class="viet">Vì nếu là kẻ phàm phu ngu si do ác giới, thì khi thân hoại mạng chung sẽ đi thẳng đến ác xứ, sanh vào địa ngục. Còn Trưởng giả không hề có ác giới, mà Trưởng giả chỉ có thiện giới.</p>
-<span class="kinh-cite">MA 28 - T26 0459a18–a20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0459a18–a20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Không đa văn → đa văn
@@ -134,7 +134,7 @@ Phàm phu "thành tựu bất tín" (<span class="han">成就不信</span>); tr�
 <p class="han">若愚癡凡夫因不多聞，身壞命終，趣至惡處，生地獄中。長者無不多聞，唯有多聞，</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ngu si phàm phu nhân bất đa văn, thân hoại mạng chung, thú chí ác xứ, sinh địa ngục trung. Trưởng giả vô bất đa văn, duy hữu đa văn,</p>
 <p class="viet">Vì nếu là kẻ phàm phu ngu si không có đa văn, thì khi thân hoại mạng chung sẽ đi thẳng đến ác xứ, sanh vào địa ngục. Còn Trưởng giả không hề có sự không đa văn.</p>
-<span class="kinh-cite">MA 28 - T26 0459a23–a25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0459a23–a25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý: ở đoạn này bản Việt chỉ có "Còn Trưởng giả không hề có sự không đa văn" — sót vế "mà chỉ có đa văn"; Hán đủ hai vế <span class="han">長者無不多聞，唯有多聞</span> <span class="hanviet-inline">(trưởng giả vô bất đa văn, duy hữu đa văn)</span>.)
@@ -147,7 +147,7 @@ Xan tham (<span class="han">慳貪</span>) là keo kiệt, bám giữ của cả
 <p class="han">若愚癡凡夫因慳貪故，身壞命終，趣至惡處，生地獄中。長者無有慳貪，唯有惠施，</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ngu si phàm phu nhân xan tham cố, thân hoại mạng chung, thú chí ác xứ, sinh địa ngục trung. Trưởng giả vô hữu xan tham, duy hữu huệ thí,</p>
 <p class="viet">Vì nếu là kẻ phàm phu ngu si nhân có sự xan tham, thì khi thân hoại mạng chung sẽ đi thẳng đến ác xứ, sanh vào địa ngục. Còn Trưởng giả không hề có xan tham mà chỉ có huệ thí.</p>
-<span class="kinh-cite">MA 28 - T26 0459a28–0459b01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0459a28–0459b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 5. Ác tuệ → thiện tuệ
@@ -156,7 +156,7 @@ Xan tham (<span class="han">慳貪</span>) là keo kiệt, bám giữ của cả
 <p class="han">若愚癡凡夫因惡慧故，身壞命終，趣至惡處，生地獄中。長者無有惡慧，唯有善慧，</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ngu si phàm phu nhân ác tuệ cố, thân hoại mạng chung, thú chí ác xứ, sinh địa ngục trung. Trưởng giả vô hữu ác tuệ, duy hữu thiện tuệ,</p>
 <p class="viet">Vì nếu là kẻ phàm phu ngu si nhân có ác tuệ, thì khi thân hoại mạng chung sẽ đi thẳng đến ác xứ, sanh vào địa ngục. Còn Trưởng giả không hề có ác tuệ mà chỉ có thiện tuệ.</p>
-<span class="kinh-cite">MA 28 - T26 0459b04–b06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0459b04–b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 6. Tà kiến → chánh kiến
@@ -167,7 +167,7 @@ Từ đoạn này trở đi, mỗi cặp là một chữ "tà" (<span class="han
 <p class="han">若愚癡凡夫因邪見故，身壞命終，趣至惡處，生地獄中。長者無有邪見，唯有正見，</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ngu si phàm phu nhân tà kiến cố, thân hoại mạng chung, thú chí ác xứ, sinh địa ngục trung. Trưởng giả vô hữu tà kiến, duy hữu chính kiến,</p>
 <p class="viet">Vì nếu là kẻ phàm phu ngu si nhân có tà kiến, thì khi thân hoại mạng chung sẽ đi thẳng đến ác xứ, sanh vào địa ngục. Còn Trưởng giả không hề có tà kiến mà chỉ có chánh kiến.</p>
-<span class="kinh-cite">MA 28 - T26 0459b09–b11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0459b09–b11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 7. Tà chí → chánh chí
@@ -178,7 +178,7 @@ Hán là <span class="han">邪志</span> / <span class="han">正志</span> <span
 <p class="han">若愚癡凡夫因邪志故，身壞命終，趣至惡處，生地獄中。長者無有邪志，唯有正志，</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ngu si phàm phu nhân tà chí cố, thân hoại mạng chung, thú chí ác xứ, sinh địa ngục trung. Trưởng giả vô hữu tà chí, duy hữu chính chí,</p>
 <p class="viet">Vì nếu là kẻ phàm phu ngu si nhân có tà tư duy, thì khi thân hoại mạng chung sẽ đi thẳng đến ác xứ, sanh vào địa ngục. Còn Trưởng giả không hề có tà chí mà chỉ có chánh chí.</p>
-<span class="kinh-cite">MA 28 - T26 0459b14–b16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0459b14–b16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 8. Tà giải → chánh giải
@@ -187,7 +187,7 @@ Hán là <span class="han">邪志</span> / <span class="han">正志</span> <span
 <p class="han">若愚癡凡夫因邪解故，身壞命終，趣至惡處，生地獄中。長者無有邪解，唯有正解，</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ngu si phàm phu nhân tà giải cố, thân hoại mạng chung, thú chí ác xứ, sinh địa ngục trung. Trưởng giả vô hữu tà giải, duy hữu chính giải,</p>
 <p class="viet">Vì nếu là kẻ phàm phu ngu si nhân có tà giải, thì khi thân hoại mạng chung sẽ đi thẳng đến ác xứ, sanh vào địa ngục. Còn Trưởng giả không hề có tà giải mà chỉ có chánh giải.</p>
-<span class="kinh-cite">MA 28 - T26 0459b19–b21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0459b19–b21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 9. Tà thoát → chánh thoát
@@ -196,7 +196,7 @@ Hán là <span class="han">邪志</span> / <span class="han">正志</span> <span
 <p class="han">若愚癡凡夫因邪脫故，身壞命終，趣至惡處，生地獄中。長者無有邪脫，唯有正脫，</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ngu si phàm phu nhân tà thoát cố, thân hoại mạng chung, thú chí ác xứ, sinh địa ngục trung. Trưởng giả vô hữu tà thoát, duy hữu chính thoát,</p>
 <p class="viet">Vì nếu là kẻ phàm phu ngu si nhân có tà thoát, thì khi thân hoại mạng chung sẽ đi thẳng đến ác xứ, sanh vào địa ngục. Còn Trưởng giả không hề có tà thoát mà chỉ có chánh thoát.</p>
-<span class="kinh-cite">MA 28 - T26 0459b24–b26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0459b24–b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 10. Tà trí → chánh trí
@@ -207,7 +207,7 @@ Hán là <span class="han">邪志</span> / <span class="han">正志</span> <span
 <p class="han">若愚癡凡夫因邪智故，身壞命終，趣至惡處，生地獄中。長者無有邪智，唯有正智，長者因正智故，或滅苦痛，生極快樂，因正智故，或得斯陀含果，或阿那含果，長者本已得須陀洹。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ngu si phàm phu nhân tà trí cố, thân hoại mạng chung, thú chí ác xứ, sinh địa ngục trung. Trưởng giả vô hữu tà trí, duy hữu chính trí, trưởng giả nhân chính trí cố, hoặc diệt khổ thống, sinh cực khoái lạc, nhân chính trí cố, hoặc đắc Tư-đà-hàm quả, hoặc A-na-hàm quả, trưởng giả bản dĩ đắc Tu-đà-hoàn.”</p>
 <p class="viet">Vì nếu là kẻ phàm phu ngu si nhân có tà trí, thì khi thân hoại mạng chung sẽ đi thẳng đến ác xứ, sanh vào địa ngục. Còn Trưởng giả không hề có tà trí mà chỉ có chánh trí. Do chánh trí ấy Trưởng giả sẽ diệt được sự đau nhức khổ sở, lại sanh ra khoái lạc vô cùng; hoặc do chánh trí ấy sẽ chứng quả Tư-đà-hàm hay quả A-na-hàm vì trưởng giả vốn đã chứng quả Tu-đà-hoàn”.</p>
-<span class="kinh-cite">MA 28 - T26 0459c01–c05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0459c01–c05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp mười lời "chớ sợ"
@@ -238,10 +238,10 @@ Nghe xong, bệnh trưởng giả liền khỏi (<span class="han">長者病即�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, trưởng giả bệnh tức đắc sai, bình phục như cố, tùng ngọa khởi tọa, thán tôn giả Xá-lê Tử viết: “Thiện tai! Thiện tai! Vi bệnh thuyết pháp. Thậm kỳ! Thậm đặc! Tôn giả Xá-lê Tử! Ngã văn giáo hóa bệnh pháp, khổ thống tức diệt, sinh cực khoái lạc. Tôn giả Xá-lê Tử! Ngã kim bệnh sai, bình phục như cố.</p>
 <p class="viet">Bấy giờ bệnh trạng của Trưởng giả Cấp Cô Độc liền được thuyên giảm, bình phục như cũ, rời chỗ nằm ngồi dậy, khen Tôn giả Xá-lợi-phất rằng:</p>
 <p class="viet">“Lành thay! Lành thay! Ngài thuyết pháp cho bệnh nhân, thật kỳ diệu, thật hy hữu! Thưa Tôn giả Xá-lợi-phất, khi con nghe xong bài pháp giáo hóa cho bệnh nhân ấy liền chấm dứt thống khổ, lại sanh khoái lạc vô cùng. Bạch Tôn giả Xá-lợi-phất, bây giờ bệnh con đã thuyên giảm hẳn, bình phục như cũ.</p>
-<span class="kinh-cite">MA 28 - T26 0459c05–c09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0459c05–c09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
-Rồi ông bắt đầu kể một câu chuyện cũ — chiếm hơn nửa kinh — về lần đầu gặp Phật và việc dựng tinh xá. Tuệ Sỹ chú: "Từ đây trở xuống, nội dung tương đương được tìm thấy trong luật bộ Pāli, Vin. ii. 154. Cf. Tứ phần 50 (938b21tt)" (tr. 209, chú thích 5).
+Rồi ông bắt đầu kể một câu chuyện cũ — chiếm hơn nửa kinh — về lần đầu gặp Phật và việc dựng tinh xá. HT. Thích Tuệ Sỹ chú: "Từ đây trở xuống, nội dung tương đương được tìm thấy trong luật bộ Pāli, Vin. ii. 154. Cf. Tứ phần 50 (938b21tt)" (tr. 209, chú thích 5).
 
 <img src="/images/posts/ma28-dien-bien-v1.webp" alt="Sơ đồ diễn biến chuyện Cấp Cô Độc kể lại trong MA28: nhà trưởng giả ở Vương Xá sửa cỗ, nghe danh Phật, đêm ra cổng thành, vị trời Mật-khí khuyên đi, gặp Phật ở Trúc Lâm, thấy Tứ đế và quy y, thỉnh Phật về Xá-vệ, chọn vườn Thắng Lâm, tranh tụng, trải tiền, dựng mười sáu dãy nhà lớn" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
@@ -258,7 +258,7 @@ Ngày trước, vì có chút việc, ông đến thành [Vương Xá](/tra-cuu/
 <p class="viet">“—Ông vì việc hôn nhân hay vì lễ hội rước dâu, việc thỉnh Quốc vương hay việc mời Đại thần, mà lại sắm sửa tiệc cơm, mở cuộc đãi đằng lớn như vậy?</p>
 <p class="viet">“Lúc ấy vị Trưởng giả kia liền trả lời con rằng:</p>
 <p class="viet">“—Tôi không phải vì việc hôn nhân, việc thỉnh Quốc vương hay việc mời Đại thần, nhưng tôi sắm sửa tiệc cơm, thi thiết cuộc đại thí, vì sáng nay tôi sẽ cúng cơm cho Đức Phật và chúng Tỳ-kheo.</p>
-<span class="kinh-cite">MA 28 - T26 0459c09–c22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0459c09–c22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Lần đầu nghe danh Phật
@@ -284,7 +284,7 @@ Ngày trước, vì có chút việc, ông đến thành [Vương Xá](/tra-cuu/
 <p class="viet">“—Đức Thế Tôn bây giờ đang ở nơi nào? Tôi muốn đi đến thăm.</p>
 <p class="viet">“Bấy giờ vị Trưởng giả kia trả lời con rằng:</p>
 <p class="viet">“—Đức Thế Tôn hiện đang ở thành Vương Xá, trong rừng Trúc, vườn Ca-lan-đa. Ông có muốn đến đó thì tùy ý.</p>
-<span class="kinh-cite">MA 28 - T26 0459c22–0460a04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0459c22–0460a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Đêm tối ở cổng thành
@@ -296,7 +296,7 @@ Ngày trước, vì có chút việc, ông đến thành [Vương Xá](/tra-cuu/
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tôn giả Xá-lê Tử! Ngã tác thị niệm: ‘Nhược tốc hiểu giả, tật vãng kiến Phật.’ Tôn giả Xá-lê Tử! Ngã thời chí tâm dục vãng kiến Phật, tức ư kỳ dạ sinh trú minh tưởng, tiện tùng trưởng giả gia xuất, vãng chí thành tức môn. Thị thời, thành tức môn trung hữu nhị trực sĩ, nhất trực sơ dạ, ngoại khách sử nhập, bất lệnh hữu ngại, nhất trực hậu dạ, nhược khách sử xuất, diệc bất tác ngại. Tôn giả Xá-lê Tử! Ngã phục tác thị niệm: ‘Dạ thượng vị hiểu.’ Sở dĩ giả hà? Thành tức môn trung hữu nhị trực sĩ, nhất trực sơ dạ, ngoại khách sử nhập, bất lệnh hữu ngại, nhất trực hậu dạ, nhược khách sử xuất, diệc bất tác ngại. Tôn giả Xá-lê Tử! Xuất thành tức môn, xuất ngoại bất cửu, minh diệt hoàn ám. Tôn giả Xá-lê Tử! Ngã tiện khủng bố, cử thân mao thụ, mạc lệnh nhân, phi nhân lai xúc nhiễu ngã.</p>
 <p class="viet">“Bạch Tôn giả Xá-lợi-phất, lúc ấy con nghĩ thế này: ‘Mong cho mau sáng để nhanh chóng đi đến thăm Phật.’ Bạch Tôn giả Xá-lợi-phất, bấy giờ với tâm chí thành, con muốn đến thăm Phật, nên lúc đang đêm ấy mà tưởng đã sáng rồi, liền từ nhà vị Trưởng giả kia ra đi, đến trạm dừng nơi cổng thành. Bấy giờ tại trạm dừng nơi cổng thành có hai người lính gác, một người gác đầu hôm thì cho hành khách bên ngoài vào thành, không làm trở ngại gì, một người gác cuối đêm thì cho hành khách ở trong thành đi ra cũng không làm trở ngại gì. Thưa Tôn giả Xá-lợi-phất, con lại nghĩ thế này: ‘Đêm hãy còn chưa sáng lắm. Vì sao vậy? Vì ở tại cổng thành có hai người lính gác; một người gác đầu hôm thì cho hành khách bên ngoài vào thành, không làm trở ngại gì; một người gác cuối đêm thì cho hành khách ở trong thành đi ra cũng không làm trở ngại gì’.</p>
 <p class="viet">Thưa Tôn giả Xá-lợi-phất, con vượt qua trạm dừng chân ở cửa thành để đi ra bên ngoài không lâu, ánh sáng biến mất và trời tối hẳn lại. Bạch Tôn giả Xá-lợi-phất, toàn thân lông dựng ngược, con liền sợ hãi, mong sao đừng có người nào hay loài phi nhân đến xúc nhiễu con.</p>
-<span class="kinh-cite">MA 28 - T26 0460a04–a15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0460a04–a15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Vị trời Mật-khí
@@ -307,10 +307,10 @@ Ngay tại cổng thành có một vị trời, ánh sáng chiếu khắp từ t
 <p class="han">「時，城息門而有一天，從王舍城至竹林加蘭哆園，光明普照，來語我言：『長者莫怖！長者莫怖！所以者何？我本前世是汝朋友，名密器，年少極相愛念。長者！我本昔時往詣尊者大目乾連所，稽首禮足，却坐一面，尊者大目乾連為我說法，勸發渴仰，成就歡喜，無量方便為我說法，勸發渴仰，成就歡喜已，賜三自歸，見授五戒。長者！我因三歸，受持五戒，身壞命終，生四天王天，住此城息門中。長者速去，長者速去，去實勝住。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thời, thành tức môn nhi hữu nhất thiên, tùng Vương Xá thành chí Trúc Lâm gia lan đa viên, quang minh phổ chiếu, lai ngữ ngã ngôn: ‘Trưởng giả mạc bố! Trưởng giả mạc bố! Sở dĩ giả hà? Ngã bản tiền thế thị nhữ bằng hữu, danh Mật-khí, niên thiểu cực tương ái niệm. Trưởng giả! Ngã bản tích thời vãng nghệ tôn giả đại mục can liên sở, khể thủ lễ túc, khước tọa nhất diện, tôn giả đại mục can liên vị ngã thuyết pháp, khuyến phát khát ngưỡng, thành tựu hoan hỷ, vô lượng phương tiện vị ngã thuyết pháp, khuyến phát khát ngưỡng, thành tựu hoan hỷ dĩ, tứ tam tự quy, kiến thụ ngũ giới. Trưởng giả! Ngã nhân tam quy, thọ trì ngũ giới, thân hoại mạng chung, sinh tứ thiên vương thiên, trụ thử thành tức môn trung. Trưởng giả tốc khứ, trưởng giả tốc khứ, khứ thật thắng trụ.’</p>
 <p class="viet">Bấy giờ, tại trại dừng chân ở cửa thành có một vị trời, từ thành Vương xá đến Trúc lâm, vườn Ca-lan-đà, ánh sáng tỏa chiếu khắp nơi, đến bảo con rằng: ‘Này Trưởng giả, chớ sợ. Vì sao vậy? Tôi đời trước đây vốn là bằng hữu của ông, tên thật là Mật-khí, vào lúc còn trẻ tuổi chúng ta rất yêu mến nhau. Này Trưởng giả, thuở xưa ấy, tôi đi đến chỗ Tôn giả Đại Mục-kiền-liên, cúi đầu đảnh lễ dưới chân rồi ngồi sang một bên. Tôn giả Đại Mục-kiền-liên thuyết pháp cho tôi, khai thị, khích lệ, thành tựu hoan hỷ. Sau khi dùng vô lượng phương tiện để thuyết pháp, khai thị, khích lệ, thành tựu hoan hỷ cho tôi rồi, ngài ban cho tôi pháp ba tự quy, và trao cho năm giới. Này Trưởng giả, tôi do ba tự quy y và thọ trì năm giới, nên khi thân hoại mạng chung sanh lên trời Tứ Vương thiên, sống ở trong trạm dừng tại cổng thành này. Trưởng giả hãy đi mau lên, Trưởng giả hãy đi vội lên, quả thật đi tốt hơn là đứng lại.</p>
-<span class="kinh-cite">MA 28 - T26 0460a15–a25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0460a15–a25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
-Tuệ Sỹ chú: trong bản Pāḷi (Luật tạng, Vin. ii. 154) đây là "một Dạ-xoa tên là Sīvaka", và tên Mật-khí có lẽ là phiên âm, "gần với Pāli: Sīvaka" (tr. 211, chú thích 8, 9). Trong kinh Pāḷi SN 10.8 (*Sudatta Sutta*) cũng có cảnh này: Dạ-xoa Sivaka không hiện thân (*antarahito*), chỉ cất tiếng — và ánh sáng tắt, tiếng giục vang lên **ba lần**.
+HT. Thích Tuệ Sỹ chú: trong bản Pāḷi (Luật tạng, Vin. ii. 154) đây là "một Dạ-xoa tên là Sīvaka", và tên Mật-khí có lẽ là phiên âm, "gần với Pāli: Sīvaka" (tr. 211, chú thích 8, 9). Trong kinh Pāḷi SN 10.8 (*Sudatta Sutta*) cũng có cảnh này: Dạ-xoa Sivaka không hiện thân (*antarahito*), chỉ cất tiếng — và ánh sáng tắt, tiếng giục vang lên **ba lần**.
 
 
 ## Bài kệ "không bằng một phần mười sáu"
@@ -335,7 +335,7 @@ Nói xong vị trời lại giục: "Đi nhanh lên! Đi nhanh lên! Đi tốt h
 <p class="viet">“Vị trời nói tụng xong, rồi khuyên con rằng:</p>
 <p class="viet">“—Này Trưởng giả, đi nhanh lên! Này Trưởng giả, đi nhanh lên! Quả thật đi tốt hơn đứng lại.</p>
 <p class="viet">“Bạch Tôn giả Xá-lợi-phất, con lại nghĩ thế này: ‘Đức Phật có ân đức che chở bao trùm. Pháp và Chúng Tỳ-kheo cũng có ân đức bao trùm. Vì sao vậy? Cho đến bậc trời cũng muốn ta đến yết kiến’.</p>
-<span class="kinh-cite">MA 28 - T26 0460a25–0460b08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0460a25–0460b08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý: ở khổ thứ hai, bản Việt có câu "Thắng Lâm yên cương vàng bạc"; Hán là <span class="han">白象百最上，金銀鞍勒被</span> <span class="hanviet-inline">(bạch tượng bách tối thượng, kim ngân an lặc bị)</span> — "trăm voi trắng tối thượng, yên cương vàng bạc phủ" — không có chữ "Thắng Lâm"; hai chữ này có lẽ chen nhầm khi chép. Kệ tương ứng trong SN 10.8 kể trăm voi, trăm ngựa, trăm xe la kéo, trăm ngàn thiếu nữ đeo hoa tai ngọc — *kalaṁ nāgghanti soḷasiṁ*, "không bằng một phần mười sáu".)
@@ -349,7 +349,7 @@ Nhờ ánh sáng ấy, ông đi đến [Trúc Lâm](/tra-cuu/veluvana/), vườn
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tôn giả Xá-lê Tử! Ngã nhân thử quang minh vãng chí Trúc Lâm gia lan đa viên. Nhĩ thời, Thế Tôn dạ kỳ hướng đán, tùng thiền thất xuất, lộ địa kinh hành nhi đãi ư ngã. Tôn giả Xá-lê Tử! Ngã dao kiến Phật đoan chính xu hảo, do tinh trung nguyệt, quang diệu vĩ diệp, hoảng nhược kim sơn, tướng hảo cụ túc, uy thần nguy nguy, chư căn tịch định, vô hữu tế ngại, thành tựu điều ngự, tức tâm tĩnh mặc. Kiến dĩ hoan hỷ, tiền nghệ Phật sở, tiếp túc tác lễ, tùy Phật kinh hành, dĩ trưởng giả pháp thuyết tụng vấn tấn: “‘Thế Tôn mị an ổn, chí cánh miên khoái da? Như Phạm chí diệt độ, dĩ bất nhiễm ư dục. Xả ly nhất thiết nguyện, đãi đắc chí an ổn, tâm trừ vô phiền nhiệt, tự lạc hoan hỷ miên.’</p>
 <p class="viet">“Bạch Tôn giả Xá-lợi-phất, con do ánh sáng ấy mà đi đến Trúc lâm, vườn Ca-lan-đa. Bấy giờ đêm còn chưa sáng tỏ, Đức Thế Tôn từ thiền thất đi ra, kinh hành ở khoảng đất trống để chờ con. Bạch Tôn giả Xá-lợi-phất, từ xa con trông thấy Đức Thế Tôn đẹp đẽ trang nghiêm như mặt trăng giữa các vì tinh tú, ánh sáng chói lọi rực rỡ, sáng rực như tòa núi toàn vàng, đầy đủ tướng tốt, oai thần vời vợi, các căn tịch tĩnh, chẳng có gì che khuất, thành tựu điều ngự, tức tâm tĩnh mặc. Con thấy rồi, liền hoan hỷ đi đến trước Đức Phật, đảnh lễ sát dưới chân, rồi kinh hành theo Ngài, theo pháp của bậc Trưởng giả mà nói bài tụng thăm hỏi rằng:</p>
 <p class="viet">Thế Tôn ngủ an ổn,<br>Đến trọn đêm khỏe chăng?<br>Bà-la-môn diệt độ,<br>Vì không nhiễm trước dục.<br>Xả ly tất cả nguyện,<br>Được an ổn vô cùng.<br>Tâm trừ không nóng bức<br>Ngủ an lạc vui vẻ.</p>
-<span class="kinh-cite">MA 28 - T26 0460b08–b18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0460b08–b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 (Câu thứ ba bản Việt "Bà-la-môn diệt độ" bỏ mất chữ "như" (<span class="han">如梵志滅度</span> <span class="hanviet-inline">(như Phạm chí diệt độ)</span>, "như vị Phạm chí đã diệt độ"). Ở SN 10.8, phần ứng với hai câu đầu là một câu hỏi văn xuôi của trưởng giả (*kacci, bhante, bhagavā sukhamasayitthā*, "Thế Tôn ngủ có an lạc không?"), còn phần "vị Bà-la-môn đã tịch diệt luôn ngủ an lạc…" là **Phật đáp**; MA28 gom tất cả thành bài tụng của trưởng giả.)
@@ -363,19 +363,19 @@ Nhờ ánh sáng ấy, ông đi đến [Trúc Lâm](/tra-cuu/veluvana/), vườn
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Ư thị, Thế Tôn tức tiện vãng chí kinh hành đạo đầu, phu ni-sư-đàn, kết già phu tọa. Tôn giả Xá-lê Tử! Ngã lễ Phật túc, khước tọa nhất diện, Thế Tôn vị ngã thuyết pháp, khuyến phát khát ngưỡng, thành tựu hoan hỷ, vô lượng phương tiện vị ngã thuyết pháp, khuyến phát khát ngưỡng, thành tựu hoan hỷ dĩ. Như chư Phật pháp, tiên thuyết đoan chính pháp, văn giả hoan duyệt, vị, thuyết thí, thuyết giới, thuyết sinh thiên pháp, hủy tử dục vi tai hoạn, sinh tử vi uế, xưng thán vô dục vi diệu đạo phẩm bạch tịnh. Thế Tôn vị ngã thuyết như thị pháp dĩ, Phật tri ngã hữu hoan hỷ tâm, cụ túc tâm, nhu nhuyễn tâm, kham nại tâm, thăng thượng tâm, nhất hướng tâm, vô nghi tâm, vô cái tâm, hữu năng hữu lực, kham thọ chính pháp, vị như chư Phật sở thuyết chính yếu, Thế Tôn tức vị ngã thuyết khổ, tập, diệt, đạo. Tôn giả Xá-lê Tử! Ngã tức ư tọa trung kiến tứ thánh đế khổ, tập, diệt, đạo, do như bạch tố dịch nhiễm vi sắc, ngã diệc như thị, tức ư tọa trung kiến tứ thánh đế khổ, tập, diệt, đạo.</p>
 <p class="viet">“Bấy giờ Đức Thế Tôn vừa đi đến cuối đường kinh hành, liền trải ni-sư-đàn, ngồi kiết già. Bạch Tôn giả Xá-lợi-phất. Lúc ấy, con đảnh lễ dưới chân Phật rồi ngồi sang một bên. Đức Thế Tôn thuyết pháp cho con, khai thị, giáo giới, làm cho lợi ích, khiến cho hoan hỷ, như pháp thông lệ của chư Phật, trước nói pháp đoan chánh, để người nghe hoan hỷ. Đó là nói thí, nói giới, nói pháp sanh thiên, chê dục vọng là tai họa, sanh tử là nhơ uế; ngợi khen vô dục là đạo phẩm vi diệu, bạch tịnh. Đức Thế Tôn nói những pháp như vậy cho con nghe rồi, Đức Phật biết con có tâm hoan hỷ, tâm cụ túc, tâm nhu nhuyến, tâm kham nhẫn, tâm vươn lên, tâm chuyên nhất, tâm không nghi, tâm không che lấp, có khả năng kham thọ chánh pháp, nghĩa là những điều chánh yếu nào mà chư Phật nói ra; Thế Tôn liền nói: Khổ, Tập, Diệt, Đạo cho con.</p>
 <p class="viet">Bạch Tôn giả Xá-lợi-phất, ngay khi con ngồi đấy đã thấy được bốn Thánh đế: Khổ, Tập, Diệt, Đạo. Cũng như tấm vải trắng dễ nhuộm thành màu sắc, con cũng như vậy, ngay trên chỗ đang ngồi đã thấy bốn Thánh đế: Khổ, Tập, Diệt, Đạo.</p>
-<span class="kinh-cite">MA 28 - T26 0460b19–0460c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0460b19–0460c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Quy y Tam Bảo
 
-Ông "đã thấy pháp, đắc pháp, giác ngộ pháp bạch tịnh, đoạn nghi, độ hoặc", không còn phải theo ai khác, "đã trụ nơi quả chứng", không còn sợ hãi đối với giáo pháp — rồi đứng dậy quy y Phật, Pháp, Chúng Tỳ-kheo, xin làm Ưu-bà-tắc trọn đời. Kinh không tự nối hai chỗ, nhưng các chữ "đã trụ nơi quả chứng" ở đây cho thấy vì sao về sau Xá-lợi-phất nói "trưởng giả vốn đã chứng quả Tu-đà-hoàn" (liên hệ của bài này).
+Ông "đã thấy pháp, đắc pháp, giác ngộ pháp bạch tịnh, đoạn nghi, độ hoặc", không còn phải theo ai khác, "đã trụ nơi quả chứng", không còn sợ hãi đối với giáo pháp — rồi đứng dậy quy y Phật, Pháp, Chúng Tỳ-kheo, xin làm Ưu-bà-tắc trọn đời. Kinh không tự nối hai chỗ, nhưng các chữ "đã trụ nơi quả chứng" ở đây cho thấy vì sao về sau Tôn giả Xá-lợi-phất nói "trưởng giả vốn đã chứng quả Tu-đà-hoàn" (liên hệ của bài này).
 
 <div class="kinh"><div class="kinh-head">Thấy pháp và quy y - MA 28 ¶49–50</div><div class="kinh-body">
 <p class="han">「尊者舍梨子！我已見法得法，覺白淨法，斷疑度惑，更無餘尊，不復從他，無有猶豫，已住果證，於世尊法得無所畏，即從坐起，為佛作禮：『世尊！我今自歸於佛、法及比丘眾，唯願世尊受我為優婆塞，從今日始，終身自歸，乃至命盡。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tôn giả Xá-lê Tử! Ngã dĩ kiến pháp đắc pháp, giác bạch tịnh pháp, đoạn nghi độ hoặc, cánh vô dư tôn, bất phục tùng tha, vô hữu do dự, dĩ trụ quả chứng, ư Thế Tôn pháp đắc vô sở úy, tức tùng tọa khởi, vi Phật tác lễ: ‘Thế Tôn! Ngã kim tự quy ư Phật, pháp cập Tỳ-kheo chúng, duy nguyện Thế Tôn thọ ngã vị Ưu-bà-tắc, tùng kim nhật thủy, chung thân tự quy, nãi chí mạng tận.’</p>
 <p class="viet">Thưa Tôn giả Xá-lợi-phất, con đã thấy pháp, đắc pháp, giác ngộ pháp bạch tịnh, đoạn nghi, độ hoặc, không còn tôn sùng ai, cũng chẳng theo người khác, không còn do dự, đã trụ nơi quả chứng, được sự không sợ hãi đối với giáo pháp Đức Thế Tôn, liền từ chỗ ngồi đứng dậy đảnh lễ Đức Thế Tôn bạch rằng:</p>
 <p class="viet">“—Bạch Thế Tôn, con hôm nay tự quy y Phật, Pháp và Chúng Tỳ-kheo. Xin nguyện Thế Tôn chấp nhận cho con làm Ưu-bà-tắc; bắt đầu từ hôm nay sẽ trọn đời tự quy y, cho đến lúc mạng chung.</p>
-<span class="kinh-cite">MA 28 - T26 0460c03–c08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0460c03–c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Thỉnh Phật về Xá-vệ, tên Tu-đạt-đa
@@ -400,10 +400,10 @@ Nhờ ánh sáng ấy, ông đi đến [Trúc Lâm](/tra-cuu/veluvana/), vườn
 <p class="viet">“Con lại thưa rằng:</p>
 <p class="viet">“—Thật vậy, bạch Thế Tôn. Vì thế con sẽ xây cất phòng xá để các thầy Tỳ-kheo có thể vãng lai, và có thể trú ngụ nước Xá-vệ. Mong Đức Thế Tôn cho một vị đến giúp con.</p>
 <p class="viet">“Bấy giờ Đức Thế Tôn liền sai Tôn giả Xá-lợi-phất; khiến Tôn giả Xá-lợi-phất đến giúp đỡ.</p>
-<span class="kinh-cite">MA 28 - T26 0460c08–c20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0460c08–c20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
-Tuệ Sỹ chú ở đây: "Các chi tiết liên hệ luật tạng. Luật Pāli và bản hán khác nhau" (tr. 214, chú thích 12). Ở SN 10.8, Phật gọi ông bằng tên ngay khi ông vừa đến (*ehi, sudattā*, "Hãy đến đây, Sudatta"); ở MA28 thì Phật hỏi tên sau khi ông đã quy y.
+HT. Thích Tuệ Sỹ chú ở đây: "Các chi tiết liên hệ luật tạng. Luật Pāli và bản hán khác nhau" (tr. 214, chú thích 12). Ở SN 10.8, Phật gọi ông bằng tên ngay khi ông vừa đến (*ehi, sudattā*, "Hãy đến đây, Sudatta"); ở MA28 thì Phật hỏi tên sau khi ông đã quy y.
 
 ## Về Xá-vệ chọn đất
 
@@ -415,7 +415,7 @@ Tuệ Sỹ chú ở đây: "Các chi tiết liên hệ luật tạng. Luật Pā
 <p class="viet">“Bấy giờ sau khi nghe Đức Phật dạy xong, con khéo léo ghi nhớ, liền từ chỗ ngồi đứng dậy, đảnh lễ Phật, đi quanh ba vòng rồi ra về.</p>
 <p class="viet">“Khi công việc cần làm tại thành Vương xá đã hoàn tất, con cùng Tôn giả Xá-lợi-phất đi đến nước Xá-vệ. Nhưng không vào nước Xá-vệ, cũng chẳng trở về nhà mà lập tức đi dạo khắp nơi bên ngoài thành để xem chỗ nào có thể đi lại tốt nhất, ban ngày không ồn ào, ban đêm thì tịch tĩnh, không có muỗi mòng, cũng không ruồi bọ, không lạnh, không nóng, có thể xây phòng xá để cúng dường Đức Phật và đại chúng.</p>
 <p class="viet">“Bạch Tôn giả Xá-lợi-phất, bấy giờ con chỉ thấy vườn của Thắng Lâm Đồng tử là đi lại tốt nhất, ban ngày không ồn ào, ban đêm thì tịch tĩnh, không có muỗi mòng, cũng không ruồi bọ, không lạnh, không nóng. Con thấy rồi liền suy nghĩ thế này: ‘Chỉ có chỗ này là tốt nhất để xây cất phòng xá để cúng dường Phật và đại chúng’.</p>
-<span class="kinh-cite">MA 28 - T26 0460c20–0461a01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0460c20–0461a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 Tuệ Sỹ chú về Thắng Đồng tử: "Vin.ii.154ff. Jetakomara, con trai vua Pasenadi (Ba-tư-nặc)", về sau bị vua Vidudabha, người em cùng cha khác mẹ, giết vì không chịu theo cuộc chiến tàn sát dòng họ Thích; các phiên âm quen thuộc khác là Kỳ-đà Thái tử (<span class="han">衹陀太子</span>), Thệ-đa (<span class="han">逝多</span>) (tr. 214, chú thích 13).
@@ -439,10 +439,10 @@ Tuệ Sỹ chú về Thắng Đồng tử: "Vin.ii.154ff. Jetakomara, con trai v
 <p class="viet">“—Này Đồng tử, ngài đã quyết định giá cả, chỉ còn việc trao tiền nữa thôi.</p>
 <p class="viet">“Bạch Tôn giả Xá-lợi-phất, người thì nói đã quyết định giá cả, người thì nói chưa quyết định giá cả, cùng nhau tranh tụng lớn. Rồi dắt nhau đến pháp đình nước Xá-vệ để phán quyết về việc này. Bấy giờ vị pháp quan nước Xá-vệ bảo Thắng Lâm Đồng tử rằng:</p>
 <p class="viet">“—Này Đồng tử, thế là ngươi đã quyết định giá cả rồi, chỉ còn việc nhận tiền nữa thôi.</p>
-<span class="kinh-cite">MA 28 - T26 0461a01–a11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0461a01–a11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
-Kinh không nói "ức ức" là loại tiền gì; Tuệ Sỹ chú: "Cả Vin.ii. đã dẫn, cũng không nói loại tiền gì" (tr. 214, chú thích 14).
+Kinh không nói "ức ức" là loại tiền gì; HT. Thích Tuệ Sỹ chú: "Cả Vin.ii. đã dẫn, cũng không nói loại tiền gì" (tr. 214, chú thích 14).
 
 ## Trải tiền và nhà cổng của Thắng Lâm Đồng tử
 
@@ -458,7 +458,7 @@ Kinh không nói "ức ức" là loại tiền gì; Tuệ Sỹ chú: "Cả Vin.i
 <p class="viet">“Bấy giờ Thắng Lâm Đồng tử liền suy nghĩ như vầy: ‘Đức Thế Tôn hẳn là một bậc cao cả, có đức hựu lớn. Pháp và Đại chúng Tỳ-kheo hẳn cũng là rất cao cả, có đức hựu lớn. Vì sao thế? Vì có vậy mới làm cho Trưởng giả thi thiết sự cúng dường vĩ đại, coi rẻ của cải đến thế. Nay ta có lẽ xây cất nhà cổng ngay nơi này để cúng dường Đức Phật và Đại chúng Tỳ-kheo’. Rồi Thắng Lâm Đồng tử liền bảo vói con rằng:</p>
 <p class="viet">“—Này Trưởng giả, hãy thôi đi, đừng xuất tiền để trả khoảng đất còn lại nữa. Vì ngay chỗ này tôi sẽ cất cất nhà cổng cúng dường Đức Phật và đại chúng Tỳ-kheo.</p>
 <p class="viet">“Bạch Tôn giả Xá-lợi-phất, vì lòng từ mẫn nên con đồng ý để lại chỗ ấy cho Thắng Lâm Đồng tử.</p>
-<span class="kinh-cite">MA 28 - T26 0461a11–a25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0461a11–a25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 (Bản Việt có hai lỗi chép nhỏ: "bảo vói con" là "bảo với con"; "tôi sẽ cất cất nhà cổng" lặp chữ "cất" — Hán <span class="han">吾於此處造立門屋</span> <span class="hanviet-inline">(ngô ư thử xứ tạo lập môn ốc)</span>, "ở chỗ này tôi sẽ dựng nhà cổng".)
@@ -473,7 +473,7 @@ Ngay trong mùa hạ ấy, ông dựng **mười sáu dãy nhà lớn** (<span c
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tôn giả Xá-lê Tử! Ngã tức ư thử hạ khởi thập lục đại ốc, lục thập câu-hi. Tôn giả Xá-lê Tử thời kiến tá trợ, nhiên tôn giả Xá-lê Tử thuyết giáo hóa bệnh pháp, thậm kỳ! Thậm đặc! Ngã văn thử giáo hóa bệnh pháp dĩ, cực trọng tật khổ tức đắc trừ dũ, sinh cực khoái lạc. Tôn giả Xá-lê Tử! Ngã kim vô bệnh, cực đắc an ổn, nguyện tôn giả Xá-lê Tử ư thử phạn thực.”</p>
 <p class="viet">“Bạch Tôn giả Xá-lợi-phất, rồi ngay trong mùa hạ ấy, con cho xây mười sáu dãy nhà lớn, sáu mươi câu-hi. Tôn giả Xá-lợi-phất giúp đỡ con việc ấy. Thế nhưng Tôn giả Xá-lợi-phất thuyết pháp để giáo hóa người bệnh, còn rất kỳ diệu, hy hữu hơn. Con nghe bài pháp giáo hóa người bệnh này rồi, bệnh khổ quá nặng nề ấy liền được giảm bớt, lại phát sanh ra sự an lạc vô cùng.</p>
 <p class="viet">“Bạch Tôn giả Xá-lợi-phất, bây giờ con không còn bệnh nữa, và được an ổn. Mong Tôn giả Xá-lợi-phất ở lại đây thọ trai”.</p>
-<span class="kinh-cite">MA 28 - T26 0461a25–0461b01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0461a25–0461b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 (Bản Việt viết bài pháp ấy "còn rất kỳ diệu, hy hữu **hơn**"; Hán chỉ nói <span class="han">然尊者舍梨子說教化病法，甚奇！甚特！</span> <span class="hanviet-inline">(nhiên tôn giả Xá-lê Tử thuyết giáo hóa bệnh pháp, thậm kỳ! Thậm đặc!)</span> — "nhưng Tôn giả Xá-lợi-phất nói pháp giáo hóa người bệnh, thật kỳ diệu, thật đặc biệt!". Chữ "hơn" là cách bản Việt nối ý theo chữ <span class="han">然</span> <span class="hanviet-inline">(nhiên)</span> "nhưng".)
@@ -487,7 +487,7 @@ Tôn giả im lặng nhận lời. Trưởng giả tự tay lấy nước rửa,
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, tôn giả Xá-lê Tử mặc nhiên thọ thỉnh. Ư thị trưởng giả tri tôn giả Xá-lê Tử mặc nhiên thọ dĩ, tức tùng tọa khởi, tự hành táo thủy, dĩ cực mỹ tịnh diệu chủng chủng phong nhiêu thực đạm hàm tiêu, thủ tự châm chước, lệnh đắc sung mãn, thực ngật, cử khí hành táo thủy cánh, phu nhất tiểu sàng, biệt tọa thính pháp. Trưởng giả tọa dĩ, tôn giả Xá-lê Tử vị bỉ thuyết pháp, khuyến phát khát ngưỡng, thành tựu hoan hỷ, vô lượng phương tiện vị bỉ thuyết pháp, khuyến phát khát ngưỡng, thành tựu hoan hỷ dĩ, tùng tọa khởi khứ.</p>
 <p class="viet">Bấy giờ Tôn giả Xá-lợi-phất im lặng nhận lời. Lúc ấy Trưởng giả biết Tôn giả Xá-lợi-phất đã im lặng nhận lời, liền từ chỗ ngồi đứng dậy, tự mình lấy nước rửa, đem tất cả các thứ đồ ăn ngon, tinh khiết, dồi dào, các loại nhai và nuốt, tự tay dọn sớt, cho đến khi Tôn giả được no đủ. Ăn xong, dọn dẹp và lấy nước rửa tay xong, ông trải một chỗ ngồi nhỏ, ngồi riêng để nghe pháp.</p>
 <p class="viet">Sau khi Trưởng giả ngồi xong, Tôn giả Xá-lợi-phất thuyết pháp cho ông khai thị, giáo giới, làm cho hoan hỷ. Sau khi dùng vô lượng phương tiện thuyết pháp cho Trưởng giả, khai thị, giáo giới, làm cho hoan hỷ rồi, Ngài từ chỗ ngồi đứng dậy ra về.</p>
-<span class="kinh-cite">MA 28 - T26 0461b01–b08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0461b01–b08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -500,28 +500,28 @@ Lúc ấy Thế Tôn đang thuyết pháp giữa đại chúng; từ xa thấy X
 <p class="viet">Bấy giờ Đức Thế Tôn đang thuyết pháp cho vô lượng đại chúng vây quanh trước sau. Từ đàng xa Đức Thế Tôn thấy Tôn giả Xá-lợi-phất đi lại, liền bảo các Tỳ-kheo rằng:</p>
 <p class="viet">“Tỳ-kheo Xá-lợi-phất là bậc thông tuệ, tốc tuệ, tiệp tuệ, lợi tuệ, quảng tuệ, thâm tuệ, xuất yếu tuệ, minh đạt tuệ, biện tài tuệ, Tỳ-kheo Xá-lợi-phất đã thành tựu thật tuệ. Vì sao vậy? Vì về bốn hạng Tu-đà-hoàn mà Ta đã nói sơ lược, thì Tỳ-kheo Xá-lợi-phất triển khai thành mười hạng để nói cho Trưởng giả Cấp Cô Độc.</p>
 <p class="viet">Đức Phật thuyết như vậy, các Tỳ-kheo nghe Phật nói xong hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 28 - T26 0461b08–b14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 28 - T26 0461b08–b14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma28/vi/tue_sy" target="_blank" rel="noopener">ma28/vi/tue_sy</a>)</span>
 </div></div>
 
 "Bốn" ở đây là bốn gì? Tuệ Sỹ đoán: "Có lẽ là bốn Dự lưu chi: 1/ Thân cận thiện xứ, 2/ Kiến văn chánh pháp, 3/ Như lý tác ý, 4/ Pháp tùy pháp hành, mà ngài Xá-lợi-phất đã quảng diễn thành mười" (tr. 216, chú thích 21). Chú ấy liệt kê mười điều là "1/ Tín, 2/ Giới, 3/ Đa văn, 4/ Huệ thí, 5/ Thiện tuệ, 6/ Chánh kiến, 7/ Chánh trí, 8/ Chánh giải, 9/ Chánh thoát, 10/ Chánh trí" — mục 7 ghi "Chánh trí" trùng với mục 10, trong khi kinh văn là **chánh chí** (<span class="han">正志</span> <span class="hanviet-inline">(chính chí)</span>), có lẽ lỗi in. Bản Pāḷi tương đương SN 55.26 gợi một cách hiểu khác: lời khen của Phật ở đó là *cattāri sotāpattiyaṅgāni dasahākārehi vibhajissatī*, "phân tích bốn chi phần Dự lưu theo mười cách", và bài giảng của Sāriputta trong SN 55.26 mở đầu bằng ba **tịnh tín bất động** (*aveccappasāda*) đối với Phật, Pháp, Tăng, cộng với giới mà bậc Thánh ưa thích (*ariyakantāni sīlāni*) — bốn điều thường gọi chung là bốn chi phần Dự lưu — nhiều khả năng "bốn chi phần" là bốn điều này (đây là suy luận của bài khi đặt hai bản cạnh nhau, SN 55.26 không tự nói rõ). Câu khen chín thứ tuệ cũng có nguyên văn trong kinh trước đó, MA27, và Tuệ Sỹ đã chú ở đó (tr. 203, chú thích 10).
 
 ## Giải thích
 
-**1. Một cách thăm người bệnh: nhắc người ấy nhìn vào điều tốt của chính mình.** Xá-lợi-phất không giảng một giáo lý mới. Mười lời "chớ sợ" chỉ làm một việc: đặt cạnh nhau hai hình ảnh — kẻ phàm phu mang điều xấu nào thì đi về đâu, và người bệnh trước mặt **không có** điều xấu ấy mà chỉ có điều tốt ngược lại. Nỗi sợ của người sắp chết được trả lời bằng chính đời sống của người ấy: lòng tin, giới, sự học, bố thí, trí tuệ, và năm điều "chánh" — cái thấy, ý chí, sự hiểu, sự giải thoát, cái biết chân chánh — mà ông đã có. Câu nền "vốn đã chứng quả Tu-đà-hoàn" là điểm tựa cuối: theo giáo lý chung, bậc Dự lưu không còn đọa ác xứ.
+**1. Một cách thăm người bệnh: nhắc người ấy nhìn vào điều tốt của chính mình.** Tôn giả Xá-lợi-phất không giảng một giáo lý mới. Mười lời "chớ sợ" chỉ làm một việc: đặt cạnh nhau hai hình ảnh — kẻ phàm phu mang điều xấu nào thì đi về đâu, và người bệnh trước mặt **không có** điều xấu ấy mà chỉ có điều tốt ngược lại. Nỗi sợ của người sắp chết được trả lời bằng chính đời sống của người ấy: lòng tin, giới, sự học, bố thí, trí tuệ, và năm điều "chánh" — cái thấy, ý chí, sự hiểu, sự giải thoát, cái biết chân chánh — mà ông đã có. Câu nền "vốn đã chứng quả Tu-đà-hoàn" là điểm tựa cuối: theo giáo lý chung, bậc Dự lưu không còn đọa ác xứ.
 
 **2. Mười điều chia hai nhóm.** Năm điều đầu là phẩm chất của một người cư sĩ (tin, giới, nghe học, bố thí, tuệ); năm điều sau là năm chữ "chánh" (kiến, chí, giải, thoát, trí). So với SN 55.26 — ba tịnh tín bất động (Phật, Pháp, Tăng) và giới bậc Thánh ưa thích, rồi mười điều "chánh" gồm tám chi Thánh đạo cộng chánh trí, chánh giải thoát — thì MA28 giữ lại giới, có thêm đa văn, huệ thí, thiện tuệ, và trong nhóm "chánh" chỉ có năm. Đây là nhận xét của bài này khi đặt hai bản cạnh nhau, không phải lời của kinh hay của chú giải nào.
 
-**3. Câu chuyện kể bên giường bệnh.** Khỏi bệnh rồi, điều đầu tiên ông làm là kể lại con đường đã đưa mình đến với Phật: một đêm sợ hãi ngoài cổng thành, một vị trời cũng mở lời bằng "chớ sợ", một bước chân quý hơn trăm voi ngựa, một buổi nghe pháp thấy Tứ đế, một khu vườn trải tiền. Chính ông khép chuyện bằng cách đặt hai ơn của Xá-lợi-phất cạnh nhau — giúp dựng tinh xá, và bài pháp giáo hóa người bệnh — và nói ơn sau mới thật kỳ diệu.
+**3. Câu chuyện kể bên giường bệnh.** Khỏi bệnh rồi, điều đầu tiên ông làm là kể lại con đường đã đưa mình đến với Phật: một đêm sợ hãi ngoài cổng thành, một vị trời cũng mở lời bằng "chớ sợ", một bước chân quý hơn trăm voi ngựa, một buổi nghe pháp thấy Tứ đế, một khu vườn trải tiền. Chính ông khép chuyện bằng cách đặt hai ơn của Tôn giả Xá-lợi-phất cạnh nhau — giúp dựng tinh xá, và bài pháp giáo hóa người bệnh — và nói ơn sau mới thật kỳ diệu.
 
 **4. Hình ảnh Phật "như trăng giữa sao".** Câu tả Phật "như mặt trăng giữa các vì tinh tú… sáng rực như núi vàng" là một khuôn văn lặp lại nhiều lần trong Trung A-hàm. Anālayo liệt kê MA28 trong số đó và dẫn lời HT. Thích Minh Châu (luận án 1964) cho rằng hình ảnh này "mang giọng hơi phóng đại, xa lạ với thái độ chừng mực của Phật giáo thời đầu" (*strikes a rather exaggerated note, unknown to the moderate attitude of early Buddhism*) (Anālayo, vol. 1, tr. 408, chú 94 — thứ cấp).
 
-**5. Lời khen cuối kinh.** Thế Tôn không khen Xá-lợi-phất đã chữa khỏi bệnh, mà khen trí tuệ: biết lấy điều Phật nói gọn mà triển khai cho đúng người nghe. Kinh mang tên "giáo hóa người bệnh", nhưng điểm kết là cách dạy.
+**5. Lời khen cuối kinh.** Thế Tôn không khen Tôn giả Xá-lợi-phất đã chữa khỏi bệnh, mà khen trí tuệ: biết lấy điều Phật nói gọn mà triển khai cho đúng người nghe. Kinh mang tên "giáo hóa người bệnh", nhưng điểm kết là cách dạy.
 
 ## Đối chiếu các tạng
 
 Theo danh mục của SuttaCentral (API parallels, tra ngày 19/10/2026), MA28 có hai bản tương đương **trực tiếp**: kinh Pāḷi **SN 55.26** (*Paṭhamaanāthapiṇḍika Sutta*, Tương Ưng Bộ) và một mảnh Sanskrit (Anālayo gọi là **SHT VI 1397**, tr. 116–117); cùng chín bản SuttaCentral đánh dấu là chỉ "gần giống": **MN143**, **EĀ 51.8**, **SĀ 1032**, **SĀ 592**, **SĀ 593**, **SĀ² 186**, **SĀ² 187**, **SN 10.8** (*Sudatta Sutta*), **SN 2.20**. Bài này đã mở và đối chiếu: **SN 55.26** và **SN 10.8** (Pāḷi + bản Anh Bhikkhu Sujato trên SuttaCentral), **MN143** (bài cùng cặp trên site). Các bản EĀ, SĀ, SĀ², SN 2.20, mảnh Sanskrit và Luật tạng (Vin. ii. 154, Tứ phần 50) **chưa đối chiếu** bản gốc.
 
-**MN143 không phải bản tương đương đầy đủ.** Anālayo viết: "The instructions given by Sāriputta to Anāthapiṇḍika in MĀ 28, however, rather parallel SN 55:26" — *"Tuy nhiên, lời dạy của Sāriputta cho Anāthapiṇḍika trong MA 28 thì tương ứng với SN 55:26 hơn"*, vì SN 55.26 cũng kể ông khỏi bệnh; nên MA28 và mảnh SHT VI 1397 "nên được xem là bản tương đương của SN 55:26" (vol. 2, tr. 821, chú 1). Tuệ Sỹ cũng chú hai lần ngay trong bản Việt: nội dung bài thuyết pháp "không đồng nhất với bản Pāli tương đương", và "Bản Pāli, sau đó, khi Sāriputta đi khỏi, Trưởng giả Cấp Cô Độc mạng chung" (tr. 207, chú thích 2; tr. 208, chú thích 4). Hai kinh chỉ chung **khung mở đầu**; phần còn lại khác hẳn — so sánh chi tiết với MN143 có trong [bài MN143](/blog/mn143-kinh-giao-gioi-cap-co-doc-anathapindikovada/).
+**MN143 không phải bản tương đương đầy đủ.** Anālayo viết: "The instructions given by Sāriputta to Anāthapiṇḍika in MĀ 28, however, rather parallel SN 55:26" — *"Tuy nhiên, lời dạy của Sāriputta cho Anāthapiṇḍika trong MA 28 thì tương ứng với SN 55:26 hơn"*, vì SN 55.26 cũng kể ông khỏi bệnh; nên MA28 và mảnh SHT VI 1397 "nên được xem là bản tương đương của SN 55:26" (vol. 2, tr. 821, chú 1). HT. Thích Tuệ Sỹ cũng chú hai lần ngay trong bản Việt: nội dung bài thuyết pháp "không đồng nhất với bản Pāli tương đương", và "Bản Pāli, sau đó, khi Sāriputta đi khỏi, Trưởng giả Cấp Cô Độc mạng chung" (tr. 207, chú thích 2; tr. 208, chú thích 4). Hai kinh chỉ chung **khung mở đầu**; phần còn lại khác hẳn — so sánh chi tiết với MN143 có trong [bài MN143](/blog/mn143-kinh-giao-gioi-cap-co-doc-anathapindikovada/).
 
 <img src="/images/posts/ma28-doi-chieu-v1.webp" alt="Sơ đồ đối chiếu MA28 với SN 55.26 và MN143: người đi thăm, nội dung bài giảng, kết cục bệnh, phần sau và lời Phật cuối — MA28 khớp SN 55.26 ở bài giảng và việc khỏi bệnh, chỉ chung khung mở đầu với MN143" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
@@ -541,7 +541,7 @@ Theo danh mục của SuttaCentral (API parallels, tra ngày 19/10/2026), MA28 c
 | Báo lại Phật | Phật thấy Xá-lợi-phất từ xa | Ānanda về kể |
 | Lời khen | 9 thứ tuệ; 4 hạng Tu-đà-hoàn → 10 | trí tuệ lớn; 4 chi Dự lưu → 10 cách |
 
-**Phần hồi tưởng và SN 10.8.** Chuyện gặp Phật ở Vương Xá có bản Pāḷi trong SN 10.8 (đã đối chiếu) và trong Luật tạng (Vin. ii. 154, chưa đối chiếu). Khác nhau đáng kể: SN 10.8 cho Phật ở **Sītavana** (Rừng Lạnh), MA28 ở **Trúc Lâm**, vườn Ca-lan-đa; SN 10.8 chỉ nói ông nghe đồn "Phật đã ra đời", không kể chuyện nhà chủ sửa cỗ; đêm ấy ông dậy ba lần tưởng trời đã sáng; phi nhân mở cổng cho ông; Dạ-xoa Sivaka không hiện thân, giục ba lần, kệ chỉ một khổ; Phật gọi tên ông "Sudatta"; và kinh dừng ở bài kệ Phật đáp, không kể việc nghe pháp, quy y hay mua vườn. MA28 có thêm: hai người gác cổng, vị trời hiện ánh sáng và kể mình là bạn cũ được Mục-kiền-liên trao ba quy năm giới, bốn khổ kệ, chi tiết Phật kinh hành **để chờ ông** (SN 10.8 cũng kể Phật dậy lúc rạng đông, kinh hành ngoài trời — *abbhokāse caṅkamati* — nhưng không nói là chờ), pháp thứ đệ, việc mua vườn và tranh tụng.
+**Phần hồi tưởng và SN 10.8.** Chuyện gặp Phật ở Vương Xá có bản Pāḷi trong SN 10.8 (đã đối chiếu) và trong Luật tạng (Vin. ii. 154, chưa đối chiếu). Khác nhau đáng kể: SN 10.8 cho Phật ở **Sītavana** (Rừng Lạnh), MA28 ở **Trúc Lâm**, vườn Ca-lan-đa; SN 10.8 chỉ nói ông nghe đồn "Phật đã ra đời", không kể chuyện nhà chủ sửa cỗ; đêm ấy ông dậy ba lần tưởng trời đã sáng; phi nhân mở cổng cho ông; Dạ-xoa Sivaka không hiện thân, giục ba lần, kệ chỉ một khổ; Phật gọi tên ông "Sudatta"; và kinh dừng ở bài kệ Phật đáp, không kể việc nghe pháp, quy y hay mua vườn. MA28 có thêm: hai người gác cổng, vị trời hiện ánh sáng và kể mình là bạn cũ được Tôn giả Mục-kiền-liên trao ba quy năm giới, bốn khổ kệ, chi tiết Phật kinh hành **để chờ ông** (SN 10.8 cũng kể Phật dậy lúc rạng đông, kinh hành ngoài trời — *abbhokāse caṅkamati* — nhưng không nói là chờ), pháp thứ đệ, việc mua vườn và tranh tụng.
 
 ## Tra cứu trong bài
 
@@ -560,7 +560,7 @@ Theo danh mục của SuttaCentral (API parallels, tra ngày 19/10/2026), MA28 c
 
 - Hán — Trung A-hàm 28, <span class="han">教化病經</span> <span class="hanviet-inline">(giáo hóa bệnh kinh)</span>, Taishō T26, tr. 458b–461b (CBETA): [ma28/lzh/taisho — SuttaCentral](https://suttacentral.net/ma28/lzh/taisho)
 - Việt — HT. Tuệ Sỹ dịch: [ma28/vi/tue_sy — SuttaCentral](https://suttacentral.net/ma28/vi/tue_sy)
-- Tuệ Sỹ (dịch, chú), *Kinh Trung A-hàm*, tập I, "28. Kinh Giáo Hóa Bịnh", tr. 205–216, chú thích 1–22 (bản có cước chú); kinh 27, tr. 203, chú thích 10.
+- HT. Thích Tuệ Sỹ (dịch, chú), *Kinh Trung A-hàm*, tập I, "28. Kinh Giáo Hóa Bịnh", tr. 205–216, chú thích 1–22 (bản có cước chú); kinh 27, tr. 203, chú thích 10.
 - Danh mục kinh tương đương: [MA 28 — SuttaCentral](https://suttacentral.net/ma28) (API parallels, tra ngày 19/10/2026).
 - Bản Pāḷi tương đương trực tiếp — SN 55.26 *Paṭhamaanāthapiṇḍika Sutta*: [sn55.26 Pāḷi — SuttaCentral](https://suttacentral.net/sn55.26/pli/ms) · [bản Anh Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/sn55.26/en/sujato)
 - SN 10.8 *Sudatta Sutta* (chuyện gặp Phật ở Vương Xá): [sn10.8 Pāḷi — SuttaCentral](https://suttacentral.net/sn10.8/pli/ms) · [bản Anh Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/sn10.8/en/sujato)

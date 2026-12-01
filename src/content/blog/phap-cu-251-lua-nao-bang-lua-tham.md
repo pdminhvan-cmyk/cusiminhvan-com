@@ -11,7 +11,7 @@ heroAlt: "Pháp Cú 251 - năm cư sĩ ngồi trước Đức Phật, người n
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Năm cư sĩ ngồi nghe pháp: bốn người ngủ gục, bới đất, lay cành, ngó trời, chỉ một người chăm chú. [Đức Phật](/tra-cuu/duc-phat/) giải thích cho [A-nan](/tra-cuu/ananda/) rằng đó là sức kéo của tham, sân, si. Pháp Cú 251: **lửa nào bằng lửa tham, chấp nào bằng sân hận, lưới nào bằng lưới si, sông nào bằng sông ái.**
+> **Tóm tắt nhanh:** Năm cư sĩ ngồi nghe pháp: bốn người ngủ gục, bới đất, lay cành, ngó trời, chỉ một người chăm chú. [Đức Phật](/tra-cuu/duc-phat/) giải thích cho [Tôn giả A-nan](/tra-cuu/ananda/) rằng đó là sức kéo của tham, sân, si. Pháp Cú 251: **lửa nào bằng lửa tham, chấp nào bằng sân hận, lưới nào bằng lưới si, sông nào bằng sông ái.**
 
 ## Câu chuyện: năm người nghe pháp
 
@@ -19,7 +19,7 @@ Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-
 
 Năm người đến nghe pháp, đảnh lễ rồi ngồi một bên. Đức Phật giảng cho mọi người như nhau, không phân biệt dòng dõi hay giàu nghèo. Nhưng trong năm người ấy, một người ngủ gục, một người lấy ngón tay bới đất, một người lay cành cây, một người ngó lên trời; chỉ một người chăm chú nghe. [Tôn giả A-nan](/tra-cuu/ananda/) đứng quạt hầu, thấy vậy liền bạch Phật.
 
-Ngài giải thích: người ngủ gục đã năm trăm kiếp làm rắn, quen cuộn mình ngủ; người bới đất từng năm trăm kiếp làm loài trùng trong đất; người lay cành từng năm trăm kiếp làm khỉ; người ngó trời từng năm trăm kiếp làm thầy chiêm tinh; còn người chăm chú từng năm trăm kiếp làm Bà-la-môn tụng Vệ-đà. A-nan hỏi vì sao giáo pháp thấm sâu như thế mà họ không nghe được. Ngài dạy: vì tham ái, vì sân hận, vì si mê. Lửa kiếp hỏa thiêu cả thế giới vẫn có lúc tắt, còn lửa tham ái thì không lúc nào không cháy - và nói bài kệ.
+Ngài giải thích: người ngủ gục đã năm trăm kiếp làm rắn, quen cuộn mình ngủ; người bới đất từng năm trăm kiếp làm loài trùng trong đất; người lay cành từng năm trăm kiếp làm khỉ; người ngó trời từng năm trăm kiếp làm thầy chiêm tinh; còn người chăm chú từng năm trăm kiếp làm Bà-la-môn tụng Vệ-đà. Tôn giả A-nan hỏi vì sao giáo pháp thấm sâu như thế mà họ không nghe được. Ngài dạy: vì tham ái, vì sân hận, vì si mê. Lửa kiếp hỏa thiêu cả thế giới vẫn có lúc tắt, còn lửa tham ái thì không lúc nào không cháy - và nói bài kệ.
 
 *(Tích truyện tóm lược theo Chú giải Pháp Cú - Dhammapada-aṭṭhakathā, chuyện "Pañcaupāsakavatthu" (Năm cư sĩ); không trích nguyên văn.)*
 

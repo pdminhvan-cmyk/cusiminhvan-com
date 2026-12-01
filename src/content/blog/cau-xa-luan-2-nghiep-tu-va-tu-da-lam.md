@@ -14,7 +14,7 @@ faq:
   - { q: "Tư nghiệp và tư dĩ nghiệp là gì?", a: "Tư nghiệp là tâm sở tư, tức ý nghiệp; tư dĩ nghiệp là cái do tư làm ra, tức thân nghiệp và ngữ nghiệp. Hai nghiệp này chia thành ba: thân, ngữ, ý." }
   - { q: "Vì sao luận nói thân biểu không phải là cử động?", a: "Vì mọi pháp hữu vi đều có sát-na: vừa được tự thể thì diệt ngay, sinh ở đâu diệt ở đó, không chuyển sang chỗ khác được; nên không thể nói cử động là thân biểu." }
   - { q: "Câu-xá luận thuộc bộ phái nào?", a: "Luận trình bày giáo nghĩa Thuyết nhất thiết hữu bộ, nhiều chỗ theo Kinh lượng bộ; không phải luận Đại thừa, nhưng là nền tảng của Duy Thức." }
-source: "CBETA, T29, no. 1558 (Thế Thân tạo, Huyền Trang dịch); Phạn: GRETIL Abhidharmakośakārikā; Pāḷi: SuttaCentral AN 6.63; bản Việt của site"
+source: "CBETA, T29, no. 1558 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch); Phạn: GRETIL Abhidharmakośakārikā; Pāḷi: SuttaCentral AN 6.63; bản Việt của site"
 draft: false
 ---
 
@@ -22,7 +22,7 @@ draft: false
 
 ## Bối cảnh
 
-Đây là luận A-tì-đạt-ma của Hữu bộ, có xen phê bình theo Kinh lượng bộ, **không phải luận Đại thừa**; site đặt chung mục vì đây là nền của Duy Thức (xem [bài 1](/blog/cau-xa-luan-1-uan-xu-gioi/)). Phẩm 1-3 đã tả hữu tình thế gian và khí thế gian; phẩm 4 hỏi: sự sai biệt ấy từ đâu mà có. Các câu Việt là **bản dịch của site** từ Hán văn Huyền Trang.
+Đây là luận A-tì-đạt-ma của Hữu bộ, có xen phê bình theo Kinh lượng bộ, **không phải luận Đại thừa**; site đặt chung mục vì đây là nền của Duy Thức (xem [bài 1](/blog/cau-xa-luan-1-uan-xu-gioi/)). Phẩm 1-3 đã tả hữu tình thế gian và khí thế gian; phẩm 4 hỏi: sự sai biệt ấy từ đâu mà có. Các câu Việt là **bản dịch của site** từ Hán văn Ngài Huyền Trang.
 
 ## Thế gian sai biệt do nghiệp
 
@@ -55,7 +55,7 @@ Trong kinh Pāḷi, câu gần nhất là lời Phật trong kinh Nibbedhika: *C
 <span class="kinh-cite">Hán: CBETA, T29n1558, q.13, p.67c08-c15 (<a href="https://cbetaonline.dila.edu.tw/zh/T1558_013" target="_blank" rel="noopener">CBETA T1558_013</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Phạn văn tụng 4.2b: *saṃsthānaṃ na gatir yasmāt saṃskṛtaṃ kṣaṇikaṃ vyayāt* (<a href="https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/vakobhku.htm" target="_blank" rel="noopener">GRETIL, Vasubandhu: Abhidharmakośakārikā</a>, AbhidhK 4.2). Trong tụng Hán ngay trước đoạn này còn câu 形亦非實有 (hình diệc phi thật hữu): hình dáng cũng không có thật. Đó là phần Thế Thân đứng về phía Kinh lượng bộ, cho rằng thân biểu chỉ là giả danh, chính tư mới là nghiệp; Hữu bộ thì giữ hình dáng và vô biểu là sắc có thật. Duy Thức về sau đi tiếp hướng này, xem [Duy thức nhị thập luận 3](/blog/duy-thuc-nhi-thap-luan-3-tung-15-23-hien-luong-y-nghiep/) về ý nghiệp. Xem thêm [Thập thiện nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/).
+Phạn văn tụng 4.2b: *saṃsthānaṃ na gatir yasmāt saṃskṛtaṃ kṣaṇikaṃ vyayāt* (<a href="https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/vakobhku.htm" target="_blank" rel="noopener">GRETIL, Vasubandhu: Abhidharmakośakārikā</a>, AbhidhK 4.2). Trong tụng Hán ngay trước đoạn này còn câu 形亦非實有 (hình diệc phi thật hữu): hình dáng cũng không có thật. Đó là phần Bồ-tát Thế Thân đứng về phía Kinh lượng bộ, cho rằng thân biểu chỉ là giả danh, chính tư mới là nghiệp; Hữu bộ thì giữ hình dáng và vô biểu là sắc có thật. Duy Thức về sau đi tiếp hướng này, xem [Duy thức nhị thập luận 3](/blog/duy-thuc-nhi-thap-luan-3-tung-15-23-hien-luong-y-nghiep/) về ý nghiệp. Xem thêm [Thập thiện nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/).
 
 ## Ý nghĩa
 

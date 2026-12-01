@@ -14,7 +14,7 @@ faq:
   - { q: "Vì sao khổ lại là chỗ nương của tín?", a: "Kinh xếp khổ (苦) ngay dưới tín (信): khổ do già chết mà có, và chính khổ làm khởi lên lòng tin. Đây là chỗ nối chuỗi duyên khởi với con đường giải thoát." }
   - { q: "MA55 có kinh tương đương không?", a: "API parallels của SuttaCentral không ghi kinh tương đương nào cho MA55, kể cả trong Trung Bộ." }
   - { q: "MA55 thuộc phẩm nào?", a: "MA55 là kinh thứ mười bốn của phẩm Tập tương ưng (習相應品), quyển 10 Trung A-hàm." }
-source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 55 + bản Việt Tuệ Sỹ trên SuttaCentral"
+source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 55 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Đức Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, nói với các tỳ-kheo. Kinh dài 663 chữ Hán theo ghi chú cuối kinh của CBETA, là kinh cuối của quyển 10.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Niết-bàn có tập
 
@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Niết-bàn hữu tập, phi vô tập. Hà vị Niết-bàn tập? Đáp viết giải (giới, giái) thoát vi (vy, vị) tập. Giải thoát diệc hữu tập, phi vô tập. Hà vị giải thoát tập? Đáp viết vô dục vi tập.</p>
 <p class="viet">Niết-bàn có tập chứ không phải không tập. Tập của Niết-bàn là gì?—Giải thoát là tập.</p>
 <p class="viet">“Giải thoát cũng có tập chứ không phải không tập. Tập của giải thoát là gì? Vô dục là tập.</p>
-<span class="kinh-cite">MA 55 - T26 0490c02–c04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma55/vi/tue_sy" target="_blank" rel="noopener">ma55/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 55 - T26 0490c02–c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma55/vi/tue_sy" target="_blank" rel="noopener">ma55/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 Nửa trên của chuỗi giống [MA54 Kinh Tận Trí](/blog/ma54-kinh-tan-tri-tan-tri-kinh/): vô dục do yếm ly, yếm ly do thấy như thật, biết như chân, rồi định, lạc, chỉ, hỷ, hân hoan, không hối, giữ giới, hộ các căn, chánh niệm chánh trí, chánh tư duy, tín.
@@ -59,7 +59,7 @@ Nửa trên của chuỗi giống [MA54 Kinh Tận Trí](/blog/ma54-kinh-tan-tri
 <p class="viet">“Thủ cũng có tập chứ không phải không tập. Tập của thủ là gì? Thọ là tập.</p>
 <p class="viet">“Thọ cũng có tập chứ không phải không tập. Tập của thọ là gì? Ái là tập.</p>
 <p class="viet">“Ái cũng có tập chứ không phải không tập. Tập của ái là gì?Xúc là tập.</p>
-<span class="kinh-cite">MA 55 - T26 0490c20–c27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma55/vi/tue_sy" target="_blank" rel="noopener">ma55/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 55 - T26 0490c20–c27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma55/vi/tue_sy" target="_blank" rel="noopener">ma55/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 Chuỗi đi tiếp xuống sáu xứ, danh sắc, thức, hành, và cuối cùng là vô minh.
@@ -70,7 +70,7 @@ Chuỗi đi tiếp xuống sáu xứ, danh sắc, thức, hành, và cuối cùn
 <p class="han">是為緣無明行，緣行識，緣識名色，緣名色六處，緣六處更樂，緣更樂覺，緣覺愛、緣愛受，緣受有，緣有生，緣生老死，緣老死苦。習苦，便有信。習信，便有正思惟。習正思惟，便有正念正智。習正念正智，便有護諸根、護戒、不悔、歡悅、喜、止、樂、定、見如實、知如真、厭、無欲、解脫。習解脫，便得涅槃。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị vi (vy, vị) duyên vô minh hành (hạnh, hàng, hạng), duyên hành thức (chí), duyên thức danh sắc, duyên danh sắc lục xứ (xử), duyên lục xứ cánh (canh) lạc (nhạc, nhạo), duyên cánh lạc giác, duyên giác ái, duyên ái thọ, duyên thọ hữu, duyên hữu sinh, duyên sinh lão tử, duyên lão tử khổ. Tập khổ, tiện hữu tín. Tập tín, tiện hữu chính tư (tai, tứ) duy. Tập chính tư duy, tiện hữu chính niệm chính trí. Tập chính niệm chính trí, tiện hữu hộ chư căn, hộ giới, bất hối, hoan duyệt, hỷ, chỉ, lạc, định, kiến (hiện) như thật, tri như chân, yếm, vô dục, giải (giới, giái) thoát. Tập giải thoát, tiện đắc Niết-bàn.</p>
 <p class="viet">Như vậy, duyên là vô minh có hành; duyên hành có thức; duyên thức có danh sắc; duyên danh sắc có sáu xứ; duyên sáu xứ có xúc; duyên xúc có thọ; duyên thọ có ái; duyên ái có thủ; duyên thủ có hữu; duyên hữu có sanh; duyên sanh có già chết; duyên già chết có khổ. Tập khổ mới có tín; tập tín mới có chánh tư duy; tập chánh tư duy mới có chánh niệm chánh trí; tập chánh niệm chánh trí mới có thủ hộ các căn, hộ trì giới, không hối hận, hân hoan, hỷ, lạc, định, tri kiến như thật, yếm ly, vô dục, giải thoát. Có tập giải thoát mới chứng đắc Niết-bàn”.</p>
-<span class="kinh-cite">MA 55 - T26 0491a04–a11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma55/vi/tue_sy" target="_blank" rel="noopener">ma55/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 55 - T26 0491a04–a11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma55/vi/tue_sy" target="_blank" rel="noopener">ma55/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 ## Giải thích
@@ -87,7 +87,7 @@ Chuỗi đi tiếp xuống sáu xứ, danh sắc, thức, hành, và cuối cùn
 
 - **Theo SuttaCentral:** không có kinh tương đương nào được ghi cho MA55, kể cả Pāḷi và Hán. Không có kinh Trung Bộ tương đương.
 
-| Chi | Hán | Bản Việt Tuệ Sỹ (phần chiều thuận) |
+| Chi | Hán | Bản Việt HT. Thích Tuệ Sỹ (phần chiều thuận) |
 |---|---|---|
 | Thọ | 覺 | thọ |
 | Xúc | 更樂 | xúc |
@@ -98,7 +98,7 @@ Chuỗi đi tiếp xuống sáu xứ, danh sắc, thức, hành, và cuối cùn
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Thuật ngữ:** [Niết-bàn](/tra-cuu/niet-ban/) · [Giải thoát](/tra-cuu/giai-thoat/) · [Duyên khởi](/tra-cuu/duyen-khoi/) · [Thập nhị nhân duyên](/tra-cuu/thap-nhi-nhan-duyen/) · [Vô minh](/tra-cuu/vo-minh/) · [Chánh niệm](/tra-cuu/chanh-niem/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=bối cảnh (tóm), ¶2=chuỗi Niết-bàn đến tín (trích hai bậc, còn lại tóm), ¶3=tín đến xúc (trích), ¶4=xúc đến vô minh (tóm), ¶5=chiều thuận + kết (trích) -->
@@ -108,6 +108,6 @@ Chuỗi đi tiếp xuống sáu xứ, danh sắc, thức, hành, và cuối cùn
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 10, kinh số 55: [CBETA T0026_010](https://cbetaonline.dila.edu.tw/zh/T0026_010)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma55/vi/tue_sy](https://suttacentral.net/ma55/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma55/vi/tue_sy](https://suttacentral.net/ma55/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma55](https://suttacentral.net/ma55)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

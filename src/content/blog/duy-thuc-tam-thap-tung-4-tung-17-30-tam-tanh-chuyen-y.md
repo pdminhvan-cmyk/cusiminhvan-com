@@ -12,7 +12,7 @@ faq:
   - { q: "Ba tánh trong Duy thức là gì?", a: "Biến kế sở chấp (cái do vọng chấp gán lên, không thật có), y tha khởi (pháp nương duyên mà sinh) và viên thành thật (y tha khởi khi đã lìa hẳn biến kế sở chấp)." }
   - { q: "Chuyển y nghĩa là gì?", a: "Là chuyển đổi chỗ nương: ở giai vị tu tập, nhờ trí vô phân biệt xả bỏ hai thô trọng (Thành duy thức luận giải là chủng tử của hai chướng) mà chứng được chỗ nương thanh tịnh. Tụng 29 gọi đó là chứng đắc chuyển y." }
   - { q: "Năm giai vị tu hành duy thức gồm những gì?", a: "Tư lương, gia hạnh, thông đạt, tu tập và cứu cánh, tương ứng tụng 26 đến 30." }
-source: "CBETA, T31, no. 1586 (Thế Thân tạo, Huyền Trang dịch) · Bản Việt HT. Thích Thiện Hoa (anphat.org)"
+source: "CBETA, T31, no. 1586 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) · Bản Việt HT. Thích Thiện Hoa (anphat.org)"
 draft: false
 ---
 
@@ -144,6 +144,6 @@ Tụng 27 là lời cảnh tỉnh đáng nhớ: ngay cả khái niệm *duy th�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T31, no. 1586, 唯識三十論頌, Thế Thân tạo, Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1586_001</a> (CBETA, CC BY-NC-SA).
+- **Hán văn:** CBETA, T31, no. 1586, 唯識三十論頌, Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1586_001</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** HT. Thích Thiện Hoa dịch, *Duy thức tam thập tụng* (chánh văn), trong *Duy thức học*, quyển V - <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">anphat.org</a>.
 - **Đối chiếu:** MN 22 Alagaddūpama, MN 121 Cūḷasuññata, MN 38 Mahātaṇhāsaṅkhaya.

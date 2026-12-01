@@ -14,7 +14,7 @@ faq:
   - { q: "Cảnh giới của cha là gì?", a: "Kinh nói tỳ-kheo đi trong cảnh giới của mình, do cha truyền lại, là quán thân, thọ, tâm, pháp, tức bốn niệm xứ. Thọ, sắc, lạc, lực của tỳ-kheo là bốn như ý túc, giới, bốn thiền và lậu tận." }
   - { q: "Kinh kết bằng câu gì?", a: "Phật nói không thấy sức nào khó hàng phục bằng sức của Ma vương, và tỳ-kheo lậu tận hàng phục nó bằng sức của trí tuệ vô thượng." }
   - { q: "MA70 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral, MA70 tương đương DN26 (Trường Bộ, Cakkavatti Sīhanāda) và DA6 (Trường A-hàm). Không có kinh Trung Bộ (MN) tương đương." }
-source: "CBETA T26 (Trung A-hàm), quyển 15, kinh số 70 + bản Việt Tuệ Sỹ trên SuttaCentral"
+source: "CBETA T26 (Trung A-hàm), quyển 15, kinh số 70 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Tập tương ưng (MA42-57): bắt đầu từ [MA42 - 
 
 Phật ở xứ Ma-đâu-lệ, bờ sông Sử, nói với các tỳ-kheo. Kinh là kinh thứ sáu của phẩm Vương tương ưng, quyển 15. Ghi chú cuối kinh của CBETA: 6.313 chữ.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
 ## Tự thắp đèn pháp
 
@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương (đáng) tự nhiên pháp đăng, tự quy kỷ pháp, mạc nhiên dư đăng, mạc quy dư pháp. Chư Tỳ-kheo! Nhược tự nhiên pháp đăng, tự quy kỷ pháp, bất nhiên dư đăng, bất quy dư pháp giả, tiện năng cầu học đắc lợi, hoạch phúc vô lượng (lương).</p>
 <p class="viet">“Này các Tỳ-kheo, hãy tự mình thắp lên ngọn đèn pháp. Hãy nương tựa nơi pháp của chính mình, chớ đừng thắp nơi khác làm ngọn, đừng nương tựa một pháp khác.</p>
 <p class="viet">“Này chư Tỳ-kheo, nếu ai tự mình thắp lên ngọn đèn pháp, tự nương tựa nơi pháp của chính mình, không thắp nơi khác làm ngọn đèn khác, không nương tựa một pháp khác, người ấy có thể cầu học, được lợi và phước vô lượng.</p>
-<span class="kinh-cite">MA 70 - T26 0520b20–b23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma70/vi/tue_sy" target="_blank" rel="noopener">ma70/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
+<span class="kinh-cite">MA 70 - T26 0520b20–b23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma70/vi/tue_sy" target="_blank" rel="noopener">ma70/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
 </div></div>
 
 Phật kể vua Kiên Niệm, một [Chuyển luân vương](/tra-cuu/chuyen-luan-thanh-vuong/). Bánh xe báu rời chỗ, vua truyền ngôi rồi xuất gia. Các đời con nối nhau giữ "pháp tương thừa" thì bánh xe báu lại hiện. Đến một đời vua làm theo ý mình, không theo pháp ấy.
@@ -53,7 +53,7 @@ Phật kể vua Kiên Niệm, một [Chuyển luân vương](/tra-cuu/chuyen-lua
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sát-lị đỉnh sinh vương (vượng) tức xuất tài vật nhi cấp dữ chi, ngữ đạo giả viết: ‘Nhữ đẳng hoàn khứ, hậu mạc phục (phúc) tác. ’</p>
 <p class="viet">“Vua Sát-lị Đảnh Sanh liền đem của cải cấp phát cho và nói với người ăn trộm rằng:</p>
 <p class="viet">“—Ngươi hãy trở về và sau này chớ trái phạm.</p>
-<span class="kinh-cite">MA 70 - T26 0522b05–b06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma70/vi/tue_sy" target="_blank" rel="noopener">ma70/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
+<span class="kinh-cite">MA 70 - T26 0522b05–b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma70/vi/tue_sy" target="_blank" rel="noopener">ma70/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
 </div></div>
 
 Người trong nước nghe vậy liền đua nhau trộm. Vua đổi cách, chém đầu kẻ trộm; kẻ trộm lại rèn dao giết chủ nhà. Đến lượt nói dối, nói hai lưỡi... Ác càng tăng, thọ mạng càng giảm, cho đến khi người chỉ thọ mười tuổi.
@@ -64,7 +64,7 @@ Người trong nước nghe vậy liền đua nhau trộm. Vua đổi cách, ch�
 <p class="han">慙耻羞愧，厭惡不愛，彼人七日刀兵劫時，便入山野，在隱處藏，過七日已，則從山野於隱處出，更互相見，生慈愍心，極相愛念。猶如慈母，唯有一子，與久離別，從遠來還，安隱歸家，相見喜歡，生慈愍心，極相愛念。如是彼人過七日後，則從山野於隱處出，更互相見，生慈愍心，極相愛念，共相見已，便作是語：『諸賢！我今相見，今得安隱，我等坐生不善法故，今值見此，親族死盡，我等寧可共行善法。云何當共行善法耶？我等皆是殺生之人，今寧可共離殺、斷殺，我等應共行是善法。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tàm sỉ tu quý, yếm ố (ác, ô) bất ái, bỉ nhân thất nhật đao binh kiếp thời, tiện nhập sơn dã, tại ổn xứ (xử) tàng (tạng), quá thất nhật dĩ, tắc tùng (thung, tung, tòng, túng, tụng) sơn dã ư ổn xứ xuất, cánh (canh) hỗ tương (tướng) kiến (hiện), sinh từ mẫn tâm, cực tương ái niệm. Do như từ mẫu, duy hữu nhất tử, dữ cửu ly biệt, tùng viễn lai hoàn, an ổn quy gia, tương kiến hỷ hoan, sinh từ mẫn tâm, cực tương ái niệm. Như thị bỉ nhân quá thất nhật hậu, tắc tùng sơn dã ư ổn xứ xuất, cánh hỗ tương kiến, sinh từ mẫn tâm, cực tương ái niệm, cộng tương kiến dĩ, tiện tác thị ngữ: ‘Chư hiền! Ngã kim tương kiến, kim đắc an ổn, ngã đẳng tọa sinh bất thiện pháp cố, kim trị kiến thử, thân tộc tử tận, ngã đẳng ninh khả cộng hành (hạnh, hàng, hạng) thiện pháp. Vân hà đương (đáng) cộng hành thiện pháp da? Ngã đẳng giai thị sát sinh chi nhân, kim ninh khả cộng ly sát, đoạn sát, ngã đẳng ưng (ứng) cộng hành thị thiện pháp. ’</p>
 <p class="viet">“Bấy giờ cũng có người biết thẹn thùng, xấu hổ, nhờm tởm, chán ghét, không ưa những sự hung ác kia. Lúc có nạn đao binh bảy ngày, họ đi vào núi non hoặc đồng nội, ẩn náu ở nơi yên ổn. Sau bảy ngày ấy, thì từ núi non đồng nội, nơi yên ổn đi ra, trông thấy nhau sanh lòng thương mến, quyến luyến nhau vô cùng. Cũng như mẹ hiền chỉ có một đứa con đã xa cách lâu ngày, nay từ phương xa trở lại gia đình yên ổn, mẹ con thấy nhau hoan hỷ, sanh lòng thương mến nhau vô cùng. Những người kia, sau bảy ngày từ núi non đồng nội, nơi yên ổn đi ra, trông thấy nhau sanh lòng thương mến, quyến luyến nhau vô cùng, cũng giống như thế. Trông thấy nhau rồi, liền nói rằng: ‘Chư Hiền, ta nay thấy nhau còn được yên ổn. Chúng ta vì tạo pháp bất thiện nên gặp gỡ nơi đây, thân thuộc chết sạch. Chúng ta hãy cùng nhau thực hành thiện pháp. Làm thế nào để chúng ta cùng thực hành thiện pháp? Chúng ta đều là kẻ sát nhân, nay nên xa lìa sát sanh, đoạn trừ sát sanh, chúng ta nên thực hành thiện pháp ấy’.</p>
-<span class="kinh-cite">MA 70 - T26 0523b05–b16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma70/vi/tue_sy" target="_blank" rel="noopener">ma70/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
+<span class="kinh-cite">MA 70 - T26 0523b05–b16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma70/vi/tue_sy" target="_blank" rel="noopener">ma70/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
 </div></div>
 
 ## Cảnh giới của cha
@@ -80,7 +80,7 @@ Người trong nước nghe vậy liền đua nhau trộm. Vua đổi cách, ch�
 <p class="viet">“Thế nào là lạc của Tỳ-kheo? Đó là Tỳ-kheo ly dục, ly pháp ác bất thiện, cho đến chứng đắc cảnh thiền thứ tư, thành tựu và an trú. Đó là lạc của Tỳ-kheo.</p>
 <p class="viet">“Thế nào là lực của Tỳ-kheo? Đó là Tỳ-kheo diệt sạch các lậu, chứng đắc vô lậu, tâm giải thoát, tuệ giải thoát, trong đời hiện tại tự tri tự giác, tự thân tác chứng, thành tựu và an trú, biết như thật rằng: ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’. Đó là lực của Tỳ-kheo.</p>
 <p class="viet">“Này Tỳ-kheo, Ta không thấy có lực nào không gì có thể hàng phục được như lực của Ma vương. Cho nên Tỳ-kheo lậu tận phải dùng lực của vô thượng trí tuệ mới hàng phục được.”</p>
-<span class="kinh-cite">MA 70 - T26 0524c14–0525a01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma70/vi/tue_sy" target="_blank" rel="noopener">ma70/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
+<span class="kinh-cite">MA 70 - T26 0524c14–0525a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma70/vi/tue_sy" target="_blank" rel="noopener">ma70/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_015" target="_blank" rel="noopener">CBETA T0026_015</a></span>
 </div></div>
 
 ## Giải thích
@@ -109,7 +109,7 @@ Người trong nước nghe vậy liền đua nhau trộm. Vua đổi cách, ch�
 
 - **Nhân vật:** [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/)
 - **Thuật ngữ:** [Thập thiện nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/) · [Tứ niệm xứ](/tra-cuu/tu-niem-xu/) · [Tứ như ý túc](/tra-cuu/tu-nhu-y-tuc/) · [Tứ thiền](/tra-cuu/tu-thien/) · [Lậu hoặc](/tra-cuu/lau-hoac/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=đèn pháp (trích), ¶2-8=vua Kiên Niệm, pháp tương thừa (tóm), ¶9-12=vua không theo pháp, cho người trộm (trích), ¶13-20=thọ mạng giảm (tóm), ¶21-25=thời mười tuổi, đao binh (tóm), ¶26=người hổ thẹn (trích), ¶27-35=thọ mạng tăng (tóm), ¶36=vua Loa (tóm), ¶37-39=cảnh giới, thọ sắc lạc lực, lực Ma (trích) -->
@@ -119,6 +119,6 @@ Người trong nước nghe vậy liền đua nhau trộm. Vua đổi cách, ch�
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 15, kinh số 70: [CBETA T0026_015](https://cbetaonline.dila.edu.tw/zh/T0026_015)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma70/vi/tue_sy](https://suttacentral.net/ma70/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma70/vi/tue_sy](https://suttacentral.net/ma70/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma70](https://suttacentral.net/ma70)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

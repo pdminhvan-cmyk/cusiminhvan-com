@@ -474,7 +474,7 @@ Về [tùy phiền não (upakkilesa)](/tra-cuu/tuy-phien-nao/), xem trang tra c�
 
 ## Đối chiếu các tạng
 
-SuttaCentral liệt kê cho MN128: **MA72** (Trung A-hàm 72, tương đương đầy đủ), bản Sanskrit **SHT**, và nhiều bản **tương tự từng phần** (EA 24.8, Jātaka 371 và 428, Vinaya Mahāvagga X, các bản Hán khác, SF13…), cùng các câu kệ trùng với Pháp Cú (Dhp 3–6, 328–330), Udāna 5.9, Udānavarga… Bài này đã đối chiếu với **MA72** (bản Hán + bản Việt Tuệ Sỹ); các bản còn lại **chưa đối chiếu**.
+SuttaCentral liệt kê cho MN128: **MA72** (Trung A-hàm 72, tương đương đầy đủ), bản Sanskrit **SHT**, và nhiều bản **tương tự từng phần** (EA 24.8, Jātaka 371 và 428, Vinaya Mahāvagga X, các bản Hán khác, SF13…), cùng các câu kệ trùng với Pháp Cú (Dhp 3–6, 328–330), Udāna 5.9, Udānavarga… Bài này đã đối chiếu với **MA72** (bản Hán + bản Việt HT. Thích Tuệ Sỹ); các bản còn lại **chưa đối chiếu**.
 
 | Điểm | MN128 (Pāḷi) | MA72 (Hán) |
 |---|---|---|

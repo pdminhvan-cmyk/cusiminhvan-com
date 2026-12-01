@@ -14,7 +14,7 @@ faq:
   - { q: "Sáu con vật đầu tượng trưng cho gì?", a: "Cho tỳ-kheo không giữ thân, không giữ các căn, không lập chánh niệm, nhờ thuyết pháp hay nhờ tiếng tu khổ hạnh mà được lợi dưỡng, rồi đắm vào lợi dưỡng ấy. Kinh gọi đó là không phải phạm hạnh mà xưng là phạm hạnh." }
   - { q: "Con đười ươi tượng trưng cho ai?", a: "Cho tỳ-kheo giữ thân, giữ các căn, khất thực xong thì ngồi thiền, trừ năm triền cái, chứng bốn thiền và lậu tận. Kinh kết: bậc vô trước chân nhân ở đời giống như con đười ươi (狌狌)." }
   - { q: "MA65 có kinh tương đương không?", a: "Trang /api/parallels của SuttaCentral không ghi kinh tương đương nào cho MA65, kể cả Trung Bộ (MN) và Trường Bộ (DN)." }
-source: "CBETA T26 (Trung A-hàm), quyển 13, kinh số 65 + bản Việt Tuệ Sỹ trên SuttaCentral"
+source: "CBETA T26 (Trung A-hàm), quyển 13, kinh số 65 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Tập tương ưng (MA42-57): bắt đầu từ [MA42 - 
 
 Phật ở thành [Vương Xá](/tra-cuu/vuong-xa/), rừng Trúc, vườn Ca-lan-đa, nói với các tỳ-kheo. Đây là kinh đầu quyển 13, mở đầu phần tụng ngày thứ hai, tên Tiểu Thổ Thành <span class="han">小土城</span> <span class="hanviet-inline">(tiểu thổ thành)</span>, trong phẩm Vương tương ưng. Kinh dài 3.178 chữ Hán theo ghi chú cuối kinh của CBETA.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
 ## Bà-la-môn bỏ xem ngọc báu
 
@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích chuyển luân vương (vượng) dục thí châu bảo thời, tiện tập tứ chủng (chúng) quân, tượng quân, mã quân, xa quân, bộ quân, tập tứ chủng quân dĩ, ư dạ ám trung (trúng) thụ lập cao tràng, an châu trí thượng, xuất chí viên quán (quan), châu chi quang diệu, chiếu tứ chủng quân, minh chi sở cập, phương bán do-diên. Bỉ thời, hữu nhất Phạm-chí nhi tác thị niệm: ‘Ngã ninh khả vãng kiến (hiện) chuyển luân vương cập tứ chủng quân, quán lưu ly châu. ’nhĩ thời, Phạm-chí phục (phúc) tác thị niệm: ‘Thả trí kiến chuyển luân vương cập tứ chủng quân, quán lưu ly châu, ngã ninh khả vãng chí bỉ lâm gian. ’</p>
 <p class="viet">Thuở xưa, khi Chuyển luân vương muốn thử châu báu, liền cho tập trung bốn loại quân là quân voi, quân ngựa, quân xe và quân bộ. Sau khi tập trung xong, vào lúc đêm tối, vua cho dựng cây tràng phan cao và đặt hạt châu trên đó, rồi dẫn ra đến ngoài công viên. Ánh sáng của minh châu soi sáng cả bốn loại quân. Ánh sáng ấy chiếu xa nửa do-tuần.</p>
 <p class="viet">“Bấy giờ có Bà-la-môn nghĩ rằng: ‘Ta nên đến xem Chuyển luân vương và bốn loại quân, nhìn ngắm hạt châu lưu ly’. Bà-la-môn lại nghĩ: ‘Thôi, hãy bỏ qua việc muốn thấy Chuyển luân vương và bốn loại quân, nhìn ngắm hạt châu lưu ly, ta nên đến khoảng rừng kia’.</p>
-<span class="kinh-cite">MA 65 - T26 0506b13–b20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma65/vi/tue_sy" target="_blank" rel="noopener">ma65/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
+<span class="kinh-cite">MA 65 - T26 0506b13–b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma65/vi/tue_sy" target="_blank" rel="noopener">ma65/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
 </div></div>
 
 ## Con quạ
@@ -56,7 +56,7 @@ Rái cá rời ao đã khô, cứu-mộ đi tìm chỗ xác trâu, lừa, ngư�
 <p class="viet">Đáp:</p>
 <p class="viet">“Này Bà-la-môn, ông trán cứng, si cuồng; sao lại hỏi tôi từ đâu đến và muốn đi đâu?”</p>
 <p class="viet">Con quạ mắng vào mặt Bà-la-môn rồi bỏ đi. Bà-la-môn vẫn ngồi như cũ.</p>
-<span class="kinh-cite">MA 65 - T26 0506c21–c24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma65/vi/tue_sy" target="_blank" rel="noopener">ma65/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
+<span class="kinh-cite">MA 65 - T26 0506c21–c24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma65/vi/tue_sy" target="_blank" rel="noopener">ma65/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
 </div></div>
 
 ## Con đười ươi
@@ -69,7 +69,7 @@ Rái cá rời ao đã khô, cứu-mộ đi tìm chỗ xác trâu, lừa, ngư�
 <p class="viet">Đáp:</p>
 <p class="viet">“Thưa Bà-la-môn, tôi từ vườn này đến vườn khác, từ đền miếu này đến đền miếu khác, từ rừng này đến rừng khác; uống nước suối trong, ăn trái cây tốt, rồi đến đây. Nay tôi muốn đi, không sợ loài người.</p>
 <p class="viet">Đười ươi nói chuyện cùng Bà-la-môn như vậy rồi bỏ đi.</p>
-<span class="kinh-cite">MA 65 - T26 0506c25–c29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma65/vi/tue_sy" target="_blank" rel="noopener">ma65/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
+<span class="kinh-cite">MA 65 - T26 0506c25–c29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma65/vi/tue_sy" target="_blank" rel="noopener">ma65/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
 </div></div>
 
 ## Lời kết
@@ -78,7 +78,7 @@ Rái cá rời ao đã khô, cứu-mộ đi tìm chỗ xác trâu, lừa, ngư�
 <p class="han">莫行如獺，莫行如究暮，莫行如鷲，莫行如食吐鳥，莫行如犲，莫行如烏，當行如狌狌。所以者何？世中無著真人如狌狌獸。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Mạc hành (hạnh, hàng, hạng) như thát, mạc hành như cứu mộ, mạc hành như thứu (tựu), mạc hành như thực (tự) thổ điểu, mạc hành như sài, mạc hành như ô, đương (đáng) hành như sinh (tinh, tính) sinh. Sở dĩ giả hà? Thế trung (trúng) vô trước (trứ) chân nhân như sinh sinh thú. ”</p>
 <p class="viet">chớ sống như loài rái cá, chớ sống như chim cứu-mộ, chớ sống như kên kên, chớ sống như chim ăn bã, chớ sống như con sói, chớ sống như quạ, mà nên sống như đười ươi. Lý do vì sao? Bởi vì Bậc Vô trước chân nhân trong thế gian giống như đười ươi.</p>
-<span class="kinh-cite">MA 65 - T26 0508c03–c06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma65/vi/tue_sy" target="_blank" rel="noopener">ma65/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
+<span class="kinh-cite">MA 65 - T26 0508c03–c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma65/vi/tue_sy" target="_blank" rel="noopener">ma65/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_013" target="_blank" rel="noopener">CBETA T0026_013</a></span>
 </div></div>
 
 ## Giải thích
@@ -95,7 +95,7 @@ Rái cá rời ao đã khô, cứu-mộ đi tìm chỗ xác trâu, lừa, ngư�
 
 - **Theo SuttaCentral:** không ghi kinh Pāḷi hay Hán nào tương đương với MA65. Không có kinh Trung Bộ (MN), không có kinh Trường Bộ (DN) tương đương.
 
-| Con vật | Bản Hán | Bản Việt Tuệ Sỹ | Sợ người? |
+| Con vật | Bản Hán | Bản Việt HT. Thích Tuệ Sỹ | Sợ người? |
 |---|---|---|---|
 | 1 | 獺 | rái cá | có |
 | 2 | 究暮鳥 | chim cứu-mộ | có |
@@ -110,7 +110,7 @@ Rái cá rời ao đã khô, cứu-mộ đi tìm chỗ xác trâu, lừa, ngư�
 - **Nhân vật:** [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)
 - **Địa danh:** [Vương Xá](/tra-cuu/vuong-xa/)
 - **Thuật ngữ:** [Khất thực](/tra-cuu/khat-thuc/) · [Đầu-đà](/tra-cuu/dau-da/) · [Thiểu dục tri túc](/tra-cuu/thieu-duc-tri-tuc/) · [An cư](/tra-cuu/an-cu/) · [Năm triền cái](/tra-cuu/nam-trien-cai/) · [Tứ thiền](/tra-cuu/tu-thien/) · [Lậu hoặc](/tra-cuu/lau-hoac/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=ngọc báu, bà-la-môn (trích), ¶2-6=rái cá đến sói (tóm), ¶7=quạ (trích), ¶8=đười ươi (trích), ¶9-14=giải nghĩa sáu con (tóm), ¶15=giải nghĩa đười ươi (tóm), ¶16=kết (trích) -->
@@ -120,6 +120,6 @@ Rái cá rời ao đã khô, cứu-mộ đi tìm chỗ xác trâu, lừa, ngư�
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 13, kinh số 65: [CBETA T0026_013](https://cbetaonline.dila.edu.tw/zh/T0026_013)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma65/vi/tue_sy](https://suttacentral.net/ma65/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma65/vi/tue_sy](https://suttacentral.net/ma65/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma65](https://suttacentral.net/ma65)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

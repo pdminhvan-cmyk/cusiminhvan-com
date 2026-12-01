@@ -8,7 +8,7 @@ tags: ["trung a-hàm", "ma34", "bạc-câu-la", "vị tằng hữu", "hy hữu",
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma34-hero-v1.webp"
 heroAlt: "Kinh Bạc-câu-la — Trung A-hàm 34, bản Hán tạng tương đương MN124"
-source: "SuttaCentral — MA 34 薄拘羅經 (Taishō T26, tr. 475a13–475c16) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 34 薄拘羅經 (Taishō T26, tr. 475a13–475c16) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -25,7 +25,7 @@ Kinh này không có lời Đức Phật — nhân vật trung tâm là một v�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật Bát-niết-bàn hậu bất cửu, Tôn giả Bạc-câu-la du Vương Xá thành, tại Trúc Lâm gia lan đa viên. Nhĩ thời, hữu nhất dị học, thị Tôn giả Bạc-câu-la vị xuất gia thời thân thiện bằng hữu, trung hậu phỏng dương, vãng nghệ Tôn giả Bạc-câu-la sở, cộng tương vấn tấn, khước tọa nhất diện</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, sau khi Phật nhập Niết-bàn không bao lâu, Tôn giả Bạc-câu-la đang trú tại thành Vương xá, trong Trúc lâm vườn Ca-lan-đa.<br>Bấy giờ có một người dị học, vốn là bằng hữu thân thiết với Tôn giả Bạc-câu-la khi ngài chưa xuất gia, vào buổi xế, loanh quanh rồi đi đến chỗ Tôn giả Bạc-câu-la, chào hỏi rồi ngồi sang một bên.</p>
-<span class="kinh-cite">MA 34 - T26 0475a13–a17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 34 - T26 0475a13–a17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma34-canh-bakula-v1.webp" alt="Minh hoạ: Tôn giả Bạc-câu-la an nhiên ngồi giữa chúng Tỳ-kheo trong rừng Trúc Lâm" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -40,7 +40,7 @@ Dị học hỏi thẳng điều người ngoài đạo tò mò nhất: tám mư
 <p class="han">「賢者薄拘羅！我欲有所問，為見聽不？」尊者薄拘羅答曰：「異學！隨汝所問，聞已當思。」異學問曰：「賢者薄拘羅！於此正法、律中學道幾時？」尊者薄拘羅答曰：「異學！我於此正法、律中學道已來八十年。」異學復問曰：「賢者薄拘羅！汝於此正法律中學道已來八十年，頗憶曾行婬欲事耶？」尊者薄拘羅語異學曰：「汝莫作是問，更問餘事。『賢者薄拘羅！於此正法、律中學道已來八十年，頗憶曾起欲想耶？』異學！汝應作是問。」於是，異學便作是語：「我今更問賢者薄拘羅！汝於此正法、律中學道已來八十年，頗憶曾起欲想耶？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Hiền giả Bạc-câu-la! Ngã dục hữu sở vấn, vi kiến thính bất?” Tôn giả Bạc-câu-la đáp viết: “Dị học! Tùy nhữ sở vấn, văn dĩ đương tư.” Dị học vấn viết: “Hiền giả Bạc-câu-la! Ư thử chính pháp, luật trung học đạo kỷ thời?” Tôn giả Bạc-câu-la đáp viết: “Dị học! Ngã ư thử chính pháp, luật trung học đạo dĩ lai bát thập niên.” Dị học phục vấn viết: “Hiền giả Bạc-câu-la! Nhữ ư thử chính pháp luật trung học đạo dĩ lai bát thập niên, phả ức tằng hành dâm dục sự da?” Tôn giả Bạc-câu-la ngữ dị học viết: “Nhữ mạc tác thị vấn, cánh vấn dư sự. ‘Hiền giả Bạc-câu-la! Ư thử chính pháp, luật trung học đạo dĩ lai bát thập niên, phả ức tằng khởi dục tưởng da?’ Dị học! Nhữ ưng tác thị vấn.” Ư thị, dị học tiện tác thị ngữ: “Ngã kim cánh vấn Hiền giả Bạc-câu-la! Nhữ ư thử chính pháp, luật trung học đạo dĩ lai bát thập niên, phả ức tằng khởi dục tưởng da?”</p>
 <p class="viet">“Hiền giả Bạc-câu-la, tôi có điều muốn hỏi; có thể cho tôi được hỏi chăng?”<br>Tôn giả Bạc-câu-la trả lời:<br>“Này Dị học, tùy điều ông hỏi, tôi nghe rồi suy nghĩ.”<br>Dị học hỏi:<br>“Hiền giả Bạc-câu-la, ngài đã theo học trong Chánh pháp luật này được bao lâu?”<br>Tôn giả Bạc-câu-la trả lời:<br>“Này Dị học, tôi theo học trong Chánh pháp luật này đến nay đã là tám mươi năm.”<br>Dị học hỏi rằng:<br>“Hiền giả Bạc-câu-la, ngài đã theo học trong Chánh pháp luật này đến nay là tám mươi năm; Ngài nhớ có lần nào ngài làm việc dâm dục chăng?”<br>Tôn giả Bạc-câu-la bảo dị học rằng:<br>“Ông đừng hỏi như vậy, mà hãy hỏi một cách khác: ‘Hiền giả Bạc-câu-la, ngài học đạo trong Chánh pháp luật này được tám mươi năm, ngài nhớ có lần nào khởi lên dục tưởng chăng?’ Ông nên hỏi như vậy.”<br>Bấy giờ dị học liền nói như vầy:<br>“Tôi nay lại hỏi rằng: ‘Hiền giả Bạc-câu-la, ngài học đạo trong Chánh pháp luật này được tám mươi năm, ngài nhớ có lần nào khởi lên dục tưởng chăng?’”</p>
-<span class="kinh-cite">MA 34 - T26 0475a17–a29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 34 - T26 0475a17–a29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
 </div></div>
 
 Giữa hai câu hỏi — về "bao lâu" (đáp: tám mươi năm) và về "dâm dục" — là lời sửa quan trọng ấy. Dị học nghe rồi hỏi lại đúng như lời Tôn giả dạy. Nhưng Bạc-câu-la không đáp riêng cho người bạn; ngài **quay sang nói với các Tỳ-kheo** đang có mặt, và từ đó mở ra một chuỗi lời tự thuật.
@@ -57,7 +57,7 @@ Từ chỗ này, bài kinh chạy theo một khuôn cố định lặp tới h�
 <p class="han">於是，尊者薄拘羅因此異學問，便語諸比丘：「諸賢！我於此正法、律中學道已來八十年，以此起貢高者，都無是想。若尊者薄拘羅作此說，是謂尊者薄拘羅未曾有法。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Tôn giả Bạc-câu-la nhân thử dị học vấn, tiện ngữ chư Tỳ-kheo: “Chư Hiền! Ngã ư thử chính pháp, luật trung học đạo dĩ lai bát thập niên, dĩ thử khởi cống cao giả, đô vô thị tưởng. Nhược Tôn giả Bạc-câu-la tác thử thuyết, thị vị Tôn giả Bạc-câu-la Vị Tằng Hữu Pháp.”</p>
 <p class="viet">Bấy giờ Tôn giả Bạc-câu-la nhân người dị học hỏi như vậy, liền nói với các Tỳ-kheo rằng:<br>“Này Chư Hiền, tôi đã học đạo trong Chánh pháp luật này đến nay là tám mươi năm, nếu nhân đó khởi cống cao, ý tưởng đó hoàn toàn không có.”<br>Tôn giả Bạc-câu-la nói như vậy; đó là pháp vị tằng hữu của Tôn giả Bạc-câu-la.</p>
-<span class="kinh-cite">MA 34 - T26 0475a29–0475b03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 34 - T26 0475a29–0475b03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
 </div></div>
 
 Từ điều thứ hai trở đi, câu điệp *"đó là pháp vị tằng hữu"* lặp lại y nguyên sau mỗi điều (khung đã trích ở trên), nên dưới đây chỉ dẫn lời của chính Tôn giả.
@@ -70,7 +70,7 @@ Trả lời thẳng câu hỏi đã được sửa: trong tám mươi năm, khô
 <p class="han">諸賢！我於此正法、律中學道已來八十年，未曾有欲想。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Ngã ư thử chính pháp, luật trung học đạo dĩ lai bát thập niên, vị tằng hữu dục tưởng.</p>
 <p class="viet">“Này Chư Hiền, tôi đã học đạo trong Chánh pháp luật này đến nay là tám mươi năm, chưa từng khởi dục tưởng.”</p>
-<span class="kinh-cite">MA 34 - T26 0475b04–b05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 34 - T26 0475b04–b05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Tám mươi năm mặc y phấn tảo, không một niệm cống cao
@@ -81,7 +81,7 @@ Trả lời thẳng câu hỏi đã được sửa: trong tám mươi năm, khô
 <p class="han">諸賢！我持糞掃衣來八十年，若因此起貢高者，都無是相。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Ngã trì phẩn tảo y lai bát thập niên, nhược nhân thử khởi cống cao giả, đô vô thị tương.</p>
 <p class="viet">“Này Chư Hiền, tôi thọ trì y phấn tảo đến nay là tám mươi năm. Nếu tôi nhân đó mà khởi tâm cống cao, ý tưởng đó hoàn toàn không có.”</p>
-<span class="kinh-cite">MA 34 - T26 0475b07–b08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 34 - T26 0475b07–b08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 4. Y phấn tảo: chưa từng nhờ tay người, dù một sợi chỉ
@@ -92,7 +92,7 @@ Trả lời thẳng câu hỏi đã được sửa: trong tám mươi năm, khô
 <p class="han">我持糞掃衣來八十年，未曾憶受居士衣，未曾割截作衣，未曾倩他比丘作衣，未曾用針縫衣，未曾持針縫囊，乃至一縷。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã trì phẩn tảo y lai bát thập niên, vị tằng ức thọ cư sĩ y, vị tằng cát tiệt tác y, vị tằng thiến tha Tỳ-kheo tác y, vị tằng dụng châm phùng y, vị tằng trì châm phùng nang, nãi chí nhất lũ.</p>
 <p class="viet">“Này Chư Hiền, tôi thọ trì y phấn tảo đến nay là tám mươi năm; tôi nhớ chưa từng thọ y của người cư sĩ, chưa từng cắt may y, chưa từng nhờ người khác may hộ y, chưa từng dùng kim khâu y, chưa từng dùng kim khâu túi, dù là một sợi chỉ.”</p>
-<span class="kinh-cite">MA 34 - T26 0475b10–b13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 34 - T26 0475b10–b13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 5. Tám mươi năm khất thực, không một niệm cống cao
@@ -103,7 +103,7 @@ Khuôn con "không cống cao" lần thứ ba, về hạnh **khất thực**.
 <p class="han">諸賢！我乞食來八十年，若因此起貢高者，都無是相。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Ngã khất thực lai bát thập niên, nhược nhân thử khởi cống cao giả, đô vô thị tương.</p>
 <p class="viet">“Này Chư Hiền, tôi khất thực đến nay là tám mươi năm; nếu tôi nhân đó mà khởi tâm cống cao, ý tưởng đó hoàn toàn không có.”</p>
-<span class="kinh-cite">MA 34 - T26 0475b15–b16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 34 - T26 0475b15–b16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 6. Khất thực: không nhận mời, không chọn nhà, không nhìn nữ nhân
@@ -114,7 +114,7 @@ Khuôn con "không cống cao" lần thứ ba, về hạnh **khất thực**.
 <p class="han">諸賢！我乞食來八十年，未曾憶受居士請，未曾超越乞食，未曾從大家乞食於中當得淨好極妙豐饒食噉含消，未曾視女人面，未曾憶入比丘尼坊中，未曾憶與比丘尼共相問訊，乃至道路亦不共語。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Ngã khất thực lai bát thập niên, vị tằng ức thọ cư sĩ thỉnh, vị tằng siêu việt khất thực, vị tằng tùng đại gia khất thực ư trung đương đắc tịnh hảo cực diệu phong nhiêu thực đạm hàm tiêu, vị tằng thị nữ nhân diện, vị tằng ức nhập Tỳ-kheo-ni phường trung, vị tằng ức dữ Tỳ-kheo-ni cộng tương vấn tấn, nãi chí đạo lộ diệc bất cộng ngữ.</p>
 <p class="viet">“Này Chư Hiền, tôi khất thực đến nay là tám mươi năm; tôi nhớ, chưa hề nhận lời mời của cư sĩ, chưa hề khất thực vượt thứ tự, chưa hề khất thực nơi các nhà lớn để nhận các thứ đồ ăn loại cứng, loại mềm rất dồi dào, rất tinh khiết và mỹ vị; chưa hề nhìn ngắm người nữ; chưa hề vào khu vực Tỳ-kheo-ni, chưa hề cùng Tỳ-kheo-ni hỏi chuyện, cho đến cũng chưa hề nói chuyện giữa đường.”</p>
-<span class="kinh-cite">MA 34 - T26 0475b18–b23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 34 - T26 0475b18–b23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 7. Chưa từng nuôi Sa-di hay thuyết pháp cho bạch y
@@ -125,7 +125,7 @@ Ba việc về sự giữ mình khỏi vai trò thầy trò và giao thiệp v�
 <p class="han">未曾憶畜沙彌，未曾憶為白衣說法，乃至四句頌亦不為說。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vị tằng ức súc Sa-di, vị tằng ức vi bạch y thuyết pháp, nãi chí tứ cú tụng diệc bất vị thuyết.</p>
 <p class="viet">“Này Chư Hiền, tôi ở trong Chánh pháp luật này học đạo đã tám mươi năm, chưa hề nuôi Sa-di, chưa hề thuyết pháp cho bạch y; cho đến chưa hề nói cho họ chỉ bốn câu tụng.”</p>
-<span class="kinh-cite">MA 34 - T26 0475b26–b27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 34 - T26 0475b26–b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 8. Tám mươi năm không một lần bệnh, không một liều thuốc
@@ -136,7 +136,7 @@ Ba việc về sự giữ mình khỏi vai trò thầy trò và giao thiệp v�
 <p class="han">諸賢！我於此正法、律中學道已來八十年，未曾有病，乃至彈指頃頭痛者，未曾憶服藥，乃至一片訶梨勒。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Ngã ư thử chính pháp, luật trung học đạo dĩ lai bát thập niên, vị tằng hữu bệnh, nãi chí đàn chỉ khoảnh đầu thống giả, vị tằng ức phục dược, nãi chí nhất phiến ha-lê-lặc.</p>
 <p class="viet">“Này Chư Hiền, tôi ở trong Chánh pháp luật này học đạo đã tám mươi năm, chưa hề có bệnh, cho đến dù chỉ nhức đầu trong khoảng búng ngón tay; chưa hề uống thuốc, cho đến dù chỉ một quả ha-lê-lặc.”</p>
-<span class="kinh-cite">MA 34 - T26 0475b29–0475c02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 34 - T26 0475b29–0475c02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 9. Ngồi kiết già tám mươi năm, chưa từng dựa vách dựa cây
@@ -145,7 +145,7 @@ Ba việc về sự giữ mình khỏi vai trò thầy trò và giao thiệp v�
 <p class="han">諸賢！我結加趺坐，於八十年未曾猗壁猗樹。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Ngã kết già phu tọa, ư bát thập niên vị tằng y bích y thụ.</p>
 <p class="viet">“Này Chư Hiền, trong tám mươi năm qua, khi tôi ngồi kiết già, chưa từng dựa vào vách hay dựa vào cây.”</p>
-<span class="kinh-cite">MA 34 - T26 0475c04–c05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 34 - T26 0475c04–c05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 10. Ba ngày ba đêm, chứng đủ ba minh đạt
@@ -156,7 +156,7 @@ Giữa chuỗi những điều "chưa từng làm", đây là một lời khẳn
 <p class="han">諸賢！我於三日夜中得三達證。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Ngã ư tam nhật dạ trung đắc tam đạt chứng.</p>
 <p class="viet">“Này Chư Hiền, trong vòng ba ngày ba đêm, tôi chứng đắc ba minh đạt.”</p>
-<span class="kinh-cite">MA 34 - T26 0475c07–c08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 34 - T26 0475c07–c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 11. Ngồi kiết già mà vào Niết-bàn
@@ -167,7 +167,7 @@ Giữa chuỗi những điều "chưa từng làm", đây là một lời khẳn
 <p class="han">諸賢！我結加趺坐而般涅槃，尊者薄拘羅便結加趺坐而般涅槃。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Ngã kết già phu tọa nhi Bát-niết-bàn, Tôn giả Bạc-câu-la tiện kết già phu tọa nhi Bát-niết-bàn.</p>
 <p class="viet">“Này Chư Hiền, tôi sẽ ngồi kiết già để vào Niết-bàn.”</p>
-<span class="kinh-cite">MA 34 - T26 0475c10–c11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 34 - T26 0475c10–c11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
 </div></div>
 
 (Bản Hán ghi thêm ngay trong câu: <span class="han">尊者薄拘羅便結加趺坐而般涅槃</span> <span class="hanviet-inline">(Tôn giả Bạc-câu-la tiện kết già phu tọa nhi Bát-niết-bàn)</span> — "Tôn giả Bạc-câu-la liền ngồi kiết già mà nhập Niết-bàn"; bản Việt của Tuệ Sỹ chỉ dịch lời tuyên bố "sẽ ngồi kiết già để vào Niết-bàn", lược phần ngài **thực sự nhập diệt ngay khi ấy**. Trích khối giữ nguyên bản đã in, phần Hán cho thấy đủ ý.)
@@ -198,7 +198,7 @@ Khác với bản Pāḷi — nơi người bạn Kassapa xin xuất gia rồi �
 <p class="han">尊者薄拘羅所說如是，彼時異學及諸比丘，聞所說已，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả Bạc-câu-la sở thuyết như thị, bỉ thời dị học cập chư Tỳ-kheo, văn sở thuyết dĩ, hoan hỷ phụng hành.</p>
 <p class="viet">Tôn giả Bạc-câu-la thuyết như vầy. Các Tỳ-kheo và người Dị học sau khi nghe Tôn giả Bạc-câu-la thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 34 - T26 0475c13–c14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 34 - T26 0475c13–c14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma34/vi/tue_sy" target="_blank" rel="noopener">ma34/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích

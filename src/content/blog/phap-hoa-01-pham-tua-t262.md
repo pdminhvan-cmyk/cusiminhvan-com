@@ -8,7 +8,7 @@ tags: ["kinh đại thừa", "pháp hoa", "t262", "phẩm tựa", "văn thù", "
 work: "Diệu Pháp Liên Hoa Kinh (妙法蓮華經) - phẩm 1"
 heroImage: "/images/posts/dai-thua-phap-hoa-01-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 1/28 — chữ Hán 序品, nhãn Đại Thừa"
-source: "CBETA, T09, no. 262 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
+source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 ---
 
@@ -16,7 +16,7 @@ draft: false
 
 ## Bối cảnh
 
-[Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/) (*Saddharmapuṇḍarīka*) bản Hán phổ biến nhất là *Diệu Pháp Liên Hoa Kinh* do [Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/) dịch năm 406, số **T262** trong Đại Chánh tạng, gồm 28 phẩm. Loạt bài này đi lần lượt từng phẩm; [phẩm 25 Phổ Môn](/blog/pham-pho-mon-phap-hoa-t262/) đã có bài riêng.
+[Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/) (*Saddharmapuṇḍarīka*) bản Hán phổ biến nhất là *Diệu Pháp Liên Hoa Kinh* do [Ngài Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/) dịch năm 406, số **T262** trong Đại Chánh tạng, gồm 28 phẩm. Loạt bài này đi lần lượt từng phẩm; [phẩm 25 Phổ Môn](/blog/pham-pho-mon-phap-hoa-t262/) đã có bài riêng.
 
 Phẩm Tựa giống như phần dàn cảnh của một vở kịch lớn: hội chúng đông đảo ở núi Kỳ-xà-quật (Linh Thứu), một điềm lạ, một câu hỏi, và một lời đáp hé lộ rằng sắp có điều quan trọng được nói ra. Bản Việt trích dưới đây là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ. Phần đầu phẩm liệt kê tên rất nhiều vị Thanh văn, Bồ-tát, chư thiên; bài không trích nguyên mà chỉ tóm lại.
 
@@ -82,7 +82,7 @@ Cuối kệ, Văn Thù nói: "Tướng nay như điềm xưa, là phương tiệ
 - [Duyên khởi](/tra-cuu/duyen-khoi/)
 - [Độc giác Phật](/tra-cuu/doc-giac-phat/)
 - [Đại Thừa](/tra-cuu/dai-thua/)
-- [Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
+- [Ngài Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
 
 ## Đọc tiếp
 

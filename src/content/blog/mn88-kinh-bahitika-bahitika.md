@@ -12,7 +12,7 @@ source: "SuttaCentral — MN 88 (Bāhitika Sutta), Pāḷi Mahāsaṅgīti + b�
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), vua [Pasenadi](/tra-cuu/pasenadi/) nước Kosala gặp Tôn giả [Ānanda](/tra-cuu/ananda/) đang đi khất thực về, liền theo ra bờ sông Aciravatī và hỏi một câu: Thế Tôn có khi nào làm **thân hành, khẩu hành, ý hành** mà các Sa-môn, Bà-la-môn có trí quở trách không? Ānanda đáp gọn: không. Rồi theo lời vua hỏi tiếp, Ānanda định nghĩa hành vi bị quở trách bằng một **bậc thang năm nấc** — bất thiện, có tội, có hại, có khổ báo, và cuối cùng là "đưa đến tự hại, hại người, hại cả hai, khiến bất thiện pháp tăng, thiện pháp giảm" — áp cho cả ba cửa thân, khẩu, ý; rồi nói ngược lại đúng khuôn ấy cho hành vi thiện. Thế Tôn, Ngài nói, **đã đoạn trừ tất cả bất thiện pháp và thành tựu các thiện pháp**. Cảm phục, vua dâng **tấm vải ngoại hóa (bāhitika)** do vua Ajātasattu nước Magadha gửi tặng, mượn ảnh dụ dòng sông tràn bờ để thỉnh Ānanda nhận. Ānanda đem trình lại Thế Tôn, và Ngài khen vua Pasenadi thật có phước.
+> **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), vua [Pasenadi](/tra-cuu/pasenadi/) nước Kosala gặp Tôn giả [Ānanda](/tra-cuu/ananda/) đang đi khất thực về, liền theo ra bờ sông Aciravatī và hỏi một câu: Thế Tôn có khi nào làm **thân hành, khẩu hành, ý hành** mà các Sa-môn, Bà-la-môn có trí quở trách không? Tôn giả Ānanda đáp gọn: không. Rồi theo lời vua hỏi tiếp, Tôn giả Ānanda định nghĩa hành vi bị quở trách bằng một **bậc thang năm nấc** — bất thiện, có tội, có hại, có khổ báo, và cuối cùng là "đưa đến tự hại, hại người, hại cả hai, khiến bất thiện pháp tăng, thiện pháp giảm" — áp cho cả ba cửa thân, khẩu, ý; rồi nói ngược lại đúng khuôn ấy cho hành vi thiện. Thế Tôn, Ngài nói, **đã đoạn trừ tất cả bất thiện pháp và thành tựu các thiện pháp**. Cảm phục, vua dâng **tấm vải ngoại hóa (bāhitika)** do vua Ajātasattu nước Magadha gửi tặng, mượn ảnh dụ dòng sông tràn bờ để thỉnh Tôn giả Ānanda nhận. Tôn giả Ānanda đem trình lại Thế Tôn, và Ngài khen vua Pasenadi thật có phước.
 
 > 🔗 **Song tạng:** Bản **Hán** tương đương — [MA214 — Kinh Tì-ha-đề](/blog/ma214-kinh-ti-ha-de-ti-ha-de-kinh/). Bản Hán chỉ bàn **thân hành** (không tách khẩu – ý), dựng bậc thang **ba nấc** kèm đoạn "biết như thật" bốn tầng, và kết bằng việc Phật **dẫm hai chân lên tấm y** rồi xác nhận lời Ānanda — thay cho đoạn Phật khen vua Pasenadi có phước ở bản Pāḷi.
 
@@ -27,7 +27,7 @@ draft: false
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn88/pli/ms" target="_blank" rel="noopener">mn88:1.1–1.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn88/vi/minh_chau" target="_blank" rel="noopener">mn88/vi/minh_chau</a>)</span>
 </div></div>
 
-Buổi sáng, Ānanda vào [Sāvatthī](/tra-cuu/savatthi/) khất thực, ăn xong thì ghé lâu đài Pubbārāma (Đông Viên Lộc Mẫu giảng đường) nghỉ trưa.
+Buổi sáng, Tôn giả Ānanda vào [Sāvatthī](/tra-cuu/savatthi/) khất thực, ăn xong thì ghé lâu đài Pubbārāma (Đông Viên Lộc Mẫu giảng đường) nghỉ trưa.
 
 <div class="kinh"><div class="kinh-head">Khất thực - MN88 2</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">अथ खो आयस्मा आनन्दो पुब्बण्हसमयं निवासेत्वा पत्तचीवरमादाय सावत्थियं पिण्डाय पाविसि। सावत्थियं पिण्डाय चरित्वा पच्छाभत्तं पिण्डपातपटिक्‍कन्तो येन पुब्बारामो मिगारमातुपासादो तेनुपसङ्कमि दिवाविहाराय।</p>
@@ -36,7 +36,7 @@ Buổi sáng, Ānanda vào [Sāvatthī](/tra-cuu/savatthi/) khất thực, ăn x
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn88/pli/ms" target="_blank" rel="noopener">mn88:2.1–2.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn88/vi/minh_chau" target="_blank" rel="noopener">mn88/vi/minh_chau</a>)</span>
 </div></div>
 
-Cùng lúc, vua [Pasenadi](/tra-cuu/pasenadi/) cưỡi voi Ekapuṇḍarīka ra khỏi thành, thấy Ānanda từ xa, bèn quay sang hỏi viên đại thần Sirivaḍḍha đi cùng cho chắc. (Theo Chú giải, con voi được đặt tên Ekapuṇḍarīka vì phía trên xương sườn nó có một đốm trắng to bằng quả thốt-nốt; còn Sirivaḍḍha cưỡi một con voi riêng để tiện trò chuyện.)
+Cùng lúc, vua [Pasenadi](/tra-cuu/pasenadi/) cưỡi voi Ekapuṇḍarīka ra khỏi thành, thấy Tôn giả Ānanda từ xa, bèn quay sang hỏi viên đại thần Sirivaḍḍha đi cùng cho chắc. (Theo Chú giải, con voi được đặt tên Ekapuṇḍarīka vì phía trên xương sườn nó có một đốm trắng to bằng quả thốt-nốt; còn Sirivaḍḍha cưỡi một con voi riêng để tiện trò chuyện.)
 
 <div class="kinh"><div class="kinh-head">Vua thấy Ānanda - MN88 3</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">तेन खो पन समयेन राजा पसेनदि कोसलो एकपुण्डरीकं नागं अभिरुहित्वा सावत्थिया निय्याति दिवा दिवस्स। अद्दसा खो राजा पसेनदि कोसलो आयस्मन्तं आनन्दं दूरतोव आगच्छन्तं। दिस्वान सिरिवड्ढं महामत्तं आमन्तेसि – ‘‘आयस्मा नो एसो, सम्म सिरिवड्ढ, आनन्दो’’ति। ‘‘एवं, महाराज, आयस्मा एसो आनन्दो’’ति।</p>
@@ -47,7 +47,7 @@ Cùng lúc, vua [Pasenadi](/tra-cuu/pasenadi/) cưỡi voi Ekapuṇḍarīka ra 
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn88/pli/ms" target="_blank" rel="noopener">mn88:3.1–3.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn88/vi/minh_chau" target="_blank" rel="noopener">mn88/vi/minh_chau</a>)</span>
 </div></div>
 
-Vua không tự tiện đến thẳng, mà sai một người đến trước, nhân danh vua đảnh lễ dưới chân Ānanda và nhắn một lời rất nhã: nếu Ngài không có việc gấp, xin vì lòng từ chờ một lát. Người ấy đến, thưa lại nguyên văn.
+Vua không tự tiện đến thẳng, mà sai một người đến trước, nhân danh vua đảnh lễ dưới chân Tôn giả Ānanda và nhắn một lời rất nhã: nếu Ngài không có việc gấp, xin vì lòng từ chờ một lát. Người ấy đến, thưa lại nguyên văn.
 
 <div class="kinh"><div class="kinh-head">Lời nhắn của vua - MN88 4–5</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">अथ खो राजा पसेनदि कोसलो अञ्‍ञतरं पुरिसं आमन्तेसि – ‘‘एहि त्वं, अम्भो पुरिस, येनायस्मा आनन्दो तेनुपसङ्कम; उपसङ्कमित्वा मम वचनेन आयस्मतो आनन्दस्स पादे सिरसा वन्दाहि – ‘राजा, भन्ते, पसेनदि कोसलो आयस्मतो आनन्दस्स पादे सिरसा वन्दती’ति। एवञ्‍च वदेहि – ‘सचे किर, भन्ते, आयस्मतो आनन्दस्स न किञ्‍चि अच्‍चायिकं करणीयं, आगमेतु किर, भन्ते, आयस्मा आनन्दो मुहुत्तं अनुकम्पं उपादाया’’’ति। ‘‘एवं, देवा’’ति खो सो पुरिसो रञ्‍ञो पसेनदिस्स कोसलस्स पटिस्सुत्वा येनायस्मा आनन्दो तेनुपसङ्कमि; उपसङ्कमित्वा आयस्मन्तं आनन्दं अभिवादेत्वा एकमन्तं अट्ठासि। एकमन्तं ठितो खो सो पुरिसो आयस्मन्तं आनन्दं एतदवोच – ‘‘राजा, भन्ते, पसेनदि कोसलो आयस्मतो आनन्दस्स पादे सिरसा वन्दति; एवञ्‍च वदेति – ‘सचे किर, भन्ते, आयस्मतो आनन्दस्स न किञ्‍चि अच्‍चायिकं करणीयं, आगमेतु किर, भन्ते, आयस्मा आनन्दो मुहुत्तं अनुकम्पं उपादाया’’’ति।</p>
@@ -60,7 +60,7 @@ Vua không tự tiện đến thẳng, mà sai một người đến trước, n
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn88/pli/ms" target="_blank" rel="noopener">mn88:4.1–5.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn88/vi/minh_chau" target="_blank" rel="noopener">mn88/vi/minh_chau</a>)</span>
 </div></div>
 
-Ānanda im lặng nhận lời. Vua xuống voi, đi bộ đến, thỉnh Ngài ra bờ sông Aciravatī. Ānanda ra sông, ngồi dưới một gốc cây; vua lại đi bộ đến, mời Ngài ngồi lên tấm thảm trên lưng voi, nhưng Ngài từ chối — vua hãy ngồi, còn Ngài đã có chỗ ngồi của mình.
+Tôn giả Ānanda im lặng nhận lời. Vua xuống voi, đi bộ đến, thỉnh Ngài ra bờ sông Aciravatī. Tôn giả Ānanda ra sông, ngồi dưới một gốc cây; vua lại đi bộ đến, mời Ngài ngồi lên tấm thảm trên lưng voi, nhưng Ngài từ chối — vua hãy ngồi, còn Ngài đã có chỗ ngồi của mình.
 
 <div class="kinh"><div class="kinh-head">Từ chối thảm ngồi - MN88 7</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘इध, भन्ते, आयस्मा आनन्दो हत्थत्थरे निसीदतू’’ति। ‘‘अलं, महाराज। निसीद त्वं; निसिन्‍नो अहं सके आसने’’ति।</p>
@@ -87,11 +87,11 @@ Ngồi xuống xong, vua vào thẳng câu hỏi. Ông không hỏi giáo lý ca
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn88/pli/ms" target="_blank" rel="noopener">mn88:8.1–8.7</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn88/vi/minh_chau" target="_blank" rel="noopener">mn88/vi/minh_chau</a>)</span>
 </div></div>
 
-Ở đây có một chi tiết dễ trôi qua trong bản dịch nhưng là **lõi của cả đoạn mở đầu**. Trong nguyên văn Pāḷi, câu hỏi của vua chỉ nói "bị các Sa-môn, Bà-la-môn quở trách" (<span class="deva" lang="pi-Deva">समणेहि ब्राह्मणेहि</span> *samaṇehi brāhmaṇehi*), **không có** chữ <span class="deva" lang="pi-Deva">विञ्ञू</span> *viññū* ("có trí"); chính **lời đáp của Ānanda mới thêm chữ *viññūhi*** — "bị các Sa-môn, Bà-la-môn **có trí** quở trách". Nghĩa là Ānanda không đáp suông "không", mà lặng lẽ **bổ túc** cho câu hỏi một tiêu chuẩn: không phải lời chê của bất cứ ai cũng đáng kể, mà là lời chê của **người có trí**. Bản Việt của HT. Thích Minh Châu đưa "có trí" vào cả câu hỏi lẫn câu trả lời, nên chỗ "bổ túc" tinh tế này bị mờ đi — nhưng nó chính là điều vua tán thán ngay sau đó.
+Ở đây có một chi tiết dễ trôi qua trong bản dịch nhưng là **lõi của cả đoạn mở đầu**. Trong nguyên văn Pāḷi, câu hỏi của vua chỉ nói "bị các Sa-môn, Bà-la-môn quở trách" (<span class="deva" lang="pi-Deva">समणेहि ब्राह्मणेहि</span> *samaṇehi brāhmaṇehi*), **không có** chữ <span class="deva" lang="pi-Deva">विञ्ञू</span> *viññū* ("có trí"); chính **lời đáp của Tôn giả Ānanda mới thêm chữ *viññūhi*** — "bị các Sa-môn, Bà-la-môn **có trí** quở trách". Nghĩa là Tôn giả Ānanda không đáp suông "không", mà lặng lẽ **bổ túc** cho câu hỏi một tiêu chuẩn: không phải lời chê của bất cứ ai cũng đáng kể, mà là lời chê của **người có trí**. Bản Việt của HT. Thích Minh Châu đưa "có trí" vào cả câu hỏi lẫn câu trả lời, nên chỗ "bổ túc" tinh tế này bị mờ đi — nhưng nó chính là điều vua tán thán ngay sau đó.
 
 ## "Điều tôi chưa hỏi trọn, Ngài đã đáp trọn"
 
-Vua lập tức nhận ra sự bổ túc ấy và thốt lên lời kinh ngạc: điều ông không nói trọn thành một câu hỏi thì đã được Ānanda nói trọn trong câu trả lời. Rồi vua nêu một nguyên tắc sống của mình: lời khen chê của kẻ ngu si, không chứng nghiệm, không suy xét thì ông không coi là "lõi cây" (phần đáng tin cậy); chỉ lời khen chê của người có trí, có chứng nghiệm và suy xét, ông mới y cứ.
+Vua lập tức nhận ra sự bổ túc ấy và thốt lên lời kinh ngạc: điều ông không nói trọn thành một câu hỏi thì đã được Tôn giả Ānanda nói trọn trong câu trả lời. Rồi vua nêu một nguyên tắc sống của mình: lời khen chê của kẻ ngu si, không chứng nghiệm, không suy xét thì ông không coi là "lõi cây" (phần đáng tin cậy); chỉ lời khen chê của người có trí, có chứng nghiệm và suy xét, ông mới y cứ.
 
 <div class="kinh"><div class="kinh-head">Vua tán thán - MN88 9</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘अच्छरियं, भन्ते, अब्भुतं, भन्ते! यञ्हि मयं, भन्ते, नासक्खिम्हा पञ्हेन परिपूरेतुं तं, भन्ते, आयस्मता आनन्देन पञ्हस्स वेय्याकरणेन परिपूरितं। ये ते, भन्ते, बाला अब्यत्ता अननुविच्‍च अपरियोगाहेत्वा परेसं वण्णं वा अवण्णं वा भासन्ति, न मयं तं सारतो पच्‍चागच्छाम; ये पन ते, भन्ते, पण्डिता वियत्ता मेधाविनो अनुविच्‍च परियोगाहेत्वा परेसं वण्णं वा अवण्णं वा भासन्ति, मयं तं सारतो पच्‍चागच्छाम’’।</p>
@@ -100,11 +100,11 @@ Vua lập tức nhận ra sự bổ túc ấy và thốt lên lời kinh ngạc:
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn88/pli/ms" target="_blank" rel="noopener">mn88:9.1–9.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn88/vi/minh_chau" target="_blank" rel="noopener">mn88/vi/minh_chau</a>)</span>
 </div></div>
 
-Từ chỗ này trở đi, chính vua cũng dùng chữ "có trí" (<span class="deva" lang="pi-Deva">विञ्ञू</span> *viññū*) trong mọi câu hỏi tiếp theo — ông đã tiếp nhận tiêu chuẩn mà Ānanda vừa đặt.
+Từ chỗ này trở đi, chính vua cũng dùng chữ "có trí" (<span class="deva" lang="pi-Deva">विञ्ञू</span> *viññū*) trong mọi câu hỏi tiếp theo — ông đã tiếp nhận tiêu chuẩn mà Tôn giả Ānanda vừa đặt.
 
 ## Khuôn chung: bậc thang năm nấc của một hành vi
 
-Vua hỏi tới: vậy **thế nào** là một hành vi bị người trí quở trách? Ānanda không trả lời bằng một danh sách việc cấm, mà dẫn vua đi xuống một **bậc thang truy vấn** — mỗi lần vua hỏi "thế nào là…", Ānanda lại lùi thêm một nấc, cho đến nấc cuối cùng mới mở ra định nghĩa đầy đủ. Cả bài giảng xoay quanh đúng **một khuôn năm nấc** này, áp lần lượt cho **ba cửa**: thân hành, khẩu hành, ý hành.
+Vua hỏi tới: vậy **thế nào** là một hành vi bị người trí quở trách? Tôn giả Ānanda không trả lời bằng một danh sách việc cấm, mà dẫn vua đi xuống một **bậc thang truy vấn** — mỗi lần vua hỏi "thế nào là…", Tôn giả Ānanda lại lùi thêm một nấc, cho đến nấc cuối cùng mới mở ra định nghĩa đầy đủ. Cả bài giảng xoay quanh đúng **một khuôn năm nấc** này, áp lần lượt cho **ba cửa**: thân hành, khẩu hành, ý hành.
 
 Năm nấc (phía bất thiện):
 
@@ -170,7 +170,7 @@ Cùng **một khuôn năm nấc** này áp cho cả ba cửa thân, khẩu, ý (
 
 ## Thế Tôn đã đoạn trừ tất cả bất thiện pháp
 
-Nghe trọn định nghĩa, vua hỏi: vậy Thế Tôn có **tán thán sự đoạn trừ tất cả bất thiện pháp** không? Lời đáp của Ānanda đáng để ý: Ngài **không** nói thẳng "có, Ngài tán thán", mà nói một câu khác — Như Lai **đã** đoạn trừ tất cả bất thiện pháp và **thành tựu** các thiện pháp.
+Nghe trọn định nghĩa, vua hỏi: vậy Thế Tôn có **tán thán sự đoạn trừ tất cả bất thiện pháp** không? Lời đáp của Tôn giả Ānanda đáng để ý: Ngài **không** nói thẳng "có, Ngài tán thán", mà nói một câu khác — Như Lai **đã** đoạn trừ tất cả bất thiện pháp và **thành tựu** các thiện pháp.
 
 <div class="kinh"><div class="kinh-head">Đoạn trừ bất thiện - MN88 13</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘किं नु खो, भन्ते आनन्द, सो भगवा सब्बेसंयेव अकुसलानं धम्मानं पहानं वण्णेती’’ति? ‘‘सब्बाकुसलधम्मपहीनो खो, महाराज, तथागतो कुसलधम्मसमन्‍नागतो’’ति।</p>
@@ -184,7 +184,7 @@ Theo Chú giải, chỗ này có dụng ý: ngay cả người **chưa** đoạn
 
 ## Gương đối xứng: bậc thang của hành vi thiện
 
-Vua lại hỏi chiều ngược lại: thế nào là hành vi **không** bị người trí quở trách? Ānanda đi đúng bậc thang ấy, đảo mỗi nấc sang vế lành: **thiện** (<span class="deva" lang="pi-Deva">कुसल</span> *kusala*) → **không có tội** (*anavajja*) → **không có hại** (<span class="deva" lang="pi-Deva">अब्याबज्झ</span> *abyābajjha*) → **có lạc báo** (<span class="deva" lang="pi-Deva">सुखविपाक</span> *sukhavipāka*) → nấc cuối: "**không** đưa đến tự hại, hại người, hại cả hai, khiến các bất thiện pháp **thối giảm**, thiện pháp **tăng trưởng**".
+Vua lại hỏi chiều ngược lại: thế nào là hành vi **không** bị người trí quở trách? Tôn giả Ānanda đi đúng bậc thang ấy, đảo mỗi nấc sang vế lành: **thiện** (<span class="deva" lang="pi-Deva">कुसल</span> *kusala*) → **không có tội** (*anavajja*) → **không có hại** (<span class="deva" lang="pi-Deva">अब्याबज्झ</span> *abyābajjha*) → **có lạc báo** (<span class="deva" lang="pi-Deva">सुखविपाक</span> *sukhavipāka*) → nấc cuối: "**không** đưa đến tự hại, hại người, hại cả hai, khiến các bất thiện pháp **thối giảm**, thiện pháp **tăng trưởng**".
 
 <div class="kinh"><div class="kinh-head">Bậc thang: thân hành thiện - MN88 14</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘कतमो पन, भन्ते आनन्द, कायसमाचारो अनोपारम्भो समणेहि ब्राह्मणेहि विञ्‍ञूही’’ति? ‘‘यो खो, महाराज, कायसमाचारो कुसलो’’। ‘‘कतमो पन, भन्ते, कायसमाचारो कुसलो’’? ‘‘यो खो, महाराज, कायसमाचारो अनवज्‍जो’’। ‘‘कतमो पन, भन्ते, कायसमाचारो अनवज्‍जो’’? ‘‘यो खो, महाराज, कायसमाचारो अब्याबज्झो’’। ‘‘कतमो पन, भन्ते, कायसमाचारो अब्याबज्झो’’? ‘‘यो खो, महाराज, कायसमाचारो सुखविपाको’’। ‘‘कतमो पन, भन्ते, कायसमाचारो सुखविपाको’’? ‘‘यो खो, महाराज, कायसमाचारो नेवत्तब्याबाधायपि संवत्तति, न परब्याबाधायपि संवत्तति, न उभयब्याबाधायपि संवत्तति तस्स अकुसला धम्मा परिहायन्ति, कुसला धम्मा अभिवड्ढन्ति; एवरूपो खो, महाराज, कायसमाचारो अनोपारम्भो समणेहि ब्राह्मणेहि विञ्‍ञूही’’ति।</p>
@@ -222,7 +222,7 @@ Cũng như trên, khẩu hành được lược, còn ý hành lặp lại trọ
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn88/pli/ms" target="_blank" rel="noopener">mn88:15.1–16.8</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn88/vi/minh_chau" target="_blank" rel="noopener">mn88/vi/minh_chau</a>)</span>
 </div></div>
 
-Và như lần trước, khi vua hỏi Thế Tôn có tán thán sự **thành tựu** tất cả thiện pháp không, Ānanda đáp **đúng nguyên văn** câu đã nói ở phần bất thiện — Như Lai đã đoạn trừ tất cả bất thiện pháp và thành tựu các thiện pháp:
+Và như lần trước, khi vua hỏi Thế Tôn có tán thán sự **thành tựu** tất cả thiện pháp không, Tôn giả Ānanda đáp **đúng nguyên văn** câu đã nói ở phần bất thiện — Như Lai đã đoạn trừ tất cả bất thiện pháp và thành tựu các thiện pháp:
 
 <div class="kinh"><div class="kinh-head">Thành tựu thiện pháp - MN88 17</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘किं पन, भन्ते आनन्द, सो भगवा सब्बेसंयेव कुसलानं धम्मानं उपसम्पदं वण्णेती’’ति? ‘‘सब्बाकुसलधम्मपहीनो खो, महाराज, तथागतो कुसलधम्मसमन्‍नागतो’’ति।</p>
@@ -238,7 +238,7 @@ Như vậy, cả bên bất thiện lẫn bên thiện đều khớp đúng **B�
 
 ## Vua dâng tấm vải ngoại hóa
 
-Nghe trọn, vua hoan hỷ. Ông ngỏ ý muốn tặng Ānanda **voi báu, ngựa báu, hoặc một làng ân tứ** — rồi tự biết những thứ ấy không hợp với một tỳ-kheo. Thứ ông dâng là một **tấm vải ngoại hóa (bāhitika)**, gói trong một cán dù, do vua Ajātasattu nước Magadha (con bà Videhi) gửi tặng, dài mười sáu khuỷu tay, rộng tám khuỷu tay. Ānanda thoạt đầu từ chối: ba y của Ngài đã đủ.
+Nghe trọn, vua hoan hỷ. Ông ngỏ ý muốn tặng Tôn giả Ānanda **voi báu, ngựa báu, hoặc một làng ân tứ** — rồi tự biết những thứ ấy không hợp với một tỳ-kheo. Thứ ông dâng là một **tấm vải ngoại hóa (bāhitika)**, gói trong một cán dù, do vua Ajātasattu nước Magadha (con bà Videhi) gửi tặng, dài mười sáu khuỷu tay, rộng tám khuỷu tay. Tôn giả Ānanda thoạt đầu từ chối: ba y của Ngài đã đủ.
 
 <div class="kinh"><div class="kinh-head">Dâng tấm vải - MN88 18</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘अच्छरियं, भन्ते, अब्भुतं, भन्ते! याव सुभासितं चिदं, भन्ते, आयस्मता आनन्देन। इमिना च मयं, भन्ते, आयस्मतो आनन्दस्स सुभासितेन अत्तमनाभिरद्धा। एवं अत्तमनाभिरद्धा च मयं, भन्ते, आयस्मतो आनन्दस्स सुभासितेन। सचे, भन्ते, आयस्मतो आनन्दस्स हत्थिरतनं कप्पेय्य, हत्थिरतनम्पि मयं आयस्मतो आनन्दस्स ददेय्याम। सचे, भन्ते, आयस्मतो आनन्दस्स अस्सरतनं कप्पेय्य, अस्सरतनम्पि मयं आयस्मतो आनन्दस्स ददेय्याम। सचे, भन्ते, आयस्मतो आनन्दस्स गामवरं कप्पेय्य, गामवरम्पि मयं आयस्मतो आनन्दस्स ददेय्याम। अपि च, भन्ते, मयम्पेतं जानाम – ‘नेतं आयस्मतो आनन्दस्स कप्पती’ति। अयं मे, भन्ते, बाहितिका रञ्‍ञा मागधेन अजातसत्तुना वेदेहिपुत्तेन वत्थनाळिया पक्खिपित्वा पहिता सोळससमा आयामेन, अट्ठसमा वित्थारेन। तं, भन्ते, आयस्मा आनन्दो पटिग्गण्हातु अनुकम्पं उपादाया’’ति। ‘‘अलं, महाराज, परिपुण्णं मे तिचीवर’’न्ति।</p>
@@ -250,7 +250,7 @@ Nghe trọn, vua hoan hỷ. Ông ngỏ ý muốn tặng Ānanda **voi báu, ng�
 
 ## Ảnh dụ dòng sông Aciravatī
 
-Vua không ép, mà thuyết phục bằng một **ảnh dụ** lấy ngay dòng sông trước mặt: như sau trận mưa lớn trên núi, sông Aciravatī dâng tràn qua cả hai bờ, thì xin Ngài cứ nhận tấm vải này mà làm ba y mới, còn ba y cũ đem chia cho các vị đồng tu — như vậy lòng bố thí của ông cũng "trôi chảy, tràn qua bờ". Nghe vậy, Ānanda nhận.
+Vua không ép, mà thuyết phục bằng một **ảnh dụ** lấy ngay dòng sông trước mặt: như sau trận mưa lớn trên núi, sông Aciravatī dâng tràn qua cả hai bờ, thì xin Ngài cứ nhận tấm vải này mà làm ba y mới, còn ba y cũ đem chia cho các vị đồng tu — như vậy lòng bố thí của ông cũng "trôi chảy, tràn qua bờ". Nghe vậy, Tôn giả Ānanda nhận.
 
 <div class="kinh"><div class="kinh-head">Ảnh dụ sông Aciravatī - MN88 19</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘अयं, भन्ते, अचिरवती नदी दिट्ठा आयस्मता चेव आनन्देन अम्हेहि च। यदा उपरिपब्बते महामेघो अभिप्पवुट्ठो होति, अथायं अचिरवती नदी उभतो कूलानि संविस्सन्दन्ती गच्छति; एवमेव खो, भन्ते, आयस्मा आनन्दो इमाय बाहितिकाय अत्तनो तिचीवरं करिस्सति। यं पनायस्मतो आनन्दस्स पुराणं तिचीवरं तं सब्रह्मचारीहि संविभजिस्सति। एवायं अम्हाकं दक्खिणा संविस्सन्दन्ती मञ्‍ञे गमिस्सति। पटिग्गण्हातु, भन्ते, आयस्मा आनन्दो बाहितिक’’न्ति।</p>
@@ -261,7 +261,7 @@ Vua không ép, mà thuyết phục bằng một **ảnh dụ** lấy ngay dòng
 
 ## Vua cáo lui, Ānanda trình Thế Tôn
 
-Nhận vải xong, vua xin cáo lui vì nhiều công việc; Ānanda đáp "Đại vương hãy làm điều Đại vương nghĩ là hợp thời". Vua hoan hỷ tín thọ, đứng dậy, giữ thân bên hữu hướng về Ngài (lễ nhiễu hữu) rồi ra đi.
+Nhận vải xong, vua xin cáo lui vì nhiều công việc; Tôn giả Ānanda đáp "Đại vương hãy làm điều Đại vương nghĩ là hợp thời". Vua hoan hỷ tín thọ, đứng dậy, giữ thân bên hữu hướng về Ngài (lễ nhiễu hữu) rồi ra đi.
 
 <div class="kinh"><div class="kinh-head">Vua cáo lui - MN88 20</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">पटिग्गहेसि खो आयस्मा आनन्दो बाहितिकं। अथ खो राजा पसेनदि कोसलो आयस्मन्तं आनन्दं एतदवोच – ‘‘हन्द च दानि मयं, भन्ते आनन्द, गच्छाम; बहुकिच्‍चा मयं बहुकरणीया’’ति। ‘‘यस्सदानि त्वं, महाराज, कालं मञ्‍ञसी’’ति। अथ खो राजा पसेनदि कोसलो आयस्मतो आनन्दस्स भासितं अभिनन्दित्वा अनुमोदित्वा उट्ठायासना आयस्मन्तं आनन्दं अभिवादेत्वा पदक्खिणं कत्वा पक्‍कामि।</p>
@@ -273,7 +273,7 @@ Nhận vải xong, vua xin cáo lui vì nhiều công việc; Ānanda đáp "Đ�
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn88/pli/ms" target="_blank" rel="noopener">mn88:20.1–20.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn88/vi/minh_chau" target="_blank" rel="noopener">mn88/vi/minh_chau</a>)</span>
 </div></div>
 
-Vua đi không bao lâu, Ānanda đến chỗ Thế Tôn, tường thuật lại trọn cuộc đàm thoại và dâng tấm vải lên Ngài.
+Vua đi không bao lâu, Tôn giả Ānanda đến chỗ Thế Tôn, tường thuật lại trọn cuộc đàm thoại và dâng tấm vải lên Ngài.
 
 <div class="kinh"><div class="kinh-head">Trình Thế Tôn - MN88 21</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">अथ खो आयस्मा आनन्दो अचिरपक्‍कन्तस्स रञ्‍ञो पसेनदिस्स कोसलस्स येन भगवा तेनुपसङ्कमि; उपसङ्कमित्वा भगवन्तं अभिवादेत्वा एकमन्तं निसीदि। एकमन्तं निसिन्‍नो खो आयस्मा आनन्दो यावतको अहोसि रञ्‍ञा पसेनदिना कोसलेन सद्धिं कथासल्‍लापो तं सब्बं भगवतो आरोचेसि। तञ्‍च बाहितिकं भगवतो पादासि।</p>
@@ -284,7 +284,7 @@ Vua đi không bao lâu, Ānanda đến chỗ Thế Tôn, tường thuật lại
 
 ## Kết kinh
 
-Nghe xong, Thế Tôn quay sang chư Tỳ-kheo, không bình phẩm lời giảng của Ānanda, mà khen **vua Pasenadi** — thật có phước khi được yết kiến và cúng dường một bậc như Ānanda. Chư Tỳ-kheo hoan hỷ tín thọ.
+Nghe xong, Thế Tôn quay sang chư Tỳ-kheo, không bình phẩm lời giảng của Tôn giả Ānanda, mà khen **vua Pasenadi** — thật có phước khi được yết kiến và cúng dường một bậc như Tôn giả Ānanda. Chư Tỳ-kheo hoan hỷ tín thọ.
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MN88 22</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">अथ खो भगवा भिक्खू आमन्तेसि – ‘‘लाभा, भिक्खवे, रञ्‍ञो पसेनदिस्स कोसलस्स, सुलद्धलाभा, भिक्खवे, रञ्‍ञो पसेनदिस्स कोसलस्स; यं राजा पसेनदि कोसलो लभति आनन्दं दस्सनाय, लभति पयिरुपासनाया’’ति। इदमवोच भगवा। अत्तमना ते भिक्खू भगवतो भासितं अभिनन्दुन्ति।</p>
@@ -297,19 +297,19 @@ Nghe xong, Thế Tôn quay sang chư Tỳ-kheo, không bình phẩm lời giản
 
 ## Giải thích
 
-**1. Vì sao Ānanda, không phải Phật, đứng lớp?** Vua hỏi về chính con người Đức Phật, mà hỏi ngay trước mặt Ngài thì khó. Hỏi người thị giả gần Phật nhất lại hợp lẽ — và câu trả lời của Ānanda, với chi tiết <span class="deva" lang="pi-Deva">विञ्ञू</span> *viññū* nói trên, cho thấy một đệ tử hiểu thầy đến mức có thể "đáp trọn" một câu hỏi còn bỏ dở. Chính vì vậy, phần cuối Thế Tôn khen vua có phước khi gặp được Ānanda: lời khen gián tiếp xác nhận cả câu trả lời lẫn người trả lời.
+**1. Vì sao Tôn giả Ānanda, không phải Phật, đứng lớp?** Vua hỏi về chính con người Đức Phật, mà hỏi ngay trước mặt Ngài thì khó. Hỏi người thị giả gần Phật nhất lại hợp lẽ — và câu trả lời của Tôn giả Ānanda, với chi tiết <span class="deva" lang="pi-Deva">विञ्ञू</span> *viññū* nói trên, cho thấy một đệ tử hiểu thầy đến mức có thể "đáp trọn" một câu hỏi còn bỏ dở. Chính vì vậy, phần cuối Thế Tôn khen vua có phước khi gặp được Tôn giả Ānanda: lời khen gián tiếp xác nhận cả câu trả lời lẫn người trả lời.
 
 **2. Vì sao hỏi về "người trí quở trách"?** Theo Chú giải, câu hỏi của vua gắn với **chuyện Sundarī** — vụ ngoại đạo dựng chuyện vu khống Thế Tôn một thời. Đặt trong bối cảnh ấy, câu hỏi "Thế Tôn có làm điều bị quở trách không?" không phải tò mò, mà là muốn có một chỗ đứng vững trước những lời đồn: điều đáng kể không phải tiếng khen chê của đám đông, mà là phán đoán của người có trí sau khi xét kỹ. (Chi tiết duyên khởi Sundarī chép theo Chú giải; bản Chú giải dùng ở đây là bản web, **không có số trang**.)
 
-**3. Vì sao định nghĩa bằng một bậc thang chứ không bằng danh sách giới?** Ānanda không liệt kê "được làm gì, cấm làm gì", mà truy về **tiêu chuẩn gốc**: một hành vi bị chê không vì nó phạm một điều khoản, mà vì nó **đưa đến tự hại, hại người, hại cả hai** và làm bất thiện pháp lớn lên. Nấc cuối ấy mới là định nghĩa thật; bốn nấc trên chỉ là những tên gọi dẫn tới nó. Cách này khiến đạo đức không dừng ở việc "đúng luật" mà quy về **hậu quả trên tâm và trên người khác** — một thước đo dùng được cho cả những tình huống không có điều khoản nào phủ tới.
+**3. Vì sao định nghĩa bằng một bậc thang chứ không bằng danh sách giới?** Tôn giả Ānanda không liệt kê "được làm gì, cấm làm gì", mà truy về **tiêu chuẩn gốc**: một hành vi bị chê không vì nó phạm một điều khoản, mà vì nó **đưa đến tự hại, hại người, hại cả hai** và làm bất thiện pháp lớn lên. Nấc cuối ấy mới là định nghĩa thật; bốn nấc trên chỉ là những tên gọi dẫn tới nó. Cách này khiến đạo đức không dừng ở việc "đúng luật" mà quy về **hậu quả trên tâm và trên người khác** — một thước đo dùng được cho cả những tình huống không có điều khoản nào phủ tới.
 
-**4. Lời đáp "đã đoạn trừ" thay cho "có tán thán".** Hai lần vua hỏi Thế Tôn có *tán thán* việc bỏ ác / làm lành không, hai lần Ānanda không đáp "có" mà đáp "Như Lai **đã** đoạn trừ... và **thành tựu**...". Như Chú giải lưu ý, tán thán một việc thì ai cũng tán thán được, kể cả người chưa làm; điều phân biệt Đức Phật là Ngài nói đúng như điều mình đã sống. Đây cũng là cách gián tiếp trả lời câu hỏi mở đầu: một người **đã** đoạn hết bất thiện thì đương nhiên không còn thân-khẩu-ý nào để người trí quở trách.
+**4. Lời đáp "đã đoạn trừ" thay cho "có tán thán".** Hai lần vua hỏi Thế Tôn có *tán thán* việc bỏ ác / làm lành không, hai lần Tôn giả Ānanda không đáp "có" mà đáp "Như Lai **đã** đoạn trừ... và **thành tựu**...". Như Chú giải lưu ý, tán thán một việc thì ai cũng tán thán được, kể cả người chưa làm; điều phân biệt Đức Phật là Ngài nói đúng như điều mình đã sống. Đây cũng là cách gián tiếp trả lời câu hỏi mở đầu: một người **đã** đoạn hết bất thiện thì đương nhiên không còn thân-khẩu-ý nào để người trí quở trách.
 
 **5. Tấm vải và dòng sông.** Đoạn cúng dường không chỉ là nghi thức. Vua khéo: biết tỳ-kheo không nhận voi, ngựa, làng, ông chọn một thứ **dùng được đúng phận** — vải may y. Và ông mượn ngay dòng sông Aciravatī đang chảy để nói về lòng bố thí "tràn bờ": vải thành ba y mới, ba y cũ chia cho huynh đệ, ơn cho đi cứ thế lan ra. Theo Chú giải, về sau tấm vải ấy được dâng lên Thế Tôn và làm thành mái che nơi Hương thất (<span class="deva" lang="pi-Deva">गन्धकुटि</span> *Gandhakuṭi*).
 
 ## Đối chiếu các tạng
 
-Theo danh mục tương đương của SuttaCentral, bản **Hán tạng** song song của MN88 là **Trung A-hàm 214** (MA214) — nay đã có trên trang này: [MA214 — Kinh Tì-ha-đề](/blog/ma214-kinh-ti-ha-de-ti-ha-de-kinh/). Bản Hán chỉ phân tích **thân hành** (không tách khẩu – ý), dựng bậc thang **ba nấc** (bất thiện → có tội → bị người trí ghê tởm) kèm đoạn "biết như thật" bốn tầng, thêm lời Ānanda giải thích Như Lai đã **ly dục, ly nhuế, ly si**, và kết bằng việc Phật **dẫm hai chân lên tấm y** rồi xác nhận lời Ānanda — thay cho đoạn Phật khen vua Pasenadi có phước ở bản Pāḷi. Bảng so sánh chi tiết nằm trong bài MA214.
+Theo danh mục tương đương của SuttaCentral, bản **Hán tạng** song song của MN88 là **Trung A-hàm 214** (MA214) — nay đã có trên trang này: [MA214 — Kinh Tì-ha-đề](/blog/ma214-kinh-ti-ha-de-ti-ha-de-kinh/). Bản Hán chỉ phân tích **thân hành** (không tách khẩu – ý), dựng bậc thang **ba nấc** (bất thiện → có tội → bị người trí ghê tởm) kèm đoạn "biết như thật" bốn tầng, thêm lời Tôn giả Ānanda giải thích Như Lai đã **ly dục, ly nhuế, ly si**, và kết bằng việc Phật **dẫm hai chân lên tấm y** rồi xác nhận lời Tôn giả Ānanda — thay cho đoạn Phật khen vua Pasenadi có phước ở bản Pāḷi. Bảng so sánh chi tiết nằm trong bài MA214.
 
 Trong nội bộ Trung Bộ, nên phân biệt MN88 với **MN89 (Kinh Pháp Trang Nghiêm)** đứng ngay sau: cả hai đều có vua Pasenadi và đều nói về lòng kính trọng của vua đối với Thế Tôn, nhưng MN89 là một cuộc gặp khác, nội dung khác (vua kể mười lý do vì sao ông tôn kính Phật). Xem [MN89 - Kinh Pháp Trang Nghiêm](/blog/mn89-kinh-phap-trang-nghiem/) nếu muốn đọc tiếp về nhân vật này.
 

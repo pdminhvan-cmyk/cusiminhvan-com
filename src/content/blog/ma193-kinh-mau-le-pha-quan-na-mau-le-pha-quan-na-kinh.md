@@ -9,7 +9,7 @@ tags: ["trung a-hàm", "ma193", "mâu-lê-phá-quần-na kinh", "ví dụ cái c
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma193-hero-v1.webp"
 heroAlt: "Người thợ vẽ giơ cọ, bên cạnh các bát màu, muốn vẽ hình lên khoảng trời trống — Kinh Mâu-lê-phá-quần-na, Trung A-hàm 193"
-source: "SuttaCentral — MA 193 牟犁破群那經 (Taishō T26, tr. 744a–746b) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 193 牟犁破群那經 (Taishō T26, tr. 744a–746b) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -31,7 +31,7 @@ Chuyện được kể theo hai chiều: ai đến trước mặt Phá-quần-na
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng lâm, vườn Cấp cô độc.</p>
 <p class="viet">Bấy giờ Tỳ-kheo Mâu-lê-phá-quần-na thường tu tập với các Tỳ-kheo-ni. Nếu có vị nào trước mặt Mâu-lê-phá-quần-na mà nói xấu các Tỳ-kheo-ni, ông liền sân hận, hằn học cho đến cãi vã. Hoặc có vị nào trước mặt Tỳ-kheo-ni nói xấu Tỳ-kheo Mâu-lê-phá-quần-na các Tỳ-kheo-ni nghe vậy liền sân hận hằn học cho đến cãi vã. Một số đông các Tỳ-kheo nghe như vậy liền đến chỗ Phật, đảnh lễ dưới chân, ngồi qua một bên thưa rằng:</p>
-<span class="kinh-cite">MA 193 - T26 0744a06–a13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0744a06–a13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý bản Việt: câu đầu ghi Phá-quần-na "thường **tu tập** với các Tỳ-kheo-ni"; Hán là <span class="han">數共集會</span> <span class="hanviet-inline">(số cộng tập hội)</span> — "thường cùng tụ hội", và ở đoạn ngay sau chính bản Việt dịch là "thường **tụ tập**". Chữ "tu tập" ở đây có lẽ là lỗi in của "tụ tập".)
@@ -48,7 +48,7 @@ Người trình lên không phải một mà là **số đông** Tỳ-kheo (<spa
 <p class="viet">Một Tỳ-kheo nghe Phật dạy như vậy bèn thưa: “Kính vâng, bạch Thế Tôn”, rồi cúi đầu đảnh lễ dưới chân Phật, nhiễu quanh ba vòng rồi ra đi.</p>
 <p class="viet">Vị Tỳ-kheo đó đến chỗ Tỳ-kheo Mâu-lê-phá-quần-na nói rằng: “Đức Thế Tôn gọi thầy.”</p>
 <p class="viet">Tỳ-kheo Mâu-lê-phá-quần-na nghe vậy liền đến chỗ Phật đảnh lễ dưới chân ngồi qua một bên. Đức Thế Tôn nói:</p>
-<span class="kinh-cite">MA 193 - T26 0744a13–a23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0744a13–a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý bản Việt: ở vế thứ hai của lời trình, bản Việt ghi "có vị nào trước mặt **các Tỳ-kheo** nói xấu Tỳ-kheo Mâu-lê-phá-quần-na" — sót chữ "ni"; Hán là <span class="han">向諸比丘尼道說牟犁破群那比丘</span> <span class="hanviet-inline">(hướng chư Tỳ-kheo-ni đạo thuyết Mâu-lê-phá-quần-na Tỳ-kheo)</span>, "trước mặt các Tỳ-kheo-ni".)
@@ -67,7 +67,7 @@ Câu thứ nhất hỏi lại sự việc: "có thật như vậy không?" (<spa
 <p class="viet">“Phá-quần-na, ngươi há không phải là chí tín, lìa bỏ gia đình sống không gia đình mà học đạo?”</p>
 <p class="viet">Phá-quần-na đáp:</p>
 <p class="viet">“Đúng như vậy, bạch Thế Tôn!”</p>
-<span class="kinh-cite">MA 193 - T26 0744a23–0744b01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0744a23–0744b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Lời dạy cho Phá-quần-na và cho tất cả chư Tỳ-kheo
@@ -85,7 +85,7 @@ Từ câu trả lời thứ hai, Thế Tôn dạy cách học gồm **hai mặt*
 <p class="viet">“Thưa phải, bạch Thế Tôn.”</p>
 <p class="viet">Thế Tôn lại bảo:</p>
 <p class="viet">“Các ông chí tín, lìa bỏ gia đình, sống không gia đình, mà học đạo, hãy học như thế này, nếu có dục, có niệm nào y trên thế tục, hãy đoạn trừ. Nếu có dục, có niệm nào y trên vô dục, hãy tập, hãy tu, hãy phát triển rộng lớn. Các ngươi hãy học như vậy.</p>
-<span class="kinh-cite">MA 193 - T26 0744b01–b09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0744b01–b09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Các Tỳ-kheo thuở trước: nhất tọa thực và ảnh dụ cỗ xe
@@ -96,7 +96,7 @@ Thế Tôn nhắc lại một thời trước: Ngài đã dạy các Tỳ-kheo, 
 <p class="han">昔時我曾告諸比丘：『汝等！若有比丘多所知識，若有比丘少所知識，彼一切盡學一坐食，學一坐食已，無為無求，無有病痛，身體輕便，氣力康強，安隱快樂。』彼諸比丘多所知識及少知識，盡學一坐食，學一坐食已，無為無求，無有病痛，身體輕便，氣力康強，安隱快樂。彼諸比丘可於我心，我亦不多教訶。諸比丘因此生念向法次法，</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích thời ngã tằng cáo chư Tỳ-kheo: ‘Nhữ đẳng! Nhược hữu Tỳ-kheo đa sở tri thức, nhược hữu Tỳ-kheo thiểu sở tri thức, bỉ nhất thiết tận học nhất tọa thực, học nhất tọa thực dĩ, vô vi vô cầu, vô hữu bệnh thống, thân thể khinh tiện, khí lực khang cường, an ổn khoái lạc.’ Bỉ chư Tỳ-kheo đa sở tri thức cập thiểu tri thức, tận học nhất tọa thực, học nhất tọa thực dĩ, vô vi vô cầu, vô hữu bệnh thống, thân thể khinh tiện, khí lực khang cường, an ổn khoái lạc. Bỉ chư Tỳ-kheo khả ư ngã tâm, ngã diệc bất đa giáo ha. Chư Tỳ-kheo nhân thử sinh niệm hướng pháp thứ pháp,</p>
 <p class="viet">“Một thời, Ta đã từng nói với các Tỳ-kheo rằng, ‘Này các Tỳ-kheo, hoặc có Tỳ-kheo được nhiều người biết đến, hoặc có Tỳ-kheo ít được biết đến, tất cả các vị ấy hãy học nhất tọa thực. Học nhất tọa thực rồi, vô vi, vô cầu, không bệnh tật, thân thể nhẹ nhàng, khí lực dồi dào, an ổn sảng khoái.’ Các Tỳ-kheo ấy, hoặc được nhiều người biết đến, hoặc ít được người biết đến, tất cả đều học theo điều nhất tọa thực. Sau khi học theo điều nhất tọa thực, vô vi, vô cầu, không tật bệnh, thân thể nhẹ nhàng, khí lực dồi dào, an ổn, sảng khoái. Những Tỳ-kheo ấy hài lòng Ta. và Ta cũng không phải khuyên giáo, khiển trách nhiều. Các Tỳ-kheo nhân đó mà sanh khởi suy niệm pháp tùy pháp hành.</p>
-<span class="kinh-cite">MA 193 - T26 0744b09–b17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0744b09–b17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 Ảnh dụ thứ nhất là **cỗ xe ngựa**: người đánh xe ngồi lên, **tay trái cầm cương, tay phải cầm roi**, cho xe đi theo **tám đường** (<span class="han">隨八道行</span> <span class="hanviet-inline">(tùy bát đạo hành)</span>), muốn đến chỗ nào tùy ý. Các Tỳ-kheo thuở ấy cũng vậy: vừa lòng Ta, Ta không phải khuyên dạy, quở trách nhiều. (Bản Hán không giải thích "tám đường" là gì.)
@@ -105,7 +105,7 @@ Thế Tôn nhắc lại một thời trước: Ngài đã dạy các Tỳ-kheo, 
 <p class="han">猶如馬車，御者乘之，左手執轡，右手執策，隨八道行，在意所至。如是諸比丘可於我心，我亦不多教訶。諸比丘因此生念向法次法，</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như mã xa, ngự giả thừa chi, tả thủ chấp bí, hữu thủ chấp sách, tùy bát đạo hành, tại ý sở chí. Như thị chư Tỳ-kheo khả ư ngã tâm, ngã diệc bất đa giáo ha. Chư Tỳ-kheo nhân thử sinh niệm hướng pháp thứ pháp,</p>
 <p class="viet">“Cũng như người điều khiển chiếc xe ngựa, tay trái cầm cương, tay phải cầm roi, nó theo tám con đường mà đi, muốn đến nơi nào cũng được. Các Tỳ-kheo như vậy rất hài lòng Ta, và Ta cũng không phải khuyên giáo, khiển trách nhiều. Các Tỳ-kheo nhân đó sanh khởi suy niệm pháp tùy pháp hành.</p>
-<span class="kinh-cite">MA 193 - T26 0744b17–b20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0744b17–b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ảnh dụ rừng cây sa-la
@@ -116,7 +116,7 @@ Thế Tôn nhắc lại một thời trước: Ngài đã dạy các Tỳ-kheo, 
 <p class="han">猶如良地有娑羅樹林，彼治林者，聰明黠慧而不懈怠，彼隨時治娑羅樹根，數數鋤糞，以水溉灌，高者掘下，下者填滿。若邊生惡草，薅除棄之，若並生曲戾惡不直者，拔根著外，若枝生橫曲，則落治之，若近邊新生調直好者，便隨時治，數數鋤糞，以水溉灌，如是彼良地娑羅樹林轉轉茂盛。如是諸比丘可於我心，我亦不多教訶。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như lương địa hữu sa-la thụ lâm, bỉ trị lâm giả, thông minh hiệt tuệ nhi bất giải đãi, bỉ tùy thời trị sa-la thụ căn, sác sác sừ phẩn, dĩ thủy cái quán, cao giả quật hạ, hạ giả điền mãn. Nhược biên sinh ác thảo, □ trừ khí chi, nhược tịnh sinh khúc lệ ác bất trực giả, bạt căn trước ngoại, nhược chi sinh hoành khúc, tắc lạc trị chi, nhược cận biên tân sinh điều trực hảo giả, tiện tùy thời trị, sác sác sừ phẩn, dĩ thủy cái quán, như thị bỉ lương địa sa-la thụ lâm chuyển chuyển mậu thịnh. Như thị chư Tỳ-kheo khả ư ngã tâm, ngã diệc bất đa giáo ha.</p>
 <p class="viet">“Cũng như khoảng đất tốt có rừng cây sa-la. Người dọn rừng kia thông minh sáng suốt, không biếng nhác, tùy lúc mà dọn sửa gốc rễ cây sa-la, thường cào bừa những rác rưới và luôn luôn tưới nước, san bằng chỗ cao, lấp bằng chỗ thấp, hai bên nếu cỏ dại mọc đầy thì nhổ bỏ đi, nếu cây nào cong queo, xấu xí, không ngay thẳng, thì nhổ gốc bỏ ra ngoài, nếu có nhánh nào đâm ngang và cong, thì chắt xuống hoặc uốn lại, nếu gần biên vừa mới mọc thêm cây nào đều đặn ngay thẳng, thì tùy lúc mà sửa soạn, thường cào bừa đi những rác rưới và thường tưới nước. Như vậy, trên khu đất tốt kia rừng cây sa-la càng ngày càng sầm uất. Cũng vậy các Tỳ-kheo làm hài lòng Ta và Ta cũng khỏi phải khuyến giáo, khiển trách nhiều.</p>
-<span class="kinh-cite">MA 193 - T26 0744b20–b28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0744b20–b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Thiện ngữ cung thuận vì viễn ly
@@ -130,7 +130,7 @@ Rồi Ngài giải thích vì sao: có người trông như khéo giữ mình, k
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ ngã bất thuyết bỉ thiện ngữ cung thuận, vị nhân y bát, ẩm thực, sàng tháp, thang dược, chư sinh hoạt cụ cố. Sở dĩ giả hà? Bỉ Tỳ-kheo nhược bất đắc thị hoàn bất thiện ngữ cung thuận, thành tựu bất thiện ngữ cung thuận pháp. “Nhược hữu Tỳ-kheo vi viễn ly, y viễn ly, trụ viễn ly, thiện ngữ cung thuận, thành tựu thiện ngữ cung thuận pháp giả, ngã thuyết bỉ thiện ngữ cung thuận. Sở dĩ giả hà? Hoặc hữu nhất thiện hộ Thiện Thệ hành giả, vị nhân tha vô ác ngữ ngôn dã. Nhược tha bất ác ngữ ngôn giả, tiện bất sân khuể, diệc bất tăng tật, bất ưu triền trụ, bất tăng sân khuể, bất phát lộ ác. Bỉ chư Tỳ-kheo kiến dĩ, tiện tác thị niệm: ‘Thử hiền giả nhẫn nhục ôn hòa kham nại, thiện chế thiện định thiện tức.’ Nhược tha ác ngữ ngôn giả, tiện sân khuể tăng tật, nhi ưu triền trụ tăng khuể phát ác. Bỉ chư Tỳ-kheo kiến dĩ, tiện tác thị niệm: ‘Thử hiền giả ác tính cấp tệ thô quánh, bất định bất chế bất tức.’ Sở dĩ giả hà?</p>
 <p class="viet">“Ta không nói các Tỳ-kheo là thiện ngữ, cung thuận, do nguyên nhân các nhu dụng sinh sống, y bát, ẩm thực, giường chõng. Vì sao vậy? Tỳ-kheo ấy nếu không nhận được các thứ ấy thì trả lại bằng sự không thiện ngữ cung thuận, mà lại bẩm thụ đức tánh không thiện ngữ cung thuận.</p>
 <p class="viet">“Nếu có Tỳ-kheo vì viễn ly, y trên viễn ly, sống nơi viễn ly, mà thiện ngữ cung thuận, bẩm thụ đức tánh thiện ngữ cung thuận, Ta nói vị ấy thật sự là thiện ngữ cung thuận. Vì sao vậy? Ở đây, một Tỳ-kheo khéo thủ hộ, khéo an trú chỉ vì người khác không nói cộc cằn. Nếu người khác ăn nói cộc cằn thì không phẫn nộ, cũng không thù nghịch, cũng không ưu sầu, oán hận, không hằn học giận dữ, không lộ vẻ hung bạo. Các Tỳ-kheo kia sau khi thấy vậy bèn nghĩ rằng ‘Hiền giả thật là người nhẫn nhục, ôn hòa, giỏi chịu đựng, giỏi tự chủ, khéo định, khéo trầm tĩnh.’ Nếu người khác ăn nói cộc cằn thì liền hằn học, thù nghịch, ưu phiền, ôm hận, lộ vẻ hung dữ. Các Tỳ-kheo kia thấy vậy bèn nói ‘Hiền giả này ngoan cố, nóng nảy, thô lỗ, không định, không tự chủ, không trầm tĩnh.’ Vì sao vậy?</p>
-<span class="kinh-cite">MA 193 - T26 0744b28–0744c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0744b28–0744c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý bản Việt: (a) danh sách vật dụng của bản Việt — "y bát, ẩm thực, giường chõng" — sót **thuốc thang** (<span class="han">湯藥</span> <span class="hanviet-inline">(thang dược)</span>) có trong Hán. (b) Quan trọng hơn, câu "Nếu người khác ăn nói cộc cằn thì không phẫn nộ…" **sót chữ "không"** nên đảo nghĩa: Hán là <span class="han">若他不惡語言者，便不瞋恚</span> <span class="hanviet-inline">(nhược tha bất ác ngữ ngôn giả, tiện bất sân khuể)</span> — "nếu người khác **không** nói lời ác thì không sân". Ở đoạn áp dụng sau câu chuyện (¶24), chính bản Việt dịch đúng: "Khi người khác không nói lời cộc cằn, vị ấy không phẫn nộ".)
@@ -150,7 +150,7 @@ Nữ gia chủ **Tì-đà-đề** (<span class="han">鞞陀提</span> <span clas
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo! Tích thời hữu cư sĩ phụ, danh bệ đà đề, cực đại phú lạc, đa hữu tiền tài, súc mục sản nghiệp bất khả xưng kế, phong hộ, thực ấp, mễ cốc phong nhiêu, cập nhược can chủng chư sinh hoạt cụ. Nhĩ thời, cư sĩ phụ bệ đà đề như thị đại hữu danh xưng, lưu bố chư phương, cư sĩ phụ bệ đà đề nhẫn nhục kham nại ôn hòa, thiện chế thiện định thiện tức. Nhĩ thời, cư sĩ phụ bệ đà đề hữu tỳ danh hắc, bản thị giả, hữu diệu thiện ngôn, thiểu đa hành thiện. Bỉ hắc tỳ tác thị niệm: ‘Ngã đại gia cư sĩ phụ bệ đà đề như thị hữu đại danh xưng, lưu bố chư phương, cư sĩ phụ bệ đà đề nhẫn nhục kham nại ôn hòa, thiện chế thiện định thiện tức, ngã kim ninh khả thí đại gia cư sĩ phụ bệ đà đề, vi thật sân, vi thật bất sân da?’</p>
 <p class="viet">“Này các Tỳ-kheo, có một nữ gia chủ tên là Tì-đà-đề, rất giàu sang sung sướng, có nhiều tiền tài, sản nghiệp súc mục không thể kể xiết, phong hộ thực ấp, lúa gạo đầy đủ, và biết bao nhu dụng sinh sống khác. Bấy giờ nữ gia chủ Tì-đà-đề được vang danh khắp nơi với tiếng tốt như vầy: ‘Nữ gia chủ Tì-đà-đề là người nhẫn nhục, nhu thuận, ôn hòa, giỏi tự chế, khéo định tĩnh, khéo trầm tịnh.’</p>
 <p class="viet">“Bấy giờ nữ gia chủ ấy có một nữ tỳ tên là Hắc hầu hạ. Nữ tỳ ăn nói dịu dàng, ít nhiều hành thiện. Hắc nữ tỳ ấy bèn nghĩ rằng ‘Chủ nhân ta, nữ gia chủ Tì-đà-đề được vang danh khắp nơi với tiếng tốt như vầy: Nữ gia chủ Tì-đà-đề là người nhu thuận, nhẫn nhục, ôn hòa, giỏi tự chế, khéo định tĩnh, khéo trầm tịnh. Nay ta hãy thử xem chủ nhân nữ gia chủ Tì-đà-đề thật sự có sân hay không sân.’</p>
-<span class="kinh-cite">MA 193 - T26 0744c12–c22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0744c12–c22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Lần thử thứ nhất: không dậy sớm — bà chủ chỉ hỏi
@@ -161,7 +161,7 @@ Hắc nằm ngủ, không dậy sớm. Bà chủ gọi: "Hắc tỳ, sao không 
 <p class="han">於是，黑婢臥不早起。夫人呼曰：『黑婢！何不早起耶？』黑婢聞已，便作是念：『我大家居士婦鞞陀提實瞋，非不瞋也。但因我善能料理家業、善經營、善持故，令我大家居士婦鞞陀提如是有極大名稱，流布諸方，居士婦鞞陀提忍辱堪耐溫和，善制善定善息。我今寧可復更大試大家居士婦鞞陀提，為實嗔、為實不嗔耶？』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, hắc tỳ ngọa bất tảo khởi. Phu nhân hô viết: ‘Hắc tỳ! Hà bất tảo khởi da?’ Hắc tỳ văn dĩ, tiện tác thị niệm: ‘Ngã đại gia cư sĩ phụ bệ đà đề thật sân, phi bất sân dã. Đãn nhân ngã thiện năng liệu lý gia nghiệp, thiện kinh doanh, thiện trì cố, lệnh ngã đại gia cư sĩ phụ bệ đà đề như thị hữu cực đại danh xưng, lưu bố chư phương, cư sĩ phụ bệ đà đề nhẫn nhục kham nại ôn hòa, thiện chế thiện định thiện tức. Ngã kim ninh khả phục cánh đại thí đại gia cư sĩ phụ bệ đà đề, vi thật sân, vi thật bất sân da?’</p>
 <p class="viet">“Rồi Hắc nô tỳ nằm ngủ không dậy sớm. Phu nhân gọi dậy, ‘Hắc tỳ, sao ngươi không dậy sớm?’ Hắc tỳ nghe vậy bèn nghĩ rằng ‘Chủ nhân ta, nữ gia chủ Tì-đà-đề, sự thật có sân chứ không phải không sân, nhưng vì ta giỏi lo liệu việc nhà, giỏi quán xuyến và chu tất, khiến cho chủ ta nữ gia chủ Tì-đà-đề được vang danh với tiếng tốt như vầy: ‘Nữ gia chủ Tì-đà-đề là người nhẫn nhục, nhu thuận, ôn hòa, giỏi tự chế, khéo định tĩnh, khéo trầm tịnh.’ Nay ta hãy thử thách hơn nữa xem chủ ta, nữ gia chủ Tì-đà-đề thật sự có sân hay không sân.’</p>
-<span class="kinh-cite">MA 193 - T26 0744c22–c29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0744c22–c29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Lần thử thứ hai: dậy rất muộn — bà chủ vẫn chỉ hỏi
@@ -173,7 +173,7 @@ Hắc nằm đến **rất muộn** không dậy (<span class="han">臥極晚不
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, hắc tỳ ngọa cực vãn bất khởi. Phu nhân hô viết: ‘Hắc tỳ! Hà dĩ cực vãn bất khởi da?’ Hắc tỳ văn dĩ, tác thị niệm: ‘Ngã đại gia cư sĩ phụ bệ đà đề thật sân, phi bất sân dã. Đãn nhân ngã thiện năng liệu lý gia nghiệp, thiện kinh doanh, thiện trì cố, lệnh ngã đại gia cư sĩ phụ bệ đà đề như thị hữu cực đại danh xưng, lưu bố chư phương, cư sĩ phụ bệ đà đề nhẫn nhục kham nại ôn hòa, thiện chế thiện định thiện tức nhĩ. Ngã kim ninh khả phục cánh cực đại thí đại gia cư sĩ phụ bệ đà đề, vi thật sân, vi thật bất sân da?’</p>
 <p class="viet">“Rồi Hắc nữ tỳ ngủ không dậy sớm. Phu nhân gọi dậy, ‘Hắc tỳ, sao ngươi dậy quá trễ vậy?’</p>
 <p class="viet">“Hắc nữ tỳ nghe vậy bèn suy nghĩ, ‘Chủ ta, nữ gia chủ Tì-đà-đề thật sự có sân chớ không phải không sân. Nhưng vì ta khéo lo liệu việc nhà, giỏi quán xuyến và chu tất, nên chủ ta nữ gia chủ Tì-đà-đề mới có được vang danh với tiếng tốt như vầy: ‘Nữ gia chủ Tì-đà-đề là người nhẫn nhục, nhu thuận, ôn hòa, giỏi tự chế, khéo định tĩnh, khéo trầm tịnh.’ Nay ta lại thử thách thật lớn, xem chủ ta, nữ gia chủ Tì-đà-đề thật sự có sân hay không sân.</p>
-<span class="kinh-cite">MA 193 - T26 0744c29–0745a08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0744c29–0745a08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý bản Việt: câu đầu lần hai bản Việt lặp lại "ngủ không dậy sớm" như lần một; Hán là <span class="han">臥極晚不起</span> <span class="hanviet-inline">(ngọa cực vãn bất khởi)</span> — "nằm đến rất muộn không dậy", tức trễ hơn lần trước, đúng như câu hỏi của bà chủ.)
@@ -186,7 +186,7 @@ Hắc ngủ **tới xế chiều** (<span class="han">晡時</span> <span class=
 <p class="han">於是，黑婢臥至晡時乃起。夫人呼曰：『黑婢！何以乃至晡時起，既不自作，亦不教作，此黑婢不隨我教，此黑婢輕慢於我。』便大瞋恚而生憎嫉，額三脉起，皺面自往，閉戶下關，手執大杖以打其頭，頭破血流。於是，黑婢頭破血流，便出語比隣，訟聲紛紜，多所道說：『尊等！見是忍辱行人堪耐溫和，善制善定善息行耶？罵我曰：「黑婢！何以乃至晡時起，既不自作，亦不教作，此黑婢不隨我教，此黑婢輕慢於我。」便大瞋恚而生憎嫉，額三脉起，皺面自來，閉戶下關，手執大杖以打我頭，頭破血流。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, hắc tỳ ngọa chí bô thời nãi khởi. Phu nhân hô viết: ‘Hắc tỳ! Hà dĩ nãi chí bô thời khởi, ký bất tự tác, diệc bất giáo tác, thử hắc tỳ bất tùy ngã giáo, thử hắc tỳ khinh mạn ư ngã.’ Tiện đại sân khuể nhi sinh tăng tật, ngạch tam mạch khởi, trứu diện tự vãng, bế hộ hạ quan, thủ chấp đại trượng dĩ đả kỳ đầu, đầu phá huyết lưu. Ư thị, hắc tỳ đầu phá huyết lưu, tiện xuất ngữ tỳ □, tụng thanh phân vân, đa sở đạo thuyết: ‘Tôn đẳng! Kiến thị nhẫn nhục hành nhân kham nại ôn hòa, thiện chế thiện định thiện tức hành da? Mạ ngã viết: “Hắc tỳ! Hà dĩ nãi chí bô thời khởi, ký bất tự tác, diệc bất giáo tác, thử hắc tỳ bất tùy ngã giáo, thử hắc tỳ khinh mạn ư ngã.” Tiện đại sân khuể nhi sinh tăng tật, ngạch tam mạch khởi, trứu diện tự lai, bế hộ hạ quan, thủ chấp đại trượng dĩ đả ngã đầu, đầu phá huyết lưu.’</p>
 <p class="viet">“Rồi Hắc nữ tỳ ngủ đến xế trưa mới dậy. Phu nhân gọi: ‘Hắc tỳ, sao ngươi ngủ đến xế trưa mới dậy? Ngươi đã không chịu làm việc, cũng không bảo người khác làm. Con Hắc tỳ này không nghe ta dạy. Con Hắc tỳ này khinh mạn ta.’ Bèn thịnh nộ, hằn học, trán nổi ba đường gân, mặt mày nhăn nhó, tự mình đến cánh cửa đang đóng, rút then cửa, tay cầm gậy đánh vào đầu nữ tỳ. Nó vỡ đầu chảy máu. Với cái đầu máu chảy, Hắc nữ tỳ chạy qua nói với hàng xóm, lớn tiếng phân bua, nói xấu đủ điều rằng: ‘Này các ngài, hãy xem việc làm của người nhẫn nhục, nhu thuận, ôn hòa, giỏi tự chế, khéo định tĩnh, khéo trầm tịnh là như vậy chăng? Người ấy mắng chửi tôi: ‘Con Hắc tỳ này không nghe lời ta dạy, con Hắc tỳ này khinh mạn ta.’ Rồi thịnh nộ, trán nổi ba đường gân, mặt mày nhăn nhó, tự mình đi đến cánh cửa đang đóng, rút then cửa, tay cầm gậy, đánh vào đầu tôi, vỡ đầu chảy máu.’</p>
-<span class="kinh-cite">MA 193 - T26 0745a08–a19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0745a08–a19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma193-hac-ty-v1.webp" alt="Minh hoạ: trong sân nhà giàu lúc chiều muộn, bà chủ Tì-đà-đề cau mày giận dữ, giơ cây gậy lớn trước cánh cửa đóng then; nữ tỳ Hắc vừa ngủ dậy quỳ đưa tay che đầu" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -199,7 +199,7 @@ Từ đó, nữ gia chủ Tì-đà-đề bị đồn xa với **tiếng xấu**:
 <p class="han">爾時，居士婦鞞陀提如是便有極大惡名，流布諸方，居士婦鞞陀提惡性急弊麤獷，不定不制不息。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, cư sĩ phụ bệ đà đề như thị tiện hữu cực đại ác danh, lưu bố chư phương, cư sĩ phụ bệ đà đề ác tính cấp tệ thô quánh, bất định bất chế bất tức.</p>
 <p class="viet">Bấy giờ, nữ gia chủ Tì-đà-đề được đồn xa với tiếng xấu như vầy: ‘Nữ gia chủ Tì-đà-đề hung dữ, nóng nảy, thô lỗ, không tự chế, không định tĩnh, không trầm tịnh.’</p>
-<span class="kinh-cite">MA 193 - T26 0745a19–a21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0745a19–a21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Người khéo giữ chỉ vì không ai nói lời ác
@@ -210,7 +210,7 @@ Thế Tôn áp chuyện ấy vào người tu, nhắc lại gần như nguyên v
 <p class="han">如是。或有一善護善逝行者，謂因他無惡語言也。若他不惡語言者，便不瞋恚，亦不憎嫉，不憂纏住，不增瞋恚，不發露惡。彼諸比丘見已，便作是念：『此賢者忍辱溫和堪耐，善制善定善息。』若他惡語言者，便瞋恚憎嫉而憂纏住，憎恚發惡。彼諸比丘見已，便作是念：『此賢者惡性急弊麤獷，不定不制不息。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị. Hoặc hữu nhất thiện hộ Thiện Thệ hành giả, vị nhân tha vô ác ngữ ngôn dã. Nhược tha bất ác ngữ ngôn giả, tiện bất sân khuể, diệc bất tăng tật, bất ưu triền trụ, bất tăng sân khuể, bất phát lộ ác. Bỉ chư Tỳ-kheo kiến dĩ, tiện tác thị niệm: ‘Thử hiền giả nhẫn nhục ôn hòa kham nại, thiện chế thiện định thiện tức.’ Nhược tha ác ngữ ngôn giả, tiện sân khuể tăng tật nhi ưu triền trụ, tăng khuể phát ác. Bỉ chư Tỳ-kheo kiến dĩ, tiện tác thị niệm: ‘Thử hiền giả ác tính cấp tệ thô quánh, bất định bất chế bất tức.’</p>
 <p class="viet">“Cũng vậy, ở đây, một người khéo thủ hộ, khéo đi, khéo đến, là do người khác không nói lời cộc cằn. Khi người khác không nói lời cộc cằn, vị ấy không phẫn nộ, không hằn học, không ưu phiền oán hận, không giận dữ thù nghịch, không lộ vẻ hung dữ. Các Tỳ-kheo kia thấy vậy, bèn nghĩ: ‘Hiền giả này là người nhẫn nhục, ôn hòa, giỏi chịu đựng, khéo tự chế, khéo định tĩnh, khéo tịch tịnh.’ Nếu khi có người khác nói lời cộc cằn bèn phẫn nộ, hằn học, ưu phiền oán hận, giận dữ, thù nghịch, lộ vẻ hung dữ, các Tỳ-kheo khác thấy vậy bèn nghĩ rằng: ‘Hiền giả này hung dữ, nóng nảy, thô lỗ, không định tĩnh, không tự chế, không tịch tịnh.’</p>
-<span class="kinh-cite">MA 193 - T26 0745a21–a28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0745a21–a28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Năm con đường ngôn ngữ và bốn tâm vô lượng
@@ -235,7 +235,7 @@ Dù người ta nói theo cách nào, nếu **tâm biến đổi** hoặc **mi�
 <p class="viet">“Lại nữa, có năm con đường của ngôn ngữ, hoặc nói đúng thời hay không đúng thời, hoặc nói chân thật hay không chân thật, hoặc nói dịu dàng hay cứng ngắt, hoặc nói từ hòa hay sân nhuế, hoặc nói có có nghĩa hay không có nghĩa.</p>
 <p class="viet">Với năm con đường ngôn ngữ này, các ngươi nếu khi người khác nói mà với tâm bị biến đổi, có thể miệng phát ra lời nói cộc cằn, Ta nói các ngươi do đó mà bị suy thoái.</p>
 <p class="viet">“Các người hãy học, với năm con đường ngôn ngữ này, khi người khác nói mà tâm không bị biến đổi, miệng không phát ra lời nói cộc cằn, hãy hướng đến kẻ thù nghịch, hãy duyên nơi kẻ thù nghịch mà khởi tâm từ mẫn, tâm tương ưng với từ biến mãn một phương, thành tựu và an trụ. Cũng vậy, hai, ba, bốn phương tứ duy, trên dưới, bao trùm tất cả, tâm tương ưng với từ, không kết, không oán, không nhuế, không tranh, rộng lớn, vô lượng, vô biên, khéo tu tập, biến mãn khắp cả thế gian, thành tựu an trụ. Cũng vậy, bi và hỷ. Tâm tương ưng với xả, không kết, không oán, không nhuế, không tranh, rộng lớn, vô lượng, vô biên khéo tu tập, biến mãn khắp cả thế gian, thành tựu an trụ. Các ngươi hãy học như vậy.</p>
-<span class="kinh-cite">MA 193 - T26 0745a29–0745b11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0745a29–0745b11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý bản Việt: ở mục 5 bản Việt in "nói có có nghĩa", lặp chữ "có". Bản Pāḷi MN21 kê năm cặp theo thứ tự khác — cặp "lợi ích" đứng thứ tư, cặp "tâm từ/sân" đứng thứ năm.)
@@ -257,7 +257,7 @@ Tiếp theo là **bốn ảnh dụ** (¶28–39), cùng một khuôn bốn bư�
 <p class="viet">Các Tỳ-kheo trả lời rằng:</p>
 <p class="viet">“Không thể được bạch Thế Tôn! Vì sao vậy? Vì cõi đất này rất sâu rất rộng, không thể lường được. Cho nên người kia với phương tiện ấy không thể nào làm cho cõi đất này trở thành không phải đất. Bạch Thế Tôn, người ấy chỉ tự gây phiền nhọc vô ích mà thôi.”</p>
 <p class="viet">“Cũng vậy, với năm con đường ngôn ngữ này mà khi người khác nói, đúng thời hay không đúng thời, chân thật hay không chân thật, dịu dàng hay cứng ngắt, từ hòa hay sân nhuế, nói có nghĩa hay không có nghĩa. Các ngươi đối với năm con đường ngôn ngữ này, khi người khác nói mà tâm biến đổi, hay miệng phát ra lời nói thô ác, Ta nói các ngươi do đó mà tất phải suy thoái. Các ngươi hãy học, với năm con đường của ngôn ngữ này. Khi người khác nói mà tâm không biến đổi, miệng không phát ra lời nói thô ác, hướng đến người nói ấy, duyên nơi người nói ấy mà khởi tâm từ mẫn, như mặt đất tâm hành không kết, không oán, không nhuế, không tranh, rộng lớn, vô lượng, vô biên, khéo tu tập, biến mãn khắp cả thế gian, thành tựu an trú. Các ngươi hãy học như vậy.</p>
-<span class="kinh-cite">MA 193 - T26 0745b15–b26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0745b15–b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 Lưu ý: ở cả bốn ảnh dụ, phần áp dụng **không** nhắc lại mười phương và bi, hỷ, xả như lần dạy đầu (¶27) — chỉ nói "tâm hành như" đất, sông Hằng, hư không, túi da mèo. Đối tượng của lòng từ cũng đổi tên theo từng chỗ: lần dạy đầu là "người oán thù" (<span class="han">怨家人</span> <span class="hanviet-inline">(oán gia nhân)</span>), ba ảnh dụ đầu là "người đang nói" (<span class="han">言說者</span> <span class="hanviet-inline">(ngôn thuyết giả)</span>), túi da mèo là "người đánh đập" (<span class="han">捶打人</span> <span class="hanviet-inline">(chủy đả nhân)</span>), lưỡi cưa là "người cắt xẻ" (<span class="han">割截人</span> <span class="hanviet-inline">(cát tiệt nhân)</span>).
@@ -270,7 +270,7 @@ Một người cầm **cái cuốc lớn** (<span class="han">大鏵鍬</span> <
 <p class="han">猶如有人持大鏵鍬來，而作是語：『我能令此大地，使作非地。』彼便處處掘復掘，唾溺污之，說惡語言，作如是說：『令大地非地。』於意云何？彼人以此方便，能令此大地作非地耶？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như hữu nhân trì đại hoa thiêu lai, nhi tác thị ngữ: ‘Ngã năng lệnh thử đại địa, sử tác phi địa.’ Bỉ tiện xứ xứ quật phục quật, thóa nịch ô chi, thuyết ác ngữ ngôn, tác như thị thuyết: ‘Lệnh đại địa phi địa.’ Ư ý vân hà? Bỉ nhân dĩ thử phương tiện, năng lệnh thử đại địa tác phi địa da?”</p>
 <p class="viet">“Cũng như một người cầm cái cuốc rất lớn đến và nói rằng: ‘Tôi có thể làm cho cả mặt đất nay trở thành không phải đất.’ Người ấy bèn đào chỗ này, chỗ kia, rồi nhổ nước miếng, nước tiểu để làm dơ bẩn. Khi người nói lời thô ác nói như vầy: ‘Mong cả mặt đất này không phải là đất.’ Ý ngươi nghĩ sao? Người ấy do phương tiện ấy có thể làm cho mặt đất trở thành không phải mặt đất được chăng?”</p>
-<span class="kinh-cite">MA 193 - T26 0745b11–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0745b11–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 2. Sông Hằng — người cầm đuốc cỏ
@@ -283,14 +283,14 @@ Một người cầm **cây đuốc cỏ rất lớn** (<span class="han">大草
 <p class="viet">“Cũng như một người cầm cây đuốc bằng cỏ rất lớn mà nói như vầy: ‘Tôi với cây đuốc bằng cỏ này đun nóng sông Hằng cho sôi sục lên.’ Các ngươi nghĩ sao? Người ấy bằng phương tiện ấy có thể làm cho sông Hằng nóng và sôi lên chăng?”</p>
 <p class="viet">Các Tỳ-kheo trả lời rằng:</p>
 <p class="viet">“Không thể được, bạch Thế Tôn! Vì sao vậy? Vì sông Hằng kia rất sâu, rất rộng không thể do lường được. Cho nên người ấy với phương tiện ấy không thể làm cho sông Hằng nóng và sôi sục lên được. Bạch Thế Tôn, người ấy chỉ tự gây phiền nhọc vô ích mà thôi.”</p>
-<span class="kinh-cite">MA 193 - T26 0745b26–0745c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0745b26–0745c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tâm hành như sông Hằng - MA 193 ¶33</div><div class="kinh-body">
 <p class="han">汝等當學此互言道，若他說時，心不變易，口無惡言，向言說者，緣彼起慈愍心，心行如恒伽水，無結無怨，無恚無諍，極廣甚大，無量善修，遍滿一切世間成就遊，汝等當學如是。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ đẳng đương học thử hỗ ngôn đạo, nhược tha thuyết thời, tâm bất biến dịch, khẩu vô ác ngôn, hướng ngôn thuyết giả, duyên bỉ khởi từ mẫn tâm, tâm hành như hằng già thủy, vô kết vô oán, vô khuể vô tránh, cực quảng thậm đại, vô lượng thiện tu, biến mãn nhất thiết thế gian thành tựu du, nhữ đẳng đương học như thị.</p>
 <p class="viet">Các ngươi hãy học năm con đường ngôn ngữ này, nếu khi người khác nói mà tâm không biến đổi, miệng không phát ra lời thô ác, hướng đến người ấy, duyên nơi người ấy, khởi tâm từ mẫn, tâm hành như sông Hằng, không kết, không oán, không nhuế, không tranh, rộng lớn, vô lượng vô biên, khéo tu tập, biến mãn khắp cả thế gian, thành tựu an trụ. Các người hãy học như vậy.</p>
-<span class="kinh-cite">MA 193 - T26 0745c07–c11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0745c07–c11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý: trong phần áp dụng của ảnh dụ sông Hằng, bản Hán Taishō chép cặp thứ hai là <span class="han">或嗔或不瞋</span> <span class="hanviet-inline">(hoặc sân hoặc bất sân)</span> — "hoặc sân hoặc không sân" — thay vì "chân thật hay không chân thật" (<span class="han">或真或不真</span> <span class="hanviet-inline">(hoặc chân hoặc bất chân)</span>) như mọi lần khác; có thể là lỗi chép do hai chữ <span class="han">嗔</span> <span class="hanviet-inline">(sân)</span>/<span class="han">真</span> gần nhau. Bản Việt vẫn dịch "chân thật hay không chân thật".)
@@ -305,7 +305,7 @@ Một **thợ vẽ hay học trò của thợ vẽ** (<span class="han">畫師�
 <p class="viet">“Cũng như thợ vẽ hay đệ tử của thợ vẽ, tay cầm đủ các loại màu và nói như thế này: ‘Ở nơi hư không này, tôi vẽ lên các hình tượng.’ Rồi y tô lên các loại màu. Các ngươi nghĩ sao? Thợ vẽ hay đệ tử của thợ vẽ ấy, bằng phương tiện ấy, có thể vẽ lên hư không các hình tượng, rồi tô lên các loại màu này chăng?”</p>
 <p class="viet">Các Tỳ-kheo đáp:</p>
 <p class="viet">“Không thể, bạch Thế Tôn! Vì sao vậy? Hư không này không phải là vật sắc, không thể thấy, không có đối ngại. Do đó, thợ vẽ hay đệ tử của thợ vẽ, bằng phương tiện ấy không thể vẽ lên hư không các hình tượng rồi tô lên các loại màu. Thợ vẽ và đệ tử của thợ vẽ chỉ tự gây phiền nhọc vô ích mà thôi.”</p>
-<span class="kinh-cite">MA 193 - T26 0745c11–c19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0745c11–c19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma193-tho-ve-hu-khong-v1.webp" alt="Minh hoạ: người thợ vẽ và học trò đứng trên đồi cỏ, cầm cọ và các bát màu, giơ cọ lên muốn vẽ hình vào khoảng trời trống không" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -314,7 +314,7 @@ Một **thợ vẽ hay học trò của thợ vẽ** (<span class="han">畫師�
 <p class="han">如是，此互言道，若他說者，或時或非時，或真或不真，或軟或堅，或慈或恚，或有義或無義。汝等！此互言道，若他說時，或心變易者，或口惡言者，我說汝等因此必衰。汝等當學此互言道，若他說時，心不變易，口無惡言，向言說者，緣彼起慈愍心，心行如虛空，無結無怨，無恚無諍，極廣甚大，無量善修，遍滿一切世間成就遊，汝等當學如是。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị, thử hỗ ngôn đạo, nhược tha thuyết giả, hoặc thời hoặc phi thời, hoặc chân hoặc bất chân, hoặc nhuyễn hoặc kiên, hoặc từ hoặc khuể, hoặc hữu nghĩa hoặc vô nghĩa. Nhữ đẳng! Thử hỗ ngôn đạo, nhược tha thuyết thời, hoặc tâm biến dịch giả, hoặc khẩu ác ngôn giả, ngã thuyết nhữ đẳng nhân thử tất suy. Nhữ đẳng đương học thử hỗ ngôn đạo, nhược tha thuyết thời, tâm bất biến dịch, khẩu vô ác ngôn, hướng ngôn thuyết giả, duyên bỉ khởi từ mẫn tâm, tâm hành như hư không, vô kết vô oán, vô khuể vô tránh, cực quảng thậm đại, vô lượng thiện tu, biến mãn nhất thiết thế gian thành tựu du, nhữ đẳng đương học như thị.</p>
 <p class="viet">“Cũng vậy, bằng năm con đường ngôn ngữ này mà người khác nói, hoặc đúng thời hay không đúng thời, hoặc chân thật hay không chân thật, hoặc dịu dàng hay thô lỗ, hoặc từ hòa hay sân nhuế, hoặc có nghĩa hay không có nghĩa, các ngươi đối với năm con đường ngôn ngữ này mà khi người khác nói, tâm không biến đổi. Miệng không phát ra lời thô ác, hướng đến người khác nói, duyên nơi người khác nói, mà khởi tâm từ mẫn, tâm hành hư không, không kết, không oán, không nhuế, không tranh, rộng lớn, vô lượng, vô biên, khéo tu tập, biến mãn khắp cả thế gian, thành tựu an trụ. Các ngươi hãy học như vậy.</p>
-<span class="kinh-cite">MA 193 - T26 0745c19–c27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0745c19–c27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý bản Việt: ở phần áp dụng này, bản Việt **sót cả vế răn** — "khi người khác nói mà tâm biến đổi, hay miệng nói lời ác, Ta nói các ngươi do đó chắc chắn suy thoái" — và nối thẳng sang vế "tâm không biến đổi". Hán có đủ: <span class="han">或心變易者，或口惡言者，我說汝等因此必衰</span> <span class="hanviet-inline">(hoặc tâm biến dịch giả, hoặc khẩu ác ngôn giả, ngã thuyết nhữ đẳng nhân thử tất suy)</span>.)
@@ -329,14 +329,14 @@ Một **túi bằng da mèo** đã được thuộc mềm, rất mềm, hết ti
 <p class="viet">“Cũng như một cái túi bằng da mèo đã được thuộc mềm, rất mềm nhũn, hết tiếng xì xộp, không còn tiếng xì xộp, và có một người hoặc nắm hoặc đấm, hoặc lấy đá chọi, hoặc dùng gậy đánh, hoặc lấy dao chém, hoặc đập xuống đất. Các ngươi nghĩ sao? Cái túi da mèo đã được thuộc mềm, rất mềm nhũn, làm hết tiếng xì xộp, không còn tiếng xì xộp, bấy giờ lại phát ra tiếng kêu xì xộp nữa chăng?”</p>
 <p class="viet">Các Tỳ-kheo đáp:</p>
 <p class="viet">“Không thể được, bạch Thế Tôn! Vì sao vậy? Vì cái túi ấy bằng da mèo đã được thuộc mềm, rất mềm nhũn, làm hết tiếng xì xộp, không còn tiếng xì xộp nữa, cho nên nó không còn phát ra tiếng xì xộp nữa.”</p>
-<span class="kinh-cite">MA 193 - T26 0745c27–0746a05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0745c27–0746a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Khi bị đánh - MA 193 ¶39</div><div class="kinh-body">
 <p class="han">如是。諸比丘！若有他人拳扠石擲，杖打刀斫，汝等若為他人拳扠石擲，杖打刀斫時，或心變易者，或口惡言者，我說汝等因此必衰。汝等當學，若為他人拳扠石擲，杖打刀斫時，心不變易，口不惡言，向捶打人緣彼起慈愍心，心行如猫皮囊，無結無怨，無恚無諍，極廣甚大，無量善修，遍滿一切世間成就遊，汝等當學如是。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị. Chư Tỳ-kheo! Nhược hữu tha nhân quyền xoa thạch trịch, trượng đả đao chước, nhữ đẳng nhược vị tha nhân quyền xoa thạch trịch, trượng đả đao chước thời, hoặc tâm biến dịch giả, hoặc khẩu ác ngôn giả, ngã thuyết nhữ đẳng nhân thử tất suy. Nhữ đẳng đương học, nhược vị tha nhân quyền xoa thạch trịch, trượng đả đao chước thời, tâm bất biến dịch, khẩu bất ác ngôn, hướng chủy đả nhân duyên bỉ khởi từ mẫn tâm, tâm hành như miêu bì nang, vô kết vô oán, vô khuể vô tránh, cực quảng thậm đại, vô lượng thiện tu, biến mãn nhất thiết thế gian thành tựu du, nhữ đẳng đương học như thị.</p>
 <p class="viet">“Cũng vậy, này các Tỳ-kheo, nếu có người khác, nắm tay đấm các ngươi, hoặc vác đá chọi, hoặc xách gậy đánh, hoặc lấy dao chém các ngươi, nếu khi bị người khác nắm tay đấm, vác đá chọi, dùng gậy đánh, lấy dao chém, mà tâm biến đổi, hoặc miệng phát ra lời thô ác, Ta nói các ngươi nhân đó tất bị suy thoái. Các ngươi hãy học như vậy. Nếu bị người khác nắm tay đấm, vác đá chọi dùng gậy đánh, lấy dao chém, tâm không biến đổi, miệng không phát ra lời thô ác, hướng đến người đánh đập, duyên nơi người đánh đập mà khởi tâm từ mẫn, tâm hành như cái túi da mèo, không kết, không oán, không nhuế, không tranh, rộng rãi, vô lượng, vô biên, khéo tu tập, biến mãn khắp cả thế gian, thành tựu an trụ. Các ngươi hãy học như vậy.</p>
-<span class="kinh-cite">MA 193 - T26 0746a05–a12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0746a05–a12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp bốn ảnh dụ
@@ -358,7 +358,7 @@ Cả bốn lần chư Tỳ-kheo đều đáp "Không thể, bạch Thế Tôn", 
 <p class="han">若有賊來，以利鋸刀節節解截，汝等若有賊來，以利鋸刀節節解截時，或心變易者，或口惡言者，我說汝等因此必衰。汝等當學，若有賊來，以利鋸刀，節節解截，心不變易，口無惡言向割截人，緣彼起慈愍心，心與慈俱，遍滿一方成就遊。如是二三四方、四維上下，普周一切，心與慈俱，無結無怨，無恚無諍，極廣甚大，無量善修，遍滿一切世間成就遊。如是悲、喜心與捨俱，無結無怨，無恚無諍，極廣甚大，無量善修，遍滿一切世間成就遊，汝等當學如是。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu tặc lai, dĩ lợi cứ đao tiết tiết giải tiệt, nhữ đẳng nhược hữu tặc lai, dĩ lợi cứ đao tiết tiết giải tiệt thời, hoặc tâm biến dịch giả, hoặc khẩu ác ngôn giả, ngã thuyết nhữ đẳng nhân thử tất suy. Nhữ đẳng đương học, nhược hữu tặc lai, dĩ lợi cứ đao, tiết tiết giải tiệt, tâm bất biến dịch, khẩu vô ác ngôn hướng cát tiệt nhân, duyên bỉ khởi từ mẫn tâm, tâm dữ từ câu, biến mãn nhất phương thành tựu du. Như thị nhị tam tứ phương, tứ duy thượng hạ, phổ chu nhất thiết, tâm dữ từ câu, vô kết vô oán, vô khuể vô tránh, cực quảng thậm đại, vô lượng thiện tu, biến mãn nhất thiết thế gian thành tựu du. Như thị bi, hỷ tâm dữ xả câu, vô kết vô oán, vô khuể vô tránh, cực quảng thậm đại, vô lượng thiện tu, biến mãn nhất thiết thế gian thành tựu du, nhữ đẳng đương học như thị.”</p>
 <p class="viet">“Nếu có giặc cướp đến, bằng lưỡi cưa bén, cắt xẻ tay chân chi tiết. Này các ngươi, nếu có giặc cướp đến, dùng lưỡi cưa bén mà xẻ tay chân chi tiết các ngươi mà các ngươi hoặc tâm biến đổi, hoặc miệng phát ra lời thô ác, Ta nói các ngươi nhân đó tất bị suy thoái. Các ngươi hãy học như vậy: nếu có giặc cướp đến, dùng lưỡi cưa bén cưa xẻ tay chân các ngươi chi tiết, mà tâm không biến đổi, miệng không phát ra lời thô ác, hướng đến người cắt xả ấy, duyên nơi người cắt xả ấy mà khởi tâm từ mẫn, tâm tương ưng với từ, biến mãn một phương, thành tựu an trụ. Cũng vậy, hai, ba, bốn phương, tứ duy trên dưới, bao trùm tất cả tâm tương ưng với từ, không kết, không oán, không nhuế, không tránh, rộng lớn, vô lượng, vô biên, khéo tu tập, biến mãn khắp cả thế gian, thành tựu an trụ. Cũng vậy, bi và hỷ. Tâm tương ưng với xả, không kết, không oán, không nhuế, không tránh, rộng lớn, vô lượng, vô biên, khéo tu tập, biến mãn khắp cả thế gian, thành tựu an trụ. Các ngươi hãy học như vậy.”</p>
-<span class="kinh-cite">MA 193 - T26 0746a12–a23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0746a12–a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ba lời tán thán đầu: không lời nào không chịu nổi
@@ -379,7 +379,7 @@ Thế Tôn khen chư Tỳ-kheo "Lành thay! Lành thay!" và dạy hãy **thư�
 <p class="viet">Đức Thế Tôn lại tán thán các Tỳ-kheo:</p>
 <p class="viet">“Lành thay! Lành thay! Các ngươi hãy luôn luôn suy niệm về thí dụ lưỡi cưa bén cho giáo huấn Sa-môn. Sau khi luôn luôn suy niệm về thí dụ lưỡi cưa bén cho giáo huấn Sa-môn, các ngươi nếu sống ở phương Đông, chắc chắn được an lạc, không có các khổ nạn. Nếu sống ở phương Nam, phương Tây và phương Bắc, cũng chắc chắn được an lạc, không có các khổ hoạn.</p>
 <p class="viet">“Lành thay! Lành thay! Các ngươi luôn luôn suy niệm về thí dụ lưỡi cưa bén cho giáo huấn Sa-môn. Các ngươi sau khi suy niệm về thí dụ lưỡi cưa bén cho giáo huấn Sa-môn, đối với các thiện pháp các ngươi đã an trụ, Ta còn không nói, huống nữa là nói đến sự suy thoái. Chỉ còn sự tăng trưởng thiện pháp ngày đêm, chứ không còn sự suy thoái nữa.</p>
-<span class="kinh-cite">MA 193 - T26 0746a23–0746b05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0746a23–0746b05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý bản Việt: câu thứ ba bản Việt dịch "đối với các thiện pháp các ngươi đã an trụ, Ta còn không nói, huống nữa là nói đến sự suy thoái"; câu Hán <span class="han">我尚不說汝諸善法住，況說衰退</span> <span class="hanviet-inline">(ngã thượng bất thuyết nhữ chư thiện pháp trụ, huống thuyết suy thoái)</span> có thể hiểu sát hơn là "Ta còn không nói các thiện pháp của các ngươi [chỉ] dừng lại, huống là nói suy thoái" — nghĩa này khớp với câu tiếp theo: thiện pháp chỉ tăng trưởng ngày đêm.)
@@ -393,7 +393,7 @@ Lời khen thứ tư là lời hứa về quả chứng: ai thường nghĩ đ�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiện tai! Thiện tai! Nhữ đẳng đương sác sác niệm lợi cứ đao dụ Sa-môn giáo, nhữ đẳng sác sác niệm lợi cứ đao dụ Sa-môn giáo dĩ, ư nhị quả trung tất đắc kỳ nhất, hoặc ư hiện thế đắc cứu cánh trí, hoặc phục hữu dư đắc A-na-hàm.” Phật thuyết như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">“Lành thay! Lành thay! Các ngươi hãy luôn luôn suy niệm về thí dụ lưỡi cưa bén cho giáo huấn Sa-môn; các ngươi sau khi luôn luôn suy niệm về thí dụ lưỡi cưa bén cho giáo huấn Sa-môn rồi, trong hai quả chắc chắn được một. Hoặc ngay trong đời hiện tại mà chứng đắc Cứu cánh trí, hoặc chứng A-na-hàm nếu còn hữu dư y.”</p>
 <p class="viet">Đức Phật thuyết như vậy, các Tỳ-kheo sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 193 - T26 0746b05–b10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 193 - T26 0746b05–b10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma193/vi/tue_sy" target="_blank" rel="noopener">ma193/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -454,7 +454,7 @@ Hai bản khớp nhau ở khung chính: chuyện Phá-quần-na (Phagguna) thân
 
 - Hán — Trung A-hàm 193, <span class="han">牟犁破群那經</span> <span class="hanviet-inline">(Mâu-lê-phá-quần-na kinh)</span>, Taishō T26, tr. 744a–746b (CBETA): [ma193/lzh/taisho — SuttaCentral](https://suttacentral.net/ma193/lzh/taisho)
 - Việt — HT. Tuệ Sỹ dịch: [ma193/vi/tue_sy — SuttaCentral](https://suttacentral.net/ma193/vi/tue_sy)
-- Tuệ Sỹ (dịch, chú), *Kinh Trung A-hàm*, tập III, "193. Kinh Mâu-lê-phá-quần-na", chú thích 1–13 (bản có cước chú; chú 3–5 ở tr. 666, chú 6–7 tr. 667, chú 8–9 tr. 668, chú 10–11 tr. 669, chú 12 tr. 673, chú 13 tr. 674).
+- HT. Thích Tuệ Sỹ (dịch, chú), *Kinh Trung A-hàm*, tập III, "193. Kinh Mâu-lê-phá-quần-na", chú thích 1–13 (bản có cước chú; chú 3–5 ở tr. 666, chú 6–7 tr. 667, chú 8–9 tr. 668, chú 10–11 tr. 669, chú 12 tr. 673, chú 13 tr. 674).
 - Danh mục kinh tương đương: [MA 193 — SuttaCentral](https://suttacentral.net/ma193) (API parallels, tra ngày 20/10/2026).
 - Bản Pāḷi tương đương — MN 21 *Kakacūpama Sutta*: [mn21 Pāḷi — SuttaCentral](https://suttacentral.net/mn21/pli/ms) · bản Việt HT. Thích Minh Châu: [mn21/vi/minh_chau — SuttaCentral](https://suttacentral.net/mn21/vi/minh_chau)
 - Bài song tạng trên site: [MN21 - Kinh Ví Dụ Cái Cưa (Kakacūpama Sutta)](/blog/mn21-kinh-vi-du-cai-cua-kakacupama/)

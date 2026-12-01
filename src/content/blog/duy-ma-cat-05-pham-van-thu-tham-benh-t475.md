@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "duy-ma-cật", "t475", "văn thù", "thăm bệnh"
 work: "Duy-ma-cật Sở Thuyết Kinh (維摩詰所說經) - phẩm 5"
 heroImage: "/images/posts/dai-thua-duy-ma-cat-05-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 5/13 - chữ Hán 文殊師利問疾品, nhãn Đại Thừa"
-source: "CBETA, T14, no. 475 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
+source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
 ---
 
@@ -48,7 +48,7 @@ Câu trả lời có hai tầng. Tầng thứ nhất là giáo lý duyên khởi
 <span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 544c17-545a05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_002" target="_blank" rel="noopener">CBETA T0475, quyển 2</a>) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">phapthihoi.org (PDF)</a>)</span>
 </div></div>
 
-Cách an ủi người bệnh ở đây rất tinh tế: nói thân vô thường nhưng không khuyên chán ghét thân; nói thân khổ nhưng không khuyên mong chết cho xong; nói vô ngã nhưng vẫn khuyến khích dạy dỗ, giúp người. Đây cũng là tinh thần kinh [Giáo Giới Cấp Cô Độc (MN 143)](/blog/mn143-kinh-giao-gioi-cap-co-doc-anathapindikovada/): Xá-lợi-phất đến thăm ông Cấp Cô Độc lúc lâm bệnh nặng và hướng dẫn ông buông chấp từng căn, từng trần, từng đại. Phần tự điều phục tâm thì gần như là tứ niệm xứ: thấy bệnh từ phiền não mà sanh, thấy thân chỉ là tứ đại hòa hợp, "khởi chỉ là pháp khởi, diệt chỉ là pháp diệt", không có cái "ta" nào đứng sau. Kinh Nakulapitā (SN 22.1) có câu tóm gọn: thân dù bệnh, tâm chớ để bệnh - bằng cách không còn thấy sắc, thọ, tưởng, hành, thức là "tôi" hay "của tôi".
+Cách an ủi người bệnh ở đây rất tinh tế: nói thân vô thường nhưng không khuyên chán ghét thân; nói thân khổ nhưng không khuyên mong chết cho xong; nói vô ngã nhưng vẫn khuyến khích dạy dỗ, giúp người. Đây cũng là tinh thần kinh [Giáo Giới Cấp Cô Độc (MN 143)](/blog/mn143-kinh-giao-gioi-cap-co-doc-anathapindikovada/): Tôn giả Xá-lợi-phất đến thăm ông Cấp Cô Độc lúc lâm bệnh nặng và hướng dẫn ông buông chấp từng căn, từng trần, từng đại. Phần tự điều phục tâm thì gần như là tứ niệm xứ: thấy bệnh từ phiền não mà sanh, thấy thân chỉ là tứ đại hòa hợp, "khởi chỉ là pháp khởi, diệt chỉ là pháp diệt", không có cái "ta" nào đứng sau. Kinh Nakulapitā (SN 22.1) có câu tóm gọn: thân dù bệnh, tâm chớ để bệnh - bằng cách không còn thấy sắc, thọ, tưởng, hành, thức là "tôi" hay "của tôi".
 
 ## Ý nghĩa
 

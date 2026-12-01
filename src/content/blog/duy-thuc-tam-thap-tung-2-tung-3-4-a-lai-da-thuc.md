@@ -12,7 +12,7 @@ faq:
   - { q: "Vì sao A-lại-da được gọi là thức dị thục?", a: "Vì nó là quả báo do nghiệp thiện ác đời trước chín muồi, nhưng tự nó thuộc tính vô phú vô ký, không thiện không ác. Nhân và quả khác tính chất, chín vào thời khác, nên gọi là dị thục." }
   - { q: "Hằng chuyển như bộc lưu nghĩa là gì?", a: "Tụng 4 so A-lại-da với dòng thác: liên tục không đứt mà từng sát-na đều đổi mới. Hình ảnh này nói thức A-lại-da không phải một cái ngã thường hằng." }
   - { q: "Khi nào A-lại-da được xả?", a: "Câu cuối tụng 4 nói đến quả vị A-la-hán thì xả. Theo cách giải thích của Thành duy thức luận, cái xả là tên gọi A-lại-da gắn với sự chấp ngã, không phải dòng thức đoạn diệt." }
-source: "CBETA, T31, no. 1586 (Thế Thân tạo, Huyền Trang dịch) · Bản Việt HT. Thích Thiện Hoa (anphat.org)"
+source: "CBETA, T31, no. 1586 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) · Bản Việt HT. Thích Thiện Hoa (anphat.org)"
 draft: false
 ---
 
@@ -103,6 +103,6 @@ Câu cuối nói đến quả vị [A-la-hán](/tra-cuu/a-la-han/) thì xả. T�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T31, no. 1586, 唯識三十論頌, Thế Thân tạo, Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1586_001</a> (CBETA, CC BY-NC-SA).
+- **Hán văn:** CBETA, T31, no. 1586, 唯識三十論頌, Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1586_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1586_001</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** HT. Thích Thiện Hoa dịch, *Duy thức tam thập tụng* (chánh văn), trong *Duy thức học*, quyển V - <a href="https://anphat.org/tieng-viet/sach/sach-doc/triet-hoc/duy-thuc-hoc-nhap-mon-sa-mon-thich-thien-hoa/duy-thuc-hoc-tap-v-duy-thuc-tam-thap-tung-di-giai/duy-thuc-tam-thap-tung/" target="_blank" rel="noopener">anphat.org</a>.
 - **Đối chiếu:** MN 38 Mahātaṇhāsaṅkhaya, MN 9 Sammādiṭṭhi.

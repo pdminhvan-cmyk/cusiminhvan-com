@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "pháp hoa", "t262", "thí dụ", "nhà lửa", "ba
 work: "Diệu Pháp Liên Hoa Kinh (妙法蓮華經) - phẩm 3"
 heroImage: "/images/posts/dai-thua-phap-hoa-03-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 3/28 — chữ Hán 譬喻品, nhãn Đại Thừa"
-source: "CBETA, T09, no. 262 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
+source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 ---
 
@@ -17,9 +17,9 @@ draft: false
 
 ## Bối cảnh
 
-Sau khi nghe [phẩm Phương Tiện](/blog/phap-hoa-02-pham-phuong-tien-t262/), [Xá-lợi-phất](/tra-cuu/sariputta/) hớn hở thưa rằng lâu nay Ngài tự trách mình không được dự phần đại pháp. Đức Phật thọ ký cho Xá-lợi-phất sẽ thành Phật hiệu Hoa Quang. Nhưng nhiều người khác trong hội vẫn còn nghi, nên Phật nói: "người trí nhờ thí dụ mà hiểu được", và kể câu chuyện nhà lửa.
+Sau khi nghe [phẩm Phương Tiện](/blog/phap-hoa-02-pham-phuong-tien-t262/), [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) hớn hở thưa rằng lâu nay Ngài tự trách mình không được dự phần đại pháp. Đức Phật thọ ký cho Tôn giả Xá-lợi-phất sẽ thành Phật hiệu Hoa Quang. Nhưng nhiều người khác trong hội vẫn còn nghi, nên Phật nói: "người trí nhờ thí dụ mà hiểu được", và kể câu chuyện nhà lửa.
 
-Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ. Phần đầu (lời Xá-lợi-phất, lời thọ ký) và phần kệ dài cuối phẩm không trích.
+Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ. Phần đầu (lời Tôn giả Xá-lợi-phất, lời thọ ký) và phần kệ dài cuối phẩm không trích.
 
 ## Ngôi nhà đang cháy
 
@@ -70,7 +70,7 @@ Trong lối dạy của Đức Phật ở kinh Pāḷi, điều tương tự th�
 <span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 12c18–13a10 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_002" target="_blank" rel="noopener">CBETA T0262, quyển 2</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-3-thi-du/" target="_blank" rel="noopener">daithua.com</a>)</span>
 </div></div>
 
-Ra khỏi nhà, các con không nhận ba thứ xe nhỏ đã hứa mà được một cỗ xe lớn, quý hơn mọi thứ chúng từng mong. Đức Phật hỏi thẳng: như vậy người cha có nói dối không? Xá-lợi-phất trả lời: không, vì mục đích là cứu mạng các con, và ông đã cho nhiều hơn lời hứa.
+Ra khỏi nhà, các con không nhận ba thứ xe nhỏ đã hứa mà được một cỗ xe lớn, quý hơn mọi thứ chúng từng mong. Đức Phật hỏi thẳng: như vậy người cha có nói dối không? Tôn giả Xá-lợi-phất trả lời: không, vì mục đích là cứu mạng các con, và ông đã cho nhiều hơn lời hứa.
 
 Câu hỏi này cho thấy kinh ý thức rõ vấn đề đạo đức của "phương tiện". Câu trả lời đặt ra hai điều kiện: **động cơ là lợi ích của người được giúp**, và **kết quả không ít hơn điều đã hứa**. Phương tiện không phải lời dối để được việc cho mình. Điều này phù hợp với chánh ngữ trong [Bát chánh đạo](/tra-cuu/bat-chanh-dao/): lời nói đúng sự thật, có lợi ích, đúng lúc.
 
@@ -100,12 +100,12 @@ Câu hỏi này cho thấy kinh ý thức rõ vấn đề đạo đức của "p
 ## Tra cứu trong bài
 
 - [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/)
-- [Xá-lợi-phất](/tra-cuu/sariputta/)
+- [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/)
 - [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/)
 - [Bát chánh đạo](/tra-cuu/bat-chanh-dao/)
 - [Khổ](/tra-cuu/kho/)
 - [Đại Thừa](/tra-cuu/dai-thua/)
-- [Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
+- [Ngài Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
 
 ## Đọc tiếp
 

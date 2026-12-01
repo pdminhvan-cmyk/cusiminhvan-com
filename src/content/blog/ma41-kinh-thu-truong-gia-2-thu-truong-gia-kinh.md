@@ -14,7 +14,7 @@ faq:
   - { q: "Thiểu dục ở đây được hiểu thế nào?", a: "Thủ Trưởng giả tự mình thiểu dục nhưng không muốn người khác biết mình thiểu dục; với tín, tàm, quý, tinh tấn, niệm, định, tuệ cũng vậy." }
   - { q: "Định của Thủ Trưởng giả đạt đến đâu?", a: "Theo bản Hán, ông ly dục, ly pháp ác bất thiện, cho đến chứng đắc Tứ thiền, thành tựu và an trụ." }
   - { q: "MA41 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA41 tương đương đầy đủ với AN8.23 (Paṭhamahatthakasutta). Không có kinh Trung Bộ tương đương." }
-source: "CBETA T26 (Trung A-hàm), quyển 9, kinh số 41 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.23 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 9, kinh số 41 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.23 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Xá-lê-tử tương ứng (MA21-31): bắt đầu từ 
 
 Đức Phật vẫn ở A-la-tì Già-la, trong rừng <span class="han">惒林</span> <span class="hanviet-inline">(hòa lâm)</span>, như [MA40](/blog/ma40-kinh-thu-truong-gia-1-thu-truong-gia-kinh/). Lần này không có câu chuyện, chỉ có lời Phật nói với các Tỳ-kheo.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Tám pháp và thiểu dục
 
@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thủ trưởng (trường, trướng) giả hữu bát vị tằng hữu pháp. Vân hà vi (vy, vị) bát? Thủ trưởng giả hữu thiểu (thiếu) dục, hữu tín, hữu tàm, hữu quý, hữu tinh tiến, hữu niệm, hữu định, hữu tuệ. Thủ trưởng giả hữu thiểu dục giả, thử hà nhân thuyết (duyệt, thuế)? Thủ trưởng giả tự thiểu dục, bất dục lệnh (linh) tha tri ngã thiểu dục, hữu tín, hữu tàm, hữu quý, hữu tinh tiến, hữu niệm, hữu định, hữu tuệ, thủ trưởng giả tự hữu tuệ, bất dục lệnh tha tri ngã hữu tuệ</p>
 <p class="viet">“Thủ Trưởng giả có tám pháp vị tằng hữu. Những gì là tám? Thủ Trưởng giả có thiểu dục, có tín, có tàm, có quý, có tinh tấn, có niệm, có định, có tuệ.</p>
 <p class="viet">“Nói Thủ Trưởng giả có thiểu dục, là do nhân gì? Thủ Trưởng giả tự thân thiểu dục, không muốn để cho người khác biết mình có thiểu dục. Có tín, có tàm, có quý, có tinh tấn, có niệm, có tuệ Thủ Trưởng giả tự có tuệ, không muốn cho người khác biết mình có tuệ.</p>
-<span class="kinh-cite">MA 41 - T26 0484c02–c08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma41/vi/tue_sy" target="_blank" rel="noopener">ma41/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
+<span class="kinh-cite">MA 41 - T26 0484c02–c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma41/vi/tue_sy" target="_blank" rel="noopener">ma41/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
 </div></div>
 
 ## Tín
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="han">手長者得信堅固，深著如來，信根已立，終不隨外沙門、梵志、若天、魔、梵及餘世間</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thủ trưởng (trường, trướng) giả đắc tín kiên cố, thâm trước (trứ) Như Lai, tín căn dĩ lập, chung bất tùy ngoại Sa-môn, Phạm-chí, nhược thiên, ma, phạm cập dư thế gian</p>
 <p class="viet">Thủ Trưởng giả có lòng tin kiên cố, tin tưởng thâm sâu nơi Như Lai, tín căn đã xác lập, hoàn toàn không theo Sa-môn, Bà-la-môn, Ngoại đạo, hoặc Thiên, Ma, Phạm và tất cả những người khác trong thế gian.</p>
-<span class="kinh-cite">MA 41 - T26 0484c09–c11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma41/vi/tue_sy" target="_blank" rel="noopener">ma41/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
+<span class="kinh-cite">MA 41 - T26 0484c09–c11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma41/vi/tue_sy" target="_blank" rel="noopener">ma41/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
 </div></div>
 
 Tàm và quý được giải thích bằng cùng một khuôn: biết xấu hổ, biết hổ thẹn trước pháp ác bất thiện. Tinh tấn là trừ ác, tu thiện, không bỏ phương tiện.
@@ -64,7 +64,7 @@ Tàm và quý được giải thích bằng cùng một khuôn: biết xấu h�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thủ trưởng (trường, trướng) giả hữu định giả, thử hà nhân thuyết (duyệt, thuế)? Thủ trưởng giả ly dục, ly ác (ố, ô) bất thiện chi pháp, chí đắc đệ tứ thiền thành tựu du</p>
 <p class="viet">Thủ Trưởng giả quán nọi thân như thân, quán nội giác, nội tâm, nội pháp như pháp. Nói Thủ Trưởng giả có niệm, là nhân đó mà nói.</p>
 <p class="viet">“Nói Thủ Trưởng giả có định, là do nhân gì? Thủ Trưởng giả ly dục, ly ác bất thiện pháp, cho đến chứng đắc Tứ thiền, thành tựu và an trụ.</p>
-<span class="kinh-cite">MA 41 - T26 0484c21–c24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma41/vi/tue_sy" target="_blank" rel="noopener">ma41/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
+<span class="kinh-cite">MA 41 - T26 0484c21–c24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma41/vi/tue_sy" target="_blank" rel="noopener">ma41/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
 </div></div>
 
 ## Tuệ
@@ -73,7 +73,7 @@ Tàm và quý được giải thích bằng cùng một khuôn: biết xấu h�
 <p class="han">手長者修行智慧，觀興衰法，得如此智，聖慧明達，分別曉了，以正盡苦</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thủ trưởng (trường, trướng) giả tu hành (hạnh, hàng, hạng) trí tuệ, quán (quan) hưng suy pháp, đắc như thử trí, thánh tuệ minh đạt, phân (phận) biệt hiểu liễu, dĩ chính tận khổ</p>
 <p class="viet">Thủ Trưởng giả tu hành trí tuệ, quán sát sự hưng thịnh và suy tàn của các pháp; đạt được trí tuệ như vậy, bằng Thánh tuệ minh đạt, phân biệt rõ ràng mà hoàn toàn thoát khổ.</p>
-<span class="kinh-cite">MA 41 - T26 0484c26–c27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma41/vi/tue_sy" target="_blank" rel="noopener">ma41/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
+<span class="kinh-cite">MA 41 - T26 0484c26–c27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma41/vi/tue_sy" target="_blank" rel="noopener">ma41/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
 </div></div>
 
 ## Giải thích
@@ -102,7 +102,7 @@ Nội dung hai kinh Hán và hai kinh Pāḷi đan chéo nhau: đoạn bạch y 
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tỳ-kheo](/tra-cuu/ty-kheo/)
 - **Thuật ngữ:** [Thiểu dục tri túc](/tra-cuu/thieu-duc-tri-tuc/) · [Tín](/tra-cuu/tin-saddha/) · [Tinh tấn](/tra-cuu/tinh-tan/) · [Tuệ](/tra-cuu/tue-panna/) · [Bốn niệm xứ](/tra-cuu/tu-niem-xu/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-2=bối cảnh (tóm), ¶3=tám pháp, thiểu dục (trích), ¶4=tín (trích), ¶5-7=tàm, quý, tinh tấn (tóm), ¶8-9=niệm, định (trích), ¶10=tuệ (trích), ¶11-12=kết (tóm) -->
@@ -112,7 +112,7 @@ Nội dung hai kinh Hán và hai kinh Pāḷi đan chéo nhau: đoạn bạch y 
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 9, kinh số 41: [CBETA T0026_009](https://cbetaonline.dila.edu.tw/zh/T0026_009)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma41/vi/tue_sy](https://suttacentral.net/ma41/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma41/vi/tue_sy](https://suttacentral.net/ma41/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma41](https://suttacentral.net/ma41)
 - Pāḷi tương đương: AN8.23, [suttacentral.net/an8.23](https://suttacentral.net/an8.23)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

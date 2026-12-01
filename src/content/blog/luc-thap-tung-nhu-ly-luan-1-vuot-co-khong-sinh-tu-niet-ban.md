@@ -13,7 +13,7 @@ faq:
   - { q: "Lục thập tụng như lý luận là gì?", a: "Là luận ngắn gồm khoảng sáu mươi bài tụng, bản Hán ghi Long Thọ tạo, Thí Hộ dịch đời Tống (T1575). Luận bàn về duyên sinh, lìa hai bên có và không, và cách hiểu đúng về sinh tử, Niết-bàn." }
   - { q: "Luận nói gì về sinh tử và Niết-bàn?", a: "Bản Hán nói chớ thấy sinh tử và Niết-bàn có hai tánh khác nhau; cả hai đều không có gì, và nếu biết rõ sinh tử thì đó chính là Niết-bàn. Mảnh Phạn trên GRETIL có ý tương tự ở tụng 5-6." }
   - { q: "Bản Phạn của luận còn không?", a: "Không còn trọn bộ. GRETIL đăng các mảnh Phạn do Chr. Lindtner tập hợp, gồm tụng 1, 5, 6, 19, 30, 33, 34, 39, 46, 47, 48 và 55. Bản đầy đủ còn trong tạng Tây Tạng và bản Hán của Thí Hộ." }
-source: "CBETA, T30, no. 1575 (Long Thọ tạo, Thí Hộ dịch) – bản dịch của site; mảnh Phạn GRETIL (Lindtner)"
+source: "CBETA, T30, no. 1575 (Bồ-tát Long Thọ tạo, Thí Hộ dịch) – bản dịch của site; mảnh Phạn GRETIL (Lindtner)"
 draft: false
 ---
 
@@ -21,7 +21,7 @@ draft: false
 
 ## Bối cảnh
 
-*Lục thập tụng như lý luận* (T1575) là luận một quyển, CBETA ghi Long Thọ tạo, Thí Hộ dịch đời Tống (<a href="https://cbetaonline.dila.edu.tw/zh/T1575_001" target="_blank" rel="noopener">CBETA T1575_001</a>). Bản Hán là kệ năm chữ, không có văn xuôi giải thích, phần cuối đổi sang kệ bảy chữ (p.255c29-256a11). Bản Phạn (*Yuktiṣaṣṭikā*) không còn trọn; GRETIL đăng các mảnh do Chr. Lindtner tập hợp (<a href="http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/nagysk_u.htm" target="_blank" rel="noopener">GRETIL, Yuktiṣaṣṭikā (fragments)</a>). Bản Hán không đánh số tụng, nên trang ghi số dòng CBETA. Số tụng Phạn theo cách đánh số của Lindtner; việc đặt tụng Phạn cạnh câu Hán là đối chiếu theo nội dung của site, câu chữ hai bản có chỗ khác nhau.
+*Lục thập tụng như lý luận* (T1575) là luận một quyển, CBETA ghi Bồ-tát Long Thọ tạo, Thí Hộ dịch đời Tống (<a href="https://cbetaonline.dila.edu.tw/zh/T1575_001" target="_blank" rel="noopener">CBETA T1575_001</a>). Bản Hán là kệ năm chữ, không có văn xuôi giải thích, phần cuối đổi sang kệ bảy chữ (p.255c29-256a11). Bản Phạn (*Yuktiṣaṣṭikā*) không còn trọn; GRETIL đăng các mảnh do Chr. Lindtner tập hợp (<a href="http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/nagysk_u.htm" target="_blank" rel="noopener">GRETIL, Yuktiṣaṣṭikā (fragments)</a>). Bản Hán không đánh số tụng, nên trang ghi số dòng CBETA. Số tụng Phạn theo cách đánh số của Lindtner; việc đặt tụng Phạn cạnh câu Hán là đối chiếu theo nội dung của site, câu chữ hai bản có chỗ khác nhau.
 
 Không tìm được bản Việt trọn bộ trực tuyến; phần Việt trong bài là bản dịch của site. Đây là bài 1/2. Luận cùng dòng với [Trung luận](/blog/trung-luan-pham-1-quan-nhan-duyen/) và [Hồi tránh luận](/blog/hoi-tranh-luan-2-loi-noi-duyen-sinh-va-nguoi-huyen/).
 
@@ -56,7 +56,7 @@ Câu thứ hai của lời quy kính khó hiểu nếu đọc sát chữ; bản 
 <span class="kinh-cite">Hán: CBETA, T30n1575, p.254c04-c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T1575_001" target="_blank" rel="noopener">CBETA T1575_001</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Mảnh Phạn có hai tụng gần với đoạn này. Tụng 5: *"saṃsāraṃ caiva nirvāṇaṃ manyante 'tattvadarśinaḥ | na saṃsāraṃ na nirvāṇaṃ manyante tattvadarśinaḥ"* (<a href="http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/nagysk_u.htm" target="_blank" rel="noopener">GRETIL, Yuktiṣaṣṭikā (fragments)</a>), tạm dịch: người không thấy chân thật nghĩ tưởng về luân hồi và Niết-bàn; người thấy chân thật không nghĩ tưởng luân hồi, cũng không nghĩ tưởng Niết-bàn. Tụng 6: *"nirvāṇaṃ ca bhavaś caiva dvayam etan na vidyate | parijñānaṃ bhavasyaiva nirvāṇam iti kathyate"* (<a href="http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/nagysk_u.htm" target="_blank" rel="noopener">GRETIL, Yuktiṣaṣṭikā (fragments)</a>), tạm dịch: Niết-bàn và hữu, cả hai đều không có; chính sự biết rõ hữu được gọi là Niết-bàn. Ý này gần với [Trung luận phẩm 25](/blog/trung-luan-pham-25-quan-niet-ban/), nơi Long Thọ nói giữa Niết-bàn và thế gian không có chút sai khác.
+Mảnh Phạn có hai tụng gần với đoạn này. Tụng 5: *"saṃsāraṃ caiva nirvāṇaṃ manyante 'tattvadarśinaḥ | na saṃsāraṃ na nirvāṇaṃ manyante tattvadarśinaḥ"* (<a href="http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/nagysk_u.htm" target="_blank" rel="noopener">GRETIL, Yuktiṣaṣṭikā (fragments)</a>), tạm dịch: người không thấy chân thật nghĩ tưởng về luân hồi và Niết-bàn; người thấy chân thật không nghĩ tưởng luân hồi, cũng không nghĩ tưởng Niết-bàn. Tụng 6: *"nirvāṇaṃ ca bhavaś caiva dvayam etan na vidyate | parijñānaṃ bhavasyaiva nirvāṇam iti kathyate"* (<a href="http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/nagysk_u.htm" target="_blank" rel="noopener">GRETIL, Yuktiṣaṣṭikā (fragments)</a>), tạm dịch: Niết-bàn và hữu, cả hai đều không có; chính sự biết rõ hữu được gọi là Niết-bàn. Ý này gần với [Trung luận phẩm 25](/blog/trung-luan-pham-25-quan-niet-ban/), nơi Bồ-tát Long Thọ nói giữa Niết-bàn và thế gian không có chút sai khác.
 
 ## Các uẩn không diệt, nhiễm hết là Niết-bàn
 

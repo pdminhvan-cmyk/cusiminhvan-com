@@ -1,6 +1,6 @@
 ---
 title: "MN106 - Kinh Bất Động Lợi Ích (Āneñjasappāya Sutta)"
-description: "Vì sao có người tu tới cõi thiền vô sắc cao nhất mà vẫn không giải thoát? Đức Phật chỉ Ānanda bảy hành đạo vượt dục và một lối thoát: thôi chấp thủ."
+description: "Vì sao có người tu tới cõi thiền vô sắc cao nhất mà vẫn không giải thoát? Đức Phật chỉ Tôn giả Ānanda bảy hành đạo vượt dục và một lối thoát: thôi chấp thủ."
 pubDate: 2026-10-26T09:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
@@ -177,7 +177,7 @@ Nhân duyên nằm ở một chữ: **chấp trước chính cái tâm xả ấy
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn106/pli/ms" target="_blank" rel="noopener">mn106:10.8–10.13</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn106/vi/minh_chau" target="_blank" rel="noopener">mn106/vi/minh_chau</a>)</span>
 </div></div>
 
-Ānanda gặng hỏi: vị ấy thủ trước **ở đâu**? Thế Tôn đáp: ở Phi tưởng phi phi tưởng xứ — và đó chính là "**thủ trước tối thượng**", cái đáng-nắm-nhất mà một người tu thiền có thể nắm lấy.
+Tôn giả Ānanda gặng hỏi: vị ấy thủ trước **ở đâu**? Thế Tôn đáp: ở Phi tưởng phi phi tưởng xứ — và đó chính là "**thủ trước tối thượng**", cái đáng-nắm-nhất mà một người tu thiền có thể nắm lấy.
 
 <div class="kinh"><div class="kinh-head">Thủ trước tối thượng - MN106 11</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘कहं पन सो, भन्ते, भिक्खु उपादियमानो उपादियती’’ति? ‘‘नेवसञ्‍ञानासञ्‍ञायतनं, आनन्दा’’ति। ‘‘उपादानसेट्ठं किर सो, भन्ते, भिक्खु उपादियमानो उपादियती’’ति? ‘‘उपादानसेट्ठञ्हि सो, आनन्द, भिक्खु उपादियमानो उपादियति। उपादानसेट्ठञ्हेतं, आनन्द, यदिदं – नेवसञ्‍ञानासञ्‍ञायतनं’’।</p>
@@ -198,7 +198,7 @@ Ngược lại, cùng tâm xả ấy, nếu vị Tỷ-kheo **không** hoan hỷ,
 
 ## Thánh giải thoát: tâm giải thoát do không chấp thủ
 
-Ānanda tán thán: thật vi diệu, Thế Tôn đã dạy cách "nương tựa cái này cái kia" (từng tầng thiền chứng) mà vượt qua dòng nước mạnh — tức bộc lưu (*ogha*). Rồi ngài hỏi tiếp: vậy thế nào là **Thánh giải thoát**?
+Tôn giả Ānanda tán thán: thật vi diệu, Thế Tôn đã dạy cách "nương tựa cái này cái kia" (từng tầng thiền chứng) mà vượt qua dòng nước mạnh — tức bộc lưu (*ogha*). Rồi ngài hỏi tiếp: vậy thế nào là **Thánh giải thoát**?
 
 <div class="kinh"><div class="kinh-head">Nương tựa mà vượt bộc lưu - MN106 13</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘अच्छरियं, भन्ते, अब्भुतं, भन्ते! निस्साय निस्साय किर नो, भन्ते, भगवता ओघस्स नित्थरणा अक्खाता। कतमो पन, भन्ते, अरियो विमोक्खो’’ति?</p>
@@ -254,7 +254,7 @@ Theo dữ liệu đối chiếu của SuttaCentral, MN106 có một bản Hán t
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Ānanda](/tra-cuu/ananda/) (vị thị giả nêu câu hỏi về tâm xả).
+- **Nhân vật:** [Tôn giả Ānanda](/tra-cuu/ananda/) (vị thị giả nêu câu hỏi về tâm xả).
 - **Địa danh:** [Kuru](/tra-cuu/kuru/) · [Kammāsadhamma](/tra-cuu/kammasadhamma/) (thị trấn nơi thuyết kinh).
 - **Thuật ngữ:** [Bất động (āneñja)](/tra-cuu/bat-dong/) · [Vô sở hữu xứ](/tra-cuu/vo-so-huu-xu/) · [Phi tưởng phi phi tưởng xứ](/tra-cuu/phi-tuong-phi-phi-tuong-xu/) · [tự thân (sakkāya)](/tra-cuu/tu-than/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Thiền (jhāna)](/tra-cuu/thien-jhana/) · [Ma vương](/tra-cuu/ma-vuong/).
 

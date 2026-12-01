@@ -184,7 +184,7 @@ Khác với nhiều kinh Trung Bộ, **danh mục SuttaCentral không nêu bản
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Ānanda](/tra-cuu/ananda/) · [Mahākaccāna](/tra-cuu/mahakaccana/)
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Ānanda](/tra-cuu/ananda/) · [Mahākaccāna](/tra-cuu/mahakaccana/)
 - **Địa danh:** [Sāvatthī (Xá-vệ)](/tra-cuu/savatthi/) · [Kỳ-đà-lâm (Jetavana)](/tra-cuu/ky-vien/)
 - **Thuật ngữ:** [Năm uẩn (pañcakkhandha)](/tra-cuu/ngu-uan/) · [Thân kiến (sakkāyadiṭṭhi)](/tra-cuu/than-kien/) · [Vô văn phàm phu (puthujjana)](/tra-cuu/puthujjana/) · [Bậc Chân nhân (sappurisa)](/tra-cuu/chan-nhan-sappurisa/) · [Vô thường](/tra-cuu/vo-thuong/) · [Niết-bàn](/tra-cuu/niet-ban/)
 - **Dịch giả:** [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/)

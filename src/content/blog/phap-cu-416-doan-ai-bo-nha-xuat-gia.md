@@ -44,7 +44,7 @@ Cả hai chuyện đều kết thúc giống nhau. Các Tỳ-kheo hỏi Jaṭila
 <p class="kinh-note"><strong>Phiên âm Hán-Việt:</strong> <em>Dĩ đoạn ân ái, ly gia vô dục, ái hữu dĩ tận, thị vị Phạm chí.</em><br/>
 <strong>Nghĩa từ:</strong> 已斷 <em>dĩ đoạn</em> = đã dứt · 恩愛 <em>ân ái</em> = luyến ái · 離家 <em>ly gia</em> = rời nhà · 無欲 <em>vô dục</em> = không còn dục · 愛有 <em>ái hữu</em> = ái và hữu (ái dẫn đến tái sinh) · 已盡 <em>dĩ tận</em> = đã hết · 是謂梵志 <em>thị vị Phạm chí</em> = ấy gọi là Phạm chí</p>
 
-<p class="kinh-note">Bản Minh Châu trên SuttaCentral ghi kệ này lặp lại cho chuyện Trưởng lão Jotika với chú "(dị bản)".</p>
+<p class="kinh-note">Bản HT. Thích Minh Châu trên SuttaCentral ghi kệ này lặp lại cho chuyện Trưởng lão Jotika với chú "(dị bản)".</p>
 
 ## Ý nghĩa
 

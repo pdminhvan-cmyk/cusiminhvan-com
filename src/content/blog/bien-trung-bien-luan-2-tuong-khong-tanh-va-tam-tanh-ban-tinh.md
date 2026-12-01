@@ -13,7 +13,7 @@ faq:
   - { q: "Luận định nghĩa tướng của tánh không thế nào?", a: "Tánh không là sự không có hai thủ (sở thủ, năng thủ) và là sự có của cái không ấy; vì vậy luận nói tướng không không phải có, không phải không, cũng không phải khác hay một với hư vọng phân biệt." }
   - { q: "Năm tên gọi khác của tánh không là gì?", a: "Chân như, thật tế, vô tướng, thắng nghĩa và pháp giới. Luận giải thích theo thứ tự: vì không biến đổi, không điên đảo, các tướng diệt, là cảnh của thánh trí, và là nhân của các thánh pháp." }
   - { q: "Tâm tánh vốn tịnh được nói ở đâu trong luận?", a: "Ở cuối phẩm Biện tướng (T1600, p.466b16-b19): tánh không không phải nhiễm cũng không phải không nhiễm, vì tâm tánh vốn tịnh mà bị khách trần làm nhiễm." }
-source: "CBETA, T31, no. 1600 (Thế Thân tạo, Huyền Trang dịch) - bản dịch của site; tụng Phạn GRETIL"
+source: "CBETA, T31, no. 1600 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) - bản dịch của site; tụng Phạn GRETIL"
 draft: false
 ---
 

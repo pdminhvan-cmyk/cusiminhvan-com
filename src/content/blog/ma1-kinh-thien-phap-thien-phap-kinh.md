@@ -14,7 +14,7 @@ faq:
   - { q: "MA1 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA1 tương đương AN7.68 (Dhammaññū Sutta) trong Tăng Chi Bộ, cùng EA39.1 và hai bản Hán T1536, T27. Không có kinh Trung Bộ tương đương." }
   - { q: "Ví dụ sữa thành tô tinh trong kinh có nghĩa gì?", a: "Từ sữa thành lạc, sinh tô, thục tô rồi tô tinh là thứ quý nhất. Cũng vậy, trong các hạng người được phân biệt, người vừa làm lợi mình vừa làm lợi người, thương xót thế gian, là bậc nhất." }
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ đăng trên SuttaCentral (ma1/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 1, trang 421a-422a. Bài chỉ trích từng đoạn, có ghi trang." }
-source: "CBETA T26 (Trung A-hàm), quyển 1, tr. 421a12-422a17 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.68 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 1, tr. 421a12-422a17 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.68 (SuttaCentral)"
 draft: false
 ---
 
@@ -28,7 +28,7 @@ Phẩm kế tiếp, phẩm Nghiệp tương ứng: [MA11 - Kinh Diêm Dụ](/blo
 
 Trung A-hàm (T26) do Cù-đàm Tăng-già-đề-bà (Saṅghadeva) dịch đời Đông Tấn, năm 397-398. Phẩm đầu tiên là phẩm **Bảy pháp**, gồm mười kinh mà mỗi kinh đều xoay quanh con số bảy: bảy pháp của Tỳ-kheo (MA1), bảy giai đoạn của cây Trú độ (MA2), bảy điều kiện của thành biên ải (MA3), bảy hạng người trong nước (MA4) và tiếp theo đến [MA9 - Kinh Thất Xa](/blog/ma9-kinh-that-xa-that-xa-kinh/) (bảy cỗ xe trạm). Cuối kinh, bản Hán ghi <span class="han">善法經第一竟</span> <span class="hanviet-inline">(thiện pháp kinh đệ nhất cánh)</span>, kèm số chữ là một nghìn bốn trăm hai mươi ba chữ.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn để đọc, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn để đọc, không chép toàn văn.
 
 <div class="kinh"><div class="kinh-head">Mở đầu và đề mục bảy pháp - MA 1 ¶1-2</div><div class="kinh-body">
 <p class="han">我聞如是：</p>
@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">Một thời Thế Tôn trú tại tại nước Xá-vệ, ở trong rừng Thắng Lâm vườn Cấp Cô Độc.</p>
 <p class="viet">Bấy giờ Thế Tôn bảo các Tỳ-kheo rằng:</p>
 <p class="viet">“Tỳ-kheo nào thành tựu bảy pháp tất được hoan hỷ an lạc trong pháp Hiền Thánh, thẳng tiến đến lậu tận. Bảy pháp đó là gì? Đó là biết pháp, biết nghĩa, biết thời, biết tiết độ, biết mình, biết chúng hội và biết sự hơn kém của người.</p>
-<span class="kinh-cite">MA 1 - T26 0421a13–a17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma1/vi/tue_sy" target="_blank" rel="noopener">ma1/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 1 - T26 0421a13–a17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma1/vi/tue_sy" target="_blank" rel="noopener">ma1/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ## Khuôn chung của bảy pháp
@@ -61,7 +61,7 @@ Biết pháp là biết các thể loại giáo pháp. Bản Hán kê mười ha
 <p class="han">「云何比丘為知法耶？謂比丘知正經、歌詠、記說、偈咃、因緣、撰錄、本起、此說、生處、廣解、未曾有法及說是義，是謂比丘為知法也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà Tỳ-kheo vi (vy, vị) tri pháp da? Vị Tỳ-kheo tri chính kinh, ca vịnh, ký thuyết (duyệt, thuế), kệ-tha, nhân duyên, soạn lục, bản khởi, thử thuyết, sinh xứ (xử), quảng giải (giới, giái), vị tằng hữu pháp cập thuyết thị nghĩa, thị vị Tỳ-kheo vi tri pháp dã.</p>
 <p class="viet">(1) “Thế nào gọi là Tỳ-kheo biết pháp? Nghĩa là Tỳ-kheo biết chánh kinh, ca vịnh, ký thuyết, kệ-tha, nhân duyên, soạn lục, bản khởi, thử thuyết, sanh xứ, quảng giải, vị tằng hữu và thuyết nghĩa. Ấy là Tỳ-kheo biết pháp.</p>
-<span class="kinh-cite">MA 1 - T26 0421a17–a20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma1/vi/tue_sy" target="_blank" rel="noopener">ma1/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 1 - T26 0421a17–a20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma1/vi/tue_sy" target="_blank" rel="noopener">ma1/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ### 2. Biết nghĩa
@@ -72,7 +72,7 @@ Biết nghĩa là hiểu lời dạy này có nghĩa gì, lời dạy kia có ng
 <p class="han">「云何比丘為知義耶？謂比丘知彼彼說義是彼義、是此義，是謂比丘為知義也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà Tỳ-kheo vi (vy, vị) tri nghĩa da? Vị Tỳ-kheo tri bỉ bỉ thuyết (duyệt, thuế) nghĩa thị bỉ nghĩa, thị thử nghĩa, thị vị Tỳ-kheo vi tri nghĩa dã.</p>
 <p class="viet">(2) “Thế nào gọi là Tỳ-kheo biết nghĩa? Nghĩa là Tỳ-kheo biết nghĩa của giáo thuyết này hay giáo thuyết kia, biết điều này có nghĩa như thế kia, biết điều kia có nghĩa như thế này. Đó là Tỳ-kheo biết nghĩa.</p>
-<span class="kinh-cite">MA 1 - T26 0421a25–a27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma1/vi/tue_sy" target="_blank" rel="noopener">ma1/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 1 - T26 0421a25–a27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma1/vi/tue_sy" target="_blank" rel="noopener">ma1/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ### 3. Biết thời
@@ -83,7 +83,7 @@ Biết thời ở đây là biết lúc nào nên tu **hạ tướng**, lúc nà
 <p class="han">「云何比丘為知時耶？謂比丘知是時修下相，是時修高相，是時修捨相，是謂比丘為知時也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà Tỳ-kheo vi (vy, vị) tri thời da? Vị Tỳ-kheo tri thị thời tu hạ tướng (tương), thị thời tu cao tướng, thị thời tu xả tướng, thị vị Tỳ-kheo vi tri thời dã.</p>
 <p class="viet">(3) “Thế nào gọi là Tỳ-kheo biết thời? Đó là Tỳ-kheo biết thời nào nên tu phương pháp thấp, thời nào nên tu phương pháp cao, thời nào nên tu phương pháp xả. Ấy là Tỳ-kheo biết thời.</p>
-<span class="kinh-cite">MA 1 - T26 0421b02–b04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma1/vi/tue_sy" target="_blank" rel="noopener">ma1/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 1 - T26 0421b02–b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma1/vi/tue_sy" target="_blank" rel="noopener">ma1/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ### 4. Biết tiết độ
@@ -94,7 +94,7 @@ Biết tiết độ là biết chừng mực trong ăn uống, đi đứng, ng�
 <p class="han">「云何比丘為知節耶？謂比丘知節，若飲若食、若去若住、若坐若臥、若語若默、若大小便，捐除睡眠，修行正智，是謂比丘為知節也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà Tỳ-kheo vi (vy, vị) tri tiết da? Vị Tỳ-kheo tri tiết, nhược ẩm nhược thực (tự), nhược khứ nhược trụ, nhược tọa nhược ngọa, nhược ngữ nhược mặc, nhược đại tiểu tiện, quyên trừ thụy miên, tu hành (hạnh, hàng, hạng) chính trí, thị vị Tỳ-kheo vi tri tiết dã.</p>
 <p class="viet">(4) “Thế nào là Tỳ-kheo biết tiết độ? Đó là Tỳ-kheo biết tiết độ trong việc ăn, uống, đi, đứng, ngồi, nằm, nói năng, im lặng, giảm bớt ngủ nghỉ, tu tập chánh trí. Ấy là Tỳ-kheo biết tiết độ.</p>
-<span class="kinh-cite">MA 1 - T26 0421b08–b11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma1/vi/tue_sy" target="_blank" rel="noopener">ma1/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 1 - T26 0421b08–b11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma1/vi/tue_sy" target="_blank" rel="noopener">ma1/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ### 5. Biết mình
@@ -105,7 +105,7 @@ Biết mình là tự biết mình đang có bao nhiêu tín, giới, văn, thí
 <p class="han">「云何比丘為知己耶？謂比丘自知我有爾所信、戒、聞、施、慧、辯、阿含及所得，是謂比丘為知己也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà Tỳ-kheo vi (vy, vị) tri kỷ da? Vị Tỳ-kheo tự tri ngã hữu nhĩ sở tín, giới, văn, thí (thi, dị, thỉ), tuệ, biện, a-hàm cập sở đắc, thị vị Tỳ-kheo vi tri kỷ dã.</p>
 <p class="viet">(5) “Thế nào là Tỳ-kheo biết mình? Tỳ-kheo tự biết mình có mức độ ấy tín, giới, thí, tuệ, biện, A-hàm và sở đắc. Tỳ-kheo như vậy là biết mình.</p>
-<span class="kinh-cite">MA 1 - T26 0421b17–b19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma1/vi/tue_sy" target="_blank" rel="noopener">ma1/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 1 - T26 0421b17–b19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma1/vi/tue_sy" target="_blank" rel="noopener">ma1/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ### 6. Biết chúng hội
@@ -116,7 +116,7 @@ Biết chúng hội là biết mình đang ở giữa hội chúng nào (Sát-l�
 <p class="han">「云何比丘為知眾耶？謂比丘知此剎利眾、此梵志眾、此居士眾、此沙門眾，我於彼眾應如是去、如是住、如是坐、如是語、如是默，是謂比丘為知眾也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà Tỳ-kheo vi (vy, vị) tri chúng da? Vị Tỳ-kheo tri thử Sát-lợi chúng, thử Phạm-chí chúng, thử cư sĩ chúng, thử Sa-môn chúng, ngã ư bỉ chúng ưng (ứng) như thị khứ, như thị trụ, như thị tọa, như thị ngữ, như thị mặc, thị vị Tỳ-kheo vi tri chúng dã.</p>
 <p class="viet">(6) “Thế nào là Tỳ-kheo biết chúng hội? Tỳ-kheo biết đây là chúng hội Sát-lị, đây là Bà-la-môn, đây là chúng hội Cư sĩ, đây là chúng hội Sa-môn. Ở nơi các chúng hội ấy, ta nên đi như vậy, đứng như vậy, ngồi như vậy, nói như vậy, im lặng như vậy. Ấy là Tỳ-kheo biết chúng hội.</p>
-<span class="kinh-cite">MA 1 - T26 0421b24–b27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma1/vi/tue_sy" target="_blank" rel="noopener">ma1/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 1 - T26 0421b24–b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma1/vi/tue_sy" target="_blank" rel="noopener">ma1/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ### 7. Biết sự hơn kém của người
@@ -127,7 +127,7 @@ Pháp thứ bảy dài nhất. Đức Phật chia người thành từng cặp, 
 <p class="han">「云何比丘知人勝如？謂比丘知有二種人，有信、有不信；若信者勝，不信者為不如也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà Tỳ-kheo tri nhân thắng như? Vị Tỳ-kheo tri hữu nhị chủng (chúng) nhân, hữu tín, hữu bất tín; nhược tín giả thắng, bất tín giả vi (vy, vị) bất như dã.</p>
 <p class="viet">(7) “Thế nào là Tỳ-kheo biết sự hơn kém của người? Đó là Tỳ-kheo biết có hai hạng người: có tín và có bất tín, người có tín là hơn, người bất tín là kém.</p>
-<span class="kinh-cite">MA 1 - T26 0421c05–c07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma1/vi/tue_sy" target="_blank" rel="noopener">ma1/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 1 - T26 0421c05–c07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma1/vi/tue_sy" target="_blank" rel="noopener">ma1/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 Các bậc tiếp theo, tóm theo bản Việt:
@@ -151,7 +151,7 @@ Các bậc tiếp theo, tóm theo bản Việt:
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược tự nhiêu ích, diệc nhiêu ích tha, nhiêu ích đa nhân, mẫn thương thế gian, vị (vi, vy) thiên, vị nhân cầu nghĩa cập nhiêu ích, cầu an ổn khoái lạc (nhạc, nhạo) giả, thử nhân ư bỉ nhân trung (trúng) vi cực đệ nhất, vi đại, vi thượng, vi tối, vi thắng, vi tôn, vi diệu. Thí như nhân ngưu hữu nhũ, nhân nhũ hữu lạc, nhân lạc hữu sinh tô, nhân sinh tô hữu thục tô, nhân thục tô hữu tô tinh, tô tinh giả, ư bỉ trung vi cực đệ nhất, vi đại, vi thượng, vi tối, vi thắng, vi tôn, vi diệu, như thị nhược nhân tự nhiêu ích, diệc nhiêu ích tha, nhiêu ích đa nhân, mẫn thương thế gian, vị thiên, vị nhân cầu nghĩa cập nhiêu ích, cầu an ổn khoái lạc. Thử nhị nhân như thượng sở thuyết (duyệt, thuế), như thượng phân (phận) biệt, như thượng thí (thi, dị, thỉ) thiết, thử vi đệ nhất, vi đại, vi thượng, vi tối, vi thắng, vi tôn, vi diệu, thị vị Tỳ-kheo tri nhân thắng như. ”</p>
 <p class="viet">Nếu người nào tự làm lợi ích, cũng làm lợi ích cho người, làm lợi ích cho mọi người, xót thương thế gian, cầu nghĩa lợi và lợi, an ổn và khoái lạc cho trời người, người ấy là bậc nhất, là lớn, là trên, là tối cao, là hơn hết, là tôn quí, là tuyệt diệu giữa mọi người khác.</p>
 <p class="viet">Ví như từ bò có sữa, từ sữa có lạc, từ lạc có sinh tô, từ sinh tô có thục tô, từ thục tô có tô tinh. Tô tinh là thứ bậc nhất, là lớn, là trên, là tối cao, là hơn hết, là tôn quí, là tuyệt diệu đối với những loại kia. Cũng vậy, nếu người nào tự làm lợi ích cho mọi người, xót thương thế gian, cầu nghĩa lợi và lợi, an ổn khoái lạc cho trời người, trong hai hạng người như trên đã nói, đã phân biệt, đã thi thiết, người ấy là bậc nhất, là lớn, là trên, là tối cao, là hơn hết, là tôn quí, là tuyệt diệu. Ấy là Tỳ-kheo biết sự hơn kém của người.</p>
-<span class="kinh-cite">MA 1 - T26 0422a04–a15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma1/vi/tue_sy" target="_blank" rel="noopener">ma1/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 1 - T26 0422a04–a15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma1/vi/tue_sy" target="_blank" rel="noopener">ma1/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ## Kết kinh
@@ -160,7 +160,7 @@ Các bậc tiếp theo, tóm theo bản Việt:
 <p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>
 <p class="viet">Phật thuyết như vậy. Các vị Tỳ-kheo sau khi nghe những điều Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 1 - T26 0422a15–a16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma1/vi/tue_sy" target="_blank" rel="noopener">ma1/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 1 - T26 0422a15–a16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma1/vi/tue_sy" target="_blank" rel="noopener">ma1/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ## Giải thích
@@ -195,7 +195,7 @@ Các bậc tiếp theo, tóm theo bản Việt:
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Địa danh:** [Xá-vệ](/tra-cuu/savatthi/) · [Rừng Thắng Lâm / Kỳ Viên](/tra-cuu/ky-vien/)
 - **Thuật ngữ:** [Tín](/tra-cuu/tin-saddha/) · [Đa văn](/tra-cuu/da-van/) · [Lậu hoặc](/tra-cuu/lau-hoac/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-2=Mở đầu và đề mục, ¶3-5=Biết pháp, ¶6-8=Biết nghĩa, ¶9-11=Biết thời, ¶12-14=Biết tiết độ, ¶15-17=Biết mình, ¶18-20=Biết chúng hội, ¶21-30=Biết hơn kém (bậc 1 trích, bậc 2-9 bảng), ¶31-32=Ví dụ tô tinh, ¶33=Kết kinh -->
@@ -205,7 +205,7 @@ Các bậc tiếp theo, tóm theo bản Việt:
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 1, kinh số 1, tr. 421a12-422a17: [CBETA T0026_001](https://cbetaonline.dila.edu.tw/zh/T0026_001)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma1/vi/tue_sy](https://suttacentral.net/ma1/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma1/vi/tue_sy](https://suttacentral.net/ma1/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma1](https://suttacentral.net/ma1)
 - Pāḷi tương đương: AN7.68, [suttacentral.net/an7.68](https://suttacentral.net/an7.68)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

@@ -13,7 +13,7 @@ source: "SuttaCentral — MN 144 (Channovāda Sutta), Pāḷi Mahāsaṅgīti + 
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Tại [Rājagaha (Vương Xá)](/tra-cuu/rajagaha/), ba tôn giả [Sāriputta](/tra-cuu/sariputta/), [Mahācunda](/tra-cuu/mahacunda/) và Channa cùng trú trên núi Linh Thứu; Channa lâm trọng bệnh, đau đớn cùng cực, tuyên bố sẽ "đem dao" tự kết liễu vì không còn muốn sống. Sāriputta can ngăn, hứa lo thức ăn, thuốc men, người chăm sóc; Channa đáp mình không thiếu gì, chỉ không chịu nổi cơn đau, và khẳng định "đem dao không phạm tội". Trước khi từ biệt, Sāriputta trắc nghiệm tuệ giác của Channa qua [sáu xứ](/tra-cuu/sau-xuc-xu/): có xem mắt–tai–mũi–lưỡi–thân–ý là "tự ngã" không? Channa đáp "không phải tự ngã", vì đã **thấy sự diệt** (*nirodha*); Mahācunda nhắc lại lời Thế Tôn rằng ai chấp trước thì dao động, ai không chấp trước thì tịch tịnh, đi đến [đoạn tận khổ](/tra-cuu/niet-ban/). Hai vị ra đi, Channa mệnh chung. Khi Sāriputta hỏi về sanh thú, Đức Phật dạy: chỉ người "quăng thân này, chấp thủ thân khác" mới là có phạm tội — Channa không như vậy, nên "mệnh chung không phạm tội".
+> **Tóm tắt nhanh:** Tại [Rājagaha (Vương Xá)](/tra-cuu/rajagaha/), ba tôn giả [Sāriputta](/tra-cuu/sariputta/), [Mahācunda](/tra-cuu/mahacunda/) và Channa cùng trú trên núi Linh Thứu; Channa lâm trọng bệnh, đau đớn cùng cực, tuyên bố sẽ "đem dao" tự kết liễu vì không còn muốn sống. Tôn giả Sāriputta can ngăn, hứa lo thức ăn, thuốc men, người chăm sóc; Channa đáp mình không thiếu gì, chỉ không chịu nổi cơn đau, và khẳng định "đem dao không phạm tội". Trước khi từ biệt, Tôn giả Sāriputta trắc nghiệm tuệ giác của Channa qua [sáu xứ](/tra-cuu/sau-xuc-xu/): có xem mắt–tai–mũi–lưỡi–thân–ý là "tự ngã" không? Channa đáp "không phải tự ngã", vì đã **thấy sự diệt** (*nirodha*); Mahācunda nhắc lại lời Thế Tôn rằng ai chấp trước thì dao động, ai không chấp trước thì tịch tịnh, đi đến [đoạn tận khổ](/tra-cuu/niet-ban/). Hai vị ra đi, Channa mệnh chung. Khi Sāriputta hỏi về sanh thú, Đức Phật dạy: chỉ người "quăng thân này, chấp thủ thân khác" mới là có phạm tội — Channa không như vậy, nên "mệnh chung không phạm tội".
 
 > 🔗 **Song tạng:** Bản Hán tương đương — [SA1266 - Kinh Xiển-đà (Tạp A-hàm 1266)](/blog/sa1266-kinh-xien-da/). Khác lớn nhất: bản Hán trắc nghiệm sáu xứ bằng công thức "là ngã / khác ngã / ở trong nhau", vị giáo giới là Ma-ha Câu-hi-la (không phải Mahācunda), và Đức Phật kết bằng "không có lỗi lớn" cùng lời thọ ký đệ nhất thay cho thuật ngữ "không phạm tội" (*anupavajja*).
 
@@ -34,7 +34,7 @@ Kinh mở đầu tại [Rājagaha (Vương Xá)](/tra-cuu/rajagaha/), trong [Ve�
 
 ## Sāriputta và Mahācunda đến thăm bệnh
 
-Buổi chiều, Sāriputta xuất khỏi thiền tịnh, đến rủ Mahācunda cùng đi thăm người bệnh — việc chăm sóc tỳ-kheo bệnh vốn là phận sự **được Đức Phật tán dương** (theo Chú giải). Hai vị đến nơi, chào hỏi thân hữu, ngồi xuống một bên.
+Buổi chiều, Tôn giả Sāriputta xuất khỏi thiền tịnh, đến rủ Mahācunda cùng đi thăm người bệnh — việc chăm sóc tỳ-kheo bệnh vốn là phận sự **được Đức Phật tán dương** (theo Chú giải). Hai vị đến nơi, chào hỏi thân hữu, ngồi xuống một bên.
 
 <div class="kinh"><div class="kinh-head">Rủ đi thăm bệnh - MN144 3</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">तेन खो पन समयेन आयस्मा छन्‍नो आबाधिको होति दुक्खितो बाळ्हगिलानो। अथ खो आयस्मा सारिपुत्तो सायन्हसमयं पटिसल्‍लाना वुट्ठितो येनायस्मा महाचुन्दो तेनुपसङ्कमि; उपसङ्कमित्वा आयस्मन्तं महाचुन्दं एतदवोच – ‘‘आयामावुसो चुन्द, येनायस्मा छन्‍नो तेनुपसङ्कमिस्साम गिलानपुच्छका’’ति। ‘‘एवमावुसो’’ति खो आयस्मा महाचुन्दो आयस्मतो सारिपुत्तस्स पच्‍चस्सोसि।</p>
@@ -44,7 +44,7 @@ Buổi chiều, Sāriputta xuất khỏi thiền tịnh, đến rủ Mahācunda 
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn144/pli/ms" target="_blank" rel="noopener">mn144:3.1–3.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn144/vi/minh_chau" target="_blank" rel="noopener">mn144/vi/minh_chau</a>)</span>
 </div></div>
 
-Sāriputta mở lời bằng câu hỏi thăm quen thuộc trong kinh tạng: mong khổ thọ **giảm chứ không tăng**, và sự giảm được thấy rõ.
+Tôn giả Sāriputta mở lời bằng câu hỏi thăm quen thuộc trong kinh tạng: mong khổ thọ **giảm chứ không tăng**, và sự giảm được thấy rõ.
 
 <div class="kinh"><div class="kinh-head">Hỏi thăm bệnh - MN144 4</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">अथ खो आयस्मा च सारिपुत्तो आयस्मा च महाचुन्दो येनायस्मा छन्‍नो तेनुपसङ्कमिंसु; उपसङ्कमित्वा आयस्मता छन्‍नेन सद्धिं सम्मोदिंसु। सम्मोदनीयं कथं सारणीयं वीतिसारेत्वा एकमन्तं निसीदिंसु। एकमन्तं निसिन्‍नो खो आयस्मा सारिपुत्तो आयस्मन्तं छन्‍नं एतदवोच – ‘‘कच्‍चि ते, आवुसो छन्‍न, खमनीयं, कच्‍चि यापनीयं? कच्‍चि ते दुक्खा वेदना पटिक्‍कमन्ति, नो अभिक्‍कमन्ति; पटिक्‍कमोसानं पञ्‍ञायति, नो अभिक्‍कमो’’ति?</p>
@@ -74,7 +74,7 @@ Rồi ngài kết: "tôi sẽ đem dao, không còn muốn sống". *(Lưu ý: b
 
 ## Sāriputta can ngăn
 
-Sāriputta hai lần nài Channa đừng đem dao, hãy sống tiếp, và hứa đích thân lo cho ba điều, nếu Channa còn thiếu: **(1)** món ăn tốt lành, **(2)** dược phẩm tốt lành, **(3)** người thị giả thích đáng.
+Tôn giả Sāriputta hai lần nài Channa đừng đem dao, hãy sống tiếp, và hứa đích thân lo cho ba điều, nếu Channa còn thiếu: **(1)** món ăn tốt lành, **(2)** dược phẩm tốt lành, **(3)** người thị giả thích đáng.
 
 <div class="kinh"><div class="kinh-head">Sāriputta can ngăn - MN144 6</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘मायस्मा छन्‍नो सत्थं आहरेसि। यापेतायस्मा छन्‍नो। यापेन्तं मयं आयस्मन्तं छन्‍नं इच्छाम। सचे आयस्मतो छन्‍नस्स नत्थि सप्पायानि भोजनानि, अहं आयस्मतो छन्‍नस्स सप्पायानि भोजनानि परियेसिस्सामि। सचे आयस्मतो छन्‍नस्स नत्थि सप्पायानि भेसज्‍जानि, अहं आयस्मतो छन्‍नस्स सप्पायानि भेसज्‍जानि परियेसिस्सामि। सचे आयस्मतो छन्‍नस्स नत्थि पतिरूपा उपट्ठाका, अहं आयस्मन्तं छन्‍नं उपट्ठहिस्सामि। मायस्मा छन्‍नो सत्थं आहरेसि। यापेतायस्मा छन्‍नो। यापेन्तं मयं आयस्मन्तं छन्‍नं इच्छामा’’ति।</p>
@@ -86,7 +86,7 @@ Sāriputta hai lần nài Channa đừng đem dao, hãy sống tiếp, và hứa
 
 ## "Đem dao không phạm tội": Channa từ chối
 
-Channa đáp: không phải ngài thiếu ăn, thiếu thuốc hay thiếu người chăm — mà đã lâu ngài hầu bậc Đạo Sư "làm cho được đẹp lòng, không phải không được đẹp lòng", và đó là điều thích đáng cho một người đệ tử. Ngài xin Sāriputta ghi nhận: **"Tỷ-kheo Channa đem dao không phạm tội."** Đây là lời tuyên bố mấu chốt mà cuối kinh Đức Phật sẽ soi sáng lại.
+Channa đáp: không phải ngài thiếu ăn, thiếu thuốc hay thiếu người chăm — mà đã lâu ngài hầu bậc Đạo Sư "làm cho được đẹp lòng, không phải không được đẹp lòng", và đó là điều thích đáng cho một người đệ tử. Ngài xin Tôn giả Sāriputta ghi nhận: **"Tỷ-kheo Channa đem dao không phạm tội."** Đây là lời tuyên bố mấu chốt mà cuối kinh Đức Phật sẽ soi sáng lại.
 
 <div class="kinh"><div class="kinh-head">Đem dao không phạm tội - MN144 7</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘नपि मे, आवुसो सारिपुत्त, नत्थि सप्पायानि भोजनानि; नपि मे नत्थि सप्पायानि भेसज्‍जानि; नपि मे नत्थि पतिरूपा उपट्ठाका; अपि चावुसो सारिपुत्त, परिचिण्णो मे सत्था दीघरत्तं मनापेनेव नो अमनापेन। एतञ्हि, आवुसो सारिपुत्त, सावकस्स पतिरूपं यं सत्थारं परिचरेय्य मनापेनेव नो अमनापेन। ‘अनुपवज्‍जं छन्‍नो भिक्खु सत्थं आहरिस्सती’ति एवमेतं, आवुसो सारिपुत्त, धारेही’’ति।</p>
@@ -97,7 +97,7 @@ Channa đáp: không phải ngài thiếu ăn, thiếu thuốc hay thiếu ngư�
 
 ## Sāriputta xin hỏi một điểm
 
-Trước khi lui, Sāriputta xin phép hỏi Channa "một vấn đề đặc biệt". Channa nhận lời.
+Trước khi lui, Tôn giả Sāriputta xin phép hỏi Channa "một vấn đề đặc biệt". Channa nhận lời.
 
 <div class="kinh"><div class="kinh-head">Xin hỏi một điểm - MN144 8</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘पुच्छेय्याम मयं आयस्मन्तं छन्‍नं कञ्‍चिदेव देसं, सचे आयस्मा छन्‍नो ओकासं करोति पञ्हस्स वेय्याकरणाया’’ति। ‘‘पुच्छावुसो सारिपुत्त, सुत्वा वेदिस्सामी’’ति।</p>
@@ -109,7 +109,7 @@ Trước khi lui, Sāriputta xin phép hỏi Channa "một vấn đề đặc bi
 
 ## Khuôn chung của sáu xứ
 
-Câu hỏi của Sāriputta không phải chuyện bệnh tình, mà là một **cuộc trắc nghiệm tuệ giác**. Ngài đi qua [sáu xứ](/tra-cuu/sau-xuc-xu/) theo **cùng một công thức**, hỏi về từng xứ gồm **ba phần**: căn (giác quan) — thức tương ứng — và *các pháp do thức ấy nhận biết*. Sáu xứ, lần lượt:
+Câu hỏi của Tôn giả Sāriputta không phải chuyện bệnh tình, mà là một **cuộc trắc nghiệm tuệ giác**. Ngài đi qua [sáu xứ](/tra-cuu/sau-xuc-xu/) theo **cùng một công thức**, hỏi về từng xứ gồm **ba phần**: căn (giác quan) — thức tương ứng — và *các pháp do thức ấy nhận biết*. Sáu xứ, lần lượt:
 
 1. **Mắt** (*cakkhu*) — nhãn thức — các pháp do nhãn thức nhận biết
 2. **Tai** (*sota*) — nhĩ thức — các pháp do nhĩ thức nhận biết
@@ -118,7 +118,7 @@ Câu hỏi của Sāriputta không phải chuyện bệnh tình, mà là một *
 5. **Thân** (<span class="deva" lang="pi-Deva">काय</span> *kāya*) — thân thức — các pháp do thân thức nhận biết
 6. **Ý** (*mano*) — ý thức — các pháp do ý thức nhận biết
 
-Nguyên bản chỉ trích đủ **xứ thứ nhất (mắt)** và **xứ thứ sáu (ý)**, bốn xứ giữa rút gọn bằng "…pe…" (nghĩa là "lặp y như trên"). Lần hỏi thứ nhất, Sāriputta hỏi Channa có xem sáu xứ là *"cái này là của tôi, là tôi, là tự ngã của tôi"* không; Channa đáp ngược lại: *"không phải của tôi, không phải là tôi, không phải tự ngã"* — tức công thức [vô ngã](/tra-cuu/vo-nga/) quen thuộc.
+Nguyên bản chỉ trích đủ **xứ thứ nhất (mắt)** và **xứ thứ sáu (ý)**, bốn xứ giữa rút gọn bằng "…pe…" (nghĩa là "lặp y như trên"). Lần hỏi thứ nhất, Tôn giả Sāriputta hỏi Channa có xem sáu xứ là *"cái này là của tôi, là tôi, là tự ngã của tôi"* không; Channa đáp ngược lại: *"không phải của tôi, không phải là tôi, không phải tự ngã"* — tức công thức [vô ngã](/tra-cuu/vo-nga/) quen thuộc.
 
 <div class="kinh"><div class="kinh-head">Khuôn sáu xứ - MN144 9</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘चक्खुं, आवुसो छन्‍न, चक्खुविञ्‍ञाणं चक्खुविञ्‍ञाणविञ्‍ञातब्बे धम्मे ‘एतं मम, एसोहमस्मि, एसो मे अत्ता’ति समनुपस्ससि? सोतं, आवुसो छन्‍न, सोतविञ्‍ञाणं…पे॰… घानं, आवुसो छन्‍न, घानविञ्‍ञाणं… जिव्हं, आवुसो छन्‍न, जिव्हाविञ्‍ञाणं … कायं, आवुसो छन्‍न, कायविञ्‍ञाणं… मनं, आवुसो छन्‍न, मनोविञ्‍ञाणं मनोविञ्‍ञाणविञ्‍ञातब्बे धम्मे ‘एतं मम, एसोहमस्मि, एसो मे अत्ता’ति समनुपस्ससी’’ति? ‘‘चक्खुं, आवुसो सारिपुत्त, चक्खुविञ्‍ञाणं चक्खुविञ्‍ञाणविञ्‍ञातब्बे धम्मे ‘नेतं मम, नेसोहमस्मि, न मेसो अत्ता’ति समनुपस्सामि। सोतं, आवुसो सारिपुत्त…पे॰… घानं, आवुसो सारिपुत्त… जिव्हं, आवुसो सारिपुत्त… कायं, आवुसो सारिपुत्त… मनं, आवुसो सारिपुत्त, मनोविञ्‍ञाणं मनोविञ्‍ञाणविञ्‍ञातब्बे धम्मे ‘नेतं मम, नेसोहमस्मि, न मेसो अत्ता’ति समनुपस्सामी’’ति।</p>
@@ -143,7 +143,7 @@ Nguyên bản chỉ trích đủ **xứ thứ nhất (mắt)** và **xứ thứ 
 
 ## Vì sao thấy vô ngã: "do thấy sự diệt"
 
-Sāriputta hỏi tiếp — cũng qua sáu xứ — rằng Channa đã **thấy gì, chứng tri gì** mà dám xem sáu xứ là không phải tự ngã. Channa trả lời bằng một chữ then chốt: vì đã **thấy sự diệt** (*nirodha*), chứng tri sự diệt nơi sáu xứ. Không phải một niềm tin suông, mà là cái thấy trực tiếp sự sinh diệt của chính căn–thức–pháp.
+Tôn giả Sāriputta hỏi tiếp — cũng qua sáu xứ — rằng Channa đã **thấy gì, chứng tri gì** mà dám xem sáu xứ là không phải tự ngã. Channa trả lời bằng một chữ then chốt: vì đã **thấy sự diệt** (*nirodha*), chứng tri sự diệt nơi sáu xứ. Không phải một niềm tin suông, mà là cái thấy trực tiếp sự sinh diệt của chính căn–thức–pháp.
 
 <div class="kinh"><div class="kinh-head">Do thấy sự diệt - MN144 10</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘चक्खुस्मिं, आवुसो छन्‍न, चक्खुविञ्‍ञाणे चक्खुविञ्‍ञाणविञ्‍ञातब्बेसु धम्मेसु किं दिस्वा किं अभिञ्‍ञाय चक्खुं चक्खुविञ्‍ञाणं चक्खुविञ्‍ञाणविञ्‍ञातब्बे धम्मे ‘नेतं मम, नेसोहमस्मि, न मेसो अत्ता’ति समनुपस्ससि? सोतस्मिं, आवुसो छन्‍न, सोतविञ्‍ञाणे … घानस्मिं, आवुसो छन्‍न, घानविञ्‍ञाणे… जिव्हाय, आवुसो छन्‍न, जिव्हाविञ्‍ञाणे… कायस्मिं, आवुसो छन्‍न, कायविञ्‍ञाणे… मनस्मिं, आवुसो छन्‍न, मनोविञ्‍ञाणे मनोविञ्‍ञाणविञ्‍ञातब्बेसु धम्मेसु किं दिस्वा किं अभिञ्‍ञाय मनं मनोविञ्‍ञाणं मनोविञ्‍ञाणविञ्‍ञातब्बे धम्मे ‘नेतं मम, नेसोहमस्मि, न मेसो अत्ता’ति समनुपस्ससी’’ति? ‘‘चक्खुस्मिं, आवुसो सारिपुत्त, चक्खुविञ्‍ञाणे चक्खुविञ्‍ञाणविञ्‍ञातब्बेसु धम्मेसु निरोधं दिस्वा निरोधं अभिञ्‍ञाय चक्खुं चक्खुविञ्‍ञाणं चक्खुविञ्‍ञाणविञ्‍ञातब्बे धम्मे ‘नेतं मम, नेसोहमस्मि, न मेसो अत्ता’ति समनुपस्सामि। सोतस्मिं, आवुसो सारिपुत्त, सोतविञ्‍ञाणे… घानस्मिं, आवुसो सारिपुत्त, घानविञ्‍ञाणे… जिव्हाय, आवुसो सारिपुत्त, जिव्हाविञ्‍ञाणे… कायस्मिं, आवुसो सारिपुत्त, कायविञ्‍ञाणे… मनस्मिं, आवुसो सारिपुत्त, मनोविञ्‍ञाणे मनोविञ्‍ञाणविञ्‍ञातब्बेसु धम्मेसु निरोधं दिस्वा निरोधं अभिञ्‍ञा मनं मनोविञ्‍ञाणं मनोविञ्‍ञाणविञ्‍ञातब्बे धम्मे ‘नेतं मम, नेसोहमस्मि, न मेसो अत्ता’ति समनुपस्सामी’’ति।</p>
@@ -187,7 +187,7 @@ Giáo giới xong, hai vị đứng dậy ra đi. Không bao lâu sau, Channa "�
 
 ## Thế Tôn giảng về "không phạm tội"
 
-Sāriputta đến bạch Thế Tôn, hỏi về **sanh thú** và đời sống tương lai của Channa.
+Tôn giả Sāriputta đến bạch Thế Tôn, hỏi về **sanh thú** và đời sống tương lai của Channa.
 
 <div class="kinh"><div class="kinh-head">Sāriputta bạch Phật - MN144 13</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">अथ खो आयस्मा सारिपुत्तो येन भगवा तेनुपसङ्कमि; उपसङ्कमित्वा भगवन्तं अभिवादेत्वा एकमन्तं निसीदि। एकमन्तं निसिन्‍नो खो आयस्मा सारिपुत्तो भगवन्तं एतदवोच – ‘‘आयस्मता, भन्ते, छन्‍नेन सत्थं आहरितं। तस्स का गति, को अभिसम्परायो’’ति?</p>
@@ -197,7 +197,7 @@ Sāriputta đến bạch Thế Tôn, hỏi về **sanh thú** và đời sống 
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn144/pli/ms" target="_blank" rel="noopener">mn144:13.1–13.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn144/vi/minh_chau" target="_blank" rel="noopener">mn144/vi/minh_chau</a>)</span>
 </div></div>
 
-Thế Tôn gợi lại chính lời Channa đã tự tuyên bố "không phạm tội". Sāriputta nêu rằng Channa có những gia đình thân hữu, hộ trì, nên lui tới ở làng Pubbajira của dòng Vajjī — ngụ ý một vị còn ràng buộc thế tục như vậy khó mà "không phạm tội". Nhưng Thế Tôn đặt lại **tiêu chuẩn**: điều quyết định không phải là có quen biết gia đình nào, mà là có **"quăng bỏ thân này và chấp thủ thân khác"** hay không. Ai còn chấp thủ một thân mới (tức còn tái sinh) thì "có phạm tội"; Channa không như vậy, nên **"đem dao mà không phạm tội"**.
+Thế Tôn gợi lại chính lời Channa đã tự tuyên bố "không phạm tội". Tôn giả Sāriputta nêu rằng Channa có những gia đình thân hữu, hộ trì, nên lui tới ở làng Pubbajira của dòng Vajjī — ngụ ý một vị còn ràng buộc thế tục như vậy khó mà "không phạm tội". Nhưng Thế Tôn đặt lại **tiêu chuẩn**: điều quyết định không phải là có quen biết gia đình nào, mà là có **"quăng bỏ thân này và chấp thủ thân khác"** hay không. Ai còn chấp thủ một thân mới (tức còn tái sinh) thì "có phạm tội"; Channa không như vậy, nên **"đem dao mà không phạm tội"**.
 
 <div class="kinh"><div class="kinh-head">Lời Thế Tôn: không phạm tội - MN144 13</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘ननु ते, सारिपुत्त, छन्‍नेन भिक्खुना सम्मुखायेव अनुपवज्‍जता ब्याकता’’ति? ‘‘अत्थि, भन्ते, पुब्बजिरं नाम वज्‍जिगामो। तत्थायस्मतो छन्‍नस्स मित्तकुलानि सुहज्‍जकुलानि उपवज्‍जकुलानी’’ति। ‘‘होन्ति हेते, सारिपुत्त, छन्‍नस्स भिक्खुनो मित्तकुलानि सुहज्‍जकुलानि उपवज्‍जकुलानि। नाहं, सारिपुत्त, एत्तावता ‘सउपवज्‍जो’ति वदामि। यो खो, सारिपुत्त, इमञ्‍च कायं निक्खिपति अञ्‍ञञ्‍च कायं उपादियति तमहं ‘सउपवज्‍जो’ति वदामि। तं छन्‍नस्स भिक्खुनो नत्थि। ‘अनुपवज्‍जो छन्‍नो भिक्खु सत्थं आहरेसी’ति एवमेतं, सारिपुत्त, धारेही’’ति।</p>
