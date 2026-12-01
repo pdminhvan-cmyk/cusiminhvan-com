@@ -8,7 +8,7 @@ import { getCollection } from 'astro:content';
 const allPosts = (await getCollection('blog', ({ data }) => !data.draft))
   .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 // Trang chủ: mỗi subcategory một khối, 4 bài mới nhất; thứ tự ưu tiên rồi theo config; khối rỗng ẩn.
-const PRIORITY = ['kinh-dai-thua', 'kinh-trung-bo', 'trung-a-ham', 'tap-a-ham', 'tuong-ung', 'kinh-phap-cu'];
+const PRIORITY = ['kinh-dai-thua', 'kinh-trung-bo', 'trung-a-ham', 'tap-a-ham', 'kinh-tuong-ung', 'kinh-phap-cu'];
 const rank = (slug: string) => { const i = PRIORITY.indexOf(slug); return i < 0 ? PRIORITY.length + allSubcategories.findIndex((x) => x.slug === slug) : i; };
 const blocks = [...allSubcategories]
   .sort((a, b) => rank(a.slug) - rank(b.slug))

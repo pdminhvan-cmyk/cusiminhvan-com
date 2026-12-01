@@ -4,7 +4,7 @@ seoTitle: "SN12.15 - Kinh Ca-chiên-diên: trung đạo lìa có và không"
 description: "Kinh Ca-chiên-diên SN 12.15: chánh kiến là thấy thế gian tập khởi và đoạn diệt, lìa hai cực đoan có và không, Như Lai thuyết pháp theo trung đạo duyên khởi."
 pubDate: 2026-11-30T15:50:00+07:00
 category: "kinh-dien"
-subcategory: "tap-a-ham"
+subcategory: "kinh-tuong-ung"
 tags: ["tạp a-hàm", "chánh kiến", "trung đạo", "duyên khởi", "trung quán", "vô ngã"]
 work: "Saṃyutta Nikāya (Tương Ưng Bộ) 12.15 - Kaccānagottasutta; tương đương Tạp A-hàm 301 (雜阿含經)"
 heroImage: "/images/posts/sn12-15-hero-v1.webp"

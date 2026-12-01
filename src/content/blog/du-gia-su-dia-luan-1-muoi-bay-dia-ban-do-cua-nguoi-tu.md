@@ -11,7 +11,7 @@ heroImage: "/images/posts/luan-du-gia-01-hero-v1.webp"
 heroAlt: "Du-già sư địa luận bài 1 - con đường quanh co dẫn lên núi trong sương, tranh mực nâu nhạt"
 faq:
   - { q: "Du-già sư địa luận gồm những địa nào?", a: "Luận mở đầu bằng mười bảy địa: năm thức thân tương ưng, ý, có tầm có tứ, không tầm chỉ tứ, không tầm không tứ, tam-ma-hí-đa, phi tam-ma-hí-đa, hữu tâm, vô tâm, văn sở thành, tư sở thành, tu sở thành, Thanh văn, Độc giác, Bồ-tát, hữu dư y và vô dư y." }
-  - { q: "Ai là tác giả Du-già sư địa luận?", a: "Bản Hán của Huyền Trang ghi Di-lặc Bồ-tát thuyết; theo Stanford Encyclopedia of Philosophy (plato.stanford.edu/entries/yogacara), luận theo truyền thống thường được quy cho Vô Trước. Giới học thuật hiện nay phần lớn xem đây là tập hợp nhiều tầng văn bản soạn qua thời gian dài." }
+  - { q: "Ai là tác giả Du-già sư địa luận?", a: "Bản Hán của Huyền Trang ghi Di-lặc Bồ-tát thuyết; theo [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/yogacara/), luận theo truyền thống thường được quy cho Vô Trước. Giới học thuật hiện nay phần lớn xem đây là tập hợp nhiều tầng văn bản soạn qua thời gian dài." }
   - { q: "Luận dài bao nhiêu và ai dịch?", a: "Bản Hán T1579 gồm 100 quyển, do Huyền Trang dịch. Mười bảy địa thuộc phần thứ nhất là Bản địa phần, chiếm quyển 1 đến 50." }
   - { q: "Có bản tiếng Việt không?", a: "Có. Bài này dùng bản của Thích Giác Phổ và Trần Phá Nhạc, Thích Lệ Quang hiệu đính, đăng trên kinh.viengiac.info." }
 source: "CBETA, T30, no. 1579 (Huyền Trang dịch); Việt: Thích Giác Phổ, Trần Phá Nhạc dịch (kinh.viengiac.info); học thuật: Stanford Encyclopedia of Philosophy, Wikipedia"
