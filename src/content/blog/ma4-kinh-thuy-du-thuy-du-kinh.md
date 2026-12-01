@@ -22,6 +22,8 @@ draft: false
 
 > 🔗 **Kinh tương đương (theo SuttaCentral):** Pāḷi **AN7.15 - Udakūpamā Sutta** (bản Việt HT. Minh Châu: *Ví Dụ Nước*; site chưa có bài AN này, xem tại [suttacentral.net/an7.15](https://suttacentral.net/an7.15)). Hán: EA39.3 và T29 (*Hàm thủy dụ kinh*). Không có kinh Trung Bộ tương đương. Cùng phẩm trên site: [MA1 - Kinh Thiện Pháp](/blog/ma1-kinh-thien-phap-thien-phap-kinh/), [MA2 - Kinh Trú Độ Thọ](/blog/ma2-kinh-tru-do-tho-tru-do-tho-kinh/), [MA3 - Kinh Thành Dụ](/blog/ma3-kinh-thanh-du-thanh-du-kinh/). Xem thêm trang tra cứu [Bảy hạng người](/tra-cuu/bay-hang-nguoi/). Các kinh tiếp theo trong phẩm: [MA5 - Kinh Mộc Tích Dụ](/blog/ma5-kinh-moc-tich-du-moc-tich-du-kinh/), [MA6 - Kinh Thiện Nhân Vãng](/blog/ma6-kinh-thien-nhan-vang-thien-nhan-vang-kinh/), [MA7 - Kinh Thế Gian Phước](/blog/ma7-kinh-the-gian-phuoc-the-gian-phuoc-kinh/), [MA8 - Kinh Thất Nhật](/blog/ma8-kinh-that-nhat-that-nhat-kinh/).
 
+Phẩm kế tiếp, phẩm Nghiệp tương ứng: [MA11 - Kinh Diêm Dụ](/blog/ma11-kinh-diem-du-diem-du-kinh/) · [MA12 - Kinh Hòa-phá](/blog/ma12-kinh-hoa-pha-hoa-pha-kinh/) · [MA13 - Kinh Độ](/blog/ma13-kinh-do-do-kinh/) · [MA15 - Kinh Tư](/blog/ma15-kinh-tu-tu-kinh/)
+
 ## Bối cảnh
 
 Kinh được thuyết tại nước [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng Lâm, vườn Cấp Cô Độc](/tra-cuu/ky-vien/), cho các Tỳ-kheo. Khác MA1-MA3, kinh này có ba lần trình bày: Đức Phật nêu bảy hạng người dưới nước, nêu lại bảy hạng người theo ví dụ về nước, rồi các Tỳ-kheo thỉnh cầu và Ngài mới giải nghĩa từng hạng. Cuối kinh, bản Hán ghi <span class="han">水喻經第四竟</span> <span class="hanviet-inline">(thủy dụ kinh đệ tứ cánh)</span>, kèm số chữ là một nghìn ba trăm tám mươi tám chữ. Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/).

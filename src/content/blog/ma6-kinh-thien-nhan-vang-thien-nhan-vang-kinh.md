@@ -26,6 +26,8 @@ draft: false
 
 [MA1 - Kinh Thiện Pháp](/blog/ma1-kinh-thien-phap-thien-phap-kinh/) · [MA2 - Kinh Trú Độ Thọ](/blog/ma2-kinh-tru-do-tho-tru-do-tho-kinh/) · [MA3 - Kinh Thành Dụ](/blog/ma3-kinh-thanh-du-thanh-du-kinh/) · [MA4 - Kinh Thủy Dụ](/blog/ma4-kinh-thuy-du-thuy-du-kinh/) · [MA5 - Kinh Mộc Tích Dụ](/blog/ma5-kinh-moc-tich-du-moc-tich-du-kinh/) · **MA6 - Kinh Thiện Nhân Vãng** · [MA7 - Kinh Thế Gian Phước](/blog/ma7-kinh-the-gian-phuoc-the-gian-phuoc-kinh/) · [MA8 - Kinh Thất Nhật](/blog/ma8-kinh-that-nhat-that-nhat-kinh/) · [MA9 - Kinh Thất Xa](/blog/ma9-kinh-that-xa-that-xa-kinh/) · [MA10 - Kinh Lậu Tận](/blog/ma10-kinh-lau-tan-lau-tan-kinh/)
 
+Phẩm kế tiếp, phẩm Nghiệp tương ứng: [MA11 - Kinh Diêm Dụ](/blog/ma11-kinh-diem-du-diem-du-kinh/) · [MA12 - Kinh Hòa-phá](/blog/ma12-kinh-hoa-pha-hoa-pha-kinh/) · [MA13 - Kinh Độ](/blog/ma13-kinh-do-do-kinh/) · [MA15 - Kinh Tư](/blog/ma15-kinh-tu-tu-kinh/)
+
 ## Bối cảnh
 
 Bảy hạng người trong kinh này đều là bậc [Bất lai](/tra-cuu/bat-lai/): đã đoạn năm hạ phần kết (các trói buộc vào cõi dục), không còn trở lại cõi này, sẽ chứng Niết-bàn ở cõi trên. Kinh [MA4 - Kinh Thủy Dụ](/blog/ma4-kinh-thuy-du-thuy-du-kinh/) cũng xếp bậc Bất lai vào bảy hạng người trong nước; MA6 đi sâu vào riêng bậc này và chia làm bảy. Cuối kinh, bản Hán ghi <span class="han">善人往經第六竟</span> <span class="hanviet-inline">(thiện nhân vãng kinh đệ lục cánh)</span>, kèm số chữ một nghìn một trăm lẻ ba.

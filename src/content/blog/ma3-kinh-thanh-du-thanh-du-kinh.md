@@ -22,6 +22,8 @@ draft: false
 
 > 🔗 **Kinh tương đương (theo SuttaCentral):** Pāḷi **AN7.67 - Nagaropama Sutta** (bản Việt HT. Minh Châu: *Thành Trì*; site chưa có bài AN này, xem tại [suttacentral.net/an7.67](https://suttacentral.net/an7.67)). Hán: EA39.4. Không có kinh Trung Bộ tương đương. Cùng phẩm trên site: [MA1 - Kinh Thiện Pháp](/blog/ma1-kinh-thien-phap-thien-phap-kinh/), [MA2 - Kinh Trú Độ Thọ](/blog/ma2-kinh-tru-do-tho-tru-do-tho-kinh/), [MA4 - Kinh Thủy Dụ](/blog/ma4-kinh-thuy-du-thuy-du-kinh/). Các kinh tiếp theo trong phẩm: [MA5 - Kinh Mộc Tích Dụ](/blog/ma5-kinh-moc-tich-du-moc-tich-du-kinh/), [MA6 - Kinh Thiện Nhân Vãng](/blog/ma6-kinh-thien-nhan-vang-thien-nhan-vang-kinh/), [MA7 - Kinh Thế Gian Phước](/blog/ma7-kinh-the-gian-phuoc-the-gian-phuoc-kinh/), [MA8 - Kinh Thất Nhật](/blog/ma8-kinh-that-nhat-that-nhat-kinh/).
 
+Phẩm kế tiếp, phẩm Nghiệp tương ứng: [MA11 - Kinh Diêm Dụ](/blog/ma11-kinh-diem-du-diem-du-kinh/) · [MA12 - Kinh Hòa-phá](/blog/ma12-kinh-hoa-pha-hoa-pha-kinh/) · [MA13 - Kinh Độ](/blog/ma13-kinh-do-do-kinh/) · [MA15 - Kinh Tư](/blog/ma15-kinh-tu-tu-kinh/)
+
 ## Bối cảnh
 
 Kinh được thuyết tại nước [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng Lâm, vườn Cấp Cô Độc](/tra-cuu/ky-vien/), cho các Tỳ-kheo. Bản Hán gọi thành này là <span class="han">王邊城</span> <span class="hanviet-inline">(vương (vượng) biên thành)</span>, tức thành của vua ở vùng biên giới, nơi luôn phải đề phòng giặc. Cuối kinh, bản Hán ghi <span class="han">城喻經第三竟</span> <span class="hanviet-inline">(thành dụ kinh đệ tam cánh)</span>, kèm số chữ là một nghìn chín trăm lẻ hai chữ. Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/).
