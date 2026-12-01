@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN142 — Kinh Phân Biệt Cúng Dường (Dakkhiṇāvibhaṅga)](/blog/mn142-kinh-phan-biet-cung-duong-dakkhinavibhanga/). Khác lớn nhất: bản Hán nói bảy loại thí Tăng **trước** mười bốn loại thí riêng, để **Thế Tôn** (không phải A-nan) kể ơn của Ngài đối với bà, và đo người cho, người nhận bằng **tinh tấn** cùng niềm tin có đời sau, có quả báo — thay cho chữ "giữ giới / ác giới" của bản Pāḷi.
 
+## Phẩm Tâm trên site
+
+[MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/) · [MA173 - Kinh Phù-di](/blog/ma173-kinh-phu-di-phu-di-kinh/) · [MA174 - Kinh Thọ Pháp (1)](/blog/ma174-kinh-tho-phap-tho-phap-kinh/) · [MA175 - Kinh Thọ Pháp (2)](/blog/ma175-kinh-tho-phap-tho-phap-kinh/) · [MA176 - Kinh Hành Thiền](/blog/ma176-kinh-hanh-thien-hanh-thien-kinh/) · MA177 (chưa có bài) · [MA178 - Kinh Lạp Sư](/blog/ma178-kinh-lap-su-liep-su-kinh/) · [MA179 - Kinh Ngũ Chi Vật Chủ](/blog/ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh/) · **MA180 - Kinh Cù-đàm-di** · [MA181 - Kinh Đa Giới](/blog/ma181-kinh-da-gioi-da-gioi-kinh/)
+
+Phẩm trước, phẩm Căn Bản Phân Biệt (MA162-171): bắt đầu từ [MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/), kết thúc ở [MA171 - Kinh Phân Biệt Đại Nghiệp](/blog/ma171-dai-nghiep-phan-biet/). Phẩm kế tiếp, phẩm Song (từ MA182): bắt đầu từ [MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc phẩm **Tâm** (<span class="han">心品</span> <span class="hanviet-inline">(tâm phẩm)</span>, chương 14) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398). Dòng cuối bản Hán ghi <span class="han">瞿曇彌經第九竟（千五百二十字）</span> <span class="hanviet-inline">(Cù-đàm di kinh đệ cửu cánh (thiên ngũ bách nhị thập tự))</span> — "hết Kinh Cù-đàm-di, bài thứ chín (1.520 chữ)". Bản Việt là của HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/).

@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN135 - Tiểu Kinh Nghiệp Phân Biệt (Cūḷakammavibhaṅga Sutta)](/blog/mn135-tieu-kinh-nghiep-phan-biet/). Bản Pāḷi không có chuyện con chó trắng; phần giáo lý bảy cặp thì trùng khớp.
 
+## Phẩm Căn Bản Phân Biệt trên site
+
+[MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/) · [MA163 - Kinh Phân Biệt Lục Xứ](/blog/ma163-kinh-phan-biet-luc-xu-phan-biet-luc-xu-kinh/) · [MA164 - Kinh Phân Biệt Quán Pháp](/blog/ma164-kinh-phan-biet-quan-phap-phan-biet-quan-phap-kinh/) · [MA165 - Kinh Ôn Tuyền Lâm Thiên](/blog/ma165-kinh-on-tuyen-lam-thien-on-tuyen-lam-thien-kinh/) · [MA166 - Kinh Thích Trung Thiền Thất Tôn](/blog/ma166-kinh-thich-trung-thien-that-ton-thich-trung-thien-that-ton-kinh/) · [MA167 - Kinh A-nan Thuyết](/blog/ma167-kinh-a-nan-thuyet-a-nan-thuyet-kinh/) · [MA168 - Kinh Ý Hành](/blog/ma168-kinh-y-hanh-y-hanh-kinh/) · [MA169 - Kinh Câu-lâu-sấu Vô Tránh](/blog/ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh/) · **MA170 - Kinh Anh Vũ** · [MA171 - Kinh Phân Biệt Đại Nghiệp](/blog/ma171-dai-nghiep-phan-biet/)
+
+Phẩm trước, phẩm Phạm Chí (MA142-161): bắt đầu từ [MA142 - Kinh Vũ Thế](/blog/ma142-kinh-vu-the-vu-the-kinh/), kết thúc ở [MA161 - Kinh Phạm-ma](/blog/ma161-kinh-pham-ma-pham-ma-kinh/). Phẩm kế tiếp, phẩm Tâm (MA172-181): bắt đầu từ [MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc quyển 44, phẩm **Căn Bản Phân Biệt** (<span class="han">根本分別品</span> <span class="hanviet-inline">(căn bản phân biệt phẩm)</span>) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">鸚鵡經第九竟（三千四百六十五字）</span> <span class="hanviet-inline">(Anh Vũ kinh đệ cửu cánh (tam thiên tứ bách lục thập ngũ tự))</span> — "hết Kinh Anh Vũ, bài thứ chín (3.465 chữ)". Nơi thuyết là nước Xá-vệ (<span class="han">舍衛國</span> <span class="hanviet-inline">(Xá-vệ quốc)</span>, Sāvatthī), rừng Thắng Lâm (<span class="han">勝林</span>, tức [Kỳ-đà-lâm](/tra-cuu/ky-vien/), Jetavana), vườn Cấp Cô Độc.

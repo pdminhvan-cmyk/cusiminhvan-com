@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN138 - Kinh Tổng Thuyết và Biệt Thuyết (Uddesavibhaṅga Sutta)](/blog/mn138-kinh-tong-thuyet-va-biet-thuyet-uddesavibhanga/). Khác lớn nhất: ở lớp quán giữa, bản Hán trải đủ **tám bậc** (bốn thiền + bốn vô sắc) thay vì bốn thiền như Pāḷi, và dùng chữ "tâm **trú** bên trong" (<span class="han">心住內</span> <span class="hanviet-inline">(tâm trụ nội)</span>) cho trạng thái **tốt** — ngược hoá trị với chữ *asaṇṭhita* ("không trú trước") của Pāḷi.
 
+## Phẩm Căn Bản Phân Biệt trên site
+
+[MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/) · [MA163 - Kinh Phân Biệt Lục Xứ](/blog/ma163-kinh-phan-biet-luc-xu-phan-biet-luc-xu-kinh/) · **MA164 - Kinh Phân Biệt Quán Pháp** · [MA165 - Kinh Ôn Tuyền Lâm Thiên](/blog/ma165-kinh-on-tuyen-lam-thien-on-tuyen-lam-thien-kinh/) · [MA166 - Kinh Thích Trung Thiền Thất Tôn](/blog/ma166-kinh-thich-trung-thien-that-ton-thich-trung-thien-that-ton-kinh/) · [MA167 - Kinh A-nan Thuyết](/blog/ma167-kinh-a-nan-thuyet-a-nan-thuyet-kinh/) · [MA168 - Kinh Ý Hành](/blog/ma168-kinh-y-hanh-y-hanh-kinh/) · [MA169 - Kinh Câu-lâu-sấu Vô Tránh](/blog/ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh/) · [MA170 - Kinh Anh Vũ](/blog/ma170-kinh-anh-vu/) · [MA171 - Kinh Phân Biệt Đại Nghiệp](/blog/ma171-dai-nghiep-phan-biet/)
+
+Phẩm trước, phẩm Phạm Chí (MA142-161): bắt đầu từ [MA142 - Kinh Vũ Thế](/blog/ma142-kinh-vu-the-vu-the-kinh/), kết thúc ở [MA161 - Kinh Phạm-ma](/blog/ma161-kinh-pham-ma-pham-ma-kinh/). Phẩm kế tiếp, phẩm Tâm (MA172-181): bắt đầu từ [MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc quyển 42, phẩm **Căn Bản Phân Biệt** (<span class="han">根本分別品</span> <span class="hanviet-inline">(căn bản phân biệt phẩm)</span>) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">分別觀法經第三竟（二千七百五十一字）</span> <span class="hanviet-inline">(Phân Biệt Quán Pháp kinh đệ tam cánh (nhị thiên thất bách ngũ thập nhất tự))</span> — "hết Kinh Phân Biệt Quán Pháp, bài thứ ba (2.751 chữ)". Nơi thuyết là nước Xá-vệ (<span class="han">舍衛國</span> <span class="hanviet-inline">(Xá-vệ quốc)</span>, Sāvatthī), rừng Thắng Lâm (<span class="han">勝林</span>, tức [Kỳ-đà-lâm](/tra-cuu/ky-vien/), Jetavana), vườn Cấp Cô Độc (<span class="han">給孤獨園</span> <span class="hanviet-inline">(Cấp Cô Độc viên)</span>, [Anāthapiṇḍika](/tra-cuu/anathapindika/)).

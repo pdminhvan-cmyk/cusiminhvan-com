@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN140 - Kinh Giới Phân Biệt (Dhātuvibhaṅga Sutta)](/blog/mn140-kinh-gioi-phan-biet-dhatuvibhanga/). Khác lớn nhất: bản Hán nêu và khai triển **năm thọ** (lạc, khổ, hỷ, ưu, xả) rồi khép câu chuyện ngay trong phòng gốm; bản Pāḷi chỉ ba thọ và còn kể Pukkusāti bị bò húc chết, được Phật xác nhận là bậc Bất lai.
 
+## Phẩm Căn Bản Phân Biệt trên site
+
+**MA162 - Kinh Phân Biệt Lục Giới** · [MA163 - Kinh Phân Biệt Lục Xứ](/blog/ma163-kinh-phan-biet-luc-xu-phan-biet-luc-xu-kinh/) · [MA164 - Kinh Phân Biệt Quán Pháp](/blog/ma164-kinh-phan-biet-quan-phap-phan-biet-quan-phap-kinh/) · [MA165 - Kinh Ôn Tuyền Lâm Thiên](/blog/ma165-kinh-on-tuyen-lam-thien-on-tuyen-lam-thien-kinh/) · [MA166 - Kinh Thích Trung Thiền Thất Tôn](/blog/ma166-kinh-thich-trung-thien-that-ton-thich-trung-thien-that-ton-kinh/) · [MA167 - Kinh A-nan Thuyết](/blog/ma167-kinh-a-nan-thuyet-a-nan-thuyet-kinh/) · [MA168 - Kinh Ý Hành](/blog/ma168-kinh-y-hanh-y-hanh-kinh/) · [MA169 - Kinh Câu-lâu-sấu Vô Tránh](/blog/ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh/) · [MA170 - Kinh Anh Vũ](/blog/ma170-kinh-anh-vu/) · [MA171 - Kinh Phân Biệt Đại Nghiệp](/blog/ma171-dai-nghiep-phan-biet/)
+
+Phẩm trước, phẩm Phạm Chí (MA142-161): bắt đầu từ [MA142 - Kinh Vũ Thế](/blog/ma142-kinh-vu-the-vu-the-kinh/), kết thúc ở [MA161 - Kinh Phạm-ma](/blog/ma161-kinh-pham-ma-pham-ma-kinh/). Phẩm kế tiếp, phẩm Tâm (MA172-181): bắt đầu từ [MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc quyển 42, phẩm **Căn Bản Phân Biệt** (<span class="han">根本分別品</span> <span class="hanviet-inline">(căn bản phân biệt phẩm)</span>) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">分別六界經第一竟（三千一百三十一字）</span> <span class="hanviet-inline">(phân biệt lục giới kinh đệ nhất cánh (tam thiên nhất bách tam thập nhất tự))</span> — "hết Kinh Phân Biệt Sáu Giới, bài thứ nhất (3.131 chữ)". Khác với phần nhiều bài kinh mở đầu tại một tinh xá, MA162 mở ra giữa đường du hành: Thế Tôn đi qua nước Ma-kiệt-đà, tới thành [Vương Xá](/tra-cuu/vuong-xa/) thì ghé nhà thợ gốm xin tá túc một đêm. Người thợ gốm không tự quyết mà nhường quyền cho vị xuất gia đã đến trước — một tình tiết đời thường mở màn cho cuộc gặp phi thường.

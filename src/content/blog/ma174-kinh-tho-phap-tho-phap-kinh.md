@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN45 - Tiểu Kinh Pháp Hành](/blog/mn45-tieu-kinh-phap-hanh-culadhammasamadana/). Khác lớn nhất: ở loại thứ tư, bản Hán cho người nhẹ tham – sân – si **dứt năm hạ phần kết, nhập Niết-bàn, không trở lại cõi này** (quả [Bất hoàn](/tra-cuu/bat-lai/)), trong khi MN45 chỉ nói vị ấy an trú **bốn tầng Thiền** rồi sanh Thiên giới.
 
+## Phẩm Tâm trên site
+
+[MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/) · [MA173 - Kinh Phù-di](/blog/ma173-kinh-phu-di-phu-di-kinh/) · **MA174 - Kinh Thọ Pháp (1)** · [MA175 - Kinh Thọ Pháp (2)](/blog/ma175-kinh-tho-phap-tho-phap-kinh/) · [MA176 - Kinh Hành Thiền](/blog/ma176-kinh-hanh-thien-hanh-thien-kinh/) · MA177 (chưa có bài) · [MA178 - Kinh Lạp Sư](/blog/ma178-kinh-lap-su-liep-su-kinh/) · [MA179 - Kinh Ngũ Chi Vật Chủ](/blog/ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh/) · [MA180 - Kinh Cù-đàm-di](/blog/ma180-kinh-cu-dam-di-cu-dam-di-kinh/) · [MA181 - Kinh Đa Giới](/blog/ma181-kinh-da-gioi-da-gioi-kinh/)
+
+Phẩm trước, phẩm Căn Bản Phân Biệt (MA162-171): bắt đầu từ [MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/), kết thúc ở [MA171 - Kinh Phân Biệt Đại Nghiệp](/blog/ma171-dai-nghiep-phan-biet/). Phẩm kế tiếp, phẩm Song (từ MA182): bắt đầu từ [MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/).
+
 ## Bối cảnh
 
 Một thời [Đức Phật](/tra-cuu/duc-phat/) ở nước [Xá-vệ](/tra-cuu/savatthi/) (Sāvatthī), trong [rừng Thắng lâm](/tra-cuu/ky-vien/) (Jetavana, Kỳ-đà Lâm), vườn ông [Cấp cô độc](/tra-cuu/anathapindika/) (Anāthapiṇḍika). Đây là bài kinh do chính Thế Tôn khởi xướng: Ngài gọi các Tỳ-kheo rồi thuyết giảng, không có người đến hỏi. Tên Hán của kinh là <span class="han">受法經</span> (Thọ Pháp Kinh); chữ "thọ pháp" nghĩa là *lãnh lấy, nhận giữ một pháp* — một lối sống hay lối tu mà người ta chấp nhận và thực hành. Trung A-hàm còn một **Kinh Thọ Pháp (II)** kế sau (MA175) khai triển rộng hơn; bài này là **Kinh Thọ Pháp (I)**. Bản Việt do [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch.

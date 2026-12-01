@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN25 — Kinh Bẫy Mồi](/blog/mn25-kinh-bay-moi-nivapa/). Bản Hán chen **bốn vô lượng tâm** (từ, bi, hỷ, xả) vào các tầng chứng đắc và cho hạng tu thứ ba chỉ vướng **hai kiến** (hữu kiến / vô kiến) — thay vì mười tà kiến và chuỗi chín bậc thiền với điệp "làm Ác ma mù mắt" của bản Pāḷi.
 
+## Phẩm Tâm trên site
+
+[MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/) · [MA173 - Kinh Phù-di](/blog/ma173-kinh-phu-di-phu-di-kinh/) · [MA174 - Kinh Thọ Pháp (1)](/blog/ma174-kinh-tho-phap-tho-phap-kinh/) · [MA175 - Kinh Thọ Pháp (2)](/blog/ma175-kinh-tho-phap-tho-phap-kinh/) · [MA176 - Kinh Hành Thiền](/blog/ma176-kinh-hanh-thien-hanh-thien-kinh/) · MA177 (chưa có bài) · **MA178 - Kinh Lạp Sư** · [MA179 - Kinh Ngũ Chi Vật Chủ](/blog/ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh/) · [MA180 - Kinh Cù-đàm-di](/blog/ma180-kinh-cu-dam-di-cu-dam-di-kinh/) · [MA181 - Kinh Đa Giới](/blog/ma181-kinh-da-gioi-da-gioi-kinh/)
+
+Phẩm trước, phẩm Căn Bản Phân Biệt (MA162-171): bắt đầu từ [MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/), kết thúc ở [MA171 - Kinh Phân Biệt Đại Nghiệp](/blog/ma171-dai-nghiep-phan-biet/). Phẩm kế tiếp, phẩm Song (từ MA182): bắt đầu từ [MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc phẩm **Tâm** (<span class="han">心品</span> <span class="hanviet-inline">(tâm phẩm)</span>, chương 14) của Trung A-hàm, chép trong **quyển 47** (<span class="han">中阿含經卷第四十七</span> <span class="hanviet-inline">(Trung A-hàm kinh quyển Đệ Tứ thập thất)</span>), do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) người Kế-tân dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">獵師經第七竟（二千三百九十六字）</span> <span class="hanviet-inline">(liệp sư kinh đệ thất cánh (nhị thiên tam bách cửu thập lục tự))</span> — "hết Kinh Lạp Sư, bài thứ bảy (2.396 chữ)". Tên kinh <span class="han">獵師</span> <span class="hanviet-inline">(liệp sư)</span> nghĩa là "người thợ săn"; bản Việt của HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) đặt tên là *Kinh Lạp Sư*.
