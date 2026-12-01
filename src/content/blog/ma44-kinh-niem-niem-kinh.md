@@ -24,7 +24,7 @@ draft: false
 
 ## Phẩm Tập tương ưng trên site
 
-[MA42 - Kinh Hà Nghĩa](/blog/ma42-kinh-ha-nghia-ha-nghia-kinh/) · [MA43 - Kinh Bất Tư](/blog/ma43-kinh-bat-tu-bat-tu-kinh/) · **MA44 - Kinh Niệm** · [MA45 - Kinh Tàm Quý (1)](/blog/ma45-kinh-tam-quy-1-tam-quy-kinh/) · [MA46 - Kinh Tàm Quý (2)](/blog/ma46-kinh-tam-quy-2-tam-quy-kinh/) · [MA47 - Kinh Giới (1)](/blog/ma47-kinh-gioi-1-gioi-kinh/) · [MA48 - Kinh Giới (2)](/blog/ma48-kinh-gioi-2-gioi-kinh/) · [MA49 - Kinh Cung Kính (1)](/blog/ma49-kinh-cung-kinh-1-cung-kinh-kinh/) · [MA50 - Kinh Cung Kính (2)](/blog/ma50-kinh-cung-kinh-2-cung-kinh-kinh/) · [MA51 - Kinh Bổn Tế](/blog/ma51-kinh-bon-te-bon-te-kinh/) · MA52-57 (chưa có bài)
+[MA42 - Kinh Hà Nghĩa](/blog/ma42-kinh-ha-nghia-ha-nghia-kinh/) · [MA43 - Kinh Bất Tư](/blog/ma43-kinh-bat-tu-bat-tu-kinh/) · **MA44 - Kinh Niệm** · [MA45 - Kinh Tàm Quý (1)](/blog/ma45-kinh-tam-quy-1-tam-quy-kinh/) · [MA46 - Kinh Tàm Quý (2)](/blog/ma46-kinh-tam-quy-2-tam-quy-kinh/) · [MA47 - Kinh Giới (1)](/blog/ma47-kinh-gioi-1-gioi-kinh/) · [MA48 - Kinh Giới (2)](/blog/ma48-kinh-gioi-2-gioi-kinh/) · [MA49 - Kinh Cung Kính (1)](/blog/ma49-kinh-cung-kinh-1-cung-kinh-kinh/) · [MA50 - Kinh Cung Kính (2)](/blog/ma50-kinh-cung-kinh-2-cung-kinh-kinh/) · [MA51 - Kinh Bổn Tế](/blog/ma51-kinh-bon-te-bon-te-kinh/) · [MA52 - Kinh Thực (1)](/blog/ma52-kinh-thuc-1-thuc-kinh/) · [MA53 - Kinh Thực (2)](/blog/ma53-kinh-thuc-2-thuc-kinh/) · [MA54 - Kinh Tận Trí](/blog/ma54-kinh-tan-tri-tan-tri-kinh/) · [MA55 - Kinh Niết-bàn](/blog/ma55-kinh-niet-ban-niet-ban-kinh/) · MA56-57 (chưa có bài)
 
 Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA32 - Kinh Vị Tằng Hữu Pháp](/blog/ma32-kinh-vi-tang-huu-phap-vi-tang-huu-phap-kinh/).
 
