@@ -1,0 +1,120 @@
+---
+title: "MA110 - Kinh Tự Quán Tâm (2) (Trung A-hàm 110, tương đương AN10.51)"
+seoTitle: "MA110 - Kinh Tự Quán Tâm (2): Khéo tự soi tâm mình"
+description: "Không thấu tâm người thì soi tâm mình: xét mười hai điều, thấy ác thì dập như cứu đầu cháy, thấy thiện thì cầu lậu tận. Trung A-hàm 110, tương đương AN10.51."
+pubDate: 2026-12-01T07:00:00-06:00
+category: "kinh-dien"
+subcategory: "trung-a-ham"
+tags: ["trung-a-ham", "ma110", "pham-lam", "han-tang", "an10-51", "quan-tam", "tinh-tan", "phap-thien"]
+work: "Madhyama Āgama (Trung A-hàm 中阿含), T26 - kinh số 110"
+heroImage: "/images/posts/ma110-hero-v1.webp"
+heroAlt: "Người quỳ trước Đức Phật dưới gốc cây - Kinh Tự Quán Tâm (2), Trung A-hàm 110"
+faq:
+  - { q: "Kinh Tự Quán Tâm (2) dạy gì?", a: "Tỳ-kheo nếu không khéo quán tâm người khác thì hãy khéo tự quán tâm mình: xét xem mình thường hành điều ác hay điều thiện trong mười hai cặp. Thấy ác thì gấp rút trừ như người cứu lửa cháy đầu; thấy thiện thì trụ ở đó và cầu chứng lậu tận trí thông." }
+  - { q: "Mười hai điều cần tự xét là gì?", a: "Theo bản Việt: tham lam, sân nhuế, thùy miên triền, trạo hối cống cao, nghi hoặc, thân tránh, tâm ô uế, tín, tinh tấn, suy niệm, định, ác tuệ. Mỗi điều xét theo hai chiều có hay không." }
+  - { q: "Kinh nói gì về y áo và bạn bè?", a: "Không có y áo, thức ăn, giường chõng, thôn ấp hay người quen nào là luôn được hay luôn bị cấm. Cái gì làm tăng pháp thiện, giảm pháp ác thì được dùng, được gần; ngược lại thì không." }
+  - { q: "MA110 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral, MA110 tương đương AN10.51 (Tăng Chi Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
+source: "CBETA T26 (Trung A-hàm), quyển 27, kinh số 110 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** <span class="han">自觀心經</span> <span class="hanviet-inline">(tự quán (quan) tâm kinh)</span> (*Kinh Tự Quán Tâm*), bản thứ hai. Không thấu được tâm người thì hãy **khéo soi tâm mình**. Xét mười hai điều; thấy điều ác thì dập ngay như **cứu lửa cháy đầu**, thấy điều thiện thì trụ ở đó mà cầu **lậu tận**. Cuối kinh: dùng gì, gần ai, đều lấy pháp thiện tăng hay giảm làm chuẩn.
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi MA110 tương đương **AN10.51** (Tăng Chi Bộ) (xem [suttacentral.net/ma110](https://suttacentral.net/ma110)). Không có kinh Trung Bộ (MN) tương đương. Không có kinh Trường Bộ (DN) tương đương.
+
+## Phẩm Lâm trên site
+
+[MA107 - Kinh Lâm (1)](/blog/ma107-kinh-lam-1-lam-kinh/) · [MA108 - Kinh Lâm (2)](/blog/ma108-kinh-lam-2-lam-kinh/) · [MA109 - Kinh Tự Quán Tâm (1)](/blog/ma109-kinh-tu-quan-tam-tu-quan-tam-kinh/) · **MA110 - Kinh Tự Quán Tâm (2)** · [MA111 - Kinh Đạt Phạm Hạnh](/blog/ma111-kinh-dat-pham-hanh-dat-pham-hanh-kinh/) · [MA112 - Kinh A-nô-ba](/blog/ma112-kinh-a-no-ba-a-no-ba-kinh/) · MA113 - Kinh Chư Pháp Bổn (chưa có bài) · MA114 - Kinh Ưu-đà-la (chưa có bài) · [MA115 - Kinh Mật Hoàn Dụ](/blog/ma115-kinh-mat-hoan-du-mat-hoan-du-kinh/) · MA116 - Kinh Cù-đàm-di (chưa có bài)
+
+Phẩm trước, phẩm Nhân (MA97-106): bắt đầu từ [MA97 - Kinh Đại Nhân](/blog/ma97-kinh-dai-nhan-dai-nhan-kinh/), kết thúc ở [MA106 - Kinh Tưởng](/blog/ma106-kinh-tuong/). Phẩm kế tiếp bắt đầu từ MA117 (chưa có bài).
+
+## Bối cảnh
+
+Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, tự dạy các tỳ-kheo. CBETA ghi cuối kinh: <span class="han">自觀心經第四竟</span> <span class="hanviet-inline">(tự quán (quan) tâm kinh đệ tứ cánh)</span>, 660 chữ. Bản thứ nhất là [MA109 Kinh Tự Quán Tâm (1)](/blog/ma109-kinh-tu-quan-tam-tu-quan-tam-kinh/).
+
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+
+## Không thấu tâm người thì soi tâm mình
+
+<div class="kinh"><div class="kinh-head">Khéo tự quán tâm - MA 110</div><div class="kinh-body">
+<p class="han">若有比丘不能善觀於他心者，當自善觀察於己心，應學如是。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu Tỳ-kheo bất năng thiện quán (quan) ư tha tâm giả, đương (đáng) tự thiện quán sát ư kỷ tâm, ưng (ứng) học như thị.</p>
+<p class="viet">Nếu Tỳ-kheo không thiện xảo quán tâm người khác, hãy thiện xảo tự quán sát tâm của chính mình. Nên học như vậy.</p>
+<span class="kinh-cite">MA 110 - T26 0598c24–c26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma110/vi/tue_sy" target="_blank" rel="noopener">ma110/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_027" target="_blank" rel="noopener">CBETA T0026_027</a></span>
+</div></div>
+
+## Như cứu lửa cháy đầu
+
+<div class="kinh"><div class="kinh-head">Cứu đầu, cứu áo - MA 110</div><div class="kinh-body">
+<p class="han">猶人為火燒頭、燒衣、急求方便救頭、救衣。如是，比丘欲滅此惡不善法故，便以速求方便，學極精勤，正念正智，忍不令退。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do nhân vi (vy, vị) hỏa thiêu đầu, thiêu y, cấp cầu phương tiện cứu đầu, cứu y. Như thị, Tỳ-kheo dục diệt thử ác (ố, ô) bất thiện pháp cố, tiện dĩ tốc cầu phương tiện, học cực tinh cần, chính niệm chính trí, nhẫn bất lệnh (linh) thoái.</p>
+<p class="viet">Ví như bị lửa đốt cháy đầu, cháy áo, nhanh chóng tìm cầu phương tiện cứu đầu, cứu áo. Cũng vậy, Tỳ-kheo muốn diệt trừ pháp ác bất thiện này phải nhanh chóng tìm cầu phương tiện, học tập, tinh cần, chánh niệm, chánh trí, kham nhẫn, đừng để bị thoái chuyển.</p>
+<span class="kinh-cite">MA 110 - T26 0599a11–a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma110/vi/tue_sy" target="_blank" rel="noopener">ma110/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_027" target="_blank" rel="noopener">CBETA T0026_027</a></span>
+</div></div>
+
+## Được cất chứa và không được cất chứa
+
+<div class="kinh"><div class="kinh-head">Lấy pháp thiện làm chuẩn - MA 110</div><div class="kinh-body">
+<p class="han">我說不得畜一切衣，亦說得畜一切衣。云何衣我說不得畜？若畜衣便增長惡不善法、衰退善法者，如是衣我說不得畜。云何衣我說得畜？若畜衣便增長善法、衰退惡不善法者，如是衣我說得畜。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã thuyết (duyệt, thuế) bất đắc súc nhất thiết y, diệc thuyết đắc súc nhất thiết y. Vân hà y ngã thuyết bất đắc súc? Nhược súc y tiện tăng trưởng (trường, trướng) ác (ố, ô) bất thiện pháp, suy thoái thiện pháp giả, như thị y ngã thuyết bất đắc súc. Vân hà y ngã thuyết đắc súc? Nhược súc y tiện tăng trưởng thiện pháp, suy thoái ác bất thiện pháp giả, như thị y ngã thuyết đắc súc.</p>
+<p class="viet">Ta nói, không được cất chứa tất cả y nhưng cũng nói được quyền cất chứa tất cả y áo. Loại y nào Ta nói không được cất chứa? Nếu cất chứa y áo mà tâm tăng trưởng pháp ác bất thiện, suy thoái pháp thiện, y áo như vậy Ta nói không được cất chứa. Loại y nào Ta nói được quyền cất chứa? Nếu cất chứa y áo mà tăng trưởng pháp thiện, suy thoái pháp ác bất thiện, y áo như vậy Ta nói được quyền cất chứa</p>
+<span class="kinh-cite">MA 110 - T26 0599a19–a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma110/vi/tue_sy" target="_blank" rel="noopener">ma110/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_027" target="_blank" rel="noopener">CBETA T0026_027</a></span>
+</div></div>
+
+## Khéo lấy, khéo bỏ
+
+<div class="kinh"><div class="kinh-head">Khéo thủ, khéo xả - MA 110</div><div class="kinh-body">
+<p class="han">是謂比丘善自觀心，善自知心，善取善捨。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị vị Tỳ-kheo thiện tự quán (quan) tâm, thiện tự tri tâm, thiện thủ thiện xả.</p>
+<p class="viet">Như vậy gọi là Tỳ-kheo khéo tự quán tâm, khéo tự biết tâm, khéo thủ, khéo xả</p>
+<span class="kinh-cite">MA 110 - T26 0599b04–b05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma110/vi/tue_sy" target="_blank" rel="noopener">ma110/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_027" target="_blank" rel="noopener">CBETA T0026_027</a></span>
+</div></div>
+
+## Mười hai điều tự xét
+
+| Bản Việt | Chữ Hán | Thấy mặt xấu thì |
+|---|---|---|
+| Tham lam | <span class="han">增伺</span> <span class="hanviet-inline">(tăng tứ)</span> | Gấp rút trừ |
+| Sân nhuế | <span class="han">瞋恚心</span> <span class="hanviet-inline">(sân khuể tâm)</span> | Gấp rút trừ |
+| Thùy miên triền | <span class="han">睡眠纏</span> <span class="hanviet-inline">(thụy miên triền)</span> | Gấp rút trừ |
+| Trạo hối, cống cao | <span class="han">調貢高</span> <span class="hanviet-inline">(điều (điệu) cống cao)</span> | Gấp rút trừ |
+| Nghi hoặc | <span class="han">疑惑</span> <span class="hanviet-inline">(nghi hoặc)</span> | Gấp rút trừ |
+| Thân tránh | <span class="han">身諍</span> <span class="hanviet-inline">(thân tránh)</span> | Gấp rút trừ |
+| Tâm ô uế | <span class="han">穢污心</span> <span class="hanviet-inline">(uế ô tâm)</span> | Gấp rút trừ |
+| Tín / bất tín | <span class="han">信</span> <span class="hanviet-inline">(tín)</span> | Gấp rút trừ bất tín |
+| Tinh tấn / giải đãi | <span class="han">精進</span> <span class="hanviet-inline">(tinh tiến)</span> | Gấp rút trừ giải đãi |
+| Suy niệm | <span class="han">念</span> <span class="hanviet-inline">(niệm)</span> | Gấp rút trừ vô niệm |
+| Định | <span class="han">定</span> <span class="hanviet-inline">(định)</span> | Gấp rút trừ vô định |
+| Ác tuệ | <span class="han">惡慧</span> <span class="hanviet-inline">(ác (ố, ô) tuệ)</span> | Gấp rút trừ |
+
+## Giải thích
+
+**1. Bắt đầu từ chính mình.** Kinh không đòi người tu phải đọc được tâm người khác. Việc cần làm là tự xét mình theo từng cặp: thường hành điều này hay điều ngược lại. Bảy cặp đầu gần với năm [triền cái](/tra-cuu/duc-trien-cai/) và các phiền não; năm cặp sau là tín, [tinh tấn](/tra-cuu/tinh-tan/), niệm, định, tuệ.
+
+**2. Hai hướng xử lý.** Thấy mặt xấu thì tinh cần, [chánh niệm](/tra-cuu/chanh-niem/), chánh trí, không lùi, như người cứu đầu đang cháy. Thấy mặt tốt thì không dừng lại ở đó mà cầu chứng lậu tận trí thông, tức đoạn sạch [lậu hoặc](/tra-cuu/lau-hoac/).
+
+**3. Chuẩn để dùng và để gần.** Y áo, thức ăn, giường chõng, thôn ấp, bạn bè: kinh không cấm hẳn cũng không cho hẳn. Chuẩn là pháp thiện tăng hay giảm. Cách xét này cùng tinh thần với [MA107 Kinh Lâm (1)](/blog/ma107-kinh-lam-1-lam-kinh/) và bài [Nên hành trì, không nên hành trì](/tra-cuu/nen-hanh-tri-khong-nen-hanh-tri/).
+
+> **Ghi chú đối chiếu:** Bản Việt trên SuttaCentral ([suttacentral.net/ma110/vi/tue_sy](https://suttacentral.net/ma110/vi/tue_sy)) dịch cặp đầu là "tham lam", trong khi bản Hán ghi <span class="han">增伺</span> <span class="hanviet-inline">(tăng tứ)</span>. Bản Việt cũng ghi "thân tránh" cho <span class="han">身諍</span> <span class="hanviet-inline">(thân tránh)</span>. Bài ghi lại, không sửa nguyên văn.
+
+## Đối chiếu các tạng
+
+- **Theo SuttaCentral:** MA110 tương đương AN10.51 ([suttacentral.net/an10.51](https://suttacentral.net/an10.51)). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
+
+## Tra cứu trong bài
+
+- **Khái niệm:** [Chánh niệm](/tra-cuu/chanh-niem/) · [Tinh tấn](/tra-cuu/tinh-tan/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Dục triền cái](/tra-cuu/duc-trien-cai/)
+- **Kinh liên quan:** [MA109 - Kinh Tự Quán Tâm (1)](/blog/ma109-kinh-tu-quan-tam-tu-quan-tam-kinh/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Mục lục:** [Trung A-hàm](/trung-a-ham/)
+
+<!-- coverage: ¶1=tự quán + 12 cặp (trích + bảng), ¶2=thấy ác: cứu lửa (trích), ¶3=thấy thiện: cầu lậu tận (giải thích), ¶4=y áo, người quen (trích), ¶5=khéo thủ xả (trích) -->
+
+<!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
+
+## Nguồn tham khảo
+
+- Hán: Trung A-hàm, T26, quyển 27, kinh số 110: [CBETA T0026_027](https://cbetaonline.dila.edu.tw/zh/T0026_027)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma110/vi/tue_sy](https://suttacentral.net/ma110/vi/tue_sy)
+- Danh mục kinh tương đương: [suttacentral.net/ma110](https://suttacentral.net/ma110)
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
