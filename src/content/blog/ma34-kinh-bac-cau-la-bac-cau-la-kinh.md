@@ -243,7 +243,7 @@ Ngoài ra, nhân vật Bạc-câu-la còn được Tăng Chi Bộ (AN 1, phẩm 
 
 ## Phẩm Vị Tằng Hữu Pháp trên site
 
-[MA32 - Kinh Vị Tằng Hữu Pháp](/blog/ma32-kinh-vi-tang-huu-phap-vi-tang-huu-phap-kinh/) · [MA33 - Kinh Thị Giả](/blog/ma33-kinh-thi-gia-thi-gia-kinh/) · **MA34 - Kinh Bạc-câu-la** · [MA35 - Kinh A-tu-la](/blog/ma35-kinh-a-tu-la-a-tu-la-kinh/) · MA36 - Kinh Địa Động (chưa có bài) · MA37 - Kinh Chiêm-ba (chưa có bài) · MA38 - Kinh Úc-già Trưởng Giả (1) (chưa có bài) · MA39 - Kinh Úc-già Trưởng Giả (2) (chưa có bài) · MA40 - Kinh Thủ Trưởng Giả (1) (chưa có bài) · MA41 - Kinh Thủ Trưởng Giả (2) (chưa có bài)
+[MA32 - Kinh Vị Tằng Hữu Pháp](/blog/ma32-kinh-vi-tang-huu-phap-vi-tang-huu-phap-kinh/) · [MA33 - Kinh Thị Giả](/blog/ma33-kinh-thi-gia-thi-gia-kinh/) · **MA34 - Kinh Bạc-câu-la** · [MA35 - Kinh A-tu-la](/blog/ma35-kinh-a-tu-la-a-tu-la-kinh/) · [MA36 - Kinh Địa Động](/blog/ma36-kinh-dia-dong-dia-dong-kinh/) · [MA37 - Kinh Chiêm-ba](/blog/ma37-kinh-chiem-ba-chiem-ba-kinh/) · [MA38 - Kinh Úc-già Trưởng Giả (1)](/blog/ma38-kinh-uc-gia-truong-gia-1-uc-gia-truong-gia-kinh/) · [MA39 - Kinh Úc-già Trưởng Giả (2)](/blog/ma39-kinh-uc-gia-truong-gia-2-uc-gia-truong-gia-kinh/) · MA40 - Kinh Thủ Trưởng Giả (1) (chưa có bài) · MA41 - Kinh Thủ Trưởng Giả (2) (chưa có bài)
 
 ## Nguồn tham khảo
 
