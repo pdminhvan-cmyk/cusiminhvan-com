@@ -24,7 +24,7 @@ draft: false
 
 ## Phẩm Tập tương ưng trên site
 
-**MA42 - Kinh Hà Nghĩa** · [MA43 - Kinh Bất Tư](/blog/ma43-kinh-bat-tu-bat-tu-kinh/) · MA44-57 (chưa có bài)
+**MA42 - Kinh Hà Nghĩa** · [MA43 - Kinh Bất Tư](/blog/ma43-kinh-bat-tu-bat-tu-kinh/) · [MA44 - Kinh Niệm](/blog/ma44-kinh-niem-niem-kinh/) · [MA45 - Kinh Tàm Quý (1)](/blog/ma45-kinh-tam-quy-1-tam-quy-kinh/) · [MA46 - Kinh Tàm Quý (2)](/blog/ma46-kinh-tam-quy-2-tam-quy-kinh/) · [MA47 - Kinh Giới (1)](/blog/ma47-kinh-gioi-1-gioi-kinh/) · MA48-57 (chưa có bài)
 
 Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA32 - Kinh Vị Tằng Hữu Pháp](/blog/ma32-kinh-vi-tang-huu-phap-vi-tang-huu-phap-kinh/).
 
