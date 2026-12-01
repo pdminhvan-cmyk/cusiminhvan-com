@@ -18,6 +18,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN128 — Kinh Tùy Phiền Não (Upakkilesa Sutta)](/blog/mn128-kinh-tuy-phien-nao/). Bản Pāḷi không có truyện vua Trường Thọ và con voi chúa; danh sách mười một phiền não khác ba mục.
 
+## Phẩm Trường Thọ Vương trên site
+
+**MA72 - Kinh Trường Thọ Vương Bổn Khởi** · [MA73 - Kinh Thiên](/blog/ma73-kinh-thien-thien-kinh/) · [MA74 - Kinh Bát Niệm](/blog/ma74-kinh-bat-niem-bat-niem-kinh/) · [MA75 - Kinh Tịnh Bất Động Đạo](/blog/ma75-kinh-tinh-bat-dong-dao-tinh-bat-dong-dao-kinh/) · [MA76 - Kinh Úc-già-chi-la](/blog/ma76-kinh-uc-gia-chi-la-uc-gia-chi-la-kinh/) · [MA77 - Kinh Sa-kê-đế Tam Tộc Tánh Tử](/blog/ma77-kinh-sa-ke-de-tam-toc-tanh-tu-sa-ke-de-tam-toc-tanh-tu-kinh/) · [MA78 - Kinh Phạm Thiên Thỉnh Phật](/blog/ma78-kinh-pham-thien-thinh-phat-pham-thien-thinh-phat-kinh/) · [MA79 - Kinh Hữu Thắng Thiên](/blog/ma79-kinh-huu-thang-thien-huu-thang-thien-kinh/) · MA80 - Kinh Ca-hi-na (chưa có bài) · [MA81 - Kinh Niệm Thân](/blog/ma81-kinh-niem-than-niem-than-kinh/)
+
+Phẩm trước, phẩm Vương tương ưng (MA58-71): bắt đầu từ [MA58 - Kinh Thất Bảo](/blog/ma58-kinh-that-bao-that-bao-kinh/), kết thúc ở [MA71 - Kinh Tì-tứ](/blog/ma71-kinh-ti-tu-ti-tu-kinh/).
+
 ## Bối cảnh
 
 Kinh là bài đầu của **phẩm Trường Thọ Vương** (<span class="han">長壽王品</span> <span class="hanviet-inline">(Trường Thọ Vương phẩm)</span>, quyển 17) Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">長壽王本起經第一竟（九千二百一十八字）</span> <span class="hanviet-inline">(Trường Thọ Vương bản khởi kinh đệ nhất cánh (cửu thiên nhị bách nhất thập bát tự))</span> — "hết Kinh Trường Thọ Vương Bổn Khởi, bài thứ nhất (9.218 chữ)". Chữ "bổn khởi" (<span class="han">本起</span> <span class="hanviet-inline">(bản khởi)</span>) chỉ một truyện "khởi nguyên" kể về đời trước. Đầu phẩm có bài **kệ tóm tắt** liệt kê tên các kinh trong phẩm ("Trường thọ, Thiên, Bát niệm…").

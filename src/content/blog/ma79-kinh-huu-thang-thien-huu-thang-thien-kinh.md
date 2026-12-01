@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN127 - Kinh A-na-luật (Anuruddha)](/blog/mn127-kinh-a-na-luat-anuruddha/). Điểm khác lớn nhất: bản Hán triển khai **ba loài Quang thiên** với ba nhân và ba ảnh dụ riêng (ruồi–đèn, hoa sen, đèn dầu), còn bản Pāḷi gom thành bốn hữu sanh trên hai trục (rộng–hẹp, trong–đục); bản Hán cũng dọn trai **sau** khi giảng, bản Pāḷi dọn **trước**.
 
+## Phẩm Trường Thọ Vương trên site
+
+[MA72 - Kinh Trường Thọ Vương Bổn Khởi](/blog/ma72-dai-nghiep-phan-biet/) · [MA73 - Kinh Thiên](/blog/ma73-kinh-thien-thien-kinh/) · [MA74 - Kinh Bát Niệm](/blog/ma74-kinh-bat-niem-bat-niem-kinh/) · [MA75 - Kinh Tịnh Bất Động Đạo](/blog/ma75-kinh-tinh-bat-dong-dao-tinh-bat-dong-dao-kinh/) · [MA76 - Kinh Úc-già-chi-la](/blog/ma76-kinh-uc-gia-chi-la-uc-gia-chi-la-kinh/) · [MA77 - Kinh Sa-kê-đế Tam Tộc Tánh Tử](/blog/ma77-kinh-sa-ke-de-tam-toc-tanh-tu-sa-ke-de-tam-toc-tanh-tu-kinh/) · [MA78 - Kinh Phạm Thiên Thỉnh Phật](/blog/ma78-kinh-pham-thien-thinh-phat-pham-thien-thinh-phat-kinh/) · **MA79 - Kinh Hữu Thắng Thiên** · MA80 - Kinh Ca-hi-na (chưa có bài) · [MA81 - Kinh Niệm Thân](/blog/ma81-kinh-niem-than-niem-than-kinh/)
+
+Phẩm trước, phẩm Vương tương ưng (MA58-71): bắt đầu từ [MA58 - Kinh Thất Bảo](/blog/ma58-kinh-that-bao-that-bao-kinh/), kết thúc ở [MA71 - Kinh Tì-tứ](/blog/ma71-kinh-ti-tu-ti-tu-kinh/).
+
 ## Bối cảnh
 
 Kinh này do một vị đại đệ tử giảng, không phải Đức Phật. Người giảng là [Tôn giả A-na-luật-đà](/tra-cuu/anuruddha/) (*Anuruddha*, âm Hán-Việt của <span class="han">阿那律陀</span>) — bậc được tôn là đệ nhất thiên nhãn; người thưa hỏi là một gia chủ giàu có tên **Tiên Dư Tài Chủ** (<span class="han">仙餘財主</span>). Bài nằm trong *Phẩm Trường Thọ Vương* (<span class="han">長壽王品</span>, phẩm thứ 7) của Trung A-hàm, mang số 79, nhan đề Hán là <span class="han">有勝天經</span> <span class="hanviet-inline">(Hữu Thắng Thiên kinh)</span> — *Kinh Hữu Thắng Thiên*, nghĩa là "cõi trời có sự thù thắng (hơn kém)". Bản Việt dùng ở đây là bản dịch của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/); cuối kinh chữ Hán ghi số chữ là <span class="han">二千五百九十九字</span> <span class="hanviet-inline">(nhị thiên ngũ bách cửu thập cửu tự)</span> (2.599 chữ). Bối cảnh vẫn là [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng Lâm](/tra-cuu/ky-vien/) (<span class="han">勝林</span>, tức Kỳ-đà-lâm / Jetavana trong Hán tạng) vườn Cấp Cô Độc.

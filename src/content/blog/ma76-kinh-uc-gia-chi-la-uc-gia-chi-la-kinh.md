@@ -1,0 +1,126 @@
+---
+title: "MA76 - Kinh Úc-già-chi-la (Trung A-hàm 76, tương đương AN8.63, SN47.3)"
+seoTitle: "MA76 - Kinh Úc-già-chi-la: pháp lược thuyết"
+description: "Một tỳ-kheo xin Phật dạy pháp ngắn gọn. Phật dạy tu định qua bốn niệm xứ, các loại định và tâm từ. Vị ấy sống một mình, chứng A-la-hán. Trung A-hàm 76."
+pubDate: 2026-12-01T01:53:00-06:00
+category: "kinh-dien"
+subcategory: "trung-a-ham"
+tags: ["trung-a-ham", "ma76", "pham-truong-tho-vuong", "han-tang", "tu-niem-xu", "dinh", "tu-vo-luong-tam", "an8-63", "sn47-3"]
+work: "Madhyama Āgama (Trung A-hàm 中阿含), T26 - kinh số 76"
+heroImage: "/images/posts/ma76-hero-v1.webp"
+heroAlt: "Một vị tỳ-kheo đến đảnh lễ Đức Phật đang ngồi giữa rừng cùng chúng tăng - Kinh Úc-già-chi-la, Trung A-hàm 76"
+faq:
+  - { q: "Kinh Úc-già-chi-la (MA76) dạy gì?", a: "Một tỳ-kheo xin Phật dạy pháp tóm tắt để về sống một mình tu tập. Phật dạy: an trú tâm bên trong, quán thân, thọ, tâm, pháp ở trong, ở ngoài, cả trong lẫn ngoài; tu định ấy trong mọi oai nghi; tu các loại định có tầm có tứ, không tầm không tứ, câu hữu với hỷ, lạc, xả; rồi tu tâm từ biến mãn khắp nơi." }
+  - { q: "Kết quả của người tu theo lời dạy này là gì?", a: "Phật nói người ấy đi phương nào cũng an lạc, pháp thiện ngày đêm tăng trưởng, và trong hai quả chắc chắn được một: đắc cứu cánh trí ngay đời này, hoặc nếu còn dư thì chứng A-na-hàm. Vị tỳ-kheo trong kinh đã đắc A-la-hán." }
+  - { q: "Úc-già-chi-la là gì?", a: "Là tên nơi Phật trú khi nói kinh, bên bờ hồ Hằng thủy. Tên kinh lấy theo địa danh, không phải tên người." }
+  - { q: "MA76 tương đương kinh Pāḷi nào?", a: "Theo /api/parallels của SuttaCentral, MA76 tương đương AN8.63 (Saṁkhittasutta, Tăng Chi Bộ) và SN47.3 (Bhikkhusutta, Tương Ưng Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
+source: "CBETA T26 (Trung A-hàm), quyển 18, kinh số 76 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.63, SN47.3 (SuttaCentral)"
+draft: false
+---
+
+> **Tóm tắt nhanh:** <span class="han">郁伽支羅經</span> <span class="hanviet-inline">(uất (Úc, úc) già chi la kinh)</span> (*Kinh Úc-già-chi-la*). Một tỳ-kheo xin Phật dạy **pháp ngắn gọn**. Phật dạy tu định qua [bốn niệm xứ](/tra-cuu/tu-niem-xu/), các loại định, rồi tâm từ. Vị ấy về sống một mình, chứng A-la-hán.
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** Tăng Chi Bộ **AN8.63** (Saṁkhittasutta) và Tương Ưng Bộ **SN47.3** (Bhikkhusutta) (xem [suttacentral.net/ma76](https://suttacentral.net/ma76)). Không có kinh Trung Bộ (MN), cũng không có kinh Trường Bộ (DN) tương đương.
+
+## Phẩm Trường Thọ Vương trên site
+
+[MA72 - Kinh Trường Thọ Vương Bổn Khởi](/blog/ma72-dai-nghiep-phan-biet/) · [MA73 - Kinh Thiên](/blog/ma73-kinh-thien-thien-kinh/) · [MA74 - Kinh Bát Niệm](/blog/ma74-kinh-bat-niem-bat-niem-kinh/) · [MA75 - Kinh Tịnh Bất Động Đạo](/blog/ma75-kinh-tinh-bat-dong-dao-tinh-bat-dong-dao-kinh/) · **MA76 - Kinh Úc-già-chi-la** · [MA77 - Kinh Sa-kê-đế Tam Tộc Tánh Tử](/blog/ma77-kinh-sa-ke-de-tam-toc-tanh-tu-sa-ke-de-tam-toc-tanh-tu-kinh/) · [MA78 - Kinh Phạm Thiên Thỉnh Phật](/blog/ma78-kinh-pham-thien-thinh-phat-pham-thien-thinh-phat-kinh/) · [MA79 - Kinh Hữu Thắng Thiên](/blog/ma79-kinh-huu-thang-thien-huu-thang-thien-kinh/) · MA80 - Kinh Ca-hi-na (chưa có bài) · [MA81 - Kinh Niệm Thân](/blog/ma81-kinh-niem-than-niem-than-kinh/)
+
+Phẩm trước, phẩm Vương tương ưng (MA58-71): bắt đầu từ [MA58 - Kinh Thất Bảo](/blog/ma58-kinh-that-bao-that-bao-kinh/), kết thúc ở [MA71 - Kinh Tì-tứ](/blog/ma71-kinh-ti-tu-ti-tu-kinh/).
+
+## Bối cảnh
+
+Phật ở Úc-già-chi-la, bên bờ hồ Hằng thủy. Một tỳ-kheo buổi xế chiều xả thiền, đến đảnh lễ Phật. Đây là kinh thứ năm của phẩm Trường Thọ Vương, sau [MA75 Kinh Tịnh Bất Động Đạo](/blog/ma75-kinh-tinh-bat-dong-dao-tinh-bat-dong-dao-kinh/). Ghi chú cuối kinh của CBETA: 1.206 chữ.
+
+Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+
+## Lời xin
+
+<div class="kinh"><div class="kinh-head">Xin pháp ngắn gọn - MA 76</div><div class="kinh-body">
+<p class="han">世尊！唯願為我善略說法。從法世尊聞已，在遠離獨住，心無放逸，修行精勤。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn! Duy nguyện vị (vi, vy) ngã thiện lược thuyết (duyệt, thuế) pháp. Tùng (thung, tung, tòng, túng, tụng) pháp Thế Tôn văn dĩ, tại viễn ly độc trụ, tâm vô phóng dật, tu hành (hạnh, hàng, hạng) tinh cần.</p>
+<p class="viet">Bạch Thế Tôn, mong Thế Tôn khéo léo thuyết pháp ngắn gọn cho con. Được nghe pháp Đức Thế Tôn dạy, con sẽ sống cô độc tại nơi xa vắng, tâm không phóng dật, tu hành tinh cần.</p>
+<span class="kinh-cite">MA 76 - T26 0543c05–c07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma76/vi/tue_sy" target="_blank" rel="noopener">ma76/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_018" target="_blank" rel="noopener">CBETA T0026_018</a></span>
+</div></div>
+
+## Quán thân
+
+<div class="kinh"><div class="kinh-head">Quán thân trong, ngoài - MA 76</div><div class="kinh-body">
+<p class="han">比丘！當如是學，令心得住，在內不動無量善修，復觀內身如身，行極精勤，立正念、正智，善自御心，令離慳貪，意無憂慼。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo! Đương (đáng) như thị học, lệnh (linh) tâm đắc trụ, tại nội bất động vô lượng (lương) thiện tu, phục (phúc) quán (quan) nội thân như thân, hành (hạnh, hàng, hạng) cực tinh cần, lập chính niệm, chính trí, thiện tự ngự tâm, lệnh ly xan tham, ý vô ưu thích.</p>
+<p class="viet">Tỳ-kheo hãy tu học như vậy, để khiến được an trú bên trong, bất động, vô lượng, khéo tu tập. Lại quán thân nơi nội thân, thực hành hết sức tinh cần, vững chánh niệm chánh trí, khéo tự chế ngự tâm, khiến lìa bỏn sẻn tham lam, ý không sầu não.</p>
+<span class="kinh-cite">MA 76 - T26 0543c12–c15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma76/vi/tue_sy" target="_blank" rel="noopener">ma76/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_018" target="_blank" rel="noopener">CBETA T0026_018</a></span>
+</div></div>
+
+Rồi quán thân ở ngoài, quán thân cả trong lẫn ngoài, cùng một công thức.
+
+## Tu định trong mọi oai nghi
+
+<div class="kinh"><div class="kinh-head">Định ấy khi đi, khi đến - MA 76</div><div class="kinh-body">
+<p class="han">比丘！如此之定，去時、來時當善修習，住時、坐時、臥時、眠時、寤時、眠寤時亦當修習。復次，亦當修習有覺有觀定、無覺少觀定，修習無覺無觀定，亦當修習喜共俱定、樂共俱定、定共俱定，修習捨共俱定。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo! Như thử chi định, khứ thời, lai thời đương (đáng) thiện tu tập, trụ thời, tọa thời, ngọa thời, miên thời, ngụ thời, miên ngụ thời diệc đương tu tập. Phục (phúc) thứ, diệc đương tu tập hữu giác hữu quán (quan) định, vô giác thiểu (thiếu) quán định, tu tập vô giác vô quán định, diệc đương tu tập hỷ cộng câu định, lạc (nhạc, nhạo) cộng câu định, định cộng câu định, tu tập xả cộng câu định.</p>
+<p class="viet">Này Tỳ-kheo, với định như vậy, khi tới, khi lui, hãy khéo tu tập; lúc đứng, lúc ngồi, lúc nằm, lúc ngủ, lúc thức, lúc tỉnh dậy, cũng đều tu tập như vậy.</p>
+<p class="viet">“Lại nữa, cũng nên tu tập định có tầm có tứ, định không tầm chỉ tứ, tu tập định không tầm không tứ; cũng nên tu tập về định câu hữu với hỷ, định câu hữu với lạc, định câu hữu với định, định câu hữu với xả.</p>
+<span class="kinh-cite">MA 76 - T26 0543c18–c23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma76/vi/tue_sy" target="_blank" rel="noopener">ma76/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_018" target="_blank" rel="noopener">CBETA T0026_018</a></span>
+</div></div>
+
+## Bốn tầng, rồi tâm từ
+
+| Tầng | Đối tượng quán | Câu Hán |
+|---|---|---|
+| 1 | Thân | <span class="han">觀內身如身</span> <span class="hanviet-inline">(quán (quan) nội thân như thân)</span> |
+| 2 | Thọ | <span class="han">觀內覺如覺</span> <span class="hanviet-inline">(quán (quan) nội giác như giác)</span> |
+| 3 | Tâm | <span class="han">觀內心如心</span> <span class="hanviet-inline">(quán (quan) nội tâm như tâm)</span> |
+| 4 | Pháp | <span class="han">觀內法如法</span> <span class="hanviet-inline">(quán (quan) nội pháp như pháp)</span> |
+| 5 | Tâm từ biến mãn mười phương | <span class="han">心當與慈俱</span> <span class="hanviet-inline">(tâm đương (đáng) dữ từ câu)</span> |
+
+Mỗi tầng chỉ bắt đầu khi tầng trước đã <span class="han">極善修</span> <span class="hanviet-inline">(cực thiện tu)</span>; sau mỗi tầng, Phật lặp lại lời dặn tu định trong mọi oai nghi.
+
+## Hai quả, được một
+
+<div class="kinh"><div class="kinh-head">Hai quả - MA 76</div><div class="kinh-body">
+<p class="han">汝於二果必得其一，或於現世得究竟智，或復有餘得阿那含。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ ư nhị quả tất đắc kỳ nhất, hoặc ư hiện thế đắc cứu cánh trí, hoặc phục (phúc) hữu dư đắc A-na-hàm. ”</p>
+<p class="viet">thì trong hai quả, chắc chắn sẽ đắc một, hoặc ngay trong đời này đắc cứu cánh trí. Hoặc nếu còn hữu dư thì chứng đắc A-na-hàm”.</p>
+<span class="kinh-cite">MA 76 - T26 0544b09–b10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma76/vi/tue_sy" target="_blank" rel="noopener">ma76/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_018" target="_blank" rel="noopener">CBETA T0026_018</a></span>
+</div></div>
+
+Vị tỳ-kheo thọ trì, về sống một mình, tinh cần, và:
+
+<div class="kinh"><div class="kinh-head">Đắc A-la-hán - MA 76</div><div class="kinh-body">
+<p class="han">彼尊者知法已至，得阿羅訶。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ tôn giả tri pháp dĩ chí, đắc A-la-ha.</p>
+<p class="viet">Tôn giả đã biết pháp, đắc A-la-hán.</p>
+<span class="kinh-cite">MA 76 - T26 0544b18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma76/vi/tue_sy" target="_blank" rel="noopener">ma76/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_018" target="_blank" rel="noopener">CBETA T0026_018</a></span>
+</div></div>
+
+## Giải thích
+
+**1. "Pháp ngắn gọn" mà không ngắn.** Lời xin là <span class="han">善略說法</span> <span class="hanviet-inline">(thiện lược thuyết (duyệt, thuế) pháp)</span>, nhưng điều Phật dạy là cả một lộ trình: [quán thân](/tra-cuu/than-niem-xu/), [quán thọ](/tra-cuu/tho-niem-xu/), [quán tâm](/tra-cuu/tam-niem-xu/), [quán pháp](/tra-cuu/phap-niem-xu/), rồi [tâm vô lượng](/tra-cuu/tu-vo-luong-tam/). Cái "ngắn" là ở công thức lặp lại: mỗi tầng một câu, cùng một khuôn.
+
+**2. Niệm xứ được gọi là "định".** Kinh gọi việc quán thân là <span class="han">此之定</span> <span class="hanviet-inline">(thử chi định)</span>, rồi nối ngay với các loại định có tầm có tứ, không tầm chỉ tứ, không tầm không tứ, câu hữu với hỷ, lạc, xả. Niệm xứ ở đây là nền của định, không tách riêng.
+
+**3. Công thức ở MA74.** Ba hệ quả cuối, đi phương nào cũng an lạc, pháp thiện không thoái, hai quả được một, trùng nguyên văn với lời Phật dạy A-na-luật-đà ở [MA74 Kinh Bát Niệm](/blog/ma74-kinh-bat-niem-bat-niem-kinh/).
+
+> **Ghi chú đối chiếu:** Bản Việt trên SuttaCentral ([suttacentral.net/ma76/vi/tue_sy](https://suttacentral.net/ma76/vi/tue_sy)) có vài chỗ khác bản Hán. Ở các tầng sau, bản Hán lặp đủ câu <span class="han">有覺有觀定、無覺少觀定</span> <span class="hanviet-inline">(hữu giác hữu quán (quan) định, vô giác thiểu (thiếu) quán định)</span>, bản Việt có chỗ chỉ ghi các định câu hữu với hỷ, lạc, định, xả. Đoạn tâm vô lượng, bản Hán có câu <span class="han">如是悲、喜心與捨俱</span> <span class="hanviet-inline">(như thị bi, hỷ tâm dữ xả câu)</span>, bản Việt chỉ dịch tâm từ. <span class="han">恒水池岸</span> <span class="hanviet-inline">(hằng thủy trì ngạn)</span> bản Việt dịch "bờ hồ Hằng thủy". Bài ghi lại, không sửa nguyên văn.
+
+## Đối chiếu các tạng
+
+- **Theo SuttaCentral:** tương đương Tăng Chi Bộ **AN8.63** Saṁkhittasutta ([suttacentral.net/an8.63](https://suttacentral.net/an8.63)) và Tương Ưng Bộ **SN47.3** Bhikkhusutta ([suttacentral.net/sn47.3](https://suttacentral.net/sn47.3)). Không có kinh Trung Bộ (MN), không có kinh Trường Bộ (DN) tương đương.
+
+## Tra cứu trong bài
+
+- **Khái niệm:** [Tứ niệm xứ](/tra-cuu/tu-niem-xu/) · [Thân niệm xứ](/tra-cuu/than-niem-xu/) · [Thọ niệm xứ](/tra-cuu/tho-niem-xu/) · [Tâm niệm xứ](/tra-cuu/tam-niem-xu/) · [Pháp niệm xứ](/tra-cuu/phap-niem-xu/) · [Tứ vô lượng tâm](/tra-cuu/tu-vo-luong-tam/) · [A-la-hán](/tra-cuu/a-la-han/)
+- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Mục lục:** [Trung A-hàm](/trung-a-ham/)
+
+<!-- coverage: ¶1=bối cảnh (tóm); ¶2=lời xin (trích); ¶3=quán thân + định (trích); ¶4-6=thọ, tâm, pháp (bảng tóm); ¶7=tâm từ (bảng tóm); ¶8=ba hệ quả (trích hai quả); ¶9=đắc A-la-hán (trích) -->
+
+<!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
+
+## Nguồn tham khảo
+
+- Hán: Trung A-hàm, T26, quyển 18, kinh số 76: [CBETA T0026_018](https://cbetaonline.dila.edu.tw/zh/T0026_018)
+- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma76/vi/tue_sy](https://suttacentral.net/ma76/vi/tue_sy)
+- Danh mục kinh tương đương: [suttacentral.net/ma76](https://suttacentral.net/ma76)
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

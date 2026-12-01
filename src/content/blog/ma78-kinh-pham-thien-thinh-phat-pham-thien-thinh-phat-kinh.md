@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN49 - Kinh Phạm Thiên Cầu Thỉnh (Brahmanimantanika Sutta)](/blog/mn49-kinh-pham-thien-cau-thinh-brahmanimantanika/). Khác lớn nhất: bản Pāḷi đặt tên Phạm thiên là **Baka** và có khuôn "thắng tri mười ba đối tượng mà không chấp thủ" cùng câu *viññāṇaṁ anidassanaṁ* nổi tiếng; bản Hán để Phạm thiên **vô danh**, thay bằng lối giảng "biết đất mà không chấp đất là ta" và một bài kệ bốn câu khác hẳn.
 
+## Phẩm Trường Thọ Vương trên site
+
+[MA72 - Kinh Trường Thọ Vương Bổn Khởi](/blog/ma72-dai-nghiep-phan-biet/) · [MA73 - Kinh Thiên](/blog/ma73-kinh-thien-thien-kinh/) · [MA74 - Kinh Bát Niệm](/blog/ma74-kinh-bat-niem-bat-niem-kinh/) · [MA75 - Kinh Tịnh Bất Động Đạo](/blog/ma75-kinh-tinh-bat-dong-dao-tinh-bat-dong-dao-kinh/) · [MA76 - Kinh Úc-già-chi-la](/blog/ma76-kinh-uc-gia-chi-la-uc-gia-chi-la-kinh/) · [MA77 - Kinh Sa-kê-đế Tam Tộc Tánh Tử](/blog/ma77-kinh-sa-ke-de-tam-toc-tanh-tu-sa-ke-de-tam-toc-tanh-tu-kinh/) · **MA78 - Kinh Phạm Thiên Thỉnh Phật** · [MA79 - Kinh Hữu Thắng Thiên](/blog/ma79-kinh-huu-thang-thien-huu-thang-thien-kinh/) · MA80 - Kinh Ca-hi-na (chưa có bài) · [MA81 - Kinh Niệm Thân](/blog/ma81-kinh-niem-than-niem-than-kinh/)
+
+Phẩm trước, phẩm Vương tương ưng (MA58-71): bắt đầu từ [MA58 - Kinh Thất Bảo](/blog/ma58-kinh-that-bao-that-bao-kinh/), kết thúc ở [MA71 - Kinh Tì-tứ](/blog/ma71-kinh-ti-tu-ti-tu-kinh/).
+
 ## Bối cảnh
 
 Khác với bản Pāḷi — nơi Thế Tôn **tự thuật** lại cho các Tỳ-kheo một chuyện cũ — bản Hán kể thẳng sự việc như người ngoài nhìn vào. Kinh thuộc quyển 19, phẩm **Trường Thọ Vương** (<span class="han">長壽王品</span> <span class="hanviet-inline">(trường thọ vương phẩm)</span>) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">梵天請佛經第七竟（三千九十字）</span> <span class="hanviet-inline">(Phạm Thiên Thỉnh Phật kinh đệ thất cánh (tam thiên cửu thập tự))</span> — "hết Kinh Phạm Thiên Thỉnh Phật, bài thứ bảy (3.090 chữ)". Nơi mở đầu là nước Xá-vệ (<span class="han">舍衛國</span> <span class="hanviet-inline">(Xá-vệ quốc)</span>, Sāvatthī), rừng Thắng Lâm (<span class="han">勝林</span>, tức [Kỳ-đà-lâm](/tra-cuu/ky-vien/), Jetavana), vườn [Cấp Cô Độc](/tra-cuu/anathapindika/).

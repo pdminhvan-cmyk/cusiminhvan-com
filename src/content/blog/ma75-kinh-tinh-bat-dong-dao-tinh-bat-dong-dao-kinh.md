@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN106 - Kinh Bất Động Lợi Ích (Āneñjasappāya Sutta)](/blog/mn106-kinh-bat-dong-loi-ich-anenjasappaya/). Điểm khác lớn nhất: MA75 gọi đạo lộ thứ bảy là "Tịnh vô tưởng đạo" đưa đến **Vô tưởng (xứ)** và không có ảnh dụ "nương tựa vượt dòng bộc lưu" của MN106, nơi đích cao nhất là Phi tưởng phi phi tưởng xứ.
 
+## Phẩm Trường Thọ Vương trên site
+
+[MA72 - Kinh Trường Thọ Vương Bổn Khởi](/blog/ma72-dai-nghiep-phan-biet/) · [MA73 - Kinh Thiên](/blog/ma73-kinh-thien-thien-kinh/) · [MA74 - Kinh Bát Niệm](/blog/ma74-kinh-bat-niem-bat-niem-kinh/) · **MA75 - Kinh Tịnh Bất Động Đạo** · [MA76 - Kinh Úc-già-chi-la](/blog/ma76-kinh-uc-gia-chi-la-uc-gia-chi-la-kinh/) · [MA77 - Kinh Sa-kê-đế Tam Tộc Tánh Tử](/blog/ma77-kinh-sa-ke-de-tam-toc-tanh-tu-sa-ke-de-tam-toc-tanh-tu-kinh/) · [MA78 - Kinh Phạm Thiên Thỉnh Phật](/blog/ma78-kinh-pham-thien-thinh-phat-pham-thien-thinh-phat-kinh/) · [MA79 - Kinh Hữu Thắng Thiên](/blog/ma79-kinh-huu-thang-thien-huu-thang-thien-kinh/) · MA80 - Kinh Ca-hi-na (chưa có bài) · [MA81 - Kinh Niệm Thân](/blog/ma81-kinh-niem-than-niem-than-kinh/)
+
+Phẩm trước, phẩm Vương tương ưng (MA58-71): bắt đầu từ [MA58 - Kinh Thất Bảo](/blog/ma58-kinh-that-bao-that-bao-kinh/), kết thúc ở [MA71 - Kinh Tì-tứ](/blog/ma71-kinh-ti-tu-ti-tu-kinh/).
+
 ## Bối cảnh
 
 Giống bản Pāḷi, Kinh Tịnh Bất Động Đạo không có câu chuyện dẫn nhập: Đức Phật chủ động gọi chúng Tỳ-kheo rồi giảng ngay. Nơi chốn là [Kiếm-ma-sắt-đàm](/tra-cuu/kammasadhamma/) (Pāḷi *Kammāsadhamma*), một đô ấp của dân [Câu-lâu](/tra-cuu/kuru/) (*Kuru*) — tên Hán phiên là <span class="han">劒磨瑟曇</span> <span class="hanviet-inline">(Kiếm-ma-sắt-đàm)</span> thuộc <span class="han">拘樓</span>. Bản Hán do Tăng-già-đề-bà (*Saṅghadeva*) dịch vào đời Đông Tấn (397–398), bản Việt của Hòa thượng [Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), toàn kinh dài khoảng một ngàn bảy trăm tám mươi bảy chữ Hán.
