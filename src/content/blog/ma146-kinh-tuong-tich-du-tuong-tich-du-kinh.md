@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN27 - Tiểu Kinh Dụ Dấu Chân Voi (Cūḷahatthipadopama Sutta)](/blog/mn27-tieu-kinh-du-dau-chan-voi-culahatthipadopama/). Điểm khác lớn nhất: bản Hán đi thẳng từ **bốn thiền** tới **lậu tận trí** — *không có* túc mạng minh và thiên nhãn minh như bản Pāḷi (MN27 đủ ba minh); và con voi chỉ để lại **dấu chân** to dần (ba con voi cái), không có vết cọ xát, vết ngà, cành gãy như MN27.
 
+## Phẩm Phạm Chí trên site
+
+[MA142 - Kinh Vũ Thế](/blog/ma142-kinh-vu-the-vu-the-kinh/) · [MA143 - Kinh Thương-ca-la](/blog/ma143-kinh-thuong-ca-la-thuong-ca-la-kinh/) · [MA144 - Kinh Toán Số Mục-kiền-liên](/blog/ma144-kinh-toan-so-muc-kien-lien-toan-so-muc-kien-lien-kinh/) · [MA145 - Kinh Cù-mặc Mục-kiền-liên](/blog/ma145-kinh-cu-mac-muc-kien-lien-cu-mac-muc-kien-lien-kinh/) · **MA146 - Kinh Tượng Tích Dụ** · [MA147 - Kinh Văn Đức](/blog/ma147-kinh-van-duc-van-duc-kinh/) · MA148 (chưa có bài) · MA149 (chưa có bài) · [MA150 - Kinh Uất-sấu-ca-la](/blog/ma150-kinh-uat-sau-ca-la-uat-sau-ca-la-kinh/) · [MA151 - Kinh Phạm Chí A-nhiếp-hòa](/blog/ma151-kinh-pham-chi-a-nhiep-hoa-pham-chi-a-nhiep-hoa-kinh/)
+
+Phẩm trước, Đại phẩm (MA117-141): bắt đầu từ [MA117 - Kinh Nhu Nhuyến](/blog/ma117-kinh-nhu-nhuyen-nhu-nhuyen-kinh/), kết thúc ở [MA141 - Kinh Dụ](/blog/ma141-kinh-du-du-kinh/). Phẩm kế tiếp, phẩm Phạm Chí phần sau (từ MA152): bắt đầu từ [MA152 - Kinh Anh Vũ](/blog/ma152-kinh-anh-vu-anh-vu-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc **Chương 12 — Phẩm Phạm chí** (<span class="han">梵志品</span> <span class="hanviet-inline">(phạm chí phẩm)</span>) của Trung A-hàm, Hán dịch do ngài Tăng-già-đề-bà (Saṅghadeva) đời Đông Tấn, bản Việt HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/); cuối kinh ghi "<span class="han">二千九百八十八字</span> <span class="hanviet-inline">(nhị thiên cửu bách bát thập bát tự)</span>" — hai nghìn chín trăm tám mươi tám chữ. Chuyện mở ra tại [Xá-vệ](/tra-cuu/savatthi/), trong rừng Thắng Lâm thuộc [vườn Cấp Cô Độc](/tra-cuu/anathapindika/). Hai nhân vật dẫn chuyện là **Dị học Ti-lô** (<span class="han">卑盧異學</span> <span class="hanviet-inline">(ti lư dị học)</span>; Pāḷi *Pilotika*, một du sĩ trẻ thuộc dòng họ Bà-ta — *Vacchāyana*) và **Bà-la-môn Sanh Văn** (<span class="han">生聞</span> <span class="hanviet-inline">(sinh văn)</span>; Pāḷi *Jāṇussoṇi*, một Bà-la-môn lỗi lạc thường ở Xá-vệ, hay đến thảo luận với Phật). Người ngoài giáo đoàn gọi Phật là "Sa-môn Cù-đàm".

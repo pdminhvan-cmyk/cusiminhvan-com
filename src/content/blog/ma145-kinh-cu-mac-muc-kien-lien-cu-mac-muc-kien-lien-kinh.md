@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN108 - Kinh Gopaka Moggallāna](/blog/mn108-kinh-gopaka-moggallana-gopakamoggallana/). Điểm khác lớn nhất: bản Hán kể **mười pháp đáng tôn kính** theo một danh sách khác (có thiện tri thức, viễn ly, tĩnh tọa, chánh niệm, tinh tấn, trí tuệ — không phải sáu thắng trí như bản Pāḷi), và có thêm phần A-nan trả lời về **ba giải thoát** cùng bữa cơm cúng dường ở cuối mà bản Pāḷi không có.
 
+## Phẩm Phạm Chí trên site
+
+[MA142 - Kinh Vũ Thế](/blog/ma142-kinh-vu-the-vu-the-kinh/) · [MA143 - Kinh Thương-ca-la](/blog/ma143-kinh-thuong-ca-la-thuong-ca-la-kinh/) · [MA144 - Kinh Toán Số Mục-kiền-liên](/blog/ma144-kinh-toan-so-muc-kien-lien-toan-so-muc-kien-lien-kinh/) · **MA145 - Kinh Cù-mặc Mục-kiền-liên** · [MA146 - Kinh Tượng Tích Dụ](/blog/ma146-kinh-tuong-tich-du-tuong-tich-du-kinh/) · [MA147 - Kinh Văn Đức](/blog/ma147-kinh-van-duc-van-duc-kinh/) · MA148 (chưa có bài) · MA149 (chưa có bài) · [MA150 - Kinh Uất-sấu-ca-la](/blog/ma150-kinh-uat-sau-ca-la-uat-sau-ca-la-kinh/) · [MA151 - Kinh Phạm Chí A-nhiếp-hòa](/blog/ma151-kinh-pham-chi-a-nhiep-hoa-pham-chi-a-nhiep-hoa-kinh/)
+
+Phẩm trước, Đại phẩm (MA117-141): bắt đầu từ [MA117 - Kinh Nhu Nhuyến](/blog/ma117-kinh-nhu-nhuyen-nhu-nhuyen-kinh/), kết thúc ở [MA141 - Kinh Dụ](/blog/ma141-kinh-du-du-kinh/). Phẩm kế tiếp, phẩm Phạm Chí phần sau (từ MA152): bắt đầu từ [MA152 - Kinh Anh Vũ](/blog/ma152-kinh-anh-vu-anh-vu-kinh/).
+
 ## Bối cảnh
 
 Khác với phần lớn kinh trong A-hàm, MA145 diễn ra **sau khi Đức Phật đã diệt độ**: người trả lời không còn là Thế Tôn mà là thị giả thân cận của Ngài — Tôn giả [A-nan](/tra-cuu/ananda/). Bối cảnh là thành [Vương xá](/tra-cuu/vuong-xa/) (Rājagaha), nơi đại thần [Vũ Thế](/tra-cuu/vassakara/) (Vassakāra) của nước Ma-kiệt-đà đang cho tu bổ, chỉnh trị thành để **phòng ngừa dân Bạt-kỳ** (Vajjī). Ông sai một người làm ruộng tên [Cù-mặc Mục-kiền-liên](/tra-cuu/gopaka-moggallana/) ra trông coi công trường ở Trúc lâm. Một buổi sáng còn quá sớm để khất thực, Tôn giả A-nan ghé qua chỗ người làm ruộng ấy.

@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN107 - Kinh Gaṇaka Moggallāna](/blog/mn107-kinh-ganaka-moggallana-ganakamoggallana/). Cùng cuộc đối thoại, cùng ví dụ con đường đến Vương xá, nhưng chuỗi bước tu khác nhau: bản Hán MA144 đặt **quán tứ niệm xứ** làm một bước và không tách riêng hai bước "tiết độ ăn uống" với "chú tâm cảnh giác" như bản Pāḷi.
 
+## Phẩm Phạm Chí trên site
+
+[MA142 - Kinh Vũ Thế](/blog/ma142-kinh-vu-the-vu-the-kinh/) · [MA143 - Kinh Thương-ca-la](/blog/ma143-kinh-thuong-ca-la-thuong-ca-la-kinh/) · **MA144 - Kinh Toán Số Mục-kiền-liên** · [MA145 - Kinh Cù-mặc Mục-kiền-liên](/blog/ma145-kinh-cu-mac-muc-kien-lien-cu-mac-muc-kien-lien-kinh/) · [MA146 - Kinh Tượng Tích Dụ](/blog/ma146-kinh-tuong-tich-du-tuong-tich-du-kinh/) · [MA147 - Kinh Văn Đức](/blog/ma147-kinh-van-duc-van-duc-kinh/) · MA148 (chưa có bài) · MA149 (chưa có bài) · [MA150 - Kinh Uất-sấu-ca-la](/blog/ma150-kinh-uat-sau-ca-la-uat-sau-ca-la-kinh/) · [MA151 - Kinh Phạm Chí A-nhiếp-hòa](/blog/ma151-kinh-pham-chi-a-nhiep-hoa-pham-chi-a-nhiep-hoa-kinh/)
+
+Phẩm trước, Đại phẩm (MA117-141): bắt đầu từ [MA117 - Kinh Nhu Nhuyến](/blog/ma117-kinh-nhu-nhuyen-nhu-nhuyen-kinh/), kết thúc ở [MA141 - Kinh Dụ](/blog/ma141-kinh-du-du-kinh/). Phẩm kế tiếp, phẩm Phạm Chí phần sau (từ MA152): bắt đầu từ [MA152 - Kinh Anh Vũ](/blog/ma152-kinh-anh-vu-anh-vu-kinh/).
+
 ## Bối cảnh
 
 Kinh được thuyết tại [Xá-vệ](/tra-cuu/savatthi/) (*Sāvatthī*), trong giảng đường Lộc Tử Mẫu ở Đông Viên — <span class="han">東園鹿子母堂</span> <span class="hanviet-inline">(Đông Viên Lộc Tử Mẫu đường)</span>, tức tòa lâu đài nhiều tầng do nữ thí chủ Lộc Mẫu (Visākhā) dựng cúng, cũng là nơi thuyết bản Pāḷi tương đương MN107. Người đến hỏi là Bà-la-môn **Toán số Mục-kiền-liên** — <span class="han">算數目揵連</span>, tên dịch sát là "Mục-kiền-liên nhà toán số": *toán số* nghĩa là nghề tính đếm, kế toán, nên đây là một ông thầy dạy nghề tính toán, hoàn toàn khác với [Tôn giả Đại Mục-kiền-liên](/tra-cuu/moggallana/) (*Mahāmoggallāna*), vị đại đệ tử thần thông của Phật. Như mọi người ngoài đạo, ông gọi Thế Tôn là "Cù-đàm" (*Gotama*) hay "Sa-môn Cù-đàm".
