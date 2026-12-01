@@ -1,0 +1,137 @@
+---
+title: "MA56 - Kinh Di-hê (Trung A-hàm 56, tương đương AN9.3, Ud4.1)"
+seoTitle: "MA56 - Kinh Di-hê: năm pháp làm chín tâm giải thoát"
+description: "Di-hê bỏ Phật vào rừng tu một mình, liền khởi ba niệm ác. Phật dạy năm pháp làm chín tâm giải thoát và bốn pháp tu tiếp. Kinh Di-hê, Trung A-hàm 56."
+pubDate: 2026-12-01T00:40:00-06:00
+category: "kinh-dien"
+subcategory: "trung-a-ham"
+tags: ["trung-a-ham", "ma56", "pham-tap-tuong-ung", "han-tang", "tuong-duong-tang-chi", "thien-tri-thuc", "vo-thuong", "vo-nga"]
+work: "Madhyama Āgama (Trung A-hàm 中阿含), T26 - kinh số 56"
+heroImage: "/images/posts/ma56-hero-v1.webp"
+heroAlt: "Vị tỳ-kheo ngồi thiền một mình dưới gốc cây trong rừng, gợi chuyện Tôn giả Di-hê vào rừng tu tập - Kinh Di-hê, Trung A-hàm 56"
+faq:
+  - { q: "Kinh Di-hê (MA56) kể chuyện gì?", a: "Tôn giả Di-hê đang làm thị giả, xin Phật cho vào một khu rừng đẹp bên sông Kim-tì để tu. Phật bảo chờ có người thay, Di-hê vẫn xin đi. Vào rừng, Di-hê khởi ba niệm ác là dục, nhuế, hại, đành quay về bạch Phật. Phật dạy năm pháp làm chín tâm giải thoát và bốn pháp tu tiếp theo." }
+  - { q: "Năm pháp trong MA56 là gì?", a: "Tự mình là thiện tri thức và gần gũi thiện tri thức; giữ giới; được nghe những điều đáng nói như giới, định, tuệ, giải thoát; tinh tấn; tu trí tuệ quán sự hưng suy của các pháp. Pháp thứ nhất là nền của bốn pháp còn lại." }
+  - { q: "MA56 tương đương kinh Pāḷi nào?", a: "SuttaCentral ghi MA56 tương đương đầy đủ với AN9.3 (Meghiyasutta) và Ud4.1. Không có kinh Trung Bộ tương đương." }
+  - { q: "MA56 thuộc phẩm nào?", a: "MA56 là kinh thứ mười lăm của phẩm Tập tương ưng (習相應品), quyển 10 Trung A-hàm." }
+source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 56 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN9.3 (SuttaCentral)"
+draft: false
+---
+
+> **Tóm tắt nhanh:** <span class="han">彌醯經</span> <span class="hanviet-inline">(di hề (ê) kinh)</span> (*Kinh Di-hê*). Tôn giả Di-hê bỏ chỗ hầu [Đức Phật](/tra-cuu/duc-phat/) để vào rừng tu một mình, rồi bị ba niệm ác quấy nhiễu. Phật dạy năm pháp làm chín tâm giải thoát, đứng đầu là [thiện tri thức](/tra-cuu/thien-tri-thuc/), và bốn pháp tu tiếp: bất tịnh, từ, sổ tức, [vô thường](/tra-cuu/vo-thuong/). Được tưởng vô thường thì được tưởng [vô ngã](/tra-cuu/vo-nga/). **Không có kinh Trung Bộ tương đương.**
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** Pāḷi AN9.3, Ud4.1 (xem [suttacentral.net/ma56](https://suttacentral.net/ma56)). Không có kinh Trung Bộ tương đương.
+
+## Phẩm Tập tương ưng trên site
+
+[MA42 - Kinh Hà Nghĩa](/blog/ma42-kinh-ha-nghia-ha-nghia-kinh/) · [MA43 - Kinh Bất Tư](/blog/ma43-kinh-bat-tu-bat-tu-kinh/) · [MA44 - Kinh Niệm](/blog/ma44-kinh-niem-niem-kinh/) · [MA45 - Kinh Tàm Quý (1)](/blog/ma45-kinh-tam-quy-1-tam-quy-kinh/) · [MA46 - Kinh Tàm Quý (2)](/blog/ma46-kinh-tam-quy-2-tam-quy-kinh/) · [MA47 - Kinh Giới (1)](/blog/ma47-kinh-gioi-1-gioi-kinh/) · [MA48 - Kinh Giới (2)](/blog/ma48-kinh-gioi-2-gioi-kinh/) · [MA49 - Kinh Cung Kính (1)](/blog/ma49-kinh-cung-kinh-1-cung-kinh-kinh/) · [MA50 - Kinh Cung Kính (2)](/blog/ma50-kinh-cung-kinh-2-cung-kinh-kinh/) · [MA51 - Kinh Bổn Tế](/blog/ma51-kinh-bon-te-bon-te-kinh/) · [MA52 - Kinh Thực (1)](/blog/ma52-kinh-thuc-1-thuc-kinh/) · [MA53 - Kinh Thực (2)](/blog/ma53-kinh-thuc-2-thuc-kinh/) · [MA54 - Kinh Tận Trí](/blog/ma54-kinh-tan-tri-tan-tri-kinh/) · [MA55 - Kinh Niết-bàn](/blog/ma55-kinh-niet-ban-niet-ban-kinh/) · **MA56 - Kinh Di-hê** · [MA57 - Kinh Tức Vị Tỳ-kheo Thuyết](/blog/ma57-kinh-tuc-vi-ty-kheo-thuyet-tuc-vi-ty-kheo-thuyet-kinh/)
+
+Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA32 - Kinh Vị Tằng Hữu Pháp](/blog/ma32-kinh-vi-tang-huu-phap-vi-tang-huu-phap-kinh/). Phẩm kế tiếp, phẩm Vương tương ưng (MA58-71): bắt đầu từ [MA58 - Kinh Thất Bảo](/blog/ma58-kinh-that-bao-that-bao-kinh/).
+
+## Bối cảnh
+
+Phật ở nước Ma-kiệt-đà, trong hang ở rừng gần thôn Xà-đấu. Tôn giả Di-hê đang làm thị giả. Kinh dài 1.323 chữ Hán theo ghi chú cuối kinh của CBETA.
+
+Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+
+## Một khu rừng đẹp
+
+<div class="kinh"><div class="kinh-head">Di-hê thấy rừng - MA 56</div><div class="kinh-body">
+<p class="han">爾時，尊者彌醯為奉侍者。於是，尊者彌醯過夜平旦，著衣持鉢，入闍鬪村而行乞食。乞食已竟，往至金鞞河邊，見地平正，名好㮈林，金鞞河水極妙可樂，清泉徐流，冷暖和適，見已歡喜，便作是念：「此地平正，名好㮈林，金鞞河水極妙可樂，清泉徐流，冷暖和適，若族姓子欲學斷者，當於此處，我亦有所斷，寧可在此靜處學斷耶？」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả di hề (ê) vi (vy, vị) phụng thị giả. Ư thị, tôn giả di hề quá dạ bình đán, trước (trứ) y trì bát, nhập xà đấu thôn nhi hành (hạnh, hàng, hạng) khất thực (tự). Khất thực dĩ cánh, vãng chí kim bệ hà biên, kiến (hiện) địa bình chính, danh hảo (hiếu) (chưa rõ âm Hán Việt) lâm, kim bệ hà thủy cực diệu khả lạc (nhạc, nhạo), thanh tuyền từ lưu, lãnh noãn hòa thích, kiến dĩ hoan hỷ, tiện tác thị niệm: “Thử địa bình chính, danh hảo (chưa rõ âm Hán Việt) lâm, kim bệ hà thủy cực diệu khả lạc, thanh tuyền từ lưu, lãnh noãn hòa thích, nhược tộc tánh tử dục học đoạn giả, đương (đáng) ư thử xứ (xử), ngã diệc hữu sở đoạn, ninh khả tại thử tĩnh xứ học đoạn da? ”</p>
+<p class="viet">Bấy giờ Tôn giả Di-hê làm thị giả Phật.</p>
+<p class="viet">Vào buổi sáng sớm, Tôn giả Di-hê mang y cầm bát vào thôn Xà-đấu khất thực. Khất thực xong, Tôn giả Di-hê đến bờ sông Kim-tì, thấy một khu đất bằng phẳng gọi là rừng xoài khả ái. Nước sông Kim-tì rất tuyệt, thật là đáng ưa. Dòng nước trong chảy chầm chậm; nóng lạnh ôn hòa, dễ chịu. Thấy xong, Tôn giả hoan hỷ, thầm nghĩ: “Khu đất này bằng phẳng gọi là rừng xoài khả ái. Nước sông Kim-tì rất tuyệt, thật là đáng ưa. Dòng nước trong chảy chầm chậm; nóng lạnh ôn hòa, dễ chịu. Nếu thiện gia nam tử nào muốn tu pháp đoạn trừ thì nên ở chỗ này. Ta cũng có điều phải đoạn trừ, có nên ở chỗ yên tĩnh này để tu pháp đoạn trừ chăng?”</p>
+<span class="kinh-cite">MA 56 - T26 0491a17–a24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma56/vi/tue_sy" target="_blank" rel="noopener">ma56/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+</div></div>
+
+Di-hê về bạch Phật xin đi. Phật bảo hãy ở lại ít lâu, đợi có tỳ-kheo khác đến hầu rồi hãy đi. Di-hê xin đến ba lần, Phật cũng ba lần bảo chờ.
+
+<div class="kinh"><div class="kinh-head">Lời xin lần cuối - MA 56</div><div class="kinh-body">
+<p class="han">世尊無為無作，亦無所觀。世尊！我有為有作而有所觀。世尊！我至彼㮈林靜處學斷。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn vô vi (vy, vị) vô tác, diệc vô sở quán (quan). Thế Tôn! Ngã hữu vi hữu tác nhi hữu sở quán. Thế Tôn! Ngã chí bỉ (chưa rõ âm Hán Việt) lâm tĩnh xứ (xử) học đoạn. ”</p>
+<p class="viet">Thế Tôn không có việc cần làm, không có phận sự cần hoàn tất, không có điều gì cần phải quán sát Con còn có những bổn phận, những điều phải làm, những điều phải quán sát. Bạch Thế Tôn, con đến chỗ yên tĩnh, khu rừng xoài kia, để học pháp đoạn trừ”.</p>
+<span class="kinh-cite">MA 56 - T26 0491b13–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma56/vi/tue_sy" target="_blank" rel="noopener">ma56/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+</div></div>
+
+Phật không giữ nữa: "Ngươi cứ đi, làm theo những gì mà ngươi muốn" (bản Việt Tuệ Sỹ, [suttacentral.net/ma56/vi/tue_sy](https://suttacentral.net/ma56/vi/tue_sy)).
+
+## Ba niệm ác trong rừng
+
+<div class="kinh"><div class="kinh-head">Ba niệm ác - MA 56</div><div class="kinh-body">
+<p class="han">尊者彌醯住㮈林中便生三惡不善之念，欲念、恚念及與害念，彼由此故便念世尊。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả di hề (ê) trụ (chưa rõ âm Hán Việt) lâm trung (trúng) tiện sinh tam ác (ố, ô) bất thiện chi niệm, dục niệm, khuể niệm cập dữ hại niệm, bỉ do thử cố tiện niệm Thế Tôn.</p>
+<p class="viet">Tôn giả Di-hê sống trong rừng xoài, sanh khởi lên ba tâm niệm ác bất thiện là tâm niệm dục, tâm niệm nhuế và tâm niệm hại. Do đó, Tôn giả liền nghĩ đến Đức Thế Tôn.</p>
+<span class="kinh-cite">MA 56 - T26 0491b19–b21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma56/vi/tue_sy" target="_blank" rel="noopener">ma56/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+</div></div>
+
+## Năm pháp làm chín tâm giải thoát
+
+<div class="kinh"><div class="kinh-head">Pháp thứ nhất - MA 56</div><div class="kinh-body">
+<p class="han">心解脫未熟，欲令熟者有五習法。云何為五？彌醯！比丘者自善知識與善知識俱，善知識共和合。彌醯！心解脫未熟，欲令熟者，是謂第一習法。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tâm giải (giới, giái) thoát vị thục, dục lệnh (linh) thục giả hữu ngũ tập pháp. Vân hà vi (vy, vị) ngũ? Di hề (ê)! Tỳ-kheo giả tự thiện tri thức (chí) dữ thiện tri thức câu, thiện tri thức cộng hòa hợp. Di hề! Tâm giải thoát vị thục, dục lệnh thục giả, thị vị đệ nhất tập pháp.</p>
+<p class="viet">Này Di-hê, tâm giải thoát chưa thuần thục mà muốn cho thuần thục, có năm pháp để tu tập. Những gì là năm?</p>
+<p class="viet">“Di-hê, Tỳ-kheo tự mình là thiện tri thức, cùng sống chung với thiện tri thức và cùng hòa hợp với thiện tri thức. Này Di-hê, với ai tâm giải thoát chưa thuần thục mà muốn cho thuần thục thì đó là pháp tu tập thứ nhất.</p>
+<span class="kinh-cite">MA 56 - T26 0491b25–b28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma56/vi/tue_sy" target="_blank" rel="noopener">ma56/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+</div></div>
+
+Bốn pháp còn lại: giữ giới, thủ hộ biệt giải thoát; được nghe những điều đáng nói như giới, định, tuệ, giải thoát, thiểu dục, tri túc, duyên khởi; tinh tấn bỏ ác tu thiện; tu trí tuệ, quán sự hưng suy của các pháp.
+
+## Bốn pháp tu tiếp
+
+<div class="kinh"><div class="kinh-head">Bốn pháp - MA 56</div><div class="kinh-body">
+<p class="han">彼有此五習法已，復修四法。云何為四？修惡露，令斷欲；修慈，令斷恚；修息出息入，令斷亂念；修無常想，令斷我慢。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ hữu thử ngũ tập pháp dĩ, phục (phúc) tu tứ pháp. Vân hà vi (vy, vị) tứ? Tu ác (ố, ô) lộ, lệnh (linh) đoạn dục; tu từ, lệnh đoạn khuể; tu tức xuất tức nhập, lệnh đoạn loạn niệm; tu vô thường tưởng, lệnh đoạn ngã mạn.</p>
+<p class="viet">Vị ấy khi đã có năm pháp tu tập như vậy rồi, lại phải tu bốn pháp khác nữa. Những gì là bốn? Tu ố lộ để đoạn trừ dục. Tu từ để đoạn trừ sân nhuế. Tu sổ tức để đoạn trừ tâm niệm tán loạn. Tu vô thường để đoạn trừ ngã mạn.</p>
+<span class="kinh-cite">MA 56 - T26 0491c15–c17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma56/vi/tue_sy" target="_blank" rel="noopener">ma56/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+</div></div>
+
+Phần sau lặp lại từng pháp và nói rõ: ai đã có pháp thứ nhất thì chắc chắn sẽ có bốn pháp kia và bốn pháp tu tiếp. Kinh kết như sau:
+
+<div class="kinh"><div class="kinh-head">Kết - MA 56</div><div class="kinh-body">
+<p class="han">若比丘得無常想者，必得無我想。彌醯！若比丘得無我想者，便於現法斷一切我慢，得息、滅、盡、無為、涅槃。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Tỳ-kheo đắc vô thường tưởng giả, tất đắc vô ngã tưởng. Di hề (ê)! Nhược Tỳ-kheo đắc vô ngã tưởng giả, tiện ư hiện pháp đoạn nhất thiết ngã mạn, đắc tức, diệt, tận, vô vi (vy, vị), Niết-bàn. ”</p>
+<p class="viet">nếu Tỳ-kheo nào đắc vô thường tưởng, chắc chắn đắc vô ngã tưởng.</p>
+<p class="viet">“Này Di-hê, nếu Tỳ-kheo nào đắc vô ngã tưởng thì ngay trong đời hiện tại đoạn hết thảy ngã mạn, chứng đắc tịch tĩnh, diệt tận, vô vi, Niết-bàn”.</p>
+<span class="kinh-cite">MA 56 - T26 0492a07–a10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma56/vi/tue_sy" target="_blank" rel="noopener">ma56/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+</div></div>
+
+## Giải thích
+
+**1. Muốn đi một mình quá sớm.** Di-hê thấy cảnh đẹp, thấy mình còn việc phải làm, nên xin đi dù Phật đã ba lần bảo chờ. Vào rừng một mình, ba niệm ác dục, nhuế, hại liền nổi lên. Kinh không trách Di-hê, chỉ đưa ra lời dạy về điều kiện của sự tu.
+
+**2. Năm pháp, pháp đầu là gốc.** Câu <span class="han">心解脫未熟，欲令熟者</span> <span class="hanviet-inline">(tâm giải (giới, giái) thoát vị thục, dục lệnh (linh) thục giả)</span> nói về tâm giải thoát còn non, cần năm pháp để chín. Phần sau kinh nhắc đi nhắc lại <span class="han">自善知識與善知識俱</span> <span class="hanviet-inline">(tự thiện tri thức (chí) dữ thiện tri thức câu)</span>: có bạn lành thì bốn pháp kia sẽ đến.
+
+**3. Bốn pháp đối trị.** <span class="han">惡露</span> <span class="hanviet-inline">(ác (ố, ô) lộ)</span> (bất tịnh) để bỏ dục, <span class="han">慈</span> <span class="hanviet-inline">(từ)</span> để bỏ sân, <span class="han">息出息入</span> <span class="hanviet-inline">(tức xuất tức nhập)</span> để bỏ niệm tán loạn, <span class="han">無常想</span> <span class="hanviet-inline">(vô thường tưởng)</span> để bỏ ngã mạn. Bài [MA57](/blog/ma57-kinh-tuc-vi-ty-kheo-thuyet-tuc-vi-ty-kheo-thuyet-kinh/) lặp lại lời dạy này cho đại chúng, không có chuyện Di-hê.
+
+> **Ghi chú đối chiếu:** Chữ Hán <span class="han">㮈林</span> <span class="hanviet-inline">((chưa rõ âm Hán Việt) lâm)</span> được bản Việt trên SuttaCentral ([suttacentral.net/ma56/vi/tue_sy](https://suttacentral.net/ma56/vi/tue_sy)) dịch là "rừng xoài", còn tên đầy đủ <span class="han">莽㮈林窟</span> <span class="hanviet-inline">(mãng (chưa rõ âm Hán Việt) lâm quật)</span> được để là "rừng Mãng nại". Ở đoạn lặp lại những điều đáng nói, bản Hán vẫn giữ thứ tự <span class="han">說斷、說無欲、說滅</span> <span class="hanviet-inline">(thuyết (duyệt, thuế) đoạn, thuyết vô dục, thuyết diệt)</span>, bản Việt in "nói về pháp đoạn, nói về pháp diệt, nói về vô dục" (đổi chỗ hai mục). Bài ghi lại, không sửa nguyên văn.
+
+## Đối chiếu các tạng
+
+- **Pāḷi, tương đương đầy đủ theo SuttaCentral:** AN9.3 (Meghiyasutta) và Ud4.1. Không có kinh Trung Bộ tương đương. Bốn pháp tu tiếp trong AN9.3:
+
+<blockquote lang="pi"><p><em>“asubhā bhāvetabbā rāgassa pahānāya, mettā bhāvetabbā byāpādassa pahānāya, ānāpānassati bhāvetabbā vitakkupacchedāya, aniccasaññā bhāvetabbā asmimānasamugghātāya. Aniccasaññino, meghiya, anattasaññā saṇṭhāti.”</em></p><p>(AN 9.3 19.2–19.3, Pāḷi Mahāsaṅgīti trên <a href="https://suttacentral.net/an9.3/pli/ms" target="_blank" rel="noopener">SuttaCentral an9.3</a>)</p></blockquote>
+
+| Điểm | MA56 (Hán) | AN9.3 (Pāḷi, theo bản SuttaCentral) |
+|---|---|---|
+| Tên kinh | 彌醯經 (Di-hê) | *Meghiyasutta* |
+| Bốn pháp tu tiếp | 惡露、慈、息出息入、無常想 | *asubhā, mettā, ānāpānassati, aniccasaññā* (19.2) |
+| Vô thường đến vô ngã | 得無常想者，必得無我想 | *aniccasaññino ... anattasaññā saṇṭhāti* (19.3) |
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
+- **Thuật ngữ:** [Thiện tri thức](/tra-cuu/thien-tri-thuc/) · [Tinh tấn](/tra-cuu/tinh-tan/) · [Từ bi](/tra-cuu/tu-bi/) · [Niệm hơi thở](/tra-cuu/niem-hoi-tho/) · [Vô thường](/tra-cuu/vo-thuong/) · [Vô ngã](/tra-cuu/vo-nga/) · [Niết-bàn](/tra-cuu/niet-ban/)
+- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Mục lục:** [Trung A-hàm](/trung-a-ham/)
+
+<!-- coverage: ¶1=bối cảnh+rừng (trích), ¶2=xin đi ba lần (tóm + trích lời cuối), ¶3=ba niệm ác (trích), ¶4=năm pháp (trích pháp 1, tóm 4 pháp), ¶5=bốn pháp (trích), ¶6=lặp có điều kiện (tóm), ¶7=kết (trích) -->
+
+<!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow, sơ đồ thay bằng bảng markdown -->
+
+## Nguồn tham khảo
+
+- Hán: Trung A-hàm, T26, quyển 10, kinh số 56: [CBETA T0026_010](https://cbetaonline.dila.edu.tw/zh/T0026_010)
+- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma56/vi/tue_sy](https://suttacentral.net/ma56/vi/tue_sy)
+- Danh mục kinh tương đương: [suttacentral.net/ma56](https://suttacentral.net/ma56)
+- Pāḷi tương đương: [suttacentral.net/an9.3](https://suttacentral.net/an9.3) · [suttacentral.net/ud4.1](https://suttacentral.net/ud4.1)
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
