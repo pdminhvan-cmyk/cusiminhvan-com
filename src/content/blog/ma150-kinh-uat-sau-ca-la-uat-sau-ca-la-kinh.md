@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN96 - Kinh Esukàrì](/blog/mn96-kinh-esukari-esukari/). Bản Hán đặt cảnh ở Vương Xá (Pāḷi ở Xá-vệ), thay bộ "ba ví dụ" của MN96 bằng **năm ví dụ** và kết ở hình ảnh "ngọn lửa không phóng dật"; "tài sản thật" bên Hán là **bốn pháp** chứ không phải "Thánh pháp vô thượng".
 
+## Phẩm Phạm Chí trên site
+
+[MA142 - Kinh Vũ Thế](/blog/ma142-kinh-vu-the-vu-the-kinh/) · [MA143 - Kinh Thương-ca-la](/blog/ma143-kinh-thuong-ca-la-thuong-ca-la-kinh/) · [MA144 - Kinh Toán Số Mục-kiền-liên](/blog/ma144-kinh-toan-so-muc-kien-lien-toan-so-muc-kien-lien-kinh/) · [MA145 - Kinh Cù-mặc Mục-kiền-liên](/blog/ma145-kinh-cu-mac-muc-kien-lien-cu-mac-muc-kien-lien-kinh/) · [MA146 - Kinh Tượng Tích Dụ](/blog/ma146-kinh-tuong-tich-du-tuong-tich-du-kinh/) · [MA147 - Kinh Văn Đức](/blog/ma147-kinh-van-duc-van-duc-kinh/) · MA148 (chưa có bài) · MA149 (chưa có bài) · **MA150 - Kinh Uất-sấu-ca-la** · [MA151 - Kinh Phạm Chí A-nhiếp-hòa](/blog/ma151-kinh-pham-chi-a-nhiep-hoa-pham-chi-a-nhiep-hoa-kinh/)
+
+Phẩm trước, Đại phẩm (MA117-141): bắt đầu từ [MA117 - Kinh Nhu Nhuyến](/blog/ma117-kinh-nhu-nhuyen-nhu-nhuyen-kinh/), kết thúc ở [MA141 - Kinh Dụ](/blog/ma141-kinh-du-du-kinh/). Phẩm kế tiếp, phẩm Phạm Chí phần sau (từ MA152): bắt đầu từ [MA152 - Kinh Anh Vũ](/blog/ma152-kinh-anh-vu-anh-vu-kinh/).
+
 ## Bối cảnh
 
 Kinh mở đầu gọn, không có câu chuyện dẫn nhập. Đức Phật trú tại thành Vương Xá (Rājagaha), trong Trúc Lâm, vườn Ca-lan-đa (Veḷuvana — nơi nuôi sóc Kalandaka). Bà-la-môn Uất-sấu-ca-la — <span class="han">欝瘦歌邏</span>, âm Hán-Việt của tên *Esukārī* (chuyển âm bằng bảng tra Hán–Việt của bộ công cụ, máy chuyển — xem mục Nguồn tham khảo) — sau giữa trưa thong dong tản bộ đến chỗ Phật, chào hỏi rồi ngồi sang một bên. Suốt cuộc vấn đáp, ông gọi Thế Tôn là **"Cù-đàm"** (<span class="han">瞿曇</span>, *Gotama*), cách xưng hô lịch sự của người ngoài đạo; chỉ đến lời quy y cuối bài, ông mới đổi sang gọi **"Thế Tôn"** và **"Thiện Thệ"** (<span class="han">善逝</span>).

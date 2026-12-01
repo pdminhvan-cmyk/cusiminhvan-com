@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN93 - Kinh Assalāyana](/blog/mn93-kinh-assalayana-assalayana/). Điểm khác lớn nhất: bản Hán **không** có đoạn Ma-nạp quy y Tam Bảo (vốn là kết của MN93); thay vào đó kinh khép lại bằng cảnh các Bà-la-môn Câu-tát-la trách móc Ma-nạp trên đường về, và ông điềm tĩnh lặp lại rằng người nói đúng pháp thì không thể cật vấn.
 
+## Phẩm Phạm Chí trên site
+
+[MA142 - Kinh Vũ Thế](/blog/ma142-kinh-vu-the-vu-the-kinh/) · [MA143 - Kinh Thương-ca-la](/blog/ma143-kinh-thuong-ca-la-thuong-ca-la-kinh/) · [MA144 - Kinh Toán Số Mục-kiền-liên](/blog/ma144-kinh-toan-so-muc-kien-lien-toan-so-muc-kien-lien-kinh/) · [MA145 - Kinh Cù-mặc Mục-kiền-liên](/blog/ma145-kinh-cu-mac-muc-kien-lien-cu-mac-muc-kien-lien-kinh/) · [MA146 - Kinh Tượng Tích Dụ](/blog/ma146-kinh-tuong-tich-du-tuong-tich-du-kinh/) · [MA147 - Kinh Văn Đức](/blog/ma147-kinh-van-duc-van-duc-kinh/) · MA148 (chưa có bài) · MA149 (chưa có bài) · [MA150 - Kinh Uất-sấu-ca-la](/blog/ma150-kinh-uat-sau-ca-la-uat-sau-ca-la-kinh/) · **MA151 - Kinh Phạm Chí A-nhiếp-hòa**
+
+Phẩm trước, Đại phẩm (MA117-141): bắt đầu từ [MA117 - Kinh Nhu Nhuyến](/blog/ma117-kinh-nhu-nhuyen-nhu-nhuyen-kinh/), kết thúc ở [MA141 - Kinh Dụ](/blog/ma141-kinh-du-du-kinh/). Phẩm kế tiếp, phẩm Phạm Chí phần sau (từ MA152): bắt đầu từ [MA152 - Kinh Anh Vũ](/blog/ma152-kinh-anh-vu-anh-vu-kinh/).
+
 ## Bối cảnh
 
 Kinh xảy ra tại [Xá-vệ](/tra-cuu/savatthi/) (Sāvatthī), trong [rừng Thắng Lâm](/tra-cuu/ky-vien/) — tên Hán của Kỳ-đà-lâm (Jetavana) — nơi [vườn của ông Cấp Cô Độc](/tra-cuu/anathapindika/). Đây là bản Hán tạng thuộc phẩm Phạm Chí (<span class="han">梵志品</span> <span class="hanviet-inline">(phạm chí phẩm)</span>) của *Trung A-hàm*, do ngài Tăng-già-đề-bà (Saṅghadeva) dịch đời Đông Tấn, bản Việt của HT. Tuệ Sỹ; cuối kinh ghi số chữ Hán là bốn ngàn bốn trăm mười ba chữ. Mở đầu nêu bối cảnh một nhóm đông Bà-la-môn nước Câu-tát-la nhóm họp bàn luận.
