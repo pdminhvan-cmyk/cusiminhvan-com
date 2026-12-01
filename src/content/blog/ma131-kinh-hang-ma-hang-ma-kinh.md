@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN50 - Kinh Hàng Ma (Māratajjanīya Sutta)](/blog/mn50-kinh-hang-ma-maratajjaniya/). Bản Hán gọi hai đại đệ tử của Phật Câu-lưu-tôn là **Âm** và **Tưởng** (Pāḷi: Vidhura và Sañjīva) với cách giải nghĩa tên khác hẳn, đặt tên đại địa ngục là **Vô khuyết** gồm bốn tên gọi, và dồn toàn bộ kệ cuối thành một bài liền mạch.
 
+## Đại phẩm trên site
+
+[MA117 - Kinh Nhu Nhuyến](/blog/ma117-kinh-nhu-nhuyen-nhu-nhuyen-kinh/) · MA118 (chưa có bài) · MA119 (chưa có bài) · MA120 (chưa có bài) · MA121 (chưa có bài) · MA122 (chưa có bài) · MA123 (chưa có bài) · MA124 (chưa có bài) · MA125 (chưa có bài) · MA126 (chưa có bài) · MA127 (chưa có bài) · MA128 (chưa có bài) · MA129 (chưa có bài) · MA130 (chưa có bài) · **MA131 - Kinh Hàng Ma** · [MA132 - Kinh Lại-tra-hòa-la](/blog/ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh/) · [MA133 - Kinh Ưu-ba-ly](/blog/ma133-kinh-uu-ba-ly-uu-ba-ly-kinh/) · MA134 (chưa có bài) · MA135 (chưa có bài) · MA136 (chưa có bài) · MA137 (chưa có bài) · MA138 (chưa có bài) · MA139 (chưa có bài) · MA140 (chưa có bài) · MA141 (chưa có bài)
+
+Phẩm trước, phẩm Lâm (MA107-116): bắt đầu từ [MA107 - Kinh Lâm (1)](/blog/ma107-kinh-lam-1-lam-kinh/), kết thúc ở [MA116 - Kinh Cù-đàm-di](/blog/ma116-kinh-cu-dam-di-cu-dam-di-kinh/). Phẩm kế tiếp, phẩm Phạm Chí, bắt đầu từ MA142 (chưa có bài).
+
 ## Bối cảnh
 
 Khác với phần lớn các kinh do chính Đức Phật thuyết, MA131 là lời của [Tôn giả Đại Mục-kiền-liên](/tra-cuu/moggallana/) (<span class="han">大目犍連</span>) — bậc **thần thông đệ nhất** — kể lại cho [Ác ma Ba-tuần](/tra-cuu/ma-vuong/) (<span class="han">波旬</span>) nghe về một kiếp quá khứ của chính mình. Nơi chốn là nước Bạt-kì-sấu (<span class="han">婆奇瘦</span> <span class="hanviet-inline">(bà kỳ sấu)</span>, xứ Bhagga), trong **núi Ngạc** (<span class="han">鼉山</span> <span class="hanviet-inline">(đà sơn)</span>, núi Cá Sấu — tức [Suṃsumāragira](/tra-cuu/susumaragira/)), **rừng Bố** (<span class="han">怖林</span> <span class="hanviet-inline">(bố lâm)</span>, rừng Kinh Sợ), vườn Lộc dã. Khi ấy Tôn giả đang coi việc dựng thiền thất, kinh hành ngoài trời, thì Ma vương hóa hình nhỏ xíu chui vào bụng ngài; ngài thấy bụng nặng "như đang ăn phải hạt đậu", bèn nhập định soi vào trong.
