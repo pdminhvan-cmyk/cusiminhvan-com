@@ -38,7 +38,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 
 <div class="kinh"><div class="kinh-head">Thành đất nhỏ - MA 68</div><div class="kinh-body">
 <p class="han">尊者阿難執拂侍佛，尊者阿難叉手向佛，白曰：「世尊！更有餘大城，一名瞻波，二名舍衛，三名鞞舍離，四名王舍城，五名波羅㮈，六名加維羅衛。世尊不於彼般涅槃，何故正在此小土城，諸城之中此最為下？」</p>
-<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan chấp phất thị Phật, tôn giả A-nan xoa thủ hướng Phật, bạch viết: “Thế Tôn! Cánh (canh) hữu dư đại thành, nhất danh chiêm ba, nhị danh xá vệ, tam danh Tì-xá-li, tứ danh vương (vượng) xá thành, ngũ danh ba la (chưa rõ âm Hán Việt), lục danh gia duy la vệ. Thế Tôn bất ư bỉ bát-niết-bàn, hà cố chính tại thử tiểu thổ thành, chư thành chi trung (trúng) thử tối vi (vy, vị) hạ? ”</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan chấp phất thị Phật, tôn giả A-nan xoa thủ hướng Phật, bạch viết: “Thế Tôn! Cánh (canh) hữu dư đại thành, nhất danh chiêm ba, nhị danh xá vệ, tam danh Tì-xá-li, tứ danh vương (vượng) xá thành, ngũ danh ba la nại, lục danh gia duy la vệ. Thế Tôn bất ư bỉ bát-niết-bàn, hà cố chính tại thử tiểu thổ thành, chư thành chi trung (trúng) thử tối vi (vy, vị) hạ? ”</p>
 <p class="han">是時，世尊告曰：「阿難！汝莫說此為小土城，諸城之中此最為下。所以者何？乃過去時，此拘尸城名拘尸王城，極大豐樂，多有人民。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị thời, Thế Tôn cáo viết: “A-nan! Nhữ mạc thuyết (duyệt, thuế) thử vi (vy, vị) tiểu thổ thành, chư thành chi trung (trúng) thử tối vi hạ. Sở dĩ giả hà? Nãi quá khứ thời, thử câu thi thành danh câu thi vương (vượng) thành, cực đại phong lạc (nhạc, nhạo), đa hữu nhân dân.</p>
 <p class="viet">Lúc ấy Tôn giả A-nan đang cầm quạt hầu Phật. Tôn giả chắp tay hướng về Đức Phật thưa rằng:</p>
