@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN115 - Kinh Đa Giới (Bahudhātuka Sutta)](/blog/mn115-kinh-da-gioi-bahudhatuka/). Khác lớn nhất: bản Hán mở đầu bằng việc A-nan tự tĩnh tọa nghĩ ra điều "sợ hãi từ ngu si" rồi rơi nước mắt, kể **sáu mươi hai** giới (Pāḷi chỉ 41) và thêm chuỗi năm triền cái → bốn niệm xứ → bảy giác ý → Vô thượng Chánh đẳng giác, nhưng **không có** phần thường–lạc–ngã và năm địa vị của người nữ.
 
+## Phẩm Tâm trên site
+
+[MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/) · [MA173 - Kinh Phù-di](/blog/ma173-kinh-phu-di-phu-di-kinh/) · [MA174 - Kinh Thọ Pháp (1)](/blog/ma174-kinh-tho-phap-tho-phap-kinh/) · [MA175 - Kinh Thọ Pháp (2)](/blog/ma175-kinh-tho-phap-tho-phap-kinh/) · [MA176 - Kinh Hành Thiền](/blog/ma176-kinh-hanh-thien-hanh-thien-kinh/) · MA177 (chưa có bài) · [MA178 - Kinh Lạp Sư](/blog/ma178-kinh-lap-su-liep-su-kinh/) · [MA179 - Kinh Ngũ Chi Vật Chủ](/blog/ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh/) · [MA180 - Kinh Cù-đàm-di](/blog/ma180-kinh-cu-dam-di-cu-dam-di-kinh/) · **MA181 - Kinh Đa Giới**
+
+Phẩm trước, phẩm Căn Bản Phân Biệt (MA162-171): bắt đầu từ [MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/), kết thúc ở [MA171 - Kinh Phân Biệt Đại Nghiệp](/blog/ma171-dai-nghiep-phan-biet/). Phẩm kế tiếp, phẩm Song (từ MA182): bắt đầu từ [MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/).
+
 ## Bối cảnh
 
 Kinh được thuyết tại nước Xá-vệ (Sāvatthī), trong rừng Thắng lâm (<span class="han">勝林</span>, tức Kỳ-đà-lâm / Jetavana), vườn của ông [Cấp Cô Độc](/tra-cuu/anathapindika/) (Anāthapiṇḍika) — cùng một trú xứ với bản Pāḷi. Nhưng khác với MN115 (nơi chính Đức Phật mở lời trước chư Tỷ-kheo), ở bản Hán người mở đầu là [Tôn giả A-nan](/tra-cuu/ananda/): giữa buổi tĩnh tọa một mình nơi chỗ vắng, trong tâm ngài khởi lên một ý nghĩ — mọi sợ hãi, mọi tai hoạn, ưu não đều từ ngu si mà sinh, không từ trí tuệ. Đến xế chiều, ngài rời chỗ ngồi, đi đến chỗ Phật, cúi đầu lễ sát chân Ngài rồi đứng sang một bên, thưa lại chính ý nghĩ ấy.

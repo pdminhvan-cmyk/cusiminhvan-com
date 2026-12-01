@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN132 - Kinh A-nan Nhất Dạ Hiền Giả (Ānandabhaddekaratta)](/blog/mn132-kinh-a-nan-nhat-da-hien-gia-anandabhaddekaratta/). Ở cả hai bản, Đức Phật đều không có mặt lúc A-nan giảng; khác biệt lớn nhất là ở bản Pāḷi, chiều đến chính Ngài xuất thiền đi tới hội trường hỏi ai vừa giảng, nghe A-nan trình bày lại rồi **tự mình lặp lại trọn bài kệ cùng sáu vế** (trong đó vế hiện tại chuyển sang hai mươi thân kiến), còn bản Hán này thì Phật chỉ nghe một Tỳ-kheo bạch lại lúc hừng sáng, cho triệu A-nan đến hỏi, sau khi ấn khả thì **không lặp lại**, và vế hiện tại vẫn giữ công thức buông "hoan lạc – ham muốn – đắm trước – an trú" như hai thời kia.
 
+## Phẩm Căn Bản Phân Biệt trên site
+
+[MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/) · [MA163 - Kinh Phân Biệt Lục Xứ](/blog/ma163-kinh-phan-biet-luc-xu-phan-biet-luc-xu-kinh/) · [MA164 - Kinh Phân Biệt Quán Pháp](/blog/ma164-kinh-phan-biet-quan-phap-phan-biet-quan-phap-kinh/) · [MA165 - Kinh Ôn Tuyền Lâm Thiên](/blog/ma165-kinh-on-tuyen-lam-thien-on-tuyen-lam-thien-kinh/) · [MA166 - Kinh Thích Trung Thiền Thất Tôn](/blog/ma166-kinh-thich-trung-thien-that-ton-thich-trung-thien-that-ton-kinh/) · **MA167 - Kinh A-nan Thuyết** · [MA168 - Kinh Ý Hành](/blog/ma168-kinh-y-hanh-y-hanh-kinh/) · [MA169 - Kinh Câu-lâu-sấu Vô Tránh](/blog/ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh/) · [MA170 - Kinh Anh Vũ](/blog/ma170-kinh-anh-vu/) · [MA171 - Kinh Phân Biệt Đại Nghiệp](/blog/ma171-dai-nghiep-phan-biet/)
+
+Phẩm trước, phẩm Phạm Chí (MA142-161): bắt đầu từ [MA142 - Kinh Vũ Thế](/blog/ma142-kinh-vu-the-vu-the-kinh/), kết thúc ở [MA161 - Kinh Phạm-ma](/blog/ma161-kinh-pham-ma-pham-ma-kinh/). Phẩm kế tiếp, phẩm Tâm (MA172-181): bắt đầu từ [MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/).
+
 ## Bối cảnh
 
 Kinh mở ra ở [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng lâm](/tra-cuu/ky-vien/) (Kỳ-đà lâm) thuộc [vườn Cấp cô độc](/tra-cuu/anathapindika/). Nhân vật chính là [Tôn giả A-nan](/tra-cuu/ananda/) — thị giả của Phật — đang đứng lớp cho chư Tỳ-kheo. Bài này thuộc **Phẩm Căn Bản Phân Biệt** (<span class="han">根本分別品</span> <span class="hanviet-inline">(căn bản phân biệt phẩm)</span>) của Trung A-hàm; toàn kinh vỏn vẹn **772 chữ** (<span class="han">七百七十二字</span> <span class="hanviet-inline">(thất bách thất thập nhị tự)</span>) theo ghi chú cuối bản Hán, do ngài Cồ-đàm Tăng-già-đề-bà (Gautama Saṁghadeva) dịch sang Hán vào đời Đông Tấn (397–398).

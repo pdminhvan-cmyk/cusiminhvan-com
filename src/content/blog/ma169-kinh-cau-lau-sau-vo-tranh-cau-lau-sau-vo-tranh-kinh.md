@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN139 - Kinh Vô Tránh Phân Biệt (Araṇavibhaṅga Sutta)](/blog/mn139-kinh-vo-tranh-phan-biet-aranavibhanga/). Khác lớn nhất: ở đề mục lời nói, bản Hán dạy đừng **khen ngợi** trước mặt (<span class="han">面前稱譽</span> <span class="hanviet-inline">(diện tiền xưng dự)</span>), còn bản Pāḷi dạy đừng nói lời **gay gắt** trước mặt; bản Hán cũng thêm đề tài "cầu hay không cầu lạc bên trong" vào phần khen chê, và đặt bài giảng ở xứ Câu-lâu chứ không ở Xá-vệ.
 
+## Phẩm Căn Bản Phân Biệt trên site
+
+[MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/) · [MA163 - Kinh Phân Biệt Lục Xứ](/blog/ma163-kinh-phan-biet-luc-xu-phan-biet-luc-xu-kinh/) · [MA164 - Kinh Phân Biệt Quán Pháp](/blog/ma164-kinh-phan-biet-quan-phap-phan-biet-quan-phap-kinh/) · [MA165 - Kinh Ôn Tuyền Lâm Thiên](/blog/ma165-kinh-on-tuyen-lam-thien-on-tuyen-lam-thien-kinh/) · [MA166 - Kinh Thích Trung Thiền Thất Tôn](/blog/ma166-kinh-thich-trung-thien-that-ton-thich-trung-thien-that-ton-kinh/) · [MA167 - Kinh A-nan Thuyết](/blog/ma167-kinh-a-nan-thuyet-a-nan-thuyet-kinh/) · [MA168 - Kinh Ý Hành](/blog/ma168-kinh-y-hanh-y-hanh-kinh/) · **MA169 - Kinh Câu-lâu-sấu Vô Tránh** · [MA170 - Kinh Anh Vũ](/blog/ma170-kinh-anh-vu/) · [MA171 - Kinh Phân Biệt Đại Nghiệp](/blog/ma171-dai-nghiep-phan-biet/)
+
+Phẩm trước, phẩm Phạm Chí (MA142-161): bắt đầu từ [MA142 - Kinh Vũ Thế](/blog/ma142-kinh-vu-the-vu-the-kinh/), kết thúc ở [MA161 - Kinh Phạm-ma](/blog/ma161-kinh-pham-ma-pham-ma-kinh/). Phẩm kế tiếp, phẩm Tâm (MA172-181): bắt đầu từ [MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/).
+
 ## Bối cảnh
 
 Kinh là bài thứ tám (<span class="han">第八竟</span> <span class="hanviet-inline">(đệ bát cánh)</span>) của phẩm **Căn bản phân biệt** (<span class="han">根本分別品</span>), phẩm thứ mười ba của Trung A-hàm, và là bài cuối của quyển 43; cuối kinh ghi kinh dài 3.016 chữ (<span class="han">三千一十六字</span> <span class="hanviet-inline">(tam thiên nhất thập lục tự)</span>). Bản Hán do Cù-đàm Tăng-già-đề-bà (Gautama Saṅghadeva) dịch đời Đông Tấn (397–398). Bản Việt dùng ở đây là của HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) (*Kinh Trung A-hàm*, tập III, tr. ~465–474, có 21 cước chú).

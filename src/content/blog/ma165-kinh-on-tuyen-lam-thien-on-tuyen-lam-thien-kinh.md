@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN133 - Kinh Đại Ca-chiên-diên Nhất Dạ Hiền Giả](/blog/mn133-kinh-dai-ca-chien-dien-nhat-da-hien-gia-mahakaccanabhaddekaratta/). Điểm khác lớn nhất: bản Hán này **nêu tên thiên thần** (Chánh Điện, tướng quân Tam thập tam thiên) và quán ngay trên **sáu căn – sáu trần**, trong khi bản Pāḷi để thiên thần vô danh và triển khai qua **mười hai xứ** với khuôn câu *dục–ái trói chặt* chi tiết hơn.
 
+## Phẩm Căn Bản Phân Biệt trên site
+
+[MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/) · [MA163 - Kinh Phân Biệt Lục Xứ](/blog/ma163-kinh-phan-biet-luc-xu-phan-biet-luc-xu-kinh/) · [MA164 - Kinh Phân Biệt Quán Pháp](/blog/ma164-kinh-phan-biet-quan-phap-phan-biet-quan-phap-kinh/) · **MA165 - Kinh Ôn Tuyền Lâm Thiên** · [MA166 - Kinh Thích Trung Thiền Thất Tôn](/blog/ma166-kinh-thich-trung-thien-that-ton-thich-trung-thien-that-ton-kinh/) · [MA167 - Kinh A-nan Thuyết](/blog/ma167-kinh-a-nan-thuyet-a-nan-thuyet-kinh/) · [MA168 - Kinh Ý Hành](/blog/ma168-kinh-y-hanh-y-hanh-kinh/) · [MA169 - Kinh Câu-lâu-sấu Vô Tránh](/blog/ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh/) · [MA170 - Kinh Anh Vũ](/blog/ma170-kinh-anh-vu/) · [MA171 - Kinh Phân Biệt Đại Nghiệp](/blog/ma171-dai-nghiep-phan-biet/)
+
+Phẩm trước, phẩm Phạm Chí (MA142-161): bắt đầu từ [MA142 - Kinh Vũ Thế](/blog/ma142-kinh-vu-the-vu-the-kinh/), kết thúc ở [MA161 - Kinh Phạm-ma](/blog/ma161-kinh-pham-ma-pham-ma-kinh/). Phẩm kế tiếp, phẩm Tâm (MA172-181): bắt đầu từ [MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/).
+
 ## Bối cảnh
 
 Đây là bản Hán của bài kinh Nhất Dạ Hiền Giả do Tôn giả Đại Ca-chiên-diên giảng, nằm trong **Phẩm Căn Bản Phân Biệt** (<span class="han">根本分別品</span> <span class="hanviet-inline">(căn bản phân biệt phẩm)</span>), quyển 43 của Kinh Trung A-hàm, bản Hán dịch đời Đông Tấn (397–398) do **Cù-đàm Tăng-già-đề-bà** (Gautama Saṅghadeva) thực hiện; bản Việt của **[HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)**. Nguyên bản Hán dài khoảng **2.580 chữ** (kinh tự ghi <span class="han">二千五百八十字</span> <span class="hanviet-inline">(nhị thiên ngũ bách bát thập tự)</span>).

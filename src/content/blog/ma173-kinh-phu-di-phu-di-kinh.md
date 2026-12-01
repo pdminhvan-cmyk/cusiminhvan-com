@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN126 - Kinh Phù-di (Bhūmija Sutta)](/blog/mn126-kinh-phu-di-bhumija/). Khác lớn nhất: bản Pāḷi liệt kê đủ **tám chi phần** (tà kiến… tà định / chánh kiến… chánh định) và có đoạn Thế Tôn **ấn chứng** Phù-di nói đúng pháp; bản Hán chỉ nêu "tà kiến / chánh kiến" cùng "định", bỏ đoạn ấn chứng, và xếp bốn ví dụ theo thứ tự khác (sữa → tô → dầu → lửa).
 
+## Phẩm Tâm trên site
+
+[MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/) · **MA173 - Kinh Phù-di** · [MA174 - Kinh Thọ Pháp (1)](/blog/ma174-kinh-tho-phap-tho-phap-kinh/) · [MA175 - Kinh Thọ Pháp (2)](/blog/ma175-kinh-tho-phap-tho-phap-kinh/) · [MA176 - Kinh Hành Thiền](/blog/ma176-kinh-hanh-thien-hanh-thien-kinh/) · MA177 (chưa có bài) · [MA178 - Kinh Lạp Sư](/blog/ma178-kinh-lap-su-liep-su-kinh/) · [MA179 - Kinh Ngũ Chi Vật Chủ](/blog/ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh/) · [MA180 - Kinh Cù-đàm-di](/blog/ma180-kinh-cu-dam-di-cu-dam-di-kinh/) · [MA181 - Kinh Đa Giới](/blog/ma181-kinh-da-gioi-da-gioi-kinh/)
+
+Phẩm trước, phẩm Căn Bản Phân Biệt (MA162-171): bắt đầu từ [MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/), kết thúc ở [MA171 - Kinh Phân Biệt Đại Nghiệp](/blog/ma171-dai-nghiep-phan-biet/). Phẩm kế tiếp, phẩm Song (từ MA182): bắt đầu từ [MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/).
+
 ## Bối cảnh
 
 Kinh xảy ra tại [thành Vương Xá](/tra-cuu/rajagaha/), trong [rừng Trúc Lâm](/tra-cuu/veluvana/) — vườn Ca-lan-đa (<span class="han">竹林迦蘭哆園</span> <span class="hanviet-inline">(Trúc Lâm Ca-lan-đa viên)</span>, nơi nuôi sóc). Nhân vật chính là **Tôn giả Phù-di** (<span class="han">浮彌</span>, Pāḷi *Bhūmija*) — khi ấy đang trú trong "thiền thất Vô sự" (<span class="han">無事禪室</span> <span class="hanviet-inline">(vô sự thiền thất)</span>, tức am thất chỗ thanh vắng) ở Vương Xá. Người đối thoại là **vương tử Kỳ-bà-tiên-na Đồng tử** (<span class="han">耆婆先那童子</span>, tương đương *Jayasena kumāra* của bản Pāḷi; "Đồng tử" dịch chữ *kumāra*, vương tử trẻ). Theo Chú giải bản Pāḷi, Phù-di là cậu ruột của vương tử, nên việc vương tử tìm đến hỏi đạo là tự nhiên.

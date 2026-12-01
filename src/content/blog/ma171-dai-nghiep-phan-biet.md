@@ -18,6 +18,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN136 - Đại Kinh Nghiệp Phân Biệt (Mahākammavibhaṅga Sutta)](/blog/mn136-dai-kinh-nghiep-phan-biet/). Bản Pāḷi không có Đại Châu-na (Samiddhi tự kể với Ānanda), người bị quở thứ hai là **Udāyī**, thứ tự bốn hạng khác, và kết bằng **bốn loại nghiệp** chứ không có thí dụ quả.
 
+## Phẩm Căn Bản Phân Biệt trên site
+
+[MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/) · [MA163 - Kinh Phân Biệt Lục Xứ](/blog/ma163-kinh-phan-biet-luc-xu-phan-biet-luc-xu-kinh/) · [MA164 - Kinh Phân Biệt Quán Pháp](/blog/ma164-kinh-phan-biet-quan-phap-phan-biet-quan-phap-kinh/) · [MA165 - Kinh Ôn Tuyền Lâm Thiên](/blog/ma165-kinh-on-tuyen-lam-thien-on-tuyen-lam-thien-kinh/) · [MA166 - Kinh Thích Trung Thiền Thất Tôn](/blog/ma166-kinh-thich-trung-thien-that-ton-thich-trung-thien-that-ton-kinh/) · [MA167 - Kinh A-nan Thuyết](/blog/ma167-kinh-a-nan-thuyet-a-nan-thuyet-kinh/) · [MA168 - Kinh Ý Hành](/blog/ma168-kinh-y-hanh-y-hanh-kinh/) · [MA169 - Kinh Câu-lâu-sấu Vô Tránh](/blog/ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh/) · [MA170 - Kinh Anh Vũ](/blog/ma170-kinh-anh-vu/) · **MA171 - Kinh Phân Biệt Đại Nghiệp**
+
+Phẩm trước, phẩm Phạm Chí (MA142-161): bắt đầu từ [MA142 - Kinh Vũ Thế](/blog/ma142-kinh-vu-the-vu-the-kinh/), kết thúc ở [MA161 - Kinh Phạm-ma](/blog/ma161-kinh-pham-ma-pham-ma-kinh/). Phẩm kế tiếp, phẩm Tâm (MA172-181): bắt đầu từ [MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/).
+
 ## Bối cảnh
 
 Một thời Đức Phật trú tại [Vương Xá](/tra-cuu/rajagaha/) (<span class="han">王舍城</span> <span class="hanviet-inline">(Vương Xá thành)</span>), trong [Trúc Lâm](/tra-cuu/veluvana/), vườn Ca-lan-đà (<span class="han">竹林迦蘭哆園</span> <span class="hanviet-inline">(Trúc Lâm Ca-lan-đa viên)</span>).

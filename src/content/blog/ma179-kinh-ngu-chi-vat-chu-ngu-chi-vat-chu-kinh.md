@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN78 - Kinh Samaṇamuṇḍika (Samaṇamuṇḍika Sutta)](/blog/mn78-kinh-samanamandika-samanamundika/). Điểm khác lớn nhất: bản Hán nêu đường tu đưa đến đoạn diệt là **Tứ niệm xứ** (quán thân, thọ, tâm, pháp), còn bản Pāḷi nêu **Bốn chánh cần**; và "suy niệm thiện" ở bản Hán diệt tận tại **Tứ thiền** thay vì Nhị thiền như bản Pāḷi.
 
+## Phẩm Tâm trên site
+
+[MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/) · [MA173 - Kinh Phù-di](/blog/ma173-kinh-phu-di-phu-di-kinh/) · [MA174 - Kinh Thọ Pháp (1)](/blog/ma174-kinh-tho-phap-tho-phap-kinh/) · [MA175 - Kinh Thọ Pháp (2)](/blog/ma175-kinh-tho-phap-tho-phap-kinh/) · [MA176 - Kinh Hành Thiền](/blog/ma176-kinh-hanh-thien-hanh-thien-kinh/) · MA177 (chưa có bài) · [MA178 - Kinh Lạp Sư](/blog/ma178-kinh-lap-su-liep-su-kinh/) · **MA179 - Kinh Ngũ Chi Vật Chủ** · [MA180 - Kinh Cù-đàm-di](/blog/ma180-kinh-cu-dam-di-cu-dam-di-kinh/) · [MA181 - Kinh Đa Giới](/blog/ma181-kinh-da-gioi-da-gioi-kinh/)
+
+Phẩm trước, phẩm Căn Bản Phân Biệt (MA162-171): bắt đầu từ [MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/), kết thúc ở [MA171 - Kinh Phân Biệt Đại Nghiệp](/blog/ma171-dai-nghiep-phan-biet/). Phẩm kế tiếp, phẩm Song (từ MA182): bắt đầu từ [MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc **<span class="han">心品</span> <span class="hanviet-inline">(tâm phẩm)</span> (Phẩm Tâm)** của Trung A-hàm, do **Cồ-đàm Tăng-già-đề-bà** (Gautama Saṅghadeva) dịch vào đời Đông Tấn. Chuyện xảy ra ở nước **Xá-vệ** ([Sāvatthī](/tra-cuu/savatthi/)), trong **rừng Thắng** ([Kỳ-đà-lâm / Jetavana](/tra-cuu/ky-vien/)), [vườn Cấp cô độc](/tra-cuu/anathapindika/). Nhân vật chính là [Ngũ Chi Vật chủ](/tra-cuu/pancakanga/) — tên Hán dịch của **Pañcakaṅga**, người thợ mộc cư sĩ tại gia, đệ tử Phật; "Ngũ Chi" (năm nhánh) ứng với năm loại dụng cụ của nghề mộc. Người đối thoại kia là **Dị học Sa-môn [Văn-kì Tử](/tra-cuu/uggahamana/)** — tức du sĩ ngoại đạo Uggāhamāna, con bà Samaṇamuṇḍikā, một đại tông chủ thống lãnh gần năm trăm dị học sư. Bản Việt do HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch.

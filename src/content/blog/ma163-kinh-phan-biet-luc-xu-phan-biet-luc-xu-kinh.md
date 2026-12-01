@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN137 — Kinh Phân Biệt Sáu Xứ](/blog/mn137-kinh-phan-biet-sau-xu-salayatanavibhanga/). Bản Hán nêu **tám** đề mục (gộp sáu ngoại xứ – sáu thức – sáu xúc của bản Pāḷi thành một "sáu xúc xứ") nhưng lại thêm hẳn đề mục **"vô lượng thuyết pháp"** với ví dụ bốn người thiện xạ mà MN137 không có.
 
+## Phẩm Căn Bản Phân Biệt trên site
+
+[MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/) · **MA163 - Kinh Phân Biệt Lục Xứ** · [MA164 - Kinh Phân Biệt Quán Pháp](/blog/ma164-kinh-phan-biet-quan-phap-phan-biet-quan-phap-kinh/) · [MA165 - Kinh Ôn Tuyền Lâm Thiên](/blog/ma165-kinh-on-tuyen-lam-thien-on-tuyen-lam-thien-kinh/) · [MA166 - Kinh Thích Trung Thiền Thất Tôn](/blog/ma166-kinh-thich-trung-thien-that-ton-thich-trung-thien-that-ton-kinh/) · [MA167 - Kinh A-nan Thuyết](/blog/ma167-kinh-a-nan-thuyet-a-nan-thuyet-kinh/) · [MA168 - Kinh Ý Hành](/blog/ma168-kinh-y-hanh-y-hanh-kinh/) · [MA169 - Kinh Câu-lâu-sấu Vô Tránh](/blog/ma169-kinh-cau-lau-sau-vo-tranh-cau-lau-sau-vo-tranh-kinh/) · [MA170 - Kinh Anh Vũ](/blog/ma170-kinh-anh-vu/) · [MA171 - Kinh Phân Biệt Đại Nghiệp](/blog/ma171-dai-nghiep-phan-biet/)
+
+Phẩm trước, phẩm Phạm Chí (MA142-161): bắt đầu từ [MA142 - Kinh Vũ Thế](/blog/ma142-kinh-vu-the-vu-the-kinh/), kết thúc ở [MA161 - Kinh Phạm-ma](/blog/ma161-kinh-pham-ma-pham-ma-kinh/). Phẩm kế tiếp, phẩm Tâm (MA172-181): bắt đầu từ [MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/).
+
 ## Bối cảnh
 
 Kinh Phân Biệt Lục Xứ thuộc phẩm **Căn Bản Phân Biệt** (<span class="han">根本分別品</span> <span class="hanviet-inline">(căn bản phân biệt phẩm)</span>, chương 13) của Trung A-hàm, do Tôn giả Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">分別六處經第二竟（二千五百一十二字）</span> <span class="hanviet-inline">(phân biệt lục xứ kinh đệ nhị cánh (nhị thiên ngũ bách nhất thập nhị tự))</span> — "hết Kinh Phân Biệt Lục Xứ, bài thứ hai (2.512 chữ)". Tên kinh <span class="han">分別六處經</span> <span class="hanviet-inline">(phân biệt lục xứ kinh)</span> nghĩa là "kinh phân biệt sáu xứ" — khớp với tên Pāḷi *Saḷāyatanavibhaṅga*.

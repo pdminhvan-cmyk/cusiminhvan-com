@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN46 - Đại Kinh Pháp Hành (Mahādhammasamādāna Sutta)](/blog/mn46-dai-kinh-phap-hanh-mahadhammasamadana/). Khác lớn nhất: MN46 mở bằng khuôn "kẻ vô văn phàm phu / bậc đa văn Thánh đệ tử" và khép bằng ảnh dụ **mặt trời mùa thu**, còn MA175 không có hai phần ấy, lại kê bốn thọ pháp theo thứ tự khác và chia bốn ví dụ thuốc thành hai cặp đặt trong phần kẻ ngu si và người có trí.
 
+## Phẩm Tâm trên site
+
+[MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/) · [MA173 - Kinh Phù-di](/blog/ma173-kinh-phu-di-phu-di-kinh/) · [MA174 - Kinh Thọ Pháp (1)](/blog/ma174-kinh-tho-phap-tho-phap-kinh/) · **MA175 - Kinh Thọ Pháp (2)** · [MA176 - Kinh Hành Thiền](/blog/ma176-kinh-hanh-thien-hanh-thien-kinh/) · MA177 (chưa có bài) · [MA178 - Kinh Lạp Sư](/blog/ma178-kinh-lap-su-liep-su-kinh/) · [MA179 - Kinh Ngũ Chi Vật Chủ](/blog/ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh/) · [MA180 - Kinh Cù-đàm-di](/blog/ma180-kinh-cu-dam-di-cu-dam-di-kinh/) · [MA181 - Kinh Đa Giới](/blog/ma181-kinh-da-gioi-da-gioi-kinh/)
+
+Phẩm trước, phẩm Căn Bản Phân Biệt (MA162-171): bắt đầu từ [MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/), kết thúc ở [MA171 - Kinh Phân Biệt Đại Nghiệp](/blog/ma171-dai-nghiep-phan-biet/). Phẩm kế tiếp, phẩm Song (từ MA182): bắt đầu từ [MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/).
+
 ## Bối cảnh
 
 Kinh mở đầu rất gọn, không có người thưa hỏi: [Đức Phật](/tra-cuu/duc-phat/) đang trú giữa dân chúng [Câu-lâu-sấu](/tra-cuu/kuru/) (Kuru), tại đô ấp [Kiếm-ma-sắt-đàm](/tra-cuu/kammasadhamma/) (Kammāsadhamma), rồi tự mình gọi các Tỳ-kheo và nêu vấn đề. Bản Hán thuộc quyển 45, phẩm Tâm (<span class="han">心品</span> <span class="hanviet-inline">(tâm phẩm)</span>) của Kinh Trung A-hàm, do ngài Tăng-già-đề-bà (Saṅghadeva) dịch đời Đông Tấn; cuối kinh ghi bài này gồm một ngàn năm trăm bảy mươi lăm chữ. Bản Việt dùng ở đây là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/).
