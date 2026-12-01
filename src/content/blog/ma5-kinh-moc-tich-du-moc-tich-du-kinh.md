@@ -26,7 +26,7 @@ draft: false
 
 [MA1 - Kinh Thiện Pháp](/blog/ma1-kinh-thien-phap-thien-phap-kinh/) · [MA2 - Kinh Trú Độ Thọ](/blog/ma2-kinh-tru-do-tho-tru-do-tho-kinh/) · [MA3 - Kinh Thành Dụ](/blog/ma3-kinh-thanh-du-thanh-du-kinh/) · [MA4 - Kinh Thủy Dụ](/blog/ma4-kinh-thuy-du-thuy-du-kinh/) · **MA5 - Kinh Mộc Tích Dụ** · [MA6 - Kinh Thiện Nhân Vãng](/blog/ma6-kinh-thien-nhan-vang-thien-nhan-vang-kinh/) · [MA7 - Kinh Thế Gian Phước](/blog/ma7-kinh-the-gian-phuoc-the-gian-phuoc-kinh/) · [MA8 - Kinh Thất Nhật](/blog/ma8-kinh-that-nhat-that-nhat-kinh/) · [MA9 - Kinh Thất Xa](/blog/ma9-kinh-that-xa-that-xa-kinh/) · [MA10 - Kinh Lậu Tận](/blog/ma10-kinh-lau-tan-lau-tan-kinh/)
 
-Phẩm kế tiếp, phẩm Nghiệp tương ứng: [MA11 - Kinh Diêm Dụ](/blog/ma11-kinh-diem-du-diem-du-kinh/) · [MA12 - Kinh Hòa-phá](/blog/ma12-kinh-hoa-pha-hoa-pha-kinh/) · [MA13 - Kinh Độ](/blog/ma13-kinh-do-do-kinh/) · [MA15 - Kinh Tư](/blog/ma15-kinh-tu-tu-kinh/)
+Phẩm kế tiếp, phẩm Nghiệp tương ứng: [MA11 - Kinh Diêm Dụ](/blog/ma11-kinh-diem-du-diem-du-kinh/) · [MA12 - Kinh Hòa-phá](/blog/ma12-kinh-hoa-pha-hoa-pha-kinh/) · [MA13 - Kinh Độ](/blog/ma13-kinh-do-do-kinh/) · [MA14 - Kinh La-vân](/blog/ma14-kinh-la-hau-la-la-van-kinh/) · [MA15 - Kinh Tư](/blog/ma15-kinh-tu-tu-kinh/) · [MA16 - Kinh Già-lam](/blog/ma16-kinh-gia-lam-gia-lam-kinh/) · [MA17 - Kinh Già-di-ni](/blog/ma17-kinh-gia-di-ni-gia-di-ni-kinh/) · [MA18 - Kinh Sư Tử](/blog/ma18-kinh-su-tu-su-tu-kinh/) · [MA19 - Kinh Ni-kiền](/blog/ma19-kinh-ni-kien-ni-kien-kinh/) · [MA20 - Kinh Ba-la-lao](/blog/ma20-kinh-ba-la-lao-ba-la-lao-kinh/)
 
 ## Bối cảnh
 

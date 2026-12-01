@@ -409,6 +409,10 @@ Phần cốt lõi — chậu nước, con voi, cái gương, quán sát nghiệp
 
 <!-- coverage: ¶1-3=Bối cảnh (khối Mở đầu), ¶4-6=Khuôn chung bốn hình ảnh chậu nước (trích khung 1 lần) + Hình ảnh 1 chừa ít nước, ¶7-9=Hình ảnh 2 đổ hết, ¶10-12=Hình ảnh 3 úp chậu trống, ¶13-15=Hình ảnh 4 lật ngửa, ¶16=Ảnh dụ thớt voi (2 khối: giữ vòi / dùng cả vòi, 10 bộ phận kể đủ) + Bài kệ thứ nhất 4 khổ, ¶17-19=Cái gương, ¶20-21=Khuôn chung quán sát nghiệp (trích khung 1 lần) + Đoạn 1 thân nghiệp sắp làm, ¶22-23=Đoạn 2 thân nghiệp đang làm, ¶24-25=Đoạn 3 thân nghiệp đã làm + Đoạn 4 khẩu nghiệp rút gọn, ¶26-27=Đoạn 5 ý nghiệp quá khứ, ¶28-29=Đoạn 6 ý nghiệp vị lai, ¶30-31=Đoạn 7 ý nghiệp hiện tại, ¶32-35=Sa-môn Bà-la-môn ba thời + "chính Ta cũng vậy", ¶36=Bài kệ cuối kinh 5 khổ, ¶37=Kết kinh -->
 
+## Phẩm Nghiệp tương ứng trên site
+
+[MA11 - Kinh Diêm Dụ](/blog/ma11-kinh-diem-du-diem-du-kinh/) · [MA12 - Kinh Hòa-phá](/blog/ma12-kinh-hoa-pha-hoa-pha-kinh/) · [MA13 - Kinh Độ](/blog/ma13-kinh-do-do-kinh/) · **MA14 - Kinh La-vân** · [MA15 - Kinh Tư](/blog/ma15-kinh-tu-tu-kinh/) · [MA16 - Kinh Già-lam](/blog/ma16-kinh-gia-lam-gia-lam-kinh/) · [MA17 - Kinh Già-di-ni](/blog/ma17-kinh-gia-di-ni-gia-di-ni-kinh/) · [MA18 - Kinh Sư Tử](/blog/ma18-kinh-su-tu-su-tu-kinh/) · [MA19 - Kinh Ni-kiền](/blog/ma19-kinh-ni-kien-ni-kien-kinh/) · [MA20 - Kinh Ba-la-lao](/blog/ma20-kinh-ba-la-lao-ba-la-lao-kinh/)
+
 ## Nguồn tham khảo
 
 - Hán (Taishō T26, Trung A-hàm 14, <span class="han">羅云經</span> <span class="hanviet-inline">(La-vân kinh)</span>): [ma14/lzh/taisho — SuttaCentral](https://suttacentral.net/ma14/lzh/taisho)
