@@ -14,7 +14,7 @@ faq:
   - { q: "Tám lời gán trong kinh là gì?", a: "Bản Hán kể tám tông chỉ người ta gán cho Đức Phật: bất khả tác, khả tác, đoạn diệt, đáng ghét, pháp luật, khổ hành, không vào thai, an ổn. Đức Phật nhận cả tám, nhưng theo nghĩa riêng: không nên làm điều ác, nên làm điều thiện, đoạn diệt điều ác, v.v." }
   - { q: "MA18 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA18 tương đương đầy đủ với AN8.12 (Sīha Sutta) trong Tăng Chi Bộ. Không có kinh Trung Bộ tương đương. Bản Pāḷi gọi Sīha là tướng quân (senāpati), bản Hán gọi là đại thần." }
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma18/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 4. Bài chỉ trích từng đoạn, có ghi trang." }
-source: "CBETA T26 (Trung A-hàm), quyển 4, kinh số 18 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.12 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 4, kinh số 18 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.12 (SuttaCentral)"
 draft: false
 ---
 
@@ -37,12 +37,12 @@ Phẩm trước, phẩm Bảy pháp (MA1-10): [MA1 - Kinh Thiện Pháp](/blog/m
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ thời, Ni-kiền ha sư tử viết: “Nhữ mạc dục kiến (hiện) Sa-môn Cù-đàm. Sở dĩ giả hà? Sa-môn Cù-đàm tông bản bất khả tác, diệc vị (vi, vy) nhân thuyết (duyệt, thuế) bất khả tác pháp. Sư tử! Nhược kiến tông bản bất khả tác tắc bất cát lợi, cúng (cung) dưỡng (dượng, dường) lễ sự diệc bất cát lợi. ”</p>
 <p class="viet">Khi ấy các Ni-kiền quở Sư Tử rằng:</p>
 <p class="viet">“Ông chớ đến thăm Sa-môn Cù-đàm. Vì sao vậy? Sa-môn Cù-đàm có tông chỉ bất khả tác, và cũng giảng cho mọi người về pháp bất khả tác. Này Sư Tử, nếu thăm viếng người có tông chỉ bất khả tác sẽ không được may mắn; cúng dường lễ bái cũng sẽ không được may mắn”.</p>
-<span class="kinh-cite">MA 18 - T26 0440c29–0441a03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma18/vi/tue_sy" target="_blank" rel="noopener">ma18/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
+<span class="kinh-cite">MA 18 - T26 0440c29–0441a03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma18/vi/tue_sy" target="_blank" rel="noopener">ma18/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
 </div></div>
 
 Lần thứ ba, ông không xin phép nữa mà đi thẳng đến Đức Phật. Kinh MA19 kế tiếp ([Kinh Ni-kiền](/blog/ma19-kinh-ni-kien-ni-kien-kinh/)) cũng bàn về giáo thuyết Ni-kiền.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Tám lời gán
 
@@ -65,7 +65,7 @@ Lời thứ nhất được giải thích như sau:
 <p class="han">我說身惡行不可作，口、意惡行亦不可作。師子！若如是比無量不善穢污之法，為當來有本、煩熱苦報、生老病死因。師子！我說此法盡不可作。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã thuyết (duyệt, thuế) thân ác (ố, ô) hành (hạnh, hàng, hạng) bất khả tác, khẩu, ý ác hành diệc bất khả tác. Sư tử! Nhược như thị tỳ vô lượng (lương) bất thiện uế ô chi pháp, vi (vy, vị) đương (đáng) lai hữu bản, phiền nhiệt khổ báo, sinh lão bệnh tử nhân. Sư tử! Ngã thuyết thử pháp tận bất khả tác.</p>
 <p class="viet">Này Sư Tử, Ta nói thân ác hành là không nên làm, khẩu và ý ác hành cũng không nên làm. Này Sư Tử, nếu có vô lượng pháp cấu uế bất thiện tương tự như vậy, làm cội gốc cho các hữu trong tương lai, làm nhân cho quả báo khổ, nóng bức, và làm nhân cho sanh, già, bệnh, chết, này Sư Tử, Ta nói pháp ấy hết thảy không nên làm.</p>
-<span class="kinh-cite">MA 18 - T26 0441b07–b10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma18/vi/tue_sy" target="_blank" rel="noopener">ma18/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
+<span class="kinh-cite">MA 18 - T26 0441b07–b10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma18/vi/tue_sy" target="_blank" rel="noopener">ma18/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
 </div></div>
 
 ## Khổ hành theo nghĩa nào
@@ -76,7 +76,7 @@ Lời thứ sáu dài nhất. Đức Phật kể một danh sách dài các lố
 <p class="han">有此苦行我不說無。師子！然此苦行為下賤業，至苦至困，凡人所行，非是聖道。師子！若有沙門、梵志，彼苦行法知斷滅盡，拔絕其根，至竟不生者，我說彼苦行。師子！如來、無所著、等正覺，彼苦行法知斷滅盡，拔絕其根，至竟不生，是故我苦行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu thử khổ hạnh (hành, hàng, hạng) ngã bất thuyết (duyệt, thuế) vô. Sư tử! Nhiên thử khổ hạnh vi (vy, vị) hạ tiện nghiệp, chí khổ chí khốn, phàm nhân sở hành, phi thị thánh đạo. Sư tử! Nhược hữu Sa-môn, Phạm-chí, bỉ khổ hạnh pháp tri đoạn diệt tận, bạt tuyệt kỳ căn, chí cánh bất sinh giả, ngã thuyết bỉ khổ hạnh. Sư tử! Như Lai, vô sở trước (trứ), đẳng chính giác (giáo), bỉ khổ hạnh pháp tri đoạn diệt tận, bạt tuyệt kỳ căn, chí cánh bất sinh, thị cố ngã khổ hạnh.</p>
 <p class="viet">Này Sư Tử, có những khổ hành như vậy, chứ Ta chẳng nói là không có. Này Sư Tử, nhưng những khổ hành như vậy là những nghiệp hạ tiện, rất khổ, rất khốn, là sự thực hành của người phàm phu, không phải Thánh đạo. Này Sư Tử, nếu có Sa-môn, Bà-la-môn đối với các pháp khổ hành ấy mà biết rõ, đoạn trừ, diệt tận và nhổ sạch gốc rễ của chúng đến rốt cùng, không cho sanh ra, Ta nói rằng những người kia là khổ hành. Này Sư Tử, Đức Như Lai, Vô Sở Trước, Đẳng Chánh Giác, đối với các pháp khổ hành ấy đã biết rõ, đã đoạn trừ, diệt tận, nhổ tất cả gốc rễ của chúng đến rốt cùng không cho sanh ra nữa, do đó Ta là người khổ hành.</p>
-<span class="kinh-cite">MA 18 - T26 0442a11–a17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma18/vi/tue_sy" target="_blank" rel="noopener">ma18/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
+<span class="kinh-cite">MA 18 - T26 0442a11–a17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma18/vi/tue_sy" target="_blank" rel="noopener">ma18/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
 </div></div>
 
 ## An ổn
@@ -85,7 +85,7 @@ Lời thứ sáu dài nhất. Đức Phật kể một danh sách dài các lố
 <p class="han">我自安隱，亦安隱他比丘、比丘尼、優婆塞、優婆夷。我已安彼，便為生法，眾生於生法解脫，老法、病法、死法、憂慼染汙法，眾生於憂慼染污法解脫。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã tự an ổn, diệc an ổn tha Tỳ-kheo, Tỳ-kheo ni, Ưu-bà-tắc, ưu bà di. Ngã dĩ an bỉ, tiện vi (vy, vị) sinh pháp, chúng sinh ư sinh pháp giải (giới, giái) thoát, lão pháp, bệnh pháp, tử pháp, ưu thích nhiễm ô pháp, chúng sinh ư ưu thích nhiễm ô pháp giải thoát.</p>
 <p class="viet">Ta tự an ổn và cũng an ổn cho các Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di khác. Ta đã an ổn và làm cho chúng sanh lệ thuộc vào sự sanh giải thoát sự sanh ấy; chúng sanh lệ thuộc vào già, tật bệnh, sự chết, ưu sầu, ô nhiễm, được sự giải thoát khỏi ưu sầu nhiễm ô ấy.</p>
-<span class="kinh-cite">MA 18 - T26 0442b04–b07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma18/vi/tue_sy" target="_blank" rel="noopener">ma18/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
+<span class="kinh-cite">MA 18 - T26 0442b04–b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma18/vi/tue_sy" target="_blank" rel="noopener">ma18/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
 </div></div>
 
 ## Kết kinh
@@ -96,7 +96,7 @@ Sư Tử xin quy y ba lần. Lần thứ hai, ông tự ví mình:
 <p class="han">猶如有人養不良馬，望得其利，徒自疲勞而不獲利。世尊！我亦如是，彼愚癡尼乾不善曉了，不能自知，不識良田而不自審，長夜奉敬，供養禮事，望得其利，唐苦無益。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như hữu nhân dưỡng (dượng, dường) bất lương mã, vọng đắc kỳ lợi, đồ tự bì lao nhi bất hoạch lợi. Thế Tôn! Ngã diệc như thị, bỉ ngu si Ni-kiền bất thiện hiểu liễu, bất năng tự tri, bất thức (chí) lương điền nhi bất tự thẩm, trường (trưởng, trướng) dạ phụng kính, cúng (cung) dưỡng lễ sự, vọng đắc kỳ lợi, đường khổ vô ích.</p>
 <p class="viet">cũng như có người nuôi một con ngựa bất lương, mà mong được sự lợi ích, chỉ uổng công nhọc nhằn mà chẳng được sự lợi ích gì cả. Thế Tôn, con cũng như vậy. Các Ni-kiền ngu si kia, con không khéo hiểu biết, không thể tự biết, không nhận được đâu là ruộng tốt, mà lại không tự suy xét, mãi thờ kính, cúng dường, lễ bái để trông được lợi ích, chỉ nhọc mà vô ích.</p>
-<span class="kinh-cite">MA 18 - T26 0442b16–b20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma18/vi/tue_sy" target="_blank" rel="noopener">ma18/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
+<span class="kinh-cite">MA 18 - T26 0442b16–b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma18/vi/tue_sy" target="_blank" rel="noopener">ma18/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_004" target="_blank" rel="noopener">CBETA T0026_004</a></span>
 </div></div>
 
 ## Giải thích
@@ -130,7 +130,7 @@ Phần sau của bản Pāḷi (cúng dường Ni-kiền, bữa trai) không có
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Nigaṇṭha Nātaputta](/tra-cuu/nigantha-nataputta/)
 - **Địa danh:** [Vesālī (Tì-xá-li)](/tra-cuu/vesali/)
 - **Thuật ngữ:** [Nghiệp](/tra-cuu/nghiep/) · [Khổ hành](/tra-cuu/kho-hanh/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-4=bối cảnh và lời Ni-kiền (trích), ¶5-7=Sư Tử đi gặp Phật (tóm), ¶8-15=tám lời (bảng), ¶16=bất khả tác (trích), ¶17-21=khả tác, đoạn diệt, đáng ghét, pháp luật (bảng), ¶22-23=khổ hành (tóm danh sách + trích), ¶24=không vào thai (bảng), ¶25=an ổn (trích), ¶26-29=quy y ba lần (tóm + trích ví dụ ngựa) -->
@@ -140,7 +140,7 @@ Phần sau của bản Pāḷi (cúng dường Ni-kiền, bữa trai) không có
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 4, kinh số 18: [CBETA T0026_004](https://cbetaonline.dila.edu.tw/zh/T0026_004)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma18/vi/tue_sy](https://suttacentral.net/ma18/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma18/vi/tue_sy](https://suttacentral.net/ma18/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma18](https://suttacentral.net/ma18)
 - Pāḷi tương đương: AN8.12, [suttacentral.net/an8.12](https://suttacentral.net/an8.12)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

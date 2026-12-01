@@ -8,7 +8,7 @@ tags: ["trung a-hàm", "ma180", "cù-đàm-di", "đại sanh chủ", "hán tạn
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma180-hero-v1.webp"
 heroAlt: "Bà Cù-đàm-di quỳ dâng tấm y vàng dệt kim tuyến lên Đức Phật dưới gốc cây, Tôn giả A-nan cầm phất đứng hầu phía sau — Kinh Cù-đàm-di, MA180"
-source: "SuttaCentral — MA 180 瞿曇彌經 (Taishō T26, tr. 721c23–723a07) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 180 瞿曇彌經 (Taishō T26, tr. 721c23–723a07) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -29,7 +29,7 @@ Kinh thuộc phẩm **Tâm** (<span class="han">心品</span> <span class="hanvi
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du thích ky sấu, tại gia bệ la vệ Ni-câu-loại thụ viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại Thích-ki-sấu, ở tại Gia-tì-la-vệ, trong vườn Ni-câu-loại.</p>
-<span class="kinh-cite">MA 180 - T26 0721c23–c24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 180 - T26 0721c23–c24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Bà Cù-đàm-di dâng y vàng dệt kim tuyến — ba lần thỉnh, ba lần được bảo dâng Chúng
@@ -43,7 +43,7 @@ Lời thỉnh của bà có ba điểm: y còn **mới**, **sắc vàng, dệt b
 <p class="viet">“Bạch Thế Tôn, chiếc y mới sắc vàng dệt bằng kim tuyến này, tôi tự cắt may cho Thế Tôn. Mong Thế Tôn thương xót tôi mà thâu nạp cho.”</p>
 <p class="viet">Đức Thế Tôn nói:</p>
 <p class="viet">“Này Cù-đàm-di, hãy đem y này dâng cúng cho Chúng Tỳ-kheo. Dâng cúng cho Chúng Tỳ-kheo tức là đã cúng dường Ta, cũng như đã cúng dường Đại chúng.”</p>
-<span class="kinh-cite">MA 180 - T26 0721c24–c29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 180 - T26 0721c24–c29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
 Lưu ý bản dịch Việt: (1) "ngồi xuống một bên" — Hán là <span class="han">却住一面</span> <span class="hanviet-inline">(khước trụ nhất diện)</span>; chữ <span class="han">住</span> <span class="hanviet-inline">(trụ)</span> trong công thức này thường hiểu là "lui lại **đứng** một bên" (khác <span class="han">却坐一面</span> <span class="hanviet-inline">(khước tọa nhất diện)</span>, "lui ngồi một bên"); (2) "tôi tự **cắt may** cho Thế Tôn" — Hán chỉ nói <span class="han">我自為世尊作</span> <span class="hanviet-inline">(ngã tự vi Thế Tôn tác)</span>, "tôi tự **làm** cho Thế Tôn". Anālayo lưu ý chữ "làm" này có thể chỉ việc may, khác bản Pāḷi MN142 nói bà tự kéo sợi, tự dệt (*A Comparative Study of the Majjhima-nikāya*, vol. 2, tr. 815, chú thích 284).
@@ -57,7 +57,7 @@ Bà thỉnh lần thứ hai, lần thứ ba bằng đúng những lời ấy —
 <p class="viet">“Bạch Thế Tôn, chiếc y mới sắc vàng dệt bằng kim tuyến này, tôi tự cắt may cho Thế Tôn. Mong Thế Tôn thương xót tôi mà thâu nạp cho.”</p>
 <p class="viet">Lần thứ hai, rồi lần thứ ba, Đức Thế Tôn cũng vẫn nói:</p>
 <p class="viet">“Này Cù-đàm-di, hãy đem y này dâng cúng cho Chúng Tỳ-kheo. Dâng cúng cho Chúng Tỳ-kheo tức là đã cúng dường Ta, cũng như đã cúng dường Đại chúng.”</p>
-<span class="kinh-cite">MA 180 - T26 0721c29–0722a04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 180 - T26 0721c29–0722a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma180-y-kim-tuyen-v1.webp" alt="Minh hoạ: bà Cù-đàm-di tóc bạc quỳ trên chiếu, hai tay nâng tấm y mới sắc vàng dệt kim tuyến dâng Đức Phật đang ngồi trên bệ gỗ dưới tán cây trong vườn Ni-câu-loại; Tôn giả A-nan cầm phất đứng hầu bên cạnh, phía sau Phật; vài người nữ theo hầu bà quỳ chắp tay phía sau, các vị tỳ-kheo ngồi một bên" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -73,7 +73,7 @@ Kinh không nói vì sao Thế Tôn khước từ. Chú giải Pāḷi của kin
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả A-nan lập Thế Tôn hậu chấp phất thị Phật. Ư thị, tôn giả A-nan bạch viết: “Thế Tôn! Thử đại sinh chủ Cù-đàm di ư Thế Tôn đa sở nhiêu ích, Thế Tôn mẫu mạng chung hậu nhũ dưỡng Thế Tôn.”</p>
 <p class="viet">Bấy giờ, Tôn giả A-nan đứng phía sau Đức Thế Tôn, cầm quạt hầu Phật, liền thưa rằng:</p>
 <p class="viet">“Bạch Thế Tôn, Đại Sanh Chủ Cù-đàm-di đã đem lại cho Thế Tôn nhiều lợi ích, đã bảo dưỡng Thế Tôn sau khi thân mẫu Thế Tôn qua đời.”</p>
-<span class="kinh-cite">MA 180 - T26 0722a04–a07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 180 - T26 0722a04–a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
 Lưu ý bản dịch Việt: (1) "cầm **quạt** hầu Phật" — Hán là <span class="han">執拂</span> <span class="hanviet-inline">(chấp phất)</span>, "cầm **phất**" (cây phất trần đuổi ruồi muỗi); (2) "đã **bảo dưỡng** Thế Tôn" — Hán <span class="han">乳養</span> <span class="hanviet-inline">(nhũ dưỡng)</span>, sát chữ là "nuôi bằng sữa", đúng như bản Pāḷi kể bà cho Phật bú (*thaññaṁ pāyesi*). Kinh không chép lời A-nan xin Phật nhận y; ý ấy chỉ hàm trong việc A-nan nhắc ơn ngay sau ba lần khước từ.
@@ -94,7 +94,7 @@ Rồi Ngài nâng chuyện riêng thành nguyên tắc chung: ai nhờ một ng�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “Như thị, A-nan! Như thị, A-nan! Đại sinh chủ Cù-đàm di thật ư ngã đa sở nhiêu ích, ngã mẫu mạng chung hậu nhũ dưỡng ư ngã. A-nan! Ngã diệc ư đại sinh chủ Cù-đàm di đa sở nhiêu ích. Sở dĩ giả hà? Đại sinh chủ Cù-đàm di nhân ngã cố, đắc tự quy ư Phật, pháp cập Tỳ-kheo chúng, bất nghi Tam Tôn, khổ tập diệt đạo, thành tựu tín, giới, đa văn, thí, tuệ, ly sát đoạn sát, bất dữ thủ, tà dâm, vọng ngôn, ly tửu đoạn tửu. A-nan! Nhược hữu nhân nhân nhân cố, đắc tự quy ư Phật, pháp cập Tỳ-kheo chúng, bất nghi Tam Tôn, khổ tập diệt đạo, thành tựu tín, giới, đa văn, thí, tuệ, ly sát đoạn sát, bất dữ thủ, tà dâm, vọng ngôn, ly tửu đoạn tửu giả, thử nhân cúng dường ư bỉ nhân chí tận hình thọ, dĩ ẩm thực, y bị, sàng tháp, thang dược cập nhược can chủng chư sinh hoạt cụ, bất đắc báo ân.</p>
 <p class="viet">Đức Thế Tôn nói:</p>
 <p class="viet">“Này A-nan, thật sự như vậy. Này A-nan, thật sự như vậy. Đại Sanh Chủ Cù-đàm-di đã đem lại cho Ta nhiều lợi ích, đã bảo dưỡng Ta sau khi thân mẫu Ta qua đời. Nhưng này A-nan, Ta cũng đem lại cho Đại Sanh Chủ Cù-đàm-di nhiều lợi ích. Vì sao vậy? Đại Sanh Chủ Cù-đàm-di nhờ Ta mà được quy y Phật, Pháp và Chúng Tỳ-kheo, không nghi ngờ Ba ngôi Tôn quý, Khổ, Tập, Diệt, Đạo, thành tựu tín, giới, đa văn, bố thí, trí tuệ, xa lìa nghiệp sát, đoạn trừ nghiệp sát, không cho mà lấy, tà dâm, nói dối, xa lìa nghiệp uống rượu, đoạn trừ nghiệp uống rượu. A-nan, nếu có người nhờ người ấy mà được quy y Phật, Pháp và Chúng Tỳ-kheo, không nghi ngờ ba ngôi Tôn quý, không nghi ngờ Khổ, Tập, Diệt, Đạo, thành tựu tín, giới, đa văn, bố thí, trí tuệ, xa lìa nghiệp sát, đoạn trừ nghiệp sát, không cho mà lấy, tà dâm, nói dối, xa lìa nghiệp uống rượu, đoạn trừ nghiệp uống rượu, thì người này cúng dường lại người kia, dù cho đến suốt đời, uống ăn, áo chăn, giường chõng, thuốc thang và đủ các thứ vật dụng cho đời sống, vẫn chưa thể đền ơn.</p>
-<span class="kinh-cite">MA 180 - T26 0722a07–a19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 180 - T26 0722a07–a19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
 | # | Nhờ người kia mà mình được… | Không đền được bằng |
@@ -115,7 +115,7 @@ Thế Tôn mở đầu bằng một câu nêu hai danh sách: **bảy** loại "
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, A-nan! Hữu thất Thí Chúng, hữu thập tứ tư thí, đắc đại phúc, đắc đại quả, đắc đại công đức, đắc đại quảng báo. A-nan! Vân hà thất Thí Chúng, đắc đại phúc, đắc đại quả, đắc đại công đức, đắc đại quảng báo?</p>
 <p class="viet">“Lại nữa, này A-nan, có bảy loại bố thí cho Tăng chúng, và có mười loại bố thí riêng cho từng người, sẽ được đại phước, được đại quả, được đại công đức, được quả báo rộng lớn.</p>
 <p class="viet">“Này A-nan, thế nào là bảy loại bố thí cho Tăng chúng sẽ được đại phước, được đại quả, được đại công đức, được quả báo rộng lớn?</p>
-<span class="kinh-cite">MA 180 - T26 0722a19–a22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 180 - T26 0722a19–a22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
 Lưu ý bản dịch Việt câu nêu ghi "có mười loại bố thí riêng cho từng người" — sót chữ "bốn"; Hán là <span class="han">十四私施</span> <span class="hanviet-inline">(thập tứ tư thí)</span>, "mười bốn thí riêng", và chính đoạn sau của bản Việt cũng viết "mười bốn loại". HT. Tuệ Sỹ chú ở đây: bản No. 84 gọi là "14 loại giảo lượng bố thí", MN142 là *cuddasa pāṭipuggalikā dakkhiṇā* (chú thích 4).
@@ -130,7 +130,7 @@ Thiện nam tử, thiện nữ nhân có tín tâm, khi Phật còn tại thế,
 <p class="han">信族姓男、族姓女，佛在世時，佛為首，施佛及比丘眾，是謂第一施眾，得大福，得大果，得大功德，得大廣報。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tín tộc tính nam, tộc tính nữ, Phật tại thế thời, Phật vi thủ, thí Phật cập Tỳ-kheo chúng, thị vị đệ nhất Thí Chúng, đắc đại phúc, đắc đại quả, đắc đại công đức, đắc đại quảng báo.</p>
 <p class="viet">“Thiện nam tử hay thiện nữ nhân có tín tâm, khi Phật còn tại thế, Phật là vị đứng đầu, mà bố thí cho Phật và Chúng Tỳ-kheo, như vậy gọi là loại bố thí thứ nhất cho Tăng chúng sẽ được đại phước, được đại quả, được đại công đức, được quả báo rộng lớn.</p>
-<span class="kinh-cite">MA 180 - T26 0722a22–a24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 180 - T26 0722a22–a24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Đoạn mang số "thứ năm" — sau khi Phật nhập Niết-bàn không lâu
@@ -141,7 +141,7 @@ Thiện nam tử, thiện nữ nhân có tín tâm, khi Phật còn tại thế,
 <p class="han">信族姓男、族姓女，世尊般涅槃後不久施二部眾，施比丘眾、施比丘尼眾，入比丘僧園而白眾曰：『眾中爾所比丘來，布施彼也。』入比丘尼僧房而白眾曰：『眾中爾所比丘尼來，布施彼也。』是謂第五施眾，得大福，得大果，得大功德，得大廣報。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tín tộc tính nam, tộc tính nữ, Thế Tôn Bát-niết-bàn hậu bất cửu thí nhị bộ chúng, thí Tỳ-kheo chúng, thí Tỳ-kheo-ni chúng, nhập Tỳ-kheo tăng viên nhi bạch chúng viết: ‘Chúng trung nhĩ sở Tỳ-kheo lai, bố thí bỉ dã.’ Nhập Tỳ-kheo-ni tăng phòng nhi bạch chúng viết: ‘Chúng trung nhĩ sở Tỳ-kheo-ni lai, bố thí bỉ dã.’ Thị vị đệ ngũ Thí Chúng, đắc đại phúc, đắc đại quả, đắc đại công đức, đắc đại quảng báo.</p>
 <p class="viet">“Thiện nam tử hay thiện nữ nhân có tín tâm, sau khi Thế Tôn nhập Niết-bàn không lâu, bố thí cho cả hai bộ chúng, bố thí cho Chúng Tỳ-kheo, bố thí cho Chúng Tỳ-kheo-ni; đi vào tinh xá Tỳ-kheo bạch với Chúng rằng ‘Mong trong Chúng ở đây cử ra một số Tỳ-kheo để chúng con được bố thí’; đi vào tinh xá Tỳ-kheo-ni bạch với Chúng rằng ‘Mong trong Chúng ở đây cử ra một số Tỳ-kheo-ni để chúng con được bố thí.’ Như vậy gọi là loại bố thí thứ năm cho Tăng chúng, sẽ được đại phước, được đại quả, được đại công đức, được quả báo rộng lớn.</p>
-<span class="kinh-cite">MA 180 - T26 0722a24–0722b01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 180 - T26 0722a24–0722b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
 Bản Hán không nói rõ các đối tượng trong đoạn này ứng với cách thứ hai, ba, tư, sáu thế nào. So với bảy cách của MN142, Anālayo ghi MA180 **thiếu** cách "xin Tăng cử chừng ấy tỳ-kheo **và** tỳ-kheo-ni" (vol. 2, tr. 816, chú thích 290). HT. Tuệ Sỹ chú thêm bảy cách theo bản No. 84 — một danh sách khác nữa: (1) Phật tại thế, thí Tăng với Phật đứng đầu; sau khi Phật diệt, thí (2) Chúng Bí-xô, (3) Chúng Bí-xô-ni, (4) cả hai Chúng, (5) Chúng Bí-xô du phương hành hóa, (6) Chúng Bí-xô-ni du phương hành hóa, (7) cả hai Chúng du phương hành hóa (chú thích 5).
@@ -154,7 +154,7 @@ Bản Hán không nói rõ các đối tượng trong đoạn này ứng với c
 <p class="han">「阿難！當來時有比丘，名姓種，不精進，著袈裟衣，彼不精進，不精進故施，依眾故，緣眾故，上眾故，因眾故，我說爾時施主得無量不可數不可計福，得善得樂，況復今比丘成就行事，成就除事，成就行事除事，成就質直，成就柔軟，成就質直柔軟，成就忍，成就樂，成就忍樂，成就相應，成就經紀，成就相應經紀，成就威儀，成就行來遊，成就威儀行來遊，成就信，成就戒，成就多聞，成就施，成就慧，成就信、戒、多聞、施、慧耶？是謂第七施眾，得大福，得大果，得大功德，得大廣報。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “A-nan! Đương lai thời hữu Tỳ-kheo, danh tính chủng, bất tinh tiến, trước ca sa y, bỉ bất tinh tiến, bất tinh tiến cố thí, y chúng cố, duyên chúng cố, thượng chúng cố, nhân chúng cố, ngã thuyết nhĩ thời thí chủ đắc vô lượng bất khả số bất khả kế phúc, đắc thiện đắc lạc, huống phục kim Tỳ-kheo thành tựu hành sự, thành tựu trừ sự, thành tựu hành sự trừ sự, thành tựu chất trực, thành tựu nhu nhuyễn, thành tựu chất trực nhu nhuyễn, thành tựu nhẫn, thành tựu lạc, thành tựu nhẫn lạc, thành tựu tương ưng, thành tựu kinh kỉ, thành tựu tương ưng kinh kỉ, thành tựu uy nghi, thành tựu hành lai du, thành tựu uy nghi hành lai du, thành tựu tín, thành tựu giới, thành tựu đa văn, thành tựu thí, thành tựu tuệ, thành tựu tín, giới, đa văn, thí, tuệ da? Thị vị đệ thất Thí Chúng, đắc đại phúc, đắc đại quả, đắc đại công đức, đắc đại quảng báo.</p>
 <p class="viet">“Này A-nan, trong thời tương lai, có Tỳ-kheo thuộc loại danh tánh, khoác áo cà-sa mà không tinh tấn. Người ấy tuy đã không tinh tấn, không tinh cần mà vẫn được bố thí vì có ở trong Chúng, duyên nơi Chúng, ở trên Chúng, nhân nơi Chúng, Ta nói lúc bấy giờ thí chủ sẽ được phước vô lượng, không thể đếm, không thể kể, được thiện, được lạc; huống nữa là bố thí cho Tỳ-kheo thành tựu hành sự, thành tựu trừ sự, thành tựu cả hành sự và trừ sự, thành tựu chất trực, thành tựu nhu nhuyến, thành tựu cả chất trực và nhu nhuyến, thành tựu nhẫn, thành tựu lạc, thành tựu cả nhẫn và lạc, thành tựu tương ưng, thành tựu kinh kỹ, thành tựu cả tương ưng và kinh kỹ, thành tựu oai nghi, thành tựu hành lai du, thành tựu cả oai nghi và hành lai du, thành tựu tín, thành tựu giới, thành tựu đa văn, thành tựu thí, thành tựu tuệ, thành tựu cả tín, giới, đa văn, thí, tuệ. Như vậy gọi là loại bố thí thứ bảy cho Tăng chúng, được đại phước, được đại quả, được đại công đức, được quả báo rộng lớn.</p>
-<span class="kinh-cite">MA 180 - T26 0722b01–b12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 180 - T26 0722b01–b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
 Theo HT. Tuệ Sỹ, <span class="han">比丘名姓種</span> <span class="hanviet-inline">(Tỳ-kheo danh tính chủng)</span> là "tỳ-kheo chỉ có danh tự, chứ không có thực chất", tương đương *gotrabhuno* của bản Pāli; Sớ giải Pāli giải là "chỉ có cái tên chủng tánh, là loại sa-môn hư danh" (*gottamattakam eva anubhavamānā, nāmamattasamaṇāti attho*) (chú thích 6; câu Pāḷi này có trong Chú giải MN142, Ps V 74). Khác bản Pāḷi, bản Hán chỉ nói các vị ấy "không tinh tấn", không nói "ác giới, ác pháp".
@@ -180,7 +180,7 @@ Thế Tôn kết: "Đó gọi là bảy loại bố thí cho Tăng chúng" — d
 <p class="han">是謂有七施眾，得大福，得大果，得大功德，得大廣報。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị vị hữu thất Thí Chúng, đắc đại phúc, đắc đại quả, đắc đại công đức, đắc đại quảng báo.</p>
 <p class="viet">“Đó gọi là bảy loại bố thí cho Tăng chúng được đại phước, được đại quả, được đại công đức, được quả báo rộng lớn.</p>
-<span class="kinh-cite">MA 180 - T26 0722b12–b13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 180 - T26 0722b12–b13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
 | Số kinh ghi | Người bố thí cho | Thời |
@@ -199,7 +199,7 @@ Thế Tôn chuyển sang danh sách thứ hai: **mười bốn** loại "thí ri
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “A-nan! Vân hà hữu thập tứ tư thí, đắc đại phúc, đắc đại quả, đắc đại công đức, đắc đại quảng báo? Hữu tín tộc tính nam, tộc tính nữ bố thí Như Lai, thí duyên nhất giác, thí a la ha, thí hướng a la ha, thí A-na-hàm, thí hướng A-na-hàm, thí Tư-đà-hàm, thí hướng Tư-đà-hàm, thí Tu-đà-hoàn, thí hướng Tu-đà-hoàn, thí ly dục ngoại tiên nhân, thí tinh tiến nhân, thí bất tinh tiến nhân, bố thí súc sinh.</p>
 <p class="viet">“Này A-nan, thế nào gọi là mười bốn loại bố thí riêng cho từng người được đại phước, được đại quả, được đại công đức, quả báo rộng lớn?</p>
 <p class="viet">“Thiện nam tử hay thiện nữ có tín nhân bố thí cho Đức Như Lai, bố thí cho Duyên giác, bố thí cho A-la-hán, bố thí cho A-la-hán hướng, bố thí cho A-na-hàm, bố thí cho A-na-hàm hướng, bố thí cho Tư-đà-hàm, bố thí cho Tư-đà-hàm hướng, bố thí cho Tu-đà-hoàn, bố thí cho Tu-đà-hoàn hướng, bố thí cho Tiên nhân ngoại đạo ly dục, bố thí cho người tinh tấn, bố thí cho người không tinh tấn, bố thí cho súc sanh.</p>
-<span class="kinh-cite">MA 180 - T26 0722b13–b20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 180 - T26 0722b13–b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma180-14-thi-rieng-v1.webp" alt="Sơ đồ mười bốn loại bố thí riêng trong MA180, xếp theo thứ tự bản Hán: Như Lai, Duyên giác, A-la-hán và A-la-hán hướng, A-na-hàm và hướng, Tư-đà-hàm và hướng, Tu-đà-hoàn và hướng, tiên nhân ngoại đạo ly dục, người tinh tấn, người không tinh tấn, súc sanh; kèm mức phước trăm lần, ngàn lần, trăm ngàn lần, ức trăm ngàn lần và vô lượng" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -231,7 +231,7 @@ Ngay sau đó Thế Tôn nói phước của từng mức theo chiều **ngượ
 <p class="han">阿難！布施畜生得福百倍，施不精進人得福千倍，施精進人得福百千倍，施離欲外仙人得福億百千倍，</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan! Bố thí súc sinh đắc phúc bách bội, thí bất tinh tiến nhân đắc phúc thiên bội, thí tinh tiến nhân đắc phúc bách thiên bội, thí ly dục ngoại tiên nhân đắc phúc ức bách thiên bội,</p>
 <p class="viet">“Này A-nan, bố thí cho súc sanh được phước trăm lần hơn.<br>“Bố thí cho người không tinh tấn được phước ngàn lần hơn.<br>“Bố thí cho người tinh tấn được phước trăm ngàn lần hơn.<br>“Bố thí cho Tiên nhân ngoại đạo ly dục được phước ức trăm ngàn lần hơn.</p>
-<span class="kinh-cite">MA 180 - T26 0722b20–b22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 180 - T26 0722b20–b22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
 Từ vị Tu-đà-hoàn hướng trở lên, mỗi mức đều là **vô lượng** (<span class="han">無量</span>), rồi kết bằng "huống nữa là bố thí cho Đức [Như Lai](/tra-cuu/nhu-lai/), Bậc Vô Sở Trước, Đẳng Chánh Giác" (<span class="han">況復如來、無所著、等正覺耶</span> <span class="hanviet-inline">(huống phục Như Lai, Vô Sở Trước, đẳng chính giác da)</span>).
@@ -240,7 +240,7 @@ Từ vị Tu-đà-hoàn hướng trở lên, mỗi mức đều là **vô lượ
 <p class="han">施向須陀洹無量，得須陀洹無量，向斯陀含無量，得斯陀含無量，向阿那含無量，得阿那含無量，向阿羅訶無量，得阿羅訶無量，緣一覺無量，況復如來、無所著、等正覺耶？此十四私施得大福，得大果，得大功德，得大廣報。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thí hướng Tu-đà-hoàn vô lượng, đắc Tu-đà-hoàn vô lượng, hướng Tư-đà-hàm vô lượng, đắc Tư-đà-hàm vô lượng, hướng A-na-hàm vô lượng, đắc A-na-hàm vô lượng, hướng a la ha vô lượng, đắc a la ha vô lượng, duyên nhất giác vô lượng, huống phục Như Lai, Vô Sở Trước, đẳng chính giác da? Thử thập tứ tư thí đắc đại phúc, đắc đại quả, đắc đại công đức, đắc đại quảng báo.</p>
 <p class="viet">“Bố thí cho vị Tu-đà-hoàn hướng được phước vô lượng.<br>“Bố thí cho vị đắc Tu-đà-hoàn được phước vô lượng.<br>“Bố thí cho vị Tư-đà-hàm hướng được phước vô lượng.<br>“Bố thí cho vị đắc Tư-đà-hàm được phước vô lượng.<br>“Bố thí cho vị A-na-hàm hướng được phước vô lượng.<br>“Bố thí cho vị đắc a-na-hàm được phước vô lượng.<br>“Bố thí cho vị A-la-hán hướng được phước vô lượng.<br>“Bố thí cho vị đắc A-la-hán được phước vô lượng.<br>“Huống nữa là bố thí cho Đức Như Lai, Bậc Vô Sở Trước, Đẳng Chánh Giác.<br>“Đây là mười bốn loại bố thí riêng cho từng người, được đại phước, được đại quả, được đại công đức, được đại quảng báo.</p>
-<span class="kinh-cite">MA 180 - T26 0722b22–b27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 180 - T26 0722b22–b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
 Lưu ý bản dịch Việt: sau dòng "bố thí cho vị đắc A-la-hán được phước vô lượng", bản Hán còn một vế **Duyên giác vô lượng** (<span class="han">緣一覺無量</span> <span class="hanviet-inline">(duyên nhất giác vô lượng)</span>) rồi mới đến "huống nữa là Như Lai"; bản Việt **sót** vế này. Ngoài ra, chữ "hơn" trong "trăm lần hơn", "ngàn lần hơn"… là lời người dịch; Hán chỉ ghi <span class="han">得福百倍</span> <span class="hanviet-inline">(đắc phúc bách bội)</span>, "được phước trăm lần".
@@ -273,7 +273,7 @@ Khối dưới trích câu nêu bốn loại và vế thứ nhất làm mẫu.
 <p class="han">「復次，阿難！有四種布施，三淨施。云何為四？或有布施，因施主淨，非受者；或有布施，因受者淨，非施主；或有布施，非因施主淨，亦非受者；或有布施，因施主淨，受者亦然。阿難！云何布施因施主淨，非受者耶？施主精進行妙法，見來見果，如是見、如是說，有施有施果；受者不精進，行惡法，不見來不見果，如是見、如是說，無施無施果。是謂布施因施主淨，非受者也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, A-nan! Hữu tứ chủng bố thí, tam tịnh thí. Vân hà vi tứ? Hoặc hữu bố thí, nhân thí chủ tịnh, phi thọ giả; hoặc hữu bố thí, nhân thọ giả tịnh, phi thí chủ; hoặc hữu bố thí, phi nhân thí chủ tịnh, diệc phi thọ giả; hoặc hữu bố thí, nhân thí chủ tịnh, thọ giả diệc nhiên. A-nan! Vân hà bố thí nhân thí chủ tịnh, phi thọ giả da? Thí chủ tinh tiến hành diệu pháp, kiến lai kiến quả, như thị kiến, như thị thuyết, hữu thí hữu thí quả; thọ giả bất tinh tiến, hành ác pháp, bất kiến lai bất kiến quả, như thị kiến, như thị thuyết, vô thí vô thí quả. Thị vị bố thí nhân thí chủ tịnh, phi thọ giả dã.</p>
 <p class="viet">“Lại nữa, này A-nan, có bốn loại bố thí và chỉ ba loại được thanh tịnh.<br>“Những gì là bốn? Có loại bố thí do thí chủ thanh tịnh, không phải do người thọ nhận. Có loại bố thí do người thọ nhận thanh tịnh, chứ không phải do thí chủ. Có loại bố thí không phải do thí chủ thanh tịnh, cũng không phải do người thọ nhận. Có loại bố thí do thí chủ thanh tịnh và người thọ nhận cũng vậy.<br>“Này A-nan, thế nào gọi là loại bố thí do thí chủ thanh tịnh, không phải do người thọ nhận? Thí chủ tinh tấn, tu hành diệu pháp, thấy có đời sau, thấy có quả báo. Do thấy như vậy nên nói như vậy, rằng ‘Có sự bố thí, có quả báo của sự bố thí.’ Còn người thọ nhận thì không tinh tấn, tu hành ác pháp, không thấy có đời sau, không thấy có quả báo. Do thấy như vậy nên nói như vậy, rằng ‘Không có sự bố thí, không có quả báo của sự bố thí.’ Như vậy gọi là loại bố thí do thí chủ thanh tịnh, không phải do người thọ nhậïn.</p>
-<span class="kinh-cite">MA 180 - T26 0722b27–0722c07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 180 - T26 0722b27–0722c07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
 HT. Tuệ Sỹ chú "thấy có đời sau, thấy có quả báo" (<span class="han">見來見果</span> <span class="hanviet-inline">(kiến lai kiến quả)</span>) bằng <span class="han">有依見有果見</span> <span class="hanviet-inline">(hữu y kiến hữu quả kiến)</span> trong Tập dị môn túc luận (chú thích 13). (Chữ "nhậïn" ở cuối vế mẫu là lỗi gõ của bản điện tử, giữ nguyên như bản đã in.)
@@ -292,7 +292,7 @@ Thí chủ tinh tấn, tu diệu pháp, thấy có đời sau và quả báo; ng
 <p class="han">「阿難！云何布施因受者淨，非施主耶？施主不精進，行惡法，不見來不見果，如是見、如是說，無施無施果；受者精進行妙法，見來見果，如是見、如是說，有施有施果。是謂布施因受者淨，非施主也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “A-nan! Vân hà bố thí nhân thọ giả tịnh, phi thí chủ da? Thí chủ bất tinh tiến, hành ác pháp, bất kiến lai bất kiến quả, như thị kiến, như thị thuyết, vô thí vô thí quả; thọ giả tinh tiến hành diệu pháp, kiến lai kiến quả, như thị kiến, như thị thuyết, hữu thí hữu thí quả. Thị vị bố thí nhân thọ giả tịnh, phi thí chủ dã.</p>
 <p class="viet">“Này A-nan, thế nào gọi là loại bố thí do người thọ nhận thanh tịnh, không phải do thí chủ? Thí chủ không tinh tấn, tu hành ác pháp, không thấy có đời sau, không thấy có quả báo. Do thấy như vậy nên nói như vậy, rằng ‘Không có sự bố thí, không có quả báo của sự bố thí.’ Còn người thọ nhận thì tinh tấn, tu hành diệu pháp, thấy có đời sau, thấy có quả báo. Do thấy như vậy nên nói như vậy, rằng ‘Có sự bố thí, có quả báo của sự bố thí.’ Như vậy gọi là loại bố thí do người thọ nhận thanh tịnh, không phải do thí chủ.</p>
-<span class="kinh-cite">MA 180 - T26 0722c07–c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 180 - T26 0722c07–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Không do thí chủ, cũng không do người thọ nhận — loại không thanh tịnh
@@ -303,7 +303,7 @@ Cả hai đều không tinh tấn, tu ác pháp, không thấy đời sau, khôn
 <p class="han">阿難！云何布施非因施主淨，亦非受者耶？施主不精進，行惡法，不見來不見果，如是見、如是說，無施無施果；受者亦不精進，行惡法，不見來不見果，如是見、如是說，無施無施果。是謂布施非因施主淨，亦非受者。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan! Vân hà bố thí phi nhân thí chủ tịnh, diệc phi thọ giả da? Thí chủ bất tinh tiến, hành ác pháp, bất kiến lai bất kiến quả, như thị kiến, như thị thuyết, vô thí vô thí quả; thọ giả diệc bất tinh tiến, hành ác pháp, bất kiến lai bất kiến quả, như thị kiến, như thị thuyết, vô thí vô thí quả. Thị vị bố thí phi nhân thí chủ tịnh, diệc phi thọ giả.</p>
 <p class="viet">“Này A-nan, thế nào gọi là loại bố thí không phải do thí chủ thanh tịnh, cũng không phải do người thọ nhận? Thí chủ không tinh tấn, tu hành ác pháp, không thấy có đời sau, không thấy có quả báo. Do thấy như vậy nên nói như vậy, rằng ‘Không có sự bố thí, không có quả báo của sự bố thí.’ Người thọ nhận cũng không tinh tấn, tu hành ác pháp, không thấy có đời sau, không thấy có quả báo. Do thấy như vậy nên nói như vậy, rằng ‘Không có sự bố thí, không có quả báo của sự bố thí.’ Như vậy gọi là loại bố thí không phải do thí chủ thanh tịnh, cũng không phải do người thọ nhận.</p>
-<span class="kinh-cite">MA 180 - T26 0722c12–c17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 180 - T26 0722c12–c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 4. Do thí chủ thanh tịnh, người thọ nhận cũng vậy
@@ -314,7 +314,7 @@ Cả hai đều tinh tấn, tu diệu pháp, thấy có đời sau, có quả b�
 <p class="han">阿難！云何布施因施主淨，受者亦然耶？施主精進行妙法，見來見果，如是見、如是說，有施有施果；受者亦精進行妙法，見來見果，如是見、如是說，有施有施果。是謂布施因施主淨，受者亦然。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan! Vân hà bố thí nhân thí chủ tịnh, thọ giả diệc nhiên da? Thí chủ tinh tiến hành diệu pháp, kiến lai kiến quả, như thị kiến, như thị thuyết, hữu thí hữu thí quả; thọ giả diệc tinh tiến hành diệu pháp, kiến lai kiến quả, như thị kiến, như thị thuyết, hữu thí hữu thí quả. Thị vị bố thí nhân thí chủ tịnh, thọ giả diệc nhiên.”</p>
 <p class="viet">“Này A-nan, thế nào gọi là loại bố thí do thí chủ thanh tịnh và người thọ nhận cũng vậy? Thí chủ tinh tấn, tu hành diệu pháp, thấy có đời sau, thấy có quả báo. Do thấy như vậy nên nói như vậy, rằng ‘Có sự bố thí, có quả báo của sự bố thí.’ Người thọ nhận cũng tinh tấn, tu hành diệu pháp, thấy có đời sau, thấy có quả báo. Do thấy như vậy nên nói như vậy, rằng ‘Có sự bố thí, có quả báo của sự bố thí.’ Như vậy gọi là loại bố thí do thí chủ thanh tịnh và người thọ nhận cũng vậy.”</p>
-<span class="kinh-cite">MA 180 - T26 0722c17–c21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 180 - T26 0722c17–c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp bốn loại bố thí
@@ -334,7 +334,7 @@ Thế Tôn nói kệ — sáu bài, nằm giữa ¶39 và ¶40 (các dòng kệ 
 <p class="han">於是，世尊說此頌曰：「精進施不精進，如法得歡喜心，信有業及果報，此施因施主淨。不精進施精進，不如法非喜心，不信業及果報，此施因受者淨。懈怠施不精進，不如法非喜心，不信業及果報，如是施無廣報。精進施於精進，如法得歡喜心，信有業及果報，如是施有廣報。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Thế Tôn thuyết thử tụng viết: “Tinh tiến thí bất tinh tiến, như pháp đắc hoan hỷ tâm, tín hữu nghiệp cập quả báo, thử thí nhân thí chủ tịnh. Bất tinh tiến thí tinh tiến, bất như pháp phi hỷ tâm, bất tín nghiệp cập quả báo, thử thí nhân thọ giả tịnh. Giải đãi thí bất tinh tiến, bất như pháp phi hỷ tâm, bất tín nghiệp cập quả báo, như thị thí vô quảng báo. Tinh tiến thí ư tinh tiến, như pháp đắc hoan hỷ tâm, tín hữu nghiệp cập quả báo, như thị thí hữu quảng báo.</p>
 <p class="viet">Lúc bấy giờ Đức Thế Tôn nói bài kệ rằng:<br>Tinh tấn thí người không tinh tấn,<br>Thí đúng pháp được tâm hoan hỷ.<br>Vì tin có nghiệp và quả báo:<br>Loại thí này thí chủ thanh tịnh.<br>Không tinh tấn thí người tinh tấn;<br>Không đúng pháp, không tâm hoan hỷ.<br>Vì không tin nghiệp và quả báo:<br>Loại thí này người nhận thanh tịnh.<br>Người giải đãi thí không tinh tấn;<br>Không đúng pháp, không tâm hoan hỷ.<br>Vì không tin nghiệp và quả báo:<br>Loại thí này không được quảng báo.<br>Người tinh tấn thí người tinh tấn,<br>Là đúng pháp, được tâm hoan hỷ.<br>Vì tin có nghiệp và quả báo:<br>Loại thí này đạt được quảng báo.</p>
-<span class="kinh-cite">MA 180 - T26 0722c21–c30 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 180 - T26 0722c21–c30 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
 | Kệ | Người cho → người nhận | Đúng pháp · tâm · niềm tin | Kết của kệ |
@@ -350,7 +350,7 @@ Hai bài kệ sau vượt ra ngoài khuôn bốn vế. Bài thứ năm khen **k�
 <p class="han">奴婢及貧窮，自分施歡喜，信業信果報，此施善人稱。正護善身口，舒手以法乞，離欲施離欲，是財施第一。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nô tỳ cập bần cùng, tự phân thí hoan hỷ, tín nghiệp tín quả báo, thử thí thiện nhân xưng. Chính hộ thiện thân khẩu, thư thủ dĩ pháp khất, ly dục thí ly dục, thị tài thí đệ nhất.”</p>
 <p class="viet">Kẻ nô tỳ và kẻ bần cùng,<br>Hoan hỷ tự mình làm bố thí;<br>Vì tin có nghiệp, có quả báo:<br>Bố thí như vậy thiên nhân khen.<br>Khéo léo giữ gìn cả thân miệng;<br>Đưa tay cầu xin đúng Chánh pháp;<br>Người ly dục thí người ly dục:<br>Đó chính là tài thí đệ nhất.</p>
-<span class="kinh-cite">MA 180 - T26 0723a01–a04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 180 - T26 0723a01–a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
 Lưu ý bản dịch Việt: câu kết kệ thứ năm "Bố thí như vậy **thiên nhân** khen" — Hán là <span class="han">此施善人稱</span> <span class="hanviet-inline">(thử thí thiện nhân xưng)</span>, "bố thí này được **người lành** (thiện nhân) khen"; chữ "thiên" **có thể** là lỗi chép của "thiện" hoặc cách hiểu riêng của người dịch; bản sách in (Tuệ Sỹ, *Trung A-hàm*, tập III, tr. 565) cũng ghi "thiên nhân", nên bài giữ nguyên. Câu "Đưa tay cầu xin đúng Chánh pháp" dịch <span class="han">舒手以法乞</span> <span class="hanviet-inline">(thư thủ dĩ pháp khất)</span>; bài này giữ nguyên, không tự giải câu ấy.
@@ -361,7 +361,7 @@ Lưu ý bản dịch Việt: câu kết kệ thứ năm "Bố thí như vậy **
 <p class="han">佛說如是。尊者阿難及諸比丘，聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Tôn giả A-nan cập chư Tỳ-kheo, văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy. Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 180 - T26 0723a05–a06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 180 - T26 0723a05–a06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
 Người nghe được kể tên ở câu kết là Tôn giả A-nan và các Tỳ-kheo; kinh không nhắc lại bà Cù-đàm-di, cũng không nói số phận tấm y.
@@ -370,11 +370,11 @@ Người nghe được kể tên ở câu kết là Tôn giả A-nan và các T�
 
 **1. Vì sao Phật không nhận tấm y?** Bản Hán chỉ có một câu: dâng Chúng thì "liền là cúng dường Ta, cũng là cúng dường Chúng". Chú giải Pāḷi của kinh tương đương MN142 (*Papañcasūdanī*, Ps V 67–68) nêu hai lý do: vì **thương mẹ** — ba tác ý của bà (trước khi cho, lúc cho, sau khi cho) đã khởi lên hướng về Phật; nếu khởi thêm hướng về Tăng thì sáu tác ý hợp lại sẽ đem lợi ích lâu dài cho bà; và để **người đời sau kính Tăng**, coi Tăng là chỗ đáng cúng dường, nhờ đó giáo pháp còn lâu. Chú giải cũng bác cách hiểu "cúng Tăng có quả lớn hơn cúng Phật": không có bậc đáng cúng dường nào hơn Phật (Ps V 68). Đây là lời Chú giải Pāḷi, không có trong bản Hán.
 
-**2. Ơn dưỡng dục và ơn Pháp.** A-nan nhắc ơn bà nuôi Phật bằng sữa; Thế Tôn đáp "thật như vậy" rồi tự kể ơn ngược lại — đưa bà đến quy y, hết nghi, năm đức, năm điều lìa — và nói ơn ấy cúng dường suốt đời **không đền được**. Đặt cạnh lời Ngài vừa bảo dâng Chúng, người viết hiểu (kinh không nói thẳng): tấm y không phải là cách "trả" món ơn nào; điều Ngài nhắm đến là cách bố thí đem lợi lớn nhất. Chính bản Hán đặt lời kể ơn vào miệng Thế Tôn, nên mạch "A-nan nhắc — Phật đáp" ở đây liền hơn bản Pāḷi; Anālayo cũng nhận xét như vậy (tr. 813, chú thích 276).
+**2. Ơn dưỡng dục và ơn Pháp.** Tôn giả A-nan nhắc ơn bà nuôi Phật bằng sữa; Thế Tôn đáp "thật như vậy" rồi tự kể ơn ngược lại — đưa bà đến quy y, hết nghi, năm đức, năm điều lìa — và nói ơn ấy cúng dường suốt đời **không đền được**. Đặt cạnh lời Ngài vừa bảo dâng Chúng, người viết hiểu (kinh không nói thẳng): tấm y không phải là cách "trả" món ơn nào; điều Ngài nhắm đến là cách bố thí đem lợi lớn nhất. Chính bản Hán đặt lời kể ơn vào miệng Thế Tôn, nên mạch "A-nan nhắc — Phật đáp" ở đây liền hơn bản Pāḷi; Anālayo cũng nhận xét như vậy (tr. 813, chú thích 276).
 
 **3. Tinh tấn và chánh kiến làm thước đo.** Bản Hán đo cả người cho lẫn người nhận bằng cùng một bộ chữ: tinh tấn hay không, tu diệu pháp hay ác pháp, **thấy có đời sau, có quả báo** hay không, và nói "có / không có bố thí, quả bố thí". Câu "không có sự bố thí, không có quả báo của sự bố thí" giống vế mở đầu của lời tà kiến phủ nhận nghiệp báo thường gặp trong các kinh; người viết hiểu bản Hán vì thế đặt nặng **chánh kiến về nghiệp** (xem [Nghiệp](/tra-cuu/nghiep/)), còn bản Pāḷi đặt nặng **giới**. Bốn bài kệ đầu cũng nhấn vào niềm tin ấy: "vì tin có nghiệp và quả báo".
 
-**4. Tỳ-kheo "danh tánh" và cúng Tăng.** Bản Hán nói đời sau có tỳ-kheo chỉ còn danh tánh, khoác cà-sa mà không tinh tấn; bố thí cho họ vì họ thuộc về Chúng thì vẫn được phước vô lượng — **huống nữa** là cho tỳ-kheo đủ các thành tựu. Như vậy đoạn này **khen** người tu có thành tựu chứ không nói "cúng riêng không bao giờ hơn cúng Tăng" như MN142. Chú giải Pāḷi MN142 giải rằng món thí nhân danh Tăng cho những kẻ như vậy được làm cho thanh tịnh nhờ các bậc đại trưởng lão như Xá-lợi-phất ([Sāriputta](/tra-cuu/sariputta/)), Mục-kiền-liên và các bậc lậu tận trong Tăng (Ps V 75); còn Anālayo cho rằng đoạn tương ứng trong MN142 có thể là phần thêm vào về sau, vì khó hợp với bốn loại thanh tịnh ngay sau, và vì các bản song song không có ý "thí cho tỳ-kheo ác giới vẫn được phước lớn" (MA180 chỉ nói "không tinh tấn") (vol. 2, tr. 817–818). Bài này nêu cả hai cách nhìn, không kết luận thay người đọc.
+**4. Tỳ-kheo "danh tánh" và cúng Tăng.** Bản Hán nói đời sau có tỳ-kheo chỉ còn danh tánh, khoác cà-sa mà không tinh tấn; bố thí cho họ vì họ thuộc về Chúng thì vẫn được phước vô lượng — **huống nữa** là cho tỳ-kheo đủ các thành tựu. Như vậy đoạn này **khen** người tu có thành tựu chứ không nói "cúng riêng không bao giờ hơn cúng Tăng" như MN142. Chú giải Pāḷi MN142 giải rằng món thí nhân danh Tăng cho những kẻ như vậy được làm cho thanh tịnh nhờ các bậc đại trưởng lão như Tôn giả Xá-lợi-phất ([Sāriputta](/tra-cuu/sariputta/)), Tôn giả Mục-kiền-liên và các bậc lậu tận trong Tăng (Ps V 75); còn Anālayo cho rằng đoạn tương ứng trong MN142 có thể là phần thêm vào về sau, vì khó hợp với bốn loại thanh tịnh ngay sau, và vì các bản song song không có ý "thí cho tỳ-kheo ác giới vẫn được phước lớn" (MA180 chỉ nói "không tinh tấn") (vol. 2, tr. 817–818). Bài này nêu cả hai cách nhìn, không kết luận thay người đọc.
 
 **5. Kệ nô tỳ, bần cùng.** Bài kệ thứ năm không có trong bản Pāḷi. Người viết hiểu bài này cho thấy bố thí không đo bằng lượng của: người nô tỳ, người nghèo tự đem phần của mình cho với tâm hoan hỷ và niềm tin nghiệp báo cũng được người lành khen. Bài thứ sáu đặt đỉnh cao ở chỗ người cho và người nhận đều đã ly dục.
 
@@ -411,7 +411,7 @@ Vài điểm thêm theo Anālayo, *A Comparative Study of the Majjhima-nikāya*,
 - **Tấm y vàng kim tuyến.** T84 nói giống MN142 là y "mới"; MA180, bản Tây Tạng, T202 và T203 nói y dệt chỉ vàng (tr. 811, chú thích 266).
 - **Ai kể ơn Phật.** MA180, T84, bản Tây Tạng, các bộ Luật và các mảnh Gāndhārī, Sanskrit, Tocharian, Uighur đều để Thế Tôn nói việc Ngài đã giúp bà; MA180 thêm năm đức tín, giới, đa văn, thí, tuệ (tr. 813, chú thích 274–276).
 - **Tỳ-kheo đời sau.** T84 và mảnh Gāndhārī không có đoạn này; bản Tây Tạng không nêu phẩm chất đạo đức của các vị ấy; MA180 chỉ nói "không tinh tấn" (tr. 817).
-- **Bài kệ thêm (nô tỳ, bần cùng).** MA180 và bản Tây Tạng thêm một bài kệ khen bố thí của nô tỳ và người nghèo; MA180 cũng khác MN142 ở câu A-nan và chư Tỳ-kheo hoan hỷ (tr. 819, chú thích 300).
+- **Bài kệ thêm (nô tỳ, bần cùng).** MA180 và bản Tây Tạng thêm một bài kệ khen bố thí của nô tỳ và người nghèo; MA180 cũng khác MN142 ở câu Tôn giả A-nan và chư Tỳ-kheo hoan hỷ (tr. 819, chú thích 300).
 - **Kết của các bản khác.** T84 kết bằng việc bà đem y dâng Chúng Tỳ-kheo; T202 và T203 kể tiếp rằng không vị tỳ-kheo nào dám nhận cho đến khi tỳ-kheo Di-lặc nhận (tr. 812, chú thích 268; tr. 819).
 
 Tóm lại, cốt lõi trùng khớp giữa hai bản: chuyện dâng y ba lần, mười bốn hạng người nhận với cùng thang phước, bảy cách thí Tăng, bốn loại thanh tịnh và bài kệ ly dục thí ly dục. Khác nhau ở thứ tự hai danh sách, ở người kể ơn, ở thước đo "tinh tấn và thấy đời sau, quả báo" (Hán) với "giới" (Pāḷi), ở đoạn tỳ-kheo đời sau, và ở bài kệ nô tỳ, bần cùng của bản Hán.
@@ -429,7 +429,7 @@ Tóm lại, cốt lõi trùng khớp giữa hai bản: chuyện dâng y ba lần
 
 - Hán (Taishō T26, tr. 721c23–723a07): [ma180/lzh/taisho — SuttaCentral](https://suttacentral.net/ma180/lzh/taisho)
 - Việt — HT. Tuệ Sỹ dịch: [ma180/vi/tue_sy — SuttaCentral](https://suttacentral.net/ma180/vi/tue_sy)
-- Tuệ Sỹ (dịch, chú), *Kinh Trung A-hàm*, tập III, tr. 559–565, cước chú kinh 180 (chú thích 1–13 dẫn trong bài).
+- HT. Thích Tuệ Sỹ (dịch, chú), *Kinh Trung A-hàm*, tập III, tr. 559–565, cước chú kinh 180 (chú thích 1–13 dẫn trong bài).
 - Danh mục kinh tương đương: [MA 180 — SuttaCentral](https://suttacentral.net/ma180) (API parallels, tra ngày 19/10/2026)
 - Pāḷi tương đương — MN 142 *Dakkhiṇāvibhaṅga Sutta*: [mn142/pli/ms — SuttaCentral](https://suttacentral.net/mn142/pli/ms) · bản Việt HT. Thích Minh Châu: [mn142/vi/minh_chau — SuttaCentral](https://suttacentral.net/mn142/vi/minh_chau) · bản Anh Bhikkhu Sujato: [mn142/en/sujato — SuttaCentral](https://suttacentral.net/mn142/en/sujato) · bài trên site: [MN142 — Kinh Phân Biệt Cúng Dường](/blog/mn142-kinh-phan-biet-cung-duong-dakkhinavibhanga/)
 - Chú giải: *Papañcasūdanī* (Majjhimanikāya-aṭṭhakathā), *Dakkhiṇāvibhaṅgasuttavaṇṇanā* — chú giải kinh Pāḷi tương đương MN142; số trang "Ps V …" theo bản PTS (mốc trang ghi trong bản Pāḷi VRI Chaṭṭha Saṅgāyana); bản Việt: Chú giải Trung Bộ Kinh (bản Thái–Việt), mục "Giải Thích Kinh Phân Biệt Cúng Dường" — [sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/chu-giai-trung-bo-kinh-chu-giai-thai-viet). Chú Giải Trung Bộ Kinh, bản Việt MN1–50: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) (bộ này chưa có MN142).

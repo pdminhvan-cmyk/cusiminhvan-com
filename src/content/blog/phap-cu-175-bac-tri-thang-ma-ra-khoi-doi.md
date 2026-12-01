@@ -19,7 +19,7 @@ Một lần, có ba mươi vị tỳ-kheo từ xa về yết kiến Đức Thế
 
 Đức Phật ban những lời thăm hỏi thân tình rồi thuyết một thời pháp thức tỉnh chư tỳ-kheo. Nghe xong, cả ba mươi vị chứng ngay quả [A-la-hán](/tra-cuu/a-la-han/) tại chỗ ngồi. Đảnh lễ Đức Thế Tôn xong, các vị dùng thần lực, theo đường hư không mà trở về trú xứ thanh vắng của mình — không đi ngang lối cũ.
 
-Chờ mãi không thấy động tĩnh, Tôn giả Ānanda bước vào Hương thất thì chẳng còn bóng vị khách nào. Ngài bạch hỏi: ba mươi vị tỳ-kheo ban nãy đi đâu rồi? Đức Phật đáp: "Này Ānanda, các vị ấy đã theo đường hư không đi rồi." Ānanda hỏi lại cho chắc, rồi thưa: vậy các vị ấy là bậc Lậu Tận hay sao? Đức Phật xác nhận: đúng vậy, nghe Như Lai thuyết pháp, các vị đã chứng A-la-hán ngay tại chỗ.
+Chờ mãi không thấy động tĩnh, Tôn giả Ānanda bước vào Hương thất thì chẳng còn bóng vị khách nào. Ngài bạch hỏi: ba mươi vị tỳ-kheo ban nãy đi đâu rồi? Đức Phật đáp: "Này Ānanda, các vị ấy đã theo đường hư không đi rồi." Tôn giả Ānanda hỏi lại cho chắc, rồi thưa: vậy các vị ấy là bậc Lậu Tận hay sao? Đức Phật xác nhận: đúng vậy, nghe Như Lai thuyết pháp, các vị đã chứng A-la-hán ngay tại chỗ.
 
 Vừa lúc ấy, một con hạc bay ngang trên không. Nhân hình ảnh đó, Đức Phật dạy Tôn giả Ānanda: người nào khéo tu tập bốn Thần túc thì có thể bay giữa hư không, như con hạc kia vậy. Rồi Ngài nói lên bài kệ.
 

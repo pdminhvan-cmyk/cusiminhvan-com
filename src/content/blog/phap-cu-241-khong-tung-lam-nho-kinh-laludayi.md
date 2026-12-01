@@ -18,11 +18,11 @@ draft: false
 
 Chuyện được kể khi Đức Phật ở [Kỳ Viên](/tra-cuu/ky-vien/), liên quan đến thầy Lāḷudāyī (trong bản Việt gọi là Ưu-đà-di).
 
-Ở Xá-vệ, nhiều thiện tín cúng dường chư tăng buổi sáng, chiều lại mang bơ, dầu, mật, hương hoa đến tinh xá nghe pháp. Ra về, họ hay ca ngợi đức hạnh của hai Tôn giả Xá-lợi-phất và Mục-kiền-liên. Thầy Udāyī nghe vậy, nói: các ông chỉ nghe hai vị ấy nên khen thế; nếu nghe tôi nói pháp, các ông còn khen đến đâu.
+Ở Xá-vệ, nhiều thiện tín cúng dường chư tăng buổi sáng, chiều lại mang bơ, dầu, mật, hương hoa đến tinh xá nghe pháp. Ra về, họ hay ca ngợi đức hạnh của hai Tôn giả Xá-lợi-phất và Tôn giả Mục-kiền-liên. Thầy Udāyī nghe vậy, nói: các ông chỉ nghe hai vị ấy nên khen thế; nếu nghe tôi nói pháp, các ông còn khen đến đâu.
 
 Hôm sau họ thỉnh thầy thuyết pháp. Thầy ngồi lên ghế, phe phẩy quạt mà không biết nói câu gì, chỉ bảo: tôi sẽ đọc một bài kệ, hãy để vị khác thuyết pháp. Thầy hẹn sang tối, rồi lại hẹn sang sáng - tổng cộng bốn lần lên pháp tòa mà không nói được câu nào. Thiện tín tức giận ném đất, ném gậy, rượt theo; thầy bỏ chạy và té xuống một hầm phân.
 
-Đức Phật nghe chuyện, kể rằng đây không phải lần đầu: trong tiền thân (Jātaka 153), có con heo rừng lăn trong phân rồi thách đấu sư tử - sư tử là Xá-lợi-phất, heo rừng là Udāyī. Rồi Ngài dạy: Udāyī chỉ học được một ít kinh mà không bao giờ ôn tụng - đó là lỗi lớn. Và Ngài nói bài kệ.
+Đức Phật nghe chuyện, kể rằng đây không phải lần đầu: trong tiền thân (Jātaka 153), có con heo rừng lăn trong phân rồi thách đấu sư tử - sư tử là Tôn giả Xá-lợi-phất, heo rừng là Udāyī. Rồi Ngài dạy: Udāyī chỉ học được một ít kinh mà không bao giờ ôn tụng - đó là lỗi lớn. Và Ngài nói bài kệ.
 
 *(Tích truyện tóm lược theo Chú giải Pháp Cú - Dhammapada-aṭṭhakathā, chuyện "Lāḷudāyīvatthu" (Tỳ-kheo Lāḷudāyī); không trích nguyên văn.)*
 

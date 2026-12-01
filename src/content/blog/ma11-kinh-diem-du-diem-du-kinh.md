@@ -14,7 +14,7 @@ faq:
   - { q: "Ví dụ nắm muối nói gì?", a: "Một lạng muối bỏ vào chút nước thì nước mặn không uống được; bỏ vào sông Hằng thì không làm mặn được, vì nước nhiều mà muối ít. Nghiệp ác như nắm muối, sự tu tập như lượng nước." }
   - { q: "MA11 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA11 tương đương đầy đủ với AN3.100 (Loṇakapalla Sutta, Hạt Muối) trong Tăng Chi Bộ. Không có kinh Trung Bộ tương đương." }
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma11/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 3. Bài chỉ trích từng đoạn, có ghi trang." }
-source: "CBETA T26 (Trung A-hàm), quyển 3, kinh số 11 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN3.100 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 3, kinh số 11 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN3.100 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Bảy pháp (MA1-10): [MA1 - Kinh Thiện Pháp](/blog/m
 
 Kinh nói tại vườn Cấp Cô Độc, nước Xá-vệ. Không có người hỏi, Đức Phật tự nêu vấn đề với chư [Tỳ-kheo](/tra-cuu/ty-kheo/). Trước kinh, bản Hán có bài kệ tóm tắt tên mười kinh của phẩm, bắt đầu bằng <span class="han">鹽喻、惒破、度</span> <span class="hanviet-inline">(diêm (diễm) dụ, Hòa-phá, độ (đạc))</span>. Cuối kinh ghi <span class="han">鹽喻經第一竟</span> <span class="hanviet-inline">(diêm (diễm) dụ kinh đệ nhất cánh)</span>, một nghìn ba trăm năm mươi mốt chữ.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 <div class="kinh"><div class="kinh-head">Nêu vấn đề và nắm muối trong chút nước - MA 11 ¶1-5</div><div class="kinh-body">
 <p class="han">我聞如是：</p>
@@ -51,7 +51,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">“Ví như có người đem một lạng muối bỏ vào một chút nước, muốn làm cho nước mặn không thể uống được, các ngươi nghĩ sao, một lạng muối đó có thể làm cho một ít nước mặn đi không thể uống được chăng?”</p>
 <p class="viet">Đáp rằng:</p>
 <p class="viet">“Đúng như vậy, bạch Thế Tôn, vì sao thế? Vì muối nhiều, nước ít, nên có thể làm cho mặn đi không thể uống được”.</p>
-<span class="kinh-cite">MA 11 - T26 0433a13–a25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma11/vi/tue_sy" target="_blank" rel="noopener">ma11/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 11 - T26 0433a13–a25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma11/vi/tue_sy" target="_blank" rel="noopener">ma11/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 ## Cùng nắm muối, khác lượng nước
@@ -66,7 +66,7 @@ Ví dụ thứ nhất đặt hai cảnh cạnh nhau. Người không tu, thọ m
 <p class="viet">“Cũng như có người đem một lạng muối bỏ vào sông Hằng, muốn làm cho nước mặn không thể uống được. Các ngươi nghĩ sao? Một lạng muối đó, lại có thể làm cho nước sông Hằng mặn không thể uống được chăng?</p>
 <p class="viet">Đáp rằng:</p>
 <p class="viet">“Không thể được, bạch Thế Tôn, vì sao vậy? Vì nước sông Hằng rất nhiều mà một lạng muối thì quá ít, do đó không thể làm mặn đi đến không uống được”.</p>
-<span class="kinh-cite">MA 11 - T26 0433b04–b08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma11/vi/tue_sy" target="_blank" rel="noopener">ma11/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 11 - T26 0433b04–b08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma11/vi/tue_sy" target="_blank" rel="noopener">ma11/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 ## Ba cặp ví dụ
@@ -90,7 +90,7 @@ Hai ví dụ sau lặp khung của ví dụ muối, chỉ đổi hình ảnh. T�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>
 <p class="viet">“Cũng như có người dù mắc nợ một trăm tiền nhưng không bị chủ nợ bắt trói; cho đến nợ ngàn vạn tiền cũng không bị chủ nợ bắt trói? Nghĩa là người mắc nợ có vô lượng tài sản và thế lực rất lớn. Người ấy nhờ vậy dù mắc nợ trăm ngàn tiền vẫn không bị chủ nợ bắt trói. Đó là người mặc dù mắc nợ trăm tiền vẫn không bị chủ nợ bắt trói, cho đến nợ ngàn vạn tiền cũng không bị chủ nợ bắt trói. Cũng vậy, có người tạo nghiệp bất thiện, tất phải thọ quả khổ là quả báo trong đời hiện tại. Thế nào là có người tạo nghiệp bất thiện tất phải thọ quả khổ là quả báo trong đời hiện tại? Nghĩa là, có một người tu thân, tu giới, tu tâm, tu tuệ, thọ mạng rất dài; người ấy tạo nghiệp bất thiện tất phải thọ quả khổ là quả báo trong đời hiện tại. Người ấy ở trong đời hiện tại giả sử có thọ báo của thiện hay ác nhưng chỉ nhẹ nhàng, chút ít thôi”.</p>
 <p class="viet">Phật thuyết giảng như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 11 - T26 0433c27–0434a10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma11/vi/tue_sy" target="_blank" rel="noopener">ma11/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 11 - T26 0433c27–0434a10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma11/vi/tue_sy" target="_blank" rel="noopener">ma11/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 ## Giải thích
@@ -119,7 +119,7 @@ Hai ví dụ sau lặp khung của ví dụ muối, chỉ đổi hình ảnh. T�
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Thuật ngữ:** [Nghiệp](/tra-cuu/nghiep/) · [Tỳ-kheo](/tra-cuu/ty-kheo/) · [Địa ngục](/tra-cuu/dia-nguc/) · [Trì giới](/tra-cuu/tri-gioi/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶0=kệ tóm tắt phẩm, ¶1-5=Mở đầu và ví dụ muối 1 (trích), ¶6-8=sông Hằng (trích), ¶9-12=ví dụ dê (bảng), ¶13-14=ví dụ nợ (bảng + trích phần cuối), ¶cuối=Kết kinh -->
@@ -129,7 +129,7 @@ Hai ví dụ sau lặp khung của ví dụ muối, chỉ đổi hình ảnh. T�
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 3, kinh số 11: [CBETA T0026_003](https://cbetaonline.dila.edu.tw/zh/T0026_003)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma11/vi/tue_sy](https://suttacentral.net/ma11/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma11/vi/tue_sy](https://suttacentral.net/ma11/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma11](https://suttacentral.net/ma11)
 - Pāḷi tương đương: AN3.100, [suttacentral.net/an3.100](https://suttacentral.net/an3.100)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

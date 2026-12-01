@@ -14,7 +14,7 @@ faq:
   - { q: "Phẩm Vương tương ưng là gì?", a: "Là phẩm thứ sáu của Trung A-hàm (王相應品), mở đầu quyển 11, gồm các kinh có liên quan đến vua chúa. MA58 Kinh Thất Bảo là kinh thứ nhất của phẩm." }
   - { q: "MA58 tương đương kinh Pāḷi nào?", a: "SuttaCentral ghi MA58 tương đương đầy đủ với SN46.42 (Cakkavattisutta), cùng các bản Hán SA721, EA39.7 và T38. Không có kinh Trung Bộ tương đương." }
   - { q: "Vì sao giác chi được gọi là báu?", a: "Kinh đặt hai hàng song song: bảy báu xuất hiện cùng vị vua chuyển luân, bảy giác chi xuất hiện cùng Như Lai. Kinh không giảng thêm, chỉ nêu phép so sánh ấy." }
-source: "CBETA T26 (Trung A-hàm), quyển 11, kinh số 58 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu SN46.42 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 11, kinh số 58 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu SN46.42 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Tập tương ưng (MA42-57): bắt đầu từ [MA42 - 
 
 Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, nói với các tỳ-kheo. Đây là kinh đầu quyển 11 và đầu phẩm Vương tương ưng <span class="han">王相應品</span> <span class="hanviet-inline">(vương (vượng) tương (tướng) ưng (ứng) phẩm)</span>. Kinh dài 182 chữ Hán theo ghi chú cuối kinh của CBETA.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Kinh ngắn nên bài trích phần chính.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Kinh ngắn nên bài trích phần chính.
 
 ## Bảy báu của vua
 
@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="han">若轉輪王出於世時，當知便有七寶出世。云何為七？輪寶、象寶、馬寶、珠寶、女寶、居士寶、主兵臣寶，是謂為七。若轉輪王出於世時，當知有此七寶出世。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược chuyển luân vương (vượng) xuất ư thế thời, đương (đáng) tri tiện hữu thất bảo xuất thế. Vân hà vi (vy, vị) thất? Luân bảo, tượng bảo, mã bảo, châu bảo, nữ bảo, cư sĩ bảo, chủ binh thần bảo, thị vị vi thất. Nhược chuyển luân vương xuất ư thế thời, đương tri hữu thử thất bảo xuất thế.</p>
 <p class="viet">Nếu lúc Chuyển luân vương ra đời thì nên biết rằng liền có bảy báu xuất hiện ở đời. Những gì là bảy? Xe báu, voi báu, ngựa báu, ngọc báu, nữ báu, cư sĩ báu và tướng quân báu. Đó là bảy báu. Nếu lúc Chuyển luân vương ra đời thì nên biết rằng liền có bảy báu này xuất hiện ở đời.</p>
-<span class="kinh-cite">MA 58 - T26 0493a12–a16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma58/vi/tue_sy" target="_blank" rel="noopener">ma58/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
+<span class="kinh-cite">MA 58 - T26 0493a12–a16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma58/vi/tue_sy" target="_blank" rel="noopener">ma58/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
 </div></div>
 
 ## Bảy báu giác chi
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="han">如是如來、無所著、等正覺出於世時，當知亦有七覺支寶出於世間。云何為七？念覺支寶、擇法覺支、精進覺支、喜覺支、息覺支、定覺支、捨覺支寶，是謂為七。如來、無所著、等正覺出於世時，當知有此七覺支寶出於世間。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị Như Lai, vô sở trước (trứ), đẳng chính giác xuất ư thế thời, đương (đáng) tri diệc hữu thất giác chi bảo xuất ư thế gian. Vân hà vi (vy, vị) thất? Niệm giác chi bảo, trạch pháp giác chi, tinh tiến giác chi, hỷ giác chi, tức giác chi, định giác chi, xả giác chi bảo, thị vị vi thất. Như Lai, vô sở trước, đẳng chính giác xuất ư thế thời, đương tri hữu thử thất giác chi bảo xuất ư thế gian. ”</p>
 <p class="viet">Giống như vậy, lúc Như Lai, Vô Sở Trước, Chánh Đẳng Chánh Giác ra đời, thì nên biết rằng cũng có bảy báu giác chi xuất hiện ở thế gian. Những gì là bảy? Niệm giác chi, trạch pháp giác chi, tinh tấn giác chi, hỷ giác chi, khinh an giác chi, định giác chi và xả giác chi. Đó là bảy. Lúc Như Lai, Bậc Vô Sở Trước, Chánh Đẳng Chánh Giác ra đời, thì nên biết rằng, có bảy báu giác chi ấy xuất hiện ở thế gian.”</p>
-<span class="kinh-cite">MA 58 - T26 0493a16–a21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma58/vi/tue_sy" target="_blank" rel="noopener">ma58/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
+<span class="kinh-cite">MA 58 - T26 0493a16–a21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma58/vi/tue_sy" target="_blank" rel="noopener">ma58/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
 </div></div>
 
 ## Giải thích
@@ -78,7 +78,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 
 - **Nhân vật:** [Như Lai](/tra-cuu/nhu-lai/) · [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/)
 - **Thuật ngữ:** [Thất giác chi](/tra-cuu/that-giac-chi/) · [Niệm giác chi](/tra-cuu/niem-giac-chi/) · [Trạch pháp giác chi](/tra-cuu/trach-phap-giac-chi/) · [Hỷ giác chi](/tra-cuu/hy-giac-chi/) · [Khinh an giác chi](/tra-cuu/khinh-an-giac-chi/) · [Định giác chi](/tra-cuu/dinh-giac-chi/) · [Xả giác chi](/tra-cuu/xa-giac-chi/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=bối cảnh (tóm), ¶2=bảy báu vua (trích), ¶3=bảy giác chi (trích), ¶4=kết (tóm) -->
@@ -88,7 +88,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 11, kinh số 58: [CBETA T0026_011](https://cbetaonline.dila.edu.tw/zh/T0026_011)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma58/vi/tue_sy](https://suttacentral.net/ma58/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma58/vi/tue_sy](https://suttacentral.net/ma58/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma58](https://suttacentral.net/ma58)
 - Pāḷi tương đương: [suttacentral.net/sn46.42](https://suttacentral.net/sn46.42)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

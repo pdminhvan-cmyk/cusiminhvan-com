@@ -34,7 +34,7 @@ Nārada chia hoạt động hằng ngày làm năm giai đoạn: buổi sáng, b
 > "Thường ngày, lúc còn tảng sáng sớm, Đức Phật dùng thiên nhãn để quan sát thế gian, xem có ai cần Ngài tế độ."
 > — *Trích sách* Đức Phật và Phật pháp, Nārada Mahā Thera, tr. 142
 
-Thấy ai cần, Ngài không đợi thỉnh mà tự đến, thường đi bộ, đôi khi dùng thần thông. Nārada kể rằng Ngài tự tìm đến những người như tướng cướp Aṅgulimāla hay dạ-xoa Āḷavaka, còn cô bé Visākhā có tâm đạo nhiệt thành, nhà triệu phú Anāthapiṇḍika (Cấp Cô Độc) và những bậc thiện trí như Sāriputta, Moggallāna thì tự tìm đến thọ giáo (tr. 142). *Khái luận* ghi cùng ý: "Thông thường Ngài tự đến để dẫn dắt người có duyên vào chánh pháp", có lúc dùng thần thông như với Angulimala (tr. 10).
+Thấy ai cần, Ngài không đợi thỉnh mà tự đến, thường đi bộ, đôi khi dùng thần thông. Nārada kể rằng Ngài tự tìm đến những người như tướng cướp Aṅgulimāla hay dạ-xoa Āḷavaka, còn cô bé Visākhā có tâm đạo nhiệt thành, nhà triệu phú Anāthapiṇḍika (Cấp Cô Độc) và những bậc thiện trí như Tôn giả Sāriputta, Tôn giả Moggallāna thì tự tìm đến thọ giáo (tr. 142). *Khái luận* ghi cùng ý: "Thông thường Ngài tự đến để dẫn dắt người có duyên vào chánh pháp", có lúc dùng thần thông như với Angulimala (tr. 10).
 
 ### 2. Trước ngọ — khất thực, thọ trai, một thời pháp ngắn
 
@@ -163,7 +163,7 @@ Còn Nārada viết: "Ngài chỉ ngủ một giờ đồng hồ" (tr. 145). Ch�
 
 ### 2. Cân bằng bên trong và bên ngoài
 
-**Ý kinh:** giảng cho hàng trăm người xong, Đức Phật lại "an trú nội tâm, làm cho tịnh chỉ, làm cho nhất tâm" (MN 36); Nārada tóm chung nếp sống ấy: bên trong là hành thiền, bên ngoài là phục vụ vị tha (tr. 142). HT. Thích Thiện Siêu kể thêm: Ngài không từ nan cả việc thường ngày của chư Tăng, có buổi sớm tự cầm chổi quét vườn Kỳ Thọ (tr. 253); có lần thân hành xâu kim giúp một bà già, lần khác cùng A-nan tắm rửa, thay y cho một vị Tỷ-kheo bệnh nặng không ai chăm sóc (tr. 254).
+**Ý kinh:** giảng cho hàng trăm người xong, Đức Phật lại "an trú nội tâm, làm cho tịnh chỉ, làm cho nhất tâm" (MN 36); Nārada tóm chung nếp sống ấy: bên trong là hành thiền, bên ngoài là phục vụ vị tha (tr. 142). HT. Thích Thiện Siêu kể thêm: Ngài không từ nan cả việc thường ngày của chư Tăng, có buổi sớm tự cầm chổi quét vườn Kỳ Thọ (tr. 253); có lần thân hành xâu kim giúp một bà già, lần khác cùng Tôn giả A-nan tắm rửa, thay y cho một vị Tỷ-kheo bệnh nặng không ai chăm sóc (tr. 254).
 
 **Áp dụng:** Xong một việc, dành vài phút trở về hơi thở rồi mới sang việc kế. Và giờ tu không tách khỏi đời: việc nhà, chăm người thân cũng là chỗ thực tập.
 
@@ -186,7 +186,7 @@ Còn Nārada viết: "Ngài chỉ ngủ một giờ đồng hồ" (tr. 145). Ch�
 <div class="kinh"><div class="kinh-head">Thuận thứ thuyết pháp - MA 133 ¶</div><div class="kinh-body">
 <p class="han">先說端正法，聞者歡悅，謂說施、說戒、說生天法，毀呰欲為災患，生死為穢，稱歎無欲為妙，道品白淨。世尊為彼說如是法已，佛知彼有歡喜心、具足心、柔軟心、堪耐心、昇上心、一向心、無疑心、無蓋心，有能有力，堪受正法，謂如諸佛所說正要。世尊便為彼說苦、習、滅、道。</p>
 <p class="viet">Đức Phật trước hết nói pháp thuận thứ khiến người nghe hoan hỷ, ấy là nói pháp bố thí, trì giới, sanh thiên, chê bai dục là tai hoạn, sanh tử là ô uế; khen vô dục là đạo phẩm vi diệu, là bạch tịnh.<br>Thế Tôn nói pháp như vậy cho ông nghe xong, Ngài biết ông có tâm hoan hỷ, tâm cụ túc, tâm nhu nhuyến, tâm kham nại, tâm tăng thượng, tâm hướng đến, tâm không nghi ngờ, tâm không triền cái, có năng lực nhận lãnh chánh pháp. Rồi như pháp chánh yếu mà chư Phật đã nói, Đức Thế Tôn liền nói Khổ, Tập, Diệt, Đạo</p>
-<span class="kinh-cite">MA 133 - T26 0630c01–c07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 133 - T26 0630c01–c07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma133/vi/tue_sy" target="_blank" rel="noopener">ma133/vi/tue_sy</a>)</span>
 </div></div>
 
 Bản Hán kể cùng thứ tự (thí, giới, sanh thiên, chê dục là tai hoạn, khen vô dục) và kê nhiều trạng thái tâm hơn (tám tâm, bản Pāḷi năm tâm) trước khi Đức Phật giảng Khổ, Tập, Diệt, Đạo.
@@ -210,7 +210,7 @@ Bản Hán kể cùng thứ tự (thí, giới, sanh thiên, chê dục là tai 
 - MN 56 — Kinh Upāli: [Pāḷi](https://suttacentral.net/mn56/pli/ms) · [Việt — HT. Thích Minh Châu](https://suttacentral.net/mn56/vi/minh_chau) · [English — Bhikkhu Sujato](https://suttacentral.net/mn56/en/sujato)
 - SN 1.1 — Kinh Bộc lưu (Oghataraṇa Sutta): [Pāḷi](https://suttacentral.net/sn1.1/pli/ms) · [Việt — HT. Thích Minh Châu](https://suttacentral.net/sn1.1/vi/minh_chau) · [English — Bhikkhu Sujato](https://suttacentral.net/sn1.1/en/sujato)
 - SN 4.7 — Kinh Thụy miên (Supati Sutta): [Pāḷi](https://suttacentral.net/sn4.7/pli/ms) · [Việt — HT. Thích Minh Châu](https://suttacentral.net/sn4.7/vi/minh_chau) · [English — Bhikkhu Sujato](https://suttacentral.net/sn4.7/en/sujato)
-- MA 133 — Kinh Ưu-ba-ly: [Hán – Việt (Tuệ Sỹ)](https://suttacentral.net/ma133/vi/tue_sy)
+- MA 133 — Kinh Ưu-ba-ly: [Hán – Việt (HT. Thích Tuệ Sỹ)](https://suttacentral.net/ma133/vi/tue_sy)
 - Chú giải: bài này không trích nội dung Chú giải; chỗ nhắc *Dharmapradīpikā* và "các bản Chú giải" là theo lời Nārada (tr. 145), **chưa đối chiếu** nguyên bản. Chú giải Trung Bộ để tra thêm: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)
 
 *Ghi chú kiểm nguồn (18/10/2026):* MN 36, MN 56, MA 133 đối chiếu kho ngữ liệu của trang; SN 1.1, SN 4.7 đối chiếu bản Pāḷi Mahāsaṅgīti và bản Việt HT. Thích Minh Châu trên SuttaCentral (Tương Ưng chưa có trong kho). Câu trích sách chép từ bản chữ trong kho (sách Nārada lấy từ lớp chữ PDF; hai sách còn lại là bản OCR), **chưa đối chiếu bản in giấy**. Giờ giấc trong bài là của sách, không phải của kinh.

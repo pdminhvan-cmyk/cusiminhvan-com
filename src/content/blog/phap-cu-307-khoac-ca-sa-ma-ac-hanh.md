@@ -1,6 +1,6 @@
 ---
 title: "Khoác cà-sa mà ác hạnh không nhiếp phục (Pháp Cú 307)"
-description: "Pháp Cú 307: Mục-kiền-liên thấy chúng sinh hình sa-môn thân bốc cháy; nhiều người khoác cà-sa mà ác hạnh, không nhiếp phục, do ác nghiệp sinh địa ngục."
+description: "Pháp Cú 307: Tôn giả Mục-kiền-liên thấy chúng sinh hình sa-môn thân bốc cháy; nhiều người khoác cà-sa mà ác hạnh, không nhiếp phục, do ác nghiệp sinh địa ngục."
 pubDate: 2026-11-18T12:30:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

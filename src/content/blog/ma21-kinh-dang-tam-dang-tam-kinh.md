@@ -1,7 +1,7 @@
 ---
 title: "MA21 - Kinh Đẳng Tâm (Trung A-hàm 21, tương đương AN2.36)"
 seoTitle: "MA21 - Kinh Đẳng Tâm: nội kết và ngoại kết"
-description: "Xá-lợi-phất phân biệt người nội kết và người ngoại kết; chư thiên Đẳng tâm đứng trên đầu mũi dùi không chướng ngại nhau. Kinh Đẳng Tâm, MA21."
+description: "Tôn giả Xá-lợi-phất phân biệt người nội kết và người ngoại kết; chư thiên Đẳng tâm đứng trên đầu mũi dùi không chướng ngại nhau. Kinh Đẳng Tâm, MA21."
 pubDate: 2026-11-30T21:30:00-06:00
 category: "kinh-dien"
 subcategory: "trung-a-ham"
@@ -14,7 +14,7 @@ faq:
   - { q: "Vì sao chư thiên Đẳng tâm đứng chung trên đầu mũi dùi được?", a: "Đức Phật nói không phải sinh lên cõi ấy rồi mới tu, mà khi còn làm người họ đã tu thiện tâm rất rộng rất lớn. Vì vậy mười đến sáu mươi vị đứng chung trên đầu mũi dùi mà không chướng ngại nhau." }
   - { q: "MA21 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA21 tương đương đầy đủ với AN2.36 (Tăng Chi, chương Hai pháp, phẩm Samacitta). Không có kinh Trung Bộ tương đương." }
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma21/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 5. Bài chỉ trích từng đoạn, có ghi trang." }
-source: "CBETA T26 (Trung A-hàm), quyển 5, kinh số 21 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN2.36 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 5, kinh số 21 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN2.36 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Nghiệp tương ứng (MA11-20): bắt đầu từ [MA1
 
 Đức Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Mở đầu quyển 5, bản Hán có bài kệ tóm mười một kinh của phẩm: <span class="han">等心、得戒、智、師子</span> <span class="hanviet-inline">(đẳng tâm, đắc giới, trí, sư tử)</span>... Kinh này là kinh đầu. Cuối kinh ghi <span class="han">等心經第一竟</span> <span class="hanviet-inline">(đẳng tâm kinh đệ nhất cánh)</span>, một nghìn một trăm tám mươi mốt chữ.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Hai hạng người
 
@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả xá lê tử dữ Tỳ-kheo chúng dạ tập giảng đường, nhân nội kết, ngoại kết, vị (vi, vy) chư Tỳ-kheo phân (phận) biệt kỳ nghĩa: “Chư hiền! Thế thật hữu nhị chủng (chúng) nhân. Vân hà vi nhị? Hữu nội kết nhân A-na-hàm, bất hoàn thử gian, hữu ngoại kết nhân phi A-na-hàm, hoàn lai thử gian.</p>
 <p class="viet">Bấy giờ Tôn giả Xá-lợi-phất cùng chúng Tỳ-kheo vân tập tại giảng đường vào ban đêm, nhân đó đem các nội kết sử và ngoại kết sử mà phân biệt nghĩa lý cho các Tỳ-kheo.</p>
 <p class="viet">“Này Chư Hiền, trên đời quả thật có hai hạng người. Những gì là hai? Đó là người có nội kết sử, bậc A-na-hàm, không trở lại thế gian này, và người có ngoại kiết sử, không phải là bậc A-na-hàm, sẽ còn trở lại thế gian này.</p>
-<span class="kinh-cite">MA 21 - T26 0448c21–c25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma21/vi/tue_sy" target="_blank" rel="noopener">ma21/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
+<span class="kinh-cite">MA 21 - T26 0448c21–c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma21/vi/tue_sy" target="_blank" rel="noopener">ma21/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
 </div></div>
 
 Người nội kết được tả hai lần, theo hai lối tu: lối thứ nhất học nhàm dục, không dục, đoạn dục; lối thứ hai học đoạn sắc hữu, đoạn tham. Cả hai đều chứng tâm giải thoát tịch tịnh, nhưng còn mến tiếc niềm vui ấy nên chưa được cứu cánh trí, chết rồi vượt qua trời Đoàn thực, sinh vào cõi trời Ý sanh. Người ngoại kết thì chỉ được tả bằng giới:
@@ -50,7 +50,7 @@ Người nội kết được tả hai lần, theo hai lối tu: lối thứ nh�
 <p class="han">云何外結人非阿那含，來還此間？若有一人修習禁戒，守護從解脫，又復善攝威儀禮節，見纖芥罪，常懷畏怖，受持學戒。諸賢！是謂外結人非阿那含，還來此間。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà ngoại kết nhân phi A-na-hàm, lai hoàn thử gian? Nhược hữu nhất nhân tu tập cấm giới, thủ hộ tùng (thung, tung, tòng, túng, tụng) giải (giới, giái) thoát, hựu phục (phúc) thiện nhiếp uy nghi lễ tiết, kiến (hiện) tiêm giới tội, thường hoài úy bố, thọ trì học giới. Chư hiền! Thị vị ngoại kết nhân phi A-na-hàm, hoàn lai thử gian. ”</p>
 <p class="viet">“Này Chư Hiền, thế nào là người có ngoại kết sử, không phải A-na-hàm, còn trở lại thế gian này? Nếu có người tu tập các giới cấm, thủ hộ biệt giải thoát luật nghi, lại còn khéo thâu nhiếp các oai nghi lễ tiết, thấy những tội lỗi nhỏ nhặt cũng thường sanh tâm lo sợ, thọ trì học giới. Này Chư Hiền, đó là người có ngoại kết sử, không phải A-na-hàm, sẽ còn trở lại thế gian này”.</p>
-<span class="kinh-cite">MA 21 - T26 0449a27–b01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma21/vi/tue_sy" target="_blank" rel="noopener">ma21/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
+<span class="kinh-cite">MA 21 - T26 0449a27–b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma21/vi/tue_sy" target="_blank" rel="noopener">ma21/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
 </div></div>
 
 ## Chư thiên Đẳng tâm
@@ -61,7 +61,7 @@ Gần sáng, nhiều vị trời Đẳng tâm, <span class="han">色像巍巍，
 <p class="han">舍梨子！諸等心天本為人時，已修善心，極廣甚大，因是故，令諸等心天或十、二十，或三十、四十，或五十、六十，共住錐頭處，各不相妨。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Xá lê tử! Chư đẳng tâm thiên bản vị (vi, vy) nhân thời, dĩ tu thiện tâm, cực quảng thậm đại, nhân thị cố, lệnh (linh) chư đẳng tâm thiên hoặc thập, nhị thập, hoặc tam thập, tứ thập, hoặc ngũ thập, lục thập, cộng trụ chuỳ (truỳ) đầu xứ (xử), các bất tương (tướng) phương (phướng).</p>
 <p class="viet">Này Xá-lợi-phất, Chư Thiên Đẳng tâm trước kia khi còn là loài người đã tu tập thiện tâm rất rộng, rất lớn, do đó nên khiến Chư Thiên Đẳng tâm hoặc có mười hay hai mươi vị, hoặc ba mươi hay bốn mươi vị, hoặc năm mươi hay sáu mươi vị, cùng đứng trên đầu mũi dùi vẫn chẳng chướng ngại lẫn nhau.</p>
-<span class="kinh-cite">MA 21 - T26 0449b27–c01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma21/vi/tue_sy" target="_blank" rel="noopener">ma21/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
+<span class="kinh-cite">MA 21 - T26 0449b27–c01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma21/vi/tue_sy" target="_blank" rel="noopener">ma21/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
 </div></div>
 
 ## Kết kinh
@@ -73,7 +73,7 @@ Gần sáng, nhiều vị trời Đẳng tâm, <span class="han">色像巍巍，
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>
 <p class="viet">“Do đó, này Xá-lợi-phất, nên học pháp tịch tĩnh, các căn tịch tĩnh, tâm ý tịch tĩnh, ba nghiệp thân, khẩu ý tịch tĩnh, hướng về Đấng Thế Tôn và các đồng phạm hạnh có trí. Này Xá-lợi-phất, các hàng dị học dối trá, luôn luôn suy tổn, vĩnh viễn lầm lạc. Vì sao vậy? Vì không được nghe diệu pháp như thế này”.</p>
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 21 - T26 0449c01–c05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma21/vi/tue_sy" target="_blank" rel="noopener">ma21/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
+<span class="kinh-cite">MA 21 - T26 0449c01–c05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma21/vi/tue_sy" target="_blank" rel="noopener">ma21/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
 </div></div>
 
 ## Giải thích
@@ -102,9 +102,9 @@ Gần sáng, nhiều vị trời Đẳng tâm, <span class="han">色像巍巍，
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Xá-lợi-phất](/tra-cuu/sariputta/)
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/)
 - **Thuật ngữ:** [Kiết sử](/tra-cuu/kiet-su/) · [Bốn tâm vô lượng](/tra-cuu/tu-vo-luong-tam/) · [Giải thoát](/tra-cuu/giai-thoat/) · [Tỳ-kheo](/tra-cuu/ty-kheo/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-2=bối cảnh (tóm), ¶3=hai hạng người (trích), ¶4-5=hai lối tu của người nội kết (tóm, khung lặp), ¶6=người ngoại kết (trích), ¶7-12=chư thiên thỉnh Phật và Phật thuật lại (tóm), ¶13=mũi dùi (trích), ¶14-15=kết (trích) -->
@@ -114,7 +114,7 @@ Gần sáng, nhiều vị trời Đẳng tâm, <span class="han">色像巍巍，
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 5, kinh số 21: [CBETA T0026_005](https://cbetaonline.dila.edu.tw/zh/T0026_005)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma21/vi/tue_sy](https://suttacentral.net/ma21/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma21/vi/tue_sy](https://suttacentral.net/ma21/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma21](https://suttacentral.net/ma21)
 - Pāḷi tương đương: AN2.36, [suttacentral.net/an2.32-41](https://suttacentral.net/an2.32-41)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

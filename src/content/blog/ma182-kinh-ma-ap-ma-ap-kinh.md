@@ -8,7 +8,7 @@ tags: ["trung a-hàm", "ma182", "mã ấp", "sa-môn", "bà-la-môn", "sa-môn h
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma182-hero-v1.webp"
 heroAlt: "Đức Phật giảng cho chư Tỳ-kheo ở Mã ấp (Assapura) — Kinh Mã Ấp, Trung A-hàm 182"
-source: "SuttaCentral — MA 182 馬邑經 (Taishō T26, tr. 724c–725c) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 182 馬邑經 (Taishō T26, tr. 724c–725c) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -27,7 +27,7 @@ Nơi thuyết là nước **Ương-kị** (<span class="han">鴦騎國</span> <s
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du ương kỵ quốc, dữ đại Tỳ-kheo chúng câu, vãng chí Mã Ấp, trụ mã lâm tự, cập Tỳ-kheo chúng.</p>
 <p class="viet">Tôi nghe như vầy.</p>
 <p class="viet">Một thời Đức Phật trú tại nước Ương-kị, cùng với đại chúng Tỳ-kheo. Ngài cùng với đại chúng Tỳ-kheo đi đến Mã ấp, ngụ tại Mã lâm tự.</p>
-<span class="kinh-cite">MA 182 - T26 0724c18–c19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma182/vi/tue_sy" target="_blank" rel="noopener">ma182/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 182 - T26 0724c18–c19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma182/vi/tue_sy" target="_blank" rel="noopener">ma182/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma182-ma-ap-v1.webp" alt="Minh hoạ: Đức Phật ngồi giảng cho chư Tỳ-kheo trong rừng gần thị trấn Mã ấp (Assapura) xứ Ương-kị" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -42,7 +42,7 @@ Mở đầu, Phật chỉ thẳng vào một chữ: **Sa-môn**. Người đời
 <p class="viet">Bấy giờ, Đức Thế Tôn nói với các Tỳ-kheo rằng:<br>“Người ta thấy các ngươi, những Sa-môn, là Sa-môn. Nếu có ai hỏi các ngươi, những Sa-môn, thì các ngươi có tự xưng mình là Sa-môn chăng?”</p>
 <p class="viet">Các Tỳ-kheo bạch rằng:<br>“Bạch Thế Tôn, có.”</p>
 <p class="viet">Phật lại nói:<br>“Cho nên, các ngươi chính vì lẽ đó, chính vì là Sa-môn, phải học pháp như thật Sa-môn, và pháp như thật Bà-la-môn. Sau khi đã học pháp như thật Sa-môn và pháp như thật Bà-la-môn, bấy giờ mới là Sa-môn chân chánh, không phải là Sa-môn hư danh. Nếu có thọ nhận áo chăn, ẩm thực, giường chõng, thuốc thang, và các thứ tư cụ sinh hoạt khác, những ai cung cấp các thứ ấy được phước lớn, được kết quả lớn, được công đức lớn và được quả báo rộng rãi. Các ngươi nên học như vậy.</p>
-<span class="kinh-cite">MA 182 - T26 0724c19–c27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma182/vi/tue_sy" target="_blank" rel="noopener">ma182/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 182 - T26 0724c19–c27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma182/vi/tue_sy" target="_blank" rel="noopener">ma182/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Khuôn chung của bảy chặng tu tập
@@ -65,7 +65,7 @@ Chặng đầu là **thân hành thanh tịnh** (Pāḷi *parisuddho kāyasamāc
 <p class="han">云何如沙門法及如梵志法？身行清淨，仰向發露，善護無缺，因此清淨，不自舉，不下他，無穢無濁，為諸智梵行者所共稱譽。若汝作是念：『我身行清淨，我所作已辦，不復更學，已成德義，無復上作。』比丘！我為汝說，莫令求沙門義失沙門義。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà như Sa-môn pháp cập như Phạm chí pháp? Thân hành thanh tịnh, ngưỡng hướng phát lộ, thiện hộ vô khuyết, nhân thử thanh tịnh, bất tự cử, bất hạ tha, vô uế vô trọc, vị chư trí phạm hạnh giả sở cộng xưng dự. Nhược nhữ tác thị niệm: ‘Ngã thân hành thanh tịnh, ngã sở tác dĩ biện, bất phục cánh học, dĩ thành đức nghĩa, vô phục thượng tác.’ Tỳ-kheo! Ngã vị nhữ thuyết, mạc lệnh cầu Sa-môn nghĩa thất Sa-môn nghĩa.</p>
 <p class="viet">“Thế nào là pháp như thật Sa-môn và pháp như thật Bà-la-môn?<br>“Thân hành thanh tịnh, chánh đại quang minh, khéo léo giữ gìn, không có tỳ vết. Nhân nơi thân hành thanh tịnh này mà vẫn không tự đề cao, không khinh chê người, không ô uế, không vẩn đục, được các đồng phạm hạnh có trí khen ngợi. Nếu các ngươi nghĩ rằng, ‘Ta thân hành thanh tịnh, điều cần làm ta đã làm xong, không cần học thêm nữa, đã thành tựu đức nghĩa, không còn gì phải làm thêm’, này Tỳ-kheo, Ta nói cho các ngươi biết, không để các ngươi mong cầu ý nghĩa của Sa-môn mà lạc mất ý nghĩa của Sa-môn.</p>
-<span class="kinh-cite">MA 182 - T26 0724c27–0725a04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma182/vi/tue_sy" target="_blank" rel="noopener">ma182/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 182 - T26 0724c27–0725a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma182/vi/tue_sy" target="_blank" rel="noopener">ma182/vi/tue_sy</a>)</span>
 </div></div>
 
 Cụm "chánh đại quang minh" dịch chữ Hán <span class="han">仰向發露</span> (ngưỡng hướng phát lộ); theo cước chú Tuệ Sỹ, Pāḷi tương ứng là *uttāno vivaṭo* — "cởi mở, không che đậy".
@@ -90,7 +90,7 @@ Từ chặng này nội dung riêng rõ rệt. **Thủ hộ các căn**: thườ
 <p class="han">當學守護諸根，常念閉塞，念欲明達，守護念心而得成就，恒欲起意，若眼見色，然不受相，亦不味色，謂忿諍故，守護眼根。心中不生貪伺、憂慼、惡不善法，趣向彼故，守護眼根。如是耳、鼻、舌、身，若意知法，然不受相，亦不味法，謂忿諍故，守護意根。心中不生貪伺、憂慼、惡不善法，趣向彼故，守護意根。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương học thủ hộ chư căn, thường niệm bế tắc, niệm dục minh đạt, thủ hộ niệm tâm nhi đắc thành tựu, hằng dục khởi ý, nhược nhãn kiến sắc, nhiên bất thọ tương, diệc bất vị sắc, vị phẫn tránh cố, thủ hộ nhãn căn. Tâm trung bất sinh tham tứ, ưu thích, ác bất thiện pháp, thú hướng bỉ cố, thủ hộ nhãn căn. Như thị nhĩ, tỵ, thiệt, thân, nhược ý tri pháp, nhiên bất thọ tương, diệc bất vị pháp, vị phẫn tránh cố, thủ hộ ý căn. Tâm trung bất sinh tham tứ, ưu thích, ác bất thiện pháp, thú hướng bỉ cố, thủ hộ ý căn.</p>
 <p class="viet">Tỳ-kheo phải học thủ hộ các căn, thường niệm tưởng sự khép kín, niệm tưởng muốn minh đạt, thủ hộ tâm mà được thành tựu, hằng khởi chánh tri. Khi mắt thấy sắc, không chấp thủ tướng của sắc, không đắm nhiễm vị của sắc. Do nguyên nhân gì mà khi nhãn căn không được thủ hộ thì trong tâm sanh tham lam, ưu sầu, ác bất thiện pháp, hướng đến kia mà thủ hộ căn con mắt. Cũng vậy, tai, mũi, lưỡi, thân; khi ý biết pháp, không chấp thủ tướng của pháp, không đắm nhiễm vị của pháp. Do nguyên nhân gì mà khi ý căn không được thủ hộ thì trong tâm sanh tham lam, ưu sầu, ác bất thiện pháp, hướng đến kia mà thủ hộ ý căn.</p>
-<span class="kinh-cite">MA 182 - T26 0725a25–0725b03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma182/vi/tue_sy" target="_blank" rel="noopener">ma182/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 182 - T26 0725a25–0725b03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma182/vi/tue_sy" target="_blank" rel="noopener">ma182/vi/tue_sy</a>)</span>
 </div></div>
 
 Hai chỗ ở khối này bản Hán dịch lệch, cước chú Tuệ Sỹ đã chỉ ra: "không đắm nhiễm vị của sắc" dịch chữ <span class="han">不味色</span> <span class="hanviet-inline">(bất vị sắc)</span> — bản Hán hiểu *anuvyañjana* (tùy tướng, chi tiết nhỏ khi thấy sắc) thành "vị, hương vị"; và cụm "Do nguyên nhân gì mà…" vốn dịch chữ Hán <span class="han">謂忿諍故</span> <span class="hanviet-inline">(vị phẫn tránh cố)</span> ("vì sự phẫn nộ và tranh cãi") — chữ này có thể là chỗ bản Hán hiểu nhầm *adhikaraṇa* (nguyên nhân) thành "tranh cãi".
@@ -103,7 +103,7 @@ Hai chỗ ở khối này bản Hán dịch lệch, cước chú Tuệ Sỹ đã
 <p class="han">比丘當學正知出入，善觀分別，屈伸低仰，儀容庠序，善著僧伽梨及諸衣鉢，行住坐臥、眠寤語默，皆正知之。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo đương học chính tri xuất nhập, thiện quán phân biệt, khuất thân đê ngưỡng, nghi dung tường tự, thiện trước tăng-già-lê cập chư y bát, hành trụ tọa ngọa, miên ngụ ngữ mặc, giai chính tri chi.</p>
 <p class="viet">Tỳ-kheo phải học chánh tri khi ra, khi vào, khéo quán sát phân biệt; co duỗi, cúi ngước, nghi dung chững chạc; khéo mang tăng-già-lê và các y bát; đi, đứng, ngồi, nằm, ngủ, thức, nói năng hay im lặng... đều có chánh tri.</p>
-<span class="kinh-cite">MA 182 - T26 0725b07–b10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma182/vi/tue_sy" target="_blank" rel="noopener">ma182/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 182 - T26 0725b07–b10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma182/vi/tue_sy" target="_blank" rel="noopener">ma182/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 7. Sống viễn ly, đoạn năm triền cái, chứng Tứ thiền
@@ -114,7 +114,7 @@ Chặng cuối gom cả giới lẫn định. Vị Tỳ-kheo **sống cô độc
 <p class="han">敷尼師壇，結跏趺坐，正身正願，反念不向，斷除貪伺，心無有諍，見他財物、諸生活具，不起貪伺，欲令我得，彼於貪伺淨除其心。如是瞋恚、睡眠、掉悔，斷疑度惑，於諸善法無有猶豫，彼於疑惑淨除其心。彼斷此五蓋、心穢、慧羸，離欲、離惡不善之法，至得第四禪成就遊。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phu ni-sư-đàn, kết già phu tọa, chính thân chính nguyện, phản niệm bất hướng, đoạn trừ tham tứ, tâm vô hữu tránh, kiến tha tài vật, chư sinh hoạt cụ, bất khởi tham tứ, dục lệnh ngã đắc, bỉ ư tham tứ tịnh trừ kỳ tâm. Như thị sân khuể, thụy miên, trạo hối, đoạn nghi độ hoặc, ư chư thiện pháp vô hữu do dự, bỉ ư nghi hoặc tịnh trừ kỳ tâm. Bỉ đoạn thử ngũ cái, tâm uế, tuệ luy, ly dục, ly ác bất thiện chi pháp, chí đắc đệ tứ thiền thành tựu du.</p>
 <p class="viet">trải ni-sư-đàn, ngồi kiết già, chánh thân chánh nguyện, hướng niệm nội tâm, đoạn trừ tâm tham lam, tâm không tranh chấp, thấy tài vật và các nhu dụng sinh sống của người khác mà không khởi lòng tham muốn, muốn khiến về mình. Vị ấy đối với sự tham lam, tâm đã tịnh trừ. Cũng vậy, sân nhuế, thùy miên, trạo hối, đoạn nghi trừ hoặc, đối với các thiện pháp không có do dự. Vị ấy đối với sự nghi hoặc, tâm đã tịnh trừ. Vị ấy đã đoạn trừ năm triền cái, những thứ làm ô uế, tuệ yếu kém, rồi ly dục, ly pháp ác bất thiện, cho đến chứng đắc Tứ thiền, thành tựu an trụ.</p>
-<span class="kinh-cite">MA 182 - T26 0725b18–b25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma182/vi/tue_sy" target="_blank" rel="noopener">ma182/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 182 - T26 0725b18–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma182/vi/tue_sy" target="_blank" rel="noopener">ma182/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp bảy chặng
@@ -137,12 +137,12 @@ Với tâm định tĩnh của Tứ thiền — "thanh tịnh, không ô uế, k
 <p class="han">彼已得如是定心清淨，無穢無煩，柔軟善住，得不動心，趣向漏盡智通作證。彼便知此苦如真，知此苦習、知此苦滅、知此苦滅道如真。亦知此漏如真，知此漏習、知此漏滅、知此漏滅道如真。彼如是知、如是見已，則欲漏心解脫，有漏、無明漏心解脫。解脫已，便知解脫，生已盡，梵行已立，所作已辦，不更受有，知如真。是說沙門，說梵志，說聖，說淨浴。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ dĩ đắc như thị định tâm thanh tịnh, vô uế vô phiền, nhu nhuyễn thiện trụ, đắc bất động tâm, thú hướng lậu tận trí thông tác chứng. Bỉ tiện tri thử khổ như chân, tri thử khổ tập, tri thử khổ diệt, tri thử khổ diệt đạo như chân. Diệc tri thử lậu như chân, tri thử lậu tập, tri thử lậu diệt, tri thử lậu diệt đạo như chân. Bỉ như thị tri, như thị kiến dĩ, tắc dục lậu tâm giải thoát, hữu lậu, vô minh lậu tâm giải thoát. Giải thoát dĩ, tiện tri giải thoát, sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh thọ hữu, tri như chân. Thị thuyết Sa-môn, thuyết Phạm chí, thuyết thánh, thuyết tịnh dục.</p>
 <p class="viet">Tỳ-kheo với định tâm như vậy, thanh tịnh, không ô uế, không phiền nhiệt, nhu nhuyến, khéo an trụ, chứng đắc tâm bất động, bèn hướng đến sự tác chứng Lậu tận trí thông. Vị ấy liền biết như thật rằng, ‘Đây là Khổ’, ‘Đây là Khổ tập’, ‘Đây là Khổ diệt’, ‘Đây là Khổ diệt đạo.’ Cũng biết như thật ‘Đây là Lậu’, ‘Đây là Lậu tập’, ‘Đây là Lậu diệt’, ‘Đây là Lậu diệt đạo.’ Tỳ-kheo ấy đã biết như vậy, thấy như vậy rồi, tâm giải thoát dục lậu, hữu lậu, vô minh lậu. Giải thoát rồi liền biết là mình đã giải thoát, biết như thật rằng ‘Sự sanh đã dứt, phạm hạnh đã vững, điều cần làm đã làm xong, không còn tái sanh nữa.’ Ta nói vị ấy là Sa-môn, là Bà-la-môn, là Thánh, là Tịnh dục.</p>
-<span class="kinh-cite">MA 182 - T26 0725b25–0725c04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma182/vi/tue_sy" target="_blank" rel="noopener">ma182/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 182 - T26 0725b25–0725c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma182/vi/tue_sy" target="_blank" rel="noopener">ma182/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Bốn danh hiệu: Sa-môn, Bà-la-môn, Thánh, Tịnh dục
 
-Cuối kinh, Phật định nghĩa lại bốn danh hiệu bằng cùng một khuôn — "là người đã *(làm một việc)* các pháp ác bất thiện, các lậu ô uế, là gốc rễ của sự hữu trong tương lai, là sự phiền nhiệt, là nhân của khổ báo, của sanh già bệnh chết" — chỉ khác ở **động từ**. Theo cước chú Tuệ Sỹ (dẫn MN39), mỗi động từ ấy chơi chữ ngay với tên danh hiệu. Khối dưới trích danh hiệu đầu — **Sa-môn** — làm mẫu cho khuôn.
+Cuối kinh, Phật định nghĩa lại bốn danh hiệu bằng cùng một khuôn — "là người đã *(làm một việc)* các pháp ác bất thiện, các lậu ô uế, là gốc rễ của sự hữu trong tương lai, là sự phiền nhiệt, là nhân của khổ báo, của sanh già bệnh chết" — chỉ khác ở **động từ**. Theo cước chú HT. Thích Tuệ Sỹ (dẫn MN39), mỗi động từ ấy chơi chữ ngay với tên danh hiệu. Khối dưới trích danh hiệu đầu — **Sa-môn** — làm mẫu cho khuôn.
 
 ### 1. Sa-môn — đã đình chỉ (samita) ác pháp
 
@@ -150,12 +150,12 @@ Cuối kinh, Phật định nghĩa lại bốn danh hiệu bằng cùng một kh
 <p class="han">云何沙門？謂息止諸惡不善之法、諸漏穢污，為當來有本，煩熱苦報，生、老、病、死因，是謂沙門。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà Sa-môn? Vị tức chỉ chư ác bất thiện chi pháp, chư lậu uế ô, vi đương lai hữu bản, phiền nhiệt khổ báo, sinh, lão, bệnh, tử nhân, thị vị Sa-môn.</p>
 <p class="viet">“Thế nào gọi là ‘Sa-môn’? Là người đã đình chỉ các pháp ác bất thiện, các lậu ô uế, là gốc rễ của sự hữu trong tương lai, là sự phiền nhiệt, là nhân của khổ báo, của sanh lão bệnh tử. Đó gọi là Sa-môn.</p>
-<span class="kinh-cite">MA 182 - T26 0725c04–c06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma182/vi/tue_sy" target="_blank" rel="noopener">ma182/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 182 - T26 0725c04–c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma182/vi/tue_sy" target="_blank" rel="noopener">ma182/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 2–4. Ba danh hiệu còn lại
 
-Ba danh hiệu sau dùng đúng khuôn ở mục 1, chỉ đổi động từ cho khớp cách chơi chữ mà cước chú Tuệ Sỹ nêu (Khung trích ở trên):
+Ba danh hiệu sau dùng đúng khuôn ở mục 1, chỉ đổi động từ cho khớp cách chơi chữ mà cước chú HT. Thích Tuệ Sỹ nêu (Khung trích ở trên):
 
 - **Bà-la-môn** (¶15) — là người đã **xa lìa** các pháp ác bất thiện (Hán <span class="han">遠離</span> <span class="hanviet-inline">(viễn ly)</span>; Pāḷi *bāhita*, gắn với *brāhmaṇa*).
 - **Thánh** (¶16) — là người đã **xa lìa** các pháp ác bất thiện (Hán <span class="han">遠離</span> <span class="hanviet-inline">(viễn ly)</span>; Pāḷi *āraka* "cách xa", gắn với *ariya*).
@@ -176,7 +176,7 @@ Ba danh hiệu sau dùng đúng khuôn ở mục 1, chỉ đổi động từ ch
 <p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo ấy sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 182 - T26 0725c13–c14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma182/vi/tue_sy" target="_blank" rel="noopener">ma182/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 182 - T26 0725c13–c14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma182/vi/tue_sy" target="_blank" rel="noopener">ma182/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -219,8 +219,8 @@ Cần nói thêm: lộ trình MA182 tuy gọn mà đủ hai trụ **giới–đ�
 ## Nguồn tham khảo
 
 - Nguyên văn Hán: [MA 182 — SuttaCentral (Taishō T26)](https://suttacentral.net/ma182/lzh/taisho)
-- Bản Việt — Tuệ Sỹ: [suttacentral.net/ma182/vi/tue_sy](https://suttacentral.net/ma182/vi/tue_sy)
-- Cước chú: *Kinh Trung A-hàm* (III), Tuệ Sỹ dịch và chú, 182. Kinh Mã Ấp (I), tr. 575–580.
+- Bản Việt — HT. Thích Tuệ Sỹ: [suttacentral.net/ma182/vi/tue_sy](https://suttacentral.net/ma182/vi/tue_sy)
+- Cước chú: *Kinh Trung A-hàm* (III), HT. Thích Tuệ Sỹ dịch và chú, 182. Kinh Mã Ấp (I), tr. 575–580.
 - Bài song tạng (Pāḷi): [MN39 - Đại Kinh Xóm Ngựa (Mahāassapura Sutta)](/blog/mn39-dai-kinh-xom-ngua-mahaassapura/)
 - Trang kinh: [suttacentral.net/ma182](https://suttacentral.net/ma182)
 2](https://suttacentral.net/ma182)

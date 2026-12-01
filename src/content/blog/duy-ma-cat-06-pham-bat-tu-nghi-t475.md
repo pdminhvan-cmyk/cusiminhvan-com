@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "duy-ma-cật", "t475", "bất tư nghì", "cầu p
 work: "Duy-ma-cật Sở Thuyết Kinh (維摩詰所說經) - phẩm 6"
 heroImage: "/images/posts/dai-thua-duy-ma-cat-06-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 6/13 - chữ Hán 不思議品, nhãn Đại Thừa"
-source: "CBETA, T14, no. 475 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
+source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
 ---
 

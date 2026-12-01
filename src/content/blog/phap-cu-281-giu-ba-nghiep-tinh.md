@@ -17,7 +17,7 @@ draft: false
 
 Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ở [Trúc Lâm](/tra-cuu/veluvana/), liên quan đến một con ngạ quỷ đầu heo.
 
-Một hôm Tôn giả [Mục-kiền-liên](/tra-cuu/moggallana/) cùng Tôn giả Lakkhaṇa xuống núi Kỳ-xà-quật. Đến một chỗ, Tôn giả Mục-kiền-liên mỉm cười nhưng không nói vì sao, bảo đợi khi gặp Thế Tôn. Đến trước Phật, Tôn giả mới kể: ngài thấy một con quỷ thân to lớn, dáng người đầu heo, trong miệng mọc ra cái đuôi đầy dòi bọ. Đức Phật xác nhận chính Ngài cũng từng thấy, nhưng không nói vì e người không tin sẽ chịu thiệt hại; nay có Mục-kiền-liên chứng kiến, Ngài mới nói ra.
+Một hôm Tôn giả [Mục-kiền-liên](/tra-cuu/moggallana/) cùng Tôn giả Lakkhaṇa xuống núi Kỳ-xà-quật. Đến một chỗ, Tôn giả Mục-kiền-liên mỉm cười nhưng không nói vì sao, bảo đợi khi gặp Thế Tôn. Đến trước Phật, Tôn giả mới kể: ngài thấy một con quỷ thân to lớn, dáng người đầu heo, trong miệng mọc ra cái đuôi đầy dòi bọ. Đức Phật xác nhận chính Ngài cũng từng thấy, nhưng không nói vì e người không tin sẽ chịu thiệt hại; nay có Tôn giả Mục-kiền-liên chứng kiến, Ngài mới nói ra.
 
 Ngài kể nghiệp quá khứ. Vào thời Phật Ca-diếp, hai vị tôn giả sống hòa thuận như anh em ruột trong một tu viện. Một vị giảng sư đến, được hai vị kính trọng và đưa đi giảng pháp khắp các làng. Ông muốn chiếm tu viện, nên đến từng người, nói dối rằng người kia nói xấu mình. Hai vị giận nhau, mỗi người bỏ đi một hướng, và giảng sư làm chủ tu viện.
 

@@ -14,7 +14,7 @@ faq:
   - { q: "Bốn chỗ an ổn trong kinh là gì?", a: "Người tâm không kết, không oán được bốn chỗ an ổn: nếu có đời sau thì sẽ sinh cõi lành; nếu không có đời sau thì đời này vẫn không bị chê; không làm ác thì khổ không từ đâu sinh; và không phạm đến ai, thương xót mọi loài." }
   - { q: "MA16 có phải là Kinh Kālāma của Pāḷi không?", a: "Theo SuttaCentral, MA16 tương đương đầy đủ với AN3.65 (Kesamutti Sutta, quen gọi là Kinh Kālāma). Không có kinh Trung Bộ tương đương. Bản Hán MA16 không có danh sách mười điều đừng vội dựa vào, nổi tiếng của bản Pāḷi." }
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma16/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 3. Bài chỉ trích từng đoạn, có ghi trang." }
-source: "CBETA T26 (Trung A-hàm), quyển 3, kinh số 16 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN3.65 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 3, kinh số 16 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN3.65 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Bảy pháp (MA1-10): [MA1 - Kinh Thiện Pháp](/blog/m
 
 Đức Phật cùng đại chúng [Tỳ-kheo](/tra-cuu/ty-kheo/) đến thôn <span class="han">羇舍子</span> <span class="hanviet-inline">(ky xá tử)</span>, ở trong rừng <span class="han">尸攝惒</span> <span class="hanviet-inline">(thi nhiếp hòa)</span> phía Bắc thôn. Dân Già-lam kéo nhau đến, người lễ, người chào, người chỉ ngồi im từ xa. Nghe pháp xong, họ đứng dậy nêu mối nghi. Cuối kinh bản Hán ghi <span class="han">伽藍經第六竟</span> <span class="hanviet-inline">(già lam kinh đệ lục cánh)</span>, một nghìn chín trăm tám mươi bảy chữ: đây là kinh thứ sáu của phẩm Nghiệp tương ứng.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 <div class="kinh"><div class="kinh-head">Mối nghi của người Già-lam và câu trả lời - MA 16</div><div class="kinh-body">
 <p class="han">瞿曇！有一沙門梵志來詣伽藍！但自稱歎己所知見，而呰毀他所知所見。瞿曇！復有一沙門梵志來詣伽藍，亦自稱歎己所知見，而呰毀他所知所見。瞿曇！我等聞已，便生疑惑：『此沙門梵志何者為實，何者為虛？』」</p>
@@ -42,7 +42,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">Thưa Cù-đàm, có một vị Sa-môn, Bà-la-môn đi đến Già-lam chỉ tự khen ngợi tri kiến của mình mà chê bai tri kiến của người khác. Thưa Cù-đàm, lại có một vị Sa-môn, Bà-la-môn đi đến Già-lam cũng chỉ tự khen ngợi tri kiến của mình mà chê bai tri kiến của kẻ khác. Thưa Cù-đàm, chúng tôi nghe vậy liền sanh nghi hoặc: Những vị Sa-môn, Bà-la-môn ấy, vị nào thật? Vị nào hư?”</p>
 <p class="viet">Đức Thế Tôn nói rằng:</p>
 <p class="viet">“Này các người Già-lam, các người chớ sanh nghi hoặc. Vì sao vậy? Vì nhân có nghi hoặc liền sanh ra do dự. Này các người Già-lam, các người tự mình không có tịnh trí để biết có đời sau hay không có đời sau. Này các người Già-lam, các người cũng không có tịnh trí để biết điều đã làm có tội hay không có tội. Này các người Già-lam, nên biết các nghiệp có ba cái là nguyên nhân, là sự tập khởi, là căn bản là duyên của nó. Những gì là ba? Này các người Già-lam, tham là nhân, là tập, là bản, là duyên của các nghiệp. Này các người Già-lam, nhuế và si là nhân, là tập, là bản, là duyên của các nghiệp.</p>
-<span class="kinh-cite">MA 16 - T26 0438c07–c18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma16/vi/tue_sy" target="_blank" rel="noopener">ma16/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 16 - T26 0438c07–c18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma16/vi/tue_sy" target="_blank" rel="noopener">ma16/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 ## Mười điều lìa bỏ
@@ -73,7 +73,7 @@ Từ thân, khẩu, ý đã sạch, vị ấy trải tâm từ, bi, hỷ, xả k
 <p class="viet">“Lại nữa, này các người Già-lam, ‘Nếu không có đời này và đời sau, không có quả báo của nghiệp thiện và ác.” Như vậy, ta ở ngay trong đời này không phải do cớ ấy mà bị người khác bài bác; nhưng lại được bậc chánh trí khen ngợi, người tinh tấn, người có chánh kiến nói là có’. Như vậy, này các người Già-lam, Đa văn Thánh đệ tử tâm không kết, không oán, không não hại, đó là được trụ xứ an ổn thứ hai.</p>
 <p class="viet">“Lại nữa, này các người Già-lam, ‘Nếu có tạo tác gì, chắc chắn ta không có tạo ác, ta không niệm ác. Vì sao vậy? Vì tự mình không tạo ác, khổ do đâu mà sanh?’ Như vậy, này các người Già-lam, Đa văn Thánh đệ tử tâm không kết, không oán, không não hại; đó là trụ xứ an ổn thứ ba.</p>
 <p class="viet">“Lại nữa, này các người Già-lam, ‘Nếu có tạo tác, chắc chắn ta không tạo ác, nhưng ta không phạm đời, dù kẻ sợ hay kẻ không sợ, luôn luôn nên thương xót tất cả thế gian, tâm ta không tranh chấp với tất cả thế gian, không vẩn đục, nhưng hân hoan’. Như vậy, này các người Già-lam, Đa văn Thánh đệ tử tâm không kết, không oán, không não hại; đó là trụ xứ an ổn thứ tư.</p>
-<span class="kinh-cite">MA 16 - T26 0439b09–b25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma16/vi/tue_sy" target="_blank" rel="noopener">ma16/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 16 - T26 0439b09–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma16/vi/tue_sy" target="_blank" rel="noopener">ma16/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 ## Kết kinh
@@ -87,7 +87,7 @@ Người Già-lam lặp lại nguyên bốn chỗ an ổn, rồi xin quy y.
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) như thị. Nhất thiết già lam nhân cập chư Tỳ-kheo, văn Phật sở thuyết, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>
 <p class="viet">Thưa Cù-đàm, chúng con đã biết. Bạch Thiện Thệ, chúng con đã hiểu. Bạch Thế Tôn, chúng con trọn đời tự quy y với Phật, Pháp và Chúng Tỳ-kheo. Duy nguyện Thế Tôn chấp nhận cho chúng con làm Ưu-bà-tắc, bắt đầu từ hôm nay, trọn đời tự quy y, cho đến lúc mạng chung”.</p>
 <p class="viet">Phật thuyết như vậy. Tất cả những người Già-lam và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 16 - T26 0439c17–c21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma16/vi/tue_sy" target="_blank" rel="noopener">ma16/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
+<span class="kinh-cite">MA 16 - T26 0439c17–c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma16/vi/tue_sy" target="_blank" rel="noopener">ma16/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_003" target="_blank" rel="noopener">CBETA T0026_003</a></span>
 </div></div>
 
 ## Giải thích
@@ -118,7 +118,7 @@ Vì bản Hán không có danh sách này, những câu trích Kinh Kālāma que
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Thuật ngữ:** [Nghiệp](/tra-cuu/nghiep/) · [Tham](/tra-cuu/tham/) · [Si](/tra-cuu/si/) · [Nghi](/tra-cuu/nghi/) · [Mười nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/) · [Bốn tâm vô lượng](/tra-cuu/tu-vo-luong-tam/) · [Tỳ-kheo](/tra-cuu/ty-kheo/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-4=bối cảnh (tóm), ¶5-6=mối nghi và ba gốc (trích), ¶7-16=mười điều lìa (bảng), ¶17=tâm vô lượng (tóm), ¶18-22=bốn chỗ an ổn (trích), ¶23-29=người Già-lam lặp lại (tóm) và quy y (trích) -->
@@ -128,7 +128,7 @@ Vì bản Hán không có danh sách này, những câu trích Kinh Kālāma que
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 3, kinh số 16: [CBETA T0026_003](https://cbetaonline.dila.edu.tw/zh/T0026_003)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma16/vi/tue_sy](https://suttacentral.net/ma16/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma16/vi/tue_sy](https://suttacentral.net/ma16/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma16](https://suttacentral.net/ma16)
 - Pāḷi tương đương: AN3.65, [suttacentral.net/an3.65](https://suttacentral.net/an3.65)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

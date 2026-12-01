@@ -13,7 +13,7 @@ faq:
   - { q: "Phẩm Hộ giới của Bồ-đề hành kinh tương ứng với chương nào của bản Phạn?", a: "Các tụng trích trong bài tương ứng với chương 5 bản Phạn (Saṃprajanyarakṣaṇa, giữ gìn tỉnh giác), mà bản Việt Thích Trí Siêu đặt tên là Giữ Gìn Tâm Ý. Bản Hán đặt tên phẩm là Hộ giới, phẩm thứ ba." }
   - { q: "Ví dụ con voi say nói lên điều gì?", a: "Tâm buông lung nguy hại hơn voi say, vì voi say chỉ gây hại trước mắt còn tâm buông lung dẫn đến địa ngục A-tỳ. Buộc con voi tâm bằng sợi dây chánh niệm thì nỗi sợ do phóng dật tan đi." }
   - { q: "Ví dụ miếng da dép có ý nghĩa gì?", a: "Không thể lấy da che hết mặt đất, nhưng mang dép thì đi đâu cũng như đất đã được che. Cũng vậy, không thể chế ngự hết ngoại cảnh, chỉ cần chế ngự tâm mình." }
-source: "CBETA, T32, no. 1662 (Thiên Tức Tai dịch) - bản dịch của site; tụng Phạn GRETIL; bản Việt Thích Trí Siêu (thichtrisieu.org)"
+source: "CBETA, T32, no. 1662 (Thiên Tức Tai dịch) - bản dịch của site; tụng Phạn GRETIL; bản Việt HT. Trí Siêu (thichtrisieu.org)"
 draft: false
 ---
 
@@ -21,7 +21,7 @@ draft: false
 
 ## Bối cảnh
 
-Phẩm thứ ba của *Bồ-đề hành kinh* (T1662) mang tên Hộ giới (<a href="https://cbetaonline.dila.edu.tw/zh/T1662_001" target="_blank" rel="noopener">CBETA T1662_001</a>). Các đoạn trích dưới đây ứng với chương 5 của bản Phạn *Bodhicaryāvatāra*, chương mà bản Phạn trên GRETIL kết bằng tên *saṃprajanyarakṣaṇa* (giữ gìn tỉnh giác) (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>) và bản Việt Thích Trí Siêu gọi là Giữ Gìn Tâm Ý (<a href="https://thichtrisieu.org/bo-tat-hanh-05/" target="_blank" rel="noopener">Thích Trí Siêu, Bồ Tát Hạnh chương 5</a>). Như bài 1 đã nói, bản Hán ghi Long Thọ tập tụng, còn truyền thống bản Phạn gán cho Tịch Thiên (<a href="https://en.wikipedia.org/wiki/Bodhicaryavatara" target="_blank" rel="noopener">Wikipedia, Bodhicaryāvatāra</a>).
+Phẩm thứ ba của *Bồ-đề hành kinh* (T1662) mang tên Hộ giới (<a href="https://cbetaonline.dila.edu.tw/zh/T1662_001" target="_blank" rel="noopener">CBETA T1662_001</a>). Các đoạn trích dưới đây ứng với chương 5 của bản Phạn *Bodhicaryāvatāra*, chương mà bản Phạn trên GRETIL kết bằng tên *saṃprajanyarakṣaṇa* (giữ gìn tỉnh giác) (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>) và bản Việt Thích Trí Siêu gọi là Giữ Gìn Tâm Ý (<a href="https://thichtrisieu.org/bo-tat-hanh-05/" target="_blank" rel="noopener">HT. Trí Siêu, Bồ Tát Hạnh chương 5</a>). Như bài 1 đã nói, bản Hán ghi Bồ-tát Long Thọ tập tụng, còn truyền thống bản Phạn gán cho Tịch Thiên (<a href="https://en.wikipedia.org/wiki/Bodhicaryavatara" target="_blank" rel="noopener">Wikipedia, Bodhicaryāvatāra</a>).
 
 Đây là bài 2/4. Chủ đề giữ tâm có thể đọc cùng [Chánh niệm](/tra-cuu/chanh-niem/) và [Bồ-tát giới](/tra-cuu/bo-tat-gioi/).
 
@@ -45,7 +45,7 @@ Tụng Phạn 5.1: *"śikṣāṃ rakṣitukāmena cittaṃ rakṣyaṃ prayatna
 <span class="kinh-cite">Hán: CBETA, T32n1662, q.1, p.545a15-a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T1662_001" target="_blank" rel="noopener">CBETA T1662_001</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Tụng Phạn 5.6 nói mọi nỗi sợ và khổ vô lượng *"cittādeva bhavantīti kathitaṃ tattvavādinā"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>), tức đều sinh từ tâm, bậc nói lời chân thật đã dạy vậy. Ở tụng 5.8, bản Phạn kết rằng trong ba cõi không gì đáng sợ hơn tâm; bản Thích Trí Siêu dịch: *"Ðức Phật đã nói: trên đời này chỉ có tâm tội lỗi là nguy hiểm nhất."* (<a href="https://thichtrisieu.org/bo-tat-hanh-05/" target="_blank" rel="noopener">Thích Trí Siêu, Bồ Tát Hạnh chương 5</a>, tụng 8). Bản Hán lại viết *Phật ra đời vì các tâm tội* và *tâm ba cõi diệt nên không sợ*, một cách nói khác hẳn; ngoài ra, chi tiết những người nữ trong rừng kiếm (tụng 5.7) không có trong bản Hán.
+Tụng Phạn 5.6 nói mọi nỗi sợ và khổ vô lượng *"cittādeva bhavantīti kathitaṃ tattvavādinā"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>), tức đều sinh từ tâm, bậc nói lời chân thật đã dạy vậy. Ở tụng 5.8, bản Phạn kết rằng trong ba cõi không gì đáng sợ hơn tâm; bản HT. Trí Siêu dịch: *"Ðức Phật đã nói: trên đời này chỉ có tâm tội lỗi là nguy hiểm nhất."* (<a href="https://thichtrisieu.org/bo-tat-hanh-05/" target="_blank" rel="noopener">HT. Trí Siêu, Bồ Tát Hạnh chương 5</a>, tụng 8). Bản Hán lại viết *Phật ra đời vì các tâm tội* và *tâm ba cõi diệt nên không sợ*, một cách nói khác hẳn; ngoài ra, chi tiết những người nữ trong rừng kiếm (tụng 5.7) không có trong bản Hán.
 
 ## Miếng da dép che cả mặt đất
 
@@ -89,5 +89,5 @@ Tụng Phạn 5.13-14: *"bhūmiṃ chādayituṃ sarvāṃ kutaścarma bhaviṣy
 
 - **Hán văn:** CBETA, T32, no. 1662, quyển 1, <a href="https://cbetaonline.dila.edu.tw/zh/T1662_001" target="_blank" rel="noopener">CBETA T1662_001</a> (CBETA, CC BY-NC-SA).
 - **Phạn văn:** <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAntideva-bodhicaryAvatAra.htm" target="_blank" rel="noopener">GRETIL, Bodhicaryāvatāra</a>.
-- **Bản Việt đối chiếu:** Thích Trí Siêu dịch, *Bồ Tát Hạnh*, chương 5, <a href="https://thichtrisieu.org/bo-tat-hanh-05/" target="_blank" rel="noopener">Thích Trí Siêu, Bồ Tát Hạnh chương 5</a> (theo bản Phạn/Tạng). Phần dịch câu Hán là bản dịch của site.
+- **Bản Việt đối chiếu:** HT. Trí Siêu dịch, *Bồ Tát Hạnh*, chương 5, <a href="https://thichtrisieu.org/bo-tat-hanh-05/" target="_blank" rel="noopener">HT. Trí Siêu, Bồ Tát Hạnh chương 5</a> (theo bản Phạn/Tạng). Phần dịch câu Hán là bản dịch của site.
 - **Học thuật:** <a href="https://en.wikipedia.org/wiki/Bodhicaryavatara" target="_blank" rel="noopener">Wikipedia, Bodhicaryāvatāra</a>.

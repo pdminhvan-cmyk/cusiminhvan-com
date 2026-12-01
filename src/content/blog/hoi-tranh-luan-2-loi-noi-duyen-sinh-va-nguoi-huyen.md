@@ -1,7 +1,7 @@
 ---
 title: "Hồi tránh luận 2: Lời nói duyên sinh và người huyễn"
 seoTitle: "Hồi tránh luận 2: Lời nói duyên sinh, người huyễn"
-description: "Hồi tránh luận của Long Thọ, phần 2: lời nói duyên sinh vẫn có tác dụng, người huyễn ngăn người huyễn, nương tục đế mà nói, và câu tôi không có tông."
+description: "Hồi tránh luận của Bồ-tát Long Thọ, phần 2: lời nói duyên sinh vẫn có tác dụng, người huyễn ngăn người huyễn, nương tục đế mà nói, và câu tôi không có tông."
 pubDate: 2026-11-30T10:41:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
@@ -13,7 +13,7 @@ faq:
   - { q: "Long Thọ đáp thế nào khi bị hỏi lời nói không tự thể thì bác được gì?", a: "Ông nhận lời mình cũng do duyên sinh và không có tự thể. Nhưng vật do duyên sinh như xe, bình, vải vẫn làm được việc của nó, nên lời nói không có tự thể vẫn có thể chỉ ra rằng các pháp không có tự thể." }
   - { q: "Ví dụ người huyễn ngăn người huyễn nói gì?", a: "Một người do phép biến hóa tạo ra có thể ngăn một người biến hóa khác. Cả hai đều không thật mà việc ngăn vẫn diễn ra. Lời nói về tánh không cũng thế: người nói, lời nói và cái bị bác đều không có tự thể." }
   - { q: "Câu tôi không có tông có nghĩa gì?", a: "Long Thọ nói nếu ông có một tông (mệnh đề) có tự thể thì lỗi đối phương nêu sẽ thuộc về ông. Vì các pháp vốn tịch tĩnh, bản tánh không, nên không có chỗ nào để lập tông như vậy, và lỗi ấy không áp vào ông." }
-source: "CBETA, T32, no. 1631 (Long Thọ tạo, Tỳ-mục-trí-tiên và Cù-đàm-lưu-chi dịch) – Bản Việt Đỗ Đình Đồng (dieungu.org) và bản dịch của site"
+source: "CBETA, T32, no. 1631 (Bồ-tát Long Thọ tạo, Tỳ-mục-trí-tiên và Cù-đàm-lưu-chi dịch) – Bản Việt cư sĩ Đỗ Đình Đồng (dieungu.org) và bản dịch của site"
 draft: false
 ---
 
@@ -21,7 +21,7 @@ draft: false
 
 ## Bối cảnh
 
-Bài 2/4 về *Hồi tránh luận* (T1631). Ở [bài 1](/blog/hoi-tranh-luan-1-loi-van-nan-cua-doi-phuong/), đối phương nêu thế kẹt: lời nói về tánh không hoặc không có thể nên vô hiệu, hoặc có thể nên tự phá chủ trương. Từ đây là phần kệ thứ hai của bản Hán, phần lời đáp. Phần Việt các kệ trích bản Đỗ Đình Đồng (dịch từ Phạn qua bản Anh); đoạn văn xuôi giải thích là bản dịch của site.
+Bài 2/4 về *Hồi tránh luận* (T1631). Ở [bài 1](/blog/hoi-tranh-luan-1-loi-van-nan-cua-doi-phuong/), đối phương nêu thế kẹt: lời nói về tánh không hoặc không có thể nên vô hiệu, hoặc có thể nên tự phá chủ trương. Từ đây là phần kệ thứ hai của bản Hán, phần lời đáp. Phần Việt các kệ trích bản cư sĩ Đỗ Đình Đồng (dịch từ Phạn qua bản Anh); đoạn văn xuôi giải thích là bản dịch của site.
 
 ## Lời nói cũng do duyên sinh
 
@@ -32,7 +32,7 @@ Bài 2/4 về *Hồi tránh luận* (T1631). Ở [bài 1](/blog/hoi-tranh-luan-1
 <span class="kinh-cite">Hán: CBETA, T32n1631, p.14a13-a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 21-22 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
 </div></div>
 
-Long Thọ chấp nhận tiền đề của đối phương: lời ông cũng không có tự thể. Điều ông bác là bước suy tiếp theo, rằng không có tự thể thì không làm được gì. Trong phần giải thích theo bản Đỗ Đình Đồng (bình 22), cái xe, cái bình, tấm vải tuy không có tự tánh vẫn chở được củi, đựng được nước, che được lạnh. Lời nói cũng vậy. Đây là cùng một tinh thần với kệ 24.18 của [Trung luận phẩm 24](/blog/trung-luan-pham-24-quan-tu-de/): cái do duyên sinh thì gọi là không.
+Bồ-tát Long Thọ chấp nhận tiền đề của đối phương: lời ông cũng không có tự thể. Điều ông bác là bước suy tiếp theo, rằng không có tự thể thì không làm được gì. Trong phần giải thích theo bản cư sĩ Đỗ Đình Đồng (bình 22), cái xe, cái bình, tấm vải tuy không có tự tánh vẫn chở được củi, đựng được nước, che được lạnh. Lời nói cũng vậy. Đây là cùng một tinh thần với kệ 24.18 của [Trung luận phẩm 24](/blog/trung-luan-pham-24-quan-tu-de/): cái do duyên sinh thì gọi là không.
 
 ## Người huyễn ngăn người huyễn
 
@@ -43,7 +43,7 @@ Long Thọ chấp nhận tiền đề của đối phương: lời ông cũng kh
 <span class="kinh-cite">Hán: CBETA, T32n1631, p.14a17-a18 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 23 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
 </div></div>
 
-Bản Phạn trên GRETIL: *"nirmitako nirmitakaṃ māyāpuruṣa svamāyayā sṛṣṭam / pratiṣedhayati yadvat pratiṣedho yaṃ tathaiva syāt"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>). Ví dụ này đáp thẳng vấn nạn về tiếng chớ ở bài 1: trong ví dụ của đối phương, một tiếng có thật ngăn một tiếng có thật; trong ví dụ của Long Thọ, cả cái ngăn lẫn cái bị ngăn đều không thật. Kệ kế tiếp (p.14a23-a24) thêm ví dụ người đàn ông thấy người nữ do huyễn hóa mà sinh lòng tham; theo phần giải thích trong bản Đỗ Đình Đồng (bình 27), Như Lai hoặc đệ tử của Như Lai tạo ra một người huyễn để gỡ cái thấy sai ấy.
+Bản Phạn trên GRETIL: *"nirmitako nirmitakaṃ māyāpuruṣa svamāyayā sṛṣṭam / pratiṣedhayati yadvat pratiṣedho yaṃ tathaiva syāt"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>). Ví dụ này đáp thẳng vấn nạn về tiếng chớ ở bài 1: trong ví dụ của đối phương, một tiếng có thật ngăn một tiếng có thật; trong ví dụ của Bồ-tát Long Thọ, cả cái ngăn lẫn cái bị ngăn đều không thật. Kệ kế tiếp (p.14a23-a24) thêm ví dụ người đàn ông thấy người nữ do huyễn hóa mà sinh lòng tham; theo phần giải thích trong bản cư sĩ Đỗ Đình Đồng (bình 27), Như Lai hoặc đệ tử của Như Lai tạo ra một người huyễn để gỡ cái thấy sai ấy.
 
 ## Nương tục đế mà nói
 
@@ -54,7 +54,7 @@ Bản Phạn trên GRETIL: *"nirmitako nirmitakaṃ māyāpuruṣa svamāyayā s
 <span class="kinh-cite">Hán: CBETA, T32n1631, p.14a25-a28 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 28 và đoạn trích trong bình 28 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
 </div></div>
 
-Bản Phạn của tụng 28: *"atha vā sādhyasamo yaṃ hetur na hi vidyate dhvaneḥ sattā / saṃvyavahārañ ca vayaṃ nānabhyupagamya kathayāmaḥ"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>). Trong bản Phạn và bản Đỗ Đình Đồng, bốn câu về tục đế và đệ nhất nghĩa là đoạn trích trong phần giải thích; bản Hán đưa nó vào ngay phần kệ. Đỗ Đình Đồng ghi đây là Trung luận chương 24, tụng 10. Lời nói về tánh không là lời nói trong khuôn khổ quy ước thế gian, không phải lời nói từ một chỗ đứng ngoài thế gian.
+Bản Phạn của tụng 28: *"atha vā sādhyasamo yaṃ hetur na hi vidyate dhvaneḥ sattā / saṃvyavahārañ ca vayaṃ nānabhyupagamya kathayāmaḥ"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>). Trong bản Phạn và bản cư sĩ Đỗ Đình Đồng, bốn câu về tục đế và đệ nhất nghĩa là đoạn trích trong phần giải thích; bản Hán đưa nó vào ngay phần kệ. Cư sĩ Đỗ Đình Đồng ghi đây là Trung luận chương 24, tụng 10. Lời nói về tánh không là lời nói trong khuôn khổ quy ước thế gian, không phải lời nói từ một chỗ đứng ngoài thế gian.
 
 ## Tôi không có tông
 
@@ -74,7 +74,7 @@ Bản Phạn trên GRETIL: "yadi kācana pratijñā tatra syān na me tat\* eṣ
 <span class="kinh-cite">Hán: CBETA, T32n1631, p.19a04-a09 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Câu này về sau được bàn rất nhiều. Theo chú thích của Đỗ Đình Đồng ở phần cuối luận, Long Thọ được xếp vào lối *prāsaṅgika* (quy kết phi lý), tức chỉ ra chỗ mâu thuẫn trong lập luận của người khác mà không dựng một luận đề riêng. Cũng có cách đọc khác, cho rằng câu ấy chỉ phủ nhận một luận đề có tự thể chứ không phủ nhận mọi phát biểu. Trang này chỉ ghi nhận hai cách hiểu, không phân xử.
+Câu này về sau được bàn rất nhiều. Theo chú thích của cư sĩ Đỗ Đình Đồng ở phần cuối luận, Bồ-tát Long Thọ được xếp vào lối *prāsaṅgika* (quy kết phi lý), tức chỉ ra chỗ mâu thuẫn trong lập luận của người khác mà không dựng một luận đề riêng. Cũng có cách đọc khác, cho rằng câu ấy chỉ phủ nhận một luận đề có tự thể chứ không phủ nhận mọi phát biểu. Trang này chỉ ghi nhận hai cách hiểu, không phân xử.
 
 ## Đối chiếu kinh Nikaya và A-hàm
 
@@ -111,5 +111,5 @@ Câu này về sau được bàn rất nhiều. Theo chú thích của Đỗ Đ�
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T32, no. 1631, <a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a> (CBETA, CC BY-NC-SA).
-- **Bản Việt:** Đỗ Đình Đồng dịch, *Trung Luận và Hồi Tranh Luận* (2012), <a href="https://dieungu.org/a18026/trung-luan-va-hoi-tranh-luan-bo-tat-long-tho" target="_blank" rel="noopener">dieungu.org</a>, bản PDF <a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>.
+- **Bản Việt:** Cư sĩ Đỗ Đình Đồng dịch, *Trung Luận và Hồi Tranh Luận* (2012), <a href="https://dieungu.org/a18026/trung-luan-va-hoi-tranh-luan-bo-tat-long-tho" target="_blank" rel="noopener">dieungu.org</a>, bản PDF <a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>.
 - **Bản Phạn:** *Vigrahavyāvartanī*, <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>.

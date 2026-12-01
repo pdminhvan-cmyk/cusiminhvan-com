@@ -1,6 +1,6 @@
 ---
 title: "MN121 - Kinh Tiểu Không (Cūḷasuññata Sutta)"
-description: "An trú Không không phải rơi vào hư vô: Phật dạy Ānanda đi dần vào Không qua tám chặng, mỗi chặng buông một lớp tưởng, tới cứu cánh vô thượng."
+description: "An trú Không không phải rơi vào hư vô: Phật dạy Tôn giả Ānanda đi dần vào Không qua tám chặng, mỗi chặng buông một lớp tưởng, tới cứu cánh vô thượng."
 pubDate: 2026-10-26T18:00:00+07:00
 updatedDate: 2026-11-05T09:00:00+07:00
 category: "kinh-dien"
@@ -13,7 +13,7 @@ source: "SuttaCentral — MN 121 (Cūḷasuññata Sutta), Pāḷi Mahāsaṅgī
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), ở lâu đài Lộc Mẫu, Tôn giả [Ānanda](/tra-cuu/ananda/) nhắc lại một lời [Đức Phật](/tra-cuu/duc-phat/) từng nói ở Nagaraka — "Ta nhờ an trú Không nên nay an trú rất nhiều" — và xin xác nhận mình nghe có đúng. Thế Tôn nhận đúng, rồi chỉ cách **đi dần vào Không** (<span class="deva" lang="pi-Deva">सुञ्ञतावक्कन्ति</span> *suññatāvakkanti*): lấy ẩn dụ lâu đài trống voi, vàng, người mà vẫn còn chúng Tỷ-kheo, Ngài dạy một khuôn quán lặp lại qua **tám chặng** — lâm tưởng, địa tưởng, rồi bốn xứ vô sắc (Không vô biên xứ, Thức vô biên xứ, [Vô sở hữu xứ](/tra-cuu/vo-so-huu-xu/), [Phi tưởng phi phi tưởng xứ](/tra-cuu/phi-tuong-phi-phi-tuong-xu/)), đến **Vô tướng tâm định** và cuối cùng là giải thoát, đoạn tận [lậu hoặc](/tra-cuu/lau-hoac/). Mỗi chặng buông một lớp tưởng: cái gì không có thì thấy là không, cái còn lại thì biết là có — "thật có, không điên đảo". Chặng chót là **cứu cánh vô thượng thanh tịnh Không tánh**, nơi mọi Sa-môn, Bà-la-môn quá khứ, hiện tại, vị lai đều phải đi qua. Nghe xong, Ānanda hoan hỷ tín thọ.
+> **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), ở lâu đài Lộc Mẫu, Tôn giả [Ānanda](/tra-cuu/ananda/) nhắc lại một lời [Đức Phật](/tra-cuu/duc-phat/) từng nói ở Nagaraka — "Ta nhờ an trú Không nên nay an trú rất nhiều" — và xin xác nhận mình nghe có đúng. Thế Tôn nhận đúng, rồi chỉ cách **đi dần vào Không** (<span class="deva" lang="pi-Deva">सुञ्ञतावक्कन्ति</span> *suññatāvakkanti*): lấy ẩn dụ lâu đài trống voi, vàng, người mà vẫn còn chúng Tỷ-kheo, Ngài dạy một khuôn quán lặp lại qua **tám chặng** — lâm tưởng, địa tưởng, rồi bốn xứ vô sắc (Không vô biên xứ, Thức vô biên xứ, [Vô sở hữu xứ](/tra-cuu/vo-so-huu-xu/), [Phi tưởng phi phi tưởng xứ](/tra-cuu/phi-tuong-phi-phi-tuong-xu/)), đến **Vô tướng tâm định** và cuối cùng là giải thoát, đoạn tận [lậu hoặc](/tra-cuu/lau-hoac/). Mỗi chặng buông một lớp tưởng: cái gì không có thì thấy là không, cái còn lại thì biết là có — "thật có, không điên đảo". Chặng chót là **cứu cánh vô thượng thanh tịnh Không tánh**, nơi mọi Sa-môn, Bà-la-môn quá khứ, hiện tại, vị lai đều phải đi qua. Nghe xong, Tôn giả Ānanda hoan hỷ tín thọ.
 
 > 🔗 **Song tạng:** Bản **Hán** tương đương — [MA190 - Kinh Tiểu Không (Trung A-hàm 190)](/blog/ma190-kinh-tieu-khong-tieu-khong-kinh/). Bản Hán **ít hơn một chặng** (không có Phi tưởng phi phi tưởng xứ), đi từ Vô sở hữu xứ thẳng sang Vô tướng tâm định, và phần kết nói "các Đức Như Lai" ba thời thay vì "Sa-môn, Bà-la-môn".
 
@@ -30,7 +30,7 @@ Kinh mở ra ở [Sāvatthī](/tra-cuu/savatthi/), tại Pubbārāma (Đông Vi�
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn121/pli/ms" target="_blank" rel="noopener">mn121:1.1–3.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn121/vi/minh_chau" target="_blank" rel="noopener">mn121/vi/minh_chau</a>)</span>
 </div></div>
 
-Theo Chú giải (Papañcasūdanī), Ānanda thật ra đã thuộc nằm lòng lời dạy ấy — ngài là bậc "nghe một câu mà ghi nhớ được sáu mươi ngàn câu". Sở dĩ ngài còn hỏi lại "như người chưa biết" là vì cung kính, và vì muốn pháp thoại về Không tánh được Thế Tôn khai triển cho rõ ràng, chứ không phải thói giả vờ (*kohañña*) của kẻ không biết mà làm ra vẻ biết.
+Theo Chú giải (Papañcasūdanī), Tôn giả Ānanda thật ra đã thuộc nằm lòng lời dạy ấy — ngài là bậc "nghe một câu mà ghi nhớ được sáu mươi ngàn câu". Sở dĩ ngài còn hỏi lại "như người chưa biết" là vì cung kính, và vì muốn pháp thoại về Không tánh được Thế Tôn khai triển cho rõ ràng, chứ không phải thói giả vờ (*kohañña*) của kẻ không biết mà làm ra vẻ biết.
 
 <img src="/images/posts/mn121-lau-dai-v1.webp" alt="Minh hoạ: Tôn giả Ānanda thưa hỏi Đức Phật bên lâu đài Lộc Mẫu lúc chiều tà — Kinh Tiểu Không" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
@@ -141,7 +141,7 @@ Theo Chú giải, "Vô tướng tâm định" ở đây là **định của tâm
 
 ## Kết kinh
 
-Thế Tôn khép bài bằng một tầm nhìn xuyên ba thời: phàm có những Sa-môn hay Bà-la-môn nào trong **quá khứ**, **vị lai** hay **hiện tại**, sau khi chứng đạt đã, sẽ và đang an trú cứu cánh vô thượng thanh tịnh Không tánh, thì tất cả đều an trú **chính Không tánh này**. Vì vậy, Ngài dạy Ānanda hãy học tập: "Chúng ta sẽ chứng đạt và an trú cứu cánh vô thượng thanh tịnh Không tánh." Nghe xong, Tôn giả Ānanda hoan hỷ tín thọ.
+Thế Tôn khép bài bằng một tầm nhìn xuyên ba thời: phàm có những Sa-môn hay Bà-la-môn nào trong **quá khứ**, **vị lai** hay **hiện tại**, sau khi chứng đạt đã, sẽ và đang an trú cứu cánh vô thượng thanh tịnh Không tánh, thì tất cả đều an trú **chính Không tánh này**. Vì vậy, Ngài dạy Tôn giả Ānanda hãy học tập: "Chúng ta sẽ chứng đạt và an trú cứu cánh vô thượng thanh tịnh Không tánh." Nghe xong, Tôn giả Ānanda hoan hỷ tín thọ.
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MN121 13</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">तस्मातिह, आनन्द, ‘परिसुद्धं परमानुत्तरं सुञ्‍ञतं उपसम्पज्‍ज विहरिस्सामा’ति – एवञ्हि वो, आनन्द, सिक्खितब्ब’’न्ति। इदमवोच भगवा। अत्तमनो आयस्मा आनन्दो भगवतो भासितं अभिनन्दीति।</p>
@@ -170,7 +170,7 @@ Thứ ba, trình tự các chặng không tùy tiện. Theo Chú giải, sở d�
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Không tánh (suññatā)](/tra-cuu/khong-tanh/) · [Vô sở hữu xứ](/tra-cuu/vo-so-huu-xu/) · [Phi tưởng phi phi tưởng xứ](/tra-cuu/phi-tuong-phi-phi-tuong-xu/) · [Tưởng (saññā)](/tra-cuu/sanna/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [A-la-hán](/tra-cuu/a-la-han/) · [Niết-bàn](/tra-cuu/niet-ban/)
-- **Nhân vật:** [Ānanda](/tra-cuu/ananda/) · [Đức Phật](/tra-cuu/duc-phat/)
+- **Nhân vật:** [Tôn giả Ānanda](/tra-cuu/ananda/) · [Đức Phật](/tra-cuu/duc-phat/)
 - **Địa danh:** [Sāvatthī](/tra-cuu/savatthi/)
 
 <!-- coverage: §1-3=Bối cảnh (Mở đầu), §4=Ẩn dụ lâu đài + Khuôn chung (chặng 1 Lâm tưởng, trích khung 1 lần), §5=chặng 2 Địa tưởng (ẩn dụ da bò), §6=chặng 3 Không vô biên xứ, §7=chặng 4 Thức vô biên xứ, §8=chặng 5 Vô sở hữu xứ, §9=chặng 6 Phi tưởng phi phi tưởng xứ, §10=chặng 7 Vô tướng tâm định, §11-12=chặng 8 Vô tướng tâm định soi chiếu + giải thoát (cứu cánh vô thượng), §13=Kết kinh -->

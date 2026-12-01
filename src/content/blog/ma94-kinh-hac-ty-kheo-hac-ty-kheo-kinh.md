@@ -14,7 +14,7 @@ faq:
   - { q: "Bảy điều xấu trong kinh là gì?", a: "Ưa tranh cãi; ác dục; phạm giới; sân triền, phú kết, bỏn sẻn, ganh tị, dua siểm, dối trá, vô tàm vô quý; không tiếp đãi bạn đồng phạm hạnh; không quán các pháp; không tĩnh tọa. Mỗi điều kèm việc không khen mặt ngược lại." }
   - { q: "Ví dụ con ngựa nói lên điều gì?", a: "Ngựa dữ dù mong được nhốt chỗ yên, cho ăn ngon, được ngắm nghía, người ta vẫn không làm, vì nó thô tệ. Ngựa lành không mong mà vẫn được. Người tu có nhiều điều ác thì mong cung kính cũng không được; có nhiều điều lành thì không mong mà vẫn được." }
   - { q: "MA94 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, MA94 tương đương AN10.87 (Tăng Chi Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
-source: "CBETA T26 (Trung A-hàm), quyển 23, kinh số 94 + bản Việt Tuệ Sỹ trên SuttaCentral"
+source: "CBETA T26 (Trung A-hàm), quyển 23, kinh số 94 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Trường Thọ Vương (MA72-86): bắt đầu từ [MA
 
 Phật ở nước Xá-vệ, Đông viên, giảng đường Lộc Mẫu. CBETA ghi cuối kinh: 1.527 chữ.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
 ## Hắc Tỳ-kheo đi đến
 
@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị thời, hắc Tỳ-kheo lộc mẫu tử thường hí đấu tránh, vãng nghệ Phật sở. Thế Tôn dao kiến (hiện) hắc Tỳ-kheo lai, nhân hắc Tỳ-kheo cố, cáo chư Tỳ-kheo: “Hoặc hữu nhất nhân thường hỷ đấu tránh, bất xưng (xứng) chỉ tránh. Nhược hữu nhất nhân thường hỷ đấu tránh, bất xưng chỉ tránh giả, thử pháp bất khả lạc (nhạc, nhạo), bất khả ái hỷ, bất năng lệnh (linh) ái niệm, bất năng lệnh kính trọng (trùng), bất năng lệnh tu tập, bất năng lệnh nhiếp trì, bất năng lệnh đắc Sa-môn, bất năng lệnh đắc nhất ý, bất năng lệnh đắc Niết-bàn.</p>
 <p class="viet">Hắc Tỳ-kheo, con bà Lộc Mẫu, thường ưa tranh cãi, đi đến chỗ Phật. Thế Tôn thấy Hắc Tỳ-kheo từ xa đi lại, nhân vì có Hắc Tỳ-kheo nên Ngài nói với các Tỳ-kheo:</p>
 <p class="viet">“Hoặc có người thường ưa tranh cãi, không khen việc đình chỉ tranh cãi. Nếu có người thường ưa tranh cãi, không khen việc đình chỉ tranh cãi, thì đó là pháp không khiến có ái lạc, không khiến có ái hỷ, không thể khiến cho có ái niệm, không khiến cho có kính trọng, không khiến tu tập, không khiến nhiếp trì, không khiến xứng đáng là Sa-môn, không thể khiến được nhất ý, không khiến chứng đắc Niết-bàn.</p>
-<span class="kinh-cite">MA 94 - T26 0576a19–a25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma94/vi/tue_sy" target="_blank" rel="noopener">ma94/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
+<span class="kinh-cite">MA 94 - T26 0576a19–a25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma94/vi/tue_sy" target="_blank" rel="noopener">ma94/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
 </div></div>
 
 ## Bảy điều
@@ -64,7 +64,7 @@ Mỗi điều đều dẫn đến cùng một kết quả: không được quý 
 <p class="han">猶如惡馬繫在櫪養，雖作是念：『令人繫我著安隱處，與我好飲食、好看視我。』然人不繫著安隱處，不與好飲食、不好看視。所以者何？彼馬有惡法，謂極麁弊、不溫良故，令人不繫著安隱處，不與好飲食、不好看視。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như ác (ố, ô) mã hệ tại lịch dưỡng (dượng, dường), tuy tác thị niệm: ‘Lệnh (linh) nhân hệ ngã trước (trứ) an ổn xứ (xử), dữ ngã hảo (hiếu) ẩm thực (tự), hảo khán thị ngã. ’nhiên nhân bất hệ trước an ổn xứ, bất dữ hảo ẩm thực, bất hảo khán thị. Sở dĩ giả hà? Bỉ mã hữu ác pháp, vị cực thô tệ, bất ôn lương cố, lệnh nhân bất hệ trước an ổn xứ, bất dữ hảo ẩm thực, bất hảo khán thị.</p>
 <p class="viet">“Cũng như con ngựa dữ bị nhốt vào trong chuồng, tuy nó nghĩ rằng: ‘Mong người ta nhốt tôi ở chỗ an ổn, cho đồ ăn thức uống tươi tốt và thích ngắm nghía tôi’, nhưng người ta không nhốt nó ở chỗ an ổn, không cho nó đồ ăn thức uống tốt tươi và không thích ngắm nghía nó. Vì sao? Vì con ngựa ấy có sự dữ, nghĩa là vì nó hết sức thô tệ, không hiền lành, nên khiến cho người ta không nhốt nó ở chỗ an ổn, không cho đồ ăn thức uống tốt tươi và không thích ngắm nghía nó.</p>
-<span class="kinh-cite">MA 94 - T26 0576c04–c09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma94/vi/tue_sy" target="_blank" rel="noopener">ma94/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
+<span class="kinh-cite">MA 94 - T26 0576c04–c09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma94/vi/tue_sy" target="_blank" rel="noopener">ma94/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
 </div></div>
 
 ## Ví dụ ngựa lành
@@ -73,7 +73,7 @@ Mỗi điều đều dẫn đến cùng một kết quả: không được quý 
 <p class="han">猶如良馬繫在櫪養，雖不作是念：『令人繫我著安隱處，與我好飲食、好看視我。』然人繫彼著安隱處，與好飲食、好看視之。所以者何？彼馬有善法，謂軟調好、極溫良故，令人繫著於安隱處，與好飲食、好看視之。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như lương mã hệ tại lịch dưỡng (dượng, dường), tuy bất tác thị niệm: ‘Lệnh (linh) nhân hệ ngã trước (trứ) an ổn xứ (xử), dữ ngã hảo (hiếu) ẩm thực (tự), hảo khán thị ngã. ’nhiên nhân hệ bỉ trước an ổn xứ, dữ hảo ẩm thực, hảo khán thị chi. Sở dĩ giả hà? Bỉ mã hữu thiện pháp, vị nhuyễn điều (điệu) hảo, cực ôn lương cố, lệnh nhân hệ trước ư an ổn xứ, dữ hảo ẩm thực, hảo khán thị chi.</p>
 <p class="viet">“Giống như con ngựa hiền nhốt trong chuồng, tuy nó không nghĩ rằng: ‘Mong người ta nhốt tôi ở chỗ an ổn, cho đồ ăn thức ống tốt tươi và thích ngắm nghía tôi’, nhưng người ta vẫn nhốt nó ở chỗ an ổn, cho đồ ăn thức uống tốt tươi và vẫn thích ngắm nghía nó. Vì sao? Bởi vì đó là con ngựa lành, nghĩa là nó rất thuần thục, rất hiền lành, nên người ta nhốt nó ở chỗ an ổn, cho đồ ăn thức uống tốt tươi và thích ngắm nghía nó.</p>
-<span class="kinh-cite">MA 94 - T26 0577a21–a25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma94/vi/tue_sy" target="_blank" rel="noopener">ma94/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
+<span class="kinh-cite">MA 94 - T26 0577a21–a25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma94/vi/tue_sy" target="_blank" rel="noopener">ma94/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
 </div></div>
 
 ## Giải thích
@@ -93,7 +93,7 @@ Mỗi điều đều dẫn đến cùng một kết quả: không được quý 
 ## Tra cứu trong bài
 
 - **Khái niệm:** [Niết-bàn](/tra-cuu/niet-ban/) · [Sa-môn](/tra-cuu/sa-mon/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=Hắc Tỳ-kheo, điều 1 (trích), ¶2-7=các điều xấu (bảng tóm), ¶8=ngựa dữ (trích), ¶9-15=các điều lành (tóm), ¶16=ngựa lành (trích) -->
@@ -103,6 +103,6 @@ Mỗi điều đều dẫn đến cùng một kết quả: không được quý 
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 23, kinh số 94: [CBETA T0026_023](https://cbetaonline.dila.edu.tw/zh/T0026_023)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma94/vi/tue_sy](https://suttacentral.net/ma94/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma94/vi/tue_sy](https://suttacentral.net/ma94/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma94](https://suttacentral.net/ma94)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

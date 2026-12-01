@@ -1,6 +1,6 @@
 ---
 title: "Hào quang Đức Phật (Pháp Cú 387)"
-description: "Pháp Cú 387: ngày Tự tứ, A-nan thấy mặt trời, trăng, vua và vị trưởng lão nhập định đều sáng, nhưng hào quang Đức Phật chói cả ngày đêm vượt tất cả."
+description: "Pháp Cú 387: ngày Tự tứ, Tôn giả A-nan thấy mặt trời, trăng, vua và vị trưởng lão nhập định đều sáng, nhưng hào quang Đức Phật chói cả ngày đêm vượt tất cả."
 pubDate: 2026-11-18T18:10:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

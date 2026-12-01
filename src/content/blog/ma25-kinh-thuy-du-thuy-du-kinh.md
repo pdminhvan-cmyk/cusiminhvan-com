@@ -1,7 +1,7 @@
 ---
 title: "MA25 - Kinh Thủy Dụ (Trung A-hàm 25, tương đương AN5.162)"
 seoTitle: "MA25 - Kinh Thủy Dụ: năm cách trừ hờn giận"
-description: "Xá-lợi-phất dạy năm cách trừ hờn giận với người thân, khẩu, ý chưa sạch: như nhặt vải, uống nước dấu chân trâu, cứu người bệnh. Kinh Thủy Dụ, MA25."
+description: "Tôn giả Xá-lợi-phất dạy năm cách trừ hờn giận với người thân, khẩu, ý chưa sạch: như nhặt vải, uống nước dấu chân trâu, cứu người bệnh. Kinh Thủy Dụ, MA25."
 pubDate: 2026-11-30T22:00:00-06:00
 category: "kinh-dien"
 subcategory: "trung-a-ham"
@@ -14,7 +14,7 @@ faq:
   - { q: "Vì sao kinh có tên là Thủy Dụ?", a: "Ba trong năm ví dụ là về nước: hồ sâu phủ rêu cỏ, nước ít trong dấu chân trâu ở ngã tư, và hồ nước trong mát ngoài thôn. Chữ Hán là 水喻經, nghĩa là kinh ví dụ về nước." }
   - { q: "MA25 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA25 tương đương đầy đủ với AN5.162 (Tăng Chi, chương Năm pháp). Không có kinh Trung Bộ tương đương." }
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma25/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 5. Bài chỉ trích từng đoạn, có ghi trang." }
-source: "CBETA T26 (Trung A-hàm), quyển 5, kinh số 25 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN5.162 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 5, kinh số 25 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN5.162 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Nghiệp tương ứng (MA11-20): bắt đầu từ [MA1
 
 Đức Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Người giảng là Tôn giả Xá-lợi-phất. Cuối kinh ghi <span class="han">水喻經第五竟</span> <span class="hanviet-inline">(thủy dụ kinh đệ ngũ cánh)</span>, một nghìn một trăm lẻ một chữ, cũng là kinh khép lại quyển 5.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Năm hạng người
 
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">“Lại nữa, này Chư Hiền, hoặc một người thân hành không thanh tịnh, khẩu hành không thanh tịnh, nhưng tâm có chút thanh tịnh. Nếu người có trí thấy, giả sử sanh hờn giận, phải nên trừ bỏ.</p>
 <p class="viet">“Lại nữa, này Chư Hiền, hoặc một người thân hành không thanh tịnh, khẩu và ý hành không thanh tịnh. Nếu người có trí thấy, giả sử sanh hờn giận, phải nên trừ bỏ.</p>
 <p class="viet">“Lại nữa, này Chư Hiền, hoặc một người thân hành thanh tịnh, khẩu và ý hành thanh tịnh. Nếu người có trí thấy, giả sử sanh hờn giận, phải nên trừ bỏ.</p>
-<span class="kinh-cite">MA 25 - T26 0454a06–a17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma25/vi/tue_sy" target="_blank" rel="noopener">ma25/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
+<span class="kinh-cite">MA 25 - T26 0454a06–a17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma25/vi/tue_sy" target="_blank" rel="noopener">ma25/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
 </div></div>
 
 Năm hạng là: thân không sạch mà khẩu sạch; khẩu không sạch mà thân sạch; thân, khẩu không sạch mà tâm còn chút sạch; cả ba đều không sạch; cả ba đều sạch. Với mỗi hạng, câu điệp lại vẫn là: nếu người có trí thấy mà sinh hờn giận thì phải trừ đi.
@@ -61,7 +61,7 @@ Năm hạng là: thân không sạch mà khẩu sạch; khẩu không sạch mà
 <p class="han">「諸賢！或有一人身不淨行，口淨行，若慧者見，設生恚惱，當云何除？諸賢！猶如阿練若比丘持糞掃衣，見糞聚中所棄弊衣，或大便污，或小便、涕、唾及餘不淨之所染污，見已，左手執之，右手舒張，若非大便、小便、涕、唾及餘不淨之所污處，又不穿者，便裂取之。如是，諸賢！或有一人身不淨行，口淨行，莫念彼身不淨行也，但當念彼口之淨行，若慧者見，設生恚惱，應如是除。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư hiền! Hoặc hữu nhất nhân thân bất tịnh hành (hạnh, hàng, hạng), khẩu tịnh hành, nhược tuệ giả kiến (hiện), thiết sinh khuể não, đương (đáng) vân hà trừ? Chư hiền! Do như a luyện nhược Tỳ-kheo trì phẩn tảo y, kiến phẩn tụ trung (trúng) sở khí tệ y, hoặc đại tiện ô, hoặc tiểu tiện, thế, thóa cập dư bất tịnh chi sở nhiễm ô, kiến dĩ, tả thủ chấp chi, hữu thủ thư trương, nhược phi đại tiện, tiểu tiện, thế, thóa cập dư bất tịnh chi sở ô xứ (xử), hựu bất xuyên giả, tiện liệt thủ chi. Như thị, chư hiền! Hoặc hữu nhất nhân thân bất tịnh hành, khẩu tịnh hành, mạc niệm bỉ thân bất tịnh hành dã, đãn đương niệm bỉ khẩu chi tịnh hành, nhược tuệ giả kiến, thiết sinh khuể não, ưng (ứng) như thị trừ.</p>
 <p class="viet">“Này Chư Hiền, hoặc có một người thân hành không thanh tịnh, nhưng khẩu hành thanh tịnh. Nếu người có trí thấy, giả sử sanh hờn giận, phải nên trừ bỏ như thế nào? Này Chư Hiền, cũng như Tỳ-kheo A-lan-nhã thọ trì y áo phấn tảo, thấy vải xấu vất trong đống rác, bẩn dáy hoặc vì bị đại tiện; hoặc tiểu tiện, nước mũi, nước miếng và các đồ bất tịnh khác thấm bẩn. Thấy rồi, tay trái cầm lên; tay phải căng rộng ra; nếu chẳng phải bị đại tiện, tiểu tiện, nước mũi, nước miếng và các đồ bất tịnh khác thấm bẩn, lại không có rách lủng, liền xếp cất lấy. Cũng vậy, này Chư Hiền, đối với một người thân hành không thanh tịnh, nhưng khẩu hành thanh tịnh, chớ nghĩ thân hành không thanh tịnh, mà chỉ nghĩ đến khẩu hành thanh tịnh của người ấy. Nếu người có trí thấy, giả sử sanh hờn giận, phải nên trừ bỏ như vậy.</p>
-<span class="kinh-cite">MA 25 - T26 0454a17–a26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma25/vi/tue_sy" target="_blank" rel="noopener">ma25/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
+<span class="kinh-cite">MA 25 - T26 0454a17–a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma25/vi/tue_sy" target="_blank" rel="noopener">ma25/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
 </div></div>
 
 Hạng thứ hai được ví với hồ sâu phủ rêu cỏ: người nóng bức cứ lấy hai tay vạch rêu ra mà tắm, không vì rêu mà bỏ nước.
@@ -72,7 +72,7 @@ Hạng thứ hai được ví với hồ sâu phủ rêu cỏ: người nóng b�
 <p class="han">猶四衢道，有牛跡水。若有人來，熱極煩悶，飢渴頓乏，風熱所逼，彼作是念：『此四衢道牛跡少水，我若以手、以葉取者，則擾渾濁，不得除我熱極煩悶、飢渴頓乏。我寧可跪，手膝拍地，以口飲水。』彼即長跪，手膝拍地，以口飲水，彼即得除熱極煩悶、飢渴頓乏。如是，諸賢！或有一人身不淨行，口不淨行，心少有淨，莫得念彼身不淨行，口不淨行，但當念彼心少有淨。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do tứ cù đạo, hữu ngưu tích thủy. Nhược hữu nhân lai, nhiệt cực phiền muộn, cơ khát đốn phạp, phong nhiệt sở bức, bỉ tác thị niệm: ‘Thử tứ cù đạo ngưu tích thiểu (thiếu) thủy, ngã nhược dĩ thủ, dĩ diệp thủ giả, tắc nhiễu hồn trọc, bất đắc trừ ngã nhiệt cực phiền muộn, cơ khát đốn phạp. Ngã ninh khả quỵ, thủ tất bác (phách) địa, dĩ khẩu ẩm thủy. ’bỉ tức trường (trưởng, trướng) quỵ, thủ tất bác địa, dĩ khẩu ẩm thủy, bỉ tức đắc trừ nhiệt cực phiền muộn, cơ khát đốn phạp. Như thị, chư hiền! Hoặc hữu nhất nhân thân bất tịnh hành (hạnh, hàng, hạng), khẩu bất tịnh hành, tâm thiểu hữu tịnh, mạc đắc niệm bỉ thân bất tịnh hành, khẩu bất tịnh hành, đãn đương (đáng) niệm bỉ tâm thiểu hữu tịnh.</p>
 <p class="viet">Này Chư Hiền, như trên con đường ngã tư có nước trong dấu chân trâu. Có một người đi đến, trong lúc đang quá nóng bức, phiền muộn, đói khát, mệt mỏi, gió nóng bức bách. Người ấy nghĩ thế này: ‘Mặc dù nước trong lổ chân trâu ở ngã tư đường này ít, nếu ta dùng tay hoặc lá cây múc lấy, thì sẽ quậy thành đục ngầu, không thể trừ bỏ sự nóng bức vô cùng, phiền muộn, đói khát, mệt mỏi, cho ta. Ta hãy nên quỳ xuống, tay và đầu gối áp sát mặt đất, dùng miệng uống nước’. Người ấy liền quỳ dài xuống, tay và đầu gối áp sát mặt đất, dùng miệng uống nước. Người ấy liền trừ được sự nóng bức vô cùng, phiền muộn, đói khát, mệt mỏi. Cũng vậy, này Chư Hiền, đối với người thân hành không thanh tịnh, khẩu hành không thanh tịnh, nhưng tâm có chút thanh tịnh, chớ nên nghĩ đến thân hành không thanh tịnh, khẩu hành không thanh tịnh, mà chỉ nên nghĩ đến tâm có chút thanh tịnh của người ấy.</p>
-<span class="kinh-cite">MA 25 - T26 0454b07–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma25/vi/tue_sy" target="_blank" rel="noopener">ma25/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
+<span class="kinh-cite">MA 25 - T26 0454b07–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma25/vi/tue_sy" target="_blank" rel="noopener">ma25/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
 </div></div>
 
 ## Người bệnh giữa đường
@@ -83,7 +83,7 @@ Với người mà thân, khẩu, ý đều không sạch, kinh không bảo tì
 <p class="han">猶如有人遠涉長路，中道得病，極困委頓，獨無伴侶，後村轉遠，而前村未至。若有人來住一面，見此行人遠涉長路，中道得病，極困委頓，獨無伴侶，後村轉遠，而前村未至，彼若得侍人，從逈野中，將至村邑，與妙湯藥，餔養美食，好瞻視者，如是此人病必得差，謂彼人於此病人，極有哀愍慈念之心。如是，諸賢！或有一人身不淨行，口、意不淨行，若慧者見，便作是念：『此賢身不淨行，口、意不淨行，莫令此賢因身不淨行，口、意不淨行，身壞命終，趣至惡處，生地獄中。若此賢得善知識者，捨身不淨行，修身淨行，捨口、意不淨行，修口、意淨行。如是，此賢因身淨行，口、意淨行，身壞命終，必至善處，乃生天上。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như hữu nhân viễn thiệp trường (trưởng, trướng) lộ, trung (trúng) đạo đắc bệnh, cực khốn ủy đốn, độc vô bạn lữ, hậu thôn chuyển viễn, nhi tiền thôn vị chí. Nhược hữu nhân lai trụ nhất diện, kiến (hiện) thử hành (hạnh, hàng, hạng) nhân viễn thiệp trường lộ, trung đạo đắc bệnh, cực khốn ủy đốn, độc vô bạn lữ, hậu thôn chuyển viễn, nhi tiền thôn vị chí, bỉ nhược đắc thị nhân, tùng (thung, tung, tòng, túng, tụng) huýnh (quýnh) dã trung, tương (thương, tướng) chí thôn ấp, dữ diệu thang dược, bô (bộ) dưỡng (dượng, dường) mỹ thực (tự), hảo (hiếu) chiêm thị giả, như thị thử nhân bệnh tất đắc sai, vị bỉ nhân ư thử bệnh nhân, cực hữu ai mẫn từ niệm chi tâm. Như thị, chư hiền! Hoặc hữu nhất nhân thân bất tịnh hành, khẩu, ý bất tịnh hành, nhược tuệ giả kiến, tiện tác thị niệm: ‘Thử hiền thân bất tịnh hành, khẩu, ý bất tịnh hành, mạc lệnh (linh) thử hiền nhân thân bất tịnh hành, khẩu, ý bất tịnh hành, thân hoại mạng chung, thú chí ác (ố, ô) xứ (xử), sinh địa ngục trung. Nhược thử hiền đắc thiện tri thức (chí) giả, xả thân bất tịnh hành, tu thân tịnh hành, xả khẩu, ý bất tịnh hành, tu khẩu, ý tịnh hành. Như thị, thử hiền nhân thân tịnh hành, khẩu, ý tịnh hành, thân hoại mạng chung, tất chí thiện xứ, nãi sinh thiên thượng. ’</p>
 <p class="viet">Này Chư Hiền, cũng như có người đi xa trên con đường dài; nửa đường mắc bệnh rất là khốn đốn, héo hắt, cô độc, không bạn bè; thôn xóm phía sau càng lúc càng xa mà thôn xóm phía trước lại chưa đến. Nếu có người đi đến, đứng bên cạnh, thấy người bộ hành này đi xa trên con đường dài, nửa đường mắc bệnh rất là khốn đốn, héo hắt, cô độc, không bạn bè, thôn xóm phía sau càng lúc càng xa mà thôn xóm phía trước thì chưa đến. Người kia nếu được người chăm sóc, từ giữa cánh đồng xa xôi dắt đến thôn ấp, cho uống thang thuốc hay, bồi dưỡng bằng đồ ngon mỹ diệu, được chăm sóc kỹ lưỡng; như vậy người ấy chắc chắn được lành bớt. Đó là người kia có lòng thương xót, có từ niệm đối với người bệnh này. Cũng vậy, này Chư Hiền, hoặc một người thân hành không thanh tịnh, khẩu và ý hành không thanh tịnh. Nếu người có trí thấy, nên nghĩ thế này: ‘Vị này thân hành không thanh tịnh, khẩu và ý hành không thanh tịnh, đừng để cho vị này do bởi thân hành không thanh tịnh, khẩu và ý hành không thanh tịnh, mà khi thân hoại mạng chung thẳng đến ác xứ, sanh vào địa ngục. Nếu vị này gặp thiện tri thức, sẽ bỏ thân hành không thanh tịnh để tu thân hành thanh tịnh; trừ bỏ khẩu và ý hành không thanh tịnh để tu khẩu và ý hành thanh tịnh. Do vậy, vị này sẽ do thân hành thanh tịnh, khẩu và ý hành thanh tịnh mà khi thân hoại mạng chung chắc chắn sanh đến thiện xứ, cho đến sanh thiên giới’.</p>
-<span class="kinh-cite">MA 25 - T26 0454b18–c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma25/vi/tue_sy" target="_blank" rel="noopener">ma25/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
+<span class="kinh-cite">MA 25 - T26 0454b18–c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma25/vi/tue_sy" target="_blank" rel="noopener">ma25/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
 </div></div>
 
 Hạng thứ năm, cả ba đều sạch, được ví với hồ nước trong ngọt, cỏ biếc ngập bờ: cứ thường nghĩ đến chỗ trong sạch của người ấy.
@@ -97,7 +97,7 @@ Hạng thứ năm, cả ba đều sạch, được ví với hồ nước trong 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả xá lê tử sở thuyết (duyệt, thuế) như thị. Chư Tỳ-kheo văn dĩ, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>
 <p class="viet">“Này Chư Hiền, năm pháp trừ não mà tôi vừa nói, chính do vậy mà được nói”.</p>
 <p class="viet">Tôn giả Xá-lợi-phất thuyết như vậy. Các Tỳ-kheo sau khi nghe Tôn giả thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 25 - T26 0454c13–c15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma25/vi/tue_sy" target="_blank" rel="noopener">ma25/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
+<span class="kinh-cite">MA 25 - T26 0454c13–c15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma25/vi/tue_sy" target="_blank" rel="noopener">ma25/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
 </div></div>
 
 ## Giải thích
@@ -125,9 +125,9 @@ Hai bản giống nhau về năm hạng người và năm ví dụ, chỉ khác 
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Xá-lợi-phất](/tra-cuu/sariputta/)
+- **Nhân vật:** [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/)
 - **Thuật ngữ:** [Sân](/tra-cuu/san/) · [Ba nghiệp](/tra-cuu/tam-nghiep/) · [Từ bi](/tra-cuu/tu-bi/) · [Bốn tâm vô lượng](/tra-cuu/tu-vo-luong-tam/) · [Tỳ-kheo](/tra-cuu/ty-kheo/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-3=bối cảnh (tóm), ¶4=năm hạng (trích), ¶5=vải (trích), ¶6=hồ rêu (tóm), ¶7=dấu chân trâu (trích), ¶8=người bệnh (trích), ¶9=hồ trong (tóm), ¶10=kết (trích) -->
@@ -137,7 +137,7 @@ Hai bản giống nhau về năm hạng người và năm ví dụ, chỉ khác 
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 5, kinh số 25: [CBETA T0026_005](https://cbetaonline.dila.edu.tw/zh/T0026_005)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma25/vi/tue_sy](https://suttacentral.net/ma25/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma25/vi/tue_sy](https://suttacentral.net/ma25/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma25](https://suttacentral.net/ma25)
 - Pāḷi tương đương: AN5.162, [suttacentral.net/an5.162](https://suttacentral.net/an5.162)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

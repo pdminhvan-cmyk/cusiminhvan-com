@@ -14,7 +14,7 @@ faq:
   - { q: "Tám pháp của trưởng giả Úc-già là gì?", a: "Thấy Phật liền tỉnh rượu; thấy bốn Thánh đế ngay tại chỗ; giữ năm giới không phạm; gả người vợ cả cho người khác mà không hối tiếc; kính trọng mọi Tỳ-kheo; bố thí không phân biệt; tự có tịnh tín, không nhờ lời chư thiên; và đã đoạn năm hạ phần kết." }
   - { q: "MA38 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA38 tương đương đầy đủ với AN8.21 (Pathamaugga, Ugga ở Vesālī). Không có kinh Trung Bộ tương đương." }
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma38/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 9. Bài chỉ trích từng đoạn, có ghi trang." }
-source: "CBETA T26 (Trung A-hàm), quyển 9, kinh số 38 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.21 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 9, kinh số 38 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.21 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Xá-lê-tử tương ứng (MA21-31): bắt đầu từ 
 
 Đức Phật ở Tì-xá-li, trong Đại Lâm. Trưởng giả Úc-già đi giữa các kỹ nữ, vui chơi <span class="han">娛樂如王</span> <span class="hanviet-inline">(ngu lạc (nhạc, nhạo) như vương (vượng))</span> (như vua).
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Thấy Phật, tỉnh rượu
 
@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="han">於是郁伽長者飲酒大醉，捨諸婦女，至大林中，郁伽長者飲酒大醉，遙見世尊在林樹間，端正姝好，猶星中月，光耀暐曄，晃若金山，相好具足，威神巍巍，諸根寂定，無有蔽礙，成就調御，息心靜默。彼見佛已，即時醉醒</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị uất (Úc, úc) già trưởng (trường, trướng) giả ẩm tửu đại túy, xả chư phụ nữ, chí đại lâm trung (trúng), uất già trưởng giả ẩm tửu đại túy, dao kiến (hiện) Thế Tôn tại lâm thụ gian, đoan chính xu hảo (hiếu), do tinh trung nguyệt, quang diệu vĩ diệp, hoảng nhược kim sơn, tướng (tương) hảo cụ túc, uy thần nguy nguy, chư căn tịch định, vô hữu tế ngại, thành tựu điều (điệu) ngự, tức tâm tĩnh mặc. Bỉ kiến Phật dĩ, tức thời túy tinh (tỉnh)</p>
 <p class="viet">Rồi thì, Trưởng giả Úc-già, uống rượu say túy lúy, bỏ các phụ nữ kia ở lại đó, đi vào trong Đại lâm. Đang lúc Trưởng giả Úc-già say rượu lúy túy, từ đàng xa trông thấy Đức Thế Tôn ở giữa rừng cây, đoan chánh đẹp đẽ như vầng trăng giữa đám sao, ánh sáng chói lọi rực rỡ, ánh sáng như tòa núi vàng, đầy đủ tướng tốt, oai thần nguy nga, các căn tịch tĩnh, không bị ngăn che, thành tựu sự điều ngự, tâm vắng lặng tịch mặc. Trưởng giả thấy Đức Phật rồi, lập tức tỉnh rượu.</p>
-<span class="kinh-cite">MA 38 - T26 0479c16–c21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma38/vi/tue_sy" target="_blank" rel="noopener">ma38/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
+<span class="kinh-cite">MA 38 - T26 0479c16–c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma38/vi/tue_sy" target="_blank" rel="noopener">ma38/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
 </div></div>
 
 Đức Phật nói pháp theo thứ tự: bố thí, giữ giới, sinh thiên, dục là tai họa, rồi Khổ, Tập, Diệt, Đạo. Như vải trắng dễ nhuộm, Úc-già thấy bốn Thánh đế ngay tại chỗ, xin làm Ưu-bà-tắc, trọn đời lấy phạm hạnh làm đầu.
@@ -53,7 +53,7 @@ Về nhà, ông cho các bà vợ chọn: ở lại làm phước, về nhà mì
 <p class="han">郁伽長者已與大夫人，當與、與時都無悔心。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Uất (Úc, úc) già trưởng (trường, trướng) giả dĩ dữ đại phu nhân, đương (đáng) dữ, dữ thời đô vô hối tâm.</p>
 <p class="viet">Trưởng giả Úc-già khi đã cho người vợ cả này và ngay trong khi đó, hoàn toàn không có lòng hối tiếc.</p>
-<span class="kinh-cite">MA 38 - T26 0480a26–a27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma38/vi/tue_sy" target="_blank" rel="noopener">ma38/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
+<span class="kinh-cite">MA 38 - T26 0480a26–a27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma38/vi/tue_sy" target="_blank" rel="noopener">ma38/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
 </div></div>
 
 ## Ông kể lại tám pháp
@@ -64,14 +64,14 @@ Một Tỳ-kheo đến nhà, kể rằng Đức Phật khen ông giữa đại c
 <p class="han">我施比丘眾時，未曾憶有分別意。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã thí (thi, dị, thỉ) Tỳ-kheo chúng thời, vị tằng ức hữu phân (phận) biệt ý.</p>
 <p class="viet">Bạch Tôn giả, khi con cúng thí cho đại chúng Tỳ-kheo, con nhớ chưa từng có ý phân biệt.</p>
-<span class="kinh-cite">MA 38 - T26 0481a16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma38/vi/tue_sy" target="_blank" rel="noopener">ma38/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
+<span class="kinh-cite">MA 38 - T26 0481a16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma38/vi/tue_sy" target="_blank" rel="noopener">ma38/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Năm hạ phần kết - MA 38</div><div class="kinh-body">
 <p class="han">謂佛所說五下分結，貪欲、瞋恚、身見、戒取、疑，我見此五，無一不盡令縛我還此世間，入於胎中。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vị Phật sở thuyết (duyệt, thuế) ngũ hạ phần (phân, phận) kết, tham dục, sân khuể, thân kiến (hiện), giới thủ, nghi, ngã kiến thử ngũ, vô nhất bất tận lệnh (linh) phược ngã hoàn thử thế gian, nhập ư thai trung (trúng).</p>
 <p class="viet">Đức Phật có nói về năm hạ phần kết, tức tham dục, sân nhuế, thân kiến, giới thủ, và nghi. Con thấy năm kết sử ấy, hoàn toàn không có một kiết sử nào còn trói buộc con thác sanh vào bào thai, trở lại thế gian này.</p>
-<span class="kinh-cite">MA 38 - T26 0481a26–a28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma38/vi/tue_sy" target="_blank" rel="noopener">ma38/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
+<span class="kinh-cite">MA 38 - T26 0481a26–a28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma38/vi/tue_sy" target="_blank" rel="noopener">ma38/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_009" target="_blank" rel="noopener">CBETA T0026_009</a></span>
 </div></div>
 
 ## Giải thích
@@ -98,7 +98,7 @@ Một Tỳ-kheo đến nhà, kể rằng Đức Phật khen ông giữa đại c
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Thuật ngữ:** [Tứ diệu đế](/tra-cuu/tu-dieu-de/) · [Tam quy y](/tra-cuu/tam-quy-y/) · [Ngũ giới](/tra-cuu/ngu-gioi/) · [Bố thí](/tra-cuu/bo-thi/) · [Kiết sử](/tra-cuu/kiet-su/) · [Cư sĩ](/tra-cuu/cu-si/) · [Tỳ-kheo](/tra-cuu/ty-kheo/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-2=bối cảnh (tóm), ¶3=say rượu thấy Phật (trích), ¶4-8=nghe pháp, quy y (tóm), ¶9-16=gả vợ (tóm), ¶17=không hối tiếc (trích), ¶18-24=Tỳ-kheo đến hỏi (tóm), ¶25-40=năm điều đầu kể lại (tóm), ¶41=bố thí không phân biệt (trích), ¶43=tự tín (tóm), ¶45=năm hạ phần kết (trích), ¶47-52=cúng dường, Phật xác nhận (tóm) -->
@@ -108,7 +108,7 @@ Một Tỳ-kheo đến nhà, kể rằng Đức Phật khen ông giữa đại c
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 9, kinh số 38: [CBETA T0026_009](https://cbetaonline.dila.edu.tw/zh/T0026_009)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma38/vi/tue_sy](https://suttacentral.net/ma38/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma38/vi/tue_sy](https://suttacentral.net/ma38/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma38](https://suttacentral.net/ma38)
 - Pāḷi tương đương: AN8.21, [suttacentral.net/an8.21](https://suttacentral.net/an8.21)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

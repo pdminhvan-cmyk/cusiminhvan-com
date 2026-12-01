@@ -12,7 +12,7 @@ faq:
   - { q: "Bát bất trong Trung luận là gì?", a: "Là tám phủ định ở kệ mở đầu: không sinh, không diệt, không thường, không đoạn, không một, không khác, không đến, không đi. Long Thọ dùng chúng để nói về nhân duyên đúng nghĩa, cái dập tắt các hý luận." }
   - { q: "Vì sao Long Thọ nói các pháp không sinh?", a: "Kệ 1 xét bốn cách sinh có thể nghĩ tới: tự sinh, sinh từ cái khác, sinh từ cả hai, sinh không do nhân. Cả bốn đều không đứng được nếu sự vật có tự tánh, nên luận kết luận là vô sinh." }
   - { q: "Phẩm Quán nhân duyên có phủ nhận duyên khởi không?", a: "Không. Phẩm này phủ nhận cách hiểu duyên như những thực thể có tự tánh sinh ra quả. Chính vì các pháp nương duyên nên không có tự tánh; đó là nền tảng cho câu kệ nổi tiếng ở phẩm 24." }
-source: "CBETA, T30, no. 1564 (Long Thọ tạo, Thanh Mục thích, Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh (langmai.org) · Phạn văn GRETIL"
+source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh (langmai.org) · Phạn văn GRETIL"
 draft: false
 ---
 
@@ -20,7 +20,7 @@ draft: false
 
 ## Bối cảnh
 
-*Trung luận* (Mūlamadhyamakakārikā) do Bồ-tát Long Thọ (Nāgārjuna, khoảng thế kỷ II) soạn, là nền tảng của Trung Quán tông. Bản Hán trong Đại Chánh tạng là T1564, bốn quyển, 27 phẩm, gồm kệ của Long Thọ và văn xuôi giải thích của Thanh Mục (Piṅgala), do ngài [Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/) dịch năm 409. Bản Phạn phần kệ còn, trích ở đây theo GRETIL.
+*Trung luận* (Mūlamadhyamakakārikā) do Bồ-tát Long Thọ (Nāgārjuna, khoảng thế kỷ II) soạn, là nền tảng của Trung Quán tông. Bản Hán trong Đại Chánh tạng là T1564, bốn quyển, 27 phẩm, gồm kệ của Bồ-tát Long Thọ và văn xuôi giải thích của Thanh Mục (Piṅgala), do ngài [Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/) dịch năm 409. Bản Phạn phần kệ còn, trích ở đây theo GRETIL.
 
 Bài này là phần 1/4 của đợt đầu loạt Trung luận trên trang, chọn bốn phẩm then chốt: 1, 15, 24 và 26. Bản Việt các kệ là của **Thiền sư Nhất Hạnh** trong bộ giảng *Đập vỡ vỏ hồ đào* (langmai.org); chữ Hán theo CBETA, âm Hán Việt do trang biên soạn. Số trang ghi theo Đại Chánh tạng, ví dụ T30n1564, q.1, p.1b14 là quyển 1, trang 1, cột b, dòng 14.
 
@@ -59,7 +59,7 @@ Bốn cặp phủ định nhắm vào bốn cặp khái niệm mà tâm thườn
 <span class="kinh-cite">Hán: CBETA, T30n1564, q.1, p.2b29-c01 và p.2b18-b19 (<a href="https://cbetaonline.dila.edu.tw/zh/T1564_001" target="_blank" rel="noopener">CBETA T1564_001</a>; trong bản Hán, kệ bốn duyên đứng sau kệ tự tánh, ở đây xếp theo số kệ của Thiền sư Nhất Hạnh) · Bản dịch Thiền sư Nhất Hạnh (nguồn: <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-nhan-duyen/" target="_blank" rel="noopener">langmai.org</a>)</span>
 </div></div>
 
-Người phản biện dẫn A-tỳ-đàm: các pháp sinh từ bốn duyên, là nhân duyên, thứ đệ duyên (đẳng vô gián duyên), sở duyên duyên và tăng thượng duyên. Long Thọ không phủ nhận bảng phân loại ấy như một cách nói. Ngài chỉ hỏi: nếu quả có tự tánh, tự tánh ấy có nằm sẵn trong duyên không? Không tìm thấy. Mà đã không có tự tánh thì cũng không có *tha tánh*, vì cái khác chỉ khác so với một cái tự có.
+Người phản biện dẫn A-tỳ-đàm: các pháp sinh từ bốn duyên, là nhân duyên, thứ đệ duyên (đẳng vô gián duyên), sở duyên duyên và tăng thượng duyên. Bồ-tát Long Thọ không phủ nhận bảng phân loại ấy như một cách nói. Ngài chỉ hỏi: nếu quả có tự tánh, tự tánh ấy có nằm sẵn trong duyên không? Không tìm thấy. Mà đã không có tự tánh thì cũng không có *tha tánh*, vì cái khác chỉ khác so với một cái tự có.
 
 | Duyên | Chữ Hán | Âm Hán Việt | Kệ phá |
 |---|---|---|---|
@@ -99,7 +99,7 @@ Kết luận của phẩm nghe như phủ nhận tất cả, nhưng thật ra n�
 - [Bất nhị](/tra-cuu/bat-nhi/)
 - [Hý luận (papañca)](/tra-cuu/hy-luan-papanca/)
 - [Trung đạo](/tra-cuu/trung-dao/)
-- [Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
+- [Ngài Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
 
 ## Đọc tiếp
 
@@ -119,7 +119,7 @@ Kết luận của phẩm nghe như phủ nhận tất cả, nhưng thật ra n�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T30, no. 1564, 中論, Long Thọ tạo, Thanh Mục thích, Cưu-ma-la-thập dịch, quyển 1 - <a href="https://cbetaonline.dila.edu.tw/zh/T1564_001" target="_blank" rel="noopener">CBETA T1564_001</a> (CBETA, CC BY-NC-SA).
+- **Hán văn:** CBETA, T30, no. 1564, 中論, Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch, quyển 1 - <a href="https://cbetaonline.dila.edu.tw/zh/T1564_001" target="_blank" rel="noopener">CBETA T1564_001</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** Thiền sư Nhất Hạnh, *Đập vỡ vỏ hồ đào*, phẩm Quán nhân duyên - <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-nhan-duyen/" target="_blank" rel="noopener">langmai.org</a>.
 - **Phạn văn:** Nāgārjuna, *Mūlamadhyamakakārikā*, nhập liệu Douglas Bachman - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>.
 - **Đối chiếu:** MN 28 Mahāhatthipadopama, MN 38 Mahātaṇhāsaṅkhaya.

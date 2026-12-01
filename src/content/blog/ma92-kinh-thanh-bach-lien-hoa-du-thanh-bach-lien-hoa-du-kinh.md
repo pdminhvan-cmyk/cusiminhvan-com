@@ -14,7 +14,7 @@ faq:
   - { q: "Ví dụ hoa sen nói lên điều gì?", a: "Hoa sen xanh, hồng, đỏ, trắng sanh trong nước, lớn trong nước, vượt lên khỏi nước mà không dính nước. Như Lai sanh và lớn lên trong thế gian, tu hành vượt khỏi thế gian, không đắm pháp thế gian." }
   - { q: "Tên kinh do ai đặt?", a: "Tôn giả A-nan cầm phất trần hầu Phật, hỏi kinh tên gì. Phật đặt tên 'Thanh Bạch Liên Hoa Dụ' và dặn các tỳ-kheo thọ trì, vì kinh là căn bản phạm hạnh, đưa đến giác ngộ và Niết-bàn." }
   - { q: "MA92 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, MA92 không có kinh tương đương nào được ghi, kể cả trong Trung Bộ (MN) và Trường Bộ (DN)." }
-source: "CBETA T26 (Trung A-hàm), quyển 23, kinh số 92 + bản Việt Tuệ Sỹ trên SuttaCentral"
+source: "CBETA T26 (Trung A-hàm), quyển 23, kinh số 92 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Trường Thọ Vương (MA72-86): bắt đầu từ [MA
 
 Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, tự nói với các tỳ-kheo. CBETA ghi cuối kinh: 703 chữ.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
 ## Ba loại pháp
 
@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hoặc hữu pháp tùng (thung, tung, tòng, túng, tụng) thân diệt, bất tùng khẩu diệt; hoặc hữu pháp tùng khẩu diệt, bất tùng thân diệt; hoặc hữu pháp bất tùng thân khẩu diệt, đãn dĩ tuệ kiến (hiện) diệt.</p>
 <p class="viet">Bấy giờ Đức Thế Tôn bảo các thầy Tỳ-kheo:</p>
 <p class="viet">“Hoặc có pháp do nơi thân mà diệt trừ, không do nơi miệng mà diệt trừ. Hoặc có pháp do nơi miệng mà diệt trừ, không do nơi thân mà diệt trừ. Hoặc có pháp không do nơi thân và miệng diệt trừ nhưng do tuệ kiến để diệt trừ.</p>
-<span class="kinh-cite">MA 92 - T26 0574c04–c06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma92/vi/tue_sy" target="_blank" rel="noopener">ma92/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
+<span class="kinh-cite">MA 92 - T26 0574c04–c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma92/vi/tue_sy" target="_blank" rel="noopener">ma92/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
 </div></div>
 
 | Loại | Cách diệt | Ví dụ trong kinh | Chữ Hán |
@@ -56,7 +56,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="han">云何法不從身口滅，但以慧見滅？增伺不從身口滅，但以慧見滅，如是諍訟、恚恨、瞋纏、不語結、慳、嫉、欺誑、諛諂、無慙、無愧，惡欲、惡見，不從身口滅，但以慧見滅。是謂法不從身口滅，但以慧見滅。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà pháp bất tùng (thung, tung, tòng, túng, tụng) thân khẩu diệt, đãn dĩ tuệ kiến (hiện) diệt? Tăng tứ bất tùng thân khẩu diệt, đãn dĩ tuệ kiến diệt, như thị tránh tụng, khuể hận, sân triền, bất ngữ kết, xan, tật, khi cuống, du siểm, vô tàm, vô quý, ác (ố, ô) dục, ác kiến, bất tùng thân khẩu diệt, đãn dĩ tuệ kiến diệt. Thị vị pháp bất tùng thân khẩu diệt, đãn dĩ tuệ kiến diệt.</p>
 <p class="viet">“Thế nào là pháp không do nơi thân, miệng mà diệt trừ, nhưng chỉ do tuệ kiến để diệt trừ? Tham lam không do thân, miệng diệt trừ, chỉ do tuệ kiến mà diệt trừ. Cũng như thế, tranh tụng, nhuế, hận, sân triền, phú kết, bỏn sẻn, tật đố, lừa gạt, dua siểm, vô tàm, vô quý, ác dục, ác kiến không do nơi thân, miệng diệt trừ, chỉ do tuệ kiến mà diệt trừ. Đó gọi là pháp không do nơi thân, miệng mà diệt trừ, chỉ do tuệ kiến mà diệt trừ.</p>
-<span class="kinh-cite">MA 92 - T26 0574c17–c22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma92/vi/tue_sy" target="_blank" rel="noopener">ma92/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
+<span class="kinh-cite">MA 92 - T26 0574c17–c22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma92/vi/tue_sy" target="_blank" rel="noopener">ma92/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
 </div></div>
 
 ## Ví dụ hoa sen
@@ -65,7 +65,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="han">猶如青蓮華，紅、赤、白蓮花，水生水長，出水上，不著水。如是，如來世間生、世間長，出世間行，不著世間法。所以者何？如來、無所著、等正覺，出一切世間。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như thanh liên hoa, hồng, xích, bạch liên hoa, thủy sinh thủy trường (trưởng, trướng), xuất thủy thượng, bất trước (trứ) thủy. Như thị, Như Lai thế gian sinh, thế gian trường, xuất thế gian hành (hạnh, hàng, hạng), bất trước thế gian pháp. Sở dĩ giả hà? Như Lai, vô sở trước, đẳng chính giác, xuất nhất thiết thế gian.</p>
 <p class="viet">“Giống như hoa sen xanh, hồng, đỏ, trắng sanh từ trong nước, lớn lên trong nước, vượt lên khỏi mặt nước, không bị dính nước. Cũng như thế, Như Lai sanh từ trong thế gian, lớn lên trong thế gian, tu hành vượt trên thế gian, không đắm trước pháp thế gian. Vì sao? Vì Như Lai, Vô Sở Trước, Đẳng Chánh Giác, vượt khỏi tất cả thế gian”.</p>
-<span class="kinh-cite">MA 92 - T26 0575a04–a07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma92/vi/tue_sy" target="_blank" rel="noopener">ma92/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
+<span class="kinh-cite">MA 92 - T26 0575a04–a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma92/vi/tue_sy" target="_blank" rel="noopener">ma92/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_023" target="_blank" rel="noopener">CBETA T0026_023</a></span>
 </div></div>
 
 ## Giải thích
@@ -85,7 +85,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 ## Tra cứu trong bài
 
 - **Khái niệm:** [Niết-bàn](/tra-cuu/niet-ban/) · [Tỳ-kheo](/tra-cuu/ty-kheo/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=ba loại pháp (trích+bảng), ¶2-3=thân, miệng (bảng tóm), ¶4=tuệ kiến (trích), ¶5=Như Lai quán tâm (tóm), ¶6=hoa sen (trích), ¶7=tên kinh (tóm) -->
@@ -95,6 +95,6 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 23, kinh số 92: [CBETA T0026_023](https://cbetaonline.dila.edu.tw/zh/T0026_023)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma92/vi/tue_sy](https://suttacentral.net/ma92/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma92/vi/tue_sy](https://suttacentral.net/ma92/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma92](https://suttacentral.net/ma92)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

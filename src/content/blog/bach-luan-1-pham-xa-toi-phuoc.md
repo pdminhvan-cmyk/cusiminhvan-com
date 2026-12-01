@@ -13,7 +13,7 @@ faq:
   - { q: "Bách luận do ai soạn và ai dịch?", a: "Bản Hán T1569 ghi Đề-bà (Āryadeva) tạo, Bà-tẩu khai sĩ giải thích, Cưu-ma-la-thập dịch. Lời tựa của Tăng Triệu cho biết bản dịch được hiệu đính năm Hoằng Thủy thứ 6 (404)." }
   - { q: "Vì sao Bách luận chỉ còn 10 phẩm?", a: "Lời tựa nói luận gồm 20 phẩm, mỗi phẩm 5 bài kệ; người dịch cho rằng 10 phẩm sau không có ích cho xứ này nên bỏ, không truyền." }
   - { q: "Tại sao luận nói phước cũng phải xả?", a: "Vì phước có hai mặt: đem lại vui nhưng cũng là nhân của khổ, như cơm có độc ăn thì ngon mà tiêu thì đau. Phước làm trước để rửa sạch ác, sau đó xả cả phước, nương vào trí tuệ vô tướng." }
-source: "CBETA, T30, no. 1569 (Đề-bà tạo, Bà-tẩu khai sĩ thích, Cưu-ma-la-thập dịch) – bản dịch của site"
+source: "CBETA, T30, no. 1569 (Đề-bà tạo, Bà-tẩu khai sĩ thích, Ngài Cưu-ma-la-thập dịch) – bản dịch của site"
 draft: false
 ---
 
@@ -21,7 +21,7 @@ draft: false
 
 ## Bối cảnh
 
-*Bách luận* (百論, T1569) là bộ thứ ba trong nhóm Tam luận của Cưu-ma-la-thập, cùng với [Trung luận](/blog/trung-luan-pham-1-quan-nhan-duyen/) và [Thập nhị môn luận](/blog/thap-nhi-mon-luan-1-quan-nhan-duyen/). Bản Hán ghi Đề-bà (Thánh Thiên, Āryadeva) tạo, Bà-tẩu khai sĩ giải thích. Theo Wikipedia, tên Phạn *Śataśāstra* chỉ là tên phục dựng, luận chỉ còn bản Hán, được dịch năm 404; giới học thuật hiện xem nó như bản tóm lược của *Catuḥśataka* (Tứ bách luận) của Đề-bà, nhưng thứ tự đề tài và một số nội dung khác nhau, nên cũng có giả thuyết đây là cách hiểu của La-thập về Catuḥśataka (<a href="https://en.wikipedia.org/wiki/%C5%9Aata%C5%9B%C4%81stra" target="_blank" rel="noopener">Wikipedia, Śataśāstra</a>).
+*Bách luận* (百論, T1569) là bộ thứ ba trong nhóm Tam luận của Ngài Cưu-ma-la-thập, cùng với [Trung luận](/blog/trung-luan-pham-1-quan-nhan-duyen/) và [Thập nhị môn luận](/blog/thap-nhi-mon-luan-1-quan-nhan-duyen/). Bản Hán ghi Đề-bà (Thánh Thiên, Āryadeva) tạo, Bà-tẩu khai sĩ giải thích. Theo Wikipedia, tên Phạn *Śataśāstra* chỉ là tên phục dựng, luận chỉ còn bản Hán, được dịch năm 404; giới học thuật hiện xem nó như bản tóm lược của *Catuḥśataka* (Tứ bách luận) của Đề-bà, nhưng thứ tự đề tài và một số nội dung khác nhau, nên cũng có giả thuyết đây là cách hiểu của La-thập về Catuḥśataka (<a href="https://en.wikipedia.org/wiki/%C5%9Aata%C5%9B%C4%81stra" target="_blank" rel="noopener">Wikipedia, Śataśāstra</a>).
 
 Luận viết theo lối đối đáp: *Ngoại viết* (外曰) là lời phái ngoài, chủ yếu Số luận (Sāṃkhya, 僧佉) và Thắng luận (Vaiśeṣika, 衛世師); *Nội viết* (內曰) là lời đáp của người Phật giáo. Không tìm được bản Việt trọn bộ đăng trực tuyến, nên toàn bộ phần Việt trong loạt này là **bản dịch của site**.
 
@@ -34,7 +34,7 @@ Luận viết theo lối đối đáp: *Ngoại viết* (外曰) là lời phái
 <span class="kinh-cite">Hán: CBETA, T30n1569, p.168a12-a13 (<a href="https://cbetaonline.dila.edu.tw/zh/T1569_001" target="_blank" rel="noopener">CBETA T1569_001</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Theo cùng lời tựa, Cưu-ma-la-thập đã dịch luận này một lần trước, nhưng lời văn chưa thông, rồi năm Hoằng Thủy thứ 6 cùng các sa-môn hiệu đính lại (p.168a04-a11). Bản còn lại gồm mười phẩm: Xả tội phước, Phá thần, Phá nhất, Phá dị, Phá tình, Phá trần, Phá nhân trung hữu quả, Phá nhân trung vô quả, Phá thường, Phá không.
+Theo cùng lời tựa, Ngài Cưu-ma-la-thập đã dịch luận này một lần trước, nhưng lời văn chưa thông, rồi năm Hoằng Thủy thứ 6 cùng các sa-môn hiệu đính lại (p.168a04-a11). Bản còn lại gồm mười phẩm: Xả tội phước, Phá thần, Phá nhất, Phá dị, Phá tình, Phá trần, Phá nhân trung hữu quả, Phá nhân trung vô quả, Phá thường, Phá không.
 
 ## Kệ quy kính
 

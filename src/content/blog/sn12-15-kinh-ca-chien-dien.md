@@ -85,7 +85,7 @@ Như vậy, theo kinh này, chánh kiến không phải là tin đúng một m�
 
 **4. Chỗ đứng của cái "ta".** Kinh không chỉ nói về thế giới bên ngoài. Câu then chốt là: người thấy đúng không nắm lấy ý "đây là tự ngã của tôi". Hai cực có và không thực ra đều cần một chủ thể để bám: "ta tồn tại mãi" hoặc "ta sẽ mất hẳn". Bỏ cái chỗ bám ấy thì chỉ còn thấy "khổ sinh, khổ diệt", và trí ấy "không duyên vào ai khác", tức là tự thấy, không do tin theo.
 
-**5. Long Thọ đọc kinh này thế nào.** Trong [Trung luận phẩm 15, Quán hữu vô](/blog/trung-luan-pham-15-quan-huu-vo/), kệ 7 nói Phật đã diệt cả có lẫn không, như trong kinh dạy Ca-chiên-diên. Long Thọ lấy bài kinh này làm chứng rằng **tánh không** không phải là "không có gì" (đoạn kiến), mà là **duyên khởi** nhìn từ phía không có tự tánh. Phẩm 1 ([Quán nhân duyên](/blog/trung-luan-pham-1-quan-nhan-duyen/)) và phẩm 26 ([Quán thập nhị nhân duyên](/blog/trung-luan-pham-26-quan-thap-nhi-nhan-duyen/)) triển khai cùng ý từ hai phía: phê phán quan niệm nhân quả có tự tánh, và trình bày lại mười hai chi như trong kinh. Về sau, truyền thống Đại thừa gọi tinh thần này là [bất nhị](/tra-cuu/bat-nhi/): không rơi vào bên nào của một cặp đối lập.
+**5. Bồ-tát Long Thọ đọc kinh này thế nào.** Trong [Trung luận phẩm 15, Quán hữu vô](/blog/trung-luan-pham-15-quan-huu-vo/), kệ 7 nói Phật đã diệt cả có lẫn không, như trong kinh dạy Ca-chiên-diên. Bồ-tát Long Thọ lấy bài kinh này làm chứng rằng **tánh không** không phải là "không có gì" (đoạn kiến), mà là **duyên khởi** nhìn từ phía không có tự tánh. Phẩm 1 ([Quán nhân duyên](/blog/trung-luan-pham-1-quan-nhan-duyen/)) và phẩm 26 ([Quán thập nhị nhân duyên](/blog/trung-luan-pham-26-quan-thap-nhi-nhan-duyen/)) triển khai cùng ý từ hai phía: phê phán quan niệm nhân quả có tự tánh, và trình bày lại mười hai chi như trong kinh. Về sau, truyền thống Đại thừa gọi tinh thần này là [bất nhị](/tra-cuu/bat-nhi/): không rơi vào bên nào của một cặp đối lập.
 
 **6. Một cảnh báo khi đọc.** Không nên biến "lìa có lìa không" thành một lối nói lấp lửng, né mọi khẳng định. Kinh khẳng định rất rõ: vô minh duyên hành, khổ có thật sinh và có thật diệt, và có con đường dẫn đến diệt. Cái bị bỏ là **tự tánh** gán vào sự vật, không phải là quan hệ nhân quả.
 
@@ -121,7 +121,7 @@ Bản Hán thuộc Tạp A-hàm (<span class="han">雜阿含經</span> <span cla
 - **Hai cực:** bản Pāḷi nêu hẳn hai câu "tất cả là có", "tất cả là không"; bản Hán gói vào chữ <span class="han">二邊</span> <span class="hanviet-inline">(nhị biên)</span>, hai bên.
 - **Kết:** bản Hán kết bằng việc Tôn giả nghe xong không khởi các lậu, tâm giải thoát, thành A-la-hán; bản Pāḷi kết ngay sau lời Phật.
 
-Theo SuttaCentral, kinh còn có đối chiếu một phần ở SA 262 (kinh Xiển-đà, nơi Tôn giả A-nan dẫn lại lời dạy Ca-chiên-diên) và mảnh Sanskrit SF 168. Bản Sanskrit của chính câu này được Long Thọ trích trong Trung luận 15.7 với tên *Kātyāyanāvavāda* (Lời dạy Kātyāyana).
+Theo SuttaCentral, kinh còn có đối chiếu một phần ở SA 262 (kinh Xiển-đà, nơi Tôn giả A-nan dẫn lại lời dạy Ca-chiên-diên) và mảnh Sanskrit SF 168. Bản Sanskrit của chính câu này được Bồ-tát Long Thọ trích trong Trung luận 15.7 với tên *Kātyāyanāvavāda* (Lời dạy Kātyāyana).
 
 ## Tra cứu trong bài
 

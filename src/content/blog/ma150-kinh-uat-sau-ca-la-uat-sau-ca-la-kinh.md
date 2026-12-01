@@ -30,7 +30,7 @@ Vấn đề ông mang đến là trụ cột của xã hội Bà-la-môn giáo: 
 <p class="viet">Một thời Đức Phật trú tại thành Vương xá, trú trong Trúc lâm, vườn Ca-lan-đa.</p>
 <p class="viet">Bấy giờ Bà-la-môn Uất-sấu-ca-la, sau giữa trưa, thong dong tản bộ đi đến chỗ Phật, chào hỏi xong, ngồi sang một bên, bạch rằng:<br>“Thưa Cù-đàm, tôi có điều muốn hỏi, mong Ngài nghe cho mới dám trình bày.”</p>
 <p class="viet">Thế Tôn nói:<br>“Hãy cứ tùy ý mà hỏi.”</p>
-<span class="kinh-cite">MA 150 - T26 0661a02–a05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 150 - T26 0661a02–a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma150-uat-sau-hoi-v1.webp" alt="Minh hoạ: Bà-la-môn Uất-sấu-ca-la tản bộ sau giữa trưa, chắp tay thưa hỏi Đức Phật ngồi dưới khóm trúc trong vườn Trúc Lâm" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -45,7 +45,7 @@ Uất-sấu-ca-la trình bày chủ trương thứ nhất: các Bà-la-môn quy 
 <p class="viet">“Thưa Cù-đàm, Bà-la-môn thiết lập bốn loại phụng sự cho bốn chủng tánh, tức thiết lập loại phụng sự cho Bà-la-môn, loại phụng sự cho Sát-lị, cho Cư sĩ, cho Công sư.</p>
 <p class="viet">“Này Cù-đàm, Bà-la-môn thiết lập loại phụng sự cho Bà-la-môn, tức là Bà-la-môn phải phụng sự Bà-la-môn; Sát-lị, Cư sĩ và Công sư cũng phải phụng sự Bà-la-môn.</p>
 <p class="viet">“Này Cù-đàm, Bà-la-môn thiết lập loại phụng sự cho Công sư, tức là Công sư phải phụng sự Công sư. Ai thấp hèn hơn nữa để được chủ trương phải phụng sự Công sư? Duy chỉ có Công sư phụng sự Công sư.”</p>
-<span class="kinh-cite">MA 150 - T26 0661a06–a17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 150 - T26 0661a06–a17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
 </div></div>
 
 Kê đủ bốn vế, đó là một hình chóp của sự lệ thuộc:
@@ -68,7 +68,7 @@ Thế Tôn không bác việc phụng sự, mà bác **cơ sở áp đặt** nó
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như hữu nhân, cường dữ tha nhục, nhi tác thị thuyết: ‘Sĩ phu khả thực, đương dữ ngã trực.’ Phạm chí! Nhữ vị chư Phạm chí thuyết diệc phục như thị. Sở dĩ giả hà? Phạm chí bất tự tri vi tứ chủng tính thí thiết tứ chủng phụng sự, vi Phạm chí thí thiết phụng sự, vi Sát-lợi, cư sĩ, công sư thí thiết phụng sự.</p>
 <p class="viet">“Không biết rõ, Cù-đàm. Nhưng các Bà-la-môn tự nói như vầy, ‘Ta ở trong đời này, bao gồm chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, từ người đến trời, là Bà-la-môn thiết lập bốn loại phụng sự cho bốn chủng tánh, tức thiết lập loại phụng sự cho Bà-la-môn, thiết lập loại phụng sự cho Sát-lị, thiết lập loại phụng sự cho Cư sĩ, thiết lập loại phụng sự cho Công sư, nhưng không được nhận biết.’”</p>
 <p class="viet">“Này Bà-la-môn, cũng như một người đưa cho người khác một miếng thịt, bắt ép và nói rằng ‘Này ông bạn, hãy ăn đi và hãy trả tiền cho tôi’. Này Bà-la-môn, ngươi nói cho các Bà-la-môn ấy cũng giống như vậy. Vì sao? Vì Bà-la-môn không được nhận biết khi thiết lập bốn loại phụng sự cho bốn chủng tánh, tức thiết lập loại phụng sự cho Bà-la-môn, thiết lập loại phụng sự cho Sát-lị, cho Cư sĩ, cho Công sư.”</p>
-<span class="kinh-cite">MA 150 - T26 0661a25–a29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 150 - T26 0661a25–a29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
 </div></div>
 
 Rồi Ngài đưa ra thước đo thật, gồm **hai nhánh** rành mạch — bản Hán diễn bằng cặp <span class="han">有如無勝</span> <span class="hanviet-inline">(hữu như vô thắng)</span> (chỉ có "ngang bằng", không có "hơn") và <span class="han">有勝無如</span> <span class="hanviet-inline">(hữu thắng vô như)</span> (có "hơn", không có "ngang bằng"), được HT. Tuệ Sỹ dịch là **"hạ liệt / ưu thắng"**: nếu phụng sự ai mà do đó mình chỉ **hạ liệt chứ không ưu thắng** thì không nên; nếu khiến mình **ưu thắng chứ không hạ liệt** thì nên.
@@ -77,7 +77,7 @@ Rồi Ngài đưa ra thước đo thật, gồm **hai nhánh** rành mạch — 
 <p class="han">云何奉事？若有奉事，因奉事故，有如無勝者，為是奉事耶？若有奉事，因奉事故，有勝無如者，為是奉事耶？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà phụng sự? Nhược hữu phụng sự, nhân phụng sự cố, hữu như vô thắng giả, vi thị phụng sự da? Nhược hữu phụng sự, nhân phụng sự cố, hữu thắng vô như giả, vi thị phụng sự da?</p>
 <p class="viet">“Này Bà-la-môn, phụng sự như thế nào? Có loại phụng sự, do sự phụng sự này mà chỉ có hạ liệt, chứ không có sự ưu thắng; ông nói loại phụng sự này chăng?</p>
-<span class="kinh-cite">MA 150 - T26 0661b01–b03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 150 - T26 0661b01–b03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
 </div></div>
 
 Thước đo ấy, Thế Tôn hỏi lần lượt cho từng chủng tánh (phụng sự Bà-la-môn, Sát-lị, Cư sĩ, Công sư). Uất-sấu-ca-la đáp đúng: loại phụng sự nào khiến mình hạ liệt thì không nên theo, loại nào khiến mình ưu thắng thì nên — và áp y vậy cho cả bốn chủng tánh. Để cho thấy đây không phải ý riêng, Thế Tôn giả định đem đúng câu hỏi ấy hỏi **một Bà-la-môn khác** — người "không ngu, không si, không điên đảo, tâm không điên đảo, tự do tự tại" — và khẳng định người ấy cũng sẽ trả lời **y hệt** Uất-sấu-ca-la vừa đáp.
@@ -88,7 +88,7 @@ Tiếp đó Ngài nêu thước đo thứ hai, cụ thể hơn: phụng sự ai 
 <p class="han">於意云何？若有奉事，因奉事故，失信、戒、博聞、庶幾、智慧者，為是奉事耶？若有奉事，因奉事故，增益信、戒、博聞、庶幾、智慧者，為是奉事耶？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư ý vân hà? Nhược hữu phụng sự, nhân phụng sự cố, thất tín, giới, bác văn, thứ kỷ, trí tuệ giả, vi thị phụng sự da? Nhược hữu phụng sự, nhân phụng sự cố, tăng ích tín, giới, bác văn, thứ kỷ, trí tuệ giả, vi thị phụng sự da?</p>
 <p class="viet">“Này Bà-la-môn, ý ông nghĩ sao? Nếu có loại phụng sự và do sự phụng sự này mà mất tín, giới, văn, thí xả và tuệ. Loại phụng sự này chăng? Nếu có loại phụng sự và do sự phụng sự này mà gia tăng tín, giới, bác văn, thí xả và trí tuệ. Loại phụng sự này chăng?</p>
-<span class="kinh-cite">MA 150 - T26 0661c09–c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 150 - T26 0661c09–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
 </div></div>
 
 Uất-sấu-ca-la cũng đáp đúng với cả bốn chủng tánh: phụng sự làm mất năm pháp thì không nên, làm tăng năm pháp thì nên. Và Thế Tôn lại khẳng định một Bà-la-môn sáng suốt khác cũng sẽ trả lời **y hệt**. Hai thước đo gộp lại thành một điều: nên phụng sự ai là chuyện của **kết quả nơi tâm tánh**, không phải của nhãn hiệu chủng tánh.
@@ -101,7 +101,7 @@ Uất-sấu-ca-la nêu chủ trương thứ hai, song song với chủ trương 
 <p class="han">梵志為梵志施設乞求自有財物，若梵志輕慢乞求者，則便輕慢自有財物，輕慢自有財物已，則便失利。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phạm chí vi Phạm chí thí thiết khất cầu tự hữu tài vật, nhược Phạm chí khinh mạn khất cầu giả, tắc tiện khinh mạn tự hữu tài vật, khinh mạn tự hữu tài vật dĩ, tắc tiện thất lợi.</p>
 <p class="viet">“Này Cù-đàm, Bà-la-môn thiết lập loại tài vật tự hữu cho Bà-la-môn là, này Cù-đàm, Bà-la-môn chủ trương rằng, tài vật tự hữu của Bà-la-môn do khất cầu. Nếu Bà-la-môn khinh mạn sự khất cầu, tức là khinh mạn tài vật tự hữu. Khinh mạn tài vật tự hữu tức là thất lợi.</p>
-<span class="kinh-cite">MA 150 - T26 0662a29–0662b01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 150 - T26 0662a29–0662b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
 </div></div>
 
 Bốn thứ tài vật tự hữu ấy, kê đủ theo từng chủng tánh (mỗi thứ đều kèm lời cảnh báo "khinh mạn thì thất lợi, như người chăn bò để mất bò"):
@@ -123,7 +123,7 @@ Với chủ trương tài vật, Thế Tôn đáp theo cùng cách: hỏi các B
 <p class="han">我自善解、善知諸法，為人施設息止法、滅訖法、覺道法、善趣法，施設自有財物。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã tự thiện giải, thiện tri chư pháp, vi nhân thí thiết tức chỉ pháp, diệt ngật pháp, giác đạo pháp, thiện thú pháp, thí thiết tự hữu tài vật.</p>
 <p class="viet">“Nhưng, này Bà-la-môn, Ta được nhận biết, thấu triệt khi thiết lập tài vật tự hữu cho mọi người, đó là pháp tịch tịnh, pháp tịch diệt, pháp giác đạo, pháp thiện thú.”</p>
-<span class="kinh-cite">MA 150 - T26 0662c10–c11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 150 - T26 0662c10–c11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Năm ví dụ bình đẳng
@@ -147,7 +147,7 @@ Ví dụ đầu: **hư không** vốn không dính trước, không trói buộc
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phả hữu Phạm chí ư thử hư không bất trước, bất phược, bất xúc, bất ngại, Sát-lợi, cư sĩ, công sư bất nhiên da?” Uất-sấu-ca-la Phạm chí đáp viết: “Cù-đàm! Phạm chí ư thử hư không bất trước, bất phược, bất xúc, bất ngại, Sát-lợi, cư sĩ, công sư diệc nhiên như thị.</p>
 <p class="viet">“Này Bà-la-môn, ý ngươi nghĩ sao? Có trường hợp nào mà hư không này chỉ là sự không dính trước, không trói buộc, không xúc chạm, không ngăn ngại đối với Bà-la-môn mà thôi, chứ không đối với Sát-lị, Cư sĩ hay Công sư?</p>
 <p class="viet">“Này Cù-đàm, hư không này vốn không dính trước, không trói buộc, không xúc chạm, không ngăn ngại đối với Bà-la-môn, đối với Sát-lị, Cư sĩ hay Công sư cũng vậy.”</p>
-<span class="kinh-cite">MA 150 - T26 0662c12–c16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 150 - T26 0662c12–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 2. Tu tập từ tâm
@@ -159,7 +159,7 @@ Ví dụ thứ hai hỏi về khả năng hành **từ tâm** — tâm không k�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phả hữu Phạm chí năng hành từ tâm, vô kết, vô oán, vô khuể, vô tránh, Sát-lợi, cư sĩ, công sư bất nhiên da?” Uất-sấu-ca-la Phạm chí đáp viết: “Cù-đàm! Phạm chí năng hành từ tâm, vô kết, vô oán, vô khuể, vô tránh, Sát-lợi, cư sĩ, công sư diệc nhiên như thị.</p>
 <p class="viet">Có trường hợp nào chỉ riêng Bà-la-môn mới có thể hành từ tâm, không kết, không oán, không nhuế, không tranh; còn Sát-lị, Cư sĩ và Công sư thì không thể chăng?</p>
 <p class="viet">“Cù-đàm, Bà-la-môn có thể hành từ tâm, không kết, không oán, không nhuế, không tranh. Sát-lị, Cư sĩ, Công sư cũng vậy.”</p>
-<span class="kinh-cite">MA 150 - T26 0662c18–c22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 150 - T26 0662c18–c22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Bột tắm rửa sạch nơi nước
@@ -170,7 +170,7 @@ Ví dụ thứ ba chuyển sang việc đời thường: nếu bảo "chỉ ai s
 <p class="han">彼一切百種人皆能持澡豆至水洗浴，去垢極淨。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ nhất thiết bách chủng nhân giai năng trì táo đậu chí thủy tẩy dục, khứ cấu cực tịnh.</p>
 <p class="viet">“Cù-đàm, tất cả những người trong một trăm chủng tộc khác nhau ấy đều có thể mang bột tắm đi đến nước để tắm rửa, trừ khử dơ bẩn cho thật sạch sẽ.”</p>
-<span class="kinh-cite">MA 150 - T26 0663a03–a04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 150 - T26 0663a03–a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 4. Nhen lửa từ mọi loại gỗ
@@ -181,7 +181,7 @@ Ví dụ thứ tư là hình ảnh sắc nét: nếu bảo chỉ người sinh c
 <p class="han">彼一切百種人皆能以若干種木用作火母，以鑽鑽之，生火長養。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ nhất thiết bách chủng nhân giai năng dĩ nhược can chủng mộc dụng tác hỏa mẫu, dĩ toản toản chi, sinh hỏa trưởng dưỡng.</p>
 <p class="viet">“Cù-đàm, tất cả những người trong chủng tộc khác nhau đều có thể dùng bất cứ loại cây gỗ nào làm mồi lửa, rồi lấy dùi mà dùi cho phát lửa và bùng cháy.”</p>
-<span class="kinh-cite">MA 150 - T26 0663a17–a18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 150 - T26 0663a17–a18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 5. Mọi ngọn lửa đều là lửa — và "ngọn lửa không phóng dật"
@@ -192,7 +192,7 @@ Ví dụ cuối khép lại mạch lửa. Thế Tôn hỏi tiếp: mọi ngọn 
 <p class="han">如是我所得火，所得不放逸，能滅放逸及貢高慢，我於此火，火亦不能施設有差別也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã sở đắc hỏa, sở đắc bất phóng dật, năng diệt phóng dật cập cống cao mạn, ngã ư thử hỏa, hỏa diệc bất năng thí thiết hữu sai biệt dã.</p>
 <p class="viet">“Cũng vậy, lửa mà Ta đạt được, sự không phóng dật mà Ta đạt được có khả năng đốt cháy sự phóng dật và mạn cống cao. Ta đối với lửa này hay lửa kia, không hề chủ trương có sự sai biệt.”</p>
-<span class="kinh-cite">MA 150 - T26 0663b17–b19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 150 - T26 0663b17–b19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp năm ví dụ
@@ -213,7 +213,7 @@ Nghe toàn bộ lời đáp, Uất-sấu-ca-la thưa "con đã hiểu, con đã 
 <p class="han">世尊！我已知。善逝！我已解。世尊！我今自歸於佛、法及比丘眾，唯願世尊受我為優婆塞，從今日始，終身自歸，乃至命盡。」佛說如是。欝瘦歌邏梵志聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn! Ngã dĩ tri. Thiện Thệ! Ngã dĩ giải. Thế Tôn! Ngã kim tự quy ư Phật, pháp cập Tỳ-kheo chúng, duy nguyện Thế Tôn thọ ngã vị Ưu-bà-tắc, tùng kim nhật thủy, chung thân tự quy, nãi chí mạng tận.” Phật thuyết như thị. Uất-sấu-ca-la Phạm chí văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">“Bạch Thế Tôn, con đã hiểu. Bạch Thiện Thệ, con đã rõ. Bạch Thế Tôn, con nay xin tự quy y Phật, Pháp và chúng Tỳ-kheo. Cúi mong Thế Tôn nhận con làm Ưu-bà-tắc. Kể từ hôm nay, trọn đời quy y cho đến mạng tận.”<br>Phật thuyết như vậy. Bà-la-môn Uất-sấu-ca-la sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 150 - T26 0663b19–b23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 150 - T26 0663b19–b23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma150/vi/tue_sy" target="_blank" rel="noopener">ma150/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích

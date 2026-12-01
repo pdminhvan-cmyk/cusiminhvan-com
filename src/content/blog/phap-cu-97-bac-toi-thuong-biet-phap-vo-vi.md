@@ -11,7 +11,7 @@ heroAlt: "Pháp Cú 97 — Tôn giả Xá-lợi-phất an nhiên trước Đức
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Đức Phật hỏi [Xá-lợi-phất](/tra-cuu/thich-minh-chau/) có tin rằng tín lực dẫn đến bất tử không; Ngài đáp rằng với pháp mình đã tự chứng thì không còn cần tin theo ai. Các Tỳ-kheo tưởng đó là lời bất kính, nhưng [Đức Phật](/tra-cuu/duc-phat/) xác nhận đấy mới là bậc tối thượng — và nói **Pháp Cú 97**, một bài kệ mà từng chữ nghe như chê (không cả tin, vô ơn, cắt đứt) nhưng thật ra là lời khen cao nhất cho bậc [A-la-hán](/tra-cuu/a-la-han/).
+> **Tóm tắt nhanh:** Đức Phật hỏi [Tôn giả Xá-lợi-phất](/tra-cuu/thich-minh-chau/) có tin rằng tín lực dẫn đến bất tử không; Ngài đáp rằng với pháp mình đã tự chứng thì không còn cần tin theo ai. Các Tỳ-kheo tưởng đó là lời bất kính, nhưng [Đức Phật](/tra-cuu/duc-phat/) xác nhận đấy mới là bậc tối thượng — và nói **Pháp Cú 97**, một bài kệ mà từng chữ nghe như chê (không cả tin, vô ơn, cắt đứt) nhưng thật ra là lời khen cao nhất cho bậc [A-la-hán](/tra-cuu/a-la-han/).
 
 ## Câu chuyện: lời "chê" dành cho bậc đã giải thoát
 
@@ -21,7 +21,7 @@ Ngài hỏi: *"Này Xá-lợi-phất, ông có tin rằng tín lực, khi đư�
 
 Mấy vị Tỳ-kheo ngồi nghe liền xầm xì với nhau: *"Trưởng lão Xá-lợi-phất đến giờ vẫn chưa dứt sạch tà kiến — ông ấy không tin ngay cả lời Đức Phật!"* Trong tai họ, câu trả lời kia nghe như một sự ngạo mạn, thậm chí vô ơn với bậc Đạo sư đã dẫn dắt mình.
 
-Thế Tôn nghe được, mới giải cho họ. Ngài nhắc lại: khi Ngài hỏi Xá-lợi-phất rằng không khai triển ngũ lực, định và huệ thì có chứng được đạo quả không, Xá-lợi-phất đáp là không thể; và khi hỏi ông có tin vào phước báo của bố thí, của thiện nghiệp, vào công hạnh của chư Phật không, thì ông vẫn tin. Nghĩa là Xá-lợi-phất chẳng hề thiếu lòng tin. Có điều, riêng với đạo quả mà Ngài đã **tự mình chứng đạt bằng huệ lực sanh từ thiền định**, thì ở đó Ngài không còn phải sống bằng niềm tin vay mượn nữa — Ngài đã thấy tận mắt. Một người tự mình biết lửa nóng thì đâu cần ai thề thốt để tin rằng lửa nóng. Vì vậy, Đức Phật kết luận, Xá-lợi-phất không thể bị khiển trách — và chính chỗ "không cần tin theo ai" ấy mới là dấu hiệu của bậc tối thượng.
+Thế Tôn nghe được, mới giải cho họ. Ngài nhắc lại: khi Ngài hỏi Tôn giả Xá-lợi-phất rằng không khai triển ngũ lực, định và huệ thì có chứng được đạo quả không, Tôn giả Xá-lợi-phất đáp là không thể; và khi hỏi ông có tin vào phước báo của bố thí, của thiện nghiệp, vào công hạnh của chư Phật không, thì ông vẫn tin. Nghĩa là Tôn giả Xá-lợi-phất chẳng hề thiếu lòng tin. Có điều, riêng với đạo quả mà Ngài đã **tự mình chứng đạt bằng huệ lực sanh từ thiền định**, thì ở đó Ngài không còn phải sống bằng niềm tin vay mượn nữa — Ngài đã thấy tận mắt. Một người tự mình biết lửa nóng thì đâu cần ai thề thốt để tin rằng lửa nóng. Vì vậy, Đức Phật kết luận, Tôn giả Xá-lợi-phất không thể bị khiển trách — và chính chỗ "không cần tin theo ai" ấy mới là dấu hiệu của bậc tối thượng.
 
 Rồi Ngài nói bài kệ 97.
 

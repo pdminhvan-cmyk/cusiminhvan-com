@@ -29,7 +29,7 @@ Bản kinh thuộc **phẩm Tâm** (<span class="han">心品</span> <span class=
 <p class="viet">Một thời Đức Phật trú tại thành Vương xá, ở trong rừng Trúc lâm, vườn Ca-lan-đa.</p>
 <p class="viet">Bấy giờ, Tôn giả Phù-di cũng ở tại thành Vương xá, trong thiền thất Vô sự.</p>
 <p class="viet">Lúc bấy giờ, khi đêm đã qua, vào lúc sáng sớm, Tôn giả Phù-di khoác y, ôm bát vào thành Vương xá để khất thực. Tôn giả Phù-di suy nghĩ rằng: “Hãy khoan vào thành Vương xá khất thực. Ta nên đến nhà Vương tử Kỳ-bà-tiên-na Đồng tử.”</p>
-<span class="kinh-cite">MA 173 - T26 0709c24–0710a04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 173 - T26 0709c24–0710a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma173-canh-v1.webp" alt="Minh hoạ: Tôn giả Phù-di đến nhà vương tử Kỳ-bà-tiên-na, vương tử đứng dậy chắp tay mời ngài ngồi trên giường trong vương phủ ở thành Vương Xá" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -44,7 +44,7 @@ Thấy Tôn giả Phù-di đến từ xa, vương tử liền từ chỗ ngồi 
 <p class="viet">Rồi thì Tôn giả Phù-di đi đến nhà Vương tử Kỳ-bà-tiên-na Đồng tử. Vương tử Kỳ-bà-tiên-na Đồng tử xa trông thấy Tôn giả Phù-di đến, liền từ chỗ ngồi đứng dậy, trịch vai áo, chắp tay hướng về Tôn giả Phù-di nói như vầy:<br>“Kính chào Tôn giả Phù-di. Tôn giả Phù-di lâu không đến đây. Xin mời ngồi trên giường này.”</p>
 <p class="viet">Tôn giả Phù-di ngồi xuống, Vương tử Kỳ-bà-tiên-na Đồng tử cúi đầu đảnh lễ sát chân Tôn giả Phù-di rồi ngồi sang một bên, thưa rằng:<br>“Thưa Tôn giả Phù-di, tôi có điều muốn hỏi, mong ngài nghe cho.”</p>
 <p class="viet">Vương đồng tử, muốn hỏi điều gì cứ hỏi, tôi nghe rồi sẽ suy nghĩ.</p>
-<span class="kinh-cite">MA 173 - T26 0710a04–a12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 173 - T26 0710a04–a12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Câu hỏi: bốn cách ước nguyện
@@ -55,7 +55,7 @@ Vương tử thuật lại quan điểm của "một số Sa-môn, Bà-la-môn" 
 <p class="han">或有沙門梵志來詣我所，而語我曰：『王童子！有人作願行正梵行，彼必得果，或無願，或願無願，或非有願非無願行正梵行，彼必得果。』尊者浮彌！尊師何意、云何說？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hoặc hữu Sa-môn Phạm chí lai nghệ ngã sở, nhi ngữ ngã viết: ‘Vương đồng tử! Hữu nhân tác nguyện hành chính phạm hạnh, bỉ tất đắc quả, hoặc vô nguyện, hoặc nguyện vô nguyện, hoặc phi hữu nguyện phi vô nguyện hành chính phạm hạnh, bỉ tất đắc quả.’ Tôn giả Phù-di! Tôn sư hà ý, vân hà thuyết?</p>
 <p class="viet">có Sa-môn Bà-la-môn đi đến chỗ tôi và nói với tôi rằng, ‘Này Vương đồng tử, người nào có ước nguyện tu hành phạm hạnh một cách chân chánh, người ấy tất sẽ chứng quả. Nếu người nào không có ước nguyện, hoặc vừa có uớc nguyện, vừa không có ước nguyện, hoặc chẳng phải có ước nguyện, chẳng phải không có ước nguyện, tu hành phạm hạnh một cách chân chánh, người ấy tất sẽ chứng quả.’ Tôn sư của Tôn giả Phù-di có ý gì, có thuyết gì chăng?”</p>
-<span class="kinh-cite">MA 173 - T26 0710a12–a16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 173 - T26 0710a12–a16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Lời đáp của Tôn giả Phù-di
@@ -66,7 +66,7 @@ Phù-di thành thật: điều này ngài chưa được đích thân nghe Thế
 <p class="han">我不面從世尊聞，亦不從諸梵行聞。王童子！世尊或如是說：『或有人作願行正梵行，彼必得果，或無願，或願無願，或非有願非無願行正梵行，彼必得果。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã bất diện tùng Thế Tôn văn, diệc bất tùng chư phạm hạnh văn. Vương đồng tử! Thế Tôn hoặc như thị thuyết: ‘Hoặc hữu nhân tác nguyện hành chính phạm hạnh, bỉ tất đắc quả, hoặc vô nguyện, hoặc nguyện vô nguyện, hoặc phi hữu nguyện phi vô nguyện hành chính phạm hạnh, bỉ tất đắc quả.</p>
 <p class="viet">tôi chưa được đích thân nghe Đức Thế Tôn nói, cũng chưa được nghe các vị đồng phạm hạnh nói lại, nhưng này Vương đồng tử, có thể Đức Thế Tôn đã nói như vầy,</p>
-<span class="kinh-cite">MA 173 - T26 0710a17–a20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 173 - T26 0710a17–a20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Vương tử tán thán và cúng dường
@@ -77,7 +77,7 @@ Nghe vậy, vương tử tán thán: một vị Đạo sư có ý như thế, th
 <p class="han">若尊者浮彌尊師如是意、如是說者，此於世間，天及魔、梵、沙門、梵志，從人至天，最在其上。尊者浮彌！可在此食。」尊者浮彌默然而受。王童子知尊者浮彌默然受已，即從坐起，自行澡水，以極美淨妙種種豐饒食噉含消，自手酙酌，令得飽滿，食訖收器，行澡水已，取一小床別坐聽法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Tôn giả Phù-di tôn sư như thị ý, như thị thuyết giả, thử ư thế gian, thiên cập ma, phạm, Sa-môn, Phạm chí, tùng nhân chí thiên, tối tại kỳ thượng. Tôn giả Phù-di! Khả tại thử thực.” Tôn giả Phù-di mặc nhiên nhi thọ. Vương đồng tử tri Tôn giả Phù-di mặc nhiên thọ dĩ, tức tùng tọa khởi, tự hành táo thủy, dĩ cực mỹ tịnh diệu chủng chủng phong nhiêu thực đạm hàm tiêu, tự thủ □ chước, lệnh đắc bão mãn, thực ngật thu khí, hành táo thủy dĩ, thủ nhất tiểu sàng biệt tọa thính pháp.</p>
 <p class="viet">Nếu Tôn sư của Tôn giả Phù-di có ý như vậy, thuyết như vậy, thì ở giữa chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, từ người đến trời trên thế gian này, Ngài quả là Bậc Tối Thượng. Thưa Tôn giả Phù-di, xin mời ngài thọ trai tại đây luôn.”<br>Tôn giả Phù-di im lặng nhận lời. Sau khi biết Tôn giả Phù-di đã im lặng nhận lời rồi, Vương đồng tử liền từ chỗ ngồi đứng dậy, tự tay múc nước rửa, tự tay bưng hầu các món ngon sạch, mỹ diệu với đủ thức mềm, thức cứng, tự tay châm chước, khiến Tôn giả thọ dùng no đủ.<br>Khi Tôn giả ăn xong, Vương đồng tử thu dọn chén bát, múc nước rửa, rồi lấy một cái giường nhỏ ngồi riêng một bên để nghe pháp.</p>
-<span class="kinh-cite">MA 173 - T26 0710a21–a27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 173 - T26 0710a21–a27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Phù-di trình lại, Thế Tôn gợi bốn ví dụ
@@ -88,7 +88,7 @@ Về đến chỗ Phật, Phù-di đảnh lễ rồi thuật lại hết những
 <p class="han">往詣佛所，稽首佛足，却坐一面，與王童子所共論者盡向佛說。世尊聞已，告曰：「浮彌！何意不為王童子說四喻耶？」尊者浮彌問曰：「世尊！何謂四喻？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vãng nghệ Phật sở, khể thủ Phật túc, khước tọa nhất diện, dữ vương đồng tử sở cộng luận giả tận hướng Phật thuyết. Thế Tôn văn dĩ, cáo viết: “Phù-di! Hà ý bất vi vương đồng tử thuyết tứ dụ da?” Tôn giả Phù-di vấn viết: “Thế Tôn! Hà vị tứ dụ?</p>
 <p class="viet">Tôn giả đi đến chỗ Đức Phật, cúi đầu đảnh lễ sát chân Phật rồi ngồi sang một bên, đem những điều đã bàn luận với Vương đồng tử thuật lại hết với Đức Phật.<br>Đức Thế Tôn nghe xong, nói rằng:<br>“Này Phù-di, sao ngươi không đem bốn ví dụ nói cho Vương đồng tử rõ?”<br>Tôn giả Phù-di hỏi:<br>“Bạch Thế Tôn, bốn ví dụ ấy là những gì?”</p>
-<span class="kinh-cite">MA 173 - T26 0710b01–b04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 173 - T26 0710b01–b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Khuôn chung của bốn ví dụ
@@ -106,14 +106,14 @@ Hai khối dưới trích nguyên văn **khung nguyên lý** (nêu một lần);
 <p class="han">若有沙門、梵志，邪見、邪見定，彼作願行行邪梵行，必不得果，無願、願無願、非有願非無願行邪梵行，必不得果。所以者何？以邪求果，謂無道也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu Sa-môn, Phạm chí, tà kiến, tà kiến định, bỉ tác nguyện hành hành tà phạm hạnh, tất bất đắc quả, vô nguyện, nguyện vô nguyện, phi hữu nguyện phi vô nguyện hành tà phạm hạnh, tất bất đắc quả. Sở dĩ giả hà? Dĩ tà cầu quả, vị vô đạo dã.</p>
 <p class="viet">nếu có Sa-môn, Bà-la-môn tà kiến, tà kiến cố định, người ấy có ước nguyện nhưng tu hành phạm hạnh một cách tà vạy, nên chắc chắn không thể chứng quả. Không có ước nguyện, hoặc vừa có ước nguyện, vừa không có ước nguyện, hoặc chẳng phải có ước nguyện, chẳng phải không có ước nguyện, tu hành phạm hạnh một cách tà vạy, chắc chắn không thể chứng quả. Vì sao vậy? Vì tìm cầu quả vị một cách tà vạy, là không đúng đường lối.</p>
-<span class="kinh-cite">MA 173 - T26 0710b04–b08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 173 - T26 0710b04–b08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Nguyên lý: chánh kiến, chánh cầu thì có quả - MA 173 ¶19</div><div class="kinh-body">
 <p class="han">若有沙門、梵志，正見、正見定，彼作願行行正梵行，彼必得果，無願、願無願、非有願非無願行正梵行，彼必得果。所以者何？以正求果，謂有道也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu Sa-môn, Phạm chí, chính kiến, chính kiến định, bỉ tác nguyện hành hành chính phạm hạnh, bỉ tất đắc quả, vô nguyện, nguyện vô nguyện, phi hữu nguyện phi vô nguyện hành chính phạm hạnh, bỉ tất đắc quả. Sở dĩ giả hà? Dĩ chính cầu quả, vị hữu đạo dã.</p>
 <p class="viet">nếu có Sa-môn, Bà-la-môn chánh kiến, chánh kiến kiên định, người ấy có ước nguyện, tu hành phạm hạnh một cách chân chánh nên tất sẽ chứng quả. Không có ước nguyện, hoặc vừa có ước nguyện, vừa không có ước nguyện, hoặc chẳng phải có ước nguyện, chẳng phải không có ước nguyện, tu hành phạm hạnh một cách chân chánh, thì tất sẽ chứng quả. Vì sao vậy? Vì tìm cầu quả vị một cách chân chánh, là đúng đường lối.</p>
-<span class="kinh-cite">MA 173 - T26 0710b15–b18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 173 - T26 0710b15–b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma173-vi-du-v1.webp" alt="Sơ đồ bốn ví dụ của MA173 theo thứ tự bản Hán: tà cầu (vắt sừng bò, khuấy nước lã, ép cát, dùi củi ướt) không ra kết quả; chánh cầu (vắt vú bò, khuấy lạc, ép mè, dùi củi khô) ra kết quả" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -129,7 +129,7 @@ Người cần sữa mà đi **vắt nơi sừng** con bò thì ngàn lần cũn
 <p class="han">猶如有人欲得乳者，飽飲飼牛而［（殼－一）／牛］牛乳，彼必得乳</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như hữu nhân dục đắc nhũ giả, bão ẩm tự ngưu nhi □ ngưu nhũ, bỉ tất đắc nhũ</p>
 <p class="viet">ví như có người muốn lấy sữa, cho bò ăn uống no nê rồi vắt sữa nơi vú nó thì chắc chắn lấy được sữa.</p>
-<span class="kinh-cite">MA 173 - T26 0710b08–b20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 173 - T26 0710b08–b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
 </div></div>
 
 (Chữ "vắt" trong bản điện tử CBETA là một chữ hiếm không có trong bảng mã, hiển thị theo lối mô tả cấu tạo <span class="han">［（殼－一）／牛］</span> <span class="hanviet-inline">(□)</span>.)
@@ -145,7 +145,7 @@ Người cần **tô** (<span class="han">酥</span>, váng bơ) mà lấy bình
 <p class="han">猶如有人欲得酥者，以器盛酪，以抨抨之，彼必得酥</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như hữu nhân dục đắc tô giả, dĩ khí thịnh lạc, dĩ phanh phanh chi, bỉ tất đắc tô</p>
 <p class="viet">ví như có người muốn có tô, lấy một bình đựng đầy lạc rồi khuấy đều lên thì chắc chắn được tô.</p>
-<span class="kinh-cite">MA 173 - T26 0710c01–c13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 173 - T26 0710c01–c13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Dầu: ép cát (tà) → ép hạt mè (chánh)
@@ -159,7 +159,7 @@ Người cần **dầu** mà đổ đầy **cát** vào đồ ép, rưới nư�
 <p class="han">猶如有人欲得油者，以笮具盛麻子，以煖湯漬而取壓之，彼必得油</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như hữu nhân dục đắc du giả, dĩ □ cụ thịnh ma tử, dĩ noãn thang tí nhi thủ áp chi, bỉ tất đắc du</p>
 <p class="viet">ví như có người muốn có dầu, đổ đầy hạt mè vào đồ ép, rưới nước sôi cho rỉ thấm qua, rồi ép xuống nên chắc chắn có được dầu.</p>
-<span class="kinh-cite">MA 173 - T26 0710c23–0711a08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 173 - T26 0710c23–0711a08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 4. Lửa: dùi củi ướt (tà) → dùi củi khô (chánh)
@@ -173,7 +173,7 @@ Người cần **lửa** mà lấy **củi ướt** làm mồi, dùng dùi ướ
 <p class="han">猶如有人欲得火者，以燥木作火母，以燥鑽鑽，彼必得火</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như hữu nhân dục đắc hỏa giả, dĩ táo mộc tác hỏa mẫu, dĩ táo toản toản, bỉ tất đắc hỏa</p>
 <p class="viet">ví như có người muốn có lửa bèn lấy củi khô làm mồi lửa, dùng dùi khô mà dùi nên chắc chắn có được lửa.</p>
-<span class="kinh-cite">MA 173 - T26 0711a18–0711b02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 173 - T26 0711a18–0711b02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp bốn ví dụ
@@ -193,7 +193,7 @@ Thế Tôn khép lại: nếu Phù-di đem bốn ví dụ này nói cho vương 
 <p class="han">若汝為王童子說此四喻者，王童子聞已必大歡喜，供養於汝，盡其形壽，謂衣被、飲食、臥具、湯藥及餘種種諸生活具。」尊者浮彌白曰：「世尊！我本未曾聞此四喻，何由得說？唯今始從世尊聞之。」佛說如是。尊者浮彌及諸比丘，聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược nhữ vi vương đồng tử thuyết thử tứ dụ giả, vương đồng tử văn dĩ tất đại hoan hỷ, cúng dường ư nhữ, tận kỳ hình thọ, vị y bị, ẩm thực, ngọa cụ, thang dược cập dư chủng chủng chư sinh hoạt cụ.” Tôn giả Phù-di bạch viết: “Thế Tôn! Ngã bản vị tằng văn thử tứ dụ, hà do đắc thuyết? Duy kim thủy tùng Thế Tôn văn chi.” Phật thuyết như thị. Tôn giả Phù-di cập chư Tỳ-kheo, văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">nếu ngươi nói cho Vương đồng tử nghe bốn ví dụ này, Vương đồng tử nghe xong chắc chắn sẽ rất hoan hỷ, cúng dường ngươi suốt đời, như áo, chăn, uống ăn, ngọa cụ, thuốc thang và đủ các thứ nhu dụng khác cho đời sống.”<br>Tôn giả Phù-di thưa:<br>“Bạch Thế Tôn, trước đây con chưa từng được nghe bốn ví dụ này, thì lấy đâu để nói lại. Duy chỉ hôm nay mới được nghe Thế Tôn nói mà thôi.”<br>Phật thuyết giảng như vậy. Tôn giả Phù-di và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 173 - T26 0711b09–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 173 - T26 0711b09–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma173/vi/tue_sy" target="_blank" rel="noopener">ma173/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -26,7 +26,7 @@ Khác với bản Pāḷi (mở ở [Vương Xá](/tra-cuu/rajagaha/)), bản H�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Xá-vệ quốc, tại Thắng Lâm Cấp Cô Độc viên. Nhĩ thời, Tỳ-xá-khư Ưu-bà-di vãng nghệ Pháp Lạc Tỳ-kheo-ni sở, khể thủ lễ túc, khước tọa nhất diện, bạch Pháp Lạc Tỳ-kheo-ni viết: “Hiền thánh! Dục hữu sở vấn, thính ngã vấn da?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Tỳ-xá-khư! Dục vấn tiện vấn, ngã văn dĩ đương tư</p>
 <p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
 <p class="viet">Bấy giờ có bà Ưu-bà-di Tì-xá-khư, đến chỗ Tỳ-kheo-ni Pháp Lạc, cúi đầu lê dưới chân, rồi lui ngồi một bên, thưa rằng:<br>“Bạch Thánh ni, tôi có điều muốn hỏi, mong Thánh ni nghe cho chăng?”<br>Tỳ-kheo-ni Pháp Lạc đáp rằng:<br>“Tì-xá-khư, có điều gì xin cứ hỏi, sau khi nghe xong tôi sẽ suy nghĩ.</p>
-<span class="kinh-cite">MA 210 - T26 0788a16–a20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0788a16–a20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 Toàn kinh là một chuỗi hỏi–đáp theo cùng một khuôn: Tì-xá-khư nêu một câu hỏi, Pháp Lạc đáp, bà tán thán "Hay thay! Hay thay!" (<span class="han">善哉善哉</span> <span class="hanviet-inline">(thiện tai thiện tai)</span>) rồi "hoan hỷ phụng hành" (<span class="han">歡喜奉行</span>), sau đó hỏi tiếp. Công thức tán thán và hoan hỷ ấy lặp lại sau mỗi câu đáp nên bên dưới chỉ trích phần nội dung mỗi câu, không chép lại khuôn tán thán.
@@ -42,7 +42,7 @@ Câu đầu tiên là về "hữu thân" (<span class="han">自身</span> — c�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hiền thánh! Tự thân, thuyết tự thân. Vân hà vi tự thân da?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Thế Tôn thuyết ngũ thịnh ấm, tự thân sắc thịnh ấm, giác, tưởng, hành, thức thịnh ấm, thị vị Thế Tôn thuyết ngũ thịnh ấm</p>
 <p class="viet">Bạch Thánh ni, hữu thân, nói là hữu thân; vậy thế nào là hữu thân?</p>
 <p class="viet">Thế Tôn nói năm thủ uẩn. Hữu thân là năm thủ uẩn. Đó là sắc thủ uẩn, là thọ, tưởng, hành, thức thủ uẩn. Đó là năm thủ uẩn được Thế Tôn nói.</p>
-<span class="kinh-cite">MA 210 - T26 0788a21–a24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0788a21–a24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Hữu thân kiến và không thân kiến
@@ -54,7 +54,7 @@ Câu đầu tiên là về "hữu thân" (<span class="han">自身</span> — c�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà vi tự thân kiến da?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Bất đa văn ngu si phàm phu bất kiến thiện tri thức, bất tri thánh pháp, bất ngự thánh pháp, bỉ kiến sắc thị thần, kiến thần hữu sắc, kiến thần trung hữu sắc, kiến sắc trung hữu thần dã. Kiến giác, tưởng, hành, thức thị thần, kiến thần hữu thức, kiến thần trung hữu thức, kiến thức trung hữu thần dã. Thị vị tự thân kiến dã</p>
 <p class="viet">Bạch Thánh ni, sao gọi là hữu thân kiến?</p>
 <p class="viet">Phàm phu ngu si, không đa văn, không gặp thiện tri thức, không biết Thánh pháp, không chế ngự theo Thánh pháp, kẻ ấy thấy sắc là tự ngã, thấy tự ngã có sắc, thấy trong tự ngã có sắc, thấy trong sắc có tự ngã. Thấy thọ, tưởng, hành, thức là ngã, thấy ngã có thức, thấy trong ngã có thức, thấy trong thức có ngã. Đó gọi là tự thân kiến.</p>
-<span class="kinh-cite">MA 210 - T26 0788a26–0788b02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0788a26–0788b02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma210-20-than-kien-v1.webp" alt="Sơ đồ hai mươi thân kiến: năm uẩn (sắc, thọ, tưởng, hành, thức) nhân với bốn lối chấp thần/tự ngã (uẩn là thần, thần có uẩn, trong thần có uẩn, trong uẩn có thần)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -66,7 +66,7 @@ Vô thân kiến là vế ngược: vị Đa văn Thánh đệ tử, gặp thi�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà vô thân kiến da?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Đa văn thánh đệ tử kiến thiện tri thức, tri thánh pháp, thiện ngự thánh pháp, bỉ bất kiến sắc thị thần, bất kiến thần hữu sắc, bất kiến thần trung hữu sắc, bất kiến sắc trung hữu thần dã. Bất kiến giác, tưởng, hành, thức thị thần, bất kiến thần hữu thức, bất kiến thần trung hữu thức, bất kiến thức trung hữu thần dã. Thị vị vô thân kiến dã</p>
 <p class="viet">Bạch Thánh ni, sao gọi là không thân kiến?</p>
 <p class="viet">Đa văn Thánh đệ tử, gặp thiện tri thức, biết Thánh pháp, khéo léo chế ngự trong Thánh pháp, kẻ ấy không thấy sắc là ngã, không thấy ngã có sắc, không thấy trong sắc có ngã, không thấy trong ngã có sắc. Không thấy thọ, tưởng, hành, thức là ngã, không thấy trong ngã có thức, không thấy trong thức có ngã. Đó gọi là không thân kiến.</p>
-<span class="kinh-cite">MA 210 - T26 0788b04–b10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0788b04–b10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Diệt tự thân
@@ -78,7 +78,7 @@ Vô thân kiến là vế ngược: vị Đa văn Thánh đệ tử, gặp thi�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà diệt tự thân da?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Sắc thịnh ấm đoạn vô dư, xả, thổ, tận, bất nhiễm, diệt, tức, một dã. Giác, tưởng, hành, thức thịnh ấm đoạn vô dư, xả, thổ, tận, bất nhiễm, diệt, tức, một dã. Thị vị tự thân diệt</p>
 <p class="viet">Bạch Thánh ni, sao gọi là diệt tự thân?</p>
 <p class="viet">Sắc thủ uẩn bị đoạn trừ không dư tàn, xả, nhả sạch, không ô nhiễm, diệt, tịch tịnh. Thọ, tưởng, hành, thức thủ uẩn bị đoạn trừ không dư tàn, xả, nhả sạch, không ô nhiễm, diệt, tịch tịnh. Đó là tự thân diệt.</p>
-<span class="kinh-cite">MA 210 - T26 0788b12–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0788b12–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Uẩn và thủ uẩn: phân biệt hữu lậu với vô lậu
@@ -90,7 +90,7 @@ Vô thân kiến là vế ngược: vị Đa văn Thánh đệ tử, gặp thi�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ấm thuyết ấm thịnh, ấm thuyết thịnh ấm, ấm tức thị thịnh ấm, thịnh ấm tức thị ấm da? Vi ấm dị, thịnh ấm dị da?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Hoặc ấm tức thị thịnh ấm, hoặc ấm phi thịnh ấm. Vân hà ấm tức thị thịnh ấm? Nhược sắc hữu lậu hữu thọ, giác, tưởng, hành, thức hữu lậu hữu thọ, thị vị ấm tức thị thịnh ấm. Vân hà ấm phi thịnh ấm? Sắc vô lậu vô thọ, giác, tưởng, hành, thức vô lậu vô thọ, thị vị ấm phi thịnh ấm</p>
 <p class="viet">uẩn nói là thủ uẩn, thủ uẩn nói là uẩn. Uẩn tức là thủ uẩn, hay thủ uẩn tức là uẩn? Uẩn khác với thủ uẩn chăng?</p>
 <p class="viet">Hoặc uẩn tức là thủ uẩn. Hoặc uẩn chẳng phải là thủ uẩn. Thế nào là uẩn tức là thủ uẩn? Sắc hữu lậu, được chấp thủ; thọ, tưởng, hành, thức hữu lậu, được chấp thủ, nói uẩn tức là thủ uẩn.<br>“Thế nào nói uẩn tức chẳng phải là thủ uẩn? Sắc vô lậu, không bị chấp thủ, nói uẩn chẳng phải là thủ uẩn.</p>
-<span class="kinh-cite">MA 210 - T26 0788b17–b23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0788b17–b23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Thánh đạo tám chi, ba tụ, và "diệt vô đối"
@@ -102,7 +102,7 @@ Tì-xá-khư hỏi về [Thánh đạo tám chi](/tra-cuu/bat-chanh-dao/); Pháp
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà bát chi thánh đạo da?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Bát chi thánh đạo giả, chính kiến nãi chí chính định, thị vị vi bát, thị vị bát chi thánh đạo</p>
 <p class="viet">Bạch Thánh ni, thế nào là Thánh đạo tám chi?</p>
 <p class="viet">Thánh đạo tám chi là từ chánh kiến đến chánh định là tám. Đó gọi là Thánh đạo tám chi.</p>
-<span class="kinh-cite">MA 210 - T26 0788b25–b27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0788b25–b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 Tám chi ấy là **hữu vi** — pháp do duyên tạo, có thể tu tập, chứ không phải một thực tại bất động.
@@ -112,7 +112,7 @@ Tám chi ấy là **hữu vi** — pháp do duyên tạo, có thể tu tập, ch
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bát chi thánh đạo hữu vi da?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Như thị bát chi thánh đạo hữu vi dã</p>
 <p class="viet">Bạch Thánh ni, Thánh đạo tám chi là hữu vi chăng?</p>
 <p class="viet">Đúng vậy, Thánh đạo tám chi là hữu vi.</p>
-<span class="kinh-cite">MA 210 - T26 0788b29–0788c02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0788b29–0788c02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 Có **ba tụ**: giới tụ, định tụ, tuệ tụ.
@@ -122,7 +122,7 @@ Có **ba tụ**: giới tụ, định tụ, tuệ tụ.
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu kỷ tụ da?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Hữu tam tụ. Giới tụ, định tụ, tuệ tụ</p>
 <p class="viet">Bạch Thánh ni, có bao nhiêu tụ?</p>
 <p class="viet">Có ba tụ là giới tụ, định tụ và tuệ tụ.</p>
-<span class="kinh-cite">MA 210 - T26 0788c04–c05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0788c04–c05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 Quan hệ giữa tám chi và ba tụ: **không phải** tám chi thâu nhiếp ba tụ, mà **ba tụ thâu nhiếp tám chi**. Chỗ này bản Hán khác bản Pāḷi một điểm đáng chú ý: **chánh tinh tấn được xếp vào tuệ tụ** (cùng chánh kiến, chánh tư duy), nên định tụ ở bản Hán chỉ gồm **hai** chi là chánh niệm và chánh định; trong khi bản Pāḷi (MN44) xếp chánh tinh tấn vào định uẩn.
@@ -132,7 +132,7 @@ Quan hệ giữa tám chi và ba tụ: **không phải** tám chi thâu nhiếp 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bát chi thánh đạo nhiếp tam tụ, vi tam tụ nhiếp bát chi thánh đạo da?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Phi bát chi thánh đạo nhiếp tam tụ. Tam tụ nhiếp bát chi thánh đạo. Chính ngữ, chính nghiệp, chính mạng, thử tam đạo chi thánh giới tụ sở nhiếp. Chính niệm, chính định, thử nhị đạo chi thánh định tụ sở nhiếp. Chính kiến, chính chí, chính phương tiện, thử tam đạo chi thánh tuệ tụ sở nhiếp</p>
 <p class="viet">Bạch Thánh ni, Thánh đạo tám chi thâu nhiếp ba tụ hay ba tụ thâu nhiếp Thánh đạo tám chi?</p>
 <p class="viet">Không phải Thánh đạo tám chi thâu nhiếp ba tụ, nhưng ba tụ thâu nhiếp Thánh đạo tám chi. Chánh ngữ, chánh nghiệp, chánh mạng, ba chi Thánh đạo này được nhiếp về Thánh giới tụ. Chánh niệm, chánh định, hai chi này được thâu nhiếp vào Thánh định tụ. Chánh kiến, chánh tư duy, chánh tinh tấn, ba chi này được thâu nhiếp vào Thánh tuệ tụ. Đó là nói rằng không phải Thánh đạo tám chi ba tụ, nhưng ba tụ nhiếp Thánh đạo tám chi.</p>
-<span class="kinh-cite">MA 210 - T26 0788c07–c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0788c07–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma210-ba-tu-v1.webp" alt="Sơ đồ ba tụ thâu nhiếp Thánh đạo tám chi theo bản Hán: giới tụ (chánh ngữ, chánh nghiệp, chánh mạng); định tụ (chánh niệm, chánh định); tuệ tụ (chánh kiến, chánh tư duy, chánh tinh tấn)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -150,7 +150,7 @@ Xen giữa đó, kinh có một câu hỏi ngắn: "diệt" có đối đãi kh�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Diệt hữu đối da?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Diệt vô đối dã</p>
 <p class="viet">Bạch Thánh ni, diệt là hữu đối chăng?</p>
 <p class="viet">Diệt là vô đối.</p>
-<span class="kinh-cite">MA 210 - T26 0788c16–c17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0788c16–c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Sơ thiền năm chi
@@ -162,7 +162,7 @@ Một câu hỏi **không có ở bản Pāḷi**: [Sơ thiền](/tra-cuu/thien-
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sơ thiền hữu kỷ chi da?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Sơ thiền hữu ngũ chi, giác, quán, hỷ, lạc, nhất tâm, thị vị sơ thiền hữu ngũ chi</p>
 <p class="viet">Bạch Thánh ni, Sơ thiền có bao nhiêu chi?</p>
 <p class="viet">Sơ thiền có năm chi là tầm, tứ, hỷ, lạc và nhất tâm. Đó là năm chi của Sơ thiền.</p>
-<span class="kinh-cite">MA 210 - T26 0788c19–c21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0788c19–c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Định: định tướng, định lực, định công, tu định
@@ -174,7 +174,7 @@ Năm câu hỏi gọn về [định](/tra-cuu/chanh-dinh/) được đáp bằng
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà định? Vân hà định tương? Vân hà định lực? Vân hà định công? Vân hà tu định da?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Nhược thiện tâm đắc nhất giả, thị vị định dã. Tứ niệm xứ, thị vị định tương dã. Tứ chính đoạn, thị vị định lực dã. Tứ như ý túc, thị vị định công dã. Nhược tập thử chư thiện pháp phục, sác sác chuyên tu tinh cần giả, thị vị định tu dã</p>
 <p class="viet">Bạch Thánh ni, sao gọi là đoạn, sao gọi là tưởng, sao gọi là định lực, sao gọi là định công, sao gọi là tu định?</p>
 <p class="viet">Nếu có thiện tâm thuần nhất được gọi là định. Bốn niệm xứ được gọi là định tưởng. Bốn chánh đoạn được gọi là định lực. Bốn như ý túc được gọi là định công. Nếu tu tập các thiện pháp này rồi lại thường chuyên tu tập tinh cần, đó gọi là tu định.</p>
-<span class="kinh-cite">MA 210 - T26 0788c23–c28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0788c23–c28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ba pháp rời thân khi chết
@@ -186,7 +186,7 @@ Lại một đoạn **chỉ bản Hán có**: pháp nào lìa đi khiến thân 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu kỷ pháp sinh thân tử dĩ, thân khí trủng gian, như mộc vô tình?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Hữu tam pháp sinh thân tử dĩ, thân khí trủng gian, như mộc vô tình. Vân hà vi tam? Nhất giả thọ, nhị giả noãn, tam giả thức, thị vị tam pháp sinh thân tử dĩ</p>
 <p class="viet">Bạch Thánh ni, có bao nhiêu pháp mà sanh thân sau khi chết rồi, thân bị liệng ngoài gò đống như cây gỗ vô tình?</p>
 <p class="viet">Có ba pháp khiến sanh thân sau khi chết, thân bị liệng ngoài gò đống như cây gỗ vô tình. Những gì là ba? Một là tuổi thọ, hai là hơi ấm, ba là thức.</p>
-<span class="kinh-cite">MA 210 - T26 0789a01–a05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0789a01–a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Chết và nhập Diệt tận định khác nhau thế nào
@@ -198,7 +198,7 @@ Người **chết** thì mạng dứt, hơi ấm lìa thân, các căn bại ho�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược tử cập nhập diệt tận định giả, hữu hà sai biệt?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Tử giả thọ mạng diệt ngật, ôn noãn dĩ khứ, chư căn bại hoại. Tỳ-kheo nhập diệt tận định giả, thọ bất diệt ngật, noãn diệc bất khứ, chư căn bất bại hoại</p>
 <p class="viet">Bạch Thánh ni, một người chết và nhập diệt tận định khác nhau như thế nào?</p>
 <p class="viet">Chết là mạng đã dứt, hơi ấm lìa thân, các căn bại hoại. Còn Tỳ-kheo nhập diệt tận định thì tuổi thọ chưa dứt, hơi ấm cũng không lìa thân, các căn không bại hoại. Đó là sự khác biệt giữa một người chết và nhập diệt tận định.</p>
-<span class="kinh-cite">MA 210 - T26 0789a07–a11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0789a07–a11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Diệt tận định và vô tưởng định
@@ -210,7 +210,7 @@ Khác biệt giữa hai định sâu: người nhập **Diệt tận định** t
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược nhập diệt tận định cập nhập vô tưởng định giả, hữu hà sai biệt?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Tỳ-kheo nhập diệt tận định giả, tưởng cập tri diệt. Nhập vô tưởng định giả, tưởng tri bất diệt</p>
 <p class="viet">Bạch Thánh ni, một người diệt tận định và một người nhập vô tưởng định khác nhau thế nào?</p>
 <p class="viet">Một người nhập diệt tận định thì tưởng và tri đều diệt còn một người nhập vô tưởng định thì tưởng và tri không diệt. Đó là sự khác biệt giữa một người nhập diệt tận định và nhập vô tưởng định.</p>
-<span class="kinh-cite">MA 210 - T26 0789a14–a16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0789a14–a16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 Lúc **xuất** cũng khác: người ra khỏi Diệt tận định không khởi ý "Ta từ Diệt tận định ra"; còn người ra khỏi vô tưởng định thì khởi ý nghĩ "Ta là hữu tưởng? Hay ta là vô tưởng?".
@@ -220,7 +220,7 @@ Lúc **xuất** cũng khác: người ra khỏi Diệt tận định không kh�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược tùng diệt tận định khởi cập tùng vô tưởng định khởi giả, hữu hà sai biệt?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Tỳ-kheo tùng diệt tận định khởi thời, bất tác thị niệm: ‘Ngã tùng diệt tận định khởi.’ Tỳ-kheo tùng vô tưởng định khởi thời, tác như thị niệm: ‘Ngã vị hữu tưởng, ngã vị vô tưởng</p>
 <p class="viet">Bạch Thánh ni, một người từ diệt tận định ra và từ vô tưởng định ra, khác nhau như thế nào?</p>
 <p class="viet">Tỳ-kheo từ diệt tận định ra không khởi suy nghĩ này, ‘Ta từ diệt tận định ra.’ Tỳ-kheo khi từ vô tưởng định ra, khởi ý nghĩ này, ‘Ta là hữu tưởng? Hay ta là vô tưởng?’ Đó là sự khác nhau giữa một người từ diệt tận định ra và từ vô tưởng định ra.</p>
-<span class="kinh-cite">MA 210 - T26 0789a19–a23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0789a19–a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Vào và ra Diệt tận định không do "cái tôi"
@@ -232,7 +232,7 @@ Lúc **xuất** cũng khác: người ra khỏi Diệt tận định không kh�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo nhập diệt tận định thời, tác như thị niệm: ‘Ngã nhập diệt tận định da?’” Pháp Lạc Tỳ-kheo-ni đáp viết: “Tỳ-kheo nhập diệt tận định thời, bất tác thị niệm: ‘Ngã nhập diệt tận định.’ Nhiên bản như thị tu tập tâm, dĩ thị cố như thị thú hướng</p>
 <p class="viet">Tỳ-kheo khi nhập diệt tận định có khởi ý nghĩ rằng, ‘Ta nhập diệt tận định’ hay không?</p>
 <p class="viet">Tỳ-kheo khi nhập diệt tận định không khởi ý nghĩ rằng, ‘Ta nhập diệt tận định.’ Nhưng do theo tâm thức đã tu tập từ trước, y như vậy mà tiến tới.</p>
-<span class="kinh-cite">MA 210 - T26 0789a26–0789b01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0789a26–0789b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 Khi **xuất** cũng không khởi ý "Ta ra khỏi định"; việc ra khỏi là do thân này và sáu xứ còn duyên với mạng căn, nên tự ra.
@@ -242,7 +242,7 @@ Khi **xuất** cũng không khởi ý "Ta ra khỏi định"; việc ra khỏi l
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo tùng diệt tận định khởi, tác như thị niệm: ‘Ngã tùng diệt tận định khởi da?’” Pháp Lạc Tỳ-kheo-ni đáp viết: “Tỳ-kheo tùng diệt tận định khởi thời, bất tác thị niệm: ‘Ngã tùng diệt tận định khởi.’ Nhiên nhân thử thân cập lục xứ duyên mạng căn, thị cố tùng định khởi</p>
 <p class="viet">Bạch Thánh ni, tỳ-kheo từ diệt tận định ra có khởi ý nghĩ rằng, ‘Ta từ diệt tận định ra’ hay không?</p>
 <p class="viet">Tỳ-kheo khi từ diệt tận định ra không khởi ý nghĩ, ‘Ta từ diệt tận định ra.’ Nhưng bởi thân này và sáu xứ duyên mạng căn, cho nên từ định mà ra.</p>
-<span class="kinh-cite">MA 210 - T26 0789b03–b06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0789b03–b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ra khỏi định, tâm hướng viễn ly
@@ -254,7 +254,7 @@ Vừa ra khỏi Diệt tận định, tâm Tỳ-kheo **lạc đối với viễn
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo tùng diệt tận định khởi dĩ, tâm hà sở lạc, hà sở thú, hà sở thuận da?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Tỳ-kheo tùng diệt tận định khởi dĩ, tâm lạc ly, thú ly, thuận ly</p>
 <p class="viet">Bạch Thánh ni, Tỳ-kheo từ diệt tận định ra, tâm lạc những gì? Thú hướng những gì? Và thuận những gì?</p>
 <p class="viet">Tỳ-kheo từ diệt tận định ra, tâm lạc đối với viễn ly, thú hướng viễn ly và tùy thuận viễn ly.</p>
-<span class="kinh-cite">MA 210 - T26 0789b09–b11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0789b09–b11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ba thọ và duyên của thọ
@@ -266,7 +266,7 @@ Có ba [thọ](/tra-cuu/tho-vedana/) (bản Hán dịch "giác" <span class="han
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu kỷ giác da?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Hữu tam giác: lạc giác, khổ giác, bất khổ bất lạc giác. Thử hà duyên hữu da? Duyên cánh lạc hữu</p>
 <p class="viet">Bạch Thánh ni, có bao nhiêu thọ?</p>
 <p class="viet">Có ba thọ, là cảm thọ lạc, cảm thọ khổ, cảm thọ không lạc không khổ. Chúng duyên vào đâu mà có? Duyên vào xúc.</p>
-<span class="kinh-cite">MA 210 - T26 0789b13–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0789b13–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Định nghĩa ba thọ
@@ -278,7 +278,7 @@ Mỗi thọ được định nghĩa qua xúc tương ứng: lạc xúc sanh ra c
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà lạc giác? Vân hà khổ giác? Vân hà bất khổ bất lạc giác da?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Nhược lạc cánh lạc sở xúc sinh, thân tâm lạc thiện giác, thị giác vị lạc giác dã. Nhược khổ cánh lạc sở xúc sinh, thân tâm khổ bất thiện giác, thị giác vị khổ giác dã. Nhược bất khổ bất lạc cánh lạc sở xúc sinh, thân tâm bất khổ bất lạc, phi thiện phi bất thiện giác, thị giác vị bất khổ bất lạc giác</p>
 <p class="viet">Bạch Thánh ni, thế nào là cảm thọ lạc? Thế nào là cảm thọ khổ, và thế nào là cảm thọ không khổ không lạc?</p>
 <p class="viet">Nếu lạc được cảm xúc bởi lạc xúc mà sanh, thân và tâm cảm giác rất khoái lạc, thọ này gọi là cảm thọ lạc. Nếu khổ được cảm xúc bởi khổ xúc mà sanh, thân và tâm cảm thọ khổ, không khoái lạc, thọ này gọi là cảm thọ khổ. Nếu không khổ không lạc được cảm xúc bởi xúc không khổ không lạc mà sanh, thân và tâm cảm thọ không khổ không lạc, không phải khoái cảm hay không khoái cảm, thọ này gọi là cảm thọ không lạc không khổ.</p>
-<span class="kinh-cite">MA 210 - T26 0789b17–b23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0789b17–b23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Năm mặt của mỗi thọ: lạc, khổ, vô thường, tai hoạn, sử
@@ -290,7 +290,7 @@ Tì-xá-khư hỏi đủ năm mặt (lạc, khổ, vô thường, tai hoạn, v�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Lạc giác giả, vân hà lạc? Vân hà khổ? Vân hà vô thường? Vân hà tai hoạn? Vân hà sử da? Khổ giác giả, vân hà lạc? Vân hà khổ? Vân hà vô thường? Vân hà tai hoạn? Vân hà sử da? Bất khổ bất lạc giác giả, vân hà lạc? Vân hà khổ? Vân hà vô thường? Vân hà tai hoạn? Vân hà sử da?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Lạc giác giả, sinh lạc trụ lạc, biến dịch khổ, vô thường giả tức thị tai hoạn, dục sử dã. Khổ giác giả, sinh khổ trụ khổ, biến dịch lạc, vô thường giả tức thị tai hoạn, khuể sử dã. Bất khổ bất lạc giác giả, bất tri khổ, bất tri lạc, vô thường giả tức thị biến dịch, vô minh sử dã</p>
 <p class="viet">Bạch Thánh ni, đối với cảm thọ lạc, thế nào là lạc? Thế nào là khổ? Thế nào là vô thường? Thế nào là tai hoạn? Thế nào là sử?</p>
 <p class="viet">Đối với cảm thọ lạc, sanh là lạc, trụ là lạc; biến dịch là khổ; vô thường tức là tai hoạn, và dục là sử. Đối với cảm thọ khổ, sanh là khổ, trụ là khổ, biến dịch là lạc, vô thường tức là tai hoạn, sân nhuế là sử. Đối với cảm thọ không khổ không lạc, khổ hay lạc không được biết đến, vô thường tức là biến dịch và vô minh là sử vậy.</p>
-<span class="kinh-cite">MA 210 - T26 0789b25–0789c05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0789b25–0789c05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 | Thọ | Trú / sanh | Biến dịch | Sử (tùy miên) |
@@ -312,7 +312,7 @@ Pháp Lạc chặn một hiểu lầm phổ biến: **không phải** cứ lạc
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thiết lạc giác dục sử da? Nhất thiết khổ giác khuể sử da? Nhất thiết bất khổ bất lạc giác vô minh sử da?” Pháp Lạc Tỳ-kheo-ni đáp viết: “Phi nhất thiết lạc giác dục sử dã, phi nhất thiết khổ giác khuể sử dã, phi nhất thiết bất khổ bất lạc giác vô minh sử dã. Vân hà lạc giác phi dục sử da? Nhược Tỳ-kheo ly dục, ly ác bất thiện chi pháp, hữu giác, hữu quán, ly sinh hỷ, lạc, đắc sơ thiền thành tựu du, thị vị lạc giác phi dục sử dã. Sở dĩ giả hà? Thử đoạn dục cố. Vân hà khổ giác phi khuể sử da? Nhược cầu thượng giải thoát lạc, cầu nguyện ấp ấp sinh ưu khổ, thị vị khổ giác phi khuể sử dã. Sở dĩ giả hà? Thử đoạn khuể cố. Vân hà bất khổ bất lạc giác phi vô minh sử da? Lạc diệt, khổ diệt, hỷ, ưu bản dĩ diệt, bất khổ bất lạc, xả, niệm, thanh tịnh, đắc đệ tứ thiền thành tựu du, thị vị bất khổ bất lạc giác phi vô minh sử dã. Sở dĩ giả hà? Thử đoạn vô minh cố</p>
 <p class="viet">Bạch Thánh ni, phải chăng tất cả cảm thọ lạc đều là dục sử? Tất cả cảm thọ khổ đều là nhuế sử? Tất cả cảm thọ không khổ không lạc đều là vô minh sử?</p>
 <p class="viet">Không phải tất cả cảm thọ lạc đều là dục sử, không phải tất cả cảm thọ khổ đều là nhuế sử; không phải tất cả cảm thọ không khổ không lạc đều là vô minh sử. Vì sao cảm thọ lạc không phải là dục sử? Tỳ-kheo ly dục, ly ác bất thiện pháp, có tầm có tứ, hỷ lạc do ly dục sanh, chứng Sơ thiền, thành tựu an trụ. Đó là cảm thọ lạc không phải là dục sử. Vì sao vậy? Vì đã đoạn dục. Vì sao cảm thọ khổ không phải là nhuế sử? Như mong cầu vô thượng giải thoát lạc, do sự nguyện cầu canh cánh mà sanh ra ưu khổ. Đó là cảm thọ khổ không phải là nhuế sử. Vì sao? Vì nó đoạn sân nhuế. Vì sao cảm thọ không khổ không lạc không phải là vô minh sử? Khi lạc diệt, khổ diệt, ưu hỷ trước cũng diệt, không khổ không lạc, xả niệm thanh tịnh, đắc đệ Tứ thiền, thành tựu an trụ. Đó là cảm thọ không khổ không lạc không phải là vô minh sử. Vì sao? Vì nó đoạn vô minh.</p>
-<span class="kinh-cite">MA 210 - T26 0789c07–c20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0789c07–c20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma210-ba-tho-su-v1.webp" alt="Sơ đồ ba thọ, sử ngủ dưới mỗi thọ và lối thoát: lạc thọ – dục sử – Sơ thiền; khổ thọ – sân nhuế sử – ưu cầu giải thoát; không khổ không lạc thọ – vô minh sử – Tứ thiền" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -328,7 +328,7 @@ Tì-xá-khư hỏi tiếp từng cặp "lấy gì làm đối đãi" (cái đố
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Niết-bàn giả hữu hà đối da?” Pháp Lạc Tỳ-kheo-ni cáo viết: “Quân dục vấn vô cùng sự, nhiên quân vấn sự bất năng đắc cùng ngã biên dã. Niết-bàn giả, vô đối dã. Niết-bàn giả, dĩ vô quyến quá, quyến quyến diệt ngật. Dĩ thử nghĩa cố, tùng Thế Tôn hành phạm hạnh</p>
 <p class="viet">Bạch Thánh ni, Niết-bàn đối đãi với cái gì?</p>
 <p class="viet">Ông muốn hỏi những việc vô cùng, nhưng việc ông hỏi không thể cùng tận giới hạn của tôi được. Niết-bàn không có đối đãi. Niết-bàn không có quái ngại, vượt qua quái ngại, diệt trừ quái ngại, do nghĩa này nên tôi theo Thế Tôn hành phạm hạnh.</p>
-<span class="kinh-cite">MA 210 - T26 0790a14–a18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0790a14–a18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -340,7 +340,7 @@ Nghe xong, Tì-xá-khư khéo léo thọ trì, tụng tập, rồi đứng dậy
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Tỳ-xá-khư Ưu-bà-di văn Pháp Lạc Tỳ-kheo-ni sở thuyết, thiện thọ thiện trì, thiện tụng tập dĩ, tức tùng tọa khởi, khể thủ lễ Pháp Lạc Tỳ-kheo-ni túc, nhiễu tam táp nhi khứ. Ư thị, Pháp Lạc Tỳ-kheo-ni kiến Tỳ-xá-khư Ưu-bà-di khứ hậu bất cửu, vãng nghệ Phật sở, khể thủ Phật túc, khước tọa nhất diện, dữ Tỳ-xá-khư Ưu-bà-di sở cộng luận giả, tận hướng Phật thuyết, xoa thủ hướng Phật, bạch viết: “Thế Tôn! Ngã như thị thuyết, như thị đáp, phi vi vu báng Thế Tôn da? Thuyết chân thật, thuyết như pháp, thuyết pháp thứ pháp da? Ư như pháp trung, phi hữu tương vi, hữu tránh, hữu cữu da</p>
 <p class="viet">Bấy giờ Ưu-bà-di Tì-xá-khư, khi nghe Tỳ-kheo-ni Pháp Lạc nói, khéo léo thọ trì, tụng tập, rồi từ chỗ ngồi đứng dậy, cúi đầu lễ dưới chân Tỳ-kheo-ni Pháp Lạc, đi nhiễu ba vòng rồi lui về.</p>
 <p class="viet">Bấy giờ Tỳ-kheo-ni Pháp Lạc sau khi tiễn Ưu-bà-di Tì-xá-khư đi cách đó không lâu, bà đến chỗ Phật, cúi đầu lễ dưới chân Phật, rồi lui đứng một bên, đem hết những điều thảo luận cùng Ưu-bà-di Tì-xá-khư bạch lại với Phật, chấp tay thưa rằng:<br>“Bạch Thế Tôn, con nói như vậy, đáp như vậy, không vu báng Thế Tôn chăng? Nói chân thật, nói như pháp, không có trái nhau, không có tranh cãi, nhầm lẫn chăng?</p>
-<span class="kinh-cite">MA 210 - T26 0790a18–a27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0790a18–a27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 Thế Tôn ấn chứng: bà **không vu báng**, nói chân thật, nói như pháp, nói theo thứ lớp của pháp, không trái, không tranh, không lỗi; và nếu Tì-xá-khư đem những văn cú ấy đến hỏi Ngài, Ngài cũng sẽ đáp y như vậy. Lời ấn chứng của bậc Đạo Sư cho một vị ni — trong một bản kinh toàn lời của vị ni ấy — là điều hiếm có.
@@ -350,7 +350,7 @@ Thế Tôn ấn chứng: bà **không vu báng**, nói chân thật, nói như p
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo-ni! Nhữ như thị thuyết, như thị đáp, bất vu báng ngã, nhữ thuyết chân thật, thuyết như pháp, thuyết pháp thứ pháp, ư như pháp trung nhi bất tương vi, vô tránh cữu dã. Tỳ-kheo-ni! Nhược Tỳ-xá-khư Ưu-bà-di dĩ thử cú, dĩ thử văn lai vấn ngã giả, ngã vị Tỳ-xá-khư Ưu-bà-di diệc dĩ thử nghĩa, dĩ thử cú, dĩ thử văn nhi đáp bỉ dã. Tỳ-kheo-ni! Thử nghĩa như nhữ sở thuyết, nhữ đương như thị trì. Sở dĩ giả hà? Thử thuyết tức thị nghĩa cố.” Phật thuyết như thị. Pháp Lạc Tỳ-kheo-ni cập chư Tỳ-kheo, văn Phật sở thuyết, hoan hỷ phụng hành</p>
 <p class="viet">Này Tỳ-kheo-ni, cô nói như vậy, đáp như vậy, không vu báng Ta. Cô nói chân thật. Cô nói như pháp. Cô nói theo thứ lớp của pháp. Đối với như pháp, không có chống trái nhau, không tranh, không lỗi vậy. Này Tỳ-kheo-ni, nếu Ưu-bà-di Tì-xá-khư đến hỏi Ta, Ta cũng bằng những văn cú như vậy, Ta cũng trả lời Ưu-bà-di Tì-xá-khư bằng nghĩa này, bằng văn cú này. Này Tỳ-kheo-ni, nghĩa này đúng như ngươi đã nói, ngươi cứ như vậy mà thọ trì. Vì sao, những lời này tức là giáo nghĩa vậy.</p>
 <p class="viet">Phật thuyết như vậy, Tỳ-kheo-ni Pháp Lạc và chư Tỳ-kheo nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 210 - T26 0790a27–0790b06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 210 - T26 0790a27–0790b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma210/vi/tue_sy" target="_blank" rel="noopener">ma210/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -371,7 +371,7 @@ Thế Tôn ấn chứng: bà **không vu báng**, nói chân thật, nói như p
 
 Theo danh mục tương đương của SuttaCentral, MA210 là bản song song Hán tạng của **[MN44 - Tiểu Kinh Phương Quảng](/blog/mn44-tieu-kinh-phuong-quang-culavedalla/)** (Cūḷavedalla Sutta, Pāḷi), cùng một số mảnh Sanskrit và bản Tây Tạng. Bài này đối chiếu chi tiết với **MN44** (bản Pāḷi, đã đăng); các bản Sanskrit/Tây Tạng **chưa đối chiếu**.
 
-| Điểm | MA210 (Hán — Tuệ Sỹ dịch) | MN44 (Pāḷi — Thích Minh Châu dịch) |
+| Điểm | MA210 (Hán — HT. Thích Tuệ Sỹ dịch) | MN44 (Pāḷi — HT. Thích Minh Châu dịch) |
 |---|---|---|
 | Người hỏi | **Nữ** cư sĩ Tì-xá-khư (Ưu-bà-di) | **Nam** cư sĩ Visākha (upāsaka) |
 | Người đáp | Tỳ-kheo-ni Pháp Lạc | Tỷ-kheo-ni Dhammadinnā |

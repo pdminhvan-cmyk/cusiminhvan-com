@@ -9,7 +9,7 @@ tags: ["trung a-hàm", "ma132", "lại-tra-hòa-la", "vua câu-lao-bà", "xuất
 work: "Madhyamāgama (Trung A-hàm)"
 heroImage: "/images/posts/ma132-hero-v1.webp"
 heroAlt: "Tôn giả Lại-tra-hòa-la ôm bát đứng trước nhà cha, từ chối đống vàng bày trên nền — Kinh Lại-tra-hòa-la, MA132"
-source: "SuttaCentral — MA 132 (Trung A-hàm 132, Kinh Lại-tra-hòa-la), Hán tạng Madhyamāgama (Taishō No. 26) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 132 (Trung A-hàm 132, Kinh Lại-tra-hòa-la), Hán tạng Madhyamāgama (Taishō No. 26) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -25,7 +25,7 @@ Kinh mở ra khi Đức Phật đang du hành giữa dân chúng [Câu-lâu-sấ
 <p class="han">我聞如是：一時，佛遊拘樓瘦，與大比丘眾俱，往至鍮蘆吒，住鍮蘆吒村北尸攝惒園中。</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại Câu-lâu-sấu cùng với đại chúng Tỳ-kheo, đi đến Thâu-lô-tra; trú trong vườn Thi-nhiếp-hòa, phía Bắc thôn Thâu-lô-tra.</p>
-<span class="kinh-cite">MA 132 - T26 0623a12–a14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0623a12–a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Nghe đồn Sa-môn Cù-đàm con dòng họ Thích có đủ mười hiệu Như Lai, thuyết pháp "sơ thiện, trung thiện, hậu thiện", các Bà-la-môn và Cư sĩ thôn Thâu-lô-tra kéo nhau đến. Người thì cúi đầu đảnh lễ, người chào hỏi, người chắp tay, người lặng lẽ ngồi xuống; Đức Phật thuyết pháp khuyến phát khát ngưỡng cho họ rồi ngồi im lặng, và họ hoan hỷ ra về.
@@ -37,7 +37,7 @@ Khi mọi người ra về, có một người con trai cư sĩ ở lại không
 <div class="kinh"><div class="kinh-head">Khởi tâm xuất gia - MA 132 ¶5-6</div><div class="kinh-body">
 <p class="han">彼時，賴吒惒羅居士子故坐不起。於是，賴吒惒羅居士子，鍮蘆吒梵志、居士去後不久，即從坐起，偏袒著衣，叉手向佛，白曰：「世尊！如我知佛所說法者，若我在家，為鎖所鎖，不得盡形壽清淨行梵行。世尊！願我得從世尊出家學道而受具足，得作比丘，淨修梵行。」</p>
 <p class="viet">Lúc bấy giờ con trai cư sĩ là Lại-tra-hòa-la vẫn ngồi không đứng dậy. Đến lúc các Bà-la-môn, cư sĩ thôn Thâu-lô-tra ra về chẳng bao lâu, Lại-tra-hòa-la con trai cư sĩ liền rời chỗ ngồi đứng dậy, trịch vai áo, chắp tay hướng về Phật mà bạch rằng:<br>“Bạch Thế Tôn, như con biết, đối với giáo pháp mà Phật đã dạy, nếu con sống tại gia bị tù hãm trong những sự phiền tỏa, không thể trọn đời thanh tịnh tu hành phạm hạnh được. Bạch Thế Tôn, xin cho con được theo Thế Tôn xuất gia học đạo, thọ giới Cụ túc, được làm Tỳ-kheo tịnh tu phạm hạnh.”</p>
-<span class="kinh-cite">MA 132 - T26 0623b06–b12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0623b06–b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Nhưng Thế Tôn đặt ra một điều kiện: phải được cha mẹ cho phép.
@@ -45,7 +45,7 @@ Nhưng Thế Tôn đặt ra một điều kiện: phải được cha mẹ cho p
 <div class="kinh"><div class="kinh-head">Phải được cha mẹ cho phép - MA 132 ¶7-9</div><div class="kinh-body">
 <p class="han">世尊問曰：「居士子！父母聽汝於正法、律中至信、捨家、無家、學道耶？」賴吒惒羅居士子白曰：「世尊！父母未聽我於正法、律中至信、捨家、無家、學道。」世尊告曰：「居士子！若父母不聽汝於正法、律中至信、捨家、無家、學道者，我不得度汝出家學道，亦不得受具足。」</p>
 <p class="viet">“Này con trai Cư sĩ, cha mẹ có cho phép ông ở trong Chánh pháp luật này, chí tín, lìa bỏ gia đình, sống không gia đình học đạo không?”<br>Lại-tra-hòa-la con trai Cư sĩ bạch Phật:<br>“Bạch Thế Tôn, cha mẹ chưa cho con ở trong Chánh pháp luật này chí tín, lìa bỏ gia đình, sống không gia đình học đạo.”<br>Đức Thế Tôn dạy:<br>“Này con trai Cư sĩ, nếu cha mẹ không cho phép ông sống trong Chánh pháp luật này, chí tín, lìa bỏ gia đình, sống không gia đình học đạo, thì Ta không thể độ ông xuất gia học đạo, cũng không thể truyền trao giới Cụ túc.”</p>
-<span class="kinh-cite">MA 132 - T26 0623b12–b18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0623b12–b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Chàng thưa sẽ tìm cách xin cha mẹ, và Thế Tôn đáp "tùy ước muốn của ông".
@@ -57,7 +57,7 @@ Về nhà, Lại-tra-hòa-la thưa lại nguyện vọng ấy với cha mẹ.
 <div class="kinh"><div class="kinh-head">Thưa với cha mẹ - MA 132 ¶12-13</div><div class="kinh-body">
 <p class="han">於是，賴吒惒羅居士子聞佛所說，善受善持，稽首佛足，繞三匝還歸。白曰：「二尊！如我知佛所說法者，若我在家，為鎖所鎖，不得盡形壽清淨行梵行，唯願二尊聽我於正法、律中至信、捨家、無家、學道。」</p>
 <p class="viet">Khi ấy Lại-tra-hòa-la con trai Cư sĩ nghe lời Phật dạy, cẩn thận ghi nhớ, cúi đầu lễ sát chân Phật, đi quanh ba vòng rồi ra về. Về đến nhà, ông thưa với cha mẹ:<br>“Thưa cha mẹ, như con biết, đối với giáo pháp mà Phật đã dạy, nếu con sống tại gia đình, bị tù hãm trong những sự phiền tỏa, không thể trọn đời thanh tịnh tu hành phạm hạnh được. Cúi xin cha mẹ cho con trong Chánh pháp luật này mà chí tín lìa bỏ gia đình, sống không gia đình học đạo.”</p>
-<span class="kinh-cite">MA 132 - T26 0623b21–b26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0623b21–b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Cha mẹ — chỉ có một người con duy nhất — đáp lại bằng tình thương quyết liệt:
@@ -65,7 +65,7 @@ Cha mẹ — chỉ có một người con duy nhất — đáp lại bằng tìn
 <div class="kinh"><div class="kinh-head">Cha mẹ từ chối - MA 132 ¶14-15</div><div class="kinh-body">
 <p class="han">賴吒惒羅父母告曰：「賴吒惒羅！我今唯有汝一子，極愛憐念，意常愛樂，見無厭足，若汝命終，我尚不欲相棄捨也，況生別離不見汝耶？」</p>
 <p class="viet">“Lại-tra-hòa-la, cha mẹ chỉ có một mình con, hết sức yêu thương chiều chuộng, lòng những quyến luyến không kể xiết. Giả sử con có chết đi, cha mẹ còn không muốn rời bỏ, huống gì còn sống mà nỡ lìa xa, không nhìn thấy được mặt sao?”</p>
-<span class="kinh-cite">MA 132 - T26 0623b26–b29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0623b26–b29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Chàng thưa đến lần thứ ba vẫn bị khước từ bằng đúng những lời ấy. Không lay chuyển được cha mẹ, chàng chọn một cách dứt khoát — nằm vật xuống đất, nguyện nhịn ăn cho đến chết hoặc được đi tu:
@@ -73,7 +73,7 @@ Chàng thưa đến lần thứ ba vẫn bị khước từ bằng đúng nhữn
 <div class="kinh"><div class="kinh-head">Nằm xuống thề nhịn ăn - MA 132 ¶20-22</div><div class="kinh-body">
 <p class="han">於是，賴吒惒羅居士子即時臥地：「從今不起，不飲不食，乃至父母聽我於正法、律中至信、捨家、無家、學道。」於是，賴吒惒羅居士子一日不食，至二、三、四、多日不食。</p>
 <p class="viet">“Từ nay con không đứng dậy, không uống, không ăn, cho đến khi nào cha mẹ cho con ở trong Chánh pháp luật này chí tín lìa bỏ gia đình, sống không gia đình học đạo.”<br>Rồi Lại-tra-hòa-la con trai Cư sĩ trải qua một ngày không ăn, cho đến hai ngày, ba ngày, bốn ngày, nhiều ngày không ăn.</p>
-<span class="kinh-cite">MA 132 - T26 0623c07–c11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0623c07–c11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Cha mẹ đến khuyên, nhắc chàng vốn "mềm mại, thân hình đẹp đẽ, quen nằm giường tốt", hãy mau đứng dậy mà hưởng dục lạc, bố thí tu phước, vì "cảnh giới của Thế Tôn rất khó, xuất gia học đạo lại càng khó":
@@ -81,7 +81,7 @@ Cha mẹ đến khuyên, nhắc chàng vốn "mềm mại, thân hình đẹp đ
 <div class="kinh"><div class="kinh-head">Cha mẹ khuyên đứng dậy - MA 132 ¶23</div><div class="kinh-body">
 <p class="han">賴吒惒羅！汝至柔軟，身體極好，常坐臥好床，汝今不知苦耶？賴吒惒羅！汝可速起，行欲布施，快修福業。所以者何？賴吒惒羅！世尊境界甚難甚難，出家學道亦復甚難。」</p>
 <p class="viet">“Lại-tra-hòa-la, người con mềm mại, thân hình đẹp đẽ, thường nằm ngồi trên giường tốt, nay con không biết khổ sao? Lại-tra-hòa-la, con hãy mau đứng dậy, sống đời dục lạc mà bố thí, sung sướng mà tu phước nghiệp. Vì sao? Lại-tra-hòa-la, cảnh giới của Đức Thế Tôn rất khó, rất khó! Xuất gia học đạo lại càng rất khó.”</p>
-<span class="kinh-cite">MA 132 - T26 0623c12–c16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0623c12–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Chàng vẫn nằm im lặng không đáp.
@@ -93,7 +93,7 @@ Cha mẹ lần lượt nhờ **thân bằng quyến thuộc cùng các quan viê
 <div class="kinh"><div class="kinh-head">Bạn hữu thuyết phục cha mẹ - MA 132 ¶35-36</div><div class="kinh-body">
 <p class="han">可聽賴吒惒羅於正法、律中至信、捨家、無家、學道，若其樂者，於此生中，故可相見；若不樂者，必自來還歸父母所。今若不聽，定死無疑，當何所益？」</p>
 <p class="viet">“Hai bác nên cho Lại-tra-hòa-la con trai Cư sĩ ở trong Chánh pháp luật này chí tín lìa bỏ gia đình, sống không gia đình học đạo. Nếu anh ấy thích sống như vậy, thì ngay trong đời này còn có thể gặp nhau. Nếu anh ấy chán sống cảnh ấy thì tự nhiên sẽ trở về với cha mẹ. Nay nếu không cho anh ấy đi, nhất định anh ấy sẽ chết, không nghi ngờ gì nữa. Như thế có ích gì?”</p>
-<span class="kinh-cite">MA 132 - T26 0624a08–a11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0624a08–a11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Cha mẹ bằng lòng, với điều kiện: học đạo rồi phải trở về cho gặp.
@@ -101,7 +101,7 @@ Cha mẹ bằng lòng, với điều kiện: học đạo rồi phải trở v�
 <div class="kinh"><div class="kinh-head">Cha mẹ bằng lòng - MA 132 ¶37-38</div><div class="kinh-body">
 <p class="han">我今聽賴吒惒羅於正法、律中至信、捨家、無家、學道，若學道來還，故可見也。」</p>
 <p class="viet">“Chúng tôi nay cho Lại-tra-hòa-la ở trong Chánh pháp luật mà chí tín lìa bỏ gia đình, sống không gia đình học đạo. Nếu học đạo mà vẫn trở về cho chúng tôi gặp.”</p>
-<span class="kinh-cite">MA 132 - T26 0624a13–a14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0624a13–a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Nghe bạn báo tin, Lại-tra-hòa-la vui mừng đứng dậy, bồi dưỡng thân thể, rồi đến thưa Phật rằng đã được cha mẹ cho phép.
@@ -109,7 +109,7 @@ Nghe bạn báo tin, Lại-tra-hòa-la vui mừng đứng dậy, bồi dưỡng 
 <div class="kinh"><div class="kinh-head">Vui mừng về thưa Phật - MA 132 ¶41-42</div><div class="kinh-body">
 <p class="han">賴吒惒羅居士子聞是語已，便大歡喜，生愛生樂，從地而起，漸養其身，身平復已，從鍮蘆吒出，往詣佛所，稽首佛足，白曰：「世尊！父母聽我於正法、律中至信、捨家、無家、學道，唯願世尊！聽從世尊出家學道而受具足，得作比丘。」</p>
 <p class="viet">Lại-tra-hòa-la con trai Cư sĩ nghe như vậy, vui mừng khôn tả, hân hoan, sinh ái, sinh lạc, bèn đứng dậy, dần dần bồi dưỡng thân thể. Khi thân thể đã bình phục, liền rời khỏi thôn Thâu-lô-tra, đi đến chỗ Phật, cúi đầu sát chân Phật, bạch rằng:<br>“Bạch Thế Tôn, cha mẹ đã cho con ở trong Chánh pháp luật này chí tín lìa bỏ gia đình, sống không gia đình học đạo. Ngưỡng mong Thế Tôn cho con được theo Thế Tôn xuất gia học đạo, thọ giới Cụ túc, được làm Tỳ-kheo.”</p>
-<span class="kinh-cite">MA 132 - T26 0624a18–a23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0624a18–a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Xuất gia và chứng quả A-la-hán
@@ -119,7 +119,7 @@ Thế Tôn độ chàng xuất gia, truyền giới Cụ túc, rồi lần lư�
 <div class="kinh"><div class="kinh-head">Chứng quả A-la-hán - MA 132 ¶44</div><div class="kinh-body">
 <p class="han">尊者賴吒惒羅出家學道，受具足已，在遠離獨住，心無放逸，修行精懃，彼在遠離獨住，心無放逸，修行精懃已。族姓子所為剃除鬚髮，著袈裟衣，至信、捨家、無家、學道者，唯無上梵行訖，於現法中自知自覺，自作證成就遊，生已盡，梵行已立，所作已辦，不更受有，知如真。尊者賴吒惒羅知法已，至得阿羅訶。</p>
 <p class="viet">Tôn giả Lại-tra-hòa-la sau khi xuất gia học đạo, thọ giới Cụ túc, sống cô độc ở nơi xa vắng, tâm không phóng dật, tu hành tinh tấn. Do sống cô độc ở nơi xa vắng, tâm không phóng dật, tu hành tinh tấn, ngài đạt đến mục đích mà một thiện nam tử cạo bỏ râu tóc, mặc áo ca-sa, chí tín lìa bỏ gia đình, sống không gia đình học đạo, là chỉ cầu hoàn thành vô thượng phạm hạnh, ở ngay đời hiện tại này tự tri, tự giác, tự chứng ngộ, thành tựu an trụ, biết như thật rằng: “Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa". Tôn giả Lại-tra-hòa-la biết như pháp rồi, cho đến, chứng đắc quả A-la-hán.</p>
-<span class="kinh-cite">MA 132 - T26 0624a27–0624b05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0624a27–0624b05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Xin về thăm cha mẹ
@@ -130,7 +130,7 @@ Khoảng chín mười năm sau khi đắc quả, Tôn giả nhớ lời hứa t
 <p class="han">得阿羅訶已後或九年十年，而作是念：「我本已許出家學道還見父母，我今寧可還赴本要。」於是，尊者賴吒惒羅往詣佛所，稽首佛足，却坐一面，白曰：「世尊！我本有要，出家學道已，還見父母。世尊！我今辭行，往見父母，赴其本要。」</p>
 <p class="viet">Tôn giả Lại-tra-hòa-la, sau khi đắc quả A-la-hán, khoảng chín mười năm trôi qua, bèn nghĩ rằng: “Ngày xưa ta đã hứa xuất gia học đạo rồi sẽ trở về thăm cha mẹ. Ta nay nên trở về để trọn lời hứa đó.”</p>
 <p class="viet">“Bạch Thế Tôn, con trước có lời hứa, là sau khi học đạo rồi, sẽ về thăm cha mẹ. Hôm nay con xin từ giã để về thăm cha mẹ cho trọn lời hứa trước.”</p>
-<span class="kinh-cite">MA 132 - T26 0624b05–b10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0624b05–b10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Thế Tôn biết rõ Tôn giả không thể nào xả giới hoàn tục, nên chấp thuận:
@@ -138,7 +138,7 @@ Thế Tôn biết rõ Tôn giả không thể nào xả giới hoàn tục, nên
 <div class="kinh"><div class="kinh-head">Thế Tôn cho đi - MA 132 ¶48-49</div><div class="kinh-body">
 <p class="han">爾時，世尊便作是念：「此賴吒惒羅族姓子，若使捨戒、罷道行欲如本者，必無是處。」世尊知已，告曰：「汝去！未度者度，未解脫者令得解脫，未滅訖者令得滅訖。賴吒惒羅！今隨汝意。」</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn nghĩ: “Thiện nam tử Lại-tra-hòa-la này, nếu giả sử xả giới, bỏ đạo, sống đời dục lạc như cũ, chắc chắn không có trường hợp đó.” Đức Thế Tôn biết vậy, liền bảo:<br>“Ngươi hãy đi. Những ai chưa được độ, hãy độ; chưa giải thoát, hãy khiến cho giải thoát; chưa tịch diệt, khiến được tịch diệt. Lại-tra-hòa-la, nay tùy ý ngươi.</p>
-<span class="kinh-cite">MA 132 - T26 0624b11–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0624b11–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Tôn giả trở lại thôn Thâu-lô-tra, trú vườn Thi-nhiếp-hòa, rồi vào buổi sáng đắp y ôm bát theo thứ lớp khất thực cho đến tận nhà cha mình.
@@ -150,7 +150,7 @@ Người cha đang chải tóc cạo râu ở cửa. Thấy đứa con trong hì
 <div class="kinh"><div class="kinh-head">Lời rủa của người cha - MA 132 ¶52-53</div><div class="kinh-body">
 <p class="han">此禿沙門為黑所縛，斷種無子，破壞我家。我有一子，極愛憐念，意常忍樂，見無厭足，彼將去度，當莫與食。」</p>
 <p class="viet">“Sa-môn trọc đầu này bị quỷ đen trói chặt, tuyệt chủng không con cái, phá hoại gia đình ta. Ta có một đứa con, hết sức thương yêu chiều chuộng, lòng những quyến luyến không kể xiết, thế mà nó dẫn đi mất. Đừng cho nó ăn!”</p>
-<span class="kinh-cite">MA 132 - T26 0624b25–b28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0624b25–b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Bị rủa xả, Tôn giả lặng lẽ bỏ đi.
@@ -162,7 +162,7 @@ Ngay lúc đó, một nô tỳ trong nhà cha định đem đổ một giỏ đ�
 <div class="kinh"><div class="kinh-head">Xin đồ ăn thiu - MA 132 ¶56-57</div><div class="kinh-body">
 <p class="han">汝妹！若此爛飲食法應棄者，可著我鉢中，我當食之。」</p>
 <p class="viet">“Này cô em, nếu đồ ăn thiu thối này đáng bỏ đi thì nên bỏ vào bát của tôi. Tôi sẽ ăn.”</p>
-<span class="kinh-cite">MA 132 - T26 0624c07–c08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0624c07–c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Khi đổ vào bát, nô tỳ nhận ra Tôn giả qua **hai dấu hiệu**: tiếng nói và tay chân. Bà vội chạy về báo cho cha Tôn giả. Người cha rất đỗi vui mừng, tay trái vén áo, tay phải vuốt râu tóc, đi nhanh đến chỗ con — khi ấy Tôn giả đang quay mặt vào vách ăn đồ ăn thiu. Cha trách sao con lại ăn thứ ấy, sao về đến thôn mà không về nhà cha mẹ; Tôn giả đáp mình đã vào nhà cha nhưng chỉ nhận được lời rủa xả:
@@ -170,7 +170,7 @@ Khi đổ vào bát, nô tỳ nhận ra Tôn giả qua **hai dấu hiệu**: ti�
 <div class="kinh"><div class="kinh-head">Cha trách, Tôn giả đáp - MA 132 ¶62-63</div><div class="kinh-body">
 <p class="han">汝賴吒惒羅！汝至柔軟，身體極好，常食好食，賴吒惒羅！汝云何乃食此臭爛食耶？賴吒惒羅！汝以何意來此鍮蘆吒，而不能還至父母家耶？」尊者賴吒惒羅白曰：「居士！我入父家不得布施，但得嘖［口＊數］：『此禿沙門為黑所縛，斷種無子，破壞我家。我唯有一子，至愛憐念，意常愛樂，見無厭足，彼將去度，當莫與食。』我聞此已，便速出去。」</p>
 <p class="viet">“Lại-tra-hòa-la con, người con rất mềm mại, thân hình đẹp đẽ, thường ăn thức ăn ngon. Lại-tra-hòa-la, tại sao con lại ăn đồ ăn thiu thối như thế? Lại-tra-hòa-la, vì lẽ gì con đã về đến thôn Thâu-lô-tra này mà không về nhà cha mẹ?”<br>Tôn giả Lại-tra-hòa-la thưa rằng:<br>“Thưa Cư sĩ, con đã vào nhà cha, nhưng không được bố thí mà lại bị rủa xả, mắng rằng: ‘Sa-môn trọc đầu này bị quỷ đen trói chặt, tuyệt chủng không con cái, phá hoại gia đình ta. Ta có một đứa con, hết sức thương yêu chiều chuộng, lòng những quyến luyến không kể xiết, thế mà nó dẫn đi mất. Đừng cho nó ăn!’ Con nghe như vậy bèn vội vàng bỏ đi.</p>
-<span class="kinh-cite">MA 132 - T26 0624c18–c25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0624c18–c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Người cha vội xin lỗi hai lần "con hãy tha lỗi!", thú thật mình không biết con đã về, rồi cung kính dìu con vào nhà, trải chỗ mời ngồi.
@@ -184,7 +184,7 @@ Người cha báo mẹ Tôn giả mau sửa soạn cơm nước. Mẹ chàng d�
 <div class="kinh"><div class="kinh-head">Mẹ dồn tiền giục hoàn tục - MA 132 ¶67-69</div><div class="kinh-body">
 <p class="han">賴吒惒羅！是汝母分所有錢財，汝父錢財無量，百千不可復計，今盡付汝。賴吒惒羅！汝可捨戒罷道，行欲布施，快修福業。所以者何？世尊境界甚難甚難，出家學道亦復甚難。」</p>
 <p class="viet">“Lại-tra-hòa-la, đây là phần tiền tài của mẹ. Còn tiền tài của cha con thì nhiều vô lượng trăm ngàn, không thể tính được. Nay giao hết cho con. Lại-tra-hòa-la con, con nên xả giới, bỏ đạo, sống đời dục lạc mà bố thí, sung sướng tu phước nghiệp. Vì sao như vậy? Vì cảnh giới của Thế Tôn rất khó, rất khó! Xuất gia học đạo lại càng rất khó.”</p>
-<span class="kinh-cite">MA 132 - T26 0625a08–a12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0625a08–a12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Tôn giả đáp bằng một hình ảnh dứt khoát — hãy chở đống tiền ấy đổ xuống chỗ sâu sông Hằng:
@@ -192,7 +192,7 @@ Tôn giả đáp bằng một hình ảnh dứt khoát — hãy chở đống ti
 <div class="kinh"><div class="kinh-head">Hãy đổ tiền xuống sông Hằng - MA 132 ¶70-72</div><div class="kinh-body">
 <p class="han">當作新布囊，用盛滿錢，以車載之，至恒伽江，瀉著深處。所以者何？因此錢故，令人憂苦、愁慼、啼哭，不得快樂。」</p>
 <p class="viet">“Nên may bao vải mới, đựng đầy tiền, dùng xe chở đến sông Hằng, đổ xuống chỗ sâu. Vì sao vậy? Vì do tiền này làm cho con người lo khổ, sầu thương, khóc lóc, không được an vui.”</p>
-<span class="kinh-cite">MA 132 - T26 0625a15–a17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0625a15–a17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Thấy phương tiện tiền bạc không lay được con, người mẹ bèn sai **các người vợ cũ** trang điểm bằng thứ ngọc anh lạc mà Tôn giả xưa ưa thích nhất, đến ôm chân chàng mà hỏi:
@@ -200,7 +200,7 @@ Thấy phương tiện tiền bạc không lay được con, người mẹ bèn 
 <div class="kinh"><div class="kinh-head">Các người vợ cũ ôm chân hỏi - MA 132 ¶76-77</div><div class="kinh-body">
 <p class="han">彼時，尊者賴吒惒羅其本婦等即各以先所著瓔珞嚴飾其身，尊者賴吒惒羅本在家時極所愛念。以此瓔珞嚴飾身已，往詣尊者賴吒惒羅所，各抱一足而作是說：「不審賢郎有何天女勝於我者，而令賢郎捨我為彼修梵行耶？」</p>
 <p class="viet">Khi ấy, các cô vợ cũ của Tôn giả Lại-tra-hòa-la liền dùng ngọc anh lạc khi trước trang điểm thân thể, thứ anh lạc mà Tôn giả Lại-tra-hòa-la lúc còn tại gia ưa thích nhất. Dùng loại ngọc đó trang điểm rồi, liền kéo đến bên Tôn giả Lại-tra-hòa-la, mỗi người ôm một chân mà nói như thế này:<br>“Không biết hiền lang có thiên nữ nào đẹp hơn tôi mà khiến cho hiền lang bỏ tôi để tu phạm hạnh vì nàng?”</p>
-<span class="kinh-cite">MA 132 - T26 0625b03–b08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0625b03–b08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Tôn giả đáp rằng chàng tu phạm hạnh không vì thiên nữ nào, mục đích ấy nay đã thành:
@@ -208,7 +208,7 @@ Tôn giả đáp rằng chàng tu phạm hạnh không vì thiên nữ nào, m�
 <div class="kinh"><div class="kinh-head">Không vì thiên nữ nào - MA 132 ¶78-79</div><div class="kinh-body">
 <p class="han">諸妹！當知我不為天女故修於梵行。所為修梵行者，彼義已得，佛教所作，今已成辦。」</p>
 <p class="viet">“Này các cô em, các cô nên biết, tôi không phải vì thiên nữ mà tu phạm hạnh. Sở dĩ tôi tu phạm hạnh, nay đã được mục đích ấy. Những điều Phật dạy, nay tôi đã làm xong.”</p>
-<span class="kinh-cite">MA 132 - T26 0625b09–b11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0625b09–b11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Nghe chàng gọi mình bằng "cô em" — chứ không phải phu quân của họ nữa — các nàng khóc:
@@ -216,7 +216,7 @@ Nghe chàng gọi mình bằng "cô em" — chứ không phải phu quân của 
 <div class="kinh"><div class="kinh-head">Gọi nhau bằng "cô em" - MA 132 ¶80-81</div><div class="kinh-body">
 <p class="han">我非賢郎妹，然賢郎喚我為妹。」</p>
 <p class="viet">Những bà vợ của Tôn giả Lại-tra-hòa-la đứng sang một bên khóc lóc rơi lệ mà nói rằng:<br>“Tôi không phải em gái của hiền lang, nhưng hiền lang lại gọi tôi bằng cô em.”</p>
-<span class="kinh-cite">MA 132 - T26 0625b12–b13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0625b12–b13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Tôn giả quay bảo cha: nếu muốn thí cơm thì đúng giờ mà thí, chớ làm phiền nhiễu nhau:
@@ -224,7 +224,7 @@ Tôn giả quay bảo cha: nếu muốn thí cơm thì đúng giờ mà thí, ch
 <div class="kinh"><div class="kinh-head">Chớ phiền nhiễu nhau - MA 132 ¶82-83</div><div class="kinh-body">
 <p class="han">居士！若施食者便以時施，何為相嬈？」</p>
 <p class="viet">“Thưa Cư sĩ, nếu có thí cơm, đúng giờ thì thí, tại sao làm phiền nhau?”</p>
-<span class="kinh-cite">MA 132 - T26 0625b14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0625b14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Cha mẹ bèn tự tay dâng ngài các món ăn no đủ.
@@ -237,7 +237,7 @@ Thọ trai xong, Tôn giả thuyết pháp cho cha mẹ rồi đứng dậy nói
 <p class="han">尊者賴吒惒羅為父母說法，勸發渴仰，成就歡喜，無量方便為彼說法，勸發渴仰，成就歡喜已，即從坐起立，說頌曰：「觀此嚴飾形，珍寶瓔珞等，右磐縈其髮，紺黛畫眉目。此欺愚癡人，不誑度彼岸，以眾好綵色，莊嚴臭穢身。此欺愚癡人，不誑度彼岸，眾香遍塗體，雌黃黃其足。此欺愚癡人，不誑度彼岸，身服淨妙衣，莊嚴猶幻化。此欺愚癡人，不誑度彼岸，斷絕鹿［革＊玄］繈，及破壞鹿門。我捨離餌去，誰樂於鹿縛。」</p>
 <p class="viet">Tôn giả Lại-tra-hòa-la thuyết pháp cho cha mẹ nghe, khuyến phát khát ngưỡng, thành tựu hoan hỷ. Sau khi bằng vô lượng phương tiện thuyết pháp cho họ, khuyến phát khát ngưỡng, thành tựu hoan hỷ rồi, ngài từ chỗ ngồi đứng dậy, nói tụng rằng:</p>
 <p class="viet">Hãy nhìn hình bóng trang sức này,<br>Trân bảo ngọc ngà và các thứ;<br>Tóc uốn lượn buông xuôi phía hữu;<br>Nốt ruồi xanh, mắt kẻ, mi dài.<br>Trò dối trá gạt người si dại,<br>Nhưng lừa sao được kẻ sang bờ!<br>Với bao nhiêu gấm vóc lụa là,<br>Mong làm đẹp thân hình xú uế.<br>Trò dối trá gạt người si dại;<br>Nhưng lừa sao được kẻ sang bờ!<br>Và bao nhiêu hương liệu bôi xoa,<br>Châm chấm điểm phấn vàng son đỏ.<br>Trò dối trá gạt người si dại;<br>Nhưng lừa sao được kẻ sang bờ!<br>Áo tịnh diệu trang hoàng thân thể;<br>Nhưng nguyên hình huyễn hoặc còn trơ.<br>Trò dối trá gạt người si dại;<br>Nhưng lừa sao được kẻ sang bờ!<br>Khi nai đã đạp tan lưới bẫy,<br>Và phá tung cổng nhốt một đời;<br>Ta bỏ lại miếng mồi, đi mất;<br>Ai yêu gì trói buộc thân nai?</p>
-<span class="kinh-cite">MA 132 - T26 0625b18–0625c02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0625b18–0625c02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Vua Câu-lao-bà tìm đến
@@ -247,7 +247,7 @@ Nói kệ xong, Tôn giả dùng như ý túc nương hư không mà đi, vào r
 <div class="kinh"><div class="kinh-head">Vua mời bằng sự bất tịnh - MA 132 ¶103</div><div class="kinh-body">
 <p class="han">若為家衰故出家學道耶？若為無財物故行學道者，賴吒惒羅！拘牢婆王家多有財物，我出財物與賴吒惒羅，勸賴吒惒羅捨戒罷道，行欲布施，快修福業。所以者何？賴吒惒羅！師教甚難，出家學道亦復甚難。」</p>
 <p class="viet">“Có phải ngài vì gia đình suy sụp mà xuất gia học đạo chăng? Nếu vì không có tài vật nên sống đời học đạo, thì này Lại-tra-hòa-la, trong nhà của Câu-lao-bà vương gia này có nhiều tài vật, tôi sẽ xuất tài vật cho Lại-tra-hòa-la, khuyên Lại-tra-hòa-la xả giới bỏ đạo, sống đời dục lạc mà bố thí, tùy ý tu phước nghiệp. Vì sao như vậy? Lại-tra-hòa-la, giáo pháp của Tôn sư rất khó, xuất gia học đạo lại càng khó hơn”.</p>
-<span class="kinh-cite">MA 132 - T26 0626a04–a09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0626a04–a09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Tôn giả bảo đó là mời bằng **sự bất tịnh**; rồi chỉ cho vua cách mời bằng **sự thanh tịnh** — mời ở lại trong một đất nước an ổn và được ủng hộ như pháp:
@@ -255,7 +255,7 @@ Tôn giả bảo đó là mời bằng **sự bất tịnh**; rồi chỉ cho vu
 <div class="kinh"><div class="kinh-head">Mời bằng sự thanh tịnh - MA 132 ¶107</div><div class="kinh-body">
 <p class="han">大王！應如是語：『賴吒惒羅！我國人民安隱快樂，無恐怖、無鬪諍，亦無棘刺、無苦使役，米穀豐饒，乞食易得，賴吒惒羅住我國中，我當護如法。』大王！如是以淨請我，非以不淨。」</p>
 <p class="viet">“Đại vương, nên nói như thế nầy: ‘Lại-tra-hòa-la, nhân dân trong nước tôi an ổn, sung sướng, không có việc kinh sợ, không có đấu tranh, không có hà khắc, không có khổ nô dịch; lúa gạo đầy đủ, khất thực dễ được. Lại-tra-hòa-la sống trong nước tôi, tôi sẽ ủng hộ như pháp’. Đại vương, nói như vậy gọi là bằng sự thanh tịnh mời tôi, không phải bằng sự bất tịnh mà mời.”</p>
-<span class="kinh-cite">MA 132 - T26 0626a12–a16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0626a12–a16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Khuôn chung của bốn trường hợp suy vi
@@ -265,7 +265,7 @@ Vua nêu một quan niệm rất thành thật: người ta thường chỉ đi 
 <div class="kinh"><div class="kinh-head">Bốn trường hợp suy vi - MA 132 ¶109</div><div class="kinh-body">
 <p class="han">有四種衰，謂衰衰故，剃除鬚髮，著袈裟衣，至信、捨家、無家、學道。云何為四？病衰、老衰、財衰、親衰。</p>
 <p class="viet">“Lại nữa, Lại-tra-hòa-la, có bốn trường hợp suy vi, do suy vi nên cạo bỏ râu tóc, mặc áo ca-sa, chí tín lìa bỏ gia đình, sống không gia đình học đạo. Những gì là bốn? Bệnh suy, lão suy, tài sản suy, thân tộc suy.</p>
-<span class="kinh-cite">MA 132 - T26 0626a21–a23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0626a21–a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 1. Bệnh suy
@@ -273,7 +273,7 @@ Vua nêu một quan niệm rất thành thật: người ta thường chỉ đi 
 <div class="kinh"><div class="kinh-head">Bệnh suy - MA 132 ¶110</div><div class="kinh-body">
 <p class="han">云何病衰？或有一人長病疾患，極重甚苦，彼作是念：『我長病疾患，極重甚苦，我實有欲，不能行欲，我今寧可剃除鬚髮，著袈裟衣，至信、捨家、無家、學道。』彼於後時以病衰故，剃除鬚髮，著袈裟衣，至信、捨家、無家、學道，是為病衰。</p>
 <p class="viet">“Lại-tra-hòa-la, thế nào là bệnh suy? Hoặc có người trường kỳ bị bệnh; bệnh tật rất nặng, quá đau đớn, người ấy nghĩ rằng: ‘Ta trường kỳ bị bệnh; bệnh tật rất nặng, quá đau đớn. Ta thật có dục vọng nhưng không sống đời dục lạc được. Ta nay nên cạo bỏ râu tóc, mặc áo ca-sa, chí tín lìa bỏ gia đình, sống không gia đình học đạo’. Sau đó, người ấy vì bệnh suy nên cạo bỏ râu tóc, mặc áo ca-sa, chí tín lìa bỏ gia đình, sống không gia đình học đạo. Đó gọi là bệnh suy.</p>
-<span class="kinh-cite">MA 132 - T26 0626a23–a28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0626a23–a28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 2. Lão suy
@@ -281,7 +281,7 @@ Vua nêu một quan niệm rất thành thật: người ta thường chỉ đi 
 <div class="kinh"><div class="kinh-head">Lão suy - MA 132 ¶111</div><div class="kinh-body">
 <p class="han">云何老衰？或有一人年耆根熟，壽過垂訖，彼作是念：『我年耆根熟，壽過埀訖，我實有欲，不能行欲，我今寧可剃除鬚髮，著袈裟衣，至信、捨家、無家、學道。』彼於後時以老衰故，剃除鬚髮，著袈裟衣，至信、捨家、無家、學道，是謂老衰。</p>
 <p class="viet">“Lại-tra-hòa-la, thế nào gọi là lão suy? Hoặc có người tuổi già, các căn suy yếu, tuổi thọ gần hết, người ấy nghĩ rằng: ‘Ta tuổi đã già, các căn suy yếu, tuổi thọ gần hết, ta thật có dục vọng nhưng không thể sống đời dục lạc, ta nay nên cạo bỏ râu tóc, mặc áo ca-sa, chí tín lìa bỏ gia đình, sống không gia đình học đạo’. Sau đó, người ấy vì lão suy nên cạo bỏ râu tóc, mặc áo ca-sa, chí tín lìa bỏ gia đình, sống không gia đình học đạo. Đó gọi là lão suy.</p>
-<span class="kinh-cite">MA 132 - T26 0626a28–0626b05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0626a28–0626b05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Tài sản suy
@@ -289,7 +289,7 @@ Vua nêu một quan niệm rất thành thật: người ta thường chỉ đi 
 <div class="kinh"><div class="kinh-head">Tài sản suy - MA 132 ¶112</div><div class="kinh-body">
 <p class="han">云何財衰？或有一人貧窮無力，彼作是念：『我貧窮無力，我今寧可剃除鬚髮，著袈裟衣，至信、捨家、無家、學道。』彼於後時以財衰故，剃除鬚髮，著袈裟衣，至信、捨家、無家、學道，是謂財衰。</p>
 <p class="viet">“Lại-tra-hòa-la, thế nào là tài sản suy? Hoặc có người bần cùng cô thế, người ấy nghĩ rằng: ‘Ta bần cùng cô thế, ta nên cạo bỏ râu tóc, mặc áo ca-sa, chí tín lìa bỏ gia đình, sống không gia đình học đạo’. Sau đó, người ấy vì tài sản suy nên cạo bỏ râu tóc, mặc áo ca-sa, chí tín lìa bỏ gia đình, sống không gia đình học đạo. Đó gọi là tài suy.</p>
-<span class="kinh-cite">MA 132 - T26 0626b05–b09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0626b05–b09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 4. Thân tộc suy
@@ -297,7 +297,7 @@ Vua nêu một quan niệm rất thành thật: người ta thường chỉ đi 
 <div class="kinh"><div class="kinh-head">Thân tộc suy - MA 132 ¶113</div><div class="kinh-body">
 <p class="han">云何親衰？或有一人親里斷種，死亡沒盡，彼作是念：『我親里斷種，死亡沒盡，我今寧可剃除鬚髮，著袈裟衣，至信、捨家、無家、學道。』彼於後時以親衰故，剃除鬚髮，著袈裟衣，至信、捨家、無家、學道，是謂親衰。</p>
 <p class="viet">“Lại-tra-hòa-la, thế nào gọi là thân tộc suy? Hoặc có người bà con tuyệt tự, chết tuyệt, không còn một ai, người ấy nghĩ rằng: ‘Ta nay bà con tuyệt tự, chết tuyệt, không còn một ai. Ta nên cạo bỏ râu tóc, mặc áo ca-sa, chí tín lìa bỏ gia đình, sống không gia đình học đạo’. Sau đó người ấy vì thân suy nên cạo bỏ râu tóc, mặc áo ca-sa, chí tín lìa bỏ gia đình, sống không gia đình học đạo. Đó gọi là thân tộc suy.</p>
-<span class="kinh-cite">MA 132 - T26 0626b10–b14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0626b10–b14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Vua đối chiếu: Lại-tra-hòa-la không thuộc loại nào
@@ -307,7 +307,7 @@ Vua lần lượt chỉ ra Tôn giả **ngược hẳn** với cả bốn cảnh
 <div class="kinh"><div class="kinh-head">Không vì tài sản suy - MA 132 ¶116</div><div class="kinh-body">
 <p class="han">此鍮蘆吒第一家、最大家、最勝家、最上家，謂財物也。賴吒惒羅！不以財衰故</p>
 <p class="viet">“Lại-tra-hòa-la ở trong thôn Thâu-lô-tra này, về phần tài vật, gia đình ngài là đệ nhất, là tối đại, là tối thắng, là tối thượng. Như vậy Lại-tra-hòa-la không vì tài sản suy mà cạo bỏ râu tóc</p>
-<span class="kinh-cite">MA 132 - T26 0626b25–b27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0626b25–b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Bà con giàu có của ngài trong rừng Thâu-lô-tra đều còn sống (không thân tộc suy). Không thấy ngài có một suy vi nào, vua gặng hỏi: vậy ngài đã **biết gì, thấy gì, nghe gì** mà xuất gia?
@@ -315,7 +315,7 @@ Bà con giàu có của ngài trong rừng Thâu-lô-tra đều còn sống (kh�
 <div class="kinh"><div class="kinh-head">Biết gì, thấy gì, nghe gì mà xuất gia - MA 132 ¶118</div><div class="kinh-body">
 <p class="han">賴吒惒羅，此四種衰，或有衰者，剃除鬚髮，著袈裟衣，至信、捨家、無家、學道。我見賴吒惒羅都無此衰，可使賴吒惒羅剃除鬚髮，著袈裟衣，至信、捨家、無家、學道。賴吒惒羅！知見何等，為聞何等，剃除鬚髮，著袈裟衣，至信、捨家、無家、學道？」</p>
 <p class="viet">“Lại-tra-hòa-la, đối với bốn trường hợp suy vi ấy, hoặc do một suy vi nào đó nên cạo bỏ râu tóc, mặc áo ca-sa, chí tín lìa bỏ gia đình, sống không gia đình học đạo, nhưng tôi thấy Lại-tra-hòa-la không có một suy vi nào khả dĩ khiến Lại-tra-hòa-la cạo bỏ râu tóc, mặc áo ca-sa, chí tín lìa bỏ gia đình, sống không gia đình học đạo. Lại-tra-hòa-la hiểu biết thế nào và được nghe những gì mà cạo bỏ râu tóc, mặc áo ca-sa, chí tín lìa bỏ gia đình, sống không gia đình học đạo?”</p>
-<span class="kinh-cite">MA 132 - T26 0626c02–c07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0626c02–c07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp bốn trường hợp suy vi
@@ -334,7 +334,7 @@ Tôn giả đáp: ngài xuất gia không vì mất mát nào, mà vì **bốn p
 <div class="kinh"><div class="kinh-head">Bốn pháp về thế gian - MA 132 ¶119-120</div><div class="kinh-body">
 <p class="han">大王！世尊知、見，如來、無所著、等正覺為說四事，我欲忍樂是，我知見聞是，是故剃除鬚髮，著袈裟衣，至信、捨家、無家、學道。云何為四？大王！此世無護，無可依恃，此世一切趣向老法，此世非常，要當捨去，此世無滿，無有厭足，為愛走使。」</p>
 <p class="viet">“Những gì là bốn? Đại vương, thế gian này không được bảo vệ, không đáng nương tựa. Thế gian này nhất thiết phải đi đến sự già nua. Thế gian này không thường, cần phải bỏ đi. Thế gian này không có sự thỏa mãn, không có sự biết đủ, là tôi tớ của ái.”</p>
-<span class="kinh-cite">MA 132 - T26 0626c07–c13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0626c07–c13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Vua chưa hiểu, nên hỏi nghĩa từng pháp; lần nào Tôn giả cũng lấy chính đời vua làm ví dụ, dẫn vua tự rút ra kết luận, rồi vua tán thán "tôi cũng muốn nhẫn lạc điều đó". Trích vế đầu làm khuôn.
@@ -346,7 +346,7 @@ Vua cậy có con cháu, quân đội (voi, ngựa, xe, bộ), người trì ch�
 <div class="kinh"><div class="kinh-head">Không ai thay nhau chịu khổ - MA 132 ¶124-125</div><div class="kinh-body">
 <p class="han">大王！風病發時，生極重甚苦者，大王！爾時可得語彼兒孫、兄弟、象軍、馬軍、車軍、步軍皆能射御，嚴毅勇猛，王子、力士，鍮邏騫提摩訶能伽，占相、策慮、計算、知書、善能談論、君臣、眷屬，持呪知呪，汝等共來暫代我受極重甚苦，令我無病得安樂耶？」拘牢婆王答曰：「不也。所以者何？我自作業，因業緣業，獨受極苦，甚重苦也。」</p>
 <p class="viet">“Đại vương, khi phong bệnh bộc phát rất trầm trọng, rất đau đớn, thì này Đại vương, lúc ấy có thể bảo bọn con cháu, anh em, họ hàng thân thích, tượng quân, xa quân, mã quân, bộ quân, thảy đều giỏi bắn, giỏi chống cự, nghiêm nghị, dõng mãnh như vương tử, lực sĩ, Bát-la-khiên-đề, Ma-ha-năng-già, kẻ xem tướng, kẻ trù mưu, người tính toán, kẻ thông hiểu điển sách, người giỏi đàm luận, quân thần quyến thuộc, kẻ trì chú, người biết chú, rằng ‘Các ngươi hãy đến, tạm thời thay thế ta chịu sự khổ sở đau đớn để ta khỏi bệnh, an lạc’ được chăng?”<br>Vua Câu-lao-bà đáp:<br>“Không được. Vì sao vậy? Tôi tự gây nghiệp; nhân bởi nghiệp, duyên bởi nghiệp, riêng mình chịu khổ sở đau đớn.”</p>
-<span class="kinh-cite">MA 132 - T26 0626c24–0627a03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0626c24–0627a03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Vua nhìn nhận mình tự gây nghiệp, phải tự chịu khổ — nên "thế gian không được bảo vệ, không đáng nương tựa" là đúng.
@@ -358,7 +358,7 @@ Tôn giả hỏi về sức lực thời vua hai mươi bốn, hai mươi lăm t
 <div class="kinh"><div class="kinh-head">Thời trẻ và tuổi tám mươi - MA 132 ¶129-130</div><div class="kinh-body">
 <p class="han">若大王年或二十四、或二十五者，於意云何？爾時速疾何如於今？爾時筋力、形體、顏色何如於今？」拘牢婆王答曰：「賴吒惒羅！若我時年或二十四、或二十五，自憶爾時，速疾、筋力、形體、顏色無勝我者。賴吒惒羅！我今極老，諸根衰熟，壽過垂訖，年滿八十，不復能起。」</p>
 <p class="viet">“Khi tôi còn hai mươi bốn hay hai mươi lăm tuổi, tự nhớ lại thời ấy, sự nhanh nhẹn, gân sức, hình thể, nhan sắc không ai hơn tôi. Lại-tra-hòa-la, tôi nay đã già nua, các căn lụn bại, mạng sống sắp chấm dứt, tuổi đầy tám mươi, đâu có mạnh khỏe như xưa.”</p>
-<span class="kinh-cite">MA 132 - T26 0627a12–a18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0627a12–a18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Vua nay đã tám mươi tuổi, các căn lụn bại — nên "tất cả đi đến già nua" là đúng.
@@ -370,7 +370,7 @@ Tôn giả hỏi: nước [Câu-lâu-sấu](/tra-cuu/kuru/) dồi dào, hậu cu
 <div class="kinh"><div class="kinh-head">Không mang theo qua đời sau - MA 132 ¶134-136</div><div class="kinh-body">
 <p class="han">有豐拘樓國及豐後宮、豐倉庫者，若時有法來不可依，忍樂破壞，一切世無不歸死者。爾時豐拘樓國及豐後宮、豐倉庫者，可得從此世持至後世耶？」拘牢婆王答曰：「不也。所以者何？我獨無二，亦無伴侶從此世至後世也。」</p>
 <p class="viet">“Đại vương, có nước Câu-lâu-sấu dồi dào, hậu cung dồi dào, kho tàng dồi dào, nếu thời gian đã đến, không thể nương tựa, chịu đựng sự tan vỡ, tất cả đời này đều đi đến chỗ diệt vong; lúc đó nước Câu-lâu-sấu dồi dào, hậu cung dồi dào, kho tàng dồi dào, có thể từ đời này mang qua đời sau không?”<br>Vua Câu-lao-bà đáp:<br>“Không được. Vì sao như vậy? Tôi phải đơn độc, cô thân, cũng không bạn bè, từ đời này mà đi đến đời sau.”</p>
-<span class="kinh-cite">MA 132 - T26 0627a29–0627b05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0627a29–0627b05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Vua đáp phải đơn độc đi sang đời sau, không bạn bè — nên "vô thường, cần phải bỏ đi" là đúng.
@@ -383,7 +383,7 @@ Tôn giả hỏi: nếu có người đáng tin từ phương Đông (rồi Nam,
 <p class="han">若於東方有一人來，可信可任，不欺誑世，來語王言：『我從東方來，見彼國土極大富樂，多有人民。大王！可得彼國爾所財物、人民、力役，欲得彼國整御之耶？』」拘牢婆王答曰：「賴吒惒羅！若我知有如是豐國，爾所財物、人民、力役，得彼人民整御治者，我必取之。」</p>
 <p class="viet">“Có nước Câu-lâu-sấu dồi dào và hậu cung dồi dào, kho tàng dồi dào; nếu có một người từ phương Đông đến, đáng tín nhiệm, không lừa dối, nói với vua rằng: Tôi từ phương Đông đến, thấy nước ấy vô cùng giàu có an vui, nhân dân đông đúc. Đại vương, có thể chiếm đọat của cải, nhân dân, lực dịch nước ấy. Vua có muốn đi đánh chiếm nước ấy không?”</p>
 <p class="viet">“Lại-tra-hòa-la, nếu tôi biết có nước nào giàu có của cải, nhân dân, lực dịch như vậy, tôi sẽ đi dánh chiếm nước đó.”</p>
-<span class="kinh-cite">MA 132 - T26 0627b18–b24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0627b18–b24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 Phương nào vua cũng muốn chinh phục — nên "không biết đủ, là tôi tớ của [ái](/tra-cuu/vo-thuong/)" là đúng. Cuối cùng Tôn giả tổng kết bốn việc ấy chính là điều Thế Tôn đã nói cho mình nghe:
@@ -391,7 +391,7 @@ Phương nào vua cũng muốn chinh phục — nên "không biết đủ, là t
 <div class="kinh"><div class="kinh-head">Thế Tôn nói bốn việc này - MA 132 ¶147</div><div class="kinh-body">
 <p class="han">大王！世尊知、見，如來、無所著、等正覺為我說此四事，我知忍樂是，我知見聞是，是故剃除鬚髮，著袈裟衣，至信、捨家、無家、學道。」</p>
 <p class="viet">“Đức Thế Tôn, là đấng đã biết, đã thấy, là Như Lai, Vô Sở Trước, Đẳng Chánh Giác, nói cho tôi nghe bốn việc này. Tôi muốn nhẫn lạc điều đó nên cạo bỏ râu tóc, mặc áo ca-sa, chí tín lìa bỏ gia đình, sống không gia đình học đạo.”</p>
-<span class="kinh-cite">MA 132 - T26 0627c09–c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0627c09–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp bốn pháp
@@ -412,7 +412,7 @@ Tôn giả nói thêm một bài kệ dài tổng kết: người có của mà 
 <p class="viet">Ta thấy người thế gian,<br>Có của, ngu không thí;<br>Được của rồi cầu thêm,<br>Xan tham chứa chất của.<br>Làm vua, được thiên hạ,<br>Chỉnh ngự tùy sức mình.<br>Trong nước không biết đủ,<br>Lại tìm ở nước ngoài.<br>Vua và các nhân dân<br>Chưa thỏa dục, mạng vong.<br>Xỏa tóc, vợ con khóc;<br>Ôi thôi, khổ khó ngăn.<br>Bó chăn đệm chôn cất;<br>Hoặc chất củi hỏa thiêu.<br>Duyên đi đến đời sau;<br>Thiêu rồi vẫn ngu dại.<br>Chết rồi của không theo;<br>Vợ con và nô tỳ,<br>Giàu nghèo đều chung nhau;<br>Ngu, trí, cũng vậy thôi.<br>Người trí chẳng âu lo;<br>Kẻ ngu ôm sầu thảm.<br>Thế nên trí tuệ hơn;<br>Bước về nẻo chánh giác.<br>Chấp chặt theo có Hữu,<br>Kẻ ngu gây hạnh ác.<br>Với pháp, làm phi pháp;<br>Dùng sức cưỡng đoạt người.<br>Kém trí bắt chước theo;<br>Ngu làm nhiều hạnh ác.<br>Nhập thai đến đời sau,<br>Luôn luôn chịu sanh tử.<br>Đã thọ sanh ra đời,<br>Chỉ làm các việc ác.<br>Như giặc bị bắt trói;<br>Tự làm ác hại mình.<br>Chúng sanh này như thế,<br>Cho mãi đến đời sau,<br>Do nghiệp mình đã tạo<br>Tự làm ác hại mình.<br>Như trái chín tự rụng;<br>Già trẻ cũng như vậy.<br>Muốn trang điểm, yêu thích;<br>Tâm hưởng sắc tốt xấu;<br>Bị dục trói buộc hại;<br>Do dục sanh kinh hãi.<br>Vua, tôi thấy giác này,<br>Biết Sa-môn vi diệu.</p>
 <p class="han">尊者賴吒惒羅所說如是。拘牢婆王聞尊者賴吒惒羅所說，歡喜奉行。</p>
 <p class="viet">Tôn giả Lại-tra-hòa-la thuyết như vậy. Vua Câu-lao-bà sau khi nghe lời Tôn giả Lại-tra-hòa-la thuyết xong, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 132 - T26 0627c14–0628a10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 132 - T26 0627c14–0628a10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma132/vi/tue_sy" target="_blank" rel="noopener">ma132/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -431,7 +431,7 @@ Bản Pāḷi tương đương của kinh này là **[MN82 — Kinh Raṭṭhap�
 |---|---|---|
 | Tên nhân vật | Lại-tra-hòa-la; vua Câu-lao-bà; Thâu-lô-tra; Câu-lâu-sấu | Raṭṭhapāla; vua Koravya; Thullakoṭṭhika; Kuru |
 | Thế Tôn ra điều kiện cha mẹ cho phép | Chỉ nêu điều kiện, không dẫn tiền lệ | Nhắc tiền lệ từ khi [Rāhula](/tra-cuu/rahula/) xuất gia |
-| Nhịn ăn | "một ngày… hai, ba, bốn, nhiều ngày không ăn" (không nêu con số chốt) | Nêu rõ "nhịn tới bảy bữa" (bản Việt Minh Châu lược chi tiết này) |
+| Nhịn ăn | "một ngày… hai, ba, bốn, nhiều ngày không ăn" (không nêu con số chốt) | Nêu rõ "nhịn tới bảy bữa" (bản Việt HT. Thích Minh Châu lược chi tiết này) |
 | Người đến khuyên | Hai lớp: thân bằng quyến thuộc + quan viên, rồi thiện tri thức đồng bạn | Bạn hữu (một lớp) |
 | Thứ tự bốn sự suy vi | Bệnh – lão – tài sản – thân tộc | Lão – bệnh – tài sản – thân tộc |
 | Thời gian tu đến khi về thăm | "khoảng chín mười năm" | Không nêu số năm trong chính kinh |
@@ -461,6 +461,6 @@ Ngoài hai bản này, câu chuyện Raṭṭhapāla còn để dấu trong *The
 ## Nguồn tham khảo
 
 - Nguyên văn Hán: [MA 132 — SuttaCentral (Madhyamāgama, Taishō)](https://suttacentral.net/ma132/lzh/taisho)
-- Bản Việt: [Tuệ Sỹ — SuttaCentral](https://suttacentral.net/ma132/vi/tue_sy)
+- Bản Việt: [HT. Thích Tuệ Sỹ — SuttaCentral](https://suttacentral.net/ma132/vi/tue_sy)
 - Bản Pāḷi tương đương: [MN 82 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn82/pli/ms)
 - Bài song tạng trên trang: [MN82 — Kinh Raṭṭhapāla](/blog/mn82-kinh-ratthapala-ratthapala/)

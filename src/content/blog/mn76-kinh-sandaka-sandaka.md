@@ -16,7 +16,7 @@ draft: false
 
 ## Bối cảnh
 
-Bài kinh này đặc biệt ở chỗ **người thuyết không phải Đức Phật mà là [Tôn giả Ānanda](/tra-cuu/ananda/)**, thị giả của Ngài. Bối cảnh là [Kosambī](/tra-cuu/kosambi/) (Kiều-thưởng-di), tại tu viện của trưởng giả Ghosita. Nhân vật đối thoại là **du sĩ Sandaka** (<span class="deva" lang="pi-Deva">परिब्बाजक</span> *paribbājaka* — một tu sĩ lang thang ngoài Phật giáo), đang trú ở hang Pilakkha ("hang cây sung") cùng khoảng năm trăm du sĩ. Sandaka gọi Ānanda là <span class="deva" lang="pi-Deva">भो आनन्द</span> *bho Ānanda* — "Tôn giả Ānanda", cách xưng hô lịch sự giữa những người khác đạo.
+Bài kinh này đặc biệt ở chỗ **người thuyết không phải Đức Phật mà là [Tôn giả Ānanda](/tra-cuu/ananda/)**, thị giả của Ngài. Bối cảnh là [Kosambī](/tra-cuu/kosambi/) (Kiều-thưởng-di), tại tu viện của trưởng giả Ghosita. Nhân vật đối thoại là **du sĩ Sandaka** (<span class="deva" lang="pi-Deva">परिब्बाजक</span> *paribbājaka* — một tu sĩ lang thang ngoài Phật giáo), đang trú ở hang Pilakkha ("hang cây sung") cùng khoảng năm trăm du sĩ. Sandaka gọi Tôn giả Ānanda là <span class="deva" lang="pi-Deva">भो आनन्द</span> *bho Ānanda* — "Tôn giả Ānanda", cách xưng hô lịch sự giữa những người khác đạo.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN76 1–2</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">एवं मे सुतं – एकं समयं भगवा कोसम्बियं विहरति घोसितारामे। तेन खो पन समयेन सन्दको परिब्बाजको पिलक्खगुहायं पटिवसति महतिया परिब्बाजकपरिसाय सद्धिं पञ्‍चमत्तेहि परिब्बाजकसतेहि।</p>
@@ -37,7 +37,7 @@ Khi Ānanda cùng nhiều Tỷ-kheo đến hồ Devakatasobbha để xem hang, c
 
 <img src="/images/posts/mn76-ananda-sandaka-v1.webp" alt="Minh hoạ: Tôn giả Ānanda ngồi đối diện du sĩ Sandaka và chúng du sĩ bên miệng hang đá, giảng pháp buổi chiều" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
-Sandaka xin Ānanda gác lại chuyện đang bàn, giảng cho "pháp của vị Đạo sư mình". Ānanda mở lời: Thế Tôn — bậc Tri Giả, Kiến Giả, A-la-hán, Chánh Đẳng Giác — đã tuyên bố **bốn pháp phi phạm hạnh trú** và **bốn pháp bất an phạm hạnh**; ở đó người có trí không thể sống Phạm hạnh, và nếu sống cũng không thành đạt chánh đạo, pháp và chí thiện (<span class="deva" lang="pi-Deva">ञाय धम्म कुसल</span> *ñāya dhamma kusala*).
+Sandaka xin Tôn giả Ānanda gác lại chuyện đang bàn, giảng cho "pháp của vị Đạo sư mình". Tôn giả Ānanda mở lời: Thế Tôn — bậc Tri Giả, Kiến Giả, A-la-hán, Chánh Đẳng Giác — đã tuyên bố **bốn pháp phi phạm hạnh trú** và **bốn pháp bất an phạm hạnh**; ở đó người có trí không thể sống Phạm hạnh, và nếu sống cũng không thành đạt chánh đạo, pháp và chí thiện (<span class="deva" lang="pi-Deva">ञाय धम्म कुसल</span> *ñāya dhamma kusala*).
 
 ## Khuôn chung của bốn pháp phi phạm hạnh trú
 
@@ -180,7 +180,7 @@ Bốn kiểu này **không hẳn sai về đạo đức** như bốn thuyết tr
 
 ## Con đường khả thí: Như Lai xuất hiện và lộ trình tu chứng
 
-Sandaka hỏi tiếp: vậy *vị Đạo sư nào dạy điều gì* để người có trí sống Phạm hạnh **và thành đạt** được? Ānanda đáp bằng **lộ trình tu chứng tuần tự** — một con đường mà tiêu chuẩn không phải lời tự xưng hay lý luận, mà là **những chứng đắc đặc thù (<span class="deva" lang="pi-Deva">उळारविसेस</span> *uḷāravisesa*) có thể tự mình kiểm nghiệm**. Điệp khúc lặp lại sau mỗi tầng: "nếu một đệ tử chứng được ưu thắng đặc thù như vậy dưới một Đạo sư, thì ở đây người có trí **có thể** sống Phạm hạnh và thành đạt".
+Sandaka hỏi tiếp: vậy *vị Đạo sư nào dạy điều gì* để người có trí sống Phạm hạnh **và thành đạt** được? Tôn giả Ānanda đáp bằng **lộ trình tu chứng tuần tự** — một con đường mà tiêu chuẩn không phải lời tự xưng hay lý luận, mà là **những chứng đắc đặc thù (<span class="deva" lang="pi-Deva">उळारविसेस</span> *uḷāravisesa*) có thể tự mình kiểm nghiệm**. Điệp khúc lặp lại sau mỗi tầng: "nếu một đệ tử chứng được ưu thắng đặc thù như vậy dưới một Đạo sư, thì ở đây người có trí **có thể** sống Phạm hạnh và thành đạt".
 
 <div class="kinh"><div class="kinh-head">Như Lai xuất hiện ở đời - MN76 35–42</div><div class="kinh-body">
 <p class="pali">“Idha, sandaka, tathāgato loke uppajjati arahaṁ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṁ buddho bhagavā …pe…</p>
@@ -212,7 +212,7 @@ Khác hẳn tám trường hợp trước, con đường này đưa ra **thướ
 
 ## Bậc A-la-hán không thể vi phạm năm điều
 
-Sandaka hỏi thêm hai câu rất thiết thực. Thứ nhất: một bậc [A-la-hán](/tra-cuu/a-la-han/) đã đoạn tận lậu hoặc, liệu còn có thể thọ hưởng các dục không? Ānanda trả lời dứt khoát: **không** — vị ấy không thể vi phạm **năm điều**.
+Sandaka hỏi thêm hai câu rất thiết thực. Thứ nhất: một bậc [A-la-hán](/tra-cuu/a-la-han/) đã đoạn tận lậu hoặc, liệu còn có thể thọ hưởng các dục không? Tôn giả Ānanda trả lời dứt khoát: **không** — vị ấy không thể vi phạm **năm điều**.
 
 <div class="kinh"><div class="kinh-head">Năm điều A-la-hán không thể làm - MN76 51</div><div class="kinh-body">
 <p class="pali">“Yo so, sandaka, bhikkhu arahaṁ khīṇāsavo vusitavā katakaraṇīyo ohitabhāro anuppattasadattho parikkhīṇabhavasaṁyojano sammadaññāvimutto, abhabbo so pañcaṭṭhānāni ajjhācarituṁ. Abhabbo khīṇāsavo bhikkhu sañcicca pāṇaṁ jīvitā voropetuṁ, abhabbo khīṇāsavo bhikkhu adinnaṁ theyyasaṅkhātaṁ ādātuṁ, abhabbo khīṇāsavo bhikkhu methunaṁ dhammaṁ paṭisevetuṁ, abhabbo khīṇāsavo bhikkhu sampajānamusā bhāsituṁ, abhabbo khīṇāsavo bhikkhu sannidhikārakaṁ kāme paribhuñjituṁ, seyyathāpi pubbe agāriyabhūto. Yo so, sandaka, bhikkhu arahaṁ khīṇāsavo vusitavā katakaraṇīyo ohitabhāro anuppattasadattho parikkhīṇabhavasaṁyojano sammadaññāvimutto, abhabbo so imāni pañcaṭṭhānāni ajjhācaritun”ti.</p>
@@ -224,7 +224,7 @@ Năm điều ấy là: (1) cố ý sát hại mạng sống chúng sanh, (2) l�
 
 ## Tri kiến giải thoát không hiện diện liên tục: ví dụ người bị chặt tay chân
 
-Câu hỏi thứ hai: tri kiến "các lậu hoặc của ta đã đoạn tận" có **an trú liên tục, không gián đoạn** nơi bậc A-la-hán (cả khi đi, đứng, ngủ, thức) không? Ānanda không trả lời trực tiếp mà dùng một **ảnh dụ**: người bị chặt tay chân không phải lúc nào cũng *đang nghĩ* "tay chân ta bị chặt", nhưng **khi suy xét** thì biết rõ. Bậc A-la-hán cũng vậy — không phải tri kiến ấy thường trực trong từng khoảnh khắc, mà khi hướng tâm suy xét thì biết rõ "lậu hoặc của ta đã đoạn tận".
+Câu hỏi thứ hai: tri kiến "các lậu hoặc của ta đã đoạn tận" có **an trú liên tục, không gián đoạn** nơi bậc A-la-hán (cả khi đi, đứng, ngủ, thức) không? Tôn giả Ānanda không trả lời trực tiếp mà dùng một **ảnh dụ**: người bị chặt tay chân không phải lúc nào cũng *đang nghĩ* "tay chân ta bị chặt", nhưng **khi suy xét** thì biết rõ. Bậc A-la-hán cũng vậy — không phải tri kiến ấy thường trực trong từng khoảnh khắc, mà khi hướng tâm suy xét thì biết rõ "lậu hoặc của ta đã đoạn tận".
 
 <div class="kinh"><div class="kinh-head">Ví dụ người bị chặt tay chân - MN76 52</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘तेन हि, सन्दक, उपमं ते करिस्सामि; उपमायपिधेकच्‍चे विञ्‍ञू पुरिसा भासितस्स अत्थं आजानन्ति। सेय्यथापि, सन्दक, पुरिसस्स हत्थपादा छिन्‍ना; तस्स चरतो चेव तिट्ठतो च सुत्तस्स च जागरस्स च सततं समितं (जानाति – ‘छिन्‍ना मे हत्थपादा’ति, उदाहु पच्‍चवेक्खमानो जानाति – ‘छिन्‍ना मे हत्थपादा’’’ति? ‘‘न खो, भो आनन्द, सो पुरिसो सततं समितं जानाति – ‘छिन्‍ना मे हत्थपादा’ ति।) अपि च खो पन नं पच्‍चवेक्खमानो जानाति – ‘छिन्‍ना मे हत्थपादा’’’ति। ‘‘एवमेव खो, सन्दक, यो सो भिक्खु अरहं खीणासवो वुसितवा कतकरणीयो ओहितभारो अनुप्पत्तसदत्थो परिक्खीणभवसंयोजनो सम्मदञ्‍ञा विमुत्तो तस्स चरतो चेव तिट्ठतो च सुत्तस्स च जागरस्स च सततं समितं (ञाणदस्सनं न पच्‍चुपट्ठितं – ‘खीणा मे आसवा’ति;) अपि च खो पन नं पच्‍चवेक्खमानो जानाति – ‘खीणा मे आसवा’’’ति।</p>
@@ -235,7 +235,7 @@ Câu hỏi thứ hai: tri kiến "các lậu hoặc của ta đã đoạn tận"
 
 ## "Không phải một trăm": bao nhiêu người đã giải thoát
 
-Cuối cùng Sandaka hỏi: trong Pháp–Luật này có bao nhiêu vị "lãnh đạo tối thắng" (<span class="deva" lang="pi-Deva">निय्याता</span> *niyyātā* — người đã đạt cứu cánh, ra khỏi luân hồi)? Ānanda đáp: **không phải một trăm, hai trăm... năm trăm, mà còn nhiều hơn thế**. Chính con số ấy khiến Sandaka kinh ngạc — và điều khiến ông nể phục hơn cả là **cách nói**: Pháp này không tự tán thán mình, không hủy báng người khác, vậy mà vẫn có rất nhiều người giải thoát; trái hẳn với các tà mạng ngoại đạo (<span class="deva" lang="pi-Deva">आजीवक</span> *Ājīvaka*) "tự khen mình chê người" mà chỉ xưng được ba vị.
+Cuối cùng Sandaka hỏi: trong Pháp–Luật này có bao nhiêu vị "lãnh đạo tối thắng" (<span class="deva" lang="pi-Deva">निय्याता</span> *niyyātā* — người đã đạt cứu cánh, ra khỏi luân hồi)? Tôn giả Ānanda đáp: **không phải một trăm, hai trăm... năm trăm, mà còn nhiều hơn thế**. Chính con số ấy khiến Sandaka kinh ngạc — và điều khiến ông nể phục hơn cả là **cách nói**: Pháp này không tự tán thán mình, không hủy báng người khác, vậy mà vẫn có rất nhiều người giải thoát; trái hẳn với các tà mạng ngoại đạo (<span class="deva" lang="pi-Deva">आजीवक</span> *Ājīvaka*) "tự khen mình chê người" mà chỉ xưng được ba vị.
 
 <div class="kinh"><div class="kinh-head">Số người giải thoát và sự tương phản - MN76 53</div><div class="kinh-body">
 <p class="pali">“Na kho, sandaka, ekaṁyeva sataṁ na dve satāni na tīṇi satāni na cattāri satāni na pañca satāni, atha kho bhiyyova ye imasmiṁ dhammavinaye niyyātāro”ti. “Acchariyaṁ, bho ānanda, abbhutaṁ, bho ānanda. Na ca nāma sadhammokkaṁsanā bhavissati, na paradhammavambhanā, āyatane ca dhammadesanā tāva bahukā ca niyyātāro paññāyissanti. Ime panājīvakā puttamatāya puttā attānañceva ukkaṁsenti, pare ca vambhenti tayo ceva niyyātāro paññapenti, seyyathidaṁ— nandaṁ vacchaṁ, kisaṁ saṅkiccaṁ, makkhaliṁ gosālan”ti.</p>
@@ -266,7 +266,7 @@ Thuyết phục bởi bài pháp, du sĩ Sandaka **giải tán đồ chúng củ
 
 **4. Điểm Sandaka nể phục nhất.** Không phải con số người giải thoát, mà **thái độ**: "không tự tán thán pháp mình, không hủy báng pháp người". Chi tiết này cho thấy tiêu chuẩn một giáo pháp đáng tin không chỉ ở nội dung mà còn ở cách nó tự trình bày — không cần hạ thấp người khác để nâng mình.
 
-**5. Vì sao người thuyết là Ānanda chứ không phải Phật.** Bài kinh gián tiếp chứng minh luận điểm của chính nó: một đệ tử (Ānanda), nhờ **đã học và hành** con đường kiểm chứng được, có thể trình bày trọn vẹn giáo pháp mà không cần vị thầy có mặt — đúng như hình ảnh "rất nhiều người đã giải thoát", không chỉ dựa vào một cá nhân.
+**5. Vì sao người thuyết là Tôn giả Ānanda chứ không phải Phật.** Bài kinh gián tiếp chứng minh luận điểm của chính nó: một đệ tử (Ānanda), nhờ **đã học và hành** con đường kiểm chứng được, có thể trình bày trọn vẹn giáo pháp mà không cần vị thầy có mặt — đúng như hình ảnh "rất nhiều người đã giải thoát", không chỉ dựa vào một cá nhân.
 
 ## Đối chiếu các tạng
 

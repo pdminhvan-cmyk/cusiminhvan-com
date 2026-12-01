@@ -13,7 +13,7 @@ faq:
   - { q: "Hiện lượng có chứng minh được cảnh ngoài có thật không?", a: "Tụng 15 nói không. Trong mộng cũng có cảm giác đang thấy trực tiếp. Hơn nữa, khi ý thức nghĩ: tôi đang thấy cái này, thì nhãn thức và cảnh của nó (theo thuyết sát-na) đã diệt rồi." }
   - { q: "Nếu đời sống như mộng, sao ta không biết mình đang mộng?", a: "Tụng 17 đáp: người chưa tỉnh không biết cảnh mộng là không thật. Phàm phu quen nếp phân biệt hư vọng như đang ngủ; chỉ khi có trí vô phân biệt xuất thế mới gọi là thật tỉnh." }
   - { q: "Vì sao luận dẫn chuyện Phật hỏi ông Ưu-ba-ly?", a: "Để chứng minh ý nghiệp có thể gây hại cho người khác: Phật hỏi các khu rừng Đàn-trá-ca... vì sao vắng người, và ông Ưu-ba-ly đáp vì sự phẫn nộ của các vị tiên. Chuyện này có trong Kinh Ưu-ba-ly (MN 56)." }
-source: "CBETA, T31, no. 1590 (Thế Thân tạo, Huyền Trang dịch) · Bản dịch của site"
+source: "CBETA, T31, no. 1590 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) · Bản dịch của site"
 draft: false
 ---
 
@@ -21,7 +21,7 @@ draft: false
 
 ## Bối cảnh
 
-Phần 1 bàn trật tự của kinh nghiệm, phần 2 bàn thánh giáo và cực vi. Phần 3 (tụng 15-23) trả lời các vấn nạn về **nhận thức** (hiện lượng, trí nhớ, mộng và tỉnh), về **đạo đức** (nghiệp sát, ý nghiệp) và về **tha tâm thông**. Phần Việt là **bản dịch của site** từ chữ Hán CBETA (T1590, bản Huyền Trang).
+Phần 1 bàn trật tự của kinh nghiệm, phần 2 bàn thánh giáo và cực vi. Phần 3 (tụng 15-23) trả lời các vấn nạn về **nhận thức** (hiện lượng, trí nhớ, mộng và tỉnh), về **đạo đức** (nghiệp sát, ý nghiệp) và về **tha tâm thông**. Phần Việt là **bản dịch của site** từ chữ Hán CBETA (T1590, bản Ngài Huyền Trang).
 
 ## Tụng 15-16: hiện lượng và trí nhớ
 
@@ -88,7 +88,7 @@ Hai vấn nạn ngắn. Nếu không có người ngoài, sao gần bạn lành 
 <span class="kinh-cite">Hán: CBETA, T31, no. 1590, quyển 1, p. 77a11-a15 (<a href="https://cbetaonline.dila.edu.tw/zh/T1590_001" target="_blank" rel="noopener">CBETA T1590</a>) · Bản dịch của site</span>
 </div></div>
 
-Đây là chỗ luận Đại thừa dẫn thẳng một bài kinh mà ta đọc được trong Nikāya: [MN 56 - Kinh Ưu-ba-ly](/blog/mn56-kinh-uu-ba-ly-upali/). Trong kinh, Đức Phật đối thoại với ông Upāli, đệ tử Ni-kiền-tử, vốn cho rằng thân phạt (thân nghiệp) là nặng nhất. Đức Phật dẫn các khu rừng trở thành hoang vắng vì tâm sân của các vị ẩn sĩ để cho thấy ý nghiệp nặng hơn. Thế Thân dùng cùng câu chuyện cho mục đích khác: nếu ý của người này có thể làm chúng sinh khác chết, thì việc giết hại vẫn thành mà không cần giả định một thân vật chất ngoài thức. Như thế, [nghiệp](/tra-cuu/nghiep/) sát vẫn có quả, đạo đức không bị xóa.
+Đây là chỗ luận Đại thừa dẫn thẳng một bài kinh mà ta đọc được trong Nikāya: [MN 56 - Kinh Ưu-ba-ly](/blog/mn56-kinh-uu-ba-ly-upali/). Trong kinh, Đức Phật đối thoại với ông Upāli, đệ tử Ni-kiền-tử, vốn cho rằng thân phạt (thân nghiệp) là nặng nhất. Đức Phật dẫn các khu rừng trở thành hoang vắng vì tâm sân của các vị ẩn sĩ để cho thấy ý nghiệp nặng hơn. Bồ-tát Thế Thân dùng cùng câu chuyện cho mục đích khác: nếu ý của người này có thể làm chúng sinh khác chết, thì việc giết hại vẫn thành mà không cần giả định một thân vật chất ngoài thức. Như thế, [nghiệp](/tra-cuu/nghiep/) sát vẫn có quả, đạo đức không bị xóa.
 
 ## Tụng 22-23: tha tâm trí và lời kết
 
@@ -142,6 +142,6 @@ Tha tâm trí vẫn biết được tâm người khác, nhưng không như th�
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T31, no. 1590, 唯識二十論, Thế Thân tạo, Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1590_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1590_001</a> (CBETA, CC BY-NC-SA).
+- **Hán văn:** CBETA, T31, no. 1590, 唯識二十論, Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1590_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1590_001</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** bản dịch của site từ chữ Hán CBETA.
 - **Đối chiếu:** MN 56 Upāli, MN 18 Madhupiṇḍika, MN 43 Mahāvedalla.

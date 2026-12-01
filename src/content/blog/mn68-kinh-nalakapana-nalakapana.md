@@ -12,7 +12,7 @@ source: "SuttaCentral — MN 68 (Naḷakapānasutta), Pāḷi Mahāsaṅgīti + 
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Tại Naḷakapāna trong rừng cây Palāsa (xứ Kosala), [Đức Phật](/tra-cuu/duc-phat/) hỏi chúng Tỷ-kheo ba lần rằng các vương tôn trẻ mới xuất gia — [Anuruddha](/tra-cuu/anuruddha/), Nandiya, [Kimbila](/tra-cuu/kimbila/), Bhagu, Kuṇḍadhāna, [Revata](/tra-cuu/revata/), [Ānanda](/tra-cuu/ananda/)… — có hoan hỷ trong Phạm hạnh không, nhưng chúng tăng im lặng. Ngài liền hỏi thẳng Anuruddha, được đáp "thật sự chúng con hoan hỷ", rồi dạy: tuổi trẻ bỏ dục lạc đi tu thì phải chứng cho được **hỷ lạc ly dục**, kẻo **bảy pháp** (dục tham, sân, hôn trầm thụy miên, trạo cử hối quá, nghi, bất lạc, giải đãi) xâm chiếm tâm. Phần sau, Anuruddha hỏi vì sao Như Lai [thọ ký](/tra-cuu/niet-ban/) chỗ tái sinh của đệ tử đã mệnh chung; Phật đáp: không vì danh lợi, mà để người còn sống nghe gương bậc đã khuất rồi **sống lạc trú**. Kinh kê đủ bốn hạng đệ tử (Tỷ-kheo, Tỷ-kheo-ni, nam và nữ cư sĩ) theo các [quả thánh](/tra-cuu/du-luu/).
+> **Tóm tắt nhanh:** Tại Naḷakapāna trong rừng cây Palāsa (xứ Kosala), [Đức Phật](/tra-cuu/duc-phat/) hỏi chúng Tỷ-kheo ba lần rằng các vương tôn trẻ mới xuất gia — [Anuruddha](/tra-cuu/anuruddha/), Nandiya, [Kimbila](/tra-cuu/kimbila/), Bhagu, Kuṇḍadhāna, [Revata](/tra-cuu/revata/), [Tôn giả Ānanda](/tra-cuu/ananda/)… — có hoan hỷ trong Phạm hạnh không, nhưng chúng tăng im lặng. Ngài liền hỏi thẳng Anuruddha, được đáp "thật sự chúng con hoan hỷ", rồi dạy: tuổi trẻ bỏ dục lạc đi tu thì phải chứng cho được **hỷ lạc ly dục**, kẻo **bảy pháp** (dục tham, sân, hôn trầm thụy miên, trạo cử hối quá, nghi, bất lạc, giải đãi) xâm chiếm tâm. Phần sau, Anuruddha hỏi vì sao Như Lai [thọ ký](/tra-cuu/niet-ban/) chỗ tái sinh của đệ tử đã mệnh chung; Phật đáp: không vì danh lợi, mà để người còn sống nghe gương bậc đã khuất rồi **sống lạc trú**. Kinh kê đủ bốn hạng đệ tử (Tỷ-kheo, Tỷ-kheo-ni, nam và nữ cư sĩ) theo các [quả thánh](/tra-cuu/du-luu/).
 
 > 🔗 **Song tạng:** Bản Hán tương đương — [MA77 - Kinh Sa-kê-đế Tam Tộc Tánh Tử (Trung A-hàm 77)](/blog/ma77-kinh-sa-ke-de-tam-toc-tanh-tu-sa-ke-de-tam-toc-tanh-tu-kinh/). Bản Hán MA77 này có thêm hai đoạn mà MN68 không có: **vì sao Như Lai sống nơi rừng vắng** (hai mục đích) và phần dạy **kham nhẫn** nhờ ly dục; ngược lại MN68 có ảnh dụ **cây tala chặt ngọn** và bảy pháp xâm chiếm tâm mà MA77 không nêu.
 
@@ -30,7 +30,7 @@ Kinh xảy ra ở Naḷakapāna, một thị trấn của xứ Kosala, trong khu
 
 <img src="/images/posts/mn68-canh-mo-dau-v1.webp" alt="Minh hoạ: Đức Phật ngồi giữa trời bên hồ Naḷakapāna, dạy một Tỷ-kheo trẻ đang quỳ trước Ngài, giữa rừng cây palāsa trổ hoa đỏ" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
-Bản Việt liệt kê bảy vị: Anuruddha, Nandiya, [Kimbila](/tra-cuu/kimbila/), Bhagu, Kuṇḍadhāna, [Revata](/tra-cuu/revata/), [Ānanda](/tra-cuu/ananda/). Có một chỗ **lệch giữa các bản**: nguyên bản Pāḷi (Mahāsaṅgīti) ở đoạn này ghi <span class="deva" lang="pi-Deva">भद्दियो</span> *bhaddiyo* (Bhaddiya) và *koṇḍañño* (Koṇḍañña) thay cho "Nandiya" và "Kuṇḍadhāna" của bản dịch Việt; [Nandiya](/tra-cuu/nandiya/) và Kimbila là hai vị thường đi cùng Anuruddha trong các kinh khác (như MN31, MN128). Bài này giữ nguyên tên theo bản Việt trong khối trích, và ghi lại điểm lệch để người đọc đối chiếu.
+Bản Việt liệt kê bảy vị: Anuruddha, Nandiya, [Kimbila](/tra-cuu/kimbila/), Bhagu, Kuṇḍadhāna, [Revata](/tra-cuu/revata/), [Tôn giả Ānanda](/tra-cuu/ananda/). Có một chỗ **lệch giữa các bản**: nguyên bản Pāḷi (Mahāsaṅgīti) ở đoạn này ghi <span class="deva" lang="pi-Deva">भद्दियो</span> *bhaddiyo* (Bhaddiya) và *koṇḍañño* (Koṇḍañña) thay cho "Nandiya" và "Kuṇḍadhāna" của bản dịch Việt; [Nandiya](/tra-cuu/nandiya/) và Kimbila là hai vị thường đi cùng Anuruddha trong các kinh khác (như MN31, MN128). Bài này giữ nguyên tên theo bản Việt trong khối trích, và ghi lại điểm lệch để người đọc đối chiếu.
 
 ## Thế Tôn hỏi ba lần, chúng Tỷ-kheo im lặng
 
@@ -241,7 +241,7 @@ Phần [Chú giải](/tra-cuu/lau-hoac/) Pāḷi (Papañcasūdanī) có kể m�
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Anuruddha](/tra-cuu/anuruddha/) · [Nandiya](/tra-cuu/nandiya/) · [Kimbila](/tra-cuu/kimbila/) · [Revata](/tra-cuu/revata/) · [Ānanda](/tra-cuu/ananda/)
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Anuruddha](/tra-cuu/anuruddha/) · [Nandiya](/tra-cuu/nandiya/) · [Kimbila](/tra-cuu/kimbila/) · [Revata](/tra-cuu/revata/) · [Tôn giả Ānanda](/tra-cuu/ananda/)
 - **Thuật ngữ:** [Lậu hoặc (āsava)](/tra-cuu/lau-hoac/) · [Kiết sử](/tra-cuu/kiet-su/) · [Năm triền cái](/tra-cuu/nam-trien-cai/) · [Thiền (jhāna)](/tra-cuu/thien-jhana/) · [A-la-hán](/tra-cuu/a-la-han/) · [Bất Lai](/tra-cuu/bat-lai/) · [Nhất Lai](/tra-cuu/nhat-lai/) · [Dự Lưu](/tra-cuu/du-luu/) · [Niết-bàn](/tra-cuu/niet-ban/)
 - **Dịch giả:** [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/)
 

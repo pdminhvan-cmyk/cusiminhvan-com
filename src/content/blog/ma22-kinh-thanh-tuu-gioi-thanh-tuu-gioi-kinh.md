@@ -1,7 +1,7 @@
 ---
 title: "MA22 - Kinh Thành Tựu Giới (Trung A-hàm 22, tương đương AN5.166)"
 seoTitle: "MA22 - Kinh Thành Tựu Giới: năm pháp trưởng lão"
-description: "Ô-đà-di ba lần bác lời Xá-lợi-phất về định tưởng thọ diệt; Đức Phật quở trách, rồi hỏi Bạch Tịnh năm pháp khiến Tỳ-kheo trưởng lão được kính trọng."
+description: "Ô-đà-di ba lần bác lời Tôn giả Xá-lợi-phất về định tưởng thọ diệt; Đức Phật quở trách, rồi hỏi Bạch Tịnh năm pháp khiến Tỳ-kheo trưởng lão được kính trọng."
 pubDate: 2026-11-30T21:31:00-06:00
 category: "kinh-dien"
 subcategory: "trung-a-ham"
@@ -14,7 +14,7 @@ faq:
   - { q: "Năm pháp khiến Tỳ-kheo trưởng lão được kính trọng là gì?", a: "Theo bản Hán: giữ giới cấm, học rộng nghe nhiều, được bốn tăng thượng tâm (thiền), có trí tuệ thấy sự hưng suy của các pháp, và lậu tận. Không có năm pháp ấy thì chỉ còn tuổi già, tóc bạc, răng rụng." }
   - { q: "MA22 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA22 tương đương đầy đủ với AN5.166 (Nirodha Sutta). Không có kinh Trung Bộ tương đương." }
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma22/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 5. Bài chỉ trích từng đoạn, có ghi trang." }
-source: "CBETA T26 (Trung A-hàm), quyển 5, kinh số 22 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN5.166 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 5, kinh số 22 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN5.166 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Nghiệp tương ứng (MA11-20): bắt đầu từ [MA1
 
 Đức Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Bản Hán ghi <span class="han">成就戒經第二竟</span> <span class="hanviet-inline">(thành tựu giới kinh đệ nhị cánh)</span>, một nghìn bảy trăm bốn mươi sáu chữ. Bài kệ tóm đầu phẩm gọi kinh này là <span class="han">得戒</span> <span class="hanviet-inline">(đắc giới)</span>.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Lời Xá-lợi-phất và lời bác
 
@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">“Nếu Tỳ-kheo thành tựu giới, thành tựu định, thành tựu tuệ thì ngay trong đời hiện tại mà ra vào định tưởng thọ diệt; tất có trường hợp này. Nếu ngay trong đời hiện tại mà không chứng được cứu cánh trí, khi thân hoại mạng chung, vượt qua khỏi trời Đoàn thực, sanh lên các cõi trời Ý sanh, tại các cõi ấy mà ra vào định tướng tri diệt; tất có trường hợp này”.</p>
 <p class="viet">Lúc đó Tôn giả Ô-đà-di cũng hiện diện trong đại chúng. Tôn giả Ô-đà-di nói rằng:</p>
 <p class="viet">“Thưa Tôn giả Xá-lợi-phất, nếu Tỳ-kheo sanh lên các cõi trời ý sanh khác, mà ra vào định tưởng tri diệt; hoàn toàn không có trường hợp ấy”.</p>
-<span class="kinh-cite">MA 22 - T26 0449c09–c16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma22/vi/tue_sy" target="_blank" rel="noopener">ma22/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
+<span class="kinh-cite">MA 22 - T26 0449c09–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma22/vi/tue_sy" target="_blank" rel="noopener">ma22/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
 </div></div>
 
 Hai bên lặp lại ba lần. Không ai lên tiếng bênh, Xá-lợi-phất đi đến chỗ Phật; Ô-đà-di cũng theo đến. Trước mặt Phật, cuộc tranh luận lặp lại thêm ba lần nữa. Lần này Xá-lợi-phất nghĩ <span class="han">我宜默然</span> <span class="hanviet-inline">(ngã nghi mặc nhiên)</span>: ta nên im lặng.
@@ -69,7 +69,7 @@ Hai bên lặp lại ba lần. Không ai lên tiếng bênh, Xá-lợi-phất đ
 <p class="viet">Bấy giờ Tôn giả Ô-đà-di sau khi bị Thế Tôn quở mắng lòng dạ u sầu, cúi đầu im lặng, không còn lời lẽ để biện luận, như có điều suy nghĩ.</p>
 <p class="viet">Đức Thế Tôn sau khi quở mắng Tôn giả Ô-đà-di rồi, nói Tôn giả A-nan rằng:</p>
 <p class="viet">“Khi một Tỳ-kheo trưởng lão là bậc Danh đức Thượng tôn mà bị người khác cật vấn, tại sao ngươi bỏ mặc, không chiếu cố? Ngươi, là người ngu si, không có lòng từ, quay lưng lại với bậc Trưởng lão Thượng tôn Danh đức”.</p>
-<span class="kinh-cite">MA 22 - T26 0450a15–a23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma22/vi/tue_sy" target="_blank" rel="noopener">ma22/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
+<span class="kinh-cite">MA 22 - T26 0450a15–a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma22/vi/tue_sy" target="_blank" rel="noopener">ma22/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
 </div></div>
 
 Rồi Đức Phật nhắc lại đúng lời Xá-lợi-phất và vào thiền thất. A-nan thấy mình bị trách vì việc người khác, nhờ Tôn giả Bạch Tịnh (<span class="han">白淨</span> <span class="hanviet-inline">(bạch tịnh)</span>) chiều nay đứng ra trả lời.
@@ -94,7 +94,7 @@ Câu hỏi tiếp theo mới là chỗ sắc của kinh:
 <p class="viet">“Này Bạch Tịnh, nếu vị Tỳ-kheo Trưởng lão Thượng tôn không có năm pháp này, thì do nghĩa nào để cho các đồng phạm hạnh kính mến tôn trọng?”</p>
 <p class="viet">Tôn giả Bạch Tịnh thưa:</p>
 <p class="viet">“Bạch Thế Tôn, nếu vị Tỳ-kheo trưởng lão thượng tôn không có pháp này, thì thật không còn điều nào khác hơn để cho các đồng phạm hạnh kính mến tôn trọng. Chỉ còn lấy sự già nua, tóc bạc, răng rụng, sức khỏe ngày càng suy tàn, thân còm chân vẹo, cơ thể nặng nề, hơi thở đưa lên, chống gậy mà đi, thịt teo, da nhăn, xù xì như cây gai, các căn rời rụng, nhan sắc xấu xí. Vị ấy nhân những điều này được các đồng phạm hạnh kính mến, tôn trọng”.</p>
-<span class="kinh-cite">MA 22 - T26 0450b29–c07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma22/vi/tue_sy" target="_blank" rel="noopener">ma22/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
+<span class="kinh-cite">MA 22 - T26 0450b29–c07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma22/vi/tue_sy" target="_blank" rel="noopener">ma22/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
 </div></div>
 
 ## Kết kinh
@@ -106,7 +106,7 @@ Câu hỏi tiếp theo mới là chỗ sắc của kinh:
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) như thị. Tôn giả bạch tịnh cập chư Tỳ-kheo, văn Phật sở thuyết, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>
 <p class="viet">“Này Bạch Tịnh, Tỳ-kheo Xá-lợi-phất thành tựu năm pháp này, các ngươi nên kính mến tôn trọng”.</p>
 <p class="viet">Đức Phật thuyết như vậy. Tôn giả Bạch Tịnh và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 22 - T26 0450c26–c28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma22/vi/tue_sy" target="_blank" rel="noopener">ma22/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
+<span class="kinh-cite">MA 22 - T26 0450c26–c28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma22/vi/tue_sy" target="_blank" rel="noopener">ma22/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_005" target="_blank" rel="noopener">CBETA T0026_005</a></span>
 </div></div>
 
 ## Giải thích
@@ -115,7 +115,7 @@ Câu hỏi tiếp theo mới là chỗ sắc của kinh:
 
 **2. A-nan cũng bị quở.** Kinh không chỉ trách người cãi sai mà trách cả người đứng nhìn: <span class="han">縱而不撿</span> <span class="hanviet-inline">(tung (tông, túng, tổng) nhi bất kiểm)</span>. Thấy bậc trưởng lão bị cật vấn mà không can là thiếu lòng từ.
 
-**3. Tuổi tác không phải là lý do.** Đức Phật đồng ý với Bạch Tịnh: không có năm pháp thì chỉ còn tóc bạc, răng rụng, chống gậy mà đi. Rồi Ngài kết rằng Xá-lợi-phất có đủ năm pháp, nên đáng được kính. Đó là câu trả lời gián tiếp cho cuộc tranh luận lúc sáng.
+**3. Tuổi tác không phải là lý do.** Đức Phật đồng ý với Bạch Tịnh: không có năm pháp thì chỉ còn tóc bạc, răng rụng, chống gậy mà đi. Rồi Ngài kết rằng Tôn giả Xá-lợi-phất có đủ năm pháp, nên đáng được kính. Đó là câu trả lời gián tiếp cho cuộc tranh luận lúc sáng.
 
 ## Đối chiếu các tạng
 
@@ -135,9 +135,9 @@ Khác biệt rõ nhất là pháp thứ tư: bản Hán là trí tuệ thấy h�
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Xá-lợi-phất](/tra-cuu/sariputta/) · [A-nan](/tra-cuu/ananda/)
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) · [Tôn giả A-nan](/tra-cuu/ananda/)
 - **Thuật ngữ:** [Định diệt thọ tưởng](/tra-cuu/diet-tho-tuong-dinh/) · [Tam học](/tra-cuu/tam-hoc/) · [Tứ thiền](/tra-cuu/tu-thien/) · [Lậu hoặc](/tra-cuu/lau-hoac/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-2=bối cảnh (tóm), ¶3-6=lời nói và lời bác (trích lần đầu), ¶7-21=lặp ba lần, đến chỗ Phật, lặp lại (tóm), ¶22-29=Phật quở (trích), ¶30-31=A-nan nhờ Bạch Tịnh (tóm), ¶32-40=năm pháp (bảng), ¶41-44=không có năm pháp (trích), ¶45-51=Xá-lợi-phất có năm pháp (tóm), ¶52-53=kết (trích) -->
@@ -147,7 +147,7 @@ Khác biệt rõ nhất là pháp thứ tư: bản Hán là trí tuệ thấy h�
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 5, kinh số 22: [CBETA T0026_005](https://cbetaonline.dila.edu.tw/zh/T0026_005)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma22/vi/tue_sy](https://suttacentral.net/ma22/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma22/vi/tue_sy](https://suttacentral.net/ma22/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma22](https://suttacentral.net/ma22)
 - Pāḷi tương đương: AN5.166, [suttacentral.net/an5.166](https://suttacentral.net/an5.166)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

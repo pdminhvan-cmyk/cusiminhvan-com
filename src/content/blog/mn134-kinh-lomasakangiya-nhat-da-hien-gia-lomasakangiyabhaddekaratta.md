@@ -256,7 +256,7 @@ Theo cước chú của HT. Thích Tuệ Sỹ ở bản Hán, Ban-na được đ
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Lomasakaṅgiya](/tra-cuu/lomasakangiya/) · [Thiên tử Candana](/tra-cuu/candana/) · [Ānanda](/tra-cuu/ananda/) · [Mahākaccāna](/tra-cuu/mahakaccana/)
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Lomasakaṅgiya](/tra-cuu/lomasakangiya/) · [Thiên tử Candana](/tra-cuu/candana/) · [Tôn giả Ānanda](/tra-cuu/ananda/) · [Mahākaccāna](/tra-cuu/mahakaccana/)
 - **Địa danh:** [Sāvatthī (Xá-vệ)](/tra-cuu/savatthi/) · [Kỳ-đà-lâm (Jetavana)](/tra-cuu/ky-vien/) · [Kapilavatthu](/tra-cuu/kapilavatthu/) · [Tam thập tam thiên (Tāvatiṁsa)](/tra-cuu/tavatimsa/)
 - **Thuật ngữ:** [Năm uẩn (pañcakkhandha)](/tra-cuu/ngu-uan/) · [Thân kiến (sakkāyadiṭṭhi)](/tra-cuu/than-kien/) · [Vô văn phàm phu (puthujjana)](/tra-cuu/puthujjana/) · [Bậc Chân nhân (sappurisa)](/tra-cuu/chan-nhan-sappurisa/) · [Vô thường](/tra-cuu/vo-thuong/)
 - **Dịch giả:** [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/)

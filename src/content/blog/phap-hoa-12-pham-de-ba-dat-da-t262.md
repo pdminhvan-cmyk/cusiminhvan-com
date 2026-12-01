@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "pháp hoa", "t262", "đề-bà-đạt-đa", "long 
 work: "Diệu Pháp Liên Hoa Kinh (妙法蓮華經) - phẩm 12"
 heroImage: "/images/posts/dai-thua-phap-hoa-12-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 12/28 - chữ Hán 提婆達多品, nhãn Đại Thừa"
-source: "CBETA, T09, no. 262 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
+source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 ---
 
@@ -57,7 +57,7 @@ Trong Luật tạng Pali (Cullavagga 7), Đề-bà-đạt-đa là người lăn 
 <span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 35c06-c26 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-12-de-ba-dat-da/" target="_blank" rel="noopener">daithua.com</a>)</span>
 </div></div>
 
-Lời của Xá-lợi-phất phản ánh quan niệm phổ biến thời bấy giờ: thân nữ là chướng ngại. Câu chuyện Long nữ đặt quan niệm ấy trước một sự kiện khiến cả hội "yên lặng tin nhận". Chi tiết "biến thành nam tử" thường được các nhà chú giải hiện đại đọc là sự nhượng bộ với quan niệm đương thời, còn điểm chính là: tuổi tác, giới tính hay xuất thân không quyết định khả năng giác ngộ.
+Lời của Tôn giả Xá-lợi-phất phản ánh quan niệm phổ biến thời bấy giờ: thân nữ là chướng ngại. Câu chuyện Long nữ đặt quan niệm ấy trước một sự kiện khiến cả hội "yên lặng tin nhận". Chi tiết "biến thành nam tử" thường được các nhà chú giải hiện đại đọc là sự nhượng bộ với quan niệm đương thời, còn điểm chính là: tuổi tác, giới tính hay xuất thân không quyết định khả năng giác ngộ.
 
 Kinh Pali đã có tiếng nói tương tự. Khi Ma vương chế giễu Tỳ-kheo-ni Somā rằng "trí đàn bà chỉ hai ngón tay", bà đáp: khi tâm đã khéo định, trí tuệ đã hiện khởi, thì thân nữ có can hệ gì (SN 5.2). Trưởng Lão Ni Kệ (Therīgāthā) ghi lại lời của hàng trăm vị ni chứng quả. Viên châu Long nữ dâng có thể hiểu như toàn bộ con người được trao trọn cho đạo - và sự "nhanh" là sự quyết định không do dự của tâm.
 
@@ -66,7 +66,7 @@ Kinh Pali đã có tiếng nói tương tự. Khi Ma vương chế giễu Tỳ-k
 - **Nghịch cảnh là thầy:** người gây khó cho ta là dịp để tu nhẫn và quán tâm, không phải để nuôi oán.
 - **Không ai bị đóng cửa:** cả Đề-bà-đạt-đa lẫn Long nữ đều được nói đến trong lời thọ ký; nghiệp có thể chuyển.
 - **Không phân biệt giới tính, tuổi tác:** như lời Somā (SN 5.2), điều quyết định là tâm định và trí tuệ.
-- **Im lặng tin nhận:** thái độ của Xá-lợi-phất cuối phẩm là bài học khiêm tốn trước định kiến của chính mình.
+- **Im lặng tin nhận:** thái độ của Tôn giả Xá-lợi-phất cuối phẩm là bài học khiêm tốn trước định kiến của chính mình.
 
 ## Tra cứu trong bài
 

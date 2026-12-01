@@ -14,7 +14,7 @@ faq:
   - { q: "Người ngoi lên rồi chìm lại là người thế nào?", a: "Là người đã có tín tâm nơi thiện pháp, đã trì giới, bố thí, đa văn, trí tuệ, nhưng về sau đánh mất tín tâm và các đức ấy, không giữ được bền vững." }
   - { q: "MA4 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA4 tương đương AN7.15 (Udakūpamā Sutta) trong Tăng Chi Bộ, cùng EA39.3 và T29 (Hàm thủy dụ kinh). Không có kinh Trung Bộ tương đương." }
   - { q: "Chữ Hán trong bài lấy từ đâu?", a: "Từ CBETA T26, quyển 1, trang 424a13-425a14. Bản Việt là của Tuệ Sỹ trên SuttaCentral (ma4/vi/tue_sy). Bài trích từng đoạn, có ghi trang." }
-source: "CBETA T26 (Trung A-hàm), quyển 1, tr. 424a13-425a14 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.15 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 1, tr. 424a13-425a14 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.15 (SuttaCentral)"
 draft: false
 ---
 
@@ -37,7 +37,7 @@ Kinh được thuyết tại nước [Xá-vệ](/tra-cuu/savatthi/), trong [rừ
 <p class="viet">Bấy giờ Thế Tôn nói với các Tỳ-kheo:</p>
 <p class="viet">“Ta sẽ giảng cho các ngươi nghe về bảy hạng người ở dưới nước. Các ngươi hãy lắng nghe, lắng nghe, và khéo suy nghĩ!”</p>
 <p class="viet">Bấy giờ các Tỳ-kheo vâng lời lắng nghe.</p>
-<span class="kinh-cite">MA 4 - T26 0424a14–a17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma4/vi/tue_sy" target="_blank" rel="noopener">ma4/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 4 - T26 0424a14–a17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma4/vi/tue_sy" target="_blank" rel="noopener">ma4/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ## Bảy hạng người dưới nước
@@ -48,7 +48,7 @@ Lần nêu thứ nhất là ví dụ thuần túy về người ở dưới nư�
 <p class="han">佛言：「云何為七？或有一人常臥水中；或復有人出水還沒；或復有人出水而住；或復有人出水而住，住已而觀；或復有人出水而住，住已而觀，觀已而渡；或復有人出水而住，住已而觀，觀已而渡，渡已至彼岸；或復有人出水而住，住已而觀，觀已而渡，渡已至彼岸，至彼岸已，謂住岸人。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngôn: “Vân hà vi (vy, vị) thất? Hoặc hữu nhất nhân thường ngọa thủy trung (trúng); hoặc phục (phúc) hữu nhân xuất thủy hoàn một; hoặc phục hữu nhân xuất thủy nhi trụ; hoặc phục hữu nhân xuất thủy nhi trụ, trụ dĩ nhi quán (quan); hoặc phục hữu nhân xuất thủy nhi trụ, trụ dĩ nhi quán, quán dĩ nhi độ; hoặc phục hữu nhân xuất thủy nhi trụ, trụ dĩ nhi quán, quán dĩ nhi độ, độ dĩ chí bỉ ngạn; hoặc phục hữu nhân xuất thủy nhi trụ, trụ dĩ nhi quán, quán dĩ nhi độ, độ dĩ chí bỉ ngạn, chí bỉ ngạn dĩ, vị trụ ngạn nhân.</p>
 <p class="viet">“Những gì là bảy? Hoặc có người nằm mãi dưới nước. Hoặc có một hạng người ngoi lên khỏi nước rồi chìm trở lại. Hoặc có người ngoi lên khỏi nước rồi trụ, trụ rồi nhìn quanh. Hoặc có người ngoi lên khỏi khỏi nước rồi trụ, trụ rồi nhìn quanh, nhìn rồi lội qua. Hoặc có người ngoi lên khỏi khỏi nước rồi trụ; trụ rồi nhìn quanh; nhìn rồi lội qua; lội qua rồi đến bờ bên kia. Hoặc có người ngoi lên khỏi khỏi nước rồi trụ; trụ rồi nhìn quanh; nhìn rồi lội qua; lội qua rồi đến bờ bên kia; đến bờ bên kia rồi được gọi là người đứng trên bờ.</p>
-<span class="kinh-cite">MA 4 - T26 0424a17–a23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma4/vi/tue_sy" target="_blank" rel="noopener">ma4/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 4 - T26 0424a17–a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma4/vi/tue_sy" target="_blank" rel="noopener">ma4/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 Bản Việt ở đoạn này chỉ kê sáu hạng: thiếu hạng thứ ba là người ngoi lên rồi đứng (<span class="han">出水而住</span> <span class="hanviet-inline">(xuất thủy nhi trụ)</span>), dù bản Hán có đủ bảy. Lần nêu thứ hai (¶4-5) lặp lại danh sách ấy và gọi hạng thứ bảy là Bà-la-môn đứng trên bờ (<span class="han">住岸梵志</span> <span class="hanviet-inline">(trụ ngạn Phạm-chí)</span>); lần này bản Việt có đủ bảy hạng. Đức Phật hỏi các Tỳ-kheo có hiểu nghĩa không, và họ thỉnh Ngài giải thích:
@@ -57,7 +57,7 @@ Bản Việt ở đoạn này chỉ kê sáu hạng: thiếu hạng thứ ba là
 <p class="han">時，諸比丘白世尊曰：「世尊為法本，世尊為法主，法由世尊，唯願說之，我等聞已，得廣知義。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, chư Tỳ-kheo bạch Thế Tôn viết: “Thế Tôn vi (vy, vị) pháp bản, Thế Tôn vi pháp chủ, pháp do Thế Tôn, duy nguyện thuyết (duyệt, thuế) chi, ngã đẳng văn dĩ, đắc quảng tri nghĩa. ”</p>
 <p class="viet">“Thế Tôn là gốc của pháp. Thế Tôn là Pháp chủ, pháp do Thế Tôn. Kính mong Thế Tôn nói ra, để chúng con sau khi nghe rồi sẽ hiểu biết rộng rãi ý nghĩa”.</p>
-<span class="kinh-cite">MA 4 - T26 0424b05–b07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma4/vi/tue_sy" target="_blank" rel="noopener">ma4/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 4 - T26 0424b05–b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma4/vi/tue_sy" target="_blank" rel="noopener">ma4/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ## Giải nghĩa từng hạng người
@@ -70,7 +70,7 @@ Mỗi hạng đều kết bằng cùng một câu: thế gian quả thực có h
 <p class="han">「云何有人常臥？謂或有人為不善法之所覆蓋，染汙所染，受惡法報，造生死本，是謂有人常臥。猶人沒溺，臥于水中，我說彼人亦復如是，是謂初水喻人，世間諦如有也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà hữu nhân thường ngọa? Vị hoặc hữu nhân vi (vy, vị) bất thiện pháp chi sở phú (phúc) cái, nhiễm ô sở nhiễm, thọ ác (ố, ô) pháp báo, tạo sinh tử bản, thị vị hữu nhân thường ngọa. Do nhân một nịch, ngọa vu thủy trung (trúng), ngã thuyết (duyệt, thuế) bỉ nhân diệc phục (phúc) như thị, thị vị sơ thủy dụ nhân, thế gian đế như hữu dã.</p>
 <p class="viet">“Thế nào là hạng người nằm mãi? Hoặc có những người bị pháp bất thiện che lấp, bị nhiễm bởi nhiễm ô, thọ quả báo của ác pháp, tạo gốc rễ sanh tử. Đó là hạng người nằm mãi dưới nước. Cũng như người chìm lĩm, nằm luôn dưới nước, Ta nói người kia cũng giống như vậy. Đó là hạng người thứ nhất của ví dụ về nước, thế gian quả thực có hạng người như vậy.</p>
-<span class="kinh-cite">MA 4 - T26 0424b09–b13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma4/vi/tue_sy" target="_blank" rel="noopener">ma4/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 4 - T26 0424b09–b13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma4/vi/tue_sy" target="_blank" rel="noopener">ma4/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ### 2. Người ngoi lên rồi chìm lại
@@ -79,7 +79,7 @@ Mỗi hạng đều kết bằng cùng một câu: thế gian quả thực có h
 <p class="han">「云何有人出已還沒？謂人既出，得信善法，持戒、布施、多聞、智慧，修習善法，彼於後時失信不固，失持戒、布施、多聞、智慧而不堅固，是謂有人出已還沒。猶人溺水，既出還沒，我說彼人亦復如是，是謂第二水喻人，世間諦如有也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà hữu nhân xuất dĩ hoàn một? Vị nhân ký xuất, đắc tín thiện pháp, trì giới, bố thí (thi, dị, thỉ), đa văn, trí tuệ, tu tập thiện pháp, bỉ ư hậu thời thất tín bất cố, thất trì giới, bố thí, đa văn, trí tuệ nhi bất kiên cố, thị vị hữu nhân xuất dĩ hoàn một. Do nhân nịch thủy, ký xuất hoàn một, ngã thuyết (duyệt, thuế) bỉ nhân diệc phục (phúc) như thị, thị vị đệ nhị thủy dụ nhân, thế gian đế như hữu dã.</p>
 <p class="viet">“Thế nào là hạng người ngoi lên khỏi nước rồi chìm lại? Đó là người đã làm trỗi lên tín tâm nơi thiện pháp, trì giới, bố thí, đa văn, trí tuệ, tu tập thiện pháp. Người ấy sau đó lại mất tín tâm, không kiên cố, mất sự trì giới, bố thí, đa văn, trí tuệ, không kiên cố. Đó là hạng người ngoi lên rồi chìm lại. Như người chìm trong nước, đã ngoi lên được rồi lại chìm. Ta nói người kia cũng lại như vậy. Đó là hạng người thứ hai của thí dụ về nước. Thế gian quả thực có hạng người như vậy.</p>
-<span class="kinh-cite">MA 4 - T26 0424b13–b18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma4/vi/tue_sy" target="_blank" rel="noopener">ma4/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 4 - T26 0424b13–b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma4/vi/tue_sy" target="_blank" rel="noopener">ma4/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ### 3. Người ngoi lên rồi đứng vững
@@ -94,7 +94,7 @@ Từ hạng thứ tư, người ấy thêm hiểu biết như thật về [Bốn
 <p class="han">「云何有人出已而住，住已而觀？謂人既出，得信善法，持戒、布施、多聞、智慧，修習善法，彼於後時信固不失，持戒、布施、多聞、智慧，堅固不失，住善法中，知苦如真，知苦習、知苦滅、知苦滅道如真。彼如是知、如是見，三結便盡，謂身見、戒取、疑，三結已盡，得須陀洹，不墮惡法，定趣正覺，極受七有，天上、人間七往來已，便得苦際，是謂有人出已而住，住已而觀。猶人溺水，出已而住，住已而觀，我說彼人亦復如是，是謂第四水喻人，世間諦如有也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà hữu nhân xuất dĩ nhi trụ, trụ dĩ nhi quán (quan)? Vị nhân ký xuất, đắc tín thiện pháp, trì giới, bố thí (thi, dị, thỉ), đa văn, trí tuệ, tu tập thiện pháp, bỉ ư hậu thời tín cố bất thất, trì giới, bố thí, đa văn, trí tuệ, kiên cố bất thất, trụ thiện pháp trung (trúng), tri khổ như chân, tri khổ tập, tri khổ diệt, tri khổ diệt đạo như chân. Bỉ như thị tri, như thị kiến (hiện), tam kết tiện tận, vị thân kiến, giới thủ, nghi, tam kết dĩ tận, đắc Tu-đà-hoàn, bất đọa ác (ố, ô) pháp, định thú chính giác (giáo), cực thọ thất hữu, thiên thượng, nhân gian thất vãng lai dĩ, tiện đắc khổ tế, thị vị hữu nhân xuất dĩ nhi trụ, trụ dĩ nhi quán. Do nhân nịch thủy, xuất dĩ nhi trụ, trụ dĩ nhi quán, ngã thuyết (duyệt, thuế) bỉ nhân diệc phục (phúc) như thị, thị vị đệ tứ thủy dụ nhân, thế gian đế như hữu dã.</p>
 <p class="viet">“Thế nào là hạng người ngoi lên rồi trụ; trụ rồi nhìn quanh? Đó là người làm trỗi dậy tín tâm nơi thiện pháp, trì giới, bố thí, đa văn, trí tuệ, tu tập thiện pháp. Người đó về sau tín tâm kiên cố vẫn không mất, trì giới, bố thí đa văn, trí tuệ vẫn kiên cố không mất; trụ trong thiện pháp; biết như thật về Khổ, biết như thật về Khổ tập, Khổ diệt và Khổ diệt đạo. Người kia biết như vậy, thấy như vậy, ba kết liền dứt sạch, đó là thân kiến, giới thủ và nghi. Ba kết đã dứt sạch liền chứng Tu-đà-hoàn, không đọa ác pháp, quyết định thẳng đến chánh giác, đời sau thọ sanh tối đa bảy lần, qua lại bảy lần trong nhân gian, thiên thượng; rồi chứng đắc biên tế của sự khổ. Đó là hạng người ngoi lên rồi lại trụ, trụ rồi nhìn quanh. Ta nói người kia cũng lại như vậy. Đó là hạng người thứ tư của thí dụ về nước. Thế gian quả thực có hạng người như vậy.</p>
-<span class="kinh-cite">MA 4 - T26 0424b23–c04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma4/vi/tue_sy" target="_blank" rel="noopener">ma4/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 4 - T26 0424b23–c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma4/vi/tue_sy" target="_blank" rel="noopener">ma4/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ### 5. Người nhìn rồi lội qua: Tư-đà-hàm
@@ -112,7 +112,7 @@ Từ hạng thứ tư, người ấy thêm hiểu biết như thật về [Bốn
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà hữu nhân xuất dĩ nhi trụ, trụ dĩ nhi quán (quan), quán dĩ nhi độ, độ dĩ chí bỉ ngạn, chí bỉ ngạn dĩ vị trụ ngạn Phạm-chí? Vị nhân ký xuất, đắc tín thiện pháp, trì giới, bố thí (thi, dị, thỉ), đa văn, trí tuệ, tu tập thiện pháp, bỉ ư hậu thời tín cố bất thất, trì giới, bố thí, đa văn, trí tuệ, kiên cố bất thất, trụ thiện pháp trung (trúng), tri khổ như chân, tri khổ tập, tri khổ diệt, tri khổ diệt đạo như chân, như thị tri, như thị kiến (hiện), dục lậu tâm giải (giới, giái) thoát, hữu lậu, vô minh lậu tâm giải thoát, giải thoát dĩ, tiện tri giải thoát, sinh dĩ tận, phạm hạnh (hành, hàng, hạng) dĩ lập, sở tác dĩ biện, bất cánh (canh) thọ hữu, tri như chân, thị vị hữu nhân xuất dĩ nhi trụ, trụ dĩ nhi quán, quán dĩ nhi độ, độ dĩ chí bỉ ngạn, chí bỉ ngạn dĩ, vị trụ ngạn Phạm-chí. Do nhân nịch thủy, xuất dĩ nhi trụ, trụ dĩ nhi quán, quán dĩ nhi độ, độ dĩ chí bỉ ngạn, chí bỉ ngạn dĩ, vị trụ ngạn nhân. Ngã thuyết (duyệt, thuế) bỉ nhân diệc phục (phúc) như thị, thị vị đệ thất thủy dụ nhân, thế gian đế như hữu dã. Ngã hướng sở ngôn, đương (đáng) vị (vi, vy) nhữ thuyết thất thủy nhân giả, nhân thử cố thuyết. ”</p>
 <p class="viet">‘Thế nào là người ngoi lên rồi trụ, trụ rồi nhìn quanh, nhìn quanh rồi lội qua, qua rồi đến bờ bên kia; đến bờ bên kia rồi được gọi là người Bà-la-môn đứng trên bờ? Đó là người đã làm trỗi dậy được tín tâm nơi thiện pháp, trì giới, bố thí, đa văn, trí tuệ, tu tập thiện pháp. Người đó về sau tín tâm vẫn chắc chắn không mất, trì giới, bố thí, đa văn, trí tuệ, tu tập thiện pháp, biết như thật về Khổ, về Khổ tập, về Khổ diệt, về Khổ diệt đạo. Biết như vậy, thấy như vậy, tâm giải thoát khỏi dục lậu, hữu lậu, vô minh lậu. Giải thoát rồi liền biết mình đã giải thoát và biết một cách như thật rằng: Sự sanh đã dứt, phạm hạnh đã vững, điều cần làm đã làm xong, không còn tái sanh nữa. Đó là người ngoi lên khỏi nước rồi trụ, trụ rồi nhìn quanh, nhìn rồi đi qua, qua rồi đến bờ bên kia, đến bờ bên kia rồi được gọi là vị Bà-la-môn đứng trên bờ. Như người chìm trong nước, ngoi lên rồi trụ, trụ rồi nhìn quanh, nhìn rồi đi qua, qua rồi đến bờ bên kia, đến bờ bên kia rồi gọi là người đứng trên bờ; Ta nói người kia cũng lại như vậy. Đó là hạng người thứ bảy của thí dụ về nước. Thế gian quả thực có hạng người như vậy.</p>
 <p class="viet">“Ta trước có nói sẽ giảng về bảy hạng người chìm trong nước cho các ngươi nghe. Vì vậy, Ta đã nói xong”.</p>
-<span class="kinh-cite">MA 4 - T26 0424c26–0425a12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma4/vi/tue_sy" target="_blank" rel="noopener">ma4/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 4 - T26 0424c26–0425a12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma4/vi/tue_sy" target="_blank" rel="noopener">ma4/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 | Hạng | Hình ảnh trong nước | Ý nghĩa (MA4) |
@@ -131,7 +131,7 @@ Từ hạng thứ tư, người ấy thêm hiểu biết như thật về [Bốn
 <p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>
 <p class="viet">Phật thuyết như vậy, các Tỳ-kheo sau khi nghe Phật thuyết hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 4 - T26 0425a12–a13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma4/vi/tue_sy" target="_blank" rel="noopener">ma4/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 4 - T26 0425a12–a13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma4/vi/tue_sy" target="_blank" rel="noopener">ma4/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ## Giải thích
@@ -164,7 +164,7 @@ Từ hạng thứ tư, người ấy thêm hiểu biết như thật về [Bốn
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Địa danh:** [Xá-vệ](/tra-cuu/savatthi/) · [Rừng Thắng Lâm / Kỳ Viên](/tra-cuu/ky-vien/)
 - **Thuật ngữ:** [Bảy hạng người](/tra-cuu/bay-hang-nguoi/) · [Bốn Thánh đế](/tra-cuu/tu-dieu-de/) · [Kiết sử](/tra-cuu/kiet-su/) · [Thân kiến](/tra-cuu/than-kien/) · [Tu-đà-hoàn](/tra-cuu/du-luu/) · [Tư-đà-hàm](/tra-cuu/nhat-lai/) · [A-na-hàm](/tra-cuu/bat-lai/) · [A-la-hán](/tra-cuu/a-la-han/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-2=Mở đầu, ¶3=Bảy hạng người dưới nước, ¶4-5=Bảy hạng người (lần nêu thứ hai, tóm), ¶6=Các Tỳ-kheo thỉnh, ¶7=Các Tỳ-kheo thỉnh (Phật nhận lời, tóm), ¶8=Hạng 1, ¶9=Hạng 2, ¶10=Hạng 3, ¶11=Hạng 4, ¶12=Hạng 5, ¶13=Hạng 6, ¶14-15=Hạng 7 và lời kết, ¶16=Kết kinh -->
@@ -174,7 +174,7 @@ Từ hạng thứ tư, người ấy thêm hiểu biết như thật về [Bốn
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 1, kinh số 4, tr. 424a13-425a14: [CBETA T0026_001](https://cbetaonline.dila.edu.tw/zh/T0026_001)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma4/vi/tue_sy](https://suttacentral.net/ma4/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma4/vi/tue_sy](https://suttacentral.net/ma4/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma4](https://suttacentral.net/ma4)
 - Pāḷi tương đương: AN7.15, [suttacentral.net/an7.15](https://suttacentral.net/an7.15)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

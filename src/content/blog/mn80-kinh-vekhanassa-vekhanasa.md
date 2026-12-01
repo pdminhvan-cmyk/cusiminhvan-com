@@ -242,6 +242,6 @@ Về mạch truyện, MN80 gắn liền với [MN79 (Tiểu Kinh Sakuludāyī)](
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [suttacentral.net/mn80/vi/minh_chau](https://suttacentral.net/mn80/vi/minh_chau)
 - English — Bhikkhu Sujato, *With Vekhanasa*: [suttacentral.net/mn80/en/sujato](https://suttacentral.net/mn80/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn80](https://suttacentral.net/mn80) (API parallels, tra ngày 25/10/2026)
-- Bản Hán song tạng — [MA209 - Kinh Tì-ma-na-tu (Trung A-hàm 209)](/blog/ma209-kinh-ti-ma-na-tu-ti-ma-na-tu-kinh/) (Taishō T26 + bản Việt Tuệ Sỹ)
+- Bản Hán song tạng — [MA209 - Kinh Tì-ma-na-tu (Trung A-hàm 209)](/blog/ma209-kinh-ti-ma-na-tu-ti-ma-na-tu-kinh/) (Taishō T26 + bản Việt HT. Thích Tuệ Sỹ)
 - Kinh liên hệ — MN79 (Tiểu Kinh Sakuludāyī): [suttacentral.net/mn79](https://suttacentral.net/mn79/en/sujato)
 - Chú Giải Trung Bộ Kinh, bản Việt (<span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī* — Vekhanasasuttavaṇṇanā): [chugiaitrungbokinh.pdf (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài có dẫn ý Chú giải (dục tối thượng lạc = Niết-bàn; Vekhanassa là thầy của Sakuludāyī) từ bản Thái–Việt trên sudhamma.net; **chưa đối chiếu** số trang bản PDF.

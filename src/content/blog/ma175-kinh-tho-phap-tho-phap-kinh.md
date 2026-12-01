@@ -8,7 +8,7 @@ tags: ["trung a-hàm", "ma175", "thọ pháp", "pháp hành", "nghiệp", "quả
 work: "Madhyamāgama (Trung A-hàm)"
 heroImage: "/images/posts/ma175-hero-v1.webp"
 heroAlt: "Bốn chén thuốc nước bày trên nền gỗ cổ — ẩn dụ bốn thọ pháp — Kinh Thọ Pháp, MA175"
-source: "SuttaCentral — MA 175 (Trung A-hàm 175, 受法經), Taishō T01 no. 26 tr. 712c–713c; bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 175 (Trung A-hàm 175, 受法經), Taishō T01 no. 26 tr. 712c–713c; bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -24,7 +24,7 @@ Kinh mở đầu rất gọn, không có người thưa hỏi: [Đức Phật](/
 <p class="han">一時，佛遊拘樓瘦劍磨瑟曇拘樓都邑。爾時，世尊告諸比丘：</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thời, Phật du Câu-lâu-sấu Kiếm-ma-sắt-đàm câu lâu đô ấp. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo:</p>
 <p class="viet">Một thời Đức Phật trú tại Câu-lâu-sấu, ở tại đô ấp Kiếm-ma-sắt-đàm.<br>Bấy giờ, Thế Tôn nói với các Tỳ-kheo rằng:</p>
-<span class="kinh-cite">MA 175 - T26 0712c05–c06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 175 - T26 0712c05–c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
 </div></div>
 
 Tên kinh — *Thọ pháp* (<span class="han">受法</span>) — chỉ "việc lãnh thọ, nắm giữ một pháp hành", tức một việc làm hay một việc từ bỏ cùng với cảm thọ và quả báo đi theo nó. Bản Hán ghi rõ "( II )" vì trong Trung A-hàm có hai kinh cùng tên Thọ Pháp liền nhau (MA174 và MA175); bài này là bản thứ hai.
@@ -37,7 +37,7 @@ Tên kinh — *Thọ pháp* (<span class="han">受法</span>) — chỉ "việc 
 <p class="han">此世間如是欲、如是望、如是愛、如是樂、如是意，令不喜、不愛、不可法滅，喜、愛、可法生。彼如是欲、如是望、如是愛、如是樂、如是意，然不喜、不愛、不可法生，喜、愛、可法滅，此是癡法。我法甚深，難見、難覺、難達。如是我法甚深，難見、難覺、難達，不喜、不愛、不可法滅，喜、愛、可法生，是不癡法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử thế gian như thị dục, như thị vọng, như thị ái, như thị lạc, như thị ý, lệnh bất hỷ, bất ái, bất khả pháp diệt, hỷ, ái, khả pháp sinh. Bỉ như thị dục, như thị vọng, như thị ái, như thị lạc, như thị ý, nhiên bất hỷ, bất ái, bất khả pháp sinh, hỷ, ái, khả pháp diệt, thử thị si pháp. Ngã pháp thậm thâm, nan kiến, nan giác, nan đạt. Như thị ngã pháp thậm thâm, nan kiến, nan giác, nan đạt, bất hỷ, bất ái, bất khả pháp diệt, hỷ, ái, khả pháp sinh, thị bất si pháp.</p>
 <p class="viet">Thế gian này có ham muốn như vầy, ước nguyện như vầy, yêu thích như vầy, vui sướng như vầy và ý hướng như vầy: ‘Mong sao các pháp không đáng thích, không đáng yêu, không vừa ý tiêu diệt. Mong sao các pháp đáng thích, đáng yêu, vừa ý sanh ra.’ Nó ham muốn như vầy, ước vọng như vầy, yêu thích như vầy, vui sướng như vầy và ý hướng như vầy như vậy. Song, pháp không đáng thích, không đáng yêu, không vừa ý lại sanh; pháp đáng thích, đáng yêu, đáng vừa ý lại diệt. Đó gọi là pháp ngu si. Pháp của Ta rất là sâu xa, khó thấy, khó giác ngộ, khó thông đạt. Như vậy, pháp của Ta rất sâu xa, khó thấy, khó giác ngộ, khó thông đạt, là pháp không đáng thích, không đáng yêu, không vừa ý tiêu diệt, mà pháp đáng thích đáng yêu, đáng vừa ý được sanh. Đó là pháp không ngu si.</p>
-<span class="kinh-cite">MA 175 - T26 0712c06–c13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 175 - T26 0712c06–c13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Bốn thọ pháp
@@ -53,7 +53,7 @@ Tên kinh — *Thọ pháp* (<span class="han">受法</span>) — chỉ "việc 
 <p class="han">世間真實有四種受法。云何為四？或有受法現樂、當來受苦報，或有受法現苦、當來受樂報，或有受法現苦、當來亦受苦報，或有受法現樂、當來亦受樂報。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế gian chân thật hữu tứ chủng thọ pháp. Vân hà vi tứ? Hoặc hữu thọ pháp hiện lạc, đương lai thọ khổ báo, hoặc hữu thọ pháp hiện khổ, đương lai thọ lạc báo, hoặc hữu thọ pháp hiện khổ, đương lai diệc thọ khổ báo, hoặc hữu thọ pháp hiện lạc, đương lai diệc thọ lạc báo.</p>
 <p class="viet">Thế gian này chân thật có bốn thọ pháp. Những gì là bốn? Hoặc có thọ pháp hiện tại lạc mà tương lai thọ quả báo khổ. Hoặc có thọ pháp hiện tại khổ mà tương lai thọ quả báo lạc. Hoặc có thọ pháp hiện tại khổ mà tương lai cũng thọ quả báo khổ. Hoặc có thọ pháp hiện tại lạc mà tương lai cũng thọ báo lạc.</p>
-<span class="kinh-cite">MA 175 - T26 0712c13–c16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 175 - T26 0712c13–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma175-bon-tho-phap-v1.webp" alt="Sơ đồ bốn thọ pháp trong MA175: ma trận cảm thọ hiện tại (khổ/lạc) nhân với quả báo tương lai (khổ/lạc), kèm việc làm hay đoạn trừ mười nghiệp và ví dụ thuốc tương ứng từng thọ pháp" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -70,7 +70,7 @@ Người **tự mình vui sướng, vui thích** mà **làm** đủ các nghiệ
 <p class="han">云何受法現樂、當來受苦報？或有一自樂自喜殺生，因殺生，生樂生喜，彼自樂自喜不與取、邪婬、妄言乃至邪見，因邪見，生樂生喜。如是身樂、心樂，不善從、不善生，不趣智、不趣覺、不趣涅槃，是謂受法現樂、當來受苦報。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà thọ pháp hiện lạc, đương lai thọ khổ báo? Hoặc hữu nhất tự lạc tự hỷ sát sinh, nhân sát sinh, sinh lạc sinh hỷ, bỉ tự lạc tự hỷ bất dữ thủ, tà dâm, vọng ngôn nãi chí tà kiến, nhân tà kiến, sinh lạc sinh hỷ. Như thị thân lạc, tâm lạc, bất thiện tùng, bất thiện sinh, bất thú trí, bất thú giác, bất thú Niết-bàn, thị vị thọ pháp hiện lạc, đương lai thọ khổ báo.</p>
 <p class="viet">Thế nào là pháp thọ hiện tại lạc mà tương lai chịu quả báo khổ? Hoặc có một người tự mình vui sướng, tự mình vui thích trong việc sát sanh. Do nhân sát sanh mà sanh lạc, sanh hỷ. Người đó tự mình vui sướng, tự mình vui thích trong việc lấy của không cho, nói láo, cho đến tà kiến, nhân nơi tà kiến mà sanh lạc, sanh hỷ. Như vậy, thân lạc, tâm lạc, bất thiện, từ bất thiện mà sanh ra, không hướng đến trí, không hướng đến giác ngộ, không hướng đến Niết-bàn.<br>“Đó là thọ pháp hiện tại lạc, tương lai chịu quả báo khổ.</p>
-<span class="kinh-cite">MA 175 - T26 0712c16–c21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 175 - T26 0712c16–c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 2. Hiện tại khổ, tương lai lạc
@@ -81,7 +81,7 @@ Người **tự mình khổ, tự mình ưu** mà **đoạn trừ** các nghiệ
 <p class="han">云何受法現苦、當來受樂報？或有一自苦自憂斷殺，因斷殺，生苦生憂，彼自苦自憂斷不與取、邪婬、妄言乃至斷邪見，因斷邪見，生苦生憂。如是身苦、心苦，善從、善生，趣智、趣覺、趣於涅槃，是謂受法現苦、當來受樂報。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà thọ pháp hiện khổ, đương lai thọ lạc báo? Hoặc hữu nhất tự khổ tự ưu đoạn sát, nhân đoạn sát, sinh khổ sinh ưu, bỉ tự khổ tự ưu đoạn bất dữ thủ, tà dâm, vọng ngôn nãi chí đoạn tà kiến, nhân đoạn tà kiến, sinh khổ sinh ưu. Như thị thân khổ, tâm khổ, thiện tùng, thiện sinh, thú trí, thú giác, thú ư Niết-bàn, thị vị thọ pháp hiện khổ, đương lai thọ lạc báo.</p>
 <p class="viet">Sao gọi là thọ pháp hiện tại khổ mà tương lai được quả báo lạc? Hoặc có người tự mình khổ, tự mình ưu, đoạn trừ việc sát sanh, do sự đoạn trừ việc sát hại mà sanh khổ, sanh ưu, người đó tự khổ, tự ưu; đoạn trừ việc lấy của không cho, tà dâm, nói láo, cho đến đoạn trừ tà kiến, do đoạn tà kiến mà sanh khổ sanh ưu. Như vậy, thân khổ, tâm khổ, thiện từ thiện sanh, hướng đến trí, hướng đến giác, hướng đến Niết-bàn.<br>“Đó là thọ pháp hiện tại khổ mà tương lai thọ đặng quả báo lạc.</p>
-<span class="kinh-cite">MA 175 - T26 0712c21–c26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 175 - T26 0712c21–c26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Hiện tại khổ, tương lai khổ
@@ -111,7 +111,7 @@ Với thọ pháp **lạc–khổ** (ngon bây giờ, hại về sau), kẻ ngu 
 <p class="han">猶如阿摩尼藥，一分好色香味，然雜以毒，或有人為病故服，服時好色香味，可口而不傷咽，服已在腹，便不成藥。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như a-ma-ni-dược, nhất phân hảo sắc hương vị, nhiên tạp dĩ độc, hoặc hữu nhân vi bệnh cố phục, phục thời hảo sắc hương vị, khả khẩu nhi bất thương yết, phục dĩ tại phúc, tiện bất thành dược.</p>
 <p class="viet">Cũng như thuốc a-ma-ni-dược, một phần có sắc, có hương, có vị, nhưng có trộn chất độc; hoặc có người bị bệnh nên uống, khi uống thì sắc, hương và vị ngon miệng mà không tổn hại cổ họng, nhưng khi uống xong, vào trong bụng rồi lại chẳng thành thuốc.</p>
-<span class="kinh-cite">MA 175 - T26 0713a11–a14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 175 - T26 0713a11–a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
 </div></div>
 
 Với thọ pháp **khổ–lạc** (khó chịu bây giờ, lợi về sau), kẻ ngu si lại sợ cái khổ trước mắt nên **không tập hành mà đoạn trừ** nó — bỏ mất điều đáng theo. Với thọ pháp **khổ–khổ** (khó chịu bây giờ, hại về sau), kẻ ngu si vẫn cứ **tập hành không đoạn trừ**, và bản Hán ví nó như uống **phân trộn độc**: vừa nhơ nhớp hôi thối khó uống, vào bụng lại chẳng thành thuốc — khổ chồng khổ.
@@ -120,7 +120,7 @@ Với thọ pháp **khổ–lạc** (khó chịu bây giờ, lợi về sau), k�
 <p class="han">猶如大小便，復雜以毒，或有人為病故服，服時惡色臭無味，不可口而傷咽，服已在腹便不成藥。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như đại tiểu tiện, phục tạp dĩ độc, hoặc hữu nhân vi bệnh cố phục, phục thời ác sắc xú vô vị, bất khả khẩu nhi thương yết, phục dĩ tại phúc tiện bất thành dược.</p>
 <p class="viet">Cũng như đại tiểu tiện lại trộn lẫn độc, hoặc có người bị bệnh cho nên uống. Khi uống thì nhơ nhớp, hôi thối, không có mùi vị, không ngon miệng mà lại tổn thương cuống họng, uống vào trong bụng lại chẳng thành thuốc.</p>
-<span class="kinh-cite">MA 175 - T26 0713a25–a28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 175 - T26 0713a25–a28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
 </div></div>
 
 Với thọ pháp **lạc–lạc** (vừa dễ chịu vừa lợi), kẻ ngu si cũng vì không biết nên **không tập hành mà đoạn trừ** — bỏ luôn cái vừa an vui vừa lành. Tóm lại, vì không biết như thật pháp nào nên tập hành, pháp nào không nên tập hành, kẻ ngu si làm trọn cái ngược: pháp không nên hành lại hành, pháp nên hành lại bỏ.
@@ -129,7 +129,7 @@ Với thọ pháp **lạc–lạc** (vừa dễ chịu vừa lợi), kẻ ngu si
 <p class="han">彼習行法不知如真，不習行法不知如真，習行法不知如真，不習行法不知如真已，不習行法習，習行法不習，不習行法習，習行法不習已，便不喜，不愛、不可法生，喜、愛、可法滅，是謂癡法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ tập hành pháp bất tri như chân, bất tập hành pháp bất tri như chân, tập hành pháp bất tri như chân, bất tập hành pháp bất tri như chân dĩ, bất tập hành pháp tập, tập hành pháp bất tập, bất tập hành pháp tập, tập hành pháp bất tập dĩ, tiện bất hỷ, bất ái, bất khả pháp sinh, hỷ, ái, khả pháp diệt, thị vị si pháp.</p>
 <p class="viet">Người kia không biết như thật pháp nào nên tập hành, không biết như thật pháp nào không nên tập hành. Do không biết như thật pháp nào không nên tập hành và không biết như thật pháp nào nên tập hành, do đó pháp không nên tập hành lại tập hành, pháp nên hành lại không hành. Do tập hành pháp không nên tập hành và không tập hành pháp nên tập hành, pháp không đáng thích, không đáng yêu, không vừa ý lại sanh; pháp đáng thích, đáng yêu, đáng vừa ý lại diệt. Đó gọi là pháp ngu si.</p>
-<span class="kinh-cite">MA 175 - T26 0713b07–b11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 175 - T26 0713b07–b11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Người có trí tuệ biết như thật
@@ -140,7 +140,7 @@ Người có trí tuệ thì ngược lại: nhờ **biết như thật** loại
 <p class="han">猶如大小便和若干種藥，或有人為病故服，服時惡色臭無味，不可口而傷咽，服已在腹便成藥。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như đại tiểu tiện hòa nhược can chủng dược, hoặc hữu nhân vi bệnh cố phục, phục thời ác sắc xú vô vị, bất khả khẩu nhi thương yết, phục dĩ tại phúc tiện thành dược.</p>
 <p class="viet">Cũng như đại tiểu tiện có hòa với nhiều thứ thuốc, hoặc có người bị bệnh uống; khi uống, sắc xấu, hôi thối, không mùi vị, không ngon miệng mà hại đau cuống họng, nhưng uống vào trong bụng lại thành thuốc.</p>
-<span class="kinh-cite">MA 175 - T26 0713b18–b20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 175 - T26 0713b18–b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
 </div></div>
 
 Với thọ pháp **khổ–khổ**, người có trí biết nó khổ cả hai đời nên **không tập hành, đoạn trừ**. Với thọ pháp **lạc–lạc**, vị ấy biết nó lành cả hai đời nên **tập hành, không đoạn trừ** — và bản Hán ví như uống **tô mật trộn nhiều thứ thuốc**: vừa sắc đẹp, hương thơm, vị ngon, lại vào bụng thành thuốc, vừa dễ chịu vừa lợi lạc.
@@ -149,7 +149,7 @@ Với thọ pháp **khổ–khổ**, người có trí biết nó khổ cả hai
 <p class="han">猶如酥、蜜和若干種藥，或有人為病故服，服時好色香味，可口而不傷咽，服已在腹便成藥。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như tô, mật hòa nhược can chủng dược, hoặc hữu nhân vi bệnh cố phục, phục thời hảo sắc hương vị, khả khẩu nhi bất thương yết, phục dĩ tại phúc tiện thành dược.</p>
 <p class="viet">Cũng như tô mật hòa với nhiều thứ thuốc, hoặc có người bị bệnh nên uống; khi uống, nó có sắc đẹp, có hương, có vị, ngon miệng mà không tổn thương cuống họng; uống vào bụng, nó lại thành thuốc.</p>
-<span class="kinh-cite">MA 175 - T26 0713c02–c05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 175 - T26 0713c02–c05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
 </div></div>
 
 Vì biết như thật pháp nào nên tập hành, pháp nào không nên, người có trí làm đúng: hành cái nên hành, bỏ cái nên bỏ — nên pháp không đáng yêu diệt, pháp đáng yêu sanh.
@@ -158,7 +158,7 @@ Vì biết như thật pháp nào nên tập hành, pháp nào không nên, ngư
 <p class="han">彼習行法知如真，不習行法知如真，習行法知如真，不習行法知如真已，便習行法習，不習行法不習，習行法習，不習行法不習已，便喜、愛、可法生，不喜、不愛、不可法滅，是謂慧法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ tập hành pháp tri như chân, bất tập hành pháp tri như chân, tập hành pháp tri như chân, bất tập hành pháp tri như chân dĩ, tiện tập hành pháp tập, bất tập hành pháp bất tập, tập hành pháp tập, bất tập hành pháp bất tập dĩ, tiện hỷ, ái, khả pháp sinh, bất hỷ, bất ái, bất khả pháp diệt, thị vị tuệ pháp.</p>
 <p class="viet">Người đó biết như thật rằng, đây là pháp nên tập hành, biết như thật rằng đây là pháp không nên tập hành. Do biết như thật pháp nào nên tập hành và pháp nào không nên tập hành, vị ấy tập hành pháp nên tập hành, không tập hành pháp không nên tập hành. Do tập hành pháp nên tập hành và không nên tập hành pháp không nên tập hành, pháp không đáng thích, không đáng yêu, không vừa ý diệt, mà pháp đáng thích đáng yêu, đáng vừa ý sanh. Đó gọi là pháp tuệ.</p>
-<span class="kinh-cite">MA 175 - T26 0713c08–c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 175 - T26 0713c08–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma175-vi-du-thuoc-v1.webp" alt="Minh hoạ: bốn chén nước thuốc màu sắc khác nhau đặt cạnh nhau trên bàn gỗ — ẩn dụ bốn thọ pháp trong Kinh Thọ Pháp, hai thứ dẫn đến hại và hai thứ dẫn đến lành" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -171,7 +171,7 @@ Vì biết như thật pháp nào nên tập hành, pháp nào không nên, ngư
 <p class="han">世間真實有是四種受法者，因此故說。」佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế gian chân thật hữu thị tứ chủng thọ pháp giả, nhân thử cố thuyết.” Phật thuyết như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Thế gian quả thật có bốn thọ pháp ấy, vì vậy mà Ta giảng thuyết.”<br>Phật thuyết như vậy, các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 175 - T26 0713c13–c14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 175 - T26 0713c13–c14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma175/vi/tue_sy" target="_blank" rel="noopener">ma175/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -208,7 +208,7 @@ Hai bản cùng một bài giảng: cùng bốn thọ pháp trên hai trục c�
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Địa danh:** [Câu-lâu-sấu (Kuru)](/tra-cuu/kuru/) · [Kiếm-ma-sắt-đàm (Kammāsadhamma)](/tra-cuu/kammasadhamma/)
 - **Thuật ngữ:** [Mười nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/) · [Nghiệp (kamma)](/tra-cuu/nghiep/) · [Chánh kiến – tà kiến](/tra-cuu/chanh-kien/) · [Niết-bàn](/tra-cuu/niet-ban/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 
 <!-- coverage: ¶1-2=Bối cảnh (Mở đầu), ¶3=Ước nguyện của người đời và pháp sâu xa, ¶4=Bốn thọ pháp, ¶5-6=Định nghĩa thọ pháp lạc–khổ (trích khung làm ác), ¶7-8=Định nghĩa thọ pháp khổ–lạc (trích khung đoạn ác), ¶9-10=Định nghĩa thọ pháp khổ–khổ (khung làm ác trích ở mục 1), ¶11-12=Định nghĩa thọ pháp lạc–lạc (khung đoạn ác trích ở mục 2), ¶13=Kẻ ngu si + ví dụ a-ma-ni (lạc–khổ), ¶14=kẻ ngu si pháp khổ–lạc, ¶15=kẻ ngu si pháp khổ–khổ, ¶16=ví dụ phân trộn độc (khổ–khổ), ¶17=kẻ ngu si pháp lạc–lạc, ¶18=Kẻ ngu si làm ngược (summary), ¶19=người trí pháp lạc–khổ, ¶20=người trí pháp khổ–lạc, ¶21=ví dụ phân trộn nhiều thuốc (khổ–lạc), ¶22=người trí pháp khổ–khổ, ¶23=người trí pháp lạc–lạc, ¶24=ví dụ tô mật trộn thuốc (lạc–lạc), ¶25=Người trí làm đúng (summary), ¶26-27=Kết kinh -->
 
@@ -217,6 +217,6 @@ Hai bản cùng một bài giảng: cùng bốn thọ pháp trên hai trục c�
 ## Nguồn tham khảo
 
 - Nguyên văn Hán (Taishō, CBETA): [MA 175 — SuttaCentral](https://suttacentral.net/ma175/lzh/taisho) (Trung A-hàm <span class="han">中阿含經</span>, kinh <span class="han">受法經</span> <span class="hanviet-inline">(thọ pháp kinh)</span>, T01 no. 26, tr. 712c–713c)
-- Bản Việt — Tuệ Sỹ dịch: [suttacentral.net/ma175/vi/tue_sy](https://suttacentral.net/ma175/vi/tue_sy)
+- Bản Việt — HT. Thích Tuệ Sỹ dịch: [suttacentral.net/ma175/vi/tue_sy](https://suttacentral.net/ma175/vi/tue_sy)
 - Bản Pāḷi song tạng — [MN46 Mahādhammasamādāna Sutta (SuttaCentral)](https://suttacentral.net/mn46/pli/ms); bài trên site: [MN46 - Đại Kinh Pháp Hành](/blog/mn46-dai-kinh-phap-hanh-mahadhammasamadana/)
 - Danh mục kinh tương đương: [suttacentral.net/ma175](https://suttacentral.net/ma175) (API parallels, tra ngày 01/11/2026)

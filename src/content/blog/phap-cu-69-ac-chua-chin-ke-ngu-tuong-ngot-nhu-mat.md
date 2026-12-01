@@ -19,7 +19,7 @@ Liên Hoa Sắc — tên Pāḷi là Uppalavaṇṇā — sinh ở [Xá-vệ (S�
 
 Vào Ni đoàn chẳng bao lâu, nàng được giao việc mở đóng, quét dọn và thắp đèn nơi Bồ-tát đường. Một lần, sau khi châm đèn xong, nàng đứng lặng nhìn ngọn lửa, lấy chính yếu tố của lửa làm đề mục mà nhập định. Khi xuất định, nàng chứng [A-la-hán](/tra-cuu/a-la-han/), lại đắc các thần thông.
 
-Một thuở nọ nàng đi khất thực xa, lúc trở về phải băng qua một khu rừng rậm. Thời đó ni chúng chưa bị cấm ở rừng, nên người ta dựng cho nàng một căn lều nhỏ, kê giường, treo màn. Có một người bà-con tên Ānanda — dòng bà-la-môn — vốn đã ôm lòng luyến ái nàng từ thuở nàng còn ở thế gian. Nghe tin nàng đi khất thực, hắn lẻn vào rừng trước, núp dưới gầm giường trong lều.
+Một thuở nọ nàng đi khất thực xa, lúc trở về phải băng qua một khu rừng rậm. Thời đó ni chúng chưa bị cấm ở rừng, nên người ta dựng cho nàng một căn lều nhỏ, kê giường, treo màn. Có một người bà-con tên Tôn giả Ānanda — dòng bà-la-môn — vốn đã ôm lòng luyến ái nàng từ thuở nàng còn ở thế gian. Nghe tin nàng đi khất thực, hắn lẻn vào rừng trước, núp dưới gầm giường trong lều.
 
 Nàng về, đóng cửa, lên giường ngồi; vừa từ chỗ sáng vào nên mắt chưa quen bóng tối, không thấy gì. Gã đàn ông từ gầm giường chui ra. Nàng quát: *"Đồ điên! Chớ hại ta!"* — nhưng dù nàng chống cự, hắn vẫn cưỡng bức rồi bỏ đi. Tội ác vừa dứt, đất liền nứt ra nuốt lấy hắn, đọa thẳng vào địa ngục A-tỳ. Nàng kể lại sự việc cho ni chúng, rồi câu chuyện đến tai chư tỳ-kheo và được bạch lên Phật. Đức Phật dạy: kẻ ngu — bất kể là tỳ-kheo hay tỳ-kheo-ni, cư sĩ nam hay nữ — khi phạm tội ác vẫn thấy vui thích, khoái lạc, *như thể đang nếm mật, nếm đường.* Rồi Ngài nói lên bài kệ.
 

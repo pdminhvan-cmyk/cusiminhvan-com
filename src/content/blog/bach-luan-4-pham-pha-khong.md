@@ -13,7 +13,7 @@ faq:
   - { q: "Phẩm Phá không có phải là phá tánh không?", a: "Không. Phái ngoài cho rằng chính lời phá phải là một cái có. Luận đáp lời phá thành thì mọi pháp không; nếu lời phá có thì nó cũng rơi vào chỗ bị phá. Phẩm này phá việc chấp vào lời phá." }
   - { q: "Ví dụ ánh nắng tưởng là nước nói gì?", a: "Người ngu thấy ánh nắng nóng tưởng là nước, đuổi theo đến mệt. Người trí bảo đó không phải nước, để dứt cái tưởng chứ không phải để phá nước. Luận nói phá cũng vậy, thật không có gì bị phá." }
   - { q: "Bách luận hiểu tục đế thế nào?", a: "Chư Phật nói pháp luôn dựa vào tục đế và đệ nhất nghĩa đế, cả hai đều thật, không phải vọng ngữ. Tục đế thật đối với người đời, không thật đối với bậc thánh, như quả nại lớn so với quả táo, nhỏ so với quả dưa." }
-source: "CBETA, T30, no. 1569 (Đề-bà tạo, Bà-tẩu khai sĩ thích, Cưu-ma-la-thập dịch) – bản dịch của site"
+source: "CBETA, T30, no. 1569 (Đề-bà tạo, Bà-tẩu khai sĩ thích, Ngài Cưu-ma-la-thập dịch) – bản dịch của site"
 draft: false
 ---
 
@@ -21,7 +21,7 @@ draft: false
 
 ## Bối cảnh
 
-Bài 4/4 về *Bách luận* (T1569). Sau chín phẩm phá thần và phá các pháp ([bài 3](/blog/bach-luan-3-pha-nhat-pha-di/)), phái ngoài quay lại đòi hỏi chính người phá. Các vấn nạn ở đây gần với [Hồi tránh luận](/blog/hoi-tranh-luan-4-khong-phu-dinh-va-tin-khong/) của Long Thọ. Phần Việt là bản dịch của site.
+Bài 4/4 về *Bách luận* (T1569). Sau chín phẩm phá thần và phá các pháp ([bài 3](/blog/bach-luan-3-pha-nhat-pha-di/)), phái ngoài quay lại đòi hỏi chính người phá. Các vấn nạn ở đây gần với [Hồi tránh luận](/blog/hoi-tranh-luan-4-khong-phu-dinh-va-tin-khong/) của Bồ-tát Long Thọ. Phần Việt là bản dịch của site.
 
 ## Lời phá có phải là một cái có
 
@@ -59,7 +59,7 @@ Kế đó phái ngoài nói người nói không là kẻ chuyên phá pháp ng�
 <span class="kinh-cite">Hán: CBETA, T30n1569, p.182a01-a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T1569_002" target="_blank" rel="noopener">CBETA T1569_002</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Cách nói hai đế ở đây có thể đặt cạnh [Trung luận phẩm 24](/blog/trung-luan-pham-24-quan-tu-de/), nơi Long Thọ nói chư Phật y hai đế mà nói pháp.
+Cách nói hai đế ở đây có thể đặt cạnh [Trung luận phẩm 24](/blog/trung-luan-pham-24-quan-tu-de/), nơi Bồ-tát Long Thọ nói chư Phật y hai đế mà nói pháp.
 
 ## Lời kết: thế nào là giải thoát
 

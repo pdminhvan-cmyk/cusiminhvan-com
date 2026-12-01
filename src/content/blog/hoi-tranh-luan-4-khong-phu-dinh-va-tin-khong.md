@@ -1,7 +1,7 @@
 ---
 title: "Hồi tránh luận 4: Không phủ định gì, tin không là tin tất cả"
 seoTitle: "Hồi tránh luận 4: Không phủ định, tin không"
-description: "Hồi tránh luận của Long Thọ, phần 4: tôi không phủ định gì, ví dụ ánh nắng tưởng là nước, ai tin không thì tin tất cả, và kệ quy kính cuối luận."
+description: "Hồi tránh luận của Bồ-tát Long Thọ, phần 4: tôi không phủ định gì, ví dụ ánh nắng tưởng là nước, ai tin không thì tin tất cả, và kệ quy kính cuối luận."
 pubDate: 2026-11-30T10:43:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
@@ -13,7 +13,7 @@ faq:
   - { q: "Long Thọ nói tôi không phủ định gì nghĩa là sao?", a: "Đối phương cho rằng ông đang phủ định tự thể của các pháp. Ông đáp ông không có vật gì để phủ định, nên cũng không phủ định; nói ông phủ định là gán cho ông. Lời nói về tánh không chỉ giúp người ta biết rằng tự thể không có." }
   - { q: "Ví dụ ánh nắng tưởng là nước được dùng thế nào?", a: "Đối phương dùng ví dụ này để nói phải có cái thấy sai thật thì mới có việc gỡ bỏ. Long Thọ đáp rằng nếu cái thấy ấy có tự thể thì nó không cần nhân duyên; vì nó cần nhân duyên nên nó cũng là không, và ví dụ ấy lại hợp với chủ trương của ông." }
   - { q: "Câu tin không là tin tất cả có nghĩa gì?", a: "Theo phần giải thích bản Hán: tin không thì tin pháp do nhân duyên hòa hợp mà sinh; tin điều đó thì tin bốn đế, tin các quả chứng và Tam bảo. Bản Phạn dùng chữ có hiệu lực thay cho chữ tin." }
-source: "CBETA, T32, no. 1631 (Long Thọ tạo, Tỳ-mục-trí-tiên và Cù-đàm-lưu-chi dịch) – Bản Việt Đỗ Đình Đồng (dieungu.org) và bản dịch của site"
+source: "CBETA, T32, no. 1631 (Bồ-tát Long Thọ tạo, Tỳ-mục-trí-tiên và Cù-đàm-lưu-chi dịch) – Bản Việt cư sĩ Đỗ Đình Đồng (dieungu.org) và bản dịch của site"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Bài 4/4 về *Hồi tránh luận* (T1631). Sau phần về lượng ở [bài 
 <span class="kinh-cite">Hán: CBETA, T32n1631, p.15a10-a11 (<a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a>) - Việt: Đỗ Đình Đồng, tụng 63 (<a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>)</span>
 </div></div>
 
-Đây là lời đáp cho vấn nạn chỉ có thể bác cái đang có, như nói trong nhà không có bình. Trong bản Đỗ Đình Đồng, tụng 64 nói thêm: lời tuyên bố ở đây khiến người ta biết đến tự tánh không hiện hữu, không phải phủ nhận nó. Câu này đi đôi với câu tôi không có tông ở [bài 2](/blog/hoi-tranh-luan-2-loi-noi-duyen-sinh-va-nguoi-huyen/).
+Đây là lời đáp cho vấn nạn chỉ có thể bác cái đang có, như nói trong nhà không có bình. Trong bản cư sĩ Đỗ Đình Đồng, tụng 64 nói thêm: lời tuyên bố ở đây khiến người ta biết đến tự tánh không hiện hữu, không phải phủ nhận nó. Câu này đi đôi với câu tôi không có tông ở [bài 2](/blog/hoi-tranh-luan-2-loi-noi-duyen-sinh-va-nguoi-huyen/).
 
 ## Ví dụ ánh nắng được giải lại
 
@@ -110,5 +110,5 @@ Bản Hán nói không, tự thể, nhân duyên rồi gọi là <span class="ha
 ## Nguồn tham khảo
 
 - **Hán văn:** CBETA, T32, no. 1631, <a href="https://cbetaonline.dila.edu.tw/zh/T1631_001" target="_blank" rel="noopener">CBETA T1631_001</a> (CBETA, CC BY-NC-SA).
-- **Bản Việt:** Đỗ Đình Đồng dịch, *Trung Luận và Hồi Tranh Luận* (2012), <a href="https://dieungu.org/a18026/trung-luan-va-hoi-tranh-luan-bo-tat-long-tho" target="_blank" rel="noopener">dieungu.org</a>, bản PDF <a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>.
+- **Bản Việt:** Cư sĩ Đỗ Đình Đồng dịch, *Trung Luận và Hồi Tranh Luận* (2012), <a href="https://dieungu.org/a18026/trung-luan-va-hoi-tranh-luan-bo-tat-long-tho" target="_blank" rel="noopener">dieungu.org</a>, bản PDF <a href="https://dieungu.org/images/file/dcz1aIpy0QgQAIha/trung-luan-va-hoi-tranh-luan.pdf" target="_blank" rel="noopener">dieungu.org, PDF</a>.
 - **Bản Phạn:** *Vigrahavyāvartanī*, <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAgArjuna-vigrahavyAvartanI.htm" target="_blank" rel="noopener">GRETIL, Vigrahavyāvartanī</a>.

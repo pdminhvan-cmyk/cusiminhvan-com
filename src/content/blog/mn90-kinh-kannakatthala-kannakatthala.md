@@ -178,7 +178,7 @@ Nghe vậy, tướng quân Viḍūḍabha chen vào gạn: chư Thiên còn não
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn90/pli/ms" target="_blank" rel="noopener">mn90:14.3–14.8</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn90/vi/minh_chau" target="_blank" rel="noopener">mn90/vi/minh_chau</a>)</span>
 </div></div>
 
-Ānanda hỏi vặn Viḍūḍabha theo từng bước: trong lãnh thổ vua Pasenadi cai trị, vua có đuổi được một Sa-môn hay Bà-la-môn ra khỏi đó không? Có. Còn **ngoài** lãnh thổ vua không cai trị thì sao? Không. Tướng quân có từng nghe nói đến chư Thiên ở cõi trời Ba mươi ba (Đao Lợi) không? Có. Vậy vua Pasenadi có đuổi được [chư Thiên cõi Đao Lợi](/tra-cuu/tavatimsa/) không?
+Tôn giả Ānanda hỏi vặn Viḍūḍabha theo từng bước: trong lãnh thổ vua Pasenadi cai trị, vua có đuổi được một Sa-môn hay Bà-la-môn ra khỏi đó không? Có. Còn **ngoài** lãnh thổ vua không cai trị thì sao? Không. Tướng quân có từng nghe nói đến chư Thiên ở cõi trời Ba mươi ba (Đao Lợi) không? Có. Vậy vua Pasenadi có đuổi được [chư Thiên cõi Đao Lợi](/tra-cuu/tavatimsa/) không?
 
 <div class="kinh"><div class="kinh-head">Vua không thấy nổi chư Thiên - MN90 14</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘दस्सनम्पि, भो, राजा पसेनदि कोसलो देवे तावतिंसे नप्पहोति, कुतो पन तम्हा ठाना चावेस्सति वा पब्बाजेस्सति वा’’ति? ‘‘एवमेव खो, सेनापति, ये ते देवा सब्याबज्झा आगन्तारो इत्थत्तं ते देवा, ये ते देवा अब्याबज्झा अनागन्तारो इत्थत्तं ते देवे दस्सनायपि नप्पहोन्ति; कुतो पन तम्हा ठाना चावेस्सन्ति वा पब्बाजेस्सन्ति वा’’ति?</p>
@@ -188,11 +188,11 @@ Nghe vậy, tướng quân Viḍūḍabha chen vào gạn: chư Thiên còn não
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn90/pli/ms" target="_blank" rel="noopener">mn90:14.22–14.23</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn90/vi/minh_chau" target="_blank" rel="noopener">mn90/vi/minh_chau</a>)</span>
 </div></div>
 
-Lập luận gọn mà sắc: vua còn không **thấy** nổi chư Thiên Đao Lợi, nói gì đến chuyện đuổi họ. Cũng thế, hạng chư Thiên còn não hại tâm vốn chẳng thấy được hạng đã hết não hại tâm, nên chuyện "đánh đuổi, trục xuất" là không thể đặt ra. Theo Chú giải, ở cõi Dục, chư thiên còn phiền não không thấy được chư thiên đã sạch phiền não bằng mắt thường; chỗ này Ānanda mượn việc thế gian (ranh giới lãnh thổ của vua) để soi tỏ việc xuất thế.
+Lập luận gọn mà sắc: vua còn không **thấy** nổi chư Thiên Đao Lợi, nói gì đến chuyện đuổi họ. Cũng thế, hạng chư Thiên còn não hại tâm vốn chẳng thấy được hạng đã hết não hại tâm, nên chuyện "đánh đuổi, trục xuất" là không thể đặt ra. Theo Chú giải, ở cõi Dục, chư thiên còn phiền não không thấy được chư thiên đã sạch phiền não bằng mắt thường; chỗ này Tôn giả Ānanda mượn việc thế gian (ranh giới lãnh thổ của vua) để soi tỏ việc xuất thế.
 
 ## Câu hỏi 4: có Phạm thiên không?
 
-Bấy giờ vua mới hỏi vị Tỷ-kheo vừa nói là ai; Phật cho biết tên là Ānanda. Vua buột lời tán thán — chơi chữ trên chính cái tên (<span class="deva" lang="pi-Deva">आनन्द</span> *ānanda* nghĩa là niềm vui): "Thật hân hoan thay! Thật hoan hỷ thay!" Rồi vua hỏi tiếp, lần này về Phạm thiên, và câu trả lời lặp đúng khuôn của câu hỏi về chư Thiên.
+Bấy giờ vua mới hỏi vị Tỷ-kheo vừa nói là ai; Phật cho biết tên là Tôn giả Ānanda. Vua buột lời tán thán — chơi chữ trên chính cái tên (<span class="deva" lang="pi-Deva">आनन्द</span> *ānanda* nghĩa là niềm vui): "Thật hân hoan thay! Thật hoan hỷ thay!" Rồi vua hỏi tiếp, lần này về Phạm thiên, và câu trả lời lặp đúng khuôn của câu hỏi về chư Thiên.
 
 <div class="kinh"><div class="kinh-head">Có Phạm thiên không - MN90 15</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘कोनामो अयं, भन्ते, भिक्खू’’ति? ‘‘आनन्दो नाम, महाराजा’’ति। ‘‘आनन्दो वत, भो, आनन्दरूपो वत, भो! हेतुरूपं, भन्ते, आयस्मा आनन्दो आह; सहेतुरूपं, भन्ते, आयस्मा आनन्दो आह। किं पन, भन्ते, अत्थि ब्रह्मा’’ति? ‘‘किं पन त्वं, महाराज, एवं वदेसि – ‘किं पन, भन्ते, अत्थि ब्रह्मा’’’ति? ‘‘यदि वा सो, भन्ते, ब्रह्मा आगन्ता इत्थत्तं, यदि वा अनागन्ता इत्थत्त’’न्ति? ‘‘यो सो, महाराज, ब्रह्मा सब्याबज्झो सो ब्रह्मा आगन्ता इत्थत्तं, यो सो ब्रह्मा अब्याबज्झो सो ब्रह्मा अनागन्ता इत्थत्त’’न्ति।</p>
@@ -260,7 +260,7 @@ Tiếp theo lời ấy là dòng kết thúc kinh — *"Kinh Kaṇṇakatthala, 
 
 **3. "Não hại tâm" mới là ranh giới.** Hai câu hỏi về chư Thiên và Phạm thiên nhận cùng một đáp án: còn <span class="deva" lang="pi-Deva">सब्याबज्झ</span> *sabyābajjha* (còn khổ não trong tâm) thì còn trở lại cõi này; <span class="deva" lang="pi-Deva">अब्याबज्झ</span> *abyābajjha* (hết khổ não) thì không. Thần hay phạm thiên, địa vị cao tới đâu, cũng được phân định bằng cái tâm — chứ không bằng tầng trời đang ở. Lập luận này ăn khớp với phần bốn giai cấp: ở đâu thì cao–thấp cũng do phẩm chất bên trong.
 
-**4. Ānanda và nghệ thuật hỏi vặn.** Thay vì đáp thẳng câu gạn của Viḍūḍabha, Ānanda dẫn người đối thoại tự đi đến kết luận bằng một chuỗi câu hỏi về điều ông ta đã biết: quyền của vua chỉ tới ranh giới lãnh thổ, và vua còn chẳng thấy nổi chư Thiên Đao Lợi. Từ cái quen thuộc, ông ta buộc phải thừa nhận cái chưa quen. Chi tiết "con vua nói chuyện với con Phật" cho thấy ngài chọn thời điểm và tư thế đối thoại rất khéo.
+**4. Tôn giả Ānanda và nghệ thuật hỏi vặn.** Thay vì đáp thẳng câu gạn của Viḍūḍabha, Tôn giả Ānanda dẫn người đối thoại tự đi đến kết luận bằng một chuỗi câu hỏi về điều ông ta đã biết: quyền của vua chỉ tới ranh giới lãnh thổ, và vua còn chẳng thấy nổi chư Thiên Đao Lợi. Từ cái quen thuộc, ông ta buộc phải thừa nhận cái chưa quen. Chi tiết "con vua nói chuyện với con Phật" cho thấy ngài chọn thời điểm và tư thế đối thoại rất khéo.
 
 ## Đối chiếu các tạng
 

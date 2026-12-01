@@ -13,7 +13,7 @@ faq:
   - { q: "Ba điều vô thượng của Đại thừa theo luận là gì?", a: "Chánh hạnh vô thượng, sở duyên vô thượng và tu chứng vô thượng. Chánh hạnh vô thượng là hạnh mười ba-la-mật." }
   - { q: "Mười ba-la-mật gồm những gì?", a: "Bố thí, giới, an nhẫn, tinh tấn, định, bát-nhã, phương tiện, nguyện, lực và trí. Luận nói mỗi ba-la-mật có mười hai điều tối thắng nên được gọi là đến bờ kia." }
   - { q: "Vì sao luận tên là Biện trung biên?", a: "Luận giải thích ba cách: vì phân biện hạnh trung và biên, vì phân biện cảnh trung và biên, hoặc vì chính nó phân biện pháp trung đạo lìa hai biên đầu và cuối." }
-source: "CBETA, T31, no. 1600 (Thế Thân tạo, Huyền Trang dịch) - bản dịch của site; tụng Phạn GRETIL"
+source: "CBETA, T31, no. 1600 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) - bản dịch của site; tụng Phạn GRETIL"
 draft: false
 ---
 
@@ -56,7 +56,7 @@ Tụng kế (p.474a19-a20) nêu công dụng riêng của từng độ: bố th�
 <span class="kinh-cite">Hán: CBETA, T31n1600, q.3, p.477b07-b21 (<a href="https://cbetaonline.dila.edu.tw/zh/T1600_003" target="_blank" rel="noopener">CBETA T1600_003</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Tụng Phạn 5.31: *"śāstraṃ madhyavibhāgaṃ hi gūḍhasārārthameva ca / mahārthañcaiva sarvārthaṃ sarvānarthapraṇodanam"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_maitreya-madhyAntavibhAgakArikA.htm" target="_blank" rel="noopener">GRETIL, Madhyāntavibhāgakārikā</a>). Câu cuối, bài kệ hồi hướng bảy chữ, là lời của người giải thích (Thế Thân), không có trong phần tụng Phạn. Tên luận vì vậy gói lại chủ đề của bài 1: [trung đạo](/tra-cuu/trung-dao/) lìa hai biên có và không.
+Tụng Phạn 5.31: *"śāstraṃ madhyavibhāgaṃ hi gūḍhasārārthameva ca / mahārthañcaiva sarvārthaṃ sarvānarthapraṇodanam"* (<a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_maitreya-madhyAntavibhAgakArikA.htm" target="_blank" rel="noopener">GRETIL, Madhyāntavibhāgakārikā</a>). Câu cuối, bài kệ hồi hướng bảy chữ, là lời của người giải thích (Bồ-tát Thế Thân), không có trong phần tụng Phạn. Tên luận vì vậy gói lại chủ đề của bài 1: [trung đạo](/tra-cuu/trung-dao/) lìa hai biên có và không.
 
 ## Ý nghĩa
 

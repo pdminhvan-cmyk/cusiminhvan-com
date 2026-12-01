@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "duy-ma-cật", "t475", "phật đạo", "phiền n
 work: "Duy-ma-cật Sở Thuyết Kinh (維摩詰所說經) - phẩm 8"
 heroImage: "/images/posts/dai-thua-duy-ma-cat-08-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 8/13 - chữ Hán 佛道品, trăng soi trong những chum nước, nhãn Đại Thừa"
-source: "CBETA, T14, no. 475 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
+source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
 ---
 

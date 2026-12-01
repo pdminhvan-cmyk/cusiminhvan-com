@@ -14,7 +14,7 @@ faq:
   - { q: "Tên kinh 'Bất Tư' nghĩa là gì?", a: "Bất tư (不思) là không nghĩ, không cần khởi ý mong cầu. Bản Hán lặp câu 不應思 (không nên nghĩ) ở mỗi bậc, rồi 但法自然 (pháp tự nhiên như vậy)." }
   - { q: "MA43 khác MA42 ở chỗ nào?", a: "MA42 hỏi mỗi bậc để làm gì; MA43 nói không cần mong cầu bậc kế tiếp, vì nó tự sinh từ bậc trước. Phần tóm và câu kết hai kinh giống nhau." }
   - { q: "MA43 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA43 tương đương đầy đủ với AN11.2 và AN10.2 (Cetanākaraṇīyasutta). Không có kinh Trung Bộ tương đương." }
-source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 43 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN11.2, AN10.2 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 43 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN11.2, AN10.2 (SuttaCentral)"
 draft: false
 ---
 
@@ -30,9 +30,9 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 ## Bối cảnh
 
-Đức Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, nói với A-nan. Kinh dùng lại chuỗi của [MA42 Kinh Hà Nghĩa](/blog/ma42-kinh-ha-nghia-ha-nghia-kinh/), nhưng đổi câu hỏi để làm gì thành lời dạy không nên nghĩ.
+Đức Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, nói với Tôn giả A-nan. Kinh dùng lại chuỗi của [MA42 Kinh Hà Nghĩa](/blog/ma42-kinh-ha-nghia-ha-nghia-kinh/), nhưng đổi câu hỏi để làm gì thành lời dạy không nên nghĩ.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Không cần mong, pháp tự nhiên
 
@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Trì giới giả bất ưng (ứng) tư (tai, tứ), lệnh (linh) ngã bất hối. A-nan! Đãn pháp tự nhiên, trì giới giả tiện đắc bất hối. A-nan! Hữu bất hối giả bất ưng tư, lệnh ngã hoan duyệt. A-nan! Đãn pháp tự nhiên, hữu bất hối giả tiện đắc hoan duyệt</p>
 <p class="viet">Này A-nan, người giữ giới không nên nghĩ rằng: ‘Mong sao tôi không có sự hối hận’. Này A-nan, bởi vì pháp tánh vốn vậy: ai giữ giới, người ấy được sự không hối hận.</p>
 <p class="viet">“Này A-nan, người đã được sự không hối hận, không nên nghĩ rằng: ‘Mong sao tôi được hân hoan. Này A-nan, bởi vì pháp tánh vốn như vậy, ai không hối hận người ấy được hân hoan.</p>
-<span class="kinh-cite">MA 43 - T26 0485b22–b25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma43/vi/tue_sy" target="_blank" rel="noopener">ma43/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 43 - T26 0485b22–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma43/vi/tue_sy" target="_blank" rel="noopener">ma43/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 Khuôn này lặp lại cho hân hoan, hỷ, an chỉ, lạc, định, thấy như thật, yếm ly.
@@ -52,7 +52,7 @@ Khuôn này lặp lại cho hân hoan, hỷ, an chỉ, lạc, định, thấy nh
 <p class="han">有無欲者不應思，令我解脫。阿難！但法自然，有無欲者便得解脫一切婬、怒、癡</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu vô dục giả bất ưng (ứng) tư (tai, tứ), lệnh (linh) ngã giải (giới, giái) thoát. A-nan! Đãn pháp tự nhiên, hữu vô dục giả tiện đắc giải thoát nhất thiết dâm, nộ, si</p>
 <p class="viet">người đã vô dục không nên nghĩ rằng: ‘Mong sao tôi được giải thoát’. Này A-nan, bởi vì pháp tánh vốn như vậy, ai đã vô dục người ấy được giải thoát hết thảy dâm, nộ, si.</p>
-<span class="kinh-cite">MA 43 - T26 0485c08–c10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma43/vi/tue_sy" target="_blank" rel="noopener">ma43/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 43 - T26 0485c08–c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma43/vi/tue_sy" target="_blank" rel="noopener">ma43/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 ## Pháp làm nhân cho nhau
@@ -61,7 +61,7 @@ Khuôn này lặp lại cho hân hoan, hỷ, an chỉ, lạc, định, thấy nh
 <p class="han">是為法法相益，法法相因，如是此戒趣至第一，謂度此岸，得至彼岸</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị vi (vy, vị) pháp pháp tương (tướng) ích, pháp pháp tương nhân, như thị thử giới thú chí đệ nhất, vị độ (đạc) thử ngạn, đắc chí bỉ ngạn</p>
 <p class="viet">đó chính là các pháp hỗ trợ lẫn nhau, làm nhân cho nhau. Như vậy, giới này đưa đến chỗ cao tột, tức là đưa từ bờ này đến tận bờ kia.</p>
-<span class="kinh-cite">MA 43 - T26 0485c17–c18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma43/vi/tue_sy" target="_blank" rel="noopener">ma43/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 43 - T26 0485c17–c18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma43/vi/tue_sy" target="_blank" rel="noopener">ma43/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 ## Giải thích
@@ -87,9 +87,9 @@ Khuôn này lặp lại cho hân hoan, hỷ, an chỉ, lạc, định, thấy nh
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [A-nan](/tra-cuu/ananda/)
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả A-nan](/tra-cuu/ananda/)
 - **Thuật ngữ:** [Trì giới](/tra-cuu/tri-gioi/) · [Hỷ giác chi](/tra-cuu/hy-giac-chi/) · [Yếm ly](/tra-cuu/yem-ly/) · [Giải thoát](/tra-cuu/giai-thoat/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-2=bối cảnh (tóm), ¶3-4=hai bậc đầu (trích), ¶5-11=các bậc giữa (tóm), ¶12=giải thoát (trích), ¶13-14=tóm chuỗi (tóm), ¶15=kết (trích) -->
@@ -99,7 +99,7 @@ Khuôn này lặp lại cho hân hoan, hỷ, an chỉ, lạc, định, thấy nh
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 10, kinh số 43: [CBETA T0026_010](https://cbetaonline.dila.edu.tw/zh/T0026_010)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma43/vi/tue_sy](https://suttacentral.net/ma43/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma43/vi/tue_sy](https://suttacentral.net/ma43/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma43](https://suttacentral.net/ma43)
 - Pāḷi tương đương: AN11.2, AN10.2, [suttacentral.net/an11.2](https://suttacentral.net/an11.2)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

@@ -8,7 +8,7 @@ tags: ["trung a-hàm", "ma221", "tiễn dụ", "mũi tên tẩm độc", "vô k�
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma221-hero-v1.webp"
 heroAlt: "Người trúng tên độc nằm trên đất, mũi tên còn cắm nơi ngực — Kinh Tiễn Dụ, Trung A-hàm 221, bản Hán tương đương MN63"
-source: "SuttaCentral — MA 221 箭喻經 (Taishō T26, tr. 804a23–805c10) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 221 箭喻經 (Taishō T26, tr. 804a23–805c10) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -27,7 +27,7 @@ Nhân vật của kinh là [Tôn giả Man Đồng tử](/tra-cuu/malunkyaputta/
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Xá-vệ quốc, tại Thắng Lâm Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
-<span class="kinh-cite">MA 221 - T26 0804a23–a24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 221 - T26 0804a23–a24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Khuôn chung: mười vấn đề bị gác lại
@@ -38,7 +38,7 @@ Khi ngồi thiền tọa một mình nơi yên tĩnh, Man Đồng tử trằn tr
 <p class="han">爾時，尊者鬘童子獨安靖處，燕坐思惟，心作是念：「所謂此見，世尊捨置除却，不盡通說，謂世有常，世無有常，世有底，世無底，命即是身，為命異身異，如來終，如來不終，如來終不終，如來亦非終亦非不終耶？我不欲此，我不忍此，我不可此。若世尊為我一向說世有常者，我從彼學梵行。若世尊不為我一向說世有常者，我當難詰彼，捨之而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, tôn giả Man Đồng tử độc an tĩnh xứ, yến tọa tư duy, tâm tác thị niệm: “Sở vị thử kiến, Thế Tôn xả trí trừ khước, bất tận thông thuyết, vị thế hữu thường, thế vô hữu thường, thế hữu để, thế vô để, mạng tức thị thân, vi mạng dị thân dị, Như Lai chung, Như Lai bất chung, Như Lai chung bất chung, Như Lai diệc phi chung diệc phi bất chung da? Ngã bất dục thử, ngã bất nhẫn thử, ngã bất khả thử. Nhược Thế Tôn vị ngã nhất hướng thuyết thế hữu thường giả, ngã tùng bỉ học phạm hạnh. Nhược Thế Tôn bất vị ngã nhất hướng thuyết thế hữu thường giả, ngã đương nan cật bỉ, xả chi nhi khứ.</p>
 <p class="viet">Bấy giờ Tôn giả Man Đồng tử, sống cô độc tại một nơi yên tĩnh, thiền tọa tư duy, trong tâm khởi lên ý niệm, “Sự kiện như vầy. Những quan điểm này bị Đức Thế Tôn gác lại, loại bỏ, không giải thích tường tận; đó là, ‘Thế giới hữu thường hay vô thường; thế giới hữu biên hay vô biên; sinh mạng tức là thân hay sinh mạng khác thân khác; Như Lai tồn tai sau khi chết hay Như Lai không không tồn tại sau khi chết; Như Lai vừa tồn tai sau khi chết vừa không tồn tai sau khi chết; hay Như Lai cũng không phải tồn tai sau khi chết, cũng không phải không tồn tai sau khi chết?’ Ta không hài lòng với điều này, ta không nhẫn khả với điều này. Nếu Đức Thế Tôn xác quyết nói cho ta biết rằng: ‘Thế giới hữu thường’ ta sẽ theo Ngài học phạm hạnh, còn nếu Đức Thế Tôn không xác quyết nói cho ta biết rằng ‘Thế giới hữu thường’ ta sẽ cật vấn Ngài rồi bỏ Ngài mà đi.</p>
-<span class="kinh-cite">MA 221 - T26 0804a24–0804b03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 221 - T26 0804a24–0804b03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
 </div></div>
 
 Chuỗi "quan điểm" khiến Man Đồng tử bức bối gồm đúng **mười vấn đề** — truyền thống Pāḷi gọi là **mười điều vô ký** (*dasa abyākatavatthūni*) — gom thành bốn nhóm. Danh sách này là **khung lặp** của cả bài: nó xuất hiện nguyên khối rất nhiều lần (khi ông nghĩ thầm, khi đến thưa, khi Thế Tôn nhắc lại, khi tổng kết); trích một lần ở khối trên, các phần sau chỉ dẫn lại, không thêm mục mới.
@@ -54,7 +54,7 @@ Chuỗi "quan điểm" khiến Man Đồng tử bức bối gồm đúng **mư�
 9. Như Lai **vừa tồn tại vừa không tồn tại** sau khi chết (<span class="han">如來終不終</span> <span class="hanviet-inline">(Như Lai chung bất chung)</span>).
 10. Như Lai **không phải tồn tại cũng không phải không tồn tại** sau khi chết (<span class="han">如來亦非終亦非不終</span> <span class="hanviet-inline">(Như Lai diệc phi chung diệc phi bất chung)</span>).
 
-| Nhóm | # | Hán | Bản Việt (Tuệ Sỹ) |
+| Nhóm | # | Hán | Bản Việt (HT. Thích Tuệ Sỹ) |
 |---|---|---|---|
 | Thế giới | 1 | <span class="han">世有常</span> <span class="hanviet-inline">(thế hữu thường)</span> | thế giới hữu thường |
 | | 2 | <span class="han">世無有常</span> <span class="hanviet-inline">(thế vô hữu thường)</span> | thế giới vô thường |
@@ -77,7 +77,7 @@ Chiều hôm ấy, Man Đồng tử xuất khỏi tĩnh tọa, đến chỗ Ph�
 <p class="han">若世尊一向知世有常者，世尊！當為我說。若世尊不一向知世有常者，當直言不知也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Thế Tôn nhất hướng tri thế hữu thường giả, Thế Tôn! Đương vị ngã thuyết. Nhược Thế Tôn bất nhất hướng tri thế hữu thường giả, đương trực ngôn bất tri dã.</p>
 <p class="viet">Nếu Thế Tôn xác quyết rõ ràng, ‘Thế giới hữu thường’, Bạch Thế Tôn, mong Ngài hãy nói cho con biết. Còn nếu Thế Tôn không xác quyết rõ ràng ‘Thế giới hữu thường’ thì Ngài hãy nói thẳng là không biết.</p>
-<span class="kinh-cite">MA 221 - T26 0804b16–b18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 221 - T26 0804b16–b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Thế Tôn vặn lại: chưa ai hứa với ai
@@ -88,7 +88,7 @@ Thế Tôn không trả lời mười câu hỏi. Ngài làm một việc khác:
 <p class="han">鬘童子！我本頗為汝如是說世有常，汝來從我學梵行耶？」鬘童子答曰：「不也。世尊！</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Man Đồng tử! Ngã bản phả vị nhữ như thị thuyết thế hữu thường, nhữ lai tùng ngã học phạm hạnh da?” Man Đồng tử đáp viết: “Bất dã. Thế Tôn!</p>
 <p class="viet">Này Man Đồng tử, ‘Thế giới hữu thường’ Hãy đến đây! Hãy theo Ta tu học Phạm hạnh?”<br>Man Đồng tử đáp:<br>“Bạch Thế Tôn, không.</p>
-<span class="kinh-cite">MA 221 - T26 0804b24–b26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 221 - T26 0804b24–b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
 </div></div>
 
 Ngài hỏi tiếp cho đủ các quan điểm còn lại và cả vế "đây là sự thật, ngoài ra là hư dối" (<span class="han">此是真諦，餘皆虛妄言</span> <span class="hanviet-inline">(thử thị chân đế, dư giai hư vọng ngôn)</span>) — Man Đồng tử vẫn đáp "không". Rồi Ngài hỏi chiều ngược lại: chính ngươi có bao giờ nói "nếu Thế Tôn xác quyết cho con thì con mới theo Thế Tôn học phạm hạnh" chăng?
@@ -98,7 +98,7 @@ Ngài hỏi tiếp cho đủ các quan điểm còn lại và cả vế "đây l
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Man Đồng tử! Nhữ bản phả hướng ngã thuyết, nhược Thế Tôn vị ngã nhất hướng thuyết thế hữu thường giả, ngã đương tùng Thế Tôn học phạm hạnh da?” Man Đồng tử đáp viết: “Bất dã. Thế Tôn!</p>
 <p class="viet">Này Man Đồng tử, trước kia ngươi có nói với Ta rằng, ‘Nếu Thế Tôn xác quyết nói cho con biết rằng ‘Thế giới hữu thường’ thì con sẽ theo Thế Tôn học phạm hạnh’ chăng?”</p>
 <p class="viet">Man Đồng tử đáp:<br>“Bạch Thế Tôn, không.</p>
-<span class="kinh-cite">MA 221 - T26 0804c02–c05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 221 - T26 0804c02–c05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
 </div></div>
 
 Vì không bên nào từng hứa, lời đe dọa "bỏ đi" của ông mất chỗ đứng. Thế Tôn gọi thẳng ông là **kẻ ngu si** (<span class="han">愚癡人</span> <span class="hanviet-inline">(ngu si nhân)</span>) đã **xuyên tạc hư dối** — tương ứng với chữ *moghapurisa* ("kẻ rỗng không") ở bản Pāḷi.
@@ -107,7 +107,7 @@ Vì không bên nào từng hứa, lời đe dọa "bỏ đi" của ông mất c
 <p class="han">鬘童子，我本不向汝有所說，汝本亦不向我有所說，汝愚癡人！何故虛妄誣謗我耶？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Man Đồng tử, ngã bản bất hướng nhữ hữu sở thuyết, nhữ bản diệc bất hướng ngã hữu sở thuyết, nhữ ngu si nhân! Hà cố hư vọng vu báng ngã da?</p>
 <p class="viet">Này Man Đồng tử, trước kia Ta không nói với ngươi như vậy, và ngươi cũng không nói với Ta như vậy. Ngươi quả là kẻ ngu si. Vì sao lại xuyên tạc Ta một cách hư dối?</p>
-<span class="kinh-cite">MA 221 - T26 0804c10–c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 221 - T26 0804c10–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Man Đồng tử lặng thinh, Thế Tôn quay sang các Tỳ-kheo
@@ -118,7 +118,7 @@ Bị khiển trách ngay mặt, Man Đồng tử rầu rĩ, cúi đầu im lặn
 <p class="han">於是，尊者鬘童子為世尊面訶責數，內懷憂慼，低頭默然，失辯無言，如有所伺。於是，世尊面訶鬘童子已，告諸比丘：</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, tôn giả Man Đồng tử vi Thế Tôn diện ha trách số, nội hoài ưu thích, đê đầu mặc nhiên, thất biện vô ngôn, như hữu sở tứ. Ư thị, Thế Tôn diện ha Man Đồng tử dĩ, cáo chư Tỳ-kheo:</p>
 <p class="viet">Lúc bấy giờ, Tôn giả Man Đồng tử bị Đức Thế Tôn khiển trách ngay mặt, trong lòng rầu rĩ, cúi đầu im lặng, không còn lời biện bạch, suy nghĩ mông lung.<br>Đức Thế Tôn sau khi khiển trách ngay mặt Man Đồng tử, rồi nói với các Tỳ-kheo rằng:</p>
-<span class="kinh-cite">MA 221 - T26 0804c13–c15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 221 - T26 0804c13–c15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Người ngu chết giữa đường vì chờ lời giải đáp
@@ -129,7 +129,7 @@ Với đại chúng, Thế Tôn nêu hệ quả của thái độ "đòi giải 
 <p class="han">若有愚癡人作如是念：『若世尊不為我一向說世有常者，我不從世尊學梵行。』彼愚癡人竟不得知，於其中間而命終也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu ngu si nhân tác như thị niệm: ‘Nhược Thế Tôn bất vị ngã nhất hướng thuyết thế hữu thường giả, ngã bất tùng Thế Tôn học phạm hạnh.’ Bỉ ngu si nhân cánh bất đắc tri, ư kỳ trung gian nhi mạng chung dã.</p>
 <p class="viet">Nếu có người ngu si nghĩ như vầy, ‘Nếu Đức Thế Tôn không xác quyết nói cho ta biết rằng ‘Thế giới hữu thường’ thì ta không theo Đức Thế Tôn tu hành phạm hạnh.’ Những người ngu si ấy chưa biết được gì thì nửa chừng mạng chung.</p>
-<span class="kinh-cite">MA 221 - T26 0804c15–c18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 221 - T26 0804c15–c18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ví dụ mũi tên tẩm độc
@@ -140,7 +140,7 @@ Với đại chúng, Thế Tôn nêu hệ quả của thái độ "đòi giải 
 <p class="han">猶如有人身被毒箭，因毒箭故，受極重苦。彼見親族憐念愍傷，為求利義饒益安隱，便求箭醫。然彼人者方作是念：『未可拔箭，我應先知彼人如是姓、如是名、如是生，為長、短、麤、細，為黑、白、不黑不白，為剎利族，梵志、居士、工師族，為東方、南方、西方、比方耶？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như hữu nhân thân bị độc tiễn, nhân độc tiễn cố, thọ cực trọng khổ. Bỉ kiến thân tộc liên niệm mẫn thương, vi cầu lợi nghĩa nhiêu ích an ổn, tiện cầu tiễn y. Nhiên bỉ nhân giả phương tác thị niệm: ‘Vị khả bạt tiễn, ngã ưng tiên tri bỉ nhân như thị tính, như thị danh, như thị sinh, vi trường, đoản, thô, tế, vi hắc, bạch, bất hắc bất bạch, vi Sát-lợi tộc, Phạm chí, cư sĩ, công sư tộc, vi đông phương, nam phương, tây phương, tỳ phương da?</p>
 <p class="viet">Ví như một người bị trúng tên độc. Do bị trúng tên độc nên đau đớn cùng cực. Người ấy được các thân thuộc đồng tình thương xót, mong muốn cho được lợi ích và phước lành, được an ổn khoái lạc, nên tìm cầu y sĩ nhổ tên. Nhưng nó lại nói rằng, ‘Khoan hãy nhổ tên! Trước tiên hãy cho tôi biết người bắn tôi đó, họ gì, tên gì, sanh ở đâu, cao hay thấp, mập hay gầy, da đen hay trắng, hay da không đen không trắng, thuộc dòng Sát-lị, Bà-la-môn, Cư sĩ hay Công sư, là người ở phương Đông, phương Tây, phương Nam hay phương Bắc?</p>
-<span class="kinh-cite">MA 221 - T26 0804c24–0805a01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 221 - T26 0804c24–0805a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
 </div></div>
 
 Kinh kê ra **mười nhóm chi tiết** người ấy đòi biết trước khi chịu rút tên — mỗi nhóm lại nhiều lựa chọn:
@@ -170,7 +170,7 @@ Thế Tôn xét đủ **bốn trường hợp** bắt chéo giữa "có / không
 <p class="han">世有常，因此見故，從我學梵行者，此事不然。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế hữu thường, nhân thử kiến cố, tùng ngã học phạm hạnh giả, thử sự bất nhiên.</p>
 <p class="viet">‘Thế giới hữu thường’, nhân nơi quan điểm này mà theo ta tu học phạm hạnh, sự kiện không phải là như vậy.</p>
-<span class="kinh-cite">MA 221 - T26 0805a25–a26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 221 - T26 0805a25–a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 1. Vì **có** quan điểm mà **theo** Ta tu — không phải vậy
@@ -201,7 +201,7 @@ Lý do bốn trường hợp trên đều "không phải vậy" nằm ở một 
 <p class="han">世有常者，有生、有老、有病、有死，愁慼、啼哭、憂苦、懊惱，如是此淳大苦陰生。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế hữu thường giả, hữu sinh, hữu lão, hữu bệnh, hữu tử, sầu thích, đề khốc, ưu khổ, áo não, như thị thử thuần đại khổ ấm sinh.</p>
 <p class="viet">Dù ‘Thế giới hữu thường’ hay không, thì vẫn có sanh, có già, có bệnh, có chết, sầu bi, khóc than, ưu khổ, ảo não, như vậy toàn vẹn khối lớn khổ đau này phát sanh.</p>
-<span class="kinh-cite">MA 221 - T26 0805b15–b17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 221 - T26 0805b15–b17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Vì sao Thế Tôn không xác quyết
@@ -212,7 +212,7 @@ Từ đó Thế Tôn nói rõ: mười vấn đề kia Ngài **không xác quy�
 <p class="han">世有常，我不一向說此。以何等故，我不一向說此？此非義相應，非法相應，非梵行本，不趣智、不趣覺、不趣涅槃，是故我不一向說此。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế hữu thường, ngã bất nhất hướng thuyết thử. Dĩ hà đẳng cố, ngã bất nhất hướng thuyết thử? Thử phi nghĩa tương ưng, phi pháp tương ưng, phi phạm hạnh bản, bất thú trí, bất thú giác, bất thú Niết-bàn, thị cố ngã bất nhất hướng thuyết thử.</p>
 <p class="viet">‘Thế giới hữu thường’, Ta không xác quyết điều này. Vì điều này không tương ưng với cứu cánh, không tương ưng với pháp, không phải căn bản phạm hạnh, không đưa đến trí, không đưa đến giác, không dẫn đến Niết-bàn. Cho nên Ta không xác quyết điều này.</p>
-<span class="kinh-cite">MA 221 - T26 0805b21–b25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 221 - T26 0805b21–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Điều Thế Tôn xác quyết: Bốn Thánh Đế
@@ -223,7 +223,7 @@ Từ đó Thế Tôn nói rõ: mười vấn đề kia Ngài **không xác quy�
 <p class="han">何等法我一向說耶？此義我一向說，苦、苦習、苦滅、苦滅道跡，我一向說。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hà đẳng pháp ngã nhất hướng thuyết da? Thử nghĩa ngã nhất hướng thuyết, khổ, khổ tập, khổ diệt, khổ diệt đạo tích, ngã nhất hướng thuyết.</p>
 <p class="viet">Những pháp nào được Ta xác quyết nói đến? ‘Đây là khổ’, Ta xác quyết nói ‘Đây là khổ’. ‘Khổ tập, Khổ diệt, Khổ diệt đạo tích’ Ta xác quyết nói.</p>
-<span class="kinh-cite">MA 221 - T26 0805c02–c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 221 - T26 0805c02–c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
 </div></div>
 
 Bài kinh khép phần giảng bằng một nguyên tắc gọn: **điều gì không thể nói thì không nói, điều gì có thể nói thì nói** — hãy thọ trì và học tập như vậy.
@@ -232,7 +232,7 @@ Bài kinh khép phần giảng bằng một nguyên tắc gọn: **điều gì k
 <p class="han">是為不可說者則不說，可說者則說，當如是持，當如是學。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị vi bất khả thuyết giả tắc bất thuyết, khả thuyết giả tắc thuyết, đương như thị trì, đương như thị học.</p>
 <p class="viet">Đó là, những gì không thể nói thì Ta không nói, những gì có thể nói thì Ta nói, hãy thọ trì như vậy. Hãy học tập như vậy.</p>
-<span class="kinh-cite">MA 221 - T26 0805c06–c07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 221 - T26 0805c06–c07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma221-uu-tien-v1.webp" alt="Sơ đồ đối chiếu: mười vấn đề vô ký (bất tận, không cứu khổ, như truy gốc tích mũi tên) so với Bốn Thánh Đế (rút mũi tên, căn bản phạm hạnh, dẫn đến Niết-bàn)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -245,7 +245,7 @@ Khác với bản Pāḷi kết bằng lời hoan hỷ của riêng Māluṅkyap
 <p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 221 - T26 0805c07–c08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 221 - T26 0805c07–c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma221/vi/tue_sy" target="_blank" rel="noopener">ma221/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -292,6 +292,6 @@ Theo danh mục tương đương của SuttaCentral (API parallels, tra ngày 01
 ## Nguồn tham khảo
 
 - Nguyên văn Hán (Taishō T26, <span class="han">中阿含</span> <span class="hanviet-inline">(Trung A-hàm)</span> 221 <span class="han">箭喻經</span> <span class="hanviet-inline">(Tiễn Dụ Kinh)</span>, tr. 804a23–805c10): [SuttaCentral — ma221 (CBETA/Taishō)](https://suttacentral.net/ma221/lzh/taisho)
-- Bản Việt — Tuệ Sỹ dịch, *Kinh Trung A-hàm 221, Kinh Tiễn Dụ*: [SuttaCentral — ma221/vi/tue_sy](https://suttacentral.net/ma221/vi/tue_sy)
+- Bản Việt — HT. Thích Tuệ Sỹ dịch, *Kinh Trung A-hàm 221, Kinh Tiễn Dụ*: [SuttaCentral — ma221/vi/tue_sy](https://suttacentral.net/ma221/vi/tue_sy)
 - Bản Pāḷi tương đương — MN63 *Cūḷamālukyasutta*: [SuttaCentral — mn63/pli/ms](https://suttacentral.net/mn63/pli/ms); bài trên trang: [MN63 — Tiểu Kinh Māluṅkya](/blog/mn63-tieu-kinh-malunkya-culamalukya/)
 - Danh mục kinh tương đương: [SuttaCentral — ma221 (API parallels)](https://suttacentral.net/ma221) (tra ngày 01/11/2026)

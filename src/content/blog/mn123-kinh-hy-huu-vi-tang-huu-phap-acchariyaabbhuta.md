@@ -1,7 +1,7 @@
 ---
 title: "MN123 - Kinh Hy Hữu Vị Tằng Hữu Pháp (Acchariyaabbhuta Sutta)"
 seoTitle: "MN123 - Kinh Hy Hữu Vị Tằng Hữu Pháp (Acchariyaabbhuta)"
-description: "Ānanda thuật lại mười chín điều hy hữu quanh lúc Bồ-tát nhập thai và đản sanh; nhưng Thế Tôn chỉ ra một pháp hy hữu khác mới thật sự đáng thọ trì."
+description: "Tôn giả Ānanda thuật lại mười chín điều hy hữu quanh lúc Bồ-tát nhập thai và đản sanh; nhưng Thế Tôn chỉ ra một pháp hy hữu khác mới thật sự đáng thọ trì."
 pubDate: 2026-10-26T09:00:00+07:00
 category: "kinh-dien"
 subcategory: "kinh-trung-bo"
@@ -13,7 +13,7 @@ source: "SuttaCentral — MN 123 (Acchariyaabbhutasutta), Pāḷi Mahāsaṅgīt
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Tại Kỳ-đà-lâm ([Sāvatthi](/tra-cuu/savatthi/)), các Tỷ-kheo tán thán thần lực [Như Lai](/tra-cuu/nhu-lai/) biết được chư Phật quá khứ. Nhân đó Thế Tôn bảo [Tôn giả Ānanda](/tra-cuu/ananda/) nói thêm về những pháp **hy hữu vị tằng hữu** của Như Lai. Ānanda lần lượt thuật lại **mười chín** điều kỳ diệu: từ khi [Bồ-tát](/tra-cuu/bo-tat/) chánh niệm tỉnh giác an trú [cõi Tusita](/tra-cuu/tusita/), nhập mẫu thai, cho đến lúc đản sanh đi bảy bước và cất tiếng như ngưu vương. Nhưng Thế Tôn không dừng ở các phép lạ: Ngài thêm **một** pháp hy hữu và dạy Ānanda hãy thọ trì chính điều này — rằng Như Lai biết rõ **các cảm thọ, tưởng, tầm** ngay khi chúng sanh khởi, an trú và biến hoại. Pháp hy hữu lớn nhất của một vị Phật, hoá ra, là tỉnh giác trọn vẹn trong từng sát-na tâm.
+> **Tóm tắt nhanh:** Tại Kỳ-đà-lâm ([Sāvatthi](/tra-cuu/savatthi/)), các Tỷ-kheo tán thán thần lực [Như Lai](/tra-cuu/nhu-lai/) biết được chư Phật quá khứ. Nhân đó Thế Tôn bảo [Tôn giả Ānanda](/tra-cuu/ananda/) nói thêm về những pháp **hy hữu vị tằng hữu** của Như Lai. Tôn giả Ānanda lần lượt thuật lại **mười chín** điều kỳ diệu: từ khi [Bồ-tát](/tra-cuu/bo-tat/) chánh niệm tỉnh giác an trú [cõi Tusita](/tra-cuu/tusita/), nhập mẫu thai, cho đến lúc đản sanh đi bảy bước và cất tiếng như ngưu vương. Nhưng Thế Tôn không dừng ở các phép lạ: Ngài thêm **một** pháp hy hữu và dạy Tôn giả Ānanda hãy thọ trì chính điều này — rằng Như Lai biết rõ **các cảm thọ, tưởng, tầm** ngay khi chúng sanh khởi, an trú và biến hoại. Pháp hy hữu lớn nhất của một vị Phật, hoá ra, là tỉnh giác trọn vẹn trong từng sát-na tâm.
 
 > 🔗 **Song tạng:** Bản **Hán** tương đương — [MA32 - Kinh Vị Tằng Hữu Pháp (Trung A-hàm 32)](/blog/ma32-kinh-vi-tang-huu-phap-vi-tang-huu-phap-kinh/). Bản Hán kể **hai mươi bốn** điều và mở rộng sang cả loạt kỳ tích trong đời hành đạo (con khỉ dâng mật, đám mây chờ Phật, nhập định không nghe sấm sét) mà bản Pāḷi không có; nhưng cả hai cùng một câu kết — Như Lai biết rõ thọ, tưởng sanh, trụ, diệt.
 
@@ -40,9 +40,9 @@ Câu chuyện đang dở thì Thế Tôn từ Thiền tịnh độc cư đi ra, 
 
 ## Khuôn chung của mười chín pháp hy hữu
 
-Toàn bộ phần thân kinh là **mười chín** lời thuật của Ānanda, tất cả theo cùng một khuôn:
+Toàn bộ phần thân kinh là **mười chín** lời thuật của Tôn giả Ānanda, tất cả theo cùng một khuôn:
 
-1. **Dẫn nguồn:** "Bạch Thế Tôn, con tận mặt nghe, con tận mặt ghi nhớ từ Thế Tôn" — nghĩa là chính Ānanda nghe trực tiếp từ Phật.
+1. **Dẫn nguồn:** "Bạch Thế Tôn, con tận mặt nghe, con tận mặt ghi nhớ từ Thế Tôn" — nghĩa là chính Tôn giả Ānanda nghe trực tiếp từ Phật.
 2. **Nội dung pháp hy hữu:** một sự kiện quanh lúc Bồ-tát ở cõi Tusita, nhập thai, hoặc đản sanh (phần KHÁC nhau giữa mười chín vế).
 3. **Thọ trì:** "con thọ trì sự việc này… là một hy hữu, một vị tằng hữu của Thế Tôn."
 
@@ -245,7 +245,7 @@ Vừa sanh, Bồ-tát đứng vững trên hai chân, mặt hướng phương B�
 
 ## Lời Phật dạy thêm — pháp hy hữu thật sự
 
-Đây là bước ngoặt của cả bài kinh. Sau mười chín điềm kỳ diệu Ānanda vừa kể, Thế Tôn **không dừng ở phép lạ**. Ngài bảo Ānanda hãy thọ trì thêm **một** pháp hy hữu vị tằng hữu nữa — và trong mạch kinh, chính pháp này mới là điều Phật muốn người nghe ghi nhớ: Như Lai biết rõ các **cảm thọ**, **tưởng**, **tầm** ngay khi chúng sanh khởi, khi chúng an trú, và khi chúng biến hoại.
+Đây là bước ngoặt của cả bài kinh. Sau mười chín điềm kỳ diệu Tôn giả Ānanda vừa kể, Thế Tôn **không dừng ở phép lạ**. Ngài bảo Tôn giả Ānanda hãy thọ trì thêm **một** pháp hy hữu vị tằng hữu nữa — và trong mạch kinh, chính pháp này mới là điều Phật muốn người nghe ghi nhớ: Như Lai biết rõ các **cảm thọ**, **tưởng**, **tầm** ngay khi chúng sanh khởi, khi chúng an trú, và khi chúng biến hoại.
 
 <div class="kinh"><div class="kinh-head">Pháp hy hữu Phật nhấn mạnh - MN123 22</div><div class="kinh-body">
 <p class="pali">“Tasmātiha tvaṁ, ānanda, idampi tathāgatassa acchariyaṁ abbhutadhammaṁ dhārehi. Idhānanda, tathāgatassa viditā vedanā uppajjanti, viditā upaṭṭhahanti, viditā abbhatthaṁ gacchanti; viditā saññā uppajjanti …pe… viditā vitakkā uppajjanti, viditā upaṭṭhahanti, viditā abbhatthaṁ gacchanti. Idampi kho tvaṁ, ānanda, tathāgatassa acchariyaṁ abbhutadhammaṁ dhārehī”ti.</p>
@@ -253,7 +253,7 @@ Vừa sanh, Bồ-tát đứng vững trên hai chân, mặt hướng phương B�
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn123/pli/ms" target="_blank" rel="noopener">mn123:22.1–22.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn123/vi/minh_chau" target="_blank" rel="noopener">mn123/vi/minh_chau</a>)</span>
 </div></div>
 
-Ānanda lập tức thọ trì đúng lời ấy, nhắc lại trọn vẹn pháp Phật vừa dạy về thọ, tưởng, tầm. Khác với mười chín điềm trước — vốn là chuyện của chư Thiên, hào quang và thần lực — pháp hy hữu cuối cùng này là một **năng lực của tâm tỉnh giác** mà người tu có thể hướng tới: thấy rõ từng cảm thọ, từng ý tưởng sanh và diệt.
+Tôn giả Ānanda lập tức thọ trì đúng lời ấy, nhắc lại trọn vẹn pháp Phật vừa dạy về thọ, tưởng, tầm. Khác với mười chín điềm trước — vốn là chuyện của chư Thiên, hào quang và thần lực — pháp hy hữu cuối cùng này là một **năng lực của tâm tỉnh giác** mà người tu có thể hướng tới: thấy rõ từng cảm thọ, từng ý tưởng sanh và diệt.
 
 ![Sơ đồ bước ngoặt của MN123: từ mười chín phép lạ quanh sự đản sanh chuyển sang pháp hy hữu thật sự là chánh niệm tỉnh giác biết rõ thọ, tưởng, tầm](/images/posts/mn123-so-do-chuyen-huong-v1.webp)
 
@@ -270,7 +270,7 @@ Vừa sanh, Bồ-tát đứng vững trên hai chân, mặt hướng phương B�
 
 **Tên kinh.** *Acchariya* (hy hữu) và *abbhuta* (vị tằng hữu — "chưa từng có") là hai tiếng tán thán điều kỳ diệu đáng kinh ngạc. Nhan đề vì vậy thường được dịch là "Kinh Hy Hữu Vị Tằng Hữu Pháp".
 
-**Trọng tâm nằm ở đâu.** Dễ hiểu lầm rằng kinh này nói về các phép lạ đản sanh. Nhưng mạch kinh cho thấy điều ngược lại: mười chín điềm là lời của Ānanda; còn Thế Tôn, khi được mời, lại chỉ về một pháp khác — sự tỉnh giác biết rõ thọ, tưởng, tầm sanh–trú–diệt — và dạy Ānanda hãy thọ trì *chính điều này*. Phép lạ lớn nhất của một vị Phật không phải là hào quang hay bảy bước, mà là tâm quán chiếu không gián đoạn.
+**Trọng tâm nằm ở đâu.** Dễ hiểu lầm rằng kinh này nói về các phép lạ đản sanh. Nhưng mạch kinh cho thấy điều ngược lại: mười chín điềm là lời của Tôn giả Ānanda; còn Thế Tôn, khi được mời, lại chỉ về một pháp khác — sự tỉnh giác biết rõ thọ, tưởng, tầm sanh–trú–diệt — và dạy Tôn giả Ānanda hãy thọ trì *chính điều này*. Phép lạ lớn nhất của một vị Phật không phải là hào quang hay bảy bước, mà là tâm quán chiếu không gián đoạn.
 
 **"Chánh niệm tỉnh giác" (<span class="deva" lang="pi-Deva">सतो सम्पजानो</span> *sato sampajāno*).** Theo Chú giải (Papañcasūdanī), cụm này được hiểu ở hai mức: ở cõi người, Bồ-tát (tiền thân là vua Vessantara) biết rõ mình sẽ sanh về Tusita khi phát nguyện; ở cõi trời, sau khi tái sanh Ngài biết rõ "ta đã hoá sanh". Đây là nét riêng khiến sự tái sanh của Bồ-tát khác với chúng sanh thường.
 

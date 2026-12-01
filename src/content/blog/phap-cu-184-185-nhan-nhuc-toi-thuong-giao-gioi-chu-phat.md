@@ -1,7 +1,7 @@
 ---
 title: "Nhẫn nhục tối thượng và giáo giới chung của chư Phật (Pháp Cú 184-185)"
 seoTitle: "Pháp Cú 184-185: Nhẫn nhục tối thượng, giáo giới chư Phật"
-description: "Pháp Cú 184–185 và câu hỏi của A-nan: nhẫn nhục là khổ hạnh tối thượng, Niết-bàn là tối thượng, nếp sống chế ngự là giáo giới chung của chư Phật."
+description: "Pháp Cú 184–185 và câu hỏi của Tôn giả A-nan: nhẫn nhục là khổ hạnh tối thượng, Niết-bàn là tối thượng, nếp sống chế ngự là giáo giới chung của chư Phật."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"
@@ -20,7 +20,7 @@ Chuyện xảy ra lúc Đức Phật đang trú tại [tịnh xá Kỳ Viên](/t
 
 Ngài nghĩ: Đức Thế Tôn đã dạy tường tận về bảy đời chư Phật trong quá khứ — cha mẹ các Ngài là ai, thọ mạng dài bao nhiêu, mỗi vị thành đạo dưới cội cây nào, ai là hai vị đại đệ tử, ai thống lãnh Tăng đoàn, ai là người ngoại hộ. Tất cả những điều đó Thế Tôn đều nói rõ. Nhưng có một điều Ngài chưa nghe: **cách chư Phật giáo giới hàng đệ tử trong ngày Bố-tát** — ngày chúng Tăng tụ họp tụng giới. Lời giáo giới ấy giống như hôm nay, hay mỗi vị một khác?
 
-A-nan không tự mình giải được, nên đến bạch thẳng với Đức Phật. Thế Tôn trả lời rằng chư Phật **khác nhau về nhịp Bố-tát, nhưng đồng nhất về nội dung giáo giới.** Rồi Ngài kể: Đức Phật Tỳ-bà-thi (Vipassī) bảy năm mới Bố-tát một lần, song lời dạy hôm ấy đủ dùng suốt bảy năm; Phật Thi-khí (Sikhī) và Phật Tỳ-xá-phù (Vessabhū) sáu năm một lần; Phật Câu-lưu-tôn (Kakusandha) và Phật Câu-na-hàm-mâu-ni (Koṇāgamana) mỗi năm một lần; Phật Ca-diếp (Kassapa) sáu tháng một lần.
+Tôn giả A-nan không tự mình giải được, nên đến bạch thẳng với Đức Phật. Thế Tôn trả lời rằng chư Phật **khác nhau về nhịp Bố-tát, nhưng đồng nhất về nội dung giáo giới.** Rồi Ngài kể: Đức Phật Tỳ-bà-thi (Vipassī) bảy năm mới Bố-tát một lần, song lời dạy hôm ấy đủ dùng suốt bảy năm; Phật Thi-khí (Sikhī) và Phật Tỳ-xá-phù (Vessabhū) sáu năm một lần; Phật Câu-lưu-tôn (Kakusandha) và Phật Câu-na-hàm-mâu-ni (Koṇāgamana) mỗi năm một lần; Phật Ca-diếp (Kassapa) sáu tháng một lần.
 
 Nhịp thì mỗi thời mỗi khác. Nhưng khi nói đến **lời** mà chư Phật dùng để nhắc nhở đồ chúng, Thế Tôn cho thấy đó vẫn là một dòng chảy thống nhất, truyền qua các đời. Và Ngài tóm lại nội dung chung ấy bằng ba bài kệ: kệ 183 nêu nguyên tắc tổng quát — không làm điều ác, làm các điều lành, giữ tâm ý trong sạch (đã bàn riêng ở bài [Lời dạy cô đọng của chư Phật — Pháp Cú 183](/blog/loi-day-co-dong-cua-chu-phat-dhp183/)); rồi hai kệ 184-185 dưới đây triển khai nếp sống cụ thể của người tu.
 

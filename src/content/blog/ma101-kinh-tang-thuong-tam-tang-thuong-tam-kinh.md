@@ -9,7 +9,7 @@ tags: ["trung a-hàm", "ma101", "tăng thượng tâm", "an trú tầm", "niệm
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma101-hero-v2.webp"
 heroAlt: "Tỳ-kheo nhiếp tâm trừ niệm bất thiện bằng năm tướng — Kinh Tăng Thượng Tâm, Trung A-hàm 101"
-source: "SuttaCentral — MA 101 增上心經 (Taishō T26, tr. 588a–589a) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 101 增上心經 (Taishō T26, tr. 588a–589a) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -28,7 +28,7 @@ Kinh thuộc phẩm **Nhân** (<span class="han">因品</span> <span class="hanv
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Xá-vệ quốc, tại Thắng Lâm Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy.</p>
 <p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
-<span class="kinh-cite">MA 101 - T26 0588a05–a06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma101/vi/tue_sy" target="_blank" rel="noopener">ma101/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 101 - T26 0588a05–a06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma101/vi/tue_sy" target="_blank" rel="noopener">ma101/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma101-thien-dinh-v1.webp" alt="Minh hoạ: một Tỳ-kheo ngồi thiền trong rừng Kỳ-đà lúc rạng sáng, nhiếp tâm cho những ý nghĩ tối sẫm tan dần — Kinh Tăng Thượng Tâm" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -48,7 +48,7 @@ Toàn bài đi theo một **khuôn lặp** năm lần. Mỗi khi Tỳ-kheo *ni�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Nhược Tỳ-kheo dục đắc tăng thượng tâm giả, đương dĩ sác sác niệm ư ngũ tương. Số niệm ngũ tương dĩ, sinh bất thiện niệm, tức tiện đắc diệt, ác niệm diệt dĩ, tâm tiện thường trụ, tại nội chỉ tức, nhất ý đắc định.</p>
 <p class="viet">Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo rằng:</p>
 <p class="viet">Nếu Tỳ-kheo muốn được tăng thượng tâm, cần phải thường xuyên suy niệm năm tướng. Thường xuyên niệm năm tướng thì tâm niệm bất thiện đã sanh liền được trừ diệt. Niệm ác diệt rồi, tâm thường an trú, nội tâm được tĩnh chỉ, chuyên nhất, được định tĩnh.</p>
-<span class="kinh-cite">MA 101 - T26 0588a06–a09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma101/vi/tue_sy" target="_blank" rel="noopener">ma101/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 101 - T26 0588a06–a09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma101/vi/tue_sy" target="_blank" rel="noopener">ma101/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 1. Niệm một tướng khác tương ưng thiện
@@ -62,7 +62,7 @@ Khi một tướng (đối tượng) làm dấy lên niệm ác bất thiện, T
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do mộc công sư, mộc công đệ tử, bỉ trì mặc thằng, dụng bính ư mộc, tắc dĩ lợi phủ, chước trị lệnh trực.</p>
 <p class="viet">Năm tướng đó là những gì? Tỳ-kheo suy niệm về một tướng tương ưng thiện, nếu sanh tâm niệm bất thiện, vị Tỳ-kheo đó nhân nơi tướng này lại suy niệm về một tướng khác tương ưng với thiện, khiến tâm niệm ác bất thiện không sanh nữa.</p>
 <p class="viet">Cũng như người thợ mộc hay học trò thợ mộc kéo thẳng dây mực, búng lên thân cây rồi dùng rìu bén mà đẽo cho thẳng;</p>
-<span class="kinh-cite">MA 101 - T26 0588a09–a15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma101/vi/tue_sy" target="_blank" rel="noopener">ma101/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 101 - T26 0588a09–a15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma101/vi/tue_sy" target="_blank" rel="noopener">ma101/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 2. Quán tai họa của niệm ác
@@ -76,7 +76,7 @@ Nếu đổi đối tượng mà niệm ác vẫn còn, Tỳ-kheo **nhìn thẳn
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do nhân niên thiểu, đoan chính khả ái, mộc dục táo tẩy, trước minh tịnh y, dĩ hương đồ thân, tu trị tu phát, cực lệnh tịnh khiết, hoặc dĩ tử xà, tử cẩu, tử nhân thực bán thanh sắc, □ trướng xú lạn, bất tịnh lưu xuất, hệ trước bỉ cảnh, bỉ tiện ác uế, bất hỷ bất lạc.</p>
 <p class="viet">Lại nữa, Tỳ-kheo khi suy niệm về một tướng, tương ưng với thiện, nếu sanh tâm niệm bất thiện, Tỳ-kheo đó quán rằng: “Suy niệm ác này có tai họa, suy niệm này là bất thiện, suy niệm này là ám, suy niệm này bị người trí ghét, suy niệm này nếu đầy đủ thì không thể chứng đắc trí thông, không chứng đắc giác đạo, không chứng đắc Niết-bàn</p>
 <p class="viet">Như có người thiếu niên đẹp trai, khả ái, tắm gội sạch sẽ, mặc y phục đẹp đẽ, lấy hương xoa khắp thân, cạo sửa râu tóc khiến rất tinh khiết. Nếu lấy xác rắn, xác chó, hoặc xác người đã thâm xanh, sình chướng, thối rữa, chảy nước dơ, đeo tròng vào cổ người ấy, người ấy liền ghét sự dơ bẩn nên không hỷ, không lạc.</p>
-<span class="kinh-cite">MA 101 - T26 0588a22–0588b03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma101/vi/tue_sy" target="_blank" rel="noopener">ma101/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 101 - T26 0588a22–0588b03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma101/vi/tue_sy" target="_blank" rel="noopener">ma101/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Không nhớ nghĩ, không tác ý
@@ -91,7 +91,7 @@ Nếu soi xét tai họa rồi mà niệm ác vẫn dai dẳng, Tỳ-kheo **thô
 <p class="viet">Lại nữa, Tỳ-kheo khi suy niệm về một tướng tương ưng với thiện mà sanh tâm niệm bất thiện, và khi quán niệm ác có tai họa mà lại sanh tâm niệm bất thiện nữa, Tỳ-kheo đó không nên suy niệm về niệm này, vì nó khiến sanh tâm niệm ác bất thiện.</p>
 <p class="viet">Như người có mắt, cảnh sắc nằm trong ánh sáng nhưng không muốn nhìn. Người đó hoặc nhắm mắt, hoặc lánh thân đi.</p>
 <p class="viet">Ý các ngươi nghĩ sao, cảnh sắc nằm trong ánh sáng, người đó có thể cảm nhận được tướng dạng của sắc không?”<br>Đáp rằng:<br>“Thưa không.</p>
-<span class="kinh-cite">MA 101 - T26 0588b11–b18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma101/vi/tue_sy" target="_blank" rel="noopener">ma101/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 101 - T26 0588b11–b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma101/vi/tue_sy" target="_blank" rel="noopener">ma101/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 4. Dùng tư duy giảm dần niệm
@@ -105,7 +105,7 @@ Nếu phớt lờ cũng chưa xong, Tỳ-kheo **dùng hành tướng của tư d
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do nhân hành đạo, tiến lộ cấp tốc, bỉ tác thị niệm: ‘Ngã hà vi tốc? Ngã kim ninh khả từ từ hành da.’ Bỉ tức từ hành. Phục tác thị niệm: ‘Ngã hà vi từ hành? Ninh khả trụ da.’ Bỉ tức tiện trụ. Phục tác thị niệm: ‘Ngã hà vi trụ? Ninh khả tọa da.’ Bỉ tức tiện tọa. Phục tác thị niệm: ‘Ngã hà vi tọa? Ninh khả ngọa da.’ Bỉ tức tiện ngọa. Như thị, bỉ nhân tiệm tiệm tức thân thô hành.</p>
 <p class="viet">Lại nữa, Tỳ-kheo khi suy niệm về một tướng tương ưng với thiện mà sanh tâm niệm bất thiện, khi quán niệm ác có tai họa cũng sanh tâm niệm bất thiện, và trong khi không suy niệm về niệm đó nữa cũng lại sanh niệm bất thiện; vị Tỳ-kheo đó vì niệm này, phải dùng hành tướng của tư duy để giảm dần niệm ấy, khiến không sanh niệm ác bất thiện.</p>
 <p class="viet">Như có người đi đường, bước nhanh trên đường, người đó nghĩ rằng: ‘Tại sao ta đi nhanh? Giờ ta hãy đi chậm được chăng?’ Người đó liền đi chậm lại, nhưng rồi lại nghĩ: ‘Tại sao ta đi chậm mà chẳng đứng lại?’ Người đó liền đứng lại, nhưng rồi lại nghĩ: ‘Tại sao ta lại đứng? Ta ngồi xuống được chăng?’ Người đó liền ngồi xuống, nhưng rồi lại nghĩ: ‘Tại sao ta lại ngồi? Ta nằm xuống được chăng?’ Người đó liền nằm xuống. Như vậy là người đó đang thực hành pháp đình chỉ dần dần hành tướng thô của thân.</p>
-<span class="kinh-cite">MA 101 - T26 0588b24–0588c06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma101/vi/tue_sy" target="_blank" rel="noopener">ma101/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 101 - T26 0588b24–0588c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma101/vi/tue_sy" target="_blank" rel="noopener">ma101/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 5. Nghiến răng, lấy tâm chế ngự tâm
@@ -119,7 +119,7 @@ Là biện pháp mạnh cuối cùng, khi bốn cách trên đều chưa dứt: 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do nhị lực sĩ tróc nhất luy nhân, thọ trì hàng phục.</p>
 <p class="viet">Tỳ-kheo, vì nhân niệm này mà sanh tâm niệm bất thiện, Tỳ-kheo đó liền ngậm khít răng lại, lưỡi ấn lên khẩu cái, dùng tâm để tu tâm, giữ chặt tâm và hàng phục tâm, khiến không niệm ác bất thiện.</p>
 <p class="viet">Như hai lực sĩ bắt một người yếu, nắm vững và hàng phục nó.</p>
-<span class="kinh-cite">MA 101 - T26 0588c17–c21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma101/vi/tue_sy" target="_blank" rel="noopener">ma101/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 101 - T26 0588c17–c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma101/vi/tue_sy" target="_blank" rel="noopener">ma101/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp năm tướng
@@ -142,7 +142,7 @@ Cuối bài, Đức Phật gom lại: muốn được tăng thượng tâm thì 
 <p class="han">若比丘念相善相應時不生惡念，觀念惡患時亦不生惡念，不念念時亦不生惡念，若以思行漸減念時亦不生惡念，以心修心、受持降伏時亦不生惡念者，便得自在，欲念則念，不念則不念。若比丘欲念則念，不欲念則不念者，是謂比丘隨意諸念，自在諸念跡。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Tỳ-kheo niệm tương thiện tương ưng thời bất sinh ác niệm, quán niệm ác hoạn thời diệc bất sinh ác niệm, bất niệm niệm thời diệc bất sinh ác niệm, nhược dĩ tư hành tiệm giảm niệm thời diệc bất sinh ác niệm, dĩ tâm tu tâm, thọ trì hàng phục thời diệc bất sinh ác niệm giả, tiện đắc tự tại, dục niệm tắc niệm, bất niệm tắc bất niệm. Nhược Tỳ-kheo dục niệm tắc niệm, bất dục niệm tắc bất niệm giả, thị vị Tỳ-kheo tùy ý chư niệm, tự tại chư niệm tích.</p>
 <p class="viet">Nếu Tỳ-kheo khi suy niệm về một tướng tương ưng với thiện mà không sanh tâm niệm ác, khi quán niệm ác có tai họa cũng không sanh niệm ác, khi không suy niệm về niệm đó cũng không sanh niệm ác, khi dùng hành tướng của tư duy để giảm dần niệm ấy cũng không sanh niệm ác, và khi dùng tâm tu tâm, giữ chặt tâm và hàng phục tâm cũng lại không sanh niệm ác nữa, liền được tự tại, muốn suy niệm thì suy niệm, không suy niệm thì không suy niệm.<br>Nếu Tỳ-kheo muốn niệm thì niệm, không muốn niệm thì không niệm, thì đó là Tỳ-kheo đã được tùy ý trong các suy niệm, tự tại trong các đạo tích suy niệm.</p>
-<span class="kinh-cite">MA 101 - T26 0589a02–a08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma101/vi/tue_sy" target="_blank" rel="noopener">ma101/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 101 - T26 0589a02–a08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma101/vi/tue_sy" target="_blank" rel="noopener">ma101/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -151,7 +151,7 @@ Cuối bài, Đức Phật gom lại: muốn được tăng thượng tâm thì 
 <p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Đức Phật thuyết như vậy, các Tỳ-kheo ấy sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 101 - T26 0589a08–a09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma101/vi/tue_sy" target="_blank" rel="noopener">ma101/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 101 - T26 0589a08–a09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma101/vi/tue_sy" target="_blank" rel="noopener">ma101/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -188,7 +188,7 @@ Cuối bài, Đức Phật gom lại: muốn được tăng thượng tâm thì 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Địa danh:** [Xá-vệ — Sāvatthī](/tra-cuu/savatthi/) · [Rừng Thắng Lâm / Kỳ Viên — Jetavana](/tra-cuu/ky-vien/)
 - **Thuật ngữ:** [Niết-bàn](/tra-cuu/niet-ban/) · [Thiền (jhāna) & định](/tra-cuu/thien-jhana/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 
 <!-- coverage: ¶1=Bối cảnh (mở đầu), ¶2-3=Khuôn chung (đề pháp + câu điệp khung, trích 1 lần), ¶4-5=Tướng 1 (niệm tướng thiện khác + thợ mộc), ¶6-7=Tướng 2 (quán tai họa + xác chết), ¶8-10=Tướng 3 (không tác ý + nhắm mắt + hỏi đáp), ¶11-12=Tướng 4 (giảm dần niệm + đổi dáng đi), ¶13-14=Tướng 5 (chế ngự tâm + hai lực sĩ), ¶15=Làm chủ dòng suy niệm (tóm năm tướng, câu điệp khung), ¶16-17=Làm chủ dòng suy niệm (tự tại), ¶18=Kết kinh -->
 
@@ -197,7 +197,7 @@ Cuối bài, Đức Phật gom lại: muốn được tăng thượng tâm thì 
 ## Nguồn tham khảo
 
 - Hán — Trung A-hàm 101, Taishō T26 (CBETA): [suttacentral.net/ma101/lzh/taisho](https://suttacentral.net/ma101/lzh/taisho)
-- Việt — Tuệ Sỹ dịch: [suttacentral.net/ma101/vi/tue_sy](https://suttacentral.net/ma101/vi/tue_sy)
+- Việt — HT. Thích Tuệ Sỹ dịch: [suttacentral.net/ma101/vi/tue_sy](https://suttacentral.net/ma101/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma101](https://suttacentral.net/ma101)
 - Bản Pāḷi tương đương: [MN20 - Kinh An Trú Tầm](/blog/mn20-kinh-an-tru-tam-vitakkasanthana/) · [suttacentral.net/mn20](https://suttacentral.net/mn20)
 - Âm Hán-Việt của <span class="han">增上心經</span> ("Tăng Thượng Tâm kinh", dùng trong đường dẫn bài) là âm Hán-Việt do chuyển bằng máy, theo bảng `kit/tools/hanviet.json` trong kho corpus.

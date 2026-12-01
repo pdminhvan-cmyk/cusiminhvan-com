@@ -9,7 +9,7 @@ tags: ["trung a-hàm", "ma164", "phân biệt quán pháp", "đại ca-chiên-di
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma164-hero-v2.webp"
 heroAlt: "Thẻ tiêu đề Kinh Phân Biệt Quán Pháp (分別觀法經) — Trung A-hàm 164, tương đương MN138"
-source: "SuttaCentral — MA 164 分別觀法經 (Taishō T26, tr. 694b–696b) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 164 分別觀法經 (Taishō T26, tr. 694b–696b) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -26,7 +26,7 @@ Kinh thuộc quyển 42, phẩm **Căn Bản Phân Biệt** (<span class="han">�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Xá-vệ quốc, tại Thắng Lâm Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
-<span class="kinh-cite">MA 164 - T26 0694b15–b16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 164 - T26 0694b15–b16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Lời quán vắn tắt của Thế Tôn
@@ -40,7 +40,7 @@ Thế Tôn báo trước sẽ thuyết một bài **"phần đầu thiện, ph�
 <p class="viet">Bạch Thế Tôn, chúng con xin vâng lời.</p>
 <p class="viet">Tỳ-kheo, quán như vậy như vậy. Ngươi quán như vậy rồi, Tỳ kheo, tâm hướng về bên ngoài, bị phân rải, tán loạn, tâm không an trú vào bên trong, không chấp thủ nhưng sợ hãi. Nhưng, này các Tỳ-kheo, hãy quán như thế nào mà sau khi các ngươi đã quán như vậy, tâm không hướng về bên ngoài, không bị phân rải, tán loạn, tâm trú bên trong, không chấp thủ, không sợ hãi. Như vậy các ngươi không còn sanh, lão, bệnh, tử nữa. Đó là tận cùng sự khổ.</p>
 <p class="viet">Đức Phật nói như thế, liền từ chỗ ngồi đứng dậy, vào thất tĩnh tọa.</p>
-<span class="kinh-cite">MA 164 - T26 0694b16–b25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 164 - T26 0694b16–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
 </div></div>
 
 Lời quán gồm ba điều kiện liền nhau, tất cả nói về **tâm/thức**: (1) đối với ngoại cảnh, tâm *không hướng ra ngoài, không phân rải tán loạn*; (2) đối với bên trong, tâm *an trú được bên trong*; (3) *không chấp thủ nên không sợ hãi*. Hội đủ cả ba thì cắt được tập khởi của khổ sanh – già – bệnh – chết. Đây chính là chỗ khởi ra câu chuyện: lời quá gọn, mà người giảng nghĩa lại là một đệ tử.
@@ -54,7 +54,7 @@ Thế Tôn vừa đi, chư Tỳ-kheo nhận ra mình chỉ có lời quán vắn
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, chư Tỳ-kheo tiện tác thị niệm: “Chư Hiền! Đương tri Thế Tôn lược thuyết thử nghĩa, bất quảng phân biệt, tức tùng tọa khởi, nhập thất yến tọa: ‘Tỳ-kheo! Như thị như thị quán, như nhữ quán dĩ, Tỳ-kheo! Tâm xuất ngoại sái tán, tâm bất trụ nội, bất thọ nhi khủng bố. Tỳ-kheo! Như thị như thị quán, như nhữ quán dĩ, Tỳ-kheo! Tâm bất xuất ngoại bất sái tán, tâm trụ nội, bất thọ bất khủng bố, như thị bất phục sinh, lão, bệnh, tử, thị thuyết khổ biên.’” Bỉ phục tác thị niệm: “Chư Hiền! Thùy năng quảng phân biệt Thế Tôn hướng sở lược thuyết nghĩa?” Bỉ phục tác thị niệm: “Tôn giả đại Ca-chiên-diên thường vi Thế Tôn chi sở xưng dự, cập chư trí phạm hạnh nhân, tôn giả đại Ca-chiên-diên năng quảng phân biệt Thế Tôn hướng sở lược thuyết nghĩa. Chư Hiền! Cộng vãng nghệ tôn giả đại Ca-chiên-diên sở, thỉnh thuyết thử nghĩa, nhược tôn giả đại Ca-chiên-diên vi phân biệt giả, ngã đẳng đương thiện thọ trì.”</p>
 <p class="viet">Khi ấy, các Tỳ-kheo nghĩ rằng: “Chư Hiền nên biết, Đức Thế Tôn nói lên điều đó một cách tóm tắt, không phân biệt rộng rãi, liền từ chỗ ngồi đứng dậy vào thất tĩnh tọa. Thế Tôn chỉ nói: ‘Tỳ-kheo, quán như vậy như vậy. Ngươi quán như vậy rồi, Tỳø kheo, tâm hướng về bên ngoài, bị phân rải, tán loạn, tâm không an trú vào bên trong, không chấp thủ nhưng sợ hãi. Nhưng, này các Tỳ-kheo, hãy quán như thế nào mà sau khi các ngươi đã quán như vậy, tâm không hướng về bên ngoài, không bị phân rải, tán loạn, tâm trú bên trong, không chấp thủ, không sợ hãi. Như vậy các ngươi không còn sanh, lão, bệnh, tử nữa. Đó là tận cùng sự khổ.</p>
 <p class="viet">Các vị ấy lại nghĩ rằng: “Chư Hiền, vị nào có thể phân biệt rộng rãi điều mà Thế Tôn đã nói một cách tóm lược?” Các vị ấy lại nghĩ: “Tôn giả Đại Ca-chiên-diên thường được Thế Tôn và các đồng phạm hạnh có trí tán thán. Như vậy, Tôn giả Đại Ca-chiên-diên có thể phân biệt được điều mà Thế Tôn đã nói một cách tóm lược. Này chư Hiền, hãy cùng nhau đi đến nơi Tôn giả Đại Ca-chiên-diên, nhờ Tôn giả giải thích điều đó. Nếu Tôn giả Đại Ca-chiên-diên phân biệt cho, chúng ta sẽ khéo thọ trì.</p>
-<span class="kinh-cite">MA 164 - T26 0694b25–0694c08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 164 - T26 0694b25–0694c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
 </div></div>
 
 Đến nơi, họ chào hỏi, ngồi xuống một bên, thuật lại nguyên lời quán vắn tắt của Thế Tôn một lần nữa, và thưa rằng mình đã nghĩ "ai có thể giải rộng" nên tìm đến; mong Tôn giả thương xót mà phân biệt rộng rãi.
@@ -64,7 +64,7 @@ Thế Tôn vừa đi, chư Tỳ-kheo nhận ra mình chỉ có lời quán vắn
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, chư Tỳ-kheo vãng nghệ tôn giả đại Ca-chiên-diên sở, cộng tương vấn tấn, khước tọa nhất diện, bạch viết: “Tôn giả đại Ca-chiên-diên! Đương tri Thế Tôn lược thuyết thử nghĩa, bất quảng phân biệt, tức tùng tọa khởi, nhập thất yến tọa: ‘Tỳ-kheo! Như thị như thị quán, như nhữ quán dĩ, Tỳ-kheo! Tâm xuất ngoại sái tán, tâm bất trụ nội, bất thọ nhi khủng bố. Tỳ-kheo! Như thị như thị quán, như nhữ quán dĩ, Tỳ-kheo! Tâm bất xuất ngoại bất sái tán, tâm trụ nội, bất thọ bất khủng bố, như thị bất phục sinh, lão, bệnh, tử, thị thuyết khổ biên.’ Ngã đẳng tiện tác thị niệm: ‘Chư Hiền! Thùy năng quảng phân biệt Thế Tôn hướng sở lược thuyết nghĩa?’ Ngã đẳng phục tác thị niệm: ‘Tôn giả đại Ca-chiên-diên thường vi Thế Tôn chi sở xưng dự, cập chư trí phạm hạnh nhân, tôn giả đại Ca-chiên-diên năng quảng phân biệt Thế Tôn hướng sở lược thuyết nghĩa.’ Duy nguyện tôn giả đại Ca-chiên-diên vi từ mẫn cố nhi quảng thuyết chi.”</p>
 <p class="viet">Thế rồi các Tỳ-kheo cùng nhau đi đến chỗ Tôn giả Đại Ca-chiên-diên, cùng chào hỏi nhau rồi ngồi qua một bên thưa rằng:</p>
 <p class="viet">Chúng tôi lại nghĩ, ‘Tôn giả Đại Ca-chiên-diên thường được Thế Tôn và các bậc pham hạnh có trí tán thán. Như vậy, Tôn giả Đại Ca-chiên-diên có thể phân biệt được điều mà Thế Tôn đã nói một cách tóm lược.’ Mong Tôn giả Đại Ca-chiên-diên thương xót mà phân biệt rộng rãi cho.</p>
-<span class="kinh-cite">MA 164 - T26 0694c08–c21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 164 - T26 0694c08–c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Thí dụ lõi cây: bỏ gốc tìm ngọn
@@ -77,7 +77,7 @@ Tôn giả không nhận lời ngay. Trước hết, ngài **trách nhẹ** chư
 <p class="viet">Này chư Hiền, hãy nghe tôi nói thí dụ. Người có trí nghe thí dụ thì sẽ hiểu được nghĩa.</p>
 <p class="viet">Này chư Hiền, cũng như ngườøi muốn tìm lõi cây. Vì muốn tìm lõi cây nên xách búa vào rừng. Người ấy thấy cây đại thọ có đủ gốc, thân, cành, nhánh, lá, hoa và lõi. Người ấy không đốn gốc, thân, cành và lõi mà chỉ chặt nhánh và lá thôi. Điều chư Hiền nói ra cũng lại như vậy. Đức Thế Tôn còn đó mà chư Hiền lại bỏ đi tìm tôi để hỏi về điều ấy. Vì sao? Chư Hiền nên biết, Thế Tôn là Con Mắt, là Trí, là Nghĩa, là Pháp chủ, là Pháp tướng Nói nghĩa chân đế, hiển hiện tất cả các nghĩa, đều do Thế Tôn.</p>
 <p class="viet">Này chư Hiền, hãy đến chỗ Đức Thế Tôn mà hỏi điều đó như thế này, ‘Bạch Thế Tôn, điều đó thế nào? Điều đó có nghĩa gì?’ Đức Thế Tôn dạy thế nào, chư Hiền nên khéo léo thọ trì thế ấy.</p>
-<span class="kinh-cite">MA 164 - T26 0694c21–0695a01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 164 - T26 0694c21–0695a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/mn138-vi-du-loi-cay-v1.webp" alt="Minh hoạ: người đi tìm lõi cây bỏ qua gốc và thân, với tay lên tìm nơi cành lá — thí dụ của Tôn giả Đại Ca-chiên-diên khuyên nên hỏi thẳng Đức Phật, Kinh Phân Biệt Quán Pháp MA164" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -93,7 +93,7 @@ Lớp quán thứ nhất giải nghĩa vế "tâm hướng ra bên ngoài, phân
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Vân hà Tỳ-kheo tâm xuất ngoại sái tán? Chư Hiền! Tỳ-kheo nhãn kiến sắc, thức thực sắc tướng, thức trước sắc lạc tương, thức phược sắc lạc tương, bỉ sắc tướng vị kết phược tâm xuất ngoại sái tán; như thị nhĩ, tỵ, thiệt, thân, ý tri pháp, thức thực pháp tương, thức trước pháp lạc tương, thức phược pháp lạc tương, bỉ pháp tương vị kết phược tâm xuất ngoại sái tán. Chư Hiền! Như thị Tỳ-kheo tâm xuất ngoại sái tán.</p>
 <p class="viet">Này chư Hiền, thế nào là tâm Tỳ-kheo hướng ra bên ngoài, bị phân rải, tán loạn? —Chư Hiền, với con mắt, Tỳ-kheo con mắt thấy sắc, thức ăn tướng của sắc, thắc đắm trước vị lạc của tướng của sắc, thức bị trói buộc bởi vị lạc của tướng của sắc; vị ấy bị vị ngọt của sắc tướng cột chặt tâm nên hướng ra ngoài, bị phân rải, tán loạn. Cũng vậy, tai, mũi, lưỡi, thân, ý; với ý vị ấy nhận thức pháp, thức chạy theo pháp tướng, thức đắm trước vị lạc của pháp tướng, thức bị trói buộc bởi vị lạc của pháp tướng, vị ấy bị vị của vị ngọt của pháp tướng cột chặt tâm nên hướng ra bên ngoài, bị phân rải, tán loạn.</p>
 <p class="viet">Này Chư Hiền, như vậy gọi là tâm Tỳ-kheo hướng ra bên ngoài, bị phân rải, tán loạn.</p>
-<span class="kinh-cite">MA 164 - T26 0695a10–a16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 164 - T26 0695a10–a16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
 </div></div>
 
 Vế đối lại chỉ là phủ định từng chữ: khi mắt thấy sắc mà thức **không** chạy theo sắc tướng, không bị trói buộc, cột chặt — thì tâm không hướng ra ngoài, không phân rải tán loạn. Cũng đủ sáu căn như trên.
@@ -104,7 +104,7 @@ Vế đối lại chỉ là phủ định từng chữ: khi mắt thấy sắc m
 <p class="viet">Này chư Hiền, thế nào gọi là tâm Tỳ-kheo không hướng ra ngoài, không bị phân rải, tán loạn?</p>
 <p class="viet">Này chư Hiền, với con mắt, Tỳ-kheo thấy sắc, thức không chạy theo sắc tướng, thức không đắm trước lạc của sắc tướng, thức không bị trói buộc bởi lạc của sắc tướng, vị ấy không bị vị ngọt của sắc tướng cột chặt tâm nên không hướng ra ngoài, không bị phân rải, tán loạn. Cũng vậy, tai, mũi, lưỡi, thân, ý; với ý Tỳ-kheo nhận thức pháp, thức không chạy theo pháp tướng, thức không đắm trước lạc của pháp tướng, thức không bị trói buộc bởi lạc của pháp tướng. Vị ấy không bị vị ngọt của pháp tướng cột chặt tâm nên không hướng ra ngoài, không bị chi phối, tán loạn.</p>
 <p class="viet">Này Chư Hiền, như vậy gọi là tâm Tỳ-kheo không hướng ra ngoài, không bị phân rải, tán loạn.</p>
-<span class="kinh-cite">MA 164 - T26 0695a16–a22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 164 - T26 0695a16–a22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Khuôn chung của tám bậc thiền – định: khi tâm "trú" hay "không trú" bên trong
@@ -125,7 +125,7 @@ Lớp quán thứ hai giải nghĩa vế "tâm trú bên trong". Ở đây "bên
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Vân hà Tỳ-kheo tâm bất trụ nội? Chư Hiền! Tỳ-kheo ly dục, ly ác bất thiện chi pháp, hữu giác, hữu quán, ly sinh hỷ, lạc, đắc sơ thiền thành tựu du. Bỉ thức trước ly vị, y bỉ trụ bỉ, duyên bỉ phược bỉ, thức bất trụ nội.</p>
 <p class="viet">Này chư Hiền, thế nào là tâm Tỳ-kheo không trú vào bên trong?</p>
 <p class="viet">Này chư Hiền, Tỳ-kheo ly dục, ly pháp ác bất thiện, có giác có quán, có hỷ lạc do ly dục phát sanh, chứng đắc thiền thứ nhất, thành tựu an trụ. Nhưng thức của vị ấy đắm trước ở vị ngọt của ly dục, y nơi đó, trú nơi đó, duyên nơi đó, gắn chặt nơi đó, nên thức không trú vào bên trong.</p>
-<span class="kinh-cite">MA 164 - T26 0695a22–a26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 164 - T26 0695a22–a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
 </div></div>
 
 ![Sơ đồ ba lớp quán tâm của MA164 và đối chiếu với MN138](/images/posts/ma164-doi-chieu-v1.webp)
@@ -139,7 +139,7 @@ Từ sơ thiền cho đến phi tưởng phi phi tưởng xứ, hễ thức còn
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục thứ, Chư Hiền! Tỳ-kheo độ nhất thiết vô sở hữu xứ, phi hữu tưởng phi vô tưởng, thị phi hữu tưởng phi vô tưởng xứ thành tựu du, bỉ thức trước vô tưởng trí vị, y bỉ trụ bỉ, duyên bỉ phược bỉ, thức bất trụ nội. Chư Hiền! Như thị Tỳ-kheo tâm bất trụ nội.</p>
 <p class="viet">Lại nữa, này chư Hiền, Tỳ-kheo vượt qua tất cả vô sở hữu xứ, nhập Phi tưởng phi phi tưởng, thành tựu an trú. Nhưng thức của vị ấy trú trước vào vị của tưởng trí, y vào đó, trú vào đó, duyên vào đó, gắn chặt vào đó, nên thức của vị ấy không trú vào bên trong.</p>
 <p class="viet">Này chư Hiền, như vậy gọi là tâm Tỳ-kheo không trú vào bên trong.</p>
-<span class="kinh-cite">MA 164 - T26 0695b15–b19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 164 - T26 0695b15–b19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Tám bậc mà thức buông vị ngọt → "tâm trú bên trong"
@@ -151,7 +151,7 @@ Vế đối lại đi qua đúng tám bậc ấy, nhưng thức **không** đắ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Vân hà Tỳ-kheo tâm trụ nội? Chư Hiền! Tỳ-kheo ly dục, ly ác bất thiện chi pháp, hữu giác hữu quán, ly sinh hỷ lạc, đắc sơ thiền thành tựu du. Bỉ thức bất trước ly vị, bất y bỉ bất trụ bỉ, bất duyên bỉ bất phược bỉ, thức trụ nội dã.</p>
 <p class="viet">Này chư Hiền, thế nào là tâm Tỳ-kheo an trú vào bên trong?</p>
 <p class="viet">Chư Hiền, Tỳ-kheo ly dục, ly pháp ác bất thiện, có giác có quán, có hỷ lạc do ly dục sanh, đắc Thiền thứ nhất, thành tựu an trú. Thức của vị ấy không trú trước vào vị ngọt của ly dục, không y vào đó, không trú vào đó, không duyên vào đó, không gắn chặt vào đó, nên thức trú vào bên trong.</p>
-<span class="kinh-cite">MA 164 - T26 0695b19–b22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 164 - T26 0695b19–b22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp tám bậc thiền – định
@@ -181,7 +181,7 @@ Lớp quán thứ ba là chỗ sâu nhất, chạm thẳng vào [vô ngã](/tra-
 <p class="viet">Cũng vậy, thọ, tưởng, hành, thức; Tỳ-kheo không ly thức nhiễm, không ly thức dục, không ly thức ái, không ly thức khát.</p>
 <p class="viet">Này chư Hiền, nếu Tỳ-kheo nào không ly thức nhiễm, không ly thức dục, không ly thức ái, không ly thức khát, thì vị ấy muốn được thức, truy cầu thức, đắm trước thức, trú vào thức, nghĩ rằng ‘Thức là ta. Thức là sở hữu của ta.’ Vị ấy khi đã muốn đượïc thức, truy cầu thức, đắm trước thức, trú vào thức, nghĩ rằng ‘Thức là ta. Thức là sở hữu của ta’ thì thức nắm bắt thức. Sau khi thức nắm bắt thức, lúc thức ấy biến dịch thì thức cũng bị chuyển theo thức. Sau khi thức đã bị chuyển theo thức, Tỳ-kheo ấy sanh sợ hãi, tâm trú vào trong đó. Nhơn vì tâm không biết nên sanh khiếp hãi, lao nhọc, không chấp thọ mà sợ hãi.</p>
 <p class="viet">Này chư Hiền, như vậy gọi là Tỳ-kheo không chấp thọ mà sợ hãi.</p>
-<span class="kinh-cite">MA 164 - T26 0695c18–0696a07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 164 - T26 0695c18–0696a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Không chấp năm uẩn nên "không chấp thủ, không sợ hãi"
@@ -196,7 +196,7 @@ Vế đối lại: vị Tỳ-kheo **lìa** sắc nhiễm, sắc dục, sắc ái
 <p class="viet">Này chư Hiền, nếu Tỳ-kheo nào ly sắc nhiễm, ly sắc dục, ly sắc ái, ly sắc khát, thì vị ấy không muốn được sắc, không truy cầu sắc, không đắm trước sắc, không trú vào sắc nghĩ rằng ‘Sắc không phải là ta. Sắc không phải là sở hữu của ta.’ Vị ấy đã không muốn được sắc, không truy cầu sắc, không đắm trước sắc, không trú vào sắc nghĩ rằng ‘Sắc không phải là ta. Sắc không phải là sở hữu của ta’ thì thức không nắm bắt sắc. Khi thức đã không nắm bắt sắc, lúc ấy sắc biến dịch, thức không bị chuyển theo sắc. Thức đã không bị chuyển theo sắc thì vị ấy không sanh sợ hãi, tâm không trú vào trong đó. Nhơn vì tâm biết nên không khiếp sợ, không lao nhọc, không chấp thọ, không sợ hãi.</p>
 <p class="viet">Cũng vậy, thọ, tưởng, hành, thức; Tỳ-kheo ly thức nhiễm, ly thức dục, ly thức ái, ly thức khát. Này chư Hiền, nếu Tỳ-kheo nào ly thức nhiễm, ly thức dục, ly thức ái, ly thức khát thì vị ấy không muốn đắc thức, không truy cầu thức, không đắm trước thức, không trú vào thức, nghĩ rằng ‘Thức không phải là ta. Thức không phải là sở hữu của ta.’ Tỳ-kheo ấy khi đã không muốn được thức, không truy cầu thức, không đám trước thức, không trú vào thức, nghĩ rằng ‘Thức không phải là ta. Thức không phải là của ta’, thì thức không nắm bắt thức. Khi thức đã không nắm bắt thức, lúc thức kia biến dịch, thức không bị chuyển theo thức. Khi thức không bị chuyển theo thức, Tỳ-kheo ấy không sanh sợ hãi, tâm không trú vào trong đó. Nhơn vì tâm biết nên không khiếp sợ, không lao nhọc, không chấp thọ, không sợ hãi.</p>
 <p class="viet">Này chư Hiền, như vậy gọi là Tỳ-kheo không chấp thủ, không sợ hãi.</p>
-<span class="kinh-cite">MA 164 - T26 0696a07–a27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 164 - T26 0696a07–a27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Tôn giả gom lại và khuyên về trình Thế Tôn
@@ -207,7 +207,7 @@ Giải xong ba lớp quán, Tôn giả nhắc lại nguyên lời vắn tắt c�
 <p class="han">諸賢！謂世尊略說此義，不廣分別，即從坐起，入室燕坐。比丘！如是如是觀，如汝觀已，比丘！心出外灑散，心不住內，不受而恐怖。比丘！如是如是觀，如汝觀已，比丘！心不出外不灑散，心住內，不受不恐怖，如是不復生、老、病、死，是說苦邊。此世尊略說，不廣分別義，我以此句、以此文廣說如是。諸賢！可往向佛具陳，若如世尊所說義者，諸賢等便可受持。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Vị Thế Tôn lược thuyết thử nghĩa, bất quảng phân biệt, tức tùng tọa khởi, nhập thất yến tọa. Tỳ-kheo! Như thị như thị quán, như nhữ quán dĩ, Tỳ-kheo! Tâm xuất ngoại sái tán, tâm bất trụ nội, bất thọ nhi khủng bố. Tỳ-kheo! Như thị như thị quán, như nhữ quán dĩ, Tỳ-kheo! Tâm bất xuất ngoại bất sái tán, tâm trụ nội, bất thọ bất khủng bố, như thị bất phục sinh, lão, bệnh, tử, thị thuyết khổ biên. Thử Thế Tôn lược thuyết, bất quảng phân biệt nghĩa, ngã dĩ thử cú, dĩ thử văn quảng thuyết như thị. Chư Hiền! Khả vãng hướng Phật cụ trần, nhược như Thế Tôn sở thuyết nghĩa giả, Chư Hiền đẳng tiện khả thọ trì.”</p>
 <p class="viet">Này chư Hiền, Đức Thế Tôn nói điều đó tóm lược, không phân biệt rộng rãi, liền từ chỗ ngồi đứng dậy, vào phòng tĩnh tọa. Ngài chỉ nói rằng ‘Tỳ-kheo, quán như vậy như vậy. Ngươi quán như vậy rồi, Tỳ-kheo, tâm hướng về bên ngoài, bị phân rải, tán loạn, tâm không an trú vào bên trong, không chấp thủ nhưng sợ hãi. Nhưng, này các Tỳ-kheo, hãy quán như thế nào mà sau khi các ngươi đã quán như vậy, tâm không hướng về bên ngoài, không bị phân rải, tán loạn, tâm trú bên trong, không chấp thủ, không sợ hãi. Như vậy các ngươi không còn sanh, lão, bệnh, tử nữa. Đó là tận cùng sự khổ.’ Đức Thế Tôn đã nói điều ấy tóm lược, không phân biệt rộng rãi như vậy đó. Tôi đã dùng cú này, văn này giải thích rộng rãi như thế. Này chư Hiền, hãy đến trình bày với Thế Tôn đầy đủ. Nếu Đức Thế Tôn nói điều đó như thế nào thì chư Hiền thọ trì như thế ấy.</p>
-<span class="kinh-cite">MA 164 - T26 0696a27–0696b06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 164 - T26 0696a27–0696b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Chư Tỳ-kheo trình lại Thế Tôn
@@ -219,7 +219,7 @@ Chư Tỳ-kheo khéo thọ trì lời Tôn giả, đi quanh ngài ba vòng, tr�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, chư Tỳ-kheo văn tôn giả đại Ca-chiên-diên sở thuyết, thiện thọ trì tụng, tức tùng tọa khởi, nhiễu tôn giả đại Ca-chiên-diên tam táp nhi khứ, vãng nghệ Phật sở, khể thủ tác lễ, khước tọa nhất diện, bạch viết: “Thế Tôn! Hướng Thế Tôn lược thuyết thử nghĩa, bất quảng phân biệt, tức tùng tọa khởi, nhập thất yến tọa. Tôn giả đại Ca-chiên-diên dĩ thử cú, dĩ thử văn nhi quảng thuyết chi.”</p>
 <p class="viet">Bấy giờ, các Tỳ-kheo ấy nghe Tôn giả Đại Ca-chiên-diên nói như vậy, khéo thọ trì, đọc tụng, liền từ chỗ ngồi đứng dậy, đi quanh Tôn giả ấy ba vòng rồi đi đến chỗ Thế Tôn, cúi đầu đảnh lễ rồi ngồi qua một bên mà thưa rằng:</p>
 <p class="viet">Bạch Thế Tôn, sau khi Thế Tôn nói tóm lược về điều đó mà không phân biệt rộng rãi, liền từ chỗ ngồi đứng dậy, vào thất tĩnh tọa, thì Tôn giả Đại Ca-chiên-diên với cú như thế, văn như thế đã giải thích rộng rãi về điều đó.</p>
-<span class="kinh-cite">MA 164 - T26 0696b06–b12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 164 - T26 0696b06–b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Thế Tôn ấn chứng Tôn giả Đại Ca-chiên-diên
@@ -231,7 +231,7 @@ Thế Tôn nghe xong liền **tán thán**: trong hàng đệ tử, đó là v�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn văn dĩ, thán viết: “Thiện tai! Thiện tai! Ngã đệ tử trung hữu nhãn, hữu trí, hữu pháp, hữu nghĩa. Sở dĩ giả hà? Vị sư vi đệ tử lược thuyết thử nghĩa, bất quảng phân biệt, bỉ đệ tử dĩ thử cú, dĩ thử văn nhi quảng thuyết chi, như Ca-chiên-diên Tỳ-kheo sở thuyết, nhữ đẳng ưng đương như thị thọ trì. Sở dĩ giả hà? Dĩ thuyết quán nghĩa ưng như thị dã.”</p>
 <p class="viet">Đức Thế Tôn nghe như vậy, liền tán thán rằng:</p>
 <p class="viet">Lành thay! Lành thay! Trong số đệ tử của Ta, đó là vị có mắt, có trí, có pháp, có nghĩa. Vì sao? Vì đạo sư nói điều ấy tóm lược, không phân biệt rộng rãi cho các đệ tử, mà đệ tử ấy đã bằng cú như thế, văn như thế để giải thích rộng rãi. Cho nên những gì mà Ca-chiên-diên đã nói, các ngươi hãy thọ trì như vậy. Vì sao? Vì thuyết quán nghĩa phải như vậy.</p>
-<span class="kinh-cite">MA 164 - T26 0696b12–b17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 164 - T26 0696b12–b17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/mn138-mach-truyen-v1.webp" alt="Sơ đồ mạch truyện: Đức Phật đọc lời quán vắn tắt rồi vào tĩnh thất → chư Tỳ-kheo tìm Tôn giả Đại Ca-chiên-diên → Tôn giả giảng rộng ba lớp quán → chư Tỳ-kheo trở lại bạch Phật → Phật ấn chứng là đúng, Kinh Phân Biệt Quán Pháp MA164" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -244,7 +244,7 @@ Phật thuyết như vậy. Các Tỳ-kheo nghe xong hoan hỷ phụng hành —
 <p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 164 - T26 0696b17–b18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 164 - T26 0696b17–b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma164/vi/tue_sy" target="_blank" rel="noopener">ma164/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -282,7 +282,7 @@ Bản tương đương chính là **MN138** (Pāḷi, *Uddesavibhaṅga*), đã 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Đại Ca-chiên-diên (Mahākaccāna)](/tra-cuu/mahakaccana/)
 - **Địa danh:** [Xá-vệ (Sāvatthī)](/tra-cuu/savatthi/) · [Kỳ-đà-lâm / Thắng Lâm (Jetavana)](/tra-cuu/ky-vien/) · [Cấp Cô Độc (Anāthapiṇḍika)](/tra-cuu/anathapindika/)
 - **Thuật ngữ:** [Năm uẩn](/tra-cuu/ngu-uan/) · [Bốn thiền (jhāna)](/tra-cuu/thien-jhana/) · [Chấp thủ (upādāna)](/tra-cuu/thu-upadana/) · [Thân kiến](/tra-cuu/than-kien/) · [Vô ngã](/tra-cuu/vo-nga/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 
 <!-- da-soat: DANH-SACH-KHONG-SO=tám bậc thiền–định đã liệt kê đánh số 1–8 ở đoạn dẫn mục "Khuôn chung của tám bậc thiền – định" và ở "### Bảng tổng hợp tám bậc thiền – định"; hai ### con ("thức bám" / "thức buông") là hai HOÁ TRỊ của cùng tám bậc, không phải tám mục rời; ¶3=lời quán vắn tắt đã trích ở khối "Lời quán vắn tắt - MA 164 ¶2–4"; ¶5=nhắc lại lời quán (đã trích ¶2–4), ¶8=nhắc lại lời quán (đã trích ¶2–4), ¶9=nhắc lại ý "ai giải rộng" (đã nêu ¶6) — các đoạn này là lời tóm lược lặp lại nguyên văn, kể đủ ở đoạn dẫn; ¶11=câu dẫn "Tôn giả nói rằng" kể trong văn; ¶15=chư Tỳ-kheo đồng ý nên hỏi Phật nhưng vẫn thỉnh Tôn giả, nhắc lại chuỗi ân đức Phật (đã trích ¶12–14) — kể ở đoạn "Chư Tỳ-kheo đồng ý…"; ¶23-28=sáu bậc còn lại của vế "không trú" (nhị thiền → vô sở hữu xứ) kể đủ ở danh sách tám bậc + khối sơ thiền ¶22 và khối phi tưởng ¶29; ¶33-39=tám bậc của vế "trú bên trong" kể đủ ở danh sách tám bậc + khối sơ thiền ¶32; ¶40=kết "tâm trú bên trong" nêu ở đoạn dẫn "Tám bậc mà thức buông vị ngọt"; ¶43=câu "cũng vậy thọ, tưởng, hành, thức" đã trích trong khối ¶41–45; ¶47-48=sắc vế tốt đã trích trong khối ¶46–50 -->
 
@@ -291,6 +291,6 @@ Bản tương đương chính là **MN138** (Pāḷi, *Uddesavibhaṅga*), đã 
 ## Nguồn tham khảo
 
 - Hán — Trung A-hàm 164, Taishō T26 (CBETA): [suttacentral.net/ma164/lzh/taisho](https://suttacentral.net/ma164/lzh/taisho)
-- Việt — Tuệ Sỹ dịch: [suttacentral.net/ma164/vi/tue_sy](https://suttacentral.net/ma164/vi/tue_sy)
+- Việt — HT. Thích Tuệ Sỹ dịch: [suttacentral.net/ma164/vi/tue_sy](https://suttacentral.net/ma164/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma164](https://suttacentral.net/ma164) (API parallels, tra ngày 07/11/2026)
 - Bản Pāḷi tương đương: [MN138 - Kinh Tổng Thuyết và Biệt Thuyết](/blog/mn138-kinh-tong-thuyet-va-biet-thuyet-uddesavibhanga/) · [suttacentral.net/mn138](https://suttacentral.net/mn138)

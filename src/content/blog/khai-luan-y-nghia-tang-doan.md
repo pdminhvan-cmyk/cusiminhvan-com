@@ -87,7 +87,7 @@ Nói cách khác, Tăng đoàn là một **"trường học"** mà người họ
 
 ### 3. Bình đẳng vượt giai cấp và giới tính
 
-Xã hội Ấn Độ thời Đức Phật chia bốn đẳng cấp cứng nhắc. Trong khi đó, Tăng đoàn đón nhận mọi người. *Khái luận* liệt kê: Upāli người thợ hớt tóc, Punnikā con gái một nữ tỳ của ông Cấp Cô Độc, Sunīta người hốt rác (chứng A-la-hán), Sāti người đánh cá, Ambapālī người kỹ nữ, cùng những người nông nô, con gái người thợ rèn… Sách gom thành bốn đặc điểm, mỗi đặc điểm là một "cuộc cách mạng": không phân biệt giai cấp — **"cuộc cách mạng xã hội"**; bình đẳng địa vị – giới tính — "cuộc cách mạng giới tính"; không phân chia màu da chủng tộc — "cuộc cách mạng về phân biệt"; bình đẳng quả vị giải thoát — "cuộc cách mạng địa vị xã hội và tôn giáo" (tr. 11). Ở tr. 12, sách kể thêm trong hàng đệ tử có cả vua Bimbisāra, Pasenadi, Ajātasattu, các Bà-la-môn Kassapa, Sāriputta và "tên cướp khét tiếng Angulimala". Lời Phật được HT. Thích Minh Châu dẫn:
+Xã hội Ấn Độ thời Đức Phật chia bốn đẳng cấp cứng nhắc. Trong khi đó, Tăng đoàn đón nhận mọi người. *Khái luận* liệt kê: Upāli người thợ hớt tóc, Punnikā con gái một nữ tỳ của ông Cấp Cô Độc, Sunīta người hốt rác (chứng A-la-hán), Sāti người đánh cá, Ambapālī người kỹ nữ, cùng những người nông nô, con gái người thợ rèn… Sách gom thành bốn đặc điểm, mỗi đặc điểm là một "cuộc cách mạng": không phân biệt giai cấp — **"cuộc cách mạng xã hội"**; bình đẳng địa vị – giới tính — "cuộc cách mạng giới tính"; không phân chia màu da chủng tộc — "cuộc cách mạng về phân biệt"; bình đẳng quả vị giải thoát — "cuộc cách mạng địa vị xã hội và tôn giáo" (tr. 11). Ở tr. 12, sách kể thêm trong hàng đệ tử có cả vua Bimbisāra, Pasenadi, Ajātasattu, các Bà-la-môn Kassapa, Tôn giả Sāriputta và "tên cướp khét tiếng Angulimala". Lời Phật được HT. Thích Minh Châu dẫn:
 
 > "Cũng như vậy, 4 đẳng cấp Sát Đế Lợi, Bà-la-môn, Vệ Xá và Thủ Đà La, một khi họ đã đến với Pháp và Luật do Như lại giảng thuyết, từ cuộc sống gia đình đến cuộc sống không nhà thì họ cũng đều mất tên gọi trước đây của họ, bộ lạc cũ của họ, và được gọi cùng một tên là Tu sĩ"
 > — *Trích sách* Đức Phật Thích-ca đã xuất hiện như thế, HT. Thích Minh Châu, tr. 407 (ví như các con sông lớn đổ vào biển thì mất tên cũ)
@@ -125,7 +125,7 @@ Cần đọc kỹ: "phước điền" ở đây gắn với **phẩm hạnh** �
 
 - **Đạo đức và hòa bình:** Tăng đoàn đem giáo lý "không sát sanh, không lấy của không cho…" vào mọi tầng lớp. Kinh sử còn ghi việc Đức Phật, qua câu chuyện bảy pháp không suy thoái của dân Bạt-kỳ, đã khiến vua A-xà-thế từ bỏ ý định xâm lăng (HT. Thích Thiện Siêu, sđd, tr. 325–326) — một ví dụ về tiếng nói hòa bình của bậc Đạo sư trước quyền lực.
 - **Giáo dục:** sinh hoạt an cư, học tập kinh luật luận biến các trú xứ của Tăng thành nơi học tập; về sau, theo sử liệu phổ thông, những đại tu viện như **Nālandā** đã trở thành trung tâm học thuật lớn của Ấn Độ cổ đại.
-- **Thời vua A-dục (Asoka):** vị vua này (thế kỷ III trước Công nguyên) hết lòng hộ trì Tăng đoàn. Sách *Đức Phật Thích-ca đã xuất hiện như thế* ghi ba chi tiết cụ thể: vua dựng thạch trụ ở Lumbinī và **miễn thuế đất cho làng Lumbinī, giảm thuế hoa lợi từ 1/4 xuống 1/8** (H.W. Schumann, Trần Phương Lan dịch, tr. 54); vua dựng trụ đá khắc **chiếu chỉ nghiêm cấm sự chia rẽ trong Tăng-già** (HT. Thích Thiện Siêu, tr. 256); và ngài Ma-tê-đà (Mahinda), **con vua A-dục, mang Luật tạng đến nước Sư Tử (Tích Lan)** (Lê Đình Thám, "Ngày tháng năm giáng sanh và nhập diệt của Đức Thích-ca", tr. 48–49). Hộ trì Tăng đoàn gắn liền với chính sách nhân ái đối với dân và với việc đưa Phật pháp ra khỏi Ấn Độ.
+- **Thời vua A-dục (Asoka):** vị vua này (thế kỷ III trước Công nguyên) hết lòng hộ trì Tăng đoàn. Sách *Đức Phật Thích-ca đã xuất hiện như thế* ghi ba chi tiết cụ thể: vua dựng thạch trụ ở Lumbinī và **miễn thuế đất cho làng Lumbinī, giảm thuế hoa lợi từ 1/4 xuống 1/8** (H.W. Schumann, cư sĩ Trần Phương Lan dịch, tr. 54); vua dựng trụ đá khắc **chiếu chỉ nghiêm cấm sự chia rẽ trong Tăng-già** (HT. Thích Thiện Siêu, tr. 256); và ngài Ma-tê-đà (Mahinda), **con vua A-dục, mang Luật tạng đến nước Sư Tử (Tích Lan)** (Lê Đình Thám, "Ngày tháng năm giáng sanh và nhập diệt của Đức Thích-ca", tr. 48–49). Hộ trì Tăng đoàn gắn liền với chính sách nhân ái đối với dân và với việc đưa Phật pháp ra khỏi Ấn Độ.
 - **Một nền văn minh chung cho châu Á:** HT. Thích Minh Châu dẫn nhận định của các sử gia Harvard (Reischauer – Fairbank) rằng từ giữa thế kỷ IV đến cuối thế kỷ VIII có thể gọi là "kỷ nguyên Phật giáo" của lịch sử châu Á, khi đạo Phật trải rộng khắp châu lục (sđd, chú thích tr. 410).
 
 HT. Thích Minh Châu tóm lại sức mạnh của Tăng đoàn bằng một nhận xét đáng suy ngẫm:
@@ -192,7 +192,7 @@ Lời Đức Phật sai sáu mươi vị A-la-hán đi hoằng pháp cũng đư�
 
 ## Tra cứu trong bài
 
-- Nhân vật: [Đức Phật](/tra-cuu/duc-phat/) · [Kiều-trần-như (Koṇḍañña)](/tra-cuu/kieu-tran-nhu/) · [Ānanda](/tra-cuu/ananda/)
+- Nhân vật: [Đức Phật](/tra-cuu/duc-phat/) · [Kiều-trần-như (Koṇḍañña)](/tra-cuu/kieu-tran-nhu/) · [Tôn giả Ānanda](/tra-cuu/ananda/)
 - Thuật ngữ: [Tăng-già (Saṅgha)](/tra-cuu/tang-gia/) · [Tam bảo](/tra-cuu/tam-bao/) · [Lục hòa](/tra-cuu/luc-hoa/) · [A-la-hán](/tra-cuu/a-la-han/) · [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/) · [Bát chánh đạo](/tra-cuu/bat-chanh-dao/)
 
 ## Nguồn tham khảo
@@ -212,6 +212,6 @@ Lời Đức Phật sai sáu mươi vị A-la-hán đi hoằng pháp cũng đư�
   - HT. Thích Minh Châu, "Lịch sử Đức Phật Thích-ca" (Phần ba – 4), tr. 352–356, 366–368, 405–411.
   - HT. Thích Thiện Siêu, "Sự tích Đức Phật Thích-ca" (Phần ba – 3), tr. 224–227, 256, 325–327.
   - BS. Tâm Minh Lê Đình Thám, "Sự tích Đức Phật Thích-ca" (Phần ba – 1), tr. 164–166; "Ngày tháng năm giáng sanh và nhập diệt của Đức Thích-ca" (Phần một – 3), tr. 48–49.
-  - H.W. Schumann (Trần Phương Lan dịch), "Nguồn gốc thái tử Siddhattha và sự đản sanh" (Phần một – 4), tr. 54.
+  - H.W. Schumann (Cư sĩ Trần Phương Lan dịch), "Nguồn gốc thái tử Siddhattha và sự đản sanh" (Phần một – 4), tr. 54.
   - HT. Thích Trí Quang, "Vang bóng Đức Từ phụ" (Phần ba – 2), tr. 194.
   - Minh Thiện Trần Hữu Danh, "45 mùa An cư Kiết hạ và thuyết pháp của Đức Phật" (Phần bốn), tr. 415.

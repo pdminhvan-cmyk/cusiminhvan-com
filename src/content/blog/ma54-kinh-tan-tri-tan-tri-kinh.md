@@ -14,7 +14,7 @@ faq:
   - { q: "Kinh này giảng ở đâu?", a: "Theo bản Hán, Đức Phật ở xứ Câu-lâu-sấu (拘樓瘦), tại đô ấp Kiếm-ma-sắt-đàm (劍摩瑟曇). Bản Việt Tuệ Sỹ ghi Câu-lâu-sấu và Kiếm-ma-sắt-đàm." }
   - { q: "MA54 có kinh tương đương không?", a: "API parallels của SuttaCentral không ghi kinh tương đương nào cho MA54, kể cả trong Trung Bộ." }
   - { q: "MA54 thuộc phẩm nào?", a: "MA54 là kinh thứ mười ba của phẩm Tập tương ưng (習相應品), quyển 10 Trung A-hàm." }
-source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 54 + bản Việt Tuệ Sỹ trên SuttaCentral"
+source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 54 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Khác các kinh trước trong phẩm, kinh này giảng ở xứ Câu-lâu-sấu, đô ấp Kiếm-ma-sắt-đàm (theo bản Hán: <span class="han">拘樓瘦</span> <span class="hanviet-inline">(câu lâu sấu)</span>, <span class="han">劍摩瑟曇</span> <span class="hanviet-inline">(kiếm ma sắt đàm)</span>). Kinh dài 868 chữ Hán theo ghi chú cuối kinh của CBETA.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Biết và thấy thì lậu mới tận
 
@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu tri hữu kiến (hiện) giả, tiện đắc lậu tận, phi bất tri, phi bất kiến. Vân hà tri kiến tiện đắc lậu tận? Vị tri kiến khổ như chân, tiện đắc lậu tận. Tri kiến khổ tập, tri kiến khổ diệt, tri kiến khổ diệt đạo như chân, tiện đắc lậu tận.</p>
 <p class="viet">Có tri, có kiến, mới có chứng đắc lậu tận, chứ không phải không tri, không kiến.</p>
 <p class="viet">“Thế nào là có tri, có kiến mới chứng đắc lậu tận? Tri kiến như thật về Khổ liền chứng đắc lậu tận. Tri kiến như thật về Khổ tập, tri kiến như thật về Khổ diệt và tri kiến như thật về Khổ diệt đạo liền chứng đắc lậu tận.</p>
-<span class="kinh-cite">MA 54 - T26 0490a02–a05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma54/vi/tue_sy" target="_blank" rel="noopener">ma54/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 54 - T26 0490a02–a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma54/vi/tue_sy" target="_blank" rel="noopener">ma54/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 ## Tận trí có tập
@@ -52,7 +52,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">Tận trí có tập chứ không phải không tập. Tập của tận trí là gì? Giải thoát là tập.</p>
 <p class="viet">“Giải thoát cũng có tập chứ không phải không tập. Tập của giải thoát là gì? Vô dục là nhân.</p>
 <p class="viet">“Vô dục cũng có tập chứ không phải không tập. Tập của vô dục là gì? Yếm ly là tập.</p>
-<span class="kinh-cite">MA 54 - T26 0490a05–a09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma54/vi/tue_sy" target="_blank" rel="noopener">ma54/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 54 - T26 0490a05–a09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma54/vi/tue_sy" target="_blank" rel="noopener">ma54/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 Chuỗi đi tiếp: yếm ly do thấy như thật, biết như chân; thấy biết như thật do định; định do lạc, lạc do chỉ, chỉ do hỷ, hỷ do hân hoan, hân hoan do không hối, không hối do giữ giới, giữ giới do [hộ trì các căn](/tra-cuu/ho-tri-cac-can/), rồi [chánh niệm](/tra-cuu/chanh-niem/) chánh trí, [chánh tư duy](/tra-cuu/chanh-tu-duy/), tín, quán pháp nhẫn, tụng đọc pháp, thọ trì pháp, quán nghĩa pháp, lỗ tai, nghe pháp thiện, đi đến, và cuối cùng là phụng sự.
@@ -64,7 +64,7 @@ Chuỗi đi tiếp: yếm ly do thấy như thật, biết như chân; thấy bi
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu phụng sự thiện tri thức (chí) giả, vị văn tiện văn, dĩ văn tiện lợi, như thị thiện tri thức nhược bất phụng sự giả, tiện hại phụng sự tập. Nhược vô phụng sự, tiện hại vãng nghệ tập. Nhược vô vãng nghệ, tiện hại văn thiện pháp tập. Nhược bất văn thiện pháp, tiện hại nhĩ giới tập. Nhược vô nhĩ giới, tiện hại quán (quan) pháp nghĩa tập. Nhược vô quán pháp nghĩa, tiện hại thọ trì pháp tập. Nhược vô thọ trì pháp, tiện hại ngoạn tụng pháp tập. Nhược vô ngoạn tụng pháp, tiện hại quán pháp nhẫn tập. Nhược vô quán pháp nhẫn, tiện hại tín tập. Nhược vô tín, tiện hại chính tư (tai, tứ) duy tập. Nhược vô chính tư duy, tiện hại chính niệm, chính trí tập. Nhược vô chính niệm, chính trí, tiện hại hộ chư căn, hộ giới, bất hối, hoan duyệt, hỷ, chỉ, lạc (nhạc, nhạo), định, kiến (hiện) như thật, tri như chân, yếm, vô dục, giải (giới, giái) thoát tập. Nhược vô giải thoát, tiện hại tận trí tập.</p>
 <p class="viet">Nếu ai phụng sự thiện tri thức, điều gì chưa nghe liền được nghe, điều gì đã nghe liền được bổ ích.</p>
 <p class="viet">“Như vậy, nếu ai không phụng sự thiện tri thức thì làm tổn hại tập của phụng sự. Nếu không phụng sự thì làm tổn hại tập của sự đi đến. Nếu không đi đến thì làm tổn hại tập của sự nghe pháp thiện. Nếu không nghe pháp thiện thì làm tổn hại tập của lỗ tai. Nếu không có lỗ tai thì làm tổn hại tập của sự quán nghĩa của pháp. Nếu không quán nghĩa của pháp thì làm tổn hại tập của thọ trì pháp. Nếu không thọ trì pháp thì làm tổn hại tập của tụng đọc pháp. Nếu không tụng đọc pháp thì làm tổn hại cái nhân quán pháp nhẫn. Nếu không quán pháp nhẫn thì làm tổn hại tập của của tín. Nếu không có tín thì làm tổn hại tập của chánh tư duy. Nếu không chánh tư duy thì làm tổn hại tập của chánh niệm chánh trí. Nếu không chánh niệm chánh trí thì làm tổn hại tập của sự thủ hộ các căn. Nếu không thủ hộ các căn thì làm tổn hại tập của sự thủ hộ giới, sự không hối hận, hân hoan, hỷ, chỉ, lạc, định, thấy như thật, biết như chơn, yếm ly, vô dục, giải thoát. Nếu không giải thoát thì làm tổn hại tập của tận trí.</p>
-<span class="kinh-cite">MA 54 - T26 0490b05–b16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma54/vi/tue_sy" target="_blank" rel="noopener">ma54/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 54 - T26 0490b05–b16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma54/vi/tue_sy" target="_blank" rel="noopener">ma54/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 Chiều thuận nói ngược lại: phụng sự thiện tri thức thì có tập đi đến, có tập nghe pháp thiện, và cứ thế cho đến có tập tận trí.
@@ -83,7 +83,7 @@ Chiều thuận nói ngược lại: phụng sự thiện tri thức thì có t�
 
 - **Theo SuttaCentral:** không có kinh tương đương nào được ghi cho MA54, kể cả Pāḷi và Hán. Không có kinh Trung Bộ tương đương.
 
-| Bậc | Hán | Bản Việt Tuệ Sỹ |
+| Bậc | Hán | Bản Việt HT. Thích Tuệ Sỹ |
 |---|---|---|
 | Đầu chuỗi | 盡智 | Tận trí |
 | Giữa chuỗi | 定、樂、止、喜、歡悅 | Định, lạc, an chỉ, hỷ, hân hoan |
@@ -94,7 +94,7 @@ Chiều thuận nói ngược lại: phụng sự thiện tri thức thì có t�
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Thuật ngữ:** [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Giải thoát](/tra-cuu/giai-thoat/) · [Hộ trì các căn](/tra-cuu/ho-tri-cac-can/) · [Chánh niệm](/tra-cuu/chanh-niem/) · [Chánh tư duy](/tra-cuu/chanh-tu-duy/) · [Thiện tri thức](/tra-cuu/thien-tri-thuc/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=bối cảnh (tóm), ¶2=biết thấy thì lậu tận (trích), ¶3=chuỗi tập (trích ba bậc, còn lại tóm), ¶4=chiều nghịch (trích), ¶5=chiều thuận (tóm), ¶6=kết (tóm) -->
@@ -104,6 +104,6 @@ Chiều thuận nói ngược lại: phụng sự thiện tri thức thì có t�
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 10, kinh số 54: [CBETA T0026_010](https://cbetaonline.dila.edu.tw/zh/T0026_010)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma54/vi/tue_sy](https://suttacentral.net/ma54/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma54/vi/tue_sy](https://suttacentral.net/ma54/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma54](https://suttacentral.net/ma54)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

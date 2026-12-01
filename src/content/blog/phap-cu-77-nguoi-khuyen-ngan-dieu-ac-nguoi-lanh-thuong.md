@@ -12,7 +12,7 @@ heroAlt: "Pháp Cú 77 — hai vị trưởng lão đến khuyên dạy nhóm t�
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Ở thị trấn Kīṭāgiri có một nhóm tỳ-kheo tên Assaji-Punabbasuka — từng là học trò của hai vị đại đệ tử, nhưng sống buông thả, trồng hoa sửa kiểng, lấy lòng cư gia để kiếm ăn phi pháp, lại xua đuổi các vị tu hành chân chính. [Đức Phật](/tra-cuu/duc-phat/) sai Xá-lợi-phất và Mục-kiền-liên đến: ai cứng đầu thì trục xuất, ai còn nghe được thì dạy dỗ. Rồi Ngài nói Pháp Cú 77: **người chịu khuyên bảo và ngăn người khác làm ác sẽ được người lành thương mến, chỉ bị kẻ xấu ghét bỏ.**
+> **Tóm tắt nhanh:** Ở thị trấn Kīṭāgiri có một nhóm tỳ-kheo tên Assaji-Punabbasuka — từng là học trò của hai vị đại đệ tử, nhưng sống buông thả, trồng hoa sửa kiểng, lấy lòng cư gia để kiếm ăn phi pháp, lại xua đuổi các vị tu hành chân chính. [Đức Phật](/tra-cuu/duc-phat/) sai Tôn giả Xá-lợi-phất và Tôn giả Mục-kiền-liên đến: ai cứng đầu thì trục xuất, ai còn nghe được thì dạy dỗ. Rồi Ngài nói Pháp Cú 77: **người chịu khuyên bảo và ngăn người khác làm ác sẽ được người lành thương mến, chỉ bị kẻ xấu ghét bỏ.**
 
 ## Câu chuyện: những người thầy không muốn nghe lời
 
@@ -22,7 +22,7 @@ Chuyện xảy ra ở [Kỳ Viên](/tra-cuu/ky-vien/), thành [Xá-vệ](/tra-cu
 
 Họ làm gì? Tự tay trồng và sai người trồng hoa, chăm sửa cây kiểng, bày đủ trò để lấy lòng các gia đình thiện tín. Nói gọn lại, họ làm hư các nếp nhà lương thiện và nuôi thân bằng thứ "tà mạng" — kiếm miếng ăn, tấm y bằng cách không chính đáng của người xuất gia. Tệ hơn, trong trú xứ ấy họ chứa chấp những kẻ quấy ác giống mình, còn các tỳ-kheo trong sạch thì bị họ đuổi đi, không cho ở.
 
-Tiếng xấu rồi cũng thấu đến tai Đức Phật. Ngài quyết định cho tiến hành tăng sự trục xuất nhóm người này khỏi chỗ cư trú. Ngài cho gọi Xá-lợi-phất và Mục-kiền-liên cùng đồ chúng đến và dặn một điều đáng suy ngẫm: ai không vâng lời thì cứ tuyên bố trục xuất, nhưng ai còn nghe được thì hãy kiên nhẫn khuyên răn, dạy dỗ. Bởi — lời Ngài — *người hay khuyên bảo nhắc nhở thì bị kẻ ít trí ghét bỏ, nhưng lại được người có trí kính mến.* Nói xong, Ngài đọc bài kệ.
+Tiếng xấu rồi cũng thấu đến tai Đức Phật. Ngài quyết định cho tiến hành tăng sự trục xuất nhóm người này khỏi chỗ cư trú. Ngài cho gọi Tôn giả Xá-lợi-phất và Tôn giả Mục-kiền-liên cùng đồ chúng đến và dặn một điều đáng suy ngẫm: ai không vâng lời thì cứ tuyên bố trục xuất, nhưng ai còn nghe được thì hãy kiên nhẫn khuyên răn, dạy dỗ. Bởi — lời Ngài — *người hay khuyên bảo nhắc nhở thì bị kẻ ít trí ghét bỏ, nhưng lại được người có trí kính mến.* Nói xong, Ngài đọc bài kệ.
 
 Kết cục chia làm ba ngả: một số nghe lời mà bỏ được tật xấu, một số tự thấy không kham nổi nếp sống phạm hạnh nên hoàn tục, số còn lại cố chấp đến cùng thì bị trục xuất khỏi Tăng đoàn.
 

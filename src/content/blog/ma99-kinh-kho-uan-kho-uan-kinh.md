@@ -8,7 +8,7 @@ tags: ["trung a-hàm", "ma99", "khổ uẩn kinh", "khổ uẩn", "vị ngọt t
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma99-hero-v1.webp"
 heroAlt: "Một nhóm du sĩ dị học tóc búi ngồi chất vấn các Tỳ-kheo trong giảng đường mái tranh — Kinh Khổ Uẩn, Trung A-hàm 99"
-source: "SuttaCentral — MA 99 苦陰經 (Taishō T26, tr. 584c–586a) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 99 苦陰經 (Taishō T26, tr. 584c–586a) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -28,7 +28,7 @@ Nơi thuyết là nước Xá-vệ (<span class="han">舍衛國</span> <span cla
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
 <p class="viet">Bấy giờ các Tỳ-kheo sau bữa ăn trưa, có chút công việc nên tập trung ngồi tại giảng đường. Lúc ấy, một số đông những người Dị học, sau bữa cơm trưa loanh quanh tìm đến chỗ các Tỳ-kheo, cùng nhau chào hỏi rồi ngồi một bên, nói với các Tỳ-kheo rằng:</p>
-<span class="kinh-cite">MA 99 - T26 0584c09–c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0584c09–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Câu chất vấn của số đông dị học
@@ -41,7 +41,7 @@ Ba chữ cần giải thích. "Biến tri đoạn" dịch <span class="han">知�
 <p class="han">「諸賢！沙門瞿曇施設知斷欲，施設知斷色，施設知斷覺。諸賢！我等亦施設知斷欲，施設知斷色，施設知斷覺。沙門瞿曇及我等此二知二斷，為有何勝？有何差別？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Chư Hiền! Sa-môn Cù-đàm thí thiết tri đoạn dục, thí thiết tri đoạn sắc, thí thiết tri đoạn giác. Chư Hiền! Ngã đẳng diệc thí thiết tri đoạn dục, thí thiết tri đoạn sắc, thí thiết tri đoạn giác. Sa-môn Cù-đàm cập ngã đẳng thử nhị tri nhị đoạn, vi hữu hà thắng? Hữu hà sai biệt?”</p>
 <p class="viet">“Này Chư Hiền, Sa-môn Cù-đàm chủ trương biến tri đoạn dục, chủ trương biến tri đoạn sắc, chủ trương biến tri đoạn thọ. Này Chư Hiền, chúng tôi cũng chủ trương biến tri đoạn dục, chủ trương biến tri đoạn sắc, chủ trương biến tri đoạn thọ. Giữa Sa-môn Cù-đàm và chúng tôi, giữa hai chủ trương biến tri đoạn ấy, có sự thù thắng nào, có những sai biệt nào?”</p>
-<span class="kinh-cite">MA 99 - T26 0584c12–c16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0584c12–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma99-di-hoc-v1.webp" alt="Minh hoạ: trong giảng đường mái tranh ở Kỳ-đà-lâm, một nhóm du sĩ dị học tóc búi, râu dài, bên gậy và bình nước, một người giơ tay chất vấn; các Tỳ-kheo áo nâu ngồi lặng im trên chiếu" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -55,7 +55,7 @@ Các Tỳ-kheo không khen cũng không bác lời dị học, lặng lẽ đứ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, chư Tỳ-kheo văn bỉ chúng đa dị học sở thuyết, bất thị diệc bất phi, mặc nhiên khởi khứ, tịnh tác thị niệm: “Như thử sở thuyết, ngã đẳng đương tùng Thế Tôn đắc tri.” Tiện nghệ Phật sở, khể thủ tác lễ, khước tọa nhất diện, vị dữ chúng đa dị học sở khả cộng luận, tận hướng Phật thuyết. Bỉ thời, Thế Tôn cáo chư Tỳ-kheo:</p>
 <p class="viet">“Lúc bấy giờ các Tỳ-kheo khi nghe những điều mà số đông những người Dị học ấy nói, không biết thế nào là phải, thế nào là trái, im lặng đứng dậy mà đi, đồng thời suy nghĩ rằng: ‘Những điều như vậy, chúng ta phải do nơi Đức Thế Tôn mới biết’.</p>
 <p class="viet">Rồi họ đi đến Đức Phật, cúi đầu đảnh lễ, ngồi một bên, đem những điều đã bàn luận với số đông những người Dị học ấy thuật lại với Đức Phật. Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo rằng:</p>
-<span class="kinh-cite">MA 99 - T26 0584c16–c21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0584c16–c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý bản Việt: câu "không biết thế nào là phải, thế nào là trái" dịch chữ Hán <span class="han">不是亦不非</span> <span class="hanviet-inline">(bất thị diệc bất phi)</span>, nghĩa sát là "không cho là phải, cũng không cho là trái" — tức các Tỳ-kheo không tán thành cũng không bác bỏ, chứ kinh không nói họ "không biết". Bản Pāḷi MN13 cũng nói các Tỳ-kheo "không hoan hỷ cũng không chỉ trích".)
@@ -76,7 +76,7 @@ Bước 3–5 trích đủ ở mục [Xuất yếu của dục](#xuất-yếu-c�
 <p class="han">「汝等即時應如是問眾多異學：『諸賢！云何欲味？云何欲患？云何欲出要？云何色味？云何色患？云何色出要？云何覺味？云何覺患？云何覺出要？』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhữ đẳng tức thời ưng như thị vấn chúng đa dị học: ‘Chư Hiền! Vân hà dục vị? Vân hà dục hoạn? Vân hà dục xuất yếu? Vân hà sắc vị? Vân hà sắc hoạn? Vân hà sắc xuất yếu? Vân hà giác vị? Vân hà giác hoạn? Vân hà giác xuất yếu?’</p>
 <p class="viet">“Lúc đó các ông nên hỏi số đông những người Dị học như vầy, ‘Này Chư Hiền, thế nào là vị ngọt của dục, thế nào là tai họa của dục, thế nào là sự xuất yếu của dục? Thế nào là vị ngọt của sắc, thế nào là tai họa của sắc, thế nào là sự xuất yếu của sắc? Thế nào là vị ngọt của thọ, thế nào là tai họa của thọ, thế nào là sự xuất yếu của thọ?</p>
-<span class="kinh-cite">MA 99 - T26 0584c21–c24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0584c21–c24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma99-khuon-chin-cau-v1.webp" alt="Sơ đồ khuôn chín câu hỏi: ba đối tượng dục, sắc, thọ nhân ba mặt vị ngọt, tai họa, xuất yếu, kèm tóm tắt câu đáp của từng ô và hai hạng Sa-môn, Bà-la-môn" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -95,7 +95,7 @@ Thế Tôn nói trước phản ứng của dị học: nghe hỏi như vậy, h
 <p class="han">諸比丘！若汝等作如是問者，彼等聞已，便更互相難說外餘事，瞋諍轉增，必從座起，默然而退。所以者何？我不見此世，天及魔、梵、沙門、梵志、一切餘眾，能知此義而發遣者，唯有如來、如來弟子或從此聞。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Tỳ-kheo! Nhược nhữ đẳng tác như thị vấn giả, bỉ đẳng văn dĩ, tiện cánh hỗ tương nan thuyết ngoại dư sự, sân tránh chuyển tăng, tất tùng tọa khởi, mặc nhiên nhi thoái. Sở dĩ giả hà? Ngã bất kiến thử thế, thiên cập ma, phạm, Sa-môn, Phạm chí, nhất thiết dư chúng, năng tri thử nghĩa nhi phát khiển giả, duy hữu Như Lai, Như Lai đệ tử hoặc tùng thử văn.”</p>
 <p class="viet">“Này các Tỳ-kheo, nếu các ông hỏi như vậy, sau khi nghe, họ sẽ cật vấn lẫn nhau, nói quanh nói quẩn, nổi sân và cãi cọ rồi từ chỗ ngồi đứng dậy, im lặng và rút lui. Vì sao vậy? Vì Ta không thấy có những chư thiên, Ma, Phạm, Sa-môn, Bà-la-môn hay bất cứ ai khác ở trên đời này có thể biết được nghĩa ấy để tuyên bố lên. Chỉ có Như Lai và đệ tử của Như Lai, hoặc đệ tử nào được nghe từ hai vị này”.</p>
-<span class="kinh-cite">MA 99 - T26 0584c24–c29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0584c24–c29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Phần một — vị ngọt của dục
@@ -107,7 +107,7 @@ Rồi Thế Tôn tự trả lời chín câu, bắt đầu từ dục. Vị ng�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngôn: “Vân hà dục vị? Vị nhân ngũ dục công đức, sinh lạc sinh hỷ, cực thị dục vị, vô phục quá thị, sở hoạn thậm đa.</p>
 <p class="viet">Đức Phật lại hỏi:</p>
 <p class="viet">“Thế nào là vị ngọt của dục? Đó là, nhân bởi năm công đức của dục mà phát sanh lạc và hỷ. Vị ngọt của dục chỉ tột cùng đến đó chứ không thể hơn nữa, nhưng tai họa của nó thì rất nhiều.</p>
-<span class="kinh-cite">MA 99 - T26 0584c29–0585a02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0584c29–0585a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý bản Việt: "Đức Phật lại hỏi" dịch <span class="han">佛言</span> <span class="hanviet-inline">(phật ngôn)</span>, nghĩa sát là "Phật nói". Từ đây trở đi Phật tự hỏi rồi tự đáp.)
@@ -126,7 +126,7 @@ Một thiện gia nam tử (<span class="han">族姓子</span> <span class="hanv
 <p class="han">「云何欲患？族姓子者，隨其伎術以自存活，或作田業、或行治生、或以學書、或明算術、或知工數、或巧刻印、或作文章、或造手筆、或曉經書、或作勇將、或奉事王。彼寒時則寒，熱時則熱，飢渴、疲勞、蚊虻所蜇，作如是業，求圖錢財。彼族姓子如是方便，作如是行，作如是求，若不得錢財者，便生憂苦、愁慼、懊惱，心則生癡，作如是說：『唐作唐苦，所求無果。』彼族姓子如是方便作如是行，作如是求，若得錢財者，彼便愛惜，守護密藏。所以者何？『我此財物，莫令王奪、賊劫、火燒、腐壞、亡失，出財無利，或作諸業，而不成就。』彼作如是守護密藏，若有王奪、賊劫、火燒、腐壞、亡失，便生憂苦、愁慼、懊惱，心則生癡，作如是說：『若有長夜所可愛念者，彼則亡失。』是謂現法苦陰，因欲緣欲，以欲為本。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà dục hoạn? Tộc tính tử giả, tùy kỳ kỹ thuật dĩ tự tồn hoạt, hoặc tác điền nghiệp, hoặc hành trị sinh, hoặc dĩ học thư, hoặc minh toán thuật, hoặc tri công số, hoặc xảo khắc ấn, hoặc tác văn chương, hoặc tạo thủ bút, hoặc hiểu kinh thư, hoặc tác dũng tương, hoặc phụng sự vương. Bỉ hàn thời tắc hàn, nhiệt thời tắc nhiệt, cơ khát, bì lao, văn manh sở triết, tác như thị nghiệp, cầu đồ tiền tài. Bỉ tộc tính tử như thị phương tiện, tác như thị hành, tác như thị cầu, nhược bất đắc tiền tài giả, tiện sinh ưu khổ, sầu thích, áo não, tâm tắc sinh si, tác như thị thuyết: ‘Đường tác đường khổ, sở cầu vô quả.’ Bỉ tộc tính tử như thị phương tiện tác như thị hành, tác như thị cầu, nhược đắc tiền tài giả, bỉ tiện ái tích, thủ hộ mật tàng. Sở dĩ giả hà? ‘Ngã thử tài vật, mạc lệnh vương đoạt, tặc kiếp, hỏa thiêu, hủ hoại, vong thất, xuất tài vô lợi, hoặc tác chư nghiệp, nhi bất thành tựu.’ Bỉ tác như thị thủ hộ mật tàng, nhược hữu vương đoạt, tặc kiếp, hỏa thiêu, hủ hoại, vong thất, tiện sinh ưu khổ, sầu thích, áo não, tâm tắc sinh si, tác như thị thuyết: ‘Nhược hữu trường dạ sở khả ái niệm giả, bỉ tắc vong thất.’ Thị vị hiện pháp khổ ấm, nhân dục duyên dục, dĩ dục vi bản.</p>
 <p class="viet">“Thế nào là tai họa của dục? Một thiện gia nam tử, tùy kỹ thuật riêng mà tự mưu sinh; hoặc làm ruộng, hoặc buôn bán, hoặc học sách, hoặc giỏi toán thuật, biết công số, khéo in khắc, làm văn chương, tạo thủ bút, hoặc hiểu kinh thơ, hoặc làm võ tướng, hoặc phụng sự vua. Người ấy khi gặp lạnh phải chịu lạnh, gặp nóng phải chịu nóng, bị đói khát nhọc mệt, bị muỗi mòng châm chích; nó phải làm nghề nghiệp như thế để mong kiếm được tiền của. Thiện nam tử bằng những phương tiện như thế, làm các công việc như vậy để mong cầu như vậy, nếu không kiếm được tiền của thì sinh khổ sở, lo buồn rầu rĩ, tâm thành si dại, nói rằng ‘Luống công làm lụng khổ nhọc vô ích mà những điều mong cầu không có kết quả’. Trái lại, thiện nam tử ấy bằng những phương tiện như vậy để mong cầu như vậy, nếu kiếm được tiền của nó sanh yêu quý, giữ gìn, chôn giấu. Vì sao vậy? Nó nghĩ: ‘Tài vật này của ta, đừng để cho vua đoạt, giặc cướp, lửa thiêu, hư hại, mất mát, hoặc xuất tài mà vô lợi, hoặc làm việc mà không thành tựu’. Kẻ đó giữ gìn, chôn giấu như vậy nhưng nếu rủi bị vua đoạt, hoặc giặc cướp, lửa thiêu hư hại mất thì sinh khổ sở, lo buồn rầu rĩ, tâm thành si ám, nói rằng: ‘Vật ta yêu quý, nhớ nghĩ suốt đêm ngày, nay đã không còn’. Đó là khối khổ uẩn trong hiện tại này, nhân nơi dục, duyên nơi dục, lấy dục làm gốc.</p>
-<span class="kinh-cite">MA 99 - T26 0585a02–a18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0585a02–a18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý bản Việt: "nhớ nghĩ suốt đêm ngày" dịch <span class="han">長夜所可愛念</span> <span class="hanviet-inline">(trường dạ sở khả ái niệm)</span>; <span class="han">長夜</span> <span class="hanviet-inline">(trường dạ)</span> — "đêm dài" — là cách nói "đã lâu, bấy lâu nay", tức "vật ta yêu mến bấy lâu".)
@@ -139,7 +139,7 @@ Vì dục, mẹ tranh cãi với con, con với mẹ, cha con, anh em, chị em,
 <p class="han">「復次，眾生因欲緣欲，以欲為本故，母共子諍，子共母諍，父子、兄弟、姉妹、親族展轉共諍。彼既如是共鬪諍已，母說子惡，子說母惡，父子、兄弟、姉妹、親族更相說惡，況復他人？是謂現法苦陰，因欲緣欲，以欲為本。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, chúng sinh nhân dục duyên dục, dĩ dục vi bản cố, mẫu cộng tử tránh, tử cộng mẫu tránh, phụ tử, huynh đệ, chị muội, thân tộc triển chuyển cộng tránh. Bỉ ký như thị cộng đấu tránh dĩ, mẫu thuyết tử ác, tử thuyết mẫu ác, phụ tử, huynh đệ, chị muội, thân tộc cánh tương thuyết ác, huống phục tha nhân? Thị vị hiện pháp khổ ấm, nhân dục duyên dục, dĩ dục vi bản.</p>
 <p class="viet">“Lại nữa, vì chúng sanh nhân nơi dục, duyên nơi dục, lấy dục làm gốc nên mẹ tranh cãi với con, con tranh cãi với mẹ, cha con, anh em, chị em, bà con dòng họ tranh cãi lẫn nhau. Vì tranh cãi lẫn nhau như vậy nên mẹ nói xấu con, con nói xấu mẹ. Cha con, anh em, chị em, bà con dòng họ nói xấu lẫn nhau. Thân thích còn vậy, huống nữa là người dưng. Đó là khối khổ uẩn trong hiện tại này nhân nơi dục, duyên nơi dục, lấy dục làm gốc.</p>
-<span class="kinh-cite">MA 99 - T26 0585a18–a23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0585a18–a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Ngoài xã hội: vua, Bà-la-môn, cư sĩ, dân, nước đánh nhau
@@ -150,7 +150,7 @@ Sang tầng lớn hơn: vua tranh giành với vua, Bà-la-môn với Bà-la-mô
 <p class="han">「復次，眾生因欲緣欲，以欲為本故，王王共諍，梵志梵志共諍，居士居士共諍，民民共諍，國國共諍，彼因鬪諍共相憎故，以種種器仗，轉相加害，或以拳扠石擲，或以杖打刀斫，彼當鬪時，或死、或怖，受極重苦，是謂現法苦陰，因欲緣欲，以欲為本。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, chúng sinh nhân dục duyên dục, dĩ dục vi bản cố, vương vương cộng tránh, Phạm chí Phạm chí cộng tránh, cư sĩ cư sĩ cộng tránh, dân dân cộng tránh, quốc quốc cộng tránh, bỉ nhân đấu tránh cộng tương tăng cố, dĩ chủng chủng khí trượng, chuyển tương gia hại, hoặc dĩ quyền xoa thạch trịch, hoặc dĩ trượng đả đao chước, bỉ đương đấu thời, hoặc tử, hoặc bố, thọ cực trọng khổ, thị vị hiện pháp khổ ấm, nhân dục duyên dục, dĩ dục vi bản.</p>
 <p class="viet">“Lại nữa, vì chúng sanh nhân nơi dục, duyên nơi dục, lấy dục làm gốc nên vua tranh giành với vua, Bà-la-môn tranh giành với Bà-la-môn, Cư sĩ tranh giành với Cư sĩ, dân tranh giành với dân, nước này tranh giành với nước nọ. Bởi tranh giành nên thù nghịch nhau, rồi dùng đủ loại binh khí để giết hại lẫn nhau, hoặc nắm tay thoi, ném đá, hoặc dùng gậy đánh, dao chặt. Trong khi giao đấu, hoặc chết, hoặc sợ hãi, thọ cực trọng khổ. Đó là n khối khổ uẩn trong hiện tại này nhân nơi dục, duyên nơi dục, lấy dục làm gốc.</p>
-<span class="kinh-cite">MA 99 - T26 0585a23–a28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0585a23–a28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 (Bản Việt ghi "Đó là n khối khổ uẩn" — chữ "n" là lỗi in thừa.)
@@ -163,7 +163,7 @@ Mặc khôi giáp, khoác trường bào, cầm giáo mác, cung tên, dao thu�
 <p class="han">「復次，眾生因欲緣欲，以欲為本故，著鎧被袍，持矟弓箭，或執刀楯入在軍陣，或以象鬪，或馬、或車，或以步軍，或以男女鬪。彼當鬪時，或死、或怖，受極重苦，是謂現法苦陰，因欲緣欲，以欲為本。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, chúng sinh nhân dục duyên dục, dĩ dục vi bản cố, trước khải bị bào, trì sáo cung tiễn, hoặc chấp đao thuẫn nhập tại quân trận, hoặc dĩ tượng đấu, hoặc mã, hoặc xa, hoặc dĩ bộ quân, hoặc dĩ nam nữ đấu. Bỉ đương đấu thời, hoặc tử, hoặc bố, thọ cực trọng khổ, thị vị hiện pháp khổ ấm, nhân dục duyên dục, dĩ dục vi bản.</p>
 <p class="viet">“Lại nữa, vì chúng sanh nhân nơi dục, duyên nơi dục, lấy dục làm gốc nên mang khôi giáp, khoác trường bào, cầm giáo mác, cung tên, hoặc cầm dao thuẫn, đi vào quân trận. Hoặc đánh nhau bằng voi, hoặc ngựa, hoặc xe, hoặc dùng bộ binh đánh nhau, hoặc cho trai gái đánh nhau. Trong khi giao đấu, hoặc chết, hoặc sợ hãi, thọ cực trong khổ. Đó là khối khổ uẩn trong hiện tại này nhân nơi dục, duyên nơi dục, lấy dục làm gốc.</p>
-<span class="kinh-cite">MA 99 - T26 0585a28–0585b04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0585a28–0585b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 (Bản Việt "thọ cực trong khổ" là lỗi in của "thọ cực trọng khổ", <span class="han">受極重苦</span>.)
@@ -176,7 +176,7 @@ Cũng giáp trụ, vũ khí ấy, nhưng đi **cướp nước người**: công
 <p class="han">「復次，眾生因欲緣欲，以欲為本故，著鎧被袍，持矟弓箭，或執刀楯往奪他國，攻城破塢，共相格戰，打鼓吹角，高聲喚呼，或以槌打，或以鉾戟，或以利輪，或以箭射，或亂下石，或以大弩，或以融銅珠子灑之。彼當鬪時，或死、或怖，受極重苦，是謂現法苦陰，因欲緣欲，以欲為本。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, chúng sinh nhân dục duyên dục, dĩ dục vi bản cố, trước khải bị bào, trì sáo cung tiễn, hoặc chấp đao thuẫn vãng đoạt tha quốc, công thành phá ổ, cộng tương cách chiến, đả cổ xuy giác, cao thanh hoán hô, hoặc dĩ chùy đả, hoặc dĩ □ kích, hoặc dĩ lợi luân, hoặc dĩ tiễn xạ, hoặc loạn hạ thạch, hoặc dĩ đại nỗ, hoặc dĩ dung đồng châu tử sái chi. Bỉ đương đấu thời, hoặc tử, hoặc bố, thọ cực trọng khổ, thị vị hiện pháp khổ ấm, nhân dục duyên dục, dĩ dục vi bản.</p>
 <p class="viet">“Lại nữa, vì chúng sanh nhân nơi dục, duyên nơi dục, lấy dục làm gốc nên mang áo giáp, mặc trường bào, cầm giáo mác, cung tên, hoặc cầm dao thuẫn, đi tranh đoạt nước người, công thành phá lũy, chống cự lẫn nhau, thúc trống thổi kèn, lớn tiếng reo hò, hoặc dùng chày đập, hoặc dùng mâu kích, hoặc dùng bánh xe bén, hoặc dùng tên bắn, hoặc lăn đá kè, hoặc dùng nỏ lớn, hoặc rót nước đồng sôi vào mắt. Trong khi giao đấu, hoặc chết, hoặc sợ hãi, thọ cực trọng khổ. Đó là khối khổ uẩn trong hiện tại này nhân nơi dục, duyên nơi dục, lấy dục làm gốc.</p>
-<span class="kinh-cite">MA 99 - T26 0585b04–b11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0585b04–b11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý bản Việt: "rót nước đồng sôi vào mắt" — chữ Hán là <span class="han">以融銅珠子灑之</span> <span class="hanviet-inline">(dĩ dung đồng châu tử sái chi)</span>, "lấy những giọt đồng nấu chảy rưới vào họ", không có chữ "mắt". Bản Pāḷi MN13 ở chỗ này nói đổ nước phân sôi.)
@@ -197,7 +197,7 @@ Cũng giáp trụ, vũ khí, nhưng vào **xóm, ấp, nước, thành** mà đ�
 <p class="han">「復次，眾生因欲緣欲，以欲為本故，著鎧被袍，持矟弓箭，或執刀楯入村、入邑、入國、入城，穿牆發藏，劫奪財物，斷截王路，或至他巷，壞村、害邑、滅國、破城。於中或為王人所捉，種種考治，截手、截足或截手足，截耳、截鼻或截耳鼻，或臠臠割，拔鬚、拔髮或拔鬚髮，或著檻中衣裹火燒，或以沙壅草纏火爇，或內鐵驢腹中，或著鐵猪口中，或置鐵虎口中燒，或安銅釜中，或著鐵釜中煮，或段段截，或利叉刺，或鐵鉤鉤，或臥鐵床以沸油澆，或坐鐵臼以鐵杵擣，或龍蛇蜇，或以鞭鞭，或以杖撾，或以棒打，或生貫高標上，或梟其首。彼在其中，或死或怖，受極重苦，是謂現法苦陰，因欲緣欲，以欲為本。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, chúng sinh nhân dục duyên dục, dĩ dục vi bản cố, trước khải bị bào, trì sáo cung tiễn, hoặc chấp đao thuẫn nhập thôn, nhập ấp, nhập quốc, nhập thành, xuyên tường phát tàng, kiếp đoạt tài vật, đoạn tiệt vương lộ, hoặc chí tha hạng, hoại thôn, hại ấp, diệt quốc, phá thành. Ư trung hoặc vi vương nhân sở tróc, chủng chủng khảo trị, tiệt thủ, tiệt túc hoặc tiệt thủ túc, tiệt nhĩ, tiệt tỵ hoặc tiệt nhĩ tỵ, hoặc luyến luyến cát, bạt tu, bạt phát hoặc bạt tu phát, hoặc trước hạm trung y khỏa hỏa thiêu, hoặc dĩ sa ủng thảo triền hỏa nhiệt, hoặc nội thiết lư phúc trung, hoặc trước thiết trư khẩu trung, hoặc trí thiết hổ khẩu trung thiêu, hoặc an đồng phủ trung, hoặc trước thiết phủ trung chử, hoặc đoạn đoạn tiệt, hoặc lợi xoa thích, hoặc thiết câu câu, hoặc ngọa thiết sàng dĩ phí du kiêu, hoặc tọa thiết cữu dĩ thiết xử đảo, hoặc long xà triết, hoặc dĩ tiên tiên, hoặc dĩ trượng qua, hoặc dĩ bổng đả, hoặc sinh quán cao tiêu thượng, hoặc kiêu kỳ thủ. Bỉ tại kỳ trung, hoặc tử hoặc bố, thọ cực trọng khổ, thị vị hiện pháp khổ ấm, nhân dục duyên dục, dĩ dục vi bản.</p>
 <p class="viet">“Lại nữa, vì chúng sanh nhân nơi dục, duyên nơi dục, lấy dục làm gốc nên mang áo giáp, mặc trường bào, cầm giáo mác, cung tên, hoặc cầm dao thuẫn vào xóm, vào ấp, vào quốc gia, vào thành thị, đục vách phá kho, cướp đoạt tài vật, chận đường giao thông, hoặc đến ngõ khác phá xóm phá làng, phá thành diệt nước. Trong đó, hoặc người của vua bắt được, đem khảo đủ cách; chặt tay, chặt chân, hoặc chặt hết cả tay chân; cắt tai, cắt mũi, hoặc cắt cả tai mũi; hoặc lóc từng miếng thịt; bứt râu bứt tóc, hoặc bứt cả râu tóc; hoặc nhốt vào trong cũi, quấn vải hỏa thiêu, hoặc lấp trong cát, lấy cỏ quấn lại rồi đốt; hoặc bỏ vô bụng lừa sắt, hoặc bỏ vô miệng heo sắt, hoặc đặt vào miệng cọp sắt rồi đốt, hoặc bỏ vô vạc đồng, hoặc bỏ vô vạc sắt rồi nấu; hoặc chặt ra từng khúc, hoặc dùng xoa bén đâm, hoặc lấy móc sắt móc, hoặc bắt nằm trên giường sắt rồi lấy dầu sôi rót, hoặc bắt ngồi trong cối sắt rồi lấy chày sắt giã, hoặc cho rắn rít mổ cắn, hoặc dùng roi quất, hoặc dùng gậy thọt, hoặc dùng dùi đánh, hoặc buộc sống treo trên nêu cao, hoặc chém đầu rồi bêu. Trong các trường hợp đó, kẻ ấy hoặc chết, hoặc sợ hãi, thọ cực trọng khổ. Đó là khối khổ uẩn trong hiện tại này nhân nơi dục, duyên nơi dục, lấy dục làm gốc.</p>
-<span class="kinh-cite">MA 99 - T26 0585b11–b25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0585b11–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 7. Lâm chung hối hận — ảnh dụ bóng núi
@@ -208,10 +208,10 @@ Khối này không do người khác gây ra mà do chính việc mình làm. V�
 <p class="han">「復次，眾生因欲緣欲，以欲為本故，行身惡行，行口、意惡行，彼於後時，疾病著床，或坐、臥地，以苦逼身，受極重，苦不可愛樂。彼若有身惡行，口、意惡行，彼臨終時在前覆障，猶日將沒大山崗側，影障覆地。如是，彼若有身惡行，口、意惡行，在前覆障，彼作是念：『我本惡行，在前覆我，我本不作福業，多作惡業。若使有人作惡凶暴唯為罪，不作福、不行善，無所畏、無所依、無所歸，隨生處者，我必生彼。』從是有悔，悔者不善死，無福命終，是謂現法苦陰，因欲緣欲，以欲為本。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, chúng sinh nhân dục duyên dục, dĩ dục vi bản cố, hành thân ác hành, hành khẩu, ý ác hành, bỉ ư hậu thời, tật bệnh trước sàng, hoặc tọa, ngọa địa, dĩ khổ bức thân, thọ cực trọng, khổ bất khả ái lạc. Bỉ nhược hữu thân ác hành, khẩu, ý ác hành, bỉ lâm chung thời tại tiền phú chướng, do nhật tương một đại sơn cương trắc, ảnh chướng phú địa. Như thị, bỉ nhược hữu thân ác hành, khẩu, ý ác hành, tại tiền phú chướng, bỉ tác thị niệm: ‘Ngã bản ác hành, tại tiền phú ngã, ngã bản bất tác phúc nghiệp, đa tác ác nghiệp. Nhược sử hữu nhân tác ác hung bạo duy vi tội, bất tác phúc, bất hành thiện, vô sở úy, vô sở y, vô sở quy, tùy sinh xứ giả, ngã tất sinh bỉ.’ Tùng thị hữu hối, hối giả bất thiện tử, vô phúc mạng chung, thị vị hiện pháp khổ ấm, nhân dục duyên dục, dĩ dục vi bản.</p>
 <p class="viet">“Lại nữa, vì chúng sanh nhân nơi dục, duyên nơi dục, lấy dục làm gốc nên thân làm ác, khẩu làm ác, ý làm ác. Kẻ đó về sau bệnh tật liệt giường, hoặc ngồi hoặc nằm trên đất, vì khổ bức thân, toàn thân cảm giác khổ sở vô cùng, không còn đáng yêu thích. Kẻ đó vì lúc trước thân làm ác, khẩu làm ác, ý làm ác nên khi sắp chết chúng che ngay trước mắt giống như mặt trời lặn bóng sườn núi lớn, che lấp mặt đất. Cũng vậy, kẻ ấy bị những ác hành của thân, ác hành của khẩu và của ý che lấp trước mắt, kẻ đó nghĩ rằng: ‘Ác hành ta làm trước kia, bây giờ chúng che trước mắt ta. Trước ta không tạo phước nghiệp mà tạo nhiều ác nghiệp. Giả tỷ có ai chỉ làm ác, hung bạo, chỉ làm tội chứ không làm phước, không hành thiện, khi sống không biết lo sợ, gần chết không chỗ nương cậy, không chỗ quay về. Người ấy thân sanh về cõi nào, ta cũng thác sinh về chỗ đó’. Do đó, sanh hối hận, rồi do hối hận mà chết không an, chết không được phước. Đó là khối khổ uẩn trong hiện tại này nhân nơi dục, duyên nơi dục, lấy dục làm gốc.</p>
-<span class="kinh-cite">MA 99 - T26 0585b25–0585c07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0585b25–0585c07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
-Tuệ Sỹ (chú 10, tr. 796) dẫn bản dịch riêng No.53 tả cùng hình ảnh: "Lúc mặt trời sắp lặn, bóng mát đổ ngược xuống giữa hai ngọn núi lớn".
+HT. Thích Tuệ Sỹ (chú 10, tr. 796) dẫn bản dịch riêng No.53 tả cùng hình ảnh: "Lúc mặt trời sắp lặn, bóng mát đổ ngược xuống giữa hai ngọn núi lớn".
 
 <img src="/images/posts/ma99-bong-nui-v1.webp" alt="Minh hoạ: mặt trời lặn sau dãy núi lớn, bóng núi trải dài phủ đồng bằng; dưới chân núi, một ông lão nằm trên giường bệnh dưới mái lều tranh, nhìn bóng tối tiến đến với vẻ lo âu, hối hận" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
@@ -223,7 +223,7 @@ Vì dục mà thân, khẩu, ý làm ác; nhân đó, duyên đó, khi thân ho�
 <p class="han">「復次，眾生因欲緣欲，以欲為本故，行身惡行，行口、意惡行，彼因身、口、意惡行故，因此、緣此，身壞命終，必至惡處，生地獄中，是謂後世苦陰，因欲緣欲，以欲為本，是謂欲患。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, chúng sinh nhân dục duyên dục, dĩ dục vi bản cố, hành thân ác hành, hành khẩu, ý ác hành, bỉ nhân thân, khẩu, ý ác hành cố, nhân thử, duyên thử, thân hoại mạng chung, tất chí ác xứ, sinh địa ngục trung, thị vị hậu thế khổ ấm, nhân dục duyên dục, dĩ dục vi bản, thị vị dục hoạn.</p>
 <p class="viet">“Lại nữa, vì chúng sanh nhân nơi dục, duyên nơi dục, lấy dục làm gốc nên thân làm ác, khẩu và ý làm ác. Kẻ đó vì thân làm ác, khẩu và ý làm ác nên nhân nơi đó, duyên nơi đó mà khi thân hoại mạng chung phải đến chỗ ác, sanh vào địa ngục. Đó là khối khổ uẩn trong đời sau nhân nơi dục, duyên nơi dục, lấy dục làm gốc. Như vậy là tai họa của dục.</p>
-<span class="kinh-cite">MA 99 - T26 0585c07–c11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0585c07–c11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp tám khối khổ
@@ -249,7 +249,7 @@ Lối thoát khỏi dục được nói bằng bốn động từ nối nhau: **
 <p class="viet">“Thế nào là sự xuất yếu của dục? Nếu đoạn trừ dục, xả ly dục, diệt tận dục, vượt qua khỏi dục mà thoát ly. Như vậy gọi là sự xuất yếu của dục.</p>
 <p class="viet">“Nếu Sa-môn, Bà-la-môn nào mà không biết đúng như thật vị ngọt của dục, tai họa của dục, sự xuất yếu của dục, thì không bao giờ có thể tự mình đoạn dục, huống nữa là đoạn dục cho kẻ khác.</p>
 <p class="viet">“Nếu Sa-môn, Bà-la-môn nào biết đúng như thật vị ngọt của dục, tai họa của dục, sự xuất yếu của dục, thì không những có thể tự mình đoạn dục mà có thể đoạn dục cho kẻ khác.</p>
-<span class="kinh-cite">MA 99 - T26 0585c11–c17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0585c11–c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Phần hai — vị ngọt của sắc
@@ -260,7 +260,7 @@ Ví dụ về sắc là **thiếu nữ** của bốn giới: Sát-lị, Bà-la-m
 <p class="han">「云何色味？若剎利女、梵志、居士、工師女，年十四五，彼於爾時，美色最妙。若因彼美色、緣彼美色故，生樂生喜，極是色味無復過是，所患甚多。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà sắc vị? Nhược Sát-lợi nữ, Phạm chí, cư sĩ, công sư nữ, niên thập tứ ngũ, bỉ ư nhĩ thời, mỹ sắc tối diệu. Nhược nhân bỉ mỹ sắc, duyên bỉ mỹ sắc cố, sinh lạc sinh hỷ, cực thị sắc vị vô phục quá thị, sở hoạn thậm đa.</p>
 <p class="viet">“Thế nào là vị ngọt của sắc? Giả sử có các thiếu nữ Sát-lị, Bà-la-môn, Cư sĩ hay Công sư đến tuổi mười bốn, mười lăm, là lúc có sắc đẹp mỹ miều. Nhân nơi sắc đẹp đó, duyên nơi sắc đẹp đó mà sanh lạc, sanh hỷ; vị ngọt của sắc chỉ tột cùng đến đó chứ không hơn nữa. Nhưng tai hại của sắc thì rất nhiều.</p>
-<span class="kinh-cite">MA 99 - T26 0585c17–c20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0585c17–c20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Bảy cảnh tai họa của sắc
@@ -276,7 +276,7 @@ Thấy nàng về sau hết sức già yếu: đầu bạc, răng rụng, lưng 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà sắc hoạn? Nhược kiến bỉ xu nhi ư hậu thời cực đại suy lão, đầu bạch xỉ lạc, bối lũ cước lệ, trụ trượng nhi hành, thịnh tráng nhật suy, thọ mạng thùy tận, thân thể chấn động, chư căn hủy thục, ư nhữ đẳng ý vân hà? Nhược bản hữu mỹ sắc, bỉ diệt sinh hoạn da?” Đáp viết: “Như thị.”</p>
 <p class="viet">“Thế nào là tai hại của sắc? Nếu thấy nàng ấy về sau trở nên hết sức già yếu, đầu bạc, răng rụng, lưng còng, gối rũ, chống gậy mà đi, tuổi trẻ đã tàn, mạng sống sắp hết, thân thể run rẩy, các căn hư mòn. Ý các ngươi nghĩ sao? Có phải sắc đẹp trước kia đã biến mất và sanh ra tai họa chăng?</p>
 <p class="viet">“Bạch Thế Tôn, đúng vậy”.</p>
-<span class="kinh-cite">MA 99 - T26 0585c20–c24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0585c20–c24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý bản Việt: câu đáp "Bạch Thế Tôn, đúng vậy" dịch <span class="han">答曰：「如是。」</span> <span class="hanviet-inline">(đáp viết: “Như thị.”)</span> — Hán chỉ ghi "đáp: Như vậy", không có chữ "Bạch Thế Tôn". Các câu đáp ở những cảnh sau cũng vậy.)
@@ -290,7 +290,7 @@ Thấy nàng bệnh tật liệt giường, ngồi nằm trên đất, khổ b�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, nhược kiến bỉ xu tật bệnh trước sàng, hoặc tọa, ngọa địa, dĩ khổ bức thân, thọ cực trọng khổ, ư nhữ đẳng ý vân hà? Nhược bản hữu mỹ sắc, bỉ diệt sinh hoạn da?” Đáp viết: “Như thị.”</p>
 <p class="viet">“Lại nữa, nếu thấy nàng ấy bệnh tật liệt giường, ngồi nằm trên đất, vì khổ bức thân, chịu khổ cùng cực, ý các ngươi nghĩ sao, có phải sắc đẹp trước kia biến mất, sanh ra tai họa chăng?”</p>
 <p class="viet">“Bạch Thế Tôn, đúng vậy”.</p>
-<span class="kinh-cite">MA 99 - T26 0585c24–c27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0585c24–c27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Chết, bị mổ xé, thiêu hay chôn
@@ -302,7 +302,7 @@ Thấy xác nàng đã chết từ **một, hai ngày đến sáu, bảy ngày**
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, nhược kiến bỉ xu tử, hoặc nhất nhị nhật chí lục thất nhật, ô si sở trác, sài lang sở thực, hỏa thiêu mai địa, tất lạn hủ hoại, ư nhữ đẳng ý vân hà? Nhược bản hữu mỹ sắc, bỉ diệt sinh hoạn da?” Đáp viết: “Như thị.”</p>
 <p class="viet">“Lại nữa, nếu thấy xác nàng ấy đã chết từ một, hai ngày đến sáu bảy ngày, đang bị quạ diều bươi mổ, sài lang cấu xé, hoặc đã được hỏa thiêu hay chôn lấp, đang bị mục nát hư hoại. Ý các ngươi nghĩ sao? Có phải sắc đẹp trước đã biến mất và tai họa sanh ra chăng?”</p>
 <p class="viet">“Bạch Thế Tôn, đúng vậy?”</p>
-<span class="kinh-cite">MA 99 - T26 0585c27–0586a01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0585c27–0586a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 4–5. Hài cốt xám xanh bị ăn nửa · Chỉ còn gân nối
@@ -314,7 +314,7 @@ Cảnh 4: xác nàng nằm ở nghĩa địa (<span class="han">息道</span> <s
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, nhược kiến bỉ xu tức đạo, hài cốt thanh sắc lạn hủ, thực bán cốt tỏa tại địa, ư nhữ đẳng ý vân hà? Nhược bản hữu mỹ sắc, bỉ diệt sinh hoạn da?” Đáp viết: “Như thị.” “Phục thứ, nhược kiến bỉ xu tức đạo, ly bì nhục huyết, duy cân tương liên, ư nhữ đẳng ý vân hà? Nhược bản hữu mỹ sắc, bỉ diệt sinh hoạn da?” Đáp viết: “Như thị.”</p>
 <p class="viet">“Lại nữa, nếu thấy xác nàng ấy ở trong nghĩa địa, hài cốt xám xanh, mục nát quá nữa, xương vải trên đất. Ý các ngươi nghĩ sao? Có phải sắc đẹp trước kia đã biến mất và tai họa sanh ra chăng?”</p>
 <p class="viet">“Bạch Thế Tôn, đúng vậy”.</p>
-<span class="kinh-cite">MA 99 - T26 0586a01–a06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0586a01–a06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý bản Việt cảnh 4: "mục nát quá nữa, xương vải trên đất" là lỗi in của "quá nửa", "vãi"; còn chữ Hán <span class="han">食半</span> <span class="hanviet-inline">(thực bán)</span> nghĩa là "bị ăn mất một nửa".)
@@ -328,7 +328,7 @@ Thấy xác nàng ở nghĩa địa, xương rời từng đốt, tản mác kh�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, nhược kiến bỉ xu tức đạo, cốt tiết giải tán, tán tại chư phương, túc cốt, □ cốt, bễ cốt, □ cốt, tích cốt, kiên cốt, cảnh cốt, độc lâu cốt các tại dị xứ, ư nhữ đẳng ý vân hà? Nhược bản hữu mỹ sắc, bỉ diệt sinh hoạn da?” Đáp viết: “Như thị.”</p>
 <p class="viet">“Lại nữa, nếu thấy xác nàng ấy ở trong nghĩa địa, xương rời từng đốt, tản mác khắp nơi, xương chân, xương đùi, xương đầu gối, xương bắp vế, xương sống, xương vai, xương cổ, xương sọ, mỗi thứ một nơi, ý các thầy nghĩ sao? Có phải sắc đẹp trước kia đã biến mất và tai họa sanh ra chăng?”</p>
 <p class="viet">“Bạch Thế Tôn, đúng vậy”.</p>
-<span class="kinh-cite">MA 99 - T26 0586a06–a09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0586a06–a09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 7. Xương trắng như ốc, xanh như bồ câu, đỏ như máu
@@ -340,7 +340,7 @@ Cảnh cuối: xương **trắng như vỏ ốc, xanh như lông chim bồ câu,
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, nhược kiến bỉ xu tức đạo, cốt bạch như loa, thanh do cáp sắc, xích nhược huyết đồ, hủ hoại toái mạt, ư nhữ đẳng ý vân hà? Nhược bản hữu mỹ sắc, bỉ diệt sinh hoạn da?” Đáp viết: “Như thị.” “Thị vị sắc hoạn.”</p>
 <p class="viet">“Lại nữa, nếu thấy xác nàng ấy ở trong nghĩa địa, xương trắng như vỏ ốc, xanh như lông chim câu, đỏ như màu máu, hư hoại, mục nát. Ý các ngươi nghĩ sao? Có phải sắc đẹp trước kia đã biến mất và tai họa sanh ra chăng?”</p>
 <p class="viet">“Bạch Thế Tôn, đúng vậy. Như vậy gọi là tai họa của sắc”.</p>
-<span class="kinh-cite">MA 99 - T26 0586a09–a12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0586a09–a12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý bản Việt: câu "Như vậy gọi là tai họa của sắc" bị đặt chung vào lời đáp của các Tỳ-kheo; trong Hán, các Tỳ-kheo chỉ đáp <span class="han">如是</span> <span class="hanviet-inline">(như thị)</span>, còn <span class="han">是謂色患</span> <span class="hanviet-inline">(thị vị sắc hoạn)</span> là một câu riêng, lời Thế Tôn kết phần này — giống cách Ngài kết phần dục bằng <span class="han">是謂欲患</span> <span class="hanviet-inline">(thị vị dục hoạn)</span>.)
@@ -365,7 +365,7 @@ Lối thoát khỏi sắc cũng là đoạn trừ, xả ly, diệt tận, vượ
 <p class="han">「云何色出要？若斷除色，捨離於色，滅色色盡，度色出要，是謂色出要。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà sắc xuất yếu? Nhược đoạn trừ sắc, xả ly ư sắc, diệt sắc sắc tận, độ sắc xuất yếu, thị vị sắc xuất yếu.</p>
 <p class="viet">“Thế nào là sự xuất yếu của sắc? Nếu đoạn trừ sắc, xả ly sắc, diệt tận sắc, vượt qua khỏi sắc mà thoát ly. Như vậy gọi là sự xuất yếu của sắc.</p>
-<span class="kinh-cite">MA 99 - T26 0586a13–a14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0586a13–a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Phần ba — vị ngọt của thọ
@@ -376,7 +376,7 @@ Lối thoát khỏi sắc cũng là đoạn trừ, xả ly, diệt tận, vượ
 <p class="han">「云何覺味？比丘者，離欲、離惡不善之法，至得第四禪成就遊，彼於爾時不念自害，亦不念害他，若不念害者，是謂覺樂味。所以者何？不念害者，成就是樂，是謂覺味。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà giác vị? Tỳ-kheo giả, ly dục, ly ác bất thiện chi pháp, chí đắc đệ tứ thiền thành tựu du, bỉ ư nhĩ thời bất niệm tự hại, diệc bất niệm hại tha, nhược bất niệm hại giả, thị vị giác lạc vị. Sở dĩ giả hà? Bất niệm hại giả, thành tựu thị lạc, thị vị giác vị.</p>
 <p class="viet">“Thế nào là vị ngọt của thọ? Tỳ-kheo ly dục, ly pháp ác bất thiện, cho đến, thành tựu và an trụ nơi Tứ thiền. Bấy giờ, vị đó không nghĩ đến việc tự hại, cũng không nghĩ đến sự hại người. Nếu không nghĩ đến hại, đó là vị ngọt của cảm giác lạc. Vì sao vậy? Vì không nghĩ đến sự làm hại thì thành tựu được cảm giác lạc ấy. Như vậy gọi là vị ngọt của thọ.</p>
-<span class="kinh-cite">MA 99 - T26 0586a18–a22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0586a18–a22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Tai họa và xuất yếu của thọ
@@ -388,7 +388,7 @@ Tai họa của thọ chỉ một câu: thọ là pháp vô thường, pháp kh�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà giác hoạn? Giác giả thị vô thường pháp, khổ pháp, diệt pháp, thị vị giác hoạn. “Vân hà giác xuất yếu? Nhược đoạn trừ giác, xả ly ư giác, diệt giác giác tận, độ giác xuất yếu, thị vị giác xuất yếu.</p>
 <p class="viet">“Thế nào là tai họa của thọ? Thọ là pháp vô thường, pháp diệt. Như vậy gọi là tai họa của thọ.</p>
 <p class="viet">“Thế nào là sự xuất yếu của thọ? Nếu đoạn trừ thọ, xả ly thọ, diệt tận thọ, vượt qua thọ mà thoát ly. Như vậy gọi là sự xuất ly của thọ.</p>
-<span class="kinh-cite">MA 99 - T26 0586a22–a25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0586a22–a25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý bản Việt: "Thọ là pháp vô thường, pháp diệt" — sót một vế; Hán là <span class="han">覺者是無常法、苦法、滅法</span> <span class="hanviet-inline">(giác giả thị vô thường pháp, khổ pháp, diệt pháp)</span>, "thọ là pháp vô thường, pháp **khổ**, pháp diệt". Câu cuối đoạn xuất yếu bản Việt ghi "sự xuất **ly** của thọ", Hán vẫn là <span class="han">覺出要</span> <span class="hanviet-inline">(giác xuất yếu)</span>, "xuất yếu".)
@@ -401,7 +401,7 @@ Phật nói như vậy; các Tỳ-kheo nghe xong hoan hỷ phụng hành.
 <p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết giảng như vậy. Các Tỳ-kheo ấy sau khi nghe thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 99 - T26 0586a28–a29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 99 - T26 0586a28–a29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma99/vi/tue_sy" target="_blank" rel="noopener">ma99/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -459,7 +459,7 @@ Hai bản khớp nhau ở khung: câu chất vấn của dị học, chín câu 
 
 - Hán — Trung A-hàm 99, <span class="han">苦陰經</span> <span class="hanviet-inline">(khổ ấm kinh)</span>, Taishō T26, tr. 584c–586a (CBETA): [ma99/lzh/taisho — SuttaCentral](https://suttacentral.net/ma99/lzh/taisho)
 - Việt — HT. Tuệ Sỹ dịch: [ma99/vi/tue_sy — SuttaCentral](https://suttacentral.net/ma99/vi/tue_sy)
-- Tuệ Sỹ (dịch, chú), *Kinh Trung A-hàm*, tập II, "99. Kinh Khổ uẩn (I)", cước chú 1–10 (chú 1–5 ở trang đầu kinh; chú 6–8 tr. 794, chú 9 tr. 795, chú 10 tr. 796).
+- HT. Thích Tuệ Sỹ (dịch, chú), *Kinh Trung A-hàm*, tập II, "99. Kinh Khổ uẩn (I)", cước chú 1–10 (chú 1–5 ở trang đầu kinh; chú 6–8 tr. 794, chú 9 tr. 795, chú 10 tr. 796).
 - Danh mục kinh tương đương: [MA 99 — SuttaCentral](https://suttacentral.net/ma99) (API parallels, tra ngày 21/10/2026).
 - Bản Pāḷi tương đương — MN 13 *Mahādukkhakkhandha Sutta*: [mn13 Pāḷi — SuttaCentral](https://suttacentral.net/mn13/pli/ms) · bản Việt HT. Thích Minh Châu: [mn13/vi/minh_chau — SuttaCentral](https://suttacentral.net/mn13/vi/minh_chau). Trên trang chưa có bài song tạng MN13.
 - Anālayo, *A Comparative Study of the Majjhima-nikāya*, vol. 1, tr. 117–121, chú 96–114 (Dharma Drum, 2011) — thứ cấp; các ý về EA 21.9, T53, T737 đều dẫn qua sách này, **chưa đối chiếu** bản gốc.

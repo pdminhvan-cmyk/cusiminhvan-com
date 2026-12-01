@@ -52,7 +52,7 @@ Mười vấn đề ấy — truyền thống về sau gọi là **mười đi�
 9. Như Lai **vừa có vừa không** tồn tại sau khi chết (*hoti ca na ca hoti…*).
 10. Như Lai **không tồn tại cũng không phải không tồn tại** sau khi chết (*neva hoti na na hoti…*).
 
-| Nhóm | # | Pāḷi | Bản Việt (Minh Châu) |
+| Nhóm | # | Pāḷi | Bản Việt (HT. Thích Minh Châu) |
 |---|---|---|---|
 | Thế giới | 1 | <span class="deva" lang="pi-Deva">सस्सतो लोको</span> *sassato loko* | thế giới là thường còn |
 | | 2 | <span class="deva" lang="pi-Deva">असस्सतो लोको</span> *asassato loko* | thế giới là vô thường |

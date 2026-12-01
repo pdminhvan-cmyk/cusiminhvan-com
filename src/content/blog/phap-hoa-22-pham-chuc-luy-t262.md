@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "pháp hoa", "t262", "chúc lụy", "phó chúc", "
 work: "Diệu Pháp Liên Hoa Kinh (妙法蓮華經) - phẩm 22"
 heroImage: "/images/posts/dai-thua-phap-hoa-22-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 22/28 - chữ Hán 囑累品, nhãn Đại Thừa"
-source: "CBETA, T09, no. 262 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
+source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 ---
 
@@ -17,7 +17,7 @@ draft: false
 
 ## Bối cảnh
 
-Trong bản Hán T262 (Cưu-ma-la-thập), Chúc Lụy là phẩm 22, đứng ngay sau [phẩm 21 Như Lai Thần Lực](/blog/phap-hoa-21-pham-nhu-lai-than-luc-t262/). Nhiều bản lưu hành, trong đó có bản Việt của HT. Thích Trí Tịnh, chuyển phẩm này xuống cuối kinh (phẩm 28). Bài này theo thứ tự T262.
+Trong bản Hán T262 (Ngài Cưu-ma-la-thập), Chúc Lụy là phẩm 22, đứng ngay sau [phẩm 21 Như Lai Thần Lực](/blog/phap-hoa-21-pham-nhu-lai-than-luc-t262/). Nhiều bản lưu hành, trong đó có bản Việt của HT. Thích Trí Tịnh, chuyển phẩm này xuống cuối kinh (phẩm 28). Bài này theo thứ tự T262.
 
 Bản Việt trích là của **HT. Thích Trí Tịnh**; mỗi khối trích ghi rõ xuất xứ.
 
@@ -43,7 +43,7 @@ Xoa đầu là cử chỉ của người thầy với người con, đầy thân
 <span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 52c12-c21 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_006" target="_blank" rel="noopener">CBETA T0262, quyển 6</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-28-chuc-luy/" target="_blank" rel="noopener">daithua.com</a>)</span>
 </div></div>
 
-Như Lai "không có tánh bỏn sẻn" - kinh Pali cũng ghi lời Phật nói với A-nan trước khi nhập diệt: Như Lai không có "nắm tay của thầy" (*ācariyamuṭṭhi*), không giấu điều gì (DN 16). Câu sau rất thực tế: ai chưa tin nhận kinh này thì dùng "pháp sâu khác" của Như Lai mà chỉ dạy. Không ép, không chê; tùy người mà trao đúng phần. Báo ân Phật không phải bằng lễ vật, mà bằng việc trao lại Pháp.
+Như Lai "không có tánh bỏn sẻn" - kinh Pali cũng ghi lời Phật nói với Tôn giả A-nan trước khi nhập diệt: Như Lai không có "nắm tay của thầy" (*ācariyamuṭṭhi*), không giấu điều gì (DN 16). Câu sau rất thực tế: ai chưa tin nhận kinh này thì dùng "pháp sâu khác" của Như Lai mà chỉ dạy. Không ép, không chê; tùy người mà trao đúng phần. Báo ân Phật không phải bằng lễ vật, mà bằng việc trao lại Pháp.
 
 ## Các Bồ-tát vâng lời
 

@@ -8,7 +8,7 @@ tags: ["tạp a-hàm", "sa1248", "người chăn bò", "bốn quả thánh", "ki
 work: "Tạp A-hàm (Saṃyukta Āgama)"
 heroImage: "/images/posts/sa1248-hero-v2.webp"
 heroAlt: "Người chăn bò có trí lùa đàn bò vượt sông Hằng theo thứ tự từ con đầu đàn đến con nghé mới sanh — Kinh Chăn Bò, SA1248"
-source: "SuttaCentral — SA 1248 (雜阿含經 1248 牧牛者), Hán dịch Cầu-na Bạt-đà-la, Taishō T99 tr. 0342a–c + bản Việt Tuệ Sỹ – Thích Đức Thắng"
+source: "SuttaCentral — SA 1248 (雜阿含經 1248 牧牛者), Hán dịch Cầu-na Bạt-đà-la, Taishō T99 tr. 0342a–c + bản Việt HT. Thích Tuệ Sỹ – HT. Thích Đức Thắng"
 draft: false
 ---
 
@@ -25,7 +25,7 @@ Khác với bản Pāḷi (thuyết ngay trên bờ sông Hằng ở xứ Vajjī
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo:</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời, Đức Phật ở trong vườn Trúc, khu Ca-lan-đà, thành Vương xá. Bấy giờ, Thế Tôn bảo các Tỳ-kheo:</p>
-<span class="kinh-cite">SA 1248 - T99 0342a23 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1248 - T99 0342a23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Người chăn bò vô trí — lùa qua chỗ không bến
@@ -36,7 +36,7 @@ Vế **đen** mở trước. Một người chăn bò xứ Ma-kiệt-đề **ngu
 <p class="han">過去世時，摩竭提國有牧牛者，愚癡無慧，夏末秋初，不善觀察恒水此岸，亦不善觀恒水彼岸，而駈群牛峻岸而下，峻岸而上，中間洄澓，多起患難。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Quá khứ thế thời, Ma-kiệt-đề quốc hữu mục ngưu giả, ngu si vô tuệ, hạ mạt thu sơ, bất thiện quán sát hằng thủy thử ngạn, diệc bất thiện quán hằng thủy bỉ ngạn, nhi khu quần ngưu tuấn ngạn nhi hạ, tuấn ngạn nhi thượng, trung gian hồi □, đa khởi hoạn nan.</p>
 <p class="viet">Vào thời quá khứ, tại nước Ma-kiệt-đề có người chăn bò ngu si không có trí tuệ. Cuối hạ đầu thu, không chịu xem xét kỹ bờ này sông Hằng, cũng không chịu xem xét kỹ bờ kia sông Hằng, mà lùa bầy bò xuống bờ dốc dựng đứng, lên bờ dốc dựng đứng, giữa dòng nước xoáy, phát sanh nhiều tai nạn.</p>
-<span class="kinh-cite">SA 1248 - T99 0342a23–a26 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1248 - T99 0342a23–a26 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Người chăn bò có trí — biết bến mà lùa qua
@@ -53,7 +53,7 @@ Tất cả đều "theo thứ lớp qua sông an ổn". Thậm chí những con 
 <p class="han">諸比丘！過去世時，摩竭提國有牧牛人，不愚不癡者，有方便慧，夏末秋初，能善觀察恒水此岸，亦善觀察恒水彼岸，善度其牛，至平博山谷好水草處。彼初度時，先度大牛能領群者，斷其急流。次駈第二多力少牛，隨後而度，然後第三駈羸小者，隨逐下流，悉皆次第安隱得度。新生犢子愛戀其母，亦隨其後，得度彼岸。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Tỳ-kheo! Quá khứ thế thời, Ma-kiệt-đề quốc hữu mục ngưu nhân, bất ngu bất si giả, hữu phương tiện tuệ, hạ mạt thu sơ, năng thiện quán sát hằng thủy thử ngạn, diệc thiện quán sát hằng thủy bỉ ngạn, thiện độ kỳ ngưu, chí bình bác sơn cốc hảo thủy thảo xứ. Bỉ sơ độ thời, tiên độ đại ngưu năng lĩnh quần giả, đoạn kỳ cấp lưu. Thứ khu đệ nhị đa lực thiểu ngưu, tùy hậu nhi độ, nhiên hậu đệ tam khu luy tiểu giả, tùy trục hạ lưu, tất giai thứ đệ an ổn đắc độ. Tân sinh độc tử ái luyến kỳ mẫu, diệc tùy kỳ hậu, đắc độ bỉ ngạn.</p>
 <p class="viet">Này các Tỳ-kheo, vào thời quá khứ, tại nước Ma-kiệt-đề có người chăn bò, không ngu, không si, có phương tiện trí tuệ. Cuối hạ đầu thu có thể xem xét kỹ bờ này sông Hằng, xem xét kỹ bờ kia sông Hằng, khéo lùa bò qua sông, đến hang núi rộng bằng, nơi cỏ tươi, nước sạch. Khi bắt đầu lùa bò qua sông, trước tiên lùa những con bò lớn có khả năng làm đầu đàn để chận bớt dòng nước đang chảy xiết kia; tiếp đến, lùa những con bò trẻ sung sức, theo sau qua sông; sau cùng, lùa những con bò nhỏ gầy yếu theo phía dưới dòng nước. Tất cả đều theo thứ lớp qua sông an ổn. Những con nghé mới sanh, quyến luyến mẹ chúng, cũng theo sau mẹ qua được bờ kia.</p>
-<span class="kinh-cite">SA 1248 - T99 0342a26–0342b05 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1248 - T99 0342a26–0342b05 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <img src="/images/posts/sa1248-qua-song-v1.webp" alt="Minh hoạ: người chăn bò có trí lùa đàn bò theo thứ tự — bò lớn đầu đàn chận dòng nước xiết đi trước, nghé mới sanh theo mẹ sau cùng — vượt sông Hằng sang bờ an ổn" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -66,7 +66,7 @@ Tất cả đều "theo thứ lớp qua sông an ổn". Thậm chí những con 
 <p class="han">如是，比丘！我說斯譬，當知其義。彼摩竭提牧牛者，愚癡無慧；彼諸六師富蘭那等亦復如是，習諸邪見，向於邪道。如彼牧牛人愚癡無慧，夏末秋初，不善觀察此岸彼岸，高峻山嶮，從峻岸下，峻岸而上，中間洄澓，多生患難。如是六師富蘭那等愚癡無慧，不觀此岸，謂於此世；不觀彼岸，謂於他世；中間洄澓，謂境諸魔，自遭苦難。彼諸見者，習其所學，亦遭患難。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị, Tỳ-kheo! Ngã thuyết tư thí, đương tri kỳ nghĩa. Bỉ Ma-kiệt-đề mục ngưu giả, ngu si vô tuệ; bỉ chư lục sư Phú-lan-na đẳng diệc phục như thị, tập chư tà kiến, hướng ư tà đạo. Như bỉ mục ngưu nhân ngu si vô tuệ, hạ mạt thu sơ, bất thiện quán sát thử ngạn bỉ ngạn, cao tuấn sơn □, tùng tuấn ngạn hạ, tuấn ngạn nhi thượng, trung gian hồi □, đa sinh hoạn nan. Như thị lục sư Phú-lan-na đẳng ngu si vô tuệ, bất quán thử ngạn, vị ư thử thế; bất quán bỉ ngạn, vị ư tha thế; trung gian hồi □, vị cảnh chư ma, tự tao khổ nạn. Bỉ chư kiến giả, tập kỳ sở học, diệc tao hoạn nan.</p>
 <p class="viet">Cũng vậy, Tỳ-kheo, nên hiểu nghĩa của thí dụ mà Ta đã nói này. Những người chăn bò ngu si vô trí ở nước Ma-kiệt-đề kia, là lục sư ngoại đạo, Phú-lan-na Ca-diếp và những người khác, cũng lại như vậy. Tập hành những tà kiến, hướng đến đường tà, như người chăn bò ngu si vô trí kia, cuối hạ đầu thu không xem xét kỹ bờ bên này bờ bên kia, dốc dựng đứng, núi hiểm trở, xuống bờ dốc, lên bờ dốc, giữa dòng nước xoáy, phát sanh nhiều tai nạn. Cũng vậy, các lục sư ngoại đạo Phú-lan-na Ca-diếp v.v… ngu si, vô trí, không biết xem xét bờ này, là chỉ cho đời này; không biết xem xét bờ kia, là chỉ cho đời khác; giữa dòng nước chảy xoáy, là chỉ cho các ma cảnh, tự gặp những khổ nạn. Những tà kiến kia, những sở học được tập hành, đều dẫn đến các hoạn nạn.</p>
-<span class="kinh-cite">SA 1248 - T99 0342b05–b13 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1248 - T99 0342b05–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Khuôn chung của bốn hạng vượt dòng Ma vương
@@ -87,7 +87,7 @@ Hạng cao nhất, ví như những con bò lớn đầu đàn tự chận dòng
 <p class="han">彼摩竭提善牧牛者，不愚不癡，有方便慧，謂如來、應、等正覺。如牧牛者善觀此岸，善觀彼岸，善度其牛，於平博山谷，先度大牛能領群者，橫截急流，安度彼岸。如是我聲聞能盡諸漏，乃至自知不受後有。橫截惡魔世間貪流，安隱得度生死彼岸。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ Ma-kiệt-đề thiện mục ngưu giả, bất ngu bất si, hữu phương tiện tuệ, vị Như Lai, ưng, đẳng chính giác. Như mục ngưu giả thiện quán thử ngạn, thiện quán bỉ ngạn, thiện độ kỳ ngưu, ư bình bác sơn cốc, tiên độ đại ngưu năng lĩnh quần giả, hoành tiệt cấp lưu, an độ bỉ ngạn. Như thị ngã thanh văn năng tận chư lậu, nãi chí tự tri bất thọ hậu hữu. Hoành tiệt ác ma thế gian tham lưu, an ổn đắc độ sinh tử bỉ ngạn.</p>
 <p class="viet">Người khéo chăn bò nước Ma-kiệt-đề kia không ngu, không si, có phương tiện trí tuệ, là chỉ cho Như Lai, Ứng Cúng, Đẳng Chánh Giác. Như người chăn bò xem xét kỹ bờ này, xem xét kỹ bờ kia, khéo lùa bò qua sông, đến hang núi rộng bằng; trước tiên lùa những con bò lớn có khả năng làm đầu đàn để chận ngang dòng nước đang chảy xiết, an ổn qua bờ kia. Cũng vậy, hàng Thanh văn của Ta diệt tận các lậu, … cho đến tự biết không còn tái sanh, cắt ngang dòng ác ma tham dục thế gian, được an ổn qua sanh tử, đến bờ kia.</p>
-<span class="kinh-cite">SA 1248 - T99 0342b13–b19 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1248 - T99 0342b13–b19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### 2. Bò trẻ sung sức → bậc A-na-hàm (Bất lai)
@@ -98,7 +98,7 @@ Ví như những con bò trẻ sung sức cắt dòng mà qua. Đó là hàng Th
 <p class="han">如摩竭提國善牧牛者，次度第二多力少牛，截流橫度。如是我諸聲聞斷五下分結，得阿那含，於彼受生，不還此世，亦復斷截惡魔貪流，安隱得度生死彼岸。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như Ma-kiệt-đề quốc thiện mục ngưu giả, thứ độ đệ nhị đa lực thiểu ngưu, tiệt lưu hoành độ. Như thị ngã chư thanh văn đoạn ngũ hạ phân kết, đắc A-na-hàm, ư bỉ thọ sinh, bất hoàn thử thế, diệc phục đoạn tiệt ác ma tham lưu, an ổn đắc độ sinh tử bỉ ngạn.</p>
 <p class="viet">Như người khéo chăn bò nước Ma-kiệt-đề, kế đến, thứ hai, lùa những con bò trẻ sung sức, cắt ngang dòng nước mà qua. Cũng vậy, các hàng Thanh văn của Ta đoạn tận năm hạ phần kết sử, được A-na-hàm, đối với việc thọ sanh kia, không trở lại cõi này nữa; lại cũng cắt đứt dòng tham dục ác ma, được an ổn qua sanh tử, đến bờ kia.</p>
-<span class="kinh-cite">SA 1248 - T99 0342b19–b23 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1248 - T99 0342b19–b23 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### 3. Bò nhỏ gầy yếu → bậc Tư-đà-hàm (Nhất lai)
@@ -109,7 +109,7 @@ Ví như những con bò nhỏ gầy yếu theo phía dưới dòng mà qua an �
 <p class="han">如摩竭提國善牧牛者，駈其第三羸小少牛，隨其下流，安隱得度。如是我聲聞斷三結，貪、恚、癡薄，得斯陀含，一來此世，究竟苦邊，橫截於彼惡魔貪流，安隱得度生死彼岸。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như Ma-kiệt-đề quốc thiện mục ngưu giả, khu kỳ đệ tam luy tiểu thiểu ngưu, tùy kỳ hạ lưu, an ổn đắc độ. Như thị ngã thanh văn đoạn tam kết, tham, khuể, si bạc, đắc Tư-đà-hàm, nhất lai thử thế, cứu cánh khổ biên, hoành tiệt ư bỉ ác ma tham lưu, an ổn đắc độ sinh tử bỉ ngạn.</p>
 <p class="viet">Như người khéo chăn bò nước Ma-kiệt-đề, tiếp đến, thứ ba, lùa bầy bò nhỏ yếu theo phía dưới dòng, được qua an ổn. Cũng vậy, hàng Thanh văn của Ta đã đoạn ba kết; tham, sân, si mỏng, đắc Tư-đà-hàm, tái sanh cõi này một lần, rốt ráo hết khổ, cắt ngang dòng ác ma tham dục kia, được an ổn qua sanh tử, đến bờ kia.</p>
-<span class="kinh-cite">SA 1248 - T99 0342b23–b27 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1248 - T99 0342b23–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### 4. Nghé mới sanh theo mẹ → bậc Tu-đà-hoàn (Dự lưu)
@@ -120,7 +120,7 @@ Hình ảnh đẹp nhất: con nghé mới sanh, nhờ quyến luyến chạy th
 <p class="han">如摩竭提國善牧牛者，新生犢子愛戀其母，亦隨得度。如是我聲聞斷三結，得須陀洹，不墮惡趣，決定正向三菩提，七有天人往生，究竟苦邊，斷截惡魔貪流，安隱得度生死彼岸。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như Ma-kiệt-đề quốc thiện mục ngưu giả, tân sinh độc tử ái luyến kỳ mẫu, diệc tùy đắc độ. Như thị ngã thanh văn đoạn tam kết, đắc Tu-đà-hoàn, bất đọa ác thú, quyết định chính hướng tam bồ đề, thất hữu thiên nhân vãng sinh, cứu cánh khổ biên, đoạn tiệt ác ma tham lưu, an ổn đắc độ sinh tử bỉ ngạn.</p>
 <p class="viet">Như người khéo chăn bò nước Ma-kiệt-đề, những con nghé mới sanh, quyến luyến mẹ chúng cũng theo mà qua sông được. Cũng vậy, hàng Thanh văn của Ta đã đoạn ba kết, đắc Tu-đà-hoàn, không rơi vào đường ác, nhất định hướng thẳng đến Chánh giác, bảy lần qua lại Trời, Người, rốt ráo hết khổ, cắt đứt dòng ác ma tham dục, được an ổn qua sanh tử, đến bờ kia.</p>
-<span class="kinh-cite">SA 1248 - T99 0342b27–0342c03 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1248 - T99 0342b27–0342c03 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp bốn hạng
@@ -142,7 +142,7 @@ Khép lại, Thế Tôn nói một bài kệ: đời này và đời khác đã 
 <p class="han">此世及他世，明智善顯現，諸魔得未得，乃至於死魔。一切悉知者，三藐三佛智，斷截諸魔流，破壞令消亡。開示甘露門，顯現正真道，心常多欣悅，逮得安隱處。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử thế cập tha thế, minh trí thiện hiển hiện, chư ma đắc vị đắc, nãi chí ư tử ma. Nhất thiết tất tri giả, tam miểu tam Phật trí, đoạn tiệt chư ma lưu, phá hoại lệnh tiêu vong. Khai thị cam lộ môn, hiển hiện chính chân đạo, tâm thường đa hân duyệt, đãi đắc an ổn xứ.” Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Đời này và đời khác,<br>Minh trí khéo hiển bày:<br>Chỗ ma đến, không đến;<br>Cho đến đối ma chết.<br>Tất cả đều được biết,<br>Bằng trí Đẳng chánh giác;<br>Cắt đứt các dòng ma,<br>Phá hoại, khiến tiêu mất.<br>Khai mở cửa cam lộ,<br>Hiển hiện đạo chánh chân;<br>Tâm luôn luôn vui vẻ,<br>Đến được nơi an ổn.<br>Phật nói kinh này xong, các Tỳ-kheo nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">SA 1248 - T99 0342c04–c10 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1248 - T99 0342c04–c10 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1248/vi/tue_sy-thang" target="_blank" rel="noopener">sa1248/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -180,6 +180,6 @@ Cả hai bản khớp nhau ở cốt lõi: dụ chăn bò, dòng Ma vương, th�
 ## Nguồn tham khảo
 
 - Hán nguyên văn (Taishō T99): [suttacentral.net/sa1248/lzh/taisho](https://suttacentral.net/sa1248/lzh/taisho)
-- Việt — Tuệ Sỹ & Thích Đức Thắng: [suttacentral.net/sa1248/vi/tue_sy-thang](https://suttacentral.net/sa1248/vi/tue_sy-thang)
+- Việt — HT. Thích Tuệ Sỹ & HT. Thích Đức Thắng: [suttacentral.net/sa1248/vi/tue_sy-thang](https://suttacentral.net/sa1248/vi/tue_sy-thang)
 - Bài song tạng (Pāḷi): [MN34 - Tiểu Kinh Người Chăn Bò](/blog/mn34-tieu-kinh-nguoi-chan-bo-culagopalaka/)
 - Trang kinh: [suttacentral.net/sa1248](https://suttacentral.net/sa1248)

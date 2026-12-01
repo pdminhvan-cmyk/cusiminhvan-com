@@ -9,7 +9,7 @@ tags: ["trung a-hàm", "ma170", "anh vũ kinh", "nghiệp", "nghiệp phân bi�
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma170-hero-v4.webp"
 heroAlt: "Con chó trắng trên giường lớn sủa Đức Phật đang khất thực — Kinh Anh Vũ, Trung A-hàm 170"
-source: "SuttaCentral — MA 170 鸚鵡經 (Taishō T26, tr. 703c–706b) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 170 鸚鵡經 (Taishō T26, tr. 703c–706b) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -28,7 +28,7 @@ Nhân vật chính được gọi bằng một tên dài có ba phần: **Anh V�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Xá-vệ quốc, tại Thắng Lâm Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
-<span class="kinh-cite">MA 170 - T26 0703c23–c24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0703c23–c24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Con chó trắng sủa Đức Phật
@@ -44,7 +44,7 @@ Sáng sớm, Thế Tôn đắp y mang bát vào thành khất thực, đi qua nh
 <p class="viet">Khi ấy, tại nhà Anh Vũ Ma-nạp Đô-đề Tử có một con chó trắng đang ăn cơm trong cái chậu bằng vàng, trên một cái giường lớn. Rồi con chó trắng trông thấy Đức Phật từ xa đi lại. Thấy Ngài, nó liền sủa. Đức Thế Tôn nói với con chó trắng rằng:</p>
 <p class="viet">“Ngươi không nên làm như vậy. Nhà người hết ó rồi lại sủa.”</p>
 <p class="viet">Chó trắng nghe nói, giận dữ, từ trên giường nhảy xuống, đến bên đống cây, nằm buồn thiểu não.</p>
-<span class="kinh-cite">MA 170 - T26 0703c24–0704a02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0703c24–0704a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 Câu Hán của Thế Tôn là <span class="han">汝不應爾，謂汝從呧至吠</span> <span class="hanviet-inline">(nhữ bất ưng nhĩ, vị nhữ tùng để chí phệ)</span>. Chữ <span class="han">呧</span> <span class="hanviet-inline">(để)</span> có nghĩa là mắng nhiếc; câu có thể hiểu là "ngươi đi từ chỗ mắng nhiếc đến chỗ sủa" — một lời nhắc đến thói quen của con chó từ đời trước, mà về sau người đọc mới hiểu. Bản Việt dịch là "Nhà ngươi hết ó rồi lại sủa".
@@ -60,7 +60,7 @@ Về nhà, Ma-nạp thấy chó nằm buồn bên đống cây, hỏi người n
 <p class="viet">“Ai quấy rầy con chó của tôi, khiến nó rất đổi giận dữ, từ trên giường nhảy xuống, đến bên lùm cây nằm buồn thiểu não vậy?”</p>
 <p class="viet">“Chúng tôi không ai quấy rầy con chó trắng cả, khiến nó rất đổi giận dữ, từ trên giường nhảy xuống, đến bên lùm cây nằm buồn thiểu não. Ma-nạp nên biết, ngày nay có Sa-môn Cù-đàm đến đây khất thực, con chó trắng thấy liền chạy tới sủa. Sa-môn Cù-đàm nói với con chó trắng rằng, ‘Ngươi không nên làm như vậy. Nhà ngươi hết ó rồi lại sủa.’ Này Ma-nạp, do vậy nên khiến con chó trắng rất đổi giận dữ, từ trên giường nhảy xuống, đến bên lùm cây nằm buồn thiểu não.”</p>
 <p class="viet">Anh Vũ Ma-nạp Đô-đề Tử vừa nghe xong tức thì nổi giận, muốn vu khống Đức Thế Tôn, muốn hủy báng Đức Thế Tôn. Với ý định vu khống, hủy báng, hạ nhục Sa-môn Cù-đàm như vậy, ông liền ra khỏi Xá-vệ, đến Thắng lâm, vườn Cấp cô độc.</p>
-<span class="kinh-cite">MA 170 - T26 0704a02–a14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0704a02–a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Thế Tôn nói về tâm sân
@@ -74,7 +74,7 @@ Về nhà, Ma-nạp thấy chó nằm buồn bên đống cây, hỏi người n
 <p class="viet">“Các ngươi thấy Anh Vũ Ma-nạp Đô-đề Tử đến không?”</p>
 <p class="viet">“Bạch Đức Thế Tôn, dạ thấy.”</p>
 <p class="viet">“Anh Vũ Ma-nạp Đô-đề Tử mà mạng chung ngay bấy giờ thì như co duỗi cánh tay, trong khoảnh khắc tất sanh địa ngục. Vì sao vậy? Vì người ấy đối với Ta đang nổi cơn thịnh nộ. Nếu có chúng sanh nào, do bởi tâm sân nhuế, thân hoại mạng chung tất đến chỗ ác, sanh vào địa ngục.”</p>
-<span class="kinh-cite">MA 170 - T26 0704a14–a21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0704a14–a21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ma-nạp chất vấn
@@ -89,7 +89,7 @@ Ma-nạp đến hỏi thẳng: hôm nay Sa-môn Cù-đàm có đến nhà tôi k
 <p class="viet">“Hôm nay Ta có đến nhà ông khất thực.”</p>
 <p class="viet">“Cù-đàm, ông nói gì với con chó trắng của tôi, khiến nó rất đổi giận dữ, từ trên giường nhảy xuống, đến bên lùm cây nằm buồn thiểu não?”</p>
 <p class="viet">“Hôm nay vào lúc trời vừa sáng, Ta đắp y mang bát vào Xá-vệ khất thực, lần lượt khất thực đến nhà ông. Lúc ấy con chó trắng trông thấy Ta từ xa đi đến. Thấy Ta, nó liền sủa. Ta nói với con chó trắng rằng, ‘Người không nên làm như vậy. Nhà ngươi hết la ó rồi lại sủa.’ Vì vậy, con chó trắng rất đổi giận dữ, từ trên giường nhảy xuống, đến bên đống cây nằm buồn thiểu não.”</p>
-<span class="kinh-cite">MA 170 - T26 0704a21–0704b01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0704a21–0704b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ba lần hỏi: con chó là cha của Ma-nạp
@@ -104,7 +104,7 @@ Ma-nạp hỏi: con chó trắng đời trước là gì của tôi? Thế Tôn 
 <p class="viet">Anh Vũ Ma-nạp Đô-đề Tử hỏi đi hỏi lại Đức Thế Tôn ba lần:</p>
 <p class="viet">Đức Thế Tôn cũng ba lần nói:</p>
 <p class="viet">“Ông hỏi Ta đến ba lần mà không chịu thôi. Ma-nạp nên biết, con chó trắng kia đời trước là cha của ông, tên là Đô-đề vậy.”</p>
-<span class="kinh-cite">MA 170 - T26 0704b01–b08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0704b01–b08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Đô-đề và tăng thượng mạn
@@ -120,7 +120,7 @@ Ma-nạp càng giận gấp bội, cãi lại: cha tôi là Đô-đề **bố th
 <p class="han">「梵志增上慢，此終六處生，雞狗猪及犲，驢五地獄六。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phạm chí tăng thượng mạn, thử chung lục xứ sinh, kê cẩu trư cập sài, lư ngũ địa ngục lục.</p>
 <p class="viet">Phạm-chí tăng thượng mạn,<br>Chết rồi sanh sáu nơi:<br>Chó, gà, heo và sói,<br>Lừa năm, địa ngục sáu.</p>
-<span class="kinh-cite">MA 170 - T26 0704b08–b16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0704b08–b16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 Sáu nơi theo nguyên văn Hán: **gà** (<span class="han">雞</span> <span class="hanviet-inline">(kê)</span>), **chó** (<span class="han">狗</span> <span class="hanviet-inline">(cẩu)</span>), **heo** (<span class="han">猪</span> <span class="hanviet-inline">(trư)</span>), **sói/chó rừng** (<span class="han">犲</span> <span class="hanviet-inline">(sài)</span>), **lừa** (<span class="han">驢</span> <span class="hanviet-inline">(lư)</span>) là năm, **địa ngục** là sáu. (Bản Việt đổi chỗ "chó, gà" cho hợp vần; thứ tự Hán là "gà, chó".) Câu chuyện vì vậy đã là một bài học nghiệp trước khi bài giảng chính bắt đầu: người cha tin rằng bố thí, tế tự lớn chắc chắn đưa mình lên Phạm thiên — chính sự tự mãn ấy đưa ông xuống làm con chó nằm trên giường của con trai mình.
@@ -141,7 +141,7 @@ Thế Tôn đưa ra cách kiểm chứng: nếu không tin, ông về nói với
 <p class="viet">“Nếu đời trước là cha của tôi, hãy chỉ chỗ kho tàng trước kia cha tôi cất dấu vàng bạc, thủy tinh, trân bảo mà tôi không biết.”</p>
 <p class="viet">Chó trắng tức thì từ trên giường nhảy xuống, đi đến chỗ mà đời trước nó ngủ nghỉ, dùng miệng và chân bươi bốn chân giường.</p>
 <p class="viet">Anh Vũ Ma-nạp Đô-đề Tử liền từ chỗ đó mà được rất nhiều báu vật.</p>
-<span class="kinh-cite">MA 170 - T26 0704b17–0704c04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0704b17–0704c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma170-cho-kho-bau-v1.webp" alt="Minh hoạ: con chó trắng bươi dưới chân giường, lộ ra vàng bạc châu báu, chàng Anh Vũ sửng sốt nhìn" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -156,7 +156,7 @@ Thế Tôn đưa ra cách kiểm chứng: nếu không tin, ông về nói với
 <p class="viet">Rồi thì Anh Vũ Ma-nạp Đô-đề Tử đã được báu vật, rất đổi vui mừng, quỳ gối bên phải xuống đất, chấp tay hướng đến Thắng lâm, vườn Cấp cô độc, ba lần xướng lên những lời tán thán Đức Thế Tôn:</p>
 <p class="viet">“Những lời Sa-môn Cù-đàm nói đều không hư dối. Những lời Sa-môn Cù-đàm nói đều chắc thật. Những lời Sa-môn Cù-đàm nói đều như thật.”</p>
 <p class="viet">Ba lần tán thán Đức Thế Tôn xong, ông từ Xá-vệ đi ra, đến Thắng lâm, vườn Cấp cô độc.</p>
-<span class="kinh-cite">MA 170 - T26 0704c04–c09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0704c04–c09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Thiện tâm dẫn đến cõi lành
@@ -170,7 +170,7 @@ Cảnh cũ lặp lại gần như từng chữ: Thế Tôn đang thuyết pháp,
 <p class="viet">“Các ngươi có thấy Anh Vũ Ma-nạp Đô-đề Tử đi đến không?”</p>
 <p class="viet">“Bạch Đức Thế Tôn, thấy.”</p>
 <p class="viet">“Anh Vũ Ma-nạp Đô-đề Tử bây giờ mà mạng chung thì như co duỗi cánh tay, trong khoảnh khắc chắc chắn đi đến chỗ lành. Vì sao vậy? Vì người ấy đối với Ta rất có thiện tâm. Nếu có chúng sanh nào do bởi thiện tâm, thân hoại mạng chung tất đến chỗ lành, sanh vào trong thiên giới.”</p>
-<span class="kinh-cite">MA 170 - T26 0704c09–c15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0704c09–c15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma170-dien-bien-v1.webp" alt="Sơ đồ diễn biến chuyện con chó trắng trong MA170: sủa Phật, Ma-nạp giận (tâm sân → địa ngục), hỏi ba lần, chó là cha Đô-đề vì tăng thượng mạn, ba lời thử, kho báu, tán thán (thiện tâm → cõi trời), hỏi về nghiệp, quy y" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -187,7 +187,7 @@ Ma-nạp đến chào hỏi, ngồi một bên. Thế Tôn hỏi lại: lời Ta
 <p class="viet">“Bạch Cù-đàm, thật đúng như đã nói. Kính bạch Cù-đàm, tôi lại có điều muốn hỏi, mong Ngài nghe cho, tôi mới dám tỏ bày.”</p>
 <p class="viet">“Tùy ý, ông cứ hỏi.”</p>
 <p class="viet">“Bạch Cù-đàm, do nhân gì, do duyên gì, chúng sanh kia đều thọ thân người mà có người cao kẻ thấp, có người đẹp kẻ xấu. Vì sao vậy? Bạch Cù-đàm, tôi thấy có kẻ sống lâu, người chết yểu; có kẻ nhiều bệnh, người ít bệnh; lại thấy có kẻ thân hình đoan chánh, có người không đoan chánh; lại thấy có kẻ có oai đức, người không oai đức; lại thấy có kẻ sanh nhằm dòng dõi tôn quý, có người sanh nhằm dòng dõi ti tiện; lại thấy có kẻ giàu có, có người nghèo hèn; lại thấy có kẻ thiện trí, có người ác trí.”</p>
-<span class="kinh-cite">MA 170 - T26 0704c15–c25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0704c15–c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 | # | Hán | Vế thấp | Vế cao |
@@ -212,7 +212,7 @@ Thế Tôn đáp gọn: chúng sinh **do chính hành nghiệp của mình** (<s
 <p class="viet">“Sa-môn Cù-đàm nói vắn tắt quá, không phân biệt một cách rộng rãi, tôi không thể hiểu hết được. Mong Sa-môn Cù-đàm nói một cách rộng rãi cho tôi nghe để tôi được hiểu rõ ý nghĩa.”</p>
 <p class="viet">“Này Ma-nạp, hãy nghe kỹ và suy nghĩ kỹ. Ta sẽ phân biệt một cách rộng rãi cho ông nghe.”</p>
 <p class="viet">“Kính vâng, tôi xin vâng lời lắng nghe.”</p>
-<span class="kinh-cite">MA 170 - T26 0704c26–0705a03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0704c26–0705a03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 Đây là chỗ tương đương với câu Pāḷi *kammassakā sattā…* ("chúng sinh là chủ nhân của nghiệp") trong MN135 — xem [Chủ nhân của nghiệp](/tra-cuu/kammassaka/). Bản Hán không dùng năm hình ảnh "chủ nhân, thừa tự, thai tạng, quyến thuộc, điểm tựa", mà dùng chuỗi "nhân – duyên – y – xứ" của nghiệp.
@@ -225,7 +225,7 @@ Mỗi vế đều mở bằng một câu hỏi của chính Thế Tôn — "Này
 <p class="han">佛言：「摩納！何因、何緣男子女人壽命極短？若有男子女人殺生凶弊，極惡飲血，害意著惡，無有慈心於諸眾生乃至蜫蟲，彼受此業，作具足已，身壞命終，必至惡處，生地獄中，來生人間，壽命極短。所以者何？此道受短壽，謂男子女人殺生凶弊，極惡飲血。摩納！當知此業有如是報也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngôn: “Ma-nạp! Hà nhân, hà duyên nam tử nữ nhân thọ mạng cực đoản? Nhược hữu nam tử nữ nhân sát sinh hung tệ, cực ác ẩm huyết, hại ý trước ác, vô hữu từ tâm ư chư chúng sinh nãi chí côn trùng, bỉ thọ thử nghiệp, tác cụ túc dĩ, thân hoại mạng chung, tất chí ác xứ, sinh địa ngục trung, lai sinh nhân gian, thọ mạng cực đoản. Sở dĩ giả hà? Thử đạo thọ đoản thọ, vị nam tử nữ nhân sát sinh hung tệ, cực ác ẩm huyết. Ma-nạp! Đương tri thử nghiệp hữu như thị báo dã.</p>
 <p class="viet">“Này Ma-nạp, do nhân gì, do duyên gì mà kẻ nam hay người nữ thọ mạng rất ngắn ngủi? Nếu có kẻ nam hay người nữ nào sát sanh, hung dữ, cực ác, uống máu, ý nghĩ ác hại, không có tâm từ bi đối với tất cả chúng sanh, cho đến các loài côn trùng. Người ấy lãnh thọ nghiệp này, tạo tác đầy đủ rồi, đến khi thân hoại mạng chung, chắc chắn đi đến chỗ ác, sanh vào trong địa ngục. Mãn kiếp địa ngục rồi, lại sanh vào nhân gian, tuổi thọ rất ngắn ngủi. Vì sao vậy? Con đường này đưa đến nhận lãnh sự đoản thọ, nghĩa là kẻ nam hay người nữ sát sanh, hung dữ, cực ác, uống máu. Này Ma-nạp, nên biết, nghiệp này có quả báo như vậy.</p>
-<span class="kinh-cite">MA 170 - T26 0705a03–a09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0705a03–a09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/mn135-khuon-ve-v1.webp" alt="Sơ đồ khuôn mỗi vế: MN135 nêu hai khả năng (cõi tái sinh hoặc thân người), MA170 nêu hai chặng nối tiếp (địa ngục/cõi trời rồi mãn kiếp sinh nhân gian)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -245,7 +245,7 @@ Người sát sanh được tả: hung dữ, cực ác, **uống máu** (<span c
 <p class="han">若有男子女人離殺斷殺，棄捨刀杖，有慙有愧，有慈悲心，饒益一切乃至蜫蟲，彼受此業，作具足已，身壞命終，必昇善處，生於天中，來生人間，壽命極長。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu nam tử nữ nhân ly sát đoạn sát, khí xả đao trượng, hữu tàm hữu quý, hữu từ bi tâm, nhiêu ích nhất thiết nãi chí côn trùng, bỉ thọ thử nghiệp, tác cụ túc dĩ, thân hoại mạng chung, tất thăng thiện xứ, sinh ư thiên trung, lai sinh nhân gian, thọ mạng cực trường.</p>
 <p class="viet">“Này Ma-nạp, do nhơn gì, duyên gì mà kẻ nam hay người nữ thọ mạng rất dài? Nếu có kẻ nam hay người nữ nào xa lìa nghiệp sát, đoạn tuyệt nghiệp sát, bỏ hẳn dao gậy, có tâm tàm, có tâm quý, có tâm từ bi, làm lợi ích cho tất cả cho đến loài côn trùng. Người ấy thọ nghiệp này, tạo tác nghiệp ấy đầy đủ rồi đến khi thân hoại mạng chung chắc chắn tiến lên chỗ lành, sanh vào trong cõi trời. Mãn kiếp ở cõi trời, lại sanh vào nhân gian, thọ mạng rất dài.</p>
-<span class="kinh-cite">MA 170 - T26 0705a04–a14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0705a04–a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 2. Nhiễu hại chúng sinh → nhiều bệnh · Không nhiễu hại → không bệnh
@@ -260,7 +260,7 @@ Ba thứ dùng để làm hại: **tay nắm** (<span class="han">手拳</span> 
 <p class="han">若有男子女人不觸嬈眾生，彼不以手拳，不以木石，不以刀杖觸嬈眾生，彼受此業，作具足已，身壞命終，必昇善處，生於天中，來生人間，無有疾</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu nam tử nữ nhân bất xúc nhiễu chúng sinh, bỉ bất dĩ thủ quyền, bất dĩ mộc thạch, bất dĩ đao trượng xúc nhiễu chúng sinh, bỉ thọ thử nghiệp, tác cụ túc dĩ, thân hoại mạng chung, tất thăng thiện xứ, sinh ư thiên trung, lai sinh nhân gian, vô hữu tật</p>
 <p class="viet">Nếu có kẻ nam hay người nữ nào không nhiễu hại chúng sanh, người ấy không dùng tay nắm, không dùng cây đá, không dùng dao gậy nhiễu hại chúng sanh. Người ấy tạo nghiệp này, tác thành nghiệp ấy đầy đủ rồi, đến khi thân hoại mạng chung chắc chắn tiến lên chỗ lành, sanh vào trong cõi trời. Mãn kiếp ở cõi trời rồi, lại sanh vào nhân gian, không có tật bệnh.</p>
-<span class="kinh-cite">MA 170 - T26 0705a17–a26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0705a17–a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Nóng nảy → hình không đoan chánh · Không nóng nảy → đoan chánh
@@ -274,7 +274,7 @@ Người "tánh nóng nảy, nhiều bực dọc" (<span class="han">急性多�
 <p class="han">若有男子女人不急性多惱，彼聞柔軟麤［麩－夫＋廣］強言，不大瞋恚，不憎嫉生憂，不廣生諍怒</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu nam tử nữ nhân bất cấp tính đa não, bỉ văn nhu nhuyễn thô □ cường ngôn, bất đại sân khuể, bất tăng tật sinh ưu, bất quảng sinh tránh nộ</p>
 <p class="viet">Nếu có kẻ nam hay người nữ nào tánh không nóng nảy, không hay bực dọc, người ấy nghe lời nói êm ái hay thô bỉ cục cằn không nổi cơn giận dữ, không ganh ghét sanh ra buồn rầu, không nổi thịnh nộ tranh chấp.</p>
-<span class="kinh-cite">MA 170 - T26 0705a29–0705b09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0705a29–0705b09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 4. Tật đố → không oai đức · Không tật đố → oai đức lớn
@@ -288,7 +288,7 @@ Bản Hán tả lòng tật đố bằng **hai nét**: thấy người khác đ�
 <p class="han">若有男子女人不懷嫉妬，彼見他得供養恭敬，不生嫉妬，若見他有物，不欲令我得</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu nam tử nữ nhân bất hoài tật đố, bỉ kiến tha đắc cúng dường cung kính, bất sinh tật đố, nhược kiến tha hữu vật, bất dục lệnh ngã đắc</p>
 <p class="viet">Nếu có kẻ nam hay người nữ không ôm lòng tật đố, người ấy thấy kẻ khác được cung kính cúng dường không sanh lòng tật đố. Nếu thấy kẻ khác có của, không có lòng ham muốn của ấy được về ta.</p>
-<span class="kinh-cite">MA 170 - T26 0705b14–b22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0705b14–b22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 5. Kiêu mạn → dòng dõi ti tiện · Không kiêu mạn → dòng dõi tôn quý
@@ -302,7 +302,7 @@ Bản Hán tả lòng tật đố bằng **hai nét**: thấy người khác đ�
 <p class="han">若有男子女人不憍慠大慢，彼可敬而敬，可重而重，可貴而貴，可奉事而奉事，可供養而供養，可與道而與道，可與坐而與坐，可叉手向禮拜問訊而叉手向禮拜問訊</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu nam tử nữ nhân bất kiêu ngạo đại mạn, bỉ khả kính nhi kính, khả trọng nhi trọng, khả quý nhi quý, khả phụng sự nhi phụng sự, khả cúng dường nhi cúng dường, khả dữ đạo nhi dữ đạo, khả dữ tọa nhi dữ tọa, khả xoa thủ hướng lễ bái vấn tấn nhi xoa thủ hướng lễ bái vấn tấn</p>
 <p class="viet">Nếu có kẻ nam hay người nữ nào không có lòng kiêu ngạo, đại mạn, người đáng cung kính thì cung kính, đáng tôn trọng thì tôn trọng, đáng quý thì quý, đáng phụng thờ thì phụng thờ, đáng cúng dường thì cúng dường, đáng nhường lối thì nhường lối, đáng nhường chỗ thì nhường chỗ, đáng chấp tay hướng về lễ bái thăm hỏi thì chấp tay hướng về lễ bái thăm hỏi.</p>
-<span class="kinh-cite">MA 170 - T26 0705b27–0705c10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0705b27–0705c10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 6. Không bố thí → không của cải · Bố thí → nhiều của cải
@@ -316,7 +316,7 @@ Hai điểm riêng: người nhận không chỉ là **Sa-môn, Phạm chí** (<
 <p class="han">若有男子女人作施主，行布施，彼施與沙門、梵志、貧窮、孤獨、遠來乞者飲食、衣被、花鬘、塗香、屋舍、床榻、明燈、給使</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu nam tử nữ nhân tác thí chủ, hành bố thí, bỉ thí dữ Sa-môn, Phạm chí, bần cùng, cô độc, viễn lai khất giả ẩm thực, y bị, hoa man, đồ hương, ốc xá, sàng tháp, minh đăng, cấp sử</p>
 <p class="viet">Nếu có kẻ nam hay người nữ nào biết làm người thí chủ, biết thực hành bố thí. Người ấy bố thí cho Sa-môn, Bà-la-môn và kẻ nghèo cùng, cô độc từ xa tới xin những thứ như đồ, ăn thức uống, áo quần, mền, vòng hoa, hương thoa, nhà cửa, giường chõng, đèn dầu và sai dịch.</p>
-<span class="kinh-cite">MA 170 - T26 0705c15–c25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0705c15–c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 7. Không thường đến hỏi → trí kém · Thường đến hỏi và làm theo → trí tốt
@@ -331,7 +331,7 @@ Cặp cuối có ba điểm khác Pāḷi: (a) nói **"thường, nhiều lần"
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu nam tử nữ nhân năng sác sác vãng nghệ bỉ vấn sự, bỉ nhược hữu danh đức Sa-môn, Phạm chí, sác vãng nghệ bỉ, tùy thời vấn nghĩa: ‘Chư tôn! Hà giả vi thiện, hà giả bất thiện? Hà giả vi tội, hà giả phi tội? Hà giả vi diệu, hà giả bất diệu? Hà giả vi bạch, hà giả vi hắc? Bạch hắc tùng hà sinh? Hà nghĩa hiện thế báo, hà nghĩa hậu thế báo?’ Vấn dĩ năng hành</p>
 <p class="viet">Hỏi xong lại thường thực hành.</p>
 <p class="viet">lại sanh vào nhân gian, có trí tuệ tốt đẹp.</p>
-<span class="kinh-cite">MA 170 - T26 0706a01–a16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0706a01–a16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp 14 vế (theo thứ tự bản Hán)
@@ -355,7 +355,7 @@ Thế Tôn gom cả mười bốn vế theo một công thức: **tạo nghiệp
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ma-nạp! Đương tri tác đoản thọ tương ưng nghiệp tất đắc đoản thọ, tác trường thọ tương ưng nghiệp tất đắc trường thọ, tác đa tật bệnh tương ưng nghiệp tất đắc đa tật bệnh, tác thiểu tật bệnh tương ưng nghiệp tất đắc thiểu tật bệnh, tác bất đoan chính tương ưng nghiệp tất đắc bất đoan chính, tác đoan chính tương ưng nghiệp tất đắc đoan chính, tác vô uy đức tương ưng nghiệp tất đắc vô uy đức, tác uy đức tương ưng nghiệp tất đắc uy đức, tác ti tiện tộc tương ưng nghiệp tất đắc ti tiện tộc, tác tôn quý tộc tương ưng nghiệp tất đắc tôn quý tộc, tác vô tài vật tương ưng nghiệp tất đắc vô tài vật, tác đa tài vật tương ưng nghiệp tất đắc đa tài vật, tác ác trí tuệ tương ưng nghiệp tất đắc ác trí tuệ, tác thiện trí tuệ tương ưng nghiệp tất đắc thiện trí tuệ. Ma-nạp! Thử thị ngã tiền sở thuyết, chúng sinh nhân tự hành nghiệp, nhân nghiệp đắc báo, duyên nghiệp, y nghiệp, nghiệp xứ chúng sinh tùy kỳ cao hạ xứ diệu bất diệu.”</p>
 <p class="viet">“Ma Mạp nên biết, tạo tác nghiệp tương xứng với đoản thọ, tất chịu đoản thọ. Tạo nghiệp tương xứng với trường thọ, tất được trường thọ. Tạo tác nghiệp tương xứng với nhiều tật bệnh, tất phải chịu nhiều tật bệnh. Tạo tác nghiệp tương xứng với ít tật bệnh, tất được ít tật bệnh. Tạo tác nghiệp tương xứng với sự không đoan chánh, tất phải thọ sự không đoan chánh. Tạo tác nghiệp tương xứng với đoan chánh, tất được đoan chánh. Tạo tác nghiệp tương xứng với không oai đức, tất phải chịu không oai đức. Tạo tác nghiệp tương xứng với oai đức, tất được oai đức. Tạo tác nghiệp tương xứng với dòng dõi ti tiện, tất phải sanh nhằm dòng dõi ti tiện. Tạo tác nghiệp tương xứng với dòng dõi tôn quý, tất được sanh vào dòng dõi tôn quý. Tạo tác nghiệp tương xứng với không của cải, tất bị không của cải. Tạo tác nghiệp tương xứng với nhiều của cải, tất được nhiều của cải. Tạo tác nghiệp tương xứng với trí tuệ kém cỏi, tất bị trí tuệ kém cỏi. Tạo tác nghiệp tương xứng với trí tuệ tốt đẹp, tất được trí tuệ tốt đẹp.</p>
 <p class="viet">“Này Ma-nạp, đó là những điều Ta đã nói từ trước rằng ‘Chúng sanh do hành nghiệp của chính mình, do nghiệp mà thọ báo, duyên nơi nghiệp, tùy theo nghiệp xứ cao thấp mà chúng sanh có tốt đẹp hay không tốt đẹp.’”</p>
-<span class="kinh-cite">MA 170 - T26 0706a20–0706b04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0706a20–0706b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ma-nạp quy y
@@ -367,7 +367,7 @@ Lần đầu tiên trong kinh, Ma-nạp gọi Phật là **Thế Tôn** (<span c
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Anh Vũ Ma-nạp Đô-đề tử bạch viết: “Thế Tôn! Ngã dĩ giải. Thiện Thệ! Ngã dĩ tri. Thế Tôn! Ngã kim tự quy ư Phật, pháp cập Tỳ-kheo chúng, duy nguyện Thế Tôn thọ ngã vị Ưu-bà-tắc, tùng kim nhật thủy, chung thân tự quy, nãi chí mạng tận. Thế Tôn! Tùng kim nhật nhập Đô-đề gia, như nhập thử Xá-vệ địa Ưu-bà-tắc gia, lệnh Đô-đề gia trường dạ đắc lợi nghĩa, đắc nhiêu ích an ổn khoái lạc.” Phật thuyết như thị. Anh Vũ Ma-nạp Đô-đề tử cập vô lượng chúng, văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">“Bạch Thế Tôn, con đã hiểu! Bạch Thiện Thệ, con đã hiểu! Thế Tôn, nay con tự quy y Phật, quy y Pháp và Chúng Tỳ-kheo. Cúi xin Đức Thế Tôn nhận con làm Ưu-bà-tắc. Kể từ ngày nay, trọn đời tự quy y cho đến tận mạng. Bạch Đức Thế Tôn, bắt đầu ngày nay, mong Ngài vào nhà Đô-đề như vào nhà Ưu-bà-tắc khác tại Xá-vệ, để cho nhà Đô-đề được lợi nghĩa, được lợi ích an ổn, khoái lạc lâu dài.”</p>
 <p class="viet">Phật thuyết như vậy. Anh Vũ Ma-nạp Đô-đề Tử và vô lượng chúng sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 170 - T26 0706b04–b10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 170 - T26 0706b04–b10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma170/vi/tue_sy" target="_blank" rel="noopener">ma170/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -410,14 +410,14 @@ Câu chuyện con chó không có trong chánh văn MN135; theo các tóm lượ
 - **Nhân vật:** [Subha Todeyyaputta (Anh Vũ Ma-nạp)](/tra-cuu/subha/) · [Đức Phật](/tra-cuu/duc-phat/)
 - **Địa danh:** [Sāvatthī (Xá-vệ, 舍衛國)](/tra-cuu/savatthi/) · [Kỳ-đà-lâm / Thắng Lâm (Jetavana)](/tra-cuu/ky-vien/)
 - **Thuật ngữ:** [Nghiệp](/tra-cuu/nghiep/) · [Chủ nhân của nghiệp](/tra-cuu/kammassaka/) · [Kiêu mạn, tăng thượng mạn](/tra-cuu/kieu-man/) · [Từ bi](/tra-cuu/tu-bi/) · [Tam Bảo](/tra-cuu/tam-bao/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 
 <!-- coverage: ¶1=Bối cảnh, ¶2-5=Con chó trắng sủa Đức Phật, ¶6-9=Ma-nạp về nhà và nổi giận, ¶10-12=Thế Tôn nói về tâm sân, ¶13-16=Ma-nạp chất vấn, ¶17-22=Ba lần hỏi: con chó là cha, ¶23-25=Đô-đề và tăng thượng mạn (+ kệ sáu nơi), ¶26-32=Ba lời thử và kho báu, ¶33-34=Ma-nạp tán thán từ xa, ¶35-37=Thiện tâm dẫn đến cõi lành, ¶38-41=Câu hỏi bảy cặp, ¶42-45=Lời đáp vắn tắt và xin giảng rộng, ¶46-47=Khuôn chung (trích khung 1 lần) + Cặp 1 sát sanh/thọ, ¶48-49=Cặp 2 nhiễu hại/bệnh, ¶50-51=Cặp 3 nóng nảy/đoan chánh, ¶52-53=Cặp 4 tật đố/oai đức, ¶54-55=Cặp 5 kiêu mạn/dòng dõi (8 việc), ¶56-57=Cặp 6 bố thí/của cải, ¶58-59=Cặp 7 thưa hỏi/trí tuệ, ¶60-61=Tổng kết, ¶62-63=Ma-nạp quy y + kết kinh -->
 
 ## Nguồn tham khảo
 
 - Hán — Trung A-hàm 170, Taishō T26 (CBETA): [suttacentral.net/ma170/lzh/taisho](https://suttacentral.net/ma170/lzh/taisho)
-- Việt — Tuệ Sỹ dịch: [suttacentral.net/ma170/vi/tue_sy](https://suttacentral.net/ma170/vi/tue_sy)
+- Việt — HT. Thích Tuệ Sỹ dịch: [suttacentral.net/ma170/vi/tue_sy](https://suttacentral.net/ma170/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma170](https://suttacentral.net/ma170) (API parallels, tra ngày 17/10/2026)
 - Bản Pāḷi tương đương: [MN135 - Tiểu Kinh Nghiệp Phân Biệt](/blog/mn135-tieu-kinh-nghiep-phan-biet/) · [suttacentral.net/mn135](https://suttacentral.net/mn135)
 - Kinh Anh Vũ (1), MA152 (để phân biệt): [suttacentral.net/ma152](https://suttacentral.net/ma152)

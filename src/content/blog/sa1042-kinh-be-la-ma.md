@@ -8,7 +8,7 @@ tags: ["tạp a-hàm", "sa1042", "bề-la-ma", "mười nghiệp", "thập thi�
 work: "Tạp A-hàm (Saṃyukta Āgama)"
 heroImage: "/images/posts/sa1042-hero-v2.webp"
 heroAlt: "Thẻ đề Hán tạng Kinh Bề-la-ma (SA1042, Tạp A-hàm, tương đương MN41) với thư pháp 鞞聞摩 và dòng 十善業跡 → 得生天上 — mười nghiệp lành đưa đến sinh thiên"
-source: "SuttaCentral — SA 1042 (雜阿含, 鞞聞摩), Hán tạng Taishō T2 no.99 (T 0272c18–0273a28), Cầu-na Bạt-đà-la dịch; bản Việt Thích Đức Thắng dịch, Tuệ Sỹ hiệu đính"
+source: "SuttaCentral — SA 1042 (雜阿含, 鞞聞摩), Hán tạng Taishō T2 no.99 (T 0272c18–0273a28), Cầu-na Bạt-đà-la dịch; bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính"
 draft: false
 ---
 
@@ -25,7 +25,7 @@ Kinh thuộc [Tạp A-hàm](/blog/category/kinh-dien/) (<span class="han">雜阿
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Du hành, trụ bệ la ma tụ lạc bắc Thân-thứ lâm trung. Bệ la tụ lạc Bà-la-môn trưởng giả văn Thế Tôn trụ tụ lạc bắc Thân-thứ lâm trung, văn dĩ, cộng tương chiêu tập, vãng nghệ Phật sở, khể thủ Phật túc, thoái tọa nhất diện, bạch Phật ngôn:</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại Câu-tát-la du hành trong nhân gian, đang nghỉ trong rừng cây Thân-thứ phía Bắc làng Bề-la-ma. Bấy giờ, các gia chủ làng Bề-la-ma nghe Thế Tôn đang nghỉ trong rừng cây Thân-thứ phía Bắc làng. Nghe vậy, họ cùng rủ nhau đến chỗ Phật, đảnh lễ dưới chân Phật, rồi ngồi lui qua một bên, bạch Phật:</p>
-<span class="kinh-cite">SA 1042 - T99 0272c19–c22 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1042 - T99 0272c19–c22 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Nhân đọa địa ngục: mười nghiệp bất thiện
@@ -37,7 +37,7 @@ Câu hỏi của dân Bề-la-ma rất thực tế, đúng mối quan tâm của
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn! Hà nhân, hà duyên hữu chúng sinh thân hoại mạng chung, sinh địa ngục trung?” Phật cáo chư Bà-la-môn trưởng giả: “Hành phi pháp hành, hành nguy □ hành nhân duyên cố, thân hoại mạng chung, sinh địa ngục trung.”</p>
 <p class="viet">Bạch Thế Tôn, vì nhân gì, duyên gì, có những chúng sanh khi mạng chung sanh vào địa ngục?”</p>
 <p class="viet">Vì nhân duyên tạo những hành vi phi pháp hành, hành vi nguy hiểm hành, nên khi thân hoại mạng chung sẽ sanh vào địa ngục.”</p>
-<span class="kinh-cite">SA 1042 - T99 0272c22–c25 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1042 - T99 0272c22–c25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Được hỏi cụ thể "phi pháp hành, nguy hiểm hành là gì", Thế Tôn không kể tỉ mỉ từng việc, mà chỉ **nêu tên** gọn: từ **sát sanh** cho đến **tà kiến**, đủ **mười nghiệp bất thiện** (<span class="han">十不善業</span> <span class="hanviet-inline">(thập bất thiện nghiệp)</span>). Danh sách mười việc ấy — ba nơi thân (sát sanh, lấy của không cho, tà hạnh), bốn nơi lời (vọng ngữ, hai lưỡi, ác khẩu, phù phiếm), ba nơi ý (tham, sân, tà kiến) — được bản Pāḷi [MN41](/blog/mn41-kinh-saleyyaka-saleyyaka/) mô tả chi tiết từng việc; xem thêm mục [mười nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/).
@@ -47,7 +47,7 @@ Câu hỏi của dân Bề-la-ma rất thực tế, đúng mối quan tâm của
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Bà-la-môn trưởng giả bạch Phật: “Hành hà đẳng phi pháp hành, nguy □ hành, thân hoại mạng chung, sinh địa ngục trung?” Phật cáo Bà-la-môn trưởng giả: “Sát sinh, nãi chí tà kiến, cụ túc thập bất thiện nghiệp nhân duyên cố. Bà-la-môn! Thị phi pháp hành, nguy □ hành, thân hoại mạng chung, sinh địa ngục trung.”</p>
 <p class="viet">Những gì là hành vi phi pháp hành, hành vi nguy hiểm hành, để đến khi thân hoại mạng chung bị sanh vào địa ngục?”</p>
 <p class="viet">Vì nhân duyên sát sanh … cho đến tà kiến, đủ mười nghiệp bất thiện.<br>“Này Bà-la-môn, đó là những hành vi phi pháp hành, hành vi nguy hiểm hành, nên khi thân hoại mạng chung sẽ sanh vào địa ngục.”</p>
-<span class="kinh-cite">SA 1042 - T99 0272c25–c29 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1042 - T99 0272c25–c29 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Nhân sinh thiên: mười nghiệp lành
@@ -59,7 +59,7 @@ Câu hỏi của dân Bề-la-ma rất thực tế, đúng mối quan tâm của
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bà-la-môn bạch Phật: “Hà nhân duyên chư chúng sinh thân hoại mạng chung, đắc sinh thiên thượng?” Phật cáo Bà-la-môn trưởng giả: “Hành pháp hành, hành chính hạnh, dĩ thị nhân duyên cố, thân hoại mạng chung, đắc sinh thiên thượng.”</p>
 <p class="viet">Vì những nhân duyên gì mà chúng sanh khi thân hoại mạng chung được sanh lên trời?”</p>
 <p class="viet">Vì nhân duyên đã tạo ra những hành động đúng pháp, hành động chân chánh nên khi thân hoại mạng chung được sanh lên trời.”</p>
-<span class="kinh-cite">SA 1042 - T99 0272c29–0273a02 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1042 - T99 0272c29–0273a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 Và cũng như vế trước, "pháp hành, chánh hành" được nêu tên gọn: từ **lìa sát sanh** cho đến **chánh kiến**, tức **mười nghiệp lành** (<span class="han">十善業跡</span> <span class="hanviet-inline">(thập thiện nghiệp tích)</span>, mười nghiệp đạo thiện).
@@ -69,7 +69,7 @@ Và cũng như vế trước, "pháp hành, chánh hành" được nêu tên g�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục vấn: “Thế Tôn! Hành hà đẳng pháp hành, hà đẳng chính hạnh, thân hoại mạng chung, đắc sinh thiên thượng?” Phật cáo Bà-la-môn trưởng giả: “Vị ly sát sinh, nãi chí chính kiến, thập thiện nghiệp tích nhân duyên cố, thân hoại mạng chung, đắc sinh thiên thượng.</p>
 <p class="viet">Tạo những hành động gì đúng pháp, những hành động gì chân chánh để khi thân hoại mạng chung được sanh lên trời?”</p>
 <p class="viet">Là nhân duyên lìa sát sanh … cho đến chánh kiến, mười nghiệp lành thì khi thân hoại mạng chung được sanh lên trời.</p>
-<span class="kinh-cite">SA 1042 - T99 0273a02–a06 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1042 - T99 0273a02–a06 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Khuôn chung của bảy bậc ước nguyện
@@ -80,7 +80,7 @@ Và cũng như vế trước, "pháp hành, chánh hành" được nêu tên g�
 <p class="han">婆羅門長者！若有行此法行、行此正行者，欲求剎利大性家、婆羅門大性家、居士大性家，悉得往生。所以者何？以法行、正行因緣故。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bà-la-môn trưởng giả! Nhược hữu hành thử pháp hành, hành thử chính hạnh giả, dục cầu Sát-lợi đại tính gia, Bà-la-môn đại tính gia, cư sĩ đại tính gia, tất đắc vãng sinh. Sở dĩ giả hà? Dĩ pháp hành, chính hạnh nhân duyên cố.</p>
 <p class="viet">Này các gia chủ Bà-la-môn, nếu người nào có những hành động đúng pháp, hành động chân chánh này, muốn cầu sanh vào nhà quyền quý Sát-lợi, hoặc dòng họ Bà-la-môn uy thế, dòng họ Cư sĩ có tiếng, đều được sanh vào đó. Vì sao? Vì nhân duyên hành động đúng pháp và hành động chân chánh.</p>
-<span class="kinh-cite">SA 1042 - T99 0273a06–a09 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1042 - T99 0273a06–a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 <img src="/images/posts/sa1042-thang-bay-bac-v1.webp" alt="Sơ đồ bảy bậc ước nguyện trong SA1042 xếp từ dưới lên: ba đại gia loài người, sáu cõi trời Dục giới, Phạm thiên, các cõi Sắc giới cao, bốn thiền, bốn vô lượng tâm và bốn định vô sắc, trên cùng là ba quả Thánh cùng thần thông và lậu tận trí" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -97,7 +97,7 @@ Lên các tầng trời còn trong cõi dục: từ **Tứ thiên vương**, **T
 <p class="han">若復欲求生四王、三十三天，乃至他化自在天，悉得往生。所以者何？以法行、正行故，行淨戒者，其心所願，悉自然得。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược phục dục cầu sinh tứ vương, tam thập tam thiên, nãi chí tha hóa tự tại thiên, tất đắc vãng sinh. Sở dĩ giả hà? Dĩ pháp hành, chính hạnh cố, hành tịnh giới giả, kỳ tâm sở nguyện, tất tự nhiên đắc.</p>
 <p class="viet">Hoặc lại muốn sanh vào Tứ thiên vương, Tam thập tam thiên … cho đến Tha hóa tự tại thiên, đều sẽ được sanh về. Vì sao? Vì hành động đúng pháp và hành động chân chánh, trì tịnh giới nên tự nhiên sẽ đạt được tất cả những gì mình muốn.</p>
-<span class="kinh-cite">SA 1042 - T99 0273a09–a12 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1042 - T99 0273a09–a12 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### 3. Phạm thiên — thêm "trì giới thanh tịnh, tâm lìa ái dục"
@@ -108,7 +108,7 @@ Muốn sinh lên **Phạm thiên** (cõi trời Sắc giới thấp nhất) thì
 <p class="han">若復如是法行、正行者，欲求生梵天，亦得往生。所以者何？以行正行、法行故，持戒清淨，心離愛欲，所願必得。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược phục như thị pháp hành, chính hạnh giả, dục cầu sinh Phạm Thiên, diệc đắc vãng sinh. Sở dĩ giả hà? Dĩ hành chính hạnh, pháp hành cố, trì giới thanh tịnh, tâm ly ái dục, sở nguyện tất đắc.</p>
 <p class="viet">Hoặc lại có người nào hành động đúng pháp và hành động chân chánh như vậy, mà muốn cầu sanh vào Phạm thiên thì cũng được sanh về. Vì sao? Vì đã tạo hành động đúng pháp và chân chánh, trì giới thanh tịnh, tâm lìa ái dục nên sẽ đạt được những sở nguyện.</p>
-<span class="kinh-cite">SA 1042 - T99 0273a12–a14 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1042 - T99 0273a12–a14 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### 4. Các cõi Sắc giới cao: Quang âm, Biến tịnh… A-già-ni-tra
@@ -119,7 +119,7 @@ Cao hơn nữa là các tầng trời Sắc giới: **Quang âm**, **Biến tị
 <p class="han">若復欲求往生光音、遍淨，乃至阿伽尼吒，亦復如是。所以者何？以彼持戒清淨，心離欲故。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược phục dục cầu vãng sinh quang âm, biến tịnh, nãi chí A-già-ni-tra, diệc phục như thị. Sở dĩ giả hà? Dĩ bỉ trì giới thanh tịnh, tâm ly dục cố.</p>
 <p class="viet">Hoặc lại muốn cầu sanh về cõi Quang âm, Biến tịnh, … cho đến A-già-ni-tra cũng lại như vậy. Vì sao? Vì người này trì giới thanh tịnh, tâm ly dục.</p>
-<span class="kinh-cite">SA 1042 - T99 0273a14–a16 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1042 - T99 0273a14–a16 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### 5. Bốn thiền
@@ -130,7 +130,7 @@ Không chỉ các cõi tái sinh, người sống đúng pháp còn có thể **
 <p class="han">若復欲求離欲、惡不善法，有覺有觀，乃至第四禪具足住，悉得成就。所以者何？以彼法行、正行故，持戒清淨，心離愛欲，所願必得。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược phục dục cầu ly dục, ác bất thiện pháp, hữu giác hữu quán, nãi chí đệ tứ thiền cụ túc trụ, tất đắc thành tựu. Sở dĩ giả hà? Dĩ bỉ pháp hành, chính hạnh cố, trì giới thanh tịnh, tâm ly ái dục, sở nguyện tất đắc.</p>
 <p class="viet">Hoặc lại muốn cầu ly dục, pháp ác bất thiện, có giác, có quán, … cho đến chứng và trụ đệ Tứ thiền, tất cả được thành tựu. Vì sao? Vì người này hành động đúng pháp và chân chánh, trì giới thanh tịnh, tâm ly ái dục, nên thành tựu mọi ước nguyện.</p>
-<span class="kinh-cite">SA 1042 - T99 0273a16–a19 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1042 - T99 0273a16–a19 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### 6. Bốn vô lượng tâm và bốn định vô sắc
@@ -141,7 +141,7 @@ Kế đến là **bốn vô lượng tâm** — **Từ, Bi, Hỷ, Xả** — và
 <p class="han">欲求慈、悲、喜、捨，空入處、識入處、無所有入處、非想非非想入處皆悉得。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dục cầu từ, bi, hỷ, xả, không nhập xứ, thức nhập xứ, vô sở hữu nhập xứ, phi tưởng phi phi tưởng nhập xứ giai tất đắc.</p>
 <p class="viet">Muốn cầu Từ, Bi, Hỷ, Xả, Không nhập xứ, Thức nhập xứ, Vô sở hữu nhập xứ, Phi tưởng phi phi tưởng nhập xứ, tất cả đều được.</p>
-<span class="kinh-cite">SA 1042 - T99 0273a19–a21 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1042 - T99 0273a19–a21 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### 7. Đoạn ba kết: ba quả Thánh, thần thông và các minh
@@ -152,7 +152,7 @@ Bậc cao nhất không còn là một nơi tái sinh mà là các quả chứng
 <p class="han">欲求斷三結，得須陀洹、斯陀含、阿那含果，無量神通，天耳、他心智、宿命智、生死智、漏盡智皆悉得。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dục cầu đoạn tam kết, đắc Tu-đà-hoàn, Tư-đà-hàm, A-na-hàm quả, vô lượng thần thông, thiên nhĩ, tha tâm trí, túc mạng trí, sinh tử trí, lậu tận trí giai tất đắc.</p>
 <p class="viet">Muốn cầu đoạn tận ba kết, đắc quả Tu-đà-hoàn, Tư-đà-hàm, A-na-hàm, vô lượng thần thông, thiên nhĩ, tha tâm trí, túc mạng trí, sanh tử trí, lậu tận trí, tất cả đều đạt được.</p>
-<span class="kinh-cite">SA 1042 - T99 0273a22–a25 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1042 - T99 0273a22–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp bảy bậc ước nguyện
@@ -175,7 +175,7 @@ Nghe trọn lời dạy, các gia chủ Bà-la-môn làng Bề-la-ma **hoan hỷ
 <p class="han">時，婆羅門長者聞佛所說，歡喜隨喜，作禮而去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thời, Bà-la-môn trưởng giả văn Phật sở thuyết, hoan hỷ tùy hỷ, tác lễ nhi khứ.</p>
 <p class="viet">Sau khi các gia chủ Bà-la-môn nghe những gì Phật dạy, hoan hỷ, tùy hỷ, làm lễ rồi ra về.</p>
-<span class="kinh-cite">SA 1042 - T99 0273a26–a27 · Việt: Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
+<span class="kinh-cite">SA 1042 - T99 0273a26–a27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa1042/vi/tue_sy-thang" target="_blank" rel="noopener">sa1042/vi/tue_sy-thang</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -212,7 +212,7 @@ Như vậy phần **giáo lý** — mười nghiệp bất thiện đưa xuống
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Địa danh:** Kosala (Câu-tát-la) · làng Bề-la-ma, rừng Thân-thứ (chưa có trang tra cứu riêng)
 - **Thuật ngữ:** [Mười nghiệp đạo (thập thiện)](/tra-cuu/thap-thien-nghiep-dao/) · [Nghiệp (kamma)](/tra-cuu/nghiep/) · [Chánh kiến (sammādiṭṭhi)](/tra-cuu/chanh-kien/) · [Thiền (jhāna)](/tra-cuu/thien-jhana/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Tam minh](/tra-cuu/tam-minh/) · [A-la-hán (lậu tận)](/tra-cuu/a-la-han/)
-- **Dịch giả:** Thích Đức Thắng (dịch) · [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) (hiệu đính)
+- **Dịch giả:** HT. Thích Đức Thắng (dịch) · [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) (hiệu đính)
 
 <!-- coverage: ¶1=Bối cảnh (Mở đầu), ¶2-3=Nhân đọa địa ngục (hỏi + đáp vắn tắt), ¶4-6=Nhân đọa địa ngục (mười nghiệp bất thiện), ¶7-8=Nhân sinh thiên (hỏi + đáp vắn tắt), ¶9-10=Nhân sinh thiên (mười nghiệp lành), ¶11=Khuôn chung bảy bậc ước nguyện (trích khung bậc 1 + bậc 2-7), ¶12=Kết kinh -->
 <!-- da-soat: ¶4-6=mười nghiệp bất thiện bản Hán chỉ nêu tên ("sát sanh … cho đến tà kiến, đủ mười nghiệp"), bài đã kể đủ danh mục 3 thân–4 khẩu–3 ý trong đoạn văn và dẫn sang MN41/tra-cuu; ¶9-10=mười nghiệp lành tương tự (lìa sát sanh … cho đến chánh kiến); ¶11=bảy bậc ước nguyện kể đủ từng bậc ở "### 1–7" + "Bảng tổng hợp bảy bậc" -->
@@ -221,7 +221,7 @@ Như vậy phần **giáo lý** — mười nghiệp bất thiện đưa xuống
 ## Nguồn tham khảo
 
 - Nguyên văn Hán (Taishō T2 no.99, <span class="han">雜阿含經</span> <span class="hanviet-inline">(Tạp A-hàm kinh)</span> SA 1042): [SA 1042 — SuttaCentral](https://suttacentral.net/sa1042/lzh/taisho)
-- Bản Việt — Thích Đức Thắng dịch, Tuệ Sỹ hiệu đính: [SA 1042 — SuttaCentral](https://suttacentral.net/sa1042/vi/tue_sy-thang)
+- Bản Việt — HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính: [SA 1042 — SuttaCentral](https://suttacentral.net/sa1042/vi/tue_sy-thang)
 - Bài song tạng Pāḷi tương đương: [MN41 - Kinh Sāleyyaka (Sāleyyaka Sutta)](/blog/mn41-kinh-saleyyaka-saleyyaka/)
 - Bản Pāḷi gần tương đương: [MN 42 — Verañjaka Sutta (SuttaCentral)](https://suttacentral.net/mn42/pli/ms) · bài Tạp A-hàm liền kề [SA 1043](https://suttacentral.net/sa1043/lzh/taisho)
 - Danh mục kinh tương đương: [suttacentral.net/sa1042](https://suttacentral.net/sa1042) (API parallels, tra ngày 11/11/2026)

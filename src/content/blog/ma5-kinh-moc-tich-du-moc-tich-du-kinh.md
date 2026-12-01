@@ -14,7 +14,7 @@ faq:
   - { q: "Bảy ví dụ trong kinh là gì?", a: "Ôm đống củi cháy, dây lông siết chân đến tủy, dao bén chặt đùi, lá đồng sắt nung quấn thân, hòn sắt nóng bỏ vào miệng, giường đồng sắt nung, nồi đồng sắt nung. Mỗi ví dụ đối với một thứ người phá giới nhận của tín thí." }
   - { q: "MA5 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA5 tương đương AN7.72 (Aggikkhandhopama Sutta) trong Tăng Chi Bộ và EA33.10 trong Tăng Nhất A-hàm. Không có kinh Trung Bộ tương đương." }
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ đăng trên SuttaCentral (ma5/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 1. Bài chỉ trích từng đoạn, có ghi trang." }
-source: "CBETA T26 (Trung A-hàm), quyển 1, kinh số 5 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.72 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 1, kinh số 5 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.72 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm kế tiếp, phẩm Nghiệp tương ứng: [MA11 - Kinh Diêm Dụ](/blo
 
 Kinh mở đầu bằng một cảnh có thật trên đường đi: đống củi lớn <span class="han">洞燃俱熾</span> <span class="hanviet-inline">(động nhiên câu sí)</span>, cháy bừng bừng. Đức Phật rời đường, ngồi dưới một gốc cây khác rồi mới nói pháp. Cả bài kinh dựng trên một khuôn lặp bảy lần: Ngài hỏi, chư Tỳ-kheo đáp, rồi Ngài giảng. Cuối kinh, bản Hán ghi <span class="han">木積喻經第五竟</span> <span class="hanviet-inline">(mộc tích dụ kinh đệ ngũ cánh)</span>, kèm số chữ hai nghìn sáu trăm bốn mươi bốn.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 <div class="kinh"><div class="kinh-head">Đống củi cháy và câu hỏi đầu tiên - MA 5 ¶1-6</div><div class="kinh-body">
 <p class="han">我聞如是：</p>
@@ -57,7 +57,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">“Các ngươi nghĩ sao, với đống cây lớn phựt cháy hừng hẫy đó mà hoặc ôm, hoặc ngồi, hoặc nằm; hay là, với người con gái của dòng Sát-lị, Bà-la-môn, Cư sĩ, hay thợ thuyền, đang độ tuổi cường thạnh, tắm gội, xông hương thơm, mặc y phục sạch sẽ, dùng tràng hoa chuỗi ngọc, trang sức thân thể, hoặc ôm, hoặc ngồi, hoặc nằm; việc nào vui sướng hơn?”</p>
 <p class="viet">Lúc ấy các Tỳ-kheo thưa rằng:</p>
 <p class="viet">“Bạch Thế Tôn, với đống cây lớn đang phựt cháy hừng hẫy hoặc ôm, hoặc ngồi, hoặc nằm thì rất khổ. Bạch Thế Tôn, hoặc có người con gái dòng Sát-lị, Bà-la-môn, Cư sĩ hay thợ thuyền, đang độ tuổi cường thạnh, tắm gội, xông hương thơm, mặc y phục sạch sẽ, dùng tràng hoa chuỗi ngọc, trang sức thân thể, mà tới hoặc ôm, hoặc ngồi, hoặc nằm thì rất vui sướng. Thế Tôn!”</p>
-<span class="kinh-cite">MA 5 - T26 0425a16–a29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma5/vi/tue_sy" target="_blank" rel="noopener">ma5/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 5 - T26 0425a16–a29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma5/vi/tue_sy" target="_blank" rel="noopener">ma5/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ## Lời giảng thứ nhất
@@ -68,7 +68,7 @@ Câu trả lời của chư Tỳ-kheo hợp lẽ thường: ôm lửa thì khổ
 <p class="han">世尊告曰：「我為汝說，不令汝等學沙門失沙門道。汝欲成無上梵行者，寧抱木積洞燃俱熾，若坐、若臥，彼雖因此受苦或死，然不以是身壞命終，趣至惡處，生地獄中；若愚癡人犯戒不精進，生惡不善法，非梵行稱梵行，非沙門稱沙門；若抱剎利女，梵志、居士、工師女，年在盛時，沐浴香薰，著明淨衣，華鬘、瓔珞嚴飾其身，若坐、若臥者，彼愚癡人因是長夜不善不義，受惡法報，身壞命終，趣至惡處，生地獄中。是故汝等當觀自義、觀彼義、觀兩義，當作是念：『我出家學，不虛不空，有果有報，有極安樂，生諸善處而得長壽，受人信施衣被、飲食、床褥、湯藥，令諸施主得大福祐，得大果報，得大光明者。』當作是學。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “Ngã vị (vi, vy) nhữ thuyết (duyệt, thuế), bất lệnh (linh) nhữ đẳng học Sa-môn thất Sa-môn đạo. Nhữ dục thành vô thượng phạm hạnh (hành, hàng, hạng) giả, ninh bão mộc tích động nhiên câu sí, nhược tọa, nhược ngọa, bỉ tuy nhân thử thọ khổ hoặc tử, nhiên bất dĩ thị thân hoại mạng chung, thú chí ác (ố, ô) xứ (xử), sinh địa ngục trung (trúng); nhược ngu si nhân phạm giới bất tinh tiến, sinh ác bất thiện pháp, phi phạm hạnh xưng (xứng) phạm hạnh, phi Sa-môn xưng Sa-môn; nhược bão Sát-lị nữ, Phạm-chí, cư sĩ, công sư nữ, niên tại thịnh thời, mộc dục hương huân, trước (trứ) minh tịnh y, hoa man, anh lạc nghiêm sức kỳ thân, nhược tọa, nhược ngọa giả, bỉ ngu si nhân nhân thị trường (trưởng, trướng) dạ bất thiện bất nghĩa, thọ ác pháp báo, thân hoại mạng chung, thú chí ác xứ, sinh địa ngục trung. Thị cố nhữ đẳng đương (đáng) quán (quan) tự nghĩa, quán bỉ nghĩa, quán lưỡng nghĩa, đương tác thị niệm: ‘Ngã xuất gia học, bất hư bất không, hữu quả hữu báo, hữu cực an lạc (nhạc, nhạo), sinh chư thiện xứ nhi đắc trường thọ, thọ nhân tín thí (thi, dị, thỉ) y bị, ẩm thực (tự), sàng nhục, thang dược, lệnh chư thí chủ đắc đại phúc hựu, đắc đại quả báo, đắc đại quang minh giả. ’đương tác thị học. ”</p>
 <p class="viet">Ta sẽ nói cho các ngươi biết, không để cho các ngươi Sa-môn mà lại mất đạo Sa-môn. Các ngươi nếu muốn thành tựu phạm hạnh vô thượng thì thà ôm đống cây lớn đang phừng cháy hừng hẫy, hoặc ngồi, hoặc nằm. Việc ấy mặc dù vì thế mà phải chịu khổ sở, hoặc chết. Nhưng không phải do đó mà thân hoại mạng chung phải thẳng đến ác xứ hay sanh vào địa ngục. Nếu người ngu si phạm giới và không tinh tấn, sanh ra ác pháp bất thiện; không phải là phạm hạnh mà gọi là phạm hạnh, không phải là Sa-môn mà gọi là Sa-môn, hoặc ôm người con gái dòng Sát-lị, Bà-la-môn, Cư sĩ hoặc thợ thuyền, đang độ tuổi cường thạnh, tắm gội, xông hương thơm, mặc y phục sạch sẽ, dùng tràng hoa chuỗi ngọc trang sức thân thể, hoặc ngồi, hoặc nằm; người ngu si kia vì vậy mà lâu dài không thiện, không nghĩa, thọ quả báo ác pháp, khi thân hoại mạng chung thẳng đến cõi xấu, sanh vào địa ngục. Do đó, các ngươi hãy quán sát nghĩa này, quán sát nghĩa kia, quán sát cả hai nghĩa, và hãy suy nghĩ như thế này: ‘Ta xuất gia học đạo không phải vô ích, không phải luống không, mà có quả, có báo, có sự an lạc cùng cực, được sanh vào các thiện xứ để được trường thọ. Ta tiếp nhận áo chăn, đồ ăn uống, giường nệm, thuốc thang của người tín thí, làm cho các thí chủ được phước đức, đại quả báo, đại quang minh. Hãy nên học như vậy”.</p>
-<span class="kinh-cite">MA 5 - T26 0425b01–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma5/vi/tue_sy" target="_blank" rel="noopener">ma5/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 5 - T26 0425b01–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma5/vi/tue_sy" target="_blank" rel="noopener">ma5/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 Câu kết của lời giảng là <span class="han">當觀自義、觀彼義、觀兩義</span> <span class="hanviet-inline">(đương (đáng) quán (quan) tự nghĩa, quán bỉ nghĩa, quán lưỡng nghĩa)</span>: quán lợi ích của mình, của người, và của cả hai. Người xuất gia nhận vật cúng dường thì phải sống sao cho thí chủ được phước lớn; nếu không, chính vật cúng ấy thành gánh nặng.
@@ -98,7 +98,7 @@ Thứ tự ấy đi từ thân thể đến bốn vật dụng của người xu
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>
 <p class="viet">Khi dạy bài pháp này, sáu mươi vị Tỳ-kheo dứt sạch các lậu, giải thoát kiết sử. Sáu mươi Tỳ-kheo xả giới hoàn tục. Sao vậy? Vì sự giáo huấn của Thế Tôn rất sâu, rất khó, sự học đạo lại rất sâu rất khó.</p>
 <p class="viet">Phật dạy như thế. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 5 - T26 0427a03–a07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma5/vi/tue_sy" target="_blank" rel="noopener">ma5/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
+<span class="kinh-cite">MA 5 - T26 0427a03–a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma5/vi/tue_sy" target="_blank" rel="noopener">ma5/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_001" target="_blank" rel="noopener">CBETA T0026_001</a></span>
 </div></div>
 
 ## Giải thích
@@ -127,7 +127,7 @@ Thứ tự ấy đi từ thân thể đến bốn vật dụng của người xu
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Thuật ngữ:** [Tỳ-kheo](/tra-cuu/ty-kheo/) · [Sa-môn](/tra-cuu/sa-mon/) · [Trì giới](/tra-cuu/tri-gioi/) · [Ruộng phước](/tra-cuu/phuoc-dien/) · [Địa ngục](/tra-cuu/dia-nguc/) · [Lậu hoặc](/tra-cuu/lau-hoac/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-6=Mở đầu và câu hỏi đầu, ¶7=Lời giảng thứ nhất (trích), ¶8-25=sáu cặp đối chiếu còn lại (bảng), ¶26-27=Kết kinh -->
@@ -137,7 +137,7 @@ Thứ tự ấy đi từ thân thể đến bốn vật dụng của người xu
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 1, kinh số 5: [CBETA T0026_001](https://cbetaonline.dila.edu.tw/zh/T0026_001)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma5/vi/tue_sy](https://suttacentral.net/ma5/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma5/vi/tue_sy](https://suttacentral.net/ma5/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma5](https://suttacentral.net/ma5)
 - Pāḷi tương đương: AN7.72, [suttacentral.net/an7.72](https://suttacentral.net/an7.72)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

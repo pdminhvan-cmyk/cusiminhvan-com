@@ -254,7 +254,7 @@ Sau buổi vấn đáp, Visākha hoan hỷ tín thọ, đảnh lễ rồi đi th
 
 Theo danh mục tương đương của SuttaCentral, MN44 có bản song song Hán tạng là **Trung A-hàm 210 — Kinh Tỳ-kheo-ni Pháp Lạc** (<span class="deva" lang="pi-Deva">धम्मदिन्ना</span> *Dhammadinnā* dịch nghĩa là "Pháp Lạc"), cùng một số bản Tây Tạng và mảnh Sanskrit. Bài này đối chiếu chi tiết với **[MA210 — Kinh Tỳ-kheo-ni Pháp Lạc](/blog/ma210-kinh-ty-kheo-ni-phap-lac-phap-lac-ty-kheo-ni-kinh/)** (bản Hán, đã đăng trên site); các bản còn lại **chưa đối chiếu**.
 
-| Điểm | MN44 (Pāḷi) | MA210 (Hán — Tuệ Sỹ dịch) |
+| Điểm | MN44 (Pāḷi) | MA210 (Hán — HT. Thích Tuệ Sỹ dịch) |
 |---|---|---|
 | Người hỏi | **Nam** cư sĩ Visākha (upāsaka) | **Nữ** cư sĩ Tì-xá-khư (Ưu-bà-di) |
 | Người đáp | Tỷ-kheo-ni Dhammadinnā | Tỷ-kheo-ni Pháp Lạc |

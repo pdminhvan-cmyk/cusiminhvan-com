@@ -25,7 +25,7 @@ Kinh thuộc quyển 54, phẩm Đại phẩm (<span class="han">大品</span>) 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Xá-vệ quốc, tại thắng lâm Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Phật trú tại nước Xá-vệ, trong rừng Thắng lâm, vườn Cấp cô độc.</p>
-<span class="kinh-cite">MA 200 - T26 0763b02–b03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0763b02–b03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ác kiến "hành dục không bị chướng ngại"
@@ -36,7 +36,7 @@ A-lê-tra khởi một ác kiến (<span class="han">惡見</span>): thọ dụn
 <p class="han">爾時，阿梨吒比丘本伽陀婆梨，生如是惡見：「我知世尊如是說法，行欲者無障礙。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, A-lê-tra Tỳ-kheo bản Già-đà-bà-lê, sinh như thị ác kiến: “Ngã tri Thế Tôn như thị thuyết pháp, hành dục giả vô chướng ngại.”</p>
 <p class="viet">Bấy giờ, Tỳ-kheo A-lê-tra, trước kia là một người Già-đà-bà-lê, sanh ác kiến như vầy, ‘Tôi hiểu Đức Thế Tôn nói pháp như vầy, ‘Hành dục không bị chướng ngại.”</p>
-<span class="kinh-cite">MA 200 - T26 0763b03–b05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0763b03–b05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 Nghe vậy, các Tỳ-kheo tìm đến hỏi A-lê-tra có thật nói như thế không; ông khẳng định đúng là mình hiểu như vậy. Các Tỳ-kheo liền khiển trách, nhắc rằng Thế Tôn đã "dùng vô lượng phương tiện" nói dục có chướng ngại, và khuyên ông xả bỏ ác kiến.
@@ -45,7 +45,7 @@ Nghe vậy, các Tỳ-kheo tìm đến hỏi A-lê-tra có thật nói như th�
 <p class="han">汝莫作是說，莫誣謗世尊，誣謗世尊者不善，世尊亦不如是說。阿梨吒！欲有障礙，世尊無量方便說欲有障礙。阿梨吒！汝可速捨此惡見也。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ mạc tác thị thuyết, mạc vu báng Thế Tôn, vu báng Thế Tôn giả bất thiện, Thế Tôn diệc bất như thị thuyết. A-lê-tra! Dục hữu chướng ngại, Thế Tôn vô lượng phương tiện thuyết dục hữu chướng ngại. A-lê-tra! Nhữ khả tốc xả thử ác kiến dã.”</p>
 <p class="viet">“Thầy chớ nói như vậy; chớ xuyên tạc Đức Thế Tôn. Xuyên tạc Đức Thế Tôn là không tốt. Đức Thế Tôn cũng không nói như vậy. Này A-lê-tra, dục có chướng ngại. Đức Thế Tôn đã dùng vô lượng phương tiện để nói dục có chướng ngại. Này A-lê-tra, thầy nên xả bỏ ác kiến ấy đi.”</p>
-<span class="kinh-cite">MA 200 - T26 0763b09–b12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0763b09–b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 Dù bị khiển trách, A-lê-tra vẫn ngoan cố chấp chặt ác kiến, lặp lại ba lần: "Đây là điều chân thật, ngoài ra là hư vọng."
@@ -54,7 +54,7 @@ Dù bị khiển trách, A-lê-tra vẫn ngoan cố chấp chặt ác kiến, l�
 <p class="han">阿梨吒比丘為諸比丘所訶已，如此惡見其強力執，而一向說：「此是真實，餘者虛妄。」如是再三。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-lê-tra Tỳ-kheo vị chư Tỳ-kheo sở ha dĩ, như thử ác kiến kỳ cường lực chấp, nhi nhất hướng thuyết: “Thử thị chân thật, dư giả hư vọng.” Như thị tái tam.</p>
 <p class="viet">Tỳ-kheo A-lê-tra bị các Tỳ-kheo khiển trách, nhưng vẫn cố chấp ác kiến của mình và nhất quyết nói, ‘Đây là điều chân thật, ngoài ra là hư vọng.’ Và lặp lại ba lần như vậy.</p>
-<span class="kinh-cite">MA 200 - T26 0763b12–b14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0763b12–b14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Chúng Tỳ-kheo bạch Phật
@@ -65,7 +65,7 @@ Không khuyên được, chúng Tỳ-kheo đứng dậy ra về, đến chỗ Ph
 <p class="han">眾多比丘不能令阿梨吒比丘捨此惡見，從坐起去，往詣佛所，稽首佛足，却坐一面，白曰：</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chúng đa Tỳ-kheo bất năng lệnh A-lê-tra Tỳ-kheo xả thử ác kiến, tùng tọa khởi khứ, vãng nghệ Phật sở, khể thủ Phật túc, khước tọa nhất diện, bạch viết:</p>
 <p class="viet">Chúng Tỳ-kheo không thể khuyên Tỳ-kheo A-lê-tra xả bỏ ác kiến ấy, liền đứng dậy ra về. Họ đến chỗ Phật, cúi đầu đảnh lễ sát chân Phật, rồi ngồi sang một bên bạch rằng:</p>
-<span class="kinh-cite">MA 200 - T26 0763b14–b17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0763b14–b17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Phật cho gọi A-lê-tra
@@ -77,7 +77,7 @@ Nghe xong, Thế Tôn sai một Tỳ-kheo đi gọi A-lê-tra. Vị ấy vâng l
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn vấn viết: “A-lê-tra! Thật như thị thuyết: ‘Ngã tri Thế Tôn như thị thuyết pháp: “Hành dục giả vô chướng ngại.” Da?’” A-lê-tra đáp viết: “Thế Tôn! Ngã thật tri Thế Tôn như thị thuyết pháp: ‘Hành dục giả vô chướng ngại.’”</p>
 <p class="viet">“Này A-lê-tra, có thật chăng ngươi có nói như vầy: Tôi hiểu pháp mà Đức Thế Tôn nói là như vầy, hành dục không bị chướng ngại?”</p>
 <p class="viet">“Bạch Thế Tôn, thật sự con hiểu pháp mà Đức Thế Tôn nói là như vầy: Hành dục không bị chướng ngại.”</p>
-<span class="kinh-cite">MA 200 - T26 0763c05–c08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0763c05–c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Phật khiển trách — tám ảnh dụ về dục
@@ -88,7 +88,7 @@ Thế Tôn vặn lại: A-lê-tra nghe từ miệng ai mà hiểu pháp Ngài nh
 <p class="han">世尊訶曰：「阿梨吒！汝云何知我如是說法？汝從何口聞我如是說法？汝愚癡人！我不一向說，汝一向說耶？汝愚癡人！聞諸比丘共訶，汝時應如法答：『我今當問諸比丘也。』」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn ha viết: “A-lê-tra! Nhữ vân hà tri ngã như thị thuyết pháp? Nhữ tùng hà khẩu văn ngã như thị thuyết pháp? Nhữ ngu si nhân! Ngã bất nhất hướng thuyết, nhữ nhất hướng thuyết da? Nhữ ngu si nhân! Văn chư Tỳ-kheo cộng ha, nhữ thời ưng như pháp đáp: ‘Ngã kim đương vấn chư Tỳ-kheo dã.’”</p>
 <p class="viet">“Này A-lê-tra, bằng cách nào mà ngươi hiểu pháp mà Ta nói là như vậy? Ngươi nghe từ miệng người nào nói phpá Ta thuyết là như vậy? Này người ngu si kia, Ta không nói một chiều mà ngươi lại nói một chiều chăng? Khi nghe các Tỳ-kheo khiển trách, ngươi khi ấy phải đúng như pháp mà trả lời. Nay để Ta hỏi lại các Tỳ-kheo đã.”</p>
-<span class="kinh-cite">MA 200 - T26 0763c08–c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0763c08–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 Các Tỳ-kheo thưa "không" — họ không hiểu như A-lê-tra. Thế Tôn hỏi vậy các ông hiểu thế nào, và họ nhắc lại **tám ảnh dụ** Ngài từng dùng để nói dục có chướng ngại:
@@ -106,7 +106,7 @@ Các Tỳ-kheo thưa "không" — họ không hiểu như A-lê-tra. Thế Tôn 
 <p class="han">諸比丘答曰：「我等知世尊如是說法：『欲有障礙。』世尊說欲有障礙也。欲如骨鏁，世尊說欲如骨鏁也。欲如肉臠，世尊說欲如肉臠也。欲如把炬，世尊說欲如把炬也。欲如火坑，世尊說欲如火坑也。欲如毒蛇，世尊說欲如毒蛇也。欲如夢，世尊說欲如夢也。欲如假借，世尊說欲如假借也。欲如樹果，世尊說欲如樹果也。我等知世尊如是說法。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Tỳ-kheo đáp viết: “Ngã đẳng tri Thế Tôn như thị thuyết pháp: ‘Dục hữu chướng ngại.’ Thế Tôn thuyết dục hữu chướng ngại dã. Dục như cốt tỏa, Thế Tôn thuyết dục như cốt tỏa dã. Dục như nhục luyến, Thế Tôn thuyết dục như nhục luyến dã. Dục như bả cự, Thế Tôn thuyết dục như bả cự dã. Dục như hỏa khanh, Thế Tôn thuyết dục như hỏa khanh dã. Dục như độc xà, Thế Tôn thuyết dục như độc xà dã. Dục như mộng, Thế Tôn thuyết dục như mộng dã. Dục như giả tá, Thế Tôn thuyết dục như giả tá dã. Dục như thụ quả, Thế Tôn thuyết dục như thụ quả dã. Ngã đẳng tri Thế Tôn như thị thuyết pháp.”</p>
 <p class="viet">“Bạch Thế Tôn, chúng con hiểu pháp mà Thế Tôn nói là như vầy: ‘Dục có chướng ngại, Thế Tôn nói dục có chướng ngại. Dục như bộ xương khô, Thế Tôn nói dục như bộ xương khô. Dục như miếng thịt, Thế Tôn nói dục như miếng thịt. Dục như bó đuốc, Thế Tôn nói dục như cây đuốc trong tay. Dục như hầm lửa, Thế Tôn nói dục như hầm lửa. Dục như rắn độc, Thế Tôn nói dục như rắn độc. Dục như mộng, Thế Tôn nói dục như mộng. Dục như đồ vay mượn, Thế Tôn nói dục như đồ vay mượn. Dục như trái cây, Thế Tôn nói dục như trái cây.’ Chúng con hiểu pháp mà Thế Tôn nói là như vậy.”</p>
-<span class="kinh-cite">MA 200 - T26 0763c15–c23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0763c15–c23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 Thế Tôn khen "Lành thay!" và xác nhận chính Ngài cũng nói đúng tám ảnh dụ ấy. Rồi Ngài chỉ rõ: riêng A-lê-tra "tiếp thọ và lãnh hội nghĩa và văn điên đảo", nên xuyên tạc Ngài, tự gây thương hại, có phạm có tội — một đại tội mà các bậc phạm hạnh có trí không hoan hỷ.
@@ -115,7 +115,7 @@ Thế Tôn khen "Lành thay!" và xác nhận chính Ngài cũng nói đúng tá
 <p class="han">世尊歎曰：「善哉！善哉！汝等知我如是說法。然此阿梨吒愚癡之人，顛倒受解義及文也。彼因自顛倒受解故，誣謗於我，為自傷害，有犯有罪，諸智梵行者所不憙也，而得大罪。汝愚癡人！知有此惡不善處也。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn thán viết: “Thiện tai! Thiện tai! Nhữ đẳng tri ngã như thị thuyết pháp. Nhiên thử A-lê-tra ngu si chi nhân, điên đảo thọ giải nghĩa cập văn dã. Bỉ nhân tự điên đảo thọ giải cố, vu báng ư ngã, vi tự thương hại, hữu phạm hữu tội, chư trí phạm hạnh giả sở bất hí dã, nhi đắc đại tội. Nhữ ngu si nhân! Tri hữu thử ác bất thiện xứ dã.”</p>
 <p class="viet">“Lành thay! Lành thay, các Tỳ-kheo! Các ngươi hiểu pháp Ta nói như vậy. Nhưng A-lê-tra ngu si này tiếp thọ và lãnh hội nghĩa và văn điên đảo. Người ấy nhân tiếp thọ và lãnh hội nghĩa và văn điên đảo cho nên xuyên tạc Ta, để tự gây thương hại cho mình. Có phạm, có tội. Đó là điều mà các đồng phạm hạnh có trí không hoan hỷ, và là một đại tội. Này người ngu si kia, ngươi có biết chỗ ác bất thiện này chăng?”</p>
-<span class="kinh-cite">MA 200 - T26 0764a02–a06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0764a02–a06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 ## A-lê-tra im lặng
@@ -126,7 +126,7 @@ Bị quở ngay mặt, A-lê-tra rầu rĩ, cúi đầu im lặng, không lời 
 <p class="han">於是，阿梨吒比丘為世尊面訶責已，內懷憂慼，低頭默然，失辯無言，如有所伺。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, A-lê-tra Tỳ-kheo vi Thế Tôn diện ha trách dĩ, nội hoài ưu thích, đê đầu mặc nhiên, thất biện vô ngôn, như hữu sở tứ.</p>
 <p class="viet">Tỳ-kheo A-lê-tra bị Đức Thế Tôn khiển trách ngay mặt, trong lòng rầu rĩ, cúi đầu im lặng, không lời để biện bạch, suy nghĩ mông lung.</p>
-<span class="kinh-cite">MA 200 - T26 0764a06–a08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0764a06–a08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Hiểu pháp điên đảo — mười hai bộ loại giáo pháp
@@ -137,7 +137,7 @@ Thế Tôn phân tích vì sao có người học pháp mà vẫn hại mình. K
 <p class="han">「若我所說法盡具解義者，當如是受持。若我所說法不盡具解義者，便當問我及諸智梵行者。所以者何？或有癡人，顛倒受解義及文也，彼因自顛倒受解故，如是如是知彼法，謂正經、歌詠、記說、偈他、因緣、撰錄、本起、此說、生處、廣解、未曾有法及說義，彼諍知此義，不受解脫知此義，彼所為知此法，不得此義，但受極苦，唐自疲勞。所以者何？彼以顛倒受解法故。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhược ngã sở thuyết pháp tận cụ giải nghĩa giả, đương như thị thọ trì. Nhược ngã sở thuyết pháp bất tận cụ giải nghĩa giả, tiện đương vấn ngã cập chư trí phạm hạnh giả. Sở dĩ giả hà? Hoặc hữu si nhân, điên đảo thọ giải nghĩa cập văn dã, bỉ nhân tự điên đảo thọ giải cố, như thị như thị tri bỉ pháp, vị chính kinh, ca vịnh, ký thuyết, kệ-tha, nhân duyên, soạn lục, bản khởi, thử thuyết, sinh xứ, quảng giải, vị tằng hữu pháp cập thuyết nghĩa, bỉ tránh tri thử nghĩa, bất thọ giải thoát tri thử nghĩa, bỉ sở vi tri thử pháp, bất đắc thử nghĩa, đãn thọ cực khổ, đường tự bì lao. Sở dĩ giả hà? Bỉ dĩ điên đảo thọ giải pháp cố.</p>
 <p class="viet">“Nếu pháp Ta nói mà ý nghĩa được hiểu biết đầy đủ, tường tận thì nên thọ trì đúng như vậy. Nếu pháp Ta nói mà ý nghĩa không được hiểu biết đầy đủ, tường tận thì phải hỏi lại Ta hay các đồng phạm hạnh có trí. Vì sao? Hoặc có người ngu si ghi nhớ và hiểu biết điên đảo văn và nghĩa. Chúng do tự mình hiểu biết điên đảo và ghi nhớ điên đảo mà biết pháp kia như vậy như vậy, tức chánh kinh, ca vịnh, ký thuyết, kệ-tha, nhân duyên, soạn lục, bản khởi, thử thuyết, sanh xứ, quảng giải, vị tằng hữu pháp và thuyết nghĩa. Chúng vì tranh luận mà biết nghĩa này, chứ không vì giải thoát mà biết nghĩa này. Chúng biết pháp này vì mục đích ấy nên không đạt đến nghĩa này, chỉ chuốc lấy cực khổ luống công, tự gây phiền nhọc. Vì sao? Vì chúng ghi nhớ và hiểu pháp một cách điên đảo.</p>
-<span class="kinh-cite">MA 200 - T26 0764a10–a18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0764a10–a18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ví dụ con rắn: nắm pháp đúng và sai
@@ -154,7 +154,7 @@ Người hiểu điên đảo như kẻ muốn bắt rắn mà túm ngay lưng r
 <p class="han">「譬若如人，欲得捉蛇，便行求蛇。彼求蛇時，行野林間，見極大蛇，便前以手捉其腰中，蛇迴舉頭，或蜇手足及餘支節。彼人所為求取捉蛇，不得此義，但受極苦，唐自疲勞。所以者何？以不善解取蛇法故。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thí nhược như nhân, dục đắc tróc xà, tiện hành cầu xà. Bỉ cầu xà thời, hành dã lâm gian, kiến cực đại xà, tiện tiền dĩ thủ tróc kỳ yêu trung, xà hồi cử đầu, hoặc triết thủ túc cập dư chi tiết. Bỉ nhân sở vi cầu thủ tróc xà, bất đắc thử nghĩa, đãn thọ cực khổ, đường tự bì lao. Sở dĩ giả hà? Dĩ bất thiện giải thủ xà pháp cố.</p>
 <p class="viet">“Cũng như có người muốn bắt được rắn, bèn đi tìm rắn. Khi đi tìm rắn, nó đi vào rừng hoang. Thấy con rắn rất lớn, người ấy liền bước tới, dùng tay nắm lấy lưng rắn. Con rắn ngóc đầu quay lại, hoặc mổ vào tay, chân, hoặc các chi thể khác. Nó làm công việc tìm bắt rắn, nhưng không đạt được mục đích, chỉ chuốc lấy cực khổ luống công, tự gây phiền nhọc. Vì sao? Vì không biết rõ phương pháp bắt rắn.</p>
-<span class="kinh-cite">MA 200 - T26 0764a18–a23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0764a18–a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 2. Nắm đúng — như dùng gậy sắt đè đầu rắn
@@ -165,7 +165,7 @@ Ngược lại, thiện gia nam tử "ghi nhớ và hiểu biết nghĩa và vă
 <p class="han">「譬若如人，欲得捉蛇，便行求蛇。彼求蛇時，手執鐵杖，行野林間，見極大蛇，先以鐵杖押彼蛇頂，手捉其頭，彼蛇雖反尾迴，或纏手足及餘支節，然不能蜇。彼人所為求取捉蛇，而得此義，不受極苦，亦不疲勞。所以者何？彼以善解取蛇法故。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thí nhược như nhân, dục đắc tróc xà, tiện hành cầu xà. Bỉ cầu xà thời, thủ chấp thiết trượng, hành dã lâm gian, kiến cực đại xà, tiên dĩ thiết trượng áp bỉ xà đỉnh, thủ tróc kỳ đầu, bỉ xà tuy phản vĩ hồi, hoặc triền thủ túc cập dư chi tiết, nhiên bất năng triết. Bỉ nhân sở vi cầu thủ tróc xà, nhi đắc thử nghĩa, bất thọ cực khổ, diệc bất bì lao. Sở dĩ giả hà? Bỉ dĩ thiện giải thủ xà pháp cố.</p>
 <p class="viet">“Cũng như có người muốn bắt được rắn, bèn đi tìm rắn. Khi đi tìm rắn, người ấy tay cầm gậy sắt, đi trong rừng hoang. Thấy một con rắn rất lớn, người ấy liền lấy gậy sắt đè lên đầu con rắn, rồi lấy tay nắm đầu nó. Con rắn kia tuy ngoặt đuôi lại, hoặc quấn tay chân, hoặc các chi thể khác, nhưng không thể mổ. Người kia làm như vậy để tìm bắt rắn và đạt được mục đích, không chuốc lấy cực khổ luống công, cũng không tự gây phiền nhọc. Vì sao? Vì người ấy khéo biết cách bắt rắn.</p>
-<span class="kinh-cite">MA 200 - T26 0764b06–b12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0764b06–b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma200-bat-ran-v1.webp" alt="Minh hoạ: người khéo dùng gậy sắt đè đầu một con rắn lớn trong rừng hoang, nắm đúng đầu rắn nên rắn quấn tay chân cũng không mổ được" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -178,7 +178,7 @@ Thế Tôn nói Ngài "thường nói thí dụ chiếc bè, là để biết x�
 <p class="han">猶如山水甚深極廣，長流駛疾，多有所漂，其中無舡，亦無橋梁。或有人來，而於彼岸有事欲度，彼求度時，而作是念：『今此山水甚深極廣，長流駛疾，多有所漂，其中無舡亦無橋梁而可度者，我於彼岸有事欲度，當以何方便，令我安隱至彼岸耶？』復作是念：『我今寧可於此岸邊收聚草木，縛作椑栰，乘之而度。』彼便岸邊收聚草木，縛作椑栰，乘之而度，安隱至彼。便作是念：『今我此栰多有所益，乘此栰已，令我安隱，從彼岸來，度至此岸，我今寧可以著右肩或頭戴去。』彼便以栰著右肩上或頭戴去。於意云何？彼作如是竟，能為栰有所益耶？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như sơn thủy thậm thâm cực quảng, trường lưu sử tật, đa hữu sở phiêu, kỳ trung vô hang, diệc vô kiều lương. Hoặc hữu nhân lai, nhi ư bỉ ngạn hữu sự dục độ, bỉ cầu độ thời, nhi tác thị niệm: ‘Kim thử sơn thủy thậm thâm cực quảng, trường lưu sử tật, đa hữu sở phiêu, kỳ trung vô hang diệc vô kiều lương nhi khả độ giả, ngã ư bỉ ngạn hữu sự dục độ, đương dĩ hà phương tiện, lệnh ngã an ổn chí bỉ ngạn da?’ Phục tác thị niệm: ‘Ngã kim ninh khả ư thử ngạn biên thu tụ thảo mộc, phược tác □ □, thừa chi nhi độ.’ Bỉ tiện ngạn biên thu tụ thảo mộc, phược tác □ □, thừa chi nhi độ, an ổn chí bỉ. Tiện tác thị niệm: ‘Kim ngã thử □ đa hữu sở ích, thừa thử □ dĩ, lệnh ngã an ổn, tùng bỉ ngạn lai, độ chí thử ngạn, ngã kim ninh khả dĩ trước hữu kiên hoặc đầu đái khứ.’ Bỉ tiện dĩ □ trước hữu kiên thượng hoặc đầu đái khứ. Ư ý vân hà? Bỉ tác như thị cánh, năng vi □ hữu sở ích da?”</p>
 <p class="viet">“Ví như, con nước từ núi đổ xuống, rất sâu, rất mênh mông, chảy xiết và cuốn trôi nhiều thứ. Ở khoảng giữa đó không có thuyền, bè, cũng không có cầu ngang. Một người đi đến, có việc ở bờ bên kia nên cần phải qua. Người ấy bèn nghĩ rằng, ‘Ở đây con nước từ trên núi chảy xuống, rất sâu, rất mênh mông, chảy xiết và cuốn trôi rất nhiều thứ. Ở khoảng giữa không có thuyền bè, cũng không có cầu ngang để có thể qua. Ta có công việc ở bờ bên kia cần phải qua. Cần phải dùng phương tiện gì để ta đến bờ bên kia được yên ổn?’ Rồi người ấy tự suy nghĩ, ‘Nay ở bờ bên này, ta hãy góp nhặt cỏ, cây, cột lại làm bè để bơi qua.’ Người ấy bèn ở bên bờ bên này góp nhặt cỏ cây, cột lại làm bè, rồi bơi qua. Đến bờ bên kia được yên ổn, người ấy tự nghĩ rằng, ‘Chiếc bè này có nhiều lợi ích. Nhờ nó mà ta đã yên ổn bơi từ bờ bên kia đến bờ bên này. Nay ta hãy vác nó lên vai phải, hoặc đội trên đầu mà đi.’ Người ấy bèn vác lên vai phải, hoặc trên đầu mà mang đi. Ý các ngươi nghĩ sao? Người ấy làm như vậy, có lợi ích gì đối với chiếc bè không?”</p>
-<span class="kinh-cite">MA 200 - T26 0764b21–0764c04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0764b21–0764c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 Qua sông rồi mà vác bè lên vai, đội trên đầu mang đi thì vô ích; người khôn sẽ thả bè lại xuống nước hoặc để trên bờ rồi đi. Pháp cũng vậy.
@@ -187,7 +187,7 @@ Qua sông rồi mà vác bè lên vai, đội trên đầu mang đi thì vô íc
 <p class="han">「彼人云何為栰所作能有益耶？彼人作是念：『今我此栰多有所益，乘此栰已，令我安隱，從彼岸來，度至此岸。我今寧可更以此栰還著水中，或著岸邊而捨去耶？』彼人便以此栰還著水中，或著岸邊捨之而去。於意云何？彼作如是，為栰所作能有益耶？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Bỉ nhân vân hà vi □ sở tác năng hữu ích da? Bỉ nhân tác thị niệm: ‘Kim ngã thử □ đa hữu sở ích, thừa thử □ dĩ, lệnh ngã an ổn, tùng bỉ ngạn lai, độ chí thử ngạn. Ngã kim ninh khả cánh dĩ thử □ hoàn trước thủy trung, hoặc trước ngạn biên nhi xả khứ da?’ Bỉ nhân tiện dĩ thử □ hoàn trước thủy trung, hoặc trước ngạn biên xả chi nhi khứ. Ư ý vân hà? Bỉ tác như thị, vi □ sở tác năng hữu ích da?”</p>
 <p class="viet">“Người ấy phải làm thế nào mới có thể có lợi ích đối với chiếc bè? Người ấy nghĩ như vầy, ‘Chiếc bè này có nhiều lợi ích, nhờ nó mà ta an ổn từ bờ bên kia đến bờ này. Nay ta có nên thả chiếc bè này trở lại trong nước, hoặc để nó trên bờ rồi bỏ đi chăng?’ Người ấy mang chiếc bè này thả lại trong nước, hoặc để nó bên bờ rồi bỏ đi. Ý các ngươi nghĩ sao? Người ấy làm như vậy, có thể có lợi ích đối với chiếc bè chăng?”</p>
-<span class="kinh-cite">MA 200 - T26 0764c05–c11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0764c05–c11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 Từ đó Thế Tôn rút ra lời then chốt: ngay **chánh pháp còn phải xả bỏ, huống là phi pháp**.
@@ -196,7 +196,7 @@ Từ đó Thế Tôn rút ra lời then chốt: ngay **chánh pháp còn phải 
 <p class="han">「如是。我為汝等長夜說栰喻法，欲令棄捨，不欲令受。若汝等知我長夜說栰喻法者，當以捨是法，況非法耶？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị. Ngã vị nhữ đẳng trường dạ thuyết □ dụ pháp, dục lệnh khí xả, bất dục lệnh thọ. Nhược nhữ đẳng tri ngã trường dạ thuyết □ dụ pháp giả, đương dĩ xả thị pháp, huống phi pháp da?</p>
 <p class="viet">“Cũng vậy, Ta thường nói cho các ngươi nghe về thí dụ chiếc bè là để cho các ngươi biết mà xả bỏ, chứ không phải để chấp thủ. Nếu các ngươi biết thí dụ về chiếc bè mà Ta thường nói, đối với pháp còn phải xả bỏ huống là phi pháp chăng?</p>
-<span class="kinh-cite">MA 200 - T26 0764c12–c14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0764c12–c14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Sáu kiến xứ
@@ -207,7 +207,7 @@ Thế Tôn nêu **sáu kiến xứ** (<span class="han">六見處</span> <span c
 <p class="han">「復次，有六見處。云何為六？比丘者，所有色，過去、未來、現在，或內或外，或精或麤，或妙或不妙，或近或遠，彼一切非我有，我非彼有，亦非是神，如是慧觀，知其如真。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Phục thứ, hữu lục kiến xứ. Vân hà vi lục? Tỳ-kheo giả, sở hữu sắc, quá khứ, vị lai, hiện tại, hoặc nội hoặc ngoại, hoặc tinh hoặc thô, hoặc diệu hoặc bất diệu, hoặc cận hoặc viễn, bỉ nhất thiết phi ngã hữu, ngã phi bỉ hữu, diệc phi thị thần, như thị tuệ quán, tri kỳ như chân.</p>
 <p class="viet">“Lại nữa, có sáu kiến xứ. Những gì là sáu? Tỳ-kheo đối với những gì thuộc về sắc, hoặc quá khứ, vị lai, hiện tại, hoặc nội, hoặc ngoại, hoặc tinh, hoặc thô, hoặc diệu, hoặc bất diệu, hoặc gần, hoặc xa; tất cả những sắc ấy không phải là sở hữu của ta, ta không là sở hữu của sắc ấy, nó cũng không phải là tự ngã.</p>
-<span class="kinh-cite">MA 200 - T26 0764c15–c18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0764c15–c18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Khuôn chung: bốn trường hợp sợ hãi
@@ -222,7 +222,7 @@ Người nghĩ "cái kia trước đây không có; giả thiết có nhưng tô
 <p class="han">世尊答曰：「比丘者，如是見、如是說，彼或昔時無，設有我不得。彼如是見、如是說，憂慼煩勞，啼哭椎胸而發狂癡。比丘！如是因內有恐怖也。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn đáp viết: “Tỳ-kheo giả, như thị kiến, như thị thuyết, bỉ hoặc tích thời vô, thiết hữu ngã bất đắc. Bỉ như thị kiến, như thị thuyết, ưu thích phiền lao, đề khốc chuy hung nhi phát cuồng si. Tỳ-kheo! Như thị nhân nội hữu khủng bố dã.”</p>
 <p class="viet">“Tỳ-kheo, thấy như vầy, nói như vầy, ‘Cái kia trước đây hoặc giả không có; giả thiết nó có nhưng tôi không đạt được.’ Và do thấy như vậy, nói như vậy, người ấy ưu sầu, phiền muộn, khóc lóc, đấm ngực, phát cuồng si. Này Tỳ-kheo, như vậy là nhân bên trong mà có sợ hãi.”</p>
-<span class="kinh-cite">MA 200 - T26 0765a02–a05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0765a02–a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 2. Nhân bên trong — không sợ hãi
@@ -237,7 +237,7 @@ Người ôm tà kiến "đây là tự ngã, đây là thế gian, đây là ta
 <p class="han">世尊答曰：「比丘者，如是見、如是說，此是神，此是世，此是我，我當後世有。彼如是見、如是說，或遇如來，或遇如來弟子，聰明智慧而善言語，成就智慧。彼或如來，或如來弟子，滅一切自身故說法，捨離一切漏、一切我、我所作，滅慢使故說法，彼或如來，或如來弟子，滅一切自身故說法，捨離一切漏、一切我、我所作，滅慢使故說法時，憂慼煩勞，啼哭椎胸而發狂癡，如是說，我斷壞不復有。所以者何？彼比丘所謂長夜不可愛、不可樂、不可意念，比丘多行彼便憂慼煩勞，啼哭椎胸而發狂癡。比丘！如是因外有恐怖也。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn đáp viết: “Tỳ-kheo giả, như thị kiến, như thị thuyết, thử thị thần, thử thị thế, thử thị ngã, ngã đương hậu thế hữu. Bỉ như thị kiến, như thị thuyết, hoặc ngộ Như Lai, hoặc ngộ Như Lai đệ tử, thông minh trí tuệ nhi thiện ngôn ngữ, thành tựu trí tuệ. Bỉ hoặc Như Lai, hoặc Như Lai đệ tử, diệt nhất thiết tự thân cố thuyết pháp, xả ly nhất thiết lậu, nhất thiết ngã, ngã sở tác, diệt mạn sử cố thuyết pháp, bỉ hoặc Như Lai, hoặc Như Lai đệ tử, diệt nhất thiết tự thân cố thuyết pháp, xả ly nhất thiết lậu, nhất thiết ngã, ngã sở tác, diệt mạn sử cố thuyết pháp thời, ưu thích phiền lao, đề khốc chuy hung nhi phát cuồng si, như thị thuyết, ngã đoạn hoại bất phục hữu. Sở dĩ giả hà? Bỉ Tỳ-kheo sở vị trường dạ bất khả ái, bất khả lạc, bất khả ý niệm, Tỳ-kheo đa hành bỉ tiện ưu thích phiền lao, đề khốc chuy hung nhi phát cuồng si. Tỳ-kheo! Như thị nhân ngoại hữu khủng bố dã.”</p>
 <p class="viet">“Tỳ-kheo, thấy như vầy, nói như vầy, ‘Đây là tự ngã, đây là thế gian, đây là ta, ta sẽ hiện hữu ở đời sau.’ Và do thấy như vậy, nói như vậy, mà hoặc giả gặp Như Lai hay đệ tử của Như Lai, thông minh trí tuệ nói năng khéo léo, thành tựu trí tuệ. Và bấy giờ Như Lai, hoặc đệ tử của Như Lai nói pháp khiến diệt trừ hết tất cả tự thân, đểkhiến xả ly tất cả lậu, tất cả ngã và sở tác của ngã; diệt kiết sử kiêu mạn; vì vậy cho nên nói pháp. Người ấy được nghe Như Lai hoặc đệ tử của Như Lai nói pháp khiến diệt tất cả tự thân cho nên nói pháp, khiến xả ly tất cả lậu, tất cả ngã và sở tác của ngã, diệt kiết sử kiêu mạn; vì vậy cho nên nói pháp. Nghe vậy, nó bèn ưu sầu, phiền muộn, khóc lóc, đấm ngực, phát si cuồng nói như vầy, ‘Ta sẽ đoạn hoại, không còn tái sanh nữa.’ Vì sao vậy? Này Tỳ-kheo, vì người ấy trong một thời gian dài, hằng sống với những điều không khả ái, không khả lạc, không xứng ý niệm ấy, cho nên nó ưu sầu, phiền muộn, khóc lóc, đấm ngực, phát si cuồng. Này Tỳ-kheo, như vậy là nhân bên ngoài mà có sợ hãi.”</p>
-<span class="kinh-cite">MA 200 - T26 0765a14–a26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0765a14–a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 4. Nhân bên ngoài — không sợ hãi
@@ -261,7 +261,7 @@ Thế Tôn khen chúng Tỳ-kheo rồi hỏi gạn **bốn điều**, đáp đ�
 <p class="han">於是，世尊歎諸比丘曰：「善哉！善哉！比丘受如是所可受，受已，不生憂慼，不煩勞，不啼哭，不椎胸，不發狂癡。汝等見所受所可受，不生憂慼，不煩勞，不啼哭，不椎胸，不發狂癡耶？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Thế Tôn thán chư Tỳ-kheo viết: “Thiện tai! Thiện tai! Tỳ-kheo thọ như thị sở khả thọ, thọ dĩ, bất sinh ưu thích, bất phiền lao, bất đề khốc, bất chuy hung, bất phát cuồng si. Nhữ đẳng kiến sở thọ sở khả thọ, bất sinh ưu thích, bất phiền lao, bất đề khốc, bất chuy hung, bất phát cuồng si da?”</p>
 <p class="viet">“Lành thay! Lành thay! Tỳ-kheo, ngươi có thể chấp thủ những điều có thể được chấp thủ như vậy, mà sau khi chấp thủ lại không sanh ưu sầu, không phiền muộn, không khóc lóc, không đấm ngực, không phát cuồng si. Nhưng, các ngươi thấy có cái có thể chấp thủ nào mà khi được chấp thủ ấy lại không sanh ưu sầu, không phiền muộn, không khóc lóc, không đấm ngực, không phát si cuồng chăng?”</p>
-<span class="kinh-cite">MA 200 - T26 0765b14–b19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0765b14–b19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 Cuối cùng Ngài vạch gốc: "do tự ngã mà có ta, không có tự ngã thì không có ta" — mà cả tự ngã lẫn sở hữu của tự ngã đều "không thể bắt được, không thể khái niệm được", nên kiến xứ cùng kết sử tùy miên trong tâm cũng vậy; đúng là cảnh "đầy đủ để nói về kiến và tương tục bởi kiến" như A-lê-tra.
@@ -270,7 +270,7 @@ Cuối cùng Ngài vạch gốc: "do tự ngã mà có ta, không có tự ngã 
 <p class="han">世尊歎曰：「善哉！善哉！所謂因神故有我，無神見無我，是為神、神所有，不可得、不可施設，及心中有見處、結著、諸使亦不可得，不可施設。比丘！非為具足說見及見所相續，猶如阿梨吒比丘本為伽陀婆利耶？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn thán viết: “Thiện tai! Thiện tai! Sở vị nhân thần cố hữu ngã, vô thần kiến vô ngã, thị vi thần, thần sở hữu, bất khả đắc, bất khả thí thiết, cập tâm trung hữu kiến xứ, kết trước, chư sử diệc bất khả đắc, bất khả thí thiết. Tỳ-kheo! Phi vi cụ túc thuyết kiến cập kiến sở tương tục, do như A-lê-tra Tỳ-kheo bản vi già đà bà lợi da?”</p>
 <p class="viet">“Lành thay! Lành thay! Nói là do tự ngã mà có ta, không có tự ngã thì không có ta. Nếu tự ngã và sở hữu của tự ngã, đều không thể bắt được, không thể khái niệm được, thì kiến xứ ràng buộc với kết sử tùy miên ở trong tâm, cũng không thể bắt được, cũng không thể khái niệm được. Này Tỳ-kheo, như vậy há không phải là đầy đủ để nói về kiến và tương tục bởi kiến, như là Tỳ-kheo A-lê-tra, vốn là một người Già-đà-bà-lê chăng?”</p>
-<span class="kinh-cite">MA 200 - T26 0765b27–0765c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0765b27–0765c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Năm tên bậc giải thoát: băng hào, vượt hào, phá thành, không cửa, gương Thánh trí
@@ -281,7 +281,7 @@ Thế Tôn nhắc lại **sáu kiến xứ** một lần nữa (cùng khung trê
 <p class="han">「所有比丘，此六見處不見是神，亦不見神所有，彼如是不見已，便不受此世，不受此世已，便無恐怖，因不恐怖已，便得般涅槃，生已盡，梵行已立，所作已辦，不更受有，知如真。是謂比丘度壍、過壍、破墎、無門、聖智慧鏡。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Sở hữu Tỳ-kheo, thử lục kiến xứ bất kiến thị thần, diệc bất kiến thần sở hữu, bỉ như thị bất kiến dĩ, tiện bất thọ thử thế, bất thọ thử thế dĩ, tiện vô khủng bố, nhân bất khủng bố dĩ, tiện đắc Bát-niết-bàn, sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh thọ hữu, tri như chân. Thị vị Tỳ-kheo độ tiệm, quá tiệm, phá □, vô môn, thánh trí tuệ kính.</p>
 <p class="viet">“Này Tỳ-kheo, những gì thuộc về sáu kiến xứ ấy mà thấy không phải là sở hữu của ta, ta không phải là sở hữu của chúng, cũng không phải là thần ngã, và do không kiến chấp như vậy, nên không chấp thủ thế gian này. Do không chấp thủ thế gian này nên không có sợ hãi. Do không sợ hãi mà chứng đắc Niết-bàn, biết như thật rằng, ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa.’ Đó gọi là Tỳ-kheo băng hào, vượt hào, phá đổ thành quách, không cửa, được gương Thánh trí tuệ.</p>
-<span class="kinh-cite">MA 200 - T26 0765c18–c23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0765c18–c23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 Mỗi tên ứng với một pháp được "diệt tận, biến tri, nhổ tuyệt gốc rễ, không còn sanh trở lại". Lấy tên thứ nhất làm khung:
@@ -290,7 +290,7 @@ Mỗi tên ứng với một pháp được "diệt tận, biến tri, nhổ tuy
 <p class="han">云何比丘度壍耶？無明壍已盡已知，拔絕根本，打破不復當生，如是比丘得度壍也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà Tỳ-kheo độ tiệm da? Vô minh tiệm dĩ tận dĩ tri, bạt tuyệt căn bản, đả phá bất phục đương sinh, như thị Tỳ-kheo đắc độ tiệm dã.</p>
 <p class="viet">“Thế nào là Tỳ-kheo băng hào? Hào vô minh đã diệt tận, đã biến tri, nhổ tuyệt gốc rễ, dẹp tan không còn sanh trở lại nữa. Như vậy là Tỳ-kheo đã được bằng hào.</p>
-<span class="kinh-cite">MA 200 - T26 0765c23–c25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0765c23–c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 Bốn tên còn lại theo đúng khung ấy, chỉ thay pháp bị đoạn:
@@ -311,7 +311,7 @@ Với tâm giải thoát như vậy, dù Nhân-đà-la (Đế Thích), Thiên Y-
 <p class="han">「如是正解脫如來，有因提羅及天伊沙那，有梵及眷屬，彼求不能得如來所依識，如來是梵，如來是冷，如來不煩熱，如來是不異。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị chính giải thoát Như Lai, hữu nhân đề la cập Thiên Y-sa-na, hữu phạm cập quyến thuộc, bỉ cầu bất năng đắc Như Lai sở y thức, Như Lai thị phạm, Như Lai thị lãnh, Như Lai bất phiền nhiệt, Như Lai thị bất dị.</p>
 <p class="viet">“Như Lai chánh giải thoát như vậy, dù Nhân-đà-la, dù Thiên Y-sa-na, dù Phạm Thiên và quyến thuộc, không ai có thể tìm thấy thức sở y của Như Lai. Như Lai là Phạm, Như Lai là Mát Lạnh, Như Lai là Không Phiền Nhiệt, Như Lai là Bất Dị.</p>
-<span class="kinh-cite">MA 200 - T26 0766a05–a08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0766a05–a08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Chớ sân, chớ vui — ví dụ cỏ cây rừng Thắng lâm
@@ -322,7 +322,7 @@ Thế Tôn khuyên chúng Tỳ-kheo cũng vậy: bị mạ lỵ chớ sân, đư
 <p class="han">於是，世尊告諸比丘：「若有他人罵詈汝等，撾打、瞋恚責數者，若有恭敬供養、禮事尊重者，汝等因此亦當莫瞋恚憎嫉，莫起害心，亦莫歡悅歡喜，亦莫心樂。所以者何？我等無神、無神所有，猶如今此勝林門外燥草枯木，或有他人持去火燒，隨意所用，於意云何？彼燥草枯木頗作是念：『他人持我去火燒，隨意所用耶？』」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Thế Tôn cáo chư Tỳ-kheo: “Nhược hữu tha nhân mạ lị nhữ đẳng, qua đả, sân khuể trách số giả, nhược hữu cung kính cúng dường, lễ sự tôn trọng giả, nhữ đẳng nhân thử diệc đương mạc sân khuể tăng tật, mạc khởi hại tâm, diệc mạc hoan duyệt hoan hỷ, diệc mạc tâm lạc. Sở dĩ giả hà? Ngã đẳng vô thần, vô thần sở hữu, do như kim thử thắng lâm môn ngoại táo thảo khô mộc, hoặc hữu tha nhân trì khứ hỏa thiêu, tùy ý sở dụng, ư ý vân hà? Bỉ táo thảo khô mộc phả tác thị niệm: ‘Tha nhân trì ngã khứ hỏa thiêu, tùy ý sở dụng da?’”</p>
 <p class="viet">“Nếu có ai mạ lỵ đánh đập, trách mắng các ngươi; hay nếu có ai cung kính, cúng dường, lễ bái, tôn trọng, thừa sự các ngươi; các ngươi nhân đó cũng chớ nên sân hận, thù hằn, chớ có tâm hại, cũng chớ vui thích, hoan hỷ, cũng đừng có tâm hoan lạc. Vì sao? Hãy nghĩ rằng, ‘Chúng ta không có tự ngã, không có sở hữu của tự ngã. Ví như nay đây, ngoài cửa Thắng lâm này có cỏ khô, cây khô, có một người mang đi đốt, tùy ý mà dùng. Ý các ngươi nghĩ sao? Cây cỏ khô kia có nghĩ rằng, người ấy mang ta đi đốt, tùy ý mà dùng không?”</p>
-<span class="kinh-cite">MA 200 - T26 0766a22–0766b01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0766a22–0766b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Pháp khéo giảng — năm hạng hành giả
@@ -333,7 +333,7 @@ Khép bài, Thế Tôn nhiều lần lặp câu "Pháp của Ta được giảng
 <p class="han">有我法善說，發露廣布，無有空缺，流布宣傳，乃至天人。如是我法善說，發露廣布，無有空缺，流布宣傳，乃至天人。若正智慧解脫命終者，彼不施設有無窮</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu ngã pháp thiện thuyết, phát lộ quảng bố, vô hữu không khuyết, lưu bố tuyên truyền, nãi chí thiên nhân. Như thị ngã pháp thiện thuyết, phát lộ quảng bố, vô hữu không khuyết, lưu bố tuyên truyền, nãi chí thiên nhân. Nhược chính trí tuệ giải thoát mạng chung giả, bỉ bất thí thiết hữu vô cùng</p>
 <p class="viet">“Pháp mà Ta giảng thuyết toàn thiện, được phơi bày, được quảng bá, không có trống khuyết, được lưu bố, tuyên truyền, cho trời người. Pháp của Ta được giảng thuyết toàn thiện, được phơi bày, được quảng bá, không có trống khuyết, được lưu bố, tuyên truyền, cho đến trời người như vậy, nếu có ai với chánh trí giải thoát mà mạng chung, với người ấy không giả thuyết có luân chuyển vô cùng.</p>
-<span class="kinh-cite">MA 200 - T26 0766b05–b09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0766b05–b09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 | # | Hạng | Đã đoạn | Kết quả |
@@ -352,7 +352,7 @@ Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe, hoan hỷ phụng hành
 <p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy, các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 200 - T26 0766b25–b26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 200 - T26 0766b25–b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma200/vi/tue_sy" target="_blank" rel="noopener">ma200/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -371,7 +371,7 @@ Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe, hoan hỷ phụng hành
 
 Theo danh mục tương đương của [SuttaCentral](https://suttacentral.net/ma200), MA200 là bản Hán **tương đương đầy đủ** của **MN22** (*Alagaddūpama Sutta*, Trung Bộ) — cùng một bài giảng: duyên khởi A-lê-tra, hai ví dụ con rắn và chiếc bè, sáu kiến xứ, năm uẩn vô ngã, bác lời vu đoạn diệt. Bài Pāḷi [MN22 - Kinh Ví Dụ Con Rắn](/blog/mn22-kinh-vi-du-con-ran-alagaddupama/) đã đăng trên trang. Dưới đây là **bảng đối chiếu** các điểm khác đáng chú ý (đã đối chiếu bản dịch Việt hai tạng; chưa đối chiếu từng chữ Pāḷi–Hán ngoài những chỗ nêu):
 
-| Điểm | MA200 (Hán, Tuệ Sỹ) | MN22 (Pāḷi, Minh Châu) |
+| Điểm | MA200 (Hán, HT. Thích Tuệ Sỹ) | MN22 (Pāḷi, HT. Thích Minh Châu) |
 |---|---|---|
 | Tên kinh | theo nhân vật: A-lê-tra (<span class="han">阿梨吒經</span> <span class="hanviet-inline">(A-lê-tra kinh)</span>) | theo ảnh dụ: Ví Dụ Con Rắn (*Alagaddūpama*) |
 | Nhân vật | A-lê-tra, xưa "người Già-đà-bà-lê" (điều phục chim ưng) | Ariṭṭha, xưa bẫy (giết) chim ưng |

@@ -13,7 +13,7 @@ faq:
   - { q: "Nếu chỉ có thức, sao Phật lại nói có sắc, thanh, hương...?", a: "Tụng 7-8 đáp: Phật nói theo mật ý, tùy căn cơ người nghe. Thức sinh từ chủng tử của nó và hiện ra giống cảnh; Phật gọi chủng tử ấy là căn và tướng hiện ra là cảnh, nên mới nói có mười xứ sắc." }
   - { q: "Hai loại vô ngã trong Duy thức nhị thập luận là gì?", a: "Giáo lý mười hai xứ giúp người học vào nhân vô ngã (không có người thấy, người biết); giáo lý duy thức giúp vào pháp vô ngã (không có pháp như phàm phu chấp). Pháp vô ngã không có nghĩa là mọi thứ đều không có." }
   - { q: "Vì sao Thế Thân bác cực vi?", a: "Nếu cảnh ngoài có thật thì nó phải là một khối, hoặc nhiều cực vi, hoặc cực vi hòa hợp. Cực vi có phương phần thì không còn là một; không có phương phần thì không tạo bóng, không ngăn nhau, nên không thể tụ thành vật lớn." }
-source: "CBETA, T31, no. 1590 (Thế Thân tạo, Huyền Trang dịch) · Bản dịch của site"
+source: "CBETA, T31, no. 1590 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) · Bản dịch của site"
 draft: false
 ---
 
@@ -21,9 +21,9 @@ draft: false
 
 ## Bối cảnh
 
-Phần 1 đã trả lời bốn vấn nạn về trật tự của kinh nghiệm. Phần này (tụng 7-14) chuyển sang hai trụ đỡ của người tin có cảnh ngoài: **thánh giáo** và **lý luận về nguyên tử**. Đối thủ được nêu tên là các luận sư Tỳ-bà-sa ở nước Ca-thấp-di-la (Kashmir), tức phái Nhất thiết hữu bộ mà chính Thế Thân từng theo học trước khi chuyển sang Đại thừa.
+Phần 1 đã trả lời bốn vấn nạn về trật tự của kinh nghiệm. Phần này (tụng 7-14) chuyển sang hai trụ đỡ của người tin có cảnh ngoài: **thánh giáo** và **lý luận về nguyên tử**. Đối thủ được nêu tên là các luận sư Tỳ-bà-sa ở nước Ca-thấp-di-la (Kashmir), tức phái Nhất thiết hữu bộ mà chính Bồ-tát Thế Thân từng theo học trước khi chuyển sang Đại thừa.
 
-Phần Việt trong bài là **bản dịch của site** từ chữ Hán CBETA (bản Huyền Trang, T1590). Đây là phần 2/3 của loạt Duy thức nhị thập luận.
+Phần Việt trong bài là **bản dịch của site** từ chữ Hán CBETA (bản Ngài Huyền Trang, T1590). Đây là phần 2/3 của loạt Duy thức nhị thập luận.
 
 ## Tụng 7-8: Phật nói có sắc xứ theo mật ý
 
@@ -37,7 +37,7 @@ Phần Việt trong bài là **bản dịch của site** từ chữ Hán CBETA (
 <span class="kinh-cite">Hán: CBETA, T31, no. 1590, quyển 1, p. 75b10-b11 và 75b17-b18 (<a href="https://cbetaonline.dila.edu.tw/zh/T1590_001" target="_blank" rel="noopener">CBETA T1590</a>) · Bản dịch của site</span>
 </div></div>
 
-Người phản bác dựa vào kinh: nếu chỉ có thức hiện ra giống sắc thì Phật đã không nói có sắc xứ. Thế Thân đáp bằng chính một tiền lệ trong kinh: Phật nói có *hữu tình hóa sinh*, nhưng ý là dòng tâm tương tục không đứt, không phải có một chúng sinh thật đi tái sinh. Tương tự, nói *mười xứ sắc* (năm căn và năm cảnh) là cách nói có mật ý: **chủng tử** của thức gọi là căn (nhãn xứ...), **tướng hiện ra** gọi là cảnh (sắc xứ...).
+Người phản bác dựa vào kinh: nếu chỉ có thức hiện ra giống sắc thì Phật đã không nói có sắc xứ. Bồ-tát Thế Thân đáp bằng chính một tiền lệ trong kinh: Phật nói có *hữu tình hóa sinh*, nhưng ý là dòng tâm tương tục không đứt, không phải có một chúng sinh thật đi tái sinh. Tương tự, nói *mười xứ sắc* (năm căn và năm cảnh) là cách nói có mật ý: **chủng tử** của thức gọi là căn (nhãn xứ...), **tướng hiện ra** gọi là cảnh (sắc xứ...).
 
 ## Tụng 9: hai môn vô ngã
 
@@ -66,11 +66,11 @@ Người phản bác dựa vào kinh: nếu chỉ có thức hiện ra giống s
 <span class="kinh-cite">Hán: CBETA, T31, no. 1590, quyển 1, p. 75c05-c09 (<a href="https://cbetaonline.dila.edu.tw/zh/T1590_001" target="_blank" rel="noopener">CBETA T1590</a>) · Bản dịch của site</span>
 </div></div>
 
-Người phản bác hỏi rất sắc: nếu mọi pháp đều không, thì chính "duy thức" cũng không, còn gì để lập? Thế Thân phân biệt rõ: cái không là **pháp do biến kế sở chấp** (cái tâm phàm phu gán lên), không phải pháp tánh lìa lời nói. Văn xuôi ngay sau còn nói: cái "tánh duy thức" mà các thức khác nắm bắt thành đối tượng cũng không có thật thể. Đây chính là khung [ba tánh](/tra-cuu/tam-tanh/) mà Tam thập tụng trình bày ở tụng 20-22.
+Người phản bác hỏi rất sắc: nếu mọi pháp đều không, thì chính "duy thức" cũng không, còn gì để lập? Bồ-tát Thế Thân phân biệt rõ: cái không là **pháp do biến kế sở chấp** (cái tâm phàm phu gán lên), không phải pháp tánh lìa lời nói. Văn xuôi ngay sau còn nói: cái "tánh duy thức" mà các thức khác nắm bắt thành đối tượng cũng không có thật thể. Đây chính là khung [ba tánh](/tra-cuu/tam-tanh/) mà Tam thập tụng trình bày ở tụng 20-22.
 
 ## Tụng 10-14: phá cực vi
 
-Câu hỏi tiếp theo: làm sao biết Phật nói có sắc xứ theo mật ý, chứ không phải có sắc ngoài thật? Thế Thân trả lời bằng phân tích: nếu cảnh ngoài có thật thì nó phải hoặc là **một** (một khối nguyên, như phái Thắng Luận chủ trương), hoặc là **nhiều** cực vi riêng lẻ, hoặc là **nhiều cực vi hòa hợp**. Cả ba đều không đứng được.
+Câu hỏi tiếp theo: làm sao biết Phật nói có sắc xứ theo mật ý, chứ không phải có sắc ngoài thật? Bồ-tát Thế Thân trả lời bằng phân tích: nếu cảnh ngoài có thật thì nó phải hoặc là **một** (một khối nguyên, như phái Thắng Luận chủ trương), hoặc là **nhiều** cực vi riêng lẻ, hoặc là **nhiều cực vi hòa hợp**. Cả ba đều không đứng được.
 
 <div class="kinh"><div class="kinh-head">Tụng 10-11: cảnh không phải một, không phải nhiều - T1590</div><div class="kinh-body">
 <p class="han">以彼境非一，亦非多極微，又非和合等，極微不成故。</p>
@@ -91,7 +91,7 @@ Lập luận tụng 11 rất trực quan. Một cực vi ở giữa tiếp xúc 
 <span class="kinh-cite">Hán: CBETA, T31, no. 1590, quyển 1, p. 76a15-a16 (<a href="https://cbetaonline.dila.edu.tw/zh/T1590_001" target="_blank" rel="noopener">CBETA T1590</a>) · Bản dịch của site</span>
 </div></div>
 
-Văn xuôi đưa ví dụ mặt trời: khi mặt trời mọc chiếu vào một cực vi, nếu nó không có phía khác thì sao phía bên kia lại có bóng? Nếu cực vi không có phần, chúng cũng không thể ngăn nhau, sẽ chồng hết vào một chỗ. Đến đây Thế Thân hỏi: đã như vậy, việc phân tích cực vi hay khối tụ còn giúp gì cho việc chứng minh cảnh ngoài?
+Văn xuôi đưa ví dụ mặt trời: khi mặt trời mọc chiếu vào một cực vi, nếu nó không có phía khác thì sao phía bên kia lại có bóng? Nếu cực vi không có phần, chúng cũng không thể ngăn nhau, sẽ chồng hết vào một chỗ. Đến đây Bồ-tát Thế Thân hỏi: đã như vậy, việc phân tích cực vi hay khối tụ còn giúp gì cho việc chứng minh cảnh ngoài?
 
 Tụng 14 khép lại bằng giả thiết còn lại: cảnh (như màu xanh) là **một** khối liền. Nếu vậy thì bước một chân là đã đến khắp mặt đất, không có chuyện đi dần; không thể vừa đến chỗ này vừa chưa đến chỗ kia; không thể có nhiều con voi, con ngựa với khoảng trống ở giữa; và không thể có những sinh vật nhỏ khó thấy trong nước. Văn xuôi kết luận: lìa thức thì cả căn lẫn cảnh đều không thành lập được, và như thế nghĩa chỉ có thức được thành lập.
 
@@ -133,6 +133,6 @@ Tụng 14 khép lại bằng giả thiết còn lại: cảnh (như màu xanh) l
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T31, no. 1590, 唯識二十論, Thế Thân tạo, Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1590_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1590_001</a> (CBETA, CC BY-NC-SA).
+- **Hán văn:** CBETA, T31, no. 1590, 唯識二十論, Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1590_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1590_001</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** bản dịch của site từ chữ Hán CBETA.
 - **Đối chiếu:** MN 149 Mahāsaḷāyatanika, MN 28 Mahāhatthipadopama, MN 22 Alagaddūpama.

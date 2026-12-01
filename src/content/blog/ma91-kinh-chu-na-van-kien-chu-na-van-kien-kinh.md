@@ -32,7 +32,7 @@ Kinh được nói tại **Câu-xá-di** ([Kosambi](/tra-cuu/kosambi/)), trong *
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Câu-xá-di, tại Cù-sư-la viên. Ư thị, Tôn giả Đại Chu-na tắc ư bô thời tùng yến tọa khởi, vãng nghệ Phật sở, khể thủ Phật túc, khước tọa nhất diện, bạch viết</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại tại Câu-xá-di, trong vườn Cù-sư-la. Bấy giờ Tôn giả Đại Chu-na vào lúc xế, rời chỗ tĩnh tọa đứng dậy, đi đến chỗ Phật, đảnh lễ dưới chân Phật, rồi ngồi xuống một bên, bạch rằng:</p>
-<span class="kinh-cite">MA 91 - T26 0573b15–b17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 91 - T26 0573b15–b17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
 </div></div>
 
 ![Minh hoạ: Tôn giả Đại Chu-na ngồi chắp tay thưa hỏi Đức Phật trong vườn Cù-sư-la ở Câu-xá-di, cây cối xanh mát buổi xế chiều](/images/posts/ma91-chu-na-hoi-v1.webp)
@@ -45,7 +45,7 @@ Tôn giả Chu-na hỏi ngay vào cái gốc: trên đời khởi lên đủ lo�
 <p class="han">世中諸見生而生，謂計有神，計有眾生，有人、有壽、有命、有世。世尊！云何知，云何見，令此見得滅、得捨離，而令餘見不續，不受耶</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế trung chư kiến sinh nhi sinh, vị kế hữu thần, kế hữu chúng sinh, hữu nhân, hữu thọ, hữu mạng, hữu thế. Thế Tôn! Vân hà tri, vân hà kiến, lệnh thử kiến đắc diệt, đắc xả ly, nhi lệnh dư kiến bất tục, bất thọ da</p>
 <p class="viet">Bạch Thế Tôn, trong đời, các kiến chấp phát sanh và phát sanh, tức các chủ trương có thần ngã, có chúng sanh, có nhân, có thọ, có mạng, có thế gian. Bạch Thế Tôn, biết như thế nào, thấy như thế nào để các kiến chấp này được tiêu diệt, được xả ly và khiến cho các tà kiến khác không tiếp diễn, không bị chấp thủ?</p>
-<span class="kinh-cite">MA 91 - T26 0573b18–b21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 91 - T26 0573b18–b21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
 </div></div>
 
 Đức Phật đáp: những kiến chấp ấy đúng là khởi lên trên đời; nhưng nếu muốn **các pháp diệt tận không còn dư tàn** thì phải biết như vậy, thấy như vậy mới khiến chúng tiêu diệt, xả ly và không tiếp diễn — và chặng đường để tới đó là **hãy học pháp tiệm tổn** (<span class="han">漸損</span>, nghĩa là cạo bớt, mài mòn dần phiền não).
@@ -54,7 +54,7 @@ Tôn giả Chu-na hỏi ngay vào cái gốc: trên đời khởi lên đủ lo�
 <p class="han">周那！世中諸見生而生，謂計有神，計有眾生，有人、有壽、有命、有世。周那！若使諸法滅盡無餘者，如是知、如是見，令此見得滅、得捨離，而令餘見不續、不受，當學漸損</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chu-na! Thế trung chư kiến sinh nhi sinh, vị kế hữu thần, kế hữu chúng sinh, hữu nhân, hữu thọ, hữu mạng, hữu thế. Chu-na! Nhược sử chư pháp diệt tận vô dư giả, như thị tri, như thị kiến, lệnh thử kiến đắc diệt, đắc xả ly, nhi lệnh dư kiến bất tục, bất thọ, đương học tiệm tổn</p>
 <p class="viet">Chu-na, trong đời, các kiến chấp phát sanh và phát sanh, tức các chủ trương có thần ngã, có chúng sanh, có nhân, có thọ, có mạng, có thế gian. Chu-na, nếu muốn các pháp diệt tận không dư, thì phải biết như vậy, thấy như vậy mới có thể khiến cho các kiến chấp này được tiêu diệt, được xả ly và khiến cho các kiến chấp khác không tiếp diễn, không bị chấp, hãy học pháp tiệm tổn.</p>
-<span class="kinh-cite">MA 91 - T26 0573b21–b25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 91 - T26 0573b21–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Tứ thiền và các định chưa phải là cốt tủy của tiệm tổn
@@ -65,7 +65,7 @@ Trước khi dạy tiệm tổn là gì, Đức Phật gạt một ngộ nhận:
 <p class="han">於聖法、律中，何者漸損？比丘者，離欲、離惡不善之法，至得第四禪成就遊，彼作是念：『我行漸損。』周那！於聖法、律中，不但是漸損</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thánh pháp, luật trung, hà giả tiệm tổn? Tỳ-kheo giả, ly dục, ly ác bất thiện chi pháp, chí đắc đệ tứ thiền thành tựu du, bỉ tác thị niệm: ‘Ngã hành tiệm tổn.’ Chu-na! Ư thánh pháp, luật trung, bất đãn thị tiệm tổn</p>
 <p class="viet">Chu-na, trong Thánh pháp luật, thế nào là tiệm tổn? Tỳ-kheo ly dục, ly ác bất thiện, cho đến chứng đắc Tứ thiền, thành tựu an trụ, vị ấy nghĩ như vầy: ‘Ta đã thực hành sự tiệm tổn’. Này Chu-na, trong Thánh pháp luật không phải chỉ có sự tiệm tổn này.</p>
-<span class="kinh-cite">MA 91 - T26 0573b25–b28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 91 - T26 0573b25–b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
 </div></div>
 
 Nhóm hai là **bốn tăng thượng tâm, hiện pháp lạc trú** (<span class="han">四增上心現法樂居</span> <span class="hanviet-inline">(tứ tăng thượng tâm hiện pháp lạc cư)</span>) — tức bốn thiền nhìn ở mặt an trú hiện tại, hành giả ra khỏi rồi lại nhập trở lại:
@@ -74,7 +74,7 @@ Nhóm hai là **bốn tăng thượng tâm, hiện pháp lạc trú** (<span cla
 <p class="han">有四增上心現法樂居，行者從是起而復還入</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu tứ tăng thượng tâm hiện pháp lạc cư, hành giả tùng thị khởi nhi phục hoàn nhập</p>
 <p class="viet">Có bốn tăng thượng tâm, hiện pháp lạc trú, hành giả từ đó xuất rồi lại nhập trở lại.</p>
-<span class="kinh-cite">MA 91 - T26 0573b28–b29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 91 - T26 0573b28–b29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
 </div></div>
 
 Nhóm ba là các định vô sắc, nêu tới đỉnh cao nhất — [phi tưởng phi phi tưởng xứ](/tra-cuu/phi-tuong-phi-phi-tuong-xu/):
@@ -83,7 +83,7 @@ Nhóm ba là các định vô sắc, nêu tới đỉnh cao nhất — [phi tư�
 <p class="han">比丘者度一切色想，至得非有想非無想處成就遊</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo giả độ nhất thiết sắc tưởng, chí đắc phi hữu tưởng phi vô tưởng xứ thành tựu du</p>
 <p class="viet">Tỳ-kheo vượt khỏi mọi sắc tưởng, cho đến chứng đắc phi tưởng phi phi tưởng xứ, thành tựu an trụ.</p>
-<span class="kinh-cite">MA 91 - T26 0573c02–c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 91 - T26 0573c02–c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
 </div></div>
 
 Nhóm bốn là **bốn tịch tĩnh giải thoát** (<span class="han">四息解脫</span> <span class="hanviet-inline">(tứ tức giải thoát)</span>) — lìa sắc, chứng vô sắc, hành giả từ đó khởi lên để nói cho người khác:
@@ -92,7 +92,7 @@ Nhóm bốn là **bốn tịch tĩnh giải thoát** (<span class="han">四息�
 <p class="han">有四息解脫，離色得無色，行者從是起當為他說</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu tứ tức giải thoát, ly sắc đắc vô sắc, hành giả tùng thị khởi đương vị tha thuyết</p>
 <p class="viet">Có bốn tịch tĩnh giải thoát, lìa sắc, chứng đắc vô sắc, hành giả từ đó khởi lên sẽ nói cho người khác biết.</p>
-<span class="kinh-cite">MA 91 - T26 0573c04–c05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 91 - T26 0573c04–c05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
 </div></div>
 
 Cả bốn nhóm đều kết cùng một câu: *"trong Thánh pháp luật không phải chỉ có tiệm tổn này"* — nghĩa là các quả chứng thiền định, dù cao đến đâu, chưa phải là tất cả của tiệm tổn.
@@ -112,7 +112,7 @@ Tiệm tổn đích thực không nằm ở định cao hay thấp, mà ở **m�
 <p class="han">他有惡欲、念欲，我無惡欲、念欲，當學漸損</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tha hữu ác dục, niệm dục, ngã vô ác dục, niệm dục, đương học tiệm tổn</p>
 <p class="viet">Người khác có ác dục, niệm dục; ta không có ác dục, niệm dục’. Hãy học tiệm tổn.</p>
-<span class="kinh-cite">MA 91 - T26 0573c07–c08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 91 - T26 0573c07–c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng mười hai điều phiền não và pháp đối trị
@@ -151,7 +151,7 @@ Pháp thứ hai — **phát khởi tâm** (<span class="han">發心</span> <span
 <p class="han">他有惡欲、念欲，我無惡欲、念欲，當發心</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tha hữu ác dục, niệm dục, ngã vô ác dục, niệm dục, đương phát tâm</p>
 <p class="viet">Người khác có ác dục, niệm dục; ta không có ác dục, niệm dục’. Hãy phát khởi tâm.</p>
-<span class="kinh-cite">MA 91 - T26 0573c21–c24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 91 - T26 0573c21–c24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Pháp đối trị
@@ -162,7 +162,7 @@ Pháp thứ ba — **đối trị** (<span class="han">對</span>) — dùng ả
 <p class="han">猶如惡道與正道對，猶如惡度與正度對。如是，周那！惡欲者與非惡欲為對</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do như ác đạo dữ chính đạo đối, do như ác độ dữ chính độ đối. Như thị, Chu-na! Ác dục giả dữ phi ác dục vi đối</p>
 <p class="viet">ví như con đường xấu, có con đường tốt đối lại; bến đò xấu, có bến đò tốt, đối lại. Cũng vậy, này Chu-na, ác dục có phi ác dục đối lại.</p>
-<span class="kinh-cite">MA 91 - T26 0574a08–a10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 91 - T26 0574a08–a10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 4. Pháp thăng thượng
@@ -173,7 +173,7 @@ Pháp thứ tư — **thăng thượng** (<span class="han">昇上</span>) — n
 <p class="han">或有法黑，有黑報，趣至惡處。或有法白，有白報，而得昇上。如是，周那！惡欲者，以非惡欲為昇上</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hoặc hữu pháp hắc, hữu hắc báo, thú chí ác xứ. Hoặc hữu pháp bạch, hữu bạch báo, nhi đắc thăng thượng. Như thị, Chu-na! Ác dục giả, dĩ phi ác dục vi thăng thượng</p>
 <p class="viet">hoặc có pháp đen, có quả báo đen, dẫn đến ác xứ; hoặc có pháp trắng, có quả báo trắng, dẫn lên thiện xứ. Cũng như thế, này Chu-na, người ác dục thì do phi ác dục mà đi lên.</p>
-<span class="kinh-cite">MA 91 - T26 0574a19–a21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 91 - T26 0574a19–a21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 5. Pháp bát-niết-bàn
@@ -187,7 +187,7 @@ Pháp thứ năm — dẫn vào **Bát-niết-bàn** (<span class="han">般涅�
 <p class="han">若有自調御，他不調御欲調御者，必有是處</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu tự điều ngự, tha bất điều ngự dục điều ngự giả, tất hữu thị xứ</p>
 <p class="viet">nếu có người tự mình điều phục được, người khác không điều phục được, mà muốn có sự điều phục, sự kiện ấy có xảy ra.</p>
-<span class="kinh-cite">MA 91 - T26 0574b02–b06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 91 - T26 0574b02–b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
 </div></div>
 
 Rồi cũng mười hai điều ấy được áp vào khuôn "nhờ điều thiện mà **dẫn vào Niết-bàn**" (kê đủ ở bảng trên):
@@ -196,7 +196,7 @@ Rồi cũng mười hai điều ấy được áp vào khuôn "nhờ điều thi
 <p class="han">惡欲者，以非惡欲為般涅槃。害意瞋者，以不害意瞋為般涅槃</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ác dục giả, dĩ phi ác dục vi Bát-niết-bàn. Hại ý sân giả, dĩ bất hại ý sân vi Bát-niết-bàn</p>
 <p class="viet">người ác dục thì do phi ác dục mà nhập Niết-bàn. Người có hại ý sân thì do không có hại ý sân mà nhập Niết-bàn.</p>
-<span class="kinh-cite">MA 91 - T26 0574b09–b10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 91 - T26 0574b09–b10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
 </div></div>
 
 ![Sơ đồ năm pháp soi mười hai điều: tiệm tổn (tự mài mòn), phát khởi tâm (khởi niệm thiện), đối trị (lấy thiện thế ác), thăng thượng (thiện đưa lên), bát-niết-bàn (nhờ thiện mà vào Niết-bàn)](/images/posts/ma91-so-do-5-phap-v1.webp)
@@ -219,14 +219,14 @@ Rồi cũng mười hai điều ấy được áp vào khuôn "nhờ điều thi
 <p class="han">我已為汝說漸損法，已說發心法，已說對法，已說昇上法，已說般涅槃法。如尊師所為弟子起大慈哀憐念愍傷，求義及饒益，求安隱快樂者，我今已作。汝等亦當復自作，至無事處山林樹下空安靜處，坐禪思惟，勿得放逸，勤加精進，莫令後悔。此是我之教勅，是我訓誨</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã dĩ vị nhữ thuyết tiệm tổn pháp, dĩ thuyết phát tâm pháp, dĩ thuyết đối pháp, dĩ thuyết thăng thượng pháp, dĩ thuyết Bát-niết-bàn pháp. Như tôn sư sở vi đệ tử khởi đại từ ai liên niệm mẫn thương, cầu nghĩa cập nhiêu ích, cầu an ổn khoái lạc giả, ngã kim dĩ tác. Nhữ đẳng diệc đương phục tự tác, chí vô sự xứ sơn lâm thụ hạ không an tĩnh xứ, tọa thiền tư duy, vật đắc phóng dật, cần gia tinh tiến, mạc lệnh hậu hối. Thử thị ngã chi giáo sắc, thị ngã huấn hối</p>
 <p class="viet">đó là Ta đã nói cho ngươi nghe về pháp tiệm tổn, đã nói pháp phát khởi tâm, đã nói pháp đối trị, đã nói pháp thăng thượng, đã nói pháp dẫn nhập Niết-bàn. Như bậc Tôn sư đối với đệ tử khởi tâm đại từ, thương xót, thương tưởng, mong cầu cho đệ tử được phước lợi và thiện ích, mong cầu an ổn khoái lạc. Ta đã làm như vậy. Các ngươi cũng nên tự mình làm. Hãy đến nơi rừng vắng, núi sâu, dưới gốc cây, chỗ an tĩnh không nhàn, tĩnh tọa tư duy, đừng phóng dật, không ngừng tinh tấn, chớ để ân hận mai sau. Đó là lời khuyến giáo, lời huấn thị của Ta</p>
-<span class="kinh-cite">MA 91 - T26 0574b20–b26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 91 - T26 0574b20–b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tôn giả Đại Chu-na hoan hỷ phụng hành - MA 91 ¶39</div><div class="kinh-body">
 <p class="han">佛說如是。尊者大周那及諸比丘，聞佛所說，歡喜奉行</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Tôn giả Đại Chu-na cập chư Tỳ-kheo, văn Phật sở thuyết, hoan hỷ phụng hành</p>
 <p class="viet">Phật thuyết như vậy. Tôn giả Đại Chu-na và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 91 - T26 0574b26–b28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 91 - T26 0574b26–b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma91/vi/tue_sy" target="_blank" rel="noopener">ma91/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích

@@ -35,7 +35,7 @@ Từ đó anh bất mãn, bỏ cả việc quán ba mươi hai thể trược, c
     <p class="viet">Tâm khó thấy, tế nhị,<br/>Theo các dục quay cuồng.<br/>Người trí phòng hộ tâm,<br/>Tâm hộ, an lạc đến.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp33-43/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp33-43/pli/ms</a> (duyên khởi <span class="pali">Aññataraukkaṇṭhitabhikkhuvatthu</span>) ·
-      Việt: bản dịch Hòa thượng <a href="/tra-cuu/thich-minh-chau/">Thích Minh Châu</a> ·
+      Việt: bản dịch Hòa thượng <a href="/tra-cuu/thich-minh-chau/">HT. Thích Minh Châu</a> ·
       Hán: Pháp Cú kinh 法句經, phẩm Tâm Ý 心意品 (T04 no210, T 0563a07).
     </span>
   </div>

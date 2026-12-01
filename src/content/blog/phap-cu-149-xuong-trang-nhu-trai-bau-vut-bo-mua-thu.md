@@ -11,7 +11,7 @@ heroAlt: "Pháp Cú 149 — nắm xương trắng xám nằm lăn lóc nơi ngh�
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Năm trăm tỳ-kheo vào rừng hành thiền, tưởng mình đã sạch tham ái nên ra báo [Đức Phật](/tra-cuu/duc-phat/) rằng đã chứng quả. Ngài biết họ còn tăng thượng mạn, bảo [A-nan](/tra-cuu/ananda/) đưa họ ghé nghĩa địa trước. Ở đó, trước những xác người mới chết còn tươi, lòng dục trong họ lại trỗi dậy — và họ chợt hiểu mình chưa hề giải thoát. Từ hương thất tại [Kỳ Viên](/tra-cuu/ky-vien/), Đức Phật phóng quang ảnh đến trước mặt họ và nói kệ Pháp Cú 149: **nắm xương trắng xám kia rồi cũng bị quăng đi như trái bầu khô mùa thu — nhìn nó có gì đáng vui thú.**
+> **Tóm tắt nhanh:** Năm trăm tỳ-kheo vào rừng hành thiền, tưởng mình đã sạch tham ái nên ra báo [Đức Phật](/tra-cuu/duc-phat/) rằng đã chứng quả. Ngài biết họ còn tăng thượng mạn, bảo [Tôn giả A-nan](/tra-cuu/ananda/) đưa họ ghé nghĩa địa trước. Ở đó, trước những xác người mới chết còn tươi, lòng dục trong họ lại trỗi dậy — và họ chợt hiểu mình chưa hề giải thoát. Từ hương thất tại [Kỳ Viên](/tra-cuu/ky-vien/), Đức Phật phóng quang ảnh đến trước mặt họ và nói kệ Pháp Cú 149: **nắm xương trắng xám kia rồi cũng bị quăng đi như trái bầu khô mùa thu — nhìn nó có gì đáng vui thú.**
 
 ## Câu chuyện: những người tưởng mình đã xong
 

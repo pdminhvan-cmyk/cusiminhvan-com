@@ -14,7 +14,7 @@ faq:
   - { q: "Vì sao bốn đế xếp theo thứ tự khổ, tập, diệt, đạo?", a: "Vì đó là thứ tự hành giả quán: thấy khổ, tìm nhân của khổ, nghĩ đến sự diệt khổ, rồi cầu con đường diệt khổ; như thấy bệnh, tìm nguyên nhân bệnh, nghĩ đến lúc khỏi bệnh, rồi tìm thuốc hay. Luận dẫn kinh Lương Y." }
   - { q: "Người tu bắt đầu từ đâu theo Câu-xá?", a: "Trước hết an trụ giới thanh tịnh, rồi tu tuệ do nghe (văn), do suy nghĩ (tư) và do tu tập (tu) mà thành, nương tuệ trước sinh tuệ sau." }
   - { q: "Ví dụ người bơi qua sông nói lên điều gì?", a: "Người chưa học bơi không dám buông chỗ bám, người học chưa thành lúc buông lúc bám, người đã thạo tự bơi qua; ba tuệ văn, tư, tu cũng vậy đối với chữ nghĩa." }
-source: "CBETA, T29, no. 1558 (Thế Thân tạo, Huyền Trang dịch); Phạn: GRETIL Abhidharmakośakārikā; bản Việt của site"
+source: "CBETA, T29, no. 1558 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch); Phạn: GRETIL Abhidharmakośakārikā; bản Việt của site"
 draft: false
 ---
 

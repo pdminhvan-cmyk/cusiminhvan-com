@@ -14,7 +14,7 @@ faq:
   - { q: "Biển một vị mặn ứng với điều gì trong chánh pháp?", a: "Bản Hán nói chánh pháp luật lấy vô dục làm vị, cùng vị giác, vị tịch tĩnh và vị đạo. Bản Pāḷi AN8.19 nói pháp luật này chỉ có một vị là vị giải thoát (vimuttiraso)." }
   - { q: "MA35 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA35 tương đương đầy đủ với AN8.19 (Pahārāda) và EA42.4 (Tăng Nhất A-hàm). Không có kinh Trung Bộ tương đương." }
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma35/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 8. Bài chỉ trích từng đoạn, có ghi trang." }
-source: "CBETA T26 (Trung A-hàm), quyển 8, kinh số 35 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.19, EA42.4 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 8, kinh số 35 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.19, EA42.4 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Xá-lê-tử tương ứng (MA21-31): bắt đầu từ 
 
 Đức Phật ở Tì-lan-nhã, vườn Hoàng Lô. Đức Phật hỏi trước: A-tu-la trong biển có suy giảm thọ, sắc, lạc, lực không, có ưa sống trong biển không. Bà-la-la đáp không suy giảm và ưa sống ở đó. Cuối kinh ghi <span class="han">阿修羅經第四竟</span> <span class="hanviet-inline">(a tu la kinh đệ tứ cánh)</span>, hai nghìn ba trăm sáu mươi hai chữ, cũng là kinh khép lại quyển 8.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Tám điều của biển lớn
 
@@ -46,7 +46,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">Bà-la-la trả lời rằng:</p>
 <p class="viet">“Trong đại hải của con có tám pháp vị tằng hữu, khiến cho các A-tu-la thấy vậy nên thích sống trong ấy. Những gì là tám?</p>
 <p class="viet">“Bạch Thế Tôn, đại hải của con từ đáy lên trên, chu vi dần dần rộng hơn, nghiêng chênh chếch lên dần mãi tạo thành bờ biển. Nước trong ấy luôn luôn đầy, chưa từng chảy ra ngoài.</p>
-<span class="kinh-cite">MA 35 - T26 0475c27–0476a04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma35/vi/tue_sy" target="_blank" rel="noopener">ma35/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
+<span class="kinh-cite">MA 35 - T26 0475c27–0476a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma35/vi/tue_sy" target="_blank" rel="noopener">ma35/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
 </div></div>
 
 Bảy điều còn lại: thủy triều không sai thời; sâu không đáy, rộng không bờ; nước cùng một vị mặn; nhiều châu báu; là chỗ ở của các loài thần lớn, có thân đến bảy trăm do-tuần; không dung tử thi, qua đêm gió đẩy vào bờ; năm sông lớn chảy vào thì bỏ tên cũ, gọi chung là biển.
@@ -58,14 +58,14 @@ Bảy điều còn lại: thủy triều không sai thời; sâu không đáy, r
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã chính pháp, luật trung (trúng) diệc hữu bát vị tằng hữu pháp, lệnh (linh) chư Tỳ-kheo kiến (hiện) dĩ lạc (nhạc, nhạo) trung. Vân hà vi (vy, vị) bát? Bà la la! Như đại hải tùng (thung, tung, tòng, túng, tụng) hạ chí thượng, chu hồi tiệm quảng, quân (vận) điều (điệu) chuyển thượng, dĩ thành ư ngạn, kỳ thủy thường mãn, vị tằng lưu xuất. Bà la la! Ngã chính pháp, luật diệc phục (phúc) như thị, tiệm tác tiệm học, tiệm tận tiệm giáo.</p>
 <p class="viet">“Này Bà-la-la, trong Chánh pháp luật của ta cũng có tám pháp vị tằng hữu, khiến cho các Tỳ-kheo thấy được bèn hoan lạc trong đó. Những gì là tám?</p>
 <p class="viet">“Này Bà-la-la, giống như đại hải, từ đáy lên trên, chu vi dần dần rộng hơn, nghiêng chênh chếch lên dần mãi tạo thành bờ biển. Nước trong ấy luôn luôn đầy, chưa từng chảy ra ngoài. Này Bà-la-la, Chánh pháp luật của Ta cũng giống như vậy, dần dần thực hành, dần dần học tập, dần dần đoạn trừ và dần dần giáo hóa.</p>
-<span class="kinh-cite">MA 35 - T26 0476b21–b25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma35/vi/tue_sy" target="_blank" rel="noopener">ma35/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
+<span class="kinh-cite">MA 35 - T26 0476b21–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma35/vi/tue_sy" target="_blank" rel="noopener">ma35/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Một vị - MA 35</div><div class="kinh-body">
 <p class="han">如大海水鹹，皆同一味，婆羅邏！我正法、律亦復如是，無欲為味，覺味、息味及道味。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như đại hải thủy giảm (hàm), giai đồng nhất vị, bà la la! Ngã chính pháp, luật diệc phục (phúc) như thị, vô dục vi (vy, vị) vị, giác (giáo) vị, tức vị cập đạo vị.</p>
 <p class="viet">“Lại nữa, này Bà-la-la, giống như nước trong đại hải cùng một vị mặn. Này Bà-la-la, Chánh pháp của ta cũng giống như vậy, chỉ có một vị là vị vô dục, vị giác, vị tịch tĩnh và vị đạo.</p>
-<span class="kinh-cite">MA 35 - T26 0476c11–c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma35/vi/tue_sy" target="_blank" rel="noopener">ma35/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
+<span class="kinh-cite">MA 35 - T26 0476c11–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma35/vi/tue_sy" target="_blank" rel="noopener">ma35/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
 </div></div>
 
 Châu báu của pháp là ba mươi bảy phẩm trợ đạo: [bốn niệm xứ](/tra-cuu/tu-niem-xu/), bốn chánh cần, bốn như ý túc, năm căn, năm lực, [bảy giác chi](/tra-cuu/that-giac-chi/), [Thánh đạo tám chi](/tra-cuu/bat-chanh-dao/). Các "thần lớn" của pháp là [bốn đôi tám bậc Thánh](/tra-cuu/tu-thanh-chung/), từ hướng Tu-đà-hoàn đến A-la-hán.
@@ -74,7 +74,7 @@ Châu báu của pháp là ba mươi bảy phẩm trợ đạo: [bốn niệm x�
 <p class="han">如大海清淨，不受死屍，若有命終者，過夜風便吹著岸上。婆羅邏！我正法、律亦復如是，聖眾清淨，不受死尸。若有不精進人惡生，非梵行稱梵行，非沙門稱沙門，彼雖墮在聖眾之中，然去聖眾遠，聖眾亦復去離彼遠。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như đại hải thanh tịnh, bất thọ tử thi, nhược hữu mạng chung giả, quá dạ phong tiện xuy trước (trứ) ngạn thượng. Bà la la! Ngã chính pháp, luật diệc phục (phúc) như thị, thánh chúng thanh tịnh, bất thọ tử thi. Nhược hữu bất tinh tiến nhân ác (ố, ô) sinh, phi phạm hạnh (hành, hàng, hạng) xưng (xứng) phạm hạnh, phi Sa-môn xưng Sa-môn, bỉ tuy đọa tại thánh chúng chi trung (trúng), nhiên khứ thánh chúng viễn, thánh chúng diệc phục khứ ly bỉ viễn.</p>
 <p class="viet">“Lại nữa, này Bà-la-la, giống như đại hải thanh tịnh không dung chứa tử thi, nếu có người mạng chung trong biển, thì qua một đêm, gió sẽ thổi tấp vào bờ. Này Bà-la-la, Chánh pháp luật của ta cũng giống như vậy, Thánh chúng thanh tịnh không dung chứa tử thi. Nếu có người nào không tinh tấn, sanh ra điều ác, phi phạm hạnh mà xưng là phạm hạnh, phi Sa-môn mà xưng là Sa-môn; người ấy dù ở trong Thánh chúng, nhưng cách Thánh chúng rất xa; Thánh chúng cũng lại cách người ấy rất xa.</p>
-<span class="kinh-cite">MA 35 - T26 0477a10–a15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma35/vi/tue_sy" target="_blank" rel="noopener">ma35/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
+<span class="kinh-cite">MA 35 - T26 0477a10–a15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma35/vi/tue_sy" target="_blank" rel="noopener">ma35/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
 </div></div>
 
 ## Kết kinh
@@ -85,7 +85,7 @@ Châu báu của pháp là ba mươi bảy phẩm trợ đạo: [bốn niệm x�
 <p class="viet">Bà-la-la thưa rằng:</p>
 <p class="viet">“Bạch Thế Tôn, tám pháp vị tằng hữu có trong đại hải của con không bằng tám pháp vị tằng hữu của Như Lai; không bằng một phần ngàn, một phần vạn; không thể so sánh, không thể ví dụ, không thể đếm, không thể kể, chỉ có tám pháp vị tằng hữu của Thế Tôn là cao hơn cả, là tối Thắng Lâm, là vi diệu, là tối thượng.</p>
 <p class="viet">“Hôm nay con xin tự quy y Phật, quy y Pháp và Chúng Tỳ-kheo; cúi mong Thế Tôn chấp nhận cho con làm Ưu-bà-tắc; bắt đầu từ hôm nay, con thân tự quy y, cho đến mạng chung.”</p>
-<span class="kinh-cite">MA 35 - T26 0477b09–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma35/vi/tue_sy" target="_blank" rel="noopener">ma35/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
+<span class="kinh-cite">MA 35 - T26 0477b09–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma35/vi/tue_sy" target="_blank" rel="noopener">ma35/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_008" target="_blank" rel="noopener">CBETA T0026_008</a></span>
 </div></div>
 
 ## Giải thích
@@ -114,7 +114,7 @@ Châu báu của pháp là ba mươi bảy phẩm trợ đạo: [bốn niệm x�
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [A-tu-la](/tra-cuu/a-tu-la/)
 - **Thuật ngữ:** [Chánh pháp](/tra-cuu/chanh-phap/) · [Bốn niệm xứ](/tra-cuu/tu-niem-xu/) · [Bảy giác chi](/tra-cuu/that-giac-chi/) · [Bát chánh đạo](/tra-cuu/bat-chanh-dao/) · [Tứ thánh chúng](/tra-cuu/tu-thanh-chung/) · [Sa-môn](/tra-cuu/sa-mon/) · [Tam quy y](/tra-cuu/tam-quy-y/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-5=bối cảnh, hỏi về A-tu-la (tóm), ¶6-7=điều thứ nhất của biển (trích), ¶8-14=bảy điều còn lại (tóm), ¶15-17=học dần (trích), ¶18-19=giới, sâu rộng (tóm), ¶20=một vị (trích), ¶21-22=châu báu, thần lớn (tóm), ¶23=không dung tử thi (trích), ¶24-26=năm sông, so sánh (tóm), ¶27-29=quy y (trích) -->
@@ -124,7 +124,7 @@ Châu báu của pháp là ba mươi bảy phẩm trợ đạo: [bốn niệm x�
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 8, kinh số 35: [CBETA T0026_008](https://cbetaonline.dila.edu.tw/zh/T0026_008)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma35/vi/tue_sy](https://suttacentral.net/ma35/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma35/vi/tue_sy](https://suttacentral.net/ma35/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma35](https://suttacentral.net/ma35)
 - Pāḷi tương đương: AN8.19, [suttacentral.net/an8.19](https://suttacentral.net/an8.19)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

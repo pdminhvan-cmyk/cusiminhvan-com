@@ -134,7 +134,7 @@ Những ngày trai trong tháng tương ứng với ngày Bố-tát (uposatha) t
 - **Kể ngục để biết sợ nhân xấu:** nuôi tàm quý, hai pháp hộ trì thế gian (AN 2.9).
 - **Chớ khinh ác nhỏ:** Pháp Cú 121; nghiệp nặng nhẹ tùy tâm (AN 3.100).
 - **Không ai chịu thay ai:** "cha con tuy thân, đường đi mỗi ngả".
-- **Trợ niệm là nhắc tâm lành:** như Xá-lợi-phất bên Anāthapiṇḍika (MN 143).
+- **Trợ niệm là nhắc tâm lành:** như Tôn giả Xá-lợi-phất bên Anāthapiṇḍika (MN 143).
 - **Ngày trai là ngày chánh niệm:** tương ứng ngày Bố-tát, tám giới (AN 8.41).
 
 ## Tra cứu trong bài

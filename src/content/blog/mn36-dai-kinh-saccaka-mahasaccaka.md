@@ -37,7 +37,7 @@ Khác với nhiều bài kinh, MN36 không mở ra bằng một câu hỏi hiề
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn36/pli/ms" target="_blank" rel="noopener">mn36:3.1–3.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn36/vi/minh_chau" target="_blank" rel="noopener">mn36/vi/minh_chau</a>)</span>
 </div></div>
 
-Theo Chú giải (Papañcasūdanī, tr. 729), Saccaka đến với **ý định luận chiến** (<span class="deva" lang="pi-Deva">वादारोपनज्झासयेन</span> *vādāropanajjhāsayena*): lần trước ông từng kéo cả hội chúng Vesālī đến mà bị bẽ mặt, nên lần này đi một mình, tính "nếu thắng thì tuyên bố, nếu thua thì chẳng ai biết, như múa trong bóng tối". Ānanda thỉnh Phật ngồi lại cũng vì lòng bi mẫn, mong Saccaka nhờ gặp Phật mà được lợi ích lâu dài (Chú giải, tr. 729–730). Thế Tôn ngồi xuống chỗ đã soạn; Saccaka đến, chào hỏi xã giao rồi ngồi một bên và mở lời.
+Theo Chú giải (Papañcasūdanī, tr. 729), Saccaka đến với **ý định luận chiến** (<span class="deva" lang="pi-Deva">वादारोपनज्झासयेन</span> *vādāropanajjhāsayena*): lần trước ông từng kéo cả hội chúng Vesālī đến mà bị bẽ mặt, nên lần này đi một mình, tính "nếu thắng thì tuyên bố, nếu thua thì chẳng ai biết, như múa trong bóng tối". Tôn giả Ānanda thỉnh Phật ngồi lại cũng vì lòng bi mẫn, mong Saccaka nhờ gặp Phật mà được lợi ích lâu dài (Chú giải, tr. 729–730). Thế Tôn ngồi xuống chỗ đã soạn; Saccaka đến, chào hỏi xã giao rồi ngồi một bên và mở lời.
 
 ## Saccaka nêu luận điểm: "tu thân" và "tu tâm"
 
@@ -227,7 +227,7 @@ Tại đây, trước khi bước vào khổ hạnh, **ba ví dụ** chưa từn
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn36/pli/ms" target="_blank" rel="noopener">mn36:18.1–18.12</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn36/vi/minh_chau" target="_blank" rel="noopener">mn36/vi/minh_chau</a>)</span>
 </div></div>
 
-Củi tươi tuy đã vớt lên cạn vẫn không bén lửa: **thân đã lìa dục nhưng tâm chưa đoạn dục** thì vẫn không thể giác ngộ. (Ghi chú bản dịch: §18 Pāḷi là <span class="deva" lang="pi-Deva">कामेहि वूपकट्ठा विहरन्ति</span> *kāmehi vūpakaṭṭhā viharanti* — "sống **xa lìa** các dục về thân", đối lại với §17 <span class="deva" lang="pi-Deva">अवूपकट्ठा</span> *avūpakaṭṭhā*; bản Việt Minh Châu ở đoạn này vẫn chép "sống **không** xả ly các dục về thân" như §17 — nên hiểu theo Pāḷi và bản Anh của Bhikkhu Sujato: thân đã lìa dục, chỉ có nội tâm chưa đoạn dục.)
+Củi tươi tuy đã vớt lên cạn vẫn không bén lửa: **thân đã lìa dục nhưng tâm chưa đoạn dục** thì vẫn không thể giác ngộ. (Ghi chú bản dịch: §18 Pāḷi là <span class="deva" lang="pi-Deva">कामेहि वूपकट्ठा विहरन्ति</span> *kāmehi vūpakaṭṭhā viharanti* — "sống **xa lìa** các dục về thân", đối lại với §17 <span class="deva" lang="pi-Deva">अवूपकट्ठा</span> *avūpakaṭṭhā*; bản Việt HT. Thích Minh Châu ở đoạn này vẫn chép "sống **không** xả ly các dục về thân" như §17 — nên hiểu theo Pāḷi và bản Anh của Bhikkhu Sujato: thân đã lìa dục, chỉ có nội tâm chưa đoạn dục.)
 
 ### 3. Củi khô, không nhựa, trên đất khô
 
@@ -515,7 +515,7 @@ Phần **đối thoại riêng của MN36** (luận điểm tu thân – tu tâm
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Saccaka Nigaṇṭhaputta (Aggivessana) · [Ānanda](/tra-cuu/ananda/) · [Āḷāra Kālāma](/tra-cuu/alara-kalama/) · [Uddaka Rāmaputta](/tra-cuu/uddaka-ramaputta/) · [Nigaṇṭha Nātaputta](/tra-cuu/nigantha-nataputta/)
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Saccaka Nigaṇṭhaputta (Aggivessana) · [Tôn giả Ānanda](/tra-cuu/ananda/) · [Āḷāra Kālāma](/tra-cuu/alara-kalama/) · [Uddaka Rāmaputta](/tra-cuu/uddaka-ramaputta/) · [Nigaṇṭha Nātaputta](/tra-cuu/nigantha-nataputta/)
 - **Địa danh:** [Vesālī](/tra-cuu/vesali/) · [Uruvelā](/tra-cuu/uruvela/)
 - **Thuật ngữ:** [Khổ hạnh](/tra-cuu/kho-hanh/) · [Trung đạo](/tra-cuu/trung-dao/) · [Thiền (jhāna)](/tra-cuu/thien-jhana/) · [Tam minh](/tra-cuu/tam-minh/) · [Bốn Thánh đế](/tra-cuu/tu-dieu-de/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [A-la-hán](/tra-cuu/a-la-han/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Phàm phu (puthujjana)](/tra-cuu/puthujjana/)
 - **Dịch giả:** [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/)

@@ -16,7 +16,7 @@ draft: false
 
 ## Câu chuyện: con rắn độc giữa thửa ruộng
 
-Buổi sáng ấy, một người nông phu đang cày trên miếng ruộng gần thành Xá-vệ. Thấy Đức Thế Tôn cùng Trưởng lão A-nan làm thị giả đi ngang, anh dừng tay đảnh lễ rồi lại tiếp tục luống cày của mình. Đức Phật không nói gì với anh. Ngài bước tới chỗ một túi tiền nằm dưới đất — thứ mà thiên nhãn của Ngài đã thấy rõ từ trước — rồi quay sang bảo A-nan: *"Hãy xem, A-nan, một con rắn độc."* Tôn giả thưa lại: *"Bạch Thế Tôn, con đã thấy, một con rắn độc chết người."*
+Buổi sáng ấy, một người nông phu đang cày trên miếng ruộng gần thành Xá-vệ. Thấy Đức Thế Tôn cùng Trưởng lão A-nan làm thị giả đi ngang, anh dừng tay đảnh lễ rồi lại tiếp tục luống cày của mình. Đức Phật không nói gì với anh. Ngài bước tới chỗ một túi tiền nằm dưới đất — thứ mà thiên nhãn của Ngài đã thấy rõ từ trước — rồi quay sang bảo Tôn giả A-nan: *"Hãy xem, A-nan, một con rắn độc."* Tôn giả thưa lại: *"Bạch Thế Tôn, con đã thấy, một con rắn độc chết người."*
 
 Người nông phu nghe trọn câu ấy. Đợi hai vị đi khuất, anh tìm đến chỗ "con rắn" định giết đi cho yên — nhưng tới nơi chỉ thấy một túi tiền. Anh chợt hiểu: Thế Tôn gọi túi tiền là rắn độc. Không buồn mở xem bên trong có gì, anh đặt túi sang một bên, phủ đất lấp lại, rồi điềm nhiên cày tiếp.
 

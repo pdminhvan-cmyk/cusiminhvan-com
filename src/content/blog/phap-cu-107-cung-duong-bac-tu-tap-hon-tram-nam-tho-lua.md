@@ -1,7 +1,7 @@
 ---
 title: "Một khoảnh khắc cúng dường hơn trăm năm thờ lửa (Pháp Cú 107)"
 seoTitle: "Pháp Cú 107: Một khoảnh cúng dường hơn trăm năm thờ lửa"
-description: "Pháp Cú 107: trăm năm thờ lửa trong rừng cầu sinh Phạm thiên không bằng giây lát cúng dường bậc tu tập — chuyện người cháu của Xá-lợi-phất."
+description: "Pháp Cú 107: trăm năm thờ lửa trong rừng cầu sinh Phạm thiên không bằng giây lát cúng dường bậc tu tập — chuyện người cháu của Tôn giả Xá-lợi-phất."
 pubDate: 2026-11-16T08:00:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"

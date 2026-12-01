@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "duy-ma-cật", "t475", "bất nhị", "im lặng",
 work: "Duy-ma-cật Sở Thuyết Kinh (維摩詰所說經) - phẩm 9"
 heroImage: "/images/posts/dai-thua-duy-ma-cat-09-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 9/13 - chữ Hán 入不二法門品, ngọn tháp giữa mây, nhãn Đại Thừa"
-source: "CBETA, T14, no. 475 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
+source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
 ---
 
@@ -100,4 +100,4 @@ Văn Thù nói bất nhị là "không lời, không nói, không chỉ, không 
 
 - **Hán văn:** CBETA, T14, no. 475, 維摩詰所說經, 入不二法門品, quyển 2, phẩm 9 - <a href="https://cbetaonline.dila.edu.tw/zh/T0475_002" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0475_002</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA, lược các dấu ngoặc kép.
 - **Bản Việt:** HT. Thích Duy Lực dịch, Duy-ma-cật Sở Thuyết Kinh (Từ Ân Thiền Đường, Santa Ana, 1991), phẩm 9 - trích từ <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">phapthihoi.org (PDF)</a>, đối chiếu <a href="https://www.niemphat.vn/downloads/giang-kinh/kinh-duy-ma-cat/kinh-duy-ma-cat-ht-duy-luc-dich.pdf" target="_blank" rel="noopener">niemphat.vn (PDF)</a>. Chỉ trích phần kinh văn, không trích phần lược giải của dịch giả; chính tả giữ theo nguồn.
-- **Đối chiếu:** MN 1 Mūlapariyāya, SN 22.95 Pheṇapiṇḍūpama, SN 44.10 Ānanda, MN 63 Cūḷamālukya, MN 72 Aggivacchagotta.
+- **Đối chiếu:** MN 1 Mūlapariyāya, SN 22.95 Pheṇapiṇḍūpama, SN 44.10 Tôn giả Ānanda, MN 63 Cūḷamālukya, MN 72 Aggivacchagotta.

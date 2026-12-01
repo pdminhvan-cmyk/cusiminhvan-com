@@ -13,7 +13,7 @@ faq:
   - { q: "Nhất tâm nhị môn là gì?", a: "Khởi tín luận nói y nơi một tâm có hai môn: môn tâm chân như và môn tâm sinh diệt. Mỗi môn đều gồm hết mọi pháp, vì hai môn không tách lìa nhau; đó là hai cách nhìn một tâm, không phải hai tâm." }
   - { q: "Vì sao luận nói chân như lìa ngôn thuyết?", a: "Luận nói mọi pháp chỉ do vọng niệm mà có sai khác; lìa vọng niệm thì không có tướng cảnh giới. Vì thế chân như lìa tướng lời nói, tên gọi và tướng tâm duyên; gọi là chân như chỉ là dùng lời để bỏ lời." }
   - { q: "Như thật không và như thật bất không khác nhau thế nào?", a: "Như thật không là chân như không tương ưng với pháp nhiễm, lìa mọi tướng sai biệt do vọng tâm. Như thật bất không là chân như có tự thể, đủ vô lượng tánh công đức vô lậu. Hai nghĩa này dựa vào ngôn thuyết để phân biệt." }
-source: "CBETA, T32, no. 1666 (Mã Minh tạo, Chân Đế dịch) · Việt: Chân Hiền Tâm dịch và giải (thientruclam.info)"
+source: "CBETA, T32, no. 1666 (Bồ-tát Mã Minh tạo, Ngài Chân Đế dịch) · Việt: Chân Hiền Tâm dịch và giải (thientruclam.info)"
 draft: false
 ---
 
@@ -21,7 +21,7 @@ draft: false
 
 ## Bối cảnh
 
-Đây là bài 2/6 của loạt Đại thừa khởi tín luận (T1666, Chân Đế dịch). Sau phần Lập nghĩa ở [bài 1](/blog/dai-thua-khoi-tin-luan-1-nhan-duyen-lap-nghia/), phần Giải thích chia ba: Hiển thị chánh nghĩa, Đối trị tà chấp, Phân biệt tướng phát tâm. Hiển thị chánh nghĩa lại chia hai môn; bài này là môn chân như, ba bài sau là môn sinh diệt. Phần Việt là bản **Chân Hiền Tâm dịch và giải** (thientruclam.info). Về tranh luận tác giả, xem ghi chú ở bài 1.
+Đây là bài 2/6 của loạt Đại thừa khởi tín luận (T1666, Ngài Chân Đế dịch). Sau phần Lập nghĩa ở [bài 1](/blog/dai-thua-khoi-tin-luan-1-nhan-duyen-lap-nghia/), phần Giải thích chia ba: Hiển thị chánh nghĩa, Đối trị tà chấp, Phân biệt tướng phát tâm. Hiển thị chánh nghĩa lại chia hai môn; bài này là môn chân như, ba bài sau là môn sinh diệt. Phần Việt là bản **Chân Hiền Tâm dịch và giải** (thientruclam.info). Về tranh luận tác giả, xem ghi chú ở bài 1.
 
 ## Một tâm, hai môn
 

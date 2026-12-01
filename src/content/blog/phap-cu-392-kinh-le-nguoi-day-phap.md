@@ -19,7 +19,7 @@ Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-
 
 Tôn giả Xá-lợi-phất được nghe bài kệ Phật pháp đầu tiên từ Tôn giả Ác Bệ (Assaji). Từ ngày chứng quả Tu-đà-hoàn, hễ nghe Tôn giả Ác Bệ ở nơi nào, Tôn giả luôn hướng về phía ấy chắp tay cung kính, và nằm quay đầu về hướng ấy.
 
-Các Tỳ-kheo bàn tán rằng Tôn giả Xá-lợi-phất theo tà kiến, mỗi ngày đều lễ bốn phương, rồi bạch lên Đức Phật. Ngài gọi Tôn giả đến hỏi; Tôn giả thưa: Đức Thế Tôn biết con có hay không lễ phương hướng. Đức Phật bảo các Tỳ-kheo: Xá-lợi-phất không lễ phương hướng, mà kính lễ Tôn giả Ác Bệ, người đầu tiên đã dạy pháp cho mình; một vị Sa-môn kính trọng người dạy pháp như Bà-la-môn kính thờ lửa thiêng. Rồi Ngài nói bài kệ này.
+Các Tỳ-kheo bàn tán rằng Tôn giả Xá-lợi-phất theo tà kiến, mỗi ngày đều lễ bốn phương, rồi bạch lên Đức Phật. Ngài gọi Tôn giả đến hỏi; Tôn giả thưa: Đức Thế Tôn biết con có hay không lễ phương hướng. Đức Phật bảo các Tỳ-kheo: Tôn giả Xá-lợi-phất không lễ phương hướng, mà kính lễ Tôn giả Ác Bệ, người đầu tiên đã dạy pháp cho mình; một vị Sa-môn kính trọng người dạy pháp như Bà-la-môn kính thờ lửa thiêng. Rồi Ngài nói bài kệ này.
 
 *(Tích truyện tóm lược theo Chú giải Pháp Cú - Dhammapada-aṭṭhakathā, chuyện “Sāriputtattheravatthu” (chuyện Trưởng lão Sāriputta); không trích nguyên văn.)*
 

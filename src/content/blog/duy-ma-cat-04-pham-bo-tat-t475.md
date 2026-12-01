@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "duy-ma-cật", "t475", "bồ tát", "đạo tràng
 work: "Duy-ma-cật Sở Thuyết Kinh (維摩詰所說經) - phẩm 4"
 heroImage: "/images/posts/dai-thua-duy-ma-cat-04-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 4/13 - chữ Hán 菩薩品, nhãn Đại Thừa"
-source: "CBETA, T14, no. 475 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
+source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
 ---
 

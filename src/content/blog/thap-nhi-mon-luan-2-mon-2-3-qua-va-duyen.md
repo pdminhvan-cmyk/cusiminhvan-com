@@ -13,7 +13,7 @@ faq:
   - { q: "Môn Quán có quả không quả bàn về điều gì?", a: "Môn 2 xét ba khả năng: quả đã có sẵn trong nhân, chưa có trong nhân, hoặc vừa có vừa không. Luận cho rằng cả ba đều không giải thích được sự sinh, nên kết luận các pháp không sinh." }
   - { q: "Bốn duyên trong Thập nhị môn luận là gì?", a: "Nhân duyên, thứ đệ duyên, duyên duyên và tăng thượng duyên. Luận nêu định nghĩa từng duyên rồi chỉ ra rằng quả không có trong từng duyên, cũng không có trong sự hòa hợp của chúng." }
   - { q: "Vì sao luận hỏi quả sao không ra từ phi duyên?", a: "Nếu quả không có sẵn trong duyên mà vẫn ra từ duyên, thì duyên và phi duyên đều không chứa quả như nhau; vậy không có lý do gì quả chỉ ra từ duyên mà không ra từ phi duyên." }
-source: "CBETA, T30, no. 1568 (Long Thọ tạo, Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Nhất Chân (phapthihoi.org)"
+source: "CBETA, T30, no. 1568 (Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Nhất Chân (phapthihoi.org)"
 draft: false
 ---
 

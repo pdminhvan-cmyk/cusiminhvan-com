@@ -12,11 +12,11 @@ source: "SuttaCentral — MN 53 (Sekha Sutta), Pāḷi Mahāsaṅgīti + bản V
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Tại [Kapilavatthu](/tra-cuu/kapilavatthu/), trong một giảng đường mới của bộ tộc Sakya, [Đức Phật](/tra-cuu/duc-phat/) thuyết pháp quá nửa đêm, rồi vì đau lưng liền giao cho Tôn giả [Ānanda](/tra-cuu/ananda/) giảng tiếp "hữu học đạo" (<span class="deva" lang="pi-Deva">सेख पाटिपद</span> *sekha pāṭipada*) cho [Mahānāma](/tra-cuu/mahanama/) và người Sakya. Ānanda nêu đủ **mười lăm pháp làm nên hạnh**: bốn nền tảng (giới hạnh, hộ trì các căn, tiết độ ăn uống, chú tâm cảnh giác), **bảy diệu pháp**, và **bốn Thiền**; kế đó là **ba minh** (túc mạng, thiên nhãn, lậu tận) làm nên trí. Đủ các pháp ấy thì được gọi là [bậc hữu học](/tra-cuu/sekha/) — ví như gà mái ấp đủ ấm tám đến mười hai trứng thì gà con tự mổ vỏ thoát ra, ba lần "phá vỏ" chính là ba minh. Cuối kinh, Thế Tôn ngồi dậy ấn khả "Lành thay", và người Sakya hoan hỷ tín thọ.
+> **Tóm tắt nhanh:** Tại [Kapilavatthu](/tra-cuu/kapilavatthu/), trong một giảng đường mới của bộ tộc Sakya, [Đức Phật](/tra-cuu/duc-phat/) thuyết pháp quá nửa đêm, rồi vì đau lưng liền giao cho Tôn giả [Ānanda](/tra-cuu/ananda/) giảng tiếp "hữu học đạo" (<span class="deva" lang="pi-Deva">सेख पाटिपद</span> *sekha pāṭipada*) cho [Mahānāma](/tra-cuu/mahanama/) và người Sakya. Tôn giả Ānanda nêu đủ **mười lăm pháp làm nên hạnh**: bốn nền tảng (giới hạnh, hộ trì các căn, tiết độ ăn uống, chú tâm cảnh giác), **bảy diệu pháp**, và **bốn Thiền**; kế đó là **ba minh** (túc mạng, thiên nhãn, lậu tận) làm nên trí. Đủ các pháp ấy thì được gọi là [bậc hữu học](/tra-cuu/sekha/) — ví như gà mái ấp đủ ấm tám đến mười hai trứng thì gà con tự mổ vỏ thoát ra, ba lần "phá vỏ" chính là ba minh. Cuối kinh, Thế Tôn ngồi dậy ấn khả "Lành thay", và người Sakya hoan hỷ tín thọ.
 
 ## Bối cảnh
 
-Kinh Hữu Học có một nét lạ: phần giáo lý cốt lõi không do chính [Đức Phật](/tra-cuu/duc-phat/) giảng, mà do Tôn giả [Ānanda](/tra-cuu/ananda/) thay lời — Thế Tôn chỉ mở đầu bằng một thời pháp dài rồi vì đau lưng mà nằm nghỉ, giao lại cho Ānanda, và đến cuối kinh thì ngồi dậy ấn khả. Bối cảnh là [Kapilavatthu](/tra-cuu/kapilavatthu/), quê hương dòng họ Thích-ca (Sakya), tại tinh xá Nigrodha (Nigrodhārāma — "vườn cây đa").
+Kinh Hữu Học có một nét lạ: phần giáo lý cốt lõi không do chính [Đức Phật](/tra-cuu/duc-phat/) giảng, mà do Tôn giả [Ānanda](/tra-cuu/ananda/) thay lời — Thế Tôn chỉ mở đầu bằng một thời pháp dài rồi vì đau lưng mà nằm nghỉ, giao lại cho Tôn giả Ānanda, và đến cuối kinh thì ngồi dậy ấn khả. Bối cảnh là [Kapilavatthu](/tra-cuu/kapilavatthu/), quê hương dòng họ Thích-ca (Sakya), tại tinh xá Nigrodha (Nigrodhārāma — "vườn cây đa").
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MN53 1</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">एवं मे सुतं – एकं समयं भगवा सक्‍केसु विहरति कपिलवत्थुस्मिं निग्रोधारामे।</p>
@@ -48,7 +48,7 @@ Thế Tôn im lặng nhận lời. Người Sakya về giảng đường **trả
 
 ## Thế Tôn giao cho Tôn giả Ānanda giảng
 
-Thế Tôn đến giảng đường, rửa chân, ngồi dựa cột ở giữa, mặt hướng phía Ðông; chúng Tỷ-kheo ngồi dựa tường phía Tây, người Sakya ngồi dựa tường phía Ðông — tất cả đều để Thế Tôn ngồi trước mặt. Ngài thuyết pháp, khai thị, khích lệ cho đến quá nửa đêm, rồi nhờ Ānanda giảng tiếp **hữu học đạo** (<span class="deva" lang="pi-Deva">सेख पाटिपद</span> *sekha pāṭipada* — con đường thực hành của bậc còn đang tu học), vì "Ta bị đau lưng". Nói xong, Thế Tôn trải đại y gấp bốn, nằm nghiêng bên hữu theo dáng nằm con sư tử, chánh niệm tỉnh giác, hướng niệm đến lúc thức dậy.
+Thế Tôn đến giảng đường, rửa chân, ngồi dựa cột ở giữa, mặt hướng phía Ðông; chúng Tỷ-kheo ngồi dựa tường phía Tây, người Sakya ngồi dựa tường phía Ðông — tất cả đều để Thế Tôn ngồi trước mặt. Ngài thuyết pháp, khai thị, khích lệ cho đến quá nửa đêm, rồi nhờ Tôn giả Ānanda giảng tiếp **hữu học đạo** (<span class="deva" lang="pi-Deva">सेख पाटिपद</span> *sekha pāṭipada* — con đường thực hành của bậc còn đang tu học), vì "Ta bị đau lưng". Nói xong, Thế Tôn trải đại y gấp bốn, nằm nghiêng bên hữu theo dáng nằm con sư tử, chánh niệm tỉnh giác, hướng niệm đến lúc thức dậy.
 
 <div class="kinh"><div class="kinh-head">Thế Tôn nhờ Ānanda, rồi nằm nghỉ - MN53 4–5</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">अथ खो भगवा निवासेत्वा पत्तचीवरमादाय सद्धिं भिक्खुसङ्घेन येन सन्थागारं तेनुपसङ्कमि; उपसङ्कमित्वा पादे पक्खालेत्वा सन्थागारं पविसित्वा मज्झिमं थम्भं निस्साय पुरत्थाभिमुखो निसीदि। भिक्खुसङ्घोपि खो पादे पक्खालेत्वा सन्थागारं पविसित्वा पच्छिमं भित्तिं निस्साय पुरत्थाभिमुखो निसीदि, भगवन्तंयेव पुरक्खत्वा। कापिलवत्थवापि खो सक्या पादे पक्खालेत्वा सन्थागारं पविसित्वा पुरत्थिमं भित्तिं निस्साय पच्छिमाभिमुखा निसीदिंसु, भगवन्तंयेव पुरक्खत्वा। अथ खो भगवा कापिलवत्थवे सक्ये बहुदेव रत्तिं धम्मिया कथाय सन्दस्सेत्वा समादपेत्वा समुत्तेजेत्वा सम्पहंसेत्वा आयस्मन्तं आनन्दं आमन्तेसि – ‘‘पटिभातु तं, आनन्द, कापिलवत्थवानं सक्यानं सेखो पाटिपदो। पिट्ठि मे आगिलायति; तमहं आयमिस्सामी’’ति। ‘‘एवं, भन्ते’’ति खो आयस्मा आनन्दो भगवतो पच्‍चस्सोसि। अथ खो भगवा चतुग्गुणं सङ्घाटिं पञ्‍ञापेत्वा दक्खिणेन पस्सेन सीहसेय्यं कप्पेसि, पादे पादं अच्‍चाधाय, सतो सम्पजानो, उट्ठानसञ्‍ञं मनसि करित्वा।</p>
@@ -60,11 +60,11 @@ Thế Tôn đến giảng đường, rửa chân, ngồi dựa cột ở giữa,
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn53/pli/ms" target="_blank" rel="noopener">mn53:4.1–5.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn53/vi/minh_chau" target="_blank" rel="noopener">mn53/vi/minh_chau</a>)</span>
 </div></div>
 
-Vì sao trong hàng tám mươi đại đệ tử — Sāriputta, Moggallāna, Mahākassapa… — Thế Tôn lại giao việc này cho Ānanda? Theo Chú giải, vì Ānanda là bậc **đa văn hàng đầu**, nổi tiếng trong nhóm vương tộc Sakya và có tài giảng pháp "êm dịu với câu cú, văn tự trọn vẹn"; lại nữa, "hữu học đạo" bao trùm cả ba học (giới – định – tuệ), tức cả Tam Tạng, mà Ānanda là bậc tinh thông Tam Tạng nên có thể trình bày đủ.
+Vì sao trong hàng tám mươi đại đệ tử — Tôn giả Sāriputta, Tôn giả Moggallāna, Mahākassapa… — Thế Tôn lại giao việc này cho Tôn giả Ānanda? Theo Chú giải, vì Tôn giả Ānanda là bậc **đa văn hàng đầu**, nổi tiếng trong nhóm vương tộc Sakya và có tài giảng pháp "êm dịu với câu cú, văn tự trọn vẹn"; lại nữa, "hữu học đạo" bao trùm cả ba học (giới – định – tuệ), tức cả Tam Tạng, mà Tôn giả Ānanda là bậc tinh thông Tam Tạng nên có thể trình bày đủ.
 
 ## Ānanda nêu khuôn: bậc Thánh đệ tử hữu học
 
-Ānanda nói với **Mahānāma**, vị lãnh đạo đứng đầu hội chúng Sakya hôm ấy (nhiếp phục được Mahānāma tức là nhiếp phục cả hội chúng — theo Chú giải). Ngài nêu trước cái **khuôn** rồi mới giải rộng: một vị Thánh đệ tử (<span class="deva" lang="pi-Deva">अरियसावक</span> *ariyasāvaka*) hữu học là người (1) thành tựu giới hạnh, (2) hộ trì các căn, (3) biết tiết độ trong ăn uống, (4) chú tâm cảnh giác, (5) thành tựu bảy diệu pháp, (6) hiện tại lạc trú bốn Thiền.
+Tôn giả Ānanda nói với **Mahānāma**, vị lãnh đạo đứng đầu hội chúng Sakya hôm ấy (nhiếp phục được Mahānāma tức là nhiếp phục cả hội chúng — theo Chú giải). Ngài nêu trước cái **khuôn** rồi mới giải rộng: một vị Thánh đệ tử (<span class="deva" lang="pi-Deva">अरियसावक</span> *ariyasāvaka*) hữu học là người (1) thành tựu giới hạnh, (2) hộ trì các căn, (3) biết tiết độ trong ăn uống, (4) chú tâm cảnh giác, (5) thành tựu bảy diệu pháp, (6) hiện tại lạc trú bốn Thiền.
 
 <div class="kinh"><div class="kinh-head">Ānanda nói với Mahānāma - MN53 6</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">अथ खो आयस्मा आनन्दो महानामं सक्‍कं आमन्तेसि – ‘‘इध, महानाम, अरियसावको सीलसम्पन्‍नो होति, इन्द्रियेसु गुत्तद्वारो होति, भोजने मत्तञ्‍ञू होति, जागरियं अनुयुत्तो होति, सत्तहि सद्धम्मेहि समन्‍नागतो होति, चतुन्‍नं झानानं आभिचेतसिकानं दिट्ठधम्मसुखविहारानं निकामलाभी होति अकिच्छलाभी अकसिरलाभी।</p>
@@ -144,7 +144,7 @@ Nhóm thứ năm là **bảy diệu pháp** ("pháp của bậc Chân Nhân" —
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn53/pli/ms" target="_blank" rel="noopener">mn53:11.1–17.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn53/vi/minh_chau" target="_blank" rel="noopener">mn53/vi/minh_chau</a>)</span>
 </div></div>
 
-Pháp thứ nhất — lòng tin — được nói bằng cả **mười hiệu của Như Lai** ("Ngài là Thế Tôn, bậc A-la-hán, Chánh Ðẳng Giác, Minh Hạnh Túc…"), trong đó **"Minh Hạnh Túc"** (<span class="deva" lang="pi-Deva">विज्जाचरणसम्पन्नो</span> *vijjācaraṇasampanno*) chính là nhan đề ẩn của bài kinh này: toàn bộ các pháp Ānanda đang giảng là để làm nên "minh" và "hạnh".
+Pháp thứ nhất — lòng tin — được nói bằng cả **mười hiệu của Như Lai** ("Ngài là Thế Tôn, bậc A-la-hán, Chánh Ðẳng Giác, Minh Hạnh Túc…"), trong đó **"Minh Hạnh Túc"** (<span class="deva" lang="pi-Deva">विज्जाचरणसम्पन्नो</span> *vijjācaraṇasampanno*) chính là nhan đề ẩn của bài kinh này: toàn bộ các pháp Tôn giả Ānanda đang giảng là để làm nên "minh" và "hạnh".
 
 | # | Diệu pháp | Pāḷi | Nội dung |
 |---|---|---|---|
@@ -239,7 +239,7 @@ Với sự đoạn tận các [lậu hoặc](/tra-cuu/lau-hoac/), ngay trong hi�
 
 ## Minh và Hạnh: tổng kết
 
-Ānanda gom lại: tất cả các pháp đã giảng chia làm hai phần. Sáu nhóm đầu (giới, hộ căn, tiết độ ăn, cảnh giác, bảy diệu pháp, bốn Thiền) thuộc về **hạnh** (*caraṇa*).
+Tôn giả Ānanda gom lại: tất cả các pháp đã giảng chia làm hai phần. Sáu nhóm đầu (giới, hộ căn, tiết độ ăn, cảnh giác, bảy diệu pháp, bốn Thiền) thuộc về **hạnh** (*caraṇa*).
 
 <div class="kinh"><div class="kinh-head">Hạnh đức (caraṇa) - MN53 23</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘यम्पि, महानाम, अरियसावको सीलसम्पन्‍नो होति, इदम्पिस्स होति चरणस्मिं; यम्पि, महानाम, अरियसावको इन्द्रियेसु गुत्तद्वारो होति, इदम्पिस्स होति चरणस्मिं; यम्पि, महानाम, अरियसावको भोजने मत्तञ्‍ञू होति, इदम्पिस्स होति चरणस्मिं; यम्पि, महानाम, अरियसावको जागरियं अनुयुत्तो होति, इदम्पिस्स होति चरणस्मिं; यम्पि, महानाम, अरियसावको सत्तहि सद्धम्मेहि समन्‍नागतो होति, इदम्पिस्स होति चरणस्मिं; यम्पि, महानाम, अरियसावको चतुन्‍नं झानानं आभिचेतसिकानं दिट्ठधम्मसुखविहारानं निकामलाभी होति अकिच्छलाभी अकसिरलाभी, इदम्पिस्स होति चरणस्मिं।</p>
@@ -256,7 +256,7 @@ Còn ba minh (túc mạng, thiên nhãn, lậu tận) thuộc về **trí/minh**
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn53/pli/ms" target="_blank" rel="noopener">mn53:24.1–24.3</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn53/vi/minh_chau" target="_blank" rel="noopener">mn53/vi/minh_chau</a>)</span>
 </div></div>
 
-Hợp đủ hai phần thì gọi là **minh cụ túc, hạnh cụ túc, minh hạnh cụ túc** (<span class="deva" lang="pi-Deva">विज्जाचरणसम्पन्नो</span> *vijjācaraṇasampanno*). Ānanda dẫn bài kệ của Phạm thiên **Sanankumara** (Thường Ðồng Hình Phạm thiên) làm chứng, bài kệ được Thế Tôn ấn khả.
+Hợp đủ hai phần thì gọi là **minh cụ túc, hạnh cụ túc, minh hạnh cụ túc** (<span class="deva" lang="pi-Deva">विज्जाचरणसम्पन्नो</span> *vijjācaraṇasampanno*). Tôn giả Ānanda dẫn bài kệ của Phạm thiên **Sanankumara** (Thường Ðồng Hình Phạm thiên) làm chứng, bài kệ được Thế Tôn ấn khả.
 
 <div class="kinh"><div class="kinh-head">Minh hạnh cụ túc và kệ Phạm thiên - MN53 25</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘अयं वुच्‍चति, महानाम, अरियसावको विज्‍जासम्पन्‍नो इतिपि चरणसम्पन्‍नो इतिपि विज्‍जाचरणसम्पन्‍नो इतिपि। ‘‘ब्रह्मुनापेसा, महानाम, सनङ्कुमारेन गाथा भासिता – ‘खत्तियो सेट्ठो जनेतस्मिं, ये गोत्तपटिसारिनो। विज्‍जाचरणसम्पन्‍नो, सो सेट्ठो देवमानुसे’ति॥ ‘‘सा खो पनेसा, महानाम, ब्रह्मुना सनङ्कुमारेन गाथा सुगीता नो दुग्गीता, सुभासिता नो दुब्भासिता, अत्थसंहिता नो अनत्थसंहिता, अनुमता भगवता’’ति।</p>
@@ -290,7 +290,7 @@ Thế Tôn — vốn không ngủ mà lắng nghe trọn bài giảng (theo Chú
 
 **3. Ý nghĩa ảnh dụ con gà.** Điểm cốt của ảnh dụ không phải là "chờ đợi thụ động", mà là **điều kiện đủ thì quả tất đến**. Gà mái chỉ cần ấp đúng, đều, đủ — không cần "mong" cho trứng nở; con đường cũng vậy: khi mười lăm pháp được tu tập viên mãn, ba minh "phá vỏ" một cách tự nhiên. Người tu không cầu mong kết quả, mà lo làm cho đủ nhân.
 
-**4. Vì sao Ānanda giảng mà Phật chỉ ấn khả?** Ngoài lý do "đau lưng", Chú giải nêu rằng Thế Tôn cố ý **xác định đề tài** (<span class="deva" lang="pi-Deva">सेख पाटिपद</span> *sekha pāṭipada*) rồi giao cho Ānanda, vì trong hội chúng có nhiều bậc hữu học ngồi nghe sẽ "tự xác định được" chỗ mình đang tới; và vì người Sakya thân thiết, quý mến Ānanda. "Đau lưng" cũng được Chú giải giải thích tinh tế: không hẳn là bệnh, mà là cớ để Thế Tôn dùng đủ **bốn oai nghi** (đi, đứng, ngồi, nằm) nơi giảng đường mới, khiến phước cúng dường của người Sakya thêm trọn vẹn.
+**4. Vì sao Tôn giả Ānanda giảng mà Phật chỉ ấn khả?** Ngoài lý do "đau lưng", Chú giải nêu rằng Thế Tôn cố ý **xác định đề tài** (<span class="deva" lang="pi-Deva">सेख पाटिपद</span> *sekha pāṭipada*) rồi giao cho Tôn giả Ānanda, vì trong hội chúng có nhiều bậc hữu học ngồi nghe sẽ "tự xác định được" chỗ mình đang tới; và vì người Sakya thân thiết, quý mến Tôn giả Ānanda. "Đau lưng" cũng được Chú giải giải thích tinh tế: không hẳn là bệnh, mà là cớ để Thế Tôn dùng đủ **bốn oai nghi** (đi, đứng, ngồi, nằm) nơi giảng đường mới, khiến phước cúng dường của người Sakya thêm trọn vẹn.
 
 **5. Ghi chú đối chiếu bản dịch.** Ở phần hộ trì các căn (§8) và bốn Thiền (§18), bản Pāḷi dùng "…pe…" (<span class="deva" lang="pi-Deva">पेय्याल</span> *peyyāla*, lược bớt phần lặp); bản Việt của HT. Thích Minh Châu chép đủ, nên đọc bản Việt sẽ thấy dài hơn bản Pāḷi gốc — đây là cách trình bày, không phải thêm nội dung.
 
@@ -315,4 +315,4 @@ Theo truyền thống, nội dung "mười lăm pháp + ba minh" của MN53 trù
 - Việt — HT. Thích Minh Châu dịch (Bình Anson hiệu đính): [mn53/vi/minh_chau (suttacentral.net)](https://suttacentral.net/mn53/vi/minh_chau)
 - English — Bhikkhu Sujato, *A Trainee*: [mn53/en/sujato (suttacentral.net)](https://suttacentral.net/mn53/en/sujato)
 - Danh mục kinh tương đương: [suttacentral.net/mn53 (suttacentral.net)](https://suttacentral.net/mn53) — không có bản Trung A-hàm tương đương trong chỉ mục của site (tra ngày 24/10/2026).
-- Chú Giải Trung Bộ Kinh (Papañcasūdanī — Sekhasuttavaṇṇanā), bản Việt: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài này có trích ý Chú giải (bản Thái–Việt, sudhamma.net) cho phần bối cảnh, lý do giao Ānanda và ảnh dụ con gà.
+- Chú Giải Trung Bộ Kinh (Papañcasūdanī — Sekhasuttavaṇṇanā), bản Việt: [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf) — bài này có trích ý Chú giải (bản Thái–Việt, sudhamma.net) cho phần bối cảnh, lý do giao Tôn giả Ānanda và ảnh dụ con gà.

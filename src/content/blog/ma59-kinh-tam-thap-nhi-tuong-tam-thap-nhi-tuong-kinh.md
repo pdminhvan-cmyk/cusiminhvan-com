@@ -14,7 +14,7 @@ faq:
   - { q: "MA59 tương đương kinh Pāḷi nào?", a: "SuttaCentral ghi MA59 tương đương đầy đủ với DN30 (Lakkhaṇasutta, Trường Bộ) và bản Arv26. Không có kinh Trung Bộ tương đương." }
   - { q: "MA59 khác DN30 ở chỗ nào?", a: "MA59 chỉ kể danh sách ba mươi hai tướng. DN30 dài hơn nhiều, giải thích nghiệp nào trong đời trước đưa đến từng tướng và kèm các bài kệ." }
   - { q: "MA59 thuộc phẩm nào?", a: "MA59 là kinh thứ hai của phẩm Vương tương ưng (王相應品), quyển 11 Trung A-hàm." }
-source: "CBETA T26 (Trung A-hàm), quyển 11, kinh số 59 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu DN30 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 11, kinh số 59 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu DN30 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Tập tương ưng (MA42-57): bắt đầu từ [MA42 - 
 
 Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Kinh dài 1.608 chữ Hán theo ghi chú cuối kinh của CBETA. Đoạn nói về hai đường của bậc Đại nhân được lặp năm lần: lúc các tỳ-kheo bàn, lúc Phật nghe, lúc các tỳ-kheo thưa lại, lúc Phật nhắc, và ở cuối kinh.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Các tỳ-kheo bàn nhau
 
@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, chư Tỳ-kheo ư trung (trúng) thực (tự) hậu tập tọa giảng đường, cộng luận thử sự: “Chư hiền! Thậm kỳ! Thậm đặc! Đại nhân thành tựu tam thập nhị tướng (tương), tất hữu nhị xứ (xử) chân đế bất hư. Nhược tại gia giả, tất vi (vy, vị) chuyển luân vương (vượng), thông minh trí tuệ, hữu tứ chủng (chúng) quân, chỉnh ngự thiên hạ, do kỷ tự tại; như pháp pháp vương thành tựu thất bảo, bỉ thất bảo giả, luân bảo, tượng bảo, mã bảo, châu bảo, nữ bảo, cư sĩ bảo, chủ binh thần bảo, thị vi thất, thiên tử cụ túc, nhan mạo đoan chính, dũng mãnh vô úy, năng phục tha chúng, bỉ tất thống lĩnh thử nhất thiết địa nãi chí đại hải, bất dĩ đao trượng, dĩ pháp giáo lệnh (linh), lệnh đắc an lạc (nhạc, nhạo). Nhược thế trừ tu phát, trước (trứ) ca-sa y, chí tín, xả gia, vô gia, học đạo giả, tất đắc Như Lai, vô sở trước, đẳng chính giác, danh xưng (xứng) lưu bố, chu văn thập phương. ”</p>
 <p class="viet">Bấy giờ các Tỳ-kheo sau khi ăn trưa xong, tụ tập ngồi tại giảng đường, cùng luận bàn như sau:</p>
 <p class="viet">“Này Chư Hiền, kỳ diệu thay, hy hữu thay! Bậc Đại nhân thành tựu ba mươi hai tướng thì chắc chắn có hai trường hợp, chân thật, không hư dối. Nếu ở tại gia, chắc chắn vị ấy làm Chuyển luân vương, thông minh trí tuệ, có bốn loại quân, chỉnh trị thiên hạ, tự do tự tại, là Pháp vương hành động theo chánh pháp, thành tựu bảy báu. Bảy báu ấy là xe báu, voi báu, ngựa báu, ngọc báu, nữ báu, cư sĩ báu, tướng quân báu. Vị ấy có đủ một ngàn con trai dung mạo đẹp đẽ, dõng mãnh, không sợ, nhiếp phục được địch quân. Vị ấy thống lãnh toàn thể cõi đất này cho đến biển cả; không dùng đao gậy mà dùng pháp trị hóa khiến cho an lạc. Nếu vị ấy cạo bỏ râu tóc, mặc áo ca-sa, chí tín, từ bỏ gia đình, sống không gia đình, học đạo, chắc chắn chứng đắc quả Như Lai, Vô Sở Trước, Đẳng Chánh Giác, tiếng tăm vang dội, mười phương đều nghe.”</p>
-<span class="kinh-cite">MA 59 - T26 0493a27–b08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma59/vi/tue_sy" target="_blank" rel="noopener">ma59/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
+<span class="kinh-cite">MA 59 - T26 0493a27–b08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma59/vi/tue_sy" target="_blank" rel="noopener">ma59/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
 </div></div>
 
 Phật đang tĩnh tọa, nghe được bằng thiên nhĩ. Chiều đến, Phật tới giảng đường, hỏi chuyện và nhận lời thỉnh nói về ba mươi hai tướng.
@@ -53,7 +53,7 @@ Phật đang tĩnh tọa, nghe được bằng thiên nhĩ. Chiều đến, Ph�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngôn: “Đại nhân túc an bình lập, thị vị đại nhân đại nhân chi tương (tướng). Phục (phúc) thứ, đại nhân túc hạ sinh luân, luân hữu thiên bức, nhất thiết cụ túc, thị vị đại nhân đại nhân chi tương.</p>
 <p class="viet">Bậc Đại nhân có lòng bàn chân bằng phẳng. Đó là tướng của Đại nhân.</p>
 <p class="viet">“Lại nữa, lòng bàn chân của Đại nhân có hình bánh xe. Bánh xe có đầy đủ ngàn căm. Đó là tướng của bậc Đại nhân.</p>
-<span class="kinh-cite">MA 59 - T26 0493c19–c22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma59/vi/tue_sy" target="_blank" rel="noopener">ma59/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
+<span class="kinh-cite">MA 59 - T26 0493c19–c22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma59/vi/tue_sy" target="_blank" rel="noopener">ma59/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
 </div></div>
 
 Kinh kể tiếp các tướng ở chân, tay, da, lông, thân hình, rồi đến răng, tiếng nói, lưỡi, mắt.
@@ -65,7 +65,7 @@ Kinh kể tiếp các tướng ở chân, tay, da, lông, thân hình, rồi đ�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục (phúc) thứ, đại nhân đỉnh hữu nhục kế, đoàn viên tương (tướng) xưng (xứng), phát loa hữu toàn, thị vị đại nhân đại nhân chi tương. Phục thứ, đại nhân mi gian sinh mao, khiết bạch hữu oanh, thị vị đại nhân đại nhân chi tương.</p>
 <p class="viet">Lại nữa, đỉnh đầu Đại nhân có nhục kế tròn cân đối, tóc xoáy ốc về hướng phải. Đó là tướng của bậc Đại nhân.</p>
 <p class="viet">“Lại nữa, giữa hai lông mày của Đại nhân có sợi lông trắng mọc xoáy tròn về hướng phải. Đó là tướng của bậc Đại nhân.</p>
-<span class="kinh-cite">MA 59 - T26 0494a23–a26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma59/vi/tue_sy" target="_blank" rel="noopener">ma59/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
+<span class="kinh-cite">MA 59 - T26 0494a23–a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma59/vi/tue_sy" target="_blank" rel="noopener">ma59/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
 </div></div>
 
 Kinh kết bằng việc nhắc lại hai đường của bậc Đại nhân thành tựu ba mươi hai tướng.
@@ -96,7 +96,7 @@ Kinh kết bằng việc nhắc lại hai đường của bậc Đại nhân th�
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Như Lai](/tra-cuu/nhu-lai/) · [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/)
 - **Thuật ngữ:** [Đại nhân tướng](/tra-cuu/dai-nhan-tuong/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=bối cảnh, ¶2=tỳ-kheo bàn (trích), ¶3-6=Phật nghe, hỏi, nhắc, được thỉnh (tóm), ¶7=tướng 1-2 (trích), tướng 3-30 (tóm), tướng 31-32 (trích), ¶8=kết (tóm) -->
@@ -106,7 +106,7 @@ Kinh kết bằng việc nhắc lại hai đường của bậc Đại nhân th�
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 11, kinh số 59: [CBETA T0026_011](https://cbetaonline.dila.edu.tw/zh/T0026_011)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma59/vi/tue_sy](https://suttacentral.net/ma59/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma59/vi/tue_sy](https://suttacentral.net/ma59/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma59](https://suttacentral.net/ma59)
 - Pāḷi tương đương: [suttacentral.net/dn30](https://suttacentral.net/dn30)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

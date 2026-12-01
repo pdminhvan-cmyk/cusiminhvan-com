@@ -8,7 +8,7 @@ tags: ["trung a-hàm", "ma174", "thọ pháp", "dục", "khổ hạnh", "bất h
 work: "Madhyamāgama (Trung A-hàm)"
 heroImage: "/images/posts/ma174-hero-v2.webp"
 heroAlt: "Bốn loại thọ pháp và quả báo hiện tại – tương lai — Kinh Thọ Pháp, MA174"
-source: "SuttaCentral — MA 174 (Trung A-hàm 174, Kinh Thọ Pháp I), Hán tạng Taishō T01 no. 26 (0711b19–0712c02) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 174 (Trung A-hàm 174, Kinh Thọ Pháp I), Hán tạng Taishō T01 no. 26 (0711b19–0712c02) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -25,7 +25,7 @@ Một thời [Đức Phật](/tra-cuu/duc-phat/) ở nước [Xá-vệ](/tra-cuu
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Xá-vệ quốc, tại thắng lâm Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật ở nước Xá-vệ, trong rừng Thắng lâm, vườn Cấp cô độc.</p>
-<span class="kinh-cite">MA 174 - T26 0711b19–b20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma174/vi/tue_sy" target="_blank" rel="noopener">ma174/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 174 - T26 0711b19–b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma174/vi/tue_sy" target="_blank" rel="noopener">ma174/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Khuôn chung của bốn loại thọ pháp
@@ -37,7 +37,7 @@ Toàn bài xoay quanh một khung chung: Thế Tôn nêu **bốn loại thọ ph
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Thế gian chân thật hữu tứ chủng thọ pháp. Vân hà vi tứ? Hoặc hữu thọ pháp hiện lạc, đương lai thọ khổ báo, hoặc hữu thọ pháp hiện khổ, đương lai thọ lạc báo, hoặc hữu thọ pháp hiện khổ, đương lai diệc thọ khổ báo, hoặc hữu thọ pháp hiện lạc, đương lai diệc thọ lạc báo.</p>
 <p class="viet">Bấy giờ, Thế Tôn bảo các Tỳ-kheo rằng:</p>
 <p class="viet">Thế gian thật sự có bốn loại thọ pháp. Những gì là bốn? Hoặc có thọ pháp hiện tại lạc, tương lai thọ quả báo khổ. Hoặc có thọ pháp hiện tại khổ, tương lai thọ quả báo lạc. Hoặc có thọ pháp hiện tại khổ, tương lai thọ quả báo khổ. Hoặc có thọ pháp hiện tại lạc, tương lai thọ quả báo lạc.</p>
-<span class="kinh-cite">MA 174 - T26 0711b20–b24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma174/vi/tue_sy" target="_blank" rel="noopener">ma174/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 174 - T26 0711b20–b24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma174/vi/tue_sy" target="_blank" rel="noopener">ma174/vi/tue_sy</a>)</span>
 </div></div>
 
 Thứ tự bốn loại trong bản Hán là: (1) hiện lạc → vị lai khổ, (2) hiện khổ → vị lai lạc, (3) hiện khổ → vị lai khổ, (4) hiện lạc → vị lai lạc. (So với MN45, hai loại ở giữa đảo chỗ cho nhau — xem mục Đối chiếu.) Bốn ô dưới đây đi đúng thứ tự bản Hán nêu.
@@ -51,7 +51,7 @@ Hạng thứ nhất là các [Sa-môn](/tra-cuu/sa-mon/), Bà-la-môn **ham thí
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà thọ pháp hiện lạc, đương lai thọ khổ báo? Hoặc hữu Sa-môn, Phạm chí, khoái trang nghiêm nữ cộng tương ngu lạc, tác như thị thuyết: ‘Thử Sa-môn, Phạm chí ư dục kiến đương lai hữu hà khủng bố, hữu hà tai hoạn, nhi đoạn ư dục, thí thiết đoạn dục? Thử khoái trang nghiêm ư nữ thân thể lạc cánh lạc xúc.’ Bỉ dữ thử nữ cộng tương ngu lạc, ư trung du hí, bỉ thọ thử pháp, thành cụ túc dĩ, thân hoại mạng chung, thú chí ác xứ, sinh địa ngục trung, phương tác thị niệm: ‘Bỉ Sa-môn, Phạm chí ư dục kiến thử đương lai khủng bố, kiến thử tai hoạn cố, đoạn ư dục, thí thiết đoạn dục. Ngã đẳng nhân dục, tránh dục, duyên dục cố, thọ như thị cực khổ, thậm trọng khổ dã.</p>
 <p class="viet">Thế nào là thọ pháp hiện tại lạc, mà tương lai thọ quả báo khổ?</p>
 <p class="viet">Hoặc có Sa-môn, Bà-la-môn, Bà-la-môn ham thích vui đùa chung với người con gái trang điểm mà chủ trương rằng ‘Sa-môn, Bà-la-môn này thấy nơi dục có những sợ hãi và những tai họa gì trong tương lai mà phải đoạn trừ dục và bày ra phương pháp đoạn dục? Sung sướng thay xúc chạm nơi thân thể người nữ trang điểm này!’ Người ấy với người nữ này cùng nhau vui đùa, du hí ở trong đó. Người ấy thọ pháp lạc đó đã thành tựu đầy đủ rồi, khi thân hoại mạng chung thẳng đến chỗ ác, sanh trong địa ngục, khi ấy mới dấy lên ý nghĩ như vầy, ‘Sa-môn, Bà-la-môn kia thấy nơi dục có những sợ hãi và những tai họa này trong tương lai cho nên đoạn dục và bày ra phương pháp đoạn dục. Chúng ta nhân bởi dục, do tranh với dục, duyên do dục cho nên lãnh sự khổ cùng cực như vậy, sự khổ trọng đại như vậy.</p>
-<span class="kinh-cite">MA 174 - T26 0711b24–0711c04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma174/vi/tue_sy" target="_blank" rel="noopener">ma174/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 174 - T26 0711b24–0711c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma174/vi/tue_sy" target="_blank" rel="noopener">ma174/vi/tue_sy</a>)</span>
 </div></div>
 
 Thế Tôn ví cảnh ấy bằng hình ảnh **hạt dây leo (<span class="han">葛藤子</span> <span class="hanviet-inline">(cát đằng tử)</span>) và cây sa-la**: cuối tháng mùa Xuân, giữa trưa rất nóng, một hạt dây leo nứt ra rơi xuống gốc cây sa-la. Vị thần cây sa-la lo sợ, nhưng các thần cây bà con, bằng hữu an ủi rằng hạt ấy có thể bị nai ăn, khổng tước ăn, gió thổi đi, lửa xóm hay lửa đồng thiêu, hoặc không nẩy mầm. Rốt cuộc không điều nào xảy ra: gặp mưa lớn, hạt nẩy mầm thành thân cành **mềm mại, sờ đến thích thú, xúc chạm vui sướng** — vị thần cây lại thấy dễ chịu. Nhưng dây leo lớn dần, quấn lấy cây, **che phủ ở trên** rồi bóp nghẹt; đến khi ấy vị thần mới hiểu ra điều bạn bè đã lo sợ từ đầu: "nhân vì hạt giống mà ta chịu sự khổ cùng cực này".
@@ -61,7 +61,7 @@ Thế Tôn ví cảnh ấy bằng hình ảnh **hạt dây leo (<span class="han
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Do xuân hậu nguyệt, nhật trung cực nhiệt, hữu cát đằng tử, viết chích di □, đọa nhất sa-la thụ hạ. Bỉ thời, sa-la thụ thần nhân thử cố nhi sinh khủng bố, ư thị, bỉ thụ thần nhược biên bàng chủng tử thôn thần, thôn bách cốc dược mộc hữu thân thân bằng hữu thụ thần, ư chủng tử kiến đương lai hữu khủng bố, hữu tai hoạn cố, tiện vãng chí bỉ thụ thần sở, nhi úy lao viết: ‘Thụ thần vật bố! Thụ thần vật bố! Kim thử chủng tử hoặc vi lộc thực, hoặc khổng tước thực, hoặc phong xuy khứ, hoặc thôn hỏa thiêu, hoặc dã hỏa thiêu, hoặc bại hoại bất thành chủng tử. Như thị, thụ thần! Nhữ đắc an ổn. Nhược thử chủng tử phi vi lộc thực, phi khổng tước thực, phi phong xuy khứ, phi thôn hỏa thiêu, phi dã hỏa thiêu, diệc phi bại hoại bất thành chủng tử, thử chủng tử bất khuyết bất xuyên, diệc bất phẩu sách, bất vi phong, vũ, nhật sở trung thương, đắc đại vũ tí, tiện tốc sinh dã.’ “Bỉ thụ thần nhi tác thị niệm: ‘Dĩ hà đẳng cố? Bỉ biên bàng chủng tử thôn thần, thôn bách cốc dược mộc thân thân bằng hữu thụ thần, ư chủng tử kiến đương lai hữu hà khủng bố? Hữu hà tai hoạn? Nhi lai úy lao ngã ngôn: “Thụ thần vật bố! Thụ thần vật bố! Thụ thần! Thử chủng tử hoặc vi lộc thực, hoặc khổng tước thực, hoặc phong xuy khứ, hoặc thôn hỏa thiêu, hoặc dã hỏa thiêu, hoặc bại hoại bất thành chủng tử. Như thị, thụ thần! Nhữ đắc an ổn. Nhược thử chủng tử phi vi lộc thực, phi khổng tước thực, phi phong xuy khứ, phi thôn hỏa thiêu, phi dã hỏa thiêu, diệc phi bại hoại bất thành chủng tử, thử chủng tử bất khuyết bất xuyên, diệc bất phẩu sách, bất vi phong, vũ, nhật sở trung thương, đắc đại vũ tí, tiện tốc sinh dã.”’ Thành hành chi diệp nhu nhuyễn thành tiết, xúc thể hỷ duyệt, thử hành chi diệp nhu nhuyễn thành tiết, xúc thể hỷ duyệt, lạc cánh lạc xúc. Thử duyên thụ thành đại chi tiết diệp, triền khỏa bỉ thụ, phú cái tại thượng. Phú cái tại thượng dĩ, bỉ thụ thần phương tác thị niệm: ‘Bỉ biên bàng chủng tử thôn thần, thôn bách cốc dược mộc thân thân bằng hữu thụ thần, ư chủng tử kiến thử đương lai khủng bố, kiến thử tai hoạn cố, nhi lai úy lao ngã ngôn: “Thụ thần vật bố! Thụ thần vật bố! Thử chủng tử hoặc vi lộc thực, hoặc khổng tước thực, hoặc phong xuy khứ, hoặc thôn hỏa thiêu, hoặc dã hỏa thiêu, hoặc bại hoại bất thành chủng tử. Như thị, thụ thần! Nhữ đắc an ổn. Nhược thử chủng tử phi vi lộc thực, phi khổng tước thực, phi phong xuy khứ, phi thôn hỏa thiêu, phi dã hỏa thiêu, diệc phi bại hoại bất thành chủng tử, thử chủng tử bất khuyết bất xuyên, diệc bất phẩu sách, bất vi phong, vũ, nhật sở trung thương, đắc đại vũ tí, tiện tốc sinh dã.” Ngã nhân chủng tử, duyên chủng tử cố, thọ thử cực khổ thậm trọng khổ dã.</p>
 <p class="viet">Cũng như vào tháng cuối mùa Xuân, giữa trưa rất nóng, hạt dây leo bị nắng đốt nứt ra, rơi xuống gốc cây sa-la. Bấy giờ Thần cây sa-la nhân đó sanh ra sợ sệt. Khi ấy, chung quanh có các Thần Cây loại hạt giống, trăm thứ cây lúa, cây thuốc, các Thần Cây bà con, bằng hữu, thấy nơi hạt giống có sự sợ hãi trong tương lai, có đủ tai họa như vậy, liền đi đến chỗ Thần cây mà an ủi rằng, ‘Thần Cây chớ sợ, Thần Cây chớ sợ! Hạt giống này đây, hoặc là nai sẽ ăn, hoặc khổng tước sẽ ăn, hoặc gió thổi đi, hoặc lửa xóm đốt, hoặc lửa đồng thiêu, hoặc hư, hoặc chẳng thành hạt giống. Như vậy, này Thần Cây, ông được an ổn.’ Nếu hạt giống này không bị nai ăn, khổng tước ăn, gió thổi đi, lửa thôn thiêu, cũng như không bị lửa đồng thiêu, cũng không hư hoại, chẳng thành hạt giống; hạt giống này chẳng khuyết, chẳng sâu, không bị vỡ nứt, không bị mưa, gió, nắng làm tổn thương; gặp mưa lớn rưới ướt, nó liền nẩy sanh nhanh chóng. Thần Cây kia liền suy nghĩ như vầy, ‘Vì những cớ gì các Thần Cây xung quanh, các Thần Cây loại hạt giống, trăm thứ cây lúa, cây thuốc, các Thần cây bà con, bằng hữu, thấy nơi hạt giống tương lai có sự sợ hãi gì, tai họa gì mà sang an ủi ta, nói rằng, ‘Thần Cây chớ sợ, Thần Cây chớ sợ! Hạt giống này đây, hoặc là nai ăn, hoặc khổng tước ăn, hoặc gió thổi đi, hoặc lửa xóm đốt, hoặc lửa đồng thiêu, hoặc hư, hoặc chẳng thành hạt giống. Như vậy, này Thần Cây, ông được an ổn’?’ Nhưng hạt giống này không bị nai ăn, không bị khổng tước ăn, không bị gió thổi đi, không bị lửa thôn thiêu, không bị lửa đồng thiêu, cũng không bị hư hoại, không thành hạt giống, hạt giống này chẳng khuyết, chẳng lủng, không bị vỡ nứt, chẳng bị mưa, gió, nắng làm tổn thương, gặp mưa lớn tưới ướt nó liền nẩy mầm nhanh chóng, thành thân cây, cành lá mềm mại, thành đốt, sờ đến thích thú. Thân, cành, lá mềm mại thành đốt này sờ đến thích thú, xúc chạm vui sướng.</p>
 <p class="viet">Rồi cái này duyên vào cây mà thành cành lá to lớn, quấn lấy thân cây ấy, che phủ ở trên. Sau khi bị che phủ ở trên rồi, vị Thần Cây kia bấy giờ mới suy nghĩ như vầy, ‘Các Thần Cây xung quanh kia, Thần Cây loại hạt giống, trăm thứ cây lúa, cây thuốc, các Thần Cây bà con, bằng hữu, thấy nơi hạt giống tương lai có sự sợ hãi gì, tai họa gì mà sang an ủi ta, nói rằng, ‘Thần Cây chớ sợ, Thần Cây chớ sợ! Hạt giống này đây, hoặc là nai ăn, hoặc khổng tước ăn, hoặc gió thổi đi, hoặc lửa xóm đốt, hoặc lửa đồng thiêu, hoặc hư, hoặc chẳng thành hạt giống. Như vậy, này Thần Cây, ông được an ổn.’ Nhưng hạt giống này không bị nai ăn, không bị khổng tước ăn, không bị gió thổi đi, không bị thiêu bởi lửa xóm, không bị thiêu bởi lửa đồng, không bị hư hại chẳng thành hạt giống; hạt giống này chẳng khuyết, chẳng lủng, cũng chẳng bị vỡ nứt, không bị mưa gió nắng làm thương tổn, gặp mưa lớn rưới nước nó liền nẩy sanh mầm nhanh chóng. Nhân vì hạt giống, duyên vì hạt giống mà ta chịu sự khổ cùng cực này, sự khổ trọng đại này.</p>
-<span class="kinh-cite">MA 174 - T26 0711c04–0712a10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma174/vi/tue_sy" target="_blank" rel="noopener">ma174/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 174 - T26 0711c04–0712a10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma174/vi/tue_sy" target="_blank" rel="noopener">ma174/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/mn45-day-maluva-v1.webp" alt="Minh hoạ: hạt dây leo nẩy mầm, lớn lên quấn phủ rồi bóp nghẹt cây sa-la — ví dụ về dục lạc trong Kinh Thọ Pháp (MA174)" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -78,7 +78,7 @@ Hạng thứ hai là người **bản tánh nặng đắm dục, đắm nhuế (
 <p class="viet">Sao gọi là pháp thọ hiện tại khổ mà tương lai tho quả báo lạc?</p>
 <p class="viet">Hoặc có người mà bản tánh nặng đắm dục, nặng đắm nhuế, nặng đắm si, thường tùy tâm dục mà thọ khổ, ưu sầu; tùy tâm giận dữ, tâm si mê mà thọ khổ, ưu sầu. Người ấy vì khổ, vì ưu sầu mà trọn suốt cuộc sống tu hành phạm hạnh, cho đến khóc lóc rơi lệ. Người kia thọ lãnh pháp này, đã thành tựu đầy đủ, thân hoại mạng chung tất sanh lên chỗ lành, sanh trên các cõi trời.</p>
 <p class="viet">Đó là thọ pháp hiện tại khổ mà tương lai thọ quả báo lạc.</p>
-<span class="kinh-cite">MA 174 - T26 0712a19–a25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma174/vi/tue_sy" target="_blank" rel="noopener">ma174/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 174 - T26 0712a19–a25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma174/vi/tue_sy" target="_blank" rel="noopener">ma174/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Hiện tại khổ, tương lai quả báo khổ
@@ -91,7 +91,7 @@ Hạng thứ ba là người theo lối [khổ hạnh](/tra-cuu/kho-hanh/) ép x
 <p class="viet">Sao gọi là thọ pháp hiện tại khổ mà tương lai thọ quả báo khổ?</p>
 <p class="viet">Hoặc có Sa-môn, Bà-la-môn lõa hình, không y phục, hoặc dùng tay làm y phục, hoặc lấy lá làm y phục, hoặc lấy hạt châu làm y phục; hoặc không múc nước bằng bình, hoặc không múc nước bằng gáo; không ăn đồ ăn xốc xỉa bằng dao gậy, không ăn đồ ăn lừa dối, không tự mình đến, không sai người đi, không làm khách được mời, không làm khách được chào đón, không là khách được lưu, không ăn từ giữa hai người đang ăn, không ăn tại nhà có thai, không ăn từ nhà có nuôi chó, không ăn từ nhà có lằng xanh bay đến; không ăn cá, không ăn thịt, không uống rượu, không uống nước dấm, hoặc không uống gì cả, học tập hạnh không uống; hoặc ăn một miếng, cho một miếng là đủ, hoặc ăn hai, ba, bốn, cho đến bảy miếng, và cho bảy miếng là đủ, hoặc ăn bởi một lần nhận được, và cho đến một lần nhận được là đủ, hoặc ăn bởi hai, ba bốn cho đến bảy lần nhận được và cho bảy lần nhận được là đủ, hoặc ăn ngày một lần và cho một lần là đủ, hoặc hai, ba, bốn, năm, sáu, bảy ngày, nữa tháng, hay một tháng, ăn một lần và cho một lần là đủ; hoặc ăn cỏ, hoặc ăn lúa cỏ, hoặc ăn nếp tuế, hoặc ăn cám, hoặc ăn gạo đầu-đầu-la, hoặc ăn đồ ăn thô; hoặc đến chỗ vô sự, y nơi vô sự; hoặc ăn rễ, hoặc ăn trái, hoặc ăn quả tự rụng; hoặc mặc áo khâu đủ thứ vải, hoặc mặc áo lông, hoặc mặc áo vải đầu-xá, hoặc mặc áo vải đầu-xá bằng lông, hoặc mặc bằng da nguyên, hoặc mặc da có xoi lỗ, hoặc mặc da toàn xoi lỗ; hoặc để tóc xõa, hoặc để tóc bệân, hoặc để tóc vừa xỏa vừa bện, hoặc chỉ cạo tóc, hoặc chỉ cạo râu, hoặc cạo cả râu tóc, hoặc nhổ tóc, hoặc nhổ râu, hoặc nhổ cả râu tóc, hoặc chỉ đứng thẳng không hề ngồi, hoặc đi chồm hổm, hoặc nằm gai, lấy gai làm giường; hoặc nằm cỏ, lấy cỏ làm giường; hoặc thờ nước, ngày đêm lấy tay vọc; hoặc thờ lửa, ngày đêm đốt lên; hoặc thờ mặt trời, mặt trăng, thờ đấng Tôn hựu Đại đức, chắp tay hướng về kia. Những sự như vậy thọ khổ vô lượng, học hạnh nóng bức. Vị ấy thọ pháp này khi đã thành tựu đầy đủ rồi, thân hoại mạng chung tất sanh tới chỗ ác, sanh trong địa ngục.</p>
 <p class="viet">Đó là thọ pháp hiện tại khổ, tương lai thọ quả báo khổ vậy.</p>
-<span class="kinh-cite">MA 174 - T26 0712a25–0712b22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma174/vi/tue_sy" target="_blank" rel="noopener">ma174/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 174 - T26 0712a25–0712b22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma174/vi/tue_sy" target="_blank" rel="noopener">ma174/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 4. Hiện tại lạc, tương lai quả báo lạc
@@ -104,7 +104,7 @@ Hạng thứ tư ngược lại với hạng thứ hai: người **bản tánh k
 <p class="viet">Sao gọi là thọ pháp hiện tại lạc, tương lai thọ quả báo lạc?</p>
 <p class="viet">Hoặc có người bản tánh không nặng đắm dục, không nặng đắm sân nhuế, không nặng đắm si. Vị ấy không thường theo tâm dục mà thọ khổ ưu lo; không theo tâm sân nhuế mà thọ khổ ưu lo và không theo tâm si mà chịu khổ, ưu lo. Vị ấy do lạc, do hỷ, trọn cuộc đời mình tu hành phạm hạnh cho đến đạt được tâm hoan hỷ. Vị ấy thọ pháp này, đã thành tựu đầy đủ rồi, năm hạ phần kết dứt sạch, hóa sanh ở chỗ kia mà nhập Niết-bàn, được pháp bất thối, không trở lại cõi này.</p>
 <p class="viet">Đó là pháp thọ hiện tại lạc, tương lai thọ quả báo lạc.</p>
-<span class="kinh-cite">MA 174 - T26 0712b22–b29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma174/vi/tue_sy" target="_blank" rel="noopener">ma174/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 174 - T26 0712b22–b29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma174/vi/tue_sy" target="_blank" rel="noopener">ma174/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp bốn loại thọ pháp
@@ -127,7 +127,7 @@ Thế Tôn khép lại bằng lời xác nhận thế gian thật có bốn th�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế gian chân thật hữu thị tứ chủng thọ pháp giả, nhân thử cố thuyết.” Phật thuyết như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Thế gian thật sự có bốn thọ pháp như vậy, do đó mà Ta giảng thuyết.</p>
 <p class="viet">Đức Phật thuyết như vậy, các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 174 - T26 0712b29–0712c02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma174/vi/tue_sy" target="_blank" rel="noopener">ma174/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 174 - T26 0712b29–0712c02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma174/vi/tue_sy" target="_blank" rel="noopener">ma174/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -162,7 +162,7 @@ Hai điểm khác lớn giữa hai bản:
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Khổ hạnh](/tra-cuu/kho-hanh/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Bất hoàn (A-na-hàm)](/tra-cuu/bat-lai/) · [Kiết sử](/tra-cuu/kiet-su/) · [Nghiệp](/tra-cuu/nghiep/) · [Trung đạo](/tra-cuu/trung-dao/)
-- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Sa-môn](/tra-cuu/sa-mon/) · [Cấp cô độc (Anāthapiṇḍika)](/tra-cuu/anathapindika/) · [Tuệ Sỹ (dịch giả)](/tra-cuu/thich-tue-sy/)
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Sa-môn](/tra-cuu/sa-mon/) · [Cấp cô độc (Anāthapiṇḍika)](/tra-cuu/anathapindika/) · [HT. Thích Tuệ Sỹ (dịch giả)](/tra-cuu/thich-tue-sy/)
 - **Địa danh:** [Xá-vệ (Sāvatthī)](/tra-cuu/savatthi/) · [Thắng lâm — Kỳ viên (Jetavana)](/tra-cuu/ky-vien/)
 
 <!-- coverage: ¶1=Bối cảnh (mở đầu), ¶2=Khuôn chung bốn loại thọ pháp, ¶3-4=Loại 1 (đắm dục → địa ngục), ¶5-6=Loại 1 ví dụ hạt dây leo + cây sa-la, ¶7-8=Loại 1 lặp khung + câu kết (tóm trong văn xuôi), ¶9-11=Loại 2 (nặng tham-sân-si, tu trong nước mắt → cõi trời), ¶12-14=Loại 3 (lõa hình khổ hạnh → địa ngục), ¶15-17=Loại 4 (nhẹ tham-sân-si → dứt năm hạ phần kết, Niết-bàn bất hoàn), ¶18-19=Kết kinh -->
@@ -171,7 +171,7 @@ Hai điểm khác lớn giữa hai bản:
 ## Nguồn tham khảo
 
 - Hán tạng — Trung A-hàm 174, Taishō T01 no. 26: [SuttaCentral — MA 174](https://suttacentral.net/ma174/lzh/taisho)
-- Bản Việt — Tuệ Sỹ: [SuttaCentral — ma174/vi/tue_sy](https://suttacentral.net/ma174/vi/tue_sy)
+- Bản Việt — HT. Thích Tuệ Sỹ: [SuttaCentral — ma174/vi/tue_sy](https://suttacentral.net/ma174/vi/tue_sy)
 - Bản Pāḷi tương đương — MN 45: [SuttaCentral — mn45/pli/ms](https://suttacentral.net/mn45/pli/ms)
 - Bài song tạng trên trang: [MN45 — Tiểu Kinh Pháp Hành](/blog/mn45-tieu-kinh-phap-hanh-culadhammasamadana/)
 - English — Bhikkhu Sujato: [SuttaCentral — mn45/en/sujato](https://suttacentral.net/mn45/en/sujato)

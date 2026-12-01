@@ -12,7 +12,7 @@ source: "SuttaCentral — MN 115 (Bahudhātuka Sutta), Pāḷi Mahāsaṅgīti +
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/), [Đức Phật](/tra-cuu/duc-phat/) dạy chư Tỷ-kheo rằng mọi sợ hãi, thất vọng, hoạn nạn đều đến từ người ngu, không đến từ người trí — như lửa bén từ chòi lau, chòi cỏ thiêu cả ngôi nhà lầu kín cửa — nên phải học để thành "người hiền trí, biết suy tư tìm hiểu". [Tôn giả Ānanda](/tra-cuu/ananda/) hỏi thế nào là người như vậy; Đức Phật đáp: người **thiện xảo** trong **bốn** điều — giới, xứ, [duyên khởi](/tra-cuu/duyen-khoi/), và cái có thể – không thể ([xứ phi xứ](/tra-cuu/xu-phi-xu/)). Về [giới](/tra-cuu/gioi-dhatu/), Ngài nêu **sáu** cách đếm (18, 6, 6, 6, 3, 2 — cộng **41** giới), từ lần thứ hai mỗi lần đều do Ānanda hỏi "còn pháp môn nào khác"; về xứ, **sáu** cặp nội – ngoại xứ; về duyên khởi, **mười hai** chi theo chiều sanh và chiều diệt; về xứ phi xứ, **28** điều không thể xảy ra (người thành tựu [chánh kiến](/tra-cuu/chanh-kien/) không thể xem một hành nào là thường, không thể giết mẹ…), mỗi điều đi cặp với một điều có thể xảy ra (phàm phu thì có thể…). Ānanda tán thán và xin tên kinh; Đức Phật đặt **năm** tên: Đa giới, Bốn chuyển, Pháp kính, Trống bất tử, Vô thượng chiến thắng.
+> **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/), [Đức Phật](/tra-cuu/duc-phat/) dạy chư Tỷ-kheo rằng mọi sợ hãi, thất vọng, hoạn nạn đều đến từ người ngu, không đến từ người trí — như lửa bén từ chòi lau, chòi cỏ thiêu cả ngôi nhà lầu kín cửa — nên phải học để thành "người hiền trí, biết suy tư tìm hiểu". [Tôn giả Ānanda](/tra-cuu/ananda/) hỏi thế nào là người như vậy; Đức Phật đáp: người **thiện xảo** trong **bốn** điều — giới, xứ, [duyên khởi](/tra-cuu/duyen-khoi/), và cái có thể – không thể ([xứ phi xứ](/tra-cuu/xu-phi-xu/)). Về [giới](/tra-cuu/gioi-dhatu/), Ngài nêu **sáu** cách đếm (18, 6, 6, 6, 3, 2 — cộng **41** giới), từ lần thứ hai mỗi lần đều do Tôn giả Ānanda hỏi "còn pháp môn nào khác"; về xứ, **sáu** cặp nội – ngoại xứ; về duyên khởi, **mười hai** chi theo chiều sanh và chiều diệt; về xứ phi xứ, **28** điều không thể xảy ra (người thành tựu [chánh kiến](/tra-cuu/chanh-kien/) không thể xem một hành nào là thường, không thể giết mẹ…), mỗi điều đi cặp với một điều có thể xảy ra (phàm phu thì có thể…). Tôn giả Ānanda tán thán và xin tên kinh; Đức Phật đặt **năm** tên: Đa giới, Bốn chuyển, Pháp kính, Trống bất tử, Vô thượng chiến thắng.
 
 > 🔗 **Song tạng:** Bản Hán tương đương — [MA181 - Kinh Đa Giới (Trung A-hàm 181)](/blog/ma181-kinh-da-gioi-da-gioi-kinh/). Bản Hán mở đầu bằng việc Tôn giả Ānanda tự tĩnh tọa nghĩ ra điều "sợ hãi từ ngu si" rồi rơi nước mắt, kể **sáu mươi hai** giới (bản Pāḷi 41) và thêm chuỗi năm triền cái → bốn niệm xứ → bảy giác chi → Vô thượng Chánh đẳng giác, nhưng không có phần thường–lạc–ngã và năm địa vị của người nữ.
 
@@ -49,7 +49,7 @@ Theo Chú giải, ba chữ ấy khác nhau như ba giai đoạn của một làn
 
 ## Bốn điều làm nên người hiền trí
 
-Nghe xong, Tôn giả Ānanda hỏi: đến mức nào thì một Tỷ-kheo đáng gọi là "người hiền trí, biết suy tư tìm hiểu"? Đức Phật đáp bằng **bốn** điều thông thạo: về **giới** (<span class="deva" lang="pi-Deva">धातुकुसल</span> *dhātukusala*), về **xứ** (<span class="deva" lang="pi-Deva">आयतनकुसल</span> *āyatanakusala*), về **duyên khởi** (<span class="deva" lang="pi-Deva">पटिच्चसमुप्पादकुसल</span> *paṭiccasamuppādakusala*), và về **xứ phi xứ** — cái có thể và cái không thể xảy ra (<span class="deva" lang="pi-Deva">ठानाठानकुसल</span> *ṭhānāṭhānakusala*). Bốn điều này là bốn phần của bài kinh, cũng là lý do một trong năm tên của kinh là "Bốn chuyển" (xem [Năm tên gọi](#năm-tên-gọi-của-bài-kinh)). Theo Chú giải, Ānanda hỏi vì thấy bài pháp dừng lại khi chưa đến chỗ cùng tột, nên thỉnh Đấng Thập Lực nói cho trọn (Ps (PTS) IV 104).
+Nghe xong, Tôn giả Ānanda hỏi: đến mức nào thì một Tỷ-kheo đáng gọi là "người hiền trí, biết suy tư tìm hiểu"? Đức Phật đáp bằng **bốn** điều thông thạo: về **giới** (<span class="deva" lang="pi-Deva">धातुकुसल</span> *dhātukusala*), về **xứ** (<span class="deva" lang="pi-Deva">आयतनकुसल</span> *āyatanakusala*), về **duyên khởi** (<span class="deva" lang="pi-Deva">पटिच्चसमुप्पादकुसल</span> *paṭiccasamuppādakusala*), và về **xứ phi xứ** — cái có thể và cái không thể xảy ra (<span class="deva" lang="pi-Deva">ठानाठानकुसल</span> *ṭhānāṭhānakusala*). Bốn điều này là bốn phần của bài kinh, cũng là lý do một trong năm tên của kinh là "Bốn chuyển" (xem [Năm tên gọi](#năm-tên-gọi-của-bài-kinh)). Theo Chú giải, Tôn giả Ānanda hỏi vì thấy bài pháp dừng lại khi chưa đến chỗ cùng tột, nên thỉnh Đấng Thập Lực nói cho trọn (Ps (PTS) IV 104).
 
 <div class="kinh"><div class="kinh-head">Ānanda hỏi - MN115 3</div><div class="kinh-body">
 <p class="pali">Evaṁ vutte, āyasmā ānando bhagavantaṁ etadavoca: “kittāvatā nu kho, bhante, paṇḍito bhikkhu ‘vīmaṁsako’ti alaṁvacanāyā”ti? “Yato kho, ānanda, bhikkhu dhātukusalo ca hoti, āyatanakusalo ca hoti, paṭiccasamuppādakusalo ca hoti, ṭhānāṭhānakusalo ca hoti— ettāvatā kho, ānanda, paṇḍito bhikkhu ‘vīmaṁsako’ti alaṁvacanāyā”ti.</p>
@@ -65,7 +65,7 @@ Nghe xong, Tôn giả Ānanda hỏi: đến mức nào thì một Tỷ-kheo đá
 
 Phần đầu và dài nhất là **giới** (<span class="deva" lang="pi-Deva">धातु</span> *dhātu* — yếu tố, thành phần). Đức Phật không đưa một danh sách duy nhất mà đưa **sáu** cách chia khác nhau; năm lần sau đều đi theo cùng một khuôn:
 
-1. Ānanda hỏi: "Nhưng bạch Thế Tôn, có thể có pháp môn (<span class="deva" lang="pi-Deva">परियाय</span> *pariyāya* — cách trình bày) nào khác, là vừa đủ để nói: 'Tỷ-kheo thiện xảo về giới'?"
+1. Tôn giả Ānanda hỏi: "Nhưng bạch Thế Tôn, có thể có pháp môn (<span class="deva" lang="pi-Deva">परियाय</span> *pariyāya* — cách trình bày) nào khác, là vừa đủ để nói: 'Tỷ-kheo thiện xảo về giới'?"
 2. Đức Phật: "Có thể có, này Ānanda."
 3. Ngài nêu con số và tên từng giới của nhóm mới.
 4. Câu kết lặp: "cho đến khi **biết được, thấy được** (<span class="deva" lang="pi-Deva">जानाति पस्सति</span> *jānāti passati*) các giới này… là vừa đủ để nói: 'Tỷ-kheo thiện xảo về giới'."
@@ -87,7 +87,7 @@ Lần thứ nhất (mười tám giới) không có bước 1–2 vì đó là c
 
 ### 2. Sáu giới: đất, nước, lửa, gió, hư không, thức
 
-Từ đây Ānanda bắt đầu hỏi "còn pháp môn nào khác". Nhóm thứ hai là sáu giới quen thuộc: bốn đại ([tứ đại](/tra-cuu/tu-dai/)) cộng thêm hư không và thức. Theo Chú giải, sáu giới này được nói để thấy "cái thân có thức" là trống rỗng, không có một chúng sanh nào trong đó (Ps (PTS) IV 104).
+Từ đây Tôn giả Ānanda bắt đầu hỏi "còn pháp môn nào khác". Nhóm thứ hai là sáu giới quen thuộc: bốn đại ([tứ đại](/tra-cuu/tu-dai/)) cộng thêm hư không và thức. Theo Chú giải, sáu giới này được nói để thấy "cái thân có thức" là trống rỗng, không có một chúng sanh nào trong đó (Ps (PTS) IV 104).
 
 <div class="kinh"><div class="kinh-head">Sáu giới đất, nước, lửa, gió - MN115 5</div><div class="kinh-body">
 <p class="pali">“Siyā pana, bhante, aññopi pariyāyo, yathā ‘dhātukusalo bhikkhū’ti alaṁvacanāyā”ti? “Siyā, ānanda. Chayimā, ānanda, dhātuyo— pathavīdhātu, āpodhātu, tejodhātu, vāyodhātu, ākāsadhātu, viññāṇadhātu. Imā kho, ānanda, cha dhātuyo yato jānāti passati— ettāvatāpi kho, ānanda, ‘dhātukusalo bhikkhū’ti alaṁvacanāyā”ti.</p>
@@ -157,7 +157,7 @@ Cộng lại: 18 + 6 + 6 + 6 + 3 + 2 = **41** giới. Kinh không tự cộng; c
 
 ## Thiện xảo về xứ: sáu cặp nội – ngoại xứ
 
-Ānanda hỏi tiếp về xứ (<span class="deva" lang="pi-Deva">आयतन</span> *āyatana*). Đức Phật kê **sáu** cặp, mỗi cặp một xứ bên trong (căn) và một xứ bên ngoài (cảnh): mắt và sắc, tai và tiếng, mũi và hương, lưỡi và vị, thân và xúc, ý và pháp. Lần này không có câu "còn pháp môn nào khác". Theo Chú giải, ở đây "biết được, thấy được" cũng chỉ con đường (Đạo) đi cùng tuệ quán (Ps (PTS) IV 106).
+Tôn giả Ānanda hỏi tiếp về xứ (<span class="deva" lang="pi-Deva">आयतन</span> *āyatana*). Đức Phật kê **sáu** cặp, mỗi cặp một xứ bên trong (căn) và một xứ bên ngoài (cảnh): mắt và sắc, tai và tiếng, mũi và hương, lưỡi và vị, thân và xúc, ý và pháp. Lần này không có câu "còn pháp môn nào khác". Theo Chú giải, ở đây "biết được, thấy được" cũng chỉ con đường (Đạo) đi cùng tuệ quán (Ps (PTS) IV 106).
 
 <div class="kinh"><div class="kinh-head">Sáu nội ngoại xứ - MN115 10</div><div class="kinh-body">
 <p class="pali">“Kittāvatā pana, bhante, ‘āyatanakusalo bhikkhū’ti alaṁvacanāyā”ti? “Cha kho panimāni, ānanda, ajjhattikabāhirāni āyatanāni— cakkhu ceva rūpā ca sotañca saddā ca ghānañca gandhā ca jivhā ca rasā ca kāyo ca phoṭṭhabbā ca mano ca dhammā ca. Imāni kho, ānanda, cha ajjhattikabāhirāni āyatanāni yato jānāti passati— ettāvatā kho, ānanda, ‘āyatanakusalo bhikkhū’ti alaṁvacanāyā”ti.</p>
@@ -322,7 +322,7 @@ Kinh không tự đánh số; cách đếm 28 dưới đây theo bảng của An
 
 ## Năm tên gọi của bài kinh
 
-Nghe xong, Ānanda thốt lên: "Thật vi diệu thay, thật hy hữu thay!" và hỏi pháp môn này tên gì. Theo Chú giải, Ānanda ôn lại toàn bài từ đầu, thấy một bài pháp rực rỡ như vậy mà Đức Phật chưa đặt tên, nên thỉnh Ngài đặt (Ps (PTS) IV 126). Đức Phật dạy hãy thọ trì kinh này với **năm** tên:
+Nghe xong, Tôn giả Ānanda thốt lên: "Thật vi diệu thay, thật hy hữu thay!" và hỏi pháp môn này tên gì. Theo Chú giải, Tôn giả Ānanda ôn lại toàn bài từ đầu, thấy một bài pháp rực rỡ như vậy mà Đức Phật chưa đặt tên, nên thỉnh Ngài đặt (Ps (PTS) IV 126). Đức Phật dạy hãy thọ trì kinh này với **năm** tên:
 
 <div class="kinh"><div class="kinh-head">Năm tên gọi - MN115 20</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">एवं वुत्ते आयस्मा आनन्दो भगवन्तं एतदवोच – ‘‘अच्छरियं, भन्ते, अब्भुतं, भन्ते! कोनामो अयं, भन्ते, धम्मपरियायो’’ति? ‘‘तस्मातिह त्वं, आनन्द, इमं धम्मपरियायं ‘बहुधातुको’तिपि नं धारेहि, ‘चतुपरिवट्टो’तिपि नं धारेहि, ‘धम्मादासो’तिपि नं धारेहि, ‘अमतदुन्दुभी’तिपि नं धारेहि, ‘अनुत्तरो सङ्गामविजयो’तिपि नं धारेही’’ति।</p>

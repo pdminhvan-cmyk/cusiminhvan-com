@@ -26,7 +26,7 @@ Kinh được Phật giảng tại <span class="han">拘樓瘦</span> (Câu-lâu
 <p class="viet">Tôi nghe như vầy.</p>
 <p class="viet">Một thời Đức Phật trú tại Câu-lâu-sấu, ở Kiếm-ma-sắt-đàm, một đô ấp của Câu lâu.</p>
 <p class="viet">Bấy giờ, Đức Thế Tôn bảo các Tỳ-kheo:</p>
-<span class="kinh-cite">MA 98 - T26 0582b08–b09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0582b08–b09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Một con đường, bốn niệm xứ và ba đời chư Phật
@@ -37,7 +37,7 @@ Mở đầu bản Hán tuyên bố Bốn niệm xứ là **"một con đường"
 <p class="han">有一道淨眾生，度憂畏，滅苦惱，斷啼哭，得正法，謂四念處</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu nhất đạo tịnh chúng sinh, độ ưu úy, diệt khổ não, đoạn đề khốc, đắc chính pháp, vị tứ niệm xứ</p>
 <p class="viet">Có một con đường tịnh hóa chúng sanh, vượt qua lo sợ, diệt trừ khổ não, chấm dứt kêu khóc, chứng đắc Chánh pháp. Đó là Bốn niệm xứ.</p>
-<span class="kinh-cite">MA 98 - T26 0582b09–b11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0582b09–b11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 Điểm riêng của bản Hán (bản Pāḷi MN10 không có): kinh nhấn rằng **chư Như Lai ba đời** — quá khứ, vị lai và cả Thế Tôn hiện tại — đều nhờ đoạn trừ [năm triền cái](/tra-cuu/nam-trien-cai/) (vốn làm tâm ô uế, tuệ yếu kém), lập tâm chánh trú nơi Bốn niệm xứ và tu [bảy giác chi](/tra-cuu/that-giac-chi/) mà chứng quả giác ngộ Vô thượng. Niệm xứ do đó được đặt làm nền chung của sự giác ngộ nơi mọi vị Phật.
@@ -46,7 +46,7 @@ Mở đầu bản Hán tuyên bố Bốn niệm xứ là **"một con đường"
 <p class="han">若有過去諸如來、無所著、等正覺，悉斷五蓋、心穢、慧羸，立心正住於四念處，修七覺支，得覺無上正盡之覺</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hữu quá khứ chư Như Lai, vô sở trước, đẳng chính giác, tất đoạn ngũ cái, tâm uế, tuệ luy, lập tâm chính trụ ư tứ niệm xứ, tu thất giác chi, đắc giác vô thượng chính tận chi giác</p>
 <p class="viet">Các Như Lai, Vô Sở Trước, Đẳng Chánh Giác ở quá khứ đều đoạn trừ năm triền cái, tâm ô uế, tuệ yếu kém, lập tâm chánh trụ nơi Bốn niệm xứ, tu Bảy giác chi mà chứng quả giác ngộ Vô thượng chánh tận.</p>
-<span class="kinh-cite">MA 98 - T26 0582b11–b13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0582b11–b13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 Kế đó Phật nêu tên bốn niệm xứ sẽ giảng rộng:
@@ -55,7 +55,7 @@ Kế đó Phật nêu tên bốn niệm xứ sẽ giảng rộng:
 <p class="han">云何為四？觀身如身念處，如是觀覺、心、法如法念處</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà vi tứ? Quán thân như thân niệm xứ, như thị quán giác, tâm, pháp như pháp niệm xứ</p>
 <p class="viet">Bốn niệm xứ là những gì? Đó là, quán thân như thân, quán thọ như thọ, quán tâm như tâm và quán pháp như pháp.</p>
-<span class="kinh-cite">MA 98 - T26 0582b18–b19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0582b18–b19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Khuôn chung: điệp khúc "quán nội thân, ngoại thân"
@@ -66,7 +66,7 @@ Sau **mỗi** cách quán (thân, thọ, tâm hay pháp), bản Hán lặp lại
 <p class="han">如是比丘觀內身如身，觀外身如身，立念在身，有知有見，有明有達，是謂比丘觀身如身</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị Tỳ-kheo quán nội thân như thân, quán ngoại thân như thân, lập niệm tại thân, hữu tri hữu kiến, hữu minh hữu đạt, thị vị Tỳ-kheo quán thân như thân</p>
 <p class="viet">Tỳ-kheo như vậy, quán thân trên nội thân; quán thân trên ngoại thân; dựng niệm trên thân, có tri, có kiến, có minh, có đạt. Như vậy gọi là Tỳ-kheo quán thân như thân.</p>
-<span class="kinh-cite">MA 98 - T26 0582b22–b24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0582b22–b24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 So với bản Pāḷi, điệp khúc Hán **ngắn hơn**: không có vế "quán tánh sanh khởi – diệt tận – sanh diệt", cũng không có câu "không nương tựa, không chấp trước vật gì ở đời".
@@ -85,7 +85,7 @@ Tỳ-kheo biết rõ từng tư thế: đi, đứng, ngồi, nằm — và thêm
 <p class="han">行則知行，住則知住，坐則知坐，臥則知臥，眠則知眠，寤則知寤，眠寤則知眠寤</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hành tắc tri hành, trụ tắc tri trụ, tọa tắc tri tọa, ngọa tắc tri ngọa, miên tắc tri miên, ngụ tắc tri ngụ, miên ngụ tắc tri miên ngụ</p>
 <p class="viet">Tỳ-kheo khi đi thì biết mình đi, đứng thì biết mình đứng, ngồi thì biết mình ngồi, nằm thì biết mình nằm, ngủ thì biết mình ngủ, thức thì biết mình thức, ngủ say thì biết mình ngủ say.</p>
-<span class="kinh-cite">MA 98 - T26 0582b20–b22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0582b20–b22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 2. Biết rõ chính xác trong mọi động tác
@@ -96,7 +96,7 @@ Khi ra vào, co duỗi, cúi ngẩng, khoác y cầm bát, nói năng hay im l�
 <p class="han">正知出入，善觀分別，屈伸低昂，儀容庠序，善著僧伽梨及諸衣鉢，行住坐臥，眠寤語默皆正知之</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chính tri xuất nhập, thiện quán phân biệt, khuất thân đê ngang, nghi dung tường tự, thiện trước tăng-già-lê cập chư y bát, hành trụ tọa ngọa, miên ngụ ngữ mặc giai chính tri chi</p>
 <p class="viet">biết rõ chính xác khi vào lúc ra, khi co lúc duỗi, khi cúi lúc ngẩng, nghi dung chững chạc, khéo khoác tăng-già-lê và cầm bát; đi, đứng, ngồi, nằm, ngủ, thức, nói năng, im lặng đều biết rõ chính xác.</p>
-<span class="kinh-cite">MA 98 - T26 0582b25–b27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0582b25–b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Lấy niệm thiện trị niệm ác
@@ -107,7 +107,7 @@ Khi niệm ác bất thiện khởi, Tỳ-kheo dùng niệm thiện đối trị
 <p class="han">生惡不善念，以善法念治斷滅止，猶木工師、木工弟子，彼持墨繩，用拼於木，則以利斧斫治令直</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sinh ác bất thiện niệm, dĩ thiện pháp niệm trị đoạn diệt chỉ, do mộc công sư, mộc công đệ tử, bỉ trì mặc thằng, dụng bính ư mộc, tắc dĩ lợi phủ chước trị lệnh trực</p>
 <p class="viet">khi sanh niệm ác bất thiện, liền niệm điều thiện để đối trị, đoạn trừ, tiêu diệt, tĩnh chỉ. Như người thợ mộc hoặc học trò thợ mộc, kéo thẳng dây mực, búng lên thân cây rồi dùng búa bén mà đẽo cho thẳng.</p>
-<span class="kinh-cite">MA 98 - T26 0582c01–c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0582c01–c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 4. Dùng tâm chế ngự tâm
@@ -118,7 +118,7 @@ Răng ngậm khít, lưỡi ấn khẩu cái, "lấy tâm trị tâm", như hai 
 <p class="han">齒齒相著，舌逼上齶，以心治心，治斷滅止。猶二力士捉一羸人，處處旋捉，自在打鍛</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Xỉ xỉ tương trước, thiệt bức thượng ngạc, dĩ tâm trị tâm, trị đoạn diệt chỉ. Do nhị lực sĩ tróc nhất luy nhân, xứ xứ toàn tróc, tự tại đả đoán</p>
 <p class="viet">răng ngậm khít lại, lưỡi ấn lên khẩu cái, dùng tâm trị tâm, đối trị, đoạn trừ, tiêu diệt, tĩnh chỉ. Như hai lực sĩ bắt một người yếu mang đi khắp nơi, tự do đánh đập.</p>
-<span class="kinh-cite">MA 98 - T26 0582c07–c09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0582c07–c09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 5. Niệm hơi thở
@@ -129,7 +129,7 @@ Răng ngậm khít, lưỡi ấn khẩu cái, "lấy tâm trị tâm", như hai 
 <p class="han">念入息即知念入息，念出息即知念出息，入息長即知入息長，出息長即知出息長，入息短即知入息短，出息短即知出息短；學一切身息入，學一切身息出，學止身行息入，學止口行息出</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Niệm nhập tức tức tri niệm nhập tức, niệm xuất tức tức tri niệm xuất tức, nhập tức trường tức tri nhập tức trường, xuất tức trường tức tri xuất tức trường, nhập tức đoản tức tri nhập tức đoản, xuất tức đoản tức tri xuất tức đoản; học nhất thiết thân tức nhập, học nhất thiết thân tức xuất, học chỉ thân hành tức nhập, học chỉ khẩu hành tức xuất</p>
 <p class="viet">niệm hơi thở vào thì biết niệm hơi thở vào, niệm hơi thở ra thì biết niệm hơi thở ra. Thở vào dài thì biết thở vào dài, thở ra dài thì biết thở ra dài. Thở vào ngắn thì biết thở vào ngắn, thở ra ngắn thì biết thở ra ngắn. Học toàn thân thở vào, học toàn thân thở ra. Học thân hành tĩnh chỉ thở vào, học khẩu hành tĩnh chỉ thở ra.</p>
-<span class="kinh-cite">MA 98 - T26 0582c13–c17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0582c13–c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 6. Hỷ lạc do ly dục (sơ thiền)
@@ -140,7 +140,7 @@ Hỷ lạc do ly dục thấm nhuần khắp thân, như người hầu tắm nh
 <p class="han">離生喜樂，漬身潤澤，普遍充滿於此身中，離生喜樂無處不遍。猶工浴人器盛澡豆，水和成摶，水漬潤澤，普遍充滿無處不周</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ly sinh hỷ lạc, tí thân nhuận trạch, phổ biến sung mãn ư thử thân trung, ly sinh hỷ lạc vô xứ bất biến. Do công dục nhân khí thịnh táo đậu, thủy hòa thành đoàn, thủy tí nhuận trạch, phổ biến sung mãn vô xứ bất chu</p>
 <p class="viet">có hỷ lạc do ly dục, nhuần thấm thân, phổ biến sung mãn; khắp trong thân thể hỷ lạc sanh do ly dục, không đâu không có. Như người hầu tắm, bỏ bột tắm đầy chậu, nước hòa thành bọt, nước thấm vào thân, phổ biến sung mãn, không đâu không có.</p>
-<span class="kinh-cite">MA 98 - T26 0582c20–c23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0582c20–c23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 7. Hỷ lạc do định sanh (nhị thiền)
@@ -151,7 +151,7 @@ Hỷ lạc do định sanh thấm nhuần thân, như suối trong lòng núi t�
 <p class="han">定生喜樂，漬身潤澤，普遍充滿於此身中，定生喜樂無處不遍。猶如山泉，清淨不濁，充滿流溢，四方水來，無緣得入，即彼泉底，水自涌出，流溢於外，漬山潤澤，普遍充滿無處不周</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Định sinh hỷ lạc, tí thân nhuận trạch, phổ biến sung mãn ư thử thân trung, định sinh hỷ lạc vô xứ bất biến. Do như sơn tuyền, thanh tịnh bất trọc, sung mãn lưu dật, tứ phương thủy lai, vô duyên đắc nhập, tức bỉ tuyền để, thủy tự dũng xuất, lưu dật ư ngoại, tí sơn nhuận trạch, phổ biến sung mãn vô xứ bất chu</p>
 <p class="viet">có hỷ lạc do định sanh, nhuần thấm thân, phổ biến sung mãn; khắp trong thân thể, hỷ lạc do định sanh không đâu không có. Cũng như suối trên núi, trong sạch không dơ, tràn đây, tràn ngập. Nước từ bốn phương chảy đến không sao đỏ đổ vào được, mà chính từ đáy suối, nước tự vọt lên, chảy tràn ra ngoài, thấm ướt cả núi, phổ biến sung mãn, không đâu không có.</p>
-<span class="kinh-cite">MA 98 - T26 0582c28–0583a03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0582c28–0583a03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 8. Lạc do ly hỷ (tam thiền)
@@ -162,7 +162,7 @@ Lạc do ly hỷ thấm nhuần thân, như hoa sen xanh, hồng, đỏ, trắng
 <p class="han">無喜生樂，漬身潤澤，普遍充滿於此身中，無喜生樂無處不遍。猶青蓮華，紅、赤、白蓮，水生水長，在於水底，彼根莖華葉悉漬潤澤</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vô hỷ sinh lạc, tí thân nhuận trạch, phổ biến sung mãn ư thử thân trung, vô hỷ sinh lạc vô xứ bất biến. Do thanh liên hoa, hồng, xích, bạch liên, thủy sinh thủy trường, tại ư thủy để, bỉ căn hành hoa diệp tất tí nhuận trạch</p>
 <p class="viet">có lạc do ly hỷ nhuần thấm vào thân, phổ biến sung mãn; khắp trong thân thể, lạc sanh do ly hỷ không đâu không có. Như các thứ sen xanh, hồng, đỏ, trắng sanh ra từ nước, lớn lên trong nước, ở dưới đáy nước, rễ, hoa, lá, cọng thảy đều thấm nhuần</p>
-<span class="kinh-cite">MA 98 - T26 0583a07–a10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0583a07–a10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 9. Tâm thanh tịnh biến mãn (tứ thiền)
@@ -173,7 +173,7 @@ Tâm thanh tịnh biến mãn toàn thân, như người trùm tấm áo rộng 
 <p class="han">以清淨心意解遍滿成就遊，於此身中，以清淨心無處不遍。猶有一人，被七肘衣或八肘衣，從頭至足，於其身體無處不覆</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dĩ thanh tịnh tâm ý giải biến mãn thành tựu du, ư thử thân trung, dĩ thanh tịnh tâm vô xứ bất biến. Do hữu nhất nhân, bị thất trửu y hoặc bát trửu y, tùng đầu chí túc, ư kỳ thân thể vô xứ bất phú</p>
 <p class="viet">được biến mãn với tâm ý thanh tịnh, tỏ rõ, thành tựu an trụ; ở trong thân này tâm thanh tịnh không đâu không biến mãn. Như có một người trùm một cái áo rộng bảy hoặc tám khuỷu tay, từ đầu đến chân, thì khắp cả thân đều được phủ kín.</p>
-<span class="kinh-cite">MA 98 - T26 0583a15–a18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0583a15–a18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 10. Niệm quang minh tưởng
@@ -184,7 +184,7 @@ Tỳ-kheo tu "quang minh tưởng": trước sau, ngày đêm, trên dưới đ�
 <p class="han">念光明想，善受善持，善憶所念，如前後亦然，如後前亦然，如晝夜亦然，如夜晝亦然，如下上亦然，如上下亦然。如是不顛倒，心無有纏，修光明心，心終不為闇之所覆</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Niệm quang minh tưởng, thiện thọ thiện trì, thiện ức sở niệm, như tiền hậu diệc nhiên, như hậu tiền diệc nhiên, như trú dạ diệc nhiên, như dạ trú diệc nhiên, như hạ thượng diệc nhiên, như thượng hạ diệc nhiên. Như thị bất điên đảo, tâm vô hữu triền, tu quang minh tâm, tâm chung bất vi ám chi sở phú</p>
 <p class="viet">niệm quang minh tưởng, khéo thọ khéo trì, nhớ rõ điều niệm; như phía trước, phía sau cũng vậy; ngày cũng như đêm, đêm cũng như ngày; dưới cũng như trên, trên cũng như dưới. Như vậy tâm không điên đảo, tâm không bị ràng buộc, tâm tự quang minh, không khi nào còn bị bóng tối che lấp.</p>
-<span class="kinh-cite">MA 98 - T26 0583a22–a26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0583a22–a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 11. Khéo giữ tướng trạng tu quán
@@ -195,7 +195,7 @@ Khéo thọ trì tướng quán, như người ngồi mà quán sát kẻ nằm,
 <p class="han">善受觀相，善憶所念，猶如有人，坐觀臥人，臥觀坐人</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiện thọ quán tương, thiện ức sở niệm, do như hữu nhân, tọa quán ngọa nhân, ngọa quán tọa nhân</p>
 <p class="viet">khéo giữ tướng trạng tu quán, khéo nhớ điều niệm, như người ngồi quán sát kẻ nằm, rồi nằm quán sát kẻ ngồi.</p>
-<span class="kinh-cite">MA 98 - T26 0583a29–0583b01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0583a29–0583b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 12. Quán thân bất tịnh
@@ -206,7 +206,7 @@ Quán từ đầu đến chân, thân chứa đầy các thứ bất tịnh — 
 <p class="han">此身隨住，隨其好惡，從頭至足，觀見種種不淨充滿，我此身中有髮、髦、爪、齒、麁細薄膚、皮、肉、筋、骨、心、腎、肝、肺、大腸、小腸、脾、胃、摶糞、腦及腦根、淚、汗、涕、唾、膿、血、肪、髓、涎、膽、小便。猶如器盛若干種子，有目之士，悉見分明，謂稻、粟種、蔓菁、芥子</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thử thân tùy trụ, tùy kỳ hiếu ố, tùng đầu chí túc, quán kiến chủng chủng bất tịnh sung mãn, ngã thử thân trung hữu phát, mao, trảo, xỉ, thô tế bạc phu, bì, nhục, cân, cốt, tâm, thận, can, phế, đại trường, tiểu trường, tỳ, vị, đoàn phẩn, não cập não căn, lệ, hãn, thế, thóa, nùng, huyết, phương, tủy, tiên, đảm, tiểu tiện. Do như khí thịnh nhược can chủng tử, hữu mục chi sĩ, tất kiến phân minh, vị đạo, túc chủng, mạn tinh, giới tử</p>
 <p class="viet">tùy theo những chỗ trong thân, tùy theo tính chất tốt xấu từ đầu đến chân quán thấy thảy đều đầy dẫy bất tịnh, ‘trong thân này của ta có tóc, lông, móng, răng, da dày, da non, thịt, gân, xương, tim, thận, gan, phổi, ruột già, ruột non, lá lách, dạ dày, phân, não và não căn, nước mắt, mồ hôi, nước mũi, nước miếng, mủ, máu, mỡ, tủy, đờm dãi, nước tiểu’. Như một cái bồn chứa đủ hạt giống, ai có mắt sáng thì thấy rõ ràng, ‘đây là hạt lúa, hạt gạo, kia là hạt cải, cỏ, rau</p>
-<span class="kinh-cite">MA 98 - T26 0583b05–b10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0583b05–b10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 13. Quán sáu giới trong thân
@@ -217,7 +217,7 @@ Bản Hán quán **sáu giới**: địa, thủy, hỏa, phong (bốn [đại](/
 <p class="han">觀身諸界，我此身中有地界、水界、火界、風界、空界、識界。猶如屠兒殺牛，剝皮布地於上，分作六段</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Quán thân chư giới, ngã thử thân trung hữu địa giới, thủy giới, hỏa giới, phong giới, không giới, thức giới. Do như đồ nhi sát ngưu, bác bì bố địa ư thượng, phân tác lục đoạn</p>
 <p class="viet">quán sát giới trong thân rằng: ‘Trong thân này của ta có địa giới, thủy giới, hỏa giới, phong giới, không giới, thức giới’. Như gã đồ tể mổ bò, lột hết bộ da, trải lên mặt đất, phân thành sáu đoạn</p>
-<span class="kinh-cite">MA 98 - T26 0583b17–b20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0583b17–b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 14. Quán tử thi mới chết, bị thú ăn
@@ -228,7 +228,7 @@ Quán xác chết một hai ngày đến sáu bảy ngày, bị quạ diều bư
 <p class="han">觀彼死屍，或一、二日，至六、七日，烏鵄所啄，犲狼所食，火燒埋地，悉腐爛壞</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Quán bỉ tử thi, hoặc nhất, nhị nhật, chí lục, thất nhật, ô si sở trác, sài lang sở thực, hỏa thiêu mai địa, tất hủ lạn hoại</p>
 <p class="viet">quán xác chết, mới chết từ một hai ngày đến sáu bảy ngày, đang bị quạ diều bươi mổ, sài lang cấu xé, hoặc đã được hỏa thiêu, hay đã được chôn lấp, đang bị rửa nát hư hoại.</p>
-<span class="kinh-cite">MA 98 - T26 0583b24–b26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0583b24–b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 15. Quán hài cốt xanh, rữa nát
@@ -239,7 +239,7 @@ Quán hài cốt xám xanh, rữa nát gần hết, xương vãi khắp đất.
 <p class="han">骸骨青色，爛腐食半，骨璅在地</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hài cốt thanh sắc, lạn hủ thực bán, cốt tỏa tại địa</p>
 <p class="viet">hài cốt xám xanh, rữa nát gần hết, xương vải khắp đất.</p>
-<span class="kinh-cite">MA 98 - T26 0583c01–c02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0583c01–c02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 16. Quán xương còn dính gân
@@ -250,7 +250,7 @@ Quán bộ xương đã tiêu da thịt máu, chỉ còn gân nối các đốt.
 <p class="han">離皮肉血，唯筋相連</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ly bì nhục huyết, duy cân tương liên</p>
 <p class="viet">da, thịt, máu, huyết tiêu cả, chỉ còn xương dính gân.</p>
-<span class="kinh-cite">MA 98 - T26 0583c07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0583c07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 17. Quán xương rời rạc
@@ -261,7 +261,7 @@ Quán xương rời từng đốt, tản mác khắp nơi: xương chân, xươn
 <p class="han">骨節解散，散在諸方，足骨、膞骨、髀骨、髖骨、脊骨、肩骨、頸骨、髑髏骨，各在異處</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cốt tiết giải tán, tán tại chư phương, túc cốt, chuyên cốt, bễ cốt, □ cốt, tích cốt, kiên cốt, cảnh cốt, độc lâu cốt, các tại dị xứ</p>
 <p class="viet">xương rời từng đốt, tản mác khắp nơi, xương chân, xương đùi, xương đầu gối, xương bắp vế, xương sống, xương vai, xương cổ, xương sọ, mỗi thứ một nơi.</p>
-<span class="kinh-cite">MA 98 - T26 0583c12–c13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0583c12–c13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 18. Quán xương trắng, mục rã
@@ -272,7 +272,7 @@ Quán xương trắng như vỏ ốc, xanh như lông bồ câu, đỏ như máu
 <p class="han">骨白如螺，青猶鴿色，赤若血塗，腐壞碎粖</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cốt bạch như loa, thanh do cáp sắc, xích nhược huyết đồ, hủ hoại toái □</p>
 <p class="viet">xương trắng như vỏ ốc, xanh như lông chim bồ câu, đỏ như màu máu, mục nát bể vụn.</p>
-<span class="kinh-cite">MA 98 - T26 0583c18–c19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0583c18–c19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma98-so-do-quan-than-v1.webp" alt="Sơ đồ mười tám cách quán thân trong MA98: oai nghi, chánh tri, trị niệm ác, dùng tâm trị tâm, niệm hơi thở, bốn thiền, quang minh tưởng, giữ tướng quán, bất tịnh, sáu giới và năm giai đoạn quán tử thi" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -308,7 +308,7 @@ Tỳ-kheo biết rõ cảm thọ ngay khi nó khởi: lạc, khổ, không lạc
 <p class="han">覺樂覺時，便知覺樂覺。覺苦覺時，便知覺苦覺。覺不苦不樂覺時，便知覺不苦不樂覺。覺樂身、苦身、不苦不樂身；樂心、苦心、不苦不樂心；樂食、苦食、不苦不樂食；樂無食、苦無食、不苦不樂無食；樂欲、苦欲、不苦不樂欲。樂無欲、苦無欲覺、不苦不樂無欲覺時，便知覺不苦不樂無欲覺</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Giác lạc giác thời, tiện tri giác lạc giác. Giác khổ giác thời, tiện tri giác khổ giác. Giác bất khổ bất lạc giác thời, tiện tri giác bất khổ bất lạc giác. Giác lạc thân, khổ thân, bất khổ bất lạc thân; lạc tâm, khổ tâm, bất khổ bất lạc tâm; lạc thực, khổ thực, bất khổ bất lạc thực; lạc vô thực, khổ vô thực, bất khổ bất lạc vô thực; lạc dục, khổ dục, bất khổ bất lạc dục. Lạc vô dục, khổ vô dục giác, bất khổ bất lạc vô dục giác thời, tiện tri giác bất khổ bất lạc vô dục giác</p>
 <p class="viet">Tỳ-kheo khi thọ nhận cảm giác lạc liền biết đang thọ nhận cảm giác lạc, khi thọ nhận cảm giác khổ liền biết đang thọ nhận cảm giác khổ, khi thọ nhận cảm giác không lạc không khổ liền biết đang thọ nhận cảm giác không lạc không khổ. Khi thân thọ nhận cảm giác lạc, thân thọ nhận cảm giác khổ, thân thọ nhận cảm giác không lạc không khổ; khi tâm thọ nhận cảm giác lạc, tâm thọ nhận cảm giác khổ, tâm thọ nhận cảm giác không lạc không khổ; cảm giác lạc khi ăn, cảm giác khổ khi ăn, cảm giác không lạc không khổ khi ăn; cảm giác lạc khi không ăn, cảm giác khổ khi không ăn, cảm giác không lạc không khổ khi không ăn; cảm giác lạc khi có dục, cảm giác khổ khi có dục, cảm giác không khổ không lạc khi có dục; cảm giác lạc khi không có dục, cảm giác khổ khi không có dục, cảm giác không lạc không khổ khi không có dục.</p>
-<span class="kinh-cite">MA 98 - T26 0583c24–0584a02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0583c24–0584a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 (Điệp khúc đổi đối tượng thành "quán thọ nơi nội thọ, ngoại thọ… dựng niệm tại thọ" — như Khuôn chung.)
@@ -321,7 +321,7 @@ Tỳ-kheo biết đúng như thật trạng thái của tâm: có tham dục / v
 <p class="han">有欲心知有欲心如真，無欲心知無欲心如真，有恚，無恚，有癡，無癡，有穢污，無穢污。有合，有散，有下，有高，有小，有大，修，不修，定，不定，有不解脫心知不解脫心如真，有解脫心知解脫心如真</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu dục tâm tri hữu dục tâm như chân, vô dục tâm tri vô dục tâm như chân, hữu khuể, vô khuể, hữu si, vô si, hữu uế ô, vô uế ô. Hữu hợp, hữu tán, hữu hạ, hữu cao, hữu tiểu, hữu đại, tu, bất tu, định, bất định, hữu bất giải thoát tâm tri bất giải thoát tâm như chân, hữu giải thoát tâm tri giải thoát tâm như chân</p>
 <p class="viet">Tỳ-kheo có tâm tham dục thì biết đúng như thật có tâm tham dục, có tâm vô dục thì biết đúng như thật là có tâm vô dục. Khi có sân hay không sân, có si hay không si, có ô uế hay không ô uế, có hợp hay có tan, có thấp hay có cao, có nhỏ hay có lớn; tụ hay không tụ, định hay không định, giải thoát hay không giải thoát. Cũng như vậy, có tâm giải thoát thì biết đúng như thật có tâm giải thoát; có tâm không giải thoát thì biết đúng như thật là có tâm không giải thoát.</p>
-<span class="kinh-cite">MA 98 - T26 0584a06–a10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0584a06–a10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 (Điệp khúc đổi đối tượng thành "quán tâm nơi nội tâm… dựng niệm tại tâm" — như Khuôn chung.)
@@ -338,7 +338,7 @@ Khi mắt duyên sắc (rồi tai–tiếng, mũi–hương, lưỡi–vị, th�
 <p class="han">眼緣色生內結，比丘者，內實有結知內有結如真，內實無結知內無結如真，若未生內結而生者知如真，若已生內結滅不復生者知如真；如是耳、鼻、舌、身，意緣法生內結</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhãn duyên sắc sinh nội kết, Tỳ-kheo giả, nội thật hữu kết tri nội hữu kết như chân, nội thật vô kết tri nội vô kết như chân, nhược vị sinh nội kết nhi sinh giả tri như chân, nhược dĩ sinh nội kết diệt bất phục sinh giả tri như chân; như thị nhĩ, tỵ, thiệt, thân, ý duyên pháp sinh nội kết</p>
 <p class="viet">Khi con mắt duyên sắc, sanh nội kết, nếu Tỳ-kheo bên trong thật có kết thì biết đúng như thật là bên trong có kết; bên trong thật không có kết thì biết đúng như thật là bên trong không có kết. Nội kết chưa sanh, bây giờ sanh, biết đúng như thật. Nội kết đã sanh và được đoạn trừ, không sanh lại nữa, biết đúng như thật. Với tai, mũi, lưỡi, thân và ý cũng giống như vậy.</p>
-<span class="kinh-cite">MA 98 - T26 0584a14–a18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0584a14–a18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 2. Năm triền cái
@@ -349,7 +349,7 @@ Tỳ-kheo biết đúng như thật năm triền cái — ái dục, sân nhuế
 <p class="han">內實有欲知有欲如真，內實無欲知無欲如真，若未生欲而生者知如真，若已生欲滅不復生者知如真，如是瞋恚、睡眠、調悔。內實有疑知有疑如真</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nội thật hữu dục tri hữu dục như chân, nội thật vô dục tri vô dục như chân, nhược vị sinh dục nhi sinh giả tri như chân, nhược dĩ sinh dục diệt bất phục sinh giả tri như chân, như thị sân khuể, thụy miên, điều hối. Nội thật hữu nghi tri hữu nghi như chân</p>
 <p class="viet">bên trong thật có ái dục thì biết đúng như thật là đang có ái dục, bên trong thật không có ái dục thì biết đúng như thật là không có ái dục. Ái dục chưa sanh nay sanh, biết đúng như thật. Ái dục đã sanh và đã được đoạn trừ, không sanh lại nữa, biết đúng như thật. Với sân nhuế, thùy miên, điệu hối và nghi cũng giống như vậy.</p>
-<span class="kinh-cite">MA 98 - T26 0584a24–a28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0584a24–a28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Bảy giác chi
@@ -360,7 +360,7 @@ Tỳ-kheo biết đúng như thật [bảy giác chi](/tra-cuu/that-giac-chi/) �
 <p class="han">內實有念覺支知有念覺支如真，內實無念覺支知無念覺支如真，若未生念覺支而生者知如真，若已生念覺支便住不忘而不衰退，轉修增廣者知如真，如是法、精進、喜、息、定。比丘者，內實有捨覺支知有捨覺支如真</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nội thật hữu niệm giác chi tri hữu niệm giác chi như chân, nội thật vô niệm giác chi tri vô niệm giác chi như chân, nhược vị sinh niệm giác chi nhi sinh giả tri như chân, nhược dĩ sinh niệm giác chi tiện trụ bất vong nhi bất suy thoái, chuyển tu tăng quảng giả tri như chân, như thị pháp, tinh tiến, hỷ, tức, định. Tỳ-kheo giả, nội thật hữu xả giác chi tri hữu xả giác chi như chân</p>
 <p class="viet">bên trong thật có niệm giác chi thì biết đúng như thật là có niệm giác chi; bên trong thật không có niệm giác chi thì biết đúng như thật là không có niệm giác chi. Niệm giác chi chưa sanh nay sanh, biết đúng như thật. Niệm giác chi đã sanh thì ghi nhớ không quên, bất thối, tu tập càng lúc càng tăng trưởng, biết đúng như thật. Với trạch pháp, tinh tấn, hỷ, khinh an, định và xả cũng giống như vậy.</p>
-<span class="kinh-cite">MA 98 - T26 0584b04–b09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0584b04–b09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 (Điệp khúc đổi đối tượng thành "quán pháp nơi nội pháp, ngoại pháp… lập niệm tại pháp" — như Khuôn chung.)
@@ -373,7 +373,7 @@ Phật hứa một kết quả cụ thể: ai lập tâm chánh trú nơi Bốn 
 <p class="han">七年立心正住四念處者，彼必得二果，或現法得究竟智，或有餘得阿那含，置七年，六五四三二一年</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thất niên lập tâm chính trụ tứ niệm xứ giả, bỉ tất đắc nhị quả, hoặc hiện pháp đắc cứu cánh trí, hoặc hữu dư đắc A-na-hàm, trí thất niên, lục ngũ tứ tam nhị nhất niên</p>
 <p class="viet">nào trụ Bốn niệm xứ thì trong vòng bảy năm, nhất định sẽ chứng được một trong hai quả: hoặc chứng Cứu cánh trí ngay trong hiện tại, hoặc chứng A-na-hàm nếu còn hữu dư.</p>
-<span class="kinh-cite">MA 98 - T26 0584b16–b18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0584b16–b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 Rồi Ngài rút ngắn dần: không cần bảy năm, chỉ cần sáu, năm… một năm; không cần một năm, chỉ cần bảy tháng cho đến một tháng; không cần một tháng, chỉ cần bảy ngày bảy đêm. Và cuối cùng — điểm bản Hán **đi xa hơn** bản Pāḷi (vốn dừng ở bảy ngày) — chỉ cần **một ngày một đêm**, thậm chí trong từng khoảnh khắc (<span class="han">須臾頃</span> <span class="hanviet-inline">(tu du khoảnh)</span>): sáng tu thì tối thăng tiến, tối tu thì sáng hôm sau thăng tiến.
@@ -382,7 +382,7 @@ Rồi Ngài rút ngắn dần: không cần bảy năm, chỉ cần sáu, năm�
 <p class="han">少少須臾頃立心正住四念處者，彼朝行如是，暮必得昇進，暮行如是，朝必得昇進</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiểu thiểu tu du khoảnh lập tâm chính trụ tứ niệm xứ giả, bỉ triều hành như thị, mộ tất đắc thăng tiến, mộ hành như thị, triều tất đắc thăng tiến</p>
 <p class="viet">mà chỉ cần trong một ngày một đêm, nếu Tỳ-kheo, Tỳ-kheo-ni nào luôn luôn trong từng khoảnh khắc lập tâm chánh trú nơi Bốn niệm xứ thì nếu buổi sáng thực hành như vậy, nhất định buổi tối liền được thăng tấn. Nếu buổi tối thực hành như vậy, nhất định sáng hôm sau sẽ được thăng tấn</p>
-<span class="kinh-cite">MA 98 - T26 0584b25–b27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0584b25–b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -393,7 +393,7 @@ Phật thuyết giảng xong, chư Tỳ-kheo hoan hỷ phụng hành.
 <p class="han">佛說如是。彼諸比丘聞佛所說，歡喜奉行</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành</p>
 <p class="viet">Phật thuyết giảng như thế, các Tỳ-kheo ấy sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 98 - T26 0584b27–b28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 98 - T26 0584b27–b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma98/vi/tue_sy" target="_blank" rel="noopener">ma98/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích

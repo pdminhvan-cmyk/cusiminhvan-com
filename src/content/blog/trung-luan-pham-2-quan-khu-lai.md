@@ -1,6 +1,6 @@
 ---
 title: "Trung luận phẩm 2: Quán khứ lai, đi rồi, chưa đi, đang đi"
-description: "Trung luận phẩm 2 Quán khứ lai: Long Thọ xét ba thời đi rồi, chưa đi, đang đi, cho thấy người đi, cái đi và nơi đi không có tự tánh tách rời nhau."
+description: "Trung luận phẩm 2 Quán khứ lai: Bồ-tát Long Thọ xét ba thời đi rồi, chưa đi, đang đi, cho thấy người đi, cái đi và nơi đi không có tự tánh tách rời nhau."
 pubDate: 2026-11-30T08:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
@@ -12,7 +12,7 @@ faq:
   - { q: "Phẩm Quán khứ lai bàn về điều gì?", a: "Phẩm 2 xét hành động đi. Long Thọ chia con đường thành chỗ đã đi, chỗ chưa đi và chỗ đang đi, rồi cho thấy không chỗ nào có một cái đi tự có. Người đi và cái đi cũng không thể là một, mà cũng không thể là hai." }
   - { q: "Long Thọ có phủ nhận việc người ta đi lại không?", a: "Không. Phẩm này không nói không ai bước đi. Điều bị bác bỏ là quan niệm cái đi, người đi và nơi đi mỗi thứ có tự tánh riêng. Theo quy ước thế gian vẫn nói có người đi; xét theo tự tánh thì không tìm được." }
   - { q: "Vì sao phẩm 2 đứng ngay sau phẩm Nhân duyên?", a: "Phẩm 1 nêu tám cái không, trong đó có không đến không đi (bất lai bất xuất). Phẩm 2 triển khai cặp đến và đi bằng một ví dụ cụ thể nhất là bước chân trên đường." }
-source: "CBETA, T30, no. 1564 (Long Thọ tạo, Thanh Mục thích, Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh (langmai.org) · Phạn văn GRETIL"
+source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh (langmai.org) · Phạn văn GRETIL"
 draft: false
 ---
 
@@ -34,7 +34,7 @@ draft: false
 
 Bản Phạn dùng động từ *gamyate* (được đi qua): chỗ đã đi qua thì không còn đang được đi, chỗ chưa đi qua thì chưa được đi, ngoài hai chỗ ấy không có chỗ *đang đi* nào riêng biệt. Lập luận không nhắm vào việc bước chân, mà nhắm vào ý nghĩ rằng có một cái đi có thật nằm sẵn ở một điểm nào đó trên đường.
 
-Các kệ 2 đến 7 trả lời người phản biện rằng *chỗ có chuyển động thì có cái đi*. Long Thọ chỉ ra: nếu nói *đang đi có cái đi* thì phải có hai cái đi, một cái làm cho đoạn đường thành *đang đi*, một cái là hành động đi; mà hai cái đi thì phải có hai người đi.
+Các kệ 2 đến 7 trả lời người phản biện rằng *chỗ có chuyển động thì có cái đi*. Bồ-tát Long Thọ chỉ ra: nếu nói *đang đi có cái đi* thì phải có hai cái đi, một cái làm cho đoạn đường thành *đang đi*, một cái là hành động đi; mà hai cái đi thì phải có hai người đi.
 
 ## Kệ 8: người đi và người không đi
 
@@ -76,7 +76,7 @@ Bản Phạn 2.25 nói gọn: cái đi (*gati*), người đi (*gantā*) và nơ
 
 ## Ý nghĩa
 
-- **Phân tích ngôn ngữ thường ngày:** câu *tôi đang đi* tách thành chủ thể, hành động, đối tượng; Long Thọ cho thấy sự tách ấy không đứng được khi tìm tự tánh.
+- **Phân tích ngôn ngữ thường ngày:** câu *tôi đang đi* tách thành chủ thể, hành động, đối tượng; Bồ-tát Long Thọ cho thấy sự tách ấy không đứng được khi tìm tự tánh.
 - **Không phủ nhận kinh nghiệm:** người vẫn đi đường; cái bị bác là ý niệm mỗi yếu tố tồn tại độc lập.
 - **Chuẩn bị cho các phẩm sau:** cùng một khuôn lập luận được dùng cho thấy và cái thấy (phẩm 3), tác giả và nghiệp (phẩm 8).
 
@@ -105,7 +105,7 @@ Bản Phạn 2.25 nói gọn: cái đi (*gati*), người đi (*gantā*) và nơ
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T30, no. 1564, 中論, Long Thọ tạo, Thanh Mục thích, Cưu-ma-la-thập dịch, quyển 1 - <a href="https://cbetaonline.dila.edu.tw/zh/T1564_001" target="_blank" rel="noopener">CBETA T1564_001</a> (CBETA, CC BY-NC-SA).
+- **Hán văn:** CBETA, T30, no. 1564, 中論, Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch, quyển 1 - <a href="https://cbetaonline.dila.edu.tw/zh/T1564_001" target="_blank" rel="noopener">CBETA T1564_001</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** Thiền sư Nhất Hạnh, *Đập vỡ vỏ hồ đào*, phẩm Quán khứ lai - <a href="https://langmai.org/tang-kinh-cac/vien-sach/giang-kinh/dap-vo-vo-ho-dao/pham-quan-khu-lai/" target="_blank" rel="noopener">langmai.org</a>.
 - **Phạn văn:** Nāgārjuna, *Mūlamadhyamakakārikā*, nhập liệu Douglas Bachman - <a href="https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-mUlamadhyamakakArikA.xml" target="_blank" rel="noopener">GRETIL</a>.
 - **Đối chiếu:** MN 72 Aggivacchagotta, SA 962, SN 12.15.

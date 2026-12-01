@@ -13,7 +13,7 @@ faq:
   - { q: "Trăm pháp trong Bách pháp minh môn luận gồm những gì?", a: "Gồm 8 tâm pháp, 51 tâm sở hữu pháp, 11 sắc pháp, 24 tâm bất tương ưng hành pháp và 6 vô vi pháp, cộng lại là 100." }
   - { q: "Vì sao năm nhóm pháp xếp theo thứ tự ấy?", a: "Tâm pháp đứng đầu vì tối thắng; tâm sở tương ưng với tâm; sắc là bóng hiện của hai nhóm trước; bất tương ưng là phần vị sai biệt của ba nhóm trước; vô vi là cái được hiển bày qua bốn nhóm trước." }
   - { q: "Bách pháp minh môn luận kết thúc bằng gì?", a: "Bằng hai loại vô ngã: bổ-đặc-già-la vô ngã (con người không có ngã) và pháp vô ngã (các pháp không có tự thể). Cả bảng trăm pháp là để trả lời câu hỏi mở đầu: tất cả pháp là gì, và vô ngã là gì." }
-source: "CBETA, T31, no. 1614 (Thế Thân tạo, Huyền Trang dịch) · Bản Việt Nguyên Thuận (rongmotamhon.net)"
+source: "CBETA, T31, no. 1614 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) · Bản Việt Nguyên Thuận (rongmotamhon.net)"
 draft: false
 ---
 
@@ -21,7 +21,7 @@ draft: false
 
 ## Bối cảnh
 
-Luận do Bồ-tát Thế Thân (Thiên Thân, Vasubandhu) soạn, [Huyền Trang](/tra-cuu/huyen-trang/) dịch, số T1614 trong Đại Chánh tạng. Nhan đề đầy đủ trong CBETA ghi đây là phần *lược lục danh số* (chép lược tên và số) từ Bản sự phần của *Du-già sư địa luận*. Ở Việt Nam, luận này cùng *Bát thức quy củ tụng* và [Duy thức tam thập tụng](/blog/duy-thuc-tam-thap-tung-1-tung-1-2-thuc-bien/) thường là bộ sách nhập môn của Duy thức học.
+Luận do Bồ-tát Thế Thân (Thiên Thân, Vasubandhu) soạn, [Ngài Huyền Trang](/tra-cuu/huyen-trang/) dịch, số T1614 trong Đại Chánh tạng. Nhan đề đầy đủ trong CBETA ghi đây là phần *lược lục danh số* (chép lược tên và số) từ Bản sự phần của *Du-già sư địa luận*. Ở Việt Nam, luận này cùng *Bát thức quy củ tụng* và [Duy thức tam thập tụng](/blog/duy-thuc-tam-thap-tung-1-tung-1-2-thuc-bien/) thường là bộ sách nhập môn của Duy thức học.
 
 Bản Việt trích là của **Nguyên Thuận** (đăng trên rongmotamhon.net). Chữ Hán theo CBETA; phiên âm Hán-Việt do trang biên soạn. Bài chỉ trích các đoạn chính; danh sách đầy đủ 51 tâm sở và 24 pháp bất tương ưng xem ở nguồn.
 
@@ -120,6 +120,6 @@ Kết thúc rất gọn: sau trăm pháp, luận chỉ nói vô ngã có hai, **
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T31, no. 1614, 大乘百法明門論, Thế Thân tạo, Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1614_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1614_001</a> (CBETA, CC BY-NC-SA).
+- **Hán văn:** CBETA, T31, no. 1614, 大乘百法明門論, Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1614_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1614_001</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** Nguyên Thuận dịch, *Luận Đại Thừa Trăm Pháp Minh Môn* - <a href="https://rongmotamhon.net/xem-kinh_luan-dai-thua-tram-phap-minh-mon_ggtdqttl_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>.
 - **Đối chiếu:** MN 9 Sammādiṭṭhi, MN 43 Mahāvedalla, MN 22 Alagaddūpama.

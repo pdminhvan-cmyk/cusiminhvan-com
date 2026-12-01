@@ -19,11 +19,11 @@ draft: false
 
 Chính lời từ chối đó lại trở thành công cụ cho Đề-bà-đạt-đa. Ông rêu rao rằng mình mới là người đề cao giới hạnh nghiêm khắc, còn Đức Phật thì "dễ dãi" — và bằng lối nói ấy, ông tìm cách gây chia rẽ ngay trong Giáo đoàn. Khi Đức Phật gạn hỏi thẳng: *"Có đúng ông đang cố tình gây chia rẽ Tăng đoàn không?"*, ông đáp gọn: *"Đúng!"* Phật răn rằng chia rẽ Tăng đoàn là một tội ác ghê gớm, nhưng ông không để tâm.
 
-Rời chỗ Phật, Đề-bà-đạt-đa gặp Tôn giả A-nan đang khất thực trong thành Vương Xá, buông một lời dứt khoát: *"Kể từ hôm nay, này sư huynh A-nan, tôi sẽ làm lễ phát lồ (bố-tát) và hành Tăng sự riêng biệt, không cần Tăng đoàn, không cần Thế Tôn."* A-nan trở về, lặng lẽ thuật lại với Đức Phật rằng hôm nay Đề-bà-đạt-đa sẽ tách Tăng chúng ra làm hai.
+Rời chỗ Phật, Đề-bà-đạt-đa gặp Tôn giả A-nan đang khất thực trong thành Vương Xá, buông một lời dứt khoát: *"Kể từ hôm nay, này sư huynh A-nan, tôi sẽ làm lễ phát lồ (bố-tát) và hành Tăng sự riêng biệt, không cần Tăng đoàn, không cần Thế Tôn."* Tôn giả A-nan trở về, lặng lẽ thuật lại với Đức Phật rằng hôm nay Đề-bà-đạt-đa sẽ tách Tăng chúng ra làm hai.
 
 Đức Phật nghe xong không ra lệnh trừng phạt. Ngài biết rõ nghiệp phá hòa hợp Tăng là một trong những nghiệp nặng nhất, quả báo khôn lường — và người gánh lấy trước hết chính là kẻ gây ra nó. Ngài chỉ thong thả nhận xét: phá đạo, gây rối, làm điều tổn mình hại người — những việc như thế người ta làm quá dễ; còn giữ cho Tăng hòa hợp, làm điều thật sự lợi lạc, mới là việc khó. Rồi Ngài nói bài kệ.
 
-Đến ngày phát lồ, Đề-bà-đạt-đa mới công khai đưa ra **năm điểm** để lấy phiếu, rồi dẫn **năm trăm** tỳ-kheo trẻ mới xuất gia về núi Gayāsīsa lập một chúng riêng. Nhưng Đức Phật liền phái hai vị đại đệ tử là Xá-lợi-phất và Mục-kiền-liên đến đó thuyết pháp, và đưa trọn năm trăm vị lầm lạc kia trở về với Tăng đoàn — một việc "khó làm" được làm trọn, đối lại với việc "dễ làm" mà Đề-bà-đạt-đa đã chọn.
+Đến ngày phát lồ, Đề-bà-đạt-đa mới công khai đưa ra **năm điểm** để lấy phiếu, rồi dẫn **năm trăm** tỳ-kheo trẻ mới xuất gia về núi Gayāsīsa lập một chúng riêng. Nhưng Đức Phật liền phái hai vị đại đệ tử là Tôn giả Xá-lợi-phất và Tôn giả Mục-kiền-liên đến đó thuyết pháp, và đưa trọn năm trăm vị lầm lạc kia trở về với Tăng đoàn — một việc "khó làm" được làm trọn, đối lại với việc "dễ làm" mà Đề-bà-đạt-đa đã chọn.
 
 *(Tích truyện tóm lược theo Chú giải Pháp Cú — Dhammapada-aṭṭhakathā, chuyện "Saṅghabhedaparisakkana / Mưu toan phá hòa hợp Tăng"; không trích nguyên văn.)*
 

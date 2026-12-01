@@ -23,7 +23,7 @@ Ngài hỏi: có vị nào còn nhớ một ân nghĩa nào của người Bà-l
 
 Vào Tăng, Rādha ngồi ở chỗ vòng ngoài, thọ lãnh cơm cháo nhiều ngày đến phát chán. Trưởng lão [Xá-lợi-phất](/tra-cuu/sariputta/) bèn dắt ông đi du phương, một thầy một trò, vừa đi vừa kèm dạy từng chút: điều này nên làm, điều kia nên tránh. Điều đáng quý ở Rādha là sự dễ dạy — mỗi lần được chỉ ra lỗi, dù lỗi nhỏ nhặt, ông không hề tỏ vẻ phật ý, mà cung kính làm đúng theo lời. Chỉ mấy ngày sau, ông chứng [A-la-hán](/tra-cuu/a-la-han/).
 
-Khi hai thầy trò về lại tinh xá, Đức Phật hỏi Trưởng lão rằng người học trò mới có dễ dạy không. Trưởng lão đáp: ông ấy rất mềm mỏng, bất cứ lỗi gì được chỉ ra, ông đều không chống trái. Giữa chúng tỳ-kheo bàn tán về lòng biết ơn của Xá-lợi-phất và đức khiêm hạ của Rādha, Đức Phật dạy: bất cứ tỳ-kheo nào cũng nên noi gương dễ dạy của Rādha; khi được bậc trí chỉ rõ lỗi mình thì đừng nóng giận, mà hãy xem người khiển trách mình như người chỉ cho mình chỗ chôn giấu của cải. Rồi Ngài nói lên bài kệ.
+Khi hai thầy trò về lại tinh xá, Đức Phật hỏi Trưởng lão rằng người học trò mới có dễ dạy không. Trưởng lão đáp: ông ấy rất mềm mỏng, bất cứ lỗi gì được chỉ ra, ông đều không chống trái. Giữa chúng tỳ-kheo bàn tán về lòng biết ơn của Tôn giả Xá-lợi-phất và đức khiêm hạ của Rādha, Đức Phật dạy: bất cứ tỳ-kheo nào cũng nên noi gương dễ dạy của Rādha; khi được bậc trí chỉ rõ lỗi mình thì đừng nóng giận, mà hãy xem người khiển trách mình như người chỉ cho mình chỗ chôn giấu của cải. Rồi Ngài nói lên bài kệ.
 
 *(Tích truyện tóm lược theo Chú giải Pháp Cú — Dhammapada-aṭṭhakathā, chuyện "Đại đức Rādha"; không trích nguyên văn.)*
 

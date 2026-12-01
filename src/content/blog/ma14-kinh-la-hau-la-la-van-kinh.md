@@ -8,7 +8,7 @@ tags: ["trung a-hàm", "ma14", "la-hầu-la", "rāhula", "nói dối", "vọng n
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma14-hero-v1.webp"
 heroAlt: "Tôn giả La-hầu-la quỳ rót nước cho Đức Phật rửa chân bên suối nước nóng trong rừng Ôn tuyền — Kinh La-hầu-la, Trung A-hàm 14"
-source: "SuttaCentral — MA 14 羅云經 (Taishō T26, tr. 436a–437b) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 14 羅云經 (Taishō T26, tr. 436a–437b) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -33,7 +33,7 @@ Trong bản Hán, tên Tôn giả là **La-vân** (<span class="han">羅云</spa
 <p class="viet">Một thời Đức Phật trú tại thành Vương xá, trong rừng Trúc Lâm, vườn Ca-lan-đa.</p>
 <p class="viet">Bấy giờ Tôn giả La-hầu-la cũng ở tại thành Vương Xá, trong rừng Ôn tuyền.</p>
 <p class="viet">Đức Thế Tôn sau khi đêm đã qua, vào buổi sáng sớm, khoác y, cầm bát, đi vào thành Vương xá để khất thực. Khất thực xong, Ngài đi đến rừng Ôn tuyền, trú xứ của Tôn giả La-hầu-la. Tôn giả La-hầu-la từ đàng xa thấy Đức Thế Tôn đến, lập tức đến rước, cầm y bát của Phật, trải tọa cụ và múc nước rửa chân. Đức Phật rửa chân xong, ngồi trên chỗ ngồi của La-hầu-la.</p>
-<span class="kinh-cite">MA 14 - T26 0436a13–a19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 14 - T26 0436a13–a19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma14-on-tuyen-v1.webp" alt="Minh hoạ: buổi sáng trong rừng Ôn tuyền bên hồ suối nước nóng bốc hơi, Tôn giả La-hầu-la quỳ rót nước cho Đức Phật rửa chân, bát và y đặt gọn bên cạnh" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -59,7 +59,7 @@ Khuôn này được trích nguyên văn một lần dưới đây (lấy hình 
 <p class="viet">“Bạch Thế Tôn, con có thấy”.</p>
 <p class="viet">Phật bảo:</p>
 <p class="viet">“Ta nói đạo của người kia cũng ít như vậy, nghĩa là đã biết rồi còn nói dối mà không xấu hổ, không ăn năn, không tàm, không quý. Này La-hầu-la, người kia cũng không có điều ác nào là không làm. Do đó, này La-hầu-la, hãy nên học như thế này: Không được đùa giỡn và nói dối”.</p>
-<span class="kinh-cite">MA 14 - T26 0436a19–a24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 14 - T26 0436a19–a24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Bốn hình ảnh chậu nước
@@ -85,7 +85,7 @@ Thế Tôn đổ bỏ hết chút nước còn lại (<span class="han">盡瀉�
 <p class="viet">“Con có thấy, bạch Thế Tôn”.</p>
 <p class="viet">Phật bảo rằng:</p>
 <p class="viet">“Này La-hầu-la, Ta nói rằng đạo của người kia cũng mất hết như vậy. Nghĩa là đã biết rồi còn nói dối, mà không xấu hổ, không ăn năn, không tàm, không quý. Này La-hầu-la, người ấy cũng không có việc ác nào mà không làm. Do đấy, này La-hầu-la nên học như thế này: Không được đùa giỡn và nói dối”.</p>
-<span class="kinh-cite">MA 14 - T26 0436a24–0436b01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 14 - T26 0436a24–0436b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Úp chậu trống xuống đất → đạo bị úp
@@ -101,7 +101,7 @@ Thế Tôn đổ bỏ hết chút nước còn lại (<span class="han">盡瀉�
 <p class="viet">“Con có thấy, bạch Thế Tôn”.</p>
 <p class="viet">Phật bảo rằng:</p>
 <p class="viet">“Này La-hầu-la, Ta nói rằng đạo của người kia cũng bị lật úp như vậy, nghĩa là đã biết rồi còn nói dối mà không biết xấu hổ, không ăn năn, không tàm, không quý. Này La-hầu-la, người ấy cũng không có việc ác nào mà không làm. Do đó, này La-hầu-la nên học như thế này, không được đùa giỡn và nói dối”.</p>
-<span class="kinh-cite">MA 14 - T26 0436b01–b06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 14 - T26 0436b01–b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 4. Lật chậu úp ngửa lên → đạo bị lật ngửa
@@ -117,7 +117,7 @@ Thế Tôn cầm chiếc chậu đang úp, lật cho ngửa lên (<span class="h
 <p class="viet">“Con có thấy, bạch Thế Tôn!”</p>
 <p class="viet">Đức Phật bảo La-hầu-la rằng:</p>
 <p class="viet">“Ta nói rằng đạo của người kia bị lật ngửa, cũng lại như vậy. Nghĩa là đã biết rồi còn nói dối mà vẫn không xấu hổ, không ăn năn, không tàm, không quý. Này La-hầu-la, người ấy cũng không có việc ác nào mà không làm. Do đó này La-hầu-la, nên học như thế này: Không được đùa giỡn và nói dối.</p>
-<span class="kinh-cite">MA 14 - T26 0436b06–b12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 14 - T26 0436b06–b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp bốn hình ảnh
@@ -137,7 +137,7 @@ Tiếp theo là một ảnh dụ dài, chia hai cảnh. Thớt voi lớn của v
 <p class="han">「羅云！猶如王有大象入陣鬪時，用前脚、後脚、尾、髂、脊、脇、項、額、耳、牙，一切皆用，唯護於鼻，象師見已，便作是念：『此王大象猶故惜命。所以者何？此王大象入陣鬪時，用前脚、後脚、尾、髂、脊、脇、項、額、耳、牙，一切皆用，唯護於鼻。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “La-vân! Do như vương hữu đại tượng nhập trận đấu thời, dụng tiền cước, hậu cước, vĩ, khách, tích, hiếp, hạng, ngạch, nhĩ, nha, nhất thiết giai dụng, duy hộ ư tỵ, tượng sư kiến dĩ, tiện tác thị niệm: ‘Thử vương đại tượng do cố tích mạng. Sở dĩ giả hà? Thử vương đại tượng nhập trận đấu thời, dụng tiền cước, hậu cước, vĩ, khách, tích, hiếp, hạng, ngạch, nhĩ, nha, nhất thiết giai dụng, duy hộ ư tỵ.’</p>
 <p class="viet">(i.5) “Này La-hầu-la, cũng như vua có thớt voi lớn, khi xông vào trận chiến đấu, nó dùng chân trước, chân sau, đuôi, bộ chân, xương sống, hông, đầu, trán, tai, ngà, tất cả đều dùng, chỉ giữ gìn chiếc vòi. Tượng sư thấy vậy, bèn suy nghĩ như thế này: ‘Thớt voi lớn này của vua vẫn còn tiếc mạng sống. Vì sao thế? Vì thớt voi lớn của vua này khi xông vào trận giặc chiến đấu, nó dùng cả chân trước, chân sau, đuôi, bộ xương, xương sống, hông, đầu, trán, tai, ngà, tất cả đều dùng, chỉ gìn giữ chiếc vòi’.</p>
-<span class="kinh-cite">MA 14 - T26 0436b12–b17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 14 - T26 0436b12–b17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
 </div></div>
 
 Cảnh thứ hai: khi con voi dùng **cả mười bộ phận và cái vòi** (<span class="han">鼻，一切盡用</span> <span class="hanviet-inline">(tỵ, nhất thiết tận dụng)</span>), tượng sư nghĩ: con voi **không còn tiếc mạng sống** nữa (<span class="han">不復惜命</span> <span class="hanviet-inline">(bất phục tích mạng)</span>). Thế Tôn nói con voi ấy khi vào trận "không có điều ác nào không làm"; và cũng vậy, người biết mà nói dối, không xấu hổ, không ăn năn, không tàm, không quý — "Ta nói người kia cũng không có điều ác nào không làm". Lời răn "không được đùa giỡn và nói dối" được nhắc lại lần thứ năm.
@@ -146,7 +146,7 @@ Cảnh thứ hai: khi con voi dùng **cả mười bộ phận và cái vòi** (
 <p class="han">羅云！若王大象入陣鬪時，用前脚、後脚、尾、髂、脊、脇、項、額、耳、牙、鼻，一切盡用，象師見已，便作是念：『此王大象不復惜命。所以者何？此王大象入陣鬪時，用前脚、後脚、尾、髂、脊、脇、項、額、耳、牙、鼻，一切盡用。』羅云！若王大象入陣鬪時，用前脚、後脚、尾、髂、脊、脇、項、額、耳、牙、鼻，一切盡用，羅云！我說此王大象入陣鬪時，無惡不作。如是，羅云！謂知已妄言，不羞不悔，無慚無愧，羅云！我說彼亦無惡不作。是故，羅云！當作是學，不得戲笑妄言。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> La-vân! Nhược vương đại tượng nhập trận đấu thời, dụng tiền cước, hậu cước, vĩ, khách, tích, hiếp, hạng, ngạch, nhĩ, nha, tỵ, nhất thiết tận dụng, tượng sư kiến dĩ, tiện tác thị niệm: ‘Thử vương đại tượng bất phục tích mạng. Sở dĩ giả hà? Thử vương đại tượng nhập trận đấu thời, dụng tiền cước, hậu cước, vĩ, khách, tích, hiếp, hạng, ngạch, nhĩ, nha, tỵ, nhất thiết tận dụng.’ La-vân! Nhược vương đại tượng nhập trận đấu thời, dụng tiền cước, hậu cước, vĩ, khách, tích, hiếp, hạng, ngạch, nhĩ, nha, tỵ, nhất thiết tận dụng, La-vân! Ngã thuyết thử vương đại tượng nhập trận đấu thời, vô ác bất tác. Như thị, La-vân! Vị tri dĩ vọng ngôn, bất tu bất hối, vô tàm vô quý, La-vân! Ngã thuyết bỉ diệc vô ác bất tác. Thị cố, La-vân! Đương tác thị học, bất đắc hí tiếu vọng ngôn.”</p>
 <p class="viet">Này La-hầu-la, nếu thớt voi lớn của vua khi xông vào trận giặc chiến đấu mà dùng cả chân trước, chân sau, đuôi, bộ xương, xương sống, hông, đầu, trán, tai, vòi; thảy đều dùng tất cả. Tượng sự thấy vậy rồi liền suy nghĩ như thế này: ‘Thớt voi lớn của vua này không còn tiếc mạng sống nữa. Vì sao thế? Thớt voi lớn của vua này khi xông vào trận giặc chiến đấu, nó dùng cả chân trước, chân sau, đuôi, bộ xương, hông, đầu, ngà, vòi; tất cả đều đem dùng’. Này La-hầu-la, nếu thớt voi lớn khi xông vào trận giặc chiến đấu mà dùng cả chân trước, chân sau, đuôi, bộ xương, xương sống, hông, đầu, ngà, vòi; tất cả đều đem dùng; này La-hầu-la, Ta nói thớt voi lớn của vua khi xông vào trận giặc, chiến đấu, không có việc dữ nào mà không làm, không ăn năn, không tàm, không quý. Này La-hầu-la, Ta nói rằng: Người kia cũng không có việc ác nào mà không làm. Do đó, này La-hầu-la, nên học như thế này: Không được đùa giỡn và nói dối”.</p>
-<span class="kinh-cite">MA 14 - T26 0436b17–b27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 14 - T26 0436b17–b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
 </div></div>
 
 Lưu ý bản dịch: bản Việt kê các bộ phận hơi khác chữ Hán — lần đầu ghi "bộ chân" ở chỗ Hán là <span class="han">髂</span> <span class="hanviet-inline">(khách)</span> (xương hông), những lần sau ghi "bộ xương"; "hông" ứng với <span class="han">脇</span> <span class="hanviet-inline">(hiếp)</span> (sườn) và "đầu" ứng với <span class="han">項</span> <span class="hanviet-inline">(hạng)</span> (cổ). Ở ba lần kê lúc voi dùng cả vòi, bản Việt còn **sót** lần lượt "ngà"; "xương sống, trán, tai"; và "trán, tai" — trong khi bản Hán lần nào cũng kê đủ mười bộ phận rồi thêm cái vòi. Ở câu kết, bản Việt ghi "Ta nói thớt voi lớn của vua … không có việc dữ nào mà không làm, không ăn năn, không tàm, không quý" — tức gắn "không ăn năn, không tàm, không quý" cho con voi, và bỏ mất câu nối <span class="han">如是，羅云！謂知已妄言，不羞不悔，無慚無愧</span> <span class="hanviet-inline">(như thị, La-vân! Vị tri dĩ vọng ngôn, bất tu bất hối, vô tàm vô quý)</span> ("cũng vậy, người đã biết mà nói dối, không xấu hổ, không ăn năn, không tàm, không quý") — bản Việt chỉ còn câu "Người kia cũng không có việc ác nào mà không làm" mà không nói rõ "người kia" là ai; Hán là <span class="han">我說此王大象入陣鬪時，無惡不作。如是，羅云！謂知已妄言，不羞不悔，無慚無愧，羅云！我說彼亦無惡不作</span> <span class="hanviet-inline">(ngã thuyết thử vương đại tượng nhập trận đấu thời, vô ác bất tác. Như thị, La-vân! Vị tri dĩ vọng ngôn, bất tu bất hối, vô tàm vô quý, La-vân! Ngã thuyết bỉ diệc vô ác bất tác)</span> — "Ta nói thớt voi lớn của vua khi vào trận không ác nào không làm. Cũng vậy, La-vân, người biết mà nói dối, không xấu hổ, không ăn năn, không tàm, không quý — Ta nói người kia cũng không ác nào không làm".
@@ -166,7 +166,7 @@ Lưu ý bản dịch: bản Việt kê các bộ phận hơi khác chữ Hán �
 <p class="han">於是，世尊即說頌曰：「人犯一法，謂妄言是，不畏後世，無惡不作。寧噉鐵丸，其熱如火，不以犯戒，受世信施。若畏於苦，不愛念者，於隱顯處，莫作惡業。若不善業，已作今作，終不得脫，亦無避處。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Thế Tôn tức thuyết tụng viết: “Nhân phạm nhất pháp, vị vọng ngôn thị, bất úy hậu thế, vô ác bất tác. Ninh đạm thiết hoàn, kỳ nhiệt như hỏa, bất dĩ phạm giới, thọ thế tín thí. Nhược úy ư khổ, bất ái niệm giả, ư ổn hiển xứ, mạc tác ác nghiệp. Nhược bất thiện nghiệp, dĩ tác kim tác, chung bất đắc thoát, diệc vô tị xứ.”</p>
 <p class="viet">Rồi thì Đức Thế Tôn nói bài tụng rằng:<br>Kẻ nào phạm một pháp,<br>Pháp đó là nói dối:<br>Nó không sợ đời sau;<br>Không chừa sự dữ nào.<br>Thà nuốt viên sắt cháy,<br>Nó nóng như lửa đỏ;<br>Chứ không nên phạm giới<br>Mà nhận đời cúng thí.<br>Nếu biết sợ khổ sở,<br>Không thích nghĩ tưởng đến;<br>Chỗ sáng, hay kín đáo<br>Chớ tạo tác nghiệp ác.<br>Nếu tạo nghiệp bất thiện,<br>Đã làm, nay đang làm,<br>Trọn không giải thoát được<br>Cũng không có chỗ tránh.</p>
-<span class="kinh-cite">MA 14 - T26 0436b27–0436c06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 14 - T26 0436b27–0436c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
 </div></div>
 
 Ở khổ 3, câu Hán <span class="han">若畏於苦，不愛念者</span> <span class="hanviet-inline">(nhược úy ư khổ, bất ái niệm giả)</span> có thể hiểu là "nếu sợ khổ, không ưa thích (khổ)"; bản Việt "Nếu biết sợ khổ sở, / Không thích nghĩ tưởng đến" bám sát chữ <span class="han">愛念</span> <span class="hanviet-inline">(ái niệm)</span> ("ưa thích, thương nhớ"). Theo Anālayo (vol. 1, tr. 344–345, thứ cấp), hai khổ đầu cũng có trong bản Luật Căn bản Thuyết nhất thiết hữu bộ và có câu tương ứng trong Pháp Cú Pāḷi (Dhp 176, Dhp 308); hai khổ sau (sợ khổ thì chớ làm ác; nghiệp ác không chỗ tránh) không có trong bản Luật, nhưng có câu tương ứng trong Xuất Diệu Kinh (T212) và *Udānavarga* — **chưa đối chiếu** các bản ấy.
@@ -181,7 +181,7 @@ Nói kệ xong, Thế Tôn hỏi La-hầu-la: người ta dùng **gương** (<sp
 <p class="viet">(ii) Đức Phật nói bài tụng rồi, lại hỏi rằng:<br>“Này La-hầu-la, ngươi nghĩ thế nào, người ta dùng gương để làm gì?”</p>
 <p class="viet">La-hầu-la trả lời rằng:</p>
 <p class="viet">“Bạch Thế Tôn, để nhìn xem khuôn mặt sạch hay không sạch”.</p>
-<span class="kinh-cite">MA 14 - T26 0436c07–c09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 14 - T26 0436c07–c09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Khuôn chung của các lần quán sát nghiệp
@@ -200,7 +200,7 @@ Khung được trích một lần dưới đây, lấy đoạn đầu (thân ngh
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Như thị. La-vân! Nhược nhữ tương tác thân nghiệp, tức quán bỉ thân nghiệp: ‘Ngã tương tác thân nghiệp, bỉ thân nghiệp vi tịnh, vi bất tịnh, vi tự vi, vị tha?’ La-vân! Nhược quán thời tắc tri, ngã tương tác thân nghiệp, bỉ thân nghiệp tịnh, hoặc tự vi, hoặc vị tha, bất thiện dữ khổ quả thọ ư khổ báo. La-vân! Nhữ đương xả bỉ tương tác thân nghiệp. La-vân! Nhược quán thời tắc tri, ngã tương tác thân nghiệp, bỉ thân nghiệp bất tịnh, hoặc tự vi, hoặc vị tha, thiện dữ lạc quả thọ ư lạc báo. La-vân! Nhữ đương thọ bỉ tương tác thân nghiệp.</p>
 <p class="viet">(ii.1.a) “Cũng vậy, này La-hầu-la, nếu ngươi sắp hành động với thân nghiệp thì hãy quán sát thân nghiệp ấy rằng: ‘Ta sắp làm với thân nghiệp; thân nghiệp ấy hại hay không hại cho mình hay cho người?’ Này La-hầu-la, nếu khi quán sát như vậy, mà biết rằng: ‘Ta sắp làm với thân nghiệp, nghiệp ấy hại cho mình, hoặc hại cho người; đó là thân nghiệp bất thiện, nó sẽ đưa đến khổ quả và phải thọ lấy khổ báo’. Này La-hầu-la, ngươi nên bỏ thân nghiệp bất thiện sắp được làm ấy đi.</p>
 <p class="viet">(ii.1.b) “Này La-hầu-la, nếu khi quán sát như vậy mà biết rằng: ‘Ta sắp làm với thân nghiệp; thân nghiệp ấy không hại mình hay hại người; đó là thân nghiệp thiện, nó sẽ đưa đến lạc quả và sẽ thọ lấy lạc báo’. Này La-hầu-la, ngươi hãy thực hiện thân nghiệp sẽ làm ấy.</p>
-<span class="kinh-cite">MA 14 - T26 0436c09–c16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 14 - T26 0436c09–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
 </div></div>
 
 **Lưu ý quan trọng về bản Hán và bản Việt.** Chữ Hán ở bước 2 là "tịnh hay bất tịnh, vì mình hay vì người" (<span class="han">為淨、為不淨，為自為、為他</span> <span class="hanviet-inline">(vi tịnh, vi bất tịnh, vi tự vi, vị tha)</span>); và ở các bước 3–4, bản Hán gọi nghiệp **phải bỏ** là <span class="han">淨</span> ("tịnh") mà bất thiện, nghiệp **nên làm** là <span class="han">不淨</span> ("bất tịnh") mà thiện — nghe ngược hẳn. HT. Tuệ Sỹ chú: bản Hán ở đây "không rõ ràng", câu <span class="han">彼身業不淨</span> <span class="hanviet-inline">(bỉ thân nghiệp bất tịnh)</span> "rõ ràng có sự nhầm lẫn", và Ngài **dựa theo nội dung Pāli mà phỏng dịch** thành "hại / không hại cho mình hay cho người" (*attabyābādha… parabyābādha…*) (Tuệ Sỹ dịch, chú, *Kinh Trung A-hàm*, tập I, tr. 92, chú thích 5 và 6). Vì vậy câu "hại hay không hại" trong khối trích là **bản phỏng dịch theo Pāli**, không phải nghĩa đen chữ Hán. Anālayo (vol. 1, tr. 345–346, thứ cấp) cũng cho rằng chỗ này "với xác suất cao" là lỗi trong quá trình truyền bản hay dịch, vì bản Luật Căn bản Thuyết nhất thiết hữu bộ và các trích dẫn khác đều chỉ nói nghiệp "có hại, bất thiện" phải tránh. Bài này đọc theo tiêu chí "có hại / không hại" như bản Việt.
@@ -222,7 +222,7 @@ Trước khi làm một việc bằng thân, quán sát như khung ở trên. B�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “La-vân! Nhược nhữ hiện tác thân nghiệp, tức quán thử thân nghiệp: ‘Nhược ngã hiện tác thân nghiệp, thử thân nghiệp vi tịnh, vi bất tịnh, vi tự vi, vị tha?’ La-vân! Nhược quán thời tắc tri, ngã hiện tác thân nghiệp, thử thân nghiệp tịnh, hoặc tự vi, hoặc vị tha, bất thiện dữ khổ quả thọ ư khổ báo. La-vân! Nhữ đương xả thử hiện tác thân nghiệp. La-vân! Nhược quán thời tắc tri, ngã hiện tác thân nghiệp, thử thân nghiệp bất tịnh, hoặc tự vi, hoặc vị tha, thiện dữ lạc quả thọ ư lạc báo. La-vân! Nhữ đương thọ thử hiện tác thân nghiệp.</p>
 <p class="viet">(ii.2.a) “Này La-hầu-la, ngươi hiện tại đang hành động với thân nghiệp, hãy quán sát thân nghiệp ấy rằng: ‘Ta đang làm thân nghiệp; thân nghiệp ấy hại hay không hại cho mình hay cho người?’ Này La-hầu-la, khi quán sát như vậy mà biết rằng: ‘Ta đang làm thân nghiệp; thân nghiệp này hại mình hay hại người; đó là thân nghiệp bất thiện sẽ đưa đến khổ quả và thọ lấy khổ báo’. Này La-hầu-la, ngươi nên bỏ thân nghiệp đang làm ấy đi.</p>
 <p class="viet">(ii.2.b) “Này La-hầu-la, nếu khi quán sát như vậy, mà biết rằng: ‘Ta đang làm thân nghiệp; thân nghiệp ấy không hại mình hay hại người; đó là nghiệp ấy thiện, sẽ đưa đến lạc quả và thọ lấy lạc báo’. Này La-hầu-la, ngươi hãy nên thực hiện thân nghiệp đang làm ấy.</p>
-<span class="kinh-cite">MA 14 - T26 0436c16–c23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 14 - T26 0436c16–c23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Thân nghiệp đã làm: bất thiện thì phát lộ, sám hối; thiện thì ngày đêm hoan hỷ
@@ -234,7 +234,7 @@ Trước khi làm một việc bằng thân, quán sát như khung ở trên. B�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “La-vân! Nhược nhữ dĩ tác thân nghiệp, tức quán bỉ thân nghiệp: ‘Nhược ngã dĩ tác thân nghiệp, bỉ thân nghiệp dĩ quá khứ, diệt tận, biến dịch, vi tịnh, vi bất tịnh, vi tự, hoặc vị tha?’ La-vân! Nhược quán thời tắc tri, ngã dĩ tác thân nghiệp, bỉ thân nghiệp dĩ quá khứ, diệt tận, biến dịch, bỉ thân nghiệp tịnh, hoặc tự vi, hoặc vị tha, bất thiện dữ khổ quả thọ ư khổ báo. La-vân! Nhữ đương nghệ thiện tri thức, phạm hạnh nhân sở, bỉ dĩ tác thân nghiệp, chí tâm phát lộ, ưng hối quá thuyết, thận mạc phú tạng, cánh thiện trì hộ. La-vân! Nhược quán thời tắc tri, ngã dĩ tác thân nghiệp, bỉ thân nghiệp dĩ quá khứ diệt tận biến dịch, bỉ thân nghiệp bất tịnh, hoặc tự vi, hoặc vị tha, thiện dữ lạc quả thọ ư lạc báo. La-vân! Nhữ đương trú dạ hoan hỷ, trụ chính niệm chính trí,</p>
 <p class="viet">(ii.3.a) “Này La-hầu-la, nếu ngươi đã hành động với thân nghiệp, hãy quán sát thân nghiệp ấy rằng: ‘Ta đã làm thân nghiệp; thân nghiệp ấy đã quá khứ, đã diệt tận, đã biến dịch. Nó là hại hay không hại cho mình hay cho người người?’ Này La-hầu-la, nếu khi quán sát như vậy mà biết rằng: ‘Ta đã làm thân nghiệp; thân nghiệp ấy đã quá khứ, diệt tận, biến dịch, thân nghiệp ấy hại cho mình hay cho người khác; đó là nghiệp ấy là bất thiện, sẽ đưa đến khổ quả và phải thọ lấy khổ báo’. Này La-hầu-la, ngươi hãy đến nơi đồng phạm hạnh là thiện tri thức, chí tâm phát lộ thân nghiệp đã tạo ra, xin ăn năn lỗi lầm, cẩn thận không giấu giếm, rồi phải khéo léo giữ gìn.</p>
 <p class="viet">(ii.3.b) “Này La-hầu-la, nếu khi quán sát như vậy, mà rằng: ‘Ta đã làm thân nghiệp. Thân nghiệp ấy đã quá khứ, diệt tận, biến dịch; thân nghiệp ấy không hại mình hay người; nghiệp ấy thiện, sẽ đưa đến lạc quả và thọ lấy lạc báo’. Này La-hầu-la, ngươi nên ngày đêm vui mừng, an trụ chánh niệm, chánh trí.</p>
-<span class="kinh-cite">MA 14 - T26 0436c23–0437a05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 14 - T26 0436c23–0437a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 4. Khẩu nghiệp: "cũng lại như vậy"
@@ -245,7 +245,7 @@ Bản Hán không nói lại khẩu nghiệp, chỉ một câu đặt ngay sau t
 <p class="han">口業亦復如是。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Khẩu nghiệp diệc phục như thị.</p>
 <p class="viet">“Với khẩu nghiệp cũng lại như vậy.</p>
-<span class="kinh-cite">MA 14 - T26 0437a05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 14 - T26 0437a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 5. Ý nghiệp quá khứ: bất thiện thì bỏ, thiện thì nhận lấy
@@ -257,7 +257,7 @@ Từ đây kinh đổi cách chia thời: không còn "sắp làm – đang làm
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “La-vân! Nhân quá khứ hành cố, dĩ sinh ý nghiệp, tức quán bỉ ý nghiệp: ‘Nhược nhân quá khứ hành cố, dĩ sinh ý nghiệp, bỉ ý nghiệp vi tịnh, vi bất tịnh, vi tự vi, vị tha?’ La-vân! Nhược quán thời tắc tri, nhân quá khứ hành cố, dĩ sinh ý nghiệp, bỉ ý nghiệp dĩ quá khứ, diệt tận, biến dịch, bỉ ý nghiệp tịnh, hoặc tự vi, hoặc vị tha, bất thiện dữ khổ quả thọ ư khổ báo. La-vân! Nhữ đương xả bỉ quá khứ ý nghiệp, La-vân! Nhược quán thời tắc tri, nhân quá khứ hành cố, dĩ sinh ý nghiệp dĩ quá khứ, diệt tận, biến dịch, bỉ ý nghiệp bất tịnh, hoặc tự vi, hoặc vị tha, thiện dữ lạc quả thọ ư lạc báo. La-vân! Nhữ đương thọ bỉ quá khứ ý nghiệp.</p>
 <p class="viet">(ii.4.a) “Này La-hầu-la, nếu nhân việc làm trong quá khứ nên đã sanh ý nghiệp, hãy quán sát ý nghiệp ấy rằng: ‘Nếu nhân việc làm trong quá khứ đã sanh ý nghiệp; ý nghiệp ấy hại hay không hại cho mình hay cho người?’ Này La-hầu-la, nếu khi quán như vậy, mà biết nhân việc làm trong quá khứ mà sanh ra ý nghiệp; ý nghiệp đã quá khứ, diệt tận, biến dịch; ý nghiệp ấy hại mình hay người; nghiệp ấy là bất thiện sẽ đưa đến khổ quả và phải thọ lấy khổ báo. Này La-hầu-la, ngươi nên bỏ ý nghiệp trong quá khứ ấy đi.</p>
 <p class="viet">“Này La-hầu-la, nếu khi quán như vậy, thấy rằng nhân việc làm trong quá khứ mà đã sanh ra ý nghiệp; ý nghiệp ấy đã quá khứ, diệt tận, biến dịch; ý nghiệp ấy không hại mình hay người; nghiệp ấy là thiện sẽ đưa đến lạc quả và thọ lấy lạc báo. Này La-hầu-la, ngươi đến thọ nhận ý nghiệp quá khứ ấy.</p>
-<span class="kinh-cite">MA 14 - T26 0437a05–a14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 14 - T26 0437a05–a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 6. Ý nghiệp vị lai: bất thiện thì xả bỏ, thiện thì nhận lãnh
@@ -269,7 +269,7 @@ Từ đây kinh đổi cách chia thời: không còn "sắp làm – đang làm
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “La-vân! Nhân vị lai hành cố, đương sinh ý nghiệp, tức quán bỉ ý nghiệp: ‘Nhược nhân vị lai hành cố, đương sinh ý nghiệp, bỉ ý nghiệp vi tịnh, vi bất tịnh, vi tự vi, vị tha?’ La-vân! Nhược quán thời tắc tri, nhân vị lai hành cố, đương sinh ý nghiệp, bỉ ý nghiệp tịnh, hoặc tự vi, hoặc vị tha, bất thiện dữ khổ quả thọ ư khổ báo. La-vân! Nhữ đương xả bỉ vị lai ý nghiệp. La-vân! Nhược quán thời tắc tri, nhân vị lai hành cố, đương sinh ý nghiệp, bỉ ý nghiệp bất tịnh, hoặc tự vi, hoặc vị tha, thiện dữ lạc quả thọ ư lạc báo. La-vân! Nhữ đương thọ bỉ vị lai ý nghiệp.</p>
 <p class="viet">(ii.4.b) “Này La-hầu-la, nhân việc làm trong vị lai nên sẽ sanh khởi ý nghiệp, hãy quán sát ý nghiệp ấy rằng: ‘Nếu nhân việc làm trong vị lai sẽ sanh ý nghiệp; ý nghiệp ấy là hại hay không hại cho mình hay cho người?’ Này La-hầu-la, nếu khi quán như vậy, mà biết rằng ‘Nhân việc làm trong vị lai mà sẽ sinh ý nghiệp; ý nghiệp ấy hại mình hay người; nghiệp ấy là bất thiện sẽ đưa đến khổ quả và phải thọ lấy khổ báo’. Này La-hầu-la, ngươi nên xả bỏ ý nghiệp trong vị lai đó đi.</p>
 <p class="viet">“Này La-hầu-la, nếu khi quán sát như vậy, liền biết rằng: ‘Nhân việc làm trong vị lai mà sanh ý nghiệp; ý nghiệp đó không hại mình hay người; nghiệp ấy là thiện, sẽ đưa đến lạc quả và thọ lấy lạc báo. Này La-hầu-la, ngươi nên nhận lãnh ý nghiệp trong vị lai ấy.</p>
-<span class="kinh-cite">MA 14 - T26 0437a14–a22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 14 - T26 0437a14–a22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 7. Ý nghiệp hiện tại: bất thiện thì xả bỏ, thiện thì nhận lãnh
@@ -281,7 +281,7 @@ Từ đây kinh đổi cách chia thời: không còn "sắp làm – đang làm
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “La-vân! Nhân hiện tại hành cố, hiện sinh ý nghiệp, tức quán thử ý nghiệp: ‘Nhược nhân hiện tại hành cố, hiện sinh ý nghiệp, thử ý nghiệp vi tịnh, vi bất tịnh, vi tự vi, vị tha?’ La-vân! Nhược quán thời tắc tri, nhân hiện tại hành cố, hiện sinh ý nghiệp, thử ý nghiệp tịnh, hoặc tự vi, hoặc vị tha, bất thiện dữ khổ quả thọ ư khổ báo. La-vân! Nhữ đương xả thử hiện tại ý nghiệp. La-vân! Nhược quán thời tắc tri, nhân hiện tại hành cố, hiện sinh ý nghiệp, thử ý nghiệp bất tịnh, hoặc tự vi, hoặc vị tha, thiện dữ lạc quả thọ ư lạc báo. La-vân! Nhữ đương thọ thử hiện tại ý nghiệp.</p>
 <p class="viet">(ii.4.c) “Này La-hầu-la, nhân việc làm trong hiện tại nên đang sanh khởi ý nghiệp, hãy nên quán sát ý nghiệp ấy rằng: ‘Nếu nhân việc đang làm trong hiện tại nên sanh khởi ý nghiệp, ý nghiệp ấy hại hay không hại cho mình hay cho người?’ Này La-hầu-la, nếu khi quán sát như vậy, mà biết rằng: ‘Nhân việc đang làm trong hiện tại nên đang sanh khởi ý nghiệp; ý nghiệp ấy hại hại mình hay người; nghiệp ấy là bất thiện, sẽ đưa đến khổ quả và sẽ thọ lấy khổ báo’. Này La-hầu-la, ngươi nên xả bỏ ý nghiệp trong hiện tại ấy đi.</p>
 <p class="viet">“Này La-hầu-la, nếu khi quán sát như vậy, mà biết rằng: ‘Nhân có việc đang làm trong hiện tại nên đang sanh khởi ý nghiệp; ý nghiệp ấy không hại mình hay người; nghiệp ấy là thiện sẽ đưa đến lạc quả và thọ lấy lạc báo’. Này La-hầu-la, ngươi nên nhận lãnh ý nghiệp hiện tại ấy.</p>
-<span class="kinh-cite">MA 14 - T26 0437a22–0437b02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 14 - T26 0437a22–0437b02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp các lần quán sát
@@ -309,10 +309,10 @@ Thế Tôn đặt lời dạy vào một khung rộng hơn. Những Sa-môn, Bà
 <p class="viet">Này La-hầu-la, nếu trong vị lai sẽ có những vị Sa-môn, Bà-la-môn tạo nghiệp thân, khẩu, ý, sẽ quán rồi lại quán nữa, sẽ thanh tịnh rồi lại thanh tịnh hơn. Tất cả những vị ấy ngay nơi thân nghiệp, khẩu, ý nghiệp của mình, quán rồi lại quán nữa, sẽ thanh tịnh rồi lại thanh tịnh hơn.</p>
 <p class="viet">“Này La-hầu-la, nếu trong hiện tại có những Sa-môn, Bà-la-môn tạo nghiệp thân, khẩu, ý; đang quán rồi lại quán nữa, đang thanh tịnh rồi lại thanh tịnh hơn. Tất cả những vị ấy ngay nơi nghiệp thân, khẩu, ý của mình, đang quán rồi lại quán nữa, đang thanh tịnh rồi lại thanh tịnh hơn.</p>
 <p class="viet">“Này La-hầu-la, ngươi nên học như thế. Chính Ta cũng ngay nơi nghiệp thân, khẩu, ý của Ta, đang quán rồi lại sẽ quán, đang thanh tịnh rồi lại thanh tịnh hơn”.</p>
-<span class="kinh-cite">MA 14 - T26 0437b02–b10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 14 - T26 0437b02–b10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
 </div></div>
 
-Lưu ý bản dịch: bản Việt viết "những vị Sa-môn, Bà-la-môn **tạo** nghiệp thân, khẩu, ý; đã quán sát rồi…" — chữ "tạo" không có trong Hán; Hán chỉ nói các vị ấy, đối với thân, khẩu, ý nghiệp, đã quán rồi lại quán, đã tịnh rồi lại tịnh. Ở vế vị lai, Tuệ Sỹ dẫn câu Pāli tương ứng *evamevaṃ paccavekkhitvā… kāyakammaṃ parisodhesuṃ* — "sau khi quán sát như vậy, họ làm cho thân nghiệp thanh tịnh" (tập I, tr. 94, chú thích 7).
+Lưu ý bản dịch: bản Việt viết "những vị Sa-môn, Bà-la-môn **tạo** nghiệp thân, khẩu, ý; đã quán sát rồi…" — chữ "tạo" không có trong Hán; Hán chỉ nói các vị ấy, đối với thân, khẩu, ý nghiệp, đã quán rồi lại quán, đã tịnh rồi lại tịnh. Ở vế vị lai, HT. Thích Tuệ Sỹ dẫn câu Pāli tương ứng *evamevaṃ paccavekkhitvā… kāyakammaṃ parisodhesuṃ* — "sau khi quán sát như vậy, họ làm cho thân nghiệp thanh tịnh" (tập I, tr. 94, chú thích 7).
 
 ## Bài kệ cuối kinh: con của bậc Chánh giác không nói dối
 
@@ -328,7 +328,7 @@ Thế Tôn nói thêm một bài kệ **năm khổ** (bản Pāḷi không có),
 <p class="han">於是，世尊復說頌曰：「身業、口業、意業，羅云！善不善法，汝應常觀。知已妄言，羅云莫說，禿從他活，何可妄言？覆沙門法，空無真實，謂說妄言，不護其口。故不妄言，正覺之子，是沙門法，羅云當學。方方豐樂，安隱無怖，羅云至彼，莫為害他。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Thế Tôn phục thuyết tụng viết: “Thân nghiệp, khẩu nghiệp, ý nghiệp, La-vân! Thiện bất thiện pháp, nhữ ưng thường quán. Tri dĩ vọng ngôn, La-vân mạc thuyết, thốc tùng tha hoạt, hà khả vọng ngôn? Phú Sa-môn pháp, không vô chân thật, vị thuyết vọng ngôn, bất hộ kỳ khẩu. Cố bất vọng ngôn, chính giác chi tử, thị Sa-môn pháp, La-vân đương học. Phương phương phong lạc, an ổn vô bố, La-vân chí bỉ, mạc vi hại tha.”</p>
 <p class="viet">Rồi thì, Đức Thế Tôn lại nói bài tụng rằng:<br>Thân nghiệp và khẩu nghiệp,<br>Ý nghiệp, La-hầu-la!<br>Pháp thiện hay bất thiện;<br>Ngươi hãy thường quán sát.<br>Đã biết còn nói dối:<br>La-hầu-la, chớ nói!<br>Sự sống nương nơi người,<br>Sao lại nói dối người?<br>Pháp Sa-môn bị úp,<br>Trống không, không chơn thật;<br>Đó chính là nói dối,<br>Không giữ gìn miệng mình.<br>Cho nên không nói dối,<br>Là con bậc Chánh giác.<br>Đó là pháp Sa-môn,<br>La-hầu-la, hãy học!<br>Nơi nơi vui sung túc,<br>An ổn, không sợ hãi,<br>La-hầu-la, đến đó,<br>Chớ làm hại người khác!</p>
-<span class="kinh-cite">MA 14 - T26 0437b10–b20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 14 - T26 0437b10–b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
 </div></div>
 
 Lưu ý bản dịch ở khổ 2: bản Việt "Sự sống nương nơi người, / Sao lại nói dối người?" — **sót chữ** <span class="han">禿</span> <span class="hanviet-inline">(thốc)</span> ("đầu trọc", chỉ người xuất gia) và thêm chữ "người" làm đối tượng của "nói dối" mà câu Hán <span class="han">何可妄言</span> <span class="hanviet-inline">(hà khả vọng ngôn)</span> không có. Ý câu Hán: đã là người xuất gia cạo đầu, sống nhờ vào của người khác cúng dường, thì sao có thể nói dối — có thể đọc nối với khổ 2 của bài kệ thứ nhất (phạm giới mà nhận của tín thí; đây là cách hiểu của bài).
@@ -341,7 +341,7 @@ Kinh kết theo lối thường gặp của Trung A-hàm. Điểm riêng: ngư�
 <p class="han">佛說如是。尊者羅云及諸比丘，聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Tôn giả La-vân cập chư Tỳ-kheo, văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy. Tôn giả La-hầu-la và các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 14 - T26 0437b21–b22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 14 - T26 0437b21–b22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma14/vi/tue_sy" target="_blank" rel="noopener">ma14/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -366,7 +366,7 @@ Theo danh mục tương đương của SuttaCentral (API parallels, tra ngày 18
 
 <img src="/images/posts/mn61-doi-chieu-v1.webp" alt="Sơ đồ đối chiếu MN61 và MA14: nơi Rāhula ở, giờ Phật đến, bốn hình ảnh chậu nước, lời răn nói đùa, ảnh dụ voi, bài kệ, cái gương, tiêu chí soát, thứ tự xét ý nghiệp, ý nghiệp xấu đã làm, người hoan hỷ" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
-| Điểm | MA14 (Hán, Tuệ Sỹ dịch) | MN61 (Pāḷi, Minh Châu dịch) |
+| Điểm | MA14 (Hán, HT. Thích Tuệ Sỹ dịch) | MN61 (Pāḷi, HT. Thích Minh Châu dịch) |
 |---|---|---|
 | Tên kinh | <span class="han">羅云經</span> <span class="hanviet-inline">(La-vân kinh)</span> (Kinh La-hầu-la) | Ambalaṭṭhikarāhulovāda (Giáo giới Rāhula ở Ambalaṭṭhikā) |
 | Tên Tôn giả | La-vân (<span class="han">羅云</span>) | Rāhula |
@@ -417,7 +417,7 @@ Phần cốt lõi — chậu nước, con voi, cái gương, quán sát nghiệp
 
 - Hán (Taishō T26, Trung A-hàm 14, <span class="han">羅云經</span> <span class="hanviet-inline">(La-vân kinh)</span>): [ma14/lzh/taisho — SuttaCentral](https://suttacentral.net/ma14/lzh/taisho)
 - Việt — HT. Thích Tuệ Sỹ dịch: [ma14/vi/tue_sy — SuttaCentral](https://suttacentral.net/ma14/vi/tue_sy)
-- Tuệ Sỹ (dịch, chú), *Kinh Trung A-hàm*, tập I, Kinh số 14 "Kinh La-hầu-la", chú thích 1–7 (chú thích 5–6: tr. 92; chú thích 7: tr. 94; chú thích 1–4 ở trang đầu kinh, kho chưa ghi rõ số trang in).
+- HT. Thích Tuệ Sỹ (dịch, chú), *Kinh Trung A-hàm*, tập I, Kinh số 14 "Kinh La-hầu-la", chú thích 1–7 (chú thích 5–6: tr. 92; chú thích 7: tr. 94; chú thích 1–4 ở trang đầu kinh, kho chưa ghi rõ số trang in).
 - Danh mục kinh tương đương: [MA 14 — SuttaCentral](https://suttacentral.net/ma14) (API parallels, tra ngày 18/10/2026)
 - Pāḷi tương đương — MN 61, *Ambalaṭṭhikarāhulovāda Sutta*: [mn61/pli/ms — SuttaCentral](https://suttacentral.net/mn61/pli/ms) · bản Việt HT. Thích Minh Châu: [mn61/vi/minh_chau — SuttaCentral](https://suttacentral.net/mn61/vi/minh_chau) · bài trên site: [MN61 - Kinh Giáo Giới La-hầu-la ở Rừng Āmala](/blog/mn61-ambalatthikarahulovadasutta/)
 - Anālayo, *A Comparative Study of the Majjhima-nikāya*, vol. 1, tr. 341–347 (Dharma Drum, 2011) — thứ cấp.

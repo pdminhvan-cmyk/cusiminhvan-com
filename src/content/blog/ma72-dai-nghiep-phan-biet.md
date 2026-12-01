@@ -10,7 +10,7 @@ tags: ["trung a-hàm", "ma72", "trường thọ vương", "nhẫn nhục", "từ
 work: "Madhyama Āgama (Trung A-hàm 中阿含經)"
 heroImage: "/images/posts/ma72-hero-v3.webp"
 heroAlt: "Kinh Trường Thọ Vương Bổn Khởi — Trung A-hàm 72, bản Hán tạng tương đương MN128"
-source: "SuttaCentral — MA 72 長壽王本起經 (Taishō T26, tr. 532c10–539b10) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 72 長壽王本起經 (Taishō T26, tr. 532c10–539b10) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -35,7 +35,7 @@ Một thời Đức Phật ở [Câu-xá-di](/tra-cuu/kosambi/) (<span class="ha
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Câu-xá-di, tại Cù-sư-la viên. Nhĩ thời, Câu-xá-di chư Tỳ-kheo số cộng đấu tránh. Ư thị, Thế Tôn cáo Câu-xá-di chư Tỳ-kheo viết: “Tỳ-kheo! Nhữ đẳng mạc cộng đấu tránh. Sở dĩ giả hà? “Nhược dĩ tránh chỉ tránh, chí cánh bất kiến chỉ; duy nhẫn năng chỉ tránh, thị pháp khả tôn quý.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Đức Phật trú tại Câu-xá-di, trong vườn Cù-sư-la. Bấy giờ các Tỳ-kheo ở Câu-xá-di đã nhiều lần cãi vã nhau. Do đó Đức Thế Tôn bảo các Tỳ-kheo ở Câu-xá-di rằng:<br>“Này các Tỳ-kheo, các ngươi chớ cãi vã nhau. Vì sao?<br>Nếu lấy tranh dứt tranh,<br>Đời nào dứt cho xong.<br>Nhẫn nhục dứt hận thù,<br>Đó là pháp tối thượng.</p>
-<span class="kinh-cite">MA 72 - T26 0532c10–c15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0532c10–c15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Truyện vua Trường Thọ: hai vua giao chiến
@@ -51,7 +51,7 @@ Một thời Đức Phật ở [Câu-xá-di](/tra-cuu/kosambi/) (<span class="ha
 <p class="han">昔過去時，有拘娑羅國王，名曰長壽，復有加赦國王，名梵摩達哆，彼二國王常共戰諍。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích quá khứ thời, hữu Câu-sa-la quốc vương, danh viết Trường Thọ, phục hữu Gia-xá quốc vương, danh Phạm-ma-đạt-đa, bỉ nhị quốc vương thường cộng chiến tránh.</p>
 <p class="viet">Này các Tỳ-kheo, thuở xưa có vua nước Câu-sa-la, tên là Trường Thọ. Lại có vua nước Gia-xá tên là Phạm-ma-đạt-đa. Hai vị quốc vương này đã nhiều lần gây chiến với nhau.</p>
-<span class="kinh-cite">MA 72 - T26 0532c16–c18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0532c16–c18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Thắng trận, bắt sống rồi tha; "chỉ cần cây cung không" - MA 72 ¶4–8</div><div class="kinh-body">
@@ -64,7 +64,7 @@ Một thời Đức Phật ở [Câu-xá-di](/tra-cuu/kosambi/) (<span class="ha
 <p class="viet">vua Trường Thọ nước Câu-sa-la đích thân xuất quân dẫn đến tận biên giới, dàn trận giao chiến, tức thời đánh tan quân đối phương. Bấy giờ vua Trường Thọ nước Câu-sa-la bắt trọn bốn loại quân của Phạm-ma-đạt-đa là tượng quân, mã quân xa quân và bộ quân, lại bắt sống vua Phạm-ma-đạt-đa nước Gia-xá.</p>
 <p class="viet">“—Ông là nạn nhân cùng đường, nay ta tha cho, sau này chớ gây chiến nữa”.</p>
 <p class="viet">‘Ta đánh bại nó, cần gì đánh bại nữa. Ta đã hàng phục nó, nó đâu đủ sức để hàng phục ta. Ta đã hại nó, cần gì phải hại nữa. Ta chỉ cần với một cây cung không cũng đủ hàng phục nó’.</p>
-<span class="kinh-cite">MA 72 - T26 0532c25–0533a08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0532c25–0533a08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Vua Trường Thọ bỏ nước ra đi
@@ -78,7 +78,7 @@ Mất hết quân, vua Trường Thọ nghĩ: chiến tranh thật kỳ quái, t
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã kim ninh khả chí thôn thôn ấp ấp, thọ học bác văn.’ Câu-sa-la quốc vương Trường Thọ tác thị niệm dĩ, tức tiện vãng chí thôn thôn ấp ấp, thọ học bác văn, dĩ bác văn cố, tức chuyển danh vi Trường Thọ Bác sĩ.</p>
 <p class="viet">‘Chiến tranh, thật là kỳ quái! Chiến tranh, thật là bạo ác. Vì sao? Chiến Thắng Lâm sẽ bị chiến Thắng Lâm; chế phục sẽ bị chế phục; tàn hại sẽ bị tàn hại.</p>
 <p class="viet">Vua Trường Thọ lại nghĩ: ‘Ta nay có lẽ nên từ thôn này qua thôn kia, từ ấp này qua ấp nọ để cầu học rộng nghe nhiều’. Nghĩ vậy, vua Trường Thọ liền từ thôn này qua thôn khác, từ ấp này qua ấp nọ cầu học rộng nghe nhiều. Vì học rộng nghe nhiều nên vua đổi tên là Trường Thọ Bác sĩ.</p>
-<span class="kinh-cite">MA 72 - T26 0533a15–a22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0533a15–a22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 Lưu ý bản dịch: bản Việt in "Chiến **Thắng Lâm** sẽ bị chiến **Thắng Lâm**" — đây là **lỗi** (có lẽ do thay chữ hàng loạt "thắng" → "Thắng Lâm", tên rừng Kỳ-đà); Hán <span class="han">剋當復剋</span> <span class="hanviet-inline">(khắc đương phục khắc)</span> nghĩa là "**thắng rồi sẽ bị thắng lại**".
@@ -91,7 +91,7 @@ Học xong, Trường Thọ Bác sĩ vào thành Ba-la-nại, đứng đầu đ�
 <p class="han">梵志國師告長壽博士：『汝從今日可依我住，當相供給。』長壽博士白曰：『尊者！我有一妻，當如之何？』梵志國師報曰：『博士！汝可將來依我家住，當供給之。』於是，長壽博士即將其妻依梵志國師家住，梵志國師即便供給彼。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phạm chí quốc sư cáo Trường Thọ Bác sĩ: ‘Nhữ tùng kim nhật khả y ngã trụ, đương tương cúng cấp.’ Trường Thọ Bác sĩ bạch viết: ‘Tôn giả! Ngã hữu nhất thê, đương như chi hà?’ Phạm chí quốc sư báo viết: ‘Bác sĩ! Nhữ khả tương lai y ngã gia trụ, đương cúng cấp chi.’ Ư thị, Trường Thọ Bác sĩ tức tương kỳ thê y Phạm chí quốc sư gia trụ, Phạm chí quốc sư tức tiện cúng cấp bỉ.</p>
 <p class="viet">“—Từ nay ông có thể nương tựa vào ta. Ta sẽ cung cấp cho đầy đủ.<br>“Trường Thọ Bác sĩ thưa rằng:<br>“—Thưa Tôn giả, tôi còn có một người vợ, phải làm thế nào?<br>“Bà-la-môn quốc sư nói với Bác sĩ:<br>“—Bác sĩ, ông có thể đem đến ở nhà ta. Ta sẽ cung cấp cho đầy đủ.<br>“Thế rồi Trường Thọ Bác sĩ dẫn vợ mình đến trú tại nhà Bà-la-môn quốc sư. Bà-la-môn quốc sư liền chu cấp đầy đủ.</p>
-<span class="kinh-cite">MA 72 - T26 0533b05–b10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0533b05–b10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Người vợ mang thai và một ước muốn lạ
@@ -105,14 +105,14 @@ Về sau vợ ông rầu rĩ, muốn **thấy bốn loại quân dàn trận, l�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thê phục bạch viết: ‘Tôn nhược năng đắc giả, ngã hữu hoạt vọng, nhược bất đắc giả, tất tử vô nghi.’</p>
 <p class="viet">“Một thời gian sau, vợ của Trường Thọ Bác sĩ trong lòng rầu rĩ nghĩ rằng: ‘Ước gì có bốn loại quân trận với lớp lớp tấm thuẫn, tuốt gươm sáng loáng, từ từ đi qua. Ta muốn xem khắp và cũng muốn uống nước mài gươm đao’.</p>
 <p class="viet">“—Thưa Tôn quân, nếu được như thế thì tôi còn hy vọng sống. Nếu không, chắc chắn phải chết chớ không có gì nghi ngờ nữa.</p>
-<span class="kinh-cite">MA 72 - T26 0533b10–b21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0533b10–b21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">"Vua Câu-sa-la sẽ sanh" - MA 72 ¶23–30</div><div class="kinh-body">
 <p class="han">是時，長壽博士妻懷有德子，梵志國師見長壽博士妻懷有德子故，便以右膝跪地，叉手向長壽博士妻，再三稱說：『生拘娑羅國王。生拘娑羅國王。』教勅左右曰：『莫令人知。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị thời, Trường Thọ Bác sĩ thê hoài hữu đức tử, Phạm chí quốc sư kiến Trường Thọ Bác sĩ thê hoài hữu đức tử cố, tiện dĩ hữu tất quỵ địa, xoa thủ hướng Trường Thọ Bác sĩ thê, tái tam xưng thuyết: ‘Sinh Câu-sa-la quốc vương. Sinh Câu-sa-la quốc vương.’ Giáo sắc tả hữu viết: ‘Mạc lệnh nhân tri.’</p>
 <p class="viet">Bấy giờ vợ của Trường Thọ Bác sĩ mang thai một người con có đức. Bà-la-môn quốc sư thấy vợ của Trường Thọ Bác sĩ đang mang thai một người con có đức nên quỳ gối bên phải xuống đất, chắp tay hướng về phía vợ của Bác sĩ khen ba lần rằng:<br>“—Vua nước Câu-sa-la sẽ sanh! Vua nước Câu-sa-la sẽ sanh.<br>“Rồi lại ra lệnh cho tả hữu không ai được phép tiết lộ cho người ngoài biết.</p>
-<span class="kinh-cite">MA 72 - T26 0533c11–c15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0533c11–c15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Đoàn quân diễn hành — Trường Sanh ra đời
@@ -126,14 +126,14 @@ Quốc sư tâu Phạm-ma-đạt-đa: có **sao đức** (<span class="han">德�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhân thị, Trường Thọ Bác sĩ thê đắc kiến tứ chủng quân trận liệt lỗ bạ, bạt bạch lộ nhận, từ tường đạo dẫn, xuất diệu quân uy, tịnh diệc phục đắc ma đao thủy ẩm. Ẩm ma đao thủy dĩ, ưu thích tức trừ, tầm sinh đức tử, tiện vi tác tự, danh trường sinh đồng tử. Ký nhân mật dường, tiệm dĩ trường đại,</p>
 <p class="viet">“—Tâu Thiên vương, nên biết cho rằng, có vì sao hữu đức xuất hiện. Mong Thiên vương cho dàn bốn loại quân trận với lớp lớp tấm thuẫn, tuốt gươm sáng loáng từ từ diễn hành và biểu dương quân uy bằng nước mài dao. Mong Thiên vương đích thân thị sát. Tâu Thiên vương, nếu làm được như vậy thì chắc chắn có báo ứng tốt.</p>
 <p class="viet">Nhờ đó, vợ của Trường Thọ Bác sĩ thấy được bốn loại quân trận với lớp lớp tấm thuẫn, tuốt gươm sáng loáng từ từ đi qua để biểu dương và cũng được uống nước mài dao. Sau khi uống nước mài dao, lòng sầu muộn liền tiêu, tiếp đến hạ sanh người con có đức, đặt tên tự là Trường Sanh Đồng tử, gởi cho người khác bí mật nuôi nấng và lần hồi lớn khôn.</p>
-<span class="kinh-cite">MA 72 - T26 0533c19–0534a04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0533c19–0534a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tài nghệ của Trường Sanh - MA 72 ¶36</div><div class="kinh-body">
 <p class="han">長生童子若諸剎利頂生王者，整御天下得大國土，種種伎藝，乘象、騎馬、調御、馳驟、射戲、手搏、擲羂、擲鉤、乘車、坐輦，如是種種諸妙伎藝皆善知之，若干種妙觸事殊勝，猛毅超世，聰明挺出，幽微隱遠，無不博達。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Trường sinh đồng tử nhược chư Sát-lợi đỉnh sinh vương giả, chỉnh ngự thiên hạ đắc đại quốc thổ, chủng chủng kỹ nghệ, thừa tượng, kỵ mã, điều ngự, trì sậu, xạ hí, thủ bác, trịch quyến, trịch câu, thừa xa, tọa liễn, như thị chủng chủng chư diệu kỹ nghệ giai thiện tri chi, nhược can chủng diệu xúc sự thù thắng, mãnh nghị siêu thế, thông minh đĩnh xuất, u vi ổn viễn, vô bất bác đạt.</p>
 <p class="viet">Nếu có các vị vua Sát-lị Đảnh Sanh chỉnh trị thiên hạ với một quốc độ lớn, có đủ các tài nghệ như cỡi voi, chế ngự, dong xe, chơi bắn cung, đánh bằng tay, ném dây, ném móc câu, dong xe, ngồi kiệu; các thứ tài nghệ tuyệt diệu như thế, Trường Sanh Đồng tử đều biết đầy đủ. Với tất cả các loại xảo diệu nào, nếu Trường Sanh đụng đến, thảy đều vượt hẳn mọi người; dũng mãnh và cương nghị hơn đời, thông minh xuất chúng. Bao nhiêu điều bí ẩn sâu xa, không có điều gì là không thông suốt tinh tường.</p>
-<span class="kinh-cite">MA 72 - T26 0534a04–a09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0534a04–a09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý bản dịch ¶36: Hán kể mười tài nghệ <span class="han">乘象、騎馬、調御、馳驟、射戲、手搏、擲羂、擲鉤、乘車、坐輦</span> <span class="hanviet-inline">(thừa tượng, kỵ mã, điều ngự, trì sậu, xạ hí, thủ bác, trịch quyến, trịch câu, thừa xa, tọa liễn)</span>; bản Việt ghi "dong xe" hai lần và **sót** "cưỡi ngựa" (<span class="han">騎馬</span> <span class="hanviet-inline">(kỵ mã)</span>).)
@@ -149,7 +149,7 @@ Phạm-ma-đạt-đa nghe tin Trường Thọ đổi tên làm Bác sĩ, đang �
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị thời, trường sinh đồng tử tầm tùy phụ hậu, hoặc tại tả hữu nhi bạch phụ viết: ‘Thiên vương vật bố! Thiên vương vật bố! Ngã tức ư thử, tất năng bạt tế, tất năng bạt tế.’ Câu-sa-la vương Trường Thọ cáo viết: ‘Đồng tử khả nhẫn! Đồng tử khả nhẫn! Mạc khởi oán kết, đãn đương hành từ.’ Chúng nhân văn Trường Thọ Vương nhi tác thử ngữ, tiện vấn ư vương: ‘Sở đạo hà đẳng?’ Vương đáp chúng nhân viết: ‘Thử đồng tử thông minh, tất giải ngã ngữ.’</p>
 <p class="viet">Các khanh hãy cấp tốc đến bắt Trường Thọ, vua nước Câu-sa-la, trói thúc ké hai tay, bỏ lên lừa chở đi, đánh trống lớn tiếng như tiếng lừa kêu, tuyên bố cho khắp nơi biết rồi dẫn ra khỏi cửa thành hướng Nam, bắt ngồi dưới cây nêu cao mà cật vấn.</p>
 <p class="viet">Lúc ấy, Trường Sanh Đồng tử đi theo cha, lúc bên tả, lúc bên hữu, thưa với cha rằng:<br>“—Thiên vương chớ sợ. Thiên vương chớ sợ! Con ở đây, chắc chắn cứu được, chắc chắn cứu được.<br>“Trường Thọ vua nước Câu-sa-la bảo con:<br>“—Đồng tử nên nhẫn, Đồng tử nên nhẫn! Chớ khởi oán kết mà phải thực hành nhân từ.<br>“Mọi người nghe vua Trường Thọ nói như vậy liền hỏi:<br>“—vua muốn nói những gì như thế?<br>“ vua nói:<br>“—Đồng tử này thông minh, chắc chắn hiểu lời ta nói.</p>
-<span class="kinh-cite">MA 72 - T26 0534a11–a22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0534a11–a22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Lời chú nguyện và cái chết của vua Trường Thọ
@@ -160,14 +160,14 @@ Trường Sanh khuyên giới hào quý Ba-la-nại **bố thí, tu phước, ch
 <p class="han">長生童子勸波羅［木＊奈］城中諸貴豪族：『諸君！行施修福，為拘娑羅國王長壽呪願，以此施福，願拘娑羅國王長壽令安隱，得解脫。』於是，波羅［木＊奈］城中諸貴豪族為長生童子所勸，行施修福，為拘娑羅國王長壽呪願：『以此施福，願拘娑羅國王長壽令安隱，得解脫。』加赦國王梵摩達哆聞此波羅［木＊奈］諸貴豪族行施修福，為拘娑羅國王長壽呪願：『以此施福願拘娑羅國王長壽令安隱，得解脫。』聞即大怖，身毛皆竪：『莫令此波羅［木＊奈］城中諸貴豪族反於我耶？且置彼事，我今急當先滅此事。』於是，加赦國王梵摩達哆教勅左右：『汝等速去，殺拘娑羅國王長壽，斬作七段。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Trường sinh đồng tử khuyến ba la □ thành trung chư quý hào tộc: ‘Chư quân! Hành thí tu phúc, vi Câu-sa-la quốc vương Trường Thọ chú nguyện, dĩ thử thí phúc, nguyện Câu-sa-la quốc vương Trường Thọ lệnh an ổn, đắc giải thoát.’ Ư thị, ba la □ thành trung chư quý hào tộc vi trường sinh đồng tử sở khuyến, hành thí tu phúc, vi Câu-sa-la quốc vương Trường Thọ chú nguyện: ‘Dĩ thử thí phúc, nguyện Câu-sa-la quốc vương Trường Thọ lệnh an ổn, đắc giải thoát.’ Gia-xá quốc vương Phạm-ma-đạt-đa văn thử ba la □ chư quý hào tộc hành thí tu phúc, vi Câu-sa-la quốc vương Trường Thọ chú nguyện: ‘Dĩ thử thí phúc nguyện Câu-sa-la quốc vương Trường Thọ lệnh an ổn, đắc giải thoát.’ Văn tức đại bố, thân mao giai thụ: ‘Mạc lệnh thử ba la □ thành trung chư quý hào tộc phản ư ngã da? Thả trí bỉ sự, ngã kim cấp đương tiên diệt thử sự.’ Ư thị, Gia-xá quốc vương Phạm-ma-đạt-đa giáo sắc tả hữu: ‘Nhữ đẳng tốc khứ, sát Câu-sa-la quốc vương Trường Thọ, trảm tác thất đoạn.</p>
 <p class="viet">“Thế rồi Trường Sanh Đồng tử khuyên những người hào quý trong thành Ba-la-nại rằng:<br>“—Chư vị, hãy bố thí tu phước mà chú nguyện cho vua Trường Thọ nước Câu-sa-la. Đem phước thí ấy cầu nguyện cho vua Trường Thọ nước Câu-sa-la được an ổn, giải thoát.<br>“Bấy giờ các nhà hào quý trong thành Ba-la-nại, theo lời khuyến khích của Trường Sanh Đồng tử, bố thí, tu phước, chú nguyện cho vua Trường Thọ nước Câu-sa-la, đem phước thí ấy cầu nguyện cho vua Trường Thọ an ổn giải thoát.<br>“Vua Phạm-ma-đạt-đa nước Gia-xá nghe các nhà hào quý trong thành Ba-la-nại này bố thí, tu phước, chú nguyện cho vua Trường Thọ nước Câu-sa-la, đem phước thí ấy cầu nguyện cho vua Trường Thọ được an ổn, giải thoát thì vô cùng sợ hãi, tóc lông dựng đứng, nghĩ rằng: ‘Mong những nhà hào quý trong thành Ba-la-nại này không phản lại ta chăng? Nhưng hãy gác lại việc kia, nay ta trước hết phải cấp tốc tiêu diệt sự việc này’.<br>“Rồi vua Phạm-ma-đạt-đa nước Gia-xá hạ lệnh cho tả hữu:<br>“—Các khanh hãy cấp tốc đi giết vua Trường Thọ nước Câu-sa-la, chặt ra làm bảy đoạn.</p>
-<span class="kinh-cite">MA 72 - T26 0534a23–0534b06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0534a23–0534b06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Tang lễ và bức thư - MA 72 ¶50–52</div><div class="kinh-body">
 <p class="han">諸君看此，加赦國王梵摩達哆酷暴無道，彼取我父拘娑羅國王長壽無過之人，奪取其國倉庫財物，怨酷枉殺，斬作七段。諸君可往，以新繒疊收斂我父，取七段屍，以一切香、香木積聚而闍維之，立於廟堂，為我作書與梵摩達哆言：「拘娑羅國王長生童子！彼作是語，汝不畏後為子孫作患耶？」』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư quân khán thử, Gia-xá quốc vương Phạm-ma-đạt-đa khốc bạo vô đạo, bỉ thủ ngã phụ Câu-sa-la quốc vương Trường Thọ vô quá chi nhân, đoạt thủ kỳ quốc thương khố tài vật, oán khốc uổng sát, trảm tác thất đoạn. Chư quân khả vãng, dĩ tân tăng điệp thu liễm ngã phụ, thủ thất đoạn thi, dĩ nhất thiết hương, hương mộc tích tụ nhi xà duy chi, lập ư miếu đường, vị ngã tác thư dữ Phạm-ma-đạt-đa ngôn: “Câu-sa-la quốc vương trường sinh đồng tử! Bỉ tác thị ngữ, nhữ bất úy hậu vi tử tôn tác hoạn da?”’</p>
 <p class="viet">“—Các vị xem đấy, vua nước Gia-xá Phạm-ma-đạt-đa tàn ác vô đạo. Nó chặt cha ta, vua Trường Thọ nước Câu-sa-la là người vô tội. Nó cướp đoạt kho tàng, tài sản của nước ta. Vì thù hận cay độc mà giết người, chặt thành bảy đoạn một cách oan uổng. Các vị nên đến dùng lụa mới, quấn nhiều lớp, bọc kín thi hài bảy đoạn, liệm cho cha ta; dùng tất cả các cây hương thơm chất đống để hỏa táng và lập miếu đường để thờ. Phải vì cha ta mà gởi thơ cho Phạm-ma-đạt-đa, nói rằng, Trường Sanh Đồng tử con vua nước Câu-sa-la báo cho vua biết, ngươi không sợ sau này con cháu gieo họa cho chăng?’</p>
-<span class="kinh-cite">MA 72 - T26 0534b08–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0534b08–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Trường Sanh Bác sĩ vào hầu kẻ thù
@@ -178,14 +178,14 @@ Mẹ Trường Sanh bảo con: hãy cùng ta đi một cỗ xe ra khỏi Ba-la-n
 <p class="han">於是，長壽王妻告長生童子曰：『汝當知此加赦國王梵摩達哆酷暴無道，彼取汝父拘娑羅國王長壽無過之人，奪取其國倉庫財物，怨酷枉殺，斬作七段。童子汝來！共乘一車，走出波羅［木＊奈］，若不去者，禍將及汝。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Trường Thọ Vương thê cáo trường sinh đồng tử viết: ‘Nhữ đương tri thử Gia-xá quốc vương Phạm-ma-đạt-đa khốc bạo vô đạo, bỉ thủ nhữ phụ Câu-sa-la quốc vương Trường Thọ vô quá chi nhân, đoạt thủ kỳ quốc thương khố tài vật, oán khốc uổng sát, trảm tác thất đoạn. Đồng tử nhữ lai! Cộng thừa nhất xa, tẩu xuất ba la □, nhược bất khứ giả, họa tương cập nhữ.’</p>
 <p class="viet">“—Con nên biết, vua nước Gia-xá là Phạm-ma-đạt-đa, là kẻ tàn bạo, vô đạo, bắt cha con là vua Trường Thọ nước Câu-sa-la là người vô tội, cướp đoạt kho tàng, tài sản của nước con, lại vì thù hận cay độc giết người, chặt ra bảy đoạn một cách oan uổng. Này Đồng tử, con hãy đến đây cùng ta, dong một chiếc xe chạy ra khỏi Ba-la-nại này. Nếu không đi thì tai họa sẽ đến với con.</p>
-<span class="kinh-cite">MA 72 - T26 0534b20–b24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0534b20–b24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Được giao gươm hộ thân - MA 72 ¶56–62</div><div class="kinh-body">
 <p class="han">於是，長生博士即依彼住，加赦國王梵摩達哆即供給之，後遂信任，一以委付，即持衛身刀劍授與長生博士。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, trường sinh bác sĩ tức y bỉ trụ, Gia-xá quốc vương Phạm-ma-đạt-đa tức cúng cấp chi, hậu toại tín nhậm, nhất dĩ ủy phó, tức trì vệ thân đao kiếm thụ dữ trường sinh bác sĩ.</p>
 <p class="viet">“Khi ấy, Trường Sanh Bác sĩ nương tựa vào vua và được cung cấp đầy đủ. Về sau vua lại hết lòng tín nhiệm, giao phó công việc, đem kiếm hộ thân trao cho Trường Sanh Bác sĩ.</p>
-<span class="kinh-cite">MA 72 - T26 0534c14–c16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0534c14–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Cuộc đi săn: gươm kề cổ rồi tra vào vỏ
@@ -199,7 +199,7 @@ Vua sai sửa soạn xe đi săn, cùng Trường Sanh ngồi một xe. Trườn
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ thời, Gia-xá quốc vương Phạm-ma-đạt-đa mạo thiệp đồ lộ, phong nhiệt sở bức, phiền muộn khát phạp, bì cực dục ngọa, tức tiện hạ xa, chẩm trường sinh bác sĩ tất miên. Ư thị, trường sinh bác sĩ phục tác thị niệm: ‘Thử Gia-xá quốc vương Phạm-ma-đạt-đa khốc bạo vô đạo, bỉ thủ ngã phụ vô quá chi nhân, đoạt thủ kỳ quốc thương khố tài vật, oán khốc uổng sát, trảm tác thất đoạn. Nhiên vu kim nhật dĩ tại ngã thủ, đãn đương báo oán.’ Trường sinh bác sĩ tác thị niệm dĩ, tức bạt lợi đao, trước Gia-xá quốc vương Phạm-ma-đạt-đa cảnh thượng nhi tác thị ngữ: ‘Ngã kim sát nhữ! Ngã kim sát nhữ!’ Trường sinh bác sĩ phục tác thị niệm: ‘Ngã vị bất thị. Sở dĩ giả hà? Ức phụ tích nhật tại tiêu hạ thời, lâm chung ngữ ngã: “Đồng tử khả nhẫn! Đồng tử khả nhẫn! Mạc khởi oán kết, đãn đương hành từ.”’ Ức dĩ, cử đao hoàn nội sao trung.</p>
 <p class="viet">Trường Sanh Bác sĩ nghĩ rằng: ‘Phạm-ma-đạt-đa vua nước Gia-xá tàn bạo, vô đạo. Nó bắt cha ta là vua Trường Thọ nước Câu-sa-la là người vô tội, lại cướp đoạt kho tàng, tài sản của ta, và vì thù hận cay độc mà giết người, chặt ra bảy đoạn một cách oan uổng. Ta bây giờ nên đánh xe tách ra khỏi bốn loại quân, đi đến một nơi khác’.</p>
 <p class="viet">“Khi ấy vua Phạm-ma-đạt-đa nước Gia-xá vì vất vả trải qua con đường lầy lội, gió nóng bức bách nên cảm thấy khát nước, mệt nhọc quá đổi, muốn nằm, liền xuống xe, gối vào đầu gối của Trường Sanh Bác sĩ mà ngủ. Trường Sanh Bác sĩ nghĩ rằng: ‘Phạm-ma-đạt-đa vua nước Gia-xá này vô đạo, tàn bạo. Nó bắt cha ta là vua Trường Thọ nước Câu-sa-la là người vô tội, lại cướp đoạt kho tàng, tài sản của nước ta và vì thù hận cay độc mà giết người chặt ra bảy đoạn một cách oan uổng. Thế mà ngày nay nó đã nằm trong tay ta, ta phải báo oán’. Trường Sanh Bác sĩ nghĩ như vậy, liền tuốt gươm báu, dí vào cổ Phạm-ma-đạt-đa vua nước Gia-xá mà nói rằng:<br>“—Nay ta giết ngươi! Nay ta giết ngươi!<br>“Trường Sanh Bác sĩ lại nghĩ: ‘Ta không làm đúng. Vì sao? Nhớ lại ngày trước, khi ngồi dưới cây nêu cao, vào phút sắp lâm chung, cha ta đã bảo ta rằng: ‘Đồng tử hãy nhẫn, Đồng tử hãy nhẫn. Chớ khởi oán kết mà phải thực hành nhân từ.’’ Nhớ lại như vậy, Bác sĩ bèn thu gươm, tra vào vỏ.</p>
-<span class="kinh-cite">MA 72 - T26 0534c20–0535a07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0534c20–0535a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giấc mộng và lời thú nhận
@@ -210,7 +210,7 @@ Cùng lúc ấy vua **mộng thấy** Trường Sanh cầm gươm kề cổ mìn
 <p class="han">彼時，加赦國王梵摩達哆，夢見拘娑羅國王長壽兒長生童子，手拔利刀，著我頸上而作此言：『我今殺汝！我今殺汝！』見已恐怖，身毛皆豎，便疾驚寤，起語長生博士：『汝今當知我於夢中，見拘娑羅國王長壽兒長生童子，手拔利刀，著我頸上而作是言：「我今殺汝！我今殺汝！」』長生博士聞已，白曰：『天王勿怖！天王勿怖！所以者何？彼拘娑羅國王長壽兒長生童子者，即我身是。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ thời, Gia-xá quốc vương Phạm-ma-đạt-đa, mộng kiến Câu-sa-la quốc vương Trường Thọ nhi trường sinh đồng tử, thủ bạt lợi đao, trước ngã cảnh thượng nhi tác thử ngôn: ‘Ngã kim sát nhữ! Ngã kim sát nhữ!’ Kiến dĩ khủng bố, thân mao giai thụ, tiện tật kinh ngụ, khởi ngữ trường sinh bác sĩ: ‘Nhữ kim đương tri ngã ư mộng trung, kiến Câu-sa-la quốc vương Trường Thọ nhi trường sinh đồng tử, thủ bạt lợi đao, trước ngã cảnh thượng nhi tác thị ngôn: “Ngã kim sát nhữ! Ngã kim sát nhữ!”’ Trường sinh bác sĩ văn dĩ, bạch viết: ‘Thiên vương vật bố! Thiên vương vật bố! Sở dĩ giả hà? Bỉ Câu-sa-la quốc vương Trường Thọ nhi trường sinh đồng tử giả, tức ngã thân thị.</p>
 <p class="viet">“Trong lúc đó, vua Phạm-ma-đạt-đa nước Gia-xá mộng thấy Trường Sanh Đồng tử, con vua Trường Thọ nước Câu-sa-la tay cầm gươm bén dí vào cổ mình mà nói rằng: ‘Nay ta giết ngươi! Nay ta giết ngươi’. Thấy vậy, vua sợ hãi, tóc lông dựng đứng, liền kinh hoàng chợt tỉnh, nói với Trường Sanh Bác sĩ:<br>“—Ngươi có biết không, ta trong chiêm bao thấy Trường Sanh Đồng tử, con vua Trường Thọ nước Câu-sa-la tay cầm kiếm bén dí vào cổ ta, nói rằng: ‘Nay ta giết ngươi! Nay ta giết ngươi!’ Nghe xong, Trường Sanh Đồng tử thưa rằng:<br>“—Thiên vương chớ sợ! Thiên vương chớ sợ! Vì sao? Trường Sanh Đồng tử, con vua Trường Thọ nước Câu-sa-la chính là thần đây.</p>
-<span class="kinh-cite">MA 72 - T26 0535a07–a15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0535a07–a15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## "Chớ khởi oán kết" nghĩa là gì — và trả lại nước
@@ -221,7 +221,7 @@ Vua nói: câu "đồng tử hãy nhẫn" ta đã hiểu; còn "chớ khởi oá
 <p class="han">童子！汝作是說：「童子可忍！童子可忍！」我已知此義。童子又言：「莫起怨結，但當行慈」者，此謂何義？』長生童子答曰：『天王！莫起怨結，但當行慈者，即謂此也。』加赦國王梵摩達哆聞已，語曰：『童子！從今日始，我所領國盡以相與，汝父本國還持付卿。所以者何？汝所作甚難，乃惠我命。』長生童子聞已，白曰：『天王本國自屬天王，我父本國可以見還。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đồng tử! Nhữ tác thị thuyết: “Đồng tử khả nhẫn! Đồng tử khả nhẫn!” Ngã dĩ tri thử nghĩa. Đồng tử hựu ngôn: “Mạc khởi oán kết, đãn đương hành từ” giả, thử vị hà nghĩa?’ Trường sinh đồng tử đáp viết: ‘Thiên vương! Mạc khởi oán kết, đãn đương hành từ giả, tức vị thử dã.’ Gia-xá quốc vương Phạm-ma-đạt-đa văn dĩ, ngữ viết: ‘Đồng tử! Tùng kim nhật thủy, ngã sở lĩnh quốc tận dĩ tương dữ, nhữ phụ bản quốc hoàn trì phó khanh. Sở dĩ giả hà? Nhữ sở tác thậm nan, nãi huệ ngã mạng.’ Trường sinh đồng tử văn dĩ, bạch viết: ‘Thiên vương bản quốc tự thuộc thiên vương, ngã phụ bản quốc khả dĩ kiến hoàn.’</p>
 <p class="viet">“—Này Đồng tử, khanh nói rằng: ‘Đồng tử hãy nhẫn, Đồng tử hãy nhẫn”, ta đã rõ nghĩa ấy. Nhưng Đồng tử lại nói: ‘Chớ khởi oán kết, mà phải thực hành nhân từ’, là nghĩa thế nào?<br>“Trường Sanh Đồng tử đáp:<br>“—Tâu Thiên vương, chớ khởi oán kết mà phải thực hành nhân từ, chính là việc làm này vậy.<br>“Nghe xong, vua Phạm-ma-đạt-đa nước Gia-xá nói rằng:<br>“—Này Đồng tử, từ ngày hôm nay ta đem đất nước mà ta đang chỉnh lãnh trao hết cho khanh. Vì sao? Vì khanh đã làm một việc quá khó là đã ban ân huệ cho mạng sống của ta.<br>“Trường Sanh Đồng tử nghe vậy liền thưa:<br>“—Bổn quốc của Thiên vương thì thuộc về Thiên vương. Bổn quốc của thân phụ hạ thần thì mới có thể giao hoàn lại cho hạ thần.</p>
-<span class="kinh-cite">MA 72 - T26 0535a24–0535b02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0535a24–0535b02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 (Lưu ý bản dịch ¶77: Hán <span class="han">我所領國盡以相與，汝父本國還持付卿</span> <span class="hanviet-inline">(ngã sở lĩnh quốc tận dĩ tương dữ, nhữ phụ bản quốc hoàn trì phó khanh)</span> — "nước ta cai quản đem trao hết cho khanh, **nước gốc của cha khanh cũng trả lại cho khanh**"; bản Việt chỉ dịch vế đầu.)
@@ -234,7 +234,7 @@ Về cung, vua hỏi các quan: nếu gặp Trường Sanh con vua Trường Th�
 <p class="han">告諸臣曰：『卿等若見拘娑羅國王長壽兒長生童子者，當云何耶？』諸臣聞已，或有白曰：『天王！若見彼者，當截其手。』或復作是語：『天王！若見彼者，當截其足。』或復作是語：『當斷其命。』加赦國王梵摩達哆告諸臣曰：『卿等欲見拘娑羅國王長壽兒長生童子者，即此是也。汝等莫起惡意向此童子。所以者何？此童子所作甚難，惠與我命。』於是，加赦國王梵摩達哆以王沐浴浴長生童子，塗以王香，衣以王服，令坐金御床，以女妻之，還其本國。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cáo chư thần viết: ‘Khanh đẳng nhược kiến Câu-sa-la quốc vương Trường Thọ nhi trường sinh đồng tử giả, đương vân hà da?’ Chư thần văn dĩ, hoặc hữu bạch viết: ‘Thiên vương! Nhược kiến bỉ giả, đương tiệt kỳ thủ.’ Hoặc phục tác thị ngữ: ‘Thiên vương! Nhược kiến bỉ giả, đương tiệt kỳ túc.’ Hoặc phục tác thị ngữ: ‘Đương đoạn kỳ mạng.’ Gia-xá quốc vương Phạm-ma-đạt-đa cáo chư thần viết: ‘Khanh đẳng dục kiến Câu-sa-la quốc vương Trường Thọ nhi trường sinh đồng tử giả, tức thử thị dã. Nhữ đẳng mạc khởi ác ý hướng thử đồng tử. Sở dĩ giả hà? Thử đồng tử sở tác thậm nan, huệ dữ ngã mạng.’ Ư thị, Gia-xá quốc vương Phạm-ma-đạt-đa dĩ vương mộc dục dục trường sinh đồng tử, đồ dĩ vương hương, y dĩ vương phục, lệnh tọa kim ngự sàng, dĩ nữ thê chi, hoàn kỳ bản quốc.”</p>
 <p class="viet">“—Này các khanh, nếu bắt gặp Trường Sanh Đồng tử, con vua Trường Thọ nước Câu-sa-la thì các khanh sẽ xử sự như thế nào?<br>“Cận thần nghe vậy, có người tâu rằng:<br>“—Tâu thiên vương, nếu bắt gặp nó thì sẽ chặt tay.<br>“Có người lại tâu:<br>“—Tâu Thiên vương, nếu bắt gặp nó thì chặt chân.<br>“Có người tâu:<br>“—Tâu Thiên vương, nếu bắt gặp nó thì giết.<br>“Vua Phạm-ma-đạt-đa nước Gia-xá nói rằng:<br>“—Các khanh, muốn gặp Trường Sanh Đồng tử, con vua Trường Thọ nước Câu-sa-la thì ở đây này. Các khanh chớ khởi ác ý với Đồng tử này. Vì sao? Vì Đồng tử đã làm một việc rất khó là đã tha mạng sống cho ta.<br>“Thế rồi vua Phạm-ma-đạt-đa nước Gia-xá dùng nước tắm của vua tắm gội cho Trường Sanh Đồng tử, cho thoa bằng bột hương của vua, cho mặc y phục của vua, mời ngồi lên ngự sàng bằng vàng, đích thân vua Phạm-ma-đạt-đa và vợ con trở về bổn quốc.</p>
-<span class="kinh-cite">MA 72 - T26 0535b04–b14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0535b04–b14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 Lưu ý bản dịch ¶86: câu cuối bản Việt ghi "mời ngồi lên ngự sàng bằng vàng, đích thân vua Phạm-ma-đạt-đa và vợ con trở về bổn quốc" — **lệch nghĩa**. Hán <span class="han">令坐金御床，以女妻之，還其本國</span> <span class="hanviet-inline">(lệnh tọa kim ngự sàng, dĩ nữ thê chi, hoàn kỳ bản quốc)</span> là "cho ngồi giường vàng của vua, **gả con gái cho**, **trả lại nước** (của Trường Sanh)".
@@ -247,7 +247,7 @@ Lưu ý bản dịch ¶86: câu cuối bản Việt ghi "mời ngồi lên ngự
 <p class="han">比丘！彼諸國王剎利頂生王，為大國主，整御天下，自行忍辱，復稱歎忍；自行慈心，復稱歎慈；自行恩惠，復稱恩惠。諸比丘！汝亦應如是，至信、捨家、無家、學道，當行忍辱，復稱歎忍；自行慈心，復稱歎慈；自行恩惠，復稱恩惠。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tỳ-kheo! Bỉ chư quốc vương Sát-lợi đỉnh sinh vương, vi đại quốc chủ, chỉnh ngự thiên hạ, tự hành nhẫn nhục, phục xưng thán nhẫn; tự hành từ tâm, phục xưng thán từ; tự hành ân huệ, phục xưng ân huệ. Chư Tỳ-kheo! Nhữ diệc ưng như thị, chí tín, xả gia, vô gia, học đạo, đương hành nhẫn nhục, phục xưng thán nhẫn; tự hành từ tâm, phục xưng thán từ; tự hành ân huệ, phục xưng ân huệ.”</p>
 <p class="viet">“Này Tỳ-kheo, các quốc vương Sát-lị Đảnh Sanh ấy làm chủ đại quốc, chỉnh trị thiên hạ mà tự thực hành hạnh nhẫn nhục; tự thực hành từ tâm, lại xưng tán từ tâm; tự ban ân huệ, lại xưng tán ân huệ. Này chư Tỳ-kheo, các Tỳ-kheo cũng nên làm như vậy. Các ngươi đã chí tín, từ bỏ gia đình, sống không gia đình, xuất gia học đạo, hãy nên thực hành hạnh nhẫn nhục, lại xưng tán nhẫn nhục; tự thực hành từ tâm, lại xưng tán từ tâm; tự ban ân huệ, lại xưng tán ân huệ”.</p>
-<span class="kinh-cite">MA 72 - T26 0535b14–b19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0535b14–b19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Các Tỳ-kheo vẫn không nghe — bài kệ dài
@@ -266,7 +266,7 @@ Nghe xong, có Tỳ-kheo thưa: "Thế Tôn là Pháp chủ, xin Ngài cứ ở 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, chư Tỳ-kheo văn Phật sở thuyết, hữu tác thị ngôn: “Thế Tôn pháp chủ kim thả trụ dã, bỉ đạo thuyết ngã, ngã na đắc bất đạo thuyết bỉ.” Ư thị, Thế Tôn bất duyệt khả Câu-xá-di chư Tỳ-kheo sở hành uy nghi, lễ tiết, sở học, sở tập, tức tùng tọa khởi, nhi thuyết tụng viết: “Dĩ nhược can ngôn ngữ, phá hoại tối tôn chúng, phá hoại thánh chúng thời, vô hữu năng ha chỉ. Toái thân chí đoạn mạng, đoạt tượng ngưu mã tài, phá quốc diệt vong tận, bỉ do cố hòa giải. Huống nhữ tiểu ngôn mạ, bất năng chế hòa hợp, nhược bất tư chân nghĩa, oán kết yên đắc tức. Mạ lị trách số thuyết, nhi năng chế hòa hợp, nhược tư chân thật nghĩa, oán kết tất đắc tức. Nhược dĩ tránh chỉ tránh, chí cánh bất kiến chỉ, duy nhẫn năng chỉ tránh, thị pháp khả tôn quý. Sân hướng tuệ chân nhân, khẩu thuyết vô lại ngôn, phỉ báng Mâu-ni thánh, thị hạ tiện phi trí. Tha nhân bất giải nghĩa, duy ngã độc năng tri, nhược hữu năng giải nghĩa, bỉ khuể tiện đắc tức. Nhược đắc định vi lữ, tuệ giả cộng tu thiện, xả bản sở chấp ý, hoan hỷ thường tương tùy. Nhược bất đắc định bạn, tuệ giả độc tu thiện, như vương nghiêm trị quốc, như tượng độc tại dã. Độc hành mạc vi ác, như tượng độc tại dã, độc hành vi thiện thắng, vật dữ ác cộng hội. Học bất đắc thiện hữu, bất dữ kỷ đẳng giả, đương kiên ý độc trụ, vật dữ ác cộng hội.”</p>
 <p class="viet">“Bấy giờ các Tỳ-kheo nghe Đức Phật thuyết như vậy, có vị bạch rằng:<br>“Thế Tôn là Pháp chủ. Nay mong Thế Tôn cứ ở yên vậy. Vị ấy nói hành con, con làm sao không nói hành vị ấy được”. Lúc đó, Đức Thế Tôn không vui vì việc làm của các Tỳ-kheo Câu-xá-di, với những oai nghi, lễ tiết mà họ đã học, đã tập. Ngài từ chỗ ngồi đứng dậy, nói bài kệ tụng:</p>
 <p class="viet">Với bao nhiêu lời nói,<br>Phá hoại chúng tối tôn.<br>Khi phá hoại Thánh Chúng,<br>Không ai can dứt nổi.<br>Nát thân và mất mạng,<br>Kẻ cướp đoạt ngựa trâu,<br>Tài sản, và quốc gia,<br>Họ còn hay hòa thuận;<br>Huống ngươi vài tiếng cãi<br>Sao không chịu thuận hòa?<br>Không suy chân nghĩa xa,<br>Oán kết làm sao giải?<br>Mạ lỵ, trách nhau mãi<br>Mà biết chế, thuận hòa;<br>Nếu suy chân nghĩa xa<br>Oán kết tất giải được.<br>Thù hận dứt hận thù,<br>Đời nào dứt cho xong.<br>Nhẫn nhục dứt hận thù,<br>Đó là pháp tối thượng.<br>Sân với bậc thượng trí,<br>Nói toàn lời vô lại,<br>Phỉ báng Thánh Mâu-ni,<br>Thấp hèn không chút tuệ.<br>Người khác không rõ nghĩa,<br>Riêng ta biết mà thôi.<br>Người rõ nghĩa là ai?<br>Người này dứt sân nhuế.<br>Nếu được gặp bạn trí,<br>Nhất định kết đồng tu;<br>Xả ý chấp xưa kia<br>Hoan hỷ thường theo đến.<br>Nếu không gặp bạn trí,<br>Hãy tu riêng một mình;<br>Như vua nghiêm trị nước;<br>Như voi lẻ rừng vắng.<br>Độc hành, chớ làm ác,<br>Như voi lẻ rừng vắng.<br>Độc hành là tốt nhất,<br>Đừng hội kẻ vô đức.<br>Học: “Không gặp bạn tốt,<br>Không cùng ai ngang mình;<br>Hãy cô độc chuyên tinh<br>Đừng hội kẻ vô đức.”</p>
-<span class="kinh-cite">MA 72 - T26 0535b19–0535c16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0535b19–0535c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 (Kệ tương ứng với các kệ Đức Phật nói trước khi rời Kosambī trong [MN128](/blog/mn128-kinh-tuy-phien-nao/); bản Hán đặt sau truyện tiền thân.)
@@ -279,7 +279,7 @@ Nói kệ xong, Đức Phật **dùng như ý túc bay qua hư không** đến l
 <p class="han">爾時，世尊說此頌已，即以如意足乘虛而去，至婆羅樓羅村。於是婆羅樓羅村，有尊者婆咎釋家子，晝夜不眠，精勤行道，志行常定，住道品法。尊者釋家子遙見佛來，見已往迎，攝佛衣鉢，為佛敷床，汲水洗足，佛洗足已，坐尊者釋家子婆咎座，坐已，告曰：「婆咎比丘！汝常安隱，無所乏耶？」尊者釋家子婆咎白曰：「世尊！我常安隱，無有所乏。」世尊復問：「婆咎比丘！云何安隱，無所乏耶？」尊者婆咎白曰：「世尊！我晝夜不眠，精勤行道，志行常定，住道品法。世尊！如是我常安隱，無有所乏。」世尊復念：「此族姓子遊行安樂，我今寧可為彼說法。」作是念已，便為尊者婆咎說法，勸發渴仰，成就歡喜，無量方便為彼說法，勸發渴仰，成就歡喜已，從坐起去，往至護寺林。入護寺林中，至一樹下，敷尼師檀，結跏趺坐。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn thuyết thử tụng dĩ, tức dĩ như ý túc thừa hư nhi khứ, chí Bà-la-lâu-la thôn. Ư thị Bà-la-lâu-la thôn, hữu tôn giả bà cữu thích gia tử, trú dạ bất miên, tinh cần hành đạo, chí hành thường định, trụ đạo phẩm pháp. Tôn giả thích gia tử dao kiến Phật lai, kiến dĩ vãng nghênh, nhiếp Phật y bát, vi Phật phu sàng, cấp thủy tẩy túc, Phật tẩy túc dĩ, tọa tôn giả thích gia tử bà cữu tọa, tọa dĩ, cáo viết: “Bà cữu Tỳ-kheo! Nhữ thường an ổn, vô sở phạp da?” Tôn giả thích gia tử bà cữu bạch viết: “Thế Tôn! Ngã thường an ổn, vô hữu sở phạp.” Thế Tôn phục vấn: “Bà cữu Tỳ-kheo! Vân hà an ổn, vô sở phạp da?” Tôn giả bà cữu bạch viết: “Thế Tôn! Ngã trú dạ bất miên, tinh cần hành đạo, chí hành thường định, trụ đạo phẩm pháp. Thế Tôn! Như thị ngã thường an ổn, vô hữu sở phạp.” Thế Tôn phục niệm: “Thử tộc tính tử du hành an lạc, ngã kim ninh khả vị bỉ thuyết pháp.” Tác thị niệm dĩ, tiện vi tôn giả bà cữu thuyết pháp, khuyến phát khát ngưỡng, thành tựu hoan hỷ, vô lượng phương tiện vị bỉ thuyết pháp, khuyến phát khát ngưỡng, thành tựu hoan hỷ dĩ, tùng tọa khởi khứ, vãng chí hộ tự lâm. Nhập hộ tự lâm trung, chí nhất thụ hạ, phu ni-sư-đàn, kết già phu tọa.</p>
 <p class="viet">Lúc Đức Thế Tôn thuyết bài tụng này xong, Ngài dùng như ý túc cỡi hư không mà đi đến thôn Bà-la-lâu-la. Ở thôn Bà-la-lâu-la có Tôn giả Bà-cửu, người họ Thích, ngày đêm không ngủ, tinh cần hành đạo, chí thành thường định tĩnh, an trú trong đạo phẩm. Tôn giả Bà-cửu từ xa trông thấy Đức Thế Tôn đi đến, khi đã trông thấy liền nghinh tiếp, đỡ lấy y bát của Ngài, trải giường, múc nước rửa chân. Đức Phật rửa chân xong, Ngài lên chỗ ngồi của Bà-cửu người họ Thích. Ngồi xong, Ngài nói:<br>“Tỳ-kheo Bà-cửu, ngươi thường an ổn, không hề thiếu thốn chăng?”<br>Tôn giả Bà-cửu trả lời:<br>“Bạch Thế Tôn, con thường an ổn, không có thiếu thốn”.<br>Đức Thế Tôn lại hỏi:<br>“Thế nào là an ổn, không có thiếu thốn?”<br>Tôn giả Bà-cửu đáp:<br>“Bạch Thế Tôn, con ngày đêm không ngủ, tinh tấn hành đạo, chí hành thường định tĩnh, an ổn vào đạo phẩm. Bạch Thế Tôn, như vậy con thường an ổn, không có thiếu thốn”.<br>Đức Thế Tôn lại nghĩ: “Thiện nam tử này sống cuộc đời an lạc. Ta nên thuyết pháp cho y”. Nghĩ vậy, Ngài liền thuyết pháp cho Tôn giả Bà-cửu, khuyến phát khát ngưỡng, thành tựu hoan hỷ.<br>Sau khi bằng vô lượng phương tiện thuyết pháp, khuyến phát khát ngưỡng, thành tựu hoan hỷ cho vị ấy, Ngài từ chỗ ngồi đứng dậy, đi đến rừng Hộ tự. Vào rừng Hộ tự, đến dưới gốc cây Ngài trải ni-sư-đàn ngồi kiết già.</p>
-<span class="kinh-cite">MA 72 - T26 0535c17–0536a04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0535c17–0536a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Rừng Hộ tự: con voi chúa tách đàn
@@ -290,7 +290,7 @@ Nói kệ xong, Đức Phật **dùng như ý túc bay qua hư không** đến l
 <p class="han">世尊復念：「我已得脫彼拘舍彌諸比丘輩，數數鬪訟，相伏相憎，相瞋共諍，我不喜念彼方，謂拘舍彌諸比丘輩所住處也。」當爾之時，有一大象為眾象王，彼離象眾而獨遊行，亦至護寺林。入護寺林中，至賢娑羅樹，倚賢娑羅樹立。爾時，大象而作是念：「我已得脫彼群象輩，牝象、牡象，大小象子，彼群象輩常在前行，草為之蹋，水為之渾，我於爾時，食彼蹋草，飲渾濁水，我今飲食新草、清水。」於是，世尊以他心智，知彼大象心之所念，即說頌曰：「一象與象等，成身具足牙，以心與心等，若樂獨住林。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn phục niệm: “Ngã dĩ đắc thoát bỉ Câu-xá-di chư Tỳ-kheo bối, sác sác đấu tụng, tương phục tương tăng, tương sân cộng tránh, ngã bất hỷ niệm bỉ phương, vị Câu-xá-di chư Tỳ-kheo bối sở trụ xứ dã.” Đương nhĩ chi thời, hữu nhất đại tượng vi chúng tượng vương, bỉ ly tượng chúng nhi độc du hành, diệc chí hộ tự lâm. Nhập hộ tự lâm trung, chí Hiền-sa-la thụ, ỷ Hiền-sa-la thụ lập. Nhĩ thời, đại tượng nhi tác thị niệm: “Ngã dĩ đắc thoát bỉ quần tượng bối, tẫn tượng, mẫu tượng, đại tiểu tượng tử, bỉ quần tượng bối thường tại tiền hành, thảo vi chi đạp, thủy vi chi hồn, ngã ư nhĩ thời, thực bỉ đạp thảo, ẩm hồn trọc thủy, ngã kim ẩm thực tân thảo, thanh thủy.” Ư thị, Thế Tôn dĩ tha tâm trí, tri bỉ đại tượng tâm chi sở niệm, tức thuyết tụng viết: “Nhất tượng dữ tượng đẳng, thành thân cụ túc nha, dĩ tâm dữ tâm đẳng, nhược lạc độc trụ lâm.”</p>
 <p class="viet">Lúc ấy, Đức Thế Tôn lại nghĩ rằng: “Ta đã thoát được nhóm Tỳ-kheo ở Câu-xá-di, một nhóm luôn luôn tranh chấp nhau, chèn ép nhau, thù nghịch nhau, giận hờn nhau, cãi vã nhau. Ta không hoan hỷ nghĩ đến phương ấy, nơi mà nhóm Tỳ-kheo Câu-xá-di đang trú”.<br>Ngay lúc đó có một con voi, chúa của đàn voi, tách rời đàn, sống một mình, cũng đến rừng Hộ tự. Vào rừng Hộ tự, đến đứng dưới cây Hiền-sa-la. Khi ấy, voi chúa nghĩ rằng: “Ta đã thoát được bọn voi kia, voi cha, voi mẹ, voi con lớn nhỏ. Bọn voi ấy thường đi trước dẫm lên cỏ và làm vấy bẩn nước. Ta bấy giờ ăn cỏ bị dẫm đạp ấy, uống nước vẫn đục kia. Ta nay ăn cỏ mới, uống nước trong”.<br>Lúc ấy, Đức Thế Tôn bằng tha tâm trí biết ý nghĩ trong lòng voi lớn kia, liền nói bài tụng:<br>Một voi với một voi,<br>Cũng vóc, ngà, chân đủ.<br>Tâm này như tâm kia,<br>Rừng sâu vui độc trú.</p>
-<span class="kinh-cite">MA 72 - T26 0536a04–a16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0536a04–a16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ba Tôn giả ở rừng Ban-na-mạn-xà-tự: nếp sống chung
@@ -306,7 +306,7 @@ Từ rừng Hộ tự, Đức Phật đến rừng **Ban-na-mạn-xà-tự** (<s
 <p class="han">於是，世尊從護寺林攝衣持鉢，往至般那蔓闍寺林。爾時，般那蔓闍寺林有三族姓子共在中住，尊者阿那律陀、尊者難提、尊者金毘羅，彼尊者等所行如是。若彼乞食有前還者，便敷床，汲水出，洗足器，安洗足蹬，及拭脚巾、水瓶、澡罐，若所乞食能盡食者，便盡食之；若有餘者，器盛覆舉。食訖收鉢、澡洗手足，以尼師檀著於肩上，入室宴坐。若彼乞食有後還者，能盡食者，亦盡食之，若不足者，取前餘食，足而食之。若有餘者，便瀉著淨地，及無蟲水中，取彼食器，淨洗拭已，舉著一面，收卷床席，斂洗足蹬，收拭脚巾，舉洗足器，及水瓶、澡罐，掃灑食堂，糞除淨已，收舉衣鉢，澡洗手足，以尼師檀著於肩上，入室宴坐。彼尊者等至於晡時，若有先從宴坐起者，見水瓶、澡罐空無有水，便持行取，若能勝者，便舉持來，安著一面；若不能勝，則便以手招一比丘，兩人共舉，持著一面，各不相語，各不相問。彼尊者等五日一集，或共說法，或聖默然。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, Thế Tôn tùng hộ tự lâm nhiếp y trì bát, vãng chí bàn na mạn xà tự lâm. Nhĩ thời, bàn na mạn xà tự lâm hữu tam tộc tính tử cộng tại trung trụ, tôn giả A-na-luật đà, Tôn giả Nan-đề, tôn giả kim tỳ la, bỉ tôn giả đẳng sở hành như thị. Nhược bỉ khất thực hữu tiền hoàn giả, tiện phu sàng, cấp thủy xuất, tẩy túc khí, an tẩy túc đặng, cập thức cước cân, thủy bình, táo quán, nhược sở khất thực năng tận thực giả, tiện tận thực chi; nhược hữu dư giả, khí thịnh phú cử. Thực ngật thu bát, táo tẩy thủ túc, dĩ ni-sư-đàn trước ư kiên thượng, nhập thất yến tọa. Nhược bỉ khất thực hữu hậu hoàn giả, năng tận thực giả, diệc tận thực chi, nhược bất túc giả, thủ tiền dư thực, túc nhi thực chi. Nhược hữu dư giả, tiện tả trước tịnh địa, cập vô trùng thủy trung, thủ bỉ thực khí, tịnh tẩy thức dĩ, cử trước nhất diện, thu quyển sàng tịch, liễm tẩy túc đặng, thu thức cước cân, cử tẩy túc khí, cập thủy bình, táo quán, tảo sái thực đường, phẩn trừ tịnh dĩ, thu cử y bát, táo tẩy thủ túc, dĩ ni-sư-đàn trước ư kiên thượng, nhập thất yến tọa. Bỉ tôn giả đẳng chí ư bô thời, nhược hữu tiên tùng yến tọa khởi giả, kiến thủy bình, táo quán không vô hữu thủy, tiện trì hành thủ, nhược năng thắng giả, tiện cử trì lai, an trước nhất diện; nhược bất năng thắng, tắc tiện dĩ thủ chiêu nhất Tỳ-kheo, lưỡng nhân cộng cử, trì trước nhất diện, các bất tương ngữ, các bất tương vấn. Bỉ tôn giả đẳng ngũ nhật nhất tập, hoặc cộng thuyết pháp, hoặc thánh mặc nhiên.</p>
 <p class="viet">Khi ấy, Đức Thế Tôn từ rừng Hộ tự mang y cầm bát đi đến rừng Ban-na-mạn-xà-tự. Bấy giờ có ba thiện nam tử trú trong rừng Ban-na-mạn-xà-tự, là Tôn giả A-na-luật-đà, Tôn giả Nan-đề, Tôn giả Kim-tì-la. Các Tôn giả ấy sống như vầy: Nếu ai khất thực trở về trước, người đó trải giường, múc nước để rửa chân, để sẵn chậu, đặt sẵn đòn rửa chân và khăn lau chân, lu nước uống. Nếu những gì khất thực có thể dùng hết thì dùng hết, nếu còn dư thì đổ vào hủ đậy kín cất. Ăn xong, dọn bát, cất, rửa tay chân, lấy ni-sư-đàn vắt lên vai, vào thất tĩnh tọa. Ai khất thực về sau, nếu dùng hết thì dùng, nếu thiếu thì lấy đồ ăn khất thực được của người trước dùng cho đủ. Nếu dư thì đổ vào đất sạch hay nước không có trùng, rồi đem bình bát rửa sạch, lau khô và cất vào một góc, thu dọn giường chiếu, dẹp đòn rửa chân và lu nước uống, ghè nước rửa tay và quét dọn nhà ăn. Sau khi tẩy sạch những rác bẩn ấy thì thu xếp y bát, rửa tay chân, lấy ni-sư-đàn vắt lên vai, vào thất tĩnh tọa. Đến lúc xế, các Tôn giả ấy, nếu có vị nào từ chỗ tĩnh tọa dậy trước, thấy lu nước uống và ghè nước rửa tay trống rỗng, không có nước, thì mang đi lấy. Nếu xách về nổi thì xách đến để một góc, nếu xách không nổi thì lấy tay vẫy một Tỳ-kheo nữa, mỗi người khiêng một bên, không ai nói chuyện với nhau. Các Tôn giả ấy cứ năm ngày tụ tập lại một lần, cùng nhau bàn về pháp và im lặng theo pháp bậc Thánh.</p>
-<span class="kinh-cite">MA 72 - T26 0536a17–0536b07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0536a17–0536b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Người giữ rừng ngăn Thế Tôn
@@ -317,7 +317,7 @@ Người giữ rừng đón đường quở ngăn: "Sa-môn chớ vào, ba vị 
 <p class="han">於是，守林人遙見世尊來，逆訶止曰：「沙門！沙門！莫入此林。所以者何？今此林中有三族姓子，尊者阿那律陀、尊者難提、尊者金毘羅，彼若見汝，或有不可。」世尊告曰：「汝守林人！彼若見我，必可，無不可。」於是，尊者阿那律陀遙見世尊來，即訶彼曰：「汝守林人！莫訶世尊。汝守林人！莫止善逝。所以者何？是我尊來，我善逝來。」尊者阿那律陀出迎世尊，攝佛衣鉢，尊者難提為佛敷床，尊者金毘羅為佛取水。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, thủ lâm nhân dao kiến Thế Tôn lai, nghịch ha chỉ viết: “Sa-môn! Sa-môn! Mạc nhập thử lâm. Sở dĩ giả hà? Kim thử lâm trung hữu tam tộc tính tử, tôn giả A-na-luật đà, Tôn giả Nan-đề, tôn giả kim tỳ la, bỉ nhược kiến nhữ, hoặc hữu bất khả.” Thế Tôn cáo viết: “Nhữ thủ lâm nhân! Bỉ nhược kiến ngã, tất khả, vô bất khả.” Ư thị, tôn giả A-na-luật đà dao kiến Thế Tôn lai, tức ha bỉ viết: “Nhữ thủ lâm nhân! Mạc ha Thế Tôn. Nhữ thủ lâm nhân! Mạc chỉ Thiện Thệ. Sở dĩ giả hà? Thị ngã tôn lai, ngã Thiện Thệ lai.” Tôn giả A-na-luật đà xuất nghênh Thế Tôn, nhiếp Phật y bát, Tôn giả Nan-đề vi Phật phu sàng, tôn giả kim tỳ la vi Phật thủ thủy.</p>
 <p class="viet">Bấy giờ, người giữ rừng trông thấy Đức Thế Tôn từ xa đi đến, bèn đón và quở ngăn rằng:<br>“Sa-môn! Sa-môn chớ vào rừng này. Vì sao? Nay trong rừng này có ba thiện nam tử, đó là Tôn giả A-na-luật-đà, Tôn giả Nan-đề và Tôn giả Kim-tì-la. Các vị ấy trông thấy Sa-môn, chắc họ không vừa ý”.<br>Đức Thế Tôn bảo rằng:<br>“Này người giữ rừng, các vị kia nếu thấy Ta, chắc chắn không có gì không vừa ý”.<br>Ngay lúc đó, Tôn giả A-na-luật-đà, từ xa trông thấy Đức Thế Tôn đi đến, liền quở trách người kia:<br>“Này người giữ rừng, chớ ngăn cản Đức Thế Tôn. Này người giữ rừng, chớ ngăn cản Đức Thiện Thệ đang đi đến. Vì sao? Vì đó là Tôn sư của tôi đến! Là Đức Thiện Thệ của tôi đến!”<br>Tôn giả A-na-luật-đà ra nghênh đón Đức Thế Tôn, đỡ y bát của Ngài. Tôn giả Nan-đề trải giường cho Đức Phật. Tôn giả Kim-tì-la lấy nước cho Ngài.</p>
-<span class="kinh-cite">MA 72 - T26 0536b07–b17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0536b07–b17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Hỏi an ổn: bỏ tâm mình theo tâm bạn
@@ -331,14 +331,14 @@ Người giữ rừng đón đường quở ngăn: "Sa-môn chớ vào, ba vị 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-na-luật đà bạch viết: “Thế Tôn! Ngã tác thị niệm: ‘Ngã hữu thiện lợi, hữu đại công đức, vị ngã dữ như thị phạm hạnh cộng hành.’ Thế Tôn! Ngã thường hướng bỉ phạm hạnh hành từ thân nghiệp, kiến dữ bất kiến, đẳng vô hữu dị, hành từ khẩu nghiệp, hành từ ý nghiệp, kiến dữ bất kiến, đẳng vô hữu dị. Thế Tôn! Ngã tác thị niệm: ‘Ngã kim ninh khả tự xả kỷ tâm, tùy bỉ Chư Hiền tâm.’ Thế Tôn! Ngã tiện tự xả kỷ tâm, tùy bỉ Chư Hiền tâm. Thế Tôn! Ngã vị tằng hữu nhất bất khả tâm. Thế Tôn! Như thị ngã thường an ổn, vô hữu sở phạp.”</p>
 <p class="viet">Khi ấy, Đức Thế Tôn sau khi rửa chân xong, ngồi lên chỗ mà Tôn giả ấy đã trải. Ngồi xong, Ngài hỏi:<br>“Này A-na-luật-đà, ngươi thường an ổn, không có gì thiếu thốn chăng?<br>Tôn giả A-na-luật-đà đáp:<br>“Bạch Thế Tôn, con thường an ổn, không có gì thiếu thốn”.<br>Đức Thế Tôn lại hỏi:<br>“Như thế nào là an ổn, không có gì thiếu thốn?”</p>
 <p class="viet">“Bạch Thế Tôn, con nghĩ rằng, con có thiện lợi, có đại công đức, nghĩa là con được cùng tu hành với các vị đồng phạm hạnh như thế. Bạch Thế Tôn, con thường hướng về các vị đồng phạm hạnh ấy, sống với thân nghiệp từ hòa, trước mặt hay vắng mặt đều như nhau; sống với khẩu nghiệp từ hòa, ý nghiệp từ hòa, trước mặt hay vắng mặt đều như nhau không khác. Bạch Thế Tôn, con nay có thể tự nghĩ rằng: ‘Tự xả bỏ tâm con, tùy thuận tâm Chư Hiền’. Bạch Thế Tôn, con liền xả bỏ tâm con, tùy thuận tâm Chư Hiền. Bạch Thế Tôn, con chưa từng có một điều nào là không vừa lòng. Bạch Thế Tôn, con thường an ổn, không có gì thiếu thốn là như thế”.</p>
-<span class="kinh-cite">MA 72 - T26 0536b17–b28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0536b17–b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Nan-đề và Kim-tì-la - MA 72 ¶109–113</div><div class="kinh-body">
 <p class="han">問尊者難提，答亦如是。復問尊者金毘羅曰：「汝常安隱，無所乏耶？」尊者金毘羅白曰：「世尊！我常安隱，無有所乏。」問曰：「金毘羅！云何安隱，無所乏耶？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vấn Tôn giả Nan-đề, đáp diệc như thị. Phục vấn tôn giả kim tỳ la viết: “Nhữ thường an ổn, vô sở phạp da?” Tôn giả kim tỳ la bạch viết: “Thế Tôn! Ngã thường an ổn, vô hữu sở phạp.” Vấn viết: “Kim tỳ la! Vân hà an ổn, vô sở phạp da?”</p>
 <p class="viet">Đức Thế Tôn hỏi Tôn giả Nan-đề, Tôn giả cũng đáp như thế.<br>Đức Thế Tôn lại hỏi Tôn giả Kim-tì-la:<br>“Ngươi thường an ổn, không có gì thiếu thốn chăng?”<br>Tôn giả Kim-tì-la đáp:<br>“Bạch Thế Tôn, con thường an ổn, không có gì thiếu thốn”.<br>Đức Thế Tôn lại hỏi:<br>“Này Kim-tì-la, thế nào là thường an ổn, không có gì thiếu thốn?”</p>
-<span class="kinh-cite">MA 72 - T26 0536b29–0536c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0536b29–0536c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Như nước với sữa — ánh sáng và sắc rồi biến mất
@@ -352,7 +352,7 @@ Người giữ rừng đón đường quở ngăn: "Sa-môn chớ vào, ba vị 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “A-na-luật đà! Nhữ đẳng bất đạt thử tương, vị tương đắc quang minh nhi kiến sắc giả, bỉ kiến sắc quang minh tầm phục diệt.</p>
 <p class="viet">“Lành thay! Lành thay! A-na-luật-đà, như thế các ngươi thường cùng nhau hòa hợp, an lạc, không tranh, cùng hiệp nhất trong một tâm, một Thầy, như nước với sữa, và có chứng đắc pháp thượng nhân mà sống an lạc thoải mái chăng?”<br>Tôn giả A-na-luật-đà bạch rằng:<br>“Bạch Thế Tôn, chúng con cùng nhau hòa hợp không tranh, cùng hợp nhất trong một tâm, chung một Thầy, như nước với sữa, và có chứng đắc pháp thượng nhân mà sống an lạc thoải mái. Bạch Thế Tôn, chúng con nhận được ánh sáng và rồi thấy sắc. Giây lát, sắc được thấy kia và ánh sáng liền biến mất”.</p>
 <p class="viet">“Này A-na-luật-đà, các ngươi không thấu triệt được tướng ấy; nghĩa là tướng nhận được ánh sáng mà thấy sắc; giây lát, sắc được thấy kia và ánh sáng liền biến mất.</p>
-<span class="kinh-cite">MA 72 - T26 0536c11–c19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0536c11–c19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Khi chưa giác ngộ: tai hoạn đầu tiên là hoài nghi
@@ -363,7 +363,7 @@ Người giữ rừng đón đường quở ngăn: "Sa-môn chớ vào, ba vị 
 <p class="han">阿那律陀！我本未得覺無上正真道時，亦得光明而見色，彼見色光明尋復滅。阿那律陀！我作是念：『我心中有何患，令我失定而滅眼，眼滅已，我本所得光明而見色，彼見色光明尋復滅？』阿那律陀！我行精勤無懈怠，身止住，有正念正智，無有愚癡，得定一心。阿那律陀！我作是念：『我行精勤無懈怠，身止住，有正念正智，無有愚癡，得定一心，若世中無道，我可見可知彼耶？』我心中生此疑患，因此疑患故，便失定而滅眼，眼滅已，我本所得光明而見色，彼見色光明尋復滅。阿那律陀！我今要當作是念：『我心中不生疑患。』阿那律陀！我欲不起此患故，便在遠離獨住，心無放逸，修行精懃，因在遠離獨住，心無放逸，修行精勤故，便得光明而見色，彼見色光明尋復滅。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-na-luật đà! Ngã bản vị đắc giác vô thượng chính chân đạo thời, diệc đắc quang minh nhi kiến sắc, bỉ kiến sắc quang minh tầm phục diệt. A-na-luật đà! Ngã tác thị niệm: ‘Ngã tâm trung hữu hà hoạn, lệnh ngã thất định nhi diệt nhãn, nhãn diệt dĩ, ngã bản sở đắc quang minh nhi kiến sắc, bỉ kiến sắc quang minh tầm phục diệt?’ A-na-luật đà! Ngã hành tinh cần vô giải đãi, thân chỉ trụ, hữu chính niệm chính trí, vô hữu ngu si, đắc định nhất tâm. A-na-luật đà! Ngã tác thị niệm: ‘Ngã hành tinh cần vô giải đãi, thân chỉ trụ, hữu chính niệm chính trí, vô hữu ngu si, đắc định nhất tâm, nhược thế trung vô đạo, ngã khả kiến khả tri bỉ da?’ Ngã tâm trung sinh thử nghi hoạn, nhân thử nghi hoạn cố, tiện thất định nhi diệt nhãn, nhãn diệt dĩ, ngã bản sở đắc quang minh nhi kiến sắc, bỉ kiến sắc quang minh tầm phục diệt. A-na-luật đà! Ngã kim yếu đương tác thị niệm: ‘Ngã tâm trung bất sinh nghi hoạn.’ A-na-luật đà! Ngã dục bất khởi thử hoạn cố, tiện tại viễn ly độc trụ, tâm vô phóng dật, tu hành tinh cần, nhân tại viễn ly độc trụ, tâm vô phóng dật, tu hành tinh cần cố, tiện đắc quang minh nhi kiến sắc, bỉ kiến sắc quang minh tầm phục diệt.</p>
 <p class="viet">“Này A-na-luật-đà, thuở xưa lúc Ta chưa đắc đạo giác ngộ vô thượng chánh chân, cũng nhận được ánh sáng mà thấy sắc. Giây lát, sắc được thấy kia và ánh sáng liền biến mất. A-na-luật-đà, Ta nghĩ: ‘Trong tâm Ta có tai hoạn nào khiến cho Ta mất định mà con mắt diệt; con mắt diệt rồi thì ánh sáng mà trước đó Ta nhận được để thấy sắc, ánh sáng để thấy sắc ấy giây lát liền diệt?’ A-na-luật-đà, Ta hành tinh tấn, không biếng nhác, thân tĩnh chỉ an trú, có chánh niệm chánh trí, không có ngu si, được tĩnh chỉ nhất tâm. Này A-na-luật-đà, Ta nghĩ rằng: ‘Ta hành tinh tấn, không biếng nhác, tĩnh chỉ nơi thân, có chánh niệm chánh trí, an trú, không có si, được định tĩnh nhất tâm. Phải chăng trong đời không có gì để Ta thấy, để Ta biết chăng?’ Trong tâm Ta sanh tai hoạn về hoài nghi ấy. Nhân tai hoạn của hoài nghi ấy nên mất định mà con mắt diệt. Con mắt diệt rồi thì ánh sáng mà trước đó Ta nhận được để thấy sắc, ánh sáng để thấy sắc ấy giây lát liền diệt. A-na-luật-đà, nay Ta nên nghĩ rằng: ‘Trong tâm Ta không sanh tai hoạn của hoài nghi’. A-na-luật-đà, vì Ta muốn không sanh tai hoạn này nên sống cô độc viễn ly, tâm không phóng dật, tu hành tinh tấn. Nhân sống cô độc tại nơi xa vắng, tâm không phóng dật, tu hành tinh tấn nên nhận được ánh sáng mà thấy sắc; nhưng ánh sáng để thấy sắc được ấy giây lát liền biến mất.</p>
-<span class="kinh-cite">MA 72 - T26 0536c19–0537a06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0536c19–0537a06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 (Câu nghi trong Hán là <span class="han">若世中無道，我可見可知彼耶</span> <span class="hanviet-inline">(nhược thế trung vô đạo, ngã khả kiến khả tri bỉ da)</span>; chữ <span class="han">道</span> có thể hiểu là "đạo" — "nếu đời không có đạo…?" — bản Việt dịch "không có gì để Ta thấy, để Ta biết". Cách hiểu chữ này **chưa đối chiếu** với bản dịch khác.)
@@ -385,7 +385,7 @@ Khung ấy, trích nguyên một lần với tai hoạn thứ hai (vô niệm):
 <p class="han">阿那律陀！我復作是念：『我心中有何患，令我失定而滅眼，眼滅已，我本所得光明而見色，彼見色光明尋復滅？』阿那律陀！我復作是念：『我心中生無念患，因此無念患故，便失定而滅眼，眼滅已，我本所得光明而見色，彼見色光明尋復滅。』阿那律陀！我今要當作是念：『我心中不生疑患，亦不生無念患。』阿那律陀！我欲不起此患故，便在遠離獨住，心無放逸，修行精勤，因在遠離獨住，心無放逸，修行精勤故，便得光明而見色，彼見色光明尋復滅。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-na-luật đà! Ngã phục tác thị niệm: ‘Ngã tâm trung hữu hà hoạn, lệnh ngã thất định nhi diệt nhãn, nhãn diệt dĩ, ngã bản sở đắc quang minh nhi kiến sắc, bỉ kiến sắc quang minh tầm phục diệt?’ A-na-luật đà! Ngã phục tác thị niệm: ‘Ngã tâm trung sinh vô niệm hoạn, nhân thử vô niệm hoạn cố, tiện thất định nhi diệt nhãn, nhãn diệt dĩ, ngã bản sở đắc quang minh nhi kiến sắc, bỉ kiến sắc quang minh tầm phục diệt.’ A-na-luật đà! Ngã kim yếu đương tác thị niệm: ‘Ngã tâm trung bất sinh nghi hoạn, diệc bất sinh vô niệm hoạn.’ A-na-luật đà! Ngã dục bất khởi thử hoạn cố, tiện tại viễn ly độc trụ, tâm vô phóng dật, tu hành tinh cần, nhân tại viễn ly độc trụ, tâm vô phóng dật, tu hành tinh cần cố, tiện đắc quang minh nhi kiến sắc, bỉ kiến sắc quang minh tầm phục diệt.</p>
 <p class="viet">“Này A-na-luật-đà, Ta lại nghĩ: ‘Trong tâm Ta có tai hoạn nào khiến cho Ta mất định mà con mắt diệt; con mắt diệt rồi thì ánh sáng mà trước đó Ta nhận được để thấy sắc, ánh sáng để thấy sắc ấy giây lát liền diệt?’ A-na-luật-đà, Ta lại nghĩ: ‘Trong tâm Ta sanh tai hoạn về vô niệm. Nhân tai hoạn của vô niệm này nên mất định mà con mắt diệt; con mắt diệt rồi thì ánh sáng mà trước đó Ta nhận được để thấy sắc, ánh sáng để thấy sắc ấy giây lát liền diệt’. A-na-luật-đà, Ta nay cần phải nghĩ rằng: ‘Trong tâm Ta không sanh tai hoạn về hoài nghi, cũng không sanh tai hoạn về vô niệm’. A-na-luật-đà, Ta muốn không móng khởi tai hoạn này nên sống cô độc tại nơi xa vắng, tâm không phóng dật, tu hành tinh tấn. Nhân sống cô độc tại nơi xa vắng, tâm không phóng dật, tu hành tinh tấn nên nhận được ánh sáng để thấy sắc, ánh sáng để thấy sắc ấy giây lát liền diệt.</p>
-<span class="kinh-cite">MA 72 - T26 0537a06–a17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0537a06–a17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 Các mục dưới đây chỉ trích **phần khác nhau**.
@@ -404,7 +404,7 @@ Các mục dưới đây chỉ trích **phần khác nhau**.
 <p class="han">我心中生身病想患，因此身病想患故，便失定而滅眼，眼滅已，我本所得光明而見色，彼見色光明尋復滅。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã tâm trung sinh thân bệnh tưởng hoạn, nhân thử thân bệnh tưởng hoạn cố, tiện thất định nhi diệt nhãn, nhãn diệt dĩ, ngã bản sở đắc quang minh nhi kiến sắc, bỉ kiến sắc quang minh tầm phục diệt.’</p>
 <p class="viet">‘Trong tâm Ta sanh tai hoạn về thân bệnh tưởng. Nhân tai hoạn của thân bệnh tưởng này nên mất định mà con mắt diệt; con mắt diệt rồi thì ánh sáng mà trước đó Ta nhận được để thấy sắc, ánh sáng để thấy sắc được ấy giây lát liền diệt’.</p>
-<span class="kinh-cite">MA 72 - T26 0537a20–a22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0537a20–a22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 Tưởng về thân có bệnh, nặng nề — khớp với nghĩa *duṭṭhulla* ("thô trọng, khó chịu") của MN128.
@@ -415,7 +415,7 @@ Tưởng về thân có bệnh, nặng nề — khớp với nghĩa *duṭṭhul
 <p class="han">我心中生睡眠患，因此睡眠患故，便失定而滅眼，眼滅已，我本所得光明而見色，彼見色光明尋復滅。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã tâm trung sinh thụy miên hoạn, nhân thử thụy miên hoạn cố, tiện thất định nhi diệt nhãn, nhãn diệt dĩ, ngã bản sở đắc quang minh nhi kiến sắc, bỉ kiến sắc quang minh tầm phục diệt.’</p>
 <p class="viet">‘Trong tâm Ta sanh tai hoạn về thụy miên. Nhân tai hoạn của thụy miên này nên mất định mà con mắt diệt; con mắt diệt rồi thì liền diệt’.</p>
-<span class="kinh-cite">MA 72 - T26 0537b02–b04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0537b02–b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 (Bản Việt đoạn này ghi "con mắt diệt rồi thì liền diệt" — **sót** cụm "ánh sáng mà trước đó Ta nhận được để thấy sắc"; Hán đủ: <span class="han">眼滅已，我本所得光明而見色，彼見色光明尋復滅</span> <span class="hanviet-inline">(nhãn diệt dĩ, ngã bản sở đắc quang minh nhi kiến sắc, bỉ kiến sắc quang minh tầm phục diệt)</span>.)
@@ -428,7 +428,7 @@ Như lực sĩ **bắt con ruồi quá chặt**: ruồi chết ngay.
 <p class="han">我心中生過精勤患，因此過精勤患故，便失定而滅眼，眼滅已，我本所得光明而見色，彼見色光明尋復滅。』阿那律陀！猶如力士捉蠅太急，蠅即便死。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã tâm trung sinh quá tinh cần hoạn, nhân thử quá tinh cần hoạn cố, tiện thất định nhi diệt nhãn, nhãn diệt dĩ, ngã bản sở đắc quang minh nhi kiến sắc, bỉ kiến sắc quang minh tầm phục diệt.’ A-na-luật đà! Do như lực sĩ tróc dăng thái cấp, dăng tức tiện tử.</p>
 <p class="viet">‘Trong tâm Ta sanh tai hoạn về tinh cần thái quá. Nhân tai hoạn của tinh cần thái quá này nên mất định mà con mắt diệt; con mắt diệt rồi thì ánh sáng mà trước đó Ta nhận được để thấy sắc, ánh sáng để thấy sắc ấy giây lát liền diệt’. A-na-luật-đà, cũng như lực sĩ bắt con ruồi quá ngặt, con ruồi liền chết.</p>
-<span class="kinh-cite">MA 72 - T26 0537b13–b16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0537b13–b16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 6. Giải đãi thái quá (<span class="han">太懈怠患</span>) — ảnh dụ bắt ruồi quá lỏng
@@ -439,7 +439,7 @@ Như lực sĩ **bắt con ruồi quá lỏng**: ruồi bay mất.
 <p class="han">我心中生太懈怠患，因此太懈怠患故，便失定而滅眼，眼滅已，我本所得光明而見色，彼見色光明尋復滅。』阿那律陀！猶如力士捉蠅太緩，蠅便飛去。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã tâm trung sinh thái giải đãi hoạn, nhân thử thái giải đãi hoạn cố, tiện thất định nhi diệt nhãn, nhãn diệt dĩ, ngã bản sở đắc quang minh nhi kiến sắc, bỉ kiến sắc quang minh tầm phục diệt.’ A-na-luật đà! Do như lực sĩ tróc dăng thái hoãn, dăng tiện phi khứ.</p>
 <p class="viet">‘Trong tâm Ta sanh tai hoạn về giải đãi thái quá. Nhân tai hoạn của giải đãi thái quá này nên mất định mà con mắt diệt; con mắt diệt rồi thì ánh sáng mà trước đó Ta nhận được để thấy sắc, ánh sáng để thấy sắc ấy giây lát liền diệt’. A-na-luật-đà, cũng như lực sĩ bắt con ruồi quá hoãn, con ruồi bèn bay mất.</p>
-<span class="kinh-cite">MA 72 - T26 0537b29–0537c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0537b29–0537c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 7. Sợ hãi (<span class="han">恐怖患</span>) — ảnh dụ oán tặc bốn phía
@@ -450,7 +450,7 @@ Như người đi đường, **oán tặc từ bốn phía** kéo đến: kinh h
 <p class="han">我心中生恐怖患，因此恐怖患故，便失定而滅眼，眼滅已，我本所得光明而見色，彼見色光明尋復滅。』阿那律陀！猶如人行道，四方有怨賊來，彼人見已，畏懼恐怖，舉身毛竪。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã tâm trung sinh khủng bố hoạn, nhân thử khủng bố hoạn cố, tiện thất định nhi diệt nhãn, nhãn diệt dĩ, ngã bản sở đắc quang minh nhi kiến sắc, bỉ kiến sắc quang minh tầm phục diệt.’ A-na-luật đà! Do như nhân hành đạo, tứ phương hữu oán tặc lai, bỉ nhân kiến dĩ, úy cụ khủng bố, cử thân mao thụ.</p>
 <p class="viet">‘Trong tâm Ta sanh tai hoạn về sợ hãi. Nhân tai hoạn của sợ hãi này nên mất định mà con mắt diệt; con mắt diệt rồi thì ánh sáng mà trước đó Ta nhận được để thấy sắc, ánh sáng để thấy sắc ấy giây lát liền diệt’. A-na-luật-đà, cũng như một người đang đi đường, kẻ thù từ bốn phía kéo đến; người kia thấy vậy, kinh khủng sợ hãi, toàn thân lông tóc dựng đứng.</p>
-<span class="kinh-cite">MA 72 - T26 0537c16–c20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0537c16–c20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 8. Hỷ duyệt (<span class="han">喜悅患</span>) — ảnh dụ bốn kho báu
@@ -461,7 +461,7 @@ Như người tìm **một** kho báu mà bỗng được **bốn** kho: vui m�
 <p class="han">我心中生喜悅患，因此喜悅患故，便失定而滅眼，眼滅已，我本所得光明而見色，彼見色光明尋復滅。』阿那律陀！猶若如人本求一寶藏，頓得四寶藏，彼見已，便生悅歡喜。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã tâm trung sinh hỷ duyệt hoạn, nhân thử hỷ duyệt hoạn cố, tiện thất định nhi diệt nhãn, nhãn diệt dĩ, ngã bản sở đắc quang minh nhi kiến sắc, bỉ kiến sắc quang minh tầm phục diệt.’ A-na-luật đà! Do nhược như nhân bản cầu nhất bảo tàng, đốn đắc tứ bảo tàng, bỉ kiến dĩ, tiện sinh duyệt hoan hỷ.</p>
 <p class="viet">‘Trong tâm Ta sanh tai hoạn về hỷ duyệt. Nhân tai hoạn của hỷ duyệt này nên mất định mà con mắt diệt; con mắt diệt rồi thì ánh sáng mà trước đó Ta nhận được để thấy sắc, ánh sáng để thấy sắc ấy giây lát liền diệt’. A-na-luật-đà, cũng như người đi tìm một kho báu; bỗng nhiên được cả bốn kho báu; thấy như vậy rồi, người ấy sanh hỷ duyệt.</p>
-<span class="kinh-cite">MA 72 - T26 0538a03–a07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0538a03–a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 9. Tâm tự cao (<span class="han">自高心患</span>)
@@ -470,7 +470,7 @@ Như người tìm **một** kho báu mà bỗng được **bốn** kho: vui m�
 <p class="han">我心中生自高心患，因此自高心患故，便失定而滅眼，眼滅已，我本所得光明而見色，彼見色光明尋復滅。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã tâm trung sinh tự cao tâm hoạn, nhân thử tự cao tâm hoạn cố, tiện thất định nhi diệt nhãn, nhãn diệt dĩ, ngã bản sở đắc quang minh nhi kiến sắc, bỉ kiến sắc quang minh tầm phục diệt.’</p>
 <p class="viet">‘Trong tâm Ta sanh tai hoạn về tâm tự cao. Nhân tai hoạn của tâm tự cao này nên mất định mà con mắt diệt; con mắt diệt rồi thì ánh sáng mà Ta nhận được để thấy sắc, giây lát sắc được thấy sắc và ánh sáng ấy liền diệt’.</p>
-<span class="kinh-cite">MA 72 - T26 0538a20–a23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0538a20–a23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 10. Đa dạng tưởng (<span class="han">若干想患</span>)
@@ -479,7 +479,7 @@ Như người tìm **một** kho báu mà bỗng được **bốn** kho: vui m�
 <p class="han">我心中生若干想患，因此若干想患故，便失定而滅眼，眼滅已，我本所得光明而見色，彼見色光明尋復滅。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã tâm trung sinh nhược can tưởng hoạn, nhân thử nhược can tưởng hoạn cố, tiện thất định nhi diệt nhãn, nhãn diệt dĩ, ngã bản sở đắc quang minh nhi kiến sắc, bỉ kiến sắc quang minh tầm phục diệt.’</p>
 <p class="viet">‘Trong tâm Ta sanh tai hoạn về đa dạng tưởng. Nhân tai hoạn của đa dạng tưởng này nên mất định mà con mắt diệt; con mắt diệt rồi thì ánh sáng mà trước đó Ta nhận được để thấy sắc, ánh sáng để thấy sắc ấy giây lát liền diệt’.</p>
-<span class="kinh-cite">MA 72 - T26 0538b04–b07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0538b04–b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 11. Không quán sắc (<span class="han">不觀色患</span>) — lần này ánh sáng không tắt nữa
@@ -492,14 +492,14 @@ Tai hoạn cuối: tâm **không quán sắc**. Điểm riêng: sau khi đoạn 
 <p class="han">修行精勤故，便得光明而見色。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tu hành tinh cần cố, tiện đắc quang minh nhi kiến sắc.</p>
 <p class="viet">‘Trong tâm Ta sanh tai hoạn về không quán sắc. Nhân tai hoạn của không quán sắc này nên mất định mà con mắt diệt; con mắt diệt rồi thì ánh sáng mà trước đó Ta nhận được để thấy sắc, ánh sáng để thấy sắc ấy giây lát liền diệt’.</p>
-<span class="kinh-cite">MA 72 - T26 0538b18–b28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0538b18–b28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 Lưu ý bản dịch ¶127: bản Việt kết đoạn này vẫn ghi "…nên nhận được để thấy sắc, ánh sáng để thấy sắc ấy **giây lát liền diệt**" — thêm vế "liền diệt" **không có** trong Hán, và (như ¶126) **sót** chữ "ánh sáng" ở vế "nhận được [ánh sáng] để thấy sắc".
 
 ### Bảng tổng hợp mười một tai hoạn
 
-| # | Hán | Bản Việt (Tuệ Sỹ) | Ảnh dụ | Tương ứng MN128 |
+| # | Hán | Bản Việt (HT. Thích Tuệ Sỹ) | Ảnh dụ | Tương ứng MN128 |
 |---|-----|---------------|-------------------|---|
 | 1 | <span class="han">疑患</span> <span class="hanviet-inline">(nghi hoạn)</span> | hoài nghi | — | *vicikicchā* (1) |
 | 2 | <span class="han">無念患</span> <span class="hanviet-inline">(vô niệm hoạn)</span> | vô niệm | — | *amanasikāra* (2) |
@@ -523,7 +523,7 @@ Với từng tai hoạn — nghi, vô niệm, thân bệnh tưởng, thụy miê
 <p class="han">若我心生疑患，彼得心清淨，無念、身病想、睡眠、太精勤、太懈怠、恐怖、喜悅、高心、生若干想、不觀色心患，彼得心清淨。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ngã tâm sinh nghi hoạn, bỉ đắc tâm thanh tịnh, vô niệm, thân bệnh tưởng, thụy miên, thái tinh cần, thái giải đãi, khủng bố, hỷ duyệt, cao tâm, sinh nhược can tưởng, bất quán sắc tâm hoạn, bỉ đắc tâm thanh tịnh.”</p>
 <p class="viet">“Này A-na-luật-đà, nếu tâm Ta sanh tai hoạn về nghi, đối với tai hoạn đó, tâm được thanh tịnh. Nếu sanh tai hoạn về vô niệm, về bệnh tưởng của thân, về thụy miên, về tinh cần thái quá, giải đãi thái quá, về sợ hãi, về hỷ duyệt, về tâm tự cao, về đa dạng tưởng, về tâm không quán sắc, đối với những tai hoạn đó, tâm được thanh tịnh.</p>
-<span class="kinh-cite">MA 72 - T26 0538b29–0538c02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0538b29–0538c02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ba định chuyển hướng qua lại
@@ -540,7 +540,7 @@ Rồi Đức Phật tu học **ba định**: **có tầm có tứ** (<span class
 <p class="han">我當修學三定，修學有覺有觀定，修學無覺少觀定，修學無覺無觀定。』阿那律陀！我便修學三定，修學有覺有觀定，修學無覺少觀定，修學無覺無觀定；若我修學有覺有觀定者，心便順向無覺少觀定，如是我必不失此智見。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã đương tu học tam định, tu học hữu giác hữu quán định, tu học vô giác thiểu quán định, tu học vô giác vô quán định.’ A-na-luật đà! Ngã tiện tu học tam định, tu học hữu giác hữu quán định, tu học vô giác thiểu quán định, tu học vô giác vô quán định; nhược ngã tu học hữu giác hữu quán định giả, tâm tiện thuận hướng vô giác thiểu quán định, như thị ngã tất bất thất thử trí kiến.</p>
 <p class="viet">‘Ta phải tu học về ba định, là tu học về định có tầm có tứ, tu học về định không tầm chỉ tứ, tu học về định tầm giác không tứ’. A-na-luật-đà, Ta liền tu học ba định ấy, là tu học về định có tầm có tứ, tu học về định không tầm chỉ tứ, tu học về định không tầm không tứ. Nếu Ta tu học về định có tầm có tứ thì tâm liền thuận hướng đến định không tầm chỉ tứ, như vậy Ta chắc chắn không mất trí và kiến này.</p>
-<span class="kinh-cite">MA 72 - T26 0538c03–c08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0538c03–c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 Lưu ý bản dịch ¶129: câu đầu bản Việt ghi định thứ ba là "định **tầm giác không tứ**" — **sai**; Hán <span class="han">無覺無觀定</span> <span class="hanviet-inline">(vô giác vô quán định)</span> là "định **không tầm không tứ**" (chính bản Việt câu kế tiếp cũng dịch đúng như vậy).
@@ -549,7 +549,7 @@ Lưu ý bản dịch ¶129: câu đầu bản Việt ghi định thứ ba là "�
 <p class="han">若我修學無覺無觀定者，心便順向有覺有觀定，如是我必不失此智見。阿那律陀！如是我知如是已，竟日、竟夜、竟日夜修學無覺無觀定。阿那律陀！我爾時行此住止行，若我修學無覺無觀定者，心便順向無覺少觀定，如是我不失此智見。阿那律陀！如是我知如是已，竟日、竟夜、竟日夜修學無覺無觀定。阿那律陀！我爾時行此住止行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ngã tu học vô giác vô quán định giả, tâm tiện thuận hướng hữu giác hữu quán định, như thị ngã tất bất thất thử trí kiến. A-na-luật đà! Như thị ngã tri như thị dĩ, cánh nhật, cánh dạ, cánh nhật dạ tu học vô giác vô quán định. A-na-luật đà! Ngã nhĩ thời hành thử trụ chỉ hành, nhược ngã tu học vô giác vô quán định giả, tâm tiện thuận hướng vô giác thiểu quán định, như thị ngã bất thất thử trí kiến. A-na-luật đà! Như thị ngã tri như thị dĩ, cánh nhật, cánh dạ, cánh nhật dạ tu học vô giác vô quán định. A-na-luật đà! Ngã nhĩ thời hành thử trụ chỉ hành.</p>
 <p class="viet">“Này A-na-luật-đà, nếu Ta tu học về định không tầm không tứ, tâm liền thuận hướng đến định có tầm có tứ. Như thế, Ta chắc chắn không mất trí kiến này. Do Ta đã biết như thế, nên suốt ngày suốt đêm, suốt ngày lẫn đêm tu học về định không tầm không tứ. Này A-na-luật-đà, Ta bấy giờ sống trong trạng thái này.</p>
-<span class="kinh-cite">MA 72 - T26 0538c23–0539a02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0538c23–0539a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ánh sáng không sắc, sắc không ánh sáng
@@ -563,7 +563,7 @@ Có lúc Ngài **biết ánh sáng mà không thấy sắc** — vì niệm tư�
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-na-luật đà! Hữu thời ngã kiến sắc nhi bất tri quang minh. A-na-luật đà! Ngã tác thị niệm: ‘Hà nhân hà duyên ngã kiến sắc nhi bất tri quang minh?’ A-na-luật đà! Ngã phục tác thị niệm: ‘Nhược ngã niệm sắc tướng, bất niệm quang minh tương giả, nhĩ thời ngã tri sắc nhi bất tri quang minh.’ A-na-luật đà! Như thị ngã tri như thị dĩ, cánh nhật, cánh dạ, cánh nhật dạ tri sắc nhi bất tri quang minh. A-na-luật đà! Ngã nhĩ thời hành thử trụ chỉ hành.</p>
 <p class="viet">“Này A-na-luật-đà, có lúc Ta nhận biết ánh sáng mà không thấy sắc. A-na-luật-đà, Ta nghĩ rằng: ‘Do nhân nào, do duyên nào Ta nhận biết ánh sáng mà không thấy sắc?’ A-na-luật-đà, Ta lại nghĩ rằng: ‘Nếu Ta niệm tướng của ánh sáng, không niệm tướng của sắc thì bấy giờ Ta nhận biết ánh sáng mà không thấy sắc’. Như vậy, Ta biết như thế rồi nên suốt ngày suốt đêm, suốt ngày lẫn đêm nhận biết ánh sáng mà không thấy sắc. Này A-na-luật-đà, Ta bấy giờ sống trong trạng thái này.</p>
 <p class="viet">“Này A-na-luật-đà, có lúc Ta thấy sắc mà không nhận biết ánh sáng. A-na-luật-đà, Ta nghĩ rằng: ‘Do nhân nào, do duyên nào Ta thấy sắc mà không nhận biết ánh sáng?’ A-na-luật-đà, Ta lại nghĩ rằng: ‘Nếu Ta niệm tướng của sắc mà không niệm tướng của ánh sáng thì bấy giờ Ta nhận biết sắc mà không nhận biết ánh sáng’. Này A-na-luật-đà, Ta biết như thế rồi nên suốt ngày suốt đêm, suốt ngày lẫn đêm Ta nhận biết sắc mà không nhận biết ánh sáng. Này A-na-luật-đà, bấy giờ Ta sống trong trạng thái này.</p>
-<span class="kinh-cite">MA 72 - T26 0539a02–a14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0539a02–a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Ánh sáng hạn chế, ánh sáng rộng lớn
@@ -577,7 +577,7 @@ Có lúc Ngài biết **ánh sáng hạn chế, thấy sắc hạn chế** — v
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-na-luật đà! Hữu thời ngã quảng tri quang minh, diệc quảng kiến sắc. A-na-luật đà! Ngã tác thị niệm: ‘Hà nhân hà duyên ngã quảng tri quang minh, diệc quảng kiến sắc?’ A-na-luật đà! Ngã phục tác thị niệm: ‘Nhược ngã quảng nhập định, quảng nhập định cố, quảng nhãn thanh tịnh, quảng nhãn thanh tịnh cố, ngã quảng tri quang minh, diệc quảng kiến sắc.’ A-na-luật đà! Như thị ngã tri như thị dĩ, cánh nhật, cánh dạ, cánh nhật dạ quảng tri quang minh, diệc quảng kiến sắc. A-na-luật đà! Nhĩ thời ngã hành thử trụ chỉ hành.</p>
 <p class="viet">“Này A-na-luật-đà, có lúc Ta nhận biết ánh sáng hạn chế, cũng thấy sắc hán chế. A-na-luật-đà, Ta liền nghĩ: ‘Do nhân nào, do duyên nào Ta nhận biết được ánh sáng hạn chế, cũng thấy sắc hạn chế?’ Ta lại nghĩ: ‘Nếu Ta nhập định hạn chế; Ta nhập định hạn chế nên nhãn căn thanh tịnh hạn chế. Vì nhãn căn thanh tịnh hạn chế nên Ta nhận biết ánh sáng hạn chế, cũng thấy sắc hạn chết”. A-na-luật-đà, Ta biết như thế rồi nên suốt ngày suốt đêm, suốt ngày lẫn đêm, biết ánh sáng hạn chế và thấy sắc hạn chế. Này A-na-luật-đà, bấy giờ Ta sống trong trạng thái này.</p>
 <p class="viet">“Này A-na-luật-đà, có lúc Ta nhận biết ánh sáng rộng lớn, cũng thấy sắc rộng lớn. A-na-luật-đà, Ta nghĩ rằng: ‘Do duyên nào, do nhân nào Ta nhận biết ánh sáng rộng lớn, cũng thấy ánh sáng rộng lớn’. Ta lại nghĩ: ‘Nếu Ta nhập định rộng lớn, nhờ nhập định rộng lớn nên nhãn căn thanh tịnh rộng lớn. Nhờ nhãn căn thanh tịnh rộng lớn nên Ta nhận biết ánh sáng rộng lớn, cũng thấy sắc rộng lớn’. A-na-luật-đà, Ta biết như thế rồi nên suốt ngày suốt đêm, suốt ngày lẫn đêm biết ánh sáng rộng lớn, cũng thấy sắc rộng lớn. Này A-na-luật-đà, bấy giờ Ta sống trong trạng thái này.</p>
-<span class="kinh-cite">MA 72 - T26 0539a15–a28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0539a15–a28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 (Bản Việt ¶134 có lỗi gõ "sắc hán chế", "sắc hạn chết"; ¶135 câu hỏi ghi "cũng thấy **ánh sáng** rộng lớn" — Hán <span class="han">亦廣見色</span> <span class="hanviet-inline">(diệc quảng kiến sắc)</span> là "cũng thấy **sắc** rộng lớn".)
@@ -600,7 +600,7 @@ Trí kiến thanh tịnh, sáng suốt vô cùng, tinh cần tu đạo phẩm, N
 <p class="han">若我心中生疑患，彼得心清淨，無念、身病想、睡眠、太精勤、太懈怠、恐怖、喜悅、高心，生若干想，不觀色心患。彼得心清淨，有覺有觀定修學極修學，無覺少觀定修學極修學，無覺無觀定修學極修學，一向定修學極修學，雜定修學極修學，少定修學極修學，廣無量定修學極修學。我生知見極明淨，趣向定住，精勤修道品，生已盡，梵行已立，所作已辦，不更受有，知如真。阿那律陀！爾時我行此住止行。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ngã tâm trung sinh nghi hoạn, bỉ đắc tâm thanh tịnh, vô niệm, thân bệnh tưởng, thụy miên, thái tinh cần, thái giải đãi, khủng bố, hỷ duyệt, cao tâm, sinh nhược can tưởng, bất quán sắc tâm hoạn. Bỉ đắc tâm thanh tịnh, hữu giác hữu quán định tu học cực tu học, vô giác thiểu quán định tu học cực tu học, vô giác vô quán định tu học cực tu học, nhất hướng định tu học cực tu học, tạp định tu học cực tu học, thiểu định tu học cực tu học, quảng vô lượng định tu học cực tu học. Ngã sinh tri kiến cực minh tịnh, thú hướng định trụ, tinh cần tu đạo phẩm, sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh thọ hữu, tri như chân. A-na-luật đà! Nhĩ thời ngã hành thử trụ chỉ hành.”</p>
 <p class="viet">“Này A-na-luật-đà, nếu trong tâm ta sanh tai hoạn về nghi, đối với tai hoạn ấy trong tâm Ta đã đoạn trừ, được thanh tịnh. Với vô niệm, thân bệnh tưởng, thụy miên, tinh cần thái quá, giải đãi thái quá, sợ hãi, hỷ duyệt, tâm tự cao, đa dạng tưởng, và sanh tai hoạn về không quán sắc, đối với những tai hoạn ấy tâm được thanh tịnh. Tu học, cực tu học về định có tầm có tứ; tu học, cực tu học về định không tầm ít tứ; tu học, cực tu học về định không tầm không tứ; tu học, cực tu học về định thuần nhất; tu học, cực tu học về định hỗn hợp; tu học, cực tu học về định hạn chế; tu học, cực tu học về định rộng vô lượng. Ta có trí và kiến thanh tịnh, sáng suốt vô cùng, hướng đến an trú vào định, tinh cần tu tập đạo phẩm, biết như thật rằng: ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’. Này A-na-luật-đà, bấy giờ Ta thực hành trụ chỉ ấy”.</p>
-<span class="kinh-cite">MA 72 - T26 0539a28–0539b08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0539a28–0539b08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -609,7 +609,7 @@ Trí kiến thanh tịnh, sáng suốt vô cùng, tinh cần tu đạo phẩm, N
 <p class="han">佛說如是。尊者阿那律陀、尊者難提、尊者金毘羅聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Tôn giả A-na-luật đà, Tôn giả Nan-đề, tôn giả kim tỳ la văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Phật thuyết như vậy. Tôn giả A-na-luật-đà, Tôn giả Nan-đề, Tôn giả Kim-tì-la sau khi nghe những lời Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 72 - T26 0539b08–b10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 72 - T26 0539b08–b10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma72/vi/tue_sy" target="_blank" rel="noopener">ma72/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -652,7 +652,7 @@ Giống nhau ở khung lớn (Kosambī tranh cãi → Phật ra đi → Bhagu �
 ## Nguồn tham khảo
 
 - Hán — Trung A-hàm 72 <span class="han">長壽王本起經</span> <span class="hanviet-inline">(Trường Thọ Vương bản khởi kinh)</span> (Taishō T26, tr. 532c10–539b10): [ma72/lzh/taisho (SuttaCentral)](https://suttacentral.net/ma72/lzh/taisho)
-- Việt — Tuệ Sỹ: [ma72/vi/tue_sy (SuttaCentral)](https://suttacentral.net/ma72/vi/tue_sy). (Dòng ghi dịch giả cuối bản Việt trên SuttaCentral ghi nhầm "KINH TRƯỜNG A-HÀM"; nội dung là Trung A-hàm.)
+- Việt — HT. Thích Tuệ Sỹ: [ma72/vi/tue_sy (SuttaCentral)](https://suttacentral.net/ma72/vi/tue_sy). (Dòng ghi dịch giả cuối bản Việt trên SuttaCentral ghi nhầm "KINH TRƯỜNG A-HÀM"; nội dung là Trung A-hàm.)
 - Danh mục tương đương: [parallels ma72 (SuttaCentral)](https://suttacentral.net/ma72)
 - Bản Pāḷi song tạng: [MN128 — Kinh Tùy Phiền Não](/blog/mn128-kinh-tuy-phien-nao/) · [mn128 (SuttaCentral)](https://suttacentral.net/mn128)
 - Luật tạng Pāḷi, *Mahāvagga* X (*Kosambakakkhandhaka*) — truyện Dīghīti/Dīghāvu (thứ cấp, chưa đối chiếu bản gốc).

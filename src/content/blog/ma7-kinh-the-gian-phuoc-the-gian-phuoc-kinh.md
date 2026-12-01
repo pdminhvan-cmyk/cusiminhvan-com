@@ -14,7 +14,7 @@ faq:
   - { q: "Vì sao trong kinh chỉ thấy phước thứ nhất, hai, ba rồi đến thứ bảy?", a: "Bản Hán T26 trên CBETA và bản Việt của Tuệ Sỹ đều chỉ kê phước thứ nhất, thứ hai, thứ ba rồi nói ngay phước thứ bảy, ở cả hai nhóm thế gian và xuất thế gian. Các phước thứ tư đến thứ sáu không có trong văn bản." }
   - { q: "MA7 có kinh tương đương bên Pāḷi không?", a: "Theo dữ liệu /api/parallels của SuttaCentral, MA7 không có kinh tương đương nào được ghi, cả trong Trung Bộ lẫn các bộ Pāḷi khác." }
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ đăng trên SuttaCentral (ma7/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 2. Bài chỉ trích từng đoạn, có ghi trang." }
-source: "CBETA T26 (Trung A-hàm), quyển 2, kinh số 7 + bản Việt Tuệ Sỹ trên SuttaCentral"
+source: "CBETA T26 (Trung A-hàm), quyển 2, kinh số 7 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm kế tiếp, phẩm Nghiệp tương ứng: [MA11 - Kinh Diêm Dụ](/blo
 
 Kinh trước, [MA5 - Kinh Mộc Tích Dụ](/blog/ma5-kinh-moc-tich-du-moc-tich-du-kinh/), nói về người xuất gia nhận của tín thí. MA7 nói về phía người cho: thí chủ có lòng tin được phước gì khi cúng dường chúng Tăng. Cuối kinh, bản Hán ghi <span class="han">世間福經第七竟</span> <span class="hanviet-inline">(thế gian phước kinh đệ thất cánh)</span>, kèm số chữ chín trăm chín mươi ba.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 <div class="kinh"><div class="kinh-head">Câu hỏi của Tôn giả Chu-na và phước thứ nhất - MA 7 ¶1-3</div><div class="kinh-body">
 <p class="han">我聞如是：</p>
@@ -50,7 +50,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">Thế Tôn nói:</p>
 <p class="viet">“Có thể, này Châu-na! Có bảy loại phước thế gian, có phước hựu lớn, có quả báo lớn, có danh dự lớn, có công đức lớn. Những gì là bảy?</p>
 <p class="viet">“Này Châu-na, có thiện gia nam tử hay thiện gia nữ tử có tín tâm cúng thí phòng xá, nhà gác cho đại chúng Tỳ-kheo. Đó là loại phước thế gian thứ nhất, có phước hựu lớn, có quả báo lớn, có danh dự lớn, có công đức lớn.</p>
-<span class="kinh-cite">MA 7 - T26 0427c26–0428a05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma7/vi/tue_sy" target="_blank" rel="noopener">ma7/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
+<span class="kinh-cite">MA 7 - T26 0427c26–0428a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma7/vi/tue_sy" target="_blank" rel="noopener">ma7/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
 </div></div>
 
 ## Bảy phước thế gian
@@ -75,7 +75,7 @@ Mỗi phước kết bằng cùng một câu: <span class="han">得大福祐，�
 <p class="viet">“Lại nữa, Châu-na, có thiện gia nam tử hay thiện gia nữ tử có tín tâm, ở trong các phòng xá, thường xuyên cúng thí Chúng Tăng cháo buổi sáng, thức ăn buổi trưa, lại cung cấp người làm vườn để sai bảo; hoặc gió, mưa, tuyết, lạnh, tự mình thân đến khu vườn mà cúng thí chu cấp thêm. Các Tỳ-kheo sau khi ăn, không lo gió, mưa, tuyết lạnh khiến y phục bị ướt át, mà ngày đêm yên vui, tư duy thiền tọa vắng lặng. Châu-na, đó là loại thế gian phước thứ bảy, có phước hựu lớn, có quả báo lớn, có danh dự lớn, có công đức lớn.</p>
 <p class="viet">“Châu-na, có thiện gia nam tử hay thiện gia nữ tử có tín tâm, nếu đã tạo được bảy loại phước thế gian này rồi, hoặc đi, hoặc đến, hoặc đứng, hoặc ngồi, hoặc ngủ, hoặc thức, hoặc ngày, hoặc đêm, phước đức ấy thường xuyên phát sinh, càng lúc càng thêm, càng lúc càng rộng.</p>
 <p class="viet">“Châu-na, ví như nước sông Hằng-già từ nguồn chảy ra, tuôn vào đại hải, ở vào khoảng giữa càng lúc càng sâu, càng lúc càng rộng.</p>
-<span class="kinh-cite">MA 7 - T26 0428a11–a21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma7/vi/tue_sy" target="_blank" rel="noopener">ma7/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
+<span class="kinh-cite">MA 7 - T26 0428a11–a21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma7/vi/tue_sy" target="_blank" rel="noopener">ma7/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
 </div></div>
 
 Bản Việt dịch <span class="han">周那</span> <span class="hanviet-inline">(chu-na)</span> là Châu-na; bài này ghi theo âm Hán-Việt là Chu-na.
@@ -91,7 +91,7 @@ Bản Việt dịch <span class="han">周那</span> <span class="hanviet-inline"
 <p class="viet">“Bạch Thế Tôn, Thế Tôn có thể thi thiết phước xuất thế gian được chăng?</p>
 <p class="viet">Thế Tôn bảo rằng:</p>
 <p class="viet">“Có thể được, Châu-na. Lại có bảy loại phước xuất thế gian, có phước hựu lớn, có quả báo lớn, có danh dự lớn, có công đức lớn. Những gì là bảy? Châu-na, có thiện gia nam tử hay thiện gia nữ tử có tín tâm, nghe Như Lai hoặc đệ tử Như Lai đang trú ở nơi nào đó. Sau khi nghe, liền hoan hỷ, trong lòng rất phấn khởi. Châu-na, đó là loại phước xuất thế gian thứ nhất, có phước hựu lớn, có quả báo lớn, có danh dự lớn, có công đức lớn.</p>
-<span class="kinh-cite">MA 7 - T26 0428a24–b03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma7/vi/tue_sy" target="_blank" rel="noopener">ma7/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
+<span class="kinh-cite">MA 7 - T26 0428a24–b03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma7/vi/tue_sy" target="_blank" rel="noopener">ma7/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
 </div></div>
 
 Nhóm xuất thế gian cũng chỉ kê thứ nhất, thứ hai, rồi thứ bảy:
@@ -107,7 +107,7 @@ Nhóm xuất thế gian cũng chỉ kê thứ nhất, thứ hai, rồi thứ b�
 <p class="han">聞如來、如來弟子已從彼至此，聞已歡喜，極懷踊躍，以清淨心躬往奉見，禮敬供養，既供養已，受三自歸於佛、法及比丘眾，而受禁戒。周那！是謂第七出世間福，得大福祐，得大果報，得大名譽，得大功德。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Văn Như Lai, Như Lai đệ tử dĩ tùng (thung, tung, tòng, túng, tụng) bỉ chí thử, văn dĩ hoan hỷ, cực hoài dũng dược, dĩ thanh tịnh tâm cung vãng phụng kiến (hiện), lễ kính cúng (cung) dưỡng (dượng, dường), ký cúng dưỡng dĩ, thọ tam tự quy ư Phật, pháp cập Tỳ-kheo chúng, nhi thọ cấm giới. Chu-na! Thị vị đệ thất xuất thế gian phước, đắc đại phúc hựu, đắc đại quả báo, đắc đại danh dự, đắc đại công đức.</p>
 <p class="viet">Với tâm thanh tịnh, tự thân tới thăm viếng, lễ kính, cúng dường. Sau khi cúng dường, thọ pháp ba tự quy, đối với Phật, Pháp và Chúng Tỳ-kheo mà thọ giới cấm. Châu-na, đó là loại phước xuất thế gian thứ bảy, có phước hựu lớn, có quả báo lớn, có danh dự lớn, có công đức lớn.</p>
-<span class="kinh-cite">MA 7 - T26 0428b07–b12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma7/vi/tue_sy" target="_blank" rel="noopener">ma7/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
+<span class="kinh-cite">MA 7 - T26 0428b07–b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma7/vi/tue_sy" target="_blank" rel="noopener">ma7/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
 </div></div>
 
 Ở phước thứ bảy, bản Hán viết <span class="han">已從彼至此</span> <span class="hanviet-inline">(dĩ tùng (thung, tung, tòng, túng, tụng) bỉ chí thử)</span> (đã từ nơi kia đến đây), còn câu tương ứng trong [bản Việt của Tuệ Sỹ](https://suttacentral.net/ma7/vi/tue_sy) là "sẽ từ nơi kia đến đây", giống phước thứ hai.
@@ -138,7 +138,7 @@ Sau ví dụ năm con sông lớn của châu Diêm-phù chảy vào biển, Đ�
 <p class="viet">Đưa đến cõi lành,</p>
 <p class="viet">Cũng như nước sông</p>
 <p class="viet">Tuôn về biển rộng.</p>
-<span class="kinh-cite">MA 7 - T26 0428b24–c04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma7/vi/tue_sy" target="_blank" rel="noopener">ma7/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
+<span class="kinh-cite">MA 7 - T26 0428b24–c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma7/vi/tue_sy" target="_blank" rel="noopener">ma7/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
 </div></div>
 
 ## Giải thích
@@ -159,7 +159,7 @@ Sau ví dụ năm con sông lớn của châu Diêm-phù chảy vào biển, Đ�
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Ma-ha Chu-na](/tra-cuu/mahacunda/)
 - **Địa danh:** [Kosambī (Câu-xá-di)](/tra-cuu/kosambi/)
 - **Thuật ngữ:** [Bố thí](/tra-cuu/bo-thi/) · [Ruộng phước](/tra-cuu/phuoc-dien/) · [Tam quy y](/tra-cuu/tam-quy-y/) · [Tín](/tra-cuu/tin-saddha/) · [Công đức](/tra-cuu/cong-duc/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-3=Mở đầu và phước 1 (trích), ¶4-5=phước 2-3 (bảng), ¶6=phước 7 (trích), ¶7-9=phước sinh liên tục, ví dụ sông Hằng (trích), ¶10-12=câu hỏi xuất thế, phước 1 (trích), ¶13=phước 2 (bảng), ¶14=phước 7 (trích), ¶15-17=phước không đếm được, năm sông (tóm), ¶18-19=bài tụng (trích), ¶20=kết -->
@@ -169,6 +169,6 @@ Sau ví dụ năm con sông lớn của châu Diêm-phù chảy vào biển, Đ�
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 2, kinh số 7: [CBETA T0026_002](https://cbetaonline.dila.edu.tw/zh/T0026_002)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma7/vi/tue_sy](https://suttacentral.net/ma7/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma7/vi/tue_sy](https://suttacentral.net/ma7/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma7](https://suttacentral.net/ma7)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

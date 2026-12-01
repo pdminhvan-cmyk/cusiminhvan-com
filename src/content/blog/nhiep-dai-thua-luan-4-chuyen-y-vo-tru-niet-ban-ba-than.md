@@ -1,7 +1,7 @@
 ---
 title: "Nhiếp Đại thừa luận 4: Chuyển y, Niết-bàn vô trụ và ba thân"
 seoTitle: "Nhiếp Đại thừa luận 4: Niết-bàn vô trụ và ba thân"
-description: "Nhiếp Đại thừa luận của Vô Trước, bài 4: quả đoạn là Niết-bàn vô trụ, chuyển y hạ liệt và quảng đại, sinh tử tức Niết-bàn, cùng ba thân Phật; T1594."
+description: "Nhiếp Đại thừa luận của Bồ-tát Vô Trước, bài 4: quả đoạn là Niết-bàn vô trụ, chuyển y hạ liệt và quảng đại, sinh tử tức Niết-bàn, cùng ba thân Phật; T1594."
 pubDate: 2026-11-30T12:13:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
@@ -13,7 +13,7 @@ faq:
   - { q: "Niết-bàn vô trụ là gì?", a: "Luận định nghĩa quả đoạn của Bồ-tát là Niết-bàn vô trụ: bỏ tạp nhiễm nhưng không bỏ sinh tử, lấy sự chuyển y của y tha khởi làm tướng. Chuyển y là khi đối trị khởi lên thì bỏ phần tạp nhiễm, được phần thanh tịnh." }
   - { q: "Chuyển y hạ liệt và quảng đại khác nhau thế nào?", a: "Hạ liệt là của Thanh văn, chỉ thông đạt nhân vô ngã, một mực quay lưng và bỏ sinh tử. Quảng đại là của Bồ-tát, thông đạt thêm pháp vô ngã, thấy sinh tử là tịch tĩnh, dù đoạn tạp nhiễm mà không bỏ sinh tử." }
   - { q: "Ba thân Phật trong luận là gì?", a: "Tự tánh thân là pháp thân, chỗ nương để tự tại với mọi pháp; thọ dụng thân nương pháp thân, hiện ở cõi Phật thanh tịnh để thọ niềm vui pháp Đại thừa; biến hóa thân cũng nương pháp thân, thị hiện từ cung trời Đâu-suất xuống sinh, xuất gia, thành đạo, chuyển pháp luân và nhập Niết-bàn." }
-source: "CBETA, T31, no. 1594 (Vô Trước tạo, Huyền Trang dịch) – bản dịch của site"
+source: "CBETA, T31, no. 1594 (Bồ-tát Vô Trước tạo, Ngài Huyền Trang dịch) – bản dịch của site"
 draft: false
 ---
 

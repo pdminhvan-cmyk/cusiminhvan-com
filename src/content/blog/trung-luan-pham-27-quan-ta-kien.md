@@ -12,7 +12,7 @@ faq:
   - { q: "Phẩm Quán tà kiến bàn về những kiến chấp nào?", a: "Hai nhóm: nhóm nương quá khứ (ta đã có hay không có trong quá khứ, thế gian thường hay vô thường) và nhóm nương vị lai (ta sẽ có hay không, thế gian hữu biên hay vô biên). Đây cũng là các câu hỏi mà kinh A-hàm xếp vào vô ký." }
   - { q: "Ví dụ ngọn đèn trong phẩm 27 nói gì?", a: "Năm ấm nối tiếp nhau như ngọn lửa đèn, mỗi lúc một khác mà không đứt. Vì thế không thể nói thế gian có biên giới cố định hay hoàn toàn không có biên giới." }
   - { q: "Kệ cuối Trung luận là kệ gì?", a: "Là kệ đảnh lễ đức Phật Cù-đàm, bậc vì thương xót mà nói pháp để đoạn trừ mọi kiến chấp. Bản Phạn tương ứng là kệ 27.30 Mūlamadhyamakakārikā." }
-source: "CBETA, T30, no. 1564 (Long Thọ tạo, Thanh Mục thích, Cưu-ma-la-thập dịch) · Bản dịch của trang · Phạn văn GRETIL"
+source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản dịch của trang · Phạn văn GRETIL"
 draft: false
 ---
 

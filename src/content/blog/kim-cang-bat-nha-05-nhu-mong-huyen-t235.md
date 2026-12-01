@@ -8,7 +8,7 @@ tags: ["kinh đại thừa", "kim cang", "bát-nhã", "t235", "cưu-ma-la-thập
 work: "Kim Cang Bát-nhã Ba-la-mật Kinh (金剛般若波羅蜜經)"
 heroImage: "/images/posts/dai-thua-kim-cang-05-hero-v3.webp"
 heroAlt: "Kinh Kim Cang Bát-nhã bài 5 — chữ Hán 如夢幻, nhãn Đại Thừa"
-source: "CBETA, T08, no. 235 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
+source: "CBETA, T08, no. 235 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 ---
 
@@ -16,7 +16,7 @@ draft: false
 
 ## Bối cảnh
 
-[Bài 4](/blog/kim-cang-bat-nha-04-cuu-canh-vo-nga-t235/) đi qua câu hỏi được hỏi lại và "tâm ba thời không thể nắm bắt". Phần 20–32 là phần kết, gồm nhiều đoạn ngắn. Phần lớn các ý đã gặp ở những bài trước (không thấy Như Lai qua thân tướng, không có pháp để đắc, phước đức không có tự tánh), nhưng được nói gọn hơn và dẫn tới hai bài kệ — hai bài kệ duy nhất trong bản Cưu-ma-la-thập.
+[Bài 4](/blog/kim-cang-bat-nha-04-cuu-canh-vo-nga-t235/) đi qua câu hỏi được hỏi lại và "tâm ba thời không thể nắm bắt". Phần 20–32 là phần kết, gồm nhiều đoạn ngắn. Phần lớn các ý đã gặp ở những bài trước (không thấy Như Lai qua thân tướng, không có pháp để đắc, phước đức không có tự tánh), nhưng được nói gọn hơn và dẫn tới hai bài kệ — hai bài kệ duy nhất trong bản Ngài Cưu-ma-la-thập.
 
 Bài này trích năm đoạn tiêu biểu; các đoạn khác được tóm lược bằng lời người viết. Bản Việt trích là của **HT. Thích Trí Tịnh**, mỗi khối ghi xuất xứ; các tiêu đề phần là cách chia đời sau.
 
@@ -144,7 +144,7 @@ Phần cuối Kim Cang gói toàn bộ giáo lý vào bài kệ sáu ví dụ, v
 - [Tướng đại nhân](/tra-cuu/dai-nhan-tuong/)
 - [Vô ngã](/tra-cuu/vo-nga/)
 - [Đại Thừa](/tra-cuu/dai-thua/)
-- [Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
+- [Ngài Cưu-ma-la-thập](/tra-cuu/cuu-ma-la-thap/)
 
 ## Đọc tiếp
 

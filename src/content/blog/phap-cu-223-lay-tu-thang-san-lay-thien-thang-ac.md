@@ -37,7 +37,7 @@ Uttarā bảo cô hãy đến xin sám hối trước Đức Phật. Hôm sau, s
     <p class="viet">Lấy không giận thắng giận,<br/>Lấy thiện thắng không thiện,<br/>Lấy thí thắng xan tham,<br/>Lấy chơn thắng hư ngụy.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp221-234/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp221-234/pli/ms</a> (duyên khởi <span class="pali">Uttarāupāsikavatthu</span>) ·
-      Việt: bản dịch Hòa thượng <a href="/tra-cuu/thich-minh-chau/">Thích Minh Châu</a> ·
+      Việt: bản dịch Hòa thượng <a href="/tra-cuu/thich-minh-chau/">HT. Thích Minh Châu</a> ·
       Hán: Pháp Cú kinh 法句經, phẩm Phẫn Nộ 忿怒品 (T04 no210, T 0568a09).
     </span>
   </div>

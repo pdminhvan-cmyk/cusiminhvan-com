@@ -14,7 +14,7 @@ faq:
   - { q: "Ví dụ đốm lửa trong kinh nghĩa là gì?", a: "Sắt nung đỏ bị búa đập, đốm lửa bay ra và tắt ở những chỗ khác nhau: vừa bay lên đã tắt, rơi giữa chừng, rơi tới đất, rơi trên ít cỏ, trên nhiều cỏ, hay cháy lan cả làng mạc rừng núi. Mỗi chỗ tắt ứng với một hạng thiện nhân." }
   - { q: "MA6 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA6 tương đương AN7.55 (Purisagati Sutta) trong Tăng Chi Bộ. Không có kinh Trung Bộ tương đương." }
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ đăng trên SuttaCentral (ma6/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 2. Bài chỉ trích từng đoạn, có ghi trang." }
-source: "CBETA T26 (Trung A-hàm), quyển 2, kinh số 6 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.55 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 2, kinh số 6 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.55 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm kế tiếp, phẩm Nghiệp tương ứng: [MA11 - Kinh Diêm Dụ](/blo
 
 Bảy hạng người trong kinh này đều là bậc [Bất lai](/tra-cuu/bat-lai/): đã đoạn năm hạ phần kết (các trói buộc vào cõi dục), không còn trở lại cõi này, sẽ chứng Niết-bàn ở cõi trên. Kinh [MA4 - Kinh Thủy Dụ](/blog/ma4-kinh-thuy-du-thuy-du-kinh/) cũng xếp bậc Bất lai vào bảy hạng người trong nước; MA6 đi sâu vào riêng bậc này và chia làm bảy. Cuối kinh, bản Hán ghi <span class="han">善人往經第六竟</span> <span class="hanviet-inline">(thiện nhân vãng kinh đệ lục cánh)</span>, kèm số chữ một nghìn một trăm lẻ ba.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 <div class="kinh"><div class="kinh-head">Mở đầu và thiện nhân thứ nhất - MA 6 ¶1-3</div><div class="kinh-body">
 <p class="han">我聞如是：</p>
@@ -48,7 +48,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">Bấy giờ các Tỳ-kheo vâng lời lắng nghe.</p>
 <p class="viet">Phật dạy:</p>
 <p class="viet">“Những gì là bảy? Tỳ-kheo nên thực hành như vầy: ‘Ta không có ta, cũng không có cái của ta. Trong tương lai không có ta, cũng không có cái của ta. Cái có thì được đoạn trừ.’ Sau khi đoạn trừ, vị ấy đạt được xả. Có lạc mà không nhiễm, hiệp hội mà không đắm trước. Thực hành như thế, sẽ do tuệ mà thấy được đạo lộ tịch tĩnh vô thượng, nhưng vẫn chưa được chứng ngộ. Tỳ-kheo thực hành như thế sẽ đi đến đâu? Ví như đốt trấu, vừa nhen đã tắt. Nên biết, Tỳ-kheo kia cũng thế, chút ít mạn chưa trừ hết, nhưng năm hạ phần kết đã đoạn hết, chứng Trung Bát-niết-bàn. Đó là nơi đi đến của bậc thiện nhân thứ nhất, thế gian quả thực có người như vậy.</p>
-<span class="kinh-cite">MA 6 - T26 0427a14–a24 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma6/vi/tue_sy" target="_blank" rel="noopener">ma6/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
+<span class="kinh-cite">MA 6 - T26 0427a14–a24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma6/vi/tue_sy" target="_blank" rel="noopener">ma6/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
 </div></div>
 
 ## Khuôn chung của bảy hạng
@@ -75,7 +75,7 @@ Ví dụ đầu tiên trong bản Hán là <span class="han">譬如燒䴸，纔�
 <p class="han">墮多薪草上，若烟若燃，燃已便燒村邑、城郭、山林、曠野。燒村邑、城郭、山林、曠野已，或至道、至水、至平地滅。當知，比丘！亦復如是，少慢未盡，五下分結已斷，得上流阿迦膩吒般涅槃，是謂第七善人所往至處，世間諦如有。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đọa đa tân thảo thượng, nhược yên nhược nhiên, nhiên dĩ tiện thiêu thôn ấp, thành quách, sơn lâm, khoáng dã. Thiêu thôn ấp, thành quách, sơn lâm, khoáng dã dĩ, hoặc chí đạo, chí thủy, chí bình địa diệt. Đương (đáng) tri, Tỳ-kheo! Diệc phục (phúc) như thị, thiểu (thiếu) mạn vị tận, ngũ hạ phần (phân, phận) kết dĩ đoạn, đắc thượng lưu A-ca-nị-tra bát-niết-bàn, thị vị đệ thất thiện nhân sở vãng chí xứ (xử), thế gian đế như hữu.</p>
 <p class="viet">rồi rơi xuống trên nhiều đám cỏ, liền bốc khói hoặc phụt cháy, cháy luôn cả thôn ấp, thành quách, rừng núi, đồng nội, hoặc đến đường đi, hoặc mé nước, cho đến đất bằng thì tắt. Nên biết, Tỳ-kheo kia cũng giống như thế, còn chút mạn chưa đoạn hết, nhưng năm hạ phần kết đã đoạn hết, chứng Thượng lưu A-ca-nị-trá Niết-bàn. Đó là chỗ đi đến của bậc thiện nhân thứ bảy, thế gian quả thực có người như vậy.</p>
-<span class="kinh-cite">MA 6 - T26 0427c11–c16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma6/vi/tue_sy" target="_blank" rel="noopener">ma6/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
+<span class="kinh-cite">MA 6 - T26 0427c11–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma6/vi/tue_sy" target="_blank" rel="noopener">ma6/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
 </div></div>
 
 ## Vô dư Niết-bàn
@@ -86,7 +86,7 @@ Khác với bảy hạng trên chỉ ở một chữ: *chưa chứng* thành *đ
 <p class="han">「云何無餘涅槃？比丘！行當如是：我者無我，亦無我所，當來無我，亦無我所，已有便斷，已斷得捨，有樂不染，合會不著。行如是者，無上息迹慧之所見，而已得證。我說彼，比丘！不至東方，不至西方、南方、北方、四維、上、下，便於現法中息迹滅度。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Vân hà vô dư Niết-bàn? Tỳ-kheo! Hành (hạnh, hàng, hạng) đương (đáng) như thị: ngã giả vô ngã, diệc vô ngã sở, đương lai vô ngã, diệc vô ngã sở, dĩ hữu tiện đoạn, dĩ đoạn đắc xả, hữu lạc (nhạc, nhạo) bất nhiễm, hợp hội (cối) bất trước (trứ). Hành như thị giả, vô thượng tức tích tuệ chi sở kiến (hiện), nhi dĩ đắc chứng. Ngã thuyết (duyệt, thuế) bỉ, Tỳ-kheo! Bất chí đông phương, bất chí tây phương, nam phương, bắc phương, tứ duy, thượng, hạ, tiện ư hiện pháp trung (trúng) tức tích diệt độ (đạc).</p>
 <p class="viet">“Vô dư Niết-bàn là gì? Tỳ-kheo nên thực hành như vầy: ‘Ta không có ta, cũng không có cái của ta. Trong tương lai không có ta, cũng không có cái của ta. Cái đã có thì được đoạn trừ’. Sau khi đoạn, vị ấy đạt được xả. Có lạc mà không nhiễm, hiệp hội mà không đắm trước. Thực hành như thế, vi ấy sẽ do tuệ mà thấy được đạo lộ tịch tĩnh vô thượng, và đã được chứng ngộ. Ta nói rằng Tỳ-kheo kia không đi đến phía Đông, không đi đến phía Tây, Nam, Bắc, bốn duy hay thượng, hạ, mà ngay trong đời hiện tại này chứng được đạo lộ tịch tĩnh, diệt tận.</p>
-<span class="kinh-cite">MA 6 - T26 0427c16–c21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma6/vi/tue_sy" target="_blank" rel="noopener">ma6/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
+<span class="kinh-cite">MA 6 - T26 0427c16–c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma6/vi/tue_sy" target="_blank" rel="noopener">ma6/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
 </div></div>
 
 <div class="kinh"><div class="kinh-head">Kết kinh - MA 6 ¶11-12</div><div class="kinh-body">
@@ -96,7 +96,7 @@ Khác với bảy hạng trên chỉ ở một chữ: *chưa chứng* thành *đ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết (duyệt, thuế) như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành (hạnh, hàng, hạng).</p>
 <p class="viet">“Ta đã nói về nơi đi đến của bảy bậc thiện nhân và Vô dư Niết-bàn xong. Nhân đó mà nói”.</p>
 <p class="viet">Phật thuyết như thế. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 6 - T26 0427c21–c23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma6/vi/tue_sy" target="_blank" rel="noopener">ma6/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
+<span class="kinh-cite">MA 6 - T26 0427c21–c23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma6/vi/tue_sy" target="_blank" rel="noopener">ma6/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_002" target="_blank" rel="noopener">CBETA T0026_002</a></span>
 </div></div>
 
 ## Giải thích
@@ -129,7 +129,7 @@ Theo bảng trên, thứ tự hạng năm và hạng sáu trong hai bản bị �
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Địa danh:** [Xá-vệ](/tra-cuu/savatthi/) · [Kỳ Viên](/tra-cuu/ky-vien/)
 - **Thuật ngữ:** [Bất lai](/tra-cuu/bat-lai/) · [Kiết sử](/tra-cuu/kiet-su/) · [Kiêu mạn](/tra-cuu/kieu-man/) · [Vô ngã](/tra-cuu/vo-nga/) · [Niết-bàn](/tra-cuu/niet-ban/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1-3=Mở đầu và thiện nhân 1 (trích), ¶4-8=thiện nhân 2-6 (bảng), ¶9=thiện nhân 7 (trích), ¶10=Vô dư Niết-bàn (trích), ¶11-12=Kết kinh -->
@@ -139,7 +139,7 @@ Theo bảng trên, thứ tự hạng năm và hạng sáu trong hai bản bị �
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 2, kinh số 6: [CBETA T0026_002](https://cbetaonline.dila.edu.tw/zh/T0026_002)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma6/vi/tue_sy](https://suttacentral.net/ma6/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma6/vi/tue_sy](https://suttacentral.net/ma6/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma6](https://suttacentral.net/ma6)
 - Pāḷi tương đương: AN7.55, [suttacentral.net/an7.55](https://suttacentral.net/an7.55)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

@@ -14,7 +14,7 @@ faq:
   - { q: "MA52 khác MA51 ở chỗ nào?", a: "Chuỗi nhân duyên giống MA51, nhưng MA51 dùng chữ 習 (tập), còn MA52 dùng chữ 食 (thực, thức ăn) và thêm ví dụ biển cả được nuôi bằng mưa, nói hai lần cho cả chiều ác lẫn chiều thiện." }
   - { q: "MA52 tương đương kinh Pāḷi nào?", a: "SuttaCentral ghi MA52 tương đương đầy đủ với AN10.61, AN10.62, MA51, MA53 và hai bản Hán dịch riêng T36, T37. Không có kinh Trung Bộ tương đương." }
   - { q: "MA52 thuộc phẩm nào?", a: "MA52 là kinh thứ mười một của phẩm Tập tương ưng (習相應品), quyển 10 Trung A-hàm." }
-source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 52 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN10.62 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 52 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN10.62 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Vị Tằng Hữu Pháp (MA32-41): bắt đầu từ [MA
 
 Đức Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc, nói với các tỳ-kheo. Kinh dài 1.833 chữ Hán theo ghi chú cuối kinh của CBETA, dài nhất trong phẩm đến đây, vì mỗi chuỗi đều được nói hai lần, trước và sau ví dụ biển cả.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài trích từng đoạn, không chép toàn văn.
 
 ## Hữu ái có thức ăn
 
@@ -41,7 +41,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu ái giả, kỳ bản tế bất khả tri, bản vô hữu ái, nhiên kim sinh hữu ái, tiện khả đắc tri, sở nhân hữu ái. Hữu ái giả, tắc hữu thực (tự), phi vô thực. Hà vị hữu ái thực? Đáp viết vô minh vi (vy, vị) thực.</p>
 <p class="viet">Không thể biết biên tế tối sơ của hữu ái, rằng trước vốn không có hữu ái, mà nay sanh ra hữu ái. Nhưng có thể biết được sở nhân của hữu ái.</p>
 <p class="viet">“Hữu ái có thức ăn chứ không phải không thức ăn. Thức ăn của hữu ái là gì? Vô minh là thức ăn.</p>
-<span class="kinh-cite">MA 52 - T26 0487c27–0488a01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma52/vi/tue_sy" target="_blank" rel="noopener">ma52/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 52 - T26 0487c27–0488a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma52/vi/tue_sy" target="_blank" rel="noopener">ma52/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 Chuỗi tiếp theo y như [MA51 Kinh Bổn Tế](/blog/ma51-kinh-bon-te-bon-te-kinh/), chỉ thay chữ "tập" bằng "thức ăn": vô minh ăn năm triền cái, năm triền cái ăn ba ác hành, rồi không hộ các căn, không chánh niệm chánh trí, không chánh tư duy, không tín, nghe pháp ác, thân cận ác tri thức, và người ác.
@@ -52,7 +52,7 @@ Chuỗi tiếp theo y như [MA51 Kinh Bổn Tế](/blog/ma51-kinh-bon-te-bon-te-
 <p class="han">有時大雨，大雨已，則山巖溪㵎、平澤水滿。山巖溪㵎、平澤水滿已，則小川滿。小川滿已，則大川滿。大川滿已，則小河滿。小河滿已，則大河滿。大河滿已，則大海滿。如是彼大海展轉成滿。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu thời đại vũ, đại vũ dĩ, tắc sơn nham hoát (khê) (chưa rõ âm Hán Việt), bình trạch thủy mãn. Sơn nham hoát (chưa rõ âm Hán Việt), bình trạch thủy mãn dĩ, tắc tiểu xuyên mãn. Tiểu xuyên mãn dĩ, tắc đại xuyên mãn. Đại xuyên mãn dĩ, tắc tiểu hà mãn. Tiểu hà mãn dĩ, tắc đại hà mãn. Đại hà mãn dĩ, tắc đại hải mãn. Như thị bỉ đại hải triển chuyển thành mãn.</p>
 <p class="viet">Có lúc mưa lớn. Mưa lớn rồi thì suối, chằm trong các sườn núi tràn đầy. Suối, chằm trong các sườn núi tràn đầy rồi thì lạch nhỏ tràn đầy. Lạch nhỏ tràn đầy rồi thì lạch lớn tràn đầy. Lạch lớn tràn đầy thì sông nhỏ tràn đầy. Sông nhỏ tràn đầy thì sông lớn tràn đầy. Sông lớn tràn đầy thì biển cả tràn đầy. Như vậy, biển cả kia lần hồi tràn đầy trọn vẹn.</p>
-<span class="kinh-cite">MA 52 - T26 0488a29–b04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma52/vi/tue_sy" target="_blank" rel="noopener">ma52/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 52 - T26 0488a29–b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma52/vi/tue_sy" target="_blank" rel="noopener">ma52/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 ## Minh giải thoát cũng có thức ăn
@@ -62,7 +62,7 @@ Chuỗi tiếp theo y như [MA51 Kinh Bổn Tế](/blog/ma51-kinh-bon-te-bon-te-
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Minh, giải (giới, giái) thoát diệc hữu thực (tự), phi vô thực. Hà vị minh, giải thoát thực? Đáp viết thất giác chi vi (vy, vị) thực. Thất giác chi diệc hữu thực, phi vô thực. Hà vị thất giác chi thực? Đáp viết tứ niệm xứ (xử) vi thực.</p>
 <p class="viet">Minh giải thoát cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của minh giải thoát là gì? Bảy giác chi là thức ăn.</p>
 <p class="viet">“Bảy giác chi cũng có thức ăn chứ không phải không có thức ăn. Thức ăn của bảy giác chi là gì? Bốn niệm xứ là thức ăn.</p>
-<span class="kinh-cite">MA 52 - T26 0488b27–b29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma52/vi/tue_sy" target="_blank" rel="noopener">ma52/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
+<span class="kinh-cite">MA 52 - T26 0488b27–b29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma52/vi/tue_sy" target="_blank" rel="noopener">ma52/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_010" target="_blank" rel="noopener">CBETA T0026_010</a></span>
 </div></div>
 
 Chuỗi đi tiếp: [bốn niệm xứ](/tra-cuu/tu-niem-xu/) ăn ba diệu hành, ba diệu hành ăn [hộ trì các căn](/tra-cuu/ho-tri-cac-can/), rồi chánh niệm chánh trí, chánh tư duy, tín, nghe pháp thiện, thân cận [thiện tri thức](/tra-cuu/thien-tri-thuc/), và người thiện. Ví dụ biển cả được nhắc lại lần nữa trước khi kinh kết.
@@ -93,7 +93,7 @@ Chuỗi đi tiếp: [bốn niệm xứ](/tra-cuu/tu-niem-xu/) ăn ba diệu hàn
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
 - **Thuật ngữ:** [Ái](/tra-cuu/ai-tanha/) · [Vô minh](/tra-cuu/vo-minh/) · [Năm triền cái](/tra-cuu/nam-trien-cai/) · [Hộ trì các căn](/tra-cuu/ho-tri-cac-can/) · [Thiện tri thức](/tra-cuu/thien-tri-thuc/) · [Tứ niệm xứ](/tra-cuu/tu-niem-xu/) · [Thất giác chi](/tra-cuu/that-giac-chi/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=bối cảnh (tóm), ¶2=chuỗi ác (trích bậc đầu, còn lại tóm), ¶3=chuỗi ác thuận (tóm), ¶4=ví dụ biển (trích phần mưa), ¶5=chuỗi thiện (trích ba bậc đầu, còn lại tóm), ¶6=ví dụ biển lặp + kết (tóm) -->
@@ -103,7 +103,7 @@ Chuỗi đi tiếp: [bốn niệm xứ](/tra-cuu/tu-niem-xu/) ăn ba diệu hàn
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 10, kinh số 52: [CBETA T0026_010](https://cbetaonline.dila.edu.tw/zh/T0026_010)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma52/vi/tue_sy](https://suttacentral.net/ma52/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma52/vi/tue_sy](https://suttacentral.net/ma52/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma52](https://suttacentral.net/ma52)
 - Pāḷi tương đương: [suttacentral.net/an10.62](https://suttacentral.net/an10.62) · [suttacentral.net/an10.61](https://suttacentral.net/an10.61)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

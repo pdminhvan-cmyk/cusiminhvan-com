@@ -14,7 +14,7 @@ faq:
   - { q: "Tám hành trong kinh là gì?", a: "Một là thấy ánh sáng và hình sắc; hai là gặp và chuyện trò với chư Thiên; ba là biết họ, tên, sanh; bốn là biết thức ăn, khổ lạc; năm là biết tuổi thọ; sáu là biết nghiệp đưa họ sanh lên; bảy là biết các cõi trời; tám là biết mình đã từng sanh hay chưa sanh ở cõi ấy." }
   - { q: "Vì sao Phật nói phải đủ tám hành?", a: "Kinh nói: nếu chưa biết đúng tám hành này thì Phật không thể nói một cách xác định là đã chứng đạo, chưa vượt lên trên chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn." }
   - { q: "MA73 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, MA73 tương đương AN8.64 (Gayāsīsasutta, Tăng Chi Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
-source: "CBETA T26 (Trung A-hàm), quyển 18, kinh số 73 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.64 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 18, kinh số 73 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.64 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Vương tương ưng (MA58-71): bắt đầu từ [MA58 
 
 Phật ở Chi-đề-sấu, rừng Thủy chử, nói với các tỳ-kheo. Đây là kinh thứ hai của phẩm Trường Thọ Vương, ngay sau [MA72 Kinh Trường Thọ Vương Bổn Khởi](/blog/ma72-dai-nghiep-phan-biet/). Cuối MA72 cũng có đoạn Phật kể chuyện tu để thấy ánh sáng và hình sắc; MA73 đi tiếp đề tài đó, chuyển sang chư Thiên. Ghi chú cuối kinh của CBETA: 1.774 chữ.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
 ## Nấc đầu tiên: thấy ánh sáng
 
@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="han">我本未得覺無上正真道時，而作是念：『我寧可得生其光明，因其光明而見形色。如是我智見極大明淨。』我為智見極明淨故，便在遠離獨住，心無放逸，修行精勤。我因在遠離獨住，心無放逸，修行精勤故，即得光明，便見形色也。然我未與彼天共同集會，未相慰勞，未有所論說，未有所答對。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã bản vị đắc giác vô thượng chính chân đạo thời, nhi tác thị niệm: ‘Ngã ninh khả đắc sinh kỳ quang minh, nhân kỳ quang minh nhi kiến (hiện) hình sắc. Như thị ngã trí kiến cực đại minh tịnh. ’ngã vị (vi, vy) trí kiến cực minh tịnh cố, tiện tại viễn ly độc trụ, tâm vô phóng dật, tu hành (hạnh, hàng, hạng) tinh cần. Ngã nhân tại viễn ly độc trụ, tâm vô phóng dật, tu hành tinh cần cố, tức đắc quang minh, tiện kiến hình sắc dã. Nhiên ngã vị dữ bỉ thiên cộng đồng tập hội (cối), vị tương (tướng) úy lao, vị hữu sở luận thuyết (duyệt, thuế), vị hữu sở đáp đối.</p>
 <p class="viet">Thuở xưa, lúc Ta chưa đắc Đạo giác ngộ vô thượng chánh chân, bấy giờ Ta nghĩ rằng: ‘Ta làm sao để được phát sanh ánh sáng, nhân ánh sáng ấy mà thấy hình sắc. Như vậy, trí kiến của ta sẽ cực kỳ minh tịnh’. Vì để có trí kiến cực kỳ minh tịnh ấy mà Ta sống cô độc tại một nơi xa vắng, tâm không phóng dật, tu hành tinh cần. Ta nhân sống cô độc tại nơi xa vắng, tâm không phóng dật, tu hành tinh cần nên đạt đựoc ánh sáng, liền thấy sắc. Nhưng Ta chưa cùng với Chư Thiên kia tụ hội, cùng chào hỏi, cùng luận thuyết, cùng đối đáp.</p>
-<span class="kinh-cite">MA 73 - T26 0539b22–b29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma73/vi/tue_sy" target="_blank" rel="noopener">ma73/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_018" target="_blank" rel="noopener">CBETA T0026_018</a></span>
+<span class="kinh-cite">MA 73 - T26 0539b22–b29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma73/vi/tue_sy" target="_blank" rel="noopener">ma73/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_018" target="_blank" rel="noopener">CBETA T0026_018</a></span>
 </div></div>
 
 Mỗi nấc sau lặp lại cùng một khuôn: Ta nghĩ "làm sao được thêm điều này", Ta sống một mình nơi xa vắng, không phóng dật, tinh cần, rồi đạt được, "nhưng Ta chưa biết..." điều kế tiếp.
@@ -64,7 +64,7 @@ Mỗi nấc sau lặp lại cùng một khuôn: Ta nghĩ "làm sao được thê
 <p class="han">若我正知得此八行者，便可一向說得，亦知我得覺無上正真之道；我亦於此世間，諸天、魔、梵、沙門、梵志出過其上；我亦得解脫種種解脫，我心已離諸顛倒，生已盡，梵行已立，所作已辦，不更受有，知如真。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược ngã chính tri đắc thử bát hành (hạnh, hàng, hạng) giả, tiện khả nhất hướng thuyết (duyệt, thuế) đắc, diệc tri ngã đắc giác vô thượng chính chân chi đạo; ngã diệc ư thử thế gian, chư thiên, ma, phạm, Sa-môn, Phạm-chí xuất quá kỳ thượng; ngã diệc đắc giải (giới, giái) thoát chủng (chúng) chủng giải thoát, ngã tâm dĩ ly chư điên đảo, sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh (canh) thọ hữu, tri như chân. ”</p>
 <p class="viet">Nếu Ta biết được một cách chân chánh tám hành này thì mới có thể nói một cách xác định đã chứng đắc, cũng biết rằng Ta đã đắc đạo giác ngộ vô thượng chánh chân, đối với Chư Thiên, Ma, Phạm, Sa-môn, Bà-la-môn, Ta siêu việt lên trên. Ta cũng chứng đắc giải thoát với những sự giải thoát sai biệt; tâm Ta đã xa lìa các điên đảo, biết như thật rằng ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa’.</p>
-<span class="kinh-cite">MA 73 - T26 0540c10–c15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma73/vi/tue_sy" target="_blank" rel="noopener">ma73/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_018" target="_blank" rel="noopener">CBETA T0026_018</a></span>
+<span class="kinh-cite">MA 73 - T26 0540c10–c15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma73/vi/tue_sy" target="_blank" rel="noopener">ma73/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_018" target="_blank" rel="noopener">CBETA T0026_018</a></span>
 </div></div>
 
 ## Giải thích
@@ -84,7 +84,7 @@ Mỗi nấc sau lặp lại cùng một khuôn: Ta nghĩ "làm sao được thê
 ## Tra cứu trong bài
 
 - **Khái niệm:** [A-la-hán](/tra-cuu/a-la-han/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=thấy ánh sáng (trích), ¶2-8=các nấc (bảng tóm), ¶9=tám hành, tuyên bố đã chứng (trích) -->
@@ -94,6 +94,6 @@ Mỗi nấc sau lặp lại cùng một khuôn: Ta nghĩ "làm sao được thê
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 18, kinh số 73: [CBETA T0026_018](https://cbetaonline.dila.edu.tw/zh/T0026_018)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma73/vi/tue_sy](https://suttacentral.net/ma73/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma73/vi/tue_sy](https://suttacentral.net/ma73/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma73](https://suttacentral.net/ma73)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

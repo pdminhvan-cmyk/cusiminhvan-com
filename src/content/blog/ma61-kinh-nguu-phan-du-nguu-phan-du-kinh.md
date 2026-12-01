@@ -14,7 +14,7 @@ faq:
   - { q: "Ba nghiệp đem lại phước báu của vua Đảnh Sanh là gì?", a: "Theo bản Hán: bố thí, điều ngự và thủ hộ (一者布施，二者調御，三者守護). Bản Việt Tuệ Sỹ dịch là bố thí, điều phục, thủ hộ." }
   - { q: "MA61 tương đương kinh Pāḷi nào?", a: "SuttaCentral ghi MA61 tương đương đầy đủ với SN22.96 (Gomayapiṇḍasutta) và bản Hán SA264. Không có kinh Trung Bộ hay Trường Bộ tương đương." }
   - { q: "Vị tỳ-kheo hỏi Phật về sau ra sao?", a: "Vị ấy sống một mình, không buông lung, tinh cần tu tập và chứng A-la-hán, theo đoạn kết của kinh." }
-source: "CBETA T26 (Trung A-hàm), quyển 11, kinh số 61 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu SN22.96 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 11, kinh số 61 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu SN22.96 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Tập tương ưng (MA42-57): bắt đầu từ [MA42 - 
 
 Phật ở nước Xá-vệ, rừng Thắng Lâm, vườn Cấp Cô Độc. Một tỳ-kheo ngồi một mình tự hỏi: có sắc nào thường trú, bất biến, chỉ có lạc, tồn tại mãi chăng; có thọ, tưởng, hành, thức nào như vậy chăng. Buổi chiều vị ấy đến hỏi Phật, và Phật đáp là không có. Kinh dài 1.633 chữ Hán theo ghi chú cuối kinh của CBETA.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
 ## Chút phân bò
 
@@ -49,7 +49,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">“Bạch Thế Tôn, con có thấy.”</p>
 <p class="viet">Phật bảo:</p>
 <p class="viet">“Này Tỳ-kheo, cũng vậy, không có một tí sắc nào thường trụ, bất biến, chỉ toàn có lạc, tồn tại vĩnh viễn; cũng như vậy, không có một tí giác, tưởng, hành, thức nào thường trụ, bất biến, chỉ toàn có lạc, tồn tại vĩnh viễn. Vì sao?</p>
-<span class="kinh-cite">MA 61 - T26 0496a28–b04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma61/vi/tue_sy" target="_blank" rel="noopener">ma61/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
+<span class="kinh-cite">MA 61 - T26 0496a28–b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma61/vi/tue_sy" target="_blank" rel="noopener">ma61/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
 </div></div>
 
 ## Ba nghiệp và sự mất mát
@@ -61,7 +61,7 @@ Phật kể đời Ngài làm vua Sát-lị Đảnh Sanh: tám vạn bốn ngàn
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị tam nghiệp quả, vi (vy, vị) tam nghiệp báo, lệnh (linh) ngã kim nhật hữu đại như ý túc, hữu đại uy đức, hữu đại phúc hựu, hữu đại uy thần. Nhất giả bố thí (thi, dị, thỉ), nhị giả điều (điệu) ngự, tam giả thủ hộ. ’Tỳ-kheo! Nhữ quán (quan) bỉ nhất thiết sở hữu tận diệt, như ý túc diệc thất.</p>
 <p class="viet">Đó là ba nghiệp quả, là ba nghiệp báo, khiến Ta ngày nay có đại như ý túc, có đại oai đức, có đại phước hựu, có đại oai thần: một là bố thí, hai là điều phục, ba là thủ hộ’.</p>
 <p class="viet">“Này Tỳ-kheo, ngươi hãy quán sát rằng, tất cả những gì sở hữu đều phải tiêu diệt, cả đến như ý túc cũng phải mất.</p>
-<span class="kinh-cite">MA 61 - T26 0496c26–0497a01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma61/vi/tue_sy" target="_blank" rel="noopener">ma61/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
+<span class="kinh-cite">MA 61 - T26 0496c26–0497a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma61/vi/tue_sy" target="_blank" rel="noopener">ma61/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
 </div></div>
 
 ## Quán năm uẩn
@@ -70,7 +70,7 @@ Phật kể đời Ngài làm vua Sát-lị Đảnh Sanh: tám vạn bốn ngàn
 <p class="han">是故，比丘！汝應如是學。若有色，或過去、或未來、或現在，或內、或外，或麤、或細，或好、或惡，或近、或遠，彼一切非我，非我所，我非彼所，當以慧觀知如真。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị cố, Tỳ-kheo! Nhữ ưng (ứng) như thị học. Nhược hữu sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại, hoặc nội, hoặc ngoại, hoặc thô, hoặc tế, hoặc hảo (hiếu), hoặc ác (ố, ô), hoặc cận, hoặc viễn, bỉ nhất thiết phi ngã, phi ngã sở, ngã phi bỉ sở, đương (đáng) dĩ tuệ quán (quan) tri như chân.</p>
 <p class="viet">Vậy thì, này Tỳ-kheo, ngươi nên học như vầy: ‘Những gì là sắc, hoặc quá khứ, hoặc vị lai, hoặc hiện tại, hoặc trong, hoặc ngoài, hoặc thô hoặc tế, hoặc đẹp, hoặc xấu, hoặc gần hoặc xa; tất cả những cái ấy chẳng phải là ta, chẳng phải là sở hữu của ta, ta phải là sở hữu của cái kia’. Hãy dùng trí tuệ quán sát, biết đúng như thật.</p>
-<span class="kinh-cite">MA 61 - T26 0497a10–a14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma61/vi/tue_sy" target="_blank" rel="noopener">ma61/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
+<span class="kinh-cite">MA 61 - T26 0497a10–a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma61/vi/tue_sy" target="_blank" rel="noopener">ma61/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_011" target="_blank" rel="noopener">CBETA T0026_011</a></span>
 </div></div>
 
 ## Giải thích
@@ -103,7 +103,7 @@ Phật kể đời Ngài làm vua Sát-lị Đảnh Sanh: tám vạn bốn ngàn
 
 - **Nhân vật:** [Như Lai](/tra-cuu/nhu-lai/) · [Thiên đế Thích](/tra-cuu/sakka/) · [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/)
 - **Thuật ngữ:** [Năm uẩn](/tra-cuu/ngu-uan/) · [Vô thường](/tra-cuu/vo-thuong/) · [Vô ngã](/tra-cuu/vo-nga/) · [Từ tâm](/tra-cuu/tu-metta/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=câu hỏi (tóm), ¶2=phân bò (trích), ¶3-5=đời trước, tám vạn bốn ngàn (tóm), ¶6=ba nghiệp (trích), ¶7=hỏi đáp (tóm), ¶8=quán năm uẩn (trích), ¶9=chứng quả (tóm) -->
@@ -113,7 +113,7 @@ Phật kể đời Ngài làm vua Sát-lị Đảnh Sanh: tám vạn bốn ngàn
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 11, kinh số 61: [CBETA T0026_011](https://cbetaonline.dila.edu.tw/zh/T0026_011)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma61/vi/tue_sy](https://suttacentral.net/ma61/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma61/vi/tue_sy](https://suttacentral.net/ma61/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma61](https://suttacentral.net/ma61)
 - Pāḷi tương đương: [suttacentral.net/sn22.96](https://suttacentral.net/sn22.96)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

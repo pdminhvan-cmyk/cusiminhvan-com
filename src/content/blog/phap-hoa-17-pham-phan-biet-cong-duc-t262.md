@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "pháp hoa", "t262", "phân biệt công đức", "
 work: "Diệu Pháp Liên Hoa Kinh (妙法蓮華經) - phẩm 17"
 heroImage: "/images/posts/dai-thua-phap-hoa-17-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 17/28 - chữ Hán 分別功德品, nhãn Đại Thừa"
-source: "CBETA, T09, no. 262 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
+source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 ---
 

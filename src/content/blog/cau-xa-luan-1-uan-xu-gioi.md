@@ -14,7 +14,7 @@ faq:
   - { q: "Uẩn, xứ, giới khác nhau thế nào?", a: "Theo Câu-xá luận quyển 1, uẩn là nghĩa tụ (gom nhóm), xứ là nghĩa sinh môn (cửa sinh trưởng tâm và tâm sở), giới là nghĩa chủng tộc, như trong một ngọn núi có nhiều mạch đồng, sắt, vàng, bạc." }
   - { q: "Sắc uẩn gồm những gì theo Câu-xá?", a: "Năm căn (nhãn, nhĩ, tỷ, thiệt, thân), năm cảnh (sắc, thanh, hương, vị, xúc) và vô biểu sắc." }
   - { q: "Vì sao phải học A-tì-đạt-ma?", a: "Tụng đầu luận nói: nếu lìa trạch pháp thì không có phương tiện thù thắng nào diệt được phiền não; vì phiền não mà thế gian trôi trong biển hữu." }
-source: "CBETA, T29, no. 1558 (Thế Thân tạo, Huyền Trang dịch); Phạn: GRETIL Abhidharmakośakārikā; bản Việt của site"
+source: "CBETA, T29, no. 1558 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch); Phạn: GRETIL Abhidharmakośakārikā; bản Việt của site"
 draft: false
 ---
 
@@ -22,9 +22,9 @@ draft: false
 
 ## Câu-xá luận là luận gì, và vì sao đặt ở mục này
 
-*A-tì-đạt-ma Câu-xá luận* (Abhidharmakośabhāṣya) do Thế Thân (Vasubandhu) soạn, Huyền Trang dịch ra Hán văn thành 30 quyển, CBETA xếp số T1558. **Đây không phải luận Đại thừa.** Luận trình bày hệ thống A-tì-đạt-ma của Thuyết nhất thiết hữu bộ (Sarvāstivāda, phái Tì-bà-sa ở Ca-thấp-di-la), và ở nhiều chỗ Thế Thân phê bình Hữu bộ theo lập trường Kinh lượng bộ (Sautrāntika) (<a href="https://en.wikipedia.org/wiki/Abhidharmakośabhāṣya" target="_blank" rel="noopener">Wikipedia, Abhidharmakośabhāṣya</a>). Site vẫn đặt chung mục với các luận Đại thừa vì Câu-xá là nền tảng của Duy Thức: thuật ngữ uẩn, xứ, giới, tâm sở, tùy miên, chủng tử mà [Thành duy thức luận](/blog/thanh-duy-thuc-luan-2-chung-tu-sau-nghia/) dùng phần lớn được định nghĩa ở đây.
+*A-tì-đạt-ma Câu-xá luận* (Abhidharmakośabhāṣya) do Bồ-tát Thế Thân (Vasubandhu) soạn, Ngài Huyền Trang dịch ra Hán văn thành 30 quyển, CBETA xếp số T1558. **Đây không phải luận Đại thừa.** Luận trình bày hệ thống A-tì-đạt-ma của Thuyết nhất thiết hữu bộ (Sarvāstivāda, phái Tì-bà-sa ở Ca-thấp-di-la), và ở nhiều chỗ Bồ-tát Thế Thân phê bình Hữu bộ theo lập trường Kinh lượng bộ (Sautrāntika) (<a href="https://en.wikipedia.org/wiki/Abhidharmakośabhāṣya" target="_blank" rel="noopener">Wikipedia, Abhidharmakośabhāṣya</a>). Site vẫn đặt chung mục với các luận Đại thừa vì Câu-xá là nền tảng của Duy Thức: thuật ngữ uẩn, xứ, giới, tâm sở, tùy miên, chủng tử mà [Thành duy thức luận](/blog/thanh-duy-thuc-luan-2-chung-tu-sau-nghia/) dùng phần lớn được định nghĩa ở đây.
 
-Về bản Việt: HT. Tuệ Sỹ đã dịch phẩm 1-2 từ bản Sanskrit (*A-tì-đạt-ma Câu-xá luận I*, <a href="https://thuvienhoasen.org/a15754/a-ti-dat-ma-cau-xa-luan-i-dich-theo-ban-sanskrit-tue-sy" target="_blank" rel="noopener">Tuệ Sỹ dịch, A-tì-đạt-ma Câu-xá luận I (Thư Viện Hoa Sen)</a>), nhưng trang này chặn truy cập tự động nên bài không trích được nguyên văn bản ấy. Các câu Việt trong bài là **bản dịch của site**, dịch từ Hán văn Huyền Trang.
+Về bản Việt: HT. Tuệ Sỹ đã dịch phẩm 1-2 từ bản Sanskrit (*A-tì-đạt-ma Câu-xá luận I*, <a href="https://thuvienhoasen.org/a15754/a-ti-dat-ma-cau-xa-luan-i-dich-theo-ban-sanskrit-tue-sy" target="_blank" rel="noopener">HT. Thích Tuệ Sỹ dịch, A-tì-đạt-ma Câu-xá luận I (Thư Viện Hoa Sen)</a>), nhưng trang này chặn truy cập tự động nên bài không trích được nguyên văn bản ấy. Các câu Việt trong bài là **bản dịch của site**, dịch từ Hán văn Ngài Huyền Trang.
 
 ## Vì sao phải trạch pháp
 
@@ -35,7 +35,7 @@ Về bản Việt: HT. Tuệ Sỹ đã dịch phẩm 1-2 từ bản Sanskrit (*A
 <span class="kinh-cite">Hán: CBETA, T29n1558, q.1, p.1b19-b23 (<a href="https://cbetaonline.dila.edu.tw/zh/T1558_001" target="_blank" rel="noopener">CBETA T1558_001</a>) - Việt: bản dịch của site</span>
 </div></div>
 
-Phạn văn tụng 1.3 có chữ *kila* (*tương truyền*): *dharmāṇāṃ pravicayam antareṇa nāsti kleśānāṃ yata upaśāntaye 'bhyupāyaḥ / kleśaiś ca bhramati bhavārṇave 'tra lokas taddhetor ata uditaḥ kilaiṣa śāstrā* (<a href="https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/vakobhku.htm" target="_blank" rel="noopener">GRETIL, Vasubandhu: Abhidharmakośakārikā</a>, AbhidhK 1.3). Hán văn dịch chữ ấy là 傳 (truyền). Chữ nhỏ này cho thấy lập trường của Thế Thân: Hữu bộ cho rằng A-tì-đạt-ma do Phật nói, còn Kinh lượng bộ chỉ nhận kinh là lời Phật. *Trạch pháp* (擇法, dharma-pravicaya) cũng là một chi trong bảy giác chi; xem [Chánh tri kiến (MN 9)](/blog/mn9-kinh-chanh-tri-kien-sammaditthi/).
+Phạn văn tụng 1.3 có chữ *kila* (*tương truyền*): *dharmāṇāṃ pravicayam antareṇa nāsti kleśānāṃ yata upaśāntaye 'bhyupāyaḥ / kleśaiś ca bhramati bhavārṇave 'tra lokas taddhetor ata uditaḥ kilaiṣa śāstrā* (<a href="https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/vakobhku.htm" target="_blank" rel="noopener">GRETIL, Vasubandhu: Abhidharmakośakārikā</a>, AbhidhK 1.3). Hán văn dịch chữ ấy là 傳 (truyền). Chữ nhỏ này cho thấy lập trường của Bồ-tát Thế Thân: Hữu bộ cho rằng A-tì-đạt-ma do Phật nói, còn Kinh lượng bộ chỉ nhận kinh là lời Phật. *Trạch pháp* (擇法, dharma-pravicaya) cũng là một chi trong bảy giác chi; xem [Chánh tri kiến (MN 9)](/blog/mn9-kinh-chanh-tri-kien-sammaditthi/).
 
 ## Sắc uẩn: năm căn, năm cảnh, vô biểu
 
@@ -97,5 +97,5 @@ Câu-xá là luận Hữu bộ/Kinh lượng bộ; các luận Đại thừa k�
 
 - **Hán văn:** CBETA, T29, no. 1558, quyển 1, <a href="https://cbetaonline.dila.edu.tw/zh/T1558_001" target="_blank" rel="noopener">CBETA T1558_001</a> (CBETA, CC BY-NC-SA).
 - **Phạn văn:** <a href="https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/vakobhku.htm" target="_blank" rel="noopener">GRETIL, Vasubandhu: Abhidharmakośakārikā</a>.
-- **Bản Việt khác:** HT. Tuệ Sỹ dịch phẩm 1-2 từ Sanskrit, <a href="https://thuvienhoasen.org/a15754/a-ti-dat-ma-cau-xa-luan-i-dich-theo-ban-sanskrit-tue-sy" target="_blank" rel="noopener">Tuệ Sỹ dịch, A-tì-đạt-ma Câu-xá luận I (Thư Viện Hoa Sen)</a>.
+- **Bản Việt khác:** HT. Tuệ Sỹ dịch phẩm 1-2 từ Sanskrit, <a href="https://thuvienhoasen.org/a15754/a-ti-dat-ma-cau-xa-luan-i-dich-theo-ban-sanskrit-tue-sy" target="_blank" rel="noopener">HT. Thích Tuệ Sỹ dịch, A-tì-đạt-ma Câu-xá luận I (Thư Viện Hoa Sen)</a>.
 - **Học thuật:** <a href="https://en.wikipedia.org/wiki/Abhidharmakośabhāṣya" target="_blank" rel="noopener">Wikipedia, Abhidharmakośabhāṣya</a>.

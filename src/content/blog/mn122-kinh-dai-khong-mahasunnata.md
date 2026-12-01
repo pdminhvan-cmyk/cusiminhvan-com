@@ -1,6 +1,6 @@
 ---
 title: "MN122 - Kinh Đại Không (Mahāsuññata Sutta)"
-description: "Giữa mùa làm y đông đúc ở Kapilavatthu, Phật dạy Ānanda pháp 'trú Không' nội tâm — và cảnh báo ba phiền lụy có thể huỷ cả thầy lẫn trò."
+description: "Giữa mùa làm y đông đúc ở Kapilavatthu, Phật dạy Tôn giả Ānanda pháp 'trú Không' nội tâm — và cảnh báo ba phiền lụy có thể huỷ cả thầy lẫn trò."
 pubDate: 2026-10-26T18:00:00+07:00
 updatedDate: 2026-11-06T09:00:00+07:00
 category: "kinh-dien"
@@ -30,7 +30,7 @@ Kinh này không có người ngoài đến vấn đạo; người nghe là chí
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn122/pli/ms" target="_blank" rel="noopener">mn122:1.1–2.7</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn122/vi/minh_chau" target="_blank" rel="noopener">mn122/vi/minh_chau</a>)</span>
 </div></div>
 
-Buổi chiều, Thế Tôn từ thiền tịnh độc cư đứng dậy, đi sang trú xứ của một người Thích-ca khác tên Ghaṭā — nơi Tôn giả Ānanda cùng nhiều Tỷ-kheo **đang làm y** (<span class="deva" lang="pi-Deva">चीवरकम्म</span> *cīvarakamma*) — ngồi xuống chỗ đã soạn và hỏi Ānanda về số Tỷ-kheo ở trú xứ Kalakhemaka. Ānanda xác nhận có đông, và thưa thêm "nay là thời chúng con làm y" — một lời (theo Chú giải) vừa trả lời vừa khéo đỡ cho chư Tăng, phòng khi Thế Tôn không hài lòng vì thấy chỗ ở chưa dọn.
+Buổi chiều, Thế Tôn từ thiền tịnh độc cư đứng dậy, đi sang trú xứ của một người Thích-ca khác tên Ghaṭā — nơi Tôn giả Ānanda cùng nhiều Tỷ-kheo **đang làm y** (<span class="deva" lang="pi-Deva">चीवरकम्म</span> *cīvarakamma*) — ngồi xuống chỗ đã soạn và hỏi Tôn giả Ānanda về số Tỷ-kheo ở trú xứ Kalakhemaka. Tôn giả Ānanda xác nhận có đông, và thưa thêm "nay là thời chúng con làm y" — một lời (theo Chú giải) vừa trả lời vừa khéo đỡ cho chư Tăng, phòng khi Thế Tôn không hài lòng vì thấy chỗ ở chưa dọn.
 
 <div class="kinh"><div class="kinh-head">Thế Tôn hỏi Ānanda - MN122 2</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">तेन खो पन समयेन आयस्मा आनन्दो सम्बहुलेहि भिक्खूहि सद्धिं घटाय सक्‍कस्स विहारे चीवरकम्मं करोति। अथ खो भगवा सायन्हसमयं पटिसल्‍लाना वुट्ठितो येन घटाय सक्‍कस्स विहारो तेनुपसङ्कमि; उपसङ्कमित्वा पञ्‍ञत्ते आसने निसीदि। निसज्‍ज खो भगवा आयस्मन्तं आनन्दं आमन्तेसि – ‘‘सम्बहुलानि खो, आनन्द, काळखेमकस्स सक्‍कस्स विहारे सेनासनानि पञ्‍ञत्तानि। सम्बहुला नु खो एत्थ भिक्खू विहरन्ती’’ति? ‘‘सम्बहुलानि, भन्ते, काळखेमकस्स सक्‍कस्स विहारे सेनासनानि पञ्‍ञत्तानि। सम्बहुला भिक्खू एत्थ विहरन्ति। चीवरकारसमयो नो, भन्ते, वत्तती’’ति।</p>
@@ -262,7 +262,7 @@ Thế Tôn gom lại: tất cả các pháp vừa dạy là **thuần nhất thi
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn122/pli/ms" target="_blank" rel="noopener">mn122:18.1</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn122/vi/minh_chau" target="_blank" rel="noopener">mn122/vi/minh_chau</a>)</span>
 </div></div>
 
-Rồi Ngài hỏi Ānanda: vì **lý do gì** một đệ tử đáng đi theo Đạo sư *dầu cho bị hất hủi*? Ānanda thưa rằng các pháp lấy Thế Tôn làm căn bản, làm lãnh đạo, làm nơi nương tựa, và xin chính Thế Tôn giảng.
+Rồi Ngài hỏi Tôn giả Ānanda: vì **lý do gì** một đệ tử đáng đi theo Đạo sư *dầu cho bị hất hủi*? Tôn giả Ānanda thưa rằng các pháp lấy Thế Tôn làm căn bản, làm lãnh đạo, làm nơi nương tựa, và xin chính Thế Tôn giảng.
 
 <div class="kinh"><div class="kinh-head">Vì sao đáng theo Đạo sư - MN122 19</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">तं किं मञ्‍ञसि, आनन्द, कं अत्थवसं सम्पस्समानो अरहति सावको सत्थारं अनुबन्धितुं अपि पणुज्‍जमानो’’ति? ‘‘भगवंमूलका नो, भन्ते, धम्मा भगवंनेत्तिका भगवंपटिसरणा। साधु वत, भन्ते, भगवन्तंयेव पटिभातु एतस्स भासितस्स अत्थो। भगवतो सुत्वा भिक्खू धारेस्सन्ती’’ति।</p>
@@ -347,7 +347,7 @@ Nhưng **người đệ tử bắt chước hạnh viễn ly của bậc Đạo 
 
 ## Đối xử với Đạo sư: thân hữu hay thù nghịch
 
-Từ đó Thế Tôn dặn Ānanda hãy đối xử với Ngài **như bạn, đừng như kẻ thù**. Thế nào là **thù nghịch**? — Đạo sư vì lòng từ mẫn thuyết pháp mong cầu hạnh phúc cho đệ tử, nhưng đệ tử không chịu nghe, không lóng tai, chú tâm hướng khác, đi xa lời dạy.
+Từ đó Thế Tôn dặn Tôn giả Ānanda hãy đối xử với Ngài **như bạn, đừng như kẻ thù**. Thế nào là **thù nghịch**? — Đạo sư vì lòng từ mẫn thuyết pháp mong cầu hạnh phúc cho đệ tử, nhưng đệ tử không chịu nghe, không lóng tai, chú tâm hướng khác, đi xa lời dạy.
 
 <div class="kinh"><div class="kinh-head">Đối xử thù nghịch - MN122 25</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘तस्मातिह मं, आनन्द, मित्तवताय समुदाचरथ, मा सपत्तवताय। तं वो भविस्सति दीघरत्तं हिताय सुखाय। ‘‘कथञ्‍चानन्द, सत्थारं सावका सपत्तवताय समुदाचरन्ति, नो मित्तवताय? इधानन्द, सत्था सावकानं धम्मं देसेति अनुकम्पको हितेसी अनुकम्पं उपादाय – ‘इदं वो हिताय, इदं वो सुखाया’ति। तस्स सावका न सुस्सूसन्ति, न सोतं ओदहन्ति, न अञ्‍ञा चित्तं उपट्ठपेन्ति, वोक्‍कम्म च सत्थुसासना वत्तन्ति। एवं खो, आनन्द, सत्थारं सावका सपत्तवताय समुदाचरन्ति, नो मित्तवताय।</p>

@@ -12,7 +12,7 @@ faq:
   - { q: "Trung luận định nghĩa Niết-bàn thế nào?", a: "Kệ 3 phẩm 25: không đắc, không tới, không đoạn, không thường, không sinh, không diệt, đó gọi là Niết-bàn. Long Thọ định nghĩa bằng phủ định, vì mọi khẳng định đều kéo Niết-bàn về phía có hoặc không." }
   - { q: "Niết-bàn và thế gian không khác nhau có nghĩa là gì?", a: "Kệ 19-20 nói không có mảy may sai biệt giữa thật tế của Niết-bàn và thật tế của thế gian. Thanh Mục giải thích vì mọi pháp không sinh không diệt nên hai bên bình đẳng. Câu này không có nghĩa đời sống trong khổ đã là Niết-bàn; nó nói về bản tánh không của cả hai." }
   - { q: "Như Lai sau khi diệt độ còn hay không theo phẩm 25?", a: "Kệ 17 nói không thể nói Như Lai sau diệt độ là có, là không, vừa có vừa không, hay chẳng có chẳng không. Đây là bốn câu mà kinh A-hàm gọi là vô ký, đức Phật không trả lời." }
-source: "CBETA, T30, no. 1564 (Long Thọ tạo, Thanh Mục thích, Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh (langmai.org) · Phạn văn GRETIL"
+source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh (langmai.org) · Phạn văn GRETIL"
 draft: false
 ---
 

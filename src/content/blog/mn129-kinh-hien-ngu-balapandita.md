@@ -426,5 +426,5 @@ Và ảnh dụ chốt: người đánh bạc được tiền rất nhiều trong
 - Nguyên văn Pāḷi: [MN 129 — SuttaCentral (Mahāsaṅgīti)](https://suttacentral.net/mn129/pli/ms)
 - Bản Việt: [HT. Thích Minh Châu — SuttaCentral](https://suttacentral.net/mn129/vi/minh_chau)
 - Bản Anh: [Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/mn129/en/sujato)
-- Bản Hán tương đương — MA 199 (Trung A-hàm, Tuệ Sỹ dịch): bài trên site [MA199 - Kinh Si Tuệ Địa](/blog/ma199-kinh-si-tue-dia-si-tue-dia-kinh/)
+- Bản Hán tương đương — MA 199 (Trung A-hàm, HT. Thích Tuệ Sỹ dịch): bài trên site [MA199 - Kinh Si Tuệ Địa](/blog/ma199-kinh-si-tue-dia-si-tue-dia-kinh/)
 - Chú giải: [Papañcasūdanī — Chú giải Trung Bộ (bản Thái–Việt), sudhamma.net](https://sudhamma.net/chu-giai-thai-viet/kinh-so-129-giai-thich-kinh-bac-tri-va-ke-ngu.html) · [Chú Giải Trung Bộ Kinh (vietheravada.net)](https://vietheravada.net/ebook/chugiaitrungbokinh.pdf)

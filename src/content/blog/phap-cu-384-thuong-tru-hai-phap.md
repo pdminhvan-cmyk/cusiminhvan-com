@@ -1,6 +1,6 @@
 ---
 title: "Thường trú hai pháp (Pháp Cú 384)"
-description: "Pháp Cú 384: Xá-lợi-phất hỏi về hai pháp thường được nhắc; Đức Phật đáp là thiền định và trí tuệ, người trú hai pháp này đến bờ kia, kiết sử dứt sạch."
+description: "Pháp Cú 384: Tôn giả Xá-lợi-phất hỏi về hai pháp thường được nhắc; Đức Phật đáp là thiền định và trí tuệ, người trú hai pháp này đến bờ kia, kiết sử dứt sạch."
 pubDate: 2026-11-18T18:20:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-phap-cu"
@@ -19,7 +19,7 @@ Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-
 
 Một ngày nọ, ba mươi vị tỳ-kheo từ xứ khác đến [Kỳ Viên](/tra-cuu/ky-vien/) đảnh lễ Đức Phật và ngồi một bên. Tôn giả [Xá-lợi-phất](/tra-cuu/sariputta/) biết các vị ấy đã đủ duyên chứng quả [A-la-hán](/tra-cuu/a-la-han/), bèn đến trước Đức Phật thưa: bạch Thế Tôn, Ngài thường dạy về "hai pháp"; thế nào là hai pháp?
 
-Đức Phật đáp: này Xá-lợi-phất, hai pháp ấy là thiền định và trí tuệ. Rồi Ngài nói bài kệ này.
+Đức Phật đáp: này Tôn giả Xá-lợi-phất, hai pháp ấy là thiền định và trí tuệ. Rồi Ngài nói bài kệ này.
 
 *(Tích truyện tóm lược theo Chú giải Pháp Cú - Dhammapada-aṭṭhakathā, chuyện "Sambahulabhikkhuvatthu" (chuyện nhiều vị tỳ-kheo); không trích nguyên văn.)*
 

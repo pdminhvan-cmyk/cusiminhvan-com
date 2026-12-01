@@ -1,5 +1,5 @@
 ---
-title: "Ba việc lành đến gần thiên giới - Mục-kiền-liên hỏi chư thiên (Pháp Cú 224)"
+title: "Ba việc lành đến gần thiên giới - Tôn giả Mục-kiền-liên hỏi chư thiên (Pháp Cú 224)"
 seoTitle: "Pháp Cú 224: Ba việc lành đến gần thiên giới"
 description: "Pháp Cú 224: Tôn giả Mục-kiền-liên hỏi chư thiên vì sao được sanh lên cõi trời; câu trả lời là những việc rất nhỏ."
 pubDate: 2026-11-18T10:10:00-06:00

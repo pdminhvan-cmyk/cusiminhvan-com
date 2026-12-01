@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "kim cang", "bát-nhã", "t235", "cưu-ma-la-thập
 work: "Kim Cang Bát-nhã Ba-la-mật Kinh (金剛般若波羅蜜經)"
 heroImage: "/images/posts/dai-thua-kim-cang-03-hero-v3.webp"
 heroAlt: "Kinh Kim Cang Bát-nhã bài 3 — chữ Hán 忍辱, nhãn Đại Thừa"
-source: "CBETA, T08, no. 235 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
+source: "CBETA, T08, no. 235 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 ---
 

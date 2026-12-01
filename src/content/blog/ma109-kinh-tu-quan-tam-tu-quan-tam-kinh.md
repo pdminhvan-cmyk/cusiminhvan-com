@@ -8,7 +8,7 @@ tags: ["trung a-hàm", "ma109", "tự quán tâm kinh", "tự quán tâm", "ch�
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma109-hero-v1.webp"
 heroAlt: "Một vị Tỳ-kheo ngồi kiết già trên chiếu dưới gốc cây cổ thụ ở rừng Thắng Lâm, mắt khép hờ, lặng lẽ xét tâm mình — Kinh Tự Quán Tâm, Trung A-hàm 109"
-source: "SuttaCentral — MA 109 自觀心經 (Taishō T26, tr. 598b09–598c19) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 109 自觀心經 (Taishō T26, tr. 598b09–598c19) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -27,7 +27,7 @@ Nơi thuyết là nước Xá-vệ (<span class="han">舍衛國</span> <span cla
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Xá-vệ quốc, tại Thắng Lâm Cấp Cô Độc viên.</p>
 <p class="viet">Tôi nghe như vầy.</p>
 <p class="viet">Một thời Đức Phật trú tại nước Xá-vệ, trong rừng Thắng Lâm, vườn Cấp Cô Độc.</p>
-<span class="kinh-cite">MA 109 - T26 0598b09–b10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 109 - T26 0598b09–b10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma109-tu-quan-tam-v1.webp" alt="Minh hoạ: Đức Phật ngồi trên bệ đá dưới những cây cổ thụ ở rừng Thắng Lâm, một tay nâng lên giảng cho các Tỳ-kheo ngồi trên chiếu; phía trước bên phải, một vị Tỳ-kheo ngồi riêng kiết già, mắt khép hờ, lặng lẽ xét tâm mình" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -41,7 +41,7 @@ Lời mở đầu của Đức Phật đặt hai việc cạnh nhau: xét tâm n
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Nhược hữu Tỳ-kheo bất năng thiện quán ư tha tâm giả, đương tự thiện quán sát ư kỷ tâm, ưng học như thị.</p>
 <p class="viet">Bấy giờ Đức Thế Tôn bảo các Tỳ-kheo:</p>
 <p class="viet">“Nếu Tỳ-kheo không thiện xảo quán tâm người khác, hãy thiện xảo tự quán sát tâm của chính mình. Nên học như vậy.</p>
-<span class="kinh-cite">MA 109 - T26 0598b10–b12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 109 - T26 0598b10–b12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Bốn câu tự hỏi
@@ -57,7 +57,7 @@ Ghép hai phẩm chất ấy thành **bốn câu tự hỏi**: (1) được ch�
 <p class="han">云何比丘善自觀心？比丘者，若有此觀，必多所饒益：我為得內止，不得最上慧觀法耶？我為得最上慧觀法，不得內止耶？我為不得內止，亦不得最上慧觀法耶？我為得內止，亦得最上慧觀法耶？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà Tỳ-kheo thiện tự quán tâm? Tỳ-kheo giả, nhược hữu thử quán, tất đa sở nhiêu ích: ngã vị đắc nội chỉ, bất đắc tối thượng tuệ quán pháp da? Ngã vị đắc tối thượng tuệ quán pháp, bất đắc nội chỉ da? Ngã vị bất đắc nội chỉ, diệc bất đắc tối thượng tuệ quán pháp da? Ngã vị đắc nội chỉ, diệc đắc tối thượng tuệ quán pháp da?</p>
 <p class="viet">“Thế nào gọi là Tỳ-kheo thiện xảo quán tự tâm? Tỳ-kheo nếu có quán này, chắc chắn được nhiều lợi ích. ‘Phải chăng ta được chỉ của nội tâm, nhưng chưa được quán pháp bằng tối thượng tuệ? Phải chăng ta được quán pháp tối thượng tuệ, nhưng chưa được chỉ nội tâm? Phải chăng ta chưa được chỉ nội tâm, cũng chưa được quán pháp tối thượng tuệ? Phải chăng ta được chỉ nội tâm, cũng được quán pháp tối thượng tuệ?”</p>
-<span class="kinh-cite">MA 109 - T26 0598b12–b16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 109 - T26 0598b12–b16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
 </div></div>
 
 <img src="/images/posts/ma109-bon-truong-hop-v1.webp" alt="Sơ đồ bốn trường hợp tự quán tâm trong MA109: bảng hai chiều chỉ nội tâm (có/chưa) và quán pháp tối thượng tuệ (có/chưa), mỗi ô ghi việc phải làm — cầu quán, cầu chỉ, tinh cần như cứu lửa cháy đầu cháy áo, cầu lậu tận trí thông" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
@@ -77,7 +77,7 @@ Trường hợp thứ ba và thứ tư đi lệch khuôn: thứ ba không có g�
 <p class="han">若比丘觀已，則知我得內止，不得最上慧觀法者，彼比丘得內止已，當求最上慧觀法，彼於後時得內止，亦得最上慧觀法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Tỳ-kheo quán dĩ, tắc tri ngã đắc nội chỉ, bất đắc tối thượng tuệ quán pháp giả, bỉ Tỳ-kheo đắc nội chỉ dĩ, đương cầu tối thượng tuệ quán pháp, bỉ ư hậu thời đắc nội chỉ, diệc đắc tối thượng tuệ quán pháp.</p>
 <p class="viet">“Nếu Tỳ-kheo sau khi quán, liền biết rằng: ‘Ta được chỉ nội tâm, chưa được quán pháp tối thượng tuệ’. Tỳ-kheo ấy được chỉ nội tâm rồi, hãy nên mong cầu quán pháp tối thượng tuệ. Vị ấy sau đó được chỉ nội tâm và cũng được quán pháp tối thượng tuệ.</p>
-<span class="kinh-cite">MA 109 - T26 0598b16–b19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 109 - T26 0598b16–b19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 1. Được chỉ, chưa được quán → nương chỉ mà cầu quán
@@ -92,7 +92,7 @@ Trường hợp ngược lại: đã có quán mà chưa có chỉ. Vị ấy "t
 <p class="han">若比丘觀已，則知我得最上慧觀法，不得內止者，彼比丘住最上慧觀法已，當求內止，彼於後時得最上慧觀法，亦得內止。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Tỳ-kheo quán dĩ, tắc tri ngã đắc tối thượng tuệ quán pháp, bất đắc nội chỉ giả, bỉ Tỳ-kheo trụ tối thượng tuệ quán pháp dĩ, đương cầu nội chỉ, bỉ ư hậu thời đắc tối thượng tuệ quán pháp, diệc đắc nội chỉ.</p>
 <p class="viet">“Nếu Tỳ-kheo sau khi quán liền biết rằng: ‘Ta được quán pháp tối thượng tuệ, chưa được chỉ nội tâm’. Tỳ-kheo ấy trụ nơi quán pháp tối thượng tuệ rồi, hãy nên mong cầu nội chỉ tâm tĩnh chỉ. Vị ấy sau đó được quán pháp tối thượng tuệ và cũng được chỉ nội tâm.</p>
-<span class="kinh-cite">MA 109 - T26 0598b19–b22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 109 - T26 0598b19–b22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
 </div></div>
 
 (Bản Việt viết "hãy nên mong cầu nội chỉ tâm tĩnh chỉ"; Hán chỉ là <span class="han">當求內止</span> <span class="hanviet-inline">(đương cầu nội chỉ)</span>, "nên cầu nội chỉ" — cách diễn của bản dịch dài hơn nhưng nghĩa không khác.)
@@ -105,7 +105,7 @@ Trường hợp khó nhất: chưa có chỉ, cũng chưa có quán — "chưa �
 <p class="han">若比丘觀已，則知我不得內止，亦不得最上慧觀法者，如是比丘不得此善法，為欲得故，便以速求方便，學極精勤，正念正智，忍不令退。猶人為火燒頭、燒衣，急求方便救頭、救衣。如是，比丘不得此善法，為欲得故，便以速求方便，學極精勤，正念正智，忍不令退，彼於後時即得內止，亦得最上慧觀法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Tỳ-kheo quán dĩ, tắc tri ngã bất đắc nội chỉ, diệc bất đắc tối thượng tuệ quán pháp giả, như thị Tỳ-kheo bất đắc thử thiện pháp, vi dục đắc cố, tiện dĩ tốc cầu phương tiện, học cực tinh cần, chính niệm chính trí, nhẫn bất lệnh thoái. Do nhân vi hỏa thiêu đầu, thiêu y, cấp cầu phương tiện cứu đầu, cứu y. Như thị, Tỳ-kheo bất đắc thử thiện pháp, vi dục đắc cố, tiện dĩ tốc cầu phương tiện, học cực tinh cần, chính niệm chính trí, nhẫn bất lệnh thoái, bỉ ư hậu thời tức đắc nội chỉ, diệc đắc tối thượng tuệ quán pháp.</p>
 <p class="viet">“Nếu Tỳ-kheo sau khi quán liền biết rằng: ‘Ta chưa được chỉ nội tâm cũng chưa được tối thượng tuệ’. Như vậy Tỳ-kheo chưa được pháp thiện này; vì muốn được nên phải nhanh chóng tìm cầu phương tiện, học tập tinh cần, chánh niệm, chánh trí, kham nhẫn, đừng để bị thoái chuyển. Ví như người bị lửa đốt cháy đầu, đốt cháy áo, phải nhanh chóng tìm cầu phương tiện cứu đầu, cứu áo. Cũng vậy, Tỳ-kheo chưa được pháp thiện này, vì muốn được nên phải nhanh chóng tìm cầu phương tiện, học tập tinh cần, chánh niệm chánh trí, đừng để bị thoái chuyển. Vị ấy sau đó liền được chỉ nội tâm và cũng được quán pháp tối thượng tuệ.</p>
-<span class="kinh-cite">MA 109 - T26 0598b22–b29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 109 - T26 0598b22–b29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
 </div></div>
 
 Hai chỗ lệch nhỏ của bản Việt trong đoạn này: câu tự biết ghi "cũng chưa được tối thượng tuệ", trong khi Hán vẫn đủ chữ <span class="han">亦不得最上慧觀法</span> <span class="hanviet-inline">(diệc bất đắc tối thượng tuệ quán pháp)</span> ("cũng chưa được quán pháp bằng tuệ tối thượng"); và ở lần nhắc lại sau ảnh dụ, bản Việt sót "kham nhẫn" ("chánh niệm chánh trí, đừng để bị thoái chuyển"), trong khi Hán lặp đủ <span class="han">正念正智，忍不令退</span> <span class="hanviet-inline">(chính niệm chính trí, nhẫn bất lệnh thoái)</span> ở cả hai lần.
@@ -118,7 +118,7 @@ Trường hợp cuối: đã có cả chỉ lẫn quán. Vị ấy trú nơi ph�
 <p class="han">若比丘觀已，則知我得內止，亦得最上慧觀法。彼比丘住此善法已，當求漏盡智通作證。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược Tỳ-kheo quán dĩ, tắc tri ngã đắc nội chỉ, diệc đắc tối thượng tuệ quán pháp. Bỉ Tỳ-kheo trụ thử thiện pháp dĩ, đương cầu lậu tận trí thông tác chứng.</p>
 <p class="viet">“Nếu Tỳ-kheo sau khi quán tâm, liền biết rằng: ‘Ta được chỉ nội tâm, cũng được quán pháp tối thượng tuệ’. Tỳ-kheo ấy tạm trú nơi pháp thiện này rồi, hãy nên mong cầu tự thân chứng ngộ Lậu tận trí thông.</p>
-<span class="kinh-cite">MA 109 - T26 0598c01–c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 109 - T26 0598c01–c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
 </div></div>
 
 (Bản Việt ghi "tạm trú nơi pháp thiện này"; Hán là <span class="han">住此善法</span> <span class="hanviet-inline">(trụ thử thiện pháp)</span>, chỉ có "trú", không có chữ nào mang nghĩa "tạm".)
@@ -154,7 +154,7 @@ Khung trích đầy đủ cho y: câu nghịch lý, rồi hai câu hỏi đáp.
 <p class="viet">Vì sao vậy? Ta nói, ‘Không được cất chứa tất cả y, nhưng cũng nói được phép cất chứa tất cả y ’.</p>
 <p class="viet">“Loại y nào mà Ta nói không được cất chứa? Nếu cất chứa y mà tăng trưởng pháp ác bất thiện, suy thoái pháp thiện, loại y như vậy, Ta nói không được cất chứa.</p>
 <p class="viet">“Loại y nào Ta nói được phép cất chứa? Nếu cất chứa y mà tăng trưởng pháp thiện, suy thoái pháp ác bất thiện, loại y như vậy Ta nói được phép cất chứa”.</p>
-<span class="kinh-cite">MA 109 - T26 0598c03–c08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 109 - T26 0598c03–c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 2–4. Ăn uống, giường chõng, thôn ấp — "cũng giống như vậy"
@@ -165,7 +165,7 @@ Ba thứ tiếp theo không được giảng riêng; một câu gom lại: như 
 <p class="han">如衣、飲食、床榻村邑亦復如是</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như y, ẩm thực, sàng tháp thôn ấp diệc phục như thị</p>
 <p class="viet">Cũng như y áo, về uống ăn, giường chõng, thôn ấp, cũng giống như vậy.</p>
-<span class="kinh-cite">MA 109 - T26 0598c08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 109 - T26 0598c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
 </div></div>
 
 (Bản Việt đóng ngoặc lời Phật trước câu này, nên câu "Cũng như y áo…" đọc như lời người kết tập chen vào; theo cách chấm câu của bản Hán CBETA, câu <span class="han">如衣、飲食、床榻村邑亦復如是</span> <span class="hanviet-inline">(như y, ẩm thực, sàng tháp thôn ấp diệc phục như thị)</span> vẫn nằm trong lời Phật, nối liền với đoạn nói về y và đoạn nói về người.)
@@ -180,7 +180,7 @@ Với người, động từ đổi thành **quen thân** (<span class="han">狎
 <p class="viet">“Ta nói, không được quen thân tất cả mọi người, nhưng cũng nói được phép quen thân tất cả mọi người.</p>
 <p class="viet">“Loại người nào Ta nói không được quen thân? Nếu quen thân người mà tăng trưởng pháp ác bất thiện, suy thoái pháp thiện; người như vậy Ta thuyết giảng không được quen thân.</p>
 <p class="viet">“Loại người nào Ta nói được phép quen thân? Nếu quen thân người mà tăng trưởng pháp thiện, suy thoái pháp ác bất thiện; người như vậy Ta nói được phép quen thân.</p>
-<span class="kinh-cite">MA 109 - T26 0598c08–c14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 109 - T26 0598c08–c14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp năm thứ
@@ -201,7 +201,7 @@ Với người, động từ đổi thành **quen thân** (<span class="han">狎
 <p class="han">彼可習法知如真、不可習法亦知如真。彼可習法、不可習法知如真已，不可習法便不習，可習法便習，彼不可習不習，可習法習已，便增長善法，衰退惡不善法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ khả tập pháp tri như chân, bất khả tập pháp diệc tri như chân. Bỉ khả tập pháp, bất khả tập pháp tri như chân dĩ, bất khả tập pháp tiện bất tập, khả tập pháp tiện tập, bỉ bất khả tập bất tập, khả tập pháp tập dĩ, tiện tăng trưởng thiện pháp, suy thoái ác bất thiện pháp.</p>
 <p class="viet">“Vị ấy biết đúng như thật pháp nên tập hành, cũng biết đúng như thật pháp không nên tập hành. Vị ấy biết đúng như thật pháp nên tập hành, pháp không nên tập hành rồi, với pháp không nên tập hành thì không tập hành, với pháp nên tập liền tập hành. Vị ấy không tập hành pháp không nên tập hành, tập hành pháp nên tập hành rồi liền tăng trưởng pháp thiện, suy thoái pháp ác bất thiện.</p>
-<span class="kinh-cite">MA 109 - T26 0598c14–c17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 109 - T26 0598c14–c17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -213,7 +213,7 @@ Với người, động từ đổi thành **quen thân** (<span class="han">狎
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị vị Tỳ-kheo thiện tự quán tâm, thiện tự tri tâm, thiện thủ thiện xả.” Phật thuyết như thị. Bỉ chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">“Như vậy gọi là Tỳ-kheo thiện xảo quán tự tâm, khéo biết tự tâm, khéo thủ, khéo xả”.</p>
 <p class="viet">Phật thuyết như vậy. Các Tỳ-kheo sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 109 - T26 0598c17–c19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 109 - T26 0598c17–c19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma109/vi/tue_sy" target="_blank" rel="noopener">ma109/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -253,7 +253,7 @@ Theo danh mục tương đương của SuttaCentral (`/api/parallels/ma109`, tra
 | Đoạn "pháp nên tập" | có; kết "khéo thủ, khéo xả" | không có |
 | Kết | Phật thuyết, các Tỳ-kheo hoan hỷ phụng hành | dừng ở lời Phật, không có câu hoan hỷ |
 
-Một chi tiết nhỏ ở cước chú: Tuệ Sỹ dẫn câu Pāḷi tương ứng với lậu tận trí thông là "āsavānaṃ khayāya yo karaṇīyo" (chú thích 4); bản Pāḷi AN 10.54 trên SuttaCentral ghi *yogo karaṇīyo* ("cần nỗ lực"), nên chữ "yo" trong cước chú có lẽ là lỗi in.
+Một chi tiết nhỏ ở cước chú: HT. Thích Tuệ Sỹ dẫn câu Pāḷi tương ứng với lậu tận trí thông là "āsavānaṃ khayāya yo karaṇīyo" (chú thích 4); bản Pāḷi AN 10.54 trên SuttaCentral ghi *yogo karaṇīyo* ("cần nỗ lực"), nên chữ "yo" trong cước chú có lẽ là lỗi in.
 
 ## Tra cứu trong bài
 
@@ -268,7 +268,7 @@ Một chi tiết nhỏ ở cước chú: Tuệ Sỹ dẫn câu Pāḷi tương �
 
 - Hán — Trung A-hàm 109, <span class="han">自觀心經</span> <span class="hanviet-inline">(tự quán tâm kinh)</span>, Taishō T26, tr. 598b09–598c19 (CBETA): [ma109/lzh/taisho — SuttaCentral](https://suttacentral.net/ma109/lzh/taisho)
 - Việt — HT. Tuệ Sỹ dịch: [ma109/vi/tue_sy — SuttaCentral](https://suttacentral.net/ma109/vi/tue_sy)
-- Tuệ Sỹ (dịch, chú), *Kinh Trung A-hàm*, tập II, "109. Kinh Tự Quán Tâm (I)", tr. ~856–859, chú thích 1–7 (bản có cước chú; "~" = số trang suy ra từ bản số hóa).
+- HT. Thích Tuệ Sỹ (dịch, chú), *Kinh Trung A-hàm*, tập II, "109. Kinh Tự Quán Tâm (I)", tr. ~856–859, chú thích 1–7 (bản có cước chú; "~" = số trang suy ra từ bản số hóa).
 - Danh mục kinh tương đương: [MA 109 — SuttaCentral](https://suttacentral.net/ma109) (API parallels, tra ngày 21/10/2026).
 - Bản Pāḷi tương đương trọn kinh — AN 10.54 *Samatha Sutta*: [an10.54 Pāḷi — SuttaCentral](https://suttacentral.net/an10.54/pli/ms) · [bản Anh Bhikkhu Sujato — SuttaCentral](https://suttacentral.net/an10.54/en/sujato)
 - Bài cùng cặp trên site (tương đương một phần): [MN114 - Kinh Nên Hành Trì, Không Nên Hành Trì](/blog/mn114-kinh-nen-hanh-tri-khong-nen-hanh-tri-sevitabbasevitabba/) · nguyên văn [MN 114 Pāḷi — SuttaCentral](https://suttacentral.net/mn114/pli/ms)

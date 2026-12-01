@@ -14,7 +14,7 @@ faq:
   - { q: "Vua Tì-tứ đưa ra những lý lẽ gì?", a: "Người thân làm ác chết đi không về báo tin địa ngục; người thân làm lành chết đi không về báo tin cõi trời; người chết không còn hỏi han; tội nhân bị giết thì nặng hơn khi sống; nhốt người vào nồi, mổ xẻ tận tủy cũng không thấy chúng sanh đi ra." }
   - { q: "Vì sao vua Tì-tứ sau khi chết chỉ sanh vào cung điện trống?", a: "Vua có bố thí nhưng không chí tâm: đồ ăn thô, áo vải xấu. Vua sanh vào cung điện trống ở rừng Nhung thọ thuộc cõi Tứ thiên vương, rồi nhờ Tôn giả Kiều-hiêm-bát-đế nhắn người cõi Diêm-phù phải chí tâm bố thí." }
   - { q: "MA71 tương đương kinh Pāḷi nào?", a: "Theo /api/parallels của SuttaCentral, MA71 tương đương DN23 (Pāyāsisutta, Trường Bộ) và Trường A-hàm DA7, T45. Không có kinh Trung Bộ (MN) tương đương." }
-source: "CBETA T26 (Trung A-hàm), quyển 16, kinh số 71 + bản Việt Tuệ Sỹ trên SuttaCentral; đối chiếu DN23 (SuttaCentral)"
+source: "CBETA T26 (Trung A-hàm), quyển 16, kinh số 71 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu DN23 (SuttaCentral)"
 draft: false
 ---
 
@@ -32,7 +32,7 @@ Phẩm trước, phẩm Tập tương ưng (MA42-57): bắt đầu từ [MA42 - 
 
 Tôn giả Cưu-ma-la Ca-diếp đi qua nước Câu-tát-la, đến Tư-hòa-đề, ở rừng Thi-nhiếp-hòa phía bắc làng. Tư-hòa-đề là phong ấp vua [Ba-tư-nặc](/tra-cuu/pasenadi/) cấp cho vua Tì-tứ. Bà-la-môn và cư sĩ trong ấp kéo nhau đi gặp Tôn giả; vua sai người bảo họ chờ để cùng đi, dặn trước: đừng để Sa-môn ấy lừa rằng có đời sau. Đây là kinh thứ bảy, kinh cuối của phẩm Vương tương ưng, nằm trọn trong quyển 16.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Kinh rất dài, bài chỉ trích từng đoạn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Kinh rất dài, bài chỉ trích từng đoạn.
 
 ## Câu hỏi đầu tiên: mặt trời, mặt trăng
 
@@ -44,7 +44,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">Này Ca-diếp, tôi quan niệm thế này, chủ trương thế này: ‘Không có đời sau, không có chúng sanh hóa sanh’. Ý Sa-môn Cưu-ma-la Ca-diếp nghĩ sao?”</p>
 <p class="viet">Tôn giả Cưu-ma-la Ca-diếp đáp:</p>
 <p class="viet">“Vua Tì-tứ, tôi nay hỏi vua, vua hiểu thế nào trả lời thế ấy. Ý vua thế nào, mặt trời, mặt trăng này thuộc về thế giới này hay thế giới khác?”</p>
-<span class="kinh-cite">MA 71 - T26 0525c03–c08 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma71/vi/tue_sy" target="_blank" rel="noopener">ma71/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_016" target="_blank" rel="noopener">CBETA T0026_016</a></span>
+<span class="kinh-cite">MA 71 - T26 0525c03–c08 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma71/vi/tue_sy" target="_blank" rel="noopener">ma71/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_016" target="_blank" rel="noopener">CBETA T0026_016</a></span>
 </div></div>
 
 Vua không đáp mà nói "còn có lý do khác". Từ đây, kinh đi theo một khuôn: vua nêu một lý lẽ, Tôn giả đáp bằng ví dụ, rồi nhắc: hãy quán đời sau như vậy, đừng như cái thấy của mắt thịt.
@@ -68,7 +68,7 @@ Ví dụ người vợ trẻ tự mổ bụng để xem con trai hay gái là c�
 <p class="han">如是，蜱肆！若人活命存者，則能言語共相慰勞，若其命終，便不能言共相慰勞。蜱肆！汝應如是觀眾生生，莫如肉眼之所見也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị, bi (tỳ) tứ! Nhược nhân hoạt mạng tồn giả, tắc năng ngôn ngữ cộng tương (tướng) úy lao, nhược kỳ mạng chung, tiện bất năng ngôn cộng tương úy lao. Bi tứ! Nhữ ưng (ứng) như thị quán (quan) chúng sinh sinh, mạc như nhục nhãn chi sở kiến (hiện) dã.</p>
 <p class="viet">Này vua Tì-tứ, cũng như vậy, nếu người còn sống mới có thể nói năng, hỏi han nhau được. Nếu khi chết thì không thể nói năng, hỏi han được nữa. Này vua Tì-tứ, vua nên quán chúng sanh sanh ra thì cũng như vậy, chứ đừng giống cái thấy của con mắt thịt.</p>
-<span class="kinh-cite">MA 71 - T26 0528a17–a19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma71/vi/tue_sy" target="_blank" rel="noopener">ma71/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_016" target="_blank" rel="noopener">CBETA T0026_016</a></span>
+<span class="kinh-cite">MA 71 - T26 0528a17–a19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma71/vi/tue_sy" target="_blank" rel="noopener">ma71/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_016" target="_blank" rel="noopener">CBETA T0026_016</a></span>
 </div></div>
 
 ## Không bỏ vì sợ mất mặt
@@ -79,7 +79,7 @@ Hết lý lẽ, vua đổi cách nói: không phải vì kiến chấp đúng, m
 <p class="han">但我此見欲取、恚取、怖取、癡取，終不能捨。所以者何？若有他國異人聞之，便作是說：『蜱肆王有見長夜受持，彼為沙門鳩摩羅迦葉之所降伏、所治、斷捨。』迦葉！是故我此見欲取、恚取、怖取、癡取，終不能捨。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đãn ngã thử kiến (hiện) dục thủ, khuể thủ, bố thủ, si thủ, chung bất năng xả. Sở dĩ giả hà? Nhược hữu tha quốc dị nhân văn chi, tiện tác thị thuyết (duyệt, thuế): ‘Bi (tỳ) tứ vương (vượng) hữu kiến trường (trưởng, trướng) dạ thọ trì, bỉ vi (vy, vị) Sa-môn cưu ma la ca diệp chi sở hàng (giáng) phục, sở trị, đoạn xả. ’ca diệp! Thị cố ngã thử kiến dục thủ, khuể thủ, bố thủ, si thủ, chung bất năng xả. ”</p>
 <p class="viet">nhưng tôi đối với quan niệm này, bảo thủ vì dục, bảo thủ vì sân nhuế, bảo thủ vì sợ hãi, bảo thủ vì ngu si, trọn không thể xả bỏ. Vì sao? Nếu có người ở nước khác nghe được, liền bảo rằng: ‘Vua Tì-tứ có quan niệm đã thọ trì lâu dài, nay bị Sa-môn Ca-diếp hàng phục, sửa sai nên đoạn trừ và xả bỏ’. Này Ca-diếp, vì thế, tôi đối với quan niệm này bảo thủ vì dục, bảo thủ vì nhuế, bảo thủ vì sợ hãi, bảo thủ vì si, trọn không thể xả bỏ.”</p>
-<span class="kinh-cite">MA 71 - T26 0529b13–b18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma71/vi/tue_sy" target="_blank" rel="noopener">ma71/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_016" target="_blank" rel="noopener">CBETA T0026_016</a></span>
+<span class="kinh-cite">MA 71 - T26 0529b13–b18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma71/vi/tue_sy" target="_blank" rel="noopener">ma71/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_016" target="_blank" rel="noopener">CBETA T0026_016</a></span>
 </div></div>
 
 Tôn giả đáp bằng bốn ví dụ: người gánh gai không chịu đổi lấy vàng, hai đoàn xe gặp kẻ bảo bỏ nước cũ trên đường đói kém, người ăn gian bánh trúng độc, người nuôi heo gánh phân dưới mưa. Ví dụ cuối là con heo trát phân lên mình để con cọp nhường đường.
@@ -94,7 +94,7 @@ Tôn giả đáp bằng bốn ví dụ: người gánh gai không chịu đổi 
 <p class="viet">Thưa Tôn giả, ngay từ đầu Tôn giả nói ví dụ mặt trời và mặt trăng. Lúc nghe xong, tôi hiểu ngay, hoan hỷ thọ trì, nhưng tôi muốn được nghe những biện tài càng lúc càng cao siêu của bậc thượng diệu trí ở nơi Tôn giả nên tôi hỏi đi hỏi lại mãi. Tôi nay nương mình quy y Tôn giả Ca-diếp.”</p>
 <p class="viet">Tôn giả Ca-diếp bảo:</p>
 <p class="viet">“Này vua Tì-tứ, vua chớ quy y tôi. Tôi đã quy y Phật, vua cũng nên quy y theo Ngài.”</p>
-<span class="kinh-cite">MA 71 - T26 0531b09–b13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma71/vi/tue_sy" target="_blank" rel="noopener">ma71/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_016" target="_blank" rel="noopener">CBETA T0026_016</a></span>
+<span class="kinh-cite">MA 71 - T26 0531b09–b13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma71/vi/tue_sy" target="_blank" rel="noopener">ma71/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_016" target="_blank" rel="noopener">CBETA T0026_016</a></span>
 </div></div>
 
 Vua định bố thí trăm, ngàn người trong bảy ngày. Tôn giả khuyên bố thí lâu dài, vì Sa-môn bốn phương nghe tin sẽ đến muộn hơn bảy ngày, như hạt giống tốt phải gặp mưa đúng thời.
@@ -107,7 +107,7 @@ Vua bố thí nhưng đồ ăn thô, chỉ cháo đậu, rau và một lát gừ
 <p class="han">若行施修福時，當至心與，自手與，自往與，至信與，知有業、有業報與。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược hành (hạnh, hàng, hạng) thí (thi, dị, thỉ) tu phúc thời, đương (đáng) chí tâm dữ, tự thủ dữ, tự vãng dữ, chí tín dữ, tri hữu nghiệp, hữu nghiệp báo dữ.</p>
 <p class="viet">Nếu có bố thí, tu phước thì hãy chí tâm bố thí, tự tay bố thí, tự mình đến bố thí, chí tín bố thí, biết có nghiệp báo bố thí.</p>
-<span class="kinh-cite">MA 71 - T26 0532b09–b11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma71/vi/tue_sy" target="_blank" rel="noopener">ma71/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_016" target="_blank" rel="noopener">CBETA T0026_016</a></span>
+<span class="kinh-cite">MA 71 - T26 0532b09–b11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma71/vi/tue_sy" target="_blank" rel="noopener">ma71/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_016" target="_blank" rel="noopener">CBETA T0026_016</a></span>
 </div></div>
 
 ## Giải thích
@@ -128,7 +128,7 @@ Vua bố thí nhưng đồ ăn thô, chỉ cháo đậu, rau và một lát gừ
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Ba-tư-nặc](/tra-cuu/pasenadi/) · [A-la-hán](/tra-cuu/a-la-han/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: mở đầu, vua sai người (tóm); câu hỏi đầu + mặt trời mặt trăng (trích); 6 lý lẽ (bảng tóm); tù và (trích); bảo thủ 4 lý do (trích); 4 ví dụ gai-vàng, đoàn xe, bánh độc, heo-phân, heo-cọp (tóm); quy y (trích); bố thí lâu dài, hạt giống (tóm); Ưu-đa-la, cung điện trống (tóm); lời nhắn (trích) -->
@@ -138,6 +138,6 @@ Vua bố thí nhưng đồ ăn thô, chỉ cháo đậu, rau và một lát gừ
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 16, kinh số 71: [CBETA T0026_016](https://cbetaonline.dila.edu.tw/zh/T0026_016)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma71/vi/tue_sy](https://suttacentral.net/ma71/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma71/vi/tue_sy](https://suttacentral.net/ma71/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma71](https://suttacentral.net/ma71)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

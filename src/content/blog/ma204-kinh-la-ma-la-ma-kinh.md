@@ -27,10 +27,10 @@ Kinh thuộc quyển 56, phẩm Bô-lợi-đa (<span class="han">晡利多品</s
 <p class="viet">Một thời Phật trú tại nước Xá-vệ, trong Đông viên, giảng đường Lộc tử mẫu.</p>
 <p class="viet">Bấy giờ Thế Tôn vào lúc xế trưa, từ tĩnh tọa dậy, bước xuống giảng đường, nói với Tôn giả A-nan rằng:</p>
 <p class="viet">“Bây giờ Ta và ngươi đến sông A-di-la-bà-đề để tắm.”</p>
-<span class="kinh-cite">MA 204 - T26 0775c08–c11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0775c08–c11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
-Sau lời ấy, [Tôn giả A-nan](/tra-cuu/ananda/) cầm then cửa đi khắp các cốc gọi: "Chư Hiền, hãy đi đến nhà Bà-ma-môn La-ma." Trong khi đó Thế Tôn ra [sông A-di-la-bà-đề](/tra-cuu/aciravata/) tắm; tắm xong, A-nan đứng sau cầm quạt quạt Phật rồi chấp tay thỉnh Ngài vì lòng từ bi ghé nhà La-ma — nơi "rất tốt, ngăn nắp, rất khả ái". Thế Tôn im lặng nhận lời. Khi tới nơi, một số đông Tỳ-kheo đang ngồi thuyết pháp; Ngài đứng ngoài cửa đợi họ nói xong, rồi tằng hắng gõ cửa, bước vào ngồi trước chúng và hỏi họ vừa bàn chuyện gì, vì sao tụ tập. Các Tỳ-kheo thưa rằng đang thuyết pháp, và Thế Tôn khen ngợi.
+Sau lời ấy, [Tôn giả A-nan](/tra-cuu/ananda/) cầm then cửa đi khắp các cốc gọi: "Chư Hiền, hãy đi đến nhà Bà-ma-môn La-ma." Trong khi đó Thế Tôn ra [sông A-di-la-bà-đề](/tra-cuu/aciravata/) tắm; tắm xong, Tôn giả A-nan đứng sau cầm quạt quạt Phật rồi chấp tay thỉnh Ngài vì lòng từ bi ghé nhà La-ma — nơi "rất tốt, ngăn nắp, rất khả ái". Thế Tôn im lặng nhận lời. Khi tới nơi, một số đông Tỳ-kheo đang ngồi thuyết pháp; Ngài đứng ngoài cửa đợi họ nói xong, rồi tằng hắng gõ cửa, bước vào ngồi trước chúng và hỏi họ vừa bàn chuyện gì, vì sao tụ tập. Các Tỳ-kheo thưa rằng đang thuyết pháp, và Thế Tôn khen ngợi.
 
 <img src="/images/posts/ma204-canh-loc-da-v1.webp" alt="Minh hoạ: Đức Phật ngồi giảng pháp trước năm vị Tỳ-kheo trong vườn Lộc dã có nai ở Ba-la-nại lúc ban mai" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
@@ -38,7 +38,7 @@ Sau lời ấy, [Tôn giả A-nan](/tra-cuu/ananda/) cầm then cửa đi khắp
 <p class="han">善哉！善哉！比丘集坐當行二事：一曰說法，二曰默然。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thiện tai! Thiện tai! Tỳ-kheo tập tọa đương hành nhị sự: nhất viết thuyết pháp, nhị viết mặc nhiên.</p>
 <p class="viet">“Lành thay! Lành thay, Tỳ-kheo khi tụ tập ngồi lại nên làm hai việc; một là thuyết pháp, hai là im lặng.</p>
-<span class="kinh-cite">MA 204 - T26 0775c28–0776a01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0775c28–0776a01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Hai loại tìm cầu: Thánh cầu và phi Thánh cầu
@@ -49,7 +49,7 @@ Lời dạy chính mở ra bài kinh: mọi sự tìm cầu chia làm hai — **
 <p class="han">有二種求，一曰聖求，二曰非聖求。云何非聖求？有一實病法、求病法，實老法、死法、愁憂慼法，實穢污法、求穢污法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Hữu nhị chủng cầu, nhất viết Thánh Cầu, nhị viết phi Thánh Cầu. Vân hà phi Thánh Cầu? Hữu nhất thật bệnh pháp, cầu bệnh pháp, thật lão pháp, tử pháp, sầu ưu thích pháp, thật uế ô pháp, cầu uế ô pháp.</p>
 <p class="viet">“Có hai loại tìm cầu. Một là Thánh cầu và hai là phi Thánh cầu. Thế nào là phi Thánh cầu? Có một hạng người thật sự lệ thuộc bệnh tật nhưng lại tìm cầu tật bệnh; thật sự lệ thuộc sự chết nhưng lại tìm cầu sự chết, thật sự lệ thuộc vào ưu bi khổ não, lệ thuộc sự tạp uế, nhưng lại tìm cầu sự tạp uế.</p>
-<span class="kinh-cite">MA 204 - T26 0776a03–a05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0776a03–a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 Những thứ "lệ thuộc bệnh" ấy là gì? Thế Tôn kể một danh sách những vật người ta bám giữ: **con cái, anh em**; rồi **voi, ngựa, bò, dê, nô tỳ, tiền tài, trân bảo, lúa gạo**. Tất cả đều là "bệnh pháp", "pháp tổn hại"; chúng sanh xúc chạm, đắm nhiễm, tham ái, dính trước, kiêu ngạo mà thọ nhập, không thấy nguy hiểm, không thấy lối ra.
@@ -58,7 +58,7 @@ Những thứ "lệ thuộc bệnh" ấy là gì? Thế Tôn kể một danh sá
 <p class="han">兒子、兄弟是病法也。象馬、牛羊、奴婢、錢財、珍寶、米穀是病害法，眾生於中觸染貪著，憍慠受入，不見災患，不見出要，而取用之。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhi tử, huynh đệ thị bệnh pháp dã. Tượng mã, ngưu dương, nô tỳ, tiền tài, trân bảo, mễ cốc thị bệnh hại pháp, chúng sinh ư trung xúc nhiễm tham trước, kiêu ngạo thọ nhập, bất kiến tai hoạn, bất kiến xuất yếu, nhi thủ dụng chi.</p>
 <p class="viet">Con cái, anh em, đó là bệnh pháp. Voi, ngựa, bò, dê, nô tỳ, tiền tài, trân bảo, lúa gạo, là sự bệnh pháp. Chúng sanh ở trong đó xúc chạm, đắm nhiễm, tham ái, dính trước, kiêu ngạo mà thọ nhập, không thấy sự nguy hiểm, không thấy sự xuất yếu.</p>
-<span class="kinh-cite">MA 204 - T26 0776a06–a09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0776a06–a09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 Cũng danh sách ấy lặp lại cho "pháp lệ thuộc già, chết, sầu bi ưu não, tạp uế". Kết luận: người đã lệ thuộc như thế mà đi tìm chính cái bị chi phối thì "muốn đạt được Niết-bàn an ổn vô thượng là trường hợp **không thể có**" — đó gọi là phi Thánh cầu. Ngược lại là Thánh cầu.
@@ -67,7 +67,7 @@ Cũng danh sách ấy lặp lại cho "pháp lệ thuộc già, chết, sầu bi
 <p class="han">云何聖求耶？有一作是念：『我自實病法，無辜求病法，我自實老法、死法，愁憂慼法，穢污法，無辜求穢污法。我今寧可求無病無上安隱涅槃，求無老、無死，無愁憂慼，無穢污法無上安隱涅槃。』彼人便求無病無上安隱涅槃，得無病無上安隱涅槃者，必有是處。求無老、無死，無愁憂慼，無穢污無上安隱涅槃，得無老、無死，無愁憂慼，無穢污無上安隱涅槃者，必有是處。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vân hà Thánh Cầu da? Hữu nhất tác thị niệm: ‘Ngã tự thật bệnh pháp, vô cô cầu bệnh pháp, ngã tự thật lão pháp, tử pháp, sầu ưu thích pháp, uế ô pháp, vô cô cầu uế ô pháp. Ngã kim ninh khả cầu vô bệnh vô thượng an ổn Niết-bàn, cầu vô lão, vô tử, vô sầu ưu thích, vô uế ô pháp vô thượng an ổn Niết-bàn.’ Bỉ nhân tiện cầu vô bệnh vô thượng an ổn Niết-bàn, đắc vô bệnh vô thượng an ổn Niết-bàn giả, tất hữu thị xứ. Cầu vô lão, vô tử, vô sầu ưu thích, vô uế ô vô thượng an ổn Niết-bàn, đắc vô lão, vô tử, vô sầu ưu thích, vô uế ô vô thượng an ổn Niết-bàn giả, tất hữu thị xứ.</p>
 <p class="viet">“Thế nào là Thánh cầu? Có một hạng người suy nghĩ như thế này, ‘Ta thật sự lệ thuộc tật bệnh, không bõ tìm cầu pháp tật bệnh. Ta thật sự lệ thuộc sự già, sự chết, sự sầu bi khổ não, sự tạp uế, không bõ sự tìm cầu pháp tạp uế. Vậy ta hãy tìm cầu cái không bệnh, vô thượng an ổn Niết-bàn. Tìm cầu cái không già, không chết, không sầu bi ưu não, không tạp uế, vô thượng an ổn, Niết-bàn.’ Người ấy bèn tìm cầu cái không bệnh, vô thượng an ổn Niết-bàn và đạt được không bệnh, vô thượng an ổn Niết-bàn đối với người ấy là trường hợp có thể có. Người đó tìm cầu cái không già, không chết, không sầu bi ưu não, không tạp uế, vô thượng an ổn Niết-bàn, và đạt được không già, không chết, không sầu bi ưu não, không tạp uế, vô thượng an ổn Niết-bàn đối với người đó là trường hợp có thể có.</p>
-<span class="kinh-cite">MA 204 - T26 0776a17–a26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0776a17–a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Chính Ta trước kia cũng tìm cầu như vậy
@@ -78,7 +78,7 @@ Cũng danh sách ấy lặp lại cho "pháp lệ thuộc già, chết, sầu bi
 <p class="han">我本未覺無上正盡覺時，亦如是念：『我自實病法，無辜求病法，我自實老法、死法，愁憂慼法，穢污法，無辜求穢污法，我今寧可求無病無上安隱涅槃，求無老、無死、無愁憂慼，無穢污無上安隱涅槃耶？』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã bản vị giác vô thượng chính tận giác thời, diệc như thị niệm: ‘Ngã tự thật bệnh pháp, vô cô cầu bệnh pháp, ngã tự thật lão pháp, tử pháp, sầu ưu thích pháp, uế ô pháp, vô cô cầu uế ô pháp, ngã kim ninh khả cầu vô bệnh vô thượng an ổn Niết-bàn, cầu vô lão, vô tử, vô sầu ưu thích, vô uế ô vô thượng an ổn Niết-bàn da?’</p>
 <p class="viet">“Ta trước kia khi chưa chứng Vô thượng Chánh đẳng chánh giác cũng suy nghĩ như vầy, ‘Ta thực sự lệ thuộc tật bệnh, không bõ tìm cầu sự tật bệnh. Ta thực sự lệ thuộc già, chết, sầu bi ưu não, tạp uế, không bõ tìm cầu cái không già, không chết, không sầu bi ưu não, không tạp uế. Vậy ta có nên tìm cầu cái không bệnh, vô thượng an ổn Niết-bàn; tìm cầu cái không già, không chết, không sầu bi ưu não, không tạp uế, vô thượng an ổn Niết-bàn chăng?’</p>
-<span class="kinh-cite">MA 204 - T26 0776a26–0776b01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0776a26–0776b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Xuất gia năm hai mươi chín tuổi
@@ -89,7 +89,7 @@ Bản Hán nêu rõ **tuổi xuất gia là hai mươi chín** — một chi ti�
 <p class="han">我時年少童子，清淨青髮，盛年年二十九，爾時極多樂戲，莊飾遊行。我於爾時，父母啼哭，諸親不樂，我剃除鬚髮，著袈裟衣，至信、捨家、無家、學道，護身命清淨，護口、意命清淨。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã thời niên thiểu đồng tử, thanh tịnh thanh phát, thịnh niên niên nhị thập cửu, nhĩ thời cực đa lạc hí, trang sức du hành. Ngã ư nhĩ thời, phụ mẫu đề khốc, chư thân bất lạc, ngã thế trừ tu phát, trước ca-sa y, chí tín, xả gia, vô gia, học đạo, hộ thân mạng thanh tịnh, hộ khẩu, ý mạng thanh tịnh.</p>
 <p class="viet">“Ta vào thời thiếu niên trong trắng, mái tóc xanh mướt, cho đến thời tráng niên năm hai mươi chín tuổi, bấy giờ sống cực kỳ hoan lạc, vui đùa, trang sức, du hành. Ta vào lúc ấy mặc dù cha mẹ khóc lóc, thân thuộc không ai vui, nhưng Ta cạo bỏ râu tóc, mặc áo ca-sa, chí tín, lìa bỏ gia đình, sống không gia đình, để học đạo; thủ hộ thân mạng thanh tịnh, thủ hộ khẩu và ý mạng thanh tịnh.</p>
-<span class="kinh-cite">MA 204 - T26 0776b01–b05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0776b01–b05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Học với A-la-la Già-la-ma: Vô sở hữu xứ
@@ -100,7 +100,7 @@ Thành tựu giới thân rồi, Bồ-tát tìm đến [A-la-la Già-la-ma](/tra
 <p class="han">便往阿羅羅伽羅摩所，問曰：『阿羅羅！我欲於汝法行梵行，為可爾不？』阿羅羅答我曰：『賢者！我無不可，汝欲行便行。』我復問曰：『阿羅羅！云何汝此法自知自覺自作證耶？』阿羅羅答我曰：『賢者！我度一切識處，得無所有處成就遊。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tiện vãng A-la-la Già-la-ma sở, vấn viết: ‘A-la-la! Ngã dục ư nhữ pháp hành phạm hạnh, vi khả nhĩ bất?’ A-la-la đáp ngã viết: ‘Hiền giả! Ngã vô bất khả, nhữ dục hành tiện hành.’ Ngã phục vấn viết: ‘A-la-la! Vân hà nhữ thử pháp tự tri tự giác tự tác chứng da?’ A-la-la đáp ngã viết: ‘Hiền giả! Ngã độ nhất thiết thức xứ, đắc vô sở hữu xứ thành tựu du.</p>
 <p class="viet">cho nên lại tìm nơi A-la-la Già-la-ma, hỏi rằng, ‘Thưa A-la-la, tôi muốn theo pháp của người để tu học phạm hạnh được chăng?’ A-la-la trả lời rằng, ‘Này Hiền giả, không có gì là không được. Hiền giả muốn hành thì hành.’ Ta lại hỏi, ‘Người làm thế nào để tự tri, tự giác, tự tác chứng pháp này?’ A-la-la đáp, ‘Ta vượt qua tất cả thức xứ, đạt được vô sở hữu xứ, thành tựu an trụ.</p>
-<span class="kinh-cite">MA 204 - T26 0776b08–b13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0776b08–b13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 Bồ-tát tự nhủ: không riêng A-la-la, chính Ngài cũng có đủ **niềm tin, tinh tấn và tuệ**, nên tự mình nỗ lực và chẳng bao lâu cũng chứng được Vô sở hữu xứ ngang thầy. A-la-la liền tôn Ngài — người đệ tử — **ngang hàng với mình**, mời cùng lãnh đạo đồ chúng, tối thượng cung kính cúng dường. Nhưng Ngài xét: pháp này "không đưa đến trí, không đưa đến giác, không đưa đến Niết-bàn", nên xả bỏ mà đi tìm tiếp.
@@ -113,7 +113,7 @@ Rời A-la-la, Bồ-tát đến [Uất-đà-la La-ma Tử](/tra-cuu/uddaka-ramap
 <p class="han">往詣欝陀羅羅摩子所，問曰：『欝陀羅！我欲於汝法中學，為可爾不？』欝陀羅羅摩子答我曰：『賢者！我無不可，汝欲學便學。』我復問曰：『欝陀羅！汝羅摩子，自知自覺自作證何等法耶？』欝陀羅羅摩子答我曰：『賢者！度一切無所有處，得非有想非無想處成就遊。賢者！我父羅摩自知自覺自作證，謂此法也。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vãng nghệ Uất-đà-la La-ma Tử sở, vấn viết: ‘Uất-đà-la! Ngã dục ư nhữ pháp trung học, vi khả nhĩ bất?’ Uất-đà-la La-ma Tử đáp ngã viết: ‘Hiền giả! Ngã vô bất khả, nhữ dục học tiện học.’ Ngã phục vấn viết: ‘Uất-đà-la! Nhữ La-ma Tử, tự tri tự giác tự tác chứng hà đẳng pháp da?’ Uất-đà-la La-ma Tử đáp ngã viết: ‘Hiền giả! Độ nhất thiết vô sở hữu xứ, đắc phi hữu tưởng phi vô tưởng xứ thành tựu du. Hiền giả! Ngã phụ La-ma tự tri tự giác tự tác chứng, vị thử pháp dã.</p>
 <p class="viet">“Rồi Ta đi đến chỗ Uất-đà-la La-ma Tử, hỏi rằng, ‘Thưa Uất-đà-la, tôi muốn ở trong pháp của người mà học hỏi, có thể được chăng?’ Uất-đà-la La-ma Tử trả lời Ta rằng, ‘Hiền giả, không có gì là không được. Người muốn học thì học.’ Ta lại hỏi, ‘Thưa Uất-đà-la, cha ngài là La-ma, người tự tri, tự giác, tự tác chứng pháp gì?’ Uất-đà-la La-ma Tử đáp, ‘Hiền giả, ta vượt qua tất cả vô sở hữu xứ, đạt được phi tưởng phi phi tưởng xứ, thành tựu an trụ. Hiền giả, pháp mà cha ta La-ma tự tri, tự giác, tự tác chứng, là pháp này.’</p>
-<span class="kinh-cite">MA 204 - T26 0776c06–c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0776c06–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 Cũng như trước, Ngài tự chứng được pháp ấy, được Uất-đà-la mời cùng lãnh đạo đồ chúng; nhưng vẫn xét rằng pháp này "không đưa đến Niết-bàn" nên xả bỏ, tiếp tục tìm cầu cái không bệnh, vô thượng an ổn.
@@ -126,7 +126,7 @@ Rời cả hai thầy, Bồ-tát đi về phía nam núi Tượng đỉnh, đế
 <p class="han">往象頂山南，欝鞞羅梵志村，名曰斯那。於彼中地至可愛樂，山林欝茂，尼連禪河清流盈岸。我見彼已，便作是念：『此地至可愛樂，山林欝茂，尼連禪河清流盈岸，若族姓子欲有學者，可於中學，我亦當學，我今寧可於此中學。』即便持草往詣覺樹，到已布下敷尼師檀，結跏趺坐，要不解坐，至得漏盡，我便不解坐，至得漏盡。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vãng tượng đỉnh sơn nam, uất bệ la Phạm chí thôn, danh viết Tư-na. Ư bỉ trung địa chí khả ái lạc, sơn lâm uất mậu, Ni-liên-thiền hà thanh lưu doanh ngạn. Ngã kiến bỉ dĩ, tiện tác thị niệm: ‘Thử địa chí khả ái lạc, sơn lâm uất mậu, Ni-liên-thiền hà thanh lưu doanh ngạn, nhược tộc tính tử dục hữu học giả, khả ư trung học, ngã diệc đương học, ngã kim ninh khả ư thử trung học.’ Tức tiện trì thảo vãng nghệ giác thụ, đáo dĩ bố hạ phu ni-sư-đàn, kết già phu tọa, yếu bất giải tọa, chí đắc lậu tận, ngã tiện bất giải tọa, chí đắc lậu tận.</p>
 <p class="viet">“Rồi Ta đi về phía nam núi Tượng đỉnh, đến tại Uất-tì-la, một ngôi làng của Bà-ma-môn tên gọi là Tư-na, đây là một khoảng đất xinh xắn, khả ái, núi rừng sầm uất, sông Ni-liên-thiền với dòng nước trong xanh chảy tràn lên bờ. Ta thấy khoảnh đất ấy, bèn nghĩ rằng, ‘Nếu một thiện gia nam tử muốn học đạo, nên ở nơi này mà học. Ta cũng học đạo; vậy Ta hãy ở nơi này mà học.’ Rồi Ta ôm cỏ đến cây Giác thọ. Đến nơi, Ta rải cỏ xuống, trải ni-sư-đàn lên và ngồi kiết già, kỳ hạn sẽ không rời khỏi chỗ ngồi cho đến khi nào chứng đắc lậu tận. Và Ta không rời khỏi chỗ ngồi cho đến khi chứng đắc lậu tận.</p>
-<span class="kinh-cite">MA 204 - T26 0777a06–a13 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0777a06–a13 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 Và chính nơi đây Thánh cầu hoàn tất: Ngài tìm và **chứng được cái không bệnh, không già, không chết, không sầu bi, không tạp uế, vô thượng an ổn Niết-bàn**; sanh tri, sanh kiến, biết rõ "sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa".
@@ -135,7 +135,7 @@ Và chính nơi đây Thánh cầu hoàn tất: Ngài tìm và **chứng đượ
 <p class="han">我求無病無上安隱涅槃，便得無病無上安隱涅槃。求無老、無死、無愁憂慼、無穢污無上安隱涅槃，便得無老、無死、無愁憂慼、無穢污無上安隱涅槃。生知生見，定道品法，生已盡，梵行已立，所作已辦，不更受有，知如真。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã cầu vô bệnh vô thượng an ổn Niết-bàn, tiện đắc vô bệnh vô thượng an ổn Niết-bàn. Cầu vô lão, vô tử, vô sầu ưu thích, vô uế ô vô thượng an ổn Niết-bàn, tiện đắc vô lão, vô tử, vô sầu ưu thích, vô uế ô vô thượng an ổn Niết-bàn. Sinh tri sinh kiến, định đạo phẩm pháp, sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh thọ hữu, tri như chân.</p>
 <p class="viet">liền đạt được sự không già không chết, không ưu bi sầu não, không tạp uế, vô thượng an ổn Niết-bàn, sanh tri, sanh kiến, định đạo phẩm pháp, ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, biết như thật không còn tái sanh nữa.’</p>
-<span class="kinh-cite">MA 204 - T26 0777a13–a18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0777a13–a18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Thuyết pháp cho ai trước nhất?
@@ -146,7 +146,7 @@ Vừa thành đạo, Thế Tôn nghĩ nên thuyết pháp cho ai trước. Trư�
 <p class="han">爾時有天，住虛空中，而語我曰：『大仙人！當知阿羅羅加摩彼命終來至今七日。』我亦自知阿羅羅加摩其命終來得今七日。我復作是念：『阿羅羅加摩！彼人長衰不聞此法，若聞此者，速知法次法。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời hữu thiên, trụ hư không trung, nhi ngữ ngã viết: ‘Đại Tiên Nhân! Đương tri A-la-la gia ma bỉ mạng chung lai chí kim thất nhật.’ Ngã diệc tự tri A-la-la gia ma kỳ mạng chung lai đắc kim thất nhật. Ngã phục tác thị niệm: ‘A-la-la gia ma! Bỉ nhân trường suy bất văn thử pháp, nhược văn thử giả, tốc tri pháp thứ pháp.’</p>
 <p class="viet">‘Đại Tiên Nhân, xin biết cho, A-la-la Già-la-ma vừa mạng chung đến nay đã được bảy ngày.’ Ta cũng tự biết A-la-la Già-la-ma đã mạng chung được bảy ngày. Ta lại nghĩ như vầy, ‘A-la-la Già-la-ma, thiệt thòi thay cho người ấy, không nghe được pháp này. Nếu được nghe pháp này, người ấy sẽ nhanh chóng biết rõ pháp tùy pháp.</p>
-<span class="kinh-cite">MA 204 - T26 0777a21–a25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0777a21–a25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 Rồi Ngài nghĩ đến Uất-đà-la La-ma Tử — chư Thiên lại báo ông vừa mệnh chung **hai tuần thất** (mười bốn ngày). Đây là một khác biệt đáng chú ý với bản Pāḷi, nơi Uddaka chỉ mới mất "đêm qua".
@@ -155,7 +155,7 @@ Rồi Ngài nghĩ đến Uất-đà-la La-ma Tử — chư Thiên lại báo ôn
 <p class="han">當知欝陀羅羅摩子命終已來二七日也。』我亦自知欝陀羅羅摩子命終已來二七日也。我復作是念：『欝陀羅羅摩子！彼人長衰不聞此法，若聞法者，速知法次法。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đương tri Uất-đà-la La-ma Tử mạng chung dĩ lai nhị thất nhật dã.’ Ngã diệc tự tri Uất-đà-la La-ma Tử mạng chung dĩ lai nhị thất nhật dã. Ngã phục tác thị niệm: ‘Uất-đà-la La-ma Tử! Bỉ nhân trường suy bất văn thử pháp, nhược văn pháp giả, tốc tri pháp thứ pháp.’</p>
 <p class="viet">‘Đại Tiên Nhân, xin biết cho, Uất-đà-la La-ma Tử mạng chung đến nay đã hai tuần thất.’ Ta cũng tự biết Uất đầu la La-ma Tử mạng chung đã hai tuần thất. Ta lại nghĩ như vầy, ‘Uất-đà-la La-ma Tử thiệt thòi thay cho người ấy, không nghe được pháp này. Nếu nghe được pháp này, người ấy sẽ nhanh chóng biết rõ pháp tùy pháp.’</p>
-<span class="kinh-cite">MA 204 - T26 0777a29–0777b03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0777a29–0777b03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 Sau cùng Ngài nhớ đến **năm Tỳ-kheo** từng hầu hạ mình thời khổ hạnh, và với thiên nhãn thanh tịnh thấy họ đang ở [Ba-la-nại](/tra-cuu/ba-la-nai/), trong vườn Lộc giả (vườn nai), nên lên đường tới đó.
@@ -168,7 +168,7 @@ Về Ba-la-nại, đến đô ấp Gia-thi, Ngài gặp Dị học Ưu-đà. Th�
 <p class="han">我最上最勝，不著一切法，諸愛盡解脫，自覺誰稱師。無等無有勝，自覺無上覺，如來天人師，普知成就力。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã tối thượng tối thắng, bất trước nhất thiết pháp, chư ái tận giải thoát, tự giác thùy xưng sư. Vô đẳng vô hữu thắng, tự giác vô thượng giác, Như Lai thiên nhân sư, phổ tri thành tựu lực.</p>
 <p class="viet">Ta tối thượng chiến thắng;<br>Nhiễm trước pháp đã trừ;<br>Giải thoát ái diệt tận;<br>Tự giác, không Tôn sư.<br>Bậc Vô đẳng, Đại hùng,<br>Tự giác, Vô thượng giác,<br>Như Lai, Thầy Trời Người,<br>Biến Tri, thành tựu lực.</p>
-<span class="kinh-cite">MA 204 - T26 0777b16–b19 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0777b16–b19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 Ưu-đà vặn: "Hiền giả tự cho là đã chiến thắng tất cả chăng?" Thế Tôn đáp: bậc Thắng giả là người **đoạn tận các lậu, sát hại ác pháp**.
@@ -177,7 +177,7 @@ Về Ba-la-nại, đến đô ấp Gia-thi, Ngài gặp Dị học Ưu-đà. Th�
 <p class="han">勝者如是有，謂得諸漏盡，我害諸惡法，優陀故我勝。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thắng giả như thị hữu, vị đắc chư lậu tận, ngã hại chư ác pháp, Ưu-đà cố ngã thắng.</p>
 <p class="viet">Đấng Chiến thắng như vậy<br>Các lậu đã tận trừ.<br>Ta sát hại ác pháp,<br>Nên Ta đã chiến thắng.</p>
-<span class="kinh-cite">MA 204 - T26 0777b22–b23 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0777b22–b23 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 Ưu-đà hỏi tiếp Ngài định đi đâu; Thế Tôn đáp: đến Ba-la-nại **dóng trống cam lồ, chuyển pháp luân vô thượng** chưa ai từng chuyển. Nghe xong, Ưu-đà chỉ buông "mong có thể là như vậy" rồi bước sang đường tắt đi lui — người đầu tiên nghe lời tự xưng Phật quả, nhưng không tin.
@@ -186,7 +186,7 @@ Về Ba-la-nại, đến đô ấp Gia-thi, Ngài gặp Dị học Ưu-đà. Th�
 <p class="han">我至波羅［木＊奈］，擊妙甘露鼓，轉無上法輪，世所未曾轉。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã chí ba la □, kích diệu cam lộ cổ, chuyển vô thượng pháp luân, thế sở vị tằng chuyển.</p>
 <p class="viet">Ta đến Ba-la-nại,<br>Dóng trống diệu cam lồ,<br>Chuyển pháp luân vô thượng<br>Chưa ai chuyển trong đời.</p>
-<span class="kinh-cite">MA 204 - T26 0777b26–b27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0777b26–b27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Gặp lại năm Tỳ-kheo
@@ -197,7 +197,7 @@ Thấy Ngài từ xa, [năm Tỳ-kheo](/tra-cuu/kieu-tran-nhu/) **lập giao ư�
 <p class="han">各相約勅而立制曰：『諸賢！當知此沙門瞿曇來，多欲多求，食妙飲食，好粳糧飯，及麨酥蜜，麻油塗體，今復來至，汝等但坐，慎莫起迎，亦莫作禮，豫留一座，莫請令坐。到已語曰：「卿！欲坐者，自隨所欲。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Các tương ước sắc nhi lập chế viết: ‘Chư Hiền! Đương tri thử Sa-môn Cù-đàm lai, đa dục đa cầu, thực diệu ẩm thực, hảo canh lương phạn, cập □ tô mật, ma du đồ thể, kim phục lai chí, nhữ đẳng đãn tọa, thận mạc khởi nghênh, diệc mạc tác lễ, dự lưu nhất tọa, mạc thỉnh lệnh tọa. Đáo dĩ ngữ viết: “Khanh! Dục tọa giả, tự tùy sở dục.”</p>
 <p class="viet">‘Chư Hiền, nên biết đó là Sa-môn Cù-đàm đang đi đến. Người ấy đa dục, đa cầu, ăn với loại ẩm thực thù diệu, bằng cơm gạo trắng ngon lành, cùng với bột, tô, mật, và bôi xoa thân thể bằng dầu mè nay lại đến đây. Các vị cứ ngồi. Chớ nên đứng dậy đón tiếp, cũng đừng làm lễ. Dành sẵn cho một chỗ đó, nhưng đừng mời ngồi, hãy nói rằng ‘Nếu bạn muốn ngồi, xin cứ tùy ý.’</p>
-<span class="kinh-cite">MA 204 - T26 0777c01–c06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0777c01–c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 Nhưng khi Ngài đến gần, họ không kham nổi uy đức, tự động đứng dậy đón: người ôm y bát, người trải chỗ, người lấy nước rửa chân — chỉ có điều vẫn gọi Ngài bằng tên và "Bạn". Thế Tôn bảo họ chớ gọi Như Lai như thế, vì Ngài đã là bậc **Như Lai, Vô Sở Trước, Đẳng Chánh Giác**, đã chứng cái không bệnh vô thượng Niết-bàn.
@@ -206,7 +206,7 @@ Nhưng khi Ngài đến gần, họ không kham nổi uy đức, tự động đ
 <p class="han">我如來、無所著、正盡覺，汝等莫稱我本姓字，亦莫卿我。所以者何？我求無病無上安隱涅槃，得無病無上安隱涅槃。我求無老、無死、無愁憂慼、無穢污無上安隱涅槃，得無老、無死、無愁憂慼、無穢污無上安隱涅槃。生知生見，定道品法，生已盡，梵行已立，所作已辦，不更受有，知如真。』</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã Như Lai, Vô Sở Trước, chính tận giác, nhữ đẳng mạc xưng ngã bản tính tự, diệc mạc khanh ngã. Sở dĩ giả hà? Ngã cầu vô bệnh vô thượng an ổn Niết-bàn, đắc vô bệnh vô thượng an ổn Niết-bàn. Ngã cầu vô lão, vô tử, vô sầu ưu thích, vô uế ô vô thượng an ổn Niết-bàn, đắc vô lão, vô tử, vô sầu ưu thích, vô uế ô vô thượng an ổn Niết-bàn. Sinh tri sinh kiến, định đạo phẩm pháp, sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh thọ hữu, tri như chân.’</p>
 <p class="viet">‘Ta là Như Lai, Vô Sở Trước, Đẳng Chánh Giác, các người đừng gọi thẳng tên họ Ta, cũng đừng gọi Ta là ‘Bạn.’ Vì sao vậy? Ta vì tìm cầu sự không bệnh, vô thượng an ổn Niết-bàn, và đạt được sự không bệnh, vô thượng an ổn Niết-bàn. Ta tìm cầu sự không già, không chết, không sầu bi ưu não, không tạp uế, vô thượng an ổn Niết-bàn, và đạt được sự không già, không chết, không sầu bi ưu não, không tạp uế, vô thượng an ổn Niết-bàn. Đã sanh tri, sanh kiến, định đạo phẩm pháp, ‘Sự sanh đã dứt, phạm hạnh đã vững, việc cần làm đã làm xong, không còn tái sanh nữa.’</p>
-<span class="kinh-cite">MA 204 - T26 0777c12–c18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0777c12–c18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 Năm Tỳ-kheo vẫn hoài nghi: khổ hạnh xưa còn chưa chứng, nay sống sung túc sao chứng được? Ngài hỏi ngược: "Các ngươi trước kia có bao giờ thấy Ta với các căn thanh tịnh, rạng rỡ sáng ngời như thế này chăng?" Họ đáp "chưa từng" — và chính câu ấy khiến họ chịu lắng nghe.
@@ -219,7 +219,7 @@ Thế Tôn mở lời bằng giáo lý nền tảng: có **hai lối cực đoan
 <p class="han">五比丘！當知有二邊行，諸為道者所不當學：一曰著欲樂下賤業，凡人所行；二曰自煩自苦，非賢聖求法，無義相應。五比丘！捨此二邊，有取中道，成明成智，成就於定，而得自在，趣智趣覺，趣於涅槃，謂八正道，正見乃至正定，是謂為八。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngũ Tỳ-kheo! Đương tri hữu nhị biên hành, chư vi đạo giả sở bất đương học: nhất viết trước dục lạc hạ tiện nghiệp, phàm nhân sở hành; nhị viết tự phiền tự khổ, phi hiền Thánh Cầu pháp, vô nghĩa tương ưng. Ngũ Tỳ-kheo! Xả thử nhị biên, hữu thủ trung đạo, thành minh thành trí, thành tựu ư định, nhi đắc tự tại, thú trí thú giác, thú ư Niết-bàn, vị bát chính đạo, chính kiến nãi chí chính định, thị vị vi bát.</p>
 <p class="viet">“—Này năm Tỳ-kheo, có hai lối sống cực đoan mà những người học đạo không nên học. Một là đắm trước dục lạc, nghiệp hèn hạ, là lối sống của phàm phu. Hai là tự gây phiền, tự gây khổ, không phải là pháp Hiền Thánh, không tương ưng với cứu cánh. Này năm Tỳ-kheo, xả bỏ hai cực đoan ấy, có con đường giữa, thành minh, thành trí, thành tựu định, đạt đến tự tại, đưa đến trí, đưa đến giác, dẫn đến Niết-bàn. Đó là con đường tám chánh, từ chánh kiến cho đến chánh định là tám.</p>
-<span class="kinh-cite">MA 204 - T26 0777c26–0778a02 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0777c26–0778a02 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giáo hóa luân phiên cho đến khi năm vị chứng đạo
@@ -230,7 +230,7 @@ Rồi Thế Tôn lần lượt giáo hóa: khi dạy hai người thì ba ngư�
 <p class="han">意欲隨順教五比丘，教化二人，三人乞食，三人持食來，足六人食；教化三人，二人乞食，二人持食來，足六人食。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ý dục tùy thuận giáo ngũ Tỳ-kheo, giáo hóa nhị nhân, tam nhân khất thực, tam nhân trì thực lai, túc lục nhân thực; giáo hóa tam nhân, nhị nhân khất thực, nhị nhân trì thực lai, túc lục nhân thực.</p>
 <p class="viet">Khi giáo hóa cho hai người thì ba người đi khất thực. Ba người mang thức ăn về cho đủ sáu người ăn.</p>
-<span class="kinh-cite">MA 204 - T26 0778a03–a05 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0778a03–a05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Năm công đức của dục và con nai bị Ác ma trói
@@ -241,7 +241,7 @@ Phần cuối, Thế Tôn giảng cho đại chúng về **năm công đức c�
 <p class="han">五比丘！有五欲功德可愛、可樂、可意所念，善欲相應。云何為五？眼知色，耳知聲，鼻知香，舌知味，身知觸。五比丘！愚癡凡夫而不多聞，不見善友，不知聖法，不御聖法，彼觸染貪著，憍慠受入，不見災患，不見出要，而取用之。當知彼隨弊魔，自作弊魔，墮弊魔手，為魔網纏，魔羂所纏，不脫魔纏。五比丘！猶如野鹿，為纏所纏，當知彼隨獵師，自作獵師，墮獵師手，為獵師網纏，獵師來已，不能得脫。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngũ Tỳ-kheo! Hữu ngũ dục công đức khả ái, khả lạc, khả ý sở niệm, thiện dục tương ưng. Vân hà vi ngũ? Nhãn tri sắc, nhĩ tri thanh, tỵ tri hương, thiệt tri vị, thân tri xúc. Ngũ Tỳ-kheo! Ngu si phàm phu nhi bất đa văn, bất kiến thiện hữu, bất tri thánh pháp, bất ngự thánh pháp, bỉ xúc nhiễm tham trước, kiêu ngạo thọ nhập, bất kiến tai hoạn, bất kiến xuất yếu, nhi thủ dụng chi. Đương tri bỉ tùy tệ ma, tự tác tệ ma, đọa tệ ma thủ, vi ma võng triền, ma quyến sở triền, bất thoát ma triền. Ngũ Tỳ-kheo! Do như dã lộc, vi triền sở triền, đương tri bỉ tùy liệp sư, tự tác liệp sư, đọa liệp sư thủ, vi liệp sư võng triền, liệp sư lai dĩ, bất năng đắc thoát.</p>
 <p class="viet">“—Này năm Tỳ-kheo, có năm thứ công đức của dục, khả ái, khả lạc, khả ý, khả niệm, hoàn toàn tương ưng với dục. Đó là sắc được biết bởi mắt, tiếng được biết bởi tai, hương được biết bởi mũi, vị được biết bởi lưỡi, xúc được biết bởi thân. Này năm Tỳ-kheo, phàm phu ngu si, không đa văn, không gặp thiện hữu, không biết Thánh pháp, không được chế ngự trong Thánh pháp, chúng xúc chạm, đắm nhiễm, tham ái, dính trước, kiêu ngạo mà thọ nhập, không biết sự nguy hiểm, không thấy sự xuất yếu. Nên biết chúng nghe theo Ác ma, làm theo Ác ma, rơi vào Ác ma, bị lưới Ma quấn chặt, bị cùm Ma khóa chặt, không thoát khỏi sự trói buộc của Ma. Này năm Tỳ-kheo, cũng như nai rừng bị dây buộc chặt nên biết nó phải nghe theo thợ săn, làm theo thợ săn, rơi vào tay thợ săn, bị lưới thợ săn quấn chặt, khi thợ săn đến, không thể trốn thoát.</p>
-<span class="kinh-cite">MA 204 - T26 0778a11–a20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0778a11–a20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Thoát khỏi Ác ma: Như Lai xuất thế và Tứ thiền
@@ -252,7 +252,7 @@ Ngược lại, đa văn Thánh đệ tử thấy rõ nguy hại, thọ dụng m
 <p class="han">若時如來出興于世，無所著、等正覺、明行成為、善逝、世間解、無上士、道法御、天人師，號佛、眾祐，彼斷，乃至五蓋、心穢、慧羸，離欲、離惡不善之法，至得第四禪成就遊。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhược thời Như Lai xuất hưng vu thế, Vô Sở Trước, đẳng chính giác, minh hành thành vi, Thiện Thệ, thế gian giải, vô thượng sĩ, đạo pháp ngự, thiên nhân sư, hiệu Phật, chúng hựu, bỉ đoạn, nãi chí ngũ cái, tâm uế, tuệ luy, ly dục, ly ác bất thiện chi pháp, chí đắc đệ tứ thiền thành tựu du.</p>
 <p class="viet">Này năm Tỳ-kheo, nếu lúc Như Lai xuất hiện trong thế gian, là Vô Sở Trước, Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhân Sư, là Phật, Thế Tôn. Vị ấy đoạn trừ cho đến năm triền cái, những thứ làm tâm tạp uế, tuệ yếu kém, ly dục, ly ác bất thiện pháp cho đến chứng đắc Tứ thiền thành tựu an trụ.</p>
-<span class="kinh-cite">MA 204 - T26 0778b10–b14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0778b10–b14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Lậu tận trí và tự tại như nai rừng ngoài tầm thợ săn
@@ -263,7 +263,7 @@ Từ định tâm thanh tịnh, vị ấy tu chứng **Lậu tận trí**, biế
 <p class="han">彼如是定心清淨，無穢無煩，柔軟善住，得不動心，修學漏盡智通作證。彼知此苦如真，知此苦習、知此苦滅、知此苦滅道如真。知此漏如真，知此漏習、知此漏滅、知此漏滅道如真。彼如是知、如是見，欲漏心解脫，有漏、無明漏心解脫。解脫已便知解脫，生已盡，梵行已立，所作已辦，不更受有，知如真。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bỉ như thị định tâm thanh tịnh, vô uế vô phiền, nhu nhuyễn thiện trụ, đắc bất động tâm, tu học lậu tận trí thông tác chứng. Bỉ tri thử khổ như chân, tri thử khổ tập, tri thử khổ diệt, tri thử khổ diệt đạo như chân. Tri thử lậu như chân, tri thử lậu tập, tri thử lậu diệt, tri thử lậu diệt đạo như chân. Bỉ như thị tri, như thị kiến, dục lậu tâm giải thoát, hữu lậu, vô minh lậu tâm giải thoát. Giải thoát dĩ tiện tri giải thoát, sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh thọ hữu, tri như chân.</p>
 <p class="viet">Vị ấy với định tâm thanh tịnh, như vậy, không uế, không phiền, nhu nhuyến, an trụ vững vàng, đạt đến bất động tâm, tu học và tác chứng Lậu tận trí thông. Vị ấy biết như thật đây là Khổ, biết như thật đây là Khổ tập, biết như thật đây là Khổ diệt, đây là Khổ diệt đạo. Biết như thật đây là lậu, đây là lậu tập, đây là lậu diệt, đây là lậu diệt đạo. Vị ấy biết như vậy, thấy như vậy, tâm giải thoát dục lậu, tâm giải thoát hữu lậu, vô minh lậu. Giải thoát rồi biết mình đã giải thoát, biết như thật rằng ‘Sự sanh đã dứt, phạm hạnh đã vững, điều cần làm đã làm xong, không còn tái sanh nữa.’</p>
-<span class="kinh-cite">MA 204 - T26 0778b14–b21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0778b14–b21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 Và Thế Tôn khép bài giảng: đó gọi là **giải thoát vô dư**, là cái không bệnh, không già, không chết, không sầu bi, không tạp uế, vô thượng an ổn Niết-bàn.
@@ -274,7 +274,7 @@ Và Thế Tôn khép bài giảng: đó gọi là **giải thoát vô dư**, là
 <p class="han">佛說如是。尊者阿難及諸比丘，聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật thuyết như thị. Tôn giả A-nan cập chư Tỳ-kheo, văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Đức Phật thuyết như vậy, Tôn giả A-nan và các Tỳ-kheo sau khi nghe Phật dạy xong, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 204 - T26 0778c06–c07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 204 - T26 0778c06–c07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -311,7 +311,7 @@ Nhìn chung hai bản trùng khít ở lõi tự truyện và giáo lý hai lo�
 
 ## Tra cứu trong bài
 
-- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [A-nan (Ānanda)](/tra-cuu/ananda/) · [A-la-la Già-la-ma](/tra-cuu/alara-kalama/) · [Uất-đà-la La-ma Tử](/tra-cuu/uddaka-ramaputta/) · [Bà-ma-môn La-ma (Rammaka)](/tra-cuu/rammaka/) · [Dị học Ưu-đà (Upaka)](/tra-cuu/upaka/) · [năm Tỳ-kheo](/tra-cuu/kieu-tran-nhu/)
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả A-nan (Ānanda)](/tra-cuu/ananda/) · [A-la-la Già-la-ma](/tra-cuu/alara-kalama/) · [Uất-đà-la La-ma Tử](/tra-cuu/uddaka-ramaputta/) · [Bà-ma-môn La-ma (Rammaka)](/tra-cuu/rammaka/) · [Dị học Ưu-đà (Upaka)](/tra-cuu/upaka/) · [năm Tỳ-kheo](/tra-cuu/kieu-tran-nhu/)
 - **Địa danh:** [Xá-vệ (Sāvatthī)](/tra-cuu/savatthi/) · [sông A-di-la-bà-đề (Aciravatī)](/tra-cuu/aciravata/) · [Uất-tì-la (Uruvelā)](/tra-cuu/uruvela/) · [Ba-la-nại](/tra-cuu/ba-la-nai/)
 - **Thuật ngữ:** [Vô sở hữu xứ](/tra-cuu/vo-so-huu-xu/) · [Phi tưởng phi phi tưởng xứ](/tra-cuu/phi-tuong-phi-phi-tuong-xu/) · [Trung đạo](/tra-cuu/trung-dao/) · [Bát chánh đạo](/tra-cuu/bat-chanh-dao/) · [Tứ thiền (jhāna)](/tra-cuu/thien-jhana/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Bốn Thánh đế](/tra-cuu/tu-dieu-de/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Ác ma (Māra)](/tra-cuu/ma-vuong/)
 - **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)

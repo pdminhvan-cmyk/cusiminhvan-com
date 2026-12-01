@@ -21,7 +21,7 @@ Nhưng tên cướp — tên là Sattuka — vốn chỉ ham châu báu. Hắn b
 
 Thoát chết nhưng ê chề vì tình duyên phản trắc, nàng ném nốt nữ trang xuống vực, tìm đến một nhóm nữ đạo sĩ khổ hạnh phái Nigaṇṭha xin xuất gia "bậc thượng". Người ta nhổ từng sợi tóc nàng đến máu chảy; tóc mọc lại thì xoăn tít, nên về sau thiên hạ gọi nàng là **Kuṇḍalakesī — "nữ đạo sĩ tóc quăn"**. Trí tuệ sắc bén, nàng mau chóng thành một biện sĩ vô địch. Đi hết nước này sang thành nọ, đến đâu nàng cắm một cành liễu trước cổng; ai muốn tranh luận thì nhổ cành liễu ấy lên. Rất lâu, chẳng ai dám nhổ.
 
-Rồi bước chân lang thang ấy đến [Xá-vệ](/tra-cuu/savatthi/). Nàng cắm cành liễu ngoài cổng thành. Tôn giả [Xá-lợi-phất](/tra-cuu/sariputta/) đi khất thực về, bảo đám trẻ cứ giẫm nát cành liễu — và nhận lời đối luận. Chiều ấy, trước cổng [Kỳ Viên](/tra-cuu/ky-vien/), nàng chất vấn Tôn giả cả ngàn câu hỏi trong và ngoài truyền thống Vệ-đà; câu nào cũng được giải đáp thấu suốt. Đến lượt Tôn giả hỏi lại **chỉ một câu** — rốt cuộc là "Cái Một" sẽ chấm dứt mọi khổ đau ấy là gì? Nàng toát mồ hôi, đành nhận thua. Xá-lợi-phất gửi nàng đến Đức Phật. Thấy căn cơ sâu dày của nàng, Ngài nói lên bài kệ.
+Rồi bước chân lang thang ấy đến [Xá-vệ](/tra-cuu/savatthi/). Nàng cắm cành liễu ngoài cổng thành. Tôn giả [Xá-lợi-phất](/tra-cuu/sariputta/) đi khất thực về, bảo đám trẻ cứ giẫm nát cành liễu — và nhận lời đối luận. Chiều ấy, trước cổng [Kỳ Viên](/tra-cuu/ky-vien/), nàng chất vấn Tôn giả cả ngàn câu hỏi trong và ngoài truyền thống Vệ-đà; câu nào cũng được giải đáp thấu suốt. Đến lượt Tôn giả hỏi lại **chỉ một câu** — rốt cuộc là "Cái Một" sẽ chấm dứt mọi khổ đau ấy là gì? Nàng toát mồ hôi, đành nhận thua. Tôn giả Xá-lợi-phất gửi nàng đến Đức Phật. Thấy căn cơ sâu dày của nàng, Ngài nói lên bài kệ.
 
 *(Tích truyện tóm lược theo Chú giải Pháp Cú — Dhammapada-aṭṭhakathā, chuyện "Nàng Kuṇḍalakesī"; không trích nguyên văn.)*
 
@@ -35,7 +35,7 @@ Rồi bước chân lang thang ấy đến [Xá-vệ](/tra-cuu/savatthi/). Nàng
     <p class="viet">Dầu nói trăm câu kệ<br/>Nhưng không gì lợi ích,<br/>Tốt hơn một câu pháp,<br/>Nghe xong, được tịnh lạc.</p>
     <span class="kinh-cite">
       Pāḷi: <a href="https://suttacentral.net/dhp100-115/pli/ms" target="_blank" rel="noopener">suttacentral.net/dhp100-115/pli/ms</a> (duyên khởi <span class="pali">Kuṇḍalakesītherīvatthu</span>) ·
-      Việt: bản dịch Hòa thượng <a href="/tra-cuu/thich-minh-chau/">Thích Minh Châu</a> ·
+      Việt: bản dịch Hòa thượng <a href="/tra-cuu/thich-minh-chau/">HT. Thích Minh Châu</a> ·
       Hán: Pháp Cú kinh 法句經, phẩm Ngàn 述千品 (T04 no210, T 0564b22).
     </span>
   </div>

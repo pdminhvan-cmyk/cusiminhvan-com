@@ -14,7 +14,7 @@ faq:
   - { q: "Pháp Ca-hi-na trong kinh là gì?", a: "Sau khi may y, Phật đau lưng nằm nghỉ và bảo A-na-luật-đà nói pháp Ca-hi-na. A-na-luật-đà kể lại đường tu của mình: xuất gia, giữ giới, tri túc, hộ căn, chánh tri, đoạn năm triền cái, bốn thiền rồi sáu thông. Phật khen và dặn tỳ-kheo thọ trì pháp ấy." }
   - { q: "Ví dụ cái thang nói lên điều gì?", a: "Muốn lên lầu phải bước nấc thứ nhất rồi mới đến nấc thứ hai, thứ ba. Tỳ-kheo phạm giới mà muốn lấy giới làm thang lên lầu tuệ vô thượng thì không thể; tỳ-kheo không phạm giới thì có thể." }
   - { q: "MA80 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, MA80 không có kinh tương đương nào được ghi, kể cả trong Trung Bộ (MN) và Trường Bộ (DN)." }
-source: "CBETA T26 (Trung A-hàm), quyển 19, kinh số 80 + bản Việt Tuệ Sỹ trên SuttaCentral"
+source: "CBETA T26 (Trung A-hàm), quyển 19, kinh số 80 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
 ---
 
@@ -30,9 +30,9 @@ Phẩm trước, phẩm Vương tương ưng (MA58-71): bắt đầu từ [MA58 
 
 ## Bối cảnh
 
-Phật ở Xá-vệ, rừng Thắng Lâm. Tôn giả A-na-luật-đà ở núi Sa-la-la nham. Ba y của ngài đã rách hết, ngài nhờ A-nan tìm người may giúp. CBETA ghi cuối kinh: 3.780 chữ.
+Phật ở Xá-vệ, rừng Thắng Lâm. Tôn giả A-na-luật-đà ở núi Sa-la-la nham. Ba y của ngài đã rách hết, ngài nhờ Tôn giả A-nan tìm người may giúp. CBETA ghi cuối kinh: 3.780 chữ.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
 ## Phật hỏi: sao không thỉnh Như Lai?
 
@@ -59,7 +59,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="viet">Lúc đó, Tôn giả Đại Mục-kiền-liên từ chỗ ngồi đứng dậy, trịch vai hữu, chắp tay hướng về Đức Thế Tôn mà bạch rằng:</p>
 <p class="viet">“Cúi mong Đức Thế Tôn trải rộng khuôn khổ tấm y, các vị Tỳ-kheo sẽ cùng nhau cắt rọc, khâu vá, may chung lại thành y”.</p>
 <p class="viet">Bấy giờ Đức Thế Tôn liền vì Tôn giả A-na-luật-đà trải rộng khuôn khổ tấm y, các vị Tỳ-kheo cùng nhau cắt rọc, khâu vá, may chung lại. Ngay trong ngày hôm ấy may xong ba y cho Tôn giả A-na-luật-đà.</p>
-<span class="kinh-cite">MA 80 - T26 0552a16–b03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma80/vi/tue_sy" target="_blank" rel="noopener">ma80/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_019" target="_blank" rel="noopener">CBETA T0026_019</a></span>
+<span class="kinh-cite">MA 80 - T26 0552a16–b03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma80/vi/tue_sy" target="_blank" rel="noopener">ma80/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_019" target="_blank" rel="noopener">CBETA T0026_019</a></span>
 </div></div>
 
 May xong, Phật nói mình đau lưng, bảo A-na-luật-đà nói pháp Ca-hi-na cho chúng tỳ-kheo, rồi Ngài nằm nghỉ theo thế nằm nghiêng bên phải.
@@ -84,7 +84,7 @@ A-na-luật-đà không giảng lý thuyết. Ngài kể lại chính đường 
 <p class="han">諸賢！猶去村不遠，有樓觀堂閣，其中安梯或施十隥，或十二隥，若有人來，求願欲得昇彼堂閣，若不登此梯第一隥上，欲登第二隥者，終無是處；若不登第二隥，欲登第三、四，至昇堂閣者，終無是處。諸賢！如是若有比丘犯戒、破戒、缺戒、穿戒、穢戒、黑戒者，欲依戒立戒，以戒為梯，昇無上慧堂正法閣者，終無是處。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư hiền! Do khứ thôn bất viễn, hữu lâu quán (quan) đường các, kỳ trung (trúng) an thê hoặc thí (thi, dị, thỉ) thập đặng, hoặc thập nhị đặng, nhược hữu nhân lai, cầu nguyện dục đắc thăng bỉ đường các, nhược bất đăng thử thê đệ nhất đặng thượng, dục đăng đệ nhị đặng giả, chung vô thị xứ (xử); nhược bất đăng đệ nhị đặng, dục đăng đệ tam, tứ, chí thăng đường các giả, chung vô thị xứ. Chư hiền! Như thị nhược hữu Tỳ-kheo phạm giới, phá giới, khuyết giới, xuyên giới, uế giới, hắc giới giả, dục y giới lập giới, dĩ giới vi (vy, vị) thê, thăng vô thượng tuệ đường chính pháp các giả, chung vô thị xứ.</p>
 <p class="viet">“Này Chư Hiền, ví như cách thôn không xa, có nhà lớn, nhà nhỏ, lầu cao, lầu thấp, trong đó có một cái thang; nếu người nào đến cầu xin, muốn leo lên nhà gác đó, nhưng nếu không leo lên nấc thang thứ nhất mà muốn leo lên nấc thang thứ hai thì không thể được. Nếu không leo lên nấc thang thứ hai, thứ ba, thứ tư mà lên đến nhà gác cũng không thể được. Này Chư Hiền, cũng như thế, nếu Tỳ-kheo phạm giới, giới bị vỡ, giới bị khuyết, giới bị thủng, giới tạp uế, giới đen, mà muốn nương tựa nơi giới, an lập nơi giới, lấy giới làm thang leo lên tòa nhà vô thượng tuệ, lầu gác chánh pháp, nhất định không có điều đó.</p>
-<span class="kinh-cite">MA 80 - T26 0553c21–c28 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma80/vi/tue_sy" target="_blank" rel="noopener">ma80/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_019" target="_blank" rel="noopener">CBETA T0026_019</a></span>
+<span class="kinh-cite">MA 80 - T26 0553c21–c28 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma80/vi/tue_sy" target="_blank" rel="noopener">ma80/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_019" target="_blank" rel="noopener">CBETA T0026_019</a></span>
 </div></div>
 
 Sau đó kinh lặp lại khuôn ngược: tỳ-kheo không phạm giới thì "chắc chắn có điều đó". A-na-luật-đà nói ngài đứng trên lầu ấy nhìn ngàn thế giới như người đứng trên lầu cao nhìn xuống đất trống.
@@ -95,16 +95,16 @@ Sau đó kinh lặp lại khuôn ngược: tỳ-kheo không phạm giới thì "
 <p class="han">所以者何？迦絺那法與法相應，為梵行本，致通致覺，亦致涅槃。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Sở dĩ giả hà? Ca hi na (nả) pháp dữ pháp tương (tướng) ưng (ứng), vi (vy, vị) phạm hạnh (hành, hàng, hạng) bản, trí thông trí giác, diệc trí Niết-bàn.</p>
 <p class="viet">Vì sao? Vì pháp Ca-hi-na cùng tương ưng với pháp, là căn bản phạm hạnh, đưa đến trí thông suốt, đưa đến giác ngộ, đưa đến Niết-bàn.</p>
-<span class="kinh-cite">MA 80 - T26 0554b19–b20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma80/vi/tue_sy" target="_blank" rel="noopener">ma80/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_019" target="_blank" rel="noopener">CBETA T0026_019</a></span>
+<span class="kinh-cite">MA 80 - T26 0554b19–b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma80/vi/tue_sy" target="_blank" rel="noopener">ma80/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_019" target="_blank" rel="noopener">CBETA T0026_019</a></span>
 </div></div>
 
 ## Giải thích
 
 **1. Giới là nấc thang đầu.** Ví dụ cái thang cho thấy thứ tự: chưa đứng trên nấc giới thì không với tới thiền, tuệ hay thần thông. Trong kinh, giới không chỉ là mười điều cấm mà còn gồm tri túc, hộ căn, chánh tri.
 
-**2. Không giấu, cũng không khoe.** A-na-luật-đà dùng ví dụ con voi của vua phủ lá đa-la để nói mình vẫn che giấu sáu thông. Nhưng giữa tám trăm vị và có Phật ở đó, ngài sẵn sàng trả lời ai còn nghi về từng thông. A-nan làm chứng rằng đã lâu chúng tăng biết rõ tâm của ngài.
+**2. Không giấu, cũng không khoe.** A-na-luật-đà dùng ví dụ con voi của vua phủ lá đa-la để nói mình vẫn che giấu sáu thông. Nhưng giữa tám trăm vị và có Phật ở đó, ngài sẵn sàng trả lời ai còn nghi về từng thông. Tôn giả A-nan làm chứng rằng đã lâu chúng tăng biết rõ tâm của ngài.
 
-**3. Phật làm việc tay chân cho đệ tử.** Phật trách nhẹ A-nan vì không thỉnh Như Lai, rồi tự trải vải. Cuối kinh Phật nói chưa từng thấy tỳ-kheo nào được may y như vậy. Kinh kế tiếp trong phẩm, [MA81 Kinh Niệm Thân](/blog/ma81-kinh-niem-than-niem-than-kinh/), đi sâu vào phép quán thân.
+**3. Phật làm việc tay chân cho đệ tử.** Phật trách nhẹ Tôn giả A-nan vì không thỉnh Như Lai, rồi tự trải vải. Cuối kinh Phật nói chưa từng thấy tỳ-kheo nào được may y như vậy. Kinh kế tiếp trong phẩm, [MA81 Kinh Niệm Thân](/blog/ma81-kinh-niem-than-niem-than-kinh/), đi sâu vào phép quán thân.
 
 > **Ghi chú đối chiếu:** Bản Việt trên SuttaCentral ([suttacentral.net/ma80/vi/tue_sy](https://suttacentral.net/ma80/vi/tue_sy)) có vài chỗ khác bản Hán: (1) ví dụ cái thang lần đầu thêm "nhà lớn, nhà nhỏ, lầu cao, lầu thấp" và không nhắc "mười hay mười hai nấc" như bản Hán <span class="han">或施十隥，或十二隥</span> <span class="hanviet-inline">(hoặc thí (thi, dị, thỉ) thập đặng, hoặc thập nhị đặng)</span>; (2) ở lời A-nan, bản Hán ghi <span class="han">天耳</span> <span class="hanviet-inline">(thiên nhĩ)</span>, bản Việt dịch "thiên nhãn trí thông"; (3) bản Hán ghi <span class="han">不見未來、現在</span> <span class="hanviet-inline">(bất kiến (hiện) vị lai, hiện tại)</span>, bản Việt viết "Cũng như trong vị lai và hiện tại...", không có chữ "không thấy". Bài ghi lại, không sửa nguyên văn.
 
@@ -115,7 +115,7 @@ Sau đó kinh lặp lại khuôn ngược: tỳ-kheo không phạm giới thì "
 ## Tra cứu trong bài
 
 - **Khái niệm:** [A-la-hán](/tra-cuu/a-la-han/)
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=may y (trích), ¶2=đường tu (bảng tóm), ¶3=ví dụ cái thang (trích), ¶4=sáu thông, A-nan làm chứng (tóm), ¶5=Phật khen (trích) -->
@@ -125,6 +125,6 @@ Sau đó kinh lặp lại khuôn ngược: tỳ-kheo không phạm giới thì "
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 19, kinh số 80: [CBETA T0026_019](https://cbetaonline.dila.edu.tw/zh/T0026_019)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma80/vi/tue_sy](https://suttacentral.net/ma80/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma80/vi/tue_sy](https://suttacentral.net/ma80/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma80](https://suttacentral.net/ma80)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

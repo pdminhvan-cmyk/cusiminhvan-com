@@ -13,7 +13,7 @@ source: "SuttaCentral — MN 141 (Saccavibhaṅga Sutta), Pāḷi Mahāsaṅgīt
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Tại [Ba-la-nại](/tra-cuu/ba-la-nai/), trong vườn Lộc Uyển (Isipatana) — chính nơi [Đức Phật](/tra-cuu/duc-phat/) chuyển Pháp luân lần đầu — Ngài chỉ nêu đề rồi tán thán hai vị Thượng thủ [Xá-lợi-phất](/tra-cuu/sariputta/) và [Mục-kiền-liên](/tra-cuu/moggallana/), sau đó vào tịnh thất. Người khai triển trọn bài lại là Tôn giả Xá-lợi-phất: ngài "phân biệt" (vibhaṅga) chi tiết [Tứ Thánh đế](/tra-cuu/tu-dieu-de/) mà bài pháp đầu tiên chỉ nêu danh. **Khổ đế** được mổ xẻ thành mười hình thái — sanh, già, chết, sầu, bi, khổ, ưu, não, cầu bất đắc, và tóm lại là [năm thủ uẩn](/tra-cuu/ngu-uan/); **Tập đế** là ái; **Diệt đế** là sự đoạn tận ái; **Đạo đế** là [Thánh đạo tám ngành](/tra-cuu/bat-chanh-dao/), mỗi ngành được định nghĩa riêng. Đây là bản phân tích Tứ đế đầy đủ nhất trong Trung Bộ.
+> **Tóm tắt nhanh:** Tại [Ba-la-nại](/tra-cuu/ba-la-nai/), trong vườn Lộc Uyển (Isipatana) — chính nơi [Đức Phật](/tra-cuu/duc-phat/) chuyển Pháp luân lần đầu — Ngài chỉ nêu đề rồi tán thán hai vị Thượng thủ [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) và [Tôn giả Mục-kiền-liên](/tra-cuu/moggallana/), sau đó vào tịnh thất. Người khai triển trọn bài lại là Tôn giả Xá-lợi-phất: ngài "phân biệt" (vibhaṅga) chi tiết [Tứ Thánh đế](/tra-cuu/tu-dieu-de/) mà bài pháp đầu tiên chỉ nêu danh. **Khổ đế** được mổ xẻ thành mười hình thái — sanh, già, chết, sầu, bi, khổ, ưu, não, cầu bất đắc, và tóm lại là [năm thủ uẩn](/tra-cuu/ngu-uan/); **Tập đế** là ái; **Diệt đế** là sự đoạn tận ái; **Đạo đế** là [Thánh đạo tám ngành](/tra-cuu/bat-chanh-dao/), mỗi ngành được định nghĩa riêng. Đây là bản phân tích Tứ đế đầy đủ nhất trong Trung Bộ.
 
 > 🔗 **Song tạng:** Bản **Hán** tương đương — [MA31 - Kinh Phân Biệt Thánh Đế (Trung A-hàm 31)](/blog/ma31-kinh-phan-biet-thanh-de-phan-biet-thanh-de-kinh/). Bản Hán thuyết tại Xá-vệ (bản Pāḷi tại Lộc Uyển, Ba-la-nại), khai triển Khổ đế rộng hơn — thêm oán tắng hội, ái biệt ly và một danh sách bệnh — và định nghĩa bát chánh đạo theo lối "sát-na quán chiếu bốn đế".
 
@@ -42,7 +42,7 @@ Khác với phần lớn các kinh, Đức Phật ở đây không giảng trọ
 <span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/mn141/pli/ms" target="_blank" rel="noopener">mn141:2.1–4.2</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/mn141/vi/minh_chau" target="_blank" rel="noopener">mn141/vi/minh_chau</a>)</span>
 </div></div>
 
-Rồi Ngài dặn chúng Tỷ-kheo hãy thân cận hai vị đệ tử lớn, với một ví von đã thành kinh điển: Xá-lợi-phất như **sanh mẫu** (người mẹ sinh), Mục-kiền-liên như **dưỡng mẫu** (người mẹ nuôi) — Xá-lợi-phất hướng dẫn người đến [quả Dự lưu](/tra-cuu/du-luu/), Mục-kiền-liên dẫn tiếp đến "tối thượng nghĩa".
+Rồi Ngài dặn chúng Tỷ-kheo hãy thân cận hai vị đệ tử lớn, với một ví von đã thành kinh điển: Tôn giả Xá-lợi-phất như **sanh mẫu** (người mẹ sinh), Tôn giả Mục-kiền-liên như **dưỡng mẫu** (người mẹ nuôi) — Tôn giả Xá-lợi-phất hướng dẫn người đến [quả Dự lưu](/tra-cuu/du-luu/), Tôn giả Mục-kiền-liên dẫn tiếp đến "tối thượng nghĩa".
 
 <div class="kinh"><div class="kinh-head">Tán thán hai vị Thượng thủ - MN141 5</div><div class="kinh-body">
 <p class="pali-deva" lang="pi-Deva">‘‘सेवथ, भिक्खवे, सारिपुत्तमोग्गल्‍लाने; भजथ, भिक्खवे, सारिपुत्तमोग्गल्‍लाने। पण्डिता भिक्खू अनुग्गाहका सब्रह्मचारीनं। सेय्यथापि, भिक्खवे, जनेता, एवं सारिपुत्तो; सेय्यथापि जातस्स आपादेता, एवं मोग्गल्‍लानो। सारिपुत्तो, भिक्खवे, सोतापत्तिफले विनेति, मोग्गल्‍लानो उत्तमत्थे। सारिपुत्तो, भिक्खवे, पहोति चत्तारि अरियसच्‍चानि वित्थारेन आचिक्खितुं देसेतुं पञ्‍ञापेतुं पट्ठपेतुं विवरितुं विभजितुं उत्तानीकातु’’न्ति।</p>
@@ -319,7 +319,7 @@ Phần kết, Tôn giả Xá-lợi-phất lặp lại **đúng từng chữ** l�
 
 ## Giải thích
 
-**1. Vì sao Đức Phật nhường lời cho Xá-lợi-phất?** Việc Đức Phật chỉ nêu đề rồi giao cho đệ tử khai triển là một cách "ấn chứng" năng lực giảng pháp của Tôn giả Xá-lợi-phất. Theo Chú giải (Papañcasūdanī), ví von sanh mẫu – dưỡng mẫu có nghĩa thực hành: Tôn giả Xá-lợi-phất chăm người tu cho đến khi họ chứng [quả Dự lưu](/tra-cuu/du-luu/) — tức thoát khỏi hiểm họa đọa xứ — rồi mới buông để họ tự tiến; còn Tôn giả Mục-kiền-liên thì nâng đỡ mãi cho đến khi họ đạt quả [A-la-hán](/tra-cuu/a-la-han/). Hai vị bổ túc nhau ở hai chặng của con đường.
+**1. Vì sao Đức Phật nhường lời cho Tôn giả Xá-lợi-phất?** Việc Đức Phật chỉ nêu đề rồi giao cho đệ tử khai triển là một cách "ấn chứng" năng lực giảng pháp của Tôn giả Xá-lợi-phất. Theo Chú giải (Papañcasūdanī), ví von sanh mẫu – dưỡng mẫu có nghĩa thực hành: Tôn giả Xá-lợi-phất chăm người tu cho đến khi họ chứng [quả Dự lưu](/tra-cuu/du-luu/) — tức thoát khỏi hiểm họa đọa xứ — rồi mới buông để họ tự tiến; còn Tôn giả Mục-kiền-liên thì nâng đỡ mãi cho đến khi họ đạt quả [A-la-hán](/tra-cuu/a-la-han/). Hai vị bổ túc nhau ở hai chặng của con đường.
 
 **2. "Phân biệt" nghĩa là gì?** Tên kinh — <span class="deva" lang="pi-Deva">सच्चविभङ्ग</span> *Saccavibhaṅga*, "phân biệt về sự thật" — nói đúng việc Tôn giả Xá-lợi-phất làm: ngài không chỉ kể bốn đế mà chẻ nhỏ từng đế thành các mục có định nghĩa. Bài [Chuyển Pháp luân](/tra-cuu/tu-dieu-de/) đầu tiên nêu Tứ đế như một tuyên ngôn; MN141 là bản chú giải sớm nhất, do chính một đại đệ tử thực hiện, biến tuyên ngôn ấy thành một danh sách có thể học, nhớ và hành.
 

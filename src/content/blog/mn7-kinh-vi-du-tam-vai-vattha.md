@@ -53,7 +53,7 @@ Hình ảnh trung tâm của kinh đặt ngay ở đoạn thứ hai. Một ngư�
 
 <img src="/images/posts/mn7-16-cau-ue-v1.webp" alt="Sơ đồ mười sáu cấu uế của tâm trong MN7: tham dục tà tham, sân, phẫn, hận, hư ngụy, não hại, tật đố, xan tham, man trá, khi cuống, ngoan cố, cấp tháo, mạn, quá mạn, kiêu, phóng dật" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
-| # | Pāḷi | Bản Việt (Minh Châu) |
+| # | Pāḷi | Bản Việt (HT. Thích Minh Châu) |
 |---|---|---|
 | 1 | <span class="deva" lang="pi-Deva">अभिज्झाविसमलोभ</span> *abhijjhāvisamalobha* | tham dục, tà tham |
 | 2 | <span class="deva" lang="pi-Deva">ब्यापाद</span> *byāpāda* | sân |

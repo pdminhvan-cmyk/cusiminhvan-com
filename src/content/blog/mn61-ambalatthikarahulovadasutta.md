@@ -371,7 +371,7 @@ Theo danh mục tương đương của SuttaCentral (API parallels, tra ngày 18
 
 <img src="/images/posts/mn61-doi-chieu-v1.webp" alt="Sơ đồ so sánh MN61 và MA14: nơi Rāhula ở, giờ Phật đến, bốn hình ảnh chậu nước, lời răn nói đùa, ảnh dụ voi, bài kệ, cái gương, thứ tự xét ý nghiệp, phần kết" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
-| Điểm | MN61 (Pāḷi) | MA14 (Hán, Tuệ Sỹ dịch) |
+| Điểm | MN61 (Pāḷi) | MA14 (Hán, HT. Thích Tuệ Sỹ dịch) |
 |---|---|---|
 | Tên kinh | Ambalaṭṭhikarāhulovāda | <span class="han">羅云經</span> (Kinh La-hầu-la) |
 | Nơi Rāhula ở | Ambalaṭṭhikā | rừng Ôn tuyền (<span class="han">溫泉林</span>), Vương Xá |

@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "pháp hoa", "t262", "tín giải", "cùng tử", "
 work: "Diệu Pháp Liên Hoa Kinh (妙法蓮華經) - phẩm 4"
 heroImage: "/images/posts/dai-thua-phap-hoa-04-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 4/28 — chữ Hán 信解品, nhãn Đại Thừa"
-source: "CBETA, T09, no. 262 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
+source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
 ---
 
@@ -80,7 +80,7 @@ Hình ảnh "người thừa kế" có gốc rất sâu trong kinh Pāḷi. Tron
 - [Tu-bồ-đề](/tra-cuu/subhuti/)
 - [Ca-chiên-diên](/tra-cuu/mahakaccana/)
 - [Ma-ha Ca-diếp](/tra-cuu/mahakassapa/)
-- [Mục-kiền-liên](/tra-cuu/moggallana/)
+- [Tôn giả Mục-kiền-liên](/tra-cuu/moggallana/)
 - [Vô ngã](/tra-cuu/vo-nga/)
 - [Kiêu mạn](/tra-cuu/kieu-man/)
 - [Đại Thừa](/tra-cuu/dai-thua/)

@@ -8,7 +8,7 @@ tags: ["trung a-hàm", "ma89", "tỳ-kheo thỉnh", "mục-kiền-liên", "nói 
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma89-hero-v1.webp"
 heroAlt: "Một vị Tỳ-kheo cầm gương đồng lặng lẽ soi mặt mình bên song cửa tịnh thất — ảnh dụ tự quán sát nội tâm của Kinh Tỳ-kheo Thỉnh, MA89"
-source: "SuttaCentral — MA 89 比丘請經 (Taishō T26, tr. 571b–572c) + bản Việt Tuệ Sỹ"
+source: "SuttaCentral — MA 89 比丘請經 (Taishō T26, tr. 571b–572c) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
 
@@ -31,7 +31,7 @@ Kinh thuộc quyển 23, phẩm **Uế** (<span class="han">穢品</span> <span 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Vương Xá thành, tại Trúc Lâm Ca-lan-đa viên, dữ đại Tỳ-kheo chúng câu, thọ hạ tọa. Nhĩ thời, tôn giả đại Mục-kiền-liên cáo chư Tỳ-kheo</p>
 <p class="viet">Tôi nghe như vầy.</p>
 <p class="viet">Một thời Đức Phật trú tại tại thành Vương xá, trong rừng Trúc, vườn Ca-lan-đa an cư mùa mưa cùng với đại chúng Tỳ-kheo.<br>Bấy giờ, Tôn giả Đại Mục-kiền-liên nói với các Tỳ-kheo:</p>
-<span class="kinh-cite">MA 89 - T26 0571c01–c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 89 - T26 0571c01–c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Vì sao một Tỳ-kheo cần thỉnh cầu được khuyên dạy
@@ -42,7 +42,7 @@ Mở lời, Tôn giả Mục-kiền-liên nêu thẳng vấn đề. Một Tỳ-k
 <p class="han">諸賢！若有比丘請諸比丘，諸尊，語我、教我、訶我，莫難於我。所以者何？諸賢！或有一人戾語，成就戾語法，成就戾語法故，令諸梵行者不語彼，不教、不訶而難彼人。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Nhược hữu Tỳ-kheo thỉnh chư Tỳ-kheo, chư tôn, ngữ ngã, giáo ngã, ha ngã, mạc nan ư ngã. Sở dĩ giả hà? Chư Hiền! Hoặc hữu nhất nhân lệ ngữ, thành tựu lệ ngữ pháp, thành tựu lệ ngữ pháp cố, lệnh chư phạm hạnh giả bất ngữ bỉ, bất giáo, bất ha nhi nan bỉ nhân.</p>
 <p class="viet">Này Chư Hiền, nếu có Tỳ-kheo thỉnh cầu các Tỳ-kheo rằng: ‘Xin các thầy hãy nói với tôi, hãy chỉ giáo tôi, khiển trách tôi, xin đừng làm khó tôi’. Vì sao vậy? Này Chư Hiền, hoặc có một người hay có lời nói cộc, mang bản tánh nói cộc và do bản tánh nói cộc này mà các đồng phạm hạnh không nói tới, không chỉ giáo, không khiển trách, trái lại làm khó người ấy.</p>
-<span class="kinh-cite">MA 89 - T26 0571c03–c07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 89 - T26 0571c03–c07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Mười lăm nhóm tánh khiến "nói cộc"
@@ -54,7 +54,7 @@ Vậy những tánh nào khiến một người thành khó khuyên? Tôn giả 
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Hà giả lệ ngữ pháp? Nhược hữu thành tựu lệ ngữ pháp giả, chư phạm hạnh giả bất ngữ bỉ, bất giáo, bất ha nhi nan bỉ nhân. Chư Hiền! Hoặc hữu nhất nhân ác dục, niệm dục. Chư Hiền! Nhược hữu nhân ác dục, niệm dục giả, thị vị lệ ngữ pháp. Như thị nhiễm hành nhiễm, bất ngữ kết trụ, khi cuống du siểm, xan tham tật đố, vô tàm vô quý, sân tệ ác ý, sân khuể ngữ ngôn, ha Tỳ-kheo ha, ha Tỳ-kheo khinh mạn, ha Tỳ-kheo phát lộ, cánh hỗ tương tị nhi thuyết ngoại sự, bất ngữ, sân khuể, tăng tật sí thịnh, ác bằng hữu, ác bạn lữ, vô ân, bất tri ân. Chư Hiền! Nhược hữu nhân vô ân, bất tri ân giả, thị vị lệ ngữ pháp. Chư Hiền! Thị vị chư lệ ngữ pháp.</p>
 <p class="viet">Này Chư Hiền, thế nào là bản tánh nói cộc, mà nếu ai có bản tánh nói cộc, các đồng phạm hạnh không nói với, không chỉ giáo, không khiẻn trách, trái lại làm khó người ấy?</p>
 <p class="viet">Này Chư Hiền, ở đây có người có ác dục và niệm tưởng dục. Này Chư Hiền, nếu là người có ác dục và niệm tưởng dục thì đó là bản tánh nói cộc. Cũng như thế, nhiễm và hành nhiễm, cố ý phú tàng, lường gạt dối trá, xan tham, tật đố, vô tàm, vô quý, sân tệ ác ý, nói lời phẫn nộ, cử tội Tỳ-kheo cử tội mình, khinh mạn Tỳ-kheo cử tội mình, phanh phui Tỳ-kheo cử tội mình, nói lãng ngoài đề để tránh né, che giấu và hờn giận, thù ghét phừng phực, bằng hữu ác, đồng bọn ác, vong ân, không biết ân. Chư Hiền, nếu ai là người vong ân, không biết ân, thì đó là người có bản tánh cộc. Này Chư Hiền, đó là những bản tánh khiến nói cộc.</p>
-<span class="kinh-cite">MA 89 - T26 0571c07–c16 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 89 - T26 0571c07–c16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
 </div></div>
 
 Danh sách tánh **dễ nói** (<span class="han">善語</span> <span class="hanviet-inline">(thiện ngữ)</span>) về sau đúng là **phủ định từng nhóm** của danh sách này (thêm chữ "không" ở trước). Dưới đây là bảng gộp mười lăm nhóm:
@@ -89,7 +89,7 @@ Với mỗi nhóm tánh ấy, Tôn giả dạy một phép **tư lương** (tự
 <p class="han">諸賢！若有人惡欲、念欲者，我不愛彼；若我惡欲、念欲者，彼亦不愛我。比丘如是觀，不行惡欲、不念欲者，當學如是。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Nhược hữu nhân ác dục, niệm dục giả, ngã bất ái bỉ; nhược ngã ác dục, niệm dục giả, bỉ diệc bất ái ngã. Tỳ-kheo như thị quán, bất hành ác dục, bất niệm dục giả, đương học như thị.</p>
 <p class="viet">Này Chư Hiền, Tỳ-kheo hãy tự tư lương: ‘Chư Hiền, nếu ai có ác dục, niệm dục thì tôi không ưa thích người đó. Nếu tôi có ác dục, niệm dục thì người ấy cũng chẳng ưa thích tôi’. Tỳ-kheo hãy quán sát như vậy, không hành ác dục, không niệm dục. Nên học như vậy.</p>
-<span class="kinh-cite">MA 89 - T26 0571c18–c21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 89 - T26 0571c18–c21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
 </div></div>
 
 Điểm tinh tế: động lực chừa bỏ không đến từ sợ hãi, mà từ một quan sát rất đời — ta vốn không ưa người mang tật ấy, vậy hãy nhìn lại để khỏi thành kẻ bị người khác không ưa. Đây chính là lối "lấy bụng ta suy bụng người" dùng ngược vào trong để tự sửa — cũng là cốt lõi làm nên tên bài Pāḷi tương đương, *Anumāna* (tư lượng).
@@ -102,7 +102,7 @@ Tôn giả nêu vế đối: một Tỳ-kheo **không** thỉnh cầu (không c�
 <p class="han">諸賢！若比丘不請諸比丘，諸尊！語我、教我、訶我，莫難於我。所以者何？諸賢！或有一人善語，成就善語法，成就善語法故，諸梵行者善語彼，善教、善訶，不難彼人。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Nhược Tỳ-kheo bất thỉnh chư Tỳ-kheo, chư tôn! Ngữ ngã, giáo ngã, ha ngã, mạc nan ư ngã. Sở dĩ giả hà? Chư Hiền! Hoặc hữu nhất nhân thiện ngữ, thành tựu thiện ngữ pháp, thành tựu thiện ngữ pháp cố, chư phạm hạnh giả thiện ngữ bỉ, thiện giáo, thiện ha, bất nan bỉ nhân.</p>
 <p class="viet">Này Chư Hiền, ở đây có Tỳ-kheo không thỉnh cầu các Tỳ-kheo rằng: ‘Xin các ngài nói với tôi, chỉ giáo tôi, khiển trách tôi, đừng làm khó tôi’. Vì sao vậy? Chư Hiền, ở đây có một người dễ nói, phú bẩm bản tánh dễ nói, nhưng do phú bẩm bản tánh dễ nói nên các bậc phạm hạnh khéo nói với, khéo chỉ giáo, khéo khiên trách và không làm khó người đó.</p>
-<span class="kinh-cite">MA 89 - T26 0571c28–0572a03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 89 - T26 0571c28–0572a03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
 </div></div>
 
 Các tánh "dễ nói" là phủ định đúng từng nhóm của danh sách trên — "không ác dục… cho đến không vong ân, không bất tri ân". Và với mặt dễ nói này, Tôn giả cũng dạy **tư lương** y khung: "người không tánh ấy, ta ưa thích; nếu ta cũng không tánh ấy, người khác ưa thích ta" — nên học như vậy.
@@ -111,7 +111,7 @@ Các tánh "dễ nói" là phủ định đúng từng nhóm của danh sách tr
 <p class="han">諸賢！何者善語法？若有成就善語法者，諸梵行者善語彼，善教、善訶，不難彼人。諸賢！或有一人不惡欲、不念欲。諸賢！若有人不惡欲、不念欲者，是謂善語法。如是不染行染、不語結住，不欺誑諛諂，不慳貪嫉妬，不無慙無愧，不瞋弊惡意，不瞋瞋語言，不訶比丘訶，不訶比丘輕慢，不訶比丘發露，不更互相避而說外事，不不語、瞋恚、憎嫉熾盛，不惡朋友、惡伴侶，不無恩、不知恩。諸賢！若有人不無恩、不知恩者，是謂善語法。諸賢！是謂諸善語法。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Hà giả thiện ngữ pháp? Nhược hữu thành tựu thiện ngữ pháp giả, chư phạm hạnh giả thiện ngữ bỉ, thiện giáo, thiện ha, bất nan bỉ nhân. Chư Hiền! Hoặc hữu nhất nhân bất ác dục, bất niệm dục. Chư Hiền! Nhược hữu nhân bất ác dục, bất niệm dục giả, thị vị thiện ngữ pháp. Như thị bất nhiễm hành nhiễm, bất ngữ kết trụ, bất khi cuống du siểm, bất xan tham tật đố, bất vô tàm vô quý, bất sân tệ ác ý, bất sân sân ngữ ngôn, bất ha Tỳ-kheo ha, bất ha Tỳ-kheo khinh mạn, bất ha Tỳ-kheo phát lộ, bất cánh hỗ tương tị nhi thuyết ngoại sự, bất bất ngữ, sân khuể, tăng tật sí thịnh, bất ác bằng hữu, ác bạn lữ, bất vô ân, bất tri ân. Chư Hiền! Nhược hữu nhân bất vô ân, bất tri ân giả, thị vị thiện ngữ pháp. Chư Hiền! Thị vị chư thiện ngữ pháp.</p>
 <p class="viet">Này Chư Hiền, thế nào là bản tánh dễ nói? Nếu là người phú bẩm bản tánh dễ nói thì các đồng phạm hạnh khéo nói với, khéo chỉ giáo, khéo khiển trách và không làm khó người đó. Chư Hiền, người không ác dục, không niệm dục, đó là bản tánh dễ nói. Cũng như thế, không nhiễm và hành nhiễm, không cố ý phú tàng, không lường gạt dối trá, không xan tham tật đố, không vô tàm vô quý, không sân tệ ác ý, không nói lời phẫn nộ, không cử tội Tỳ-kheo cử tội mình, không khinh mạn Tỳ-kheo cử tội mình, không phanh phui Tỳ-kheo cử tội mình, không nói lãng ngoài đề để tránh né, không che giấu và hờn giận, không thù ghét phừng phực, không bằng hữu ác đồng bọn ác, không vong ân không biết ân. Chư Hiền, nếu ai không vong ân không biết ân, đó là có bản tánh dễ nói. Chư Hiền, đó là những bản tánh khiến dễ nói.</p>
-<span class="kinh-cite">MA 89 - T26 0572a03–a14 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 89 - T26 0572a03–a14 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Tự quán sát: "Ta có tánh ấy hay không?"
@@ -122,7 +122,7 @@ Sau tư lương là bước **tự quán sát** — thật sự soi vào mình. 
 <p class="han">諸賢！若比丘如是觀者，必多所饒益，我為惡欲、念欲，為不惡欲、念欲耶？</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Nhược Tỳ-kheo như thị quán giả, tất đa sở nhiêu ích, ngã vị ác dục, niệm dục, vi bất ác dục, niệm dục da?</p>
 <p class="viet">Này Chư Hiền, nếu Tỳ-kheo quán sát như vầy tất sẽ được nhiều lợi ích: ‘Ta có ác dục, niệm dục hay không có ác dục, niệm dục?’</p>
-<span class="kinh-cite">MA 89 - T26 0572a27–a29 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 89 - T26 0572a27–a29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
 </div></div>
 
 Hai nhánh phải đọc cho đúng: **nếu thấy CÓ** ác dục nơi mình → *không vui mừng*, mà **mong cầu đoạn trừ**; **nếu thấy KHÔNG có** → *vui mừng* rằng "ta tự thanh tịnh, cầu học pháp tôn quý". Nghĩa là cả hai nhánh đều dẫn tới tu tiến: có lỗi thì trừ, không lỗi thì mừng mà học thêm — không phải "sạch rồi thì thôi".
@@ -132,7 +132,7 @@ Hai nhánh phải đọc cho đúng: **nếu thấy CÓ** ác dục nơi mình �
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tắc tri ngã thị ác dục, niệm dục giả, tắc bất hoan duyệt, tiện cầu dục đoạn. Chư Hiền! Nhược Tỳ-kheo quán thời, tắc tri ngã vô ác dục, bất niệm dục giả, tức tiện hoan duyệt, ngã tự thanh tịnh, cầu học tôn pháp, thị cố hoan duyệt.</p>
 <p class="viet">Này Chư Hiền, nếu khi Tỳ-kheo quán sát mà biết được ta có ác dục, niệm dục thì không thể vui mừng. Do đó mong cầu đoạn trừ dục.</p>
 <p class="viet">Này Chư Hiền, nếu lúc Tỳ-kheo quán sát mà biết mình không có ác dục, niệm dục tức thì vui mừng, rằng: ‘Ta tự thanh tịnh, cầu học pháp tôn quý.’ Vì vậy nên vui mừng.</p>
-<span class="kinh-cite">MA 89 - T26 0572a29–0572b03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 89 - T26 0572a29–0572b03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
 </div></div>
 
 Phép quán ấy lặp đủ cho cả mười lăm nhóm tánh: lần lượt tự hỏi "ta có nhiễm hành nhiễm hay không… ta có vong ân không biết ân hay không", mỗi nhóm đều xử theo hai nhánh y như trên.
@@ -145,7 +145,7 @@ Phép quán ấy lặp đủ cho cả mười lăm nhóm tánh: lần lượt t�
 <p class="han">諸賢！猶有目人以鏡自照，則見其面淨及不淨。諸賢！若有目人見面有垢者，則不歡悅，便求欲洗。諸賢！若有目人見面無垢者，即便歡悅我面清淨，是故歡悅。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Do hữu mục nhân dĩ kính tự chiếu, tắc kiến kỳ diện tịnh cập bất tịnh. Chư Hiền! Nhược hữu mục nhân kiến diện hữu cấu giả, tắc bất hoan duyệt, tiện cầu dục tẩy. Chư Hiền! Nhược hữu mục nhân kiến diện vô cấu giả, tức tiện hoan duyệt ngã diện thanh tịnh, thị cố hoan duyệt.</p>
 <p class="viet">Này Chư Hiền, như người có mắt, lấy gương tự soi thì thấy được mặt mình là sạch hay bẩn. Chư Hiền, nếu người có mắt thấy mặt mình bẩn thì không vui mừng và mong muốn rửa sạch. Chư Hiền, nếu người có mắt thấy mặt mình không bẩn thì vui mừng rằng: ‘Mặt ta sạch’. Vì vậy nên vui mừng.</p>
-<span class="kinh-cite">MA 89 - T26 0572b03–b07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 89 - T26 0572b03–b07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
 </div></div>
 
 ![Minh hoạ: một vị Tỳ-kheo ngồi lặng trong tịnh thất, nâng tấm gương đồng soi gương mặt mình — ảnh dụ tự quán sát nội tâm trong Kinh Tỳ-kheo Thỉnh](/images/posts/ma89-soi-guong-v1.webp)
@@ -158,7 +158,7 @@ Phép quán ấy lặp đủ cho cả mười lăm nhóm tánh: lần lượt t�
 <p class="han">因歡悅故，便得歡喜。因歡喜故，便得止身。因止身故，便得覺樂。因覺樂故，便得定心。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhân hoan duyệt cố, tiện đắc hoan hỷ. Nhân hoan hỷ cố, tiện đắc chỉ thân. Nhân chỉ thân cố, tiện đắc giác lạc. Nhân giác lạc cố, tiện đắc định tâm.</p>
 <p class="viet">Do vui mừng cho nên có hỷ, nhân hỷ nên thân khinh an, do thân khinh an nên được cảm thọ lạc, do cảm thọ lạc nên được định tâm.</p>
-<span class="kinh-cite">MA 89 - T26 0572c04–c06 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 89 - T26 0572c04–c06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
 </div></div>
 
 Từ **định tâm**, mạch tu chứng chạy thẳng tới giải thoát theo đúng công thức quen thuộc của A-hàm: **thấy như thật, biết như thật → yểm ly → vô dục → giải thoát → giải thoát tri kiến**, kết ở lời tuyên bố "sự sanh đã dứt, phạm hạnh đã vững, điều đáng làm đã làm xong, không còn tái sanh".
@@ -167,7 +167,7 @@ Từ **định tâm**, mạch tu chứng chạy thẳng tới giải thoát theo
 <p class="han">諸賢！多聞聖弟子因定心故，便見如實、知如真。因見如實、知如真故，便得厭。因厭故，便得無欲。因無欲故，便得解脫。因解脫故，便得知解脫，生已盡，梵行已立，所作已辦，不更受有，知如真。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Chư Hiền! Đa văn thánh đệ tử nhân định tâm cố, tiện kiến như thật, tri như chân. Nhân kiến như thật, tri như chân cố, tiện đắc yếm. Nhân yếm cố, tiện đắc vô dục. Nhân vô dục cố, tiện đắc giải thoát. Nhân giải thoát cố, tiện đắc tri giải thoát, sinh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ biện, bất cánh thọ hữu, tri như chân.</p>
 <p class="viet">Này Chư Hiền, Đa văn Thánh đệ tử do định tâm nên thấy như thật, biết như thật; do thấy như thật, biết như thật nên được yểm ly, do yểm ly nên được vô dục, do vô dục nên được giải thoát, do giải thoát mà được tri kiến giải thoát, biết một cách như thật rằng ‘Sự sanh đã dứt, phạm hạnh đã vững, điều đáng làm đã làm xong, không còn tái sanh’.</p>
-<span class="kinh-cite">MA 89 - T26 0572c06–c11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 89 - T26 0572c06–c11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Kết kinh
@@ -178,12 +178,12 @@ Bài khép lại giản dị: Tôn giả nói xong, các Tỳ-kheo **hoan hỷ p
 <p class="han">尊者大目揵連所說如是。彼諸比丘聞尊者大目揵連所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả đại Mục-kiền-liên sở thuyết như thị. Bỉ chư Tỳ-kheo văn tôn giả đại Mục-kiền-liên sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Tôn giả Đại Mục-kiền-liên nói như vậy, các thầy Tỳ-kheo nghe Tôn giả Đại Mục-kiền-liên nói xong, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 89 - T26 0572c11–c12 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 89 - T26 0572c11–c12 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma89/vi/tue_sy" target="_blank" rel="noopener">ma89/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
 
-**Vì sao phải "thỉnh cầu" được khiển trách.** Trong đời sống tăng đoàn, một người chỉ được bạn đồng tu thẳng thắn nhắc lỗi khi họ tin rằng lời nhắc sẽ được đón nhận. Mục-kiền-liên lật ngược: giá trị của lời thỉnh cầu không nằm ở câu nói, mà ở chỗ người ấy có thật sự **buông được các tánh nói cộc** hay không. Lời mời chỉ là cửa; các đức tánh bên trong mới là chỗ cho lời khuyên bước vào.
+**Vì sao phải "thỉnh cầu" được khiển trách.** Trong đời sống tăng đoàn, một người chỉ được bạn đồng tu thẳng thắn nhắc lỗi khi họ tin rằng lời nhắc sẽ được đón nhận. Tôn giả Mục-kiền-liên lật ngược: giá trị của lời thỉnh cầu không nằm ở câu nói, mà ở chỗ người ấy có thật sự **buông được các tánh nói cộc** hay không. Lời mời chỉ là cửa; các đức tánh bên trong mới là chỗ cho lời khuyên bước vào.
 
 **"Nói cộc" không chỉ là ăn nói thô.** Danh sách mười lăm nhóm cho thấy <span class="han">戾語</span> <span class="hanviet-inline">(lệ ngữ)</span> (nói cộc, khó khuyên) được hiểu rất rộng: gồm cả gốc tâm (ác dục, xan tham, tật đố, sân hận, vô tàm vô quý, vong ân) lẫn phản ứng cụ thể khi bị cử tội (cử lại, khinh mạn, phanh phui, nói lãng tránh né). Nhiều nhóm xoay quanh **tình huống bị khiển trách** — đúng lúc dễ khép lòng nhất. Khó khuyên, rốt cuộc, là một thế đứng của tâm hơn là một kiểu lời nói.
 
@@ -221,6 +221,6 @@ Hai điểm đáng lưu ý khi đối chiếu: (1) mười lăm nhóm tánh củ
 ## Nguồn tham khảo
 
 - Hán — Trung A-hàm 89, <span class="han">比丘請經</span> <span class="hanviet-inline">(Tỳ-kheo thỉnh kinh)</span>, Taishō T26 (CBETA): [suttacentral.net/ma89/lzh/taisho](https://suttacentral.net/ma89/lzh/taisho)
-- Việt — Tuệ Sỹ dịch: [suttacentral.net/ma89/vi/tue_sy](https://suttacentral.net/ma89/vi/tue_sy)
+- Việt — HT. Thích Tuệ Sỹ dịch: [suttacentral.net/ma89/vi/tue_sy](https://suttacentral.net/ma89/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma89](https://suttacentral.net/ma89)
 - Bản Pāḷi tương đương: [MN15 - Kinh Tư Lượng (Anumāna Sutta)](/blog/mn15-kinh-tu-luong-anumana/) · [suttacentral.net/mn15](https://suttacentral.net/mn15)

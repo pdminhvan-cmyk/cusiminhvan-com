@@ -9,7 +9,7 @@ tags: ["kinh đại thừa", "duy-ma-cật", "t475", "quán chúng sinh", "tâm 
 work: "Duy-ma-cật Sở Thuyết Kinh (維摩詰所說經) - phẩm 7"
 heroImage: "/images/posts/dai-thua-duy-ma-cat-07-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 7/13 - chữ Hán 觀眾生品, nhãn Đại Thừa"
-source: "CBETA, T14, no. 475 (Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
+source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
 ---
 
@@ -49,7 +49,7 @@ Văn Thù hỏi đúng chỗ nhiều người vướng: nếu chúng sanh "như 
 <span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 547c23-548a07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_002" target="_blank" rel="noopener">CBETA T0475, quyển 2</a>) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">phapthihoi.org (PDF)</a>)</span>
 </div></div>
 
-Hoa rơi khỏi áo các Bồ-tát nhưng dính trên áo các đệ tử, phủi mãi không rơi. Xá-lợi-phất phủi vì giới luật không cho người xuất gia trang sức hoa. Thiên nữ chỉ ra: hoa không phân biệt gì; chính tâm phân biệt "đúng pháp - không đúng pháp" của người phủi mới làm hoa dính. "Kẻ kiết tập chưa sạch, hoa mới dính." Đây là một hình ảnh đẹp về các tùy miên còn ẩn sâu (*anusaya*): kinh [Đại Kinh Mālunkya (MN 64)](/blog/mn64-dai-kinh-malunkya-mahamalukya/) nói ngay cả đứa trẻ nằm ngửa cũng có tùy miên thân kiến, dù chưa biết nghĩ "thân". Giới luật vẫn quý; điều được nhắc là đừng để việc giữ giới biến thành một cái chấp mới.
+Hoa rơi khỏi áo các Bồ-tát nhưng dính trên áo các đệ tử, phủi mãi không rơi. Tôn giả Xá-lợi-phất phủi vì giới luật không cho người xuất gia trang sức hoa. Thiên nữ chỉ ra: hoa không phân biệt gì; chính tâm phân biệt "đúng pháp - không đúng pháp" của người phủi mới làm hoa dính. "Kẻ kiết tập chưa sạch, hoa mới dính." Đây là một hình ảnh đẹp về các tùy miên còn ẩn sâu (*anusaya*): kinh [Đại Kinh Mālunkya (MN 64)](/blog/mn64-dai-kinh-malunkya-mahamalukya/) nói ngay cả đứa trẻ nằm ngửa cũng có tùy miên thân kiến, dù chưa biết nghĩ "thân". Giới luật vẫn quý; điều được nhắc là đừng để việc giữ giới biến thành một cái chấp mới.
 
 ## Tất cả pháp không phải nam, không phải nữ
 
@@ -65,7 +65,7 @@ Hoa rơi khỏi áo các Bồ-tát nhưng dính trên áo các đệ tử, phủ
 <span class="kinh-cite">Hán: CBETA, T14, no. 475, p. 548b21-c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0475_002" target="_blank" rel="noopener">CBETA T0475, quyển 2</a>) · Bản dịch HT. Thích Duy Lực (nguồn: <a href="https://phapthihoi.org/kinh/Ebooks/Giang-Kinh/Kinh-Duy-Ma-Cat/Kinh-Duy-Ma-Cat-HT-Duy-Luc-Dich.pdf" target="_blank" rel="noopener">phapthihoi.org (PDF)</a>)</span>
 </div></div>
 
-Xá-lợi-phất hỏi sao thiên nữ không "chuyển thân nữ" - một quan niệm thời ấy cho rằng thân nữ là trở ngại. Thiên nữ đáp: mười hai năm tìm "tướng nữ" mà không thấy, thì chuyển cái gì? Rồi bà dùng thần lực đổi thân mình với thân Xá-lợi-phất, cho ông tự thấy: tướng nam nữ không phải bản chất cố định của tâm. Kinh Pali có lời đáp cùng tinh thần của Tỳ-kheo-ni Somā khi Ma vương chê "trí đàn bà hai ngón tay": "Thân nữ có làm gì được, khi tâm khéo định tĩnh, khi trí tuệ hiện tiền, khi thấy rõ Pháp?" (SN 5.2). Giải thoát không thuộc về giới tính nào.
+Tôn giả Xá-lợi-phất hỏi sao thiên nữ không "chuyển thân nữ" - một quan niệm thời ấy cho rằng thân nữ là trở ngại. Thiên nữ đáp: mười hai năm tìm "tướng nữ" mà không thấy, thì chuyển cái gì? Rồi bà dùng thần lực đổi thân mình với thân Tôn giả Xá-lợi-phất, cho ông tự thấy: tướng nam nữ không phải bản chất cố định của tâm. Kinh Pali có lời đáp cùng tinh thần của Tỳ-kheo-ni Somā khi Ma vương chê "trí đàn bà hai ngón tay": "Thân nữ có làm gì được, khi tâm khéo định tĩnh, khi trí tuệ hiện tiền, khi thấy rõ Pháp?" (SN 5.2). Giải thoát không thuộc về giới tính nào.
 
 ## Ý nghĩa
 

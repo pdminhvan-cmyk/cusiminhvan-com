@@ -25,7 +25,7 @@ Một thời [Đức Phật](/tra-cuu/duc-phat/) trú tại [Rājagaha](/tra-cuu
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị: nhất thời, Phật du Vương Xá thành, tại Trúc Lâm già lan đa viên, dữ đại Tỳ-kheo chúng câu, thiên nhị bách ngũ thập nhân nhi thọ hạ tọa. Nhĩ thời, Thế Tôn quá dạ bình đán, trước y trì bát, nhập Vương Xá thành nhi hành khất thực. Hành khất thực dĩ, thu cử y bát, táo tẩy thủ túc, dĩ ni-sư-đàn trước ư kiên thượng, vãng chí khổng tước lâm dị học viên trung.</p>
 <p class="viet">Tôi nghe như vầy:</p>
 <p class="viet">Một thời Phật trú tại thành Vương xá, ở Trúc lâm, vườn Ca-lan-đà cùng đại chúng Tỳ-kheo một ngàn hai trăm năm mươi người, đang an cư mùa mưa.<br>Bấy giờ trải qua đêm, lúc vừa sáng, Thế Tôn mang y cầm bát vào thành Vương xá để khất thực. Khất thực xong, thu dọn y bát, rửa chân tay, Ngài khoác ni-sư-đàn trên vai và đi đến vườn Dị học trong rừng Khổng tước.</p>
-<span class="kinh-cite">MA 207 - T26 0781b28–0781c04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 207 - T26 0781b28–0781c04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
 </div></div>
 
 Người chủ vườn ấy là một du sĩ tên **Tiễn Mao** (<span class="han">箭毛</span>) — một vị danh đức, bậc Tông chủ, được năm trăm dị học tôn làm Thầy. Khi Thế Tôn đến, ông đang ngồi giữa một đám đông huyên náo bàn đủ thứ chuyện phù phiếm mà kinh gọi là "súc sanh luận" (<span class="han">畜生之論</span> <span class="hanviet-inline">(súc sinh chi luận)</span>, chuyện tầm phào không dẫn tới giải thoát): chuyện vua chúa, trộm cướp, đấu tranh, ăn uống, áo chăn, phụ nữ, đàn bà, con gái, dâm nữ, thế gian, chốn hoang vu, chuyện trong biển, chuyện dân chúng các nước.
@@ -34,7 +34,7 @@ Người chủ vườn ấy là một du sĩ tên **Tiễn Mao** (<span class="h
 <p class="han">爾時，孔雀林異學園中有一異學，名曰箭毛，名德宗主，眾人所師，有大名譽，眾所敬重，領大徒眾，五百異學之所尊也。彼在大眾喧閙嬈亂，放高大音聲，說種種畜生之論，謂論王、論賊、論鬪、論食、論衣服、論婦人、論童女、論婬女、論世間、論空野、論海中、論國人民。彼共集坐論如是比畜生之論。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, khổng tước lâm dị học viên trung hữu nhất dị học, danh viết Tiễn Mao, danh đức tông chủ, chúng nhân sở sư, hữu đại danh dự, chúng sở kính trọng, lĩnh đại đồ chúng, ngũ bách dị học chi sở tôn dã. Bỉ tại đại chúng huyên náo nhiễu loạn, phóng cao đại âm thanh, thuyết chủng chủng súc sinh chi luận, vị luận vương, luận tặc, luận đấu, luận thực, luận y phục, luận phụ nhân, luận đồng nữ, luận dâm nữ, luận thế gian, luận không dã, luận hải trung, luận quốc nhân dân. Bỉ cộng tập tọa luận như thị tỳ súc sinh chi luận.</p>
 <p class="viet">Tại rừng Khổng tước, trong vườn Dị học, bấy giờ có một người Dị học tên là Tiễn Mao là một vị danh đức, là bậc Tông chủ, được nhiều người tôn làm Thầy, có tiếng tăm lớn, nhiều người kính trọng. Ông đang ở giữa đám đông ồn ào, lớn tiếng, âm thanh huyên náo, luận bàn đủ mọi đề tài súc sanh, như: bàn chuyện vua chúa, bàn chuyện trộm cướp, bàn chuyện đấu tranh, bàn chuyện ăn uống, bàn chuyện áo chăn, bàn chuyện phụ nữ, bàn chuyện đàn bà, bàn chuyện con gái, bàn chuyện dâm nữ, bàn chuyện thế gian, bàn chuyện tà đạo, bàn chuyện trong biển; đại loại như thế, chúng tụ tập luận bàn đủ mọi đề tài súc sanh.</p>
-<span class="kinh-cite">MA 207 - T26 0781c04–c11 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 207 - T26 0781c04–c11 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Du sĩ Tiễn Mao dặn chúng im lặng
@@ -45,7 +45,7 @@ Vốn nghe Sa-môn Cù-đàm "ưa im lặng, khen ngợi im lặng", Tiễn Mao 
 <p class="han">異學箭毛遙見佛來，勅己眾曰：「汝等默然住，彼沙門瞿曇來。彼眾默然，常樂默然，稱說默然。彼若見此眾默然者，或來相見。」異學箭毛令眾默然已，自默然住。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Dị học Tiễn Mao dao kiến Phật lai, sắc kỷ chúng viết: “Nhữ đẳng mặc nhiên trụ, bỉ Sa-môn Cù-đàm lai. Bỉ chúng mặc nhiên, thường lạc mặc nhiên, xưng thuyết mặc nhiên. Bỉ nhược kiến thử chúng mặc nhiên giả, hoặc lai tương kiến.” Dị học Tiễn Mao lệnh chúng mặc nhiên dĩ, tự mặc nhiên trụ.</p>
 <p class="viet">Dị học Tiễn Mao thấy Phật từ xa đến, liền dặn dò chúng của mình rằng: “Này các ông, hãy ngồi im lặng. Người đang đến kia là Sa-môn Cù-đàm. Đồ chúng của ông ấy im lặng, thường ưa sự im lặng, khen ngợi sự im lặng. Ông ấy nếu thấy chúng ta im lặng, có thể sẽ đến thăm.”<br>Dị học Tiễn Mao dặn chúng im lặng, chính mình cũng im lặng mà ngồi.</p>
-<span class="kinh-cite">MA 207 - T26 0781c11–c15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 207 - T26 0781c11–c15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
 </div></div>
 
 Thế Tôn đến nơi; Tiễn Mao đứng dậy, trịch vai áo, chắp tay chào mời Ngài ngồi vào chỗ đã trải sẵn, rồi hai bên hỏi thăm nhau và cùng lui ngồi một bên.
@@ -54,7 +54,7 @@ Thế Tôn đến nơi; Tiễn Mao đứng dậy, trịch vai áo, chắp tay ch
 <p class="han">世尊往詣異學箭毛所，異學箭毛即從坐起，偏袒著衣，叉手向佛，白曰：「善來，沙門瞿曇！沙門瞿曇久不來此，願坐此坐。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn vãng nghệ dị học Tiễn Mao sở, dị học Tiễn Mao tức tùng tọa khởi, thiên đản trước y, xoa thủ hướng Phật, bạch viết: “Thiện lai, Sa-môn Cù-đàm! Sa-môn Cù-đàm cửu bất lai thử, nguyện tọa thử tọa.”</p>
 <p class="viet">Thế Tôn đi đến chỗ Dị học Tiễn Mao. Dị học Tiễn Mao liền từ chỗ ngồi đứng dậy, trịch vai áo, chắp tay mà bạch Phật rằng:<br>“Kính chào Sa-môn Cù-đàm! Sa-môn Cù-đàm đã lâu không đến đây. Mời Ngài ngồi xuống chỗ này.</p>
-<span class="kinh-cite">MA 207 - T26 0781c15–c18 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 207 - T26 0781c15–c18 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Thế Tôn ba lần gạn hỏi
@@ -65,7 +65,7 @@ Thế Tôn — Ngài gọi Tiễn Mao bằng tên tắt **Ưu-đà-di** (Udāyī
 <p class="han">世尊問曰：「優陀夷！向論何等？以何事故共集坐此？」異學箭毛答曰：「瞿曇！且置此論，此論非妙，沙門瞿曇欲聞此論，後聞不難。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn vấn viết: “Ưu-đà-di! Hướng luận hà đẳng? Dĩ hà sự cố cộng tập tọa thử?” Dị học Tiễn Mao đáp viết: “Cù-đàm! Thả trí thử luận, thử luận phi diệu, Sa-môn Cù-đàm dục văn thử luận, hậu văn bất nan.”</p>
 <p class="viet">Thế Tôn hỏi rằng: “Ưu-đà-di, các ông vừa bàn luận những gì, do việc gì mà cùng nhóm họp ở đây?”<br>Dị học Tiễn Mao đáp rằng:<br>“Bạch Cù-đàm, xin bỏ qua vấn đề này. Vấn đề này không hay ho gì. Sa-môn Cù-đàm nếu muốn nghe vấn đề này để sau này nghe cũng không khó gì.</p>
-<span class="kinh-cite">MA 207 - T26 0781c19–c22 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 207 - T26 0781c19–c22 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Câu hỏi ở học đường Câu-tát-la
@@ -76,7 +76,7 @@ Chuyện Tiễn Mao kể: tại học đường nước Câu-tát-la, đông đ�
 <p class="han">鴦伽摩竭陀國人有大善利，鴦伽摩竭陀國人得大善利，如此大福田眾在王舍城共受夏坐，謂不蘭迦葉。所以者何？瞿曇！不蘭迦葉名德宗主，眾人所師，有大名譽，眾所敬重，領大徒眾，五百異學之所尊也。於此王舍城共受夏坐，如是摩息迦利瞿舍利子、娑若鞞羅遲子、尼揵親子、彼復迦栴、阿夷哆雞舍劍婆利。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ương-già Ma-kiệt-đà quốc nhân hữu đại thiện lợi, Ương-già Ma-kiệt-đà quốc nhân đắc đại thiện lợi, như thử đại phúc điền chúng tại Vương Xá thành cộng thọ hạ tọa, vị bất lan Ca-diếp. Sở dĩ giả hà? Cù-đàm! Bất lan Ca-diếp danh đức tông chủ, chúng nhân sở sư, hữu đại danh dự, chúng sở kính trọng, lĩnh đại đồ chúng, ngũ bách dị học chi sở tôn dã. Ư thử Vương Xá thành cộng thọ hạ tọa, như thị Ma-tức-ca-lợi cù Xá-lợi Tử, sa nhược bệ la trì tử, Ni-kiền Thân Tử, bỉ phục Ca-chiên, A-di-đa kê xá kiếm bà lợi.</p>
 <p class="viet">Thật tốt đẹp và lợi ích cho dân nước Ương-già Ma-kiệt-đà! Thật tốt đẹp và lợi ích cho người nước Ương-già Ma-kiệt-đà! Chúng đại phước điền như thế cùng an cư mùa mưa tại thành Vương xá.’ Đó là có ngài Phất-lan Ca-diếp. Vì sao? Bạch Cù-đàm, Phất-lan Ca-diếp là bậc Tông chủ danh đức, làm Thầy mọi người, có tiếng tăm lớn, mọi người kính trọng, lãnh đạo đồ chúng lớn, được năm trăm dị học tôn trọng, cùng an cư mùa mưa tại thành Vương xá này. Cũng vậy, Ma-tức-ca-lợi Cù-xá-lợi Tử, Sa-nhã Tì-la-trì Tử, Ni-kiền Thân Tử, Ba-phục Ca-chiên, A-di-đa Kê-xá-kiếm-bà-lị.</p>
-<span class="kinh-cite">MA 207 - T26 0781c29–0782a07 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 207 - T26 0781c29–0782a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Các tổ sư ngoại đạo không được đệ tử kính
@@ -87,7 +87,7 @@ Tiễn Mao kể tiếp phán đoán của họ: **Phất-lan Ca-diếp không** 
 <p class="han">昔時不蘭迦葉數在弟子眾舉手大喚：『汝等可住，無有人來問汝等事，人問我事，汝等不能斷此事，我能斷此事。』而弟子於其中間更論餘事，不待師說事訖。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích thời bất lan Ca-diếp số tại đệ tử chúng cử thủ đại hoán: ‘Nhữ đẳng khả trụ, vô hữu nhân lai vấn nhữ đẳng sự, nhân vấn ngã sự, nhữ đẳng bất năng đoạn thử sự, ngã năng đoạn thử sự.’ Nhi đệ tử ư kỳ trung gian cánh luận dư sự, bất đãi sư thuyết sự ngật.</p>
 <p class="viet">Bạch Cù-đàm, thuở xưa Phất-lan Ca-diếp đã có lần ở trong chúng đệ tử đưa tay lên la lớn, ‘Các ông hãy dừng lại! Không có ai đến hỏi các ông. Người ta hỏi tôi. Các ông không thể giải quyết việc này, nhưng ta có thể giải quyết được việc này.’ Nhưng các đệ tử ngay trong lúc đó lại bàn luận việc khác nữa, không chờ vị ấy nói xong vấn đề.</p>
-<span class="kinh-cite">MA 207 - T26 0782a21–a25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 207 - T26 0782a21–a25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
 </div></div>
 
 Năm vị tông chủ còn lại cũng **y như vậy**. Tiễn Mao nêu đích danh A-di-đa Kê-xá-kiếm-bà-lị với cùng một câu chuyện: ông cũng giơ tay kêu lớn giữa chúng mà đệ tử chẳng chờ, rồi cũng bị mắng nhiếc, bắt bẻ, bỏ đi. Khuôn phán đoán ấy lặp đều cho cả sáu vị ngoại đạo.
@@ -100,7 +100,7 @@ Riêng **Sa-môn Cù-đàm thì khác hẳn**: đệ tử cung kính, không m�
 <p class="han">昔時沙門瞿曇數在大眾，無量百千眾圍遶說法，於其中有一人鼾眠作聲，又有一人語彼人曰：『莫鼾眠作聲！汝不欲聞世尊說微妙法，如甘露耶？』彼人即便默然無聲。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tích thời Sa-môn Cù-đàm số tại đại chúng, vô lượng bách thiên chúng vi nhiễu thuyết pháp, ư kỳ trung hữu nhất nhân hãn miên tác thanh, hựu hữu nhất nhân ngữ bỉ nhân viết: ‘Mạc hãn miên tác thanh! Nhữ bất dục văn Thế Tôn thuyết vi diệu pháp, như cam lộ da?’ Bỉ nhân tức tiện mặc nhiên vô thanh.</p>
 <p class="viet">Bạch Cù-đàm, thuở xưa Sa-môn Cù-đàm đã có lần nói pháp tại đại chúng, vô lượng trăm ngàn người vây quanh. Ngay bấy giờ có một người ngủ mà ngáy. Lại có một người bảo người kia rằng ‘Đừng có ngủ ngáy. Ông không muốn nghe Thế Tôn nói pháp vi diệu như cam lồ sao?’ Người kia liền im lặng không gây tiếng động nữa.</p>
-<span class="kinh-cite">MA 207 - T26 0782b16–b21 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 207 - T26 0782b16–b21 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
 </div></div>
 
 Kể xong, Tiễn Mao khép lại: như vậy chính Sa-môn Cù-đàm mới là bậc được đệ tử cung kính, tôn trọng, cúng dường mà không ai bỏ đi.
@@ -115,7 +115,7 @@ Nghe xong, Thế Tôn hỏi thẳng: "Ưu-đà-di, ông thấy Ta có **bao nhi�
 <p class="han">世尊聞已，問異學箭毛曰：「優陀夷！汝見我有幾法，令諸弟子恭敬、尊重、供養、奉事我，常隨不離耶？」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn văn dĩ, vấn dị học Tiễn Mao viết: “Ưu-đà-di! Nhữ kiến ngã hữu kỷ pháp, lệnh chư đệ tử cung kính, tôn trọng, cúng dường, phụng sự ngã, thường tùy bất ly da?”</p>
 <p class="viet">Ưu-đà-di, ông thấy Ta có bao nhiêu pháp khiến cho các đệ tử hầu hạ cung kính, tôn trọng và cúng dường, thường theo Ta không rời?</p>
-<span class="kinh-cite">MA 207 - T26 0782b24–b26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 207 - T26 0782b24–b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
 </div></div>
 
 Tiễn Mao thưa: con thấy **năm pháp**, tất cả đều là nét khổ hạnh [thiểu dục tri túc](/tra-cuu/thieu-duc-tri-tuc/) mà người đời dễ khâm phục. Năm pháp ấy được nêu theo cùng một khuôn — *"Sa-môn Cù-đàm X, lại khen ngợi X, nên đó là pháp thứ N khiến đệ tử theo không rời"* — dưới đây trích khuôn ở pháp thứ nhất (biết đủ y thô):
@@ -124,7 +124,7 @@ Tiễn Mao thưa: con thấy **năm pháp**, tất cả đều là nét khổ h�
 <p class="han">瞿曇！我見瞿曇有五法，令諸弟子恭敬、尊重、供養、奉事，常隨不離。云何為五？沙門瞿曇麤衣知足，稱說麤衣知足，若沙門瞿曇麤衣知足，稱說麤衣知足者，是謂我見沙門瞿曇有第一法，令諸弟子恭敬、尊重、供養、奉事，常隨不離。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Cù-đàm! Ngã kiến Cù-đàm hữu ngũ pháp, lệnh chư đệ tử cung kính, tôn trọng, cúng dường, phụng sự, thường tùy bất ly. Vân hà vi ngũ? Sa-môn Cù-đàm thô y tri túc, xưng thuyết thô y tri túc, nhược Sa-môn Cù-đàm thô y tri túc, xưng thuyết thô y tri túc giả, thị vị ngã kiến Sa-môn Cù-đàm hữu đệ nhất pháp, lệnh chư đệ tử cung kính, tôn trọng, cúng dường, phụng sự, thường tùy bất ly.</p>
 <p class="viet">Tôi thấy Cù-đàm có năm pháp khiến đệ tử hầu hạ, cung kính, tôn trọng, cúng dường phụng sự, thường theo không rời. Những gì là năm? Sa-môn Cù-đàm tri túc với thô y, khen ngợi tri túc với thô y. Bởi vì Sa-môn Cù-đàm tri túc với thô y, khen ngợi tri túc với thô y, nên tôi thấy tri túc, đó là pháp thứ nhất mà Sa-môn Cù-đàm có thể khiến cho hàng đệ tử phụng sự cung kính, tôn trọng cúng dường, thường theo không rời.</p>
-<span class="kinh-cite">MA 207 - T26 0782b27–0782c03 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 207 - T26 0782b27–0782c03 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
 </div></div>
 
 Bốn pháp còn lại theo đúng khuôn ấy:
@@ -147,7 +147,7 @@ Thế Tôn bác từng pháp một. Với mỗi hạnh khổ, Ngài chỉ ra hai
 <p class="han">優陀夷！我不以此五法，令諸弟子恭敬、尊重、供養、奉事我，常隨不離。優陀夷！我所持衣，隨聖力割截，染汙惡色，如是聖衣染汙惡色。優陀夷！或我弟子謂盡形壽衣所棄捨糞掃之衣，亦作是說：『我世尊麤衣知足，稱說麤衣知足。』優陀夷！若我弟子因麤衣知足故，稱說我者，彼因此處故，不恭敬、尊重、供養、奉事我，亦不相隨。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ưu-đà-di! Ngã bất dĩ thử ngũ pháp, lệnh chư đệ tử cung kính, tôn trọng, cúng dường, phụng sự ngã, thường tùy bất ly. Ưu-đà-di! Ngã sở trì y, tùy thánh lực cát tiệt, nhiễm ô ác sắc, như thị thánh y nhiễm ô ác sắc. Ưu-đà-di! Hoặc ngã đệ tử vị tận hình thọ y sở khí xả phẩn tảo chi y, diệc tác thị thuyết: ‘Ngã Thế Tôn thô y tri túc, xưng thuyết thô y tri túc.’ Ưu-đà-di! Nhược ngã đệ tử nhân thô y tri túc cố, xưng thuyết ngã giả, bỉ nhân thử xứ cố, bất cung kính, tôn trọng, cúng dường, phụng sự ngã, diệc bất tương tùy.</p>
 <p class="viet">Này Ưu-đà-di, Ta không phải do năm pháp ấy mà khiến các đệ tử cung kính tôn trọng, cúng dường thừa sự, thường theo không rời. Này Ưu-đà-di, áo ta mặc được cắt theo con dao Thánh và nhuộm màu sắc xấu xa. Như vậy, y Thánh được nhuộm màu sắc xấu xa. Ưu-đà-di! Nhưng đệ tử Ta cũng có người trọn đời chỉ mặc áo phấn tảo do người ta bỏ, và cũng nói thế này, ‘Thế Tôn ta tri túc với thô y, khen ngợi sự tri túc thô y.’ Này Ưu-đà-di, nếu đệ tử ta nhận sự tri túc thô y mà khen ngợi Ta, thì người đó do sự kiện này đã không cung kính tôn trọng, cúng dường phụng sự Ta, cũng không theo Ta.</p>
-<span class="kinh-cite">MA 207 - T26 0782c20–c27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 207 - T26 0782c20–c27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
 </div></div>
 
 Bốn khuôn bác còn lại theo đúng mạch ấy:
@@ -174,7 +174,7 @@ Rồi Ngài nêu **năm pháp khác** — đây mới là lý do thật. Cả n�
 <p class="han">優陀夷！我更有五法，令諸弟子恭敬、尊重、供養、奉事我，常隨不離。云何為五？優陀夷！我有弟子，謂無上戒稱說我：『世尊行戒大戒，如所說所作亦然，如所作所說亦然。』優陀夷！若我弟子因無上戒稱說我者，彼因此處，恭敬、尊重、供養、奉事我，常隨不離。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ưu-đà-di! Ngã cánh hữu ngũ pháp, lệnh chư đệ tử cung kính, tôn trọng, cúng dường, phụng sự ngã, thường tùy bất ly. Vân hà vi ngũ? Ưu-đà-di! Ngã hữu đệ tử, vị vô thượng giới xưng thuyết ngã: ‘Thế Tôn hành giới đại giới, như sở thuyết sở tác diệc nhiên, như sở tác sở thuyết diệc nhiên.’ Ưu-đà-di! Nhược ngã đệ tử nhân vô thượng giới xưng thuyết ngã giả, bỉ nhân thử xứ, cung kính, tôn trọng, cúng dường, phụng sự ngã, thường tùy bất ly.</p>
 <p class="viet">Ưu-đà-di, Ta lại có năm pháp khác, khiến các đệ tử cung kính, tôn trọng, cúng dường phụng sự, thường theo không rời.<br>“Những gì là năm? Này Ưu-đà-di, Ta có đệ tử do giới vô thượng, khen ngợi Ta rằng, ‘Thế Tôn có giới, đại giới, lời nói đúng theo việc làm, việc làm đúng theo lời nói.’ Ưu-đà-di, nếu đệ tử Ta nhân giới vô thượng mà khen ngợi Ta thì vị ấy nhân điều này mà cung kính, tôn trọng, cúng dường, phụng sự, thường theo Ta không rời.</p>
-<span class="kinh-cite">MA 207 - T26 0783a21–a27 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 207 - T26 0783a21–a27 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 2. Vô thượng trí tuệ
@@ -185,7 +185,7 @@ Rồi Ngài nêu **năm pháp khác** — đây mới là lý do thật. Cả n�
 <p class="han">我有弟子，謂無上智慧稱說我：『世尊行智慧，極大智慧。若有談論來相對者，必能伏之，謂於正法、律不可說，於自所說不可得說。』優陀夷！若我弟子因無上智慧故，稱說我者，彼因此處，恭敬、尊重、供養、奉事我，常隨不離。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã hữu đệ tử, vị vô thượng trí tuệ xưng thuyết ngã: ‘Thế Tôn hành trí tuệ, cực đại trí tuệ. Nhược hữu đàm luận lai tương đối giả, tất năng phục chi, vị ư chính pháp, luật bất khả thuyết, ư tự sở thuyết bất khả đắc thuyết.’ Ưu-đà-di! Nhược ngã đệ tử nhân vô thượng trí tuệ cố, xưng thuyết ngã giả, bỉ nhân thử xứ, cung kính, tôn trọng, cúng dường, phụng sự ngã, thường tùy bất ly.</p>
 <p class="viet">Lại nữa, này Ưu-đà-di, Ta có đệ tử, do vô thượng trí tuệ, khen ngợi Ta, ‘Thế Tôn có trí tuệ, cực đại trí tuệ, nếu có ai đến bàn luận hay đối đáp, Ngài đều khuất phục được. Nghĩa là đối với Chánh pháp luật, họ không thể nói; đối với điều chính mình nói, họ cũng không thể nói.’ Ưu-đà-di, nếu đệ tử nhân vô thượng trí tuệ, mà khen ngợi Ta, vị ấy nhân sự kiện này mà cung kính, tôn trọng, cúng dường, phụng sự Ta, theo Ta không rời.</p>
-<span class="kinh-cite">MA 207 - T26 0783a28–0783b04 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 207 - T26 0783a28–0783b04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 3. Vô thượng tri kiến
@@ -196,7 +196,7 @@ Rồi Ngài nêu **năm pháp khác** — đây mới là lý do thật. Cả n�
 <p class="han">我有弟子，謂無上知見稱說我：『世尊遊知非不知，遊見非不見，彼為弟子說法，有因非無因，有緣非無緣，可答非不可答，有離非無離。』優陀夷！若我弟子因無上知見故，稱說我者，彼因此處，恭敬、尊重、供養、奉事我，常隨不離。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã hữu đệ tử, vị vô thượng tri kiến xưng thuyết ngã: ‘Thế Tôn du tri phi bất tri, du kiến phi bất kiến, bỉ vi đệ tử thuyết pháp, hữu nhân phi vô nhân, hữu duyên phi vô duyên, khả đáp phi bất khả đáp, hữu ly phi vô ly.’ Ưu-đà-di! Nhược ngã đệ tử nhân vô thượng tri kiến cố, xưng thuyết ngã giả, bỉ nhân thử xứ, cung kính, tôn trọng, cúng dường, phụng sự ngã, thường tùy bất ly.</p>
 <p class="viet">Lại nữa, Ưu-đà-di, Ta có đệ tử do vô thượng tri kiến, khen ngợi Ta rằng, ‘Thế Tôn biết khắp chứ không phải không biết; thấy khắp chứ không phải không thấy. Ngài nói pháp cho đệ tử có nhân chứ không phải không nhân, có duyên chớ không phải không duyên, có thể đáp chứ không phải không thể đáp, có xả ly chứ không phải không xả ly.’ Ưu-đà-di, nếu đệ tử Ta nhân vô thượng tri kiến mà khen ngợi Ta, người ấy nhân sự kiện này mà cung kính, tôn trọng, cúng dường, phụng sự, thường theo ta không rời.</p>
-<span class="kinh-cite">MA 207 - T26 0783b04–b10 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 207 - T26 0783b04–b10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 4. Giải đáp Tứ Thánh đế cho người chán mũi tên ái dục
@@ -207,7 +207,7 @@ Rồi Ngài nêu **năm pháp khác** — đây mới là lý do thật. Cả n�
 <p class="han">我有弟子，謂厭愛箭而來問我：『苦是苦，習是習，滅是滅，道是道。』我即答彼：『苦是苦，習是習，滅是滅，道是道。』優陀夷！若我弟子而來問我，我答可意令歡喜者，彼因此處，恭敬、尊重、供養、奉事我，常隨不離。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã hữu đệ tử, vị yếm ái tiễn nhi lai vấn ngã: ‘Khổ thị khổ, tập thị tập, diệt thị diệt, đạo thị đạo.’ Ngã tức đáp bỉ: ‘Khổ thị khổ, tập thị tập, diệt thị diệt, đạo thị đạo.’ Ưu-đà-di! Nhược ngã đệ tử nhi lai vấn ngã, ngã đáp khả ý lệnh hoan hỷ giả, bỉ nhân thử xứ, cung kính, tôn trọng, cúng dường, phụng sự ngã, thường tùy bất ly.</p>
 <p class="viet">Lại nữa, Ưu-đà-di, Ta có đệ tử, do nhờm tởm mũi tên ái dục mà đến hỏi Ta về khổ là khổ, tập là tập, diệt là diệt, đạo là đạo. Ta liền trả lời về khổ là khổ, tập là tập, diệt là diệt, đạo là đạo. Ưu-đà-di, nếu có đệ tử đến hỏi Ta được trả lời xứng ý, khiến được hoan hỷ, người đó nhân sự kiện này mà cung kính, tôn trọng, cúng dường, phụng sự Ta, thường theo Ta không rời.</p>
-<span class="kinh-cite">MA 207 - T26 0783b10–b15 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 207 - T26 0783b10–b15 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
 </div></div>
 
 ### 5. Dạy chứng túc mạng trí và lậu tận trí thông
@@ -218,7 +218,7 @@ Pháp thứ năm: Ngài vì đệ tử mà nói về **tác chứng túc mạng 
 <p class="han">我為弟子，或說宿命智通作證明達，或說漏盡智通作證明達。優陀夷！若我弟子於此正法、律中得受得度，得至彼岸，無疑無惑，於善法中無有猶豫者，彼因此處，恭敬、尊重、供養、奉事我，常隨不離。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã vị đệ tử, hoặc thuyết túc mạng trí thông tác chứng minh đạt, hoặc thuyết lậu tận trí thông tác chứng minh đạt. Ưu-đà-di! Nhược ngã đệ tử ư thử chính pháp, luật trung đắc thọ đắc độ, đắc chí bỉ ngạn, vô nghi vô hoặc, ư thiện pháp trung vô hữu do dự giả, bỉ nhân thử xứ, cung kính, tôn trọng, cúng dường, phụng sự ngã, thường tùy bất ly.</p>
 <p class="viet">Lại nữa, Ưu-đà-di, Ta vì các đệ tử hoặc nói tác chứng túc mạng trí thông, hoặc nói tác chứng lậu tận trí thông minh đạt. Ưu-đà-di, nếu đệ tử Ta trong Chánh pháp luật này được thọ được độ, được đến bờ bên kia, không nghi không hoặc, ở trong thiện pháp không có do dự, người ấy nhân sự kiện này mà cung kính, cúng dường, tôn trọng, phụng sự Ta, thường theo ta không rời.</p>
-<span class="kinh-cite">MA 207 - T26 0783b15–b20 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 207 - T26 0783b15–b20 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
 </div></div>
 
 ### Bảng tổng hợp năm pháp thật
@@ -241,7 +241,7 @@ Nghe xong, Tiễn Mao đứng dậy, trịch vai áo, chắp tay tán thán: l�
 <p class="han">於是，異學箭毛即從坐起，偏袒著衣，叉手向佛，白曰：「瞿曇！甚奇！甚特！善說妙事，潤澤我體，猶如甘露。瞿曇！猶如大雨，此地高下，普得潤澤。如是，沙門瞿曇為我等善說妙事，潤澤我體，猶如甘露。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị, dị học Tiễn Mao tức tùng tọa khởi, thiên đản trước y, xoa thủ hướng Phật, bạch viết: “Cù-đàm! Thậm kỳ! Thậm đặc! Thiện thuyết diệu sự, nhuận trạch ngã thể, do như cam lộ. Cù-đàm! Do như đại vũ, thử địa cao hạ, phổ đắc nhuận trạch. Như thị, Sa-môn Cù-đàm vị ngã đẳng thiện thuyết diệu sự, nhuận trạch ngã thể, do như cam lộ.</p>
 <p class="viet">Bấy giờ Dị học Tiễn Mao, liền từ chỗ ngồi đứng dậy trịch vai áo mặt, chắp tay hướng về Phật bạch rằng: “Kỳ diệu thay! Hy hữu thay! Ngài khéo nói những điều vi diệu thấm nhuần thân thể con cũng như cam lồ. Bạch Cù-đàm, cũng như mưa lớn, cõi đất này từ cao đến thấp thảy được thắm nhuần khắp cả. Cũng vậy, Sa-môn Cù-đàm nói cho chúng tôi những điều vi diệu, thấm nhuần thân thể chúng tôi cũng như cam lồ.</p>
-<span class="kinh-cite">MA 207 - T26 0783b22–b26 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 207 - T26 0783b22–b26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
 </div></div>
 
 Rồi ông tự quy y Phật, Pháp và chúng Tỳ-kheo, xin làm **Ưu-bà-tắc** trọn đời. Phật dạy xong, Tiễn Mao hoan hỷ phụng hành.
@@ -250,7 +250,7 @@ Rồi ông tự quy y Phật, Pháp và chúng Tỳ-kheo, xin làm **Ưu-bà-t�
 <p class="han">世尊！我已解。善逝！我已知。世尊！我今自歸於佛、法及比丘眾，唯願世尊受我為優婆塞，從今日始，終身自歸，乃至命盡。」佛說如是。異學箭毛聞佛所說，歡喜奉行。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn! Ngã dĩ giải. Thiện Thệ! Ngã dĩ tri. Thế Tôn! Ngã kim tự quy ư Phật, pháp cập Tỳ-kheo chúng, duy nguyện Thế Tôn thọ ngã vị Ưu-bà-tắc, tùng kim nhật thủy, chung thân tự quy, nãi chí mạng tận.” Phật thuyết như thị. Dị học Tiễn Mao văn Phật sở thuyết, hoan hỷ phụng hành.</p>
 <p class="viet">Bạch Thế Tôn, tôi đã hiểu. Bạch Thiện Thệ, con đã hiểu. Bạch Thế Tôn, hôm nay con tự quy Phật, Pháp và Chúng Tỳ-kheo. Mong Thế Tôn nhận con làm Ưu-bà-tắc, kể từ hôm nay con trọn đời tự quy y cho đến mạng chung.”<br>Phật thuyết như vậy. Dị học Tiễn Mao sau khi nghe Phật thuyết, hoan hỷ phụng hành.</p>
-<span class="kinh-cite">MA 207 - T26 0783b26–0783c01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
+<span class="kinh-cite">MA 207 - T26 0783b26–0783c01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma207/vi/tue_sy" target="_blank" rel="noopener">ma207/vi/tue_sy</a>)</span>
 </div></div>
 
 ## Giải thích
@@ -269,7 +269,7 @@ Một chi tiết lý thú: tên kinh **Tiễn Mao** (<span class="han">箭毛</s
 
 Bảng đối chiếu MA207 (Hán) ↔ MN77 (Pāḷi):
 
-| Điểm | MA207 (Hán — Tuệ Sỹ) | MN77 (Pāḷi — Minh Châu) |
+| Điểm | MA207 (Hán — HT. Thích Tuệ Sỹ) | MN77 (Pāḷi — HT. Thích Minh Châu) |
 |---|---|---|
 | Nhân vật | Du sĩ **Tiễn Mao** (<span class="han">箭毛</span>), Phật gọi Ưu-đà-di | Du sĩ **Sakuludāyi**, Phật gọi Udāyi |
 | Nơi chốn | Vương Xá, Trúc Lâm; vườn Dị học rừng Khổng Tước | Rājagaha, Veḷuvana; Moranivāpa (Khổng Tước Lâm) |

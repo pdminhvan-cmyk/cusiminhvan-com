@@ -11,7 +11,7 @@ heroAlt: "Pháp Cú 155–156 — con cò già ủ rũ đứng bên hồ cạn n
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Đại Phú, con một chưởng khố ở [Ba-la-nại](/tra-cuu/ba-la-nai/), thừa kế gia sản hai lần tám trăm triệu nhưng chỉ biết hát xướng và rượu chè. Phung phí sạch cả hai bên nội ngoại, về già anh dắt vợ cầm mảnh sành đi ăn xin. Thấy cảnh ấy, [Đức Phật](/tra-cuu/duc-phat/) nói với [A-nan](/tra-cuu/ananda/) bài kệ Pháp Cú 155–156: **lúc trẻ không phạm hạnh, không gom của, về già chỉ còn héo hon như con cò bên hồ cạn cá, như cây cung gãy nằm than tiếc ngày qua.**
+> **Tóm tắt nhanh:** Đại Phú, con một chưởng khố ở [Ba-la-nại](/tra-cuu/ba-la-nai/), thừa kế gia sản hai lần tám trăm triệu nhưng chỉ biết hát xướng và rượu chè. Phung phí sạch cả hai bên nội ngoại, về già anh dắt vợ cầm mảnh sành đi ăn xin. Thấy cảnh ấy, [Đức Phật](/tra-cuu/duc-phat/) nói với [Tôn giả A-nan](/tra-cuu/ananda/) bài kệ Pháp Cú 155–156: **lúc trẻ không phạm hạnh, không gom của, về già chỉ còn héo hon như con cò bên hồ cạn cá, như cây cung gãy nằm than tiếc ngày qua.**
 
 ## Câu chuyện: hai lần tám trăm triệu, một bát cơm thừa
 
@@ -21,7 +21,7 @@ Chuyện hỏng bắt đầu rất nhỏ. Mỗi ngày Đại Phú ba lần vào 
 
 Từ đó tiền ra như nước. Bọn ăn theo mỗi ngày một đông; mỗi cuộc rượu ngốn một hai trăm đồng. Anh chất tiền thành đống để sai người: mua hoa, mua hương, thưởng kẻ đổ súc sắc giỏi, thưởng kẻ múa hay đàn ngọt — "cho người này một ngàn, người kia hai ngàn." Ném tiền qua cửa sổ như thế, tám trăm triệu bên mình tan trước, rồi tám trăm triệu nhà vợ tan sau. Anh bán dần ruộng vườn, xe cộ, đến cả chén bát, khăn trải giường, áo khoác. Về già, anh bán nốt căn nhà, dắt vợ ra trọ ven tường người khác, tay cầm mảnh sành xin cơm thừa canh cặn.
 
-Một ngày, anh đứng trước cửa một nhà nghỉ, nhận phần cơm thừa của mấy chú sa-di. [Đức Phật](/tra-cuu/duc-phat/) đi ngang, trông thấy, khẽ mỉm cười. [A-nan](/tra-cuu/ananda/) hỏi vì sao, Ngài chỉ người ăn mày già mà nói: nếu thuở trẻ Đại Phú biết dùng tiền làm ăn, anh đã thành chưởng khố bậc nhất của thành; nếu xuất gia, đã chứng [A-la-hán](/tra-cuu/a-la-han/). Giữa đời, nếu dừng lại kịp, anh còn thành chưởng khố thứ nhì và chứng quả cao. Cuối đời, nếu chuyển hướng, cũng còn kịp một phần. Nhưng anh đã để tuột hết — cả tài sản của người cư sĩ lẫn quả vị của đạo — nên giờ chẳng khác con cò mắc cạn giữa ao không còn cá. Rồi Ngài nói hai bài kệ.
+Một ngày, anh đứng trước cửa một nhà nghỉ, nhận phần cơm thừa của mấy chú sa-di. [Đức Phật](/tra-cuu/duc-phat/) đi ngang, trông thấy, khẽ mỉm cười. [Tôn giả A-nan](/tra-cuu/ananda/) hỏi vì sao, Ngài chỉ người ăn mày già mà nói: nếu thuở trẻ Đại Phú biết dùng tiền làm ăn, anh đã thành chưởng khố bậc nhất của thành; nếu xuất gia, đã chứng [A-la-hán](/tra-cuu/a-la-han/). Giữa đời, nếu dừng lại kịp, anh còn thành chưởng khố thứ nhì và chứng quả cao. Cuối đời, nếu chuyển hướng, cũng còn kịp một phần. Nhưng anh đã để tuột hết — cả tài sản của người cư sĩ lẫn quả vị của đạo — nên giờ chẳng khác con cò mắc cạn giữa ao không còn cá. Rồi Ngài nói hai bài kệ.
 
 *(Tích truyện tóm lược theo Chú giải Pháp Cú — Dhammapada-aṭṭhakathā, chuyện "Đại Phú, con của chưởng khố" / Mahādhanaseṭṭhiputtavatthu; không trích nguyên văn.)*
 

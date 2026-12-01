@@ -1,7 +1,7 @@
 ---
 title: "Duy thức nhị thập luận 1: Tụng 1-6, giấc mộng và bốn vấn nạn"
 seoTitle: "Duy thức nhị thập luận 1: giấc mộng, bốn vấn nạn"
-description: "Duy thức nhị thập luận của Thế Thân, tụng 1-6: nếu không có cảnh ngoài thì sao xứ, thời nhất định? Luận đáp bằng giấc mộng, ngạ quỷ và địa ngục."
+description: "Duy thức nhị thập luận của Bồ-tát Thế Thân, tụng 1-6: nếu không có cảnh ngoài thì sao xứ, thời nhất định? Luận đáp bằng giấc mộng, ngạ quỷ và địa ngục."
 pubDate: 2026-11-30T03:40:00-06:00
 category: "kinh-dien"
 subcategory: "kinh-dai-thua"
@@ -13,7 +13,7 @@ faq:
   - { q: "Duy thức nhị thập luận là gì?", a: "Là luận ngắn của Bồ-tát Thế Thân (Vasubandhu), gồm khoảng hai mươi bài tụng kèm phần giải thích, chuyên trả lời các vấn nạn chống lại chủ trương chỉ có thức, không có cảnh ngoài thức. Bản Hán T1590 do ngài Huyền Trang dịch." }
   - { q: "Bốn vấn nạn ở tụng 1 là gì?", a: "Nếu không có cảnh thật ngoài thức thì khó giải thích: vì sao cái thấy chỉ khởi ở một chỗ nhất định, vào lúc nhất định, nhiều người cùng thấy một cảnh, và vật thấy được có tác dụng thật." }
   - { q: "Ví dụ giấc mộng chứng minh điều gì?", a: "Trong mộng không có cảnh ngoài mà vẫn thấy làng xóm ở một nơi, vào một lúc, và giấc mộng vẫn gây tác động lên thân. Luận dùng ví dụ này để nói bốn điều trên không đòi hỏi phải có cảnh thật ngoài thức." }
-source: "CBETA, T31, no. 1590 (Thế Thân tạo, Huyền Trang dịch) · Bản dịch của site"
+source: "CBETA, T31, no. 1590 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) · Bản dịch của site"
 draft: false
 ---
 
@@ -23,7 +23,7 @@ draft: false
 
 *Duy thức nhị thập luận* (Viṃśatikā) là tác phẩm của Bồ-tát Thế Thân (Vasubandhu), cùng tác giả với [Duy thức tam thập tụng](/blog/duy-thuc-tam-thap-tung-1-tung-1-2-thuc-bien/). Nếu *Tam thập tụng* trình bày hệ thống tám thức, thì *Nhị thập luận* làm việc ngược lại: đứng trước những người phản bác và trả lời từng vấn nạn. Đây là bộ luận biện luận của [Duy thức](/tra-cuu/duy-thuc/): thầy Thế Thân vừa viết tụng, vừa tự viết văn xuôi (論曰) giải thích.
 
-Chữ Hán có ba bản: Bát-nhã-lưu-chi (T1588), Chân Đế (T1589) và [Huyền Trang](/tra-cuu/huyen-trang/) (T1590). Bài này theo bản Huyền Trang. Trang chưa tìm được bản Việt trực tuyến truy cập được để trích, nên **toàn bộ phần Việt trong bài là bản dịch của site**, dịch sát nghĩa từ chữ Hán CBETA. Phiên âm Hán-Việt do trang biên soạn; chữ có hai âm ghi âm còn lại trong ngoặc.
+Chữ Hán có ba bản: Bát-nhã-lưu-chi (T1588), Ngài Chân Đế (T1589) và [Ngài Huyền Trang](/tra-cuu/huyen-trang/) (T1590). Bài này theo bản Ngài Huyền Trang. Trang chưa tìm được bản Việt trực tuyến truy cập được để trích, nên **toàn bộ phần Việt trong bài là bản dịch của site**, dịch sát nghĩa từ chữ Hán CBETA. Phiên âm Hán-Việt do trang biên soạn; chữ có hai âm ghi âm còn lại trong ngoặc.
 
 Đây là phần 1/3 của loạt Duy thức nhị thập luận trên trang.
 
@@ -101,7 +101,7 @@ Giấc mộng trả lời ba điểm: xứ định, thời định và tác dụ
 
 Trong địa ngục, chúng sinh cùng nghiệp thấy ngục tốt, chó, quạ, núi sắt đến hành hạ, ở cùng chỗ, cùng lúc, nhiều người cùng thấy, và nỗi khổ là thật. Một ví dụ gánh cả bốn nghĩa.
 
-Người phản bác cãi rằng ngục tốt là chúng sinh thật. Thế Thân bác: nếu ngục tốt cũng là chúng sinh địa ngục thì chúng phải chịu khổ như tội nhân, không thể đứng giữa lửa sắt mà hành hạ người khác. Người phản bác dẫn tiếp: trên cõi trời có loài bàng sinh, thì địa ngục cũng có thể có bàng sinh, quỷ làm ngục tốt. Tụng 4 đáp: bàng sinh sinh lên trời là do có nghiệp hưởng vui ở đó, còn ngục tốt thì không chịu khổ địa ngục, nên không giống. Người phản bác lùi thêm bước nữa: vậy do nghiệp lực của tội nhân mà sinh ra một loại đại chủng (vật chất) đặc biệt, có hình dáng ngục tốt. Đến đây là tụng 5 và 6:
+Người phản bác cãi rằng ngục tốt là chúng sinh thật. Bồ-tát Thế Thân bác: nếu ngục tốt cũng là chúng sinh địa ngục thì chúng phải chịu khổ như tội nhân, không thể đứng giữa lửa sắt mà hành hạ người khác. Người phản bác dẫn tiếp: trên cõi trời có loài bàng sinh, thì địa ngục cũng có thể có bàng sinh, quỷ làm ngục tốt. Tụng 4 đáp: bàng sinh sinh lên trời là do có nghiệp hưởng vui ở đó, còn ngục tốt thì không chịu khổ địa ngục, nên không giống. Người phản bác lùi thêm bước nữa: vậy do nghiệp lực của tội nhân mà sinh ra một loại đại chủng (vật chất) đặc biệt, có hình dáng ngục tốt. Đến đây là tụng 5 và 6:
 
 <div class="kinh"><div class="kinh-head">Tụng 5-6: sao không nói thức chuyển biến? - T1590</div><div class="kinh-body">
 <p class="han">若許由業力，有異大種生，起如是轉變，於識何不許？</p>
@@ -130,7 +130,7 @@ Lập luận rất gọn: nghiệp được huân tập (in dấu) trong dòng t
 ## Tra cứu trong bài
 
 - [Duy thức](/tra-cuu/duy-thuc/)
-- [Huyền Trang](/tra-cuu/huyen-trang/)
+- [Ngài Huyền Trang](/tra-cuu/huyen-trang/)
 - [Tâm sở](/tra-cuu/tam-so-51/)
 - [Chủng tử](/tra-cuu/chung-tu/)
 - [Nghiệp](/tra-cuu/nghiep/)
@@ -154,6 +154,6 @@ Lập luận rất gọn: nghiệp được huân tập (in dấu) trong dòng t
 
 ## Nguồn tham khảo
 
-- **Hán văn:** CBETA, T31, no. 1590, 唯識二十論, Thế Thân tạo, Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1590_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1590_001</a> (CBETA, CC BY-NC-SA).
+- **Hán văn:** CBETA, T31, no. 1590, 唯識二十論, Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch - <a href="https://cbetaonline.dila.edu.tw/zh/T1590_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T1590_001</a> (CBETA, CC BY-NC-SA).
 - **Bản Việt:** bản dịch của site từ chữ Hán CBETA.
 - **Đối chiếu:** SN 12.15 Kaccānagotta, MN 38 Mahātaṇhāsaṅkhaya, MN 18 Madhupiṇḍika.

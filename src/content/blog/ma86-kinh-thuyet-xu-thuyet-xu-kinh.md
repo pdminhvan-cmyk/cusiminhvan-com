@@ -1,7 +1,7 @@
 ---
 title: "MA86 - Kinh Thuyết Xứ (Trung A-hàm 86)"
 seoTitle: "MA86 - Kinh Thuyết Xứ: dạy gì cho tỳ-kheo trẻ"
-description: "A-nan hỏi nên dạy các tỳ-kheo trẻ thế nào. Phật kể lại từ năm thịnh ấm đến Bát chánh đạo, rồi nói về đảnh pháp và đảnh pháp thối. Trung A-hàm 86."
+description: "Tôn giả A-nan hỏi nên dạy các tỳ-kheo trẻ thế nào. Phật kể lại từ năm thịnh ấm đến Bát chánh đạo, rồi nói về đảnh pháp và đảnh pháp thối. Trung A-hàm 86."
 pubDate: 2026-12-01T02:33:00-06:00
 category: "kinh-dien"
 subcategory: "trung-a-ham"
@@ -14,7 +14,7 @@ faq:
   - { q: "Kinh liệt kê những nhóm pháp nào?", a: "Năm thịnh ấm, sáu nội xứ, sáu ngoại xứ, sáu thức, sáu xúc, sáu thọ, sáu tưởng, sáu tư, sáu ái, sáu giới, duyên khởi, bốn niệm xứ, bốn chánh đoạn, bốn như ý túc, bốn thiền, bốn đế, bốn tưởng, bốn vô lượng, bốn vô sắc, bốn thánh chủng, bốn quả sa-môn, năm thục giải thoát tưởng, năm giải thoát xứ, năm căn, năm lực, năm xuất yếu giới, bảy tài, bảy lực, bảy giác chi, tám chi thánh đạo." }
   - { q: "Đảnh pháp và đảnh pháp thối là gì?", a: "Theo kinh, khi đệ tử quán vô thường, khổ, không, phi ngã mà phát sanh nhẫn, lạc, dục, muốn nghe, muốn niệm, muốn quán, đó là đảnh pháp. Được rồi lại mất, không giữ gìn, không tinh cần, đó là đảnh pháp thối." }
   - { q: "MA86 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, MA86 không có kinh tương đương nào được ghi, kể cả trong Trung Bộ (MN) và Trường Bộ (DN)." }
-source: "CBETA T26 (Trung A-hàm), quyển 21, kinh số 86 + bản Việt Tuệ Sỹ trên SuttaCentral"
+source: "CBETA T26 (Trung A-hàm), quyển 21, kinh số 86 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
 ---
 
@@ -30,9 +30,9 @@ Phẩm trước, phẩm Vương tương ưng (MA58-71): bắt đầu từ [MA58 
 
 ## Bối cảnh
 
-Phật ở Xá-vệ, rừng Thắng Lâm. Buổi chiều, A-nan rời chỗ tĩnh tọa, dẫn các tỳ-kheo trẻ đến lễ Phật và hỏi: với họ, phải răn bảo, dạy dỗ, thuyết pháp thế nào? CBETA ghi cuối kinh: 5.197 chữ; cuối quyển ghi phẩm Trường Thọ Vương kết thúc ở đây.
+Phật ở Xá-vệ, rừng Thắng Lâm. Buổi chiều, Tôn giả A-nan rời chỗ tĩnh tọa, dẫn các tỳ-kheo trẻ đến lễ Phật và hỏi: với họ, phải răn bảo, dạy dỗ, thuyết pháp thế nào? CBETA ghi cuối kinh: 5.197 chữ; cuối quyển ghi phẩm Trường Thọ Vương kết thúc ở đây.
 
-Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
+Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đăng trên SuttaCentral. Bài chỉ trích từng đoạn.
 
 ## Lời đáp đầu tiên
 
@@ -40,7 +40,7 @@ Bản Việt dùng trong bài là của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/), đ
 <p class="han">世尊告曰：「阿難！汝當為諸年少比丘說處及教處。若為諸年少比丘說處及教處者，彼便得安隱，得力得樂，身心不煩熱，終身行梵行。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn cáo viết: “A-nan! Nhữ đương (đáng) vị (vi, vy) chư niên thiểu (thiếu) Tỳ-kheo thuyết (duyệt, thuế) xứ (xử) cập giáo xứ. Nhược vị chư niên thiểu Tỳ-kheo thuyết xứ cập giáo xứ giả, bỉ tiện đắc an ổn, đắc lực đắc lạc (nhạc, nhạo), thân tâm bất phiền nhiệt, chung thân hành (hạnh, hàng, hạng) phạm hạnh. ”</p>
 <p class="viet">“Này A-nan, ông hãy nói về xứ và dạy về xứ cho các Tỳ-kheo niên thiếu. Nếu ông nói về xứ và dạy về xứ cho các Tỳ-kheo niên thiếu, họ sẽ được an ổn, được sức lực, được an lạc, thân tâm không phiền nhiệt, trọn đời tu hành phạm hạnh”.</p>
-<span class="kinh-cite">MA 86 - T26 0562a27–b01 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma86/vi/tue_sy" target="_blank" rel="noopener">ma86/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_021" target="_blank" rel="noopener">CBETA T0026_021</a></span>
+<span class="kinh-cite">MA 86 - T26 0562a27–b01 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma86/vi/tue_sy" target="_blank" rel="noopener">ma86/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_021" target="_blank" rel="noopener">CBETA T0026_021</a></span>
 </div></div>
 
 ## Các nhóm pháp
@@ -65,7 +65,7 @@ Mỗi nhóm mở bằng <span class="han">我本為汝說</span> <span class="ha
 <p class="han">阿難！猶如雞毛及筋，持著火中，即時融消燋縮，轉還不得舒張。</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan! Do như kê mao cập cân, trì trước (trứ) hỏa trung (trúng), tức thời dung tiêu tiêu (tiều) súc, chuyển hoàn bất đắc thư trương.</p>
 <p class="viet">A-nan, giống như lông và gân của con gà bị đem quăng vào trong lửa, tức khắc cháy tiêu, khô héo, co rút lại, bị cuốn tròn lại chứ không được mở rộng ra.</p>
-<span class="kinh-cite">MA 86 - T26 0564b16–b17 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma86/vi/tue_sy" target="_blank" rel="noopener">ma86/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_021" target="_blank" rel="noopener">CBETA T0026_021</a></span>
+<span class="kinh-cite">MA 86 - T26 0564b16–b17 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma86/vi/tue_sy" target="_blank" rel="noopener">ma86/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_021" target="_blank" rel="noopener">CBETA T0026_021</a></span>
 </div></div>
 
 ## Đảnh pháp và đảnh pháp thối
@@ -75,7 +75,7 @@ Mỗi nhóm mở bằng <span class="han">我本為汝說</span> <span class="ha
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan! Đa văn thánh đệ tử chân thật nhân tâm, tư (tai, tứ) niệm xứng (xưng) lượng (lương), thiện quán (quan) phân (phận) biệt vô thường, khổ, không, phi ngã, bỉ như thị tư niệm, như thị xứng lượng, như thị thiện quán phân biệt, tiện sinh nhẫn, sinh lạc (nhạc, nhạo), sinh dục, dục văn, dục niệm, dục quán, A-nan! Thị vị đỉnh pháp. A-nan! Nhược đắc thử đỉnh pháp phục (phúc) thất suy thoái, bất tu thủ hộ, bất tập tinh cần, A-nan! Thị vị đỉnh pháp thoái.</p>
 <p class="viet">“A-nan, Đa văn Thánh đệ tử chân thật, nhân nơi tâm hý luận, tư lương, khéo quán sát, phân biệt về vô thường, khổ, không, phi ngã. Vị ấy khi hý luận như vậy, tư lương như vậy, khéo quán sát, phân biệt như vậy, liền phát sanh nhẫn, phát sanh lạc, phát sanh dục, tức mong cầu nghe, mong cầu niệm, mong cầu quán. Này A-nan, ấy gọi là đảnh pháp.</p>
 <p class="viet">“A-nan, nếu được đảnh pháp này nhưng lại mất đi, suy thoái, không tu thủ hộ, không tập tinh tấn, này A-nan, ấy gọi là đảnh pháp thối.</p>
-<span class="kinh-cite">MA 86 - T26 0565c03–c09 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma86/vi/tue_sy" target="_blank" rel="noopener">ma86/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_021" target="_blank" rel="noopener">CBETA T0026_021</a></span>
+<span class="kinh-cite">MA 86 - T26 0565c03–c09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma86/vi/tue_sy" target="_blank" rel="noopener">ma86/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_021" target="_blank" rel="noopener">CBETA T0026_021</a></span>
 </div></div>
 
 ## Lời dặn cuối
@@ -84,7 +84,7 @@ Mỗi nhóm mở bằng <span class="han">我本為汝說</span> <span class="ha
 <p class="han">汝等當復自作，至無事處、山林樹下、空安靜處宴坐思惟，勿得放逸，勤加精進，莫令後悔。此是我之教勅，是我訓誨。」</p>
 <p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhữ đẳng đương (đáng) phục (phúc) tự tác, chí vô sự xứ (xử), sơn lâm thụ hạ, không an tĩnh xứ yến tọa tư (tai, tứ) duy, vật đắc phóng dật, cần gia tinh tiến, mạc lệnh (linh) hậu hối. Thử thị ngã chi giáo sắc, thị ngã huấn hối. ”</p>
 <p class="viet">các ông cũng nên tự chính mình thực hiện. Hãy đến nơi rừng vắng, nơi núi rừng, dưới gốc cây, chỗ an tĩnh không nhàn, tĩnh tọa tư duy, không được phóng dật, siêng năng tinh tấn, đừng để ân hận về sau. Đây là lời giáo sắc của Ta, là lời huấn thị của Ta”.</p>
-<span class="kinh-cite">MA 86 - T26 0565c22–c25 · Việt: Tuệ Sỹ (<a href="https://suttacentral.net/ma86/vi/tue_sy" target="_blank" rel="noopener">ma86/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_021" target="_blank" rel="noopener">CBETA T0026_021</a></span>
+<span class="kinh-cite">MA 86 - T26 0565c22–c25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma86/vi/tue_sy" target="_blank" rel="noopener">ma86/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_021" target="_blank" rel="noopener">CBETA T0026_021</a></span>
 </div></div>
 
 ## Giải thích
@@ -103,7 +103,7 @@ Mỗi nhóm mở bằng <span class="han">我本為汝說</span> <span class="ha
 
 ## Tra cứu trong bài
 
-- **Dịch giả:** [Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
 - **Mục lục:** [Trung A-hàm](/trung-a-ham/)
 
 <!-- coverage: ¶1=A-nan hỏi (tóm), ¶2=lời đáp (trích), ¶3-30=các nhóm pháp (bảng tóm), xuất yếu giới (trích ví dụ), ¶31-35=đảnh pháp (trích), ¶36=lời dặn (trích) -->
@@ -113,6 +113,6 @@ Mỗi nhóm mở bằng <span class="han">我本為汝說</span> <span class="ha
 ## Nguồn tham khảo
 
 - Hán: Trung A-hàm, T26, quyển 21, kinh số 86: [CBETA T0026_021](https://cbetaonline.dila.edu.tw/zh/T0026_021)
-- Việt: Tuệ Sỹ dịch, [suttacentral.net/ma86/vi/tue_sy](https://suttacentral.net/ma86/vi/tue_sy)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma86/vi/tue_sy](https://suttacentral.net/ma86/vi/tue_sy)
 - Danh mục kinh tương đương: [suttacentral.net/ma86](https://suttacentral.net/ma86)
 - Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.
