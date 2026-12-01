@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN3 - Kinh Thừa Tự Pháp (Dhammadāyāda Sutta)](/blog/mn3-kinh-thua-tu-phap-dhammadayada/). Bản Hán thêm khung tự sự: Phật **đau lưng nằm nghỉ**, giao Xá-lợi-phất giảng rồi **dậy khỏi bệnh tán thán** (và có hai lời giải thích sai của chư Tỳ-kheo trước khi Tôn giả giảng đúng), còn ở MN3 Phật chỉ lặng lẽ vào tịnh xá.
 
+## Phẩm Uế trên site
+
+[MA87 - Kinh Uế Phẩm](/blog/ma87-kinh-ue-pham-kinh/) · **MA88 - Kinh Cầu Pháp** · [MA89 - Kinh Tỳ-kheo Thỉnh](/blog/ma89-kinh-ty-kheo-thinh-ty-kheo-thinh-kinh/) · [MA90 - Kinh Tri Pháp](/blog/ma90-kinh-tri-phap-tri-phap-kinh/) · [MA91 - Kinh Chu-na Vấn Kiến](/blog/ma91-kinh-chu-na-van-kien-chu-na-van-kien-kinh/) · [MA92 - Kinh Thanh Bạch Liên Hoa Dụ](/blog/ma92-kinh-thanh-bach-lien-hoa-du-thanh-bach-lien-hoa-du-kinh/) · [MA93 - Kinh Thủy Tịnh Phạm Chí](/blog/ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh/) · [MA94 - Kinh Hắc Tỳ-kheo](/blog/ma94-kinh-hac-ty-kheo-hac-ty-kheo-kinh/) · [MA95 - Kinh Trụ Pháp](/blog/ma95-kinh-tru-phap-tru-phap-kinh/) · MA96 - Kinh Vô (chưa có bài)
+
+Phẩm trước, phẩm Trường Thọ Vương (MA72-86): bắt đầu từ [MA72 - Kinh Trường Thọ Vương Bản Khởi](/blog/ma72-dai-nghiep-phan-biet/), kết thúc ở [MA86 - Kinh Thuyết Xứ](/blog/ma86-kinh-thuyet-xu-thuyet-xu-kinh/). Phẩm kế tiếp, phẩm Nhân (MA97-106): MA97 chưa có bài; đã có [MA98 - Kinh Niệm Xứ](/blog/ma98-kinh-niem-xu-niem-xu-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc quyển 22, phẩm **Uế** (<span class="han">穢品</span> <span class="hanviet-inline">(uế phẩm)</span>) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">求法經第二竟（二千二百八十六字）</span> <span class="hanviet-inline">(cầu pháp kinh đệ nhị cánh (nhị thiên nhị bách bát thập lục tự))</span> — "hết Kinh Cầu Pháp, bài thứ hai (2.286 chữ)". Khác với bản Pāḷi (MN3) đặt tại [Kỳ-đà Lâm](/tra-cuu/ky-vien/) ở [Xá-vệ](/tra-cuu/savatthi/), bản Hán mở ra ở **nước Câu-tát-la, phía Bắc làng Ngũ sa-la, trong rừng Thi-nhiếp-hòa**, và kể tên hàng đại đệ tử Trưởng lão có mặt: [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/), [Đại Mục-kiền-liên](/tra-cuu/moggallana/), [Ca-diếp](/tra-cuu/mahakassapa/), [Đại Ca-chiên-diên](/tra-cuu/mahakaccana/), [A-na-luật](/tra-cuu/anuruddha/), [Lệ-việt](/tra-cuu/revata/) và [A-nan](/tra-cuu/ananda/) — tất cả đều ở gần bên ngôi nhà lá của Phật.

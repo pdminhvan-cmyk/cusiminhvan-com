@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN7 - Kinh Ví Dụ Tấm Vải (Vattha Sutta)](/blog/mn7-kinh-vi-du-tam-vai-vattha/). Bản Hán kể **hai mươi mốt** thứ cấu uế (Pāḷi chỉ mười sáu), đặt cuộc giảng ngay lúc Phật **mới thành đạo** bên sông Ni-liên-nhiên, và vị Bà-la-môn chỉ quy y làm cư sĩ chứ không xuất gia chứng [A-la-hán](/tra-cuu/a-la-han/) như bản Pāḷi.
 
+## Phẩm Uế trên site
+
+[MA87 - Kinh Uế Phẩm](/blog/ma87-kinh-ue-pham-kinh/) · [MA88 - Kinh Cầu Pháp](/blog/ma88-kinh-cau-phap-cau-phap-kinh/) · [MA89 - Kinh Tỳ-kheo Thỉnh](/blog/ma89-kinh-ty-kheo-thinh-ty-kheo-thinh-kinh/) · [MA90 - Kinh Tri Pháp](/blog/ma90-kinh-tri-phap-tri-phap-kinh/) · [MA91 - Kinh Chu-na Vấn Kiến](/blog/ma91-kinh-chu-na-van-kien-chu-na-van-kien-kinh/) · [MA92 - Kinh Thanh Bạch Liên Hoa Dụ](/blog/ma92-kinh-thanh-bach-lien-hoa-du-thanh-bach-lien-hoa-du-kinh/) · **MA93 - Kinh Thủy Tịnh Phạm Chí** · [MA94 - Kinh Hắc Tỳ-kheo](/blog/ma94-kinh-hac-ty-kheo-hac-ty-kheo-kinh/) · [MA95 - Kinh Trụ Pháp](/blog/ma95-kinh-tru-phap-tru-phap-kinh/) · MA96 - Kinh Vô (chưa có bài)
+
+Phẩm trước, phẩm Trường Thọ Vương (MA72-86): bắt đầu từ [MA72 - Kinh Trường Thọ Vương Bản Khởi](/blog/ma72-dai-nghiep-phan-biet/), kết thúc ở [MA86 - Kinh Thuyết Xứ](/blog/ma86-kinh-thuyet-xu-thuyet-xu-kinh/). Phẩm kế tiếp, phẩm Nhân (MA97-106): MA97 chưa có bài; đã có [MA98 - Kinh Niệm Xứ](/blog/ma98-kinh-niem-xu-niem-xu-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc **Phẩm Uế** (<span class="han">穢品</span>, phẩm thứ 8 của Trung A-hàm), do ngài Tăng-già-đề-bà (Saṅghadeva) dịch sang Hán vào đời Đông Tấn; cuối kinh ghi "<span class="han">一千二百一十字</span> <span class="hanviet-inline">(nhất thiên nhị bách nhất thập tự)</span>" — một nghìn hai trăm mười chữ. Mở đầu rất lạ so với phần lớn kinh Trung A-hàm: Thế Tôn không ở Xá-vệ hay Vương Xá mà đang ở [Uất-tì-la](/tra-cuu/uruvela/) (Uruvela), bên bờ sông Ni-liên-nhiên (Nerañjarā), ngồi dưới gốc cây A-đa-hòa-la Ni-câu-loại **vào lúc mới thành đạo** — tức khung cảnh ngay sau khi Ngài giác ngộ, nơi về sau dựng nên thánh tích Bồ-đề. Giữa cảnh ấy, sau giờ ngọ, một vị **Thủy Tịnh Phạm Chí** (<span class="han">水淨梵志</span>, "Phạm chí" = Bà-la-môn; về sau bài kệ gọi tên ông là **Diệu Hảo Thủ** — <span class="han">妙好首</span>) ung dung đi đến. Nhân thấy ông từ xa, Đức Phật mượn ngay hình ảnh "nước" và "tắm rửa" mà ông tôn thờ để mở lời với các Tỳ-kheo.

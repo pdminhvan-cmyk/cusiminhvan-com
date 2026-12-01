@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN8 - Kinh Đoạn Giảm (Sallekha Sutta)](/blog/mn8-kinh-doan-giam-sallekha/). Điểm khác lớn nhất: MN8 nói tại [Sāvatthī](/tra-cuu/savatthi/), kê đủ **bốn mươi bốn hạnh** và tuyên bố tám thiền chứng "không gọi là đoạn giảm" mà là hiện tại lạc trú / tịch tịnh trú; bản Hán MA91 đặt ở Câu-xá-di, gộp phần thiền chứng thành **bốn nhóm** và chỉ nói "không phải chỉ có tiệm tổn này", rồi kê **mười hai điều** đối trị.
 
+## Phẩm Uế trên site
+
+[MA87 - Kinh Uế Phẩm](/blog/ma87-kinh-ue-pham-kinh/) · [MA88 - Kinh Cầu Pháp](/blog/ma88-kinh-cau-phap-cau-phap-kinh/) · [MA89 - Kinh Tỳ-kheo Thỉnh](/blog/ma89-kinh-ty-kheo-thinh-ty-kheo-thinh-kinh/) · [MA90 - Kinh Tri Pháp](/blog/ma90-kinh-tri-phap-tri-phap-kinh/) · **MA91 - Kinh Chu-na Vấn Kiến** · [MA92 - Kinh Thanh Bạch Liên Hoa Dụ](/blog/ma92-kinh-thanh-bach-lien-hoa-du-thanh-bach-lien-hoa-du-kinh/) · [MA93 - Kinh Thủy Tịnh Phạm Chí](/blog/ma93-kinh-thuy-tinh-pham-chi-thuy-tinh-pham-chi-kinh/) · [MA94 - Kinh Hắc Tỳ-kheo](/blog/ma94-kinh-hac-ty-kheo-hac-ty-kheo-kinh/) · [MA95 - Kinh Trụ Pháp](/blog/ma95-kinh-tru-phap-tru-phap-kinh/) · MA96 - Kinh Vô (chưa có bài)
+
+Phẩm trước, phẩm Trường Thọ Vương (MA72-86): bắt đầu từ [MA72 - Kinh Trường Thọ Vương Bản Khởi](/blog/ma72-dai-nghiep-phan-biet/), kết thúc ở [MA86 - Kinh Thuyết Xứ](/blog/ma86-kinh-thuyet-xu-thuyet-xu-kinh/). Phẩm kế tiếp, phẩm Nhân (MA97-106): MA97 chưa có bài; đã có [MA98 - Kinh Niệm Xứ](/blog/ma98-kinh-niem-xu-niem-xu-kinh/).
+
 ## Bối cảnh
 
 Kinh được nói tại **Câu-xá-di** ([Kosambi](/tra-cuu/kosambi/)), trong **vườn Cù-sư-la** (Ghositārāma — khu vườn do trưởng giả Ghosita cúng dường). Người thưa hỏi là [Tôn giả Đại Chu-na](/tra-cuu/mahacunda/) (<span class="han">大周那</span>, Mahā Cunda) — vào lúc xế chiều, vị ấy rời chỗ tĩnh tọa đứng dậy, đến đảnh lễ dưới chân [Đức Phật](/tra-cuu/duc-phat/) rồi ngồi xuống một bên trước khi bạch hỏi.
