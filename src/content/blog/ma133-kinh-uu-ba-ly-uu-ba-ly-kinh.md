@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương là [MN56 - Kinh Ưu-ba-ly (Upāli Sutta)](/blog/mn56-kinh-uu-ba-ly-upali/). Bản Hán xếp **bốn phép thử theo thứ tự khác** (cố ý → nước nóng → tâm sân → rừng hoang), kể **năm** khu rừng thay vì bốn, và lời tán thán Phật là **một bài kệ dài** chứ không phải mười khổ như bản Pāḷi.
 
+## Đại phẩm trên site
+
+[MA117 - Kinh Nhu Nhuyến](/blog/ma117-kinh-nhu-nhuyen-nhu-nhuyen-kinh/) · MA118 (chưa có bài) · MA119 (chưa có bài) · MA120 (chưa có bài) · MA121 (chưa có bài) · MA122 (chưa có bài) · MA123 (chưa có bài) · MA124 (chưa có bài) · MA125 (chưa có bài) · MA126 (chưa có bài) · MA127 (chưa có bài) · MA128 (chưa có bài) · MA129 (chưa có bài) · MA130 (chưa có bài) · [MA131 - Kinh Hàng Ma](/blog/ma131-kinh-hang-ma-hang-ma-kinh/) · [MA132 - Kinh Lại-tra-hòa-la](/blog/ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh/) · **MA133 - Kinh Ưu-ba-ly** · MA134 (chưa có bài) · MA135 (chưa có bài) · MA136 (chưa có bài) · MA137 (chưa có bài) · MA138 (chưa có bài) · MA139 (chưa có bài) · MA140 (chưa có bài) · MA141 (chưa có bài)
+
+Phẩm trước, phẩm Lâm (MA107-116): bắt đầu từ [MA107 - Kinh Lâm (1)](/blog/ma107-kinh-lam-1-lam-kinh/), kết thúc ở [MA116 - Kinh Cù-đàm-di](/blog/ma116-kinh-cu-dam-di-cu-dam-di-kinh/). Phẩm kế tiếp, phẩm Phạm Chí, bắt đầu từ MA142 (chưa có bài).
+
 ## Bối cảnh
 
 Kinh mở ra ở [Na-nan-đà](/tra-cuu/nalanda/) (Nālandā), trong vườn xoài Ba-bà-ly (<span class="han">波婆離奈林</span> <span class="hanviet-inline">(Ba-bà-ly nại lâm)</span>). Một người Ni-kiền tên **Trường Khổ Hạnh** (<span class="han">長苦行尼揵</span> <span class="hanviet-inline">(Trường Khổ Hạnh Ni-kiền)</span> — tương đương Dīgha Tapassī bên Pāḷi) sau giờ ăn trưa thong thả đi đến chỗ [Thế Tôn](/tra-cuu/duc-phat/), chào hỏi rồi ngồi xuống một bên. "Ni-kiền" (<span class="han">尼揵</span>, Nigaṇṭha) là cách gọi các tu sĩ phái mà sau này quen gọi là đạo Jain; vị tôn sư của họ là **[Ni-kiền Thân Tử](/tra-cuu/nigantha-nataputta/)** (<span class="han">尼揵親子</span>, Nigaṇṭha Nāṭaputta).
