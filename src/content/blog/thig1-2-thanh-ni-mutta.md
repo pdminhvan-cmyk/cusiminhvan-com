@@ -1,0 +1,68 @@
+---
+title: "Thig 1.2 - Kệ Thánh Ni Muttā (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 1.2 - Thánh ni Muttā: như trăng thoát Rāhu"
+description: "Thig 1.2: Đức Thế Tôn giáo huấn Thánh ni Muttā thoát khỏi ràng buộc như trăng thoát Rāhu. Pāḷi, bản Việt Ngài Tỳ khưu Indacanda, đối chiếu Thí Dụ 4."
+pubDate: 2026-12-01T22:51:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 2"
+heroImage: "/images/posts/thig1-2-hero-v1.webp"
+heroAlt: "Vị Ni lớn tuổi ngồi thiền trong tịnh thất - Thig 1.2, kệ Thánh ni Muttā"
+faq:
+  - { q: "Ai nói kệ Thig 1.2?", a: "Dòng cuối bản Việt Ngài Tỳ khưu Indacanda ghi: Đức Thế Tôn thường xuyên giáo huấn vị ni tu tập sự Muttā bằng lời kệ này như thế. Kệ được ghi là Kệ ngôn của trưởng lão ni Muttā." }
+  - { q: "Rāhu trong kệ là gì?", a: "Bản Việt chú trong ngoặc: hiện tượng nguyệt thực. Mặt trăng thoát khỏi sự nắm giữ của Rāhu là hình ảnh tâm thoát khỏi các sự ràng buộc." }
+  - { q: "Thig 1.2 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral: Thi-ap 4 (Trưởng Lão Ni Thí Dụ). Thí Dụ chưa có bài trên site nên chỉ ghi tên, không đặt link." }
+source: "SuttaCentral - Therīgāthā 1.2 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Kệ thứ hai của *Trưởng Lão Ni Kệ* gắn với Thánh ni Muttā. Đức Thế Tôn khuyên: hãy thoát khỏi ràng buộc như mặt trăng thoát Rāhu, rồi với tâm giải thoát, "không còn nợ nần", thọ dụng đồ ăn khất thực.
+
+> 📜 **Kinh tương đương (theo SuttaCentral):** Thi-ap 4 (Trưởng Lão Ni Thí Dụ; chưa có bài trên site, không đặt link).
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · **Thig 1.2 - Thánh ni Muttā** · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · Thig 1.5 - Tissā (vị khác) · Thig 1.6 - Dhīrā · Thig 1.7 - Vīrā · Thig 1.8 - Mittā · Thig 1.9 - Bhadrā · Thig 1.10 - Upasamā · Thig 1.11 - Muttā (vị khác) · Thig 1.12 - Dhammadinnā · Thig 1.13 - Visākhā · Thig 1.14 - Sumanā · Thig 1.15 - Uttarā · Thig 1.16 - Sumanā xuất gia lúc già · Thig 1.17 - Dhammā · Thig 1.18 - Saṅghā (Thig 1.5-1.18 chưa có bài).
+
+**Các nhóm sau:** Nhóm Hai (10 bài) · Nhóm Ba (8) · Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Bản Pāḷi kết bằng <span class="pali">"Itthaṁ sudaṁ bhagavā muttaṁ sikkhamānaṁ imāya gāthāya abhiṇhaṁ ovadatīti"</span> ([thig1.2/pli/ms](https://suttacentral.net/thig1.2/pli/ms)). Bản Việt: "Đức Thế Tôn thường xuyên giáo huấn vị ni tu tập sự Muttā bằng lời kệ này như thế" ([thig1.2/vi/indacanda](https://suttacentral.net/thig1.2/vi/indacanda)). Như vậy lời kệ là lời Đức Phật dạy khi Thánh ni Muttā còn là vị ni tu tập sự, và được ghi thành "Kệ ngôn của trưởng lão ni Muttā."
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Muttā - Thig 1.2 (Muttātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Mutte muccassu yogehi,<br/>cando rāhuggahā iva;<br/>Vippamuttena cittena,<br/>anaṇā bhuñja piṇḍakan”ti.<br/>Itthaṁ sudaṁ bhagavā muttaṁ sikkhamānaṁ imāya gāthāya abhiṇhaṁ ovadatīti.</p>
+<p class="viet">“Này Muttā, cô hãy tự thoát ra khỏi các sự ràng buộc, ví như mặt trăng thoát ra khỏi sự nắm giữ của Rāhu (hiện tượng nguyệt thực); với tâm đã được giải thoát, không còn nợ nần, cô hãy thọ dụng đồ ăn khất thực.”</p>
+<p class="viet">Đức Thế Tôn thường xuyên giáo huấn vị ni tu tập sự Muttā bằng lời kệ này như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Muttā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.2/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.2/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Thoát khỏi ràng buộc.** <span class="pali">"Mutte muccassu yogehi"</span>, bản Việt: "Này Muttā, cô hãy tự thoát ra khỏi các sự ràng buộc". Tên Muttā và động từ "thoát" (<span class="pali">muccassu</span>) cùng gốc: lời dạy chơi chữ trên chính tên của vị ni.
+
+**Trăng thoát Rāhu.** "ví như mặt trăng thoát ra khỏi sự nắm giữ của Rāhu (hiện tượng nguyệt thực)" (<span class="pali">"cando rāhuggahā iva"</span>). Trăng không mất ánh sáng, chỉ bị che; khi thoát ra thì sáng lại như cũ. So sánh [Pháp Cú 382: như trăng thoát khỏi mây](/blog/phap-cu-382-nhu-trang-thoat-khoi-may/).
+
+**Không còn nợ nần.** "với tâm đã được giải thoát, không còn nợ nần, cô hãy thọ dụng đồ ăn khất thực" (<span class="pali">"anaṇā bhuñja piṇḍakan"</span>). Người xuất gia sống nhờ tín thí; khi tâm đã [giải thoát](/tra-cuu/giai-thoat/), bữa khất thực không còn là món nợ.
+
+## Ý nghĩa
+
+Kệ ngắn mà đủ con đường: thoát ràng buộc, tâm giải thoát, rồi sống thanh thản giữa đời khất thực. Đọc trước [Thig 1.1 - một vị Ni vô danh](/blog/thig1-1-mot-vi-ni-vo-danh/) và tiếp theo [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/), cũng dùng hình ảnh mặt trăng.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Giải thoát](/tra-cuu/giai-thoat/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig1.2/pli/ms](https://suttacentral.net/thig1.2/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig1.2/vi/indacanda](https://suttacentral.net/thig1.2/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig1.2 → thi-ap4 (Trưởng Lão Ni Thí Dụ, chưa có bài trên site).

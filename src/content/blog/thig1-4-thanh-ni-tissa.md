@@ -1,0 +1,68 @@
+---
+title: "Thig 1.4 - Kệ Thánh Ni Tissā (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 1.4 - Thánh ni Tissā: học tập, không lậu hoặc"
+description: "Thig 1.4, kệ Thánh ni Tissā: hãy học tập, chớ để ràng buộc ngự trị, sống ở thế gian không còn lậu hoặc. Pāḷi, bản Việt Ngài Tỳ khưu Indacanda."
+pubDate: 2026-12-01T22:53:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 4"
+heroImage: "/images/posts/thig1-4-hero-v1.webp"
+heroAlt: "Đức Phật thuyết pháp giữa hội chúng dưới trăng - Thig 1.4, kệ Thánh ni Tissā"
+faq:
+  - { q: "Kệ Thig 1.4 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: Này Tissā, cô hãy học tập trong việc học tập, chớ để các điều ràng buộc ngự trị cô. Được tách rời mọi điều ràng buộc, không còn lậu hoặc, cô hãy sống ở thế gian." }
+  - { q: "Có mấy vị Ni tên Tissā trong Trưởng Lão Ni Kệ?", a: "Mục lục SuttaCentral có Thig 1.4 Tissātherīgāthā và Thig 1.5 Aññatarātissātherīgāthā, tức một vị Tissā khác. Thig 1.5 sẽ có bài riêng." }
+  - { q: "Thig 1.4 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.4." }
+source: "SuttaCentral - Therīgāthā 1.4 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Kệ thứ tư của *Trưởng Lão Ni Kệ* là của Thánh ni Tissā: học tập để không bị ràng buộc ngự trị, rồi "không còn lậu hoặc, cô hãy sống ở thế gian".
+
+> 📜 **Kinh tương đương (theo SuttaCentral):** /api/parallels không ghi bản tương đương nào (kể cả Thí Dụ).
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · **Thig 1.4 - Thánh ni Tissā** · Thig 1.5 - Tissā (vị khác) · Thig 1.6 - Dhīrā · Thig 1.7 - Vīrā · Thig 1.8 - Mittā · Thig 1.9 - Bhadrā · Thig 1.10 - Upasamā · Thig 1.11 - Muttā (vị khác) · Thig 1.12 - Dhammadinnā · Thig 1.13 - Visākhā · Thig 1.14 - Sumanā · Thig 1.15 - Uttarā · Thig 1.16 - Sumanā xuất gia lúc già · Thig 1.17 - Dhammā · Thig 1.18 - Saṅghā (Thig 1.5-1.18 chưa có bài).
+
+**Các nhóm sau:** Nhóm Hai (10 bài) · Nhóm Ba (8) · Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Bản Việt ghi: "Trưởng lão ni Tissā đã nói lời kệ như thế" ([thig1.4/vi/indacanda](https://suttacentral.net/thig1.4/vi/indacanda)). Bản Pāḷi Mahāsaṅgīti chỉ ghi gọn dòng kết <span class="pali">"… Tissā therī …."</span> ([thig1.4/pli/ms](https://suttacentral.net/thig1.4/pli/ms)).
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Tissā - Thig 1.4 (Tissātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Tisse sikkhassu sikkhāya,<br/>mā taṁ yogā upaccaguṁ;<br/>Sabbayogavisaṁyuttā,<br/>cara loke anāsavā”ti.<br/>… Tissā therī ….</p>
+<p class="viet">“Này Tissā, cô hãy học tập trong việc học tập, chớ để các điều ràng buộc ngự trị cô. Được tách rời mọi điều ràng buộc, không còn lậu hoặc, cô hãy sống ở thế gian.”</p>
+<p class="viet">Trưởng lão ni Tissā đã nói lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Tissā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.4/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.4/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Học tập.** <span class="pali">"Tisse sikkhassu sikkhāya"</span>, bản Việt: "Này Tissā, cô hãy học tập trong việc học tập". Chữ học lặp hai lần: việc tu là việc học không ngừng.
+
+**Chớ để ràng buộc ngự trị.** "chớ để các điều ràng buộc ngự trị cô" (<span class="pali">"mā taṁ yogā upaccaguṁ"</span>). Ràng buộc ở đây cũng là chữ <span class="pali">yoga</span> như trong kệ Thig 1.2.
+
+**Sống ở thế gian không lậu hoặc.** "Được tách rời mọi điều ràng buộc, không còn lậu hoặc, cô hãy sống ở thế gian" (<span class="pali">"cara loke anāsavā"</span>). Không phải trốn đời, mà sống giữa đời khi [lậu hoặc](/tra-cuu/lau-hoac/) đã dứt.
+
+## Ý nghĩa
+
+Bốn kệ đầu Nhóm Một đi một mạch: an lạc khi luyến ái lặng yên (Thig 1.1), thoát ràng buộc (Thig 1.2), làm đầy trí tuệ (Thig 1.3), học tập để sống không lậu hoặc (Thig 1.4). Đọc lại [Thig 1.1](/blog/thig1-1-mot-vi-ni-vo-danh/) và [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/). Về con đường đến quả [A-la-hán](/tra-cuu/a-la-han/), xem thêm [Pháp Cú 421: không một sở hữu gì](/blog/phap-cu-421-khong-mot-so-huu-gi/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Lậu hoặc](/tra-cuu/lau-hoac/) · [A-la-hán](/tra-cuu/a-la-han/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig1.4/pli/ms](https://suttacentral.net/thig1.4/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig1.4/vi/indacanda](https://suttacentral.net/thig1.4/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig1.4 → không có.
