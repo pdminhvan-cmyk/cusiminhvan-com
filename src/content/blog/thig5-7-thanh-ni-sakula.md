@@ -31,7 +31,7 @@ draft: false
 
 **Nhóm Bốn (Catukkanipāta), 1 bài kệ, đủ trên site:** [Thig 4.1 - Thánh ni Bhaddā Kāpilānī](/blog/thig4-1-thanh-ni-bhadda-kapilani/).
 
-**Nhóm Năm (Pañcakanipāta), 12 bài kệ:** [Thig 5.1 - Một Vị Ni Vô Danh (Nhóm Năm)](/blog/thig5-1-mot-vi-ni-vo-danh/) · [Thig 5.2 - Thánh ni Vimalā](/blog/thig5-2-thanh-ni-vimala/) · [Thig 5.3 - Thánh ni Sīhā](/blog/thig5-3-thanh-ni-siha/) · [Thig 5.4 - Thánh ni Sundarīnandā](/blog/thig5-4-thanh-ni-sundarinanda/) · [Thig 5.5 - Thánh ni Nanduttarā](/blog/thig5-5-thanh-ni-nanduttara/) · [Thig 5.6 - Thánh ni Mittākāḷī](/blog/thig5-6-thanh-ni-mittakali/) · **Thig 5.7 - Thánh ni Sakulā** · Thig 5.8 - Thánh ni Soṇā · Thig 5.9 - Thánh ni Bhaddā Kuṇḍalakesā · Thig 5.10 - Thánh ni Paṭācārā · Thig 5.11 - Ba Mươi Vị Ni (Tiṁsamattā) · Thig 5.12 - Thánh ni Candā (chưa có bài).
+**Nhóm Năm (Pañcakanipāta), 12 bài kệ:** [Thig 5.1 - Một Vị Ni Vô Danh (Nhóm Năm)](/blog/thig5-1-mot-vi-ni-vo-danh/) · [Thig 5.2 - Thánh ni Vimalā](/blog/thig5-2-thanh-ni-vimala/) · [Thig 5.3 - Thánh ni Sīhā](/blog/thig5-3-thanh-ni-siha/) · [Thig 5.4 - Thánh ni Sundarīnandā](/blog/thig5-4-thanh-ni-sundarinanda/) · [Thig 5.5 - Thánh ni Nanduttarā](/blog/thig5-5-thanh-ni-nanduttara/) · [Thig 5.6 - Thánh ni Mittākāḷī](/blog/thig5-6-thanh-ni-mittakali/) · **Thig 5.7 - Thánh ni Sakulā** · [Thig 5.8 - Thánh ni Soṇā](/blog/thig5-8-thanh-ni-sona/) · [Thig 5.9 - Thánh ni Bhaddā Kuṇḍalakesā](/blog/thig5-9-thanh-ni-bhadda-kundalakesa/) · [Thig 5.10 - Thánh ni Paṭācārā](/blog/thig5-10-thanh-ni-patacara/) · [Thig 5.11 - Ba Mươi Vị Ni (Tiṁsamattā)](/blog/thig5-11-ba-muoi-vi-ni/) · Thig 5.12 - Thánh ni Candā (chưa có bài).
 
 **Các nhóm sau:** Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
 
@@ -69,7 +69,7 @@ Pali kết bằng <span class="pali">"Sakulā therī"</span> ([thig5.7/pli/ms](h
 
 ## Ý nghĩa
 
-Một lần nghe pháp đúng lúc đủ mở con đường; phần còn lại là tu tập từng bậc cho đến khi thấy các hành do nhân sanh và tan rã. Đối chiếu [Pháp Cú 423](/blog/phap-cu-423-ai-biet-duoc-doi-truoc/), và kệ nhớ đời trước của [Thig 4.1 - Thánh ni Bhaddā Kāpilānī](/blog/thig4-1-thanh-ni-bhadda-kapilani/). Kệ trước [Thig 5.6 - Thánh ni Mittākāḷī](/blog/thig5-6-thanh-ni-mittakali/); Thig 5.8 chưa có bài.
+Một lần nghe pháp đúng lúc đủ mở con đường; phần còn lại là tu tập từng bậc cho đến khi thấy các hành do nhân sanh và tan rã. Đối chiếu [Pháp Cú 423](/blog/phap-cu-423-ai-biet-duoc-doi-truoc/), và kệ nhớ đời trước của [Thig 4.1 - Thánh ni Bhaddā Kāpilānī](/blog/thig4-1-thanh-ni-bhadda-kapilani/). Kệ trước [Thig 5.6 - Thánh ni Mittākāḷī](/blog/thig5-6-thanh-ni-mittakali/), kệ sau [Thig 5.8 - Thánh ni Soṇā](/blog/thig5-8-thanh-ni-sona/).
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
