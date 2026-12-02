@@ -11,7 +11,7 @@ heroImage: "/images/posts/snp1-4-hero-v1.webp"
 heroAlt: "Vị tu sĩ ôm bát đứng bên bờ ruộng lúa, người nông dân quỳ dâng thức ăn - Kinh Kasībhāradvāja, Kinh Tập 1.4"
 faq:
   - { q: "Kinh Kasībhāradvāja (Snp 1.4) kể chuyện gì?", a: "Bà-la-môn Kasībhāradvāja đang phát thức ăn mùa gieo hạt, thấy đức Phật khất thực liền bảo Ngài hãy tự cày tự ăn. Đức Phật đáp Ngài cũng cày, rồi giải thích việc cày bằng đức tin, khắc khổ, tuệ, liêm sỉ, niệm, tinh tấn. Vị Bà-la-môn xin xuất gia và về sau thành A-la-hán." }
-  - { q: "Vì sao đức Phật không nhận bát cơm sữa?", a: "Ngài nói vật nhận được sau khi ngâm nga kệ ngôn thì Ngài không thọ dụng, và bảo đổ cơm sữa xuống nước không có sinh vật. Kệ 81-82 này tương đương SN 7.8, SN 7.9 và Snp 3.4." }
+  - { q: "Vì sao đức Phật không nhận bát cơm sữa?", a: "Ngài nói vật nhận được sau khi ngâm nga kệ ngôn thì Ngài không thọ dụng, và bảo đổ cơm sữa xuống nước không có sinh vật. Kệ 81-82 này tương đương SN 7.8, SN 7.9 và Snp 3.4 (đã có bài Kinh Sundarikabharadvaja)." }
   - { q: "Snp 1.4 có bản Hán tương đương không?", a: "Có. Theo /api/parallels: Tạp A-hàm 98 và Biệt dịch Tạp A-hàm 264 (耕田, Canh Điền), Tạp A-hàm bản một quyển (SA3 1), cùng SN 7.11. Các bài này chưa có trên site." }
 source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp1.4"
 draft: false
@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Kasībhāradvāja* (<span class="pali">Kasībhāradvājasutta</span>) kể cuộc gặp giữa đức Phật và một Bà-la-môn chủ ruộng. Ông bảo: "Này Sa-môn, tôi cày và tôi gieo hạt". Ngài đáp Ngài cũng cày, và việc cày ấy "có kết quả là sự Bất Tử".
 
-> 📜 **Kinh tương đương (theo SuttaCentral):** SN 7.11 (cùng tên), SA 98 và SA2 264 (耕田, Canh Điền), SA3 1; kệ 81-82 còn tương đương SN 7.8, SN 7.9, Snp 3.4. Các bài này chưa có trên site.
+> 📜 **Kinh tương đương (theo SuttaCentral):** SN 7.11 (cùng tên), SA 98 và SA2 264 (耕田, Canh Điền), SA3 1; kệ 81-82 còn tương đương SN 7.8, SN 7.9 và [Snp 3.4 - Kinh Sundarikabharadvaja](/blog/snp3-4-kinh-sundarikabharadvaja/). Ngoài Snp 3.4, các bài này chưa có trên site.
 
 ## Mục lục Kinh Tập trên site
 
@@ -27,7 +27,7 @@ draft: false
 
 **Tiểu Phẩm (Cūḷavagga), 14 kinh:** [Snp 2.1 - Kinh Châu Báu](/blog/snp2-1-kinh-chau-bau/) (cùng bài kệ với [Khp 6 - Kinh Châu Báu](/blog/khp6-kinh-chau-bau/)) · [Snp 2.2 - Kinh Mùi Tanh Hôi](/blog/snp2-2-kinh-mui-tanh-hoi/) · [Snp 2.3 - Kinh Hổ Thẹn](/blog/snp2-3-kinh-ho-then/) · [Snp 2.4 - Kinh Điềm Lành](/blog/snp2-4-kinh-diem-lanh/) (cùng bài kệ với [Khp 5 - Kinh Điềm Lành](/blog/khp5-kinh-diem-lanh/)) · [Snp 2.5 - Kinh Sūciloma](/blog/snp2-5-kinh-suciloma/) · [Snp 2.6 - Kinh Kapila](/blog/snp2-6-kinh-kapila/) · [Snp 2.7 - Kinh Truyền Thống Bà-la-môn](/blog/snp2-7-kinh-truyen-thong-ba-la-mon/) · [Snp 2.8 - Kinh Giáo Pháp](/blog/snp2-8-kinh-giao-phap/) · [Snp 2.9 - Kinh Với Giới Gì](/blog/snp2-9-kinh-voi-gioi-gi/) · [Snp 2.10 - Kinh Đứng Lên](/blog/snp2-10-kinh-dung-len/) · [Snp 2.11 - Kinh Rāhula](/blog/snp2-11-kinh-rahula/) · [Snp 2.12 - Kinh Nigrodhakappa](/blog/snp2-12-kinh-nigrodhakappa/) · [Snp 2.13 - Kinh Du Hành Chân Chánh](/blog/snp2-13-kinh-du-hanh-chan-chanh/) · [Snp 2.14 - Kinh Dhammika](/blog/snp2-14-kinh-dhammika/).
 
-**Đại Phẩm (Mahāvagga), 12 kinh, đang đăng:** [Snp 3.1 - Kinh Xuất Gia](/blog/snp3-1-kinh-xuat-gia/) · [Snp 3.2 - Kinh Nỗ Lực](/blog/snp3-2-kinh-no-luc/) · Snp 3.3-3.12 (sắp đăng).
+**Đại Phẩm (Mahāvagga), 12 kinh, đang đăng:** [Snp 3.1 - Kinh Xuất Gia](/blog/snp3-1-kinh-xuat-gia/) · [Snp 3.2 - Kinh Nỗ Lực](/blog/snp3-2-kinh-no-luc/) · [Snp 3.3 - Kinh Khéo Nói](/blog/snp3-3-kinh-kheo-noi/) · [Snp 3.4 - Kinh Sundarikabharadvaja](/blog/snp3-4-kinh-sundarikabharadvaja/) · [Snp 3.5 - Kinh Magha](/blog/snp3-5-kinh-magha/) · [Snp 3.6 - Kinh Sabhiya](/blog/snp3-6-kinh-sabhiya/) · Snp 3.7-3.12 (sắp đăng).
 
 **Các phẩm sau (sắp đăng):** Phẩm Nhóm Tám (Aṭṭhakavagga, 16 kinh) · Phẩm Đi Đến Bờ Kia (Pārāyanavagga). Tên phẩm và tên kinh theo bản Việt của Ngài Tỳ khưu Indacanda.
 

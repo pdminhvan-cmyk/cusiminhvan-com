@@ -291,6 +291,7 @@ Một chi tiết đáng chú ý ở lời tùy hỷ (§26): Thế Tôn mượn �
 ## Đối chiếu các tạng
 
 - **Pāḷi:** bài kệ của Sela và lời đáp của Thế Tôn (§16–28) trùng với **Sela Sutta** trong <span class="deva" lang="pi-Deva">सुत्तनिपात</span> *Suttanipāta* (Snp 3.7) và được nhắc trong <span class="deva" lang="pi-Deva">थेरगाथा</span> *Theragāthā* (kệ của Trưởng lão Sela). Phần văn xuôi mở đầu cũng tương tự đoạn tiếp đón Keṇiya trong *Luật tạng* (Mahāvagga, chương Dược phẩm), như Chú giải dẫn.
+- **Kinh Tập trên site:** theo /api/parallels của SuttaCentral, một nhóm kệ cuối của [Snp 3.6 - Kinh Sabhiya](/blog/snp3-6-kinh-sabhiya/) được đối chiếu với kinh này; Snp 3.7 Kinh Sela 
 - **Hán tạng:** *chưa đối chiếu được bản Hán tương đương* — trong kho tư liệu đang dùng không có bản Trung A-hàm cho bài này, nên bài không lập mục song tạng Hán–Pāḷi.
 - **English:** *With Sela* (Bhikkhu Sujato).
 
