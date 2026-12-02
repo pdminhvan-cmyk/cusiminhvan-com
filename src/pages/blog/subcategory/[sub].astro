@@ -3,6 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PostCard from '../../../components/PostCard.astro';
 import { allSubcategories, bySuttaOrder } from '../../../config';
 import { getCollection } from 'astro:content';
+import fs from 'node:fs';
 import { groupDaiThua, translatorOf } from '../../../lib/daithua';
 import { hubOf } from '../../../lib/series';
 
@@ -14,9 +15,12 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
   .filter((p) => p.data.subcategory === sub.slug)
   .sort(bySuttaOrder);
 const hub = hubOf(sub.slug);
+// ?nh og: image khai b�o trong config > /images/categories/<slug>-hero.jpg n?u c� file > hero b�i d?u > ?nh m?c Kinh di?n
+const catImg = `/images/categories/${sub.slug}-hero.jpg`;
+const ogImage = sub.image ?? (fs.existsSync(`public${catImg}`) ? catImg : (posts.find((p) => p.data.heroImage)?.data.heroImage ?? '/images/categories/kinh-dien-hero.jpg'));
 const groups = sub.slug === 'kinh-dai-thua' ? groupDaiThua(posts) : null;
 ---
-<BaseLayout title={sub.name} description={sub.desc} canonicalPath={hub?.path} image={`/images/categories/${sub.slug}-hero.jpg`} cjk={sub.slug !== 'kinh-trung-bo'}>
+<BaseLayout title={sub.name} description={sub.desc} canonicalPath={hub?.path} image={ogImage} cjk={sub.slug !== 'kinh-trung-bo'}>
   <section class="section container">
     <div class="section-head">
       <div class="eyebrow">Tam Tạng Thánh Điển</div>

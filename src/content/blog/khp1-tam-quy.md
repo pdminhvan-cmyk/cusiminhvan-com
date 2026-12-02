@@ -24,7 +24,7 @@ draft: false
 
 ## Mục lục Tiểu Tụng (Khuddakapāṭha) trên site
 
-**Khp 1 - Tam Quy** · [Khp 2 - Thập Giới](/blog/khp2-thap-gioi/) · [Khp 3 - Ba Mươi Hai Phần](/blog/khp3-ba-muoi-hai-phan/) · [Khp 4 - Nam Tử Hỏi Đạo](/blog/khp4-nam-tu-hoi-dao/) · Khp 5 - Kinh Điềm Lành (sắp đăng) · Khp 6 - Kinh Châu Báu (sắp đăng) · Khp 7 - Kinh Ngoài Bức Tường (sắp đăng) · Khp 8 - Kinh Bảo Tàng (sắp đăng) · Khp 9 - Kinh Lòng Từ (sắp đăng)
+**Khp 1 - Tam Quy** · [Khp 2 - Thập Giới](/blog/khp2-thap-gioi/) · [Khp 3 - Ba Mươi Hai Phần](/blog/khp3-ba-muoi-hai-phan/) · [Khp 4 - Nam Tử Hỏi Đạo](/blog/khp4-nam-tu-hoi-dao/) · [Khp 5 - Kinh Điềm Lành](/blog/khp5-kinh-diem-lanh/) · [Khp 6 - Kinh Châu Báu](/blog/khp6-kinh-chau-bau/) · [Khp 7 - Kinh Ngoài Bức Tường](/blog/khp7-kinh-ngoai-buc-tuong/) · [Khp 8 - Kinh Bảo Tàng](/blog/khp8-kinh-bao-tang/) · [Khp 9 - Kinh Lòng Từ](/blog/khp9-kinh-long-tu/)
 
 Tiểu Tụng là tập đầu của [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập kế tiếp trong Tiểu Bộ, Kinh Pháp Cú, đã có đủ trên site: xem [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
 
