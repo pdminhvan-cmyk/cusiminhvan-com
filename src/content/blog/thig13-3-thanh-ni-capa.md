@@ -47,9 +47,11 @@ draft: false
 
 **Nhóm Mười Sáu (Soḷasakanipāta), 1 bài kệ, đủ trên site:** [Thig 12.1 - Thánh ni Puṇṇā (Puṇṇikā)](/blog/thig12-1-thanh-ni-punnika/).
 
-**Nhóm Hai Mươi (Vīsatinipāta), 5 bài kệ, đã đăng 3:** [Thig 13.1 - Thánh ni Ambapālī](/blog/thig13-1-thanh-ni-ambapali/) · [Thig 13.2 - Thánh ni Rohiṇī](/blog/thig13-2-thanh-ni-rohini/) · **Thig 13.3 - Thánh ni Cāpā** (Thig 13.4, 13.5 sẽ đăng).
+**Nhóm Hai Mươi (Vīsatinipāta), 5 bài kệ, đủ trên site:** [Thig 13.1 - Thánh ni Ambapālī](/blog/thig13-1-thanh-ni-ambapali/) · [Thig 13.2 - Thánh ni Rohiṇī](/blog/thig13-2-thanh-ni-rohini/) · **Thig 13.3 - Thánh ni Cāpā** · [Thig 13.4 - Thánh ni Sundarī](/blog/thig13-4-thanh-ni-sundari/) · [Thig 13.5 - Thánh ni Subhā (con gái người thợ rèn)](/blog/thig13-5-thanh-ni-subha-kammaradhita/).
 
-**Các nhóm sau:** Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+**Nhóm Ba Mươi (Tiṁsanipāta), 1 bài kệ, đủ trên site:** [Thig 14.1 - Thánh ni Subhā (vườn xoài Jīvaka)](/blog/thig14-1-thanh-ni-subha-jivakambavanika/).
+
+**Các nhóm sau:** Nhóm Bốn Mươi (1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
 
 Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
 
@@ -93,7 +95,7 @@ Dưới đây trích kệ 1, 3, 9, 11, 15, 16, 19, 20 và 21; toàn văn xem ở
 
 ## Ý nghĩa
 
-Bài kệ mang tên Thánh ni Cāpā nhưng kể cả hai phía của một cuộc chia tay. Cāpā dùng mọi cách níu giữ, cả lời đe dọa với đứa con; Kāḷa đáp bằng hình ảnh thợ bẫy chim và con voi giật đứt dây. Sau cùng chính Cāpā gửi lời kính lễ đến "đấng Bảo Hộ Thế Gian vô thượng". SuttaCentral đối chiếu kệ 21 với [Thig 7.2 - Thánh ni Cālā](/blog/thig7-2-thanh-ni-cala/). Kệ trước: [Thig 13.2 - Thánh ni Rohiṇī](/blog/thig13-2-thanh-ni-rohini/).
+Bài kệ mang tên Thánh ni Cāpā nhưng kể cả hai phía của một cuộc chia tay. Cāpā dùng mọi cách níu giữ, cả lời đe dọa với đứa con; Kāḷa đáp bằng hình ảnh thợ bẫy chim và con voi giật đứt dây. Sau cùng chính Cāpā gửi lời kính lễ đến "đấng Bảo Hộ Thế Gian vô thượng". SuttaCentral đối chiếu kệ 21 với [Thig 7.2 - Thánh ni Cālā](/blog/thig7-2-thanh-ni-cala/). Kệ trước: [Thig 13.2 - Thánh ni Rohiṇī](/blog/thig13-2-thanh-ni-rohini/). Kệ sau: [Thig 13.4 - Thánh ni Sundarī](/blog/thig13-4-thanh-ni-sundari/).
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
