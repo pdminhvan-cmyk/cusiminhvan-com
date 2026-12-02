@@ -1,0 +1,87 @@
+---
+title: "Snp 3.3 - Kinh Khéo Nói (Kinh Tập, Subhasitasutta)"
+seoTitle: "Snp 3.3 - Kinh Khéo Nói: bốn yếu tố của lời nói"
+description: "Kinh Khéo Nói (Snp 3.3): đức Phật dạy bốn yếu tố của lời khéo nói, rồi Tôn giả Vangisa ca ngợi bằng bốn kệ về lời không hại, khả ái, chân thật."
+pubDate: 2026-12-02T15:30:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "kinh-tap", "suttanipata", "dai-pham-kinh-tap", "pali-tang", "chanh-ngu", "vangisa"]
+work: "Suttanipata (Kinh Tập), Tiểu Bộ - Đại Phẩm, kinh 3 Subhasitasutta"
+heroImage: "/images/posts/snp3-3-hero-v1.webp"
+heroAlt: "Đức Phật ngồi giảng trong ngôi đình, một vị quỳ lắng nghe - Kinh Khéo Nói, Kinh Tập 3.3"
+faq:
+  - { q: "Bốn yếu tố của lời khéo nói trong Snp 3.3 là gì?", a: "Theo bản Việt của Ngài Tỳ khưu Indacanda: nói lời khéo nói, không vụng nói; nói lời chính đáng, không sái quấy; nói lời khả ái, không phải không khả ái; nói lời chân thật, không giả dối." }
+  - { q: "Ai nói các kệ 453-456?", a: "Tôn giả Vangisa đứng dậy, xin phép đức Thế Tôn rồi ca ngợi Ngài bằng bốn kệ 453-456. Kệ 452 là lời đức Phật." }
+  - { q: "Snp 3.3 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral: SN 8.5 (cùng tên), Tạp A-hàm 1218 và Biệt dịch Tạp A-hàm 253 (Hán), cùng các kệ trong Theragatha 21.1, Udanavarga 8, Patna Dharmapada và Gandhari Dharmapada. Các bài này chưa có trên site." }
+  - { q: "Nguồn có đủ kệ không?", a: "Đủ. Trang TTPV 29-03-01.htm có trọn kinh: phần văn xuôi và kệ 452-456, kết bằng dòng Dứt Kinh Khéo Nói." }
+source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp3.3"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Khéo Nói* (<span class="pali">Subhāsitasutta</span>) dạy rằng lời nói hội đủ bốn yếu tố thì "không có lỗi lầm, và không có sự chê trách của các bậc hiểu biết." Tôn giả Vaṅgīsa nối lời bằng bốn kệ, kết rằng lời Phật nói "đưa đến sự chứng đạt Niết Bàn" là "tối thượng trong số các lời nói."
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi Snp 3.3 tương đương SN 8.5, Tạp A-hàm 1218, Biệt dịch Tạp A-hàm 253 (Hán), kệ trong Theragatha 21.1 và Udanavarga 8; chưa có bài trên site. Cùng chủ đề lời nói: [Pháp Cú 408 - Nói lời ôn hòa](/blog/phap-cu-408-noi-loi-on-hoa/), [Pháp Cú 133-134](/blog/phap-cu-133-134-cho-noi-loi-tho-im-nhu-chuong-be/), [Pháp Cú 100](/blog/phap-cu-100-mot-loi-co-ich-hon-ngan-loi-vo-nghia/).
+
+## Mục lục Kinh Tập trên site
+
+**Phẩm Rắn (Uragavagga), 12 kinh:** [Snp 1.1 - Kinh Rắn](/blog/snp1-1-kinh-ran/) · [Snp 1.2 - Kinh Dhaniya](/blog/snp1-2-kinh-dhaniya/) · [Snp 1.3 - Kinh Sừng Tê Giác](/blog/snp1-3-kinh-sung-te-giac/) · [Snp 1.4 - Kinh Kasībhāradvāja](/blog/snp1-4-kinh-kasibharadvaja/) · [Snp 1.5 - Kinh Cunda](/blog/snp1-5-kinh-cunda/) · [Snp 1.6 - Kinh Thoái Hóa](/blog/snp1-6-kinh-thoai-hoa/) · [Snp 1.7 - Kinh Người Hạ Tiện](/blog/snp1-7-kinh-nguoi-ha-tien/) · [Snp 1.8 - Kinh Từ Ái](/blog/snp1-8-kinh-tu-ai/) (cùng bài kệ với [Khp 9 - Kinh Lòng Từ](/blog/khp9-kinh-long-tu/)) · [Snp 1.9 - Kinh Hemavata](/blog/snp1-9-kinh-hemavata/) · [Snp 1.10 - Kinh Āḷavaka](/blog/snp1-10-kinh-alavaka/) · [Snp 1.11 - Kinh Chiến Thắng](/blog/snp1-11-kinh-chien-thang/) · [Snp 1.12 - Kinh Hiền Trí](/blog/snp1-12-kinh-hien-tri/).
+
+**Tiểu Phẩm (Cūḷavagga), 14 kinh:** [Snp 2.1 - Kinh Châu Báu](/blog/snp2-1-kinh-chau-bau/) (cùng bài kệ với [Khp 6 - Kinh Châu Báu](/blog/khp6-kinh-chau-bau/)) · [Snp 2.2 - Kinh Mùi Tanh Hôi](/blog/snp2-2-kinh-mui-tanh-hoi/) · [Snp 2.3 - Kinh Hổ Thẹn](/blog/snp2-3-kinh-ho-then/) · [Snp 2.4 - Kinh Điềm Lành](/blog/snp2-4-kinh-diem-lanh/) (cùng bài kệ với [Khp 5 - Kinh Điềm Lành](/blog/khp5-kinh-diem-lanh/)) · [Snp 2.5 - Kinh Sūciloma](/blog/snp2-5-kinh-suciloma/) · [Snp 2.6 - Kinh Kapila](/blog/snp2-6-kinh-kapila/) · [Snp 2.7 - Kinh Truyền Thống Bà-la-môn](/blog/snp2-7-kinh-truyen-thong-ba-la-mon/) · [Snp 2.8 - Kinh Giáo Pháp](/blog/snp2-8-kinh-giao-phap/) · [Snp 2.9 - Kinh Với Giới Gì](/blog/snp2-9-kinh-voi-gioi-gi/) · [Snp 2.10 - Kinh Đứng Lên](/blog/snp2-10-kinh-dung-len/) · [Snp 2.11 - Kinh Rāhula](/blog/snp2-11-kinh-rahula/) · [Snp 2.12 - Kinh Nigrodhakappa](/blog/snp2-12-kinh-nigrodhakappa/) · [Snp 2.13 - Kinh Du Hành Chân Chánh](/blog/snp2-13-kinh-du-hanh-chan-chanh/) · [Snp 2.14 - Kinh Dhammika](/blog/snp2-14-kinh-dhammika/).
+
+**Đại Phẩm (Mahāvagga), 12 kinh, đang đăng:** [Snp 3.1 - Kinh Xuất Gia](/blog/snp3-1-kinh-xuat-gia/) · [Snp 3.2 - Kinh Nỗ Lực](/blog/snp3-2-kinh-no-luc/) · **Snp 3.3 - Kinh Khéo Nói** · [Snp 3.4 - Kinh Sundarikabharadvaja](/blog/snp3-4-kinh-sundarikabharadvaja/) · [Snp 3.5 - Kinh Magha](/blog/snp3-5-kinh-magha/) · [Snp 3.6 - Kinh Sabhiya](/blog/snp3-6-kinh-sabhiya/) · Snp 3.7-3.12 (sắp đăng).
+
+**Các phẩm sau (sắp đăng):** Phẩm Nhóm Tám (Aṭṭhakavagga, 16 kinh) · Phẩm Đi Đến Bờ Kia (Pārāyanavagga). Tên phẩm và tên kinh theo bản Việt của Ngài Tỳ khưu Indacanda.
+
+Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Đức Thế Tôn ngự tại [Savatthi](/tra-cuu/savatthi/), [Kỳ Viên](/tra-cuu/ky-vien/). Kinh gồm một đoạn văn xuôi, kệ 452 của đức Phật và bốn kệ 453-456 của Tôn giả Vaṅgīsa, vị đệ tử nổi tiếng về tài ứng khẩu thành kệ.
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kinh Khéo Nói - Snp 3.3 (Subhāsitasutta)</div><div class="kinh-body">
+<p class="pali">Evaṃ me sutaṃ: Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane ―pe― Bhagavā etadavoca:<br/>“Catuhi bhikkhave aṅgehi samannāgatā vācā subhāsitā hoti na dubbhāsitā, anavajjā ca ananuvajjā ca viññūnaṃ. Katamehi catuhi?<br/>Idha bhikkhave bhikkhu subhāsitaṃ yeva bhāsati no dubbhāsitaṃ dhammaṃ yeva bhāsati no adhammaṃ, piyaṃ yeva bhāsati no appiyaṃ, saccaṃ yeva bhāsati no alikaṃ. Imehi kho bhikkhave catuhi aṅgehi samannāgatā vācā subhāsitā hoti na dubbhāsitā, anavajjā ca ananuvajjā ca viññūnan ”ti.<br/>Idamavoca bhagavā idaṃ vatvā sugato athāparaṃ etadavoca satthā:<br/>452. Subhāsitaṃ uttamamāhu santo<br/>dhammaṃ bhaṇe nādhammaṃ taṃ dutiyaṃ,<br/>piyaṃ bhaṇe nāppiyaṃ taṃ tatiyaṃ<br/>saccaṃ bhaṇe nālikaṃ taṃ catutthanti.<br/>Atha kho āyasmā vaṅgīso uṭṭhāyāsanā ekaṃsaṃ cīvaraṃ katvā yena bhagavā tenañjaliṃ paṇāmetvā bhagavantaṃ etadavoca:<br/>‘Paṭibhāti maṃ bhagavā paṭibhāti maṃ bhagavā ’ti.<br/>‘Paṭibhātu taṃ vaṅgīsā ’ti bhagavā avoca.<br/>Atha kho āyasmā vaṅgīso bhagavantaṃ sammukhā sāruppāhi gāthāhi abhitthavi:<br/>453. Tameva bhāsaṃ bhāseyya yāyattātaṃ na tāpaye,<br/>pare ca na vihiṃseyya sā ve vācā subhāsitā.<br/>454. Piyavācameva bhāseyya yā vācā patinanditā,<br/>yaṃ anādāya pāpāni paresaṃ bhāsate piyaṃ.<br/>455. Saccaṃ ve amatā vācā esa dhammo sanantano,<br/>sacce atthe ca dhamme ca āhu santo patiṭṭhitā.<br/>456. Yaṃ buddho bhāsati vācaṃ khemaṃ nibbānapattiyā,<br/>dukkhassantakiriyāya sā ve vācānamuttamāti.<br/>Subhāsitasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Tôi đã nghe như vầy: Một thời đức Thế Tôn ngự tại Sāvatthi, Jetavana, tu viện của ông Anāthapiṇḍika. ―như trên― Đức Thế Tôn đã nói điều này:</p>
+<p class="viet">“Này các tỳ khưu, hội đủ với bốn yếu tố lời nói là được khéo nói, không bị vụng nói, không có lỗi lầm, và không có sự chê trách của các bậc hiểu biết. Với bốn (yếu tố) nào?</p>
+<p class="viet">Này các tỳ khưu, ở đây (trong Giáo Pháp này), vị tỳ khưu chỉ nói lời khéo nói, không bị vụng nói, chỉ nói lời chính đáng, không phải sái quấy, chỉ nói lời khả ái, không phải không khả ái, chỉ nói lời chân thật, không phải giả dối. Này các tỳ khưu, hội đủ với bốn yếu tố này lời nói là được khéo nói, không bị vụng nói, không có lỗi lầm, và không có sự chê trách của các bậc hiểu biết.”</p>
+<p class="viet">Đức Thế Tôn đã nói điều này. Sau khi nói điều này, đấng Thiện Thệ, bậc Đạo Sư còn nói thêm điều này nữa:</p>
+<p class="viet">452. Các bậc đức độ đã nói lời khéo nói là tối thượng.<br/>Nên nói lời chính đáng, không phải sái quấy; điều ấy là thứ nhì,<br/>nên nói lời khả ái, không phải không khả ái; điều ấy là thứ ba,<br/>nên nói lời chân thật, không phải giả dối; điều ấy là thứ tư.</p>
+<p class="viet">Khi ấy, đại đức Vaṅgīsa đã từ chỗ ngồi đứng dậy, đắp y một bên vai, chắp tay hướng về đức Thế Tôn, và đã nói với đức Thế Tôn điều này:</p>
+<p class="viet">“Bạch đức Thế Tôn, có điều này sáng tỏ cho con. Bạch đức Thế Tôn, có điều này sáng tỏ cho con.”</p>
+<p class="viet">Đức Thế Tôn đã nói rằng: “Này Vaṅgīsa, hãy làm sáng tỏ điều ấy cho ngươi.”</p>
+<p class="viet">Khi ấy, đại đức Vaṅgīsa đã trực diện ca ngợi đức Thế Tôn bằng những lời kệ thích hợp rằng:</p>
+<p class="viet">453. Chỉ nên nói lời nói nào không làm bản thân nóng nảy, và không hãm hại những người khác; chính lời nói ấy là khéo nói.</p>
+<p class="viet">454. Chỉ nên nói lời nói khả ái, là lời nói làm cho vui thích. Nên nói lời khả ái, là lời nói không mang lại những điều xấu xa cho những người khác.</p>
+<p class="viet">455. Quả vậy, chân thật là lời nói bất tử. Điều này là quy luật muôn đời, Người ta đã nói rằng các bậc đức độ được thiết lập ở sự chân thật, ở mục đích, và ở sự chính trực.</p>
+<p class="viet">456. Lời nói nào đức Phật nói về sự an toàn đưa đến sự chứng đạt Niết Bàn, đưa đến việc làm chấm dứt khổ đau, lời nói ấy quả là tối thượng trong số các lời nói.</p>
+<p class="viet">Dứt Kinh Khéo Nói.</p>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#03" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp3.3/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Bốn yếu tố (văn xuôi).** Đức Phật dạy vị tỳ khưu "chỉ nói lời khéo nói, không bị vụng nói, chỉ nói lời chính đáng, không phải sái quấy, chỉ nói lời khả ái, không phải không khả ái, chỉ nói lời chân thật, không phải giả dối."
+
+**Kệ của đức Phật (452).** Kệ xếp thứ tự bốn điều: "Các bậc đức độ đã nói lời khéo nói là tối thượng", lời chính đáng là "thứ nhì", lời khả ái là "thứ ba", lời chân thật là "thứ tư."
+
+**Tôn giả Vaṅgīsa xin nói (văn xuôi).** Tôn giả thưa: "Bạch đức Thế Tôn, có điều này sáng tỏ cho con." Đức Phật đáp: "Này Vaṅgīsa, hãy làm sáng tỏ điều ấy cho ngươi."
+
+**Bốn kệ ca ngợi (453-456).** Lời khéo nói là lời "không làm bản thân nóng nảy, và không hãm hại những người khác"; lời khả ái là lời "không mang lại những điều xấu xa cho những người khác"; "chân thật là lời nói bất tử. Điều này là quy luật muôn đời". Kệ cuối nói về lời đức Phật: "lời nói ấy quả là tối thượng trong số các lời nói."
+
+## Ý nghĩa
+
+Kinh là một định nghĩa gọn của [chánh ngữ](/tra-cuu/chanh-ngu/): đúng, đúng pháp, dễ nghe, thật. Bốn kệ của Tôn giả Vaṅgīsa đi thêm một bước, đo lời nói bằng hiệu quả của nó với người nói và người nghe, rồi đặt chân thật làm nền. Lời tối thượng là lời đưa đến [Niết Bàn](/tra-cuu/niet-ban/). Đọc cùng [Pháp Cú 408](/blog/phap-cu-408-noi-loi-on-hoa/) và kinh tiếp theo [Snp 3.4 - Kinh Sundarikabharadvaja](/blog/snp3-4-kinh-sundarikabharadvaja/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nơi chốn:** [Savatthi](/tra-cuu/savatthi/) · [Kỳ Viên](/tra-cuu/ky-vien/)
+- **Thuật ngữ:** [Chánh ngữ](/tra-cuu/chanh-ngu/) · [Niết Bàn](/tra-cuu/niet-ban/)
+
+## Nguồn tham khảo
+
+- Pali (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-03-01.htm#03](https://tamtangpaliviet.net/VHoc/29/29-03-01.htm#03)
+- Đối chiếu Pali Mahasangiti: [suttacentral.net/snp3.3/pli/ms](https://suttacentral.net/snp3.3/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/snp3.3 (SN 8.5, SA 1218, SA2 253, Thag 21.1, Uv 8).
