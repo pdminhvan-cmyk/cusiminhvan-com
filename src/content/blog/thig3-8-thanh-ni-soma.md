@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Ba, kệ 8"
-heroImage: "/images/posts/thig3-8-hero-v1.webp"
-heroAlt: "Vị tu sĩ đắp y bay giữa núi non dưới trăng sáng thoát mây - Thig 3.8, kệ Thánh ni Somā"
+heroImage: "/images/posts/thig3-8-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền bên ngọn đèn dầu trong am tối - Thig 3.8, kệ Thánh ni Somā"
 faq:
   - { q: "Kệ Thig 3.8 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Ác Nhân nói vị thế của các bậc ẩn sĩ không thể đạt được bởi người nữ có sự nhận biết nhờ vào hai ngón tay; Thánh ni Somā đáp rằng khi tâm khéo định tĩnh, trí đang vận hành, bản thể người nữ không gây ra được điều gì." }
   - { q: "Thig 3.8 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 3.8 tương đương với SN 5.2 (kinh Somā, Tương Ưng Tỳ-kheo-ni). Bài này chưa có trên site." }

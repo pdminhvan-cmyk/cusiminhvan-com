@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 10"
-heroImage: "/images/posts/thig1-10-hero-v1.webp"
-heroAlt: "Dòng nước lũ cuồn cuộn cuốn trôi nhà cửa dưới trời giông - Thig 1.10, kệ Thánh ni Upasamā"
+heroImage: "/images/posts/thig1-10-hero-v2.webp"
+heroAlt: "Vị Ni đứng lặng bên bờ sông Hằng lúc bình minh - Thig 1.10, kệ Thánh ni Upasamā"
 faq:
   - { q: "Kệ Thig 1.10 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: Này Upasamā, nên vượt qua cơn lũ, lãnh địa của Thần Chết rất khó vượt qua, hãy duy trì thân xác cuối cùng sau khi chiến thắng Ma Vương cùng với quân binh." }
   - { q: "Cơn lũ trong kệ là gì?", a: "Chữ Pāḷi là ogha. Kinh điển thường kể bốn bộc lưu: dục, hữu, kiến, vô minh. Vượt lũ là ra khỏi vòng sinh tử, vốn là lãnh địa của Thần Chết." }

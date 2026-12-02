@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Hai, kệ 7"
-heroImage: "/images/posts/thig2-7-hero-v1.webp"
-heroAlt: "Các vị tu sĩ đắp y, mang bát trong làng ven rừng - Thig 2.7, kệ Thánh ni Mittā"
+heroImage: "/images/posts/thig2-7-hero-v2.webp"
+heroAlt: "Ba vị Ni đi khất thực trong làng, thí chủ cúng cơm - Thig 2.7, kệ Thánh ni Mittā"
 faq:
   - { q: "Kệ Thig 2.7 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Mittā trước kia giữ ngày Trai Giới tám yếu tố vì ham thích được sanh về tập thể chư Thiên; nay với một bữa ăn, đầu cạo, đắp y hai lớp, vị ấy không còn mong mỏi cõi trời, đã dẹp bỏ sự buồn bực ở tâm." }
   - { q: "Tên vị Ni là Mittā hay Mettā?", a: "Pāḷi Mahāsaṅgīti ghi Mittātherīgāthā và Mittā therī. Bản Việt Ngài Indacanda (theo bản Buddha Jayanthi) đề tên Mettā. Bài này theo Pāḷi gọi là Thánh ni Mittā, khác với vị Mittā ở Thig 1.8." }

@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 13"
-heroImage: "/images/posts/thig1-13-hero-v1.webp"
-heroAlt: "Vị xuất gia chắp tay bên bờ ao, vị trẻ ngồi thiền trên tọa cụ - Thig 1.13, kệ Thánh ni Visākhā"
+heroImage: "/images/posts/thig1-13-hero-v2.webp"
+heroAlt: "Ba vị Ni đi khất thực trong làng, thí chủ cúng cơm - Thig 1.13, kệ Thánh ni Visākhā"
 faq:
   - { q: "Kệ Thig 1.13 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda khuyên thực hành lời dạy của đức Phật, làm xong thì không phải ân hận, rồi mau rửa chân và ngồi xuống ở một bên." }
   - { q: "Vì sao kệ nhắc việc rửa chân rồi ngồi xuống?", a: "Pāḷi ghi pādāni dhovitvā, ekamante nisīdatha. Đó là việc thường ngày của người tu sau khi đi khất thực về, chuẩn bị ngồi thiền; lời kệ đưa lời Phật dạy vào ngay việc nhỏ ấy." }

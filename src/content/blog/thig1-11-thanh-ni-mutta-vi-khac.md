@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 11"
-heroImage: "/images/posts/thig1-11-hero-v1.webp"
-heroAlt: "Người nữ ngồi lặng bên khung cửi, cánh chim bay khỏi tấm lưới rách - Thig 1.11, kệ Thánh ni Muttā"
+heroImage: "/images/posts/thig1-11-hero-v2.webp"
+heroAlt: "Vị Ni rửa bát bên giếng đá trong sân tu viện - Thig 1.11, kệ Thánh ni Muttā"
 faq:
   - { q: "Kệ Thig 1.11 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: vị Ni đã khéo được giải thoát khỏi ba điều tệ hại là cái cối, cái chày và ông chồng lưng còng; đã được giải thoát khỏi sanh tử, lối dẫn đi tái sanh đã được xóa sạch." }
   - { q: "Thánh ni Muttā ở Thig 1.11 có phải vị ở Thig 1.2 không?", a: "Không. Tên Pāḷi giống nhau (Muttātherīgāthā) nhưng lời kệ khác hẳn; bài này gọi là vị khác để phân biệt với Thig 1.2." }

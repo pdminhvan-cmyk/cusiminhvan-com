@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Hai, kệ 2"
-heroImage: "/images/posts/thig2-2-hero-v1.webp"
-heroAlt: "Vị xuất gia chắp tay đứng trước tượng Phật dưới gốc cây, một vị khác ngồi thiền phía sau - Thig 2.2, kệ Thánh ni Jentā"
+heroImage: "/images/posts/thig2-2-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền dưới cội đa - Thig 2.2, kệ Thánh ni Jentā"
 faq:
   - { q: "Kệ Thig 2.2 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: bảy giác chi là các con đường đưa đến Niết Bàn, tất cả đã được tôi tu tập đúng như đức Phật thuyết; đã thấy đức Thế Tôn, đây là xác thân sau chót, không còn tái sanh nữa." }
   - { q: "Bảy giác chi trong kệ là gì?", a: "Pāḷi ghi satta bojjhaṅgā. Kệ không kể tên từng chi; xem mục tra cứu Thất giác chi trên site để biết danh sách." }

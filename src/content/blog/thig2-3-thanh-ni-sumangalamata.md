@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Hai, kệ 3"
-heroImage: "/images/posts/thig2-3-hero-v1.webp"
-heroAlt: "Vị tu sĩ đắp y ngồi thiền dưới gốc cây lớn giữa rừng - Thig 2.3, kệ Thánh ni Sumaṅgalamātā"
+heroImage: "/images/posts/thig2-3-hero-v2.webp"
+heroAlt: "Vị Ni rửa bát bên giếng đá trong sân tu viện - Thig 2.3, kệ Thánh ni Sumaṅgalamātā"
 faq:
   - { q: "Kệ Thig 2.3 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Sumaṅgalamātā vui vì đã được giải thoát khỏi cái chày, khỏi người chồng vô liêm sỉ và cái nồi nhỏ, đã tiêu diệt luyến ái và sân hận, rồi ngồi gốc cây tham thiền trong an lạc." }
   - { q: "Tên Sumaṅgalamātā nghĩa là gì?", a: "Mātā là mẹ; tên này nghĩa là mẹ của Sumaṅgala. Pāḷi kết kệ ghi Sumaṅgalamātā therī." }

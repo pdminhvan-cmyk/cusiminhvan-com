@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Năm, kệ 9"
-heroImage: "/images/posts/thig5-9-hero-v1.webp"
-heroAlt: "Vị tu sĩ đầu cạo ngồi thiền mỉm cười bên cửa sổ nhìn ra núi thông - Thig 5.9, kệ Thánh ni Bhaddā Kuṇḍalakesā"
+heroImage: "/images/posts/thig5-9-hero-v2.webp"
+heroAlt: "Chư Ni chắp tay đảnh lễ Đức Phật dưới cội cây - Thig 5.9, kệ Thánh ni Bhaddā Kuṇḍalakesā"
 faq:
   - { q: "Kệ Thig 5.9 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Bhaddā Kuṇḍalakesā trước kia đi lang thang với tóc cạo, mang bùn đất, mặc một mảnh y; rời núi Gijjhakūṭa, vị ấy thấy Đức Phật, được Ngài gọi Này Bhaddā, hãy đến, và đó là sự tu lên bậc trên." }
   - { q: "Thig 5.9 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 5.9 tương đương Thi-ap 21 trong Apadāna, chưa có bài trên site." }

@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 16"
-heroImage: "/images/posts/thig1-16-hero-v1.webp"
-heroAlt: "Vị xuất gia tuổi cao đắp y ngồi lặng lẽ lần chuỗi trong tịnh thất - Thig 1.16, kệ Thánh ni Sumanā xuất gia lúc già"
+heroImage: "/images/posts/thig1-16-hero-v2.webp"
+heroAlt: "Vị Ni lớn tuổi chống gậy ngồi nơi hiên tu viện - Thig 1.16, kệ Thánh ni Sumanā xuất gia lúc già"
 faq:
   - { q: "Kệ Thig 1.16 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda gọi vị Ni là sư cụ ni, khuyên ngủ an lạc trong mảnh vải đã tự làm, vì sự luyến ái đã lặng yên, đã có trạng thái mát mẻ, chứng được Niết Bàn." }
   - { q: "Vì sao gọi là Sumanā xuất gia lúc già?", a: "Pāḷi ghi Sumanā vuḍḍhapabbajitā therī; bản Việt: Trưởng lão ni Sumanā, vị ni xuất gia ở tuổi già. Tên này phân biệt với Thánh ni Sumanā ở Thig 1.14." }

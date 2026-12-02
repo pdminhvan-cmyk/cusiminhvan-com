@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Ba, kệ 7"
-heroImage: "/images/posts/thig3-7-hero-v1.webp"
-heroAlt: "Tảng đá thiền trống giữa núi, làn khói tối tan vào không trung - Thig 3.7, kệ Thánh ni Selā"
+heroImage: "/images/posts/thig3-7-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền trên đỉnh đồi đá lúc hoàng hôn - Thig 3.7, kệ Thánh ni Selā"
 faq:
   - { q: "Kệ Thig 3.7 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Ác Nhân nói thế gian không có sự thoát ly và xúi hưởng dục lạc; Thánh ni Selā đáp rằng các dục như gươm giáo, sự vui thích đã bị phá hủy, khối tăm tối vô minh đã bị phá tan, và Tử Thần đã bị đánh bại." }
   - { q: "Thig 3.7 và Thig 3.8 giống nhau ở đâu?", a: "Bốn câu cuối của hai kệ trùng nhau: sự vui thích đã được phá hủy ở tất cả các nơi, khối đống tăm tối đã được phá tan, này Ác Nhân hãy biết như thế, này Tử Thần ngươi đã bị đánh bại." }

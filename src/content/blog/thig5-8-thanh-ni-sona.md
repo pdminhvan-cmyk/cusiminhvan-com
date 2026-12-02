@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Năm, kệ 8"
-heroImage: "/images/posts/thig5-8-hero-v1.webp"
-heroAlt: "Người tuổi già ngồi nghỉ bên đầm lầy giữa núi đồi hoang vắng - Thig 5.8, kệ Thánh ni Soṇā"
+heroImage: "/images/posts/thig5-8-hero-v2.webp"
+heroAlt: "Vị Ni lớn tuổi chống gậy ngồi nơi hiên tu viện - Thig 5.8, kệ Thánh ni Soṇā"
 faq:
   - { q: "Kệ Thig 5.8 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Soṇā sau khi sinh mười người con, lúc yếu sức già nua đến gặp vị tỳ khưu ni, nghe pháp về uẩn, xứ, giới rồi xuất gia; khi còn tu tập sự đã có thiên nhãn, nhớ đời trước, tu vô tướng và chứng Niết Bàn." }
   - { q: "Thig 5.8 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 5.8 tương đương Thi-ap 26 trong Apadāna, chưa có bài trên site." }

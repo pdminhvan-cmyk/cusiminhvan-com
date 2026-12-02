@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Năm, kệ 3"
-heroImage: "/images/posts/thig5-3-hero-v1.webp"
-heroAlt: "Núi non mây phủ, đàn chim bay về phía mặt trời - Thig 5.3, kệ Thánh ni Sīhā"
+heroImage: "/images/posts/thig5-3-hero-v2.webp"
+heroAlt: "Vị Ni đi kinh hành trên lối cát trong tu viện rừng - Thig 5.3, kệ Thánh ni Sīhā"
 faq:
   - { q: "Kệ Thig 5.3 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Sīhā do tác ý không đúng đường lối nên bảy năm khổ sở vì luyến ái ở các dục; vị ấy mang dây thừng vào rừng, và khi quàng thòng lọng vào cổ thì tâm được giải thoát khỏi các lậu hoặc." }
   - { q: "Thig 5.3 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 5.3 không có bài tương đương được liệt kê." }

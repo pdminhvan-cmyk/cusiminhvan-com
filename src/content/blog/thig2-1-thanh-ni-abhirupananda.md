@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Hai, kệ 1"
-heroImage: "/images/posts/thig2-1-hero-v1.webp"
-heroAlt: "Vị tu sĩ ngồi thiền trên tảng đá, bên cạnh người nữ ngồi giữa cỏ dại và xương khô - Thig 2.1, kệ Thánh ni Abhirūpanandā"
+heroImage: "/images/posts/thig2-1-hero-v2.webp"
+heroAlt: "Vị Ni ngồi quán thân nơi bãi tha ma lúc chạng vạng - Thig 2.1, kệ Thánh ni Abhirūpanandā"
 faq:
   - { q: "Kệ Thig 2.1 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, đức Thế Tôn dạy vị ni nhìn thấy xác thân là bệnh hoạn, không trong sạch, hôi thối, tu tâm định tĩnh về tử thi, tu vô tướng, dẹp sự tiềm ẩn của ngã mạn để sống an tịnh." }
   - { q: "Ai nói kệ Thig 2.1?", a: "Pāḷi ghi Itthaṁ sudaṁ abhirūpanandā therī gāthāyo abhāsitthāti; bản Việt Ngài Indacanda ghi rõ: đức Thế Tôn thường xuyên giáo huấn vị ni tu tập sự Abhirūpanandā bằng những lời kệ này." }

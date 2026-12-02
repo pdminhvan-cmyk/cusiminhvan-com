@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Năm, kệ 1"
-heroImage: "/images/posts/thig5-1-hero-v1.webp"
-heroAlt: "Chư tu sĩ đắp y ngồi nghe pháp dưới tán cây trong tịnh xá - Thig 5.1, kệ một vị Ni vô danh"
+heroImage: "/images/posts/thig5-1-hero-v2.webp"
+heroAlt: "Vị Ni đi kinh hành trên lối cát trong tu viện rừng - Thig 5.1, kệ một vị Ni vô danh"
 faq:
   - { q: "Kệ Thig 5.1 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, vị Thánh ni xuất gia hai mươi lăm năm vẫn chưa có được an tịnh của tâm; sau khi nghe một vị Tỳ-kheo-ni thuyết về uẩn, xứ, giới, vị ấy ngồi xuống một góc và chứng sáu Thắng Trí." }
   - { q: "Thig 5.1 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 5.1 tương đương với Thag 6.6 (Trưởng Lão Tăng Kệ). Bài này chưa có trên site." }

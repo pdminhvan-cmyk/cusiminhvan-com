@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Sáu, kệ 3"
-heroImage: "/images/posts/thig6-3-hero-v1.webp"
-heroAlt: "Người tu đi một mình trên lối mòn giữa rừng già và vách đá - Thig 6.3, kệ Thánh ni Khemā"
+heroImage: "/images/posts/thig6-3-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền trên đỉnh đồi đá lúc hoàng hôn - Thig 6.3, kệ Thánh ni Khemā"
 faq:
   - { q: "Kệ Thig 6.3 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Khemā bị rủ vui thú với nhạc cụ năm loại; Thánh ni đáp các dục như gươm giáo, sự vui thích đã bị phá hủy, khối tăm tối đã phá tan, rồi tuyên bố Ác Nhân, Tử Thần đã bị đánh bại." }
   - { q: "Câu ví dụ về các dục là gì?", a: "Pali Sattisūlūpamā kāmā, khandhāsaṁ adhikuṭṭanā; bản Việt: Các dục như là gươm giáo, các uẩn như là cái thớt của chúng." }

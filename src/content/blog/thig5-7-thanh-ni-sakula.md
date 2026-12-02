@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Năm, kệ 7"
-heroImage: "/images/posts/thig5-7-hero-v1.webp"
-heroAlt: "Vị tu sĩ ngồi giảng pháp dưới rặng tre, người tại gia chắp tay lắng nghe - Thig 5.7, kệ Thánh ni Sakulā"
+heroImage: "/images/posts/thig5-7-hero-v2.webp"
+heroAlt: "Vị Ni trưởng lão giảng pháp cho chư Ni trong giảng đường - Thig 5.7, kệ Thánh ni Sakulā"
 faq:
   - { q: "Kệ Thig 5.7 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Sakulā khi còn tại gia nghe Pháp của vị tỳ khưu, thấy Niết Bàn; vị ấy lìa con cái, tài sản để xuất gia, tu tập, nhớ đời trước, thiên nhãn trong sạch và dứt tất cả lậu hoặc." }
   - { q: "Thig 5.7 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 5.7 tương đương Thi-ap 24 trong Apadāna, chưa có bài trên site." }

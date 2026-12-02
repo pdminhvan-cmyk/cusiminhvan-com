@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 7"
-heroImage: "/images/posts/thig1-7-hero-v2.webp"
-heroAlt: "Vị xuất gia đắp y lặng lẽ bước trên lối rừng đêm trăng, rời xa thành thị - Thig 1.7, kệ Thánh ni Vīrā"
+heroImage: "/images/posts/thig1-7-hero-v3.webp"
+heroAlt: "Vị Ni ngồi thiền trước hang đá trên sườn núi - Thig 1.7, kệ Thánh ni Vīrā"
 faq:
   - { q: "Kệ Thig 1.7 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: Này Vīrā, vị tỳ khưu ni có các căn đã được tu tập, cô hãy tinh tấn với các Pháp, hãy duy trì thân xác cuối cùng sau khi chiến thắng Ma Vương cùng với quân binh." }
   - { q: "Thân xác cuối cùng nghĩa là gì?", a: "Câu Pāḷi là Dhāreti antimaṁ dehaṁ. Người đã thắng Ma Vương không còn tái sinh, nên thân hiện tại là thân sau cùng." }

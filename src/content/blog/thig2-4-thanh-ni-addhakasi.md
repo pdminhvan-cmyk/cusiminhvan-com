@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Hai, kệ 4"
-heroImage: "/images/posts/thig2-4-hero-v1.webp"
-heroAlt: "Vị tu sĩ ngồi thiền trên tảng đá giữa rừng thông - Thig 2.4, kệ Thánh ni Aḍḍhakāsī"
+heroImage: "/images/posts/thig2-4-hero-v2.webp"
+heroAlt: "Vị Ni ngồi quán thân nơi bãi tha ma lúc chạng vạng - Thig 2.4, kệ Thánh ni Aḍḍhakāsī"
 faq:
   - { q: "Kệ Thig 2.4 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, thu nhập của Thánh ni Aḍḍhakāsī từng nhiều như tiền thuế xứ Kāsi, thị dân định giá vị này bằng một nửa; rồi vị ấy nhàm chán sắc đẹp, không còn luyến ái, chứng Ba Minh." }
   - { q: "Tên Aḍḍhakāsī liên quan gì đến lời kệ?", a: "Aḍḍha là một nửa, Kāsi là tên xứ. Lời kệ kể thị dân xác định giá của vị ni bằng một nửa, khớp với tên gọi." }

@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 2"
-heroImage: "/images/posts/thig1-2-hero-v1.webp"
-heroAlt: "Vị Ni lớn tuổi ngồi thiền trong tịnh thất - Thig 1.2, kệ Thánh ni Muttā"
+heroImage: "/images/posts/thig1-2-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền trên bệ đá dưới trăng tròn - Thig 1.2, kệ Thánh ni Muttā"
 faq:
   - { q: "Ai nói kệ Thig 1.2?", a: "Dòng cuối bản Việt Ngài Tỳ khưu Indacanda ghi: Đức Thế Tôn thường xuyên giáo huấn vị ni tu tập sự Muttā bằng lời kệ này như thế. Kệ được ghi là Kệ ngôn của trưởng lão ni Muttā." }
   - { q: "Rāhu trong kệ là gì?", a: "Bản Việt chú trong ngoặc: hiện tượng nguyệt thực. Mặt trăng thoát khỏi sự nắm giữ của Rāhu là hình ảnh tâm thoát khỏi các sự ràng buộc." }

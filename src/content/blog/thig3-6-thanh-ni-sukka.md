@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Ba, kệ 6"
-heroImage: "/images/posts/thig3-6-hero-v1.webp"
-heroAlt: "Vị tu sĩ đắp y chắp tay trước cổng tịnh xá giữa núi - Thig 3.6, kệ Thánh ni Sukkā"
+heroImage: "/images/posts/thig3-6-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền dưới chòi tranh giữa rừng mưa - Thig 3.6, kệ Thánh ni Sukkā"
 faq:
   - { q: "Kệ Thig 3.6 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, kệ trách người Rājagaha không đến nghe Thánh ni Sukkā giảng Giáo Pháp của đức Phật, ví người trí uống Pháp như lữ khách uống nước từ mây mưa, và kết rằng Sukkā mang thân cuối cùng sau khi thắng Ma Vương." }
   - { q: "Giáo Pháp được tả thế nào trong Thig 3.6?", a: "Bản Việt ghi Giáo Pháp ấy là không thể cưỡng lại, không bị trộn lẫn, có dưỡng chất." }

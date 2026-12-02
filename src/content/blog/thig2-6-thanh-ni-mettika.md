@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Hai, kệ 6"
-heroImage: "/images/posts/thig2-6-hero-v1.webp"
-heroAlt: "Vị tu sĩ đắp y ngồi thiền trên tảng đá giữa núi rừng - Thig 2.6, kệ Thánh ni Mettikā"
+heroImage: "/images/posts/thig2-6-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền trước hang đá trên sườn núi - Thig 2.6, kệ Thánh ni Mettikā"
 faq:
   - { q: "Kệ Thig 2.6 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, dù đau đớn, yếu sức, tuổi trẻ đã đi qua, Thánh ni Mettikā tựa gậy trèo lên núi, để y hai lớp xuống, úp bình bát, ngồi xuống tảng đá và tâm được giải thoát; Ba Minh được thành tựu." }
   - { q: "Thig 2.6 khác Thig 2.5 ở đâu?", a: "Thig 2.5 tả thân gầy ốm, bệnh và kết ở chỗ phá tan khối tăm tối. Thig 2.6 tả tuổi trẻ đã qua, kết ở tâm giải thoát và Ba Minh." }

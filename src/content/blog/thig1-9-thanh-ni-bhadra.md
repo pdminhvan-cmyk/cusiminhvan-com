@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 9"
-heroImage: "/images/posts/thig1-9-hero-v1.webp"
-heroAlt: "Người nữ cúng dường vật thực cho vị xuất gia trước mái nhà tranh - Thig 1.9, kệ Thánh ni Bhadrā"
+heroImage: "/images/posts/thig1-9-hero-v2.webp"
+heroAlt: "Chư Ni chắp tay đảnh lễ Đức Phật dưới cội cây - Thig 1.9, kệ Thánh ni Bhadrā"
 faq:
   - { q: "Kệ Thig 1.9 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: Này Bhadrā hiền thiện, sau khi xuất gia với niềm tin, hãy vui thích với các việc tốt lành, hãy tu tập trong các thiện pháp nhằm đạt được sự an toàn vô thượng khỏi các trói buộc." }
   - { q: "Yogakkhema nghĩa là gì?", a: "Câu Pāḷi kết bằng yogakkhemamanuttaraṁ, bản Việt dịch là sự an toàn vô thượng khỏi các trói buộc: trạng thái an ổn không còn bị các ách trói buộc, tức Niết Bàn." }

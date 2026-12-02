@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 6"
-heroImage: "/images/posts/thig1-6-hero-v1.webp"
-heroAlt: "Người nữ chắp tay trước Đức Phật dưới cội cây - Thig 1.6, kệ Thánh ni Dhīrā"
+heroImage: "/images/posts/thig1-6-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền dưới cội đa - Thig 1.6, kệ Thánh ni Dhīrā"
 faq:
   - { q: "Kệ Thig 1.6 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: Này Dhīrā, cô hãy chạm đến sự tịch diệt, sự tịnh lặng của các tưởng, sự an lạc; hãy thành tựu Niết Bàn vô thượng, sự lặng yên của các điều ràng buộc." }
   - { q: "Chữ tịch diệt trong kệ ứng với câu Pāḷi nào?", a: "Câu Pāḷi là Dhīre nirodhaṁ phusehi; bản Việt dịch là Này Dhīrā, cô hãy chạm đến sự tịch diệt." }

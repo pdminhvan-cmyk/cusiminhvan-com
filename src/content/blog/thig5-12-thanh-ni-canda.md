@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Năm, kệ 12"
-heroImage: "/images/posts/thig5-12-hero-v1.webp"
-heroAlt: "Vị tu sĩ một mình đi trên lối làng giữa đồng quê và núi đồi - Thig 5.12, kệ Thánh ni Candā"
+heroImage: "/images/posts/thig5-12-hero-v2.webp"
+heroAlt: "Ba vị Ni đi khất thực trong làng, thí chủ cúng cơm - Thig 5.12, kệ Thánh ni Candā"
 faq:
   - { q: "Kệ Thig 5.12 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Candā góa chồng, không con, không bạn bè thân quyến, bảy năm xin ăn từ nhà này sang nhà khác; được Thánh ni Paṭācārā cho xuất gia, làm theo lời dạy và chứng ba Minh, không còn lậu hoặc." }
   - { q: "Ai cho Thánh ni Candā xuất gia?", a: "Pali ghi pabbājesi paṭācārā; bản Việt: Và vị ni Paṭācarā ấy, vì lòng bi mẫn, đã cho tôi xuất gia." }

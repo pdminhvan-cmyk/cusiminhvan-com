@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 4"
-heroImage: "/images/posts/thig1-4-hero-v1.webp"
-heroAlt: "Đức Phật thuyết pháp giữa hội chúng dưới trăng - Thig 1.4, kệ Thánh ni Tissā"
+heroImage: "/images/posts/thig1-4-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền trên bệ đá dưới trăng tròn - Thig 1.4, kệ Thánh ni Tissā"
 faq:
   - { q: "Kệ Thig 1.4 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: Này Tissā, cô hãy học tập trong việc học tập, chớ để các điều ràng buộc ngự trị cô. Được tách rời mọi điều ràng buộc, không còn lậu hoặc, cô hãy sống ở thế gian." }
   - { q: "Có mấy vị Ni tên Tissā trong Trưởng Lão Ni Kệ?", a: "Mục lục SuttaCentral có Thig 1.4 Tissātherīgāthā và Thig 1.5 Aññatarātissātherīgāthā, tức một vị Tissā khác. Thig 1.5 sẽ có bài riêng." }

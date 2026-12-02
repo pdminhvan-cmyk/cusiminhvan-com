@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 8"
-heroImage: "/images/posts/thig1-8-hero-v1.webp"
-heroAlt: "Các người nữ nghe Đức Phật thuyết pháp trong rừng trúc - Thig 1.8, kệ Thánh ni Mittā"
+heroImage: "/images/posts/thig1-8-hero-v2.webp"
+heroAlt: "Chư Ni chắp tay đảnh lễ Đức Phật dưới cội cây - Thig 1.8, kệ Thánh ni Mittā"
 faq:
   - { q: "Kệ Thig 1.8 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: Này Mittā, sau khi xuất gia với niềm tin, hãy vui thích với bạn lành, hãy tu tập trong các thiện pháp nhằm đạt được sự an toàn khỏi các ràng buộc." }
   - { q: "Bạn lành trong kệ ứng với câu Pāḷi nào?", a: "Câu Pāḷi là mitte mittaratā bhava. Tên vị Ni Mittā và chữ mitte trong câu cùng hình thức, lời kệ gọi vị Ni bằng chính tên." }

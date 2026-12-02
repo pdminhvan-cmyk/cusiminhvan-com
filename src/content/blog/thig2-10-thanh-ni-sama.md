@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Hai, kệ 10"
-heroImage: "/images/posts/thig2-10-hero-v1.webp"
-heroAlt: "Trú xá giữa rừng trúc, các vị tu sĩ đắp y ngồi thiền trong sân - Thig 2.10, kệ Thánh ni Sāmā"
+heroImage: "/images/posts/thig2-10-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền trên bệ đá dưới trăng tròn - Thig 2.10, kệ Thánh ni Sāmā"
 faq:
   - { q: "Kệ Thig 2.10 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Sāmā không đạt được sự an tịnh của ý, đã đi ra khỏi trú xá bốn lần, năm lần. Đến đêm thứ tám, tham ái được xóa sạch; nhờ thích thú ở sự không xao lãng, vị ấy thành tựu sự cạn kiệt của tham ái." }
   - { q: "Thig 2.10 giống Thig 2.9 ở đâu?", a: "Bốn câu cuối của Thig 2.10 (Bahūhi dukkhadhammehi... kataṁ buddhassa sāsanan) trùng với bốn câu cuối của Thig 2.9 trong Pāḷi." }
