@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN16 - Kinh Tâm Hoang Vu (Cetokhila Sutta)](/blog/mn16-kinh-tam-hoang-vu-cetokhila/). Khác lớn nhất: *năm tâm phược* bản Hán (thân, dục, thuyết, tụ hội, thăng tiến) gần như không trùng bản Pāḷi (dục, thân, sắc, ăn–ngủ, mong sinh thiên) — chỉ chung hai mục thân và dục.
 
+## Phẩm Bô-đa-lị trên site
+
+[MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/) · [MA203 - Kinh Bô-đa-lị](/blog/ma203-kinh-bo-da-li-bo-loi-da-kinh/) · [MA204 - Kinh La-ma](/blog/ma204-kinh-la-ma-la-ma-kinh/) · [MA205 - Kinh Ngũ Hạ Phần Kết](/blog/ma205-kinh-ngu-ha-phan-ket-ngu-ha-phan-ket-kinh/) · **MA206 - Kinh Tâm Uế** · [MA207 - Kinh Tiễn Mao (1)](/blog/ma207-kinh-tien-mao-tien-mao-kinh/) · [MA208 - Kinh Tiễn Mao (2)](/blog/ma208-kinh-tien-mao-tien-mao-kinh/) · [MA209 - Kinh Tì-ma-na-tu](/blog/ma209-kinh-ti-ma-na-tu-ti-ma-na-tu-kinh/) · [MA210 - Kinh Tỳ-kheo-ni Pháp Lạc](/blog/ma210-kinh-ty-kheo-ni-phap-lac-phap-lac-ty-kheo-ni-kinh/) · MA211 (chưa có bài)
+
+Phẩm trước, Đại phẩm (MA192-201): bắt đầu từ [MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/), kết thúc ở [MA201 - Kinh Trà-đế](/blog/ma201-kinh-tra-de-tra-de-kinh/). Phẩm kế tiếp, phẩm Lệ (từ MA212): bắt đầu từ [MA212 - Kinh Nhất Thiết Trí](/blog/ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh/).
+
 ## Bối cảnh
 
 Kinh <span class="han">心穢經</span> (*Tâm Uế Kinh*) là bài thứ **206** của Trung A-hàm (<span class="han">中阿含經</span> <span class="hanviet-inline">(Trung A-hàm kinh)</span>), thuộc quyển 56, phẩm **Bô-lợi-đa** (<span class="han">晡利多品</span> <span class="hanviet-inline">(Bô-lợi-đa phẩm)</span>); cuối kinh ghi <span class="han">心穢經第五竟（一千三百九十九字）</span> <span class="hanviet-inline">(tâm uế kinh đệ ngũ cánh (nhất thiên tam bách cửu thập cửu tự))</span> — "hết Kinh Tâm Uế, bài thứ năm [của phẩm], 1.399 chữ". Bản Hán do Cù-đàm Tăng-già-đề-bà (Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); ở đây dùng bản Việt của [Tuệ Sỹ](/tra-cuu/thich-tue-sy/). Giống nhiều bài "cương yếu", kinh không có câu chuyện dẫn nhập: Thế Tôn đang trú tại nước Xá-vệ (<span class="han">舍衛國</span> <span class="hanviet-inline">(Xá-vệ quốc)</span>, Sāvatthī), trong rừng Thắng Lâm (<span class="han">勝林</span>, tức Kỳ-đà-lâm / Jetavana), vườn Cấp Cô Độc, chủ động gọi chúng Tỳ-kheo và thuyết thẳng một bài pháp liệt kê.

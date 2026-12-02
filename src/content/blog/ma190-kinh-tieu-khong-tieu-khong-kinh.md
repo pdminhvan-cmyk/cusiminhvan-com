@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN121 - Kinh Tiểu Không (Cūḷasuññata Sutta)](/blog/mn121-kinh-tieu-khong-culasunnata/). Bản Hán **ít hơn một chặng**: không có [Phi tưởng phi phi tưởng xứ](/tra-cuu/phi-tuong-phi-phi-tuong-xu/), nên đi từ Vô sở hữu xứ thẳng sang Vô tướng tâm định; và phần kết nói "các Đức Như Lai" ba thời, thay vì "Sa-môn, Bà-la-môn" như bản Pāḷi.
 
+## Phẩm Song trên site
+
+[MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/) · [MA183 - Kinh Mã Ấp II](/blog/ma183-kinh-ma-ap-ma-ap-kinh/) · [MA184 - Kinh Ngưu Giác Sa-la Lâm](/blog/ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh/) · [MA185 - Kinh Ngưu Giác Sa-la Lâm (2)](/blog/ma185-kinh-nguu-giac-sa-la-lam/) · [MA186 - Kinh Cầu Giải](/blog/ma186-kinh-cau-giai-cau-giai-kinh/) · [MA187 - Kinh Thuyết Trí](/blog/ma187-kinh-thuyet-tri-thuyet-tri-kinh/) · [MA188 - Kinh A-di-na](/blog/ma188-kinh-a-di-na-a-di-na-kinh/) · [MA189 - Kinh Thánh Đạo](/blog/ma189-kinh-thanh-dao-thanh-dao-kinh/) · **MA190 - Kinh Tiểu Không** · [MA191 - Kinh Đại Không](/blog/ma191-kinh-dai-khong-dai-khong-kinh/)
+
+Phẩm trước, phẩm Tâm (MA172-181): bắt đầu từ [MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/), kết thúc ở [MA181 - Kinh Đa Giới](/blog/ma181-kinh-da-gioi-da-gioi-kinh/). Phẩm kế tiếp, Đại phẩm (MA192-201): bắt đầu từ [MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc **Chương 15, phẩm Song** (<span class="han">雙品</span> <span class="hanviet-inline">(song phẩm)</span>) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">小空經第四竟（千四百二十三字）</span> <span class="hanviet-inline">(Tiểu Không kinh đệ tứ cánh (thiên tứ bách nhị thập tam tự))</span> — "hết Kinh Tiểu Không, bài thứ tư (1.423 chữ)". Nơi thuyết là nước [Xá-vệ](/tra-cuu/savatthi/) (<span class="han">舍衛國</span> <span class="hanviet-inline">(Xá-vệ quốc)</span>, Sāvatthī), tại **Đông viên, Lộc tử mẫu giảng đường** (<span class="han">東園鹿子母堂</span> <span class="hanviet-inline">(đông viên Lộc Tử Mẫu đường)</span>) — ngôi giảng đường do bà Lộc Mẫu (Migāramātā, tức Visākhā) cúng dường.

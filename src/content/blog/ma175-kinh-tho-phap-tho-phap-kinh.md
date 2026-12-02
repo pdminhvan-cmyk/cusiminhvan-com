@@ -18,7 +18,7 @@ draft: false
 
 ## Phẩm Tâm trên site
 
-[MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/) · [MA173 - Kinh Phù-di](/blog/ma173-kinh-phu-di-phu-di-kinh/) · [MA174 - Kinh Thọ Pháp (1)](/blog/ma174-kinh-tho-phap-tho-phap-kinh/) · **MA175 - Kinh Thọ Pháp (2)** · [MA176 - Kinh Hành Thiền](/blog/ma176-kinh-hanh-thien-hanh-thien-kinh/) · MA177 (chưa có bài) · [MA178 - Kinh Lạp Sư](/blog/ma178-kinh-lap-su-liep-su-kinh/) · [MA179 - Kinh Ngũ Chi Vật Chủ](/blog/ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh/) · [MA180 - Kinh Cù-đàm-di](/blog/ma180-kinh-cu-dam-di-cu-dam-di-kinh/) · [MA181 - Kinh Đa Giới](/blog/ma181-kinh-da-gioi-da-gioi-kinh/)
+[MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/) · [MA173 - Kinh Phù-di](/blog/ma173-kinh-phu-di-phu-di-kinh/) · [MA174 - Kinh Thọ Pháp (1)](/blog/ma174-kinh-tho-phap-tho-phap-kinh/) · **MA175 - Kinh Thọ Pháp (2)** · [MA176 - Kinh Hành Thiền](/blog/ma176-kinh-hanh-thien-hanh-thien-kinh/) · [MA177 - Kinh Thuyết](/blog/ma177-kinh-thuyet-thuyet-kinh/) · [MA178 - Kinh Lạp Sư](/blog/ma178-kinh-lap-su-liep-su-kinh/) · [MA179 - Kinh Ngũ Chi Vật Chủ](/blog/ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh/) · [MA180 - Kinh Cù-đàm-di](/blog/ma180-kinh-cu-dam-di-cu-dam-di-kinh/) · [MA181 - Kinh Đa Giới](/blog/ma181-kinh-da-gioi-da-gioi-kinh/)
 
 Phẩm trước, phẩm Căn Bản Phân Biệt (MA162-171): bắt đầu từ [MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/), kết thúc ở [MA171 - Kinh Phân Biệt Đại Nghiệp](/blog/ma171-dai-nghiep-phan-biet/). Phẩm kế tiếp, phẩm Song (từ MA182): bắt đầu từ [MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/).
 

@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN79 - Tiểu Kinh Sakuludāyī](/blog/mn79-tieu-kinh-sakuludayi-thien-sanh-uu-da-di-culasakuludayi/). Khác biệt lớn nhất: ở MN79 cứu cánh được dẫn trọn tới **ba minh – lậu tận – giải thoát** và Sakuludāyī xin xuất gia; bản Hán MA208 dừng ở **Thiền thứ tư** là "tối thượng", không khai triển ba minh và Tiễn Mao không xin xuất gia (chỉ định đảnh lễ thì bị cản).
 
+## Phẩm Bô-đa-lị trên site
+
+[MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/) · [MA203 - Kinh Bô-đa-lị](/blog/ma203-kinh-bo-da-li-bo-loi-da-kinh/) · [MA204 - Kinh La-ma](/blog/ma204-kinh-la-ma-la-ma-kinh/) · [MA205 - Kinh Ngũ Hạ Phần Kết](/blog/ma205-kinh-ngu-ha-phan-ket-ngu-ha-phan-ket-kinh/) · [MA206 - Kinh Tâm Uế](/blog/ma206-kinh-tam-ue-tam-ue-kinh/) · [MA207 - Kinh Tiễn Mao (1)](/blog/ma207-kinh-tien-mao-tien-mao-kinh/) · **MA208 - Kinh Tiễn Mao (2)** · [MA209 - Kinh Tì-ma-na-tu](/blog/ma209-kinh-ti-ma-na-tu-ti-ma-na-tu-kinh/) · [MA210 - Kinh Tỳ-kheo-ni Pháp Lạc](/blog/ma210-kinh-ty-kheo-ni-phap-lac-phap-lac-ty-kheo-ni-kinh/) · MA211 (chưa có bài)
+
+Phẩm trước, Đại phẩm (MA192-201): bắt đầu từ [MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/), kết thúc ở [MA201 - Kinh Trà-đế](/blog/ma201-kinh-tra-de-tra-de-kinh/). Phẩm kế tiếp, phẩm Lệ (từ MA212): bắt đầu từ [MA212 - Kinh Nhất Thiết Trí](/blog/ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh/).
+
 ## Bối cảnh
 
 Kinh mở ra ở thành [Vương Xá](/tra-cuu/rajagaha/), tại Trúc Lâm vườn Ca-lan-đa ([Veluvana](/tra-cuu/veluvana/)). Một buổi sáng, sau khi khất thực trong thành và dọn y bát rửa tay chân xong, [Đức Phật](/tra-cuu/duc-phat/) khoác ni-sư-đàn lên vai, đi đến **vườn Dị học trong rừng Khổng Tước** (<span class="han">孔雀林</span> <span class="hanviet-inline">(Khổng Tước lâm)</span>, *Moranivāpa* — rừng nuôi chim công). Ở đó có một người dị học (*paribbājaka*) tên **Tiễn Mao** (<span class="han">箭毛</span>) — một danh đức, bậc tông chủ được mọi người tôn làm thầy, thống lãnh đồ chúng đông, được năm trăm dị học tôn trọng. Trong kinh, Phật gọi ông bằng tên tắt **Ưu-đà-di** ([Udāyi](/tra-cuu/udayi/)) — chính là nhân vật [Sakuludāyī](/tra-cuu/sakuludayi/) của bản Pāḷi MN79.

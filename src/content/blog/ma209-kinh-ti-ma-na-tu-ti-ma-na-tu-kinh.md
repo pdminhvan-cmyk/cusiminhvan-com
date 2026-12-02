@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN80 - Kinh Vekhanassa (Vekhanasa Sutta)](/blog/mn80-kinh-vekhanassa-vekhanasa/). Khác biệt lớn nhất ở đoạn kết: trong bản Pāḷi, Vekhanassa chỉ xin **quy y làm cư sĩ**; còn bản Hán kết thúc bằng việc Tì-ma-na-tu **xuất gia, thọ cụ túc và chứng A-la-hán**.
 
+## Phẩm Bô-đa-lị trên site
+
+[MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/) · [MA203 - Kinh Bô-đa-lị](/blog/ma203-kinh-bo-da-li-bo-loi-da-kinh/) · [MA204 - Kinh La-ma](/blog/ma204-kinh-la-ma-la-ma-kinh/) · [MA205 - Kinh Ngũ Hạ Phần Kết](/blog/ma205-kinh-ngu-ha-phan-ket-ngu-ha-phan-ket-kinh/) · [MA206 - Kinh Tâm Uế](/blog/ma206-kinh-tam-ue-tam-ue-kinh/) · [MA207 - Kinh Tiễn Mao (1)](/blog/ma207-kinh-tien-mao-tien-mao-kinh/) · [MA208 - Kinh Tiễn Mao (2)](/blog/ma208-kinh-tien-mao-tien-mao-kinh/) · **MA209 - Kinh Tì-ma-na-tu** · [MA210 - Kinh Tỳ-kheo-ni Pháp Lạc](/blog/ma210-kinh-ty-kheo-ni-phap-lac-phap-lac-ty-kheo-ni-kinh/) · MA211 (chưa có bài)
+
+Phẩm trước, Đại phẩm (MA192-201): bắt đầu từ [MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/), kết thúc ở [MA201 - Kinh Trà-đế](/blog/ma201-kinh-tra-de-tra-de-kinh/). Phẩm kế tiếp, phẩm Lệ (từ MA212): bắt đầu từ [MA212 - Kinh Nhất Thiết Trí](/blog/ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc quyển 57 của Trung A-hàm, phẩm **Bô-lợi-đa** (<span class="han">晡利多品</span> <span class="hanviet-inline">(Bô-lợi-đa phẩm)</span>), do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">鞞摩那修經第八竟（二千一百四十七字）</span> <span class="hanviet-inline">(bệ ma na tu kinh đệ bát cánh (nhị thiên nhất bách tứ thập thất tự))</span> — "hết Kinh Tì-ma-na-tu, bài thứ tám (2.147 chữ)". Nơi thuyết là nước Xá-vệ (<span class="han">舍衛國</span> <span class="hanviet-inline">(Xá-vệ quốc)</span>, Sāvatthī), rừng Thắng Lâm (<span class="han">勝林</span>, tức [Kỳ-đà-lâm](/tra-cuu/ky-vien/), Jetavana), vườn Cấp Cô Độc.

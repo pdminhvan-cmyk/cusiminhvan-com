@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN39 - Đại Kinh Xóm Ngựa (Mahāassapura Sutta)](/blog/mn39-dai-kinh-xom-ngua-mahaassapura/). Bản Pāḷi khai triển rộng hơn nhiều (mở đầu bằng tàm quý, thêm tiết độ ăn uống và chú tâm cảnh giác, có năm ví dụ về năm triền cái, bốn ví dụ cho bốn tầng thiền, đủ ba minh và bảy danh hiệu); bản Hán MA182 gọn hơn: không tàm quý, không ví dụ, chỉ nêu lậu tận trí (một minh) và kết bằng bốn danh hiệu.
 
+## Phẩm Song trên site
+
+**MA182 - Kinh Mã Ấp** · [MA183 - Kinh Mã Ấp II](/blog/ma183-kinh-ma-ap-ma-ap-kinh/) · [MA184 - Kinh Ngưu Giác Sa-la Lâm](/blog/ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh/) · [MA185 - Kinh Ngưu Giác Sa-la Lâm (2)](/blog/ma185-kinh-nguu-giac-sa-la-lam/) · [MA186 - Kinh Cầu Giải](/blog/ma186-kinh-cau-giai-cau-giai-kinh/) · [MA187 - Kinh Thuyết Trí](/blog/ma187-kinh-thuyet-tri-thuyet-tri-kinh/) · [MA188 - Kinh A-di-na](/blog/ma188-kinh-a-di-na-a-di-na-kinh/) · [MA189 - Kinh Thánh Đạo](/blog/ma189-kinh-thanh-dao-thanh-dao-kinh/) · [MA190 - Kinh Tiểu Không](/blog/ma190-kinh-tieu-khong-tieu-khong-kinh/) · [MA191 - Kinh Đại Không](/blog/ma191-kinh-dai-khong-dai-khong-kinh/)
+
+Phẩm trước, phẩm Tâm (MA172-181): bắt đầu từ [MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/), kết thúc ở [MA181 - Kinh Đa Giới](/blog/ma181-kinh-da-gioi-da-gioi-kinh/). Phẩm kế tiếp, Đại phẩm (MA192-201): bắt đầu từ [MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc quyển 48, nằm trong **Phẩm Song** (<span class="han">雙品</span> <span class="hanviet-inline">(song phẩm)</span>) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398). Đây là **Kinh Mã Ấp thứ nhất** — đầu kinh có bài kệ tóm tắt (*uddāna*) liệt kê các kinh trong phẩm: "Mã ấp và Mã ấp, Rừng Ngưu giác sa-la…"; cuối kinh ghi <span class="han">馬邑經第一竟（千三百四十七字）</span> <span class="hanviet-inline">(Mã Ấp kinh đệ nhất cánh (thiên tam bách tứ thập thất tự))</span> — "hết Kinh Mã Ấp, bài thứ nhất (1.347 chữ)". Trung A-hàm còn **Kinh Mã Ấp thứ hai** (MA183), tương đương Tiểu kinh Xóm ngựa (MN40).

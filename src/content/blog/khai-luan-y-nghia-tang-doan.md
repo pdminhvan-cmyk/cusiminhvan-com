@@ -60,7 +60,7 @@ Hết mùa mưa, Đức Phật gọi các Tỷ-kheo lại và giao một sứ m�
 
 ### 4. Ni đoàn — đoàn thể nữ tu đầu tiên
 
-Về sau, bà dì nuôi của Đức Phật là **Mahāpajāpatī Gotamī** cùng nhiều phụ nữ dòng Thích-ca xin xuất gia; qua lời thỉnh cầu của Tôn giả [Ānanda](/tra-cuu/ananda/), Đức Phật chấp thuận với điều kiện thọ trì tám kính pháp (HT. Thích Minh Châu gọi là "tám điều quy định nghiêm khắc", tr. 366). Các bản sử truyện thuật lại cả sự dè dặt của Đức Phật khi cho phép, nhưng cũng ghi nhận ý nghĩa lịch sử của quyết định ấy:
+Về sau, Thánh ni **Mahāpajāpatī Gotamī** (Ma-ha Ba-xà-ba-đề, Cù-đàm-di Đại Ái Đạo), dì nuôi của Đức Phật, cùng nhiều phụ nữ dòng Thích-ca xin xuất gia; qua lời thỉnh cầu của Tôn giả [Ānanda](/tra-cuu/ananda/), Đức Phật chấp thuận với điều kiện thọ trì tám kính pháp (HT. Thích Minh Châu gọi là "tám điều quy định nghiêm khắc", tr. 366). Các bản sử truyện thuật lại cả sự dè dặt của Đức Phật khi cho phép, nhưng cũng ghi nhận ý nghĩa lịch sử của quyết định ấy:
 
 > "Đức Phật là vị Giáo chủ đầu tiên trong lịch sử nhân loại cho thành lập một Ni đoàn với đầy đủ giới luật và uy nghi. Bà-la-môn giáo và các tôn giáo khác đương thời ở Ấn Độ đều không có đoàn thể phụ nữ tu hành như vậy."
 > — *Trích sách* Đức Phật Thích-ca đã xuất hiện như thế, HT. Thích Minh Châu, "Lịch sử Đức Phật Thích-ca", tr. 367

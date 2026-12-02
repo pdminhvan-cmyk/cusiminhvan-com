@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN112 - Kinh Sáu Thanh Tịnh (Chabbisodhana)](/blog/mn112-kinh-sau-thanh-tinh-chabbisodhana/). Khác lớn nhất: bản Hán tách rõ **sáu** đề mục cật vấn và thêm **bốn loại thức ăn** (không có trong bản Pāḷi), lại mở đầu bằng năm thủ uẩn thay vì bốn hình thức tuyên bố.
 
+## Phẩm Song trên site
+
+[MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/) · [MA183 - Kinh Mã Ấp II](/blog/ma183-kinh-ma-ap-ma-ap-kinh/) · [MA184 - Kinh Ngưu Giác Sa-la Lâm](/blog/ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh/) · [MA185 - Kinh Ngưu Giác Sa-la Lâm (2)](/blog/ma185-kinh-nguu-giac-sa-la-lam/) · [MA186 - Kinh Cầu Giải](/blog/ma186-kinh-cau-giai-cau-giai-kinh/) · **MA187 - Kinh Thuyết Trí** · [MA188 - Kinh A-di-na](/blog/ma188-kinh-a-di-na-a-di-na-kinh/) · [MA189 - Kinh Thánh Đạo](/blog/ma189-kinh-thanh-dao-thanh-dao-kinh/) · [MA190 - Kinh Tiểu Không](/blog/ma190-kinh-tieu-khong-tieu-khong-kinh/) · [MA191 - Kinh Đại Không](/blog/ma191-kinh-dai-khong-dai-khong-kinh/)
+
+Phẩm trước, phẩm Tâm (MA172-181): bắt đầu từ [MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/), kết thúc ở [MA181 - Kinh Đa Giới](/blog/ma181-kinh-da-gioi-da-gioi-kinh/). Phẩm kế tiếp, Đại phẩm (MA192-201): bắt đầu từ [MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc **Hậu tụng** của Trung A-hàm, phẩm Song, do Tam tạng Cù-đàm Tăng-già-đề-bà (*Saṅghadeva*) dịch đời Đông Tấn. Người nghe là chúng Tỳ-kheo; đây là bài Phật tự khởi xướng, không do ai thưa hỏi. Vấn đề rất thực tế với Tăng đoàn: khi một vị **nói lên trí mình đã chứng đắc** (tức tự xác nhận đã đắc quả [A-la-hán](/tra-cuu/a-la-han/)) thì đại chúng nên làm gì để khỏi lầm. Nhan đề <span class="han">說智經</span> <span class="hanviet-inline">(Thuyết Trí kinh)</span> — "Kinh Thuyết Trí" — chính là chỉ việc *nói lên trí đã chứng* ấy.

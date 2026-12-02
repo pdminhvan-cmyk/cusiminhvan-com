@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN117 - Đại Kinh Bốn Mươi (Mahācattārīsaka Sutta)](/blog/mn117-dai-kinh-bon-muoi-mahacattarisaka/). Khác lớn nhất: bản Pāḷi chia mỗi chi trong **năm chi đầu** (kiến, tư duy, ngữ, nghiệp, mạng) làm **hai loại** — loại hữu lậu, thuộc phần phước báo, và loại Thánh, vô lậu, siêu thế — còn bản Hán **không có** tầng siêu thế ấy, nhưng lại định nghĩa thêm năm chi sau và đặt chuỗi "chánh kiến sinh chánh chí…" ngay sau định nghĩa chánh định; kinh nói ở xứ Câu-lâu chứ không ở Xá-vệ.
 
+## Phẩm Song trên site
+
+[MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/) · [MA183 - Kinh Mã Ấp II](/blog/ma183-kinh-ma-ap-ma-ap-kinh/) · [MA184 - Kinh Ngưu Giác Sa-la Lâm](/blog/ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh/) · [MA185 - Kinh Ngưu Giác Sa-la Lâm (2)](/blog/ma185-kinh-nguu-giac-sa-la-lam/) · [MA186 - Kinh Cầu Giải](/blog/ma186-kinh-cau-giai-cau-giai-kinh/) · [MA187 - Kinh Thuyết Trí](/blog/ma187-kinh-thuyet-tri-thuyet-tri-kinh/) · [MA188 - Kinh A-di-na](/blog/ma188-kinh-a-di-na-a-di-na-kinh/) · **MA189 - Kinh Thánh Đạo** · [MA190 - Kinh Tiểu Không](/blog/ma190-kinh-tieu-khong-tieu-khong-kinh/) · [MA191 - Kinh Đại Không](/blog/ma191-kinh-dai-khong-dai-khong-kinh/)
+
+Phẩm trước, phẩm Tâm (MA172-181): bắt đầu từ [MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/), kết thúc ở [MA181 - Kinh Đa Giới](/blog/ma181-kinh-da-gioi-da-gioi-kinh/). Phẩm kế tiếp, Đại phẩm (MA192-201): bắt đầu từ [MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/).
+
 ## Bối cảnh
 
 Kinh là bài thứ ba của quyển 49 (<span class="han">聖道經第三竟</span> <span class="hanviet-inline">(thánh đạo kinh đệ tam cánh)</span>) và là bài thứ tám trong mười bài của **phẩm Song** (<span class="han">雙品</span> <span class="hanviet-inline">(song phẩm)</span>, MA182–191), phẩm thứ mười lăm của Trung A-hàm; cuối kinh ghi kinh dài 1.805 chữ (<span class="han">千八百五字</span> <span class="hanviet-inline">(thiên bát bách ngũ tự)</span>). Bản Hán do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398). Bản Việt dùng ở đây là của HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) (*Kinh Trung A-hàm*, tập III, tr. 624–629, có 11 cước chú).

@@ -44,7 +44,7 @@ Mô tả "đời ác" ở đây quen thuộc với kinh Pali: trong AN 5.79-80, 
 <span class="kinh-cite">Hán: CBETA, T09, no. 262, p. 36a14-a22 (<a href="https://cbetaonline.dila.edu.tw/zh/T0262_004" target="_blank" rel="noopener">CBETA T0262, quyển 4</a>) · Bản dịch HT. Thích Trí Tịnh (nguồn: <a href="https://daithua.com/sutra/kinh-dieu-phap-lien-hoa-pham-13-tri/" target="_blank" rel="noopener">daithua.com</a>)</span>
 </div></div>
 
-Mahāpajāpatī Gotamī là người nuôi nấng Thái tử sau khi hoàng hậu Māyā mất, và là vị Tỳ-kheo-ni đầu tiên; Luật tạng Pali (Cullavagga 10) và AN 8.51 ghi lại việc bà xin xuất gia. Chi tiết Đức Phật nhận ra "sắc buồn" của bà rất nhân bản: bà nghĩ mình bị bỏ sót. Lời đáp "Ta trước đã tổng nói tất cả Thanh văn đều được thọ ký" nhắc rằng không ai bị loại trừ - nhưng Ngài vẫn gọi tên riêng từng người. Ngay sau đó Da-du-đà-la, mẹ của [La-hầu-la](/tra-cuu/rahula/), cũng được thọ ký.
+Mahāpajāpatī Gotamī là người nuôi nấng Thái tử sau khi hoàng hậu Māyā mất, và là vị Tỳ-kheo-ni đầu tiên; Luật tạng Pali (Cullavagga 10) và AN 8.51 ghi lại việc Thánh ni xin xuất gia. Chi tiết Đức Phật nhận ra "sắc buồn" của Thánh ni rất nhân bản: Thánh ni nghĩ mình bị bỏ sót. Lời đáp "Ta trước đã tổng nói tất cả Thanh văn đều được thọ ký" nhắc rằng không ai bị loại trừ - nhưng Ngài vẫn gọi tên riêng từng người. Ngay sau đó Da-du-đà-la, mẹ của [La-hầu-la](/tra-cuu/rahula/), cũng được thọ ký.
 
 ## Mặc giáp nhẫn nhục
 

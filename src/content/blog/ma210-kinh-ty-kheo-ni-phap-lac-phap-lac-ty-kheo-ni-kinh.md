@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN44 - Tiểu Kinh Phương Quảng (Cūḷavedalla Sutta)](/blog/mn44-tieu-kinh-phuong-quang-culavedalla/). Khác lớn nhất: ở bản Hán người hỏi là **nữ** cư sĩ Tì-xá-khư (bản Pāḷi là nam cư sĩ Visākha), và cuối kinh **chính ni sư** đến trình lại với Phật để được ấn chứng, thay vì cư sĩ đi thuật lại.
 
+## Phẩm Bô-đa-lị trên site
+
+[MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/) · [MA203 - Kinh Bô-đa-lị](/blog/ma203-kinh-bo-da-li-bo-loi-da-kinh/) · [MA204 - Kinh La-ma](/blog/ma204-kinh-la-ma-la-ma-kinh/) · [MA205 - Kinh Ngũ Hạ Phần Kết](/blog/ma205-kinh-ngu-ha-phan-ket-ngu-ha-phan-ket-kinh/) · [MA206 - Kinh Tâm Uế](/blog/ma206-kinh-tam-ue-tam-ue-kinh/) · [MA207 - Kinh Tiễn Mao (1)](/blog/ma207-kinh-tien-mao-tien-mao-kinh/) · [MA208 - Kinh Tiễn Mao (2)](/blog/ma208-kinh-tien-mao-tien-mao-kinh/) · [MA209 - Kinh Tì-ma-na-tu](/blog/ma209-kinh-ti-ma-na-tu-ti-ma-na-tu-kinh/) · **MA210 - Kinh Tỳ-kheo-ni Pháp Lạc** · MA211 (chưa có bài)
+
+Phẩm trước, Đại phẩm (MA192-201): bắt đầu từ [MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/), kết thúc ở [MA201 - Kinh Trà-đế](/blog/ma201-kinh-tra-de-tra-de-kinh/). Phẩm kế tiếp, phẩm Lệ (từ MA212): bắt đầu từ [MA212 - Kinh Nhất Thiết Trí](/blog/ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh/).
+
 ## Bối cảnh
 
 Khác với bản Pāḷi (mở ở [Vương Xá](/tra-cuu/rajagaha/)), bản Hán đặt cuộc vấn đáp tại [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng Lâm](/tra-cuu/ky-vien/) (<span class="han">勝林</span>, tức Kỳ-đà Lâm), vườn [Cấp Cô Độc](/tra-cuu/anathapindika/). Người hỏi là **nữ** cư sĩ Ưu-bà-di Tì-xá-khư (<span class="han">毘舍佉優婆夷</span> <span class="hanviet-inline">(Tỳ-xá-khư Ưu-bà-di)</span>) — một khác biệt đáng chú ý, vì bản Pāḷi ghi người hỏi là **nam** cư sĩ (xem [ghi chú nhân vật](/tra-cuu/visakha/)). Người đáp là Tỳ-kheo-ni Pháp Lạc (<span class="han">法樂比丘尼</span> <span class="hanviet-inline">(Pháp Lạc Tỳ-kheo-ni)</span>) — "Pháp Lạc" là bản Hán dịch nghĩa tên [Dhammadinnā](/tra-cuu/dhammadinna/). Bản Việt do HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch; kinh nằm ở quyển 58 của Trung A-hàm, phẩm Bô-lị-đa (<span class="han">晡利多品</span> <span class="hanviet-inline">(bô lợi đa phẩm)</span>), bản Hán do Cù-đàm Tăng-già-đề-bà dịch đời Đông Tấn, cuối kinh ghi số chữ "ba nghìn lẻ bốn chín" (<span class="han">三千四十九字</span> <span class="hanviet-inline">(tam thiên tứ thập cửu tự)</span>).

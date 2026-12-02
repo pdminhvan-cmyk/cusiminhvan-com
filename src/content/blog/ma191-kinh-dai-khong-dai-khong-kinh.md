@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN122 - Kinh Đại Không (Mahāsuññata Sutta)](/blog/mn122-kinh-dai-khong-mahasunnata/). Bản Hán này gọi pháp Như Lai an trú là **ngoại không** (và nền định chỉ nêu một ví dụ bột tắm thay vì kê đủ bốn thiền như bản Pāḷi), đồng thời có thêm một đoạn hỏi – đáp riêng "vì nghĩa lợi nào Như Lai sống viễn ly".
 
+## Phẩm Song trên site
+
+[MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/) · [MA183 - Kinh Mã Ấp II](/blog/ma183-kinh-ma-ap-ma-ap-kinh/) · [MA184 - Kinh Ngưu Giác Sa-la Lâm](/blog/ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh/) · [MA185 - Kinh Ngưu Giác Sa-la Lâm (2)](/blog/ma185-kinh-nguu-giac-sa-la-lam/) · [MA186 - Kinh Cầu Giải](/blog/ma186-kinh-cau-giai-cau-giai-kinh/) · [MA187 - Kinh Thuyết Trí](/blog/ma187-kinh-thuyet-tri-thuyet-tri-kinh/) · [MA188 - Kinh A-di-na](/blog/ma188-kinh-a-di-na-a-di-na-kinh/) · [MA189 - Kinh Thánh Đạo](/blog/ma189-kinh-thanh-dao-thanh-dao-kinh/) · [MA190 - Kinh Tiểu Không](/blog/ma190-kinh-tieu-khong-tieu-khong-kinh/) · **MA191 - Kinh Đại Không**
+
+Phẩm trước, phẩm Tâm (MA172-181): bắt đầu từ [MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/), kết thúc ở [MA181 - Kinh Đa Giới](/blog/ma181-kinh-da-gioi-da-gioi-kinh/). Phẩm kế tiếp, Đại phẩm (MA192-201): bắt đầu từ [MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc <span class="han">雙品</span> (Song phẩm), quyển 49 của Trung A-hàm, bản Hán do ngài Cồ-đàm Tăng-già-đề-bà (*Gautama Saṅghadeva*) dịch đời Đông Tấn; cuối kinh ghi "<span class="han">大空第五竟</span> <span class="hanviet-inline">(Đại Không đệ ngũ cánh)</span>" cùng số chữ "<span class="han">三千六百七十八字</span> <span class="hanviet-inline">(tam thiên lục bách thất thập bát tự)</span>" (ba ngàn sáu trăm bảy mươi tám chữ). Người nghe không phải khách ngoài đến vấn đạo mà là thị giả thân cận — Tôn giả [A-nan](/tra-cuu/ananda/). Bối cảnh là quê nhà Ca-duy-la-vệ ([Kapilavatthu](/tra-cuu/kapilavatthu/)) của dòng họ [Thích-ca](/tra-cuu/sakka/), tại vườn Ni-câu-loại (Nigrodha). Sáng sớm Thế Tôn vào thành khất thực, ăn xong ghé tinh xá của người Thích tên Gia-la-sai-ma — nơi bày sẵn rất nhiều giường chõng cho đông Tỳ-kheo trú nghỉ — rồi sang tinh xá Già-la, nơi Tôn giả A-nan và nhiều Tỳ-kheo đang làm y.

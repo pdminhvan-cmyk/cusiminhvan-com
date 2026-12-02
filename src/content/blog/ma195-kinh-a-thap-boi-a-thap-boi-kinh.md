@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN70 - Kinh Kīṭāgiri](/blog/mn70-kinh-kitagiri-kitagiri/). Điểm khác lớn nhất: bản Hán phân tích **thân lạc, thân khổ, tâm lạc, tâm khổ** (bốn vế, không bàn thọ bất khổ bất lạc), còn bản Pāḷi xét **ba thọ — lạc, khổ, bất khổ bất lạc — thành sáu lời dạy**.
 
+## Đại phẩm (MA192-201) trên site
+
+[MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/) · [MA193 - Kinh Mâu-lê-phá-quần-na](/blog/ma193-kinh-mau-le-pha-quan-na-mau-le-pha-quan-na-kinh/) · [MA194 - Kinh Bạt-đà-hòa-lợi](/blog/ma194-kinh-bat-da-hoa-loi-bat-da-hoa-loi-kinh/) · **MA195 - Kinh A-thấp-bối** · [MA196 - Kinh Châu-na](/blog/ma196-kinh-chau-na-chu-na-kinh/) · [MA197 - Kinh Ưu-ba-ly](/blog/ma197-kinh-uu-ba-ly-uu-ba-ly-kinh/) · [MA198 - Kinh Điều Ngự Địa](/blog/ma198-kinh-dieu-ngu-dia-dieu-ngu-dia-kinh/) · [MA199 - Kinh Si Tuệ Địa](/blog/ma199-kinh-si-tue-dia-si-tue-dia-kinh/) · [MA200 - Kinh A-lê-tra](/blog/ma200-kinh-a-le-tra-a-le-tra-kinh/) · [MA201 - Kinh Trà-đế](/blog/ma201-kinh-tra-de-tra-de-kinh/)
+
+Phẩm trước, phẩm Song (MA182-191): bắt đầu từ [MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/), kết thúc ở [MA191 - Kinh Đại Không](/blog/ma191-kinh-dai-khong-dai-khong-kinh/). Phẩm kế tiếp, phẩm Bô-đa-lị (MA202-211): bắt đầu từ [MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc quyển 51, phẩm Đại (phẩm thứ 16) của [Trung A-hàm](/tra-cuu/kitagiri/), bản Hán <span class="han">中阿含經</span> <span class="hanviet-inline">(Trung A-hàm kinh)</span> do Tăng-già-đề-bà (Saṅghadeva) dịch đời Đông Tấn (397–398), bản Việt của HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/); cuối kinh ghi <span class="han">阿濕貝經第四竟（四千一百九十九字）</span> <span class="hanviet-inline">(A-thấp-bối kinh đệ tứ cánh (tứ thiên nhất bách cửu thập cửu tự))</span> — "Kinh A-thấp-bối, bài thứ tư, hết, bốn ngàn một trăm chín mươi chín chữ". Mở đầu, [Đức Phật](/tra-cuu/duc-phat/) đang du hành nước Ca-thi (Kāsi) cùng đại chúng Tỳ-kheo, dừng chân một nơi và đặt ra nếp sống **một ngày chỉ ăn một lần** (<span class="han">日一食</span> <span class="hanviet-inline">(nhật nhất thực)</span>), nêu ngay các lợi ích tự thân: vô vi vô cầu, không bệnh không đau, thân thể nhẹ nhàng, khí lực dồi dào, an ổn khoái lạc.
