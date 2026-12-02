@@ -37,7 +37,15 @@ draft: false
 
 **Nhóm Bảy (Sattakanipāta), 3 bài kệ, đủ trên site:** [Thig 7.1 - Thánh ni Uttarā (vị khác)](/blog/thig7-1-thanh-ni-uttara/) · [Thig 7.2 - Thánh ni Cālā](/blog/thig7-2-thanh-ni-cala/) · **Thig 7.3 - Thánh ni Upacālā**.
 
-**Các nhóm sau:** Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+**Nhóm Tám (Aṭṭhakanipāta), 1 bài kệ, đủ trên site:** [Thig 8.1 - Thánh ni Sīsūpacālā](/blog/thig8-1-thanh-ni-sisupacala/).
+
+**Nhóm Chín (Navakanipāta), 1 bài kệ, đủ trên site:** [Thig 9.1 - Thánh ni Vaḍḍhamātā](/blog/thig9-1-thanh-ni-vaddhamata/).
+
+**Nhóm Mười Một (Ekādasakanipāta), 1 bài kệ, đủ trên site:** [Thig 10.1 - Thánh ni Kisāgotamī](/blog/thig10-1-thanh-ni-kisagotami/).
+
+**Nhóm Mười Hai (Dvādasakanipāta), 1 bài kệ, đủ trên site:** [Thig 11.1 - Thánh ni Uppalavaṇṇā](/blog/thig11-1-thanh-ni-uppalavanna/).
+
+**Các nhóm sau:** Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
 
 Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
 
@@ -76,7 +84,7 @@ Pali ghi <span class="pali">"Upacālā therī"</span> ([thig7.3/pli/ms](https://
 
 ## Ý nghĩa
 
-Ma Vương lập luận rằng đã sanh ra thì nên hưởng dục. Thánh ni Upacālā lật ngược: chính vì sanh ra nên có chết, hình phạt, tai họa. Lời đáp không phủ nhận đời sống mà chỉ ra lối vượt qua. Đối chiếu [Pháp Cú 186-187](/blog/phap-cu-186-187-mua-vang-khong-thoa-duc-bac-tri-vui-doan-ai/) về dục không thể thỏa mãn. Kệ trước [Thig 7.2 - Thánh ni Cālā](/blog/thig7-2-thanh-ni-cala/); hai bài đọc chung với [Thig 3.7 - Thánh ni Selā](/blog/thig3-7-thanh-ni-sela/).
+Ma Vương lập luận rằng đã sanh ra thì nên hưởng dục. Thánh ni Upacālā lật ngược: chính vì sanh ra nên có chết, hình phạt, tai họa. Lời đáp không phủ nhận đời sống mà chỉ ra lối vượt qua. Đối chiếu [Pháp Cú 186-187](/blog/phap-cu-186-187-mua-vang-khong-thoa-duc-bac-tri-vui-doan-ai/) về dục không thể thỏa mãn. Kệ trước [Thig 7.2 - Thánh ni Cālā](/blog/thig7-2-thanh-ni-cala/); hai bài đọc chung với [Thig 3.7 - Thánh ni Selā](/blog/thig3-7-thanh-ni-sela/). Kệ kế, mở Nhóm Tám: [Thig 8.1 - Thánh ni Sīsūpacālā](/blog/thig8-1-thanh-ni-sisupacala/).
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
