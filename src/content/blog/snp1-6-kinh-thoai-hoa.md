@@ -1,0 +1,86 @@
+---
+title: "Snp 1.6 - Kinh Thoái Hóa (Kinh Tập, tiền đề thoái hóa)"
+seoTitle: "Snp 1.6 - Kinh Thoái Hóa: mười hai tiền đề thoái hóa"
+description: "Kinh Thoái Hóa (Snp 1.6): một vị Thiên nhân hỏi, đức Phật nêu từng tiền đề khiến con người thoái hóa, từ ghét Giáo Pháp đến lười biếng, rượu chè, cờ bạc."
+pubDate: 2026-12-02T10:41:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "kinh-tap", "suttanipata", "pham-ran", "pali-tang"]
+work: "Suttanipāta (Kinh Tập), Tiểu Bộ - Phẩm Rắn, kinh 6 Parābhavasutta"
+heroImage: "/images/posts/snp1-6-hero-v1.webp"
+heroAlt: "Người đàn ông giàu sang ngủ gục bên tượng Phật, một thiếu niên chắp tay - Kinh Thoái Hóa, Kinh Tập 1.6"
+faq:
+  - { q: "Kinh Thoái Hóa (Snp 1.6) kể chuyện gì?", a: "Đức Thế Tôn ngự tại Jetavana. Một vị Thiên nhân đến hỏi lần lượt về tiền đề của hạng người thoái hóa; đức Phật trả lời từng điều, vị ấy nhận biết rồi hỏi tiếp, cho đến điều thứ mười hai." }
+  - { q: "Điều thoái hóa đầu tiên là gì?", a: "Kệ 92: người có sự mong muốn Giáo Pháp là người tiến hóa, người có sự ghét bỏ Giáo Pháp là người thoái hóa. Các điều sau gồm thân cận kẻ không tốt, ưa ngủ và lười biếng, không phụng dưỡng cha mẹ già, lừa gạt, ăn ngon một mình, kiêu hãnh dòng họ, đắm say nữ sắc, rượu chè, cờ bạc." }
+  - { q: "Snp 1.6 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không ghi bản tương đương nào cho Snp 1.6. Riêng kệ 98 về phụng dưỡng cha mẹ già lặp lại gần nguyên văn ở kệ 124 của Snp 1.7 Kinh Người Hạ Tiện." }
+source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp1.6"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Thoái Hóa* (<span class="pali">Parābhavasutta</span>) là chuỗi hỏi đáp giữa một vị Thiên nhân và đức Phật. Câu hỏi lặp lại: "Tiền đề của hạng người thoái hóa là gì?" Câu trả lời mở đầu: "người có sự ghét bỏ Giáo Pháp là người thoái hóa".
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** không có bản tương đương được ghi. Trong Kinh Tập, kệ 98 trùng với kệ 124 của [Snp 1.7 - Kinh Người Hạ Tiện](/blog/snp1-7-kinh-nguoi-ha-tien/).
+
+## Mục lục Kinh Tập trên site
+
+**Phẩm Rắn (Uragavagga), 12 kinh:** [Snp 1.1 - Kinh Rắn](/blog/snp1-1-kinh-ran/) · [Snp 1.2 - Kinh Dhaniya](/blog/snp1-2-kinh-dhaniya/) · [Snp 1.3 - Kinh Sừng Tê Giác](/blog/snp1-3-kinh-sung-te-giac/) · [Snp 1.4 - Kinh Kasībhāradvāja](/blog/snp1-4-kinh-kasibharadvaja/) · [Snp 1.5 - Kinh Cunda](/blog/snp1-5-kinh-cunda/) · **Snp 1.6 - Kinh Thoái Hóa** · [Snp 1.7 - Kinh Người Hạ Tiện](/blog/snp1-7-kinh-nguoi-ha-tien/) · [Snp 1.8 - Kinh Từ Ái](/blog/snp1-8-kinh-tu-ai/) (cùng bài kệ với [Khp 9 - Kinh Lòng Từ](/blog/khp9-kinh-long-tu/)) · Snp 1.9 - Kinh Hemavata (sắp đăng) · Snp 1.10 - Kinh Āḷavaka (sắp đăng) · Snp 1.11 - Kinh Chiến Thắng (sắp đăng) · Snp 1.12 - Kinh Hiền Trí (sắp đăng).
+
+**Các phẩm sau (sắp đăng):** Tiểu Phẩm (Cūḷavagga, 14 kinh; Snp 2.1 Kinh Châu Báu cùng bài kệ với [Khp 6 - Kinh Châu Báu](/blog/khp6-kinh-chau-bau/), Snp 2.4 Kinh Điềm Lành cùng bài kệ với [Khp 5 - Kinh Điềm Lành](/blog/khp5-kinh-diem-lanh/)) · Đại Phẩm (Mahāvagga, 12 kinh) · Phẩm Nhóm Tám (Aṭṭhakavagga, 16 kinh) · Phẩm Đi Đến Bờ Kia (Pārāyanavagga). Tên phẩm và tên kinh theo bản Việt của Ngài Tỳ khưu Indacanda.
+
+Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+"Một thời đức Thế Tôn ngự tại Sāvatthi, Jetavana, tu viện của ông Anāthapiṇḍika." Lúc đêm đã khuya, một vị Thiên nhân "đã làm cho toàn bộ Jetavana rực sáng" rồi bạch hỏi bằng kệ. Cấu trúc giống [Kinh Điềm Lành (Khp 5)](/blog/khp5-kinh-diem-lanh/), nhưng đi theo chiều ngược lại: không hỏi điều đưa lên mà hỏi điều kéo xuống.
+
+## Nguyên văn
+
+Trích văn xuôi mở đầu, câu hỏi đầu tiên, rồi các câu trả lời của đức Phật (bỏ các kệ hỏi lặp lại ở giữa) và kệ kết.
+
+<div class="kinh"><div class="kinh-head">Kinh Thoái Hóa - Snp 1.6 (Parābhavasutta)</div><div class="kinh-body">
+<p class="pali">Evaṃ me sutaṃ: Ekaṃ samayaṃ bhagavā savatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. Atha kho aññatarā devatā abhikkantāya rattiyā abhikkantavaṇṇā kevalakappaṃ jetavanaṃ obhāsetvā yena bhagavā tenupasaṅkami. Upasaṅkamitvā bhagavantaṃ abhivādetvā ekamantaṃ aṭṭhāsi. Ekamantaṃ ṭhitā kho sā devatā bhagavantaṃ gāthāya ajjhabhāsi.<br/>91. Parābhavantaṃ purisaṃ mayaṃ pucchāma gotamaṃ,<br/>bhagavantaṃ puṭṭhumāgamma kiṃ parābhavato mukhaṃ.<br/>92. Suvijāno bhavaṃ hoti suvijāno parābhavo,<br/>dhammakāmo bhavaṃ hoti dhammadessī parābhavo.<br/>94. Asantassa piyā honti sante na kurute piyaṃ,<br/>asataṃ dhammaṃ roceti taṃ parābhavato mukhaṃ.<br/>96. Niddāsīlī sabhāsīlī anuṭṭhātā ca yo naro,<br/>alaso kodhapaññāṇo taṃ parābhavato mukhaṃ.<br/>98. Yo mātaraṃ vā pitaraṃ vā jiṇṇakaṃ gatayobbanaṃ,<br/>pahū santo na bharati taṃ parābhavato mukhaṃ.<br/>100. Yo brāhmaṇaṃ vā samaṇaṃ vā aññaṃ vāpi vaṇibbakaṃ,<br/>musāvādena vañceti taṃ parābhavato mukhaṃ.<br/>102. Pahūtavitto puriso sahirañño sabhojano,<br/>eko bhuñjati sādūni taṃ parābhavato mukhaṃ.<br/>104. Jātitthaddho dhanatthaddho gottatthaddho ca yo naro,<br/>saññātiṃ atimaññeti taṃ parābhavato mukhaṃ.<br/>106. Itthidhutto surādhutto akkhadhutto ca yo naro,<br/>laddhaṃ laddhaṃ vināseti taṃ parābhavato mukhaṃ.<br/>108. Sehi dārehasantuṭṭho vesiyāsu padissati,<br/>dissati paradāresu taṃ parābhavato mukhaṃ.<br/>110. Atītayobbano poso āneti timbarutthaniṃ,<br/>tassā issā na supati taṃ parābhavato mukhaṃ.<br/>112. Itthisoṇḍiṃ vikiraṇiṃ purisaṃ vāpi tādisaṃ,<br/>issariyasmiṃ ṭhāpeti taṃ parābhavato mukhaṃ.<br/>114. Appabhogo mahātaṇho khattiye jāyate kule,<br/>sodha rajjaṃ patthayati taṃ parābhavato mukhaṃ.<br/>115. Ete parābhave loke paṇḍito samavekkhiya,<br/>ariyo dassanasampanno sa lokaṃ bhajate sivanti.</p>
+<p class="viet">Tôi đã nghe như vầy: Một thời đức Thế Tôn ngự tại Sāvatthi, Jetavana, tu viện của ông Anāthapiṇḍika. Khi ấy, lúc đêm đã khuya, một vị Thiên nhân nọ với màu sắc vượt trội đã làm cho toàn bộ Jetavana rực sáng rồi đã đi đến gặp đức Thế Tôn, sau khi đến đã đảnh lễ đức Thế Tôn rồi đứng ở một bên. Đứng ở một bên, vị Thiên nhân ấy đã bạch với đức Thế Tôn bằng lời kệ rằng:</p>
+<p class="viet">91. “Chúng tôi đi đến để hỏi đức Thế Tôn, chúng tôi hỏi Gotama về hạng người thoái hóa: ‘Tiền đề của hạng người thoái hóa là gì?’”</p>
+<p class="viet">92. “Thật dễ nhận biết (thế nào) là người tiến hóa, thật dễ nhận biết (thế nào) là người thoái hóa. Người có sự mong muốn Giáo Pháp là người tiến hóa, người có sự ghét bỏ Giáo Pháp là người thoái hóa.”</p>
+<p class="viet">94. “Người này yêu mến những kẻ không tốt, không tỏ sự yêu mến những bậc tốt lành, thích thú pháp của những kẻ không tốt, việc ấy là tiền đề của hạng người thoái hóa.”</p>
+<p class="viet">96. "Người có bản tánh ưa ngủ, có bản tánh ưa tụ hội, không năng động, lười biếng, có biểu hiện giận dữ, việc ấy là tiền đề của hạng người thoái hóa.”</p>
+<p class="viet">98. “Người trong khi có khả năng mà không phụng dưỡng mẹ hoặc cha già nua, đã qua thời tuổi trẻ, việc ấy là tiền đề của hạng người thoái hóa.”</p>
+<p class="viet">100. “Người lừa gạt vị Bà-la-môn hoặc vị Sa-môn, hoặc luôn cả người nghèo khổ bằng lời dối trá, việc ấy là tiền đề của hạng người thoái hóa.”</p>
+<p class="viet">102. “Người có nhiều của cải, có vàng, có thức ăn, mà thọ dụng các vật ngon ngọt một mình, việc ấy là tiền đề của hạng người thoái hóa.”</p>
+<p class="viet">104. “Người kiêu hãnh về chủng tộc, kiêu hãnh về tài sản, kiêu hãnh về dòng họ rồi khinh khi thân quyến của mình, việc ấy là tiền đề của hạng người thoái hóa.”</p>
+<p class="viet">106. “Người đắm say đàn bà, đắm say rượu chè, đắm say cờ bạc, tiêu phí mọi thứ thu nhập, việc ấy là tiền đề của hạng người thoái hóa.”</p>
+<p class="viet">“Không vui thích với những người vợ của mình, xuất hiện nơi những gái điếm, được thấy ở những người vợ kẻ khác, việc ấy là tiền đề của hạng người thoái hóa.”</p>
+<p class="viet">110. “Người nam đã qua thời tuổi trẻ cưới về cô gái có ngực như trái cây timbaru. Gã không ngủ được do ghen tỵ với nàng, việc ấy là tiền đề của hạng người thoái hóa.”</p>
+<p class="viet">112. “Kẻ thiết lập nữ nhân tham đắm, hoang phí, hoặc ngay cả nam nhân có cùng cá tánh vào vị thế uy quyền, việc ấy là tiền đề của hạng người thoái hóa.”</p>
+<p class="viet">114. “Sanh ra ở gia tộc Sát-đế-lỵ, có ít của cải, có tham vọng lớn, kẻ ấy ước muốn quyền cai trị ở nơi này, việc ấy là tiền đề của hạng người thoái hóa.</p>
+<p class="viet">115. Bậc sáng trí, sau khi xem xét kỹ lưỡng các hạng người thoái hóa này ở thế gian, bậc thánh thiện ấy, đầy đủ nhận thức, thân cận với thế giới hạnh phúc (cõi trời).”</p>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-04.htm#06" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp1.6/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Thước đo đầu tiên (kệ 92).** "Thật dễ nhận biết (thế nào) là người tiến hóa, thật dễ nhận biết (thế nào) là người thoái hóa." Gốc của mọi điều phía sau nằm ở thái độ với Giáo Pháp: mong muốn hay ghét bỏ.
+
+**Bạn bè và tâm tánh (kệ 94, 96).** Người "yêu mến những kẻ không tốt, không tỏ sự yêu mến những bậc tốt lành". Người "có bản tánh ưa ngủ, có bản tánh ưa tụ hội, không năng động, lười biếng, có biểu hiện giận dữ".
+
+**Bổn phận gia đình (kệ 98, 102, 104).** Không phụng dưỡng "mẹ hoặc cha già nua, đã qua thời tuổi trẻ" khi có khả năng. Có của mà "thọ dụng các vật ngon ngọt một mình". Kiêu hãnh về chủng tộc, tài sản, dòng họ "rồi khinh khi thân quyến của mình".
+
+**Những thói đắm say (kệ 106-112).** Kệ 106 gom ba thói: đắm say nữ sắc, rượu chè, cờ bạc, "tiêu phí mọi thứ thu nhập". Các kệ sau nói về không chung thủy, cưới vợ quá trẻ khi đã già rồi sinh ghen, và giao quyền cho người hoang phí.
+
+**Kệ kết (kệ 115).** "Bậc sáng trí, sau khi xem xét kỹ lưỡng các hạng người thoái hóa này ở thế gian", sẽ "thân cận với thế giới hạnh phúc (cõi trời)".
+
+## Ý nghĩa
+
+Kinh này không nói về thiền định hay giải thoát, mà nói về những chỗ một đời sống bình thường bắt đầu trượt xuống: bạn xấu, lười, bất hiếu, ích kỷ, kiêu mạn, nghiện ngập. Mỗi điều đều dễ thấy, đúng như kệ 92 nói. Đọc thêm [Pháp Cú 325 về người ưa ngủ ăn nhiều](/blog/phap-cu-325-nguoi-ua-ngu-an-lon/) và [Pháp Cú 309-310 về bốn nạn của kẻ theo vợ người](/blog/phap-cu-309-310-bon-nan-cho-ke-theo-vo-nguoi/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Ngũ giới](/tra-cuu/ngu-gioi/) · [Tinh tấn](/tra-cuu/tinh-tan/) · [Nghiệp](/tra-cuu/nghiep/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-01-04.htm#06](https://tamtangpaliviet.net/VHoc/29/29-01-04.htm#06)
+- Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp1.6/pli/ms](https://suttacentral.net/snp1.6/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/snp1.6 (không có bản ghi).
