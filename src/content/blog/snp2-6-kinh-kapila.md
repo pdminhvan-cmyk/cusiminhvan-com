@@ -1,0 +1,80 @@
+---
+title: "Snp 2.6 - Kinh Kapila (Kinh Tập, Kapilasutta)"
+seoTitle: "Snp 2.6 - Kinh Kapila: tỳ khưu ô uế và Tăng hợp nhất"
+description: "Kinh Kapila (Snp 2.6): mười kệ về vị tỳ khưu thích cãi cọ, ví như hố phân khó làm sạch, và lời dạy chư tỳ khưu hợp nhất, xa lánh kẻ ác hạnh để dứt khổ đau."
+pubDate: 2026-12-02T12:41:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "kinh-tap", "suttanipata", "tieu-pham", "pali-tang"]
+work: "Suttanipata (Kinh Tập), Tiểu Bộ - Tiểu Phẩm, kinh 6 Kapilasutta"
+heroImage: "/images/posts/snp2-6-hero-v1.webp"
+heroAlt: "Con cá vàng Kapila trên thuyền giữa chư tỳ khưu - Kinh Kapila, Kinh Tập 2.6"
+faq:
+  - { q: "Kinh Kapila (Snp 2.6) dạy gì?", a: "Kinh có mười kệ (276-285). Việc hành Pháp, hành Phạm hạnh là tài sản tối thượng của người xuất gia. Nhưng vị tỳ khưu nói nhiều, thích cãi cọ, hãm hại người tu thì tự làm tăng ô nhiễm và sau khi chết bị đọa vào khổ đau. Chư tỳ khưu được dạy hãy hợp nhất, xa lánh kẻ ấy, sống chung với những vị trong sạch." }
+  - { q: "Vì sao kinh mang tên Kapila?", a: "Tên kinh không xuất hiện trong lời kệ. Truyền thống chú giải gắn kinh với chuyện tỳ khưu Kapila thời quá khứ, người khinh chê Giáo Pháp và tái sanh làm con cá vàng hôi miệng; chuyện này cũng là duyên khởi của Pháp Cú 334-337, đã có bài trên site." }
+  - { q: "Snp 2.6 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Snp 2.6 chỉ được dẫn trong Milindapañha (Mil 7.7.7). Không có bản Hán tương đương." }
+source: "Tam Tạng Pali - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp2.6"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Kapila* (<span class="pali">Kapilasutta</span>) mở bằng lý tưởng xuất gia: "Việc hành Pháp, việc hành Phạm hạnh" là "tài sản tối thượng". Phần còn lại cảnh báo về vị tỳ khưu ác hạnh và dạy Tăng chúng "hãy hợp nhất lại, hãy xa lánh kẻ ấy".
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** Milindapañha 7.7.7 (dẫn kệ). Không có bản Hán tương đương. Chuyện tỳ khưu Kapila theo chú giải: [Pháp Cú 334-337 - Con cá vàng Kapila](/blog/phap-cu-334-337-con-ca-vang-kapila/).
+
+## Mục lục Kinh Tập trên site
+
+**Phẩm Rắn (Uragavagga), 12 kinh:** [Snp 1.1 - Kinh Rắn](/blog/snp1-1-kinh-ran/) · [Snp 1.2 - Kinh Dhaniya](/blog/snp1-2-kinh-dhaniya/) · [Snp 1.3 - Kinh Sừng Tê Giác](/blog/snp1-3-kinh-sung-te-giac/) · [Snp 1.4 - Kinh Kasībhāradvāja](/blog/snp1-4-kinh-kasibharadvaja/) · [Snp 1.5 - Kinh Cunda](/blog/snp1-5-kinh-cunda/) · [Snp 1.6 - Kinh Thoái Hóa](/blog/snp1-6-kinh-thoai-hoa/) · [Snp 1.7 - Kinh Người Hạ Tiện](/blog/snp1-7-kinh-nguoi-ha-tien/) · [Snp 1.8 - Kinh Từ Ái](/blog/snp1-8-kinh-tu-ai/) (cùng bài kệ với [Khp 9 - Kinh Lòng Từ](/blog/khp9-kinh-long-tu/)) · [Snp 1.9 - Kinh Hemavata](/blog/snp1-9-kinh-hemavata/) · [Snp 1.10 - Kinh Āḷavaka](/blog/snp1-10-kinh-alavaka/) · [Snp 1.11 - Kinh Chiến Thắng](/blog/snp1-11-kinh-chien-thang/) · [Snp 1.12 - Kinh Hiền Trí](/blog/snp1-12-kinh-hien-tri/).
+
+**Tiểu Phẩm (Cūḷavagga), 14 kinh, đang đăng:** [Snp 2.1 - Kinh Châu Báu](/blog/snp2-1-kinh-chau-bau/) (cùng bài kệ với [Khp 6 - Kinh Châu Báu](/blog/khp6-kinh-chau-bau/)) · [Snp 2.2 - Kinh Mùi Tanh Hôi](/blog/snp2-2-kinh-mui-tanh-hoi/) · [Snp 2.3 - Kinh Hổ Thẹn](/blog/snp2-3-kinh-ho-then/) · [Snp 2.4 - Kinh Điềm Lành](/blog/snp2-4-kinh-diem-lanh/) (cùng bài kệ với [Khp 5 - Kinh Điềm Lành](/blog/khp5-kinh-diem-lanh/)) · [Snp 2.5 - Kinh Sūciloma](/blog/snp2-5-kinh-suciloma/) · **Snp 2.6 - Kinh Kapila** · [Snp 2.7 - Kinh Truyền Thống Bà-la-môn](/blog/snp2-7-kinh-truyen-thong-ba-la-mon/) · [Snp 2.8 - Kinh Giáo Pháp](/blog/snp2-8-kinh-giao-phap/) · Snp 2.9-2.14 (sắp đăng).
+
+**Các phẩm sau (sắp đăng):** Đại Phẩm (Mahāvagga, 12 kinh) · Phẩm Nhóm Tám (Aṭṭhakavagga, 16 kinh) · Phẩm Đi Đến Bờ Kia (Pārāyanavagga). Tên phẩm và tên kinh theo bản Việt của Ngài Tỳ khưu Indacanda.
+
+Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Kinh toàn bằng kệ (276-285), không có văn xuôi dẫn truyện. Tên Kapila đến từ truyền thống chú giải, cùng câu chuyện được kể ở [Pháp Cú 334-337](/blog/phap-cu-334-337-con-ca-vang-kapila/). Lời kệ tự nó chỉ nói về "vị tỳ khưu thích thú việc cãi cọ".
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kinh Kapila - Snp 2.6 (Kapilasutta)</div><div class="kinh-body">
+<p class="pali">276. Dhammacariyaṃ brahmacariyaṃ etadāhu vasuttamaṃ,<br/>pabbajitopi ce hoti agārasmā anagāriyaṃ.<br/>277. So ce mukharajātiko vihesābhirato mago,<br/>jīvitaṃ tassa pāpiyo rajaṃ vaḍḍheti attano.<br/>278. Kalahābhirato bhikkhu mohadhammena āvaṭo,<br/>akkhātampi na jānāti dhammaṃ buddhena desitaṃ.<br/>279. Vihesaṃ bhāvitattānaṃ avijjāya purakkhato,<br/>saṃkilesaṃ na jānāti maggaṃ nirayagāminaṃ.<br/>280. Vinipātaṃ samāpanno gabbhā gabbhaṃ tamā tamaṃ,<br/>sa ve tādisako bhikkhu pecca dukkhaṃ nigacchati.<br/>281. Gūthakūpo yathā assa sampuṇṇo gaṇavassiko,<br/>yo ca evarūpo assa dubbisodho hi sāṅgaṇo.<br/>282. Yaṃ evarūpaṃ jānātha bhikkhavo gehanissitaṃ,<br/>pāpicchaṃ pāpasaṅkappaṃ pāpa-ācāragocaraṃ.<br/>283. Sabbe samaggā hutvāna abhinibbijjayātha naṃ,<br/>kāraṇḍavaṃ niddhamatha kasambuṃ cāpakassatha.<br/>284. Tato palāpe vāhetha assamaṇe samaṇamānine,<br/>niddhamitvāna pāpicche pāpa-ācāragocare.<br/>285. Suddhā suddhehi saṃvāsaṃ kappayavho patissatā,<br/>tato samaggā nipakā dukkhassantaṃ karissathāti.<br/>Kapilasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">276. Việc hành Pháp, việc hành Phạm hạnh, các vị (Thánh nhân) đã nói việc này là tài sản tối thượng, nếu là bậc xuất gia, rời nhà sống không nhà.</p>
+<p class="viet">277. Nếu kẻ ấy có bản tánh nói nhiều, thích thú việc hãm hại (như là) loài thú, cuộc sống của kẻ ấy là xấu xa, làm gia tăng ô nhiễm cho chính mình.</p>
+<p class="viet">278. Vị tỳ khưu thích thú việc cãi cọ, bị ngăn che bởi pháp si mê, thậm chí không biết đến Giáo Pháp đã được công bố, đã được thuyết giảng bởi đức Phật.</p>
+<p class="viet">279. Trong khi hãm hại vị có bản thân đã được tu tập, (kẻ ấy) bị thúc đẩy bởi vô minh, không biết về phiền não, về con đường đưa đến địa ngục.</p>
+<p class="viet">280. (Kẻ ấy) bị đưa đến đọa xứ, từ thai bào (này) đến thai bào (khác), từ tăm tối (này) đến tăm tối (khác). Thật vậy vị tỳ khưu thuộc loại như thế ấy sau khi chết bị đọa vào khổ đau.</p>
+<p class="viet">281. Giống như hố phân đã sử dụng nhiều năm có thể bị đầy tràn, kẻ nào thuộc loại như vậy, có sự ô uế, quả khó làm cho trong sạch.</p>
+<p class="viet">282. Này các tỳ khưu, các ngươi hãy biết kẻ nào thuộc loại như vậy, thiên về cuộc sống gia đình, có ước muốn xấu xa, có suy tư xấu xa, có hành vi và nơi lai vãng xấu xa.</p>
+<p class="viet">283. Tất cả các ngươi hãy hợp nhất lại, hãy xa lánh kẻ ấy, hãy tống đi bụi bặm, và hãy lùa bỏ rác rưởi.</p>
+<p class="viet">284. Sau đó, các ngươi hãy loại bỏ các cặn bã, những kẻ không phải Sa-môn giả mạo như là Sa-môn, hãy tống đi những kẻ có ước muốn ác xấu, có hành vi và nơi lai vãng xấu xa.</p>
+<p class="viet">285. Là những người trong sạch các ngươi hãy sắp xếp việc cộng trú với những vị trong sạch, có sự tôn trọng lẫn nhau. Từ đó, có sự hợp nhất, chín chắn, các ngươi sẽ thực hiện việc chấm dứt khổ đau.</p>
+<p class="viet">Dứt Kinh Kapila.</p>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#06" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp2.6/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Tài sản tối thượng (kệ 276).** Các bậc Thánh nói "việc này là tài sản tối thượng, nếu là bậc xuất gia, rời nhà sống không nhà."
+
+**Kẻ làm hỏng đời tu (kệ 277-280).** Người "có bản tánh nói nhiều, thích thú việc hãm hại" thì "làm gia tăng ô nhiễm cho chính mình." Vị ấy "thậm chí không biết đến Giáo Pháp đã được công bố", và "từ tăm tối (này) đến tăm tối (khác)", "sau khi chết bị đọa vào khổ đau."
+
+**Hố phân (kệ 281-282).** Kẻ như vậy giống "hố phân đã sử dụng nhiều năm", "quả khó làm cho trong sạch." Dấu hiệu nhận biết: "thiên về cuộc sống gia đình, có ước muốn xấu xa, có suy tư xấu xa".
+
+**Tăng chúng hợp nhất (kệ 283-285).** "Tất cả các ngươi hãy hợp nhất lại", tống đi "những kẻ không phải Sa-môn giả mạo như là Sa-môn", rồi "hãy sắp xếp việc cộng trú với những vị trong sạch". Kết quả: "các ngươi sẽ thực hiện việc chấm dứt khổ đau."
+
+## Ý nghĩa
+
+Kinh đặt hai điều cạnh nhau: giá trị cao nhất của đời xuất gia, và sự nguy hiểm khi đời ấy bị dùng sai. Pháp Cú nói cùng ý: [khoác cà-sa mà ác hạnh](/blog/phap-cu-307-khoac-ca-sa-ma-ac-hanh/), [đầu trọc không làm nên Sa-môn](/blog/phap-cu-264-265-dau-troc-khong-lam-nen-sa-mon/). Lời dạy sống chung với người trong sạch nối với [Kinh Hổ Thẹn](/blog/snp2-3-kinh-ho-then/) về bạn đạo và với khái niệm [thiện tri thức](/tra-cuu/thien-tri-thuc/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Thiện tri thức](/tra-cuu/thien-tri-thuc/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-02-01.htm](https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#06)
+- Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp2.6/pli/ms](https://suttacentral.net/snp2.6/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/snp2.6 (mil7.7.7).

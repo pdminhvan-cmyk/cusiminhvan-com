@@ -13,14 +13,14 @@ faq:
   - { q: "Kinh Phạm Ba-la-diên (MA156) nói về điều gì?", a: "Nhiều Bà-la-môn nước Câu-sa-la hỏi Phật nay còn ai học pháp Bà-la-môn xưa không. Phật đáp là không còn, rồi nói bài kệ kể lối sống của Bà-la-môn thời xưa và sự suy đồi về sau." }
   - { q: "Bà-la-môn thời xưa sống thế nào theo bài kệ?", a: "Theo bài kệ, họ tự chế ngự, bỏ năm dục, giữ phạm hạnh bốn mươi tám năm, không tích của cải, xin ăn theo pháp, và khi lập trai thí thì không giết bò, vì xem bò như cha mẹ, anh em." }
   - { q: "Vì sao pháp xưa bị vượt bỏ?", a: "Bài kệ kể họ thấy của cải, vợ đẹp, xe ngựa của vua rồi sinh tham, soạn ra lối tế lễ, khuyên vua bày tế voi, tế ngựa, giết vô số bò để được của. Từ đó pháp xưa suy thoái." }
-  - { q: "MA156 có kinh tương đương bên Pāḷi không?", a: "Theo /api/parallels của SuttaCentral, MA156 tương đương Snp2.7 trong Kinh Tập. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
+  - { q: "MA156 có kinh tương đương bên Pāḷi không?", a: "Theo /api/parallels của SuttaCentral, MA156 tương đương Snp 2.7 trong Kinh Tập (Kinh Truyền Thống Bà-la-môn, đã có bài trên site). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 39, kinh số 156 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">梵波羅延經</span> <span class="hanviet-inline">(phạm ba la diên kinh)</span> (*Kinh Phạm Ba-la-diên*). Các Bà-la-môn nước Câu-sa-la hỏi Phật: nay còn ai học pháp Bà-la-môn xưa không? Phật đáp không còn, và nói một bài kệ dài: Bà-la-môn xưa giữ phạm hạnh, không tích của, không giết bò khi lập trai thí; về sau ham của cải, bày tế lễ giết hại. Nghe xong, họ xin quy y.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi MA156 tương đương [Snp2.7](https://suttacentral.net/snp2.7) (Kinh Tập). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi MA156 tương đương [Snp 2.7 - Kinh Truyền Thống Bà-la-môn](/blog/snp2-7-kinh-truyen-thong-ba-la-mon/) (Kinh Tập; bản Việt Ngài Tỳ khưu Indacanda). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
 ## Phẩm Phạm Chí (phần sau) trên site
 
@@ -142,7 +142,7 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 ## Đối chiếu các tạng
 
-- **Theo SuttaCentral:** /api/parallels ghi MA156 tương đương [Snp2.7](https://suttacentral.net/snp2.7) (Kinh Tập). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
+- **Theo SuttaCentral:** /api/parallels ghi MA156 tương đương [Snp 2.7 - Kinh Truyền Thống Bà-la-môn](/blog/snp2-7-kinh-truyen-thong-ba-la-mon/) (Kinh Tập; bản Việt Ngài Tỳ khưu Indacanda). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
 ## Tra cứu trong bài
 
