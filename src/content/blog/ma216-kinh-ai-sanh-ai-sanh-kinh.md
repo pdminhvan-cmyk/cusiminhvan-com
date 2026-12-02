@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN87 - Kinh Ái Sanh (Piyajātika Sutta)](/blog/mn87-kinh-ai-sanh-piyajatika/). Bản Hán gọn hơn hẳn: người mở đầu là **Bà-la-môn** (bản Pāḷi là một gia chủ), chỉ **ba** ví dụ phát cuồng (Pāḷi năm) và **ba** vòng vấn đáp (Pāḷi năm), và cuối kinh nhà vua **trực tiếp xin quy y làm Ưu-bà-tắc** thay vì ba lần đảnh lễ như bản Pāḷi.
 
+## Phẩm Lệ trên site
+
+[MA212 - Kinh Nhất Thiết Trí](/blog/ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh/) · [MA213 - Kinh Pháp Trang Nghiêm](/blog/ma213-kinh-phap-trang-nghiem/) · [MA214 - Kinh Tì-ha-đề](/blog/ma214-kinh-ti-ha-de-ti-ha-de-kinh/) · [MA215 - Kinh Đệ Nhất Đắc](/blog/ma215-kinh-de-nhat-dac-de-nhat-dac-kinh/) · **MA216 - Kinh Ái Sanh** · [MA217 - Kinh Bát Thành](/blog/ma217-kinh-bat-thanh-bat-thanh-kinh/) · [MA218 - Kinh A-na-luật-đà (1)](/blog/ma218-kinh-a-na-luat-da-1-a-na-luat-da-kinh/) · [MA219 - Kinh A-na-luật-đà (2)](/blog/ma219-kinh-a-na-luat-da-2-a-na-luat-da-kinh/) · MA220 (chưa có bài) · [MA221 - Kinh Tiễn Dụ](/blog/ma221-kinh-tien-du-tien-du-kinh/) · MA222 (chưa có bài)
+
+Phẩm trước, phẩm Bô-đa-lị (MA202-211): bắt đầu từ [MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/), kết thúc ở [MA211 - Kinh Đại Câu-hi-la](/blog/ma211-kinh-dai-cau-hi-la-dai-cau-hi-la-kinh/). Phẩm Lệ là phẩm cuối của Trung A-hàm; xem toàn bộ ở [mục lục Trung A-hàm](/trung-a-ham/).
+
 ## Bối cảnh
 
 Kinh thuộc **Trung A-hàm, quyển 60, phẩm Lệ (<span class="han">例品</span> <span class="hanviet-inline">(lệ phẩm)</span>), bài số 216**, nhan đề chữ Hán <span class="han">愛生經</span> <span class="hanviet-inline">(ái sinh kinh)</span> (Ái Sanh kinh — "sinh ra từ cái thương"), do Tam tạng Cù-đàm Tăng-già-đề-bà (Gautama Saṅghadeva) dịch đời Đông Tấn (397–398). Bản Hán ghi số chữ ở cuối: <span class="han">一千六百七十八字</span> <span class="hanviet-inline">(nhất thiên lục bách thất thập bát tự)</span> (một ngàn sáu trăm bảy mươi tám chữ).

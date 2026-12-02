@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN88 — Kinh Bàhitika](/blog/mn88-kinh-bahitika-bahitika/). Bản Pāḷi xét cả **ba cửa thân – khẩu – ý** bằng bậc thang năm nấc và khép bằng lời Phật khen vua có phước; bản Hán chỉ bàn **thân hành**, dựng bậc thang ba nấc kèm đoạn "biết như thật" bốn tầng, và kết bằng việc Phật **dẫm chân lên tấm y** rồi xác nhận lời A-nan.
 
+## Phẩm Lệ trên site
+
+[MA212 - Kinh Nhất Thiết Trí](/blog/ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh/) · [MA213 - Kinh Pháp Trang Nghiêm](/blog/ma213-kinh-phap-trang-nghiem/) · **MA214 - Kinh Tì-ha-đề** · [MA215 - Kinh Đệ Nhất Đắc](/blog/ma215-kinh-de-nhat-dac-de-nhat-dac-kinh/) · [MA216 - Kinh Ái Sanh](/blog/ma216-kinh-ai-sanh-ai-sanh-kinh/) · [MA217 - Kinh Bát Thành](/blog/ma217-kinh-bat-thanh-bat-thanh-kinh/) · [MA218 - Kinh A-na-luật-đà (1)](/blog/ma218-kinh-a-na-luat-da-1-a-na-luat-da-kinh/) · [MA219 - Kinh A-na-luật-đà (2)](/blog/ma219-kinh-a-na-luat-da-2-a-na-luat-da-kinh/) · MA220 (chưa có bài) · [MA221 - Kinh Tiễn Dụ](/blog/ma221-kinh-tien-du-tien-du-kinh/) · MA222 (chưa có bài)
+
+Phẩm trước, phẩm Bô-đa-lị (MA202-211): bắt đầu từ [MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/), kết thúc ở [MA211 - Kinh Đại Câu-hi-la](/blog/ma211-kinh-dai-cau-hi-la-dai-cau-hi-la-kinh/). Phẩm Lệ là phẩm cuối của Trung A-hàm; xem toàn bộ ở [mục lục Trung A-hàm](/trung-a-ham/).
+
 ## Bối cảnh
 
 Kinh thuộc phẩm **Lệ** (<span class="han">例品</span> <span class="hanviet-inline">(lệ phẩm)</span>, chương 18) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">鞞訶提經第三竟（二千五百九十一字）</span> <span class="hanviet-inline">(bệ ha đề kinh đệ tam cánh (nhị thiên ngũ bách cửu thập nhất tự))</span> — "hết Kinh Tì-ha-đề, bài thứ ba (2.591 chữ)". Tên kinh <span class="han">鞞訶提</span> <span class="hanviet-inline">(bệ ha đề)</span> (*tì-ha-đề*, Pāḷi *bāhitika*) là tên tấm vải quý mà vua cúng dường ở cuối bài — cũng là nhan đề bản Pāḷi tương đương.

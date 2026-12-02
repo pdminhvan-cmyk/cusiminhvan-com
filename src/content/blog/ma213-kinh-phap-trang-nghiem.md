@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN89 — Kinh Pháp Trang Nghiêm](/blog/mn89-kinh-phap-trang-nghiem/). Khác lớn nhất: bản Hán không có điều "hòa hợp như sữa với nước" mà có điều "tỳ-kheo hoàn tục cũng không nói xấu Phật, Pháp, Tăng", kể người trí đến vấn nạn theo bốn kết cục, và kết kinh có A-nan triệu tập chư Tăng.
 
+## Phẩm Lệ trên site
+
+[MA212 - Kinh Nhất Thiết Trí](/blog/ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh/) · **MA213 - Kinh Pháp Trang Nghiêm** · [MA214 - Kinh Tì-ha-đề](/blog/ma214-kinh-ti-ha-de-ti-ha-de-kinh/) · [MA215 - Kinh Đệ Nhất Đắc](/blog/ma215-kinh-de-nhat-dac-de-nhat-dac-kinh/) · [MA216 - Kinh Ái Sanh](/blog/ma216-kinh-ai-sanh-ai-sanh-kinh/) · [MA217 - Kinh Bát Thành](/blog/ma217-kinh-bat-thanh-bat-thanh-kinh/) · [MA218 - Kinh A-na-luật-đà (1)](/blog/ma218-kinh-a-na-luat-da-1-a-na-luat-da-kinh/) · [MA219 - Kinh A-na-luật-đà (2)](/blog/ma219-kinh-a-na-luat-da-2-a-na-luat-da-kinh/) · MA220 (chưa có bài) · [MA221 - Kinh Tiễn Dụ](/blog/ma221-kinh-tien-du-tien-du-kinh/) · MA222 (chưa có bài)
+
+Phẩm trước, phẩm Bô-đa-lị (MA202-211): bắt đầu từ [MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/), kết thúc ở [MA211 - Kinh Đại Câu-hi-la](/blog/ma211-kinh-dai-cau-hi-la-dai-cau-hi-la-kinh/). Phẩm Lệ là phẩm cuối của Trung A-hàm; xem toàn bộ ở [mục lục Trung A-hàm](/trung-a-ham/).
+
 ## Bối cảnh
 
 Kinh thuộc phẩm thứ 18 của Trung A-hàm, phẩm <span class="han">例品</span> (Lệ phẩm), do Cù-đàm Tăng-già-đề-bà (<span class="han">僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398). Dòng cuối bản Hán ghi <span class="han">法莊嚴經第二竟（三千三十七字）</span> <span class="hanviet-inline">(Pháp Trang Nghiêm kinh đệ nhị cánh (tam thiên tam thập thất tự))</span> — "hết Kinh Pháp Trang Nghiêm, bài thứ hai (3.037 chữ)". Bản Việt là của HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/).
