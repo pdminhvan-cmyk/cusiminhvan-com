@@ -51,7 +51,11 @@ draft: false
 
 **Nhóm Ba Mươi (Tiṁsanipāta), 1 bài kệ, đủ trên site:** [Thig 14.1 - Thánh ni Subhā (vườn xoài Jīvaka)](/blog/thig14-1-thanh-ni-subha-jivakambavanika/).
 
-**Các nhóm sau:** Nhóm Bốn Mươi (1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+**Nhóm Bốn Mươi (Cattālīsanipāta), 1 bài kệ, đủ trên site:** [Thig 15.1 - Thánh ni Isidāsī](/blog/thig15-1-thanh-ni-isidasi/).
+
+**Nhóm Lớn (Mahānipāta), 1 bài kệ, đủ trên site:** [Thig 16.1 - Thánh ni Sumedhā](/blog/thig16-1-thanh-ni-sumedha/).
+
+Trưởng Lão Ni Kệ đã đủ 73 bài kệ trên site, theo thứ tự nhóm của SuttaCentral.
 
 Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
 
