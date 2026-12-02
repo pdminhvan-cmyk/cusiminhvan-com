@@ -1,0 +1,68 @@
+---
+title: "Thig 1.6 - Kệ Thánh Ni Dhīrā (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 1.6 - Thánh ni Dhīrā: chạm đến sự tịch diệt"
+description: "Thig 1.6, kệ Thánh ni Dhīrā: hãy chạm đến sự tịch diệt, sự tịnh lặng của các tưởng, thành tựu Niết Bàn vô thượng. Pāḷi, bản Việt Ngài Tỳ khưu Indacanda."
+pubDate: 2026-12-01T23:31:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 6"
+heroImage: "/images/posts/thig1-6-hero-v1.webp"
+heroAlt: "Người nữ chắp tay trước Đức Phật dưới cội cây - Thig 1.6, kệ Thánh ni Dhīrā"
+faq:
+  - { q: "Kệ Thig 1.6 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: Này Dhīrā, cô hãy chạm đến sự tịch diệt, sự tịnh lặng của các tưởng, sự an lạc; hãy thành tựu Niết Bàn vô thượng, sự lặng yên của các điều ràng buộc." }
+  - { q: "Chữ tịch diệt trong kệ ứng với câu Pāḷi nào?", a: "Câu Pāḷi là Dhīre nirodhaṁ phusehi; bản Việt dịch là Này Dhīrā, cô hãy chạm đến sự tịch diệt." }
+  - { q: "Thig 1.6 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.6." }
+source: "SuttaCentral - Therīgāthā 1.6 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Kệ thứ sáu của *Trưởng Lão Ni Kệ* là của Thánh ni Dhīrā: chạm đến sự tịch diệt, "sự tịnh lặng của các tưởng, sự an lạc", thành tựu Niết Bàn vô thượng.
+
+> 📜 **Kinh tương đương (theo SuttaCentral):** /api/parallels không ghi bản tương đương nào.
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · [Thig 1.5 - Thánh ni Tissā (vị khác)](/blog/thig1-5-thanh-ni-tissa-vi-khac/) · **Thig 1.6 - Thánh ni Dhīrā** · [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/) · [Thig 1.8 - Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/) · Thig 1.9 - Bhadrā · Thig 1.10 - Upasamā · Thig 1.11 - Muttā (vị khác) · Thig 1.12 - Dhammadinnā · Thig 1.13 - Visākhā · Thig 1.14 - Sumanā · Thig 1.15 - Uttarā · Thig 1.16 - Sumanā xuất gia lúc già · Thig 1.17 - Dhammā · Thig 1.18 - Saṅghā (Thig 1.9-1.18 chưa có bài).
+
+**Các nhóm sau:** Nhóm Hai (10 bài) · Nhóm Ba (8) · Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Bản Việt ghi: "Trưởng lão ni Dhīrā đã nói lời kệ như thế" ([thig1.6/vi/indacanda](https://suttacentral.net/thig1.6/vi/indacanda)). Bản Pāḷi Mahāsaṅgīti chỉ ghi gọn dòng kết <span class="pali">"… Dhīrā therī …."</span> ([thig1.6/pli/ms](https://suttacentral.net/thig1.6/pli/ms)).
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Dhīrā - Thig 1.6 (Dhīrātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Dhīre nirodhaṁ phusehi,<br/>Saññāvūpasamaṁ sukhaṁ;<br/>Ārādhayāhi nibbānaṁ,<br/>Yogakkhemamanuttaran”ti.<br/>… Dhīrā therī ….</p>
+<p class="viet">“Này Dhīrā, cô hãy chạm đến sự tịch diệt, sự tịnh lặng của các tưởng, sự an lạc; hãy thành tựu Niết Bàn vô thượng, sự lặng yên của các điều ràng buộc.”</p>
+<p class="viet">Trưởng lão ni Dhīrā đã nói lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Dhīrā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.6/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.6/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Chạm đến sự tịch diệt.** <span class="pali">"Dhīre nirodhaṁ phusehi"</span>, bản Việt: "Này Dhīrā, cô hãy chạm đến sự tịch diệt". Chữ chạm cho thấy đây là điều tự thân chứng nghiệm, không chỉ là ý niệm.
+
+**Tưởng lặng yên, an lạc.** "sự tịnh lặng của các tưởng, sự an lạc" (<span class="pali">"Saññāvūpasamaṁ sukhaṁ"</span>). An lạc ở đây đến từ chỗ lặng yên, không phải từ chỗ có thêm.
+
+**Niết Bàn vô thượng.** "hãy thành tựu Niết Bàn vô thượng, sự lặng yên của các điều ràng buộc" (<span class="pali">"Ārādhayāhi nibbānaṁ"</span>, <span class="pali">"Yogakkhemamanuttaran"</span>). Chữ ràng buộc lại xuất hiện như ở Thig 1.2 và 1.4; xem mục [Niết Bàn](/tra-cuu/niet-ban/).
+
+## Ý nghĩa
+
+Sau lời giục đừng lỡ thời cơ ở [Thig 1.5](/blog/thig1-5-thanh-ni-tissa-vi-khac/), kệ của Thánh ni Dhīrā chỉ thẳng đích đến: tịch diệt, an lạc, Niết Bàn. Đọc tiếp [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/), hoặc xem [Pháp Cú 203: Niết Bàn lạc tối thượng](/blog/phap-cu-203-doi-an-benh-toi-thuong-niet-ban-lac-toi-thuong/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Niết Bàn](/tra-cuu/niet-ban/) · [A-la-hán](/tra-cuu/a-la-han/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig1.6/pli/ms](https://suttacentral.net/thig1.6/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig1.6/vi/indacanda](https://suttacentral.net/thig1.6/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig1.6 → không có.

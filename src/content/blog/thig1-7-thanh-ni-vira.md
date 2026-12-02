@@ -1,0 +1,68 @@
+---
+title: "Thig 1.7 - Kệ Thánh Ni Vīrā (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 1.7 - Thánh ni Vīrā: thắng Ma Vương cùng quân binh"
+description: "Thig 1.7, kệ Thánh ni Vīrā: tinh tấn với các Pháp, các căn đã tu tập, chiến thắng Ma Vương, mang thân cuối cùng. Pāḷi, bản Việt Ngài Tỳ khưu Indacanda."
+pubDate: 2026-12-01T23:32:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 7"
+heroImage: "/images/posts/thig1-7-hero-v1.webp"
+heroAlt: "Đức Phật ngồi thiền dưới cội bồ-đề bên cánh đồng - Thig 1.7, kệ Thánh ni Vīrā"
+faq:
+  - { q: "Kệ Thig 1.7 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: Này Vīrā, vị tỳ khưu ni có các căn đã được tu tập, cô hãy tinh tấn với các Pháp, hãy duy trì thân xác cuối cùng sau khi chiến thắng Ma Vương cùng với quân binh." }
+  - { q: "Thân xác cuối cùng nghĩa là gì?", a: "Câu Pāḷi là Dhāreti antimaṁ dehaṁ. Người đã thắng Ma Vương không còn tái sinh, nên thân hiện tại là thân sau cùng." }
+  - { q: "Thig 1.7 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.7." }
+source: "SuttaCentral - Therīgāthā 1.7 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Kệ thứ bảy của *Trưởng Lão Ni Kệ* là của Thánh ni Vīrā: tinh tấn với các Pháp, "sau khi chiến thắng Ma Vương cùng với quân binh", mang thân sau cùng.
+
+> 📜 **Kinh tương đương (theo SuttaCentral):** /api/parallels không ghi bản tương đương nào.
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · [Thig 1.5 - Thánh ni Tissā (vị khác)](/blog/thig1-5-thanh-ni-tissa-vi-khac/) · [Thig 1.6 - Thánh ni Dhīrā](/blog/thig1-6-thanh-ni-dhira/) · **Thig 1.7 - Thánh ni Vīrā** · [Thig 1.8 - Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/) · Thig 1.9 - Bhadrā · Thig 1.10 - Upasamā · Thig 1.11 - Muttā (vị khác) · Thig 1.12 - Dhammadinnā · Thig 1.13 - Visākhā · Thig 1.14 - Sumanā · Thig 1.15 - Uttarā · Thig 1.16 - Sumanā xuất gia lúc già · Thig 1.17 - Dhammā · Thig 1.18 - Saṅghā (Thig 1.9-1.18 chưa có bài).
+
+**Các nhóm sau:** Nhóm Hai (10 bài) · Nhóm Ba (8) · Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Bản Việt ghi: "Trưởng lão ni Vīrā đã nói lời kệ như thế" ([thig1.7/vi/indacanda](https://suttacentral.net/thig1.7/vi/indacanda)). Bản Pāḷi Mahāsaṅgīti chỉ ghi gọn dòng kết <span class="pali">"… Vīrā therī …."</span> ([thig1.7/pli/ms](https://suttacentral.net/thig1.7/pli/ms)).
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Vīrā - Thig 1.7 (Vīrātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Vīrā vīrehi dhammehi,<br/>bhikkhunī bhāvitindriyā;<br/>Dhāreti antimaṁ dehaṁ,<br/>jetvā māraṁ savāhinin”ti.<br/>… Vīrā therī ….</p>
+<p class="viet">“Này Vīrā, vị tỳ khưu ni có các căn đã được tu tập, cô hãy tinh tấn với các Pháp, hãy duy trì thân xác cuối cùng sau khi chiến thắng Ma Vương cùng với quân binh.”</p>
+<p class="viet">Trưởng lão ni Vīrā đã nói lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Vīrā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.7/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.7/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Tinh tấn với các Pháp.** <span class="pali">"Vīrā vīrehi dhammehi"</span>, bản Việt: "cô hãy tinh tấn với các Pháp". Tên vị Ni và chữ <span class="pali">vīrehi</span> đứng cạnh nhau: lời kệ chơi chữ trên chính tên, như kệ Thig 1.2. Xem mục [tinh tấn](/tra-cuu/tinh-tan/).
+
+**Các căn đã tu tập.** <span class="pali">"bhikkhunī bhāvitindriyā"</span>, bản Việt: "vị tỳ khưu ni có các căn đã được tu tập". Các [căn](/tra-cuu/ngu-can/) đã được tu tập là nền để đi trọn con đường.
+
+**Thắng Ma Vương, mang thân cuối cùng.** "hãy duy trì thân xác cuối cùng sau khi chiến thắng Ma Vương cùng với quân binh" (<span class="pali">"jetvā māraṁ savāhinin"</span>). Thắng [Ma Vương](/tra-cuu/ma-vuong/) thì không còn tái sinh; thân này là thân sau cùng.
+
+## Ý nghĩa
+
+[Thig 1.6](/blog/thig1-6-thanh-ni-dhira/) chỉ đích đến là Niết Bàn; Thig 1.7 nói sức lực để tới đó: tinh tấn, tu tập các căn, thắng Ma Vương. Đọc tiếp [Thig 1.8 - Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/), hoặc xem [Pháp Cú 112: một ngày tinh tấn hơn trăm năm lười biếng](/blog/phap-cu-112-mot-ngay-tinh-tan-hon-tram-nam-luoi-bieng/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Tinh tấn](/tra-cuu/tinh-tan/) · [Ngũ căn](/tra-cuu/ngu-can/) · [Ma Vương](/tra-cuu/ma-vuong/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig1.7/pli/ms](https://suttacentral.net/thig1.7/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig1.7/vi/indacanda](https://suttacentral.net/thig1.7/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig1.7 → không có.

@@ -1,0 +1,68 @@
+---
+title: "Thig 1.5 - Kệ Thánh Ni Tissā (vị khác) (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 1.5 - Thánh ni Tissā (vị khác): chớ để thời cơ qua"
+description: "Thig 1.5, kệ một vị Thánh ni Tissā khác: hãy gắn bó với các Pháp, chớ để thời cơ vuột qua. Pāḷi, bản Việt Ngài Tỳ khưu Indacanda, đối chiếu Pháp Cú 315."
+pubDate: 2026-12-01T23:30:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 5"
+heroImage: "/images/posts/thig1-5-hero-v1.webp"
+heroAlt: "Người nữ quỳ lễ trước tượng Phật bên hiên làng ven sông - Thig 1.5, kệ Thánh ni Tissā (vị khác)"
+faq:
+  - { q: "Kệ Thig 1.5 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: Này Tissā, cô hãy gắn bó với các Pháp, chớ để thời cơ vuột khỏi cô. Bởi vì những kẻ để thời cơ qua đi, bị đọa vào địa ngục, chúng sầu muộn." }
+  - { q: "Thig 1.5 khác Thig 1.4 thế nào?", a: "Cả hai đều mang tên Tissā. Tên Pāḷi của Thig 1.5 là Aññatarātissātherīgāthā, dòng kết ghi Aññatarā tissā therī, tức một vị Thánh ni Tissā khác với vị ở Thig 1.4." }
+  - { q: "Thig 1.5 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral: Pháp Cú 315 (có bài trên site), Trưởng Lão Tăng Kệ Thag 17.2, Udānavarga 5, Pháp Cú Gāndhārī 97, Pháp Cú Patna 216 và Hán tạng T210, T212, T213. Các bản ngoài Pháp Cú 315 chưa có bài trên site." }
+source: "SuttaCentral - Therīgāthā 1.5 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Kệ thứ năm của *Trưởng Lão Ni Kệ* thuộc về một vị Thánh ni Tissā khác: hãy gắn bó với các Pháp, vì người để lỡ thời cơ thì "bị đọa vào địa ngục, chúng sầu muộn".
+
+> 📜 **Kinh tương đương (theo SuttaCentral):** [Pháp Cú 315](/blog/phap-cu-315-phong-ho-minh-nhu-thanh-bien-thuy/); Thag 17.2 (Trưởng Lão Tăng Kệ), Udānavarga 5, Pháp Cú Gāndhārī 97, Pháp Cú Patna 216, Hán tạng T210.30, T212.6, T213.5 (chưa có bài trên site, không đặt link).
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · **Thig 1.5 - Thánh ni Tissā (vị khác)** · [Thig 1.6 - Thánh ni Dhīrā](/blog/thig1-6-thanh-ni-dhira/) · [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/) · [Thig 1.8 - Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/) · Thig 1.9 - Bhadrā · Thig 1.10 - Upasamā · Thig 1.11 - Muttā (vị khác) · Thig 1.12 - Dhammadinnā · Thig 1.13 - Visākhā · Thig 1.14 - Sumanā · Thig 1.15 - Uttarā · Thig 1.16 - Sumanā xuất gia lúc già · Thig 1.17 - Dhammā · Thig 1.18 - Saṅghā (Thig 1.9-1.18 chưa có bài).
+
+**Các nhóm sau:** Nhóm Hai (10 bài) · Nhóm Ba (8) · Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Bản Pāḷi đặt tên kệ là <span class="pali">Aññatarātissātherīgāthā</span> và kết bằng <span class="pali">"Aññatarā tissā therī"</span> ([thig1.5/pli/ms](https://suttacentral.net/thig1.5/pli/ms)): một vị Tissā khác, không phải vị ở [Thig 1.4](/blog/thig1-4-thanh-ni-tissa/). Bản Việt ghi: "Trưởng lão ni Tissā đã nói lời kệ như thế" ([thig1.5/vi/indacanda](https://suttacentral.net/thig1.5/vi/indacanda)).
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Tissā (vị khác) - Thig 1.5 (Aññatarātissātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Tisse yuñjassu dhammehi,<br/>khaṇo taṁ mā upaccagā;<br/>Khaṇātītā hi socanti,<br/>nirayamhi samappitā”ti.<br/>… Aññatarā tissā therī ….</p>
+<p class="viet">“Này Tissā, cô hãy gắn bó với các Pháp, chớ để thời cơ vuột khỏi cô. Bởi vì những kẻ để thời cơ qua đi, bị đọa vào địa ngục, chúng sầu muộn.”</p>
+<p class="viet">Trưởng lão ni Tissā đã nói lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Tissā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.5/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.5/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Gắn bó với các Pháp.** <span class="pali">"Tisse yuñjassu dhammehi"</span>, bản Việt: "Này Tissā, cô hãy gắn bó với các Pháp". Lời dạy gọi thẳng tên vị Ni, như các kệ trước trong Nhóm Một.
+
+**Chớ để thời cơ vuột qua.** "chớ để thời cơ vuột khỏi cô" (<span class="pali">"khaṇo taṁ mā upaccagā"</span>). Thời cơ ở đây là dịp được gặp Pháp và tu tập; qua rồi thì khó tìm lại.
+
+**Người lỡ thời cơ sầu muộn.** "Bởi vì những kẻ để thời cơ qua đi, bị đọa vào địa ngục, chúng sầu muộn" (<span class="pali">"Khaṇātītā hi socanti"</span>, <span class="pali">"nirayamhi samappitā"</span>). SuttaCentral xếp kệ này tương đương với [Pháp Cú 315](/blog/phap-cu-315-phong-ho-minh-nhu-thanh-bien-thuy/) trong phẩm Địa Ngục; xem thêm mục [địa ngục](/tra-cuu/dia-nguc/).
+
+## Ý nghĩa
+
+Thig 1.4 dạy học tập không ngừng, Thig 1.5 nhấn vào thời gian: tu ngay khi còn cơ hội. Đọc tiếp [Thig 1.6 - Thánh ni Dhīrā](/blog/thig1-6-thanh-ni-dhira/), hoặc xem [Pháp Cú 112: một ngày tinh tấn hơn trăm năm lười biếng](/blog/phap-cu-112-mot-ngay-tinh-tan-hon-tram-nam-luoi-bieng/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Địa ngục](/tra-cuu/dia-nguc/) · [Tinh tấn](/tra-cuu/tinh-tan/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig1.5/pli/ms](https://suttacentral.net/thig1.5/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig1.5/vi/indacanda](https://suttacentral.net/thig1.5/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig1.5 → dhp315 (có bài), thag17.2, uv5, gdhp97, pdhp216, t210.30, t212.6, t213.5 (chưa có bài trên site).
