@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN90 - Kinh Kaṇṇakatthala](/blog/mn90-kinh-kannakatthala-kannakatthala/). Bản Hán thêm cảnh Phật dời sang ngôi nhà hướng Đông để vua gõ cửa, và tách câu hỏi giai cấp thành nhiều vế hơn (có cả ví dụ bốn sự chế ngự voi–ngựa–bò–người mà bản Pāḷi không có).
 
+## Phẩm Lệ trên site
+
+**MA212 - Kinh Nhất Thiết Trí** · [MA213 - Kinh Pháp Trang Nghiêm](/blog/ma213-kinh-phap-trang-nghiem/) · [MA214 - Kinh Tì-ha-đề](/blog/ma214-kinh-ti-ha-de-ti-ha-de-kinh/) · [MA215 - Kinh Đệ Nhất Đắc](/blog/ma215-kinh-de-nhat-dac-de-nhat-dac-kinh/) · [MA216 - Kinh Ái Sanh](/blog/ma216-kinh-ai-sanh-ai-sanh-kinh/) · [MA217 - Kinh Bát Thành](/blog/ma217-kinh-bat-thanh-bat-thanh-kinh/) · [MA218 - Kinh A-na-luật-đà (1)](/blog/ma218-kinh-a-na-luat-da-1-a-na-luat-da-kinh/) · [MA219 - Kinh A-na-luật-đà (2)](/blog/ma219-kinh-a-na-luat-da-2-a-na-luat-da-kinh/) · MA220 (chưa có bài) · [MA221 - Kinh Tiễn Dụ](/blog/ma221-kinh-tien-du-tien-du-kinh/) · MA222 (chưa có bài)
+
+Phẩm trước, phẩm Bô-đa-lị (MA202-211): bắt đầu từ [MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/), kết thúc ở [MA211 - Kinh Đại Câu-hi-la](/blog/ma211-kinh-dai-cau-hi-la-dai-cau-hi-la-kinh/). Phẩm Lệ là phẩm cuối của Trung A-hàm; xem toàn bộ ở [mục lục Trung A-hàm](/trung-a-ham/).
+
 ## Bối cảnh
 
 Kinh mở ra tại nước Uất-đầu-tùy-nhã, trong **rừng Phổ cức thích** (<span class="han">普棘刺林</span> <span class="hanviet-inline">(phổ cức thích lâm)</span>). [Vua Ba-tư-nặc](/tra-cuu/pasenadi/) (<span class="han">波斯匿</span>, Pasenadi) nước Câu-tát-la nghe tin [Sa-môn](/tra-cuu/sa-mon/) Cù-đàm đang trú ở đó, liền sai người đến thăm hỏi và báo trước sẽ tới hầu. Đây là bài mở đầu **Phẩm Lệ** (<span class="han">例品</span> <span class="hanviet-inline">(lệ phẩm)</span>) của Trung A-hàm, cuốn thứ năm mươi chín, bản Hán tên <span class="han">一切智經</span> <span class="hanviet-inline">(nhất thiết trí kinh)</span> — *Kinh Nhất Thiết Trí* — do Tam tạng Cù-đàm Tăng-già-đề-bà dịch đời Đông Tấn. Dòng cuối kinh ghi số chữ: "<span class="han">一切智經第一竟</span> <span class="hanviet-inline">(nhất thiết trí kinh đệ nhất cánh)</span>" (ba ngàn bảy trăm bảy mươi ba chữ).

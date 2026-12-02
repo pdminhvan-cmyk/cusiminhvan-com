@@ -1,0 +1,100 @@
+---
+title: "MA215 - Kinh Đệ Nhất Đắc (Trung A-hàm 215)"
+seoTitle: "MA215 - Kinh Đệ Nhất Đắc: Cái đệ nhất cũng biến đổi"
+description: "Phật dạy: vua Ba-tư-nặc, Đại Phạm, cõi trời, các thắng xứ và biến xứ đều biến đổi; Thánh đệ tử nhàm cả cái đệ nhất. Trung A-hàm 215, tương đương AN 10.29."
+pubDate: 2026-12-01T20:31:00-06:00
+category: "kinh-dien"
+subcategory: "trung-a-ham"
+tags: ["trung-a-ham", "ma215", "pham-le", "han-tang", "vo-thuong", "thang-xu", "bien-xu", "pasenadi"]
+work: "Madhyama Āgama (Trung A-hàm 中阿含), T26 - kinh số 215"
+heroImage: "/images/posts/ma215-hero-v1.webp"
+heroAlt: "Cỗ xe vua cũ phủ bụi trong nhà kho - Kinh Đệ Nhất Đắc, Trung A-hàm 215"
+faq:
+  - { q: "Kinh Đệ Nhất Đắc (MA215) nói về điều gì?", a: "Phật lần lượt nêu những gì được xem là đệ nhất: vua Ba-tư-nặc trong cõi nước, Đại Phạm trong nghìn thế giới, cõi trời Hoảng dục, bốn tưởng, tám trừ xứ, mười biến xứ. Tất cả đều biến dịch, nên Thánh đệ tử nhàm cả cái đệ nhất, huống gì cái hạ tiện." }
+  - { q: "Đệ nhất thật sự theo kinh này là gì?", a: "Kinh nêu thuyết thanh tịnh đệ nhất là ta không có, ta không hiện hữu; và Niết-bàn ngay trong hiện tại là thấy như thật sáu xúc xứ với sự sinh, diệt, vị ngọt, tai hoạn và xuất ly bằng tuệ." }
+  - { q: "Bốn đoạn là gì?", a: "Đoạn lạc mà chậm, đoạn lạc mà nhanh, đoạn khổ mà chậm, đoạn khổ mà nhanh. Phật nói các đoạn ấy chưa được tán thán; sự đoạn của Ngài là Thánh đạo tám chi." }
+  - { q: "MA215 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA215 tương đương AN 10.29. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
+source: "CBETA T26 (Trung A-hàm), quyển 59, kinh số 215 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** <span class="han">第一得經</span> <span class="hanviet-inline">(đệ nhất đắc kinh)</span> (*Kinh Đệ Nhất Đắc*). Phật nêu từng thứ được coi là đệ nhất trong đời và trong thiền định, rồi chỉ ra rằng tất cả đều biến đổi. Người đệ tử nghe nhiều quán như vậy thì nhàm cả cái đệ nhất. Đệ nhất thật sự là thấy như thật sáu xúc xứ và đi trên Thánh đạo tám chi.
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi AN 10.29. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
+
+## Phẩm Lệ trên site
+
+[MA212 - Kinh Nhất Thiết Trí](/blog/ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh/) · [MA213 - Kinh Pháp Trang Nghiêm](/blog/ma213-kinh-phap-trang-nghiem/) · [MA214 - Kinh Tì-ha-đề](/blog/ma214-kinh-ti-ha-de-ti-ha-de-kinh/) · **MA215 - Kinh Đệ Nhất Đắc** · [MA216 - Kinh Ái Sanh](/blog/ma216-kinh-ai-sanh-ai-sanh-kinh/) · [MA217 - Kinh Bát Thành](/blog/ma217-kinh-bat-thanh-bat-thanh-kinh/) · [MA218 - Kinh A-na-luật-đà (1)](/blog/ma218-kinh-a-na-luat-da-1-a-na-luat-da-kinh/) · [MA219 - Kinh A-na-luật-đà (2)](/blog/ma219-kinh-a-na-luat-da-2-a-na-luat-da-kinh/) · MA220 (chưa có bài) · [MA221 - Kinh Tiễn Dụ](/blog/ma221-kinh-tien-du-tien-du-kinh/) · MA222 (chưa có bài)
+
+Phẩm trước, phẩm Bô-đa-lị (MA202-211): bắt đầu từ [MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/), kết thúc ở [MA211 - Kinh Đại Câu-hi-la](/blog/ma211-kinh-dai-cau-hi-la-dai-cau-hi-la-kinh/). Phẩm Lệ là phẩm cuối của Trung A-hàm; xem toàn bộ ở [mục lục Trung A-hàm](/trung-a-ham/).
+
+## Bối cảnh
+
+Phật ở nước Xá-vệ, rừng Thắng, vườn Cấp Cô Độc. Kinh thuộc phẩm <span class="han">例品</span> <span class="hanviet-inline">(lệ phẩm)</span>, CBETA ghi cuối quyển 59 dòng <span class="han">第一得經第四竟</span> <span class="hanviet-inline">(đệ nhất đắc kinh đệ tứ cánh)</span>, 1.371 chữ.
+
+Bản Việt là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) trên SuttaCentral. Bài trích đoạn vua Ba-tư-nặc, đoạn ba điều đệ nhất và phần mở đầu bốn đoạn.
+
+## Vua Ba-tư-nặc cũng biến đổi
+
+<div class="kinh"><div class="kinh-head">Cái đệ nhất trong cõi nước - MA 215</div><div class="kinh-body">
+<p class="han">爾時，世尊告諸比丘：「若拘薩羅王波斯匿所有境界，教令所及，彼中拘薩羅王波斯匿最為第一。拘薩羅王波斯匿者，變易有異，多聞聖弟子如是觀則厭彼，厭彼已，尚不欲第一，況復下賤？</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Nhược Câu-tát-la vương (vượng) ba tư nặc sở hữu cảnh giới, giáo lệnh (linh) sở cập, bỉ trung (trúng) Câu-tát-la vương ba tư nặc tối vi (vy, vị) đệ nhất. Câu-tát-la vương ba tư nặc giả, biến dịch (dị) hữu dị, đa văn thánh đệ tử như thị quán (quan) tắc yếm bỉ, yếm bỉ dĩ, thượng bất dục đệ nhất, huống phục (phúc) hạ tiện?</p>
+<p class="viet">Bấy giờ Thế Tôn bảo các Tỳ-kheo rằng:</p>
+<p class="viet">“Trong cảnh giới nào giáo lệnh của Ba-tư-nặc vua nước Câu-tát-la có thể ban hành đến, trong đó Ba-tư-nặc vua nước Câu-tát-la là đệ nhất. Tuy vậy, Ba-tư-nặc vua nước Câu-tát-la cũng lệ thuộc sự biến dịch, thay đổi. Đa văn Thánh đệ tử quán sát như vậy ắt phải sanh ra nhàm tởm cái đệ nhất ấy. Nhàm tởm rồi, đối với cái đệ nhất còn không ham muốn, huống nữa là cái hạ tiện.</p>
+<span class="kinh-cite">MA 215 - T26 0799c01–c05 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma215/vi/tue_sy" target="_blank" rel="noopener">ma215/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_059" target="_blank" rel="noopener">CBETA T0026_059</a></span>
+</div></div>
+
+Cùng một khuôn, kinh nêu nghìn thế giới với Đại Phạm, cõi trời Hoảng dục khi thế giới hoại, bốn tưởng, tám trừ xứ với các màu xanh, vàng, đỏ, trắng, và mười biến xứ. Mỗi đoạn đều kết rằng điều ấy biến dịch, và Thánh đệ tử nhàm cả cái đệ nhất.
+
+## Ba điều đệ nhất
+
+<div class="kinh"><div class="kinh-head">Thanh tịnh đệ nhất và Niết-bàn hiện tại - MA 215</div><div class="kinh-body">
+<p class="han">是謂第一清淨說，施設最第一，謂我無、我不有，及為彼證故，施設於道，是謂第一外依見處、最依見處，謂度一切色想，乃至得非有想非無想處成就遊。是謂於現法中第一，求趣至涅槃，於現法中最施設涅槃，謂六更樂處生、滅、味、離、慧見如真，及為彼證故，施設於道。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị vị đệ nhất thanh tịnh thuyết (duyệt, thuế), thí (thi, dị, thỉ) thiết tối đệ nhất, vị ngã vô, ngã bất hữu, cập vị (vi, vy) bỉ chứng cố, thí thiết ư đạo, thị vị đệ nhất ngoại y kiến (hiện) xứ (xử), tối y kiến xứ, vị độ (đạc) nhất thiết sắc tưởng, nãi chí đắc phi hữu tưởng phi vô tưởng xứ thành tựu du. Thị vị ư hiện pháp trung (trúng) đệ nhất, cầu thú chí Niết-bàn, ư hiện pháp trung tối thí thiết Niết-bàn, vị lục cánh (canh) lạc (nhạc, nhạo) xứ sinh, diệt, vị, ly, tuệ kiến như chân, cập vị bỉ chứng cố, thí thiết ư đạo.</p>
+<p class="viet">“Và đây là thuyết thanh tịnh đệ nhất, là sự thi thiết tối đệ nhất, tức là ‘Ta không có, ta không hiện hữu ’ và để chứng đắc điều này mà thiết lập nơi đạo.</p>
+<p class="viet">“Và đây là đệ nhất ngoại y kiến xứ, tối ý kiến xứ, tức là vượt qua tất cả sắc tưởng, cho đến chứng phi hữu tưởng, phi vô tưởng, thành tựu an trụ.</p>
+<p class="viet">“Và đây là đệ nhất thú hướng, Niết-bàn ngày trong hiện tại, là thi thiết tối thượng về Niết-bàn ngay trong hiện tại tức là sáu xúc xứ với sự khởi tập, hoại diệt, vị ngọt, tai hoạn và xuất ly được thấy như thật bằng tuệ.</p>
+<span class="kinh-cite">MA 215 - T26 0800b10–b16 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma215/vi/tue_sy" target="_blank" rel="noopener">ma215/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_059" target="_blank" rel="noopener">CBETA T0026_059</a></span>
+</div></div>
+
+## Bốn đoạn
+
+<div class="kinh"><div class="kinh-head">Bốn cách đoạn trừ - MA 215</div><div class="kinh-body">
+<p class="han">復次，有四斷。云何為四？有斷樂遲，有斷樂速，有斷苦遲，有斷苦速，於中若有斷樂遲者，是樂遲故，說下賤。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phục (phúc) thứ, hữu tứ đoạn. Vân hà vi (vy, vị) tứ? Hữu đoạn lạc (nhạc, nhạo) trì, hữu đoạn lạc tốc, hữu đoạn khổ trì, hữu đoạn khổ tốc, ư trung (trúng) nhược hữu đoạn lạc trì giả, thị lạc trì cố, thuyết (duyệt, thuế) hạ tiện.</p>
+<p class="viet">“Lại nữa, có bốn đoạn. Thế nào là bốn? Có sự đoạn lạc mà chậm, có sự đoạn lạc mà nhanh, có sự đoạn khổ mà chậm, có sự đoạn khổ mà nhanh. Trong đó sự đoạn lạc mà chậm là lạc đưa đến đoạn trừ chậm chạp cho nên nói là lạc kém.</p>
+<span class="kinh-cite">MA 215 - T26 0800b16–b19 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma215/vi/tue_sy" target="_blank" rel="noopener">ma215/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_059" target="_blank" rel="noopener">CBETA T0026_059</a></span>
+</div></div>
+
+Bản Taishō trong CBETA chèn sau chỗ này một đoạn ngắn về ba pháp không biết chán (dâm dục, uống rượu, ngủ nghỉ), rồi ghi cuối quyển 59. Phần còn lại của kinh được in ở đầu quyển 60 ([CBETA T0026_060](https://cbetaonline.dila.edu.tw/zh/T0026_060)): ba đoạn kia cũng là hạ tiện, chỉ có sự đoạn của Phật là Thánh đạo tám chi, được chư thiên và loài người tán thán. Bản Việt của HT. Thích Tuệ Sỹ dịch theo thứ tự liền mạch ấy.
+
+## Giải thích
+
+**1. Đệ nhất mà vẫn vô thường.** Vua Ba-tư-nặc đứng đầu cõi nước, Đại Phạm đứng đầu nghìn thế giới, nhưng kinh không ca ngợi các vị ấy. Điều kinh nhấn là cả hai đều biến dịch. Nếu cái cao nhất còn đổi thay thì cái thấp hơn càng không đáng để bám. Xem thêm về vua [Ba-tư-nặc](/tra-cuu/pasenadi/).
+
+**2. Thiền định cũng nằm trong danh sách.** Bốn tưởng, tám trừ xứ, mười biến xứ là những thành tựu thiền định cao. Kinh vẫn xếp chúng vào loại biến dịch. Người tu không bị quở vì đạt định, mà được nhắc đừng xem định là chỗ cuối. Có thể so với [Tứ thiền](/tra-cuu/tu-thien/) và [Tứ vô sắc](/tra-cuu/tu-vo-sac/).
+
+**3. Đệ nhất thật sự là tuệ.** Niết-bàn ngay đời này được trình bày là thấy như thật sáu xúc xứ: sinh, diệt, vị ngọt, tai hoạn, xuất ly. Con đường được Phật gọi là của Ngài là [Bát chánh đạo](/tra-cuu/bat-chanh-dao/), từ chánh kiến đến chánh định, hướng về [Niết-bàn](/tra-cuu/niet-ban/). Cùng phẩm, [MA217 Kinh Bát Thành](/blog/ma217-kinh-bat-thanh-bat-thanh-kinh/) cũng đi từ thiền định đến giải thoát.
+
+## Đối chiếu các tạng
+
+- **Theo SuttaCentral:** /api/parallels ghi AN 10.29. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
+
+## Tra cứu trong bài
+
+- **Khái niệm:** [Bát chánh đạo](/tra-cuu/bat-chanh-dao/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Tứ thiền](/tra-cuu/tu-thien/) · [Tứ vô sắc](/tra-cuu/tu-vo-sac/)
+- **Nhân vật:** [Ba-tư-nặc (Pasenadi)](/tra-cuu/pasenadi/)
+- **Kinh liên quan:** [MA217 - Kinh Bát Thành](/blog/ma217-kinh-bat-thanh-bat-thanh-kinh/) · [MA212 - Kinh Nhất Thiết Trí](/blog/ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh/) · [MA216 - Kinh Ái Sanh](/blog/ma216-kinh-ai-sanh-ai-sanh-kinh/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Mục lục:** [Trung A-hàm](/trung-a-ham/)
+
+<!-- coverage: vua Ba-tư-nặc (trích), nghìn thế giới, Hoảng dục, bốn tưởng, tám trừ xứ, mười biến xứ (tóm), ba điều đệ nhất (trích), bốn đoạn mở đầu (trích), phần còn lại ở quyển 60 (tóm, ghi rõ chỗ CBETA chèn) -->
+
+<!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
+
+## Nguồn tham khảo
+
+- Hán: Trung A-hàm, T26, quyển 59-60, kinh số 215: [CBETA T0026_059](https://cbetaonline.dila.edu.tw/zh/T0026_059), [CBETA T0026_060](https://cbetaonline.dila.edu.tw/zh/T0026_060)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma215/vi/tue_sy](https://suttacentral.net/ma215/vi/tue_sy)
+- Danh mục kinh tương đương: [suttacentral.net/ma215](https://suttacentral.net/ma215)
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

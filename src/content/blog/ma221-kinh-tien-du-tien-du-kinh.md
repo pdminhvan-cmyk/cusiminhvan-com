@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN63 — Tiểu Kinh Māluṅkya](/blog/mn63-tieu-kinh-malunkya-culamalukya/). Khác lớn nhất: bản Hán để Thế Tôn **khiển trách Man Đồng tử rồi quay sang giảng cho cả chúng Tỳ-kheo** (một thời pháp công khai, kết "các Tỳ-kheo hoan hỷ phụng hành"), còn bản Pāḷi là cuộc đối thoại riêng, cuối kinh một mình Māluṅkyaputta hoan hỷ tín thọ.
 
+## Phẩm Lệ trên site
+
+[MA212 - Kinh Nhất Thiết Trí](/blog/ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh/) · [MA213 - Kinh Pháp Trang Nghiêm](/blog/ma213-kinh-phap-trang-nghiem/) · [MA214 - Kinh Tì-ha-đề](/blog/ma214-kinh-ti-ha-de-ti-ha-de-kinh/) · [MA215 - Kinh Đệ Nhất Đắc](/blog/ma215-kinh-de-nhat-dac-de-nhat-dac-kinh/) · [MA216 - Kinh Ái Sanh](/blog/ma216-kinh-ai-sanh-ai-sanh-kinh/) · [MA217 - Kinh Bát Thành](/blog/ma217-kinh-bat-thanh-bat-thanh-kinh/) · [MA218 - Kinh A-na-luật-đà (1)](/blog/ma218-kinh-a-na-luat-da-1-a-na-luat-da-kinh/) · [MA219 - Kinh A-na-luật-đà (2)](/blog/ma219-kinh-a-na-luat-da-2-a-na-luat-da-kinh/) · MA220 (chưa có bài) · **MA221 - Kinh Tiễn Dụ** · MA222 (chưa có bài)
+
+Phẩm trước, phẩm Bô-đa-lị (MA202-211): bắt đầu từ [MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/), kết thúc ở [MA211 - Kinh Đại Câu-hi-la](/blog/ma211-kinh-dai-cau-hi-la-dai-cau-hi-la-kinh/). Phẩm Lệ là phẩm cuối của Trung A-hàm; xem toàn bộ ở [mục lục Trung A-hàm](/trung-a-ham/).
+
 ## Bối cảnh
 
 Kinh thuộc phẩm **Lệ** (<span class="han">例品</span> <span class="hanviet-inline">(lệ phẩm)</span>, chương 18) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối bài ghi <span class="han">箭喻經第十竟（二千二十七字）</span> <span class="hanviet-inline">(Tiễn Dụ Kinh đệ thập cánh (nhị thiên nhị thập thất tự))</span> — "hết Kinh Tiễn Dụ, bài thứ mười (2.027 chữ)". Nhan đề <span class="han">箭喻</span> nghĩa là "ví dụ mũi tên".
