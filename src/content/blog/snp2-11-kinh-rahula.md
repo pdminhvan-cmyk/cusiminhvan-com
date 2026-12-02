@@ -1,0 +1,82 @@
+---
+title: "Snp 2.11 - Kinh Rāhula (Kinh Tập, Rāhulasutta)"
+seoTitle: "Snp 2.11 - Kinh Rāhula: lời Phật dạy Tôn giả Rāhula"
+description: "Kinh Rāhula (Snp 2.11): tám kệ đức Thế Tôn thường dạy Tôn giả Rāhula: tôn kính bậc sáng suốt, thân cận bạn lành, sống thanh vắng, thu thúc, nhổ bỏ ngã mạn."
+pubDate: 2026-12-02T13:14:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "kinh-tap", "suttanipata", "tieu-pham", "pali-tang", "rahula"]
+work: "Suttanipata (Kinh Tập), Tiểu Bộ - Tiểu Phẩm, kinh 11 Rāhulasutta"
+heroImage: "/images/posts/snp2-11-hero-v1.webp"
+heroAlt: "Đức Phật ngồi thiền trong rừng cùng các vị sa-di trẻ - Kinh Rāhula, Kinh Tập 2.11"
+faq:
+  - { q: "Kinh Rāhula (Snp 2.11) gồm những gì?", a: "Tám kệ (337-344) và một câu văn xuôi kết. Kệ 337-338 là hỏi đáp về việc tôn kính bậc sáng suốt; kệ 339-344 là lời dạy về xuất gia, bạn lành, chỗ ở thanh vắng, biết đủ, thu thúc, quán bất tịnh, tu vô tướng và nhổ bỏ ngã mạn." }
+  - { q: "Đức Phật dạy kinh này một lần hay nhiều lần?", a: "Câu kết trong bản Việt Ngài Tỳ khưu Indacanda ghi: đức Thế Tôn thường xuyên giáo huấn Tôn giả Rāhula bằng những lời kệ này." }
+  - { q: "Snp 2.11 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Snp 2.11 không có kinh tương đương được ghi nhận. Trên site có các kinh khác Phật dạy Tôn giả Rāhula: MN 61, MN 62, MN 147 và MA 14." }
+source: "Tam Tạng Pali - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp2.11"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Rāhula* (<span class="pali">Rāhulasutta</span>) là những lời kệ mà "đức Thế Tôn thường xuyên giáo huấn" Tôn giả Rāhula. Kinh mở bằng câu hỏi: "Con có coi thường bậc sáng suốt do việc cộng trú thường xuyên hay không?" rồi dạy một lộ trình tu: "Con hãy thân cận những người bạn tốt lành", thu thúc, quán bất tịnh, và "nhổ bỏ sự tiềm ẩn của ngã mạn."
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels không ghi nhận kinh tương đương cho Snp 2.11. Các kinh khác dạy Tôn giả Rāhula trên site: [MN 61](/blog/mn61-ambalatthikarahulovadasutta/), [MN 62](/blog/mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada/), [MN 147](/blog/mn147-tieu-kinh-giao-gioi-la-hau-la-cularahulovada/), [MA 14](/blog/ma14-kinh-la-hau-la-la-van-kinh/).
+
+## Mục lục Kinh Tập trên site
+
+**Phẩm Rắn (Uragavagga), 12 kinh:** [Snp 1.1 - Kinh Rắn](/blog/snp1-1-kinh-ran/) · [Snp 1.2 - Kinh Dhaniya](/blog/snp1-2-kinh-dhaniya/) · [Snp 1.3 - Kinh Sừng Tê Giác](/blog/snp1-3-kinh-sung-te-giac/) · [Snp 1.4 - Kinh Kasībhāradvāja](/blog/snp1-4-kinh-kasibharadvaja/) · [Snp 1.5 - Kinh Cunda](/blog/snp1-5-kinh-cunda/) · [Snp 1.6 - Kinh Thoái Hóa](/blog/snp1-6-kinh-thoai-hoa/) · [Snp 1.7 - Kinh Người Hạ Tiện](/blog/snp1-7-kinh-nguoi-ha-tien/) · [Snp 1.8 - Kinh Từ Ái](/blog/snp1-8-kinh-tu-ai/) (cùng bài kệ với [Khp 9 - Kinh Lòng Từ](/blog/khp9-kinh-long-tu/)) · [Snp 1.9 - Kinh Hemavata](/blog/snp1-9-kinh-hemavata/) · [Snp 1.10 - Kinh Āḷavaka](/blog/snp1-10-kinh-alavaka/) · [Snp 1.11 - Kinh Chiến Thắng](/blog/snp1-11-kinh-chien-thang/) · [Snp 1.12 - Kinh Hiền Trí](/blog/snp1-12-kinh-hien-tri/).
+
+**Tiểu Phẩm (Cūḷavagga), 14 kinh, đang đăng:** [Snp 2.1 - Kinh Châu Báu](/blog/snp2-1-kinh-chau-bau/) (cùng bài kệ với [Khp 6 - Kinh Châu Báu](/blog/khp6-kinh-chau-bau/)) · [Snp 2.2 - Kinh Mùi Tanh Hôi](/blog/snp2-2-kinh-mui-tanh-hoi/) · [Snp 2.3 - Kinh Hổ Thẹn](/blog/snp2-3-kinh-ho-then/) · [Snp 2.4 - Kinh Điềm Lành](/blog/snp2-4-kinh-diem-lanh/) (cùng bài kệ với [Khp 5 - Kinh Điềm Lành](/blog/khp5-kinh-diem-lanh/)) · [Snp 2.5 - Kinh Sūciloma](/blog/snp2-5-kinh-suciloma/) · [Snp 2.6 - Kinh Kapila](/blog/snp2-6-kinh-kapila/) · [Snp 2.7 - Kinh Truyền Thống Bà-la-môn](/blog/snp2-7-kinh-truyen-thong-ba-la-mon/) · [Snp 2.8 - Kinh Giáo Pháp](/blog/snp2-8-kinh-giao-phap/) · [Snp 2.9 - Kinh Với Giới Gì](/blog/snp2-9-kinh-voi-gioi-gi/) · [Snp 2.10 - Kinh Đứng Lên](/blog/snp2-10-kinh-dung-len/) · **Snp 2.11 - Kinh Rāhula** · [Snp 2.12 - Kinh Nigrodhakappa](/blog/snp2-12-kinh-nigrodhakappa/) · Snp 2.13-2.14 (sắp đăng).
+
+**Các phẩm sau (sắp đăng):** Đại Phẩm (Mahāvagga, 12 kinh) · Phẩm Nhóm Tám (Aṭṭhakavagga, 16 kinh) · Phẩm Đi Đến Bờ Kia (Pārāyanavagga). Tên phẩm và tên kinh theo bản Việt của Ngài Tỳ khưu Indacanda.
+
+Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Kinh gồm tám kệ (337-344) và một câu văn xuôi kết. Người được dạy là Tôn giả [Rāhula](/tra-cuu/rahula/). Câu kết cho biết đây không phải bài giảng một lần mà là lời nhắc thường xuyên.
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kinh Rāhula - Snp 2.11 (Rāhulasutta)</div><div class="kinh-body">
+<p class="pali">337. Kacci abhiṇhasaṃvāsā nāvajānāsi paṇḍitaṃ,<br/>ukkādhāro manussānaṃ kacci apacito tayā.<br/>338. Nāhaṃ abhiṇhasaṃvāsā avajānāmi paṇḍitaṃ,<br/>ukkādhāro manussānaṃ niccaṃ apacito mayā.<br/>339. Pañca kāmaguṇe hitvā piyarūpe manorame,<br/>saddhāya gharā nikkhamma dukkhassantakaro bhava.<br/>340. Mitte bhajassu kalyāṇe pantañca sayanāsanaṃ,<br/>vivittaṃ appanigghosaṃ mattaññū hohi bhojane.<br/>341. Cīvare piṇḍapāte ca paccaye sayanāsane,<br/>etesu taṇhaṃ mā kāsi mā lokaṃ punarāgami.<br/>342. Saṃvuto pātimokkhasmiṃ indriyesu ca pañcasu,<br/>sati kāyagatātyatthu nibbidā bahulo bhava.<br/>343. Nimittaṃ parivajjehi subhaṃ rāgūpasaṃhitaṃ,<br/>asubhāya cittaṃ bhāvehi ekaggaṃ susamāhitaṃ.<br/>344. Animittañca bhāvehi mānānusayamujjaha,<br/>tato mānābhisamayā upasanto carissasīti.<br/>Itthaṃ sudaṃ bhagavā āyasmantaṃ rāhulaṃ imāhi gāthāhi abhiṇhaṃ ovadatīti.<br/>Rāhulasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">337. Con có coi thường bậc sáng suốt do việc cộng trú thường xuyên hay không? Bậc nắm giữ ngọn đuốc của loài người có được con tôn kính hay không?</p>
+<p class="viet">338. Con không coi thường bậc sáng suốt do việc cộng trú thường xuyên. Bậc nắm giữ ngọn đuốc của loài người luôn luôn được con tôn kính.</p>
+<p class="viet">339. Sau khi từ bỏ năm loại dục có hình thức đáng yêu, làm thích ý, sau khi rời căn nhà ra đi vì niềm tin, con hãy thực hiện việc chấm dứt khổ đau.</p>
+<p class="viet">340. Con hãy thân cận những người bạn tốt lành và chỗ nằm ngồi thanh vắng, cô quạnh, ít tiếng động. Con hãy biết chừng mực về vật thực.</p>
+<p class="viet">341. Con chớ tạo ra sự tham ái ở những vật này: ở y phục, ở đồ ăn khất thực, ở thuốc men chữa bệnh, ở chỗ nằm ngồi. Con chớ đi đến thế gian lần nữa.</p>
+<p class="viet">342. Con hãy thu thúc theo giới bổn Pātimokkha và ở năm giác quan. Con hãy có niệm đặt ở thân. Con hãy có nhiều nhàm chán (về thế gian).</p>
+<p class="viet">343. Con hãy xa lánh hiện tướng xinh đẹp, được gắn liền với luyến ái. Con hãy tu tập tâm về đề mục tử thi, có sự chuyên nhất, khéo định tĩnh.</p>
+<p class="viet">344. Và con hãy tu tập về vô tướng. Con hãy nhổ bỏ sự tiềm ẩn của ngã mạn. Từ đó, nhờ vào sự lĩnh hội về ngã mạn, con sẽ sống được an tịnh.”</p>
+<p class="viet">Như thế, đức Thế Tôn thường xuyên giáo huấn đại đức Rāhula bằng những lời kệ này.</p>
+<p class="viet">Dứt Kinh Rāhula.</p>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#11" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp2.11/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Hỏi và đáp (kệ 337-338).** Câu hỏi: "Bậc nắm giữ ngọn đuốc của loài người có được con tôn kính hay không?" Lời đáp: "Bậc nắm giữ ngọn đuốc của loài người luôn luôn được con tôn kính."
+
+**Xuất gia vì niềm tin (kệ 339).** "Sau khi từ bỏ năm loại dục có hình thức đáng yêu, làm thích ý, sau khi rời căn nhà ra đi vì niềm tin, con hãy thực hiện việc chấm dứt khổ đau."
+
+**Bạn lành, chỗ ở, vật dụng (kệ 340-341).** "Con hãy thân cận những người bạn tốt lành và chỗ nằm ngồi thanh vắng, cô quạnh, ít tiếng động." Với bốn vật dụng, "Con chớ tạo ra sự tham ái ở những vật này".
+
+**Thu thúc và quán bất tịnh (kệ 342-343).** "Con hãy thu thúc theo giới bổn Pātimokkha và ở năm giác quan. Con hãy có niệm đặt ở thân." Tâm cần được tu tập "về đề mục tử thi, có sự chuyên nhất, khéo định tĩnh."
+
+**Vô tướng và ngã mạn (kệ 344).** "Và con hãy tu tập về vô tướng. Con hãy nhổ bỏ sự tiềm ẩn của ngã mạn."
+
+## Ý nghĩa
+
+Kinh đi từ thái độ (tôn kính bậc thầy dù sống gần hằng ngày) đến lối sống (bạn lành, chỗ ở thanh vắng, biết đủ) rồi đến thiền tập (niệm thân, quán bất tịnh, vô tướng). Câu hỏi đầu nhắm vào một nguy cơ rất người: gần quá thì dễ coi thường. Đọc cùng [MN 61](/blog/mn61-ambalatthikarahulovadasutta/) về lời nói dối và [MN 62](/blog/mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada/) về quán sắc thân để thấy các tầng giáo huấn dành cho Tôn giả Rāhula. Về bạn lành, xem [thiện tri thức](/tra-cuu/thien-tri-thuc/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Rāhula](/tra-cuu/rahula/)
+- **Thuật ngữ:** [Thiện tri thức](/tra-cuu/thien-tri-thuc/) · [Chánh niệm](/tra-cuu/chanh-niem/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-02-08.htm#11](https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#11)
+- Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp2.11/pli/ms](https://suttacentral.net/snp2.11/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/snp2.11 (không có).

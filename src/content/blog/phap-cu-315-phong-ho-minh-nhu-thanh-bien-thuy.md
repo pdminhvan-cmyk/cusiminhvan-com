@@ -50,6 +50,7 @@ Hình ảnh trong kệ lấy ngay từ điều các thầy vừa trải qua: m�
 
 ## Đối chiếu các tạng
 
+- **Kinh Tập (theo SuttaCentral):** /api/parallels ghi [Snp 2.10 - Kinh Đứng Lên](/blog/snp2-10-kinh-dung-len/) tương đương Dhp 315 (bản Việt Ngài Tỳ khưu Indacanda).
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - đối chiếu Hán: (đang bổ sung). Phẩm Địa Ngục 地獄品 không có câu khớp rõ với Dhp 315; chưa xác định nên không suy đoán.
 - **English:** *Dhammapada* 315, bản dịch Bhikkhu Sujato: *"As a frontier city is guarded inside and out, so you should ward yourselves— don’t let the moment pass you by. For if you miss your moment you’ll grieve when sent to hell."*
 
