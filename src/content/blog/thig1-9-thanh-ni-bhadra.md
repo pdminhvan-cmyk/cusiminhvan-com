@@ -1,0 +1,68 @@
+---
+title: "Thig 1.9 - Kệ Thánh Ni Bhadrā (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 1.9 - Thánh ni Bhadrā: xuất gia với niềm tin"
+description: "Thig 1.9, kệ Thánh ni Bhadrā: xuất gia với niềm tin, vui thích việc tốt lành, tu thiện pháp tới an ổn vô thượng. Pāḷi, bản Việt Ngài Tỳ khưu Indacanda."
+pubDate: 2026-12-02T00:10:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 9"
+heroImage: "/images/posts/thig1-9-hero-v1.webp"
+heroAlt: "Người nữ cúng dường vật thực cho vị xuất gia trước mái nhà tranh - Thig 1.9, kệ Thánh ni Bhadrā"
+faq:
+  - { q: "Kệ Thig 1.9 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: Này Bhadrā hiền thiện, sau khi xuất gia với niềm tin, hãy vui thích với các việc tốt lành, hãy tu tập trong các thiện pháp nhằm đạt được sự an toàn vô thượng khỏi các trói buộc." }
+  - { q: "Yogakkhema nghĩa là gì?", a: "Câu Pāḷi kết bằng yogakkhemamanuttaraṁ, bản Việt dịch là sự an toàn vô thượng khỏi các trói buộc: trạng thái an ổn không còn bị các ách trói buộc, tức Niết Bàn." }
+  - { q: "Thig 1.9 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.9." }
+source: "SuttaCentral - Therīgāthā 1.9 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Kệ thứ chín của *Trưởng Lão Ni Kệ* là của Thánh ni Bhadrā: đã "xuất gia với niềm tin" thì hãy vui với điều lành và tu tập thiện pháp cho tới an ổn vô thượng.
+
+> 📜 **Kinh tương đương (theo SuttaCentral):** /api/parallels không ghi bản tương đương nào.
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · [Thig 1.5 - Thánh ni Tissā (vị khác)](/blog/thig1-5-thanh-ni-tissa-vi-khac/) · [Thig 1.6 - Thánh ni Dhīrā](/blog/thig1-6-thanh-ni-dhira/) · [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/) · [Thig 1.8 - Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/) · **Thig 1.9 - Thánh ni Bhadrā** · [Thig 1.10 - Thánh ni Upasamā](/blog/thig1-10-thanh-ni-upasama/) · [Thig 1.11 - Thánh ni Muttā (vị khác)](/blog/thig1-11-thanh-ni-mutta-vi-khac/) · [Thig 1.12 - Thánh ni Dhammadinnā](/blog/thig1-12-thanh-ni-dhammadinna/) · Thig 1.13 - Visākhā · Thig 1.14 - Sumanā · Thig 1.15 - Uttarā · Thig 1.16 - Sumanā xuất gia lúc già · Thig 1.17 - Dhammā · Thig 1.18 - Saṅghā (Thig 1.13-1.18 chưa có bài).
+
+**Các nhóm sau:** Nhóm Hai (10 bài) · Nhóm Ba (8) · Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Bản Việt ghi: "Trưởng lão ni Bhadrā đã nói lời kệ như thế" ([thig1.9/vi/indacanda](https://suttacentral.net/thig1.9/vi/indacanda)). Bản Pāḷi Mahāsaṅgīti kết bằng <span class="pali">"… Bhadrā therī …."</span> ([thig1.9/pli/ms](https://suttacentral.net/thig1.9/pli/ms)). Kệ gần như cùng khuôn với kệ của [Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/) ngay trước.
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Bhadrā - Thig 1.9 (Bhadrātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Saddhāya pabbajitvāna,<br/>bhadre bhadraratā bhava;<br/>Bhāvehi kusale dhamme,<br/>yogakkhemamanuttaran”ti.<br/>… Bhadrā therī ….</p>
+<p class="viet">“Này Bhadrā hiền thiện, sau khi xuất gia với niềm tin, hãy vui thích với các việc tốt lành, hãy tu tập trong các thiện pháp (nhằm đạt được) sự an toàn vô thượng khỏi các trói buộc.”</p>
+<p class="viet">Trưởng lão ni Bhadrā đã nói lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Bhadrā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.9/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.9/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Xuất gia với niềm tin.** <span class="pali">"Saddhāya pabbajitvāna"</span>, bản Việt: "sau khi xuất gia với niềm tin". Bước đầu là [niềm tin](/tra-cuu/tin-saddha/) dẫn tới [xuất gia](/tra-cuu/xuat-gia/).
+
+**Vui với điều lành.** <span class="pali">"bhadre bhadraratā bhava"</span>, bản Việt: "Này Bhadrā hiền thiện" và "hãy vui thích với các việc tốt lành". Cũng như kệ Thig 1.2 và Thig 1.7, lời kệ chơi chữ trên chính tên vị Ni: <span class="pali">bhadrā</span> là "hiền thiện".
+
+**An ổn vô thượng.** <span class="pali">"Bhāvehi kusale dhamme"</span>, bản Việt: "hãy tu tập trong các thiện pháp (nhằm đạt được) sự an toàn vô thượng khỏi các trói buộc". Các trói buộc ở đây là các ách (<span class="pali">yoga</span>), xem [bốn bộc lưu](/tra-cuu/tu-boc-luu/); an ổn khỏi chúng là [Niết Bàn](/tra-cuu/niet-ban/).
+
+## Ý nghĩa
+
+Kệ đi trọn một vòng: niềm tin mở cửa xuất gia, niềm vui với điều lành nuôi đường tu, đích đến là an ổn. So với [Thig 1.8 - Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/) cũng nói người "xuất gia với niềm tin", Thig 1.9 nhấn vào niềm vui. Đọc tiếp [Thig 1.10 - Thánh ni Upasamā](/blog/thig1-10-thanh-ni-upasama/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Tín](/tra-cuu/tin-saddha/) · [Xuất gia](/tra-cuu/xuat-gia/) · [Bốn bộc lưu](/tra-cuu/tu-boc-luu/) · [Niết Bàn](/tra-cuu/niet-ban/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig1.9/pli/ms](https://suttacentral.net/thig1.9/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig1.9/vi/indacanda](https://suttacentral.net/thig1.9/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig1.9 → không có.

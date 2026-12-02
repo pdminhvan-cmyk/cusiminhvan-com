@@ -1,0 +1,68 @@
+---
+title: "Thig 1.11 - Kệ Thánh Ni Muttā (vị khác) (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 1.11 - Thánh ni Muttā: thoát cối, chày, chồng còng"
+description: "Thig 1.11, kệ Thánh ni Muttā: thoát ba điều tệ hại là cối, chày và người chồng lưng còng, thoát khỏi sanh tử. Pāḷi, bản Việt Ngài Tỳ khưu Indacanda."
+pubDate: 2026-12-02T00:12:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 11"
+heroImage: "/images/posts/thig1-11-hero-v1.webp"
+heroAlt: "Người nữ ngồi lặng bên khung cửi, cánh chim bay khỏi tấm lưới rách - Thig 1.11, kệ Thánh ni Muttā"
+faq:
+  - { q: "Kệ Thig 1.11 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: vị Ni đã khéo được giải thoát khỏi ba điều tệ hại là cái cối, cái chày và ông chồng lưng còng; đã được giải thoát khỏi sanh tử, lối dẫn đi tái sanh đã được xóa sạch." }
+  - { q: "Thánh ni Muttā ở Thig 1.11 có phải vị ở Thig 1.2 không?", a: "Không. Tên Pāḷi giống nhau (Muttātherīgāthā) nhưng lời kệ khác hẳn; bài này gọi là vị khác để phân biệt với Thig 1.2." }
+  - { q: "Thig 1.11 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.11." }
+source: "SuttaCentral - Therīgāthā 1.11 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Kệ thứ mười một của *Trưởng Lão Ni Kệ* là tiếng reo của Thánh ni Muttā: "Lành thay tôi đã được giải thoát", khỏi việc nhà nặng nhọc và khỏi cả sanh tử.
+
+> 📜 **Kinh tương đương (theo SuttaCentral):** /api/parallels không ghi bản tương đương nào.
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · [Thig 1.5 - Thánh ni Tissā (vị khác)](/blog/thig1-5-thanh-ni-tissa-vi-khac/) · [Thig 1.6 - Thánh ni Dhīrā](/blog/thig1-6-thanh-ni-dhira/) · [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/) · [Thig 1.8 - Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/) · [Thig 1.9 - Thánh ni Bhadrā](/blog/thig1-9-thanh-ni-bhadra/) · [Thig 1.10 - Thánh ni Upasamā](/blog/thig1-10-thanh-ni-upasama/) · **Thig 1.11 - Thánh ni Muttā (vị khác)** · [Thig 1.12 - Thánh ni Dhammadinnā](/blog/thig1-12-thanh-ni-dhammadinna/) · Thig 1.13 - Visākhā · Thig 1.14 - Sumanā · Thig 1.15 - Uttarā · Thig 1.16 - Sumanā xuất gia lúc già · Thig 1.17 - Dhammā · Thig 1.18 - Saṅghā (Thig 1.13-1.18 chưa có bài).
+
+**Các nhóm sau:** Nhóm Hai (10 bài) · Nhóm Ba (8) · Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Bản Việt ghi: "Trưởng lão ni Muttā đã nói lời kệ như thế" ([thig1.11/vi/indacanda](https://suttacentral.net/thig1.11/vi/indacanda)). Bản Pāḷi kết bằng <span class="pali">"… Muttā therī …."</span> ([thig1.11/pli/ms](https://suttacentral.net/thig1.11/pli/ms)). Cùng tên với vị ở [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/), nhưng đây là kệ khác, tự lời vị Ni nói ra chứ không phải lời khuyên gửi tới.
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Muttā (vị khác) - Thig 1.11 (Muttātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Sumuttā sādhumuttāmhi,<br/>tīhi khujjehi muttiyā;<br/>Udukkhalena musalena,<br/>patinā khujjakena ca;<br/>Muttāmhi jātimaraṇā,<br/>bhavanetti samūhatā”ti.<br/>… Muttā therī ….</p>
+<p class="viet">“Lành thay tôi đã được giải thoát, đã khéo được giải thoát với sự giải thoát ba điều tệ hại là cái cối, cái chày, và ông chồng lưng còng. Tôi đã được giải thoát khỏi sanh tử, lối dẫn đi tái sanh đã được xóa sạch.”</p>
+<p class="viet">Trưởng lão ni Muttā đã nói lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Muttā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.11/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.11/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Giải thoát, chơi chữ trên tên.** <span class="pali">"Sumuttā sādhumuttāmhi"</span>, bản Việt: "Lành thay tôi đã được giải thoát, đã khéo được giải thoát". Tên Muttā và chữ <span class="pali">mutta</span> (đã thoát) là một gốc.
+
+**Ba điều tệ hại.** <span class="pali">"tīhi khujjehi muttiyā"</span>, bản Việt: "ba điều tệ hại là cái cối, cái chày, và ông chồng lưng còng". Chữ <span class="pali">khujja</span> nghĩa đen là còng, cong: cối, chày và người chồng đều là gánh nặng đời tại gia mà vị Ni đã bỏ lại khi [xuất gia](/tra-cuu/xuat-gia/).
+
+**Thoát sanh tử.** <span class="pali">"Muttāmhi jātimaraṇā, bhavanetti samūhatā"</span>, bản Việt: "Tôi đã được giải thoát khỏi sanh tử, lối dẫn đi tái sanh đã được xóa sạch". Từ cái thoát nhỏ đời thường, kệ bước sang [giải thoát](/tra-cuu/giai-thoat/) rốt ráo.
+
+## Ý nghĩa
+
+Kệ này mộc mạc và rất đời: niềm vui buông được cái chày giã gạo được đặt cạnh niềm vui ra khỏi vòng tái sinh. Trước đó là [Thig 1.10 - Thánh ni Upasamā](/blog/thig1-10-thanh-ni-upasama/); đọc tiếp [Thig 1.12 - Thánh ni Dhammadinnā](/blog/thig1-12-thanh-ni-dhammadinna/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Giải thoát](/tra-cuu/giai-thoat/) · [Xuất gia](/tra-cuu/xuat-gia/) · [Niết Bàn](/tra-cuu/niet-ban/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig1.11/pli/ms](https://suttacentral.net/thig1.11/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig1.11/vi/indacanda](https://suttacentral.net/thig1.11/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig1.11 → không có.
