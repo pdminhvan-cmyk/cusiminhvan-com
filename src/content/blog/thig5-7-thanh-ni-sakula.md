@@ -1,0 +1,84 @@
+---
+title: "Thig 5.7 - Kệ Thánh Ni Sakulā (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 5.7 - Thánh ni Sakulā: nghe pháp và thiên nhãn"
+description: "Thig 5.7: Thánh ni Sakulā nghe Pháp từ vị tỳ khưu khi còn tại gia, bỏ con cái tài sản để xuất gia, nhớ đời trước, thiên nhãn trong sạch, dứt mọi lậu hoặc."
+pubDate: 2026-12-02T09:30:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Năm, kệ 7"
+heroImage: "/images/posts/thig5-7-hero-v1.webp"
+heroAlt: "Vị tu sĩ ngồi giảng pháp dưới rặng tre, người tại gia chắp tay lắng nghe - Thig 5.7, kệ Thánh ni Sakulā"
+faq:
+  - { q: "Kệ Thig 5.7 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Sakulā khi còn tại gia nghe Pháp của vị tỳ khưu, thấy Niết Bàn; vị ấy lìa con cái, tài sản để xuất gia, tu tập, nhớ đời trước, thiên nhãn trong sạch và dứt tất cả lậu hoặc." }
+  - { q: "Thig 5.7 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 5.7 tương đương Thi-ap 24 trong Apadāna, chưa có bài trên site." }
+  - { q: "Vị ấy thấy các hành như thế nào?", a: "Pali Saṅkhāre parato disvā, bản Việt: Sau khi nhìn thấy các hành là vô ngã, được sanh lên do nhân, (có bản chất) bị tan rã." }
+source: "SuttaCentral - Therigatha 5.7 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** "Trong khi sống tại gia, tôi đã lắng nghe Pháp của vị tỳ khưu"; Thánh ni Sakulā kết: "tôi đã dứt bỏ tất cả các lậu hoặc, tôi có được trạng thái mát mẻ, chứng được Niết Bàn".
+
+> 📚 **Kinh tương đương (theo SuttaCentral):** Thi-ap 24 (Apadāna, chưa có bài trên site).
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ, đủ trên site:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · [Thig 1.5 - Thánh ni Tissā (vị khác)](/blog/thig1-5-thanh-ni-tissa-vi-khac/) · [Thig 1.6 - Thánh ni Dhīrā](/blog/thig1-6-thanh-ni-dhira/) · [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/) · [Thig 1.8 - Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/) · [Thig 1.9 - Thánh ni Bhadrā](/blog/thig1-9-thanh-ni-bhadra/) · [Thig 1.10 - Thánh ni Upasamā](/blog/thig1-10-thanh-ni-upasama/) · [Thig 1.11 - Thánh ni Muttā (vị khác)](/blog/thig1-11-thanh-ni-mutta-vi-khac/) · [Thig 1.12 - Thánh ni Dhammadinnā](/blog/thig1-12-thanh-ni-dhammadinna/) · [Thig 1.13 - Thánh ni Visākhā](/blog/thig1-13-thanh-ni-visakha/) · [Thig 1.14 - Thánh ni Sumanā](/blog/thig1-14-thanh-ni-sumana/) · [Thig 1.15 - Thánh ni Uttarā](/blog/thig1-15-thanh-ni-uttara/) · [Thig 1.16 - Thánh ni Sumanā xuất gia lúc già](/blog/thig1-16-thanh-ni-sumana-xuat-gia-luc-gia/) · [Thig 1.17 - Thánh ni Dhammā](/blog/thig1-17-thanh-ni-dhamma/) · [Thig 1.18 - Thánh ni Saṅghā](/blog/thig1-18-thanh-ni-sangha/).
+
+**Nhóm Hai (Dukanipāta), 10 bài kệ, đủ trên site:** [Thig 2.1 - Thánh ni Abhirūpanandā](/blog/thig2-1-thanh-ni-abhirupananda/) · [Thig 2.2 - Thánh ni Jentā](/blog/thig2-2-thanh-ni-jenta/) · [Thig 2.3 - Thánh ni Sumaṅgalamātā](/blog/thig2-3-thanh-ni-sumangalamata/) · [Thig 2.4 - Thánh ni Aḍḍhakāsī](/blog/thig2-4-thanh-ni-addhakasi/) · [Thig 2.5 - Thánh ni Cittā](/blog/thig2-5-thanh-ni-citta/) · [Thig 2.6 - Thánh ni Mettikā](/blog/thig2-6-thanh-ni-mettika/) · [Thig 2.7 - Thánh ni Mittā (vị khác)](/blog/thig2-7-thanh-ni-mitta-vi-khac/) · [Thig 2.8 - Thánh ni Abhayamātā](/blog/thig2-8-thanh-ni-abhayamata/) · [Thig 2.9 - Thánh ni Abhayā](/blog/thig2-9-thanh-ni-abhaya/) · [Thig 2.10 - Thánh ni Sāmā](/blog/thig2-10-thanh-ni-sama/).
+
+**Nhóm Ba (Tikanipāta), 8 bài kệ, đủ trên site:** [Thig 3.1 - Thánh ni Sāmā (vị khác)](/blog/thig3-1-thanh-ni-sama-vi-khac/) · [Thig 3.2 - Thánh ni Uttamā](/blog/thig3-2-thanh-ni-uttama/) · [Thig 3.3 - Thánh ni Uttamā (vị khác)](/blog/thig3-3-thanh-ni-uttama-vi-khac/) · [Thig 3.4 - Thánh ni Dantikā](/blog/thig3-4-thanh-ni-dantika/) · [Thig 3.5 - Thánh ni Ubbirī](/blog/thig3-5-thanh-ni-ubbiri/) · [Thig 3.6 - Thánh ni Sukkā](/blog/thig3-6-thanh-ni-sukka/) · [Thig 3.7 - Thánh ni Selā](/blog/thig3-7-thanh-ni-sela/) · [Thig 3.8 - Thánh ni Somā](/blog/thig3-8-thanh-ni-soma/).
+
+**Nhóm Bốn (Catukkanipāta), 1 bài kệ, đủ trên site:** [Thig 4.1 - Thánh ni Bhaddā Kāpilānī](/blog/thig4-1-thanh-ni-bhadda-kapilani/).
+
+**Nhóm Năm (Pañcakanipāta), 12 bài kệ:** [Thig 5.1 - Một Vị Ni Vô Danh (Nhóm Năm)](/blog/thig5-1-mot-vi-ni-vo-danh/) · [Thig 5.2 - Thánh ni Vimalā](/blog/thig5-2-thanh-ni-vimala/) · [Thig 5.3 - Thánh ni Sīhā](/blog/thig5-3-thanh-ni-siha/) · [Thig 5.4 - Thánh ni Sundarīnandā](/blog/thig5-4-thanh-ni-sundarinanda/) · [Thig 5.5 - Thánh ni Nanduttarā](/blog/thig5-5-thanh-ni-nanduttara/) · [Thig 5.6 - Thánh ni Mittākāḷī](/blog/thig5-6-thanh-ni-mittakali/) · **Thig 5.7 - Thánh ni Sakulā** · Thig 5.8 - Thánh ni Soṇā · Thig 5.9 - Thánh ni Bhaddā Kuṇḍalakesā · Thig 5.10 - Thánh ni Paṭācārā · Thig 5.11 - Ba Mươi Vị Ni (Tiṁsamattā) · Thig 5.12 - Thánh ni Candā (chưa có bài).
+
+**Các nhóm sau:** Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Pali kết bằng <span class="pali">"Sakulā therī"</span> ([thig5.7/pli/ms](https://suttacentral.net/thig5.7/pli/ms)); bản Việt ghi: "Trưởng lão ni Sakulā đã nói những lời kệ như thế" ([thig5.7/vi/indacanda](https://suttacentral.net/thig5.7/vi/indacanda)). Kệ đi trọn lộ trình: nghe pháp tại gia, [xuất gia](/tra-cuu/xuat-gia/), tu tập sự, thọ giới [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/), chứng quả.
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Sakulā - Thig 5.7 (Sakulātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Agārasmiṁ vasantīhaṁ,<br/>dhammaṁ sutvāna bhikkhuno;<br/>Addasaṁ virajaṁ dhammaṁ,<br/>nibbānaṁ padamaccutaṁ.<br/>Sāhaṁ puttaṁ dhītarañca,<br/>dhanadhaññañca chaḍḍiya;<br/>Kese chedāpayitvāna,<br/>pabbajiṁ anagāriyaṁ.<br/>Sikkhamānā ahaṁ santī,<br/>bhāventī maggamañjasaṁ;<br/>Pahāsiṁ rāgadosañca,<br/>tadekaṭṭhe ca āsave.<br/>Bhikkhunī upasampajja,<br/>pubbajātimanussariṁ;<br/>Dibbacakkhu visodhitaṁ,<br/>vimalaṁ sādhubhāvitaṁ.<br/>Saṅkhāre parato disvā,<br/>hetujāte palokite;<br/>Pahāsiṁ āsave sabbe,<br/>sītibhūtāmhi nibbutā”ti.<br/>… Sakulā therī ….</p>
+<p class="viet">“Trong khi sống tại gia, tôi đã lắng nghe Pháp của vị tỳ khưu, tôi đã nhìn thấy pháp xa lìa luyến ái, Niết Bàn, vị thế Bất Hoại.</p>
+<p class="viet">Sau khi lìa bỏ con trai, con gái, tài sản, và lúa gạo, sau khi nhờ người cạo tóc, tôi đây đã xuất gia sống đời không nhà.</p>
+<p class="viet">Trong khi là cô ni tu tập sự, trong khi tu tập Đạo Lộ thẳng tắp, tôi đã dứt bỏ luyến ái và sân hận, luôn cả các lậu hoặc đồng sanh với chúng.</p>
+<p class="viet">Sau khi đã được tu lên bậc trên trở thành tỳ khưu ni, tôi đã nhớ lại đời sống trước đây. Thiên nhãn đã được trong sạch, không vết nhơ, đã được tu tập tốt đẹp.</p>
+<p class="viet">Sau khi nhìn thấy các hành là vô ngã, được sanh lên do nhân, (có bản chất) bị tan rã, tôi đã dứt bỏ tất cả các lậu hoặc, tôi có được trạng thái mát mẻ, chứng được Niết Bàn.”</p>
+<p class="viet">Trưởng lão ni Sakulā đã nói những lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Sakulā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig5.7/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig5.7/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Nghe pháp tại gia.** <span class="pali">"Agārasmiṁ vasantīhaṁ, dhammaṁ sutvāna bhikkhuno"</span>, bản Việt: "Trong khi sống tại gia, tôi đã lắng nghe Pháp của vị tỳ khưu, tôi đã nhìn thấy pháp xa lìa luyến ái, Niết Bàn, vị thế Bất Hoại." Xem [Niết-bàn](/tra-cuu/niet-ban/).
+
+**Lìa bỏ để xuất gia.** <span class="pali">"Sāhaṁ puttaṁ dhītarañca, dhanadhaññañca chaḍḍiya"</span>, bản Việt: "Sau khi lìa bỏ con trai, con gái, tài sản, và lúa gạo, sau khi nhờ người cạo tóc, tôi đây đã xuất gia sống đời không nhà."
+
+**Thời tu tập sự.** <span class="pali">"Pahāsiṁ rāgadosañca, tadekaṭṭhe ca āsave"</span>, bản Việt: "tôi đã dứt bỏ luyến ái và sân hận, luôn cả các lậu hoặc đồng sanh với chúng." Xem [tham](/tra-cuu/tham/), [sân](/tra-cuu/san/).
+
+**Túc mạng và thiên nhãn.** <span class="pali">"Bhikkhunī upasampajja, pubbajātimanussariṁ"</span>, bản Việt: "Sau khi đã được tu lên bậc trên trở thành tỳ khưu ni, tôi đã nhớ lại đời sống trước đây. Thiên nhãn đã được trong sạch, không vết nhơ, đã được tu tập tốt đẹp." Xem [tam minh](/tra-cuu/tam-minh/).
+
+**Thấy các hành, dứt lậu hoặc.** <span class="pali">"Saṅkhāre parato disvā, hetujāte palokite"</span>, bản Việt: "Sau khi nhìn thấy các hành là vô ngã, được sanh lên do nhân, (có bản chất) bị tan rã, tôi đã dứt bỏ tất cả các lậu hoặc, tôi có được trạng thái mát mẻ, chứng được Niết Bàn." Xem [hành](/tra-cuu/hanh-sankhara/), [lậu hoặc](/tra-cuu/lau-hoac/).
+
+## Ý nghĩa
+
+Một lần nghe pháp đúng lúc đủ mở con đường; phần còn lại là tu tập từng bậc cho đến khi thấy các hành do nhân sanh và tan rã. Đối chiếu [Pháp Cú 423](/blog/phap-cu-423-ai-biet-duoc-doi-truoc/), và kệ nhớ đời trước của [Thig 4.1 - Thánh ni Bhaddā Kāpilānī](/blog/thig4-1-thanh-ni-bhadda-kapilani/). Kệ trước [Thig 5.6 - Thánh ni Mittākāḷī](/blog/thig5-6-thanh-ni-mittakali/); Thig 5.8 chưa có bài.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Xuất gia](/tra-cuu/xuat-gia/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Tham](/tra-cuu/tham/) · [Sân](/tra-cuu/san/) · [Tam minh](/tra-cuu/tam-minh/) · [Hành](/tra-cuu/hanh-sankhara/) · [Lậu hoặc](/tra-cuu/lau-hoac/)
+
+## Nguồn tham khảo
+
+- Pali (Mahāsaṅgīti): [suttacentral.net/thig5.7/pli/ms](https://suttacentral.net/thig5.7/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig5.7/vi/indacanda](https://suttacentral.net/thig5.7/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig5.7 - Thi-ap 24 (chưa có bài).
