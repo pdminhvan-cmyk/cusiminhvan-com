@@ -1,0 +1,73 @@
+---
+title: "Thig 2.6 - Kệ Thánh Ni Mettikā (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 2.6 - Thánh ni Mettikā: ngồi đá, tâm giải thoát"
+description: "Thig 2.6: Thánh ni Mettikā đau đớn, yếu sức, tuổi trẻ đã qua, chống gậy lên núi, ngồi trên tảng đá, tâm được giải thoát. Pāḷi, bản Việt Ngài Indacanda."
+pubDate: 2026-12-02T02:30:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Hai, kệ 6"
+heroImage: "/images/posts/thig2-6-hero-v1.webp"
+heroAlt: "Vị tu sĩ đắp y ngồi thiền trên tảng đá giữa núi rừng - Thig 2.6, kệ Thánh ni Mettikā"
+faq:
+  - { q: "Kệ Thig 2.6 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, dù đau đớn, yếu sức, tuổi trẻ đã đi qua, Thánh ni Mettikā tựa gậy trèo lên núi, để y hai lớp xuống, úp bình bát, ngồi xuống tảng đá và tâm được giải thoát; Ba Minh được thành tựu." }
+  - { q: "Thig 2.6 khác Thig 2.5 ở đâu?", a: "Thig 2.5 tả thân gầy ốm, bệnh và kết ở chỗ phá tan khối tăm tối. Thig 2.6 tả tuổi trẻ đã qua, kết ở tâm giải thoát và Ba Minh." }
+  - { q: "Thig 2.6 có kinh tương đương không?", a: "Có. /api/parallels ghi thi-ap2 (Trưởng Lão Ni Thí Dụ). Bài này chưa có trên site." }
+source: "SuttaCentral - Therīgāthā 2.6 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Kệ Thánh ni Mettikā: "tuổi trẻ đã đi qua", vẫn chống gậy lên núi; ngồi trên tảng đá thì "tâm của tôi đã được giải thoát".
+
+> 📚 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi thi-ap2 (Theriapadāna). Bài này chưa có trên site.
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ, đủ trên site:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · [Thig 1.5 - Thánh ni Tissā (vị khác)](/blog/thig1-5-thanh-ni-tissa-vi-khac/) · [Thig 1.6 - Thánh ni Dhīrā](/blog/thig1-6-thanh-ni-dhira/) · [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/) · [Thig 1.8 - Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/) · [Thig 1.9 - Thánh ni Bhadrā](/blog/thig1-9-thanh-ni-bhadra/) · [Thig 1.10 - Thánh ni Upasamā](/blog/thig1-10-thanh-ni-upasama/) · [Thig 1.11 - Thánh ni Muttā (vị khác)](/blog/thig1-11-thanh-ni-mutta-vi-khac/) · [Thig 1.12 - Thánh ni Dhammadinnā](/blog/thig1-12-thanh-ni-dhammadinna/) · [Thig 1.13 - Thánh ni Visākhā](/blog/thig1-13-thanh-ni-visakha/) · [Thig 1.14 - Thánh ni Sumanā](/blog/thig1-14-thanh-ni-sumana/) · [Thig 1.15 - Thánh ni Uttarā](/blog/thig1-15-thanh-ni-uttara/) · [Thig 1.16 - Thánh ni Sumanā xuất gia lúc già](/blog/thig1-16-thanh-ni-sumana-xuat-gia-luc-gia/) · [Thig 1.17 - Thánh ni Dhammā](/blog/thig1-17-thanh-ni-dhamma/) · [Thig 1.18 - Thánh ni Saṅghā](/blog/thig1-18-thanh-ni-sangha/).
+
+**Nhóm Hai (Dukanipāta), 10 bài kệ:** [Thig 2.1 - Thánh ni Abhirūpanandā](/blog/thig2-1-thanh-ni-abhirupananda/) · [Thig 2.2 - Thánh ni Jentā](/blog/thig2-2-thanh-ni-jenta/) · [Thig 2.3 - Thánh ni Sumaṅgalamātā](/blog/thig2-3-thanh-ni-sumangalamata/) · [Thig 2.4 - Thánh ni Aḍḍhakāsī](/blog/thig2-4-thanh-ni-addhakasi/) · [Thig 2.5 - Thánh ni Cittā](/blog/thig2-5-thanh-ni-citta/) · **Thig 2.6 - Thánh ni Mettikā** · Thig 2.7 - Mittā · Thig 2.8 - Abhayamātā · Thig 2.9 - Abhayā · Thig 2.10 - Sāmā (Thig 2.7-2.10 chưa có bài).
+
+**Các nhóm sau:** Nhóm Ba (8) · Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Pāḷi kết bằng <span class="pali">"Mettikā therī"</span> ([thig2.6/pli/ms](https://suttacentral.net/thig2.6/pli/ms)); bản Việt ghi: "Trưởng lão ni Mettikā đã nói những lời kệ như thế" ([thig2.6/vi/indacanda](https://suttacentral.net/thig2.6/vi/indacanda)). Kệ song đôi với kệ trước của [Thánh ni Cittā](/blog/thig2-5-thanh-ni-citta/).
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Mettikā - Thig 2.6 (Mettikātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Kiñcāpi khomhi dukkhitā,<br/>dubbalā gatayobbanā;<br/>Daṇḍamolubbha gacchāmi,<br/>pabbataṁ abhirūhiya.<br/>Nikkhipitvāna saṅghāṭiṁ,<br/>pattakañca nikujjiya;<br/>Nisinnā camhi selamhi,<br/>atha cittaṁ vimucci me;<br/>Tisso vijjā anuppattā,<br/>kataṁ buddhassa sāsanan”ti.<br/>… Mettikā therī ….</p>
+<p class="viet">“Mặc dầu tôi bị đau đớn, yếu sức, tuổi trẻ đã đi qua, sau khi tựa vào cây gậy, tôi đi, trèo lên ngọn núi.</p>
+<p class="viet">Sau khi để y hai lớp xuống, và lập úp lại cái bình bát nhỏ, tôi đã ngồi xuống ở tảng đá, và tâm của tôi đã được giải thoát. Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành.”</p>
+<p class="viet">Trưởng lão ni Mettikā đã nói những lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Mettikā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig2.6/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig2.6/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Tuổi trẻ đã qua.** <span class="pali">"Kiñcāpi khomhi dukkhitā, dubbalā gatayobbanā"</span>, bản Việt: "Mặc dầu tôi bị đau đớn, yếu sức, tuổi trẻ đã đi qua". Thân già là chỗ thấy rõ [vô thường](/tra-cuu/vo-thuong/).
+
+**Lên núi, đặt y bát.** Bản Việt: "sau khi tựa vào cây gậy, tôi đi, trèo lên ngọn núi." Rồi: "Sau khi để y hai lớp xuống, và lập úp lại cái bình bát nhỏ".
+
+**Ngồi trên đá.** <span class="pali">"Nisinnā camhi selamhi, atha cittaṁ vimucci me"</span>, bản Việt: "tôi đã ngồi xuống ở tảng đá, và tâm của tôi đã được giải thoát." Xem [giải thoát](/tra-cuu/giai-thoat/).
+
+**Ba Minh.** <span class="pali">"Tisso vijjā anuppattā, kataṁ buddhassa sāsanan"</span>, bản Việt: "Ba Minh đã được thành tựu, lời dạy của đức Phật đã được thực hành." Xem [Tam minh](/tra-cuu/tam-minh/).
+
+## Ý nghĩa
+
+Hai kệ Cittā và Mettikā gần như cùng một hình ảnh, khác ở chỗ kết. Đặt cạnh nhau, chúng cho thấy phá vô minh và tâm giải thoát là một việc nhìn từ hai phía. Đọc thêm [Pháp Cú 94](/blog/phap-cu-94-can-an-tinh-chu-thien-cung-ai-mo/) về người căn an tịnh và [Kinh Dạy Vacchagotta về Tam Minh](/blog/mn71-kinh-day-vacchagotta-ve-tam-minh-tevijjavaccha/). Xem kệ trước [Thig 2.5 - Thánh ni Cittā](/blog/thig2-5-thanh-ni-citta/); các kệ Thig 2.7-2.10 chưa có bài.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Vô thường](/tra-cuu/vo-thuong/) · [Giải thoát](/tra-cuu/giai-thoat/) · [Tam minh](/tra-cuu/tam-minh/) · [A-la-hán](/tra-cuu/a-la-han/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig2.6/pli/ms](https://suttacentral.net/thig2.6/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig2.6/vi/indacanda](https://suttacentral.net/thig2.6/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig2.6 — thi-ap2 (chưa có bài trên site).

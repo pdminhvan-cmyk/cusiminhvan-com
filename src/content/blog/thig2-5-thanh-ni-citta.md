@@ -1,0 +1,73 @@
+---
+title: "Thig 2.5 - Kệ Thánh Ni Cittā (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 2.5 - Thánh ni Cittā: chống gậy lên núi"
+description: "Thig 2.5: Thánh ni Cittā gầy ốm, bệnh, yếu sức vẫn chống gậy trèo lên núi, để y xuống, úp bát, tựa đá, phá tan khối tăm tối. Pāḷi, bản Việt Ngài Indacanda."
+pubDate: 2026-12-02T02:20:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Hai, kệ 5"
+heroImage: "/images/posts/thig2-5-hero-v1.webp"
+heroAlt: "Vị tu sĩ đắp y đi trên lối đá dẫn lên núi - Thig 2.5, kệ Thánh ni Cittā"
+faq:
+  - { q: "Kệ Thig 2.5 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, dù gầy ốm, bị bệnh, vô cùng yếu sức, Thánh ni Cittā tựa gậy trèo lên núi, để y hai lớp xuống, úp bình bát, tựa người vào tảng đá và phá tan khối tăm tối (vô minh)." }
+  - { q: "Thig 2.5 và Thig 2.6 giống nhau ở đâu?", a: "Cả hai kệ đều có cảnh tựa gậy trèo lên núi, để y hai lớp xuống và úp bình bát. Thig 2.5 kết ở chỗ phá tan khối tăm tối, Thig 2.6 kết ở tâm giải thoát và Ba Minh." }
+  - { q: "Thig 2.5 có kinh tương đương không?", a: "Có. /api/parallels ghi thi-ap5 (Trưởng Lão Ni Thí Dụ). Bài này chưa có trên site." }
+source: "SuttaCentral - Therīgāthā 2.5 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Kệ Thánh ni Cittā: thân "gầy ốm, bị bệnh, vô cùng yếu sức" vẫn chống gậy lên núi, ngồi tựa đá và phá tan khối tăm tối.
+
+> 📚 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi thi-ap5 (Theriapadāna). Bài này chưa có trên site.
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ, đủ trên site:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · [Thig 1.5 - Thánh ni Tissā (vị khác)](/blog/thig1-5-thanh-ni-tissa-vi-khac/) · [Thig 1.6 - Thánh ni Dhīrā](/blog/thig1-6-thanh-ni-dhira/) · [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/) · [Thig 1.8 - Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/) · [Thig 1.9 - Thánh ni Bhadrā](/blog/thig1-9-thanh-ni-bhadra/) · [Thig 1.10 - Thánh ni Upasamā](/blog/thig1-10-thanh-ni-upasama/) · [Thig 1.11 - Thánh ni Muttā (vị khác)](/blog/thig1-11-thanh-ni-mutta-vi-khac/) · [Thig 1.12 - Thánh ni Dhammadinnā](/blog/thig1-12-thanh-ni-dhammadinna/) · [Thig 1.13 - Thánh ni Visākhā](/blog/thig1-13-thanh-ni-visakha/) · [Thig 1.14 - Thánh ni Sumanā](/blog/thig1-14-thanh-ni-sumana/) · [Thig 1.15 - Thánh ni Uttarā](/blog/thig1-15-thanh-ni-uttara/) · [Thig 1.16 - Thánh ni Sumanā xuất gia lúc già](/blog/thig1-16-thanh-ni-sumana-xuat-gia-luc-gia/) · [Thig 1.17 - Thánh ni Dhammā](/blog/thig1-17-thanh-ni-dhamma/) · [Thig 1.18 - Thánh ni Saṅghā](/blog/thig1-18-thanh-ni-sangha/).
+
+**Nhóm Hai (Dukanipāta), 10 bài kệ:** [Thig 2.1 - Thánh ni Abhirūpanandā](/blog/thig2-1-thanh-ni-abhirupananda/) · [Thig 2.2 - Thánh ni Jentā](/blog/thig2-2-thanh-ni-jenta/) · [Thig 2.3 - Thánh ni Sumaṅgalamātā](/blog/thig2-3-thanh-ni-sumangalamata/) · [Thig 2.4 - Thánh ni Aḍḍhakāsī](/blog/thig2-4-thanh-ni-addhakasi/) · **Thig 2.5 - Thánh ni Cittā** · [Thig 2.6 - Thánh ni Mettikā](/blog/thig2-6-thanh-ni-mettika/) · Thig 2.7 - Mittā · Thig 2.8 - Abhayamātā · Thig 2.9 - Abhayā · Thig 2.10 - Sāmā (Thig 2.7-2.10 chưa có bài).
+
+**Các nhóm sau:** Nhóm Ba (8) · Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Pāḷi kết bằng <span class="pali">"Cittā therī"</span> ([thig2.5/pli/ms](https://suttacentral.net/thig2.5/pli/ms)); bản Việt ghi: "Trưởng lão ni Cittā đã nói những lời kệ như thế" ([thig2.5/vi/indacanda](https://suttacentral.net/thig2.5/vi/indacanda)). Kệ này gần như song đôi với kệ kế tiếp của Thánh ni Mettikā.
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Cittā - Thig 2.5 (Cittātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Kiñcāpi khomhi kisikā,<br/>gilānā bāḷhadubbalā;<br/>Daṇḍamolubbha gacchāmi,<br/>pabbataṁ abhirūhiya.<br/>Saṅghāṭiṁ nikkhipitvāna,<br/>pattakañca nikujjiya;<br/>Sele khambhesimattānaṁ,<br/>tamokhandhaṁ padāliyā”ti.<br/>… Cittā therī ….</p>
+<p class="viet">“Mặc dầu tôi là gầy ốm, bị bệnh, vô cùng yếu sức, sau khi tựa vào cây gậy, tôi đi, trèo lên ngọn núi.</p>
+<p class="viet">Sau khi để y hai lớp xuống, và lập úp lại cái bình bát nhỏ, tôi đã tựa người vào tảng đá, sau khi đã phá tan khối đống tăm tối (vô minh).”</p>
+<p class="viet">Trưởng lão ni Cittā đã nói những lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Cittā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig2.5/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig2.5/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Thân yếu.** <span class="pali">"Kiñcāpi khomhi kisikā, gilānā bāḷhadubbalā"</span>, bản Việt: "Mặc dầu tôi là gầy ốm, bị bệnh, vô cùng yếu sức". Kệ không giấu sự yếu đuối của thân.
+
+**Lên núi.** <span class="pali">"Daṇḍamolubbha gacchāmi, pabbataṁ abhirūhiya"</span>, bản Việt: "sau khi tựa vào cây gậy, tôi đi, trèo lên ngọn núi." Thân bệnh không làm dừng [tinh tấn](/tra-cuu/chanh-tinh-tan/).
+
+**Đặt y, úp bát.** Bản Việt: "Sau khi để y hai lớp xuống, và lập úp lại cái bình bát nhỏ, tôi đã tựa người vào tảng đá". Hai vật tùy thân của vị [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) được đặt xuống trước giờ ngồi.
+
+**Phá vô minh.** <span class="pali">"tamokhandhaṁ padāliyā"</span>, bản Việt: "sau khi đã phá tan khối đống tăm tối (vô minh)." Xem [vô minh](/tra-cuu/vo-minh/).
+
+## Ý nghĩa
+
+Kệ cho thấy tu không chờ thân khỏe. Gậy, núi, tảng đá là những chỗ dựa rất thật; chỗ phá được là bóng tối trong tâm. Đọc thêm [Pháp Cú 378](/blog/phap-cu-378-xung-danh-bac-tich-tinh/) và [Kinh Sợ Hãi Khiếp Đảm](/blog/mn4-kinh-so-hai-khiep-dam-bhayabherava/) về sống nơi rừng núi. Xem kệ trước [Thig 2.4 - Thánh ni Aḍḍhakāsī](/blog/thig2-4-thanh-ni-addhakasi/) và đọc tiếp [Thig 2.6 - Thánh ni Mettikā](/blog/thig2-6-thanh-ni-mettika/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Chánh tinh tấn](/tra-cuu/chanh-tinh-tan/) · [Vô minh](/tra-cuu/vo-minh/) · [Giải thoát](/tra-cuu/giai-thoat/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig2.5/pli/ms](https://suttacentral.net/thig2.5/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig2.5/vi/indacanda](https://suttacentral.net/thig2.5/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig2.5 — thi-ap5 (chưa có bài trên site).

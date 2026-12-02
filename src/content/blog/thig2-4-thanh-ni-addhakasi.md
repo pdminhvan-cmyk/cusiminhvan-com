@@ -1,0 +1,73 @@
+---
+title: "Thig 2.4 - Kệ Thánh Ni Aḍḍhakāsī (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 2.4 - Thánh ni Aḍḍhakāsī: nhàm chán sắc đẹp"
+description: "Thig 2.4: Thánh ni Aḍḍhakāsī từng được định giá bằng nửa xứ Kāsi, rồi nhàm chán sắc đẹp, ly tham, chứng Ba Minh. Pāḷi, bản Việt Ngài Indacanda."
+pubDate: 2026-12-02T02:10:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Hai, kệ 4"
+heroImage: "/images/posts/thig2-4-hero-v1.webp"
+heroAlt: "Vị tu sĩ ngồi thiền trên tảng đá giữa rừng thông - Thig 2.4, kệ Thánh ni Aḍḍhakāsī"
+faq:
+  - { q: "Kệ Thig 2.4 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, thu nhập của Thánh ni Aḍḍhakāsī từng nhiều như tiền thuế xứ Kāsi, thị dân định giá vị này bằng một nửa; rồi vị ấy nhàm chán sắc đẹp, không còn luyến ái, chứng Ba Minh." }
+  - { q: "Tên Aḍḍhakāsī liên quan gì đến lời kệ?", a: "Aḍḍha là một nửa, Kāsi là tên xứ. Lời kệ kể thị dân xác định giá của vị ni bằng một nửa, khớp với tên gọi." }
+  - { q: "Thig 2.4 có kinh tương đương không?", a: "Có. /api/parallels ghi thi-ap37 (Trưởng Lão Ni Thí Dụ). Bài này chưa có trên site." }
+source: "SuttaCentral - Therīgāthā 2.4 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Kệ Thánh ni Aḍḍhakāsī kể chuyện một người từng được định giá bằng tiền, rồi "đã nhàm chán sắc đẹp" và chứng Ba Minh.
+
+> 📚 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi thi-ap37 (Theriapadāna). Bài này chưa có trên site.
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ, đủ trên site:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · [Thig 1.5 - Thánh ni Tissā (vị khác)](/blog/thig1-5-thanh-ni-tissa-vi-khac/) · [Thig 1.6 - Thánh ni Dhīrā](/blog/thig1-6-thanh-ni-dhira/) · [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/) · [Thig 1.8 - Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/) · [Thig 1.9 - Thánh ni Bhadrā](/blog/thig1-9-thanh-ni-bhadra/) · [Thig 1.10 - Thánh ni Upasamā](/blog/thig1-10-thanh-ni-upasama/) · [Thig 1.11 - Thánh ni Muttā (vị khác)](/blog/thig1-11-thanh-ni-mutta-vi-khac/) · [Thig 1.12 - Thánh ni Dhammadinnā](/blog/thig1-12-thanh-ni-dhammadinna/) · [Thig 1.13 - Thánh ni Visākhā](/blog/thig1-13-thanh-ni-visakha/) · [Thig 1.14 - Thánh ni Sumanā](/blog/thig1-14-thanh-ni-sumana/) · [Thig 1.15 - Thánh ni Uttarā](/blog/thig1-15-thanh-ni-uttara/) · [Thig 1.16 - Thánh ni Sumanā xuất gia lúc già](/blog/thig1-16-thanh-ni-sumana-xuat-gia-luc-gia/) · [Thig 1.17 - Thánh ni Dhammā](/blog/thig1-17-thanh-ni-dhamma/) · [Thig 1.18 - Thánh ni Saṅghā](/blog/thig1-18-thanh-ni-sangha/).
+
+**Nhóm Hai (Dukanipāta), 10 bài kệ:** [Thig 2.1 - Thánh ni Abhirūpanandā](/blog/thig2-1-thanh-ni-abhirupananda/) · [Thig 2.2 - Thánh ni Jentā](/blog/thig2-2-thanh-ni-jenta/) · [Thig 2.3 - Thánh ni Sumaṅgalamātā](/blog/thig2-3-thanh-ni-sumangalamata/) · **Thig 2.4 - Thánh ni Aḍḍhakāsī** · [Thig 2.5 - Thánh ni Cittā](/blog/thig2-5-thanh-ni-citta/) · [Thig 2.6 - Thánh ni Mettikā](/blog/thig2-6-thanh-ni-mettika/) · Thig 2.7 - Mittā · Thig 2.8 - Abhayamātā · Thig 2.9 - Abhayā · Thig 2.10 - Sāmā (Thig 2.7-2.10 chưa có bài).
+
+**Các nhóm sau:** Nhóm Ba (8) · Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Pāḷi kết bằng <span class="pali">"Aḍḍhakāsi therī"</span> ([thig2.4/pli/ms](https://suttacentral.net/thig2.4/pli/ms)); bản Việt ghi: "Trưởng lão ni Aḍḍhakāsī đã nói những lời kệ như thế" ([thig2.4/vi/indacanda](https://suttacentral.net/thig2.4/vi/indacanda)). Tên vị [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) ghép từ aḍḍha (nửa) và Kāsi.
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Aḍḍhakāsī - Thig 2.4 (Aḍḍhakāsitherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Yāva kāsijanapado,<br/>suṅko me tatthako ahu;<br/>Taṁ katvā negamo agghaṁ,<br/>aḍḍhenagghaṁ ṭhapesi maṁ.<br/>Atha nibbindahaṁ rūpe,<br/>nibbindañca virajjahaṁ;<br/>Mā puna jātisaṁsāraṁ,<br/>sandhāveyyaṁ punappunaṁ;<br/>Tisso vijjā sacchikatā,<br/>kataṁ buddhassa sāsanan”ti.<br/>… Aḍḍhakāsi therī ….</p>
+<p class="viet">“Thu nhập của tôi đã là nhiều như (tiền thu thuế của) xứ sở Kāsi. Sau khi quy định giá ấy, các thị dân đã xác định tôi với giá một nửa.</p>
+<p class="viet">Rồi tôi đã nhàm chán sắc đẹp, và trong khi nhàm chán tôi đã không còn luyến ái. Mong sao tôi khỏi phải trải qua việc luân hồi tái sanh lại nữa, lần này lần khác. Ba Minh đã được chứng ngộ, lời dạy của đức Phật đã được thực hành.”</p>
+<p class="viet">Trưởng lão ni Aḍḍhakāsī đã nói những lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Aḍḍhakāsī.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig2.4/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig2.4/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Giá của thân.** <span class="pali">"Yāva kāsijanapado, suṅko me tatthako ahu"</span>, bản Việt: "Thu nhập của tôi đã là nhiều như (tiền thu thuế của) xứ sở Kāsi." Rồi "các thị dân đã xác định tôi với giá một nửa."
+
+**Nhàm chán và ly tham.** <span class="pali">"Atha nibbindahaṁ rūpe, nibbindañca virajjahaṁ"</span>, bản Việt: "Rồi tôi đã nhàm chán sắc đẹp, và trong khi nhàm chán tôi đã không còn luyến ái." Đây là trình tự nhàm chán rồi [ly tham](/tra-cuu/ly-tham/).
+
+**Dứt luân hồi.** Bản Việt: "Mong sao tôi khỏi phải trải qua việc luân hồi tái sanh lại nữa, lần này lần khác." Xem [luân hồi](/tra-cuu/luan-hoi/).
+
+**Ba Minh.** <span class="pali">"Tisso vijjā sacchikatā, kataṁ buddhassa sāsanan"</span>, bản Việt: "Ba Minh đã được chứng ngộ, lời dạy của đức Phật đã được thực hành." Về [Tam minh](/tra-cuu/tam-minh/), đọc [Kinh Dạy Vacchagotta về Tam Minh](/blog/mn71-kinh-day-vacchagotta-ve-tam-minh-tevijjavaccha/).
+
+## Ý nghĩa
+
+Sắc đẹp từng được người đời đặt giá. Chính cái được trả giá ấy lại thành chỗ để nhàm chán. Kệ đi thẳng từ thấy rõ sắc đến buông, rồi đến chứng ngộ. Đọc thêm [Pháp Cú 99](/blog/phap-cu-99-bac-ly-tham-vui-noi-rung-vang/). Xem kệ trước [Thig 2.3 - Thánh ni Sumaṅgalamātā](/blog/thig2-3-thanh-ni-sumangalamata/) và đọc tiếp [Thig 2.5 - Thánh ni Cittā](/blog/thig2-5-thanh-ni-citta/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Ly tham](/tra-cuu/ly-tham/) · [Luân hồi](/tra-cuu/luan-hoi/) · [Tam minh](/tra-cuu/tam-minh/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig2.4/pli/ms](https://suttacentral.net/thig2.4/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig2.4/vi/indacanda](https://suttacentral.net/thig2.4/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig2.4 — thi-ap37 (chưa có bài trên site).
