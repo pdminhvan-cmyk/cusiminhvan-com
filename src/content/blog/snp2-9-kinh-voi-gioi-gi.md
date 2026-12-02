@@ -1,0 +1,79 @@
+---
+title: "Snp 2.9 - Kinh Với Giới Gì (Kinh Tập, Kiṃsīlasutta)"
+seoTitle: "Snp 2.9 - Kinh Với Giới Gì: cách người học đến với thầy"
+description: "Kinh Với Giới Gì (Snp 2.9): bảy kệ về người học Pháp. Tôn kính bậc trưởng thượng, gặp thầy đúng lúc, khiêm nhường, lắng nghe lời khéo nói và hành trì."
+pubDate: 2026-12-02T13:10:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "kinh-tap", "suttanipata", "tieu-pham", "pali-tang"]
+work: "Suttanipata (Kinh Tập), Tiểu Bộ - Tiểu Phẩm, kinh 9 Kiṃsīlasutta"
+heroImage: "/images/posts/snp2-9-hero-v1.webp"
+heroAlt: "Người cư sĩ quỳ chắp tay trước đức Phật ngồi thiền dưới gốc cây - Kinh Với Giới Gì, Kinh Tập 2.9"
+faq:
+  - { q: "Kinh Với Giới Gì (Snp 2.9) hỏi điều gì?", a: "Kệ 326 hỏi: với giới gì, sở hành gì, làm tăng trưởng nghiệp gì thì một người tiến vào đúng đắn và đạt mục đích tối thượng. Sáu kệ sau (327-332) là câu trả lời." }
+  - { q: "Kinh dạy người học nên cư xử với thầy thế nào?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda: tôn kính bậc trưởng thượng, không ganh tỵ, biết thời điểm yết kiến thầy, dẹp bỏ sự bướng bỉnh, khiêm nhường, nghiêm chỉnh lắng nghe các lời đã được khéo nói, rồi ghi nhớ và hành trì." }
+  - { q: "Snp 2.9 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Snp 2.9 tương đương một đoạn trong Jātaka 420 (Sumaṅgala). Bài Jātaka này chưa có trên site." }
+source: "Tam Tạng Pali - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp2.9"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Với Giới Gì* (<span class="pali">Kiṃsīlasutta</span>) mở bằng câu hỏi "với giới gì, với sở hành gì" thì đạt "mục đích tối thượng". Câu trả lời là chân dung người học: "Nên có sự tôn kính các bậc trưởng thượng, không nên ganh tỵ", đến với thầy đúng lúc và "nghiêm chỉnh lắng nghe các lời đã được khéo nói."
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi Jātaka 420 (đoạn 5.1) tương đương Snp 2.9. Bài này chưa có trên site.
+
+## Mục lục Kinh Tập trên site
+
+**Phẩm Rắn (Uragavagga), 12 kinh:** [Snp 1.1 - Kinh Rắn](/blog/snp1-1-kinh-ran/) · [Snp 1.2 - Kinh Dhaniya](/blog/snp1-2-kinh-dhaniya/) · [Snp 1.3 - Kinh Sừng Tê Giác](/blog/snp1-3-kinh-sung-te-giac/) · [Snp 1.4 - Kinh Kasībhāradvāja](/blog/snp1-4-kinh-kasibharadvaja/) · [Snp 1.5 - Kinh Cunda](/blog/snp1-5-kinh-cunda/) · [Snp 1.6 - Kinh Thoái Hóa](/blog/snp1-6-kinh-thoai-hoa/) · [Snp 1.7 - Kinh Người Hạ Tiện](/blog/snp1-7-kinh-nguoi-ha-tien/) · [Snp 1.8 - Kinh Từ Ái](/blog/snp1-8-kinh-tu-ai/) (cùng bài kệ với [Khp 9 - Kinh Lòng Từ](/blog/khp9-kinh-long-tu/)) · [Snp 1.9 - Kinh Hemavata](/blog/snp1-9-kinh-hemavata/) · [Snp 1.10 - Kinh Āḷavaka](/blog/snp1-10-kinh-alavaka/) · [Snp 1.11 - Kinh Chiến Thắng](/blog/snp1-11-kinh-chien-thang/) · [Snp 1.12 - Kinh Hiền Trí](/blog/snp1-12-kinh-hien-tri/).
+
+**Tiểu Phẩm (Cūḷavagga), 14 kinh, đang đăng:** [Snp 2.1 - Kinh Châu Báu](/blog/snp2-1-kinh-chau-bau/) (cùng bài kệ với [Khp 6 - Kinh Châu Báu](/blog/khp6-kinh-chau-bau/)) · [Snp 2.2 - Kinh Mùi Tanh Hôi](/blog/snp2-2-kinh-mui-tanh-hoi/) · [Snp 2.3 - Kinh Hổ Thẹn](/blog/snp2-3-kinh-ho-then/) · [Snp 2.4 - Kinh Điềm Lành](/blog/snp2-4-kinh-diem-lanh/) (cùng bài kệ với [Khp 5 - Kinh Điềm Lành](/blog/khp5-kinh-diem-lanh/)) · [Snp 2.5 - Kinh Sūciloma](/blog/snp2-5-kinh-suciloma/) · [Snp 2.6 - Kinh Kapila](/blog/snp2-6-kinh-kapila/) · [Snp 2.7 - Kinh Truyền Thống Bà-la-môn](/blog/snp2-7-kinh-truyen-thong-ba-la-mon/) · [Snp 2.8 - Kinh Giáo Pháp](/blog/snp2-8-kinh-giao-phap/) · **Snp 2.9 - Kinh Với Giới Gì** · [Snp 2.10 - Kinh Đứng Lên](/blog/snp2-10-kinh-dung-len/) · [Snp 2.11 - Kinh Rāhula](/blog/snp2-11-kinh-rahula/) · [Snp 2.12 - Kinh Nigrodhakappa](/blog/snp2-12-kinh-nigrodhakappa/) · Snp 2.13-2.14 (sắp đăng).
+
+**Các phẩm sau (sắp đăng):** Đại Phẩm (Mahāvagga, 12 kinh) · Phẩm Nhóm Tám (Aṭṭhakavagga, 16 kinh) · Phẩm Đi Đến Bờ Kia (Pārāyanavagga). Tên phẩm và tên kinh theo bản Việt của Ngài Tỳ khưu Indacanda.
+
+Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Kinh gồm bảy kệ (326-332), không có văn xuôi dẫn truyện. Kệ đầu là câu hỏi, sáu kệ sau là lời đáp. Kinh đứng ngay sau [Kinh Giáo Pháp](/blog/snp2-8-kinh-giao-phap/): kinh trước dạy chọn thầy, kinh này dạy cách làm học trò.
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kinh Với Giới Gì - Snp 2.9 (Kiṃsīlasutta)</div><div class="kinh-body">
+<p class="pali">326. Kiṃsīlo kiṃsamācāro kāni kammāni brūhayaṃ,<br/>naro sammā niviṭṭhassa uttamatthañca pāpuṇe.<br/>327. Vuddhāpacāyī anusuyyako siyā<br/>kālaññū cassa garunaṃ dassanāya,<br/>dhammiṃ kathaṃ erayitaṃ khaṇaññū<br/>suṇeyya sakkacca subhāsitāni.<br/>328. Kālena gacche garunaṃ sakāsaṃ<br/>thambhaṃ niraṃkatvā nivātavutti,<br/>atthaṃ dhammaṃ saṃyamaṃ brahmacariyaṃ<br/>anussare ceva samācare ca.<br/>329. Dhammārāmo dhammarato<br/>dhamme ṭhito dhammavinicchayaññū,<br/>no vācare dhammasandosavādaṃ<br/>nīyetha tacchehi subhāsitehi.<br/>330. Hassaṃ jappaṃ paridevaṃ padosaṃ<br/>māyākataṃ kuhakaṃ giddhimānaṃ,<br/>sārambhakakkasakasāva mucchaṃ<br/>hitvā care vītamado ṭhitatto.<br/>331. Viññātasārāni subhāsitāni<br/>sutañca viññātasamādhisāraṃ,<br/>na tassa paññā ca sutañca vaḍḍhati<br/>yo sāhaso hoti naro pamatto.<br/>332. Dhamme ca ye ariyapavedite ratā<br/>anuttarā te vacasā manasā kammanā ca,<br/>te santisoraccasamādhisaṇṭhitā<br/>sutassa paññāya ca sāramajjhagūti.<br/>Kiṃsīlasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">326. Với giới gì, với sở hành gì, trong lúc làm tăng trưởng các nghiệp gì, một người có thể được tiến vào một cách đúng đắn và có thể đạt được mục đích tối thượng?</p>
+<p class="viet">327. Nên có sự tôn kính các bậc trưởng thượng, không nên ganh tỵ,<br/>và nên biết thời điểm để yết kiến các vị thầy,<br/>nên biết thời khắc buổi thuyết giảng Pháp được bắt đầu,<br/>nên nghiêm chỉnh lắng nghe các lời đã được khéo nói.</p>
+<p class="viet">328. Nên đi đến trình diện các vị thầy đúng thời điểm,<br/>nên dẹp bỏ sự bướng bỉnh, có lối cư xử khiêm nhường,<br/>về ý nghĩa (lời giảng), Giáo Pháp, sự tự kiềm chế, và Phạm hạnh,<br/>chẳng những nên ghi nhớ mà còn nên hành trì.</p>
+<p class="viet">329. Có sự vui thích ở Giáo Pháp, ưa thích Giáo Pháp,<br/>đứng vững ở Giáo Pháp, biết xét đoán về Giáo Pháp,<br/>không nên tạo ra lời nói gây hại cho Giáo Pháp,<br/>nên được dẫn dắt bởi những sự thật đã được khéo nói.</p>
+<p class="viet">330. Nên từ bỏ sự cười giỡn, việc nói vô bổ, sự than vãn, sự nổi sân, việc làm xảo trá, sự giả dối, sự thèm khát, và ngã mạn, sự hung hăng, sự thô lỗ, các uế trược, sự mê mẩn, và nên sống xa lìa sự đam mê, với bản thân đã được ổn định.</p>
+<p class="viet">331. Các cốt lõi đã được nhận thức là các lời đã được khéo nói. Điều đã được nghe và điều đã được nhận thức là cốt lõi của định. Người nam nào nóng nảy và xao lãng, tuệ và điều đã được nghe của người ấy không tăng trưởng.</p>
+<p class="viet">332. Những người nào thích thú ở Giáo Pháp đã được tuyên thuyết bởi bậc Thánh nhân, những người ấy là không vượt hơn được về lời nói, về ý, và về hành động, những người ấy đã đứng vững ở sự an tịnh, ở sự hiền hòa, và ở định, họ đã đạt đến cốt lõi của điều đã được nghe và của tuệ.</p>
+<p class="viet">Dứt Kinh Với Giới Gì.</p>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#09" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp2.9/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Câu hỏi (kệ 326).** "Với giới gì, với sở hành gì, trong lúc làm tăng trưởng các nghiệp gì, một người có thể được tiến vào một cách đúng đắn và có thể đạt được mục đích tối thượng?"
+
+**Thái độ với thầy (kệ 327-328).** Người học "nên biết thời điểm để yết kiến các vị thầy", "nên dẹp bỏ sự bướng bỉnh, có lối cư xử khiêm nhường". Điều nghe được thì "chẳng những nên ghi nhớ mà còn nên hành trì."
+
+**Sống với Giáo Pháp (kệ 329).** "Có sự vui thích ở Giáo Pháp, ưa thích Giáo Pháp", "không nên tạo ra lời nói gây hại cho Giáo Pháp".
+
+**Những điều cần bỏ (kệ 330).** Danh sách dài: "sự cười giỡn, việc nói vô bổ, sự than vãn, sự nổi sân", cho đến "sự thô lỗ, các uế trược, sự mê mẩn".
+
+**Kết quả (kệ 331-332).** Người "nóng nảy và xao lãng" thì "tuệ và điều đã được nghe của người ấy không tăng trưởng." Người thích thú Giáo Pháp do bậc Thánh tuyên thuyết thì "đã đạt đến cốt lõi của điều đã được nghe và của tuệ."
+
+## Ý nghĩa
+
+Kinh đặt việc nghe Pháp trong một nếp sống: khiêm nhường trước thầy, kiềm chế lời nói, rồi đem điều đã nghe ra thực hành. Ý này gần với [Pháp Cú 76: gặp bậc trí chỉ lỗi như chỉ kho báu](/blog/phap-cu-76-gap-bac-tri-chi-loi-nhu-chi-kho-bau/) và [Pháp Cú 65: người trí gần bậc trí mau hiểu Pháp](/blog/phap-cu-65-nguoi-tri-gan-bac-tri-mau-hieu-phap/). Về vai trò người thầy, xem thêm [thiện tri thức](/tra-cuu/thien-tri-thuc/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Thiện tri thức](/tra-cuu/thien-tri-thuc/) · [Bất phóng dật](/tra-cuu/bat-phong-dat/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-02-08.htm#09](https://tamtangpaliviet.net/VHoc/29/29-02-08.htm#09)
+- Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp2.9/pli/ms](https://suttacentral.net/snp2.9/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/snp2.9 (Jātaka 420).
