@@ -1,0 +1,80 @@
+---
+title: "Snp 1.8 - Kinh Từ Ái (Kinh Tập, Mettasutta)"
+seoTitle: "Snp 1.8 - Kinh Từ Ái: tâm từ không hạn lượng"
+description: "Kinh Từ Ái (Snp 1.8, Mettasutta): như người mẹ bảo vệ đứa con độc nhất, hãy phát triển tâm từ vô hạn lượng đến mọi chúng sanh. Cùng bài kệ với Khp 9."
+pubDate: 2026-12-02T10:43:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "kinh-tap", "suttanipata", "pham-ran", "pali-tang"]
+work: "Suttanipāta (Kinh Tập), Tiểu Bộ - Phẩm Rắn, kinh 8 Mettasutta"
+heroImage: "/images/posts/snp1-8-hero-v1.webp"
+heroAlt: "Vị Tỳ khưu lớn tuổi ngồi trên ghế đá mỉm cười, chú sa-di nhỏ chắp tay trước mặt - Kinh Từ Ái, Kinh Tập 1.8"
+faq:
+  - { q: "Kinh Từ Ái (Snp 1.8) dạy điều gì?", a: "Kinh mở bằng các phẩm chất cần có của người thực hành: có khả năng, ngay thẳng, dễ dạy, biết đủ, ít bận rộn. Rồi đến lời nguyện cho tất cả chúng sanh được an lạc, và hình ảnh người mẹ bảo vệ đứa con độc nhất như mẫu mực của tâm từ vô hạn lượng." }
+  - { q: "Snp 1.8 và Khp 9 khác nhau thế nào?", a: "Theo /api/parallels của SuttaCentral, Snp 1.8 tương đương Khp 9, trùng trọn văn mười kệ. Trên site, Khp 9 dùng tên Kinh Lòng Từ, còn bài Snp 1.8 này theo bản Việt của Ngài Tỳ khưu Indacanda với tên Kinh Từ Ái." }
+  - { q: "Kinh kết thúc bằng điều gì?", a: "Kệ 152: không đeo đuổi tà kiến, có giới, thành tựu nhận thức, xua đi thèm khát các dục, thì chắc chắn không đi đến thai bào lần nữa. Tâm từ ở đây dẫn đến giải thoát, không chỉ là lòng tốt." }
+source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp1.8"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Từ Ái* (<span class="pali">Mettasutta</span>) là một trong những bài kệ được tụng nhiều nhất. Hình ảnh trung tâm: "Giống như người mẹ bảo vệ đứa con trai của mình, đứa con trai độc nhất, đến trọn đời", với mọi loài "nên phát triển tâm ý vô hạn lượng".
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** [Khp 9 - Kinh Lòng Từ](/blog/khp9-kinh-long-tu/) (Tiểu Tụng), trùng trọn văn. Không có bản Hán tương đương được ghi.
+
+## Mục lục Kinh Tập trên site
+
+**Phẩm Rắn (Uragavagga), 12 kinh:** [Snp 1.1 - Kinh Rắn](/blog/snp1-1-kinh-ran/) · [Snp 1.2 - Kinh Dhaniya](/blog/snp1-2-kinh-dhaniya/) · [Snp 1.3 - Kinh Sừng Tê Giác](/blog/snp1-3-kinh-sung-te-giac/) · [Snp 1.4 - Kinh Kasībhāradvāja](/blog/snp1-4-kinh-kasibharadvaja/) · [Snp 1.5 - Kinh Cunda](/blog/snp1-5-kinh-cunda/) · [Snp 1.6 - Kinh Thoái Hóa](/blog/snp1-6-kinh-thoai-hoa/) · [Snp 1.7 - Kinh Người Hạ Tiện](/blog/snp1-7-kinh-nguoi-ha-tien/) · **Snp 1.8 - Kinh Từ Ái** · Snp 1.9 - Kinh Hemavata (sắp đăng) · Snp 1.10 - Kinh Āḷavaka (sắp đăng) · Snp 1.11 - Kinh Chiến Thắng (sắp đăng) · Snp 1.12 - Kinh Hiền Trí (sắp đăng).
+
+**Các phẩm sau (sắp đăng):** Tiểu Phẩm (Cūḷavagga, 14 kinh; Snp 2.1 Kinh Châu Báu cùng bài kệ với [Khp 6 - Kinh Châu Báu](/blog/khp6-kinh-chau-bau/), Snp 2.4 Kinh Điềm Lành cùng bài kệ với [Khp 5 - Kinh Điềm Lành](/blog/khp5-kinh-diem-lanh/)) · Đại Phẩm (Mahāvagga, 12 kinh) · Phẩm Nhóm Tám (Aṭṭhakavagga, 16 kinh) · Phẩm Đi Đến Bờ Kia (Pārāyanavagga). Tên phẩm và tên kinh theo bản Việt của Ngài Tỳ khưu Indacanda.
+
+Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Kinh không có văn xuôi dẫn truyện trong bản Pāḷi, chỉ gồm mười kệ (143-152). Cùng bài kệ này cũng được xếp làm bài thứ chín, bài khép lại [Tiểu Tụng](/blog/khp9-kinh-long-tu/). Bài này đọc lại bài kệ qua bản Việt của Ngài Tỳ khưu Indacanda, xếp hàng với Pāḷi Buddha Jayanti.
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kinh Từ Ái - Snp 1.8 (Mettasutta)</div><div class="kinh-body">
+<p class="pali">143. Karaṇīyamatthakusalena yaṃ taṃ santaṃ padaṃ abhisamecca,<br/>sakko ujū ca sūjū ca suvaco cassa mudu anatimāni.<br/>144. Santussako ca subharo ca appakicco ca sallahukavutti,<br/>santindriyo ca nipako ca appagabbho kulesu ananugiddho.<br/>145. Na ca khuddaṃ samācare kiñci yena viññū pare upavadeyyuṃ,<br/>sukhino vā khemino hontu sabbe sattā bhavantu sukhitattā.<br/>146. Ye keci pāṇa bhūtatthi tasā vā thāvarā vā anavasesā,<br/>dīghā vā ye mahantā vā majjhamā rassakāṇukathūlā.<br/>147. Diṭṭhā vā ye va addiṭṭhā ye ca dūre vasanti avidūre,<br/>bhūtā vā sambhavesī vā sabbe sattā bhavantu sukhitattā.<br/>148. Na paro paraṃ nikubbetha nātimaññetha katthaci naṃ kañci,<br/>byārosanā paṭighasaññā nāññamaññassa dukkhamiccheyya.<br/>149. Mātā yathā niyaṃ puttaṃ āyusā ekaputtamanurakkhe,<br/>evampi sabbabhūtesu mānasaṃ bhāvaye aparimānaṃ.<br/>150. Mettañca sabbalokasmiṃ mānasaṃ bhāvaye aparimāṇaṃ,<br/>uddhaṃ adho ca tiriyañca asambādhaṃ averaṃ asapattaṃ.<br/>151. Tiṭṭhaṃ caraṃ nisinno vā sayāno vā yāvatassa vigatamiddho,<br/>etaṃ satiṃ adhiṭṭheyya brahmametaṃ vihāraṃ idhamāhu.<br/>152. Diṭṭhiñca anupagamma sīlavā dassanena sampanno,<br/>kāmesu vineyya gedhaṃ na hi jātu gabbhaseyyaṃ punaretīti.<br/>Mettasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">143. Việc cần làm bởi vị thiện xảo trong việc thực hành, sau khi đã thấu hiểu về vị thế (Niết Bàn) an tịnh ấy là: có khả năng, ngay thẳng, chánh trực, dễ dạy, hòa nhã, và không ngã mạn thái quá.</p>
+<p class="viet">144. Là người tự biết đủ, dễ cấp dưỡng, ít bận rộn công việc, và có lối sống nhẹ nhàng, có giác quan an tịnh, và chín chắn, không hỗn xược, không tham đắm theo các gia tộc.</p>
+<p class="viet">145. Và không nên thực hành bất cứ điều gì nhỏ nhặt mà các bậc hiểu biết khác đã khiển trách. Mong rằng tất cả chúng sanh có được sự an lạc, có được sự an toàn. Mong rằng tất cả chúng sanh có bản thân được an lạc.</p>
+<p class="viet">146. Bất cứ những chúng sanh nào dầu là: yếu hoặc mạnh (tất cả) không bỏ sót, (có thân hình) dài hoặc to lớn, trung bình hoặc ngắn, nhỏ bé hay mập.</p>
+<p class="viet">147. Được nhìn thấy, hoặc không được nhìn thấy, cư ngụ ở nơi xa và không xa, đã được hiện hữu hoặc đang tầm cầu sự thành hình, mong rằng tất cả chúng sanh có bản thân được an lạc.</p>
+<p class="viet">148. Người này không nên lường gạt kẻ khác, không nên khi dễ bất cứ người nào ở bất cứ nơi đâu. Do sự giận dữ, do ý tưởng bất bình, không nên mong mỏi sự khổ đau cho lẫn nhau.</p>
+<p class="viet">149. Giống như người mẹ bảo vệ đứa con trai của mình, đứa con trai độc nhất, đến trọn đời, cũng như vậy, đối với tất cả các sanh linh, nên phát triển tâm ý vô hạn lượng.</p>
+<p class="viet">150. Và tâm từ ái ở tất cả thế giới, nên phát triển tâm ý vô hạn lượng, bên trên, bên dưới, và chiều ngang, không bị ngăn trở, không thù oán, không đối nghịch.</p>
+<p class="viet">151. Trong khi đứng, trong khi đi, hoặc khi đã ngồi xuống, hoặc trong khi nằm, cho đến khi nào sự buồn ngủ được xa lìa, nên chuyên chú vào niệm này, ở đây việc này được gọi là sự an trú cao thượng.</p>
+<p class="viet">152. Và sau khi không đeo đuổi tà kiến, là người có giới, được thành tựu về nhận thức, sau khi xua đi sự thèm khát ở các dục, thì chắc chắn không đi đến thai bào lần nữa.</p>
+<p class="viet">Dứt Kinh Từ Ái.</p>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-08.htm" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp1.8/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Nền tảng (kệ 143-145).** Trước khi nói đến lòng từ, kinh nói đến con người: "có khả năng, ngay thẳng, chánh trực, dễ dạy, hòa nhã, và không ngã mạn thái quá", "tự biết đủ, dễ cấp dưỡng, ít bận rộn công việc". Rồi mới đến lời nguyện: "Mong rằng tất cả chúng sanh có bản thân được an lạc."
+
+**Không bỏ sót ai (kệ 146-147).** Kinh kể ra từng cặp: "yếu hoặc mạnh", dài, to, trung bình, nhỏ; "Được nhìn thấy, hoặc không được nhìn thấy", ở xa hay gần, đã sinh hay "đang tầm cầu sự thành hình".
+
+**Mặt ngăn ngừa (kệ 148).** "Người này không nên lường gạt kẻ khác, không nên khi dễ bất cứ người nào ở bất cứ nơi đâu." Kể cả khi giận cũng "không nên mong mỏi sự khổ đau cho lẫn nhau".
+
+**Người mẹ và con một (kệ 149-150).** Hình ảnh trung tâm của kinh. Tâm từ trải "bên trên, bên dưới, và chiều ngang, không bị ngăn trở, không thù oán, không đối nghịch". Đây là một trong bốn [vô lượng tâm](/tra-cuu/tu-vo-luong-tam/).
+
+**Phạm trú và giải thoát (kệ 151-152).** Đi, đứng, ngồi, nằm đều giữ niệm này, "ở đây việc này được gọi là sự an trú cao thượng". Kệ cuối nối sang giải thoát: "sau khi không đeo đuổi tà kiến, là người có giới", vị ấy "chắc chắn không đi đến thai bào lần nữa".
+
+## Ý nghĩa
+
+Bài kệ đặt lòng từ trên một nền đạo đức cụ thể: ngay thẳng, dễ dạy, sống nhẹ nhàng. Lòng từ không phải cảm xúc thoáng qua mà là tâm được tu tập, giữ suốt mọi oai nghi, và kệ cuối cho thấy nó dẫn tới chỗ chấm dứt tái sinh. So sánh với [Pháp Cú 5: hận thù không dứt hận thù](/blog/phap-cu-5-han-thu-khong-dut-han-thu/) và [Pháp Cú 368-376 về Tỳ khưu trú tâm từ bi](/blog/phap-cu-368-376-ty-kheo-tru-tu-bi/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Từ bi](/tra-cuu/tu-bi/) · [Tứ vô lượng tâm](/tra-cuu/tu-vo-luong-tam/) · [Tà kiến](/tra-cuu/ta-kien/) · [Niết Bàn](/tra-cuu/niet-ban/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-01-08.htm](https://tamtangpaliviet.net/VHoc/29/29-01-08.htm)
+- Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp1.8/pli/ms](https://suttacentral.net/snp1.8/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/snp1.8 (kp9).

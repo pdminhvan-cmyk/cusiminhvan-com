@@ -11,7 +11,7 @@ heroImage: "/images/posts/khp9-hero-v1.webp"
 heroAlt: "Núi sông rộng lớn dưới ánh nắng - Kinh Lòng Từ, Tiểu Tụng 9"
 faq:
   - { q: "Kinh Lòng Từ (Khp 9) dạy gì?", a: "Phần đầu nêu phẩm chất của người tu: trực tánh, dễ nói, nhu hòa, biết đủ, sống đạm bạc. Phần giữa là lời nguyện: Mong mọi loài chúng sanh, Được an lạc, an ổn. Phần sau dạy tu tâm từ không hạn lượng như mẹ che chở con một, trên dưới bề ngang, khi đi đứng ngồi nằm." }
-  - { q: "Khp 9 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral: Snp 1.8 (Kinh Tập), trùng trọn văn. Kinh Tập chưa có bài trên site. Không có bản Hán, MN hay DN tương đương." }
+  - { q: "Khp 9 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral: Snp 1.8 (Kinh Tập, Kinh Từ Ái), trùng trọn văn; đã có bài Snp 1.8 trên site với bản Việt của Ngài Tỳ khưu Indacanda. Không có bản Hán, MN hay DN tương đương." }
   - { q: "Vì sao Kinh Lòng Từ gọi tâm từ là Phạm trú?", a: "Pāḷi kệ 9 kết bằng Brahmametaṁ vihāramidhamāhu, nghĩa là ở đời gọi đây là Phạm trú. Bản Việt HT. Thích Minh Châu dịch: Được đời đề cập đến, Là nếp sống tối thượng." }
 source: "SuttaCentral - Khuddakapāṭha 9 (Pāḷi Mahāsaṅgīti) + bản Việt HT. Thích Minh Châu"
 draft: false
@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Lòng Từ* (<span class="pali">Mettasutta</span>) là bài thứ chín và cuối cùng của Tiểu Tụng. Kinh mô tả người tu cần như thế nào, rồi dạy rải tâm từ đến mọi loài, "Như tấm lòng người mẹ, Đối với con của mình". Với bài này, Tiểu Tụng trên site đã đủ chín bài.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** Snp 1.8 (Kinh Tập, trùng trọn văn; chưa có bài trên site). Không có bản Hán, MN hay DN tương đương.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** [Snp 1.8 - Kinh Từ Ái](/blog/snp1-8-kinh-tu-ai/) (Kinh Tập, trùng trọn văn; bản Việt Ngài Tỳ khưu Indacanda). Không có bản Hán, MN hay DN tương đương.
 
 ## Mục lục Tiểu Tụng (Khuddakapāṭha) trên site
 
