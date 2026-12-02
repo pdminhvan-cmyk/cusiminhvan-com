@@ -1,0 +1,92 @@
+---
+title: "Snp 1.10 - Kinh Āḷavaka (Kinh Tập, Āḷavakasutta)"
+seoTitle: "Snp 1.10 - Kinh Āḷavaka: Dạ-xoa hỏi, Đức Phật đáp"
+description: "Kinh Āḷavaka (Snp 1.10): Dạ-xoa Āḷavaka bốn lần sai Đức Phật ra vào rồi đe dọa, Ngài đáp các câu hỏi về của cải hạng nhất, vượt cơn lũ và đời sống tại gia."
+pubDate: 2026-12-02T11:21:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "kinh-tap", "suttanipata", "pham-ran", "pali-tang"]
+work: "Suttanipāta (Kinh Tập), Tiểu Bộ - Phẩm Rắn, kinh 10 Āḷavakasutta"
+heroImage: "/images/posts/snp1-10-hero-v1.webp"
+heroAlt: "Vị xuất gia ngồi thiền dưới gốc cây cổ thụ, một bóng người áo sẫm từ trong rừng tiến lại - Kinh Āḷavaka, Kinh Tập 1.10"
+faq:
+  - { q: "Kinh Āḷavaka (Snp 1.10) kể chuyện gì?", a: "Dạ-xoa Āḷavaka ba lần bảo Đức Phật đi ra rồi đi vào, Ngài đều làm theo. Đến lần thứ tư Ngài không ra nữa. Dạ-xoa đe dọa sẽ khuấy động tâm, chẻ đôi trái tim hoặc ném Ngài qua sông Gaṅgā nếu không trả lời được câu hỏi. Ngài nói không ai làm được điều đó, rồi bảo Dạ-xoa cứ hỏi." }
+  - { q: "Của cải hạng nhất đối với con người là gì?", a: "Theo kệ 184: đức tin là của cải hạng nhất, Giáo Pháp khéo thực hành đem lại an lạc, chân thật là vị ngọt nhất, và sống với trí tuệ là đời sống hạng nhất." }
+  - { q: "Kinh này tương đương với kinh nào?", a: "Theo /api/parallels của SuttaCentral: SN 10.12 (Tương Ưng Dạ-xoa), SA 1326 và SA 603 (Tạp A-hàm), SA2 325 (Biệt dịch Tạp A-hàm). Các bản này chưa có bài trên site." }
+source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp1.10"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Āḷavaka* (<span class="pali">Āḷavakasutta</span>) là cuộc đối đầu giữa một Dạ-xoa hung bạo và Đức Phật. Câu hỏi mở đầu: "Cái gì ở thế gian này là của cải hạng nhất đối với con người?" Câu đáp: "Đức tin ở thế gian này là của cải hạng nhất đối với con người."
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SN 10.12 (Tương Ưng Bộ, Tương Ưng Dạ-xoa) · SA 1326, SA 603 (Tạp A-hàm) · SA2 325 (Biệt dịch Tạp A-hàm). Chưa có bài trên site.
+
+## Mục lục Kinh Tập trên site
+
+**Phẩm Rắn (Uragavagga), 12 kinh:** [Snp 1.1 - Kinh Rắn](/blog/snp1-1-kinh-ran/) · [Snp 1.2 - Kinh Dhaniya](/blog/snp1-2-kinh-dhaniya/) · [Snp 1.3 - Kinh Sừng Tê Giác](/blog/snp1-3-kinh-sung-te-giac/) · [Snp 1.4 - Kinh Kasībhāradvāja](/blog/snp1-4-kinh-kasibharadvaja/) · [Snp 1.5 - Kinh Cunda](/blog/snp1-5-kinh-cunda/) · [Snp 1.6 - Kinh Thoái Hóa](/blog/snp1-6-kinh-thoai-hoa/) · [Snp 1.7 - Kinh Người Hạ Tiện](/blog/snp1-7-kinh-nguoi-ha-tien/) · [Snp 1.8 - Kinh Từ Ái](/blog/snp1-8-kinh-tu-ai/) (cùng bài kệ với [Khp 9 - Kinh Lòng Từ](/blog/khp9-kinh-long-tu/)) · [Snp 1.9 - Kinh Hemavata](/blog/snp1-9-kinh-hemavata/) · **Snp 1.10 - Kinh Āḷavaka** · [Snp 1.11 - Kinh Chiến Thắng](/blog/snp1-11-kinh-chien-thang/) · [Snp 1.12 - Kinh Hiền Trí](/blog/snp1-12-kinh-hien-tri/).
+
+**Các phẩm sau (sắp đăng):** Tiểu Phẩm (Cūḷavagga, 14 kinh; Snp 2.1 Kinh Châu Báu cùng bài kệ với [Khp 6 - Kinh Châu Báu](/blog/khp6-kinh-chau-bau/), Snp 2.4 Kinh Điềm Lành cùng bài kệ với [Khp 5 - Kinh Điềm Lành](/blog/khp5-kinh-diem-lanh/)) · Đại Phẩm (Mahāvagga, 12 kinh) · Phẩm Nhóm Tám (Aṭṭhakavagga, 16 kinh) · Phẩm Đi Đến Bờ Kia (Pārāyanavagga). Tên phẩm và tên kinh theo bản Việt của Ngài Tỳ khưu Indacanda.
+
+Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+"Một thời đức Thế Tôn ngự ở Āḷavī, tại nơi trú ngụ của Dạ-xoa Āḷavaka." Khác với [Kinh Hemavata](/blog/snp1-9-kinh-hemavata/) ngay trước, nơi hai Dạ-xoa tìm đến với lòng kính phục, ở đây Dạ-xoa thử thách và đe dọa. Kinh có văn xuôi mở đầu và kết thúc, phần giữa là kệ 183-194. Bài dưới đây lược bớt hai lần lặp ra vào (lần thứ nhì, thứ ba).
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kinh Āḷavaka - Snp 1.10 (Āḷavakasutta)</div><div class="kinh-body">
+<p class="pali">Evaṃ me sutaṃ: Ekaṃ samayaṃ bhagavā āḷaviyaṃ viharati āḷavakassa yakkhassa bhavane atha kho āḷavako yakkho yena bhagavā tenupasaṅkami, upasaṅkamitvā bhagavantaṃ etadavoca: Nikkhama samaṇāti.<br/>Sādhāvusoti bhagavā nikkhami.<br/>Pavisa samaṇāti.<br/>Sādhāvusoti bhagavā pāvisi.<br/>Catutthampi kho āḷavako yakkho bhagavantaṃ etadavoca: Nikkhama samaṇāti.<br/>Na khvāhaṃ taṃ āvuso nikkhamissāmi yaṃ te karaṇīyaṃ taṃ karohīti.<br/>Pañhaṃ taṃ samaṇa pucchissāmi, sace me na vyākarissasi cittaṃ vā te khipissāmi, hadayaṃ vā te phālessāmi, pādesu vā gahetvā pāragaṅgāya khipissāmīti.<br/>Na khvāhaṃ taṃ āvuso passāmi sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya yo me cittaṃ vā khipeyya hadayaṃ vā phāleyya pādesu vā gahetvā pāragaṅgāya khipeyya, api ca tvaṃ āvuso puccha, yadākaṅkhasīti.<br/>Atha kho āḷavako yakkho bhagavantaṃ gāthāya ajjhabhāsi:<br/>183. Kiṃ sūdha vittaṃ purisassa seṭṭhaṃ<br/>kiṃ sū suciṇṇaṃ sukhamāvahāti,<br/>kiṃ sū have sādutaraṃ rasānaṃ<br/>kathaṃ jīviṃ jīvitamāhu seṭṭhaṃ.<br/>184. Saddhīdha vittaṃ purisassa seṭṭhaṃ<br/>dhammo suciṇṇo sukhamāvahāti,<br/>saccaṃ have sādutaraṃ rasānaṃ<br/>paññājīviṃ jīvitamāhu seṭṭhaṃ.<br/>185. Kathaṃ su tarati oghaṃ kathaṃ su tarati aṇṇavaṃ,<br/>kathaṃ su dukkhaṃ acceti kathaṃ su parisujjhati.<br/>186. Saddhāya taratī oghaṃ appamādena aṇṇavaṃ,<br/>viriyena dukkhamacceti paññāya parisujjhati.<br/>187. Kathaṃ su labhate paññaṃ kathaṃ su vindate dhanaṃ,<br/>kathaṃ su kittiṃ pappoti kathaṃ mittāni ganthati,<br/>asmā lokā paraṃ lokaṃ kathaṃ pecca na socati.<br/>188. Saddhāno arahataṃ dhammaṃ nibbānapattiyā,<br/>sussūsā labhate paññaṃ appamatto vicakkhaṇo.<br/>189. Patirūpakārī dhuravā uṭṭhātā vindate dhanaṃ,<br/>saccena kittiṃ pappoti dadaṃ mittāni ganthati.<br/>190. Yassete caturo dhammā saddhassa gharamesino,<br/>saccaṃ dhammo dhiti cāgo sa ve pecca na socati.<br/>191. Iṅgha aññepi pucchassu puthu samaṇabrāhmaṇe,<br/>yadi saccā damā cāgā khantyā bhīneyā vijjati.<br/>192. Kathaṃ nu dāni puccheyyaṃ puthu samaṇabrāhmaṇe,<br/>sohaṃ ajja pajānāmi yo cattho samparāyiko.<br/>193. Atthāya vata me buddho vāsāyā’ḷavimāgamī,<br/>sohaṃ ajja pajānāmi yattha dinnaṃ mahapphalaṃ.<br/>194. So ahaṃ vivarissāmi gāmā gāmaṃ purāpuraṃ,<br/>namassamāno sambuddhaṃ dhammassa ca sudhammatanti.<br/>Evaṃ vutte āḷavako yakkho bhagavantaṃ etadavoca: Abhikkantaṃ bho gotama, abhikkantaṃ bho gotama, seyyathāpi bho gotama nikkujjitaṃ vā ukkujjeyya paṭicchannaṃ vā vivareyya mūḷhassa vā maggā ācikkheyya andhakāre vā telapajjotaṃ dhāreyya cakkhumanto rūpāni dakkhintīti, evamevaṃ bhotā gotamena anekapariyāyena dhammo pakāsito, esāhaṃ bhagavantaṃ gotamaṃ saraṇaṃ gacchāmi, dhammañca bhikkhusaṅghañca. Upāsakaṃ maṃ bhavaṃ gotamo dhāretu ajjatagge pāṇupetaṃ saraṇaṃ gatanti.</p>
+<p class="viet">Tôi đã nghe như vầy: Một thời đức Thế Tôn ngự ở Āḷavī, tại nơi trú ngụ của Dạ-xoa Āḷavaka. Khi ấy, Dạ-xoa Āḷavaka đã đi đến gặp đức Thế Tôn, sau khi đến đã nói với đức Thế Tôn điều này: “Này Sa-môn, hãy đi ra.”</p>
+<p class="viet">“Này đạo hữu, tốt lắm.” Đức Thế Tôn đã đi ra.</p>
+<p class="viet">“Này Sa-môn, hãy đi vào.”<br/>“Này đạo hữu, tốt lắm.” Đức Thế Tôn đã đi vào.</p>
+<p class="viet">Đến lần thứ tư, Dạ-xoa Āḷavaka đã nói với đức Thế Tôn điều này: “Này Sa-môn, hãy đi ra.”</p>
+<p class="viet">“Này đạo hữu, vậy thì Ta sẽ không đi ra. Điều gì mà ngươi cần làm thì ngươi hãy làm điều ấy đi.”</p>
+<p class="viet">“Này Sa-môn, ta sẽ hỏi ông câu hỏi, nếu ông không trả lời ta, thì ta sẽ khuấy động tâm của ông, hoặc ta sẽ chẻ đôi trái tim của ông, hoặc ta sẽ nắm ở hai bàn chân rồi ném qua bên kia sông Gaṅgā.”</p>
+<p class="viet">“Này đạo hữu, Ta quả không nhìn thấy người nào trong thế gian tính luôn cõi của chư Thiên, cõi Ma Vương, cõi Phạm Thiên, cho đến dòng dõi Sa-môn, Bà-la-môn, các hạng chư Thiên và loài người mà có thể khuấy động tâm của Ta, hoặc có thể chẻ đôi trái tim của Ta, hoặc có thể nắm ở hai bàn chân rồi ném qua bên kia sông Gaṅgā. Này đạo hữu, tuy vậy ngươi hãy hỏi điều mà ngươi muốn.”</p>
+<p class="viet">Khi ấy, Dạ-xoa Āḷavaka đã nói với đức Thế Tôn bằng lời kệ rằng:</p>
+<p class="viet">183. "Cái gì ở thế gian này là của cải hạng nhất đối với con người?<br/>Cái gì được khéo thực hành đem lại sự an lạc?<br/>Cái gì quả thật là ngọt ngào hơn cả trong số các vị nếm?<br/>Sống cách nào người ta đã gọi là đời sống hạng nhất?"</p>
+<p class="viet">184. "Đức tin ở thế gian này là của cải hạng nhất đối với con người.<br/>Giáo Pháp được khéo thực hành đem lại sự an lạc.<br/>Chân thật quả thật là ngọt ngào hơn cả trong số các vị nếm.<br/>Sống với trí tuệ người ta đã gọi là đời sống hạng nhất."</p>
+<p class="viet">185. "Làm thế nào vượt qua cơn lũ? Làm thế nào vượt qua biển cả? Làm thế nào khắc phục khổ đau? Làm thế nào trở nên thanh tịnh?"</p>
+<p class="viet">186. "Nhờ đức tin vượt qua cơn lũ. Nhờ không xao lãng vượt qua biển cả. Nhờ tinh tấn khắc phục khổ đau. Nhờ trí tuệ trở nên thanh tịnh."</p>
+<p class="viet">187. "Làm thế nào đạt được trí tuệ? Làm thế nào kiếm được tài sản?<br/>Làm thế nào thành đạt tiếng tăm? Làm thế nào kết giao bạn hữu?<br/>Từ đời này đến đời khác, làm thế nào không sầu muộn sau khi chết?"</p>
+<p class="viet">188. "Trong khi có niềm tin vào Giáo Pháp của các bậc A-la-hán nhằm đạt đến Niết Bàn, nhờ vào sự mong mỏi lắng nghe, người không xao lãng, sâu sắc đạt được trí tuệ.</p>
+<p class="viet">189. Người có việc làm phù hợp, có trách nhiệm, năng động, kiếm được tài sản. Nhờ vào sự chân thật thành đạt tiếng tăm. Trong khi bố thí kết giao các bạn hữu.</p>
+<p class="viet">190. Người nào, sống tại gia có đức tin, sở hữu bốn pháp này: chân thật, chính trực, kiên trì, xả thí, người ấy chắc chắn không sầu muộn sau khi chết.</p>
+<p class="viet">191. Này, ngươi cũng hãy hỏi số đông các Sa-môn và Bà-la-môn về các điều khác, nếu có điều nào đó là tốt hơn sự chân thật, sự tự chế ngự, sự xả thí, và sự kham nhẫn."</p>
+<p class="viet">192. "Vì sao con lại phải hỏi số đông các Sa-môn và Bà-la-môn? Hôm nay con đây biết rõ điều nào là việc lợi ích ở thời vị lai.</p>
+<p class="viet">193. Quả thật vì lợi ích cho con mà đức Phật đã đi đến cư ngụ ở Āḷavī. Hôm nay con đây biết rõ vật đã được bố thí ở nơi nào là có quả báu lớn lao.</p>
+<p class="viet">194. Con đây sẽ du hành từ làng này đến làng nọ, từ phố này đến phố khác, kính lễ đấng Toàn Giác và tính chất thánh thiện của Giáo Pháp."</p>
+<p class="viet">Khi được nói như vậy, Dạ-xoa Āḷavaka đã nói với đức Thế Tôn điều này: “Bạch Ngài, thật là tuyệt vời! Bạch Ngài, thật là tuyệt vời! Bạch Ngài, giống như người có thể lật ngửa vật đã được úp lại, mở ra vật đã bị che kín, chỉ đường cho kẻ lạc lối, đem lại cây đèn dầu nơi bóng tối (nghĩ rằng): ‘Những người có mắt sẽ nhìn thấy được các hình dáng;’ tương tự như thế Pháp đã được đức Thế Tôn giảng rõ bằng nhiều phương tiện. Bạch Ngài, con đây xin đi đến nương nhờ đức Thế Tôn Gotama, Giáo Pháp, và Tăng Chúng tỳ khưu. Xin đức Thế Tôn chấp nhận con là nam cư sĩ đã đi đến nương nhờ kể từ hôm nay cho đến trọn đời.”</p>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#10" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp1.10/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Ra vào bốn lần.** Ba lần Dạ-xoa ra lệnh "Này Sa-môn, hãy đi ra", Ngài đều đáp "Này đạo hữu, tốt lắm". Lần thứ tư Ngài dừng: "Này đạo hữu, vậy thì Ta sẽ không đi ra. Điều gì mà ngươi cần làm thì ngươi hãy làm điều ấy đi."
+
+**Lời đe dọa và câu trả lời.** Dạ-xoa dọa "ta sẽ khuấy động tâm của ông, hoặc ta sẽ chẻ đôi trái tim của ông". Đức Phật nói không thấy ai trong thế gian, kể cả cõi chư Thiên, Ma Vương, Phạm Thiên, có thể làm điều ấy, rồi: "Này đạo hữu, tuy vậy ngươi hãy hỏi điều mà ngươi muốn."
+
+**Bốn cái nhất (kệ 183-184).** Của cải hạng nhất là đức tin; "Giáo Pháp được khéo thực hành đem lại sự an lạc"; "Chân thật quả thật là ngọt ngào hơn cả trong số các vị nếm"; "Sống với trí tuệ người ta đã gọi là đời sống hạng nhất."
+
+**Vượt cơn lũ (kệ 185-186).** "Nhờ đức tin vượt qua cơn lũ. Nhờ không xao lãng vượt qua biển cả. Nhờ tinh tấn khắc phục khổ đau. Nhờ trí tuệ trở nên thanh tịnh." Bốn pháp: tín, [bất phóng dật](/blog/phap-cu-21-khong-phong-dat-duong-bat-tu/), [tinh tấn](/tra-cuu/tinh-tan/), tuệ.
+
+**Đời sống tại gia (kệ 187-191).** Trí tuệ đến "nhờ vào sự mong mỏi lắng nghe"; tài sản đến với "Người có việc làm phù hợp, có trách nhiệm, năng động"; bạn hữu đến "Trong khi bố thí". Người tại gia có bốn pháp "chân thật, chính trực, kiên trì, xả thí" thì "chắc chắn không sầu muộn sau khi chết".
+
+**Quy y (kệ 192-194 và văn xuôi cuối).** Dạ-xoa nói: "Hôm nay con đây biết rõ điều nào là việc lợi ích ở thời vị lai", rồi xin làm "nam cư sĩ đã đi đến nương nhờ kể từ hôm nay cho đến trọn đời".
+
+## Ý nghĩa
+
+Đức Phật nhẫn nhịn ba lần, không phải vì sợ mà để làm dịu cơn giận của người đối diện; đến lần thứ tư thì đứng vững. Câu trả lời của Ngài hướng về người cư sĩ: đức tin, chân thật, siêng năng, [bố thí](/tra-cuu/bo-thi/). Đọc thêm [Pháp Cú 223: lấy từ thắng sân, lấy thiện thắng ác](/blog/phap-cu-223-lay-tu-thang-san-lay-thien-thang-ac/) và [Pháp Cú 188-192 về quy y Tam Bảo](/blog/phap-cu-188-192-quy-y-tam-bao-va-tu-de-moi-la-an-on/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Tinh tấn](/tra-cuu/tinh-tan/) · [Bố thí](/tra-cuu/bo-thi/) · [Tam bảo](/tra-cuu/tam-bao/) · [Niết Bàn](/tra-cuu/niet-ban/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-01-08.htm](https://tamtangpaliviet.net/VHoc/29/29-01-08.htm#10)
+- Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp1.10/pli/ms](https://suttacentral.net/snp1.10/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/snp1.10 (sn10.12, sa1326, sa603, sa-2.325).
