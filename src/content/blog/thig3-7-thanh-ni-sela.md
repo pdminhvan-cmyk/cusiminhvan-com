@@ -1,0 +1,76 @@
+---
+title: "Thig 3.7 - Kệ Thánh Ni Selā (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 3.7 - Thánh ni Selā: các dục như gươm giáo"
+description: "Thig 3.7: Ác Nhân xúi Thánh ni Selā hưởng dục lạc vì cho rằng thế gian không có lối thoát; vị ấy đáp các dục như gươm giáo và Tử Thần đã bị đánh bại."
+pubDate: 2026-12-02T05:20:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Ba, kệ 7"
+heroImage: "/images/posts/thig3-7-hero-v1.webp"
+heroAlt: "Tảng đá thiền trống giữa núi, làn khói tối tan vào không trung - Thig 3.7, kệ Thánh ni Selā"
+faq:
+  - { q: "Kệ Thig 3.7 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Ác Nhân nói thế gian không có sự thoát ly và xúi hưởng dục lạc; Thánh ni Selā đáp rằng các dục như gươm giáo, sự vui thích đã bị phá hủy, khối tăm tối vô minh đã bị phá tan, và Tử Thần đã bị đánh bại." }
+  - { q: "Thig 3.7 và Thig 3.8 giống nhau ở đâu?", a: "Bốn câu cuối của hai kệ trùng nhau: sự vui thích đã được phá hủy ở tất cả các nơi, khối đống tăm tối đã được phá tan, này Ác Nhân hãy biết như thế, này Tử Thần ngươi đã bị đánh bại." }
+  - { q: "Thig 3.7 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 3.7 chỉ tương đương với Thi-ap 15 (Theri Apadana), chưa có bài trên site. API không liệt kê kinh nào trong Tương Ưng Tỳ-kheo-ni (SN 5) cho kệ này." }
+source: "SuttaCentral - Therigatha 3.7 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Ác Nhân nói "Không có sự thoát ly ở thế gian"; Thánh ni Selā đáp: "Các dục như là gươm giáo, các uẩn như là cái thớt của chúng."
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** Thi-ap 15 (Theri Apadana) - chưa có bài trên site. /api/parallels không liệt kê kinh SN 5 cho Thig 3.7.
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ, đủ trên site:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · [Thig 1.5 - Thánh ni Tissā (vị khác)](/blog/thig1-5-thanh-ni-tissa-vi-khac/) · [Thig 1.6 - Thánh ni Dhīrā](/blog/thig1-6-thanh-ni-dhira/) · [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/) · [Thig 1.8 - Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/) · [Thig 1.9 - Thánh ni Bhadrā](/blog/thig1-9-thanh-ni-bhadra/) · [Thig 1.10 - Thánh ni Upasamā](/blog/thig1-10-thanh-ni-upasama/) · [Thig 1.11 - Thánh ni Muttā (vị khác)](/blog/thig1-11-thanh-ni-mutta-vi-khac/) · [Thig 1.12 - Thánh ni Dhammadinnā](/blog/thig1-12-thanh-ni-dhammadinna/) · [Thig 1.13 - Thánh ni Visākhā](/blog/thig1-13-thanh-ni-visakha/) · [Thig 1.14 - Thánh ni Sumanā](/blog/thig1-14-thanh-ni-sumana/) · [Thig 1.15 - Thánh ni Uttarā](/blog/thig1-15-thanh-ni-uttara/) · [Thig 1.16 - Thánh ni Sumanā xuất gia lúc già](/blog/thig1-16-thanh-ni-sumana-xuat-gia-luc-gia/) · [Thig 1.17 - Thánh ni Dhammā](/blog/thig1-17-thanh-ni-dhamma/) · [Thig 1.18 - Thánh ni Saṅghā](/blog/thig1-18-thanh-ni-sangha/).
+
+**Nhóm Hai (Dukanipāta), 10 bài kệ, đủ trên site:** [Thig 2.1 - Thánh ni Abhirūpanandā](/blog/thig2-1-thanh-ni-abhirupananda/) · [Thig 2.2 - Thánh ni Jentā](/blog/thig2-2-thanh-ni-jenta/) · [Thig 2.3 - Thánh ni Sumaṅgalamātā](/blog/thig2-3-thanh-ni-sumangalamata/) · [Thig 2.4 - Thánh ni Aḍḍhakāsī](/blog/thig2-4-thanh-ni-addhakasi/) · [Thig 2.5 - Thánh ni Cittā](/blog/thig2-5-thanh-ni-citta/) · [Thig 2.6 - Thánh ni Mettikā](/blog/thig2-6-thanh-ni-mettika/) · [Thig 2.7 - Thánh ni Mittā (vị khác)](/blog/thig2-7-thanh-ni-mitta-vi-khac/) · [Thig 2.8 - Thánh ni Abhayamātā](/blog/thig2-8-thanh-ni-abhayamata/) · [Thig 2.9 - Thánh ni Abhayā](/blog/thig2-9-thanh-ni-abhaya/) · [Thig 2.10 - Thánh ni Sāmā](/blog/thig2-10-thanh-ni-sama/).
+
+**Nhóm Ba (Tikanipāta), 8 bài kệ, đủ trên site:** [Thig 3.1 - Thánh ni Sāmā (vị khác)](/blog/thig3-1-thanh-ni-sama-vi-khac/) · [Thig 3.2 - Thánh ni Uttamā](/blog/thig3-2-thanh-ni-uttama/) · [Thig 3.3 - Thánh ni Uttamā (vị khác)](/blog/thig3-3-thanh-ni-uttama-vi-khac/) · [Thig 3.4 - Thánh ni Dantikā](/blog/thig3-4-thanh-ni-dantika/) · [Thig 3.5 - Thánh ni Ubbirī](/blog/thig3-5-thanh-ni-ubbiri/) · [Thig 3.6 - Thánh ni Sukkā](/blog/thig3-6-thanh-ni-sukka/) · **Thig 3.7 - Thánh ni Selā** · [Thig 3.8 - Thánh ni Somā](/blog/thig3-8-thanh-ni-soma/).
+
+**Các nhóm sau:** Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Pāḷi kết bằng <span class="pali">"Selā therī"</span> ([thig3.7/pli/ms](https://suttacentral.net/thig3.7/pli/ms)); bản Việt ghi: "Trưởng lão ni Selā đã nói những lời kệ như thế" ([thig3.7/vi/indacanda](https://suttacentral.net/thig3.7/vi/indacanda)). Kệ là một cuộc đối đáp: bản Việt gọi người xúi giục là "Ác Nhân" và "Tử Thần", tức [Ma Vương](/tra-cuu/ma-vuong/).
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Selā - Thig 3.7 (Selātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Natthi nissaraṇaṁ loke,<br/>kiṁ vivekena kāhasi;<br/>Bhuñjāhi kāmaratiyo,<br/>māhu pacchānutāpinī”.<br/>“Sattisūlūpamā kāmā,<br/>khandhāsaṁ adhikuṭṭanā;<br/>Yaṁ tvaṁ ‘kāmaratiṁ’ brūsi,<br/>‘aratī’ dāni sā mama.<br/>Sabbattha vihatā nandī,<br/>Tamokhandho padālito;<br/>Evaṁ jānāhi pāpima,<br/>Nihato tvamasi antakā”ti.<br/>… Selā therī ….</p>
+<p class="viet">“‘Không có sự thoát ly ở thế gian, nàng sẽ làm gì với việc ẩn cư? Nàng hãy thọ hưởng các sự thích thú trong các dục, chớ có sự tiếc nuối sau này.’</p>
+<p class="viet">‘Các dục như là gươm giáo, các uẩn như là cái thớt của chúng. Điều ngươi gọi là sự thích thú trong các dục, điều ấy giờ đây là sự không thích thú đối với ta.</p>
+<p class="viet">Sự vui thích đã được phá hủy ở tất cả các nơi. Khối đống tăm tối (vô minh) đã được phá tan. Này Ác Nhân, ngươi hãy biết như thế. Này Tử Thần, ngươi đã bị đánh bại.’”</p>
+<p class="viet">Trưởng lão ni Selā đã nói những lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Selā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig3.7/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig3.7/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Lời xúi giục.** <span class="pali">"Natthi nissaraṇaṁ loke, kiṁ vivekena kāhasi"</span>, bản Việt: "Không có sự thoát ly ở thế gian, nàng sẽ làm gì với việc ẩn cư? Nàng hãy thọ hưởng các sự thích thú trong các dục, chớ có sự tiếc nuối sau này."
+
+**Dục như gươm giáo.** <span class="pali">"Sattisūlūpamā kāmā, khandhāsaṁ adhikuṭṭanā"</span>, bản Việt: "Các dục như là gươm giáo, các uẩn như là cái thớt của chúng."
+
+**Thích thú hóa không thích thú.** Bản Việt: "Điều ngươi gọi là sự thích thú trong các dục, điều ấy giờ đây là sự không thích thú đối với ta."
+
+**Tử Thần bị đánh bại.** <span class="pali">"Sabbattha vihatā nandī, Tamokhandho padālito"</span>, bản Việt: "Sự vui thích đã được phá hủy ở tất cả các nơi. Khối đống tăm tối (vô minh) đã được phá tan." Xem [vô minh](/tra-cuu/vo-minh/) và [dục tham](/tra-cuu/duc-tham/).
+
+## Ý nghĩa
+
+Lời Ma đánh vào nỗi sợ "tiếc nuối sau này"; câu đáp đổi chỗ hai chữ: cái Ma gọi là thích thú, với người đã thấy thì là không thích thú. Đối chiếu [Pháp Cú 57](/blog/phap-cu-57-ma-khong-tim-ra-dau-bac-giai-thoat/) (Ma không tìm ra dấu bậc giải thoát) và [Pháp Cú 47](/blog/phap-cu-47-hai-hoa-duc-lac-bi-than-chet-cuon-nhu-lu/) về người hái hoa dục lạc. Xem kệ trước [Thig 3.6 - Thánh ni Sukkā](/blog/thig3-6-thanh-ni-sukka/) và kệ sau [Thig 3.8 - Thánh ni Somā](/blog/thig3-8-thanh-ni-soma/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Ma Vương](/tra-cuu/ma-vuong/) · [Vô minh](/tra-cuu/vo-minh/) · [Dục tham](/tra-cuu/duc-tham/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig3.7/pli/ms](https://suttacentral.net/thig3.7/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig3.7/vi/indacanda](https://suttacentral.net/thig3.7/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig3.7 - Thi-ap 15, chưa có bài trên site.
