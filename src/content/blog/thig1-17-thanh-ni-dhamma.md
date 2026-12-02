@@ -1,0 +1,70 @@
+---
+title: "Thig 1.17 - Kệ Thánh Ni Dhammā (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 1.17 - Thánh ni Dhammā: ngã xuống, tâm giải thoát"
+description: "Thig 1.17, kệ Thánh ni Dhammā: đi khất thực, yếu sức, ngã xuống đất, thấy điều bất lợi ở thân và tâm được giải thoát. Pāḷi, bản Việt Ngài Indacanda."
+pubDate: 2026-12-02T01:30:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 17"
+heroImage: "/images/posts/thig1-17-hero-v1.webp"
+heroAlt: "Vị xuất gia ôm bát đi khất thực qua cổng làng giữa núi đồi - Thig 1.17, kệ Thánh ni Dhammā"
+faq:
+  - { q: "Kệ Thig 1.17 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda kể: sau khi đi khất thực, yếu sức, tựa gậy, tay chân run rẩy, vị ni ngã xuống đất; thấy điều bất lợi ở thân thể, tâm được giải thoát." }
+  - { q: "Vì sao một cú ngã lại thành chỗ giác ngộ?", a: "Pāḷi ghi disvā ādīnavaṁ kāye: thấy sự bất lợi nơi thân. Cái thân yếu, run, ngã là bằng chứng trực tiếp của vô thường, và chính cái thấy ấy mở ra giải thoát." }
+  - { q: "Thig 1.17 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.17." }
+source: "SuttaCentral - Therīgāthā 1.17 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Kệ thứ mười bảy của *Trưởng Lão Ni Kệ* là của Thánh ni Dhammā: đi khất thực về, yếu sức, ngã xuống đất, và ngay đó "nhìn thấy điều bất lợi ở thân thể".
+
+> 📚 **Kinh tương đương (theo SuttaCentral):** /api/parallels không ghi bản tương đương nào.
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ, đủ trên site:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · [Thig 1.5 - Thánh ni Tissā (vị khác)](/blog/thig1-5-thanh-ni-tissa-vi-khac/) · [Thig 1.6 - Thánh ni Dhīrā](/blog/thig1-6-thanh-ni-dhira/) · [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/) · [Thig 1.8 - Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/) · [Thig 1.9 - Thánh ni Bhadrā](/blog/thig1-9-thanh-ni-bhadra/) · [Thig 1.10 - Thánh ni Upasamā](/blog/thig1-10-thanh-ni-upasama/) · [Thig 1.11 - Thánh ni Muttā (vị khác)](/blog/thig1-11-thanh-ni-mutta-vi-khac/) · [Thig 1.12 - Thánh ni Dhammadinnā](/blog/thig1-12-thanh-ni-dhammadinna/) · [Thig 1.13 - Thánh ni Visākhā](/blog/thig1-13-thanh-ni-visakha/) · [Thig 1.14 - Thánh ni Sumanā](/blog/thig1-14-thanh-ni-sumana/) · [Thig 1.15 - Thánh ni Uttarā](/blog/thig1-15-thanh-ni-uttara/) · [Thig 1.16 - Thánh ni Sumanā xuất gia lúc già](/blog/thig1-16-thanh-ni-sumana-xuat-gia-luc-gia/) · **Thig 1.17 - Thánh ni Dhammā** · [Thig 1.18 - Thánh ni Saṅghā](/blog/thig1-18-thanh-ni-sangha/).
+
+**Nhóm Hai (Dukanipāta), 10 bài kệ:** [Thig 2.1 - Thánh ni Abhirūpanandā](/blog/thig2-1-thanh-ni-abhirupananda/) · [Thig 2.2 - Thánh ni Jentā](/blog/thig2-2-thanh-ni-jenta/) · Thig 2.3 - Sumaṅgalamātā · Thig 2.4 - Aḍḍhakāsī · Thig 2.5 - Cittā · Thig 2.6 - Mettikā · Thig 2.7 - Mittā · Thig 2.8 - Abhayamātā · Thig 2.9 - Abhayā · Thig 2.10 - Sāmā (Thig 2.3-2.10 chưa có bài).
+
+**Các nhóm sau:** Nhóm Ba (8) · Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Bản Việt ghi: "Trưởng lão ni Dhammā đã nói lời kệ như thế" ([thig1.17/vi/indacanda](https://suttacentral.net/thig1.17/vi/indacanda)). Bản Pāḷi Mahāsaṅgīti kết bằng <span class="pali">"… Dhammā therī …"</span> ([thig1.17/pli/ms](https://suttacentral.net/thig1.17/pli/ms)). Đây là một vị [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) sống bằng [khất thực](/tra-cuu/khat-thuc/); lời kệ không nói gì thêm về gia thế.
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Dhammā - Thig 1.17 (Dhammātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Piṇḍapātaṁ caritvāna,<br/>daṇḍamolubbha dubbalā;<br/>Vedhamānehi gattehi,<br/>tattheva nipatiṁ chamā;<br/>Disvā ādīnavaṁ kāye,<br/>atha cittaṁ vimucci me”ti.<br/>… Dhammā therī ….</p>
+<p class="viet">“Sau khi đi khất thực, yếu sức, tựa vào cây gậy, với tay chân đang run rẩy, tôi đã ngã xuống trên mặt đất ngay tại chỗ ấy. Sau khi nhìn thấy điều bất lợi ở thân thể, tâm của tôi đã được giải thoát.”</p>
+<p class="viet">Trưởng lão ni Dhammā đã nói lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Dhammā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.17/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.17/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.17/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.17/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Đi khất thực, tựa gậy.** <span class="pali">"Piṇḍapātaṁ caritvāna, daṇḍamolubbha dubbalā"</span>, bản Việt: "Sau khi đi khất thực, yếu sức, tựa vào cây gậy". Một vị ni yếu sức vẫn đi khất thực như mọi ngày.
+
+**Ngã xuống đất.** <span class="pali">"tattheva nipatiṁ chamā"</span>, bản Việt: "tôi đã ngã xuống trên mặt đất ngay tại chỗ ấy". Không có cảnh nào khác được kể, chỉ có thân run và cú ngã.
+
+**Thấy bất lợi ở thân.** <span class="pali">"Disvā ādīnavaṁ kāye, atha cittaṁ vimucci me"</span>, bản Việt: "Sau khi nhìn thấy điều bất lợi ở thân thể, tâm của tôi đã được giải thoát." Cái thấy về [vô thường](/tra-cuu/vo-thuong/) không đến từ sách mà từ chính thân mình.
+
+## Ý nghĩa
+
+Kệ gần với [Pháp Cú 148](/blog/phap-cu-148-than-gia-coi-o-benh-tat-song-ket-bang-chet/) về thân già là ổ bệnh, nhưng ở đây người nói tự trải qua. Thánh ni Dhammā không né cái yếu, mà nhìn thẳng vào nó. Xem kệ trước [Thig 1.16 - Thánh ni Sumanā xuất gia lúc già](/blog/thig1-16-thanh-ni-sumana-xuat-gia-luc-gia/) và đọc tiếp [Thig 1.18 - Thánh ni Saṅghā](/blog/thig1-18-thanh-ni-sangha/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Khất thực](/tra-cuu/khat-thuc/) · [Vô thường](/tra-cuu/vo-thuong/) · [A-la-hán](/tra-cuu/a-la-han/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig1.17/pli/ms](https://suttacentral.net/thig1.17/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig1.17/vi/indacanda](https://suttacentral.net/thig1.17/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig1.17 — không có.
