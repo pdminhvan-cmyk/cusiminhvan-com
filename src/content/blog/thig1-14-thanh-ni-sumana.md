@@ -1,0 +1,68 @@
+---
+title: "Thig 1.14 - Kệ Thánh Ni Sumanā (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 1.14 - Thánh ni Sumanā: thấy các giới là khổ"
+description: "Thig 1.14, kệ Thánh ni Sumanā: thấy các giới là khổ, chớ trở lại sự sanh, buông ước muốn ở hiện hữu để sống an tịnh. Pāḷi, bản Việt Ngài Tỳ khưu Indacanda."
+pubDate: 2026-12-02T01:11:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 14"
+heroImage: "/images/posts/thig1-14-hero-v1.webp"
+heroAlt: "Vị xuất gia đắp y ngồi thiền dưới gốc tùng giữa núi mây - Thig 1.14, kệ Thánh ni Sumanā"
+faq:
+  - { q: "Kệ Thig 1.14 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: sau khi nhìn thấy các giới là khổ đau thì chớ đi đến sự sanh lần nữa; buông bỏ ước muốn ở hiện hữu thì sẽ sống an tịnh." }
+  - { q: "Các giới (dhātu) ở đây là gì?", a: "Pāḷi dùng dhātuyo; bản Việt dịch là các giới và chú thêm uẩn-xứ-giới, tức các yếu tố cấu thành thân tâm và kinh nghiệm." }
+  - { q: "Thig 1.14 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.14." }
+source: "SuttaCentral - Therīgāthā 1.14 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Kệ thứ mười bốn của *Trưởng Lão Ni Kệ* là của Thánh ni Sumanā: thấy các giới là khổ, "chớ đi đến sự sanh lần nữa", buông ước muốn ở hiện hữu để sống an tịnh.
+
+> 📜 **Kinh tương đương (theo SuttaCentral):** /api/parallels không ghi bản tương đương nào.
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · [Thig 1.5 - Thánh ni Tissā (vị khác)](/blog/thig1-5-thanh-ni-tissa-vi-khac/) · [Thig 1.6 - Thánh ni Dhīrā](/blog/thig1-6-thanh-ni-dhira/) · [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/) · [Thig 1.8 - Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/) · [Thig 1.9 - Thánh ni Bhadrā](/blog/thig1-9-thanh-ni-bhadra/) · [Thig 1.10 - Thánh ni Upasamā](/blog/thig1-10-thanh-ni-upasama/) · [Thig 1.11 - Thánh ni Muttā (vị khác)](/blog/thig1-11-thanh-ni-mutta-vi-khac/) · [Thig 1.12 - Thánh ni Dhammadinnā](/blog/thig1-12-thanh-ni-dhammadinna/) · [Thig 1.13 - Thánh ni Visākhā](/blog/thig1-13-thanh-ni-visakha/) · **Thig 1.14 - Thánh ni Sumanā** · [Thig 1.15 - Thánh ni Uttarā](/blog/thig1-15-thanh-ni-uttara/) · [Thig 1.16 - Thánh ni Sumanā xuất gia lúc già](/blog/thig1-16-thanh-ni-sumana-xuat-gia-luc-gia/) · Thig 1.17 - Dhammā · Thig 1.18 - Saṅghā (Thig 1.17-1.18 chưa có bài).
+
+**Các nhóm sau:** Nhóm Hai (10 bài) · Nhóm Ba (8) · Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Bản Việt ghi: "Trưởng lão ni Sumanā đã nói lời kệ như thế" ([thig1.14/vi/indacanda](https://suttacentral.net/thig1.14/vi/indacanda)). Bản Pāḷi Mahāsaṅgīti kết bằng <span class="pali">"… Sumanā therī …."</span> ([thig1.14/pli/ms](https://suttacentral.net/thig1.14/pli/ms)). Nhóm Một còn một vị cùng tên ở [Thig 1.16 - Thánh ni Sumanā xuất gia lúc già](/blog/thig1-16-thanh-ni-sumana-xuat-gia-luc-gia/).
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Sumanā - Thig 1.14 (Sumanātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Dhātuyo dukkhato disvā,<br/>mā jātiṁ punarāgami;<br/>Bhave chandaṁ virājetvā,<br/>upasantā carissasī”ti.<br/>… Sumanā therī ….</p>
+<p class="viet">“Sau khi nhìn thấy các giới (uẩn-xứ-giới) là khổ đau, chớ đi đến sự sanh lần nữa. Sau khi buông bỏ ước muốn ở hiện hữu, cô sẽ sống, được an tịnh.”</p>
+<p class="viet">Trưởng lão ni Sumanā đã nói lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Sumanā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.14/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.14/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.14/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.14/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Thấy các giới là khổ.** <span class="pali">"Dhātuyo dukkhato disvā"</span>, bản Việt: "Sau khi nhìn thấy các giới (uẩn-xứ-giới) là khổ đau". Xem [giới (dhātu)](/tra-cuu/gioi-dhatu/), [năm uẩn](/tra-cuu/ngu-uan/) và [khổ](/tra-cuu/kho/).
+
+**Chớ trở lại sự sanh.** <span class="pali">"mā jātiṁ punarāgami"</span>, bản Việt: "chớ đi đến sự sanh lần nữa". Xem [sanh (jāti)](/tra-cuu/sanh-jati/).
+
+**Buông ước muốn ở hiện hữu.** <span class="pali">"Bhave chandaṁ virājetvā"</span>, bản Việt: "Sau khi buông bỏ ước muốn ở hiện hữu". Xem [hữu (bhava)](/tra-cuu/huu-bhava/); kết quả là sống "được an tịnh" (<span class="pali">upasantā</span>).
+
+## Ý nghĩa
+
+Kệ đi theo một chuỗi nhân quả: thấy khổ, nên không muốn tái sanh, nên buông ước muốn hiện hữu, nên an tịnh. Chữ <span class="pali">upasantā</span> gợi lại tên vị Ni ở [Thig 1.10 - Thánh ni Upasamā](/blog/thig1-10-thanh-ni-upasama/). Xem kệ trước [Thig 1.13 - Thánh ni Visākhā](/blog/thig1-13-thanh-ni-visakha/), đọc tiếp [Thig 1.15 - Thánh ni Uttarā](/blog/thig1-15-thanh-ni-uttara/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Giới (dhātu)](/tra-cuu/gioi-dhatu/) · [Năm uẩn](/tra-cuu/ngu-uan/) · [Khổ](/tra-cuu/kho/) · [Sanh](/tra-cuu/sanh-jati/) · [Hữu](/tra-cuu/huu-bhava/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig1.14/pli/ms](https://suttacentral.net/thig1.14/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig1.14/vi/indacanda](https://suttacentral.net/thig1.14/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig1.14 → không có.

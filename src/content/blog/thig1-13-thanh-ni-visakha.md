@@ -1,0 +1,68 @@
+---
+title: "Thig 1.13 - Kệ Thánh Ni Visākhā (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 1.13 - Thánh ni Visākhā: thực hành lời Phật dạy"
+description: "Thig 1.13, kệ Thánh ni Visākhā: thực hành lời dạy của đức Phật để không ân hận, rửa chân rồi ngồi xuống một bên. Pāḷi, bản Việt Ngài Tỳ khưu Indacanda."
+pubDate: 2026-12-02T01:10:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 13"
+heroImage: "/images/posts/thig1-13-hero-v1.webp"
+heroAlt: "Vị xuất gia chắp tay bên bờ ao, vị trẻ ngồi thiền trên tọa cụ - Thig 1.13, kệ Thánh ni Visākhā"
+faq:
+  - { q: "Kệ Thig 1.13 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda khuyên thực hành lời dạy của đức Phật, làm xong thì không phải ân hận, rồi mau rửa chân và ngồi xuống ở một bên." }
+  - { q: "Vì sao kệ nhắc việc rửa chân rồi ngồi xuống?", a: "Pāḷi ghi pādāni dhovitvā, ekamante nisīdatha. Đó là việc thường ngày của người tu sau khi đi khất thực về, chuẩn bị ngồi thiền; lời kệ đưa lời Phật dạy vào ngay việc nhỏ ấy." }
+  - { q: "Thig 1.13 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.13." }
+source: "SuttaCentral - Therīgāthā 1.13 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Kệ thứ mười ba của *Trưởng Lão Ni Kệ* là của Thánh ni Visākhā: hãy "thực hành lời dạy của đức Phật", làm rồi không ân hận, rồi rửa chân, ngồi xuống một bên.
+
+> 📜 **Kinh tương đương (theo SuttaCentral):** /api/parallels không ghi bản tương đương nào.
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · [Thig 1.5 - Thánh ni Tissā (vị khác)](/blog/thig1-5-thanh-ni-tissa-vi-khac/) · [Thig 1.6 - Thánh ni Dhīrā](/blog/thig1-6-thanh-ni-dhira/) · [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/) · [Thig 1.8 - Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/) · [Thig 1.9 - Thánh ni Bhadrā](/blog/thig1-9-thanh-ni-bhadra/) · [Thig 1.10 - Thánh ni Upasamā](/blog/thig1-10-thanh-ni-upasama/) · [Thig 1.11 - Thánh ni Muttā (vị khác)](/blog/thig1-11-thanh-ni-mutta-vi-khac/) · [Thig 1.12 - Thánh ni Dhammadinnā](/blog/thig1-12-thanh-ni-dhammadinna/) · **Thig 1.13 - Thánh ni Visākhā** · [Thig 1.14 - Thánh ni Sumanā](/blog/thig1-14-thanh-ni-sumana/) · [Thig 1.15 - Thánh ni Uttarā](/blog/thig1-15-thanh-ni-uttara/) · [Thig 1.16 - Thánh ni Sumanā xuất gia lúc già](/blog/thig1-16-thanh-ni-sumana-xuat-gia-luc-gia/) · Thig 1.17 - Dhammā · Thig 1.18 - Saṅghā (Thig 1.17-1.18 chưa có bài).
+
+**Các nhóm sau:** Nhóm Hai (10 bài) · Nhóm Ba (8) · Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Bản Việt ghi: "Trưởng lão ni Visākhā đã nói lời kệ như thế" ([thig1.13/vi/indacanda](https://suttacentral.net/thig1.13/vi/indacanda)). Bản Pāḷi Mahāsaṅgīti kết bằng <span class="pali">"… Visākhā therī …."</span> ([thig1.13/pli/ms](https://suttacentral.net/thig1.13/pli/ms)). Đây là một vị [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/); trên site còn có bài [Pháp Cú 213 về cận sự nữ Visākhā khóc cháu](/blog/phap-cu-213-ai-luyen-sinh-sau-uu-ba-visakha-khoc-chau/), nhưng bản kệ không cho biết hai vị có phải là một hay không.
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Visākhā - Thig 1.13 (Visākhātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Karotha buddhasāsanaṁ,<br/>yaṁ katvā nānutappati;<br/>Khippaṁ pādāni dhovitvā,<br/>ekamante nisīdathā”ti.<br/>… Visākhā therī ….</p>
+<p class="viet">“Cô hãy thực hành lời dạy của đức Phật, sau khi đã làm điều ấy, không phải ân hận. Hãy mau chóng rửa các bàn chân rồi ngồi xuống ở một bên.”</p>
+<p class="viet">Trưởng lão ni Visākhā đã nói lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Visākhā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.13/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.13/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.13/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.13/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Thực hành lời Phật dạy.** <span class="pali">"Karotha buddhasāsanaṁ"</span>, bản Việt: "hãy thực hành lời dạy của đức Phật". Chữ <span class="pali">karotha</span> nghĩa là *hãy làm*: lời dạy được trao để làm, không chỉ để nghe.
+
+**Không phải ân hận.** <span class="pali">"yaṁ katvā nānutappati"</span>, bản Việt: "sau khi đã làm điều ấy, không phải ân hận". Ân hận theo sau việc ác; việc lành theo [chánh nghiệp](/tra-cuu/chanh-nghiep/) không để lại hối tiếc.
+
+**Rửa chân, ngồi xuống.** <span class="pali">"Khippaṁ pādāni dhovitvā"</span>, bản Việt: "Hãy mau chóng rửa các bàn chân rồi ngồi xuống ở một bên." Việc nhỏ hằng ngày trở thành bước vào [thiền](/tra-cuu/thien-jhana/).
+
+## Ý nghĩa
+
+Kệ ngắn mà rất thực tế: tu là làm, và làm ngay ("mau chóng"). Không cần đợi hoàn cảnh lớn, chỉ cần rửa chân và ngồi xuống. Xem kệ trước [Thig 1.12 - Thánh ni Dhammadinnā](/blog/thig1-12-thanh-ni-dhammadinna/) và đọc tiếp [Thig 1.14 - Thánh ni Sumanā](/blog/thig1-14-thanh-ni-sumana/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Chánh nghiệp](/tra-cuu/chanh-nghiep/) · [Thiền](/tra-cuu/thien-jhana/) · [Xuất gia](/tra-cuu/xuat-gia/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig1.13/pli/ms](https://suttacentral.net/thig1.13/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig1.13/vi/indacanda](https://suttacentral.net/thig1.13/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig1.13 → không có.
