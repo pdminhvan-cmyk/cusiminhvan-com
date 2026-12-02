@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Ba, kệ 1"
-heroImage: "/images/posts/thig3-1-hero-v1.webp"
-heroAlt: "Một vị tu sĩ đắp y đi một mình trên lối núi dưới gốc cây cổ thụ - Thig 3.1, kệ Thánh ni Sāmā"
+heroImage: "/images/posts/thig3-1-hero-v2.webp"
+heroAlt: "Vị Ni đi kinh hành trên lối cát trong tu viện rừng - Thig 3.1, kệ Thánh ni Sāmā"
 faq:
   - { q: "Kệ Thig 3.1 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Sāmā xuất gia hai mươi lăm năm mà chưa khi nào đạt sự bình lặng của tâm. Nhớ lại lời dạy của đấng Chiến Thắng, vị ấy chấn động, tinh cần không xao lãng, và đến đêm thứ bảy thì tham ái đã khô héo." }
   - { q: "Thig 3.1 khác Thig 2.10 thế nào?", a: "Pāḷi gọi vị Ni ở Thig 3.1 là Aparāsāmā (Sāmā khác). Hai câu về tâm chưa an và bốn câu về sự cạn kiệt tham ái trùng với Thig 2.10, nhưng Thig 3.1 thêm chi tiết hai mươi lăm năm và đêm thứ bảy." }

@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 1"
-heroImage: "/images/posts/thig1-1-hero-v1.webp"
-heroAlt: "Vị Ni ngồi thiền bên dòng suối - Thig 1.1, kệ của một vị Ni vô danh"
+heroImage: "/images/posts/thig1-1-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền dưới cội đa - Thig 1.1, kệ của một vị Ni vô danh"
 faq:
   - { q: "Thig 1.1 là kệ của ai?", a: "Của một vị Thánh ni không rõ tên. Bản Pāḷi ghi aññatarā therī apaññātā bhikkhunī; bản Việt Ngài Tỳ khưu Indacanda dịch: Một vị tỳ khưu ni trưởng lão nào đó không rõ đã nói lời kệ như thế." }
   - { q: "Hình ảnh rau trong nồi nghĩa là gì?", a: "Kệ so sánh luyến ái đã lặng yên với rau xanh đã được nấu đến lúc ráo nước ở trong nồi: không còn chất ướt để sinh lại. Vì vậy vị Thánh ni có thể ngủ an lạc dưới mảnh vải tự làm." }

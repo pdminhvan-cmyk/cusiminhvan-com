@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Năm, kệ 4"
-heroImage: "/images/posts/thig5-4-hero-v1.webp"
-heroAlt: "Vị tu sĩ ngồi thiền giữa núi rừng, gần đó một hình người trang điểm và những bộ xương - Thig 5.4, kệ Thánh ni Sundarīnandā"
+heroImage: "/images/posts/thig5-4-hero-v2.webp"
+heroAlt: "Vị Ni ngồi quán thân nơi bãi tha ma lúc chạng vạng - Thig 5.4, kệ Thánh ni Sundarīnandā"
 faq:
   - { q: "Kệ Thig 5.4 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Sundarīnandā được dạy nhìn thân là bệnh hoạn, không trong sạch, hôi thối và tu tập tâm chuyên nhất; vị ấy xét đúng đường lối, thấy thân đúng bản thể cả trong lẫn ngoài, nhàm chán thân và chứng Niết Bàn." }
   - { q: "Thig 5.4 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 5.4 tương đương Thig 2.1 (kệ Thánh ni Abhirūpanandā, đã có bài trên site) và các bài Thi-ap 18, 25, 36 trong Apadāna (chưa có bài trên site)." }

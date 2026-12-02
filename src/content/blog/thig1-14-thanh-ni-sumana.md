@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 14"
-heroImage: "/images/posts/thig1-14-hero-v1.webp"
-heroAlt: "Vị xuất gia đắp y ngồi thiền dưới gốc tùng giữa núi mây - Thig 1.14, kệ Thánh ni Sumanā"
+heroImage: "/images/posts/thig1-14-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền trên đỉnh đồi đá lúc hoàng hôn - Thig 1.14, kệ Thánh ni Sumanā"
 faq:
   - { q: "Kệ Thig 1.14 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: sau khi nhìn thấy các giới là khổ đau thì chớ đi đến sự sanh lần nữa; buông bỏ ước muốn ở hiện hữu thì sẽ sống an tịnh." }
   - { q: "Các giới (dhātu) ở đây là gì?", a: "Pāḷi dùng dhātuyo; bản Việt dịch là các giới và chú thêm uẩn-xứ-giới, tức các yếu tố cấu thành thân tâm và kinh nghiệm." }

@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Ba, kệ 4"
-heroImage: "/images/posts/thig3-4-hero-v1.webp"
-heroAlt: "Bên bờ sông, người dắt con voi lên bờ, các vị tu sĩ đắp y đứng nhìn - Thig 3.4, kệ Thánh ni Dantikā"
+heroImage: "/images/posts/thig3-4-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền dưới chòi tranh giữa rừng mưa - Thig 3.4, kệ Thánh ni Dantikā"
 faq:
   - { q: "Kệ Thig 3.4 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Dantikā rời chỗ nghỉ ban ngày ở núi Gijjhakūṭa, thấy con voi lội sông lên bờ, người cầm móc câu bảo voi đưa chân ra rồi trèo lên. Thấy con vật chưa thuần nay đã được huấn luyện, vị ấy tập trung tâm mình." }
   - { q: "Gijjhakūṭa là núi nào?", a: "Gijjhakūṭa là tên Pāḷi trong kệ, thường gọi là núi Linh Thứu, gần thành Rājagaha." }

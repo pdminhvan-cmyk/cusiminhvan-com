@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 18"
-heroImage: "/images/posts/thig1-18-hero-v1.webp"
-heroAlt: "Vị xuất gia một mình chống gậy đi vào rừng núi sâu - Thig 1.18, kệ Thánh ni Saṅghā"
+heroImage: "/images/posts/thig1-18-hero-v2.webp"
+heroAlt: "Vị Ni trẻ mới xuất gia bên Ni trưởng lão - Thig 1.18, kệ Thánh ni Saṅghā"
 faq:
   - { q: "Kệ Thig 1.18 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: từ bỏ gia đình để xuất gia, từ bỏ con trai và gia súc yêu quý, từ bỏ ái dục, sân, buông bỏ vô minh, nhổ tham ái luôn cả gốc rễ, được an tịnh, chứng Niết Bàn." }
   - { q: "Chữ hitvā lặp lại có ý gì?", a: "Pāḷi lặp hitvā (sau khi từ bỏ) ba lần: bỏ nhà, bỏ con và gia súc, bỏ tham và sân. Từ bỏ bên ngoài đi trước, từ bỏ bên trong theo sau." }

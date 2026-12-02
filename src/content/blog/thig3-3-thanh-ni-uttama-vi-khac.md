@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Ba, kệ 3"
-heroImage: "/images/posts/thig3-3-hero-v1.webp"
-heroAlt: "Đoàn tu sĩ đắp y ôm bát đi dọc bờ sông buổi sớm - Thig 3.3, kệ Thánh ni Uttamā"
+heroImage: "/images/posts/thig3-3-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền dưới cội đa - Thig 3.3, kệ Thánh ni Uttamā"
 faq:
   - { q: "Kệ Thig 3.3 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Uttamā đã tu tập bảy giác chi đúng như đức Phật thuyết giảng, đạt không tánh và vô tướng theo ý muốn, luôn thỏa thích Niết Bàn; các dục cõi trời và cõi người đã trừ tuyệt, không còn tái sanh." }
   - { q: "Vì sao gọi là Uttamā vị khác?", a: "Pāḷi đặt tên kệ là Aparāuttamātherīgāthā, để phân biệt với Thánh ni Uttamā ở Thig 3.2; bản Việt ghi Trưởng lão ni Uttamā khác." }

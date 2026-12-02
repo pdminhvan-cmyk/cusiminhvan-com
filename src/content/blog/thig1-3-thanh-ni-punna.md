@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 3"
-heroImage: "/images/posts/thig1-3-hero-v1.webp"
-heroAlt: "Vị Ni giảng pháp cho cư sĩ trong tịnh thất - Thig 1.3, kệ Thánh ni Puṇṇā"
+heroImage: "/images/posts/thig1-3-hero-v2.webp"
+heroAlt: "Vị Ni trưởng lão giảng pháp cho chư Ni trong giảng đường - Thig 1.3, kệ Thánh ni Puṇṇā"
 faq:
   - { q: "Kệ Thig 1.3 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: Này Puṇṇā, cô hãy làm cho đầy đủ với các Pháp (đưa đến giác ngộ), tựa như mặt trăng tròn ngày rằm; với trí tuệ đã được tròn đủ, cô hãy phá tan khối đống tăm tối (vô minh)." }
   - { q: "Thánh ni Puṇṇā ở Thig 1.3 có phải vị ở Thig 12.1?", a: "Mục lục SuttaCentral có hai bài Puṇṇātherīgāthā: Thig 1.3 và Thig 12.1. Văn kệ không cho biết đây là một hay hai vị, nên site không đồng nhất hai vị." }

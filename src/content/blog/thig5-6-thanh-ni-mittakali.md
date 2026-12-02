@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Năm, kệ 6"
-heroImage: "/images/posts/thig5-6-hero-v1.webp"
-heroAlt: "Đóa sen nở trên mặt nước, chú ong bay đến - Thig 5.6, kệ Thánh ni Mittākāḷī"
+heroImage: "/images/posts/thig5-6-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền bên ngọn đèn dầu trong am tối - Thig 5.6, kệ Thánh ni Mittākāḷī"
 faq:
   - { q: "Kệ Thig 5.6 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Mittākāḷī xuất gia vì lòng tin nhưng năng nổ về lợi lộc và sự tôn vinh; khi ngồi trong trú xá nhỏ, vị ấy chấn động, thấy mạng sống ít ỏi, quán sanh diệt của các uẩn và đứng lên với tâm đã giải thoát." }
   - { q: "Thig 5.6 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 5.6 không có bài tương đương được liệt kê." }

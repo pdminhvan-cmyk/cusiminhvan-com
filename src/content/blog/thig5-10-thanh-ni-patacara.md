@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Năm, kệ 10"
-heroImage: "/images/posts/thig5-10-hero-v1.webp"
-heroAlt: "Chư tu sĩ nối hàng đi vào ngôi chùa giữa núi rừng - Thig 5.10, kệ Thánh ni Paṭācārā"
+heroImage: "/images/posts/thig5-10-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền bên ngọn đèn dầu trong am tối - Thig 5.10, kệ Thánh ni Paṭācārā"
 faq:
   - { q: "Kệ Thig 5.10 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Paṭācārā tự hỏi vì sao đủ giới mà chưa chứng Niết Bàn; nhìn nước rửa chân chảy từ đất cao xuống chỗ thấp, vị ấy định tâm, vào trú xá, khều tim đèn và tâm được giải thoát." }
   - { q: "Thig 5.10 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 5.10 tương đương Thi-ap 20 trong Apadāna, chưa có bài trên site." }

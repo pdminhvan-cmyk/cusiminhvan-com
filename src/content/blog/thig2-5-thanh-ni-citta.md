@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Hai, kệ 5"
-heroImage: "/images/posts/thig2-5-hero-v1.webp"
-heroAlt: "Vị tu sĩ đắp y đi trên lối đá dẫn lên núi - Thig 2.5, kệ Thánh ni Cittā"
+heroImage: "/images/posts/thig2-5-hero-v2.webp"
+heroAlt: "Vị Ni lớn tuổi chống gậy ngồi nơi hiên tu viện - Thig 2.5, kệ Thánh ni Cittā"
 faq:
   - { q: "Kệ Thig 2.5 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, dù gầy ốm, bị bệnh, vô cùng yếu sức, Thánh ni Cittā tựa gậy trèo lên núi, để y hai lớp xuống, úp bình bát, tựa người vào tảng đá và phá tan khối tăm tối (vô minh)." }
   - { q: "Thig 2.5 và Thig 2.6 giống nhau ở đâu?", a: "Cả hai kệ đều có cảnh tựa gậy trèo lên núi, để y hai lớp xuống và úp bình bát. Thig 2.5 kết ở chỗ phá tan khối tăm tối, Thig 2.6 kết ở tâm giải thoát và Ba Minh." }

@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 15"
-heroImage: "/images/posts/thig1-15-hero-v1.webp"
-heroAlt: "Vị xuất gia đắp y ngồi thiền một mình dưới cây cổ thụ trong rừng - Thig 1.15, kệ Thánh ni Uttarā"
+heroImage: "/images/posts/thig1-15-hero-v2.webp"
+heroAlt: "Vị Ni đi kinh hành trên lối cát trong tu viện rừng - Thig 1.15, kệ Thánh ni Uttarā"
 faq:
   - { q: "Kệ Thig 1.15 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: Thánh ni Uttarā đã thu thúc về thân, khẩu, ý; nhổ tham ái luôn cả gốc rễ; có được trạng thái mát mẻ, chứng được Niết Bàn." }
   - { q: "Sītibhūtā nghĩa là gì?", a: "Pāḷi sītibhūtāmhi nibbutā, bản Việt dịch là tôi có được trạng thái mát mẻ, chứng được Niết Bàn: lửa tham đã tắt nên tâm mát lạnh." }

@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Năm, kệ 2"
-heroImage: "/images/posts/thig5-2-hero-v1.webp"
-heroAlt: "Vị tu sĩ đắp y ngồi thiền an nhiên bên hồ nước dưới núi - Thig 5.2, kệ Thánh ni Vimalā"
+heroImage: "/images/posts/thig5-2-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền bên hồ sen - Thig 5.2, kệ Thánh ni Vimalā"
 faq:
   - { q: "Kệ Thig 5.2 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Vimalā kể thời trước kiêu kỳ vì sắc đẹp và tuổi trẻ, trang điểm thân như người thợ săn giăng bẫy; nay đi khất thực, đầu cạo, ngồi ở gốc cây, đạt trạng thái vô tầm và đoạn tận lậu hoặc." }
   - { q: "Thig 5.2 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 5.2 không có bài tương đương được liệt kê." }

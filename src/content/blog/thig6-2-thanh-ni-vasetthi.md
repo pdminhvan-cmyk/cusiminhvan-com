@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Sáu, kệ 2"
-heroImage: "/images/posts/thig6-2-hero-v1.webp"
-heroAlt: "Người quỳ chắp tay trước Đức Phật ngồi thiền dưới tán cây - Thig 6.2, kệ Thánh ni Vāseṭṭhī"
+heroImage: "/images/posts/thig6-2-hero-v2.webp"
+heroAlt: "Vị Ni đứng lặng bên bờ sông Hằng lúc bình minh - Thig 6.2, kệ Thánh ni Vāseṭṭhī"
 faq:
   - { q: "Kệ Thig 6.2 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Vāseṭṭhī vì sầu muộn mất con mà tâm rối loạn, ba năm lang thang đói khát; gặp Đức Phật trên đường đến thành Mithilā, lấy lại tâm, nghe pháp, xuất gia và tất cả sầu muộn được trừ tuyệt." }
   - { q: "Vì sao sầu muộn không sinh lại?", a: "Pali Pariññātā hi me vatthū; bản Việt: bởi vì tôi đã biết toàn diện các nền tảng, từ nơi ấy có sự sanh khởi các nỗi sầu muộn." }

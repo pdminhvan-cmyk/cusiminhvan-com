@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Năm, kệ 11"
-heroImage: "/images/posts/thig5-11-hero-v1.webp"
-heroAlt: "Chư tu sĩ ngồi nghe pháp trong giảng đường giữa rừng trúc - Thig 5.11, kệ Ba Mươi Vị Ni"
+heroImage: "/images/posts/thig5-11-hero-v2.webp"
+heroAlt: "Vị Ni trưởng lão giảng pháp cho chư Ni trong giảng đường - Thig 5.11, kệ Ba Mươi Vị Ni"
 faq:
   - { q: "Kệ Thig 5.11 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, ba mươi vị tỳ khưu ni nghe lời chỉ dạy của Thánh ni Paṭācārā, rửa chân, ngồi một góc, tu tập sự bình lặng của tâm; trong ba canh đêm nhớ đời trước, làm trong sạch thiên nhãn, phá tan khối tăm tối." }
   - { q: "Thig 5.11 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 5.11 không có kinh tương đương được ghi nhận." }

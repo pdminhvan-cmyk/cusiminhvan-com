@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Bốn, kệ 1"
-heroImage: "/images/posts/thig4-1-hero-v1.webp"
-heroAlt: "Hai vị tu sĩ đắp y chắp tay chào nhau trong tịnh thất nhìn ra núi - Thig 4.1, kệ Thánh ni Bhaddā Kāpilānī"
+heroImage: "/images/posts/thig4-1-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền trên bệ đá dưới trăng tròn - Thig 4.1, kệ Thánh ni Bhaddā Kāpilānī"
 faq:
   - { q: "Kệ Thig 4.1 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Bhaddā Kāpilānī trước hết tán thán Tôn giả Kassapa là vị Bà-la-môn có ba Minh, rồi nói chính mình cũng có ba Minh, mang thân cuối cùng; cả hai đã xuất gia sau khi thấy điều bất lợi ở thế gian." }
   - { q: "Thig 4.1 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 4.1 có nhiều bài tương đương về ba Minh và người Bà-la-môn chân chính, trong đó MN 91, MN 98 và Phẩm Bà-la-môn của Pháp Cú (Dhp 383-423) đã có trên site; AN 3.58, AN 3.59, SN 7.8, SN 7.13, Iti 99, Snp 3.9 chưa có bài." }

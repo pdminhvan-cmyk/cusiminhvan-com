@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 12"
-heroImage: "/images/posts/thig1-12-hero-v1.webp"
-heroAlt: "Người nữ đứng trên hiên nhìn về dãy núi tuyết xa - Thig 1.12, kệ Thánh ni Dhammadinnā"
+heroImage: "/images/posts/thig1-12-hero-v2.webp"
+heroAlt: "Vị Ni đứng lặng bên bờ sông Hằng lúc bình minh - Thig 1.12, kệ Thánh ni Dhammadinnā"
 faq:
   - { q: "Kệ Thig 1.12 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: Nên có lòng ước muốn sanh khởi, có sự dứt khoát, và được lan tỏa bằng tâm. Người có tâm không bị trói buộc ở các dục, được gọi là người lội ngược dòng nước." }
   - { q: "Người lội ngược dòng (uddhaṁsota) là ai?", a: "Chữ Pāḷi là uddhaṁsoto. Đây là cách gọi người có tâm không còn dính vào các dục, đi ngược dòng sinh tử; trong kinh, từ này thường gắn với bậc Bất Lai." }

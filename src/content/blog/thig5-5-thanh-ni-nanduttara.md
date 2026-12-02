@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Năm, kệ 5"
-heroImage: "/images/posts/thig5-5-hero-v1.webp"
-heroAlt: "Mặt hồ lặng, đàn thiên nga cất cánh dưới ánh bình minh - Thig 5.5, kệ Thánh ni Nanduttarā"
+heroImage: "/images/posts/thig5-5-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền bên hồ sen - Thig 5.5, kệ Thánh ni Nanduttarā"
 faq:
   - { q: "Kệ Thig 5.5 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Nanduttarā trước kia lễ bái lửa, mặt trăng, mặt trời, chư Thiên, xuống nước ở bến sông, cạo nửa đầu tóc, nằm đất; sau khi có niềm tin, vị ấy xuất gia, thấy thân đúng bản thể và đạt sự an tịnh của tâm." }
   - { q: "Thig 5.5 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 5.5 không có bài tương đương được liệt kê." }

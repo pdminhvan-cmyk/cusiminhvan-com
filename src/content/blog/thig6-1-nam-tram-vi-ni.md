@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Sáu, kệ 1"
-heroImage: "/images/posts/thig6-1-hero-v1.webp"
-heroAlt: "Vị tu sĩ cúi mình trên vách núi giữa mây núi - Thig 6.1, kệ Năm Trăm Vị Ni"
+heroImage: "/images/posts/thig6-1-hero-v2.webp"
+heroAlt: "Vị Ni trưởng lão giảng pháp cho chư Ni trong giảng đường - Thig 6.1, kệ Năm Trăm Vị Ni"
 faq:
   - { q: "Kệ Thig 6.1 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, một vị ni khuyên người mẹ khóc con: đứa con đến không được mời, đi không được cho phép, than khóc có ý nghĩa gì; nghe xong, mũi tên sầu muộn được rút ra, người ấy chứng Niết Bàn và quy y Phật, Pháp, Tăng." }
   - { q: "Vì sao gọi là Năm Trăm Vị Ni?", a: "Pali kết bằng pañcasatamattā therī bhikkhuniyo; bản Việt: Các tỳ khưu ni trưởng lão số lượng 500 vị đã nói những lời kệ như thế." }

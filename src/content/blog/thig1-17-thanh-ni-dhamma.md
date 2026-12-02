@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 17"
-heroImage: "/images/posts/thig1-17-hero-v1.webp"
-heroAlt: "Vị xuất gia ôm bát đi khất thực qua cổng làng giữa núi đồi - Thig 1.17, kệ Thánh ni Dhammā"
+heroImage: "/images/posts/thig1-17-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền bên hồ sen - Thig 1.17, kệ Thánh ni Dhammā"
 faq:
   - { q: "Kệ Thig 1.17 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda kể: sau khi đi khất thực, yếu sức, tựa gậy, tay chân run rẩy, vị ni ngã xuống đất; thấy điều bất lợi ở thân thể, tâm được giải thoát." }
   - { q: "Vì sao một cú ngã lại thành chỗ giác ngộ?", a: "Pāḷi ghi disvā ādīnavaṁ kāye: thấy sự bất lợi nơi thân. Cái thân yếu, run, ngã là bằng chứng trực tiếp của vô thường, và chính cái thấy ấy mở ra giải thoát." }

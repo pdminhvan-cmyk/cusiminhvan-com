@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Ba, kệ 5"
-heroImage: "/images/posts/thig3-5-hero-v1.webp"
-heroAlt: "Một người cúi lạy trước đức Phật trong căn nhà đơn sơ - Thig 3.5, kệ Thánh ni Ubbirī"
+heroImage: "/images/posts/thig3-5-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền bên hồ sen - Thig 3.5, kệ Thánh ni Ubbirī"
 faq:
   - { q: "Kệ Thig 3.5 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Ubbirī khóc gọi con gái Jīvā trong rừng; lời khuyên chỉ ra rằng tám mươi bốn ngàn người con gái cùng tên Jīvā đã được thiêu ở nơi hỏa táng ấy. Nhờ đó mũi tên sầu muộn được rút ra và vị ấy chứng Niết Bàn." }
   - { q: "Ai rút mũi tên sầu muộn cho Thánh ni Ubbirī?", a: "Bản Việt dùng chữ Ngài: Ngài đã rút ra mũi tên cắm vào trái tim. Câu kết là quy y đức Phật, Giáo Pháp và Hội Chúng." }

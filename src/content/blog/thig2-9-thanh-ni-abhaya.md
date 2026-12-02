@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Hai, kệ 9"
-heroImage: "/images/posts/thig2-9-hero-v1.webp"
-heroAlt: "Vị tu sĩ đắp y đứng một mình trên chỗ kinh hành trong rừng lúc hoàng hôn - Thig 2.9, kệ Thánh ni Abhayā"
+heroImage: "/images/posts/thig2-9-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền trên đỉnh đồi đá lúc hoàng hôn - Thig 2.9, kệ Thánh ni Abhayā"
 faq:
   - { q: "Kệ Thig 2.9 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, kệ mở bằng lời nhắc Abhayā rằng thân thể là mỏng manh, phàm phu quyến luyến nó. Thánh ni Abhayā buông bỏ thân xác với sự nhận biết rõ và có niệm, thích thú trong sự không xao lãng, thành tựu sự cạn kiệt của tham ái." }
   - { q: "Thig 2.9 liên hệ thế nào với Thig 2.8?", a: "Pāḷi đặt kệ Abhayā ngay sau kệ Abhayamātā (mẹ của Abhaya). Cả hai đều quán thân. Bài này không suy đoán thêm về quan hệ giữa hai vị ngoài những gì kệ ghi." }

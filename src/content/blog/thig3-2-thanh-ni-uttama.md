@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Ba, kệ 2"
-heroImage: "/images/posts/thig3-2-hero-v1.webp"
-heroAlt: "Các vị tu sĩ đắp y ngồi dưới tán cây nghe một vị thầy thuyết pháp - Thig 3.2, kệ Thánh ni Uttamā"
+heroImage: "/images/posts/thig3-2-hero-v2.webp"
+heroAlt: "Vị Ni ngồi thiền trước hang đá trên sườn núi - Thig 3.2, kệ Thánh ni Uttamā"
 faq:
   - { q: "Kệ Thig 3.2 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Uttamā chưa được an tịnh, nhiều lần ra khỏi trú xá. Vị ấy đến gặp một vị Tỳ-kheo-ni đáng tin cậy, nghe pháp về uẩn, xứ, giới, rồi ngồi một thế kiết già bảy ngày; ngày thứ tám duỗi chân ra sau khi phá tan khối tăm tối." }
   - { q: "Vị Tỳ-kheo-ni dạy pháp cho Thánh ni Uttamā là ai?", a: "Kệ không nêu tên. Pāḷi chỉ nói vị ấy là người đáng tin cậy của Thánh ni Uttamā (saddhāyikā)." }

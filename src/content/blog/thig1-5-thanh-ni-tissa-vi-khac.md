@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 5"
-heroImage: "/images/posts/thig1-5-hero-v1.webp"
-heroAlt: "Người nữ quỳ lễ trước tượng Phật bên hiên làng ven sông - Thig 1.5, kệ Thánh ni Tissā (vị khác)"
+heroImage: "/images/posts/thig1-5-hero-v2.webp"
+heroAlt: "Vị Ni trẻ mới xuất gia bên Ni trưởng lão - Thig 1.5, kệ Thánh ni Tissā (vị khác)"
 faq:
   - { q: "Kệ Thig 1.5 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: Này Tissā, cô hãy gắn bó với các Pháp, chớ để thời cơ vuột khỏi cô. Bởi vì những kẻ để thời cơ qua đi, bị đọa vào địa ngục, chúng sầu muộn." }
   - { q: "Thig 1.5 khác Thig 1.4 thế nào?", a: "Cả hai đều mang tên Tissā. Tên Pāḷi của Thig 1.5 là Aññatarātissātherīgāthā, dòng kết ghi Aññatarā tissā therī, tức một vị Thánh ni Tissā khác với vị ở Thig 1.4." }

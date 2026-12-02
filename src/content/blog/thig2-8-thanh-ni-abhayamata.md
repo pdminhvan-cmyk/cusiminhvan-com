@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Hai, kệ 8"
-heroImage: "/images/posts/thig2-8-hero-v1.webp"
-heroAlt: "Hai vị tu sĩ đắp y ngồi thiền đối diện bên bờ sông trong rừng - Thig 2.8, kệ Thánh ni Abhayamātā"
+heroImage: "/images/posts/thig2-8-hero-v2.webp"
+heroAlt: "Vị Ni ngồi quán thân nơi bãi tha ma lúc chạng vạng - Thig 2.8, kệ Thánh ni Abhayamātā"
 faq:
   - { q: "Kệ Thig 2.8 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, kệ mở bằng lời khuyên quán xét thân này từ lòng bàn chân trở lên, từ chóp tóc trở xuống là không trong sạch, có mùi hôi thối. Trú như vậy, Thánh ni Abhayamātā xóa sạch luyến ái, trừ tuyệt sự bực bội, được mát mẻ, chứng Niết Bàn." }
   - { q: "Tên Abhayamātā nghĩa là gì?", a: "Mātā là mẹ; tên này nghĩa là mẹ của Abhaya. Pāḷi đề Abhayamātutherīgāthā, kết bằng Abhayamātā therī." }
