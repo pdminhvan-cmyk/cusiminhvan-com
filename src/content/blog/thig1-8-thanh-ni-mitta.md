@@ -1,0 +1,68 @@
+---
+title: "Thig 1.8 - Kệ Thánh Ni Mittā (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 1.8 - Thánh ni Mittā: vui thích với bạn lành"
+description: "Thig 1.8, kệ Thánh ni Mittā: xuất gia với niềm tin, vui thích với bạn lành, tu tập các thiện pháp để an toàn khỏi ràng buộc. Pāḷi, bản Việt Ngài Indacanda."
+pubDate: 2026-12-01T23:33:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 8"
+heroImage: "/images/posts/thig1-8-hero-v1.webp"
+heroAlt: "Các người nữ nghe Đức Phật thuyết pháp trong rừng trúc - Thig 1.8, kệ Thánh ni Mittā"
+faq:
+  - { q: "Kệ Thig 1.8 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: Này Mittā, sau khi xuất gia với niềm tin, hãy vui thích với bạn lành, hãy tu tập trong các thiện pháp nhằm đạt được sự an toàn khỏi các ràng buộc." }
+  - { q: "Bạn lành trong kệ ứng với câu Pāḷi nào?", a: "Câu Pāḷi là mitte mittaratā bhava. Tên vị Ni Mittā và chữ mitte trong câu cùng hình thức, lời kệ gọi vị Ni bằng chính tên." }
+  - { q: "Thig 1.8 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.8." }
+source: "SuttaCentral - Therīgāthā 1.8 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Kệ thứ tám của *Trưởng Lão Ni Kệ* là của Thánh ni Mittā: xuất gia với niềm tin, "hãy vui thích với bạn lành", tu tập các thiện pháp.
+
+> 📜 **Kinh tương đương (theo SuttaCentral):** /api/parallels không ghi bản tương đương nào.
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · [Thig 1.5 - Thánh ni Tissā (vị khác)](/blog/thig1-5-thanh-ni-tissa-vi-khac/) · [Thig 1.6 - Thánh ni Dhīrā](/blog/thig1-6-thanh-ni-dhira/) · [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/) · **Thig 1.8 - Thánh ni Mittā** · Thig 1.9 - Bhadrā · Thig 1.10 - Upasamā · Thig 1.11 - Muttā (vị khác) · Thig 1.12 - Dhammadinnā · Thig 1.13 - Visākhā · Thig 1.14 - Sumanā · Thig 1.15 - Uttarā · Thig 1.16 - Sumanā xuất gia lúc già · Thig 1.17 - Dhammā · Thig 1.18 - Saṅghā (Thig 1.9-1.18 chưa có bài).
+
+**Các nhóm sau:** Nhóm Hai (10 bài) · Nhóm Ba (8) · Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Bản Việt ghi: "Trưởng lão ni Mittā đã nói lời kệ như thế" ([thig1.8/vi/indacanda](https://suttacentral.net/thig1.8/vi/indacanda)). Bản Pāḷi Mahāsaṅgīti chỉ ghi gọn dòng kết <span class="pali">"… Mittā therī …."</span> ([thig1.8/pli/ms](https://suttacentral.net/thig1.8/pli/ms)).
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Mittā - Thig 1.8 (Mittātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Saddhāya pabbajitvāna,<br/>mitte mittaratā bhava;<br/>Bhāvehi kusale dhamme,<br/>yogakkhemassa pattiyā”ti.<br/>… Mittā therī ….</p>
+<p class="viet">“Này Mittā, sau khi xuất gia với niềm tin, hãy vui thích với bạn lành, hãy tu tập trong các thiện pháp nhằm đạt được sự an toàn khỏi các ràng buộc.”</p>
+<p class="viet">Trưởng lão ni Mittā đã nói lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Mittā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.8/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.8/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Xuất gia với niềm tin.** <span class="pali">"Saddhāya pabbajitvāna"</span>, bản Việt: "Này Mittā, sau khi xuất gia với niềm tin". Niềm tin là điểm khởi đầu của đời [xuất gia](/tra-cuu/xuat-gia/).
+
+**Vui thích với bạn lành.** "hãy vui thích với bạn lành" (<span class="pali">"mitte mittaratā bhava"</span>). Tên Mittā và chữ <span class="pali">mitte</span> cùng hình thức: lời kệ gọi vị Ni bằng chính tên mình. Xem mục [thiện tri thức](/tra-cuu/thien-tri-thuc/).
+
+**Tu tập thiện pháp.** "hãy tu tập trong các thiện pháp nhằm đạt được sự an toàn khỏi các ràng buộc" (<span class="pali">"Bhāvehi kusale dhamme"</span>, <span class="pali">"yogakkhemassa pattiyā"</span>). Chữ <span class="pali">yogakkhema</span> cũng là chữ cuối kệ Thig 1.6.
+
+## Ý nghĩa
+
+Bốn kệ Thig 1.5-1.8 đi thành một chuỗi: đừng lỡ thời cơ, hướng về Niết Bàn, tinh tấn thắng Ma Vương, và nương bạn lành. Đọc lại [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/) và [Thig 1.5](/blog/thig1-5-thanh-ni-tissa-vi-khac/). Về bạn lành, xem thêm [Pháp Cú 78: chớ thân bạn ác, hãy thân bậc thượng nhân](/blog/phap-cu-78-cho-than-ban-ac-hay-than-bac-thuong-nhan/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Thiện tri thức](/tra-cuu/thien-tri-thuc/) · [Xuất gia](/tra-cuu/xuat-gia/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig1.8/pli/ms](https://suttacentral.net/thig1.8/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig1.8/vi/indacanda](https://suttacentral.net/thig1.8/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig1.8 → không có.
