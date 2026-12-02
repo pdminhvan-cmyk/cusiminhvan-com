@@ -1,0 +1,107 @@
+---
+title: "Snp 2.7 - Kinh Truyền Thống Bà-la-môn (Kinh Tập)"
+seoTitle: "Snp 2.7 - Kinh Truyền Thống Bà-la-môn"
+description: "Kinh Truyền Thống Bà-la-môn (Snp 2.7): đức Phật kể Bà-la-môn xưa sống thanh bần, không giết bò; rồi vì tham của cải, họ xúi vua Okkāka mở lễ tế giết hại."
+pubDate: 2026-12-02T12:42:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "kinh-tap", "suttanipata", "tieu-pham", "pali-tang"]
+work: "Suttanipata (Kinh Tập), Tiểu Bộ - Tiểu Phẩm, kinh 7 Brāhmaṇadhammikasutta"
+heroImage: "/images/posts/snp2-7-hero-v1.webp"
+heroAlt: "Đức Phật và chư tỳ khưu tiếp các vị Bà-la-môn lớn tuổi trước cổng thành - Kinh Truyền Thống Bà-la-môn, Kinh Tập 2.7"
+faq:
+  - { q: "Kinh Truyền Thống Bà-la-môn (Snp 2.7) kể gì?", a: "Tại Jetavana, các Bà-la-môn giàu có, lớn tuổi xứ Kosala hỏi Bà-la-môn hiện nay có sống theo pháp của Bà-la-môn thời xưa không. Đức Phật đáp là không, rồi kể bằng 32 kệ (286-317) về lối sống thanh bần thuở xưa và sự sa sút khi họ tham của cải, xúi vua Okkāka mở lễ tế giết bò." }
+  - { q: "Vì sao kinh nói các căn bệnh tăng từ ba lên chín mươi tám?", a: "Kệ 313 nói trước đây có ba căn bệnh là ước muốn, thiếu ăn, già nua; do việc giết hại các con thú, các căn bệnh đã lên đến chín mươi tám loại. Lễ tế giết hại bị chư Thiên, Thiên Chủ Inda, A-tu-la và quỷ thần thét lên là phi pháp." }
+  - { q: "Snp 2.7 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Snp 2.7 tương đương Trung A-hàm MA 156 (Kinh Phạm Ba-la-diên). MA 156 đã có bài trên site, có link hai chiều." }
+source: "Tam Tạng Pali - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp2.7"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Truyền Thống Bà-la-môn* (<span class="pali">Brāhmaṇadhammikasutta</span>) là bài kệ dài nhất từ đầu Kinh Tập đến đây (32 kệ). Đức Phật kể lại thời Bà-la-môn "không gia súc, không vàng", và lúc họ đổi thay vì "tham lam của cải sung túc của loài người".
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** [MA 156 - Kinh Phạm Ba-la-diên](/blog/ma156-kinh-pham-ba-la-dien-pham-ba-la-dien-kinh/) (Trung A-hàm). Không có kinh Trung Bộ hay Trường Bộ tương đương.
+
+## Mục lục Kinh Tập trên site
+
+**Phẩm Rắn (Uragavagga), 12 kinh:** [Snp 1.1 - Kinh Rắn](/blog/snp1-1-kinh-ran/) · [Snp 1.2 - Kinh Dhaniya](/blog/snp1-2-kinh-dhaniya/) · [Snp 1.3 - Kinh Sừng Tê Giác](/blog/snp1-3-kinh-sung-te-giac/) · [Snp 1.4 - Kinh Kasībhāradvāja](/blog/snp1-4-kinh-kasibharadvaja/) · [Snp 1.5 - Kinh Cunda](/blog/snp1-5-kinh-cunda/) · [Snp 1.6 - Kinh Thoái Hóa](/blog/snp1-6-kinh-thoai-hoa/) · [Snp 1.7 - Kinh Người Hạ Tiện](/blog/snp1-7-kinh-nguoi-ha-tien/) · [Snp 1.8 - Kinh Từ Ái](/blog/snp1-8-kinh-tu-ai/) (cùng bài kệ với [Khp 9 - Kinh Lòng Từ](/blog/khp9-kinh-long-tu/)) · [Snp 1.9 - Kinh Hemavata](/blog/snp1-9-kinh-hemavata/) · [Snp 1.10 - Kinh Āḷavaka](/blog/snp1-10-kinh-alavaka/) · [Snp 1.11 - Kinh Chiến Thắng](/blog/snp1-11-kinh-chien-thang/) · [Snp 1.12 - Kinh Hiền Trí](/blog/snp1-12-kinh-hien-tri/).
+
+**Tiểu Phẩm (Cūḷavagga), 14 kinh, đang đăng:** [Snp 2.1 - Kinh Châu Báu](/blog/snp2-1-kinh-chau-bau/) (cùng bài kệ với [Khp 6 - Kinh Châu Báu](/blog/khp6-kinh-chau-bau/)) · [Snp 2.2 - Kinh Mùi Tanh Hôi](/blog/snp2-2-kinh-mui-tanh-hoi/) · [Snp 2.3 - Kinh Hổ Thẹn](/blog/snp2-3-kinh-ho-then/) · [Snp 2.4 - Kinh Điềm Lành](/blog/snp2-4-kinh-diem-lanh/) (cùng bài kệ với [Khp 5 - Kinh Điềm Lành](/blog/khp5-kinh-diem-lanh/)) · [Snp 2.5 - Kinh Sūciloma](/blog/snp2-5-kinh-suciloma/) · [Snp 2.6 - Kinh Kapila](/blog/snp2-6-kinh-kapila/) · **Snp 2.7 - Kinh Truyền Thống Bà-la-môn** · [Snp 2.8 - Kinh Giáo Pháp](/blog/snp2-8-kinh-giao-phap/) · Snp 2.9-2.14 (sắp đăng).
+
+**Các phẩm sau (sắp đăng):** Đại Phẩm (Mahāvagga, 12 kinh) · Phẩm Nhóm Tám (Aṭṭhakavagga, 16 kinh) · Phẩm Đi Đến Bờ Kia (Pārāyanavagga). Tên phẩm và tên kinh theo bản Việt của Ngài Tỳ khưu Indacanda.
+
+Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Đức Phật ngự tại "Sāvatthi, Jetavana, tu viện của ông Anāthapiṇḍika." Các vị Bà-la-môn "già cả, uy tín, lớn tuổi" đến hỏi về pháp của tổ tiên mình. Câu chuyện có bản Hán tương ứng là [MA 156](/blog/ma156-kinh-pham-ba-la-dien-pham-ba-la-dien-kinh/). Chủ đề Bà-la-môn chân chánh cũng gặp ở [Kinh Người Hạ Tiện](/blog/snp1-7-kinh-nguoi-ha-tien/) và [Trung Bộ 93 - Kinh Assalāyana](/blog/mn93-kinh-assalayana-assalayana/).
+
+## Nguyên văn
+
+Trích văn xuôi mở đầu, phần lớn kệ và lời quy y cuối kinh (lược bớt một số kệ mô tả).
+
+<div class="kinh"><div class="kinh-head">Kinh Truyền Thống Bà-la-môn - Snp 2.7 (Brāhmaṇadhammikasutta)</div><div class="kinh-body">
+<p class="pali">Evaṃ me sutaṃ: Ekaṃ samayaṃ bhagavā sāvatthiyaṃ viharati jetavane anāthapiṇḍikassa ārāme. Atha kho sambahulā kosalakā brāhmaṇamāhāsāḷā jiṇṇā vuddhā mahallakā addhagatā vayo anuppattā yena bhagavā tenupasaṅkamiṃsu, upasaṅkamitvā bhagavatā saddhiṃ sammodiṃsu, sammodanīyaṃ kathaṃ sārānīyaṃ vītisāretvā ekamantaṃ nisīdiṃsu. Ekamantaṃ nisinnā kho te brāhmaṇamahāsāḷā bhagavantaṃ etadavocuṃ:<br/>Sandissanti nu kho bho gotama etarahi brāhmaṇā porāṇānaṃ brāhmaṇānaṃ brāhmaṇadhammeti.<br/>Na kho brāhmaṇā sandissanti etarahi brāhmaṇā porāṇānaṃ brāhmaṇānaṃ brāhmaṇadhammeti.<br/>Sādhu no bhavaṃ gotamo porāṇānaṃ brāhmaṇānaṃ brāhmaṇadhammaṃ bhāsatu sace bhoto gotamassa agarūti.<br/>Tena hi brāhmaṇā suṇātha sādhukaṃ manasikarotha bhāsissāmīti.<br/>Evaṃ bhoti kho te brāhmaṇamahāsāḷā bhagavato paccassosuṃ. Bhagavā etadavoca:<br/>286. Isayo pubbakā āsuṃ saṃyatattā tapassino,<br/>pañcakāmaguṇe hitvā attadatthamacārisuṃ.<br/>287. Na pasū brāhmaṇānāsuṃ na hiraññaṃ na dhāniyaṃ,<br/>sajjhāyadhanadhaññāsuṃ brahmaṃ nidhimapālayuṃ.<br/>288. Yaṃ tesaṃ pakataṃ āsi dvārabhattaṃ upaṭṭhitaṃ,<br/>saddhāpakatamesānaṃ dātave tadamaññisuṃ.<br/>289. Nānārattehi vatthehi sayaneh’ āvasathehi ca,<br/>phītā janapadā raṭṭhā te namassiṃsu brāhmaṇe.<br/>290. Avajjhā brāhmaṇā āsuṃ ajeyyā dhammarakkhitā,<br/>na te koci nivāresi kuladvāresu sabbaso.<br/>291. Aṭṭhacattārisaṃ vassāni komāraṃ brahmacariyaṃ cariṃsu te,<br/>vijjācaraṇapariyeṭṭhiṃ acaruṃ brāhmaṇā pure.<br/>293. Aññatra tamhā samayā utuveramaṇimpati,<br/>antarā methunaṃ dhammaṃ nāssu gacchanti brāhmaṇā.<br/>294. Brahmacariyañca sīlañca ajjavaṃ maddavaṃ tapaṃ,<br/>soraccaṃ avihiṃsañca khantiñcāpi avaṇṇayuṃ.<br/>297. Taṇḍulaṃ sayanaṃ vatthaṃ sappitelañca yāciya,<br/>dhammena samodhānetvā tato yaññamakappayuṃ,<br/>upaṭṭhitasmiṃ yaññasmiṃ nāssu gāvo haniṃsu te.<br/>298. Yathā mātā pitā bhātā aññe vāpi ca ñātakā,<br/>gāvo no paramā mittā yāsu jāyanti osadhā.<br/>299. Annadā baladā cetā vaṇṇadā sukhadā tathā,<br/>etamatthavasaṃ ñatvā nāssu gāvo haniṃsu te.<br/>301. Tesaṃ āsi vipallāso disvāna aṇuto aṇuṃ,<br/>rājino va viyākāraṃ nāriyo samalaṅkatā.<br/>302. Rathe cājaññasaṃyutte sukate cittasibbane,<br/>nivesane nivese ca vibhatte bhāgaso mite.<br/>303. Gomaṇḍalaparibbūḷhaṃ nārīvaragaṇāyutaṃ,<br/>uḷāraṃ mānusaṃ bhogaṃ abhijjhāyiṃsu brāhmaṇā.<br/>304. Te tattha mante ganthetvā okkākaṃ tadupāgamuṃ pahūtadhanadhaññosi,<br/>yajassu bahu te vittaṃ yajassu bahu te dhanaṃ.<br/>305. Tato ca rājā saññatto brāhmaṇehi rathesabho,<br/>assamedhaṃ purisamedhaṃ sammāpāsaṃ vājapeyyaṃ niraggalaṃ,<br/>ete yāge yajitvāna brāhmaṇānaṃ adā dhanaṃ.<br/>310. Tato ca rājā saññatto brāhmaṇehi rathesabho,<br/>neka satasahassiyo gāvo yaññe aghātayi.<br/>311. Na pādā na visāṇena nāssu hiṃsanti kenaci,<br/>gāvo eḷakasamānā soratā kumbhadūhanā,<br/>tā visāṇe gahetvāna rājā satthena ghātayi.<br/>312. Tato ca devā pitaro indo asurarakkhasā,<br/>adhammo iti pakkanduṃ yaṃ satthaṃ nipatī gave.<br/>313. Tayo rogā pure āsuṃ icchā anasanaṃ jarā,<br/>pasūnañca samārambhā aṭṭhānavutimāgamuṃ.<br/>314. Eso adhammo daṇḍānaṃ okkanto purāṇo ahu,<br/>adūsikāyo haññanti dhammā dhaṃsanti yājakā.<br/>316. Evaṃ dhamme viyāpanne vibhinnā suddavessikā,<br/>puthu vibhinnā khattiyā patiṃ bhariyā ’vamaññatha.<br/>317. Khattiyā brahmabandhū ca ye caññe gottarakkhitā,<br/>jātivādaṃ niraṃkatvā kāmānaṃ vasamanvagunti.<br/>Evaṃ vutte te brāhmaṇamahāsāḷā bhagavantaṃ etadavocuṃ:<br/>Abhikkantaṃ bho gotama abhikkantaṃ bho gotama. Seyyathāpi bho gotama, nikkujjitaṃ vā ukkujjeyya, paṭicchannaṃ vā vivareyya, mūḷhassa vā maggaṃ ācikkheyya, andhakāre vā telapajjotaṃ dhāreyya cakkhumanto rūpāni dakkhintīti, evamevaṃ bhotā gotamena anekapariyāyena dhammo pakāsito, ete mayaṃ bhavantaṃ gotamaṃ saraṇaṃ gacchāma dhammañca bhikkhusaṅghañca, upāsake no bhavaṃ gotamo dhāretu ajjatagge pāṇupete saraṇaṃ gate ”ti.<br/>Brāhmaṇadhammikasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">Tôi đã nghe như vầy: Một thời đức Thế Tôn ngự tại Sāvatthi, Jetavana, tu viện của ông Anāthapiṇḍika. Khi ấy, nhiều vị Bà-la-môn giàu có, cư dân xứ Kosala, già cả, uy tín, lớn tuổi, sống thọ, đã đạt đến giai đoạn cuối của cuộc đời, đã đi đến gặp đức Thế Tôn, sau khi đến đã tỏ vẻ thân thiện với đức Thế Tôn, sau khi trao đổi lời xã giao thân thiện rồi đã ngồi xuống ở một bên. Khi đã ngồi xuống ở một bên, các vị Bà-la-môn giàu có ấy đã nói với đức Thế Tôn điều này:</p>
+<p class="viet">- Thưa ngài Gotama, các vị Bà-la-môn hiện nay có sống theo pháp Bà-la-môn của các vị Bà-la-môn thời xưa không?</p>
+<p class="viet">- Này các Bà-la-môn, các vị Bà-la-môn hiện nay không sống theo pháp Bà-la-môn của các vị Bà-la-môn thời xưa.</p>
+<p class="viet">- Thưa ngài Gotama, lành thay xin ngài Gotama hãy nói cho chúng tôi về pháp Bà-la-môn của các vị Bà-la-môn thời xưa, nếu đối với ngài Gotama là không trở ngại.</p>
+<p class="viet">- Này các Bà-la-môn, như thế thì các người hãy lắng nghe, các người hãy khéo chú ý, Ta sẽ nói.</p>
+<p class="viet">“Thưa ngài, xin vâng,” các vị Bà-la-môn giàu có ấy đã đáp lại đức Thế Tôn Đức Thế Tôn đã nói điều này:</p>
+<p class="viet">286. Các vị ẩn sĩ thời quá khứ có bản thân đã được chế ngự, có sự khắc khổ, sau khi từ bỏ năm loại dục, các vị đã thực hành điều lợi ích cho bản thân.</p>
+<p class="viet">287. Không gia súc, không vàng, không tài sản đối với các vị Bà-la-môn. Có việc học là tài sản và lúa gạo, các vị đã bảo vệ kho báu cao thượng.</p>
+<p class="viet">288. Vật nào đã được làm ra dành cho các vị ấy, vật thực được đặt gần ở cánh cửa (của ngôi nhà), vật đã được làm ra bởi niềm tin, (các thí chủ) nghĩ rằng vật ấy sẽ được bố thí đến những vị đang tầm cầu.</p>
+<p class="viet">289. Với các vải vóc nhuộm nhiều màu, với các giường nằm, và với các chỗ trú ngụ, các xứ sở, các vương quốc thịnh vượng đã tôn vinh các vị Bà-la-môn ấy.</p>
+<p class="viet">290. Các vị Bà-la-môn đã không bị giết hại, không bị áp bức, được pháp luật bảo vệ, hoàn toàn không có bất cứ người nào đã ngăn cản các vị ấy ở các ngưỡng cửa của các gia đình.</p>
+<p class="viet">291. Các vị ấy đã thực hành Phạm hạnh từ thời niên thiếu cho đến bốn mươi tám tuổi. Các vị Bà-la-môn trước đây đã tầm cầu kiến thức và đức hạnh.</p>
+<p class="viet">293. Trừ ra thời điểm ấy, lúc dứt kinh kỳ của người vợ, khoảng giữa (chu kỳ ấy), các vị Bà-la-môn không bao giờ đi đến việc đôi lứa.</p>
+<p class="viet">294. Các vị đã ca ngợi Phạm hạnh, giới hạnh, sự ngay thẳng, sự mềm mỏng, sự khắc khổ, sự nhã nhặn, sự không hãm hại, và luôn cả sự kham nhẫn.</p>
+<p class="viet">297. Sau khi yêu cầu gạo, giường nằm, vải vóc, bơ lỏng và dầu ăn, sau khi đã thu thập đúng pháp, từ đó các vị đã chuẩn bị lễ hiến tế. Khi lễ hiến tế được sẵn sàng, các vị ấy đã không bao giờ giết hại các con bò.</p>
+<p class="viet">298. 298. Giống như mẹ, cha, anh (em) trai, hoặc luôn cả những người bà con khác, những con bò là bạn bè tốt nhất của chúng ta, (bởi vì) từ nơi chúng các thuốc chữa bệnh được sản xuất ra.</p>
+<p class="viet">299. Tương tự như thế, chúng còn cho thức ăn, cho sức mạnh, cho dung sắc, và cho sự an lạc. Sau khi biết được lợi ích này, các vị Bà-la-môn đã không bao giờ giết hại những con bò.</p>
+<p class="viet">301. Trong số các vị Bà-la-môn đã có sự đổi thay. (Trước đây) các vị đã nhìn thấy nhỏ nhoi là nhỏ nhoi, ví như sự huy hoàng của nhà vua, các người phụ nữ đã được trang điểm, ...</p>
+<p class="viet">302. ... các cỗ xe đã được thắng ngựa thuần chủng, đã khéo được kiến tạo, các tấm thảm may nhiều màu sắc, các chỗ trú ngụ và các ngôi nhà đã được phân chia, đã được đo đạc theo từng phần.</p>
+<p class="viet">303. (Giờ đây) các vị Bà-la-môn đã tham lam của cải sung túc của loài người, được vây quanh bởi những bầy gia súc, được kết hợp với những nhóm phụ nữ sang trọng.</p>
+<p class="viet">304. Các vị ấy, sau khi đã soạn thảo các chú thuật về việc ấy, rồi đã đi đến gặp vua Okkāka (nói rằng): ‘Ngài có nhiều tài sản và lúa gạo. Ngài hãy cúng tế, sẽ có nhiều của cải cho ngài. Ngài hãy cúng tế, sẽ có nhiều tài sản cho ngài.’</p>
+<p class="viet">305. Và sau đó, đức vua, vị chúa tể của các xa phu, được các vị Bà-la-môn thuyết phục, đã cúng tế những sự hiến cúng này: lễ tế ngựa, lễ tế người, lễ ném cái nêm, lễ uống rượu thánh, lễ hiệp tế, rồi đã bố thí đến các vị Bà-la-môn tài sản (gồm có):</p>
+<p class="viet">310. Và sau đó, đức vua, vị chúa tể của các xa phu, được các vị Bà-la-môn thuyết phục, đã giết hại hàng trăm ngàn con bò trong lễ cúng tế.</p>
+<p class="viet">311. Không bằng gót chân, không bằng cái sừng, các con bò đã không bao giờ hãm hại (ai) bằng bất cứ vật gì. Chúng hiền hòa giống như loài cừu, cho vắt sữa từng chậu. Sau khi nắm lấy chúng ở cái sừng, đức vua đã giết chúng bằng dao.</p>
+<p class="viet">312. Và do đó, chư Thiên, các Phạm Thiên, Thiên Chủ Inda, các A-tu-la, và các quỷ thần đã thét lên: ‘Phi pháp’ về việc cắm xuống con dao ở các con bò.</p>
+<p class="viet">313. Trước đây đã có ba căn bệnh: ước muốn, thiếu ăn, già nua. Do việc giết hại các con thú, các căn bệnh đã lên đến chín mươi tám loại.</p>
+<p class="viet">314. Trong số các hình phạt, việc phi pháp này đã là cổ xưa được lưu truyền lại. Các loài vô hại bị giết chết, các vị thực hiện lễ tế hủy hoại truyền thống.</p>
+<p class="viet">316. Khi truyền thống bị đảo lộn như vậy, các giai cấp Thủ-đà-la và Vệ-xá bị phân chia, các Sát-đế-lỵ bị phân chia riêng rẽ, vợ đã xem thường chồng.</p>
+<p class="viet">317. Các Sát-đế-lỵ, các thân quyến của Phạm Thiên (Bà-la-môn), và những người khác được bảo vệ bởi dòng họ (Thủ-đà-la và Vệ-xá), đã bỏ bê việc nói đến dòng dõi và đã đi theo sự thống trị của các dục.”</p>
+<p class="viet">Khi được nói như vậy, các vị Bà-la-môn giàu có ấy đã nói với đức Thế Tôn điều này:</p>
+<p class="viet">“Thưa Ngài Gotama, thật là tuyệt vời! Thưa Ngài Gotama, thật là tuyệt vời! Thưa Ngài Gotama, cũng giống như người có thể lật ngửa vật đã được úp lại, hoặc mở ra vật đã bị che kín, hoặc chỉ đường cho kẻ lạc lối, hoặc đem lại cây đèn dầu nơi bóng tối (nghĩ rằng): ‘Những người có mắt sẽ nhìn thấy được các hình dáng;’ tương tự như thế Pháp đã được Ngài Gotama giảng rõ bằng nhiều phương tiện. Chúng tôi đây xin đi đến nương nhờ Ngài Gotama, Giáo Pháp, và Tăng Chúng tỳ khưu. Xin Ngài Gotama hãy ghi nhận chúng tôi là những người cư sĩ đã đi đến nương nhờ kể từ hôm nay cho đến trọn đời.”</p>
+<p class="viet">Dứt Kinh Truyền Thống Bà-la-môn.</p>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#07" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp2.7/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Câu hỏi (văn xuôi).** "Thưa ngài Gotama, các vị Bà-la-môn hiện nay có sống theo pháp Bà-la-môn của các vị Bà-la-môn thời xưa không?" Đáp: "các vị Bà-la-môn hiện nay không sống theo pháp Bà-la-môn của các vị Bà-la-môn thời xưa."
+
+**Bà-la-môn thời xưa (kệ 286-299).** Họ "có bản thân đã được chế ngự, có sự khắc khổ", "Có việc học là tài sản và lúa gạo". Lễ tế của họ chỉ dùng gạo, bơ, dầu xin được đúng pháp, và "các vị ấy đã không bao giờ giết hại các con bò", vì bò là "bạn bè tốt nhất của chúng ta".
+
+**Sự đổi thay (kệ 301-304).** Thấy vẻ huy hoàng của nhà vua, "các vị Bà-la-môn đã tham lam của cải sung túc của loài người", soạn chú thuật rồi đến gặp vua Okkāka: "Ngài hãy cúng tế, sẽ có nhiều của cải cho ngài."
+
+**Lễ tế giết hại (kệ 305-312).** Vua mở các lễ "tế ngựa, lễ tế người", rồi "đã giết hại hàng trăm ngàn con bò trong lễ cúng tế." Những con bò "hiền hòa giống như loài cừu" bị giết bằng dao, và trời người cùng "thét lên: ‘Phi pháp’".
+
+**Hậu quả (kệ 313-317).** "Trước đây đã có ba căn bệnh: ước muốn, thiếu ăn, già nua", nay "đã lên đến chín mươi tám loại." Truyền thống thấp kém này "bị những bậc có sự hiểu biết quở trách", xã hội đảo lộn, người ta "đã đi theo sự thống trị của các dục."
+
+**Quy y.** Nghe xong, các Bà-la-môn tán thán như "lật ngửa vật đã được úp lại" và xin làm "những người cư sĩ đã đi đến nương nhờ kể từ hôm nay cho đến trọn đời."
+
+## Ý nghĩa
+
+Kinh không bác bỏ người Bà-la-môn mà đối chiếu họ với chính lý tưởng của tổ tiên họ. Thước đo là đời sống tiết chế và sự không giết hại, cùng ý với [Pháp Cú 130: mọi loài quý mạng sống](/blog/phap-cu-130-moi-loai-quy-mang-song-cho-giet-hai/) và [Pháp Cú 396: không gọi Phạm chí vì chỗ sanh](/blog/phap-cu-396-khong-goi-pham-chi-vi-cho-sanh/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Niết Bàn](/tra-cuu/niet-ban/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pali - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-02-01.htm](https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#07)
+- Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp2.7/pli/ms](https://suttacentral.net/snp2.7/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/snp2.7 (ma156).
