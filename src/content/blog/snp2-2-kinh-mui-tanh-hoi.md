@@ -1,0 +1,85 @@
+---
+title: "Snp 2.2 - Kinh Mùi Tanh Hôi (Kinh Tập, Āmagandhasutta)"
+seoTitle: "Snp 2.2 - Kinh Mùi Tanh Hôi: tanh hôi ở hành vi ác"
+description: "Kinh Mùi Tanh Hôi (Snp 2.2): một đạo sĩ hỏi chuyện ăn thịt, bậc Hiền Trí đáp rằng mùi tanh hôi là sát sanh, trộm cắp, dối trá, chẳng phải thức ăn thịt."
+pubDate: 2026-12-02T12:01:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "kinh-tap", "suttanipata", "tieu-pham", "pali-tang"]
+work: "Suttanipāta (Kinh Tập), Tiểu Bộ - Tiểu Phẩm, kinh 2 Āmagandhasutta"
+heroImage: "/images/posts/snp2-2-hero-v1.webp"
+heroAlt: "Đạo sĩ khổ hạnh ngồi trên tảng đá ven sông - Kinh Mùi Tanh Hôi, Kinh Tập 2.2"
+faq:
+  - { q: "Kinh Mùi Tanh Hôi (Snp 2.2) kể chuyện gì?", a: "Một đạo sĩ sống bằng hạt kê, rễ củ, trái cây chất vấn bậc Hiền Trí Kassapa: Ngài nói vật tanh hôi không được phép, sao lại dùng cơm gạo sālī với thịt chim? Bậc Hiền Trí đáp rằng mùi tanh hôi là các hành vi ác như sát sanh, trộm cướp, nói dối, chẳng phải thức ăn thịt." }
+  - { q: "Kassapa trong kinh là ai?", a: "Trong lời kệ, người được hỏi được gọi là Kassapa và là bậc Hiền Trí. Truyền thống chú giải hiểu đó là đức Phật quá khứ Kassapa, và đức Thế Tôn Gotama thuật lại cuộc đối đáp này." }
+  - { q: "Kinh có bản tương đương không?", a: "Theo /api/parallels của SuttaCentral, Snp 2.2 không có kinh tương đương được ghi nhận." }
+source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp2.2"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Mùi Tanh Hôi* (<span class="pali">Āmagandhasutta</span>) là cuộc chất vấn về chuyện ăn uống. Câu trả lời lặp đi lặp lại: "việc ấy là có mùi tanh hôi, chẳng phải việc ăn thịt." Cái dơ nằm ở hành vi và tâm, không nằm ở đĩa thức ăn.
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** không có kinh tương đương được ghi nhận.
+
+## Mục lục Kinh Tập trên site
+
+**Phẩm Rắn (Uragavagga), 12 kinh:** [Snp 1.1 - Kinh Rắn](/blog/snp1-1-kinh-ran/) · [Snp 1.2 - Kinh Dhaniya](/blog/snp1-2-kinh-dhaniya/) · [Snp 1.3 - Kinh Sừng Tê Giác](/blog/snp1-3-kinh-sung-te-giac/) · [Snp 1.4 - Kinh Kasībhāradvāja](/blog/snp1-4-kinh-kasibharadvaja/) · [Snp 1.5 - Kinh Cunda](/blog/snp1-5-kinh-cunda/) · [Snp 1.6 - Kinh Thoái Hóa](/blog/snp1-6-kinh-thoai-hoa/) · [Snp 1.7 - Kinh Người Hạ Tiện](/blog/snp1-7-kinh-nguoi-ha-tien/) · [Snp 1.8 - Kinh Từ Ái](/blog/snp1-8-kinh-tu-ai/) (cùng bài kệ với [Khp 9 - Kinh Lòng Từ](/blog/khp9-kinh-long-tu/)) · [Snp 1.9 - Kinh Hemavata](/blog/snp1-9-kinh-hemavata/) · [Snp 1.10 - Kinh Āḷavaka](/blog/snp1-10-kinh-alavaka/) · [Snp 1.11 - Kinh Chiến Thắng](/blog/snp1-11-kinh-chien-thang/) · [Snp 1.12 - Kinh Hiền Trí](/blog/snp1-12-kinh-hien-tri/).
+
+**Tiểu Phẩm (Cūḷavagga), 14 kinh, đang đăng:** [Snp 2.1 - Kinh Châu Báu](/blog/snp2-1-kinh-chau-bau/) (cùng bài kệ với [Khp 6 - Kinh Châu Báu](/blog/khp6-kinh-chau-bau/)) · **Snp 2.2 - Kinh Mùi Tanh Hôi** · [Snp 2.3 - Kinh Hổ Thẹn](/blog/snp2-3-kinh-ho-then/) · [Snp 2.4 - Kinh Điềm Lành](/blog/snp2-4-kinh-diem-lanh/) (cùng bài kệ với [Khp 5 - Kinh Điềm Lành](/blog/khp5-kinh-diem-lanh/)) · Snp 2.5-2.14 (sắp đăng).
+
+**Các phẩm sau (sắp đăng):** Đại Phẩm (Mahāvagga, 12 kinh) · Phẩm Nhóm Tám (Aṭṭhakavagga, 16 kinh) · Phẩm Đi Đến Bờ Kia (Pārāyanavagga). Tên phẩm và tên kinh theo bản Việt của Ngài Tỳ khưu Indacanda.
+
+Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Kinh toàn bằng kệ (241-254). Người hỏi là một đạo sĩ khổ hạnh ăn chay theo lối rừng; người đáp được gọi là "Ngài Kassapa", và chú giải hiểu là đức Phật quá khứ Kassapa ([Kassapa Phật](/tra-cuu/kassapa-phat/)). Lối định nghĩa lại một khái niệm tôn giáo bằng đạo đức giống cách đức Phật định nghĩa người hạ tiện trong [Kinh Người Hạ Tiện](/blog/snp1-7-kinh-nguoi-ha-tien/).
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kinh Mùi Tanh Hôi - Snp 2.2 (Āmagandhasutta)</div><div class="kinh-body">
+<p class="pali">241. Sāmākaciṅguḷaka cīnakāni ca<br/>pattapphalaṃ mūlapphalaṃ gavipphalaṃ,<br/>dhammena laddhaṃ satamasnamānā<br/>na kāmakāmā alikaṃ bhaṇanti.<br/>242. Yadasnamāno sukataṃ suniṭṭhitaṃ<br/>parehi dinnaṃ payataṃ paṇītaṃ,<br/>sālīnamannaṃ paribhuñjamāno<br/>so bhuñjatī kassapa āmagandhaṃ.<br/>243. Na āmagandho mama kappatīti<br/>icceva tvaṃ bhāsasi brahmabandhu,<br/>sālīnamannaṃ paribhuñjamāno<br/>sakuntamaṃsehi susaṃkhatehi,<br/>pucchāmi taṃ kassapa etamatthaṃ<br/>kathaṃpakāro tava āmagandho.<br/>244. Pāṇātipāto vadhachedabandhanaṃ<br/>theyyaṃ musāvādo nikatī vañcanāni,<br/>ajjhenakujjhaṃ paradārasevanā<br/>esāmagandho na hi maṃsabhojanaṃ.<br/>245. Ye idha kāmesu asaññatā janā<br/>rasesu giddhā asucīkamissitā,<br/>natthikadiṭṭhi visamā durannayā<br/>esāmagandho na hi maṃsabhojanaṃ.<br/>246. Ye lūkhasā dāruṇā piṭṭhimaṃsikā,<br/>mittadduno nikkaruṇātimānino,<br/>adānasīlā na ca denti kassaci<br/>esāmagandho na hi maṃsabhojanaṃ.<br/>247. Kodho mado thambho paccuṭṭhāpanā ca<br/>māyā usūyā bhassasamussayo ca,<br/>mānātimāno ca asabbhi santhavo<br/>esāmagandho na hi maṃsayojanaṃ.<br/>248. Ye pāpasīlā iṇaghātasūcakā<br/>vohārakūṭā idha pāṭirūpikā,<br/>narādhamā ye ’dha karonti kibbisaṃ<br/>esāmagandho na hi maṃsabhojanaṃ.<br/>249. Ye idha pāṇesu asaññatā janā<br/>paresamādāya vihesamuyyutā,<br/>dussīlaluddā pharusā anādarā<br/>esāmagandho na hi maṃsabhojanaṃ.<br/>250. Etesu giddhā viruddhātipātino<br/>niccuyyutā pecca tamaṃ vajanti ye,<br/>patanti sattā nirayaṃ avaṃsirā<br/>esāmagandho na hi maṃsabhojanaṃ.<br/>251. Na macchamaṃsaṃ nānāsakattaṃ<br/>na naggiyaṃ na muṇḍiyaṃ jaṭājallaṃ,<br/>kharājināni nāggihuttassūpasevanā vā<br/>ye vāpi loke amarā bahū tapā,<br/>mant ’āhutī yaññamutūpavesanā<br/>sodhenti maccaṃ avitiṇṇakaṅkhaṃ.<br/>252. Sotesu gutto viditindriyo care<br/>dhamme ṭhito ajjavamaddave rato,<br/>saṅgātigo sabbadukkhappahīno<br/>na lippatī diṭṭhasutesu dhīro.<br/>253. Iccetamatthaṃ bhagavā punappunaṃ<br/>akkhāsi naṃ vedayi mantapāragū,<br/>citrāhi gāthāhi munī pakāsayī<br/>nirāmagandho asito durannayo.<br/>254. Sutvāna buddhassa subhāsitaṃ padaṃ<br/>nirāmagandhaṃ sabbadukkhappanūdanaṃ,<br/>nīcamano vandi tathāgatassa<br/>tattheva pabbajjamarocayitthāti.</p>
+<p class="viet">241. “Các bậc đức hạnh, trong khi ăn các loại hạt kê, hạt cỏ, đậu núi, lá cây, rễ củ, trái cây đã nhận được đúng pháp, các vị không vì ham muốn ngũ dục mà nói điều dối trá.</p>
+<p class="viet">242. Còn kẻ nào, trong khi ăn vật thực hảo hạng được khéo làm, được khéo sửa soạn, được bố thí, được dâng hiến bởi những người khác, trong khi thọ dụng cơm nấu bằng gạo sālī, thưa Ngài Kassapa, kẻ ấy thọ thực vật có mùi tanh hôi.</p>
+<p class="viet">243. ‘Vật có mùi tanh hôi không được phép đối với Ta,’<br/>Ngài nói y như thế, thưa đấng quyến thuộc của Phạm Thiên,<br/>trong khi Ngài thọ dụng cơm nấu bằng gạo sālī<br/>với các miếng thịt chim khéo được nấu nướng.<br/>Thưa Ngài Kassapa, tôi hỏi Ngài ý nghĩa này,<br/>đối với Ngài kiểu cách như thế nào là có mùi tanh hôi?”</p>
+<p class="viet">244. “Việc giết hại mạng sống, hành hạ, chặt chém, trói giam,<br/>trộm cướp, nói dối, gian lận, các sự lường gạt,<br/>làm ra vẻ học thức, ve vãn vợ người khác,<br/>việc ấy là có mùi tanh hôi, chẳng phải thức ăn thịt.</p>
+<p class="viet">245. Ở đây, những kẻ nào không tự kiềm chế trong các dục,<br/>thèm khát ở các vị nếm, xen lẫn với sự (nuôi mạng) không trong sạch,<br/>theo tà kiến ‘không có gì hiện hữu,’ sái quấy, khó chỉ bảo,<br/>việc ấy là có mùi tanh hôi, chẳng phải việc ăn thịt<br/>.</p>
+<p class="viet">246. Những kẻ nào thô lỗ, bạo tàn, nói xấu sau lưng,<br/>hãm hại bạn bè, nhẫn tâm, ngã mạn thái quá,<br/>có bản tánh keo kiệt và không bố thí đến bất cứ ai,<br/>việc ấy là có mùi tanh hôi, chẳng phải việc ăn thịt.</p>
+<p class="viet">247. Giận dữ, đam mê, bướng bỉnh, và đối địch,<br/>xảo trá, ganh ghét, và nói khoác lác,<br/>ngã mạn, kiêu căng, và thân thiết với những kẻ không tốt,<br/>việc ấy là có mùi tanh hôi, chẳng phải việc ăn thịt.</p>
+<p class="viet">248. Những kẻ nào có hành vi ác độc, quỵt nợ, vu khống,<br/>gian lận trong giao dịch, những kẻ giả mạo trong giáo pháp,<br/>những kẻ đê tiện làm điều sái quấy ở thế gian này,<br/>việc ấy là có mùi tanh hôi, chẳng phải việc ăn thịt.</p>
+<p class="viet">249. Những kẻ nào ở đời này không tự kiềm chế đối với các sinh mạng,<br/>sau khi đoạt lấy vật sở hữu của những người khác còn ra sức hãm hại,<br/>có bản tánh tồi tệ, tàn bạo, thô lỗ, không có sự tôn trọng,<br/>việc ấy là có mùi tanh hôi, chẳng phải việc ăn thịt.</p>
+<p class="viet">250. Những kẻ nào thèm khát ở những mạng sống này rồi chống đối, giết hại, thường xuyên ra sức (làm ác), sau khi chết đi về nơi tăm tối, là các chúng sanh rơi vào địa ngục, đầu đi xuống trước, việc ấy là có mùi tanh hôi, chẳng phải việc ăn thịt.</p>
+<p class="viet">251. Không phải cá và thịt, không phải việc nhịn ăn, không phải việc lõa thể, không phải cái đầu cạo, tóc bện và cáu đất, các y da dê thô cứng, hoặc không phải việc thờ phượng cúng tế ngọn lửa, hoặc thậm chí vô số sự khổ hạnh cho việc bất tử ở thế gian, các chú thuật, các đồ hiến cúng, sự hy sinh, các việc hành xác rửa tội theo mùa tiết, mà (có thể) làm trong sạch con người còn chưa vượt qua sự nghi hoặc.</p>
+<p class="viet">252. Vị đã bảo vệ ở các dòng chảy (giác quan), có (sáu) căn đã được nhận biết, nên sống vững vàng ở Giáo Pháp, thích thú ở sự ngay thẳng và mềm mỏng, đã vượt qua sự quyến luyến, đã dứt bỏ tất cả khổ đau, bậc sáng trí không bị lấm lem bởi các điều đã được thấy hoặc đã được nghe.”</p>
+<p class="viet">253. Đức Thế Tôn đã nói lập đi lập lại ý nghĩa này như thế, vị tinh thông chú thuật đã hiểu được điều ấy. Bậc Hiền Trí, không có mùi tanh hôi, không bị lệ thuộc, khó bị lôi kéo, đã giảng giải bằng các kệ ngôn đa dạng.</p>
+<p class="viet">254. Sau khi lắng nghe lời nói không có mùi tanh hôi, có sự xua đi tất cả sự khổ đau, đã khéo được nói lên của đức Phật, (vị đạo sĩ khổ hạnh) với tâm ý khiêm nhượng đã đảnh lễ đấng Như Lai, rồi ngay tại nơi ấy đã tuyên bố việc xuất gia.</p>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#02" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp2.2/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Câu chất vấn (kệ 241-243).** Đạo sĩ nói các bậc đức hạnh ăn "hạt kê, hạt cỏ, đậu núi, lá cây, rễ củ, trái cây" thì không nói dối. Rồi ông hỏi: Ngài bảo "Vật có mùi tanh hôi không được phép đối với Ta", sao lại dùng cơm "với các miếng thịt chim khéo được nấu nướng"?
+
+**Định nghĩa lại mùi tanh hôi (kệ 244-250).** Câu trả lời liệt kê: "Việc giết hại mạng sống, hành hạ, chặt chém, trói giam, trộm cướp, nói dối, gian lận". Tiếp đến lòng tham vị, tà kiến, keo kiệt, "Giận dữ, đam mê, bướng bỉnh", gian lận trong giao dịch. Mỗi kệ kết: "việc ấy là có mùi tanh hôi, chẳng phải việc ăn thịt."
+
+**Khổ hạnh không làm sạch (kệ 251).** Không phải "cá và thịt", không phải "việc nhịn ăn", "việc lõa thể", "cái đầu cạo, tóc bện" hay thờ lửa "mà (có thể) làm trong sạch con người còn chưa vượt qua sự nghi hoặc."
+
+**Người thật sự trong sạch (kệ 252).** Đó là người "thích thú ở sự ngay thẳng và mềm mỏng", và "bậc sáng trí không bị lấm lem bởi các điều đã được thấy hoặc đã được nghe."
+
+**Kết (kệ 253-254).** Nghe xong, vị đạo sĩ "với tâm ý khiêm nhượng đã đảnh lễ đấng Như Lai", rồi xin xuất gia ngay tại đó.
+
+## Ý nghĩa
+
+Kinh chuyển câu hỏi ăn gì thì sạch sang câu hỏi sống thế nào thì sạch. Danh sách mùi tanh hôi trùng với [năm giới](/tra-cuu/ngu-gioi/) và các phiền não của tâm. Đọc cùng [Kinh Hổ Thẹn](/blog/snp2-3-kinh-ho-then/) ngay sau và [Pháp Cú 222: chặn phẫn nộ như dừng xe đang lăn](/blog/phap-cu-222-chan-phan-no-nhu-dung-xe-dang-lan/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Ngũ giới](/tra-cuu/ngu-gioi/) · [Kassapa Phật](/tra-cuu/kassapa-phat/) · [Tam bảo](/tra-cuu/tam-bao/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-02-01.htm](https://tamtangpaliviet.net/VHoc/29/29-02-01.htm#02)
+- Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp2.2/pli/ms](https://suttacentral.net/snp2.2/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/snp2.2 (không có).
