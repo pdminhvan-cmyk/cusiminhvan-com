@@ -1,0 +1,73 @@
+---
+title: "Thig 2.7 - Kệ Thánh Ni Mittā (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 2.7 - Thánh ni Mittā: một bữa ăn, đầu cạo"
+description: "Thig 2.7: Thánh ni Mittā từng giữ ngày Trai Giới mong sanh về chư Thiên; nay một bữa ăn, đầu cạo, đắp y, không còn mong cõi trời. Pāḷi, bản Việt Ngài Indacanda."
+pubDate: 2026-12-02T02:40:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Hai, kệ 7"
+heroImage: "/images/posts/thig2-7-hero-v1.webp"
+heroAlt: "Các vị tu sĩ đắp y, mang bát trong làng ven rừng - Thig 2.7, kệ Thánh ni Mittā"
+faq:
+  - { q: "Kệ Thig 2.7 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Mittā trước kia giữ ngày Trai Giới tám yếu tố vì ham thích được sanh về tập thể chư Thiên; nay với một bữa ăn, đầu cạo, đắp y hai lớp, vị ấy không còn mong mỏi cõi trời, đã dẹp bỏ sự buồn bực ở tâm." }
+  - { q: "Tên vị Ni là Mittā hay Mettā?", a: "Pāḷi Mahāsaṅgīti ghi Mittātherīgāthā và Mittā therī. Bản Việt Ngài Indacanda (theo bản Buddha Jayanthi) đề tên Mettā. Bài này theo Pāḷi gọi là Thánh ni Mittā, khác với vị Mittā ở Thig 1.8." }
+  - { q: "Thig 2.7 có kinh tương đương không?", a: "Có. /api/parallels ghi thi-ap6, an3.37, an3.38, sn10.5, ja489, ja541, pv39 và nhiều bài Thiên Cung Sự (vv15, vv19, vv22-25, vv37, vv52). Các bài này chưa có trên site." }
+source: "SuttaCentral - Therīgāthā 2.7 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Kệ Thánh ni Mittā so hai thời: xưa giữ ngày Trai Giới vì "có sự ham thích (được sanh) về tập thể chư Thiên"; nay "không còn mong mỏi tập thể chư Thiên".
+
+> 📚 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi thi-ap6 (Theriapadāna), an3.37, an3.38, sn10.5, ja489, ja541, pv39, vv15, vv19, vv22, vv23, vv24, vv25, vv37, vv52. Các bài này chưa có trên site.
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ, đủ trên site:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · [Thig 1.5 - Thánh ni Tissā (vị khác)](/blog/thig1-5-thanh-ni-tissa-vi-khac/) · [Thig 1.6 - Thánh ni Dhīrā](/blog/thig1-6-thanh-ni-dhira/) · [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/) · [Thig 1.8 - Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/) · [Thig 1.9 - Thánh ni Bhadrā](/blog/thig1-9-thanh-ni-bhadra/) · [Thig 1.10 - Thánh ni Upasamā](/blog/thig1-10-thanh-ni-upasama/) · [Thig 1.11 - Thánh ni Muttā (vị khác)](/blog/thig1-11-thanh-ni-mutta-vi-khac/) · [Thig 1.12 - Thánh ni Dhammadinnā](/blog/thig1-12-thanh-ni-dhammadinna/) · [Thig 1.13 - Thánh ni Visākhā](/blog/thig1-13-thanh-ni-visakha/) · [Thig 1.14 - Thánh ni Sumanā](/blog/thig1-14-thanh-ni-sumana/) · [Thig 1.15 - Thánh ni Uttarā](/blog/thig1-15-thanh-ni-uttara/) · [Thig 1.16 - Thánh ni Sumanā xuất gia lúc già](/blog/thig1-16-thanh-ni-sumana-xuat-gia-luc-gia/) · [Thig 1.17 - Thánh ni Dhammā](/blog/thig1-17-thanh-ni-dhamma/) · [Thig 1.18 - Thánh ni Saṅghā](/blog/thig1-18-thanh-ni-sangha/).
+
+**Nhóm Hai (Dukanipāta), 10 bài kệ, đủ trên site:** [Thig 2.1 - Thánh ni Abhirūpanandā](/blog/thig2-1-thanh-ni-abhirupananda/) · [Thig 2.2 - Thánh ni Jentā](/blog/thig2-2-thanh-ni-jenta/) · [Thig 2.3 - Thánh ni Sumaṅgalamātā](/blog/thig2-3-thanh-ni-sumangalamata/) · [Thig 2.4 - Thánh ni Aḍḍhakāsī](/blog/thig2-4-thanh-ni-addhakasi/) · [Thig 2.5 - Thánh ni Cittā](/blog/thig2-5-thanh-ni-citta/) · [Thig 2.6 - Thánh ni Mettikā](/blog/thig2-6-thanh-ni-mettika/) · **Thig 2.7 - Thánh ni Mittā (vị khác)** · [Thig 2.8 - Thánh ni Abhayamātā](/blog/thig2-8-thanh-ni-abhayamata/) · [Thig 2.9 - Thánh ni Abhayā](/blog/thig2-9-thanh-ni-abhaya/) · [Thig 2.10 - Thánh ni Sāmā](/blog/thig2-10-thanh-ni-sama/).
+
+**Các nhóm sau:** Nhóm Ba (8) · Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Pāḷi đề <span class="pali">"Mittātherīgāthā"</span> và kết bằng <span class="pali">"Mittā therī"</span> ([thig2.7/pli/ms](https://suttacentral.net/thig2.7/pli/ms)). Bản Việt đề tên khác một chữ: "Kệ ngôn của trưởng lão ni Mettā" ([thig2.7/vi/indacanda](https://suttacentral.net/thig2.7/vi/indacanda)). Đây là một vị [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) khác với [Thánh ni Mittā ở Thig 1.8](/blog/thig1-8-thanh-ni-mitta/).
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Mittā - Thig 2.7 (Mittātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Cātuddasiṁ pañcadasiṁ,<br/>yā ca pakkhassa aṭṭhamī;<br/>Pāṭihāriyapakkhañca,<br/>aṭṭhaṅgasusamāgataṁ.<br/>Uposathaṁ upāgacchiṁ,<br/>devakāyābhinandinī;<br/>Sājja ekena bhattena,<br/>muṇḍā saṅghāṭipārutā;<br/>Devakāyaṁ na patthehaṁ,<br/>vineyya hadaye daran”ti.<br/>… Mittā therī ….</p>
+<p class="viet">“Ngày mười bốn, ngày mười lăm, ngày thứ tám của nửa tháng, và (các) ngày phụ trội của nửa tháng, tôi đã tham gia ngày Trai Giới khéo được hội đủ tám yếu tố, có sự ham thích (được sanh) về tập thể chư Thiên.</p>
+<p class="viet">Hôm nay, tôi đây, với một bữa ăn, đầu cạo, trùm lên y hai lớp, không còn mong mỏi tập thể chư Thiên sau khi đã dẹp bỏ sự buồn bực ở tâm.”</p>
+<p class="viet">Trưởng lão ni Mettā đã nói những lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Mettā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig2.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig2.7/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig2.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig2.7/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Những ngày Trai Giới.** <span class="pali">"Cātuddasiṁ pañcadasiṁ, yā ca pakkhassa aṭṭhamī"</span>, bản Việt: "Ngày mười bốn, ngày mười lăm, ngày thứ tám của nửa tháng". Đó là các ngày [Uposatha](/tra-cuu/uposatha/), giữ "khéo được hội đủ tám yếu tố".
+
+**Động cơ cũ.** <span class="pali">"Uposathaṁ upāgacchiṁ, devakāyābhinandinī"</span>, bản Việt: "tôi đã tham gia ngày Trai Giới khéo được hội đủ tám yếu tố, có sự ham thích (được sanh) về tập thể chư Thiên." Việc lành nhưng còn mong quả cõi trời.
+
+**Hôm nay.** <span class="pali">"Sājja ekena bhattena, muṇḍā saṅghāṭipārutā"</span>, bản Việt: "Hôm nay, tôi đây, với một bữa ăn, đầu cạo, trùm lên y hai lớp". Hình ảnh người xuất gia giản dị.
+
+**Hết mong cõi trời.** <span class="pali">"Devakāyaṁ na patthehaṁ, vineyya hadaye daran"</span>, bản Việt: "không còn mong mỏi tập thể chư Thiên sau khi đã dẹp bỏ sự buồn bực ở tâm." Không còn [ái](/tra-cuu/ai-tanha/) đối với cả cõi trời.
+
+## Ý nghĩa
+
+Cùng một hạnh giữ giới, khác nhau ở chỗ tâm còn mong cầu hay không. Kệ đặt hai thời cạnh nhau để thấy chỗ chuyển ấy. Đọc thêm [Pháp Cú 21](/blog/phap-cu-21-khong-phong-dat-duong-bat-tu/) về không phóng dật và [Kinh Niệm Xứ](/blog/mn10-kinh-niem-xu-satipatthana/). Xem kệ trước [Thig 2.6 - Thánh ni Mettikā](/blog/thig2-6-thanh-ni-mettika/) và đọc tiếp [Thig 2.8 - Thánh ni Abhayamātā](/blog/thig2-8-thanh-ni-abhayamata/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Uposatha](/tra-cuu/uposatha/) · [Ái](/tra-cuu/ai-tanha/) · [Giải thoát](/tra-cuu/giai-thoat/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig2.7/pli/ms](https://suttacentral.net/thig2.7/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig2.7/vi/indacanda](https://suttacentral.net/thig2.7/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig2.7 — thi-ap6, an3.37, an3.38, sn10.5, ja489, ja541, pv39, vv15, vv19, vv22-25, vv37, vv52 (chưa có bài trên site).
