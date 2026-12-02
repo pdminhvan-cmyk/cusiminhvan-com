@@ -11,7 +11,7 @@ heroImage: "/images/posts/khp6-hero-v1.webp"
 heroAlt: "Tranh thủy mặc núi rừng và tịnh thất - Kinh Châu Báu, Tiểu Tụng 6"
 faq:
   - { q: "Kinh Châu Báu (Khp 6) có cấu trúc thế nào?", a: "Kinh mở bằng lời gọi mọi sanh linh trên đất và giữa hư không hãy lắng nghe. Phần giữa là các bài kệ tán thán Phật, Pháp, Tăng, mỗi bài kết bằng lời chân thật: nơi Đức Phật (Chánh Pháp, Tăng chúng) là châu báu thù diệu, mong với sự thật này được sống chơn hạnh phúc. Ba bài cuối là lời đảnh lễ Phật, Pháp, Tăng." }
-  - { q: "Khp 6 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral: Snp 2.1 (Kinh Tập) và Mahāvastu bản Phạn hỗn hợp, đoạn Đức Phật ở Vesālī (san-lo-mvu29). Không có bản Hán tương đương. Kinh Tập chưa có bài trên site." }
+  - { q: "Khp 6 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral: Snp 2.1 (Kinh Tập) và Mahāvastu bản Phạn hỗn hợp, đoạn Đức Phật ở Vesālī (san-lo-mvu29). Không có bản Hán tương đương. Bài Snp 2.1 đã có trên site với bản Việt của Ngài Tỳ khưu Indacanda." }
   - { q: "Ba pháp được từ bỏ trong Khp 6 là gì?", a: "Bản Việt HT. Thích Minh Châu: Thân kiến và nghi hoặc, Giới cấm thủ cũng không. Pāḷi: Sakkāyadiṭṭhī vicikicchitañca. Đây là ba kiết sử mà bậc Dự lưu đã đoạn." }
 source: "SuttaCentral - Khuddakapāṭha 6 (Pāḷi Mahāsaṅgīti) + bản Việt HT. Thích Minh Châu"
 draft: false
@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Châu Báu* (<span class="pali">Ratanasutta</span>) là bài thứ sáu của Tiểu Tụng. Kinh gọi mọi sanh linh đến nghe, rồi tán thán Phật, Pháp, Tăng như ba thứ châu báu không gì sánh được, và lấy chính sự thật ấy làm lời cầu an: "Mong với sự thật này, Được sống chơn hạnh phúc."
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** Snp 2.1 (Kinh Tập, chưa có bài trên site); Mahāvastu (Phạn hỗn hợp), đoạn Đức Phật ở Vesālī. Không có bản Hán, MN hay DN tương đương.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** [Snp 2.1 - Kinh Châu Báu](/blog/snp2-1-kinh-chau-bau/) (Kinh Tập, trùng trọn văn; bản Việt Ngài Tỳ khưu Indacanda); Mahāvastu (Phạn hỗn hợp), đoạn Đức Phật ở Vesālī. Không có bản Hán, MN hay DN tương đương.
 
 ## Mục lục Tiểu Tụng (Khuddakapāṭha) trên site
 

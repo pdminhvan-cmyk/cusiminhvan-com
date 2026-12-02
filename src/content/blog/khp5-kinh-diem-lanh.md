@@ -11,7 +11,7 @@ heroImage: "/images/posts/khp5-hero-v1.webp"
 heroAlt: "Thế Tôn thuyết pháp dưới cội cây cho chư Tăng - Kinh Điềm Lành, Tiểu Tụng 5"
 faq:
   - { q: "Kinh Điềm Lành (Khp 5) nói gì?", a: "Một Thiên tử hỏi Thế Tôn thế nào là điềm lành tối thượng. Thế Tôn đáp bằng mười bài kệ, mỗi bài kết bằng câu: Là điềm lành tối thượng. Điềm lành ở đây không phải là dấu hiệu may rủi mà là nếp sống: gần người trí, hiếu dưỡng cha mẹ, bố thí, nhẫn nhục, cho đến chứng Niết-bàn và tâm không động trước việc đời." }
-  - { q: "Kinh Điềm Lành có trong Kinh Tập không?", a: "Có. Theo /api/parallels của SuttaCentral, Khp 5 tương đương trọn vẹn với Snp 2.4 (Kinh Tập) và với phẩm Cát Tường (吉祥品) thứ 39 của Pháp Cú Thí Dụ Kinh, T211. Kinh Tập chưa có bài trên site." }
+  - { q: "Kinh Điềm Lành có trong Kinh Tập không?", a: "Có. Theo /api/parallels của SuttaCentral, Khp 5 tương đương trọn vẹn với Snp 2.4 (Kinh Tập) và với phẩm Cát Tường (吉祥品) thứ 39 của Pháp Cú Thí Dụ Kinh, T211. Bài Snp 2.4 đã có trên site với bản Việt của Ngài Tỳ khưu Indacanda." }
   - { q: "Bản Hán nói điềm lành là gì?", a: "Pháp Cú Thí Dụ Kinh, phẩm 39, kể một vị Phạm chí và đệ tử hỏi Phật điều gì là cát tường. Mỗi bài kệ kết bằng 是為最吉祥 (thị vi tối cát tường): đó là cát tường bậc nhất, cùng khung với điệp khúc của bản Pāḷi." }
 source: "SuttaCentral - Khuddakapāṭha 5 (Pāḷi Mahāsaṅgīti) + bản Việt HT. Thích Minh Châu; Hán: T211 phẩm 39"
 draft: false
@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Điềm Lành* (<span class="pali">Maṅgalasutta</span>) là bài thứ năm của Tiểu Tụng. Một Thiên tử đến lúc gần sáng, hỏi Thế Tôn đâu là điềm lành tối thượng. Câu trả lời là mười bài kệ: điềm lành không nằm ở dấu hiệu bên ngoài mà ở cách sống, từ chọn bạn, học nghề, nuôi gia đình đến chứng Niết-bàn.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** Snp 2.4 (Kinh Tập, trùng trọn văn; chưa có bài trên site); Hán tạng: Pháp Cú Thí Dụ Kinh (T211), phẩm Cát Tường thứ 39. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** [Snp 2.4 - Kinh Điềm Lành](/blog/snp2-4-kinh-diem-lanh/) (Kinh Tập, trùng trọn văn; bản Việt Ngài Tỳ khưu Indacanda); Hán tạng: Pháp Cú Thí Dụ Kinh (T211), phẩm Cát Tường thứ 39. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
 ## Mục lục Tiểu Tụng (Khuddakapāṭha) trên site
 
