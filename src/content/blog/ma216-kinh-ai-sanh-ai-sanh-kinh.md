@@ -18,7 +18,7 @@ draft: false
 
 ## Phẩm Lệ trên site
 
-[MA212 - Kinh Nhất Thiết Trí](/blog/ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh/) · [MA213 - Kinh Pháp Trang Nghiêm](/blog/ma213-kinh-phap-trang-nghiem/) · [MA214 - Kinh Tì-ha-đề](/blog/ma214-kinh-ti-ha-de-ti-ha-de-kinh/) · [MA215 - Kinh Đệ Nhất Đắc](/blog/ma215-kinh-de-nhat-dac-de-nhat-dac-kinh/) · **MA216 - Kinh Ái Sanh** · [MA217 - Kinh Bát Thành](/blog/ma217-kinh-bat-thanh-bat-thanh-kinh/) · [MA218 - Kinh A-na-luật-đà (1)](/blog/ma218-kinh-a-na-luat-da-1-a-na-luat-da-kinh/) · [MA219 - Kinh A-na-luật-đà (2)](/blog/ma219-kinh-a-na-luat-da-2-a-na-luat-da-kinh/) · MA220 (chưa có bài) · [MA221 - Kinh Tiễn Dụ](/blog/ma221-kinh-tien-du-tien-du-kinh/) · MA222 (chưa có bài)
+[MA212 - Kinh Nhất Thiết Trí](/blog/ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh/) · [MA213 - Kinh Pháp Trang Nghiêm](/blog/ma213-kinh-phap-trang-nghiem/) · [MA214 - Kinh Tì-ha-đề](/blog/ma214-kinh-ti-ha-de-ti-ha-de-kinh/) · [MA215 - Kinh Đệ Nhất Đắc](/blog/ma215-kinh-de-nhat-dac-de-nhat-dac-kinh/) · **MA216 - Kinh Ái Sanh** · [MA217 - Kinh Bát Thành](/blog/ma217-kinh-bat-thanh-bat-thanh-kinh/) · [MA218 - Kinh A-na-luật-đà (1)](/blog/ma218-kinh-a-na-luat-da-1-a-na-luat-da-kinh/) · [MA219 - Kinh A-na-luật-đà (2)](/blog/ma219-kinh-a-na-luat-da-2-a-na-luat-da-kinh/) · [MA220 - Kinh Kiến](/blog/ma220-kinh-kien-kien-kinh/) · [MA221 - Kinh Tiễn Dụ](/blog/ma221-kinh-tien-du-tien-du-kinh/) · [MA222 - Kinh Lệ](/blog/ma222-kinh-le-le-kinh/)
 
 Phẩm trước, phẩm Bô-đa-lị (MA202-211): bắt đầu từ [MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/), kết thúc ở [MA211 - Kinh Đại Câu-hi-la](/blog/ma211-kinh-dai-cau-hi-la-dai-cau-hi-la-kinh/). Phẩm Lệ là phẩm cuối của Trung A-hàm; xem toàn bộ ở [mục lục Trung A-hàm](/trung-a-ham/).
 
