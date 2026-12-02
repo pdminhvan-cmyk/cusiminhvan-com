@@ -7,8 +7,8 @@ category: "kinh-dien"
 subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang", "nghiep"]
 work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Bốn Mươi, kệ 1"
-heroImage: "/images/posts/thig15-1-hero-v1.webp"
-heroAlt: "Vị Ni trẻ chắp tay nghe vị Ni lớn tuổi nói chuyện bên ngọn đèn dầu - Thig 15.1, kệ Thánh ni Isidāsī"
+heroImage: "/images/posts/thig15-1-hero-v2.webp"
+heroAlt: "Vị Ni lớn tuổi ngồi giảng nói bên ngọn đèn dầu trong tịnh xá - Thig 15.1, kệ Thánh ni Isidāsī"
 faq:
   - { q: "Kệ Thig 15.1 kể chuyện gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, ở Pāṭaliputta, Thánh ni Bodhī hỏi Thánh ni Isidāsī vì sao xuất gia khi tuổi còn trẻ. Thánh ni Isidāsī kể mình là con gái độc nhất của một thương buôn ở Ujjenī, ba lần về nhà chồng đều bị ruồng bỏ dù hết lòng phục vụ, rồi xuất gia với ni sư Jinadattā và chứng ba Minh sau bảy ngày." }
   - { q: "Vì sao Thánh ni Isidāsī bị chồng ruồng bỏ?", a: "Bài kệ giải thích bằng nghiệp quá khứ: trong một kiếp xa, Ngài là người thợ vàng ở Erakaccha đã gần gũi với vợ của kẻ khác, rồi chịu quả qua nhiều kiếp. Bản Việt ghi: Việc ấy là quả của nghiệp của tôi đây, là việc họ đã ruồng rẫy tôi rồi ra đi." }

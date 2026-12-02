@@ -1,0 +1,89 @@
+---
+title: "Snp 1.1 - Kinh Rắn (Kinh Tập, Uragasutta)"
+seoTitle: "Snp 1.1 - Kinh Rắn: như rắn bỏ lớp da cũ"
+description: "Kinh Rắn, bài mở đầu Kinh Tập (Snp 1.1, Uragasutta): vị tỳ khưu bỏ sân, tham, mạn như rắn lột da cũ. Pāḷi và bản Việt Ngài Tỳ khưu Indacanda."
+pubDate: 2026-12-02T09:40:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "kinh-tap", "suttanipata", "pham-ran", "pali-tang"]
+work: "Suttanipāta (Kinh Tập), Tiểu Bộ - Phẩm Rắn, kinh 1 Uragasutta"
+heroImage: "/images/posts/snp1-1-hero-v1.webp"
+heroAlt: "Đức Phật ngồi thiền dưới gốc cây bên bờ sông, một người đứng chống gậy - Kinh Rắn, Kinh Tập 1.1"
+faq:
+  - { q: "Kinh Rắn (Snp 1.1) dạy gì?", a: "Mười bảy bài kệ, mỗi bài nêu một điều vị tỳ khưu cần buông: sân, luyến ái, tham ái, ngã mạn, suy tầm, các pháp tiềm ẩn, năm pháp che lấp. Câu điệp khúc so sánh vị ấy với con rắn bỏ lớp da cũ, bỏ cả bờ này và bờ kia." }
+  - { q: "Snp 1.1 có kinh tương đương nào?", a: "Theo /api/parallels của SuttaCentral: Pháp Cú Gāndhārī và Patna, Udānavarga phẩm 18 và 32, T213 Pháp Tập Yếu Tụng Kinh phẩm 18; riêng kệ 6 tương đương Ud 2.10. Các bản này chưa có bài trên site." }
+  - { q: "Bản Việt trong bài là của ai?", a: "Bản văn xuôi của Ngài Tỳ khưu Indacanda trong Tam Tạng Pāli - Việt tập 29 (tamtangpaliviet.net), đặt cạnh Pāḷi Buddha Jayanti. Cả loạt Kinh Tập trên site dùng thống nhất bản này." }
+source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp1.1"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Rắn* (<span class="pali">Uragasutta</span>) mở đầu Kinh Tập. Mười bảy bài kệ cùng một điệp khúc: vị tỳ khưu đã buông sân, tham, mạn thì "từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi".
+
+> 📜 **Kinh tương đương (theo SuttaCentral):** Pháp Cú Gāndhārī 51-90, Pháp Cú Patna 398-414, Udānavarga phẩm 18 và 32, T213.18 法集要頌經華喻品 (Pháp Tập Yếu (yêu) Tụng Kinh, Hoa (hoá) Dụ Phẩm); kệ 6 tương đương Ud 2.10. Các bản này chưa có bài trên site.
+
+## Mục lục Kinh Tập trên site
+
+**Phẩm Rắn (Uragavagga), 12 kinh:** **Snp 1.1 - Kinh Rắn** · [Snp 1.2 - Kinh Dhaniya](/blog/snp1-2-kinh-dhaniya/) · [Snp 1.3 - Kinh Sừng Tê Giác](/blog/snp1-3-kinh-sung-te-giac/) · [Snp 1.4 - Kinh Kasībhāradvāja](/blog/snp1-4-kinh-kasibharadvaja/) · Snp 1.5 - Kinh Cunda (sắp đăng) · Snp 1.6 - Kinh Thoái Hóa (sắp đăng) · Snp 1.7 - Kinh Người Hạ Tiện (sắp đăng) · Snp 1.8 - Kinh Từ Ái (sắp đăng; cùng bài kệ với [Khp 9 - Kinh Lòng Từ](/blog/khp9-kinh-long-tu/)) · Snp 1.9 - Kinh Hemavata (sắp đăng) · Snp 1.10 - Kinh Āḷavaka (sắp đăng) · Snp 1.11 - Kinh Chiến Thắng (sắp đăng) · Snp 1.12 - Kinh Hiền Trí (sắp đăng).
+
+**Các phẩm sau (sắp đăng):** Tiểu Phẩm (Cūḷavagga, 14 kinh; Snp 2.1 Kinh Châu Báu cùng bài kệ với [Khp 6 - Kinh Châu Báu](/blog/khp6-kinh-chau-bau/), Snp 2.4 Kinh Điềm Lành cùng bài kệ với [Khp 5 - Kinh Điềm Lành](/blog/khp5-kinh-diem-lanh/)) · Đại Phẩm (Mahāvagga, 12 kinh) · Phẩm Nhóm Tám (Aṭṭhakavagga, 16 kinh) · Phẩm Đi Đến Bờ Kia (Pārāyanavagga). Tên phẩm và tên kinh theo bản Việt của Ngài Tỳ khưu Indacanda.
+
+Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Kinh Tập (<span class="pali">Suttanipāta</span>) là tập thứ năm của Tiểu Bộ theo thứ tự SuttaCentral, gồm năm phẩm. Phẩm đầu mang tên bài kinh này: Phẩm Rắn (<span class="pali">Uragavagga</span>). Kinh không có duyên khởi; chỉ có kệ. Mỗi kệ có hai nửa: nửa đầu nêu một phẩm chất, nửa sau lặp lại <span class="pali">"so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ"</span>.
+
+Bản Việt dùng cho cả loạt Kinh Tập là bản văn xuôi của Ngài Tỳ khưu Indacanda (Tam Tạng Pāli - Việt tập 29). Trên SuttaCentral, Kinh Tập chỉ có bản Việt cho 3 kinh, nên site dùng bản có đủ 73 kinh để thống nhất.
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kinh Rắn - Snp 1.1 (Uragasutta)</div><div class="kinh-body">
+<p class="pali">1. Yo uppatitaṃ vineti kodhaṃ visaṭaṃ sappavisaṃva osadhehi,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.<br/>2. Yo rāgamudacchidā asesaṃ bhisapupphaṃ’va saroruhaṃ vigayha,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.<br/>3. Yo taṇhamudacchidā asesaṃ saritaṃ sīghasaraṃ visosayitvā,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.<br/>4. Yo mānamudabbadhī asesaṃ naḷasetuṃ’va sudubbalaṃ mahogho,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.<br/>5. Yo nājjhagamā bhavesu sāraṃ vicinaṃ pupphamiva udumbaresu,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.<br/>6. Yassantarato na santi kopā iti bhavābhavataṃ ca vītivatto,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.<br/>7. Yassa vitakkā vidhūpitā ajjhattaṃ suvikappitā asesā,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.<br/>8. Yo nāccasārī na paccasārī sabbaṃ accagamā imaṃ papañcaṃ,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.<br/>9. Yo nāccasārī na paccasārī sabbaṃ vitathamidanti ñatva loke,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.<br/>10. Yo nāccasārī na paccasārī sabbaṃ vitathamidanti vītalobho,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.<br/>11. Yo nāccasārī na paccasārī sabbaṃ vitathamidanti vītarāgo,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.<br/>12. Yo nāccasārī na paccasārī sabbaṃ vitathamidanti vītadoso,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.<br/>13. Yo nāccasārī na paccasārī sabbaṃ vitathamidanti vītamoho,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.<br/>14. Yassānusayā na santi keci mūlā akusalā samūhatāse,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.<br/>15. Yassa darathajā na santi keci oraṃ āgamanāya paccayāse,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.<br/>16. Yassa vanathajā na santi keci vinibandhāya bhavāya hetukappā,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.<br/>17. Yo nīvaraṇe pahāya pañca anīgho tiṇṇakathaṃkatho visallo,<br/>so bhikkhu jahāti orapāraṃ urago jiṇṇamiva tacaṃ purāṇaṃ.<br/>Uragasuttaṃ niṭṭhitaṃ.</p>
+<p class="viet">1. Vị (tỳ khưu) nào xua đi cơn giận dữ đã trổi dậy, tựa như (kẻ xua đi) nọc rắn độc đã lan tỏa nhờ vào các loại thảo dược, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="viet">2. Vị (tỳ khưu) nào đã cắt đứt hoàn toàn luyến ái, tựa như kẻ đã lội xuống (cắt đứt) đóa hoa sen mọc lên ở hồ nước, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="viet">3. Vị (tỳ khưu) nào đã cắt đứt hoàn toàn tham ái, sau khi đã làm khô cạn dòng suối nước trôi nhanh, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="viet">4. Vị (tỳ khưu) nào đã hủy diệt hoàn toàn ngã mạn, tựa như cơn lũ lớn (hủy diệt) cây cầu làm bằng sậy vô cùng yếu ớt, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="viet">5. Vị (tỳ khưu) nào đã không đi đến bản thể ở các hữu, tựa như kẻ (không đạt được bông hoa) trong khi tìm kiếm bông hoa ở những cây sung, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="viet">6. Đối với vị (tỳ khưu) nào mà các sự bực tức không hiện diện ở trong tâm, vị đã vượt qua khỏi hữu và phi hữu như thế, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="viet">7. Đối với vị (tỳ khưu) nào các ý nghĩ suy tầm được thiêu đốt, khéo được cắt bỏ ở nội tâm, không còn dư sót, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="viet">8. Vị (tỳ khưu) nào đã không vượt quá, đã không quay trở lại, đã chế ngự tất cả vọng tưởng này, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="viet">9. Vị (tỳ khưu) nào đã không vượt quá, đã không quay trở lại, sau khi biết được về thế gian rằng: ‘Toàn bộ điều này là không thật,’ vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="viet">10. Vị (tỳ khưu) nào đã không vượt quá, đã không quay trở lại, (sau khi biết được rằng) ‘Toàn bộ điều này là không thật,’ có tham đã được xa lìa, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="viet">11. Vị (tỳ khưu) nào đã không vượt quá, đã không quay trở lại, (sau khi biết được rằng) ‘Toàn bộ điều này là không thật,’ có luyến ái đã được xa lìa, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="viet">12. Vị (tỳ khưu) nào đã không vượt quá, đã không quay trở lại, (sau khi biết được rằng) ‘Toàn bộ điều này là không thật,’ có sân đã được xa lìa, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="viet">13. Vị (tỳ khưu) nào đã không vượt quá, đã không quay trở lại, (sau khi biết được rằng) ‘Toàn bộ điều này là không thật,’ có si đã được xa lìa, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="viet">14. Đối với vị (tỳ khưu) nào mà các pháp tiềm ẩn đều không hiện diện, (và) các cội rễ bất thiện đều đã được trừ diệt, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="viet">15. Đối với vị (tỳ khưu) nào mà các pháp sanh ra từ sự bực bội, (là) các duyên đưa về lại bờ này, đều không hiện diện, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="viet">16. Đối với vị (tỳ khưu) nào mà các pháp sanh ra từ sự bám lấy đối tượng, (là) các pháp làm nhân đưa đến sự trói chặt vào hiện hữu, đều không hiện diện, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="viet">17. Vị (tỳ khưu) nào sau khi đã dứt bỏ năm pháp che lấp, không có phiền muộn, có sự nghi ngờ đã được vượt qua, có mũi tên đã được xa lìa, vị tỳ khưu ấy từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi.</p>
+<p class="viet">Dứt Kinh Rắn.</p>
+<span class="kinh-cite">Pāḷi (Buddha Jayanti, Tạng Sri Lanka) và Việt: Ngài Tỳ khưu Indacanda (<a href="https://tamtangpaliviet.net/VHoc/29/29-01-01.htm" target="_blank" rel="noopener">tamtangpaliviet.net, Tam Tạng Pāli - Việt tập 29</a>) · đối chiếu Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/snp1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/snp1.1/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Sân.** Kệ 1 mở bằng <span class="pali">"Yo uppatitaṃ vineti kodhaṃ"</span>: "Vị (tỳ khưu) nào xua đi cơn giận dữ đã trổi dậy", như người dùng thảo dược chặn nọc rắn đang lan. Hình ảnh rắn có mặt ở cả hai đầu kệ: nọc rắn là sân, da rắn là cái cũ phải bỏ.
+
+**Ba gốc trói buộc.** Kệ 2 đến 4 đi theo thứ tự: "đã cắt đứt hoàn toàn luyến ái", "đã cắt đứt hoàn toàn tham ái", "đã hủy diệt hoàn toàn ngã mạn". Mỗi điều có một ví dụ thiên nhiên: hoa sen trong hồ, dòng suối chảy xiết bị làm cạn, cây cầu sậy trước cơn lũ.
+
+**Năm kệ "không thật".** Kệ 9 đến 13 lặp lại cùng một nhận thức: "Toàn bộ điều này là không thật". Từ đó lần lượt "có tham đã được xa lìa", "có luyến ái đã được xa lìa", "có sân đã được xa lìa", "có si đã được xa lìa".
+
+**Gốc rễ ngầm.** Kệ 14 đi sâu hơn hành vi: vị ấy là người mà "các pháp tiềm ẩn đều không hiện diện" (xem [tùy miên](/tra-cuu/tuy-mien/)). Kệ cuối tóm lại: "sau khi đã dứt bỏ năm pháp che lấp, không có phiền muộn".
+
+**Điệp khúc.** Mười bảy lần: vị ấy "từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi". Con rắn không ghét lớp da cũ; nó chỉ không mang theo nữa.
+
+## Ý nghĩa
+
+Kinh Rắn đặt nền cho cả Kinh Tập: buông là việc tự nhiên của người đã lớn lên, như rắn lột da. Danh sách điều phải buông đi từ thô (sân, [tham](/tra-cuu/tham/), [dục tham](/tra-cuu/duc-tham/)) đến tế (ngã mạn, các pháp tiềm ẩn). "Bờ này và bờ kia" không phải chọn một bờ để ở, mà là không bám vào bờ nào. Đọc thêm [Pháp Cú 385 về người không có bờ này bờ kia](/blog/phap-cu-385-khong-bo-nay-bo-kia/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Tùy miên](/tra-cuu/tuy-mien/) · [Tham](/tra-cuu/tham/) · [Dục tham](/tra-cuu/duc-tham/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Buddha Jayanti) và Việt: Ngài Tỳ khưu Indacanda, Tam Tạng Pāli - Việt tập 29: [tamtangpaliviet.net/VHoc/29/29-01-01.htm](https://tamtangpaliviet.net/VHoc/29/29-01-01.htm)
+- Đối chiếu Pāḷi Mahāsaṅgīti: [suttacentral.net/snp1.1/pli/ms](https://suttacentral.net/snp1.1/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/snp1.1.
