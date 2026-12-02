@@ -1,0 +1,70 @@
+---
+title: "Thig 1.1 - Kệ Của Một Vị Ni Vô Danh (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 1.1 - Kệ một vị Ni vô danh: hãy ngủ an lạc"
+description: "Thig 1.1, bài kệ mở đầu Trưởng Lão Ni Kệ của một vị Thánh ni không rõ tên: luyến ái đã lặng yên. Pāḷi, bản Việt Ngài Tỳ khưu Indacanda, kèm Thí Dụ."
+pubDate: 2026-12-01T22:50:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 1"
+heroImage: "/images/posts/thig1-1-hero-v1.webp"
+heroAlt: "Vị Ni ngồi thiền bên dòng suối - Thig 1.1, kệ của một vị Ni vô danh"
+faq:
+  - { q: "Thig 1.1 là kệ của ai?", a: "Của một vị Thánh ni không rõ tên. Bản Pāḷi ghi aññatarā therī apaññātā bhikkhunī; bản Việt Ngài Tỳ khưu Indacanda dịch: Một vị tỳ khưu ni trưởng lão nào đó không rõ đã nói lời kệ như thế." }
+  - { q: "Hình ảnh rau trong nồi nghĩa là gì?", a: "Kệ so sánh luyến ái đã lặng yên với rau xanh đã được nấu đến lúc ráo nước ở trong nồi: không còn chất ướt để sinh lại. Vì vậy vị Thánh ni có thể ngủ an lạc dưới mảnh vải tự làm." }
+  - { q: "Thig 1.1 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral: Thi-ap 3 (Trưởng Lão Ni Thí Dụ, tập Apadāna). Thí Dụ chưa có bài trên site nên chỉ ghi tên, không đặt link." }
+source: "SuttaCentral - Therīgāthā 1.1 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Trưởng Lão Ni Kệ* (<span class="pali">Therīgāthā</span>) là tập kệ của chư [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) đã chứng quả, thuộc Tiểu Bộ. Bài đầu tiên là kệ của một vị Thánh ni không rõ tên: luyến ái đã lặng yên nên Thánh ni có thể "ngủ an lạc".
+
+> 📜 **Kinh tương đương (theo SuttaCentral):** Thi-ap 3 (Trưởng Lão Ni Thí Dụ; chưa có bài trên site, không đặt link).
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ:** **Thig 1.1 - Một Vị Ni Vô Danh** · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · Thig 1.5 - Tissā (vị khác) · Thig 1.6 - Dhīrā · Thig 1.7 - Vīrā · Thig 1.8 - Mittā · Thig 1.9 - Bhadrā · Thig 1.10 - Upasamā · Thig 1.11 - Muttā (vị khác) · Thig 1.12 - Dhammadinnā · Thig 1.13 - Visākhā · Thig 1.14 - Sumanā · Thig 1.15 - Uttarā · Thig 1.16 - Sumanā xuất gia lúc già · Thig 1.17 - Dhammā · Thig 1.18 - Saṅghā (Thig 1.5-1.18 chưa có bài).
+
+**Các nhóm sau:** Nhóm Hai (10 bài) · Nhóm Ba (8) · Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Tập kệ mở bằng lời kính lễ: "Kính lễ đức Thế Tôn, bậc A-la-hán, đấng Chánh Biến Tri!" ([thig1.1/vi/indacanda](https://suttacentral.net/thig1.1/vi/indacanda)). Dòng cuối bản Pāḷi cho biết người nói kệ: <span class="pali">"aññatarā therī apaññātā bhikkhunī"</span> ([thig1.1/pli/ms](https://suttacentral.net/thig1.1/pli/ms)), bản Việt: "Một vị tỳ khưu ni trưởng lão nào đó không rõ đã nói lời kệ như thế."
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ của một vị Ni vô danh - Thig 1.1 (Aññatarātherīgāthā)</div><div class="kinh-body">
+<p class="pali">Namo tassa Bhagavato Arahato Sammāsambuddhassa.<br/>“Sukhaṁ supāhi therike,<br/>Katvā coḷena pārutā;<br/>Upasanto hi te rāgo,<br/>Sukkhaḍākaṁ va kumbhiyan”ti.<br/>Itthaṁ sudaṁ aññatarā therī apaññātā bhikkhunī gāthaṁ abhāsitthāti.</p>
+<p class="viet">Kính lễ đức Thế Tôn, bậc A-la-hán, đấng Chánh Biến Tri!</p>
+<p class="viet">“Này vị ni bé nhỏ, được trùm lên bằng mảnh vải đã tự làm, cô hãy ngủ an lạc, bởi vì sự luyến ái của cô đã lặng yên, ví như rau xanh (đã được nấu đến lúc) ráo nước ở trong nồi.”</p>
+<p class="viet">Một vị tỳ khưu ni trưởng lão nào đó không rõ đã nói lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của một trưởng lão ni nào đó.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.1/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.1/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Giấc ngủ an lạc.** Kệ mở bằng <span class="pali">"Sukhaṁ supāhi therike"</span>, bản Việt: "Này vị ni bé nhỏ, được trùm lên bằng mảnh vải đã tự làm, cô hãy ngủ an lạc". Tài sản của Thánh ni chỉ là một mảnh vải, nhưng giấc ngủ là giấc ngủ an lạc.
+
+**Vì sao an lạc.** "bởi vì sự luyến ái của cô đã lặng yên" (<span class="pali">"Upasanto hi te rāgo"</span>). Cái an không đến từ chỗ nằm mà từ chỗ luyến ái đã dứt, tức quả vị [A-la-hán](/tra-cuu/a-la-han/).
+
+**Rau ráo nước trong nồi.** "ví như rau xanh (đã được nấu đến lúc) ráo nước ở trong nồi" (<span class="pali">"Sukkhaḍākaṁ va kumbhiyan"</span>). Hình ảnh rất đời thường của người nấu bếp: rau đã ráo thì không còn nước để sôi lên lần nữa.
+
+## Ý nghĩa
+
+Bài kệ đầu tiên không mang tên người nói. Trưởng Lão Ni Kệ mở ra bằng một vị Thánh ni vô danh, như để nói rằng giải thoát không cần danh tiếng. Đọc tiếp [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) với hình ảnh mặt trăng thoát khỏi Rāhu. Về chư Ni thời Đức Phật, xem [Thánh ni Mahāpajāpatī Gotamī](/tra-cuu/mahapajapati-gotami/) và [Kinh Tỳ-kheo-ni Pháp Lạc (Trung A-hàm 210)](/blog/ma210-kinh-ty-kheo-ni-phap-lac-phap-lac-ty-kheo-ni-kinh/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [A-la-hán](/tra-cuu/a-la-han/)
+- **Nhân vật:** [Mahāpajāpatī Gotamī](/tra-cuu/mahapajapati-gotami/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig1.1/pli/ms](https://suttacentral.net/thig1.1/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig1.1/vi/indacanda](https://suttacentral.net/thig1.1/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig1.1 → thi-ap3 (Trưởng Lão Ni Thí Dụ, chưa có bài trên site).

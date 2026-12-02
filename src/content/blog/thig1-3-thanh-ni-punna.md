@@ -1,0 +1,68 @@
+---
+title: "Thig 1.3 - Kệ Thánh Ni Puṇṇā (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 1.3 - Thánh ni Puṇṇā: như trăng tròn ngày rằm"
+description: "Thig 1.3, kệ Thánh ni Puṇṇā: làm đầy đủ các Pháp như trăng rằm, dùng trí tuệ phá tan khối tăm tối. Pāḷi và bản Việt của Ngài Tỳ khưu Indacanda."
+pubDate: 2026-12-01T22:52:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 3"
+heroImage: "/images/posts/thig1-3-hero-v1.webp"
+heroAlt: "Vị Ni giảng pháp cho cư sĩ trong tịnh thất - Thig 1.3, kệ Thánh ni Puṇṇā"
+faq:
+  - { q: "Kệ Thig 1.3 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: Này Puṇṇā, cô hãy làm cho đầy đủ với các Pháp (đưa đến giác ngộ), tựa như mặt trăng tròn ngày rằm; với trí tuệ đã được tròn đủ, cô hãy phá tan khối đống tăm tối (vô minh)." }
+  - { q: "Thánh ni Puṇṇā ở Thig 1.3 có phải vị ở Thig 12.1?", a: "Mục lục SuttaCentral có hai bài Puṇṇātherīgāthā: Thig 1.3 và Thig 12.1. Văn kệ không cho biết đây là một hay hai vị, nên site không đồng nhất hai vị." }
+  - { q: "Thig 1.3 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.3." }
+source: "SuttaCentral - Therīgāthā 1.3 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Kệ thứ ba của *Trưởng Lão Ni Kệ* là của Thánh ni Puṇṇā. Kệ khuyên làm đầy các Pháp như trăng tròn ngày rằm, để trí tuệ tròn đủ phá tan [vô minh](/tra-cuu/vo-minh/).
+
+> 📜 **Kinh tương đương (theo SuttaCentral):** /api/parallels không ghi bản tương đương nào (kể cả Thí Dụ).
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · **Thig 1.3 - Thánh ni Puṇṇā** · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · Thig 1.5 - Tissā (vị khác) · Thig 1.6 - Dhīrā · Thig 1.7 - Vīrā · Thig 1.8 - Mittā · Thig 1.9 - Bhadrā · Thig 1.10 - Upasamā · Thig 1.11 - Muttā (vị khác) · Thig 1.12 - Dhammadinnā · Thig 1.13 - Visākhā · Thig 1.14 - Sumanā · Thig 1.15 - Uttarā · Thig 1.16 - Sumanā xuất gia lúc già · Thig 1.17 - Dhammā · Thig 1.18 - Saṅghā (Thig 1.5-1.18 chưa có bài).
+
+**Các nhóm sau:** Nhóm Hai (10 bài) · Nhóm Ba (8) · Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Dòng cuối bản Pāḷi: <span class="pali">"Itthaṁ sudaṁ puṇṇā therī gāthaṁ abhāsitthāti"</span> ([thig1.3/pli/ms](https://suttacentral.net/thig1.3/pli/ms)); bản Việt: "Trưởng lão ni Puṇṇā đã nói lời kệ như thế" ([thig1.3/vi/indacanda](https://suttacentral.net/thig1.3/vi/indacanda)). Văn kệ không kể thêm duyên khởi.
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Puṇṇā - Thig 1.3 (Puṇṇātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Puṇṇe pūrassu dhammehi,<br/>Cando pannaraseriva;<br/>Paripuṇṇāya paññāya,<br/>Tamokhandhaṁ padālayā”ti.<br/>Itthaṁ sudaṁ puṇṇā therī gāthaṁ abhāsitthāti.</p>
+<p class="viet">“Này Puṇṇā, cô hãy làm cho đầy đủ với các Pháp (đưa đến giác ngộ), tựa như mặt trăng tròn ngày rằm; với trí tuệ đã được tròn đủ, cô hãy phá tan khối đống tăm tối (vô minh).”</p>
+<p class="viet">Trưởng lão ni Puṇṇā đã nói lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Puṇṇā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.3/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.3/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Làm đầy các Pháp.** <span class="pali">"Puṇṇe pūrassu dhammehi"</span>, bản Việt: "Này Puṇṇā, cô hãy làm cho đầy đủ với các Pháp (đưa đến giác ngộ)". Lại một lời chơi chữ trên tên: Puṇṇā và <span class="pali">pūrassu</span> (hãy làm cho đầy) đi liền nhau.
+
+**Trăng tròn ngày rằm.** "tựa như mặt trăng tròn ngày rằm" (<span class="pali">"Cando pannaraseriva"</span>). Ở Thig 1.2 trăng thoát Rāhu; ở đây trăng đã tròn trọn vẹn.
+
+**Phá khối tăm tối.** "với trí tuệ đã được tròn đủ, cô hãy phá tan khối đống tăm tối (vô minh)" (<span class="pali">"Tamokhandhaṁ padālayā"</span>). Trí tuệ tròn đủ là ánh sáng; vô minh là bóng tối bị phá.
+
+## Ý nghĩa
+
+Thig 1.2 nói về thoát, Thig 1.3 nói về đầy. Hai mặt của một con đường: buông ràng buộc và làm tròn trí tuệ. Đọc trước [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/), tiếp theo [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/). Về hình ảnh trăng sáng, xem thêm [Pháp Cú 382](/blog/phap-cu-382-nhu-trang-thoat-khoi-may/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Vô minh](/tra-cuu/vo-minh/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig1.3/pli/ms](https://suttacentral.net/thig1.3/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig1.3/vi/indacanda](https://suttacentral.net/thig1.3/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig1.3 → không có.
