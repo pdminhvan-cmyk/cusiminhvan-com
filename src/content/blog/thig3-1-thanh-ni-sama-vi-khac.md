@@ -1,0 +1,78 @@
+---
+title: "Thig 3.1 - Kệ Thánh Ni Sāmā (vị khác) (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 3.1 - Thánh ni Sāmā: hai mươi lăm năm"
+description: "Thig 3.1: Thánh ni Sāmā (vị khác) xuất gia hai mươi lăm năm chưa được tâm bình lặng, nhớ lời Phật dạy mà chấn động, đến đêm thứ bảy ái khô héo."
+pubDate: 2026-12-02T04:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Ba, kệ 1"
+heroImage: "/images/posts/thig3-1-hero-v1.webp"
+heroAlt: "Một vị tu sĩ đắp y đi một mình trên lối núi dưới gốc cây cổ thụ - Thig 3.1, kệ Thánh ni Sāmā"
+faq:
+  - { q: "Kệ Thig 3.1 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Sāmā xuất gia hai mươi lăm năm mà chưa khi nào đạt sự bình lặng của tâm. Nhớ lại lời dạy của đấng Chiến Thắng, vị ấy chấn động, tinh cần không xao lãng, và đến đêm thứ bảy thì tham ái đã khô héo." }
+  - { q: "Thig 3.1 khác Thig 2.10 thế nào?", a: "Pāḷi gọi vị Ni ở Thig 3.1 là Aparāsāmā (Sāmā khác). Hai câu về tâm chưa an và bốn câu về sự cạn kiệt tham ái trùng với Thig 2.10, nhưng Thig 3.1 thêm chi tiết hai mươi lăm năm và đêm thứ bảy." }
+  - { q: "Thig 3.1 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 3.1 tương đương với Thi-ap 12 (Therī Apadāna). Bài này chưa có trên site." }
+source: "SuttaCentral - Therigatha 3.1 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Kệ mở đầu Nhóm Ba. Thánh ni Sāmā (vị khác) kể: "Hai mươi lăm năm kể từ khi tôi đã được xuất gia", tâm vẫn chưa bình lặng; rồi "Hôm nay, đối với tôi là đêm thứ bảy, kể từ lúc ấy tham ái đã được làm khô héo".
+
+> 📚 **Kinh tương đương (theo SuttaCentral):** Thi-ap 12 (Therī Apadāna) - chưa có bài trên site.
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ, đủ trên site:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · [Thig 1.5 - Thánh ni Tissā (vị khác)](/blog/thig1-5-thanh-ni-tissa-vi-khac/) · [Thig 1.6 - Thánh ni Dhīrā](/blog/thig1-6-thanh-ni-dhira/) · [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/) · [Thig 1.8 - Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/) · [Thig 1.9 - Thánh ni Bhadrā](/blog/thig1-9-thanh-ni-bhadra/) · [Thig 1.10 - Thánh ni Upasamā](/blog/thig1-10-thanh-ni-upasama/) · [Thig 1.11 - Thánh ni Muttā (vị khác)](/blog/thig1-11-thanh-ni-mutta-vi-khac/) · [Thig 1.12 - Thánh ni Dhammadinnā](/blog/thig1-12-thanh-ni-dhammadinna/) · [Thig 1.13 - Thánh ni Visākhā](/blog/thig1-13-thanh-ni-visakha/) · [Thig 1.14 - Thánh ni Sumanā](/blog/thig1-14-thanh-ni-sumana/) · [Thig 1.15 - Thánh ni Uttarā](/blog/thig1-15-thanh-ni-uttara/) · [Thig 1.16 - Thánh ni Sumanā xuất gia lúc già](/blog/thig1-16-thanh-ni-sumana-xuat-gia-luc-gia/) · [Thig 1.17 - Thánh ni Dhammā](/blog/thig1-17-thanh-ni-dhamma/) · [Thig 1.18 - Thánh ni Saṅghā](/blog/thig1-18-thanh-ni-sangha/).
+
+**Nhóm Hai (Dukanipāta), 10 bài kệ, đủ trên site:** [Thig 2.1 - Thánh ni Abhirūpanandā](/blog/thig2-1-thanh-ni-abhirupananda/) · [Thig 2.2 - Thánh ni Jentā](/blog/thig2-2-thanh-ni-jenta/) · [Thig 2.3 - Thánh ni Sumaṅgalamātā](/blog/thig2-3-thanh-ni-sumangalamata/) · [Thig 2.4 - Thánh ni Aḍḍhakāsī](/blog/thig2-4-thanh-ni-addhakasi/) · [Thig 2.5 - Thánh ni Cittā](/blog/thig2-5-thanh-ni-citta/) · [Thig 2.6 - Thánh ni Mettikā](/blog/thig2-6-thanh-ni-mettika/) · [Thig 2.7 - Thánh ni Mittā (vị khác)](/blog/thig2-7-thanh-ni-mitta-vi-khac/) · [Thig 2.8 - Thánh ni Abhayamātā](/blog/thig2-8-thanh-ni-abhayamata/) · [Thig 2.9 - Thánh ni Abhayā](/blog/thig2-9-thanh-ni-abhaya/) · [Thig 2.10 - Thánh ni Sāmā](/blog/thig2-10-thanh-ni-sama/).
+
+**Nhóm Ba (Tikanipāta), 8 bài kệ:** **Thig 3.1 - Thánh ni Sāmā (vị khác)** · [Thig 3.2 - Thánh ni Uttamā](/blog/thig3-2-thanh-ni-uttama/) · [Thig 3.3 - Thánh ni Uttamā (vị khác)](/blog/thig3-3-thanh-ni-uttama-vi-khac/) · [Thig 3.4 - Thánh ni Dantikā](/blog/thig3-4-thanh-ni-dantika/) · Thig 3.5 - Thánh ni Ubbirī · Thig 3.6 - Thánh ni Sukkā · Thig 3.7 - Thánh ni Selā · Thig 3.8 - Thánh ni Somā (chưa có bài).
+
+**Các nhóm sau:** Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Pāḷi đặt tên kệ là <span class="pali">"Aparāsāmātherīgāthā"</span> và kết bằng <span class="pali">"Aparā sāmā therī"</span> ([thig3.1/pli/ms](https://suttacentral.net/thig3.1/pli/ms)); bản Việt ghi: "Trưởng lão ni Sāmā đã nói những lời kệ như thế" ([thig3.1/vi/indacanda](https://suttacentral.net/thig3.1/vi/indacanda)). Đây là kệ đầu tiên của Nhóm Ba (Tikanipāta), mỗi bài gồm ba bài kệ, của một vị [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/). Nên đọc kèm [Thig 2.10 - Thánh ni Sāmā](/blog/thig2-10-thanh-ni-sama/), vì hai kệ dùng chung nhiều câu.
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Sāmā (vị khác) - Thig 3.1 (Aparāsāmātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Paṇṇavīsativassāni,<br/>yato pabbajitāya me;<br/>Nābhijānāmi cittassa,<br/>samaṁ laddhaṁ kudācanaṁ.<br/>Aladdhā cetaso santiṁ,<br/>citte avasavattinī;<br/>Tato saṁvegamāpādiṁ,<br/>saritvā jinasāsanaṁ.<br/>Bahūhi dukkhadhammehi,<br/>appamādaratāya me;<br/>Taṇhakkhayo anuppatto,<br/>kataṁ buddhassa sāsanaṁ;<br/>Ajja me sattamī ratti,<br/>yato taṇhā visositā”ti.<br/>… Aparā sāmā therī ….</p>
+<p class="viet">“Hai mươi lăm năm kể từ khi tôi đã được xuất gia, tôi không biết sự bình lặng của tâm đã có khi nào đạt được.</p>
+<p class="viet">Không đạt được sự an tịnh của ý, không làm chủ được việc kiểm soát ở tâm, do đó, tôi đã đạt đến sự chấn động sau khi nhớ lại lời dạy của đấng Chiến Thắng.</p>
+<p class="viet">Do nhiều hiện tượng khổ đau, tôi đã thích thú ở sự không xao lãng; sự cạn kiệt của tham ái đã được tôi thành tựu, lời dạy của đức Phật đã được tôi thực hành. Hôm nay, đối với tôi là đêm thứ bảy, kể từ lúc ấy tham ái đã được làm khô héo.”</p>
+<p class="viet">Trưởng lão ni Sāmā đã nói những lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Sāmā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig3.1/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig3.1/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Hai mươi lăm năm.** <span class="pali">"Paṇṇavīsativassāni, yato pabbajitāya me"</span>, bản Việt: "Hai mươi lăm năm kể từ khi tôi đã được xuất gia, tôi không biết sự bình lặng của tâm đã có khi nào đạt được." Một quãng tu rất dài mà vị Ni thuật lại không che giấu.
+
+**Tâm chưa an.** <span class="pali">"Aladdhā cetaso santiṁ, citte avasavattinī"</span>, bản Việt: "Không đạt được sự an tịnh của ý, không làm chủ được việc kiểm soát ở tâm". Hai câu này cũng có trong Thig 2.10.
+
+**Nhớ lời Phật mà chấn động.** <span class="pali">"Tato saṁvegamāpādiṁ, saritvā jinasāsanaṁ"</span>, bản Việt: "do đó, tôi đã đạt đến sự chấn động sau khi nhớ lại lời dạy của đấng Chiến Thắng."
+
+**Không xao lãng.** <span class="pali">"Bahūhi dukkhadhammehi, appamādaratāya me"</span>, bản Việt: "Do nhiều hiện tượng khổ đau, tôi đã thích thú ở sự không xao lãng". Xem [không phóng dật](/tra-cuu/bat-phong-dat/).
+
+**Đêm thứ bảy.** <span class="pali">"Ajja me sattamī ratti, yato taṇhā visositā"</span>, bản Việt: "Hôm nay, đối với tôi là đêm thứ bảy, kể từ lúc ấy tham ái đã được làm khô héo." Xem [ái](/tra-cuu/ai-tanha/).
+
+## Ý nghĩa
+
+Hai mươi lăm năm chưa an rồi bảy đêm mà xong việc: kệ cho thấy thời gian tu lâu không tự nó đem lại kết quả, chính sự chấn động và tinh cần không xao lãng mới là chỗ chuyển. Đọc thêm [Pháp Cú 280](/blog/phap-cu-280-khi-can-khong-no-luc/) về người lúc cần mà không nỗ lực, và [Pháp Cú 22-23](/blog/phap-cu-22-23-nguoi-tri-khong-phong-dat/) về người trí không phóng dật. Đọc tiếp [Thig 3.2 - Thánh ni Uttamā](/blog/thig3-2-thanh-ni-uttama/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Ái](/tra-cuu/ai-tanha/) · [Không phóng dật](/tra-cuu/bat-phong-dat/) · [Tinh tấn](/tra-cuu/tinh-tan/) · [Xuất gia](/tra-cuu/xuat-gia/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig3.1/pli/ms](https://suttacentral.net/thig3.1/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig3.1/vi/indacanda](https://suttacentral.net/thig3.1/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig3.1 - Thi-ap 12, chưa có bài trên site.
