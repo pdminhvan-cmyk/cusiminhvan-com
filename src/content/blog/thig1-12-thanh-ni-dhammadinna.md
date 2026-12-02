@@ -1,0 +1,69 @@
+---
+title: "Thig 1.12 - Kệ Thánh Ni Dhammadinnā (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 1.12 - Thánh ni Dhammadinnā: người lội ngược dòng"
+description: "Thig 1.12, kệ Thánh ni Dhammadinnā: ước muốn khởi lên, tâm không bị trói buộc ở các dục, được gọi là người lội ngược dòng. Pāḷi, bản Việt Ngài Indacanda."
+pubDate: 2026-12-02T00:13:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 12"
+heroImage: "/images/posts/thig1-12-hero-v1.webp"
+heroAlt: "Người nữ đứng trên hiên nhìn về dãy núi tuyết xa - Thig 1.12, kệ Thánh ni Dhammadinnā"
+faq:
+  - { q: "Kệ Thig 1.12 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: Nên có lòng ước muốn sanh khởi, có sự dứt khoát, và được lan tỏa bằng tâm. Người có tâm không bị trói buộc ở các dục, được gọi là người lội ngược dòng nước." }
+  - { q: "Người lội ngược dòng (uddhaṁsota) là ai?", a: "Chữ Pāḷi là uddhaṁsoto. Đây là cách gọi người có tâm không còn dính vào các dục, đi ngược dòng sinh tử; trong kinh, từ này thường gắn với bậc Bất Lai." }
+  - { q: "Thig 1.12 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral: Trưởng Lão Ni Thí Dụ (Therī Apadāna) thi-ap23, chưa có bài trên site. Thánh ni Dhammadinnā cũng là vị thuyết giảng trong Trung Bộ 44, có bài trên site." }
+source: "SuttaCentral - Therīgāthā 1.12 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Kệ thứ mười hai của *Trưởng Lão Ni Kệ* là của Thánh ni Dhammadinnā: người có tâm "không bị trói buộc ở các dục" được gọi là người lội ngược dòng nước.
+
+> 📜 **Kinh tương đương (theo SuttaCentral):** Trưởng Lão Ni Thí Dụ thi-ap23 (chưa có bài trên site, không đặt link).
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · [Thig 1.5 - Thánh ni Tissā (vị khác)](/blog/thig1-5-thanh-ni-tissa-vi-khac/) · [Thig 1.6 - Thánh ni Dhīrā](/blog/thig1-6-thanh-ni-dhira/) · [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/) · [Thig 1.8 - Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/) · [Thig 1.9 - Thánh ni Bhadrā](/blog/thig1-9-thanh-ni-bhadra/) · [Thig 1.10 - Thánh ni Upasamā](/blog/thig1-10-thanh-ni-upasama/) · [Thig 1.11 - Thánh ni Muttā (vị khác)](/blog/thig1-11-thanh-ni-mutta-vi-khac/) · **Thig 1.12 - Thánh ni Dhammadinnā** · Thig 1.13 - Visākhā · Thig 1.14 - Sumanā · Thig 1.15 - Uttarā · Thig 1.16 - Sumanā xuất gia lúc già · Thig 1.17 - Dhammā · Thig 1.18 - Saṅghā (Thig 1.13-1.18 chưa có bài).
+
+**Các nhóm sau:** Nhóm Hai (10 bài) · Nhóm Ba (8) · Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Bản Việt ghi: "Trưởng lão ni Dhammadinnā đã nói lời kệ như thế" ([thig1.12/vi/indacanda](https://suttacentral.net/thig1.12/vi/indacanda)). Bản Pāḷi kết bằng <span class="pali">"… Dhammadinnā therī …."</span> ([thig1.12/pli/ms](https://suttacentral.net/thig1.12/pli/ms)). Thánh ni Dhammadinnā là vị giảng pháp trong [Trung Bộ 44 - Tiểu Kinh Phương Quảng](/blog/mn44-tieu-kinh-phuong-quang-culavedalla/), nên kệ ngắn này có thể đọc kèm bài kinh dài ấy.
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Dhammadinnā - Thig 1.12 (Dhammadinnātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Chandajātā avasāyī,<br/>Manasā ca phuṭā siyā;<br/>Kāmesu appaṭibaddhacittā,<br/>Uddhaṁsotāti vuccatī”ti.<br/>… Dhammadinnā therī ….</p>
+<p class="viet">“Nên có lòng ước muốn sanh khởi, có sự dứt khoát, và được lan tỏa bằng tâm. Người có tâm không bị trói buộc ở các dục, được gọi là ‘người lội ngược dòng nước.’”</p>
+<p class="viet">Trưởng lão ni Dhammadinnā đã nói lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Dhammadinnā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.12/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.12/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.12/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.12/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Ước muốn và dứt khoát.** <span class="pali">"Chandajātā avasāyī"</span>, bản Việt: "Nên có lòng ước muốn sanh khởi, có sự dứt khoát". Ở đây ước muốn (<span class="pali">chanda</span>) là ý muốn hướng thiện, khác với [dục tham](/tra-cuu/duc-tham/).
+
+**Lan tỏa bằng tâm.** <span class="pali">"Manasā ca phuṭā siyā"</span>, bản Việt: "và được lan tỏa bằng tâm". Tâm thấm khắp, giữ cho ý muốn ấy không rời.
+
+**Lội ngược dòng.** <span class="pali">"Kāmesu appaṭibaddhacittā, uddhaṁsotāti vuccatī"</span>, bản Việt: "Người có tâm không bị trói buộc ở các dục, được gọi là 'người lội ngược dòng nước.'" Từ <span class="pali">uddhaṁsota</span> trong kinh thường gắn với quả [Bất Lai](/tra-cuu/bat-lai/).
+
+## Ý nghĩa
+
+Thig 1.12 khép bốn kệ của đợt này bằng một hình ảnh ngược với [Thig 1.10 - Thánh ni Upasamā](/blog/thig1-10-thanh-ni-upasama/): một bên vượt qua dòng lũ, một bên lội ngược dòng. Trước đó là [Thig 1.11 - Thánh ni Muttā (vị khác)](/blog/thig1-11-thanh-ni-mutta-vi-khac/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Dục tham](/tra-cuu/duc-tham/) · [Bất Lai](/tra-cuu/bat-lai/) · [Bốn bộc lưu](/tra-cuu/tu-boc-luu/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig1.12/pli/ms](https://suttacentral.net/thig1.12/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig1.12/vi/indacanda](https://suttacentral.net/thig1.12/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig1.12 → thi-ap23 (Trưởng Lão Ni Thí Dụ, chưa có bài trên site).
+- Đọc thêm: [Trung Bộ 44](/blog/mn44-tieu-kinh-phuong-quang-culavedalla/).

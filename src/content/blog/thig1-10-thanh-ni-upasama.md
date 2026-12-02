@@ -1,0 +1,68 @@
+---
+title: "Thig 1.10 - Kệ Thánh Ni Upasamā (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 1.10 - Thánh ni Upasamā: vượt qua cơn lũ"
+description: "Thig 1.10, kệ Thánh ni Upasamā: vượt qua cơn lũ, lãnh địa Thần Chết khó vượt, thắng Ma Vương và mang thân cuối cùng. Pāḷi, bản Việt Ngài Tỳ khưu Indacanda."
+pubDate: 2026-12-02T00:11:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therīgāthā (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Một, kệ 10"
+heroImage: "/images/posts/thig1-10-hero-v1.webp"
+heroAlt: "Dòng nước lũ cuồn cuộn cuốn trôi nhà cửa dưới trời giông - Thig 1.10, kệ Thánh ni Upasamā"
+faq:
+  - { q: "Kệ Thig 1.10 nói gì?", a: "Bản Việt Ngài Tỳ khưu Indacanda: Này Upasamā, nên vượt qua cơn lũ, lãnh địa của Thần Chết rất khó vượt qua, hãy duy trì thân xác cuối cùng sau khi chiến thắng Ma Vương cùng với quân binh." }
+  - { q: "Cơn lũ trong kệ là gì?", a: "Chữ Pāḷi là ogha. Kinh điển thường kể bốn bộc lưu: dục, hữu, kiến, vô minh. Vượt lũ là ra khỏi vòng sinh tử, vốn là lãnh địa của Thần Chết." }
+  - { q: "Thig 1.10 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.10. Hai câu sau trùng nguyên văn với kệ Thig 1.7 của Thánh ni Vīrā." }
+source: "SuttaCentral - Therīgāthā 1.10 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Kệ thứ mười của *Trưởng Lão Ni Kệ* là của Thánh ni Upasamā: "nên vượt qua cơn lũ", thắng Ma Vương và mang thân cuối cùng.
+
+> 📜 **Kinh tương đương (theo SuttaCentral):** /api/parallels không ghi bản tương đương nào.
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · [Thig 1.5 - Thánh ni Tissā (vị khác)](/blog/thig1-5-thanh-ni-tissa-vi-khac/) · [Thig 1.6 - Thánh ni Dhīrā](/blog/thig1-6-thanh-ni-dhira/) · [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/) · [Thig 1.8 - Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/) · [Thig 1.9 - Thánh ni Bhadrā](/blog/thig1-9-thanh-ni-bhadra/) · **Thig 1.10 - Thánh ni Upasamā** · [Thig 1.11 - Thánh ni Muttā (vị khác)](/blog/thig1-11-thanh-ni-mutta-vi-khac/) · [Thig 1.12 - Thánh ni Dhammadinnā](/blog/thig1-12-thanh-ni-dhammadinna/) · Thig 1.13 - Visākhā · Thig 1.14 - Sumanā · Thig 1.15 - Uttarā · Thig 1.16 - Sumanā xuất gia lúc già · Thig 1.17 - Dhammā · Thig 1.18 - Saṅghā (Thig 1.13-1.18 chưa có bài).
+
+**Các nhóm sau:** Nhóm Hai (10 bài) · Nhóm Ba (8) · Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Bản Việt ghi: "Trưởng lão ni Upasamā đã nói lời kệ như thế" ([thig1.10/vi/indacanda](https://suttacentral.net/thig1.10/vi/indacanda)). Bản Pāḷi Mahāsaṅgīti kết bằng <span class="pali">"… Upasamā therī …."</span> ([thig1.10/pli/ms](https://suttacentral.net/thig1.10/pli/ms)).
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Upasamā - Thig 1.10 (Upasamātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Upasame tare oghaṁ,<br/>maccudheyyaṁ suduttaraṁ;<br/>Dhārehi antimaṁ dehaṁ,<br/>jetvā māraṁ savāhinin”ti.<br/>… Upasamā therī ….</p>
+<p class="viet">“Này Upasamā, nên vượt qua cơn lũ, lãnh địa của Thần Chết rất khó vượt qua, hãy duy trì thân xác cuối cùng sau khi chiến thắng Ma Vương cùng với quân binh.”</p>
+<p class="viet">Trưởng lão ni Upasamā đã nói lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Upasamā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig1.10/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig1.10/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Vượt qua cơn lũ.** <span class="pali">"Upasame tare oghaṁ"</span>, bản Việt: "Này Upasamā, nên vượt qua cơn lũ". Cơn lũ (<span class="pali">ogha</span>) là [bốn bộc lưu](/tra-cuu/tu-boc-luu/). Tên vị Ni, Upasamā, gợi nghĩa an tịnh.
+
+**Lãnh địa Thần Chết.** <span class="pali">"maccudheyyaṁ suduttaraṁ"</span>, bản Việt: "lãnh địa của Thần Chết rất khó vượt qua". Còn sinh là còn chết; xem [Pháp Cú 170: nhìn đời như bọt nước, Thần Chết không thấy](/blog/phap-cu-170-nhin-doi-nhu-bot-nuoc-than-chet-khong-thay/).
+
+**Thân cuối cùng.** <span class="pali">"Dhārehi antimaṁ dehaṁ, jetvā māraṁ savāhinin"</span>, bản Việt: "hãy duy trì thân xác cuối cùng sau khi chiến thắng Ma Vương cùng với quân binh". Hai câu này trùng với kệ [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/). Xem mục [Ma Vương](/tra-cuu/ma-vuong/).
+
+## Ý nghĩa
+
+Thig 1.7 nói sức tinh tấn; Thig 1.10 nói hình ảnh dòng lũ phải vượt. Cùng một đích: không còn tái sinh. Đọc tiếp [Thig 1.11 - Thánh ni Muttā (vị khác)](/blog/thig1-11-thanh-ni-mutta-vi-khac/), hoặc xem [Pháp Cú 25: người trí tự xây hòn đảo](/blog/phap-cu-25-nguoi-tri-tu-xay-hon-dao/) mà nước lũ không cuốn trôi.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Bốn bộc lưu](/tra-cuu/tu-boc-luu/) · [Ma Vương](/tra-cuu/ma-vuong/) · [Niết Bàn](/tra-cuu/niet-ban/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)
+
+## Nguồn tham khảo
+
+- Pāḷi (Mahāsaṅgīti): [suttacentral.net/thig1.10/pli/ms](https://suttacentral.net/thig1.10/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig1.10/vi/indacanda](https://suttacentral.net/thig1.10/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig1.10 → không có.
