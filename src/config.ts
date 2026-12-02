@@ -30,13 +30,13 @@ export const collectionsNav = [
 ];
 
 // Sub-category nằm trong một category (vd Kinh Trung Bộ trong Kinh điển)
-export const subcategories: Record<string, { slug: string; name: string; desc: string }[]> = {
+export const subcategories: Record<string, { slug: string; name: string; desc: string; image?: string }[]> = {
   'kinh-dien': [
     { slug: 'kinh-trung-bo', name: 'Kinh Trung Bộ', desc: 'Majjhima Nikāya — Trung Bộ Kinh: các bài kinh độ dài trung bình trong tạng Pāḷi.' },
     { slug: 'trung-a-ham', name: 'Trung A-hàm', desc: 'Madhyama Āgama (中阿含) — Trung A-hàm thuộc Hán tạng, tương đương Trung Bộ của tạng Pāḷi.' },
-    { slug: 'tap-a-ham', name: 'Tạp A-hàm', desc: 'Saṃyukta Āgama (雜阿含) — Tạp A-hàm thuộc Hán tạng; một số kinh là bản tương đương Hán cho Kinh Trung Bộ.' },
+    { slug: 'tap-a-ham', name: 'Tạp A-hàm', desc: 'Saṃyukta Āgama (雜阿含) — Tạp A-hàm thuộc Hán tạng; một số kinh là bản tương đương Hán cho Kinh Trung Bộ.', image: '/images/posts/sa1077-hero-v1.webp' },
     { slug: 'kinh-tuong-ung', name: 'Kinh Tương Ưng', desc: 'Saṃyutta Nikāya — Tương Ưng Bộ Kinh: các kinh ngắn xếp theo chủ đề trong tạng Pāḷi; đối chiếu Tạp A-hàm (雜阿含) Hán tạng.' },
-    { slug: 'tieu-bo', name: 'Tiểu Bộ', desc: 'Khuddaka Nikāya — Tiểu Bộ Kinh trong tạng Pāḷi: Tiểu Tụng, Kinh Tập, Phật Tự Thuyết, Trưởng Lão Ni Kệ…; nguyên văn Pāḷi, bản Việt và đối chiếu Hán tạng khi có.' },
+    { slug: 'tieu-bo', name: 'Tiểu Bộ', desc: 'Khuddaka Nikāya — Tiểu Bộ Kinh trong tạng Pāḷi: Tiểu Tụng, Kinh Tập, Phật Tự Thuyết, Trưởng Lão Ni Kệ…; nguyên văn Pāḷi, bản Việt và đối chiếu Hán tạng khi có.', image: '/images/posts/khp1-hero-v1.webp' },
     { slug: 'kinh-phap-cu', name: 'Kinh Pháp Cú', desc: 'Dhammapada — Kinh Pháp Cú: 423 câu kệ thuộc Tiểu Bộ, tạng Pāḷi; đối chiếu Pháp Cú kinh (法句經) Hán tạng.' },
     { slug: 'kinh-dai-thua', name: 'Kinh Đại Thừa', desc: 'Mahāyāna — các kinh Đại Thừa trong Hán tạng: Bát-nhã Tâm Kinh, Kim Cang, Pháp Hoa…; nguyên văn Hán (CBETA), đối chiếu Phạn văn khi có nguồn, bản Việt và giải thích.' },
   ],
