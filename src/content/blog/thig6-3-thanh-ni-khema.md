@@ -33,7 +33,7 @@ draft: false
 
 **Nhóm Năm (Pañcakanipāta), 12 bài kệ, đủ trên site:** [Thig 5.1 - Một Vị Ni Vô Danh (Nhóm Năm)](/blog/thig5-1-mot-vi-ni-vo-danh/) · [Thig 5.2 - Thánh ni Vimalā](/blog/thig5-2-thanh-ni-vimala/) · [Thig 5.3 - Thánh ni Sīhā](/blog/thig5-3-thanh-ni-siha/) · [Thig 5.4 - Thánh ni Sundarīnandā](/blog/thig5-4-thanh-ni-sundarinanda/) · [Thig 5.5 - Thánh ni Nanduttarā](/blog/thig5-5-thanh-ni-nanduttara/) · [Thig 5.6 - Thánh ni Mittākāḷī](/blog/thig5-6-thanh-ni-mittakali/) · [Thig 5.7 - Thánh ni Sakulā](/blog/thig5-7-thanh-ni-sakula/) · [Thig 5.8 - Thánh ni Soṇā](/blog/thig5-8-thanh-ni-sona/) · [Thig 5.9 - Thánh ni Bhaddā Kuṇḍalakesā](/blog/thig5-9-thanh-ni-bhadda-kundalakesa/) · [Thig 5.10 - Thánh ni Paṭācārā](/blog/thig5-10-thanh-ni-patacara/) · [Thig 5.11 - Ba Mươi Vị Ni (Tiṁsamattā)](/blog/thig5-11-ba-muoi-vi-ni/) · [Thig 5.12 - Thánh ni Candā](/blog/thig5-12-thanh-ni-canda/).
 
-**Nhóm Sáu (Chakkanipāta), 8 bài kệ:** [Thig 6.1 - Năm Trăm Vị Ni (Pañcasatamattā)](/blog/thig6-1-nam-tram-vi-ni/) · [Thig 6.2 - Thánh ni Vāseṭṭhī](/blog/thig6-2-thanh-ni-vasetthi/) · **Thig 6.3 - Thánh ni Khemā** · Thig 6.4 - Thánh ni Sujātā · Thig 6.5 - Thánh ni Anopamā · Thig 6.6 - Thánh ni Mahāpajāpatī Gotamī · Thig 6.7 - Thánh ni Guttā · Thig 6.8 - Thánh ni Vijayā (chưa có bài).
+**Nhóm Sáu (Chakkanipāta), 8 bài kệ:** [Thig 6.1 - Năm Trăm Vị Ni (Pañcasatamattā)](/blog/thig6-1-nam-tram-vi-ni/) · [Thig 6.2 - Thánh ni Vāseṭṭhī](/blog/thig6-2-thanh-ni-vasetthi/) · **Thig 6.3 - Thánh ni Khemā** · [Thig 6.4 - Thánh ni Sujātā](/blog/thig6-4-thanh-ni-sujata/) · [Thig 6.5 - Thánh ni Anopamā](/blog/thig6-5-thanh-ni-anopama/) · [Thig 6.6 - Thánh ni Mahāpajāpatī Gotamī](/blog/thig6-6-thanh-ni-mahapajapati-gotami/) · [Thig 6.7 - Thánh ni Guttā](/blog/thig6-7-thanh-ni-gutta/) · Thig 6.8 - Thánh ni Vijayā (chưa có bài).
 
 **Các nhóm sau:** Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
 
@@ -70,7 +70,7 @@ Pali ghi <span class="pali">"Khemā therī"</span> ([thig6.3/pli/ms](https://sut
 
 ## Ý nghĩa
 
-Cùng kiểu đối đáp với Ác Nhân như [Thig 3.8 - Thánh ni Somā](/blog/thig3-8-thanh-ni-soma/): người đã thấy các uẩn chỉ là cái thớt cho gươm dục chém xuống thì lời mời vui thú không còn bám vào đâu. Đối chiếu [Pháp Cú 7-8](/blog/phap-cu-7-8-quan-bat-tinh-ma-khong-lay-duoc/) về người quán bất tịnh mà Ma không lay được. Kệ trước [Thig 6.2 - Thánh ni Vāseṭṭhī](/blog/thig6-2-thanh-ni-vasetthi/); Thig 6.4 (Thánh ni Sujātā) chưa có bài.
+Cùng kiểu đối đáp với Ác Nhân như [Thig 3.8 - Thánh ni Somā](/blog/thig3-8-thanh-ni-soma/): người đã thấy các uẩn chỉ là cái thớt cho gươm dục chém xuống thì lời mời vui thú không còn bám vào đâu. Đối chiếu [Pháp Cú 7-8](/blog/phap-cu-7-8-quan-bat-tinh-ma-khong-lay-duoc/) về người quán bất tịnh mà Ma không lay được. Kệ trước [Thig 6.2 - Thánh ni Vāseṭṭhī](/blog/thig6-2-thanh-ni-vasetthi/), kệ sau [Thig 6.4 - Thánh ni Sujātā](/blog/thig6-4-thanh-ni-sujata/).
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
