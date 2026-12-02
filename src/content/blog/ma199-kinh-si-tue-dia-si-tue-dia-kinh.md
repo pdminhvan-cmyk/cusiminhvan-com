@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN129 - Kinh Hiền Ngu (Bālapaṇḍita Sutta)](/blog/mn129-kinh-hien-ngu-balapandita/). Bản Hán kể **nhiều khổ địa ngục hơn** (một loạt khổ nối nhau theo khung lặp, cộng ngục Sáu xúc) nhưng chỉ nhắc gọn "bảy báu, bốn như ý túc" của Chuyển luân vương, trong khi bản Pāḷi khai triển đủ từng món báu và từng như ý đức.
 
+## Đại phẩm (MA192-201) trên site
+
+[MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/) · [MA193 - Kinh Mâu-lê-phá-quần-na](/blog/ma193-kinh-mau-le-pha-quan-na-mau-le-pha-quan-na-kinh/) · [MA194 - Kinh Bạt-đà-hòa-lợi](/blog/ma194-kinh-bat-da-hoa-loi-bat-da-hoa-loi-kinh/) · [MA195 - Kinh A-thấp-bối](/blog/ma195-kinh-a-thap-boi-a-thap-boi-kinh/) · [MA196 - Kinh Châu-na](/blog/ma196-kinh-chau-na-chu-na-kinh/) · [MA197 - Kinh Ưu-ba-ly](/blog/ma197-kinh-uu-ba-ly-uu-ba-ly-kinh/) · [MA198 - Kinh Điều Ngự Địa](/blog/ma198-kinh-dieu-ngu-dia-dieu-ngu-dia-kinh/) · **MA199 - Kinh Si Tuệ Địa** · [MA200 - Kinh A-lê-tra](/blog/ma200-kinh-a-le-tra-a-le-tra-kinh/) · [MA201 - Kinh Trà-đế](/blog/ma201-kinh-tra-de-tra-de-kinh/)
+
+Phẩm trước, phẩm Song (MA182-191): bắt đầu từ [MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/), kết thúc ở [MA191 - Kinh Đại Không](/blog/ma191-kinh-dai-khong-dai-khong-kinh/). Phẩm kế tiếp, phẩm Bô-đa-lị (MA202-211): bắt đầu từ [MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/).
+
 ## Bối cảnh
 
 Kinh là bài thứ tám của quyển 53, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">癡慧地經第八竟（五千六百三十八字）</span> <span class="hanviet-inline">(si tuệ địa kinh đệ bát cánh (ngũ thiên lục bách tam thập bát tự))</span> — "hết Kinh Si Tuệ Địa, bài thứ tám (5.638 chữ)". Tên kinh <span class="han">癡慧地</span> ghép <span class="han">癡</span> (si — ngu), <span class="han">慧</span> (tuệ — trí) và <span class="han">地</span> (địa — đất, địa vị), nghĩa là "cảnh giới của kẻ ngu và của bậc trí".

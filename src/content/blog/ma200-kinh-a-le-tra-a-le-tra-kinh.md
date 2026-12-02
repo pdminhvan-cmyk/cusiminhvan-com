@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN22 - Kinh Ví Dụ Con Rắn (Alagaddūpama Sutta)](/blog/mn22-kinh-vi-du-con-ran-alagaddupama/). Bản Hán kể **tám** ảnh dụ về dục (Pāḷi có mười), triển khai phần "sợ hãi" thành bốn vấn đáp do một Tỳ-kheo nêu, và đặt **năm tên** bậc giải thoát theo hình ảnh thành hào (băng hào, vượt hào, phá thành, không cửa, gương Thánh trí) thay cho "năm tên gọi" của bản Pāḷi.
 
+## Đại phẩm (MA192-201) trên site
+
+[MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/) · [MA193 - Kinh Mâu-lê-phá-quần-na](/blog/ma193-kinh-mau-le-pha-quan-na-mau-le-pha-quan-na-kinh/) · [MA194 - Kinh Bạt-đà-hòa-lợi](/blog/ma194-kinh-bat-da-hoa-loi-bat-da-hoa-loi-kinh/) · [MA195 - Kinh A-thấp-bối](/blog/ma195-kinh-a-thap-boi-a-thap-boi-kinh/) · [MA196 - Kinh Châu-na](/blog/ma196-kinh-chau-na-chu-na-kinh/) · [MA197 - Kinh Ưu-ba-ly](/blog/ma197-kinh-uu-ba-ly-uu-ba-ly-kinh/) · [MA198 - Kinh Điều Ngự Địa](/blog/ma198-kinh-dieu-ngu-dia-dieu-ngu-dia-kinh/) · [MA199 - Kinh Si Tuệ Địa](/blog/ma199-kinh-si-tue-dia-si-tue-dia-kinh/) · **MA200 - Kinh A-lê-tra** · [MA201 - Kinh Trà-đế](/blog/ma201-kinh-tra-de-tra-de-kinh/)
+
+Phẩm trước, phẩm Song (MA182-191): bắt đầu từ [MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/), kết thúc ở [MA191 - Kinh Đại Không](/blog/ma191-kinh-dai-khong-dai-khong-kinh/). Phẩm kế tiếp, phẩm Bô-đa-lị (MA202-211): bắt đầu từ [MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc quyển 54, phẩm Đại phẩm (<span class="han">大品</span>) của [Trung A-hàm](/tra-cuu/ky-vien/), Hán dịch do Tam tạng Cù-đàm Tăng-già-đề-bà (*Gautama Saṅghadeva*) đời Đông Tấn; bản Việt do HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch và chú. Nguyên bản Hán khép lại bằng ghi chú số chữ "bốn ngàn năm trăm bảy mươi chữ" (<span class="han">四千五百七十字</span> <span class="hanviet-inline">(tứ thiên ngũ bách thất thập tự)</span>). Nhân vật khởi chuyện là [Tỳ-kheo A-lê-tra](/tra-cuu/arittha/) (<span class="han">阿梨吒</span>), "trước kia là một người Già-đà-bà-lê" (<span class="han">伽陀婆梨</span>) — theo bản Pāḷi tương đương là người xưa làm nghề bẫy chim ưng.

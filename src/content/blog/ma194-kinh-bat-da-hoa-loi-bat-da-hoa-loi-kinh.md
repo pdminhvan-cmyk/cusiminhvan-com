@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN65 - Kinh Bhaddāli (Bhaddāli Sutta)](/blog/mn65-kinh-bhaddali-bhaddali/). Bản Hán gộp "sáu nhóm người sẽ biết" còn **ba nhóm** và "năm hạng Tỷ-kheo bị cử tội" còn **ba hạng**, lại tả người tu **tự xuyên tạc học giới** (<span class="han">誣謗</span> <span class="hanviet-inline">(vu báng)</span>) thay vì "bị bốn bên quở trách" như Pāḷi.
 
+## Đại phẩm (MA192-201) trên site
+
+[MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/) · [MA193 - Kinh Mâu-lê-phá-quần-na](/blog/ma193-kinh-mau-le-pha-quan-na-mau-le-pha-quan-na-kinh/) · **MA194 - Kinh Bạt-đà-hòa-lợi** · [MA195 - Kinh A-thấp-bối](/blog/ma195-kinh-a-thap-boi-a-thap-boi-kinh/) · [MA196 - Kinh Châu-na](/blog/ma196-kinh-chau-na-chu-na-kinh/) · [MA197 - Kinh Ưu-ba-ly](/blog/ma197-kinh-uu-ba-ly-uu-ba-ly-kinh/) · [MA198 - Kinh Điều Ngự Địa](/blog/ma198-kinh-dieu-ngu-dia-dieu-ngu-dia-kinh/) · [MA199 - Kinh Si Tuệ Địa](/blog/ma199-kinh-si-tue-dia-si-tue-dia-kinh/) · [MA200 - Kinh A-lê-tra](/blog/ma200-kinh-a-le-tra-a-le-tra-kinh/) · [MA201 - Kinh Trà-đế](/blog/ma201-kinh-tra-de-tra-de-kinh/)
+
+Phẩm trước, phẩm Song (MA182-191): bắt đầu từ [MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/), kết thúc ở [MA191 - Kinh Đại Không](/blog/ma191-kinh-dai-khong-dai-khong-kinh/). Phẩm kế tiếp, phẩm Bô-đa-lị (MA202-211): bắt đầu từ [MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc **quyển 51**, phẩm **Đại** (<span class="han">大品</span> <span class="hanviet-inline">(đại phẩm)</span>) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">跋陀和利經第三竟（四千三百七字）</span> <span class="hanviet-inline">(Bạt-đà-hòa-lợi kinh đệ tam cánh (tứ thiên tam bách thất tự))</span> — "hết Kinh Bạt-đà-hòa-lợi, bài thứ ba (4.307 chữ)". Nơi thuyết là nước [Xá-vệ](/tra-cuu/savatthi/) (<span class="han">舍衛國</span> <span class="hanviet-inline">(Xá-vệ quốc)</span>, Sāvatthī), rừng Thắng Lâm (<span class="han">勝林</span>, tức [Kỳ-đà-lâm](/tra-cuu/ky-vien/), Jetavana), [vườn Cấp Cô Độc](/tra-cuu/anathapindika/), trong một mùa an cư. Nhân vật chính là Tôn giả [Bạt-đà-hòa-lợi](/tra-cuu/bhaddali/) (<span class="han">跋陀和利</span>, Pāḷi *Bhaddāli*), một Tỳ-kheo hầu như chỉ được biết đến qua đúng bài kinh mang tên ông.

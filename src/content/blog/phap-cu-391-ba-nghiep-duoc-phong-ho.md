@@ -7,19 +7,19 @@ subcategory: "kinh-phap-cu"
 tags: ["pháp cú", "dhammapada", "thân khẩu ý", "ma-ha ba-xà-ba-đề", "phẩm bà-la-môn", "tích truyện pháp cú"]
 source: "SuttaCentral - Dhammapada 391 (Mahāpajāpatigotamīvatthu); Chú giải Pháp Cú"
 heroImage: "/images/posts/phap-cu-391-ba-nghiep-duoc-phong-ho-hero-v1.webp"
-heroAlt: "Pháp Cú 391 - Đức Phật tại Kỳ Viên dạy các Tỳ-kheo ni về bà Ma-ha Ba-xà-ba-đề"
+heroAlt: "Pháp Cú 391 - Đức Phật tại Kỳ Viên dạy các Tỳ-kheo ni về Thánh ni Ma-ha Ba-xà-ba-đề (Cù-đàm-di Đại Ái Đạo)"
 draft: false
 ---
 
 > **Tóm tắt nhanh:** Một số Tỳ-kheo ni bàn tán rằng bà [Ma-ha Ba-xà-ba-đề](/tra-cuu/mahapajapati-gotami/) không có thầy tế độ. [Đức Phật](/tra-cuu/duc-phat/) dạy chính Ngài đã trao Bát kỉnh pháp cho bà, và nói: **người không làm ác hạnh nơi thân, miệng, ý, ba nghiệp được phòng hộ - Ta gọi là Bà-la-môn.**
 
-## Câu chuyện: ai là thầy của bà Di Mẫu
+## Câu chuyện: ai là thầy của Thánh ni
 
-Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-cuu/ky-vien/), liên quan đến bà [Ma-ha Ba-xà-ba-đề](/tra-cuu/mahapajapati-gotami/) (Mahāpajāpatī Gotamī), người dì đã nuôi dưỡng Ngài.
+Chuyện xảy ra khi [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-cuu/ky-vien/), liên quan đến Thánh ni [Ma-ha Ba-xà-ba-đề](/tra-cuu/mahapajapati-gotami/) (Mahāpajāpatī Gotamī), người dì đã nuôi dưỡng Ngài.
 
-Trước khi công bố Bát kỉnh pháp, Đức Phật đã nói riêng cho bà, và bà cúi đầu thọ lãnh, như người quen trang sức cúi đầu nhận vòng hoa thơm. Những người trong nhóm của bà cũng làm như vậy. Thầy tế độ và thân giáo sư của bà không ai khác hơn chính là Đức Thế Tôn.
+Trước khi công bố Bát kỉnh pháp, Đức Phật đã nói riêng cho Thánh ni, và Thánh ni cúi đầu thọ lãnh, như người quen trang sức cúi đầu nhận vòng hoa thơm. Những người trong nhóm của Thánh ni cũng làm như vậy. Thầy tế độ và thân giáo sư của Thánh ni không ai khác hơn chính là Đức Thế Tôn.
 
-Về sau, một số Tỳ-kheo ni bàn tán rằng bà không có thầy tế độ, không có thân giáo sư, tự tay lãnh thọ y vàng một mình; họ bất mãn, không chịu cùng bà làm lễ Bố-tát và Tự tứ. Khi việc được bạch lên, Đức Phật dạy: chính Ta đã trao Bát kỉnh pháp cho bà, Ta là thầy tế độ, là giáo sư của bà; với người đã từ bỏ lỗi lầm nơi thân, miệng, ý, không nên nuôi dưỡng ý bất mãn. Rồi Ngài nói bài kệ này.
+Về sau, một số Tỳ-kheo ni bàn tán rằng Thánh ni không có thầy tế độ, không có thân giáo sư, tự tay lãnh thọ y vàng một mình; họ bất mãn, không chịu cùng Thánh ni làm lễ Bố-tát và Tự tứ. Khi việc được bạch lên, Đức Phật dạy: chính Ta đã trao Bát kỉnh pháp cho Thánh ni, Ta là thầy tế độ, là giáo sư của Thánh ni; với người đã từ bỏ lỗi lầm nơi thân, miệng, ý, không nên nuôi dưỡng ý bất mãn. Rồi Ngài nói bài kệ này.
 
 *(Tích truyện tóm lược theo Chú giải Pháp Cú - Dhammapada-aṭṭhakathā, chuyện “Mahāpajāpatigotamīvatthu” (chuyện Trưởng lão ni Mahā Pajāpatī Gotamī); không trích nguyên văn.)*
 

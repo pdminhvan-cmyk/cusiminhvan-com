@@ -7,7 +7,7 @@ subcategory: "trung-a-ham"
 tags: ["trung a-hàm", "ma180", "cù-đàm-di", "đại sanh chủ", "hán tạng", "bố thí", "cúng dường", "tăng già", "phước điền"]
 work: "Madhyama Āgama (Trung A-hàm 中阿含)"
 heroImage: "/images/posts/ma180-hero-v1.webp"
-heroAlt: "Bà Cù-đàm-di quỳ dâng tấm y vàng dệt kim tuyến lên Đức Phật dưới gốc cây, Tôn giả A-nan cầm phất đứng hầu phía sau — Kinh Cù-đàm-di, MA180"
+heroAlt: "Thánh ni Ma-ha Ba-xà-ba-đề (Cù-đàm-di Đại Ái Đạo) quỳ dâng tấm y vàng dệt kim tuyến lên Đức Phật dưới gốc cây, Tôn giả A-nan cầm phất đứng hầu phía sau — Kinh Cù-đàm-di, MA180"
 source: "SuttaCentral — MA 180 瞿曇彌經 (Taishō T26, tr. 721c23–723a07) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
 ---
@@ -18,7 +18,7 @@ draft: false
 
 ## Phẩm Tâm trên site
 
-[MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/) · [MA173 - Kinh Phù-di](/blog/ma173-kinh-phu-di-phu-di-kinh/) · [MA174 - Kinh Thọ Pháp (1)](/blog/ma174-kinh-tho-phap-tho-phap-kinh/) · [MA175 - Kinh Thọ Pháp (2)](/blog/ma175-kinh-tho-phap-tho-phap-kinh/) · [MA176 - Kinh Hành Thiền](/blog/ma176-kinh-hanh-thien-hanh-thien-kinh/) · MA177 (chưa có bài) · [MA178 - Kinh Lạp Sư](/blog/ma178-kinh-lap-su-liep-su-kinh/) · [MA179 - Kinh Ngũ Chi Vật Chủ](/blog/ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh/) · **MA180 - Kinh Cù-đàm-di** · [MA181 - Kinh Đa Giới](/blog/ma181-kinh-da-gioi-da-gioi-kinh/)
+[MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/) · [MA173 - Kinh Phù-di](/blog/ma173-kinh-phu-di-phu-di-kinh/) · [MA174 - Kinh Thọ Pháp (1)](/blog/ma174-kinh-tho-phap-tho-phap-kinh/) · [MA175 - Kinh Thọ Pháp (2)](/blog/ma175-kinh-tho-phap-tho-phap-kinh/) · [MA176 - Kinh Hành Thiền](/blog/ma176-kinh-hanh-thien-hanh-thien-kinh/) · [MA177 - Kinh Thuyết](/blog/ma177-kinh-thuyet-thuyet-kinh/) · [MA178 - Kinh Lạp Sư](/blog/ma178-kinh-lap-su-liep-su-kinh/) · [MA179 - Kinh Ngũ Chi Vật Chủ](/blog/ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh/) · **MA180 - Kinh Cù-đàm-di** · [MA181 - Kinh Đa Giới](/blog/ma181-kinh-da-gioi-da-gioi-kinh/)
 
 Phẩm trước, phẩm Căn Bản Phân Biệt (MA162-171): bắt đầu từ [MA162 - Kinh Phân Biệt Lục Giới](/blog/ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh/), kết thúc ở [MA171 - Kinh Phân Biệt Đại Nghiệp](/blog/ma171-dai-nghiep-phan-biet/). Phẩm kế tiếp, phẩm Song (từ MA182): bắt đầu từ [MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/).
 
@@ -27,8 +27,8 @@ Phẩm trước, phẩm Căn Bản Phân Biệt (MA162-171): bắt đầu từ [
 Kinh thuộc phẩm **Tâm** (<span class="han">心品</span> <span class="hanviet-inline">(tâm phẩm)</span>, chương 14) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398). Dòng cuối bản Hán ghi <span class="han">瞿曇彌經第九竟（千五百二十字）</span> <span class="hanviet-inline">(Cù-đàm di kinh đệ cửu cánh (thiên ngũ bách nhị thập tự))</span> — "hết Kinh Cù-đàm-di, bài thứ chín (1.520 chữ)". Bản Việt là của HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/).
 
 - **Nơi chốn.** Phật trú tại Thích-ki-sấu (<span class="han">釋羇瘦</span> <span class="hanviet-inline">(thích ky sấu)</span>) — xứ của dòng họ Thích —, thành Gia-tì-la-vệ (<span class="han">加鞞羅衛</span> <span class="hanviet-inline">(gia bệ la vệ)</span>, Kapilavatthu), vườn cây Ni-câu-loại (<span class="han">尼拘類樹園</span> <span class="hanviet-inline">(Ni-câu-loại thụ viên)</span>, tức vườn cây đa *Nigrodha*). HT. Tuệ Sỹ chú tên Pāli tương ứng: những người họ Thích (*Sakkesu*), tinh xá (vườn) Nigrodha, Ca-tì-la-vệ (Tuệ Sỹ, *Trung A-hàm*, tập III, tr. 559, chú thích 1).
-- **Nhân vật.** Ma-ha Bá-la-xà-bát-đề Cù-đàm-di (<span class="han">摩訶簸邏闍鉢提瞿曇彌</span>), Pāli *Mahāpajāpatī Gotamī*; đoạn sau bản Hán gọi bà là **Đại Sanh Chủ** (<span class="han">大生主</span> <span class="hanviet-inline">(đại sinh chủ)</span>), cũng là tên dịch nghĩa của *Mahāpajāpatī*. HT. Tuệ Sỹ chú: tên này còn được phiên là Ma-ha Ba-xà-ba-đề, dịch là Đại Ái Đạo; và bản kinh lẻ No. 84 gọi bà là "Bí-xô-ni (tỳ-kheo-ni) tên là Ma-ha-ba-xà-ba-đề" (chú thích 2, 3). Ngoài bà còn có Tôn giả A-nan đứng hầu Phật.
-- **Xưng hô.** Phật gọi bà là "Cù-đàm-di" (<span class="han">瞿曇彌</span>) — phiên âm *Gotamī*, dạng nữ của họ Gotama (Cù-đàm); bà gọi Ngài là "Thế Tôn" và tự xưng "tôi" (<span class="han">我</span> <span class="hanviet-inline">(ngã)</span>). Phật gọi A-nan bằng tên.
+- **Nhân vật.** Ma-ha Bá-la-xà-bát-đề Cù-đàm-di (<span class="han">摩訶簸邏闍鉢提瞿曇彌</span>), Pāli *Mahāpajāpatī Gotamī*; đoạn sau bản Hán gọi Thánh ni là **Đại Sanh Chủ** (<span class="han">大生主</span> <span class="hanviet-inline">(đại sinh chủ)</span>), cũng là tên dịch nghĩa của *Mahāpajāpatī*. HT. Tuệ Sỹ chú: tên này còn được phiên là Ma-ha Ba-xà-ba-đề, dịch là Đại Ái Đạo; và bản kinh lẻ No. 84 gọi Thánh ni là "Bí-xô-ni (tỳ-kheo-ni) tên là Ma-ha-ba-xà-ba-đề" (chú thích 2, 3). Ngoài Thánh ni còn có Tôn giả A-nan đứng hầu Phật.
+- **Xưng hô.** Phật gọi Thánh ni là "Cù-đàm-di" (<span class="han">瞿曇彌</span>) — phiên âm *Gotamī*, dạng nữ của họ Gotama (Cù-đàm); Thánh ni gọi Ngài là "Thế Tôn" và tự xưng "tôi" (<span class="han">我</span> <span class="hanviet-inline">(ngã)</span>). Phật gọi A-nan bằng tên.
 
 <div class="kinh"><div class="kinh-head">Mở đầu - MA 180 ¶1</div><div class="kinh-body">
 <p class="han">我聞如是：一時，佛遊釋羇瘦，在加鞞羅衛尼拘類樹園。</p>
@@ -38,9 +38,9 @@ Kinh thuộc phẩm **Tâm** (<span class="han">心品</span> <span class="hanvi
 <span class="kinh-cite">MA 180 - T26 0721c23–c24 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
-## Bà Cù-đàm-di dâng y vàng dệt kim tuyến — ba lần thỉnh, ba lần được bảo dâng Chúng
+## Thánh ni Cù-đàm-di dâng y vàng dệt kim tuyến — ba lần thỉnh, ba lần được bảo dâng Chúng
 
-Lời thỉnh của bà có ba điểm: y còn **mới**, **sắc vàng, dệt bằng kim tuyến** (<span class="han">新金縷黃色衣</span> <span class="hanviet-inline">(tân kim lũ hoàng sắc y)</span>), và **làm riêng cho Thế Tôn** (<span class="han">我自為世尊作</span> <span class="hanviet-inline">(ngã tự vi Thế Tôn tác)</span>); bà xin Ngài "thương xót tôi mà thâu nạp cho" (<span class="han">慈愍我故，願垂納受</span> <span class="hanviet-inline">(từ mẫn ngã cố, nguyện thùy nạp thọ)</span>). Câu đáp của Thế Tôn cũng gọn: đem y này dâng Chúng Tỳ-kheo; dâng Chúng rồi thì "liền là cúng dường Ta, cũng là cúng dường Chúng" (<span class="han">施比丘眾已，便供養我，亦供養眾</span> <span class="hanviet-inline">(thí Tỳ-kheo chúng dĩ, tiện cúng dường ngã, diệc cúng dường chúng)</span>).
+Lời thỉnh của Thánh ni có ba điểm: y còn **mới**, **sắc vàng, dệt bằng kim tuyến** (<span class="han">新金縷黃色衣</span> <span class="hanviet-inline">(tân kim lũ hoàng sắc y)</span>), và **làm riêng cho Thế Tôn** (<span class="han">我自為世尊作</span> <span class="hanviet-inline">(ngã tự vi Thế Tôn tác)</span>); Thánh ni xin Ngài "thương xót tôi mà thâu nạp cho" (<span class="han">慈愍我故，願垂納受</span> <span class="hanviet-inline">(từ mẫn ngã cố, nguyện thùy nạp thọ)</span>). Câu đáp của Thế Tôn cũng gọn: đem y này dâng Chúng Tỳ-kheo; dâng Chúng rồi thì "liền là cúng dường Ta, cũng là cúng dường Chúng" (<span class="han">施比丘眾已，便供養我，亦供養眾</span> <span class="hanviet-inline">(thí Tỳ-kheo chúng dĩ, tiện cúng dường ngã, diệc cúng dường chúng)</span>).
 
 <div class="kinh"><div class="kinh-head">Lần thỉnh thứ nhất - MA 180 ¶2–4</div><div class="kinh-body">
 <p class="han">爾時，摩訶簸邏闍鉢提瞿曇彌持新金縷黃色衣往詣佛所，稽首佛足，却住一面，白曰：「世尊！此新金縷黃色衣我自為世尊作，慈愍我故，願垂納受。」世尊告曰：「瞿曇彌！持此衣施比丘眾，施比丘眾已，便供養我，亦供養眾。」</p>
@@ -52,9 +52,9 @@ Lời thỉnh của bà có ba điểm: y còn **mới**, **sắc vàng, dệt b
 <span class="kinh-cite">MA 180 - T26 0721c24–c29 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
-Lưu ý bản dịch Việt: (1) "ngồi xuống một bên" — Hán là <span class="han">却住一面</span> <span class="hanviet-inline">(khước trụ nhất diện)</span>; chữ <span class="han">住</span> <span class="hanviet-inline">(trụ)</span> trong công thức này thường hiểu là "lui lại **đứng** một bên" (khác <span class="han">却坐一面</span> <span class="hanviet-inline">(khước tọa nhất diện)</span>, "lui ngồi một bên"); (2) "tôi tự **cắt may** cho Thế Tôn" — Hán chỉ nói <span class="han">我自為世尊作</span> <span class="hanviet-inline">(ngã tự vi Thế Tôn tác)</span>, "tôi tự **làm** cho Thế Tôn". Anālayo lưu ý chữ "làm" này có thể chỉ việc may, khác bản Pāḷi MN142 nói bà tự kéo sợi, tự dệt (*A Comparative Study of the Majjhima-nikāya*, vol. 2, tr. 815, chú thích 284).
+Lưu ý bản dịch Việt: (1) "ngồi xuống một bên" — Hán là <span class="han">却住一面</span> <span class="hanviet-inline">(khước trụ nhất diện)</span>; chữ <span class="han">住</span> <span class="hanviet-inline">(trụ)</span> trong công thức này thường hiểu là "lui lại **đứng** một bên" (khác <span class="han">却坐一面</span> <span class="hanviet-inline">(khước tọa nhất diện)</span>, "lui ngồi một bên"); (2) "tôi tự **cắt may** cho Thế Tôn" — Hán chỉ nói <span class="han">我自為世尊作</span> <span class="hanviet-inline">(ngã tự vi Thế Tôn tác)</span>, "tôi tự **làm** cho Thế Tôn". Anālayo lưu ý chữ "làm" này có thể chỉ việc may, khác bản Pāḷi MN142 nói Thánh ni tự kéo sợi, tự dệt (*A Comparative Study of the Majjhima-nikāya*, vol. 2, tr. 815, chú thích 284).
 
-Bà thỉnh lần thứ hai, lần thứ ba bằng đúng những lời ấy — lúc này kinh gọi bà là Đại Sanh Chủ Cù-đàm-di; lần nào Thế Tôn cũng đáp đúng một câu.
+Thánh ni thỉnh lần thứ hai, lần thứ ba bằng đúng những lời ấy — lúc này kinh gọi Thánh ni là Đại Sanh Chủ Cù-đàm-di; lần nào Thế Tôn cũng đáp đúng một câu.
 
 <div class="kinh"><div class="kinh-head">Lần thứ hai, lần thứ ba - MA 180 ¶5–8</div><div class="kinh-body">
 <p class="han">大生主瞿曇彌至再三白曰：「世尊！此新金縷黃色衣我自為世尊作，慈愍我故，願垂納受。」世尊亦至再三告曰：「瞿曇彌！持此衣施比丘眾，施比丘眾已，便供養我，亦供養眾。」</p>
@@ -66,13 +66,13 @@ Bà thỉnh lần thứ hai, lần thứ ba bằng đúng những lời ấy —
 <span class="kinh-cite">MA 180 - T26 0721c29–0722a04 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
-<img src="/images/posts/ma180-y-kim-tuyen-v1.webp" alt="Minh hoạ: bà Cù-đàm-di tóc bạc quỳ trên chiếu, hai tay nâng tấm y mới sắc vàng dệt kim tuyến dâng Đức Phật đang ngồi trên bệ gỗ dưới tán cây trong vườn Ni-câu-loại; Tôn giả A-nan cầm phất đứng hầu bên cạnh, phía sau Phật; vài người nữ theo hầu bà quỳ chắp tay phía sau, các vị tỳ-kheo ngồi một bên" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
+<img src="/images/posts/ma180-y-kim-tuyen-v1.webp" alt="Minh hoạ: Thánh ni tóc bạc quỳ trên chiếu, hai tay nâng tấm y mới sắc vàng dệt kim tuyến dâng Đức Phật đang ngồi trên bệ gỗ dưới tán cây trong vườn Ni-câu-loại; Tôn giả A-nan cầm phất đứng hầu bên cạnh, phía sau Phật; vài người nữ theo hầu Thánh ni quỳ chắp tay phía sau, các vị tỳ-kheo ngồi một bên" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
 Kinh không nói vì sao Thế Tôn khước từ. Chú giải Pāḷi của kinh tương đương MN142 (*Papañcasūdanī*, Ps V 67–68 bản PTS) có bàn lý do — xem mục [Giải thích](#giải-thích); đó là lời Chú giải, không có trong bản Hán.
 
 ## Tôn giả A-nan cầm phất đứng hầu, thưa giúp
 
-Đến đây Tôn giả A-nan, đang **đứng phía sau Thế Tôn cầm phất hầu Phật** (<span class="han">立世尊後執拂侍佛</span> <span class="hanviet-inline">(lập Thế Tôn hậu chấp phất thị Phật)</span>), lên tiếng. Lời thưa của A-nan chỉ có một vế: **ơn của bà đối với Thế Tôn** — bà đã đem lại cho Thế Tôn nhiều lợi ích (<span class="han">多所饒益</span> <span class="hanviet-inline">(đa sở nhiêu ích)</span>), và sau khi thân mẫu Thế Tôn qua đời, chính bà đã nuôi Ngài (<span class="han">乳養世尊</span> <span class="hanviet-inline">(nhũ dưỡng Thế Tôn)</span>).
+Đến đây Tôn giả A-nan, đang **đứng phía sau Thế Tôn cầm phất hầu Phật** (<span class="han">立世尊後執拂侍佛</span> <span class="hanviet-inline">(lập Thế Tôn hậu chấp phất thị Phật)</span>), lên tiếng. Lời thưa của A-nan chỉ có một vế: **ơn của Thánh ni đối với Thế Tôn** — Thánh ni đã đem lại cho Thế Tôn nhiều lợi ích (<span class="han">多所饒益</span> <span class="hanviet-inline">(đa sở nhiêu ích)</span>), và sau khi thân mẫu Thế Tôn qua đời, chính Thánh ni đã nuôi Ngài (<span class="han">乳養世尊</span> <span class="hanviet-inline">(nhũ dưỡng Thế Tôn)</span>).
 
 <div class="kinh"><div class="kinh-head">A-nan thưa - MA 180 ¶9–10</div><div class="kinh-body">
 <p class="han">爾時，尊者阿難立世尊後執拂侍佛。於是，尊者阿難白曰：「世尊！此大生主瞿曇彌於世尊多所饒益，世尊母命終後乳養世尊。」</p>
@@ -82,11 +82,11 @@ Kinh không nói vì sao Thế Tôn khước từ. Chú giải Pāḷi của kin
 <span class="kinh-cite">MA 180 - T26 0722a04–a07 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
-Lưu ý bản dịch Việt: (1) "cầm **quạt** hầu Phật" — Hán là <span class="han">執拂</span> <span class="hanviet-inline">(chấp phất)</span>, "cầm **phất**" (cây phất trần đuổi ruồi muỗi); (2) "đã **bảo dưỡng** Thế Tôn" — Hán <span class="han">乳養</span> <span class="hanviet-inline">(nhũ dưỡng)</span>, sát chữ là "nuôi bằng sữa", đúng như bản Pāḷi kể bà cho Phật bú (*thaññaṁ pāyesi*). Kinh không chép lời A-nan xin Phật nhận y; ý ấy chỉ hàm trong việc A-nan nhắc ơn ngay sau ba lần khước từ.
+Lưu ý bản dịch Việt: (1) "cầm **quạt** hầu Phật" — Hán là <span class="han">執拂</span> <span class="hanviet-inline">(chấp phất)</span>, "cầm **phất**" (cây phất trần đuổi ruồi muỗi); (2) "đã **bảo dưỡng** Thế Tôn" — Hán <span class="han">乳養</span> <span class="hanviet-inline">(nhũ dưỡng)</span>, sát chữ là "nuôi bằng sữa", đúng như bản Pāḷi kể Thánh ni cho Phật bú (*thaññaṁ pāyesi*). Kinh không chép lời A-nan xin Phật nhận y; ý ấy chỉ hàm trong việc A-nan nhắc ơn ngay sau ba lần khước từ.
 
 ## Thế Tôn: ơn hai chiều, và món ơn không thể đền
 
-Thế Tôn xác nhận hai lần "Thật sự như vậy" (<span class="han">如是，阿難！如是，阿難！</span> <span class="hanviet-inline">(như thị, A-nan! Như thị, A-nan!)</span>), rồi tự nói vế thứ hai: **Ta cũng đem lại cho bà nhiều lợi ích**. Nhờ Ta mà bà được:
+Thế Tôn xác nhận hai lần "Thật sự như vậy" (<span class="han">如是，阿難！如是，阿難！</span> <span class="hanviet-inline">(như thị, A-nan! Như thị, A-nan!)</span>), rồi tự nói vế thứ hai: **Ta cũng đem lại cho Thánh ni nhiều lợi ích**. Nhờ Ta mà Thánh ni được:
 
 1. **quy y** Phật, Pháp và Chúng Tỳ-kheo;
 2. **không nghi** Ba ngôi Tôn quý (<span class="han">三尊</span> <span class="hanviet-inline">(Tam Tôn)</span>), không nghi Khổ, Tập, Diệt, Đạo;
@@ -110,7 +110,7 @@ Rồi Ngài nâng chuyện riêng thành nguyên tắc chung: ai nhờ một ng�
 | 3 | tín, giới, đa văn, bố thí, trí tuệ | như trên |
 | 4 | lìa sát, trộm, tà dâm, nói dối, rượu | như trên |
 
-Ở đây bản Hán khác bản Pāḷi ở hai chỗ: chính **Thế Tôn** (không phải A-nan) kể ơn của Ngài đối với bà, và có thêm nhóm **năm đức** tín, giới, đa văn, thí, tuệ. Bản Hán cũng nói mạnh hơn: "không đền được ơn" (<span class="han">不得報恩</span> <span class="hanviet-inline">(bất đắc báo ân)</span>), trong khi Pāḷi nói "không dễ đền" (*na suppatikāraṁ*). Bản Việt ghi "vẫn chưa thể đền ơn". Kinh không nói Thế Tôn có nhận y hay không; câu chuyện dừng ở đây và bài giảng chuyển sang bố thí.
+Ở đây bản Hán khác bản Pāḷi ở hai chỗ: chính **Thế Tôn** (không phải A-nan) kể ơn của Ngài đối với Thánh ni, và có thêm nhóm **năm đức** tín, giới, đa văn, thí, tuệ. Bản Hán cũng nói mạnh hơn: "không đền được ơn" (<span class="han">不得報恩</span> <span class="hanviet-inline">(bất đắc báo ân)</span>), trong khi Pāḷi nói "không dễ đền" (*na suppatikāraṁ*). Bản Việt ghi "vẫn chưa thể đền ơn". Kinh không nói Thế Tôn có nhận y hay không; câu chuyện dừng ở đây và bài giảng chuyển sang bố thí.
 
 ## Bảy loại bố thí cho Tăng chúng
 
@@ -370,13 +370,13 @@ Lưu ý bản dịch Việt: câu kết kệ thứ năm "Bố thí như vậy **
 <span class="kinh-cite">MA 180 - T26 0723a05–a06 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma180/vi/tue_sy" target="_blank" rel="noopener">ma180/vi/tue_sy</a>)</span>
 </div></div>
 
-Người nghe được kể tên ở câu kết là Tôn giả A-nan và các Tỳ-kheo; kinh không nhắc lại bà Cù-đàm-di, cũng không nói số phận tấm y.
+Người nghe được kể tên ở câu kết là Tôn giả A-nan và các Tỳ-kheo; kinh không nhắc lại Thánh ni Cù-đàm-di, cũng không nói số phận tấm y.
 
 ## Giải thích
 
-**1. Vì sao Phật không nhận tấm y?** Bản Hán chỉ có một câu: dâng Chúng thì "liền là cúng dường Ta, cũng là cúng dường Chúng". Chú giải Pāḷi của kinh tương đương MN142 (*Papañcasūdanī*, Ps V 67–68) nêu hai lý do: vì **thương mẹ** — ba tác ý của bà (trước khi cho, lúc cho, sau khi cho) đã khởi lên hướng về Phật; nếu khởi thêm hướng về Tăng thì sáu tác ý hợp lại sẽ đem lợi ích lâu dài cho bà; và để **người đời sau kính Tăng**, coi Tăng là chỗ đáng cúng dường, nhờ đó giáo pháp còn lâu. Chú giải cũng bác cách hiểu "cúng Tăng có quả lớn hơn cúng Phật": không có bậc đáng cúng dường nào hơn Phật (Ps V 68). Đây là lời Chú giải Pāḷi, không có trong bản Hán.
+**1. Vì sao Phật không nhận tấm y?** Bản Hán chỉ có một câu: dâng Chúng thì "liền là cúng dường Ta, cũng là cúng dường Chúng". Chú giải Pāḷi của kinh tương đương MN142 (*Papañcasūdanī*, Ps V 67–68) nêu hai lý do: vì **thương mẹ** — ba tác ý của Thánh ni (trước khi cho, lúc cho, sau khi cho) đã khởi lên hướng về Phật; nếu khởi thêm hướng về Tăng thì sáu tác ý hợp lại sẽ đem lợi ích lâu dài cho Thánh ni; và để **người đời sau kính Tăng**, coi Tăng là chỗ đáng cúng dường, nhờ đó giáo pháp còn lâu. Chú giải cũng bác cách hiểu "cúng Tăng có quả lớn hơn cúng Phật": không có bậc đáng cúng dường nào hơn Phật (Ps V 68). Đây là lời Chú giải Pāḷi, không có trong bản Hán.
 
-**2. Ơn dưỡng dục và ơn Pháp.** Tôn giả A-nan nhắc ơn bà nuôi Phật bằng sữa; Thế Tôn đáp "thật như vậy" rồi tự kể ơn ngược lại — đưa bà đến quy y, hết nghi, năm đức, năm điều lìa — và nói ơn ấy cúng dường suốt đời **không đền được**. Đặt cạnh lời Ngài vừa bảo dâng Chúng, người viết hiểu (kinh không nói thẳng): tấm y không phải là cách "trả" món ơn nào; điều Ngài nhắm đến là cách bố thí đem lợi lớn nhất. Chính bản Hán đặt lời kể ơn vào miệng Thế Tôn, nên mạch "A-nan nhắc — Phật đáp" ở đây liền hơn bản Pāḷi; Anālayo cũng nhận xét như vậy (tr. 813, chú thích 276).
+**2. Ơn dưỡng dục và ơn Pháp.** Tôn giả A-nan nhắc ơn Thánh ni nuôi Phật bằng sữa; Thế Tôn đáp "thật như vậy" rồi tự kể ơn ngược lại — đưa Thánh ni đến quy y, hết nghi, năm đức, năm điều lìa — và nói ơn ấy cúng dường suốt đời **không đền được**. Đặt cạnh lời Ngài vừa bảo dâng Chúng, người viết hiểu (kinh không nói thẳng): tấm y không phải là cách "trả" món ơn nào; điều Ngài nhắm đến là cách bố thí đem lợi lớn nhất. Chính bản Hán đặt lời kể ơn vào miệng Thế Tôn, nên mạch "A-nan nhắc — Phật đáp" ở đây liền hơn bản Pāḷi; Anālayo cũng nhận xét như vậy (tr. 813, chú thích 276).
 
 **3. Tinh tấn và chánh kiến làm thước đo.** Bản Hán đo cả người cho lẫn người nhận bằng cùng một bộ chữ: tinh tấn hay không, tu diệu pháp hay ác pháp, **thấy có đời sau, có quả báo** hay không, và nói "có / không có bố thí, quả bố thí". Câu "không có sự bố thí, không có quả báo của sự bố thí" giống vế mở đầu của lời tà kiến phủ nhận nghiệp báo thường gặp trong các kinh; người viết hiểu bản Hán vì thế đặt nặng **chánh kiến về nghiệp** (xem [Nghiệp](/tra-cuu/nghiep/)), còn bản Pāḷi đặt nặng **giới**. Bốn bài kệ đầu cũng nhấn vào niềm tin ấy: "vì tin có nghiệp và quả báo".
 
@@ -397,10 +397,10 @@ MN142 là tương đương **đầy đủ**: cùng nơi chốn, cùng chuyện d
 | Điểm | MA180 (Hán) | MN142 (Pāḷi) |
 |---|---|---|
 | Nơi chốn | Thích-ki-sấu, Gia-tì-la-vệ, vườn Ni-câu-loại | xứ Sakya, Kapilavatthu, vườn Nigrodha — cùng nơi |
-| Tấm y | y mới **sắc vàng, dệt kim tuyến**, "tôi tự làm cho Thế Tôn" | một cặp vải mới, bà **tự kéo sợi, tự dệt** |
+| Tấm y | y mới **sắc vàng, dệt kim tuyến**, "tôi tự làm cho Thế Tôn" | một cặp vải mới, Thánh ni **tự kéo sợi, tự dệt** |
 | Lời Phật | dâng Chúng Tỳ-kheo thì "liền là cúng dường Ta, cũng cúng dường Chúng" | dâng Tăng thì "Ta được cúng dường, và Tăng cũng vậy" |
 | A-nan | **đứng sau Phật cầm phất hầu**, nhắc ơn dưỡng dục | thưa xin Phật nhận, nhắc ơn dưỡng dục |
-| Ai kể ơn Phật đối với bà | **Thế Tôn** tự nói; thêm năm đức tín, giới, đa văn, thí, tuệ | **Ānanda** kể |
+| Ai kể ơn Phật đối với Thánh ni | **Thế Tôn** tự nói; thêm năm đức tín, giới, đa văn, thí, tuệ | **Ānanda** kể |
 | Cách đền ơn không đủ | cúng dường suốt đời: ăn uống, áo chăn, giường chõng, thuốc thang; "không đền được" | 4 lễ nghi + 4 vật dụng; "không dễ đền" |
 | Thứ tự hai danh sách | **7 thí Chúng trước**, 14 thí riêng sau | **14 hạng trước**, 7 cách cúng Tăng sau |
 | Hai hạng phàm phu | tinh tấn / không tinh tấn | giữ giới / ác giới |
@@ -415,10 +415,10 @@ Vài điểm thêm theo Anālayo, *A Comparative Study of the Majjhima-nikāya*,
 
 - **Thứ tự hai danh sách.** MA180 và bản Tây Tạng (trong chú giải *Abhidharmakośabhāṣya* của Śamathadeva) nói bảy thí Chúng trước, mười bốn thí riêng sau; các mảnh Sanskrit, Tocharian, Uighur cũng theo thứ tự ấy; còn MN142, T84 và mảnh Gāndhārī thì ngược lại (tr. 815, chú thích 285).
 - **Tấm y vàng kim tuyến.** T84 nói giống MN142 là y "mới"; MA180, bản Tây Tạng, T202 và T203 nói y dệt chỉ vàng (tr. 811, chú thích 266).
-- **Ai kể ơn Phật.** MA180, T84, bản Tây Tạng, các bộ Luật và các mảnh Gāndhārī, Sanskrit, Tocharian, Uighur đều để Thế Tôn nói việc Ngài đã giúp bà; MA180 thêm năm đức tín, giới, đa văn, thí, tuệ (tr. 813, chú thích 274–276).
+- **Ai kể ơn Phật.** MA180, T84, bản Tây Tạng, các bộ Luật và các mảnh Gāndhārī, Sanskrit, Tocharian, Uighur đều để Thế Tôn nói việc Ngài đã giúp Thánh ni; MA180 thêm năm đức tín, giới, đa văn, thí, tuệ (tr. 813, chú thích 274–276).
 - **Tỳ-kheo đời sau.** T84 và mảnh Gāndhārī không có đoạn này; bản Tây Tạng không nêu phẩm chất đạo đức của các vị ấy; MA180 chỉ nói "không tinh tấn" (tr. 817).
 - **Bài kệ thêm (nô tỳ, bần cùng).** MA180 và bản Tây Tạng thêm một bài kệ khen bố thí của nô tỳ và người nghèo; MA180 cũng khác MN142 ở câu Tôn giả A-nan và chư Tỳ-kheo hoan hỷ (tr. 819, chú thích 300).
-- **Kết của các bản khác.** T84 kết bằng việc bà đem y dâng Chúng Tỳ-kheo; T202 và T203 kể tiếp rằng không vị tỳ-kheo nào dám nhận cho đến khi tỳ-kheo Di-lặc nhận (tr. 812, chú thích 268; tr. 819).
+- **Kết của các bản khác.** T84 kết bằng việc Thánh ni đem y dâng Chúng Tỳ-kheo; T202 và T203 kể tiếp rằng không vị tỳ-kheo nào dám nhận cho đến khi tỳ-kheo Di-lặc nhận (tr. 812, chú thích 268; tr. 819).
 
 Tóm lại, cốt lõi trùng khớp giữa hai bản: chuyện dâng y ba lần, mười bốn hạng người nhận với cùng thang phước, bảy cách thí Tăng, bốn loại thanh tịnh và bài kệ ly dục thí ly dục. Khác nhau ở thứ tự hai danh sách, ở người kể ơn, ở thước đo "tinh tấn và thấy đời sau, quả báo" (Hán) với "giới" (Pāḷi), ở đoạn tỳ-kheo đời sau, và ở bài kệ nô tỳ, bần cùng của bản Hán.
 

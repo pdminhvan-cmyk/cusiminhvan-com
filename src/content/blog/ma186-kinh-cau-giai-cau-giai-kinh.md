@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN47 - Kinh Tư Sát (Vīmaṁsaka Sutta)](/blog/mn47-kinh-tu-sat-vimamsaka/). Bản Pāḷi (Xá-vệ) xếp việc dò xét thành *sáu phép* và nói rõ phép "hữu danh mà không sinh nguy hiểm"; bản Hán (Câu-lâu) gom thành *năm bước*, không có bước hữu danh riêng mà hỏi "nhập thiền vì danh dự, lợi nghĩa hay không".
 
+## Phẩm Song trên site
+
+[MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/) · [MA183 - Kinh Mã Ấp II](/blog/ma183-kinh-ma-ap-ma-ap-kinh/) · [MA184 - Kinh Ngưu Giác Sa-la Lâm](/blog/ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh/) · [MA185 - Kinh Ngưu Giác Sa-la Lâm (2)](/blog/ma185-kinh-nguu-giac-sa-la-lam/) · **MA186 - Kinh Cầu Giải** · [MA187 - Kinh Thuyết Trí](/blog/ma187-kinh-thuyet-tri-thuyet-tri-kinh/) · [MA188 - Kinh A-di-na](/blog/ma188-kinh-a-di-na-a-di-na-kinh/) · [MA189 - Kinh Thánh Đạo](/blog/ma189-kinh-thanh-dao-thanh-dao-kinh/) · [MA190 - Kinh Tiểu Không](/blog/ma190-kinh-tieu-khong-tieu-khong-kinh/) · [MA191 - Kinh Đại Không](/blog/ma191-kinh-dai-khong-dai-khong-kinh/)
+
+Phẩm trước, phẩm Tâm (MA172-181): bắt đầu từ [MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/), kết thúc ở [MA181 - Kinh Đa Giới](/blog/ma181-kinh-da-gioi-da-gioi-kinh/). Phẩm kế tiếp, Đại phẩm (MA192-201): bắt đầu từ [MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc quyển 48, phẩm **Song** (<span class="han">雙品</span> <span class="hanviet-inline">(song phẩm)</span>) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn; cuối kinh ghi <span class="han">求解經第五竟（千一十八字）</span> <span class="hanviet-inline">(cầu giải kinh đệ ngũ cánh (thiên nhất thập bát tự))</span> — "hết Kinh Cầu Giải, bài thứ năm (1.018 chữ)". Nơi thuyết là nước [Câu-lâu (Kuru)](/tra-cuu/kuru/) (<span class="han">拘樓</span>), tại đô ấp [Kiếm-ma-sắt-đàm](/tra-cuu/kammasadhamma/) (<span class="han">劒摩瑟曇</span>, Kammāsadhamma) — cùng vùng đất mà kinh tạng ghi nhận là nơi [Đức Phật](/tra-cuu/duc-phat/) thường giảng những bài pháp thâm sâu.

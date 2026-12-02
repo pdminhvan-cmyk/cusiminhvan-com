@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN32 - Đại Kinh Rừng Sừng Bò (Mahāgosiṅga Sutta)](/blog/mn32-dai-kinh-rung-sung-bo-mahagosinga/). Khác biệt lớn nhất: bản Hán có **bảy** người đáp (thêm Tôn giả Ca-chiên-diên luận A-tỳ-đàm và Tôn giả Mục-kiền-liên nói về thần thông/như ý túc), còn bản Pāḷi chỉ có sáu.
 
+## Phẩm Song trên site
+
+[MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/) · [MA183 - Kinh Mã Ấp II](/blog/ma183-kinh-ma-ap-ma-ap-kinh/) · **MA184 - Kinh Ngưu Giác Sa-la Lâm** · [MA185 - Kinh Ngưu Giác Sa-la Lâm (2)](/blog/ma185-kinh-nguu-giac-sa-la-lam/) · [MA186 - Kinh Cầu Giải](/blog/ma186-kinh-cau-giai-cau-giai-kinh/) · [MA187 - Kinh Thuyết Trí](/blog/ma187-kinh-thuyet-tri-thuyet-tri-kinh/) · [MA188 - Kinh A-di-na](/blog/ma188-kinh-a-di-na-a-di-na-kinh/) · [MA189 - Kinh Thánh Đạo](/blog/ma189-kinh-thanh-dao-thanh-dao-kinh/) · [MA190 - Kinh Tiểu Không](/blog/ma190-kinh-tieu-khong-tieu-khong-kinh/) · [MA191 - Kinh Đại Không](/blog/ma191-kinh-dai-khong-dai-khong-kinh/)
+
+Phẩm trước, phẩm Tâm (MA172-181): bắt đầu từ [MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/), kết thúc ở [MA181 - Kinh Đa Giới](/blog/ma181-kinh-da-gioi-da-gioi-kinh/). Phẩm kế tiếp, Đại phẩm (MA192-201): bắt đầu từ [MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/).
+
 ## Bối cảnh
 
 Kinh được giữ trong Trung A-hàm 184, thuộc phẩm "Song phẩm" (<span class="han">雙品</span>), bản Hán tên <span class="han">牛角娑羅林經</span> — *Ngưu Giác Sa-la Lâm kinh* (âm Hán-Việt do chuyển), do ngài Tăng-già-đề-bà (Saṅghadeva) dịch đời Đông Tấn (397–398), bản Việt của HT. Tuệ Sỹ; cuối kinh ghi **3785 chữ**. Khác với phần lớn các kinh mở đầu bằng thành phố Thế Tôn đi khất thực, kinh này lấy ngay **khu rừng làm duyên khởi**: Phật trú tại Bạt-kì-sấu, trong rừng Ngưu giác sa-la, cùng một số đông Đại đệ tử Thượng tôn danh tiếng — [Xá-lợi-phất](/tra-cuu/sariputta/), [Đại Mục-kiền-liên](/tra-cuu/moggallana/), [Đại Ca-diếp](/tra-cuu/mahakassapa/), [Đại Ca-chiên-diên](/tra-cuu/kaccana/), [A-na-luật-đà](/tra-cuu/anuruddha/), [Ly-việt-đa](/tra-cuu/revata/), [A-nan](/tra-cuu/ananda/) — và các vị ở ngay gần ngôi nhà lá của [Phật](/tra-cuu/duc-phat/).

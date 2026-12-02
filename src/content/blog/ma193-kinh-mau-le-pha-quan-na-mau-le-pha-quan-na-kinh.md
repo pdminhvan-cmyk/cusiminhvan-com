@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN21 - Kinh Ví Dụ Cái Cưa (Kakacūpama Sutta)](/blog/mn21-kinh-vi-du-cai-cua-kakacupama/). Khác lớn nhất: bản Pāḷi dạy riêng Phagguna giữ tâm trong bốn trường hợp (các ni hay chính mình bị chê, bị đánh) và chỉ nói tâm từ; bản Hán không có bốn trường hợp ấy, nhưng rải đủ bốn tâm vô lượng, đổi chỗ hai ảnh dụ sông Hằng và hư không, và kết bằng lời hứa một trong hai quả.
 
+## Đại phẩm (MA192-201) trên site
+
+[MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/) · **MA193 - Kinh Mâu-lê-phá-quần-na** · [MA194 - Kinh Bạt-đà-hòa-lợi](/blog/ma194-kinh-bat-da-hoa-loi-bat-da-hoa-loi-kinh/) · [MA195 - Kinh A-thấp-bối](/blog/ma195-kinh-a-thap-boi-a-thap-boi-kinh/) · [MA196 - Kinh Châu-na](/blog/ma196-kinh-chau-na-chu-na-kinh/) · [MA197 - Kinh Ưu-ba-ly](/blog/ma197-kinh-uu-ba-ly-uu-ba-ly-kinh/) · [MA198 - Kinh Điều Ngự Địa](/blog/ma198-kinh-dieu-ngu-dia-dieu-ngu-dia-kinh/) · [MA199 - Kinh Si Tuệ Địa](/blog/ma199-kinh-si-tue-dia-si-tue-dia-kinh/) · [MA200 - Kinh A-lê-tra](/blog/ma200-kinh-a-le-tra-a-le-tra-kinh/) · [MA201 - Kinh Trà-đế](/blog/ma201-kinh-tra-de-tra-de-kinh/)
+
+Phẩm trước, phẩm Song (MA182-191): bắt đầu từ [MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/), kết thúc ở [MA191 - Kinh Đại Không](/blog/ma191-kinh-dai-khong-dai-khong-kinh/). Phẩm kế tiếp, phẩm Bô-đa-lị (MA202-211): bắt đầu từ [MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/).
+
 ## Bối cảnh
 
 Kinh là bài thứ hai của quyển 50 (<span class="han">牟犁破群那經第二竟</span> <span class="hanviet-inline">(Mâu-lê-phá-quần-na kinh đệ nhị cánh)</span>), thuộc **Đại phẩm** (<span class="han">大品</span>) của Trung A-hàm; cuối kinh ghi kinh dài 3.358 chữ (<span class="han">三千三百五十八字</span> <span class="hanviet-inline">(tam thiên tam bách ngũ thập bát tự)</span>), và đây cũng là bài cuối của quyển 50 (<span class="han">中阿含經卷第五十</span> <span class="hanviet-inline">(Trung A-hàm kinh quyển đệ ngũ thập)</span>; Tuệ Sỹ, chú 13: "Bản Hán, hết quyển 50"). Bản Hán do Cù-đàm Tăng-già-đề-bà (Gautama Saṅghadeva) dịch đời Đông Tấn (397–398). Bản Việt dùng ở đây là của HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) (*Kinh Trung A-hàm*, tập III, có 13 cước chú).

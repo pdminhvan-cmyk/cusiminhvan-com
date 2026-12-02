@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN77 - Đại kinh Sakuludāyin (Mahāsakuludāyi Sutta)](/blog/mn77-dai-kinh-sakaludayin-mahasakuludayi/). Khác lớn nhất: ở MN77 (bản "Đại"), pháp thật thứ năm mở ra **mười chín pháp môn** tu tập (Bốn Niệm xứ, ba mươi bảy phẩm trợ đạo, bốn thiền, các thần thông, lậu tận); bản Hán MA207 **gọn hơn hẳn**, pháp thứ năm chỉ nêu túc mạng trí thông và lậu tận trí thông, không khai triển lộ trình.
 
+## Phẩm Bô-đa-lị trên site
+
+[MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/) · [MA203 - Kinh Bô-đa-lị](/blog/ma203-kinh-bo-da-li-bo-loi-da-kinh/) · [MA204 - Kinh La-ma](/blog/ma204-kinh-la-ma-la-ma-kinh/) · [MA205 - Kinh Ngũ Hạ Phần Kết](/blog/ma205-kinh-ngu-ha-phan-ket-ngu-ha-phan-ket-kinh/) · [MA206 - Kinh Tâm Uế](/blog/ma206-kinh-tam-ue-tam-ue-kinh/) · **MA207 - Kinh Tiễn Mao (1)** · [MA208 - Kinh Tiễn Mao (2)](/blog/ma208-kinh-tien-mao-tien-mao-kinh/) · [MA209 - Kinh Tì-ma-na-tu](/blog/ma209-kinh-ti-ma-na-tu-ti-ma-na-tu-kinh/) · [MA210 - Kinh Tỳ-kheo-ni Pháp Lạc](/blog/ma210-kinh-ty-kheo-ni-phap-lac-phap-lac-ty-kheo-ni-kinh/) · MA211 (chưa có bài)
+
+Phẩm trước, Đại phẩm (MA192-201): bắt đầu từ [MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/), kết thúc ở [MA201 - Kinh Trà-đế](/blog/ma201-kinh-tra-de-tra-de-kinh/). Phẩm kế tiếp, phẩm Lệ (từ MA212): bắt đầu từ [MA212 - Kinh Nhất Thiết Trí](/blog/ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh/).
+
 ## Bối cảnh
 
 Một thời [Đức Phật](/tra-cuu/duc-phat/) trú tại [Rājagaha](/tra-cuu/rajagaha/) (Vương Xá), ở [Trúc Lâm](/tra-cuu/veluvana/) vườn Ca-lan-đà (Kalandaka), cùng chúng đại Tỳ-kheo một ngàn hai trăm năm mươi vị, đang an cư mùa mưa. Buổi sáng, Thế Tôn mang y cầm bát vào thành khất thực; khất thực xong, thu dọn y bát, rửa chân tay, khoác ni-sư-đàn lên vai rồi rẽ sang vườn Dị học trong rừng Khổng Tước (Hán: <span class="han">孔雀林</span> <span class="hanviet-inline">(khổng tước lâm)</span>) — chính là *Moranivāpa*, "chỗ nuôi khổng tước", tương ứng với địa điểm của [bản Pāḷi](/blog/mn77-dai-kinh-sakaludayin-mahasakuludayi/).

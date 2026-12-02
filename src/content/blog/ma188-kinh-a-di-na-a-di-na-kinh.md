@@ -1,0 +1,124 @@
+---
+title: "MA188 - Kinh A-di-na (Trung A-hàm 188)"
+seoTitle: "MA188 - Kinh A-di-na: Biết pháp và phi pháp"
+description: "Phật nói hai chúng pháp và phi pháp, dạy biết pháp và nghĩa. Tôn giả A-nan giảng rộng: tà kiến là phi pháp, chánh kiến là pháp. Trung A-hàm 188."
+pubDate: 2026-12-01T18:15:00-06:00
+category: "kinh-dien"
+subcategory: "trung-a-ham"
+tags: ["trung-a-ham", "ma188", "pham-song", "han-tang", "chanh-kien", "phap-va-phi-phap", "ananda", "a-di-na"]
+work: "Madhyama Āgama (Trung A-hàm 中阿含), T26 - kinh số 188"
+heroImage: "/images/posts/ma188-hero-v1.webp"
+heroAlt: "Một vị Tăng lớn tiếng giữa sân chùa, các chú tiểu đứng nhìn - Kinh A-di-na, Trung A-hàm 188"
+faq:
+  - { q: "Kinh A-di-na (MA188) nói về điều gì?", a: "Du sĩ A-di-na kể thầy mình là Sa-môn Man-đầu tự cho là biết hết mà vẫn lầm đường. Phật nhân đó nói hai chúng pháp và phi pháp, dạy các Tỳ-kheo biết pháp, phi pháp, nghĩa, phi nghĩa rồi học như pháp, như nghĩa." }
+  - { q: "Tôn giả A-nan giảng rộng lời Phật thế nào?", a: "Tôn giả A-nan nói tà kiến là phi pháp, chánh kiến là pháp; cái gì do tà kiến sinh ra vô lượng pháp ác bất thiện là phi nghĩa, do chánh kiến sinh ra vô lượng pháp thiện là nghĩa; và cứ thế cho đến tà trí, chánh trí." }
+  - { q: "Vì sao Tôn giả A-nan nói ví dụ người tìm lõi cây?", a: "Các Tỳ-kheo bỏ Phật đang còn đó mà đến hỏi Tôn giả, giống người vào rừng tìm lõi cây mà chỉ chạm cành lá. Tôn giả khuyên họ hỏi thẳng Thế Tôn, rồi khi được thỉnh lần nữa mới giảng." }
+  - { q: "MA188 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA188 tương đương AN 10.116 (Ajitasutta) và AN 10.115. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
+source: "CBETA T26 (Trung A-hàm), quyển 49, kinh số 188 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** <span class="han">阿夷那經</span> <span class="hanviet-inline">(a di na (nả) kinh)</span> (*Kinh A-di-na*). Du sĩ A-di-na kể thầy mình tự cho là biết hết mà vẫn đi lạc đường. Phật nói có hai chúng, chúng pháp và chúng phi pháp, rồi dạy các Tỳ-kheo biết pháp, phi pháp, nghĩa, phi nghĩa. Tôn giả A-nan giảng rộng ý ấy và được Phật khen.
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi AN 10.116 (Ajitasutta) và AN 10.115. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
+
+## Phẩm Song trên site
+
+[MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/) · [MA183 - Kinh Mã Ấp II](/blog/ma183-kinh-ma-ap-ma-ap-kinh/) · [MA184 - Kinh Ngưu Giác Sa-la Lâm](/blog/ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh/) · [MA185 - Kinh Ngưu Giác Sa-la Lâm (2)](/blog/ma185-kinh-nguu-giac-sa-la-lam/) · [MA186 - Kinh Cầu Giải](/blog/ma186-kinh-cau-giai-cau-giai-kinh/) · [MA187 - Kinh Thuyết Trí](/blog/ma187-kinh-thuyet-tri-thuyet-tri-kinh/) · **MA188 - Kinh A-di-na** · [MA189 - Kinh Thánh Đạo](/blog/ma189-kinh-thanh-dao-thanh-dao-kinh/) · [MA190 - Kinh Tiểu Không](/blog/ma190-kinh-tieu-khong-tieu-khong-kinh/) · [MA191 - Kinh Đại Không](/blog/ma191-kinh-dai-khong-dai-khong-kinh/)
+
+Phẩm trước, phẩm Tâm (MA172-181): bắt đầu từ [MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/), kết thúc ở [MA181 - Kinh Đa Giới](/blog/ma181-kinh-da-gioi-da-gioi-kinh/). Phẩm kế tiếp, Đại phẩm (MA192-201): bắt đầu từ [MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/).
+
+## Bối cảnh
+
+Phật ở nước Xá-vệ, Đông viên, giảng đường Lộc tử mẫu. Buổi chiều Ngài đi kinh hành trong bóng mát giảng đường và giảng pháp cho các Tỳ-kheo. Du sĩ A-di-na, đệ tử Sa-môn Man-đầu, đến đi kinh hành theo. Kinh thuộc phẩm <span class="han">雙品</span> <span class="hanviet-inline">(song phẩm)</span>. CBETA ghi cuối kinh <span class="han">阿夷那經第二竟</span> <span class="hanviet-inline">(a di na (nả) kinh đệ nhị cánh)</span>, 1.828 chữ.
+
+Bản Việt là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) trên SuttaCentral. Đoạn A-di-na kể các lần thầy mình lầm đường bài chỉ tóm lại, không trích.
+
+## Câu hỏi về Sa-môn Man-đầu
+
+<div class="kinh"><div class="kinh-head">Thế Tôn hỏi A-di-na - MA 188</div><div class="kinh-body">
+<p class="han">世尊迴顧問曰：「阿夷那！沙門蠻頭實思五百思。若有異沙門、梵志一切知、一切見者，自稱我有無餘、知無餘，見彼有過、自稱有過。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn hồi cố vấn viết: “A di na (nả)! Sa-môn man đầu thật tư (tai, tứ) ngũ bách tư. Nhược hữu dị Sa-môn, Phạm-chí nhất thiết tri, nhất thiết kiến (hiện) giả, tự xưng (xứng) ngã hữu vô dư, tri vô dư, kiến bỉ hữu quá, tự xưng hữu quá. ”</p>
+<p class="viet">Đức Thế Tôn quay lại hỏi rằng:</p>
+<p class="viet">“Dị học A-di-na, Sa-môn Man-đầu có thật sự tư duy với năm trăm tư duy? Nếu có Dị học, Sa-môn, Bà-la-môn nào là vị nhất thiết tri, nhất thiết kiến, tự cho là ‘Ta biết không sót cái gì’, nhưng nếu có lầm lẫn thì cũng phải tự nhận là lầm lẫn chăng?”</p>
+<span class="kinh-cite">MA 188 - T26 0734b07–b10 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma188/vi/tue_sy" target="_blank" rel="noopener">ma188/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_049" target="_blank" rel="noopener">CBETA T0026_049</a></span>
+</div></div>
+
+A-di-na đáp rằng thầy mình nói lúc nào cũng biết thấy không chướng ngại, nhưng vẫn có lúc gặp voi dữ, ngựa dữ, sa xuống hố, phải hỏi đường hỏi tên, rồi tự nhận là đi lộn đường.
+
+## Hai chúng: pháp và phi pháp
+
+<div class="kinh"><div class="kinh-head">Chúng pháp và chúng phi pháp - MA 188</div><div class="kinh-body">
+<p class="han">佛復告曰：「凡有二眾，一曰法眾，二曰非法眾。何者非法眾？或有一行非法說非法，彼眾亦行非法說非法，彼非法人住非法眾前，自已所知，而虛妄言，不是真實，顯示分別，施設其行，流布次第說法，欲斷他意弊惡，難詰不可說也。於正法、律中，不可稱立自已所知，彼非法人住非法眾前，自稱我有智慧普知，於中若有如是說智慧事者，是謂非法眾。何者法眾？或有一行法說法，彼眾亦行法說法，彼法人住法眾前，自已所知，不虛妄言，是真是實，顯示分別，施設其行，流布次第說，欲斷他意弊惡，難詰則可說也。於正法中而可稱立自已所知，彼法人住法眾前，自稱我有智慧普知，於中若有如是說智慧事者，是謂法眾。是故汝等當知法、非法，義與非義，知法、非法，義、非義已，汝等當學如法如義。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật phục (phúc) cáo viết: “Phàm hữu nhị chúng, nhất viết pháp chúng, nhị viết phi pháp chúng. Hà giả phi pháp chúng? Hoặc hữu nhất hành (hạnh, hàng, hạng) phi pháp thuyết (duyệt, thuế) phi pháp, bỉ chúng diệc hành phi pháp thuyết phi pháp, bỉ phi pháp nhân trụ phi pháp chúng tiền, tự dĩ sở tri, nhi hư vọng ngôn, bất thị chân thật, hiển thị phân (phận) biệt, thí (thi, dị, thỉ) thiết kỳ hành, lưu bố thứ đệ thuyết pháp, dục đoạn tha ý tệ ác (ố, ô), nan (nạn) cật bất khả thuyết dã. Ư chính pháp, luật trung (trúng), bất khả xưng (xứng) lập tự dĩ sở tri, bỉ phi pháp nhân trụ phi pháp chúng tiền, tự xưng ngã hữu trí tuệ phổ tri, ư trung nhược hữu như thị thuyết trí tuệ sự giả, thị vị phi pháp chúng. Hà giả pháp chúng? Hoặc hữu nhất hành pháp thuyết pháp, bỉ chúng diệc hành pháp thuyết pháp, bỉ pháp nhân trụ pháp chúng tiền, tự dĩ sở tri, bất hư vọng ngôn, thị chân thị thật, hiển thị phân biệt, thí thiết kỳ hành, lưu bố thứ đệ thuyết, dục đoạn tha ý tệ ác, nan cật tắc khả thuyết dã. Ư chính pháp trung nhi khả xưng lập tự dĩ sở tri, bỉ pháp nhân trụ pháp chúng tiền, tự xưng ngã hữu trí tuệ phổ tri, ư trung nhược hữu như thị thuyết trí tuệ sự giả, thị vị pháp chúng. Thị cố nhữ đẳng đương (đáng) tri pháp, phi pháp, nghĩa dữ phi nghĩa, tri pháp, phi pháp, nghĩa, phi nghĩa dĩ, nhữ đẳng đương học như pháp như nghĩa. ”</p>
+<p class="viet">“Có hai chúng, một là chúng pháp, hai là chúng phi pháp.</p>
+<p class="viet">“Sao gọi là chúng phi pháp? Hoặc có người làm việc phi pháp, nói lời phi pháp và chúng ấy cũng làm việc phi pháp, nói lời phi pháp. Người phi pháp ấy đứng đầu trong chúng phi pháp, theo những điều chính mình đã biết, nhưng lại bằng những lời hư vọng, không chân thật mà hiển thị, phân biệt, quy định hành vi, lưu bố, tuần tự thuyết pháp, muốn đoạn trừ sự xấu xa trong tâm ý người khác, bị cật vấn thì không thể trả lời được. Đối với trong Chánh pháp luật không thể xứng lập những điều chính mình đã biết. Nhưng người phi pháp đứng đầu trong chúng phi pháp, tự cho là ‘Ta có trí tuệ, hiểu biết tất cả.’ Ở nơi nào mà sự kiện trí tuệ được nói đến như vậy, ở đó được gọi là chúng phi pháp.</p>
+<p class="viet">“Sao gọi là chúng pháp? Hoặc có người làm đúng pháp, nói như pháp và chúng ấy cũng làm đúng pháp, nói như pháp. Người đúng pháp ấy đứng đầu trong chúng pháp, theo những điều chính mình đã biết, không bằng những lời hư vọng mà bằng sự chắc thật, hiển thị, phân biệt, quy định hành vi, lưu bố, tuần tự thuyết pháp, muốn đoạn trừ sự xấu xa trong tâm ý người khác, khi bị cật vấn thì có thể trả lời được, đối với Chánh pháp luật có thể xứng lập những điều chính mình đã biết, và người ấy đứng đầu trong chúng pháp, tự cho là ta có trí tuệ, hiểu biết tất cả.’ Ở nơi nào mà sự kiện trí tuệ được nói đến như vậy, ở đó được gọi là chúng pháp.</p>
+<p class="viet">“Cho nên, các ngươi nên biết pháp và phi pháp, nghĩa và phi nghĩa. Sau khi đã chứng biết pháp và phi pháp, nghĩa và phi nghĩa rồi, các ngươi nên học pháp như thật và nghĩa như thật.”</p>
+<span class="kinh-cite">MA 188 - T26 0734c10–c26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma188/vi/tue_sy" target="_blank" rel="noopener">ma188/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_049" target="_blank" rel="noopener">CBETA T0026_049</a></span>
+</div></div>
+
+## Ví dụ người tìm lõi cây
+
+<div class="kinh"><div class="kinh-head">Tôn giả A-nan nói ví dụ - MA 188</div><div class="kinh-body">
+<p class="han">尊者阿難告曰：「諸賢！聽我說喻，慧者聞喻則解其義。諸賢！猶如有人欲得求實，為求實故，持斧入林，彼見大樹成根、莖、節、枝、葉、華、實，彼人不觸根、莖、節、實，但觸枝、葉。諸賢所說亦復如是。世尊現在，捨來就我而問此義。所以者何？諸賢！當知世尊是眼、是智、是義、是法、法主、法將，說真諦義，現一切義由彼世尊，諸賢應往詣世尊所而問此義：『世尊！此云何？此何義？』如世尊說者，諸賢等當善受持。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan cáo viết: “Chư hiền! Thính ngã thuyết (duyệt, thuế) dụ, tuệ giả văn dụ tắc giải (giới, giái) kỳ nghĩa. Chư hiền! Do như hữu nhân dục đắc cầu thật, vi (vy, vị) cầu thật cố, trì phủ nhập lâm, bỉ kiến (hiện) đại thụ thành căn, hành, tiết, chi, diệp, hoa, thật, bỉ nhân bất xúc căn, hành, tiết, thật, đãn xúc chi, diệp. Chư hiền sở thuyết diệc phục (phúc) như thị. Thế Tôn hiện tại, xả lai tựu ngã nhi vấn thử nghĩa. Sở dĩ giả hà? Chư hiền! Đương (đáng) tri Thế Tôn thị nhãn, thị trí, thị nghĩa, thị pháp, pháp chủ, pháp tương (thương, tướng), thuyết chân đế nghĩa, hiện nhất thiết nghĩa do bỉ Thế Tôn, chư hiền ưng (ứng) vãng nghệ Thế Tôn sở nhi vấn thử nghĩa: ‘Thế Tôn! Thử vân hà? Thử hà nghĩa? ’như Thế Tôn thuyết giả, chư hiền đẳng đương thiện thọ trì. ”</p>
+<p class="viet">“Này chư Hiền, hãy lắng nghe tôi nói ví dụ. Người có trí sau khi nghe ví dụ thì sẽ hiểu rõ ý nghĩa:</p>
+<p class="viet">“Này chư Hiền, ví như có người muốn tìm lõi cây; vì muốn tìm lõi cây nên xách búa vào rừng. Người ấy thấy một gốc cây to, đã đầy đủ rễ, thân, đốt, cành, lá, hoa và lõi. Người ấy không đụng đến rễ, thân, đốt, lõi, mà chỉ đụng đến cành, lá. Những điều mà chư Hiền nói cũng giống như vậy. Đức Thế Tôn đang còn đó, sao chư Hiền lại bỏ đi mà tìm đến tôi để hỏi ý nghĩa này? Vì sao vậy? Chư Hiền nên biết,Thế Tôn là Con Mắt, là Trí, là Nghĩa, là Pháp, là Pháp chủ, là Pháp tướng, là Bậc nói nghĩa Chân đế. Mọi cứu cánh được chỉ bày do bởi Thế Tôn ấy. Chư Hiền nên đến chỗ Đức Thế Tôn mà hỏi ý nghĩa này, ‘Bạch Thế Tôn, điều này là thế nào? Điều này có ý nghĩa gì?’ Đúng như những lời Thế Tôn nói, chư Hiền hãy khéo léo thọ trì.”</p>
+<span class="kinh-cite">MA 188 - T26 0735a17–a26 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma188/vi/tue_sy" target="_blank" rel="noopener">ma188/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_049" target="_blank" rel="noopener">CBETA T0026_049</a></span>
+</div></div>
+
+## Tôn giả A-nan giảng rộng
+
+<div class="kinh"><div class="kinh-head">Tà kiến, chánh kiến - MA 188</div><div class="kinh-body">
+<p class="han">尊者阿難告諸比丘：「諸賢等！共聽我所說。諸賢！邪見非法，正見是法。若有因邪見生無量惡不善法者，是謂非義；若因正見生無量善法者，是謂是義。諸賢！乃至邪智非法，正智是法，若因邪智生無量惡不善法者，是謂非義；若因正智生無量善法者，是謂是義。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan cáo chư Tỳ-kheo: “Chư hiền đẳng! Cộng thính ngã sở thuyết (duyệt, thuế). Chư hiền! Tà kiến (hiện) phi pháp, chính kiến thị pháp. Nhược hữu nhân tà kiến sinh vô lượng (lương) ác (ố, ô) bất thiện pháp giả, thị vị phi nghĩa; nhược nhân chính kiến sinh vô lượng thiện pháp giả, thị vị thị nghĩa. Chư hiền! Nãi chí tà trí phi pháp, chính trí thị pháp, nhược nhân tà trí sinh vô lượng ác bất thiện pháp giả, thị vị phi nghĩa; nhược nhân chính trí sinh vô lượng thiện pháp giả, thị vị thị nghĩa.</p>
+<p class="viet">“Này chư Hiền, vậy hãy cùng nghe tôi nói.</p>
+<p class="viet">“Này chư Hiền, tà kiến là phi pháp, chánh kiến là pháp. Nếu điều nào nhân bởi tà kiến mà sanh ra vô lượng pháp ác bất thiện, đó gọi là phi nghĩa. Nếu nhân bởi chánh kiến mà sanh ra vô lượng pháp thiện, đó gọi là nghĩa.</p>
+<p class="viet">“Này chư Hiền, cho đến tà trí là phi pháp, chánh trí là pháp. Nếu nhân bởi tà trí mà sanh ra vô lượng pháp ác bất thiện, đó gọi là phi nghĩa. Nếu nhân bởi chánh trí mà sanh ra vô lượng pháp thiện, đó gọi là nghĩa.</p>
+<span class="kinh-cite">MA 188 - T26 0735b03–b09 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma188/vi/tue_sy" target="_blank" rel="noopener">ma188/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_049" target="_blank" rel="noopener">CBETA T0026_049</a></span>
+</div></div>
+
+## Phật khen ngợi
+
+<div class="kinh"><div class="kinh-head">Thế Tôn ấn chứng - MA 188</div><div class="kinh-body">
+<p class="han">世尊聞已，歎曰：「善哉！善哉！我弟子中有眼、有智、有法、有義。所以者何？謂師為弟子略說此義，不廣分別，彼弟子以此句、以此文而廣說之。如阿難所說，汝等應當如是受持。所以者何？以說觀義應如是也。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thế Tôn văn dĩ, thán viết: “Thiện tai! Thiện tai! Ngã đệ tử trung (trúng) hữu nhãn, hữu trí, hữu pháp, hữu nghĩa. Sở dĩ giả hà? Vị sư vi (vy, vị) đệ tử lược thuyết (duyệt, thuế) thử nghĩa, bất quảng phân (phận) biệt, bỉ đệ tử dĩ thử cú, dĩ thử văn nhi quảng thuyết chi. Như A-nan sở thuyết, nhữ đẳng ưng (ứng) đương (đáng) như thị thọ trì. Sở dĩ giả hà? Dĩ thuyết quán (quan) nghĩa ưng như thị dã. ”</p>
+<p class="viet">Đức Thế Tôn nghe xong, khen rằng:</p>
+<p class="viet">“Lành thay! Lành thay! Trong hàng đệ tử của Ta có những vị có Mắt, có Trí, có Pháp, có Nghĩa. Vì sao vậy? Vì Tôn sư nói ý nghĩa này cho đệ tử một cách vắn tắt mà không phân biệt rộng rãi, đệ tử ấy bằng câu ấy, bằng văn ấy mà diễn rộng ra.</p>
+<p class="viet">“Đúng như những gì A-nan nói, các ngươi hãy như vậy mà thọ trì. Vì sao vậy? —Vì thuyết quán nghĩa phải như vậy.”</p>
+<span class="kinh-cite">MA 188 - T26 0735b20–b25 · Việt: HT. Thích Tuệ Sỹ (<a href="https://suttacentral.net/ma188/vi/tue_sy" target="_blank" rel="noopener">ma188/vi/tue_sy</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0026_049" target="_blank" rel="noopener">CBETA T0026_049</a></span>
+</div></div>
+
+## Giải thích
+
+**1. Tự xưng biết hết mà vẫn lạc đường.** Phật không bác A-di-na bằng lý luận. Ngài để chính người đệ tử kể ra các lần thầy mình gặp nạn, phải hỏi đường, đi lộn nhà. Một người tự xưng biết thấy tất cả mà phải nhận lầm như vậy thì lời tự xưng đã tự lộ.
+
+**2. Chúng pháp khác chúng phi pháp ở chỗ nào.** Cả hai người đứng đầu đều tự cho mình có trí tuệ. Khác nhau là một bên nói điều hư vọng, bị hỏi vặn thì không đáp được; bên kia nói điều chân thật, bị hỏi vặn vẫn đáp được và đứng vững trong [chánh pháp](/tra-cuu/chanh-phap/). Lời dạy chốt lại: biết pháp, phi pháp, nghĩa, phi nghĩa rồi học như pháp, như nghĩa.
+
+**3. Ví dụ lõi cây.** [Tôn giả A-nan](/tra-cuu/ananda/) không vội nhận lời giảng. Ngài nhắc rằng Thế Tôn mới là con mắt, là trí, là pháp chủ; bỏ Phật mà hỏi đệ tử chẳng khác vào rừng tìm lõi mà chỉ chạm cành lá. Chỉ khi các Tỳ-kheo thỉnh lần nữa, Tôn giả mới giảng, và dặn họ đem trình lại Phật.
+
+**4. Pháp và nghĩa theo Tôn giả A-nan.** Tà kiến là phi pháp, [chánh kiến](/tra-cuu/chanh-kien/) là pháp; điều gì do tà kiến sinh ra vô lượng pháp ác bất thiện là phi nghĩa, do chánh kiến sinh ra vô lượng pháp thiện là nghĩa. Lời giảng đi qua các chi cho đến tà trí và chánh trí, tức là theo khuôn [Bát chánh đạo](/tra-cuu/bat-chanh-dao/) mở rộng mà [MA189 Kinh Thánh Đạo](/blog/ma189-kinh-thanh-dao-thanh-dao-kinh/) cùng phẩm trình bày chi tiết. Phật nghe lại và khen trong hàng đệ tử có người có mắt, có trí, có pháp, có nghĩa.
+
+## Đối chiếu các tạng
+
+- **Theo SuttaCentral:** /api/parallels ghi AN 10.116 (Ajitasutta) và AN 10.115. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
+
+## Tra cứu trong bài
+
+- **Khái niệm:** [Chánh kiến](/tra-cuu/chanh-kien/) · [Chánh pháp](/tra-cuu/chanh-phap/) · [Bát chánh đạo](/tra-cuu/bat-chanh-dao/) · [Tri kiến](/tra-cuu/tri-kien/)
+- **Nhân vật:** [Tôn giả A-nan](/tra-cuu/ananda/)
+- **Kinh liên quan:** [MA189 - Kinh Thánh Đạo](/blog/ma189-kinh-thanh-dao-thanh-dao-kinh/) · [MA187 - Kinh Thuyết Trí](/blog/ma187-kinh-thuyet-tri-thuyet-tri-kinh/) · [MA186 - Kinh Cầu Giải](/blog/ma186-kinh-cau-giai-cau-giai-kinh/)
+- **Dịch giả:** [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/)
+- **Mục lục:** [Trung A-hàm](/trung-a-ham/)
+
+<!-- coverage: mở đầu (tóm), câu hỏi Man-đầu (trích), lời A-di-na kể lầm lẫn (tóm), Phật hỏi ba lần (tóm), hai chúng (trích), các Tỳ-kheo tìm A-nan (tóm), ví dụ lõi cây (trích), A-nan giảng (trích), trình Phật (tóm), Phật khen (trích) -->
+
+<!-- da-soat: ANH-CANH=hero ghép từ kho scene-pool, không tạo ảnh mới; ANH-SO-DO=cấm vẽ bằng Pillow -->
+
+## Nguồn tham khảo
+
+- Hán: Trung A-hàm, T26, quyển 49, kinh số 188: [CBETA T0026_049](https://cbetaonline.dila.edu.tw/zh/T0026_049)
+- Việt: HT. Thích Tuệ Sỹ dịch, [suttacentral.net/ma188/vi/tue_sy](https://suttacentral.net/ma188/vi/tue_sy)
+- Danh mục kinh tương đương: [suttacentral.net/ma188](https://suttacentral.net/ma188)
+- Âm Hán-Việt trong bài chuyển bằng bảng chữ của site (nguồn chính hvdic.thivien.net); chữ nhiều âm ghi kèm các âm khác trong ngoặc.

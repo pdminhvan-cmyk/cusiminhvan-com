@@ -10,9 +10,9 @@ work: "Madhyama Āgama (Trung A-hàm 中阿含), T26 - kinh số 116"
 heroImage: "/images/posts/ma116-hero-v1.webp"
 heroAlt: "Người xuất gia rời nhà theo Phật - Kinh Cù-đàm-di, Trung A-hàm 116"
 faq:
-  - { q: "Kinh Cù-đàm-di kể chuyện gì?", a: "Cù-đàm-di Đại Ái ba lần xin cho nữ nhân được xuất gia và đều bị Phật ngăn. Tôn giả A-nan thưa thay. Phật chế tám pháp tôn sư; Cù-đàm-di Đại Ái nhận lãnh suốt đời và thọ Cụ túc, làm tỳ-kheo-ni." }
-  - { q: "Tôn giả A-nan nhắc ơn gì của Cù-đàm-di Đại Ái?", a: "Sau khi thân mẫu Thế Tôn mất, Cù-đàm-di Đại Ái đã nuôi dưỡng Thế Tôn. Phật nhận đúng như vậy và nói Ngài cũng đã đem lại cho bà nhiều lợi ích: quy y Tam bảo, không nghi Tứ đế, giữ năm giới." }
-  - { q: "Bà dùng ví dụ gì khi nhận tám pháp?", a: "Như thiếu nữ đã tắm gội trang sức, được người tặng tràng hoa thì vui mừng, hai tay nhận lấy cài lên đầu. Bà nói sẽ suốt đời nhận lãnh phụng trì tám pháp như vậy." }
+  - { q: "Kinh Cù-đàm-di kể chuyện gì?", a: "Thánh ni Ma-ha Ba-xà-ba-đề (Cù-đàm-di Đại Ái Đạo) ba lần xin cho nữ nhân được xuất gia và đều bị Phật ngăn. Tôn giả A-nan thưa thay. Phật chế tám pháp tôn sư; Thánh ni nhận lãnh suốt đời và thọ Cụ túc, làm tỳ-kheo-ni." }
+  - { q: "Tôn giả A-nan nhắc ơn gì của Thánh ni?", a: "Sau khi thân mẫu Thế Tôn mất, Thánh ni đã nuôi dưỡng Thế Tôn. Phật nhận đúng như vậy và nói Ngài cũng đã đem lại cho Thánh ni nhiều lợi ích: quy y Tam bảo, không nghi Tứ đế, giữ năm giới." }
+  - { q: "Thánh ni dùng ví dụ gì khi nhận tám pháp?", a: "Như thiếu nữ đã tắm gội trang sức, được người tặng tràng hoa thì vui mừng, hai tay nhận lấy cài lên đầu. Thánh ni nói sẽ suốt đời nhận lãnh phụng trì tám pháp như vậy." }
   - { q: "MA116 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral: AN8.51 (Tăng Chi Bộ), T60 và nhiều bản trong các bộ luật Hán, Phạn, Pali. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 28, kinh số 116 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
@@ -130,9 +130,9 @@ Kinh kể thêm hai lần xin nữa, lần thứ ba ở tinh xá Na-ma-đề Ki�
 
 ## Giải thích
 
-**1. Ba lần xin, một lần thưa.** Bà Cù-đàm-di Đại Ái xin ba lần, theo Phật từ Ca-duy-la-vệ đến Na-ma-đề. Tôn giả A-nan thấy bà đứng ngoài cửa khóc nên vào thưa thay. Lý lẽ Tôn giả nêu là ơn nuôi dưỡng; Phật đáp rằng Ngài cũng đã đem lại cho bà lợi ích lớn hơn: quy y Tam bảo, không nghi [Tứ đế](/tra-cuu/tu-dieu-de/), giữ năm giới.
+**1. Ba lần xin, một lần thưa.** Thánh ni Cù-đàm-di Đại Ái xin ba lần, theo Phật từ Ca-duy-la-vệ đến Na-ma-đề. Tôn giả A-nan thấy Thánh ni đứng ngoài cửa khóc nên vào thưa thay. Lý lẽ Tôn giả nêu là ơn nuôi dưỡng; Phật đáp rằng Ngài cũng đã đem lại cho Thánh ni lợi ích lớn hơn: quy y Tam bảo, không nghi [Tứ đế](/tra-cuu/tu-dieu-de/), giữ năm giới.
 
-**2. Tám pháp như bờ đập.** Phật ví tám pháp như người đánh cá đắp đập chỗ nước sâu, giữ nước không cho chảy ra. Đây là nguồn gốc của ni đoàn ([tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)) theo bản Trung A-hàm. Về sau, khi bà xin cho các tỳ-kheo trẻ đảnh lễ các tỳ-kheo-ni trưởng lão, Phật không chấp nhận.
+**2. Tám pháp như bờ đập.** Phật ví tám pháp như người đánh cá đắp đập chỗ nước sâu, giữ nước không cho chảy ra. Đây là nguồn gốc của ni đoàn ([tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)) theo bản Trung A-hàm. Về sau, khi Thánh ni xin cho các tỳ-kheo trẻ đảnh lễ các tỳ-kheo-ni trưởng lão, Phật không chấp nhận.
 
 **3. Kết phẩm Lâm.** MA116 là kinh thứ mười, kinh cuối của phẩm Lâm. Phẩm kế tiếp, Đại phẩm, mở đầu bằng [MA117 Kinh Nhu Nhuyến](/blog/ma117-kinh-nhu-nhuyen-nhu-nhuyen-kinh/).
 

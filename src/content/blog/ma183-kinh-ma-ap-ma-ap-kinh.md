@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN40 - Tiểu Kinh Xóm Ngựa (Cūḷaassapura Sutta)](/blog/mn40-tieu-kinh-xom-ngua-culaassapura/). Khác lớn nhất: bản Hán chốt bằng lối định nghĩa **bốn danh hiệu** Sa-môn – Bà-la-môn – Thánh – Tịnh dục (gắn với ẩn dụ ao tắm), còn bản Pāḷi dừng ở "Sa-môn nhờ đoạn tận lậu hoặc" và dùng ẩn dụ vũ khí tẩm độc *mataja* thay cho cái búa.
 
+## Phẩm Song trên site
+
+[MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/) · **MA183 - Kinh Mã Ấp II** · [MA184 - Kinh Ngưu Giác Sa-la Lâm](/blog/ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh/) · [MA185 - Kinh Ngưu Giác Sa-la Lâm (2)](/blog/ma185-kinh-nguu-giac-sa-la-lam/) · [MA186 - Kinh Cầu Giải](/blog/ma186-kinh-cau-giai-cau-giai-kinh/) · [MA187 - Kinh Thuyết Trí](/blog/ma187-kinh-thuyet-tri-thuyet-tri-kinh/) · [MA188 - Kinh A-di-na](/blog/ma188-kinh-a-di-na-a-di-na-kinh/) · [MA189 - Kinh Thánh Đạo](/blog/ma189-kinh-thanh-dao-thanh-dao-kinh/) · [MA190 - Kinh Tiểu Không](/blog/ma190-kinh-tieu-khong-tieu-khong-kinh/) · [MA191 - Kinh Đại Không](/blog/ma191-kinh-dai-khong-dai-khong-kinh/)
+
+Phẩm trước, phẩm Tâm (MA172-181): bắt đầu từ [MA172 - Kinh Tâm](/blog/ma172-kinh-tam-tam-kinh/), kết thúc ở [MA181 - Kinh Đa Giới](/blog/ma181-kinh-da-gioi-da-gioi-kinh/). Phẩm kế tiếp, Đại phẩm (MA192-201): bắt đầu từ [MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/).
+
 ## Bối cảnh
 
 Một thời [Đức Phật](/tra-cuu/duc-phat/) trú tại nước Ương-kị (Aṅga), cùng đại chúng Tỳ-kheo đi đến **Mã ấp** (<span class="han">馬邑</span> — "xóm Ngựa"), ngụ tại **Mã lâm tự** (<span class="han">馬林寺</span>). Đây là bài <span class="han">馬邑經</span> <span class="hanviet-inline">(Mã Ấp kinh)</span> thứ hai trong bộ (Kinh Mã Ấp II), do Tăng-già-đề-bà (Saṅghadeva) dịch sang Hán đời Đông Tấn. Mở đầu, Thế Tôn gọi các Tỳ-kheo rồi lấy chính cái tên mà người đời đặt cho họ — <span class="han">沙門</span>, [Sa-môn](/tra-cuu/sa-mon/) — làm điểm khởi.

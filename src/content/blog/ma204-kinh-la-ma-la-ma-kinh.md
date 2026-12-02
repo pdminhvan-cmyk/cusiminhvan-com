@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN26 - Kinh Thánh Cầu (Pāsarāsi Sutta)](/blog/mn26-kinh-thanh-cau-pasarasi/). Khác lớn nhất: bản Hán **không** có cảnh Phạm thiên Sahampati thỉnh pháp, ví dụ ba hạng hoa sen và kệ "cửa bất tử" — đi thẳng từ thành đạo sang việc chọn người để độ; phần cuối cũng chỉ dừng ở Tứ thiền và Lậu tận trí, không khai triển đủ chín bậc thiền chứng như bản Pāḷi.
 
+## Phẩm Bô-đa-lị trên site
+
+[MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/) · [MA203 - Kinh Bô-đa-lị](/blog/ma203-kinh-bo-da-li-bo-loi-da-kinh/) · **MA204 - Kinh La-ma** · [MA205 - Kinh Ngũ Hạ Phần Kết](/blog/ma205-kinh-ngu-ha-phan-ket-ngu-ha-phan-ket-kinh/) · [MA206 - Kinh Tâm Uế](/blog/ma206-kinh-tam-ue-tam-ue-kinh/) · [MA207 - Kinh Tiễn Mao (1)](/blog/ma207-kinh-tien-mao-tien-mao-kinh/) · [MA208 - Kinh Tiễn Mao (2)](/blog/ma208-kinh-tien-mao-tien-mao-kinh/) · [MA209 - Kinh Tì-ma-na-tu](/blog/ma209-kinh-ti-ma-na-tu-ti-ma-na-tu-kinh/) · [MA210 - Kinh Tỳ-kheo-ni Pháp Lạc](/blog/ma210-kinh-ty-kheo-ni-phap-lac-phap-lac-ty-kheo-ni-kinh/) · MA211 (chưa có bài)
+
+Phẩm trước, Đại phẩm (MA192-201): bắt đầu từ [MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/), kết thúc ở [MA201 - Kinh Trà-đế](/blog/ma201-kinh-tra-de-tra-de-kinh/). Phẩm kế tiếp, phẩm Lệ (từ MA212): bắt đầu từ [MA212 - Kinh Nhất Thiết Trí](/blog/ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc quyển 56, phẩm Bô-lợi-đa (<span class="han">晡利多品</span> <span class="hanviet-inline">(Bô-lợi-đa phẩm)</span>) của [Trung A-hàm](/tra-cuu/tang-gia/), Hán dịch do Tam tạng Cù-đàm Tăng-già-đề-bà (*Gautama Saṅghadeva*) đời Đông Tấn; bản Việt do HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch. Nguyên bản Hán khép lại bằng ghi chú số chữ "bốn ngàn một trăm hai mươi mốt chữ" (<span class="han">四千一百二十一字</span> <span class="hanviet-inline">(tứ thiên nhất bách nhị thập nhất tự)</span>). Tên kinh — <span class="han">羅摩經</span>, *La-ma kinh* — lấy theo ngôi nhà của Bà-ma-môn La-ma, nơi chúng Tỳ-kheo tụ họp và Đức Phật ghé vào giảng pháp.

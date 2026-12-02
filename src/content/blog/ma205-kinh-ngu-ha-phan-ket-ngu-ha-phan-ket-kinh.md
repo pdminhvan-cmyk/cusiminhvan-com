@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN64 - Đại Kinh Mālunkya (Mahāmālukya Sutta)](/blog/mn64-dai-kinh-malunkya-mahamalukya/). Khác lớn nhất: ở mỗi bậc thiền, bản Hán chỉ nói gọn "quán sự hưng suy của thọ" (bản Pāḷi quán năm uẩn theo mười một cách rồi hướng tâm về bất tử giới), lại thêm hai ảnh dụ **chiếc bè** và **cây chuối không lõi**, và kết ở chỗ "căn cơ hơn kém nên tu có tinh có thô" chứ không phân **tâm giải thoát / tuệ giải thoát**.
 
+## Phẩm Bô-đa-lị trên site
+
+[MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/) · [MA203 - Kinh Bô-đa-lị](/blog/ma203-kinh-bo-da-li-bo-loi-da-kinh/) · [MA204 - Kinh La-ma](/blog/ma204-kinh-la-ma-la-ma-kinh/) · **MA205 - Kinh Ngũ Hạ Phần Kết** · [MA206 - Kinh Tâm Uế](/blog/ma206-kinh-tam-ue-tam-ue-kinh/) · [MA207 - Kinh Tiễn Mao (1)](/blog/ma207-kinh-tien-mao-tien-mao-kinh/) · [MA208 - Kinh Tiễn Mao (2)](/blog/ma208-kinh-tien-mao-tien-mao-kinh/) · [MA209 - Kinh Tì-ma-na-tu](/blog/ma209-kinh-ti-ma-na-tu-ti-ma-na-tu-kinh/) · [MA210 - Kinh Tỳ-kheo-ni Pháp Lạc](/blog/ma210-kinh-ty-kheo-ni-phap-lac-phap-lac-ty-kheo-ni-kinh/) · MA211 (chưa có bài)
+
+Phẩm trước, Đại phẩm (MA192-201): bắt đầu từ [MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/), kết thúc ở [MA201 - Kinh Trà-đế](/blog/ma201-kinh-tra-de-tra-de-kinh/). Phẩm kế tiếp, phẩm Lệ (từ MA212): bắt đầu từ [MA212 - Kinh Nhất Thiết Trí](/blog/ma212-kinh-nhat-thiet-tri-nhat-thiet-tri-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc phẩm **Bô-lợi-đa** (<span class="han">晡利多品</span> <span class="hanviet-inline">(Bô-lợi-đa phẩm)</span>, chương 17) của Trung A-hàm, do Cù-đàm Tăng-già-đề-bà (<span class="han">瞿曇僧伽提婆</span>, Gautama Saṅghadeva) dịch đời Đông Tấn (397–398); cuối kinh ghi <span class="han">五下分結經第四竟（二千三百二十六字）</span> <span class="hanviet-inline">(Ngũ Hạ phân kết kinh đệ tứ cánh (nhị thiên tam bách nhị thập lục tự))</span> — "hết Kinh Ngũ Hạ Phần Kết, bài thứ tư (2.326 chữ)". Nơi thuyết là nước Xá-vệ (<span class="han">舍衛國</span> <span class="hanviet-inline">(Xá-vệ quốc)</span>, Sāvatthī), rừng Thắng Lâm (<span class="han">勝林</span>, tức [Kỳ-đà-lâm](/tra-cuu/ky-vien/), Jetavana), vườn Cấp Cô Độc.

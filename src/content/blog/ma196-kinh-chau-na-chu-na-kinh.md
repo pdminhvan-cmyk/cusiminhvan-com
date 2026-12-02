@@ -16,6 +16,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản Pāḷi tương đương — [MN104 - Kinh Làng Sama (Sāmagāma Sutta)](/blog/mn104-kinh-lang-sama-samagama/). Khác lớn nhất: bản Hán thêm **ví dụ "cứu lửa cháy đầu, cháy áo"** cho sự khẩn thiết phải dứt tránh sự và **không tách riêng "bốn tránh sự"** như bản Pāḷi; nơi chốn cũng khác (Xá-di thôn xứ Bạt-kì ↔ Sāmagāma xứ Sakya).
 
+## Đại phẩm (MA192-201) trên site
+
+[MA192 - Kinh Ca-lâu-Ô-đà-di](/blog/ma192-kinh-ca-lau-o-da-di-gia-lau-o-da-di-kinh/) · [MA193 - Kinh Mâu-lê-phá-quần-na](/blog/ma193-kinh-mau-le-pha-quan-na-mau-le-pha-quan-na-kinh/) · [MA194 - Kinh Bạt-đà-hòa-lợi](/blog/ma194-kinh-bat-da-hoa-loi-bat-da-hoa-loi-kinh/) · [MA195 - Kinh A-thấp-bối](/blog/ma195-kinh-a-thap-boi-a-thap-boi-kinh/) · **MA196 - Kinh Châu-na** · [MA197 - Kinh Ưu-ba-ly](/blog/ma197-kinh-uu-ba-ly-uu-ba-ly-kinh/) · [MA198 - Kinh Điều Ngự Địa](/blog/ma198-kinh-dieu-ngu-dia-dieu-ngu-dia-kinh/) · [MA199 - Kinh Si Tuệ Địa](/blog/ma199-kinh-si-tue-dia-si-tue-dia-kinh/) · [MA200 - Kinh A-lê-tra](/blog/ma200-kinh-a-le-tra-a-le-tra-kinh/) · [MA201 - Kinh Trà-đế](/blog/ma201-kinh-tra-de-tra-de-kinh/)
+
+Phẩm trước, phẩm Song (MA182-191): bắt đầu từ [MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/), kết thúc ở [MA191 - Kinh Đại Không](/blog/ma191-kinh-dai-khong-dai-khong-kinh/). Phẩm kế tiếp, phẩm Bô-đa-lị (MA202-211): bắt đầu từ [MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/).
+
 ## Bối cảnh
 
 Một thời Thế Tôn trú tại **nước Bạt-kì (Vajji), thôn [Xá-di](/tra-cuu/sama-gama/)**. Bài kinh không do người ngoài đến hỏi mà khởi từ một **biến cố thời sự**: giáo chủ một giáo phái lớn vừa qua đời và đồ chúng lập tức tan đàn. Người đem tin là sa-di [Châu-na](/tra-cuu/cunda/) (Cunda — tương đương sa-di Cunda trong bản Pāḷi), người tiếp nhận là thị giả [Tôn giả A-nan](/tra-cuu/ananda/). Bản Hán do Tam tạng Cù-đàm [Tăng-già-đề-bà](/tra-cuu/thich-tue-sy/) dịch đời Đông Tấn; cuối kinh ghi "bốn ngàn hai trăm ba mươi chữ".

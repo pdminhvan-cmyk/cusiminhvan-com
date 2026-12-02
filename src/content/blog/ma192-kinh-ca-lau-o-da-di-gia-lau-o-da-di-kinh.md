@@ -17,6 +17,12 @@ draft: false
 
 > 🔗 **Song tạng:** Bản **Pāḷi** tương đương — [MN66 - Kinh Ví Dụ Con Chim Cáy (Laṭukikopama Sutta)](/blog/mn66-kinh-vi-du-con-chim-cay-latukikopama/). Bản Pāḷi đặt tên và mở đầu bằng ảnh dụ con **chim cáy** mắc lưới dây leo, còn bản Hán mở đầu bằng con **ruồi** dính bãi nước mũi và đặt tên theo chính Tôn giả Ô-đà-di; chuỗi "quá độ" của bản Hán cũng dừng ở Phi tưởng phi phi tưởng xứ chứ không lên tới Diệt thọ tưởng như bản Pāḷi.
 
+## Đại phẩm (MA192-201) trên site
+
+**MA192 - Kinh Ca-lâu-Ô-đà-di** · [MA193 - Kinh Mâu-lê-phá-quần-na](/blog/ma193-kinh-mau-le-pha-quan-na-mau-le-pha-quan-na-kinh/) · [MA194 - Kinh Bạt-đà-hòa-lợi](/blog/ma194-kinh-bat-da-hoa-loi-bat-da-hoa-loi-kinh/) · [MA195 - Kinh A-thấp-bối](/blog/ma195-kinh-a-thap-boi-a-thap-boi-kinh/) · [MA196 - Kinh Châu-na](/blog/ma196-kinh-chau-na-chu-na-kinh/) · [MA197 - Kinh Ưu-ba-ly](/blog/ma197-kinh-uu-ba-ly-uu-ba-ly-kinh/) · [MA198 - Kinh Điều Ngự Địa](/blog/ma198-kinh-dieu-ngu-dia-dieu-ngu-dia-kinh/) · [MA199 - Kinh Si Tuệ Địa](/blog/ma199-kinh-si-tue-dia-si-tue-dia-kinh/) · [MA200 - Kinh A-lê-tra](/blog/ma200-kinh-a-le-tra-a-le-tra-kinh/) · [MA201 - Kinh Trà-đế](/blog/ma201-kinh-tra-de-tra-de-kinh/)
+
+Phẩm trước, phẩm Song (MA182-191): bắt đầu từ [MA182 - Kinh Mã Ấp](/blog/ma182-kinh-ma-ap-ma-ap-kinh/), kết thúc ở [MA191 - Kinh Đại Không](/blog/ma191-kinh-dai-khong-dai-khong-kinh/). Phẩm kế tiếp, phẩm Bô-đa-lị (MA202-211): bắt đầu từ [MA202 - Kinh Trì Trai](/blog/ma202-kinh-tri-trai-tri-trai-kinh/).
+
 ## Bối cảnh
 
 Kinh thuộc **<span class="han">大品</span> <span class="hanviet-inline">(đại phẩm)</span> (Phẩm Lớn)** của Trung A-hàm, quyển 50, do **Cồ-đàm Tăng-già-đề-bà** (Gautama Saṅghadeva) dịch vào đời Đông Tấn; bản Hán mở đầu bằng một **bài kệ tóm tắt (uddāna)** liệt kê mười kinh trong phẩm, trong đó bài đầu là "Gia-lâu Ô-đà-di". Chuyện xảy ra khi Đức Phật trú ở nước **Ương-già** (Aṅga), đến thôn **A-hòa-na** (Āpaṇa), ngụ tại **tịnh xá Kiền-nhã**. Buổi sáng, Đức Phật và [Tôn giả Ô-đà-di](/tra-cuu/udayi/) cùng vào A-hòa-na khất thực, rồi mỗi vị tìm một gốc cây trong rừng để nghỉ trưa. Trong kinh, Tôn giả gọi Phật là "Thế Tôn", còn Phật gọi thẳng tên "này Ô-đà-di". Bản Việt do HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) dịch; cuối kinh ghi số chữ bản Hán là "bốn ngàn bốn trăm sáu mươi bảy chữ".

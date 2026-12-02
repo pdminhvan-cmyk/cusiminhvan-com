@@ -255,7 +255,7 @@ Hai người tu khổ hạnh — một người sống theo "hạnh con chó", m
 
 #### MN142 – Kinh Phân biệt cúng dường (*Dakkhiṇāvibhaṅga Sutta*)
 
-Từ việc bà Mahāpajāpatī Gotamī muốn tự tay dâng cặp y mới lên Đức Phật, bài kinh triển khai cả một hệ thống giáo lý về bố thí: các hạng người thọ nhận, bố thí cá nhân và cúng dường Tăng, và bốn trường hợp về sự thanh tịnh của cúng dường: thanh tịnh bởi người cho mà không bởi người nhận, bởi người nhận mà không bởi người cho, không thanh tịnh bởi bên nào, và thanh tịnh bởi cả hai. Đề cương nhấn ý nghĩa của **cúng dường Tăng** vượt lên quan hệ cá nhân giữa người cho và người nhận. Bài đầy đủ: [MN142](/blog/mn142-kinh-phan-biet-cung-duong-dakkhinavibhanga/).
+Từ việc Thánh ni Mahāpajāpatī Gotamī (Ma-ha Ba-xà-ba-đề, Cù-đàm-di Đại Ái Đạo) muốn tự tay dâng cặp y mới lên Đức Phật, bài kinh triển khai cả một hệ thống giáo lý về bố thí: các hạng người thọ nhận, bố thí cá nhân và cúng dường Tăng, và bốn trường hợp về sự thanh tịnh của cúng dường: thanh tịnh bởi người cho mà không bởi người nhận, bởi người nhận mà không bởi người cho, không thanh tịnh bởi bên nào, và thanh tịnh bởi cả hai. Đề cương nhấn ý nghĩa của **cúng dường Tăng** vượt lên quan hệ cá nhân giữa người cho và người nhận. Bài đầy đủ: [MN142](/blog/mn142-kinh-phan-biet-cung-duong-dakkhinavibhanga/).
 
 **Trọng tâm:** bố thí → người cho → người nhận → động cơ → thanh tịnh → phước báu.
 
