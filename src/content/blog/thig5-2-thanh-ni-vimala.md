@@ -1,0 +1,82 @@
+---
+title: "Thig 5.2 - Kệ Thánh Ni Vimalā (Trưởng Lão Ni Kệ)"
+seoTitle: "Thig 5.2 - Thánh ni Vimalā: từ cửa tiệm đến gốc cây"
+description: "Thig 5.2: Thánh ni Vimalā nhớ thời đắm say sắc đẹp, đứng chờ như thợ săn giăng bẫy; nay đầu cạo, đắp y, ngồi gốc cây, mọi ràng buộc đã trừ tuyệt."
+pubDate: 2026-12-02T06:30:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-ni-ke", "therigatha", "ty-kheo-ni", "pali-tang"]
+work: "Therigatha (Trưởng Lão Ni Kệ), Tiểu Bộ - Nhóm Năm, kệ 2"
+heroImage: "/images/posts/thig5-2-hero-v1.webp"
+heroAlt: "Vị tu sĩ đắp y ngồi thiền an nhiên bên hồ nước dưới núi - Thig 5.2, kệ Thánh ni Vimalā"
+faq:
+  - { q: "Kệ Thig 5.2 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Vimalā kể thời trước kiêu kỳ vì sắc đẹp và tuổi trẻ, trang điểm thân như người thợ săn giăng bẫy; nay đi khất thực, đầu cạo, ngồi ở gốc cây, đạt trạng thái vô tầm và đoạn tận lậu hoặc." }
+  - { q: "Thig 5.2 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 5.2 không có bài tương đương được liệt kê." }
+  - { q: "Trạng thái vô tầm là gì?", a: "Bản Việt chú thích trạng thái vô tầm là nhị thiền, ứng với chữ Pali avitakka: tầng thiền đã lắng tầm." }
+source: "SuttaCentral - Therigatha 5.2 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Xưa "tựa như người thợ săn giăng ra bẫy mồi", nay Thánh ni Vimalā "ngồi xuống ở gốc cây, có sự đạt được trạng thái vô tầm (nhị thiền)".
+
+> 📚 **Kinh tương đương (theo SuttaCentral):** /api/parallels không liệt kê bài tương đương nào.
+
+## Mục lục Trưởng Lão Ni Kệ trên site
+
+**Nhóm Một (Ekakanipāta), 18 bài kệ, đủ trên site:** [Thig 1.1 - Một Vị Ni Vô Danh](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Thig 1.2 - Thánh ni Muttā](/blog/thig1-2-thanh-ni-mutta/) · [Thig 1.3 - Thánh ni Puṇṇā](/blog/thig1-3-thanh-ni-punna/) · [Thig 1.4 - Thánh ni Tissā](/blog/thig1-4-thanh-ni-tissa/) · [Thig 1.5 - Thánh ni Tissā (vị khác)](/blog/thig1-5-thanh-ni-tissa-vi-khac/) · [Thig 1.6 - Thánh ni Dhīrā](/blog/thig1-6-thanh-ni-dhira/) · [Thig 1.7 - Thánh ni Vīrā](/blog/thig1-7-thanh-ni-vira/) · [Thig 1.8 - Thánh ni Mittā](/blog/thig1-8-thanh-ni-mitta/) · [Thig 1.9 - Thánh ni Bhadrā](/blog/thig1-9-thanh-ni-bhadra/) · [Thig 1.10 - Thánh ni Upasamā](/blog/thig1-10-thanh-ni-upasama/) · [Thig 1.11 - Thánh ni Muttā (vị khác)](/blog/thig1-11-thanh-ni-mutta-vi-khac/) · [Thig 1.12 - Thánh ni Dhammadinnā](/blog/thig1-12-thanh-ni-dhammadinna/) · [Thig 1.13 - Thánh ni Visākhā](/blog/thig1-13-thanh-ni-visakha/) · [Thig 1.14 - Thánh ni Sumanā](/blog/thig1-14-thanh-ni-sumana/) · [Thig 1.15 - Thánh ni Uttarā](/blog/thig1-15-thanh-ni-uttara/) · [Thig 1.16 - Thánh ni Sumanā xuất gia lúc già](/blog/thig1-16-thanh-ni-sumana-xuat-gia-luc-gia/) · [Thig 1.17 - Thánh ni Dhammā](/blog/thig1-17-thanh-ni-dhamma/) · [Thig 1.18 - Thánh ni Saṅghā](/blog/thig1-18-thanh-ni-sangha/).
+
+**Nhóm Hai (Dukanipāta), 10 bài kệ, đủ trên site:** [Thig 2.1 - Thánh ni Abhirūpanandā](/blog/thig2-1-thanh-ni-abhirupananda/) · [Thig 2.2 - Thánh ni Jentā](/blog/thig2-2-thanh-ni-jenta/) · [Thig 2.3 - Thánh ni Sumaṅgalamātā](/blog/thig2-3-thanh-ni-sumangalamata/) · [Thig 2.4 - Thánh ni Aḍḍhakāsī](/blog/thig2-4-thanh-ni-addhakasi/) · [Thig 2.5 - Thánh ni Cittā](/blog/thig2-5-thanh-ni-citta/) · [Thig 2.6 - Thánh ni Mettikā](/blog/thig2-6-thanh-ni-mettika/) · [Thig 2.7 - Thánh ni Mittā (vị khác)](/blog/thig2-7-thanh-ni-mitta-vi-khac/) · [Thig 2.8 - Thánh ni Abhayamātā](/blog/thig2-8-thanh-ni-abhayamata/) · [Thig 2.9 - Thánh ni Abhayā](/blog/thig2-9-thanh-ni-abhaya/) · [Thig 2.10 - Thánh ni Sāmā](/blog/thig2-10-thanh-ni-sama/).
+
+**Nhóm Ba (Tikanipāta), 8 bài kệ, đủ trên site:** [Thig 3.1 - Thánh ni Sāmā (vị khác)](/blog/thig3-1-thanh-ni-sama-vi-khac/) · [Thig 3.2 - Thánh ni Uttamā](/blog/thig3-2-thanh-ni-uttama/) · [Thig 3.3 - Thánh ni Uttamā (vị khác)](/blog/thig3-3-thanh-ni-uttama-vi-khac/) · [Thig 3.4 - Thánh ni Dantikā](/blog/thig3-4-thanh-ni-dantika/) · [Thig 3.5 - Thánh ni Ubbirī](/blog/thig3-5-thanh-ni-ubbiri/) · [Thig 3.6 - Thánh ni Sukkā](/blog/thig3-6-thanh-ni-sukka/) · [Thig 3.7 - Thánh ni Selā](/blog/thig3-7-thanh-ni-sela/) · [Thig 3.8 - Thánh ni Somā](/blog/thig3-8-thanh-ni-soma/).
+
+**Nhóm Bốn (Catukkanipāta), 1 bài kệ, đủ trên site:** [Thig 4.1 - Thánh ni Bhaddā Kāpilānī](/blog/thig4-1-thanh-ni-bhadda-kapilani/).
+
+**Nhóm Năm (Pañcakanipāta), 12 bài kệ:** [Thig 5.1 - Một Vị Ni Vô Danh (Nhóm Năm)](/blog/thig5-1-mot-vi-ni-vo-danh/) · **Thig 5.2 - Thánh ni Vimalā** · [Thig 5.3 - Thánh ni Sīhā](/blog/thig5-3-thanh-ni-siha/) · Thig 5.4 - Thánh ni Sundarīnandā · Thig 5.5 - Thánh ni Nanduttarā · Thig 5.6 - Thánh ni Mittākāḷī · Thig 5.7 - Thánh ni Sakulā · Thig 5.8 - Thánh ni Soṇā · Thig 5.9 - Thánh ni Bhaddā Kuṇḍalakesā · Thig 5.10 - Thánh ni Paṭācārā · Thig 5.11 - Ba Mươi Vị Ni (Tiṁsamattā) · Thig 5.12 - Thánh ni Candā (chưa có bài).
+
+**Các nhóm sau:** Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+
+Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Pali kết bằng <span class="pali">"Vimalā purāṇagaṇikā therī"</span> ([thig5.2/pli/ms](https://suttacentral.net/thig5.2/pli/ms)); bản Việt ghi: "Trưởng lão ni Vimalā đã nói những lời kệ như thế" ([thig5.2/vi/indacanda](https://suttacentral.net/thig5.2/vi/indacanda)). Bài kệ đối chiếu hai giai đoạn đời một vị [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/).
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kệ Thánh ni Vimalā - Thig 5.2 (Vimalātherīgāthā)</div><div class="kinh-body">
+<p class="pali">“Mattā vaṇṇena rūpena,<br/>sobhaggena yasena ca;<br/>Yobbanena cupatthaddhā,<br/>aññāsamatimaññihaṁ.<br/>Vibhūsetvā imaṁ kāyaṁ,<br/>sucittaṁ bālalāpanaṁ;<br/>Aṭṭhāsiṁ vesidvāramhi,<br/>luddo pāsamivoḍḍiya.<br/>Piḷandhanaṁ vidaṁsentī,<br/>guyhaṁ pakāsikaṁ bahuṁ;<br/>Akāsiṁ vividhaṁ māyaṁ,<br/>ujjagghantī bahuṁ janaṁ.<br/>Sājja piṇḍaṁ caritvāna,<br/>muṇḍā saṅghāṭipārutā;<br/>Nisinnā rukkhamūlamhi,<br/>avitakkassa lābhinī.<br/>Sabbe yogā samucchinnā,<br/>ye dibbā ye ca mānusā;<br/>Khepetvā āsave sabbe,<br/>sītibhūtāmhi nibbutā”ti.<br/>… Vimalā purāṇagaṇikā therī ….</p>
+<p class="viet">“Bị đắm say với màu da, dáng vóc, vẻ đẹp, và tiếng tăm, và kiêu kỳ với tuổi thanh xuân, tôi đã khinh khi những người đàn bà khác.</p>
+<p class="viet">Sau khi trang điểm thân này vô cùng sặc sỡ, khiến những kẻ ngu trầm trồ, tôi đã đứng ở cửa lớn của tiệm buôn hươngbán phấn, tựa như người thợ săn giăng ra bẫy mồi.</p>
+<p class="viet">Trong khi phô bày sự chưng diện, bộ phận kín được bộc lộ nhiều nơi, tôi đã làm nhiều trò ma mãnh trong khi cười giỡn với đám đông người.</p>
+<p class="viet">Hôm nay, tôi đây, sau khi đi khất thực, đầu cạo, trùm lên y hai lớp, ngồi xuống ở gốc cây, có sự đạt được trạng thái vô tầm (nhị thiền).</p>
+<p class="viet">Tất cả các sự ràng buộc thuộc về cõi trời và thuộc về loài người đã được trừ tuyệt. Sau khi quăng bỏ tất cả các lậu hoặc, tôi có được trạng thái mát mẻ, chứng được Niết Bàn.”</p>
+<p class="viet">Trưởng lão ni Vimalā đã nói những lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão ni Vimalā.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/thig5.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/thig5.2/pli/ms</a> · Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thig5.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thig5.2/vi/indacanda</a>)</span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Đắm say sắc đẹp.** <span class="pali">"Mattā vaṇṇena rūpena, sobhaggena yasena ca"</span>, bản Việt: "Bị đắm say với màu da, dáng vóc, vẻ đẹp, và tiếng tăm, và kiêu kỳ với tuổi thanh xuân, tôi đã khinh khi những người đàn bà khác."
+
+**Như thợ săn giăng bẫy.** <span class="pali">"Aṭṭhāsiṁ vesidvāramhi, luddo pāsamivoḍḍiya"</span>, bản Việt: "tựa như người thợ săn giăng ra bẫy mồi." Xem [năm dục trưởng dưỡng](/tra-cuu/nam-duc-truong-duong/).
+
+**Nay ở gốc cây.** <span class="pali">"Nisinnā rukkhamūlamhi, avitakkassa lābhinī"</span>, bản Việt: "Hôm nay, tôi đây, sau khi đi khất thực, đầu cạo, trùm lên y hai lớp, ngồi xuống ở gốc cây, có sự đạt được trạng thái vô tầm (nhị thiền)." Xem [nhị thiền](/tra-cuu/nhi-thien/).
+
+**Mọi ràng buộc đã dứt.** <span class="pali">"Sabbe yogā samucchinnā, ye dibbā ye ca mānusā"</span>, bản Việt: "Tất cả các sự ràng buộc thuộc về cõi trời và thuộc về loài người đã được trừ tuyệt. Sau khi quăng bỏ tất cả các lậu hoặc, tôi có được trạng thái mát mẻ, chứng được Niết Bàn." Xem [Niết Bàn](/tra-cuu/niet-ban/).
+
+## Ý nghĩa
+
+Cùng một thân, trước dùng làm bẫy, sau làm chỗ ngồi thiền. Đối chiếu [Pháp Cú 112](/blog/phap-cu-112-mot-ngay-tinh-tan-hon-tram-nam-luoi-bieng/). Kệ trước [Thig 5.1 - Một Vị Ni Vô Danh](/blog/thig5-1-mot-vi-ni-vo-danh/), kệ sau [Thig 5.3 - Thánh ni Sīhā](/blog/thig5-3-thanh-ni-siha/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Năm dục trưởng dưỡng](/tra-cuu/nam-duc-truong-duong/) · [Nhị thiền](/tra-cuu/nhi-thien/) · [Niết Bàn](/tra-cuu/niet-ban/)
+
+## Nguồn tham khảo
+
+- Pali (Mahāsaṅgīti): [suttacentral.net/thig5.2/pli/ms](https://suttacentral.net/thig5.2/pli/ms)
+- Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig5.2/vi/indacanda](https://suttacentral.net/thig5.2/vi/indacanda)
+- Kinh tương đương: SuttaCentral /api/parallels/thig5.2 - không liệt kê.

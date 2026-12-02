@@ -29,7 +29,11 @@ draft: false
 
 **Nhóm Ba (Tikanipāta), 8 bài kệ, đủ trên site:** [Thig 3.1 - Thánh ni Sāmā (vị khác)](/blog/thig3-1-thanh-ni-sama-vi-khac/) · [Thig 3.2 - Thánh ni Uttamā](/blog/thig3-2-thanh-ni-uttama/) · [Thig 3.3 - Thánh ni Uttamā (vị khác)](/blog/thig3-3-thanh-ni-uttama-vi-khac/) · [Thig 3.4 - Thánh ni Dantikā](/blog/thig3-4-thanh-ni-dantika/) · [Thig 3.5 - Thánh ni Ubbirī](/blog/thig3-5-thanh-ni-ubbiri/) · **Thig 3.6 - Thánh ni Sukkā** · [Thig 3.7 - Thánh ni Selā](/blog/thig3-7-thanh-ni-sela/) · [Thig 3.8 - Thánh ni Somā](/blog/thig3-8-thanh-ni-soma/).
 
-**Các nhóm sau:** Nhóm Bốn (1) · Nhóm Năm (12) · Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
+**Nhóm Bốn (Catukkanipāta), 1 bài kệ, đủ trên site:** [Thig 4.1 - Thánh ni Bhaddā Kāpilānī](/blog/thig4-1-thanh-ni-bhadda-kapilani/).
+
+**Nhóm Năm (Pañcakanipāta), 12 bài kệ:** [Thig 5.1 - Một Vị Ni Vô Danh (Nhóm Năm)](/blog/thig5-1-mot-vi-ni-vo-danh/) · [Thig 5.2 - Thánh ni Vimalā](/blog/thig5-2-thanh-ni-vimala/) · [Thig 5.3 - Thánh ni Sīhā](/blog/thig5-3-thanh-ni-siha/) · Thig 5.4 - Thánh ni Sundarīnandā · Thig 5.5 - Thánh ni Nanduttarā · Thig 5.6 - Thánh ni Mittākāḷī · Thig 5.7 - Thánh ni Sakulā · Thig 5.8 - Thánh ni Soṇā · Thig 5.9 - Thánh ni Bhaddā Kuṇḍalakesā · Thig 5.10 - Thánh ni Paṭācārā · Thig 5.11 - Ba Mươi Vị Ni (Tiṁsamattā) · Thig 5.12 - Thánh ni Candā (chưa có bài).
+
+**Các nhóm sau:** Nhóm Sáu (8) · Nhóm Bảy (3) · Nhóm Tám, Chín, Mười Một, Mười Hai (mỗi nhóm 1) · Nhóm Mười Sáu (1) · Nhóm Hai Mươi (5) · Nhóm Ba Mươi, Bốn Mươi (mỗi nhóm 1) · Đại Phẩm (1, Thánh ni Sumedhā). Tổng 73 bài kệ, sẽ đăng lần lượt theo nhóm.
 
 Trưởng Lão Ni Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Tập đầu của Tiểu Bộ là [Tiểu Tụng](/blog/khp1-tam-quy/); xem thêm [mục lục Kinh Pháp Cú](/kinh-phap-cu/).
 
