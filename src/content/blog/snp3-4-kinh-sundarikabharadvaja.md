@@ -116,6 +116,8 @@ Kinh đổi câu hỏi về dòng dõi thành câu hỏi về cách sống. Ví 
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Phật Tự Thuyết:** [Ud 3.6 - Kinh Pilindavaccha](/blog/ud3-6-kinh-pilindavaccha/): câu kệ yamhi na māyā vasatī na māno cũng là lời cảm hứng của Đức Phật về Tôn giả Pilindavaccha (Pāli: https://suttacentral.net/ud3.6).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Sundarikabharadvaja](/tra-cuu/sundarika-bharadvaja/) · [Như Lai](/tra-cuu/nhu-lai/)
