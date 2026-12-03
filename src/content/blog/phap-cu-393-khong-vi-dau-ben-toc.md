@@ -56,6 +56,7 @@ Lời dạy này lặp lại nhiều lần trong phẩm Bà-la-môn, mỗi lần
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Phạm Chí 梵志品, b. 35.11 (T 0572c09-10; SC Verse 638), tương ứng phẩm Bà-la-môn (Brāhmaṇavagga). Bài Hán cùng ý không vì bện tóc mà thành Phạm chí, sống chân thật, đúng pháp, trong sạch mới là hiền; bản Hán không nhắc đến chủng tộc, thọ sanh.
 - **English:** *Dhammapada* 393, bản dịch Bhikkhu Sujato: *"Not by matted hair or family, or birth is one a brahmin. Those who are  truthful and principled: they are pure, they are brahmins."*
+- **Phật Tự Thuyết:** [Ud 1.9 - Kinh Những Người Bện Tóc](/blog/ud1-9-kinh-nhung-nguoi-ben-toc/): thanh tịnh không do nước tắm mà do chân thật và Chánh pháp (SuttaCentral xếp tương đương phẩm Bà-la-môn).
 
 ## Tra cứu trong bài
 

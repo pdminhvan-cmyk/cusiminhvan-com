@@ -1,0 +1,88 @@
+---
+title: "Ud 2.2 - Kinh Các Vua (Phật Tự Thuyết, Rājasutta)"
+seoTitle: "Ud 2.2 - Kinh Các Vua: đàm luận Chánh pháp hay im lặng"
+description: "Phật Tự Thuyết 2.2: chư Tỳ-kheo bàn hai vua Bimbisāra và Pasenadi ai giàu hơn; Đức Phật dạy chỉ nên đàm luận Chánh pháp hoặc giữ im lặng của bậc Thánh."
+pubDate: 2026-12-05T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-tu-thuyet", "udana", "pali-tang", "tham-ai"]
+work: "Udana (Phật Tự Thuyết), Tiểu Bộ - Phẩm Mucalinda, Rājasutta"
+heroImage: "/images/posts/ud2-2-hero-v1.webp"
+heroAlt: "Chư Tỳ-kheo ngồi trong hội trường, Đức Phật đến dạy - Phật Tự Thuyết 2.2 Kinh Các Vua"
+faq:
+  - { q: "Chư Tỳ-kheo bàn chuyện gì trong Ud 2.2?", a: "Sau bữa ăn, ngồi ở hội trường, các vị bàn giữa vua Seniya Bimbisāra nước Magadha và vua Pasenadi nước Kosala, ai giàu hơn, kho tàng, quốc độ, sức mạnh, uy lực lớn hơn." }
+  - { q: "Đức Phật dạy gì về việc hội họp?", a: "Câu chuyện ấy không thích đáng với người xuất gia vì lòng tin. Khi hội họp chỉ có hai việc nên làm: đàm luận về Chánh pháp, hoặc giữ sự im lặng của bậc Thánh." }
+  - { q: "Lời cảm hứng trong Ud 2.2 nói gì?", a: "Mọi dục lạc ở đời, kể cả lạc cõi trời, không bằng một phần mười sáu của lạc do ái đoạn diệt." }
+  - { q: "Ud 2.2 có kinh tương đương không?", a: "Theo SuttaCentral: Tạp A-hàm 413 (T 99), Udānavarga 30, T 212.31, T 213.30, cùng Nettippakaraṇa và Peṭakopadesa (có nhắc)." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.2"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Các Vua* (<span class="pali">Rājasutta</span>). Chư Tỳ-kheo bàn hai vị vua ai giàu hơn. Đức Phật dạy: "có hai việc cần phải làm: Ðàm luận về Chánh pháp hay giữ sự im lặng của bậc Thánh". Lời cảm hứng: "Không bằng phần mười sáu, Lạc do ái đoạn diệt".
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi Tạp A-hàm 413 (T 99), Udānavarga 30 (Phạn, Tạng), T 212.31, T 213.30, cùng Nettippakaraṇa và Peṭakopadesa (có nhắc). Trên site chưa có Tạp A-hàm 413.
+
+## Mục lục Phật Tự Thuyết trên site
+
+**1. Phẩm Bồ Đề (Bodhivagga), 10 kinh:** [Ud 1.1 - Kinh Giác Ngộ Thứ Nhất](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Ud 1.2 - Kinh Giác Ngộ Thứ Hai](/blog/ud1-2-kinh-giac-ngo-thu-hai/) · [Ud 1.3 - Kinh Giác Ngộ Thứ Ba](/blog/ud1-3-kinh-giac-ngo-thu-ba/) · [Ud 1.4 - Kinh Huṁhuṅka](/blog/ud1-4-kinh-humhunka/) · [Ud 1.5 - Kinh Các Bà-la-môn](/blog/ud1-5-kinh-cac-ba-la-mon/) · [Ud 1.6 - Kinh Mahākassapa](/blog/ud1-6-kinh-mahakassapa/) · [Ud 1.7 - Kinh Ajakalāpaka](/blog/ud1-7-kinh-ajakalapaka/) · [Ud 1.8 - Kinh Saṅgāmaji](/blog/ud1-8-kinh-sangamaji/) · [Ud 1.9 - Kinh Những Người Bện Tóc](/blog/ud1-9-kinh-nhung-nguoi-ben-toc/) · [Ud 1.10 - Kinh Bāhiya](/blog/ud1-10-kinh-bahiya/).
+
+**2. Phẩm Mucalinda (Mucalindavagga), 10 kinh, đang đăng:** [Ud 2.1 - Kinh Mucalinda](/blog/ud2-1-kinh-mucalinda/) · **Ud 2.2 - Kinh Các Vua** · Ud 2.3-2.10 (sắp đăng).
+
+**3. Phẩm Nanda (Nandavagga), 10 kinh:** sắp đăng.
+
+**4. Phẩm Meghiya (Meghiyavagga), 10 kinh:** sắp đăng.
+
+**5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh:** sắp đăng.
+
+**6. Phẩm Sanh Ra Đã Mù (Jaccandhavagga), 10 kinh:** sắp đăng.
+
+**7. Phẩm Nhỏ (Cūḷavagga), 10 kinh:** sắp đăng.
+
+**8. Phẩm Pāṭaligāma (Pāṭaligāmiyavagga), 10 kinh:** sắp đăng.
+
+Tên phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāli (bản dịch chỉ đánh số kinh).
+
+Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Tại Jetavana, sau bữa ăn, chư Tỳ-kheo ngồi ở hội trường. Bản Việt ghi tên vua là "Seniya Bimlisàra ở Magdha"; bản Pāli là <span class="pali">māgadho seniyo bimbisāro</span>, tức vua Bimbisāra nước Magadha. Người kia là vua Pasenadi nước Kosala.
+
+## Nguyên văn
+
+Câu chuyện của chư Tỳ-kheo, lời dạy và trọn lời cảm hứng ngữ:
+
+<div class="kinh"><div class="kinh-head">Kinh Các Vua - Ud 2.2 (Rājasutta)</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme.<br/>Tena kho pana samayena sambahulānaṁ bhikkhūnaṁ pacchābhattaṁ piṇḍapātapaṭikkantānaṁ upaṭṭhānasālāyaṁ sannisinnānaṁ sannipatitānaṁ ayamantarākathā udapādi: “ko nu kho, āvuso, imesaṁ dvinnaṁ rājūnaṁ mahaddhanataro vā mahābhogataro vā mahākosataro vā mahāvijitataro vā mahāvāhanataro vā mahabbalataro vā mahiddhikataro vā mahānubhāvataro vā rājā vā māgadho seniyo bimbisāro, rājā vā pasenadi kosalo”ti?<br/>Ayañcarahi tesaṁ bhikkhūnaṁ antarākathā hoti vippakatā.<br/>“Na khvetaṁ, bhikkhave, tumhākaṁ patirūpaṁ kulaputtānaṁ saddhā agārasmā anagāriyaṁ pabbajitānaṁ yaṁ tumhe evarūpiṁ kathaṁ katheyyātha.<br/>Sannipatitānaṁ vo, bhikkhave, dvayaṁ karaṇīyaṁ— dhammī vā kathā ariyo vā tuṇhībhāvo”ti.<br/>Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Yañca kāmasukhaṁ loke, yañcidaṁ diviyaṁ sukhaṁ;<br/>Taṇhakkhayasukhassete, kalaṁ nāgghanti soḷasin”ti.<br/>Dutiyaṁ.</p>
+<p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn ông Anàthapindika. Lúc bấy giờ, nhiều vị Tỳ-kheo, sau bữa ăn, đi khất thực trở về, ngồi họp tại hội trườong, và câu chuyện này được khởi lên:</p>
+<p class="viet">"Này chư Hiền, giữa hai vị vua này, vua Seniya Bimlisàra ở Magdha, và vua Pasenadi ở xứ Kosala, ai giàu có hơn, ai tài sản lớn hơn, ai kho tàng lớn hơn, ai quốc độ lớn hơn, ai xe cộ lớn hơn, ai sức mạnh lớn hơn, ai thần lực lớn hơn, ai uy lực lớn hơn? ". Rồi câu chuyện này giữa các Tỳ-kheo ấy chưa được chấm dứt.</p>
+<p class="viet">- Này các Tỷ-kheo, thật không thích đáng cho các Thầy, những thiện nam tử vì lòng tin xuất gia, từ bỏ gia đình, sống không gia đình, lại nói câu chuyện như vậy. Này các Tỳ-kheo, khi các Thầy hội họp với nhau, có hai việc cần phải làm: Ðàm luận về Chánh pháp hay giữ sự im lặng của bậc Thánh.</p>
+<p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
+<p class="viet"><em>2. Dục lạc gì ở đời,<br/>Kể cả thiên lạc này,<br/>Không bằng phần mười sáu,<br/>Lạc do ái đoạn diệt.</em></p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud2.2/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Câu chuyện bỏ dở.** Các vị so sánh: "ai giàu có hơn, ai tài sản lớn hơn, ai kho tàng lớn hơn". Câu chuyện còn chưa dứt thì Đức Phật từ thiền tịnh đứng dậy, đến hội trường.
+
+**Hai việc nên làm.** Đức Phật dạy: "thật không thích đáng cho các Thầy, những thiện nam tử vì lòng tin xuất gia, từ bỏ gia đình, sống không gia đình, lại nói câu chuyện như vậy." Rồi Ngài nêu hai việc: đàm luận Chánh pháp, hoặc im lặng của bậc Thánh.
+
+**Lời cảm hứng.** "Dục lạc gì ở đời, Kể cả thiên lạc này, Không bằng phần mười sáu, Lạc do ái đoạn diệt."
+
+## Ý nghĩa
+
+Bài kinh đặt hai thước đo cạnh nhau: tài sản của hai vị vua lớn nhất thời ấy, và an lạc khi [ái](/tra-cuu/ai-tanha/) được đoạn diệt. Cái thứ nhất dù lớn đến đâu cũng chưa bằng một phần nhỏ của cái thứ hai. Lời dạy về hai việc khi hội họp vẫn là một nguyên tắc sống chung thiết thực. Cùng ý có [Pháp Cú 203](/blog/phap-cu-203-doi-an-benh-toi-thuong-niet-ban-lac-toi-thuong/) (Niết-bàn lạc tối thượng). Kinh trước: [Ud 2.1 - Kinh Mucalinda](/blog/ud2-1-kinh-mucalinda/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · vua Bimbisāra · vua Pasenadi
+- **Thuật ngữ:** [Ái (taṇhā)](/tra-cuu/ai-tanha/) · [Ái tận giải thoát](/tra-cuu/ai-tan-giai-thoat/) · [Niết-bàn](/tra-cuu/niet-ban/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 2: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
+- Pāli Mahāsaṅgīti: [suttacentral.net/ud2.2/pli/ms](https://suttacentral.net/ud2.2/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/ud2.2 (SA 413, Uv 30, T 212.31, T 213.30, Ne 37, Pe 2).
