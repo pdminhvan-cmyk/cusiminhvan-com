@@ -60,6 +60,7 @@ Vế cuối nói trọn vẹn cả hành động lẫn ý định: <span class="
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 18 **Đao Trượng** <span class="han">刀杖品</span>, câu <span class="han">一切皆懼死，莫不畏杖痛；恕己可為譬，勿殺勿行杖</span> (T 0565b03, SuttaCentral xếp là Verse 304). Bản Hán gộp Dhp 129–130 nên một câu Hán đối ứng với cặp kệ Pāḷi.
 - **English:** *Dhammapada* 130, bản dịch Bhikkhu Sujato: *"All tremble at the rod, all love life. Treating others like oneself, neither kill nor incite to kill."*
+- **Kinh Tập trên site:** kệ lấy bản thân làm ví dụ (kệ 711 số SuttaCentral; kệ 708 bản TTPV) của [Snp 3.11 - Kinh Nālaka](/blog/snp3-11-kinh-nalaka/) (theo /api/parallels của SuttaCentral).
 
 ## Tra cứu trong bài
 
