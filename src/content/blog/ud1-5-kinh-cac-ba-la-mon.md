@@ -1,0 +1,88 @@
+---
+title: "Ud 1.5 - Kinh Các Bà-la-môn (Phật Tự Thuyết, Brāhmaṇasutta)"
+seoTitle: "Ud 1.5 - Kinh Các Bà-la-môn: các Tôn giả đi đến Thế Tôn"
+description: "Phật Tự Thuyết 1.5: thấy các Tôn giả Sāriputta, Mahāmoggallāna từ xa đi đến, Đức Phật gọi họ là Bà-la-môn và nói lời cảm hứng về người đã đoạn kiết sử."
+pubDate: 2026-12-04T10:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-tu-thuyet", "udana", "pham-bo-de", "pali-tang", "ba-la-mon", "chanh-niem"]
+work: "Udāna (Phật Tự Thuyết), Tiểu Bộ - Phẩm Bồ Đề, Brāhmaṇasutta"
+heroImage: "/images/posts/ud1-5-hero-v1.webp"
+heroAlt: "Đức Phật ngồi dưới mái lều tre, các vị Tỳ-kheo ngồi quanh - Phật Tự Thuyết 1.5"
+faq:
+  - { q: "Những ai đi đến Thế Tôn trong Ud 1.5?", a: "Mười một vị Tôn giả, trong đó có Tôn giả Sāriputta, Tôn giả Mahāmoggallāna, Tôn giả Mahākassapa, Tôn giả Mahākaccāna, Tôn giả Anuruddha và Tôn giả Ānanda." }
+  - { q: "Vì sao Đức Phật gọi các vị ấy là Bà-la-môn?", a: "Một Tỳ-kheo vốn sinh trong dòng Bà-la-môn hỏi thế nào là Bà-la-môn; Đức Phật đáp rằng người loại ác pháp, thường chánh niệm, đoạn kiết sử, giác ngộ mới thật là Bà-la-môn." }
+  - { q: "Bài kệ này giống Ud 1.4 ở điểm nào?", a: "Cả hai cùng định nghĩa Bà-la-môn bằng phẩm hạnh chứ không bằng dòng dõi; Ud 1.5 nhấn thêm chánh niệm và sự đoạn trừ kiết sử." }
+  - { q: "Ud 1.5 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Udānavarga 33 (Phạn, Tạng) và bản Hán T 213.33; Nettippakaraṇa có nhắc kệ này." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.5"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Các Bà-la-môn* (<span class="pali">Brāhmaṇasutta</span>). Thấy các đại đệ tử từ xa đi đến, Đức Phật nói: "Này các Tỳ-kheo, các Bà-la-môn này đang đi đến." Lời cảm hứng giải thích vì sao: họ đã đoạn kiết sử và giác ngộ.
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi Udānavarga 33 (Phạn, Tạng), bản Hán T 213.33 và Nettippakaraṇa (Ne 37, có nhắc). Trên site chưa có các bản này. Cùng chủ đề trên site: [Ud 1.4 - Kinh Huṁhuṅka](/blog/ud1-4-kinh-humhunka/) và [Pháp Cú 397](/blog/phap-cu-397-doan-het-cac-kiet-su/).
+
+## Mục lục Phật Tự Thuyết trên site
+
+**1. Phẩm Bồ Đề (Bodhivagga), 10 kinh, đang đăng:** [Ud 1.1 - Kinh Giác Ngộ Thứ Nhất](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Ud 1.2 - Kinh Giác Ngộ Thứ Hai](/blog/ud1-2-kinh-giac-ngo-thu-hai/) · [Ud 1.3 - Kinh Giác Ngộ Thứ Ba](/blog/ud1-3-kinh-giac-ngo-thu-ba/) · [Ud 1.4 - Kinh Huṁhuṅka](/blog/ud1-4-kinh-humhunka/) · **Ud 1.5 - Kinh Các Bà-la-môn** · [Ud 1.6 - Kinh Mahākassapa](/blog/ud1-6-kinh-mahakassapa/) · [Ud 1.7 - Kinh Ajakalāpaka](/blog/ud1-7-kinh-ajakalapaka/) · [Ud 1.8 - Kinh Saṅgāmaji](/blog/ud1-8-kinh-sangamaji/) · Ud 1.9-1.10 (sắp đăng).
+
+**2. Phẩm Mucalinda (Mucalindavagga), 10 kinh:** sắp đăng.
+
+**3. Phẩm Nanda (Nandavagga), 10 kinh:** sắp đăng.
+
+**4. Phẩm Meghiya (Meghiyavagga), 10 kinh:** sắp đăng.
+
+**5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh:** sắp đăng.
+
+**6. Phẩm Sanh Ra Đã Mù (Jaccandhavagga), 10 kinh:** sắp đăng.
+
+**7. Phẩm Nhỏ (Cūḷavagga), 10 kinh:** sắp đăng.
+
+**8. Phẩm Pāṭaligāma (Pāṭaligāmiyavagga), 10 kinh:** sắp đăng.
+
+Tên phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāli (bản dịch chỉ đánh số kinh).
+
+Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Kinh xảy ra ở Sāvatthī, tại Jetavana. Bản Việt liệt kê mười một vị Tôn giả cùng đi đến, mở đầu bằng "Tôn giả Sàriputta (Xá-lợi-phất), Tôn giả Mahàmoggallàna (Ðại Mục-kiền-liên)". Danh sách có cả Tôn giả Devadatta, khi ấy còn là một Tỳ-kheo trong Tăng.
+
+## Nguyên văn
+
+Bản Việt dẫn trọn (kinh ngắn); phần Pāli dẫn đoạn câu hỏi và bài kệ.
+
+<div class="kinh"><div class="kinh-head">Kinh Các Bà-la-môn - Ud 1.5 (Brāhmaṇasutta)</div><div class="kinh-body">
+<p class="pali">Addasā kho bhagavā te āyasmante dūratova āgacchante; disvāna bhikkhū āmantesi: “ete, bhikkhave, brāhmaṇā āgacchanti; ete, bhikkhave, brāhmaṇā āgacchantī”ti.<br/>Evaṁ vutte, aññataro brāhmaṇajātiko bhikkhu bhagavantaṁ etadavoca: “kittāvatā nu kho, bhante, brāhmaṇo hoti, katame ca pana brāhmaṇakaraṇā dhammā”ti?<br/>Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Bāhitvā pāpake dhamme, ye caranti sadā satā;<br/>Khīṇasaṁyojanā buddhā, te ve lokasmi brāhmaṇā”ti.<br/>Pañcamaṁ.</p>
+<p class="viet">Như vầy tôi nghe:</p>
+<p class="viet">Một thời Thế Tôn trú ở Sàvatthi (Xá-vệ) tại Jetavana (Kỳ-đà-lâm), khu vườn ông Anàthapindika (Cấp Cô Ðộc). Lúc bấy giờ, Tôn giả Sàriputta (Xá-lợi-phất), Tôn giả Mahàmoggallàna (Ðại Mục-kiền-liên) Tôn giả Mahàkassapa (Ðại Ca-diếp), Tôn giả Mahàkaccayàna (Ðại Ca-chiên-diên), Tôn giả Mahàkotthita (Ðại Câu-thi-la), Tôn giả Mahàkappina (Ðại kiếp-tân-na), Tôn giả Mahàcunda (Ðại-Thuần-đà), Tôn giả Anuruddha (A-na-luật-đà), Tôn giả Revata (Ly-bà-đà), Tôn giả Devadatta (Ðề-bà-đạt-đa), Tôn giả Ananda (A-nan) đi đến Thế Tôn. Thế Tôn thấy các Tôn giả ấy từ xa đi đến, thấy vậy liền nói với các Tỳ-kheo:</p>
+<p class="viet">- Này các Tỳ-kheo, các Bà-la-môn này đang đi đến. Này các Tỳ-kheo, các Bà-la-môn này đang đi đến.</p>
+<p class="viet">Khi được nói vậy, một Tỳ-kheo, thọ sanh là Bà-la-môn, bạch Thế Tôn:</p>
+<p class="viet">- Cho đến như thế nào, bạch Thế Tôn, là Bà-la-môn, và có bao nhiêu pháp, tác thành Bà-la-môn?</p>
+<p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
+<p class="viet"><em>5. Sau khi loại ác pháp,<br/>Ai thường hành chánh niệm,<br/>Kiết sử đoạn, giác ngộ,<br/>Những vị ấy ở đời,<br/>Thật là Bà-la-môn.</em></p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud1.5/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Một câu nói gây thắc mắc.** Đức Phật lặp hai lần: "các Bà-la-môn này đang đi đến". Một Tỳ-kheo "thọ sanh là Bà-la-môn" nghe vậy liền hỏi: "Cho đến như thế nào, bạch Thế Tôn, là Bà-la-môn, và có bao nhiêu pháp, tác thành Bà-la-môn?"
+
+**Lời cảm hứng.** Bài kệ ngắn năm câu: "Sau khi loại ác pháp, Ai thường hành chánh niệm, Kiết sử đoạn, giác ngộ". Đó là định nghĩa, và các vị đang đi đến là ví dụ sống.
+
+## Ý nghĩa
+
+[Ud 1.4](/blog/ud1-4-kinh-humhunka/) trả lời cho một Bà-la-môn ngoài Tăng; Ud 1.5 trả lời cho một Tỳ-kheo xuất thân Bà-la-môn. Cả hai cùng chuyển chữ Bà-la-môn từ dòng họ sang phẩm hạnh. Ba yếu tố trong kệ là loại ác pháp, [chánh niệm](/tra-cuu/chanh-niem/) và đoạn kiết sử; [Pháp Cú 397](/blog/phap-cu-397-doan-het-cac-kiet-su/) cũng gọi người đoạn hết kiết sử là Bà-la-môn.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Tôn giả Sāriputta · Tôn giả Mahāmoggallāna · Tôn giả Mahākassapa · Tôn giả Ānanda
+- **Thuật ngữ:** [Chánh niệm](/tra-cuu/chanh-niem/) · [Giải thoát](/tra-cuu/giai-thoat/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 1: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
+- Pāli Mahāsaṅgīti: [suttacentral.net/ud1.5/pli/ms](https://suttacentral.net/ud1.5/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/ud1.5 (Uv 33, T 213.33, Ne 37).
