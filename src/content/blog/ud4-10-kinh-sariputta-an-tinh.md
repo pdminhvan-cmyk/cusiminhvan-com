@@ -1,0 +1,92 @@
+---
+title: "Ud 4.10 - Kinh Sāriputta An Tịnh (Phật Tự Thuyết, Sāriputtaupasamasutta)"
+seoTitle: "Ud 4.10 - Kinh Sāriputta An Tịnh: tâm tịnh, dứt dây sanh tử"
+description: "Phật Tự Thuyết 4.10: Tôn giả Sāriputta ngồi quán sát sự an tịnh của mình; Đức Phật nói kệ: Tỷ-kheo tâm an tịnh, chặt dây sanh tử, thoát khỏi ma trói buộc."
+pubDate: 2026-12-30T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-tu-thuyet", "udana", "pham-meghiya", "pali-tang"]
+work: "Udana (Phật Tự Thuyết), Tiểu Bộ - Phẩm Meghiya, Sāriputtaupasamasutta"
+heroImage: "/images/posts/ud4-10-hero-v1.webp"
+heroAlt: "Đức Phật ngồi thiền trên tòa sen dưới gốc cây lớn, bên cạnh một vị Tỳ-kheo ngồi kiết-già - Phật Tự Thuyết 4.10"
+faq:
+  - { q: "Ud 4.10 kể chuyện gì?", a: "Tại Jetavana, Tôn giả Sāriputta ngồi kiết-già không xa Đức Phật, lưng thẳng, quán sát sự an tịnh của chính mình. Đức Phật thấy vậy và nói lời cảm hứng." }
+  - { q: "Lời cảm hứng nói gì?", a: "Tỷ-kheo có tâm an tịnh, đã chặt đứt dây dẫn đến tái sanh, thì luân hồi sanh tử đã tận và vị ấy thoát khỏi sự trói buộc của Ma." }
+  - { q: "Ud 4.10 khác Ud 4.7 thế nào?", a: "Cả hai đều có Tôn giả Sāriputta ngồi gần Đức Phật. Ud 4.7 tả một chuỗi đức hạnh; Ud 4.10 chỉ nói một việc: Tôn giả đang quán sát sự an tịnh của mình." }
+  - { q: "Ud 4.10 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T212, T213 và Udānavarga 32 (phẩm Tỳ-kheo)." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.10"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Sāriputta An Tịnh* (<span class="pali">Sāriputtaupasamasutta</span>), kinh cuối phẩm Meghiya. Tôn giả Sāriputta ngồi "quán sát sự an tịnh của mình". Lời cảm hứng: "Tỷ-kheo tâm an tịnh, Chặt đứt dây sanh tử".
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** bản Hán T212, T213, Udānavarga 32.
+
+## Mục lục Phật Tự Thuyết trên site
+
+**1. Phẩm Bồ Đề (Bodhivagga), 10 kinh:** [Ud 1.1 - Kinh Giác Ngộ Thứ Nhất](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Ud 1.2 - Kinh Giác Ngộ Thứ Hai](/blog/ud1-2-kinh-giac-ngo-thu-hai/) · [Ud 1.3 - Kinh Giác Ngộ Thứ Ba](/blog/ud1-3-kinh-giac-ngo-thu-ba/) · [Ud 1.4 - Kinh Huṁhuṅka](/blog/ud1-4-kinh-humhunka/) · [Ud 1.5 - Kinh Các Bà-la-môn](/blog/ud1-5-kinh-cac-ba-la-mon/) · [Ud 1.6 - Kinh Mahākassapa](/blog/ud1-6-kinh-mahakassapa/) · [Ud 1.7 - Kinh Ajakalāpaka](/blog/ud1-7-kinh-ajakalapaka/) · [Ud 1.8 - Kinh Saṅgāmaji](/blog/ud1-8-kinh-sangamaji/) · [Ud 1.9 - Kinh Những Người Bện Tóc](/blog/ud1-9-kinh-nhung-nguoi-ben-toc/) · [Ud 1.10 - Kinh Bāhiya](/blog/ud1-10-kinh-bahiya/).
+
+**2. Phẩm Mucalinda (Mucalindavagga), 10 kinh:** [Ud 2.1 - Kinh Mucalinda](/blog/ud2-1-kinh-mucalinda/) · [Ud 2.2 - Kinh Các Vua](/blog/ud2-2-kinh-cac-vua/) · [Ud 2.3 - Kinh Cây Gậy](/blog/ud2-3-kinh-cay-gay/) · [Ud 2.4 - Kinh Cung Kính](/blog/ud2-4-kinh-cung-kinh/) · [Ud 2.5 - Kinh Nam Cư Sĩ](/blog/ud2-5-kinh-nam-cu-si/) · [Ud 2.6 - Kinh Người Vợ Có Thai](/blog/ud2-6-kinh-nguoi-vo-co-thai/) · [Ud 2.7 - Kinh Người Con Một](/blog/ud2-7-kinh-nguoi-con-mot/) · [Ud 2.8 - Kinh Suppavāsā](/blog/ud2-8-kinh-suppavasa/) · [Ud 2.9 - Kinh Visākhā](/blog/ud2-9-kinh-visakha/) · [Ud 2.10 - Kinh Bhaddiya](/blog/ud2-10-kinh-bhaddiya/).
+
+**3. Phẩm Nanda (Nandavagga), 10 kinh:** [Ud 3.1 - Kinh Quả Của Nghiệp](/blog/ud3-1-kinh-qua-cua-nghiep/) · [Ud 3.2 - Kinh Nanda](/blog/ud3-2-kinh-nanda/) · [Ud 3.3 - Kinh Yasoja](/blog/ud3-3-kinh-yasoja/) · [Ud 3.4 - Kinh Sāriputta](/blog/ud3-4-kinh-sariputta/) · [Ud 3.5 - Kinh Mahāmoggallāna](/blog/ud3-5-kinh-mahamoggallana/) · [Ud 3.6 - Kinh Pilindavaccha](/blog/ud3-6-kinh-pilindavaccha/) · [Ud 3.7 - Kinh Lời Cảm Hứng Của Sakka](/blog/ud3-7-kinh-loi-cam-hung-cua-sakka/) · [Ud 3.8 - Kinh Người Khất Thực](/blog/ud3-8-kinh-nguoi-khat-thuc/) · [Ud 3.9 - Kinh Nghề Nghiệp](/blog/ud3-9-kinh-nghe-nghiep/) · [Ud 3.10 - Kinh Thế Gian](/blog/ud3-10-kinh-the-gian/).
+
+**4. Phẩm Meghiya (Meghiyavagga), 10 kinh:** [Ud 4.1 - Kinh Meghiya](/blog/ud4-1-kinh-meghiya/) · [Ud 4.2 - Kinh Tháo Động](/blog/ud4-2-kinh-thao-dong/) · [Ud 4.3 - Kinh Người Chăn Bò](/blog/ud4-3-kinh-nguoi-chan-bo/) · [Ud 4.4 - Kinh Dạ-xoa Đánh](/blog/ud4-4-kinh-da-xoa-danh/) · [Ud 4.5 - Kinh Con Voi](/blog/ud4-5-kinh-con-voi/) · [Ud 4.6 - Kinh Piṇḍola](/blog/ud4-6-kinh-pindola/) · [Ud 4.7 - Kinh Sāriputta](/blog/ud4-7-kinh-sariputta/) · [Ud 4.8 - Kinh Sundarī](/blog/ud4-8-kinh-sundari/) · [Ud 4.9 - Kinh Upasena](/blog/ud4-9-kinh-upasena/) · **Ud 4.10 - Kinh Sāriputta An Tịnh**.
+
+**5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh:** sắp đăng.
+
+**6. Phẩm Sanh Ra Đã Mù (Jaccandhavagga), 10 kinh:** sắp đăng.
+
+**7. Phẩm Nhỏ (Cūḷavagga), 10 kinh:** sắp đăng.
+
+**8. Phẩm Pāṭaligāma (Pāṭaligāmiyavagga), 10 kinh:** sắp đăng.
+
+Tên phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāli (bản dịch chỉ đánh số kinh).
+
+Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Đức Phật trú ở [Sāvatthī](/tra-cuu/savatthi/), tại [Jetavana](/tra-cuu/ky-vien/), khu vườn ông [Anāthapiṇḍika](/tra-cuu/anathapindika/). Đây là lần thứ hai trong phẩm [Tôn giả Sāriputta](/tra-cuu/sariputta/) ngồi gần Đức Phật, sau [Ud 4.7](/blog/ud4-7-kinh-sariputta/).
+
+## Nguyên văn
+
+Toàn bộ kinh và lời cảm hứng ngữ:
+
+<div class="kinh"><div class="kinh-head">Kinh Sāriputta An Tịnh - Ud 4.10 (Sāriputtaupasamasutta)</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme.<br/>Tena kho pana samayena āyasmā sāriputto bhagavato avidūre nisinno hoti pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya attano upasamaṁ paccavekkhamāno.<br/>Addasā kho bhagavā āyasmantaṁ sāriputtaṁ avidūre nisinnaṁ pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya attano upasamaṁ paccavekkhamānaṁ.<br/>Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Upasantasantacittassa, netticchinnassa bhikkhuno;<br/>Vikkhīṇo jātisaṁsāro, mutto so mārabandhanā”ti.<br/>Dasamaṁ.<br/>Meghiyavaggo catuttho.</p>
+<p class="viet">Như vậy tôi nghe:</p>
+<p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn của ông Anàthapindika. Lúc bấy giờ, Tôn giả Sàriputta ngồi xa Thế Tôn không bao nhiêu, ngồi kiết-già, lưng thẳng, quán sát sự an tịnh của mình. Thế Tôn thấy Tôn giả Sàriuptta, ngồi xa Thế Tôn không bao nhiêu, ngồi kiết-già, lưng thẳng, quán sát sự an tịnh của mình.</p>
+<p class="viet">Rồi Thế Tôn sau khi biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng:</p>
+<p class="viet"><em>11. Tỷ-kheo tâm an tịnh,<br/>Chặt đứt dây sanh tử,<br/>Luân hồi sanh tử tận,<br/>Thoát khỏi ma trói buộc.</em></p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud4.10/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Quán sát sự an tịnh.** Kinh không tả đề mục thiền; chỉ nói Tôn giả quán xét lại sự an tịnh đã đạt được nơi mình.
+
+**Bài kệ.** Bốn câu: tâm an tịnh, dây đã cắt, luân hồi đã tận, thoát khỏi [Ma](/tra-cuu/ma-vuong/) trói buộc.
+
+## Chỗ khác nhau giữa bản Việt và Pāli
+
+- Pāli <span class="pali">attano upasamaṁ paccavekkhamāno</span>: đang quán xét sự an tịnh của chính mình; bản Việt "quán sát sự an tịnh của mình".
+- Pāli <span class="pali">Upasantasantacittassa</span> lặp hai chữ cùng gốc (an tịnh, tịnh), nhấn mạnh tâm hoàn toàn lắng yên; bản Việt gọn thành "Tỷ-kheo tâm an tịnh".
+- Pāli <span class="pali">netticchinnassa</span>: người đã cắt sợi dây dẫn (đến tái sanh); bản Việt "Chặt đứt dây sanh tử".
+
+## Ý nghĩa
+
+Phẩm Meghiya mở đầu bằng [Ud 4.1](/blog/ud4-1-kinh-meghiya/), khi tâm Tôn giả Meghiya còn bị ác tầm quấy nhiễu, và khép lại bằng hình ảnh Tôn giả Sāriputta lặng lẽ quán sát sự an tịnh. Đọc liền cả phẩm thấy một đường đi: từ tâm dao động đến tâm [giải thoát](/tra-cuu/giai-thoat/), hết [luân hồi](/tra-cuu/luan-hoi/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Sāriputta](/tra-cuu/sariputta/) · [Anāthapiṇḍika](/tra-cuu/anathapindika/)
+- **Địa danh:** [Sāvatthī](/tra-cuu/savatthi/) · [Jetavana](/tra-cuu/ky-vien/)
+- **Thuật ngữ:** [Ma vương](/tra-cuu/ma-vuong/) · [Giải thoát](/tra-cuu/giai-thoat/) · [Luân hồi](/tra-cuu/luan-hoi/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 4: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm)
+- Pāli Mahāsaṅgīti: [suttacentral.net/ud4.10/pli/ms](https://suttacentral.net/ud4.10/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/ud4.10 (T212, T213, Uv 32).

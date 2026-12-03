@@ -151,6 +151,8 @@ Kinh là một bản giáo khoa thu nhỏ: Tứ Thánh Đế được trình bà
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Phật Tự Thuyết:** [Ud 4.9 - Kinh Upasena](/blog/ud4-9-kinh-upasena/): SuttaCentral xếp làm kinh tương đương; Tôn giả Upasena và bài kệ về bậc đoạn hữu ái, hết tái sanh (Pāli: https://suttacentral.net/ud4.9).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Lậu hoặc](/tra-cuu/lau-hoac/) · [Luân hồi](/tra-cuu/luan-hoi/) · [Vô thường](/tra-cuu/vo-thuong/) · [A-la-hán](/tra-cuu/a-la-han/)
