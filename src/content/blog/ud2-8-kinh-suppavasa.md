@@ -1,0 +1,100 @@
+---
+title: "Ud 2.8 - Kinh Suppavāsā (Phật Tự Thuyết, Suppavāsāsutta)"
+seoTitle: "Ud 2.8 - Kinh Suppavāsā: khổ đau giả dạng an lạc"
+description: "Phật Tự Thuyết 2.8: Suppavāsā mang thai bảy năm, sinh con an lành nhờ lời Đức Phật, rồi vẫn muốn có thêm bảy con; lời cảm hứng: khổ giả dạng lạc."
+pubDate: 2026-12-08T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-tu-thuyet", "udana", "pham-mucalinda", "pali-tang", "tham-ai"]
+work: "Udana (Phật Tự Thuyết), Tiểu Bộ - Phẩm Mucalinda, Suppavāsāsutta"
+heroImage: "/images/posts/ud2-8-hero-v1.webp"
+heroAlt: "Một vị trưởng lão mỉm cười ngồi trên ghế đá trong khu vườn cổ - Phật Tự Thuyết 2.8 Kinh Suppavāsā"
+faq:
+  - { q: "Ud 2.8 kể chuyện gì?", a: "Suppavāsā, con gái dòng Koliya, mang thai bảy năm và đau đẻ bảy ngày. Bà nhờ chồng đến đảnh lễ Đức Phật; với lời chúc của Ngài, bà sinh con an lành, rồi cúng dường chư Tăng bảy ngày." }
+  - { q: "Tôn giả Moggallāna làm gì trong kinh?", a: "Một cư sĩ hộ trì Tôn giả Mahā Moggallāna đã thỉnh trai Tăng trước. Tôn giả thuyết phục ông nhường lượt, bảo đảm cho ông về tài sản và thọ mạng, còn lòng tin thì ông phải tự bảo đảm." }
+  - { q: "Lời cảm hứng của Ud 2.8 nói gì?", a: "Cái không vui mang dáng vui, cái không đáng yêu mang dáng đáng yêu, khổ mang dáng lạc, và chúng chế ngự người phóng dật." }
+  - { q: "Ud 2.8 có kinh tương đương không?", a: "Theo SuttaCentral: Jātaka 100 (Asātarūpa), Udānavarga 5 và các bản Hán. Trên site chưa có các bản này." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.8"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Suppavāsā* (<span class="pali">Suppavāsāsutta</span>). Đứa trẻ nói với Tôn giả Sāriputta: "Con đã sống bảy năm trong các ghè đầy máu!" Vậy mà người mẹ thưa: "con muốn có bảy người con trai như vậy!" Lời cảm hứng: "Khổ đau, giả dạng lạc".
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** Jātaka 100 (Asātarūpa), Udānavarga 5 (Phạn), bản Hán T210, T212, T213. Trên site chưa có các bản này.
+
+## Mục lục Phật Tự Thuyết trên site
+
+**1. Phẩm Bồ Đề (Bodhivagga), 10 kinh:** [Ud 1.1 - Kinh Giác Ngộ Thứ Nhất](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Ud 1.2 - Kinh Giác Ngộ Thứ Hai](/blog/ud1-2-kinh-giac-ngo-thu-hai/) · [Ud 1.3 - Kinh Giác Ngộ Thứ Ba](/blog/ud1-3-kinh-giac-ngo-thu-ba/) · [Ud 1.4 - Kinh Huṁhuṅka](/blog/ud1-4-kinh-humhunka/) · [Ud 1.5 - Kinh Các Bà-la-môn](/blog/ud1-5-kinh-cac-ba-la-mon/) · [Ud 1.6 - Kinh Mahākassapa](/blog/ud1-6-kinh-mahakassapa/) · [Ud 1.7 - Kinh Ajakalāpaka](/blog/ud1-7-kinh-ajakalapaka/) · [Ud 1.8 - Kinh Saṅgāmaji](/blog/ud1-8-kinh-sangamaji/) · [Ud 1.9 - Kinh Những Người Bện Tóc](/blog/ud1-9-kinh-nhung-nguoi-ben-toc/) · [Ud 1.10 - Kinh Bāhiya](/blog/ud1-10-kinh-bahiya/).
+
+**2. Phẩm Mucalinda (Mucalindavagga), 10 kinh:** [Ud 2.1 - Kinh Mucalinda](/blog/ud2-1-kinh-mucalinda/) · [Ud 2.2 - Kinh Các Vua](/blog/ud2-2-kinh-cac-vua/) · [Ud 2.3 - Kinh Cây Gậy](/blog/ud2-3-kinh-cay-gay/) · [Ud 2.4 - Kinh Cung Kính](/blog/ud2-4-kinh-cung-kinh/) · [Ud 2.5 - Kinh Nam Cư Sĩ](/blog/ud2-5-kinh-nam-cu-si/) · [Ud 2.6 - Kinh Người Vợ Có Thai](/blog/ud2-6-kinh-nguoi-vo-co-thai/) · [Ud 2.7 - Kinh Người Con Một](/blog/ud2-7-kinh-nguoi-con-mot/) · **Ud 2.8 - Kinh Suppavāsā** · [Ud 2.9 - Kinh Visākhā](/blog/ud2-9-kinh-visakha/) · [Ud 2.10 - Kinh Bhaddiya](/blog/ud2-10-kinh-bhaddiya/).
+
+**3. Phẩm Nanda (Nandavagga), 10 kinh:** sắp đăng.
+
+**4. Phẩm Meghiya (Meghiyavagga), 10 kinh:** sắp đăng.
+
+**5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh:** sắp đăng.
+
+**6. Phẩm Sanh Ra Đã Mù (Jaccandhavagga), 10 kinh:** sắp đăng.
+
+**7. Phẩm Nhỏ (Cūḷavagga), 10 kinh:** sắp đăng.
+
+**8. Phẩm Pāṭaligāma (Pāṭaligāmiyavagga), 10 kinh:** sắp đăng.
+
+Tên phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāli (bản dịch chỉ đánh số kinh).
+
+Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Đức Phật trú ở Kuṇḍikā, rừng Kuṇḍadhāna. Bà Suppavāsā thuộc dòng Koliya mang thai bảy năm, đau đẻ đến ngày thứ bảy. Giữa cơn đau, bà giữ ba niệm về Phật, Pháp, Tăng: "Thật sự an lạc là Niết-bàn, tại đây khổ đau này không có mặt".
+
+## Nguyên văn
+
+Đoạn mở đầu, cảnh cúng dường, câu hỏi của Tôn giả Sāriputta và trọn lời cảm hứng ngữ (phần giữa kể việc nhờ chồng đi thưa và Tôn giả Moggallāna xin đổi lượt, xem bản đầy đủ ở nguồn):
+
+<div class="kinh"><div class="kinh-head">Kinh Suppavāsā - Ud 2.8 (Suppavāsāsutta)</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā kuṇḍikāyaṁ viharati kuṇḍadhānavane.<br/>Tena kho pana samayena suppavāsā koliyadhītā satta vassāni gabbhaṁ dhāreti.<br/>Sattāhaṁ mūḷhagabbhā sā dukkhāhi tibbāhi kharāhi kaṭukāhi vedanāhi phuṭṭhā tīhi vitakkehi adhivāseti: “sammāsambuddho vata so bhagavā yo imassa evarūpassa dukkhassa pahānāya dhammaṁ deseti; suppaṭipanno vata tassa bhagavato sāvakasaṅgho yo imassa evarūpassa dukkhassa pahānāya paṭipanno; susukhaṁ vata taṁ nibbānaṁ yatthidaṁ evarūpaṁ dukkhaṁ na saṁvijjatī”ti.<br/>Atha kho suppavāsā koliyadhītā sattāhaṁ buddhappamukhaṁ bhikkhusaṅghaṁ paṇītena khādanīyena bhojanīyena sahatthā santappesi sampavāresi, tañca dārakaṁ bhagavantaṁ vandāpesi sabbañca bhikkhusaṅghaṁ.<br/>Atha kho āyasmā sāriputto taṁ dārakaṁ etadavoca: “kacci te, dāraka, khamanīyaṁ, kacci yāpanīyaṁ, kacci na kiñci dukkhan”ti?<br/>“Kuto me, bhante sāriputta, khamanīyaṁ, kuto yāpanīyaṁ.<br/>Satta me vassāni lohitakumbhiyaṁ vutthānī”ti.<br/>Atha kho suppavāsā koliyadhītā: “putto me dhammasenāpatinā saddhiṁ mantetī”ti attamanā pamuditā pītisomanassajātā ahosi.<br/>Atha kho bhagavā suppavāsaṁ koliyadhītaraṁ attamanaṁ pamuditaṁ pītisomanassajātaṁ viditvā suppavāsaṁ koliyadhītaraṁ etadavoca: “iccheyyāsi tvaṁ, suppavāse, aññampi evarūpaṁ puttan”ti?<br/>“Iccheyyāmahaṁ, bhagavā, aññānipi evarūpāni satta puttānī”ti.<br/>Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Asātaṁ sātarūpena, piyarūpena appiyaṁ;<br/>Dukkhaṁ sukhassa rūpena, pamattamativattatī”ti.<br/>Aṭṭhamaṁ.</p>
+<p class="viet">Một thời Thế Tôn trú ở Kundiyàya, trong rừng Kunditthàna. Lúc bấy giờ, Suppavàsà, con gái của vua xứ Koliya có thai đến bảy năm và nay bị đau đẻ đến ngày thứ bảy. Dầu nàng cảm giác những cảm thọ khổ đau, nhức nhối, khốc liệt, thống khổ, nàng vẫn duy trì ba niệm: "Thế Tôn thật là bậc Chánh Ðẳng Giác, Ngài thuyết pháp để đoạn tận đau khổ này. Chúng đệ tử của bậc Thế Tôn ấy là khéo hành trì. Chúng hành trì để đoạn tận đau khổ này. Thật sự an lạc là Niết-bàn, tại đây khổ đau này không có mặt ". Rồi Suppavàsà, con vua Koliya gọi ngưòi chồng của mình:</p>
+<p class="viet">Rồi Suppavàsà, con gái vua Koliya, trong bảy ngày mời chúng Tỷ-kheo với Thế Tôn là bậc dẫn đầu, tự tay mời và làm cho thỏa mãn với những món ăn thượng vị, loại cứng và loại mềm và khiến cho đứa trẻ đảnh lễ Thế Tôn và toàn thể chúng Tỷ-kheo. Rồi Tôn giả Sàriputta nói với đứa trẻ:</p>
+<p class="viet">- Này Con, Con có kham nhẫn được không? Con có nuôi sống được không? Con có đau khổ gì không?</p>
+<p class="viet">- Thưa Tôn giả, từ đâu con có thể kham nhẫn? Từ đâu con có thể nuôi sống? Từ đâu con không có đau khổ? Con đã sống bảy năm trong các ghè đầy máu!</p>
+<p class="viet">Rồi Suppavàsà, con gái vua Koliya, nghĩ rằng: "Con ta đang nói chuyện với vị tướng quân về Pháp, hoan hỷ, tín thọ, với tâm hỷ lạc."</p>
+<p class="viet">Rồi Thế Tôn nói với Suppavàsà, con gái vua Koliya:</p>
+<p class="viet">- Này Suppavàsà. Con có muốn một người con trai khác như vậy không?</p>
+<p class="viet">- Bạch Thế Tôn, con muốn có bảy người con trai như vậy!</p>
+<p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này,ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
+<p class="viet"><em>8. Không vui, giả dạng vui,<br/>Không ái, giả dạng ái,<br/>Khổ đau, giả dạng lạc,<br/>Nhiếp phục kẻ phóng dật.</em></p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud2.8/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Lời chúc.** Đức Phật nói: "Mong rằng Suppavàsà, con gái vua Koliya được an lạc, không bệnh, sanh đứa con không có bệnh hoạn". Ngay với lời ấy, bà sinh con an lành.
+
+**Ba điều bảo đảm.** Người cư sĩ hộ trì Tôn giả Mahā [Moggallāna](/tra-cuu/moggallana/) xin bảo đảm về tài sản, thọ mạng và lòng tin. Tôn giả đáp: "Còn về lòng tin, thời ông phải tự bảo đảm!"
+
+**Đứa trẻ và Tôn giả Sāriputta.** Tôn giả [Sāriputta](/tra-cuu/sariputta/) hỏi han, đứa trẻ đáp rằng mình đã ở bảy năm trong bụng mẹ như trong ghè máu. Bản Việt gọi Tôn giả là "vị tướng quân về Pháp", dịch từ Pāli <span class="pali">dhammasenāpati</span> (Pháp tướng quân).
+
+**Lời cảm hứng.** Bà vừa trải qua bảy năm mang thai và bảy ngày đau đẻ, nhưng vì vui với đứa con nên muốn thêm bảy lần nữa. Đức Phật nói: "Không vui, giả dạng vui, Không ái, giả dạng ái".
+
+## Chỗ khác nhau giữa bản Việt và Pāli
+
+- Pāli gọi bà là <span class="pali">koliyadhītā</span>, con gái dòng Koliya; bản Việt dịch "con gái của vua xứ Koliya", có chỗ rút thành "con vua Koliya".
+- Câu cuối Pāli <span class="pali">pamattamativattatī</span> là lấn át người phóng dật; bản Việt dịch "Nhiếp phục kẻ phóng dật", cùng nghĩa.
+
+## Ý nghĩa
+
+Niềm vui có con che mất ký ức về nỗi khổ vừa qua. Đó chính là cách khổ đội lốt lạc. Bài kệ không phủ nhận tình mẹ, mà chỉ ra vì sao người không tỉnh giác cứ quay lại chỗ khổ. Cùng mạch với [Ud 2.7](/blog/ud2-7-kinh-nguoi-con-mot/) ngay trước và [Pháp Cú 21](/blog/phap-cu-21-khong-phong-dat-duong-bat-tu/) về không phóng dật.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · bà Suppavāsā · [Tôn giả Sāriputta](/tra-cuu/sariputta/) · [Tôn giả Moggallāna](/tra-cuu/moggallana/)
+- **Thuật ngữ:** [Niết-bàn](/tra-cuu/niet-ban/) · [Tam bảo](/tra-cuu/tam-bao/) · [Ái (taṇhā)](/tra-cuu/ai-tanha/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 2: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
+- Pāli Mahāsaṅgīti: [suttacentral.net/ud2.8/pli/ms](https://suttacentral.net/ud2.8/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/ud2.8 (Ja 100, Uv 5, T210, T212, T213).

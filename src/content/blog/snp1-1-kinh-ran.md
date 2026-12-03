@@ -86,6 +86,8 @@ Kinh Rắn đặt nền cho cả Kinh Tập: buông là việc tự nhiên của
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Phật Tự Thuyết:** [Ud 2.10 - Kinh Bhaddiya](/blog/ud2-10-kinh-bhaddiya/): câu kệ yassantarato na santi kopā cũng là lời cảm hứng của Đức Phật về Tôn giả Bhaddiya (Pāli: https://suttacentral.net/ud2.10).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tùy miên](/tra-cuu/tuy-mien/) · [Tham](/tra-cuu/tham/) · [Dục tham](/tra-cuu/duc-tham/)
