@@ -47,11 +47,14 @@ Có vị đem chuyện bạch lên [Đức Phật](/tra-cuu/duc-phat/). Hai lầ
 
 ## Ý nghĩa
 
-Bài kệ đặt tay đúng vào mạch của câu chuyện: một Tăng đoàn tan vỡ không phải vì chuyện lớn, mà vì không ai chịu lùi một bước. Chữ Pāḷi then chốt ở vế đầu là <span class="pali">yamāmase</span> — một nhắc nhở rằng tất cả chúng ta "đang đi về cái chết", ai rồi cũng phải diệt vong. Người đang cãi nhau thì **quên mất điều đó**: họ xử sự như thể mình sẽ còn mãi để thắng cho bằng được, nên mỗi lời qua tiếng lại cứ chất thêm.
+Vì sao câu kệ nghe như lạc đề so với chuyện cãi nhau? Mấu chốt nằm ở một chữ Pāli khó: <span class="pali">yamāmase</span> ở câu thứ hai. Chữ này được hiểu theo hai cách, và mỗi bản dịch chọn một cách:
 
-Vế sau lật ngược lại: <span class="pali">Ye ca tattha vijānanti</span> — *những ai hiểu được chỗ ấy*, tức những ai nhớ ra rằng mình cũng vô thường, cũng sẽ chết — thì <span class="pali">tato sammanti medhagā</span>, "tranh chấp từ đó lặng yên". <span class="pali">Medhaga</span> là sự cãi cọ, kình chống; nó không được dập tắt bằng một phán quyết ai đúng ai sai, mà tắt ngay khi một người sực nhớ: trước cái chết đang tới gần, hơn thua này còn nghĩa lý gì.
+- **Cách hiểu: rồi ai cũng phải chết** (khớp tiêu đề bài này): Acharya Buddharakkhita dịch kệ 6 là "There are those who do not realize that one day we all must die. But those who do realize this settle their quarrels." ([nguồn](https://www.accesstoinsight.org/tipitaka/kn/dhp/dhp.01.budd.html)) Bản Việt của Hòa thượng Minh Châu đi theo hướng này nhưng dịch gọn thành "Chúng ta đây bị hại" ([nguồn](https://thienphatgiao.org/kinh-phap-cu-thich-minh-chau-dich/)) - "bị hại" ở đây chính là *đang bị hủy diệt*, chứ không phải bị ai làm hại.
+- **Cách hiểu theo ngữ pháp động từ** <span class="pali">yamati</span> (kiềm chế): Bhikkhu Sujato dịch câu này là "let us, who do understand this, restrain ourselves in this regard" ([nguồn](https://suttacentral.net/dhp6/en/sujato)) - tức *hãy tự kiềm chế*.
 
-Đây cũng là lý do Đức Phật không dùng uy quyền ép buộc. Ngài có thể ra lệnh, nhưng tranh chấp ép xuống bằng quyền lực chỉ lặng ngoài mặt. Thứ làm nó **lặng thật** là cái thấy bên trong mỗi người — và cái thấy ấy không ai cưỡng vào cho ai được. Khi chúng Tăng chưa tự thấy, Ngài chọn cách lui về rừng, để chính sự vắng mặt của bậc Đạo Sư trở thành tiếng chuông đánh thức họ.
+Hai cách hiểu không chống nhau mà bổ sung nhau. Đặt vào chuyện Kosambī: hai phe Tăng cãi nhau vì một gáo nước, ai cũng hành xử như thể mình còn mãi để thắng cho bằng được. Người nhớ ra rằng ai rồi cũng hoại diệt thì tự biết dừng lời - và chính sự tự kiềm chế ấy làm tranh chấp lắng xuống: <span class="pali">tato sammanti medhagā</span>, theo Sujato là "for that is how conflicts are laid to rest" ([nguồn](https://suttacentral.net/dhp6/en/sujato)); bản Minh Châu: "Tranh luận được lắng êm".
+
+Đây cũng là lý do Đức Phật không dùng uy quyền áp buộc. Tranh chấp bị đè xuống bằng quyền lực chỉ lặng ngoài mặt. Thứ làm nó **lặng thật** là cái thấy bên trong mỗi người - và cái thấy ấy không ai cưỡng vào cho ai được. Khi chúng Tăng chưa tự thấy, Ngài chọn cách lui vào rừng, để chính sự vắng mặt của bậc Đạo Sư trở thành tiếng chuông đánh thức họ.
 
 > *Bài này là ghi chép học tập: phần lời kệ và tích truyện được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
