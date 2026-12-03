@@ -60,6 +60,7 @@ Bầy trẻ trong truyện chính là phép thử gần gũi nhất. Cái gậy 
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 18 **Đao Trượng** <span class="han">刀杖品</span>, câu <span class="han">能常安群生，不加諸楚毒，現世不逢害，後世長安隱</span> (T 0565b05, SuttaCentral xếp là Verse 305). Bản Hán gộp cặp kệ Pāḷi 131-132 và chỉ diễn mặt khẳng định (không hại → được yên), lại thêm ý "đời này không gặp tai hại".
 - **English:** *Dhammapada* 131-132, bản dịch Bhikkhu Sujato: *"Creatures love happiness, so if you harm them with a stick in search of your own happiness, after death you won't find happiness."* và vế ngược lại: *"…if you don't harm them… after death you will find happiness."*
+- **Phật Tự Thuyết:** [Ud 2.3 - Kinh Cây Gậy](/blog/ud2-3-kinh-cay-gay/): cùng bài kệ này trong Phật Tự Thuyết, đám trẻ lấy gậy hành hạ con rắn giữa Sāvatthī và Jetavana.
 
 ## Tra cứu trong bài
 

@@ -1,0 +1,86 @@
+---
+title: "Ud 2.5 - Kinh Nam Cư Sĩ (Phật Tự Thuyết, Upāsakasutta)"
+seoTitle: "Ud 2.5 - Kinh Nam Cư Sĩ: bận việc nên lâu không đến"
+description: "Phật Tự Thuyết 2.5: nam cư sĩ thưa đã lâu muốn đến mà bận việc; Đức Phật nói lời cảm hứng: an lạc người không sở hữu, kẻ có sở hữu bị trói buộc."
+pubDate: 2026-12-06T10:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-tu-thuyet", "udana", "pham-mucalinda", "pali-tang", "giai-thoat"]
+work: "Udana (Phật Tự Thuyết), Tiểu Bộ - Phẩm Mucalinda, Upāsakasutta"
+heroImage: "/images/posts/ud2-5-hero-v1.webp"
+heroAlt: "Một nam cư sĩ đảnh lễ Đức Phật rồi ngồi xuống một bên - Phật Tự Thuyết 2.5 Kinh Nam Cư Sĩ"
+faq:
+  - { q: "Ud 2.5 kể chuyện gì?", a: "Một nam cư sĩ từ Icchānaṅgala đến Sāvatthī lo công việc, xong việc mới đến yết kiến Đức Phật. Ngài nói đã lâu ông mới tạo được cơ hội đến đây; ông thưa vì bận bịu nhiều việc phải làm." }
+  - { q: "Lời cảm hứng của Ud 2.5 nói gì?", a: "Người thấu hiểu Chánh pháp, nghe nhiều, không có gì sở hữu thì an lạc; hãy xem kẻ có sở hữu bị não hại, người này bị trói buộc vào người khác." }
+  - { q: "Bản Việt và bản Pāli có khác nhau không?", a: "Có. Câu Pāli sukhaṁ vata tassa na hoti kiñci nghĩa là an lạc thay người không có gì; bản Việt dịch thành Không xem bất cứ gì / Là an lạc của mình. Bài viết ghi cả hai để người đọc đối chiếu." }
+  - { q: "Ud 2.5 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 30 (Phạn, Tạng), T 212.31 và T 213.30. Trên site chưa có các bản này." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.5"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Nam Cư Sĩ* (<span class="pali">Upāsakasutta</span>). Đức Phật nói: "Ðã lâu rồi, này Nam cư sĩ, ông tạo nên cơ hội này". Cư sĩ thưa mình "bị bận bịu" vì công việc. Lời cảm hứng: "Hãy xem, não hại thay, Những ai có sở hữu".
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi Udānavarga 30 (Phạn, Tạng), T 212.31 và T 213.30. Trên site chưa có các bản này.
+
+## Mục lục Phật Tự Thuyết trên site
+
+**1. Phẩm Bồ Đề (Bodhivagga), 10 kinh:** [Ud 1.1 - Kinh Giác Ngộ Thứ Nhất](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Ud 1.2 - Kinh Giác Ngộ Thứ Hai](/blog/ud1-2-kinh-giac-ngo-thu-hai/) · [Ud 1.3 - Kinh Giác Ngộ Thứ Ba](/blog/ud1-3-kinh-giac-ngo-thu-ba/) · [Ud 1.4 - Kinh Huṁhuṅka](/blog/ud1-4-kinh-humhunka/) · [Ud 1.5 - Kinh Các Bà-la-môn](/blog/ud1-5-kinh-cac-ba-la-mon/) · [Ud 1.6 - Kinh Mahākassapa](/blog/ud1-6-kinh-mahakassapa/) · [Ud 1.7 - Kinh Ajakalāpaka](/blog/ud1-7-kinh-ajakalapaka/) · [Ud 1.8 - Kinh Saṅgāmaji](/blog/ud1-8-kinh-sangamaji/) · [Ud 1.9 - Kinh Những Người Bện Tóc](/blog/ud1-9-kinh-nhung-nguoi-ben-toc/) · [Ud 1.10 - Kinh Bāhiya](/blog/ud1-10-kinh-bahiya/).
+
+**2. Phẩm Mucalinda (Mucalindavagga), 10 kinh, đang đăng:** [Ud 2.1 - Kinh Mucalinda](/blog/ud2-1-kinh-mucalinda/) · [Ud 2.2 - Kinh Các Vua](/blog/ud2-2-kinh-cac-vua/) · [Ud 2.3 - Kinh Cây Gậy](/blog/ud2-3-kinh-cay-gay/) · [Ud 2.4 - Kinh Cung Kính](/blog/ud2-4-kinh-cung-kinh/) · **Ud 2.5 - Kinh Nam Cư Sĩ** · [Ud 2.6 - Kinh Người Vợ Có Thai](/blog/ud2-6-kinh-nguoi-vo-co-thai/) · Ud 2.7-2.10 (sắp đăng).
+
+**3. Phẩm Nanda (Nandavagga), 10 kinh:** sắp đăng.
+
+**4. Phẩm Meghiya (Meghiyavagga), 10 kinh:** sắp đăng.
+
+**5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh:** sắp đăng.
+
+**6. Phẩm Sanh Ra Đã Mù (Jaccandhavagga), 10 kinh:** sắp đăng.
+
+**7. Phẩm Nhỏ (Cūḷavagga), 10 kinh:** sắp đăng.
+
+**8. Phẩm Pāṭaligāma (Pāṭaligāmiyavagga), 10 kinh:** sắp đăng.
+
+Tên phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāli (bản dịch chỉ đánh số kinh).
+
+Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Nam cư sĩ quê ở Icchānaṅgala (bản Việt ghi Icchànanga-laka, theo dạng Pāli <span class="pali">icchānaṅgalako</span>, người ở Icchānaṅgala). Ông đến Sāvatthī vì công việc, xong việc mới ghé đảnh lễ Đức Phật.
+
+## Nguyên văn
+
+Cuộc trò chuyện ngắn và trọn lời cảm hứng ngữ:
+
+<div class="kinh"><div class="kinh-head">Kinh Nam Cư Sĩ - Ud 2.5 (Upāsakasutta)</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme.<br/>Tena kho pana samayena aññataro icchānaṅgalako upāsako sāvatthiṁ anuppatto hoti kenacideva karaṇīyena.<br/>Atha kho so upāsako sāvatthiyaṁ taṁ karaṇīyaṁ tīretvā yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavantaṁ abhivādetvā ekamantaṁ nisīdi.<br/>Ekamantaṁ nisinnaṁ kho taṁ upāsakaṁ bhagavā etadavoca: “cirassaṁ kho tvaṁ, upāsaka, imaṁ pariyāyamakāsi yadidaṁ idhāgamanāyā”ti.<br/>“Cirapaṭikāhaṁ, bhante, bhagavantaṁ dassanāya upasaṅkamitukāmo, api cāhaṁ kehici kehici kiccakaraṇīyehi byāvaṭo.<br/>Evāhaṁ nāsakkhiṁ bhagavantaṁ dassanāya upasaṅkamitun”ti.<br/>Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Sukhaṁ vata tassa na hoti kiñci,<br/>Saṅkhātadhammassa bahussutassa;<br/>Sakiñcanaṁ passa vihaññamānaṁ,<br/>Jano janasmiṁ paṭibandharūpo”ti.<br/>Pañcamaṁ.</p>
+<p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn ông Anàthapindika. Lúc bấy giờ, một nam cư sĩ tên là Icchànanga-laka đi đến Sàvatthi vì một vài công việc phải làm. Nam cư sĩ ấy, sau khi làm công việc xong ở Sàvatthi, đi đến Thế Tôn; sau khi đến, đảnh lễ Thế Tôn rồi ngồi xuống một bên. Thế Tôn nói với nam cư sĩ ấy đang ngồi một bên:</p>
+<p class="viet">- Ðã lâu rồi, này Nam cư sĩ, ông tạo nên cơ hội này, tức là đến đây!</p>
+<p class="viet">- Bạch Thế Tôn, đã lâu rồi, con muốn yết kiến Thế Tôn. Nhưng con bị bận bịu lợi bởi những công việc phải làm này nên con không thể đi đến yết kiến Thế Tôn được.</p>
+<p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
+<p class="viet"><em>5. Ai lão luyện Chánh pháp,<br/>Ðược nghe nhiều Chánh pháp,<br/>Không xem bất cứ gì<br/>Là an lạc của mình.<br/>Hãy xem, não hại thay,<br/>Những ai có sở hữu,<br/>Khiến cho con người này,<br/>Bị trói buộc người khác.</em></p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud2.5/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Một lời chào.** Câu của Đức Phật nhẹ nhàng, không trách: đã lâu ông mới đến. Câu trả lời thì rất quen: "đã lâu rồi, con muốn yết kiến Thế Tôn", nhưng việc nhà chưa cho phép.
+
+**Lời cảm hứng và chỗ khác bản.** Câu mở đầu bản Pāli <span class="pali">sukhaṁ vata tassa na hoti kiñci</span> nghĩa là an lạc thay người không có gì. Bản Việt dịch: "Không xem bất cứ gì, Là an lạc của mình". Hai câu sau thống nhất ở ý: "Khiến cho con người này, Bị trói buộc người khác."
+
+## Ý nghĩa
+
+Người cư sĩ không làm gì sai; ông chỉ bận. Đức Phật dùng chuyện ấy để chỉ cái giá của sở hữu: càng có nhiều thứ phải giữ, càng ít tự do để làm điều mình thật muốn. Không có gì sở hữu ở đây không chỉ là ít tài sản, mà là không chấp giữ, gần với [giải thoát](/tra-cuu/giai-thoat/). Cùng ý có [Pháp Cú 200](/blog/phap-cu-200-vui-thay-song-khong-so-huu-nuoi-than-bang-hy-lac/): vui thay sống không sở hữu. Kinh kế dùng lại nửa sau bài kệ: [Ud 2.6 - Kinh Người Vợ Có Thai](/blog/ud2-6-kinh-nguoi-vo-co-thai/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · nam cư sĩ ở Icchānaṅgala
+- **Thuật ngữ:** [Giải thoát](/tra-cuu/giai-thoat/) · [Ly tham](/tra-cuu/ly-tham/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 2: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
+- Pāli Mahāsaṅgīti: [suttacentral.net/ud2.5/pli/ms](https://suttacentral.net/ud2.5/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/ud2.5 (Uv 30, T 212.31, T 213.30).
