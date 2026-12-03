@@ -54,7 +54,8 @@ Chữ “phận sự xong” cũng đáng dừng lại. Với người đời, v
 
 ## Đối chiếu các tạng
 
-- **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Phạm Chí 梵志品, b. 35.4 (T 0572b26-27; SC Verse 631), tương ứng phẩm Bà-la-môn (Brāhmaṇavagga). Bài Hán khớp ý thiền tư, không cấu nhiễm, vô lậu; vế “thượng cầu bất khởi” (không còn gì để cầu thêm) tương ứng ý đã đạt đích tối thượng, phận sự đã xong.
+- **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Phạm Chí 梵志品, b. 35.4 (T 0572b26-27; SC Verse 631), tương ứng phẩm Bà-la-môn (Brāhmaṇavagga). Bài Hán khớp ý thiền tư, không cấu nhiễm, vô lậu; vế “thượng cầu bất khởi” (không còn gì để cầu thêm) tương ứng ý đã đạt đích tối thượng, phận sự đã xong.
+- **Kinh Tập:** theo /api/parallels của SuttaCentral, kệ này cũng là kệ mở đầu lời đáp trong [Snp 5.14 - Kinh Udaya](/blog/snp5-14-kinh-udaya/) (Tôn giả Udaya hỏi Đức Phật) và là một kệ trong [Snp 3.9 - Kinh Vāseṭṭha](/blog/snp3-9-kinh-vasettha/).
 - **English:** *Dhammapada* 386, bản dịch Bhikkhu Sujato: *"Absorbed, rid of hopes, their task completed, without defilements, arrived at the highest goal: that’s who I declare a brahmin."*
 
 ## Tra cứu trong bài
