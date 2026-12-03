@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** <span class="han">彌醯經</span> <span class="hanviet-inline">(di hề (ê) kinh)</span> (*Kinh Di-hê*). Tôn giả Di-hê bỏ chỗ hầu [Đức Phật](/tra-cuu/duc-phat/) để vào rừng tu một mình, rồi bị ba niệm ác quấy nhiễu. Phật dạy năm pháp làm chín tâm giải thoát, đứng đầu là [thiện tri thức](/tra-cuu/thien-tri-thuc/), và bốn pháp tu tiếp: bất tịnh, từ, sổ tức, [vô thường](/tra-cuu/vo-thuong/). Được tưởng vô thường thì được tưởng [vô ngã](/tra-cuu/vo-nga/). **Không có kinh Trung Bộ tương đương.**
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** Pāḷi AN9.3, Ud4.1 (xem [suttacentral.net/ma56](https://suttacentral.net/ma56)). Không có kinh Trung Bộ tương đương.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** Pāḷi AN9.3, [Ud 4.1 - Kinh Meghiya](/blog/ud4-1-kinh-meghiya/) (xem [suttacentral.net/ma56](https://suttacentral.net/ma56)). Không có kinh Trung Bộ tương đương.
 
 ## Phẩm Tập tương ưng trên site
 

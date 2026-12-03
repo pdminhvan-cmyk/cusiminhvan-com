@@ -28,9 +28,9 @@ draft: false
 
 **2. Phẩm Mucalinda (Mucalindavagga), 10 kinh:** [Ud 2.1 - Kinh Mucalinda](/blog/ud2-1-kinh-mucalinda/) · [Ud 2.2 - Kinh Các Vua](/blog/ud2-2-kinh-cac-vua/) · [Ud 2.3 - Kinh Cây Gậy](/blog/ud2-3-kinh-cay-gay/) · [Ud 2.4 - Kinh Cung Kính](/blog/ud2-4-kinh-cung-kinh/) · [Ud 2.5 - Kinh Nam Cư Sĩ](/blog/ud2-5-kinh-nam-cu-si/) · [Ud 2.6 - Kinh Người Vợ Có Thai](/blog/ud2-6-kinh-nguoi-vo-co-thai/) · [Ud 2.7 - Kinh Người Con Một](/blog/ud2-7-kinh-nguoi-con-mot/) · [Ud 2.8 - Kinh Suppavāsā](/blog/ud2-8-kinh-suppavasa/) · [Ud 2.9 - Kinh Visākhā](/blog/ud2-9-kinh-visakha/) · [Ud 2.10 - Kinh Bhaddiya](/blog/ud2-10-kinh-bhaddiya/).
 
-**3. Phẩm Nanda (Nandavagga), 10 kinh, đang đăng:** **Ud 3.1 - Kinh Quả Của Nghiệp** · [Ud 3.2 - Kinh Nanda](/blog/ud3-2-kinh-nanda/) · [Ud 3.3 - Kinh Yasoja](/blog/ud3-3-kinh-yasoja/) · [Ud 3.4 - Kinh Sāriputta](/blog/ud3-4-kinh-sariputta/) · [Ud 3.5 - Kinh Mahāmoggallāna](/blog/ud3-5-kinh-mahamoggallana/) · [Ud 3.6 - Kinh Pilindavaccha](/blog/ud3-6-kinh-pilindavaccha/) · [Ud 3.7 - Kinh Lời Cảm Hứng Của Sakka](/blog/ud3-7-kinh-loi-cam-hung-cua-sakka/) · [Ud 3.8 - Kinh Người Khất Thực](/blog/ud3-8-kinh-nguoi-khat-thuc/) · Ud 3.9-3.10 (sắp đăng).
+**3. Phẩm Nanda (Nandavagga), 10 kinh:** **Ud 3.1 - Kinh Quả Của Nghiệp** · [Ud 3.2 - Kinh Nanda](/blog/ud3-2-kinh-nanda/) · [Ud 3.3 - Kinh Yasoja](/blog/ud3-3-kinh-yasoja/) · [Ud 3.4 - Kinh Sāriputta](/blog/ud3-4-kinh-sariputta/) · [Ud 3.5 - Kinh Mahāmoggallāna](/blog/ud3-5-kinh-mahamoggallana/) · [Ud 3.6 - Kinh Pilindavaccha](/blog/ud3-6-kinh-pilindavaccha/) · [Ud 3.7 - Kinh Lời Cảm Hứng Của Sakka](/blog/ud3-7-kinh-loi-cam-hung-cua-sakka/) · [Ud 3.8 - Kinh Người Khất Thực](/blog/ud3-8-kinh-nguoi-khat-thuc/) · [Ud 3.9 - Kinh Nghề Nghiệp](/blog/ud3-9-kinh-nghe-nghiep/) · [Ud 3.10 - Kinh Thế Gian](/blog/ud3-10-kinh-the-gian/).
 
-**4. Phẩm Meghiya (Meghiyavagga), 10 kinh:** sắp đăng.
+**4. Phẩm Meghiya (Meghiyavagga), 10 kinh, đang đăng:** [Ud 4.1 - Kinh Meghiya](/blog/ud4-1-kinh-meghiya/) · [Ud 4.2 - Kinh Tháo Động](/blog/ud4-2-kinh-thao-dong/) · Ud 4.3-4.10 (sắp đăng).
 
 **5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh:** sắp đăng.
 
