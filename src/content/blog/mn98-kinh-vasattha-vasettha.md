@@ -285,6 +285,7 @@ Nghe trọn bài kệ, hai thanh niên thốt lên lời tán thán quen thuộc
 - **Phần kệ "Chánh danh Bà-la-môn" (§11):** song hành với phẩm <span class="deva" lang="pi-Deva">ब्राह्मणवग्ग</span> *Brāhmaṇavagga* của Kinh Pháp Cú ([Dhp 383–423](https://suttacentral.net/dhp383-423/pli/ms)) và các bản Pháp Cú Hán tạng (T210 phẩm 35, T212 phẩm 34, T213 phẩm 33), bản Gāndhārī và Sanskrit Udānavarga 33. **Chưa đối chiếu** chi tiết.
 - **Không có bản Trung A-hàm (Hán tạng) tương đương** riêng cho MN98 trong danh mục SuttaCentral, nên bài này không có mục song tạng Pāḷi–Hán.
 - **Kinh Tập trên site:** toàn bộ kinh này có bài riêng: [Snp 3.9 - Kinh Vāseṭṭha](/blog/snp3-9-kinh-vasettha/) (theo /api/parallels của SuttaCentral).
+- **Kệ lặp lại trong Kinh Tập:** theo /api/parallels, một kệ của kinh này (bậc tu thiền, vô lậu, phận sự đã xong) cũng là kệ đầu của [Snp 5.14 - Kinh Udaya](/blog/snp5-14-kinh-udaya/).
 
 ## Tra cứu trong bài
 
