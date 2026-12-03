@@ -30,7 +30,7 @@ draft: false
 
 **3. Phẩm Nanda (Nandavagga), 10 kinh:** [Ud 3.1 - Kinh Quả Của Nghiệp](/blog/ud3-1-kinh-qua-cua-nghiep/) · [Ud 3.2 - Kinh Nanda](/blog/ud3-2-kinh-nanda/) · [Ud 3.3 - Kinh Yasoja](/blog/ud3-3-kinh-yasoja/) · [Ud 3.4 - Kinh Sāriputta](/blog/ud3-4-kinh-sariputta/) · [Ud 3.5 - Kinh Mahāmoggallāna](/blog/ud3-5-kinh-mahamoggallana/) · [Ud 3.6 - Kinh Pilindavaccha](/blog/ud3-6-kinh-pilindavaccha/) · [Ud 3.7 - Kinh Lời Cảm Hứng Của Sakka](/blog/ud3-7-kinh-loi-cam-hung-cua-sakka/) · [Ud 3.8 - Kinh Người Khất Thực](/blog/ud3-8-kinh-nguoi-khat-thuc/) · [Ud 3.9 - Kinh Nghề Nghiệp](/blog/ud3-9-kinh-nghe-nghiep/) · [Ud 3.10 - Kinh Thế Gian](/blog/ud3-10-kinh-the-gian/).
 
-**4. Phẩm Meghiya (Meghiyavagga), 10 kinh, đang đăng:** [Ud 4.1 - Kinh Meghiya](/blog/ud4-1-kinh-meghiya/) · [Ud 4.2 - Kinh Tháo Động](/blog/ud4-2-kinh-thao-dong/) · [Ud 4.3 - Kinh Người Chăn Bò](/blog/ud4-3-kinh-nguoi-chan-bo/) · [Ud 4.4 - Kinh Dạ-xoa Đánh](/blog/ud4-4-kinh-da-xoa-danh/) · [Ud 4.5 - Kinh Con Voi](/blog/ud4-5-kinh-con-voi/) · [Ud 4.6 - Kinh Piṇḍola](/blog/ud4-6-kinh-pindola/) · Ud 4.7-4.10 (sắp đăng).
+**4. Phẩm Meghiya (Meghiyavagga), 10 kinh:** [Ud 4.1 - Kinh Meghiya](/blog/ud4-1-kinh-meghiya/) · [Ud 4.2 - Kinh Tháo Động](/blog/ud4-2-kinh-thao-dong/) · [Ud 4.3 - Kinh Người Chăn Bò](/blog/ud4-3-kinh-nguoi-chan-bo/) · [Ud 4.4 - Kinh Dạ-xoa Đánh](/blog/ud4-4-kinh-da-xoa-danh/) · [Ud 4.5 - Kinh Con Voi](/blog/ud4-5-kinh-con-voi/) · [Ud 4.6 - Kinh Piṇḍola](/blog/ud4-6-kinh-pindola/) · [Ud 4.7 - Kinh Sāriputta](/blog/ud4-7-kinh-sariputta/) · [Ud 4.8 - Kinh Sundarī](/blog/ud4-8-kinh-sundari/) · [Ud 4.9 - Kinh Upasena](/blog/ud4-9-kinh-upasena/) · [Ud 4.10 - Kinh Sāriputta An Tịnh](/blog/ud4-10-kinh-sariputta-an-tinh/).
 
 **5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh:** sắp đăng.
 
@@ -73,6 +73,8 @@ Lời bạch của chư Tỳ-kheo và trọn lời cảm hứng ngữ:
 Bài kinh dạy cách đứng giữa khen chê mà không bị cuốn đi. Thay vì hỏi ai có lỗi, Đức Phật chỉ về cơ chế của cảm thọ: còn chấp thủ thì còn bị chạm. Đây là cách nhìn [vô ngã](/tra-cuu/vo-nga/) áp dụng vào chuyện bị xúc phạm. Gần ý có [Pháp Cú 133-134](/blog/phap-cu-133-134-cho-noi-loi-tho-im-nhu-chuong-be/): chớ nói lời thô, im lặng như chiếc chuông bể. Cùng phẩm: [Ud 2.2 - Kinh Các Vua](/blog/ud2-2-kinh-cac-vua/).
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+- **Phật Tự Thuyết:** [Ud 4.8 - Kinh Sundarī](/blog/ud4-8-kinh-sundari/): cùng mở đầu về sự cung kính dành cho Đức Phật và chúng Tỳ-kheo, nhưng ngoại đạo đi tới vu khống (Pāli: https://suttacentral.net/ud4.8).
 
 ## Tra cứu trong bài
 

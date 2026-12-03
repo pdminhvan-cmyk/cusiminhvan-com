@@ -1,0 +1,92 @@
+---
+title: "Ud 4.7 - Kinh Sāriputta (Phật Tự Thuyết, Sāriputtasutta)"
+seoTitle: "Ud 4.7 - Kinh Sāriputta: bậc ẩn sĩ không sầu muộn"
+description: "Phật Tự Thuyết 4.7: thấy Tôn giả Sāriputta ngồi kiết-già, ít dục, biết đủ, chú tâm vào tăng thượng tâm, Đức Phật nói kệ về bậc ẩn sĩ không còn sầu muộn."
+pubDate: 2026-12-27T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-tu-thuyet", "udana", "pham-meghiya", "pali-tang"]
+work: "Udana (Phật Tự Thuyết), Tiểu Bộ - Phẩm Meghiya, Sāriputtasutta"
+heroImage: "/images/posts/ud4-7-hero-v1.webp"
+heroAlt: "Đức Phật ngồi thiền trên bệ đá trong rừng, các vị Tỳ-kheo ngồi quanh không xa - Phật Tự Thuyết 4.7 Kinh Sāriputta"
+faq:
+  - { q: "Ud 4.7 kể chuyện gì?", a: "Tại Jetavana, Tôn giả Sāriputta ngồi kiết-già không xa Đức Phật, lưng thẳng, ít dục, biết đủ, viễn ly, tinh cần, chú tâm vào tăng thượng tâm. Đức Phật thấy vậy và nói lời cảm hứng." }
+  - { q: "Lời cảm hứng của Ud 4.7 nói gì?", a: "Bậc ẩn sĩ có tâm tăng thượng, không phóng dật, tu tập trên con đường của bậc hiền trí, thì không sầu muộn, luôn an tịnh và giữ chánh niệm." }
+  - { q: "Ud 4.7 khác Ud 4.6 ở chỗ nào?", a: "Phần văn xuôi gần như cùng khuôn với Ud 4.6 (Kinh Piṇḍola), nhưng nhân vật là Tôn giả Sāriputta và không có chuỗi hạnh đầu đà; bài kệ cũng khác." }
+  - { q: "Ud 4.7 có kinh tương đương không?", a: "Theo SuttaCentral: bài kệ có trong Trưởng Lão Tăng Kệ 1.68, trong giới bổn (Pātimokkha) nhiều bộ phái, bản Hán T210, T212, T213 và Udānavarga 4." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.7"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Sāriputta* (<span class="pali">Sāriputtasutta</span>). Tôn giả Sāriputta ngồi "kiết-già lưng thẳng, ít dục, biết đủ, viễn ly". Lời cảm hứng: "Tâm tăng thượng ẩn sĩ, Không phóng dật, tu tập".
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** Trưởng Lão Tăng Kệ 1.68, Pātimokkha (Pācittiya 22 và các bản Gilgit, Turfan), bản Hán T210, T212, T213, Udānavarga 4.
+
+## Mục lục Phật Tự Thuyết trên site
+
+**1. Phẩm Bồ Đề (Bodhivagga), 10 kinh:** [Ud 1.1 - Kinh Giác Ngộ Thứ Nhất](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Ud 1.2 - Kinh Giác Ngộ Thứ Hai](/blog/ud1-2-kinh-giac-ngo-thu-hai/) · [Ud 1.3 - Kinh Giác Ngộ Thứ Ba](/blog/ud1-3-kinh-giac-ngo-thu-ba/) · [Ud 1.4 - Kinh Huṁhuṅka](/blog/ud1-4-kinh-humhunka/) · [Ud 1.5 - Kinh Các Bà-la-môn](/blog/ud1-5-kinh-cac-ba-la-mon/) · [Ud 1.6 - Kinh Mahākassapa](/blog/ud1-6-kinh-mahakassapa/) · [Ud 1.7 - Kinh Ajakalāpaka](/blog/ud1-7-kinh-ajakalapaka/) · [Ud 1.8 - Kinh Saṅgāmaji](/blog/ud1-8-kinh-sangamaji/) · [Ud 1.9 - Kinh Những Người Bện Tóc](/blog/ud1-9-kinh-nhung-nguoi-ben-toc/) · [Ud 1.10 - Kinh Bāhiya](/blog/ud1-10-kinh-bahiya/).
+
+**2. Phẩm Mucalinda (Mucalindavagga), 10 kinh:** [Ud 2.1 - Kinh Mucalinda](/blog/ud2-1-kinh-mucalinda/) · [Ud 2.2 - Kinh Các Vua](/blog/ud2-2-kinh-cac-vua/) · [Ud 2.3 - Kinh Cây Gậy](/blog/ud2-3-kinh-cay-gay/) · [Ud 2.4 - Kinh Cung Kính](/blog/ud2-4-kinh-cung-kinh/) · [Ud 2.5 - Kinh Nam Cư Sĩ](/blog/ud2-5-kinh-nam-cu-si/) · [Ud 2.6 - Kinh Người Vợ Có Thai](/blog/ud2-6-kinh-nguoi-vo-co-thai/) · [Ud 2.7 - Kinh Người Con Một](/blog/ud2-7-kinh-nguoi-con-mot/) · [Ud 2.8 - Kinh Suppavāsā](/blog/ud2-8-kinh-suppavasa/) · [Ud 2.9 - Kinh Visākhā](/blog/ud2-9-kinh-visakha/) · [Ud 2.10 - Kinh Bhaddiya](/blog/ud2-10-kinh-bhaddiya/).
+
+**3. Phẩm Nanda (Nandavagga), 10 kinh:** [Ud 3.1 - Kinh Quả Của Nghiệp](/blog/ud3-1-kinh-qua-cua-nghiep/) · [Ud 3.2 - Kinh Nanda](/blog/ud3-2-kinh-nanda/) · [Ud 3.3 - Kinh Yasoja](/blog/ud3-3-kinh-yasoja/) · [Ud 3.4 - Kinh Sāriputta](/blog/ud3-4-kinh-sariputta/) · [Ud 3.5 - Kinh Mahāmoggallāna](/blog/ud3-5-kinh-mahamoggallana/) · [Ud 3.6 - Kinh Pilindavaccha](/blog/ud3-6-kinh-pilindavaccha/) · [Ud 3.7 - Kinh Lời Cảm Hứng Của Sakka](/blog/ud3-7-kinh-loi-cam-hung-cua-sakka/) · [Ud 3.8 - Kinh Người Khất Thực](/blog/ud3-8-kinh-nguoi-khat-thuc/) · [Ud 3.9 - Kinh Nghề Nghiệp](/blog/ud3-9-kinh-nghe-nghiep/) · [Ud 3.10 - Kinh Thế Gian](/blog/ud3-10-kinh-the-gian/).
+
+**4. Phẩm Meghiya (Meghiyavagga), 10 kinh:** [Ud 4.1 - Kinh Meghiya](/blog/ud4-1-kinh-meghiya/) · [Ud 4.2 - Kinh Tháo Động](/blog/ud4-2-kinh-thao-dong/) · [Ud 4.3 - Kinh Người Chăn Bò](/blog/ud4-3-kinh-nguoi-chan-bo/) · [Ud 4.4 - Kinh Dạ-xoa Đánh](/blog/ud4-4-kinh-da-xoa-danh/) · [Ud 4.5 - Kinh Con Voi](/blog/ud4-5-kinh-con-voi/) · [Ud 4.6 - Kinh Piṇḍola](/blog/ud4-6-kinh-pindola/) · **Ud 4.7 - Kinh Sāriputta** · [Ud 4.8 - Kinh Sundarī](/blog/ud4-8-kinh-sundari/) · [Ud 4.9 - Kinh Upasena](/blog/ud4-9-kinh-upasena/) · [Ud 4.10 - Kinh Sāriputta An Tịnh](/blog/ud4-10-kinh-sariputta-an-tinh/).
+
+**5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh:** sắp đăng.
+
+**6. Phẩm Sanh Ra Đã Mù (Jaccandhavagga), 10 kinh:** sắp đăng.
+
+**7. Phẩm Nhỏ (Cūḷavagga), 10 kinh:** sắp đăng.
+
+**8. Phẩm Pāṭaligāma (Pāṭaligāmiyavagga), 10 kinh:** sắp đăng.
+
+Tên phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāli (bản dịch chỉ đánh số kinh).
+
+Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Đức Phật trú ở [Sāvatthī](/tra-cuu/savatthi/), tại [Jetavana](/tra-cuu/ky-vien/), khu vườn của ông [Anāthapiṇḍika](/tra-cuu/anathapindika/). Cũng như [Ud 4.6 Kinh Piṇḍola](/blog/ud4-6-kinh-pindola/), kinh chỉ có một hình ảnh: một vị Tôn giả ngồi thiền gần Đức Phật.
+
+## Nguyên văn
+
+Toàn bộ kinh và lời cảm hứng ngữ:
+
+<div class="kinh"><div class="kinh-head">Kinh Sāriputta - Ud 4.7 (Sāriputtasutta)</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme.<br/>Tena kho pana samayena āyasmā sāriputto bhagavato avidūre nisinno hoti pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya appiccho santuṭṭho pavivitto asaṁsaṭṭho āraddhavīriyo adhicittamanuyutto.<br/>Addasā kho bhagavā āyasmantaṁ sāriputtaṁ avidūre nisinnaṁ pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya appicchaṁ santuṭṭhaṁ pavivittaṁ asaṁsaṭṭhaṁ āraddhavīriyaṁ adhicittamanuyuttaṁ.<br/>Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Adhicetaso appamajjato,<br/>Munino monapathesu sikkhato;<br/>Sokā na bhavanti tādino,<br/>Upasantassa sadā satīmato”ti.<br/>Sattamaṁ.</p>
+<p class="viet">Như vầy tôi nghe:</p>
+<p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, khu vườn ông Anàthapindika. Lúc bấy giờ Tôn giả Sàriputta ngồi không xa Thế Tôn bao nhiêu, kiết-già lưng thẳng, ít dục, biết đủ, viễn ly, không ưa hội họp, tinh cần tinh tấn, chú tâm vào tăng thượng tâm. Thế Tôn thấy Tôn giả Sàriputta ngồi không xa bao nhiêu, kiết già lưng thẳng, ít dục, biết đủ, viễn ly, không ưa hội họp, tinh cần tinh tấn, chú tâm vào tăng thượng tâm.</p>
+<p class="viet">Rồi Thế Tôn sau khi biết ý nghĩa này, ngay lúc ấy, nói lên lời cảm hứng này:</p>
+<p class="viet"><em>7. Tâm tăng thượng ẩn sĩ,<br/>Không phóng dật, tu tập,<br/>Trên con đường chánh trí,<br/>Vị ấy không cầu muộn,<br/>Luôn luôn được an tịnh,<br/>Thường nắm giữ chánh niệm.</em></p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud4.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud4.7/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Chân dung.** Kinh tả [Tôn giả Sāriputta](/tra-cuu/sariputta/) bằng một chuỗi phẩm chất: ít dục, biết đủ, viễn ly, "không ưa hội họp, tinh cần tinh tấn, chú tâm vào tăng thượng tâm". Đức Phật thấy và kinh lặp lại đúng chuỗi ấy.
+
+**Bài kệ.** Kệ nói về một bậc ẩn sĩ (<span class="pali">muni</span>) học tập trên những con đường của bậc hiền trí, và kết quả là không còn sầu muộn.
+
+## Chỗ khác nhau giữa bản Việt và Pāli
+
+- Pāli <span class="pali">Munino monapathesu sikkhato</span> là bậc ẩn sĩ học tập trên những con đường của sự tịch mặc (hiền trí); bản Việt gộp thành "Không phóng dật, tu tập, Trên con đường chánh trí".
+- Pāli <span class="pali">Sokā na bhavanti tādino</span> là sầu muộn không có nơi bậc như vậy (<span class="pali">tādin</span>); bản Việt dịch "Vị ấy không cầu muộn" (giữ nguyên chữ trong bản budsas, có lẽ là chữ sầu muộn).
+- Pāli <span class="pali">Upasantassa sadā satīmato</span>: bậc an tịnh, luôn có chánh niệm.
+
+## Ý nghĩa
+
+Kinh này và kinh trước làm thành một cặp: cùng khung cảnh, cùng tư thế ngồi, khác nhân vật và khác bài kệ. Nếu Ud 4.6 nhấn vào giới và đời sống thanh đạm, thì Ud 4.7 nhấn vào kết quả nội tâm: không sầu muộn, an tịnh, chánh niệm. Kinh kế tiếp có Tôn giả Sāriputta là [Ud 4.10](/blog/ud4-10-kinh-sariputta-an-tinh/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Sāriputta](/tra-cuu/sariputta/) · [Anāthapiṇḍika](/tra-cuu/anathapindika/)
+- **Địa danh:** [Sāvatthī](/tra-cuu/savatthi/) · [Jetavana](/tra-cuu/ky-vien/)
+- **Thuật ngữ:** [Thiểu dục tri túc](/tra-cuu/thieu-duc-tri-tuc/) · [Viễn ly](/tra-cuu/vien-ly/) · [Thiền](/tra-cuu/thien-jhana/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 4: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm)
+- Pāli Mahāsaṅgīti: [suttacentral.net/ud4.7/pli/ms](https://suttacentral.net/ud4.7/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/ud4.7 (Thag 1.68, Pc 22, T210, T212, T213, Uv 4).
