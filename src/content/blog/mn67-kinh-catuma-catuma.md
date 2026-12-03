@@ -220,6 +220,8 @@ Theo danh mục đối chiếu của SuttaCentral (trang `/mn67`), Kinh Cātumā
 
 Các dữ kiện trong bài (việc Thế Tôn đuổi chúng, vai trò hai vị đại đệ tử, bốn ví dụ hiểm nguy nơi nước và bốn đồng nghĩa) **chưa đối chiếu** với truyền bản nào khác ngoài bản Pāḷi (Mahāsaṅgīti) và bản Anh ngữ của Bhikkhu Sujato dẫn ở phần Nguồn; phần giải thích lấy từ Chú giải <span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī* (bản Thái–Việt) như đã ghi.
 
+- **Phật Tự Thuyết:** [Ud 3.3 - Kinh Yasoja](/blog/ud3-3-kinh-yasoja/): Đức Phật cũng đuổi năm trăm Tỳ-kheo mới đến vì ồn ào, sau đó họ tinh cần chứng ba minh (Pāli: https://suttacentral.net/ud3.3).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Tôn giả Sāriputta](/tra-cuu/sariputta/) · [Tôn giả Mahāmoggallāna](/tra-cuu/moggallana/) · [Tôn giả Ānanda](/tra-cuu/ananda/) · [Phạm thiên Sahampati](/tra-cuu/pham-thien-sahampati/) · [Đức Phật](/tra-cuu/duc-phat/)
