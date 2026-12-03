@@ -1,0 +1,87 @@
+---
+title: "Ud 2.1 - Kinh Mucalinda (Phật Tự Thuyết, Mucalindasutta)"
+seoTitle: "Ud 2.1 - Kinh Mucalinda: long vương che mưa cho Đức Phật"
+description: "Phật Tự Thuyết 2.1: bảy ngày giông bão, long vương Mucalinda quấn thân che Đức Phật mới thành đạo; lời cảm hứng: viễn ly, không sân, ly tham là an lạc."
+pubDate: 2026-12-05T10:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-tu-thuyet", "udana", "pali-tang", "giai-thoat"]
+work: "Udana (Phật Tự Thuyết), Tiểu Bộ - Phẩm Mucalinda, Mucalindasutta"
+heroImage: "/images/posts/ud2-1-hero-v1.webp"
+heroAlt: "Đức Phật ngồi thiền dưới gốc cây sau khi thành đạo - Phật Tự Thuyết 2.1 Kinh Mucalinda"
+faq:
+  - { q: "Ud 2.1 xảy ra khi nào, ở đâu?", a: "Ở Uruvelā, bờ sông Nerañjarā, dưới gốc cây Mucalinda, khi Đức Phật mới chứng Chánh Đẳng Giác và ngồi kiết-già bảy ngày thọ hưởng lạc giải thoát." }
+  - { q: "Long vương Mucalinda đã làm gì?", a: "Khi giông tố trái mùa kéo dài bảy ngày, Mucalinda quấn thân bảy vòng quanh Đức Phật và vươn mang che trên đầu Ngài; trời tạnh thì hóa thành một thanh niên, chắp tay đảnh lễ." }
+  - { q: "Lời cảm hứng trong Ud 2.1 nói gì?", a: "Viễn ly là an lạc với người biết đủ và thấy pháp; không sân, biết tự chế với chúng sanh là an lạc; ly tham, vượt các dục là an lạc; nhiếp phục ngã mạn là an lạc tối thượng." }
+  - { q: "Ud 2.1 có kinh tương đương không?", a: "Theo SuttaCentral: Đại Phẩm Luật tạng (Kd 1), Saṅghabhedavastu của Căn bản Thuyết nhất thiết hữu bộ, Udānavarga 30, T 212.31, T 213.30, cùng Kathāvatthu và Peṭakopadesa (có nhắc)." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.1"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Mucalinda* (<span class="pali">Mucalindasutta</span>), mở đầu phẩm thứ hai. Long vương Mucalinda che chở Đức Phật suốt bảy ngày mưa gió với ý nghĩ: "Mong Thế Tôn khỏi lạnh! Mong Thế Tôn khỏi nóng!". Lời cảm hứng: "Viễn ly là an lạc".
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi Đại Phẩm Luật tạng (pli-tv-kd1), Saṅghabhedavastu (Phạn), Udānavarga 30 (Phạn, Tạng), T 212.31, T 213.30, cùng Kathāvatthu 2.8 và Peṭakopadesa 2 (có nhắc). Trên site chưa có các bản này.
+
+## Mục lục Phật Tự Thuyết trên site
+
+**1. Phẩm Bồ Đề (Bodhivagga), 10 kinh:** [Ud 1.1 - Kinh Giác Ngộ Thứ Nhất](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Ud 1.2 - Kinh Giác Ngộ Thứ Hai](/blog/ud1-2-kinh-giac-ngo-thu-hai/) · [Ud 1.3 - Kinh Giác Ngộ Thứ Ba](/blog/ud1-3-kinh-giac-ngo-thu-ba/) · [Ud 1.4 - Kinh Huṁhuṅka](/blog/ud1-4-kinh-humhunka/) · [Ud 1.5 - Kinh Các Bà-la-môn](/blog/ud1-5-kinh-cac-ba-la-mon/) · [Ud 1.6 - Kinh Mahākassapa](/blog/ud1-6-kinh-mahakassapa/) · [Ud 1.7 - Kinh Ajakalāpaka](/blog/ud1-7-kinh-ajakalapaka/) · [Ud 1.8 - Kinh Saṅgāmaji](/blog/ud1-8-kinh-sangamaji/) · [Ud 1.9 - Kinh Những Người Bện Tóc](/blog/ud1-9-kinh-nhung-nguoi-ben-toc/) · [Ud 1.10 - Kinh Bāhiya](/blog/ud1-10-kinh-bahiya/).
+
+**2. Phẩm Mucalinda (Mucalindavagga), 10 kinh, đang đăng:** **Ud 2.1 - Kinh Mucalinda** · [Ud 2.2 - Kinh Các Vua](/blog/ud2-2-kinh-cac-vua/) · Ud 2.3-2.10 (sắp đăng).
+
+**3. Phẩm Nanda (Nandavagga), 10 kinh:** sắp đăng.
+
+**4. Phẩm Meghiya (Meghiyavagga), 10 kinh:** sắp đăng.
+
+**5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh:** sắp đăng.
+
+**6. Phẩm Sanh Ra Đã Mù (Jaccandhavagga), 10 kinh:** sắp đăng.
+
+**7. Phẩm Nhỏ (Cūḷavagga), 10 kinh:** sắp đăng.
+
+**8. Phẩm Pāṭaligāma (Pāṭaligāmiyavagga), 10 kinh:** sắp đăng.
+
+Tên phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāli (bản dịch chỉ đánh số kinh).
+
+Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Đây là tuần thứ ba sau giác ngộ theo truyền thống, tiếp nối ba kinh Giác Ngộ ở [Ud 1.1](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) đến [Ud 1.3](/blog/ud1-3-kinh-giac-ngo-thu-ba/). Bản Việt gọi Mucalinda là "thần rắn" và "vua các loài rắn"; bản Pāli gọi là <span class="pali">nāgarājā</span>, long vương.
+
+## Nguyên văn
+
+Trọn bài kinh và lời cảm hứng ngữ:
+
+<div class="kinh"><div class="kinh-head">Kinh Mucalinda - Ud 2.1 (Mucalindasutta)</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā uruvelāyaṁ viharati najjā nerañjarāya tīre mucalindamūle paṭhamābhisambuddho.<br/>Tena kho pana samayena bhagavā sattāhaṁ ekapallaṅkena nisinno hoti vimuttisukhapaṭisaṁvedī.<br/>Tena kho pana samayena mahā akālamegho udapādi sattāhavaddalikā sītavātaduddinī.<br/>Atha kho mucalindo nāgarājā sakabhavanā nikkhamitvā bhagavato kāyaṁ sattakkhattuṁ bhogehi parikkhipitvā uparimuddhani mahantaṁ phaṇaṁ vihacca aṭṭhāsi: “mā bhagavantaṁ sītaṁ, mā bhagavantaṁ uṇhaṁ, mā bhagavantaṁ ḍaṁsamakasavātātapasarīsapasamphasso”ti.<br/>Atha kho bhagavā tassa sattāhassa accayena tamhā samādhimhā vuṭṭhāsi.<br/>Atha kho mucalindo nāgarājā viddhaṁ vigatavalāhakaṁ devaṁ viditvā bhagavato kāyā bhoge viniveṭhetvā sakavaṇṇaṁ paṭisaṁharitvā māṇavakavaṇṇaṁ abhinimminitvā bhagavato purato aṭṭhāsi pañjaliko bhagavantaṁ namassamāno.<br/>Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Sukho viveko tuṭṭhassa, sutadhammassa passato;<br/>Abyāpajjaṁ sukhaṁ loke, pāṇabhūtesu saṁyamo.<br/>Sukhā virāgatā loke, kāmānaṁ samatikkamo;<br/>Asmimānassa yo vinayo, etaṁ ve paramaṁ sukhan”ti.<br/>Paṭhamaṁ.</p>
+<p class="viet">Một thời Thế Tôn ở Uruvela, trên bờ sông Neranjarà, dưới gốc cây Mucalinda, khi Ngài mới chứng Chánh Ðẳng Giác. Lúc bấy giờ Thế Tôn, trong bảy ngày ngồi một thế ngồi kiết-già, thọ hưởng lạc giải thoát. Lúc bấy giờ, một cơn giông tố lớn trái mùa khởi lên và trong bảy ngày, trời mưa gió lạnh, bầu trời u ám. Rồi thần rắn Mucalinda ra khỏi chỗ ở của mình, với thân cuốn vòng quanh bảy vòng thân của Thế Tôn, và đứng thẳng, vươn cao các mang lớn trên đầu (Thế Tôn) với ý nghĩ: "Mong Thế Tôn khỏi lạnh! Mong Thế Tôn khỏi nóng! Mong Thế Tôn khỏi xúc chạm với ruồi, muỗi, gió, sức nóng, các loài bò sát ".</p>
+<p class="viet">Rồi Thế Tôn sau bảy ngày ấy, ra khỏi định ấy. Rồi Mucalinda, vua các loài rắn, sau khi biết trời đã sáng tỏ, mây đã được thoát đi, cởi mở thân mình khỏi thân Thế Tôn, biến dạng thân sắc của mình, hóa hiện thân sắc một thanh niên đứng trước mặt Thế Tôn, chắp tay đảnh lễ Thế Tôn.</p>
+<p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
+<p class="viet"><em>1. Viễn ly là an lạc,<br/>Với người biết tri túc,<br/>Với người có nghe pháp,<br/>Với người có chánh kiến<br/>Không sân là an lạc,<br/>Những ai ở trên đời,<br/>Ðối hữu tình chúng sanh<br/>Biết tự chế, ngăn ngừa.<br/>Ly tham là an lạc,<br/>Vượt các dục ở đời,<br/>Ai nhiếp phục ngã mạn,<br/>Ðây an lạc tối thượng.</em></p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud2.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud2.1/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Bảy ngày giông tố.** Kinh nói "một cơn giông tố lớn trái mùa khởi lên và trong bảy ngày, trời mưa gió lạnh, bầu trời u ám". Đức Phật vẫn ngồi yên trong định.
+
+**Sự che chở.** Mucalinda quấn thân bảy vòng, mong Đức Phật khỏi lạnh, khỏi nóng, khỏi "ruồi, muỗi, gió, sức nóng, các loài bò sát". Khi trời sáng tỏ, long vương hóa hiện thân sắc một thanh niên và "chắp tay đảnh lễ Thế Tôn".
+
+**Lời cảm hứng.** Bài kệ đi qua ba tầng an lạc: "Viễn ly là an lạc", "Không sân là an lạc", "Ly tham là an lạc", và kết: "Ai nhiếp phục ngã mạn, Ðây an lạc tối thượng."
+
+## Ý nghĩa
+
+Cảnh mưa bão bên ngoài và cảnh tĩnh lặng bên trong đặt cạnh nhau. Đức Phật không nói về con rắn hay cơn mưa, mà nói về an lạc của [viễn ly](/tra-cuu/vien-ly/), của không sân và [ly tham](/tra-cuu/ly-tham/). Đỉnh cao không phải là được che chở, mà là nhiếp phục ngã mạn, ý niệm ta là. Cùng ý an lạc có [Pháp Cú 197-199](/blog/phap-cu-197-199-vui-thay-song-khong-thu-han-khong-benh-khong-tham/). Kinh kế: [Ud 2.2 - Kinh Các Vua](/blog/ud2-2-kinh-cac-vua/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · long vương Mucalinda
+- **Thuật ngữ:** [Viễn ly](/tra-cuu/vien-ly/) · [Ly tham](/tra-cuu/ly-tham/) · [Giải thoát](/tra-cuu/giai-thoat/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 2: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
+- Pāli Mahāsaṅgīti: [suttacentral.net/ud2.1/pli/ms](https://suttacentral.net/ud2.1/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/ud2.1 (pli-tv-kd1, san-mu-kd17, Uv 30, T 212.31, T 213.30, Kv 2.8, Pe 2).

@@ -1,0 +1,86 @@
+---
+title: "Ud 1.9 - Kinh Những Người Bện Tóc (Phật Tự Thuyết, Jaṭilasutta)"
+seoTitle: "Ud 1.9 - Kinh Người Bện Tóc: thanh tịnh không do nước"
+description: "Phật Tự Thuyết 1.9: các đạo sĩ bện tóc lặn hụp trong nước lạnh mùa đông mong được thanh tịnh; Đức Phật dạy thanh tịnh do chân thật và Chánh pháp."
+pubDate: 2026-12-05T08:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-tu-thuyet", "udana", "pham-bo-de", "pali-tang", "ba-la-mon"]
+work: "Udana (Phật Tự Thuyết), Tiểu Bộ - Phẩm Bồ Đề, Jaṭilasutta"
+heroImage: "/images/posts/ud1-9-hero-v1.webp"
+heroAlt: "Đạo sĩ bện tóc bên dòng nước lạnh, Đức Phật ngồi thiền gần đó - Phật Tự Thuyết 1.9"
+faq:
+  - { q: "Ud 1.9 kể chuyện gì?", a: "Đức Phật trú ở Gayā, tại Gayāsīsa, thấy nhiều đạo sĩ bện tóc trong những đêm đông giá lạnh lặn xuống nổi lên trong nước, tưới nước và tế lửa, tin rằng nhờ vậy được thanh tịnh." }
+  - { q: "Lời cảm hứng trong Ud 1.9 dạy gì?", a: "Thanh tịnh không đến từ nước tắm; ai có chân thật và Chánh pháp, người ấy mới là thanh tịnh, là Phạm chí." }
+  - { q: "Ud 1.9 liên hệ với Kinh Pháp Cú thế nào?", a: "SuttaCentral xếp bài kệ này tương đương với phẩm Bà-la-môn (Dhp 383-423) và Udānavarga 33. Pháp Cú 393 cũng nói không vì bện tóc mà thành Bà-la-môn." }
+  - { q: "Đạo sĩ bện tóc là ai?", a: "Bản Việt gọi là kẻ bện tóc (Pāli jaṭila), những người tu khổ hạnh để tóc kết, thờ lửa và tắm gội theo nghi lễ để cầu thanh tịnh." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.9"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Những Người Bện Tóc* (<span class="pali">Jaṭilasutta</span>). Các đạo sĩ lặn hụp trong nước lạnh, nghĩ rằng: "Với hành động này, được thanh tịnh". Lời cảm hứng đáp lại: "Thanh tịnh không có nước, Ở đây nhiều người tắm".
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi phẩm Bà-la-môn của Kinh Pháp Cú (Dhp 383-423), Udānavarga 33 (bản Phạn, bản Tạng), các bản Hán T 210.35, T 212.34, T 213.33 và Nettippakaraṇa (có nhắc). Trên site có trọn phẩm Bà-la-môn, gần nhất về ý là [Pháp Cú 393](/blog/phap-cu-393-khong-vi-dau-ben-toc/).
+
+## Mục lục Phật Tự Thuyết trên site
+
+**1. Phẩm Bồ Đề (Bodhivagga), 10 kinh:** [Ud 1.1 - Kinh Giác Ngộ Thứ Nhất](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Ud 1.2 - Kinh Giác Ngộ Thứ Hai](/blog/ud1-2-kinh-giac-ngo-thu-hai/) · [Ud 1.3 - Kinh Giác Ngộ Thứ Ba](/blog/ud1-3-kinh-giac-ngo-thu-ba/) · [Ud 1.4 - Kinh Huṁhuṅka](/blog/ud1-4-kinh-humhunka/) · [Ud 1.5 - Kinh Các Bà-la-môn](/blog/ud1-5-kinh-cac-ba-la-mon/) · [Ud 1.6 - Kinh Mahākassapa](/blog/ud1-6-kinh-mahakassapa/) · [Ud 1.7 - Kinh Ajakalāpaka](/blog/ud1-7-kinh-ajakalapaka/) · [Ud 1.8 - Kinh Saṅgāmaji](/blog/ud1-8-kinh-sangamaji/) · **Ud 1.9 - Kinh Những Người Bện Tóc** · [Ud 1.10 - Kinh Bāhiya](/blog/ud1-10-kinh-bahiya/).
+
+**2. Phẩm Mucalinda (Mucalindavagga), 10 kinh, đang đăng:** [Ud 2.1 - Kinh Mucalinda](/blog/ud2-1-kinh-mucalinda/) · [Ud 2.2 - Kinh Các Vua](/blog/ud2-2-kinh-cac-vua/) · Ud 2.3-2.10 (sắp đăng).
+
+**3. Phẩm Nanda (Nandavagga), 10 kinh:** sắp đăng.
+
+**4. Phẩm Meghiya (Meghiyavagga), 10 kinh:** sắp đăng.
+
+**5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh:** sắp đăng.
+
+**6. Phẩm Sanh Ra Đã Mù (Jaccandhavagga), 10 kinh:** sắp đăng.
+
+**7. Phẩm Nhỏ (Cūḷavagga), 10 kinh:** sắp đăng.
+
+**8. Phẩm Pāṭaligāma (Pāṭaligāmiyavagga), 10 kinh:** sắp đăng.
+
+Tên phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāli (bản dịch chỉ đánh số kinh).
+
+Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Đức Phật "trú ở Gayà, tại Gayasisa". Nơi này gắn với các nhóm đạo sĩ thờ lửa. Đúng mùa đông, "trong thời tuyết rơi", họ vẫn lặn xuống nước và tế lửa.
+
+## Nguyên văn
+
+Đoạn mở đầu và trọn lời cảm hứng ngữ:
+
+<div class="kinh"><div class="kinh-head">Kinh Những Người Bện Tóc - Ud 1.9 (Jaṭilasutta)</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā gayāyaṁ viharati gayāsīse.<br/>Tena kho pana samayena sambahulā jaṭilā sītāsu hemantikāsu rattīsu antaraṭṭhake himapātasamaye gayāyaṁ ummujjantipi nimujjantipi, ummujjanimujjampi karonti osiñcantipi, aggimpi juhanti: “iminā suddhī”ti.<br/>Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Na udakena sucī hoti, bahvettha nhāyatī jano;<br/>Yamhi saccañca dhammo ca, so sucī so ca brāhmaṇo”ti.<br/>Navamaṁ.</p>
+<p class="viet">Một thời Thế Tôn trú ở Gayà, tại Gayasisa. Lúc bấy giờ, nhiều kẻ bện tóc, trong những đêm gió lạnh mùa đông, giữa những ngày mồng tám, trong thời tuyết rơi, đang lặn xuống và nổi lên trong nước, làm việc lặn xuống nổi lên, tưới nước và tế lửa, nghĩ rằng: "Với hành động này, được thanh tịnh ".</p>
+<p class="viet">Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
+<p class="viet"><em>9. Thanh tịnh không có nước,<br/>Ở đây nhiều người tắm,<br/>Trong ai có chân thật,<br/>Lại thêm có Chánh pháp,<br/>Người ấy là Thanh tịnh,<br/>Người ấy là Phạm chí.</em></p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud1.9/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Nghi lễ trong giá lạnh.** Các đạo sĩ "làm việc lặn xuống nổi lên, tưới nước và tế lửa". Đó là một niềm tin thật lòng, không phải sự giả dối: họ chịu lạnh vì nghĩ rằng nước rửa được cái ác.
+
+**Đức Phật chỉ quan sát.** Kinh không kể Ngài đến tranh luận. Ngài thấy, hiểu ý nghĩa, rồi nói lời cảm hứng.
+
+**Lời cảm hứng.** "Trong ai có chân thật, Lại thêm có Chánh pháp, Người ấy là Thanh tịnh, Người ấy là Phạm chí." Chữ Phạm chí ở đây cùng nghĩa với Bà-la-môn theo cách Đức Phật dùng: người thanh tịnh từ bên trong.
+
+## Ý nghĩa
+
+Bài kinh ngắn chuyển câu hỏi làm sao cho sạch từ thân sang tâm. Nước có thể làm sạch da, nhưng sự thanh tịnh được nói ở đây là chân thật và sống theo Chánh pháp. Cùng ý có [Pháp Cú 393](/blog/phap-cu-393-khong-vi-dau-ben-toc/) (không vì bện tóc mà thành Bà-la-môn) và [Pháp Cú 394](/blog/phap-cu-394-noi-tam-toan-phien-nao/) (trang sức bên ngoài mà trong tâm đầy phiền não). Cùng phẩm: [Ud 1.5 - Kinh Các Bà-la-môn](/blog/ud1-5-kinh-cac-ba-la-mon/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · các đạo sĩ bện tóc (jaṭila)
+- **Thuật ngữ:** [Chánh kiến](/tra-cuu/chanh-kien/) · [Giải thoát](/tra-cuu/giai-thoat/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 1: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
+- Pāli Mahāsaṅgīti: [suttacentral.net/ud1.9/pli/ms](https://suttacentral.net/ud1.9/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/ud1.9 (Dhp 383-423, Uv 33, T 210.35, T 212.34, T 213.33, Ne 37).

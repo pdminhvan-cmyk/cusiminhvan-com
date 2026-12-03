@@ -60,6 +60,7 @@ Tích truyện Bāhiya chính là phép thử sống động cho câu kệ. Ông
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 16 **Thuật Ngàn** <span class="han">述千品</span>, câu <span class="han">雖誦千言，不義何益？不如一義，聞行可度</span> (T 0564b20, SuttaCentral xếp là Verse 267). Bản Hán gộp cụm Dhp 100–102 thành ba câu 266–268 liền mạch; câu 267 đối ứng Dhp 101.
 - **English:** *Dhammapada* 101, bản dịch Bhikkhu Sujato: *"Better than a thousand verses that don't mean anything, is a single meaningful verse, hearing which brings you peace."*
+- **Phật Tự Thuyết:** [Ud 1.10 - Kinh Bāhiya](/blog/ud1-10-kinh-bahiya/): bản kinh gốc của chuyện Tôn giả Bāhiya, lời dạy trong cái thấy chỉ là cái thấy.
 
 ## Tra cứu trong bài
 
