@@ -54,6 +54,7 @@ Kệ kết luận rằng sau khi chết, hai hạng người ấy như nhau (<sp
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - đối chiếu Hán: (đang bổ sung). Phẩm Địa Ngục 地獄品 không có câu khớp rõ với Dhp 306; chưa xác định nên không suy đoán.
 - **English:** *Dhammapada* 306, bản dịch Bhikkhu Sujato: *"A liar goes to hell, as does one who denies what they did. Both are equal in the hereafter, those men of base deeds."*
+- **Kinh Tập trên site:** bài kệ này có trong kệ 667 (số SuttaCentral; kệ 664 bản TTPV) của [Snp 3.10 - Kinh Kokālika](/blog/snp3-10-kinh-kokalika/) (theo /api/parallels của SuttaCentral).
 
 ## Tra cứu trong bài
 
