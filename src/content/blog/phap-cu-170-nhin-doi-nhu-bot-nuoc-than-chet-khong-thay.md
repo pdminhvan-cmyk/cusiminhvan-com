@@ -61,6 +61,7 @@ Chính vì thế tích truyện mới để các thầy khai mở tuệ giác *t
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 21 **Thế Tục** <span class="han">世俗品</span>, câu <span class="han">萬物如泡，意如野馬，居世若幻，奈何樂此</span> (T 0566a26, SuttaCentral xếp là Verse 348). Bản Hán dùng <span class="han">野馬</span> ("dã mã") — lối gọi cổ cho quáng nắng — ứng với <span class="pali">marīcikā</span> của câu Pāḷi.
 - **English:** *Dhammapada* 170, bản dịch Bhikkhu Sujato: *"See it as a bubble, see it as a mirage: one who regards the world like this the King of Death doesn't see."*
+- **Kinh Tập:** theo /api/parallels của SuttaCentral, kệ trả lời trong [Snp 5.16 - Kinh Mogharāja](/blog/snp5-16-kinh-mogharaja/) gần giống kệ này: xem xét thế giới là trống không, nhổ lên tà kiến về bản ngã thì Thần Chết không nhìn thấy.
 
 ## Tra cứu trong bài
 
