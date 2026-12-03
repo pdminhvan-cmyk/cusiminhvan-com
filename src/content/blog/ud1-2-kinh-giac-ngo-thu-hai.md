@@ -1,0 +1,84 @@
+---
+title: "Ud 1.2 - Kinh Giác Ngộ Thứ Hai (Phật Tự Thuyết, Dutiyabodhisutta)"
+seoTitle: "Ud 1.2 - Giác Ngộ thứ hai: quán duyên khởi chiều diệt"
+description: "Phật Tự Thuyết 1.2: đêm canh giữa sau giác ngộ, Đức Phật quán duyên khởi chiều nghịch, vô minh diệt nên khổ diệt, và nói lời cảm hứng về sự tiêu diệt các duyên."
+pubDate: 2026-12-04T09:05:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-tu-thuyet", "udana", "pham-bo-de", "pali-tang", "duyen-khoi", "vo-minh"]
+work: "Udāna (Phật Tự Thuyết), Tiểu Bộ - Phẩm Bồ Đề, Dutiyabodhisutta"
+heroImage: "/images/posts/ud1-2-hero-v1.webp"
+heroAlt: "Đức Phật tĩnh tọa bên dòng sông, vầng sáng sau lưng - Phật Tự Thuyết 1.2"
+faq:
+  - { q: "Ud 1.2 khác Ud 1.1 ở điểm nào?", a: "Ud 1.1 quán duyên khởi chiều thuận (sự tập khởi của khổ) trong canh đầu; Ud 1.2 quán chiều nghịch (sự đoạn diệt của khổ) trong canh giữa." }
+  - { q: "Chiều nghịch của duyên khởi là gì?", a: "Do vô minh diệt nên hành diệt, hành diệt nên thức diệt, lần lượt đến sanh diệt nên già, chết, sầu, bi, khổ, ưu não diệt." }
+  - { q: "Câu kệ cảm hứng kết thúc thế nào?", a: "Bốn câu đầu giống Ud 1.1; câu kết đổi thành: vị ấy đã biết hoàn toàn sự tiêu diệt các duyên." }
+  - { q: "Ud 1.2 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Luật tạng Pāli (Kd 1), Mahāvastu, Udānavarga 33 và các bản Hán T 210, T 212, T 213." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.2"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Giác Ngộ thứ hai* (<span class="pali">Dutiyabodhisutta</span>). Canh giữa đêm, Đức Phật quán [duyên khởi](/tra-cuu/duyen-khoi/) theo chiều đoạn diệt: "Do cái này không có mặt, cái kia không hiện hữu. Do cái này diệt, cái kia diệt."
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi Luật tạng Pāli, Đại Phẩm (Kd 1), Mahāvastu, Udānavarga 33 (Phạn, Tạng), SF 259 và ba bản Hán T 210.35, T 212.34, T 213.33. Trên site chưa có các bản này. Cùng đêm giác ngộ: [Ud 1.1](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) và [Ud 1.3](/blog/ud1-3-kinh-giac-ngo-thu-ba/).
+
+## Mục lục Phật Tự Thuyết trên site
+
+**1. Phẩm Bồ Đề (Bodhivagga), 10 kinh, đang đăng:** [Ud 1.1 - Kinh Giác Ngộ Thứ Nhất](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · **Ud 1.2 - Kinh Giác Ngộ Thứ Hai** · [Ud 1.3 - Kinh Giác Ngộ Thứ Ba](/blog/ud1-3-kinh-giac-ngo-thu-ba/) · [Ud 1.4 - Kinh Huṁhuṅka](/blog/ud1-4-kinh-humhunka/) · Ud 1.5-1.10 (sắp đăng).
+
+**2. Phẩm Mucalinda (Mucalindavagga), 10 kinh:** sắp đăng.
+
+**3. Phẩm Nanda (Nandavagga), 10 kinh:** sắp đăng.
+
+**4. Phẩm Meghiya (Meghiyavagga), 10 kinh:** sắp đăng.
+
+**5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh:** sắp đăng.
+
+**6. Phẩm Sanh Ra Đã Mù (Jaccandhavagga), 10 kinh:** sắp đăng.
+
+**7. Phẩm Nhỏ (Cūḷavagga), 10 kinh:** sắp đăng.
+
+**8. Phẩm Pāṭaligāma (Pāṭaligāmiyavagga), 10 kinh:** sắp đăng.
+
+Tên phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāli (bản dịch chỉ đánh số kinh).
+
+Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Vẫn bảy ngày đầu dưới cội Bồ-đề như [Ud 1.1](/blog/ud1-1-kinh-giac-ngo-thu-nhat/). Lần này Đức Phật tác ý vào "đêm canh giữa", và theo chiều nghịch.
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kinh Giác Ngộ thứ hai - Ud 1.2 (Dutiyabodhisutta)</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā uruvelāyaṁ viharati najjā nerañjarāya tīre bodhirukkhamūle paṭhamābhisambuddho.<br/>Tena kho pana samayena bhagavā sattāhaṁ ekapallaṅkena nisinno hoti vimuttisukhapaṭisaṁvedī.<br/>Atha kho bhagavā tassa sattāhassa accayena tamhā samādhimhā vuṭṭhahitvā rattiyā majjhimaṁ yāmaṁ paṭiccasamuppādaṁ paṭilomaṁ sādhukaṁ manasākāsi: “Iti imasmiṁ asati idaṁ na hoti, imassa nirodhā idaṁ nirujjhati, yadidaṁ— avijjānirodhā saṅkhāranirodho, saṅkhāranirodhā viññāṇanirodho, viññāṇanirodhā nāmarūpanirodho, nāmarūpanirodhā saḷāyatananirodho, saḷāyatananirodhā phassanirodho, phassanirodhā vedanānirodho, vedanānirodhā taṇhānirodho, taṇhānirodhā upādānanirodho, upādānanirodhā bhavanirodho, bhavanirodhā jātinirodho, jātinirodhā jarāmaraṇaṁ sokaparidevadukkhadomanassupāyāsā nirujjhanti.<br/>Evametassa kevalassa dukkhakkhandhassa nirodho hotī”ti.<br/>Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Yadā have pātubhavanti dhammā,<br/>Ātāpino jhāyato brāhmaṇassa;<br/>Athassa kaṅkhā vapayanti sabbā,<br/>Yato khayaṁ paccayānaṁ avedī”ti.<br/>Dutiyaṁ.</p>
+<p class="viet">Như vầy tôi nghe:</p>
+<p class="viet">Một thời Thế Tôn ở tại Uruvelà, trên bờ sông Neranjarà, dưới gốc cây Bồ-đề, khi mới chứng Chánh Ðẳng Giác. Lúc bấy giờ Thế Tôn trong bảy ngày, ngồi trong một thế ngồi kiết-già thọ hưởng lạc giải thoát. Rồi Thế Tôn sau bảy ngày ấy, ra khỏi định ấy, trong đêm canh giữa, khéo nghịch chiều tác ý lý Duyên khởi: "Do cái này không có mặt, cái kia không hiện hữu. Do cái này diệt, cái kia diệt. Tức là, do vô minh diệt nên hành diệt; do hành diệt, nên thức diêt; do thức diệt, nên danh sắc diệt; do danh sắc diệt nên sáu xứ diệt; do sáu xứ diệt nên xúc diệt, do xúc diệt nên thọ diệt, do thọ diệt, nên ái diệt; do ái diệt, nên thủ diệt; do thủ diệt, nên hữu diệt; do hữu diệt, nên sanh diệt; do sanh diệt, nên già, chết, sầu, bi, khổ, ưu não diệt. Như vậy là đoạn diệt của khổ uẩn này".</p>
+<p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này.</p>
+<p class="viet"><em>2. Thật sự khi các pháp,<br/>Có mặt, hiện khởi lên,<br/>Ðối với vị Bà-la-môn,<br/>Nhiệt tâm, hành thiền định,<br/>Khi ấy, với vị ấy,<br/>Các nghi hoặc tiêu trừ,<br/>Vì đã biết hoàn toàn,<br/>Sự tiêu diệt các duyên.</em></p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud1.2/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Chiều đoạn diệt.** Chuỗi mười hai chi được đọc ngược lại: "do vô minh diệt nên hành diệt", cứ thế cho đến già chết. Kết luận: "Như vậy là đoạn diệt của khổ uẩn này".
+
+**Lời cảm hứng.** Bốn câu đầu lặp lại Ud 1.1, chỉ câu cuối thay đổi: "Vì đã biết hoàn toàn, Sự tiêu diệt các duyên." Nếu bài trước là biết nhân, bài này là biết nhân có thể chấm dứt.
+
+## Ý nghĩa
+
+Hai bài đặt cạnh nhau cho thấy duyên khởi không chỉ để giải thích khổ mà để tháo gỡ khổ. Gốc được nhắm tới là [vô minh](/tra-cuu/vo-minh/); khi vô minh diệt, cả chuỗi rã theo. Ý diệt tận này gần với [Pháp Cú 383](/blog/phap-cu-383-tinh-tan-doan-dong/): biết các hành diệt tận thì biết cái không tạo tác. Giảng rộng về hai chiều duyên khởi có trong [Trung Bộ 38](/blog/mn38-dai-kinh-doan-tan-ai-mahatanhasankhaya/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
+- **Thuật ngữ:** [Duyên khởi](/tra-cuu/duyen-khoi/) · [Vô minh](/tra-cuu/vo-minh/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Nghi](/tra-cuu/nghi/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 1: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
+- Pāli Mahāsaṅgīti: [suttacentral.net/ud1.2/pli/ms](https://suttacentral.net/ud1.2/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/ud1.2 (Kd 1, Mvu, Uv 33, SF 259, T 210.35, T 212.34, T 213.33).
+

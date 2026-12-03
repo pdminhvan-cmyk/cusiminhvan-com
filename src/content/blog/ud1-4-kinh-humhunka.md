@@ -1,0 +1,84 @@
+---
+title: "Ud 1.4 - Kinh Huṁhuṅka (Phật Tự Thuyết, Huṁhuṅkasutta)"
+seoTitle: "Ud 1.4 - Kinh Huṁhuṅka: thế nào là Bà-la-môn thật sự"
+description: "Phật Tự Thuyết 1.4: dưới cây bàng Ajapāla, một Bà-la-môn hỏi thế nào là Bà-la-môn; Đức Phật đáp bằng lời cảm hứng: loại trừ ác pháp, không kiêu, không uế nhiễm."
+pubDate: 2026-12-04T09:15:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-tu-thuyet", "udana", "pham-bo-de", "pali-tang", "ba-la-mon", "kieu-man"]
+work: "Udāna (Phật Tự Thuyết), Tiểu Bộ - Phẩm Bồ Đề, Huṁhuṅkasutta"
+heroImage: "/images/posts/ud1-4-hero-v1.webp"
+heroAlt: "Đức Phật ngồi thiền dưới gốc cây cổ thụ - Phật Tự Thuyết 1.4"
+faq:
+  - { q: "Ud 1.4 xảy ra ở đâu?", a: "Ở Uruvelà, bên bờ sông Neranjarà, dưới gốc cây bàng Ajapāla, trong thời gian ngay sau khi Đức Phật giác ngộ." }
+  - { q: "Vị Bà-la-môn hỏi gì?", a: "Ông hỏi Đức Phật: cho đến như thế nào là Bà-la-môn, và những pháp nào tác thành Bà-la-môn." }
+  - { q: "Đức Phật trả lời thế nào?", a: "Bằng lời cảm hứng: người loại trừ ác pháp, không kiêu, không uế nhiễm, tự chế ngự, thông đạt, phạm hạnh viên thành, không có mạn tâm ở đâu cả, mới đáng gọi là Bà-la-môn." }
+  - { q: "Ud 1.4 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Luật tạng Pāli (Kd 1) và Udānavarga 33 (Phạn, Tạng); Nettippakaraṇa có nhắc đến kệ này." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.4"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Huṁhuṅka* (<span class="pali">Huṁhuṅkasutta</span>). Một Bà-la-môn hỏi: "Tôn giả Gotama, cho đến như thế nào là Bà-la-môn, và những pháp nào tác thành Bà-la-môn?" Đức Phật đáp bằng một lời cảm hứng về phẩm hạnh, không về dòng dõi.
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi Luật tạng Pāli, Đại Phẩm (Kd 1) và Udānavarga 33 (Phạn, Tạng); Nettippakaraṇa (Ne 37) có nhắc kệ này. Trên site chưa có các bản này. Cùng chủ đề Bà-la-môn chân chính: [Pháp Cú 393](/blog/phap-cu-393-khong-vi-dau-ben-toc/) và [Pháp Cú 396](/blog/phap-cu-396-khong-goi-pham-chi-vi-cho-sanh/).
+
+## Mục lục Phật Tự Thuyết trên site
+
+**1. Phẩm Bồ Đề (Bodhivagga), 10 kinh, đang đăng:** [Ud 1.1 - Kinh Giác Ngộ Thứ Nhất](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Ud 1.2 - Kinh Giác Ngộ Thứ Hai](/blog/ud1-2-kinh-giac-ngo-thu-hai/) · [Ud 1.3 - Kinh Giác Ngộ Thứ Ba](/blog/ud1-3-kinh-giac-ngo-thu-ba/) · **Ud 1.4 - Kinh Huṁhuṅka** · Ud 1.5-1.10 (sắp đăng).
+
+**2. Phẩm Mucalinda (Mucalindavagga), 10 kinh:** sắp đăng.
+
+**3. Phẩm Nanda (Nandavagga), 10 kinh:** sắp đăng.
+
+**4. Phẩm Meghiya (Meghiyavagga), 10 kinh:** sắp đăng.
+
+**5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh:** sắp đăng.
+
+**6. Phẩm Sanh Ra Đã Mù (Jaccandhavagga), 10 kinh:** sắp đăng.
+
+**7. Phẩm Nhỏ (Cūḷavagga), 10 kinh:** sắp đăng.
+
+**8. Phẩm Pāṭaligāma (Pāṭaligāmiyavagga), 10 kinh:** sắp đăng.
+
+Tên phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāli (bản dịch chỉ đánh số kinh).
+
+Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Vẫn trong những tuần đầu sau giác ngộ, nhưng địa điểm chuyển sang "dưới gốc cây bàng ajapala". Tên kinh lấy từ dòng họ của vị Bà-la-môn (bản Việt ghi "dòng họ Huhunka").
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kinh Huṁhuṅka - Ud 1.4 (Huṁhuṅkasutta)</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā uruvelāyaṁ viharati najjā nerañjarāya tīre ajapālanigrodhe paṭhamābhisambuddho.<br/>Tena kho pana samayena bhagavā sattāhaṁ ekapallaṅkena nisinno hoti vimuttisukhapaṭisaṁvedī.<br/>Atha kho bhagavā tassa sattāhassa accayena tamhā samādhimhā vuṭṭhāsi.<br/>Atha kho aññataro huṁhuṅkajātiko brāhmaṇo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavatā saddhiṁ sammodi.<br/>Sammodanīyaṁ kathaṁ sāraṇīyaṁ vītisāretvā ekamantaṁ aṭṭhāsi.<br/>Ekamantaṁ ṭhito kho so brāhmaṇo bhagavantaṁ etadavoca: “kittāvatā nu kho, bho gotama, brāhmaṇo hoti, katame ca pana brāhmaṇakaraṇā dhammā”ti?<br/>Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Yo brāhmaṇo bāhitapāpadhammo,<br/>Nihuṁhuṅko nikkasāvo yatatto;<br/>Vedantagū vūsitabrahmacariyo,<br/>Dhammena so brahmavādaṁ vadeyya;<br/>Yassussadā natthi kuhiñci loke”ti.<br/>Catutthaṁ.</p>
+<p class="viet">Như vầy tôi nghe:</p>
+<p class="viet">Một thời Thế Tôn trú ở Uruvelà, trên bờ sông Neranjarà, dưới gốc cây bàng ajapala, khi mới chứng Chánh Ðẳng Giác. Lúc bấy giờ, Thế Tôn trong bảy ngày ngồi trong một thế ngồi kiết-già, thọ hưởng lạc giải thoát. Rồi Thế Tôn sau bảy ngày ấy ra khỏi định. Có một Bà-la-môn thuộc dòng họ Huhunka, đi đến Thế Tôn, sau khi đến, nói lên lời chào hỏi, sau khi nói lời chào hỏi thân hữu, rồi đứng một bên. Ðứng một bên, Bà-la-môn ấy nói với Thế Tôn:</p>
+<p class="viet">- Tôn giả Gotama, cho đến như thế nào là Bà-la-môn, và những pháp nào tác thành Bà-la-môn?</p>
+<p class="viet">Thế Tôn sau khi biết được ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
+<p class="viet"><em>4. Vị Bà-la-môn nào,<br/>Loại trừ các ác pháp,<br/>Không kiêu, không uế nhiễm,<br/>Tự ngã khéo chế ngự,<br/>Vệ-đà được thông đạt,<br/>Phạm hạnh được viên thành,<br/>Vị Bà-la-môn ấy,<br/>Có thể nói lên được,<br/>Lời Phạm ngữ đúng pháp,<br/>Vị ấy ở đời này,<br/>Không hề có mạn tâm<br/>Bất cứ ở nơi nào.</em></p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud1.4/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Câu hỏi.** Vị Bà-la-môn đến chào hỏi rồi đứng một bên và hỏi điều làm nên một Bà-la-môn. Đây là người đầu tiên trong Ud hỏi đạo Đức Phật.
+
+**Lời cảm hứng.** Câu trả lời liệt kê phẩm chất: "Loại trừ các ác pháp, Không kiêu, không uế nhiễm, Tự ngã khéo chế ngự". Bà-la-môn được định nghĩa lại bằng hạnh, và kết bằng sự vắng mặt của [kiêu mạn](/tra-cuu/kieu-man/): "Không hề có mạn tâm Bất cứ ở nơi nào."
+
+## Ý nghĩa
+
+Ngay từ những ngày đầu, Đức Phật đã dùng chữ Bà-la-môn theo nghĩa đạo đức: ai trừ sạch ác pháp thì là Bà-la-môn, không do sinh ra trong dòng nào. Cùng ý này, Phẩm Bà-la-môn của Kinh Pháp Cú có [Pháp Cú 393](/blog/phap-cu-393-khong-vi-dau-ben-toc/) (không vì bện tóc hay dòng họ) và [Pháp Cú 388](/blog/phap-cu-388-tu-minh-xuat-cau-ue/) (gạt bỏ ác nghiệp gọi là Phạm chí). Bối cảnh những ngày ở cây Ajapāla cũng được kể trong [Trung Bộ 26 - Kinh Thánh Cầu](/blog/mn26-kinh-thanh-cau-pasarasi/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · vị Bà-la-môn dòng Huṁhuṅka
+- **Thuật ngữ:** [Kiêu mạn](/tra-cuu/kieu-man/) · [Giải thoát](/tra-cuu/giai-thoat/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 1: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
+- Pāli Mahāsaṅgīti: [suttacentral.net/ud1.4/pli/ms](https://suttacentral.net/ud1.4/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/ud1.4 (Kd 1, Uv 33, Ne 37).
