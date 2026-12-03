@@ -52,6 +52,7 @@ Người học không cần đợi đến quả vị cao mới thấy ý nghĩa 
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - đối chiếu Hán: (đang bổ sung). Phẩm Phạm Chí 梵志品 không có câu khớp rõ với Dhp 401; chưa xác định nên không suy đoán.
 - **English:** *Dhammapada* 401, bản dịch Bhikkhu Sujato: *"Like water from a lotus leaf, like a mustard seed off the point of a pin, sensual pleasures slip off them: that’s who I declare a brahmin."*
+- **Kinh Tập trên site:** bài kệ này có trong kệ 631 (số SuttaCentral; kệ 628 bản TTPV) của [Snp 3.9 - Kinh Vāseṭṭha](/blog/snp3-9-kinh-vasettha/) (theo /api/parallels của SuttaCentral).
 
 ## Tra cứu trong bài
 

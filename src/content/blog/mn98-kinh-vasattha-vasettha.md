@@ -284,6 +284,7 @@ Nghe trọn bài kệ, hai thanh niên thốt lên lời tán thán quen thuộc
 - **Bản Pāḷi trùng khớp:** Toàn bộ kinh này xuất hiện lần thứ hai trong Tiểu Bộ, tại [Kinh Tập — Snp 3.9 <span class="deva" lang="pi-Deva">वासेट्ठसुत्त</span> *Vāseṭṭhasutta*](https://suttacentral.net/snp3.9/pli/ms) (cùng tên, cùng các bài kệ). Đây là trường hợp một bản kinh nằm ở hai bộ; bài này **chưa đối chiếu** chi tiết từng câu vì Snp nằm ngoài kho tư liệu đang dùng.
 - **Phần kệ "Chánh danh Bà-la-môn" (§11):** song hành với phẩm <span class="deva" lang="pi-Deva">ब्राह्मणवग्ग</span> *Brāhmaṇavagga* của Kinh Pháp Cú ([Dhp 383–423](https://suttacentral.net/dhp383-423/pli/ms)) và các bản Pháp Cú Hán tạng (T210 phẩm 35, T212 phẩm 34, T213 phẩm 33), bản Gāndhārī và Sanskrit Udānavarga 33. **Chưa đối chiếu** chi tiết.
 - **Không có bản Trung A-hàm (Hán tạng) tương đương** riêng cho MN98 trong danh mục SuttaCentral, nên bài này không có mục song tạng Pāḷi–Hán.
+- **Kinh Tập trên site:** toàn bộ kinh này có bài riêng: [Snp 3.9 - Kinh Vāseṭṭha](/blog/snp3-9-kinh-vasettha/) (theo /api/parallels của SuttaCentral).
 
 ## Tra cứu trong bài
 

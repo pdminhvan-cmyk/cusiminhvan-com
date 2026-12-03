@@ -52,6 +52,7 @@ Bài kệ tách hai thứ thường bị gộp làm một: cái tên và cái th
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - đối chiếu Hán: (đang bổ sung). Phẩm Phạm Chí 梵志品 không có câu khớp rõ với Dhp 396; chưa xác định nên không suy đoán.
 - **English:** *Dhammapada* 396, bản dịch Bhikkhu Sujato: *"I don’t call someone a brahmin after the mother’s womb they’re born from. If they still have attachments, they’re just someone who says “worthy”. Having nothing, taking nothing: that’s who I declare a brahmin."*
+- **Kinh Tập trên site:** các kệ Pháp Cú 396-423 tương đương kệ 626-653 (số SuttaCentral; kệ 623-650 bản TTPV) của [Snp 3.9 - Kinh Vāseṭṭha](/blog/snp3-9-kinh-vasettha/) (theo /api/parallels của SuttaCentral).
 
 ## Tra cứu trong bài
 
