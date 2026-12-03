@@ -1,0 +1,89 @@
+---
+title: "Ud 3.5 - Kinh Mahāmoggallāna (Phật Tự Thuyết, Mahāmoggallānasutta)"
+seoTitle: "Ud 3.5 - Kinh Mahāmoggallāna: thân hành niệm an lập"
+description: "Phật Tự Thuyết 3.5: Tôn giả Mahā Moggallāna ngồi thiền, nội tâm khéo an trú thân hành niệm; Đức Phật nói lời cảm hứng về vị phòng hộ sáu xúc xứ, biết Niết-bàn."
+pubDate: 2026-12-15T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-tu-thuyet", "udana", "pham-nanda", "pali-tang", "chanh-niem"]
+work: "Udana (Phật Tự Thuyết), Tiểu Bộ - Phẩm Nanda, Mahāmoggallānasutta"
+heroImage: "/images/posts/ud3-5-hero-v1.webp"
+heroAlt: "Một vị Tỳ-kheo già mỉm cười ngồi kiết già trên bệ gỗ trong tịnh thất, phía sau có tượng Phật - Phật Tự Thuyết 3.5"
+faq:
+  - { q: "Ud 3.5 kể chuyện gì?", a: "Tại Kỳ Viên, Tôn giả Mahā Moggallāna ngồi kiết già không xa Đức Phật, lưng thẳng, nội tâm khéo an trú niệm thân. Đức Phật thấy vậy và nói lời cảm hứng." }
+  - { q: "Lời cảm hứng của Ud 3.5 nói gì?", a: "Niệm thân được an lập, phòng hộ trong sáu xúc xứ, vị Tỳ-kheo luôn định tĩnh sẽ tự biết Niết-bàn cho chính mình." }
+  - { q: "Thân hành niệm là gì?", a: "Pāli kāyagatāsati, niệm hướng về thân: hơi thở, oai nghi, các phần thân, tử thi. Đây là nền tảng thứ nhất trong Tứ niệm xứ." }
+  - { q: "Ud 3.5 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 15 (Smṛtivarga, bản Phạn), bản Hán T210, T212, T213 và Peṭakopadesa. Trên site chưa có các bản này." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.5"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Mahāmoggallāna* (<span class="pali">Mahāmoggallānasutta</span>). Tôn giả ngồi "nội tâm khéo an trú thân hành niệm". Lời cảm hứng: "Thân hành niệm an lập, Sáu xúc xứ chế ngự".
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** Udānavarga 15 (Phạn), bản Hán T210, T212, T213, Peṭakopadesa. Trên site chưa có các bản này.
+
+## Mục lục Phật Tự Thuyết trên site
+
+**1. Phẩm Bồ Đề (Bodhivagga), 10 kinh:** [Ud 1.1 - Kinh Giác Ngộ Thứ Nhất](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Ud 1.2 - Kinh Giác Ngộ Thứ Hai](/blog/ud1-2-kinh-giac-ngo-thu-hai/) · [Ud 1.3 - Kinh Giác Ngộ Thứ Ba](/blog/ud1-3-kinh-giac-ngo-thu-ba/) · [Ud 1.4 - Kinh Huṁhuṅka](/blog/ud1-4-kinh-humhunka/) · [Ud 1.5 - Kinh Các Bà-la-môn](/blog/ud1-5-kinh-cac-ba-la-mon/) · [Ud 1.6 - Kinh Mahākassapa](/blog/ud1-6-kinh-mahakassapa/) · [Ud 1.7 - Kinh Ajakalāpaka](/blog/ud1-7-kinh-ajakalapaka/) · [Ud 1.8 - Kinh Saṅgāmaji](/blog/ud1-8-kinh-sangamaji/) · [Ud 1.9 - Kinh Những Người Bện Tóc](/blog/ud1-9-kinh-nhung-nguoi-ben-toc/) · [Ud 1.10 - Kinh Bāhiya](/blog/ud1-10-kinh-bahiya/).
+
+**2. Phẩm Mucalinda (Mucalindavagga), 10 kinh:** [Ud 2.1 - Kinh Mucalinda](/blog/ud2-1-kinh-mucalinda/) · [Ud 2.2 - Kinh Các Vua](/blog/ud2-2-kinh-cac-vua/) · [Ud 2.3 - Kinh Cây Gậy](/blog/ud2-3-kinh-cay-gay/) · [Ud 2.4 - Kinh Cung Kính](/blog/ud2-4-kinh-cung-kinh/) · [Ud 2.5 - Kinh Nam Cư Sĩ](/blog/ud2-5-kinh-nam-cu-si/) · [Ud 2.6 - Kinh Người Vợ Có Thai](/blog/ud2-6-kinh-nguoi-vo-co-thai/) · [Ud 2.7 - Kinh Người Con Một](/blog/ud2-7-kinh-nguoi-con-mot/) · [Ud 2.8 - Kinh Suppavāsā](/blog/ud2-8-kinh-suppavasa/) · [Ud 2.9 - Kinh Visākhā](/blog/ud2-9-kinh-visakha/) · [Ud 2.10 - Kinh Bhaddiya](/blog/ud2-10-kinh-bhaddiya/).
+
+**3. Phẩm Nanda (Nandavagga), 10 kinh, đang đăng:** [Ud 3.1 - Kinh Quả Của Nghiệp](/blog/ud3-1-kinh-qua-cua-nghiep/) · [Ud 3.2 - Kinh Nanda](/blog/ud3-2-kinh-nanda/) · [Ud 3.3 - Kinh Yasoja](/blog/ud3-3-kinh-yasoja/) · [Ud 3.4 - Kinh Sāriputta](/blog/ud3-4-kinh-sariputta/) · **Ud 3.5 - Kinh Mahāmoggallāna** · [Ud 3.6 - Kinh Pilindavaccha](/blog/ud3-6-kinh-pilindavaccha/) · [Ud 3.7 - Kinh Lời Cảm Hứng Của Sakka](/blog/ud3-7-kinh-loi-cam-hung-cua-sakka/) · [Ud 3.8 - Kinh Người Khất Thực](/blog/ud3-8-kinh-nguoi-khat-thuc/) · Ud 3.9-3.10 (sắp đăng).
+
+**4. Phẩm Meghiya (Meghiyavagga), 10 kinh:** sắp đăng.
+
+**5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh:** sắp đăng.
+
+**6. Phẩm Sanh Ra Đã Mù (Jaccandhavagga), 10 kinh:** sắp đăng.
+
+**7. Phẩm Nhỏ (Cūḷavagga), 10 kinh:** sắp đăng.
+
+**8. Phẩm Pāṭaligāma (Pāṭaligāmiyavagga), 10 kinh:** sắp đăng.
+
+Tên phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāli (bản dịch chỉ đánh số kinh).
+
+Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Kinh cùng khuôn với [Ud 3.4](/blog/ud3-4-kinh-sariputta/): hai vị đại đệ tử lần lượt ngồi thiền gần Đức Phật tại [Kỳ Viên](/tra-cuu/ky-vien/). Ở kinh trước là Tôn giả [Sāriputta](/tra-cuu/sariputta/), ở kinh này là Tôn giả [Mahā Moggallāna](/tra-cuu/moggallana/), vị thần thông bậc nhất.
+
+## Nguyên văn
+
+Toàn bộ kinh và trọn lời cảm hứng ngữ:
+
+<div class="kinh"><div class="kinh-head">Kinh Mahāmoggallāna - Ud 3.5 (Mahāmoggallānasutta)</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme.<br/>Tena kho pana samayena āyasmā mahāmoggallāno bhagavato avidūre nisinno hoti pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya kāyagatāya satiyā ajjhattaṁ sūpaṭṭhitāya.<br/>Addasā kho bhagavā āyasmantaṁ mahāmoggallānaṁ avidūre nisinnaṁ pallaṅkaṁ ābhujitvā ujuṁ kāyaṁ paṇidhāya kāyagatāya satiyā ajjhattaṁ sūpaṭṭhitāya.<br/>Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Sati kāyagatā upaṭṭhitā,<br/>Chasu phassāyatanesu saṁvuto;<br/>Satataṁ bhikkhu samāhito,<br/>Jaññā nibbānamattano”ti.<br/>Pañcamaṁ.</p>
+<p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, ngôi vườn ông Anàthapindika. Lúc bấy giờ, Tôn giả Maha Moggallàna ngồi không xa Thế Tôn bao nhiêu, ngồi kiết già lưng thẳng, nội tâm khéo an trú thân hành niệm. Thế Tôn thấy Tôn giả Maha Moggallàna ngồi không xa bao nhiêu, ngồi kiết-già lưng thẳng nội tâm khéo an trú thân hành niệm.</p>
+<p class="viet">Rồi Thế Tôn, sau khi biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
+<p class="viet"><em>5. Thân hành niệm an lập,<br/>Sáu xúc xứ chế ngự,<br/>Tỷ-kheo thường thiền định,<br/>Tự chứng tri Niết Bàn.</em></p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud3.5/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Đề mục là thân.** Vị thần thông bậc nhất lại được ghi lại khi đang tu niệm thân, đề mục căn bản nhất. Thần thông không thay cho nền tảng.
+
+**Bốn câu kệ, bốn bước.** Niệm thân an lập; giữ gìn sáu cửa giác quan; định tĩnh liên tục; tự biết [Niết-bàn](/tra-cuu/niet-ban/). Câu cuối "Tự chứng tri Niết Bàn" dịch từ Pāli <span class="pali">jaññā nibbānamattano</span>, nghĩa đen là biết Niết-bàn của chính mình.
+
+## Chỗ khác nhau giữa bản Việt và Pāli
+
+- Pāli <span class="pali">chasu phassāyatanesu saṁvuto</span> là phòng hộ trong sáu xúc xứ; bản Việt dịch "Sáu xúc xứ chế ngự".
+- Pāli <span class="pali">satataṁ</span> là liên tục, thường trực; bản Việt dịch "thường thiền định".
+
+## Ý nghĩa
+
+Bài kệ là một lộ trình thu gọn: từ [chánh niệm](/tra-cuu/chanh-niem/) trên thân đến phòng hộ [sáu xúc xứ](/tra-cuu/sau-xuc-xu/), rồi định, rồi tuệ. Đây cũng là thứ tự trong [Tứ niệm xứ](/tra-cuu/tu-niem-xu/). Đọc cùng [Pháp Cú 293](/blog/phap-cu-292-293-viec-dang-lam-khong-lam/) về người khéo tu niệm thân.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Mahā Moggallāna](/tra-cuu/moggallana/)
+- **Thuật ngữ:** [Chánh niệm](/tra-cuu/chanh-niem/) · [Sáu xúc xứ](/tra-cuu/sau-xuc-xu/) · [Niết-bàn](/tra-cuu/niet-ban/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 3: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
+- Pāli Mahāsaṅgīti: [suttacentral.net/ud3.5/pli/ms](https://suttacentral.net/ud3.5/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/ud3.5 (Uv 15, T210, T212, T213, Pe 1).
