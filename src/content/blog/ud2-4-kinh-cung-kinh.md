@@ -26,7 +26,7 @@ draft: false
 
 **1. Phẩm Bồ Đề (Bodhivagga), 10 kinh:** [Ud 1.1 - Kinh Giác Ngộ Thứ Nhất](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Ud 1.2 - Kinh Giác Ngộ Thứ Hai](/blog/ud1-2-kinh-giac-ngo-thu-hai/) · [Ud 1.3 - Kinh Giác Ngộ Thứ Ba](/blog/ud1-3-kinh-giac-ngo-thu-ba/) · [Ud 1.4 - Kinh Huṁhuṅka](/blog/ud1-4-kinh-humhunka/) · [Ud 1.5 - Kinh Các Bà-la-môn](/blog/ud1-5-kinh-cac-ba-la-mon/) · [Ud 1.6 - Kinh Mahākassapa](/blog/ud1-6-kinh-mahakassapa/) · [Ud 1.7 - Kinh Ajakalāpaka](/blog/ud1-7-kinh-ajakalapaka/) · [Ud 1.8 - Kinh Saṅgāmaji](/blog/ud1-8-kinh-sangamaji/) · [Ud 1.9 - Kinh Những Người Bện Tóc](/blog/ud1-9-kinh-nhung-nguoi-ben-toc/) · [Ud 1.10 - Kinh Bāhiya](/blog/ud1-10-kinh-bahiya/).
 
-**2. Phẩm Mucalinda (Mucalindavagga), 10 kinh, đang đăng:** [Ud 2.1 - Kinh Mucalinda](/blog/ud2-1-kinh-mucalinda/) · [Ud 2.2 - Kinh Các Vua](/blog/ud2-2-kinh-cac-vua/) · [Ud 2.3 - Kinh Cây Gậy](/blog/ud2-3-kinh-cay-gay/) · **Ud 2.4 - Kinh Cung Kính** · [Ud 2.5 - Kinh Nam Cư Sĩ](/blog/ud2-5-kinh-nam-cu-si/) · [Ud 2.6 - Kinh Người Vợ Có Thai](/blog/ud2-6-kinh-nguoi-vo-co-thai/) · Ud 2.7-2.10 (sắp đăng).
+**2. Phẩm Mucalinda (Mucalindavagga), 10 kinh:** [Ud 2.1 - Kinh Mucalinda](/blog/ud2-1-kinh-mucalinda/) · [Ud 2.2 - Kinh Các Vua](/blog/ud2-2-kinh-cac-vua/) · [Ud 2.3 - Kinh Cây Gậy](/blog/ud2-3-kinh-cay-gay/) · **Ud 2.4 - Kinh Cung Kính** · [Ud 2.5 - Kinh Nam Cư Sĩ](/blog/ud2-5-kinh-nam-cu-si/) · [Ud 2.6 - Kinh Người Vợ Có Thai](/blog/ud2-6-kinh-nguoi-vo-co-thai/) · [Ud 2.7 - Kinh Người Con Một](/blog/ud2-7-kinh-nguoi-con-mot/) · [Ud 2.8 - Kinh Suppavāsā](/blog/ud2-8-kinh-suppavasa/) · [Ud 2.9 - Kinh Visākhā](/blog/ud2-9-kinh-visakha/) · [Ud 2.10 - Kinh Bhaddiya](/blog/ud2-10-kinh-bhaddiya/).
 
 **3. Phẩm Nanda (Nandavagga), 10 kinh:** sắp đăng.
 
