@@ -1,0 +1,86 @@
+---
+title: "Ud 1.3 - Kinh Giác Ngộ Thứ Ba (Phật Tự Thuyết, Tatiyabodhisutta)"
+seoTitle: "Ud 1.3 - Giác Ngộ thứ ba: quét sạch ma quân như mặt trời"
+description: "Phật Tự Thuyết 1.3: canh cuối đêm, Đức Phật quán duyên khởi cả hai chiều sinh và diệt, rồi nói lời cảm hứng: quét sạch ma quân, sáng như mặt trời giữa hư không."
+pubDate: 2026-12-04T09:10:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-tu-thuyet", "udana", "pham-bo-de", "pali-tang", "duyen-khoi", "ma-vuong"]
+work: "Udāna (Phật Tự Thuyết), Tiểu Bộ - Phẩm Bồ Đề, Tatiyabodhisutta"
+heroImage: "/images/posts/ud1-3-hero-v1.webp"
+heroAlt: "Đức Phật tọa thiền tỏa hào quang, chư thiên dâng cúng - Phật Tự Thuyết 1.3"
+faq:
+  - { q: "Ud 1.3 quán duyên khởi theo chiều nào?", a: "Cả hai chiều trong đêm canh cuối: chiều thuận (tập khởi của khổ uẩn) rồi chiều nghịch (đoạn diệt của khổ uẩn)." }
+  - { q: "Lời cảm hứng của Ud 1.3 khác hai kinh trước ra sao?", a: "Hai kinh trước nói về sự hết nghi; bài này nói vị Bà-la-môn quét sạch ma quân, đứng vững, như mặt trời chiếu sáng khắp hư không." }
+  - { q: "Ma quân ở đây là gì?", a: "Là hình ảnh các thế lực của Ma vương, tức những gì trói buộc chúng sinh trong sinh tử; người đã giác ngộ vượt khỏi chúng." }
+  - { q: "Ud 1.3 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Luật tạng Pāli (Kd 1), Mahāvastu, Udānavarga 33, SF 259 và các bản Hán T 212.34, T 213.33." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.3"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Giác Ngộ thứ ba* (<span class="pali">Tatiyabodhisutta</span>). Canh cuối đêm, Đức Phật quán [duyên khởi](/tra-cuu/duyen-khoi/) cả chiều sinh lẫn chiều diệt. Lời cảm hứng: "Quét sạch các ma quân, Vị ấy đứng, an trú, Như ánh sáng mặt trời, Chói sáng khắp hư không."
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi Luật tạng Pāli, Đại Phẩm (Kd 1), Mahāvastu, Udānavarga 33 (Phạn, Tạng), SF 259, T 212.34 và T 213.33. Trên site chưa có các bản này. Cùng đêm giác ngộ: [Ud 1.1](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) và [Ud 1.2](/blog/ud1-2-kinh-giac-ngo-thu-hai/).
+
+## Mục lục Phật Tự Thuyết trên site
+
+**1. Phẩm Bồ Đề (Bodhivagga), 10 kinh, đang đăng:** [Ud 1.1 - Kinh Giác Ngộ Thứ Nhất](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Ud 1.2 - Kinh Giác Ngộ Thứ Hai](/blog/ud1-2-kinh-giac-ngo-thu-hai/) · **Ud 1.3 - Kinh Giác Ngộ Thứ Ba** · [Ud 1.4 - Kinh Huṁhuṅka](/blog/ud1-4-kinh-humhunka/) · Ud 1.5-1.10 (sắp đăng).
+
+**2. Phẩm Mucalinda (Mucalindavagga), 10 kinh:** sắp đăng.
+
+**3. Phẩm Nanda (Nandavagga), 10 kinh:** sắp đăng.
+
+**4. Phẩm Meghiya (Meghiyavagga), 10 kinh:** sắp đăng.
+
+**5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh:** sắp đăng.
+
+**6. Phẩm Sanh Ra Đã Mù (Jaccandhavagga), 10 kinh:** sắp đăng.
+
+**7. Phẩm Nhỏ (Cūḷavagga), 10 kinh:** sắp đăng.
+
+**8. Phẩm Pāṭaligāma (Pāṭaligāmiyavagga), 10 kinh:** sắp đăng.
+
+Tên phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāli (bản dịch chỉ đánh số kinh).
+
+Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Kinh cuối của bộ ba đêm giác ngộ. Đức Phật tác ý "trong đêm canh cuối cùng, khéo thuận chiều và nghịch chiều tác ý lý duyên khởi".
+
+## Nguyên văn
+
+Bản Việt dẫn trọn; phần Pāli dẫn đoạn mở đầu và bài kệ (phần liệt kê mười hai chi giống hai kinh trước).
+
+<div class="kinh"><div class="kinh-head">Kinh Giác Ngộ thứ ba - Ud 1.3 (Tatiyabodhisutta)</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā uruvelāyaṁ viharati najjā nerañjarāya tīre bodhirukkhamūle paṭhamābhisambuddho.<br/>Tena kho pana samayena bhagavā sattāhaṁ ekapallaṅkena nisinno hoti vimuttisukhapaṭisaṁvedī.<br/>Atha kho bhagavā tassa sattāhassa accayena tamhā samādhimhā vuṭṭhahitvā rattiyā pacchimaṁ yāmaṁ paṭiccasamuppādaṁ anulomapaṭilomaṁ sādhukaṁ manasākāsi: Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Yadā have pātubhavanti dhammā,<br/>Ātāpino jhāyato brāhmaṇassa;<br/>Vidhūpayaṁ tiṭṭhati mārasenaṁ,<br/>Sūriyova obhāsayamantalikkhan”ti.<br/>Tatiyaṁ.</p>
+<p class="viet">Như vầy tôi nghe:</p>
+<p class="viet">Một thời Thế Tôn ở Uruvelà, trên bờ sông Neranjarà, dưới gốc cây Bồ-đề, khi mới chứng Chánh Ðẳng Giác. Lúc bấy giờ Thế Tôn trong bảy ngày, ngồi trong một thế ngồi Kiết-già, thọ hưởng lạc giải thoát. Rồi Thế Tôn, sau bảy ngày, ra khỏi định ấy, trong đêm canh cuối cùng, khéo thuận chiều và nghịch chiều tác ý lý duyên khởi: "Do cái này có mặt, cái kia hiện hữu. Do cái này sanh, cái kia sanh. Do cái này không có mặt, cái kia không hiện hữu. Do cái này diệt, cái kia diệt". Tức là duyên vô minh có các hành. Duyên các hành có thức... Duyên sanh, có già chết, sầu bi khổ ưu não. Như vậy là tập khởi của khổ uẩn này. Do đoạn diệt, ly tham, vô minh không có dư tàn, nên các hành diệt. Do các hành diệt, nên thức diệt... Như vậy là đoạn diệt của khổ uẩn này".</p>
+<p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
+<p class="viet"><em>3. Thật sự khi các pháp<br/>Có mặt, hiện khởi lên,<br/>Ðối với vị Bà-la-môn,<br/>Nhiệt tâm hành thiền định,<br/>Quét sạch các ma quân,<br/>Vị ấy đứng, an trú,<br/>Như ánh sáng mặt trời,<br/>Chói sáng khắp hư không.</em></p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud1.3/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Hai chiều trong một lần quán.** Công thức gồm cả hai vế: "Do cái này có mặt, cái kia hiện hữu. Do cái này sanh, cái kia sanh. Do cái này không có mặt, cái kia không hiện hữu. Do cái này diệt, cái kia diệt". Sinh khởi và đoạn diệt được thấy trọn.
+
+**Lời cảm hứng.** Hình ảnh đổi từ trí sang lực: "Quét sạch các ma quân, Vị ấy đứng, an trú". Người thấy trọn duyên khởi không còn bị [Ma vương](/tra-cuu/ma-vuong/) chi phối, và hiện ra "Như ánh sáng mặt trời, Chói sáng khắp hư không."
+
+## Ý nghĩa
+
+Bộ ba Ud 1.1-1.3 đi từ biết nhân, đến biết diệt, đến tự do trọn vẹn. Hình ảnh mặt trời giữa hư không gặp lại trong [Pháp Cú 387](/blog/phap-cu-387-hao-quang-duc-phat/), nơi hào quang của Đức Phật chiếu suốt ngày đêm; còn sự thắng Ma vương sau giác ngộ có thể đọc thêm ở [Pháp Cú 179-180](/blog/phap-cu-179-180-bac-giac-ngo-vo-dau-vet-ma-khong-the-dan/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Ma vương](/tra-cuu/ma-vuong/)
+- **Thuật ngữ:** [Duyên khởi](/tra-cuu/duyen-khoi/) · [Vô minh](/tra-cuu/vo-minh/) · [Giải thoát](/tra-cuu/giai-thoat/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 1: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
+- Pāli Mahāsaṅgīti: [suttacentral.net/ud1.3/pli/ms](https://suttacentral.net/ud1.3/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/ud1.3 (Kd 1, Mvu, Uv 33, SF 259, T 212.34, T 213.33).
+
