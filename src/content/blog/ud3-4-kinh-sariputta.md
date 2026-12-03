@@ -30,7 +30,7 @@ draft: false
 
 **3. Phẩm Nanda (Nandavagga), 10 kinh:** [Ud 3.1 - Kinh Quả Của Nghiệp](/blog/ud3-1-kinh-qua-cua-nghiep/) · [Ud 3.2 - Kinh Nanda](/blog/ud3-2-kinh-nanda/) · [Ud 3.3 - Kinh Yasoja](/blog/ud3-3-kinh-yasoja/) · **Ud 3.4 - Kinh Sāriputta** · [Ud 3.5 - Kinh Mahāmoggallāna](/blog/ud3-5-kinh-mahamoggallana/) · [Ud 3.6 - Kinh Pilindavaccha](/blog/ud3-6-kinh-pilindavaccha/) · [Ud 3.7 - Kinh Lời Cảm Hứng Của Sakka](/blog/ud3-7-kinh-loi-cam-hung-cua-sakka/) · [Ud 3.8 - Kinh Người Khất Thực](/blog/ud3-8-kinh-nguoi-khat-thuc/) · [Ud 3.9 - Kinh Nghề Nghiệp](/blog/ud3-9-kinh-nghe-nghiep/) · [Ud 3.10 - Kinh Thế Gian](/blog/ud3-10-kinh-the-gian/).
 
-**4. Phẩm Meghiya (Meghiyavagga), 10 kinh, đang đăng:** [Ud 4.1 - Kinh Meghiya](/blog/ud4-1-kinh-meghiya/) · [Ud 4.2 - Kinh Tháo Động](/blog/ud4-2-kinh-thao-dong/) · Ud 4.3-4.10 (sắp đăng).
+**4. Phẩm Meghiya (Meghiyavagga), 10 kinh, đang đăng:** [Ud 4.1 - Kinh Meghiya](/blog/ud4-1-kinh-meghiya/) · [Ud 4.2 - Kinh Tháo Động](/blog/ud4-2-kinh-thao-dong/) · [Ud 4.3 - Kinh Người Chăn Bò](/blog/ud4-3-kinh-nguoi-chan-bo/) · [Ud 4.4 - Kinh Dạ-xoa Đánh](/blog/ud4-4-kinh-da-xoa-danh/) · [Ud 4.5 - Kinh Con Voi](/blog/ud4-5-kinh-con-voi/) · [Ud 4.6 - Kinh Piṇḍola](/blog/ud4-6-kinh-pindola/) · Ud 4.7-4.10 (sắp đăng).
 
 **5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh:** sắp đăng.
 

@@ -60,6 +60,7 @@ Chính cái chết của Nanda là phép thử cho câu kệ. Bề ngoài, ông 
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 11 **Tâm Ý** <span class="han">心意品</span>, câu <span class="han">心豫造處，往來無端，念多邪僻，自為招惡</span> (T 0563a16, SuttaCentral xếp là Verse 198). Bản Hán diễn ý thay vì dịch sát: nhấn vào chỗ tâm tà vạy "tự chuốc lấy ác", trùng với lõi câu Pāḷi. Câu kế tiếp trong phẩm (<span class="han">是意自造，非父母為</span>) ứng với Pháp Cú 43.
 - **English:** *Dhammapada* 42, bản dịch Bhikkhu Sujato: *"A wrongly directed mind would do you more harm than a hater to the hated, or an enemy to their foe."*
+- **Phật Tự Thuyết:** [Ud 4.3 - Kinh Người Chăn Bò](/blog/ud4-3-kinh-nguoi-chan-bo/): cùng bài kệ, Đức Phật nói khi người chăn bò vừa cúng dường xong thì bị giết ở ranh giới làng (Pāli: https://suttacentral.net/ud4.3).
 
 ## Tra cứu trong bài
 
