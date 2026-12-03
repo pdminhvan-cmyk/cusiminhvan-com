@@ -5,7 +5,7 @@ description: "Kinh Nhóm Tám về Hang (Snp 4.2): con người dính mắc tron
 pubDate: 2026-12-03T01:13:00-06:00
 category: "kinh-dien"
 subcategory: "tieu-bo"
-tags: ["tieu-bo", "kinh-tap", "suttanipata", "pali-tang", "tham-ai", "chap-thu"]
+tags: ["tieu-bo", "kinh-tap", "suttanipata", "pham-nhom-tam", "pali-tang", "tham-ai", "chap-thu"]
 work: "Suttanipata (Kinh Tập), Tiểu Bộ - Phẩm Nhóm Tám, kinh 2 Guhatthakasutta"
 heroImage: "/images/posts/snp4-2-hero-v1.webp"
 heroAlt: "Vị ni ngồi bên hang đá sườn núi - Kinh Nhóm Tám về Hang, Kinh Tập 4.2"
@@ -30,7 +30,7 @@ draft: false
 
 **Đại Phẩm (Mahāvagga), 12 kinh:** [Snp 3.1 - Kinh Xuất Gia](/blog/snp3-1-kinh-xuat-gia/) · [Snp 3.2 - Kinh Nỗ Lực](/blog/snp3-2-kinh-no-luc/) · [Snp 3.3 - Kinh Khéo Nói](/blog/snp3-3-kinh-kheo-noi/) · [Snp 3.4 - Kinh Sundarikabharadvaja](/blog/snp3-4-kinh-sundarikabharadvaja/) · [Snp 3.5 - Kinh Magha](/blog/snp3-5-kinh-magha/) · [Snp 3.6 - Kinh Sabhiya](/blog/snp3-6-kinh-sabhiya/) · [Snp 3.7 - Kinh Sela](/blog/snp3-7-kinh-sela/) · [Snp 3.8 - Kinh Mũi Tên](/blog/snp3-8-kinh-mui-ten/) · [Snp 3.9 - Kinh Vāseṭṭha](/blog/snp3-9-kinh-vasettha/) · [Snp 3.10 - Kinh Kokālika](/blog/snp3-10-kinh-kokalika/) · [Snp 3.11 - Kinh Nālaka](/blog/snp3-11-kinh-nalaka/) · [Snp 3.12 - Kinh Quán Xét Hai Khía Cạnh](/blog/snp3-12-kinh-quan-xet-hai-khia-canh/).
 
-**Phẩm Nhóm Tám (Aṭṭhakavagga), 16 kinh, đang đăng:** [Snp 4.1 - Kinh Giảng về Dục](/blog/snp4-1-kinh-giang-ve-duc/) · **Snp 4.2 - Kinh Nhóm Tám về Hang** · Snp 4.3-4.16 (sắp đăng).
+**Phẩm Nhóm Tám (Aṭṭhakavagga), 16 kinh, đang đăng:** [Snp 4.1 - Kinh Giảng về Dục](/blog/snp4-1-kinh-giang-ve-duc/) · **Snp 4.2 - Kinh Nhóm Tám về Hang** · [Snp 4.3 - Kinh Nhóm Tám về Xấu Xa](/blog/snp4-3-kinh-nhom-tam-ve-xau-xa/) · [Snp 4.4 - Kinh Nhóm Tám về Trong Sạch](/blog/snp4-4-kinh-nhom-tam-ve-trong-sach/) · [Snp 4.5 - Kinh Nhóm Tám về Tối Thắng](/blog/snp4-5-kinh-nhom-tam-ve-toi-thang/) · [Snp 4.6 - Kinh về Sự Già](/blog/snp4-6-kinh-ve-su-gia/) · Snp 4.7-4.16 (sắp đăng).
 
 **Phẩm Đi Đến Bờ Kia (Pārāyanavagga), 18 kinh:** sắp đăng.
 
