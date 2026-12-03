@@ -1,0 +1,96 @@
+---
+title: "Ud 5.4 - Kinh Các Thiếu Niên (Phật Tự Thuyết, Kumārakasutta)"
+seoTitle: "Ud 5.4 - Kinh Các Thiếu Niên: nếu sợ khổ, chớ làm ác"
+description: "Phật Tự Thuyết 5.4: thấy các thiếu niên hành hạ cá giữa Sāvatthī và Jetavana, Đức Phật hỏi các em có sợ khổ không, rồi nói kệ: nếu sợ khổ thì chớ làm điều ác."
+pubDate: 2027-01-03T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-tu-thuyet", "udana", "pham-sona", "pali-tang"]
+work: "Udana (Phật Tự Thuyết), Tiểu Bộ - Phẩm Trưởng Lão Soṇa, Kumārakasutta"
+heroImage: "/images/posts/ud5-4-hero-v1.webp"
+heroAlt: "Một ông lão đội nón lá dừng lại trước các cậu bé đang vung gậy, dưới đất có một con rắn nhỏ, tranh thủy mặc - Phật Tự Thuyết 5.4"
+faq:
+  - { q: "Ud 5.4 kể chuyện gì?", a: "Trên đường vào Sāvatthī khất thực, Đức Phật thấy nhiều thiếu niên đang hành hạ những con cá nhỏ giữa Sāvatthī và Jetavana. Ngài đến hỏi các em có sợ khổ, có không ưa khổ không; các em đáp có." }
+  - { q: "Lời cảm hứng nói gì?", a: "Nếu các em sợ khổ, không ưa khổ, thì chớ làm nghiệp ác dù công khai hay kín đáo; nếu đã làm hay sẽ làm nghiệp ác, các em không thoát khổ dù có chạy trốn." }
+  - { q: "Cách dạy của Đức Phật ở đây có gì đặc biệt?", a: "Ngài không quở trách mà hỏi các em về chính nỗi sợ khổ của các em, rồi từ đó nói rằng làm ác thì không tránh được khổ." }
+  - { q: "Ud 5.4 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T212, T213 và Udānavarga 9; được nhắc trong Nettippakaraṇa và Peṭakopadesa." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.4"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Các Thiếu Niên* (<span class="pali">Kumārakasutta</span>). Đức Phật hỏi: "Này các Thiếu niên, các Em có sợ đau khổ không?". Lời cảm hứng: "Nếu con không ưa khổ, Dầu bất cứ chỗ nào, Chớ làm các nghiệp ác".
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** bản Hán T212, T213, Udānavarga 9.
+
+## Mục lục Phật Tự Thuyết trên site
+
+**1. Phẩm Bồ Đề (Bodhivagga), 10 kinh:** [Ud 1.1 - Kinh Giác Ngộ Thứ Nhất](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Ud 1.2 - Kinh Giác Ngộ Thứ Hai](/blog/ud1-2-kinh-giac-ngo-thu-hai/) · [Ud 1.3 - Kinh Giác Ngộ Thứ Ba](/blog/ud1-3-kinh-giac-ngo-thu-ba/) · [Ud 1.4 - Kinh Huṁhuṅka](/blog/ud1-4-kinh-humhunka/) · [Ud 1.5 - Kinh Các Bà-la-môn](/blog/ud1-5-kinh-cac-ba-la-mon/) · [Ud 1.6 - Kinh Mahākassapa](/blog/ud1-6-kinh-mahakassapa/) · [Ud 1.7 - Kinh Ajakalāpaka](/blog/ud1-7-kinh-ajakalapaka/) · [Ud 1.8 - Kinh Saṅgāmaji](/blog/ud1-8-kinh-sangamaji/) · [Ud 1.9 - Kinh Những Người Bện Tóc](/blog/ud1-9-kinh-nhung-nguoi-ben-toc/) · [Ud 1.10 - Kinh Bāhiya](/blog/ud1-10-kinh-bahiya/).
+
+**2. Phẩm Mucalinda (Mucalindavagga), 10 kinh:** [Ud 2.1 - Kinh Mucalinda](/blog/ud2-1-kinh-mucalinda/) · [Ud 2.2 - Kinh Các Vua](/blog/ud2-2-kinh-cac-vua/) · [Ud 2.3 - Kinh Cây Gậy](/blog/ud2-3-kinh-cay-gay/) · [Ud 2.4 - Kinh Cung Kính](/blog/ud2-4-kinh-cung-kinh/) · [Ud 2.5 - Kinh Nam Cư Sĩ](/blog/ud2-5-kinh-nam-cu-si/) · [Ud 2.6 - Kinh Người Vợ Có Thai](/blog/ud2-6-kinh-nguoi-vo-co-thai/) · [Ud 2.7 - Kinh Người Con Một](/blog/ud2-7-kinh-nguoi-con-mot/) · [Ud 2.8 - Kinh Suppavāsā](/blog/ud2-8-kinh-suppavasa/) · [Ud 2.9 - Kinh Visākhā](/blog/ud2-9-kinh-visakha/) · [Ud 2.10 - Kinh Bhaddiya](/blog/ud2-10-kinh-bhaddiya/).
+
+**3. Phẩm Nanda (Nandavagga), 10 kinh:** [Ud 3.1 - Kinh Quả Của Nghiệp](/blog/ud3-1-kinh-qua-cua-nghiep/) · [Ud 3.2 - Kinh Nanda](/blog/ud3-2-kinh-nanda/) · [Ud 3.3 - Kinh Yasoja](/blog/ud3-3-kinh-yasoja/) · [Ud 3.4 - Kinh Sāriputta](/blog/ud3-4-kinh-sariputta/) · [Ud 3.5 - Kinh Mahāmoggallāna](/blog/ud3-5-kinh-mahamoggallana/) · [Ud 3.6 - Kinh Pilindavaccha](/blog/ud3-6-kinh-pilindavaccha/) · [Ud 3.7 - Kinh Lời Cảm Hứng Của Sakka](/blog/ud3-7-kinh-loi-cam-hung-cua-sakka/) · [Ud 3.8 - Kinh Người Khất Thực](/blog/ud3-8-kinh-nguoi-khat-thuc/) · [Ud 3.9 - Kinh Nghề Nghiệp](/blog/ud3-9-kinh-nghe-nghiep/) · [Ud 3.10 - Kinh Thế Gian](/blog/ud3-10-kinh-the-gian/).
+
+**4. Phẩm Meghiya (Meghiyavagga), 10 kinh:** [Ud 4.1 - Kinh Meghiya](/blog/ud4-1-kinh-meghiya/) · [Ud 4.2 - Kinh Tháo Động](/blog/ud4-2-kinh-thao-dong/) · [Ud 4.3 - Kinh Người Chăn Bò](/blog/ud4-3-kinh-nguoi-chan-bo/) · [Ud 4.4 - Kinh Dạ-xoa Đánh](/blog/ud4-4-kinh-da-xoa-danh/) · [Ud 4.5 - Kinh Con Voi](/blog/ud4-5-kinh-con-voi/) · [Ud 4.6 - Kinh Piṇḍola](/blog/ud4-6-kinh-pindola/) · [Ud 4.7 - Kinh Sāriputta](/blog/ud4-7-kinh-sariputta/) · [Ud 4.8 - Kinh Sundarī](/blog/ud4-8-kinh-sundari/) · [Ud 4.9 - Kinh Upasena](/blog/ud4-9-kinh-upasena/) · [Ud 4.10 - Kinh Sāriputta An Tịnh](/blog/ud4-10-kinh-sariputta-an-tinh/).
+
+**5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh, đang đăng:** [Ud 5.1 - Kinh Thân Ái Hơn](/blog/ud5-1-kinh-than-ai-hon/) · [Ud 5.2 - Kinh Thọ Mạng Ngắn](/blog/ud5-2-kinh-tho-mang-ngan/) · [Ud 5.3 - Kinh Suppabuddha Người Hủi](/blog/ud5-3-kinh-suppabuddha-nguoi-hui/) · **Ud 5.4 - Kinh Các Thiếu Niên** · Ud 5.5-5.10 (sắp đăng).
+
+**6. Phẩm Sanh Ra Đã Mù (Jaccandhavagga), 10 kinh:** sắp đăng.
+
+**7. Phẩm Nhỏ (Cūḷavagga), 10 kinh:** sắp đăng.
+
+**8. Phẩm Pāṭaligāma (Pāṭaligāmiyavagga), 10 kinh:** sắp đăng.
+
+Tên phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāli (bản dịch chỉ đánh số kinh).
+
+Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Đức Phật trú ở [Sāvatthī](/tra-cuu/savatthi/), tại [Jetavana](/tra-cuu/ky-vien/). Câu chuyện xảy ra trên con đường khất thực buổi sáng, khoảng giữa thành và tinh xá.
+
+## Nguyên văn
+
+Toàn bộ kinh và lời cảm hứng ngữ:
+
+<div class="kinh"><div class="kinh-head">Kinh Các Thiếu Niên - Ud 5.4 (Kumārakasutta)</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā sāvatthiyaṁ viharati jetavane anāthapiṇḍikassa ārāme.<br/>Tena kho pana samayena sambahulā kumārakā antarā ca sāvatthiṁ antarā ca jetavanaṁ macchake bādhenti.<br/>Atha kho bhagavā pubbaṇhasamayaṁ nivāsetvā pattacīvaramādāya sāvatthiṁ piṇḍāya pāvisi.<br/>Addasā kho bhagavā te sambahule kumārake antarā ca sāvatthiṁ antarā ca jetavanaṁ macchake bādhente.<br/>Disvāna yena te kumārakā tenupasaṅkami; upasaṅkamitvā te kumārake etadavoca: “bhāyatha vo, tumhe kumārakā, dukkhassa, appiyaṁ vo dukkhan”ti?<br/>“Evaṁ, bhante, bhāyāma mayaṁ, bhante, dukkhassa, appiyaṁ no dukkhan”ti.<br/>Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Sace bhāyatha dukkhassa, sace vo dukkhamappiyaṁ;<br/>Mākattha pāpakaṁ kammaṁ, āvi vā yadi vā raho.<br/>Sace ca pāpakaṁ kammaṁ, karissatha karotha vā;<br/>Na vo dukkhā pamutyatthi, upeccapi palāyatan”ti.<br/>Catutthaṁ.</p>
+<p class="viet">Như vầy tôi nghe:</p>
+<p class="viet">Một thời Thế Tôn trú ở Sàvatthi, tại Jetavana, ngôi vườn ông Anàthapindika. Lúc bấy giờ, nhiều thiếu niên giữa Sàvatthi và Jetavana, đang hành hạ các con cá. Rồi Thế Tôn vào buổi sáng đắp y, cầm bát đi vào Sàvatthi để khất thực. Thế Tôn thấy nhiều thiếu niên giữa Sàvatthi và Jetavana đang hành hạ các con cá, thấy vậy đi đến các thiếu niên ấy, sau khi đến nói với chúng:</p>
+<p class="viet">- Này các Thiếu niên, các Em có sợ đau khổ không? Các Em không ưa thích khổ phải không?".</p>
+<p class="viet">- Thưa vâng, bạch Thế Tôn, chúng con sợ đau khổ. Chúng con không ưa thích khổ.</p>
+<p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
+<p class="viet"><em>4. Nếu con không ưa khổ,<br/>Dầu bất cứ chỗ nào,<br/>Chớ làm các nghiệp ác,<br/>Trước mặt hay sau lưng<br/>Nếu Con làm, sẽ làm,<br/>Các nghiệp ác, bất thiện,<br/>Con không giải thoát khổ,<br/>Dầu nhảy vọt và chạy.</em></p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud5.4/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Gặp gỡ dọc đường.** Đức Phật không đi ngang qua mà dừng lại, đến gần các thiếu niên.
+
+**Một câu hỏi.** Thay vì bảo các em ngừng tay, Ngài hỏi về chính các em: có sợ khổ không, có ưa khổ không. Các em đáp: "Chúng con không ưa thích khổ".
+
+**Bài kệ.** Hai khổ: chớ làm ác dù công khai hay kín đáo; nếu đã hay sẽ làm thì không thoát khổ.
+
+## Chỗ khác nhau giữa bản Việt và Pāli
+
+- Pāli <span class="pali">macchake bādhenti</span>: hành hạ những con cá nhỏ; bản Việt "đang hành hạ các con cá".
+- Pāli <span class="pali">āvi vā yadi vā raho</span>: công khai hay kín đáo; bản Việt "Trước mặt hay sau lưng".
+- Pāli <span class="pali">upeccapi palāyataṁ</span>: dù cố ý chạy trốn; bản Việt "Dầu nhảy vọt và chạy".
+
+## Ý nghĩa
+
+Kinh này là bài học [nghiệp](/tra-cuu/nghiep/) dành cho trẻ em, bắt đầu từ cảm nhận của chính các em. Cùng mạch với [Ud 5.1](/blog/ud5-1-kinh-than-ai-hon/): vì mình không muốn khổ nên đừng gây khổ cho loài khác. Có thể đọc thêm [Pháp Cú 127](/blog/phap-cu-127-khong-noi-nao-tron-thoat-qua-ac-nghiep/) về việc không nơi nào trốn được quả của ác nghiệp, và [Pháp Cú 129](/blog/phap-cu-129-moi-loai-so-hinh-phat-cho-giet-hai/) về [từ bi](/tra-cuu/tu-bi/) với mọi loài.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · các thiếu niên ở Sāvatthī
+- **Địa danh:** [Sāvatthī](/tra-cuu/savatthi/) · [Jetavana](/tra-cuu/ky-vien/)
+- **Thuật ngữ:** [Nghiệp](/tra-cuu/nghiep/) · [Từ bi](/tra-cuu/tu-bi/) · [Thập thiện nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 5: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm)
+- Pāli Mahāsaṅgīti: [suttacentral.net/ud5.4/pli/ms](https://suttacentral.net/ud5.4/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/ud5.4 (T212, T213, Uv 9, Ne 37, Pe 2).

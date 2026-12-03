@@ -32,7 +32,7 @@ draft: false
 
 **4. Phẩm Meghiya (Meghiyavagga), 10 kinh:** [Ud 4.1 - Kinh Meghiya](/blog/ud4-1-kinh-meghiya/) · [Ud 4.2 - Kinh Tháo Động](/blog/ud4-2-kinh-thao-dong/) · [Ud 4.3 - Kinh Người Chăn Bò](/blog/ud4-3-kinh-nguoi-chan-bo/) · [Ud 4.4 - Kinh Dạ-xoa Đánh](/blog/ud4-4-kinh-da-xoa-danh/) · **Ud 4.5 - Kinh Con Voi** · [Ud 4.6 - Kinh Piṇḍola](/blog/ud4-6-kinh-pindola/) · [Ud 4.7 - Kinh Sāriputta](/blog/ud4-7-kinh-sariputta/) · [Ud 4.8 - Kinh Sundarī](/blog/ud4-8-kinh-sundari/) · [Ud 4.9 - Kinh Upasena](/blog/ud4-9-kinh-upasena/) · [Ud 4.10 - Kinh Sāriputta An Tịnh](/blog/ud4-10-kinh-sariputta-an-tinh/).
 
-**5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh:** sắp đăng.
+**5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh, đang đăng:** [Ud 5.1 - Kinh Thân Ái Hơn](/blog/ud5-1-kinh-than-ai-hon/) · [Ud 5.2 - Kinh Thọ Mạng Ngắn](/blog/ud5-2-kinh-tho-mang-ngan/) · [Ud 5.3 - Kinh Suppabuddha Người Hủi](/blog/ud5-3-kinh-suppabuddha-nguoi-hui/) · [Ud 5.4 - Kinh Các Thiếu Niên](/blog/ud5-4-kinh-cac-thieu-nien/) · Ud 5.5-5.10 (sắp đăng).
 
 **6. Phẩm Sanh Ra Đã Mù (Jaccandhavagga), 10 kinh:** sắp đăng.
 
