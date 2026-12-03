@@ -1,0 +1,87 @@
+---
+title: "Ud 1.6 - Kinh Mahākassapa (Phật Tự Thuyết, Mahākassapasutta)"
+seoTitle: "Ud 1.6 - Kinh Mahākassapa: khất thực nơi xóm nghèo"
+description: "Phật Tự Thuyết 1.6: khỏi bệnh, Tôn giả Mahākassapa từ chối năm trăm Thiên nhân, vào Vương Xá khất thực xóm nghèo; lời cảm hứng về người sống không nhờ người."
+pubDate: 2026-12-04T10:05:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-tu-thuyet", "udana", "pham-bo-de", "pali-tang", "ba-la-mon"]
+work: "Udāna (Phật Tự Thuyết), Tiểu Bộ - Phẩm Bồ Đề, Mahākassapasutta"
+heroImage: "/images/posts/ud1-6-hero-v1.webp"
+heroAlt: "Người dân dâng thức ăn bên đường dẫn vào thành - Phật Tự Thuyết 1.6"
+faq:
+  - { q: "Tôn giả Mahākassapa đang ở đâu trong Ud 1.6?", a: "Ở hang Pipphali gần Vương Xá; Tôn giả vừa khỏi một cơn bệnh nặng, trong khi Đức Phật trú tại Trúc Lâm." }
+  - { q: "Vì sao Tôn giả không nhận cúng dường của chư Thiên?", a: "Kinh chỉ kể Tôn giả gạt bỏ năm trăm Thiên nhân và đi khất thực trên con đường của người nghèo, người ăn xin, thợ dệt." }
+  - { q: "Lời cảm hứng nói gì?", a: "Ai sống không nhờ người, không được người biết đến, tự chế ngự, an trú trên lõi cây, đã đoạn lậu hoặc và trừ sân hận, vị ấy được Đức Phật gọi là Bà-la-môn." }
+  - { q: "Ud 1.6 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Udānavarga 33 (Phạn, Tạng) và Tương Ưng 46.14 (Tôn giả Mahākassapa bệnh); Cūḷaniddesa có nhắc." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.6"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Mahākassapa* (<span class="pali">Mahākassapasutta</span>). Khỏi bệnh, Tôn giả Mahākassapa không nhận đồ ăn chư Thiên sửa soạn mà vào Vương Xá khất thực ở "con đường những người ăn xin, con đường những người thợ dệt". Lời cảm hứng: "Ai sống không nhờ người, Không được người biết đến".
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi Udānavarga 33 (Phạn, Tạng), Tương Ưng 46.14 (cùng cảnh Tôn giả Mahākassapa bệnh ở hang Pipphali) và Cūḷaniddesa 23 (có nhắc). Trên site chưa có các bản này. Câu chuyện chư Thiên muốn cúng dường Tôn giả còn gặp ở [Pháp Cú 56](/blog/phap-cu-56-huong-gioi-duc-bay-den-chu-thien/).
+
+## Mục lục Phật Tự Thuyết trên site
+
+**1. Phẩm Bồ Đề (Bodhivagga), 10 kinh, đang đăng:** [Ud 1.1 - Kinh Giác Ngộ Thứ Nhất](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Ud 1.2 - Kinh Giác Ngộ Thứ Hai](/blog/ud1-2-kinh-giac-ngo-thu-hai/) · [Ud 1.3 - Kinh Giác Ngộ Thứ Ba](/blog/ud1-3-kinh-giac-ngo-thu-ba/) · [Ud 1.4 - Kinh Huṁhuṅka](/blog/ud1-4-kinh-humhunka/) · [Ud 1.5 - Kinh Các Bà-la-môn](/blog/ud1-5-kinh-cac-ba-la-mon/) · **Ud 1.6 - Kinh Mahākassapa** · [Ud 1.7 - Kinh Ajakalāpaka](/blog/ud1-7-kinh-ajakalapaka/) · [Ud 1.8 - Kinh Saṅgāmaji](/blog/ud1-8-kinh-sangamaji/) · Ud 1.9-1.10 (sắp đăng).
+
+**2. Phẩm Mucalinda (Mucalindavagga), 10 kinh:** sắp đăng.
+
+**3. Phẩm Nanda (Nandavagga), 10 kinh:** sắp đăng.
+
+**4. Phẩm Meghiya (Meghiyavagga), 10 kinh:** sắp đăng.
+
+**5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh:** sắp đăng.
+
+**6. Phẩm Sanh Ra Đã Mù (Jaccandhavagga), 10 kinh:** sắp đăng.
+
+**7. Phẩm Nhỏ (Cūḷavagga), 10 kinh:** sắp đăng.
+
+**8. Phẩm Pāṭaligāma (Pāṭaligāmiyavagga), 10 kinh:** sắp đăng.
+
+Tên phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāli (bản dịch chỉ đánh số kinh).
+
+Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Đức Phật trú tại Trúc Lâm, Vương Xá. Tôn giả Mahākassapa ở hang Pipphali, "đang bị bệnh rất khổ đau, bệnh trầm trọng". Khỏi bệnh, Tôn giả nghĩ: "Ta hãy đi vào Vương Xá để khất thực".
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kinh Mahākassapa - Ud 1.6 (Mahākassapasutta)</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā rājagahe viharati veḷuvane kalandakanivāpe.<br/>Tena kho pana samayena āyasmā mahākassapo pippaliguhāyaṁ viharati ābādhiko dukkhito bāḷhagilāno.<br/>Atha kho āyasmā mahākassapo aparena samayena tamhā ābādhā vuṭṭhāsi.<br/>Atha kho āyasmato mahākassapassa tamhā ābādhā vuṭṭhitassa etadahosi: “yannūnāhaṁ rājagahaṁ piṇḍāya paviseyyan”ti.<br/>Tena kho pana samayena pañcamattāni devatāsatāni ussukkaṁ āpannāni honti āyasmato mahākassapassa piṇḍapātapaṭilābhāya.<br/>Atha kho āyasmā mahākassapo tāni pañcamattāni devatāsatāni paṭikkhipitvā pubbaṇhasamayaṁ nivāsetvā pattacīvaramādāya rājagahaṁ piṇḍāya pāvisi— yena daliddavisikhā kapaṇavisikhā pesakāravisikhā.<br/>Addasā kho bhagavā āyasmantaṁ mahākassapaṁ rājagahe piṇḍāya carantaṁ yena daliddavisikhā kapaṇavisikhā pesakāravisikhā.<br/>Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Anaññaposimaññātaṁ, dantaṁ sāre patiṭṭhitaṁ;<br/>Khīṇāsavaṁ vantadosaṁ, tamahaṁ brūmi brāhmaṇan”ti.<br/>Chaṭṭhaṁ.</p>
+<p class="viet">Như vầy tôi nghe:</p>
+<p class="viet">Một thời Thế Tôn trú ở Vương Xá, tại Trúc lâm, chỗ nuôi dưỡng các con sóc. Lúc bấy giờ Tôn giả Mahakassapa trú ở hang Pipphali, đang bị bệnh rất khổ đau, bệnh trầm trọng. Rồi Tôn giả Mahàkassapa sau một thời gian, thoát khỏi bệnh ấy. Rồi Tôn giả Mahàkassapa thoát khỏi bệnh ấy, suy nghĩ như sau: "Ta hãy đi vào Vương Xá để khất thực ". Lúc bấy giờ, khoảng năm trăm Thiên nhân, đang cố gắng sửa soạn để Tôn giả Mahàkassapa nhận đựoc đồ ăn khất thực. Nhưng Tôn giả Mahàkassapa gạt bỏ năm trăm Thiên nhân ấy, vào buổi sáng, đắp y, cầm y bát, đi vào Vương Xá để khất thực, đi ngang những con đường những con người nghèo, con đường những người ăn xin, con đường những người thợ dệt.</p>
+<p class="viet">Rồi Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng này:</p>
+<p class="viet"><em>6. Ai sống không nhờ người,<br/>Không được người biết đến,<br/>Sống tự mình chế ngự,<br/>An trú trên lõi cây,<br/>Các lậu hoặc đã đoạn,<br/>Sân hận được trừ diệt,<br/>Vị ấy được Ta gọi,<br/>Là vị Bà-la-môn.</em></p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud1.6/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Năm trăm Thiên nhân.** Chư Thiên "đang cố gắng sửa soạn để Tôn giả Mahàkassapa nhận đựoc đồ ăn khất thực" (giữ đúng chính tả bản nguồn). Tôn giả gạt đi, đắp y, cầm bát, tự mình vào thành.
+
+**Con đường của người nghèo.** Tôn giả đi "ngang những con đường những con người nghèo". Bản Pāli (đoạn 2.4) ghi thêm: Đức Phật thấy Tôn giả đang khất thực trên chính những con đường ấy, rồi mới nói lời cảm hứng.
+
+**Lời cảm hứng.** "Sống tự mình chế ngự, An trú trên lõi cây, Các lậu hoặc đã đoạn, Sân hận được trừ diệt". Ba chữ "không nhờ người" chỉ người tự túc trong phạm hạnh, không cầu ai biết đến.
+
+## Ý nghĩa
+
+Tôn giả Mahākassapa là bậc đệ nhất hạnh đầu-đà; bài này cho thấy hạnh ấy trong một việc rất nhỏ: chọn nơi khất thực. Không cần ai biết, không cần được cúng dường sang, chỉ cần tâm đã sạch lậu hoặc, đã [giải thoát](/tra-cuu/giai-thoat/). Hương giới đức của bậc như vậy, theo [Pháp Cú 56](/blog/phap-cu-56-huong-gioi-duc-bay-den-chu-thien/), bay đến tận chư Thiên. Cùng phẩm, lời cảm hứng về Bà-la-môn chân chính có ở [Ud 1.5](/blog/ud1-5-kinh-cac-ba-la-mon/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Tôn giả Mahākassapa
+- **Thuật ngữ:** [Giải thoát](/tra-cuu/giai-thoat/) · [Chánh niệm](/tra-cuu/chanh-niem/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 1: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
+- Pāli Mahāsaṅgīti: [suttacentral.net/ud1.6/pli/ms](https://suttacentral.net/ud1.6/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/ud1.6 (Uv 33, SN 46.14, Cnd 23).
+
+

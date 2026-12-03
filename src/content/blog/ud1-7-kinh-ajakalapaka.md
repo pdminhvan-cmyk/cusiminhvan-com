@@ -1,0 +1,82 @@
+---
+title: "Ud 1.7 - Kinh Ajakalāpaka (Phật Tự Thuyết, Ajakalāpakasutta)"
+seoTitle: "Ud 1.7 - Kinh Ajakalāpaka: Dạ-xoa dọa Đức Phật giữa đêm"
+description: "Phật Tự Thuyết 1.7: đêm tối mưa lất phất, Dạ-xoa Ajakalāpaka gào thét để dọa Đức Phật; lời cảm hứng: Bà-la-môn đã đến bờ kia thì vượt qua mọi ác quỷ yêu ma."
+pubDate: 2026-12-04T10:10:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-tu-thuyet", "udana", "pham-bo-de", "pali-tang", "ba-la-mon"]
+work: "Udāna (Phật Tự Thuyết), Tiểu Bộ - Phẩm Bồ Đề, Ajakalāpakasutta"
+heroImage: "/images/posts/ud1-7-hero-v1.webp"
+heroAlt: "Vị tu sĩ ngồi thiền an nhiên giữa núi rừng hoang vắng - Phật Tự Thuyết 1.7"
+faq:
+  - { q: "Dạ-xoa Ajakalāpaka làm gì trong Ud 1.7?", a: "Muốn làm Đức Phật sợ hãi, lông tóc dựng ngược, Dạ-xoa đến gần, ba lần gào lên tiếng kêu akkulo pakkulo và nói rằng có con quỷ cho Sa-môn." }
+  - { q: "Đức Phật phản ứng thế nào?", a: "Ngài không đáp lời Dạ-xoa mà nói lên lời cảm hứng: khi vị Bà-la-môn đã đạt bờ kia đối với pháp của mình, vị ấy vượt qua được ác quỷ yêu ma này." }
+  - { q: "Kinh xảy ra ở đâu?", a: "Bản Pāli Mahāsaṅgīti ghi tại điện thờ Ajakalāpaka ở Pāvā; bản Việt của Hòa thượng Thích Minh Châu ghi Pàtali. Bài giữ nguyên cả hai cách ghi." }
+  - { q: "Ud 1.7 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Udānavarga 33 (Phạn, Tạng), các bản Hán T 212.34, T 213.33; Nettippakaraṇa có nhắc." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.7"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Ajakalāpaka* (<span class="pali">Ajakalāpakasutta</span>). Giữa đêm mưa, một Dạ-xoa gào lên để dọa Đức Phật: "Này Sa môn, có con quỷ cho Ông". Lời cảm hứng: "Ðã đạt được bờ kia, Vị ấy vượt qua được, Ác quỷ yêu ma này."
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi Udānavarga 33 (Phạn, Tạng), bản Hán T 212.34, T 213.33 và Nettippakaraṇa (Ne 37, có nhắc). Trên site chưa có các bản này. Cùng hình ảnh bờ kia: [Pháp Cú 385](/blog/phap-cu-385-khong-bo-nay-bo-kia/).
+
+## Mục lục Phật Tự Thuyết trên site
+
+**1. Phẩm Bồ Đề (Bodhivagga), 10 kinh, đang đăng:** [Ud 1.1 - Kinh Giác Ngộ Thứ Nhất](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Ud 1.2 - Kinh Giác Ngộ Thứ Hai](/blog/ud1-2-kinh-giac-ngo-thu-hai/) · [Ud 1.3 - Kinh Giác Ngộ Thứ Ba](/blog/ud1-3-kinh-giac-ngo-thu-ba/) · [Ud 1.4 - Kinh Huṁhuṅka](/blog/ud1-4-kinh-humhunka/) · [Ud 1.5 - Kinh Các Bà-la-môn](/blog/ud1-5-kinh-cac-ba-la-mon/) · [Ud 1.6 - Kinh Mahākassapa](/blog/ud1-6-kinh-mahakassapa/) · **Ud 1.7 - Kinh Ajakalāpaka** · [Ud 1.8 - Kinh Saṅgāmaji](/blog/ud1-8-kinh-sangamaji/) · Ud 1.9-1.10 (sắp đăng).
+
+**2. Phẩm Mucalinda (Mucalindavagga), 10 kinh:** sắp đăng.
+
+**3. Phẩm Nanda (Nandavagga), 10 kinh:** sắp đăng.
+
+**4. Phẩm Meghiya (Meghiyavagga), 10 kinh:** sắp đăng.
+
+**5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh:** sắp đăng.
+
+**6. Phẩm Sanh Ra Đã Mù (Jaccandhavagga), 10 kinh:** sắp đăng.
+
+**7. Phẩm Nhỏ (Cūḷavagga), 10 kinh:** sắp đăng.
+
+**8. Phẩm Pāṭaligāma (Pāṭaligāmiyavagga), 10 kinh:** sắp đăng.
+
+Tên phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāli (bản dịch chỉ đánh số kinh).
+
+Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Đức Phật "đang ngồi ngoài trời, trong đêm tối đen, và trời mưa từng hột xuống", ngay tại chỗ ở của Dạ-xoa. Về địa danh, bản Pāli ghi <span class="pali">pāvāyaṁ</span> (ở Pāvā), bản Việt ghi Pàtali.
+
+## Nguyên văn
+
+<div class="kinh"><div class="kinh-head">Kinh Ajakalāpaka - Ud 1.7 (Ajakalāpakasutta)</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā pāvāyaṁ viharati ajakalāpake cetiye, ajakalāpakassa yakkhassa bhavane.<br/>Tena kho pana samayena bhagavā rattandhakāratimisāyaṁ abbhokāse nisinno hoti; devo ca ekamekaṁ phusāyati.<br/>Atha kho ajakalāpako yakkho bhagavato bhayaṁ chambhitattaṁ lomahaṁsaṁ uppādetukāmo yena bhagavā tenupasaṅkami; upasaṅkamitvā bhagavato avidūre tikkhattuṁ “akkulo pakkulo”ti akkulapakkulikaṁ akāsi: “eso te, samaṇa, pisāco”ti.<br/>Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Yadā sakesu dhammesu, pāragū hoti brāhmaṇo;<br/>Atha etaṁ pisācañca, pakkulañcātivattatī”ti.<br/>Sattamaṁ.</p>
+<p class="viet">Như vầy tôi nghe:</p>
+<p class="viet">Một thời Thế Tôn trú ở Pàtali tại Ajakalàpaka, chỗ ở của Dạ-xoa Ajakalàpa. Lúc bấy giờ Thế Tôn đang ngồi ngoài trời, trong đêm tối đen, và trời mưa từng hột xuống. Rồi Dạ-xoa Ajakalàpaka muốn làm cho Thế Tôn sợ hãi, hoảng sợ, lông tóc dựng ngược, đi đến Thế Tôn, sau khi đến, ba lần nói lên gần Thế Tôn tiếng gào thét của mình là Akkulopakkulo: "Này Sa môn, có con quỷ cho Ông ". Thế Tôn sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy nói lên lời cảm hứng này:</p>
+<p class="viet"><em>7. Khi nào Bà-la-môn<br/>Ðối với pháp của mình,<br/>Ðã đạt được bờ kia,<br/>Vị ấy vượt qua được,<br/>Ác quỷ yêu ma này.</em></p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud1.7/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Tiếng gào trong đêm.** Dạ-xoa "muốn làm cho Thế Tôn sợ hãi, hoảng sợ, lông tóc dựng ngược", ba lần gào tiếng "Akkulopakkulo". Bản Pāli ghi tiếng ấy là <span class="pali">akkulo pakkulo</span>.
+
+**Lời cảm hứng thay cho lời đáp.** Đức Phật không tranh với Dạ-xoa. Bài kệ nói về điều kiện của sự không sợ: "Khi nào Bà-la-môn Ðối với pháp của mình, Ðã đạt được bờ kia".
+
+## Ý nghĩa
+
+Nỗi sợ cần một chỗ bám: thân, danh, mạng sống được coi là của mình. Người đã đến bờ kia đối với các pháp của chính mình thì tiếng gào không còn chỗ bám. [Pháp Cú 385](/blog/phap-cu-385-khong-bo-nay-bo-kia/) cũng gọi Bà-la-môn là người không còn bờ này hay bờ kia, không sợ hãi. Cùng phẩm, [Ud 1.3](/blog/ud1-3-kinh-giac-ngo-thu-ba/) có hình ảnh quét sạch ma quân.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Dạ-xoa Ajakalāpaka
+- **Thuật ngữ:** [Giải thoát](/tra-cuu/giai-thoat/) · [Niết-bàn](/tra-cuu/niet-ban/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 1: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt1.htm)
+- Pāli Mahāsaṅgīti: [suttacentral.net/ud1.7/pli/ms](https://suttacentral.net/ud1.7/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/ud1.7 (Uv 33, T 212.34, T 213.33, Ne 37).
