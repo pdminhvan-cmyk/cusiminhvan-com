@@ -1,0 +1,102 @@
+---
+title: "Iti 3 - Kinh Si (Phật Thuyết Như Vậy, Mohasutta)"
+seoTitle: "Iti 3 - Kinh Si: từ bỏ si mê, không trở lại đời này"
+description: "Phật Thuyết Như Vậy 3: Đức Phật dạy từ bỏ một pháp là si, bảo đảm không có tái sanh; kệ nói bậc chánh trí từ bỏ si mê, không trở lại đời này."
+pubDate: 2027-02-11T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-thuyet-nhu-vay", "itivuttaka", "tap-mot-phap", "pali-tang"]
+work: "Itivuttaka (Phật Thuyết Như Vậy), Tiểu Bộ - Chương Một Pháp, Phẩm I, Mohasutta"
+heroImage: "/images/posts/iti3-hero-v1.webp"
+heroAlt: "Đức Phật ngồi thiền trên tòa sen trong am tre giữa rừng trúc - Phật Thuyết Như Vậy 3"
+faq:
+  - { q: "Ba kinh Iti 1-3 nói về gì?", a: "Về ba gốc bất thiện: tham (Iti 1), sân (Iti 2), si (Iti 3). Mỗi kinh dạy từ bỏ một gốc và hứa không có tái sanh." }
+  - { q: "Si trong kinh nghĩa là gì?", a: "Si (moha) là mê mờ, không thấy rõ sự thật; bài kệ nói chúng sanh vì si mê mà đi đến ác thú." }
+  - { q: "Iti 3 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti3"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Si* (<span class="pali">Mohasutta</span>). Kinh thứ ba khép bộ ba gốc bất thiện. Pháp cần từ bỏ là si: "Si, này các Tỷ-kheo, là một pháp các Thầy hãy từ bỏ."
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** Tăng Nhất A-hàm 11.3 (chưa có trên site), Bản Sự Kinh T765 (chưa có trên site).
+
+## Mục lục Phật Thuyết Như Vậy trên site
+
+**1. Chương Một - Một Pháp (Ekakanipāta), 27 kinh:**
+
+- Phẩm I (Iti 1-10): [Iti 1 - Kinh Tham](/blog/iti1-kinh-tham/) · [Iti 2 - Kinh Sân](/blog/iti2-kinh-san/) · **Iti 3 - Kinh Si** · [Iti 4 - Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/) · Iti 5-10 (sắp đăng).
+- Phẩm II (Iti 11-20): sắp đăng.
+- Phẩm III (Iti 21-27): sắp đăng.
+
+**2. Chương Hai - Hai Pháp (Dukanipāta), 22 kinh:**
+
+- Phẩm I (Iti 28-37): sắp đăng.
+- Phẩm II (Iti 38-49): sắp đăng.
+
+**3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
+
+- Phẩm I (Iti 50-59): sắp đăng.
+- Phẩm II (Iti 60-69): sắp đăng.
+- Phẩm III (Iti 70-79): sắp đăng.
+- Phẩm IV (Iti 80-89): sắp đăng.
+- Phẩm V (Iti 90-99): sắp đăng.
+
+**4. Chương Bốn - Bốn Pháp (Catukkanipāta), 13 kinh:**
+
+- Iti 100-112: sắp đăng.
+
+Tên chương và phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāḷi (bản dịch chỉ đánh số kinh).
+
+Phật Thuyết Như Vậy thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Tiểu Tụng](/blog/khp1-tam-quy/).
+
+## Bối cảnh
+
+Kinh thứ ba của Phẩm I, Chương Một, cùng khuôn với [Kinh Tham](/blog/iti1-kinh-tham/) và [Kinh Sân](/blog/iti2-kinh-san/). Ba kinh 1-3 gom đủ ba gốc bất thiện: tham, sân, si.
+
+Phật Thuyết Như Vậy (<span class="pali">Itivuttaka</span>, cũng gọi Như Thị Thuyết) là tập thứ tư của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 112 kinh chia bốn chương theo số pháp: một, hai, ba, bốn.
+
+## Nguyên văn
+
+Toàn bộ kinh, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Kinh Si - Iti 3 (Mohasutta)</div><div class="kinh-body">
+<p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Ekadhammaṁ, bhikkhave, pajahatha; ahaṁ vo pāṭibhogo anāgāmitāya.<br/>Katamaṁ ekadhammaṁ?<br/>Mohaṁ, bhikkhave, ekadhammaṁ pajahatha; ahaṁ vo pāṭibhogo anāgāmitāyā”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Yena mohena mūḷhāse, sattā gacchanti duggatiṁ;<br/>Taṁ mohaṁ sammadaññāya, pajahanti vipassino;<br/>Pahāya na punāyanti, imaṁ lokaṁ kudācanan”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Tatiyaṁ.</p>
+<p class="viet">Ðiều này đã được Thế Tôn nói đến, đã được bậc A-la-hán nói đến, và tôi đã được nghe:</p>
+<p class="viet">Này các Tỷ-kheo, hãy từ bỏ một pháp. Ta bảo đảm cho các Thầy không có tái sanh. Thế nào là một pháp? Si, này các Tỷ-kheo, là một pháp các Thầy hãy từ bỏ. Ta bảo đảm cho các Thầy không có tái sanh.</p>
+<p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
+<p class="viet"><em>Với si bị si mê<br/>Chúng sanh đi ác thú,<br/>Bậc thiền quán, chánh trí<br/>Từ bỏ si mê ấy,<br/>Từ bỏ, không bao giờ<br/>Trở lại tại đời này.</em></p>
+<p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti3/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti3/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Lời bảo đảm.** Vẫn câu "Ta bảo đảm cho các Thầy không có tái sanh".
+
+**Pháp ấy là si.** Si (<span class="pali">moha</span>) là không thấy rõ sự thật. Bản Việt ở phần văn xuôi dùng một chữ Si, ở bài kệ dùng hai chữ si mê.
+
+**Bài kệ.** Câu "Với si bị si mê" nối người mê với nơi họ đi đến là ác thú. Người thấy rõ si mê, tức đã có trí, thì bỏ được nó.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">Yena mohena mūḷhāse</span>; bản Việt "Với si bị si mê". <span class="pali">mūḷha</span> là bị mê mờ, lẫn lộn; bản Việt giữ lối lặp chữ.
+- Pāḷi <span class="pali">Taṁ mohaṁ sammadaññāya</span>; bản Việt "Bậc thiền quán, chánh trí". <span class="pali">sammadaññāya</span> là sau khi biết chân chánh; bản Việt chuyển ý này thành danh xưng "chánh trí".
+- Pāḷi <span class="pali">anāgāmitāya</span>; bản Việt "không có tái sanh". Pāḷi nói quả [Bất lai](/tra-cuu/bat-lai/).
+
+## Ý nghĩa
+
+Có một điều đáng để ý: muốn thấy rõ si mê thì đã phải bớt si mê. Bài kệ nói đúng điều đó: chỉ người đã biết chân chánh về si mới bỏ được si. Ba kinh đầu vì thế đi từ thô đến tế: tham dễ thấy, sân rõ ràng, si khó thấy nhất.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
+- **Thuật ngữ:** [Si](/tra-cuu/si/) · [Bất lai](/tra-cuu/bat-lai/) · [Tam độc](/tra-cuu/tam-doc/) · [Ba ác đạo](/tra-cuu/tam-ac-dao/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/iti3/pli/ms](https://suttacentral.net/iti3/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/iti3 (EA 11.3, T765.17).
