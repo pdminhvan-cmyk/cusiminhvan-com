@@ -1,0 +1,102 @@
+---
+title: "Iti 2 - Kinh Sân (Phật Thuyết Như Vậy, Dosasutta)"
+seoTitle: "Iti 2 - Kinh Sân: từ bỏ sân, không còn tái sanh"
+description: "Phật Thuyết Như Vậy 2: Đức Phật dạy từ bỏ một pháp là sân, Ngài bảo đảm không có tái sanh; kệ nói chúng sanh vì sân hận mà đi đến ác thú."
+pubDate: 2027-02-10T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-thuyet-nhu-vay", "itivuttaka", "tap-mot-phap", "pali-tang"]
+work: "Itivuttaka (Phật Thuyết Như Vậy), Tiểu Bộ - Chương Một Pháp, Phẩm I, Dosasutta"
+heroImage: "/images/posts/iti2-hero-v1.webp"
+heroAlt: "Đức Phật đứng điềm tĩnh bên một toán lính cầm giáo cung trong thung lũng núi - Phật Thuyết Như Vậy 2"
+faq:
+  - { q: "Iti 2 khác Iti 1 ở chỗ nào?", a: "Chỉ khác pháp cần từ bỏ: Iti 1 là tham, Iti 2 là sân. Lời bảo đảm và cấu trúc bài kệ giữ nguyên." }
+  - { q: "Bài kệ Iti 2 nói gì?", a: "Chúng sanh bị sân chi phối thì đi đến ác thú; bậc thiền quán, chánh trí từ bỏ sân hận ấy và không bao giờ trở lại đời này." }
+  - { q: "Iti 2 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti2"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Sân* (<span class="pali">Dosasutta</span>). Kinh thứ hai, cùng khuôn với Kinh Tham. Pháp cần từ bỏ lần này là sân: "Sân, này các Tỷ-kheo, là một pháp các Thầy hãy từ bỏ."
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** Tăng Nhất A-hàm 11.2 (chưa có trên site), Bản Sự Kinh T765 (chưa có trên site).
+
+## Mục lục Phật Thuyết Như Vậy trên site
+
+**1. Chương Một - Một Pháp (Ekakanipāta), 27 kinh:**
+
+- Phẩm I (Iti 1-10): [Iti 1 - Kinh Tham](/blog/iti1-kinh-tham/) · **Iti 2 - Kinh Sân** · [Iti 3 - Kinh Si](/blog/iti3-kinh-si/) · [Iti 4 - Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/) · Iti 5-10 (sắp đăng).
+- Phẩm II (Iti 11-20): sắp đăng.
+- Phẩm III (Iti 21-27): sắp đăng.
+
+**2. Chương Hai - Hai Pháp (Dukanipāta), 22 kinh:**
+
+- Phẩm I (Iti 28-37): sắp đăng.
+- Phẩm II (Iti 38-49): sắp đăng.
+
+**3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
+
+- Phẩm I (Iti 50-59): sắp đăng.
+- Phẩm II (Iti 60-69): sắp đăng.
+- Phẩm III (Iti 70-79): sắp đăng.
+- Phẩm IV (Iti 80-89): sắp đăng.
+- Phẩm V (Iti 90-99): sắp đăng.
+
+**4. Chương Bốn - Bốn Pháp (Catukkanipāta), 13 kinh:**
+
+- Iti 100-112: sắp đăng.
+
+Tên chương và phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāḷi (bản dịch chỉ đánh số kinh).
+
+Phật Thuyết Như Vậy thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Tiểu Tụng](/blog/khp1-tam-quy/).
+
+## Bối cảnh
+
+Kinh thứ hai của Phẩm I, Chương Một. Văn kinh lặp nguyên khuôn của [Kinh Tham](/blog/iti1-kinh-tham/), chỉ thay tên pháp cần từ bỏ. Không có nơi chốn, không có nhân vật; chỉ có lời dạy và bài kệ.
+
+Phật Thuyết Như Vậy (<span class="pali">Itivuttaka</span>, cũng gọi Như Thị Thuyết) là tập thứ tư của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 112 kinh chia bốn chương theo số pháp: một, hai, ba, bốn.
+
+## Nguyên văn
+
+Toàn bộ kinh, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Kinh Sân - Iti 2 (Dosasutta)</div><div class="kinh-body">
+<p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Ekadhammaṁ, bhikkhave, pajahatha; ahaṁ vo pāṭibhogo anāgāmitāya.<br/>Katamaṁ ekadhammaṁ?<br/>Dosaṁ, bhikkhave, ekadhammaṁ pajahatha; ahaṁ vo pāṭibhogo anāgāmitāyā”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Yena dosena duṭṭhāse, sattā gacchanti duggatiṁ;<br/>Taṁ dosaṁ sammadaññāya, pajahanti vipassino;<br/>Pahāya na punāyanti, imaṁ lokaṁ kudācanan”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Dutiyaṁ.</p>
+<p class="viet">Ðiều này đã được Thế Tôn nói đến, đã được bậc A-la-hán nói đến, và tôi đã được nghe:</p>
+<p class="viet">Này các Tỷ-kheo hãy từ bỏ một pháp. Ta bảo đảm cho các Thầy không có tái sanh. Thế nào là một pháp? Sân, này các Tỷ-kheo, là một pháp các Thầy hãy từ bỏ. Ta bảo đảm cho các Thầy không có tái sanh.</p>
+<p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến:</p>
+<p class="viet"><em>Với sân bị sân hận,<br/>Chúng sanh đi ác thú,<br/>Bậc thiền quán, chánh trí<br/>Từ bỏ sân hận ấy,<br/>Từ bỏ, không bao giờ<br/>Trở lại tại đời này.</em></p>
+<p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti2/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti2/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Lời bảo đảm.** Như kinh trước, Đức Phật nhận làm người bảo đảm: "Ta bảo đảm cho các Thầy không có tái sanh".
+
+**Pháp ấy là sân.** Lần này pháp cần bỏ là sân (<span class="pali">dosa</span>), tâm chống đối, muốn làm hại.
+
+**Bài kệ.** Kệ mở bằng "Với sân bị sân hận": người đã sân thì hành động theo sân, và từ đó "Chúng sanh đi ác thú". Người có trí thấy rõ sân nên từ bỏ.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">Dosaṁ, bhikkhave, ekadhammaṁ pajahatha</span>; bản Việt "Sân, này các Tỷ-kheo, là một pháp các Thầy hãy từ bỏ". Sát nghĩa.
+- Pāḷi <span class="pali">Yena dosena duṭṭhāse</span>; bản Việt "Với sân bị sân hận". <span class="pali">duṭṭha</span> là bị làm hư hỏng, bị ô nhiễm vì sân; bản Việt giữ lối lặp chữ của Pāḷi.
+- Pāḷi <span class="pali">ahaṁ vo pāṭibhogo anāgāmitāya</span>; bản Việt "Ta bảo đảm cho các Thầy không có tái sanh". Pāḷi nói quả [Bất lai](/tra-cuu/bat-lai/); bản Việt diễn rộng thành "không có tái sanh".
+
+## Ý nghĩa
+
+Đặt ngay sau tham, sân là gốc bất thiện thứ hai. Hai kinh cùng một khuôn cho thấy cách bộ kinh này được ghi nhớ: một công thức cố định, chỉ thay một chữ. Người học có thể tụng nối các kinh như một chuỗi, mỗi lần dừng ở một phiền não.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
+- **Thuật ngữ:** [Sân](/tra-cuu/san/) · [Bất lai](/tra-cuu/bat-lai/) · [Tam độc](/tra-cuu/tam-doc/) · [Ba ác đạo](/tra-cuu/tam-ac-dao/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/iti2/pli/ms](https://suttacentral.net/iti2/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/iti2 (EA 11.2, T765.15).
