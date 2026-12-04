@@ -153,6 +153,8 @@ Kinh là một bản giáo khoa thu nhỏ: Tứ Thánh Đế được trình bà
 
 - **Phật Tự Thuyết:** [Ud 4.9 - Kinh Upasena](/blog/ud4-9-kinh-upasena/): SuttaCentral xếp làm kinh tương đương; Tôn giả Upasena và bài kệ về bậc đoạn hữu ái, hết tái sanh (Pāli: https://suttacentral.net/ud4.9).
 
+- **Phật Thuyết Như Vậy:** [Iti 15 - Kinh Ái Kiết Sử](/blog/iti15-kinh-ai-kiet-su/): SuttaCentral xếp làm kinh tương đương; bài kệ người có ái làm bạn thì lưu chuyển lâu dài, không vượt khỏi luân hồi (Pāli: https://suttacentral.net/iti15).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Lậu hoặc](/tra-cuu/lau-hoac/) · [Luân hồi](/tra-cuu/luan-hoi/) · [Vô thường](/tra-cuu/vo-thuong/) · [A-la-hán](/tra-cuu/a-la-han/)

@@ -95,6 +95,8 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 - **Theo SuttaCentral:** MA141 tương đương SN45.141 ([suttacentral.net/sn45.141](https://suttacentral.net/sn45.141)), SN3.17 ([suttacentral.net/sn3.17](https://suttacentral.net/sn3.17)), Iti14, SA1239, T765.1 và SF100. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
+- **Phật Thuyết Như Vậy:** [Iti 14 - Kinh Vô Minh Triền Cái](/blog/iti14-kinh-vo-minh-trien-cai/): SuttaCentral xếp làm kinh tương đương; không có triền cái nào khác khiến chúng sanh lưu chuyển lâu dài như vô minh (Pāli: https://suttacentral.net/iti14).
+
 ## Tra cứu trong bài
 
 - **Khái niệm:** [Không phóng dật](/tra-cuu/bat-phong-dat/) · [Như Lai](/tra-cuu/nhu-lai/) · [Niết-bàn](/tra-cuu/niet-ban/)
