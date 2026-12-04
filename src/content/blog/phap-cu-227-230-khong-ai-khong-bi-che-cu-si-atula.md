@@ -66,6 +66,7 @@ Với người nghe hôm nay, bài kệ có hai mặt. Khi bị chê, đừng v�
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm Phẫn Nộ 忿怒品, bốn bài từ 人相謗毀 đến 梵釋所稱 (T 0568a14-20; SC Verse 413-416). Bản Hán không nhắc tên Atula; bài thứ hai khác Pāḷi, nói lời khen chê của người tham dục "chỉ vì lợi danh".
 - **English:** *Dhammapada* 227, bản dịch Bhikkhu Sujato: *"It's always been this way, Atula, it's not just today. They blame you when you're silent, they blame you when you speak a lot, and even when you speak just right: no one in the world escapes blame."*
+- **Phật Tự Thuyết:** [Ud 7.6 - Kinh Ái Diệt](/blog/ud7-6-kinh-ai-diet/): SuttaCentral xếp làm tương đương với Pháp Cú 230; bài kệ về bậc trí đã đoạn ái, chư Thiên và Phạm Thiên cùng ngợi khen (Pāli: https://suttacentral.net/ud7.6).
 
 ## Tra cứu trong bài
 
