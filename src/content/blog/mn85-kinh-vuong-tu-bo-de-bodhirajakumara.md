@@ -478,6 +478,8 @@ Theo danh mục tương đương của SuttaCentral, MN85 có bản Hán tương
 
 Lưu ý: bản Pāḷi MN85 **không** kể chi tiết bữa cháo sữa của Sujātā hay cây Bồ-đề — những tình tiết ấy đến từ Chú giải và truyền thống đời sau.
 
+- **Phật Thuyết Như Vậy:** [Iti 38 - Kinh Tầm Tứ](/blog/iti38-kinh-tam-tu/): SuttaCentral xếp làm kinh tương đương; cùng đoạn kệ ví bậc Thiện tuệ như đứng trên đỉnh núi nhìn xuống quần sanh sầu khổ (Pali: https://suttacentral.net/iti38).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Ānanda](/tra-cuu/ananda/) · [Āḷāra Kālāma](/tra-cuu/alara-kalama/) · [Uddaka Rāmaputta](/tra-cuu/uddaka-ramaputta/) · [Phạm thiên Sahampati](/tra-cuu/pham-thien-sahampati/) · [Nhóm năm Tỷ-kheo (Kiều-trần-như)](/tra-cuu/kieu-tran-nhu/) · [Tà mạng ngoại đạo (Upaka)](/tra-cuu/ta-mang-ngoai-dao/)
