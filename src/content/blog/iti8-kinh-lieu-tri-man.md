@@ -1,0 +1,102 @@
+---
+title: "Iti 8 - Kinh Liễu Tri Mạn (Phật Thuyết Như Vậy, Mānapariññāsutta)"
+seoTitle: "Iti 8 - Kinh Liễu Tri Mạn: hiểu thấu kiêu mạn"
+description: "Phật Thuyết Như Vậy 8: ai không thắng tri, liễu tri mạn thì không thể diệt khổ; kệ nói người bị mạn trói buộc nên đi đến tái sanh."
+pubDate: 2027-02-16T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-thuyet-nhu-vay", "itivuttaka", "tap-mot-phap", "pali-tang"]
+work: "Itivuttaka (Phật Thuyết Như Vậy), Tiểu Bộ - Chương Một Pháp, Phẩm I, Mānapariññāsutta"
+heroImage: "/images/posts/iti8-hero-v1.webp"
+heroAlt: "Một vị xuất gia ngồi thiền trên tảng đá giữa rừng cây cổ thụ mờ sương - Phật Thuyết Như Vậy 8"
+faq:
+  - { q: "Iti 8 nói gì về mạn?", a: "Ai không thắng tri, liễu tri mạn thì tâm không ly tham, không thể diệt khổ; người bị mạn trói buộc hoan hỷ trong hữu và đi đến tái sanh." }
+  - { q: "Iti 8 có kinh tương đương không?", a: "SuttaCentral chỉ ghi Bản Sự Kinh (T765) bản Hán; trên site chưa có bản này." }
+  - { q: "Iti 8 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti8"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Liễu Tri Mạn* (<span class="pali">Mānapariññāsutta</span>). Kinh thứ tám áp khuôn liễu tri của Iti 7 vào mạn: "Này các Tỷ-kheo, ai thắng tri liễu tri Mạn, ở đây tâm ly tham, từ bỏ, có thể diệt được khổ đau."
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** Bản Sự Kinh T765 (chưa có trên site).
+
+## Mục lục Phật Thuyết Như Vậy trên site
+
+**1. Chương Một - Một Pháp (Ekakanipāta), 27 kinh:**
+
+- Phẩm I (Iti 1-10): [Iti 1 - Kinh Tham](/blog/iti1-kinh-tham/) · [Iti 2 - Kinh Sân](/blog/iti2-kinh-san/) · [Iti 3 - Kinh Si](/blog/iti3-kinh-si/) · [Iti 4 - Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/) · [Iti 5 - Kinh Gièm Pha](/blog/iti5-kinh-giem-pha/) · [Iti 6 - Kinh Mạn](/blog/iti6-kinh-man/) · [Iti 7 - Kinh Liễu Tri Tất Cả](/blog/iti7-kinh-lieu-tri-tat-ca/) · **Iti 8 - Kinh Liễu Tri Mạn** · Iti 9-10 (sắp đăng).
+- Phẩm II (Iti 11-20): sắp đăng.
+- Phẩm III (Iti 21-27): sắp đăng.
+
+**2. Chương Hai - Hai Pháp (Dukanipāta), 22 kinh:**
+
+- Phẩm I (Iti 28-37): sắp đăng.
+- Phẩm II (Iti 38-49): sắp đăng.
+
+**3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
+
+- Phẩm I (Iti 50-59): sắp đăng.
+- Phẩm II (Iti 60-69): sắp đăng.
+- Phẩm III (Iti 70-79): sắp đăng.
+- Phẩm IV (Iti 80-89): sắp đăng.
+- Phẩm V (Iti 90-99): sắp đăng.
+
+**4. Chương Bốn - Bốn Pháp (Catukkanipāta), 13 kinh:**
+
+- Iti 100-112: sắp đăng.
+
+Tên chương và phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāḷi (bản dịch chỉ đánh số kinh).
+
+Phật Thuyết Như Vậy thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Tiểu Tụng](/blog/khp1-tam-quy/).
+
+## Bối cảnh
+
+Kinh thứ tám của Phẩm I, Chương Một. Kinh nối hai đề tài vừa gặp: mạn của [Iti 6](/blog/iti6-kinh-man/) và khuôn liễu tri của [Iti 7](/blog/iti7-kinh-lieu-tri-tat-ca/). Bài kệ dài gấp đôi các kinh trước, gồm hai khổ.
+
+Phật Thuyết Như Vậy (<span class="pali">Itivuttaka</span>, cũng gọi Như Thị Thuyết) là tập thứ tư của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 112 kinh chia bốn chương theo số pháp: một, hai, ba, bốn.
+
+## Nguyên văn
+
+Toàn bộ kinh, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Kinh Liễu Tri Mạn - Iti 8 (Mānapariññāsutta)</div><div class="kinh-body">
+<p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Mānaṁ, bhikkhave, anabhijānaṁ aparijānaṁ tattha cittaṁ avirājayaṁ appajahaṁ abhabbo dukkhakkhayāya.<br/>Mānañca kho, bhikkhave, abhijānaṁ parijānaṁ tattha cittaṁ virājayaṁ pajahaṁ bhabbo dukkhakkhayāyā”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Mānupetā ayaṁ pajā, mānaganthā bhave ratā;<br/>Mānaṁ aparijānantā, āgantāro punabbhavaṁ.<br/>Ye ca mānaṁ pahantvāna, vimuttā mānasaṅkhaye;<br/>Te mānaganthābhibhuno, sabbadukkhamupaccagun”ti.</p>
+<p class="viet">Ðiều này đã được Thế Tôn nói đến, đã được bậc A-la-hán nói đến, và tôi đã được nghe:</p>
+<p class="viet">Này các Tỷ-kheo, ai không thắng tri không liễu tri Mạn, ở đây tâm không ly tham, không từ bỏ, thời không có thể diệt được khổ đau. Này các Tỷ-kheo, ai thắng tri liễu tri Mạn, ở đây tâm ly tham, từ bỏ, có thể diệt được khổ đau.</p>
+<p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này đã được nói đến.</p>
+<p class="viet"><em>Người bị mạn chi phối,<br/>Do bị mạn trói buộc,<br/>Nên hoan hỷ sanh hữu,<br/>Do không liễu tri mạn,<br/>Nên đi đến tái sanh.<br/>Những ai đoạn diệt mạn,<br/>Giải thoát, mạn hoại diệt,<br/>Họ thắng mạn trói buộc,<br/>Họ vượt qua nhiếp phục,<br/>Tất cả mọi đau khổ.</em></p>
+<p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti8/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti8/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Hai vế đối nhau.** Như Iti 7, văn xuôi đặt hai trường hợp: không liễu tri mạn thì "thời không có thể diệt được khổ đau"; liễu tri mạn thì "có thể diệt được khổ đau".
+
+**Khổ kệ thứ nhất.** Người chưa hiểu mạn: "Người bị mạn chi phối, / Do bị mạn trói buộc, / Nên hoan hỷ sanh hữu," và vì không liễu tri nên "Nên đi đến tái sanh."
+
+**Khổ kệ thứ hai.** Người đã đoạn mạn: "Những ai đoạn diệt mạn, / Giải thoát, mạn hoại diệt," và kết lại "Tất cả mọi đau khổ" đều được vượt qua.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">mānaganthā bhave ratā</span>; bản Việt "Do bị mạn trói buộc, / Nên hoan hỷ sanh hữu". <span class="pali">gantha</span> là sợi dây trói; <span class="pali">bhava</span> là [hữu](/tra-cuu/huu-bhava/), sự hiện hữu. Bản Việt sát nghĩa.
+- Pāḷi <span class="pali">āgantāro punabbhavaṁ</span>; bản Việt "Nên đi đến tái sanh". <span class="pali">punabbhava</span> là hữu mới, đời sống kế tiếp.
+- Pāḷi <span class="pali">Te mānaganthābhibhuno</span>; bản Việt "Họ thắng mạn trói buộc". <span class="pali">abhibhū</span> là người chiến thắng, chế ngự.
+
+## Ý nghĩa
+
+Mạn được nói hai lần liên tiếp, hai cách: ở Iti 6 là thứ cần bỏ, ở Iti 8 là thứ cần hiểu thấu. Bài kệ cho thấy vì sao mạn khó bỏ: người ta không chỉ mang nó mà còn hoan hỷ với sự hiện hữu mà nó nuôi dưỡng. Giải thoát ở đây gọi là "mạn hoại diệt", tức trạng thái của bậc đã cắt đứt [kiết sử](/tra-cuu/kiet-su/) cuối cùng.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
+- **Thuật ngữ:** [Kiêu mạn](/tra-cuu/kieu-man/) · [Liễu tri](/tra-cuu/parinna/) · [Kiết sử](/tra-cuu/kiet-su/) · [Hữu](/tra-cuu/huu-bhava/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/iti8/pli/ms](https://suttacentral.net/iti8/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/iti8 (T765.47).
