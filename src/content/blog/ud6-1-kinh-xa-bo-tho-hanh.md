@@ -5,7 +5,7 @@ description: "Phật Tự Thuyết 6.1: tại điện Cāpāla ở Vesālī, Ác
 pubDate: 2027-01-10T11:00:00-06:00
 category: "kinh-dien"
 subcategory: "tieu-bo"
-tags: ["tieu-bo", "phat-tu-thuyet", "udana", "pali-tang"]
+tags: ["tieu-bo", "phat-tu-thuyet", "udana", "pham-sanh-ra-da-mu", "pali-tang"]
 work: "Udana (Phật Tự Thuyết), Tiểu Bộ - Phẩm Sanh Ra Đã Mù, Āyusaṅkhārossajjanasutta"
 heroImage: "/images/posts/ud6-1-hero-v1.webp"
 heroAlt: "Đức Phật tỏa hào quang ngồi trên tòa sen trong ngôi điện cổ, chư Tăng ngồi hai bên - Phật Tự Thuyết 6.1"
@@ -34,7 +34,7 @@ draft: false
 
 **5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh:** [Ud 5.1 - Kinh Thân Ái Hơn](/blog/ud5-1-kinh-than-ai-hon/) · [Ud 5.2 - Kinh Thọ Mạng Ngắn](/blog/ud5-2-kinh-tho-mang-ngan/) · [Ud 5.3 - Kinh Suppabuddha Người Hủi](/blog/ud5-3-kinh-suppabuddha-nguoi-hui/) · [Ud 5.4 - Kinh Các Thiếu Niên](/blog/ud5-4-kinh-cac-thieu-nien/) · [Ud 5.5 - Kinh Ngày Trai Giới](/blog/ud5-5-kinh-ngay-trai-gioi/) · [Ud 5.6 - Kinh Soṇa](/blog/ud5-6-kinh-sona/) · [Ud 5.7 - Kinh Kaṅkhārevata](/blog/ud5-7-kinh-kankharevata/) · [Ud 5.8 - Kinh Phá Hòa Hợp Tăng](/blog/ud5-8-kinh-pha-hoa-hop-tang/) · [Ud 5.9 - Kinh Chế Nhạo](/blog/ud5-9-kinh-che-nhao/) · [Ud 5.10 - Kinh Cūḷapanthaka](/blog/ud5-10-kinh-culapanthaka/).
 
-**6. Phẩm Sanh Ra Đã Mù (Jaccandhavagga), 10 kinh, đang đăng:** **Ud 6.1 - Kinh Xả Bỏ Thọ Hành** · [Ud 6.2 - Kinh Bảy Vị Bện Tóc](/blog/ud6-2-kinh-bay-vi-ben-toc/) · Ud 6.3-6.10 (sắp đăng).
+**6. Phẩm Sanh Ra Đã Mù (Jaccandhavagga), 10 kinh, đang đăng:** **Ud 6.1 - Kinh Xả Bỏ Thọ Hành** · [Ud 6.2 - Kinh Bảy Vị Bện Tóc](/blog/ud6-2-kinh-bay-vi-ben-toc/) · [Ud 6.3 - Kinh Quán Sát](/blog/ud6-3-kinh-quan-sat/) · [Ud 6.4 - Kinh Các Ngoại Đạo Thứ Nhất](/blog/ud6-4-kinh-cac-ngoai-dao-thu-nhat/) · [Ud 6.5 - Kinh Các Ngoại Đạo Thứ Hai](/blog/ud6-5-kinh-cac-ngoai-dao-thu-hai/) · [Ud 6.6 - Kinh Các Ngoại Đạo Thứ Ba](/blog/ud6-6-kinh-cac-ngoai-dao-thu-ba/) · Ud 6.7-6.10 (sắp đăng).
 
 **7. Phẩm Nhỏ (Cūḷavagga), 10 kinh:** sắp đăng.
 
