@@ -1,0 +1,102 @@
+---
+title: "Iti 34 - Kinh Nhiệt Tình (Phật Thuyết Như Vậy, Ātāpī­sutta)"
+seoTitle: "Iti 34 - Kinh Nhiệt Tình: tinh cần và biết sợ"
+description: "Phật Thuyết Như Vậy 34: Tỷ-kheo không nhiệt tình, không biết sợ thì không thể chứng Chánh giác, Niết-bàn; có nhiệt tình, biết sợ hãi thì có thể chứng được."
+pubDate: 2027-03-14T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-thuyet-nhu-vay", "itivuttaka", "tap-hai-phap", "pali-tang"]
+work: "Itivuttaka (Phật Thuyết Như Vậy), Tiểu Bộ - Chương Hai Pháp, Phẩm I, Ātāpīsutta"
+heroImage: "/images/posts/iti34-hero-v1.webp"
+heroAlt: "Vị tu sĩ mỉm cười ngồi thiền trên tấm tọa cụ bên hồ nước, núi non mờ sương phía sau - Phật Thuyết Như Vậy 34"
+faq:
+  - { q: "Iti 34 nói Tỷ-kheo cần hai đức tính nào?", a: "Nhiệt tình (ātāpī) và biết sợ hãi (ottāpī). Thiếu hai đức tính này thì không thể chứng giác ngộ, Niết-bàn và an ổn vô thượng." }
+  - { q: "Sợ hãi trong Iti 34 nghĩa là gì?", a: "Chữ Pāḷi ottappa chỉ sự ghê sợ việc ác, thường đi cặp với hiri là biết hổ thẹn, chứ không phải nỗi sợ thông thường." }
+  - { q: "Iti 34 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti34"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Nhiệt Tình* (<span class="pali">Ātāpīsutta</span>). Kinh nói hai đức tính quyết định việc tu: "có nhiệt tình, có sợ hãi" thì có thể chứng giác ngộ và Niết-bàn.
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** Theo SuttaCentral, kinh không có kinh tương đương.
+
+## Mục lục Phật Thuyết Như Vậy trên site
+
+**1. Chương Một - Một Pháp (Ekakanipāta), 27 kinh:**
+
+- Phẩm I (Iti 1-10): [Iti 1 - Kinh Tham](/blog/iti1-kinh-tham/) · [Iti 2 - Kinh Sân](/blog/iti2-kinh-san/) · [Iti 3 - Kinh Si](/blog/iti3-kinh-si/) · [Iti 4 - Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/) · [Iti 5 - Kinh Gièm Pha](/blog/iti5-kinh-giem-pha/) · [Iti 6 - Kinh Mạn](/blog/iti6-kinh-man/) · [Iti 7 - Kinh Liễu Tri Tất Cả](/blog/iti7-kinh-lieu-tri-tat-ca/) · [Iti 8 - Kinh Liễu Tri Mạn](/blog/iti8-kinh-lieu-tri-man/) · [Iti 9 - Kinh Liễu Tri Tham](/blog/iti9-kinh-lieu-tri-tham/) · [Iti 10 - Kinh Liễu Tri Sân](/blog/iti10-kinh-lieu-tri-san/).
+- Phẩm II (Iti 11-20): [Iti 11 - Kinh Liễu Tri Si](/blog/iti11-kinh-lieu-tri-si/) · [Iti 12 - Kinh Liễu Tri Phẫn Nộ](/blog/iti12-kinh-lieu-tri-phan-no/) · [Iti 13 - Kinh Liễu Tri Gièm Pha](/blog/iti13-kinh-lieu-tri-giem-pha/) · [Iti 14 - Kinh Vô Minh Triền Cái](/blog/iti14-kinh-vo-minh-trien-cai/) · [Iti 15 - Kinh Ái Kiết Sử](/blog/iti15-kinh-ai-kiet-su/) · [Iti 16 - Kinh Hữu Học Thứ Nhất](/blog/iti16-kinh-huu-hoc-thu-nhat/) · [Iti 17 - Kinh Hữu Học Thứ Hai](/blog/iti17-kinh-huu-hoc-thu-hai/) · [Iti 18 - Kinh Phá Hòa Hợp Tăng](/blog/iti18-kinh-pha-hoa-hop-tang/) · [Iti 19 - Kinh Tăng Hòa Hợp](/blog/iti19-kinh-tang-hoa-hop/) · [Iti 20 - Kinh Tâm Ác Ý](/blog/iti20-kinh-tam-ac-y/).
+- Phẩm III (Iti 21-27): [Iti 21 - Kinh Tâm Tịnh Tín](/blog/iti21-kinh-tam-tinh-tin/) · [Iti 22 - Kinh Từ Tâm](/blog/iti22-kinh-tu-tam/) · [Iti 23 - Kinh Hai Lợi Ích](/blog/iti23-kinh-hai-loi-ich/) · [Iti 24 - Kinh Đống Xương](/blog/iti24-kinh-dong-xuong/) · [Iti 25 - Kinh Nói Láo](/blog/iti25-kinh-noi-lao/) · [Iti 26 - Kinh Bố Thí](/blog/iti26-kinh-bo-thi/) · [Iti 27 - Kinh Tu Tập Từ Tâm](/blog/iti27-kinh-tu-tap-tu-tam/).
+
+**2. Chương Hai - Hai Pháp (Dukanipāta), 22 kinh:**
+
+- Phẩm I (Iti 28-37): [Iti 28 - Kinh Sống Khổ](/blog/iti28-kinh-song-kho/) · [Iti 29 - Kinh Sống Lạc](/blog/iti29-kinh-song-lac/) · [Iti 30 - Kinh Nung Nấu](/blog/iti30-kinh-nung-nau/) · [Iti 31 - Kinh Không Nung Nấu](/blog/iti31-kinh-khong-nung-nau/) · [Iti 32 - Kinh Giới Thứ Nhất](/blog/iti32-kinh-gioi-thu-nhat/) · [Iti 33 - Kinh Giới Thứ Hai](/blog/iti33-kinh-gioi-thu-hai/) · **Iti 34 - Kinh Nhiệt Tình** · [Iti 35 - Kinh Không Lừa Dối Thứ Nhất](/blog/iti35-kinh-khong-lua-doi-thu-nhat/) · [Iti 36 - Kinh Không Lừa Dối Thứ Hai](/blog/iti36-kinh-khong-lua-doi-thu-hai/) · Iti 37 (sắp đăng).
+- Phẩm II (Iti 38-49): sắp đăng.
+
+**3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
+
+- Phẩm I (Iti 50-59): sắp đăng.
+- Phẩm II (Iti 60-69): sắp đăng.
+- Phẩm III (Iti 70-79): sắp đăng.
+- Phẩm IV (Iti 80-89): sắp đăng.
+- Phẩm V (Iti 90-99): sắp đăng.
+
+**4. Chương Bốn - Bốn Pháp (Catukkanipāta), 13 kinh:**
+
+- Iti 100-112: sắp đăng.
+
+Tên chương và phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāḷi (bản dịch chỉ đánh số kinh).
+
+Phật Thuyết Như Vậy thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Tiểu Tụng](/blog/khp1-tam-quy/).
+
+## Bối cảnh
+
+Kinh thứ bảy của Phẩm I, Chương Hai Pháp. Kinh không theo khuôn đầy đủ hai pháp mà đặt hai hạng Tỷ-kheo cạnh nhau. Theo SuttaCentral, kinh không có kinh tương đương.
+
+Phật Thuyết Như Vậy (<span class="pali">Itivuttaka</span>, cũng gọi Như Thị Thuyết) là tập thứ tư của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 112 kinh chia bốn chương theo số pháp: một, hai, ba, bốn.
+
+## Nguyên văn
+
+Toàn bộ kinh, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Kinh Nhiệt Tình - Iti 34 (Ātāpīsutta)</div><div class="kinh-body">
+<p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Anātāpī, bhikkhave, bhikkhu anottāpī abhabbo sambodhāya, abhabbo nibbānāya, abhabbo anuttarassa yogakkhemassa adhigamāya.<br/>Ātāpī ca kho, bhikkhave, bhikkhu ottāpī bhabbo sambodhāya, bhabbo nibbānāya, bhabbo anuttarassa yogakkhemassa adhigamāyā”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Anātāpī anottāpī, kusīto hīnavīriyo;<br/>Yo thinamiddhabahulo, ahirīko anādaro;<br/>Abhabbo tādiso bhikkhu, phuṭṭhuṁ sambodhimuttamaṁ.<br/>Yo ca satimā nipako jhāyī,<br/>Ātāpī ottāpī ca appamatto;<br/>Saṁyojanaṁ jātijarāya chetvā,<br/>Idheva sambodhimanuttaraṁ phuse”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Sattamaṁ.</p>
+<p class="viet">Ðiều này đã được Thế Tôn nói đến, đã được bậc A-la-hán nói đến và tôi đã được nghe:</p>
+<p class="viet">Này các Tỷ-kheo, Tỷ-kheo không có nhiệt tình, không có sợ hãi, không có thể chứng được Chánh giác, không có thể chứng được Niết-bàn, không có thể chứng được vô thượng an ổn khỏi các khổ ách. Này các Tỷ-kheo, Tỷ-kheo có nhiệt tình, có sợ hãi, có thể chứng được giác ngộ, có thể chứng được Niết-bàn, có thể chứng được vô thượng an ổn khỏi các khổ ách.</p>
+<p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
+<p class="viet"><em>Người không có nhiệt tình,<br/>Không có biết sợ hãi,<br/>Biếng nhác, không tinh cần,<br/>Nhiều hôn trầm thụy miên,<br/>Không biết đến xấu hổ,<br/>Không có lòng tôn kính,<br/>Vị Tỷ-kheo như vậy,<br/>Không có thể đạt tới,<br/>Tối thượng Chánh-Ðẳng-Giác.<br/>Ai giữ được chánh niệm,<br/>Thông minh, tu thiền định,<br/>Nhiệt tình, biết sợ hãi,<br/>Và không có phóng dật,<br/>Sau khi chặt đứt được<br/>Kiết sử sanh và già,<br/>Ở đây có thể đạt,<br/>Chánh Ðẳng Giác vô thượng.</em></p>
+<p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti34/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti34/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Người không thể.** "Tỷ-kheo không có nhiệt tình, không có sợ hãi, không có thể chứng được Chánh giác, không có thể chứng được Niết-bàn".
+
+**Người có thể.** "Tỷ-kheo có nhiệt tình, có sợ hãi, có thể chứng được giác ngộ, có thể chứng được Niết-bàn".
+
+**Bài kệ.** Kệ tả người biếng nhác, "Nhiều hôn trầm thụy miên", rồi tả người "Nhiệt tình, biết sợ hãi, / Và không có phóng dật".
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">Anātāpī ... anottāpī</span>; bản Việt "không có nhiệt tình, không có sợ hãi". <span class="pali">ātāpī</span> là người có lửa nhiệt tâm; <span class="pali">ottappa</span> là ghê sợ việc ác, không phải sợ hãi thông thường.
+- Pāḷi <span class="pali">sambodhāya</span>; bản Việt "Chánh giác". Văn xuôi bản Việt dịch lần đầu là Chánh giác, lần sau là giác ngộ, cùng một chữ Pāḷi.
+- Pāḷi <span class="pali">ahirīko anādaro</span>; bản Việt "Không biết đến xấu hổ". <span class="pali">hiri</span> là biết hổ thẹn, đi cặp với <span class="pali">ottappa</span>.
+
+## Ý nghĩa
+
+Nhiệt tình là lửa để đi tới, biết sợ là phanh để khỏi trượt; thiếu một trong hai việc tu dễ lệch. Kệ còn nói người ấy có thể đạt Chánh giác ngay ở đây. [Pháp Cú 112](/blog/phap-cu-112-mot-ngay-tinh-tan-hon-tram-nam-luoi-bieng/) nói một ngày tinh tấn hơn trăm năm lười biếng; [Pháp Cú 31](/blog/phap-cu-31-ty-kheo-khong-phong-dat-nhu-lua-thieu-kiet-su/) tả Tỷ-kheo không phóng dật như lửa thiêu kiết sử.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
+- **Thuật ngữ:** [Tinh tấn](/tra-cuu/tinh-tan/) · [Chánh tinh tấn](/tra-cuu/chanh-tinh-tan/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Năm triền cái](/tra-cuu/nam-trien-cai/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/iti34/pli/ms](https://suttacentral.net/iti34/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/iti34 (không có mục nào).

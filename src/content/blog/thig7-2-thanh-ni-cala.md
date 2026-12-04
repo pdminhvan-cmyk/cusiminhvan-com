@@ -12,14 +12,14 @@ heroAlt: "Vị Ni ngồi thiền an nhiên dưới gốc cây lớn, bóng Ác M
 faq:
   - { q: "Kệ Thig 7.2 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Ác Ma hỏi Thánh ni Cālā vì sao cạo đầu như nữ Sa-môn mà không chấp nhận các tà giáo. Ngài đáp: các tà giáo nương theo tà kiến; đức Phật dòng Sakya đã giảng cho Ngài Giáo Pháp vượt qua hẳn các tà kiến, tức Khổ, sự sanh lên của Khổ, sự vượt qua Khổ và Thánh Đạo tám chi phần." }
   - { q: "Câu kết của Thig 7.2 nói với ai?", a: "Với Ma Vương. Pali Evaṁ jānāhi pāpima, nihato tvamasi antaka; bản Việt: Này Ác Nhân, ngươi hãy biết như thế. Này Tử Thần, ngươi đã bị đánh bại." }
-  - { q: "Thig 7.2 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 7.2 tương đương Dhp 179-196 (có bài Pháp Cú trên site), Thig 7.3 (có bài); SN 15.10, Iti 24, Thag 21.1, Thig 13.3, 13.4, T210.22, T212.28, T213.27, Uv 27, Uv-kg 27, Ne 37 và Divy (chưa có bài)." }
+  - { q: "Thig 7.2 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 7.2 tương đương Dhp 179-196 (có bài Pháp Cú trên site), Thig 7.3 (có bài); Iti 24 (có bài); SN 15.10, Thag 21.1, Thig 13.3, 13.4, T210.22, T212.28, T213.27, Uv 27, Uv-kg 27, Ne 37 và Divy (chưa có bài)." }
 source: "SuttaCentral - Therigatha 7.2 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
 ---
 
 > **Tóm tắt nhanh:** Bị hỏi "tại sao nàng lại ngớ ngẩn thực hành cái này?", Thánh ni Cālā đáp rằng đức Phật đã giảng "Giáo Pháp có sự vượt qua hẳn các tà kiến", rồi tuyên bố: "Này Tử Thần, ngươi đã bị đánh bại."
 
-> 📚 **Kinh tương đương (theo SuttaCentral):** [Pháp Cú 179-180](/blog/phap-cu-179-180-bac-giac-ngo-vo-dau-vet-ma-khong-the-dan/) đến [Pháp Cú 195-196](/blog/phap-cu-195-196-kinh-le-bac-dang-kinh-cong-duc-vo-luong/) (Dhp 179-196, có bài; đoạn Tứ Đế ở [Pháp Cú 188-192](/blog/phap-cu-188-192-quy-y-tam-bao-va-tu-de-moi-la-an-on/)); [Thig 7.3 - Thánh ni Upacālā](/blog/thig7-3-thanh-ni-upacala/) (có bài); SN 15.10, Iti 24, Thag 21.1, Thig 13.3, Thig 13.4, T210.22, T212.28, T213.27, Uv 27, Uv-kg 27, Ne 37, Divy (chưa có bài trên site).
+> 📚 **Kinh tương đương (theo SuttaCentral):** [Pháp Cú 179-180](/blog/phap-cu-179-180-bac-giac-ngo-vo-dau-vet-ma-khong-the-dan/) đến [Pháp Cú 195-196](/blog/phap-cu-195-196-kinh-le-bac-dang-kinh-cong-duc-vo-luong/) (Dhp 179-196, có bài; đoạn Tứ Đế ở [Pháp Cú 188-192](/blog/phap-cu-188-192-quy-y-tam-bao-va-tu-de-moi-la-an-on/)); [Thig 7.3 - Thánh ni Upacālā](/blog/thig7-3-thanh-ni-upacala/) (có bài); [Iti 24 - Kinh Đống Xương](/blog/iti24-kinh-dong-xuong/) (có bài); SN 15.10, Thag 21.1, Thig 13.3, Thig 13.4, T210.22, T212.28, T213.27, Uv 27, Uv-kg 27, Ne 37, Divy (chưa có bài trên site).
 
 ## Mục lục Trưởng Lão Ni Kệ trên site
 
@@ -107,4 +107,4 @@ Câu hỏi của Ma Vương nhắm vào sự đơn độc: cạo đầu mà khô
 
 - Pali (Mahāsaṅgīti): [suttacentral.net/thig7.2/pli/ms](https://suttacentral.net/thig7.2/pli/ms)
 - Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig7.2/vi/indacanda](https://suttacentral.net/thig7.2/vi/indacanda)
-- Kinh tương đương: SuttaCentral /api/parallels/thig7.2 - Dhp 179-196 (có bài), Thig 7.3 (có bài); SN 15.10, Iti 24, Thag 21.1, Thig 13.3, 13.4, T210.22, T212.28, T213.27, Uv 27, Uv-kg 27, Ne 37, Divy (chưa có bài).
+- Kinh tương đương: SuttaCentral /api/parallels/thig7.2 - Dhp 179-196 (có bài), Thig 7.3 (có bài); [Iti 24 - Kinh Đống Xương](/blog/iti24-kinh-dong-xuong/) (có bài); SN 15.10, Thag 21.1, Thig 13.3, 13.4, T210.22, T212.28, T213.27, Uv 27, Uv-kg 27, Ne 37, Divy (chưa có bài).

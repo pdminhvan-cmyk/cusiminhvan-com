@@ -12,14 +12,14 @@ heroAlt: "Vị Ni bình thản rời khu vườn vương giả xa hoa, bước v
 faq:
   - { q: "Kệ Thig 7.3 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Ác Ma hỏi Thánh ni Upacālā tại sao không chấp nhận sự sanh và khuyên thọ hưởng các dục. Ngài đáp: người đã sanh ra thì có sự chết, hành quyết, giam cầm, tai họa; đức Phật đã giảng Giáo Pháp vượt qua hẳn sự sanh, tức Khổ, sự sanh lên của Khổ, sự vượt qua Khổ và Thánh Đạo tám chi phần." }
   - { q: "Thig 7.3 khác Thig 7.2 ở đâu?", a: "Hai bài gần như trùng lời đáp. Thig 7.2 xoay quanh tà kiến (Giáo Pháp có sự vượt qua hẳn các tà kiến); Thig 7.3 xoay quanh sự sanh và các dục (Giáo Pháp có sự vượt qua hẳn sự sanh)." }
-  - { q: "Thig 7.3 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 7.3 tương đương Dhp 179-196 (có bài Pháp Cú trên site), Thig 7.2 (có bài); SN 5.6, SN 15.10, Iti 24, Thag 21.1, Thig 13.3, 13.4, T210.22, T212.28, T213.27, Uv 27, Uv-kg 27, Ne 37 và Divy (chưa có bài)." }
+  - { q: "Thig 7.3 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 7.3 tương đương Dhp 179-196 (có bài Pháp Cú trên site), Thig 7.2 (có bài); SN 5.6, Iti 24 (có bài); SN 15.10, Thag 21.1, Thig 13.3, 13.4, T210.22, T212.28, T213.27, Uv 27, Uv-kg 27, Ne 37 và Divy (chưa có bài)." }
 source: "SuttaCentral - Therigatha 7.3 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
 ---
 
 > **Tóm tắt nhanh:** Bị khuyên "Nàng hãy thọ hưởng các sự thích thú trong các dục", Thánh ni Upacālā đáp: "Người đã được sanh ra đọa vào khổ đau", và đức Phật đã giảng "Giáo Pháp có sự vượt qua hẳn sự sanh."
 
-> 📚 **Kinh tương đương (theo SuttaCentral):** [Pháp Cú 179-180](/blog/phap-cu-179-180-bac-giac-ngo-vo-dau-vet-ma-khong-the-dan/) đến [Pháp Cú 195-196](/blog/phap-cu-195-196-kinh-le-bac-dang-kinh-cong-duc-vo-luong/) (Dhp 179-196, có bài); [Thig 7.2 - Thánh ni Cālā](/blog/thig7-2-thanh-ni-cala/) (có bài); SN 5.6, SN 15.10, Iti 24, Thag 21.1, Thig 13.3, Thig 13.4, T210.22, T212.28, T213.27, Uv 27, Uv-kg 27, Ne 37, Divy (chưa có bài trên site).
+> 📚 **Kinh tương đương (theo SuttaCentral):** [Pháp Cú 179-180](/blog/phap-cu-179-180-bac-giac-ngo-vo-dau-vet-ma-khong-the-dan/) đến [Pháp Cú 195-196](/blog/phap-cu-195-196-kinh-le-bac-dang-kinh-cong-duc-vo-luong/) (Dhp 179-196, có bài); [Thig 7.2 - Thánh ni Cālā](/blog/thig7-2-thanh-ni-cala/) (có bài); SN 5.6, [Iti 24 - Kinh Đống Xương](/blog/iti24-kinh-dong-xuong/) (có bài); SN 15.10, Thag 21.1, Thig 13.3, Thig 13.4, T210.22, T212.28, T213.27, Uv 27, Uv-kg 27, Ne 37, Divy (chưa có bài trên site).
 
 ## Mục lục Trưởng Lão Ni Kệ trên site
 
@@ -108,4 +108,4 @@ Ma Vương lập luận rằng đã sanh ra thì nên hưởng dục. Thánh ni 
 
 - Pali (Mahāsaṅgīti): [suttacentral.net/thig7.3/pli/ms](https://suttacentral.net/thig7.3/pli/ms)
 - Việt: Ngài Tỳ khưu Indacanda, [suttacentral.net/thig7.3/vi/indacanda](https://suttacentral.net/thig7.3/vi/indacanda)
-- Kinh tương đương: SuttaCentral /api/parallels/thig7.3 - Dhp 179-196 (có bài), Thig 7.2 (có bài); SN 5.6, SN 15.10, Iti 24, Thag 21.1, Thig 13.3, 13.4, T210.22, T212.28, T213.27, Uv 27, Uv-kg 27, Ne 37, Divy (chưa có bài).
+- Kinh tương đương: SuttaCentral /api/parallels/thig7.3 - Dhp 179-196 (có bài), Thig 7.2 (có bài); SN 5.6, [Iti 24 - Kinh Đống Xương](/blog/iti24-kinh-dong-xuong/) (có bài); SN 15.10, Thag 21.1, Thig 13.3, 13.4, T210.22, T212.28, T213.27, Uv 27, Uv-kg 27, Ne 37, Divy (chưa có bài).
