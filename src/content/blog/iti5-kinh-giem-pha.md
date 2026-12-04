@@ -1,0 +1,102 @@
+---
+title: "Iti 5 - Kinh Gièm Pha (Phật Thuyết Như Vậy, Makkhasutta)"
+seoTitle: "Iti 5 - Kinh Gièm Pha: từ bỏ thói gièm pha"
+description: "Phật Thuyết Như Vậy 5: Đức Phật dạy từ bỏ một pháp là gièm pha, bảo đảm không có tái sanh; kệ nói người gièm pha, gièm người phải đi ác thú."
+pubDate: 2027-02-13T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-thuyet-nhu-vay", "itivuttaka", "tap-mot-phap", "pali-tang"]
+work: "Itivuttaka (Phật Thuyết Như Vậy), Tiểu Bộ - Chương Một Pháp, Phẩm I, Makkhasutta"
+heroImage: "/images/posts/iti5-hero-v1.webp"
+heroAlt: "Một người quỳ chắp tay trước Đức Phật ngồi thiền dưới gốc cây cổ thụ - Phật Thuyết Như Vậy 5"
+faq:
+  - { q: "Makkha trong Iti 5 nghĩa là gì?", a: "Bản Việt của Hòa thượng Thích Minh Châu dịch là gièm pha. Chữ Pāḷi này thường chỉ thói coi nhẹ, phủ nhận điều tốt của người khác." }
+  - { q: "Iti 5 có kinh tương đương không?", a: "SuttaCentral chỉ ghi Bản Sự Kinh (T765) bản Hán; trên site chưa có bản này." }
+  - { q: "Iti 5 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti5"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Gièm Pha* (<span class="pali">Makkhasutta</span>). Kinh thứ năm theo khuôn "từ bỏ một pháp". Pháp cần bỏ là gièm pha: "Gièm pha, này các Tỷ kheo, là một pháp các Thầy hãy từ bỏ."
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** Bản Sự Kinh T765 (chưa có trên site).
+
+## Mục lục Phật Thuyết Như Vậy trên site
+
+**1. Chương Một - Một Pháp (Ekakanipāta), 27 kinh:**
+
+- Phẩm I (Iti 1-10): [Iti 1 - Kinh Tham](/blog/iti1-kinh-tham/) · [Iti 2 - Kinh Sân](/blog/iti2-kinh-san/) · [Iti 3 - Kinh Si](/blog/iti3-kinh-si/) · [Iti 4 - Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/) · **Iti 5 - Kinh Gièm Pha** · [Iti 6 - Kinh Mạn](/blog/iti6-kinh-man/) · [Iti 7 - Kinh Liễu Tri Tất Cả](/blog/iti7-kinh-lieu-tri-tat-ca/) · [Iti 8 - Kinh Liễu Tri Mạn](/blog/iti8-kinh-lieu-tri-man/) · Iti 9-10 (sắp đăng).
+- Phẩm II (Iti 11-20): sắp đăng.
+- Phẩm III (Iti 21-27): sắp đăng.
+
+**2. Chương Hai - Hai Pháp (Dukanipāta), 22 kinh:**
+
+- Phẩm I (Iti 28-37): sắp đăng.
+- Phẩm II (Iti 38-49): sắp đăng.
+
+**3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
+
+- Phẩm I (Iti 50-59): sắp đăng.
+- Phẩm II (Iti 60-69): sắp đăng.
+- Phẩm III (Iti 70-79): sắp đăng.
+- Phẩm IV (Iti 80-89): sắp đăng.
+- Phẩm V (Iti 90-99): sắp đăng.
+
+**4. Chương Bốn - Bốn Pháp (Catukkanipāta), 13 kinh:**
+
+- Iti 100-112: sắp đăng.
+
+Tên chương và phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāḷi (bản dịch chỉ đánh số kinh).
+
+Phật Thuyết Như Vậy thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Tiểu Tụng](/blog/khp1-tam-quy/).
+
+## Bối cảnh
+
+Kinh thứ năm của Phẩm I, Chương Một, cùng khuôn với [Kinh Tham](/blog/iti1-kinh-tham/) và [Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/). Bản Việt dịch <span class="pali">makkha</span> là gièm pha; Pāḷi chữ này thường chỉ thói xem nhẹ, phủ nhận công ơn hay giá trị của người khác.
+
+Phật Thuyết Như Vậy (<span class="pali">Itivuttaka</span>, cũng gọi Như Thị Thuyết) là tập thứ tư của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 112 kinh chia bốn chương theo số pháp: một, hai, ba, bốn.
+
+## Nguyên văn
+
+Toàn bộ kinh, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Kinh Gièm Pha - Iti 5 (Makkhasutta)</div><div class="kinh-body">
+<p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Ekadhammaṁ, bhikkhave, pajahatha; ahaṁ vo pāṭibhogo anāgāmitāya.<br/>Katamaṁ ekadhammaṁ?<br/>Makkhaṁ, bhikkhave, ekadhammaṁ pajahatha; ahaṁ vo pāṭibhogo anāgāmitāyā”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Yena makkhena makkhāse, sattā gacchanti duggatiṁ;<br/>Taṁ makkhaṁ sammadaññāya, pajahanti vipassino;<br/>Pahāya na punāyanti, imaṁ lokaṁ kudācanan”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Pañcamaṁ.</p>
+<p class="viet">Ðiều này đã được Thế Tôn nói đến, đã được bậc A-la-hán nói đến, và tôi đã được nghe:</p>
+<p class="viet">Này các Tỷ-kheo, hãy từ bỏ một pháp. Ta bảo đảm cho các Thầy không có tái sanh. Thế nào là một pháp? Gièm pha, này các Tỷ kheo, là một pháp các Thầy hãy từ bỏ. Ta bảo đảm cho các Thầy không có tái sanh.</p>
+<p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
+<p class="viet"><em>Với gièm pha, gièm người,<br/>Chúng sanh đi ác thú,<br/>Bậc thiền quán, chánh trí<br/>Từ bỏ gièm pha ấy,<br/>Từ bỏ, không bao giờ<br/>Trở lại tại đời này.</em></p>
+<p class="viet">Ý nghĩa này đã được Thế Tôn nói đến và tôi đã được nghe.</p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti5/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti5/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Lời bảo đảm.** Lần thứ năm, Đức Phật nói: "Ta bảo đảm cho các Thầy không có tái sanh".
+
+**Pháp ấy là gièm pha.** Gièm pha là hạ thấp người khác, thường bằng lời nói. Kinh đặt nó ngang hàng với tham, sân, si: một pháp đủ để giữ người ta trong vòng tái sanh.
+
+**Bài kệ.** Kệ mở bằng "Với gièm pha, gièm người," rồi theo khuôn quen: người gièm pha đi đến ác thú, người thấy rõ thì "Từ bỏ gièm pha ấy".
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">Makkhaṁ, bhikkhave, ekadhammaṁ pajahatha</span>; bản Việt "Gièm pha, này các Tỷ kheo, là một pháp các Thầy hãy từ bỏ". <span class="pali">makkha</span> có nghĩa gốc là bôi xóa; trong kinh thường chỉ thói phủ nhận, coi nhẹ điều tốt của người khác. Bản Việt chọn nghĩa gièm pha.
+- Pāḷi <span class="pali">Yena makkhena makkhāse</span>; bản Việt "Với gièm pha, gièm người,". Pāḷi lặp chữ <span class="pali">makkha</span>; bản Việt giữ lối lặp bằng hai chữ gièm.
+- Pāḷi <span class="pali">anāgāmitāya</span>; bản Việt "không có tái sanh". Pāḷi nói quả [Bất lai](/tra-cuu/bat-lai/).
+
+## Ý nghĩa
+
+Gièm pha là phiền não của quan hệ: nó chỉ hiện ra khi có người khác để so sánh. Đặt kinh này giữa phẫn nộ và mạn cho thấy một chuỗi: giận người, hạ thấp người, rồi tự nâng mình. Bỏ được thói gièm pha cũng là bớt một nửa gốc rễ của [ác khẩu](/tra-cuu/ac-khau/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
+- **Thuật ngữ:** [Sân](/tra-cuu/san/) · [Bất lai](/tra-cuu/bat-lai/) · [Ác khẩu](/tra-cuu/ac-khau/) · [Ba ác đạo](/tra-cuu/tam-ac-dao/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/iti5/pli/ms](https://suttacentral.net/iti5/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/iti5 (T765.18).

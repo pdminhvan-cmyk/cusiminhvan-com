@@ -25,7 +25,7 @@ draft: false
 
 **1. Chương Một - Một Pháp (Ekakanipāta), 27 kinh:**
 
-- Phẩm I (Iti 1-10): [Iti 1 - Kinh Tham](/blog/iti1-kinh-tham/) · [Iti 2 - Kinh Sân](/blog/iti2-kinh-san/) · **Iti 3 - Kinh Si** · [Iti 4 - Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/) · Iti 5-10 (sắp đăng).
+- Phẩm I (Iti 1-10): [Iti 1 - Kinh Tham](/blog/iti1-kinh-tham/) · [Iti 2 - Kinh Sân](/blog/iti2-kinh-san/) · **Iti 3 - Kinh Si** · [Iti 4 - Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/) · [Iti 5 - Kinh Gièm Pha](/blog/iti5-kinh-giem-pha/) · [Iti 6 - Kinh Mạn](/blog/iti6-kinh-man/) · [Iti 7 - Kinh Liễu Tri Tất Cả](/blog/iti7-kinh-lieu-tri-tat-ca/) · [Iti 8 - Kinh Liễu Tri Mạn](/blog/iti8-kinh-lieu-tri-man/) · Iti 9-10 (sắp đăng).
 - Phẩm II (Iti 11-20): sắp đăng.
 - Phẩm III (Iti 21-27): sắp đăng.
 
