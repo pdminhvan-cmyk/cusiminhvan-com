@@ -403,6 +403,8 @@ Theo danh mục tương đương của SuttaCentral, bản song song **đầy đ
 
 Lưu ý: bản Pāḷi MN26 **không** kể chi tiết sáu năm khổ hạnh hay bữa cháo sữa của Sujātā — những tình tiết quen thuộc ấy đến từ các kinh khác và từ Chú giải, không nằm trong chánh văn bài này.
 
+- **Phật Tự Thuyết:** [Ud 8.3 - Kinh Niết-bàn Thứ Ba](/blog/ud8-3-kinh-niet-ban-thu-ba/): lời cảm hứng khẳng định có cái không sanh, không hiện hữu, không bị làm, không hữu vi (ajātaṁ abhūtaṁ akataṁ asaṅkhataṁ), nên có sự xuất ly (Pāli: https://suttacentral.net/ud8.3).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Ānanda](/tra-cuu/ananda/) · [Āḷāra Kālāma](/tra-cuu/alara-kalama/) · [Uddaka Rāmaputta](/tra-cuu/uddaka-ramaputta/) · [Anāthapiṇḍika](/tra-cuu/anathapindika/)
