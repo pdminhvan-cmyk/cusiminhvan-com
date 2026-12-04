@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Cảm Thọ Thứ Nhất* (<span class="pali">Paṭhamavedanāsutta</span>). Kinh nói: "có ba cảm thọ này. Thế nào là ba? Lạc thọ, khổ thọ, bất khổ bất lạc thọ."
 
-> 📖 **Kinh tương đương (theo SuttaCentral):** Tương Ưng Bộ 36.1 (chưa có trên site); trong tập này có Iti 54, Iti 56 cùng chủ đề (sắp đăng).
+> 📖 **Kinh tương đương (theo SuttaCentral):** Tương Ưng Bộ 36.1 (chưa có trên site); trong tập này có [Iti 54](/blog/iti54-kinh-tam-cau-thu-nhat/), [Iti 56](/blog/iti56-kinh-lau-hoac-thu-nhat/) cùng khuôn kệ; kinh kế tiếp, [Iti 53](/blog/iti53-kinh-cam-tho-thu-hai/), dạy cách nhìn từng thọ.
 
 ## Mục lục Phật Thuyết Như Vậy trên site
 
@@ -36,7 +36,7 @@ draft: false
 
 **3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
 
-- Phẩm I (Iti 50-59): [Iti 50 - Kinh Căn Bản](/blog/iti50-kinh-can-ban/) · [Iti 51 - Kinh Giới](/blog/iti51-kinh-gioi/) · **Iti 52 - Kinh Cảm Thọ Thứ Nhất** · Iti 53-59 (sắp đăng).
+- Phẩm I (Iti 50-59): [Iti 50 - Kinh Căn Bản](/blog/iti50-kinh-can-ban/) · [Iti 51 - Kinh Giới](/blog/iti51-kinh-gioi/) · **Iti 52 - Kinh Cảm Thọ Thứ Nhất** · [Iti 53 - Kinh Cảm Thọ Thứ Hai](/blog/iti53-kinh-cam-tho-thu-hai/) · [Iti 54 - Kinh Tầm Cầu Thứ Nhất](/blog/iti54-kinh-tam-cau-thu-nhat/) · [Iti 55 - Kinh Tầm Cầu Thứ Hai](/blog/iti55-kinh-tam-cau-thu-hai/) · [Iti 56 - Kinh Lậu Hoặc Thứ Nhất](/blog/iti56-kinh-lau-hoac-thu-nhat/) · Iti 57-59 (sắp đăng).
 - Phẩm II (Iti 60-69): sắp đăng.
 - Phẩm III (Iti 70-79): sắp đăng.
 - Phẩm IV (Iti 80-89): sắp đăng.

@@ -1,0 +1,102 @@
+---
+title: "Iti 55 - Kinh Tầm Cầu Thứ Hai (Phật Thuyết Như Vậy, Dutiya­esanā­sutta)"
+seoTitle: "Iti 55 - Kinh Tầm Cầu Thứ Hai: tầm cầu và kiến xứ"
+description: "Phật Thuyết Như Vậy 55: chấp ba tầm cầu là sự thật thì chất chứa các kiến xứ; người ly tham, diệt khát ái thì từ bỏ tầm cầu, nhổ lên kiến xứ, hết nghi hoặc."
+pubDate: 2027-04-04T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-thuyet-nhu-vay", "itivuttaka", "tap-ba-phap", "pali-tang"]
+work: "Itivuttaka (Phật Thuyết Như Vậy), Tiểu Bộ - Chương Ba Pháp, Phẩm I, Dutiyaesanāsutta"
+heroImage: "/images/posts/iti55-hero-v1.webp"
+heroAlt: "Dãy núi trùng điệp chìm trong mây, đàn chim bay ngang bầu trời - Phật Thuyết Như Vậy 55"
+faq:
+  - { q: "Iti 55 khác Iti 54 ở chỗ nào?", a: "Đoạn văn xuôi giống nhau, đều nói ba tầm cầu; bài kệ Iti 55 nói việc chấp tầm cầu là sự thật làm chất chứa các kiến xứ." }
+  - { q: "Theo Iti 55, kiến xứ được nhổ lên nhờ đâu?", a: "Nhờ ly tham đối với mọi tham và giải thoát do diệt khát ái; khi đó tầm cầu được từ bỏ." }
+  - { q: "Iti 55 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti55"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Tầm Cầu Thứ Hai* (<span class="pali">Dutiyaesanāsutta</span>). Kinh nói: "có ba tầm cầu này. Thế nào là ba? Dục tầm cầu, hữu tầm cầu, Phạm hạnh tầm cầu." Bài kệ nối tầm cầu với kiến xứ.
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** Tăng Chi Bộ 4.38 (chưa có trên site); kinh trước, [Iti 54](/blog/iti54-kinh-tam-cau-thu-nhat/), cùng đoạn văn xuôi.
+
+## Mục lục Phật Thuyết Như Vậy trên site
+
+**1. Chương Một - Một Pháp (Ekakanipāta), 27 kinh:**
+
+- Phẩm I (Iti 1-10): [Iti 1 - Kinh Tham](/blog/iti1-kinh-tham/) · [Iti 2 - Kinh Sân](/blog/iti2-kinh-san/) · [Iti 3 - Kinh Si](/blog/iti3-kinh-si/) · [Iti 4 - Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/) · [Iti 5 - Kinh Gièm Pha](/blog/iti5-kinh-giem-pha/) · [Iti 6 - Kinh Mạn](/blog/iti6-kinh-man/) · [Iti 7 - Kinh Liễu Tri Tất Cả](/blog/iti7-kinh-lieu-tri-tat-ca/) · [Iti 8 - Kinh Liễu Tri Mạn](/blog/iti8-kinh-lieu-tri-man/) · [Iti 9 - Kinh Liễu Tri Tham](/blog/iti9-kinh-lieu-tri-tham/) · [Iti 10 - Kinh Liễu Tri Sân](/blog/iti10-kinh-lieu-tri-san/).
+- Phẩm II (Iti 11-20): [Iti 11 - Kinh Liễu Tri Si](/blog/iti11-kinh-lieu-tri-si/) · [Iti 12 - Kinh Liễu Tri Phẫn Nộ](/blog/iti12-kinh-lieu-tri-phan-no/) · [Iti 13 - Kinh Liễu Tri Gièm Pha](/blog/iti13-kinh-lieu-tri-giem-pha/) · [Iti 14 - Kinh Vô Minh Triền Cái](/blog/iti14-kinh-vo-minh-trien-cai/) · [Iti 15 - Kinh Ái Kiết Sử](/blog/iti15-kinh-ai-kiet-su/) · [Iti 16 - Kinh Hữu Học Thứ Nhất](/blog/iti16-kinh-huu-hoc-thu-nhat/) · [Iti 17 - Kinh Hữu Học Thứ Hai](/blog/iti17-kinh-huu-hoc-thu-hai/) · [Iti 18 - Kinh Phá Hòa Hợp Tăng](/blog/iti18-kinh-pha-hoa-hop-tang/) · [Iti 19 - Kinh Tăng Hòa Hợp](/blog/iti19-kinh-tang-hoa-hop/) · [Iti 20 - Kinh Tâm Ác Ý](/blog/iti20-kinh-tam-ac-y/).
+- Phẩm III (Iti 21-27): [Iti 21 - Kinh Tâm Tịnh Tín](/blog/iti21-kinh-tam-tinh-tin/) · [Iti 22 - Kinh Từ Tâm](/blog/iti22-kinh-tu-tam/) · [Iti 23 - Kinh Hai Lợi Ích](/blog/iti23-kinh-hai-loi-ich/) · [Iti 24 - Kinh Đống Xương](/blog/iti24-kinh-dong-xuong/) · [Iti 25 - Kinh Nói Láo](/blog/iti25-kinh-noi-lao/) · [Iti 26 - Kinh Bố Thí](/blog/iti26-kinh-bo-thi/) · [Iti 27 - Kinh Tu Tập Từ Tâm](/blog/iti27-kinh-tu-tap-tu-tam/).
+
+**2. Chương Hai - Hai Pháp (Dukanipāta), 22 kinh:**
+
+- Phẩm I (Iti 28-37): [Iti 28 - Kinh Sống Khổ](/blog/iti28-kinh-song-kho/) · [Iti 29 - Kinh Sống Lạc](/blog/iti29-kinh-song-lac/) · [Iti 30 - Kinh Nung Nấu](/blog/iti30-kinh-nung-nau/) · [Iti 31 - Kinh Không Nung Nấu](/blog/iti31-kinh-khong-nung-nau/) · [Iti 32 - Kinh Giới Thứ Nhất](/blog/iti32-kinh-gioi-thu-nhat/) · [Iti 33 - Kinh Giới Thứ Hai](/blog/iti33-kinh-gioi-thu-hai/) · [Iti 34 - Kinh Nhiệt Tình](/blog/iti34-kinh-nhiet-tinh/) · [Iti 35 - Kinh Không Lừa Dối Thứ Nhất](/blog/iti35-kinh-khong-lua-doi-thu-nhat/) · [Iti 36 - Kinh Không Lừa Dối Thứ Hai](/blog/iti36-kinh-khong-lua-doi-thu-hai/) · [Iti 37 - Kinh Hỷ Lạc](/blog/iti37-kinh-hy-lac/).
+- Phẩm II (Iti 38-49): [Iti 38 - Kinh Tầm Tứ](/blog/iti38-kinh-tam-tu/) · [Iti 39 - Kinh Thuyết Pháp](/blog/iti39-kinh-thuyet-phap/) · [Iti 40 - Kinh Minh](/blog/iti40-kinh-minh/) · [Iti 41 - Kinh Thối Đọa Trí Tuệ](/blog/iti41-kinh-thoi-doa-tri-tue/) · [Iti 42 - Kinh Pháp Trắng](/blog/iti42-kinh-phap-trang/) · [Iti 43 - Kinh Không Sanh](/blog/iti43-kinh-khong-sanh/) · [Iti 44 - Kinh Niết-bàn Giới](/blog/iti44-kinh-niet-ban-gioi/) · [Iti 45 - Kinh Thiền Tịnh](/blog/iti45-kinh-thien-tinh/) · [Iti 46 - Kinh Lợi Ích Học Tập](/blog/iti46-kinh-loi-ich-hoc-tap/) · [Iti 47 - Kinh Tỉnh Thức](/blog/iti47-kinh-tinh-thuc/) · [Iti 48 - Kinh Đọa Xứ](/blog/iti48-kinh-doa-xu/) · [Iti 49 - Kinh Tà Kiến](/blog/iti49-kinh-ta-kien/).
+
+**3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
+
+- Phẩm I (Iti 50-59): [Iti 50 - Kinh Căn Bản](/blog/iti50-kinh-can-ban/) · [Iti 51 - Kinh Giới](/blog/iti51-kinh-gioi/) · [Iti 52 - Kinh Cảm Thọ Thứ Nhất](/blog/iti52-kinh-cam-tho-thu-nhat/) · [Iti 53 - Kinh Cảm Thọ Thứ Hai](/blog/iti53-kinh-cam-tho-thu-hai/) · [Iti 54 - Kinh Tầm Cầu Thứ Nhất](/blog/iti54-kinh-tam-cau-thu-nhat/) · **Iti 55 - Kinh Tầm Cầu Thứ Hai** · [Iti 56 - Kinh Lậu Hoặc Thứ Nhất](/blog/iti56-kinh-lau-hoac-thu-nhat/) · Iti 57-59 (sắp đăng).
+- Phẩm II (Iti 60-69): sắp đăng.
+- Phẩm III (Iti 70-79): sắp đăng.
+- Phẩm IV (Iti 80-89): sắp đăng.
+- Phẩm V (Iti 90-99): sắp đăng.
+
+**4. Chương Bốn - Bốn Pháp (Catukkanipāta), 13 kinh:**
+
+- Iti 100-112: sắp đăng.
+
+Tên chương và phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāḷi (bản dịch chỉ đánh số kinh).
+
+Phật Thuyết Như Vậy thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Tiểu Tụng](/blog/khp1-tam-quy/).
+
+## Bối cảnh
+
+Kinh thứ sáu của Chương Ba Pháp, Phẩm I. Đoạn văn xuôi giống hệt [Iti 54](/blog/iti54-kinh-tam-cau-thu-nhat/); chỗ khác là bài kệ.
+
+Phật Thuyết Như Vậy (<span class="pali">Itivuttaka</span>, cũng gọi Như Thị Thuyết) là tập thứ tư của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 112 kinh chia bốn chương theo số pháp: một, hai, ba, bốn.
+
+## Nguyên văn
+
+Toàn bộ kinh, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Kinh Tầm Cầu Thứ Hai - Iti 55 (Dutiyaesanāsutta)</div><div class="kinh-body">
+<p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Tisso imā, bhikkhave, esanā.<br/>Katamā tisso?<br/>Kāmesanā, bhavesanā, brahmacariyesanā— imā kho, bhikkhave, tisso esanā”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Kāmesanā bhavesanā, brahmacariyesanā saha;<br/>Iti saccaparāmāso, diṭṭhiṭṭhānā samussayā.<br/>Sabbarāgavirattassa, taṇhakkhayavimuttino;<br/>Esanā paṭinissaṭṭhā, diṭṭhiṭṭhānā samūhatā;<br/>Esanānaṁ khayā bhikkhu, nirāso akathaṅkathī”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Chaṭṭhaṁ.</p>
+<p class="viet">Ðiều này đã được Thế Tôn nói đến, đã được bậc A-la-hán nói đến và tôi đã được nghe:</p>
+<p class="viet">Này các Tỷ-kheo, có ba tầm cầu này. Thế nào là ba? Dục tầm cầu, hữu tầm cầu, Phạm hạnh tầm cầu. Này các Tỷ-kheo, có ba tầm cầu này.</p>
+<p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
+<p class="viet"><em>Dục và hữu tầm cầu,<br/>Cùng Phạm hạnh tầm cầu<br/>Nếu chấp trước nắm giữ<br/>Chính đây là sự thật,<br/>Như vậy là chất chứa,<br/>Ðủ mọi loại kiến xứ,<br/>Với ai không ham muốn<br/>Ðối với các loại tham,<br/>Vị ấy được giải thoát,<br/>Nhờ diệt được khả ái,<br/>Tầm cầu được từ bỏ,<br/>Kiến xứ được nhổ lên,<br/>Tỷ-kheo do diệt tận<br/>Các loại tầm cầu ấy,<br/>Không còn có mong cầu,<br/>Không còn có nghi hoặc.</em></p>
+<p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti55/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti55/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Tầm cầu thành kiến chấp.** "Nếu chấp trước nắm giữ / Chính đây là sự thật, / Như vậy là chất chứa, / Ðủ mọi loại kiến xứ".
+
+**Người giải thoát.** "Vị ấy được giải thoát, / Nhờ diệt được khả ái, / Tầm cầu được từ bỏ, / Kiến xứ được nhổ lên".
+
+**Kết.** "Không còn có mong cầu, / Không còn có nghi hoặc."
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">Iti saccaparāmāso</span>; bản Việt "Chính đây là sự thật". <span class="pali">parāmāsa</span> là bám chặt: chấp rằng chỉ điều này là thật.
+- Pāḷi <span class="pali">diṭṭhiṭṭhānā samussayā</span>; bản Việt "Ðủ mọi loại kiến xứ". <span class="pali">samussaya</span> là chồng chất, gom lại thành đống.
+- Pāḷi <span class="pali">taṇhakkhayavimuttino</span>; bản Việt "Nhờ diệt được khả ái". Pāli: giải thoát nhờ diệt tận khát ái (<span class="pali">taṇhā</span>).
+
+## Ý nghĩa
+
+Kinh cho thấy tầm cầu dễ biến thành kiến chấp: đã đi tìm thì muốn nắm lấy một điều là chân lý duy nhất. Lối ra không phải là tìm một kiến chấp đúng hơn mà là ly tham, diệt khát ái; khi đó tầm cầu tự buông và kiến xứ bị nhổ lên.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
+- **Thuật ngữ:** [Tà kiến](/tra-cuu/ta-kien/) · [Ái](/tra-cuu/ai-tanha/) · [Ái tận giải thoát](/tra-cuu/ai-tan-giai-thoat/) · [Hữu](/tra-cuu/huu-bhava/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/iti55/pli/ms](https://suttacentral.net/iti55/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/iti55 (AN 4.38).
