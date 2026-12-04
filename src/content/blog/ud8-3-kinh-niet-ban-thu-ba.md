@@ -79,6 +79,8 @@ Ud 8.1 mô tả Niết-bàn bằng những gì không có ở đó; Ud 8.3 đưa
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Phật Thuyết Như Vậy:** [Iti 43 - Kinh Không Sanh](/blog/iti43-kinh-khong-sanh/): đoạn văn xuôi về cái không sanh, không hiện hữu, không tác thành gần như trùng nguyên văn Pāḷi, kèm thêm kệ (Pāḷi: https://suttacentral.net/iti43).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
