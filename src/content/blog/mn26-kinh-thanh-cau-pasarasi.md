@@ -407,6 +407,8 @@ Lưu ý: bản Pāḷi MN26 **không** kể chi tiết sáu năm khổ hạnh ha
 
 - **Phật Thuyết Như Vậy:** [Iti 38 - Kinh Tầm Tứ](/blog/iti38-kinh-tam-tu/): SuttaCentral xếp làm kinh tương đương; cùng đoạn kệ ví bậc Thiện tuệ như đứng trên đỉnh núi nhìn xuống quần sanh sầu khổ (Pali: https://suttacentral.net/iti38).
 
+- **Phật Thuyết Như Vậy:** [Iti 45 - Kinh Thiền Tịnh](/blog/iti45-kinh-thien-tinh/): SuttaCentral xếp làm kinh tương đương; lời khuyên Tỷ-kheo ưa ẩn dật thiền định, chuyên chú nội tâm tịnh chỉ (Pāḷi: https://suttacentral.net/iti45).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Ānanda](/tra-cuu/ananda/) · [Āḷāra Kālāma](/tra-cuu/alara-kalama/) · [Uddaka Rāmaputta](/tra-cuu/uddaka-ramaputta/) · [Anāthapiṇḍika](/tra-cuu/anathapindika/)

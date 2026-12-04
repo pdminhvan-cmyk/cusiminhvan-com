@@ -101,6 +101,8 @@ Bài kệ đầu cũng là [Pháp Cú 306](/blog/phap-cu-306-noi-lao-doa-dia-ngu
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Phật Thuyết Như Vậy:** [Iti 48 - Kinh Đọa Xứ](/blog/iti48-kinh-doa-xu/): SuttaCentral xếp làm kinh tương đương; cùng câu kệ người nói lời không chơn rơi vào địa ngục (Pāḷi: https://suttacentral.net/iti48).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · nữ du sĩ Sundarī · [Vua Pasenadi](/tra-cuu/pasenadi/)

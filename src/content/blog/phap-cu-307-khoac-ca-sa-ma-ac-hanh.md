@@ -52,6 +52,7 @@ Câu chuyện lấy những vị xuất gia từ thời một Đức Phật rấ
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - đối chiếu Hán: (đang bổ sung). Phẩm Địa Ngục 地獄品 không có câu khớp rõ với Dhp 307; chưa xác định nên không suy đoán.
 - **English:** *Dhammapada* 307, bản dịch Bhikkhu Sujato: *"Many who wear a scrap of ocher cloth are unrestrained and wicked. Being wicked, they are reborn in hell due to their bad deeds."*
+- **Phật Thuyết Như Vậy:** [Iti 48 - Kinh Đọa Xứ](/blog/iti48-kinh-doa-xu/): kệ này là bài kệ thứ hai của Iti 48, về hai hạng người bị đọa địa ngục (Pāḷi: https://suttacentral.net/iti48).
 
 ## Tra cứu trong bài
 
