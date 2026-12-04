@@ -55,6 +55,7 @@ Bà Visākhā là một bậc Thánh đệ tử, vậy mà vẫn khóc khi mất
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - đối chiếu Hán: (đang bổ sung). Phẩm Hảo Hỷ 好喜品 của T 210 chỉ có ba bài cùng khuôn (愛喜 / 好樂 / 貪欲) cho năm bài Pāli 212-216, nên chưa xác định chắc câu Hán tương ứng Dhp 213; tạm để trống, không suy đoán.
 - **English:** *Dhammapada* 213, bản dịch Bhikkhu Sujato: *"Sorrow springs from attachment, fear springs from attachment; one free from attachment has no sorrow, let alone fear."*
+- **Phật Tự Thuyết:** [Ud 8.8 - Kinh Visākhā](/blog/ud8-8-kinh-visakha/): chính chuyện bà Visākhā mất đứa cháu yêu, đến gặp Đức Phật với áo tóc ướt đẫm; Ngài dạy ai có trăm người thân yêu thì có trăm sự đau khổ (Pali: https://suttacentral.net/ud8.8).
 
 ## Tra cứu trong bài
 
