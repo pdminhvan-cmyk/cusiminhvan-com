@@ -1,0 +1,102 @@
+---
+title: "Iti 10 - Kinh Liễu Tri Sân (Phật Thuyết Như Vậy, Dosa­pariññā­sutta)"
+seoTitle: "Iti 10 - Kinh Liễu Tri Sân: hiểu thấu sân hận"
+description: "Phật Thuyết Như Vậy 10: ai không thắng tri, liễu tri sân thì không thể diệt khổ; người thấy rõ sân hận thì từ bỏ, không trở lại đời này nữa."
+pubDate: 2027-02-18T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-thuyet-nhu-vay", "itivuttaka", "tap-mot-phap", "pali-tang"]
+work: "Itivuttaka (Phật Thuyết Như Vậy), Tiểu Bộ - Chương Một Pháp, Phẩm I, Dosapariññāsutta"
+heroImage: "/images/posts/iti10-hero-v1.webp"
+heroAlt: "Nữ thần cây bế con hiện ra trước người đàn ông cầm rìu dưới gốc cổ thụ - Phật Thuyết Như Vậy 10"
+faq:
+  - { q: "Iti 10 dạy gì?", a: "Ai không thắng tri, liễu tri sân thì tâm không ly tham, không thể diệt khổ; ai thắng tri, liễu tri sân thì có thể diệt được khổ đau." }
+  - { q: "Phẩm I của Phật Thuyết Như Vậy gồm những kinh nào?", a: "Mười kinh: tham, sân, si, phẫn nộ, gièm pha, mạn (khuôn từ bỏ một pháp), rồi liễu tri tất cả, liễu tri mạn, liễu tri tham, liễu tri sân." }
+  - { q: "Iti 10 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti10"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Liễu Tri Sân* (<span class="pali">Dosapariññāsutta</span>). Kinh thứ mười, kinh cuối của Phẩm I, áp khuôn liễu tri vào sân: "ai thắng liễu tri Sân, ở đây, tâm ly tham, từ bỏ, có thể diệt được khổ đau."
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** Bản Sự Kinh T765 (chưa có trên site).
+
+## Mục lục Phật Thuyết Như Vậy trên site
+
+**1. Chương Một - Một Pháp (Ekakanipāta), 27 kinh:**
+
+- Phẩm I (Iti 1-10): [Iti 1 - Kinh Tham](/blog/iti1-kinh-tham/) · [Iti 2 - Kinh Sân](/blog/iti2-kinh-san/) · [Iti 3 - Kinh Si](/blog/iti3-kinh-si/) · [Iti 4 - Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/) · [Iti 5 - Kinh Gièm Pha](/blog/iti5-kinh-giem-pha/) · [Iti 6 - Kinh Mạn](/blog/iti6-kinh-man/) · [Iti 7 - Kinh Liễu Tri Tất Cả](/blog/iti7-kinh-lieu-tri-tat-ca/) · [Iti 8 - Kinh Liễu Tri Mạn](/blog/iti8-kinh-lieu-tri-man/) · [Iti 9 - Kinh Liễu Tri Tham](/blog/iti9-kinh-lieu-tri-tham/) · **Iti 10 - Kinh Liễu Tri Sân**.
+- Phẩm II (Iti 11-20): [Iti 11 - Kinh Liễu Tri Si](/blog/iti11-kinh-lieu-tri-si/) · [Iti 12 - Kinh Liễu Tri Phẫn Nộ](/blog/iti12-kinh-lieu-tri-phan-no/) · Iti 13-20 (sắp đăng).
+- Phẩm III (Iti 21-27): sắp đăng.
+
+**2. Chương Hai - Hai Pháp (Dukanipāta), 22 kinh:**
+
+- Phẩm I (Iti 28-37): sắp đăng.
+- Phẩm II (Iti 38-49): sắp đăng.
+
+**3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
+
+- Phẩm I (Iti 50-59): sắp đăng.
+- Phẩm II (Iti 60-69): sắp đăng.
+- Phẩm III (Iti 70-79): sắp đăng.
+- Phẩm IV (Iti 80-89): sắp đăng.
+- Phẩm V (Iti 90-99): sắp đăng.
+
+**4. Chương Bốn - Bốn Pháp (Catukkanipāta), 13 kinh:**
+
+- Iti 100-112: sắp đăng.
+
+Tên chương và phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāḷi (bản dịch chỉ đánh số kinh).
+
+Phật Thuyết Như Vậy thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Tiểu Tụng](/blog/khp1-tam-quy/).
+
+## Bối cảnh
+
+Kinh thứ mười khép Phẩm I của Chương Một. Kinh là cặp của [Kinh Sân](/blog/iti2-kinh-san/) (Iti 2), cùng bài kệ nhưng văn xuôi theo khuôn liễu tri của [Iti 7](/blog/iti7-kinh-lieu-tri-tat-ca/). Bản Pāḷi kết phẩm bằng tên phẩm, <span class="pali">Pāṭibhogavagga</span> (phẩm bảo đảm), theo câu Ta bảo đảm lặp lại trong sáu kinh đầu.
+
+Phật Thuyết Như Vậy (<span class="pali">Itivuttaka</span>, cũng gọi Như Thị Thuyết) là tập thứ tư của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 112 kinh chia bốn chương theo số pháp: một, hai, ba, bốn.
+
+## Nguyên văn
+
+Toàn bộ kinh, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Kinh Liễu Tri Sân - Iti 10 (Dosapariññāsutta)</div><div class="kinh-body">
+<p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Dosaṁ, bhikkhave, anabhijānaṁ aparijānaṁ tattha cittaṁ avirājayaṁ appajahaṁ abhabbo dukkhakkhayāya.<br/>Dosañca kho, bhikkhave, abhijānaṁ parijānaṁ tattha cittaṁ virājayaṁ pajahaṁ bhabbo dukkhakkhayāyā”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Yena dosena duṭṭhāse, sattā gacchanti duggatiṁ;<br/>Taṁ dosaṁ sammadaññāya, pajahanti vipassino;<br/>Pahāya na punāyanti, imaṁ lokaṁ kudācanan”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Dasamaṁ.<br/>Pāṭibhogavaggo paṭhamo.</p>
+<p class="viet">Ðiều này đã được Thế Tôn nói đến, đã được bậc A-la-hán nói đến, và tôi đã được nghe:</p>
+<p class="viet">Này các Tỷ-kheo, ai không thắng tri không liễu tri Sân, ở đây tâm không ly tham, không từ bỏ, không có thể diệt trừ khổ đau. Này các Tỷ-kheo, ai thắng liễu tri Sân, ở đây, tâm ly tham, từ bỏ, có thể diệt được khổ đau.</p>
+<p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này đã được nói đến.</p>
+<p class="viet"><em>Với sân bị sân hận,<br/>Chúng sanh đi ác thú,<br/>Bậc thiền quán, chánh trí<br/>Từ bỏ sân hận ấy,<br/>Từ bỏ, không bao giờ<br/>Trở lại tại đời này.</em></p>
+<p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti10/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti10/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Thắng tri, liễu tri sân.** Văn xuôi có hai vế đối nhau như [Iti 7](/blog/iti7-kinh-lieu-tri-tat-ca/): ai không thắng tri, không [liễu tri](/tra-cuu/parinna/) thì tâm không ly tham, không thể diệt khổ; ai thắng tri, liễu tri thì "có thể diệt được khổ đau".
+
+**Bài kệ.** Kệ: "Với sân bị sân hận, / Chúng sanh đi ác thú," người thấy rõ thì "Từ bỏ sân hận ấy" và không trở lại đời này.
+
+**Kết phẩm.** Bản Pāḷi có bài tóm lược (<span class="pali">uddāna</span>) liệt kê mười kinh của phẩm: tham, sân, si, phẫn nộ, gièm pha, mạn, tất cả, rồi mạn, tham, sân lần nữa.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">Dosaṁ, bhikkhave, anabhijānaṁ aparijānaṁ</span>; bản Việt "ai không thắng tri không liễu tri Sân". Sát nghĩa; <span class="pali">dosa</span> là sân.
+- Pāḷi <span class="pali">Dosañca kho, bhikkhave, abhijānaṁ parijānaṁ</span>; bản Việt "ai thắng liễu tri Sân". Pāḷi đủ hai chữ thắng tri và liễu tri; bản Việt ở vế này thiếu chữ tri sau thắng.
+- Pāḷi <span class="pali">Yena dosena duṭṭhāse</span>; bản Việt "Với sân bị sân hận". <span class="pali">duṭṭha</span> là bị làm hư hỏng, bị nhiễm ác.
+
+## Ý nghĩa
+
+Sân dễ thấy hơn tham vì nó nóng và gây hại rõ ràng. Nhưng kinh không chỉ bảo đè nén sân mà bảo hiểu thấu sân: biết nó khởi từ đâu, vì sao mình bám vào nó. Xem thêm [Pháp Cú 3-4](/blog/phap-cu-3-4-no-mang-toi-no-danh-toi/) về cách oán hận được nuôi lớn bằng ý nghĩ.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
+- **Thuật ngữ:** [Sân](/tra-cuu/san/) · [Liễu tri](/tra-cuu/parinna/) · [Ly tham](/tra-cuu/ly-tham/) · [Ba ác đạo](/tra-cuu/tam-ac-dao/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/iti10/pli/ms](https://suttacentral.net/iti10/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/iti10 (T765.38).

@@ -1,0 +1,101 @@
+---
+title: "Iti 12 - Kinh Liễu Tri Phẫn Nộ (Phật Thuyết Như Vậy, Kodha­pariññā­sutta)"
+seoTitle: "Iti 12 - Kinh Liễu Tri Phẫn Nộ: hiểu thấu cơn giận"
+description: "Phật Thuyết Như Vậy 12: ai không thắng tri, liễu tri phẫn nộ thì không thể diệt khổ; người thấy rõ phẫn nộ thì từ bỏ, không trở lại đời này nữa."
+pubDate: 2027-02-20T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-thuyet-nhu-vay", "itivuttaka", "tap-mot-phap", "pali-tang"]
+work: "Itivuttaka (Phật Thuyết Như Vậy), Tiểu Bộ - Chương Một Pháp, Phẩm II, Kodhapariññāsutta"
+heroImage: "/images/posts/iti12-hero-v1.webp"
+heroAlt: "Một thiếu nữ cầm chổi quét sân dưới mái hiên ngôi nhà cột gỗ - Phật Thuyết Như Vậy 12"
+faq:
+  - { q: "Iti 12 dạy gì?", a: "Ai không thắng tri, liễu tri phẫn nộ thì không thể diệt khổ; ai thắng tri, liễu tri phẫn nộ thì tâm ly tham, từ bỏ và có thể diệt được khổ đau." }
+  - { q: "Phẫn nộ và sân trong Phật Thuyết Như Vậy khác nhau ra sao?", a: "Sân (dosa) là gốc bất thiện; phẫn nộ (kodha) là cơn giận bùng lên. Bộ kinh dành cho mỗi đề tài một kinh riêng." }
+  - { q: "Iti 12 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti12"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Liễu Tri Phẫn Nộ* (<span class="pali">Kodhapariññāsutta</span>). Kinh thứ hai của Phẩm II, áp khuôn liễu tri vào phẫn nộ: "Này các Tỷ-kheo, ai thắng tri liễu tri Phẫn nộ, ở đây tâm ly tham, từ bỏ có thể diệt được khổ đau."
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** Bản Sự Kinh T765 (chưa có trên site).
+
+## Mục lục Phật Thuyết Như Vậy trên site
+
+**1. Chương Một - Một Pháp (Ekakanipāta), 27 kinh:**
+
+- Phẩm I (Iti 1-10): [Iti 1 - Kinh Tham](/blog/iti1-kinh-tham/) · [Iti 2 - Kinh Sân](/blog/iti2-kinh-san/) · [Iti 3 - Kinh Si](/blog/iti3-kinh-si/) · [Iti 4 - Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/) · [Iti 5 - Kinh Gièm Pha](/blog/iti5-kinh-giem-pha/) · [Iti 6 - Kinh Mạn](/blog/iti6-kinh-man/) · [Iti 7 - Kinh Liễu Tri Tất Cả](/blog/iti7-kinh-lieu-tri-tat-ca/) · [Iti 8 - Kinh Liễu Tri Mạn](/blog/iti8-kinh-lieu-tri-man/) · [Iti 9 - Kinh Liễu Tri Tham](/blog/iti9-kinh-lieu-tri-tham/) · [Iti 10 - Kinh Liễu Tri Sân](/blog/iti10-kinh-lieu-tri-san/).
+- Phẩm II (Iti 11-20): [Iti 11 - Kinh Liễu Tri Si](/blog/iti11-kinh-lieu-tri-si/) · **Iti 12 - Kinh Liễu Tri Phẫn Nộ** · Iti 13-20 (sắp đăng).
+- Phẩm III (Iti 21-27): sắp đăng.
+
+**2. Chương Hai - Hai Pháp (Dukanipāta), 22 kinh:**
+
+- Phẩm I (Iti 28-37): sắp đăng.
+- Phẩm II (Iti 38-49): sắp đăng.
+
+**3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
+
+- Phẩm I (Iti 50-59): sắp đăng.
+- Phẩm II (Iti 60-69): sắp đăng.
+- Phẩm III (Iti 70-79): sắp đăng.
+- Phẩm IV (Iti 80-89): sắp đăng.
+- Phẩm V (Iti 90-99): sắp đăng.
+
+**4. Chương Bốn - Bốn Pháp (Catukkanipāta), 13 kinh:**
+
+- Iti 100-112: sắp đăng.
+
+Tên chương và phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāḷi (bản dịch chỉ đánh số kinh).
+
+Phật Thuyết Như Vậy thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Tiểu Tụng](/blog/khp1-tam-quy/).
+
+## Bối cảnh
+
+Kinh thứ hai của Phẩm II, Chương Một, cặp của [Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/) (Iti 4). Sau ba gốc tham, sân, si, loạt liễu tri chuyển sang các phiền não phụ: phẫn nộ, rồi gièm pha ở Iti 13.
+
+Phật Thuyết Như Vậy (<span class="pali">Itivuttaka</span>, cũng gọi Như Thị Thuyết) là tập thứ tư của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 112 kinh chia bốn chương theo số pháp: một, hai, ba, bốn.
+
+## Nguyên văn
+
+Toàn bộ kinh, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Kinh Liễu Tri Phẫn Nộ - Iti 12 (Kodhapariññāsutta)</div><div class="kinh-body">
+<p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Kodhaṁ, bhikkhave, anabhijānaṁ aparijānaṁ tattha cittaṁ avirājayaṁ appajahaṁ abhabbo dukkhakkhayāya.<br/>Kodhañca kho, bhikkhave, abhijānaṁ parijānaṁ tattha cittaṁ virājayaṁ pajahaṁ bhabbo dukkhakkhayāyā”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Yena kodhena kuddhāse, sattā gacchanti duggatiṁ;<br/>Taṁ kodhaṁ sammadaññāya, pajahanti vipassino;<br/>Pahāya na punāyanti, imaṁ lokaṁ kudācanan”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Dutiyaṁ.</p>
+<p class="viet">Ðiều này đã được Thế Tôn nói đến, đã được bậc A-la-hán nói đến, và tôi đã được nghe:</p>
+<p class="viet">Này các Tỷ-kheo, ai không thắng tri không liễu tri Phẫn nộ, ở đây tâm không ly tham, không từ bỏ, không có thể diệt trừ khổ đau. Này các Tỷ-kheo, ai thắng tri liễu tri Phẫn nộ, ở đây tâm ly tham, từ bỏ có thể diệt được khổ đau.</p>
+<p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
+<p class="viet"><em>Với phẫn nộ phẫn uất,<br/>Chúng sanh đi ác thú,<br/>Bậc thiền quán, chánh trí,<br/>Từ bỏ phẫn nộ ấy,<br/>Từ bỏ, không bao giờ<br/>Trở lại tại đời này.</em></p>
+<p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti12/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti12/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Thắng tri, liễu tri phẫn nộ.** Văn xuôi có hai vế đối nhau như [Iti 7](/blog/iti7-kinh-lieu-tri-tat-ca/): ai không thắng tri, không [liễu tri](/tra-cuu/parinna/) thì tâm không ly tham, không thể diệt khổ; ai thắng tri, liễu tri thì "có thể diệt được khổ đau".
+
+**Bài kệ.** Kệ: "Với phẫn nộ phẫn uất, / Chúng sanh đi ác thú," người thấy rõ thì "Từ bỏ phẫn nộ ấy".
+
+**Sân và phẫn nộ.** Sân (<span class="pali">dosa</span>) là gốc; phẫn nộ (<span class="pali">kodha</span>) là cơn giận bùng lên. Bộ kinh tách hai đề tài thành hai kinh riêng, cả ở khuôn từ bỏ lẫn khuôn liễu tri.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">Kodhaṁ, bhikkhave, anabhijānaṁ aparijānaṁ</span>; bản Việt "ai không thắng tri không liễu tri Phẫn nộ". Sát nghĩa; <span class="pali">kodha</span> là giận dữ.
+- Pāḷi <span class="pali">Yena kodhena kuddhāse</span>; bản Việt "Với phẫn nộ phẫn uất". Pāḷi lặp gốc chữ giận (<span class="pali">kodha</span>, <span class="pali">kuddha</span>); bản Việt lặp chữ phẫn.
+
+## Ý nghĩa
+
+Liễu tri phẫn nộ là nhìn thấy cơn giận trọn vẹn: lúc nó khởi, lúc nó cháy và hậu quả nó để lại. Người hiểu như vậy không cần đánh nhau với cơn giận; như [Pháp Cú 222](/blog/phap-cu-222-chan-phan-no-nhu-dung-xe-dang-lan/) ví, họ giữ được nó như người đánh xe ghìm cỗ xe đang lăn.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
+- **Thuật ngữ:** [Sân](/tra-cuu/san/) · [Liễu tri](/tra-cuu/parinna/) · [Ly tham](/tra-cuu/ly-tham/) · [Ba ác đạo](/tra-cuu/tam-ac-dao/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/iti12/pli/ms](https://suttacentral.net/iti12/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/iti12 (T765.42).
