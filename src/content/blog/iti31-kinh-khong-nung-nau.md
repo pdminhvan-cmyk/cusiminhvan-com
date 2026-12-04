@@ -1,0 +1,101 @@
+---
+title: "Iti 31 - Kinh Không Nung Nấu (Phật Thuyết Như Vậy, Atapanīya­sutta)"
+seoTitle: "Iti 31 - Kinh Không Nung Nấu: ta đã làm điều lành"
+description: "Phật Thuyết Như Vậy 31: hai pháp không làm cho nung nấu là làm điều lành và không làm điều ác; người có thiện trí tuệ sau khi thân hoại được sanh cõi trời."
+pubDate: 2027-03-11T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-thuyet-nhu-vay", "itivuttaka", "tap-hai-phap", "pali-tang"]
+work: "Itivuttaka (Phật Thuyết Như Vậy), Tiểu Bộ - Chương Hai Pháp, Phẩm I, Atapanīyasutta"
+heroImage: "/images/posts/iti31-hero-v1.webp"
+heroAlt: "Đức Phật ngồi thiền trên tòa sen tỏa hào quang, chuỗi hoa và cánh hoa bay quanh - Phật Thuyết Như Vậy 31"
+faq:
+  - { q: "Iti 31 nói hai pháp nào không làm cho nung nấu?", a: "Làm điều lành và không làm điều ác. Người ấy không bị nung nấu vì nghĩ ta đã làm điều lành, ta không làm điều ác." }
+  - { q: "Iti 31 liên hệ thế nào với Iti 30?", a: "Iti 31 là mặt ngược của Iti 30: làm ác thì bị nung nấu và đọa địa ngục, làm lành thì không nung nấu và sanh cõi trời." }
+  - { q: "Iti 31 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti31"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Không Nung Nấu* (<span class="pali">Atapanīyasutta</span>). Kinh là mặt ngược của Iti 30: người làm lành không bị nung nấu vì nghĩ "Ta đã làm điều lành".
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** Bản Sự Kinh T765 (chưa có trên site); trong bộ này còn Iti 65.
+
+## Mục lục Phật Thuyết Như Vậy trên site
+
+**1. Chương Một - Một Pháp (Ekakanipāta), 27 kinh:**
+
+- Phẩm I (Iti 1-10): [Iti 1 - Kinh Tham](/blog/iti1-kinh-tham/) · [Iti 2 - Kinh Sân](/blog/iti2-kinh-san/) · [Iti 3 - Kinh Si](/blog/iti3-kinh-si/) · [Iti 4 - Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/) · [Iti 5 - Kinh Gièm Pha](/blog/iti5-kinh-giem-pha/) · [Iti 6 - Kinh Mạn](/blog/iti6-kinh-man/) · [Iti 7 - Kinh Liễu Tri Tất Cả](/blog/iti7-kinh-lieu-tri-tat-ca/) · [Iti 8 - Kinh Liễu Tri Mạn](/blog/iti8-kinh-lieu-tri-man/) · [Iti 9 - Kinh Liễu Tri Tham](/blog/iti9-kinh-lieu-tri-tham/) · [Iti 10 - Kinh Liễu Tri Sân](/blog/iti10-kinh-lieu-tri-san/).
+- Phẩm II (Iti 11-20): [Iti 11 - Kinh Liễu Tri Si](/blog/iti11-kinh-lieu-tri-si/) · [Iti 12 - Kinh Liễu Tri Phẫn Nộ](/blog/iti12-kinh-lieu-tri-phan-no/) · [Iti 13 - Kinh Liễu Tri Gièm Pha](/blog/iti13-kinh-lieu-tri-giem-pha/) · [Iti 14 - Kinh Vô Minh Triền Cái](/blog/iti14-kinh-vo-minh-trien-cai/) · [Iti 15 - Kinh Ái Kiết Sử](/blog/iti15-kinh-ai-kiet-su/) · [Iti 16 - Kinh Hữu Học Thứ Nhất](/blog/iti16-kinh-huu-hoc-thu-nhat/) · [Iti 17 - Kinh Hữu Học Thứ Hai](/blog/iti17-kinh-huu-hoc-thu-hai/) · [Iti 18 - Kinh Phá Hòa Hợp Tăng](/blog/iti18-kinh-pha-hoa-hop-tang/) · [Iti 19 - Kinh Tăng Hòa Hợp](/blog/iti19-kinh-tang-hoa-hop/) · [Iti 20 - Kinh Tâm Ác Ý](/blog/iti20-kinh-tam-ac-y/).
+- Phẩm III (Iti 21-27): [Iti 21 - Kinh Tâm Tịnh Tín](/blog/iti21-kinh-tam-tinh-tin/) · [Iti 22 - Kinh Từ Tâm](/blog/iti22-kinh-tu-tam/) · [Iti 23 - Kinh Hai Lợi Ích](/blog/iti23-kinh-hai-loi-ich/) · [Iti 24 - Kinh Đống Xương](/blog/iti24-kinh-dong-xuong/) · [Iti 25 - Kinh Nói Láo](/blog/iti25-kinh-noi-lao/) · [Iti 26 - Kinh Bố Thí](/blog/iti26-kinh-bo-thi/) · [Iti 27 - Kinh Tu Tập Từ Tâm](/blog/iti27-kinh-tu-tap-tu-tam/).
+
+**2. Chương Hai - Hai Pháp (Dukanipāta), 22 kinh:**
+
+- Phẩm I (Iti 28-37): [Iti 28 - Kinh Sống Khổ](/blog/iti28-kinh-song-kho/) · [Iti 29 - Kinh Sống Lạc](/blog/iti29-kinh-song-lac/) · [Iti 30 - Kinh Nung Nấu](/blog/iti30-kinh-nung-nau/) · **Iti 31 - Kinh Không Nung Nấu** · [Iti 32 - Kinh Giới Thứ Nhất](/blog/iti32-kinh-gioi-thu-nhat/) · Iti 33-37 (sắp đăng).
+- Phẩm II (Iti 38-49): sắp đăng.
+
+**3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
+
+- Phẩm I (Iti 50-59): sắp đăng.
+- Phẩm II (Iti 60-69): sắp đăng.
+- Phẩm III (Iti 70-79): sắp đăng.
+- Phẩm IV (Iti 80-89): sắp đăng.
+- Phẩm V (Iti 90-99): sắp đăng.
+
+**4. Chương Bốn - Bốn Pháp (Catukkanipāta), 13 kinh:**
+
+- Iti 100-112: sắp đăng.
+
+Tên chương và phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāḷi (bản dịch chỉ đánh số kinh).
+
+Phật Thuyết Như Vậy thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Tiểu Tụng](/blog/khp1-tam-quy/).
+
+## Bối cảnh
+
+Kinh thứ tư của Phẩm I, Chương Hai Pháp, cặp của [Iti 30](/blog/iti30-kinh-nung-nau/). Theo SuttaCentral, tương đương nằm trong Bản Sự Kinh bản Hán và ở Iti 65 trong chính bộ này.
+
+Phật Thuyết Như Vậy (<span class="pali">Itivuttaka</span>, cũng gọi Như Thị Thuyết) là tập thứ tư của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 112 kinh chia bốn chương theo số pháp: một, hai, ba, bốn.
+
+## Nguyên văn
+
+Toàn bộ kinh, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Kinh Không Nung Nấu - Iti 31 (Atapanīyasutta)</div><div class="kinh-body">
+<p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Dveme, bhikkhave, dhammā atapanīyā.<br/>Katame dve?<br/>Idha, bhikkhave, ekacco katakalyāṇo hoti, katakusalo, katabhīruttāṇo, akatapāpo, akataluddo, akatakibbiso.<br/>So ‘kataṁ me kalyāṇan’tipi na tappati, ‘akataṁ me pāpan’tipi na tappati.<br/>Ime kho, bhikkhave, dve dhammā atapanīyā”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Kāyaduccaritaṁ hitvā, vacīduccaritāni ca;<br/>Manoduccaritaṁ hitvā, yañcaññaṁ dosasañhitaṁ.<br/>Akatvākusalaṁ kammaṁ, katvāna kusalaṁ bahuṁ;<br/>Kāyassa bhedā sappañño, saggaṁ so upapajjatī”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Catutthaṁ.</p>
+<p class="viet">Ðiều này đã được Thế Tôn nói đến, đã được bậc A-la-hán nói đến, và tôi đã được nghe:</p>
+<p class="viet">Này các Tỷ-kheo, có hai pháp không làm cho nung nấu. Thế nào là hai? Ở đây, này các Tỷ-kheo, có người làm điều lành, làm điều thiện, che chở người sợ hãi, không làm điều ác, không ngoan cố trong việc làm, làm điều thiện. Người ấy không bị nung nấu vì nghĩ rằng: "Ta đã làm điều lành", không bị nung nấu vì nghĩ rằng: "Ta không làm điều ác". Này các Tỷ-kheo, hai pháp này không làm cho nung nấu.</p>
+<p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
+<p class="viet"><em>Từ bỏ thân làm ác,<br/>Hay nói các lời ác,<br/>Từ bỏ ý ác hành,<br/>Hay bất cứ gì khác<br/>Có liên hệ lỗi lầm.<br/>Không làm các nghiệp ác,<br/>Làm nhiều điều thiện sự,<br/>Khi thân hoại mạng chung,<br/>Người có thiện trí tuệ,<br/>Ðược sanh lên cõi trời.</em></p>
+<p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti31/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti31/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Hai pháp không nung nấu.** "Này các Tỷ-kheo, có hai pháp không làm cho nung nấu."
+
+**Người làm lành.** Người làm điều lành, che chở người sợ hãi, không làm điều ác; người ấy không bị nung nấu vì nghĩ: "Ta không làm điều ác".
+
+**Bài kệ.** Từ bỏ ác hạnh thân, khẩu, ý, làm nhiều thiện sự; "Người có thiện trí tuệ, / Ðược sanh lên cõi trời."
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">So kataṁ me kalyāṇan’tipi na tappati</span>; bản Việt "Ta đã làm điều lành". Pāḷi: không bị nung nấu bởi ý nghĩ điều lành ta đã làm; bản Việt giữ đủ hai ý.
+- Pāḷi <span class="pali">sappañño</span>; bản Việt "Người có thiện trí tuệ". <span class="pali">sappañña</span> là người có trí tuệ, đối với <span class="pali">duppañña</span> ở Iti 30.
+
+## Ý nghĩa
+
+Kinh không hứa một niềm vui đặc biệt mà chỉ nói sự vắng mặt của nung nấu: người làm lành và không làm ác thì nhớ lại không phải giật mình. Đó là một thứ an ổn ngay đời này. [Pháp Cú 68](/blog/phap-cu-68-nghiep-lam-xong-khong-an-nan-la-tot-lanh/) nói cùng ý: nghiệp làm xong không ăn năn, hoan hỷ thọ quả, là tốt lành.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
+- **Thuật ngữ:** [Thập thiện nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/) · [Cõi trời](/tra-cuu/coi-troi/) · [Tam nghiệp](/tra-cuu/tam-nghiep/) · [Nghiệp](/tra-cuu/nghiep/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/iti31/pli/ms](https://suttacentral.net/iti31/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/iti31 (T765.66, T765.122, Iti 65).

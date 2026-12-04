@@ -31,7 +31,7 @@ draft: false
 
 **2. Chương Hai - Hai Pháp (Dukanipāta), 22 kinh:**
 
-- Phẩm I (Iti 28-37): [Iti 28 - Kinh Sống Khổ](/blog/iti28-kinh-song-kho/) · Iti 29-37 (sắp đăng).
+- Phẩm I (Iti 28-37): [Iti 28 - Kinh Sống Khổ](/blog/iti28-kinh-song-kho/) · [Iti 29 - Kinh Sống Lạc](/blog/iti29-kinh-song-lac/) · [Iti 30 - Kinh Nung Nấu](/blog/iti30-kinh-nung-nau/) · [Iti 31 - Kinh Không Nung Nấu](/blog/iti31-kinh-khong-nung-nau/) · [Iti 32 - Kinh Giới Thứ Nhất](/blog/iti32-kinh-gioi-thu-nhat/) · Iti 33-37 (sắp đăng).
 - Phẩm II (Iti 38-49): sắp đăng.
 
 **3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
