@@ -36,8 +36,8 @@ draft: false
 
 **3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
 
-- Phẩm I (Iti 50-59): [Iti 50 - Kinh Căn Bản](/blog/iti50-kinh-can-ban/) · [Iti 51 - Kinh Giới](/blog/iti51-kinh-gioi/) · [Iti 52 - Kinh Cảm Thọ Thứ Nhất](/blog/iti52-kinh-cam-tho-thu-nhat/) · [Iti 53 - Kinh Cảm Thọ Thứ Hai](/blog/iti53-kinh-cam-tho-thu-hai/) · [Iti 54 - Kinh Tầm Cầu Thứ Nhất](/blog/iti54-kinh-tam-cau-thu-nhat/) · [Iti 55 - Kinh Tầm Cầu Thứ Hai](/blog/iti55-kinh-tam-cau-thu-hai/) · [Iti 56 - Kinh Lậu Hoặc Thứ Nhất](/blog/iti56-kinh-lau-hoac-thu-nhat/) · Iti 57-59 (sắp đăng).
-- Phẩm II (Iti 60-69): sắp đăng.
+- Phẩm I (Iti 50-59): [Iti 50 - Kinh Căn Bản](/blog/iti50-kinh-can-ban/) · [Iti 51 - Kinh Giới](/blog/iti51-kinh-gioi/) · [Iti 52 - Kinh Cảm Thọ Thứ Nhất](/blog/iti52-kinh-cam-tho-thu-nhat/) · [Iti 53 - Kinh Cảm Thọ Thứ Hai](/blog/iti53-kinh-cam-tho-thu-hai/) · [Iti 54 - Kinh Tầm Cầu Thứ Nhất](/blog/iti54-kinh-tam-cau-thu-nhat/) · [Iti 55 - Kinh Tầm Cầu Thứ Hai](/blog/iti55-kinh-tam-cau-thu-hai/) · [Iti 56 - Kinh Lậu Hoặc Thứ Nhất](/blog/iti56-kinh-lau-hoac-thu-nhat/) · [Iti 57 - Kinh Lậu Hoặc Thứ Hai](/blog/iti57-kinh-lau-hoac-thu-hai/) · [Iti 58 - Kinh Khát Ái](/blog/iti58-kinh-khat-ai/) · [Iti 59 - Kinh Thế Lực Ác Ma](/blog/iti59-kinh-the-luc-ac-ma/).
+- Phẩm II (Iti 60-69): [Iti 60 - Kinh Phước Nghiệp Sự](/blog/iti60-kinh-phuoc-nghiep-su/) · Iti 61-69 (sắp đăng).
 - Phẩm III (Iti 70-79): sắp đăng.
 - Phẩm IV (Iti 80-89): sắp đăng.
 - Phẩm V (Iti 90-99): sắp đăng.
@@ -92,6 +92,8 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 Lời khuyên đừng sợ phước nhắm vào người tu nghĩ rằng làm phước chỉ dính thêm vào luân hồi. Đức Phật nhìn khác: phước là an lạc, và từ tâm là gốc của phước lớn. [Pháp Cú 224](/blog/phap-cu-224-ba-viec-lanh-den-gan-thien-gioi/) cũng kể việc lành nhỏ đưa người đến gần chư thiên.
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+- **Phật Thuyết Như Vậy:** [Iti 60 - Kinh Phước Nghiệp Sự](/blog/iti60-kinh-phuoc-nghiep-su/): SuttaCentral xếp làm kinh tương đương; bài kệ của Iti 60 về bố thí, sở hành an tịnh, từ tâm cũng có trong kinh này (Pāli: https://suttacentral.net/iti60).
 
 ## Tra cứu trong bài
 
