@@ -75,6 +75,8 @@ Kinh trả lời một nỗi lo rất thực của người tại gia: thấy m�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Phật Tự Thuyết:** [Ud 8.5 - Kinh Cunda](/blog/ud8-5-kinh-cunda/): thợ rèn Cunda cúng dường bữa ăn cuối cùng cho Đức Phật tại Pāvā; đoạn tương đương DN 16 (Pāli: https://suttacentral.net/ud8.5).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Sa-môn](/tra-cuu/sa-mon/) · [Niết Bàn](/tra-cuu/niet-ban/) · [Chánh niệm](/tra-cuu/chanh-niem/)

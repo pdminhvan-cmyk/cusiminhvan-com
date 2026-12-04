@@ -242,6 +242,8 @@ Bản **SN 35.87** **chưa được đối chiếu nguyên văn** ở đây (kh�
 
 Về mặt **bản dịch Việt** của chính MN144, có hai chỗ lệch với nguyên văn Pāḷi đã nêu trong bài: (a) **bốn ảnh dụ đau đớn** ở phần Channa tả bệnh (§5) bị lược bỏ; (b) **lỗi chữ ở câu hỏi xứ thứ sáu** (§9): "không phải tự ngã" lẽ ra là "là tự ngã".
 
+- **Phật Tự Thuyết:** [Ud 8.4 - Kinh Niết-bàn Thứ Tư](/blog/ud8-4-kinh-niet-ban-thu-tu/): cùng đoạn văn về người có nương tựa thì có dao động, được Đức Phật nói lên như lời cảm hứng về Niết-bàn (Pāli: https://suttacentral.net/ud8.4).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Tôn giả Sāriputta](/tra-cuu/sariputta/) · [Tôn giả Mahācunda](/tra-cuu/mahacunda/) · [Tôn giả Channa](/tra-cuu/channa/) · [Đức Phật](/tra-cuu/duc-phat/)
