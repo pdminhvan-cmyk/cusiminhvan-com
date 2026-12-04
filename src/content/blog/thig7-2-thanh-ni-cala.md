@@ -97,6 +97,8 @@ Câu hỏi của Ma Vương nhắm vào sự đơn độc: cạo đầu mà khô
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Phật Thuyết Như Vậy:** [Iti 24 - Kinh Đống Xương](/blog/iti24-kinh-dong-xuong/): SuttaCentral xếp làm kinh tương đương; cùng đoạn kệ thấy bốn sự thật, khổ, khổ tập khởi và con đường Thánh tám ngành dẫn đến khổ tịnh chỉ (Pali: https://suttacentral.net/iti24).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Chánh niệm](/tra-cuu/chanh-niem/) · [Sa-môn](/tra-cuu/sa-mon/) · [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/) · [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/) · [Ma vương](/tra-cuu/ma-vuong/) · [Tam Minh](/tra-cuu/tam-minh/)

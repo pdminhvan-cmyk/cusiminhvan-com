@@ -1,0 +1,103 @@
+---
+title: "Iti 24 - Kinh Đống Xương (Phật Thuyết Như Vậy, Aṭṭhi­puñja­sutta)"
+seoTitle: "Iti 24 - Kinh Đống Xương: xương một kiếp lớn như núi"
+description: "Phật Thuyết Như Vậy 24: xương của một người lưu chuyển trong một kiếp có thể chất cao như núi Vepulla; người thấy bốn sự thật luân chuyển tối đa bảy lần."
+pubDate: 2027-03-04T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-thuyet-nhu-vay", "itivuttaka", "tap-mot-phap", "pali-tang"]
+work: "Itivuttaka (Phật Thuyết Như Vậy), Tiểu Bộ - Chương Một Pháp, Phẩm III, Aṭṭhipuñjasutta"
+heroImage: "/images/posts/iti24-hero-v1.webp"
+heroAlt: "Cánh đồng hoang với xương trắng và sọ người nằm rải rác dưới hàng cây trụi lá - Phật Thuyết Như Vậy 24"
+faq:
+  - { q: "Iti 24 nói xương của một người lớn như thế nào?", a: "Xương của một người lưu chuyển trong một kiếp, nếu gom lại không hủy hoại, sẽ lớn như núi Vepulla, phía Bắc núi Linh Thứu gần Vương Xá." }
+  - { q: "Iti 24 có bài tương đương nào trên site?", a: "Theo SuttaCentral có Thig 7.2, 7.3, 13.3, 13.4 và Pháp Cú 179-196 (có bài trên site), cùng SN 15.10, SA 947 và nhiều bản khác chưa có." }
+  - { q: "Iti 24 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti24"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Đống Xương* (<span class="pali">Aṭṭhipuñjasutta</span>). Kinh đo luân hồi bằng một hình ảnh cụ thể: xương của một người trong một kiếp "như núi Vepulla này".
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** [Thig 7.2](/blog/thig7-2-thanh-ni-cala/), [Thig 7.3](/blog/thig7-3-thanh-ni-upacala/), [Thig 13.3](/blog/thig13-3-thanh-ni-capa/), [Thig 13.4](/blog/thig13-4-thanh-ni-sundari/) và Pháp Cú 179-196 (có bài); Tương Ưng Bộ 15.10, Tạp A-hàm 947, Thag 21.1, Uv 27 và các bản khác (chưa có trên site).
+
+## Mục lục Phật Thuyết Như Vậy trên site
+
+**1. Chương Một - Một Pháp (Ekakanipāta), 27 kinh:**
+
+- Phẩm I (Iti 1-10): [Iti 1 - Kinh Tham](/blog/iti1-kinh-tham/) · [Iti 2 - Kinh Sân](/blog/iti2-kinh-san/) · [Iti 3 - Kinh Si](/blog/iti3-kinh-si/) · [Iti 4 - Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/) · [Iti 5 - Kinh Gièm Pha](/blog/iti5-kinh-giem-pha/) · [Iti 6 - Kinh Mạn](/blog/iti6-kinh-man/) · [Iti 7 - Kinh Liễu Tri Tất Cả](/blog/iti7-kinh-lieu-tri-tat-ca/) · [Iti 8 - Kinh Liễu Tri Mạn](/blog/iti8-kinh-lieu-tri-man/) · [Iti 9 - Kinh Liễu Tri Tham](/blog/iti9-kinh-lieu-tri-tham/) · [Iti 10 - Kinh Liễu Tri Sân](/blog/iti10-kinh-lieu-tri-san/).
+- Phẩm II (Iti 11-20): [Iti 11 - Kinh Liễu Tri Si](/blog/iti11-kinh-lieu-tri-si/) · [Iti 12 - Kinh Liễu Tri Phẫn Nộ](/blog/iti12-kinh-lieu-tri-phan-no/) · [Iti 13 - Kinh Liễu Tri Gièm Pha](/blog/iti13-kinh-lieu-tri-giem-pha/) · [Iti 14 - Kinh Vô Minh Triền Cái](/blog/iti14-kinh-vo-minh-trien-cai/) · [Iti 15 - Kinh Ái Kiết Sử](/blog/iti15-kinh-ai-kiet-su/) · [Iti 16 - Kinh Hữu Học Thứ Nhất](/blog/iti16-kinh-huu-hoc-thu-nhat/) · [Iti 17 - Kinh Hữu Học Thứ Hai](/blog/iti17-kinh-huu-hoc-thu-hai/) · [Iti 18 - Kinh Phá Hòa Hợp Tăng](/blog/iti18-kinh-pha-hoa-hop-tang/) · [Iti 19 - Kinh Tăng Hòa Hợp](/blog/iti19-kinh-tang-hoa-hop/) · [Iti 20 - Kinh Tâm Ác Ý](/blog/iti20-kinh-tam-ac-y/).
+- Phẩm III (Iti 21-27): [Iti 21 - Kinh Tâm Tịnh Tín](/blog/iti21-kinh-tam-tinh-tin/) · [Iti 22 - Kinh Từ Tâm](/blog/iti22-kinh-tu-tam/) · [Iti 23 - Kinh Hai Lợi Ích](/blog/iti23-kinh-hai-loi-ich/) · **Iti 24 - Kinh Đống Xương** · Iti 25-27 (sắp đăng).
+
+**2. Chương Hai - Hai Pháp (Dukanipāta), 22 kinh:**
+
+- Phẩm I (Iti 28-37): sắp đăng.
+- Phẩm II (Iti 38-49): sắp đăng.
+
+**3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
+
+- Phẩm I (Iti 50-59): sắp đăng.
+- Phẩm II (Iti 60-69): sắp đăng.
+- Phẩm III (Iti 70-79): sắp đăng.
+- Phẩm IV (Iti 80-89): sắp đăng.
+- Phẩm V (Iti 90-99): sắp đăng.
+
+**4. Chương Bốn - Bốn Pháp (Catukkanipāta), 13 kinh:**
+
+- Iti 100-112: sắp đăng.
+
+Tên chương và phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāḷi (bản dịch chỉ đánh số kinh).
+
+Phật Thuyết Như Vậy thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Tiểu Tụng](/blog/khp1-tam-quy/).
+
+## Bối cảnh
+
+Kinh thứ tư của Phẩm III, Chương Một. Văn xuôi chỉ một câu, kệ dài. Đoạn kệ về bốn sự thật cũng có mặt trong [Pháp Cú 188-192](/blog/phap-cu-188-192-quy-y-tam-bao-va-tu-de-moi-la-an-on/) và trong kệ của các Trưởng lão ni [Cālā](/blog/thig7-2-thanh-ni-cala/), [Upacālā](/blog/thig7-3-thanh-ni-upacala/), [Cāpā](/blog/thig13-3-thanh-ni-capa/), [Sundarī](/blog/thig13-4-thanh-ni-sundari/).
+
+Phật Thuyết Như Vậy (<span class="pali">Itivuttaka</span>, cũng gọi Như Thị Thuyết) là tập thứ tư của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 112 kinh chia bốn chương theo số pháp: một, hai, ba, bốn.
+
+## Nguyên văn
+
+Toàn bộ kinh, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Kinh Đống Xương - Iti 24 (Aṭṭhipuñjasutta)</div><div class="kinh-body">
+<p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Ekapuggalassa, bhikkhave, kappaṁ sandhāvato saṁsarato siyā evaṁ mahā aṭṭhikaṅkalo aṭṭhipuñjo aṭṭhirāsi yathāyaṁ vepullo pabbato, sace saṁhārako assa, sambhatañca na vinasseyyā”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Ekassekena kappena, puggalassaṭṭhisañcayo;<br/>Siyā pabbatasamo rāsi, iti vuttaṁ mahesinā.<br/>So kho panāyaṁ akkhāto, vepullo pabbato mahā;<br/>Uttaro gijjhakūṭassa, magadhānaṁ giribbaje.<br/>Yato ca ariyasaccāni, sammappaññāya passati;<br/>Dukkhaṁ dukkhasamuppādaṁ, dukkhassa ca atikkamaṁ;<br/>Ariyañcaṭṭhaṅgikaṁ maggaṁ, dukkhūpasamagāminaṁ.<br/>Sa sattakkhattuṁ paramaṁ, sandhāvitvāna puggalo;<br/>Dukkhassantakaro hoti, sabbasaṁyojanakkhayā”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Catutthaṁ.</p>
+<p class="viet">Ðiều này đã được Thế Tôn nói đến, đã được bậc A-la-hán nói đến, và tôi đã được nghe:</p>
+<p class="viet">Các xương của một người, này các Tỷ-kheo, chạy dài, lưu chuyển có thể lớn như một đồi xương, một chồng xương, một đống xương, như núi Vepulla này, nếu có người thâu người lượm xương lại, gìn giữ chúng không làm chúng hủy hoại.</p>
+<p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây điều này được nói đến.</p>
+<p class="viet"><em>Chồng chất như xương người,<br/>Chỉ sống có một kiếp,<br/>Chất đống bằng hòn núi,<br/>Bậc Ðại sĩ nói vậy,<br/>Ðống xương ấy được nói,<br/>Lớn như Vepulla,<br/>Phía Bắc núi Linh Thứu,<br/>Thành núi Magadha,<br/>Người thấy bốn sự thật,<br/>Với chân chánh trí tuệ<br/>Khổ và khổ tập khởi<br/>Sẽ vượt qua đau khổ<br/>Con đường Thánh tám ngành,<br/>Dẫn đến khổ tịnh chỉ,<br/>Người ấy phải luân chuyển,<br/>Tối đa là bảy lần,<br/>Là vị đoạn tận khổ,<br/>Ðoạn diệt mọi kiết sử.</em></p>
+<p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti24/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti24/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Đống xương một kiếp.** Văn xuôi: xương của một người chạy dài, lưu chuyển trong một kiếp có thể lớn "như núi Vepulla này," nếu có người gom lại và giữ không cho hủy hoại.
+
+**Núi Vepulla.** Kệ chỉ rõ chỗ: "Phía Bắc núi Linh Thứu, / Thành núi Magadha," tức vùng Vương Xá.
+
+**Lối ra.** Người thấy bốn sự thật với chánh trí tuệ thì "Tối đa là bảy lần," rồi đoạn tận khổ, "Ðoạn diệt mọi kiết sử."
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">kappaṁ sandhāvato saṁsarato</span>; bản Việt "chạy dài, lưu chuyển". Pāḷi có chữ <span class="pali">kappa</span>, một kiếp; bản Việt văn xuôi không dịch chữ này, kệ thì có "Chỉ sống có một kiếp".
+- Pāḷi <span class="pali">aṭṭhikaṅkalo aṭṭhipuñjo aṭṭhirāsi</span>; bản Việt "một đồi xương, một chồng xương, một đống xương". Ba chữ gần nghĩa nối nhau, nhấn độ lớn.
+- Pāḷi <span class="pali">magadhānaṁ giribbaje</span>; bản Việt "Thành núi Magadha". <span class="pali">Giribbaja</span>, thành giữa vòng núi, là tên cũ của Vương Xá.
+- Pāḷi <span class="pali">Sa sattakkhattuṁ paramaṁ</span>; bản Việt "Tối đa là bảy lần". Chỉ bậc Dự lưu, tái sanh tối đa bảy lần.
+
+## Ý nghĩa
+
+Hình ảnh đống xương không nhằm gây sợ mà để đo độ dài của luân hồi bằng một thứ nhìn thấy được. Lối ra cũng cụ thể: thấy bốn sự thật thì con đường đã có giới hạn. Chính đoạn kệ này được các Trưởng lão ni nhắc lại khi kể sự giác ngộ của mình, như [Thig 13.4 - Thánh ni Sundarī](/blog/thig13-4-thanh-ni-sundari/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
+- **Thuật ngữ:** [Luân hồi](/tra-cuu/luan-hoi/) · [Kiếp](/tra-cuu/kiep/) · [Tứ diệu đế](/tra-cuu/tu-dieu-de/) · [Bát chánh đạo](/tra-cuu/bat-chanh-dao/) · [Kiết sử](/tra-cuu/kiet-su/) · [Vương Xá](/tra-cuu/rajagaha/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/iti24/pli/ms](https://suttacentral.net/iti24/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/iti24 (SN 15.10, SA 947, SA-2 340, SA-3 11, EA-2 30, T765.3, Dhp 179-196, Thig 7.2, 7.3, 13.3, 13.4, Thag 21.1, T210.22, T212.28, T213.27, Uv 27, Uv-kg 27, Divy; nhắc đến trong Ne 37, Kv 1.1).

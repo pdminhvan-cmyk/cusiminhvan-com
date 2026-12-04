@@ -86,6 +86,8 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 - **Theo SuttaCentral:** MA138 tương đương AN7.62 ([suttacentral.net/an7.62](https://suttacentral.net/an7.62)). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
+- **Phật Thuyết Như Vậy:** [Iti 22 - Kinh Từ Tâm](/blog/iti22-kinh-tu-tam/): SuttaCentral xếp làm kinh tương đương; chớ sợ công đức, bảy năm tu từ tâm và quả của bố thí, nhiếp phục, chế ngự (Pali: https://suttacentral.net/iti22).
+
 ## Tra cứu trong bài
 
 - **Khái niệm:** [Bố thí](/tra-cuu/bo-thi/) · [Phước điền](/tra-cuu/phuoc-dien/) · [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/)
