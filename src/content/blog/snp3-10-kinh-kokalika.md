@@ -118,6 +118,8 @@ Kinh nhấn mạnh sức nặng của lời phỉ báng bậc Thánh. Hai vị �
 
 - **Phật Tự Thuyết:** [Ud 4.8 - Kinh Sundarī](/blog/ud4-8-kinh-sundari/): SuttaCentral xếp làm kinh tương đương; bài kệ về người nói lời không thật đi đến địa ngục (Pāli: https://suttacentral.net/ud4.8).
 
+- **Phật Thuyết Như Vậy:** [Iti 48 - Kinh Đọa Xứ](/blog/iti48-kinh-doa-xu/): SuttaCentral xếp làm kinh tương đương; cùng câu kệ người nói lời không chơn rơi vào địa ngục (Pāḷi: https://suttacentral.net/iti48).
+
 ## Tra cứu trong bài
 
 - **Nhân vật, nơi chốn:** [Sāriputta](/tra-cuu/sariputta/) · [Moggallāna](/tra-cuu/moggallana/) · [Savatthi](/tra-cuu/savatthi/) · [Phạm Thiên](/tra-cuu/pham-thien/)
