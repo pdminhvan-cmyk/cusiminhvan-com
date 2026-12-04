@@ -1,0 +1,107 @@
+---
+title: "Iti 27 - Kinh Tu Tập Từ Tâm (Phật Thuyết Như Vậy, Mettā­bhāvanā­sutta)"
+seoTitle: "Iti 27 - Kinh Tu Tập Từ Tâm: sáng như mặt trăng"
+description: "Phật Thuyết Như Vậy 27: mọi phước nghiệp sự không bằng một phần mười sáu từ tâm giải thoát, như ánh sao không bằng ánh trăng; kinh khép Chương Một."
+pubDate: 2027-03-07T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-thuyet-nhu-vay", "itivuttaka", "tap-mot-phap", "pali-tang"]
+work: "Itivuttaka (Phật Thuyết Như Vậy), Tiểu Bộ - Chương Một Pháp, Phẩm III, Mettābhāvanāsutta"
+heroImage: "/images/posts/iti27-hero-v1.webp"
+heroAlt: "Một người nhỏ ôm chiếc bình phát sáng bay giữa núi non dưới vầng trăng tròn, phía dưới là hồ nước - Phật Thuyết Như Vậy 27"
+faq:
+  - { q: "Iti 27 so từ tâm với gì?", a: "Mọi phước nghiệp sự đưa đến sanh y đều không bằng một phần mười sáu từ tâm giải thoát, như ánh sao không bằng ánh trăng." }
+  - { q: "Iti 27 có vị trí gì trong Phật Thuyết Như Vậy?", a: "Là kinh cuối Phẩm III và cuối Chương Một Pháp (Iti 1-27). Chương Hai bắt đầu từ Iti 28." }
+  - { q: "Iti 27 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti27"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Tu Tập Từ Tâm* (<span class="pali">Mettābhāvanāsutta</span>). Kinh khép Chương Một bằng bốn ví dụ ánh sáng: "Chỉ có từ tâm giải thoát vượt qua chúng, chói sáng, bừng sáng và rực sáng."
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** Tăng Chi Bộ 8.1, Jātaka 451, Milindapañha, Peṭakopadesa, Bản Sự Kinh T765 (chưa có trên site).
+
+## Mục lục Phật Thuyết Như Vậy trên site
+
+**1. Chương Một - Một Pháp (Ekakanipāta), 27 kinh:**
+
+- Phẩm I (Iti 1-10): [Iti 1 - Kinh Tham](/blog/iti1-kinh-tham/) · [Iti 2 - Kinh Sân](/blog/iti2-kinh-san/) · [Iti 3 - Kinh Si](/blog/iti3-kinh-si/) · [Iti 4 - Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/) · [Iti 5 - Kinh Gièm Pha](/blog/iti5-kinh-giem-pha/) · [Iti 6 - Kinh Mạn](/blog/iti6-kinh-man/) · [Iti 7 - Kinh Liễu Tri Tất Cả](/blog/iti7-kinh-lieu-tri-tat-ca/) · [Iti 8 - Kinh Liễu Tri Mạn](/blog/iti8-kinh-lieu-tri-man/) · [Iti 9 - Kinh Liễu Tri Tham](/blog/iti9-kinh-lieu-tri-tham/) · [Iti 10 - Kinh Liễu Tri Sân](/blog/iti10-kinh-lieu-tri-san/).
+- Phẩm II (Iti 11-20): [Iti 11 - Kinh Liễu Tri Si](/blog/iti11-kinh-lieu-tri-si/) · [Iti 12 - Kinh Liễu Tri Phẫn Nộ](/blog/iti12-kinh-lieu-tri-phan-no/) · [Iti 13 - Kinh Liễu Tri Gièm Pha](/blog/iti13-kinh-lieu-tri-giem-pha/) · [Iti 14 - Kinh Vô Minh Triền Cái](/blog/iti14-kinh-vo-minh-trien-cai/) · [Iti 15 - Kinh Ái Kiết Sử](/blog/iti15-kinh-ai-kiet-su/) · [Iti 16 - Kinh Hữu Học Thứ Nhất](/blog/iti16-kinh-huu-hoc-thu-nhat/) · [Iti 17 - Kinh Hữu Học Thứ Hai](/blog/iti17-kinh-huu-hoc-thu-hai/) · [Iti 18 - Kinh Phá Hòa Hợp Tăng](/blog/iti18-kinh-pha-hoa-hop-tang/) · [Iti 19 - Kinh Tăng Hòa Hợp](/blog/iti19-kinh-tang-hoa-hop/) · [Iti 20 - Kinh Tâm Ác Ý](/blog/iti20-kinh-tam-ac-y/).
+- Phẩm III (Iti 21-27): [Iti 21 - Kinh Tâm Tịnh Tín](/blog/iti21-kinh-tam-tinh-tin/) · [Iti 22 - Kinh Từ Tâm](/blog/iti22-kinh-tu-tam/) · [Iti 23 - Kinh Hai Lợi Ích](/blog/iti23-kinh-hai-loi-ich/) · [Iti 24 - Kinh Đống Xương](/blog/iti24-kinh-dong-xuong/) · [Iti 25 - Kinh Nói Láo](/blog/iti25-kinh-noi-lao/) · [Iti 26 - Kinh Bố Thí](/blog/iti26-kinh-bo-thi/) · **Iti 27 - Kinh Tu Tập Từ Tâm**.
+
+**2. Chương Hai - Hai Pháp (Dukanipāta), 22 kinh:**
+
+- Phẩm I (Iti 28-37): [Iti 28 - Kinh Sống Khổ](/blog/iti28-kinh-song-kho/) · Iti 29-37 (sắp đăng).
+- Phẩm II (Iti 38-49): sắp đăng.
+
+**3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
+
+- Phẩm I (Iti 50-59): sắp đăng.
+- Phẩm II (Iti 60-69): sắp đăng.
+- Phẩm III (Iti 70-79): sắp đăng.
+- Phẩm IV (Iti 80-89): sắp đăng.
+- Phẩm V (Iti 90-99): sắp đăng.
+
+**4. Chương Bốn - Bốn Pháp (Catukkanipāta), 13 kinh:**
+
+- Iti 100-112: sắp đăng.
+
+Tên chương và phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāḷi (bản dịch chỉ đánh số kinh).
+
+Phật Thuyết Như Vậy thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Tiểu Tụng](/blog/khp1-tam-quy/).
+
+## Bối cảnh
+
+Kinh thứ bảy, kinh cuối Phẩm III và cuối Chương Một (27 kinh). Kinh nối với [Iti 22](/blog/iti22-kinh-tu-tam/): Iti 22 kể quả của từ tâm, Iti 27 so từ tâm với mọi phước khác.
+
+Phật Thuyết Như Vậy (<span class="pali">Itivuttaka</span>, cũng gọi Như Thị Thuyết) là tập thứ tư của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 112 kinh chia bốn chương theo số pháp: một, hai, ba, bốn.
+
+## Nguyên văn
+
+Toàn bộ kinh, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Kinh Tu Tập Từ Tâm - Iti 27 (Mettābhāvanāsutta)</div><div class="kinh-body">
+<p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Yāni kānici, bhikkhave, opadhikāni puññakiriyavatthūni sabbāni tāni mettāya cetovimuttiyā kalaṁ nāgghanti soḷasiṁ.<br/>Mettāyeva tāni cetovimutti adhiggahetvā bhāsate ca tapate ca virocati ca.<br/>Seyyathāpi, bhikkhave, yā kāci tārakarūpānaṁ pabhā sabbā tā candiyā pabhāya kalaṁ nāgghanti soḷasiṁ, candapabhāyeva tā adhiggahetvā bhāsate ca tapate ca virocati ca; evamevaṁ kho, bhikkhave, yāni kānici opadhikāni puññakiriyavatthūni sabbāni tāni mettāya cetovimuttiyā kalaṁ nāgghanti soḷasiṁ, mettāyeva tāni cetovimutti adhiggahetvā bhāsate ca tapate ca virocati ca.<br/>Seyyathāpi, bhikkhave, vassānaṁ pacchime māse saradasamaye viddhe vigatavalāhake deve ādicco nabhaṁ abbhussakkamāno sabbaṁ ākāsagataṁ tamagataṁ abhivihacca bhāsate ca tapate ca virocati ca; evamevaṁ kho, bhikkhave, yāni kānici opadhikāni puññakiriyavatthūni sabbāni tāni mettāya cetovimuttiyā kalaṁ nāgghanti soḷasiṁ, mettāyeva tāni cetovimutti adhiggahetvā bhāsate ca tapate ca virocati ca.<br/>Seyyathāpi, bhikkhave, rattiyā paccūsasamayaṁ osadhitārakā bhāsate ca tapate ca virocati ca; evamevaṁ kho, bhikkhave, yāni kānici opadhikāni puññakiriyavatthūni sabbāni tāni mettāya cetovimuttiyā kalaṁ nāgghanti soḷasiṁ, mettāyeva tāni cetovimutti adhiggahetvā bhāsate ca tapate ca virocati cā”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Yo ca mettaṁ bhāvayati, appamāṇaṁ paṭissato;<br/>Tanū saṁyojanā honti, passato upadhikkhayaṁ.<br/>Ekampi ce pāṇamaduṭṭhacitto,<br/>Mettāyati kusalo tena hoti;<br/>Sabbe ca pāṇe manasānukampaṁ,<br/>Pahūtamariyo pakaroti puññaṁ.<br/>Ye sattasaṇḍaṁ pathaviṁ vijitvā,<br/>Rājisayo yajamānānupariyagā;<br/>Assamedhaṁ purisamedhaṁ,<br/>Sammāpāsaṁ vājapeyyaṁ niraggaḷaṁ.<br/>Mettassa cittassa subhāvitassa,<br/>Kalampi te nānubhavanti soḷasiṁ;<br/>Candappabhā tāragaṇāva sabbe.<br/>Yo na hanti na ghāteti, na jināti na jāpaye;<br/>Mettaṁso sabbabhūtesu, veraṁ tassa na kenacī”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Sattamaṁ.<br/>Tatiyo vaggo.</p>
+<p class="viet">Ðiều này đã được Thế Tôn nói đến, đã được bậc A-la-hán nói đến, và tôi đã được nghe:</p>
+<p class="viet">Này các Tỷ-kheo, phàm có những phước nghiệp sự nào đưa đến sanh y, tất cả những nghiệp sự ấy không bằng một phần mười sáu từ tâm giải thoát. Chỉ có từ tâm giải thoát vượt qua chúng những nghiệp sự ấy, chói sáng, bừng sáng và rực sáng.</p>
+<p class="viet">Này các Tỷ-kheo, ví như ánh sáng của chùm sao, tất cả ánh sáng ấy không bằng một phần mười sáu ánh sáng của mặt trăng. Ánh sáng của mặt trăng vượt quả ánh sáng của chùm sao chói sáng, bừng sáng, và rực sáng. Cũng vậy, này các Tỷ-kheo, phàm có những nghiệp vụ đưa đến sanh y, tất cả những nghiệp vụ ấy không bằng một phần mười sáu từ tâm giải thoát. Chỉ có từ tâm giải thoát, vượt qua chúng, chói sáng, bừng sáng và rực sáng.</p>
+<p class="viet">Này các Tỷ-kheo, ví như vào tháng cuối mùa mưa, vào mùa thu, trên bầu trời thanh tịnh, các mây được quét sạch, mặt trời mọc lên trên bầu trời, phá tan mọi tối tăm ở hư không, chói sáng, bừng sáng và rực sáng. Cũng vậy này các Tỷ-kheo, phàm có những nghiệp vụ đưa đến sanh y, tất cả những nghiệp vụ ấy không bằng một phần mười sáu từ tâm giải thoát. Chỉ có từ tâm giải thoát, vượt qua chúng, chói sáng, bừng sáng và rực sáng.</p>
+<p class="viet">Ví như này các Tỷ-kheo, vào tháng cuối mùa mưa, vào tiết mùa thu, khi hư không mở rộng không có mây mù, mặt trời vươn thẳng lên trời không, quét sạch mọi tối tăm trên trời, chói sáng, bừng sáng và rực sáng. Cũng vậy, này các Tỷ-kheo, phàm có những nghiệp vụ nào đưa đến sanh y, tất cả những nghiệp vụ ấy không bằng một phần mười sáu từ tâm giải thoát. Chỉ có từ tâm giải thoát vượt qua chúng, chói sáng, bừng sáng và rực sáng.</p>
+<p class="viet">Ví như này các Tỷ-kheo, khi đêm đã gần tàn, sao mai chói sáng, bừng sáng và rực sáng. Cũng vậy này các Tỷ-kheo, phàm có những nghiệp vụ nào đưa đến sanh y, tất cả những nghiệp vụ ấy không bằng một phần mười sáu từ tâm giải thoát. Chỉ có từ tâm giải thoát vượt qua chúng, chói sáng, bừng sáng và rực sáng.</p>
+<p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này đã được nói đến.</p>
+<p class="viet"><em>Ai tu tập từ tâm,<br/>Không phóng dật chánh niệm,<br/>Các kiết sử giảm thiểu,<br/>Nhờ thấy sanh y diệt.<br/>Nếu tâm không độc ác,<br/>Ðối với một hữu tình,<br/>Với từ tâm như vậy,<br/>Vị ấy là bậc Thiện,<br/>Với tâm tư từ mẫn,<br/>Ðối tất cả hữu tình,<br/>Bậc Thánh tự tác thành,<br/>Công đức thật vô lượng.<br/>Ai chiến thắng quả đất,<br/>Ðầy dẫy những hữu tình,<br/>Bậc vua chúa chơn chánh,<br/>Như các vị tiên nhân,<br/>Tổ chức khắp mọi nơi,<br/>Ðủ các loại tế đàn,<br/>Lễ tế đàn với ngựa,<br/>Lễ tế đàn với người,<br/>Quăng cọc, rượu chiến thắng,<br/>Lễ chốt cửa dẹp lại,<br/>Họ không tác thành được<br/>Một phần thứ mười sáu,<br/>Với người khéo tu tập,<br/>Tâm ý thật từ mẫn,<br/>Như ánh sáng mặt trăng,<br/>Thắng sáng mọi vì sao,<br/>Ai không có giết hại,<br/>Không khiến người giết hại,<br/>Không có chinh phục người,<br/>Không khiến người chinh phục,<br/>Với tâm tư từ mẫn,<br/>Ðối với mọi chúng sanh,<br/>Vị ấy không hận thù,<br/>Ðối với bất cứ ai.</em></p>
+<p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti27/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti27/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Một phần mười sáu.** Mọi phước nghiệp sự đưa đến sanh y "không bằng một phần mười sáu từ tâm giải thoát."
+
+**Bốn ví dụ ánh sáng.** Ánh sao so với ánh trăng; mặt trời mùa thu sau mùa mưa (hai lần); sao mai lúc đêm gần tàn.
+
+**Bài kệ.** Kệ dài: tế đàn ngựa, tế đàn người của các vua không bằng một phần mười sáu tâm từ khéo tu, "Như ánh sáng mặt trăng, / Thắng sáng mọi vì sao".
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">opadhikāni puññakiriyavatthūni</span>; bản Việt "phước nghiệp sự nào đưa đến sanh y". <span class="pali">upadhi</span> là sanh y, chỗ bám của tái sanh.
+- Pāḷi <span class="pali">kalaṁ nāgghanti soḷasiṁ</span>; bản Việt "không bằng một phần mười sáu". Thành ngữ chỉ sự kém xa.
+- Pāḷi <span class="pali">ādicco nabhaṁ abbhussakkamāno</span>; bản Việt "vào tháng cuối mùa mưa, vào mùa thu". Pāḷi chỉ có một ví dụ mặt trời mùa thu; bản Việt có hai đoạn gần như lặp lại ví dụ này, có lẽ do hai bản dịch của cùng đoạn được gộp.
+- Pāḷi <span class="pali">Assamedhaṁ purisamedhaṁ</span>; bản Việt "Lễ tế đàn với ngựa, / Lễ tế đàn với người". Các tế lễ lớn của Bà-la-môn.
+
+## Ý nghĩa
+
+Từ tâm ở đây không phải cảm xúc dễ chịu mà là một giải thoát của tâm. Kinh khép Chương Một bằng câu kệ "Vị ấy không hận thù, / Ðối với bất cứ ai." [Pháp Cú 382](/blog/phap-cu-382-nhu-trang-thoat-khoi-may/) cũng dùng hình ảnh mặt trăng thoát mây cho vị Tỷ-kheo chuyên tâm.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
+- **Thuật ngữ:** [Từ](/tra-cuu/tu-metta/) · [Tứ vô lượng tâm](/tra-cuu/tu-vo-luong-tam/) · [Công đức](/tra-cuu/cong-duc/) · [Kiết sử](/tra-cuu/kiet-su/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/iti27/pli/ms](https://suttacentral.net/iti27/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/iti27 (AN 8.1, Ja 451, Mil 7.6.2, Pe 3, T765.50).

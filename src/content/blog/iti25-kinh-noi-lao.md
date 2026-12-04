@@ -1,0 +1,102 @@
+---
+title: "Iti 25 - Kinh Nói Láo (Phật Thuyết Như Vậy, Musā­vāda­sutta)"
+seoTitle: "Iti 25 - Kinh Nói Láo: vi phạm một pháp"
+description: "Phật Thuyết Như Vậy 25: ai đã vi phạm một pháp là rõ biết mà nói láo thì không có ác nghiệp nào người ấy không làm được, vì đã không kể đến đời sau."
+pubDate: 2027-03-05T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-thuyet-nhu-vay", "itivuttaka", "tap-mot-phap", "pali-tang"]
+work: "Itivuttaka (Phật Thuyết Như Vậy), Tiểu Bộ - Chương Một Pháp, Phẩm III, Musāvādasutta"
+heroImage: "/images/posts/iti25-hero-v1.webp"
+heroAlt: "Một thiếu nữ áo dài đi trên sân đá nứt nẻ trước ngôi chùa, các vị sư đứng nhìn - Phật Thuyết Như Vậy 25"
+faq:
+  - { q: "Iti 25 nói vi phạm pháp nào thì không ác nào không làm?", a: "Rõ biết mà nói láo (sampajānamusāvāda). Người đã cố ý nói dối thì không kể đến đời sau, không có việc ác nào không làm." }
+  - { q: "Iti 25 có kinh tương đương trên site không?", a: "Có. Bài kệ tương đương Pháp Cú 176 (đã có trên site); ngoài ra có Udānavarga 9 và Bản Sự Kinh T765." }
+  - { q: "Iti 25 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti25"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Nói Láo* (<span class="pali">Musāvādasutta</span>). Kinh ngắn, chỉ một pháp: "Này các Tỷ-kheo, tức là rõ biết mà nói láo."
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** [Pháp Cú 176](/blog/phap-cu-176-noi-doi-bac-doi-sau-khong-ac-nao-khong-dam/) (Dhp 167-178, có bài); Udānavarga 9, Pháp Cú Gandhari/Patna và Bản Sự Kinh T765 (chưa có trên site).
+
+## Mục lục Phật Thuyết Như Vậy trên site
+
+**1. Chương Một - Một Pháp (Ekakanipāta), 27 kinh:**
+
+- Phẩm I (Iti 1-10): [Iti 1 - Kinh Tham](/blog/iti1-kinh-tham/) · [Iti 2 - Kinh Sân](/blog/iti2-kinh-san/) · [Iti 3 - Kinh Si](/blog/iti3-kinh-si/) · [Iti 4 - Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/) · [Iti 5 - Kinh Gièm Pha](/blog/iti5-kinh-giem-pha/) · [Iti 6 - Kinh Mạn](/blog/iti6-kinh-man/) · [Iti 7 - Kinh Liễu Tri Tất Cả](/blog/iti7-kinh-lieu-tri-tat-ca/) · [Iti 8 - Kinh Liễu Tri Mạn](/blog/iti8-kinh-lieu-tri-man/) · [Iti 9 - Kinh Liễu Tri Tham](/blog/iti9-kinh-lieu-tri-tham/) · [Iti 10 - Kinh Liễu Tri Sân](/blog/iti10-kinh-lieu-tri-san/).
+- Phẩm II (Iti 11-20): [Iti 11 - Kinh Liễu Tri Si](/blog/iti11-kinh-lieu-tri-si/) · [Iti 12 - Kinh Liễu Tri Phẫn Nộ](/blog/iti12-kinh-lieu-tri-phan-no/) · [Iti 13 - Kinh Liễu Tri Gièm Pha](/blog/iti13-kinh-lieu-tri-giem-pha/) · [Iti 14 - Kinh Vô Minh Triền Cái](/blog/iti14-kinh-vo-minh-trien-cai/) · [Iti 15 - Kinh Ái Kiết Sử](/blog/iti15-kinh-ai-kiet-su/) · [Iti 16 - Kinh Hữu Học Thứ Nhất](/blog/iti16-kinh-huu-hoc-thu-nhat/) · [Iti 17 - Kinh Hữu Học Thứ Hai](/blog/iti17-kinh-huu-hoc-thu-hai/) · [Iti 18 - Kinh Phá Hòa Hợp Tăng](/blog/iti18-kinh-pha-hoa-hop-tang/) · [Iti 19 - Kinh Tăng Hòa Hợp](/blog/iti19-kinh-tang-hoa-hop/) · [Iti 20 - Kinh Tâm Ác Ý](/blog/iti20-kinh-tam-ac-y/).
+- Phẩm III (Iti 21-27): [Iti 21 - Kinh Tâm Tịnh Tín](/blog/iti21-kinh-tam-tinh-tin/) · [Iti 22 - Kinh Từ Tâm](/blog/iti22-kinh-tu-tam/) · [Iti 23 - Kinh Hai Lợi Ích](/blog/iti23-kinh-hai-loi-ich/) · [Iti 24 - Kinh Đống Xương](/blog/iti24-kinh-dong-xuong/) · **Iti 25 - Kinh Nói Láo** · [Iti 26 - Kinh Bố Thí](/blog/iti26-kinh-bo-thi/) · [Iti 27 - Kinh Tu Tập Từ Tâm](/blog/iti27-kinh-tu-tap-tu-tam/).
+
+**2. Chương Hai - Hai Pháp (Dukanipāta), 22 kinh:**
+
+- Phẩm I (Iti 28-37): [Iti 28 - Kinh Sống Khổ](/blog/iti28-kinh-song-kho/) · Iti 29-37 (sắp đăng).
+- Phẩm II (Iti 38-49): sắp đăng.
+
+**3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
+
+- Phẩm I (Iti 50-59): sắp đăng.
+- Phẩm II (Iti 60-69): sắp đăng.
+- Phẩm III (Iti 70-79): sắp đăng.
+- Phẩm IV (Iti 80-89): sắp đăng.
+- Phẩm V (Iti 90-99): sắp đăng.
+
+**4. Chương Bốn - Bốn Pháp (Catukkanipāta), 13 kinh:**
+
+- Iti 100-112: sắp đăng.
+
+Tên chương và phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāḷi (bản dịch chỉ đánh số kinh).
+
+Phật Thuyết Như Vậy thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Tiểu Tụng](/blog/khp1-tam-quy/).
+
+## Bối cảnh
+
+Kinh thứ năm của Phẩm III, Chương Một. Bài kệ của kinh gần như trùng với [Pháp Cú 176](/blog/phap-cu-176-noi-doi-bac-doi-sau-khong-ac-nao-khong-dam/), bài kệ mà theo truyện tích gắn với việc cô Ciñcā vu khống Đức Phật.
+
+Phật Thuyết Như Vậy (<span class="pali">Itivuttaka</span>, cũng gọi Như Thị Thuyết) là tập thứ tư của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 112 kinh chia bốn chương theo số pháp: một, hai, ba, bốn.
+
+## Nguyên văn
+
+Toàn bộ kinh, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Kinh Nói Láo - Iti 25 (Musāvādasutta)</div><div class="kinh-body">
+<p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Ekadhammaṁ atītassa, bhikkhave, purisapuggalassa nāhaṁ tassa kiñci pāpakammaṁ akaraṇīyanti vadāmi.<br/>Katamaṁ ekadhammaṁ?<br/>Yadidaṁ, bhikkhave, sampajānamusāvādo”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Ekadhammaṁ atītassa, musāvādissa jantuno;<br/>Vitiṇṇaparalokassa, natthi pāpaṁ akāriyan”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Pañcamaṁ.</p>
+<p class="viet">Ðiều này đã được Thế Tôn nói đến, đã được bậc A-la-hán nói đến, và tôi đã được nghe.</p>
+<p class="viet">Phàm một người nào đã vi phạm một pháp, Ta nói rằng không có ác nghiệp nào vị ấy không làm được. Thế nào là một pháp? Này các Tỷ-kheo, tức là rõ biết mà nói láo.</p>
+<p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
+<p class="viet"><em>Người nào đã nói láo,<br/>Là vi phạm một pháp,<br/>Không kể đến đời sau,<br/>Không ác gì không làm.</em></p>
+<p class="viet">Ý nghĩa này được Thế Tôn nói đến, và tôi đã được nghe.</p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti25/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti25/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Một pháp.** Văn xuôi: ai đã vi phạm một pháp thì Đức Phật nói "không có ác nghiệp nào vị ấy không làm được."
+
+**Pháp ấy là gì.** "Thế nào là một pháp? Này các Tỷ-kheo, tức là rõ biết mà nói láo."
+
+**Bài kệ.** Kệ bốn câu: người nói láo "Không kể đến đời sau, / Không ác gì không làm."
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">sampajānamusāvādo</span>; bản Việt "rõ biết mà nói láo". <span class="pali">sampajāna</span> là biết rõ, cố ý; <span class="pali">musāvāda</span> là lời dối.
+- Pāḷi <span class="pali">Ekadhammaṁ atītassa</span>; bản Việt "Là vi phạm một pháp". <span class="pali">atīta</span> nghĩa đen là đã vượt qua, ở đây là đã vượt rào một pháp.
+- Pāḷi <span class="pali">Vitiṇṇaparalokassa</span>; bản Việt "Không kể đến đời sau". <span class="pali">vitiṇṇa</span> là đã bỏ, đã quăng; người ấy đã gạt bỏ đời sau.
+
+## Ý nghĩa
+
+Kinh không nói nói láo là tội nặng nhất mà nói nó mở cửa: ai đã chịu nói dối có chủ ý thì không còn hàng rào nào giữ lại các việc ác khác. Vì vậy trong [năm giới](/tra-cuu/ngu-gioi/), giới không nói dối giữ vai trò canh cửa cho các giới kia.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
+- **Thuật ngữ:** [Bất vọng ngữ](/tra-cuu/bat-vong-ngu/) · [Chánh ngữ](/tra-cuu/chanh-ngu/) · [Ngũ giới](/tra-cuu/ngu-gioi/) · [Nghiệp](/tra-cuu/nghiep/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/iti25/pli/ms](https://suttacentral.net/iti25/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/iti25 (Dhp 167-178, PDhp 278-305, T210.21, T212.10, T213.9, Uv 9, Uv-kg 9, Uvs 9, T765.56).
