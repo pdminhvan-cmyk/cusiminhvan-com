@@ -1,0 +1,103 @@
+---
+title: "Iti 14 - Kinh Vô Minh Triền Cái (Phật Thuyết Như Vậy, Avijjā­nīvaraṇa­sutta)"
+seoTitle: "Iti 14 - Kinh Vô Minh Triền Cái: màn che dài nhất"
+description: "Phật Thuyết Như Vậy 14: không có triền cái nào khác khiến chúng sanh lưu chuyển lâu dài như vô minh; ai đoạn si, đâm thủng khối u ám thì hết lưu chuyển."
+pubDate: 2027-02-22T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-thuyet-nhu-vay", "itivuttaka", "tap-mot-phap", "pali-tang"]
+work: "Itivuttaka (Phật Thuyết Như Vậy), Tiểu Bộ - Chương Một Pháp, Phẩm II, Avijjānīvaraṇasutta"
+heroImage: "/images/posts/iti14-hero-v1.webp"
+heroAlt: "Một người đội mũ miện đứng nơi khung cửa vòm, nhìn ra thành phố chìm trong đêm tối - Phật Thuyết Như Vậy 14"
+faq:
+  - { q: "Iti 14 nói triền cái nào là nặng nhất?", a: "Vô minh. Đức Phật nói Ngài không thấy triền cái nào khác khiến chúng sanh lưu chuyển lâu dài như vô minh triền cái." }
+  - { q: "Iti 14 có kinh tương đương không?", a: "Theo SuttaCentral có MA141 (đã có trên site), SN 3.17, SN 45.141-148, SA 1239, T765.1 và SF100." }
+  - { q: "Iti 14 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti14"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Vô Minh Triền Cái* (<span class="pali">Avijjānīvaraṇasutta</span>). Kinh mở khuôn mới: Đức Phật không thấy một pháp nào khác có sức như vậy. Pháp ấy là vô minh: "Này các Tỷ-kheo, bị bao trùm bởi Vô minh triền cái, chúng sanh trong một thời gian dài chạy dài, lưu chuyển."
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** [MA141 - Kinh Dụ](/blog/ma141-kinh-du-du-kinh/) (Trung A-hàm), Tương Ưng Bộ 3.17, 45.141-148 (chưa có trên site), Tạp A-hàm 1239, Biệt dịch Tạp A-hàm 2.66, Bản Sự Kinh T765, SF100 (chưa có trên site).
+
+## Mục lục Phật Thuyết Như Vậy trên site
+
+**1. Chương Một - Một Pháp (Ekakanipāta), 27 kinh:**
+
+- Phẩm I (Iti 1-10): [Iti 1 - Kinh Tham](/blog/iti1-kinh-tham/) · [Iti 2 - Kinh Sân](/blog/iti2-kinh-san/) · [Iti 3 - Kinh Si](/blog/iti3-kinh-si/) · [Iti 4 - Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/) · [Iti 5 - Kinh Gièm Pha](/blog/iti5-kinh-giem-pha/) · [Iti 6 - Kinh Mạn](/blog/iti6-kinh-man/) · [Iti 7 - Kinh Liễu Tri Tất Cả](/blog/iti7-kinh-lieu-tri-tat-ca/) · [Iti 8 - Kinh Liễu Tri Mạn](/blog/iti8-kinh-lieu-tri-man/) · [Iti 9 - Kinh Liễu Tri Tham](/blog/iti9-kinh-lieu-tri-tham/) · [Iti 10 - Kinh Liễu Tri Sân](/blog/iti10-kinh-lieu-tri-san/).
+- Phẩm II (Iti 11-20): [Iti 11 - Kinh Liễu Tri Si](/blog/iti11-kinh-lieu-tri-si/) · [Iti 12 - Kinh Liễu Tri Phẫn Nộ](/blog/iti12-kinh-lieu-tri-phan-no/) · [Iti 13 - Kinh Liễu Tri Gièm Pha](/blog/iti13-kinh-lieu-tri-giem-pha/) · **Iti 14 - Kinh Vô Minh Triền Cái** · [Iti 15 - Kinh Ái Kiết Sử](/blog/iti15-kinh-ai-kiet-su/) · [Iti 16 - Kinh Hữu Học Thứ Nhất](/blog/iti16-kinh-huu-hoc-thu-nhat/) · Iti 17-20 (sắp đăng).
+- Phẩm III (Iti 21-27): sắp đăng.
+
+**2. Chương Hai - Hai Pháp (Dukanipāta), 22 kinh:**
+
+- Phẩm I (Iti 28-37): sắp đăng.
+- Phẩm II (Iti 38-49): sắp đăng.
+
+**3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
+
+- Phẩm I (Iti 50-59): sắp đăng.
+- Phẩm II (Iti 60-69): sắp đăng.
+- Phẩm III (Iti 70-79): sắp đăng.
+- Phẩm IV (Iti 80-89): sắp đăng.
+- Phẩm V (Iti 90-99): sắp đăng.
+
+**4. Chương Bốn - Bốn Pháp (Catukkanipāta), 13 kinh:**
+
+- Iti 100-112: sắp đăng.
+
+Tên chương và phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāḷi (bản dịch chỉ đánh số kinh).
+
+Phật Thuyết Như Vậy thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Tiểu Tụng](/blog/khp1-tam-quy/).
+
+## Bối cảnh
+
+Kinh thứ tư của Phẩm II, Chương Một. Kinh đổi sang khuôn mới: Đức Phật nói Ngài không thấy một pháp nào khác có sức như pháp được nêu. Theo SuttaCentral, kinh tương đương gần nhất trên site là [MA141 - Kinh Dụ](/blog/ma141-kinh-du-du-kinh/) trong Trung A-hàm, cùng ý một pháp bao trùm các pháp khác.
+
+Phật Thuyết Như Vậy (<span class="pali">Itivuttaka</span>, cũng gọi Như Thị Thuyết) là tập thứ tư của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 112 kinh chia bốn chương theo số pháp: một, hai, ba, bốn.
+
+## Nguyên văn
+
+Toàn bộ kinh, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Kinh Vô Minh Triền Cái - Iti 14 (Avijjānīvaraṇasutta)</div><div class="kinh-body">
+<p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Nāhaṁ, bhikkhave, aññaṁ ekanīvaraṇampi samanupassāmi yena nīvaraṇena nivutā pajā dīgharattaṁ sandhāvanti saṁsaranti yathayidaṁ, bhikkhave, avijjānīvaraṇaṁ.<br/>Avijjānīvaraṇena hi, bhikkhave, nivutā pajā dīgharattaṁ sandhāvanti saṁsarantī”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Natthañño ekadhammopi, yenevaṁ nivutā pajā;<br/>Saṁsaranti ahorattaṁ, yathā mohena āvutā.<br/>Ye ca mohaṁ pahantvāna, tamokhandhaṁ padālayuṁ;<br/>Na te puna saṁsaranti, hetu tesaṁ na vijjatī”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Catutthaṁ.</p>
+<p class="viet">Ðiều này được Thế Tôn nói đến, đã được bậc A-la-hán nói đến, và tôi đã được nghe:</p>
+<p class="viet">Này các Tỷ-kheo, Ta không thấy một triền cái nào khác, do bị bao trùm bởi triền cái ấy, chúng sanh trong một thời gian dài, lưu chuyển. Này các Tỷ-kheo, tức là Vô minh triền cái. Này các Tỷ-kheo, bị bao trùm bởi Vô minh triền cái, chúng sanh trong một thời gian dài chạy dài, lưu chuyển.</p>
+<p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này đã được nói đến.</p>
+<p class="viet"><em>Không có một pháp khác,<br/>Quần sanh bị bao phủ,<br/>Ngày đêm chạy lưu chuyển,<br/>Như bao phủ bởi si<br/>Và ai đoạn diệt si,<br/>Ðâm thủng khối u ám,<br/>Họ không lưu chuyển nữa,<br/>Trong họ, nhân không còn.</em></p>
+<p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti14/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti14/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Một triền cái duy nhất.** Văn xuôi: "Này các Tỷ-kheo, Ta không thấy một triền cái nào khác," khiến chúng sanh lưu chuyển lâu dài như vậy, "tức là Vô minh triền cái".
+
+**Khổ kệ thứ nhất.** Kệ lặp lại ý văn xuôi, gọi vô minh bằng chữ si: "Quần sanh bị bao phủ," ngày đêm lưu chuyển.
+
+**Khổ kệ thứ hai.** Người đã đoạn diệt si thì không lưu chuyển nữa: "Trong họ, nhân không còn."
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">Nāhaṁ, bhikkhave, aññaṁ ekanīvaraṇampi samanupassāmi</span>; bản Việt "Ta không thấy một triền cái nào khác". Sát nghĩa; <span class="pali">nīvaraṇa</span> là triền cái, cái che lấp.
+- Pāḷi <span class="pali">sandhāvanti saṁsaranti</span>; bản Việt "chạy dài, lưu chuyển". Hai động từ chạy quanh và trôi lăn; bản Việt ở vế đầu chỉ giữ chữ lưu chuyển.
+- Pāḷi <span class="pali">tamokhandhaṁ padālayuṁ</span>; bản Việt "khối u ám". <span class="pali">tamokhandha</span> là khối tối tăm; <span class="pali">padālayuṁ</span> là xé toạc, phá vỡ.
+- Pāḷi <span class="pali">hetu tesaṁ na vijjatī</span>; bản Việt "Trong họ, nhân không còn". Nhân ở đây là nhân của sự lưu chuyển.
+
+## Ý nghĩa
+
+Vô minh thường đứng đầu chuỗi [duyên khởi](/tra-cuu/duyen-khoi/), nhưng ở đây nó được gọi là triền cái, một tấm màn. Hình ảnh khác với năm triền cái quen thuộc trong thiền định: không phải chướng ngại tạm thời mà là bóng tối nền tảng. Kinh kế tiếp, [Iti 15](/blog/iti15-kinh-ai-kiet-su/), ghép đôi với kinh này bằng ái, sợi dây trói.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
+- **Thuật ngữ:** [Vô minh](/tra-cuu/vo-minh/) · [Năm triền cái](/tra-cuu/nam-trien-cai/) · [Si](/tra-cuu/si/) · [Luân hồi](/tra-cuu/luan-hoi/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/iti14/pli/ms](https://suttacentral.net/iti14/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/iti14 (MA141, SN 3.17, SN 45.141-148, SA 1239, SA-2 66, T765.1, SF100).
