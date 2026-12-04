@@ -405,6 +405,8 @@ Lưu ý: bản Pāḷi MN26 **không** kể chi tiết sáu năm khổ hạnh ha
 
 - **Phật Tự Thuyết:** [Ud 8.3 - Kinh Niết-bàn Thứ Ba](/blog/ud8-3-kinh-niet-ban-thu-ba/): lời cảm hứng khẳng định có cái không sanh, không hiện hữu, không bị làm, không hữu vi (ajātaṁ abhūtaṁ akataṁ asaṅkhataṁ), nên có sự xuất ly (Pāli: https://suttacentral.net/ud8.3).
 
+- **Phật Thuyết Như Vậy:** [Iti 38 - Kinh Tầm Tứ](/blog/iti38-kinh-tam-tu/): SuttaCentral xếp làm kinh tương đương; cùng đoạn kệ ví bậc Thiện tuệ như đứng trên đỉnh núi nhìn xuống quần sanh sầu khổ (Pali: https://suttacentral.net/iti38).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Ānanda](/tra-cuu/ananda/) · [Āḷāra Kālāma](/tra-cuu/alara-kalama/) · [Uddaka Rāmaputta](/tra-cuu/uddaka-ramaputta/) · [Anāthapiṇḍika](/tra-cuu/anathapindika/)
