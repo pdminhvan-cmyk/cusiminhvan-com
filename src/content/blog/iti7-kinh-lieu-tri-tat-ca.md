@@ -27,7 +27,7 @@ draft: false
 
 - Phẩm I (Iti 1-10): [Iti 1 - Kinh Tham](/blog/iti1-kinh-tham/) · [Iti 2 - Kinh Sân](/blog/iti2-kinh-san/) · [Iti 3 - Kinh Si](/blog/iti3-kinh-si/) · [Iti 4 - Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/) · [Iti 5 - Kinh Gièm Pha](/blog/iti5-kinh-giem-pha/) · [Iti 6 - Kinh Mạn](/blog/iti6-kinh-man/) · **Iti 7 - Kinh Liễu Tri Tất Cả** · [Iti 8 - Kinh Liễu Tri Mạn](/blog/iti8-kinh-lieu-tri-man/) · [Iti 9 - Kinh Liễu Tri Tham](/blog/iti9-kinh-lieu-tri-tham/) · [Iti 10 - Kinh Liễu Tri Sân](/blog/iti10-kinh-lieu-tri-san/).
 - Phẩm II (Iti 11-20): [Iti 11 - Kinh Liễu Tri Si](/blog/iti11-kinh-lieu-tri-si/) · [Iti 12 - Kinh Liễu Tri Phẫn Nộ](/blog/iti12-kinh-lieu-tri-phan-no/) · [Iti 13 - Kinh Liễu Tri Gièm Pha](/blog/iti13-kinh-lieu-tri-giem-pha/) · [Iti 14 - Kinh Vô Minh Triền Cái](/blog/iti14-kinh-vo-minh-trien-cai/) · [Iti 15 - Kinh Ái Kiết Sử](/blog/iti15-kinh-ai-kiet-su/) · [Iti 16 - Kinh Hữu Học Thứ Nhất](/blog/iti16-kinh-huu-hoc-thu-nhat/) · [Iti 17 - Kinh Hữu Học Thứ Hai](/blog/iti17-kinh-huu-hoc-thu-hai/) · [Iti 18 - Kinh Phá Hòa Hợp Tăng](/blog/iti18-kinh-pha-hoa-hop-tang/) · [Iti 19 - Kinh Tăng Hòa Hợp](/blog/iti19-kinh-tang-hoa-hop/) · [Iti 20 - Kinh Tâm Ác Ý](/blog/iti20-kinh-tam-ac-y/).
-- Phẩm III (Iti 21-27): sắp đăng.
+- Phẩm III (Iti 21-27): [Iti 21 - Kinh Tâm Tịnh Tín](/blog/iti21-kinh-tam-tinh-tin/) · [Iti 22 - Kinh Từ Tâm](/blog/iti22-kinh-tu-tam/) · [Iti 23 - Kinh Hai Lợi Ích](/blog/iti23-kinh-hai-loi-ich/) · [Iti 24 - Kinh Đống Xương](/blog/iti24-kinh-dong-xuong/) · Iti 25-27 (sắp đăng).
 
 **2. Chương Hai - Hai Pháp (Dukanipāta), 22 kinh:**
 

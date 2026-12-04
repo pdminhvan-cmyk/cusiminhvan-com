@@ -109,6 +109,8 @@ Bài kệ đi qua ba thế hệ chuyển hóa nỗi đau mất người thân: V
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Phật Thuyết Như Vậy:** [Iti 24 - Kinh Đống Xương](/blog/iti24-kinh-dong-xuong/): SuttaCentral xếp làm kinh tương đương; cùng đoạn kệ thấy bốn sự thật, khổ, khổ tập khởi và con đường Thánh tám ngành dẫn đến khổ tịnh chỉ (Pali: https://suttacentral.net/iti24).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Khổ](/tra-cuu/kho/) · [Tam minh](/tra-cuu/tam-minh/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)
