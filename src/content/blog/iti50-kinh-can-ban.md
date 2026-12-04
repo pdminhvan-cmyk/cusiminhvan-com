@@ -1,0 +1,100 @@
+---
+title: "Iti 50 - Kinh Căn Bản (Phật Thuyết Như Vậy, Mūla­sutta)"
+seoTitle: "Iti 50 - Kinh Căn Bản: tham, sân, si là gốc bất thiện"
+description: "Phật Thuyết Như Vậy 50, mở Chương Ba Pháp: ba căn bản bất thiện là tham, sân, si; chúng sanh từ chính mình và làm hại người có tâm ác."
+pubDate: 2027-03-30T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-thuyet-nhu-vay", "itivuttaka", "tap-ba-phap", "pali-tang"]
+work: "Itivuttaka (Phật Thuyết Như Vậy), Tiểu Bộ - Chương Ba Pháp, Phẩm I, Mūlasutta"
+heroImage: "/images/posts/iti50-hero-v1.webp"
+heroAlt: "Cây khô bị dây leo quấn chặt giữa khu rừng âm u - Phật Thuyết Như Vậy 50"
+faq:
+  - { q: "Ba căn bản bất thiện trong Iti 50 là gì?", a: "Tham, sân và si. Kệ nói ba pháp này sanh ra từ chính mình và làm hại người có tâm ác." }
+  - { q: "Iti 50 nằm ở đâu trong Phật Thuyết Như Vậy?", a: "Iti 50 là kinh đầu tiên của Chương Ba Pháp, Phẩm I; Chương Hai Pháp kết thúc ở Iti 49." }
+  - { q: "Iti 50 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti50"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Căn Bản* (<span class="pali">Mūlasutta</span>). Kinh nói: "có ba căn bản bất thiện này. Thế nào là ba? Tham là căn bản bất thiện; Sân là căn bản bất thiện; Si là căn bản bất thiện."
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** Tương Ưng Bộ 3.2, 3.23, Niddesa và Pháp Cú Gāndhārī (chưa có trên site).
+
+## Mục lục Phật Thuyết Như Vậy trên site
+
+**1. Chương Một - Một Pháp (Ekakanipāta), 27 kinh:**
+
+- Phẩm I (Iti 1-10): [Iti 1 - Kinh Tham](/blog/iti1-kinh-tham/) · [Iti 2 - Kinh Sân](/blog/iti2-kinh-san/) · [Iti 3 - Kinh Si](/blog/iti3-kinh-si/) · [Iti 4 - Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/) · [Iti 5 - Kinh Gièm Pha](/blog/iti5-kinh-giem-pha/) · [Iti 6 - Kinh Mạn](/blog/iti6-kinh-man/) · [Iti 7 - Kinh Liễu Tri Tất Cả](/blog/iti7-kinh-lieu-tri-tat-ca/) · [Iti 8 - Kinh Liễu Tri Mạn](/blog/iti8-kinh-lieu-tri-man/) · [Iti 9 - Kinh Liễu Tri Tham](/blog/iti9-kinh-lieu-tri-tham/) · [Iti 10 - Kinh Liễu Tri Sân](/blog/iti10-kinh-lieu-tri-san/).
+- Phẩm II (Iti 11-20): [Iti 11 - Kinh Liễu Tri Si](/blog/iti11-kinh-lieu-tri-si/) · [Iti 12 - Kinh Liễu Tri Phẫn Nộ](/blog/iti12-kinh-lieu-tri-phan-no/) · [Iti 13 - Kinh Liễu Tri Gièm Pha](/blog/iti13-kinh-lieu-tri-giem-pha/) · [Iti 14 - Kinh Vô Minh Triền Cái](/blog/iti14-kinh-vo-minh-trien-cai/) · [Iti 15 - Kinh Ái Kiết Sử](/blog/iti15-kinh-ai-kiet-su/) · [Iti 16 - Kinh Hữu Học Thứ Nhất](/blog/iti16-kinh-huu-hoc-thu-nhat/) · [Iti 17 - Kinh Hữu Học Thứ Hai](/blog/iti17-kinh-huu-hoc-thu-hai/) · [Iti 18 - Kinh Phá Hòa Hợp Tăng](/blog/iti18-kinh-pha-hoa-hop-tang/) · [Iti 19 - Kinh Tăng Hòa Hợp](/blog/iti19-kinh-tang-hoa-hop/) · [Iti 20 - Kinh Tâm Ác Ý](/blog/iti20-kinh-tam-ac-y/).
+- Phẩm III (Iti 21-27): [Iti 21 - Kinh Tâm Tịnh Tín](/blog/iti21-kinh-tam-tinh-tin/) · [Iti 22 - Kinh Từ Tâm](/blog/iti22-kinh-tu-tam/) · [Iti 23 - Kinh Hai Lợi Ích](/blog/iti23-kinh-hai-loi-ich/) · [Iti 24 - Kinh Đống Xương](/blog/iti24-kinh-dong-xuong/) · [Iti 25 - Kinh Nói Láo](/blog/iti25-kinh-noi-lao/) · [Iti 26 - Kinh Bố Thí](/blog/iti26-kinh-bo-thi/) · [Iti 27 - Kinh Tu Tập Từ Tâm](/blog/iti27-kinh-tu-tap-tu-tam/).
+
+**2. Chương Hai - Hai Pháp (Dukanipāta), 22 kinh:**
+
+- Phẩm I (Iti 28-37): [Iti 28 - Kinh Sống Khổ](/blog/iti28-kinh-song-kho/) · [Iti 29 - Kinh Sống Lạc](/blog/iti29-kinh-song-lac/) · [Iti 30 - Kinh Nung Nấu](/blog/iti30-kinh-nung-nau/) · [Iti 31 - Kinh Không Nung Nấu](/blog/iti31-kinh-khong-nung-nau/) · [Iti 32 - Kinh Giới Thứ Nhất](/blog/iti32-kinh-gioi-thu-nhat/) · [Iti 33 - Kinh Giới Thứ Hai](/blog/iti33-kinh-gioi-thu-hai/) · [Iti 34 - Kinh Nhiệt Tình](/blog/iti34-kinh-nhiet-tinh/) · [Iti 35 - Kinh Không Lừa Dối Thứ Nhất](/blog/iti35-kinh-khong-lua-doi-thu-nhat/) · [Iti 36 - Kinh Không Lừa Dối Thứ Hai](/blog/iti36-kinh-khong-lua-doi-thu-hai/) · [Iti 37 - Kinh Hỷ Lạc](/blog/iti37-kinh-hy-lac/).
+- Phẩm II (Iti 38-49): [Iti 38 - Kinh Tầm Tứ](/blog/iti38-kinh-tam-tu/) · [Iti 39 - Kinh Thuyết Pháp](/blog/iti39-kinh-thuyet-phap/) · [Iti 40 - Kinh Minh](/blog/iti40-kinh-minh/) · [Iti 41 - Kinh Thối Đọa Trí Tuệ](/blog/iti41-kinh-thoi-doa-tri-tue/) · [Iti 42 - Kinh Pháp Trắng](/blog/iti42-kinh-phap-trang/) · [Iti 43 - Kinh Không Sanh](/blog/iti43-kinh-khong-sanh/) · [Iti 44 - Kinh Niết-bàn Giới](/blog/iti44-kinh-niet-ban-gioi/) · [Iti 45 - Kinh Thiền Tịnh](/blog/iti45-kinh-thien-tinh/) · [Iti 46 - Kinh Lợi Ích Học Tập](/blog/iti46-kinh-loi-ich-hoc-tap/) · [Iti 47 - Kinh Tỉnh Thức](/blog/iti47-kinh-tinh-thuc/) · [Iti 48 - Kinh Đọa Xứ](/blog/iti48-kinh-doa-xu/) · [Iti 49 - Kinh Tà Kiến](/blog/iti49-kinh-ta-kien/).
+
+**3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
+
+- Phẩm I (Iti 50-59): **Iti 50 - Kinh Căn Bản** · [Iti 51 - Kinh Giới](/blog/iti51-kinh-gioi/) · [Iti 52 - Kinh Cảm Thọ Thứ Nhất](/blog/iti52-kinh-cam-tho-thu-nhat/) · Iti 53-59 (sắp đăng).
+- Phẩm II (Iti 60-69): sắp đăng.
+- Phẩm III (Iti 70-79): sắp đăng.
+- Phẩm IV (Iti 80-89): sắp đăng.
+- Phẩm V (Iti 90-99): sắp đăng.
+
+**4. Chương Bốn - Bốn Pháp (Catukkanipāta), 13 kinh:**
+
+- Iti 100-112: sắp đăng.
+
+Tên chương và phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāḷi (bản dịch chỉ đánh số kinh).
+
+Phật Thuyết Như Vậy thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Tiểu Tụng](/blog/khp1-tam-quy/).
+
+## Bối cảnh
+
+Kinh đầu tiên của Chương Ba Pháp, Phẩm I. Chương Hai Pháp kết thúc ở [Iti 49](/blog/iti49-kinh-ta-kien/). Ba kinh đầu của Phật Thuyết Như Vậy, [Iti 1](/blog/iti1-kinh-tham/), [Iti 2](/blog/iti2-kinh-san/) và [Iti 3](/blog/iti3-kinh-si/), đã nói riêng từng pháp tham, sân, si.
+
+Phật Thuyết Như Vậy (<span class="pali">Itivuttaka</span>, cũng gọi Như Thị Thuyết) là tập thứ tư của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 112 kinh chia bốn chương theo số pháp: một, hai, ba, bốn.
+
+## Nguyên văn
+
+Toàn bộ kinh, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Kinh Căn Bản - Iti 50 (Mūlasutta)</div><div class="kinh-body">
+<p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Tīṇimāni, bhikkhave, akusalamūlāni.<br/>Katamāni tīṇi?<br/>Lobho akusalamūlaṁ, doso akusalamūlaṁ, moho akusalamūlaṁ— imāni kho, bhikkhave, tīṇi akusalamūlānī”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Lobho doso ca moho ca, purisaṁ pāpacetasaṁ;<br/>Hiṁsanti attasambhūtā, tacasāraṁva samphalan”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Paṭhamaṁ.</p>
+<p class="viet">Ðiều này đã được Thế Tôn nói đến, đã được bậc A-la-hán nói đến, và tôi đã được nghe:</p>
+<p class="viet">Này các Tỷ-kheo, có ba căn bản bất thiện này. Thế nào là ba? Tham là căn bản bất thiện; Sân là căn bản bất thiện; Si là căn bản bất thiện. Này các Tỷ-kheo, có ba căn bản bất thiện này.</p>
+<p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
+<p class="viet"><em>Tham, sân, si làm hại,<br/>Người có tâm ác độc,<br/>Họ tự mình hiện hữu,<br/>Như giả từ lõi, vỏ.</em></p>
+<p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti50/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti50/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Ba căn bản.** "Tham là căn bản bất thiện; Sân là căn bản bất thiện; Si là căn bản bất thiện."
+
+**Bài kệ.** "Tham, sân, si làm hại, / Người có tâm ác độc, / Họ tự mình hiện hữu".
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">attasambhūtā</span>; bản Việt "Họ tự mình hiện hữu". Pāḷi: tham sân si sanh ra từ chính mình.
+- Pāḷi <span class="pali">tacasāraṁva samphalaṁ</span>; bản Việt "Như giả từ lõi, vỏ". Pāḷi: như quả của loài cây lau sậy, ra quả rồi tự hủy; bản Việt câu này khó hiểu.
+- Pāḷi <span class="pali">akusalamūla</span>; bản Việt "căn bản bất thiện". <span class="pali">mūla</span> là rễ, gốc.
+
+## Ý nghĩa
+
+Kệ dùng hình ảnh cây lau ra quả thì tự chết: tham sân si mọc từ chính người, rồi quay lại hại người ấy. [Pháp Cú 164](/blog/phap-cu-164-phi-bang-thanh-phap-tu-huy-nhu-cay-lau-ra-trai/) dùng đúng hình ảnh này cho kẻ phỉ báng Chánh pháp.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
+- **Thuật ngữ:** [Tham](/tra-cuu/tham/) · [Sân](/tra-cuu/san/) · [Si](/tra-cuu/si/) · [Tam độc](/tra-cuu/tam-doc/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv2.htm)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/iti50/pli/ms](https://suttacentral.net/iti50/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/iti50 (SN 3.2, SN 3.23, Cnd 23, Mnd 1, Mnd 14, Mnd 16, G3dhp 61-70).

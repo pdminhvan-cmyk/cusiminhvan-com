@@ -32,11 +32,11 @@ draft: false
 **2. Chương Hai - Hai Pháp (Dukanipāta), 22 kinh:**
 
 - Phẩm I (Iti 28-37): **Iti 28 - Kinh Sống Khổ** · [Iti 29 - Kinh Sống Lạc](/blog/iti29-kinh-song-lac/) · [Iti 30 - Kinh Nung Nấu](/blog/iti30-kinh-nung-nau/) · [Iti 31 - Kinh Không Nung Nấu](/blog/iti31-kinh-khong-nung-nau/) · [Iti 32 - Kinh Giới Thứ Nhất](/blog/iti32-kinh-gioi-thu-nhat/) · [Iti 33 - Kinh Giới Thứ Hai](/blog/iti33-kinh-gioi-thu-hai/) · [Iti 34 - Kinh Nhiệt Tình](/blog/iti34-kinh-nhiet-tinh/) · [Iti 35 - Kinh Không Lừa Dối Thứ Nhất](/blog/iti35-kinh-khong-lua-doi-thu-nhat/) · [Iti 36 - Kinh Không Lừa Dối Thứ Hai](/blog/iti36-kinh-khong-lua-doi-thu-hai/) · [Iti 37 - Kinh Hỷ Lạc](/blog/iti37-kinh-hy-lac/).
-- Phẩm II (Iti 38-49): [Iti 38 - Kinh Tầm Tứ](/blog/iti38-kinh-tam-tu/) · [Iti 39 - Kinh Thuyết Pháp](/blog/iti39-kinh-thuyet-phap/) · [Iti 40 - Kinh Minh](/blog/iti40-kinh-minh/) · [Iti 41 - Kinh Thối Đọa Trí Tuệ](/blog/iti41-kinh-thoi-doa-tri-tue/) · [Iti 42 - Kinh Pháp Trắng](/blog/iti42-kinh-phap-trang/) · [Iti 43 - Kinh Không Sanh](/blog/iti43-kinh-khong-sanh/) · [Iti 44 - Kinh Niết-bàn Giới](/blog/iti44-kinh-niet-ban-gioi/) · [Iti 45 - Kinh Thiền Tịnh](/blog/iti45-kinh-thien-tinh/) · [Iti 46 - Kinh Lợi Ích Học Tập](/blog/iti46-kinh-loi-ich-hoc-tap/) · [Iti 47 - Kinh Tỉnh Thức](/blog/iti47-kinh-tinh-thuc/) · [Iti 48 - Kinh Đọa Xứ](/blog/iti48-kinh-doa-xu/) · Iti 49 (sắp đăng).
+- Phẩm II (Iti 38-49): [Iti 38 - Kinh Tầm Tứ](/blog/iti38-kinh-tam-tu/) · [Iti 39 - Kinh Thuyết Pháp](/blog/iti39-kinh-thuyet-phap/) · [Iti 40 - Kinh Minh](/blog/iti40-kinh-minh/) · [Iti 41 - Kinh Thối Đọa Trí Tuệ](/blog/iti41-kinh-thoi-doa-tri-tue/) · [Iti 42 - Kinh Pháp Trắng](/blog/iti42-kinh-phap-trang/) · [Iti 43 - Kinh Không Sanh](/blog/iti43-kinh-khong-sanh/) · [Iti 44 - Kinh Niết-bàn Giới](/blog/iti44-kinh-niet-ban-gioi/) · [Iti 45 - Kinh Thiền Tịnh](/blog/iti45-kinh-thien-tinh/) · [Iti 46 - Kinh Lợi Ích Học Tập](/blog/iti46-kinh-loi-ich-hoc-tap/) · [Iti 47 - Kinh Tỉnh Thức](/blog/iti47-kinh-tinh-thuc/) · [Iti 48 - Kinh Đọa Xứ](/blog/iti48-kinh-doa-xu/) · [Iti 49 - Kinh Tà Kiến](/blog/iti49-kinh-ta-kien/).
 
 **3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
 
-- Phẩm I (Iti 50-59): sắp đăng.
+- Phẩm I (Iti 50-59): [Iti 50 - Kinh Căn Bản](/blog/iti50-kinh-can-ban/) · [Iti 51 - Kinh Giới](/blog/iti51-kinh-gioi/) · [Iti 52 - Kinh Cảm Thọ Thứ Nhất](/blog/iti52-kinh-cam-tho-thu-nhat/) · Iti 53-59 (sắp đăng).
 - Phẩm II (Iti 60-69): sắp đăng.
 - Phẩm III (Iti 70-79): sắp đăng.
 - Phẩm IV (Iti 80-89): sắp đăng.
