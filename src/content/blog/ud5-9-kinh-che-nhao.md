@@ -1,0 +1,92 @@
+---
+title: "Ud 5.9 - Kinh Chế Nhạo (Phật Tự Thuyết, Sadhāyamāna­sutta)"
+seoTitle: "Ud 5.9 - Kinh Chế Nhạo: kẻ nói nhiều mà không biết mình"
+description: "Phật Tự Thuyết 5.9: ở Kosala, các thanh niên Bà-la-môn buông lời chế nhạo đi ngang Đức Phật; Ngài nói kệ về kẻ tưởng mình là trí mà lời nói buông lung."
+pubDate: 2027-01-08T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-tu-thuyet", "udana", "pham-sona", "pali-tang"]
+work: "Udana (Phật Tự Thuyết), Tiểu Bộ - Phẩm Trưởng Lão Soṇa, Sadhāyamānasutta"
+heroImage: "/images/posts/ud5-9-hero-v1.webp"
+heroAlt: "Một vị tu sĩ đứng điềm tĩnh giữa gió bụi, bên trái thấp thoáng bóng một người đang vung tay, tranh thủy mặc - Phật Tự Thuyết 5.9"
+faq:
+  - { q: "Ud 5.9 kể chuyện gì?", a: "Khi Đức Phật du hành ở xứ Kosala cùng đại chúng Tỳ-kheo, nhiều thanh niên Bà-la-môn đi ngang không xa Ngài, buông những lời nhiếc mắng. Thấy vậy, Đức Phật nói lên lời cảm hứng." }
+  - { q: "Bài kệ nói gì?", a: "Những kẻ ra vẻ hiểu biết nhưng tâm rối loạn, chỉ nói theo tầm ngôn ngữ, mở miệng rộng tùy ý muốn, mà không biết cái gì dẫn dắt mình." }
+  - { q: "Đức Phật đáp lại lời nhiếc mắng thế nào?", a: "Kinh không ghi Ngài đáp lại các thanh niên. Ngài chỉ thấy, hiểu ý nghĩa và nói lên lời cảm hứng." }
+  - { q: "Ud 5.9 có kinh tương đương không?", a: "Theo SuttaCentral: bài kệ có trong Trung Bộ 128 (Kinh Tùy Phiền Não), Luật tạng Đại phẩm phần Kosambī, Jātaka 428 và Udānavarga 14." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.9"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Chế Nhạo* (<span class="pali">Sadhāyamānasutta</span>). Các thanh niên "dùng những lời nhiếc mắng vượt đà quá xa". Lời cảm hứng: "Họ muốn miệng mở rộng, Cái gì dắt dẫn họ, Họ đâu có biết rõ".
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** [Trung Bộ 128 - Kinh Tùy Phiền Não](/blog/mn128-kinh-tuy-phien-nao/), Luật tạng Đại phẩm (Kosambakkhandhaka), Jātaka 428, Udānavarga 14.
+
+## Mục lục Phật Tự Thuyết trên site
+
+**1. Phẩm Bồ Đề (Bodhivagga), 10 kinh:** [Ud 1.1 - Kinh Giác Ngộ Thứ Nhất](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Ud 1.2 - Kinh Giác Ngộ Thứ Hai](/blog/ud1-2-kinh-giac-ngo-thu-hai/) · [Ud 1.3 - Kinh Giác Ngộ Thứ Ba](/blog/ud1-3-kinh-giac-ngo-thu-ba/) · [Ud 1.4 - Kinh Huṁhuṅka](/blog/ud1-4-kinh-humhunka/) · [Ud 1.5 - Kinh Các Bà-la-môn](/blog/ud1-5-kinh-cac-ba-la-mon/) · [Ud 1.6 - Kinh Mahākassapa](/blog/ud1-6-kinh-mahakassapa/) · [Ud 1.7 - Kinh Ajakalāpaka](/blog/ud1-7-kinh-ajakalapaka/) · [Ud 1.8 - Kinh Saṅgāmaji](/blog/ud1-8-kinh-sangamaji/) · [Ud 1.9 - Kinh Những Người Bện Tóc](/blog/ud1-9-kinh-nhung-nguoi-ben-toc/) · [Ud 1.10 - Kinh Bāhiya](/blog/ud1-10-kinh-bahiya/).
+
+**2. Phẩm Mucalinda (Mucalindavagga), 10 kinh:** [Ud 2.1 - Kinh Mucalinda](/blog/ud2-1-kinh-mucalinda/) · [Ud 2.2 - Kinh Các Vua](/blog/ud2-2-kinh-cac-vua/) · [Ud 2.3 - Kinh Cây Gậy](/blog/ud2-3-kinh-cay-gay/) · [Ud 2.4 - Kinh Cung Kính](/blog/ud2-4-kinh-cung-kinh/) · [Ud 2.5 - Kinh Nam Cư Sĩ](/blog/ud2-5-kinh-nam-cu-si/) · [Ud 2.6 - Kinh Người Vợ Có Thai](/blog/ud2-6-kinh-nguoi-vo-co-thai/) · [Ud 2.7 - Kinh Người Con Một](/blog/ud2-7-kinh-nguoi-con-mot/) · [Ud 2.8 - Kinh Suppavāsā](/blog/ud2-8-kinh-suppavasa/) · [Ud 2.9 - Kinh Visākhā](/blog/ud2-9-kinh-visakha/) · [Ud 2.10 - Kinh Bhaddiya](/blog/ud2-10-kinh-bhaddiya/).
+
+**3. Phẩm Nanda (Nandavagga), 10 kinh:** [Ud 3.1 - Kinh Quả Của Nghiệp](/blog/ud3-1-kinh-qua-cua-nghiep/) · [Ud 3.2 - Kinh Nanda](/blog/ud3-2-kinh-nanda/) · [Ud 3.3 - Kinh Yasoja](/blog/ud3-3-kinh-yasoja/) · [Ud 3.4 - Kinh Sāriputta](/blog/ud3-4-kinh-sariputta/) · [Ud 3.5 - Kinh Mahāmoggallāna](/blog/ud3-5-kinh-mahamoggallana/) · [Ud 3.6 - Kinh Pilindavaccha](/blog/ud3-6-kinh-pilindavaccha/) · [Ud 3.7 - Kinh Lời Cảm Hứng Của Sakka](/blog/ud3-7-kinh-loi-cam-hung-cua-sakka/) · [Ud 3.8 - Kinh Người Khất Thực](/blog/ud3-8-kinh-nguoi-khat-thuc/) · [Ud 3.9 - Kinh Nghề Nghiệp](/blog/ud3-9-kinh-nghe-nghiep/) · [Ud 3.10 - Kinh Thế Gian](/blog/ud3-10-kinh-the-gian/).
+
+**4. Phẩm Meghiya (Meghiyavagga), 10 kinh:** [Ud 4.1 - Kinh Meghiya](/blog/ud4-1-kinh-meghiya/) · [Ud 4.2 - Kinh Tháo Động](/blog/ud4-2-kinh-thao-dong/) · [Ud 4.3 - Kinh Người Chăn Bò](/blog/ud4-3-kinh-nguoi-chan-bo/) · [Ud 4.4 - Kinh Dạ-xoa Đánh](/blog/ud4-4-kinh-da-xoa-danh/) · [Ud 4.5 - Kinh Con Voi](/blog/ud4-5-kinh-con-voi/) · [Ud 4.6 - Kinh Piṇḍola](/blog/ud4-6-kinh-pindola/) · [Ud 4.7 - Kinh Sāriputta](/blog/ud4-7-kinh-sariputta/) · [Ud 4.8 - Kinh Sundarī](/blog/ud4-8-kinh-sundari/) · [Ud 4.9 - Kinh Upasena](/blog/ud4-9-kinh-upasena/) · [Ud 4.10 - Kinh Sāriputta An Tịnh](/blog/ud4-10-kinh-sariputta-an-tinh/).
+
+**5. Phẩm Trưởng Lão Soṇa (Soṇavagga), 10 kinh:** [Ud 5.1 - Kinh Thân Ái Hơn](/blog/ud5-1-kinh-than-ai-hon/) · [Ud 5.2 - Kinh Thọ Mạng Ngắn](/blog/ud5-2-kinh-tho-mang-ngan/) · [Ud 5.3 - Kinh Suppabuddha Người Hủi](/blog/ud5-3-kinh-suppabuddha-nguoi-hui/) · [Ud 5.4 - Kinh Các Thiếu Niên](/blog/ud5-4-kinh-cac-thieu-nien/) · [Ud 5.5 - Kinh Ngày Trai Giới](/blog/ud5-5-kinh-ngay-trai-gioi/) · [Ud 5.6 - Kinh Soṇa](/blog/ud5-6-kinh-sona/) · [Ud 5.7 - Kinh Kaṅkhārevata](/blog/ud5-7-kinh-kankharevata/) · [Ud 5.8 - Kinh Phá Hòa Hợp Tăng](/blog/ud5-8-kinh-pha-hoa-hop-tang/) · **Ud 5.9 - Kinh Chế Nhạo** · [Ud 5.10 - Kinh Cūḷapanthaka](/blog/ud5-10-kinh-culapanthaka/).
+
+**6. Phẩm Sanh Ra Đã Mù (Jaccandhavagga), 10 kinh, đang đăng:** [Ud 6.1 - Kinh Xả Bỏ Thọ Hành](/blog/ud6-1-kinh-xa-bo-tho-hanh/) · [Ud 6.2 - Kinh Bảy Vị Bện Tóc](/blog/ud6-2-kinh-bay-vi-ben-toc/) · Ud 6.3-6.10 (sắp đăng).
+
+**7. Phẩm Nhỏ (Cūḷavagga), 10 kinh:** sắp đăng.
+
+**8. Phẩm Pāṭaligāma (Pāṭaligāmiyavagga), 10 kinh:** sắp đăng.
+
+Tên phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāli (bản dịch chỉ đánh số kinh).
+
+Phật Tự Thuyết thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/).
+
+## Bối cảnh
+
+Đức Phật đang du hành giữa dân chúng Kosala cùng đại chúng Tỳ-kheo. Kinh không nêu nơi chốn cụ thể, chỉ ghi các thanh niên đi ngang không xa Ngài.
+
+## Nguyên văn
+
+Toàn bộ kinh và lời cảm hứng ngữ:
+
+<div class="kinh"><div class="kinh-head">Kinh Chế Nhạo - Ud 5.9 (Sadhāyamānasutta)</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā kosalesu cārikaṁ carati mahatā bhikkhusaṅghena saddhiṁ.<br/>Tena kho pana samayena sambahulā māṇavakā bhagavato avidūre sadhāyamānarūpā atikkamanti.<br/>Addasā kho bhagavā sambahule māṇavake avidūre sadhāyamānarūpe atikkante.<br/>Atha kho bhagavā etamatthaṁ viditvā tāyaṁ velāyaṁ imaṁ udānaṁ udānesi: “Parimuṭṭhā paṇḍitābhāsā, vācāgocarabhāṇino;<br/>Yāvicchanti mukhāyāmaṁ, yena nītā na taṁ vidū”ti.<br/>Navamaṁ.</p>
+<p class="viet">Như vậy tôi nghe:</p>
+<p class="viet">Một thời Thế Tôn bộ hành giữa dân chúng Kosala cùng với đại chúng Tỷ-kheo. Lúc bấy giờ, nhiều thanh niên Bà-la-môn, không xa Thế Tôn bao nhiêu, dùng những lời nhiếc mắng vượt đà quá xa. Thế Tôn thấy nhiều thanh niên, không xa bao nhiêu, dùng những lời nhiếc mắng, vượt đà quá xa.</p>
+<p class="viet">Rồi Thế Tôn, sau khi hiểu biết ý nghĩa này, ngay trong lúc ấy, nói lên lời cảm hứng:</p>
+<p class="viet"><em>9. Lời nói của kẻ trí,<br/>Khi bối rối luống cuống,<br/>Rơi vào nhiều đề tài,<br/>Nhiều lãnh vực sai khác,<br/>Họ muốn miệng mở rộng,<br/>Cái gì dắt dẫn họ,<br/>Họ đâu có biết rõ.</em></p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Tự Thuyết</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ud5.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/ud5.9/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Cảnh.** Nhiều thanh niên Bà-la-môn (<span class="pali">māṇavakā</span>) đi ngang, nói lời chế nhạo. Kinh không ghi họ nhắm vào ai, cũng không ghi Đức Phật đáp.
+
+**Bài kệ.** Họ ra vẻ người trí (<span class="pali">paṇḍitābhāsā</span>), nói trong tầm ngôn ngữ (<span class="pali">vācāgocarabhāṇino</span>), há miệng rộng bao nhiêu tùy thích, mà không biết điều gì đang dẫn mình đi.
+
+## Chỗ khác nhau giữa bản Việt và Pāli
+
+- Pāli <span class="pali">sadhāyamānarūpā</span>: có dáng chế nhạo, đùa cợt; bản Việt "dùng những lời nhiếc mắng".
+- Pāli <span class="pali">parimuṭṭhā paṇḍitābhāsā</span>: thất niệm, chỉ có dáng người trí; bản Việt "Lời nói của kẻ trí, Khi bối rối luống cuống".
+- Pāli <span class="pali">yena nītā na taṁ vidū</span>: không biết cái gì dẫn họ đi; bản Việt "Cái gì dắt dẫn họ, Họ đâu có biết rõ".
+
+## Ý nghĩa
+
+Cùng bài kệ này, trong [Trung Bộ 128](/blog/mn128-kinh-tuy-phien-nao/) Đức Phật nói về chư Tỳ-kheo Kosambī cãi nhau không dứt. Ở đây kệ được nói về người ngoài, nhưng ý vẫn một: lời nói không có [chánh niệm](/tra-cuu/chanh-niem/) dẫn dắt thì người nói bị chính [tham ái](/tra-cuu/ai-tanha/) và [kiêu mạn](/tra-cuu/kieu-man/) dắt đi. Đức Phật không đáp trả, phù hợp với [nhẫn nhục](/tra-cuu/nhan-nhuc/) trước lời [ác khẩu](/tra-cuu/ac-khau/).
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · các thanh niên Bà-la-môn
+- **Địa danh:** Kosala
+- **Thuật ngữ:** [Chánh niệm](/tra-cuu/chanh-niem/) · [Ác khẩu](/tra-cuu/ac-khau/) · [Nhẫn nhục](/tra-cuu/nhan-nhuc/) · [Kiêu mạn](/tra-cuu/kieu-man/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Tự Thuyết, chương 5: [budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb13-ptt2.htm)
+- Pāli Mahāsaṅgīti: [suttacentral.net/ud5.9/pli/ms](https://suttacentral.net/ud5.9/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/ud5.9 (MN 128, Vin Kd 10, Ja 428, Uv 14).
