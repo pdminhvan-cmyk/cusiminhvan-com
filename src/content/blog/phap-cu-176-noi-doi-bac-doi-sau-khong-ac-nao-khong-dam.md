@@ -63,6 +63,7 @@ Tích truyện là phép thử sống động cho chuỗi ấy. Ciñcā không p
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 21 **Thế Tục** <span class="han">世俗品</span>, câu <span class="han">一法脫過，謂妄語人，不免後世，靡惡不更</span> (T 0566b08–09, SuttaCentral xếp là Verse 356). Ý khớp với kệ Pāḷi: người bỏ sự thật, quen vọng ngữ, chẳng tin đời sau thì không ác nào không làm.
 - **English:** *Dhammapada* 176, bản dịch Bhikkhu Sujato: *"When a personage, spurning the hereafter, transgresses in just one thing — lying — there is no evil they would not do."*
+- **Phật Thuyết Như Vậy:** [Iti 25 - Kinh Nói Láo](/blog/iti25-kinh-noi-lao/): SuttaCentral xếp làm kinh tương đương; ai đã vi phạm một pháp là rõ biết mà nói láo thì không có ác nghiệp nào không làm (Pali: https://suttacentral.net/iti25).
 
 ## Tra cứu trong bài
 
