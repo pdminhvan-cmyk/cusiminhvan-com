@@ -37,7 +37,7 @@ draft: false
 **3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
 
 - Phẩm I (Iti 50-59): [Iti 50 - Kinh Căn Bản](/blog/iti50-kinh-can-ban/) · [Iti 51 - Kinh Giới](/blog/iti51-kinh-gioi/) · [Iti 52 - Kinh Cảm Thọ Thứ Nhất](/blog/iti52-kinh-cam-tho-thu-nhat/) · [Iti 53 - Kinh Cảm Thọ Thứ Hai](/blog/iti53-kinh-cam-tho-thu-hai/) · [Iti 54 - Kinh Tầm Cầu Thứ Nhất](/blog/iti54-kinh-tam-cau-thu-nhat/) · [Iti 55 - Kinh Tầm Cầu Thứ Hai](/blog/iti55-kinh-tam-cau-thu-hai/) · [Iti 56 - Kinh Lậu Hoặc Thứ Nhất](/blog/iti56-kinh-lau-hoac-thu-nhat/) · [Iti 57 - Kinh Lậu Hoặc Thứ Hai](/blog/iti57-kinh-lau-hoac-thu-hai/) · [Iti 58 - Kinh Khát Ái](/blog/iti58-kinh-khat-ai/) · [Iti 59 - Kinh Thế Lực Ác Ma](/blog/iti59-kinh-the-luc-ac-ma/).
-- Phẩm II (Iti 60-69): [Iti 60 - Kinh Phước Nghiệp Sự](/blog/iti60-kinh-phuoc-nghiep-su/) · Iti 61-69 (sắp đăng).
+- Phẩm II (Iti 60-69): [Iti 60 - Kinh Phước Nghiệp Sự](/blog/iti60-kinh-phuoc-nghiep-su/) · [Iti 61 - Kinh Con Mắt](/blog/iti61-kinh-con-mat/) · [Iti 62 - Kinh Căn](/blog/iti62-kinh-can/) · [Iti 63 - Kinh Thời Gian](/blog/iti63-kinh-thoi-gian/) · [Iti 64 - Kinh Ác Hành](/blog/iti64-kinh-ac-hanh/) · Iti 65-69 (sắp đăng).
 - Phẩm III (Iti 70-79): sắp đăng.
 - Phẩm IV (Iti 80-89): sắp đăng.
 - Phẩm V (Iti 90-99): sắp đăng.
@@ -89,6 +89,8 @@ Toàn bộ kinh, Pāḷi và bản Việt:
 Kinh gọi đúng tên một nỗi khổ ai cũng biết: sự dày vò sau khi làm điều sai và sau khi bỏ lỡ điều lành. Nó bắt đầu ngay đời này, trước cả địa ngục. [Pháp Cú 67](/blog/phap-cu-67-nghiep-lam-xong-phai-an-nan-la-khong-tot/) nói nghiệp làm xong phải ăn năn, mặt đẫm lệ, là không tốt.
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+- **Phật Thuyết Như Vậy:** [Iti 64 - Kinh Ác Hành](/blog/iti64-kinh-ac-hanh/): SuttaCentral xếp làm kinh tương đương; bài kệ về thân, ngữ, ý ác hành dẫn đến địa ngục cũng có trong Iti 64 (Pāli: https://suttacentral.net/iti64).
 
 ## Tra cứu trong bài
 
