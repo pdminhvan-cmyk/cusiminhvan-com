@@ -488,6 +488,8 @@ SuttaCentral liệt kê cho MN128: **MA72** (Trung A-hàm 72, tương đương �
 
 Chi tiết từng điểm bên bản Hán: xem bài [MA72](/blog/ma72-dai-nghiep-phan-biet/).
 
+- **Phật Tự Thuyết:** [Ud 5.9 - Kinh Chế Nhạo](/blog/ud5-9-kinh-che-nhao/): cùng bài kệ về kẻ ra vẻ người trí mà lời nói buông lung, Đức Phật nói khi các thanh niên Bà-la-môn chế nhạo đi ngang ở Kosala (Pāli: https://suttacentral.net/ud5.9).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tùy phiền não (upakkilesa)](/tra-cuu/tuy-phien-nao/) · [Hòa hợp (samagga)](/tra-cuu/hoa-hop/) · [Pháp thượng nhân](/tra-cuu/thuong-nhan-phap/) · [Thiền (jhāna)](/tra-cuu/thien-jhana/)
