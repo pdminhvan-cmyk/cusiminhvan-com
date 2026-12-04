@@ -61,6 +61,7 @@ Hai vế sau là lối ra: <span class="pali">etaṁ ñatvā yathābhūtaṁ</sp
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 36 **Nê Hoàn** <span class="han">泥洹品</span>, câu <span class="han">飢為大病，行為最苦；已諦知此，泥洹最樂</span> (T 0573a28, SuttaCentral xếp là Verse 670). Tương ứng sát bốn vế Pāḷi.
 - **English:** *Dhammapada* 203, bản dịch Bhikkhu Sujato: *"Hunger is the worst illness, conditions are the worst suffering. When one has known this as it is, extinguishment is the ultimate happiness."*
+- **Phật Tự Thuyết:** [Ud 8.1 - Kinh Niết-bàn Thứ Nhất](/blog/ud8-1-kinh-niet-ban-thu-nhat/): lời cảm hứng mô tả Niết-bàn là xứ không có đất, nước, lửa, gió, không đến không đi, là sự đoạn tận khổ đau (Pāli: https://suttacentral.net/ud8.1).
 
 ## Tra cứu trong bài
 

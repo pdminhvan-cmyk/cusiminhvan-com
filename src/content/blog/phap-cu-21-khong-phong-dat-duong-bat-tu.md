@@ -64,6 +64,7 @@ Hai kệ kế tiếp nối mạch: Pháp Cú 22 nói người trí "biết rõ s
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 10 **Phóng Dật** <span class="han">放逸品</span>, câu <span class="han">戒為甘露道，放逸為死徑，不貪則不死，失道為自喪</span> (T 0562b22, SuttaCentral xếp là Verse 169 — câu mở đầu phẩm). Bản Hán dùng chữ "giới" (戒) cho vế đối lại phóng dật, nhấn vào nền giới hạnh của sự tỉnh giác.
 - **English:** *Dhammapada* 21, bản dịch Bhikkhu Sujato: *"Heedfulness is the state free of death; heedlessness is the state of death."*
+- **Phật Tự Thuyết:** [Ud 7.10 - Kinh Udena](/blog/ud7-10-kinh-udena/): kinh ghi việc nội cung vua Udena bị cháy, năm trăm nữ nhân đứng đầu là Sāmāvatī mạng chung; Đức Phật dạy các vị ấy đã chứng Dự lưu, Nhất lai, Bất lai (Pāli: https://suttacentral.net/ud7.10).
 
 ## Tra cứu trong bài
 
