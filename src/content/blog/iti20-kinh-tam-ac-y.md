@@ -1,0 +1,102 @@
+---
+title: "Iti 20 - Kinh Tâm Ác Ý (Phật Thuyết Như Vậy, Paduṭṭha­citta­sutta)"
+seoTitle: "Iti 20 - Kinh Tâm Ác Ý: tâm dẫn đến địa ngục"
+description: "Phật Thuyết Như Vậy 20: Đức Phật biết tâm người ác ý, nếu mạng chung lúc ấy sẽ rơi vào địa ngục; vì nhân tâm ác ý, chúng sanh đi đến ác thú."
+pubDate: 2027-02-28T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-thuyet-nhu-vay", "itivuttaka", "tap-mot-phap", "pali-tang"]
+work: "Itivuttaka (Phật Thuyết Như Vậy), Tiểu Bộ - Chương Một Pháp, Phẩm II, Paduṭṭhacittasutta"
+heroImage: "/images/posts/iti20-hero-v1.webp"
+heroAlt: "Một người nằm gục trên đất giữa cánh đồng khô và cây trụi lá, đàn bò phía xa - Phật Thuyết Như Vậy 20"
+faq:
+  - { q: "Iti 20 nói vì sao người ác ý rơi vào địa ngục?", a: "Vì tâm người ấy ác ý. Kinh nói vì nhân tâm ác ý, chúng sanh sau khi thân hoại mạng chung đi đến ác thú, đọa xứ, địa ngục." }
+  - { q: "Iti 20 có kinh tương đương không?", a: "Theo SuttaCentral có phẩm Tăng Chi Bộ 1.41-50 và Bản Sự Kinh T765; trên site chưa có các bài này." }
+  - { q: "Iti 20 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti20"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Tâm Ác Ý* (<span class="pali">Paduṭṭhacittasutta</span>). Kinh khép Phẩm II: "Vì cớ sao? Này các Tỷ-kheo, vì tâm người ấy ác ý."
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** Tăng Chi Bộ 1.41-50, Bản Sự Kinh T765 (chưa có trên site).
+
+## Mục lục Phật Thuyết Như Vậy trên site
+
+**1. Chương Một - Một Pháp (Ekakanipāta), 27 kinh:**
+
+- Phẩm I (Iti 1-10): [Iti 1 - Kinh Tham](/blog/iti1-kinh-tham/) · [Iti 2 - Kinh Sân](/blog/iti2-kinh-san/) · [Iti 3 - Kinh Si](/blog/iti3-kinh-si/) · [Iti 4 - Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/) · [Iti 5 - Kinh Gièm Pha](/blog/iti5-kinh-giem-pha/) · [Iti 6 - Kinh Mạn](/blog/iti6-kinh-man/) · [Iti 7 - Kinh Liễu Tri Tất Cả](/blog/iti7-kinh-lieu-tri-tat-ca/) · [Iti 8 - Kinh Liễu Tri Mạn](/blog/iti8-kinh-lieu-tri-man/) · [Iti 9 - Kinh Liễu Tri Tham](/blog/iti9-kinh-lieu-tri-tham/) · [Iti 10 - Kinh Liễu Tri Sân](/blog/iti10-kinh-lieu-tri-san/).
+- Phẩm II (Iti 11-20): [Iti 11 - Kinh Liễu Tri Si](/blog/iti11-kinh-lieu-tri-si/) · [Iti 12 - Kinh Liễu Tri Phẫn Nộ](/blog/iti12-kinh-lieu-tri-phan-no/) · [Iti 13 - Kinh Liễu Tri Gièm Pha](/blog/iti13-kinh-lieu-tri-giem-pha/) · [Iti 14 - Kinh Vô Minh Triền Cái](/blog/iti14-kinh-vo-minh-trien-cai/) · [Iti 15 - Kinh Ái Kiết Sử](/blog/iti15-kinh-ai-kiet-su/) · [Iti 16 - Kinh Hữu Học Thứ Nhất](/blog/iti16-kinh-huu-hoc-thu-nhat/) · [Iti 17 - Kinh Hữu Học Thứ Hai](/blog/iti17-kinh-huu-hoc-thu-hai/) · [Iti 18 - Kinh Phá Hòa Hợp Tăng](/blog/iti18-kinh-pha-hoa-hop-tang/) · [Iti 19 - Kinh Tăng Hòa Hợp](/blog/iti19-kinh-tang-hoa-hop/) · **Iti 20 - Kinh Tâm Ác Ý**.
+- Phẩm III (Iti 21-27): sắp đăng.
+
+**2. Chương Hai - Hai Pháp (Dukanipāta), 22 kinh:**
+
+- Phẩm I (Iti 28-37): sắp đăng.
+- Phẩm II (Iti 38-49): sắp đăng.
+
+**3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
+
+- Phẩm I (Iti 50-59): sắp đăng.
+- Phẩm II (Iti 60-69): sắp đăng.
+- Phẩm III (Iti 70-79): sắp đăng.
+- Phẩm IV (Iti 80-89): sắp đăng.
+- Phẩm V (Iti 90-99): sắp đăng.
+
+**4. Chương Bốn - Bốn Pháp (Catukkanipāta), 13 kinh:**
+
+- Iti 100-112: sắp đăng.
+
+Tên chương và phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāḷi (bản dịch chỉ đánh số kinh).
+
+Phật Thuyết Như Vậy thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Tiểu Tụng](/blog/khp1-tam-quy/).
+
+## Bối cảnh
+
+Kinh thứ mười, kinh cuối của Phẩm II, Chương Một. Khuôn văn lại đổi: Đức Phật nói từ kinh nghiệm của chính Ngài, với tâm của Ngài biết tâm người khác. SuttaCentral ghi tương đương trong phẩm Tăng Chi Bộ 1.41-50, nơi tâm ác và tâm thanh tịnh được đặt cạnh nhau.
+
+Phật Thuyết Như Vậy (<span class="pali">Itivuttaka</span>, cũng gọi Như Thị Thuyết) là tập thứ tư của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 112 kinh chia bốn chương theo số pháp: một, hai, ba, bốn.
+
+## Nguyên văn
+
+Toàn bộ kinh, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Kinh Tâm Ác Ý - Iti 20 (Paduṭṭhacittasutta)</div><div class="kinh-body">
+<p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Idhāhaṁ, bhikkhave, ekaccaṁ puggalaṁ paduṭṭhacittaṁ evaṁ cetasā ceto paricca pajānāmi: ‘imamhi cāyaṁ samaye puggalo kālaṁ kareyya yathābhataṁ nikkhitto evaṁ niraye’.<br/>Taṁ kissa hetu?<br/>Cittaṁ hissa, bhikkhave, paduṭṭhaṁ.<br/>Cetopadosahetu kho pana, bhikkhave, evam’idhekacce sattā kāyassa bhedā paraṁ maraṇā apāyaṁ duggatiṁ vinipātaṁ nirayaṁ upapajjantī”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Paduṭṭhacittaṁ ñatvāna, ekaccaṁ idha puggalaṁ;<br/>Etamatthañca byākāsi, buddho bhikkhūna santike.<br/>Imamhi cāyaṁ samaye, kālaṁ kayirātha puggalo;<br/>Nirayaṁ upapajjeyya, cittaṁ hissa padūsitaṁ.<br/>Yathā haritvā nikkhipeyya, evamevaṁ tathāvidho;<br/>Cetopadosahetu hi, sattā gacchanti duggatin”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Dasamaṁ.<br/>Dutiyo vaggo.</p>
+<p class="viet">Ðiều này đã được Thế Tôn nói đến, đã được bậc A-la-hán nói đến, và tôi đã được nghe:</p>
+<p class="viet">Ở đây này các Tỷ-kheo, với tâm của Ta, Ta rõ biết tâm của một người ác ý như vậy, và nếu trong thời gian này, người này mạng chung, như vậy tương xứng người này bị rơi vào địa ngục. Vì cớ sao? Này các Tỷ-kheo, vì tâm người ấy ác ý. Này các Tỷ-kheo, vì nhân tâm ác ý, như vậy ở đây một số loài hữu tình su khi thân hoại mạng chung bị sanh vào cõi ác, ác thú, đọa xứ, địa ngục.</p>
+<p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
+<p class="viet"><em>Biết được tâm ác ý,<br/>Của hạng người ở đời,<br/>Ðức Phật giữa Tỷ-kheo,<br/>Ðã nói ý nghĩa này.<br/>Chính trong thời gian này,<br/>Người ấy bị mạng chung,<br/>Sẽ bị sanh địa ngục,<br/>Vì tâm nó ác độc,<br/>Tùy theo lấy những gì,<br/>Tương xứng bị rơi xuống,<br/>Như vậy được tương xứng,<br/>Do nhân tâm ác ý,<br/>Chúng sanh đi ác thú.</em></p>
+<p class="viet">Ý nghĩa này đã được Thế Tôn nói đến và tôi đã được nghe.</p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti20/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti20/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Biết tâm người.** Đức Phật biết tâm một người ác ý, và nếu người ấy mạng chung lúc này thì sẽ rơi vào địa ngục. "Vì cớ sao? Này các Tỷ-kheo, vì tâm người ấy ác ý."
+
+**Nguyên lý chung.** Từ một người, kinh nói rộng ra: vì nhân tâm ác ý, một số loài hữu tình sau khi thân hoại mạng chung sanh vào cõi ác, ác thú, đọa xứ, địa ngục.
+
+**Bài kệ.** Kệ dài nhất từ đầu bộ kinh, ba khổ, kết bằng: "Do nhân tâm ác ý, / Chúng sanh đi ác thú."
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">yathābhataṁ nikkhitto evaṁ niraye</span>; bản Việt "như vậy tương xứng người này bị rơi vào địa ngục". Pāḷi là như vật được mang đến rồi đặt xuống, tức chắc chắn như vậy; bản Việt dịch là tương xứng.
+- Pāḷi <span class="pali">Cetopadosahetu</span>; bản Việt "vì nhân tâm ác ý". <span class="pali">cetopadosa</span> là tâm bị hư hỏng, tâm ác.
+- Pāḷi <span class="pali">kāyassa bhedā paraṁ maraṇā</span>; bản Việt "su khi thân hoại mạng chung". Bản Việt in su khi, lỗi in của chữ sau khi.
+
+## Ý nghĩa
+
+Kinh không nói về hành động mà về trạng thái tâm lúc lâm chung. Điều này nối với lời mở đầu Pháp Cú: [ý dẫn đầu các pháp](/blog/phap-cu-1-tam-dan-dau-cac-phap-nghiep-ac/). Kinh sau, Iti 21, mở Phẩm III bằng mặt ngược lại: tâm tịnh tín đưa đến cõi lành.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
+- **Thuật ngữ:** [Tâm](/tra-cuu/tam-citta/) · [Địa ngục](/tra-cuu/dia-nguc/) · [Ba ác đạo](/tra-cuu/tam-ac-dao/) · [Nghiệp](/tra-cuu/nghiep/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/iti20/pli/ms](https://suttacentral.net/iti20/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/iti20 (AN 1.41-50, T765.4; nhắc đến trong Ne 37).

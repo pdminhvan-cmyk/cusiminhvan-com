@@ -1,0 +1,103 @@
+---
+title: "Iti 18 - Kinh Phá Hòa Hợp Tăng (Phật Thuyết Như Vậy, Saṅgha­bheda­sutta)"
+seoTitle: "Iti 18 - Kinh Phá Hòa Hợp Tăng: một pháp gây bất hạnh"
+description: "Phật Thuyết Như Vậy 18: một pháp khởi lên ở đời đem lại bất hạnh cho nhiều người là phá hòa hợp Tăng; kẻ phá Tăng bị nung nấu trọn kiếp trong địa ngục."
+pubDate: 2027-02-26T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "phat-thuyet-nhu-vay", "itivuttaka", "tap-mot-phap", "pali-tang"]
+work: "Itivuttaka (Phật Thuyết Như Vậy), Tiểu Bộ - Chương Một Pháp, Phẩm II, Saṅghabhedasutta"
+heroImage: "/images/posts/iti18-hero-v1.webp"
+heroAlt: "Một vị xuất gia đắp y một mình đi trên lối rừng, xa xa vài bóng người - Phật Thuyết Như Vậy 18"
+faq:
+  - { q: "Iti 18 nói pháp nào gây bất hạnh cho nhiều người?", a: "Phá hòa hợp Tăng. Khi Tăng bị phá thì có tranh luận, mắng nhiếc, ngăn cách, từ bỏ lẫn nhau, và lòng tin của người khác bị tổn hại." }
+  - { q: "Iti 18 có kinh tương đương không?", a: "Theo SuttaCentral có Tăng Chi Bộ 10.39, phần Phá Tăng trong Luật tạng (Kd 17) và Bản Sự Kinh T765; trên site chưa có các bài này." }
+  - { q: "Iti 18 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti18"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Kinh Phá Hòa Hợp Tăng* (<span class="pali">Saṅghabhedasutta</span>). Kinh nêu một pháp gây hại cho nhiều người: "Thế nào là một pháp? Phá hòa hợp Tăng."
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** Tăng Chi Bộ 10.39, Luật Tạng Tiểu Phẩm phần Phá Tăng (Kd 17), Bản Sự Kinh T765 (chưa có trên site).
+
+## Mục lục Phật Thuyết Như Vậy trên site
+
+**1. Chương Một - Một Pháp (Ekakanipāta), 27 kinh:**
+
+- Phẩm I (Iti 1-10): [Iti 1 - Kinh Tham](/blog/iti1-kinh-tham/) · [Iti 2 - Kinh Sân](/blog/iti2-kinh-san/) · [Iti 3 - Kinh Si](/blog/iti3-kinh-si/) · [Iti 4 - Kinh Phẫn Nộ](/blog/iti4-kinh-phan-no/) · [Iti 5 - Kinh Gièm Pha](/blog/iti5-kinh-giem-pha/) · [Iti 6 - Kinh Mạn](/blog/iti6-kinh-man/) · [Iti 7 - Kinh Liễu Tri Tất Cả](/blog/iti7-kinh-lieu-tri-tat-ca/) · [Iti 8 - Kinh Liễu Tri Mạn](/blog/iti8-kinh-lieu-tri-man/) · [Iti 9 - Kinh Liễu Tri Tham](/blog/iti9-kinh-lieu-tri-tham/) · [Iti 10 - Kinh Liễu Tri Sân](/blog/iti10-kinh-lieu-tri-san/).
+- Phẩm II (Iti 11-20): [Iti 11 - Kinh Liễu Tri Si](/blog/iti11-kinh-lieu-tri-si/) · [Iti 12 - Kinh Liễu Tri Phẫn Nộ](/blog/iti12-kinh-lieu-tri-phan-no/) · [Iti 13 - Kinh Liễu Tri Gièm Pha](/blog/iti13-kinh-lieu-tri-giem-pha/) · [Iti 14 - Kinh Vô Minh Triền Cái](/blog/iti14-kinh-vo-minh-trien-cai/) · [Iti 15 - Kinh Ái Kiết Sử](/blog/iti15-kinh-ai-kiet-su/) · [Iti 16 - Kinh Hữu Học Thứ Nhất](/blog/iti16-kinh-huu-hoc-thu-nhat/) · [Iti 17 - Kinh Hữu Học Thứ Hai](/blog/iti17-kinh-huu-hoc-thu-hai/) · **Iti 18 - Kinh Phá Hòa Hợp Tăng** · [Iti 19 - Kinh Tăng Hòa Hợp](/blog/iti19-kinh-tang-hoa-hop/) · [Iti 20 - Kinh Tâm Ác Ý](/blog/iti20-kinh-tam-ac-y/).
+- Phẩm III (Iti 21-27): sắp đăng.
+
+**2. Chương Hai - Hai Pháp (Dukanipāta), 22 kinh:**
+
+- Phẩm I (Iti 28-37): sắp đăng.
+- Phẩm II (Iti 38-49): sắp đăng.
+
+**3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
+
+- Phẩm I (Iti 50-59): sắp đăng.
+- Phẩm II (Iti 60-69): sắp đăng.
+- Phẩm III (Iti 70-79): sắp đăng.
+- Phẩm IV (Iti 80-89): sắp đăng.
+- Phẩm V (Iti 90-99): sắp đăng.
+
+**4. Chương Bốn - Bốn Pháp (Catukkanipāta), 13 kinh:**
+
+- Iti 100-112: sắp đăng.
+
+Tên chương và phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāḷi (bản dịch chỉ đánh số kinh).
+
+Phật Thuyết Như Vậy thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Tiểu Tụng](/blog/khp1-tam-quy/).
+
+## Bối cảnh
+
+Kinh thứ tám của Phẩm II, Chương Một, mở cặp hai kinh về [Tăng già](/tra-cuu/tang-gia/). Khuôn đổi lần nữa: một pháp khởi lên ở đời đem lại bất hạnh cho nhiều người. SuttaCentral ghi tương đương ở Tăng Chi Bộ 10.39, nơi Tôn giả Ānanda hỏi về phá Tăng, và phần Phá Tăng của Luật tạng.
+
+Phật Thuyết Như Vậy (<span class="pali">Itivuttaka</span>, cũng gọi Như Thị Thuyết) là tập thứ tư của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 112 kinh chia bốn chương theo số pháp: một, hai, ba, bốn.
+
+## Nguyên văn
+
+Toàn bộ kinh, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Kinh Phá Hòa Hợp Tăng - Iti 18 (Saṅghabhedasutta)</div><div class="kinh-body">
+<p class="pali">Vuttañhetaṁ bhagavatā vuttamarahatāti me sutaṁ: “Ekadhammo, bhikkhave, loke uppajjamāno uppajjati bahujanāhitāya bahujanāsukhāya bahuno janassa anatthāya ahitāya dukkhāya devamanussānaṁ.<br/>Katamo ekadhammo?<br/>Saṅghabhedo.<br/>Saṅghe kho pana, bhikkhave, bhinne aññamaññaṁ bhaṇḍanāni ceva honti, aññamaññaṁ paribhāsā ca honti, aññamaññaṁ parikkhepā ca honti, aññamaññaṁ pariccajanā ca honti.<br/>Tattha appasannā ceva nappasīdanti, pasannānañca ekaccānaṁ aññathattaṁ hotī”ti.<br/>Etamatthaṁ bhagavā avoca.<br/>Tatthetaṁ iti vuccati: “Āpāyiko nerayiko,<br/>Kappaṭṭho saṅghabhedako;<br/>Vaggārāmo adhammaṭṭho,<br/>Yogakkhemā padhaṁsati;<br/>Saṅghaṁ samaggaṁ bhetvāna,<br/>Kappaṁ nirayamhi paccatī”ti.<br/>Ayampi attho vutto bhagavatā, iti me sutanti.<br/>Aṭṭhamaṁ.</p>
+<p class="viet">Ðiều này đã được Thế Tôn nói đến, đã được bậc A-la-hán nói đến, và tôi đã được nghe:</p>
+<p class="viet">Này các Tỷ-kheo, có một pháp khởi lên ở đời, khi khởi lên đem lại bất hạnh cho nhiều người, đem lại bất lợi cho nhiều người, đem lại không lợi ích cho nhiều người, đem lại bất hạnh, đau khổ cho chư Thiên và loài Người.</p>
+<p class="viet">Thế nào là một pháp? Phá hòa hợp Tăng. Này các Tỷ-kheo, khi chúng Tăng bị phá hoại, thì có những tranh luận với nhau, có những mắng nhiếc lẫn nhau, có những ngăn cách lẫn nhau, có những từ bỏ lẫn nhau. Ở tại đấy, những người không hòa hợp, không đi đến hòa hợp và những người có hòa hợp, sự nhất trí đi đến nơi khác.</p>
+<p class="viet">Thế Tôn đã nói lên ý nghĩa này. Ở đây, điều này được nói đến.</p>
+<p class="viet"><em>Bị rơi vào đọa xứ,<br/>Bị rơi vào địa ngục,<br/>Trú đến trọn cả kiếp,<br/>Người phá hòa hợp Tăng.<br/>Ưa thích phá hòa hợp,<br/>An trú trên phi pháp,<br/>Rơi rớt, vượt ra khỏi.<br/>An ổn khỏi khổ ách;<br/>Kẻ phá sự hòa hợp,<br/>Của Tăng chúng hòa hợp,<br/>Bị nung nấu trọn kiếp,<br/>Trong cảnh giới địa ngục.</em></p>
+<p class="viet">Ý nghĩa này được Thế Tôn nói đến và tôi đã được nghe.</p>
+<span class="kinh-cite">Việt: Hòa thượng Thích Minh Châu (<a href="http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm" target="_blank" rel="noopener">budsas.net, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/iti18/pli/ms" target="_blank" rel="noopener">suttacentral.net/iti18/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Một pháp gây hại.** Văn xuôi: "có một pháp khởi lên ở đời," đem lại bất hạnh, đau khổ cho nhiều người, cho chư Thiên và loài Người. Pháp ấy là phá hòa hợp Tăng.
+
+**Hậu quả trong Tăng.** Khi Tăng bị phá, có tranh luận, mắng nhiếc, ngăn cách, từ bỏ lẫn nhau. Người chưa có lòng tin không sinh tin, người đã tin thì đổi khác.
+
+**Bài kệ.** Kệ nói về kẻ phá Tăng: "Bị nung nấu trọn kiếp, / Trong cảnh giới địa ngục."
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">Saṅghabhedo</span>; bản Việt "Phá hòa hợp Tăng". <span class="pali">bheda</span> là sự chia cắt, phá vỡ.
+- Pāḷi <span class="pali">Tattha appasannā ceva nappasīdanti, pasannānañca ekaccānaṁ aññathattaṁ hoti</span>; bản Việt "những người không hòa hợp, không đi đến hòa hợp". Pāḷi nói về lòng tin: người chưa có tịnh tín (<span class="pali">appasanna</span>) không sinh tịnh tín, một số người đã có tín thì đổi khác. Bản Việt dịch là hòa hợp.
+- Pāḷi <span class="pali">Kappaṭṭho saṅghabhedako</span>; bản Việt "Trú đến trọn cả kiếp, / Người phá hòa hợp Tăng". <span class="pali">kappa</span> là kiếp.
+
+## Ý nghĩa
+
+Phá hòa hợp Tăng là một trong năm tội nặng nhất theo giáo lý chung. Kinh cho thấy lý do: tác hại không dừng ở người trong cuộc mà lan đến lòng tin của cả cộng đồng. [Pháp Cú 6](/blog/phap-cu-6-tranh-chap-lang-yen-khi-biet-minh-se-diet/), gắn với cuộc tranh chấp của chư Tăng ở Kosambī, nhắc rằng ai thấy rõ thì tranh chấp lắng yên.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
+- **Thuật ngữ:** [Tăng già](/tra-cuu/tang-gia/) · [Hòa hợp](/tra-cuu/hoa-hop/) · [Địa ngục](/tra-cuu/dia-nguc/) · [Nghiệp](/tra-cuu/nghiep/)
+
+## Nguồn tham khảo
+
+- Việt: Hòa thượng Thích Minh Châu, Tiểu Bộ I, Kinh Phật Thuyết Như Vậy: [budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm](http://www.budsas.net/uni/u-kinh-tieubo1/tb14-ptnv1.htm)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/iti18/pli/ms](https://suttacentral.net/iti18/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/iti18 (AN 10.39, pli-tv-kd17, T765.9; nhắc đến trong Kv 13.1, Kv 20.1).
