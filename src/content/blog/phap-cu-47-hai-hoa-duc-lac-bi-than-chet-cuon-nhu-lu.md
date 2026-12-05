@@ -60,6 +60,7 @@ Tích vua Tỳ-lưu-ly là phép thử lạnh người cho câu kệ. Một đ�
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 12 **Hoa Hương** <span class="han">華香品</span>, câu <span class="han">身病則萎，若華零落；死命來至，如水湍驟</span> (T 0563a29, SuttaCentral xếp là Verse 205). Bản Hán sắp phẩm Hoa theo trình tự riêng và dịch thoáng, nên câu đối ứng giữ hình ảnh "cái chết ập đến như nước xiết" nhưng lược bớt hình ảnh hái hoa và làng ngủ của câu Pāḷi.
 - **English:** *Dhammapada* 47, bản dịch Bhikkhu Sujato: *"As a mighty flood sweeps off a sleeping village, death steals away a man even as he gathers flowers, his mind caught up in them."*
+- **Phật Thuyết Như Vậy:** [Iti 109 - Kinh Dòng Sông](/blog/iti109-kinh-dong-song/): ví dụ dòng sông ái cuốn người về hồ nguy hiểm.
 
 ## Tra cứu trong bài
 
