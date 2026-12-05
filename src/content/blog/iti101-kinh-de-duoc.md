@@ -44,7 +44,7 @@ draft: false
 
 **4. Chương Bốn - Bốn Pháp (Catukkanipāta), 13 kinh:**
 
-- Iti 100-112: [Iti 100 - Kinh Tế Tự Pháp](/blog/iti100-kinh-te-tu-phap/) · **Iti 101 - Kinh Dễ Được** · [Iti 102 - Kinh Đoạn Tận Lậu Hoặc](/blog/iti102-kinh-doan-tan-lau-hoac/) · [Iti 103 - Kinh Sa-môn Bà-la-môn](/blog/iti103-kinh-sa-mon-ba-la-mon/) · [Iti 104 - Kinh Đầy Đủ Giới](/blog/iti104-kinh-day-du-gioi/) · [Iti 105 - Kinh Ái Sanh Khởi](/blog/iti105-kinh-ai-sanh-khoi/) · [Iti 106 - Kinh Đồng Phạm Thiên](/blog/iti106-kinh-dong-pham-thien/) · [Iti 107 - Kinh Nhiều Lợi Ích](/blog/iti107-kinh-nhieu-loi-ich/) · [Iti 108 - Kinh Lừa Đảo](/blog/iti108-kinh-lua-dao/) · Iti 109-112 (sắp đăng).
+- Iti 100-112: [Iti 100 - Kinh Tế Tự Pháp](/blog/iti100-kinh-te-tu-phap/) · **Iti 101 - Kinh Dễ Được** · [Iti 102 - Kinh Đoạn Tận Lậu Hoặc](/blog/iti102-kinh-doan-tan-lau-hoac/) · [Iti 103 - Kinh Sa-môn Bà-la-môn](/blog/iti103-kinh-sa-mon-ba-la-mon/) · [Iti 104 - Kinh Đầy Đủ Giới](/blog/iti104-kinh-day-du-gioi/) · [Iti 105 - Kinh Ái Sanh Khởi](/blog/iti105-kinh-ai-sanh-khoi/) · [Iti 106 - Kinh Đồng Phạm Thiên](/blog/iti106-kinh-dong-pham-thien/) · [Iti 107 - Kinh Nhiều Lợi Ích](/blog/iti107-kinh-nhieu-loi-ich/) · [Iti 108 - Kinh Lừa Đảo](/blog/iti108-kinh-lua-dao/) · [Iti 109 - Kinh Dòng Sông](/blog/iti109-kinh-dong-song/) · [Iti 110 - Kinh Khi Đi](/blog/iti110-kinh-khi-di/) · [Iti 111 - Kinh Sống Đầy Đủ Giới](/blog/iti111-kinh-song-day-du-gioi/) · [Iti 112 - Kinh Thế Giới](/blog/iti112-kinh-the-gioi/).
 
 Tên chương và phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāḷi (bản dịch chỉ đánh số kinh).
 

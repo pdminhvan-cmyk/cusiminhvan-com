@@ -88,6 +88,8 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 - **Theo SuttaCentral:** MA137 tương đương AN4.23 ([suttacentral.net/an4.23](https://suttacentral.net/an4.23)) và Iti112 ([suttacentral.net/iti112](https://suttacentral.net/iti112)). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
+- **Phật Thuyết Như Vậy:** [Iti 112 - Kinh Thế Giới](/blog/iti112-kinh-the-gioi/): SuttaCentral xếp làm kinh tương đương; Như Lai giác ngộ thế giới, thế giới tập khởi, đoạn diệt và con đường.
+
 ## Tra cứu trong bài
 
 - **Khái niệm:** [Như Lai](/tra-cuu/nhu-lai/) · [Sư tử hống](/tra-cuu/su-tu-hong/) · [Niết-bàn](/tra-cuu/niet-ban/)
