@@ -63,6 +63,7 @@ Câu chuyện Maṭṭhakuṇḍalī là phép thử sắc bén cho câu kệ. C
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 9 **Song Yếu** <span class="han">雙要品</span>, câu <span class="han">心為法本，心尊心使，中心念善，即言即行，福樂自追，如影隨形</span> (T 0562a16, SuttaCentral xếp là Verse 148). Bản Hán đặt chữ <span class="han">心</span> (tâm) ở vị trí <span class="pali">mano/dhammā</span> của Pāḷi; câu này và câu nghiệp ác (Verse 147) làm thành một cặp đối xứng y như Dhp 1–2.
 - **English:** *Dhammapada* 2, bản dịch Bhikkhu Sujato: *"Intention is the leader of things; intention is first, they're made by intention. If with pure intent you speak or act, happiness follows you like a shadow that never leaves."*
+- **Ngạ Quỷ Sự:** [Pv 17 - Chuyện Ngạ Quỷ Maṭṭakuṇḍalī](/blog/pv17-chuyen-nga-quy-mattakundali/): phần kệ đối thoại giữa vị trời Maṭṭakuṇḍalī và người cha đang khóc con, bản Việt Tỳ khưu Indacanda.
 
 ## Tra cứu trong bài
 
