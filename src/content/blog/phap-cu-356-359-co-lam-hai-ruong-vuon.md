@@ -56,6 +56,7 @@ Bốn bài kệ lặp cùng một khung, chỉ đổi một chữ: tham (<span c
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Ái Dục 愛欲品, b. 32.26 (T 0571b13-14; SC Verse 569), tương ứng phẩm Tham Ái (Taṇhāvagga). Bản Hán gom bốn kệ Pāli thành một: lấy tâm ái dục làm ruộng, tham-sân-si làm hạt giống; cúng dường bậc đã vượt đời thì phước không lường.
 - **English:** *Dhammapada* 356-359, bản dịch Bhikkhu Sujato: *"Weeds are the bane of crops, but greed is these folk’s bane. That’s why a gift to one rid of greed is so very fruitful. / Weeds are the bane of crops, but hate is these folk’s bane. That’s why a gift to one rid of hate is so very fruitful. / Weeds are the bane of crops, but delusion is these folk’s bane. That’s why a gift to one rid of delusion is so very fruitful. / Weeds are the bane of crops, but desire is these folk’s bane. That’s why a gift to one rid of desire is so very fruitful."*
+- **Ngạ Quỷ Sự:** [Pv 21 - Chuyện Ngạ Quỷ của Aṅkura](/blog/pv21-chuyen-nga-quy-cua-ankura/): phần kệ đầy đủ về Aṅkura và Indaka trước đức Phật ở cõi Ba Mươi Ba, bản Việt Tỳ khưu Indacanda.
 
 ## Tra cứu trong bài
 
