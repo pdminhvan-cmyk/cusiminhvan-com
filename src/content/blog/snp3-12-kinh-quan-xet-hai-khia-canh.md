@@ -159,6 +159,8 @@ Kinh là một bản giáo khoa thu nhỏ: Tứ Thánh Đế được trình bà
 
 - **Phật Thuyết Như Vậy:** [Iti 73 - Kinh An Tịnh Hơn](/blog/iti73-kinh-an-tinh-hon/): SuttaCentral xếp làm kinh tương đương; bài kệ về sắc, vô sắc và đoạn diệt.
 
+- **Phật Thuyết Như Vậy:** [Iti 105 - Kinh Ái Sanh Khởi](/blog/iti105-kinh-ai-sanh-khoi/): SuttaCentral xếp làm kinh tương đương; cùng bài kệ người có ái làm bạn thì luân hồi dài dài.
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Lậu hoặc](/tra-cuu/lau-hoac/) · [Luân hồi](/tra-cuu/luan-hoi/) · [Vô thường](/tra-cuu/vo-thuong/) · [A-la-hán](/tra-cuu/a-la-han/)

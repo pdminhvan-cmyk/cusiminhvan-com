@@ -56,6 +56,7 @@ Câu chuyện cho thấy cái ganh có thể nấp trong một đề nghị nghe
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Phụng Trì 奉持品, b. 27.7-27.8 (T 0568c28-0569a03; SC Verse 457-458), tương ứng phẩm Pháp Trụ (Dhammaṭṭhavagga).
 - **English:** *Dhammapada* 262-263, bản dịch Bhikkhu Sujato: *"Not by mere enunciation, or a beautiful complexion does a person become holy, if they’re jealous, stingy, and devious. / But if they’ve cut that out, dug it up at the root, eradicated it, that intelligent one, purged of vice, is said to be holy."*
+- **Phật Thuyết Như Vậy:** [Iti 108 - Kinh Lừa Đảo](/blog/iti108-kinh-lua-dao/): Tỷ-kheo lắm mồm, lừa đảo không phải đệ tử của Phật.
 
 ## Tra cứu trong bài
 
