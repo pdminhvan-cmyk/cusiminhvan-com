@@ -56,6 +56,7 @@ Câu chuyện đi kèm thì rất giản dị: một bình nước nóng, một 
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Phạm Chí 梵志品, b. 35.40 (T 0573a19-21; SC Verse 667), tương ứng phẩm Bà-la-môn (Brāhmaṇavagga). Bài Hán khớp theo nghĩa: "tự tri túc mạng" = <span class="pali">pubbenivāsaṁ yo vedi</span>, "đắc yếu sanh tận" = <span class="pali">jātikkhayaṁ patto</span>, "năng mặc" gợi nghĩa chữ <span class="pali">muni</span> (bậc tịch mặc). Đây cũng là bài kệ khép lại phẩm Phạm Chí của bản Hán.
 - **English:** *Dhammapada* 423, bản dịch Bhikkhu Sujato: *"One who knows their past lives, sees heaven and places of loss, and has attained the end of rebirth; a sage of perfect insight at the summit of spiritual perfection: that’s who I declare a brahmin."*
+- **Phật Thuyết Như Vậy:** [Iti 99 - Kinh Ba Minh](/blog/iti99-kinh-ba-minh/): hai câu kệ đầu của Iti 99 trong bản Pāli trùng với kệ này.
 
 ## Tra cứu trong bài
 

@@ -60,6 +60,7 @@ Chi tiết đáng dừng lại là bối cảnh câu kệ ra đời. Bốn câu 
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 32 **Ái Dục** <span class="han">愛欲品</span>, câu <span class="han">眾施經施勝，眾味道味勝，眾樂法樂勝，愛盡勝眾苦</span> (T 0571b09, SuttaCentral xếp là Verse 567). Bản Hán đối ứng từng vế với câu Pāḷi, chỉ thay <span class="pali">dhammadāna</span> bằng <span class="han">經施</span> (thí kinh/pháp).
 - **English:** *Dhammapada* 354, bản dịch Bhikkhu Sujato: *"The gift of the teaching surmounts all other gifts; the taste of the teaching surmounts all other tastes; the joy of the teaching surmounts all other joys; the ending of craving surmounts all suffering."*
+- **Phật Thuyết Như Vậy:** [Iti 98 - Kinh Hai Loại Bố Thí](/blog/iti98-kinh-hai-loai-bo-thi/): cùng ý bố thí Pháp là tối thượng.
 
 ## Tra cứu trong bài
 
