@@ -52,6 +52,7 @@ Hệ quả được nói bằng một hình ảnh: bị trộn lẫn, dính ch�
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - đối chiếu Hán: (đang bổ sung). Phẩm Quảng Diễn 廣衍品 không có câu khớp rõ với Dhp 291; chưa xác định nên không suy đoán.
 - **English:** *Dhammapada* 291, bản dịch Bhikkhu Sujato: *"Seeking their own happiness by imposing suffering on others, intimate with enmity, they’re not freed from enmity."*
+- **Ngạ Quỷ Sự:** [Pv 6 - Chuyện Ngạ Quỷ Ăn Năm Đứa Con Trai](/blog/pv6-chuyen-nga-quy-an-nam-dua-con-trai/): cũng là quả của oán ghét giữa hai người đàn bà; nữ ngạ quỷ hại thai người vợ chung chồng, thề dối, rồi phải ăn thịt chính con mình.
 
 ## Tra cứu trong bài
 

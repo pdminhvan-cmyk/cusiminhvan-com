@@ -11,7 +11,7 @@ heroImage: "/images/posts/khp7-hero-v1.webp"
 heroAlt: "Chư Tăng xếp hàng nhận cúng dường trước sảnh đường - Kinh Ngoài Bức Tường, Tiểu Tụng 7"
 faq:
   - { q: "Kinh Ngoài Bức Tường (Khp 7) nói về điều gì?", a: "Thân nhân đã khuất sanh làm ngạ quỷ đứng chờ ngoài tường, ở ngã ba đường, bên cổng nhà xưa. Ở cõi ấy không cày cấy, không buôn bán, chỉ sống nhờ bố thí. Kinh dạy người còn sống bố thí, khéo đặt vào chư Tăng và hồi hướng: Món này cho bà con, Mong bà con an lạc." }
-  - { q: "Khp 7 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral: Pv 5 (Ngạ Quỷ Sự, Tirokuṭṭapetavatthu), trùng trọn văn; và Kathāvatthu 7.6 có nhắc đến. Ngạ Quỷ Sự và Luận Sự chưa có bài trên site. Không có bản Hán tương đương." }
+  - { q: "Khp 7 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral: Pv 5 (Ngạ Quỷ Sự, Tirokuṭṭapetavatthu), trùng trọn văn; và Kathāvatthu 7.6 có nhắc đến. Pv 5 đã có bài trên site; Luận Sự chưa có. Không có bản Hán tương đương." }
   - { q: "Khóc than có giúp người đã khuất không?", a: "Kinh trả lời là không: Không khóc than, sầu muộn, Không thương tiếc cách gì, Giúp ích loài ngạ quỷ. Điều giúp được là vật cúng dường khéo đặt vào chư Tăng, ích lợi chúng lâu dài." }
 source: "SuttaCentral - Khuddakapāṭha 7 (Pāḷi Mahāsaṅgīti) + bản Việt HT. Thích Minh Châu"
 draft: false
@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Ngoài Bức Tường* (<span class="pali">Tirokuṭṭasutta</span>) là bài thứ bảy của Tiểu Tụng. Thân nhân đã khuất, sanh làm [ngạ quỷ](/tra-cuu/nga-quy/), đứng chờ ngoài tường nhà xưa trong khi người sống ăn tiệc mà "Không một ai nhớ họ". Kinh dạy cách giúp họ: bố thí cho chư Tăng rồi hồi hướng.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** Pv 5 (Ngạ Quỷ Sự, trùng trọn văn); Kathāvatthu 7.6 có nhắc đến (đoạn kệ 6-9). Cả hai chưa có bài trên site. Không có bản Hán, MN hay DN tương đương.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** [Pv 5 - Chuyện Ngạ Quỷ Ở Bên Kia Vách Tường](/blog/pv5-chuyen-nga-quy-o-ben-kia-vach-tuong/) (Ngạ Quỷ Sự, trùng trọn văn, bản Việt Tỳ khưu Indacanda); Kathāvatthu 7.6 có nhắc đến (đoạn kệ 6-9), chưa có bài trên site. Không có bản Hán, MN hay DN tương đương.
 
 ## Mục lục Tiểu Tụng (Khuddakapāṭha) trên site
 
