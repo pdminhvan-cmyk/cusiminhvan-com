@@ -56,6 +56,7 @@ Mẹo của Hatthaka nhỏ thôi: đổi giờ hẹn, đến sớm, tuyên bố 
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Phụng Trì 奉持品, b. 27.9-27.10 (T 0569a03-05; SC Verse 459-460), tương ứng phẩm Pháp Trụ (Dhammaṭṭhavagga).
 - **English:** *Dhammapada* 264-265, bản dịch Bhikkhu Sujato: *"A liar and breaker of vows is no ascetic just because they shave their head. How on earth can one be an ascetic who’s full of desire and greed? / One who stops all wicked deeds, great and small, because of stopping wicked deeds is said to be an ascetic."*
+- **Phật Thuyết Như Vậy:** [Iti 103 - Kinh Sa-môn Bà-la-môn](/blog/iti103-kinh-sa-mon-ba-la-mon/): chỉ người quán tri Bốn đế mới được Phật chấp nhận là Sa-môn.
 
 ## Tra cứu trong bài
 
