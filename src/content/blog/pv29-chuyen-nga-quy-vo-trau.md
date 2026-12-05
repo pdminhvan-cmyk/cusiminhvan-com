@@ -1,0 +1,88 @@
+---
+title: "Pv 29 - Chuyện Ngạ Quỷ Vỏ Trấu (Ngạ Quỷ Sự, Bhusa­peta­vatthu)"
+seoTitle: "Pv 29 - Chuyện Ngạ Quỷ Vỏ Trấu: bốn ngạ quỷ, bốn tội"
+description: "Ngạ Quỷ Sự 29: bốn ngạ quỷ ăn vỏ trấu, ăn thịt máu mình và ăn phân, do hại mẹ, buôn gian, ăn vụng nói dối, và người vợ giấu của rồi thề dối."
+pubDate: 2027-06-29T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "nga-quy-su", "petavatthu", "nga-quy", "pali-tang", "nghiep", "bo-thi"]
+work: "Petavatthu (Ngạ Quỷ Sự), Tiểu Bộ - Tiểu Phẩm (Cūḷavagga), Bhusapetavatthu"
+heroImage: "/images/posts/pv29-hero-v1.webp"
+heroAlt: "Ông lão râu dài cúi bên chiếc rương đầy tiền vàng trong căn phòng tối có ngọn nến - Ngạ Quỷ Sự 29"
+faq:
+  - { q: "Bốn ngạ quỷ trong Pv 29 đã làm gì?", a: "Theo lời kể: một người hãm hại mẹ, một người buôn gian, một người ăn vụng thịt rồi nói dối, và người kể là nữ gia chủ giấu của không bố thí rồi thề dối." }
+  - { q: "Vì sao nữ ngạ quỷ Pv 29 phải ăn phân?", a: "Bà giấu của và thề rằng nếu có giấu thì phân hãy là thức ăn của mình; quả của bỏn xẻn và lời nói dối khiến cơm gạo thơm biến thành phân." }
+  - { q: "Pv 29 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv29/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv29/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv29"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Vỏ Trấu* (<span class="pali">Bhusapetavatthu</span>). Bốn ngạ quỷ: hai người "ăn các vỏ trấu của hạt lúa sāli", một người đàn bà "ăn thịt và máu của mình", một người "ăn phân dơ bẩn, ghê tởm". Người cuối kể: lúc làm nữ gia chủ, có của mà cất giấu, lại thề dối "thì phân hãy là thức ăn của tôi."
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương cho Pv 29. Cùng khuôn lời thề dối thành quả báo: [Pv 24](/blog/pv24-chuyen-nga-quy-o-ho-kannamunda/) và [Pv 6](/blog/pv6-chuyen-nga-quy-an-nam-dua-con-trai/). Về nói dối xem [Pháp Cú 176](/blog/phap-cu-176-noi-doi-bac-doi-sau-khong-ac-nao-khong-dam/); về nghiệp không mất xem [Pháp Cú 127](/blog/phap-cu-127-khong-noi-nao-tron-thoat-qua-ac-nghiep/).
+
+## Mục lục Ngạ Quỷ Sự trên site
+
+- **1. Phẩm Rắn (Uragavagga), Pv 1-12:** [Pv 1 - Chuyện Ngạ Quỷ Ví Như Cánh Đồng](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/) · [Pv 2 - Chuyện Ngạ Quỷ Mõm Heo](/blog/pv2-chuyen-nga-quy-mom-heo/) · [Pv 3 - Chuyện Ngạ Quỷ Miệng Thối](/blog/pv3-chuyen-nga-quy-mieng-thoi/) · [Pv 4 - Chuyện Ngạ Quỷ Hình Nộm Bằng Bột](/blog/pv4-chuyen-nga-quy-hinh-nom-bang-bot/) · [Pv 5 - Chuyện Ngạ Quỷ Ở Bên Kia Vách Tường](/blog/pv5-chuyen-nga-quy-o-ben-kia-vach-tuong/) · [Pv 6 - Chuyện Ngạ Quỷ Ăn Năm Đứa Con Trai](/blog/pv6-chuyen-nga-quy-an-nam-dua-con-trai/) · [Pv 7 - Chuyện Ngạ Quỷ Ăn Bảy Đứa Con Trai](/blog/pv7-chuyen-nga-quy-an-bay-dua-con-trai/) · [Pv 8 - Chuyện Ngạ Quỷ Bò Đực](/blog/pv8-chuyen-nga-quy-bo-duc/) · [Pv 9 - Chuyện Ngạ Quỷ và Người Chủ Thợ Dệt](/blog/pv9-chuyen-nga-quy-va-nguoi-chu-tho-det/) · [Pv 10 - Chuyện Ngạ Quỷ Sói Đầu](/blog/pv10-chuyen-nga-quy-soi-dau/) · [Pv 11 - Chuyện Ngạ Quỷ Voi](/blog/pv11-chuyen-nga-quy-voi/) · [Pv 12 - Chuyện Ngạ Quỷ Rắn](/blog/pv12-chuyen-nga-quy-ran/).
+- **2. Phẩm Ubbarī (Ubbarivagga), Pv 13-25:** [Pv 13 - Chuyện Ngạ Quỷ Saṁsāramocaka](/blog/pv13-chuyen-nga-quy-samsaramocaka/) · [Pv 14 - Chuyện Ngạ Quỷ Mẹ của Trưởng Lão Sāriputta](/blog/pv14-chuyen-nga-quy-me-cua-truong-lao-sariputta/) · [Pv 15 - Chuyện Ngạ Quỷ Mattā](/blog/pv15-chuyen-nga-quy-matta/) · [Pv 16 - Chuyện Ngạ Quỷ Nandā](/blog/pv16-chuyen-nga-quy-nanda/) · [Pv 17 - Chuyện Ngạ Quỷ Maṭṭakuṇḍalī](/blog/pv17-chuyen-nga-quy-mattakundali/) · [Pv 18 - Chuyện Ngạ Quỷ của Kaṇha](/blog/pv18-chuyen-nga-quy-cua-kanha/) · [Pv 19 - Chuyện Ngạ Quỷ Dhanapāla](/blog/pv19-chuyen-nga-quy-dhanapala/) · [Pv 20 - Chuyện Ngạ Quỷ Cullaseṭṭhi](/blog/pv20-chuyen-nga-quy-cullasetthi/) · [Pv 21 - Chuyện Ngạ Quỷ của Aṅkura](/blog/pv21-chuyen-nga-quy-cua-ankura/) · [Pv 22 - Chuyện Ngạ Quỷ Mẹ của Uttara](/blog/pv22-chuyen-nga-quy-me-cua-uttara/) · [Pv 23 - Chuyện Ngạ Quỷ Sợi Chỉ](/blog/pv23-chuyen-nga-quy-soi-chi/) · [Pv 24 - Chuyện Ngạ Quỷ ở Hồ Kaṇṇamuṇḍa](/blog/pv24-chuyen-nga-quy-o-ho-kannamunda/) · [Pv 25 - Chuyện Ngạ Quỷ của Ubbarī](/blog/pv25-chuyen-nga-quy-cua-ubbari/).
+- **3. Tiểu Phẩm (Cūḷavagga), Pv 26-35:** [Pv 26 - Chuyện Ngạ Quỷ Không Làm Nước Bị Vỡ Ra](/blog/pv26-chuyen-nga-quy-khong-lam-nuoc-bi-vo-ra/) · [Pv 27 - Chuyện Ngạ Quỷ ở Núi Sānuvāsī](/blog/pv27-chuyen-nga-quy-o-nui-sanuvasi/) · [Pv 28 - Chuyện Ngạ Quỷ ở Hồ Rathakāra](/blog/pv28-chuyen-nga-quy-o-ho-rathakara/) · **Pv 29 - Chuyện Ngạ Quỷ Vỏ Trấu** · [Pv 30 - Chuyện Ngạ Quỷ về Đứa Bé Trai](/blog/pv30-chuyen-nga-quy-ve-dua-be-trai/) · [Pv 31 - Chuyện Ngạ Quỷ Seriṇī](/blog/pv31-chuyen-nga-quy-serini/) · [Pv 32 - Chuyện Ngạ Quỷ Người Thợ Săn Thú](/blog/pv32-chuyen-nga-quy-nguoi-tho-san-thu/) · Pv 33-35 (sắp đăng).
+- **4. Đại Phẩm (Mahāvagga), Pv 36-51:** Pv 36-51: sắp đăng.
+
+Tên phẩm và tên từng chuyện theo bản Việt của Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Pv 1-51 theo SuttaCentral.
+
+Ngạ Quỷ Sự thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Phật Thuyết Như Vậy](/blog/iti1-kinh-tham/) · [Kinh Tập](/blog/snp1-1-kinh-ran/).
+
+## Bối cảnh
+
+Chuyện thứ tư của Tiểu Phẩm. Kệ chỉ gồm một câu hỏi và lời đáp của nữ ngạ quỷ ăn phân, người kể luôn tội của ba ngạ quỷ kia; kệ không nêu tên ai.
+
+Ngạ Quỷ Sự (<span class="pali">Petavatthu</span>) là tập thứ bảy của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 51 chuyện bằng kệ chia bốn phẩm, kể về những chúng sanh tái sanh làm [ngạ quỷ](/tra-cuu/nga-quy/) vì nghiệp đã làm và việc người sống [hồi hướng](/tra-cuu/hoi-huong/) phước báu cho họ.
+
+## Nguyên văn
+
+Toàn bộ chuyện, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Chuyện Ngạ Quỷ Vỏ Trấu - Pv 29 (Bhusapetavatthu)</div><div class="kinh-body">
+<p class="pali">“Bhusāni eko sāliṁ punāparo,<br/>Ayañca nārī sakamaṁsalohitaṁ;<br/>Tuvañca gūthaṁ asuciṁ akantaṁ,<br/>Paribhuñjasi kissa ayaṁ vipāko”ti.<br/>“Ayaṁ pure mātaraṁ hiṁsati,<br/>Ayaṁ pana kūṭavāṇijo;<br/>Ayaṁ maṁsāni khāditvā,<br/>Musāvādena vañceti.<br/>Ahaṁ manussesu manussabhūtā,<br/>Agārinī sabbakulassa issarā;<br/>Santesu pariguhāmi,<br/>Mā ca kiñci ito adaṁ.<br/>Musāvādena chādemi,<br/>‘natthi etaṁ mama gehe;<br/>Sace santaṁ niguhāmi,<br/>gūtho me hotu bhojanaṁ’.<br/>Tassa kammassa vipākena,<br/>musāvādassa cūbhayaṁ;<br/>Sugandhaṁ sālino bhattaṁ,<br/>gūthaṁ me parivattati.<br/>Avañjhāni ca kammāni,<br/>Na hi kammaṁ vinassati;<br/>Duggandhaṁ kiminaṁ mīḷaṁ,<br/>Bhuñjāmi ca pivāmi cā”ti.<br/>Bhusapetavatthu catutthaṁ.</p>
+<p class="viet">“Một người ăn các vỏ trấu của hạt lúa sāli, thêm một người khác nữa, và người đàn bà này ăn thịt và máu của mình, còn ngươi ăn phân dơ bẩn, ghê tởm; đây là quả thành tựu của việc gì?”</p>
+<p class="viet">“Người này trước đây đã hãm hại mẹ, còn người này lại là thương buôn gian xảo, người này sau khi ăn (vụng) các miếng thịt đã lừa gạt bằng lời nói dối.</p>
+<p class="viet">Tôi, khi là con người ở cõi nhân loại, đã là nữ gia chủ, có quyền cai quản toàn bộ gia đình. Trong khi có của cải, tôi đã cất giấu và chẳng bố thí bất cứ vật gì trong số đó.</p>
+<p class="viet">Tôi đã che đậy bằng cách nói dối rằng: ‘Không có vật ấy trong nhà của tôi. Nếu vật ấy có và tôi thu giấu nó, thì phân hãy là thức ăn của tôi.’</p>
+<p class="viet">Do quả thành tựu của cả hai, của nghiệp ấy và của việc nói dối, bữa ăn gồm gạo sāli có mùi thơm biến đổi thành phân cho tôi.</p>
+<p class="viet">Các nghiệp không phải là không kết quả, bởi vì nghiệp không bị tiêu hoại; tôi ăn và uống phân có mùi thối tha đã sanh dòi.”</p>
+<p class="viet">Chuyện Ngạ Quỷ Vỏ Trấu là thứ tư.</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv29/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv29/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv29/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv29/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Bốn cảnh.** Hỏi: "đây là quả thành tựu của việc gì?"
+
+**Ba tội kia.** "Người này trước đây đã hãm hại mẹ, còn người này lại là thương buôn gian xảo".
+
+**Giấu của.** "Trong khi có của cải, tôi đã cất giấu và chẳng bố thí bất cứ vật gì trong số đó."
+
+**Lời thề dối.** "Không có vật ấy trong nhà của tôi. Nếu vật ấy có và tôi thu giấu nó, thì phân hãy là thức ăn của tôi."
+
+**Nghiệp không mất.** "Các nghiệp không phải là không kết quả, bởi vì nghiệp không bị tiêu hoại".
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">bhusāni</span>; bản Việt "các vỏ trấu". Pāli bhusa: trấu, vỏ lúa; tên chuyện lấy từ đây.
+- Pāḷi <span class="pali">Na hi kammaṁ vinassati</span>; bản Việt "bởi vì nghiệp không bị tiêu hoại". Câu nghiệp không mất mà chỉ chờ chín.
+
+## Ý nghĩa
+
+Pv 29 xếp bốn tội cạnh nhau: bất hiếu, gian lận, ăn vụng nói dối, giấu của rồi thề dối. Người phụ nữ cuối cùng có hai lỗi chồng lên nhau, bỏn xẻn và nói dối, và quả đến đúng như lời thề tự rủa. Câu kết về nghiệp không tiêu hoại là chìa khóa của cả tập: không có hành động nào biến mất mà không để lại quả.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Nghiệp](/tra-cuu/nghiep/) · [Ngạ quỷ](/tra-cuu/nga-quy/) · [Bố thí](/tra-cuu/bo-thi/) · [Ngũ giới](/tra-cuu/ngu-gioi/)
+
+## Nguồn tham khảo
+
+- Việt: Tỳ khưu Indacanda, Chuyện Ngạ Quỷ: [suttacentral.net/pv29/vi/indacanda](https://suttacentral.net/pv29/vi/indacanda)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/pv29/pli/ms](https://suttacentral.net/pv29/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/pv29 (không có).
