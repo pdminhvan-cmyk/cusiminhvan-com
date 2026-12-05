@@ -118,6 +118,8 @@ Bài này là nền kinh văn của tập tục cúng dường hồi hướng ch
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Ngạ Quỷ Sự:** [Pv 4 - Chuyện Ngạ Quỷ Hình Nộm Bằng Bột](/blog/pv4-chuyen-nga-quy-hinh-nom-bang-bot/): hai kệ cuối trùng với kệ khóc than không ích gì và cúng dường khéo đặt nơi chư Tăng của kinh này.
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Ngạ quỷ](/tra-cuu/nga-quy/) · [Hồi hướng](/tra-cuu/hoi-huong/) · [Bố thí](/tra-cuu/bo-thi/) · [Phước điền](/tra-cuu/phuoc-dien/) · [Công đức](/tra-cuu/cong-duc/)

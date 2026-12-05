@@ -1,0 +1,85 @@
+---
+title: "Pv 4 - Chuyện Ngạ Quỷ Hình Nộm Bằng Bột (Ngạ Quỷ Sự, Piṭṭha­dhītalika­peta­vatthu)"
+seoTitle: "Pv 4 - Ngạ Quỷ Hình Nộm Bằng Bột: khóc than không ích gì"
+description: "Ngạ Quỷ Sự 4: bố thí hồi hướng cho người quá vãng và chư thiên, cúng dường khéo đặt nơi Hội Chúng thì lợi ích lâu dài; khóc lóc sầu muộn không giúp được."
+pubDate: 2027-06-04T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "nga-quy-su", "petavatthu", "nga-quy", "pali-tang", "bo-thi", "hoi-huong"]
+work: "Petavatthu (Ngạ Quỷ Sự), Tiểu Bộ - Phẩm Rắn (Uragavagga), Piṭṭhadhītalikapetavatthu"
+heroImage: "/images/posts/pv4-hero-v1.webp"
+heroAlt: "Tượng Phật trên bệ trong giảng đường, chư Tăng ngồi thành hàng phía trước - Ngạ Quỷ Sự 4"
+faq:
+  - { q: "Pv 4 dạy gì về việc khóc than người đã mất?", a: "Khóc lóc, sầu muộn hay than vãn không đem lại lợi ích cho người đã quá vãng; điều có ích là cúng dường khéo đặt nơi Hội Chúng rồi hồi hướng." }
+  - { q: "Pv 4 nêu những ai có thể nhận phước hồi hướng?", a: "Người đã quá vãng, chư thiên ở khu đất, và bốn vị Đại Vương hộ trì thế giới: Kuvera, Dhataraṭṭha, Virūpakkha, Virūḷhaka." }
+  - { q: "Pv 4 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv4/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv4"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Hình Nộm Bằng Bột* (<span class="pali">Piṭṭhadhītalikapetavatthu</span>). Bốn bài kệ dạy cách giúp người đã khuất: bố thí hồi hướng, vì "Sự khóc lóc, và sầu muộn, hay sự than vãn khác là không nên", còn cúng dường "được khéo thiết lập ở Hội Chúng" thì có lợi ích lâu dài.
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương cho Pv 4. Hai kệ cuối trùng với hai kệ trong [Khp 7 - Kinh Ngoài Bức Tường](/blog/khp7-kinh-ngoai-buc-tuong/) (cũng là Pv 5).
+
+## Mục lục Ngạ Quỷ Sự trên site
+
+- **1. Phẩm Rắn (Uragavagga), Pv 1-12:** [Pv 1 - Chuyện Ngạ Quỷ Ví Như Cánh Đồng](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/) · [Pv 2 - Chuyện Ngạ Quỷ Mõm Heo](/blog/pv2-chuyen-nga-quy-mom-heo/) · [Pv 3 - Chuyện Ngạ Quỷ Miệng Thối](/blog/pv3-chuyen-nga-quy-mieng-thoi/) · **Pv 4 - Chuyện Ngạ Quỷ Hình Nộm Bằng Bột** · Pv 5-12 (sắp đăng).
+- **2. Phẩm Ubbarī (Ubbarivagga), Pv 13-25:** Pv 13-25: sắp đăng.
+- **3. Tiểu Phẩm (Cūḷavagga), Pv 26-35:** Pv 26-35: sắp đăng.
+- **4. Đại Phẩm (Mahāvagga), Pv 36-51:** Pv 36-51: sắp đăng.
+
+Tên phẩm và tên từng chuyện theo bản Việt của Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Pv 1-51 theo SuttaCentral.
+
+Ngạ Quỷ Sự thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Phật Thuyết Như Vậy](/blog/iti1-kinh-tham/) · [Kinh Tập](/blog/snp1-1-kinh-ran/).
+
+## Bối cảnh
+
+Chuyện thứ tư của Phẩm Rắn. Tên chuyện nhắc đến một hình nộm bằng bột, nhưng phần kệ không kể chuyện ấy; bốn kệ chỉ nói về việc bố thí hồi hướng.
+
+Ngạ Quỷ Sự (<span class="pali">Petavatthu</span>) là tập thứ bảy của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 51 chuyện bằng kệ chia bốn phẩm, kể về những chúng sanh tái sanh làm [ngạ quỷ](/tra-cuu/nga-quy/) vì nghiệp đã làm và việc người sống [hồi hướng](/tra-cuu/hoi-huong/) phước báu cho họ.
+
+## Nguyên văn
+
+Toàn bộ chuyện, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Chuyện Ngạ Quỷ Hình Nộm Bằng Bột - Pv 4 (Piṭṭhadhītalikapetavatthu)</div><div class="kinh-body">
+<p class="pali">“Yaṁ kiñcārammaṇaṁ katvā,<br/>dajjā dānaṁ amaccharī;<br/>Pubbapete ca ārabbha,<br/>atha vā vatthudevatā.<br/>Cattāro ca mahārāje,<br/>lokapāle yasassine;<br/>Kuveraṁ dhataraṭṭhañca,<br/>virūpakkhaṁ virūḷhakaṁ;<br/>Te ceva pūjitā honti,<br/>dāyakā ca anipphalā.<br/>Na hi ruṇṇaṁ vā soko vā,<br/>yā caññā paridevanā;<br/>Na taṁ petassa atthāya,<br/>evaṁ tiṭṭhanti ñātayo.<br/>Ayañca kho dakkhiṇā dinnā,<br/>saṅghamhi suppatiṭṭhitā;<br/>Dīgharattaṁ hitāyassa,<br/>ṭhānaso upakappatī”ti.<br/>Piṭṭhadhītalikapetavatthu catutthaṁ.</p>
+<p class="viet">Sau khi liên tưởng đến đối tượng nào đó, người không bỏn xẻn nên dâng cúng vật thí hồi hướng đến các người đã quá vãng trước đây, hoặc đến các Thiên nhân ở khu đất, …</p>
+<p class="viet">… và đến bốn vị Đại Vương có danh tiếng là những bậc hộ trì thế giới: Kuvera, Dhataraṭṭha, Virūpakkha, và Virūḷhaka. Và khi các vị ấy được cúng dường thì các thí chủ không phải là không có quả báo.</p>
+<p class="viet">Sự khóc lóc, và sầu muộn, hay sự than vãn khác là không nên, bởi vì điều ấy không đem lại lợi ích cho người đã quá vãng, (cho dầu) các thân quyến duy trì (hành động) như vậy.</p>
+<p class="viet">Và thêm nữa, việc cúng dường này được dâng cúng, được khéo thiết lập ở Hội Chúng, thì lập tức thành tựu lợi ích dài lâu cho người đã quá vãng ấy.</p>
+<p class="viet">Chuyện Ngạ Quỷ Hình Nộm Bằng Bột là thứ tư.</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv4/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv4/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Đối tượng hồi hướng.** Người không bỏn xẻn bố thí "hồi hướng đến các người đã quá vãng trước đây, hoặc đến các Thiên nhân ở khu đất".
+
+**Bốn Đại Vương.** Cũng hồi hướng đến bốn vị hộ trì thế giới "Kuvera, Dhataraṭṭha, Virūpakkha, và Virūḷhaka"; khi các vị ấy được cúng dường "thì các thí chủ không phải là không có quả báo".
+
+**Khóc than vô ích.** Khóc lóc, sầu muộn "không đem lại lợi ích cho người đã quá vãng".
+
+**Điều có ích.** Cúng dường khéo đặt nơi Hội Chúng "thì lập tức thành tựu lợi ích dài lâu cho người đã quá vãng ấy".
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">Piṭṭhadhītalika</span>; bản Việt "Hình Nộm Bằng Bột". Pāḷi piṭṭha: bột; dhītalikā: búp bê, hình nộm.
+- Pāḷi <span class="pali">evaṁ tiṭṭhanti ñātayo</span>; bản Việt "(cho dầu) các thân quyến duy trì (hành động) như vậy". Hai chữ trong ngoặc là phần dịch giả thêm.
+- Pāḷi <span class="pali">ṭhānaso upakappatī</span>; bản Việt "lập tức thành tựu". Pāḷi ṭhānaso: ngay tại chỗ, tức thời.
+
+## Ý nghĩa
+
+Kệ không phủ nhận nỗi đau mất người thân, mà chỉ ra điều gì thật sự đến được với người đã khuất. Nước mắt dừng lại ở người khóc; vật thí đặt vào chỗ xứng đáng rồi hồi hướng thì đến được người nhận. Danh sách đối tượng cũng rộng: người quá vãng, chư thiên ở đất, và bốn vị hộ thế.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Ngạ quỷ](/tra-cuu/nga-quy/) · [Hồi hướng](/tra-cuu/hoi-huong/) · [Bố thí](/tra-cuu/bo-thi/) · [Tăng già](/tra-cuu/tang-gia/) · [Công đức](/tra-cuu/cong-duc/)
+
+## Nguồn tham khảo
+
+- Việt: Tỳ khưu Indacanda, Chuyện Ngạ Quỷ: [suttacentral.net/pv4/vi/indacanda](https://suttacentral.net/pv4/vi/indacanda)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/pv4/pli/ms](https://suttacentral.net/pv4/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/pv4 (không có; kệ 3-4 trùng kp7).
