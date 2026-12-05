@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Không Nung Nấu* (<span class="pali">Atapanīyasutta</span>). Kinh là mặt ngược của Iti 30: người làm lành không bị nung nấu vì nghĩ "Ta đã làm điều lành".
 
-> 📖 **Kinh tương đương (theo SuttaCentral):** Bản Sự Kinh T765 (chưa có trên site); trong bộ này còn Iti 65.
+> 📖 **Kinh tương đương (theo SuttaCentral):** Bản Sự Kinh T765 (chưa có trên site); trong bộ này còn [Iti 65](/blog/iti65-kinh-thien-hanh/).
 
 ## Mục lục Phật Thuyết Như Vậy trên site
 
@@ -37,7 +37,7 @@ draft: false
 **3. Chương Ba - Ba Pháp (Tikanipāta), 50 kinh:**
 
 - Phẩm I (Iti 50-59): [Iti 50 - Kinh Căn Bản](/blog/iti50-kinh-can-ban/) · [Iti 51 - Kinh Giới](/blog/iti51-kinh-gioi/) · [Iti 52 - Kinh Cảm Thọ Thứ Nhất](/blog/iti52-kinh-cam-tho-thu-nhat/) · [Iti 53 - Kinh Cảm Thọ Thứ Hai](/blog/iti53-kinh-cam-tho-thu-hai/) · [Iti 54 - Kinh Tầm Cầu Thứ Nhất](/blog/iti54-kinh-tam-cau-thu-nhat/) · [Iti 55 - Kinh Tầm Cầu Thứ Hai](/blog/iti55-kinh-tam-cau-thu-hai/) · [Iti 56 - Kinh Lậu Hoặc Thứ Nhất](/blog/iti56-kinh-lau-hoac-thu-nhat/) · [Iti 57 - Kinh Lậu Hoặc Thứ Hai](/blog/iti57-kinh-lau-hoac-thu-hai/) · [Iti 58 - Kinh Khát Ái](/blog/iti58-kinh-khat-ai/) · [Iti 59 - Kinh Thế Lực Ác Ma](/blog/iti59-kinh-the-luc-ac-ma/).
-- Phẩm II (Iti 60-69): [Iti 60 - Kinh Phước Nghiệp Sự](/blog/iti60-kinh-phuoc-nghiep-su/) · [Iti 61 - Kinh Con Mắt](/blog/iti61-kinh-con-mat/) · [Iti 62 - Kinh Căn](/blog/iti62-kinh-can/) · [Iti 63 - Kinh Thời Gian](/blog/iti63-kinh-thoi-gian/) · [Iti 64 - Kinh Ác Hành](/blog/iti64-kinh-ac-hanh/) · Iti 65-69 (sắp đăng).
+- Phẩm II (Iti 60-69): [Iti 60 - Kinh Phước Nghiệp Sự](/blog/iti60-kinh-phuoc-nghiep-su/) · [Iti 61 - Kinh Con Mắt](/blog/iti61-kinh-con-mat/) · [Iti 62 - Kinh Căn](/blog/iti62-kinh-can/) · [Iti 63 - Kinh Thời Gian](/blog/iti63-kinh-thoi-gian/) · [Iti 64 - Kinh Ác Hành](/blog/iti64-kinh-ac-hanh/) · [Iti 65 - Kinh Thiện Hành](/blog/iti65-kinh-thien-hanh/) · [Iti 66 - Kinh Thanh Tịnh](/blog/iti66-kinh-thanh-tinh/) · [Iti 67 - Kinh Trầm Lặng](/blog/iti67-kinh-tram-lang/) · [Iti 68 - Kinh Tham Thứ Nhất](/blog/iti68-kinh-tham-thu-nhat/) · Iti 69 (sắp đăng).
 - Phẩm III (Iti 70-79): sắp đăng.
 - Phẩm IV (Iti 80-89): sắp đăng.
 - Phẩm V (Iti 90-99): sắp đăng.
@@ -52,7 +52,7 @@ Phật Thuyết Như Vậy thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). C�
 
 ## Bối cảnh
 
-Kinh thứ tư của Phẩm I, Chương Hai Pháp, cặp của [Iti 30](/blog/iti30-kinh-nung-nau/). Theo SuttaCentral, tương đương nằm trong Bản Sự Kinh bản Hán và ở Iti 65 trong chính bộ này.
+Kinh thứ tư của Phẩm I, Chương Hai Pháp, cặp của [Iti 30](/blog/iti30-kinh-nung-nau/). Theo SuttaCentral, tương đương nằm trong Bản Sự Kinh bản Hán và ở [Iti 65](/blog/iti65-kinh-thien-hanh/) trong chính bộ này.
 
 Phật Thuyết Như Vậy (<span class="pali">Itivuttaka</span>, cũng gọi Như Thị Thuyết) là tập thứ tư của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 112 kinh chia bốn chương theo số pháp: một, hai, ba, bốn.
 
