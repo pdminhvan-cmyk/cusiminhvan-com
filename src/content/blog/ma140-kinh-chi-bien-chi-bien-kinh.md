@@ -85,6 +85,8 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 - **Theo SuttaCentral:** MA140 tương đương SN22.80 ([suttacentral.net/sn22.80](https://suttacentral.net/sn22.80)), Iti91, SA272 và T765.94. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
+- **Phật Thuyết Như Vậy:** [Iti 91 - Kinh Nghề Nuôi Sống](/blog/iti91-kinh-nghe-nuoi-song/): SuttaCentral ghi là kinh tương đương, cùng ví dụ que lửa thiêu xác.
+
 ## Tra cứu trong bài
 
 - **Khái niệm:** [Khất thực](/tra-cuu/khat-thuc/) · [Sa-môn](/tra-cuu/sa-mon/)

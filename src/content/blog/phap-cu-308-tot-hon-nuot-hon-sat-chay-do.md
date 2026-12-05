@@ -50,6 +50,7 @@ Bài học không chỉ dành cho người xuất gia. Bất cứ ai sống nh�
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - đối chiếu Hán: (đang bổ sung). Phẩm Địa Ngục 地獄品 không có câu khớp rõ với Dhp 308; chưa xác định nên không suy đoán.
 - **English:** *Dhammapada* 308, bản dịch Bhikkhu Sujato: *"It’d be better for the immoral and unrestrained to eat an iron ball, scorching, like a burning flame, than to eat the nation’s alms."*
+- **Phật Thuyết Như Vậy:** [Iti 91 - Kinh Nghề Nuôi Sống](/blog/iti91-kinh-nghe-nuoi-song/): kệ này cũng là bài kệ cuối của Iti 91.
 - **Phật Thuyết Như Vậy:** [Iti 48 - Kinh Đọa Xứ](/blog/iti48-kinh-doa-xu/): kệ này là bài kệ thứ ba của Iti 48, về hai hạng người bị đọa địa ngục (Pāḷi: https://suttacentral.net/iti48).
 
 ## Tra cứu trong bài
