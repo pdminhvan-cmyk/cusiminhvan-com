@@ -157,6 +157,8 @@ Kinh là một bản giáo khoa thu nhỏ: Tứ Thánh Đế được trình bà
 
 - **Phật Thuyết Như Vậy:** [Iti 41 - Kinh Thối Đọa Trí Tuệ](/blog/iti41-kinh-thoi-doa-tri-tue/): SuttaCentral xếp làm kinh tương đương; cùng câu kệ thế giới cùng chư Thiên an trú trong danh sắc (Pāḷi: https://suttacentral.net/iti41).
 
+- **Phật Thuyết Như Vậy:** [Iti 73 - Kinh An Tịnh Hơn](/blog/iti73-kinh-an-tinh-hon/): SuttaCentral xếp làm kinh tương đương; bài kệ về sắc, vô sắc và đoạn diệt.
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Lậu hoặc](/tra-cuu/lau-hoac/) · [Luân hồi](/tra-cuu/luan-hoi/) · [Vô thường](/tra-cuu/vo-thuong/) · [A-la-hán](/tra-cuu/a-la-han/)
