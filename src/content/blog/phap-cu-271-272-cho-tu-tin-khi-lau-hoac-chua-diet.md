@@ -58,6 +58,7 @@ Cái khéo của lời dạy là nó không bác bỏ điều gì. Giới, học
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Phụng Trì 奉持品, b. 27.16-27.17 (T 0569a12-15; SC Verse 466-467), tương ứng phẩm Pháp Trụ (Dhammaṭṭhavagga).
 - **English:** *Dhammapada* 271-272, bản dịch Bhikkhu Sujato: *"Not by precepts and observances, nor by much learning, nor by meditative immersion, nor by living in seclusion, / do I experience the bliss of renunciation not frequented by ordinary people. A mendicant cannot rest confident without attaining the end of defilements."*
+- **Phật Thuyết Như Vậy:** [Iti 102 - Kinh Đoạn Tận Lậu Hoặc](/blog/iti102-kinh-doan-tan-lau-hoac/): sự diệt tận lậu hoặc chỉ đến với người biết và thấy Bốn đế.
 
 ## Tra cứu trong bài
 

@@ -5,7 +5,7 @@ description: "Phật Thuyết Như Vậy 100: Đức Phật là vô thượng y 
 pubDate: 2027-05-19T11:00:00-06:00
 category: "kinh-dien"
 subcategory: "tieu-bo"
-tags: ["tieu-bo", "phat-thuyet-nhu-vay", "itivuttaka", "pali-tang"]
+tags: ["tieu-bo", "phat-thuyet-nhu-vay", "itivuttaka", "tap-bon-phap", "pali-tang"]
 work: "Itivuttaka (Phật Thuyết Như Vậy), Tiểu Bộ - Chương Bốn Pháp, Phẩm I, Brāhmaṇadhammayāgasutta"
 heroImage: "/images/posts/iti100-hero-v1.webp"
 heroAlt: "Vị lão tăng ngồi trên bệ đá trước sân chùa, khói từ đống lửa tế bốc lên phía sau lưng - Phật Thuyết Như Vậy 100"
@@ -44,7 +44,7 @@ draft: false
 
 **4. Chương Bốn - Bốn Pháp (Catukkanipāta), 13 kinh:**
 
-- Iti 100-112: **Iti 100 - Kinh Tế Tự Pháp** · Iti 101-112 (sắp đăng).
+- Iti 100-112: **Iti 100 - Kinh Tế Tự Pháp** · [Iti 101 - Kinh Dễ Được](/blog/iti101-kinh-de-duoc/) · [Iti 102 - Kinh Đoạn Tận Lậu Hoặc](/blog/iti102-kinh-doan-tan-lau-hoac/) · [Iti 103 - Kinh Sa-môn Bà-la-môn](/blog/iti103-kinh-sa-mon-ba-la-mon/) · [Iti 104 - Kinh Đầy Đủ Giới](/blog/iti104-kinh-day-du-gioi/) · Iti 105-112 (sắp đăng).
 
 Tên chương và phẩm theo bản Việt của Hòa thượng Thích Minh Châu; tên Việt của từng kinh là tên mô tả do người biên soạn đặt theo tên Pāḷi (bản dịch chỉ đánh số kinh).
 
