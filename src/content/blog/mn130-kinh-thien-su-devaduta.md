@@ -310,6 +310,8 @@ Ngoài ra, một bản ngắn hơn của cùng chủ đề — chỉ **ba thiên
 
 Một ghi chú về bản dịch: ở dấu hiệu thiên sứ thứ tư, bản Pāḷi liệt kê rất nhiều hình phạt (Chú giải: ba mươi hai loại), còn bản Việt của HT. Thích Minh Châu rút gọn thành "Họ đánh bằng roi, họ đánh bằng gậy … họ lấy gươm chặt đầu" — nên con số cụ thể lấy theo Chú giải, không lấy theo bản Việt.
 
+- **Ngạ Quỷ Sự:** [Pv 10 - Chuyện Ngạ Quỷ Sói Đầu](/blog/pv10-chuyen-nga-quy-soi-dau/): nữ ngạ quỷ biết bốn tháng nữa sẽ rơi vào địa ngục có bốn góc, bốn cửa, nền sắt cháy rực; SuttaCentral ghi đoạn này có liên hệ (nhắc đến) với MN 130.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Vua Yama (chưa có trang riêng) · [Vua Makhādeva](/tra-cuu/maghadeva/) · [Devadatta](/tra-cuu/devadatta/)
