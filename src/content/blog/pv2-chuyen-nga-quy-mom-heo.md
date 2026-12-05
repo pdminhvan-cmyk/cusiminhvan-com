@@ -23,7 +23,7 @@ draft: false
 
 ## Mục lục Ngạ Quỷ Sự trên site
 
-- **1. Phẩm Rắn (Uragavagga), Pv 1-12:** [Pv 1 - Chuyện Ngạ Quỷ Ví Như Cánh Đồng](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/) · **Pv 2 - Chuyện Ngạ Quỷ Mõm Heo** · [Pv 3 - Chuyện Ngạ Quỷ Miệng Thối](/blog/pv3-chuyen-nga-quy-mieng-thoi/) · [Pv 4 - Chuyện Ngạ Quỷ Hình Nộm Bằng Bột](/blog/pv4-chuyen-nga-quy-hinh-nom-bang-bot/) · Pv 5-12 (sắp đăng).
+- **1. Phẩm Rắn (Uragavagga), Pv 1-12:** [Pv 1 - Chuyện Ngạ Quỷ Ví Như Cánh Đồng](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/) · **Pv 2 - Chuyện Ngạ Quỷ Mõm Heo** · [Pv 3 - Chuyện Ngạ Quỷ Miệng Thối](/blog/pv3-chuyen-nga-quy-mieng-thoi/) · [Pv 4 - Chuyện Ngạ Quỷ Hình Nộm Bằng Bột](/blog/pv4-chuyen-nga-quy-hinh-nom-bang-bot/) · [Pv 5 - Chuyện Ngạ Quỷ Ở Bên Kia Vách Tường](/blog/pv5-chuyen-nga-quy-o-ben-kia-vach-tuong/) · [Pv 6 - Chuyện Ngạ Quỷ Ăn Năm Đứa Con Trai](/blog/pv6-chuyen-nga-quy-an-nam-dua-con-trai/) · [Pv 7 - Chuyện Ngạ Quỷ Ăn Bảy Đứa Con Trai](/blog/pv7-chuyen-nga-quy-an-bay-dua-con-trai/) · [Pv 8 - Chuyện Ngạ Quỷ Bò Đực](/blog/pv8-chuyen-nga-quy-bo-duc/) · Pv 9-12 (sắp đăng).
 - **2. Phẩm Ubbarī (Ubbarivagga), Pv 13-25:** Pv 13-25: sắp đăng.
 - **3. Tiểu Phẩm (Cūḷavagga), Pv 26-35:** Pv 26-35: sắp đăng.
 - **4. Đại Phẩm (Mahāvagga), Pv 36-51:** Pv 36-51: sắp đăng.
