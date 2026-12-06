@@ -125,6 +125,8 @@ Vua bố thí nhưng đồ ăn thô, chỉ cháo đậu, rau và một lát gừ
 - **Theo SuttaCentral:** tương đương Trường Bộ **DN23** Pāyāsisutta ([suttacentral.net/dn23](https://suttacentral.net/dn23)), Trường A-hàm DA7, T45 và một bản Phạn ngữ (pf10). Không có kinh Trung Bộ (MN) tương đương.
 - Trong Trung A-hàm, kinh này xếp vào phẩm Vương tương ưng vì nhân vật chính là một vị vua; DN23 lại nằm trong Trường Bộ.
 
+- **Thiên Cung Sự:** [Vv 74 - Thiên Cung của Uttara](/blog/vv74-thien-cung-cua-uttara/): chuyện thiên cung của một thanh niên Bà-la-môn từng phục vụ vua Pāyāsi (Tệ-túc).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Ba-tư-nặc](/tra-cuu/pasenadi/) · [A-la-hán](/tra-cuu/a-la-han/)

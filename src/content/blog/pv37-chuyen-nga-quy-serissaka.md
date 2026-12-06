@@ -135,6 +135,8 @@ Pv 37 có hai bài học lồng nhau. Một là người tà kiến có thể đ
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Thiên Cung Sự:** [Vv 74 - Thiên Cung của Uttara](/blog/vv74-thien-cung-cua-uttara/): thiên tử từng là thanh niên Bà-la-môn của vua Pāyāsi, nhận của cải rồi phân phối và dâng cúng bậc có giới hạnh.
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Ngũ giới](/tra-cuu/ngu-gioi/) · [Tà kiến](/tra-cuu/ta-kien/) · [Tam bảo](/tra-cuu/tam-bao/) · [Ngạ quỷ](/tra-cuu/nga-quy/)
