@@ -90,6 +90,8 @@ Cái đáng chú ý không phải là thần lực mà là sự khiêm hạ: v�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 2.31-2.40 - Nhóm Hai, Phẩm Thứ Tư](/blog/thag2-31-40-nhom-hai-pham-thu-tu/): câu kệ tâm như tảng đá của Tôn giả Nitaka (Thag 2.36), SuttaCentral ghi tương đương Ud 4.4.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Sāriputta](/tra-cuu/sariputta/) · [Tôn giả Mahā Moggallāna](/tra-cuu/moggallana/) · hai Dạ-xoa

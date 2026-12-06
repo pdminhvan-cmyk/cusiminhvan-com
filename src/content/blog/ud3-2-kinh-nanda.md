@@ -87,6 +87,8 @@ Kinh này cho thấy con đường không bắt đầu từ động cơ trong s�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 2.11-2.20 - Nhóm Hai, Phẩm Thứ Hai](/blog/thag2-11-20-nhom-hai-pham-thu-hai/): hai câu kệ của chính Tôn giả Nanda (Thag 2.19) kể lại thời mê trang sức và cách Ngài đưa tâm ra khỏi hữu.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Tôn giả Nanda · [Thiên chủ Sakka](/tra-cuu/sakka/)

@@ -58,6 +58,7 @@ Người trí cắt nó đi (<span class="pali">etampi chetvāna paribbajanti</s
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Ái Dục 愛欲品, b. 32.14-32.15 (T 0571a16-19; SC Verse 557-558), tương ứng phẩm Tham Ái (Taṇhāvagga).
 - **English:** *Dhammapada* 345-346, bản dịch Bhikkhu Sujato: *"The attentive say that shackle is not strong that’s made of iron, wood, or knots. But obsession with jeweled earrings, concern for your partners and children: / this, say the attentive, is a strong shackle dragging the indulgent down, hard to escape. Having cut this one too they go forth, unconcerned, having given up sensual pleasures."*
+- **Trưởng Lão Tăng Kệ:** [Thag 2.31-2.40 - Nhóm Hai, Phẩm Thứ Tư](/blog/thag2-31-40-nhom-hai-pham-thu-tu/): câu kệ của Tôn giả Isidinna (Thag 2.34) về người đắm bông tai ngọc, vợ con, SuttaCentral ghi tương đương phẩm Dhp 334-359.
 
 ## Tra cứu trong bài
 

@@ -62,6 +62,7 @@ Tích truyện còn làm sáng một điểm tinh tế: vị bá hộ đã **tha
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210). Phẩm tương ứng Daṇḍavagga là phẩm 18 **Đao Trượng** <span class="han">刀杖品</span> (T 0565a29), nhưng bản Hán không có câu đối ứng 1:1 cho kệ 136. Câu gần nghĩa nhất nằm ở phẩm 17 **Ác Hạnh** <span class="han">惡行品</span>, kệ 17.2: <span class="han">凡人為惡，不能自覺，愚癡快意，令後欝毒</span> (T 0564c23, SuttaCentral xếp là Verse 283). Nêu ra để tham khảo về ý, không phải bản dịch sát từng chữ của kệ Pāḷi 136.
 - **English:** *Dhammapada* 136, bản dịch Bhikkhu Sujato: *"The fool does not understand the evil that they do. But because of those deeds, that simpleton is tormented as if burnt by fire."*
+- **Trưởng Lão Tăng Kệ:** [Thag 2.11-2.20 - Nhóm Hai, Phẩm Thứ Hai](/blog/thag2-11-20-nhom-hai-pham-thu-hai/): câu kệ của Tôn giả Heraññakāni (Thag 2.13), SuttaCentral ghi tương đương phẩm Dhp 129-145.
 - **Phật Thuyết Như Vậy:** [Iti 30 - Kinh Nung Nấu](/blog/iti30-kinh-nung-nau/): SuttaCentral xếp làm kinh tương đương (Dhp 129-145); người làm ác, không làm lành bị nung nấu bởi ý nghĩ ta đã làm điều ác, sau đọa địa ngục (Pali: https://suttacentral.net/iti30).
 
 ## Tra cứu trong bài

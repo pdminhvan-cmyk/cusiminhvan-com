@@ -62,6 +62,7 @@ Phép thử của chính câu chuyện nằm ở chữ "thấy". Ngài không đ
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 19 **Già** <span class="han">老耗品</span> (T iv 565b25, SC Verse 318-331) gồm 14 câu nói về tuổi già và thân vô thường. Bản Hán của phẩm này không có câu đối ứng trực tiếp với kệ "kẻ làm nhà"; phần đối chiếu Hán đang được bổ sung, không gán nhầm để tránh sai lệch.
 - **English:** *Dhammapada* 153-154, bản dịch Bhikkhu Sujato: *"Transmigrating through countless rebirths, I've journeyed without reward… I've seen you, house-builder! You won't build a house again!… The mind, set on demolition, has reached the end of cravings."*
+- **Trưởng Lão Tăng Kệ:** [Thag 2.31-2.40 - Nhóm Hai, Phẩm Thứ Tư](/blog/thag2-31-40-nhom-hai-pham-thu-tu/): câu kệ của Tôn giả Sivaka (Thag 2.32) nói với người thợ làm nhà, SuttaCentral ghi tương đương Dhp 146-156.
 - **Trưởng Lão Tăng Kệ:** [Thag 1.71-1.80 - Phẩm Thứ Tám](/blog/thag1-71-80-nhom-mot-pham-thu-tam/): câu kệ của Tôn giả Meṇḍasira (Thag 1.78) có hai dòng đầu trùng Pháp Cú 153.
 
 ## Tra cứu trong bài
