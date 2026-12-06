@@ -279,6 +279,7 @@ Chàng Jotipāla ngạo mạn — người từng gọi Phật là "Sa-môn tr�
 - **Hán tạng:** Bản tương đương đầy đủ trong Trung A-hàm — [MA63 - Kinh Tì-bà-lăng-kỳ](/blog/ma63-kinh-ti-ba-lang-ky-ti-ba-lang-ky-kinh/) (phẩm Vua), **đã đăng trên site**. Điểm khác chính: bản Hán gọi tên nhân vật khác (Nan-đề-bà-la ↔ Ghaṭīkāra; Ưu-đa-la ↔ Jotipāla), kể hơn hai mươi nét giới thay vì mười hai, **không** nói thợ gốm là bậc Bất Lai, phép lạ mái nhà kéo dài **bốn tháng** (do oai thần Phật) thay vì ba tháng, và kết bằng đoạn Phật đối chiếu lời dạy "xưa chưa rốt ráo / nay đã rốt ráo". Xem đối chiếu đầy đủ ở bài MA63.
 - **Tăng Chi / nơi khác:** Nhân vật Ghaṭīkāra và lời đối đáp "Ta chính là Jotipāla" cũng xuất hiện trong văn hệ kệ tụng (Ghaṭīkāra ở Tương Ưng Phạm Thiên, SN 1.50) — nơi Ghaṭīkāra, sau khi sanh về Tịnh cư thiên, đến gặp Đức Phật Gotama. Mối liên hệ này **chưa đối chiếu** trong khuôn khổ bài.
 - **English:** *With Ghaṭīkāra* (Bhikkhu Sujato) — bản Anh đầy đủ cả ba lần Phật Kassapa đến nhà Ghaṭīkāra.
+- **Phật Sử:** [Bv 26 - Lịch Sử Đức Phật Kassapa](/blog/bv26-lich-su-duc-phat-kassapa/), bản kệ Phật Sử kể Jotipāla được Ghaṭikāra đưa đến gặp Đức Phật Kassapa và được thọ ký.
 
 ## Tra cứu trong bài
 
