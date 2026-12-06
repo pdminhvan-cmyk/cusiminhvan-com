@@ -1,0 +1,90 @@
+---
+title: "Vv 28 - Thiên Cung của Người Nữ Bố Thí Vật Thực thứ nhì (Thiên Cung Sự, Dutiya­bhikkhā­dāyikā­vimāna­vatthu)"
+seoTitle: "Vv 28 - Người Nữ Bố Thí Vật Thực 2: dâng vị tỳ khưu"
+description: "Thiên Cung Sự 28: người nữ thấy một vị tỳ khưu vô nhiễm, thanh tịnh, liền tự tay dâng vật thực với tâm tịnh tín. Chuyện khép lại Phẩm Cittalatā."
+pubDate: 2027-08-18T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "thien-cung-su", "vimanavatthu", "chu-thien", "pali-tang", "bo-thi", "moggallana"]
+work: "Vimānavatthu (Thiên Cung Sự), Tiểu Bộ - Thiên Cung Nữ Giới, Phẩm Cittalatā (Cittalatāvagga), Dutiyabhikkhādāyikāvimānavatthu"
+heroImage: "/images/posts/vv28-hero-v1.webp"
+heroAlt: "Một vị tỳ khưu ôm bát đứng trước căn nhà tranh trong làng, vài người ngồi nghỉ bên hiên - Thiên Cung Sự 28"
+faq:
+  - { q: "Người nhận vật thực trong Vv 28 là ai?", a: "Một vị tỳ khưu, được kệ tả là bậc vô nhiễm, thanh tịnh, không bị xao động." }
+  - { q: "Phẩm Cittalatā gồm những chuyện nào?", a: "Theo tóm lược bản Việt: người nữ tỳ, Lakhumā, người nữ bố thí bọt nước cơm, người nữ dòng hạ tiện, Bhadditthī, Soṇadinnā, Uposathā, Nandā, Sunandā và hai người nữ bố thí vật thực, tức Vv 18-28." }
+  - { q: "Vv 28 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv28/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv28/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv28"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Thiên Cung của Người Nữ Bố Thí Vật Thực thứ nhì* (<span class="pali">Dutiyabhikkhādāyikāvimānavatthu</span>). Lời đáp: "Tôi đã nhìn thấy vị tỳ khưu, bậc vô nhiễm, thanh tịnh, không bị xao động. Được tịnh tín, tôi đã tự tay dâng vật thực đến vị ấy." Chuyện khép lại Phẩm Cittalatā.
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương cho Vv 28. Chuyện song đôi: [Vv 27 - Thiên Cung của Người Nữ Bố Thí Vật Thực](/blog/vv27-thien-cung-cua-nguoi-nu-bo-thi-vat-thuc/). Chuyện kế tiếp là Vv 29 (sắp đăng), mở đầu Phẩm Pāricchattaka.
+
+## Mục lục Thiên Cung Sự trên site
+
+- **1. Phẩm Chiếc Ghế (Pīṭhavagga), Vv 1-17:** [Vv 1 - Thiên Cung Chiếc Ghế thứ nhất](/blog/vv1-thien-cung-chiec-ghe-thu-nhat/) · [Vv 2 - Thiên Cung Chiếc Ghế thứ nhì](/blog/vv2-thien-cung-chiec-ghe-thu-nhi/) · [Vv 3 - Thiên Cung Chiếc Ghế thứ ba](/blog/vv3-thien-cung-chiec-ghe-thu-ba/) · [Vv 4 - Thiên Cung Chiếc Ghế thứ tư](/blog/vv4-thien-cung-chiec-ghe-thu-tu/) · [Vv 5 - Thiên Cung Voi](/blog/vv5-thien-cung-voi/) · [Vv 6 - Thiên Cung Chiếc Thuyền thứ nhất](/blog/vv6-thien-cung-chiec-thuyen-thu-nhat/) · [Vv 7 - Thiên Cung Chiếc Thuyền thứ nhì](/blog/vv7-thien-cung-chiec-thuyen-thu-nhi/) · [Vv 8 - Thiên Cung Chiếc Thuyền thứ ba](/blog/vv8-thien-cung-chiec-thuyen-thu-ba/) · [Vv 9 - Thiên Cung Cây Đèn](/blog/vv9-thien-cung-cay-den/) · [Vv 10 - Thiên Cung của sự Cúng Dường Hạt Mè](/blog/vv10-thien-cung-cua-su-cung-duong-hat-me/) · [Vv 11 - Thiên Cung của Người Vợ Chung Thủy](/blog/vv11-thien-cung-cua-nguoi-vo-chung-thuy/) · [Vv 12 - Thiên Cung của Người Vợ Chung Thủy thứ nhì](/blog/vv12-thien-cung-cua-nguoi-vo-chung-thuy-thu-nhi/) · [Vv 13 - Thiên Cung của Người Con Dâu](/blog/vv13-thien-cung-cua-nguoi-con-dau/) · [Vv 14 - Thiên Cung của Người Con Dâu thứ nhì](/blog/vv14-thien-cung-cua-nguoi-con-dau-thu-nhi/) · [Vv 15 - Thiên Cung của Uttarā](/blog/vv15-thien-cung-cua-uttara/) · [Vv 16 - Thiên Cung của Sirimā](/blog/vv16-thien-cung-cua-sirima/) · [Vv 17 - Thiên Cung của Kesakārī](/blog/vv17-thien-cung-cua-kesakari/).
+- **2. Phẩm Cittalatā (Cittalatāvagga), Vv 18-28:** [Vv 18 - Thiên Cung của Người Nữ Tỳ](/blog/vv18-thien-cung-cua-nguoi-nu-ty/) · [Vv 19 - Thiên Cung của Lakhumā](/blog/vv19-thien-cung-cua-lakhuma/) · [Vv 20 - Thiên Cung của Người Nữ Bố Thí Bọt Nước Cơm](/blog/vv20-thien-cung-cua-nguoi-nu-bo-thi-bot-nuoc-com/) · [Vv 21 - Thiên Cung của Người Nữ Dòng Hạ Tiện](/blog/vv21-thien-cung-cua-nguoi-nu-dong-ha-tien/) · [Vv 22 - Thiên Cung của Bhadditthī](/blog/vv22-thien-cung-cua-bhadditthi/) · [Vv 23 - Thiên Cung của Soṇadinnā](/blog/vv23-thien-cung-cua-sonadinna/) · [Vv 24 - Thiên Cung của Uposathā](/blog/vv24-thien-cung-cua-uposatha/) · [Vv 25 - Thiên Cung của Saddhā](/blog/vv25-thien-cung-cua-saddha/) · [Vv 26 - Thiên Cung của Sunandā](/blog/vv26-thien-cung-cua-sunanda/) · [Vv 27 - Thiên Cung của Người Nữ Bố Thí Vật Thực](/blog/vv27-thien-cung-cua-nguoi-nu-bo-thi-vat-thuc/) · **Vv 28 - Thiên Cung của Người Nữ Bố Thí Vật Thực thứ nhì**.
+- **3. Phẩm Pāricchattaka (Pāricchattakavagga), Vv 29-38:** Vv 29-38: sắp đăng.
+- **4. Phẩm Mañjeṭṭhaka (Mañjiṭṭhakavagga), Vv 39-50:** Vv 39-50: sắp đăng.
+- **5. Phẩm Cỗ Xe Lớn (Mahārathavagga), Vv 51-64:** Vv 51-64: sắp đăng.
+- **6. Phẩm Pāyāsi (Pāyāsivagga), Vv 65-74:** Vv 65-74: sắp đăng.
+- **7. Phẩm Khéo Đặt Xuống (Sunikkhittavagga), Vv 75-85:** Vv 75-85: sắp đăng.
+
+Phẩm 1-4 là thiên cung nữ giới (Itthivimāna), phẩm 5-7 là thiên cung nam giới (Purisavimāna). Tên phẩm và tên từng chuyện theo bản Việt của Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Vv 1-85 theo SuttaCentral.
+
+Thiên Cung Sự thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Phật Thuyết Như Vậy](/blog/iti1-kinh-tham/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Ngạ Quỷ Sự](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Bối cảnh
+
+Chuyện thứ mười một, chuyện cuối của Phẩm Cittalatā. Người hỏi là Tôn giả Moggallāna (bản Việt ghi ngài Moggallāna; trong Pāḷi Mahāsaṅgīti câu dẫn này được lược bằng …pe…). Bài kệ riêng chỉ khác Vv 27 một chữ: Pāḷi <span class="pali">bhikkhuṁ</span> thay cho <span class="pali">buddhaṁ</span>. Cuối chuyện, bản Việt có phần tóm lược phẩm: "(Chuyện) người nữ tỳ, và luôn cả Lakhumā, rồi người nữ bố thí bọt nước cơm, người nữ dòng hạ tiện, Bhadditthī, và luôn cả Soṇadinnā, Uposathā, Nandā, luôn cả Sunandā, và hai người nữ bố thí vật thực; bởi vậy phẩm được gọi tên thế ấy." Pāḷi tương ứng ghi Niddā, Suniddā ở chỗ bản Việt ghi Nandā, Sunandā. Đây cũng là chỗ hết tụng phẩm thứ nhất.
+
+Thiên Cung Sự (<span class="pali">Vimānavatthu</span>) là tập thứ sáu của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 85 chuyện bằng kệ chia bảy phẩm: bốn phẩm thiên cung nữ giới và ba phẩm thiên cung nam giới. Mỗi chuyện kể một vị trời được hỏi do việc phước nào mà có cung điện và oai lực, rồi tự kể lại việc [bố thí](/tra-cuu/bo-thi/) hay việc lành đã làm khi còn là người. Tập này là cặp đối xứng với [Ngạ Quỷ Sự](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Nguyên văn
+
+Toàn bộ chuyện, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Thiên Cung của Người Nữ Bố Thí Vật Thực thứ nhì - Vv 28 (Dutiyabhikkhādāyikāvimānavatthu)</div><div class="kinh-body">
+<p class="pali">“Abhikkantena vaṇṇena,<br/>yā tvaṁ tiṭṭhasi devate;<br/>Obhāsentī disā sabbā,<br/>osadhī viya tārakā.<br/>Kena tetādiso vaṇṇo,<br/>…pe…<br/>vaṇṇo ca te sabbadisā pabhāsatī”ti.<br/>Sā devatā attamanā,<br/>…pe…<br/>yassa kammassidaṁ phalaṁ.<br/>“Ahaṁ manussesu manussabhūtā,<br/>Purimāya jātiyā manussaloke.<br/>Addasaṁ virajaṁ bhikkhuṁ,<br/>vippasannamanāvilaṁ;<br/>Tassa adāsahaṁ bhikkhaṁ,<br/>pasannā sehi pāṇibhi.<br/>Tena metādiso vaṇṇo,<br/>…pe…<br/>Vaṇṇo ca me sabbadisā pabhāsatī”ti.<br/>Dutiyabhikkhādāyikāvimānaṁ ekādasamaṁ.<br/>Tassuddānaṁ<br/>Dāsī ceva lakhumā ca,<br/>atha ācāmadāyikā;<br/>Caṇḍālī bhadditthī ceva,<br/>soṇadinnā uposathā;<br/>Niddā ceva suniddā ca,<br/>dve ca bhikkhāya dāyikā;<br/>Vaggo tena pavuccatīti.<br/>Itthivimāne dutiyo vaggo.<br/>Bhāṇavāraṁ paṭhamaṁ.</p>
+<p class="viet">“Hỡi nàng tiên, nàng đứng, với màu da nổi bật, khiến cho khắp các phương sáng rực lên, ví như ngôi sao osadhī.</p>
+<p class="viet">Do điều gì nàng có được màu da như thế ấy? Do điều gì mà (sự việc) được thành tựu cho nàng ở nơi đây? Và (do điều gì mà) các sự hưởng thụ thích ý sanh lên cho nàng?</p>
+<p class="viet">Hỡi nàng tiên có đại oai lực, ta hỏi nàng: ‘Khi là con người, nàng đã làm việc phước thiện gì? Do điều gì mà nàng có oai lực được rực sáng như vầy, và màu da của nàng chiếu sáng khắp các phương?’”</p>
+<p class="viet">Nàng tiên ấy hoan hỷ khi được ngài Moggallāna hỏi đến. Ðược hỏi câu hỏi, nàng đã giải thích quả báo này là của nghiệp nào:</p>
+<p class="viet">“Tôi, khi là con người ở cõi nhân loại, trong kiếp sống trước đây ở thế giới loài người, tôi đã nhìn thấy vị tỳ khưu, bậc vô nhiễm, thanh tịnh, không bị xao động. Được tịnh tín, tôi đã tự tay dâng vật thực đến vị ấy.</p>
+<p class="viet">Do điều ấy, tôi có được màu da như thế ấy. Do điều ấy mà (sự việc) được thành tựu cho tôi ở nơi đây. Và (do điều ấy) các sự hưởng thụ thích ý sanh lên cho tôi.</p>
+<p class="viet">Thưa vị tỳ khưu có đại oai lực, tôi trình bày cho ngài về việc phước thiện tôi đã làm khi là con người. Do điều ấy mà tôi có oai lực được rực sáng như vầy, và màu da của tôi chiếu sáng khắp các phương.”</p>
+<p class="viet">Thiên Cung của Người Nữ Bố Thí Vật Thực thứ nhì.</p>
+<p class="viet">Phẩm Cittalatā là thứ nhì.</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv28/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv28/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv28/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv28/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Việc lành.** "Tôi, khi là con người ở cõi nhân loại, trong kiếp sống trước đây ở thế giới loài người, tôi đã nhìn thấy vị tỳ khưu, bậc vô nhiễm, thanh tịnh, không bị xao động."
+
+**Tự tay.** "Được tịnh tín, tôi đã tự tay dâng vật thực đến vị ấy."
+
+**Quả.** "Do điều ấy, tôi có được màu da như thế ấy. Do điều ấy mà (sự việc) được thành tựu cho tôi ở nơi đây."
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">Addasaṁ virajaṁ bhikkhuṁ</span>; bản Việt "tôi đã nhìn thấy vị tỳ khưu, bậc vô nhiễm". Chỉ khác Vv 27 ở chữ bhikkhu thay cho buddha.
+- Pāḷi <span class="pali">Niddā ceva suniddā ca</span>; bản Việt "Nandā, luôn cả Sunandā". Tóm lược phẩm: Pāḷi ghi Niddā, Suniddā.
+- Pāḷi <span class="pali">Bhāṇavāraṁ paṭhamaṁ</span>; bản Việt "TỤNG PHẨM THỨ NHẤT". Bhāṇavāra: một phần tụng.
+
+## Ý nghĩa
+
+Đặt Vv 28 cạnh Vv 27, kinh văn cho thấy vật thực dâng một vị tỳ khưu thanh tịnh cũng đem lại quả lành như dâng đức Phật, miễn là tâm người cho tịnh tín và người nhận vô nhiễm. Phẩm Cittalatā khép lại với hai chuyện ngắn nhất, như một lời tóm: việc lành nhỏ, làm với tâm trong sạch, không phải là nhỏ.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Bố thí](/tra-cuu/bo-thi/) · [Nghiệp](/tra-cuu/nghiep/) · [Moggallāna](/tra-cuu/moggallana/)
+
+## Nguồn tham khảo
+
+- Việt: Tỳ khưu Indacanda, Chuyện Thiên Cung: [suttacentral.net/vv28/vi/indacanda](https://suttacentral.net/vv28/vi/indacanda)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/vv28/pli/ms](https://suttacentral.net/vv28/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/vv28 (không có).
