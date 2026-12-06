@@ -29,8 +29,8 @@ draft: false
 - **3. Xuất ly (<span class="pali">Nekkhammapāramī</span>), Cp 21-25:** **Cp 21 - Hạnh của Bồ-tát Yudhañjaya** · [Cp 22 - Hạnh của Bồ-tát Somanassa](/blog/cp22-hanh-cua-bo-tat-somanassa/) · [Cp 23 - Hạnh của Bồ-tát Ayoghara](/blog/cp23-hanh-cua-bo-tat-ayoghara/) · [Cp 24 - Hạnh của Bồ-tát Bhisa](/blog/cp24-hanh-cua-bo-tat-bhisa/) · [Cp 25 - Hạnh của Hiền trí Soṇa](/blog/cp25-hanh-cua-hien-tri-sona/).
 - **4. Quyết định (<span class="pali">Adhiṭṭhānapāramī</span>), Cp 26:** [Cp 26 - Hạnh của Hiền trí Temiya](/blog/cp26-hanh-cua-hien-tri-temiya/).
 - **5. Chân thật (<span class="pali">Saccapāramī</span>), Cp 27-32:** [Cp 27 - Hạnh của Khỉ chúa](/blog/cp27-hanh-cua-khi-chua/) · [Cp 28 - Hạnh của Đạo sĩ Sacca](/blog/cp28-hanh-cua-dao-si-sacca/) · [Cp 29 - Hạnh của Chim cút con](/blog/cp29-hanh-cua-chim-cut-con/) · [Cp 30 - Hạnh của Vua cá](/blog/cp30-hanh-cua-vua-ca/) · [Cp 31 - Hạnh của Bồ-tát Kaṇhadīpāyana](/blog/cp31-hanh-cua-bo-tat-kanhadipayana/) · [Cp 32 - Hạnh của Bồ-tát Sutasoma](/blog/cp32-hanh-cua-bo-tat-sutasoma/).
-- **6. Từ ái (<span class="pali">Mettāpāramī</span>), Cp 33-34:** Cp 33-34: sắp đăng.
-- **7. Hành xả (<span class="pali">Upekkhāpāramī</span>), Cp 35:** Cp 35: sắp đăng.
+- **6. Từ ái (<span class="pali">Mettāpāramī</span>), Cp 33-34:** [Cp 33 - Hạnh của Bồ-tát Suvaṇṇasāma](/blog/cp33-hanh-cua-bo-tat-suvannasama/) · [Cp 34 - Hạnh của Bồ-tát Ekarāja](/blog/cp34-hanh-cua-bo-tat-ekaraja/).
+- **7. Hành xả (<span class="pali">Upekkhāpāramī</span>), Cp 35:** [Cp 35 - Hạnh của Bồ-tát Mahālomahaṁsa](/blog/cp35-hanh-cua-bo-tat-mahalomahamsa/).
 
 Tên bài theo bản Việt của Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Cp 1-35 theo SuttaCentral.
 
