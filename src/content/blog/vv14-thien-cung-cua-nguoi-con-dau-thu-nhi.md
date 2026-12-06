@@ -1,0 +1,92 @@
+---
+title: "Vv 14 - Thiên Cung của Người Con Dâu thứ nhì (Thiên Cung Sự, Dutiya­suṇisā­vimāna­vatthu)"
+seoTitle: "Vv 14 - Người Con Dâu thứ nhì: dâng miếng bánh kem"
+description: "Thiên Cung Sự 14: nàng tiên kể khi làm con dâu trong nhà cha chồng đã tịnh tín tự tay dâng phần chia của mình, một miếng bánh kem, đến vị tỳ khưu thanh tịnh."
+pubDate: 2027-08-04T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "thien-cung-su", "vimanavatthu", "chu-thien", "pali-tang", "bo-thi", "moggallana"]
+work: "Vimānavatthu (Thiên Cung Sự), Tiểu Bộ - Thiên Cung Nữ Giới, Phẩm Chiếc Ghế (Pīṭhavagga), Dutiyasuṇisāvimānavatthu"
+heroImage: "/images/posts/vv14-hero-v1.webp"
+heroAlt: "Một người phụ nữ ngồi bên vách nhà đất múc thức ăn vào bát của ba vị tu sĩ áo nâu đứng thành hàng - Thiên Cung Sự 14"
+faq:
+  - { q: "Nàng tiên trong Vv 14 đã dâng gì?", a: "Khi là con dâu trong nhà cha chồng, nàng tịnh tín tự tay dâng phần chia của mình, một miếng bánh kem, đến vị tỳ khưu thanh tịnh." }
+  - { q: "Vì sao Vv 14 gần giống hệt Vv 13?", a: "Hai chuyện cùng khuôn kệ, chỉ khác vật thí; điều được nhấn mạnh là tâm tịnh tín và người nhận thanh tịnh, không phải món quà." }
+  - { q: "Vv 14 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv14/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv14/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv14"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Thiên Cung của Người Con Dâu thứ nhì* (<span class="pali">Dutiyasuṇisāvimānavatthu</span>). Nàng tiên kể: "Tôi, khi là con người ở cõi nhân loại, đã là người con dâu ở trong nhà của cha chồng. Tôi đã nhìn thấy vị tỳ khưu, bậc vô nhiễm, thanh tịnh, không bị xao động." Rồi "Được tịnh tín, tôi đã tự tay dâng phần chia (đã nhận được) đến vị ấy. Sau khi dâng cúng miếng bánh kem, tôi vui hưởng ở khu vườn Nandana (thuộc cõi Trời)."
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương cho Vv 14. Chuyện đôi: [Vv 13 - Thiên Cung của Người Con Dâu](/blog/vv13-thien-cung-cua-nguoi-con-dau/). Chuyện kế tiếp: [Vv 15 - Thiên Cung của Uttarā](/blog/vv15-thien-cung-cua-uttara/).
+
+## Mục lục Thiên Cung Sự trên site
+
+- **1. Phẩm Chiếc Ghế (Pīṭhavagga), Vv 1-17:** [Vv 1 - Thiên Cung Chiếc Ghế thứ nhất](/blog/vv1-thien-cung-chiec-ghe-thu-nhat/) · [Vv 2 - Thiên Cung Chiếc Ghế thứ nhì](/blog/vv2-thien-cung-chiec-ghe-thu-nhi/) · [Vv 3 - Thiên Cung Chiếc Ghế thứ ba](/blog/vv3-thien-cung-chiec-ghe-thu-ba/) · [Vv 4 - Thiên Cung Chiếc Ghế thứ tư](/blog/vv4-thien-cung-chiec-ghe-thu-tu/) · [Vv 5 - Thiên Cung Voi](/blog/vv5-thien-cung-voi/) · [Vv 6 - Thiên Cung Chiếc Thuyền thứ nhất](/blog/vv6-thien-cung-chiec-thuyen-thu-nhat/) · [Vv 7 - Thiên Cung Chiếc Thuyền thứ nhì](/blog/vv7-thien-cung-chiec-thuyen-thu-nhi/) · [Vv 8 - Thiên Cung Chiếc Thuyền thứ ba](/blog/vv8-thien-cung-chiec-thuyen-thu-ba/) · [Vv 9 - Thiên Cung Cây Đèn](/blog/vv9-thien-cung-cay-den/) · [Vv 10 - Thiên Cung của sự Cúng Dường Hạt Mè](/blog/vv10-thien-cung-cua-su-cung-duong-hat-me/) · [Vv 11 - Thiên Cung của Người Vợ Chung Thủy](/blog/vv11-thien-cung-cua-nguoi-vo-chung-thuy/) · [Vv 12 - Thiên Cung của Người Vợ Chung Thủy thứ nhì](/blog/vv12-thien-cung-cua-nguoi-vo-chung-thuy-thu-nhi/) · [Vv 13 - Thiên Cung của Người Con Dâu](/blog/vv13-thien-cung-cua-nguoi-con-dau/) · **Vv 14 - Thiên Cung của Người Con Dâu thứ nhì** · [Vv 15 - Thiên Cung của Uttarā](/blog/vv15-thien-cung-cua-uttara/) · [Vv 16 - Thiên Cung của Sirimā](/blog/vv16-thien-cung-cua-sirima/) · Vv 17 (sắp đăng).
+- **2. Phẩm Cittalatā (Cittalatāvagga), Vv 18-28:** Vv 18-28: sắp đăng.
+- **3. Phẩm Pāricchattaka (Pāricchattakavagga), Vv 29-38:** Vv 29-38: sắp đăng.
+- **4. Phẩm Mañjeṭṭhaka (Mañjiṭṭhakavagga), Vv 39-50:** Vv 39-50: sắp đăng.
+- **5. Phẩm Cỗ Xe Lớn (Mahārathavagga), Vv 51-64:** Vv 51-64: sắp đăng.
+- **6. Phẩm Pāyāsi (Pāyāsivagga), Vv 65-74:** Vv 65-74: sắp đăng.
+- **7. Phẩm Khéo Đặt Xuống (Sunikkhittavagga), Vv 75-85:** Vv 75-85: sắp đăng.
+
+Phẩm 1-4 là thiên cung nữ giới (Itthivimāna), phẩm 5-7 là thiên cung nam giới (Purisavimāna). Tên phẩm và tên từng chuyện theo bản Việt của Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Vv 1-85 theo SuttaCentral.
+
+Thiên Cung Sự thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Phật Thuyết Như Vậy](/blog/iti1-kinh-tham/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Ngạ Quỷ Sự](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Bối cảnh
+
+Chuyện thứ mười bốn của Phẩm Chiếc Ghế, tám bài kệ. Người hỏi là Tôn giả Moggallāna (bản Việt: ngài Moggallāna; Pāli moggallānena pucchitā). Lời kệ gần như trùng với Vv 13, chỉ khác món vật thí.
+
+Thiên Cung Sự (<span class="pali">Vimānavatthu</span>) là tập thứ sáu của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 85 chuyện bằng kệ chia bảy phẩm: bốn phẩm thiên cung nữ giới và ba phẩm thiên cung nam giới. Mỗi chuyện kể một vị trời được hỏi do việc phước nào mà có cung điện và oai lực, rồi tự kể lại việc [bố thí](/tra-cuu/bo-thi/) hay việc lành đã làm khi còn là người. Tập này là cặp đối xứng với [Ngạ Quỷ Sự](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Nguyên văn
+
+Toàn bộ chuyện, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Thiên Cung của Người Con Dâu thứ nhì - Vv 14 (Dutiyasuṇisāvimānavatthu)</div><div class="kinh-body">
+<p class="pali">“Abhikkantena vaṇṇena,<br/>yā tvaṁ tiṭṭhasi devate;<br/>Obhāsentī disā sabbā,<br/>osadhī viya tārakā.<br/>Kena tetādiso vaṇṇo,<br/>kena te idha mijjhati;<br/>Uppajjanti ca te bhogā,<br/>ye keci manaso piyā.<br/>Pucchāmi taṁ devi mahānubhāve,<br/>Manussabhūtā kimakāsi puññaṁ;<br/>Kenāsi evaṁ jalitānubhāvā,<br/>Vaṇṇo ca te sabbadisā pabhāsatī”ti.<br/>Sā devatā attamanā,<br/>moggallānena pucchitā;<br/>Pañhaṁ puṭṭhā viyākāsi,<br/>yassa kammassidaṁ phalaṁ.<br/>“Ahaṁ manussesu manussabhūtā,<br/>Suṇisā ahosiṁ sasurassa gehe.<br/>Addasaṁ virajaṁ bhikkhuṁ,<br/>vippasannamanāvilaṁ;<br/>Tassa adāsahaṁ bhāgaṁ,<br/>pasannā sehi pāṇibhi;<br/>Kummāsapiṇḍaṁ datvāna,<br/>modāmi nandane vane.<br/>Tena metādiso vaṇṇo,<br/>tena me idha mijjhati;<br/>Uppajjanti ca me bhogā,<br/>ye keci manaso piyā.<br/>Akkhāmi te bhikkhu mahānubhāva,<br/>Manussabhūtā yamakāsi puññaṁ;<br/>Tenamhi evaṁ jalitānubhāvā,<br/>Vaṇṇo ca me sabbadisā pabhāsatī”ti.<br/>Dutiyasuṇisāvimānaṁ cuddasamaṁ.</p>
+<p class="viet">“Hỡi nàng tiên, nàng đứng, với màu da nổi bật, khiến cho khắp các phương sáng rực lên, ví như ngôi sao osadhī.</p>
+<p class="viet">Do điều gì nàng có được màu da như thế ấy? Do điều gì mà (sự việc) được thành tựu cho nàng ở nơi đây? Và (do điều gì mà) các sự hưởng thụ thích ý sanh lên cho nàng?</p>
+<p class="viet">Hỡi nàng tiên có đại oai lực, ta hỏi nàng: ‘Khi là con người, nàng đã làm việc phước thiện gì? Do điều gì mà nàng có oai lực được rực sáng như vầy, và màu da của nàng chiếu sáng khắp các phương?’”</p>
+<p class="viet">Nàng tiên ấy hoan hỷ khi được ngài Moggallāna hỏi đến. Ðược hỏi câu hỏi, nàng đã giải thích quả báo này là của nghiệp nào:</p>
+<p class="viet">“Tôi, khi là con người ở cõi nhân loại, đã là người con dâu ở trong nhà của cha chồng. Tôi đã nhìn thấy vị tỳ khưu, bậc vô nhiễm, thanh tịnh, không bị xao động.</p>
+<p class="viet">Được tịnh tín, tôi đã tự tay dâng phần chia (đã nhận được) đến vị ấy. Sau khi dâng cúng miếng bánh kem, tôi vui hưởng ở khu vườn Nandana (thuộc cõi Trời).</p>
+<p class="viet">Do điều ấy, tôi có được màu da như thế ấy. Do điều ấy mà (sự việc) được thành tựu cho tôi ở nơi đây. Và (do điều ấy) các sự hưởng thụ thích ý sanh lên cho tôi.</p>
+<p class="viet">Thưa vị tỳ khưu có đại oai lực, tôi trình bày cho ngài về việc phước thiện tôi đã làm khi là con người. Do điều ấy mà tôi có oai lực được rực sáng như vầy, và màu da của tôi chiếu sáng khắp các phương.”</p>
+<p class="viet">Thiên Cung của Người Con Dâu thứ nhì.</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv14/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv14/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv14/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv14/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Câu hỏi.** "Hỡi nàng tiên, nàng đứng, với màu da nổi bật, khiến cho khắp các phương sáng rực lên, ví như ngôi sao osadhī."
+
+**Người con dâu.** "Tôi, khi là con người ở cõi nhân loại, đã là người con dâu ở trong nhà của cha chồng. Tôi đã nhìn thấy vị tỳ khưu, bậc vô nhiễm, thanh tịnh, không bị xao động."
+
+**Dâng phần chia.** "Được tịnh tín, tôi đã tự tay dâng phần chia (đã nhận được) đến vị ấy. Sau khi dâng cúng miếng bánh kem, tôi vui hưởng ở khu vườn Nandana (thuộc cõi Trời)."
+
+**Lời kết.** "Do điều ấy, tôi có được màu da như thế ấy. Do điều ấy mà (sự việc) được thành tựu cho tôi ở nơi đây."
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">Tassa adāsahaṁ bhāgaṁ</span>; bản Việt "tôi đã tự tay dâng phần chia (đã nhận được) đến vị ấy". Bhāga: phần chia.
+- Pāḷi <span class="pali">Kummāsapiṇḍaṁ datvāna</span>; bản Việt "Sau khi dâng cúng miếng bánh kem". Kummāsa là một món làm từ bột (thường hiểu là cháo hoặc bánh đậu); piṇḍa: nắm, miếng. Bản Việt dịch là bánh kem.
+- Pāḷi <span class="pali">pasannā sehi pāṇibhi</span>; bản Việt "Được tịnh tín, tôi đã tự tay". Sehi pāṇibhi: bằng chính tay mình.
+
+## Ý nghĩa
+
+Vv 14 lặp lại Vv 13 gần như từng chữ, chỉ thay bánh bột bằng miếng bánh kem. Sự lặp lại cho thấy kinh văn không quan tâm món vật thí là gì: điều được giữ nguyên trong cả hai chuyện là tâm tịnh tín, việc tự tay dâng và người nhận thanh tịnh. Quả báo cũng giống nhau, cùng vui hưởng ở vườn Nandana.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Bố thí](/tra-cuu/bo-thi/) · [Nghiệp](/tra-cuu/nghiep/) · [Moggallāna](/tra-cuu/moggallana/)
+
+## Nguồn tham khảo
+
+- Việt: Tỳ khưu Indacanda, Chuyện Thiên Cung: [suttacentral.net/vv14/vi/indacanda](https://suttacentral.net/vv14/vi/indacanda)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/vv14/pli/ms](https://suttacentral.net/vv14/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/vv14 (không có).
