@@ -1,0 +1,97 @@
+---
+title: "Vv 5 - Thiên Cung Voi (Thiên Cung Sự, Kuñjara­vimāna­vatthu)"
+seoTitle: "Vv 5 - Thiên Cung Voi: dâng chỗ ngồi rải hoa sen"
+description: "Thiên Cung Sự 5: nàng tiên cỡi voi sen bay trên không trung; khi làm người nàng dâng chỗ ngồi phủ vải, tự tay rải cánh sen hồng quanh chỗ ngồi vị chứng thiền."
+pubDate: 2027-07-26T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "thien-cung-su", "vimanavatthu", "chu-thien", "pali-tang", "bo-thi", "moggallana"]
+work: "Vimānavatthu (Thiên Cung Sự), Tiểu Bộ - Thiên Cung Nữ Giới, Phẩm Chiếc Ghế (Pīṭhavagga), Kuñjaravimānavatthu"
+heroImage: "/images/posts/vv5-hero-v1.webp"
+heroAlt: "Con voi đeo yên gấm, hai người ngồi trên lưng che lọng, bên dưới vài người đứng hầu cạnh đình mái nhọn - Thiên Cung Sự 5"
+faq:
+  - { q: "Nàng tiên trong Vv 5 đã làm phước gì?", a: "Khi làm người, nàng thấy một vị chứng thiền, dâng chỗ ngồi phủ lớp vải, rải bông hoa, và tịnh tín tự tay rắc cánh sen hồng quanh chỗ ngồi." }
+  - { q: "Vv 5 khuyên người muốn quả lớn làm gì?", a: "Nên dâng cúng chỗ ngồi đến những vị đang mang thân mạng cuối cùng, tức các bậc đã giải thoát." }
+  - { q: "Vv 5 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv5/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv5"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Thiên Cung Voi* (<span class="pali">Kuñjaravimānavatthu</span>). Tôn giả Moggallāna tả: "Con voi của nàng là vật cỡi cao quý, có sự trang hoàng với nhiều loại châu báu". Nàng đáp: khi làm người "tôi đã dâng chỗ ngồi được phủ lên lớp vải, được rải rắc các bông hoa."
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương cho Vv 5. Cùng chủ đề dâng chỗ ngồi: [Vv 1](/blog/vv1-thien-cung-chiec-ghe-thu-nhat/) - [Vv 4](/blog/vv4-thien-cung-chiec-ghe-thu-tu/). Chuyện kế tiếp: [Vv 6](/blog/vv6-thien-cung-chiec-thuyen-thu-nhat/).
+
+## Mục lục Thiên Cung Sự trên site
+
+- **1. Phẩm Chiếc Ghế (Pīṭhavagga), Vv 1-17:** [Vv 1 - Thiên Cung Chiếc Ghế thứ nhất](/blog/vv1-thien-cung-chiec-ghe-thu-nhat/) · [Vv 2 - Thiên Cung Chiếc Ghế thứ nhì](/blog/vv2-thien-cung-chiec-ghe-thu-nhi/) · [Vv 3 - Thiên Cung Chiếc Ghế thứ ba](/blog/vv3-thien-cung-chiec-ghe-thu-ba/) · [Vv 4 - Thiên Cung Chiếc Ghế thứ tư](/blog/vv4-thien-cung-chiec-ghe-thu-tu/) · **Vv 5 - Thiên Cung Voi** · [Vv 6 - Thiên Cung Chiếc Thuyền thứ nhất](/blog/vv6-thien-cung-chiec-thuyen-thu-nhat/) · [Vv 7 - Thiên Cung Chiếc Thuyền thứ nhì](/blog/vv7-thien-cung-chiec-thuyen-thu-nhi/) · [Vv 8 - Thiên Cung Chiếc Thuyền thứ ba](/blog/vv8-thien-cung-chiec-thuyen-thu-ba/) · Vv 9-17 (sắp đăng).
+- **2. Phẩm Cittalatā (Cittalatāvagga), Vv 18-28:** Vv 18-28: sắp đăng.
+- **3. Phẩm Pāricchattaka (Pāricchattakavagga), Vv 29-38:** Vv 29-38: sắp đăng.
+- **4. Phẩm Mañjeṭṭhaka (Mañjiṭṭhakavagga), Vv 39-50:** Vv 39-50: sắp đăng.
+- **5. Phẩm Cỗ Xe Lớn (Mahārathavagga), Vv 51-64:** Vv 51-64: sắp đăng.
+- **6. Phẩm Pāyāsi (Pāyāsivagga), Vv 65-74:** Vv 65-74: sắp đăng.
+- **7. Phẩm Khéo Đặt Xuống (Sunikkhittavagga), Vv 75-85:** Vv 75-85: sắp đăng.
+
+Phẩm 1-4 là thiên cung nữ giới (Itthivimāna), phẩm 5-7 là thiên cung nam giới (Purisavimāna). Tên phẩm và tên từng chuyện theo bản Việt của Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Vv 1-85 theo SuttaCentral.
+
+Thiên Cung Sự thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Phật Thuyết Như Vậy](/blog/iti1-kinh-tham/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Ngạ Quỷ Sự](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Bối cảnh
+
+Chuyện thứ năm của Phẩm Chiếc Ghế, mười hai bài kệ. Người hỏi là Tôn giả Moggallāna (bản Việt: ngài Moggallāna). Năm bài kệ đầu tả con voi sen và tiếng chuông vàng; câu hỏi không theo khuôn Vv 1-4 mà hỏi thẳng quả này do bố thí, giới hạnh hay chắp tay.
+
+Thiên Cung Sự (<span class="pali">Vimānavatthu</span>) là tập thứ sáu của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 85 chuyện bằng kệ chia bảy phẩm: bốn phẩm thiên cung nữ giới và ba phẩm thiên cung nam giới. Mỗi chuyện kể một vị trời được hỏi do việc phước nào mà có cung điện và oai lực, rồi tự kể lại việc [bố thí](/tra-cuu/bo-thi/) hay việc lành đã làm khi còn là người. Tập này là cặp đối xứng với [Ngạ Quỷ Sự](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Nguyên văn
+
+Toàn bộ chuyện, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Thiên Cung Voi - Vv 5 (Kuñjaravimānavatthu)</div><div class="kinh-body">
+<p class="pali">“Kuñjaro te varāroho,<br/>Nānāratanakappano;<br/>Ruciro thāmavā javasampanno,<br/>Ākāsamhi samīhati.<br/>Padumi padmapattakkhi,<br/>padmuppalajutindharo;<br/>Padmacuṇṇābhikiṇṇaṅgo,<br/>soṇṇapokkharamāladhā.<br/>Padumānusaṭaṁ maggaṁ,<br/>padmapattavibhūsitaṁ;<br/>Ṭhitaṁ vaggu manugghātī,<br/>mitaṁ gacchati vāraṇo.<br/>Tassa pakkamamānassa,<br/>soṇṇakaṁsā ratissarā;<br/>Tesaṁ suyyati nigghoso,<br/>tūriye pañcaṅgike yathā.<br/>Tassa nāgassa khandhamhi,<br/>sucivatthā alaṅkatā;<br/>Mahantaṁ accharāsaṅghaṁ,<br/>vaṇṇena atirocasi.<br/>Dānassa te idaṁ phalaṁ,<br/>atho sīlassa vā pana;<br/>Atho añjalikammassa,<br/>taṁ me akkhāhi pucchitā”ti.<br/>Sā devatā attamanā,<br/>moggallānena pucchitā;<br/>Pañhaṁ puṭṭhā viyākāsi,<br/>yassa kammassidaṁ phalaṁ.<br/>“Disvāna guṇasampannaṁ,<br/>jhāyiṁ jhānarataṁ sataṁ;<br/>Adāsiṁ pupphābhikiṇṇaṁ,<br/>āsanaṁ dussasanthataṁ.<br/>Upaḍḍhaṁ padmamālāhaṁ,<br/>āsanassa samantato;<br/>Abbhokirissaṁ pattehi,<br/>pasannā sehi pāṇibhi.<br/>Tassa kammakusalassa,<br/>idaṁ me īdisaṁ phalaṁ;<br/>Sakkāro garukāro ca,<br/>devānaṁ apacitā ahaṁ.<br/>Yo ve sammāvimuttānaṁ,<br/>santānaṁ brahmacārinaṁ;<br/>Pasanno āsanaṁ dajjā,<br/>evaṁ nande yathā ahaṁ.<br/>Tasmā hi attakāmena,<br/>mahattamabhikaṅkhatā;<br/>Āsanaṁ dātabbaṁ hoti,<br/>sarīrantimadhārinan”ti.<br/>Kuñjaravimānaṁ pañcamaṁ.</p>
+<p class="viet">“Con voi của nàng là vật cỡi cao quý, có sự trang hoàng với nhiều loại châu báu, khả ái, mạnh mẽ, có sự nhanh nhẹn, di chuyển an toàn ở không trung.</p>
+<p class="viet">Hỡi nàng có mắt hình lá sen, (con voi của nàng) có màu sắc tựa như hoa sen, có sự rực rỡ với màu sen hồng và sen xanh, có thân hình được rải rắc với nhụy phấn của hoa sen, có đeo tràng hoa sen bằng vàng.</p>
+<p class="viet">Con voi đi một cách đều đều, ổn định, êm đềm, không gây xóc ở con đường được rải đầy hoa sen, được tô điểm với những lá sen.</p>
+<p class="viet">Trong lúc con voi đang tiến bước, những chiếc chuông vàng (phát lên) âm thanh êm dịu. Tiếng ngân vang của chúng được nghe giống như từ năm loại nhạc cụ.</p>
+<p class="viet">Ở trên thân của con voi ấy, nàng với xiêm y tinh khiết, đã được trang điểm, sáng chói vượt trội đoàn tiên nữ đông đảo về phương diện sắc đẹp.</p>
+<p class="viet">Quả báo này của nàng là do sự bố thí, hay là do giới hạnh, hoặc của hành động chắp tay? Được hỏi, xin nàng hãy giải thích điều ấy cho ta.”</p>
+<p class="viet">Nàng tiên ấy hoan hỷ khi được ngài Moggallāna hỏi đến. Ðược hỏi câu hỏi, nàng đã giải thích quả báo này là của nghiệp nào:</p>
+<p class="viet">“Sau khi nhìn thấy vị thành tựu các đức hạnh, chứng thiền, thích thú về thiền, tốt lành, tôi đã dâng chỗ ngồi được phủ lên lớp vải, được rải rắc các bông hoa.</p>
+<p class="viet">Được tịnh tín, tôi đã tự tay rắc lên ở xung quanh chỗ ngồi với những cánh hoa sen của một nửa bông hoa sen hồng.</p>
+<p class="viet">Quả báo này như vầy của tôi là do nghiệp thiện ấy. Tôi có được sự tôn vinh, có được sự kính trọng, và được sùng bái bởi chư Thiên.</p>
+<p class="viet">Nếu người nào tịnh tín dâng cúng chỗ ngồi đến các vị hành Phạm hạnh, thanh tịnh, đã được chân chánh giải thoát, sẽ được vui sướng như thế giống như tôi vậy.</p>
+<p class="viet">Chính vì điều đó, những người mong mỏi lợi ích, ao ước quả báo lớn lao thì nên dâng cúng chỗ ngồi đến những vị đang mang thân mạng cuối cùng.”</p>
+<p class="viet">Thiên Cung Voi.</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv5/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv5/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Con voi.** "Con voi đi một cách đều đều, ổn định, êm đềm, không gây xóc ở con đường được rải đầy hoa sen, được tô điểm với những lá sen."
+
+**Câu hỏi.** "Quả báo này của nàng là do sự bố thí, hay là do giới hạnh, hoặc của hành động chắp tay?"
+
+**Việc đã làm.** "Được tịnh tín, tôi đã tự tay rắc lên ở xung quanh chỗ ngồi với những cánh hoa sen của một nửa bông hoa sen hồng."
+
+**Lời khuyên.** "những người mong mỏi lợi ích, ao ước quả báo lớn lao thì nên dâng cúng chỗ ngồi đến những vị đang mang thân mạng cuối cùng."
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">Kuñjaro te varāroho</span>; bản Việt "Con voi của nàng là vật cỡi cao quý". Kuñjara: voi; varāroha: vật cỡi quý.
+- Pāḷi <span class="pali">tūriye pañcaṅgike yathā</span>; bản Việt "giống như từ năm loại nhạc cụ". Pañcaṅgika tūriya: dàn nhạc năm thứ.
+- Pāḷi <span class="pali">jhāyiṁ jhānarataṁ sataṁ</span>; bản Việt "chứng thiền, thích thú về thiền, tốt lành". Jhāyī: người tu thiền; sata/santa: bậc hiền thiện.
+- Pāḷi <span class="pali">sarīrantimadhārinaṁ</span>; bản Việt "những vị đang mang thân mạng cuối cùng". Antima sarīra: thân cuối cùng, chỉ bậc A-la-hán.
+
+## Ý nghĩa
+
+Vv 5 nói rõ hơn nhóm Chiếc Ghế ở hai điểm. Người nhận là bậc chứng thiền, và nàng tiên nêu nguyên tắc chung: ai tịnh tín dâng chỗ ngồi đến các vị hành Phạm hạnh đã chân chánh giải thoát sẽ được vui như nàng. Hình ảnh voi sen là ảnh phản chiếu của việc làm: cánh sen rắc quanh chỗ ngồi trở thành con voi sen và con đường rải đầy hoa sen.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Bố thí](/tra-cuu/bo-thi/) · [Nghiệp](/tra-cuu/nghiep/) · [Phước điền](/tra-cuu/phuoc-dien/) · [Moggallāna](/tra-cuu/moggallana/)
+
+## Nguồn tham khảo
+
+- Việt: Tỳ khưu Indacanda, Chuyện Thiên Cung: [suttacentral.net/vv5/vi/indacanda](https://suttacentral.net/vv5/vi/indacanda)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/vv5/pli/ms](https://suttacentral.net/vv5/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/vv5 (không có).
