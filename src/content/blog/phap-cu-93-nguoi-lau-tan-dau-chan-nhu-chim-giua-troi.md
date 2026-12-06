@@ -61,6 +61,7 @@ Vì thế mới có hình ảnh cuối: <span class="pali">Ākāseva sakuntāna�
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 15 **A-la-hán** <span class="han">羅漢品</span>, câu <span class="han">世間習盡，不復仰食，虛心無患，已到脫處，譬如飛鳥，暫下輒逝</span> (T 0564b06, SuttaCentral xếp là Verse 259). Phẩm A-la-hán bản Hán gồm mười chương, thứ tự kệ không trùng khít Pāḷi; câu này đối ứng kệ Pāḷi 93.
 - **English:** *Dhammapada* 93, bản dịch Bhikkhu Sujato: *"One whose defilements have ended; who's not attached to food; whose domain is the liberation of the signless and the empty: their track is hard to trace, like birds in the sky."*
+- **Trưởng Lão Tăng Kệ:** [Thag 1.91-1.100 - Phẩm Thứ Mười](/blog/thag1-91-100-nhom-mot-pham-thu-muoi/): câu kệ của Tôn giả Vijaya (Thag 1.92) trùng Pháp Cú 93.
 
 ## Tra cứu trong bài
 

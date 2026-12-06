@@ -62,6 +62,7 @@ Chính câu chuyện Cakkhupāla là phép thử hai chiều cho câu kệ này.
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 9 **Song Yếu** <span class="han">雙要品</span>, câu <span class="han">心為法本，心尊心使，中心念惡，即言即行，罪苦自追，車轢于轍</span> (T 0562a13, SuttaCentral xếp là Verse 147). Bản Hán đặt chữ <span class="han">心</span> (tâm) ở vị trí <span class="pali">mano/dhammā</span> của Pāḷi, nghĩa vẫn thống nhất.
 - **English:** *Dhammapada* 1, bản dịch Bhikkhu Sujato: *"Intention is the leader of things; intention is first, they're made by intention. If with corrupt intent you speak or act, suffering follows you, like a wheel, the ox's foot."*
+- **Trưởng Lão Tăng Kệ:** [Thag 1.91-1.100 - Phẩm Thứ Mười](/blog/thag1-91-100-nhom-mot-pham-thu-muoi/), câu kệ của chính Tôn giả Cakkhupāla (Thag 1.95): đã mù, dù bò lê cũng đi, nhưng không đi cùng bạn xấu.
 
 ## Tra cứu trong bài
 

@@ -60,6 +60,7 @@ Nét thứ ba là chỗ khó nhất: **lấy Không và Vô tướng, sự giả
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 15 **La-hán** <span class="han">羅漢品</span>, câu <span class="han">量腹而食，無所藏積；心空無想，度眾行地；如空中鳥，遠逝無礙</span> (T 0564b04, SuttaCentral xếp là Verse 258). Bản Hán giữ sát hình ảnh "ăn vừa đủ – không tích trữ – tâm không, vô tưởng – chim giữa hư không bay xa không vướng".
 - **English:** *Dhammapada* 92, bản dịch Bhikkhu Sujato: *"They have made an end of accumulation, and eat according to need; their meditation is freedom, signless and empty — their path can't be traced, like that of birds in the sky."*
+- **Trưởng Lão Tăng Kệ:** [Thag 1.91-1.100 - Phẩm Thứ Mười](/blog/thag1-91-100-nhom-mot-pham-thu-muoi/): câu kệ của Tôn giả Vijaya (Thag 1.92), SuttaCentral ghi tương đương Pháp Cú 92-93.
 
 ## Tra cứu trong bài
 
