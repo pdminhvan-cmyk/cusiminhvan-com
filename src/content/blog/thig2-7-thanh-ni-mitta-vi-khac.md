@@ -94,6 +94,8 @@ Cùng một hạnh giữ giới, khác nhau ở chỗ tâm còn mong cầu hay k
 
 - **Thiên Cung Sự:** [Vv 19 - Thiên Cung của Lakhumā](/blog/vv19-thien-cung-cua-lakhuma/): bố thí cho các bậc Thinh Văn và giữ trai giới tám chi.
 
+- **Thiên Cung Sự:** [Vv 22](/blog/vv22-thien-cung-cua-bhadditthi/), [Vv 23](/blog/vv23-thien-cung-cua-sonadinna/), [Vv 24](/blog/vv24-thien-cung-cua-uposatha/): ba nữ cư sĩ ở Kimbilā, Nālandā, Sāketa giữ trai giới tám chi.
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Uposatha](/tra-cuu/uposatha/) · [Ái](/tra-cuu/ai-tanha/) · [Giải thoát](/tra-cuu/giai-thoat/)
