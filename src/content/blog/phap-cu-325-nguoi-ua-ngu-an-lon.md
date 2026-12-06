@@ -54,6 +54,7 @@ Cách Đức Phật dạy nhà vua cũng đáng học. Ngài không cấm, khôn
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - đối chiếu Hán: (đang bổ sung). Phẩm Tượng Dụ 象喻品 không có câu khớp rõ với Dhp 325; chưa xác định nên không suy đoán.
 - **English:** *Dhammapada* 325, bản dịch Bhikkhu Sujato: *"One who gets drowsy from overeating, fond of sleep, rolling round the bed like a great hog stuffed with grain: that dullard returns to the womb again and again."*
+- **Trưởng Lão Tăng Kệ:** [Thag 1.11-1.20 - Phẩm Thứ Hai](/blog/thag1-11-20-nhom-mot-pham-thu-hai/): câu kệ của Tôn giả Dāsaka (Thag 1.17) trùng Pháp Cú 325.
 
 ## Tra cứu trong bài
 

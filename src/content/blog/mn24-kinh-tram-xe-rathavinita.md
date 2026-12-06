@@ -256,6 +256,7 @@ Như vậy, hai bậc cao đức ấy cùng nhau khéo nói, cùng nhau tùy h�
 - **Hán tạng:** [MA9 - Kinh Thất Xa](/blog/ma9-kinh-that-xa-that-xa-kinh/) (Trung A-hàm 9, <span class="han">七車經</span>) — tương đương **đầy đủ**, cùng ví dụ bảy cỗ xe; bản Hán kể **tám phẩm** (thay vì mười đức), gọi #6/#7 là "đạo tích tri kiến / đạo tích đoạn trí", và dùng từ "Vô dư Niết-bàn" (<span class="han">無餘涅槃</span>) thay cho "vô thủ trước Bát-niết-bàn".
 - **Tăng Chi / Luật:** ví dụ "trạm xe" và bộ bảy thanh tịnh được nhắc lại trong truyền thống Thượng Tọa Bộ; bảy thanh tịnh là khung của *Visuddhimagga* (Thanh Tịnh Đạo) do ngài Buddhaghosa soạn.
 - **English:** *Chariots at the Ready* / *The Relay Chariots* (Bhikkhu Sujato / Bhikkhu Bodhi dịch *Rathavinīta Sutta*).
+- **Trưởng Lão Tăng Kệ:** [Thag 1.1-1.10 - Phẩm Thứ Nhất](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/), câu kệ của Tôn giả Puṇṇa Mantāṇiputta (Thag 1.4): nên gần gũi bậc sáng trí, thấy được mục đích.
 
 ## Tra cứu trong bài
 

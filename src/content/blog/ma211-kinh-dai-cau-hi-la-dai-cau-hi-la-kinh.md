@@ -124,6 +124,8 @@ Sau đó kinh hỏi về nhân sinh hữu đời sau (vô minh che, ái kết bu
 - **Theo SuttaCentral:** /api/parallels ghi MN 43, AN 4.175 và SA 251 (ghi chú của SuttaCentral cho rằng SA 251 gần với SN 22.127-132 hơn). Không có kinh Trường Bộ (DN) tương đương.
 - **Trung Bộ trên site:** [MN 43 - Đại kinh Phương Quảng](/blog/mn43-dai-kinh-phuong-quang-mahavedalla/).
 
+- **Trưởng Lão Tăng Kệ:** [Thag 1.1-1.10 - Phẩm Thứ Nhất](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/), câu kệ của Tôn giả Mahākoṭṭhita (Đại Câu-hi-la): rũ bỏ ác pháp như gió làm rụng lá.
+
 ## Tra cứu trong bài
 
 - **Khái niệm:** [Trí tuệ](/tra-cuu/tue-panna/) · [Thức](/tra-cuu/thuc-vinnana/) · [Chánh kiến](/tra-cuu/chanh-kien/) · [Bát chánh đạo](/tra-cuu/bat-chanh-dao/) · [Tứ vô sắc](/tra-cuu/tu-vo-sac/)

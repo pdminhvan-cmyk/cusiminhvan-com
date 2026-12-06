@@ -85,6 +85,8 @@ Kinh dạy hai điều. Với người bị nói: đừng vội quy cho ác ý, 
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 1.1-1.10 - Phẩm Thứ Nhất](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/), câu kệ của Tôn giả Piḷindavaccha (Thag 1.9): việc đến với Đức Phật là tốt đẹp.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Tôn giả Pilindavaccha

@@ -58,6 +58,7 @@ Câu chuyện Vakkali cho thấy lòng tin có thể đặt sai chỗ. Vakkali t
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Sa-môn 沙門品, b. 34.21 (T 0572b01-02; SC Verse 616), tương ứng phẩm Tỳ-kheo (Bhikkhuvagga). Bài Hán khớp từng ý với kệ Pāli: hoan hỷ, nương giáo pháp Phật, đạt cảnh tịch tịnh, các hành lắng yên.
 - **English:** *Dhammapada* 381, bản dịch Bhikkhu Sujato: *"A monk full of joy trusting in the Buddha’s teaching, would realize the peaceful state, the blissful stilling of conditions."*
+- **Trưởng Lão Tăng Kệ:** [Thag 1.11-1.20 - Phẩm Thứ Hai](/blog/thag1-11-20-nhom-mot-pham-thu-hai/): câu kệ của Tôn giả Cūḷavaccha (Thag 1.11) trùng Pháp Cú 381.
 
 ## Tra cứu trong bài
 
