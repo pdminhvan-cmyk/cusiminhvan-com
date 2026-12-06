@@ -357,6 +357,7 @@ Cấu trúc bài kinh đi từ **gần tới xa, từ lý tới quả**: trướ
 - **Hán tạng:** MN73 **không có** bản Trung A-hàm (MA) tương đương, nhưng có bản **Tạp A-hàm** song hành — [SA964 - Kinh Xuất Gia](/blog/sa964-kinh-xuat-gia/) (SuttaCentral xếp nhóm "sa-mn"). Hai bản cùng mạch (Vaccha hỏi thiện/bất thiện → loạt câu hỏi "bao nhiêu đệ tử đã đắc đạo" → thí dụ dòng nước → bốn tháng biệt trú → chỉ-quán → chứng A-la-hán), khác ở chỗ bản Hán thêm cảnh Phật im lặng ba lần, nêu quả Thánh cụ thể cho cư sĩ hưởng dục và khép bằng lời thọ ký; các tạng Sanskrit – Tạng khác *chưa đối chiếu*.
 - **Cùng nhân vật (Pāḷi):** Theo Chú giải, hai bài kinh ngay trước — MN71 (*Tevijjavacchagotta*) và MN72 (*Aggivacchagotta*) — cũng được thuyết cho chính du sĩ Vaccha này; ngoài ra là loạt kinh trong <span class="deva" lang="pi-Deva">अब्याकत-संयुत्त</span> *Abyākata-saṁyutta* (Tương Ưng Không Thuyết). Nội dung các bài ấy *chưa đối chiếu* trong phạm vi bài này.
 - **English:** *The Longer Discourse With Vacchagotta* (Bhikkhu Sujato).
+- **Trưởng Lão Tăng Kệ:** [Thag 1.111-1.120 - Phẩm Mười Hai](/blog/thag1-111-120-nhom-mot-pham-thu-muoi-hai/), câu kệ của Tôn giả Vacchagotta (Thag 1.112): có Tam minh, đã thành tựu mục đích.
 
 ## Tra cứu trong bài
 
