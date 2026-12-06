@@ -74,6 +74,8 @@ Câu trả lời giữ cả hai mặt: bố thí vẫn được làm và vẫn c
 - **Ba-la-mật:** đến bờ kia; bố thí mà còn thấy ta cho, người nhận, vật cho thì chưa đến.
 - **Ba sự không:** nói để phá cái thấy hư vọng, không phải để bỏ bố thí.
 
+- **Hạnh Tạng:** [Cp 1 - Hạnh của Bồ-tát Akitti](/blog/cp1-hanh-cua-bo-tat-akitti/), bố thí ba-la-mật theo Hạnh Tạng Pāḷi: đạo sĩ Akitti ba lần cho tô lá cây.
+
 ## Tra cứu trong bài
 
 - [Bố thí](/tra-cuu/bo-thi/)

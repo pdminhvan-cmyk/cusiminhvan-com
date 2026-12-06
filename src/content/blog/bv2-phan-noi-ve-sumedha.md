@@ -265,6 +265,8 @@ Bv 2 là gốc của khái niệm [Bồ Tát](/tra-cuu/bo-tat/) trong truyền t
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Hạnh Tạng:** [Cp 1 - Hạnh của Bồ-tát Akitti](/blog/cp1-hanh-cua-bo-tat-akitti/), bài mở đầu Hạnh Tạng: Đức Phật kể các hạnh ba-la-mật đã thực hành, bắt đầu từ bố thí.
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Ba-la-mật](/tra-cuu/ba-la-mat/) · [Thọ ký](/tra-cuu/tho-ky/) · [Bồ Tát](/tra-cuu/bo-tat/) · [Phát nguyện](/tra-cuu/phat-nguyen/) · [Lục thông](/tra-cuu/luc-thong/) · [Nhẫn nhục](/tra-cuu/nhan-nhuc/)

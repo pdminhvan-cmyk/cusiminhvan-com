@@ -117,6 +117,8 @@ Các phu nhân và nữ báu đến khuyên vua nhớ đến họ. Vua đáp:
 | Phép tu | 四梵室 | bốn Phạm trụ |
 | Số lần xả thân | 七反 | bảy lần |
 
+- **Hạnh Tạng:** [Cp 4 - Hạnh của Bồ-tát Mahāsudassana](/blog/cp4-hanh-cua-bo-tat-mahasudassana/), bài kệ Hạnh Tạng về đại thí của vua Mahāsudassana.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Tôn giả A-nan](/tra-cuu/ananda/) · [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/)
