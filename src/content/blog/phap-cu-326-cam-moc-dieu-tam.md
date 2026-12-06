@@ -54,6 +54,7 @@ Chữ <span class="pali">yoniso</span> đáng nhớ: chế ngự một cách đ�
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - đối chiếu Hán: (đang bổ sung). Phẩm Tượng Dụ 象喻品 không có câu khớp rõ với Dhp 326; chưa xác định nên không suy đoán.
 - **English:** *Dhammapada* 326, bản dịch Bhikkhu Sujato: *"In the past my mind wandered how it wished, where it liked, as it pleased. Now I’ll carefully guide it, as a trainer with a hook guides a rutting elephant."*
+- **Trưởng Lão Tăng Kệ:** [Thag 1.41-1.50](/blog/thag1-41-50-nhom-mot-pham-thu-nam/): câu kệ của Tôn giả Sānu (Thag 1.44) hỏi mẹ vì sao khóc khi con vẫn sống; [Thag 1.71-1.80](/blog/thag1-71-80-nhom-mot-pham-thu-tam/): câu kệ của Tôn giả Hatthārohaputta (Thag 1.77) trùng Pháp Cú 326.
 
 ## Tra cứu trong bài
 
