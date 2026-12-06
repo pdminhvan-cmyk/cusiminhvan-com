@@ -1,0 +1,92 @@
+---
+title: "Vv 1 - Thiên Cung Chiếc Ghế thứ nhất (Thiên Cung Sự, Paṭhama­pīṭha­vimāna­vatthu)"
+seoTitle: "Vv 1 - Thiên Cung Chiếc Ghế thứ nhất: ghế vàng"
+description: "Thiên Cung Sự 1: Tôn giả Moggallāna hỏi nàng tiên có chiếc ghế vàng bay theo ý muốn; nàng đáp vì khi làm người đã dâng chỗ ngồi cho khách đi đến."
+pubDate: 2027-07-22T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "thien-cung-su", "vimanavatthu", "chu-thien", "pali-tang", "bo-thi", "moggallana"]
+work: "Vimānavatthu (Thiên Cung Sự), Tiểu Bộ - Thiên Cung Nữ Giới, Phẩm Chiếc Ghế (Pīṭhavagga), Paṭhamapīṭhavimānavatthu"
+heroImage: "/images/posts/vv1-hero-v1.webp"
+heroAlt: "Cung điện mái cong giữa biển mây, một thiên nữ ngồi nơi cổng, mép phải thấp thoáng vị sư chắp tay - Thiên Cung Sự 1"
+faq:
+  - { q: "Nàng tiên trong Vv 1 đã làm phước gì?", a: "Khi là con người, nàng đã bố thí chỗ ngồi nhỏ cho những người khách đi đến, đã chào hỏi, chắp tay và dâng vật thí tùy theo khả năng." }
+  - { q: "Ai hỏi nàng tiên trong Vv 1?", a: "Tôn giả Moggallāna; bản Việt ghi nàng tiên hoan hỷ khi được ngài Moggallāna hỏi đến." }
+  - { q: "Vv 1 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv1"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Thiên Cung Chiếc Ghế thứ nhất* (<span class="pali">Paṭhamapīṭhavimānavatthu</span>). Tôn giả Moggallāna hỏi một nàng tiên: "Chiếc ghế của nàng làm bằng vàng, cao sang, di chuyển với tốc độ của tâm theo như ước muốn." Nàng đáp: "Tôi, khi là con người ở cõi nhân loại, đã bố thí chỗ ngồi nhỏ cho những người khách đi đến."
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương cho Vv 1. Bốn chuyện Chiếc Ghế (Vv 1-4) là một nhóm: [Vv 2](/blog/vv2-thien-cung-chiec-ghe-thu-nhi/) (ghế ngọc bích), [Vv 3](/blog/vv3-thien-cung-chiec-ghe-thu-ba/), [Vv 4](/blog/vv4-thien-cung-chiec-ghe-thu-tu/). Bộ đối xứng là Ngạ Quỷ Sự, mở đầu bằng [Pv 1 - Chuyện Ngạ Quỷ Ví Như Cánh Đồng](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Mục lục Thiên Cung Sự trên site
+
+- **1. Phẩm Chiếc Ghế (Pīṭhavagga), Vv 1-17:** **Vv 1 - Thiên Cung Chiếc Ghế thứ nhất** · [Vv 2 - Thiên Cung Chiếc Ghế thứ nhì](/blog/vv2-thien-cung-chiec-ghe-thu-nhi/) · [Vv 3 - Thiên Cung Chiếc Ghế thứ ba](/blog/vv3-thien-cung-chiec-ghe-thu-ba/) · [Vv 4 - Thiên Cung Chiếc Ghế thứ tư](/blog/vv4-thien-cung-chiec-ghe-thu-tu/) · Vv 5-17 (sắp đăng).
+- **2. Phẩm Cittalatā (Cittalatāvagga), Vv 18-28:** Vv 18-28: sắp đăng.
+- **3. Phẩm Pāricchattaka (Pāricchattakavagga), Vv 29-38:** Vv 29-38: sắp đăng.
+- **4. Phẩm Mañjeṭṭhaka (Mañjiṭṭhakavagga), Vv 39-50:** Vv 39-50: sắp đăng.
+- **5. Phẩm Cỗ Xe Lớn (Mahārathavagga), Vv 51-64:** Vv 51-64: sắp đăng.
+- **6. Phẩm Pāyāsi (Pāyāsivagga), Vv 65-74:** Vv 65-74: sắp đăng.
+- **7. Phẩm Khéo Đặt Xuống (Sunikkhittavagga), Vv 75-85:** Vv 75-85: sắp đăng.
+
+Phẩm 1-4 là thiên cung nữ giới (Itthivimāna), phẩm 5-7 là thiên cung nam giới (Purisavimāna). Tên phẩm và tên từng chuyện theo bản Việt của Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Vv 1-85 theo SuttaCentral.
+
+Thiên Cung Sự thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Phật Thuyết Như Vậy](/blog/iti1-kinh-tham/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Ngạ Quỷ Sự](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Bối cảnh
+
+Chuyện mở đầu Thiên Cung Sự, thuộc phần Thiên Cung Nữ Giới (Itthivimāna), Phẩm Chiếc Ghế (Pīṭhavagga), tám bài kệ. Người hỏi là Tôn giả Moggallāna (Mục-kiền-liên); bản Việt gọi là ngài Moggallāna, Pāli ghi moggallānena pucchitā. Khung chuyện lặp lại suốt phẩm: câu hỏi ba bài kệ, một câu dẫn của người kết tập, rồi lời đáp của vị trời. Bản Việt có câu kính lễ ở đầu bộ.
+
+Thiên Cung Sự (<span class="pali">Vimānavatthu</span>) là tập thứ sáu của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 85 chuyện bằng kệ chia bảy phẩm: bốn phẩm thiên cung nữ giới và ba phẩm thiên cung nam giới. Mỗi chuyện kể một vị trời được hỏi do việc phước nào mà có cung điện và oai lực, rồi tự kể lại việc [bố thí](/tra-cuu/bo-thi/) hay việc lành đã làm khi còn là người. Tập này là cặp đối xứng với [Ngạ Quỷ Sự](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Nguyên văn
+
+Toàn bộ chuyện, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Thiên Cung Chiếc Ghế thứ nhất - Vv 1 (Paṭhamapīṭhavimānavatthu)</div><div class="kinh-body">
+<p class="pali">“Pīṭhaṁ te sovaṇṇamayaṁ uḷāraṁ,<br/>Manojavaṁ gacchati yenakāmaṁ;<br/>Alaṅkate malyadhare suvatthe,<br/>Obhāsasi vijjurivabbhakūṭaṁ.<br/>Kena tetādiso vaṇṇo,<br/>kena te idha mijjhati;<br/>Uppajjanti ca te bhogā,<br/>ye keci manaso piyā.<br/>Pucchāmi taṁ devi mahānubhāve,<br/>Manussabhūtā kimakāsi puññaṁ;<br/>Kenāsi evaṁ jalitānubhāvā,<br/>Vaṇṇo ca te sabbadisā pabhāsatī”ti.<br/>Sā devatā attamanā,<br/>moggallānena pucchitā;<br/>Pañhaṁ puṭṭhā viyākāsi,<br/>yassa kammassidaṁ phalaṁ.<br/>“Ahaṁ manussesu manussabhūtā,<br/>Abbhāgatānāsanakaṁ adāsiṁ;<br/>Abhivādayiṁ añjalikaṁ akāsiṁ,<br/>Yathānubhāvañca adāsi dānaṁ.<br/>Tena metādiso vaṇṇo,<br/>tena me idha mijjhati;<br/>Uppajjanti ca me bhogā,<br/>ye keci manaso piyā.<br/>Akkhāmi te bhikkhu mahānubhāva,<br/>Manussabhūtā yamakāsi puññaṁ;<br/>Tenamhi evaṁ jalitānubhāvā,<br/>Vaṇṇo ca me sabbadisā pabhāsatī”ti.<br/>Paṭhamapīṭhavimānaṁ paṭhamaṁ.</p>
+<p class="viet">“Chiếc ghế của nàng làm bằng vàng, cao sang, di chuyển với tốc độ của tâm theo như ước muốn. Hỡi cô nàng đã được trang điểm, có mang vòng hoa, có y phục xinh đẹp, nàng chói sáng tựa như tia chớp ở đỉnh đám mây.</p>
+<p class="viet">Do điều gì nàng có được màu da như thế ấy? Do điều gì mà (sự việc) được thành tựu cho nàng ở nơi đây? Và (do điều gì mà) các sự hưởng thụ thích ý sanh lên cho nàng?</p>
+<p class="viet">Hỡi nàng tiên có đại oai lực, ta hỏi nàng: ‘Khi là con người, nàng đã làm việc phước thiện gì? Do điều gì mà nàng có oai lực được rực sáng như vầy, và màu da của nàng chiếu sáng khắp các phương?’”</p>
+<p class="viet">Nàng tiên ấy hoan hỷ khi được ngài Moggallāna hỏi đến. Ðược hỏi câu hỏi, nàng đã giải thích quả báo này là của nghiệp nào:</p>
+<p class="viet">“Tôi, khi là con người ở cõi nhân loại, đã bố thí chỗ ngồi nhỏ cho những người khách đi đến. Tôi đã chào hỏi, đã chắp tay, và đã dâng vật thí tùy theo khả năng.</p>
+<p class="viet">Do điều ấy, tôi có được màu da như thế ấy. Do điều ấy mà (sự việc) được thành tựu cho tôi ở nơi đây. Và (do điều ấy) các sự hưởng thụ thích ý sanh lên cho tôi.</p>
+<p class="viet">Thưa vị tỳ khưu có đại oai lực, tôi trình bày cho ngài về việc phước thiện tôi đã làm khi là con người. Do điều ấy mà tôi có oai lực được rực sáng như vầy, và màu da của tôi chiếu sáng khắp các phương.”</p>
+<p class="viet">Thiên Cung Chiếc Ghế thứ nhất.</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv1/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv1/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Câu hỏi.** "Chiếc ghế của nàng làm bằng vàng, cao sang, di chuyển với tốc độ của tâm theo như ước muốn." "Do điều gì nàng có được màu da như thế ấy? Do điều gì mà (sự việc) được thành tựu cho nàng ở nơi đây?"
+
+**Hỏi về phước.** "Khi là con người, nàng đã làm việc phước thiện gì?"
+
+**Việc đã làm.** "Tôi, khi là con người ở cõi nhân loại, đã bố thí chỗ ngồi nhỏ cho những người khách đi đến. Tôi đã chào hỏi, đã chắp tay, và đã dâng vật thí tùy theo khả năng."
+
+**Quả.** "Do điều ấy, tôi có được màu da như thế ấy. Do điều ấy mà (sự việc) được thành tựu cho tôi ở nơi đây."
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">sovaṇṇamayaṁ</span>; bản Việt "làm bằng vàng". Sovaṇṇamaya: làm bằng vàng; Vv 2 đổi thành ngọc bích.
+- Pāḷi <span class="pali">Manojavaṁ</span>; bản Việt "di chuyển với tốc độ của tâm". Manojava: nhanh như ý nghĩ.
+- Pāḷi <span class="pali">Abbhāgatānāsanakaṁ adāsiṁ</span>; bản Việt "đã bố thí chỗ ngồi nhỏ cho những người khách đi đến". Abbhāgata: khách đến; āsanaka: chỗ ngồi nhỏ.
+- Pāḷi <span class="pali">Yathānubhāvañca adāsi dānaṁ</span>; bản Việt "đã dâng vật thí tùy theo khả năng". Yathānubhāva: theo sức mình có.
+
+## Ý nghĩa
+
+Vv 1 đặt mẫu cho cả bộ: cung điện, ánh sáng và oai lực của vị trời đều được truy về một việc làm cụ thể khi còn làm người. Ở đây việc ấy rất nhỏ: một chỗ ngồi cho người khách vừa đến, kèm lời chào, cái chắp tay và chút vật thí vừa sức. Chuyện không đòi của cải lớn, chỉ đòi sự tiếp đón chân thành. Đọc cạnh Ngạ Quỷ Sự, nơi người keo kiệt chịu đói khát, Vv 1 cho thấy mặt kia của cùng một luật nhân quả.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Bố thí](/tra-cuu/bo-thi/) · [Nghiệp](/tra-cuu/nghiep/) · [Phước điền](/tra-cuu/phuoc-dien/) · [Moggallāna](/tra-cuu/moggallana/)
+
+## Nguồn tham khảo
+
+- Việt: Tỳ khưu Indacanda, Chuyện Thiên Cung: [suttacentral.net/vv1/vi/indacanda](https://suttacentral.net/vv1/vi/indacanda)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/vv1/pli/ms](https://suttacentral.net/vv1/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/vv1 (không có).
