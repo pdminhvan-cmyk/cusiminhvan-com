@@ -59,6 +59,7 @@ Câu chuyện Nan-đà là phép thử sống cho cặp kệ này. Lúc đầu, 
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 9 **Song Yếu** <span class="han">雙要品</span>, hai câu <span class="han">蓋屋不密，天雨則漏，意不惟行，淫泆為穿</span> (T 0562b03, SuttaCentral xếp là Verse 159) và <span class="han">蓋屋善密，雨則不漏，攝意惟行，淫泆不生</span> (T 0562b04, Verse 160). Bản Hán giữ nguyên cặp hình ảnh mái nhà – mưa, chỉ dùng chữ <span class="han">淫泆</span> (dâm dật) ở chỗ Pāḷi nói <span class="pali">rāga</span> (tham dục), nghĩa vẫn thống nhất.
 - **English:** *Dhammapada* 13-14, bản dịch Bhikkhu Sujato: *"Just as rain seeps into a poorly roofed house, lust seeps into an undeveloped mind. Just as rain doesn't seep into a well roofed house, lust doesn't seep into a well developed mind."*
+- **Trưởng Lão Tăng Kệ:** [Thag 2.1-2.10 - Nhóm Hai, Phẩm Thứ Nhất](/blog/thag2-1-10-nhom-hai-pham-thu-nhat/): câu kệ của Tôn giả Rādha (Thag 2.7) trùng ý Pháp Cú 13-14, ví dụ mái nhà lợp vụng và lợp khéo.
 
 ## Tra cứu trong bài
 
