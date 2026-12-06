@@ -353,6 +353,7 @@ Và "pháp kế thừa" Ngài trao cho A-nan lần này không còn là nếp tr
 - **Pāḷi:** bản tương đương là **MN83** (*Maghadevasutta*) — [Kinh Makhàdeva](/blog/mn83-kinh-makhadeva-maghadeva/), đã đăng trên trang. SuttaCentral xếp đây là cặp song tạng "ma-mn".
 - **Bổn Sanh (Jātaka):** chuyện vua Maghadeva được kể lại trong *Makhādeva Jātaka* (Jā 9); chuyện vua Nimi lên thiên giới là *Nimi Jātaka* (Jā 541) — **chưa đối chiếu** bản gốc trong bài này.
 - **English:** *Mahādeva's Mango Grove* (Bhikkhu Sujato / Bhikkhu Anālayo dịch & nghiên cứu Madhyama Āgama).
+- **Hạnh Tạng:** [Cp 6 - Hạnh của Đức Vua Nimi](/blog/cp6-hanh-cua-duc-vua-nimi/), bài kệ Pāḷi trong Hạnh Tạng về hạnh bố thí của vua Nimi (Ni-di).
 
 Bảng dưới nêu những điểm khác lớn giữa hai bản (phần nào chưa mở nguồn thì ghi **chưa đối chiếu**):
 
