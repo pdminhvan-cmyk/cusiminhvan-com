@@ -1,0 +1,89 @@
+---
+title: "Vv 49 - Thiên Cung do sự Đảnh Lễ (Thiên Cung Sự, Vandana-vimana-vatthu)"
+seoTitle: "Vv 49 - Thiên Cung do sự Đảnh Lễ: một lần chắp tay"
+description: "Thiên Cung Sự 49: nàng tiên chỉ đảnh lễ chân các vị Sa-môn có giới hạnh, làm cho tâm tịnh tín và chắp tay, mà được màu da chiếu sáng khắp các phương."
+pubDate: 2027-09-08T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "thien-cung-su", "vimanavatthu", "chu-thien", "pali-tang", "tang-gia"]
+work: "Vimanavatthu (Thiên Cung Sự), Tiểu Bộ - Thiên Cung Nữ Giới, Phẩm Mañjiṭṭhaka (Mañjiṭṭhakavagga), Vandanavimanavatthu"
+heroImage: "/images/posts/vv49-hero-v1.webp"
+heroAlt: "Em nhỏ quỳ chắp tay trước vị sư già đang ngồi trên sân chùa lát đá, tranh mực nâu - Thiên Cung Sự 49"
+faq:
+  - { q: "Nàng tiên trong Vv 49 đã làm gì?", a: "Nàng không bố thí vật gì. Khi còn là người, nàng thấy các vị Sa-môn có giới hạnh, đảnh lễ chân các vị, làm cho tâm tịnh tín và chắp tay với lòng phấn chấn." }
+  - { q: "Ai hỏi nàng tiên?", a: "Bản Việt ghi nàng hoan hỷ khi được Tôn giả Moggallāna hỏi đến." }
+  - { q: "Vv 49 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 49." }
+source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv49/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv49"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Thiên Cung do sự Đảnh Lễ* (<span class="pali">Vandanavimanavatthu</span>). Lời đáp: "sau khi nhìn thấy các vị Sa-môn có giới hạnh, tôi đã đảnh lễ các bàn chân, và tôi đã làm cho tâm được tịnh tín." Một trong những chuyện ngắn nhất tập, không có vật bố thí nào.
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương. Chuyện trước: [Vv 48 - Thiên Cung Khúc Mía](/blog/vv48-thien-cung-khuc-mia/). Chuyện kế tiếp: [Vv 50 - Thiên Cung của Rajjumālā](/blog/vv50-thien-cung-cua-rajjumala/).
+
+## Mục lục Thiên Cung Sự trên site
+
+- **1. Phẩm Chiếc Ghế (Pīṭhavagga), Vv 1-17:** [Vv 1 - Thiên Cung Chiếc Ghế thứ nhất](/blog/vv1-thien-cung-chiec-ghe-thu-nhat/) · [Vv 2 - Thiên Cung Chiếc Ghế thứ nhì](/blog/vv2-thien-cung-chiec-ghe-thu-nhi/) · [Vv 3 - Thiên Cung Chiếc Ghế thứ ba](/blog/vv3-thien-cung-chiec-ghe-thu-ba/) · [Vv 4 - Thiên Cung Chiếc Ghế thứ tư](/blog/vv4-thien-cung-chiec-ghe-thu-tu/) · [Vv 5 - Thiên Cung Voi](/blog/vv5-thien-cung-voi/) · [Vv 6 - Thiên Cung Chiếc Thuyền thứ nhất](/blog/vv6-thien-cung-chiec-thuyen-thu-nhat/) · [Vv 7 - Thiên Cung Chiếc Thuyền thứ nhì](/blog/vv7-thien-cung-chiec-thuyen-thu-nhi/) · [Vv 8 - Thiên Cung Chiếc Thuyền thứ ba](/blog/vv8-thien-cung-chiec-thuyen-thu-ba/) · [Vv 9 - Thiên Cung Cây Đèn](/blog/vv9-thien-cung-cay-den/) · [Vv 10 - Thiên Cung của sự Cúng Dường Hạt Mè](/blog/vv10-thien-cung-cua-su-cung-duong-hat-me/) · [Vv 11 - Thiên Cung của Người Vợ Chung Thủy](/blog/vv11-thien-cung-cua-nguoi-vo-chung-thuy/) · [Vv 12 - Thiên Cung của Người Vợ Chung Thủy thứ nhì](/blog/vv12-thien-cung-cua-nguoi-vo-chung-thuy-thu-nhi/) · [Vv 13 - Thiên Cung của Người Con Dâu](/blog/vv13-thien-cung-cua-nguoi-con-dau/) · [Vv 14 - Thiên Cung của Người Con Dâu thứ nhì](/blog/vv14-thien-cung-cua-nguoi-con-dau-thu-nhi/) · [Vv 15 - Thiên Cung của Uttarā](/blog/vv15-thien-cung-cua-uttara/) · [Vv 16 - Thiên Cung của Sirimā](/blog/vv16-thien-cung-cua-sirima/) · [Vv 17 - Thiên Cung của Kesakārī](/blog/vv17-thien-cung-cua-kesakari/).
+- **2. Phẩm Cittalatā (Cittalatāvagga), Vv 18-28:** [Vv 18 - Thiên Cung của Người Nữ Tỳ](/blog/vv18-thien-cung-cua-nguoi-nu-ty/) · [Vv 19 - Thiên Cung của Lakhumā](/blog/vv19-thien-cung-cua-lakhuma/) · [Vv 20 - Thiên Cung của Người Nữ Bố Thí Bọt Nước Cơm](/blog/vv20-thien-cung-cua-nguoi-nu-bo-thi-bot-nuoc-com/) · [Vv 21 - Thiên Cung của Người Nữ Dòng Hạ Tiện](/blog/vv21-thien-cung-cua-nguoi-nu-dong-ha-tien/) · [Vv 22 - Thiên Cung của Bhadditthī](/blog/vv22-thien-cung-cua-bhadditthi/) · [Vv 23 - Thiên Cung của Soṇadinnā](/blog/vv23-thien-cung-cua-sonadinna/) · [Vv 24 - Thiên Cung của Uposathā](/blog/vv24-thien-cung-cua-uposatha/) · [Vv 25 - Thiên Cung của Saddhā](/blog/vv25-thien-cung-cua-saddha/) · [Vv 26 - Thiên Cung của Sunandā](/blog/vv26-thien-cung-cua-sunanda/) · [Vv 27 - Thiên Cung của Người Nữ Bố Thí Vật Thực](/blog/vv27-thien-cung-cua-nguoi-nu-bo-thi-vat-thuc/) · [Vv 28 - Thiên Cung của Người Nữ Bố Thí Vật Thực thứ nhì](/blog/vv28-thien-cung-cua-nguoi-nu-bo-thi-vat-thuc-thu-nhi/).
+- **3. Phẩm Pāricchattaka (Pāricchattakavagga), Vv 29-38:** [Vv 29 - Thiên Cung Cao Sang](/blog/vv29-thien-cung-cao-sang/) · [Vv 30 - Thiên Cung của Người Nữ Bố Thí Mía](/blog/vv30-thien-cung-cua-nguoi-nu-bo-thi-mia/) · [Vv 31 - Thiên Cung Chiếc Ghế Dài](/blog/vv31-thien-cung-chiec-ghe-dai/) · [Vv 32 - Thiên Cung của Latā](/blog/vv32-thien-cung-cua-lata/) · [Vv 33 - Thiên Cung của Guttila](/blog/vv33-thien-cung-cua-guttila/) · [Vv 34 - Thiên Cung Tỏa Sáng Rực Rỡ](/blog/vv34-thien-cung-toa-sang-ruc-ro/) · [Vv 35 - Thiên Cung của Sesavatī](/blog/vv35-thien-cung-cua-sesavati/) · [Vv 36 - Thiên Cung của Mallikā](/blog/vv36-thien-cung-cua-mallika/) · [Vv 37 - Thiên Cung của Visālakkhī](/blog/vv37-thien-cung-cua-visalakkhi/) · [Vv 38 - Thiên Cung Pāricchattaka](/blog/vv38-thien-cung-paricchattaka/).
+- **4. Phẩm Mañjeṭṭhaka (Mañjiṭṭhakavagga), Vv 39-50:** [Vv 39 - Thiên Cung Màu Đỏ Tía](/blog/vv39-thien-cung-mau-do-tia/) · [Vv 40 - Thiên Cung Rực Rỡ](/blog/vv40-thien-cung-ruc-ro/) · [Vv 41 - Thiên Cung Long Tượng](/blog/vv41-thien-cung-long-tuong/) · [Vv 42 - Thiên Cung của Alomā](/blog/vv42-thien-cung-cua-aloma/) · [Vv 43 - Thiên Cung của Người Nữ Bố Thí Cháo Chua](/blog/vv43-thien-cung-cua-nguoi-nu-bo-thi-chao-chua/) · [Vv 44 - Thiên Cung Trú Xá](/blog/vv44-thien-cung-tru-xa/) · [Vv 45 - Thiên Cung của Bốn Phụ Nữ](/blog/vv45-thien-cung-cua-bon-phu-nu/) · [Vv 46 - Thiên Cung Vườn Xoài](/blog/vv46-thien-cung-vuon-xoai/) · [Vv 47 - Thiên Cung Màu Vàng](/blog/vv47-thien-cung-mau-vang/) · [Vv 48 - Thiên Cung Khúc Mía](/blog/vv48-thien-cung-khuc-mia/) · **Vv 49 - Thiên Cung do sự Đảnh Lễ** · [Vv 50 - Thiên Cung của Rajjumālā](/blog/vv50-thien-cung-cua-rajjumala/).
+- **5. Phẩm Cỗ Xe Lớn (Mahārathavagga), Vv 51-64:** [Vv 51 - Thiên Cung của Thiên tử Ếch](/blog/vv51-thien-cung-cua-thien-tu-ech/) · [Vv 52 - Thiên Cung của Revatī](/blog/vv52-thien-cung-cua-revati/) · Vv 53-64 (sắp đăng).
+- **6. Phẩm Pāyāsi (Pāyāsivagga), Vv 65-74:** Vv 65-74: sắp đăng.
+- **7. Phẩm Khéo Đặt Xuống (Sunikkhittavagga), Vv 75-85:** Vv 75-85: sắp đăng.
+
+Phẩm 1-4 là thiên cung nữ giới (Itthivimāna), phẩm 5-7 là thiên cung nam giới (Purisavimāna). Tên phẩm và tên từng chuyện theo bản Việt của Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Vv 1-85 theo SuttaCentral.
+
+Thiên Cung Sự thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Phật Thuyết Như Vậy](/blog/iti1-kinh-tham/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Ngạ Quỷ Sự](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Bối cảnh
+
+Chuyện thứ mười một của Phẩm Mañjiṭṭhaka. Câu hỏi là khuôn quen thuộc: nàng tiên đứng sáng rực như ngôi sao osadhī, do điều gì mà có màu da ấy. Người hỏi là Tôn giả [Moggallāna](/tra-cuu/moggallana/), theo câu dẫn của bản Việt. Lời đáp chỉ một bài kệ.
+
+Thiên Cung Sự (<span class="pali">Vimanavatthu</span>) là tập thứ sáu của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 85 chuyện bằng kệ chia bảy phẩm: bốn phẩm thiên cung nữ giới và ba phẩm thiên cung nam giới. Mỗi chuyện kể một vị trời được hỏi do việc phước nào mà có cung điện và oai lực, rồi tự kể lại việc [bố thí](/tra-cuu/bo-thi/) hay việc lành đã làm khi còn là người. Tập này là cặp đối xứng với [Ngạ Quỷ Sự](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Nguyên văn
+
+Toàn bộ chuyện, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Thiên Cung do sự Đảnh Lễ - Vv 49 (Vandanavimanavatthu)</div><div class="kinh-body">
+<p class="pali">“Abhikkantena vaṇṇena,<br/>yā tvaṁ tiṭṭhasi devate;<br/>Obhāsentī disā sabbā,<br/>osadhī viya tārakā.<br/>Kena tetādiso vaṇṇo,<br/>…pe…<br/>Vaṇṇo ca te sabbadisā pabhāsatī”ti.<br/>Sā devatā attamanā,<br/>…pe…<br/>yassa kammassidaṁ phalaṁ.<br/>“Ahaṁ manussesu manussabhūtā,<br/>Disvāna samaṇe sīlavante;<br/>Pādāni vanditvā manaṁ pasādayiṁ,<br/>Vittā cahaṁ añjalikaṁ akāsiṁ.<br/>Tena metādiso vaṇṇo,<br/>…pe…<br/>Vaṇṇo ca me sabbadisā pabhāsatī”ti.<br/>Vandanavimānaṁ ekādasamaṁ.</p>
+<p class="viet">“Hỡi nàng tiên, nàng đứng, với màu da nổi bật, khiến cho khắp các phương sáng rực lên, ví như ngôi sao osadhī.</p>
+<p class="viet">Do điều gì nàng có được màu da như thế ấy? Do điều gì mà (sự việc) được thành tựu cho nàng ở nơi đây? Và (do điều gì mà) các sự hưởng thụ thích ý sanh lên cho nàng?</p>
+<p class="viet">Hỡi nàng tiên có đại oai lực, ta hỏi nàng: ‘Khi là con người, nàng đã làm việc phước thiện gì? Do điều gì mà nàng có oai lực được rực sáng như vầy, và màu da của nàng chiếu sáng khắp các phương?’”</p>
+<p class="viet">Nàng tiên ấy hoan hỷ khi được ngài Moggallāna hỏi đến. Ðược hỏi câu hỏi, nàng đã giải thích quả báo này là của nghiệp nào:</p>
+<p class="viet">“Tôi, khi là con người ở cõi nhân loại, sau khi nhìn thấy các vị Sa-môn có giới hạnh, tôi đã đảnh lễ các bàn chân, và tôi đã làm cho tâm được tịnh tín. Được phấn chấn, tôi đã chắp tay lại.</p>
+<p class="viet">Do điều ấy, tôi có được màu da như thế ấy. Do điều ấy mà (sự việc) được thành tựu cho tôi ở nơi đây. Và (do điều ấy) các sự hưởng thụ thích ý sanh lên cho tôi.</p>
+<p class="viet">Thưa vị tỳ khưu có đại oai lực, tôi trình bày cho ngài về việc tôi đã làm khi là con người. Do điều ấy mà tôi có oai lực được rực sáng như vầy, và màu da của tôi chiếu sáng khắp các phương.”</p>
+<p class="viet">Thiên Cung do sự Đảnh Lễ.</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv49/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv49/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv49/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv49/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Câu hỏi.** "Hỡi nàng tiên, nàng đứng, với màu da nổi bật, khiến cho khắp các phương sáng rực lên, ví như ngôi sao osadhī."
+
+**Việc đã làm.** "tôi đã đảnh lễ các bàn chân, và tôi đã làm cho tâm được tịnh tín. Được phấn chấn, tôi đã chắp tay lại."
+
+**Quả.** "Do điều ấy, tôi có được màu da như thế ấy."
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi viết tắt phần giữa câu hỏi và câu dẫn bằng <span class="pali">…pe…</span>; bản Việt viết đủ.
+- Pāḷi <span class="pali">Vittā cahaṁ añjalikaṁ akāsiṁ</span>; bản Việt "Được phấn chấn, tôi đã chắp tay lại".
+
+## Ý nghĩa
+
+Vv 49 cho thấy việc lành không nhất thiết là vật cho đi. Một cử chỉ cung kính, đảnh lễ và chắp tay trước người giữ giới, cùng với tâm tịnh tín, cũng đủ làm nhân sanh thiên. Đọc cùng [Vv 45](/blog/vv45-thien-cung-cua-bon-phu-nu/) và [Vv 47](/blog/vv47-thien-cung-mau-vang/): vật nhỏ, việc nhỏ, nhưng tâm trong sạch thì quả lớn.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Tăng già](/tra-cuu/tang-gia/) · [Tam bảo](/tra-cuu/tam-bao/) · [Nghiệp](/tra-cuu/nghiep/)
+- **Nhân vật:** [Tôn giả Moggallāna](/tra-cuu/moggallana/)
+
+## Nguồn tham khảo
+
+- Việt: Tỳ khưu Indacanda, Chuyện Thiên Cung: [suttacentral.net/vv49/vi/indacanda](https://suttacentral.net/vv49/vi/indacanda)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/vv49/pli/ms](https://suttacentral.net/vv49/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/vv49 (không có).
