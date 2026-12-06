@@ -1,0 +1,89 @@
+---
+title: "Vv 55 - Thiên Cung của Người Giữ Cửa (Thiên Cung Sự, Dvarapala-vimana-vatthu)"
+seoTitle: "Vv 55 - Thiên Cung của Người Giữ Cửa: lời và ý"
+description: "Thiên Cung Sự 55: người giữ cửa được tuổi thọ một ngàn năm cõi Trời, do việc đã thưa gởi bằng lời và đã vận hành bởi ý, theo lời đáp với Tôn giả Moggallāna."
+pubDate: 2027-09-14T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "thien-cung-su", "vimanavatthu", "chu-thien", "pali-tang"]
+work: "Vimanavatthu (Thiên Cung Sự), Tiểu Bộ - Thiên Cung Nam Giới, Phẩm Cỗ Xe Lớn (Maharathavagga), Dvarapalavimanavatthu"
+heroImage: "/images/posts/vv55-hero-v1.webp"
+heroAlt: "Cổng thành bằng đá và tường lũy dài có tháp canh, hai vị sư đi trên con đường đất dẫn tới, tranh mực nâu - Thiên Cung Sự 55"
+faq:
+  - { q: "Người giữ cửa trong Vv 55 đã làm gì?", a: "Kệ chỉ nói tuổi thọ một ngàn năm cõi Trời của vị ấy là do việc đã thưa gởi bằng lời và đã vận hành bởi ý. Kệ không kể chi tiết; tên chuyện cho biết vị ấy là người giữ cửa." }
+  - { q: "Vì sao câu hỏi giống Vv 54?", a: "Pāḷi Vv 54 có ghi chú rằng các thiên cung kế tiếp được trình bày rộng giống Vv 54, nên Vv 55 dùng lại khuôn câu hỏi về thiên cung cao mười hai do-tuần." }
+  - { q: "Vv 55 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 55." }
+source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv55/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv55"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Thiên Cung của Người Giữ Cửa* (<span class="pali">Dvarapalavimanavatthu</span>). Lời đáp: "Tuổi thọ một ngàn năm thuộc cõi Trời của tôi là (do) việc đã thưa gởi bằng lời, việc đã vận hành bởi ý". Một trong những chuyện ngắn nhất của phẩm.
+
+> 📖 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương. Cùng khuôn câu hỏi: [Vv 54 - Thiên Cung của Người Bố Thí Xúp Cua](/blog/vv54-thien-cung-cua-nguoi-bo-thi-xup-cua/). Chuyện kế tiếp: [Vv 56 - Thiên Cung do Việc Nên Làm](/blog/vv56-thien-cung-do-viec-nen-lam/).
+
+## Mục lục Thiên Cung Sự trên site
+
+- **1. Phẩm Chiếc Ghế (Pīṭhavagga), Vv 1-17:** [Vv 1 - Thiên Cung Chiếc Ghế thứ nhất](/blog/vv1-thien-cung-chiec-ghe-thu-nhat/) · [Vv 2 - Thiên Cung Chiếc Ghế thứ nhì](/blog/vv2-thien-cung-chiec-ghe-thu-nhi/) · [Vv 3 - Thiên Cung Chiếc Ghế thứ ba](/blog/vv3-thien-cung-chiec-ghe-thu-ba/) · [Vv 4 - Thiên Cung Chiếc Ghế thứ tư](/blog/vv4-thien-cung-chiec-ghe-thu-tu/) · [Vv 5 - Thiên Cung Voi](/blog/vv5-thien-cung-voi/) · [Vv 6 - Thiên Cung Chiếc Thuyền thứ nhất](/blog/vv6-thien-cung-chiec-thuyen-thu-nhat/) · [Vv 7 - Thiên Cung Chiếc Thuyền thứ nhì](/blog/vv7-thien-cung-chiec-thuyen-thu-nhi/) · [Vv 8 - Thiên Cung Chiếc Thuyền thứ ba](/blog/vv8-thien-cung-chiec-thuyen-thu-ba/) · [Vv 9 - Thiên Cung Cây Đèn](/blog/vv9-thien-cung-cay-den/) · [Vv 10 - Thiên Cung của sự Cúng Dường Hạt Mè](/blog/vv10-thien-cung-cua-su-cung-duong-hat-me/) · [Vv 11 - Thiên Cung của Người Vợ Chung Thủy](/blog/vv11-thien-cung-cua-nguoi-vo-chung-thuy/) · [Vv 12 - Thiên Cung của Người Vợ Chung Thủy thứ nhì](/blog/vv12-thien-cung-cua-nguoi-vo-chung-thuy-thu-nhi/) · [Vv 13 - Thiên Cung của Người Con Dâu](/blog/vv13-thien-cung-cua-nguoi-con-dau/) · [Vv 14 - Thiên Cung của Người Con Dâu thứ nhì](/blog/vv14-thien-cung-cua-nguoi-con-dau-thu-nhi/) · [Vv 15 - Thiên Cung của Uttarā](/blog/vv15-thien-cung-cua-uttara/) · [Vv 16 - Thiên Cung của Sirimā](/blog/vv16-thien-cung-cua-sirima/) · [Vv 17 - Thiên Cung của Kesakārī](/blog/vv17-thien-cung-cua-kesakari/).
+- **2. Phẩm Cittalatā (Cittalatāvagga), Vv 18-28:** [Vv 18 - Thiên Cung của Người Nữ Tỳ](/blog/vv18-thien-cung-cua-nguoi-nu-ty/) · [Vv 19 - Thiên Cung của Lakhumā](/blog/vv19-thien-cung-cua-lakhuma/) · [Vv 20 - Thiên Cung của Người Nữ Bố Thí Bọt Nước Cơm](/blog/vv20-thien-cung-cua-nguoi-nu-bo-thi-bot-nuoc-com/) · [Vv 21 - Thiên Cung của Người Nữ Dòng Hạ Tiện](/blog/vv21-thien-cung-cua-nguoi-nu-dong-ha-tien/) · [Vv 22 - Thiên Cung của Bhadditthī](/blog/vv22-thien-cung-cua-bhadditthi/) · [Vv 23 - Thiên Cung của Soṇadinnā](/blog/vv23-thien-cung-cua-sonadinna/) · [Vv 24 - Thiên Cung của Uposathā](/blog/vv24-thien-cung-cua-uposatha/) · [Vv 25 - Thiên Cung của Saddhā](/blog/vv25-thien-cung-cua-saddha/) · [Vv 26 - Thiên Cung của Sunandā](/blog/vv26-thien-cung-cua-sunanda/) · [Vv 27 - Thiên Cung của Người Nữ Bố Thí Vật Thực](/blog/vv27-thien-cung-cua-nguoi-nu-bo-thi-vat-thuc/) · [Vv 28 - Thiên Cung của Người Nữ Bố Thí Vật Thực thứ nhì](/blog/vv28-thien-cung-cua-nguoi-nu-bo-thi-vat-thuc-thu-nhi/).
+- **3. Phẩm Pāricchattaka (Pāricchattakavagga), Vv 29-38:** [Vv 29 - Thiên Cung Cao Sang](/blog/vv29-thien-cung-cao-sang/) · [Vv 30 - Thiên Cung của Người Nữ Bố Thí Mía](/blog/vv30-thien-cung-cua-nguoi-nu-bo-thi-mia/) · [Vv 31 - Thiên Cung Chiếc Ghế Dài](/blog/vv31-thien-cung-chiec-ghe-dai/) · [Vv 32 - Thiên Cung của Latā](/blog/vv32-thien-cung-cua-lata/) · [Vv 33 - Thiên Cung của Guttila](/blog/vv33-thien-cung-cua-guttila/) · [Vv 34 - Thiên Cung Tỏa Sáng Rực Rỡ](/blog/vv34-thien-cung-toa-sang-ruc-ro/) · [Vv 35 - Thiên Cung của Sesavatī](/blog/vv35-thien-cung-cua-sesavati/) · [Vv 36 - Thiên Cung của Mallikā](/blog/vv36-thien-cung-cua-mallika/) · [Vv 37 - Thiên Cung của Visālakkhī](/blog/vv37-thien-cung-cua-visalakkhi/) · [Vv 38 - Thiên Cung Pāricchattaka](/blog/vv38-thien-cung-paricchattaka/).
+- **4. Phẩm Mañjeṭṭhaka (Mañjiṭṭhakavagga), Vv 39-50:** [Vv 39 - Thiên Cung Màu Đỏ Tía](/blog/vv39-thien-cung-mau-do-tia/) · [Vv 40 - Thiên Cung Rực Rỡ](/blog/vv40-thien-cung-ruc-ro/) · [Vv 41 - Thiên Cung Long Tượng](/blog/vv41-thien-cung-long-tuong/) · [Vv 42 - Thiên Cung của Alomā](/blog/vv42-thien-cung-cua-aloma/) · [Vv 43 - Thiên Cung của Người Nữ Bố Thí Cháo Chua](/blog/vv43-thien-cung-cua-nguoi-nu-bo-thi-chao-chua/) · [Vv 44 - Thiên Cung Trú Xá](/blog/vv44-thien-cung-tru-xa/) · [Vv 45 - Thiên Cung của Bốn Phụ Nữ](/blog/vv45-thien-cung-cua-bon-phu-nu/) · [Vv 46 - Thiên Cung Vườn Xoài](/blog/vv46-thien-cung-vuon-xoai/) · [Vv 47 - Thiên Cung Màu Vàng](/blog/vv47-thien-cung-mau-vang/) · [Vv 48 - Thiên Cung Khúc Mía](/blog/vv48-thien-cung-khuc-mia/) · [Vv 49 - Thiên Cung do sự Đảnh Lễ](/blog/vv49-thien-cung-do-su-danh-le/) · [Vv 50 - Thiên Cung của Rajjumālā](/blog/vv50-thien-cung-cua-rajjumala/).
+- **5. Phẩm Cỗ Xe Lớn (Mahārathavagga), Vv 51-64:** [Vv 51 - Thiên Cung của Thiên tử Ếch](/blog/vv51-thien-cung-cua-thien-tu-ech/) · [Vv 52 - Thiên Cung của Revatī](/blog/vv52-thien-cung-cua-revati/) · [Vv 53 - Thiên Cung của Thanh Niên Bà-la-môn Chatta](/blog/vv53-thien-cung-cua-thanh-nien-ba-la-mon-chatta/) · [Vv 54 - Thiên Cung của Người Bố Thí Xúp Cua](/blog/vv54-thien-cung-cua-nguoi-bo-thi-xup-cua/) · **Vv 55 - Thiên Cung của Người Giữ Cửa** · [Vv 56 - Thiên Cung do Việc Nên Làm](/blog/vv56-thien-cung-do-viec-nen-lam/) · Vv 57-64 (sắp đăng).
+- **6. Phẩm Pāyāsi (Pāyāsivagga), Vv 65-74:** Vv 65-74: sắp đăng.
+- **7. Phẩm Khéo Đặt Xuống (Sunikkhittavagga), Vv 75-85:** Vv 75-85: sắp đăng.
+
+Phẩm 1-4 là thiên cung nữ giới (Itthivimāna), phẩm 5-7 là thiên cung nam giới (Purisavimāna). Tên phẩm và tên từng chuyện theo bản Việt của Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Vv 1-85 theo SuttaCentral.
+
+Thiên Cung Sự thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Phật Thuyết Như Vậy](/blog/iti1-kinh-tham/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Ngạ Quỷ Sự](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Bối cảnh
+
+Chuyện thứ năm của Phẩm Cỗ Xe Lớn. Câu hỏi về thiên cung cao mười hai do-tuần lặp lại từ [Vv 54](/blog/vv54-thien-cung-cua-nguoi-bo-thi-xup-cua/). Người hỏi là Tôn giả [Moggallāna](/tra-cuu/moggallana/). Lời đáp chỉ một bài kệ, không nói vật bố thí cụ thể.
+
+Thiên Cung Sự (<span class="pali">Vimanavatthu</span>) là tập thứ sáu của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 85 chuyện bằng kệ chia bảy phẩm: bốn phẩm thiên cung nữ giới và ba phẩm thiên cung nam giới. Mỗi chuyện kể một vị trời được hỏi do việc phước nào mà có cung điện và oai lực, rồi tự kể lại việc [bố thí](/tra-cuu/bo-thi/) hay việc lành đã làm khi còn là người. Tập này là cặp đối xứng với [Ngạ Quỷ Sự](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Nguyên văn
+
+Toàn bộ chuyện, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Thiên Cung của Người Giữ Cửa - Vv 55 (Dvarapalavimanavatthu)</div><div class="kinh-body">
+<p class="pali">“Uccamidaṁ maṇithūṇaṁ vimānaṁ,<br/>Samantato dvādasa yojanāni;<br/>Kūṭāgārā sattasatā uḷārā,<br/>Veḷuriyathambhā rucakatthatā subhā.<br/>Tatthacchasi pivasi khādasi ca,<br/>Dibbā ca vīṇā pavadanti vagguṁ;<br/>Dibbā rasā kāmaguṇettha pañca,<br/>Nāriyo ca naccanti suvaṇṇachannā.<br/>Kena tetādiso vaṇṇo,<br/>…pe…<br/>Vaṇṇo ca te sabbadisā pabhāsatī”ti.<br/>So devaputto attamano,<br/>moggallānena pucchito;<br/>Pañhaṁ puṭṭho viyākāsi,<br/>yassa kammassidaṁ phalaṁ.<br/>“Dibbaṁ mamaṁ vassasahassamāyu,<br/>Vācābhigītaṁ manasā pavattitaṁ;<br/>Ettāvatā ṭhassati puññakammo,<br/>Dibbehi kāmehi samaṅgibhūto.<br/>Tena metādiso vaṇṇo,<br/>…pe…<br/>Vaṇṇo ca me sabbadisā pabhāsatī”ti.<br/>Dvārapālavimānaṁ pañcamaṁ.</p>
+<p class="viet">“Thiên cung này cao, có cây trụ bằng ngọc ma-ni, ở xung quanh mười hai do-tuần, có bảy trăm ngôi nhà mái nhọn cao sang với các cây cột làm bằng ngọc bích, được trải lót bằng vàng, xinh đẹp.</p>
+<p class="viet">Ở nơi ấy, ngươi trú ngụ, ngươi uống, và ngươi ăn. Có các cây đàn vīṇā thuộc cõi Trời phát ra âm thanh ngọt ngào, có các vị nếm thuộc cõi Trời, ở đây có năm loại dục lạc, và có các phụ nữ trang phục bằng vàng nhảy múa.</p>
+<p class="viet">Do điều gì ngươi có được màu da như thế ấy? Do điều gì mà (sự việc) được thành tựu cho ngươi ở nơi đây? Và (do điều gì mà) các sự hưởng thụ thích ý sanh lên cho ngươi?</p>
+<p class="viet">Hỡi Thiên nhân có đại oai lực, ta hỏi ngươi: ‘Khi là con người, ngươi đã làm việc phước thiện gì? Do điều gì mà ngươi có oai lực được rực sáng như vầy, và màu da của ngươi chiếu sáng khắp các phương?’”</p>
+<p class="viet">Vị Thiên tử ấy hoan hỷ khi được ngài Moggallāna hỏi đến. Ðược hỏi câu hỏi, vị ấy đã giải thích quả báo này là của nghiệp nào:</p>
+<p class="viet">Tuổi thọ một ngàn năm thuộc cõi Trời của tôi là (do) việc đã thưa gởi bằng lời, việc đã vận hành bởi ý; chỉ với chừng ấy (việc làm) người có hành động phước thiện sẽ tồn tại, được thọ hưởng các dục ở cõi Trời.</p>
+<p class="viet">Do điều ấy, tôi có được màu da như thế ấy. Do điều ấy mà (sự việc) được thành tựu cho tôi ở nơi đây. Và (do điều ấy) các sự hưởng thụ thích ý sanh lên cho tôi.</p>
+<p class="viet">Thưa vị tỳ khưu có đại oai lực, tôi trình bày cho ngài về việc phước thiện tôi đã làm khi là con người. Do điều ấy mà tôi có oai lực được rực sáng như vầy, và màu da của tôi chiếu sáng khắp các phương.”</p>
+<p class="viet">Thiên Cung của Người Giữ Cửa.</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv55/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv55/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv55/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv55/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Thiên cung.** "Thiên cung này cao, có cây trụ bằng ngọc ma-ni, ở xung quanh mười hai do-tuần".
+
+**Lời và ý.** "chỉ với chừng ấy (việc làm) người có hành động phước thiện sẽ tồn tại, được thọ hưởng các dục ở cõi Trời."
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi viết tắt phần giữa câu hỏi và câu kết bằng <span class="pali">…pe…</span>; bản Việt viết đủ.
+- Pāḷi <span class="pali">Vācābhigītaṁ manasā pavattitaṁ</span>; bản Việt "việc đã thưa gởi bằng lời, việc đã vận hành bởi ý".
+- Bản Việt không có dấu mở ngoặc kép ở đầu lời đáp như các chuyện khác; nội dung không thiếu.
+
+## Ý nghĩa
+
+Vv 55 cho thấy phước có thể đến từ lời nói và ý nghĩ, không chỉ từ vật cho đi. Người giữ cửa có lẽ không có của để bố thí; kệ chỉ nói đến lời và ý. Đọc cùng [Vv 49](/blog/vv49-thien-cung-do-su-danh-le/), nơi một cử chỉ đảnh lễ và chắp tay cũng đủ làm nhân sanh thiên.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Nghiệp](/tra-cuu/nghiep/) · [Bố thí](/tra-cuu/bo-thi/)
+- **Nhân vật:** [Tôn giả Moggallāna](/tra-cuu/moggallana/)
+
+## Nguồn tham khảo
+
+- Việt: Tỳ khưu Indacanda, Chuyện Thiên Cung: [suttacentral.net/vv55/vi/indacanda](https://suttacentral.net/vv55/vi/indacanda)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/vv55/pli/ms](https://suttacentral.net/vv55/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/vv55 (không có).
