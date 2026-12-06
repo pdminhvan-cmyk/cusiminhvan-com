@@ -474,6 +474,8 @@ Theo danh mục tương đương của SuttaCentral, **MN12 không có bản Há
 
 SuttaCentral có nêu một số **mảnh Sanskrit** và trích dẫn rải rác (phần "mười lực" và "bốn vô sở úy" xuất hiện trong nhiều nguồn A-tỳ-đàm và kinh khác), nhưng đây chỉ là các đoạn tương đương bộ phận, **chưa đối chiếu** trong bài này. Trong tạng Pāḷi, danh mục mười lực và bốn vô sở úy còn gặp ở các kinh khác (ví dụ Tăng Chi Bộ); phần này cũng **chưa đối chiếu** chi tiết.
 
+- **Hạnh Tạng:** [Cp 35 - Hạnh của Bồ-tát Mahālomahaṁsa](/blog/cp35-hanh-cua-bo-tat-mahalomahamsa/), bài kệ Hạnh Tạng về Bồ-tát nằm ở bãi tha ma tựa vào bộ xương, giữ tâm xả trước kẻ quấy phá lẫn người dâng quà.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Sāriputta](/tra-cuu/sariputta/) · [Sunakkhatta](/tra-cuu/sunakkhatta/)
