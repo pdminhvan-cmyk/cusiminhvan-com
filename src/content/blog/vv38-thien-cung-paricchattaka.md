@@ -1,0 +1,94 @@
+---
+title: "Vv 38 - Thiên Cung Pāricchattaka (Thiên Cung Sự, Pāricchattaka-vimāna-vatthu)"
+seoTitle: "Vv 38 - Thiên Cung Pāricchattaka: tràng hoa vô ưu"
+description: "Thiên Cung Sự 38: nàng tiên vừa kết hoa pāricchattaka vừa ca múa, thân tỏa hương và tiếng nhạc; khi làm người nàng dâng đức Phật tràng hoa vô ưu."
+pubDate: 2027-08-28T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "thien-cung-su", "vimanavatthu", "chu-thien", "pali-tang", "bo-thi"]
+work: "Vimānavatthu (Thiên Cung Sự), Tiểu Bộ - Thiên Cung Nữ Giới, Phẩm Pāricchattaka (Pāricchattakavagga), Pāricchattakavimānavatthu"
+heroImage: "/images/posts/vv38-hero-v1.webp"
+heroAlt: "Hoa sen nở trên mặt nước với làn hương bay lên, tranh thủy mặc - Thiên Cung Sự 38"
+faq:
+  - { q: "Nàng tiên trong Vv 38 đã cúng dường gì?", a: "Một tràng hoa vô ưu (asoka) rực rỡ, có màu và hương, dâng lên đức Phật." }
+  - { q: "Vì sao chuyện tên là Pāricchattaka?", a: "Kệ hỏi mở đầu tả nàng tiên đang kết tràng hoa cõi Trời với hoa pāricchattaka và koviḷāra. Đây cũng là chuyện cuối, đặt tên cho cả phẩm." }
+  - { q: "Vv 38 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv38/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv38/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv38"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Thiên Cung Pāricchattaka* (<span class="pali">Pāricchattakavimānavatthu</span>). Câu hỏi tả nàng tiên "trong khi vừa kết buộc tràng hoa thuộc cõi Trời với các bông hoa pāricchattaka và koviḷāra". Lời đáp: "Tôi đã hiến dâng đến đức Phật tràng hoa làm bằng hoa vô ưu, rực rỡ, lấp lánh, được kết hợp với màu sắc và hương thơm."
+
+> 📚 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương cho Vv 38. Chuyện trước: [Vv 37 - Thiên Cung của Visālakkhī](/blog/vv37-thien-cung-cua-visalakkhi/). Chuyện kế tiếp: [Vv 39 - Thiên Cung Màu Đỏ Tía](/blog/vv39-thien-cung-mau-do-tia/), mở đầu Phẩm Mañjiṭṭhaka.
+
+## Mục lục Thiên Cung Sự trên site
+
+- **1. Phẩm Chiếc Ghế (Pīṭhavagga), Vv 1-17:** [Vv 1 - Thiên Cung Chiếc Ghế thứ nhất](/blog/vv1-thien-cung-chiec-ghe-thu-nhat/) · [Vv 2 - Thiên Cung Chiếc Ghế thứ nhì](/blog/vv2-thien-cung-chiec-ghe-thu-nhi/) · [Vv 3 - Thiên Cung Chiếc Ghế thứ ba](/blog/vv3-thien-cung-chiec-ghe-thu-ba/) · [Vv 4 - Thiên Cung Chiếc Ghế thứ tư](/blog/vv4-thien-cung-chiec-ghe-thu-tu/) · [Vv 5 - Thiên Cung Voi](/blog/vv5-thien-cung-voi/) · [Vv 6 - Thiên Cung Chiếc Thuyền thứ nhất](/blog/vv6-thien-cung-chiec-thuyen-thu-nhat/) · [Vv 7 - Thiên Cung Chiếc Thuyền thứ nhì](/blog/vv7-thien-cung-chiec-thuyen-thu-nhi/) · [Vv 8 - Thiên Cung Chiếc Thuyền thứ ba](/blog/vv8-thien-cung-chiec-thuyen-thu-ba/) · [Vv 9 - Thiên Cung Cây Đèn](/blog/vv9-thien-cung-cay-den/) · [Vv 10 - Thiên Cung của sự Cúng Dường Hạt Mè](/blog/vv10-thien-cung-cua-su-cung-duong-hat-me/) · [Vv 11 - Thiên Cung của Người Vợ Chung Thủy](/blog/vv11-thien-cung-cua-nguoi-vo-chung-thuy/) · [Vv 12 - Thiên Cung của Người Vợ Chung Thủy thứ nhì](/blog/vv12-thien-cung-cua-nguoi-vo-chung-thuy-thu-nhi/) · [Vv 13 - Thiên Cung của Người Con Dâu](/blog/vv13-thien-cung-cua-nguoi-con-dau/) · [Vv 14 - Thiên Cung của Người Con Dâu thứ nhì](/blog/vv14-thien-cung-cua-nguoi-con-dau-thu-nhi/) · [Vv 15 - Thiên Cung của Uttarā](/blog/vv15-thien-cung-cua-uttara/) · [Vv 16 - Thiên Cung của Sirimā](/blog/vv16-thien-cung-cua-sirima/) · [Vv 17 - Thiên Cung của Kesakārī](/blog/vv17-thien-cung-cua-kesakari/).
+- **2. Phẩm Cittalatā (Cittalatāvagga), Vv 18-28:** [Vv 18 - Thiên Cung của Người Nữ Tỳ](/blog/vv18-thien-cung-cua-nguoi-nu-ty/) · [Vv 19 - Thiên Cung của Lakhumā](/blog/vv19-thien-cung-cua-lakhuma/) · [Vv 20 - Thiên Cung của Người Nữ Bố Thí Bọt Nước Cơm](/blog/vv20-thien-cung-cua-nguoi-nu-bo-thi-bot-nuoc-com/) · [Vv 21 - Thiên Cung của Người Nữ Dòng Hạ Tiện](/blog/vv21-thien-cung-cua-nguoi-nu-dong-ha-tien/) · [Vv 22 - Thiên Cung của Bhadditthī](/blog/vv22-thien-cung-cua-bhadditthi/) · [Vv 23 - Thiên Cung của Soṇadinnā](/blog/vv23-thien-cung-cua-sonadinna/) · [Vv 24 - Thiên Cung của Uposathā](/blog/vv24-thien-cung-cua-uposatha/) · [Vv 25 - Thiên Cung của Saddhā](/blog/vv25-thien-cung-cua-saddha/) · [Vv 26 - Thiên Cung của Sunandā](/blog/vv26-thien-cung-cua-sunanda/) · [Vv 27 - Thiên Cung của Người Nữ Bố Thí Vật Thực](/blog/vv27-thien-cung-cua-nguoi-nu-bo-thi-vat-thuc/) · [Vv 28 - Thiên Cung của Người Nữ Bố Thí Vật Thực thứ nhì](/blog/vv28-thien-cung-cua-nguoi-nu-bo-thi-vat-thuc-thu-nhi/).
+- **3. Phẩm Pāricchattaka (Pāricchattakavagga), Vv 29-38:** [Vv 29 - Thiên Cung Cao Sang](/blog/vv29-thien-cung-cao-sang/) · [Vv 30 - Thiên Cung của Người Nữ Bố Thí Mía](/blog/vv30-thien-cung-cua-nguoi-nu-bo-thi-mia/) · [Vv 31 - Thiên Cung Chiếc Ghế Dài](/blog/vv31-thien-cung-chiec-ghe-dai/) · [Vv 32 - Thiên Cung của Latā](/blog/vv32-thien-cung-cua-lata/) · [Vv 33 - Thiên Cung của Guttila](/blog/vv33-thien-cung-cua-guttila/) · [Vv 34 - Thiên Cung Tỏa Sáng Rực Rỡ](/blog/vv34-thien-cung-toa-sang-ruc-ro/) · [Vv 35 - Thiên Cung của Sesavatī](/blog/vv35-thien-cung-cua-sesavati/) · [Vv 36 - Thiên Cung của Mallikā](/blog/vv36-thien-cung-cua-mallika/) · [Vv 37 - Thiên Cung của Visālakkhī](/blog/vv37-thien-cung-cua-visalakkhi/) · **Vv 38 - Thiên Cung Pāricchattaka**.
+- **4. Phẩm Mañjeṭṭhaka (Mañjiṭṭhakavagga), Vv 39-50:** [Vv 39 - Thiên Cung Màu Đỏ Tía](/blog/vv39-thien-cung-mau-do-tia/) · [Vv 40 - Thiên Cung Rực Rỡ](/blog/vv40-thien-cung-ruc-ro/) · Vv 41-50 (sắp đăng).
+- **5. Phẩm Cỗ Xe Lớn (Mahārathavagga), Vv 51-64:** Vv 51-64: sắp đăng.
+- **6. Phẩm Pāyāsi (Pāyāsivagga), Vv 65-74:** Vv 65-74: sắp đăng.
+- **7. Phẩm Khéo Đặt Xuống (Sunikkhittavagga), Vv 75-85:** Vv 75-85: sắp đăng.
+
+Phẩm 1-4 là thiên cung nữ giới (Itthivimāna), phẩm 5-7 là thiên cung nam giới (Purisavimāna). Tên phẩm và tên từng chuyện theo bản Việt của Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Vv 1-85 theo SuttaCentral.
+
+Thiên Cung Sự thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Phật Thuyết Như Vậy](/blog/iti1-kinh-tham/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Ngạ Quỷ Sự](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Bối cảnh
+
+Chuyện thứ mười, khép lại Phẩm Pāricchattaka, chín bài kệ. Kệ không nêu tên người hỏi. Bảy bài kệ hỏi tả nàng tiên ca múa, thân phát ra tiếng nhạc và hương thơm; hai bài kệ đáp kể việc dâng tràng hoa vô ưu. Sau chuyện là bài tóm lược phẩm, liệt kê mười tên chuyện từ "cao sang" đến "Pāricchattaka".
+
+Thiên Cung Sự (<span class="pali">Vimānavatthu</span>) là tập thứ sáu của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 85 chuyện bằng kệ chia bảy phẩm: bốn phẩm thiên cung nữ giới và ba phẩm thiên cung nam giới. Mỗi chuyện kể một vị trời được hỏi do việc phước nào mà có cung điện và oai lực, rồi tự kể lại việc [bố thí](/tra-cuu/bo-thi/) hay việc lành đã làm khi còn là người. Tập này là cặp đối xứng với [Ngạ Quỷ Sự](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Nguyên văn
+
+Toàn bộ chuyện, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Thiên Cung Pāricchattaka - Vv 38 (Pāricchattakavimānavatthu)</div><div class="kinh-body">
+<p class="pali">“Pāricchattake koviḷāre,<br/>ramaṇīye manorame;<br/>Dibbamālaṁ ganthamānā,<br/>gāyantī sampamodasi.<br/>Tassā te naccamānāya,<br/>aṅgamaṅgehi sabbaso;<br/>Dibbā saddā niccharanti,<br/>savanīyā manoramā.<br/>Tassā te naccamānāya,<br/>aṅgamaṅgehi sabbaso;<br/>Dibbā gandhā pavāyanti,<br/>sucigandhā manoramā.<br/>Vivattamānā kāyena,<br/>yā veṇīsu piḷandhanā;<br/>Tesaṁ suyyati nigghoso,<br/>tūriye pañcaṅgike yathā.<br/>Vaṭaṁsakā vātadhutā,<br/>vātena sampakampitā;<br/>Tesaṁ suyyati nigghoso,<br/>tūriye pañcaṅgike yathā.<br/>Yāpi te sirasmiṁ mālā,<br/>sucigandhā manoramā;<br/>Vāti gandho disā sabbā,<br/>rukkho mañjūsako yathā.<br/>Ghāyase taṁ sucigandhaṁ,<br/>rūpaṁ passasi amānusaṁ;<br/>Devate pucchitācikkha,<br/>kissa kammassidaṁ phalan”ti.<br/>“Pabhassaraṁ accimantaṁ,<br/>vaṇṇagandhena saṁyutaṁ;<br/>Asokapupphamālāhaṁ,<br/>buddhassa upanāmayiṁ.<br/>Tāhaṁ kammaṁ karitvāna,<br/>kusalaṁ buddhavaṇṇitaṁ;<br/>Apetasokā sukhitā,<br/>sampamodāmanāmayā”ti.<br/>Pāricchattakavimānaṁ dasamaṁ.<br/>Tassuddānaṁ<br/>Uḷāro ucchu pallaṅko,<br/>latā ca guttilena ca;<br/>Daddallapesamallikā,<br/>visālakkhi pāricchattako;<br/>Vaggo tena pavuccatīti.<br/>Pāricchattakavaggo tatiyo.</p>
+<p class="viet">“Nàng khởi tâm hân hoan trong khi vừa kết buộc tràng hoa thuộc cõi Trời với các bông hoa pāricchattaka và koviḷāra xinh xắn, làm thích ý, trong khi vừa ca hát.</p>
+<p class="viet">Trong khi nàng đây đang nhảy múa, các âm thanh thuộc cõi Trời, làm êm tai, làm thích ý, phát ra từ toàn bộ các bộ phận của cơ thể.</p>
+<p class="viet">Trong khi nàng đây đang nhảy múa, các hương thơm thuộc cõi Trời, là các hương thơm tinh khiết, làm thích ý, tỏa ra từ toàn bộ các bộ phận của cơ thể.</p>
+<p class="viet">Trong khi nàng đang xoay tròn cơ thể, tiếng ngân vang của các vật trang sức ở các bím tóc được nghe giống như từ năm loại nhạc cụ.</p>
+<p class="viet">Các vòng hoa đeo tai bị gió thổi, bị lay động bởi làn gió, tiếng ngân vang của chúng được nghe giống như từ năm loại nhạc cụ.</p>
+<p class="viet">Luôn cả những tràng hoa ở trên đầu của nàng là có hương thơm tinh khiết, làm thích ý; giống như cây mañjūsaka, hương thơm (của tràng hoa) thổi đi khắp các phương.</p>
+<p class="viet">Nàng ngửi hương thơm tinh khiết ấy, nàng nhìn thấy hình ảnh không thuộc nhân gian. Hỡi nàng tiên, đã được hỏi, mong nàng thuật lại quả báo này là của nghiệp nào?”</p>
+<p class="viet">“Tôi đã hiến dâng đến đức Phật tràng hoa làm bằng hoa vô ưu, rực rỡ, lấp lánh, được kết hợp với màu sắc và hương thơm.</p>
+<p class="viet">Sau khi đã thực hiện việc làm ấy, là việc tốt lành đã được đức Phật khen ngợi, với nỗi sầu muộn đã được xa lìa, được an vui, tôi khởi tâm hoan hỷ, không có tật bệnh.”</p>
+<p class="viet">Thiên Cung Pāricchattaka.</p>
+<p class="viet">Phẩm Pāricchattaka là thứ ba.</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv38/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv38/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv38/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv38/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Tiếng nhạc từ thân.** "Trong khi nàng đây đang nhảy múa, các âm thanh thuộc cõi Trời, làm êm tai, làm thích ý, phát ra từ toàn bộ các bộ phận của cơ thể."
+
+**Hương thơm.** "Luôn cả những tràng hoa ở trên đầu của nàng là có hương thơm tinh khiết, làm thích ý; giống như cây mañjūsaka, hương thơm (của tràng hoa) thổi đi khắp các phương."
+
+**Hoa vô ưu.** "Tôi đã hiến dâng đến đức Phật tràng hoa làm bằng hoa vô ưu".
+
+**Quả.** "Sau khi đã thực hiện việc làm ấy, là việc tốt lành đã được đức Phật khen ngợi, với nỗi sầu muộn đã được xa lìa, được an vui, tôi khởi tâm hoan hỷ, không có tật bệnh."
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">Asokapupphamālāhaṁ</span>; bản Việt "tràng hoa làm bằng hoa vô ưu". Asoka: cây vô ưu.
+- Pāḷi <span class="pali">tūriye pañcaṅgike yathā</span>; bản Việt "giống như từ năm loại nhạc cụ".
+- Pāḷi <span class="pali">rukkho mañjūsako yathā</span>; bản Việt "giống như cây mañjūsaka", giữ nguyên tên cây.
+
+## Ý nghĩa
+
+Tràng hoa dâng Phật trở thành tràng hoa cõi Trời mà nàng tiên kết mãi trên đầu, tiếng nhạc và hương thơm tỏa ra từ chính thân nàng. Bài kệ đáp ngắn gọn: chỉ một tràng hoa vô ưu, nhưng là "việc tốt lành đã được đức Phật khen ngợi". Chuyện cùng nhóm với Vv 35 và Vv 36 về cúng dường bằng hoa và vật trang sức.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Bố thí](/tra-cuu/bo-thi/) · [Nghiệp](/tra-cuu/nghiep/) · [Tam bảo](/tra-cuu/tam-bao/)
+
+## Nguồn tham khảo
+
+- Việt: Tỳ khưu Indacanda, Chuyện Thiên Cung: [suttacentral.net/vv38/vi/indacanda](https://suttacentral.net/vv38/vi/indacanda)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/vv38/pli/ms](https://suttacentral.net/vv38/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/vv38 (không có).

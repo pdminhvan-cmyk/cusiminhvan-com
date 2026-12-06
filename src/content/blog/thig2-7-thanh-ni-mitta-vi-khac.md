@@ -98,6 +98,8 @@ Cùng một hạnh giữ giới, khác nhau ở chỗ tâm còn mong cầu hay k
 
 - **Thiên Cung Sự:** [Vv 25 - Thiên Cung của Saddhā](/blog/vv25-thien-cung-cua-saddha/), [Vv 26 - Thiên Cung của Sunandā](/blog/vv26-thien-cung-cua-sunanda/): hai nữ cư sĩ ở Rājagaha giữ trai giới tám chi.
 
+- **Thiên Cung Sự:** [Vv 37 - Thiên Cung của Visālakkhī](/blog/vv37-thien-cung-cua-visalakkhi/): nữ cư sĩ Sunandā ở Rājagaha giữ trai giới tám chi, dâng hoa ở bảo tháp.
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Uposatha](/tra-cuu/uposatha/) · [Ái](/tra-cuu/ai-tanha/) · [Giải thoát](/tra-cuu/giai-thoat/)
