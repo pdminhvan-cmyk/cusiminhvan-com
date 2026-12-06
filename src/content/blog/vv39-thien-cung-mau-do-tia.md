@@ -1,0 +1,92 @@
+---
+title: "Vv 39 - Thiên Cung Màu Đỏ Tía (Thiên Cung Sự, Mañjiṭṭhaka-vimāna-vatthu)"
+seoTitle: "Vv 39 - Thiên Cung Màu Đỏ Tía: hoa sālā rải Phật"
+description: "Thiên Cung Sự 39: nàng tiên ở cung màu đỏ tía dạo rừng sālā, cây nghiêng xuống rải hoa; khi làm tỳ nữ nàng rải hoa sālā lên đức Phật đang ngồi."
+pubDate: 2027-08-29T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "thien-cung-su", "vimanavatthu", "chu-thien", "pali-tang", "bo-thi"]
+work: "Vimānavatthu (Thiên Cung Sự), Tiểu Bộ - Thiên Cung Nữ Giới, Phẩm Mañjiṭṭhaka (Mañjiṭṭhakavagga), Mañjiṭṭhakavimānavatthu"
+heroImage: "/images/posts/vv39-hero-v1.webp"
+heroAlt: "Đức Phật ngồi dưới gốc cây lớn trong khu vườn, chư tăng ngồi nghe quanh Ngài - Thiên Cung Sự 39"
+faq:
+  - { q: "Nàng tiên trong Vv 39 đã làm gì khi còn là người?", a: "Nàng là tỳ nữ trong gia đình nhà chồng, thấy đức Phật đang ngồi thì rải hoa sālā và tự tay dâng một vòng hoa sālā đội đầu." }
+  - { q: "Vì sao cây sālā nghiêng xuống rải hoa?", a: "Kệ hỏi tả cảnh ấy như quả báo: nàng từng rải hoa sālā lên đức Phật, nay mỗi cây sālā nàng đứng dưới đều nghiêng mình thả hoa." }
+  - { q: "Vv 39 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv39/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv39/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv39"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Thiên Cung Màu Đỏ Tía* (<span class="pali">Mañjiṭṭhakavimānavatthu</span>). Câu hỏi: "Ở Thiên cung màu đỏ tía, được trải cát bằng vàng, nàng vui thích về phần trình tấu khéo léo với năm loại nhạc cụ." Lời đáp: "Sau khi nhìn thấy đức Phật đang ngồi, tôi đã rải rắc với những bông hoa sālā."
+
+> 📚 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương cho Vv 39. Chuyện trước: [Vv 38 - Thiên Cung Pāricchattaka](/blog/vv38-thien-cung-paricchattaka/). Chuyện kế tiếp: [Vv 40 - Thiên Cung Rực Rỡ](/blog/vv40-thien-cung-ruc-ro/).
+
+## Mục lục Thiên Cung Sự trên site
+
+- **1. Phẩm Chiếc Ghế (Pīṭhavagga), Vv 1-17:** [Vv 1 - Thiên Cung Chiếc Ghế thứ nhất](/blog/vv1-thien-cung-chiec-ghe-thu-nhat/) · [Vv 2 - Thiên Cung Chiếc Ghế thứ nhì](/blog/vv2-thien-cung-chiec-ghe-thu-nhi/) · [Vv 3 - Thiên Cung Chiếc Ghế thứ ba](/blog/vv3-thien-cung-chiec-ghe-thu-ba/) · [Vv 4 - Thiên Cung Chiếc Ghế thứ tư](/blog/vv4-thien-cung-chiec-ghe-thu-tu/) · [Vv 5 - Thiên Cung Voi](/blog/vv5-thien-cung-voi/) · [Vv 6 - Thiên Cung Chiếc Thuyền thứ nhất](/blog/vv6-thien-cung-chiec-thuyen-thu-nhat/) · [Vv 7 - Thiên Cung Chiếc Thuyền thứ nhì](/blog/vv7-thien-cung-chiec-thuyen-thu-nhi/) · [Vv 8 - Thiên Cung Chiếc Thuyền thứ ba](/blog/vv8-thien-cung-chiec-thuyen-thu-ba/) · [Vv 9 - Thiên Cung Cây Đèn](/blog/vv9-thien-cung-cay-den/) · [Vv 10 - Thiên Cung của sự Cúng Dường Hạt Mè](/blog/vv10-thien-cung-cua-su-cung-duong-hat-me/) · [Vv 11 - Thiên Cung của Người Vợ Chung Thủy](/blog/vv11-thien-cung-cua-nguoi-vo-chung-thuy/) · [Vv 12 - Thiên Cung của Người Vợ Chung Thủy thứ nhì](/blog/vv12-thien-cung-cua-nguoi-vo-chung-thuy-thu-nhi/) · [Vv 13 - Thiên Cung của Người Con Dâu](/blog/vv13-thien-cung-cua-nguoi-con-dau/) · [Vv 14 - Thiên Cung của Người Con Dâu thứ nhì](/blog/vv14-thien-cung-cua-nguoi-con-dau-thu-nhi/) · [Vv 15 - Thiên Cung của Uttarā](/blog/vv15-thien-cung-cua-uttara/) · [Vv 16 - Thiên Cung của Sirimā](/blog/vv16-thien-cung-cua-sirima/) · [Vv 17 - Thiên Cung của Kesakārī](/blog/vv17-thien-cung-cua-kesakari/).
+- **2. Phẩm Cittalatā (Cittalatāvagga), Vv 18-28:** [Vv 18 - Thiên Cung của Người Nữ Tỳ](/blog/vv18-thien-cung-cua-nguoi-nu-ty/) · [Vv 19 - Thiên Cung của Lakhumā](/blog/vv19-thien-cung-cua-lakhuma/) · [Vv 20 - Thiên Cung của Người Nữ Bố Thí Bọt Nước Cơm](/blog/vv20-thien-cung-cua-nguoi-nu-bo-thi-bot-nuoc-com/) · [Vv 21 - Thiên Cung của Người Nữ Dòng Hạ Tiện](/blog/vv21-thien-cung-cua-nguoi-nu-dong-ha-tien/) · [Vv 22 - Thiên Cung của Bhadditthī](/blog/vv22-thien-cung-cua-bhadditthi/) · [Vv 23 - Thiên Cung của Soṇadinnā](/blog/vv23-thien-cung-cua-sonadinna/) · [Vv 24 - Thiên Cung của Uposathā](/blog/vv24-thien-cung-cua-uposatha/) · [Vv 25 - Thiên Cung của Saddhā](/blog/vv25-thien-cung-cua-saddha/) · [Vv 26 - Thiên Cung của Sunandā](/blog/vv26-thien-cung-cua-sunanda/) · [Vv 27 - Thiên Cung của Người Nữ Bố Thí Vật Thực](/blog/vv27-thien-cung-cua-nguoi-nu-bo-thi-vat-thuc/) · [Vv 28 - Thiên Cung của Người Nữ Bố Thí Vật Thực thứ nhì](/blog/vv28-thien-cung-cua-nguoi-nu-bo-thi-vat-thuc-thu-nhi/).
+- **3. Phẩm Pāricchattaka (Pāricchattakavagga), Vv 29-38:** [Vv 29 - Thiên Cung Cao Sang](/blog/vv29-thien-cung-cao-sang/) · [Vv 30 - Thiên Cung của Người Nữ Bố Thí Mía](/blog/vv30-thien-cung-cua-nguoi-nu-bo-thi-mia/) · [Vv 31 - Thiên Cung Chiếc Ghế Dài](/blog/vv31-thien-cung-chiec-ghe-dai/) · [Vv 32 - Thiên Cung của Latā](/blog/vv32-thien-cung-cua-lata/) · [Vv 33 - Thiên Cung của Guttila](/blog/vv33-thien-cung-cua-guttila/) · [Vv 34 - Thiên Cung Tỏa Sáng Rực Rỡ](/blog/vv34-thien-cung-toa-sang-ruc-ro/) · [Vv 35 - Thiên Cung của Sesavatī](/blog/vv35-thien-cung-cua-sesavati/) · [Vv 36 - Thiên Cung của Mallikā](/blog/vv36-thien-cung-cua-mallika/) · [Vv 37 - Thiên Cung của Visālakkhī](/blog/vv37-thien-cung-cua-visalakkhi/) · [Vv 38 - Thiên Cung Pāricchattaka](/blog/vv38-thien-cung-paricchattaka/).
+- **4. Phẩm Mañjeṭṭhaka (Mañjiṭṭhakavagga), Vv 39-50:** **Vv 39 - Thiên Cung Màu Đỏ Tía** · [Vv 40 - Thiên Cung Rực Rỡ](/blog/vv40-thien-cung-ruc-ro/) · Vv 41-50 (sắp đăng).
+- **5. Phẩm Cỗ Xe Lớn (Mahārathavagga), Vv 51-64:** Vv 51-64: sắp đăng.
+- **6. Phẩm Pāyāsi (Pāyāsivagga), Vv 65-74:** Vv 65-74: sắp đăng.
+- **7. Phẩm Khéo Đặt Xuống (Sunikkhittavagga), Vv 75-85:** Vv 75-85: sắp đăng.
+
+Phẩm 1-4 là thiên cung nữ giới (Itthivimāna), phẩm 5-7 là thiên cung nam giới (Purisavimāna). Tên phẩm và tên từng chuyện theo bản Việt của Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Vv 1-85 theo SuttaCentral.
+
+Thiên Cung Sự thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Phật Thuyết Như Vậy](/blog/iti1-kinh-tham/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Ngạ Quỷ Sự](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Bối cảnh
+
+Chuyện thứ nhất của Phẩm Mañjiṭṭhaka (phẩm thứ tư, Vv 39-50), tám bài kệ. Kệ không nêu tên người hỏi. Năm bài kệ hỏi tả cung điện màu đỏ tía và rừng sālā nở hoa quanh năm; ba bài kệ đáp kể việc rải hoa sālā lên đức Phật khi nàng còn là tỳ nữ.
+
+Thiên Cung Sự (<span class="pali">Vimānavatthu</span>) là tập thứ sáu của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 85 chuyện bằng kệ chia bảy phẩm: bốn phẩm thiên cung nữ giới và ba phẩm thiên cung nam giới. Mỗi chuyện kể một vị trời được hỏi do việc phước nào mà có cung điện và oai lực, rồi tự kể lại việc [bố thí](/tra-cuu/bo-thi/) hay việc lành đã làm khi còn là người. Tập này là cặp đối xứng với [Ngạ Quỷ Sự](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Nguyên văn
+
+Toàn bộ chuyện, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Thiên Cung Màu Đỏ Tía - Vv 39 (Mañjiṭṭhakavimānavatthu)</div><div class="kinh-body">
+<p class="pali">“Mañjiṭṭhake vimānasmiṁ,<br/>soṇṇavālukasanthate;<br/>Pañcaṅgikena tūriyena,<br/>ramasi suppavādite.<br/>Tamhā vimānā oruyha,<br/>nimmitā ratanāmayā;<br/>Ogāhasi sālavanaṁ,<br/>pupphitaṁ sabbakālikaṁ.<br/>Yassa yasseva sālassa,<br/>mūle tiṭṭhasi devate;<br/>So so muñcati pupphāni,<br/>onamitvā dumuttamo.<br/>Vāteritaṁ sālavanaṁ,<br/>ādhutaṁ dijasevitaṁ;<br/>Vāti gandho disā sabbā,<br/>rukkho mañjūsako yathā.<br/>Ghāyase taṁ sucigandhaṁ,<br/>rūpaṁ passasi amānusaṁ;<br/>Devate pucchitācikkha,<br/>kissa kammassidaṁ phalan”ti.<br/>“Ahaṁ manussesu manussabhūtā,<br/>Dāsī ayirakule ahuṁ;<br/>Buddhaṁ nisinnaṁ disvāna,<br/>Sālapupphehi okiriṁ.<br/>Vaṭaṁsakañca sukataṁ,<br/>sālapupphamayaṁ ahaṁ;<br/>Buddhassa upanāmesiṁ,<br/>pasannā sehi pāṇibhi.<br/>Tāhaṁ kammaṁ karitvāna,<br/>kusalaṁ buddhavaṇṇitaṁ;<br/>Apetasokā sukhitā,<br/>sampamodāmanāmayā”ti.<br/>Mañjiṭṭhakavimānaṁ paṭhamaṁ.</p>
+<p class="viet">“Ở Thiên cung màu đỏ tía, được trải cát bằng vàng, nàng vui thích về phần trình tấu khéo léo với năm loại nhạc cụ.</p>
+<p class="viet">Từ Thiên cung đã được hóa hiện ra, làm bằng châu ngọc ấy, nàng đã bước xuống, rồi đã đi sâu vào khu rừng cây sālā được trổ hoa vào mọi thời điểm.</p>
+<p class="viet">Này nàng tiên, tại mỗi một gốc cây sālā mà nàng dừng lại, loài cây cao quý nhất ấy, từng cây một, đều nghiêng xuống và thả rơi các bông hoa.</p>
+<p class="viet">Được lay động bởi gió, được gió thổi, khu rừng cây sālā đã được các loài chim lai vãng; giống như cây mañjūsaka, hương thơm (của khu rừng) thổi đi khắp các phương.</p>
+<p class="viet">Nàng ngửi hương thơm tinh khiết ấy, nàng nhìn thấy hình ảnh không thuộc nhân gian. Hỡi nàng tiên, đã được hỏi, mong nàng thuật lại quả báo này là của nghiệp nào?”</p>
+<p class="viet">“Tôi, khi là con người ở cõi nhân loại, đã là tỳ nữ ở gia đình của người chồng. Sau khi nhìn thấy đức Phật đang ngồi, tôi đã rải rắc với những bông hoa sālā.</p>
+<p class="viet">Được tịnh tín, tôi đã tự tay hiến dâng đến đức Phật vòng hoa đội đầu làm bằng bông hoa sālā và đã được làm khéo léo.</p>
+<p class="viet">Sau khi đã thực hiện việc làm ấy, là việc tốt lành đã được đức Phật khen ngợi, với nỗi sầu muộn đã được xa lìa, được an vui, tôi khởi tâm hoan hỷ, không có tật bệnh.”</p>
+<p class="viet">Thiên Cung Màu Đỏ Tía.</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv39/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv39/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv39/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv39/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Rừng sālā.** "Từ Thiên cung đã được hóa hiện ra, làm bằng châu ngọc ấy, nàng đã bước xuống, rồi đã đi sâu vào khu rừng cây sālā được trổ hoa vào mọi thời điểm."
+
+**Cây nghiêng mình.** "Này nàng tiên, tại mỗi một gốc cây sālā mà nàng dừng lại, loài cây cao quý nhất ấy, từng cây một, đều nghiêng xuống và thả rơi các bông hoa."
+
+**Người tỳ nữ.** "Tôi, khi là con người ở cõi nhân loại, đã là tỳ nữ ở gia đình của người chồng."
+
+**Vòng hoa.** "Được tịnh tín, tôi đã tự tay hiến dâng đến đức Phật vòng hoa đội đầu làm bằng bông hoa sālā và đã được làm khéo léo."
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">Dāsī ayirakule ahuṁ</span>; bản Việt "đã là tỳ nữ ở gia đình của người chồng". Ayirakula: nhà chủ, nhà người trên.
+- Pāḷi <span class="pali">Mañjiṭṭhake vimānasmiṁ</span>; bản Việt "Ở Thiên cung màu đỏ tía". Mañjiṭṭha: màu đỏ thẫm của cây thiến thảo.
+- Pāḷi <span class="pali">Vaṭaṁsakañca sukataṁ</span>; bản Việt "vòng hoa đội đầu làm bằng bông hoa sālā và đã được làm khéo léo".
+
+## Ý nghĩa
+
+Một người tỳ nữ không có của cải, chỉ có hoa sālā hái được, vẫn tạo nên cung điện và cả khu rừng sālā cúi mình rải hoa. Quả báo được kể bằng chính hình ảnh của việc làm: rải hoa thì được hoa rải. Chuyện mở đầu Phẩm Mañjiṭṭhaka, phẩm cuối của thiên cung nữ giới.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Bố thí](/tra-cuu/bo-thi/) · [Nghiệp](/tra-cuu/nghiep/) · [Tam bảo](/tra-cuu/tam-bao/)
+
+## Nguồn tham khảo
+
+- Việt: Tỳ khưu Indacanda, Chuyện Thiên Cung: [suttacentral.net/vv39/vi/indacanda](https://suttacentral.net/vv39/vi/indacanda)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/vv39/pli/ms](https://suttacentral.net/vv39/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/vv39 (không có).
