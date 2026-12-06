@@ -19,11 +19,11 @@ draft: false
 
 > **Tóm tắt nhanh:** *Thiên Cung Chiếc Ghế thứ tư* (<span class="pali">Catutthapīṭhavimānavatthu</span>). Câu hỏi: "Chiếc ghế của nàng làm bằng ngọc bích, cao sang, di chuyển với tốc độ của tâm theo như ước muốn." Lời đáp như Vv 3: "Được tịnh tín, tôi đã tự tay dâng chiếc ghế đến vị ấy."
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương cho Vv 4. Cùng nhóm: [Vv 1](/blog/vv1-thien-cung-chiec-ghe-thu-nhat/), [Vv 2](/blog/vv2-thien-cung-chiec-ghe-thu-nhi/), [Vv 3](/blog/vv3-thien-cung-chiec-ghe-thu-ba/) (lời đáp trùng). Chuyện kế tiếp trong phẩm là Vv 5, Thiên Cung Voi (sắp đăng).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương cho Vv 4. Cùng nhóm: [Vv 1](/blog/vv1-thien-cung-chiec-ghe-thu-nhat/), [Vv 2](/blog/vv2-thien-cung-chiec-ghe-thu-nhi/), [Vv 3](/blog/vv3-thien-cung-chiec-ghe-thu-ba/) (lời đáp trùng). Chuyện kế tiếp: [Vv 5 - Thiên Cung Voi](/blog/vv5-thien-cung-voi/).
 
 ## Mục lục Thiên Cung Sự trên site
 
-- **1. Phẩm Chiếc Ghế (Pīṭhavagga), Vv 1-17:** [Vv 1 - Thiên Cung Chiếc Ghế thứ nhất](/blog/vv1-thien-cung-chiec-ghe-thu-nhat/) · [Vv 2 - Thiên Cung Chiếc Ghế thứ nhì](/blog/vv2-thien-cung-chiec-ghe-thu-nhi/) · [Vv 3 - Thiên Cung Chiếc Ghế thứ ba](/blog/vv3-thien-cung-chiec-ghe-thu-ba/) · **Vv 4 - Thiên Cung Chiếc Ghế thứ tư** · Vv 5-17 (sắp đăng).
+- **1. Phẩm Chiếc Ghế (Pīṭhavagga), Vv 1-17:** [Vv 1 - Thiên Cung Chiếc Ghế thứ nhất](/blog/vv1-thien-cung-chiec-ghe-thu-nhat/) · [Vv 2 - Thiên Cung Chiếc Ghế thứ nhì](/blog/vv2-thien-cung-chiec-ghe-thu-nhi/) · [Vv 3 - Thiên Cung Chiếc Ghế thứ ba](/blog/vv3-thien-cung-chiec-ghe-thu-ba/) · **Vv 4 - Thiên Cung Chiếc Ghế thứ tư** · [Vv 5 - Thiên Cung Voi](/blog/vv5-thien-cung-voi/) · [Vv 6 - Thiên Cung Chiếc Thuyền thứ nhất](/blog/vv6-thien-cung-chiec-thuyen-thu-nhat/) · [Vv 7 - Thiên Cung Chiếc Thuyền thứ nhì](/blog/vv7-thien-cung-chiec-thuyen-thu-nhi/) · [Vv 8 - Thiên Cung Chiếc Thuyền thứ ba](/blog/vv8-thien-cung-chiec-thuyen-thu-ba/) · Vv 9-17 (sắp đăng).
 - **2. Phẩm Cittalatā (Cittalatāvagga), Vv 18-28:** Vv 18-28: sắp đăng.
 - **3. Phẩm Pāricchattaka (Pāricchattakavagga), Vv 29-38:** Vv 29-38: sắp đăng.
 - **4. Phẩm Mañjeṭṭhaka (Mañjiṭṭhakavagga), Vv 39-50:** Vv 39-50: sắp đăng.
