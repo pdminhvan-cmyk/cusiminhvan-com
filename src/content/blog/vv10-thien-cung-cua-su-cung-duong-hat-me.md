@@ -1,0 +1,92 @@
+---
+title: "Vv 10 - Thiên Cung của sự Cúng Dường Hạt Mè (Thiên Cung Sự, Tila­dakkhiṇa­vimāna­vatthu)"
+seoTitle: "Vv 10 - Thiên Cung Cúng Dường Hạt Mè: dâng Phật"
+description: "Thiên Cung Sự 10: nàng tiên kể khi làm người đã thấy đức Phật vô nhiễm, thanh tịnh, liền tịnh tín tự tay dâng hạt mè, không có dự tính trước."
+pubDate: 2027-07-31T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "thien-cung-su", "vimanavatthu", "chu-thien", "pali-tang", "bo-thi", "moggallana"]
+work: "Vimānavatthu (Thiên Cung Sự), Tiểu Bộ - Thiên Cung Nữ Giới, Phẩm Chiếc Ghế (Pīṭhavagga), Tiladakkhiṇavimānavatthu"
+heroImage: "/images/posts/vv10-hero-v1.webp"
+heroAlt: "Ba người quỳ dâng giỏ thức ăn cho một vị ẩn sĩ râu dài ngồi dưới gốc cây, xa xa là thành cổ - Thiên Cung Sự 10"
+faq:
+  - { q: "Nàng tiên trong Vv 10 đã dâng gì?", a: "Khi làm người, nàng thấy đức Phật, đi đến gần và tịnh tín tự tay dâng hạt mè, không có dự tính trước." }
+  - { q: "Vì sao hạt mè đem lại thiên cung?", a: "Lời kệ nêu người nhận là đức Phật, bậc xứng đáng cúng dường, vô nhiễm, thanh tịnh, và người cho có tâm tịnh tín tự tay dâng." }
+  - { q: "Vv 10 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv10/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv10"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Thiên Cung của sự Cúng Dường Hạt Mè* (<span class="pali">Tiladakkhiṇavimānavatthu</span>). Nàng tiên kể: "Tôi đã nhìn thấy đức Phật, bậc vô nhiễm, thanh tịnh, không bị xao động." Rồi "tôi đã tự tay dâng cúng vật thí, với hạt mè là vật cúng dường, không có dự tính trước".
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương cho Vv 10. Cùng khuôn lời đáp với [Vv 3](/blog/vv3-thien-cung-chiec-ghe-thu-ba/), nhưng người nhận là đức Phật. Chuyện kế tiếp: [Vv 11](/blog/vv11-thien-cung-cua-nguoi-vo-chung-thuy/).
+
+## Mục lục Thiên Cung Sự trên site
+
+- **1. Phẩm Chiếc Ghế (Pīṭhavagga), Vv 1-17:** [Vv 1 - Thiên Cung Chiếc Ghế thứ nhất](/blog/vv1-thien-cung-chiec-ghe-thu-nhat/) · [Vv 2 - Thiên Cung Chiếc Ghế thứ nhì](/blog/vv2-thien-cung-chiec-ghe-thu-nhi/) · [Vv 3 - Thiên Cung Chiếc Ghế thứ ba](/blog/vv3-thien-cung-chiec-ghe-thu-ba/) · [Vv 4 - Thiên Cung Chiếc Ghế thứ tư](/blog/vv4-thien-cung-chiec-ghe-thu-tu/) · [Vv 5 - Thiên Cung Voi](/blog/vv5-thien-cung-voi/) · [Vv 6 - Thiên Cung Chiếc Thuyền thứ nhất](/blog/vv6-thien-cung-chiec-thuyen-thu-nhat/) · [Vv 7 - Thiên Cung Chiếc Thuyền thứ nhì](/blog/vv7-thien-cung-chiec-thuyen-thu-nhi/) · [Vv 8 - Thiên Cung Chiếc Thuyền thứ ba](/blog/vv8-thien-cung-chiec-thuyen-thu-ba/) · [Vv 9 - Thiên Cung Cây Đèn](/blog/vv9-thien-cung-cay-den/) · **Vv 10 - Thiên Cung của sự Cúng Dường Hạt Mè** · [Vv 11 - Thiên Cung của Người Vợ Chung Thủy](/blog/vv11-thien-cung-cua-nguoi-vo-chung-thuy/) · [Vv 12 - Thiên Cung của Người Vợ Chung Thủy thứ nhì](/blog/vv12-thien-cung-cua-nguoi-vo-chung-thuy-thu-nhi/) · Vv 13-17 (sắp đăng).
+- **2. Phẩm Cittalatā (Cittalatāvagga), Vv 18-28:** Vv 18-28: sắp đăng.
+- **3. Phẩm Pāricchattaka (Pāricchattakavagga), Vv 29-38:** Vv 29-38: sắp đăng.
+- **4. Phẩm Mañjeṭṭhaka (Mañjiṭṭhakavagga), Vv 39-50:** Vv 39-50: sắp đăng.
+- **5. Phẩm Cỗ Xe Lớn (Mahārathavagga), Vv 51-64:** Vv 51-64: sắp đăng.
+- **6. Phẩm Pāyāsi (Pāyāsivagga), Vv 65-74:** Vv 65-74: sắp đăng.
+- **7. Phẩm Khéo Đặt Xuống (Sunikkhittavagga), Vv 75-85:** Vv 75-85: sắp đăng.
+
+Phẩm 1-4 là thiên cung nữ giới (Itthivimāna), phẩm 5-7 là thiên cung nam giới (Purisavimāna). Tên phẩm và tên từng chuyện theo bản Việt của Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Vv 1-85 theo SuttaCentral.
+
+Thiên Cung Sự thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Phật Thuyết Như Vậy](/blog/iti1-kinh-tham/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Ngạ Quỷ Sự](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Bối cảnh
+
+Chuyện thứ mười của Phẩm Chiếc Ghế, tám bài kệ. Người hỏi là Tôn giả Moggallāna (bản Việt: ngài Moggallāna; Pāli moggallānena pucchitā). Câu hỏi như Vv 9 (ngôi sao osadhī), nhưng không có bài kệ về hào quang.
+
+Thiên Cung Sự (<span class="pali">Vimānavatthu</span>) là tập thứ sáu của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 85 chuyện bằng kệ chia bảy phẩm: bốn phẩm thiên cung nữ giới và ba phẩm thiên cung nam giới. Mỗi chuyện kể một vị trời được hỏi do việc phước nào mà có cung điện và oai lực, rồi tự kể lại việc [bố thí](/tra-cuu/bo-thi/) hay việc lành đã làm khi còn là người. Tập này là cặp đối xứng với [Ngạ Quỷ Sự](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Nguyên văn
+
+Toàn bộ chuyện, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Thiên Cung của sự Cúng Dường Hạt Mè - Vv 10 (Tiladakkhiṇavimānavatthu)</div><div class="kinh-body">
+<p class="pali">“Abhikkantena vaṇṇena,<br/>yā tvaṁ tiṭṭhasi devate;<br/>Obhāsentī disā sabbā,<br/>osadhī viya tārakā.<br/>Kena tetādiso vaṇṇo,<br/>kena te idha mijjhati;<br/>Uppajjanti ca te bhogā,<br/>ye keci manaso piyā.<br/>Pucchāmi taṁ devi mahānubhāve,<br/>Manussabhūtā kimakāsi puññaṁ;<br/>Kenāsi evaṁ jalitānubhāvā,<br/>Vaṇṇo ca te sabbadisā pabhāsatī”ti.<br/>Sā devatā attamanā,<br/>moggallānena pucchitā;<br/>Pañhaṁ puṭṭhā viyākāsi,<br/>yassa kammassidaṁ phalaṁ.<br/>“Ahaṁ manussesu manussabhūtā,<br/>Purimāya jātiyā manussaloke.<br/>Addasaṁ virajaṁ buddhaṁ,<br/>vippasannamanāvilaṁ;<br/>Āsajja dānaṁ adāsiṁ,<br/>akāmā tiladakkhiṇaṁ;<br/>Dakkhiṇeyyassa buddhassa,<br/>pasannā sehi pāṇibhi.<br/>Tena metādiso vaṇṇo,<br/>tena me idha mijjhati;<br/>Uppajjanti ca me bhogā,<br/>ye keci manaso piyā.<br/>Akkhāmi te bhikkhu mahānubhāva,<br/>Manussabhūtā yamakāsi puññaṁ;<br/>Tenamhi evaṁ jalitānubhāvā,<br/>Vaṇṇo ca me sabbadisā pabhāsatī”ti.<br/>Tiladakkhiṇavimānaṁ dasamaṁ.</p>
+<p class="viet">“Hỡi nàng tiên, nàng đứng, với màu da nổi bật, khiến cho khắp các phương sáng rực lên, ví như ngôi sao osadhī.</p>
+<p class="viet">Do điều gì nàng có được màu da như thế ấy? Do điều gì mà (sự việc) được thành tựu cho nàng ở nơi đây? Và (do điều gì mà) các sự hưởng thụ thích ý sanh lên cho nàng?</p>
+<p class="viet">Hỡi nàng tiên có đại oai lực, ta hỏi nàng: ‘Khi là con người, nàng đã làm việc phước thiện gì? Do điều gì mà nàng có oai lực được rực sáng như vầy, và màu da của nàng chiếu sáng khắp các phương?’”</p>
+<p class="viet">Nàng tiên ấy hoan hỷ khi được ngài Moggallāna hỏi đến. Ðược hỏi câu hỏi, nàng đã giải thích quả báo này là của nghiệp nào:</p>
+<p class="viet">“Tôi, khi là con người ở cõi nhân loại, trong kiếp sống trước đây ở thế giới loài người. Tôi đã nhìn thấy đức Phật, bậc vô nhiễm, thanh tịnh, không bị xao động.</p>
+<p class="viet">Sau khi đi đến gần, được tịnh tín, tôi đã tự tay dâng cúng vật thí, với hạt mè là vật cúng dường, không có dự tính trước, đến đức Phật, bậc xứng đáng cúng dường.</p>
+<p class="viet">Do điều ấy, tôi có được màu da như thế ấy. Do điều ấy mà (sự việc) được thành tựu cho tôi ở nơi đây. Và (do điều ấy) các sự hưởng thụ thích ý sanh lên cho tôi.</p>
+<p class="viet">Thưa vị tỳ khưu có đại oai lực, tôi trình bày cho ngài về việc phước thiện tôi đã làm khi là con người. Do điều ấy mà tôi có oai lực được rực sáng như vầy, và màu da của tôi chiếu sáng khắp các phương.”</p>
+<p class="viet">Thiên Cung của sự Cúng Dường Hạt Mè.</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv10/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv10/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Câu hỏi.** "Hỡi nàng tiên, nàng đứng, với màu da nổi bật, khiến cho khắp các phương sáng rực lên, ví như ngôi sao osadhī."
+
+**Thấy đức Phật.** "Tôi đã nhìn thấy đức Phật, bậc vô nhiễm, thanh tịnh, không bị xao động."
+
+**Dâng mè.** "Sau khi đi đến gần, được tịnh tín, tôi đã tự tay dâng cúng vật thí, với hạt mè là vật cúng dường, không có dự tính trước, đến đức Phật, bậc xứng đáng cúng dường."
+
+**Lời kết.** "Thưa vị tỳ khưu có đại oai lực, tôi trình bày cho ngài về việc phước thiện tôi đã làm khi là con người."
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">Āsajja</span>; bản Việt "Sau khi đi đến gần". Āsajja: gặp, đến gần.
+- Pāḷi <span class="pali">akāmā tiladakkhiṇaṁ</span>; bản Việt "với hạt mè là vật cúng dường, không có dự tính trước". Akāmā: không chủ ý, bất chợt; tila: hạt mè; dakkhiṇā: vật cúng.
+- Pāḷi <span class="pali">Dakkhiṇeyyassa buddhassa</span>; bản Việt "đến đức Phật, bậc xứng đáng cúng dường". Dakkhiṇeyya: xứng đáng nhận cúng dường.
+
+## Ý nghĩa
+
+Vv 10 là chuyện của một món quà rất nhỏ và không được chuẩn bị: gặp đức Phật, có sẵn hạt mè thì dâng hạt mè. Điều làm nên quả lớn được kinh văn nêu đủ: người nhận là bậc xứng đáng cúng dường, người cho có tâm tịnh tín và tự tay dâng. Không cần chờ có lễ vật trang trọng mới làm phước.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Bố thí](/tra-cuu/bo-thi/) · [Nghiệp](/tra-cuu/nghiep/) · [Đức Phật](/tra-cuu/duc-phat/) · [Phước điền](/tra-cuu/phuoc-dien/)
+
+## Nguồn tham khảo
+
+- Việt: Tỳ khưu Indacanda, Chuyện Thiên Cung: [suttacentral.net/vv10/vi/indacanda](https://suttacentral.net/vv10/vi/indacanda)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/vv10/pli/ms](https://suttacentral.net/vv10/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/vv10 (không có).
