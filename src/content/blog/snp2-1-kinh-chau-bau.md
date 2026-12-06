@@ -85,6 +85,8 @@ Kinh dạy rằng chỗ nương an toàn là [Tam Bảo](/tra-cuu/tam-bao/), và
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Thiên Cung Sự:** [Vv 44 - Thiên Cung Trú Xá](/blog/vv44-thien-cung-tru-xa/): kệ về tám hạng người, bốn đôi Thánh đệ tử xứng đáng được cúng dường.
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tam bảo](/tra-cuu/tam-bao/) · [Tứ thánh quả](/tra-cuu/tu-thanh-qua/) · [Niết Bàn](/tra-cuu/niet-ban/)
