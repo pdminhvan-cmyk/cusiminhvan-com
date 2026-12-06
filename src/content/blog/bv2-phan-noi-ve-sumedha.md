@@ -25,7 +25,7 @@ draft: false
 ## Mục lục Phật Sử trên site
 
 - **1. Phần mở đầu (<span class="pali">Ratanacaṅkamana, Sumedhapatthanā</span>), Bv 1-2:** [Bv 1 - Con Đường Kinh Hành Bằng Châu Báu](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · **Bv 2 - Phần Nói về Sumedha**.
-- **2. Lịch sử 25 vị Phật (<span class="pali">Dīpaṅkara … Gotama</span>), Bv 3-27:** [Bv 3 - Lịch Sử Đức Phật Dīpaṅkara](/blog/bv3-lich-su-duc-phat-dipankara/) · [Bv 4 - Lịch Sử Đức Phật Koṇḍañña](/blog/bv4-lich-su-duc-phat-kondanna/) · Bv 5-27 (sắp đăng).
+- **2. Lịch sử 25 vị Phật (<span class="pali">Dīpaṅkara … Gotama</span>), Bv 3-27:** [Bv 3 - Lịch Sử Đức Phật Dīpaṅkara](/blog/bv3-lich-su-duc-phat-dipankara/) · [Bv 4 - Lịch Sử Đức Phật Koṇḍañña](/blog/bv4-lich-su-duc-phat-kondanna/) · [Bv 5 - Lịch Sử Đức Phật Maṅgala](/blog/bv5-lich-su-duc-phat-mangala/) · [Bv 6 - Lịch Sử Đức Phật Sumana](/blog/bv6-lich-su-duc-phat-sumana/) · [Bv 7 - Lịch Sử Đức Phật Revata](/blog/bv7-lich-su-duc-phat-revata/) · [Bv 8 - Lịch Sử Đức Phật Sobhita](/blog/bv8-lich-su-duc-phat-sobhita/) · Bv 9-27 (sắp đăng).
 - **3. Phần kết (<span class="pali">Buddhapakiṇṇaka, Dhātubhājanīya</span>), Bv 28-29:** Bv 28-29: sắp đăng.
 
 Tên chương theo bản Việt của Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Bv 1-29 theo SuttaCentral.
