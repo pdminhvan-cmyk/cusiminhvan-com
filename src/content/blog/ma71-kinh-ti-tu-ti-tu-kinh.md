@@ -127,6 +127,8 @@ Vua bố thí nhưng đồ ăn thô, chỉ cháo đậu, rau và một lát gừ
 
 - **Thiên Cung Sự:** [Vv 74 - Thiên Cung của Uttara](/blog/vv74-thien-cung-cua-uttara/): chuyện thiên cung của một thanh niên Bà-la-môn từng phục vụ vua Pāyāsi (Tệ-túc).
 
+- **Thiên Cung Sự:** [Vv 84 - Thiên Cung của Serissaka](/blog/vv84-thien-cung-cua-serissaka/): vua Pāyāsi sau khi được Tôn giả Kumārakassapa giảng Pháp, tái sanh làm Dạ-xoa Serissaka giữa sa mạc.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Ba-tư-nặc](/tra-cuu/pasenadi/) · [A-la-hán](/tra-cuu/a-la-han/)
