@@ -60,6 +60,7 @@ Câu chuyện hai lời tả trái ngược nhau về cùng một khu rừng là
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 15 **La-hán** <span class="han">羅漢品</span>, câu <span class="han">在聚若野，平地高岸，應真所過，莫不蒙祐</span> (T 0564b13, SuttaCentral xếp là Verse 264 / kệ 15.9). Chữ <span class="han">應真</span> (ứng chân) là một lối dịch cổ của "A-la-hán".
 - **English:** *Dhammapada* 98, bản dịch Bhikkhu Sujato: *"Whether in village or wilderness, lowland or highland, wherever the perfected ones live, that land is delightful."*
+- **Trưởng Lão Tăng Kệ:** [Thag 1.41-1.50 - Phẩm Thứ Năm](/blog/thag1-41-50-nhom-mot-pham-thu-nam/), câu kệ của Tôn giả Khadiravaniyarevata (Thag 1.42): nhắc ba vị Cālā, Upacālā, Sīsūpacālā hãy sống có niệm.
 
 ## Tra cứu trong bài
 

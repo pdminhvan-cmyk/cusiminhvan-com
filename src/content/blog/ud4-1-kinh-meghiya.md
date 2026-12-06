@@ -88,6 +88,8 @@ Kinh dạy rằng nỗ lực một mình chưa đủ khi nền tảng chưa vữ
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 1.61-1.70 - Phẩm Thứ Bảy](/blog/thag1-61-70-nhom-mot-pham-thu-bay/), câu kệ của Tôn giả Meghiya (Thag 1.66): sống gần Đức Phật có niệm, thành tựu Tam minh.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Tôn giả Meghiya

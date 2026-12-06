@@ -95,6 +95,8 @@ Bài kệ không than thở. Thánh ni Ambapālī nhìn từng phần thân th�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 1.61-1.70 - Phẩm Thứ Bảy](/blog/thag1-61-70-nhom-mot-pham-thu-bay/), câu kệ của Tôn giả Vimalakoṇḍañña (Thag 1.64), người con mà bản Việt chú là do kỹ nữ Ambapālī sanh ra.
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Vô thường](/tra-cuu/vo-thuong/) · [Lão tử](/tra-cuu/lao-tu/) · [Khổ](/tra-cuu/kho/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)

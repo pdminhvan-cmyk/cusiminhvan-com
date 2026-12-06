@@ -79,6 +79,8 @@ Kinh này và kinh trước làm thành một cặp: cùng khung cảnh, cùng t
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 1.61-1.70 - Phẩm Thứ Bảy](/blog/thag1-61-70-nhom-mot-pham-thu-bay/): câu kệ của Tôn giả Ekudāniya (Thag 1.68) trùng câu kệ cảm hứng của kinh này.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Sāriputta](/tra-cuu/sariputta/) · [Anāthapiṇḍika](/tra-cuu/anathapindika/)
