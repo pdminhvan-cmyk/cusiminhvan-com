@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Chuyện Nữ Ngạ Quỷ Revatī* (<span class="pali">Revatīpetavatthu</span>). Hai sứ giả cõi Dạ-ma nắm lấy Revatī: "Này cô nàng không có nết hạnh bố thí, cánh cửa (địa ngục) là không bị đóng lại." Họ đưa bà qua Thiên cung của chồng là cư sĩ Nandiya ở Bārāṇasī. Bà muốn ở lại, nhưng "người nữ bỏn xẻn, giận dữ, có bản tính xấu xa, không đạt được sự cộng trú với những người đã đi đến cõi Trời."
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Pv 39 tương đương với Thiên Cung Sự 52 và các Jātaka 494, 541, chưa có trên site. Phần đầu chuyện Nandiya sanh thiên có ở [Pháp Cú 219-220](/blog/phap-cu-219-220-khach-lau-ngay-ly-huong-nandiya-sanh-thien/). Về keo kiệt xem [Pháp Cú 177](/blog/phap-cu-177-keo-kiet-khong-sinh-thien-bac-tri-tuy-hy-bo-thi/).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Pv 39 tương đương với [Vv 52 - Thiên Cung của Revatī](/blog/vv52-thien-cung-cua-revati/) và các Jātaka 494, 541 (các Jātaka chưa có trên site). Phần đầu chuyện Nandiya sanh thiên có ở [Pháp Cú 219-220](/blog/phap-cu-219-220-khach-lau-ngay-ly-huong-nandiya-sanh-thien/). Về keo kiệt xem [Pháp Cú 177](/blog/phap-cu-177-keo-kiet-khong-sinh-thien-bac-tri-tuy-hy-bo-thi/).
 
 ## Mục lục Ngạ Quỷ Sự trên site
 

@@ -61,6 +61,7 @@ Tích truyện cũng cho thấy phước không đến từ một việc lớn d
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm Hảo Hỷ 好喜品, hai bài 譬人久行… (T 0567c24-25; SC Verse 402) và 好行福者… (T 0567c26; SC Verse 403). Bản Hán giữ trọn phép so sánh; vế sau nói người làm phước "tự thọ phước tộ" (tự nhận phước báu) thay vì phước nghiệp ra đón.
 - **English:** *Dhammapada* 220, bản dịch Bhikkhu Sujato: *"Just so, when one who has done good goes from this world to the next, their good deeds receive them there, as family welcomes home one they love."*
+- **Thiên Cung Sự:** [Vv 52 - Thiên Cung của Revatī](/blog/vv52-thien-cung-cua-revati/): mở đầu bằng hai bài kệ này, rồi kể thiên cung của Nandiya và người vợ bỏn xẻn Revatī.
 
 ## Tra cứu trong bài
 
