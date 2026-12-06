@@ -333,6 +333,8 @@ Kể xong câu chuyện xa xưa, Đức Phật hướng về Tôn giả A-nan v�
 | Phép lạ mái nhà | **bốn tháng** không dột, do **oai thần Phật** | **ba tháng** "mái trời"; Chú giải nói do đức cha mẹ |
 | Câu kết | tiết lộ + khai triển dài "xưa chưa rốt ráo / nay đã rốt ráo, thoát mọi khổ" | gói gọn "Ta chính là Jotipāla" |
 
+- **Phật Sử:** [Bv 26 - Lịch Sử Đức Phật Kassapa](/blog/bv26-lich-su-duc-phat-kassapa/), bản kệ Pāḷi Phật Sử về Đức Phật Kassapa, thanh niên Jotipāla và người thợ gốm Ghaṭikāra.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Phật Ca-diếp](/tra-cuu/kassapa-phat/) · [Thợ gốm Nan-đề-bà-la (Ghaṭīkāra)](/tra-cuu/ghatikara/) · [Thanh niên Ưu-đa-la (Jotipāla)](/tra-cuu/jotipala/) · [Tôn giả A-nan](/tra-cuu/ananda/)
