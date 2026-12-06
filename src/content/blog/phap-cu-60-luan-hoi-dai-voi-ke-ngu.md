@@ -58,6 +58,7 @@ Vế thứ ba mới là chỗ Đức Phật muốn chỉ: với kẻ ngu — <sp
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 13 **Ngu Ám** <span class="han">愚闇品</span>, câu <span class="han">不寐夜長，疲惓道長，愚生死長，莫知正法</span> (T 0563b20, SuttaCentral xếp là Verse 218). Ý khớp sát câu Pāḷi: thức thì đêm dài, mệt thì đường dài, kẻ ngu thì sinh tử dài vì chẳng biết Chánh pháp.
 - **English:** *Dhammapada* 60, bản dịch Bhikkhu Sujato: *"Long is the night for the wakeful; long is the league for the weary; long is transmigration for fools who don't understand the true teaching."*
+- **Ngạ Quỷ Sự:** [Pv 50 - Chuyện Ngạ Quỷ Các Con Trai Nhà Triệu Phú](/blog/pv50-chuyen-nga-quy-cac-con-trai-nha-trieu-phu/): các con trai nhà triệu phú bị nung nấu trong địa ngục sáu mươi ngàn năm, ân hận vì đã không bố thí; cùng chủ đề với câu chuyện bốn người con nhà giàu của Pháp Cú 60, bản Việt Tỳ khưu Indacanda.
 
 ## Tra cứu trong bài
 
