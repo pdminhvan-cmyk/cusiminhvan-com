@@ -222,6 +222,8 @@ Kinh Thánh cầu (MN26) có bản tương đương trong Hán tạng là **Kinh
 <span class="kinh-cite">Hán: <a href="https://suttacentral.net/ma204/lzh/taisho" target="_blank" rel="noopener">ma204/lzh/taisho</a> · Việt (HT. Thích Tuệ Sỹ): <a href="https://suttacentral.net/ma204/vi/tue_sy" target="_blank" rel="noopener">ma204/vi/tue_sy</a></span>
 </div></div>
 
+- **Thiên Cung Sự:** [Vv 81 - Thiên Cung của Kanthaka](/blog/vv81-thien-cung-cua-kanthaka/): chuyện ngựa Kanthaka kể lại đêm Bồ-tát ra đi, rồi sanh thiên và được Pháp nhãn.
+
 ## Tra cứu trong bài
 
 - Nhân vật: [Đức Phật](/tra-cuu/duc-phat/) · [Āḷāra Kālāma](/tra-cuu/alara-kalama/) · [Uddaka Rāmaputta](/tra-cuu/uddaka-ramaputta/) · [HT. Thích Minh Châu](/tra-cuu/thich-minh-chau/)

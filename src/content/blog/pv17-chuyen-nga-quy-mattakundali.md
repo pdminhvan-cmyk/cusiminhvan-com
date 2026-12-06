@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Maṭṭakuṇḍalī* (<span class="pali">Maṭṭhakuṇḍalīpetavatthu</span>). Một thanh niên khóc giữa rừng vì "Tôi không tìm ra cặp bánh xe" là mặt trăng và mặt trời. Người cha cười chàng khờ, chàng hỏi lại: "trong hai người đang khóc lóc, người nào khờ dại hơn?" Chàng chính là đứa con đã chết, sanh cõi trời nhờ "việc chắp tay đến đức Như Lai".
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Pv 17 trùng trọn văn với Vimānavatthu 83 (chưa có trên site) và có các chuyện Bổn Sanh nhắc đến (Ja 352, 372, 410, 449, 454...). Tích truyện Maṭṭhakuṇḍalī là chuyện duyên khởi của [Pháp Cú 2](/blog/phap-cu-2-tam-dan-dau-cac-phap-nghiep-thien/). Cùng ví dụ trẻ khóc đòi mặt trăng: [Pv 12](/blog/pv12-chuyen-nga-quy-ran/); cùng ba kệ rút mũi tên sầu: [Pv 8](/blog/pv8-chuyen-nga-quy-bo-duc/) và [Pv 18](/blog/pv18-chuyen-nga-quy-cua-kanha/).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Pv 17 trùng trọn văn với [Vv 83 - Thiên Cung của Maṭṭakuṇḍalī](/blog/vv83-thien-cung-cua-mattakundali/) và có các chuyện Bổn Sanh nhắc đến (Ja 352, 372, 410, 449, 454...). Tích truyện Maṭṭhakuṇḍalī là chuyện duyên khởi của [Pháp Cú 2](/blog/phap-cu-2-tam-dan-dau-cac-phap-nghiep-thien/). Cùng ví dụ trẻ khóc đòi mặt trăng: [Pv 12](/blog/pv12-chuyen-nga-quy-ran/); cùng ba kệ rút mũi tên sầu: [Pv 8](/blog/pv8-chuyen-nga-quy-bo-duc/) và [Pv 18](/blog/pv18-chuyen-nga-quy-cua-kanha/).
 
 ## Mục lục Ngạ Quỷ Sự trên site
 
