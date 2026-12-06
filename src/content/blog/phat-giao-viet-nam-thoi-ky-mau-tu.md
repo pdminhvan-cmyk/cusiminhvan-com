@@ -466,6 +466,8 @@ Thiền sư Nhất Hạnh (bút danh Nguyễn Lang) còn đưa ra một giả th
 
 Các điều không có bản dịch trong kho được người viết tóm theo nguyên văn Hán, **chưa đối chiếu** với một bản dịch Việt đầy đủ (bản *Nghiên cứu về Mâu Tử* của GS. Lê Mạnh Thát mà các sách trong kho có dẫn không có trong kho tư liệu của trang).
 
+- **Hạnh Tạng:** [Cp 9 - Hạnh của Bồ-tát Vessantara](/blog/cp9-hanh-cua-bo-tat-vessantara/), bản kệ Pāḷi trong Hạnh Tạng về thái tử Tu Đại Noa (Vessantara) bố thí voi trắng, hai con và hoàng hậu.
+
 ## Tra cứu trong bài
 
 - [Mâu Tử](/tra-cuu/mau-tu/): tác giả *Lý hoặc luận*, sống ở Giao Chỉ cuối thế kỷ II.

@@ -24,8 +24,8 @@ draft: false
 
 ## Mục lục Hạnh Tạng trên site
 
-- **1. Bố thí (<span class="pali">Dānapāramī</span>), Cp 1-10:** [Cp 1 - Hạnh của Bồ-tát Akitti](/blog/cp1-hanh-cua-bo-tat-akitti/) · [Cp 2 - Hạnh của Bồ-tát Saṅkha](/blog/cp2-hanh-cua-bo-tat-sankha/) · [Cp 3 - Hạnh của Bồ-tát Kurudhamma](/blog/cp3-hanh-cua-bo-tat-kurudhamma/) · [Cp 4 - Hạnh của Bồ-tát Mahāsudassana](/blog/cp4-hanh-cua-bo-tat-mahasudassana/) · [Cp 5 - Hạnh của Bồ-tát Mahāgovinda](/blog/cp5-hanh-cua-bo-tat-mahagovinda/) · [Cp 6 - Hạnh của Đức Vua Nimi](/blog/cp6-hanh-cua-duc-vua-nimi/) · [Cp 7 - Hạnh của Hoàng Tử Canda](/blog/cp7-hanh-cua-hoang-tu-canda/) · **Cp 8 - Hạnh của Đức Vua Sivi** · Cp 9-10 (sắp đăng).
-- **2. Trì giới (<span class="pali">Sīlapāramī</span>), Cp 11-20:** Cp 11-20: sắp đăng.
+- **1. Bố thí (<span class="pali">Dānapāramī</span>), Cp 1-10:** [Cp 1 - Hạnh của Bồ-tát Akitti](/blog/cp1-hanh-cua-bo-tat-akitti/) · [Cp 2 - Hạnh của Bồ-tát Saṅkha](/blog/cp2-hanh-cua-bo-tat-sankha/) · [Cp 3 - Hạnh của Bồ-tát Kurudhamma](/blog/cp3-hanh-cua-bo-tat-kurudhamma/) · [Cp 4 - Hạnh của Bồ-tát Mahāsudassana](/blog/cp4-hanh-cua-bo-tat-mahasudassana/) · [Cp 5 - Hạnh của Bồ-tát Mahāgovinda](/blog/cp5-hanh-cua-bo-tat-mahagovinda/) · [Cp 6 - Hạnh của Đức Vua Nimi](/blog/cp6-hanh-cua-duc-vua-nimi/) · [Cp 7 - Hạnh của Hoàng Tử Canda](/blog/cp7-hanh-cua-hoang-tu-canda/) · **Cp 8 - Hạnh của Đức Vua Sivi** · [Cp 9 - Hạnh của Bồ-tát Vessantara](/blog/cp9-hanh-cua-bo-tat-vessantara/) · [Cp 10 - Hạnh của Con Thỏ Hiền Trí](/blog/cp10-hanh-cua-con-tho-hien-tri/).
+- **2. Trì giới (<span class="pali">Sīlapāramī</span>), Cp 11-20:** [Cp 11 - Hạnh của Vị Nuôi Dưỡng Mẹ](/blog/cp11-hanh-cua-vi-nuoi-duong-me/) · [Cp 12 - Hạnh của Bồ-tát Bhūridatta](/blog/cp12-hanh-cua-bo-tat-bhuridatta/) · Cp 13-20 (sắp đăng).
 - **3. Xuất ly (<span class="pali">Nekkhammapāramī</span>), Cp 21-25:** Cp 21-25: sắp đăng.
 - **4. Quyết định (<span class="pali">Adhiṭṭhānapāramī</span>), Cp 26:** Cp 26: sắp đăng.
 - **5. Chân thật (<span class="pali">Saccapāramī</span>), Cp 27-32:** Cp 27-32: sắp đăng.
