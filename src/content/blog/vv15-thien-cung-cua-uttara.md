@@ -1,0 +1,98 @@
+---
+title: "Vv 15 - Thiên Cung của Uttarā (Thiên Cung Sự, Uttarā­vimāna­vatthu)"
+seoTitle: "Vv 15 - Thiên Cung của Uttarā: giữ trai giới tám chi"
+description: "Thiên Cung Sự 15: Uttarā kể khi ở gia đình không ganh tỵ, bỏn xẻn, không giận dữ, giữ ngày trai giới tám chi, năm điều học, thông hiểu các Chân Lý Cao Thượng."
+pubDate: 2027-08-05T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "thien-cung-su", "vimanavatthu", "chu-thien", "pali-tang", "uposatha", "ngu-gioi", "moggallana"]
+work: "Vimānavatthu (Thiên Cung Sự), Tiểu Bộ - Thiên Cung Nữ Giới, Phẩm Chiếc Ghế (Pīṭhavagga), Uttarāvimānavatthu"
+heroImage: "/images/posts/vv15-hero-v1.webp"
+heroAlt: "Cung điện mái cong nổi giữa mây trắng trên núi, một vị tu sĩ đứng chắp tay nhìn về phía cổng - Thiên Cung Sự 15"
+faq:
+  - { q: "Uttarā trong Vv 15 đã giữ những gì?", a: "Nàng không ganh tỵ, bỏn xẻn, hằn học, không giận dữ, giữ trai giới tám chi vào ngày mười bốn, mười lăm, mồng tám, giữ năm giới và thông hiểu các Chân Lý Cao Thượng." }
+  - { q: "Bản Việt Vv 15 có thiếu đoạn nào không?", a: "Có. Đoạn văn xuôi cuối bản Pāḷi (13.1-13.3), nơi Uttarā nhờ đảnh lễ đức Thế Tôn và nói về quả Nhất Lai, không có trong bản Việt trên SuttaCentral." }
+  - { q: "Vv 15 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv15/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv15/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv15"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Thiên Cung của Uttarā* (<span class="pali">Uttarāvimānavatthu</span>). Uttarā kể: "Tôi không có ganh tỵ, bỏn xẻn, hằn học trong khi sống ở gia đình, không có giận dữ, có sự tuân theo lệnh của chồng, tôi luôn luôn không xao lãng trong ngày trai giới."
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Vv 15 có liên hệ (mention) với AN 3.37, AN 3.38, SN 10.5, Jātaka 489, 541 và Thig 2.7. Trên site đã có [Thig 2.7 - Thánh ni Mittā](/blog/thig2-7-thanh-ni-mitta-vi-khac/), cũng nói về trai giới ngày mười bốn, mười lăm, mồng tám. Chuyện Uttarā và Sirimā có ở [Pháp Cú 223](/blog/phap-cu-223-lay-tu-thang-san-lay-thien-thang-ac/). Chuyện kế tiếp: [Vv 16 - Thiên Cung của Sirimā](/blog/vv16-thien-cung-cua-sirima/).
+
+## Mục lục Thiên Cung Sự trên site
+
+- **1. Phẩm Chiếc Ghế (Pīṭhavagga), Vv 1-17:** [Vv 1 - Thiên Cung Chiếc Ghế thứ nhất](/blog/vv1-thien-cung-chiec-ghe-thu-nhat/) · [Vv 2 - Thiên Cung Chiếc Ghế thứ nhì](/blog/vv2-thien-cung-chiec-ghe-thu-nhi/) · [Vv 3 - Thiên Cung Chiếc Ghế thứ ba](/blog/vv3-thien-cung-chiec-ghe-thu-ba/) · [Vv 4 - Thiên Cung Chiếc Ghế thứ tư](/blog/vv4-thien-cung-chiec-ghe-thu-tu/) · [Vv 5 - Thiên Cung Voi](/blog/vv5-thien-cung-voi/) · [Vv 6 - Thiên Cung Chiếc Thuyền thứ nhất](/blog/vv6-thien-cung-chiec-thuyen-thu-nhat/) · [Vv 7 - Thiên Cung Chiếc Thuyền thứ nhì](/blog/vv7-thien-cung-chiec-thuyen-thu-nhi/) · [Vv 8 - Thiên Cung Chiếc Thuyền thứ ba](/blog/vv8-thien-cung-chiec-thuyen-thu-ba/) · [Vv 9 - Thiên Cung Cây Đèn](/blog/vv9-thien-cung-cay-den/) · [Vv 10 - Thiên Cung của sự Cúng Dường Hạt Mè](/blog/vv10-thien-cung-cua-su-cung-duong-hat-me/) · [Vv 11 - Thiên Cung của Người Vợ Chung Thủy](/blog/vv11-thien-cung-cua-nguoi-vo-chung-thuy/) · [Vv 12 - Thiên Cung của Người Vợ Chung Thủy thứ nhì](/blog/vv12-thien-cung-cua-nguoi-vo-chung-thuy-thu-nhi/) · [Vv 13 - Thiên Cung của Người Con Dâu](/blog/vv13-thien-cung-cua-nguoi-con-dau/) · [Vv 14 - Thiên Cung của Người Con Dâu thứ nhì](/blog/vv14-thien-cung-cua-nguoi-con-dau-thu-nhi/) · **Vv 15 - Thiên Cung của Uttarā** · [Vv 16 - Thiên Cung của Sirimā](/blog/vv16-thien-cung-cua-sirima/) · Vv 17 (sắp đăng).
+- **2. Phẩm Cittalatā (Cittalatāvagga), Vv 18-28:** Vv 18-28: sắp đăng.
+- **3. Phẩm Pāricchattaka (Pāricchattakavagga), Vv 29-38:** Vv 29-38: sắp đăng.
+- **4. Phẩm Mañjeṭṭhaka (Mañjiṭṭhakavagga), Vv 39-50:** Vv 39-50: sắp đăng.
+- **5. Phẩm Cỗ Xe Lớn (Mahārathavagga), Vv 51-64:** Vv 51-64: sắp đăng.
+- **6. Phẩm Pāyāsi (Pāyāsivagga), Vv 65-74:** Vv 65-74: sắp đăng.
+- **7. Phẩm Khéo Đặt Xuống (Sunikkhittavagga), Vv 75-85:** Vv 75-85: sắp đăng.
+
+Phẩm 1-4 là thiên cung nữ giới (Itthivimāna), phẩm 5-7 là thiên cung nam giới (Purisavimāna). Tên phẩm và tên từng chuyện theo bản Việt của Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Vv 1-85 theo SuttaCentral.
+
+Thiên Cung Sự thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Phật Thuyết Như Vậy](/blog/iti1-kinh-tham/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Ngạ Quỷ Sự](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Bối cảnh
+
+Chuyện thứ mười lăm của Phẩm Chiếc Ghế, mười hai bài kệ. Người hỏi là Tôn giả Moggallāna (bản Việt: ngài Moggallāna; Pāli moggallānena pucchitā). Câu hỏi giống Vv 13 (ngôi sao osadhī). Bản Pāḷi còn một đoạn văn xuôi ở cuối (đoạn 13.1-13.3): nàng nhờ vị tỳ khưu thay mình đảnh lễ đức Thế Tôn, xưng tên là nữ cư sĩ Uttarā, và nói đức Thế Tôn đã tuyên bố nàng ở quả Nhất Lai (Pāli <span class="pali">sakadāgāmiphale byākāsi</span>). **Bản Việt trên SuttaCentral không có đoạn này**; bài này chỉ tóm theo Pāḷi, không dẫn nguyên văn.
+
+Thiên Cung Sự (<span class="pali">Vimānavatthu</span>) là tập thứ sáu của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 85 chuyện bằng kệ chia bảy phẩm: bốn phẩm thiên cung nữ giới và ba phẩm thiên cung nam giới. Mỗi chuyện kể một vị trời được hỏi do việc phước nào mà có cung điện và oai lực, rồi tự kể lại việc [bố thí](/tra-cuu/bo-thi/) hay việc lành đã làm khi còn là người. Tập này là cặp đối xứng với [Ngạ Quỷ Sự](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/).
+
+## Nguyên văn
+
+Toàn bộ chuyện, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Thiên Cung của Uttarā - Vv 15 (Uttarāvimānavatthu)</div><div class="kinh-body">
+<p class="pali">“Abhikkantena vaṇṇena,<br/>yā tvaṁ tiṭṭhasi devate;<br/>Obhāsentī disā sabbā,<br/>osadhī viya tārakā.<br/>Kena tetādiso vaṇṇo,<br/>kena te idha mijjhati;<br/>Uppajjanti ca te bhogā,<br/>ye keci manaso piyā.<br/>Pucchāmi taṁ devi mahānubhāve,<br/>Manussabhūtā kimakāsi puññaṁ;<br/>Kenāsi evaṁ jalitānubhāvā,<br/>Vaṇṇo ca te sabbadisā pabhāsatī”ti.<br/>Sā devatā attamanā,<br/>moggallānena pucchitā;<br/>Pañhaṁ puṭṭhā viyākāsi,<br/>yassa kammassidaṁ phalaṁ.<br/>“Issā ca maccheramatho paḷāso,<br/>Nāhosi mayhaṁ gharamāvasantiyā;<br/>Akkodhanā bhattu vasānuvattinī,<br/>Uposathe niccahamappamattā.<br/>Cātuddasiṁ pañcadasiṁ,<br/>yā ca pakkhassa aṭṭhamī;<br/>Pāṭihāriyapakkhañca,<br/>aṭṭhaṅgasusamāgataṁ.<br/>Uposathaṁ upavasissaṁ,<br/>sadā sīlesu saṁvutā;<br/>Saññamā saṁvibhāgā ca,<br/>vimānaṁ āvasāmahaṁ.<br/>Pāṇātipātā viratā,<br/>musāvādā ca saññatā;<br/>Theyyā ca aticārā ca,<br/>majjapānā ca ārakā.<br/>Pañcasikkhāpade ratā,<br/>ariyasaccāna kovidā;<br/>Upāsikā cakkhumato,<br/>gotamassa yasassino.<br/>Sāhaṁ sakena sīlena,<br/>yasasā ca yasassinī;<br/>Anubhomi sakaṁ puññaṁ,<br/>sukhitā camhināmayā.<br/>Tena metādiso vaṇṇo,<br/>tena me idha mijjhati;<br/>Uppajjanti ca me bhogā,<br/>ye keci manaso piyā.<br/>Akkhāmi te bhikkhu mahānubhāva,<br/>Manussabhūtā yamahaṁ akāsiṁ;<br/>Tenamhi evaṁ jalitānubhāvā,<br/>Vaṇṇo ca me sabbadisā pabhāsatīti.<br/>Mama ca, bhante, vacanena bhagavato pāde sirasā vandeyyāsi—<br/>‘uttarā nāma, bhante, upāsikā bhagavato pāde sirasā vandatī’ti.<br/>Anacchariyaṁ kho panetaṁ, bhante, yaṁ maṁ bhagavā aññatarasmiṁ sāmaññaphale byākareyya, taṁ bhagavā sakadāgāmiphale byākāsī”ti.<br/>Uttarāvimānaṁ pannarasamaṁ.</p>
+<p class="viet">“Hỡi nàng tiên, nàng đứng, với màu da nổi bật, khiến cho khắp các phương sáng rực lên, ví như ngôi sao osadhī.</p>
+<p class="viet">Do điều gì nàng có được màu da như thế ấy? Do điều gì mà (sự việc) được thành tựu cho nàng ở nơi đây? Và (do điều gì mà) các sự hưởng thụ thích ý sanh lên cho nàng?</p>
+<p class="viet">Hỡi nàng tiên có đại oai lực, ta hỏi nàng: ‘Khi là con người, nàng đã làm việc phước thiện gì? Do điều gì mà nàng có oai lực được rực sáng như vầy, và màu da của nàng chiếu sáng khắp các phương?’”</p>
+<p class="viet">Nàng tiên ấy hoan hỷ khi được ngài Moggallāna hỏi đến. Ðược hỏi câu hỏi, nàng đã giải thích quả báo này là của nghiệp nào:</p>
+<p class="viet">“Tôi không có ganh tỵ, bỏn xẻn, hằn học trong khi sống ở gia đình, không có giận dữ, có sự tuân theo lệnh của chồng, tôi luôn luôn không xao lãng trong ngày trai giới.</p>
+<p class="viet">Vào ngày mười bốn, ngày mười lăm, ngày mồng tám của mỗi nửa tháng, và những ngày phụ trội của nửa tháng là có sự thọ trì tốt đẹp về tám giới.</p>
+<p class="viet">Tôi đã hành trì ngày trai giới, luôn luôn thu thúc trong các giới. Tôi cư ngụ ở tòa lâu đài, có sự tự kiềm chế, có sự san sẻ.</p>
+<p class="viet">Tôi kiêng chừa việc giết hại mạng sống, và thu thúc về việc nói dối, việc trộm cắp, việc tà hạnh, và xa lánh việc uống chất say.</p>
+<p class="viet">Tôi được vui thích ở năm điều học, là người thông hiểu các Chân Lý Cao Thượng, là nữ cư sĩ của đấng Hữu Nhãn Gotama có danh tiếng.</p>
+<p class="viet">Tôi đây có sự nổi tiếng nhờ vào giới hạnh và danh tiếng của mình. Và tôi đã thành tựu phước báu của mình, được an vui, không tật bệnh.</p>
+<p class="viet">Do điều ấy, tôi có được màu da như thế ấy. Do điều ấy mà (sự việc) được thành tựu cho tôi ở nơi đây. Và (do điều ấy) các sự hưởng thụ thích ý sanh lên cho tôi.</p>
+<p class="viet">Thưa vị tỳ khưu có đại oai lực, tôi trình bày cho ngài về việc phước thiện tôi đã làm khi là con người. Do điều ấy mà tôi có oai lực được rực sáng như vầy, và màu da của tôi chiếu sáng khắp các phương.</p>
+<p class="viet">Thiên Cung của Uttarā.</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/vv15/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/vv15/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/vv15/pli/ms" target="_blank" rel="noopener">suttacentral.net/vv15/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Đời sống gia đình.** "Tôi không có ganh tỵ, bỏn xẻn, hằn học trong khi sống ở gia đình, không có giận dữ, có sự tuân theo lệnh của chồng, tôi luôn luôn không xao lãng trong ngày trai giới."
+
+**Ngày trai giới.** "Vào ngày mười bốn, ngày mười lăm, ngày mồng tám của mỗi nửa tháng, và những ngày phụ trội của nửa tháng là có sự thọ trì tốt đẹp về tám giới."
+
+**Năm giới.** "Tôi kiêng chừa việc giết hại mạng sống, và thu thúc về việc nói dối, việc trộm cắp, việc tà hạnh, và xa lánh việc uống chất say."
+
+**Nữ cư sĩ.** "Tôi được vui thích ở năm điều học, là người thông hiểu các Chân Lý Cao Thượng, là nữ cư sĩ của đấng Hữu Nhãn Gotama có danh tiếng."
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">Issā ca maccheramatho paḷāso</span>; bản Việt "Tôi không có ganh tỵ, bỏn xẻn, hằn học". Issā: ganh tỵ; macchera: bỏn xẻn; paḷāsa: hằn học, tranh hơn.
+- Pāḷi <span class="pali">Pāṭihāriyapakkhañca</span>; bản Việt "những ngày phụ trội của nửa tháng". Pāṭihāriyapakkha: những ngày giữ trai giới thêm ngoài ba ngày chính.
+- Pāḷi <span class="pali">aṭṭhaṅgasusamāgataṁ</span>; bản Việt "có sự thọ trì tốt đẹp về tám giới". Aṭṭhaṅga: tám chi.
+- Pāḷi <span class="pali">ariyasaccāna kovidā</span>; bản Việt "là người thông hiểu các Chân Lý Cao Thượng". Ariyasacca: Thánh đế; kovida: thông thạo.
+- Pāḷi <span class="pali">Mama ca, bhante, vacanena bhagavato pāde sirasā vandeyyāsi</span>; bản Việt không có. Đoạn văn xuôi 13.1-13.3 nhờ đảnh lễ đức Thế Tôn và nói về quả Nhất Lai.
+
+## Ý nghĩa
+
+Vv 15 vẽ chân dung một nữ cư sĩ trọn vẹn: trong nhà không ganh tỵ, không bỏn xẻn, không giận; mỗi nửa tháng giữ trai giới tám chi; ngày thường giữ năm giới; và đã thông hiểu các Chân Lý Cao Thượng. Kinh văn đặt giới hạnh lên trước bố thí: phước của nàng đến từ cách sống và giữ gìn, không từ một món quà. Đoạn Pāḷi cuối cho biết nàng đã chứng quả Nhất Lai.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Bố thí](/tra-cuu/bo-thi/) · [Nghiệp](/tra-cuu/nghiep/) · [Uposatha](/tra-cuu/uposatha/) · [Ngũ giới](/tra-cuu/ngu-gioi/) · [Tứ diệu đế](/tra-cuu/tu-dieu-de/) · [Moggallāna](/tra-cuu/moggallana/)
+
+## Nguồn tham khảo
+
+- Việt: Tỳ khưu Indacanda, Chuyện Thiên Cung: [suttacentral.net/vv15/vi/indacanda](https://suttacentral.net/vv15/vi/indacanda)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/vv15/pli/ms](https://suttacentral.net/vv15/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/vv15 (an3.37, an3.38, ja489, ja541, sn10.5, thig2.7 mention).

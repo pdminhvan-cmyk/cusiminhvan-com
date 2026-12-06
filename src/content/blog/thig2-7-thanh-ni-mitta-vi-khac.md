@@ -90,6 +90,8 @@ Cùng một hạnh giữ giới, khác nhau ở chỗ tâm còn mong cầu hay k
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Thiên Cung Sự:** [Vv 15 - Thiên Cung của Uttarā](/blog/vv15-thien-cung-cua-uttara/): nữ cư sĩ giữ trai giới tám chi vào ngày mười bốn, mười lăm, mồng tám.
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Uposatha](/tra-cuu/uposatha/) · [Ái](/tra-cuu/ai-tanha/) · [Giải thoát](/tra-cuu/giai-thoat/)
