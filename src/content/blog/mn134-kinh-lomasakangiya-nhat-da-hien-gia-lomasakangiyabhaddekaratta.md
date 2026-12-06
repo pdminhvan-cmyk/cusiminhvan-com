@@ -254,6 +254,8 @@ Theo danh mục bản song song của SuttaCentral, MN134 có **một bản Hán
 
 Theo cước chú của HT. Thích Tuệ Sỹ ở bản Hán, Ban-na được đồng nhất với Candana (dẫn *Dictionary of Pāḷi Proper Names*, nguồn thứ cấp, **chưa đối chiếu bản gốc**).
 
+- **Trưởng Lão Tăng Kệ:** [Thag 1.21-1.30 - Phẩm Thứ Ba](/blog/thag1-21-30-nhom-mot-pham-thu-ba/), câu kệ của Tôn giả Lomasakaṅgiya (Thag 1.27): ý muốn sống ẩn cư, rẽ cỏ mà đi.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Lomasakaṅgiya](/tra-cuu/lomasakangiya/) · [Thiên tử Candana](/tra-cuu/candana/) · [Tôn giả Ānanda](/tra-cuu/ananda/) · [Mahākaccāna](/tra-cuu/mahakaccana/)

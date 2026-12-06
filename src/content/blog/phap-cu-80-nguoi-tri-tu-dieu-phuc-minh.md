@@ -62,6 +62,7 @@ Vế thứ tư bẻ ngoặt vào trong: <span class="pali">attānaṁ damayanti 
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 14 **Minh Triết** <span class="han">明哲品</span>, câu <span class="han">弓工調角、水人調船、材匠調木、智者調身</span> (T 0564a09, SuttaCentral xếp là Verse 245). Bản Hán thay hình ảnh "dẫn nước" bằng "thợ cung uốn sừng" và "người lái thuyền", nhưng ý vế cuối giống hệt Pāḷi.
 - **English:** *Dhammapada* 80, bản dịch Bhikkhu Sujato: *"While irrigators guide water, fletchers bend arrows straight, and carpenters bend timber straight, the astute tame themselves."*
+- **Trưởng Lão Tăng Kệ:** [Thag 1.11-1.20 - Phẩm Thứ Hai](/blog/thag1-11-20-nhom-mot-pham-thu-hai/): câu kệ của Tôn giả Kuṇḍala (Thag 1.19) trùng Pháp Cú 80.
 
 ## Tra cứu trong bài
 

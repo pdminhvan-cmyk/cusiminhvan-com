@@ -62,6 +62,7 @@ Khác ba nghề kia ở một điểm cốt lõi: nước và gỗ bị người
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210). Kệ 145 là bản lặp của kệ 80 (chỉ đổi "bậc trí" → "người giới đức"), nên bản Hán không có câu riêng trong phẩm Hình Phạt 刀杖品; câu tương đương nằm ở phẩm 14 **Minh Triết** <span class="han">明哲品</span>: <span class="han">弓工調角、水人調船、材匠調木、智者調身</span> (T 0564a09, SuttaCentral xếp là Verse 245).
 - **English:** *Dhammapada* 145, bản dịch Bhikkhu Sujato: *"While irrigators guide water, fletchers bend arrows straight, and carpenters bend timber straight, those of good vows tame themselves."*
+- **Trưởng Lão Tăng Kệ:** [Thag 1.11-1.20 - Phẩm Thứ Hai](/blog/thag1-11-20-nhom-mot-pham-thu-hai/): câu kệ của Tôn giả Kuṇḍala (Thag 1.19) gần với Pháp Cú 145.
 
 ## Liên hệ
 

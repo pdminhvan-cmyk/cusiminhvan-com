@@ -82,6 +82,8 @@ Toàn bộ kinh và lời cảm hứng ngữ:
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 1.1-1.10 - Phẩm Thứ Nhất](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/), câu kệ của Tôn giả Kaṅkhārevata (Thag 1.3): trí tuệ Như Lai xua tan nghi hoặc như lửa giữa đêm.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Tôn giả Kaṅkhārevata

@@ -470,6 +470,8 @@ MN139 là tương đương **đầy đủ**: cùng chủ đề vô tránh, cùng
 
 Tóm lại, khung giáo lý trùng khớp: hai cực đoan và Trung đạo, khen chê và thuyết pháp, hai loại lạc, ba trường hợp của lời nói, cách nói, tên gọi địa phương, rồi phần gắn nhãn hữu tránh – vô tránh. Khác nhau ở nơi chốn, ở đề tài thứ tư "cầu lạc bên trong" của bản Hán, ở đề mục lời nói (bản Hán: khen ngợi trước mặt), ở số tên món đồ, ở danh sách pháp trong phần tổng kết, và ở bài kệ về Tu-bồ-đề. Chi tiết bản Pāḷi xem [MN139 - Kinh Vô Tránh Phân Biệt](/blog/mn139-kinh-vo-tranh-phan-biet-aranavibhanga/).
 
+- **Trưởng Lão Tăng Kệ:** [Thag 1.1-1.10 - Phẩm Thứ Nhất](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/), câu kệ của Tôn giả Subhūti (Tu-bồ-đề): cốc nhỏ đã lợp kín gió, tâm đã định tĩnh và giải thoát.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Tu-bồ-đề (Subhūti)](/tra-cuu/subhuti/)
