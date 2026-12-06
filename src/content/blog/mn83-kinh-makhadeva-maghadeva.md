@@ -206,6 +206,7 @@ Chi tiết vua Nimi **từ chối** ở lại thiên giới để về giữ B�
 - **Bổn Sanh (Jātaka):** chuyện vua Maghadeva được kể lại trong <span class="deva" lang="pi-Deva">मखादेव जातक</span> *Makhādeva Jātaka* (Jā 9); chuyện vua Nimi lên thiên giới là <span class="deva" lang="pi-Deva">निमि जातक</span> *Nimi Jātaka* (Jā 541) — Chú giải MN83 dẫn nhiều kệ ngôn từ đây.
 - **Kinh liên hệ trong tạng Pāḷi:** motif "thiên sứ" được khai triển rộng trong MN130 (Kinh Thiên Sứ) và AN 3.36.
 - **English:** *About King Maghadeva* (Bhikkhu Sujato).
+- **Hạnh Tạng:** [Cp 6 - Hạnh của Đức Vua Nimi](/blog/cp6-hanh-cua-duc-vua-nimi/), bài kệ Hạnh Tạng về bốn sảnh đường bố thí của vua Nimi ở Mithilā.
 
 ## Tra cứu trong bài
 
