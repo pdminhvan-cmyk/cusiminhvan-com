@@ -1,0 +1,99 @@
+---
+title: "Pv 42 - Chuyện Ngạ Quỷ Con Trai của Đức Vua (Ngạ Quỷ Sự, Rāja­putta­peta­vatthu)"
+seoTitle: "Pv 42 - Ngạ Quỷ Con Trai của Đức Vua: chiếc bát bị đập vỡ"
+description: "Ngạ Quỷ Sự 42: con vua Kitava cười giỡn đập vỡ bình bát của ẩn sĩ Sunetta ở Giribbaja, bị nung nấu ở địa ngục lâu dài rồi làm ngạ quỷ đói khát."
+pubDate: 2027-07-12T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "nga-quy-su", "petavatthu", "nga-quy", "pali-tang", "nghiep", "tam-bao"]
+work: "Petavatthu (Ngạ Quỷ Sự), Tiểu Bộ - Đại Phẩm (Mahāvagga), Rājaputtapetavatthu"
+heroImage: "/images/posts/pv42-hero-v1.webp"
+heroAlt: "Đức Phật có hào quang cùng một vị sư trẻ bước đi giữa đám đông trên phố, phía sau là một con voi - Ngạ Quỷ Sự 42"
+faq:
+  - { q: "Con trai vua trong Pv 42 đã làm gì?", a: "Vương tử cầm bình bát của ẩn sĩ Sunetta giơ lên cao rồi đập vỡ xuống nền đất cứng trong lúc cười giỡn, và nói mình là con vua Kitava, tỳ khưu làm gì được." }
+  - { q: "Quả báo của vương tử trong Pv 42 là gì?", a: "Vương tử bị nung nấu ở địa ngục trong thời gian rất dài, ở mọi tư thế, rồi chết từ đó làm ngạ quỷ bị đói khát hành hạ." }
+  - { q: "Pv 42 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv42/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv42/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv42"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Con Trai của Đức Vua* (<span class="pali">Rājaputtapetavatthu</span>). Vương tử đi chơi về Giribbaja gặp "bậc ẩn sĩ Sunetta, vị đã chế ngự bản thân, được định tĩnh". Xuống voi, cầm bình bát giơ lên cao, rồi "Trong lúc cười giỡn, vị Sát-đế-lỵ đã đập vỡ bình bát ở nền đất cứng". Quả là địa ngục lâu dài, rồi làm ngạ quỷ "bị hành hạ bởi sự đói khát."
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương cho Pv 42. Cùng câu kết về say đắm quyền lực: [Pv 41](/blog/pv41-chuyen-nga-quy-hai-nguoi-thanh-nien/). Về hại người vô tội xem [Pháp Cú 137-140](/blog/phap-cu-137-140-hai-nguoi-hien-mau-gap-muoi-tai-hoa/); cảnh hại Sa-môn vì đùa giỡn cũng có ở [Pv 36](/blog/pv36-chuyen-nga-quy-cua-ambasakkhara/).
+
+## Mục lục Ngạ Quỷ Sự trên site
+
+- **1. Phẩm Rắn (Uragavagga), Pv 1-12:** [Pv 1 - Chuyện Ngạ Quỷ Ví Như Cánh Đồng](/blog/pv1-chuyen-nga-quy-vi-nhu-canh-dong/) · [Pv 2 - Chuyện Ngạ Quỷ Mõm Heo](/blog/pv2-chuyen-nga-quy-mom-heo/) · [Pv 3 - Chuyện Ngạ Quỷ Miệng Thối](/blog/pv3-chuyen-nga-quy-mieng-thoi/) · [Pv 4 - Chuyện Ngạ Quỷ Hình Nộm Bằng Bột](/blog/pv4-chuyen-nga-quy-hinh-nom-bang-bot/) · [Pv 5 - Chuyện Ngạ Quỷ Ở Bên Kia Vách Tường](/blog/pv5-chuyen-nga-quy-o-ben-kia-vach-tuong/) · [Pv 6 - Chuyện Ngạ Quỷ Ăn Năm Đứa Con Trai](/blog/pv6-chuyen-nga-quy-an-nam-dua-con-trai/) · [Pv 7 - Chuyện Ngạ Quỷ Ăn Bảy Đứa Con Trai](/blog/pv7-chuyen-nga-quy-an-bay-dua-con-trai/) · [Pv 8 - Chuyện Ngạ Quỷ Bò Đực](/blog/pv8-chuyen-nga-quy-bo-duc/) · [Pv 9 - Chuyện Ngạ Quỷ và Người Chủ Thợ Dệt](/blog/pv9-chuyen-nga-quy-va-nguoi-chu-tho-det/) · [Pv 10 - Chuyện Ngạ Quỷ Sói Đầu](/blog/pv10-chuyen-nga-quy-soi-dau/) · [Pv 11 - Chuyện Ngạ Quỷ Voi](/blog/pv11-chuyen-nga-quy-voi/) · [Pv 12 - Chuyện Ngạ Quỷ Rắn](/blog/pv12-chuyen-nga-quy-ran/).
+- **2. Phẩm Ubbarī (Ubbarivagga), Pv 13-25:** [Pv 13 - Chuyện Ngạ Quỷ Saṁsāramocaka](/blog/pv13-chuyen-nga-quy-samsaramocaka/) · [Pv 14 - Chuyện Ngạ Quỷ Mẹ của Trưởng Lão Sāriputta](/blog/pv14-chuyen-nga-quy-me-cua-truong-lao-sariputta/) · [Pv 15 - Chuyện Ngạ Quỷ Mattā](/blog/pv15-chuyen-nga-quy-matta/) · [Pv 16 - Chuyện Ngạ Quỷ Nandā](/blog/pv16-chuyen-nga-quy-nanda/) · [Pv 17 - Chuyện Ngạ Quỷ Maṭṭakuṇḍalī](/blog/pv17-chuyen-nga-quy-mattakundali/) · [Pv 18 - Chuyện Ngạ Quỷ của Kaṇha](/blog/pv18-chuyen-nga-quy-cua-kanha/) · [Pv 19 - Chuyện Ngạ Quỷ Dhanapāla](/blog/pv19-chuyen-nga-quy-dhanapala/) · [Pv 20 - Chuyện Ngạ Quỷ Cullaseṭṭhi](/blog/pv20-chuyen-nga-quy-cullasetthi/) · [Pv 21 - Chuyện Ngạ Quỷ của Aṅkura](/blog/pv21-chuyen-nga-quy-cua-ankura/) · [Pv 22 - Chuyện Ngạ Quỷ Mẹ của Uttara](/blog/pv22-chuyen-nga-quy-me-cua-uttara/) · [Pv 23 - Chuyện Ngạ Quỷ Sợi Chỉ](/blog/pv23-chuyen-nga-quy-soi-chi/) · [Pv 24 - Chuyện Ngạ Quỷ ở Hồ Kaṇṇamuṇḍa](/blog/pv24-chuyen-nga-quy-o-ho-kannamunda/) · [Pv 25 - Chuyện Ngạ Quỷ của Ubbarī](/blog/pv25-chuyen-nga-quy-cua-ubbari/).
+- **3. Tiểu Phẩm (Cūḷavagga), Pv 26-35:** [Pv 26 - Chuyện Ngạ Quỷ Không Làm Nước Bị Vỡ Ra](/blog/pv26-chuyen-nga-quy-khong-lam-nuoc-bi-vo-ra/) · [Pv 27 - Chuyện Ngạ Quỷ ở Núi Sānuvāsī](/blog/pv27-chuyen-nga-quy-o-nui-sanuvasi/) · [Pv 28 - Chuyện Ngạ Quỷ ở Hồ Rathakāra](/blog/pv28-chuyen-nga-quy-o-ho-rathakara/) · [Pv 29 - Chuyện Ngạ Quỷ Vỏ Trấu](/blog/pv29-chuyen-nga-quy-vo-trau/) · [Pv 30 - Chuyện Ngạ Quỷ về Đứa Bé Trai](/blog/pv30-chuyen-nga-quy-ve-dua-be-trai/) · [Pv 31 - Chuyện Ngạ Quỷ Seriṇī](/blog/pv31-chuyen-nga-quy-serini/) · [Pv 32 - Chuyện Ngạ Quỷ Người Thợ Săn Thú](/blog/pv32-chuyen-nga-quy-nguoi-tho-san-thu/) · [Pv 33 - Chuyện Ngạ Quỷ Người Thợ Săn Thú thứ nhì](/blog/pv33-chuyen-nga-quy-nguoi-tho-san-thu-thu-nhi/) · [Pv 34 - Chuyện Ngạ Quỷ có sự Quyết Đoán Sái Quấy](/blog/pv34-chuyen-nga-quy-co-su-quyet-doan-sai-quay/) · [Pv 35 - Chuyện Ngạ Quỷ Do Chê Bai Xá-Lợi](/blog/pv35-chuyen-nga-quy-do-che-bai-xa-loi/).
+- **4. Đại Phẩm (Mahāvagga), Pv 36-51:** [Pv 36 - Chuyện Ngạ Quỷ của Ambasakkhara](/blog/pv36-chuyen-nga-quy-cua-ambasakkhara/) · [Pv 37 - Chuyện Ngạ Quỷ Serissaka](/blog/pv37-chuyen-nga-quy-serissaka/) · [Pv 38 - Chuyện Ngạ Quỷ Nandaka](/blog/pv38-chuyen-nga-quy-nandaka/) · [Pv 39 - Chuyện Nữ Ngạ Quỷ Revatī](/blog/pv39-chuyen-nu-nga-quy-revati/) · [Pv 40 - Chuyện Ngạ Quỷ Mía](/blog/pv40-chuyen-nga-quy-mia/) · [Pv 41 - Chuyện Ngạ Quỷ Hai Người Thanh Niên](/blog/pv41-chuyen-nga-quy-hai-nguoi-thanh-nien/) · **Pv 42 - Chuyện Ngạ Quỷ Con Trai của Đức Vua** · [Pv 43 - Chuyện Ngạ Quỷ Ăn Phân](/blog/pv43-chuyen-nga-quy-an-phan/) · [Pv 44 - Chuyện Nữ Ngạ Quỷ Ăn Phân](/blog/pv44-chuyen-nu-nga-quy-an-phan/) · Pv 45-51 (sắp đăng).
+
+Tên phẩm và tên từng chuyện theo bản Việt của Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Pv 1-51 theo SuttaCentral.
+
+Ngạ Quỷ Sự thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Tiểu Tụng](/blog/khp1-tam-quy/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Phật Thuyết Như Vậy](/blog/iti1-kinh-tham/) · [Kinh Tập](/blog/snp1-1-kinh-ran/).
+
+## Bối cảnh
+
+Chuyện thứ bảy của Đại Phẩm. Nhân vật là con trai vua Kitava; bối cảnh Giribbaja (Rājagaha). Người bị hại là bậc ẩn sĩ Sunetta; kệ không nói thêm về vị ấy.
+
+Ngạ Quỷ Sự (<span class="pali">Petavatthu</span>) là tập thứ bảy của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 51 chuyện bằng kệ chia bốn phẩm, kể về những chúng sanh tái sanh làm [ngạ quỷ](/tra-cuu/nga-quy/) vì nghiệp đã làm và việc người sống [hồi hướng](/tra-cuu/hoi-huong/) phước báu cho họ.
+
+## Nguyên văn
+
+Toàn bộ chuyện, Pāḷi và bản Việt:
+
+<div class="kinh"><div class="kinh-head">Chuyện Ngạ Quỷ Con Trai của Đức Vua - Pv 42 (Rājaputtapetavatthu)</div><div class="kinh-body">
+<p class="pali">Pubbe katānaṁ kammānaṁ,<br/>vipāko mathaye manaṁ;<br/>Rūpe sadde rase gandhe,<br/>phoṭṭhabbe ca manorame.<br/>Naccaṁ gītaṁ ratiṁ khiḍḍaṁ,<br/>anubhutvā anappakaṁ;<br/>Uyyāne paricaritvā,<br/>pavisanto giribbajaṁ.<br/>Isiṁ sunetta maddakkhi,<br/>attadantaṁ samāhitaṁ;<br/>Appicchaṁ hirisampannaṁ,<br/>uñche pattagate rataṁ.<br/>Hatthikkhandhato oruyha,<br/>laddhā bhanteti cābravi;<br/>Tassa pattaṁ gahetvāna,<br/>uccaṁ paggayha khattiyo.<br/>Thaṇḍile pattaṁ bhinditvā,<br/>hasamāno apakkami;<br/>“Rañño kitavassāhaṁ putto,<br/>kiṁ maṁ bhikkhu karissasi”.<br/>Tassa kammassa pharusassa,<br/>vipāko kaṭuko ahu;<br/>Yaṁ rājaputto vedesi,<br/>nirayamhi samappito.<br/>Chaḷeva caturāsīti,<br/>vassāni navutāni ca;<br/>Bhusaṁ dukkhaṁ nigacchittho,<br/>niraye katakibbiso.<br/>Uttānopi ca paccittha,<br/>nikujjo vāmadakkhiṇo;<br/>Uddhampādo ṭhito ceva,<br/>ciraṁ bālo apaccatha.<br/>Bahūni vassasahassāni,<br/>pūgāni nahutāni ca;<br/>Bhusaṁ dukkhaṁ nigacchittho,<br/>niraye katakibbiso.<br/>Etādisaṁ kho kaṭukaṁ,<br/>appaduṭṭhappadosinaṁ;<br/>Paccanti pāpakammantā,<br/>isimāsajja subbataṁ.<br/>So tattha bahuvassāni,<br/>vedayitvā bahuṁ dukhaṁ;<br/>Khuppipāsahato nāma,<br/>peto āsi tato cuto.<br/>Etamādīnavaṁ ñatvā,<br/>issaramadasambhavaṁ;<br/>Pahāya issaramadaṁ,<br/>nivātamanuvattaye.<br/>Diṭṭheva dhamme pāsaṁso,<br/>yo buddhesu sagāravo;<br/>Kāyassa bhedā sappañño,<br/>saggaṁ so upapajjatīti.<br/>Rājaputtapetavatthu sattamaṁ.</p>
+<p class="viet">Quả thành tựu của các nghiệp đã được làm trong thời quá khứ có thể khuấy động tâm ý do duyên cảnh sắc, thinh, vị, hương, và xúc làm thích ý.</p>
+<p class="viet">Sau khi hưởng thụ điệu vũ, lời ca, sự khoái lạc, sự vui thích không phải là ít, sau khi đi lang thang ở vườn hoa, (vị Sát-đế-lỵ) đi vào Giribbaja.</p>
+<p class="viet">Vị Sát-đế-lỵ đã nhìn thấy bậc ẩn sĩ Sunetta, vị đã chế ngự bản thân, được định tĩnh, có ít ham muốn, thành tựu sự khiêm tốn, thích thú với vật được bỏ vào bình bát do sự khất thực.</p>
+<p class="viet">Sau khi leo xuống từ lưng voi, vị Sát-đế-lỵ đã nói rằng: ‘Thưa ngài, đã được nhận lãnh (vật thực) chưa ạ?’ rồi đã cầm lấy bình bát của vị ấy đưa lên cao.</p>
+<p class="viet">Trong lúc cười giỡn, vị Sát-đế-lỵ đã đập vỡ bình bát ở nền đất cứng, rồi đã bỏ đi (nói rằng): ‘Tôi là con trai của đức vua Kitava. Này ông tỳ khưu, ông sẽ làm gì tôi?’</p>
+<p class="viet">Quả thành tựu của hành động thô lỗ của vị (Sát-đế-lỵ) ấy đã là dữ dội, là việc người con trai của đức vua đã cảm thọ, đã bị gánh chịu ở địa ngục.</p>
+<p class="viet">Kẻ đã làm điều tội lỗi đã trải nghiệm sự khổ sở vô cùng ở địa ngục đến sáu lần của thời gian tám mươi bốn ngàn năm.</p>
+<p class="viet">Kẻ ấy đã bị nung nấu ở tư thế nằm ngửa, nằm sấp, nằm nghiêng bên trái, nằm nghiêng bên phải, chân ở phía trên (chổng ngược), và luôn cả tư thế đứng; kẻ ngu si đã bị nung nấu dài lâu.</p>
+<p class="viet">Trong nhiều ngàn năm và nhiều lần mười ngàn (năm), kẻ đã làm điều tội lỗi đã trải nghiệm sự khổ sở vô cùng ở địa ngục.</p>
+<p class="viet">Thật vậy, sau khi công kích bậc ẩn sĩ có sự hành trì tốt đẹp, không tồi bại, không tội lỗi, những kẻ có hành động ác xấu bị nung nấu dữ dội như thế ấy.</p>
+<p class="viet">Sau khi cảm thọ nhiều khổ đau ở tại nơi ấy nhiều năm, sau khi chết đi từ nơi ấy đã trở thành ngạ quỷ, đương nhiên bị hành hạ bởi sự đói khát.</p>
+<p class="viet">Sau khi biết được điều bất lợi ấy có nguồn sanh khởi là sự say đắm quyền lực, sau khi dứt bỏ sự say đắm quyền lực, nên hành xử theo lối nhún nhường.</p>
+<p class="viet">Người nào có sự tôn kính đối với chư Phật được sự ngợi khen ngay trong hiện tại; do sự tan rã của thân xác, người có trí tuệ ấy được sanh lên cõi Trời.</p>
+<p class="viet">Chuyện Ngạ Quỷ Con Trai của Đức Vua là thứ bảy.</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/pv42/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/pv42/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/pv42/pli/ms" target="_blank" rel="noopener">suttacentral.net/pv42/pli/ms</a></span>
+</div></div>
+
+## Đọc từng đoạn
+
+**Quả cũ.** "Quả thành tựu của các nghiệp đã được làm trong thời quá khứ có thể khuấy động tâm ý".
+
+**Ẩn sĩ.** "Vị Sát-đế-lỵ đã nhìn thấy bậc ẩn sĩ Sunetta, vị đã chế ngự bản thân, được định tĩnh".
+
+**Đập bát.** "Trong lúc cười giỡn, vị Sát-đế-lỵ đã đập vỡ bình bát ở nền đất cứng".
+
+**Lời ngạo mạn.** "Tôi là con trai của đức vua Kitava. Này ông tỳ khưu, ông sẽ làm gì tôi?"
+
+**Địa ngục.** "kẻ ngu si đã bị nung nấu dài lâu."
+
+**Ngạ quỷ.** "sau khi chết đi từ nơi ấy đã trở thành ngạ quỷ, đương nhiên bị hành hạ bởi sự đói khát."
+
+**Lời răn.** "sau khi dứt bỏ sự say đắm quyền lực, nên hành xử theo lối nhún nhường."
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Pāḷi <span class="pali">Chaḷeva caturāsīti, vassāni navutāni ca</span>; bản Việt "đến sáu lần của thời gian tám mươi bốn ngàn năm". Pāli thêm navutāni (chín mươi); bản Việt chỉ dịch sáu lần tám mươi bốn ngàn.
+- Pāḷi <span class="pali">nivātamanuvattaye</span>; bản Việt "nên hành xử theo lối nhún nhường". Nivāta: khiêm hạ, không ngạo mạn.
+
+## Ý nghĩa
+
+Pv 42 cho thấy một việc làm trong lúc đùa có thể nặng đến mức nào khi nhắm vào người có giới hạnh, không lỗi lầm. Vương tử ỷ thế con vua, chế giễu "ông sẽ làm gì tôi?", và chính câu ấy là gốc của quả: sự say đắm quyền lực. Đặt cạnh Pv 41, hai chuyện cùng kết bằng một lời: dứt bỏ say đắm quyền lực, sống nhún nhường, tôn kính chư Phật.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Nghiệp](/tra-cuu/nghiep/) · [Địa ngục](/tra-cuu/dia-nguc/) · [Sa-môn](/tra-cuu/sa-mon/) · [Ngạ quỷ](/tra-cuu/nga-quy/)
+
+## Nguồn tham khảo
+
+- Việt: Tỳ khưu Indacanda, Chuyện Ngạ Quỷ: [suttacentral.net/pv42/vi/indacanda](https://suttacentral.net/pv42/vi/indacanda)
+- Pāḷi Mahāsaṅgīti: [suttacentral.net/pv42/pli/ms](https://suttacentral.net/pv42/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels/pv42 (không có).
