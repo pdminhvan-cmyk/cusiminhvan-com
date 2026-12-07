@@ -84,6 +84,8 @@ Kinh ngắn này cho thấy giáo pháp có thể chín muồi ngay trong một 
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 7.2 - Tôn giả Lakuṇṭakabhaddiya](/blog/thag7-2-lakuntakabhaddiya/): lời kệ của chính Tôn giả, vui thiền dưới gốc cây và ước cho thế gian pháp niệm thân.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Sāriputta](/tra-cuu/sariputta/) · [Anāthapiṇḍika](/tra-cuu/anathapindika/)
