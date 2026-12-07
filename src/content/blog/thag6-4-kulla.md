@@ -1,0 +1,104 @@
+---
+title: "Thag 6.4 - Tôn giả Kulla, Nhóm Sáu (Trưởng Lão Tăng Kệ)"
+seoTitle: "Thag 6.4 - Tôn giả Kulla: Tấm Gương Soi Giáo Pháp"
+description: "Trưởng Lão Tăng Kệ 6.4: Tôn giả Kulla ở bãi tha ma quán thây người, cầm tấm gương soi Giáo Pháp thấy thân rỗng không trong lẫn ngoài. Bản Việt Ngài Indacanda."
+pubDate: 2028-01-10T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-tang-ke", "theragatha", "pali-tang", "a-la-han"]
+work: "Theragāthā (Trưởng Lão Tăng Kệ), Tiểu Bộ - Chakkanipāta"
+heroImage: "/images/posts/thag6-4-kulla-hero-v1.webp"
+heroAlt: "Một người trẻ cúi nhìn bóng mình trong chậu nước lớn, nắng sớm phía sau, tranh màu nhạt"
+faq:
+  - { q: "Tôn giả Kulla quán gì ở bãi tha ma?", a: "Ngài thấy thây người nữ bị vứt bỏ, đang bị gặm nhấm, đầy dòi, và tự nhắc thân là bệnh hoạn, không trong sạch, hôi thối, rò rỉ." }
+  - { q: "Tấm gương soi Giáo Pháp trong bài kệ nghĩa là gì?", a: "Là hình ảnh dùng Giáo Pháp như tấm gương để đạt trí tuệ và hiểu biết, nhờ đó quán thân này rỗng không cả trong lẫn ngoài." }
+  - { q: "Câu kệ cuối so sánh điều gì?", a: "Niềm vui với nhạc cụ năm loại không bằng niềm vui của người tâm chuyên nhất nhìn thấy rõ Giáo Pháp một cách đúng đắn." }
+  - { q: "Thag 6.4 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag6.4/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag6.4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Tôn giả Kulla đến bãi tha ma thấy thây người nữ đang rữa, rồi tự nhắc thân là bất tịnh. Cầm tấm gương soi Giáo Pháp, Ngài thấy thân này như thân kia, trên như dưới, ngày như đêm, và vui hơn mọi tiếng nhạc.
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Thag 6.4 tương đương AN 3.90 (chưa có bài). Cảnh quán thây người ở bãi tha ma giống hai câu đầu Thag 5.1 của Tôn giả Rājadatta ([Nhóm Năm](/blog/thag5-1-12-nhom-nam/)). Hình ảnh tấm gương gợi nhớ [MN 15](/blog/mn15-kinh-tu-luong-anumana/).
+
+## Mục lục Trưởng Lão Tăng Kệ trên site
+
+- **Nhóm Một (<span class="pali">Ekaka&shy;nipāta</span>), 120 vị:** [Thag 1.1-1.10 - Phẩm Thứ Nhất (Subhūti)](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/) · [Thag 1.11-1.20 - Phẩm Thứ Hai (Cūḷavaccha)](/blog/thag1-11-20-nhom-mot-pham-thu-hai/) · [Thag 1.21-1.30 - Phẩm Thứ Ba (Nigrodha)](/blog/thag1-21-30-nhom-mot-pham-thu-ba/) · [Thag 1.31-1.40 - Phẩm Thứ Tư (Gabbharatīriya)](/blog/thag1-31-40-nhom-mot-pham-thu-tu/) · [Thag 1.41-1.50 - Phẩm Thứ Năm (Sirivaḍḍha)](/blog/thag1-41-50-nhom-mot-pham-thu-nam/) · [Thag 1.51-1.60 - Phẩm Thứ Sáu (Godhika)](/blog/thag1-51-60-nhom-mot-pham-thu-sau/) · [Thag 1.61-1.70 - Phẩm Thứ Bảy (Vappa)](/blog/thag1-61-70-nhom-mot-pham-thu-bay/) · [Thag 1.71-1.80 - Phẩm Thứ Tám (Vacchapāla)](/blog/thag1-71-80-nhom-mot-pham-thu-tam/) · [Thag 1.81-1.90 - Phẩm Thứ Chín (Samitigutta)](/blog/thag1-81-90-nhom-mot-pham-thu-chin/) · [Thag 1.91-1.100 - Phẩm Thứ Mười (Paripuṇṇaka)](/blog/thag1-91-100-nhom-mot-pham-thu-muoi/) · [Thag 1.101-1.110 - Phẩm Thứ Mười Một (Belaṭṭhānika)](/blog/thag1-101-110-nhom-mot-pham-thu-muoi-mot/) · [Thag 1.111-1.120 - Phẩm Thứ Mười Hai (Jenta)](/blog/thag1-111-120-nhom-mot-pham-thu-muoi-hai/).
+- **Nhóm Hai (<span class="pali">Duka&shy;nipāta</span>), 49 vị:** [Thag 2.1-2.10 - Nhóm Hai, Phẩm Thứ Nhất (Uttara)](/blog/thag2-1-10-nhom-hai-pham-thu-nhat/) · [Thag 2.11-2.20 - Nhóm Hai, Phẩm Thứ Hai (Mahācunda)](/blog/thag2-11-20-nhom-hai-pham-thu-hai/) · [Thag 2.21-2.30 - Nhóm Hai, Phẩm Thứ Ba (Uttara)](/blog/thag2-21-30-nhom-hai-pham-thu-ba/) · [Thag 2.31-2.40 - Nhóm Hai, Phẩm Thứ Tư (Migasira)](/blog/thag2-31-40-nhom-hai-pham-thu-tu/) · [Thag 2.41-2.49 - Nhóm Hai, Phẩm Thứ Năm (Kumārakassapa)](/blog/thag2-41-49-nhom-hai-pham-thu-nam/).
+- **Nhóm Ba (<span class="pali">Tika&shy;nipāta</span>), 16 vị:** [Thag 3.1-3.16 - Nhóm Ba (Aṅgaṇikabhāradvāja)](/blog/thag3-1-16-nhom-ba/).
+- **Nhóm Bốn (<span class="pali">Catukka&shy;nipāta</span>), 12 vị:** [Thag 4.1-4.12 - Nhóm Bốn (Nāgasamāla)](/blog/thag4-1-12-nhom-bon/).
+- **Nhóm Năm (<span class="pali">Pañcaka&shy;nipāta</span>), 12 vị:** [Thag 5.1-5.12 - Nhóm Năm (Rājadatta)](/blog/thag5-1-12-nhom-nam/).
+- **Nhóm Sáu (<span class="pali">Chakka&shy;nipāta</span>), 14 vị:** [Thag 6.1 - Uruvelakassapa](/blog/thag6-1-uruvelakassapa/) · [Thag 6.2 - Tekicchakāni](/blog/thag6-2-tekicchakani/) · [Thag 6.3 - Mahānāga](/blog/thag6-3-mahanaga/) · **Thag 6.4 - Kulla** · Thag 6.5-6.14 (sắp đăng).
+- **Nhóm Bảy (<span class="pali">Sattaka&shy;nipāta</span>), 5 vị:** Thag 7.1-7.5: sắp đăng.
+- **Nhóm Tám (<span class="pali">Aṭṭhaka&shy;nipāta</span>), 3 vị:** Thag 8.1-8.3: sắp đăng.
+- **Nhóm Chín (<span class="pali">Navaka&shy;nipāta</span>), 1 vị:** Thag 9.1: sắp đăng.
+- **Nhóm Mười (<span class="pali">Dasaka&shy;nipāta</span>), 7 vị:** Thag 10.1-10.7: sắp đăng.
+- **Nhóm Mười Một (<span class="pali">Ekādasaka&shy;nipāta</span>), 1 vị:** Thag 11.1: sắp đăng.
+- **Nhóm Mười Hai (<span class="pali">Dvādasaka&shy;nipāta</span>), 2 vị:** Thag 12.1-12.2: sắp đăng.
+- **Nhóm Mười Ba (<span class="pali">Terasa&shy;nipāta</span>), 1 vị:** Thag 13.1: sắp đăng.
+- **Nhóm Mười Bốn (<span class="pali">Cuddasaka&shy;nipāta</span>), 2 vị:** Thag 14.1-14.2: sắp đăng.
+- **Nhóm Mười Sáu (<span class="pali">Soḷasaka&shy;nipāta</span>), 2 vị:** Thag 15.1-15.2: sắp đăng.
+- **Nhóm Hai Mươi (<span class="pali">Vīsati&shy;nipāta</span>), 10 vị:** Thag 16.1-16.10: sắp đăng.
+- **Nhóm Ba Mươi (<span class="pali">Tiṁsa&shy;nipāta</span>), 3 vị:** Thag 17.1-17.3: sắp đăng.
+- **Nhóm Bốn Mươi (<span class="pali">Cattālīsa&shy;nipāta</span>), 1 vị:** Thag 18.1: sắp đăng.
+- **Nhóm Năm Mươi (<span class="pali">Paññāsa&shy;nipāta</span>), 1 vị:** Thag 19.1: sắp đăng.
+- **Nhóm Sáu Mươi (<span class="pali">Saṭṭhi&shy;nipāta</span>), 1 vị:** Thag 20.1: sắp đăng.
+- **Nhóm Lớn (<span class="pali">Mahā&shy;nipāta</span>), 1 vị:** Thag 21.1: sắp đăng.
+
+Tên phẩm và số thứ tự theo SuttaCentral; Nhóm Một đến Nhóm Năm gộp mỗi phẩm một bài, từ Nhóm Sáu mỗi vị một bài (75 bài).
+
+Trưởng Lão Tăng Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Hạnh Tạng](/blog/cp1-hanh-cua-bo-tat-akitti/).
+
+## Bối cảnh
+
+Vị thứ tư của Nhóm Sáu (<span class="pali">Chakka&shy;nipata</span>), sau [Thag 6.3, Tôn giả Mahānāga](/blog/thag6-3-mahanaga/). Bài kệ là một thực hành quán bất tịnh trọn vẹn, từ cảnh thật ở nghĩa địa đến cái thấy bên trong.
+
+Trưởng Lão Tăng Kệ (<span class="pali">Thera&shy;gāthā</span>) là một tập của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gom những lời kệ của 264 vị trưởng lão tỳ khưu thời Đức Phật, phần lớn nói lên sự chứng ngộ của chính mình. Các bài kệ được xếp theo số câu kệ của mỗi vị, từ Nhóm Một (mỗi vị một câu kệ) đến Nhóm Lớn. Tập song hành là [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/) của các vị tỳ khưu ni. Trên site, Nhóm Một đến Nhóm Năm được gộp mỗi phẩm (thường mười vị) thành một bài; từ Nhóm Sáu trở đi mỗi vị một bài.
+
+## Lời kệ từng vị
+
+Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda, rồi một lời bình ngắn.
+
+### Thag 6.4 · Tôn giả Kulla
+
+<div class="kinh"><div class="kinh-head">Thag 6.4 · Tôn giả Kulla (Kulla)</div><div class="kinh-body">
+<p class="pali">“Kullo sivathikaṁ gantvā,<br/>addasa itthimujjhitaṁ;<br/>Apaviddhaṁ susānasmiṁ,<br/>khajjantiṁ kimihī phuṭaṁ.<br/>Āturaṁ asuciṁ pūtiṁ,<br/>passa kulla samussayaṁ;<br/>Uggharantaṁ paggharantaṁ,<br/>bālānaṁ abhinanditaṁ.<br/>Dhammādāsaṁ gahetvāna,<br/>ñāṇadassanapattiyā;<br/>Paccavekkhiṁ imaṁ kāyaṁ,<br/>tucchaṁ santarabāhiraṁ.<br/>Yathā idaṁ tathā etaṁ,<br/>yathā etaṁ tathā idaṁ;<br/>Yathā adho tathā uddhaṁ,<br/>yathā uddhaṁ tathā adho.<br/>Yathā divā tathā rattiṁ,<br/>yathā rattiṁ tathā divā;<br/>Yathā pure tathā pacchā,<br/>yathā pacchā tathā pure.<br/>Pañcaṅgikena turiyena,<br/>Na ratī hoti tādisī;<br/>Yathā ekaggacittassa,<br/>Sammā dhammaṁ vipassato”ti.<br/>… Kullo thero ….</p>
+<p class="viet">“Sau khi đi đến bãi tha ma, Kulla tôi đã nhìn thấy (thây) người phụ nữ bị liệng bỏ, bị quăng ở nghĩa địa, đang bị gặm nhấm, lúc nhúc những dòi.</p>
+<p class="viet">Này Kulla, ngươi hãy nhìn thấy xác thân là bệnh hoạn, không trong sạch, hôi thối, đang tiết ra, đang rò rỉ, được những kẻ ngu thích thú.</p>
+<p class="viet">Sau khi cầm lấy cái gương soi Giáo Pháp, nhằm đạt được trí tuệ và sự hiểu biết, tôi đã quán xét thân này là rỗng không bên trong lẫn bên ngoài.</p>
+<p class="viet">Thân này thế nào, thân kia thế ấy; thân kia thế nào, thân này thế ấy. Phần dưới thế nào, phần trên thế ấy; phần trên thế nào, phần dưới thế ấy.</p>
+<p class="viet">Ban ngày thế nào, ban đêm thế ấy; ban đêm thế nào, ban ngày thế ấy. Trước đây thế nào, sau này thế ấy; sau này thế nào, trước đây thế ấy.</p>
+<p class="viet">Sự thích thú đối với nhạc cụ gồm năm loại là không được giống như (sự thích thú) của vị có tâm chuyên nhất đang nhìn thấy rõ Giáo Pháp một cách đúng đắn.”</p>
+<p class="viet">Đại đức trưởng lão Kulla đã nói những lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão Kulla.</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag6.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag6.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag6.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag6.4/pli/ms</a></span>
+</div></div>
+
+Câu đầu kể sự việc: Kulla đến bãi tha ma, thấy thây người nữ bị vứt bỏ, bị gặm nhấm, đầy dòi. Câu hai Ngài tự gọi tên mình: này Kulla, hãy nhìn thân bệnh hoạn, không trong sạch, hôi thối, rò rỉ, thứ mà kẻ ngu ưa thích.
+
+Câu ba là bước ngoặt: cầm tấm gương soi Giáo Pháp, Ngài quán thân này rỗng không trong lẫn ngoài. Câu bốn và năm là những cặp đối xứng: thân này thế nào, thân kia thế ấy; phần dưới như phần trên; ngày như đêm; trước như sau. Cái thấy vượt khỏi sự phân biệt đẹp xấu, của ta của người.
+
+Câu cuối kết bằng niềm vui: tiếng nhạc năm loại không làm vui bằng tâm chuyên nhất thấy rõ Giáo Pháp. Cảnh mở đầu giống Thag 5.1 ở [Nhóm Năm](/blog/thag5-1-12-nhom-nam/), nhưng ở đây Ngài đi trọn từ cảnh nghĩa địa đến niềm hỷ lạc của Pháp.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Thag 6.4: chữ (thây) trong câu đầu và (sự thích thú) trong câu cuối là phần dịch giả thêm.
+- Câu cuối bản Việt dịch nhạc cụ gồm năm loại; Pāḷi chỉ nói nhạc năm phần, cách nói quen thuộc chỉ dàn nhạc đầy đủ.
+
+## Ý nghĩa
+
+Quán bất tịnh không nhằm ghét bỏ thân, mà để thấy thân như nó là. Khi thấy thân này như thân kia, đẹp xấu không còn lôi kéo, và niềm vui của Pháp hiện ra trọn vẹn hơn mọi thú vui giác quan.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Vô thường](/tra-cuu/vo-thuong/)
+- **Nhân vật:** Kulla
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Trưởng Lão Tăng Kệ: [thag6.4](https://suttacentral.net/thag6.4/vi/indacanda)
+- Pāḷi Mahāsaṅgīti: [thag6.4](https://suttacentral.net/thag6.4/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels (thag6.4: an3.90).
