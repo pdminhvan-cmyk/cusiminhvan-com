@@ -141,6 +141,8 @@ Kinh là một trong những văn bản rõ nhất về quan điểm của đứ
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 12.2 - Tôn giả Sunīta](/blog/thag12-2-sunita/): người đổ rác hoa thành bậc A-la-hán; câu kệ cuối về Bà-la-môn do khổ hạnh, Phạm hạnh, SuttaCentral ghi tương đương với kinh này.
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Nghiệp](/tra-cuu/nghiep/) · [Tam Minh](/tra-cuu/tam-minh/) · [Phạm Thiên](/tra-cuu/pham-thien/) · [A-la-hán](/tra-cuu/a-la-han/)

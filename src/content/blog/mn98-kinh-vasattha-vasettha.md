@@ -287,6 +287,8 @@ Nghe trọn bài kệ, hai thanh niên thốt lên lời tán thán quen thuộc
 - **Kinh Tập trên site:** toàn bộ kinh này có bài riêng: [Snp 3.9 - Kinh Vāseṭṭha](/blog/snp3-9-kinh-vasettha/) (theo /api/parallels của SuttaCentral).
 - **Kệ lặp lại trong Kinh Tập:** theo /api/parallels, một kệ của kinh này (bậc tu thiền, vô lậu, phận sự đã xong) cũng là kệ đầu của [Snp 5.14 - Kinh Udaya](/blog/snp5-14-kinh-udaya/).
 
+- **Trưởng Lão Tăng Kệ:** [Thag 12.2 - Tôn giả Sunīta](/blog/thag12-2-sunita/): người đổ rác hoa thành bậc A-la-hán; câu kệ cuối về Bà-la-môn do khổ hạnh, Phạm hạnh, SuttaCentral ghi tương đương với kinh này.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Vāseṭṭha](/tra-cuu/vasettha/) · [Bhāradvāja](/tra-cuu/bharadvaja/) · [Đức Phật (Gotama)](/tra-cuu/duc-phat/) · [Caṅkī](/tra-cuu/canki/) · [Jānussoṇi](/tra-cuu/janussoni/) · Pokkharasāti, Tārukkha, Todeyya (các đại Bà-la-môn cùng thời, chưa có trang riêng)

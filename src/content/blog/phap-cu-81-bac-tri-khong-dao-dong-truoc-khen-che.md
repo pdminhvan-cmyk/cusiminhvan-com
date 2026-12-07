@@ -58,6 +58,7 @@ Tích truyện làm rõ nền tảng của sự bất động ấy. Tôn giả B
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 14 **Minh Triết** <span class="han">明哲品</span>, câu <span class="han">譬如厚石，風不能移，智者意重，毀譽不傾</span> (T 0564a10, SuttaCentral xếp là Verse 246). Bản Hán dịch sát ý Pāḷi: "tảng đá dày" ↔ "tảng đá kiên cố", "hủy dự bất khuynh" ↔ "giữa khen chê không giao động".
 - **English:** *Dhammapada* 81, bản dịch Bhikkhu Sujato: *"As the wind cannot stir a solid mass of rock, so too blame and praise do not affect the wise."*
+- **Trưởng Lão Tăng Kệ:** [Thag 13.1 - Tôn giả Soṇa Koḷivisa](/blog/thag13-1-sona/): tâm bậc giải thoát như tảng đá không bị gió lay trước sáu cảnh (liên tưởng của người biên soạn).
 
 ## Tra cứu trong bài
 

@@ -62,6 +62,7 @@ Vế hai, <span class="pali">indakhilupamo tādi subbato</span> — vững như 
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 15 **A-la-hán** <span class="han">羅漢品</span>, câu <span class="han">不怒如地、不動如山，真人無垢，生死世絕</span> (T 0564b09, SuttaCentral xếp là Verse 261 / kệ 15.6). Bản Hán thay hình ảnh "trụ Đế Thích" bằng "vững như núi" và gộp ý "hồ không bùn" vào chữ 無垢 (vô cấu).
 - **English:** *Dhammapada* 95, bản dịch Bhikkhu Sujato: *"Undisturbed like the earth, true to their vows, steady as Indra's pillar, like a lake clear of mud; such a one does not transmigrate."*
+- **Trưởng Lão Tăng Kệ:** [Thag 14.2 - Tôn giả Godatta](/blog/thag14-2-godatta/): người vượt tham ái đứng yên như ngạch cửa giữa khổ và vui (liên tưởng của người biên soạn).
 
 ## Tra cứu trong bài
 
