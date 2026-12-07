@@ -62,6 +62,7 @@ Chính câu chuyện Cūḷapanthaka là phép thử sống động cho câu k�
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 10 **Phóng Dật** <span class="han">放逸品</span>, câu <span class="han">發行不放逸，約以自調心，慧能作定明，不返冥淵中</span> (T 0562c01). Theo bảng đối chiếu Hán–Pāḷi của Su Jinkun (蘇錦坤), câu này (T210-10-005) là bản tương ứng của Dhp 25; bản Hán thay hình ảnh "đảo" bằng "định minh / không trở lại vực tối", ý vẫn thống nhất.
 - **English:** *Dhammapada* 25, bản dịch Bhikkhu Sujato: *"By hard work and diligence, by restraint and by self-control, a smart person would build an island that the floods cannot overflow."*
+- **Trưởng Lão Tăng Kệ:** [Thag 8.3 - Tôn giả Mahāpanthaka](/blog/thag8-3-mahapanthaka/): tám câu kệ của chính Tôn giả Mahāpanthaka, người anh trong tích truyện này.
 
 ## Tra cứu trong bài
 

@@ -31,9 +31,9 @@ draft: false
 - **Nhóm Năm (<span class="pali">Pañcaka&shy;nipāta</span>), 12 vị:** [Thag 5.1-5.12 - Nhóm Năm (Rājadatta)](/blog/thag5-1-12-nhom-nam/).
 - **Nhóm Sáu (<span class="pali">Chakka&shy;nipāta</span>), 14 vị:** [Thag 6.1 - Uruvelakassapa](/blog/thag6-1-uruvelakassapa/) · [Thag 6.2 - Tekicchakāni](/blog/thag6-2-tekicchakani/) · [Thag 6.3 - Mahānāga](/blog/thag6-3-mahanaga/) · [Thag 6.4 - Kulla](/blog/thag6-4-kulla/) · **Thag 6.5 - Māluṅkyaputta** · [Thag 6.6 - Sappadāsa](/blog/thag6-6-sappadasa/) · [Thag 6.7 - Kātiyāna](/blog/thag6-7-katiyana/) · [Thag 6.8 - Migajāla](/blog/thag6-8-migajala/) · [Thag 6.9 - Jenta](/blog/thag6-9-jenta/) · [Thag 6.10 - Sumana](/blog/thag6-10-sumana/) · [Thag 6.11 - Nhātakamuni](/blog/thag6-11-nhatakamuni/) · [Thag 6.12 - Brahmadatta](/blog/thag6-12-brahmadatta/) · [Thag 6.13 - Sirimaṇḍa](/blog/thag6-13-sirimanda/) · [Thag 6.14 - Sabbakāmi](/blog/thag6-14-sabbakami/).
 - **Nhóm Bảy (<span class="pali">Sattaka&shy;nipāta</span>), 5 vị:** [Thag 7.1 - Sundarasamudda](/blog/thag7-1-sundarasamudda/) · [Thag 7.2 - Lakuṇṭakabhaddiya](/blog/thag7-2-lakuntakabhaddiya/) · [Thag 7.3 - Bhadda](/blog/thag7-3-bhadda/) · [Thag 7.4 - Sopāka](/blog/thag7-4-sopaka/) · [Thag 7.5 - Sarabhaṅga](/blog/thag7-5-sarabhanga/).
-- **Nhóm Tám (<span class="pali">Aṭṭhaka&shy;nipāta</span>), 3 vị:** [Thag 8.1 - Mahākaccāyana](/blog/thag8-1-mahakaccayana/) · Thag 8.2-8.3 (sắp đăng).
-- **Nhóm Chín (<span class="pali">Navaka&shy;nipāta</span>), 1 vị:** Thag 9.1: sắp đăng.
-- **Nhóm Mười (<span class="pali">Dasaka&shy;nipāta</span>), 7 vị:** Thag 10.1-10.7: sắp đăng.
+- **Nhóm Tám (<span class="pali">Aṭṭhaka&shy;nipāta</span>), 3 vị:** [Thag 8.1 - Mahākaccāyana](/blog/thag8-1-mahakaccayana/) · [Thag 8.2 - Sirimitta](/blog/thag8-2-sirimitta/) · [Thag 8.3 - Mahāpanthaka](/blog/thag8-3-mahapanthaka/).
+- **Nhóm Chín (<span class="pali">Navaka&shy;nipāta</span>), 1 vị:** [Thag 9.1 - Bhūta](/blog/thag9-1-bhuta/).
+- **Nhóm Mười (<span class="pali">Dasaka&shy;nipāta</span>), 7 vị:** [Thag 10.1 - Kāḷudāyī](/blog/thag10-1-kaludayi/) · Thag 10.2-10.7 (sắp đăng).
 - **Nhóm Mười Một (<span class="pali">Ekādasaka&shy;nipāta</span>), 1 vị:** Thag 11.1: sắp đăng.
 - **Nhóm Mười Hai (<span class="pali">Dvādasaka&shy;nipāta</span>), 2 vị:** Thag 12.1-12.2: sắp đăng.
 - **Nhóm Mười Ba (<span class="pali">Terasa&shy;nipāta</span>), 1 vị:** Thag 13.1: sắp đăng.

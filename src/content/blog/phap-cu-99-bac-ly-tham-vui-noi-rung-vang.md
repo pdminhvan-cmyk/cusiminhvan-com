@@ -60,6 +60,7 @@ Tích truyện là phép thử sống động cho điều đó. Vị tỳ-kheo c
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 15 **La-hán** <span class="han">羅漢品</span>, câu <span class="han">彼樂空閑，眾人不能；快哉無望，無所欲求</span> (T 0564b15, SuttaCentral xếp là Verse 265). Câu Hán nhấn ở chủ thể bậc La-hán vui chốn tịch tĩnh; câu Pāḷi nhấn ở khu rừng khả ái — ý tương đồng.
 - **English:** *Dhammapada* 99, bản dịch Bhikkhu Sujato: *"Delightful are the wildernesses where no people delight. Those free of greed will delight there, not those who seek sensual pleasures."*
+- **Trưởng Lão Tăng Kệ:** [Thag 9.1 - Tôn giả Bhūta](/blog/thag9-1-bhuta/): chín câu kệ về niềm vui tối thắng khi thiền trong hang núi giữa mưa giông và rừng vắng (liên tưởng của người biên soạn).
 - **Trưởng Lão Tăng Kệ:** [Thag 7.1 - Tôn giả Sundarasamudda](/blog/thag7-1-sundarasamudda/): vị tỳ-khưu được cô kỹ nữ mời hoàn tục, thấy đó là bẫy của Thần Chết và giải thoát (liên tưởng của người biên soạn).
 
 ## Tra cứu trong bài
