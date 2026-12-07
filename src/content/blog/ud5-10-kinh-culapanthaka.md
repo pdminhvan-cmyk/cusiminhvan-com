@@ -82,6 +82,8 @@ Bài kệ đặt [chánh niệm](/tra-cuu/chanh-niem/) vào mọi oai nghi, đú
 
 - **Trưởng Lão Tăng Kệ:** [Thag 8.3 - Tôn giả Mahāpanthaka](/blog/thag8-3-mahapanthaka/): lời kệ của người anh Tôn giả Cūḷapanthaka (theo chú giải), nguyện không ngồi xuống khi mũi tên tham ái chưa được nhổ.
 
+- **Trưởng Lão Tăng Kệ:** [Thag 10.4 - Tôn giả Cūḷapanthaka](/blog/thag10-4-culapanthaka/): chính Tôn giả kể lại chuyện bị anh đuổi về, được đức Phật trao miếng giẻ chùi chân và chứng Ba Minh.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Tôn giả Cūḷapanthaka

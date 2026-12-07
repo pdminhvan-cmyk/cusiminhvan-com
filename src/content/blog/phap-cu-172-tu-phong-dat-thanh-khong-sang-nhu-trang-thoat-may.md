@@ -64,6 +64,7 @@ Hình ảnh kết — <span class="pali">abbhā muttova candimā</span>, *như t
 - **Pāḷi:** *Dhammapada* 172, phẩm **Lokavagga** (Thế Gian), duyên khởi <span class="pali">Sammajjanattheravatthu</span> — SuttaCentral, ấn bản Mahāsaṅgīti.
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T210) xếp kệ này ở phẩm **Phóng Dật** <span class="han">放逸品</span> (T210.10), không ở phẩm Thế Tục <span class="han">世俗品</span> (T210.21) như cách chia của bản Pāḷi. Câu đối ứng Dhp 172: <span class="han">若前放逸，後能自禁，是炤世間，念定其宜</span> (T 0562c21, SC Verse 183). Câu kề bên — đối ứng Dhp 173 — bổ sung hình ảnh trăng mây: <span class="han">人前為惡，後止不犯，是炤世間，如月雲消</span> (SC Verse 186). Chữ <span class="han">炤</span> là lối viết cổ của <span class="han">照</span> (chiếu).
 - **English:** *Dhammapada* 172, bản dịch Bhikkhu Sujato: *"Whoever once was heedless, but heedless no more, lights up the world like the moon freed from a cloud."*
+- **Trưởng Lão Tăng Kệ:** [Thag 10.3 - Tôn giả Mahākappina](/blog/thag10-3-mahakappina/): câu kệ niệm hơi thở chiếu sáng thế gian như trăng thoát mây, cùng điệp khúc với bài này (SuttaCentral ghi tương đương).
 
 ## Tra cứu trong bài
 
