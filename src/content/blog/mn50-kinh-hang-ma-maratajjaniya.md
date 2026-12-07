@@ -317,6 +317,7 @@ Hình ảnh **lửa** ở đoạn cuối gói trọn giáo lý: quả báo khôn
 
 - **Hán tạng:** bản tương đương đầy đủ là [MA131 - Kinh Hàng Ma (Trung A-hàm 131, <span class="han">降魔經</span>)](/blog/ma131-kinh-hang-ma-hang-ma-kinh/) — cùng một bài giảng. Khác biệt chính: hai đại đệ tử mang tên **Âm** và **Tưởng** (thay Vidhura và Sañjīva) với cách giải nghĩa tên khác; đại địa ngục có **bốn tên** (Vô khuyết, Bách đinh, Nghịch thích, Lục cánh) thay vì ba; chu kỳ cọc sắt là **một trăm năm** thay vì một ngàn năm; và toàn bộ kệ cuối gộp thành một bài liền mạch.
 - **English:** *The Warning to Māra* (Bhikkhu Sujato) / *The Rebuke of Māra* — bản dịch Pāḷi tương ứng trên SuttaCentral.
+- **Trưởng Lão Tăng Kệ:** [Thag 20.1 - Tôn giả Mahāmoggallāna](/blog/thag20-1-mahamoggallana/): phần kệ quở trách Ma Vương, chuyện Dussī công kích Vidhura và đức Phật Kakusandha, SuttaCentral ghi tương đương.
 - Một nét hiếm của MN50: đây là một trong số ít kinh Trung Bộ **không do Đức Phật trực tiếp thuyết**, mà do một đại đệ tử (Tôn giả Mục-kiền-liên) kể lại.
 
 ## Tra cứu trong bài

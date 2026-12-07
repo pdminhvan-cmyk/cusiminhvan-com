@@ -42,9 +42,9 @@ draft: false
 - **Nhóm Hai Mươi (<span class="pali">Vīsati&shy;nipāta</span>), 10 vị:** [Thag 16.1 - Adhimutta](/blog/thag16-1-adhimutta/) · [Thag 16.2 - Pārāsariya](/blog/thag16-2-parasariya/) · [Thag 16.3 - Telakāni](/blog/thag16-3-telakani/) · [Thag 16.4 - Raṭṭhapāla](/blog/thag16-4-ratthapala/) · [Thag 16.5 - Māluṅkyaputta](/blog/thag16-5-malunkyaputta/) · [Thag 16.6 - Sela](/blog/thag16-6-sela/) · [Thag 16.7 - Bhaddiya](/blog/thag16-7-bhaddiya/) · [Thag 16.8 - Aṅgulimāla](/blog/thag16-8-angulimala/) · [Thag 16.9 - Anuruddha](/blog/thag16-9-anuruddha/) · [Thag 16.10 - Pārāpariya](/blog/thag16-10-parapariya/).
 - **Nhóm Ba Mươi (<span class="pali">Tiṁsa&shy;nipāta</span>), 3 vị:** [Thag 17.1 - Phussa](/blog/thag17-1-phussa/) · [Thag 17.2 - Sāriputta](/blog/thag17-2-sariputta/) · [Thag 17.3 - Ānanda](/blog/thag17-3-ananda/).
 - **Nhóm Bốn Mươi (<span class="pali">Cattālīsa&shy;nipāta</span>), 1 vị:** **Thag 18.1 - Mahākassapa**.
-- **Nhóm Năm Mươi (<span class="pali">Paññāsa&shy;nipāta</span>), 1 vị:** Thag 19.1: sắp đăng.
-- **Nhóm Sáu Mươi (<span class="pali">Saṭṭhi&shy;nipāta</span>), 1 vị:** Thag 20.1: sắp đăng.
-- **Nhóm Lớn (<span class="pali">Mahā&shy;nipāta</span>), 1 vị:** Thag 21.1: sắp đăng.
+- **Nhóm Năm Mươi (<span class="pali">Paññāsa&shy;nipāta</span>), 1 vị:** [Thag 19.1 - Tālapuṭa](/blog/thag19-1-talaputa/).
+- **Nhóm Sáu Mươi (<span class="pali">Saṭṭhi&shy;nipāta</span>), 1 vị:** [Thag 20.1 - Mahāmoggallāna](/blog/thag20-1-mahamoggallana/).
+- **Nhóm Lớn (<span class="pali">Mahā&shy;nipāta</span>), 1 vị:** [Thag 21.1 - Vaṅgīsa](/blog/thag21-1-vangisa/).
 
 Tên phẩm và số thứ tự theo SuttaCentral; Nhóm Một đến Nhóm Năm gộp mỗi phẩm một bài, từ Nhóm Sáu mỗi vị một bài (75 bài).
 
@@ -114,9 +114,9 @@ Câu một đến ba: không nên sống được đồ chúng tôn vinh, bị b
 
 Câu tám đến mười một: nơi nhiều người khổ nhọc leo núi, vị Kassapa, người thừa tự của đức Phật, leo lên nhờ thần thông; ba câu điệp: trở về sau khi khất thực, vị Kassapa trèo lên tảng đá, tham thiền, không chấp thủ, sợ hãi đã dứt, tịch tịnh giữa những kẻ bị thiêu đốt, phận sự đã xong, không còn [Lậu hoặc](/tra-cuu/lau-hoac/). Câu mười hai đến hai mươi mốt là bài ca núi đá: đất trải hoa kareri, tiếng voi rống, mây xanh, dòng nước mát, mối đỏ, chim công, bầy nai, khỉ, rong rêu; điệp khúc những tảng núi đá ấy khiến tôi thích thú; xen hai câu vừa đủ cho tôi, người muốn tham thiền; và sự thích thú ấy hơn cả năm loại nhạc cụ.
 
-Câu hai mươi hai đến ba mươi hai: không nên làm việc nhiều; kẻ cổ cứng nghĩ ta là tốt hơn, người hiểu biết không khen; ai không dao động ở các trạng thái tự phụ hơn, kém, bằng thì được khen; kẻ không kính trọng bạn đồng Phạm hạnh cách xa Chánh Pháp như đất với trời; vị có hổ thẹn và ghê sợ tội lỗi thì tái sanh đã cạn; tỳ khưu tự kiêu khoác y phấn tảo như con khỉ khoác da sư tử, vị không tự kiêu thì chói sáng như sư tử trong hang núi.
+Câu hai mươi hai đến ba mươi mốt: không nên làm việc nhiều; kẻ cổ cứng nghĩ ta là tốt hơn, người hiểu biết không khen; ai không dao động ở các trạng thái tự phụ hơn, kém, bằng thì được khen; kẻ không kính trọng bạn đồng Phạm hạnh cách xa Chánh Pháp như đất với trời; vị có hổ thẹn và ghê sợ tội lỗi thì tái sanh đã cạn; tỳ khưu tự kiêu khoác y phấn tảo như con khỉ khoác da sư tử, vị không tự kiêu thì chói sáng như sư tử trong hang núi.
 
-Câu ba mươi ba đến ba mươi sáu: mười ngàn vị Thiên nhân thuộc [Phạm Thiên](/tra-cuu/pham-thien/) chúng chắp tay lễ Tôn giả [Sāriputta](/tra-cuu/sariputta/), nói không biết Ngài tham thiền nương vào đề mục nào; thấy vậy, Tôn giả Kappina mỉm cười. Câu ba mươi bảy, ba mươi tám: ngoại trừ bậc Đại Hiền Trí, trong lãnh vực của chư Phật tôi nổi bật về các pháp từ khước ([Hạnh đầu-đà](/tra-cuu/dau-da/)); bậc Đạo Sư đã được tôi hầu hạ, không còn tái sanh. Câu bốn mươi (bản Việt là đoạn cuối): bậc Đại Hiền Trí có niệm xứ là cổ, đức tin là tay, tuệ là đầu, luôn du hành, tịch tịnh.
+Câu ba mươi hai đến ba mươi sáu: mười ngàn vị Thiên nhân thuộc [Phạm Thiên](/tra-cuu/pham-thien/) chúng chắp tay lễ Tôn giả [Sāriputta](/tra-cuu/sariputta/), nói không biết Ngài tham thiền nương vào đề mục nào; thấy vậy, Tôn giả Kappina mỉm cười. Câu ba mươi bảy, ba mươi tám: ngoại trừ bậc Đại Hiền Trí, trong lãnh vực của chư Phật tôi nổi bật về các pháp từ khước ([Hạnh đầu-đà](/tra-cuu/dau-da/)); bậc Đạo Sư đã được tôi hầu hạ, không còn tái sanh. Câu bốn mươi (bản Việt là đoạn cuối): bậc Đại Hiền Trí có niệm xứ là cổ, đức tin là tay, tuệ là đầu, luôn du hành, tịch tịnh.
 
 ## Chỗ khác nhau giữa bản Việt và Pāḷi
 

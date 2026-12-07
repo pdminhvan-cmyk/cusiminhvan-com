@@ -105,6 +105,8 @@ Bài kệ mang tên Thánh ni Cāpā nhưng kể cả hai phía của một cu�
 
 - **Phật Thuyết Như Vậy:** [Iti 24 - Kinh Đống Xương](/blog/iti24-kinh-dong-xuong/): SuttaCentral xếp làm kinh tương đương; cùng đoạn kệ thấy bốn sự thật, khổ, khổ tập khởi và con đường Thánh tám ngành dẫn đến khổ tịnh chỉ (Pali: https://suttacentral.net/iti24).
 
+- **Trưởng Lão Tăng Kệ:** [Thag 21.1 - Tôn giả Vaṅgīsa](/blog/thag21-1-vangisa/): câu về bốn Chân Lý Cao Thượng, SuttaCentral ghi tương đương.
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Khổ](/tra-cuu/kho/) · [Bát chánh đạo](/tra-cuu/bat-chanh-dao/) · [Tam minh](/tra-cuu/tam-minh/) · [Sa-môn](/tra-cuu/sa-mon/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)

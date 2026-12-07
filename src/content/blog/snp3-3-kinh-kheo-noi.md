@@ -79,6 +79,8 @@ Kinh là một định nghĩa gọn của [chánh ngữ](/tra-cuu/chanh-ngu/): �
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 21.1 - Tôn giả Vaṅgīsa](/blog/thag21-1-vangisa/): câu mười chín đến hai mươi hai, bài kệ lời khéo nói của chính Tôn giả, SuttaCentral ghi tương đương.
+
 ## Tra cứu trong bài
 
 - **Nơi chốn:** [Savatthi](/tra-cuu/savatthi/) · [Kỳ Viên](/tra-cuu/ky-vien/)

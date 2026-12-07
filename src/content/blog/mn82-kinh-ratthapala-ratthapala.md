@@ -380,6 +380,8 @@ Bản Hán tương đương của kinh này là **[MA132 — Kinh Lại-tra-hòa
 
 - **Trưởng Lão Tăng Kệ:** [Thag 16.4 - Tôn giả Raṭṭhapāla](/blog/thag16-4-ratthapala/): các câu kệ về thân trang điểm, con nai thoát lưới và lý do xuất gia tâu với vua, SuttaCentral ghi tương đương với kinh này.
 
+- **Trưởng Lão Tăng Kệ:** [Thag 20.1 - Tôn giả Mahāmoggallāna](/blog/thag20-1-mahamoggallana/): các câu bóng dáng được vẽ màu và bẫy nai cũng có trong lời kệ của Tôn giả Mahāmoggallāna, SuttaCentral ghi tương đương.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Raṭṭhapāla](/tra-cuu/ratthapala/) · [vua Koravya](/tra-cuu/koravya/) · [Đức Phật](/tra-cuu/duc-phat/) · [Rāhula](/tra-cuu/rahula/) · [Anāthapiṇḍika](/tra-cuu/anathapindika/)
