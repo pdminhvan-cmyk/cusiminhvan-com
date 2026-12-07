@@ -58,6 +58,7 @@ Hai bài cuối gần như trùng nhau: chúng sinh bị ái thúc đẩy chạy
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Ái Dục 愛欲品, b. 32.8, 32.10-32.12 (T 0571a04-05, a08-13; SC Verse 551, 553-555), tương ứng phẩm Tham Ái (Taṇhāvagga). Bốn bài Hán tương ứng Dhp 338-341; với Dhp 342-343 (ví dụ con thỏ sa lưới) đã tra phẩm Ái Dục mà không thấy câu tương đương nên không ghép.
 - **English:** *Dhammapada* 338-343, bản dịch Bhikkhu Sujato: *"A tree grows back even when cut down, so long as its roots are strong and undamaged; suffering springs up again and again, so long as the tendency to craving is not pulled out. / A person of low views in whom the thirty-six streams that flow to pleasure are mighty, is swept away by lustful thoughts. / The streams flow everywhere; a weed springs up and remains. Seeing this weed that has been born, cut the root with wisdom. / A personage’s joys flow from senses and cravings. Seekers of happiness, bent on pleasure, continue to be reborn and grow old. / People governed by thirst, crawl about like a trapped rabbit. Bound and fettered, for a long time they return to pain time and again. / People governed by thirst, crawl about like a trapped rabbit. That’s why one who longs for dispassion should dispel thirst."*
+- **Trưởng Lão Tăng Kệ:** [Thag 16.3 - Tôn giả Telakāni](/blog/thag16-3-telakani/): các dòng chảy tràn khắp nơi, dây leo đâm chồi, ai ngăn được dòng, ai chặt được dây leo; SuttaCentral ghi tương đương với Phẩm Tham Ái.
 
 ## Tra cứu trong bài
 

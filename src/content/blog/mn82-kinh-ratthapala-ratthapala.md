@@ -378,6 +378,8 @@ Giảng xong bốn thuyết giáo, Tôn giả nói thêm một bài kệ dài t�
 
 Bản Hán tương đương của kinh này là **[MA132 — Kinh Lại-tra-hòa-la](/blog/ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh/)** (<span class="han">賴吒惒羅經</span>, Trung A-hàm 132), đã đăng trên trang. Hai bản kể cùng một câu chuyện với cùng bộ khung giáo lý; khác biệt chủ yếu nằm ở chi tiết tự sự và cách sắp xếp. Dễ nhận nhất: bản Hán có **hai lớp người đến khuyên** (thân bằng quyến thuộc + quan viên, rồi thiện tri thức đồng bạn) thay vì một lớp bạn hữu; xếp bốn sự suy vong theo thứ tự **bệnh – lão – tài sản – thân tộc** (Pāḷi: lão – bệnh – tài sản – thân tộc); nêu Tôn giả tu "khoảng chín mười năm" mới về thăm; và kết bằng một bài kệ dài mười sáu khổ. Phần lõi — bốn thuyết giáo Chánh pháp — thì ổn định ở cả hai truyền thống. Ngoài ra, câu chuyện Raṭṭhapāla còn để lại dấu ở <span class="deva" lang="pi-Deva">थेरगाथा</span> *Theragāthā* (kệ của Tôn giả Raṭṭhapāla) và trong luật tạng các bộ phái; những bản này **chưa đối chiếu** trong phạm vi bài.
 
+- **Trưởng Lão Tăng Kệ:** [Thag 16.4 - Tôn giả Raṭṭhapāla](/blog/thag16-4-ratthapala/): các câu kệ về thân trang điểm, con nai thoát lưới và lý do xuất gia tâu với vua, SuttaCentral ghi tương đương với kinh này.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Raṭṭhapāla](/tra-cuu/ratthapala/) · [vua Koravya](/tra-cuu/koravya/) · [Đức Phật](/tra-cuu/duc-phat/) · [Rāhula](/tra-cuu/rahula/) · [Anāthapiṇḍika](/tra-cuu/anathapindika/)

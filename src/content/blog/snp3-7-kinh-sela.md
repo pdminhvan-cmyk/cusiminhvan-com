@@ -130,6 +130,8 @@ Kinh đặt hai hình mẫu cạnh nhau: vua Chuyển Luân chinh phục bằng 
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 16.6 - Tôn giả Sela](/blog/thag16-6-sela/): đối thoại giữa Bà-la-môn Sela và đức Phật, Ta là Pháp vương, SuttaCentral ghi tương đương với kinh này.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Sāriputta](/tra-cuu/sariputta/) · [A-la-hán](/tra-cuu/a-la-han/)

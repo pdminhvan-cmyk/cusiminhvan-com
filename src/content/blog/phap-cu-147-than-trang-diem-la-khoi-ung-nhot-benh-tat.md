@@ -60,6 +60,7 @@ Bài kệ là một lời mời nhìn thẳng. <span class="pali">Bimba</span> l
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm Già <span class="han">老耗品</span>, câu <span class="han">見身形範，倚以為安，多想致病，豈知非真</span> (T 0565b28, SuttaCentral xếp là Verse 319 / 19.2). Bản Hán diễn ý chứ không dịch sát từng chữ so với kệ Pāḷi.
 - **English:** *Dhammapada* 147, bản dịch Bhikkhu Sujato: *"See this fancy puppet, a body built of sores, diseased, obsessed over, in which nothing lasts at all."*
+- **Trưởng Lão Tăng Kệ:** [Thag 16.4 - Tôn giả Raṭṭhapāla](/blog/thag16-4-ratthapala/): câu mở đầu hãy nhìn thân được vẽ màu, SuttaCentral ghi tương đương với Pháp Cú 147.
 - **Trưởng Lão Tăng Kệ:** [Thag 10.5 - Tôn giả Kappa](/blog/thag10-5-kappa/): mười câu kệ quán thân như mụt nhọt, vết thương lớn (liên tưởng của người biên soạn).
 - **Trưởng Lão Tăng Kệ:** [Thag 6.14 - Tôn giả Sabbakāmi](/blog/thag6-14-sabbakami/): quán thân bất tịnh được nâng niu, thấy năm dục như bẫy và đoạn tận lậu hoặc (liên tưởng của người biên soạn).
 - **Thiên Cung Sự:** [Vv 16 - Thiên Cung của Sirimā](/blog/vv16-thien-cung-cua-sirima/): Sirimā nghe Pháp, chứng Nhập Lưu, từ cõi trời về đảnh lễ đức Phật.
