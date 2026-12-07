@@ -217,6 +217,8 @@ Khác với nhiều bài kết bằng lời quy y của người ngoài đạo, 
 
 Theo danh mục tương đương của SuttaCentral, Tiểu Kinh Māluṅkya có bản **Hán tạng** song song là **MA221** (Trung A-hàm 221, <span class="han">箭喻經</span> — *Tiễn Dụ Kinh*, "Kinh Ví Dụ Mũi Tên"), một bản Hán dịch lẻ (<span class="han">佛說箭喻經</span>, T94) và một đoạn dẫn trong <span class="han">大智度論</span> (*Đại Trí Độ Luận*, T1509.15). Bản **MA221 nay đã có trên trang** — xem [MA221 — Kinh Tiễn Dụ](/blog/ma221-kinh-tien-du-tien-du-kinh/) để đối chiếu chi tiết mở đầu, danh sách mũi tên và khung kết; bản Hán dịch lẻ T94 và đoạn Đại Trí Độ Luận thì **chưa đối chiếu**. Điểm chắc chắn ở cấp giáo lý: cả truyền thống Pāḷi lẫn nhan đề Hán đều lấy **ví dụ mũi tên** làm trục, và đều hướng tới kết luận giữ im lặng trước các câu hỏi siêu hình để tập trung vào đoạn khổ. Khác biệt nổi nhất của bản Hán: lời quở một người được chuyển thành **bài pháp công khai cho chúng Tỳ-kheo**.
 
+- **Trưởng Lão Tăng Kệ:** [Thag 6.5 - Tôn giả Māluṅkyaputta](/blog/thag6-5-malunkyaputta/): sáu câu kệ của chính Tôn giả về đào gốc tham ái và nhổ mũi tên của mình.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Māluṅkyaputta](/tra-cuu/malunkyaputta/) · [Đức Phật](/tra-cuu/duc-phat/) · [Như Lai (tathāgata)](/tra-cuu/nhu-lai/) · [Anāthapiṇḍika (Cấp Cô Độc)](/tra-cuu/anathapindika/)

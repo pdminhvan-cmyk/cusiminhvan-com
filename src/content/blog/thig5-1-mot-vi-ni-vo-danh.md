@@ -93,6 +93,8 @@ Hai mươi lăm năm chưa tiến không phải là dấu chấm hết: một l�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 6.6 - Tôn giả Sappadāsa](/blog/thag6-6-sappadasa/): vị tỳ khưu cũng hai mươi lăm năm chưa an tịnh tâm, SuttaCentral ghi tương đương Thig 5.1.
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Dục tham](/tra-cuu/duc-tham/) · [Ngũ uẩn](/tra-cuu/ngu-uan/) · [Lậu hoặc](/tra-cuu/lau-hoac/)

@@ -56,6 +56,7 @@ Chuyện Kapila cho thấy ái không chỉ là ham muốn vật chất. Ông kh
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Ái Dục 愛欲品, b. 32.1-32.3 và 32.7 (T 0570c18-23, 0571a01-03; SC Verse 544-546, 550), tương ứng phẩm Tham Ái (Taṇhāvagga). Bài 32.3 đặt song song Dhp 336 theo thứ tự, nhưng hình ảnh khác: bản Hán nói người mê ân ái thì sầu đầy như ao, còn Pāli nói người hàng phục ái thì sầu rơi như nước trên lá sen.
 - **English:** *Dhammapada* 334-337, bản dịch Bhikkhu Sujato: *"When a man lives heedlessly, craving grows in them like a camel’s foot creeper. They jump from one thing to the next, like a langur greedy for fruit in a forest grove. / Whoever is beaten by this wretched craving, this attachment to the world, their sorrow grows, like grass in the rain. / But whoever prevails over this wretched craving, so hard to get over in the world, their sorrows fall from them, like a drop from a lotus-leaf. / I say this to you, good people, all those who have gathered here: dig up the root of craving, as you’d dig up grass in search of roots. Don’t let Māra break you again and again, like a stream breaking a reed."*
+- **Trưởng Lão Tăng Kệ:** [Thag 6.5 - Tôn giả Māluṅkyaputta](/blog/thag6-5-malunkyaputta/): bốn câu kệ đầu về tham ái như dây leo, con khỉ, cỏ bīraṇa và giọt nước trên lá sen, SuttaCentral ghi tương đương phẩm Dhp 334-359.
 
 ## Tra cứu trong bài
 
