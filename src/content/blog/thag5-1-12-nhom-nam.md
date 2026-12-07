@@ -8,7 +8,7 @@ subcategory: "tieu-bo"
 tags: ["tieu-bo", "truong-lao-tang-ke", "theragatha", "pali-tang", "a-la-han"]
 work: "Theragāthā (Trưởng Lão Tăng Kệ), Tiểu Bộ - Pañcakanipāta, Paṭhamavagga"
 heroImage: "/images/posts/thag5-1-12-hero-v1.webp"
-heroAlt: "Một vị xuất gia đắp y nâu ngồi dưới mái cốc lợp lá giữa rừng mưa xanh"
+heroAlt: "Một vị tỳ-khưu già ngồi thiền trên tọa cụ dưới gốc cây cổ thụ trong rừng, bên cạnh là bình bát"
 faq:
   - { q: "Câu kệ của Tôn giả Subhūta giống Pháp Cú nào?", a: "Hai câu cuối ví lời nói hay mà không làm như hoa đẹp không hương, làm theo thì như hoa có hương; trùng ý Pháp Cú 51-52." }
   - { q: "Tôn giả Girimānanda nói gì với trời mưa?", a: "Năm lần Ngài nói cốc nhỏ đã lợp kín, Ngài sống trong đó yên tĩnh, đã lìa tham, sân, si, nên trời muốn mưa thì cứ mưa." }
@@ -29,7 +29,7 @@ draft: false
 - **Nhóm Ba (<span class="pali">Tika&shy;nipāta</span>), 16 vị:** [Thag 3.1-3.16 - Nhóm Ba (Aṅgaṇikabhāradvāja)](/blog/thag3-1-16-nhom-ba/).
 - **Nhóm Bốn (<span class="pali">Catukka&shy;nipāta</span>), 12 vị:** [Thag 4.1-4.12 - Nhóm Bốn (Nāgasamāla)](/blog/thag4-1-12-nhom-bon/).
 - **Nhóm Năm (<span class="pali">Pañcaka&shy;nipāta</span>), 12 vị:** **Thag 5.1-5.12 - Nhóm Năm (Rājadatta)**.
-- **Nhóm Sáu (<span class="pali">Chakka&shy;nipāta</span>), 14 vị:** [Thag 6.1 - Uruvelakassapa](/blog/thag6-1-uruvelakassapa/) · [Thag 6.2 - Tekicchakāni](/blog/thag6-2-tekicchakani/) · [Thag 6.3 - Mahānāga](/blog/thag6-3-mahanaga/) · [Thag 6.4 - Kulla](/blog/thag6-4-kulla/) · Thag 6.5-6.14 (sắp đăng).
+- **Nhóm Sáu (<span class="pali">Chakka&shy;nipāta</span>), 14 vị:** [Thag 6.1 - Uruvelakassapa](/blog/thag6-1-uruvelakassapa/) · [Thag 6.2 - Tekicchakāni](/blog/thag6-2-tekicchakani/) · [Thag 6.3 - Mahānāga](/blog/thag6-3-mahanaga/) · [Thag 6.4 - Kulla](/blog/thag6-4-kulla/) · [Thag 6.5 - Māluṅkyaputta](/blog/thag6-5-malunkyaputta/) · [Thag 6.6 - Sappadāsa](/blog/thag6-6-sappadasa/) · [Thag 6.7 - Kātiyāna](/blog/thag6-7-katiyana/) · [Thag 6.8 - Migajāla](/blog/thag6-8-migajala/) · Thag 6.9-6.14 (sắp đăng).
 - **Nhóm Bảy (<span class="pali">Sattaka&shy;nipāta</span>), 5 vị:** Thag 7.1-7.5: sắp đăng.
 - **Nhóm Tám (<span class="pali">Aṭṭhaka&shy;nipāta</span>), 3 vị:** Thag 8.1-8.3: sắp đăng.
 - **Nhóm Chín (<span class="pali">Navaka&shy;nipāta</span>), 1 vị:** Thag 9.1: sắp đăng.
