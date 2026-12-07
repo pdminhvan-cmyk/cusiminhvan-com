@@ -359,6 +359,8 @@ SuttaCentral liệt kê cho MN136 ba bản: **[MA171 <span class="han">分別大
 
 Phần giáo lý cốt lõi (bốn hạng người, bốn kiến chấp của thiên nhãn, điều Như Lai chấp nhận / không chấp nhận, nguyên nhân thật) trùng khớp giữa hai bản; khác chủ yếu ở nhân vật phụ đưa chuyện lên Phật, người bị quở, thứ tự liệt kê bốn hạng, và hình ảnh kết kinh.
 
+- **Phân Tích Đạo:** [Pts 1.7 - Giảng Về Nghiệp](/blog/pts1-7-giang-ve-nghiep/): bảng kê nghiệp ba thời, nghiệp có quả và không có quả (liên hệ theo đề tài).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Nghiệp (kamma)](/tra-cuu/nghiep/) · [Chủ nhân của nghiệp](/tra-cuu/kammassaka/)
