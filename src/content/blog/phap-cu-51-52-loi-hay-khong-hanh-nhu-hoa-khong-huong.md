@@ -59,6 +59,7 @@ Câu chuyện là phép thử rất rõ. Hai bà vương phi nghe cùng một th
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 12 **Hoa Hương** <span class="han">華香品</span>, hai câu <span class="han">如可意華，色好無香，工語如是，不行無得</span> và <span class="han">如可意華，色美且香，工語有行，必得其福</span> (T 0563b05–b07, SuttaCentral xếp là Verse 209–210). Bản Hán dịch sát từng vế với Pāḷi, giữ nguyên cặp sóng đôi.
 - **English:** *Dhammapada* 51–52, bản dịch Bhikkhu Sujato: *"Just like a glorious flower that's colorful but lacks fragrance; eloquent speech is fruitless for one who does not act on it"* — và ngược lại, *"fruitful … for one who acts on it."*
+- **Trưởng Lão Tăng Kệ:** [Thag 5.1-5.12 - Nhóm Năm](/blog/thag5-1-12-nhom-nam/): câu kệ của Tôn giả Subhūta (Thag 5.2) ví lời hay mà không làm như hoa không hương, trùng ý Pháp Cú 51-52.
 
 ## Tra cứu trong bài
 

@@ -110,6 +110,8 @@ Kinh này là một trong những chứng cứ sớm cho thấy Phẩm Tám củ
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 5.1-5.12 - Nhóm Năm](/blog/thag5-1-12-nhom-nam/): năm câu kệ của chính Tôn giả Soṇa Kuṭikaṇṇa (Thag 5.11) kể lại đêm ngụ chung trú xá với đức Thế Tôn.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Tôn giả Soṇa Kuṭikaṇṇa · [Tôn giả Mahākaccāna](/tra-cuu/mahakaccana/) · [Tôn giả Ānanda](/tra-cuu/ananda/)

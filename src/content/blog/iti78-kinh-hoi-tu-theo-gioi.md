@@ -95,6 +95,8 @@ Người ta tìm đến người cùng khuynh hướng, xưa nay đều vậy. V
 
 - **Trưởng Lão Tăng Kệ:** [Thag 2.11-2.20 - Nhóm Hai, Phẩm Thứ Hai](/blog/thag2-11-20-nhom-hai-pham-thu-hai/): câu kệ của Tôn giả Somamitta (Thag 2.14) về khúc gỗ nhỏ giữa biển, SuttaCentral ghi tương đương Iti 78.
 
+- **Trưởng Lão Tăng Kệ:** [Thag 3.1-3.16 - Nhóm Ba](/blog/thag3-1-16-nhom-ba/): câu kệ của Tôn giả Vimala (Thag 3.16) về khúc gỗ nhỏ giữa biển, SuttaCentral ghi tương đương Iti 78.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
