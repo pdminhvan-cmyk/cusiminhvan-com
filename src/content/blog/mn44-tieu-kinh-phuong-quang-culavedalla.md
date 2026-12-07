@@ -267,6 +267,8 @@ Theo danh mục tương đương của SuttaCentral, MN44 có bản song song H�
 
 Phần **lõi giáo lý** (tự thân = năm thủ uẩn, hai mươi thân kiến, ba uẩn thâu nhiếp Tám ngành, ba thọ – ba tùy miên, chuỗi tương đương dừng ở Niết-bàn) trùng khớp giữa hai bản. Khác biệt chính: giới tính người hỏi, nơi chốn, chỗ xếp chánh tinh tấn, và việc bản Hán gộp thêm nhiều câu hỏi về định (vốn gần với nội dung Đại Kinh Phương Quảng MN43 bên Pāḷi). Chi tiết hậu cảnh "vợ chồng cũ" là từ **Chú giải** Pāḷi, **chưa đối chiếu** nguồn Hán.
 
+- **Phân Tích Đạo:** [Pts 1.1 phần 2 - Giảng Về Trí](/blog/pts1-1b-giang-ve-tri-phan-2/): trí 34 về sự chứng đạt thiền diệt, đòi hỏi hai lực chỉ tịnh và minh sát (liên hệ theo đề tài).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Visākha (cư sĩ)](/tra-cuu/visakha/) · [Dhammadinnā (ni sư)](/tra-cuu/dhammadinna/) · [Vua Bimbisāra](/tra-cuu/bimbisara/)
