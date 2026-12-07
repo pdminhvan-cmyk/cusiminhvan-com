@@ -254,6 +254,8 @@ Bản **Hán tạng tương đương** của MN109 là [SA58 - Kinh Ấm Căn](/
 
 Trong tạng Pāḷi, MN109 có một "bản chị em" rất gần là **SN 22.82 (Puṇṇamasutta)** trong Tương Ưng Uẩn — gần như trùng từng câu, cũng mở ra trong đêm trăng rằm với chuỗi câu hỏi về năm thủ uẩn. Kinh kế tiếp, **MN110 (Tiểu kinh Mãn nguyệt / <span class="deva" lang="pi-Deva">चूळपुण्णमसुत्त</span> *Cūḷapuṇṇamasutta*)**, dùng lại chính khung cảnh đêm rằm nhưng bàn chuyện khác: phân biệt người bất chánh với người chân chánh. Cả hai bản này **chưa được đối chiếu từng câu trong phiên viết này**; nêu ra đây để người đọc tiện tra cứu thêm.
 
+- **Phân Tích Đạo:** [Pts 1.2 - Giảng Về Kiến](/blog/pts1-2-giang-ve-kien/): SuttaCentral ghi kinh này được nhắc đến trong phần giải thân kiến hai mươi biểu hiện.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [vô văn phàm phu / Đa văn Thánh đệ tử](/tra-cuu/puthujjana/)
