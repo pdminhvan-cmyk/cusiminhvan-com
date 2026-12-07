@@ -128,6 +128,8 @@ Bản Việt dùng trong bài là của [HT. Thích Tuệ Sỹ](/tra-cuu/thich-t
 
 - **Theo SuttaCentral:** MA118 tương đương AN6.43 ([suttacentral.net/an6.43](https://suttacentral.net/an6.43)); phần kệ tương đương Thag15.2 ([suttacentral.net/thag15.2](https://suttacentral.net/thag15.2)). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương.
 
+- **Trưởng Lão Tăng Kệ:** [Thag 15.2 - Tôn giả Udāyī](/blog/thag15-2-udayi/): bài kệ tán dương đức Phật là bậc Long Tượng, SuttaCentral ghi tương đương với kinh này.
+
 ## Tra cứu trong bài
 
 - **Khái niệm:** [Niết-bàn](/tra-cuu/niet-ban/) · [Chánh định](/tra-cuu/chanh-dinh/) · [Chánh niệm](/tra-cuu/chanh-niem/) · [Giải thoát](/tra-cuu/giai-thoat/)

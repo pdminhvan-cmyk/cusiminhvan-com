@@ -56,6 +56,7 @@ Câu kết nói phần thưởng: tỳ-kheo phòng hộ tất cả (<span class=
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Sa-môn 沙門品, b. 34.1 (T 0572a03-04; SC Verse 596), tương ứng phẩm Tỳ-kheo (Bhikkhuvagga). Bản Hán gói hai kệ Pāli vào một bài bốn câu, kể đủ mắt, tai, mũi, miệng, thân, ý.
 - **English:** *Dhammapada* 360-361, bản dịch Bhikkhu Sujato: *"Restraint of the eye is good; good is restraint of the ear; restraint of the nose is good; good is restraint of the tongue. / Restraint of the body is good; good is restraint of speech; restraint of mind is good; everywhere, restraint is good. The mendicant restrained everywhere is released from all suffering."*
+- **Trưởng Lão Tăng Kệ:** [Thag 16.2 - Tôn giả Pārāsariya](/blog/thag16-2-parasariya/): canh giữ các giác quan thì có lợi ích, không gây hại ai (liên tưởng của người biên soạn).
 
 ## Tra cứu trong bài
 

@@ -60,6 +60,7 @@ Ba bài kệ cùng một điệp khúc kết thúc: <span class="pali">esa maggo
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Đạo Hành 道行品, b. 28.21 (T 0569b22-24; SC Verse 488), tương ứng phẩm Đạo (Maggavagga). Bản Hán dùng "phi thân" 非身 (không phải thân/ngã) để dịch <span class="pali">anattā</span>, và nói "chúng hành" thay cho "tất cả pháp".
 - **English:** *Dhammapada* 279, bản dịch Bhikkhu Sujato: *"All things are not-self— when this is seen with wisdom, one grows disillusioned with suffering: this is the path to purity."*
+- **Trưởng Lão Tăng Kệ:** [Thag 15.1 - Tôn giả Aññā Koṇḍañña](/blog/thag15-1-annakondanna/): ba câu thấy bằng trí tuệ các hành vô thường, khổ, các pháp vô ngã, SuttaCentral ghi tương đương với Pháp Cú 277-279.
 
 ## Tra cứu trong bài
 

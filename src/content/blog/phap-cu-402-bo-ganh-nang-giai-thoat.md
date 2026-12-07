@@ -56,6 +56,7 @@ Bài kệ đi theo đúng trình tự: biết khổ, biết sự chấm dứt kh
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Phạm Chí 梵志品, b. 35.20 (T 0572c21-22; SC Verse 647), tương ứng phẩm Bà-la-môn (Brāhmaṇavagga). Bài Hán khớp theo nghĩa: biết rõ khổ, từ đó dứt tâm, đặt được gánh nặng xuống - tương ứng “giác khổ, diệt trừ khổ, bỏ gánh nặng”.
 - **English:** *Dhammapada* 402, bản dịch Bhikkhu Sujato: *"They understand for themselves the end of suffering in this life; with burden put down, detached: that’s who I declare a brahmin."*
+- **Trưởng Lão Tăng Kệ:** [Thag 16.1 - Tôn giả Adhimutta](/blog/thag16-1-adhimutta/): không sợ chết như người đặt gánh nặng xuống (liên tưởng của người biên soạn).
 
 ## Tra cứu trong bài
 

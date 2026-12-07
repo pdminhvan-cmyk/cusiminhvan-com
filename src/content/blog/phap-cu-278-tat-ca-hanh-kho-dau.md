@@ -60,6 +60,7 @@ Năm trăm vị tỳ-kheo trong truyện không thiếu cố gắng; điều cá
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Đạo Hành 道行品, b. 28.20 (T 0569b21-22; SC Verse 487), tương ứng phẩm Đạo (Maggavagga).
 - **English:** *Dhammapada* 278, bản dịch Bhikkhu Sujato: *"All conditions are suffering— when this is seen with wisdom, one grows disillusioned with suffering: this is the path to purity."*
+- **Trưởng Lão Tăng Kệ:** [Thag 15.1 - Tôn giả Aññā Koṇḍañña](/blog/thag15-1-annakondanna/): ba câu thấy bằng trí tuệ các hành vô thường, khổ, các pháp vô ngã, SuttaCentral ghi tương đương với Pháp Cú 277-279.
 
 ## Tra cứu trong bài
 
