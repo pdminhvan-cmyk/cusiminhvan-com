@@ -326,6 +326,8 @@ Về **SA785**: theo Anālayo, kinh Tạp A-hàm này cũng chia tám chi thành
 
 Hai bản giống nhau ở **xương sống**: chánh định định nghĩa bằng bảy chi tư trợ; chánh kiến đi hàng đầu với từng chi; bộ ba chánh kiến – chánh tinh tấn – chánh niệm; hữu học tám chi, A-la-hán mười chi; hai mươi thiện, hai mươi bất thiện; mười lời chỉ trích. Khác lớn nhất là **tầng siêu thế** chỉ có ở Pāḷi, và **năm định nghĩa chuẩn** của chánh tinh tấn, chánh niệm, chánh định, chánh giải thoát, chánh trí chỉ có ở Hán. Anālayo cho rằng phần định nghĩa thêm ở bản Hán cũng có thể là do người tụng bổ sung từ các định nghĩa chuẩn ở chỗ khác (vol. 2, tr. 661–662). Chi tiết bản Hán xem [MA189 - Kinh Thánh Đạo](https://cusiminhvan.com/blog/ma189-kinh-thanh-dao-thanh-dao-kinh/).
 
+- **Phân Tích Đạo:** [Pts 1.9 - Giảng Về Đạo](/blog/pts1-9-giang-ve-dao/): Phân Tích Đạo giải tám chi Thánh đạo ở bốn sát-na Đạo, mỗi chi vừa là đạo vừa là nhân (liên hệ theo đề tài).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Anāthapiṇḍika (Cấp Cô Độc)](/tra-cuu/anathapindika/)
