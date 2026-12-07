@@ -219,6 +219,8 @@ Theo danh mục tương đương của SuttaCentral, Tiểu Kinh Māluṅkya có
 
 - **Trưởng Lão Tăng Kệ:** [Thag 6.5 - Tôn giả Māluṅkyaputta](/blog/thag6-5-malunkyaputta/): sáu câu kệ của chính Tôn giả về đào gốc tham ái và nhổ mũi tên của mình.
 
+- **Phân Tích Đạo:** [Pts 1.1 phần 3 - Giảng Về Trí](/blog/pts1-1c-giang-ve-tri-phan-3/): trí của Như Lai về thiên kiến của chúng sanh kê các quan điểm thế giới thường hay vô thường, hữu biên hay vô biên (liên hệ theo đề tài).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Māluṅkyaputta](/tra-cuu/malunkyaputta/) · [Đức Phật](/tra-cuu/duc-phat/) · [Như Lai (tathāgata)](/tra-cuu/nhu-lai/) · [Anāthapiṇḍika (Cấp Cô Độc)](/tra-cuu/anathapindika/)

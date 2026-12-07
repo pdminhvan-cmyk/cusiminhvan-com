@@ -86,6 +86,8 @@ Khung số đếm giúp người mới học dễ nhớ: mỗi con số gắn v�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Phân Tích Đạo:** [Pts 1.1 phần 1 - Giảng Về Trí](/blog/pts1-1a-giang-ve-tri-phan-1/): trí do nghe Pháp mở đầu bằng câu một pháp cần được biết rõ là tất cả chúng sanh được tồn tại nhờ vật thực, trùng câu hỏi đầu của bài này.
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tứ thực](/tra-cuu/tu-thuc/) · [Danh sắc](/tra-cuu/danh-sac/) · [Thọ](/tra-cuu/tho-vedana/) · [Ngũ uẩn](/tra-cuu/ngu-uan/) · [Lục căn](/tra-cuu/luc-can/) · [Thất giác chi](/tra-cuu/that-giac-chi/) · [Bát chánh đạo](/tra-cuu/bat-chanh-dao/) · [A-la-hán](/tra-cuu/a-la-han/) · [Sa-di](/tra-cuu/sa-di/)

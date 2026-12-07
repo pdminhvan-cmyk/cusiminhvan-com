@@ -296,6 +296,8 @@ Theo danh mục kinh tương đương của SuttaCentral, MN6 có một bản **
 
 Về **Chú giải**: bài có dẫn một số điểm từ Chú giải Trung Bộ (Papañcasūdanī, bản Việt vietheravada.net, phần MN6 tr. 166–185 theo số trang in của bản sách) — chủ yếu ở các mục giải nghĩa thuật ngữ, con số kiết sử, và mẩu chuyện Trưởng lão Mahādatta. Các trích dẫn đều ghi rõ "theo Chú giải" và không trộn vào khối Chánh tạng.
 
+- **Phân Tích Đạo:** [Pts 1.1 phần 2 - Giảng Về Trí](/blog/pts1-1b-giang-ve-tri-phan-2/): sáu thắng trí (trí 50-55) giải bằng công thức thần thông quen thuộc của các kinh (liên hệ theo đề tài).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
