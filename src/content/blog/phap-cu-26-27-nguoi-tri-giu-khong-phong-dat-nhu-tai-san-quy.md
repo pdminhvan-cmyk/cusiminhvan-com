@@ -63,6 +63,7 @@ Lễ hội trong tích truyện chính là "phép thử" cho lời kệ. Bảy n
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 10 **Phóng Dật** <span class="han">放逸品</span>. Dhp 26 đối ứng câu <span class="han">愚人意難解，貪亂好諍訟，上智常重慎，護斯為寶尊</span> (T 0562c03-04, SC Verse 174); Dhp 27 đối ứng câu <span class="han">莫貪、莫好諍、亦莫嗜欲樂，思心不放逸，可以獲大安</span> (T 0562c05-06, SC Verse 175). Bản Hán diễn ý khá sát, giữ nguyên hình ảnh "giữ như của báu" (護斯為寶尊).
 - **English:** *Dhammapada* 26-27, bản dịch Bhikkhu Sujato: *"Fools, feeble-minded, pursue negligence, while the astute protect diligence like the greatest wealth. Don't pursue negligence or delight in sensual intimacy. For if you meditate diligently you'll attain abundant happiness."*
+- **Trưởng Lão Tăng Kệ:** [Thag 16.8 - Tôn giả Aṅgulimāla](/blog/thag16-8-angulimala/): câu mười tám, mười chín, người trí giữ không phóng dật như tài sản quý, SuttaCentral ghi tương đương.
 
 ## Tra cứu trong bài
 

@@ -269,6 +269,8 @@ Một lưu ý về **tên người hỏi**: bản Pāḷi ghi vị Tỷ-kheo đ�
 
 - **Trưởng Lão Tăng Kệ:** [Thag 6.10 - Tôn giả Sumana](/blog/thag6-10-sumana/): lời kệ của vị sa-di đệ tử Tôn giả Anuruddha, được đức Phật khen là được huấn luyện bởi vị đã xong phận sự.
 
+- **Trưởng Lão Tăng Kệ:** [Thag 16.9 - Tôn giả Anuruddha](/blog/thag16-9-anuruddha/): lời kệ của chính Tôn giả Anuruddha về đời xuất gia, Thiên nhãn và lúc đức Phật viên tịch.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Tôn giả A-na-luật (Anuruddha)](/tra-cuu/anuruddha/) · [Thợ mộc Pañcakaṅga](/tra-cuu/pancakanga/) · [Đức Phật](/tra-cuu/duc-phat/)

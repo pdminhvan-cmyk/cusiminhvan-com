@@ -81,6 +81,8 @@ An lạc mà Tôn giả nói không phải là thú vui, mà là không còn s�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 16.7 - Tôn giả Bhaddiya](/blog/thag16-7-bhaddiya/): lời kệ của chính Tôn giả về thời làm vua sống trong sợ hãi giữa thành cao và lễ phong vương thứ nhì với bình bát đất.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Tôn giả Bhaddiya
