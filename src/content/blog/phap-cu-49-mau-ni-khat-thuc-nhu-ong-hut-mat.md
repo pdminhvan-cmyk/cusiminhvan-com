@@ -60,6 +60,7 @@ Bản Việt của Hòa thượng Thích Minh Châu dùng chữ "che chở hoa, 
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 12 **Hoa Hương** <span class="han">華香品</span>, câu <span class="han">如蜂集華，不嬈色香，但取味去，仁入聚然</span> (T 0563b02, SuttaCentral xếp là Verse 207). Ý khớp với Pāḷi: ong lấy vị rồi đi, không hại sắc hương; bậc "nhân" (hiền trí) vào làng cũng vậy.
 - **English:** *Dhammapada* 49, bản dịch Bhikkhu Sujato: *"A bee takes the nectar and moves on, doing no damage to the flower's beauty and fragrance; and that's how a sage should walk in the village."*
+- **Trưởng Lão Tăng Kệ:** [Thag 10.6 - Tôn giả Upasena](/blog/thag10-6-upasena/): mười câu kệ về nếp sống vị tỳ khưu, khất thực tuần tự, ít muốn, biết đủ (liên tưởng của người biên soạn).
 
 ## Tra cứu trong bài
 
