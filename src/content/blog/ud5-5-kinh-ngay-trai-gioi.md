@@ -119,6 +119,8 @@ Kinh cho thấy [giới](/tra-cuu/tam-hoc/) là nền của đời sống [Tăng
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 6.13 - Tôn giả Sirimaṇḍa](/blog/thag6-13-sirimanda/): câu kệ đầu về mái che và nước mưa trùng với câu kệ của kinh này, mở đầu lời nhắc về già, bệnh, chết và không xao lãng.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Ānanda](/tra-cuu/ananda/) · [Tôn giả Mahāmoggallāna](/tra-cuu/moggallana/) · [Visākhā](/tra-cuu/visakha/)
