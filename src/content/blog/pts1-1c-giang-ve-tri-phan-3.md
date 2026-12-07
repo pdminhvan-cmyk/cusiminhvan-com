@@ -24,7 +24,7 @@ draft: false
 
 ## Mục lục Phân Tích Đạo trên site
 
-- **1. Đại Phẩm (<span class="pali">Mahā&shy;vagga</span>):** [Pts 1.0 - Tiêu Đề](/blog/pts1-0-tieu-de-matika/) · [Pts 1.1 (phần 1) - Giảng Về Trí (phần 1: trí 1-14)](/blog/pts1-1a-giang-ve-tri-phan-1/) · [Pts 1.1 (phần 2) - Giảng Về Trí (phần 2: trí 15-55)](/blog/pts1-1b-giang-ve-tri-phan-2/) · **Pts 1.1 (phần 3) - Giảng Về Trí (phần 3: trí 56-73)** · 9 chuyên luận còn lại (sắp đăng).
+- **1. Đại Phẩm (<span class="pali">Mahā&shy;vagga</span>):** [Pts 1.0 - Tiêu Đề](/blog/pts1-0-tieu-de-matika/) · [Pts 1.1 (phần 1) - Giảng Về Trí (phần 1: trí 1-14)](/blog/pts1-1a-giang-ve-tri-phan-1/) · [Pts 1.1 (phần 2) - Giảng Về Trí (phần 2: trí 15-55)](/blog/pts1-1b-giang-ve-tri-phan-2/) · **Pts 1.1 (phần 3) - Giảng Về Trí (phần 3: trí 56-73)** · [Pts 1.2 - Giảng Về Kiến](/blog/pts1-2-giang-ve-kien/) · [Pts 1.3 - Giảng Về Niệm Hơi Thở Vào Hơi Thở Ra](/blog/pts1-3-giang-ve-niem-hoi-tho/) · [Pts 1.4 - Giảng Về Quyền](/blog/pts1-4-giang-ve-quyen/) · [Pts 1.5 - Giảng Về Giải Thoát](/blog/pts1-5-giang-ve-giai-thoat/) · 5 chuyên luận còn lại (sắp đăng).
 - **2. Phẩm Kết Hợp Chung (<span class="pali">Yuganaddha&shy;vagga</span>):** 10 chuyên luận còn lại (sắp đăng).
 - **3. Phẩm Tuệ (<span class="pali">Paññā&shy;vagga</span>):** 10 chuyên luận còn lại (sắp đăng).
 

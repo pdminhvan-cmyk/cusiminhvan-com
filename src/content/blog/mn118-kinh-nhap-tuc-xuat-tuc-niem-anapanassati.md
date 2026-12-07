@@ -367,6 +367,7 @@ Cuối cùng, công thức "liên hệ viễn ly, ly tham, đoạn diệt, hư�
 - **Hán tạng:** Bản Tạp A-hàm tương đương — [SA803 - Kinh An-na-ban-na Niệm](/blog/sa803-kinh-an-na-ban-na-niem/), thuộc nhóm An-na-ban-na niệm tương ưng (Hán Taishō T2 no.99). SA803 chép đúng **mười sáu bước** niệm hơi thở (sau phần đoạn năm triền cái) nhưng là **bản ngắn**: không có hội chúng đêm Tự tứ lẫn phần khai triển bốn niệm xứ – bảy giác chi của bài này. Theo danh mục SuttaCentral, đây là tương đương (type "full") ở phần mười sáu bước (*mn118:16.1* trở đi).
 - **Pāḷi (cùng công thức):** Mười sáu bước và lược đồ này còn xuất hiện ở [MN62 — Đại Kinh Giáo Giới La-hầu-la](/blog/mn62-dai-kinh-giao-gioi-la-hau-la-maharahulovada/) (phần niệm hơi thở) và được khai triển rộng trong Tương Ưng Niệm Hơi Thở (SN 54, Ānāpānasaṁyutta) — **chưa đối chiếu** từng bài.
 - **English:** *Mindfulness of Breathing* (Bhikkhu Sujato).
+- **Phân Tích Đạo:** [Pts 1.3 - Giảng Về Niệm Hơi Thở Vào Hơi Thở Ra](/blog/pts1-3-giang-ve-niem-hoi-tho/): Phân Tích Đạo giảng từng chữ công thức 16 bước của kinh này, kèm ví dụ người cưa cây.
 
 ## Tra cứu trong bài
 

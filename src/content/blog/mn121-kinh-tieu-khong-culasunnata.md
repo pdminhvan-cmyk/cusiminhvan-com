@@ -166,6 +166,7 @@ Thứ ba, trình tự các chặng không tùy tiện. Theo Chú giải, sở d�
 - **Hán tạng:** Bản tương đương đầy đủ trong Trung A-hàm là [MA190 - Kinh Tiểu Không](/blog/ma190-kinh-tieu-khong-tieu-khong-kinh/) (<span class="han">小空經</span>). Hai bản cùng bối cảnh (Tôn giả A-nan thưa hỏi tại giảng đường Lộc Mẫu, Xá-vệ), cùng ẩn dụ "trống cái không có, còn cái đang có" và tấm da bò căng trăm đinh. Khác chính yếu: bản Hán **chỉ sáu chặng quán tưởng** — đi từ Vô sở hữu xứ thẳng sang Vô tướng tâm định, **không có Phi tưởng phi phi tưởng xứ**; và phần kết nói "các Đức Như Lai, Đẳng Chánh Giác" ba thời thay vì "Sa-môn, Bà-la-môn". Bảng đối chiếu từng điểm xem trong bài MA190.
 - **Trong nội bộ Trung Bộ:** MN121 đi liền trước [MN122 — Đại Kinh Không (<span class="deva" lang="pi-Deva">महासुञ्ञत</span> *Mahāsuññata*)](https://suttacentral.net/mn122), bài khai triển rộng hơn về hạnh sống "Không". Bốn tâm giải thoát — vô lượng, vô sở hữu, **không** (<span class="deva" lang="pi-Deva">सुञ्ञता</span> *suññatā*), vô tướng — được bàn trong [MN43 — Đại Kinh Phương Quảng](/blog/mn43-dai-kinh-phuong-quang-mahavedalla/).
 - **English:** *The Shorter Discourse on Emptiness* (Bhikkhu Sujato).
+- **Phân Tích Đạo:** [Pts 1.5 - Giảng Về Giải Thoát](/blog/pts1-5-giang-ve-giai-thoat/): không tánh giải thoát, vô tướng giải thoát, vô nguyện giải thoát (liên hệ theo đề tài).
 
 ## Tra cứu trong bài
 

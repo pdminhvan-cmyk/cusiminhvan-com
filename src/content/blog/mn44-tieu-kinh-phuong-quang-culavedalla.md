@@ -269,6 +269,8 @@ Phần **lõi giáo lý** (tự thân = năm thủ uẩn, hai mươi thân kiế
 
 - **Phân Tích Đạo:** [Pts 1.1 phần 2 - Giảng Về Trí](/blog/pts1-1b-giang-ve-tri-phan-2/): trí 34 về sự chứng đạt thiền diệt, đòi hỏi hai lực chỉ tịnh và minh sát (liên hệ theo đề tài).
 
+- **Phân Tích Đạo:** [Pts 1.2 - Giảng Về Kiến](/blog/pts1-2-giang-ve-kien/): SuttaCentral ghi kinh này được nhắc đến trong phần giải thân kiến hai mươi biểu hiện.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Visākha (cư sĩ)](/tra-cuu/visakha/) · [Dhammadinnā (ni sư)](/tra-cuu/dhammadinna/) · [Vua Bimbisāra](/tra-cuu/bimbisara/)
