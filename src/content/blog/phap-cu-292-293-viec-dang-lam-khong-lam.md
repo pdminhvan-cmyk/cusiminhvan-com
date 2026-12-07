@@ -52,6 +52,7 @@ Bức thứ hai: người khéo nỗ lực, thường trú niệm nơi thân (<s
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - đối chiếu Hán: (đang bổ sung). Phẩm Quảng Diễn 廣衍品 không có câu khớp rõ với Dhp 292-293; chưa xác định nên không suy đoán.
 - **English:** *Dhammapada* 292-293, bản dịch Bhikkhu Sujato: *"They dump what should be done, and do what should not be done. For the insolent and the negligent, their defilements only grow. / Those that have properly undertaken constant mindfulness of the body, don’t cultivate what should not be done, but always do what should be done. Mindful and aware, their defilements come to an end."*
+- **Trưởng Lão Tăng Kệ:** [Thag 13.1 - Tôn giả Soṇa Koḷivisa](/blog/thag13-1-sona/): hai câu về kẻ bỏ việc cần làm và vị có niệm thân, SuttaCentral ghi tương đương với nhóm Pháp Cú 290-305.
 
 ## Tra cứu trong bài
 

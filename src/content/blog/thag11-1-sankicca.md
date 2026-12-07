@@ -35,9 +35,9 @@ draft: false
 - **Nhóm Chín (<span class="pali">Navaka&shy;nipāta</span>), 1 vị:** [Thag 9.1 - Bhūta](/blog/thag9-1-bhuta/).
 - **Nhóm Mười (<span class="pali">Dasaka&shy;nipāta</span>), 7 vị:** [Thag 10.1 - Kāḷudāyī](/blog/thag10-1-kaludayi/) · [Thag 10.2 - Ekavihāriya](/blog/thag10-2-ekavihariya/) · [Thag 10.3 - Mahākappina](/blog/thag10-3-mahakappina/) · [Thag 10.4 - Cūḷapanthaka](/blog/thag10-4-culapanthaka/) · [Thag 10.5 - Kappa](/blog/thag10-5-kappa/) · [Thag 10.6 - Upasena](/blog/thag10-6-upasena/) · [Thag 10.7 - Gotama](/blog/thag10-7-gotama/).
 - **Nhóm Mười Một (<span class="pali">Ekādasaka&shy;nipāta</span>), 1 vị:** **Thag 11.1 - Saṅkicca**.
-- **Nhóm Mười Hai (<span class="pali">Dvādasaka&shy;nipāta</span>), 2 vị:** [Thag 12.1 - Sīlava](/blog/thag12-1-silava/) · Thag 12.2 (sắp đăng).
-- **Nhóm Mười Ba (<span class="pali">Terasa&shy;nipāta</span>), 1 vị:** Thag 13.1: sắp đăng.
-- **Nhóm Mười Bốn (<span class="pali">Cuddasaka&shy;nipāta</span>), 2 vị:** Thag 14.1-14.2: sắp đăng.
+- **Nhóm Mười Hai (<span class="pali">Dvādasaka&shy;nipāta</span>), 2 vị:** [Thag 12.1 - Sīlava](/blog/thag12-1-silava/) · [Thag 12.2 - Sunīta](/blog/thag12-2-sunita/).
+- **Nhóm Mười Ba (<span class="pali">Terasa&shy;nipāta</span>), 1 vị:** [Thag 13.1 - Soṇa Koḷivisa](/blog/thag13-1-sona/).
+- **Nhóm Mười Bốn (<span class="pali">Cuddasaka&shy;nipāta</span>), 2 vị:** [Thag 14.1 - Khadiravaniya Revata](/blog/thag14-1-khadiravaniya-revata/) · [Thag 14.2 - Godatta](/blog/thag14-2-godatta/).
 - **Nhóm Mười Sáu (<span class="pali">Soḷasaka&shy;nipāta</span>), 2 vị:** Thag 15.1-15.2: sắp đăng.
 - **Nhóm Hai Mươi (<span class="pali">Vīsati&shy;nipāta</span>), 10 vị:** Thag 16.1-16.10: sắp đăng.
 - **Nhóm Ba Mươi (<span class="pali">Tiṁsa&shy;nipāta</span>), 3 vị:** Thag 17.1-17.3: sắp đăng.
