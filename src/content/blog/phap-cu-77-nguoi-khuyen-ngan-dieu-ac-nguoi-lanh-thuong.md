@@ -61,6 +61,7 @@ Hai vế sau mới là chỗ sắc bén. Đức Phật không hứa rằng ngư�
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm Minh Triết <span class="han">明哲品</span> (phẩm thứ 14). SuttaCentral hiện **không ghi nhận kệ Hán tương ứng trực tiếp** cho Dhp 77 (tra `api/parallels/dhp77` trả về rỗng), nên phần Hán xin để **đang bổ sung** thay vì gán một câu không khớp — bản 法句經 là một truyền bản khác, sắp xếp và gom kệ không trùng khít với bản Pāḷi.
 - **English:** *Dhammapada* 77, bản dịch Bhikkhu Sujato: *"Advise and instruct; curb wickedness: for you shall be loved by the good, and disliked by the bad."*
+- **Trưởng Lão Tăng Kệ:** [Thag 17.2 - Tôn giả Sāriputta](/blog/thag17-2-sariputta/): câu mười bốn, người giáo giới được người tốt thương mến, SuttaCentral ghi tương đương.
 
 ## Tra cứu trong bài
 

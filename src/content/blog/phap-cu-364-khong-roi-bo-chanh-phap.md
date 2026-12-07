@@ -56,6 +56,7 @@ Câu kết nói kết quả: người như vậy không rời bỏ chánh pháp 
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Sa-môn 沙門品, b. 34.4 (T 0572a07-08; SC Verse 599), tương ứng phẩm Tỳ-kheo (Bhikkhuvagga).
 - **English:** *Dhammapada* 364, bản dịch Bhikkhu Sujato: *"Delighting in the teaching, enjoying the teaching, contemplating the teaching, a mendicant who recollects the teaching doesn’t fall away from the true teaching."*
+- **Trưởng Lão Tăng Kệ:** [Thag 17.3 - Tôn giả Ānanda](/blog/thag17-3-ananda/): câu hai mươi mốt, vị tỳ khưu ưa thích Giáo Pháp không rời bỏ Chánh Pháp, SuttaCentral ghi tương đương.
 - **Phật Thuyết Như Vậy:** [Iti 86 - Kinh Tùy Pháp](/blog/iti86-kinh-tuy-phap/): bài kệ đầu của Iti 86 tương đương kệ này.
 
 ## Tra cứu trong bài

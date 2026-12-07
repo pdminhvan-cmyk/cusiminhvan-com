@@ -73,6 +73,8 @@ Tôn giả Mahākassapa là bậc đệ nhất hạnh đầu-đà; bài này cho
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 18.1 - Tôn giả Mahākassapa](/blog/thag18-1-mahakassapa/): lời kệ của chính Tôn giả, từ vắt cơm của người cùi đến những tảng núi đá nơi Ngài tham thiền.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Tôn giả Mahākassapa

@@ -61,6 +61,7 @@ Chính Trưởng lão Lāḷudāyī là phép thử cho câu kệ. Ông học b�
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 19 **Lão Hao** <span class="han">老耗品</span>, câu <span class="han">人之無聞，老若特牛，但長肌肥，無有福慧</span> (T 0565c06, SuttaCentral xếp là Verse 324). Bản Hán dùng "da thịt béo mập" <span class="han">肌肥</span> cho <span class="pali">maṁsa</span> và cặp "phúc tuệ" <span class="han">福慧</span> cho <span class="pali">paññā</span>; nghĩa vẫn thống nhất với Pāḷi.
 - **English:** *Dhammapada* 152, bản dịch Bhikkhu Sujato: *"A person of little learning ages like an ox — their flesh grows, but not their wisdom."*
+- **Trưởng Lão Tăng Kệ:** [Thag 17.3 - Tôn giả Ānanda](/blog/thag17-3-ananda/): câu mười bốn, người ít học như con bò đực già, trong lời kệ của vị thị giả nghe nhiều.
 
 ## Tra cứu trong bài
 

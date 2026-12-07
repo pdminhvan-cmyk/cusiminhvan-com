@@ -90,6 +90,8 @@ Kinh đặt tàm quý làm nền của mọi trật tự luân lý: không phả
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 18.1 - Tôn giả Mahākassapa](/blog/thag18-1-mahakassapa/): câu hai mươi chín, vị có hổ thẹn và ghê sợ tội lỗi thì tái sanh đã cạn, SuttaCentral ghi tương đương.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
