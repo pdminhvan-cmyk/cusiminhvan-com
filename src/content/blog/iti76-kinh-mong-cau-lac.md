@@ -90,6 +90,8 @@ Giữ giới đem lại được khen, có của và đời sau an vui. Nhưng b
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 12.1 - Tôn giả Sīlava](/blog/thag12-1-silava/): người trí giữ giới khi mong ba điều hạnh phúc (khen ngợi, tài sản, cõi trời), SuttaCentral ghi tương đương với kinh này.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)

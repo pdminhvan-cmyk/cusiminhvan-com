@@ -61,6 +61,7 @@ Kệ 185 cụ thể hoá nếp sống đó thành một chuỗi hành vi có th�
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 22 **Thuật Phật** <span class="han">述佛品</span>. Kệ 184 đối ứng câu <span class="han">觀行忍第一，佛說泥洹最，捨罪作沙門，無嬈害於彼</span> (SC Verse 367); kệ 185 đối ứng <span class="han">不嬈亦不惱，如戒一切持，少食捨身貪，有行幽隱處，意諦以有黠，是能奉佛教</span> (SC Verse 368), T 0567a26-b01.
 - **English:** *Dhammapada* 184-185, bản dịch Bhikkhu Sujato: *"Patient acceptance is the ultimate fervor. Extinguishment is the ultimate, say the Buddhas…"* và *"Not speaking ill nor doing harm; restraint in the monastic code… this is the instruction of the Buddhas."*
+- **Trưởng Lão Tăng Kệ:** [Thag 10.7 - Tôn giả Gotama](/blog/thag10-7-gotama/): những điều thích hợp với vị Sa-môn, từ bạn lành, giới hạnh đến các pháp giác ngộ (liên tưởng của người biên soạn).
 - **Phật Tự Thuyết:** [Ud 4.6 - Kinh Piṇḍola](/blog/ud4-6-kinh-pindola/): bài kệ Pháp Cú 185 được Đức Phật nói khi thấy Tôn giả Piṇḍola Bhāradvāja ngồi thiền ở Jetavana (Pāli: https://suttacentral.net/ud4.6).
 
 ## Liên hệ

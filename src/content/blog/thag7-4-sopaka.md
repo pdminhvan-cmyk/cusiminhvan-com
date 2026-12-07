@@ -33,9 +33,9 @@ draft: false
 - **Nhóm Bảy (<span class="pali">Sattaka&shy;nipāta</span>), 5 vị:** [Thag 7.1 - Sundarasamudda](/blog/thag7-1-sundarasamudda/) · [Thag 7.2 - Lakuṇṭakabhaddiya](/blog/thag7-2-lakuntakabhaddiya/) · [Thag 7.3 - Bhadda](/blog/thag7-3-bhadda/) · **Thag 7.4 - Sopāka** · [Thag 7.5 - Sarabhaṅga](/blog/thag7-5-sarabhanga/).
 - **Nhóm Tám (<span class="pali">Aṭṭhaka&shy;nipāta</span>), 3 vị:** [Thag 8.1 - Mahākaccāyana](/blog/thag8-1-mahakaccayana/) · [Thag 8.2 - Sirimitta](/blog/thag8-2-sirimitta/) · [Thag 8.3 - Mahāpanthaka](/blog/thag8-3-mahapanthaka/).
 - **Nhóm Chín (<span class="pali">Navaka&shy;nipāta</span>), 1 vị:** [Thag 9.1 - Bhūta](/blog/thag9-1-bhuta/).
-- **Nhóm Mười (<span class="pali">Dasaka&shy;nipāta</span>), 7 vị:** [Thag 10.1 - Kāḷudāyī](/blog/thag10-1-kaludayi/) · [Thag 10.2 - Ekavihāriya](/blog/thag10-2-ekavihariya/) · [Thag 10.3 - Mahākappina](/blog/thag10-3-mahakappina/) · [Thag 10.4 - Cūḷapanthaka](/blog/thag10-4-culapanthaka/) · [Thag 10.5 - Kappa](/blog/thag10-5-kappa/) · Thag 10.6-10.7 (sắp đăng).
-- **Nhóm Mười Một (<span class="pali">Ekādasaka&shy;nipāta</span>), 1 vị:** Thag 11.1: sắp đăng.
-- **Nhóm Mười Hai (<span class="pali">Dvādasaka&shy;nipāta</span>), 2 vị:** Thag 12.1-12.2: sắp đăng.
+- **Nhóm Mười (<span class="pali">Dasaka&shy;nipāta</span>), 7 vị:** [Thag 10.1 - Kāḷudāyī](/blog/thag10-1-kaludayi/) · [Thag 10.2 - Ekavihāriya](/blog/thag10-2-ekavihariya/) · [Thag 10.3 - Mahākappina](/blog/thag10-3-mahakappina/) · [Thag 10.4 - Cūḷapanthaka](/blog/thag10-4-culapanthaka/) · [Thag 10.5 - Kappa](/blog/thag10-5-kappa/) · [Thag 10.6 - Upasena](/blog/thag10-6-upasena/) · [Thag 10.7 - Gotama](/blog/thag10-7-gotama/).
+- **Nhóm Mười Một (<span class="pali">Ekādasaka&shy;nipāta</span>), 1 vị:** [Thag 11.1 - Saṅkicca](/blog/thag11-1-sankicca/).
+- **Nhóm Mười Hai (<span class="pali">Dvādasaka&shy;nipāta</span>), 2 vị:** [Thag 12.1 - Sīlava](/blog/thag12-1-silava/) · Thag 12.2 (sắp đăng).
 - **Nhóm Mười Ba (<span class="pali">Terasa&shy;nipāta</span>), 1 vị:** Thag 13.1: sắp đăng.
 - **Nhóm Mười Bốn (<span class="pali">Cuddasaka&shy;nipāta</span>), 2 vị:** Thag 14.1-14.2: sắp đăng.
 - **Nhóm Mười Sáu (<span class="pali">Soḷasaka&shy;nipāta</span>), 2 vị:** Thag 15.1-15.2: sắp đăng.
