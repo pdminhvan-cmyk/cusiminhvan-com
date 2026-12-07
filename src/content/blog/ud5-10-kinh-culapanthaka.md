@@ -80,6 +80,8 @@ Bài kệ đặt [chánh niệm](/tra-cuu/chanh-niem/) vào mọi oai nghi, đú
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 8.3 - Tôn giả Mahāpanthaka](/blog/thag8-3-mahapanthaka/): lời kệ của người anh Tôn giả Cūḷapanthaka (theo chú giải), nguyện không ngồi xuống khi mũi tên tham ái chưa được nhổ.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Tôn giả Cūḷapanthaka
