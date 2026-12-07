@@ -1,0 +1,105 @@
+---
+title: "Thag 7.3 - Tôn giả Bhadda, Nhóm Bảy (Trưởng Lão Tăng Kệ)"
+seoTitle: "Thag 7.3 - Tôn giả Bhadda: Thọ Cụ Túc Năm Bảy Tuổi"
+description: "Trưởng Lão Tăng Kệ 7.3: Tôn giả Bhadda, con một được cha mẹ dâng lên đức Phật, xuất gia và giải thoát trước khi mặt trời lặn, thọ cụ túc lúc bảy tuổi."
+pubDate: 2028-01-23T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo", "truong-lao-tang-ke", "theragatha", "pali-tang", "a-la-han"]
+work: "Theragāthā (Trưởng Lão Tăng Kệ), Tiểu Bộ - Sattakanipāta"
+heroImage: "/images/posts/thag7-3-bhadda-hero-v1.webp"
+heroAlt: "Một vị tỳ-khưu trẻ đứng chắp tay trước đức Phật ngồi trên tòa sen dưới gốc cây, tranh màu nâu sepia"
+faq:
+  - { q: "Vì sao cha mẹ Tôn giả Bhadda dâng con lên đức Phật?", a: "Theo bài kệ, Ngài là con một, có được nhờ nhiều sự thực hành và cầu khấn; vì thương con và mong điều lợi ích, cha mẹ dâng con làm người phục vụ đấng Chiến Thắng." }
+  - { q: "Đức Phật dặn Tôn giả Ānanda điều gì?", a: "Ngài bảo Tôn giả Ānanda mau cho đứa bé xuất gia, vì trẻ này sẽ là thuần chủng." }
+  - { q: "Tôn giả Bhadda thọ cụ túc như thế nào?", a: "Sau khi xuất khỏi thiền tịnh, đức Thế Tôn gọi: Này Bhadda, hãy đến; đó là sự tu lên bậc trên của Ngài, khi mới bảy tuổi." }
+  - { q: "Thag 7.3 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag7.3/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag7.3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** Tôn giả Bhadda là con một, sanh ra nhờ cha mẹ cầu khấn. Vì thương con, cha mẹ dâng Ngài lên đức Phật. Đức Phật bảo Tôn giả Ānanda cho xuất gia; trước khi mặt trời lặn tâm Ngài đã giải thoát, và lời gọi hãy đến là lễ thọ cụ túc lúc bảy tuổi.
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương cho Thag 7.3. Một vị khác cũng đắc quả từ tuổi nhỏ là [Thag 6.10, Tôn giả Sumana](/blog/thag6-10-sumana/), sa-di bảy tuổi.
+
+## Mục lục Trưởng Lão Tăng Kệ trên site
+
+- **Nhóm Một (<span class="pali">Ekaka&shy;nipāta</span>), 120 vị:** [Thag 1.1-1.10 - Phẩm Thứ Nhất (Subhūti)](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/) · [Thag 1.11-1.20 - Phẩm Thứ Hai (Cūḷavaccha)](/blog/thag1-11-20-nhom-mot-pham-thu-hai/) · [Thag 1.21-1.30 - Phẩm Thứ Ba (Nigrodha)](/blog/thag1-21-30-nhom-mot-pham-thu-ba/) · [Thag 1.31-1.40 - Phẩm Thứ Tư (Gabbharatīriya)](/blog/thag1-31-40-nhom-mot-pham-thu-tu/) · [Thag 1.41-1.50 - Phẩm Thứ Năm (Sirivaḍḍha)](/blog/thag1-41-50-nhom-mot-pham-thu-nam/) · [Thag 1.51-1.60 - Phẩm Thứ Sáu (Godhika)](/blog/thag1-51-60-nhom-mot-pham-thu-sau/) · [Thag 1.61-1.70 - Phẩm Thứ Bảy (Vappa)](/blog/thag1-61-70-nhom-mot-pham-thu-bay/) · [Thag 1.71-1.80 - Phẩm Thứ Tám (Vacchapāla)](/blog/thag1-71-80-nhom-mot-pham-thu-tam/) · [Thag 1.81-1.90 - Phẩm Thứ Chín (Samitigutta)](/blog/thag1-81-90-nhom-mot-pham-thu-chin/) · [Thag 1.91-1.100 - Phẩm Thứ Mười (Paripuṇṇaka)](/blog/thag1-91-100-nhom-mot-pham-thu-muoi/) · [Thag 1.101-1.110 - Phẩm Thứ Mười Một (Belaṭṭhānika)](/blog/thag1-101-110-nhom-mot-pham-thu-muoi-mot/) · [Thag 1.111-1.120 - Phẩm Thứ Mười Hai (Jenta)](/blog/thag1-111-120-nhom-mot-pham-thu-muoi-hai/).
+- **Nhóm Hai (<span class="pali">Duka&shy;nipāta</span>), 49 vị:** [Thag 2.1-2.10 - Nhóm Hai, Phẩm Thứ Nhất (Uttara)](/blog/thag2-1-10-nhom-hai-pham-thu-nhat/) · [Thag 2.11-2.20 - Nhóm Hai, Phẩm Thứ Hai (Mahācunda)](/blog/thag2-11-20-nhom-hai-pham-thu-hai/) · [Thag 2.21-2.30 - Nhóm Hai, Phẩm Thứ Ba (Uttara)](/blog/thag2-21-30-nhom-hai-pham-thu-ba/) · [Thag 2.31-2.40 - Nhóm Hai, Phẩm Thứ Tư (Migasira)](/blog/thag2-31-40-nhom-hai-pham-thu-tu/) · [Thag 2.41-2.49 - Nhóm Hai, Phẩm Thứ Năm (Kumārakassapa)](/blog/thag2-41-49-nhom-hai-pham-thu-nam/).
+- **Nhóm Ba (<span class="pali">Tika&shy;nipāta</span>), 16 vị:** [Thag 3.1-3.16 - Nhóm Ba (Aṅgaṇikabhāradvāja)](/blog/thag3-1-16-nhom-ba/).
+- **Nhóm Bốn (<span class="pali">Catukka&shy;nipāta</span>), 12 vị:** [Thag 4.1-4.12 - Nhóm Bốn (Nāgasamāla)](/blog/thag4-1-12-nhom-bon/).
+- **Nhóm Năm (<span class="pali">Pañcaka&shy;nipāta</span>), 12 vị:** [Thag 5.1-5.12 - Nhóm Năm (Rājadatta)](/blog/thag5-1-12-nhom-nam/).
+- **Nhóm Sáu (<span class="pali">Chakka&shy;nipāta</span>), 14 vị:** [Thag 6.1 - Uruvelakassapa](/blog/thag6-1-uruvelakassapa/) · [Thag 6.2 - Tekicchakāni](/blog/thag6-2-tekicchakani/) · [Thag 6.3 - Mahānāga](/blog/thag6-3-mahanaga/) · [Thag 6.4 - Kulla](/blog/thag6-4-kulla/) · [Thag 6.5 - Māluṅkyaputta](/blog/thag6-5-malunkyaputta/) · [Thag 6.6 - Sappadāsa](/blog/thag6-6-sappadasa/) · [Thag 6.7 - Kātiyāna](/blog/thag6-7-katiyana/) · [Thag 6.8 - Migajāla](/blog/thag6-8-migajala/) · [Thag 6.9 - Jenta](/blog/thag6-9-jenta/) · [Thag 6.10 - Sumana](/blog/thag6-10-sumana/) · [Thag 6.11 - Nhātakamuni](/blog/thag6-11-nhatakamuni/) · [Thag 6.12 - Brahmadatta](/blog/thag6-12-brahmadatta/) · [Thag 6.13 - Sirimaṇḍa](/blog/thag6-13-sirimanda/) · [Thag 6.14 - Sabbakāmi](/blog/thag6-14-sabbakami/).
+- **Nhóm Bảy (<span class="pali">Sattaka&shy;nipāta</span>), 5 vị:** [Thag 7.1 - Sundarasamudda](/blog/thag7-1-sundarasamudda/) · [Thag 7.2 - Lakuṇṭakabhaddiya](/blog/thag7-2-lakuntakabhaddiya/) · **Thag 7.3 - Bhadda** · [Thag 7.4 - Sopāka](/blog/thag7-4-sopaka/) · [Thag 7.5 - Sarabhaṅga](/blog/thag7-5-sarabhanga/).
+- **Nhóm Tám (<span class="pali">Aṭṭhaka&shy;nipāta</span>), 3 vị:** [Thag 8.1 - Mahākaccāyana](/blog/thag8-1-mahakaccayana/) · Thag 8.2-8.3 (sắp đăng).
+- **Nhóm Chín (<span class="pali">Navaka&shy;nipāta</span>), 1 vị:** Thag 9.1: sắp đăng.
+- **Nhóm Mười (<span class="pali">Dasaka&shy;nipāta</span>), 7 vị:** Thag 10.1-10.7: sắp đăng.
+- **Nhóm Mười Một (<span class="pali">Ekādasaka&shy;nipāta</span>), 1 vị:** Thag 11.1: sắp đăng.
+- **Nhóm Mười Hai (<span class="pali">Dvādasaka&shy;nipāta</span>), 2 vị:** Thag 12.1-12.2: sắp đăng.
+- **Nhóm Mười Ba (<span class="pali">Terasa&shy;nipāta</span>), 1 vị:** Thag 13.1: sắp đăng.
+- **Nhóm Mười Bốn (<span class="pali">Cuddasaka&shy;nipāta</span>), 2 vị:** Thag 14.1-14.2: sắp đăng.
+- **Nhóm Mười Sáu (<span class="pali">Soḷasaka&shy;nipāta</span>), 2 vị:** Thag 15.1-15.2: sắp đăng.
+- **Nhóm Hai Mươi (<span class="pali">Vīsati&shy;nipāta</span>), 10 vị:** Thag 16.1-16.10: sắp đăng.
+- **Nhóm Ba Mươi (<span class="pali">Tiṁsa&shy;nipāta</span>), 3 vị:** Thag 17.1-17.3: sắp đăng.
+- **Nhóm Bốn Mươi (<span class="pali">Cattālīsa&shy;nipāta</span>), 1 vị:** Thag 18.1: sắp đăng.
+- **Nhóm Năm Mươi (<span class="pali">Paññāsa&shy;nipāta</span>), 1 vị:** Thag 19.1: sắp đăng.
+- **Nhóm Sáu Mươi (<span class="pali">Saṭṭhi&shy;nipāta</span>), 1 vị:** Thag 20.1: sắp đăng.
+- **Nhóm Lớn (<span class="pali">Mahā&shy;nipāta</span>), 1 vị:** Thag 21.1: sắp đăng.
+
+Tên phẩm và số thứ tự theo SuttaCentral; Nhóm Một đến Nhóm Năm gộp mỗi phẩm một bài, từ Nhóm Sáu mỗi vị một bài (75 bài).
+
+Trưởng Lão Tăng Kệ thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Tự Thuyết](/blog/ud1-1-kinh-giac-ngo-thu-nhat/) · [Hạnh Tạng](/blog/cp1-hanh-cua-bo-tat-akitti/).
+
+## Bối cảnh
+
+Vị thứ ba của Nhóm Bảy (<span class="pali">Sattaka&shy;nipāta</span>), sau [Thag 7.2, Tôn giả Lakuṇṭakabhaddiya](/blog/thag7-2-lakuntakabhaddiya/). Bài kệ là lời tự thuật, có xen lời cha mẹ và lời đức Phật. Cùng tuổi bảy như Tôn giả Sumana ở [Thag 6.10](/blog/thag6-10-sumana/) và Tôn giả Sopāka ở bài kế tiếp.
+
+Trưởng Lão Tăng Kệ (<span class="pali">Thera&shy;gāthā</span>) là một tập của [Tiểu Bộ](/blog/subcategory/tieu-bo/), gom những lời kệ của 264 vị trưởng lão tỳ khưu thời Đức Phật, phần lớn nói lên sự chứng ngộ của chính mình. Các bài kệ được xếp theo số câu kệ của mỗi vị, từ Nhóm Một (mỗi vị một câu kệ) đến Nhóm Lớn. Tập song hành là [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/) của các vị tỳ khưu ni. Trên site, Nhóm Một đến Nhóm Năm được gộp mỗi phẩm (thường mười vị) thành một bài; từ Nhóm Sáu trở đi mỗi vị một bài.
+
+## Lời kệ từng vị
+
+Mỗi vị: nguyên văn Pāḷi, bản Việt của Ngài Tỳ khưu Indacanda, rồi một lời bình ngắn.
+
+### Thag 7.3 · Tôn giả Bhadda
+
+<div class="kinh"><div class="kinh-head">Thag 7.3 · Tôn giả Bhadda (Bhadda)</div><div class="kinh-body">
+<p class="pali">“Ekaputto ahaṁ āsiṁ,<br/>piyo mātu piyo pitu;<br/>Bahūhi vatacariyāhi,<br/>laddho āyācanāhi ca.<br/>Te ca maṁ anukampāya,<br/>atthakāmā hitesino;<br/>Ubho pitā ca mātā ca,<br/>buddhassa upanāmayuṁ.<br/>‘Kicchā laddho ayaṁ putto,<br/>sukhumālo sukhedhito;<br/>Imaṁ dadāma te nātha,<br/>jinassa paricārakaṁ’.<br/>Satthā ca maṁ paṭiggayha,<br/>ānandaṁ etadabravi;<br/>‘Pabbājehi imaṁ khippaṁ,<br/>hessatyājāniyo ayaṁ’.<br/>Pabbājetvāna maṁ satthā,<br/>vihāraṁ pāvisī jino;<br/>Anoggatasmiṁ sūriyasmiṁ,<br/>tato cittaṁ vimucci me.<br/>Tato satthā nirākatvā,<br/>paṭisallānavuṭṭhito;<br/>‘Ehi bhaddā’ti maṁ āha,<br/>sā me āsūpasampadā.<br/>Jātiyā sattavassena,<br/>laddhā me upasampadā;<br/>Tisso vijjā anuppattā,<br/>aho dhammasudhammatā”ti.<br/>… Bhaddo thero ….</p>
+<p class="viet">“Tôi đã là con trai độc nhất, được mẹ yêu, được cha yêu. Do nhiều sự thực hành về phận sự và nhiều lần cầu khấn mà tôi được sanh ra.</p>
+<p class="viet">Và họ, vì lòng thương tưởng đến tôi, có ước muốn về sự tốt đẹp, có sự tầm cầu về lợi ích, cả hai, người cha và người mẹ, đã đưa tôi đến đức Phật.</p>
+<p class="viet">‘Người con trai này được sanh ra một cách khó nhọc, mảnh mai, khéo được nuôi dưỡng. Thưa đấng Bảo Hộ, chúng tôi xin dâng đến ngài đứa bé này để làm người phục vụ cho đấng Chiến Thắng.’</p>
+<p class="viet">Và bậc Đạo Sư, sau khi tiếp nhận tôi, đã nói với vị Ānanda điều này: ‘Hãy mau chóng xuất gia cho đứa bé này. Trẻ này sẽ là thuần chủng.’</p>
+<p class="viet">Sau khi đã cho tôi xuất gia, bậc Đạo Sư, đấng Chiến Thắng, đã đi vào trú xá. Sau đó, khi mặt trời còn chưa lặn xuống, tâm của tôi đã được giải thoát.</p>
+<p class="viet">Kế đó, đức Thế Tôn, sau khi hoàn tất (việc thể nhập), đã xuất khỏi thiền tịnh. Ngài đã nói với tôi rằng: ‘Này Bhadda, hãy đến;’ việc ấy đã là sự tu lên bậc trên của tôi.</p>
+<p class="viet">Việc tu lên bậc trên đã đạt được bởi tôi vào năm bảy tuổi kể từ lúc sanh, ba Minh đã được thành tựu, ôi bản chất tốt đẹp của Giáo Pháp!”</p>
+<p class="viet">Đại đức trưởng lão Bhadda đã nói những lời kệ như thế.</p>
+<p class="viet">Kệ ngôn của trưởng lão Bhadda.</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/thag7.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/thag7.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/thag7.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/thag7.3/pli/ms</a></span>
+</div></div>
+
+Hai câu đầu kể gốc gác: con trai độc nhất, được cha mẹ thương, có được nhờ nhiều thực hành phận sự và cầu khấn. Rồi chính vì thương con, mong điều tốt, cha mẹ đưa con đến đức Phật.
+
+Câu ba là lời cha mẹ: đứa con có được khó nhọc, mảnh mai, khéo nuôi dưỡng, xin dâng đấng Bảo Hộ làm người phục vụ đấng Chiến Thắng. Câu bốn là lời đức Phật với Tôn giả Ānanda: hãy mau cho xuất gia, trẻ này sẽ là thuần chủng.
+
+Ba câu cuối đi rất nhanh: xuất gia xong, đức Phật vào trú xá; mặt trời chưa lặn thì tâm Ngài đã giải thoát. Đức Thế Tôn xuất thiền, gọi Này Bhadda, hãy đến, đó là sự tu lên bậc trên. Bảy tuổi, [Tam minh](/tra-cuu/tam-minh/) thành tựu.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Thag 7.3: bản Việt và Pāḷi đều bảy câu, khớp nhau.
+- Câu sáu, chữ (việc thể nhập) là phần dịch giả thêm để giải thích <span class="pali">nirākatvā</span>.
+
+## Ý nghĩa
+
+Tình thương của cha mẹ ở đây không giữ con lại mà trao con cho điều tốt nhất họ biết. Và đứa trẻ ấy chứng ngộ ngay trong ngày, cho thấy tuổi tác không phải thước đo của trí tuệ.
+
+> *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Sa-di](/tra-cuu/sa-di/) · [Tam minh](/tra-cuu/tam-minh/) · [Niết-bàn](/tra-cuu/niet-ban/)
+- **Nhân vật:** Bhadda · Ānanda · đức Phật
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Trưởng Lão Tăng Kệ: [thag7.3](https://suttacentral.net/thag7.3/vi/indacanda)
+- Pāḷi Mahāsaṅgīti: [thag7.3](https://suttacentral.net/thag7.3/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels (thag7.3: không có).

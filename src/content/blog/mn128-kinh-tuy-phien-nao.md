@@ -492,6 +492,8 @@ Chi tiết từng điểm bên bản Hán: xem bài [MA72](/blog/ma72-dai-nghiep
 
 - **Trưởng Lão Tăng Kệ:** [Thag 4.1-4.12 - Nhóm Bốn](/blog/thag4-1-12-nhom-bon/): câu kệ của Tôn giả Sabhiya (Thag 4.3) có cùng ý với lời kệ về tranh chấp trong kinh này.
 
+- **Trưởng Lão Tăng Kệ:** [Thag 8.1 - Tôn giả Mahākaccāyana](/blog/thag8-1-mahakaccayana/): câu kệ thứ năm của Tôn giả có cùng ý với lời kệ về tranh chấp ở đầu kinh này, theo SuttaCentral.
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tùy phiền não (upakkilesa)](/tra-cuu/tuy-phien-nao/) · [Hòa hợp (samagga)](/tra-cuu/hoa-hop/) · [Pháp thượng nhân](/tra-cuu/thuong-nhan-phap/) · [Thiền (jhāna)](/tra-cuu/thien-jhana/)

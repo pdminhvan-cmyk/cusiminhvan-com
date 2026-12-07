@@ -80,6 +80,8 @@ Kinh kết thúc nhóm kinh quán của Phẩm Nhỏ: [Ud 7.6](/blog/ud7-6-kinh-
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 8.1 - Tôn giả Mahākaccāyana](/blog/thag8-1-mahakaccayana/): tám câu kệ của chính Tôn giả về bớt việc, xa danh lợi và sống như kẻ mù, kẻ điếc.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Mahākaccāna](/tra-cuu/mahakaccana/)
