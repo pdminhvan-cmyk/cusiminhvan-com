@@ -77,6 +77,8 @@ Bài kệ là một lộ trình thu gọn: từ [chánh niệm](/tra-cuu/chanh-n
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 20.1 - Tôn giả Mahāmoggallāna](/blog/thag20-1-mahamoggallana/): sáu mươi chín câu kệ của chính Tôn giả, từ đời sống ở rừng đến lời quở trách Ma Vương.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Mahā Moggallāna](/tra-cuu/moggallana/)

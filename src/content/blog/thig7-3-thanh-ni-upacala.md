@@ -100,6 +100,8 @@ Ma Vương lập luận rằng đã sanh ra thì nên hưởng dục. Thánh ni 
 
 - **Phật Thuyết Như Vậy:** [Iti 24 - Kinh Đống Xương](/blog/iti24-kinh-dong-xuong/): SuttaCentral xếp làm kinh tương đương; cùng đoạn kệ thấy bốn sự thật, khổ, khổ tập khởi và con đường Thánh tám ngành dẫn đến khổ tịnh chỉ (Pali: https://suttacentral.net/iti24).
 
+- **Trưởng Lão Tăng Kệ:** [Thag 21.1 - Tôn giả Vaṅgīsa](/blog/thag21-1-vangisa/): câu về bốn Chân Lý Cao Thượng, SuttaCentral ghi tương đương.
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Chánh niệm](/tra-cuu/chanh-niem/) · [Dục](/tra-cuu/duc-tham/) · [Sanh](/tra-cuu/sanh-jati/) · [Khổ](/tra-cuu/kho/) · [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/) · [Ma vương](/tra-cuu/ma-vuong/) · [Vô minh](/tra-cuu/vo-minh/)

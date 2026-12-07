@@ -203,6 +203,7 @@ Phần tự sự không chỉ để trang trí. Việc Sakka ban đầu lảng t
 - **Hán tạng:** bản được xếp tương đương là **Trung A-hàm 83** — <span class="han">長老上尊睡眠經</span>, *Kinh Trưởng Lão Thượng Tôn Thụy Miên*. Đáng lưu ý: phần lớn bản Hán này nói về việc Thế Tôn dạy Tôn giả Mahāmoggallāna cách **trừ buồn ngủ** (bối cảnh ở nước Bà-kì-sấu, không phải Sāvatthī), chỉ **đoạn cuối** mới chạm tới chủ đề ái tận giải thoát; như vậy MA83 và MN37 chỉ trùng ở lõi giáo lý sau cùng, khác hẳn về khung tự sự (không có cảnh rung chuyển thiên cung). Xem bài đầy đủ về bản Hán: [MA83 - Kinh Trưởng Lão Thượng Tôn Thụy Miên](/blog/ma83-kinh-truong-lao-thuong-ton-thuy-mien/) (bản Hán này tương đương đầy đủ với AN 7.61 Pacalāyamānasutta của Tăng Chi Bộ, chỉ trùng MN37 ở đoạn cuối).
 - **Tương Ưng bộ:** chủ đề Thiên chủ Sakka hỏi Phật về ái tận giải thoát cũng xuất hiện trong <span class="deva" lang="pi-Deva">संयुत्त</span> *Saṁyutta* (nhóm kinh về Sakka); **chưa đối chiếu** trong khuôn khổ bài này.
 - **English:** *The Shorter Discourse on the Ending of Craving* (Bhikkhu Sujato).
+- **Trưởng Lão Tăng Kệ:** [Thag 20.1 - Tôn giả Mahāmoggallāna](/blog/thag20-1-mahamoggallana/): lời kệ của chính Tôn giả nhắc việc làm rung lâu đài Vejayanta và hỏi Sakka về giải thoát do tham ái cạn kiệt.
 
 ## Tra cứu trong bài
 

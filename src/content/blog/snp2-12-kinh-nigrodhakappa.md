@@ -90,6 +90,8 @@ Kinh ghi lại nỗi băn khoăn rất thật của người học trò sau khi 
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 21.1 - Tôn giả Vaṅgīsa](/blog/thag21-1-vangisa/): câu năm mươi lăm đến bảy mươi mốt, Tôn giả hỏi đức Phật về thầy mình là Nigrodhakappa, SuttaCentral ghi tương đương.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Như Lai](/tra-cuu/nhu-lai/) · Tôn giả Vaṅgīsa · Trưởng lão Nigrodhakappa

@@ -61,6 +61,7 @@ Câu chuyện Aggidatta là phép thử sống động cho mạch kệ ấy. Su�
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 22 **Thuật Phật** <span class="han">述佛品</span>, năm câu <span class="han">或多自歸…</span> đến <span class="han">自歸三尊，最吉最上，唯獨有是，度一切苦</span> (T 0567b05–b11, SuttaCentral xếp là Verse 372–376). Bản Hán đối ứng sát từng kệ Pāḷi 188–192; chữ <span class="han">三尊</span> = Tam Bảo.
 - **English:** *Dhammapada* 190–191, bản dịch Bhikkhu Sujato: *"One gone for refuge to the Buddha, to his teaching and to the Saṅgha, sees the four noble truths with right understanding: suffering, suffering's origin, suffering's transcendence, and the noble eightfold path that leads to the stilling of suffering."*
+- **Trưởng Lão Tăng Kệ:** [Thag 21.1 - Tôn giả Vaṅgīsa](/blog/thag21-1-vangisa/): câu năm mươi mốt, khổ, khổ sanh, khổ được vượt qua, Thánh Đạo tám chi phần, SuttaCentral ghi tương đương.
 
 ## Tra cứu trong bài
 
