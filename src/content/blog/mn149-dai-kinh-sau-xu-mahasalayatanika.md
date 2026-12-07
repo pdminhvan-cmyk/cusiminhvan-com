@@ -226,6 +226,8 @@ Theo danh mục tương đương của SuttaCentral (tra ngày 28/10/2026), MN14
 
 Một điểm đáng lưu ý khi đọc bản Việt: đoạn kết của nửa "thấy biết" (bản Việt gộp vào một đoạn dài, câu SC 16) được Hòa thượng dịch rút gọn bằng dấu "…", trong khi bản Pāḷi spell đủ từng phần (§19–§26). Người đọc muốn thấy đầy đủ chuỗi "ái diệt → Tám ngành → ba mươi bảy phẩm → Chỉ–Quán → bốn phận sự" cho cả sáu xứ nên đọc thẳng bản Pāḷi các đoạn này.
 
+- **Phân Tích Đạo:** [Pts 2.1 - Giảng Về Sự Kết Hợp Chung](/blog/pts2-1-giang-ve-su-ket-hop-chung/): Phân Tích Đạo giải bốn đạo lộ, trong đó chỉ tịnh và minh sát kết hợp chung (liên hệ theo đề tài).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)
