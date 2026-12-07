@@ -62,6 +62,7 @@ Tích truyện là phép thử rõ ràng cho điều này. Sudhamma không làm 
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 13 **Ngu Ám** <span class="han">愚闇品</span>, hai câu <span class="han">遠道近欲者，為食在學名，貪猗家居故，多取供異姓</span> (T 0563c16, SC Verse 235) và <span class="han">此行與愚同，但令欲慢增，利求之願異，求道意亦異</span> (T 0563c20, SC Verse 237). Bản Hán sắp xếp và cô đọng khác bản Pāḷi, nên câu đối ứng chọn theo nội dung.
 - **English:** *Dhammapada* 73-74, bản dịch Bhikkhu Sujato: *"They'd seek the esteem that they lack, and status among the mendicants; authority over monasteries, and honor among other families… So thinks the fool, their greed and pride only growing."*
+- **Trưởng Lão Tăng Kệ:** [Thag 6.9 - Tôn giả Jenta](/blog/thag6-9-jenta/): vị trưởng lão từng say sưa vì dòng dõi, của cải, không lạy cả cha mẹ, gặp đức Phật thì bỏ mạn và đoạn tận mọi loại mạn.
 
 ## Tra cứu trong bài
 
