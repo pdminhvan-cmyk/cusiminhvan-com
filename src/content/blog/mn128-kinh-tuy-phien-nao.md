@@ -494,6 +494,8 @@ Chi tiết từng điểm bên bản Hán: xem bài [MA72](/blog/ma72-dai-nghiep
 
 - **Trưởng Lão Tăng Kệ:** [Thag 8.1 - Tôn giả Mahākaccāyana](/blog/thag8-1-mahakaccayana/): câu kệ thứ năm của Tôn giả có cùng ý với lời kệ về tranh chấp ở đầu kinh này, theo SuttaCentral.
 
+- **Trưởng Lão Tăng Kệ:** [Thag 16.9 - Tôn giả Anuruddha](/blog/thag16-9-anuruddha/): lời kệ của chính Tôn giả Anuruddha, từ đời vương tử Sakya đến Thiên nhãn và sự Niết-bàn ở làng Veḷuva.
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tùy phiền não (upakkilesa)](/tra-cuu/tuy-phien-nao/) · [Hòa hợp (samagga)](/tra-cuu/hoa-hop/) · [Pháp thượng nhân](/tra-cuu/thuong-nhan-phap/) · [Thiền (jhāna)](/tra-cuu/thien-jhana/)

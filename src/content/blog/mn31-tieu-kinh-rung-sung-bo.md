@@ -285,6 +285,7 @@ Bài kinh đặt **thứ tự** rất đáng chú ý: hòa hợp → tinh cần 
 - **Hán tạng (tương tự):** Tăng nhất A-hàm 24.8.
 - **Luật tạng Pāḷi:** chuyện ba vị cũng được kể trong *Kosambakakkhandhaka* (Mahāvagga X), đặt cạnh câu chuyện Tăng chúng Kosambī bất hòa.
 - **English:** *The Shorter Discourse at Gosiṅga* (Bhikkhu Sujato).
+- **Trưởng Lão Tăng Kệ:** [Thag 16.9 - Tôn giả Anuruddha](/blog/thag16-9-anuruddha/): lời kệ của chính Tôn giả Anuruddha, ít muốn, biết đủ, ưa tách ly, và năm mươi lăm năm không nằm.
 
 ## Tra cứu trong bài
 

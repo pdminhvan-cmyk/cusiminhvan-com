@@ -316,6 +316,7 @@ Bài kinh khép lại bằng chính lời Tôn giả Aṅgulimāla xác nhận c
 - **Hán tạng khác:** câu chuyện Aṅgulimāla còn được kể trong Tăng nhất A-hàm cùng một số bản Sanskrit — **chưa đối chiếu** từng bản.
 - **Pāḷi liên hệ:** phần kệ udāna trùng với những câu quen thuộc trong Dhammapada (Pháp Cú) và Trưởng lão kệ (Theragāthā) của chính Tôn giả Aṅgulimāla — **chưa đối chiếu** số hiệu chính xác.
 - **English:** *With Aṅgulimāla* (Bhikkhu Sujato).
+- **Trưởng Lão Tăng Kệ:** [Thag 16.8 - Tôn giả Aṅgulimāla](/blog/thag16-8-angulimala/): hai mươi sáu câu kệ của Tôn giả, từ câu Ta đã đứng lại đến Người Vô Hại, SuttaCentral ghi tương đương với kinh này.
 - **Trưởng Lão Tăng Kệ:** [Thag 16.1 - Tôn giả Adhimutta](/blog/thag16-1-adhimutta/): bọn cướp bỏ gươm đao sau khi nghe vị tỳ khưu không sợ chết (liên tưởng của người biên soạn).
 - **Trưởng Lão Tăng Kệ:** [Thag 1.1-1.10](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/) (Thag 1.9, Tôn giả Piḷindavaccha) và [Thag 1.11-1.20](/blog/thag1-11-20-nhom-mot-pham-thu-hai/) (Thag 1.19, Tôn giả Kuṇḍala) có câu kệ chung với lời kệ của Tôn giả Aṅgulimāla.
 
