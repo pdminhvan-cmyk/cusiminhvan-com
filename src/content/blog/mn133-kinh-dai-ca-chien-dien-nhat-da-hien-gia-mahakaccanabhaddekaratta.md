@@ -238,6 +238,8 @@ So sánh gần nhất và chắc chắn nhất là với **MN131** cùng tạng 
 | Thời hiện tại | 20 cách chấp ngã ([thân kiến](/tra-cuu/than-kien/)) | căn–trần cùng hiện diện, thức bị dục–ái trói |
 | Cơ chế phiền não | "truy tìm hân hoan" (<span class="deva" lang="pi-Deva">नन्दी</span> *nandī*) cho cả ba thời | <span class="deva" lang="pi-Deva">छन्दराग</span> *chandarāga* (quá khứ, hiện tại) và <span class="deva" lang="pi-Deva">पणिधान</span> *paṇidhāna* (tương lai) |
 
+- **Trưởng Lão Tăng Kệ:** [Thag 8.1 - Tôn giả Mahākaccāyana](/blog/thag8-1-mahakaccayana/): tám câu kệ của chính Tôn giả về bớt việc, xa danh lợi và sống như kẻ mù, kẻ điếc.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Tôn giả Mahākaccāna (Đại Ca-chiên-diên)](/tra-cuu/mahakaccana/) · [Tôn giả Samiddhi](/tra-cuu/samiddhi/) · [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Ānanda](/tra-cuu/ananda/)
