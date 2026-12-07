@@ -54,6 +54,7 @@ Tích truyện thêm một chi tiết nhân văn: Đức Phật không bắt cá
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - đối chiếu Hán: (đang bổ sung). Phẩm Đạo Hành 道行品 không có câu khớp rõ với Dhp 277; chưa xác định nên không suy đoán.
 - **English:** *Dhammapada* 277, bản dịch Bhikkhu Sujato: *"All conditions are impermanent— when this is seen with wisdom, one grows disillusioned with suffering: this is the path to purity."*
+- **Trưởng Lão Tăng Kệ:** [Thag 15.1 - Tôn giả Aññā Koṇḍañña](/blog/thag15-1-annakondanna/): ba câu thấy bằng trí tuệ các hành vô thường, khổ, các pháp vô ngã, SuttaCentral ghi tương đương với Pháp Cú 277-279.
 
 ## Tra cứu trong bài
 
