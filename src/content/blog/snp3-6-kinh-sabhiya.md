@@ -124,6 +124,8 @@ Kinh là một bản định nghĩa lại các danh xưng tôn giáo đương th
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 16.6 - Tôn giả Sela](/blog/thag16-6-sela/): lời tán thán bậc đã cắt các tùy miên, như sư tử không chấp thủ, SuttaCentral ghi gần với một số câu của kinh này.
+
 ## Tra cứu trong bài
 
 - **Nhân vật, nơi chốn:** [Rajagaha](/tra-cuu/rajagaha/) · [Veluvana](/tra-cuu/veluvana/) · [Sáu tà mạng ngoại đạo](/tra-cuu/ta-mang-ngoai-dao/)

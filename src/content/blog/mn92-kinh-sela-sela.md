@@ -294,6 +294,7 @@ Một chi tiết đáng chú ý ở lời tùy hỷ (§26): Thế Tôn mượn �
 - **Kinh Tập trên site:** theo /api/parallels của SuttaCentral, một nhóm kệ cuối của [Snp 3.6 - Kinh Sabhiya](/blog/snp3-6-kinh-sabhiya/) được đối chiếu với kinh này; Snp 3.7 Kinh Sela 
 - **Hán tạng:** *chưa đối chiếu được bản Hán tương đương* — trong kho tư liệu đang dùng không có bản Trung A-hàm cho bài này, nên bài không lập mục song tạng Hán–Pāḷi.
 - **English:** *With Sela* (Bhikkhu Sujato).
+- **Trưởng Lão Tăng Kệ:** [Thag 16.6 - Tôn giả Sela](/blog/thag16-6-sela/): đối thoại giữa Bà-la-môn Sela và đức Phật, Ta là Pháp vương, SuttaCentral ghi tương đương với kinh này.
 - **Kinh Tập trên site:** toàn bộ kinh này có bài riêng: [Snp 3.7 - Kinh Sela](/blog/snp3-7-kinh-sela/) (theo /api/parallels của SuttaCentral).
 
 ## Tra cứu trong bài
