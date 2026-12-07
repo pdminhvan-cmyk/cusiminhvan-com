@@ -62,6 +62,7 @@ Chính câu chuyện là phép thử cho lời kệ. Nếu một kẻ đã giế
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 10 **Phóng Dật** <span class="han">放逸品</span>, câu <span class="han">人前為惡，後止不犯；是炤世間，如月雲消</span> (T 0562c26, SuttaCentral xếp là Verse 186). Lưu ý: bản Hán đặt cụm kệ này ở phẩm Phóng Dật chứ không ở phẩm Thế Gian (世俗品) như thứ tự Pāḷi; câu kế cận <span class="han">過失為惡，追覆以善</span> (Verse 184) đối ứng sát vế "lấy thiện che nghiệp ác".
 - **English:** *Dhammapada* 173, bản dịch Bhikkhu Sujato: *"Someone whose bad deed is supplanted by the good, shines upon this world, like the moon freed from clouds."*
+- **Trưởng Lão Tăng Kệ:** [Thag 10.3 - Tôn giả Mahākappina](/blog/thag10-3-mahakappina/): câu kệ niệm hơi thở chiếu sáng thế gian như trăng thoát mây, cùng điệp khúc với bài này (SuttaCentral ghi tương đương).
 
 ## Tra cứu trong bài
 
