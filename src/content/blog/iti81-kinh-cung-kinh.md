@@ -93,6 +93,8 @@ Kinh không chỉ nói danh lợi làm hại người, mà nói cả việc khô
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 17.2 - Tôn giả Sāriputta](/blog/thag17-2-sariputta/): câu ba mươi hai, định không dao động dù được hay không được tôn vinh, SuttaCentral ghi tương đương.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)

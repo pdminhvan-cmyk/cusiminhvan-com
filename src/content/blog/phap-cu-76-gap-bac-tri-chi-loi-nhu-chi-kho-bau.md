@@ -59,6 +59,7 @@ Tích Rādha là phép thử sống cho câu kệ. Cái làm ông đắc đạo 
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 14 **Minh Triết** <span class="han">明哲品</span> (T 0563c24–0564a) là chương song hành với Paṇḍitavagga bên Pāḷi. Theo dữ liệu đối chiếu của SuttaCentral, **không có kệ Hán nào trong T210 được xếp đối ứng với Dhp 76**; đối chiếu Hán cho riêng kệ này đang bổ sung (không gán tạm câu khác).
 - **English:** *Dhammapada* 76, bản dịch Bhikkhu Sujato: *"Regard one who sees your faults as a guide to a hidden treasure. Stay close to one so intelligent and astute who curbs you when you need it. Sticking close to such an impartial person, things get better, not worse."*
+- **Trưởng Lão Tăng Kệ:** [Thag 17.2 - Tôn giả Sāriputta](/blog/thag17-2-sariputta/): câu mười ba, nên gặp người trí chỉ lỗi như người chỉ kho báu chôn giấu, SuttaCentral ghi tương đương.
 
 ## Tra cứu trong bài
 

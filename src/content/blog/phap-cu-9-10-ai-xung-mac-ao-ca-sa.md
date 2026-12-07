@@ -60,6 +60,7 @@ Câu chuyện Devadatta là phép thử sắc bén cho cặp kệ này. Tấm y 
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 9 **Song Yếu** <span class="han">雙要品</span>, hai câu <span class="han">不吐毒態，欲心馳騁，未能自調，不應法衣</span> và <span class="han">能吐毒態，戒意安靜，降心已調，此應法衣</span> (T 0562a27-29, SuttaCentral xếp là Verse 155-156). Bản Hán giữ nguyên cấu trúc cặp đôi của phẩm Song Yếu, mỗi câu ứng một kệ Pāḷi.
 - **English:** *Dhammapada* 9-10, bản dịch Bhikkhu Sujato: *"One who, not free of stains themselves, would wear the robe stained in ocher, bereft of self-control and truth: they are not worthy of the ocher robe. One who's purged all their stains, steady in ethics, possessed of self-control and of truth, they are truly worthy of the ocher robe."*
+- **Trưởng Lão Tăng Kệ:** [Thag 17.1 - Tôn giả Phussa](/blog/thag17-1-phussa/): câu hai mươi hai và hai mươi ba, kệ của con voi Chaddanta về người xứng và không xứng với y ca-sa, SuttaCentral ghi tương đương.
 
 ## Tra cứu trong bài
 

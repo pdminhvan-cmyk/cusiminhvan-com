@@ -90,6 +90,8 @@ Kinh không bảo né lạc thọ hay chống khổ thọ mà bảo đổi cách
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 17.2 - Tôn giả Sāriputta](/blog/thag17-2-sariputta/): câu sáu, người đã thấy lạc là khổ, thấy khổ là mũi tên, SuttaCentral ghi tương đương.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)

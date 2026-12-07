@@ -89,6 +89,8 @@ Tu đúng pháp được kinh định nghĩa rất cụ thể: lời nói đúng
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 17.3 - Tôn giả Ānanda](/blog/thag17-3-ananda/): lời kệ của Tôn giả Ānanda về việc học và ghi nhớ Giáo Pháp, SuttaCentral ghi tương đương.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)

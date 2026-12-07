@@ -78,6 +78,8 @@ Ba kinh liền nhau trong Phẩm Nanda đều dùng chữ không dao động: [U
 
 - **Trưởng Lão Tăng Kệ:** [Thag 14.1 - Tôn giả Khadiravaniya Revata](/blog/thag14-1-khadiravaniya-revata/): vị tỳ khưu hết si mê không rung chuyển như núi đá, SuttaCentral ghi tương đương với kinh này.
 
+- **Trưởng Lão Tăng Kệ:** [Thag 17.2 - Tôn giả Sāriputta](/blog/thag17-2-sariputta/): lời kệ của chính Tôn giả, câu hai mươi như núi đá không lay động, SuttaCentral ghi tương đương.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Sāriputta](/tra-cuu/sariputta/)

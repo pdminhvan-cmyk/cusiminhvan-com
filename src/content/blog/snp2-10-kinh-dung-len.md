@@ -71,6 +71,8 @@ Hình ảnh mũi tên mở đầu và khép lại bài kinh: người tu biết 
 
 - **Trưởng Lão Tăng Kệ:** [Thag 6.5 - Tôn giả Māluṅkyaputta](/blog/thag6-5-malunkyaputta/): câu kệ thứ năm khuyên chớ để thời khắc trôi qua, SuttaCentral ghi tương đương Snp 2.10.
 
+- **Trưởng Lão Tăng Kệ:** [Thag 17.2 - Tôn giả Sāriputta](/blog/thag17-2-sariputta/): câu hai mươi bốn, hãy tiến bước, chớ để thời khắc trôi qua, SuttaCentral ghi tương đương.
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Bất phóng dật](/tra-cuu/bat-phong-dat/) · [Ma Vương](/tra-cuu/ma-vuong/)
