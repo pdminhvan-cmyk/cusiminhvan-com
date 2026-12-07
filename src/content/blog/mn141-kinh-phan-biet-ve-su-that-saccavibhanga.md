@@ -335,6 +335,8 @@ Theo danh mục tương đương của SuttaCentral, bản Hán tương đương
 
 Trong nội bộ Pāḷi tạng, cách định nghĩa Tứ đế của MN141 trùng khít với công thức ở [Kinh Chánh Tri Kiến (MN9)](/blog/mn9-kinh-chanh-tri-kien-sammaditthi/) và phần Tứ đế trong [Kinh Niệm Xứ (MN10)](/blog/mn10-kinh-niem-xu-satipatthana/); bài gốc của cả truyền thống là Kinh Chuyển Pháp Luân (SN 56.11) — nơi Tứ đế lần đầu được tuyên bố mà chưa "phân biệt" chi tiết như ở đây. Các liên hệ này **chưa đối chiếu** từng câu.
 
+- **Phân Tích Đạo:** [Pts 2.2 - Giảng Về Chân Lý](/blog/pts2-2-giang-ve-chan-ly/): Phân Tích Đạo giải bốn chân lý là thực thể, không sai khác, và ghép năm uẩn, chuỗi duyên khởi vào bốn chân lý (liên hệ theo đề tài).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Xá-lợi-phất (Sāriputta)](/tra-cuu/sariputta/) · [Tôn giả Mục-kiền-liên (Moggallāna)](/tra-cuu/moggallana/)
