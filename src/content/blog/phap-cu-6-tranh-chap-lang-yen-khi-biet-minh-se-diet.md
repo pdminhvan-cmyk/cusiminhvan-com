@@ -62,6 +62,7 @@ Hai cách hiểu không chống nhau mà bổ sung nhau. Đặt vào chuyện Ko
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 9 **Song Yếu** <span class="han">雙要品</span> — bản Hán thuộc truyền thừa khác, gộp/sắp xếp kệ không trùng khít Pāḷi nên câu đối ứng chính xác cho Dhp 6 đang được đối chiếu, sẽ bổ sung sau.
 - **English:** *Dhammapada* 6, bản dịch Bhikkhu Sujato: *"When others do not understand, let us, who do understand this, restrain ourselves in this regard; for that is how conflicts are laid to rest."*
+- **Trưởng Lão Tăng Kệ:** [Thag 4.1-4.12 - Nhóm Bốn](/blog/thag4-1-12-nhom-bon/): câu kệ của Tôn giả Sabhiya (Thag 4.3) mở đầu bằng ý người khác không biết mình đang đến gần cái chết, trùng ý Pháp Cú 6.
 
 ## Tra cứu trong bài
 

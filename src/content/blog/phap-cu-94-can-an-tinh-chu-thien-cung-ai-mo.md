@@ -60,6 +60,7 @@ Câu chuyện Đế Thích là phép thử sống động cho câu kệ. Vua tr�
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 15 **La Hán** <span class="han">羅漢品</span>, câu <span class="han">制根從止，如馬調御，捨憍慢習，為天所敬</span> (T 0564b08, SuttaCentral xếp là Verse 260 / Verse 15.5). Bản Hán cô đọng bốn vế Pāḷi thành hai cặp bốn chữ, giữ đúng hai ý "điều phục các căn như luyện ngựa" và "được chư thiên kính".
 - **English:** *Dhammapada* 94, bản dịch Bhikkhu Sujato: *"Whose faculties have become serene, like horses tamed by a charioteer, who has abandoned conceit and defilements; the unaffected one is envied by even the gods."*
+- **Trưởng Lão Tăng Kệ:** [Thag 2.41-2.49 - Nhóm Hai, Phẩm Thứ Năm](/blog/thag2-41-49-nhom-hai-pham-thu-nam/): câu kệ của Tôn giả Brahmāli (Thag 2.43) về các giác quan lắng yên như ngựa thuần, chư Thiên cũng yêu mến, trùng ý Pháp Cú 94.
 
 ## Tra cứu trong bài
 

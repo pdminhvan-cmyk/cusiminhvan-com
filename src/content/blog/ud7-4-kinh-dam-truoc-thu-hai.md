@@ -82,6 +82,8 @@ Hình ảnh bê con theo mẹ rất hiền nhưng ý rất nặng: con người 
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Trưởng Lão Tăng Kệ:** [Thag 4.1-4.12 - Nhóm Bốn](/blog/thag4-1-12-nhom-bon/): câu kệ của Tôn giả Rāhula (Thag 4.8) về chúng sanh như cá ở miệng lưới, SuttaCentral ghi tương đương Ud 7.4.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Ma vương](/tra-cuu/ma-vuong/)
