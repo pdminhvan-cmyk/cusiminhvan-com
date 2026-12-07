@@ -414,6 +414,8 @@ Theo danh mục tương đương của SuttaCentral, MN21 có bản Hán tương
 
 Hai bản khớp nhau ở khung chính: chuyện Phagguna, chuyện các Tỷ-kheo dễ dạy thuở trước với hai ảnh dụ cỗ xe và rừng sāla (bản Hán gắn cả hai ảnh dụ với các Tỷ-kheo "vừa lòng Ta", bản Pāḷi gắn rừng sāla với lời khuyên bỏ bất thiện), chuyện bà chủ nổi tiếng hiền bị nữ tỳ thử ba lần, năm cách nói, bốn ảnh dụ và ảnh dụ cái cưa. Khác nhau chủ yếu ở chi tiết: bản Pāḷi có bốn trường hợp bị chê, bị đánh trong lời dạy riêng cho Phagguna (Anālayo cũng nhận đây là điểm riêng của bản Pāḷi), còn bản Hán đưa việc bị đánh vào ảnh dụ túi da mèo, đổi chỗ hai ảnh dụ giữa, rải đủ bốn tâm vô lượng và kết bằng lời hứa về quả chứng.
 
+- **Trưởng Lão Tăng Kệ:** [Thag 6.12 - Tôn giả Brahmadatta](/blog/thag6-12-brahmadatta/): bản Pāḷi có câu khuyên khi giận khởi lên thì nhớ ví dụ cái cưa.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Moḷiya Phagguna](/tra-cuu/moliya-phagguna/) · [Vedehikā (và nữ tỳ Kāḷī)](/tra-cuu/vedehika/) · [Cấp Cô Độc (Anāthapiṇḍika)](/tra-cuu/anathapindika/)

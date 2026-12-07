@@ -61,6 +61,7 @@ Chính chú sa-di trong truyện là phép thử sống động cho câu kệ. M
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 15 **La-hán** <span class="han">羅漢品</span>, câu <span class="han">心已休息，言行亦正，從正解脫，寂然歸滅</span> (T 0564b10, SuttaCentral xếp là Verse 262 / câu 15.7). Bản Hán chuyển "ý an – lời an – nghiệp an" thành "tâm đã nghỉ ngơi, lời và việc đều chánh", và dịch <span class="pali">upasanta</span> (tịch tịnh) thành <span class="han">寂然歸滅</span> — lặng lẽ trở về tịch diệt.
 - **English:** *Dhammapada* 96, bản dịch Bhikkhu Sujato: *"Their mind is peaceful, speech and deeds are peaceful; for one freed by right knowledge, grown peaceful and poised."*
+- **Trưởng Lão Tăng Kệ:** [Thag 6.12 - Tôn giả Brahmadatta](/blog/thag6-12-brahmadatta/): câu kệ đầu hỏi bậc giải thoát nhờ chánh trí, an tịnh như thế thì tức giận từ đâu ra; SuttaCentral ghi tương đương phẩm Dhp 90-99.
 
 ## Tra cứu trong bài
 

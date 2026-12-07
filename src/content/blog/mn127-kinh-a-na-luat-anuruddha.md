@@ -267,6 +267,8 @@ Theo danh mục tương đương trong kho của site, MN127 có một bản Há
 
 Một lưu ý về **tên người hỏi**: bản Pāḷi ghi vị Tỷ-kheo đặt câu hỏi theo sau là **Sabhiya Kaccāna** (<span class="deva" lang="pi-Deva">सभियो कच्चानो</span> *sabhiyo kaccāno*, §13.1); bản dịch Việt của HT. Thích Minh Châu phiên là "Abhiya Kaccāna". Đây là một vị khác với Tôn giả Mahā Kaccāna (Đại Ca-chiên-diên) thường gặp trong kinh tạng.
 
+- **Trưởng Lão Tăng Kệ:** [Thag 6.10 - Tôn giả Sumana](/blog/thag6-10-sumana/): lời kệ của vị sa-di đệ tử Tôn giả Anuruddha, được đức Phật khen là được huấn luyện bởi vị đã xong phận sự.
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Tôn giả A-na-luật (Anuruddha)](/tra-cuu/anuruddha/) · [Thợ mộc Pañcakaṅga](/tra-cuu/pancakanga/) · [Đức Phật](/tra-cuu/duc-phat/)

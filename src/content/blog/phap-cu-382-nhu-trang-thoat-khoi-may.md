@@ -58,6 +58,7 @@ Hình ảnh mặt trăng thoát khỏi mây (<span class="pali">abbhā muttova c
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Sa-môn 沙門品, b. 34.22 (T 0572b02-03; SC Verse 617), tương ứng phẩm Tỳ-kheo (Bhikkhuvagga). Bài Hán cùng ý người trẻ theo giáo pháp Phật soi sáng thế gian; điểm khác: bản Hán ví với mặt trời không mây che, bản Pāli ví với mặt trăng thoát khỏi mây.
 - **English:** *Dhammapada* 382, bản dịch Bhikkhu Sujato: *"A young mendicant devoted to the Buddha’s teaching, shines upon this world, like the moon freed from clouds."*
+- **Trưởng Lão Tăng Kệ:** [Thag 6.10 - Tôn giả Sumana](/blog/thag6-10-sumana/): lời kệ của chính chú sa-di bảy tuổi mang nước hồ Anotatta về cho Tôn giả Anuruddha, được đức Phật khen với Tôn giả Sāriputta.
 - **Trưởng Lão Tăng Kệ:** [Thag 2.41-2.49 - Nhóm Hai, Phẩm Thứ Năm](/blog/thag2-41-49-nhom-hai-pham-thu-nam/): câu kệ của Tôn giả Dhammapāla (Thag 2.42) về vị tỳ khưu trẻ tỉnh thức giữa người ngủ, SuttaCentral ghi tương đương phẩm Dhp 360-382.
 
 ## Tra cứu trong bài

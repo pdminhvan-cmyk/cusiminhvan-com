@@ -58,6 +58,7 @@ Người học có thể giữ lại câu hỏi ấy: khi bị trách oan, phả
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Phạm Chí 梵志品, b. 35.22 (T 0572c23-25; SC Verse 649), tương ứng phẩm Bà-la-môn (Brāhmaṇavagga). Bài Hán khớp theo nghĩa ở chỗ rời đời sống gia đình, sống không nhà và ít mong cầu, ít ham muốn - tương ứng “sống độc thân, ít dục”; vế “không liên hệ cả xuất gia lẫn thế tục” của bản Pāli không được nói rõ trong bản Hán.
 - **English:** *Dhammapada* 404, bản dịch Bhikkhu Sujato: *"Mixing with neither householders nor the homeless; a migrant with no bastion, few in wishes: that’s who I declare a brahmin."*
+- **Trưởng Lão Tăng Kệ:** [Thag 6.11 - Tôn giả Nhātakamuni](/blog/thag6-11-nhatakamuni/): vị tỳ khưu sống giữa rừng lớn thiếu thốn bằng hỷ lạc của thiền và bảy giác chi.
 
 ## Tra cứu trong bài
 
