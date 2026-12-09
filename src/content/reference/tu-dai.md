@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tu-dai-hero-v1.webp"
 group: than-tam
 summary: "Bốn yếu tố lớn của sắc pháp: đất (cứng), nước (dính, lỏng), lửa (nóng), gió (chuyển động); quán trong và ngoài thân để thấy không phải của ta."
 posts:
+  - slug: "mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien"
+    title: "Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện (Milinda Vấn Đạo, Akusalacchedanapañha)"
   - slug: "sa1249-kinh-chan-bo"
     title: "SA1249 - Kinh Chăn Bò (Tạp A-hàm 1249, tương đương MN33)"
   - slug: "ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh"

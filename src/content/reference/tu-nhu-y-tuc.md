@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tu-nhu-y-tuc-hero-v1.webp"
 group: tu-tap
 summary: "Bốn nền tảng của định và thần thông: như ý túc câu hữu với dục, tinh tấn, tâm và tư duy định tinh cần hành."
-posts: []
+posts:
+  - slug: "mil5-1-10-cau-hoi-ve-nang-luc-than-thong"
+    title: "Mil 5.1.10 - Câu Hỏi về Sự Nhận Thức đối với Năng Lực của Thần Thông (Milinda Vấn Đạo, Iddhibaladassanapañha)"
 related: []
 updated: 2026-11-27
 pali: "iddhipāda"

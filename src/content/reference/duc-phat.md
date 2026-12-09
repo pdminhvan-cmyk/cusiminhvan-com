@@ -3,6 +3,8 @@ term: "Đức Phật (Thế Tôn · Gotama)"
 type: nhan-vat
 summary: "Bậc Chánh Đẳng Giác, người thuyết MN1 tại Ukkaṭṭhā."
 posts:
+  - slug: "mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them"
+    title: "Mil 5.1.9 - Câu Hỏi về Tính Chất Không Việc Gì Cần Phải Làm Thêm Nữa (Milinda Vấn Đạo, Uttarikaraṇīyapañha)"
   - slug: "mil5-1-2-cau-hoi-ve-ban-the-toan-tri"
     title: "Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri của Đức Thế Tôn (Milinda Vấn Đạo, Sabbaññubhāvapañha)"
   - slug: "mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong"

@@ -5,6 +5,8 @@ group: qua-vi
 aliases: ["tam minh", "tevijjā", "三明"]
 summary: "Ba trí chứng được trong đêm thành đạo: Túc mạng minh, Thiên nhãn minh (sanh tử trí) và Lậu tận minh."
 posts:
+  - slug: "mil5-1-10-cau-hoi-ve-nang-luc-than-thong"
+    title: "Mil 5.1.10 - Câu Hỏi về Sự Nhận Thức đối với Năng Lực của Thần Thông (Milinda Vấn Đạo, Iddhibaladassanapañha)"
   - slug: "sa1077-kinh-giac"
     title: "SA1077 - Kinh Giặc (Tạp A-hàm 1077, tương đương MN86)"
   - slug: "sa1042-kinh-be-la-ma"

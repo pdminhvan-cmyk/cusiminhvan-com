@@ -1,0 +1,136 @@
+---
+title: "Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp (Milinda Vấn Đạo, Saddhammantaradhānapañha)"
+seoTitle: "Mil 5.1.7 - Chánh Pháp năm trăm năm và thế gian có A-la-hán"
+description: "Milinda Vấn Đạo 5.1.7: Phật nói Chánh Pháp chỉ còn năm trăm năm, lại nói thế gian không vắng A-la-hán nếu tỳ khưu sống chân chánh. Hai lời ấy có mâu thuẫn?"
+pubDate: 2028-04-24T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","chanh-phap","a-la-han","ananda"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Iddhibalavagga, Saddhammantaradhānapañha"
+heroImage: "/images/posts/mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap-hero-v1.webp"
+heroAlt: "Hồ nước đầy được mây mưa liên tục bồi thêm, minh họa Chánh Pháp tồn tại nhờ sự thực hành"
+faq:
+  - { q: "Phật nói Chánh Pháp tồn tại bao lâu?", a: "Theo lời dạy Tôn giả Ānanda được dẫn ở đây, Chánh Pháp có thể tồn tại một ngàn năm nếu tỳ khưu ni không xuất gia, nay chỉ còn năm trăm năm." }
+  - { q: "Vì sao Nāgasena nói hai lời ấy không mâu thuẫn?", a: "Lời năm trăm năm là giới hạn của Giáo Pháp; lời nói với Subhadda là sự làm sáng tỏ về việc thực hành. Hai lời có ý nghĩa và văn tự khác nhau." }
+  - { q: "Ba sự biến mất của Giáo Pháp là gì?", a: "Sự biến mất của việc chứng đắc, của việc thực hành, và của tướng mạo (hình thức bên ngoài). Khi tướng mạo mất thì truyền thống đứt đoạn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.1.7, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.1.7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Sự Biến Mất của Chánh Pháp* (<span class="pali">Saddhamm&shy;antara&shy;dhāna&shy;pañha</span>). Câu hỏi đối chọi giữa lời Phật “Chánh Pháp chỉ còn năm trăm năm” và lời nói với du sĩ Subhadda “thế gian không vắng A-la-hán nếu tỳ khưu sống chân chánh”. Nāgasena phân biệt giới hạn của Giáo Pháp với sự thực hành, dùng ví dụ hồ nước, đống lửa và tấm gương.
+
+> 🔗 **Liên hệ trên site:** Bài trước: [Mil 5.1.6 - Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/); bài kế: [Mil 5.1.8 - Cắt Đứt Pháp Bất Thiện](/blog/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · [Mil 5.1.4 - Câu Hỏi về Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/) · [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/) · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · **Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp** · [Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện](/blog/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien/) · [Mil 5.1.9 - Câu Hỏi về Việc Không Còn Phải Làm Thêm](/blog/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them/) · [Mil 5.1.10 - Câu Hỏi về Năng Lực Thần Thông](/blog/mil5-1-10-cau-hoi-ve-nang-luc-than-thong/) · các bài còn lại (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 5.1.7 là câu hỏi thứ bảy của Phẩm Thần Lực. Lời “năm trăm năm” gắn với việc cho phụ nữ xuất gia (SuttaCentral ghi tương đương AN 8.51, kinh Gotamī); lời nói với Subhadda là lời cuối đời trong kinh Đại Bát-niết-bàn. Xem [Chánh Pháp](/tra-cuu/chanh-phap/), [A-la-hán](/tra-cuu/a-la-han/).
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Hai lời của đức Thế Tôn
+
+<div class="kinh"><div class="kinh-head">Hai lời của đức Thế Tôn · Mil 5.1.7 Saddhammantaradhānapañha</div><div class="kinh-body">
+<p class="pali">“Bhante nāgasena, bhāsitampetaṁ bhagavatā— ‘pañceva dāni, ānanda, vassasatāni saddhammo ṭhassatī’ti. Puna ca parinibbānasamaye subhaddena paribbājakena pañhaṁ puṭṭhena bhagavatā bhaṇitaṁ— ‘ime ca, subhadda, bhikkhū sammā vihareyyuṁ, asuñño loko arahantehi assā’ti, asesavacanametaṁ, nissesavacanametaṁ, nippariyāyavacanametaṁ.</p>
+<p class="viet">“Này Ānanda, giờ đây Chánh Pháp sẽ tồn tại chỉ còn năm trăm năm.’ Và thêm nữa, vào thời điểm viên tịch Niết Bàn, được hỏi bởi du sĩ ngoại đạo Subhadda, đức Thế Tôn đã nói rằng: ‘Này Subhadda, nếu các tỳ khưu này sống chân chánh, thế gian sẽ không thiếu vắng các vị A-la-hán.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/pli/ms</a></span>
+</div></div>
+
+Vua đặt hai lời Phật cạnh nhau: một lời hạn định thời gian, một lời mở ra khả năng không giới hạn.
+
+### 2. Giới hạn và sự thực hành
+
+<div class="kinh"><div class="kinh-head">Giới hạn và sự thực hành · Mil 5.1.7 Saddhammantaradhānapañha</div><div class="kinh-body">
+<p class="pali">Tañca pana, mahārāja, bhagavato vacanaṁ nānatthañceva hoti nānābyañjanañca, ayaṁ sāsanaparicchedo, ayaṁ paṭipatti paridīpanāti dūraṁ vivajjitā te ubho aññamaññaṁ.</p>
+<p class="viet">“Tâu đại vương, hơn nữa lời nói ấy của đức Thế Tôn là có ý nghĩa khác nhau và có văn tự khác nhau. Điều này là giới hạn của Giáo Pháp, điều kia là sự làm sáng tỏ về việc thực hành. Cả hai điều ấy là cách biệt xa vời với nhau.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/pli/ms</a></span>
+</div></div>
+
+Ý chính của lời đáp: hai câu nói về hai việc khác nhau, như bầu trời với mặt đất.
+
+### 3. Một ngàn năm và năm trăm năm
+
+<div class="kinh"><div class="kinh-head">Một ngàn năm và năm trăm năm · Mil 5.1.7 Saddhammantaradhānapañha</div><div class="kinh-body">
+<p class="pali">Api ca, mahārāja, mā te pucchā moghā assa, rasato te saṁsanditvā kathayissāmi ‘pañceva dāni, ānanda, vassasatāni saddhammo ṭhassatī’ti yaṁ bhagavā āha, taṁ khayaṁ paridīpayanto sesakaṁ paricchindi, ‘vassasahassaṁ, ānanda, saddhammo tiṭṭheyya, sace bhikkhuniyo na pabbājeyyuṁ. Pañceva dāni, ānanda, vassasatāni saddhammo ṭhassatī’ti.</p>
+<p class="viet">“trong khi làm sáng tỏ sự hoại diệt ấy Ngài đã xác định phần còn lại rằng: ‘Này Ānanda, Chánh Pháp có thể tồn tại một ngàn năm nếu các tỳ khưu ni không xuất gia. Này Ānanda, giờ đây Chánh Pháp sẽ tồn tại chỉ còn năm trăm năm.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/pli/ms</a></span>
+</div></div>
+
+Lời “năm trăm năm” là lời xác định phần còn lại sau một sự hao hụt, không phải lời bác bỏ khả năng chứng ngộ.
+
+### 4. Người bị phá sản
+
+<div class="kinh"><div class="kinh-head">Người bị phá sản · Mil 5.1.7 Saddhammantaradhānapañha</div><div class="kinh-body">
+<p class="pali">Yathā, mahārāja, puriso naṭṭhāyiko sabbasesakaṁ gahetvā janassa paridīpeyya ‘ettakaṁ me bhaṇḍaṁ naṭṭhaṁ, idaṁ sesakan’ti.</p>
+<p class="viet">“Tâu đại vương, giống như người bị phá sản, sau khi nắm chắc phần còn lại, có thể làm sáng tỏ đối với dân chúng rằng: ‘Phần hàng hóa của tôi bị mất mát là chừng này, đây là phần còn lại.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/pli/ms</a></span>
+</div></div>
+
+Người mất hàng hóa kể ra phần đã mất và phần còn lại; đức Phật cũng vậy.
+
+### 5. Hồ nước Chánh Pháp
+
+<div class="kinh"><div class="kinh-head">Hồ nước Chánh Pháp · Mil 5.1.7 Saddhammantaradhānapañha</div><div class="kinh-body">
+<p class="pali">Yadi tattha buddhaputtā ācārasīlaguṇavattapaṭipattimeghavassaṁ aparāparaṁ anuppabandhāpeyyuṁ abhivassāpeyyuṁ. Evamidaṁ jinasāsanavarasaddhammataḷāko ciraṁ dīghamaddhānaṁ tiṭṭheyya, arahantehi loko asuñño bhaveyya, imamatthaṁ bhagavatā sandhāya bhāsitaṁ ‘ime ca, subhadda, bhikkhū sammā vihareyyuṁ, asuñño loko arahantehi assā’ti.</p>
+<p class="viet">“Nếu những người con trai của đức Phật trong Giáo Pháp này có thể liên lục, có thể đổ xuống tuần tự cơn mưa từ đám mây tánh hạnh, giới đức, phận sự, và sự thực hành, như thế hồ nước Chánh Pháp cao quý trong Giáo Pháp của đấng Chiến Thắng có thể tồn tại thời gian lâu dài, và thế gian sẽ không thiếu vắng các vị A-la-hán.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/pli/ms</a></span>
+</div></div>
+
+Hồ nước không cạn khi mây mưa liên tục; Chánh Pháp không cạn khi người tu liên tục giữ giới và thực hành. Xem [giới](/tra-cuu/tam-hoc/).
+
+### 6. Căn bản là sự thực hành
+
+<div class="kinh"><div class="kinh-head">Căn bản là sự thực hành · Mil 5.1.7 Saddhammantaradhānapañha</div><div class="kinh-body">
+<p class="pali">Paṭipattimūlakaṁ, mahārāja, satthusāsanaṁ paṭipattikāraṇaṁ paṭipattiyā anantarahitāya tiṭṭhatī”ti.</p>
+<p class="viet">“Tâu đại vương, Giáo Pháp của bậc Đạo Sư có căn bản là sự thực hành, có cốt lõi là sự thực hành, còn tồn tại khi nào sự thực hành chưa bị biến mất.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/pli/ms</a></span>
+</div></div>
+
+Câu then chốt của bài: Giáo Pháp còn khi sự thực hành còn.
+
+### 7. Ba sự biến mất
+
+<div class="kinh"><div class="kinh-head">Ba sự biến mất · Mil 5.1.7 Saddhammantaradhānapañha</div><div class="kinh-body">
+<p class="pali">Adhigamantaradhānaṁ paṭipattantaradhānaṁ liṅgantaradhānaṁ, adhigame, mahārāja, antarahite suppaṭipannassāpi dhammābhisamayo na hoti, paṭipattiyā antarahitāya sikkhāpadapaññatti antaradhāyati, liṅgaṁyeva tiṭṭhati, liṅge antarahite paveṇupacchedo hoti, imāni kho, mahārāja, tīṇi antaradhānānī”ti.</p>
+<p class="viet">“Sự biến mất của việc chứng đắc, sự biến mất của việc thực hành, sự biến mất của tướng mạo. Tâu đại vương, khi việc chứng đắc bị biến mất, thì ngay cả đối với những người thực hành tốt đẹp cũng không có sự lãnh hội Giáo Pháp. Khi việc thực hành bị biến mất, thì điều học và sự quy định bị biến mất, chỉ còn tướng mạo tồn tại. Khi tướng mạo bị biến mất, thì có sự đứt đoạn của truyền thống.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.7/pli/ms</a></span>
+</div></div>
+
+Chứng đắc mất trước, rồi thực hành, cuối cùng là tướng mạo bên ngoài. Thứ tự này thường được các bản chú giải về sau nhắc lại.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 5.1.7, đoạn 7.3: bản Việt còn sót một dấu nháy đóng sau “các vị A-la-hán;” trước khi trích lời nói với Subhadda.
+
+## Ý nghĩa
+
+Câu hỏi này chạm tới nỗi lo “thời mạt pháp”. Nāgasena không phủ nhận lời tiên báo về sự suy giảm, nhưng chỉ ra rằng sự tồn tại của Chánh Pháp không do lịch định sẵn mà do người thực hành. Hồ nước, đống lửa, tấm gương đều cùng một ý: điều được nuôi dưỡng liên tục thì không tàn. Với người học hôm nay, câu “Giáo Pháp có căn bản là sự thực hành” là lời nhắc trách nhiệm hơn là lời tiên tri.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Chánh Pháp](/tra-cuu/chanh-phap/) · [A-la-hán](/tra-cuu/a-la-han/) · [Tam học](/tra-cuu/tam-hoc/) · [Tinh tấn](/tra-cuu/tinh-tan/) · [Tăng già](/tra-cuu/tang-gia/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/) · Tôn giả [Ānanda](/tra-cuu/ananda/) · Du sĩ Subhadda
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 5.1.7).
+- Mil 5.1.7 Saddhammantaradhānapañha: [Việt](https://suttacentral.net/mil5.1.7/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil5.1.7/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

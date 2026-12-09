@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tho-vedana-hero-v1.webp"
 group: than-tam
 summary: "Cảm giác đi kèm mọi kinh nghiệm: lạc, khổ, hoặc không khổ không lạc; uẩn thứ hai trong năm uẩn và lãnh vực thứ hai của bốn niệm xứ."
 posts:
+  - slug: "mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien"
+    title: "Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện (Milinda Vấn Đạo, Akusalacchedanapañha)"
   - slug: "mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong"
     title: "Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng (Milinda Vấn Đạo, Mil 3.3.8-3.3.14)"
   - slug: "mil3-2-pham-hanh-trinh"

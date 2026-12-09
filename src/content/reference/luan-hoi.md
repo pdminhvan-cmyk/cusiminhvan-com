@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-luan-hoi-hero-v1.webp"
 group: nen-tang
 summary: "Vòng lưu chuyển sanh tử không có khởi điểm của chúng sanh, do vô minh và tham ái dẫn dắt; chấm dứt khi chứng Niết-bàn."
 posts:
+  - slug: "mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them"
+    title: "Mil 5.1.9 - Câu Hỏi về Tính Chất Không Việc Gì Cần Phải Làm Thêm Nữa (Milinda Vấn Đạo, Uttarikaraṇīyapañha)"
   - slug: "mil5-1-6-cau-hoi-ve-su-nhap-thai"
     title: "Mil 5.1.6 - Câu Hỏi về Sự Nhập Vào Bào Thai (Milinda Vấn Đạo, Gabbhāvakkantipañha)"
   - slug: "mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1"

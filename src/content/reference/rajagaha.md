@@ -3,6 +3,8 @@ term: "Rājagaha (Vương Xá)"
 type: dia-danh
 summary: "Kinh đô nước Magadha; có Trúc Lâm tịnh xá."
 posts:
+  - slug: "mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien"
+    title: "Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện (Milinda Vấn Đạo, Akusalacchedanapañha)"
   - slug: "sa962-kinh-kien"
     title: "SA962 - Kinh Kiến"
   - slug: "ma165-kinh-on-tuyen-lam-thien-on-tuyen-lam-thien-kinh"

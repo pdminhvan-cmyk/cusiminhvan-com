@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-luc-thong-hero-v1.webp"
 group: qua-vi
 summary: "Sáu thắng trí: thần túc, thiên nhĩ, tha tâm, túc mạng, thiên nhãn và lậu tận; thông thứ sáu, lậu tận, là giải thoát."
 posts:
+  - slug: "mil5-1-10-cau-hoi-ve-nang-luc-than-thong"
+    title: "Mil 5.1.10 - Câu Hỏi về Sự Nhận Thức đối với Năng Lực của Thần Thông (Milinda Vấn Đạo, Iddhibaladassanapañha)"
   - slug: "mil5-1-5-vua-sivi-bo-thi-mat"
     title: "Mil 5.1.5 - Câu Hỏi về Sự Bố Thí Mắt của Đức Vua Sivi (Milinda Vấn Đạo, Sivirājacakkhudānapañha)"
   - slug: "mil5-1-2-cau-hoi-ve-ban-the-toan-tri"

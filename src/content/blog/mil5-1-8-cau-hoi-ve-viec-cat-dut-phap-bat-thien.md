@@ -1,0 +1,127 @@
+---
+title: "Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện (Milinda Vấn Đạo, Akusalacchedanapañha)"
+seoTitle: "Mil 5.1.8 - Phật hết bất thiện, sao vẫn chịu khổ thọ?"
+description: "Milinda Vấn Đạo 5.1.8: Phật đã thiêu đốt mọi pháp bất thiện, vì sao chân Ngài bị miểng đá làm chảy máu? Nāgasena: không phải mọi cảm thọ đều do nghiệp quá khứ."
+pubDate: 2028-04-25T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","nghiep","vedana","devadatta"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Iddhibalavagga, Akusalacchedanapañha"
+heroImage: "/images/posts/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien-hero-v1.webp"
+heroAlt: "Miểng đá vỡ rơi trên bàn chân bậc Giác Ngộ, minh họa cảm thọ không do nghiệp cũ"
+faq:
+  - { q: "Có phải mọi cảm thọ đều do nghiệp quá khứ?", a: "Không. Nāgasena kể tám nguồn: gió, mật, đàm, sự tụ hội của ba thứ ấy, thời tiết, sinh hoạt không điều độ, tác động bên ngoài, và quả của nghiệp. Phần do nghiệp là ít." }
+  - { q: "Vết thương ở chân đức Phật do đâu?", a: "Do tác động bên ngoài: Devadatta lăn đá, hai tảng đá khác chặn lại, miểng đá vỡ văng vào chân Ngài. Không phải do nghiệp quá khứ." }
+  - { q: "Lời dạy về tám nguồn cảm thọ có trong kinh nào?", a: "Trong lời Phật dạy Moliyasīvaka ở Tương Ưng Bộ (SN 36.21), được Nāgasena dẫn nguyên văn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.1.8, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.1.8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện* (<span class="pali">Akusala&shy;cchedana&shy;pañha</span>). Câu hỏi đối chọi: nếu đức Phật đã cắt đứt mọi pháp bất thiện thì sao Ngài còn bị thương, bị bệnh? Vua cho rằng mọi cảm thọ đều do nghiệp. Nāgasena kể tám nguồn của cảm thọ, dẫn lời Phật dạy Sīvaka và ví dụ cục đất rơi xuống đại địa.
+
+> 🔗 **Liên hệ trên site:** Bài trước: [Mil 5.1.7 - Sự Biến Mất của Chánh Pháp](/blog/mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap/); bài kế: [Mil 5.1.9 - Không Còn Việc Phải Làm Thêm](/blog/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · [Mil 5.1.4 - Câu Hỏi về Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/) · [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/) · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · [Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp](/blog/mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap/) · **Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện** · [Mil 5.1.9 - Câu Hỏi về Việc Không Còn Phải Làm Thêm](/blog/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them/) · [Mil 5.1.10 - Câu Hỏi về Năng Lực Thần Thông](/blog/mil5-1-10-cau-hoi-ve-nang-luc-than-thong/) · các bài còn lại (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 5.1.8 là câu hỏi thứ tám của Phẩm Thần Lực. Sự việc miểng đá ở [Rājagaha](/tra-cuu/rajagaha/) do [Devadatta](/tra-cuu/devadatta/) gây ra, và lương y [Jīvaka](/tra-cuu/jivaka/) chữa trị cho Phật, là những chuyện quen thuộc trong Luật tạng và chú giải.
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Mọi cảm thọ đều do nghiệp?
+
+<div class="kinh"><div class="kinh-head">Mọi cảm thọ đều do nghiệp? · Mil 5.1.8 Akusalacchedanapañha</div><div class="kinh-body">
+<p class="pali">Natthi, bhante, vinā kammena vedayitaṁ, sabbaṁ taṁ vedayitaṁ kammamūlakaṁ, taṁ kammeneva vedayati, ayampi ubhato koṭiko pañho tavānuppatto, so tayā nibbāhitabbo”ti.</p>
+<p class="viet">“Thưa ngài, không có cảm thọ tách rời khỏi nghiệp, tất cả cảm thọ ấy có gốc rễ ở nghiệp, được cảm nhận chỉ do nghiệp.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/pli/ms</a></span>
+</div></div>
+
+Đây là tiền đề của vua, cũng là quan điểm mà kinh gọi là “mọi cảm thọ do việc làm trong quá khứ”.
+
+### 2. Tám lý do của cảm thọ
+
+<div class="kinh"><div class="kinh-head">Tám lý do của cảm thọ · Mil 5.1.8 Akusalacchedanapañha</div><div class="kinh-body">
+<p class="pali">“Na hi, mahārāja, sabbaṁ taṁ vedayitaṁ kammamūlakaṁ. Aṭṭhahi, mahārāja, kāraṇehi vedayitāni uppajjanti, yehi kāraṇehi puthū sattā vedanā vediyanti.</p>
+<p class="viet">“Tâu đại vương, không hẳn tất cả cảm thọ ấy có gốc rễ ở nghiệp. Tâu đại vương, các cảm thọ sanh lên do tám lý do, do các lý do ấy chúng sanh phàm phu cảm nhận các thọ.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/pli/ms</a></span>
+</div></div>
+
+Xem [thọ](/tra-cuu/tho-vedana/).
+
+### 3. Phần do nghiệp là ít
+
+<div class="kinh"><div class="kinh-head">Phần do nghiệp là ít · Mil 5.1.8 Akusalacchedanapañha</div><div class="kinh-body">
+<p class="pali">Iti kho, mahārāja, appaṁ kammavipākajaṁ, bahutaraṁ avasesaṁ. Tattha bālā ‘sabbaṁ kammavipākajaṁ yevā’ti atidhāvanti. Taṁ kammaṁ na sakkā vinā buddhañāṇena vavatthānaṁ kātuṁ.</p>
+<p class="viet">“Tâu đại vương, như thế do quả thành tựu của nghiệp thì ít, phần còn lại thì nhiều hơn. Ở đây, những kẻ ngu vượt quá (khi cho rằng): ‘Tất cả đều do quả thành tựu của nghiệp;’ thiếu đi trí tuệ của đức Phật không thể thực hiện việc xác định đối với nghiệp ấy.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/pli/ms</a></span>
+</div></div>
+
+Chỉ trí tuệ của đức Phật mới phân định được phần nào do [nghiệp](/tra-cuu/nghiep/); người thường quy hết cho nghiệp là “vượt quá”.
+
+### 4. Hòn đá của Devadatta
+
+<div class="kinh"><div class="kinh-head">Hòn đá của Devadatta · Mil 5.1.8 Akusalacchedanapañha</div><div class="kinh-body">
+<p class="pali">Devadatto hi, mahārāja, bahūni jātisatasahassāni tathāgate āghātaṁ bandhi, so tena āghātena mahatiṁ garuṁ silaṁ gahetvā ‘matthake pātessāmī’ti muñci, athaññe dve selā āgantvā taṁ silaṁ tathāgataṁ asampattaṁyeva sampaṭicchiṁsu, tāsaṁ pahārena papaṭikā bhijjitvā bhagavato pāde patitvā ruhiraṁ uppādesi, kammavipākato vā, mahārāja, bhagavato esā vedanā nibbattā kiriyato vā, tatuddhaṁ natthaññā vedanā.</p>
+<p class="viet">“Tâu đại vương, bởi vì Devadatta đã buộc oan trái với đức Như Lai nhiều trăm ngàn kiếp sống. Do sự oan trái ấy, kẻ ấy đã cầm lấy hòn đá to nặng rồi buông ra (nghĩ rằng): ‘Ta sẽ làm cho rơi ở đỉnh đầu.’ Khi ấy, có hai tảng đá khác đã tiến đến hứng chịu hòn đá ấy khi còn chưa chạm vào đức Như Lai. Do sự va chạm của chúng, có miểng đá bị bể đã rơi vào bàn chân của đức Thế Tôn và làm chảy máu.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/pli/ms</a></span>
+</div></div>
+
+Oan trái của Devadatta kéo dài nhiều trăm ngàn kiếp sống, nhưng vết thương là do hành động ngay lúc ấy.
+
+### 5. Cục đất rơi xuống đại địa
+
+<div class="kinh"><div class="kinh-head">Cục đất rơi xuống đại địa · Mil 5.1.8 Akusalacchedanapañha</div><div class="kinh-body">
+<p class="pali">Yathā leḍḍu pubbe akatena mahāpathaviyaṁ nipatati; evameva kho, mahārāja, tathāgatassa pubbe akatena sā sakalikā pāde nipatitā.</p>
+<p class="viet">“Giống như cục đất rơi xuống đại địa cầu không do nghiệp đã làm trước đây, tâu đại vương, tương tợ y như thế đối với đức Như Lai miểng đá ấy đã rơi xuống ở bàn chân không do nghiệp đã làm trước đây.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/pli/ms</a></span>
+</div></div>
+
+Đại địa không có nghiệp nào khiến cục đất rơi vào nó; người ta đào xới đất cũng không vì nghiệp của đất.
+
+### 6. Lời dạy Sīvaka
+
+<div class="kinh"><div class="kinh-head">Lời dạy Sīvaka · Mil 5.1.8 Akusalacchedanapañha</div><div class="kinh-body">
+<p class="pali">Tatra, sīvaka, ye te samaṇabrāhmaṇā evaṁvādino evaṁdiṭṭhino “yaṁ kiñcāyaṁ purisapuggalo paṭisaṁvedeti sukhaṁ vā dukkhaṁ vā adukkhamasukhaṁ vā, sabbaṁ taṁ pubbe katahetū”ti. Yañca sāmaṁ ñātaṁ, tañca atidhāvanti, yañca loke saccasammataṁ, tañca atidhāvanti. Tasmā tesaṁ samaṇabrāhmaṇānaṁ micchāti vadāmi.</p>
+<p class="viet">“Này Sīvaka, về điều này những Sa-môn, Bà-la-môn nào có học thuyết như vầy, có quan điểm như vầy: ‘Bất cứ điều gì mà người nam này cảm giác được, là lạc, hay là khổ, hay là không khổ không lạc, tất cả điều ấy có nhân là việc đã làm trong quá khứ,’ họ vượt quá điều đã được tự mình biết, họ vượt quá điều đã được chấp nhận là sự thật ở thế gian. Vì thế, Ta nói rằng: ‘Điều sai trái thuộc về các Sa-môn, Bà-la-môn ấy.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.8/pli/ms</a></span>
+</div></div>
+
+Phật bác bỏ thuyết “tất cả do việc làm trong quá khứ” vì nó vượt quá điều tự mình biết và điều thế gian công nhận.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 5.1.8, đoạn 5.2: bản Việt in “đo đứng”, nên đọc là “do đứng”.
+- Mil 5.1.8, đoạn 12.1: Pāḷi mở đầu lời dạy Sīvaka bằng thọ do mật, bản Việt theo đúng thứ tự này (khác với danh sách tám nguồn ở đoạn 4.4, mở đầu bằng gió).
+
+## Ý nghĩa
+
+Câu hỏi này sửa một hiểu lầm phổ biến: xem mọi đau khổ là “quả báo”. Theo Nāgasena, phần lớn cảm thọ đến từ thân thể, thời tiết, cách sống và tác động bên ngoài; phần do nghiệp quá khứ là ít. Hiểu như vậy giúp người học không đổ lỗi cho người bệnh, cũng không buông xuôi trước những gì có thể chữa trị, và hiểu rằng thân của bậc Giác Ngộ vẫn là thân tứ đại.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Nghiệp](/tra-cuu/nghiep/) · [Thọ](/tra-cuu/tho-vedana/) · [Tứ đại](/tra-cuu/tu-dai/) · [Như Lai](/tra-cuu/nhu-lai/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/) · [Devadatta](/tra-cuu/devadatta/) · Lương y [Jīvaka](/tra-cuu/jivaka/) · Moliyasīvaka · [Rājagaha](/tra-cuu/rajagaha/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 5.1.8).
+- Mil 5.1.8 Akusalacchedanapañha: [Việt](https://suttacentral.net/mil5.1.8/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil5.1.8/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

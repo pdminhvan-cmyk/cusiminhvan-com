@@ -105,6 +105,10 @@ Cùng câu chuyện này được kể dài hơn trong Trường Bộ 16 và tro
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 5.1.10 - Câu Hỏi về Năng Lực Thần Thông](/blog/mil5-1-10-cau-hoi-ve-nang-luc-than-thong/): vua Milinda hỏi vì sao Như Lai có thể sống một kiếp mà lại báo ba tháng nữa viên tịch (cùng sự kiện).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Ānanda](/tra-cuu/ananda/) · [Ma vương](/tra-cuu/ma-vuong/)

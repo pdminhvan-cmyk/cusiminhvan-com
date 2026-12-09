@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-thien-jhana-hero-v1.webp"
 group: tu-tap
 summary: "Bốn tầng định sâu: sơ thiền có tầm có tứ, rồi lần lượt lắng tầm tứ, ly hỷ, xả lạc, đến thiền thứ tư xả niệm thanh tịnh."
 posts:
+  - slug: "mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them"
+    title: "Mil 5.1.9 - Câu Hỏi về Tính Chất Không Việc Gì Cần Phải Làm Thêm Nữa (Milinda Vấn Đạo, Uttarikaraṇīyapañha)"
   - slug: "sa1042-kinh-be-la-ma"
     title: "SA1042 - Kinh Bề-la-ma (Tạp A-hàm 1042, tương đương MN41)"
   - slug: "ma79-kinh-huu-thang-thien-huu-thang-thien-kinh"

@@ -1,0 +1,126 @@
+---
+title: "Mil 5.1.10 - Câu Hỏi về Sự Nhận Thức đối với Năng Lực của Thần Thông (Milinda Vấn Đạo, Iddhibaladassanapañha)"
+seoTitle: "Mil 5.1.10 - Sống thêm một kiếp hay viên tịch sau ba tháng?"
+description: "Milinda Vấn Đạo 5.1.10: Phật nói Như Lai có thể sống một kiếp nhờ bốn như ý túc, lại báo ba tháng nữa viên tịch. Nāgasena: đó là lời tán dương thần thông."
+pubDate: 2028-04-27T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","than-thong","tu-nhu-y-tuc","niet-ban"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Iddhibalavagga, Iddhibaladassanapañha"
+heroImage: "/images/posts/mil5-1-10-cau-hoi-ve-nang-luc-than-thong-hero-v1.webp"
+heroAlt: "Con tuấn mã phi quanh trái đất giữa biển cả, minh họa năng lực thần thông của đức Phật"
+faq:
+  - { q: "Phật nói Như Lai có thể sống bao lâu?", a: "Một kiếp hoặc hơn một kiếp nếu mong muốn, nhờ bốn nền tảng thần thông đã được tu tập. Ở đây “kiếp” được hiểu là kiếp của tuổi thọ." }
+  - { q: "Sao Phật lại báo ba tháng nữa sẽ viên tịch?", a: "Vì Ngài không mong muốn bất cứ sự hiện hữu nào. Lời về một kiếp là để tán dương năng lực thần thông, không phải để tự khen mình." }
+  - { q: "Ví dụ con ngựa thuần chủng nói gì?", a: "Vua khen ngựa có thể đi quanh trái đất trong chốc lát; dù không phô bày ra, khả năng ấy vẫn có thật. Năng lực thần thông của đức Phật cũng vậy." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.1.10, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.1.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Sự Nhận Thức đối với Năng Lực của Thần Thông* (<span class="pali">Iddhi&shy;bala&shy;dassana&shy;pañha</span>). Câu hỏi đối chọi giữa lời Phật “Như Lai có thể sống một kiếp hoặc hơn” và lời báo “ba tháng nữa Như Lai viên tịch”. Nāgasena giải: lời trước tán dương năng lực thần thông, như vua khen con ngựa quý; đức Phật không ham muốn sự hiện hữu, xem nó như phân bò dù chút ít.
+
+> 🔗 **Liên hệ trên site:** Sự kiện xả bỏ thọ hành xem [Ud 6.1 - Kinh Xả Bỏ Thọ Hành](/blog/ud6-1-kinh-xa-bo-tho-hanh/). Bài trước: [Mil 5.1.9 - Không Còn Việc Phải Làm Thêm](/blog/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · [Mil 5.1.4 - Câu Hỏi về Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/) · [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/) · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · [Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp](/blog/mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap/) · [Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện](/blog/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien/) · [Mil 5.1.9 - Câu Hỏi về Việc Không Còn Phải Làm Thêm](/blog/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them/) · **Mil 5.1.10 - Câu Hỏi về Năng Lực Thần Thông** · các bài còn lại (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 5.1.10 là câu hỏi cuối của Phẩm Thần Lực (<span class="pali">Iddhibalavagga</span>). Hai lời được dẫn nằm trong kinh Đại Bát-niết-bàn và Kinh Phật Tự Thuyết 6.1, ở điện Cāpāla, Vesālī. Xem [bốn như ý túc](/tra-cuu/tu-nhu-y-tuc/).
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Một kiếp hoặc hơn một kiếp
+
+<div class="kinh"><div class="kinh-head">Một kiếp hoặc hơn một kiếp · Mil 5.1.10 Iddhibaladassanapañha</div><div class="kinh-body">
+<p class="pali">“Bhante nāgasena, bhāsitampetaṁ bhagavatā— ‘tathāgatassa kho, ānanda, cattāro iddhipādā bhāvitā bahulīkatā yānīkatā vatthukatā anuṭṭhitā paricitā susamāraddhā, so ākaṅkhamāno, ānanda, tathāgato kappaṁ vā tiṭṭheyya kappāvasesaṁ vā’ti.</p>
+<p class="viet">“Này Ānanda, bốn nền tảng về thần thông của Như Lai đã được tu tập, được thực hành thường xuyên, được tạo thành phương tiện, được tạo thành nền tảng, được thiết lập, được tích lũy, được khởi đầu tốt đẹp. Này Ānanda, Như Lai trong khi mong muốn có thể tồn tại một kiếp hoặc hơn một kiếp.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/pli/ms</a></span>
+</div></div>
+
+Bốn nền tảng thần thông là [bốn như ý túc](/tra-cuu/tu-nhu-y-tuc/): dục, tinh tấn, tâm, thẩm sát.
+
+### 2. Ba tháng nữa viên tịch
+
+<div class="kinh"><div class="kinh-head">Ba tháng nữa viên tịch · Mil 5.1.10 Iddhibaladassanapañha</div><div class="kinh-body">
+<p class="pali">Puna ca bhaṇitaṁ— ‘ito tiṇṇaṁ māsānaṁ accayena tathāgato parinibbāyissatī’ti.</p>
+<p class="viet">“Từ nay cho đến hết ba tháng, Như Lai sẽ viên tịch Niết Bàn.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/pli/ms</a></span>
+</div></div>
+
+Lời báo trước việc nhập [Niết Bàn](/tra-cuu/niet-ban/).
+
+### 3. Kiếp của tuổi thọ
+
+<div class="kinh"><div class="kinh-head">Kiếp của tuổi thọ · Mil 5.1.10 Iddhibaladassanapañha</div><div class="kinh-body">
+<p class="pali">“Bhāsitampetaṁ, mahārāja, bhagavatā ‘tathāgatassa kho, ānanda, cattāro iddhipādā bhāvitā …pe… kappāvasesaṁ vā’ti, temāsaparicchedo ca bhaṇito, so ca pana kappo āyukappo vuccati.</p>
+<p class="viet">“Và hơn nữa, kiếp ấy được gọi là kiếp của tuổi thọ.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/pli/ms</a></span>
+</div></div>
+
+Nāgasena giới hạn nghĩa chữ “kiếp” (<span class="pali">kappa</span>): không phải đại kiếp của thế giới mà là trọn tuổi thọ của loài người thời ấy. Xem [kiếp](/tra-cuu/kiep/).
+
+### 4. Con ngựa thuần chủng
+
+<div class="kinh"><div class="kinh-head">Con ngựa thuần chủng · Mil 5.1.10 Iddhibaladassanapañha</div><div class="kinh-body">
+<p class="pali">Yathā, mahārāja, rañño assājānīyo bhaveyya sīghagati anilajavo, tassa rājā javabalaṁ parikittayanto sanegamajānapadabhaṭabalabrāhmaṇagahapatikaamaccajanamajjhe evaṁ vadeyya ‘ākaṅkhamāno me, bho, ayaṁ hayavaro sāgarajalapariyantaṁ mahiṁ anuvicaritvā khaṇena idhāgaccheyyā’ti, na ca taṁ javagatiṁ tassaṁ parisāyaṁ dasseyya, vijjati ca so javo tassa, samattho ca so khaṇena sāgarajalapariyantaṁ mahiṁ anuvicarituṁ.</p>
+<p class="viet">“Tâu đại vương, giống như con ngựa thuần chủng của đức vua có sự di chuyển nhanh với tốc độ của gió. Đức vua trong khi tán dương năng lực về tốc độ của con ngựa có thể nói ở giữa dân chúng gồm có thị dân, dân chúng, nhân công, binh lính, Bà-la-môn, gia chủ, và các quan đại thần như vầy: ‘Này các khanh, con ngựa quý giá này của trẫm trong khi mong muốn có thể đi dọc theo trái đất được bao quanh bởi nước của biển cả rồi đi về đây trong giây lát.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/pli/ms</a></span>
+</div></div>
+
+Khả năng có thật dù không được phô bày.
+
+### 5. Phân bò dù chút ít
+
+<div class="kinh"><div class="kinh-head">Phân bò dù chút ít · Mil 5.1.10 Iddhibaladassanapañha</div><div class="kinh-body">
+<p class="pali">Bhāsitampetaṁ, mahārāja, bhagavatā— ‘seyyathāpi, bhikkhave, appamattakopi gūtho duggandho hoti; evameva kho ahaṁ, bhikkhave, appamattakampi bhavaṁ na vaṇṇemi antamaso accharāsaṅghātamattampī’ti api nu kho, mahārāja, bhagavā sabbabhavagatiyoniyo gūthasamaṁ disvā iddhibalaṁ nissāya bhavesu chandarāgaṁ kareyyā”ti?</p>
+<p class="viet">“Này các tỳ khưu, cũng như phân bò dầu chỉ chút ít cũng có mùi thối, này các tỳ khưu, tương tợ y như thế Ta không ca ngợi về sự hiện hữu dầu chỉ chút ít, thậm chí chỉ là thời gian của một khảy móng tay.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/pli/ms</a></span>
+</div></div>
+
+Lời Phật trong Tăng Chi Bộ, được dẫn để cho thấy Ngài không ham sống thêm.
+
+### 6. Tiếng rống sư tử
+
+<div class="kinh"><div class="kinh-head">Tiếng rống sư tử · Mil 5.1.10 Iddhibaladassanapañha</div><div class="kinh-body">
+<p class="pali">“Tena hi, mahārāja, bhagavā iddhibalaṁ parikittayamāno evarūpaṁ buddhasīhanādamabhinadī”ti.</p>
+<p class="viet">“Tâu đại vương, chính vì điều ấy trong khi tán dương năng lực của thần thông đức Thế Tôn đã gầm lên tiếng rống sư tử của bậc Giác Ngộ có hình thức như thế.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.10/pli/ms</a></span>
+</div></div>
+
+Lời về một kiếp là tiếng rống sư tử tán dương năng lực thần thông, không phải lời hứa sẽ ở lại. Xem [lục thông](/tra-cuu/luc-thong/).
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 5.1.10, đoạn 1.6 và 2.1: Pāḷi lược bằng …pe…, bản Việt rút gọn tương ứng và in liền “đã được tu tập,có thể”.
+
+## Ý nghĩa
+
+Câu hỏi khép lại Phẩm Thần Lực bằng một điểm tinh tế: có năng lực không có nghĩa là phải dùng. Đức Phật có thể sống lâu hơn nhưng không mong cầu sự hiện hữu, vì với Ngài mọi cõi, mọi hữu đều như phân bò dù chỉ chút ít. Người học thấy ở đây hình ảnh bậc tự do thật sự: không bị năng lực của chính mình ràng buộc, chọn ra đi đúng lúc.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Bốn như ý túc](/tra-cuu/tu-nhu-y-tuc/) · [Lục thông](/tra-cuu/luc-thong/) · [Tam minh](/tra-cuu/tam-minh/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Kiếp](/tra-cuu/kiep/) · [Niết Bàn](/tra-cuu/niet-ban/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/) · Tôn giả [Ānanda](/tra-cuu/ananda/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 5.1.10).
+- Mil 5.1.10 Iddhibaladassanapañha: [Việt](https://suttacentral.net/mil5.1.10/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil5.1.10/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

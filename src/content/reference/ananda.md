@@ -3,6 +3,10 @@ term: "Tôn giả Ānanda"
 type: nhan-vat
 summary: "Thị giả thân cận của Đức Phật; bạch Phật câu chuyện trong MN136."
 posts:
+  - slug: "mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap"
+    title: "Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp (Milinda Vấn Đạo, Saddhammantaradhānapañha)"
+  - slug: "mil5-1-10-cau-hoi-ve-nang-luc-than-thong"
+    title: "Mil 5.1.10 - Câu Hỏi về Sự Nhận Thức đối với Năng Lực của Thần Thông (Milinda Vấn Đạo, Iddhibaladassanapañha)"
   - slug: "mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta"
     title: "Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta (Milinda Vấn Đạo, Devadattapabbajjapañha)"
   - slug: "mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong"

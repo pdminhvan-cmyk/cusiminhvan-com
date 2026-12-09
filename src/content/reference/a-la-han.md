@@ -4,6 +4,8 @@ type: thuat-ngu
 group: qua-vi
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap"
+    title: "Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp (Milinda Vấn Đạo, Saddhammantaradhānapañha)"
   - slug: "mil3-2-pham-hanh-trinh"
     title: "Mil 3.2 - Phẩm Hành Trình (Milinda Vấn Đạo, Addhānavagga)"
   - slug: "mil2b-ngoai-thuyet-nagasena-den-sagala"

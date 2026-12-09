@@ -1,0 +1,122 @@
+---
+title: "Mil 5.1.9 - Câu Hỏi về Tính Chất Không Việc Gì Cần Phải Làm Thêm Nữa (Milinda Vấn Đạo, Uttarikaraṇīyapañha)"
+seoTitle: "Mil 5.1.9 - Đã xong việc, sao Phật còn thiền tịnh?"
+description: "Milinda Vấn Đạo 5.1.9: mọi việc của Như Lai đã xong dưới cội Bồ Đề, vậy sao Ngài còn thiền tịnh ba tháng? Nāgasena kể hai mươi tám đức tính và bốn lý do."
+pubDate: 2028-04-26T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","thien-dinh","nhu-lai","doc-cu"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Iddhibalavagga, Uttarikaraṇīyapañha"
+heroImage: "/images/posts/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them-hero-v1.webp"
+heroAlt: "Bậc Giác Ngộ ngồi thiền tịnh một mình trong rừng, minh họa ba tháng thiền tịnh của Như Lai"
+faq:
+  - { q: "Vua Milinda hỏi điều gì?", a: "Nếu mọi việc của Như Lai đã hoàn tất dưới cội Bồ Đề thì thiền tịnh ba tháng là thừa; thiền tịnh chỉ dành cho người còn việc phải làm, như thuốc chỉ cho người bệnh." }
+  - { q: "Vì sao chư Phật vẫn thiền tịnh?", a: "Vì nhớ lại thiền tịnh đã giúp các Ngài đạt Toàn Tri, như người được vua ban ân vẫn đến phục vụ vua, người khỏi bệnh vẫn đến thăm thầy thuốc." }
+  - { q: "Bốn lý do chư Phật thiền tịnh là gì?", a: "Vì sự an lạc khi trú, vì đức hạnh không lỗi lầm, vì là con đường của bậc Thánh, và vì được tất cả chư Phật tán dương." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.1.9, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.1.9/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Tính Chất Không Việc Gì Cần Phải Làm Thêm Nữa* (<span class="pali">Uttari&shy;karaṇīya&shy;pañha</span>). Câu hỏi đối chọi giữa lời “mọi việc của Như Lai đã xong dưới cội Bồ Đề” và việc đức Phật thiền tịnh ba tháng. Nāgasena đáp rằng chư Phật thiền tịnh không vì còn việc phải làm mà vì thấy rõ công đức của thiền tịnh: hai mươi tám đức tính và bốn lý do.
+
+> 🔗 **Liên hệ trên site:** Bài trước: [Mil 5.1.8 - Cắt Đứt Pháp Bất Thiện](/blog/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien/); bài kế: [Mil 5.1.10 - Năng Lực Thần Thông](/blog/mil5-1-10-cau-hoi-ve-nang-luc-than-thong/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · [Mil 5.1.4 - Câu Hỏi về Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/) · [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/) · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · [Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp](/blog/mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap/) · [Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện](/blog/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien/) · **Mil 5.1.9 - Câu Hỏi về Việc Không Còn Phải Làm Thêm** · [Mil 5.1.10 - Câu Hỏi về Năng Lực Thần Thông](/blog/mil5-1-10-cau-hoi-ve-nang-luc-than-thong/) · các bài còn lại (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 5.1.9 là câu hỏi thứ chín của Phẩm Thần Lực. “Thiền tịnh” (<span class="pali">paṭisallāna</span>) là sống độc cư, rút lui khỏi giao tiếp để an trú trong định; kinh ghi đức Phật có lúc thiền tịnh ba tháng, chỉ cho người mang thức ăn đến gần.
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Mọi việc đã hoàn tất
+
+<div class="kinh"><div class="kinh-head">Mọi việc đã hoàn tất · Mil 5.1.9 Uttarikaraṇīyapañha</div><div class="kinh-body">
+<p class="pali">“Bhante nāgasena, tumhe bhaṇatha— ‘yaṁ kiñci karaṇīyaṁ tathāgatassa, sabbaṁ taṁ bodhiyāyeva mūle pariniṭṭhitaṁ, natthi tathāgatassa uttariṁ karaṇīyaṁ, katassa vā paticayo’ti, idañca temāsaṁ paṭisallānaṁ dissati.</p>
+<p class="viet">“Bất cứ việc gì cần phải làm đối với đức Như Lai, tất cả các việc ấy đã được hoàn tất ở ngay tại gốc cây Bồ Đề. Đối với đức Như Lai, không có việc gì cần phải làm thêm nữa, hoặc sự tích lũy thêm đối với việc đã làm.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/pli/ms</a></span>
+</div></div>
+
+Đây là lời Nāgasena từng nói, nay vua dùng lại để đặt câu hỏi.
+
+### 2. Thuốc cho người bệnh
+
+<div class="kinh"><div class="kinh-head">Thuốc cho người bệnh · Mil 5.1.9 Uttarikaraṇīyapañha</div><div class="kinh-body">
+<p class="pali">Natthi katakaraṇīyassa paṭisallānaṁ, sakaraṇīyasseva paṭisallānaṁ yathā nāma byādhitasseva bhesajjena karaṇīyaṁ hoti, abyādhitassa kiṁ bhesajjena. Chātasseva bhojanena karaṇīyaṁ hoti, achātassa kiṁ bhojanena.</p>
+<p class="viet">“Không có thiền tịnh đối với người có việc cần phải làm đã được làm xong, thiền tịnh là chỉ riêng đối với người có việc cần phải làm. Giống như chỉ riêng đối với người bị bệnh thì có việc cần phải làm với thuốc men, còn đối với người không bị bệnh thì có việc gì với thuốc men? Chỉ riêng đối với người đói thì có việc cần phải làm với thức ăn, còn đối với người không đói thì có việc gì với thức ăn?”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/pli/ms</a></span>
+</div></div>
+
+Lập luận của vua: phương tiện chỉ cần khi còn mục đích chưa đạt.
+
+### 3. Người được vua ban ân
+
+<div class="kinh"><div class="kinh-head">Người được vua ban ân · Mil 5.1.9 Uttarikaraṇīyapañha</div><div class="kinh-body">
+<p class="pali">Yathā, mahārāja, puriso rañño santikā laddhavaro paṭiladdhabhogo taṁ sukataguṇamanussaranto aparāparaṁ rañño upaṭṭhānaṁ eti;</p>
+<p class="viet">“Tâu đại vương, giống như người nam đã nhận được ân huệ, đã đạt được của cải nhờ vào sự thân cận đức vua. Trong khi nhớ lại đức tính đã được thực hiện tốt đẹp ấy, gã liên tục đi đến phục vụ đức vua.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/pli/ms</a></span>
+</div></div>
+
+Thiền tịnh là điều đã đưa chư Phật đến Toàn Tri; các Ngài trở lại với nó vì nhớ ơn, không vì thiếu.
+
+### 4. Hai mươi tám đức tính
+
+<div class="kinh"><div class="kinh-head">Hai mươi tám đức tính · Mil 5.1.9 Uttarikaraṇīyapañha</div><div class="kinh-body">
+<p class="pali">Idha, mahārāja, paṭisallānaṁ paṭisallīyamānaṁ attānaṁ rakkhati, āyuṁ vaḍḍheti, balaṁ deti, vajjaṁ pidahati, ayasamapaneti, yasamupaneti, aratiṁ vinodeti, ratimupadahati, bhayamapaneti, vesārajjaṁ karoti, kosajjamapaneti, vīriyamabhijaneti, rāgamapaneti, dosamapaneti, mohamapaneti, mānaṁ nihanti, vitakkaṁ bhañjati, cittaṁ ekaggaṁ karoti, mānasaṁ snehayati, hāsaṁ janeti, garukaṁ karoti, lābhamuppādayati, namassiyaṁ karoti, pītiṁ pāpeti, pāmojjaṁ karoti, saṅkhārānaṁ sabhāvaṁ dassayati, bhavappaṭisandhiṁ ugghāṭeti, sabbasāmaññaṁ deti.</p>
+<p class="viet">“Tâu đại vương, ở đây thiền tịnh hộ trì bản thân người đang thiền tịnh, làm tăng trưởng tuổi thọ, ban cho sức mạnh, lấp lại tội lỗi, loại trừ điều tai tiếng, đem lại danh tiếng, xua đi sự không hứng thú, cung cấp sự hứng thú, loại trừ sự sợ hãi, làm sanh lên sự tự tin, loại trừ sự lười biếng, tạo ra sự tinh tấn, loại trừ sự tham đắm, loại trừ sự sân hận, loại trừ sự si mê, tiêu diệt sự ngã mạn, phá vỡ sự suy tư, làm cho tâm chuyên nhất, làm cho tâm được trong sáng, sanh ra sự tươi vui, tạo sự kính trọng, làm cho đạt được sự lợi ích, tạo sự cung kính, khiến cho thành tựu hỷ, tạo sự hân hoan, làm cho thấy được bản thể của các sự tạo tác, diệt trừ sự nối liền với việc tái sanh, ban cho toàn bộ Sa-môn hạnh.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/pli/ms</a></span>
+</div></div>
+
+Danh sách đi từ lợi ích thân thể (tuổi thọ, sức mạnh) đến lợi ích tâm (đoạn [tam độc](/tra-cuu/tam-doc/), tâm chuyên nhất) và cuối cùng là đoạn tái sanh. Xem [Sa-môn](/tra-cuu/sa-mon/).
+
+### 5. Bốn lý do
+
+<div class="kinh"><div class="kinh-head">Bốn lý do · Mil 5.1.9 Uttarikaraṇīyapañha</div><div class="kinh-body">
+<p class="pali">Vihāraphāsutāyapi, mahārāja, tathāgatā paṭisallānaṁ sevanti, anavajjaguṇabahulatāyapi tathāgatā paṭisallānaṁ sevanti, asesaariyavīthitopi tathāgatā paṭisallānaṁ sevanti, sabbabuddhānaṁ thutathomitavaṇṇitapasatthatopi tathāgatā paṭisallānaṁ sevanti.</p>
+<p class="viet">“Tâu đại vương, các đức Như Lai tiến hành thiền tịnh vì tính chất an lạc của việc cư trú, các đức Như Lai tiến hành thiền tịnh nhằm sự gia tăng đức hạnh của việc không phạm lỗi lầm, các đức Như Lai tiến hành thiền tịnh vì đường lối trọn vẹn của bậc Thánh, các đức Như Lai tiến hành thiền tịnh vì đã được tán dương, khen ngợi, ca tụng của tất cả chư Phật.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/pli/ms</a></span>
+</div></div>
+
+Lý do thứ nhất là “an trú lạc trong hiện tại”, điều kinh thường nói về bậc đã xong việc.
+
+### 6. Không phải vì còn việc phải làm
+
+<div class="kinh"><div class="kinh-head">Không phải vì còn việc phải làm · Mil 5.1.9 Uttarikaraṇīyapañha</div><div class="kinh-body">
+<p class="pali">Iti kho, mahārāja, tathāgatā paṭisallānaṁ sevanti na sakaraṇīyatāya, na katassa vā paticayāya, atha kho guṇavisesadassāvitāya tathāgatā paṭisallānaṁ sevantī”ti.</p>
+<p class="viet">“Tâu đại vương, như thế các đức Như Lai tiến hành thiền tịnh không phải vì có việc gì cần phải làm, không phải vì sự tích lũy thêm đối với việc đã làm. Quả vậy, các đức Như Lai tiến hành thiền tịnh vì thấy được tính chất đặc biệt về đức tính (của thiền tịnh).”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.9/pli/ms</a></span>
+</div></div>
+
+Câu kết của Nāgasena tách rời thiền tịnh khỏi ý niệm “còn thiếu”. Xem [thiền](/tra-cuu/thien-jhana/).
+
+## Ý nghĩa
+
+Câu hỏi này giúp thấy thiền định không chỉ là phương tiện để đạt một mục đích rồi bỏ. Với bậc đã xong việc, thiền tịnh là nơi an trú, là gương mẫu cho người sau, và là con đường chung của chư Thánh. Với người còn đang tu, danh sách hai mươi tám đức tính là lời khích lệ cụ thể: từ sức khỏe, sự tự tin đến tâm trong sáng, mỗi lần ngồi yên đều có lợi ích.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Thiền](/tra-cuu/thien-jhana/) · [Như Lai](/tra-cuu/nhu-lai/) · [Sa-môn](/tra-cuu/sa-mon/) · [Tam độc](/tra-cuu/tam-doc/) · [Luân hồi](/tra-cuu/luan-hoi/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/) · [Đức Phật](/tra-cuu/duc-phat/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 5.1.9).
+- Mil 5.1.9 Uttarikaraṇīyapañha: [Việt](https://suttacentral.net/mil5.1.9/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil5.1.9/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-kiep-hero-v1.webp"
 group: nen-tang
 summary: "Đơn vị thời gian cực dài trong kinh Phật (Pali kappa, Sanskrit kalpa), dùng để nói luân hồi vô thỉ."
 posts:
+  - slug: "mil5-1-10-cau-hoi-ve-nang-luc-than-thong"
+    title: "Mil 5.1.10 - Câu Hỏi về Sự Nhận Thức đối với Năng Lực của Thần Thông (Milinda Vấn Đạo, Iddhibaladassanapañha)"
   - slug: "mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta"
     title: "Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta (Milinda Vấn Đạo, Devadattapabbajjapañha)"
 related: []

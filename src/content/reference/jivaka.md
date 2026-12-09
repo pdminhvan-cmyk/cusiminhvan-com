@@ -4,6 +4,8 @@ type: "nhan-vat"
 aliases: ["Jīvaka", "Kỳ-bà", "Jīvaka Komārabhacca", "Komārabhacca"]
 summary: "Jīvaka Komārabhacca — danh y thời Đức Phật, thầy thuốc của vua Bimbisāra và của Tăng chúng; cư sĩ chứng Tu-đà-hoàn, cúng vườn xoài làm tịnh xá; người thưa hỏi trong MN55 về việc Tỳ-kheo thọ dụng thịt."
 posts:
+  - slug: "mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien"
+    title: "Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện (Milinda Vấn Đạo, Akusalacchedanapañha)"
   - slug: "mn55-kinh-jivaka-jivaka"
     title: "MN55 — Kinh Jīvaka (Jīvakasutta)"
 related:
