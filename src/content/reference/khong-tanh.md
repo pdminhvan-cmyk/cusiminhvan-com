@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-khong-tanh-hero-v1.webp"
 group: nen-tang
 summary: "Không theo nghĩa thấy đúng như thật: cái gì không có thì nhận là không, cái còn lại thì biết là có. Không phải hư vô."
 posts:
+  - slug: "nidd2-19-dien-giai-cau-hoi-cua-mogharaja"
+    title: "Nidd 2.19 - Diễn Giải Câu Hỏi của Mogharāja (Tiểu Diễn Giải)"
   - slug: "duy-ma-cat-13-pham-phap-cung-duong-chuc-luy-t475"
     title: "Kinh Duy-ma-cật phẩm 13-14: Phẩm Pháp Cúng Dường và Phẩm Chúc Lụy - Sống đúng pháp là cúng dường cao nhất (T475)"
   - slug: "duy-ma-cat-11-pham-hanh-bo-tat-t475"

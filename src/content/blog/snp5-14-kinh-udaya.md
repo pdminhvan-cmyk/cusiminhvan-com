@@ -72,6 +72,10 @@ Câu trả lời đi theo trình tự tu tập: dứt năm triền cái (dục, 
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Tiểu Diễn Giải:** [Nidd 2.17 - Diễn Giải Câu Hỏi của Udaya](/blog/nidd2-17-dien-giai-cau-hoi-cua-udaya/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Cūḷaniddesa, cnd17).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Vô minh](/tra-cuu/vo-minh/) · [Năm triền cái](/tra-cuu/nam-trien-cai/) · [Xả (upekkhā)](/tra-cuu/upekkha/) · [Niết-bàn](/tra-cuu/niet-ban/)

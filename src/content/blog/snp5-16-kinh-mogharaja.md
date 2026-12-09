@@ -72,6 +72,7 @@ Câu trả lời ngắn nhưng trọn: thấy thế giới là trống không, g
 ## Đối chiếu các tạng
 
 - **Milinda Vấn Đạo:** [Mil 5.3.3 - Câu Hỏi về Việc Biểu Lộ Vật Được Che Giấu sau Lớp Vải](/blog/mil5-3-3-cau-hoi-ve-tuong-ma-am-tang/): Phật không đáp Mogharāja đến lần thứ ba để làm lắng ngã mạn (cùng sự kiện).
+- **Tiểu Diễn Giải:** [Nidd 2.19 - Diễn Giải Câu Hỏi của Mogharāja](/blog/nidd2-19-dien-giai-cau-hoi-cua-mogharaja/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Cūḷaniddesa, cnd19).
 
 ## Tra cứu trong bài
 

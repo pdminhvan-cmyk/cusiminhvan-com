@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-sanh-jati-hero-v1.webp"
 group: nghiep-coi
 summary: "Chi thứ mười một của mười hai nhân duyên: sự xuất hiện các uẩn, sự thành tựu các xứ; hữu duyên sanh, sanh duyên già chết."
 posts:
+  - slug: "nidd2-20-dien-giai-cau-hoi-cua-pingiya"
+    title: "Nidd 2.20 - Diễn Giải Câu Hỏi của Piṅgiya (Tiểu Diễn Giải)"
   - slug: "nidd2-15-dien-giai-cau-hoi-cua-jatukanni"
     title: "Nidd 2.15 - Diễn Giải Câu Hỏi của Jatukaṇṇī (Tiểu Diễn Giải)"
   - slug: "nidd2-11-dien-giai-cau-hoi-cua-nanda"

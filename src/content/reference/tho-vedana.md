@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tho-vedana-hero-v1.webp"
 group: than-tam
 summary: "Cảm giác đi kèm mọi kinh nghiệm: lạc, khổ, hoặc không khổ không lạc; uẩn thứ hai trong năm uẩn và lãnh vực thứ hai của bốn niệm xứ."
 posts:
+  - slug: "nidd2-17-dien-giai-cau-hoi-cua-udaya"
+    title: "Nidd 2.17 - Diễn Giải Câu Hỏi của Udaya (Tiểu Diễn Giải)"
   - slug: "nidd1-11-dien-giai-kinh-cai-co-va-tranh-cai"
     title: "Nidd 1.11 - Diễn Giải Kinh Cãi Cọ và Tranh Cãi (Kalahavivādasuttaniddesa)"
   - slug: "mil6-1-6-cau-hoi-ve-su-nhan-biet-cam-tho-cua-vi-a-la-han"

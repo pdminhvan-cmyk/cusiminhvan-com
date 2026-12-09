@@ -5,6 +5,8 @@ group: tu-tap
 aliases: ["vô sở hữu xứ", "ākiñcaññāyatana", "akincannayatana", "vô sở hữu"]
 summary: "Tầng thiền vô sắc thứ ba — 'không có gì cả'; MN106 nêu ba hành đạo thuận lợi đưa đến Vô sở hữu xứ."
 posts:
+  - slug: "nidd2-18-dien-giai-cau-hoi-cua-posala"
+    title: "Nidd 2.18 - Diễn Giải Câu Hỏi của Posāla (Tiểu Diễn Giải)"
   - slug: "ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh"
     title: "MA162 - Kinh Phân Biệt Lục Giới (Trung A-hàm 162)"
   - slug: "ma190-kinh-tieu-khong-tieu-khong-kinh"

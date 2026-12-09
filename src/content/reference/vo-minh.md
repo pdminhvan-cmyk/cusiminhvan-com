@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-vo-minh-hero-v1.webp"
 group: phien-nao
 summary: "Chi đầu của mười hai nhân duyên: không rõ biết bốn sự thật về khổ; vô minh duyên hành."
 posts:
+  - slug: "nidd2-17-dien-giai-cau-hoi-cua-udaya"
+    title: "Nidd 2.17 - Diễn Giải Câu Hỏi của Udaya (Tiểu Diễn Giải)"
   - slug: "nidd2-8-dien-giai-cau-hoi-cua-mettagu"
     title: "Nidd 2.8 - Diễn Giải Câu Hỏi của Mettagū (Tiểu Diễn Giải)"
   - slug: "nidd2-5-dien-giai-cau-hoi-cua-ajita"

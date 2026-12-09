@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-than-kien-hero-v1.webp"
 group: phien-nao
 summary: "Cái thấy sai cho rằng năm uẩn là tự ngã hay thuộc về tự ngã. Mỗi uẩn bị chấp theo bốn cách, thành hai mươi thân kiến; đoạn tận ở quả Dự lưu."
 posts:
+  - slug: "nidd2-19-dien-giai-cau-hoi-cua-mogharaja"
+    title: "Nidd 2.19 - Diễn Giải Câu Hỏi của Mogharāja (Tiểu Diễn Giải)"
   - slug: "mil5-2-7-cau-hoi-ve-viec-quan-tri-hoi-chung-ty-khuu"
     title: "Mil 5.2.7 - Câu Hỏi về Việc Quản Trị Hội Chúng Tỳ Khưu (Milinda Vấn Đạo, Bhikkhusaṅghapariharaṇapañha)"
   - slug: "mil5-2-3-cau-hoi-ve-so-hai-su-chet"

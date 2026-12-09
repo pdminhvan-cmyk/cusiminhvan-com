@@ -69,6 +69,10 @@ Tôn giả Posāla hỏi về người đã chứng tầng thiền vô sắc cao
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Tiểu Diễn Giải:** [Nidd 2.18 - Diễn Giải Câu Hỏi của Posāla](/blog/nidd2-18-dien-giai-cau-hoi-cua-posala/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Cūḷaniddesa, cnd18).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Tôn giả Posāla
