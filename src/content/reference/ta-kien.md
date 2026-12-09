@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-ta-kien-hero-v1.webp"
 group: phien-nao
 summary: "Cái thấy sai lạc phủ nhận nghiệp và quả, đời này đời sau; ý nghiệp bất thiện thứ ba trong mười nghiệp đạo, là đối nghịch của chánh kiến."
 posts:
+  - slug: "nidd1-13-dien-giai-kinh-su-dan-tran-lon"
+    title: "Nidd 1.13 - Diễn Giải Kinh Sự Dàn Trận Lớn (Đại Diễn Giải, Mahābyūhasuttaniddesa)"
   - slug: "nidd1-9-dien-giai-kinh-magandiya"
     title: "Nidd 1.9 - Diễn Giải Kinh Māgandiya (Đại Diễn Giải, Māgaṇḍiyasuttaniddesa)"
   - slug: "nidd1-12-dien-giai-kinh-su-dan-tran-nho"

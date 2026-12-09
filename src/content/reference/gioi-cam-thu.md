@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-gioi-cam-thu-hero-v1.webp"
 group: phien-nao
 summary: "Kiết sử thứ ba trong năm hạ phần kiết sử: bám vào giới cấm, nghi lễ, khổ hạnh như thể tự chúng đem lại thanh tịnh; bậc Dự lưu đã đoạn."
 posts:
+  - slug: "nidd1-13-dien-giai-kinh-su-dan-tran-lon"
+    title: "Nidd 1.13 - Diễn Giải Kinh Sự Dàn Trận Lớn (Đại Diễn Giải, Mahābyūhasuttaniddesa)"
   - slug: "nidd1-9-dien-giai-kinh-magandiya"
     title: "Nidd 1.9 - Diễn Giải Kinh Māgandiya (Đại Diễn Giải, Māgaṇḍiyasuttaniddesa)"
   - slug: "nidd1-5-dien-giai-kinh-nhom-tam-ve-toi-thang"

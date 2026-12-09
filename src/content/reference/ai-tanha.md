@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-ai-tanha-hero-v1.webp"
 group: phien-nao
 summary: "Chi thứ tám của mười hai nhân duyên: khát ái đối với sáu cảnh; thọ duyên ái, ái duyên thủ; cũng là nguyên nhân khổ trong Tứ Diệu Đế."
 posts:
+  - slug: "nidd1-15-dien-giai-kinh-ue-hanh-cua-ban-than"
+    title: "Nidd 1.15 - Diễn Giải Kinh Uế Hạnh của Bản Thân (Attadaṇḍasuttaniddesa)"
+  - slug: "nidd1-13-dien-giai-kinh-su-dan-tran-lon"
+    title: "Nidd 1.13 - Diễn Giải Kinh Sự Dàn Trận Lớn (Đại Diễn Giải, Mahābyūhasuttaniddesa)"
   - slug: "nidd1-9-dien-giai-kinh-magandiya"
     title: "Nidd 1.9 - Diễn Giải Kinh Māgandiya (Đại Diễn Giải, Māgaṇḍiyasuttaniddesa)"
   - slug: "nidd1-10-dien-giai-kinh-truoc-khi-hoai-ra"

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tue-panna-hero-v1.webp"
 group: tu-tap
 summary: "Trí biết như thật bốn Thánh đế và sự sanh diệt các pháp; căn và lực chủ đạo trong Ngũ căn, Ngũ lực."
 posts:
+  - slug: "nidd1-16-dien-giai-kinh-sariputta"
+    title: "Nidd 1.16 - Diễn Giải Kinh Sāriputta (Đại Diễn Giải, Sāriputtasuttaniddesa)"
   - slug: "mil8-doan-ket"
     title: "Mil 8 - Đoạn Kết (Milinda Vấn Đạo, Nigamana)"
   - slug: "mil7-4-pham-dat"

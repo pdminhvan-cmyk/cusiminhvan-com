@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-xuc-hero-v1.webp"
 group: than-tam
 summary: "Chi thứ sáu của mười hai nhân duyên: sự gặp gỡ của căn, cảnh và thức; xúc duyên thọ."
 posts:
+  - slug: "nidd1-16-dien-giai-kinh-sariputta"
+    title: "Nidd 1.16 - Diễn Giải Kinh Sāriputta (Đại Diễn Giải, Sāriputtasuttaniddesa)"
+  - slug: "nidd1-14-dien-giai-kinh-mot-cach-nhanh-chong"
+    title: "Nidd 1.14 - Diễn Giải Kinh Một Cách Nhanh Chóng (Tuvaṭakasuttaniddesa)"
   - slug: "nidd1-11-dien-giai-kinh-cai-co-va-tranh-cai"
     title: "Nidd 1.11 - Diễn Giải Kinh Cãi Cọ và Tranh Cãi (Kalahavivādasuttaniddesa)"
   - slug: "nidd1-10-dien-giai-kinh-truoc-khi-hoai-ra"

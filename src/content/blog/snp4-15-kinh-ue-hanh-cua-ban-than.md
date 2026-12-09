@@ -86,6 +86,10 @@ Kinh nối hình ảnh mũi tên của [Snp 3.8](/blog/snp3-8-kinh-mui-ten/) v�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Đại Diễn Giải:** [Nidd 1.15 - Diễn Giải Kinh Uế Hạnh của Bản Thân](/blog/nidd1-15-dien-giai-kinh-ue-hanh-cua-ban-than/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Mahāniddesa, mnd15).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Luân hồi](/tra-cuu/luan-hoi/)

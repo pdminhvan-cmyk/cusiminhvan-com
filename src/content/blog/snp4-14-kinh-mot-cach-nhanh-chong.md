@@ -86,6 +86,10 @@ Phần đầu kinh rất trừu tượng (gốc rễ của ý niệm "Tôi là")
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Đại Diễn Giải:** [Nidd 1.14 - Diễn Giải Kinh Một Cách Nhanh Chóng](/blog/nidd1-14-dien-giai-kinh-mot-cach-nhanh-chong/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Mahāniddesa, mnd14).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Luân hồi](/tra-cuu/luan-hoi/)

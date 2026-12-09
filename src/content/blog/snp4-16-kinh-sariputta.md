@@ -89,6 +89,10 @@ Phẩm Nhóm Tám mở đầu bằng dục ([Snp 4.1](/blog/snp4-1-kinh-giang-ve
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Đại Diễn Giải:** [Nidd 1.16 - Diễn Giải Kinh Sāriputta](/blog/nidd1-16-dien-giai-kinh-sariputta/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Mahāniddesa, mnd16).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Luân hồi](/tra-cuu/luan-hoi/)

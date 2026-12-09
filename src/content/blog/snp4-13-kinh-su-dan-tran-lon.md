@@ -86,6 +86,10 @@ Kinh đôi với [Snp 4.12](/blog/snp4-12-kinh-su-dan-tran-nho/) nhưng mở r�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Đại Diễn Giải:** [Nidd 1.13 - Diễn Giải Kinh Sự Dàn Trận Lớn](/blog/nidd1-13-dien-giai-kinh-su-dan-tran-lon/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Mahāniddesa, mnd13).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Luân hồi](/tra-cuu/luan-hoi/)
