@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-ac-khau-hero-v1.webp"
 group: nghiep-coi
 summary: "Lời thô ác, tàn ác, khiến người đau khổ và tức giận; khẩu nghiệp bất thiện thứ ba. Mặt thiện là lời nhu hòa, đẹp tai, thông cảm đến tâm."
-posts: []
+posts:
+  - slug: "mil5-3-4-cau-hoi-ve-loi-noi-gay-gat"
+    title: "Mil 5.3.4 - Câu Hỏi về Bản Thể của Lời Nói Gay Gắt (Milinda Vấn Đạo, Pharusavācābhāvapañha)"
 related: []
 updated: 2026-11-27
 pali: "pharusā vācā"

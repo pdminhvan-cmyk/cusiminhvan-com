@@ -132,6 +132,10 @@ Kinh đặt hai hình mẫu cạnh nhau: vua Chuyển Luân chinh phục bằng 
 
 - **Trưởng Lão Tăng Kệ:** [Thag 16.6 - Tôn giả Sela](/blog/thag16-6-sela/): đối thoại giữa Bà-la-môn Sela và đức Phật, Ta là Pháp vương, SuttaCentral ghi tương đương với kinh này.
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 5.3.3 - Câu Hỏi về Việc Biểu Lộ Vật Được Che Giấu sau Lớp Vải](/blog/mil5-3-3-cau-hoi-ve-tuong-ma-am-tang/): vua Milinda hỏi vì sao Phật dạy phòng hộ thân mà lại cho Sela thấy tướng mã âm tàng (cùng sự kiện).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Sāriputta](/tra-cuu/sariputta/) · [A-la-hán](/tra-cuu/a-la-han/)

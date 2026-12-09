@@ -8,7 +8,11 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-ty-kheo-hero-v1.webp"
 group: tang-doan
 summary: "Người nam xuất gia đã thọ đại giới (cụ túc giới), sống theo giới luật, nuôi thân bằng khất thực và chuyên tu giới, định, tuệ."
-posts: []
+posts:
+  - slug: "mil5-3-2-cau-hoi-ve-loi-ich-cho-tat-ca-chung-sanh"
+    title: "Mil 5.3.2 - Câu Hỏi về Sự Ban Phát Điều Lợi Ích đến Tất Cả Chúng Sanh (Milinda Vấn Đạo, Sabbasattahitapharaṇapañha)"
+  - slug: "mil5-3-1-cau-hoi-ve-giao-phap-toi-thuong"
+    title: "Mil 5.3.1 - Câu Hỏi về Giáo Pháp Tối Thượng (Milinda Vấn Đạo, Seṭṭhadhammapañha)"
 related: []
 updated: 2026-11-27
 pali: "bhikkhu"

@@ -4,6 +4,8 @@ type: thuat-ngu
 group: qua-vi
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "mil5-3-1-cau-hoi-ve-giao-phap-toi-thuong"
+    title: "Mil 5.3.1 - Câu Hỏi về Giáo Pháp Tối Thượng (Milinda Vấn Đạo, Seṭṭhadhammapañha)"
   - slug: "mil5-2-3-cau-hoi-ve-so-hai-su-chet"
     title: "Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi hay Không Sợ Hãi Sự Chết (Milinda Vấn Đạo, Maccubhāyanābhāyanapañha)"
   - slug: "mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap"

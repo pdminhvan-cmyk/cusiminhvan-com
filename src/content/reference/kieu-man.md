@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-kieu-man-hero-v1.webp"
 group: phien-nao
 summary: "Tâm so sánh, đặt mình hơn người, và gốc sâu hơn là cảm giác \"tôi là\". Kiết sử bậc trên, chỉ đoạn hết ở quả A-la-hán."
 posts:
+  - slug: "mil5-3-3-cau-hoi-ve-tuong-ma-am-tang"
+    title: "Mil 5.3.3 - Câu Hỏi về Việc Biểu Lộ Vật Được Che Giấu sau Lớp Vải (Milinda Vấn Đạo, Vatthaguyhanidassanapañha)"
   - slug: "sa58-kinh-am-can"
     title: "SA58 - Kinh Ấm Căn (Tạp A-hàm 58, tương đương MN109)"
   - slug: "ma191-kinh-dai-khong-dai-khong-kinh"

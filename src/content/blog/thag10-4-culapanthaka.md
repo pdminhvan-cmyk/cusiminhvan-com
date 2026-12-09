@@ -95,6 +95,10 @@ Người bị chê ngu đần không cần một bài giảng dài, chỉ cần 
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 5.3.3 - Câu Hỏi về Việc Biểu Lộ Vật Được Che Giấu sau Lớp Vải](/blog/mil5-3-3-cau-hoi-ve-tuong-ma-am-tang/): Nāgasena dẫn chuyện miếng vải trao cho Cūḷapanthaka làm ví dụ về phương tiện của Như Lai (cùng sự tích).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Tam minh](/tra-cuu/tam-minh/) · [Thiền](/tra-cuu/thien-jhana/) · [Đức Phật](/tra-cuu/duc-phat/)

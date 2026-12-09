@@ -1,0 +1,126 @@
+---
+title: "Mil 5.3.1 - Câu Hỏi về Giáo Pháp Tối Thượng (Milinda Vấn Đạo, Seṭṭhadhammapañha)"
+seoTitle: "Mil 5.3.1 - Vì sao bậc Nhập Lưu lễ tỳ khưu phàm nhân?"
+description: "Milinda Vấn Đạo 5.3.1: Pháp là tối thượng, vậy sao cư sĩ Nhập Lưu vẫn đảnh lễ tỳ khưu phàm nhân? Nāgasena kể hai mươi pháp tạo thành Sa-môn."
+pubDate: 2028-05-06T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","du-luu","sa-mon","cu-si"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Paṇāmitavagga, Seṭṭhadhammapañha"
+heroImage: "/images/posts/mil5-3-1-cau-hoi-ve-giao-phap-toi-thuong-hero-v1.webp"
+heroAlt: "Vị hoàng tử đã lên ngôi cúi đầu trước vị thầy cũ, minh họa cư sĩ Nhập Lưu đảnh lễ vị tỳ khưu"
+faq:
+  - { q: "Câu hỏi đối chọi ở đây là gì?", a: "Phật dạy Vāseṭṭha rằng Pháp là tối thượng ở đời; nhưng một cư sĩ đã chứng Nhập Lưu vẫn đảnh lễ, đứng dậy trước vị tỳ khưu hay sa-di còn là phàm nhân. Vua hỏi: vậy cái gì mới thật là cao hơn?" }
+  - { q: "Nāgasena trả lời thế nào?", a: "Vị Sa-môn có hai mươi pháp tạo thành Sa-môn và hai đặc điểm (y ca-sa, đầu cạo). Cư sĩ lễ vị tỳ khưu vì những điều ấy: vị ấy ở trong hội chúng cao nhất, được nghe giới bổn, được truyền giới, duy trì truyền thống." }
+  - { q: "Vì sao nói địa vị tỳ khưu là vĩ đại?", a: "Vì cư sĩ Nhập Lưu nếu chứng A-la-hán thì chỉ có hai lối: nhập Niết Bàn ngay trong ngày, hoặc xuất gia làm tỳ khưu." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.3.1, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.3.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Giáo Pháp Tối Thượng* (<span class="pali">Seṭṭha&shy;dhamma&shy;pañha</span>). Câu hỏi mở đầu Phẩm Đã Bị Giải Tán: Pháp là tối thượng, nhưng cư sĩ Nhập Lưu vẫn đảnh lễ tỳ khưu phàm nhân. Nāgasena kể hai mươi pháp tạo thành Sa-môn, các lý do cư sĩ nên kính lễ, và ví dụ vị vua vẫn lễ vị thầy cũ.
+
+> 🔗 **Liên hệ trên site:** Hình tướng không làm nên Sa-môn xem [Pháp Cú 142](/blog/phap-cu-142-trang-suc-ma-an-tinh-van-la-sa-mon/). Bài trước: [Mil 5.2.8](/blog/mil5-2-8-cau-hoi-ve-hoi-chung-khong-bi-chia-re/); bài kế: [Mil 5.3.2 - Lợi Ích cho Tất Cả Chúng Sanh](/blog/mil5-3-2-cau-hoi-ve-loi-ich-cho-tat-ca-chung-sanh/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · [Mil 5.1.4 - Câu Hỏi về Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/) · [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/) · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · [Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp](/blog/mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap/) · [Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện](/blog/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien/) · [Mil 5.1.9 - Câu Hỏi về Việc Không Còn Phải Làm Thêm](/blog/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them/) · [Mil 5.1.10 - Câu Hỏi về Năng Lực Thần Thông](/blog/mil5-1-10-cau-hoi-ve-nang-luc-than-thong/) · [Mil 5.2.1 - Câu Hỏi về Các Điều Học Nhỏ Nhặt và Tiểu Tiết](/blog/mil5-2-1-cau-hoi-ve-cac-dieu-hoc-nho-nhat-va-tieu-tiet/) · [Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ](/blog/mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi/) · [Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi Sự Chết](/blog/mil5-2-3-cau-hoi-ve-so-hai-su-chet/) · [Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Bẫy Thần Chết](/blog/mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet/) · [Mil 5.2.5 - Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận](/blog/mil5-2-5-cau-hoi-ve-chuong-ngai-trong-viec-tho-nhan-cua-duc-phat/) · [Mil 5.2.6 - Câu Hỏi về Tội của Người Không Biết](/blog/mil5-2-6-cau-hoi-ve-toi-cua-nguoi-khong-biet/) · [Mil 5.2.7 - Câu Hỏi về Việc Quản Trị Hội Chúng Tỳ Khưu](/blog/mil5-2-7-cau-hoi-ve-viec-quan-tri-hoi-chung-ty-khuu/) · [Mil 5.2.8 - Câu Hỏi về Hội Chúng Không Bị Chia Rẽ](/blog/mil5-2-8-cau-hoi-ve-hoi-chung-khong-bi-chia-re/) · **Mil 5.3.1 - Câu Hỏi về Giáo Pháp Tối Thượng** · [Mil 5.3.2 - Câu Hỏi về Lợi Ích cho Tất Cả Chúng Sanh](/blog/mil5-3-2-cau-hoi-ve-loi-ich-cho-tat-ca-chung-sanh/) · [Mil 5.3.3 - Câu Hỏi về Vật Được Che Giấu sau Lớp Vải](/blog/mil5-3-3-cau-hoi-ve-tuong-ma-am-tang/) · [Mil 5.3.4 - Câu Hỏi về Lời Nói Gay Gắt](/blog/mil5-3-4-cau-hoi-ve-loi-noi-gay-gat/) · các bài còn lại (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 5.3.1 là câu hỏi thứ nhất của Phẩm Đã Bị Giải Tán (<span class="pali">Paṇāmitavagga</span>), phẩm thứ ba của phần Câu Hỏi Đối Chọi. Lời “Pháp là tối thượng” là lời Phật nói với [Vāseṭṭha](/tra-cuu/vasettha/) trong Trường Bộ (DN 27, Kinh Khởi Thế Nhân Bổn). Xem [Nhập Lưu](/tra-cuu/du-luu/), [Sa-môn](/tra-cuu/sa-mon/).
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Hai lời đối chọi
+
+<div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.3.1 Seṭṭhadhammapañha</div><div class="kinh-body">
+<p class="pali">‘dhammo hi, vāseṭṭha, seṭṭho janetasmiṁ diṭṭhe ceva dhamme abhisamparāye cā’ti. Puna ca ‘upāsako gihī sotāpanno pihitāpāyo diṭṭhippatto viññātasāsano bhikkhuṁ vā sāmaṇeraṁ vā puthujjanaṁ abhivādeti paccuṭṭhetī’ti.</p>
+<p class="viet">“Này Vāseṭṭha, chính Giáo Pháp là tối thượng ở đời này ngay trong thời hiện tại và thời vị lai.’ Và thêm nữa, ‘người cư sĩ tại gia là bậc Nhập Lưu, có các đọa xứ đã được đóng lại, đã đạt chánh kiến, đã hiểu Giáo Pháp, vẫn đảnh lễ, vẫn đứng dậy đối với vị tỳ khưu hoặc sa-di phàm nhân.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/pli/ms</a></span>
+</div></div>
+
+Bậc Nhập Lưu đã có chánh kiến, đã đóng cửa ác đạo, mà vẫn lễ người chưa chứng gì.
+
+### 2. Hai mươi pháp và hai đặc điểm
+
+<div class="kinh"><div class="kinh-head">Hai mươi pháp và hai đặc điểm · Mil 5.3.1 Seṭṭhadhammapañha</div><div class="kinh-body">
+<p class="pali">Vīsati kho panime, mahārāja, samaṇassa samaṇakaraṇā dhammā dve ca liṅgāni, yehi samaṇo abhivādanapaccuṭṭhānasammānanapūjanāraho hoti.</p>
+<p class="viet">“Tâu đại vương, đây là hai mươi pháp tạo thành Sa-môn và hai đặc điểm của vị Sa-môn, do những điều ấy vị Sa-môn là xứng đáng với sự đảnh lễ, đứng dậy, kính nể, cúng dường.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/pli/ms</a></span>
+</div></div>
+
+Sự kính lễ hướng về những pháp và tướng của Sa-môn, không phải về cá nhân.
+
+### 3. Danh sách các pháp
+
+<div class="kinh"><div class="kinh-head">Danh sách các pháp · Mil 5.3.1 Seṭṭhadhammapañha</div><div class="kinh-body">
+<p class="pali">Seṭṭho dhammārāmo, aggo niyamo, cāro vihāro saṁyamo saṁvaro khanti soraccaṁ ekattacariyā ekattābhirati paṭisallānaṁ hiriottappaṁ vīriyaṁ appamādo sikkhāsamādānaṁ uddeso paripucchā sīlādiabhirati nirālayatā sikkhāpadapāripūritā, kāsāvadhāraṇaṁ, bhaṇḍubhāvo.</p>
+<p class="viet">“Sự đặt để ở địa vị tối thượng, sự kềm chế tột đỉnh, sự thực hành, sự an trú (tứ vô lượng tâm), sự thu thúc (giác quan), sự phòng hộ (trong giới bổn), sự kham nhẫn, hiền hòa, thực hành sự đơn độc, thích thú sự đơn độc, ẩn cư thiền tịnh, tàm quý, tinh tấn, không xao lãng, thọ trì việc học tập, việc đọc tụng (Chánh Tạng), học hỏi (Chú Giải), thỏa thích Giới-Định-Tuệ, không mong cầu, có sự tròn đủ các điều học, việc mặc y ca-sa, và hình thức cạo tóc.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/pli/ms</a></span>
+</div></div>
+
+Hai mươi pháp gồm giới, sự thu thúc, kham nhẫn, độc cư, tàm quý, tinh tấn, học tụng; hai đặc điểm là y ca-sa và đầu cạo.
+
+### 4. Vị ấy đã đến chỗ ta chưa đến
+
+<div class="kinh"><div class="kinh-head">Vị ấy đã đến chỗ ta chưa đến · Mil 5.3.1 Seṭṭhadhammapañha</div><div class="kinh-body">
+<p class="pali">‘Khīṇāsavehi so sāmaññaṁ upagato, natthi me so samayo’ti arahati upāsako sotāpanno bhikkhuṁ puthujjanaṁ abhivādetuṁ paccuṭṭhātuṁ.</p>
+<p class="viet">“(Nghĩ rằng): ‘Vị ấy chính là bậc có lậu hoặc đã được cạn kiệt, đã tiến đến bản thể Sa-môn, cơ hội ấy chưa có đối với ta,’ người nam cư sĩ là bậc Nhập Lưu cần phải đảnh lễ, đứng dậy đối với vị tỳ khưu phàm nhân.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/pli/ms</a></span>
+</div></div>
+
+Nāgasena kể tiếp: vị tỳ khưu ở trong hội chúng cao nhất, được nghe giới bổn, được truyền giới cho người khác.
+
+### 5. Vị vua lễ vị thầy
+
+<div class="kinh"><div class="kinh-head">Vị vua lễ vị thầy · Mil 5.3.1 Seṭṭhadhammapañha</div><div class="kinh-body">
+<p class="pali">Yathā, mahārāja, rājakumāro purohitassa santike vijjaṁ adhīyati, khattiyadhammaṁ sikkhati, so aparena samayena abhisitto ācariyaṁ abhivādeti paccuṭṭheti ‘sikkhāpako me ayan’ti;</p>
+<p class="viet">“Tâu đại vương, giống như vị hoàng tử thu thập kiến thức và học tập lề lối của dòng dõi Sát-đế-lỵ nơi vị quân sư. Vị ấy, về sau này, đã được đăng quang, vẫn đảnh lễ, vẫn đứng dậy đối với vị thầy (nghĩ rằng): ‘Người này là vị tạo điều kiện cho ta việc học tập.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/pli/ms</a></span>
+</div></div>
+
+Lên ngôi rồi vẫn lễ thầy, vì thầy là người đã trao cho mình sự học.
+
+### 6. Hai lối đi của bậc A-la-hán tại gia
+
+<div class="kinh"><div class="kinh-head">Hai lối đi của bậc A-la-hán tại gia · Mil 5.3.1 Seṭṭhadhammapañha</div><div class="kinh-body">
+<p class="pali">Yadi, mahārāja, upāsako sotāpanno arahattaṁ sacchikaroti, dveva tassa gatiyo bhavanti anaññā tasmiṁyeva divase parinibbāyeyya vā, bhikkhubhāvaṁ vā upagaccheyya. Acalā hi sā, mahārāja, pabbajjā, mahatī accuggatā, yadidaṁ bhikkhubhūmī”ti.</p>
+<p class="viet">“Tâu đại vương, nếu người nam cư sĩ là bậc Nhập Lưu chứng ngộ phẩm vị A-la-hán, đối với người ấy chỉ có hai lối đi, không có lối khác: Hoặc là vô dư Niết Bàn nội trong ngày hôm ấy, hoặc là tiến đến trạng thái tỳ khưu. Tâu đại vương, bởi vì sự xuất gia ấy là không bị dao động, vĩ đại, vươn lên cao tột đỉnh, tức là địa vị tỳ khưu.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.1/pli/ms</a></span>
+</div></div>
+
+Đây là quan niệm của truyền thống Pāḷi: người tại gia chứng A-la-hán không tiếp tục đời sống gia đình. Xem [A-la-hán](/tra-cuu/a-la-han/).
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 5.3.1, đoạn 3.3: Pāḷi chỉ liệt kê bằng các từ ngắn (<span class="pali">seṭṭho dhammārāmo, aggo niyamo, cāro vihāro…</span>); các chữ trong ngoặc như “(tứ vô lượng tâm)”, “(Chánh Tạng)”, “(Chú Giải)” là phần dịch giả giải thích thêm.
+
+## Ý nghĩa
+
+Câu hỏi này cho thấy cách truyền thống Pāḷi giữ trật tự giữa sự chứng ngộ cá nhân và tăng tướng. Người cư sĩ dù đã thấy Pháp vẫn kính lễ vị tỳ khưu, không phải vì vị ấy giỏi hơn mình, mà vì vị ấy đang mang những pháp và tướng của Sa-môn, đang giữ dòng truyền thừa. Sự kính lễ ở đây là kính Pháp qua người giữ Pháp, giống người học trò thành đạt vẫn cúi đầu trước thầy cũ.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Nhập Lưu](/tra-cuu/du-luu/) · [Sa-môn](/tra-cuu/sa-mon/) · [Tỳ kheo](/tra-cuu/ty-kheo/) · [Cư sĩ](/tra-cuu/cu-si/) · [A-la-hán](/tra-cuu/a-la-han/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/) · [Vāseṭṭha](/tra-cuu/vasettha/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 5.3.1).
+- Mil 5.3.1 Seṭṭhadhammapañha: [Việt](https://suttacentral.net/mil5.3.1/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil5.3.1/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-phuong-tien-hero-v1.webp"
 group: dai-thua
 summary: "Cách khéo léo dạy và dẫn dắt hợp với từng người, từng lúc (phương tiện thiện xảo), để đưa đến chỗ chân thật."
-posts: []
+posts:
+  - slug: "mil5-3-3-cau-hoi-ve-tuong-ma-am-tang"
+    title: "Mil 5.3.3 - Câu Hỏi về Việc Biểu Lộ Vật Được Che Giấu sau Lớp Vải (Milinda Vấn Đạo, Vatthaguyhanidassanapañha)"
 related: []
 updated: 2026-11-27
 pali: "upāyakosalla"

@@ -4,6 +4,8 @@ type: "nhan-vat"
 aliases: ["Vasettha", "Vāseṭṭha", "Vāseṭṭha māṇava"]
 summary: "Thanh niên Bà-la-môn, đệ tử của đại Bà-la-môn Pokkharasāti, thông thạo ba tập Vệ-đà; cùng bạn Bhāradvāja đến hỏi Đức Phật 'thế nào là Bà-la-môn' trong MN98, rồi xin quy y."
 posts:
+  - slug: "mil5-3-1-cau-hoi-ve-giao-phap-toi-thuong"
+    title: "Mil 5.3.1 - Câu Hỏi về Giáo Pháp Tối Thượng (Milinda Vấn Đạo, Seṭṭhadhammapañha)"
   - slug: "mn98-kinh-vasattha-vasettha"
     title: "MN98 - Kinh Vāseṭṭha"
 related:

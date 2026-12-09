@@ -1,0 +1,136 @@
+---
+title: "Mil 5.3.4 - Câu Hỏi về Bản Thể của Lời Nói Gay Gắt (Milinda Vấn Đạo, Pharusavācābhāvapañha)"
+seoTitle: "Mil 5.3.4 - Phật gọi Sudinna là kẻ rồ dại có là ác khẩu?"
+description: "Milinda Vấn Đạo 5.3.4: Phật có khẩu hành trong sạch, sao gọi Sudinna là “kẻ rồ dại”? Nāgasena: lời nói đúng bản thể, gay gắt mà có lòng thương như thuốc mạnh."
+pubDate: 2028-05-09T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","chanh-ngu","vinaya","sudinna"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Paṇāmitavagga, Pharusavācābhāvapañha"
+heroImage: "/images/posts/mil5-3-4-cau-hoi-ve-loi-noi-gay-gat-hero-v1.webp"
+heroAlt: "Đống bông gòn lớn rơi trên người mà không gây thương tích, minh họa lời nói gay gắt của đức Phật không làm khổ ai"
+faq:
+  - { q: "Chuyện Sudinna là gì?", a: "Tỳ khưu Sudinna Kalandaputta hành dâm với vợ cũ để có người nối dõi. Phật quở vị ấy là “kẻ rồ dại” khi chế định giới pārājika đầu tiên trong Luật tạng." }
+  - { q: "Gọi “kẻ rồ dại” có phải ác khẩu không?", a: "Nāgasena đáp không: đó là lời nói đúng bản thể, không do tâm xấu hay giận dữ. Người chưa thấy Bốn Sự Thật thì làm việc này lại thành ra việc khác, nên gọi là rồ dại." }
+  - { q: "Vì sao lời gay gắt của Phật lại có ích?", a: "Như thuốc mạnh trị bệnh, nước nóng làm mềm, lời cha dạy con, lời Phật dù gay gắt vẫn gắn với lòng thương xót và giúp dứt phiền não, như đống bông gòn rơi không làm ai bị thương." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.3.4, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.3.4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Bản Thể của Lời Nói Gay Gắt* (<span class="pali">Pharusa&shy;vācā&shy;bhāva&shy;pañha</span>). Câu hỏi đối chọi: Tôn giả Sāriputta nói Như Lai có khẩu hành trong sạch, nhưng Phật đã gọi Sudinna là “kẻ rồ dại”. Nāgasena đáp: đó là lời đúng bản thể, không do giận; lời gay gắt của Như Lai như thuốc mạnh, nước nóng, lời cha dạy con.
+
+> 🔗 **Liên hệ trên site:** Lời nói khéo xem [Pháp Cú 133-134](/blog/phap-cu-133-134-cho-noi-loi-tho-im-nhu-chuong-be/). Bài trước: [Mil 5.3.3](/blog/mil5-3-3-cau-hoi-ve-tuong-ma-am-tang/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · [Mil 5.1.4 - Câu Hỏi về Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/) · [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/) · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · [Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp](/blog/mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap/) · [Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện](/blog/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien/) · [Mil 5.1.9 - Câu Hỏi về Việc Không Còn Phải Làm Thêm](/blog/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them/) · [Mil 5.1.10 - Câu Hỏi về Năng Lực Thần Thông](/blog/mil5-1-10-cau-hoi-ve-nang-luc-than-thong/) · [Mil 5.2.1 - Câu Hỏi về Các Điều Học Nhỏ Nhặt và Tiểu Tiết](/blog/mil5-2-1-cau-hoi-ve-cac-dieu-hoc-nho-nhat-va-tieu-tiet/) · [Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ](/blog/mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi/) · [Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi Sự Chết](/blog/mil5-2-3-cau-hoi-ve-so-hai-su-chet/) · [Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Bẫy Thần Chết](/blog/mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet/) · [Mil 5.2.5 - Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận](/blog/mil5-2-5-cau-hoi-ve-chuong-ngai-trong-viec-tho-nhan-cua-duc-phat/) · [Mil 5.2.6 - Câu Hỏi về Tội của Người Không Biết](/blog/mil5-2-6-cau-hoi-ve-toi-cua-nguoi-khong-biet/) · [Mil 5.2.7 - Câu Hỏi về Việc Quản Trị Hội Chúng Tỳ Khưu](/blog/mil5-2-7-cau-hoi-ve-viec-quan-tri-hoi-chung-ty-khuu/) · [Mil 5.2.8 - Câu Hỏi về Hội Chúng Không Bị Chia Rẽ](/blog/mil5-2-8-cau-hoi-ve-hoi-chung-khong-bi-chia-re/) · [Mil 5.3.1 - Câu Hỏi về Giáo Pháp Tối Thượng](/blog/mil5-3-1-cau-hoi-ve-giao-phap-toi-thuong/) · [Mil 5.3.2 - Câu Hỏi về Lợi Ích cho Tất Cả Chúng Sanh](/blog/mil5-3-2-cau-hoi-ve-loi-ich-cho-tat-ca-chung-sanh/) · [Mil 5.3.3 - Câu Hỏi về Vật Được Che Giấu sau Lớp Vải](/blog/mil5-3-3-cau-hoi-ve-tuong-ma-am-tang/) · **Mil 5.3.4 - Câu Hỏi về Lời Nói Gay Gắt** · các bài còn lại (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 5.3.4 là câu hỏi thứ tư của Phẩm Đã Bị Giải Tán. Lời của [Sāriputta](/tra-cuu/sariputta/) về khẩu hành trong sạch có trong Trường Bộ (DN 33, Kinh Phúng Tụng); chuyện Sudinna mở đầu tội pārājika thứ nhất trong Luật tạng. Xem [chánh ngữ](/tra-cuu/chanh-ngu/), [ác khẩu](/tra-cuu/ac-khau/).
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Khẩu hành trong sạch
+
+<div class="kinh"><div class="kinh-head">Khẩu hành trong sạch · Mil 5.3.4 Pharusavācābhāvapañha</div><div class="kinh-body">
+<p class="pali">“Bhante nāgasena, bhāsitampetaṁ therena sāriputtena dhammasenāpatinā parisuddhavacīsamācāro āvuso tathāgato, natthi tathāgatassa vacīduccaritaṁ, yaṁ tathāgato rakkheyya ‘mā me idaṁ paro aññāsī’ti.</p>
+<p class="viet">“Này các đại đức, đức Như Lai có cách hành xử về lời nói hoàn toàn trong sạch. Đức Như Lai không có lối cư xử xấu xa về lời nói khiến đức Như Lai phải gìn giữ rằng:—Chớ để người khác biết việc này của Ta.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/pli/ms</a></span>
+</div></div>
+
+Vế thứ nhất: Như Lai không có điều gì về lời nói phải che giấu.
+
+### 2. “Kẻ rồ dại”
+
+<div class="kinh"><div class="kinh-head">“Kẻ rồ dại” · Mil 5.3.4 Pharusavācābhāvapañha</div><div class="kinh-body">
+<p class="pali">Puna ca tathāgato therassa sudinnassa kalandaputtassa aparādhe pārājikaṁ paññapento pharusāhi vācāhi moghapurisavādena samudācari, tena ca so thero moghapurisavādena maṅkucittavasena rundhitattā vippaṭisārī nāsakkhi ariyamaggaṁ paṭivijjhituṁ.</p>
+<p class="viet">“Và thêm nữa, trong khi quy định tội pārājika về việc phạm lỗi của trưởng lão Sudinna Kalandaputta, đức Như Lai đã xưng hô bằng từ kẻ rồ dại với những lời nói gay gắt. Và vì thế, vị trưởng lão ấy bị run sợ, có sự ăn hận, đã không thể thấu triệt Thánh Đạo.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/pli/ms</a></span>
+</div></div>
+
+Vua còn nêu hậu quả: Sudinna hối hận, không chứng được đạo.
+
+### 3. Lời nói về bản thể
+
+<div class="kinh"><div class="kinh-head">Lời nói về bản thể · Mil 5.3.4 Pharusavācābhāvapañha</div><div class="kinh-body">
+<p class="pali">Āyasmato ca sudinnassa kalandaputtassa aparādhe pārājikaṁ paññapentena bhagavatā moghapurisavādena samudāciṇṇaṁ, tañca pana aduṭṭhacittena asārambhena yāthāvalakkhaṇena. Kiñca tattha yāthāvalakkhaṇaṁ, yassa, mahārāja, puggalassa imasmiṁ attabhāve catusaccābhisamayo na hoti, tassa purisattanaṁ moghaṁ aññaṁ kayiramānaṁ aññena sambhavati, tena vuccati ‘moghapuriso’ti. Iti, mahārāja, bhagavatā āyasmato sudinnassa kalandaputtassa sabhāvavacanena samudāciṇṇaṁ, no abhūtavādenā”ti.</p>
+<p class="viet">“Tuy nhiên, điều ấy là không do tâm xấu xa, không do sự giận dữ, mà là với biểu hiện đúng đắn. Và ở đây biểu hiện đúng đắn là gì? Tâu đại vương, đối với cá nhân nào mà sự chứng ngộ bốn Sự Thật không có ở bản ngã này, thì bản thể con người của kẻ ấy là rồ dại, trong khi cái này đang được làm thì lại thành tựu với cái khác; do điều ấy mà được gọi là ‘kẻ rồ dại.’ Tâu đại vương, như thế đối với đại đức Sudinna Kalandaputta, đức Thế Tôn đã xưng hô bằng lời nói về bản thể, không phải bằng lời không đúng sự thật.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/pli/ms</a></span>
+</div></div>
+
+“Rồ dại” ở đây là mô tả tình trạng chưa thấy Bốn Sự Thật, không phải lời mắng.
+
+### 4. Thuốc mạnh
+
+<div class="kinh"><div class="kinh-head">Thuốc mạnh · Mil 5.3.4 Pharusavācābhāvapañha</div><div class="kinh-body">
+<p class="pali">“Api nu kho, mahārāja, tikicchako abhisanne kāye kupite dose sinehanīyāni bhesajjāni detī”ti? “Na hi, bhante, tiṇhāni lekhanīyāni bhesajjāni detī”ti.</p>
+<p class="viet">“Tâu đại vương, phải chăng người thầy thuốc ban cho các loại thuốc thoa trong trường hợp cơ thể bị tiết dịch, có chất độc hoành hành? … Thưa ngài, không đúng. Với sự mong mỏi về sức khỏe, ông ta ban cho các loại thuốc mạnh, có thể gây cồn cào.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/pli/ms</a></span>
+</div></div>
+
+Người thầy thuốc không cho thuốc êm dịu khi chất độc đang hoành hành.
+
+### 5. Làm lặng yên bệnh phiền não
+
+<div class="kinh"><div class="kinh-head">Làm lặng yên bệnh phiền não · Mil 5.3.4 Pharusavācābhāvapañha</div><div class="kinh-body">
+<p class="pali">“Evameva kho, mahārāja, tathāgato sabbakilesabyādhivūpasamāya anusiṭṭhiṁ deti, pharusāpi, mahārāja, tathāgatassa vācā satte sinehayati, muduke karoti.</p>
+<p class="viet">“Tâu đại vương, tương tợ y như thế đức Như Lai ban cho lời chỉ bảo nhằm làm lặng yên tất cả các căn bệnh phiền não. Tâu đại vương, lời nói của đức Như Lai, dầu là gay gắt, nhưng xoa dịu chúng sanh, làm cho trở thành nhu thuận.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/pli/ms</a></span>
+</div></div>
+
+Mục đích của lời gay gắt là chữa bệnh, không phải làm đau.
+
+### 6. Lời cha dạy con
+
+<div class="kinh"><div class="kinh-head">Lời cha dạy con · Mil 5.3.4 Pharusavācābhāvapañha</div><div class="kinh-body">
+<p class="pali">Yathā, mahārāja, pituvacanaṁ puttānaṁ atthavantaṁ hoti karuṇāsahagataṁ; evameva kho, mahārāja, pharusāpi tathāgatassa vācā atthavatī hoti karuṇāsahagatā. Pharusāpi, mahārāja, tathāgatassa vācā sattānaṁ kilesappahānā hoti.</p>
+<p class="viet">“Tâu đại vương, giống như lời nói của người cha đối với các con trai là có lợi ích, được gắn liền với lòng thương xót, tâu đại vương, tương tợ y như thế lời nói của đức Như Lai, dầu là gay gắt, nhưng có lợi ích, được gắn liền với lòng thương xót. Tâu đại vương, lời nói của đức Như Lai, dầu là gay gắt nhưng đưa đến sự dứt bỏ phiền não của các chúng sanh.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/pli/ms</a></span>
+</div></div>
+
+Lời gay gắt gắn với lòng thương xót. Xem [bi](/tra-cuu/bi-karuna/).
+
+### 7. Đống bông gòn
+
+<div class="kinh"><div class="kinh-head">Đống bông gòn · Mil 5.3.4 Pharusavācābhāvapañha</div><div class="kinh-body">
+<p class="pali">Yathā, mahārāja, mahantopi tūlapuñjo parassa kāye nipatitvā rujaṁ na karoti; evameva kho, mahārāja, pharusāpi tathāgatassa vācā na kassaci dukkhaṁ uppādetī”ti.</p>
+<p class="viet">“Tâu đại vương, giống như đống gòn, dầu lớn, rơi xuống ở cơ thể của người khác vẫn không gây ra thương tích, tâu đại vương, tương tợ y như thế lời nói của đức Như Lai, dầu là gay gắt, nhưng không làm sanh lên sự khổ đau cho bất cứ ai.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.4/pli/ms</a></span>
+</div></div>
+
+Lời Như Lai dù nặng vẫn không gây thương tích cho ai.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 5.3.4, đoạn 2.4: Pāḷi <span class="pali">moghapurisa</span> (người rỗng không, người vô ích) được bản Việt dịch là “kẻ rồ dại”; Nāgasena giải chữ <span class="pali">mogha</span> là “làm việc này lại thành tựu việc khác”.
+
+## Ý nghĩa
+
+Câu hỏi này giúp phân biệt lời nói gay gắt với lời ác. Tiêu chuẩn không nằm ở độ nặng của chữ, mà ở tâm người nói và sự thật của điều được nói: không giận dữ, đúng sự thật, vì lợi ích người nghe. Người học có thể soi vào khi phải góp ý cho ai: lời mình có đúng không, có vì thương không, hay chỉ để trút bực bội?
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Chánh ngữ](/tra-cuu/chanh-ngu/) · [Ác khẩu](/tra-cuu/ac-khau/) · [Bi](/tra-cuu/bi-karuna/) · [Tứ diệu đế](/tra-cuu/tu-dieu-de/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/) · Tôn giả [Sāriputta](/tra-cuu/sariputta/) · Trưởng lão Sudinna Kalandaputta
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 5.3.4).
+- Mil 5.3.4 Pharusavācābhāvapañha: [Việt](https://suttacentral.net/mil5.3.4/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil5.3.4/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

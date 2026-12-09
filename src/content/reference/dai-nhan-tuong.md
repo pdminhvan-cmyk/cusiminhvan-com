@@ -5,6 +5,8 @@ group: qua-vi
 aliases: ["Đại nhân tướng", "32 tướng tốt", "dvattiṁsa mahāpurisalakkhaṇa"]
 summary: "Ba mươi hai tướng của bậc Đại nhân theo tướng pháp Bà-la-môn; ai đủ thì làm Chuyển luân Thánh vương hoặc thành Phật."
 posts:
+  - slug: "mil5-3-3-cau-hoi-ve-tuong-ma-am-tang"
+    title: "Mil 5.3.3 - Câu Hỏi về Việc Biểu Lộ Vật Được Che Giấu sau Lớp Vải (Milinda Vấn Đạo, Vatthaguyhanidassanapañha)"
   - slug: "mil3-6-pham-tri-nho"
     title: "Mil 3.6 - Phẩm Trí Nhớ (Milinda Vấn Đạo, Sativagga)"
   - slug: "a-di-da-02-chap-tri-danh-hieu-t366"
