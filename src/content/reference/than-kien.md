@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-than-kien-hero-v1.webp"
 group: phien-nao
 summary: "Cái thấy sai cho rằng năm uẩn là tự ngã hay thuộc về tự ngã. Mỗi uẩn bị chấp theo bốn cách, thành hai mươi thân kiến; đoạn tận ở quả Dự lưu."
 posts:
+  - slug: "ne37-su-hinh-thanh-giao-phap-phan-2"
+    title: "Ne 37 - Sự Hình Thành Giáo Pháp, phần 2 (Cẩm Nang Học Phật)"
+  - slug: "ne36-nguon-phat-khoi-phuong-phap"
+    title: "Ne 36 - Nguồn Phát Khởi Phương Pháp (Cẩm Nang Học Phật)"
   - slug: "ne21-su-phoi-hop-cach-truyen-dat-bang-su-tim-hieu-phan-2"
     title: "Ne 21 - Sự Phối Hợp Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 2 (Cẩm Nang Học Phật)"
   - slug: "ne20-su-phoi-hop-cach-truyen-dat-bang-su-chi-bao"

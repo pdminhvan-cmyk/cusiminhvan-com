@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-ta-kien-hero-v1.webp"
 group: phien-nao
 summary: "Cái thấy sai lạc phủ nhận nghiệp và quả, đời này đời sau; ý nghiệp bất thiện thứ ba trong mười nghiệp đạo, là đối nghịch của chánh kiến."
 posts:
+  - slug: "ne36-nguon-phat-khoi-phuong-phap"
+    title: "Ne 36 - Nguồn Phát Khởi Phương Pháp (Cẩm Nang Học Phật)"
   - slug: "ne12-cach-truyen-dat-bang-su-dao-nguoc"
     title: "Ne 12 - Cách Truyền Đạt Bằng Sự Đảo Ngược (Cẩm Nang Học Phật)"
   - slug: "nidd1-13-dien-giai-kinh-su-dan-tran-lon"

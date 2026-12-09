@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-bo-thi-hero-v1.webp"
 group: dai-thua
 summary: "Cho ra vật chất, sự không sợ hãi hay pháp; ba-la-mật thứ nhất, cho mà không giữ lại."
 posts:
+  - slug: "ne37-su-hinh-thanh-giao-phap-phan-1"
+    title: "Ne 37 - Sự Hình Thành Giáo Pháp, phần 1 (Cẩm Nang Học Phật)"
   - slug: "ne11-cach-truyen-dat-bang-su-phan-tich"
     title: "Ne 11 - Cách Truyền Đạt Bằng Sự Phân Tích (Cẩm Nang Học Phật)"
   - slug: "mil6-3-4-cau-hoi-ve-viec-hoi-huong-den-quyen-thuoc-da-qua-vang"

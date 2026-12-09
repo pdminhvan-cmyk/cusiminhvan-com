@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-thu-upadana-hero-v1.webp"
 group: phien-nao
 summary: "Chi thứ chín của mười hai nhân duyên: bốn cách bám níu là dục thủ, kiến thủ, giới cấm thủ, ngã luận thủ; ái duyên thủ, thủ duyên hữu."
 posts:
+  - slug: "ne36-nguon-phat-khoi-phuong-phap"
+    title: "Ne 36 - Nguồn Phát Khởi Phương Pháp (Cẩm Nang Học Phật)"
   - slug: "ne10-cach-truyen-dat-bang-su-xoay-van"
     title: "Ne 10 - Cách Truyền Đạt Bằng Sự Xoay Vần (Cẩm Nang Học Phật)"
   - slug: "nidd2-16-dien-giai-cau-hoi-cua-bhadravudha"

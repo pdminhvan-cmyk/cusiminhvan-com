@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tam-hoc-hero-v1.webp"
 group: tu-tap
 summary: "Ba học pháp: tăng thượng giới học, tăng thượng định học, tăng thượng tuệ học."
 posts:
+  - slug: "ne37-su-hinh-thanh-giao-phap-phan-1"
+    title: "Ne 37 - Sự Hình Thành Giáo Pháp, phần 1 (Cẩm Nang Học Phật)"
   - slug: "ne21-su-phoi-hop-cach-truyen-dat-bang-su-tim-hieu-phan-1"
     title: "Ne 21 - Sự Phối Hợp Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 1 (Cẩm Nang Học Phật)"
   - slug: "ne19-cach-truyen-dat-bang-su-xep-loai"

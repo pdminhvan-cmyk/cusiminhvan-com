@@ -5,6 +5,10 @@ group: phien-nao
 aliases: ["lậu hoặc", "āsava", "lậu", "ô nhiễm ngấm ngầm"]
 summary: "Những phiền não 'chảy rỉ' ngấm ngầm trong tâm, ủ lâu như men rượu; kinh thường nêu ba loại: dục lậu, hữu lậu, vô minh lậu (gộp thêm tà kiến lậu thành bốn)."
 posts:
+  - slug: "ne37-su-hinh-thanh-giao-phap-phan-3"
+    title: "Ne 37 - Sự Hình Thành Giáo Pháp, phần 3 (Cẩm Nang Học Phật)"
+  - slug: "ne36-nguon-phat-khoi-phuong-phap"
+    title: "Ne 36 - Nguồn Phát Khởi Phương Pháp (Cẩm Nang Học Phật)"
   - slug: "ne21-su-phoi-hop-cach-truyen-dat-bang-su-tim-hieu-phan-2"
     title: "Ne 21 - Sự Phối Hợp Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 2 (Cẩm Nang Học Phật)"
   - slug: "ne19-cach-truyen-dat-bang-su-xep-loai"

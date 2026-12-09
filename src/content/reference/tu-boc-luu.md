@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tu-boc-luu-hero-v1.webp"
 group: phien-nao
 summary: "Bốn dòng nước lũ cuốn chúng sanh trong luân hồi: dục, hữu, kiến, vô minh; cùng bốn món ấy gọi là bốn ách khi xem như cái ách trói buộc."
 posts:
+  - slug: "ne36-nguon-phat-khoi-phuong-phap"
+    title: "Ne 36 - Nguồn Phát Khởi Phương Pháp (Cẩm Nang Học Phật)"
   - slug: "nidd1-7-dien-giai-kinh-tissa-metteyya"
     title: "Nidd 1.7 - Diễn Giải Kinh Tissa Metteyya (Tissametteyyasuttaniddesa)"
   - slug: "nidd1-1-dien-giai-kinh-ve-duc"

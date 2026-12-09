@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Mahānāma Sakka", "Ma-ha-nam", "Mahānāma Thích-ca"]
 summary: "Cư sĩ lớn dòng họ Thích-ca ở Kapilavatthu, bậc Thánh Nhất lai (Tư-đà-hàm); người thưa hỏi trong MN14 — Tiểu Kinh Khổ Uẩn."
 posts:
+  - slug: "ne37-su-hinh-thanh-giao-phap-phan-1"
+    title: "Ne 37 - Sự Hình Thành Giáo Pháp, phần 1 (Cẩm Nang Học Phật)"
   - slug: "ma100-kinh-kho-am-kho-am-kinh"
     title: "MA100 — Kinh Khổ Ấm (Trung A-hàm 100)"
   - slug: "mn14-tieu-kinh-kho-uan-culadukkhakkhandha"
