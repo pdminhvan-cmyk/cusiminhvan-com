@@ -73,6 +73,10 @@ Kinh tách danh xưng ra khỏi thực chất. Học thức, quan điểm hay gi
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Tiểu Diễn Giải:** [Nidd 2.11 - Diễn Giải Câu Hỏi của Nanda](/blog/nidd2-11-dien-giai-cau-hoi-cua-nanda/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Cūḷaniddesa, cnd11).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Lậu hoặc](/tra-cuu/lau-hoac/) · [Giới cấm thủ](/tra-cuu/gioi-cam-thu/) · [Ái (taṇhā)](/tra-cuu/ai-tanha/)

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-huu-bhava-hero-v1.webp"
 group: nghiep-coi
 summary: "Chi thứ mười của mười hai nhân duyên: ba hữu là dục hữu, sắc hữu, vô sắc hữu; thủ duyên hữu, hữu duyên sanh."
 posts:
+  - slug: "nidd2-9-dien-giai-cau-hoi-cua-dhotaka"
+    title: "Nidd 2.9 - Diễn Giải Câu Hỏi của Dhotaka (Tiểu Diễn Giải)"
   - slug: "nidd2-8-dien-giai-cau-hoi-cua-mettagu"
     title: "Nidd 2.8 - Diễn Giải Câu Hỏi của Mettagū (Tiểu Diễn Giải)"
   - slug: "nidd2-7-dien-giai-cau-hoi-cua-punnaka"

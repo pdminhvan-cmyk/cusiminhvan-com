@@ -73,6 +73,10 @@ Câu hỏi thứ năm của các học trò Bà-la-môn Bāvarī (xem [Snp 5.1](
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Tiểu Diễn Giải:** [Nidd 2.9 - Diễn Giải Câu Hỏi của Dhotaka](/blog/nidd2-9-dien-giai-cau-hoi-cua-dhotaka/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Cūḷaniddesa, cnd9).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Nghi](/tra-cuu/nghi/) · [Hữu (bhava)](/tra-cuu/huu-bhava/) · [Ái (taṇhā)](/tra-cuu/ai-tanha/)

@@ -73,6 +73,10 @@ Tôn giả Upasīva hỏi theo lối quen thuộc: bậc giải thoát còn hay 
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Tiểu Diễn Giải:** [Nidd 2.10 - Diễn Giải Câu Hỏi của Upasīva](/blog/nidd2-10-dien-giai-cau-hoi-cua-upasiva/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Cūḷaniddesa, cnd10).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Niết-bàn](/tra-cuu/niet-ban/) · [Vô sở hữu xứ](/tra-cuu/vo-so-huu-xu/) · [Danh sắc](/tra-cuu/danh-sac/)

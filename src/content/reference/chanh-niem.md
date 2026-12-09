@@ -9,6 +9,12 @@ image: "/images/posts/tra-cuu-chanh-niem-hero-v1.webp"
 group: tu-tap
 summary: "Chi thứ bảy của Bát Chánh Đạo: sống quán thân, thọ, tâm, pháp với nhiệt tâm, tỉnh giác, điều phục tham ưu ở đời."
 posts:
+  - slug: "nidd2-9-dien-giai-cau-hoi-cua-dhotaka"
+    title: "Nidd 2.9 - Diễn Giải Câu Hỏi của Dhotaka (Tiểu Diễn Giải)"
+  - slug: "nidd2-12-dien-giai-cau-hoi-cua-hemaka"
+    title: "Nidd 2.12 - Diễn Giải Câu Hỏi của Hemaka (Tiểu Diễn Giải)"
+  - slug: "nidd2-10-dien-giai-cau-hoi-cua-upasiva"
+    title: "Nidd 2.10 - Diễn Giải Câu Hỏi của Upasīva (Tiểu Diễn Giải)"
   - slug: "nidd2-6-dien-giai-cau-hoi-cua-tissa-metteyya"
     title: "Nidd 2.6 - Diễn Giải Câu Hỏi của Tissa Metteyya (Tiểu Diễn Giải)"
   - slug: "nidd2-5-dien-giai-cau-hoi-cua-ajita"
