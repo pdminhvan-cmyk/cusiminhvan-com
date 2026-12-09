@@ -4,6 +4,8 @@ type: thuat-ngu
 group: qua-vi
 summary: "Bốn điều khiến Như Lai hoàn toàn không khiếp sợ khi tuyên bố về sự giác ngộ của mình trước mọi hội chúng."
 posts:
+  - slug: "mil5-5-3-cau-hoi-ve-su-it-benh-cua-duc-the-ton"
+    title: "Mil 5.5.3 - Câu Hỏi về Sự Ít Bệnh của Đức Thế Tôn (Milinda Vấn Đạo, Buddhaappābādhapañha)"
   - slug: "mn12-dai-kinh-su-tu-hong-mahasihanada"
     title: "MN12 — Đại Kinh Sư Tử Hống"
 related:

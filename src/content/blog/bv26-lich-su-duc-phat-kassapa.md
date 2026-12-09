@@ -126,6 +126,7 @@ Jotipāla là người học rộng, nhưng chính một người thợ gốm t�
 ## Đối chiếu các tạng
 
 - **Milinda Vấn Đạo:** [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/): tiền kiếp vua Milinda và Nāgasena là vị sa-di và vị tỳ khưu thời Phật Kassapa (liên hệ theo nhân vật).
+- **Milinda Vấn Đạo:** [Mil 5.5.6 - Câu Hỏi về Chaddanta và Jotipāla](/blog/mil5-5-6-cau-hoi-ve-chaddanta-va-jotipala/): Bồ Tát khi là thanh niên Jotipāla đã chê bai Phật Kassapa rồi về sau xuất gia với Ngài (cùng nhân vật).
 
 ## Tra cứu trong bài
 

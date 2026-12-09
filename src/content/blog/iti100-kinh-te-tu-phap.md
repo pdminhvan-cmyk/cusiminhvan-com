@@ -92,6 +92,10 @@ Kinh mở Chương Bốn Pháp bằng hình ảnh lật ngược các danh xưng
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 5.5.3 - Câu Hỏi về Sự Ít Bệnh của Đức Thế Tôn](/blog/mil5-5-3-cau-hoi-ve-su-it-benh-cua-duc-the-ton/): câu "Ta là vị Bà-la-môn sẵn sàng đáp ứng sự cầu xin... vị y sĩ, vị phẫu thuật vô thượng" được đặt cạnh lời khen Tôn giả Bakkula (dẫn kinh).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/)

@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-kinh-hanh-hero-v1.webp"
 group: tu-tap
 summary: "Đi qua lại trên một lối ngắn, chậm rãi, giữ chánh niệm và tỉnh giác; cách tu xen kẽ với ngồi thiền của Tăng Ni từ thời Phật."
-posts: []
+posts:
+  - slug: "mil5-5-3-cau-hoi-ve-su-it-benh-cua-duc-the-ton"
+    title: "Mil 5.5.3 - Câu Hỏi về Sự Ít Bệnh của Đức Thế Tôn (Milinda Vấn Đạo, Buddhaappābādhapañha)"
 related: []
 updated: 2026-11-27
 pali: "caṅkama"

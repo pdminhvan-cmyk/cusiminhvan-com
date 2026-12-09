@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Jotipāla", "Jotipala", "thanh niên Jotipāla", "Jotipāla māṇava"]
 summary: "Thanh niên Bà-la-môn ở Vebhaliṅga thời Phật Kassapa, bạn chí thân của thợ gốm Ghaṭīkāra. Ban đầu khinh miệt Phật, phải bị bạn nắm tóc mới chịu đi nghe pháp, rồi xuất gia. Cuối Kinh Ghaṭikāra (MN81), Đức Phật tiết lộ Jotipāla chính là tiền thân của Ngài."
 posts:
+  - slug: "mil5-5-6-cau-hoi-ve-chaddanta-va-jotipala"
+    title: "Mil 5.5.6 - Câu Hỏi về Chaddanta và Jotipāla (Milinda Vấn Đạo, Chaddantajotipālārabbhapañha)"
   - slug: "ma63-kinh-ti-ba-lang-ky-ti-ba-lang-ky-kinh"
     title: "MA63 - Kinh Tì-bà-lăng-kỳ (Trung A-hàm 63, tương đương MN81)"
   - slug: "mn81-kinh-ghatikara-ghatikara"

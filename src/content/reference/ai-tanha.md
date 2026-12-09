@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-ai-tanha-hero-v1.webp"
 group: phien-nao
 summary: "Chi thứ tám của mười hai nhân duyên: khát ái đối với sáu cảnh; thọ duyên ái, ái duyên thủ; cũng là nguyên nhân khổ trong Tứ Diệu Đế."
 posts:
+  - slug: "mil5-5-5-cau-hoi-ve-lomasakassapa"
+    title: "Mil 5.5.5 - Câu Hỏi về Lomasakassapa (Milinda Vấn Đạo, Buddhaaviheṭhakapañha)"
   - slug: "mil3-4-pham-niet-ban"
     title: "Mil 3.4 - Phẩm Niết Bàn (Milinda Vấn Đạo, Nibbānavagga)"
 related: []

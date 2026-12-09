@@ -4,6 +4,14 @@ type: dia-danh
 aliases: ["Sāgala", "Sagala", "Sāgalā", "Sāgala nagara", "Sialkot"]
 summary: "Thành phố của vua Milinda, trung tâm thương mại của người Yonaka (Hy Lạp), nơi diễn ra các cuộc đối đáp trong Milinda Vấn Đạo. Thường được xác định là Sialkot ngày nay (Punjab, Pakistan)."
 posts:
+  - slug: "mil5-5-6-cau-hoi-ve-chaddanta-va-jotipala"
+    title: "Mil 5.5.6 - Câu Hỏi về Chaddanta và Jotipāla (Milinda Vấn Đạo, Chaddantajotipālārabbhapañha)"
+  - slug: "mil5-5-5-cau-hoi-ve-lomasakassapa"
+    title: "Mil 5.5.5 - Câu Hỏi về Lomasakassapa (Milinda Vấn Đạo, Buddhaaviheṭhakapañha)"
+  - slug: "mil5-5-4-cau-hoi-ve-vi-lam-sanh-khoi-dao-lo"
+    title: "Mil 5.5.4 - Câu Hỏi về Vị Làm Sanh Khởi Đạo Lộ (Milinda Vấn Đạo, Magguppādanapañha)"
+  - slug: "mil5-5-3-cau-hoi-ve-su-it-benh-cua-duc-the-ton"
+    title: "Mil 5.5.3 - Câu Hỏi về Sự Ít Bệnh của Đức Thế Tôn (Milinda Vấn Đạo, Buddhaappābādhapañha)"
   - slug: "mil5-5-2-cau-hoi-ve-viec-han-che-bao-tu"
     title: "Mil 5.5.2 - Câu Hỏi về Việc Hạn Chế Bao Tử (Milinda Vấn Đạo, Udarasaṁyatapañha)"
   - slug: "mil5-5-1-cau-hoi-ve-su-than-thiet"

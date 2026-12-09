@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-thien-tri-thuc-hero-v1.webp"
 group: tu-tap
 summary: "Bạn lành (kalyāṇamitta) giúp ta tu Bát Chánh Đạo; Đức Phật dạy đó là toàn bộ đời sống Phạm hạnh và tự nhận mình là bạn lành của chúng sanh."
-posts: []
+posts:
+  - slug: "mil5-5-6-cau-hoi-ve-chaddanta-va-jotipala"
+    title: "Mil 5.5.6 - Câu Hỏi về Chaddanta và Jotipāla (Milinda Vấn Đạo, Chaddantajotipālārabbhapañha)"
 related: []
 updated: 2026-11-27
 pali: "kalyāṇamitta"

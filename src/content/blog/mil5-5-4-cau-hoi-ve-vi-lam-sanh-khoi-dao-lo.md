@@ -1,0 +1,116 @@
+---
+title: "Mil 5.5.4 - Câu Hỏi về Vị Làm Sanh Khởi Đạo Lộ (Milinda Vấn Đạo, Magguppādanapañha)"
+seoTitle: "Mil 5.5.4 - Phật mở đường mới hay tìm lại đường cũ?"
+description: "Milinda Vấn Đạo 5.5.4: Phật làm sanh khởi Đạo Lộ chưa sanh, lại nói thấy con đường cổ xưa của chư Phật trước? Nagasena: đường vốn có, đã bị lấp, Phật mở lại."
+pubDate: 2028-05-31T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","bat-chanh-dao","chu-phat-qua-khu","nhu-lai"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Santhavavagga, Magguppādanapañha"
+heroImage: "/images/posts/mil5-5-4-cau-hoi-ve-vi-lam-sanh-khoi-dao-lo-hero-v1.webp"
+heroAlt: "Con đường cổ xưa bị cây rừng phủ lấp được khai mở lại, ánh sáng chiếu xuống lối đi tám nhánh"
+faq:
+  - { q: "Hai lời đối chọi ở đây là gì?", a: "Phật nói Như Lai là người làm sanh khởi Đạo Lộ chưa được sanh khởi; Phật cũng nói Ngài đã thấy Đạo Lộ cổ xưa mà các bậc Chánh Đẳng Giác trước đây đã đi." }
+  - { q: "Nagasena giải thế nào?", a: "Cả hai đều là lời nói đúng thực. Sau khi chư Phật trước biến mất, không còn người chỉ dạy, Đạo Lộ bị đổ nát, phủ lấp. Phật nhìn bằng tuệ nhãn thấy con đường cũ, và làm cho nó được đi lại trở lại." }
+  - { q: "Các ví dụ minh họa là gì?", a: "Viên ngọc ma-ni ẩn trên đỉnh núi khi Chuyển Luân Vương mất, lại hiện ra với vị Chuyển Luân Vương khác; người mẹ được gọi là sanh mẫu dù đứa con có thật; người tìm thấy vật thất lạc; người dọn rừng làm đất." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.5.4, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.5.4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Vị Làm Sanh Khởi Đạo Lộ Chưa Được Sanh Khởi* (<span class="pali">Magg&shy;uppādana&shy;pañha</span>). Câu hỏi đối chọi: Phật làm sanh khởi Đạo Lộ chưa sanh, lại nói thấy con đường cổ xưa của chư Phật quá khứ. Nagasena đáp: cả hai đều đúng; Bát Chánh Đạo vốn có, nhưng khi không còn người chỉ dạy thì bị phủ lấp; Phật thấy lại bằng tuệ nhãn và làm cho con đường được đi lại, như viên ngọc ma-ni hiện ra với Chuyển Luân Vương mới.
+
+> 🔗 **Liên hệ trên site:** Câu "Ta thấy con đường cổ xưa" thuộc Kinh Thành Ấp (SN 12.65), chưa có bài trên site; về Bát Chánh Đạo xem [MN 26 - Kinh Thánh Cầu](/blog/mn26-kinh-thanh-cau-pasarasi/). Bài trước: [Mil 5.5.3](/blog/mil5-5-3-cau-hoi-ve-su-it-benh-cua-duc-the-ton/); bài kế: [Mil 5.5.5 - Lomasakassapa](/blog/mil5-5-5-cau-hoi-ve-lomasakassapa/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · [Mil 5.1.4 - Câu Hỏi về Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/) · [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/) · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · [Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp](/blog/mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap/) · [Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện](/blog/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien/) · [Mil 5.1.9 - Câu Hỏi về Việc Không Còn Phải Làm Thêm](/blog/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them/) · [Mil 5.1.10 - Câu Hỏi về Năng Lực Thần Thông](/blog/mil5-1-10-cau-hoi-ve-nang-luc-than-thong/) · [Mil 5.2.1 - Câu Hỏi về Các Điều Học Nhỏ Nhặt và Tiểu Tiết](/blog/mil5-2-1-cau-hoi-ve-cac-dieu-hoc-nho-nhat-va-tieu-tiet/) · [Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ](/blog/mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi/) · [Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi Sự Chết](/blog/mil5-2-3-cau-hoi-ve-so-hai-su-chet/) · [Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Bẫy Thần Chết](/blog/mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet/) · [Mil 5.2.5 - Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận](/blog/mil5-2-5-cau-hoi-ve-chuong-ngai-trong-viec-tho-nhan-cua-duc-phat/) · [Mil 5.2.6 - Câu Hỏi về Tội của Người Không Biết](/blog/mil5-2-6-cau-hoi-ve-toi-cua-nguoi-khong-biet/) · [Mil 5.2.7 - Câu Hỏi về Việc Quản Trị Hội Chúng Tỳ Khưu](/blog/mil5-2-7-cau-hoi-ve-viec-quan-tri-hoi-chung-ty-khuu/) · [Mil 5.2.8 - Câu Hỏi về Hội Chúng Không Bị Chia Rẽ](/blog/mil5-2-8-cau-hoi-ve-hoi-chung-khong-bi-chia-re/) · [Mil 5.3.1 - Câu Hỏi về Giáo Pháp Tối Thượng](/blog/mil5-3-1-cau-hoi-ve-giao-phap-toi-thuong/) · [Mil 5.3.2 - Câu Hỏi về Lợi Ích cho Tất Cả Chúng Sanh](/blog/mil5-3-2-cau-hoi-ve-loi-ich-cho-tat-ca-chung-sanh/) · [Mil 5.3.3 - Câu Hỏi về Vật Được Che Giấu sau Lớp Vải](/blog/mil5-3-3-cau-hoi-ve-tuong-ma-am-tang/) · [Mil 5.3.4 - Câu Hỏi về Lời Nói Gay Gắt](/blog/mil5-3-4-cau-hoi-ve-loi-noi-gay-gat/) · [Mil 5.3.5 - Câu Hỏi về Cây Cối Không Có Tâm Tư](/blog/mil5-3-5-cau-hoi-ve-cay-coi-khong-co-tam-tu/) · [Mil 5.3.6 - Câu Hỏi về Quả Báu Lớn của Món Thí Thực](/blog/mil5-3-6-cau-hoi-ve-qua-bau-lon-cua-mon-thi-thuc/) · [Mil 5.3.7 - Câu Hỏi về Sự Cúng Dường Đức Phật](/blog/mil5-3-7-cau-hoi-ve-cung-duong-duc-phat/) · [Mil 5.3.8 - Câu Hỏi về Việc Bị Thương bởi Miểng Đá](/blog/mil5-3-8-cau-hoi-ve-bi-thuong-boi-mieng-da/) · [Mil 5.3.9 - Câu Hỏi về Vị Sa-môn Hạng Nhất](/blog/mil5-3-9-cau-hoi-ve-sa-mon-hang-nhat/) · [Mil 5.3.10 - Câu Hỏi về Việc Nói Lời Ca Ngợi](/blog/mil5-3-10-cau-hoi-ve-loi-ca-ngoi/) · [Mil 5.3.11 - Câu Hỏi về Sự Không Hãm Hại và Sự Trấn Áp](/blog/mil5-3-11-cau-hoi-ve-khong-ham-hai-va-tran-ap/) · [Mil 5.3.12 - Câu Hỏi về Việc Giải Tán Các Tỳ Khưu](/blog/mil5-3-12-cau-hoi-ve-viec-giai-tan-cac-ty-khuu/) · [Mil 5.4.1 - Câu Hỏi về Thần Thông và Quả của Nghiệp](/blog/mil5-4-1-cau-hoi-ve-than-thong-va-qua-cua-nghiep/) · [Mil 5.4.2 - Câu Hỏi về Pháp và Luật Được Che Giấu](/blog/mil5-4-2-cau-hoi-ve-phap-va-luat-duoc-che-giau/) · [Mil 5.4.3 - Câu Hỏi về Tính Chất Nặng Nhẹ của Lời Nói Dối](/blog/mil5-4-3-cau-hoi-ve-tinh-chat-nang-nhe-cua-loi-noi-doi/) · [Mil 5.4.4 - Câu Hỏi về Quy Luật Tự Nhiên đối với Bồ Tát](/blog/mil5-4-4-cau-hoi-ve-quy-luat-tu-nhien-doi-voi-bo-tat/) · [Mil 5.4.5 - Câu Hỏi về Việc Tự Kết Liễu Bản Thân](/blog/mil5-4-5-cau-hoi-ve-viec-tu-ket-lieu-ban-than/) · [Mil 5.4.6 - Câu Hỏi về Lợi Ích của Tâm Từ](/blog/mil5-4-6-cau-hoi-ve-loi-ich-cua-tam-tu/) · [Mil 5.4.7 - Câu Hỏi về Sự Bằng Nhau của Thiện và Bất Thiện](/blog/mil5-4-7-cau-hoi-ve-su-bang-nhau-cua-thien-va-bat-thien/) · [Mil 5.4.8 - Câu Hỏi về Hoàng Hậu Amarā](/blog/mil5-4-8-cau-hoi-ve-hoang-hau-amara/) · [Mil 5.4.9 - Câu Hỏi về Sự Không Sợ Hãi của Bậc Lậu Tận](/blog/mil5-4-9-cau-hoi-ve-su-khong-so-hai-cua-bac-lau-tan/) · [Mil 5.4.10 - Câu Hỏi về Bản Thể Toàn Tri của Đức Như Lai](/blog/mil5-4-10-cau-hoi-ve-ban-the-toan-tri-cua-nhu-lai/) · [Mil 5.5.1 - Câu Hỏi về Sự Thân Thiết](/blog/mil5-5-1-cau-hoi-ve-su-than-thiet/) · [Mil 5.5.2 - Câu Hỏi về Việc Hạn Chế Bao Tử](/blog/mil5-5-2-cau-hoi-ve-viec-han-che-bao-tu/) · [Mil 5.5.3 - Câu Hỏi về Sự Ít Bệnh của Đức Thế Tôn](/blog/mil5-5-3-cau-hoi-ve-su-it-benh-cua-duc-the-ton/) · **Mil 5.5.4 - Câu Hỏi về Vị Làm Sanh Khởi Đạo Lộ** · [Mil 5.5.5 - Câu Hỏi về Lomasakassapa](/blog/mil5-5-5-cau-hoi-ve-lomasakassapa/) · [Mil 5.5.6 - Câu Hỏi về Chaddanta và Jotipāla](/blog/mil5-5-6-cau-hoi-ve-chaddanta-va-jotipala/) · các bài còn lại (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 5.5.4 là câu hỏi thứ tư của Phẩm Thân Thiết. Câu thứ nhất là định nghĩa Như Lai thường gặp trong Tương Ưng Bộ; câu thứ hai là ví dụ thành phố cổ trong rừng (SN 12.65), nơi con đường cổ xưa được nói là [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/).
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Hai lời đối chọi
+
+<div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.5.4 Magguppādanapañha</div><div class="kinh-body">
+<p class="pali">“Bhante nāgasena, bhāsitampetaṁ bhagavatā— ‘tathāgato bhikkhave, arahaṁ sammāsambuddho anuppannassa maggassa uppādetā’ti. Puna ca bhaṇitaṁ— ‘addasaṁ khvāhaṁ, bhikkhave, purāṇaṁ maggaṁ purāṇaṁ añjasaṁ pubbakehi sammāsambuddhehi anuyātan’ti.</p>
+<p class="viet">“Thưa ngài Nāgasena, điều này cũng đã được đức Thế Tôn nói đến: ‘Này các tỳ khưu, đức Như Lai, bậc A-la-hán, đấng Chánh Đẳng Giác là người làm sanh khởi Đạo Lộ chưa được sanh khởi.’ Và thêm nữa, Ngài đã nói rằng: ‘Này các tỳ khưu, Ta đã nhìn thấy Đạo Lộ cổ xưa, con đường cổ xưa đã được các bậc Chánh Đẳng Giác trước đây đi theo.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.4/pli/ms</a></span>
+</div></div>
+
+Một bên nhấn mạnh cái mới, một bên nhấn mạnh cái cũ.
+
+### 2. Thấy con đường cổ xưa
+
+<div class="kinh"><div class="kinh-head">Thấy con đường cổ xưa · Mil 5.5.4 Magguppādanapañha</div><div class="kinh-body">
+<p class="pali">‘addasaṁ khvāhaṁ, bhikkhave, purāṇaṁ maggaṁ purāṇaṁ añjasaṁ pubbakehi sammāsambuddhehi anuyātan’ti, taṁ dvayampi sabhāvavacanameva, pubbakānaṁ, mahārāja, tathāgatānaṁ antaradhānena asati anusāsake maggo antaradhāyi, taṁ tathāgato maggaṁ luggaṁ paluggaṁ gūḷhaṁ pihitaṁ paṭicchannaṁ asañcaraṇaṁ paññācakkhunā sampassamāno addasa pubbakehi sammāsambuddhehi anuyātaṁ, taṅkāraṇā āha—</p>
+<p class="viet">“Tâu đại vương, với sự biến mất của các đức Như Lai trước đây, trong khi không có người chỉ dạy, Đạo Lộ đã biến mất. Đức Như Lai ấy, trong khi quán sát bằng tuệ nhãn về Đạo Lộ đã bị tiêu hoại, đã bị đổ nát, đã bị phủ lấp, đã bị đóng lại, đã bị che kín, không còn có sự thực hành hoàn mãn ấy, đã nhìn thấy rằng Đạo Lộ ấy đã được các bậc Chánh Đẳng Giác trước đây đi theo. Bởi lý do ấy, Ngài đã nói rằng: ‘Này các tỳ khưu, Ta đã nhìn thấy Đạo Lộ cổ xưa, con đường cổ xưa đã được các bậc Chánh Đẳng Giác trước đây đi theo.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.4/pli/ms</a></span>
+</div></div>
+
+Con đường không mất đi; chỉ có người đi trên đó là không còn.
+
+### 3. Làm cho con đường được đi lại
+
+<div class="kinh"><div class="kinh-head">Làm cho con đường được đi lại · Mil 5.5.4 Magguppādanapañha</div><div class="kinh-body">
+<p class="pali">Pubbakānaṁ, mahārāja, tathāgatānaṁ antaradhānena asati anusāsake luggaṁ paluggaṁ gūḷhaṁ pihitaṁ paṭicchannaṁ asañcaraṇaṁ maggaṁ yaṁ dāni tathāgato sañcaraṇaṁ akāsi, taṅkāraṇā āha— ‘tathāgato, bhikkhave, arahaṁ sammāsambuddho anuppannassa maggassa uppādetā’ti.</p>
+<p class="viet">“Tâu đại vương, với sự biến mất của các đức Như Lai trước đây, trong khi không có người chỉ dạy, Đạo Lộ đã bị tiêu hoại, đã bị đổ nát, đã bị phủ lấp, đã bị đóng lại, đã bị che kín, không còn có sự thực hành hoàn mãn ấy; giờ đây đức Như Lai đã thể hiện việc thực hành hoàn mãn. Bởi lý do ấy, Ngài đã nói rằng: ‘Này các tỳ khưu, đức Như Lai là người làm sanh khởi Đạo Lộ chưa được sanh khởi.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.4/pli/ms</a></span>
+</div></div>
+
+"Làm sanh khởi" ở đây là làm cho có lại sự thực hành, không phải bịa ra một con đường.
+
+### 4. Viên ngọc ma-ni trên đỉnh núi
+
+<div class="kinh"><div class="kinh-head">Viên ngọc ma-ni trên đỉnh núi · Mil 5.5.4 Magguppādanapañha</div><div class="kinh-body">
+<p class="pali">Idha, mahārāja, rañño cakkavattissa antaradhānena maṇiratanaṁ girisikhantare nilīyati, aparassa cakkavattissa sammāpaṭipattiyā upagacchati, api nu kho taṁ, mahārāja, maṇiratanaṁ tassa pakatan”ti? “Na hi, bhante, pākatikaṁyeva taṁ maṇiratanaṁ, tena pana nibbattitan”ti.</p>
+<p class="viet">“Tâu đại vương, ở đây do sự biến mất của đức Chuyển Luân Vương, viên ngọc quý ma-ni ẩn tàng ở nơi đỉnh núi. Rồi do việc hành xử chính trực của đức Chuyển Luân Vương khác, nó lại hiện đến. Tâu đại vương, phải chăng viên ngọc quý ma-ni ấy là được tạo ra cho vị ấy? … Thưa ngài, không đúng. Thưa ngài, viên ngọc quý ma-ni vốn là vật hiển nhiên, tuy nhiên do vị ấy mà nó lại hiện ra.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.4/pli/ms</a></span>
+</div></div>
+
+Viên ngọc vốn có, nhưng chỉ hiện ra với bậc có đủ đức. Xem [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/).
+
+### 5. Người mẹ sanh con
+
+<div class="kinh"><div class="kinh-head">Người mẹ sanh con · Mil 5.5.4 Magguppādanapañha</div><div class="kinh-body">
+<p class="pali">Yathā vā pana, mahārāja, santaṁyeva puttaṁ yoniyā janayitvā mātā ‘janikā’ti vuccati; evameva kho, mahārāja, tathāgato santaṁyeva maggaṁ luggaṁ paluggaṁ gūḷhaṁ pihitaṁ paṭicchannaṁ asañcaraṇaṁ paññācakkhunā sampassamāno uppādesi, sañcaraṇaṁ akāsi, taṅkāraṇā āha— ‘tathāgato, bhikkhave, arahaṁ sammāsambuddho anuppannassa maggassa uppādetā’ti.</p>
+<p class="viet">“Tâu đại vương, hoặc là giống như với việc sanh ra đứa con trai qua đường tử cung và đứa con—đang hiện hữu—thì người mẹ được gọi là ‘sanh mẫu.’ Tâu đại vương, tương tợ y như thế trong khi quán sát bằng tuệ nhãn về Đạo Lộ—vốn luôn hiện hữu—nhưng đã bị tiêu hoại, đã bị đổ nát, đã bị phủ lấp, đã bị đóng lại, đã bị che kín, không còn có sự thực hành hoàn mãn, đức Như Lai đã làm sanh khởi, đã thể hiện việc thực hành hoàn mãn (Đạo Lộ ấy). Bởi lý do ấy, Ngài đã nói rằng: ‘Này các tỳ khưu, đức Như Lai là người làm sanh khởi Đạo Lộ chưa được sanh khởi.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.5.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.5.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.5.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.5.4/pli/ms</a></span>
+</div></div>
+
+Đứa con có thật, nhưng người mẹ vẫn được gọi là người sanh ra.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 5.5.4, đoạn 7.1: Pāḷi thêm câu <span class="pali">na cesā bhūmi tena pavattitā, taṁ bhūmiṁ kāraṇaṁ katvā bhūmisāmiko nāma hoti</span> (mảnh đất không do người ấy làm ra, nhưng nhờ đó người ấy được gọi là chủ đất); bản Việt chỉ dịch "Mảnh đất ấy là của người ấy".
+
+## Ý nghĩa
+
+Câu hỏi này cho thấy Phật Pháp không tự nhận là một phát minh. Bát Chánh Đạo là con đường có sẵn, như quy luật vốn có; công của đức Phật là thấy lại và mở lại khi nó đã bị quên lãng. Với người học, điều này đem lại niềm tin rằng con đường đã được nhiều bậc giác ngộ đi qua, và trách nhiệm giữ cho con đường còn người đi, vì khi không còn người chỉ dạy và thực hành, đường sẽ bị lấp.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/) · [Như Lai](/tra-cuu/nhu-lai/) · [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/) · [Tuệ](/tra-cuu/tue-panna/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nagasena](/tra-cuu/nagasena/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 5.5.4).
+- Mil 5.5.4 Magguppādanapañha: [Việt](https://suttacentral.net/mil5.5.4/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil5.5.4/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

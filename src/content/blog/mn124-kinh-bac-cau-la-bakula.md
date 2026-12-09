@@ -180,6 +180,7 @@ Theo danh mục tương đương của SuttaCentral, MN124 có **một** bản s
 Khác biệt lớn nhất: bản Pāḷi mở thêm một tầng kết — người ngoại đạo Kassapa nhờ cuộc gặp mà xuất gia rồi đắc quả — còn bản Hán dừng ở chân dung một vị trưởng lão kể lại đời mình.
 
 Ngoài ra, nhân vật trung tâm Bakkula còn được nhắc trong Tăng Chi Bộ (AN 1, phẩm Người tối thắng) như vị *"đệ nhất ít bệnh / sống lâu"*; chi tiết này nhất quán với điều hy hữu "tám mươi năm không một lần bệnh" trong kinh, nhưng **chưa đối chiếu** nguồn AN trong bài này.
+- **Milinda Vấn Đạo:** [Mil 5.5.3 - Câu Hỏi về Sự Ít Bệnh của Đức Thế Tôn](/blog/mil5-5-3-cau-hoi-ve-su-it-benh-cua-duc-the-ton/): vì sao Phật là y sĩ vô thượng mà lại khen Bakkula ít bệnh bậc nhất; Nagasena: lời khen xét theo một chi phần, do ước nguyện từ thời Phật quá khứ (cùng nhân vật).
 
 ## Tra cứu trong bài
 

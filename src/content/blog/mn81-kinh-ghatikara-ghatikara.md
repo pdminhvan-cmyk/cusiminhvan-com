@@ -280,6 +280,7 @@ Chàng Jotipāla ngạo mạn — người từng gọi Phật là "Sa-môn tr�
 - **Tăng Chi / nơi khác:** Nhân vật Ghaṭīkāra và lời đối đáp "Ta chính là Jotipāla" cũng xuất hiện trong văn hệ kệ tụng (Ghaṭīkāra ở Tương Ưng Phạm Thiên, SN 1.50) — nơi Ghaṭīkāra, sau khi sanh về Tịnh cư thiên, đến gặp Đức Phật Gotama. Mối liên hệ này **chưa đối chiếu** trong khuôn khổ bài.
 - **English:** *With Ghaṭīkāra* (Bhikkhu Sujato) — bản Anh đầy đủ cả ba lần Phật Kassapa đến nhà Ghaṭīkāra.
 - **Phật Sử:** [Bv 26 - Lịch Sử Đức Phật Kassapa](/blog/bv26-lich-su-duc-phat-kassapa/), bản kệ Phật Sử kể Jotipāla được Ghaṭikāra đưa đến gặp Đức Phật Kassapa và được thọ ký.
+- **Milinda Vấn Đạo:** [Mil 5.5.6 - Câu Hỏi về Chaddanta và Jotipāla](/blog/mil5-5-6-cau-hoi-ve-chaddanta-va-jotipala/): vì sao thanh niên Jotipāla chê Phật Kassapa; Nagasena: do tác động của gia tộc không có đức tin (cùng nhân vật).
 
 ## Tra cứu trong bài
 
