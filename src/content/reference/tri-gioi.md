@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tri-gioi-hero-v1.webp"
 group: dai-thua
 summary: "Giữ giới trọn vẹn như giữ mạng sống; ba-la-mật thứ hai."
 posts:
+  - slug: "ne11-cach-truyen-dat-bang-su-phan-tich"
+    title: "Ne 11 - Cách Truyền Đạt Bằng Sự Phân Tích (Cẩm Nang Học Phật)"
   - slug: "mil6-4-2b-vi-sao-can-hanh-tu-khuoc"
     title: "Mil 6.4.2 (Phần 2) - Vì Sao Cần Hạnh Từ Khước (Milinda Vấn Đạo, Dhutaṅgapañha)"
   - slug: "mil6-4-1c-cua-tiem-chau-bau-va-cua-tiem-tong-hop"

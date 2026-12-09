@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-ai-tanha-hero-v1.webp"
 group: phien-nao
 summary: "Chi thứ tám của mười hai nhân duyên: khát ái đối với sáu cảnh; thọ duyên ái, ái duyên thủ; cũng là nguyên nhân khổ trong Tứ Diệu Đế."
 posts:
+  - slug: "ne9-cach-truyen-dat-bang-bon-su-dan-tran"
+    title: "Ne 9 - Cách Truyền Đạt Bằng Bốn Sự Dàn Trận (Cẩm Nang Học Phật)"
   - slug: "ne7-cach-truyen-dat-bang-nen-tang"
     title: "Ne 7 - Cách Truyền Đạt Bằng Nền Tảng (Cẩm Nang Học Phật)"
   - slug: "ne6-cach-truyen-dat-bang-su-ket-noi"

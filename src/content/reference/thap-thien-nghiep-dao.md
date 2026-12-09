@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-thap-thien-nghiep-dao-hero-v1.webp"
 group: nghiep-coi
 summary: "Mười con đường của nghiệp chia theo thân (3), lời (4), ý (3): phía bất thiện đưa xuống cõi dữ, phía thiện mở đường lên cõi lành và cả giải thoát (MN 41)."
 posts:
+  - slug: "ne12-cach-truyen-dat-bang-su-dao-nguoc"
+    title: "Ne 12 - Cách Truyền Đạt Bằng Sự Đảo Ngược (Cẩm Nang Học Phật)"
+  - slug: "ne10-cach-truyen-dat-bang-su-xoay-van"
+    title: "Ne 10 - Cách Truyền Đạt Bằng Sự Xoay Vần (Cẩm Nang Học Phật)"
   - slug: "mil6-2-3-cau-hoi-ve-su-that-niem-cua-vi-a-la-han"
     title: "Mil 6.2.3 - Câu Hỏi về Sự Thất Niệm của Vị A-la-hán (Milinda Vấn Đạo, Khīṇāsavasatisammosapañha)"
   - slug: "sa548-kinh-ma-thau-la"

@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-bat-phong-dat-hero-v1.webp"
 group: tu-tap
 summary: "Sống không buông lung: luôn tỉnh thức, giữ tâm trong điều thiện và tinh cần tu tập; kinh ví như dấu chân voi bao trùm mọi dấu chân khác."
-posts: []
+posts:
+  - slug: "ne9-cach-truyen-dat-bang-bon-su-dan-tran"
+    title: "Ne 9 - Cách Truyền Đạt Bằng Bốn Sự Dàn Trận (Cẩm Nang Học Phật)"
 related: []
 updated: 2026-11-27
 pali: "appamāda"

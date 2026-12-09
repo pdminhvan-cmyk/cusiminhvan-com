@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-chanh-kien-hero-v1.webp"
 group: tu-tap
 summary: "Cái thấy đúng: trí về khổ, nguyên nhân của khổ, sự diệt khổ và con đường; chi đầu tiên và dẫn đường của Bát Chánh Đạo."
 posts:
+  - slug: "ne12-cach-truyen-dat-bang-su-dao-nguoc"
+    title: "Ne 12 - Cách Truyền Đạt Bằng Sự Đảo Ngược (Cẩm Nang Học Phật)"
   - slug: "mil4-mo-dau-cac-cau-hoi-doi-choi"
     title: "Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi (Milinda Vấn Đạo, Meṇḍakapañhārambhakathā)"
   - slug: "sn12-15-kinh-ca-chien-dien"
