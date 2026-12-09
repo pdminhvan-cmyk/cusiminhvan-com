@@ -54,6 +54,7 @@ Người học không cần đợi đến quả vị cao mới thấy ý nghĩa 
 - **English:** *Dhammapada* 401, bản dịch Bhikkhu Sujato: *"Like water from a lotus leaf, like a mustard seed off the point of a pin, sensual pleasures slip off them: that’s who I declare a brahmin."*
 - **Trưởng Lão Tăng Kệ:** [Thag 14.2 - Tôn giả Godatta](/blog/thag14-2-godatta/): bậc sáng trí không bị lợi, danh, khen, chê làm ô nhiễm, như giọt nước trên lá sen (liên tưởng của người biên soạn).
 - **Kinh Tập trên site:** bài kệ này có trong kệ 631 (số SuttaCentral; kệ 628 bản TTPV) của [Snp 3.9 - Kinh Vāseṭṭha](/blog/snp3-9-kinh-vasettha/) (theo /api/parallels của SuttaCentral).
+- **Milinda Vấn Đạo:** [Mil 6.1.5 (Phần 2) - Năm Đức Tính của Giáo Pháp qua Người Hoàn Tục](/blog/mil6-1-5b-nam-duc-tinh-cua-giao-phap-qua-nguoi-hoan-tuc/): như nước không bám lá sen, người gian trá không trụ được trong Giáo Pháp thanh tịnh (cùng hình ảnh).
 
 ## Tra cứu trong bài
 

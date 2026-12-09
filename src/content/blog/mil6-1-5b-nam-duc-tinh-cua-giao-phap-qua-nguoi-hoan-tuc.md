@@ -1,0 +1,126 @@
+---
+title: "Mil 6.1.5 (Phần 2) - Năm Đức Tính của Giáo Pháp qua Người Hoàn Tục (Milinda Vấn Đạo, Hīnāyāvattanapañha)"
+seoTitle: "Mil 6.1.5 (2) - Năm đức tính Giáo Pháp qua người hoàn tục"
+description: "Milinda Vấn Đạo 6.1.5 phần 2: Người hoàn tục lại làm lộ năm đức tính của Giáo Pháp: rộng lớn, thanh tịnh, không chứa kẻ ác, khó thấu triệt, nhiều thu thúc."
+pubDate: 2028-06-13T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","hoan-tuc","tu-dieu-de","gioi"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Buddhavagga, Hīnāyāvattanapañha (phần 2)"
+heroImage: "/images/posts/mil6-1-5b-nam-duc-tinh-cua-giao-phap-qua-nguoi-hoan-tuc-hero-v1.webp"
+heroAlt: "Bụi hoa nhài trắng nở thơm, vài bông héo rơi dưới gốc, giọt nước lăn trên lá sen bên cạnh"
+faq:
+  - { q: "Năm đức tính đó là gì?", a: "Tính chất vĩ đại của lãnh địa, tính chất thanh tịnh không ô nhiễm, tính chất không sống chung với kẻ ác, tính chất khó thấu triệt, và tính chất cần được bảo vệ với nhiều sự thu thúc." }
+  - { q: "Vì sao người hoàn tục làm lộ các đức tính ấy?", a: "Như nước không bám trên lá sen vì sen sạch, biển đẩy xác chết lên bờ vì là nơi ở của loài lớn; người gian trá, biếng nhác, kém trí không trụ được trong Giáo Pháp chính vì Giáo Pháp thanh tịnh, cao vời, khó thấu triệt." }
+  - { q: "Các ví dụ cuối nói gì?", a: "Hoa nhài có bông bị sâu, lúa có cây lép, ngọc có chỗ sần, trầm có phần hư, nhưng không vì thế mà bị xem thường; phần còn lại vẫn tỏa hương. Các tỳ khưu còn ở lại tỏa hương giới khắp thế gian." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.1.5, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.1.5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Việc Trở Lại Đời Sống Tại Gia Tầm Thường (Phần 2)* (<span class="pali">Hīnā&shy;yā&shy;vattana&shy;pañha</span>). Câu hỏi thứ năm Phẩm Đức Phật (phần 2): Nagasena lật ngược vấn đề, người hoàn tục lại làm lộ năm đức tính không gì sánh của Giáo Pháp, như nước trượt khỏi lá sen vì sen thanh tịnh. Bốn ví dụ cuối (hoa nhài, lúa sāli, ngọc ma-ni, trầm đỏ) cho thấy phần hỏng không làm mất giá trị cái quý.
+
+> 🔗 **Liên hệ trên site:** Hình ảnh hoa nhài (vassikā) xem [Pháp Cú 377](/blog/phap-cu-377-nhu-hoa-vassika/); nước trên lá sen xem [Pháp Cú 401](/blog/phap-cu-401-nhu-nuoc-tren-la-sen/). Bài trước: [Mil 6.1.5 (phần 1)](/blog/mil6-1-5a-cau-hoi-ve-viec-tro-lai-doi-song-tai-gia/); bài kế: [Mil 6.1.6 - Cảm Thọ của Vị A-la-hán](/blog/mil6-1-6-cau-hoi-ve-su-nhan-biet-cam-tho-cua-vi-a-la-han/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · [Mil 5.1.4 - Câu Hỏi về Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/) · [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/) · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · [Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp](/blog/mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap/) · [Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện](/blog/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien/) · [Mil 5.1.9 - Câu Hỏi về Việc Không Còn Phải Làm Thêm](/blog/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them/) · [Mil 5.1.10 - Câu Hỏi về Năng Lực Thần Thông](/blog/mil5-1-10-cau-hoi-ve-nang-luc-than-thong/) · [Mil 5.2.1 - Câu Hỏi về Các Điều Học Nhỏ Nhặt và Tiểu Tiết](/blog/mil5-2-1-cau-hoi-ve-cac-dieu-hoc-nho-nhat-va-tieu-tiet/) · [Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ](/blog/mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi/) · [Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi Sự Chết](/blog/mil5-2-3-cau-hoi-ve-so-hai-su-chet/) · [Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Bẫy Thần Chết](/blog/mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet/) · [Mil 5.2.5 - Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận](/blog/mil5-2-5-cau-hoi-ve-chuong-ngai-trong-viec-tho-nhan-cua-duc-phat/) · [Mil 5.2.6 - Câu Hỏi về Tội của Người Không Biết](/blog/mil5-2-6-cau-hoi-ve-toi-cua-nguoi-khong-biet/) · [Mil 5.2.7 - Câu Hỏi về Việc Quản Trị Hội Chúng Tỳ Khưu](/blog/mil5-2-7-cau-hoi-ve-viec-quan-tri-hoi-chung-ty-khuu/) · [Mil 5.2.8 - Câu Hỏi về Hội Chúng Không Bị Chia Rẽ](/blog/mil5-2-8-cau-hoi-ve-hoi-chung-khong-bi-chia-re/) · [Mil 5.3.1 - Câu Hỏi về Giáo Pháp Tối Thượng](/blog/mil5-3-1-cau-hoi-ve-giao-phap-toi-thuong/) · [Mil 5.3.2 - Câu Hỏi về Lợi Ích cho Tất Cả Chúng Sanh](/blog/mil5-3-2-cau-hoi-ve-loi-ich-cho-tat-ca-chung-sanh/) · [Mil 5.3.3 - Câu Hỏi về Vật Được Che Giấu sau Lớp Vải](/blog/mil5-3-3-cau-hoi-ve-tuong-ma-am-tang/) · [Mil 5.3.4 - Câu Hỏi về Lời Nói Gay Gắt](/blog/mil5-3-4-cau-hoi-ve-loi-noi-gay-gat/) · [Mil 5.3.5 - Câu Hỏi về Cây Cối Không Có Tâm Tư](/blog/mil5-3-5-cau-hoi-ve-cay-coi-khong-co-tam-tu/) · [Mil 5.3.6 - Câu Hỏi về Quả Báu Lớn của Món Thí Thực](/blog/mil5-3-6-cau-hoi-ve-qua-bau-lon-cua-mon-thi-thuc/) · [Mil 5.3.7 - Câu Hỏi về Sự Cúng Dường Đức Phật](/blog/mil5-3-7-cau-hoi-ve-cung-duong-duc-phat/) · [Mil 5.3.8 - Câu Hỏi về Việc Bị Thương bởi Miểng Đá](/blog/mil5-3-8-cau-hoi-ve-bi-thuong-boi-mieng-da/) · [Mil 5.3.9 - Câu Hỏi về Vị Sa-môn Hạng Nhất](/blog/mil5-3-9-cau-hoi-ve-sa-mon-hang-nhat/) · [Mil 5.3.10 - Câu Hỏi về Việc Nói Lời Ca Ngợi](/blog/mil5-3-10-cau-hoi-ve-loi-ca-ngoi/) · [Mil 5.3.11 - Câu Hỏi về Sự Không Hãm Hại và Sự Trấn Áp](/blog/mil5-3-11-cau-hoi-ve-khong-ham-hai-va-tran-ap/) · [Mil 5.3.12 - Câu Hỏi về Việc Giải Tán Các Tỳ Khưu](/blog/mil5-3-12-cau-hoi-ve-viec-giai-tan-cac-ty-khuu/) · [Mil 5.4.1 - Câu Hỏi về Thần Thông và Quả của Nghiệp](/blog/mil5-4-1-cau-hoi-ve-than-thong-va-qua-cua-nghiep/) · [Mil 5.4.2 - Câu Hỏi về Pháp và Luật Được Che Giấu](/blog/mil5-4-2-cau-hoi-ve-phap-va-luat-duoc-che-giau/) · [Mil 5.4.3 - Câu Hỏi về Tính Chất Nặng Nhẹ của Lời Nói Dối](/blog/mil5-4-3-cau-hoi-ve-tinh-chat-nang-nhe-cua-loi-noi-doi/) · [Mil 5.4.4 - Câu Hỏi về Quy Luật Tự Nhiên đối với Bồ Tát](/blog/mil5-4-4-cau-hoi-ve-quy-luat-tu-nhien-doi-voi-bo-tat/) · [Mil 5.4.5 - Câu Hỏi về Việc Tự Kết Liễu Bản Thân](/blog/mil5-4-5-cau-hoi-ve-viec-tu-ket-lieu-ban-than/) · [Mil 5.4.6 - Câu Hỏi về Lợi Ích của Tâm Từ](/blog/mil5-4-6-cau-hoi-ve-loi-ich-cua-tam-tu/) · [Mil 5.4.7 - Câu Hỏi về Sự Bằng Nhau của Thiện và Bất Thiện](/blog/mil5-4-7-cau-hoi-ve-su-bang-nhau-cua-thien-va-bat-thien/) · [Mil 5.4.8 - Câu Hỏi về Hoàng Hậu Amarā](/blog/mil5-4-8-cau-hoi-ve-hoang-hau-amara/) · [Mil 5.4.9 - Câu Hỏi về Sự Không Sợ Hãi của Bậc Lậu Tận](/blog/mil5-4-9-cau-hoi-ve-su-khong-so-hai-cua-bac-lau-tan/) · [Mil 5.4.10 - Câu Hỏi về Bản Thể Toàn Tri của Đức Như Lai](/blog/mil5-4-10-cau-hoi-ve-ban-the-toan-tri-cua-nhu-lai/) · [Mil 5.5.1 - Câu Hỏi về Sự Thân Thiết](/blog/mil5-5-1-cau-hoi-ve-su-than-thiet/) · [Mil 5.5.2 - Câu Hỏi về Việc Hạn Chế Bao Tử](/blog/mil5-5-2-cau-hoi-ve-viec-han-che-bao-tu/) · [Mil 5.5.3 - Câu Hỏi về Sự Ít Bệnh của Đức Thế Tôn](/blog/mil5-5-3-cau-hoi-ve-su-it-benh-cua-duc-the-ton/) · [Mil 5.5.4 - Câu Hỏi về Vị Làm Sanh Khởi Đạo Lộ](/blog/mil5-5-4-cau-hoi-ve-vi-lam-sanh-khoi-dao-lo/) · [Mil 5.5.5 - Câu Hỏi về Lomasakassapa](/blog/mil5-5-5-cau-hoi-ve-lomasakassapa/) · [Mil 5.5.6 - Câu Hỏi về Chaddanta và Jotipāla](/blog/mil5-5-6-cau-hoi-ve-chaddanta-va-jotipala/) · [Mil 5.5.7 - Câu Hỏi về Ghaṭīkāra](/blog/mil5-5-7-cau-hoi-ve-ghatikara/) · [Mil 5.5.8 - Câu Hỏi về Lời Nói Là Bà-la-môn và Là Vua](/blog/mil5-5-8-cau-hoi-ve-loi-noi-la-ba-la-mon-va-la-vua/) · [Mil 5.5.9 - Câu Hỏi về Vật Thực Do Tụng Kệ](/blog/mil5-5-9-cau-hoi-ve-vat-thuc-do-tung-ke/) · [Mil 5.5.10 - Câu Hỏi về Trạng Thái Không Nỗ Lực](/blog/mil5-5-10-cau-hoi-ve-trang-thai-khong-no-luc/) · [Mil 5.5.11 - Câu Hỏi về Vị Thầy Không Có Thầy](/blog/mil5-5-11-cau-hoi-ve-vi-thay-khong-co-thay/).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** [Mil 6.1.1 - Câu Hỏi về Việc Hai Đức Phật Không Cùng Xuất Hiện](/blog/mil6-1-1-cau-hoi-ve-viec-hai-duc-phat-khong-cung-xuat-hien/) · [Mil 6.1.2 - Câu Hỏi về Tấm Vải của Bà Gotamī](/blog/mil6-1-2-cau-hoi-ve-tam-vai-cua-ba-gotami/) · [Mil 6.1.3 - Câu Hỏi về Thực Hành Đúng Đắn của Tại Gia và Xuất Gia](/blog/mil6-1-3-cau-hoi-ve-thuc-hanh-dung-dan/) · [Mil 6.1.4 - Câu Hỏi về Sự Sai Trái trong Đường Lối Thực Hành](/blog/mil6-1-4-cau-hoi-ve-su-sai-trai-trong-duong-loi-thuc-hanh/) · [Mil 6.1.5 (Phần 1) - Câu Hỏi về Việc Trở Lại Đời Sống Tại Gia](/blog/mil6-1-5a-cau-hoi-ve-viec-tro-lai-doi-song-tai-gia/) · **Mil 6.1.5 (Phần 2) - Năm Đức Tính của Giáo Pháp qua Người Hoàn Tục** · [Mil 6.1.6 - Câu Hỏi về Sự Nhận Biết Cảm Thọ của Vị A-la-hán](/blog/mil6-1-6-cau-hoi-ve-su-nhan-biet-cam-tho-cua-vi-a-la-han/) · các bài còn lại (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Phần 2 của Mil 6.1.5 bắt đầu từ chỗ Nagasena nói người [hoàn tục](/tra-cuu/hoan-tuc/) "phô bày năm đức tính không thể so sánh" của Giáo Pháp, mỗi đức tính có một ví dụ thế gian, rồi kết bằng bốn ví dụ về vật quý có phần hỏng. Ví dụ biển cả không chứa xác chết cũng là một trong tám điều kỳ diệu của biển được Phật nói trong Tăng Chi Bộ.
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Năm đức tính không thể so sánh
+
+<div class="kinh"><div class="kinh-head">Năm đức tính không thể so sánh · Mil 6.1.5 Hīnāyāvattanapañha</div><div class="kinh-body">
+<p class="pali">Api ca, mahārāja, ye hīnāyāvattanti, te jinasāsanassa pañca atuliye guṇe dassenti. Katame pañca? Bhūmimahantabhāvaṁ dassenti, parisuddhavimalabhāvaṁ dassenti, pāpehi asaṁvāsiyabhāvaṁ dassenti, duppaṭivedhabhāvaṁ dassenti, bahusaṁvararakkhiyabhāvaṁ dassenti.</p>
+<p class="viet">“Tâu đại vương, phải chăng những người nào trở lại đời sống tại gia tầm thường, những người ấy phô bày năm đức tính không thể so sánh ở Giáo Pháp của đấng Chiến Thắng. Năm đức tính nào? Họ phô bày tính chất vĩ đại của lãnh địa, phô bày tính chất thanh tịnh không ô nhiễm, phô bày tính chất không sống chung với những kẻ ác, phô bày tính chất khó thấu triệt, phô bày tính chất cần được bảo vệ với nhiều sự thu thúc.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/pli/ms</a></span>
+</div></div>
+
+Thay vì xem hoàn tục là vết nhơ, Nagasena xem đó là phép thử cho thấy Giáo Pháp cao vời đến đâu.
+
+### 2. Như nước trên lá sen
+
+<div class="kinh"><div class="kinh-head">Như nước trên lá sen · Mil 6.1.5 Hīnāyāvattanapañha</div><div class="kinh-body">
+<p class="pali">Yathā, mahārāja, vāri pokkharapatte vikirati vidhamati vidhaṁseti, na ṭhānamupagacchati nūpalimpati. Kiṅkāraṇaṁ? Parisuddhavimalattā padumassa.</p>
+<p class="viet">“Tâu đại vương, giống như nước ở lá sen sẽ phân tán, tiêu tan, tiêu hoại, rồi mất dạng, không bám níu. Vì lý do gì? Vì tính chất thanh tịnh không ô nhiễm của loài sen.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/pli/ms</a></span>
+</div></div>
+
+Sự gian trá không bám được vào chỗ thanh tịnh.
+
+### 3. Biển cả không chứa xác chết
+
+<div class="kinh"><div class="kinh-head">Biển cả không chứa xác chết · Mil 6.1.5 Hīnāyāvattanapañha</div><div class="kinh-body">
+<p class="pali">Yathā, mahārāja, mahāsamuddo na matena kuṇapena saṁvasati, yaṁ hoti mahāsamudde mataṁ kuṇapaṁ, taṁ khippameva tīraṁ upaneti thalaṁ vā ussāreti.</p>
+<p class="viet">“Tâu đại vương, giống như biển cả không sống chung với xác chết, nghĩa là khi ở trong biển cả có xác chết, nó tức thời đưa xác chết ấy vào bờ hoặc hất lên đất liền.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/pli/ms</a></span>
+</div></div>
+
+Biển là nơi ở của các bậc [A-la-hán](/tra-cuu/a-la-han/) "chúng sanh to lớn"; kẻ ác tự bị đẩy ra.
+
+### 4. Khó thấu triệt như đầu sợi tóc
+
+<div class="kinh"><div class="kinh-head">Khó thấu triệt như đầu sợi tóc · Mil 6.1.5 Hīnāyāvattanapañha</div><div class="kinh-body">
+<p class="pali">Evameva kho, mahārāja, ye keci duppaññā jaḷā eḷamūgā mūḷhā dandhagatikā janā jinasāsane pabbajanti, te taṁ paramasaṇhasukhumacatusaccappaṭivedhaṁ paṭivijjhituṁ avisahantā jinasāsanā vigaḷitvā pakkamitvā na cirasseva hīnāyāvattanti.</p>
+<p class="viet">“Tâu đại vương, tương tợ y như thế những người nào đó có tuệ tồi, ngu xuẩn, ngớ ngẩn, si mê, điệu bộ chậm chạp, xuất gia trong Giáo Pháp của đấng Chiến Thắng, những người ấy trong khi không thể xuyên thủng việc thấu triệt ấy đối với bốn Chân Lý vô cùng tinh vi, tế nhị, buông rơi Giáo Pháp của đấng Chiến Thắng, bỏ đi, không bao lâu sau trở lại đời sống tại gia tầm thường.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/pli/ms</a></span>
+</div></div>
+
+[Bốn Chân Lý](/tra-cuu/tu-dieu-de/) tinh tế như bắn xuyên đầu sợi tóc; người thiếu trí bỏ cung giữa chừng.
+
+### 5. Như hoa nhài bị sâu
+
+<div class="kinh"><div class="kinh-head">Như hoa nhài bị sâu · Mil 6.1.5 Hīnāyāvattanapañha</div><div class="kinh-body">
+<p class="pali">Evameva kho, mahārāja, ye te jinasāsane pabbajitvā hīnāyāvattanti, te jinasāsane kimividdhāni vassikāpupphāni viya vaṇṇagandharahitā nibbaṇṇākārasīlā abhabbā vepullāya, na ca tesaṁ hīnāyāvattanena jinasāsanaṁ hīḷitaṁ nāma hoti. Ye tattha ṭhitā bhikkhū, te sadevakaṁ lokaṁ sīlavaragandhena abhibyāpenti.</p>
+<p class="viet">“Tâu đại vương, tương tợ y như thế những người nào sau khi xuất gia trong Giáo Pháp của đấng Chiến Thắng rồi trở lại đời sống tại gia tầm thường, những người ấy trong Giáo Pháp của đấng Chiến Thắng có giới không còn phẩm chất và hình tướng, ví như những bông hoa nhài bị sâu ăn, mất đi màu sắc và hương thơm, không thể đưa đến sự phát triển trọn vẹn. Nhưng không vì việc trở lại đời sống tại gia tầm thường của những người ấy mà Giáo Pháp của đấng Chiến Thắng bị xem thường. Các vị tỳ khưu nào còn tồn tại ở nơi ấy, các vị ấy tỏa khắp thế gian luôn cả cõi Trời với hương thơm cao quý của giới.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/pli/ms</a></span>
+</div></div>
+
+Những vị [tỳ khưu](/tra-cuu/ty-kheo/) ở lại tỏa hương [giới](/tra-cuu/tri-gioi/), đó mới là thước đo của Giáo Pháp.
+
+### 6. Vua tán thán
+
+<div class="kinh"><div class="kinh-head">Vua tán thán · Mil 6.1.5 Hīnāyāvattanapañha</div><div class="kinh-body">
+<p class="pali">“Sādhu, bhante nāgasena, tena tena anucchavikena tena tena sadisena kāraṇena niravajjamanupāpitaṁ jinasāsanaṁ seṭṭhabhāvena paridīpitaṁ, hīnāyāvattamānāpi te jinasāsanassa seṭṭhabhāvaṁyeva paridīpentī”ti.</p>
+<p class="viet">“Thưa ngài Nāgasena, tốt lắm! Bằng lý lẽ thích đáng với mỗi một trường hợp, tương xứng với mỗi một trường hợp, sự không có lỗi lầm đã được ghi nhận, Giáo Pháp của đấng Chiến Thắng với bản thể tối thượng đã được làm sáng tỏ. Thậm chí trong khi trở lại đời sống tại gia tầm thường, những người ấy cũng làm sáng tỏ chính bản thể tối thượng thuộc về Giáo Pháp của đấng Chiến Thắng.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.1.5/pli/ms</a></span>
+</div></div>
+
+Vua kết luận: ngay cả người hoàn tục cũng làm sáng tỏ bản thể tối thượng của Giáo Pháp.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 6.1.5, đoạn 15.1: Pāḷi <span class="pali">karumbhakaṁ nāma sālijāti</span>; bản Việt giữ nguyên tên "karumbhaka", một giống lúa xấu mọc lẫn trong ruộng lúa sāli gạo đỏ.
+
+## Ý nghĩa
+
+Phần này giúp nhìn chuyện hoàn tục bằng con mắt bình thản. Giáo Pháp cao, sạch và đòi hỏi nhiều thu thúc, nên không phải ai cũng trụ được; điều đó nói lên phẩm chất của Giáo Pháp chứ không phải sự thất bại của nó. Với người học Phật, đừng vì vài bông hoa héo mà chê cả bụi hoa, và cũng tự hỏi mình đang là bông hoa còn tỏa hương hay không.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Hoàn tục](/tra-cuu/hoan-tuc/) · [Tứ diệu đế](/tra-cuu/tu-dieu-de/) · [Trì giới](/tra-cuu/tri-gioi/) · [Tỳ kheo](/tra-cuu/ty-kheo/) · [A-la-hán](/tra-cuu/a-la-han/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nagasena](/tra-cuu/nagasena/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 6.1.5).
+- Mil 6.1.5 Hīnāyāvattanapañha: [Việt](https://suttacentral.net/mil6.1.5/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil6.1.5/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

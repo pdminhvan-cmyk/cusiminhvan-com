@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Thực Hành Đúng Đắn của Hàng Tại Gia và Xuất Gia* (<span class="pali">Gihi&shy;pabbajita&shy;sammā&shy;paṭipatti&shy;pañha</span>). Câu hỏi thứ ba Phẩm Đức Phật: nếu người tại gia thực hành đúng cũng thành tựu Thánh đạo, vậy khổ hạnh, giới luật của người xuất gia có ích gì? Nagasena đáp: ai thực hành đúng thì là hạng nhất, xuất gia mà không thực hành đúng thì xa rời Sa-môn hạnh; nhưng xuất gia có vô lượng đức tính và giúp thành tựu nhanh chóng như mũi tên thẳng.
 
-> 🔗 **Liên hệ trên site:** Lời "Ta khen ngợi sự thực hành đúng đắn của người tại gia hoặc của vị xuất gia" xem [MN 99 - Kinh Subha](/blog/mn99-kinh-subha-subha/). Bài trước: [Mil 6.1.2](/blog/mil6-1-2-cau-hoi-ve-tam-vai-cua-ba-gotami/); bài kế: Mil 6.1.4 - Sai Trái trong Đường Lối Thực Hành.
+> 🔗 **Liên hệ trên site:** Lời "Ta khen ngợi sự thực hành đúng đắn của người tại gia hoặc của vị xuất gia" xem [MN 99 - Kinh Subha](/blog/mn99-kinh-subha-subha/). Bài trước: [Mil 6.1.2](/blog/mil6-1-2-cau-hoi-ve-tam-vai-cua-ba-gotami/); bài kế: [Mil 6.1.4 - Sai Trái trong Đường Lối Thực Hành](/blog/mil6-1-4-cau-hoi-ve-su-sai-trai-trong-duong-loi-thuc-hanh/).
 
 ## Mục lục Milinda Vấn Đạo trên site
 

@@ -54,6 +54,7 @@ Câu cuối là lời khuyên: hãy buông tham và sân (<span class="pali">rā
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Sa-môn 沙門品, b. 34.17 (T 0572a25-26; SC Verse 612), tương ứng phẩm Tỳ-kheo (Bhikkhuvagga). Bản Hán phiên âm thẳng tên hoa (衛師 ~ vassika) và thêm si bên cạnh tham, sân.
 - **English:** *Dhammapada* 377, bản dịch Bhikkhu Sujato: *"As a jasmine sheds its withered flowers, O mendicants, shed greed and hate."*
+- **Milinda Vấn Đạo:** [Mil 6.1.5 (Phần 2) - Năm Đức Tính của Giáo Pháp qua Người Hoàn Tục](/blog/mil6-1-5b-nam-duc-tinh-cua-giao-phap-qua-nguoi-hoan-tuc/): bụi hoa nhài có bông bị sâu rơi rụng mà vẫn không bị xem thường, ví người hoàn tục và các tỳ khưu ở lại tỏa hương giới (cùng hình ảnh).
 
 ## Tra cứu trong bài
 
