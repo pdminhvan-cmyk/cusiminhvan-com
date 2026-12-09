@@ -25,7 +25,7 @@ draft: false
 ## Mục lục Diễn Giải trên site
 
 - **1. Đại Diễn Giải (<span class="pali">Mahā&shy;niddesa</span>, diễn giải Phẩm Tám của Kinh Tập):** [Nidd 1.1 - Diễn Giải Kinh về Dục](/blog/nidd1-1-dien-giai-kinh-ve-duc/) · **Nidd 1.2 - Diễn Giải Kinh Nhóm Tám về Hang** · [Nidd 1.3 - Diễn Giải Kinh Nhóm Tám về Xấu Xa](/blog/nidd1-3-dien-giai-kinh-nhom-tam-ve-xau-xa/) · [Nidd 1.4 - Diễn Giải Kinh Nhóm Tám về Trong Sạch](/blog/nidd1-4-dien-giai-kinh-nhom-tam-ve-trong-sach/) · [Nidd 1.5 - Diễn Giải Kinh Nhóm Tám về Tối Thắng](/blog/nidd1-5-dien-giai-kinh-nhom-tam-ve-toi-thang/) · [Nidd 1.6 - Diễn Giải Kinh về Sự Già](/blog/nidd1-6-dien-giai-kinh-ve-su-gia/) · [Nidd 1.7 - Diễn Giải Kinh Tissa Metteyya](/blog/nidd1-7-dien-giai-kinh-tissa-metteyya/) · [Nidd 1.8 - Diễn Giải Kinh Pasūra](/blog/nidd1-8-dien-giai-kinh-pasura/) · [Nidd 1.9 - Diễn Giải Kinh Māgandiya](/blog/nidd1-9-dien-giai-kinh-magandiya/) · [Nidd 1.10 - Diễn Giải Kinh Trước Khi Hoại Rã](/blog/nidd1-10-dien-giai-kinh-truoc-khi-hoai-ra/) · [Nidd 1.11 - Diễn Giải Kinh Cãi Cọ và Tranh Cãi](/blog/nidd1-11-dien-giai-kinh-cai-co-va-tranh-cai/) · [Nidd 1.12 - Diễn Giải Kinh Sự Dàn Trận Nhỏ](/blog/nidd1-12-dien-giai-kinh-su-dan-tran-nho/) · [Nidd 1.13 - Diễn Giải Kinh Sự Dàn Trận Lớn](/blog/nidd1-13-dien-giai-kinh-su-dan-tran-lon/) · [Nidd 1.14 - Diễn Giải Kinh Một Cách Nhanh Chóng](/blog/nidd1-14-dien-giai-kinh-mot-cach-nhanh-chong/) · [Nidd 1.15 - Diễn Giải Kinh Uế Hạnh của Bản Thân](/blog/nidd1-15-dien-giai-kinh-ue-hanh-cua-ban-than/) · [Nidd 1.16 - Diễn Giải Kinh Sāriputta](/blog/nidd1-16-dien-giai-kinh-sariputta/).
-- **2. Tiểu Diễn Giải (<span class="pali">Cūḷa&shy;niddesa</span>, diễn giải Phẩm Đường Đến Bờ Kia và Kinh Sừng Tê Ngưu):** [Nidd 2.5 - Diễn Giải Câu Hỏi của Ajita](/blog/nidd2-5-dien-giai-cau-hoi-cua-ajita/) · [Nidd 2.6 - Diễn Giải Câu Hỏi của Tissa Metteyya](/blog/nidd2-6-dien-giai-cau-hoi-cua-tissa-metteyya/) · [Nidd 2.7 - Diễn Giải Câu Hỏi của Puṇṇaka](/blog/nidd2-7-dien-giai-cau-hoi-cua-punnaka/) · [Nidd 2.8 - Diễn Giải Câu Hỏi của Mettagū](/blog/nidd2-8-dien-giai-cau-hoi-cua-mettagu/) · [Nidd 2.9 - Diễn Giải Câu Hỏi của Dhotaka](/blog/nidd2-9-dien-giai-cau-hoi-cua-dhotaka/) · [Nidd 2.10 - Diễn Giải Câu Hỏi của Upasīva](/blog/nidd2-10-dien-giai-cau-hoi-cua-upasiva/) · [Nidd 2.11 - Diễn Giải Câu Hỏi của Nanda](/blog/nidd2-11-dien-giai-cau-hoi-cua-nanda/) · [Nidd 2.12 - Diễn Giải Câu Hỏi của Hemaka](/blog/nidd2-12-dien-giai-cau-hoi-cua-hemaka/) · các bài còn lại (sắp đăng).
+- **2. Tiểu Diễn Giải (<span class="pali">Cūḷa&shy;niddesa</span>, diễn giải Phẩm Đường Đến Bờ Kia và Kinh Sừng Tê Ngưu):** [Nidd 2.5 - Diễn Giải Câu Hỏi của Ajita](/blog/nidd2-5-dien-giai-cau-hoi-cua-ajita/) · [Nidd 2.6 - Diễn Giải Câu Hỏi của Tissa Metteyya](/blog/nidd2-6-dien-giai-cau-hoi-cua-tissa-metteyya/) · [Nidd 2.7 - Diễn Giải Câu Hỏi của Puṇṇaka](/blog/nidd2-7-dien-giai-cau-hoi-cua-punnaka/) · [Nidd 2.8 - Diễn Giải Câu Hỏi của Mettagū](/blog/nidd2-8-dien-giai-cau-hoi-cua-mettagu/) · [Nidd 2.9 - Diễn Giải Câu Hỏi của Dhotaka](/blog/nidd2-9-dien-giai-cau-hoi-cua-dhotaka/) · [Nidd 2.10 - Diễn Giải Câu Hỏi của Upasīva](/blog/nidd2-10-dien-giai-cau-hoi-cua-upasiva/) · [Nidd 2.11 - Diễn Giải Câu Hỏi của Nanda](/blog/nidd2-11-dien-giai-cau-hoi-cua-nanda/) · [Nidd 2.12 - Diễn Giải Câu Hỏi của Hemaka](/blog/nidd2-12-dien-giai-cau-hoi-cua-hemaka/) · [Nidd 2.13 - Diễn Giải Câu Hỏi của Todeyya](/blog/nidd2-13-dien-giai-cau-hoi-cua-todeyya/) · [Nidd 2.14 - Diễn Giải Câu Hỏi của Kappa](/blog/nidd2-14-dien-giai-cau-hoi-cua-kappa/) · [Nidd 2.15 - Diễn Giải Câu Hỏi của Jatukaṇṇī](/blog/nidd2-15-dien-giai-cau-hoi-cua-jatukanni/) · [Nidd 2.16 - Diễn Giải Câu Hỏi của Bhadrāvudha](/blog/nidd2-16-dien-giai-cau-hoi-cua-bhadravudha/) · [Nidd 2.17 - Diễn Giải Câu Hỏi của Udaya](/blog/nidd2-17-dien-giai-cau-hoi-cua-udaya/) · [Nidd 2.18 - Diễn Giải Câu Hỏi của Posāla](/blog/nidd2-18-dien-giai-cau-hoi-cua-posala/) · [Nidd 2.19 - Diễn Giải Câu Hỏi của Mogharāja](/blog/nidd2-19-dien-giai-cau-hoi-cua-mogharaja/) · [Nidd 2.20 - Diễn Giải Câu Hỏi của Piṅgiya](/blog/nidd2-20-dien-giai-cau-hoi-cua-pingiya/) · [Nidd 2.21 - Diễn Giải Kệ Tán Dương Phẩm Đường Đến Bờ Kia](/blog/nidd2-21-dien-giai-ke-tan-duong-pham-duong-den-bo-kia/) · [Nidd 2.22 - Diễn Giải Kệ Tường Thuật Phẩm Đường Đến Bờ Kia](/blog/nidd2-22-dien-giai-ke-tuong-thuat-pham-duong-den-bo-kia/) · [Nidd 2.23 - Diễn Giải Kinh Sừng Tê Giác (phần 1)](/blog/nidd2-23-dien-giai-kinh-sung-te-giac-phan-1/) · [Nidd 2.23 - Diễn Giải Kinh Sừng Tê Giác (phần 2)](/blog/nidd2-23-dien-giai-kinh-sung-te-giac-phan-2/).
 
 Tên các bài diễn giải theo bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 35 và 36); số thứ tự theo SuttaCentral (mnd1-16, cnd5-23). Mỗi bài diễn giải ứng với một kinh trong Phẩm Tám (Aṭṭhakavagga) hoặc một câu hỏi trong Phẩm Đường Đến Bờ Kia (Pārāyanavagga) của Kinh Tập.
 
@@ -45,7 +45,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 
 <div class="kinh"><div class="kinh-head">Dính mắc ở hang · Nidd 1.2 Guhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Satto guhāyaṁ bahunābhichanno, Tiṭṭhaṁ naro mohanasmiṁ pagāḷho; Dūre vivekā hi tathāvidho so, Kāmā hi loke na hi suppahāyā.</p>
-<p class="viet">"Bị dính mắc ở hang (thân xác), bị che đậy bởi nhiều (ô nhiễm), trong khi tồn tại, con người bị đắm chìm trong sự say mê (ngũ dục). Người thuộc hạng như thế ấy quả thật cách xa sự viễn ly, bởi vì các dục ở thế gian thật không dễ gì dứt bỏ."</p>
+<p class="viet">"Bị dính mắc ở hang (thân xác), bị che đậy bởi nhiều (ô nhiễm), trong khi tồn tại, con người bị đắm chìm trong sự say mê (ngũ dục). Người thuộc hạng như thế ấy quả thật cách xa sự viễn ly, bởi vì các dục ở thế gian thật không dễ gì dứt bỏ."</p>
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-02.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd2/pli/ms</a></span>
 </div></div>
 
@@ -55,7 +55,7 @@ Câu kệ mở đầu: người bị che kín, đắm trong dục thì cách xa 
 
 <div class="kinh"><div class="kinh-head">Hang là thân · Nidd 1.2 Guhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Guhā vuccati kāyo. Kāyoti vā guhāti vā dehoti vā sandehoti vā nāvāti vā rathoti vā dhajoti vā vammikoti vā nagaranti vā nīḷanti vā kuṭīti vā gaṇḍoti vā kumbhoti vā nāgoti vā kāyassetaṁ adhivacanaṁ.</p>
-<p class="viet">"Guhā được nói đến thân. Thân hay là hang, (hay là thân thể), hay là thân hình, hay là con thuyền, hay là cỗ xe, hay là lá cờ, hay là ổ mối, hay là thành phố, hay là cái tổ, hay là cái cốc, hay là mụt nhọt, hay là cái chum, (hay là con voi), cái này là tên định đặt cho thân."</p>
+<p class="viet">"Guhā được nói đến thân. ‘Thân’ hay là ‘hang,’ (hay là ‘thân thể’), hay là ‘thân hình,’ hay là ‘con thuyền,’ hay là ‘cỗ xe,’ hay là ‘lá cờ,’ hay là ‘ổ mối,’ hay là ‘thành phố,’ hay là ‘cái tổ,’ hay là ‘cái cốc,’ hay là ‘mụt nhọt,’ hay là ‘cái chum,’ (hay là ‘con voi), cái này là tên định đặt cho thân."</p>
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-02.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd2/pli/ms</a></span>
 </div></div>
 
@@ -65,7 +65,7 @@ Một chữ "hang" được giải bằng cả chuỗi hình ảnh khác nhau c�
 
 <div class="kinh"><div class="kinh-head">Bị trói vào lạc thú ở hiện hữu · Nidd 1.2 Guhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Icchānidānā bhavasātabaddhā, Te duppamuñcā na hi aññamokkhā; Pacchā pure vāpi apekkhamānā, Ime va kāme purime va jappaṁ.</p>
-<p class="viet">"Có ước muốn là căn nguyên, bị trói buộc vào lạc thú ở hiện hữu, đang mong ước về sau này hoặc luôn cả trước đây, đang tham muốn chính các dục này đây hoặc ngay trước đây, những kẻ ấy là khó giải thoát, đương nhiên không thể giúp cho những người khác giải thoát."</p>
+<p class="viet">"Có ước muốn là căn nguyên, bị trói buộc vào lạc thú ở hiện hữu, đang mong ước về sau này hoặc luôn cả trước đây, đang tham muốn chính các dục này đây hoặc ngay trước đây, những kẻ ấy là khó giải thoát, đương nhiên không thể giúp cho những người khác giải thoát."</p>
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-02.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd2/pli/ms</a></span>
 </div></div>
 
@@ -75,7 +75,7 @@ Người còn bị [ái](/tra-cuu/ai-tanha/) trói buộc thì tự mình khó t
 
 <div class="kinh"><div class="kinh-head">Mạng sống này là ít ỏi · Nidd 1.2 Guhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Tasmā hi sikkhetha idheva jantu, Yaṁ kiñci jaññā visamanti loke; Na tassa hetū visamaṁ careyya, Appañhidaṁ jīvitamāhu dhīrā.</p>
-<p class="viet">"Chính vì điều ấy, con người ở ngay tại đây nên học tập nên biết bất cứ điều gì là sai trái ở thế gian không nên làm điều sai trái do nhân của điều ấy, bởi vì các bậc sáng trí đã nói mạng sống này là ít ỏi."</p>
+<p class="viet">"Chính vì điều ấy, con người ở ngay tại đây nên học tập nên biết bất cứ điều gì là ‘sai trái’ ở thế gian không nên làm điều sai trái do nhân của điều ấy, bởi vì các bậc sáng trí đã nói mạng sống này là ít ỏi."</p>
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-02.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd2/pli/ms</a></span>
 </div></div>
 
@@ -85,7 +85,7 @@ Lời khuyên học tập ngay tại đây, vì đời sống ngắn.
 
 <div class="kinh"><div class="kinh-head">Như cá ở chỗ ít nước · Nidd 1.2 Guhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Mamāyite passatha phandamāne, Maccheva appodake khīṇasote; Etampi disvā amamo careyya, Bhavesu āsattimakubbamāno.</p>
-<p class="viet">"Hãy nhìn xem những kẻ đang chao động ở trạng thái chấp là của tôi tựa như những con cá ở chỗ ít nước, ở dòng chảy bị cạn kiệt. Và sau khi nhìn thấy điều ấy, nên sống không chấp là của tôi, không tạo nên sự vướng bận ở các hữu."</p>
+<p class="viet">"Hãy nhìn xem những kẻ đang chao động ở trạng thái chấp là của tôi tựa như những con cá ở chỗ ít nước, ở dòng chảy bị cạn kiệt. Và sau khi nhìn thấy điều ấy, nên sống không chấp là của tôi, không tạo nên sự vướng bận ở các hữu."</p>
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-02.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd2/pli/ms</a></span>
 </div></div>
 
@@ -95,7 +95,7 @@ Hình ảnh nổi tiếng nhất của kinh: chấp "của tôi" khiến ngườ
 
 <div class="kinh"><div class="kinh-head">Băng qua dòng lũ · Nidd 1.2 Guhaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Saññaṁ pariññā vitareyya oghaṁ, Pariggahesu muni nopalitto; Abbūḷhasallo caramappamatto, Nāsīsatī lokamimaṁ parañca.</p>
-<p class="viet">"Sau khi biết toàn diện về tưởng, có thể băng qua dòng lũ, bậc hiền trí không bị vấy bẩn ở các sự chấp giữ, có mũi tên đã được lấy ra, không bị xao lãng trong khi hành xử, không mong ước đời này và đời khác."</p>
+<p class="viet">"Sau khi biết toàn diện về tưởng, có thể băng qua dòng lũ, bậc hiền trí không bị vấy bẩn ở các sự chấp giữ, có mũi tên đã được lấy ra, không bị xao lãng trong khi hành xử, không mong ước đời này và đời khác."</p>
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-02.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd2/pli/ms</a></span>
 </div></div>
 

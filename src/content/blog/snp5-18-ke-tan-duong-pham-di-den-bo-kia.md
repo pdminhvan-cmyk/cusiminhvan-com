@@ -73,6 +73,10 @@ Phần kết biến mười sáu cuộc hỏi đáp thành một con đường: 
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Tiểu Diễn Giải:** [Nidd 2.21 - Diễn Giải Kệ Tán Dương Phẩm Đường Đến Bờ Kia](/blog/nidd2-21-dien-giai-ke-tan-duong-pham-duong-den-bo-kia/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Cūḷaniddesa, cnd21).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · mười sáu học trò của Bà-la-môn Bāvarī

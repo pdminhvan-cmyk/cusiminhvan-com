@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tin-saddha-hero-v1.webp"
 group: tu-tap
 summary: "Lòng tin đặt nơi sự giác ngộ của Như Lai; căn và lực đứng đầu trong Ngũ căn, Ngũ lực, được trí tuệ kiểm chứng dần."
 posts:
+  - slug: "nidd2-22-dien-giai-ke-tuong-thuat-pham-duong-den-bo-kia"
+    title: "Nidd 2.22 - Diễn Giải Kệ Tường Thuật Phẩm Đường Đến Bờ Kia (Tiểu Diễn Giải)"
   - slug: "mil6-4-2b-vi-sao-can-hanh-tu-khuoc"
     title: "Mil 6.4.2 (Phần 2) - Vì Sao Cần Hạnh Từ Khước (Milinda Vấn Đạo, Dhutaṅgapañha)"
   - slug: "mil5-5-6-cau-hoi-ve-chaddanta-va-jotipala"

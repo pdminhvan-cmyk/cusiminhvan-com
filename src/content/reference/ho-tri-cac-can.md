@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-ho-tri-cac-can-hero-v1.webp"
 group: tu-tap
 summary: "Giữ gìn sáu căn mắt, tai, mũi, lưỡi, thân, ý khi tiếp xúc cảnh, không để tham ái, ưu bi và các pháp bất thiện theo đó khởi lên."
 posts:
+  - slug: "nidd2-23-dien-giai-kinh-sung-te-giac-phan-2"
+    title: "Nidd 2.23 - Diễn Giải Kinh Sừng Tê Giác, phần 2 (Tiểu Diễn Giải)"
   - slug: "mil7-2-pham-loai-lua"
     title: "Mil 7.2 - Phẩm Loài Lừa (Milinda Vấn Đạo, Gadrabhavagga)"
 related: []

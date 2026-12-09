@@ -83,6 +83,11 @@ Kinh Sừng Tê Giác không dạy ghét người. Kinh dạy không lệ thuộ
 
 - **Trưởng Lão Tăng Kệ:** [Thag 16.4 - Tôn giả Raṭṭhapāla](/blog/thag16-4-ratthapala/): các dục đa dạng, ngọt ngào, khuấy động tâm, SuttaCentral ghi tương đương một số câu với kinh này.
 
+## Đối chiếu các tạng
+
+- **Tiểu Diễn Giải:** [Nidd 2.23 - Diễn Giải Kinh Sừng Tê Giác (phần 1)](/blog/nidd2-23-dien-giai-kinh-sung-te-giac-phan-1/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Cūḷaniddesa, cnd23).
+- **Tiểu Diễn Giải:** [Nidd 2.23 - Diễn Giải Kinh Sừng Tê Giác (phần 2)](/blog/nidd2-23-dien-giai-kinh-sung-te-giac-phan-2/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Cūḷaniddesa, cnd23).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Từ bi](/tra-cuu/tu-bi/) · [Tinh tấn](/tra-cuu/tinh-tan/)

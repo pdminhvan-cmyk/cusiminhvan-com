@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-niet-ban-hero-v2.webp"
 group: nen-tang
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
+  - slug: "nidd2-22-dien-giai-ke-tuong-thuat-pham-duong-den-bo-kia"
+    title: "Nidd 2.22 - Diễn Giải Kệ Tường Thuật Phẩm Đường Đến Bờ Kia (Tiểu Diễn Giải)"
+  - slug: "nidd2-21-dien-giai-ke-tan-duong-pham-duong-den-bo-kia"
+    title: "Nidd 2.21 - Diễn Giải Kệ Tán Dương Phẩm Đường Đến Bờ Kia (Tiểu Diễn Giải)"
   - slug: "nidd2-17-dien-giai-cau-hoi-cua-udaya"
     title: "Nidd 2.17 - Diễn Giải Câu Hỏi của Udaya (Tiểu Diễn Giải)"
   - slug: "nidd2-14-dien-giai-cau-hoi-cua-kappa"

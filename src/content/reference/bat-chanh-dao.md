@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-bat-chanh-dao-hero-v2.webp"
 group: tu-tap
 summary: "Con đường tám nhánh đưa đến diệt khổ: chánh tri kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định."
 posts:
+  - slug: "nidd2-21-dien-giai-ke-tan-duong-pham-duong-den-bo-kia"
+    title: "Nidd 2.21 - Diễn Giải Kệ Tán Dương Phẩm Đường Đến Bờ Kia (Tiểu Diễn Giải)"
   - slug: "mil6-2-5-cau-hoi-ve-vat-khong-sanh-ra-do-nghiep"
     title: "Mil 6.2.5 - Câu Hỏi về Vật Không Sanh Ra do Nghiệp (Milinda Vấn Đạo, Akammajādipañha)"
   - slug: "mil5-5-4-cau-hoi-ve-vi-lam-sanh-khoi-dao-lo"

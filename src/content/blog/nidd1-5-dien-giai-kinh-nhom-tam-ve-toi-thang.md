@@ -25,7 +25,7 @@ draft: false
 ## Mục lục Diễn Giải trên site
 
 - **1. Đại Diễn Giải (<span class="pali">Mahā&shy;niddesa</span>, diễn giải Phẩm Tám của Kinh Tập):** [Nidd 1.1 - Diễn Giải Kinh về Dục](/blog/nidd1-1-dien-giai-kinh-ve-duc/) · [Nidd 1.2 - Diễn Giải Kinh Nhóm Tám về Hang](/blog/nidd1-2-dien-giai-kinh-nhom-tam-ve-hang/) · [Nidd 1.3 - Diễn Giải Kinh Nhóm Tám về Xấu Xa](/blog/nidd1-3-dien-giai-kinh-nhom-tam-ve-xau-xa/) · [Nidd 1.4 - Diễn Giải Kinh Nhóm Tám về Trong Sạch](/blog/nidd1-4-dien-giai-kinh-nhom-tam-ve-trong-sach/) · **Nidd 1.5 - Diễn Giải Kinh Nhóm Tám về Tối Thắng** · [Nidd 1.6 - Diễn Giải Kinh về Sự Già](/blog/nidd1-6-dien-giai-kinh-ve-su-gia/) · [Nidd 1.7 - Diễn Giải Kinh Tissa Metteyya](/blog/nidd1-7-dien-giai-kinh-tissa-metteyya/) · [Nidd 1.8 - Diễn Giải Kinh Pasūra](/blog/nidd1-8-dien-giai-kinh-pasura/) · [Nidd 1.9 - Diễn Giải Kinh Māgandiya](/blog/nidd1-9-dien-giai-kinh-magandiya/) · [Nidd 1.10 - Diễn Giải Kinh Trước Khi Hoại Rã](/blog/nidd1-10-dien-giai-kinh-truoc-khi-hoai-ra/) · [Nidd 1.11 - Diễn Giải Kinh Cãi Cọ và Tranh Cãi](/blog/nidd1-11-dien-giai-kinh-cai-co-va-tranh-cai/) · [Nidd 1.12 - Diễn Giải Kinh Sự Dàn Trận Nhỏ](/blog/nidd1-12-dien-giai-kinh-su-dan-tran-nho/) · [Nidd 1.13 - Diễn Giải Kinh Sự Dàn Trận Lớn](/blog/nidd1-13-dien-giai-kinh-su-dan-tran-lon/) · [Nidd 1.14 - Diễn Giải Kinh Một Cách Nhanh Chóng](/blog/nidd1-14-dien-giai-kinh-mot-cach-nhanh-chong/) · [Nidd 1.15 - Diễn Giải Kinh Uế Hạnh của Bản Thân](/blog/nidd1-15-dien-giai-kinh-ue-hanh-cua-ban-than/) · [Nidd 1.16 - Diễn Giải Kinh Sāriputta](/blog/nidd1-16-dien-giai-kinh-sariputta/).
-- **2. Tiểu Diễn Giải (<span class="pali">Cūḷa&shy;niddesa</span>, diễn giải Phẩm Đường Đến Bờ Kia và Kinh Sừng Tê Ngưu):** [Nidd 2.5 - Diễn Giải Câu Hỏi của Ajita](/blog/nidd2-5-dien-giai-cau-hoi-cua-ajita/) · [Nidd 2.6 - Diễn Giải Câu Hỏi của Tissa Metteyya](/blog/nidd2-6-dien-giai-cau-hoi-cua-tissa-metteyya/) · [Nidd 2.7 - Diễn Giải Câu Hỏi của Puṇṇaka](/blog/nidd2-7-dien-giai-cau-hoi-cua-punnaka/) · [Nidd 2.8 - Diễn Giải Câu Hỏi của Mettagū](/blog/nidd2-8-dien-giai-cau-hoi-cua-mettagu/) · [Nidd 2.9 - Diễn Giải Câu Hỏi của Dhotaka](/blog/nidd2-9-dien-giai-cau-hoi-cua-dhotaka/) · [Nidd 2.10 - Diễn Giải Câu Hỏi của Upasīva](/blog/nidd2-10-dien-giai-cau-hoi-cua-upasiva/) · [Nidd 2.11 - Diễn Giải Câu Hỏi của Nanda](/blog/nidd2-11-dien-giai-cau-hoi-cua-nanda/) · [Nidd 2.12 - Diễn Giải Câu Hỏi của Hemaka](/blog/nidd2-12-dien-giai-cau-hoi-cua-hemaka/) · các bài còn lại (sắp đăng).
+- **2. Tiểu Diễn Giải (<span class="pali">Cūḷa&shy;niddesa</span>, diễn giải Phẩm Đường Đến Bờ Kia và Kinh Sừng Tê Ngưu):** [Nidd 2.5 - Diễn Giải Câu Hỏi của Ajita](/blog/nidd2-5-dien-giai-cau-hoi-cua-ajita/) · [Nidd 2.6 - Diễn Giải Câu Hỏi của Tissa Metteyya](/blog/nidd2-6-dien-giai-cau-hoi-cua-tissa-metteyya/) · [Nidd 2.7 - Diễn Giải Câu Hỏi của Puṇṇaka](/blog/nidd2-7-dien-giai-cau-hoi-cua-punnaka/) · [Nidd 2.8 - Diễn Giải Câu Hỏi của Mettagū](/blog/nidd2-8-dien-giai-cau-hoi-cua-mettagu/) · [Nidd 2.9 - Diễn Giải Câu Hỏi của Dhotaka](/blog/nidd2-9-dien-giai-cau-hoi-cua-dhotaka/) · [Nidd 2.10 - Diễn Giải Câu Hỏi của Upasīva](/blog/nidd2-10-dien-giai-cau-hoi-cua-upasiva/) · [Nidd 2.11 - Diễn Giải Câu Hỏi của Nanda](/blog/nidd2-11-dien-giai-cau-hoi-cua-nanda/) · [Nidd 2.12 - Diễn Giải Câu Hỏi của Hemaka](/blog/nidd2-12-dien-giai-cau-hoi-cua-hemaka/) · [Nidd 2.13 - Diễn Giải Câu Hỏi của Todeyya](/blog/nidd2-13-dien-giai-cau-hoi-cua-todeyya/) · [Nidd 2.14 - Diễn Giải Câu Hỏi của Kappa](/blog/nidd2-14-dien-giai-cau-hoi-cua-kappa/) · [Nidd 2.15 - Diễn Giải Câu Hỏi của Jatukaṇṇī](/blog/nidd2-15-dien-giai-cau-hoi-cua-jatukanni/) · [Nidd 2.16 - Diễn Giải Câu Hỏi của Bhadrāvudha](/blog/nidd2-16-dien-giai-cau-hoi-cua-bhadravudha/) · [Nidd 2.17 - Diễn Giải Câu Hỏi của Udaya](/blog/nidd2-17-dien-giai-cau-hoi-cua-udaya/) · [Nidd 2.18 - Diễn Giải Câu Hỏi của Posāla](/blog/nidd2-18-dien-giai-cau-hoi-cua-posala/) · [Nidd 2.19 - Diễn Giải Câu Hỏi của Mogharāja](/blog/nidd2-19-dien-giai-cau-hoi-cua-mogharaja/) · [Nidd 2.20 - Diễn Giải Câu Hỏi của Piṅgiya](/blog/nidd2-20-dien-giai-cau-hoi-cua-pingiya/) · [Nidd 2.21 - Diễn Giải Kệ Tán Dương Phẩm Đường Đến Bờ Kia](/blog/nidd2-21-dien-giai-ke-tan-duong-pham-duong-den-bo-kia/) · [Nidd 2.22 - Diễn Giải Kệ Tường Thuật Phẩm Đường Đến Bờ Kia](/blog/nidd2-22-dien-giai-ke-tuong-thuat-pham-duong-den-bo-kia/) · [Nidd 2.23 - Diễn Giải Kinh Sừng Tê Giác (phần 1)](/blog/nidd2-23-dien-giai-kinh-sung-te-giac-phan-1/) · [Nidd 2.23 - Diễn Giải Kinh Sừng Tê Giác (phần 2)](/blog/nidd2-23-dien-giai-kinh-sung-te-giac-phan-2/).
 
 Tên các bài diễn giải theo bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 35 và 36); số thứ tự theo SuttaCentral (mnd1-16, cnd5-23). Mỗi bài diễn giải ứng với một kinh trong Phẩm Tám (Aṭṭhakavagga) hoặc một câu hỏi trong Phẩm Đường Đến Bờ Kia (Pārāyanavagga) của Kinh Tập.
 
@@ -45,7 +45,7 @@ Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Ind
 
 <div class="kinh"><div class="kinh-head">Coi quan điểm mình là tối thắng · Nidd 1.5 Paramaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Paramanti diṭṭhīsu paribbasāno, Yaduttariṁ kurute jantu loke; Hīnāti aññe tato sabbamāha, Tasmā vivādāni avītivatto.</p>
-<p class="viet">"Trong khi sống trong các tà kiến (nghĩ là) tối thắng, con người làm cho điều ấy nổi trội ở thế gian. Kẻ đã nói so với điều ấy tất cả những cái khác là thấp thỏi, vì thế không vượt lên trên các sự tranh luận."</p>
+<p class="viet">"Trong khi sống trong các tà kiến (nghĩ là) ‘tối thắng,’ con người làm cho điều ấy nổi trội ở thế gian. Kẻ đã nói so với điều ấy tất cả những cái khác là ‘thấp thỏi,’ vì thế không vượt lên trên các sự tranh luận."</p>
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd5/pli/ms</a></span>
 </div></div>
 
@@ -55,7 +55,7 @@ Câu kệ mở đầu: tự cho là tối thắng thì mặc nhiên coi người
 
 <div class="kinh"><div class="kinh-head">Sự trói buộc · Nidd 1.5 Paramaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Taṁ vāpi ganthaṁ kusalā vadanti, Yaṁ nissito passati hīnamaññaṁ; Tasmā hi diṭṭhaṁ va sutaṁ mutaṁ vā, Sīlabbataṁ bhikkhu na nissayeyya.</p>
-<p class="viet">"Hơn nữa, điều ấy các bậc thiện xảo gọi là sự trói buộc, người bị nương tựa vào điều ấy nhìn thấy cái khác là thấp hèn. Chính vì thế, vị tỳ khưu không nên nương tựa vào điều đã được thấy, điều đã được nghe, điều đã được cảm giác, hoặc vào giới và phận sự."</p>
+<p class="viet">"Hơn nữa, điều ấy các bậc thiện xảo gọi là sự trói buộc, người bị nương tựa vào điều ấy nhìn thấy cái khác là thấp hèn. Chính vì thế, vị tỳ khưu không nên nương tựa vào điều đã được thấy, điều đã được nghe, điều đã được cảm giác, hoặc vào giới và phận sự."</p>
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd5/pli/ms</a></span>
 </div></div>
 
@@ -65,7 +65,7 @@ Nương tựa vào cái thấy, cái nghe, giới và phận sự như chỗ d�
 
 <div class="kinh"><div class="kinh-head">Không theo phe nhóm · Nidd 1.5 Paramaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Attaṁ pahāya anupādiyāno, Ñāṇenapi so nissayaṁ no karoti; Sa ve viyattesu na vaggasārī, Diṭṭhimpi so na pacceti kiñci.</p>
-<p class="viet">"Sau khi dứt bỏ điều đã được chấp giữ, không còn chấp thủ, vị ấy không tiến hành sự nương tựa dầu là ở trí. Quả vậy, giữa những người đã bị phân ly, vị ấy không theo phe nhóm, vị ấy không trở lại bất cứ tà kiến nào nữa."</p>
+<p class="viet">"Sau khi dứt bỏ điều đã được chấp giữ, không còn chấp thủ, vị ấy không tiến hành sự nương tựa dầu là ở trí. Quả vậy, giữa những người đã bị phân ly, vị ấy không theo phe nhóm, vị ấy không trở lại bất cứ tà kiến nào nữa."</p>
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd5/pli/ms</a></span>
 </div></div>
 
@@ -75,7 +75,7 @@ Không [chấp thủ](/tra-cuu/thu-upadana/), kể cả chấp vào trí của m
 
 <div class="kinh"><div class="kinh-head">Không ước vọng hai thái cực · Nidd 1.5 Paramaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Yassūbhayante paṇidhīdha natthi, Bhavābhavāya idha vā huraṁ vā; Nivesanā tassa na santi keci, Dhammesu niccheyya samuggahītaṁ.</p>
-<p class="viet">"Đối với vị nào, ở đây, không có ước vọng về cả hai thái cực, về hữu và phi hữu, về đời này hay đời sau, đối với vị ấy, không có bất cứ các sự chấp chặt nào sau khi đã suy xét điều đã được ôm giữ trong số các pháp (tà kiến)."</p>
+<p class="viet">"Đối với vị nào, ở đây, không có ước vọng về cả hai thái cực, về hữu và phi hữu, về đời này hay đời sau, đối với vị ấy, không có bất cứ các sự chấp chặt nào sau khi đã suy xét điều đã được ôm giữ trong số các pháp (tà kiến)."</p>
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd5/pli/ms</a></span>
 </div></div>
 
@@ -85,7 +85,7 @@ Hai thái cực ở đây là [hữu](/tra-cuu/huu-bhava/) và phi hữu, đời
 
 <div class="kinh"><div class="kinh-head">Không chấp nhận pháp tà kiến nào · Nidd 1.5 Paramaṭṭhakasuttaniddesa</div><div class="kinh-body">
 <p class="pali">Na kappayanti na purekkharonti, Dhammāpi tesaṁ na paṭicchitāse; Na brāhmaṇo sīlavatena neyyo, Pāraṅgato na pacceti tādī.</p>
-<p class="viet">"(Các bậc A-la-hán) không sắp xếp, không chú trọng luôn cả các pháp (tà kiến), đối với các vị ấy, đều không được chấp nhận."</p>
+<p class="viet">"(Các bậc A-la-hán) không sắp xếp, không chú trọng luôn cả các pháp (tà kiến), đối với các vị ấy, đều không được chấp nhận."</p>
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-05.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd5/pli/ms</a></span>
 </div></div>
 

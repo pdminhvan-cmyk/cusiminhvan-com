@@ -86,6 +86,10 @@ Kinh Tập khép lại không bằng một bài giảng mới mà bằng lời c
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Tiểu Diễn Giải:** [Nidd 2.22 - Diễn Giải Kệ Tường Thuật Phẩm Đường Đến Bờ Kia](/blog/nidd2-22-dien-giai-ke-tuong-thuat-pham-duong-den-bo-kia/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Cūḷaniddesa, cnd22).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Tôn giả Piṅgiya · Bà-la-môn Bāvarī · Tôn giả Vakkali

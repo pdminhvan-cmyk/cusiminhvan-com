@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-lao-tu-hero-v1.webp"
 group: nen-tang
 summary: "Chi thứ mười hai của mười hai nhân duyên: già yếu và chết, các uẩn hư hoại; sanh duyên già chết, sầu, bi, khổ, ưu, não."
 posts:
+  - slug: "nidd2-21-dien-giai-ke-tan-duong-pham-duong-den-bo-kia"
+    title: "Nidd 2.21 - Diễn Giải Kệ Tán Dương Phẩm Đường Đến Bờ Kia (Tiểu Diễn Giải)"
   - slug: "nidd2-20-dien-giai-cau-hoi-cua-pingiya"
     title: "Nidd 2.20 - Diễn Giải Câu Hỏi của Piṅgiya (Tiểu Diễn Giải)"
   - slug: "nidd2-14-dien-giai-cau-hoi-cua-kappa"
