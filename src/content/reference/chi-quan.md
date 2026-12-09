@@ -5,6 +5,8 @@ group: tu-tap
 aliases: ["Chỉ quán", "chỉ nội tâm", "nội chỉ", "quán pháp tối thượng tuệ", "samatha", "vipassanā", "cetosamatha", "adhipaññādhammavipassanā"]
 summary: "Hai phẩm chất của tâm tu tập: chỉ (samatha) là sự lắng yên của tâm bên trong, quán (vipassanā) là tuệ thấy rõ các pháp; MA109 dạy Tỳ-kheo tự xét mình đã có cái nào, rồi nương cái đã có mà cầu cái còn thiếu."
 posts:
+  - slug: "ne19-cach-truyen-dat-bang-su-xep-loai"
+    title: "Ne 19 - Cách Truyền Đạt Bằng Sự Xếp Loại (Cẩm Nang Học Phật)"
   - slug: "ne15-cach-truyen-dat-bang-su-liet-ke"
     title: "Ne 15 - Cách Truyền Đạt Bằng Sự Liệt Kê (Cẩm Nang Học Phật)"
   - slug: "ne9-cach-truyen-dat-bang-bon-su-dan-tran"

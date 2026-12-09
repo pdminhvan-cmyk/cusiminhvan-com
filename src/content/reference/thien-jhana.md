@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-thien-jhana-hero-v1.webp"
 group: tu-tap
 summary: "Bốn tầng định sâu: sơ thiền có tầm có tứ, rồi lần lượt lắng tầm tứ, ly hỷ, xả lạc, đến thiền thứ tư xả niệm thanh tịnh."
 posts:
+  - slug: "ne17-cach-truyen-dat-bang-su-xac-dinh"
+    title: "Ne 17 - Cách Truyền Đạt Bằng Sự Xác Định (Cẩm Nang Học Phật)"
   - slug: "ne7-cach-truyen-dat-bang-nen-tang"
     title: "Ne 7 - Cách Truyền Đạt Bằng Nền Tảng (Cẩm Nang Học Phật)"
   - slug: "ne6-cach-truyen-dat-bang-su-ket-noi"

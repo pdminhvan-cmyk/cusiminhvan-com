@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-chanh-dinh-hero-v1.webp"
 group: tu-tap
 summary: "Chi thứ tám của Bát Chánh Đạo: tâm định nhất được nâng đỡ bởi bảy chi kia, được kinh mô tả bằng bốn thiền."
 posts:
+  - slug: "ne17-cach-truyen-dat-bang-su-xac-dinh"
+    title: "Ne 17 - Cách Truyền Đạt Bằng Sự Xác Định (Cẩm Nang Học Phật)"
   - slug: "mil6-1-6-cau-hoi-ve-su-nhan-biet-cam-tho-cua-vi-a-la-han"
     title: "Mil 6.1.6 - Câu Hỏi về Sự Nhận Biết Cảm Thọ của Vị A-la-hán (Milinda Vấn Đạo, Arahantavedanāvediyanapañha)"
   - slug: "mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen"

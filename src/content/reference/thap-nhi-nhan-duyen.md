@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-thap-nhi-nhan-duyen-hero-v1.webp"
 group: nen-tang
 summary: "Mười hai chi của duyên khởi, từ vô minh đến già chết, cho thấy khổ sanh lên ra sao và diệt đi ra sao."
 posts:
+  - slug: "ne18-cach-truyen-dat-bang-su-thiet-yeu"
+    title: "Ne 18 - Cách Truyền Đạt Bằng Sự Thiết Yếu (Cẩm Nang Học Phật)"
   - slug: "ne7-cach-truyen-dat-bang-nen-tang"
     title: "Ne 7 - Cách Truyền Đạt Bằng Nền Tảng (Cẩm Nang Học Phật)"
   - slug: "mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian"

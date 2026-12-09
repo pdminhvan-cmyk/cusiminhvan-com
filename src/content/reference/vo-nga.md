@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-vo-nga-hero-v2.webp"
 group: nen-tang
 summary: "Không có một cái tôi thường hằng, làm chủ được, trong năm uẩn hay ngoài năm uẩn. Đặc tướng thứ ba trong ba tướng."
 posts:
+  - slug: "ne17-cach-truyen-dat-bang-su-xac-dinh"
+    title: "Ne 17 - Cách Truyền Đạt Bằng Sự Xác Định (Cẩm Nang Học Phật)"
   - slug: "ne12-cach-truyen-dat-bang-su-dao-nguoc"
     title: "Ne 12 - Cách Truyền Đạt Bằng Sự Đảo Ngược (Cẩm Nang Học Phật)"
   - slug: "ne5-cach-truyen-dat-bang-su-tim-hieu-phan-2"

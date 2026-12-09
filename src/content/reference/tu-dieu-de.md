@@ -5,6 +5,10 @@ image: "/images/posts/tra-cuu-tu-dieu-de-hero-v2.webp"
 group: nen-tang
 summary: "Bốn chân lý cao quý: Khổ, Tập (nguyên nhân khổ), Diệt (chấm dứt khổ), Đạo (con đường diệt khổ). Nền tảng giáo lý nhà Phật."
 posts:
+  - slug: "ne20-su-phoi-hop-cach-truyen-dat-bang-su-chi-bao"
+    title: "Ne 20 - Sự Phối Hợp Cách Truyền Đạt Bằng Sự Chỉ Bảo (Cẩm Nang Học Phật)"
+  - slug: "ne17-cach-truyen-dat-bang-su-xac-dinh"
+    title: "Ne 17 - Cách Truyền Đạt Bằng Sự Xác Định (Cẩm Nang Học Phật)"
   - slug: "ne16-cach-truyen-dat-bang-su-lam-ro"
     title: "Ne 16 - Cách Truyền Đạt Bằng Sự Làm Rõ (Cẩm Nang Học Phật)"
   - slug: "ne14-cach-truyen-dat-bang-su-mo-ta"

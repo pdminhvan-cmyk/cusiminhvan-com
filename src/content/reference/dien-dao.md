@@ -8,7 +8,11 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-dien-dao-hero-v1.webp"
 group: phien-nao
 summary: "Cái thấy lộn ngược sự thật: trong vô thường nghĩ là thường, trong khổ nghĩ là lạc, trong vô ngã nghĩ là ngã, trong bất tịnh nghĩ là tịnh."
-posts: []
+posts:
+  - slug: "ne20-su-phoi-hop-cach-truyen-dat-bang-su-chi-bao"
+    title: "Ne 20 - Sự Phối Hợp Cách Truyền Đạt Bằng Sự Chỉ Bảo (Cẩm Nang Học Phật)"
+  - slug: "ne19-cach-truyen-dat-bang-su-xep-loai"
+    title: "Ne 19 - Cách Truyền Đạt Bằng Sự Xếp Loại (Cẩm Nang Học Phật)"
 related: []
 updated: 2026-11-27
 pali: "vipallāsa"

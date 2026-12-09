@@ -5,6 +5,8 @@ group: phien-nao
 aliases: ["lậu hoặc", "āsava", "lậu", "ô nhiễm ngấm ngầm"]
 summary: "Những phiền não 'chảy rỉ' ngấm ngầm trong tâm, ủ lâu như men rượu; kinh thường nêu ba loại: dục lậu, hữu lậu, vô minh lậu (gộp thêm tà kiến lậu thành bốn)."
 posts:
+  - slug: "ne19-cach-truyen-dat-bang-su-xep-loai"
+    title: "Ne 19 - Cách Truyền Đạt Bằng Sự Xếp Loại (Cẩm Nang Học Phật)"
   - slug: "ne14-cach-truyen-dat-bang-su-mo-ta"
     title: "Ne 14 - Cách Truyền Đạt Bằng Sự Mô Tả (Cẩm Nang Học Phật)"
   - slug: "nidd2-15-dien-giai-cau-hoi-cua-jatukanni"

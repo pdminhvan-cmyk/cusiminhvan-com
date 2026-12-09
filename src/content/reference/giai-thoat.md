@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-giai-thoat-hero-v1.webp"
 group: qua-vi
 summary: "Sự thoát khỏi mọi trói buộc của tham, sân, si và vô minh; kinh chia làm tâm giải thoát (nhờ chỉ, ly tham) và tuệ giải thoát (nhờ quán, đoạn vô minh)."
 posts:
+  - slug: "ne19-cach-truyen-dat-bang-su-xep-loai"
+    title: "Ne 19 - Cách Truyền Đạt Bằng Sự Xếp Loại (Cẩm Nang Học Phật)"
+  - slug: "ne18-cach-truyen-dat-bang-su-thiet-yeu"
+    title: "Ne 18 - Cách Truyền Đạt Bằng Sự Thiết Yếu (Cẩm Nang Học Phật)"
   - slug: "ne7-cach-truyen-dat-bang-nen-tang"
     title: "Ne 7 - Cách Truyền Đạt Bằng Nền Tảng (Cẩm Nang Học Phật)"
   - slug: "nidd2-13-dien-giai-cau-hoi-cua-todeyya"

@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tu-thuc-hero-v1.webp"
 group: than-tam
 summary: "Bốn loại đồ ăn giúp chúng sanh tồn tại và tái sanh: đoàn thực, xúc thực, tư niệm thực, thức thực."
-posts: []
+posts:
+  - slug: "ne19-cach-truyen-dat-bang-su-xep-loai"
+    title: "Ne 19 - Cách Truyền Đạt Bằng Sự Xếp Loại (Cẩm Nang Học Phật)"
 related: []
 updated: 2026-11-27
 pali: "cattāro āhārā"
