@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tho-niem-xu-hero-v1.webp"
 group: tu-tap
 summary: "Niệm xứ thứ hai: sống quán thọ trên các thọ, biết rõ lạc thọ, khổ thọ, bất khổ bất lạc thọ ngay khi chúng có mặt."
-posts: []
+posts:
+  - slug: "pe5-phan-tich-cach-truyen-dat-phan-2"
+    title: "Pe 5 (phần 2) - Cách truyền đạt bằng sự kết nối, nền tảng, tướng trạng, bốn sự dàn trận và xoay vần (Tam Tạng Chỉ Nam)"
 related: []
 updated: 2026-11-27
 pali: "vedanānupassanā"

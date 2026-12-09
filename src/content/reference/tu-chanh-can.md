@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tu-chanh-can-hero-v1.webp"
 group: tu-tap
 summary: "Bốn nỗ lực chân chánh: ngăn ác chưa sanh, đoạn ác đã sanh, làm thiện chưa sanh được sanh, giữ thiện đã sanh được tăng trưởng."
 posts:
+  - slug: "pe3-su-xac-dinh-kinh-phan-2"
+    title: "Pe 3 (phần 2) - Xác định thân, khẩu, ý nghiệp và năm quyền tín, tấn, niệm, định, tuệ (Tam Tạng Chỉ Nam)"
   - slug: "ne19-cach-truyen-dat-bang-su-xep-loai"
     title: "Ne 19 - Cách Truyền Đạt Bằng Sự Xếp Loại (Cẩm Nang Học Phật)"
   - slug: "ne8-cach-truyen-dat-bang-tuong-trang"

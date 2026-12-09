@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-vo-minh-hero-v1.webp"
 group: phien-nao
 summary: "Chi đầu của mười hai nhân duyên: không rõ biết bốn sự thật về khổ; vô minh duyên hành."
 posts:
+  - slug: "pe5-phan-tich-cach-truyen-dat-phan-2"
+    title: "Pe 5 (phần 2) - Cách truyền đạt bằng sự kết nối, nền tảng, tướng trạng, bốn sự dàn trận và xoay vần (Tam Tạng Chỉ Nam)"
+  - slug: "pe5-phan-tich-cach-truyen-dat-phan-1"
+    title: "Pe 5 (phần 1) - Cách truyền đạt bằng sự chỉ bảo và bằng sự tìm hiểu (Tam Tạng Chỉ Nam)"
   - slug: "pe3-su-xac-dinh-kinh-phan-1"
     title: "Pe 3 (phần 1) - Xác định tham, sân, si, vô tham, vô sân, vô si và thiện căn (Tam Tạng Chỉ Nam)"
   - slug: "pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-3"

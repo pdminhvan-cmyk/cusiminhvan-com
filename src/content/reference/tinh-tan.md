@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tinh-tan-hero-v1.webp"
 group: tu-tap
 summary: "Sức nỗ lực bền bỉ đoạn ác, làm thiện; có mặt trong năm nhóm của 37 phẩm trợ đạo, cần giữ ở mức quân bình."
 posts:
+  - slug: "pe3-su-xac-dinh-kinh-phan-2"
+    title: "Pe 3 (phần 2) - Xác định thân, khẩu, ý nghiệp và năm quyền tín, tấn, niệm, định, tuệ (Tam Tạng Chỉ Nam)"
   - slug: "ne10-cach-truyen-dat-bang-su-xoay-van"
     title: "Ne 10 - Cách Truyền Đạt Bằng Sự Xoay Vần (Cẩm Nang Học Phật)"
   - slug: "ne7-cach-truyen-dat-bang-nen-tang"

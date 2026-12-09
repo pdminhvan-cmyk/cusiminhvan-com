@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tin-saddha-hero-v1.webp"
 group: tu-tap
 summary: "Lòng tin đặt nơi sự giác ngộ của Như Lai; căn và lực đứng đầu trong Ngũ căn, Ngũ lực, được trí tuệ kiểm chứng dần."
 posts:
+  - slug: "pe3-su-xac-dinh-kinh-phan-2"
+    title: "Pe 3 (phần 2) - Xác định thân, khẩu, ý nghiệp và năm quyền tín, tấn, niệm, định, tuệ (Tam Tạng Chỉ Nam)"
   - slug: "ne7-cach-truyen-dat-bang-nen-tang"
     title: "Ne 7 - Cách Truyền Đạt Bằng Nền Tảng (Cẩm Nang Học Phật)"
   - slug: "nidd2-22-dien-giai-ke-tuong-thuat-pham-duong-den-bo-kia"
