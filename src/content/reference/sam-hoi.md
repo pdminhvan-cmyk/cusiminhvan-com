@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-sam-hoi-hero-v1.webp"
 group: tu-tap
 summary: "Thấy lỗi là lỗi, thú nhận đúng pháp và ngăn giữ về sau; theo DN 2 đó là sự tiến bộ trong luật của bậc Thánh."
-posts: []
+posts:
+  - slug: "mil5-4-3-cau-hoi-ve-tinh-chat-nang-nhe-cua-loi-noi-doi"
+    title: "Mil 5.4.3 - Câu Hỏi về Tính Chất Nặng Nhẹ của Lời Nói Dối (Milinda Vấn Đạo, Musāvādagarulahubhāvapañha)"
 related: []
 updated: 2026-11-27
 pali: ""

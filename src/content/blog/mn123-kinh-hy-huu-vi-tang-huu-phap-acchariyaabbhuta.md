@@ -287,6 +287,7 @@ Tôn giả Ānanda lập tức thọ trì đúng lời ấy, nhắc lại trọn
 Theo danh mục song hành của SuttaCentral, bản Hán tương đương của MN123 là **Trung A-hàm 32 — Vị Tằng Hữu Pháp Kinh** (<span class="han">未曾有法經</span>, MA 32). Bản Hán này hiện **chưa có trong kho tư liệu đối chiếu**, nên bài viết **chưa đối chiếu** nguyên văn song tạng; khi có bản Hán, phần so sánh người hỏi – nơi chốn – thứ tự các điềm – và đặc biệt đoạn Phật chuyển hướng sẽ được bổ sung.
 
 Nội dung mười chín điềm cũng vang vọng phần mô tả Bồ-tát Vipassī trong Trường Bộ 14 (Mahāpadāna); đây là ghi nhận chung, chưa đối chiếu từng câu trong bài này.
+- **Milinda Vấn Đạo:** [Mil 5.4.4 - Câu Hỏi về Quy Luật Tự Nhiên đối với Bồ Tát](/blog/mil5-4-4-cau-hoi-ve-quy-luat-tu-nhien-doi-voi-bo-tat/): Bồ Tát ở cõi Tusita quán xét gia tộc dù cha mẹ đã được xác định (cùng chủ đề).
 
 ## Tra cứu trong bài
 - **Nhân vật:** [Tôn giả Ānanda](/tra-cuu/ananda/) · [Như Lai](/tra-cuu/nhu-lai/) · [Bồ-tát](/tra-cuu/bo-tat/)

@@ -5,6 +5,8 @@ group: nghiep-coi
 aliases: ["Tusita", "Đâu-suất", "Đâu-suất thiên"]
 summary: "Một cõi trời thuộc Dục giới; nơi ông Cấp Cô Độc tái sinh sau khi mệnh chung (MN143)."
 posts:
+  - slug: "mil5-4-4-cau-hoi-ve-quy-luat-tu-nhien-doi-voi-bo-tat"
+    title: "Mil 5.4.4 - Câu Hỏi về Quy Luật Tự Nhiên đối với Đức Bồ Tát (Milinda Vấn Đạo, Bodhisattadhammatāpañha)"
   - slug: "sa1043-kinh-be-la-ma"
     title: "SA1043 - Kinh Bề-la-ma (Tạp A-hàm 1043, tương đương MN42)"
   - slug: "ma27-kinh-pham-chi-da-nhien-pham-chi-da-nhien-kinh"

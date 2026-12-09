@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-uposatha-hero-v1.webp"
 group: tu-tap
 summary: "Ngày trai giới định kỳ (14, 15 và mồng 8 mỗi nửa tháng), người cư sĩ giữ tám giới trong một ngày một đêm, theo gương các vị A-la-hán."
 posts:
+  - slug: "mil5-4-2-cau-hoi-ve-phap-va-luat-duoc-che-giau"
+    title: "Mil 5.4.2 - Câu Hỏi về Pháp và Luật Được Che Giấu hay Không (Milinda Vấn Đạo, Dhammavinayapaṭicchannāpaṭicchannapañha)"
   - slug: "ma145-kinh-cu-mac-muc-kien-lien-cu-mac-muc-kien-lien-kinh"
     title: "MA145 - Kinh Cù-mặc Mục-kiền-liên (Trung A-hàm 145, tương đương MN108)"
   - slug: "mn83-kinh-makhadeva-maghadeva"

@@ -1,0 +1,116 @@
+---
+title: "Mil 5.4.2 - Câu Hỏi về Pháp và Luật Được Che Giấu hay Không (Milinda Vấn Đạo, Dhammavinayapaṭicchannāpaṭicchannapañha)"
+seoTitle: "Mil 5.4.2 - Pháp Luật công khai, sao giới bổn đóng kín?"
+description: "Milinda Vấn Đạo 5.4.2: Pháp và Luật của Như Lai rộng mở, sao việc tụng giới bổn Pātimokkha lại đóng kín với người ngoài? Nāgasena nêu ba lý do và các ví dụ."
+pubDate: 2028-05-19T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","patimokkha","tang-luat","ty-kheo"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Sabbaññutañāṇavagga, Dhammavinayapaṭicchannāpaṭicchannapañha"
+heroImage: "/images/posts/mil5-4-2-cau-hoi-ve-phap-va-luat-duoc-che-giau-hero-v1.webp"
+heroAlt: "Các vị tỳ khưu ngồi trong ranh giới sīmā tụng giới bổn, bên ngoài là ánh sáng rộng mở, minh họa Pháp không che giấu"
+faq:
+  - { q: "Hai lời đối chọi ở đây là gì?", a: "Phật dạy: Pháp và Luật do Như Lai công bố là bộc lộ, chói sáng, không bị che giấu. Nhưng việc tụng giới bổn Pātimokkha và toàn bộ Tạng Luật lại được đóng lại, không cho người ngoài nghe." }
+  - { q: "Ba lý do của việc đóng lại là gì?", a: "Theo truyền thống của chư Như Lai thời trước; vì sự cung kính đối với Giáo Pháp; vì sự cung kính đối với địa vị của các tỳ khưu." }
+  - { q: "Đóng lại có phải là bí truyền không?", a: "Không phải với tất cả: việc đóng lại chỉ là thực hiện ranh giới (sīmā) cho buổi tụng giới; Pháp vẫn rộng mở. Như trầm đỏ quý không nên đem ra chợ quê để bị chê bai." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.4.2, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.4.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Pháp và Luật Được Che Giấu hay Không Được Che Giấu* (<span class="pali">Dhamma&shy;vinaya&shy;paṭicchannā&shy;paṭicchanna&shy;pañha</span>). Câu hỏi đối chọi: Phật dạy Pháp và Luật không bị che giấu, nhưng giới bổn Pātimokkha lại được tụng trong ranh giới, đóng kín với người ngoài. Nāgasena đáp: việc đóng lại có ba lý do: theo truyền thống chư Phật, vì kính trọng Pháp, và vì kính trọng địa vị tỳ khưu.
+
+> 🔗 **Liên hệ trên site:** Chuyện Phật không tụng Pātimokkha khi có vị tỳ khưu bất tịnh trong hội chúng xem [Ud 5.5 - Kinh Ngày Trai Giới](/blog/ud5-5-kinh-ngay-trai-gioi/). Bài trước: [Mil 5.4.1](/blog/mil5-4-1-cau-hoi-ve-than-thong-va-qua-cua-nghiep/); bài kế: [Mil 5.4.3 - Nặng Nhẹ của Lời Nói Dối](/blog/mil5-4-3-cau-hoi-ve-tinh-chat-nang-nhe-cua-loi-noi-doi/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · [Mil 5.1.4 - Câu Hỏi về Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/) · [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/) · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · [Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp](/blog/mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap/) · [Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện](/blog/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien/) · [Mil 5.1.9 - Câu Hỏi về Việc Không Còn Phải Làm Thêm](/blog/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them/) · [Mil 5.1.10 - Câu Hỏi về Năng Lực Thần Thông](/blog/mil5-1-10-cau-hoi-ve-nang-luc-than-thong/) · [Mil 5.2.1 - Câu Hỏi về Các Điều Học Nhỏ Nhặt và Tiểu Tiết](/blog/mil5-2-1-cau-hoi-ve-cac-dieu-hoc-nho-nhat-va-tieu-tiet/) · [Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ](/blog/mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi/) · [Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi Sự Chết](/blog/mil5-2-3-cau-hoi-ve-so-hai-su-chet/) · [Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Bẫy Thần Chết](/blog/mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet/) · [Mil 5.2.5 - Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận](/blog/mil5-2-5-cau-hoi-ve-chuong-ngai-trong-viec-tho-nhan-cua-duc-phat/) · [Mil 5.2.6 - Câu Hỏi về Tội của Người Không Biết](/blog/mil5-2-6-cau-hoi-ve-toi-cua-nguoi-khong-biet/) · [Mil 5.2.7 - Câu Hỏi về Việc Quản Trị Hội Chúng Tỳ Khưu](/blog/mil5-2-7-cau-hoi-ve-viec-quan-tri-hoi-chung-ty-khuu/) · [Mil 5.2.8 - Câu Hỏi về Hội Chúng Không Bị Chia Rẽ](/blog/mil5-2-8-cau-hoi-ve-hoi-chung-khong-bi-chia-re/) · [Mil 5.3.1 - Câu Hỏi về Giáo Pháp Tối Thượng](/blog/mil5-3-1-cau-hoi-ve-giao-phap-toi-thuong/) · [Mil 5.3.2 - Câu Hỏi về Lợi Ích cho Tất Cả Chúng Sanh](/blog/mil5-3-2-cau-hoi-ve-loi-ich-cho-tat-ca-chung-sanh/) · [Mil 5.3.3 - Câu Hỏi về Vật Được Che Giấu sau Lớp Vải](/blog/mil5-3-3-cau-hoi-ve-tuong-ma-am-tang/) · [Mil 5.3.4 - Câu Hỏi về Lời Nói Gay Gắt](/blog/mil5-3-4-cau-hoi-ve-loi-noi-gay-gat/) · [Mil 5.3.5 - Câu Hỏi về Cây Cối Không Có Tâm Tư](/blog/mil5-3-5-cau-hoi-ve-cay-coi-khong-co-tam-tu/) · [Mil 5.3.6 - Câu Hỏi về Quả Báu Lớn của Món Thí Thực](/blog/mil5-3-6-cau-hoi-ve-qua-bau-lon-cua-mon-thi-thuc/) · [Mil 5.3.7 - Câu Hỏi về Sự Cúng Dường Đức Phật](/blog/mil5-3-7-cau-hoi-ve-cung-duong-duc-phat/) · [Mil 5.3.8 - Câu Hỏi về Việc Bị Thương bởi Miểng Đá](/blog/mil5-3-8-cau-hoi-ve-bi-thuong-boi-mieng-da/) · [Mil 5.3.9 - Câu Hỏi về Vị Sa-môn Hạng Nhất](/blog/mil5-3-9-cau-hoi-ve-sa-mon-hang-nhat/) · [Mil 5.3.10 - Câu Hỏi về Việc Nói Lời Ca Ngợi](/blog/mil5-3-10-cau-hoi-ve-loi-ca-ngoi/) · [Mil 5.3.11 - Câu Hỏi về Sự Không Hãm Hại và Sự Trấn Áp](/blog/mil5-3-11-cau-hoi-ve-khong-ham-hai-va-tran-ap/) · [Mil 5.3.12 - Câu Hỏi về Việc Giải Tán Các Tỳ Khưu](/blog/mil5-3-12-cau-hoi-ve-viec-giai-tan-cac-ty-khuu/) · [Mil 5.4.1 - Câu Hỏi về Thần Thông và Quả của Nghiệp](/blog/mil5-4-1-cau-hoi-ve-than-thong-va-qua-cua-nghiep/) · **Mil 5.4.2 - Câu Hỏi về Pháp và Luật Được Che Giấu** · [Mil 5.4.3 - Câu Hỏi về Tính Chất Nặng Nhẹ của Lời Nói Dối](/blog/mil5-4-3-cau-hoi-ve-tinh-chat-nang-nhe-cua-loi-noi-doi/) · [Mil 5.4.4 - Câu Hỏi về Quy Luật Tự Nhiên đối với Bồ Tát](/blog/mil5-4-4-cau-hoi-ve-quy-luat-tu-nhien-doi-voi-bo-tat/) · các bài còn lại (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 5.4.2 là câu hỏi thứ hai của Phẩm về Trí Toàn Tri. Giới bổn Pātimokkha được [tỳ khưu](/tra-cuu/ty-kheo/) tụng mỗi nửa tháng vào ngày [Uposatha](/tra-cuu/uposatha/), trong một ranh giới (<span class="pali">sīmā</span>) đã được [Tăng già](/tra-cuu/tang-gia/) kết, chỉ các vị tỳ khưu tham dự.
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Hai lời đối chọi
+
+<div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.4.2 Dhammavinayapaṭicchannāpaṭicchannapañha</div><div class="kinh-body">
+<p class="pali">‘tathāgatappavedito, bhikkhave, dhammavinayo vivaṭo virocati no paṭicchanno’ti. Puna ca pātimokkhuddeso kevalañca vinayapiṭakaṁ pihitaṁ paṭicchannaṁ.</p>
+<p class="viet">“Này các tỳ khưu, Pháp và Luật đã được công bố bởi đức Như Lai là bộc lộ, chói sáng, không bị che giấu.’ Và thêm nữa, việc đọc tụng giới bổn Pātimokkha và toàn bộ Tạng Luật là được đóng lại, được che giấu.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.2/pli/ms</a></span>
+</div></div>
+
+Vế thứ nhất nói về Pháp nói chung; vế thứ hai về một phần của Luật.
+
+### 2. Không phải đối với tất cả
+
+<div class="kinh"><div class="kinh-head">Không phải đối với tất cả · Mil 5.4.2 Dhammavinayapaṭicchannāpaṭicchannapañha</div><div class="kinh-body">
+<p class="pali">Puna ca pātimokkhuddeso kevalañca vinayapiṭakaṁ pihitaṁ paṭicchannaṁ, tañca pana na sabbesaṁ, sīmaṁ katvā pihitaṁ.</p>
+<p class="viet">“Tuy nhiên, điều ấy không phải là đối với tất cả (mọi người), sau khi đã thực hiện ranh giới thì việc ấy được đóng lại.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.2/pli/ms</a></span>
+</div></div>
+
+Chữ then chốt là “ranh giới”: việc đóng lại có giới hạn rõ ràng.
+
+### 3. Ba lý do
+
+<div class="kinh"><div class="kinh-head">Ba lý do · Mil 5.4.2 Dhammavinayapaṭicchannāpaṭicchannapañha</div><div class="kinh-body">
+<p class="pali">Tividhena, mahārāja, bhagavatā pātimokkhuddeso sīmaṁ katvā pihito, pubbakānaṁ tathāgatānaṁ vaṁsavasena pātimokkhuddeso sīmaṁ katvā pihito, dhammassa garukattā pihito, bhikkhubhūmiyā garukattā pihito.</p>
+<p class="viet">“Tâu đại vương, việc đọc tụng giới bổn Pātimokkha sau khi đã thực hiện ranh giới thì được đóng lại bởi đức Thế Tôn bởi vì ba tính chất: được đóng lại theo quy luật truyền thống của các đức Như Lai thời trước, được đóng lại vì sự cung kính đối với Giáo Pháp, được đóng lại vì sự cung kính đối với địa vị của các tỳ khưu.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.2/pli/ms</a></span>
+</div></div>
+
+Ba lý do sẽ được giải thích lần lượt.
+
+### 4. Trầm đỏ đem ra chợ quê
+
+<div class="kinh"><div class="kinh-head">Trầm đỏ đem ra chợ quê · Mil 5.4.2 Dhammavinayapaṭicchannāpaṭicchannapañha</div><div class="kinh-body">
+<p class="pali">Yathā, mahārāja, sāravarapavaraabhijātajātimantarattalohitacandanaṁ nāma savarapuramanugataṁ oññātaṁ avaññātaṁ hīḷitaṁ khīḷitaṁ garahitaṁ bhavati;</p>
+<p class="viet">“Tâu đại vương, giống như vật gọi là trầm huyết có lõi, cao quý, ưu tú, chính cống, nguyên chất, màu đỏ được đem đến nơi thị tứ ở thôn quê thì bị chê bai, bị khinh thường, bị khi dễ, bị khinh miệt, bị chê trách.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.2/pli/ms</a></span>
+</div></div>
+
+Đóng lại không vì giấu điều xấu, mà vì không muốn điều quý bị khinh rẻ bởi người không hiểu.
+
+### 5. Bản thể tỳ khưu không thể định giá
+
+<div class="kinh"><div class="kinh-head">Bản thể tỳ khưu không thể định giá · Mil 5.4.2 Dhammavinayapaṭicchannāpaṭicchannapañha</div><div class="kinh-body">
+<p class="pali">Bhikkhubhāvo kho, mahārāja, loke atuliyo appamāṇo anagghiyo, na sakkā kenaci agghāpetuṁ tuletuṁ parimetuṁ, māyaṁ evarūpe bhikkhubhāve ṭhito lokena samasamo bhavatūti bhikkhūnaṁyeva antare pātimokkhuddeso carati.</p>
+<p class="viet">“Tâu đại vương, bản thể tỳ khưu ở trên đời quả là không so sánh được, không đo lường được, không định giá được, không ai có thể đem ra đánh giá, đem ra so sánh, đem ra đo lường (nghĩ rằng): ‘Mong rằng người này đứng vững trong bản thể tỳ khưu như vầy và chớ trở thành đồng đẳng với thế gian,’ việc đọc tụng giới bổn Pātimokkha lưu truyền ở giữa chỉ riêng các vị tỳ khưu.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.2/pli/ms</a></span>
+</div></div>
+
+Lý do thứ ba: giữ cho đời sống tỳ khưu không trở thành đồng đẳng với thế gian.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 5.4.2, đoạn 5.2: Pāḷi liệt kê các nhóm người (<span class="pali">mallā atoṇā pabbatā dhammagiriyā brahmagiriyā naṭakā naccakā</span>...); bản Việt dịch theo nghĩa thành “thợ đấu vật, làm xiếc, uốn dẻo, tài tử, diễn viên...”, một số tên nhóm khó xác định.
+
+## Ý nghĩa
+
+Câu hỏi này phân biệt hai việc: Pháp không có gì bí mật, ai cũng có thể học; nhưng sinh hoạt nội bộ của Tăng đoàn, như buổi tụng giới, có ranh giới riêng. Ranh giới ấy không nhằm giữ quyền lực, mà để bảo vệ sự tôn trọng đối với Pháp và đời sống xuất gia, như một gia đình có những việc chỉ làm giữa người trong nhà.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Tỳ khưu](/tra-cuu/ty-kheo/) · [Tăng già](/tra-cuu/tang-gia/) · [Uposatha](/tra-cuu/uposatha/) · [Sa-môn](/tra-cuu/sa-mon/) · [Giai cấp](/tra-cuu/giai-cap/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 5.4.2).
+- Mil 5.4.2 Dhammavinayapaṭicchannāpaṭicchannapañha: [Việt](https://suttacentral.net/mil5.4.2/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil5.4.2/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

@@ -159,6 +159,10 @@ Bài kệ của vị thần thông bậc nhất lại xen nhiều lời về s�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 5.4.1 - Câu Hỏi về Thần Thông và Quả của Nghiệp](/blog/mil5-4-1-cau-hoi-ve-than-thong-va-qua-cua-nghiep/): câu hỏi đối chọi về cái chết của Tôn giả Mahāmoggallāna (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Vô thường](/tra-cuu/vo-thuong/) · [Vô ngã](/tra-cuu/vo-nga/) · [Ma Vương](/tra-cuu/ma-vuong/) · [Sakka](/tra-cuu/sakka/) · [Phạm Thiên](/tra-cuu/pham-thien/)

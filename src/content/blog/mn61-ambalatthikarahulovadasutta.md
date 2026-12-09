@@ -399,6 +399,7 @@ Vài điểm cần nói rõ thêm:
 - **Ý nghĩa ảnh dụ voi.** Theo Anālayo (tr. 343–344), Pháp Cú Thí Dụ Kinh (T211) hiểu ngược lại: voi không giữ vòi là liều lĩnh, không dùng được trong trận; nhưng mọi bản đều thống nhất dùng hình ảnh ấy để nói về người không hổ thẹn khi nói dối.
 
 Phần cốt lõi — chậu nước, con voi, cái gương, phản tỉnh ba nghiệp ở ba thời, ba thời Sa-môn — trùng khớp giữa hai bản. Khác nhau ở phần dẫn nhập (nơi chốn, giờ giấc), ở các bài kệ chỉ có trong bản Hán, ở cách sắp xếp phần ý nghiệp, và ở chữ "tịnh" khó hiểu của bản Hán.
+- **Milinda Vấn Đạo:** [Mil 5.4.3 - Câu Hỏi về Tính Chất Nặng Nhẹ của Lời Nói Dối](/blog/mil5-4-3-cau-hoi-ve-tinh-chat-nang-nhe-cua-loi-noi-doi/): cố ý nói dối có khi là tội pārājika, có khi chỉ là tội nhẹ, tùy theo sự việc (cùng chủ đề).
 
 ## Tra cứu trong bài
 

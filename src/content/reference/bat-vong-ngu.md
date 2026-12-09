@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-bat-vong-ngu-hero-v1.webp"
 group: nghiep-coi
 summary: "Giới thứ tư: từ bỏ nói láo; MN 61 dạy người biết mà nói láo, không tàm quý thì không có việc ác gì mà không làm."
-posts: []
+posts:
+  - slug: "mil5-4-3-cau-hoi-ve-tinh-chat-nang-nhe-cua-loi-noi-doi"
+    title: "Mil 5.4.3 - Câu Hỏi về Tính Chất Nặng Nhẹ của Lời Nói Dối (Milinda Vấn Đạo, Musāvādagarulahubhāvapañha)"
 related: []
 updated: 2026-11-27
 pali: "musāvādā veramaṇī"

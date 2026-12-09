@@ -4,6 +4,8 @@ type: thuat-ngu
 group: tang-doan
 summary: "Đoàn thể đệ tử xuất gia của Đức Phật, ngôi thứ ba trong Tam bảo; bản chất là thanh tịnh và hòa hợp."
 posts:
+  - slug: "mil5-4-2-cau-hoi-ve-phap-va-luat-duoc-che-giau"
+    title: "Mil 5.4.2 - Câu Hỏi về Pháp và Luật Được Che Giấu hay Không (Milinda Vấn Đạo, Dhammavinayapaṭicchannāpaṭicchannapañha)"
   - slug: "mil5-3-12-cau-hoi-ve-viec-giai-tan-cac-ty-khuu"
     title: "Mil 5.3.12 - Câu Hỏi về Việc Đã Giải Tán Các Vị Tỳ Khưu (Milinda Vấn Đạo, Bhikkhupaṇāmitapañha)"
   - slug: "mil5-2-8-cau-hoi-ve-hoi-chung-khong-bi-chia-re"

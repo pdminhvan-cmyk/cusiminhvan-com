@@ -61,6 +61,7 @@ Tích truyện là phép thử nghiệt ngã nhất cho giáo lý này, vì nó 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 18 **Đao Trượng** <span class="han">刀杖品</span>, đoạn <span class="han">歐杖良善，妄讒無罪，其殃十倍，災迅無赦…死入地獄，如是為十</span> (T 0565b09-b14, SuttaCentral xếp là Verse 308-311). Bản Hán gom bốn kệ Pāḷi thành một đoạn liệt kê, chốt bằng câu "như thế là mười" <span class="han">如是為十</span>.
 - **English:** *Dhammapada* 137, bản dịch Bhikkhu Sujato: *"Whoever hurts with a stick a harmless person who does no wrong, will soon come to one of these ten calamities."*
 - **Phật Thuyết Như Vậy:** [Iti 64 - Kinh Ác Hành](/blog/iti64-kinh-ac-hanh/): SuttaCentral xếp câu kệ Dhp 140 tương đương câu cuối bài kệ Iti 64, người kém trí khi thân hoại sanh vào địa ngục (Pāli: https://suttacentral.net/iti64).
+- **Milinda Vấn Đạo:** [Mil 5.4.1 - Câu Hỏi về Thần Thông và Quả của Nghiệp](/blog/mil5-4-1-cau-hoi-ve-than-thong-va-qua-cua-nghiep/): vua Milinda hỏi vì sao Moggallāna thần thông bậc nhất mà vẫn bị đánh chết; Nāgasena: quả của nghiệp mạnh hơn thần thông (cùng sự tích).
 
 ## Tra cứu trong bài
 

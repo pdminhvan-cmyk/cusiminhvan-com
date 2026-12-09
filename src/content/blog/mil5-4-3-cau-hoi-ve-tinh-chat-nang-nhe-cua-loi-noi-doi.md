@@ -1,0 +1,116 @@
+---
+title: "Mil 5.4.3 - Câu Hỏi về Tính Chất Nặng Nhẹ của Lời Nói Dối (Milinda Vấn Đạo, Musāvādagarulahubhāvapañha)"
+seoTitle: "Mil 5.4.3 - Nói dối khi phạm pārājika, khi chỉ tội nhẹ?"
+description: "Milinda Vấn Đạo 5.4.3: cố ý nói dối có khi phạm pārājika, có khi chỉ phạm tội nhẹ. Nāgasena: nặng hay nhẹ tùy theo sự việc, như cú đấm vào ai."
+pubDate: 2028-05-20T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","bat-vong-ngu","sam-hoi","gioi-luat"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Sabbaññutañāṇavagga, Musāvādagarulahubhāvapañha"
+heroImage: "/images/posts/mil5-4-3-cau-hoi-ve-tinh-chat-nang-nhe-cua-loi-noi-doi-hero-v1.webp"
+heroAlt: "Hai cú đấm, một vào người thường và một vào nhà vua, với hai hình phạt khác nhau, minh họa nặng nhẹ của lời nói dối"
+faq:
+  - { q: "Hai lời đối chọi ở đây là gì?", a: "Luật nói: cố ý nói dối thì phạm pārājika (tội bị trục xuất). Nhưng Luật cũng nói: cố ý nói dối thì phạm tội nhẹ, sám hối trước một vị là xong." }
+  - { q: "Nāgasena giải thế nào?", a: "Lời nói dối nặng hay nhẹ tùy theo mức độ của sự việc. Ví dụ nói dối về việc chứng pháp thượng nhân là pārājika; nói dối thông thường là tội nhẹ." }
+  - { q: "Ví dụ cú đấm nói gì?", a: "Đấm một người thường thì phạt một đồng tiền; đấm vào nhà vua thì bị chặt tay chân, tịch thu nhà cửa. Hành động giống nhau, nhưng đối tượng khác nhau thì nặng nhẹ khác nhau." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.4.3, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.4.3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Tính Chất Nặng Nhẹ của Lời Nói Dối* (<span class="pali">Musāvāda&shy;garu&shy;lahu&shy;bhāva&shy;pañha</span>). Câu hỏi đối chọi trong Luật: cố ý nói dối có khi phạm pārājika, có khi chỉ là tội nhẹ sám hối với một vị. Nāgasena đáp: lời nói dối nặng hay nhẹ tùy theo sự việc, như cùng một cú đấm, đấm người thường bị phạt một đồng tiền, đấm vào vua bị xử rất nặng.
+
+> 🔗 **Liên hệ trên site:** Lời Phật dạy Rāhula về nói dối xem [MN 61 - Kinh Giáo Giới Rāhula ở Ambalaṭṭhikā](/blog/mn61-ambalatthikarahulovadasutta/); nói láo đọa địa ngục xem [Pháp Cú 306](/blog/phap-cu-306-noi-lao-doa-dia-nguc/). Bài trước: [Mil 5.4.2](/blog/mil5-4-2-cau-hoi-ve-phap-va-luat-duoc-che-giau/); bài kế: [Mil 5.4.4 - Quy Luật Tự Nhiên đối với Bồ Tát](/blog/mil5-4-4-cau-hoi-ve-quy-luat-tu-nhien-doi-voi-bo-tat/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · [Mil 5.1.4 - Câu Hỏi về Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/) · [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/) · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · [Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp](/blog/mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap/) · [Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện](/blog/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien/) · [Mil 5.1.9 - Câu Hỏi về Việc Không Còn Phải Làm Thêm](/blog/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them/) · [Mil 5.1.10 - Câu Hỏi về Năng Lực Thần Thông](/blog/mil5-1-10-cau-hoi-ve-nang-luc-than-thong/) · [Mil 5.2.1 - Câu Hỏi về Các Điều Học Nhỏ Nhặt và Tiểu Tiết](/blog/mil5-2-1-cau-hoi-ve-cac-dieu-hoc-nho-nhat-va-tieu-tiet/) · [Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ](/blog/mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi/) · [Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi Sự Chết](/blog/mil5-2-3-cau-hoi-ve-so-hai-su-chet/) · [Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Bẫy Thần Chết](/blog/mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet/) · [Mil 5.2.5 - Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận](/blog/mil5-2-5-cau-hoi-ve-chuong-ngai-trong-viec-tho-nhan-cua-duc-phat/) · [Mil 5.2.6 - Câu Hỏi về Tội của Người Không Biết](/blog/mil5-2-6-cau-hoi-ve-toi-cua-nguoi-khong-biet/) · [Mil 5.2.7 - Câu Hỏi về Việc Quản Trị Hội Chúng Tỳ Khưu](/blog/mil5-2-7-cau-hoi-ve-viec-quan-tri-hoi-chung-ty-khuu/) · [Mil 5.2.8 - Câu Hỏi về Hội Chúng Không Bị Chia Rẽ](/blog/mil5-2-8-cau-hoi-ve-hoi-chung-khong-bi-chia-re/) · [Mil 5.3.1 - Câu Hỏi về Giáo Pháp Tối Thượng](/blog/mil5-3-1-cau-hoi-ve-giao-phap-toi-thuong/) · [Mil 5.3.2 - Câu Hỏi về Lợi Ích cho Tất Cả Chúng Sanh](/blog/mil5-3-2-cau-hoi-ve-loi-ich-cho-tat-ca-chung-sanh/) · [Mil 5.3.3 - Câu Hỏi về Vật Được Che Giấu sau Lớp Vải](/blog/mil5-3-3-cau-hoi-ve-tuong-ma-am-tang/) · [Mil 5.3.4 - Câu Hỏi về Lời Nói Gay Gắt](/blog/mil5-3-4-cau-hoi-ve-loi-noi-gay-gat/) · [Mil 5.3.5 - Câu Hỏi về Cây Cối Không Có Tâm Tư](/blog/mil5-3-5-cau-hoi-ve-cay-coi-khong-co-tam-tu/) · [Mil 5.3.6 - Câu Hỏi về Quả Báu Lớn của Món Thí Thực](/blog/mil5-3-6-cau-hoi-ve-qua-bau-lon-cua-mon-thi-thuc/) · [Mil 5.3.7 - Câu Hỏi về Sự Cúng Dường Đức Phật](/blog/mil5-3-7-cau-hoi-ve-cung-duong-duc-phat/) · [Mil 5.3.8 - Câu Hỏi về Việc Bị Thương bởi Miểng Đá](/blog/mil5-3-8-cau-hoi-ve-bi-thuong-boi-mieng-da/) · [Mil 5.3.9 - Câu Hỏi về Vị Sa-môn Hạng Nhất](/blog/mil5-3-9-cau-hoi-ve-sa-mon-hang-nhat/) · [Mil 5.3.10 - Câu Hỏi về Việc Nói Lời Ca Ngợi](/blog/mil5-3-10-cau-hoi-ve-loi-ca-ngoi/) · [Mil 5.3.11 - Câu Hỏi về Sự Không Hãm Hại và Sự Trấn Áp](/blog/mil5-3-11-cau-hoi-ve-khong-ham-hai-va-tran-ap/) · [Mil 5.3.12 - Câu Hỏi về Việc Giải Tán Các Tỳ Khưu](/blog/mil5-3-12-cau-hoi-ve-viec-giai-tan-cac-ty-khuu/) · [Mil 5.4.1 - Câu Hỏi về Thần Thông và Quả của Nghiệp](/blog/mil5-4-1-cau-hoi-ve-than-thong-va-qua-cua-nghiep/) · [Mil 5.4.2 - Câu Hỏi về Pháp và Luật Được Che Giấu](/blog/mil5-4-2-cau-hoi-ve-phap-va-luat-duoc-che-giau/) · **Mil 5.4.3 - Câu Hỏi về Tính Chất Nặng Nhẹ của Lời Nói Dối** · [Mil 5.4.4 - Câu Hỏi về Quy Luật Tự Nhiên đối với Bồ Tát](/blog/mil5-4-4-cau-hoi-ve-quy-luat-tu-nhien-doi-voi-bo-tat/) · các bài còn lại (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 5.4.3 là câu hỏi thứ ba của Phẩm về Trí Toàn Tri. Trong Luật tỳ khưu, nói dối về việc mình chứng pháp thượng nhân là tội pārājika thứ tư; nói dối thông thường là tội pācittiya thứ nhất, được [sám hối](/tra-cuu/sam-hoi/) trước một vị. Xem [không nói dối](/tra-cuu/bat-vong-ngu/).
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Hai điều luật
+
+<div class="kinh"><div class="kinh-head">Hai điều luật · Mil 5.4.3 Musāvādagarulahubhāvapañha</div><div class="kinh-body">
+<p class="pali">‘sampajānamusāvāde pārājiko hotī’ti. Puna ca bhaṇitaṁ— ‘sampajānamusāvāde lahukaṁ āpattiṁ āpajjati ekassa santike desanāvatthukan’ti.</p>
+<p class="viet">“Khi cố tình nói dối thì phạm tội pārājika.’ Và thêm nữa, Ngài đã nói rằng: ‘Khi cố tình nói dối thì phạm tội nhẹ với việc sám hối trong sự hiện diện của một vị.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.3/pli/ms</a></span>
+</div></div>
+
+Cả hai đều là lời trong Luật, nghe như mâu thuẫn trực tiếp.
+
+### 2. Câu hỏi của vua
+
+<div class="kinh"><div class="kinh-head">Câu hỏi của vua · Mil 5.4.3 Musāvādagarulahubhāvapañha</div><div class="kinh-body">
+<p class="pali">Bhante nāgasena, ko panettha viseso, kiṅkāraṇaṁ, yañcekena musāvādena ucchijjati, yañcekena musāvādena satekiccho hoti?</p>
+<p class="viet">“Thưa ngài Nāgasena, vậy thì ở đây có điều gì khác nhau? Lý do gì mà do một lời nói dối thì bị đứt đoạn và do một lời nói dối lại có được sự sửa chữa?”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.3/pli/ms</a></span>
+</div></div>
+
+Một lời nói dối làm đứt đoạn đời tu, một lời khác chỉ cần sửa chữa.
+
+### 3. Tùy theo sự việc
+
+<div class="kinh"><div class="kinh-head">Tùy theo sự việc · Mil 5.4.3 Musāvādagarulahubhāvapañha</div><div class="kinh-body">
+<p class="pali">‘sampajānamusāvāde lahukaṁ āpattiṁ āpajjati ekassa santike desanāvatthukan’ti, tañca pana vatthuvasena garukalahukaṁ hoti. Taṁ kiṁ maññasi, mahārāja, idha koci puriso parassa pāṇinā pahāraṁ dadeyya, tassa tumhe kiṁ daṇḍaṁ dhārethā”ti?</p>
+<p class="viet">“Và điều ấy là nặng hay nhẹ tùy theo mức độ của sự việc. Tâu đại vương, đại vương nghĩ gì về điều này? Ở đây, có kẻ tung cú đấm bằng bàn tay vào người khác, đại vương xét xử hình phạt gì đối với kẻ ấy?”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.3/pli/ms</a></span>
+</div></div>
+
+Nāgasena dẫn vua vào ví dụ từ chính việc xử án của vua.
+
+### 4. Đấm vào vua
+
+<div class="kinh"><div class="kinh-head">Đấm vào vua · Mil 5.4.3 Musāvādagarulahubhāvapañha</div><div class="kinh-body">
+<p class="pali">“Hatthampissa, bhante, chedāpeyyāma, pādampi chedāpeyyāma, yāva sīsaṁ kaḷīracchejjaṁ chedāpeyyāma, sabbampi taṁ gehaṁ vilumpāpeyyāma, ubhatopakkhe yāva sattamaṁ kulaṁ samugghātāpeyyāmā”ti.</p>
+<p class="viet">“Thưa ngài, đối với kẻ ấy trẫm có thể bảo chặt bàn tay, cũng có thể bảo chặt bàn chân, có thể bảo chặt theo lối xử trảm đến tận cái đầu, cũng có thể cho tịch thu toàn bộ nhà cửa của kẻ ấy, và thủ tiêu hai bên nội ngoại cho đến bảy đời.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.3/pli/ms</a></span>
+</div></div>
+
+Cùng một hành động, hình phạt khác xa nhau.
+
+### 5. Do sự cách biệt giữa người với người
+
+<div class="kinh"><div class="kinh-head">Do sự cách biệt giữa người với người · Mil 5.4.3 Musāvādagarulahubhāvapañha</div><div class="kinh-body">
+<p class="pali">“Manussantarena, bhante”ti. “Evameva kho, mahārāja, sampajānamusāvādo vatthuvasena garukalahuko hotī”ti.</p>
+<p class="viet">“Thưa ngài, do sự cách biệt giữa loài người. … Tâu đại vương, tương tợ y như thế việc cố tình nói dối là nặng hay nhẹ tùy theo mức độ của sự việc.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.3/pli/ms</a></span>
+</div></div>
+
+Sức nặng của lời nói dối nằm ở điều được nói dối và hậu quả của nó.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 5.4.3, đoạn 1.4: Pāḷi <span class="pali">lahukaṁ āpattiṁ āpajjati ekassa santike desanāvatthukaṁ</span>; bản Việt dịch “phạm tội nhẹ với việc sám hối trong sự hiện diện của một vị”.
+
+## Ý nghĩa
+
+Câu hỏi này cho thấy giới luật không máy móc. Mọi lời nói dối đều là sai, nhưng mức độ sai khác nhau: nói dối để tự nhận mình là bậc thánh lừa dối cả hội chúng và người cúng dường, nên nặng nhất. Người học có thể dùng cách nhìn này để tự xét lời nói của mình: không chỉ hỏi “có dối không” mà còn hỏi “dối về điều gì, gây hại cho ai”.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Không nói dối](/tra-cuu/bat-vong-ngu/) · [Sám hối](/tra-cuu/sam-hoi/) · [Tỳ khưu](/tra-cuu/ty-kheo/) · [Nghiệp](/tra-cuu/nghiep/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 5.4.3).
+- Mil 5.4.3 Musāvādagarulahubhāvapañha: [Việt](https://suttacentral.net/mil5.4.3/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil5.4.3/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.
