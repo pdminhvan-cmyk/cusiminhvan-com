@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Pháp Không Chướng Ngại* (<span class="pali">Nippapañca&shy;pañha</span>). Câu hỏi đầu Phẩm Không Chướng Ngại: Phật dạy tỳ khưu vui thích pháp không chướng ngại (bốn Thánh quả), sao các vị còn tụng đọc, học hỏi, bận rộn xây dựng, bố thí? Nagasena: người căn lành sẵn có chứng ngay, người còn nhiều bụi cần những phương tiện ấy như hàng rào giữ lúa, cái thang hái xoài; ngay cả Sāriputta cũng cần nghe pháp.
 
-> 🔗 **Liên hệ trên site:** Bài trước: [Mil 6.1.9](/blog/mil6-1-9-cau-hoi-ve-su-song-cua-nuoc/) (hết Phẩm Đức Phật); bài kế: Mil 6.2.2 - Người Tại Gia Chứng A-la-hán.
+> 🔗 **Liên hệ trên site:** Bài trước: [Mil 6.1.9](/blog/mil6-1-9-cau-hoi-ve-su-song-cua-nuoc/) (hết Phẩm Đức Phật); bài kế: [Mil 6.2.2 - Người Tại Gia Chứng A-la-hán](/blog/mil6-2-2-cau-hoi-ve-nguoi-tai-gia-chung-a-la-han/).
 
 ## Mục lục Milinda Vấn Đạo trên site
 
