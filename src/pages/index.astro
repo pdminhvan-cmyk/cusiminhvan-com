@@ -2,7 +2,8 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostCard from '../components/PostCard.astro';
 import Search from '../components/Search.astro';
-import { site, allSubcategories } from '../config';
+import { site, allSubcategories, categoryName } from '../config';
+import { formatDate } from '../utils';
 import { getCollection } from 'astro:content';
 
 const allPosts = (await getCollection('blog', ({ data }) => !data.draft))
@@ -14,6 +15,12 @@ const blocks = [...allSubcategories]
   .sort((a, b) => rank(a.slug) - rank(b.slug))
   .map((sub) => ({ sub, posts: allPosts.filter((p) => p.data.subcategory === sub.slug).slice(0, 4) }))
   .filter((b) => b.posts.length > 0);
+// Nội dung mới: ưu tiên 1 bài mới nhất / subcategory, rồi bù bằng bài mới nhất còn lại; tối đa 8.
+const subName = (s?: string) => allSubcategories.find((x) => x.slug === s)?.name;
+const seenSub = new Set<string>();
+const firstPerSub = allPosts.filter((p) => { const k = p.data.subcategory ?? `_${p.data.category}`; if (seenSub.has(k)) return false; seenSub.add(k); return true; }).slice(0, 8);
+const latest = [...firstPerSub, ...allPosts.filter((p) => !firstPerSub.includes(p))].slice(0, 8)
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 // Khối Thuật ngữ: 8 mục type thuat-ngu, cập nhật mới nhất (không hiện chữ Hán).
 const terms = (await getCollection('reference', ({ data }) => data.type === 'thuat-ngu' || data.types.includes('thuat-ngu')))
   .sort((a, b) => (b.data.updated?.valueOf() ?? 0) - (a.data.updated?.valueOf() ?? 0) || a.data.term.localeCompare(b.data.term, 'vi'))
@@ -29,6 +36,26 @@ const terms = (await getCollection('reference', ({ data }) => data.type === 'thu
 
 
   <section class="section container" style="padding-bottom:0"><Search /></section>
+
+  <section class="section container home-latest">
+    <div class="home-block-head">
+      <h2>Nội dung mới</h2>
+      <a class="home-block-all" href="/blog">Xem tất cả →</a>
+    </div>
+    <div class="post-cards home-cards home-latest-cards">
+      {latest.map((post) => (
+        <a class="post-card" href={`/blog/${post.slug}/`}>
+          {post.data.heroImage && <img class="post-card-img" src={post.data.heroImage} alt={post.data.heroAlt ?? post.data.title} width="400" height="225" loading="lazy" decoding="async" />}
+          <div class="post-card-body">
+            <div class="meta">{subName(post.data.subcategory) ?? categoryName(post.data.category)}</div>
+            <h3>{post.data.title}</h3>
+            <p>{post.data.description}</p>
+            <div class="date">{formatDate(post.data.pubDate)}</div>
+          </div>
+        </a>
+      ))}
+    </div>
+  </section>
 
   <section class="section container home-blocks">
     {blocks.map(({ sub, posts }) => (
