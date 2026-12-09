@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-vo-thuong-hero-v2.webp"
 group: nen-tang
 summary: "Mọi pháp hữu vi đều sinh rồi diệt, không đứng yên. Đặc tướng thứ nhất trong ba tướng: vô thường, khổ, vô ngã."
 posts:
+  - slug: "nidd1-6-dien-giai-kinh-ve-su-gia"
+    title: "Nidd 1.6 - Diễn Giải Kinh về Sự Già (Đại Diễn Giải, Jarāsuttaniddesa)"
   - slug: "mil6-3-10b-duc-tinh-cua-niet-ban-qua-cac-vi-du"
     title: "Mil 6.3.10 (Phần 2) - Đức Tính của Niết Bàn qua Các Ví Dụ (Milinda Vấn Đạo, Nibbānarūpasaṇṭhānapañha)"
   - slug: "mil6-3-6b-vi-du-ve-cai-chet-khong-dung-thoi"

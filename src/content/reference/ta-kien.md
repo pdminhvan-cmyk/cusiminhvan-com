@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-ta-kien-hero-v1.webp"
 group: phien-nao
 summary: "Cái thấy sai lạc phủ nhận nghiệp và quả, đời này đời sau; ý nghiệp bất thiện thứ ba trong mười nghiệp đạo, là đối nghịch của chánh kiến."
 posts:
+  - slug: "nidd1-8-dien-giai-kinh-pasura"
+    title: "Nidd 1.8 - Diễn Giải Kinh Pasūra (Đại Diễn Giải, Pasūrasuttaniddesa)"
+  - slug: "nidd1-5-dien-giai-kinh-nhom-tam-ve-toi-thang"
+    title: "Nidd 1.5 - Diễn Giải Kinh Nhóm Tám về Tối Thắng (Paramaṭṭhakasuttaniddesa)"
   - slug: "nidd1-4-dien-giai-kinh-nhom-tam-ve-trong-sach"
     title: "Nidd 1.4 - Diễn Giải Kinh Nhóm Tám về Trong Sạch (Suddhaṭṭhakasuttaniddesa)"
   - slug: "nidd1-3-dien-giai-kinh-nhom-tam-ve-xau-xa"

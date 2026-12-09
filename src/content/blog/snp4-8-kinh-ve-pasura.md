@@ -77,6 +77,10 @@ Kinh tả rất thực tâm lý của cuộc tranh luận: cả thắng lẫn th
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Đại Diễn Giải:** [Nidd 1.8 - Diễn Giải Kinh Pasūra](/blog/nidd1-8-dien-giai-kinh-pasura/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Mahāniddesa, mnd8).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Luân hồi](/tra-cuu/luan-hoi/)

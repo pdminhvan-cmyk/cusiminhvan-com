@@ -24,7 +24,7 @@ draft: false
 
 ## Mục lục Diễn Giải trên site
 
-- **1. Đại Diễn Giải (<span class="pali">Mahā&shy;niddesa</span>, diễn giải Phẩm Tám của Kinh Tập):** [Nidd 1.1 - Diễn Giải Kinh về Dục](/blog/nidd1-1-dien-giai-kinh-ve-duc/) · [Nidd 1.2 - Diễn Giải Kinh Nhóm Tám về Hang](/blog/nidd1-2-dien-giai-kinh-nhom-tam-ve-hang/) · [Nidd 1.3 - Diễn Giải Kinh Nhóm Tám về Xấu Xa](/blog/nidd1-3-dien-giai-kinh-nhom-tam-ve-xau-xa/) · **Nidd 1.4 - Diễn Giải Kinh Nhóm Tám về Trong Sạch** · các bài còn lại (sắp đăng).
+- **1. Đại Diễn Giải (<span class="pali">Mahā&shy;niddesa</span>, diễn giải Phẩm Tám của Kinh Tập):** [Nidd 1.1 - Diễn Giải Kinh về Dục](/blog/nidd1-1-dien-giai-kinh-ve-duc/) · [Nidd 1.2 - Diễn Giải Kinh Nhóm Tám về Hang](/blog/nidd1-2-dien-giai-kinh-nhom-tam-ve-hang/) · [Nidd 1.3 - Diễn Giải Kinh Nhóm Tám về Xấu Xa](/blog/nidd1-3-dien-giai-kinh-nhom-tam-ve-xau-xa/) · **Nidd 1.4 - Diễn Giải Kinh Nhóm Tám về Trong Sạch** · [Nidd 1.5 - Diễn Giải Kinh Nhóm Tám về Tối Thắng](/blog/nidd1-5-dien-giai-kinh-nhom-tam-ve-toi-thang/) · [Nidd 1.6 - Diễn Giải Kinh về Sự Già](/blog/nidd1-6-dien-giai-kinh-ve-su-gia/) · [Nidd 1.7 - Diễn Giải Kinh Tissa Metteyya](/blog/nidd1-7-dien-giai-kinh-tissa-metteyya/) · [Nidd 1.8 - Diễn Giải Kinh Pasūra](/blog/nidd1-8-dien-giai-kinh-pasura/) · các bài còn lại (sắp đăng).
 - **2. Tiểu Diễn Giải (<span class="pali">Cūḷa&shy;niddesa</span>, diễn giải Phẩm Đường Đến Bờ Kia và Kinh Sừng Tê Ngưu):** các bài (sắp đăng).
 
 Tên các bài diễn giải theo bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 35); số thứ tự theo SuttaCentral (mnd1-16). Mỗi bài diễn giải ứng với một kinh trong Phẩm Tám (Aṭṭhakavagga) của Kinh Tập.
@@ -74,7 +74,7 @@ Hình ảnh quen thuộc của tâm chạy theo đối tượng: bỏ cái này 
 ### 4. Bị dính mắc vào tưởng
 
 <div class="kinh"><div class="kinh-head">Bị dính mắc vào tưởng · Nidd 1.4 Suddhaṭṭhakasuttaniddesa</div><div class="kinh-body">
-<p class="pali">Sayaṁ samādāya vatāni jantu, Uccāvacaṁ gacchati saññasatto; Vidvā ca vedehi samecca dhammaṁ, Na uccāvacaṁ gacchati bhūripañño.</p>
+<p class="pali">Sayaṁ samādāya vatāni jantu, Uccāvacaṁ gacchati saññasatto;</p>
 <p class="viet">"Người sau khi tự mình thọ trì các phận sự thì đi đến chỗ cao chỗ thấp, bị dính mắc vào tưởng;"</p>
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda và các cộng sự, Tam Tạng Pāḷi - Việt tập 35 (<a href="https://tamtangpaliviet.net/VHoc/35/35-04.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mnd4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mnd4/pli/ms</a></span>
 </div></div>

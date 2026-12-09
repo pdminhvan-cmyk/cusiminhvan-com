@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-huu-bhava-hero-v1.webp"
 group: nghiep-coi
 summary: "Chi thứ mười của mười hai nhân duyên: ba hữu là dục hữu, sắc hữu, vô sắc hữu; thủ duyên hữu, hữu duyên sanh."
-posts: []
+posts:
+  - slug: "nidd1-5-dien-giai-kinh-nhom-tam-ve-toi-thang"
+    title: "Nidd 1.5 - Diễn Giải Kinh Nhóm Tám về Tối Thắng (Paramaṭṭhakasuttaniddesa)"
 related: []
 updated: 2026-11-27
 pali: "bhava"

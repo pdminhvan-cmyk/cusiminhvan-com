@@ -76,6 +76,10 @@ Kinh nối đề tài sự chết với đề tài chấp thủ: nỗi sầu khi
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Đại Diễn Giải:** [Nidd 1.6 - Diễn Giải Kinh về Sự Già](/blog/nidd1-6-dien-giai-kinh-ve-su-gia/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Mahāniddesa, mnd6).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Vô thường](/tra-cuu/vo-thuong/) · [Luân hồi](/tra-cuu/luan-hoi/) · [A-la-hán](/tra-cuu/a-la-han/)

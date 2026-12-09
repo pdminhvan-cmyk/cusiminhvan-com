@@ -74,6 +74,10 @@ Ba kinh 4.3-4.5 cùng một trục: chấp kiến sinh tranh cãi, tranh cãi si
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Đại Diễn Giải:** [Nidd 1.5 - Diễn Giải Kinh Nhóm Tám về Tối Thắng](/blog/nidd1-5-dien-giai-kinh-nhom-tam-ve-toi-thang/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Mahāniddesa, mnd5).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Luân hồi](/tra-cuu/luan-hoi/) · [Lậu hoặc](/tra-cuu/lau-hoac/)
