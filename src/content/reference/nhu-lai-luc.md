@@ -4,6 +4,8 @@ type: thuat-ngu
 group: qua-vi
 summary: "Mười trí lực riêng của một bậc Chánh Đẳng Giác, nhờ đó Như Lai cất tiếng rống sư tử giữa các hội chúng."
 posts:
+  - slug: "mil5-1-2-cau-hoi-ve-ban-the-toan-tri"
+    title: "Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri của Đức Thế Tôn (Milinda Vấn Đạo, Sabbaññubhāvapañha)"
   - slug: "mn12-dai-kinh-su-tu-hong-mahasihanada"
     title: "MN12 — Đại Kinh Sư Tử Hống"
 related:

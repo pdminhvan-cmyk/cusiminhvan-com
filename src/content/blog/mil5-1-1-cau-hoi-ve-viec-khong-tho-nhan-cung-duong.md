@@ -1,0 +1,137 @@
+---
+title: "Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường (Milinda Vấn Đạo, Katādhikārasaphalapañha)"
+seoTitle: "Mil 5.1.1 - Cúng dường Phật đã Niết Bàn có quả không?"
+description: "Milinda Vấn Đạo 5.1.1: đức Phật đã Niết Bàn không thọ nhận cúng dường, vậy cúng dường có quả báu không? Lửa tắt, gió ngừng, trống và mặt đất trả lời."
+pubDate: 2028-04-18T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","cung-duong","xa-loi","niet-ban"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Iddhibalavagga, Katādhikārasaphalapañha"
+heroImage: "/images/posts/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong-hero-v1.webp"
+heroAlt: "Ngọn lửa lớn đã tắt, người đời mồi lửa mới từ củi, minh họa cúng dường Phật sau Niết Bàn"
+faq:
+  - { q: "Phật đã Niết Bàn không thọ nhận, cúng dường có vô ích không?", a: "Không vô ích. Như lửa lớn đã tắt, người cần lửa cọ củi mà có lửa; người cúng dường nương vào báu vật xá-lợi và trí tuệ của Như Lai mà tạo được quả lành." }
+  - { q: "Ai là bậc Đạo Sư sau khi đức Phật nhập diệt?", a: "Pháp và Luật đã được thuyết giảng và quy định, như lời Phật dạy Ānanda: sau khi Ta tịch diệt, Pháp và Luật là bậc Đạo Sư của các ngươi." }
+  - { q: "Vì sao Dạ-xoa Nandaka bị đất nuốt?", a: "Do năng lực nghiệp bất thiện khi đánh Tôn giả Sāriputta, dù ngài không hề ưng thuận điều ấy. Vậy hành động đối với người không ưng thuận vẫn có quả." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.1.1, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.1.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Việc Không Thọ Nhận Cúng Dường* (<span class="pali">Katādhikāra&shy;saphala&shy;pañha</span>). Câu hỏi đối chọi đầu tiên: nếu đức Phật nhận cúng dường thì chưa Niết Bàn, nếu đã Niết Bàn thì cúng dường không có quả. Nāgasena dùng lửa, gió, tiếng trống, mặt đất, nghiệp và chuyện Dạ-xoa Nandaka để chỉ ra cúng dường bậc đã Niết Bàn vẫn có quả.
+
+> 🔗 **Liên hệ trên site:** Chuyện Dạ-xoa đánh Tôn giả Sāriputta có trong [Ud 4.4 - Kinh Dạ-xoa Đánh](/blog/ud4-4-kinh-da-xoa-danh/). Bài trước: [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/); bài kế: [Mil 5.1.2 - Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · **Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường** · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · các bài còn lại (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 5.1.1 là câu hỏi đầu của Phẩm Thần Lực (<span class="pali">Iddhibalavagga</span>), phẩm thứ nhất trong phần Câu Hỏi Đối Chọi. Vua đặt câu hỏi “hai đầu” mà ngoại đạo dùng để bác bỏ việc cúng dường [xá-lợi](/tra-cuu/xa-loi/).
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Câu hỏi hai đầu
+
+<div class="kinh"><div class="kinh-head">Câu hỏi hai đầu · Mil 5.1.1 Katādhikārasaphalapañha</div><div class="kinh-body">
+<p class="pali">‘yadi buddho pūjaṁ sādiyati, na parinibbuto buddho saṁyutto lokena antobhaviko lokasmiṁ lokasādhāraṇo, tasmā tassa kato adhikāro avañjho bhavati saphalo. Yadi parinibbuto visaṁyutto lokena nissaṭo sabbabhavehi, tassa pūjā nuppajjati, parinibbuto na kiñci sādiyati, asādiyantassa kato adhikāro vañjho bhavati aphalo’ti ubhato koṭiko eso pañho, neso visayo appattamānasānaṁ, mahantānaṁ yeveso visayo, bhindetaṁ diṭṭhijālaṁ ekaṁse ṭhapaya, taveso pañho anuppatto, anāgatānaṁ jinaputtānaṁ cakkhuṁ dehi paravādaniggahāyā”ti.</p>
+<p class="viet">“Nếu đức Phật ưng thuận sự cúng dường thì đức Phật chưa đạt Niết Bàn, còn bị gắn bó với đời, còn ở trong đời, còn chung chạ với đời. Vì thế hành động hướng thượng được làm đến Ngài là vô ích, không có quả báu. Nếu đã đạt Niết Bàn thì Ngài không còn gắn bó với đời, đã tách rời khỏi tất cả các hữu, sự cúng dường đến Ngài không phát sanh nữa. Người đã đạt Niết Bàn không ưng thuận điều gì. Hành động hướng thượng được làm đến người không ưng thuận là vô ích, không có quả báu.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/pli/ms</a></span>
+</div></div>
+
+Đây là kiểu câu hỏi đối chọi điển hình: cả hai lựa chọn đều dẫn đến kết luận bất lợi.
+
+### 2. Sự ưng thuận đã dứt dưới cội Bồ Đề
+
+<div class="kinh"><div class="kinh-head">Sự ưng thuận đã dứt dưới cội Bồ Đề · Mil 5.1.1 Katādhikārasaphalapañha</div><div class="kinh-body">
+<p class="pali">“parinibbuto, mahārāja, bhagavā, na ca bhagavā pūjaṁ sādiyati, bodhimūleyeva tathāgatassa sādiyanā pahīnā, kiṁ pana anupādisesāya nibbānadhātuyā parinibbutassa.</p>
+<p class="viet">“Tâu đại vương, đức Thế Tôn đã đạt Niết Bàn, và đức Thế Tôn không ưng thuận sự cúng dường. Ngay tại cội cây Bồ Đề, sự ưng thuận của đức Như Lai đã được dứt bỏ, vậy thì còn điều gì nữa đối với vị đã Viên Tịch Niết Bàn ở cảnh giới Niết Bàn không còn dư sót?”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/pli/ms</a></span>
+</div></div>
+
+Nāgasena nhận cả hai vế: Phật đã Niết Bàn và không nhận cúng dường. Điều cần chứng minh là cúng dường vẫn có quả. Xem [Niết Bàn](/tra-cuu/niet-ban/).
+
+### 3. Khối lửa lớn đã tắt
+
+<div class="kinh"><div class="kinh-head">Khối lửa lớn đã tắt · Mil 5.1.1 Katādhikārasaphalapañha</div><div class="kinh-body">
+<p class="pali">“Jalamānopi so, bhante, mahāaggikkhandho tiṇakaṭṭhupādānaṁ na sādiyati, kiṁ pana nibbuto upasanto acetano sādiya”ti? Yathā, mahārāja, mahatimahāaggikkhandho pajjali; evameva bhagavā dasasahassiyā lokadhātuyā buddhasiriyā pajjali.</p>
+<p class="viet">“Thưa ngài, ngay cả trong khi đang cháy, khối lửa lớn ấy cũng không ưng thuận việc bám víu vào cỏ và củi, vậy thì việc gì lại ưng thuận khi đã tắt ngấm, được yên lặng, không còn tâm thức? … Tâu đại vương, giống như khối lửa lớn đã bốc cháy, tương tợ y như thế đức Thế Tôn đã bốc cháy với vẻ rực rỡ của vị Phật trong mười ngàn thế giới.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/pli/ms</a></span>
+</div></div>
+
+Lửa tắt không ưng thuận gì, nhưng người cần lửa cọ củi mà có lửa. Ở đây củi là xá-lợi và Pháp đức Phật để lại.
+
+### 4. Pháp và Luật là bậc Đạo Sư
+
+<div class="kinh"><div class="kinh-head">Pháp và Luật là bậc Đạo Sư · Mil 5.1.1 Katādhikārasaphalapañha</div><div class="kinh-body">
+<p class="pali">Diṭṭhañcetaṁ, mahārāja, bhagavatā anāgatamaddhānaṁ. Kathitañca bhaṇitañca ācikkhitañca ‘siyā kho panānanda, tumhākaṁ evamassa atītasatthukaṁ pāvacanaṁ natthi no satthāti, na kho panetaṁ, ānanda, evaṁ daṭṭhabbaṁ, yo vo, ānanda, mayā dhammo ca vinayo ca desito paññatto, so vo mamaccayena satthā’ti.</p>
+<p class="viet">“Này Ānanda, nếu các ngươi khởi ý như vầy: Có lời dạy của đấng Đạo Sư trong quá khứ, còn (hiện nay) chúng ta không có bậc Đạo Sư. Này Ānanda, điều này không nên được nhận thức như thế. Này Ānanda, Pháp và Luật nào đã được thuyết giảng, đã được quy định bởi Ta, Pháp và Luật ấy, sau khi Ta tịch diệt, là bậc Đạo Sư của các ngươi.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/pli/ms</a></span>
+</div></div>
+
+Lời Phật dặn Ānanda trước khi nhập diệt (Đại Kinh Bát-niết-bàn). Ví dụ tiếng trống: âm thanh đã dứt nhưng cái trống vẫn còn để đánh. Xem [Chánh Pháp](/tra-cuu/chanh-phap/).
+
+### 5. Đại địa không ưng thuận
+
+<div class="kinh"><div class="kinh-head">Đại địa không ưng thuận · Mil 5.1.1 Katādhikārasaphalapañha</div><div class="kinh-body">
+<p class="pali">“Asādiyantīpi, bhante, mahāpathavī tesaṁ bījānaṁ vatthu hoti paccayaṁ deti viruhanāya, tāni bījāni taṁ vatthuṁ nissāya tena paccayena saṁviruhitvā daḷhamūlajaṭāpatiṭṭhitā khandhasārasākhāparivitthiṇṇā pupphaphaladharā hontī”ti.</p>
+<p class="viet">“Thưa ngài, mặc dầu không ưng thuận đại địa cầu vẫn là nền tảng và tạo điều kiện cho sự phát triển của các hột giống ấy. Các hột giống ấy nương vào nền tảng ấy, nhờ vào điều kiện ấy mọc lên, tạo lập chùm rễ vững chãi, có thân cây, lõi cây, và cành cây tỏa rộng xung quanh, có mang hoa và quả.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/pli/ms</a></span>
+</div></div>
+
+Đất không ưng thuận vẫn là nền cho hạt giống mọc. Như Lai đã Niết Bàn vẫn là nền tảng cho thiện pháp của người cúng dường.
+
+### 6. Dạ-xoa Nandaka
+
+<div class="kinh"><div class="kinh-head">Dạ-xoa Nandaka · Mil 5.1.1 Katādhikārasaphalapañha</div><div class="kinh-body">
+<p class="pali">“Akusalassa, bhante, kammassa balavatāyā”ti. “Yadi, mahārāja, akusalassa kammassa balavatāya nandako yakkho pathaviṁ paviṭṭho, asādiyantassāpi kato aparādho avañjho bhavati saphalo.</p>
+<p class="viet">“Thưa ngài, do năng lực của nghiệp bất thiện. … Tâu đại vương, nếu do năng lực của nghiệp bất thiện mà Dạ-xoa Nandaka rơi vào trong trái đất, thì sự xúc phạm đã làm đến người dầu là không ưng thuận cũng là không vô ích, có quả báu.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/pli/ms</a></span>
+</div></div>
+
+Lập luận ngược: hành động ác đối với người không ưng thuận vẫn có quả, thì hành động thiện cũng vậy. Xem [Sāriputta](/tra-cuu/sariputta/), [nghiệp](/tra-cuu/nghiep/).
+
+### 7. Năm người bị đất nuốt
+
+<div class="kinh"><div class="kinh-head">Năm người bị đất nuốt · Mil 5.1.1 Katādhikārasaphalapañha</div><div class="kinh-body">
+<p class="pali">“Ciñcamāṇavikā, bhante, suppabuddho ca sakko, devadatto ca thero, nandako ca yakkho, nando ca māṇavakoti. Sutametaṁ, bhante, ime pañca janā mahāpathaviṁ paviṭṭhā”ti.</p>
+<p class="viet">“Thưa ngài, là ‘thiếu nữ Ciñcā, Suppabuddha dòng Sakya, trưởng lão Devadatta, Dạ-xoa Nandaka, và thanh niên Nanda.’ Thưa ngài, điều này trẫm đã được nghe, năm người này đã rơi vào trong trái đất.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.1/pli/ms</a></span>
+</div></div>
+
+Ciñcā, Suppabuddha, [Devadatta](/tra-cuu/devadatta/), Dạ-xoa Nandaka và thanh niên Nanda đều xúc phạm đức Phật hoặc các vị Thinh Văn.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 5.1.1, đoạn 2.2: bản Việt ghi tên “Sāriputtena” (giữ biến cách công cụ cách của Pāḷi) thay vì “Sāriputta”.
+- Mil 5.1.1, đoạn 15.5: bản Việt lặp chữ “các con con giun sán”.
+
+## Ý nghĩa
+
+Câu hỏi đầu tiên chọn đúng điểm nhạy cảm của người con Phật sau thời đức Phật: cúng dường bậc đã nhập diệt có ý nghĩa gì. Nāgasena không cần giả định đức Phật còn ở đâu đó để nhận lễ. Quả của việc lành nằm ở chính người làm, nương vào xá-lợi và Pháp như người nương vào củi để có lửa, nương vào đất để hạt mọc. Pháp và Luật là bậc Đạo Sư còn lại.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Xá-lợi](/tra-cuu/xa-loi/) · [Niết Bàn](/tra-cuu/niet-ban/) · [Chánh Pháp](/tra-cuu/chanh-phap/) · [Nghiệp](/tra-cuu/nghiep/) · [Công đức](/tra-cuu/cong-duc/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/) · [Đức Phật](/tra-cuu/duc-phat/) · Tôn giả [Ānanda](/tra-cuu/ananda/) · Tôn giả [Sāriputta](/tra-cuu/sariputta/) · [Devadatta](/tra-cuu/devadatta/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 5.1.1).
+- Mil 5.1.1 Katādhikārasaphalapañha: [Việt](https://suttacentral.net/mil5.1.1/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil5.1.1/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

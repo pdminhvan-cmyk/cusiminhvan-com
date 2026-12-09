@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-nghiep-hero-v2.webp"
 group: nghiep-coi
 summary: "Hành động có chủ ý qua thân, khẩu, ý và quả báo của nó; chúng sanh là chủ nhân và thừa tự của nghiệp."
 posts:
+  - slug: "mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong"
+    title: "Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường (Milinda Vấn Đạo, Katādhikārasaphalapañha)"
   - slug: "mil3-5-pham-duc-phat"
     title: "Mil 3.5 - Phẩm Đức Phật (Milinda Vấn Đạo, Buddhavagga)"
   - slug: "mil3-4-pham-niet-ban"

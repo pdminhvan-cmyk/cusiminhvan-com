@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-nhu-ly-tac-y-hero-v1.webp"
 group: tu-tap
 summary: "Chú tâm và suy xét sự việc đúng cách, đúng nguồn gốc của nó; là điều kiện để lậu hoặc, triền cái không khởi và các giác chi phát triển."
 posts:
+  - slug: "mil4-mo-dau-cac-cau-hoi-doi-choi"
+    title: "Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi (Milinda Vấn Đạo, Meṇḍakapañhārambhakathā)"
   - slug: "mil3-1a-dai-pham-co-xe-va-ten-goi"
     title: "Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi (Milinda Vấn Đạo, Mil 3.1.1-3.1.8)"
 related: []

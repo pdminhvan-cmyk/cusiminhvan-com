@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-xa-loi-hero-v1.webp"
 group: tang-doan
 summary: "Phần di cốt còn lại sau lễ trà-tỳ của Đức Phật hay bậc thánh, được tôn thờ trong tháp để nhớ đến người đã giác ngộ."
-posts: []
+posts:
+  - slug: "mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong"
+    title: "Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường (Milinda Vấn Đạo, Katādhikārasaphalapañha)"
 related: []
 updated: 2026-11-27
 pali: "sarīra"

@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tu-thien-hero-v1.webp"
 group: tu-tap
 summary: "Tầng thiền thứ tư: xả lạc xả khổ, không khổ không lạc, xả niệm thanh tịnh; nền cho tam minh."
-posts: []
+posts:
+  - slug: "mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc"
+    title: "Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc, phần 2 và Kết Thúc (Milinda Vấn Đạo, Mil 3.7.9-3.8)"
 related: []
 updated: 2026-11-27
 pali: "catuttha jhāna"

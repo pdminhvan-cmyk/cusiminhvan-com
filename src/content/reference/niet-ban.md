@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-niet-ban-hero-v2.webp"
 group: nen-tang
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
+  - slug: "mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong"
+    title: "Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường (Milinda Vấn Đạo, Katādhikārasaphalapañha)"
   - slug: "mil3-5-pham-duc-phat"
     title: "Mil 3.5 - Phẩm Đức Phật (Milinda Vấn Đạo, Buddhavagga)"
   - slug: "mil3-4-pham-niet-ban"

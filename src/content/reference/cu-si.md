@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-cu-si-hero-v1.webp"
 group: tang-doan
 summary: "Người Phật tử sống tại gia đã quy y Tam Bảo; nam gọi là ưu-bà-tắc, nữ gọi là ưu-bà-di."
-posts: []
+posts:
+  - slug: "mil4-mo-dau-cac-cau-hoi-doi-choi"
+    title: "Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi (Milinda Vấn Đạo, Meṇḍakapañhārambhakathā)"
 related: []
 updated: 2026-11-27
 pali: "upāsaka"

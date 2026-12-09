@@ -1,0 +1,122 @@
+---
+title: "Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri của Đức Thế Tôn (Milinda Vấn Đạo, Sabbaññubhāvapañha)"
+seoTitle: "Mil 5.1.2 - Phật toàn tri nhờ hướng tâm"
+description: "Milinda Vấn Đạo 5.1.2: trí Toàn Tri của đức Phật gắn với sự hướng tâm; bảy loại tâm từ phàm phu đến Phật, cành tre rối và mũi tên sạch, bánh xe báu."
+pubDate: 2028-04-19T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","toan-tri","tam","tu-thanh-qua"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Iddhibalavagga, Sabbaññubhāvapañha"
+heroImage: "/images/posts/mil5-1-2-cau-hoi-ve-ban-the-toan-tri-hero-v1.webp"
+heroAlt: "Mũi tên thẳng bay xuyên qua tấm vải mềm, minh họa tâm của đức Phật vận hành nhẹ nhàng"
+faq:
+  - { q: "Phật toàn tri có nghĩa là lúc nào cũng biết mọi thứ?", a: "Không. Theo Nāgasena, sự biết và thấy không hiện diện thường xuyên; trí Toàn Tri gắn với sự hướng tâm, hướng tâm đến đâu thì biết đến đó theo ý muốn." }
+  - { q: "Bảy loại tâm là gì?", a: "Tâm của phàm phu, bậc Nhập Lưu, Nhất Lai, Bất Lai, A-la-hán, Phật Độc Giác và Phật Chánh Đẳng Giác; càng lên cao tâm càng vận hành nhẹ nhàng ở nhiều phạm vi." }
+  - { q: "Cần hướng tâm thì có phải là không toàn tri?", a: "Không. Nhà giàu vẫn giàu dù lúc trái giờ chưa có cơm nấu sẵn; cây đầy trái vẫn là cây có trái dù trái chưa rụng." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.1.2, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.1.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Bản Thể Toàn Tri của Đức Thế Tôn* (<span class="pali">Sabbaññu&shy;bhāva&shy;pañha</span>). Vua hỏi: nếu Phật toàn tri mà phải hướng tâm mới biết thì sao gọi là toàn tri? Nāgasena trình bày bảy loại tâm từ phàm phu đến Phật, chỉ ra tâm Phật nhẹ nhàng đến mức trí biết theo ý muốn ngay khi hướng tâm.
+
+> 🔗 **Liên hệ trên site:** Bảy loại tâm theo các bậc [Tứ Thánh Quả](/tra-cuu/tu-thanh-qua/); mười Lực của Như Lai xem [Như Lai lực](/tra-cuu/nhu-lai-luc/). Bài trước: [Mil 5.1.1](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · **Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri** · các bài còn lại (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 5.1.2 là câu hỏi thứ hai của Phẩm Thần Lực. Đây là câu hỏi đối chọi giữa hai điều: đức Phật là đấng Toàn Tri, và trí ấy cần sự hướng tâm (<span class="pali">āvajjana</span>). Câu này khai triển câu ngắn ở [Mil 3.6](/blog/mil3-6-pham-tri-nho/) về Phật biết tất cả.
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Toàn tri gắn liền với hướng tâm
+
+<div class="kinh"><div class="kinh-head">Toàn tri gắn liền với hướng tâm · Mil 5.1.2 Sabbaññubhāvapañha</div><div class="kinh-body">
+<p class="pali">“Āma, mahārāja, bhagavā sabbaññū, na ca bhagavato satataṁ samitaṁ ñāṇadassanaṁ paccupaṭṭhitaṁ, āvajjanapaṭibaddhaṁ bhagavato sabbaññutañāṇaṁ, āvajjitvā yadicchakaṁ jānātī”ti.</p>
+<p class="viet">“Tâu đại vương, đúng vậy. Đức Thế Tôn là đấng Toàn Tri. Tuy nhiên đối với đức Thế Tôn, sự biết và thấy không hiện diện một cách thường xuyên, liên tục. Trí Toàn Tri của đức Thế Tôn gắn liền vào sự hướng tâm. Sau khi hướng tâm thì Ngài biết theo như ý muốn.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/pli/ms</a></span>
+</div></div>
+
+Đây là lời giải quan trọng của truyền thống: toàn tri không phải là một màn hình luôn bật, mà là khả năng biết bất cứ điều gì khi hướng tâm đến.
+
+### 2. Tâm chưa được tu tập
+
+<div class="kinh"><div class="kinh-head">Tâm chưa được tu tập · Mil 5.1.2 Sabbaññubhāvapañha</div><div class="kinh-body">
+<p class="pali">Tatrime sattavidhā cittā pavattanti— ye te, mahārāja, sarāgā sadosā samohā sakilesā abhāvitakāyā abhāvitasīlā abhāvitacittā abhāvitapaññā, tesaṁ taṁ cittaṁ garukaṁ uppajjati dandhaṁ pavattati. Kiṁ kāraṇā? Abhāvitattā cittassa.</p>
+<p class="viet">“Ở đây, có bảy loại tâm này vận hành: Tâu đại vương, những người nào còn luyến ái, còn sân hận, còn si mê, còn phiền não, có thân chưa được tu tập, có giới chưa được tu tập, có tâm chưa được tu tập, có tuệ chưa được tu tập, tâm ấy của những người ấy sanh lên một cách trì trệ, vận hành một cách chậm chạp. Vì lý do gì? Vì tính chất chưa được tu tập của tâm.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/pli/ms</a></span>
+</div></div>
+
+Như cành tre rậm rạp kết chùm, kéo đi thì vướng víu. Xem [tâm](/tra-cuu/tam-citta/).
+
+### 3. Tâm của đức Phật
+
+<div class="kinh"><div class="kinh-head">Tâm của đức Phật · Mil 5.1.2 Sabbaññubhāvapañha</div><div class="kinh-body">
+<p class="pali">ye te, mahārāja, sammāsambuddhā sabbaññuno dasabaladharā catuvesārajjavisāradā aṭṭhārasahi buddhadhammehi samannāgatā anantajinā anāvaraṇañāṇā, tesaṁ taṁ cittaṁ sabbattha lahukaṁ uppajjati lahukaṁ pavattati. Kiṁ kāraṇā? Sabbattha parisuddhattā.</p>
+<p class="viet">“Tâu đại vương, những người nào là Phật Chánh Đẳng Giác, đấng Toàn Tri, bậc nắm giữ mười Lực, có sự tự tin ở bốn pháp tự tin, hội đủ mười tám pháp của vị Phật, là đấng Chiến Thắng vô biên, có trí không bị che lấp, tâm ấy của những người ấy sanh lên một cách nhẹ nhàng, vận hành một cách nhẹ nhàng ở mọi nơi. Vì lý do gì? Vì tính chất đã được trong sạch ở mọi nơi.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/pli/ms</a></span>
+</div></div>
+
+Ví dụ mũi tên sạch, thẳng, bắn từ cung chắc vào tấm vải mềm: không có gì cản. Xem [Như Lai lực](/tra-cuu/nhu-lai-luc/).
+
+### 4. Song thông
+
+<div class="kinh"><div class="kinh-head">Song thông · Mil 5.1.2 Sabbaññubhāvapañha</div><div class="kinh-body">
+<p class="pali">Tatra, mahārāja, yadidaṁ sabbaññubuddhānaṁ cittaṁ, taṁ channampi cittānaṁ gaṇanaṁ atikkamitvā asaṅkhyeyyena guṇena parisuddhañca lahukañca. Yasmā ca bhagavato cittaṁ parisuddhañca lahukañca, tasmā, mahārāja, bhagavā yamakapāṭihīraṁ dasseti. Yamakapāṭihīre, mahārāja, ñātabbaṁ buddhānaṁ bhagavantānaṁ cittaṁ evaṁ lahuparivattanti, na tattha sakkā uttariṁ kāraṇaṁ vattuṁ, tepi, mahārāja, pāṭihīrā sabbaññubuddhānaṁ cittaṁ upādāya gaṇanampi saṅkhampi kalampi kalabhāgampi na upenti, āvajjanapaṭibaddhaṁ, mahārāja, bhagavato sabbaññutañāṇaṁ, āvajjetvā yadicchakaṁ jānāti.</p>
+<p class="viet">“Và tâu đại vương, bởi vì tâm của đức Thế Tôn được trong sạch và nhẹ nhàng nên đức Thế Tôn mới phô diễn song thông. Tâu đại vương, về song thông nên được biết rằng: ‘Tâm của chư Phật Thế Tôn có sự chuyển dịch nhẹ nhàng như thế.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/pli/ms</a></span>
+</div></div>
+
+Song thông (lửa và nước cùng phát ra từ thân) được dùng làm chứng cho tốc độ chuyển dịch của tâm Phật.
+
+### 5. Nhà giàu và cây trĩu trái
+
+<div class="kinh"><div class="kinh-head">Nhà giàu và cây trĩu trái · Mil 5.1.2 Sabbaññubhāvapañha</div><div class="kinh-body">
+<p class="pali">“Na hi, bhante, cakkavattirañño gharepi, bhante, akāle bhojanavekallaṁ hoti, kiṁ pana gahapatikassā”ti? “Evameva kho, mahārāja, tathāgatassa āvajjanavikalamattakaṁ sabbaññutañāṇaṁ āvajjetvā yadicchakaṁ jānāti. “Na hi, bhante, patanapaṭibaddhāni tāni rukkhaphalāni, patite yadicchakaṁ labhatī”ti. “Evameva kho, mahārāja, tathāgatassa āvajjanapaṭibaddhaṁ sabbaññutañāṇaṁ āvajjetvā yadicchakaṁ jānātī”ti.</p>
+<p class="viet">“Thưa ngài, không đúng. Thưa ngài, ngay cả ở nhà của đức Chuyển Luân Vương cũng có sự thiếu hụt thức ăn vào lúc không đúng thời điểm, thì có điều gì đối với gia chủ. … Thưa ngài, không đúng. Những trái cây ấy được gắn liền với sự rơi rụng. Khi được rơi rụng thì đạt được theo như ý muốn. … Tâu đại vương, tương tợ y như thế là trí Toàn Tri của đức Như Lai trong trường hợp không có sự hướng tâm, sau khi hướng tâm thì biết được theo như ý muốn.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/pli/ms</a></span>
+</div></div>
+
+Thiếu một bữa cơm sẵn không làm nhà giàu thành nghèo; trái chưa rụng không làm cây thành không trái.
+
+### 6. Chấp nhận đức Phật là đấng Toàn Tri
+
+<div class="kinh"><div class="kinh-head">Chấp nhận đức Phật là đấng Toàn Tri · Mil 5.1.2 Sabbaññubhāvapañha</div><div class="kinh-body">
+<p class="pali">“Daḷhaṁ, bhante nāgasena, kāraṇaṁ, buddho sabbaññū, sampaṭicchāma buddho sabbaññū”ti.</p>
+<p class="viet">“Thưa ngài Nāgasena, lý do là vững chãi. Đức Phật là đấng Toàn Tri. Chúng tôi chấp nhận đức Phật là đấng Toàn Tri.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.2/pli/ms</a></span>
+</div></div>
+
+Vua chấp nhận sau ví dụ bánh xe báu của Chuyển Luân Vương: nhớ đến thì bánh xe đến. Xem [Chuyển Luân Thánh Vương](/tra-cuu/chuyen-luan-thanh-vuong/).
+
+## Ý nghĩa
+
+Câu hỏi này gỡ một hiểu lầm phổ biến về toàn tri: không phải mọi điều luôn hiện ra cùng lúc, mà bất cứ điều gì cũng có thể biết ngay khi hướng tâm. Thang bảy loại tâm cho thấy tu tập là làm cho tâm nhẹ và sạch dần, từ cành tre rối đến mũi tên thẳng. Người đọc có thể thấy ở đó chỉ dẫn cho chính mình: tâm càng được tu tập, càng ít vướng víu.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Tứ Thánh Quả](/tra-cuu/tu-thanh-qua/) · [Tâm](/tra-cuu/tam-citta/) · [Như Lai lực](/tra-cuu/nhu-lai-luc/) · [Độc Giác Phật](/tra-cuu/doc-giac-phat/) · [Chuyển Luân Thánh Vương](/tra-cuu/chuyen-luan-thanh-vuong/) · [Lục thông](/tra-cuu/luc-thong/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/) · [Đức Phật](/tra-cuu/duc-phat/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 5.1.2).
+- Mil 5.1.2 Sabbaññubhāvapañha: [Việt](https://suttacentral.net/mil5.1.2/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil5.1.2/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

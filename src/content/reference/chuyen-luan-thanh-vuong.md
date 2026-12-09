@@ -5,6 +5,8 @@ group: tang-doan
 aliases: ["Chuyển Luân Vương", "cakkavatti", "Chuyển luân Thánh vương"]
 summary: "Vị vua lý tưởng cai trị bằng Chánh pháp, đủ bảy món báu; một trong hai con đường của bậc có đủ ba mươi hai Đại nhân tướng."
 posts:
+  - slug: "mil5-1-2-cau-hoi-ve-ban-the-toan-tri"
+    title: "Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri của Đức Thế Tôn (Milinda Vấn Đạo, Sabbaññubhāvapañha)"
   - slug: "ma199-kinh-si-tue-dia-si-tue-dia-kinh"
     title: "MA199 - Kinh Si Tuệ Địa (Trung A-hàm 199)"
   - slug: "mn92-kinh-sela-sela"

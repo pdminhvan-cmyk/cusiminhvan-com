@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tu-thanh-qua-hero-v1.webp"
 group: qua-vi
 summary: "Bốn quả Thánh: Dự lưu, Nhất lai, Bất lai, A-la-hán; phân biệt theo số kiết sử đã đoạn và số lần còn tái sanh."
-posts: []
+posts:
+  - slug: "mil5-1-2-cau-hoi-ve-ban-the-toan-tri"
+    title: "Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri của Đức Thế Tôn (Milinda Vấn Đạo, Sabbaññubhāvapañha)"
 related: []
 updated: 2026-11-27
 pali: "cattāri sāmaññaphalāni"

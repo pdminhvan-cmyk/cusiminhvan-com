@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tam-tang-hero-v1.webp"
 group: nen-tang
 summary: "Ba phần lớn của kinh điển Phật giáo: Kinh tạng (lời dạy), Luật tạng (giới luật của Tăng Ni) và Luận tạng (phần phân tích giáo lý)."
 posts:
+  - slug: "mil4-mo-dau-cac-cau-hoi-doi-choi"
+    title: "Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi (Milinda Vấn Đạo, Meṇḍakapañhārambhakathā)"
   - slug: "mil2b-ngoai-thuyet-nagasena-den-sagala"
     title: "Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala (Milinda Vấn Đạo, Bāhirakathā)"
   - slug: "mil1-mo-dau-milinda-van-dao"

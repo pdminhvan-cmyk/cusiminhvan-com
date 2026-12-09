@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tam-citta-hero-v1.webp"
 group: than-tam
 summary: "Pháp chân đế thứ nhất của Vi Diệu Pháp: cái biết đối tượng, chia làm 89 hoặc 121 tâm theo bốn cõi."
-posts: []
+posts:
+  - slug: "mil5-1-2-cau-hoi-ve-ban-the-toan-tri"
+    title: "Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri của Đức Thế Tôn (Milinda Vấn Đạo, Sabbaññubhāvapañha)"
 related: []
 updated: 2026-11-27
 pali: "citta"

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-xuc-hero-v1.webp"
 group: than-tam
 summary: "Chi thứ sáu của mười hai nhân duyên: sự gặp gỡ của căn, cảnh và thức; xúc duyên thọ."
 posts:
+  - slug: "mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc"
+    title: "Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc, phần 2 và Kết Thúc (Milinda Vấn Đạo, Mil 3.7.9-3.8)"
   - slug: "mil3-4-pham-niet-ban"
     title: "Mil 3.4 - Phẩm Niết Bàn (Milinda Vấn Đạo, Nibbānavagga)"
   - slug: "mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong"

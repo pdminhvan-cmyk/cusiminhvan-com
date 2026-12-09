@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-lieu-nghia-hero-v1.webp"
 group: nen-tang
 summary: "Kinh đã rõ nghĩa (liễu nghĩa, Pāḷi nītattha) và kinh cần giải nghĩa thêm (bất liễu nghĩa, neyyattha). Kinh AN 2.25 dạy lẫn lộn hai loại này là xuyên tạc Như Lai."
-posts: []
+posts:
+  - slug: "mil4-mo-dau-cac-cau-hoi-doi-choi"
+    title: "Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi (Milinda Vấn Đạo, Meṇḍakapañhārambhakathā)"
 related: []
 updated: 2026-11-28
 pali: "nītattha"

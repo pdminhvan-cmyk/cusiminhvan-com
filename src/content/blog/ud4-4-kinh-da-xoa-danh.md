@@ -92,6 +92,10 @@ Cái đáng chú ý không phải là thần lực mà là sự khiêm hạ: v�
 
 - **Trưởng Lão Tăng Kệ:** [Thag 2.31-2.40 - Nhóm Hai, Phẩm Thứ Tư](/blog/thag2-31-40-nhom-hai-pham-thu-tu/): câu kệ tâm như tảng đá của Tôn giả Nitaka (Thag 2.36), SuttaCentral ghi tương đương Ud 4.4.
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/): Dạ-xoa Nandaka đánh Tôn giả Sāriputta rồi bị đất nuốt, dùng làm lý lẽ rằng hành động đối với người không ưng thuận vẫn có quả (cùng sự tích).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Sāriputta](/tra-cuu/sariputta/) · [Tôn giả Mahā Moggallāna](/tra-cuu/moggallana/) · hai Dạ-xoa

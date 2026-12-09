@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-cong-duc-hero-v1.webp"
 group: dai-thua
 summary: "Điều lành do thân, khẩu, ý tạo ra, đem lại an lạc; Thiền tông phân biệt phước hữu lậu với công đức nơi tự tánh."
 posts:
+  - slug: "mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong"
+    title: "Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường (Milinda Vấn Đạo, Katādhikārasaphalapañha)"
   - slug: "mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1"
     title: "Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc, phần 1 (Milinda Vấn Đạo, Mil 3.7.1-3.7.8)"
 related: []
