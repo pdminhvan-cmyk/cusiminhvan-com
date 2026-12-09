@@ -5,6 +5,8 @@ group: phien-nao
 aliases: ["anusaya", "tùy miên", "khuynh hướng ngủ ngầm"]
 summary: "Những phiền não ngủ ngầm, nằm sâu trong dòng tâm, chờ đủ duyên là trỗi dậy; kinh điển thường kể bảy thứ."
 posts:
+  - slug: "pe5-phan-tich-cach-truyen-dat-phan-4"
+    title: "Pe 5 (phần 4) - Cách truyền đạt bằng sự làm rõ, xác định, thiết yếu và xếp loại (Tam Tạng Chỉ Nam)"
   - slug: "ne19-cach-truyen-dat-bang-su-xep-loai"
     title: "Ne 19 - Cách Truyền Đạt Bằng Sự Xếp Loại (Cẩm Nang Học Phật)"
   - slug: "ne18-cach-truyen-dat-bang-su-thiet-yeu"

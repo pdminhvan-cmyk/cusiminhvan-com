@@ -5,6 +5,12 @@ image: "/images/posts/tra-cuu-tu-dieu-de-hero-v2.webp"
 group: nen-tang
 summary: "Bốn chân lý cao quý: Khổ, Tập (nguyên nhân khổ), Diệt (chấm dứt khổ), Đạo (con đường diệt khổ). Nền tảng giáo lý nhà Phật."
 posts:
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-2"
+    title: "Pe 6 (phần 2) - Chín thuật ngữ bất thiện: vô minh, hữu ái, tham, sân, si và bốn sự trái khuấy (Tam Tạng Chỉ Nam)"
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-1"
+    title: "Pe 6 (phần 1) - Uẩn, giới, xứ, bốn Chân Lý, ba uẩn giới định tuệ và các chi duyên khởi (Tam Tạng Chỉ Nam)"
+  - slug: "pe5-phan-tich-cach-truyen-dat-phan-3"
+    title: "Pe 5 (phần 3) - Cách truyền đạt bằng sự phân tích, đảo ngược, từ đồng nghĩa, mô tả và liệt kê (Tam Tạng Chỉ Nam)"
   - slug: "pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-3"
     title: "Pe 1 (phần 3) - Các Kinh có tính chất phổ biến và bảy loại khổ (Tam Tạng Chỉ Nam)"
   - slug: "pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-2"

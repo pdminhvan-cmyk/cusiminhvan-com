@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tu-dai-hero-v1.webp"
 group: than-tam
 summary: "Bốn yếu tố lớn của sắc pháp: đất (cứng), nước (dính, lỏng), lửa (nóng), gió (chuyển động); quán trong và ngoài thân để thấy không phải của ta."
 posts:
+  - slug: "pe5-phan-tich-cach-truyen-dat-phan-4"
+    title: "Pe 5 (phần 4) - Cách truyền đạt bằng sự làm rõ, xác định, thiết yếu và xếp loại (Tam Tạng Chỉ Nam)"
   - slug: "ne17-cach-truyen-dat-bang-su-xac-dinh"
     title: "Ne 17 - Cách Truyền Đạt Bằng Sự Xác Định (Cẩm Nang Học Phật)"
   - slug: "mil6-1-9-cau-hoi-ve-su-song-cua-nuoc"

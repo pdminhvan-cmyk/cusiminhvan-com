@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-gioi-dhatu-hero-v1.webp"
 group: than-tam
 summary: "Các yếu tố cấu thành thân tâm và kinh nghiệm. Cách chia quen nhất là mười tám giới: sáu căn, sáu trần, sáu thức."
 posts:
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-1"
+    title: "Pe 6 (phần 1) - Uẩn, giới, xứ, bốn Chân Lý, ba uẩn giới định tuệ và các chi duyên khởi (Tam Tạng Chỉ Nam)"
+  - slug: "pe5-phan-tich-cach-truyen-dat-phan-3"
+    title: "Pe 5 (phần 3) - Cách truyền đạt bằng sự phân tích, đảo ngược, từ đồng nghĩa, mô tả và liệt kê (Tam Tạng Chỉ Nam)"
   - slug: "ne15-cach-truyen-dat-bang-su-liet-ke"
     title: "Ne 15 - Cách Truyền Đạt Bằng Sự Liệt Kê (Cẩm Nang Học Phật)"
   - slug: "ne13-cach-truyen-dat-bang-tu-dong-nghia"

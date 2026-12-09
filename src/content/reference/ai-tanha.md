@@ -9,6 +9,12 @@ image: "/images/posts/tra-cuu-ai-tanha-hero-v1.webp"
 group: phien-nao
 summary: "Chi thứ tám của mười hai nhân duyên: khát ái đối với sáu cảnh; thọ duyên ái, ái duyên thủ; cũng là nguyên nhân khổ trong Tứ Diệu Đế."
 posts:
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-2"
+    title: "Pe 6 (phần 2) - Chín thuật ngữ bất thiện: vô minh, hữu ái, tham, sân, si và bốn sự trái khuấy (Tam Tạng Chỉ Nam)"
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-1"
+    title: "Pe 6 (phần 1) - Uẩn, giới, xứ, bốn Chân Lý, ba uẩn giới định tuệ và các chi duyên khởi (Tam Tạng Chỉ Nam)"
+  - slug: "pe5-phan-tich-cach-truyen-dat-phan-4"
+    title: "Pe 5 (phần 4) - Cách truyền đạt bằng sự làm rõ, xác định, thiết yếu và xếp loại (Tam Tạng Chỉ Nam)"
   - slug: "pe2-su-hinh-thanh-giao-ly-phan-1"
     title: "Pe 2 (phần 1) - Kinh liên quan đến phiền não, huân tập, thấu triệt, Vô Học (Tam Tạng Chỉ Nam)"
   - slug: "pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-3"

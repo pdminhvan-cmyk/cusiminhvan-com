@@ -3,6 +3,8 @@ term: "Tôn giả Sāriputta (Xá-lợi-phất)"
 type: nhan-vat
 summary: "Một trong hai vị đệ tử tối thắng của Đức Phật, được gọi là Tướng quân Chánh pháp; thầy tế độ của Tôn giả Rāhula, người khuyên Rāhula tu niệm hơi thở trong MN62."
 posts:
+  - slug: "pe5-phan-tich-cach-truyen-dat-phan-3"
+    title: "Pe 5 (phần 3) - Cách truyền đạt bằng sự phân tích, đảo ngược, từ đồng nghĩa, mô tả và liệt kê (Tam Tạng Chỉ Nam)"
   - slug: "pe4-su-tim-hieu-kinh"
     title: "Pe 4 - Sự Tìm Hiểu Kinh: khảo sát ô nhiễm, Thánh pháp, duyên và kinh được cho phép (Tam Tạng Chỉ Nam)"
   - slug: "pe2-su-hinh-thanh-giao-ly-phan-1"

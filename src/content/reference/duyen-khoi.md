@@ -5,6 +5,10 @@ image: "/images/posts/tra-cuu-duyen-khoi-hero-v2.webp"
 group: nen-tang
 summary: "Nguyên lý mọi sự vật phát sinh do các điều kiện (nhân duyên) tương tác; cái này có nên cái kia có."
 posts:
+  - slug: "pe5-phan-tich-cach-truyen-dat-phan-4"
+    title: "Pe 5 (phần 4) - Cách truyền đạt bằng sự làm rõ, xác định, thiết yếu và xếp loại (Tam Tạng Chỉ Nam)"
+  - slug: "pe5-phan-tich-cach-truyen-dat-phan-3"
+    title: "Pe 5 (phần 3) - Cách truyền đạt bằng sự phân tích, đảo ngược, từ đồng nghĩa, mô tả và liệt kê (Tam Tạng Chỉ Nam)"
   - slug: "pe4-su-tim-hieu-kinh"
     title: "Pe 4 - Sự Tìm Hiểu Kinh: khảo sát ô nhiễm, Thánh pháp, duyên và kinh được cho phép (Tam Tạng Chỉ Nam)"
   - slug: "ne28-35-su-phoi-hop-cac-cach-truyen-dat-tu-dao-nguoc-den-xep-loai"

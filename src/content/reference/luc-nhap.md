@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-luc-nhap-hero-v1.webp"
 group: than-tam
 summary: "Chi thứ năm của mười hai nhân duyên: sáu xứ mắt, tai, mũi, lưỡi, thân, ý; sáu xứ duyên xúc."
-posts: []
+posts:
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-1"
+    title: "Pe 6 (phần 1) - Uẩn, giới, xứ, bốn Chân Lý, ba uẩn giới định tuệ và các chi duyên khởi (Tam Tạng Chỉ Nam)"
 related: []
 updated: 2026-11-27
 pali: "saḷāyatana"

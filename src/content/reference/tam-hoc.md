@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tam-hoc-hero-v1.webp"
 group: tu-tap
 summary: "Ba học pháp: tăng thượng giới học, tăng thượng định học, tăng thượng tuệ học."
 posts:
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-1"
+    title: "Pe 6 (phần 1) - Uẩn, giới, xứ, bốn Chân Lý, ba uẩn giới định tuệ và các chi duyên khởi (Tam Tạng Chỉ Nam)"
   - slug: "ne37-su-hinh-thanh-giao-phap-phan-1"
     title: "Ne 37 - Sự Hình Thành Giáo Pháp, phần 1 (Cẩm Nang Học Phật)"
   - slug: "ne21-su-phoi-hop-cach-truyen-dat-bang-su-tim-hieu-phan-1"

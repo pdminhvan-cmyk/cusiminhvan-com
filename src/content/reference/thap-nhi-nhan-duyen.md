@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-thap-nhi-nhan-duyen-hero-v1.webp"
 group: nen-tang
 summary: "Mười hai chi của duyên khởi, từ vô minh đến già chết, cho thấy khổ sanh lên ra sao và diệt đi ra sao."
 posts:
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-1"
+    title: "Pe 6 (phần 1) - Uẩn, giới, xứ, bốn Chân Lý, ba uẩn giới định tuệ và các chi duyên khởi (Tam Tạng Chỉ Nam)"
+  - slug: "pe5-phan-tich-cach-truyen-dat-phan-3"
+    title: "Pe 5 (phần 3) - Cách truyền đạt bằng sự phân tích, đảo ngược, từ đồng nghĩa, mô tả và liệt kê (Tam Tạng Chỉ Nam)"
   - slug: "ne18-cach-truyen-dat-bang-su-thiet-yeu"
     title: "Ne 18 - Cách Truyền Đạt Bằng Sự Thiết Yếu (Cẩm Nang Học Phật)"
   - slug: "ne7-cach-truyen-dat-bang-nen-tang"

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tam-gioi-hero-v1.webp"
 group: nghiep-coi
 summary: "Ba cõi chúng sanh còn luân hồi: dục giới, sắc giới, vô sắc giới; thức an lập ở giới thấp kém, bậc trung hay thù thắng tùy nghiệp."
 posts:
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-1"
+    title: "Pe 6 (phần 1) - Uẩn, giới, xứ, bốn Chân Lý, ba uẩn giới định tuệ và các chi duyên khởi (Tam Tạng Chỉ Nam)"
   - slug: "ne15-cach-truyen-dat-bang-su-liet-ke"
     title: "Ne 15 - Cách Truyền Đạt Bằng Sự Liệt Kê (Cẩm Nang Học Phật)"
 related: []
