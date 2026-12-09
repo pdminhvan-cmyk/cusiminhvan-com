@@ -80,6 +80,7 @@ Bài kệ đặt lòng từ trên một nền đạo đức cụ thể: ngay th�
 ## Đối chiếu các tạng
 
 - **Phân Tích Đạo:** [Pts 2.4 - Giảng Về Từ Ái](/blog/pts2-4-giang-ve-tu-ai/): Phân Tích Đạo giải tâm từ biến mãn không giới hạn, có giới hạn và theo phương hướng, gắn với năm căn, năm lực, bảy giác chi (liên hệ theo đề tài).
+- **Milinda Vấn Đạo:** [Mil 5.4.6 - Câu Hỏi về Lợi Ích của Tâm Từ](/blog/mil5-4-6-cau-hoi-ve-loi-ich-cua-tam-tu/): công năng che chở thuộc về sự tu tâm từ đang có mặt, không thuộc về cá nhân (cùng chủ đề).
 
 ## Tra cứu trong bài
 

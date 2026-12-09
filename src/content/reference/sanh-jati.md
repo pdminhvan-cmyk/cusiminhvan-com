@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-sanh-jati-hero-v1.webp"
 group: nghiep-coi
 summary: "Chi thứ mười một của mười hai nhân duyên: sự xuất hiện các uẩn, sự thành tựu các xứ; hữu duyên sanh, sanh duyên già chết."
 posts:
+  - slug: "mil5-4-5-cau-hoi-ve-viec-tu-ket-lieu-ban-than"
+    title: "Mil 5.4.5 - Câu Hỏi về Việc Tự Kết Liễu Bản Thân (Milinda Vấn Đạo, Attanipātanapañha)"
   - slug: "mil5-4-4-cau-hoi-ve-quy-luat-tu-nhien-doi-voi-bo-tat"
     title: "Mil 5.4.4 - Câu Hỏi về Quy Luật Tự Nhiên đối với Đức Bồ Tát (Milinda Vấn Đạo, Bodhisattadhammatāpañha)"
   - slug: "mil5-3-12-cau-hoi-ve-viec-giai-tan-cac-ty-khuu"

@@ -92,6 +92,10 @@ Bài khép lại bốn chuyện trì giới bằng một chuyện vừa giữ gi
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 5.4.7 - Câu Hỏi về Sự Bằng Nhau của Thiện và Bất Thiện](/blog/mil5-4-7-cau-hoi-ve-su-bang-nhau-cua-thien-va-bat-thien/): chuyện nai chúa Ruru được vua Milinda nêu trong danh sách các kiếp Devadatta trội hơn Bồ Tát (cùng sự tích).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Ba-la-mật](/tra-cuu/ba-la-mat/) · [Trì giới](/tra-cuu/tri-gioi/) · [Từ bi](/tra-cuu/tu-bi/) · [Bồ-tát](/tra-cuu/bo-tat/)

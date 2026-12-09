@@ -5,6 +5,8 @@ group: tu-tap
 aliases: ["tàm quý", "hiri", "ottappa", "hiri-ottappa", "tàm và quý"]
 summary: "Hai pháp thiện làm nền giới hạnh: tàm là tự hổ thẹn với điều ác, quý là ghê sợ quả báo của điều ác."
 posts:
+  - slug: "mil5-4-8-cau-hoi-ve-hoang-hau-amara"
+    title: "Mil 5.4.8 - Câu Hỏi về Hoàng Hậu Amarā (Milinda Vấn Đạo, Amarādevīpañha)"
   - slug: "mil4-mo-dau-cac-cau-hoi-doi-choi"
     title: "Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi (Milinda Vấn Đạo, Meṇḍakapañhārambhakathā)"
   - slug: "thang-man-04-nhat-thua-quy-y-rot-rao-t353"

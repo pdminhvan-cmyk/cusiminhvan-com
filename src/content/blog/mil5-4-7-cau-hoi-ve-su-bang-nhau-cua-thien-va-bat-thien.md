@@ -1,0 +1,136 @@
+---
+title: "Mil 5.4.7 - Câu Hỏi về Sự Bằng Nhau của Thiện và Bất Thiện (Milinda Vấn Đạo, Kusalākusalasamavisamapañha)"
+seoTitle: "Mil 5.4.7 - Devadatta ác sao nhiều kiếp hơn Bồ Tát?"
+description: "Milinda Vấn Đạo 5.4.7: Devadatta thuần đen, Bồ Tát thuần trắng, sao nhiều kiếp Devadatta lại trội hơn? Nāgasena: Devadatta cũng làm phước; quả ác chín riêng."
+pubDate: 2028-05-24T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","devadatta","bo-tat","nghiep"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Sabbaññutañāṇavagga, Kusalākusalasamavisamapañha"
+heroImage: "/images/posts/mil5-4-7-cau-hoi-ve-su-bang-nhau-cua-thien-va-bat-thien-hero-v1.webp"
+heroAlt: "Hai con đường trắng và đen song song qua nhiều kiếp, minh họa Devadatta và Bồ Tát trong luân hồi"
+faq:
+  - { q: "Vua Milinda nêu điều gì?", a: "Devadatta thuần đen, Bồ Tát thuần trắng; vậy mà trong nhiều kiếp Devadatta là vua, Bồ Tát là con voi, con khỉ, đạo sĩ bị chặt tay chân. Nếu đen và trắng có cảnh giới ngang nhau, phải chăng thiện và ác có quả ngang nhau?" }
+  - { q: "Nāgasena đáp thế nào?", a: "Thiện và bất thiện không có quả ngang nhau. Sự chống đối của Devadatta với Bồ Tát chín muồi và trổ quả ngay trong kiếp ấy; còn khi có quyền lực, Devadatta cũng xây cầu, bố thí, nên được thành tựu." }
+  - { q: "Kết cục của hai người ra sao?", a: "Devadatta làm Dạ-xoa phi pháp thì bị nung nấu ở địa ngục; Bồ Tát làm Dạ-xoa đúng pháp thì sanh cõi trời. Đời này Devadatta chia rẽ Tăng và bị đất nuốt, còn Như Lai giác ngộ và viên tịch Niết Bàn." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.4.7, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.4.7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Sự Bằng Nhau của Thiện và Bất Thiện* (<span class="pali">Kusalā&shy;kusala&shy;sama&shy;visama&shy;pañha</span>). Câu hỏi về Devadatta và Bồ Tát: Devadatta thuần đen, sao nhiều kiếp lại trội hơn Bồ Tát về dòng dõi, danh vọng? Nāgasena đáp: thiện và ác không có quả ngang nhau; Devadatta có quyền thì cũng làm phước nên được thành tựu, còn tội chống Bồ Tát thì chín ngay trong từng kiếp.
+
+> 🔗 **Liên hệ trên site:** Hai Dạ-xoa Dhamma và Adhamma xem [Cp 18 - Hạnh của Thiên Tử Dhamma](/blog/cp18-hanh-cua-thien-tu-dhamma/); nai chúa Ruru xem [Cp 16](/blog/cp16-hanh-cua-con-nai-chua-ruru/); Devadatta bị nung nấu xem [Pháp Cú 17](/blog/phap-cu-17-ke-lam-ac-bi-nung-nau-hai-doi/); ví dụ con rùa mù xem [MN 129](/blog/mn129-kinh-hien-ngu-balapandita/). Bài trước: [Mil 5.4.6](/blog/mil5-4-6-cau-hoi-ve-loi-ich-cua-tam-tu/); bài kế: [Mil 5.4.8 - Hoàng Hậu Amarā](/blog/mil5-4-8-cau-hoi-ve-hoang-hau-amara/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · [Mil 5.1.4 - Câu Hỏi về Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/) · [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/) · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · [Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp](/blog/mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap/) · [Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện](/blog/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien/) · [Mil 5.1.9 - Câu Hỏi về Việc Không Còn Phải Làm Thêm](/blog/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them/) · [Mil 5.1.10 - Câu Hỏi về Năng Lực Thần Thông](/blog/mil5-1-10-cau-hoi-ve-nang-luc-than-thong/) · [Mil 5.2.1 - Câu Hỏi về Các Điều Học Nhỏ Nhặt và Tiểu Tiết](/blog/mil5-2-1-cau-hoi-ve-cac-dieu-hoc-nho-nhat-va-tieu-tiet/) · [Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ](/blog/mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi/) · [Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi Sự Chết](/blog/mil5-2-3-cau-hoi-ve-so-hai-su-chet/) · [Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Bẫy Thần Chết](/blog/mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet/) · [Mil 5.2.5 - Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận](/blog/mil5-2-5-cau-hoi-ve-chuong-ngai-trong-viec-tho-nhan-cua-duc-phat/) · [Mil 5.2.6 - Câu Hỏi về Tội của Người Không Biết](/blog/mil5-2-6-cau-hoi-ve-toi-cua-nguoi-khong-biet/) · [Mil 5.2.7 - Câu Hỏi về Việc Quản Trị Hội Chúng Tỳ Khưu](/blog/mil5-2-7-cau-hoi-ve-viec-quan-tri-hoi-chung-ty-khuu/) · [Mil 5.2.8 - Câu Hỏi về Hội Chúng Không Bị Chia Rẽ](/blog/mil5-2-8-cau-hoi-ve-hoi-chung-khong-bi-chia-re/) · [Mil 5.3.1 - Câu Hỏi về Giáo Pháp Tối Thượng](/blog/mil5-3-1-cau-hoi-ve-giao-phap-toi-thuong/) · [Mil 5.3.2 - Câu Hỏi về Lợi Ích cho Tất Cả Chúng Sanh](/blog/mil5-3-2-cau-hoi-ve-loi-ich-cho-tat-ca-chung-sanh/) · [Mil 5.3.3 - Câu Hỏi về Vật Được Che Giấu sau Lớp Vải](/blog/mil5-3-3-cau-hoi-ve-tuong-ma-am-tang/) · [Mil 5.3.4 - Câu Hỏi về Lời Nói Gay Gắt](/blog/mil5-3-4-cau-hoi-ve-loi-noi-gay-gat/) · [Mil 5.3.5 - Câu Hỏi về Cây Cối Không Có Tâm Tư](/blog/mil5-3-5-cau-hoi-ve-cay-coi-khong-co-tam-tu/) · [Mil 5.3.6 - Câu Hỏi về Quả Báu Lớn của Món Thí Thực](/blog/mil5-3-6-cau-hoi-ve-qua-bau-lon-cua-mon-thi-thuc/) · [Mil 5.3.7 - Câu Hỏi về Sự Cúng Dường Đức Phật](/blog/mil5-3-7-cau-hoi-ve-cung-duong-duc-phat/) · [Mil 5.3.8 - Câu Hỏi về Việc Bị Thương bởi Miểng Đá](/blog/mil5-3-8-cau-hoi-ve-bi-thuong-boi-mieng-da/) · [Mil 5.3.9 - Câu Hỏi về Vị Sa-môn Hạng Nhất](/blog/mil5-3-9-cau-hoi-ve-sa-mon-hang-nhat/) · [Mil 5.3.10 - Câu Hỏi về Việc Nói Lời Ca Ngợi](/blog/mil5-3-10-cau-hoi-ve-loi-ca-ngoi/) · [Mil 5.3.11 - Câu Hỏi về Sự Không Hãm Hại và Sự Trấn Áp](/blog/mil5-3-11-cau-hoi-ve-khong-ham-hai-va-tran-ap/) · [Mil 5.3.12 - Câu Hỏi về Việc Giải Tán Các Tỳ Khưu](/blog/mil5-3-12-cau-hoi-ve-viec-giai-tan-cac-ty-khuu/) · [Mil 5.4.1 - Câu Hỏi về Thần Thông và Quả của Nghiệp](/blog/mil5-4-1-cau-hoi-ve-than-thong-va-qua-cua-nghiep/) · [Mil 5.4.2 - Câu Hỏi về Pháp và Luật Được Che Giấu](/blog/mil5-4-2-cau-hoi-ve-phap-va-luat-duoc-che-giau/) · [Mil 5.4.3 - Câu Hỏi về Tính Chất Nặng Nhẹ của Lời Nói Dối](/blog/mil5-4-3-cau-hoi-ve-tinh-chat-nang-nhe-cua-loi-noi-doi/) · [Mil 5.4.4 - Câu Hỏi về Quy Luật Tự Nhiên đối với Bồ Tát](/blog/mil5-4-4-cau-hoi-ve-quy-luat-tu-nhien-doi-voi-bo-tat/) · [Mil 5.4.5 - Câu Hỏi về Việc Tự Kết Liễu Bản Thân](/blog/mil5-4-5-cau-hoi-ve-viec-tu-ket-lieu-ban-than/) · [Mil 5.4.6 - Câu Hỏi về Lợi Ích của Tâm Từ](/blog/mil5-4-6-cau-hoi-ve-loi-ich-cua-tam-tu/) · **Mil 5.4.7 - Câu Hỏi về Sự Bằng Nhau của Thiện và Bất Thiện** · [Mil 5.4.8 - Câu Hỏi về Hoàng Hậu Amarā](/blog/mil5-4-8-cau-hoi-ve-hoang-hau-amara/) · các bài còn lại (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 5.4.7 là câu hỏi thứ bảy của Phẩm về Trí Toàn Tri, dài nhất phẩm. Vua Milinda liệt kê gần hai mươi chuyện tiền thân trong đó [Devadatta](/tra-cuu/devadatta/) và [Bồ Tát](/tra-cuu/bo-tat/) cùng xuất hiện, để hỏi về quy luật [nghiệp](/tra-cuu/nghiep/).
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Thiện và bất thiện có khác
+
+<div class="kinh"><div class="kinh-head">Thiện và bất thiện có khác · Mil 5.4.7 Kusalākusalasamavisamapañha</div><div class="kinh-body">
+<p class="pali">“Bhante nāgasena kusalakārissapi akusalakārissapi vipāko samasamo, udāhu koci viseso atthī”ti? “Atthi, mahārāja, kusalassa ca akusalassa ca viseso, kusalaṁ, mahārāja, sukhavipākaṁ saggasaṁvattanikaṁ, akusalaṁ dukkhavipākaṁ nirayasaṁvattanikan”ti.</p>
+<p class="viet">“Thưa ngài Nāgasena, quả thành tựu của người làm việc thiện cũng như của người làm việc bất thiện là tương đương nhau? Hay là có sự khác biệt nào đó? … Tâu đại vương, có sự khác biệt giữa thiện và bất thiện. Tâu đại vương, thiện có an lạc là quả thành tựu, đưa đến cõi trời. Bất thiện có khổ đau là quả thành tựu, đưa đến địa ngục.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/pli/ms</a></span>
+</div></div>
+
+Câu mở đầu như một câu hỏi giáo lý cơ bản.
+
+### 2. Thuần đen và thuần trắng
+
+<div class="kinh"><div class="kinh-head">Thuần đen và thuần trắng · Mil 5.4.7 Kusalākusalasamavisamapañha</div><div class="kinh-body">
+<p class="pali">‘devadatto ekantakaṇho, ekantakaṇhehi dhammehi samannāgato, bodhisatto ekantasukko, ekantasukkehi dhammehi samannāgato’ti. Puna ca devadatto bhave bhave yasena ca pakkhena ca bodhisattena samasamo hoti, kadāci adhikataro vā.</p>
+<p class="viet">“Devadatta thuần đen, hội đủ các pháp thuần đen. Đức Bồ Tát thuần trắng, hội đủ các pháp thuần trắng.’ Thêm nữa, Devadatta với đức Bồ Tát trong từng kiếp một là tương đương nhau về danh vọng và đồ chúng, hoặc đôi lúc trội hơn.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/pli/ms</a></span>
+</div></div>
+
+Từ đó vua kể hàng loạt chuyện tiền thân.
+
+### 3. Đạo sĩ giảng kham nhẫn
+
+<div class="kinh"><div class="kinh-head">Đạo sĩ giảng kham nhẫn · Mil 5.4.7 Kusalākusalasamavisamapañha</div><div class="kinh-body">
+<p class="pali">Puna caparaṁ yadā devadatto (…) kalābu nāma kāsirājā ahosi, tadā bodhisatto tāpaso ahosi khantivādī, tadā so rājā tassa tāpasassa kuddho hatthapāde vaṁsakaḷīre viya chedāpesi, tatthapi tāva devadattoyeva adhikataro jātiyā ca yasena ca.</p>
+<p class="viet">“Còn có điều khác nữa, vào lúc Devadatta đã là vua xứ Kāsi tên Kalābu, khi ấy đức Bồ Tát đã là vị đạo sĩ khổ hạnh giảng về sự kham nhẫn. Khi ấy, vị vua ấy, bị nổi giận, đã cho chặt đứt các bàn tay và bàn chân của vị đạo sĩ khổ hạnh ấy như là chém các chồi măng non. Luôn cả trường hợp ấy, chính Devadatta là trội hơn về dòng dõi và danh vọng.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/pli/ms</a></span>
+</div></div>
+
+Một trong những chuyện nổi tiếng nhất: vua Kalābu chặt tay chân đạo sĩ Khantivādī.
+
+### 4. Câu hỏi then chốt
+
+<div class="kinh"><div class="kinh-head">Câu hỏi then chốt · Mil 5.4.7 Kusalākusalasamavisamapañha</div><div class="kinh-body">
+<p class="pali">“Yadi, bhante nāgasena, kaṇhopi sukkopi samasamagatikā honti, tena hi kusalampi akusalampi samasamavipākaṁ hotī”ti?</p>
+<p class="viet">“Thưa ngài Nāgasena, nếu đen cũng như trắng là có cảnh giới tái sanh tương đương nhau, như thế thì phải chăng thiện cũng như bất thiện có quả thành tựu tương đương nhau?”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/pli/ms</a></span>
+</div></div>
+
+Nếu cảnh giới tái sanh ngang nhau thì luật nghiệp còn ý nghĩa gì?
+
+### 5. Devadatta cũng làm phước
+
+<div class="kinh"><div class="kinh-head">Devadatta cũng làm phước · Mil 5.4.7 Kusalākusalasamavisamapañha</div><div class="kinh-body">
+<p class="pali">Devadattopi, mahārāja, issariye ṭhito janapadesu ārakkhaṁ deti, setuṁ sabhaṁ puññasālaṁ kāreti, samaṇabrāhmaṇānaṁ kapaṇaddhikavaṇibbakānaṁ nāthānāthānaṁ yathāpaṇihitaṁ dānaṁ deti. Tassa so vipākena bhave bhave sampattiyo paṭilabhati.</p>
+<p class="viet">“Tâu đại vương, ngay cả Devadatta khi được đặt vào ở vị thế quyền lực cũng ban bố sự bảo vệ đến các xứ sở, cũng cho xây dựng cầu cống, hội trường, phước xá, cũng dâng cúng vật thí theo như mong mỏi đến các Sa-môn và Bà-la-môn, đến những người khốn khổ và nghèo khó có sự bảo hộ hoặc không có sự bảo hộ. Do quả thành tựu của điều ấy, Devadatta đạt được các sự thành tựu trong từng kiếp sống một.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/pli/ms</a></span>
+</div></div>
+
+Thiện của Devadatta cho quả thiện; ác cho quả ác. Không có sự bù trừ giữa hai loại.
+
+### 6. Như nước trôi theo dòng
+
+<div class="kinh"><div class="kinh-head">Như nước trôi theo dòng · Mil 5.4.7 Kusalākusalasamavisamapañha</div><div class="kinh-body">
+<p class="pali">Yathā, mahārāja, udakaṁ sotena vuyhamānaṁ suciasucikalyāṇapāpakena samāgacchati; evameva kho, mahārāja, sabbepi sattanikāyapariyāpannā saṁsārasotamanugatā saṁsārasotena vuyhantā appiyehipi piyehipi samāgacchanti.</p>
+<p class="viet">“Tâu đại vương, giống như nước, trong khi bị cuốn trôi theo dòng thì gặp gỡ với vật sạch, dơ, đẹp, xấu, tâu đại vương, tương tợ y như thế thậm chí tất cả (những ai) đã được gộp vào thành phần chúng sanh, bị xuôi theo dòng chảy luân hồi, bị cuốn trôi bởi dòng chảy luân hồi, đều gặp gỡ với những người ghét lẫn người thương.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/pli/ms</a></span>
+</div></div>
+
+Gặp nhau qua nhiều kiếp là chuyện bình thường của luân hồi. Xem [luân hồi](/tra-cuu/luan-hoi/).
+
+### 7. Kết cục
+
+<div class="kinh"><div class="kinh-head">Kết cục · Mil 5.4.7 Kusalākusalasamavisamapañha</div><div class="kinh-body">
+<p class="pali">Devadatto, mahārāja, yakkho samāno attanā adhammo pare adhamme niyojetvā sattapaññāsavassakoṭiyo saṭṭhi ca vassasatasahassāni mahāniraye pacci, bodhisattopi, mahārāja, yakkho samāno attanā dhammo pare dhamme niyojetvā sattapaññāsavassakoṭiyo saṭṭhi ca vassasatasahassāni sagge modi sabbakāmasamaṅgī, api ca, mahārāja, devadatto imasmiṁ bhave buddhaṁ anāsādanīyamāsādayitvā samaggañca saṅghaṁ bhinditvā pathaviṁ pāvisi, tathāgato bujjhitvā sabbadhamme parinibbuto upadhisaṅkhaye”ti.</p>
+<p class="viet">“Tâu đại vương, Devadatta trong khi là Dạ-xoa với bản thân theo phi pháp, sau khi khuyến khích những người khác theo phi pháp đã bị nung nấu ở đại địa ngục trong năm trăm bảy mươi sáu triệu năm. Tâu đại vương, còn đức Bồ Tát trong khi là Dạ-xoa với bản thân theo đúng pháp, sau khi khuyến khích những người khác theo đúng pháp đã vui sướng ở cõi trời, có đầy đủ tất cả các dục, trong năm trăm bảy mươi sáu triệu năm.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.7/pli/ms</a></span>
+</div></div>
+
+Hai Dạ-xoa Dhamma và Adhamma là bằng chứng rõ nhất. Xem [địa ngục](/tra-cuu/dia-nguc/).
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 5.4.7, đoạn 28.4: Pāḷi <span class="pali">sattapaññāsavassakoṭiyo saṭṭhi ca vassasatasahassāni</span>; bản Việt quy ra “năm trăm bảy mươi sáu triệu năm”.
+
+## Ý nghĩa
+
+Câu hỏi này giúp tránh một cách hiểu đơn giản về nghiệp: người xấu không phải lúc nào cũng thấp kém, người tốt không phải lúc nào cũng được ưu đãi. Mỗi việc làm thiện hay ác đều cho quả riêng của nó; một người có thể vừa làm phước vừa gây tội, và sẽ nhận cả hai. Nhìn qua chiều dài nhiều kiếp, con đường của hai người dẫn đến hai kết cục rất khác nhau.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Nghiệp](/tra-cuu/nghiep/) · [Bồ Tát](/tra-cuu/bo-tat/) · [Luân hồi](/tra-cuu/luan-hoi/) · [Địa ngục](/tra-cuu/dia-nguc/) · [Bố thí](/tra-cuu/bo-thi/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/) · [Devadatta](/tra-cuu/devadatta/) · Tôn giả [Sāriputta](/tra-cuu/sariputta/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 5.4.7).
+- Mil 5.4.7 Kusalākusalasamavisamapañha: [Việt](https://suttacentral.net/mil5.4.7/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil5.4.7/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

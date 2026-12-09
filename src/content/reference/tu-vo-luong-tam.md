@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tu-vo-luong-tam-hero-v1.webp"
 group: tu-tap
 summary: "Bốn tâm rộng lớn không hạn lượng: từ, bi, hỷ, xả, trải khắp các phương; còn gọi bốn Phạm trú."
 posts:
+  - slug: "mil5-4-6-cau-hoi-ve-loi-ich-cua-tam-tu"
+    title: "Mil 5.4.6 - Câu Hỏi về Lợi Ích của Tâm Từ (Milinda Vấn Đạo, Mettābhāvanānisaṁsapañha)"
   - slug: "thang-man-02-muoi-dai-tho-nhiep-tho-chanh-phap-t353"
     title: "Kinh Thắng Man phần 2: Mười đại thọ và nhiếp thọ chánh pháp (T353)"
   - slug: "ma79-kinh-huu-thang-thien-huu-thang-thien-kinh"

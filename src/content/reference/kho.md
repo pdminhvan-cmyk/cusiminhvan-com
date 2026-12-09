@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-kho-hero-v2.webp"
 group: nen-tang
 summary: "Sự bất toại, không vừa ý của đời sống có chấp thủ; Thánh đế thứ nhất trong Tứ Diệu Đế."
 posts:
+  - slug: "mil5-4-5-cau-hoi-ve-viec-tu-ket-lieu-ban-than"
+    title: "Mil 5.4.5 - Câu Hỏi về Việc Tự Kết Liễu Bản Thân (Milinda Vấn Đạo, Attanipātanapañha)"
   - slug: "sa58-kinh-am-can"
     title: "SA58 - Kinh Ấm Căn (Tạp A-hàm 58, tương đương MN109)"
   - slug: "sa962-kinh-kien"

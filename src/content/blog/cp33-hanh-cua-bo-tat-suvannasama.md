@@ -80,6 +80,7 @@ Bài rất ngắn, chỉ nói một điều: tâm từ làm mất nỗi sợ ở
 ## Đối chiếu các tạng
 
 - **Milinda Vấn Đạo:** [Mil 5.1.6 - Câu Hỏi về Sự Nhập Vào Bào Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/): bé Sāma sanh ra do chạm rún, đối chiếu với ba yếu tố nhập thai (cùng sự tích).
+- **Milinda Vấn Đạo:** [Mil 5.4.6 - Câu Hỏi về Lợi Ích của Tâm Từ](/blog/mil5-4-6-cau-hoi-ve-loi-ich-cua-tam-tu/): vua Milinda hỏi vì sao bé Sāma an trú tâm từ mà vẫn trúng tên độc; Nāgasena: lúc nâng vò nước, Sāma xao lãng tâm từ (cùng sự tích).
 
 ## Tra cứu trong bài
 

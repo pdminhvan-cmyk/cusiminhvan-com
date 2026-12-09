@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-niet-ban-hero-v2.webp"
 group: nen-tang
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
+  - slug: "mil5-4-5-cau-hoi-ve-viec-tu-ket-lieu-ban-than"
+    title: "Mil 5.4.5 - Câu Hỏi về Việc Tự Kết Liễu Bản Thân (Milinda Vấn Đạo, Attanipātanapañha)"
   - slug: "mil5-4-1-cau-hoi-ve-than-thong-va-qua-cua-nghiep"
     title: "Mil 5.4.1 - Câu Hỏi về Thần Thông và Quả Thành Tựu của Nghiệp (Milinda Vấn Đạo, Iddhikammavipākapañha)"
   - slug: "mil5-3-6-cau-hoi-ve-qua-bau-lon-cua-mon-thi-thuc"

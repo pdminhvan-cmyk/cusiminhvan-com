@@ -1,0 +1,116 @@
+---
+title: "Mil 5.4.5 - Câu Hỏi về Việc Tự Kết Liễu Bản Thân (Milinda Vấn Đạo, Attanipātanapañha)"
+seoTitle: "Mil 5.4.5 - Phật dạy dứt sanh tử, sao cấm tự kết liễu?"
+description: "Milinda Vấn Đạo 5.4.5: Phật dạy Pháp để dứt sanh già bệnh chết, sao lại cấm tự kết liễu? Nāgasena: người có giới là phương thuốc cho đời."
+pubDate: 2028-05-22T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","sanh-tu","luan-hoi","gioi-duc"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Sabbaññutañāṇavagga, Attanipātanapañha"
+heroImage: "/images/posts/mil5-4-5-cau-hoi-ve-viec-tu-ket-lieu-ban-than-hero-v1.webp"
+heroAlt: "Dòng sông Gaṅgā cuốn đá sỏi từ núi tuyết xuống, minh họa khổ đau của luân hồi và con đường dứt sanh tử"
+faq:
+  - { q: "Hai lời đối chọi ở đây là gì?", a: "Phật quy định: tỳ khưu không được tự kết liễu bản thân, ai làm thì bị xử theo pháp. Nhưng Phật cũng thuyết Pháp bằng nhiều cách để cắt đứt sanh, già, bệnh, chết." }
+  - { q: "Vì sao Phật khước từ việc tự kết liễu?", a: "Vì người có giới như thuốc giải độc phiền não, như thuyền vượt bốn dòng lũ, như người dẫn đoàn xe qua sa mạc; vì thương chúng sanh, Phật không muốn người có giới bị tiêu hoại." }
+  - { q: "Vậy Phật khuyến khích điều gì?", a: "Phật khuyến khích sự chứng ngộ pháp không bị xoay chuyển (Niết Bàn), tức vượt qua sanh già bệnh chết bằng con đường tu tập, không phải bằng việc tự hủy thân." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.4.5, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.4.5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Việc Tự Kết Liễu Bản Thân* (<span class="pali">Atta&shy;nipātana&shy;pañha</span>). Câu hỏi đối chọi: Phật cấm tỳ khưu tự kết liễu, nhưng lại thuyết Pháp để dứt sanh già bệnh chết. Nāgasena đáp: Phật khước từ vì người có giới là phương thuốc cho chúng sanh, sống lâu thì lợi ích nhiều; Phật khuyến khích là khuyến khích chứng Niết Bàn, nơi khổ không còn xoay chuyển.
+
+> 🔗 **Liên hệ trên site:** Lời của Tôn giả Kumārakassapa với vua Pāyāsi được dẫn trong bài; về già bệnh chết xem [Pháp Cú 148](/blog/phap-cu-148-than-gia-coi-o-benh-tat-song-ket-bang-chet/). Bài trước: [Mil 5.4.4](/blog/mil5-4-4-cau-hoi-ve-quy-luat-tu-nhien-doi-voi-bo-tat/); bài kế: [Mil 5.4.6 - Lợi Ích của Tâm Từ](/blog/mil5-4-6-cau-hoi-ve-loi-ich-cua-tam-tu/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · [Mil 5.1.4 - Câu Hỏi về Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/) · [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/) · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · [Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp](/blog/mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap/) · [Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện](/blog/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien/) · [Mil 5.1.9 - Câu Hỏi về Việc Không Còn Phải Làm Thêm](/blog/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them/) · [Mil 5.1.10 - Câu Hỏi về Năng Lực Thần Thông](/blog/mil5-1-10-cau-hoi-ve-nang-luc-than-thong/) · [Mil 5.2.1 - Câu Hỏi về Các Điều Học Nhỏ Nhặt và Tiểu Tiết](/blog/mil5-2-1-cau-hoi-ve-cac-dieu-hoc-nho-nhat-va-tieu-tiet/) · [Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ](/blog/mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi/) · [Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi Sự Chết](/blog/mil5-2-3-cau-hoi-ve-so-hai-su-chet/) · [Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Bẫy Thần Chết](/blog/mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet/) · [Mil 5.2.5 - Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận](/blog/mil5-2-5-cau-hoi-ve-chuong-ngai-trong-viec-tho-nhan-cua-duc-phat/) · [Mil 5.2.6 - Câu Hỏi về Tội của Người Không Biết](/blog/mil5-2-6-cau-hoi-ve-toi-cua-nguoi-khong-biet/) · [Mil 5.2.7 - Câu Hỏi về Việc Quản Trị Hội Chúng Tỳ Khưu](/blog/mil5-2-7-cau-hoi-ve-viec-quan-tri-hoi-chung-ty-khuu/) · [Mil 5.2.8 - Câu Hỏi về Hội Chúng Không Bị Chia Rẽ](/blog/mil5-2-8-cau-hoi-ve-hoi-chung-khong-bi-chia-re/) · [Mil 5.3.1 - Câu Hỏi về Giáo Pháp Tối Thượng](/blog/mil5-3-1-cau-hoi-ve-giao-phap-toi-thuong/) · [Mil 5.3.2 - Câu Hỏi về Lợi Ích cho Tất Cả Chúng Sanh](/blog/mil5-3-2-cau-hoi-ve-loi-ich-cho-tat-ca-chung-sanh/) · [Mil 5.3.3 - Câu Hỏi về Vật Được Che Giấu sau Lớp Vải](/blog/mil5-3-3-cau-hoi-ve-tuong-ma-am-tang/) · [Mil 5.3.4 - Câu Hỏi về Lời Nói Gay Gắt](/blog/mil5-3-4-cau-hoi-ve-loi-noi-gay-gat/) · [Mil 5.3.5 - Câu Hỏi về Cây Cối Không Có Tâm Tư](/blog/mil5-3-5-cau-hoi-ve-cay-coi-khong-co-tam-tu/) · [Mil 5.3.6 - Câu Hỏi về Quả Báu Lớn của Món Thí Thực](/blog/mil5-3-6-cau-hoi-ve-qua-bau-lon-cua-mon-thi-thuc/) · [Mil 5.3.7 - Câu Hỏi về Sự Cúng Dường Đức Phật](/blog/mil5-3-7-cau-hoi-ve-cung-duong-duc-phat/) · [Mil 5.3.8 - Câu Hỏi về Việc Bị Thương bởi Miểng Đá](/blog/mil5-3-8-cau-hoi-ve-bi-thuong-boi-mieng-da/) · [Mil 5.3.9 - Câu Hỏi về Vị Sa-môn Hạng Nhất](/blog/mil5-3-9-cau-hoi-ve-sa-mon-hang-nhat/) · [Mil 5.3.10 - Câu Hỏi về Việc Nói Lời Ca Ngợi](/blog/mil5-3-10-cau-hoi-ve-loi-ca-ngoi/) · [Mil 5.3.11 - Câu Hỏi về Sự Không Hãm Hại và Sự Trấn Áp](/blog/mil5-3-11-cau-hoi-ve-khong-ham-hai-va-tran-ap/) · [Mil 5.3.12 - Câu Hỏi về Việc Giải Tán Các Tỳ Khưu](/blog/mil5-3-12-cau-hoi-ve-viec-giai-tan-cac-ty-khuu/) · [Mil 5.4.1 - Câu Hỏi về Thần Thông và Quả của Nghiệp](/blog/mil5-4-1-cau-hoi-ve-than-thong-va-qua-cua-nghiep/) · [Mil 5.4.2 - Câu Hỏi về Pháp và Luật Được Che Giấu](/blog/mil5-4-2-cau-hoi-ve-phap-va-luat-duoc-che-giau/) · [Mil 5.4.3 - Câu Hỏi về Tính Chất Nặng Nhẹ của Lời Nói Dối](/blog/mil5-4-3-cau-hoi-ve-tinh-chat-nang-nhe-cua-loi-noi-doi/) · [Mil 5.4.4 - Câu Hỏi về Quy Luật Tự Nhiên đối với Bồ Tát](/blog/mil5-4-4-cau-hoi-ve-quy-luat-tu-nhien-doi-voi-bo-tat/) · **Mil 5.4.5 - Câu Hỏi về Việc Tự Kết Liễu Bản Thân** · [Mil 5.4.6 - Câu Hỏi về Lợi Ích của Tâm Từ](/blog/mil5-4-6-cau-hoi-ve-loi-ich-cua-tam-tu/) · [Mil 5.4.7 - Câu Hỏi về Sự Bằng Nhau của Thiện và Bất Thiện](/blog/mil5-4-7-cau-hoi-ve-su-bang-nhau-cua-thien-va-bat-thien/) · [Mil 5.4.8 - Câu Hỏi về Hoàng Hậu Amarā](/blog/mil5-4-8-cau-hoi-ve-hoang-hau-amara/) · các bài còn lại (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 5.4.5 là câu hỏi thứ năm của Phẩm về Trí Toàn Tri. Điều học cấm tự kết liễu bản thân nằm trong Luật tỳ khưu. Câu hỏi đặt điều học ấy cạnh mục đích của toàn bộ giáo pháp: chấm dứt [luân hồi](/tra-cuu/luan-hoi/) và [khổ](/tra-cuu/kho/).
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Hai lời đối chọi
+
+<div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.4.5 Attanipātanapañha</div><div class="kinh-body">
+<p class="pali">‘na, bhikkhave, attānaṁ pātetabbaṁ, yo pāteyya, yathādhammo kāretabbo’ti. Puna ca tumhe bhaṇatha— ‘yattha katthaci bhagavā sāvakānaṁ dhammaṁ desayamāno anekapariyāyena jātiyā jarāya byādhino maraṇassa samucchedāya dhammaṁ deseti, yo hi koci jātijarābyādhimaraṇaṁ samatikkamati, taṁ paramāya pasaṁsāya pasaṁsatī’ti.</p>
+<p class="viet">“Này các tỳ khưu, không nên tự kết liễu bản thân; vị nào tự kết liễu thì nên được hành xử theo pháp.’ Và thêm nữa, ngài nói rằng: ‘Ở bất cứ nơi nào, trong khi thuyết giảng Giáo Pháp cho các đệ tử, đức Thế Tôn thuyết giảng Giáo Pháp bằng nhiều phương tiện nhằm cắt đứt hoàn toàn đối với sanh, đối với già, đối với bệnh, đối với chết. Bởi vì bất cứ vị nào vượt qua sanh-già-bệnh-chết, Ngài ca ngợi vị ấy với lời ca ngợi cao cả nhất.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.5/pli/ms</a></span>
+</div></div>
+
+Vua thấy một sự mâu thuẫn: nếu sống là khổ thì sao lại cấm tự kết thúc?
+
+### 2. Đã khước từ và đã khuyến khích
+
+<div class="kinh"><div class="kinh-head">Đã khước từ và đã khuyến khích · Mil 5.4.5 Attanipātanapañha</div><div class="kinh-body">
+<p class="pali">Yattha katthaci bhagavatā sāvakānaṁ dhammaṁ desayamānena ca anekapariyāyena jātiyā jarāya byādhino maraṇassa samucchedāya dhammo desito, tattha pana kāraṇaṁ atthi, yena bhagavā kāraṇena paṭikkhipi samādapesi cā”ti.</p>
+<p class="viet">“Tuy nhiên trường hợp ấy là có lý do, mà với lý do ấy đức Thế Tôn đã khước từ và đã khuyến khích.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.5/pli/ms</a></span>
+</div></div>
+
+Hai việc khác nhau: điều bị khước từ và điều được khuyến khích không cùng một đối tượng.
+
+### 3. Người có giới như thuốc giải
+
+<div class="kinh"><div class="kinh-head">Người có giới như thuốc giải · Mil 5.4.5 Attanipātanapañha</div><div class="kinh-body">
+<p class="pali">“Sīlavā, mahārāja, sīlasampanno agadasamo sattānaṁ kilesavisavināsane, osadhasamo sattānaṁ kilesabyādhivūpasame, udakasamo sattānaṁ kilesarajojallāpaharaṇe, maṇiratanasamo sattānaṁ sabbasampattidāne, nāvāsamo sattānaṁ caturoghapāragamane, satthavāhasamo sattānaṁ jātikantāratāraṇe, vātasamo sattānaṁ tividhaggisantāpanibbāpane, mahāmeghasamo sattānaṁ mānasaparipūraṇe, ācariyasamo sattānaṁ kusalasikkhāpane, sudesakasamo sattānaṁ khemapathamācikkhaṇe.</p>
+<p class="viet">“Tâu đại vương, người có giới, đầy đủ về giới, giống như liều thuốc giải trong việc tiêu diệt chất độc phiền não của chúng sanh, giống như phương thuốc làm dịu xuống cơn bệnh phiền não của chúng sanh, giống như nước trong việc tẩy trừ bụi bặm phiền não của chúng sanh, giống như viên ngọc quý ma-ni trong việc ban phát tất cả các sự thành tựu cho chúng sanh, giống như chiếc thuyền trong việc vượt lên trên bốn dòng lũ của chúng sanh, giống như người hướng dẫn đoàn xe trong việc vượt qua bãi sa mạc tái sanh của chúng sanh, giống như làn gió trong việc dập tắt sức nóng của ngọn lửa gồm ba loại cho chúng sanh, giống như cơn mưa lớn trong việc làm tràn đầy tâm ý của chúng sanh, giống như người thầy trong việc rèn luyện điều tốt đẹp cho chúng sanh, giống như người hướng dẫn khéo léo trong việc chỉ ra đạo lộ an toàn cho chúng sanh.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.5/pli/ms</a></span>
+</div></div>
+
+Mạng sống của người có giới không chỉ là của riêng người ấy.
+
+### 4. Vì lòng thương tưởng chúng sanh
+
+<div class="kinh"><div class="kinh-head">Vì lòng thương tưởng chúng sanh · Mil 5.4.5 Attanipātanapañha</div><div class="kinh-body">
+<p class="pali">Evarūpo, mahārāja, bahuguṇo anekaguṇo appamāṇaguṇo guṇarāsi guṇapuñjo sattānaṁ vaḍḍhikaro sīlavā ‘mā vinassī’ti sattānaṁ anukampāya bhagavā sikkhāpadaṁ paññapesi ‘na, bhikkhave, attānaṁ pātetabbaṁ, yo pāteyya, yathādhammo kāretabbo’ti. Idamettha, mahārāja, kāraṇaṁ, yena kāraṇena bhagavā paṭikkhipi.</p>
+<p class="viet">“vì lòng thương tưởng chúng sanh (nghĩ rằng): ‘Chớ để người có giới bị tiêu hoại,’ đức Thế Tôn đã quy định điều học: ‘Này các tỳ khưu, không nên tự kết liễu bản thân; vị nào tự kết liễu thì nên được hành xử theo pháp.’ Tâu đại vương, ở đây điều này là lý do mà với lý do ấy đức Thế Tôn đã khước từ.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.5/pli/ms</a></span>
+</div></div>
+
+Điều học được đặt ra vì lợi ích chung.
+
+### 5. Khổ bị xoay chuyển, an lạc không bị xoay chuyển
+
+<div class="kinh"><div class="kinh-head">Khổ bị xoay chuyển, an lạc không bị xoay chuyển · Mil 5.4.5 Attanipātanapañha</div><div class="kinh-body">
+<p class="pali">Pavattaṁ, mahārāja, dukkhaṁ, appavattaṁ sukhaṁ. Appavattassa guṇaṁ pavatte ca bhayaṁ dīpayamāno, mahārāja, bhagavā appavattassa sacchikiriyāya jātijarābyādhimaraṇasamatikkamāya samādapesi, idamettha, mahārāja, kāraṇaṁ, yena kāraṇena bhagavā samādapesī”ti.</p>
+<p class="viet">“Tâu đại vương, khổ đau thì bị xoay chuyển, an lạc (Niết Bàn) thì không bị xoay chuyển. Tâu đại vương, trong khi giải thích rõ về đức tính của sự không bị xoay chuyển và nguy hiểm của sự bị xoay chuyển, vì sự chứng ngộ pháp không bị xoay chuyển, vì sự vượt qua sanh-già-bệnh-chết mà đức Thế Tôn đã khuyến khích. Tâu đại vương, ở đây điều này là lý do mà với lý do ấy đức Thế Tôn đã khuyến khích.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.4.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.4.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.4.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.4.5/pli/ms</a></span>
+</div></div>
+
+Điều Phật khuyến khích là Niết Bàn, sự chấm dứt vòng xoay, không phải sự chết của thân. Xem [Niết Bàn](/tra-cuu/niet-ban/).
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 5.4.5, đoạn 5.3: Pāḷi <span class="pali">pavattaṁ dukkhaṁ, appavattaṁ sukhaṁ</span>; bản Việt dịch “khổ đau thì bị xoay chuyển, an lạc (Niết Bàn) thì không bị xoay chuyển”, chữ Niết Bàn trong ngoặc là lời người dịch thêm.
+
+## Ý nghĩa
+
+Câu hỏi này phân biệt rõ hai điều thường bị lẫn: muốn chấm dứt khổ và muốn chấm dứt mạng sống. Theo Nāgasena, Phật không bao giờ dạy hủy thân để thoát khổ; vòng sanh tử chỉ dừng khi phiền não dứt. Ngược lại, đời sống của một người tu có giới là quý, vì người ấy là chỗ nương cho nhiều người. Người đang khổ đau nên tìm đến sự giúp đỡ, vì Pháp hướng về sự sống được chữa lành, không hướng về sự tự hủy.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Luân hồi](/tra-cuu/luan-hoi/) · [Khổ](/tra-cuu/kho/) · [Niết Bàn](/tra-cuu/niet-ban/) · [Sanh](/tra-cuu/sanh-jati/) · [Phiền não](/tra-cuu/phien-nao-can-ban/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 5.4.5).
+- Mil 5.4.5 Attanipātanapañha: [Việt](https://suttacentral.net/mil5.4.5/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil5.4.5/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

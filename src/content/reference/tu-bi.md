@@ -4,6 +4,8 @@ type: thuat-ngu
 group: tu-tap
 summary: "Từ (mang lại an vui) và Bi (làm vơi khổ đau) cho chúng sinh — phẩm chất cốt lõi của người tu."
 posts:
+  - slug: "mil5-4-6-cau-hoi-ve-loi-ich-cua-tam-tu"
+    title: "Mil 5.4.6 - Câu Hỏi về Lợi Ích của Tâm Từ (Milinda Vấn Đạo, Mettābhāvanānisaṁsapañha)"
   - slug: "phap-hoa-14-pham-an-lac-hanh-t262"
     title: "Kinh Pháp Hoa phẩm 14: Phẩm An Lạc Hạnh - Bốn hạnh an lạc và viên ngọc trong búi tóc (T262)"
   - slug: "thap-thien-nghiep-dao-t600"
