@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-tue-panna-hero-v1.webp"
 group: tu-tap
 summary: "Trí biết như thật bốn Thánh đế và sự sanh diệt các pháp; căn và lực chủ đạo trong Ngũ căn, Ngũ lực."
 posts:
+  - slug: "ne16-cach-truyen-dat-bang-su-lam-ro"
+    title: "Ne 16 - Cách Truyền Đạt Bằng Sự Làm Rõ (Cẩm Nang Học Phật)"
+  - slug: "ne13-cach-truyen-dat-bang-tu-dong-nghia"
+    title: "Ne 13 - Cách Truyền Đạt Bằng Từ Đồng Nghĩa (Cẩm Nang Học Phật)"
   - slug: "ne10-cach-truyen-dat-bang-su-xoay-van"
     title: "Ne 10 - Cách Truyền Đạt Bằng Sự Xoay Vần (Cẩm Nang Học Phật)"
   - slug: "ne7-cach-truyen-dat-bang-nen-tang"

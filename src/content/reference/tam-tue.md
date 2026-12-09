@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tam-tue-hero-v1.webp"
 group: tu-tap
 summary: "Ba lớp trí tuệ: trí do nghe học (văn tuệ), trí do tự suy xét (tư tuệ), và trí do tu tập, thiền quán mà thấy biết trực tiếp (tu tuệ)."
 posts:
+  - slug: "ne14-cach-truyen-dat-bang-su-mo-ta"
+    title: "Ne 14 - Cách Truyền Đạt Bằng Sự Mô Tả (Cẩm Nang Học Phật)"
   - slug: "ne4-cach-truyen-dat-bang-su-chi-bao"
     title: "Ne 4 - Cách Truyền Đạt Bằng Sự Chỉ Bảo (Cẩm Nang Học Phật)"
 related: []

@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tam-gioi-hero-v1.webp"
 group: nghiep-coi
 summary: "Ba cõi chúng sanh còn luân hồi: dục giới, sắc giới, vô sắc giới; thức an lập ở giới thấp kém, bậc trung hay thù thắng tùy nghiệp."
-posts: []
+posts:
+  - slug: "ne15-cach-truyen-dat-bang-su-liet-ke"
+    title: "Ne 15 - Cách Truyền Đạt Bằng Sự Liệt Kê (Cẩm Nang Học Phật)"
 related: []
 updated: 2026-11-27
 pali: "tisso dhātuyo"

@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-luc-niem-hero-v1.webp"
 group: tu-tap
 summary: "Sáu đề tài tùy niệm: Phật, Pháp, Tăng, giới, bố thí, chư Thiên. Nhớ nghĩ như vậy thì tâm chánh trực, hỷ lạc, dễ định."
-posts: []
+posts:
+  - slug: "ne13-cach-truyen-dat-bang-tu-dong-nghia"
+    title: "Ne 13 - Cách Truyền Đạt Bằng Từ Đồng Nghĩa (Cẩm Nang Học Phật)"
 related: []
 updated: 2026-11-27
 pali: "anussati"

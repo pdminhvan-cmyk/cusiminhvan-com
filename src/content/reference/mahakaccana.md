@@ -4,6 +4,14 @@ type: nhan-vat
 aliases: ["Mahākaccāna", "Mahā Kaccāna", "Đại Ca-chiên-diên", "Ca-chiên-diên", "Kaccāna"]
 summary: "Đại đệ tử của Đức Phật, được tôn là bậc đệ nhất về tài giảng rộng (phân biệt) ý nghĩa một lời dạy vắn tắt."
 posts:
+  - slug: "ne16-cach-truyen-dat-bang-su-lam-ro"
+    title: "Ne 16 - Cách Truyền Đạt Bằng Sự Làm Rõ (Cẩm Nang Học Phật)"
+  - slug: "ne15-cach-truyen-dat-bang-su-liet-ke"
+    title: "Ne 15 - Cách Truyền Đạt Bằng Sự Liệt Kê (Cẩm Nang Học Phật)"
+  - slug: "ne14-cach-truyen-dat-bang-su-mo-ta"
+    title: "Ne 14 - Cách Truyền Đạt Bằng Sự Mô Tả (Cẩm Nang Học Phật)"
+  - slug: "ne13-cach-truyen-dat-bang-tu-dong-nghia"
+    title: "Ne 13 - Cách Truyền Đạt Bằng Từ Đồng Nghĩa (Cẩm Nang Học Phật)"
   - slug: "ne9-cach-truyen-dat-bang-bon-su-dan-tran"
     title: "Ne 9 - Cách Truyền Đạt Bằng Bốn Sự Dàn Trận (Cẩm Nang Học Phật)"
   - slug: "ne12-cach-truyen-dat-bang-su-dao-nguoc"

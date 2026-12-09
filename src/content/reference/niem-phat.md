@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-niem-phat-hero-v1.webp"
 group: tu-tap
 summary: "Pháp nhớ nghĩ về Đức Phật; kinh Nikāya dạy tùy niệm mười đức hiệu, Tịnh độ dạy trì danh A-di-đà đến nhất tâm bất loạn."
 posts:
+  - slug: "ne13-cach-truyen-dat-bang-tu-dong-nghia"
+    title: "Ne 13 - Cách Truyền Đạt Bằng Từ Đồng Nghĩa (Cẩm Nang Học Phật)"
   - slug: "mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1"
     title: "Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc, phần 1 (Milinda Vấn Đạo, Mil 3.7.1-3.7.8)"
 related: []
