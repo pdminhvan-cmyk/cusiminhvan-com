@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-tu-sanh-hero-v1.webp"
 group: nghiep-coi
 summary: "Bốn cách chúng sanh ra đời: sanh từ trứng (noãn), từ thai, từ chỗ ẩm thấp, và hóa sanh (tự hiện ra, như chư Thiên, chúng sanh địa ngục)."
 posts:
+  - slug: "mil6-2-7-cau-hoi-ve-thay-chet-cua-da-xoa"
+    title: "Mil 6.2.7 - Câu Hỏi về Thây Chết của Dạ-xoa (Milinda Vấn Đạo, Yakkhapañha)"
+  - slug: "mil6-2-4-cau-hoi-ve-vat-khong-co-o-the-gian"
+    title: "Mil 6.2.4 - Câu Hỏi về Vật Thể Không Có ở Thế Gian (Milinda Vấn Đạo, Lokenatthibhāvapañha)"
   - slug: "mil5-1-6-cau-hoi-ve-su-nhap-thai"
     title: "Mil 5.1.6 - Câu Hỏi về Sự Nhập Vào Bào Thai (Milinda Vấn Đạo, Gabbhāvakkantipañha)"
 related: []

@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-ba-la-mat-hero-v1.webp"
 group: dai-thua
 summary: "Những pháp Bồ-tát tu đến chỗ trọn vẹn để thành Phật: mười pháp theo truyền thống Pāḷi, sáu (hoặc mười) theo Đại Thừa."
 posts:
+  - slug: "mil6-3-1b-bo-thi-vuot-troi-cua-vessantara"
+    title: "Mil 6.3.1 (Phần 2) - Bố Thí Vượt Trội của Vessantara (Milinda Vấn Đạo, Vessantarapañha)"
+  - slug: "mil6-3-1a-cau-hoi-ve-viec-bo-thi-con-cua-vessantara"
+    title: "Mil 6.3.1 (Phần 1) - Câu Hỏi về Việc Bố Thí Con của Vessantara (Milinda Vấn Đạo, Vessantarapañha)"
   - slug: "mil5-1-4-cau-hoi-ve-dong-dat"
     title: "Mil 5.1.4 - Câu Hỏi về Hiện Tượng Động Đất (Milinda Vấn Đạo, Pathavicalanapañha)"
 related: []

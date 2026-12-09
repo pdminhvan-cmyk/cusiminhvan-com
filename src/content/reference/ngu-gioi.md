@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-ngu-gioi-hero-v1.webp"
 group: tu-tap
 summary: "Năm giới của người cư sĩ: không sát sanh, không lấy của không cho, không tà hạnh, không nói láo, không đắm say rượu; AN 8.39 gọi đó là năm đại bố thí."
-posts: []
+posts:
+  - slug: "mil6-2-8-cau-hoi-ve-su-quy-dinh-dieu-hoc"
+    title: "Mil 6.2.8 - Câu Hỏi về Sự Quy Định Điều Học (Milinda Vấn Đạo, Anavasesasikkhāpadapañha)"
 related: []
 updated: 2026-11-27
 pali: "pañcasīla"

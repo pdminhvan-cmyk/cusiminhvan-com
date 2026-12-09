@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-hoi-huong-hero-v1.webp"
 group: dai-thua
 summary: "Xoay công đức mình đã làm về cho tất cả chúng sanh và về quả giác ngộ, không giữ làm của riêng."
-posts: []
+posts:
+  - slug: "mil6-3-4-cau-hoi-ve-viec-hoi-huong-den-quyen-thuoc-da-qua-vang"
+    title: "Mil 6.3.4 - Câu Hỏi về Việc Hồi Hướng đến Quyến Thuộc Đã Quá Vãng (Milinda Vấn Đạo, Pubbapetādisapañha)"
 related: []
 updated: 2026-11-27
 pali: ""

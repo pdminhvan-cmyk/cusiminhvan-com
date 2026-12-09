@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-vi-dieu-phap-hero-v1.webp"
 group: than-tam
 summary: "Tạng thứ ba của Tam tạng Pāḷi, gồm bảy bộ, phân tích mọi pháp thành bốn pháp chân đế: tâm, tâm sở, sắc và Niết-bàn."
 posts:
+  - slug: "mil6-3-5-cau-hoi-ve-giac-mo"
+    title: "Mil 6.3.5 - Câu Hỏi về Giấc Mơ (Milinda Vấn Đạo, Supinapañha)"
   - slug: "mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong"
     title: "Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng (Milinda Vấn Đạo, Mil 3.3.8-3.3.14)"
   - slug: "mil2b-ngoai-thuyet-nagasena-den-sagala"

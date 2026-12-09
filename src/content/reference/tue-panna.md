@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tue-panna-hero-v1.webp"
 group: tu-tap
 summary: "Trí biết như thật bốn Thánh đế và sự sanh diệt các pháp; căn và lực chủ đạo trong Ngũ căn, Ngũ lực."
 posts:
+  - slug: "mil6-3-11-cau-hoi-ve-su-chung-ngo-niet-ban"
+    title: "Mil 6.3.11 - Câu Hỏi về Sự Chứng Ngộ Niết Bàn (Milinda Vấn Đạo, Nibbānasacchikaraṇapañha)"
   - slug: "mil5-5-4-cau-hoi-ve-vi-lam-sanh-khoi-dao-lo"
     title: "Mil 5.5.4 - Câu Hỏi về Vị Làm Sanh Khởi Đạo Lộ (Milinda Vấn Đạo, Magguppādanapañha)"
   - slug: "mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc"

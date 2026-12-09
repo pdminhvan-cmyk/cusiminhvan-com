@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tam-bao-hero-v1.webp"
 group: tang-doan
 summary: "Ba ngôi báu mà người Phật tử quy y: Đức Phật, Chánh pháp và Tăng đoàn."
 posts:
+  - slug: "mil6-1-8-cau-hoi-ve-gioi-hanh-toi"
+    title: "Mil 6.1.8 - Câu Hỏi về Giới Hạnh Tồi (Milinda Vấn Đạo, Dussīlapañha)"
   - slug: "mil5-5-11-cau-hoi-ve-vi-thay-khong-co-thay"
     title: "Mil 5.5.11 - Câu Hỏi về Vị Thầy Không Có Thầy (Milinda Vấn Đạo, Ācariyānācariyapañha)"
   - slug: "sa1043-kinh-be-la-ma"

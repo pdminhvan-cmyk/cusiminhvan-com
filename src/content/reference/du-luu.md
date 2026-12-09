@@ -5,6 +5,10 @@ group: qua-vi
 aliases: ["Dự lưu", "Tu-đà-hoàn", "sotāpanna", "Nhập lưu"]
 summary: "Bậc Thánh thứ nhất trong bốn quả: người đã “vào dòng” Thánh đạo; Hán phiên âm Tu-đà-hoàn. Trong MA28, Xá-lợi-phất trấn an Cấp Cô Độc vì ông vốn đã chứng quả này."
 posts:
+  - slug: "mil6-3-8-cau-hoi-ve-su-lanh-hoi-giao-phap"
+    title: "Mil 6.3.8 - Câu Hỏi về Sự Lãnh Hội Giáo Pháp (Milinda Vấn Đạo, Dhammābhisamayapañha)"
+  - slug: "mil6-2-1-cau-hoi-ve-phap-khong-chuong-ngai"
+    title: "Mil 6.2.1 - Câu Hỏi về Pháp Không Chướng Ngại (Milinda Vấn Đạo, Nippapañcapañha)"
   - slug: "mil5-3-1-cau-hoi-ve-giao-phap-toi-thuong"
     title: "Mil 5.3.1 - Câu Hỏi về Giáo Pháp Tối Thượng (Milinda Vấn Đạo, Seṭṭhadhammapañha)"
   - slug: "sa276-kinh-nan-da-thuyet-phap"

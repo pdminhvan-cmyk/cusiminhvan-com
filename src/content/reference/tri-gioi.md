@@ -9,6 +9,12 @@ image: "/images/posts/tra-cuu-tri-gioi-hero-v1.webp"
 group: dai-thua
 summary: "Giữ giới trọn vẹn như giữ mạng sống; ba-la-mật thứ hai."
 posts:
+  - slug: "mil6-3-3-cau-hoi-ve-thien-hay-bat-thien-manh-hon"
+    title: "Mil 6.3.3 - Câu Hỏi về Thiện hay Bất Thiện Mạnh Hơn (Milinda Vấn Đạo, Kusalākusalabalavatarapañha)"
+  - slug: "mil6-1-8-cau-hoi-ve-gioi-hanh-toi"
+    title: "Mil 6.1.8 - Câu Hỏi về Giới Hạnh Tồi (Milinda Vấn Đạo, Dussīlapañha)"
+  - slug: "mil6-1-5b-nam-duc-tinh-cua-giao-phap-qua-nguoi-hoan-tuc"
+    title: "Mil 6.1.5 (Phần 2) - Năm Đức Tính của Giáo Pháp qua Người Hoàn Tục (Milinda Vấn Đạo, Hīnāyāvattanapañha)"
   - slug: "mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen"
     title: "Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền (Milinda Vấn Đạo, Mil 3.1.9-3.1.16)"
 related: []

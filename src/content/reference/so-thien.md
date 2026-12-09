@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-so-thien-hero-v1.webp"
 group: tu-tap
 summary: "Tầng thiền thứ nhất: ly dục, ly bất thiện pháp, có tầm có tứ, hỷ lạc do ly dục sanh thấm khắp thân."
-posts: []
+posts:
+  - slug: "mil6-3-2-cau-hoi-ve-viec-hanh-kho-hanh"
+    title: "Mil 6.3.2 - Câu Hỏi về Việc Hành Khổ Hạnh (Milinda Vấn Đạo, Dukkarakārikapañha)"
 related: []
 updated: 2026-11-27
 pali: "paṭhama jhāna"

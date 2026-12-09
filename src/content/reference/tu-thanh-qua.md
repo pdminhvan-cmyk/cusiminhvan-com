@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-tu-thanh-qua-hero-v1.webp"
 group: qua-vi
 summary: "Bốn quả Thánh: Dự lưu, Nhất lai, Bất lai, A-la-hán; phân biệt theo số kiết sử đã đoạn và số lần còn tái sanh."
 posts:
+  - slug: "mil6-2-2-cau-hoi-ve-nguoi-tai-gia-chung-a-la-han"
+    title: "Mil 6.2.2 - Câu Hỏi về Người Tại Gia Chứng A-la-hán (Milinda Vấn Đạo, Khīṇāsavabhāvapañha)"
+  - slug: "mil6-2-1-cau-hoi-ve-phap-khong-chuong-ngai"
+    title: "Mil 6.2.1 - Câu Hỏi về Pháp Không Chướng Ngại (Milinda Vấn Đạo, Nippapañcapañha)"
   - slug: "mil5-1-2-cau-hoi-ve-ban-the-toan-tri"
     title: "Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri của Đức Thế Tôn (Milinda Vấn Đạo, Sabbaññubhāvapañha)"
 related: []

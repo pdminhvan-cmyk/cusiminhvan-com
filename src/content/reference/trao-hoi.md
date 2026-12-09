@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-trao-hoi-hero-v1.webp"
 group: phien-nao
 summary: "Tâm xao động không yên (trạo cử) cùng sự day dứt, hối tiếc (hối quá); triền cái thứ tư. Lắng xuống nhờ tâm chỉ tịnh."
-posts: []
+posts:
+  - slug: "mil6-1-7-cau-hoi-ve-chuong-ngai-cua-su-chung-ngo"
+    title: "Mil 6.1.7 - Câu Hỏi về Chướng Ngại của Sự Chứng Ngộ (Milinda Vấn Đạo, Abhisamayantarāyakarapañha)"
 related: []
 updated: 2026-11-27
 pali: "uddhaccakukkucca"

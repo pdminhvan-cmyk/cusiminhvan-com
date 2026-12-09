@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tu-dai-hero-v1.webp"
 group: than-tam
 summary: "Bốn yếu tố lớn của sắc pháp: đất (cứng), nước (dính, lỏng), lửa (nóng), gió (chuyển động); quán trong và ngoài thân để thấy không phải của ta."
 posts:
+  - slug: "mil6-1-9-cau-hoi-ve-su-song-cua-nuoc"
+    title: "Mil 6.1.9 - Câu Hỏi về Việc Có Sinh Mạng và Sự Sống của Nước (Milinda Vấn Đạo, Udakasattajīvapañha)"
   - slug: "mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien"
     title: "Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện (Milinda Vấn Đạo, Akusalacchedanapañha)"
   - slug: "sa1249-kinh-chan-bo"

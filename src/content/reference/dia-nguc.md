@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-dia-nguc-hero-v1.webp"
 group: nghiep-coi
 summary: "Đọa xứ khổ nhất trong năm sanh thú, nơi chúng sanh thọ quả ác nghiệp của chính mình cho đến khi ác nghiệp ấy tiêu trừ."
 posts:
+  - slug: "mil6-3-4-cau-hoi-ve-viec-hoi-huong-den-quyen-thuoc-da-qua-vang"
+    title: "Mil 6.3.4 - Câu Hỏi về Việc Hồi Hướng đến Quyến Thuộc Đã Quá Vãng (Milinda Vấn Đạo, Pubbapetādisapañha)"
   - slug: "mil5-4-8-cau-hoi-ve-hoang-hau-amara"
     title: "Mil 5.4.8 - Câu Hỏi về Hoàng Hậu Amarā (Milinda Vấn Đạo, Amarādevīpañha)"
   - slug: "mil5-4-7-cau-hoi-ve-su-bang-nhau-cua-thien-va-bat-thien"

@@ -5,6 +5,10 @@ group: tu-tap
 aliases: ["khổ hạnh", "ép xác", "dukkarakārikā", "苦行"]
 summary: "Lối tu hành hạ thân xác (nhịn ăn, nín thở…) phổ biến ở Ấn Độ thời Đức Phật; Bồ-tát thực hành sáu năm rồi từ bỏ vì không đưa đến giác ngộ."
 posts:
+  - slug: "mil6-3-2-cau-hoi-ve-viec-hanh-kho-hanh"
+    title: "Mil 6.3.2 - Câu Hỏi về Việc Hành Khổ Hạnh (Milinda Vấn Đạo, Dukkarakārikapañha)"
+  - slug: "mil6-1-4-cau-hoi-ve-su-sai-trai-trong-duong-loi-thuc-hanh"
+    title: "Mil 6.1.4 - Câu Hỏi về Sự Sai Trái trong Đường Lối Thực Hành (Milinda Vấn Đạo, Paṭipadādosapañha)"
   - slug: "ma183-kinh-ma-ap-ma-ap-kinh"
     title: "MA183 - Kinh Mã Ấp II (Trung A-hàm 183)"
   - slug: "ma100-kinh-kho-am-kho-am-kinh"

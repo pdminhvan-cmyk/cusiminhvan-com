@@ -5,6 +5,8 @@ group: qua-vi
 aliases: ["Bất lai", "A-na-hàm", "anāgāmī", "Bất hoàn", "Bất hoàn"]
 summary: "Bậc Thánh thứ ba trong bốn quả: người đã đoạn năm hạ phần kiết sử, không còn trở lại cõi dục, hóa sinh ở cõi trên và nhập Niết-bàn tại đó. Hán phiên âm A-na-hàm."
 posts:
+  - slug: "mil6-2-1-cau-hoi-ve-phap-khong-chuong-ngai"
+    title: "Mil 6.2.1 - Câu Hỏi về Pháp Không Chướng Ngại (Milinda Vấn Đạo, Nippapañcapañha)"
   - slug: "ma162-kinh-phan-biet-luc-gioi-phan-biet-luc-gioi-kinh"
     title: "MA162 - Kinh Phân Biệt Lục Giới (Trung A-hàm 162)"
   - slug: "ma161-kinh-pham-ma-pham-ma-kinh"

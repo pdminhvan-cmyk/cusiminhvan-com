@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-vo-minh-hero-v1.webp"
 group: phien-nao
 summary: "Chi đầu của mười hai nhân duyên: không rõ biết bốn sự thật về khổ; vô minh duyên hành."
 posts:
+  - slug: "mil6-3-8-cau-hoi-ve-su-lanh-hoi-giao-phap"
+    title: "Mil 6.3.8 - Câu Hỏi về Sự Lãnh Hội Giáo Pháp (Milinda Vấn Đạo, Dhammābhisamayapañha)"
+  - slug: "mil6-2-3-cau-hoi-ve-su-that-niem-cua-vi-a-la-han"
+    title: "Mil 6.2.3 - Câu Hỏi về Sự Thất Niệm của Vị A-la-hán (Milinda Vấn Đạo, Khīṇāsavasatisammosapañha)"
   - slug: "mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian"
     title: "Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian (Milinda Vấn Đạo, Mil 3.3.1-3.3.7)"
 related: []

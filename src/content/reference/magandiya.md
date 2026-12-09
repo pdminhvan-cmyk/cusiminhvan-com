@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Māgaṇḍiya", "Magandiya", "Ma-kiền-đề", "Tu-nhàn-đề", "鬚閑提"]
 summary: "Du sĩ ngoại đạo gọi Đức Phật là 'kẻ phá hoại sự sống' (bhūnahu); sau khi nghe Phật giảng MN75 thì xin xuất gia và chứng quả A-la-hán."
 posts:
+  - slug: "mil6-3-9-cau-hoi-ve-tinh-chat-khong-bi-xen-lan-kho-cua-niet-ban"
+    title: "Mil 6.3.9 - Câu Hỏi về Tính Chất Không Bị Xen Lẫn Khổ của Niết Bàn (Milinda Vấn Đạo, Ekantasukhanibbānapañha)"
   - slug: "ma153-kinh-man-nhan-de-man-nhan-de-kinh"
     title: "MA153 — Kinh Man-nhàn-đề"
   - slug: "mn75-kinh-magandiya-magandiya"

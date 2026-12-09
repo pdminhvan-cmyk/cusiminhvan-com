@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-trung-dao-hero-v2.webp"
 group: nen-tang
 summary: "Con đường giữa, xa lìa hai cực đoan đắm dục và khổ hạnh; về kiến giải thì xa lìa có và không."
 posts:
+  - slug: "mil6-1-4-cau-hoi-ve-su-sai-trai-trong-duong-loi-thuc-hanh"
+    title: "Mil 6.1.4 - Câu Hỏi về Sự Sai Trái trong Đường Lối Thực Hành (Milinda Vấn Đạo, Paṭipadādosapañha)"
   - slug: "sn12-15-kinh-ca-chien-dien"
     title: "SN12.15 - Kinh Ca-chiên-diên (Kaccānagotta, tương đương SA301)"
   - slug: "ma204-kinh-la-ma-la-ma-kinh"

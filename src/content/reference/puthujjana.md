@@ -4,6 +4,8 @@ type: thuat-ngu
 group: qua-vi
 summary: "Kẻ phàm phu chưa được nghe/hành pháp bậc Thánh; còn nghĩ tưởng và hoan hỷ với đối tượng."
 posts:
+  - slug: "mil6-1-6-cau-hoi-ve-su-nhan-biet-cam-tho-cua-vi-a-la-han"
+    title: "Mil 6.1.6 - Câu Hỏi về Sự Nhận Biết Cảm Thọ của Vị A-la-hán (Milinda Vấn Đạo, Arahantavedanāvediyanapañha)"
   - slug: "ma181-kinh-da-gioi-da-gioi-kinh"
     title: "MA181 - Kinh Đa Giới"
   - slug: "ma9-kinh-that-xa-that-xa-kinh"

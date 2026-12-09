@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tam-hoc-hero-v1.webp"
 group: tu-tap
 summary: "Ba học pháp: tăng thượng giới học, tăng thượng định học, tăng thượng tuệ học."
 posts:
+  - slug: "mil6-2-8-cau-hoi-ve-su-quy-dinh-dieu-hoc"
+    title: "Mil 6.2.8 - Câu Hỏi về Sự Quy Định Điều Học (Milinda Vấn Đạo, Anavasesasikkhāpadapañha)"
   - slug: "mil6-1-1-cau-hoi-ve-viec-hai-duc-phat-khong-cung-xuat-hien"
     title: "Mil 6.1.1 - Câu Hỏi về Việc Hai Đức Phật Không Cùng Xuất Hiện (Milinda Vấn Đạo, Dvinnaṁbuddhānaṁanuppajjamānapañha)"
   - slug: "mil5-2-6-cau-hoi-ve-toi-cua-nguoi-khong-biet"

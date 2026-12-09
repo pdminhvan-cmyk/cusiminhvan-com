@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-xa-loi-hero-v1.webp"
 group: tang-doan
 summary: "Phần di cốt còn lại sau lễ trà-tỳ của Đức Phật hay bậc thánh, được tôn thờ trong tháp để nhớ đến người đã giác ngộ."
 posts:
+  - slug: "mil6-3-7-cau-hoi-ve-dieu-ky-dieu-o-bao-thap"
+    title: "Mil 6.3.7 - Câu Hỏi về Điều Kỳ Diệu ở Bảo Tháp (Milinda Vấn Đạo, Cetiyapāṭihāriyapañha)"
   - slug: "mil5-3-7-cau-hoi-ve-cung-duong-duc-phat"
     title: "Mil 5.3.7 - Câu Hỏi về Sự Cúng Dường Đức Phật (Milinda Vấn Đạo, Buddhapūjanapañha)"
   - slug: "mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong"

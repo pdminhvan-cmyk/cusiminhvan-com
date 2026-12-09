@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-chanh-phap-hero-v1.webp"
 group: nen-tang
 summary: "Giáo pháp chân chánh của Đức Phật (saddhamma); kinh nói Chánh pháp còn hay mất là do bốn chúng có kính trọng Phật, Pháp, Tăng, học giới và thiền định."
 posts:
+  - slug: "mil6-1-5a-cau-hoi-ve-viec-tro-lai-doi-song-tai-gia"
+    title: "Mil 6.1.5 (Phần 1) - Câu Hỏi về Việc Trở Lại Đời Sống Tại Gia (Milinda Vấn Đạo, Hīnāyāvattanapañha)"
   - slug: "mil5-3-2-cau-hoi-ve-loi-ich-cho-tat-ca-chung-sanh"
     title: "Mil 5.3.2 - Câu Hỏi về Sự Ban Phát Điều Lợi Ích đến Tất Cả Chúng Sanh (Milinda Vấn Đạo, Sabbasattahitapharaṇapañha)"
   - slug: "mil5-2-1-cau-hoi-ve-cac-dieu-hoc-nho-nhat-va-tieu-tiet"

@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-sac-phap-28-hero-v1.webp"
 group: than-tam
 summary: "Pháp chân đế thứ ba của Vi Diệu Pháp: 28 sắc, gồm 4 đại hiển và 24 sắc y sinh, chia 18 sắc thành tựu và 10 sắc phi thành tựu."
-posts: []
+posts:
+  - slug: "mil6-1-9-cau-hoi-ve-su-song-cua-nuoc"
+    title: "Mil 6.1.9 - Câu Hỏi về Việc Có Sinh Mạng và Sự Sống của Nước (Milinda Vấn Đạo, Udakasattajīvapañha)"
 related: []
 updated: 2026-11-27
 pali: "rūpa"

@@ -8,7 +8,11 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-nga-quy-hero-v1.webp"
 group: nghiep-coi
 summary: "Đọa xứ của loài quỷ đói, chịu nhiều khổ; theo AN 10.177, đây là chỗ duy nhất người chết hưởng được vật cúng thân quyến hồi hướng."
-posts: []
+posts:
+  - slug: "mil6-3-6a-cau-hoi-ve-viec-chet-khong-dung-thoi"
+    title: "Mil 6.3.6 (Phần 1) - Câu Hỏi về Việc Chết Không Đúng Thời (Milinda Vấn Đạo, Akālamaraṇapañha)"
+  - slug: "mil6-3-4-cau-hoi-ve-viec-hoi-huong-den-quyen-thuoc-da-qua-vang"
+    title: "Mil 6.3.4 - Câu Hỏi về Việc Hồi Hướng đến Quyến Thuộc Đã Quá Vãng (Milinda Vấn Đạo, Pubbapetādisapañha)"
 related: []
 updated: 2026-11-27
 pali: "peta"

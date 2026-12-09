@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tung-kinh-hero-v1.webp"
 group: tu-tap
 summary: "Đọc tụng lời Phật dạy như đã được nghe, đã học thuộc; theo kinh, tụng mà hiểu nghĩa, hiểu pháp thì tâm hoan hỷ, được định và có thể giải thoát."
-posts: []
+posts:
+  - slug: "mil6-2-1-cau-hoi-ve-phap-khong-chuong-ngai"
+    title: "Mil 6.2.1 - Câu Hỏi về Pháp Không Chướng Ngại (Milinda Vấn Đạo, Nippapañcapañha)"
 related: []
 updated: 2026-11-27
 pali: "sajjhāya"

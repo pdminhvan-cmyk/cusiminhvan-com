@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Nimi", "Nemi", "Vua Ni-di"]
 summary: "Vị vua cuối cùng và đức hạnh nhất trong dòng vua Maghadeva ở Videha; được Thiên chủ Sakka mời lên cõi trời Ba mươi ba nhưng chọn trở về Mithila giữ Bố-tát. Theo Chú giải, chính là Bồ-tát tái sinh để nối lại dòng dõi sắp đứt."
 posts:
+  - slug: "mil6-3-3-cau-hoi-ve-thien-hay-bat-thien-manh-hon"
+    title: "Mil 6.3.3 - Câu Hỏi về Thiện hay Bất Thiện Mạnh Hơn (Milinda Vấn Đạo, Kusalākusalabalavatarapañha)"
   - slug: "mil5-1-4-cau-hoi-ve-dong-dat"
     title: "Mil 5.1.4 - Câu Hỏi về Hiện Tượng Động Đất (Milinda Vấn Đạo, Pathavicalanapañha)"
   - slug: "ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh"

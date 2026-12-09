@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-nam-trien-cai-hero-v1.webp"
 group: phien-nao
 summary: "Năm thứ che lấp tâm, làm trí tuệ yếu và định không thành: dục tham, sân, hôn trầm thụy miên, trạo hối, nghi."
 posts:
+  - slug: "mil6-2-10-cau-hoi-thu-nhi-ve-su-chieu-sang-cua-mat-troi"
+    title: "Mil 6.2.10 - Câu Hỏi Thứ Nhì về Sự Chiếu Sáng của Mặt Trời (Milinda Vấn Đạo, Kaṭhinatapanapañha)"
   - slug: "sa803-kinh-an-na-ban-na-niem"
     title: "SA803 - Kinh An-na-ban-na Niệm"
   - slug: "ma144-kinh-toan-so-muc-kien-lien-toan-so-muc-kien-lien-kinh"

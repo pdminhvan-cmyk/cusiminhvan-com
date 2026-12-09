@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tho-vedana-hero-v1.webp"
 group: than-tam
 summary: "Cảm giác đi kèm mọi kinh nghiệm: lạc, khổ, hoặc không khổ không lạc; uẩn thứ hai trong năm uẩn và lãnh vực thứ hai của bốn niệm xứ."
 posts:
+  - slug: "mil6-1-6-cau-hoi-ve-su-nhan-biet-cam-tho-cua-vi-a-la-han"
+    title: "Mil 6.1.6 - Câu Hỏi về Sự Nhận Biết Cảm Thọ của Vị A-la-hán (Milinda Vấn Đạo, Arahantavedanāvediyanapañha)"
   - slug: "mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien"
     title: "Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện (Milinda Vấn Đạo, Akusalacchedanapañha)"
   - slug: "mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong"

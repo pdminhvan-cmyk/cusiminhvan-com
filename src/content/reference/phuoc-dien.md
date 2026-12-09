@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-phuoc-dien-hero-v1.webp"
 group: nen-tang
 summary: "Ruộng phước: người hay chỗ mà sự cúng dường, bố thí vào đó sanh nhiều quả lành; nổi bật nhất là Tăng già."
 posts:
+  - slug: "mil6-1-8-cau-hoi-ve-gioi-hanh-toi"
+    title: "Mil 6.1.8 - Câu Hỏi về Giới Hạnh Tồi (Milinda Vấn Đạo, Dussīlapañha)"
   - slug: "mil6-1-2-cau-hoi-ve-tam-vai-cua-ba-gotami"
     title: "Mil 6.1.2 - Câu Hỏi về Tấm Vải của Bà Gotamī (Milinda Vấn Đạo, Gotamivatthadānapañha)"
   - slug: "mil5-3-6-cau-hoi-ve-qua-bau-lon-cua-mon-thi-thuc"

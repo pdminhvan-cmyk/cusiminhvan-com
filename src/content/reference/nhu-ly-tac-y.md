@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-nhu-ly-tac-y-hero-v1.webp"
 group: tu-tap
 summary: "Chú tâm và suy xét sự việc đúng cách, đúng nguồn gốc của nó; là điều kiện để lậu hoặc, triền cái không khởi và các giác chi phát triển."
 posts:
+  - slug: "mil6-3-12-cau-hoi-ve-noi-chua-dung-niet-ban"
+    title: "Mil 6.3.12 - Câu Hỏi về Nơi Chứa Đựng Niết Bàn (Milinda Vấn Đạo, Nibbānasannihitapañha)"
   - slug: "mil5-3-11-cau-hoi-ve-khong-ham-hai-va-tran-ap"
     title: "Mil 5.3.11 - Câu Hỏi về Sự Không Hãm Hại và Sự Trấn Áp (Milinda Vấn Đạo, Ahiṁsāniggahapañha)"
   - slug: "mil4-mo-dau-cac-cau-hoi-doi-choi"

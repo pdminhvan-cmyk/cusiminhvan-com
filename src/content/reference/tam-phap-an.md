@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tam-phap-an-hero-v1.webp"
 group: nen-tang
 summary: "Ba dấu ấn của Chánh pháp theo truyền thống Hán tạng: các hành vô thường, các pháp vô ngã, Niết-bàn tịch diệt; kinh Pāḷi nói ba pháp vô thường, khổ, vô ngã."
-posts: []
+posts:
+  - slug: "mil6-2-4-cau-hoi-ve-vat-khong-co-o-the-gian"
+    title: "Mil 6.2.4 - Câu Hỏi về Vật Thể Không Có ở Thế Gian (Milinda Vấn Đạo, Lokenatthibhāvapañha)"
 related: []
 updated: 2026-11-27
 pali: ""

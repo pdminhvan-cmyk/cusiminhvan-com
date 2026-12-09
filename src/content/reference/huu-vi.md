@@ -8,7 +8,11 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-huu-vi-hero-v1.webp"
 group: nen-tang
 summary: "Các pháp do nhân duyên hợp lại mà thành, có sanh, có diệt, có biến đổi khi đang còn; gồm toàn bộ thân tâm và thế giới, đối lại với vô vi."
-posts: []
+posts:
+  - slug: "mil6-2-5-cau-hoi-ve-vat-khong-sanh-ra-do-nghiep"
+    title: "Mil 6.2.5 - Câu Hỏi về Vật Không Sanh Ra do Nghiệp (Milinda Vấn Đạo, Akammajādipañha)"
+  - slug: "mil6-2-4-cau-hoi-ve-vat-khong-co-o-the-gian"
+    title: "Mil 6.2.4 - Câu Hỏi về Vật Thể Không Có ở Thế Gian (Milinda Vấn Đạo, Lokenatthibhāvapañha)"
 related: []
 updated: 2026-11-27
 pali: "saṅkhata"

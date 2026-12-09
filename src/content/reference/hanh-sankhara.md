@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-hanh-sankhara-hero-v1.webp"
 group: than-tam
 summary: "Chi thứ hai của mười hai nhân duyên: thân hành, khẩu hành, ý hành; cũng là uẩn thứ tư trong năm uẩn."
-posts: []
+posts:
+  - slug: "mil6-3-11-cau-hoi-ve-su-chung-ngo-niet-ban"
+    title: "Mil 6.3.11 - Câu Hỏi về Sự Chứng Ngộ Niết Bàn (Milinda Vấn Đạo, Nibbānasacchikaraṇapañha)"
 related: []
 updated: 2026-11-27
 pali: "saṅkhāra"

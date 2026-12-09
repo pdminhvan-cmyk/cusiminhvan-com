@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-hon-tram-thuy-mien-hero-v1.webp"
 group: phien-nao
 summary: "Tâm uể oải, nặng nề và cơn buồn ngủ xâm chiếm khi tu tập; triền cái thứ ba. Đối trị bằng tinh tấn, quang tưởng, tỉnh giác."
-posts: []
+posts:
+  - slug: "mil6-3-5-cau-hoi-ve-giac-mo"
+    title: "Mil 6.3.5 - Câu Hỏi về Giấc Mơ (Milinda Vấn Đạo, Supinapañha)"
 related: []
 updated: 2026-11-27
 pali: "thīnamiddha"

@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-than-niem-xu-hero-v1.webp"
 group: tu-tap
 summary: "Niệm xứ thứ nhất: sống quán thân trên thân, từ hơi thở, oai nghi, tỉnh giác đến quán bất tịnh, tứ đại và tử thi."
-posts: []
+posts:
+  - slug: "mil6-1-5a-cau-hoi-ve-viec-tro-lai-doi-song-tai-gia"
+    title: "Mil 6.1.5 (Phần 1) - Câu Hỏi về Việc Trở Lại Đời Sống Tại Gia (Milinda Vấn Đạo, Hīnāyāvattanapañha)"
 related: []
 updated: 2026-11-27
 pali: "kāyānupassanā"

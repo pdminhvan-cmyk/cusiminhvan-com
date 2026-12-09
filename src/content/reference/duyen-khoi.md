@@ -5,6 +5,8 @@ image: "/images/posts/tra-cuu-duyen-khoi-hero-v2.webp"
 group: nen-tang
 summary: "Nguyên lý mọi sự vật phát sinh do các điều kiện (nhân duyên) tương tác; cái này có nên cái kia có."
 posts:
+  - slug: "mil6-1-7-cau-hoi-ve-chuong-ngai-cua-su-chung-ngo"
+    title: "Mil 6.1.7 - Câu Hỏi về Chướng Ngại của Sự Chứng Ngộ (Milinda Vấn Đạo, Abhisamayantarāyakarapañha)"
   - slug: "mil3-4-pham-niet-ban"
     title: "Mil 3.4 - Phẩm Niết Bàn (Milinda Vấn Đạo, Nibbānavagga)"
   - slug: "mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian"

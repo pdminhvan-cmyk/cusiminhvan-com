@@ -5,6 +5,8 @@ group: than-tam
 aliases: ["papañca", "hý luận", "vọng tưởng hý luận", "papañcārāma"]
 summary: "Sự khuếch tán của tâm thành vọng tưởng, tranh biện; gốc từ ái, mạn và tà kiến."
 posts:
+  - slug: "mil6-2-1-cau-hoi-ve-phap-khong-chuong-ngai"
+    title: "Mil 6.2.1 - Câu Hỏi về Pháp Không Chướng Ngại (Milinda Vấn Đạo, Nippapañcapañha)"
   - slug: "sa962-kinh-kien"
     title: "SA962 - Kinh Kiến"
   - slug: "ma103-kinh-su-tu-hong-su-tu-hong-kinh"

@@ -4,6 +4,8 @@ type: thuat-ngu
 group: qua-vi
 summary: "Pháp vượt trên người thường: thiền chứng, tri kiến thù thắng xứng đáng bậc Thánh."
 posts:
+  - slug: "mil6-1-4-cau-hoi-ve-su-sai-trai-trong-duong-loi-thuc-hanh"
+    title: "Mil 6.1.4 - Câu Hỏi về Sự Sai Trái trong Đường Lối Thực Hành (Milinda Vấn Đạo, Paṭipadādosapañha)"
   - slug: "ma26-kinh-cu-ni-su-cu-ni-su-kinh"
     title: "MA26 - Kinh Cù-ni-sư"
   - slug: "khai-luan-xuat-gia-den-thanh-dao"

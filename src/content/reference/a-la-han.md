@@ -4,6 +4,18 @@ type: thuat-ngu
 group: qua-vi
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "mil6-3-7-cau-hoi-ve-dieu-ky-dieu-o-bao-thap"
+    title: "Mil 6.3.7 - Câu Hỏi về Điều Kỳ Diệu ở Bảo Tháp (Milinda Vấn Đạo, Cetiyapāṭihāriyapañha)"
+  - slug: "mil6-2-3-cau-hoi-ve-su-that-niem-cua-vi-a-la-han"
+    title: "Mil 6.2.3 - Câu Hỏi về Sự Thất Niệm của Vị A-la-hán (Milinda Vấn Đạo, Khīṇāsavasatisammosapañha)"
+  - slug: "mil6-2-2-cau-hoi-ve-nguoi-tai-gia-chung-a-la-han"
+    title: "Mil 6.2.2 - Câu Hỏi về Người Tại Gia Chứng A-la-hán (Milinda Vấn Đạo, Khīṇāsavabhāvapañha)"
+  - slug: "mil6-2-1-cau-hoi-ve-phap-khong-chuong-ngai"
+    title: "Mil 6.2.1 - Câu Hỏi về Pháp Không Chướng Ngại (Milinda Vấn Đạo, Nippapañcapañha)"
+  - slug: "mil6-1-6-cau-hoi-ve-su-nhan-biet-cam-tho-cua-vi-a-la-han"
+    title: "Mil 6.1.6 - Câu Hỏi về Sự Nhận Biết Cảm Thọ của Vị A-la-hán (Milinda Vấn Đạo, Arahantavedanāvediyanapañha)"
+  - slug: "mil6-1-5b-nam-duc-tinh-cua-giao-phap-qua-nguoi-hoan-tuc"
+    title: "Mil 6.1.5 (Phần 2) - Năm Đức Tính của Giáo Pháp qua Người Hoàn Tục (Milinda Vấn Đạo, Hīnāyāvattanapañha)"
   - slug: "mil5-5-6-cau-hoi-ve-chaddanta-va-jotipala"
     title: "Mil 5.5.6 - Câu Hỏi về Chaddanta và Jotipāla (Milinda Vấn Đạo, Chaddantajotipālārabbhapañha)"
   - slug: "mil5-4-9-cau-hoi-ve-su-khong-so-hai-cua-bac-lau-tan"

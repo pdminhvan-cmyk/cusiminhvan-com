@@ -5,6 +5,10 @@ group: tang-doan
 aliases: ["hīnāyāvatta", "từ bỏ học tập", "trở về đời sống thấp kém"]
 summary: "Việc một vị xuất gia từ bỏ học giới, trở lại đời sống tại gia; trong MN67 là hậu quả của bốn điều đáng sợ hãi."
 posts:
+  - slug: "mil6-1-5b-nam-duc-tinh-cua-giao-phap-qua-nguoi-hoan-tuc"
+    title: "Mil 6.1.5 (Phần 2) - Năm Đức Tính của Giáo Pháp qua Người Hoàn Tục (Milinda Vấn Đạo, Hīnāyāvattanapañha)"
+  - slug: "mil6-1-5a-cau-hoi-ve-viec-tro-lai-doi-song-tai-gia"
+    title: "Mil 6.1.5 (Phần 1) - Câu Hỏi về Việc Trở Lại Đời Sống Tại Gia (Milinda Vấn Đạo, Hīnāyāvattanapañha)"
   - slug: "ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh"
     title: "MA132 - Kinh Lại-tra-hòa-la"
   - slug: "mn67-kinh-catuma-catuma"
