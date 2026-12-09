@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tam-quy-y-hero-v1.webp"
 group: tu-tap
 summary: "Quy y Phật, quy y Pháp, quy y Tăng: bước đầu tiên làm người Phật tử."
-posts: []
+posts:
+  - slug: "mil8-doan-ket"
+    title: "Mil 8 - Đoạn Kết (Milinda Vấn Đạo, Nigamana)"
 related: []
 updated: 2026-11-27
 pali: "tisaraṇa"

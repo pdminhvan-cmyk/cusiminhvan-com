@@ -4,6 +4,8 @@ type: dia-danh
 aliases: ["Sāgala", "Sagala", "Sāgalā", "Sāgala nagara", "Sialkot"]
 summary: "Thành phố của vua Milinda, trung tâm thương mại của người Yonaka (Hy Lạp), nơi diễn ra các cuộc đối đáp trong Milinda Vấn Đạo. Thường được xác định là Sialkot ngày nay (Punjab, Pakistan)."
 posts:
+  - slug: "mil8-doan-ket"
+    title: "Mil 8 - Đoạn Kết (Milinda Vấn Đạo, Nigamana)"
   - slug: "mil7-8-pham-chum-nuoc"
     title: "Mil 7.8 - Phẩm Chum Nước (Milinda Vấn Đạo, Kumbhavagga)"
   - slug: "mil7-7-pham-nhen"

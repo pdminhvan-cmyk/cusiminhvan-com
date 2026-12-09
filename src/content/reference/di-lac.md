@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-di-lac-hero-v1.webp"
 group: dai-thua
 summary: "Vị Phật sẽ ra đời trong tương lai (Pali Metteyya, Sanskrit Maitreya); Đại Thừa gọi là Bồ-tát Di-lặc, đang ở cung trời Đâu-suất."
 posts:
+  - slug: "mil8-doan-ket"
+    title: "Mil 8 - Đoạn Kết (Milinda Vấn Đạo, Nigamana)"
   - slug: "mil5-2-7-cau-hoi-ve-viec-quan-tri-hoi-chung-ty-khuu"
     title: "Mil 5.2.7 - Câu Hỏi về Việc Quản Trị Hội Chúng Tỳ Khưu (Milinda Vấn Đạo, Bhikkhusaṅghapariharaṇapañha)"
 related: []

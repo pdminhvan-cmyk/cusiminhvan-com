@@ -4,6 +4,8 @@ type: thuat-ngu
 group: qua-vi
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "mil8-doan-ket"
+    title: "Mil 8 - Đoạn Kết (Milinda Vấn Đạo, Nigamana)"
   - slug: "mil7-8-pham-chum-nuoc"
     title: "Mil 7.8 - Phẩm Chum Nước (Milinda Vấn Đạo, Kumbhavagga)"
   - slug: "mil7-4-pham-dat"
