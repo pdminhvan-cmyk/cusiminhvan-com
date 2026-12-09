@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-ngu-uan-hero-v2.webp"
 group: than-tam
 summary: "Năm nhóm làm nên một con người: sắc, thọ, tưởng, hành, thức. Khi bị chấp thủ thì gọi là năm thủ uẩn, và đó là khổ."
 posts:
+  - slug: "pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-2"
+    title: "Pe 1 (phần 2) - Tướng trạng của Khổ và các Kinh không phổ biến (Tam Tạng Chỉ Nam)"
   - slug: "ne20-su-phoi-hop-cach-truyen-dat-bang-su-chi-bao"
     title: "Ne 20 - Sự Phối Hợp Cách Truyền Đạt Bằng Sự Chỉ Bảo (Cẩm Nang Học Phật)"
   - slug: "ne15-cach-truyen-dat-bang-su-liet-ke"

@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-san-hero-v1.webp"
 group: phien-nao
 summary: "Kiết sử thứ năm trong năm hạ phần kiết sử: lòng sân hận, ác ý đối với chúng sanh; Nhất lai làm mỏng, Bất lai đoạn tận."
 posts:
+  - slug: "pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-3"
+    title: "Pe 1 (phần 3) - Các Kinh có tính chất phổ biến và bảy loại khổ (Tam Tạng Chỉ Nam)"
+  - slug: "pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-1"
+    title: "Pe 1 (phần 1) - Hai nhân duyên sanh chánh kiến và khung tìm hiểu kinh (Tam Tạng Chỉ Nam)"
   - slug: "ne1-2-cam-nang-hoc-phat-phan-tong-hop-va-tom-luoc"
     title: "Ne 1-2 - Phần Tổng Hợp và Phần Tóm Lược (Cẩm Nang Học Phật)"
   - slug: "nidd1-15-dien-giai-kinh-ue-hanh-cua-ban-than"

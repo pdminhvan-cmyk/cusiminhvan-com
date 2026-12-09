@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-niet-ban-hero-v2.webp"
 group: nen-tang
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
+  - slug: "pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-2"
+    title: "Pe 1 (phần 2) - Tướng trạng của Khổ và các Kinh không phổ biến (Tam Tạng Chỉ Nam)"
   - slug: "ne37-su-hinh-thanh-giao-phap-phan-3"
     title: "Ne 37 - Sự Hình Thành Giáo Pháp, phần 3 (Cẩm Nang Học Phật)"
   - slug: "ne37-su-hinh-thanh-giao-phap-phan-2"

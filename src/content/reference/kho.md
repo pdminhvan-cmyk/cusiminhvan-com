@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-kho-hero-v2.webp"
 group: nen-tang
 summary: "Sự bất toại, không vừa ý của đời sống có chấp thủ; Thánh đế thứ nhất trong Tứ Diệu Đế."
 posts:
+  - slug: "pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-3"
+    title: "Pe 1 (phần 3) - Các Kinh có tính chất phổ biến và bảy loại khổ (Tam Tạng Chỉ Nam)"
+  - slug: "pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-2"
+    title: "Pe 1 (phần 2) - Tướng trạng của Khổ và các Kinh không phổ biến (Tam Tạng Chỉ Nam)"
   - slug: "ne5-cach-truyen-dat-bang-su-tim-hieu-phan-1"
     title: "Ne 5 - Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 1 (Cẩm Nang Học Phật)"
   - slug: "nidd2-8-dien-giai-cau-hoi-cua-mettagu"

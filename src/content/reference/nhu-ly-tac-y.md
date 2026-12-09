@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-nhu-ly-tac-y-hero-v1.webp"
 group: tu-tap
 summary: "Chú tâm và suy xét sự việc đúng cách, đúng nguồn gốc của nó; là điều kiện để lậu hoặc, triền cái không khởi và các giác chi phát triển."
 posts:
+  - slug: "pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-1"
+    title: "Pe 1 (phần 1) - Hai nhân duyên sanh chánh kiến và khung tìm hiểu kinh (Tam Tạng Chỉ Nam)"
   - slug: "mil7-3-pham-bien-ca"
     title: "Mil 7.3 - Phẩm Biển Cả (Milinda Vấn Đạo, Samuddavagga)"
   - slug: "mil6-3-12-cau-hoi-ve-noi-chua-dung-niet-ban"

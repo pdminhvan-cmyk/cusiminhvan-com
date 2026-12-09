@@ -5,6 +5,8 @@ group: qua-vi
 aliases: ["Nhất lai", "Tư-đà-hàm", "sakadāgāmī", "Nhất hoàn"]
 summary: "Bậc Thánh thứ hai trong bốn quả: người chỉ còn trở lại cõi dục một lần nữa rồi chấm dứt khổ. Hán phiên âm Tư-đà-hàm, dịch nghĩa Nhất lai."
 posts:
+  - slug: "pe2-su-hinh-thanh-giao-ly-phan-1"
+    title: "Pe 2 (phần 1) - Kinh liên quan đến phiền não, huân tập, thấu triệt, Vô Học (Tam Tạng Chỉ Nam)"
   - slug: "mil6-4-1d-cu-dan-thanh-pho-giao-phap"
     title: "Mil 6.4.1 (Phần 4) - Cư Dân Thành Phố Giáo Pháp (Milinda Vấn Đạo, Anumānapañha)"
   - slug: "mil6-4-1b-cac-cua-tiem-hoa-huong-qua-va-thuoc"
