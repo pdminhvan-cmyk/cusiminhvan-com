@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Chết Không Đúng Thời (Phần 1)* (<span class="pali">Akālamaraṇa&shy;pañha</span>). Vua hỏi có phải mọi người đều chết đúng thời. Nagasena: có chết đúng thời, có chết không đúng thời, như trái chín rụng và trái non rụng. Ngài kể bảy hạng chết khi tuổi thọ còn, tám nguyên nhân tử vong, và nói ai từng giết người bằng đói, khát, rắn, độc, lửa, nước, gươm thì nhiều đời chết theo cách ấy.
 
-> 🔗 **Liên hệ trên site:** Bài trước: [Mil 6.3.5 - Câu Hỏi về Giấc Mơ](/blog/mil6-3-5-cau-hoi-ve-giac-mo/); bài kế: Mil 6.3.6 (Phần 2) - Ví Dụ về Cái Chết Không Đúng Thời.
+> 🔗 **Liên hệ trên site:** Bài trước: [Mil 6.3.5 - Câu Hỏi về Giấc Mơ](/blog/mil6-3-5-cau-hoi-ve-giac-mo/); bài kế: [Mil 6.3.6 (Phần 2) - Ví Dụ về Cái Chết Không Đúng Thời](/blog/mil6-3-6b-vi-du-ve-cai-chet-khong-dung-thoi/).
 
 ## Mục lục Milinda Vấn Đạo trên site
 
