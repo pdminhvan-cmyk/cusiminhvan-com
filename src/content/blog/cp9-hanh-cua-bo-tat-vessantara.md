@@ -144,6 +144,7 @@ Toàn bộ chương, Pāḷi và bản Việt:
 ## Đối chiếu các tạng
 
 - **Milinda Vấn Đạo:** [Mil 5.1.4 - Câu Hỏi về Hiện Tượng Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/): đất rung bảy lần khi vua Vessantara đại thí, ngoài tám nhân động đất (cùng sự tích).
+- **Milinda Vấn Đạo:** [Mil 6.3.1 (Phần 2) - Bố Thí Vượt Trội của Vessantara](/blog/mil6-3-1b-bo-thi-vuot-troi-cua-vessantara/): Nagasena dẫn kệ "Cả hai người con không có bị ta ghét bỏ" để giải thích vì sao Vessantara cho đi vợ con (dẫn kinh).
 
 ## Tra cứu trong bài
 

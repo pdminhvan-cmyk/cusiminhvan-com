@@ -514,6 +514,7 @@ Theo danh mục tương đương của SuttaCentral, MN36 **không có một b�
 Phần **đối thoại riêng của MN36** (luận điểm tu thân – tu tâm của Saccaka ở §4–9, định nghĩa "si ám" ở §47, và bài kệ tán thán sáu tôn sư ngoại đạo ở §48) là nét riêng, không thấy trong các kinh trên. Bản tóm lược tiếng Anh của Bhikkhu Bodhi xếp MN36 cùng cụm với MN85 và MN100 (cũng chứa đoạn tự thuật khổ hạnh) — **chưa đối chiếu** chi tiết trong bài này.
 - **Milinda Vấn Đạo:** [Mil 5.5.11 - Câu Hỏi về Trạng Thái Không Có Thầy của Vị Thầy](/blog/mil5-5-11-cau-hoi-ve-vi-thay-khong-co-thay/): Āḷāra Kālāma và Uddaka Rāmaputta được kể trong năm vị thầy của Bồ Tát trước khi giác ngộ (cùng nhân vật).
 - **Milinda Vấn Đạo:** [Mil 6.1.4 - Câu Hỏi về Sự Sai Trái trong Đường Lối Thực Hành](/blog/mil6-1-4-cau-hoi-ve-su-sai-trai-trong-duong-loi-thuc-hanh/): Bồ Tát bỏ lối nhịn ăn nhưng vẫn dạy đệ tử tinh tấn; Nagasena: lỗi ở việc ngưng vật thực, không ở sự nỗ lực (cùng sự kiện).
+- **Milinda Vấn Đạo:** [Mil 6.3.2 - Câu Hỏi về Việc Hành Khổ Hạnh](/blog/mil6-3-2-cau-hoi-ve-viec-hanh-kho-hanh/): vì sao chỉ Bồ Tát Gotama hành khổ hạnh; thân kiệt quệ khiến tâm không định, Ngài nhớ lại thiền dưới cây mận đỏ (cùng sự kiện).
 
 ## Tra cứu trong bài
 

@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Chiếu Sáng của Mặt Trời* (<span class="pali">Sūriya&shy;tapana&shy;pañha</span>). Câu hỏi thứ chín Phẩm Không Chướng Ngại: mặt trời luôn chiếu gắt, sao có lúc yếu ớt? Nagasena: mặt trời có bốn bệnh là mây, sương mù, mưa và Rāhu; bị một trong bốn thứ ấy quấy nhiễu thì chiếu yếu. Vua thấy: đến mặt trời còn có bệnh, huống gì chúng sanh.
 
-> 🔗 **Liên hệ trên site:** Bài trước: [Mil 6.2.8](/blog/mil6-2-8-cau-hoi-ve-su-quy-dinh-dieu-hoc/); bài kế: Mil 6.2.10 - Câu Hỏi Thứ Nhì về Sự Chiếu Sáng của Mặt Trời.
+> 🔗 **Liên hệ trên site:** Bài trước: [Mil 6.2.8](/blog/mil6-2-8-cau-hoi-ve-su-quy-dinh-dieu-hoc/); bài kế: [Mil 6.2.10 - Câu Hỏi Thứ Nhì về Sự Chiếu Sáng của Mặt Trời](/blog/mil6-2-10-cau-hoi-thu-nhi-ve-su-chieu-sang-cua-mat-troi/).
 
 ## Mục lục Milinda Vấn Đạo trên site
 

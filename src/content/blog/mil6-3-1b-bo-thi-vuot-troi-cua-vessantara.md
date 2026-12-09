@@ -1,0 +1,126 @@
+---
+title: "Mil 6.3.1 (Phần 2) - Bố Thí Vượt Trội của Vessantara (Milinda Vấn Đạo, Vessantarapañha)"
+seoTitle: "Mil 6.3.1 (2) - Vì sao Vessantara cho đi vợ con?"
+description: "Milinda Vấn Đạo 6.3.1 phần 2: bố thí vượt trội bị chê hay được khen? Vessantara cho đi vợ con vì Trí Toàn Tri, không vì ghét bỏ, và biết ông nội sẽ chuộc."
+pubDate: 2028-06-29T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","vessantara","bo-thi","ba-la-mat"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Vessantaravagga, Vessantarapañha"
+heroImage: "/images/posts/mil6-3-1b-bo-thi-vuot-troi-cua-vessantara-hero-v1.webp"
+heroAlt: "Vị vua ẩn sĩ nằm trong gian nhà lá, nước mắt chảy, bên ngoài rừng sâu im lặng"
+faq:
+  - { q: "Bố thí quá mức có bị chê không?", a: "Vua cho rằng thứ gì quá mức cũng hỏng, như xe gãy trục vì chở nặng. Nagasena: bố thí vượt trội được bậc trí khen ngợi, như thuốc tốt vượt trội chữa bệnh, kim cương sắc bén vượt trội xuyên thủng ngọc." }
+  - { q: "Sao không bố thí chính mình thay cho vợ con?", a: "Nagasena: người ta xin cái gì thì cho chính cái ấy, đó là việc của bậc thiện nhân; như người xin nước mà đem cơm đến thì không phải là làm được việc. Nếu Bà-la-môn xin thân của Vessantara, vị ấy cũng cho." }
+  - { q: "Vessantara có thương con không?", a: "Có. Sau khi cho con, vị ấy vào nhà lá nằm, đau khổ đến mức nước mắt thành giọt máu. Vị ấy cho vì yêu Trí Toàn Tri, và biết ông nội sẽ chuộc hai đứa nhỏ, không ai có thể dùng chúng làm nô lệ." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.3.1, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.3.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Bố Thí Vượt Trội của Vessantara (Phần 2)* (<span class="pali">Vessantara&shy;pañha</span>). Phần 2 Mil 6.3.1: vua cho rằng bố thí quá mức bị bậc trí chê; Nagasena: bố thí vượt trội được khen, như mọi thứ vượt trội khác. Vessantara cho đi vợ con không vì ghét bỏ mà vì Trí Toàn Tri, đau khổ đến chảy nước mắt máu, và biết ông nội sẽ chuộc lại hai đứa trẻ.
+
+> 🔗 **Liên hệ trên site:** Bài trước: [Mil 6.3.1 (Phần 1)](/blog/mil6-3-1a-cau-hoi-ve-viec-bo-thi-con-cua-vessantara/); bài kế: [Mil 6.3.2 - Việc Hành Khổ Hạnh](/blog/mil6-3-2-cau-hoi-ve-viec-hanh-kho-hanh/). Câu chuyện gốc: [Cp 9 - Hạnh của Bồ Tát Vessantara](/blog/cp9-hanh-cua-bo-tat-vessantara/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · [Mil 5.1.4 - Câu Hỏi về Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/) · [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/) · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · [Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp](/blog/mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap/) · [Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện](/blog/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien/) · [Mil 5.1.9 - Câu Hỏi về Việc Không Còn Phải Làm Thêm](/blog/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them/) · [Mil 5.1.10 - Câu Hỏi về Năng Lực Thần Thông](/blog/mil5-1-10-cau-hoi-ve-nang-luc-than-thong/) · [Mil 5.2.1 - Câu Hỏi về Các Điều Học Nhỏ Nhặt và Tiểu Tiết](/blog/mil5-2-1-cau-hoi-ve-cac-dieu-hoc-nho-nhat-va-tieu-tiet/) · [Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ](/blog/mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi/) · [Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi Sự Chết](/blog/mil5-2-3-cau-hoi-ve-so-hai-su-chet/) · [Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Bẫy Thần Chết](/blog/mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet/) · [Mil 5.2.5 - Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận](/blog/mil5-2-5-cau-hoi-ve-chuong-ngai-trong-viec-tho-nhan-cua-duc-phat/) · [Mil 5.2.6 - Câu Hỏi về Tội của Người Không Biết](/blog/mil5-2-6-cau-hoi-ve-toi-cua-nguoi-khong-biet/) · [Mil 5.2.7 - Câu Hỏi về Việc Quản Trị Hội Chúng Tỳ Khưu](/blog/mil5-2-7-cau-hoi-ve-viec-quan-tri-hoi-chung-ty-khuu/) · [Mil 5.2.8 - Câu Hỏi về Hội Chúng Không Bị Chia Rẽ](/blog/mil5-2-8-cau-hoi-ve-hoi-chung-khong-bi-chia-re/) · [Mil 5.3.1 - Câu Hỏi về Giáo Pháp Tối Thượng](/blog/mil5-3-1-cau-hoi-ve-giao-phap-toi-thuong/) · [Mil 5.3.2 - Câu Hỏi về Lợi Ích cho Tất Cả Chúng Sanh](/blog/mil5-3-2-cau-hoi-ve-loi-ich-cho-tat-ca-chung-sanh/) · [Mil 5.3.3 - Câu Hỏi về Vật Được Che Giấu sau Lớp Vải](/blog/mil5-3-3-cau-hoi-ve-tuong-ma-am-tang/) · [Mil 5.3.4 - Câu Hỏi về Lời Nói Gay Gắt](/blog/mil5-3-4-cau-hoi-ve-loi-noi-gay-gat/) · [Mil 5.3.5 - Câu Hỏi về Cây Cối Không Có Tâm Tư](/blog/mil5-3-5-cau-hoi-ve-cay-coi-khong-co-tam-tu/) · [Mil 5.3.6 - Câu Hỏi về Quả Báu Lớn của Món Thí Thực](/blog/mil5-3-6-cau-hoi-ve-qua-bau-lon-cua-mon-thi-thuc/) · [Mil 5.3.7 - Câu Hỏi về Sự Cúng Dường Đức Phật](/blog/mil5-3-7-cau-hoi-ve-cung-duong-duc-phat/) · [Mil 5.3.8 - Câu Hỏi về Việc Bị Thương bởi Miểng Đá](/blog/mil5-3-8-cau-hoi-ve-bi-thuong-boi-mieng-da/) · [Mil 5.3.9 - Câu Hỏi về Vị Sa-môn Hạng Nhất](/blog/mil5-3-9-cau-hoi-ve-sa-mon-hang-nhat/) · [Mil 5.3.10 - Câu Hỏi về Việc Nói Lời Ca Ngợi](/blog/mil5-3-10-cau-hoi-ve-loi-ca-ngoi/) · [Mil 5.3.11 - Câu Hỏi về Sự Không Hãm Hại và Sự Trấn Áp](/blog/mil5-3-11-cau-hoi-ve-khong-ham-hai-va-tran-ap/) · [Mil 5.3.12 - Câu Hỏi về Việc Giải Tán Các Tỳ Khưu](/blog/mil5-3-12-cau-hoi-ve-viec-giai-tan-cac-ty-khuu/) · [Mil 5.4.1 - Câu Hỏi về Thần Thông và Quả của Nghiệp](/blog/mil5-4-1-cau-hoi-ve-than-thong-va-qua-cua-nghiep/) · [Mil 5.4.2 - Câu Hỏi về Pháp và Luật Được Che Giấu](/blog/mil5-4-2-cau-hoi-ve-phap-va-luat-duoc-che-giau/) · [Mil 5.4.3 - Câu Hỏi về Tính Chất Nặng Nhẹ của Lời Nói Dối](/blog/mil5-4-3-cau-hoi-ve-tinh-chat-nang-nhe-cua-loi-noi-doi/) · [Mil 5.4.4 - Câu Hỏi về Quy Luật Tự Nhiên đối với Bồ Tát](/blog/mil5-4-4-cau-hoi-ve-quy-luat-tu-nhien-doi-voi-bo-tat/) · [Mil 5.4.5 - Câu Hỏi về Việc Tự Kết Liễu Bản Thân](/blog/mil5-4-5-cau-hoi-ve-viec-tu-ket-lieu-ban-than/) · [Mil 5.4.6 - Câu Hỏi về Lợi Ích của Tâm Từ](/blog/mil5-4-6-cau-hoi-ve-loi-ich-cua-tam-tu/) · [Mil 5.4.7 - Câu Hỏi về Sự Bằng Nhau của Thiện và Bất Thiện](/blog/mil5-4-7-cau-hoi-ve-su-bang-nhau-cua-thien-va-bat-thien/) · [Mil 5.4.8 - Câu Hỏi về Hoàng Hậu Amarā](/blog/mil5-4-8-cau-hoi-ve-hoang-hau-amara/) · [Mil 5.4.9 - Câu Hỏi về Sự Không Sợ Hãi của Bậc Lậu Tận](/blog/mil5-4-9-cau-hoi-ve-su-khong-so-hai-cua-bac-lau-tan/) · [Mil 5.4.10 - Câu Hỏi về Bản Thể Toàn Tri của Đức Như Lai](/blog/mil5-4-10-cau-hoi-ve-ban-the-toan-tri-cua-nhu-lai/) · [Mil 5.5.1 - Câu Hỏi về Sự Thân Thiết](/blog/mil5-5-1-cau-hoi-ve-su-than-thiet/) · [Mil 5.5.2 - Câu Hỏi về Việc Hạn Chế Bao Tử](/blog/mil5-5-2-cau-hoi-ve-viec-han-che-bao-tu/) · [Mil 5.5.3 - Câu Hỏi về Sự Ít Bệnh của Đức Thế Tôn](/blog/mil5-5-3-cau-hoi-ve-su-it-benh-cua-duc-the-ton/) · [Mil 5.5.4 - Câu Hỏi về Vị Làm Sanh Khởi Đạo Lộ](/blog/mil5-5-4-cau-hoi-ve-vi-lam-sanh-khoi-dao-lo/) · [Mil 5.5.5 - Câu Hỏi về Lomasakassapa](/blog/mil5-5-5-cau-hoi-ve-lomasakassapa/) · [Mil 5.5.6 - Câu Hỏi về Chaddanta và Jotipāla](/blog/mil5-5-6-cau-hoi-ve-chaddanta-va-jotipala/) · [Mil 5.5.7 - Câu Hỏi về Ghaṭīkāra](/blog/mil5-5-7-cau-hoi-ve-ghatikara/) · [Mil 5.5.8 - Câu Hỏi về Lời Nói Là Bà-la-môn và Là Vua](/blog/mil5-5-8-cau-hoi-ve-loi-noi-la-ba-la-mon-va-la-vua/) · [Mil 5.5.9 - Câu Hỏi về Vật Thực Do Tụng Kệ](/blog/mil5-5-9-cau-hoi-ve-vat-thuc-do-tung-ke/) · [Mil 5.5.10 - Câu Hỏi về Trạng Thái Không Nỗ Lực](/blog/mil5-5-10-cau-hoi-ve-trang-thai-khong-no-luc/) · [Mil 5.5.11 - Câu Hỏi về Vị Thầy Không Có Thầy](/blog/mil5-5-11-cau-hoi-ve-vi-thay-khong-co-thay/).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** [Mil 6.1.1 - Câu Hỏi về Việc Hai Đức Phật Không Cùng Xuất Hiện](/blog/mil6-1-1-cau-hoi-ve-viec-hai-duc-phat-khong-cung-xuat-hien/) · [Mil 6.1.2 - Câu Hỏi về Tấm Vải của Bà Gotamī](/blog/mil6-1-2-cau-hoi-ve-tam-vai-cua-ba-gotami/) · [Mil 6.1.3 - Câu Hỏi về Thực Hành Đúng Đắn của Tại Gia và Xuất Gia](/blog/mil6-1-3-cau-hoi-ve-thuc-hanh-dung-dan/) · [Mil 6.1.4 - Câu Hỏi về Sự Sai Trái trong Đường Lối Thực Hành](/blog/mil6-1-4-cau-hoi-ve-su-sai-trai-trong-duong-loi-thuc-hanh/) · [Mil 6.1.5 (Phần 1) - Câu Hỏi về Việc Trở Lại Đời Sống Tại Gia](/blog/mil6-1-5a-cau-hoi-ve-viec-tro-lai-doi-song-tai-gia/) · [Mil 6.1.5 (Phần 2) - Năm Đức Tính của Giáo Pháp qua Người Hoàn Tục](/blog/mil6-1-5b-nam-duc-tinh-cua-giao-phap-qua-nguoi-hoan-tuc/) · [Mil 6.1.6 - Câu Hỏi về Sự Nhận Biết Cảm Thọ của Vị A-la-hán](/blog/mil6-1-6-cau-hoi-ve-su-nhan-biet-cam-tho-cua-vi-a-la-han/) · [Mil 6.1.7 - Câu Hỏi về Chướng Ngại của Sự Chứng Ngộ](/blog/mil6-1-7-cau-hoi-ve-chuong-ngai-cua-su-chung-ngo/) · [Mil 6.1.8 - Câu Hỏi về Giới Hạnh Tồi](/blog/mil6-1-8-cau-hoi-ve-gioi-hanh-toi/) · [Mil 6.1.9 - Câu Hỏi về Sự Sống của Nước](/blog/mil6-1-9-cau-hoi-ve-su-song-cua-nuoc/) · [Mil 6.2.1 - Câu Hỏi về Pháp Không Chướng Ngại](/blog/mil6-2-1-cau-hoi-ve-phap-khong-chuong-ngai/) · [Mil 6.2.2 - Câu Hỏi về Người Tại Gia Chứng A-la-hán](/blog/mil6-2-2-cau-hoi-ve-nguoi-tai-gia-chung-a-la-han/) · [Mil 6.2.3 - Câu Hỏi về Sự Thất Niệm của Vị A-la-hán](/blog/mil6-2-3-cau-hoi-ve-su-that-niem-cua-vi-a-la-han/) · [Mil 6.2.4 - Câu Hỏi về Vật Không Có ở Thế Gian](/blog/mil6-2-4-cau-hoi-ve-vat-khong-co-o-the-gian/) · [Mil 6.2.5 - Câu Hỏi về Vật Không Sanh Ra do Nghiệp](/blog/mil6-2-5-cau-hoi-ve-vat-khong-sanh-ra-do-nghiep/) · [Mil 6.2.6 - Câu Hỏi về Vật Sanh Ra do Nghiệp](/blog/mil6-2-6-cau-hoi-ve-vat-sanh-ra-do-nghiep/) · [Mil 6.2.7 - Câu Hỏi về Thây Chết của Dạ-xoa](/blog/mil6-2-7-cau-hoi-ve-thay-chet-cua-da-xoa/) · [Mil 6.2.8 - Câu Hỏi về Sự Quy Định Điều Học](/blog/mil6-2-8-cau-hoi-ve-su-quy-dinh-dieu-hoc/) · [Mil 6.2.9 - Câu Hỏi về Sự Chiếu Sáng của Mặt Trời](/blog/mil6-2-9-cau-hoi-ve-su-chieu-sang-cua-mat-troi/) · [Mil 6.2.10 - Câu Hỏi Thứ Nhì về Sự Chiếu Sáng của Mặt Trời](/blog/mil6-2-10-cau-hoi-thu-nhi-ve-su-chieu-sang-cua-mat-troi/) · [Mil 6.3.1 (Phần 1) - Câu Hỏi về Việc Bố Thí Con của Vessantara](/blog/mil6-3-1a-cau-hoi-ve-viec-bo-thi-con-cua-vessantara/) · **Mil 6.3.1 (Phần 2) - Bố Thí Vượt Trội của Vessantara** · [Mil 6.3.2 - Câu Hỏi về Việc Hành Khổ Hạnh](/blog/mil6-3-2-cau-hoi-ve-viec-hanh-kho-hanh/) · các bài còn lại (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Đây là phần 2 của Mil 6.3.1, câu hỏi dài nhất Phẩm Vessantara. Nagasena dẫn bài kệ trong [Hạnh Tạng](/blog/cp9-hanh-cua-bo-tat-vessantara/) (<span class="pali">Cariyāpiṭaka</span>): "Cả hai người con không có bị ta ghét bỏ...". Trong truyện, vua Sañjaya (cha Vessantara) chuộc hai cháu bằng một ngàn đồng tiền vàng cho Jāli và mỗi thứ một trăm cho Kaṇhājinā, đúng như lời Vessantara dặn.
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Vua: thứ gì quá mức cũng hỏng
+
+<div class="kinh"><div class="kinh-head">Vua: thứ gì quá mức cũng hỏng · Mil 6.3.1 Vessantarapañha</div><div class="kinh-body">
+<p class="pali">“Atidānaṁ, bhante nāgasena, vessantarena raññā dinnaṁ, yaṁ so sakaṁ bhariyaṁ parassa bhariyatthāya adāsi, sake orase putte brāhmaṇassa dāsatthāya adāsi, atidānaṁ nāma, bhante nāgasena, loke vidūhi ninditaṁ garahitaṁ, yathā nāma, bhante nāgasena, atibhārena sakaṭassa akkho bhijjati, atibhārena nāvā osīdati, atibhuttena bhojanaṁ visamaṁ pariṇamati, ativassena dhaññaṁ vinassati, atidānena bhogakkhayaṁ upeti, atitāpena pathavī upaḍayhati, atirāgena ummattako hoti, atidosena vajjho hoti, atimohena anayaṁ āpajjati, atilobhena coraggahaṇamupagacchati, atibhayena nirujjhati, atipūrena nadī uttarati, ativātena asani patati, atiagginā odanaṁ uttarati, atisañcaraṇena na ciraṁ jīvati.</p>
+<p class="viet">“Thưa ngài Nāgasena, vật thí vượt trội đã được đức vua Vessantara bố thí, là việc vị ấy đã bố thí vợ của mình để làm vợ của kẻ khác, đã bố thí những đứa con ruột thịt của mình để làm nô lệ cho người Bà-la-môn. Thưa ngài Nāgasena, vật thí vượt trội đã bị lên án, đã bị chê trách bởi các bậc hiểu biết ở thế gian.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/pli/ms</a></span>
+</div></div>
+
+Vua dựa vào lẽ thường "quá thì hỏng" để chê sự bố thí của Vessantara.
+
+### 2. Nagasena: bố thí vượt trội được khen
+
+<div class="kinh"><div class="kinh-head">Nagasena: bố thí vượt trội được khen · Mil 6.3.1 Vessantarapañha</div><div class="kinh-body">
+<p class="pali">“Atidānaṁ, mahārāja, loke vidūhi vaṇṇitaṁ thutaṁ pasatthaṁ, ye keci yādisaṁ kīdisaṁ dānaṁ denti, atidānadāyī loke kittiṁ pāpuṇāti.</p>
+<p class="viet">“Tâu đại vương, vật thí vượt trội đã được ngợi khen, tán dương, ca tụng bởi các bậc hiểu biết ở thế gian. Bất cứ những ai bố thí vật thí như thế này hay như thế nào, thì người bố thí vật thí vượt trội đạt được tiếng tăm ở thế gian.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/pli/ms</a></span>
+</div></div>
+
+Cùng chữ "vượt trội" (ati), Nagasena lật ngược: cái vượt trội về phẩm chất thì đáng quý.
+
+### 3. Xin gì thì cho nấy
+
+<div class="kinh"><div class="kinh-head">Xin gì thì cho nấy · Mil 6.3.1 Vessantarapañha</div><div class="kinh-body">
+<p class="pali">“Etaṁ kho, mahārāja, asabbhikāraṇaṁ, yaṁ puttadāraṁ yācante attānaṁ dadeyya, yaṁ yaṁ hi yācante taṁ tadeva dātabbaṁ, etaṁ sappurisānaṁ kammaṁ.</p>
+<p class="viet">“Tâu đại vương, việc ấy không phải là việc làm của người có đức hạnh, là trong khi người ta cầu xin con và vợ thì lại bố thí bản thân mình. Bởi vì trong khi người ta cầu xin cái nào, thì chính cái ấy nên được bố thí. Đây là hành động của các bậc thiện nhân.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/pli/ms</a></span>
+</div></div>
+
+Trả lời gợi ý của vua: lẽ ra nên cho chính mình thay vì vợ con.
+
+### 4. Không vì ghét bỏ
+
+<div class="kinh"><div class="kinh-head">Không vì ghét bỏ · Mil 6.3.1 Vessantarapañha</div><div class="kinh-body">
+<p class="pali">Na kho, mahārāja, vessantaro dānapati dessatāya brāhmaṇassa puttadāramadāsi, na adassanakāmatāya puttadāramadāsi, na atibahukā me puttadārā, ‘na sakkomi te posetun’ti puttadāramadāsi, na ukkaṇṭhito ‘appiyā me’ti nīharitukāmatāya puttadāramadāsi. Atha kho sabbaññutañāṇaratanasseva piyattā sabbaññutañāṇassa kāraṇā vessantaro rājā evarūpaṁ atulaṁ vipulamanuttaraṁ piyaṁ manāpaṁ dayitaṁ pāṇasamaṁ puttadāradānavaraṁ brāhmaṇassa adāsi.</p>
+<p class="viet">“Tâu đại vương, thí chủ Vessantara không phải vì ghét bỏ mà đã bố thí các con và vợ đến người Bà-la-môn, không phải vì nghĩ rằng: ‘Các con và vợ của ta là quá nhiều, ta không thể nuôi dưỡng họ’ mà đã bố thí các con và vợ, đã không bất mãn (nghĩ rằng): ‘Họ không được ta yêu quý’ mà đã bố thí các con và vợ vì muốn đuổi đi. Khi ấy, vì lòng yêu quý đối với chỉ riêng báu vật là Trí Toàn Tri, vì lý do của Trí Toàn Tri, đức vua Vessantara đã bố thí đến người Bà-la-môn vật thí quý giá gồm các con và vợ, là vật yêu quý, được ưa thích, được yêu mến, sánh bằng mạng sống, không thể đo lường, bao la, vô thượng có hình thức như thế.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/pli/ms</a></span>
+</div></div>
+
+Động cơ được nói rõ: vì Trí Toàn Tri, không vì chán ghét gia đình.
+
+### 5. Kệ trong Hạnh Tạng
+
+<div class="kinh"><div class="kinh-head">Kệ trong Hạnh Tạng · Mil 6.3.1 Vessantarapañha</div><div class="kinh-body">
+<p class="pali">‘Na me dessā ubho puttā, maddī devī na dessiyā; Sabbaññutaṁ piyaṁ mayhaṁ, tasmā piye adāsahan’ti.</p>
+<p class="viet">“Cả hai người con không có bị ta ghét bỏ, Hoàng Hậu Maddī không có bị ta ghét bỏ, đối với ta quả vị Toàn Giác là yêu quý; vì thế ta đã bố thí những người thân yêu.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/pli/ms</a></span>
+</div></div>
+
+Lời của chính Bồ Tát được Phật kể lại.
+
+### 6. Nỗi đau của người cha
+
+<div class="kinh"><div class="kinh-head">Nỗi đau của người cha · Mil 6.3.1 Vessantarapañha</div><div class="kinh-body">
+<p class="pali">Tasmā, mahārāja, vessantaro rājā puttadānaṁ datvā paṇṇasālaṁ pavisitvā nipajji. Tassa atipemena dukkhitassa balavasoko uppajji, hadayavatthu uṇhamahosi. Nāsikāya appahontiyā mukhena uṇhe assāsapassāse vissajjesi, assūni parivattitvā lohitabindūni hutvā nettehi nikkhamiṁsu. Evameva kho, mahārāja, dukkhena vessantaro rājā brāhmaṇassa puttadāramadāsi ‘mā me dānapatho parihāyī’ti.</p>
+<p class="viet">“Tâu đại vương, ở nơi ấy, đức vua Vessantara, sau khi bố thí các con, đã đi vào gian nhà lá rồi nằm xuống. Vị ấy, bị đau khổ do lòng thương mến quá độ, đã khởi lên cơn sầu muộn mãnh liệt, vùng trái tim đã trở nên nóng, khi mũi không được thông, đã đưa hơi thở ra vào nóng hổi qua đường miệng, các giọt nước mắt, sau khi lăn tròn trở thành những hạt máu đỏ, đã đi ra từ những con mắt. Tâu đại vương, với nỗi khổ đau như thế đức vua Vessantara đã bố thí các con (nghĩ rằng): ‘Chớ làm suy giảm đạo lộ bố thí của ta.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.1/pli/ms</a></span>
+</div></div>
+
+Bố thí không có nghĩa là không đau; chính vì đau mà sự buông xả mới khó.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 6.3.1, đoạn 34.1-34.7: Pali <span class="pali">byañjanaṁ suparisodhitaṁ</span>; bản Việt dịch "vấn đề phụ thuộc đã khéo được làm rõ" (byañjana: văn tự, chi tiết).
+
+## Ý nghĩa
+
+Phần 2 cho thấy chuyện Vessantara không phải câu chuyện về một người cha lạnh lùng. Nagasena nhấn ba điều: động cơ là Trí Toàn Tri chứ không phải ghét bỏ; nỗi đau là thật; và vị ấy đã tính trước để hai đứa trẻ được chuộc về. Người học có thể đọc câu chuyện như một hình ảnh cực điểm của buông xả, đồng thời nhớ rằng trong đời thường, bố thí đúng là bố thí không làm tổn hại người khác.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Bố thí](/tra-cuu/bo-thi/) · [Ba-la-mật](/tra-cuu/ba-la-mat/) · [Bồ Tát](/tra-cuu/bo-tat/) · [Chuyển luân thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nagasena](/tra-cuu/nagasena/) · Vua Vessantara · Hoàng hậu Maddī · Hoàng tử Jāli · Công chúa Kaṇhājinā
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 6.3.1).
+- Mil 6.3.1 Vessantarapañha: [Việt](https://suttacentral.net/mil6.3.1/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil6.3.1/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.
