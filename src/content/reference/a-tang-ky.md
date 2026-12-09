@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-a-tang-ky-hero-v1.webp"
 group: dai-thua
 summary: "Phiên âm Hán của asaṃkhyeya, nghĩa là không thể đếm; dùng cho số kiếp hay số thế giới vượt ngoài sự tính toán."
-posts: []
+posts:
+  - slug: "mil5-5-10-cau-hoi-ve-trang-thai-khong-no-luc"
+    title: "Mil 5.5.10 - Câu Hỏi về Trạng Thái Không Nỗ Lực (Milinda Vấn Đạo, Dhammadesanāyaappossukkapañha)"
 related: []
 updated: 2026-11-27
 pali: "asaṅkheyya"

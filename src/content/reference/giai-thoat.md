@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-giai-thoat-hero-v1.webp"
 group: qua-vi
 summary: "Sự thoát khỏi mọi trói buộc của tham, sân, si và vô minh; kinh chia làm tâm giải thoát (nhờ chỉ, ly tham) và tuệ giải thoát (nhờ quán, đoạn vô minh)."
-posts: []
+posts:
+  - slug: "mil5-5-8-cau-hoi-ve-loi-noi-la-ba-la-mon-va-la-vua"
+    title: "Mil 5.5.8 - Câu Hỏi về Lời Nói Là Bà-la-môn và Là Vua (Milinda Vấn Đạo, Brāhmaṇarājavādapañha)"
 related: []
 updated: 2026-11-27
 pali: "vimutti"

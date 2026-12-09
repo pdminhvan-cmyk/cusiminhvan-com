@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Ghaṭīkāra", "Ghatikara", "thợ gốm Ghaṭīkāra", "người thợ gốm Ghaṭīkāra"]
 summary: "Người thợ gốm ở thị trấn Vebhaliṅga, đệ tử hộ trì bậc nhất của Phật Kassapa, được nêu trong Kinh Ghaṭikāra (MN81) như mẫu mực của người cư sĩ: nuôi cha mẹ già mù, giữ năm giới, không nhận vàng bạc, thiểu dục — và là bậc Thánh Bất Lai dù còn tại gia."
 posts:
+  - slug: "mil5-5-7-cau-hoi-ve-ghatikara"
+    title: "Mil 5.5.7 - Câu Hỏi về Ghaṭīkāra (Milinda Vấn Đạo, Ghaṭikārapañha)"
   - slug: "mil5-5-6-cau-hoi-ve-chaddanta-va-jotipala"
     title: "Mil 5.5.6 - Câu Hỏi về Chaddanta và Jotipāla (Milinda Vấn Đạo, Chaddantajotipālārabbhapañha)"
   - slug: "ma63-kinh-ti-ba-lang-ky-ti-ba-lang-ky-kinh"

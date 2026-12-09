@@ -5,6 +5,8 @@ group: tang-doan
 aliases: ["bốn giai cấp", "bốn chủng tánh", "cattaro vanna", "vaṇṇa", "tứ tánh"]
 summary: "Bốn giai cấp trong xã hội Ấn Độ cổ: Bà-la-môn (tư tế), Sát-đế-lỵ (vua chúa – võ sĩ), Phệ-xá (nông – thương), Thủ-đà (lao dịch); Đức Phật bác việc lấy dòng dõi làm thước đo giá trị con người."
 posts:
+  - slug: "mil5-5-8-cau-hoi-ve-loi-noi-la-ba-la-mon-va-la-vua"
+    title: "Mil 5.5.8 - Câu Hỏi về Lời Nói Là Bà-la-môn và Là Vua (Milinda Vấn Đạo, Brāhmaṇarājavādapañha)"
   - slug: "sa548-kinh-ma-thau-la"
     title: "SA548 - Kinh Ma-thâu-la"
   - slug: "mn96-kinh-esukari-esukari"

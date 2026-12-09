@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-khat-thuc-hero-v1.webp"
 group: tang-doan
 summary: "Người xuất gia ôm bát đi xin ăn để nuôi thân, sống đơn giản, ít ham muốn, và cho người đời có dịp bố thí."
 posts:
+  - slug: "mil5-5-9-cau-hoi-ve-vat-thuc-do-tung-ke"
+    title: "Mil 5.5.9 - Câu Hỏi về Vật Thực Do Tụng Kệ (Milinda Vấn Đạo, Gāthābhigītabhojanakathāpañha)"
   - slug: "mil5-2-5-cau-hoi-ve-chuong-ngai-trong-viec-tho-nhan-cua-duc-phat"
     title: "Mil 5.2.5 - Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận của Đức Thế Tôn (Milinda Vấn Đạo, Buddhalābhantarāyapañha)"
 related: []

@@ -85,6 +85,10 @@ Lời trách rằng Sa-môn không làm mà ăn được đáp bằng chính ng�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 5.5.9 - Câu Hỏi về Vật Thực Do Tụng Kệ](/blog/mil5-5-9-cau-hoi-ve-vat-thuc-do-tung-ke/): bài kệ khước từ vật thực do ngâm nga kệ được đặt cạnh việc Phật luôn giảng bố thí trước tiên (dẫn kệ).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Sa-môn](/tra-cuu/sa-mon/) · [Tinh tấn](/tra-cuu/tinh-tan/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [A-la-hán](/tra-cuu/a-la-han/)

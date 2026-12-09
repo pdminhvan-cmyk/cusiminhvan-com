@@ -4,6 +4,8 @@ type: "nhan-vat"
 aliases: ["Sela", "Tôn giả Sela"]
 summary: "Bà-la-môn ở Āpaṇa, tinh thông ba Veda, dạy ba trăm thanh niên; nhân vật chính MN92, xuất gia cùng học trò và chứng A-la-hán."
 posts:
+  - slug: "mil5-5-8-cau-hoi-ve-loi-noi-la-ba-la-mon-va-la-vua"
+    title: "Mil 5.5.8 - Câu Hỏi về Lời Nói Là Bà-la-môn và Là Vua (Milinda Vấn Đạo, Brāhmaṇarājavādapañha)"
   - slug: "mil5-3-10-cau-hoi-ve-loi-ca-ngoi"
     title: "Mil 5.3.10 - Câu Hỏi về Việc Nói Lời Ca Ngợi (Milinda Vấn Đạo, Vaṇṇabhaṇanapañha)"
   - slug: "mil5-3-3-cau-hoi-ve-tuong-ma-am-tang"

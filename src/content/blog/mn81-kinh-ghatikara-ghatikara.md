@@ -281,6 +281,7 @@ Chàng Jotipāla ngạo mạn — người từng gọi Phật là "Sa-môn tr�
 - **English:** *With Ghaṭīkāra* (Bhikkhu Sujato) — bản Anh đầy đủ cả ba lần Phật Kassapa đến nhà Ghaṭīkāra.
 - **Phật Sử:** [Bv 26 - Lịch Sử Đức Phật Kassapa](/blog/bv26-lich-su-duc-phat-kassapa/), bản kệ Phật Sử kể Jotipāla được Ghaṭikāra đưa đến gặp Đức Phật Kassapa và được thọ ký.
 - **Milinda Vấn Đạo:** [Mil 5.5.6 - Câu Hỏi về Chaddanta và Jotipāla](/blog/mil5-5-6-cau-hoi-ve-chaddanta-va-jotipala/): vì sao thanh niên Jotipāla chê Phật Kassapa; Nagasena: do tác động của gia tộc không có đức tin (cùng nhân vật).
+- **Milinda Vấn Đạo:** [Mil 5.5.7 - Câu Hỏi về Ghaṭīkāra](/blog/mil5-5-7-cau-hoi-ve-ghatikara/): vì sao nhà thợ gốm không mái mà không bị mưa, còn cốc liêu Phật Kassapa lại dột; Nagasena: quả hiện tiền của niềm hoan hỷ (cùng sự kiện).
 
 ## Tra cứu trong bài
 

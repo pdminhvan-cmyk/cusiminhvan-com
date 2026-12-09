@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Māra", "Ma vương", "Ác Ma", "Thiên ma"]
 summary: "Nhân cách hoá của cái chết, dục vọng và trở ngại trên đường giải thoát; thường được kể cùng 'thế giới chư Thiên, Māra và Phạm thiên'."
 posts:
+  - slug: "mil5-5-8-cau-hoi-ve-loi-noi-la-ba-la-mon-va-la-vua"
+    title: "Mil 5.5.8 - Câu Hỏi về Lời Nói Là Bà-la-môn và Là Vua (Milinda Vấn Đạo, Brāhmaṇarājavādapañha)"
   - slug: "mil5-2-5-cau-hoi-ve-chuong-ngai-trong-viec-tho-nhan-cua-duc-phat"
     title: "Mil 5.2.5 - Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận của Đức Thế Tôn (Milinda Vấn Đạo, Buddhalābhantarāyapañha)"
   - slug: "mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet"

@@ -3,6 +3,10 @@ term: "Như Lai (Tathāgata)"
 type: nhan-vat
 summary: "Danh hiệu Đức Phật tự xưng; trong MN1 là hạng thứ tư — đã liễu tri mọi pháp."
 posts:
+  - slug: "mil5-5-8-cau-hoi-ve-loi-noi-la-ba-la-mon-va-la-vua"
+    title: "Mil 5.5.8 - Câu Hỏi về Lời Nói Là Bà-la-môn và Là Vua (Milinda Vấn Đạo, Brāhmaṇarājavādapañha)"
+  - slug: "mil5-5-7-cau-hoi-ve-ghatikara"
+    title: "Mil 5.5.7 - Câu Hỏi về Ghaṭīkāra (Milinda Vấn Đạo, Ghaṭikārapañha)"
   - slug: "mil5-5-4-cau-hoi-ve-vi-lam-sanh-khoi-dao-lo"
     title: "Mil 5.5.4 - Câu Hỏi về Vị Làm Sanh Khởi Đạo Lộ (Milinda Vấn Đạo, Magguppādanapañha)"
   - slug: "mil5-5-3-cau-hoi-ve-su-it-benh-cua-duc-the-ton"

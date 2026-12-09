@@ -8,7 +8,11 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-chanh-mang-hero-v1.webp"
 group: tu-tap
 summary: "Chi thứ năm của Bát Chánh Đạo: đoạn trừ tà mạng, nuôi sống bằng cách chân chánh, không lừa dối, không làm hại."
-posts: []
+posts:
+  - slug: "mil5-5-9-cau-hoi-ve-vat-thuc-do-tung-ke"
+    title: "Mil 5.5.9 - Câu Hỏi về Vật Thực Do Tụng Kệ (Milinda Vấn Đạo, Gāthābhigītabhojanakathāpañha)"
+  - slug: "mil5-5-7-cau-hoi-ve-ghatikara"
+    title: "Mil 5.5.7 - Câu Hỏi về Ghaṭīkāra (Milinda Vấn Đạo, Ghaṭikārapañha)"
 related: []
 updated: 2026-11-27
 pali: "sammāājīva"

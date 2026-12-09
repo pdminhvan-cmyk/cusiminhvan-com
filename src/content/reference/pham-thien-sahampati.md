@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Sahampati", "Brahmā Sahampati", "Ta bà Chủ", "Phạm thiên Ta-bà-chủ"]
 summary: "Vị Phạm thiên nhiều lần thỉnh cầu Đức Phật vì lợi ích chúng sinh; trong MN67 đã góp lời xin Phật nhận lại chúng Tỷ-kheo."
 posts:
+  - slug: "mil5-5-10-cau-hoi-ve-trang-thai-khong-no-luc"
+    title: "Mil 5.5.10 - Câu Hỏi về Trạng Thái Không Nỗ Lực (Milinda Vấn Đạo, Dhammadesanāyaappossukkapañha)"
   - slug: "mil5-4-10-cau-hoi-ve-ban-the-toan-tri-cua-nhu-lai"
     title: "Mil 5.4.10 - Câu Hỏi về Bản Thể Toàn Tri của Đức Như Lai (Milinda Vấn Đạo, Buddhasabbaññubhāvapañha)"
   - slug: "mn67-kinh-catuma-catuma"

@@ -408,6 +408,7 @@ Lưu ý: bản Pāḷi MN26 **không** kể chi tiết sáu năm khổ hạnh ha
 - **Phật Thuyết Như Vậy:** [Iti 38 - Kinh Tầm Tứ](/blog/iti38-kinh-tam-tu/): SuttaCentral xếp làm kinh tương đương; cùng đoạn kệ ví bậc Thiện tuệ như đứng trên đỉnh núi nhìn xuống quần sanh sầu khổ (Pali: https://suttacentral.net/iti38).
 
 - **Phật Thuyết Như Vậy:** [Iti 45 - Kinh Thiền Tịnh](/blog/iti45-kinh-thien-tinh/): SuttaCentral xếp làm kinh tương đương; lời khuyên Tỷ-kheo ưa ẩn dật thiền định, chuyên chú nội tâm tịnh chỉ (Pāḷi: https://suttacentral.net/iti45).
+- **Milinda Vấn Đạo:** [Mil 5.5.10 - Câu Hỏi về Trạng Thái Không Nỗ Lực](/blog/mil5-5-10-cau-hoi-ve-trang-thai-khong-no-luc/): vì sao Phật sau khi thành đạo nghiêng về không giảng Pháp và chờ Phạm Thiên thỉnh cầu (cùng sự kiện).
 
 ## Tra cứu trong bài
 

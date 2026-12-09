@@ -135,6 +135,7 @@ Kinh đặt hai hình mẫu cạnh nhau: vua Chuyển Luân chinh phục bằng 
 ## Đối chiếu các tạng
 
 - **Milinda Vấn Đạo:** [Mil 5.3.3 - Câu Hỏi về Việc Biểu Lộ Vật Được Che Giấu sau Lớp Vải](/blog/mil5-3-3-cau-hoi-ve-tuong-ma-am-tang/): vua Milinda hỏi vì sao Phật dạy phòng hộ thân mà lại cho Sela thấy tướng mã âm tàng (cùng sự kiện).
+- **Milinda Vấn Đạo:** [Mil 5.5.8 - Câu Hỏi về Lời Nói Là Bà-la-môn và Là Vua](/blog/mil5-5-8-cau-hoi-ve-loi-noi-la-ba-la-mon-va-la-vua/): lời "Ta là vua, này Sela" được đặt cạnh lời "Ta là vị Bà-la-môn"; Nagasena giải hai danh xưng theo phẩm chất (dẫn kinh).
 
 ## Tra cứu trong bài
 
