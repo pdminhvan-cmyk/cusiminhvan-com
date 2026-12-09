@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-san-hero-v1.webp"
 group: phien-nao
 summary: "Kiết sử thứ năm trong năm hạ phần kiết sử: lòng sân hận, ác ý đối với chúng sanh; Nhất lai làm mỏng, Bất lai đoạn tận."
 posts:
+  - slug: "ne1-2-cam-nang-hoc-phat-phan-tong-hop-va-tom-luoc"
+    title: "Ne 1-2 - Phần Tổng Hợp và Phần Tóm Lược (Cẩm Nang Học Phật)"
   - slug: "nidd1-15-dien-giai-kinh-ue-hanh-cua-ban-than"
     title: "Nidd 1.15 - Diễn Giải Kinh Uế Hạnh của Bản Thân (Attadaṇḍasuttaniddesa)"
   - slug: "nidd1-10-dien-giai-kinh-truoc-khi-hoai-ra"

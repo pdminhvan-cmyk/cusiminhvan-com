@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-kho-hero-v2.webp"
 group: nen-tang
 summary: "Sự bất toại, không vừa ý của đời sống có chấp thủ; Thánh đế thứ nhất trong Tứ Diệu Đế."
 posts:
+  - slug: "ne5-cach-truyen-dat-bang-su-tim-hieu-phan-1"
+    title: "Ne 5 - Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 1 (Cẩm Nang Học Phật)"
   - slug: "nidd2-8-dien-giai-cau-hoi-cua-mettagu"
     title: "Nidd 2.8 - Diễn Giải Câu Hỏi của Mettagū (Tiểu Diễn Giải)"
   - slug: "nidd2-5-dien-giai-cau-hoi-cua-ajita"

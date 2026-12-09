@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-vo-nga-hero-v2.webp"
 group: nen-tang
 summary: "Không có một cái tôi thường hằng, làm chủ được, trong năm uẩn hay ngoài năm uẩn. Đặc tướng thứ ba trong ba tướng."
 posts:
+  - slug: "ne4-cach-truyen-dat-bang-su-chi-bao"
+    title: "Ne 4 - Cách Truyền Đạt Bằng Sự Chỉ Bảo (Cẩm Nang Học Phật)"
   - slug: "mil6-2-4-cau-hoi-ve-vat-khong-co-o-the-gian"
     title: "Mil 6.2.4 - Câu Hỏi về Vật Thể Không Có ở Thế Gian (Milinda Vấn Đạo, Lokenatthibhāvapañha)"
   - slug: "mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc"

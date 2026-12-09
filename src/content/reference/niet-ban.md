@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-niet-ban-hero-v2.webp"
 group: nen-tang
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
+  - slug: "ne5-cach-truyen-dat-bang-su-tim-hieu-phan-1"
+    title: "Ne 5 - Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 1 (Cẩm Nang Học Phật)"
   - slug: "nidd2-22-dien-giai-ke-tuong-thuat-pham-duong-den-bo-kia"
     title: "Nidd 2.22 - Diễn Giải Kệ Tường Thuật Phẩm Đường Đến Bờ Kia (Tiểu Diễn Giải)"
   - slug: "nidd2-21-dien-giai-ke-tan-duong-pham-duong-den-bo-kia"

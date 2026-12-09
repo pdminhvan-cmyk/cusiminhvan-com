@@ -5,6 +5,10 @@ group: tu-tap
 aliases: ["Chỉ quán", "chỉ nội tâm", "nội chỉ", "quán pháp tối thượng tuệ", "samatha", "vipassanā", "cetosamatha", "adhipaññādhammavipassanā"]
 summary: "Hai phẩm chất của tâm tu tập: chỉ (samatha) là sự lắng yên của tâm bên trong, quán (vipassanā) là tuệ thấy rõ các pháp; MA109 dạy Tỳ-kheo tự xét mình đã có cái nào, rồi nương cái đã có mà cầu cái còn thiếu."
 posts:
+  - slug: "ne3-cam-nang-hoc-phat-phan-dien-giai"
+    title: "Ne 3 - Phần Diễn Giải (Cẩm Nang Học Phật)"
+  - slug: "ne1-2-cam-nang-hoc-phat-phan-tong-hop-va-tom-luoc"
+    title: "Ne 1-2 - Phần Tổng Hợp và Phần Tóm Lược (Cẩm Nang Học Phật)"
   - slug: "ma184-kinh-nguu-giac-sa-la-lam-nguu-giac-sa-la-lam-kinh"
     title: "MA184 - Kinh Ngưu Giác Sa-la Lâm"
   - slug: "ma109-kinh-tu-quan-tam-tu-quan-tam-kinh"

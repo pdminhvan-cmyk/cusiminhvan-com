@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tham-hero-v1.webp"
 group: phien-nao
 summary: "Lòng muốn chiếm hữu, căn bản bất thiện thứ nhất trong tam độc; trong mười nghiệp đạo là ý nghiệp mong tài vật của người khác thành của mình."
 posts:
+  - slug: "ne1-2-cam-nang-hoc-phat-phan-tong-hop-va-tom-luoc"
+    title: "Ne 1-2 - Phần Tổng Hợp và Phần Tóm Lược (Cẩm Nang Học Phật)"
   - slug: "nidd1-16-dien-giai-kinh-sariputta"
     title: "Nidd 1.16 - Diễn Giải Kinh Sāriputta (Đại Diễn Giải, Sāriputtasuttaniddesa)"
   - slug: "nidd1-15-dien-giai-kinh-ue-hanh-cua-ban-than"

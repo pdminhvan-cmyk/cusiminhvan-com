@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-chanh-niem-hero-v1.webp"
 group: tu-tap
 summary: "Chi thứ bảy của Bát Chánh Đạo: sống quán thân, thọ, tâm, pháp với nhiệt tâm, tỉnh giác, điều phục tham ưu ở đời."
 posts:
+  - slug: "ne5-cach-truyen-dat-bang-su-tim-hieu-phan-1"
+    title: "Ne 5 - Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 1 (Cẩm Nang Học Phật)"
+  - slug: "ne4-cach-truyen-dat-bang-su-chi-bao"
+    title: "Ne 4 - Cách Truyền Đạt Bằng Sự Chỉ Bảo (Cẩm Nang Học Phật)"
   - slug: "nidd2-22-dien-giai-ke-tuong-thuat-pham-duong-den-bo-kia"
     title: "Nidd 2.22 - Diễn Giải Kệ Tường Thuật Phẩm Đường Đến Bờ Kia (Tiểu Diễn Giải)"
   - slug: "nidd2-19-dien-giai-cau-hoi-cua-mogharaja"

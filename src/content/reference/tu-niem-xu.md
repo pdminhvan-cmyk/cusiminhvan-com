@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tu-niem-xu-hero-v2.webp"
 group: tu-tap
 summary: "Bốn chỗ an trú chánh niệm: quán thân trên thân, thọ trên thọ, tâm trên tâm, pháp trên pháp."
 posts:
+  - slug: "ne1-2-cam-nang-hoc-phat-phan-tong-hop-va-tom-luoc"
+    title: "Ne 1-2 - Phần Tổng Hợp và Phần Tóm Lược (Cẩm Nang Học Phật)"
   - slug: "mil7-7-pham-nhen"
     title: "Mil 7.7 - Phẩm Nhện (Milinda Vấn Đạo, Panthamakkaṭakavagga)"
   - slug: "mil6-4-1d-cu-dan-thanh-pho-giao-phap"

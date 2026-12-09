@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-si-hero-v1.webp"
 group: phien-nao
 summary: "Sự mê mờ không thấy đúng như thật, căn bản bất thiện thứ ba trong tam độc; gần nghĩa với vô minh. Đoạn tận si là một mặt của Niết-bàn."
-posts: []
+posts:
+  - slug: "ne1-2-cam-nang-hoc-phat-phan-tong-hop-va-tom-luoc"
+    title: "Ne 1-2 - Phần Tổng Hợp và Phần Tóm Lược (Cẩm Nang Học Phật)"
 related: []
 updated: 2026-11-27
 pali: "moha"

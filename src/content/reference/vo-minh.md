@@ -9,6 +9,12 @@ image: "/images/posts/tra-cuu-vo-minh-hero-v1.webp"
 group: phien-nao
 summary: "Chi đầu của mười hai nhân duyên: không rõ biết bốn sự thật về khổ; vô minh duyên hành."
 posts:
+  - slug: "ne5-cach-truyen-dat-bang-su-tim-hieu-phan-1"
+    title: "Ne 5 - Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 1 (Cẩm Nang Học Phật)"
+  - slug: "ne3-cam-nang-hoc-phat-phan-dien-giai"
+    title: "Ne 3 - Phần Diễn Giải (Cẩm Nang Học Phật)"
+  - slug: "ne1-2-cam-nang-hoc-phat-phan-tong-hop-va-tom-luoc"
+    title: "Ne 1-2 - Phần Tổng Hợp và Phần Tóm Lược (Cẩm Nang Học Phật)"
   - slug: "nidd2-17-dien-giai-cau-hoi-cua-udaya"
     title: "Nidd 2.17 - Diễn Giải Câu Hỏi của Udaya (Tiểu Diễn Giải)"
   - slug: "nidd2-8-dien-giai-cau-hoi-cua-mettagu"

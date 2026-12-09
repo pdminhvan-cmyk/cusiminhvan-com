@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-chuyen-phap-luan-hero-v1.webp"
 group: nen-tang
 summary: "Bài pháp đầu tiên của Đức Phật tại Vườn Nai, Isipatana: tránh hai cực đoan, giảng trung đạo và bốn Thánh đế với ba chuyển, mười hai hành tướng."
 posts:
+  - slug: "ne4-cach-truyen-dat-bang-su-chi-bao"
+    title: "Ne 4 - Cách Truyền Đạt Bằng Sự Chỉ Bảo (Cẩm Nang Học Phật)"
   - slug: "mil5-3-10-cau-hoi-ve-loi-ca-ngoi"
     title: "Mil 5.3.10 - Câu Hỏi về Việc Nói Lời Ca Ngợi (Milinda Vấn Đạo, Vaṇṇabhaṇanapañha)"
 related: []
