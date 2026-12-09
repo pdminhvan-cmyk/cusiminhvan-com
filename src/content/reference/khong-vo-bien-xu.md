@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-khong-vo-bien-xu-hero-v1.webp"
 group: tu-tap
 summary: "Tầng định vô sắc thứ nhất: vượt hết sắc tưởng, lấy hư không vô biên làm đối tượng."
-posts: []
+posts:
+  - slug: "ne6-cach-truyen-dat-bang-su-ket-noi"
+    title: "Ne 6 - Cách Truyền Đạt Bằng Sự Kết Nối (Cẩm Nang Học Phật)"
 related: []
 updated: 2026-11-27
 pali: "ākāsānañcāyatana"

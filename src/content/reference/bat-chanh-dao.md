@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-bat-chanh-dao-hero-v2.webp"
 group: tu-tap
 summary: "Con đường tám nhánh đưa đến diệt khổ: chánh tri kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định."
 posts:
+  - slug: "ne8-cach-truyen-dat-bang-tuong-trang"
+    title: "Ne 8 - Cách Truyền Đạt Bằng Tướng Trạng (Cẩm Nang Học Phật)"
   - slug: "nidd2-21-dien-giai-ke-tan-duong-pham-duong-den-bo-kia"
     title: "Nidd 2.21 - Diễn Giải Kệ Tán Dương Phẩm Đường Đến Bờ Kia (Tiểu Diễn Giải)"
   - slug: "mil6-2-5-cau-hoi-ve-vat-khong-sanh-ra-do-nghiep"

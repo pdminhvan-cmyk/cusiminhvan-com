@@ -9,6 +9,12 @@ image: "/images/posts/tra-cuu-tu-chanh-can-hero-v1.webp"
 group: tu-tap
 summary: "Bốn nỗ lực chân chánh: ngăn ác chưa sanh, đoạn ác đã sanh, làm thiện chưa sanh được sanh, giữ thiện đã sanh được tăng trưởng."
 posts:
+  - slug: "ne8-cach-truyen-dat-bang-tuong-trang"
+    title: "Ne 8 - Cách Truyền Đạt Bằng Tướng Trạng (Cẩm Nang Học Phật)"
+  - slug: "ne7-cach-truyen-dat-bang-nen-tang"
+    title: "Ne 7 - Cách Truyền Đạt Bằng Nền Tảng (Cẩm Nang Học Phật)"
+  - slug: "ne5-cach-truyen-dat-bang-su-tim-hieu-phan-2"
+    title: "Ne 5 - Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 2 (Cẩm Nang Học Phật)"
   - slug: "mil6-4-1d-cu-dan-thanh-pho-giao-phap"
     title: "Mil 6.4.1 (Phần 4) - Cư Dân Thành Phố Giáo Pháp (Milinda Vấn Đạo, Anumānapañha)"
   - slug: "mil6-4-1a-cau-hoi-ve-suy-luan"

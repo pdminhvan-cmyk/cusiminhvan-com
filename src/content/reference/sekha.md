@@ -4,6 +4,8 @@ type: thuat-ngu
 group: qua-vi
 summary: "Người còn đang tu học (từ Dự lưu đến trước A-la-hán), đang đoạn trừ nghĩ tưởng."
 posts:
+  - slug: "ne5-cach-truyen-dat-bang-su-tim-hieu-phan-2"
+    title: "Ne 5 - Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 2 (Cẩm Nang Học Phật)"
   - slug: "sa282-kinh-chu-can-tu"
     title: "SA282 - Kinh Chư Căn Tu"
   - slug: "ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh"

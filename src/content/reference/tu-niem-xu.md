@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-tu-niem-xu-hero-v2.webp"
 group: tu-tap
 summary: "Bốn chỗ an trú chánh niệm: quán thân trên thân, thọ trên thọ, tâm trên tâm, pháp trên pháp."
 posts:
+  - slug: "ne8-cach-truyen-dat-bang-tuong-trang"
+    title: "Ne 8 - Cách Truyền Đạt Bằng Tướng Trạng (Cẩm Nang Học Phật)"
+  - slug: "ne7-cach-truyen-dat-bang-nen-tang"
+    title: "Ne 7 - Cách Truyền Đạt Bằng Nền Tảng (Cẩm Nang Học Phật)"
   - slug: "ne1-2-cam-nang-hoc-phat-phan-tong-hop-va-tom-luoc"
     title: "Ne 1-2 - Phần Tổng Hợp và Phần Tóm Lược (Cẩm Nang Học Phật)"
   - slug: "mil7-7-pham-nhen"

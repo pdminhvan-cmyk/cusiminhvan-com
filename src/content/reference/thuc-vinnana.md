@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-thuc-vinnana-hero-v1.webp"
 group: than-tam
 summary: "Chi thứ ba của mười hai nhân duyên: sáu thức theo sáu căn; thức do duyên mà sanh, không phải một cái tôi trôi lăn."
 posts:
+  - slug: "ne5-cach-truyen-dat-bang-su-tim-hieu-phan-2"
+    title: "Ne 5 - Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 2 (Cẩm Nang Học Phật)"
   - slug: "nidd2-18-dien-giai-cau-hoi-cua-posala"
     title: "Nidd 2.18 - Diễn Giải Câu Hỏi của Posāla (Tiểu Diễn Giải)"
   - slug: "nidd2-17-dien-giai-cau-hoi-cua-udaya"

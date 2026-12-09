@@ -20,11 +20,11 @@ draft: false
 
 > **Tóm tắt nhanh:** *Phân Tích Cách Truyền Đạt Bằng Sự Tìm Hiểu (phần 1)* (<span class="pali">Vicaya&shy;hāra&shy;vibhaṅga</span>). Cách truyền đạt thứ hai (vicayahāra) dạy tìm hiểu câu hỏi và câu trả lời trong kinh. Cẩm Nang lấy câu hỏi của Ajita ở Phẩm Đường Đi Đến Bờ Kia (Snp 5.2) làm ví dụ. Phần 1 trích hai câu hỏi đầu: thế giới bị vô minh che lấp, và dòng chảy tham ái được niệm ngăn cản, được tuệ chặn đứng.
 
-> 🔗 **Liên hệ trên site:** Bài trước: [Ne 4 - Cách Truyền Đạt Bằng Sự Chỉ Bảo](/blog/ne4-cach-truyen-dat-bang-su-chi-bao/); phần sau của chương này sẽ đăng ở bài kế. Kinh gốc: [Snp 5.2 - Kinh Ajita](/blog/snp5-2-kinh-ajita/); xem thêm [Nidd 2.5 - Diễn Giải Câu Hỏi của Ajita](/blog/nidd2-5-dien-giai-cau-hoi-cua-ajita/).
+> 🔗 **Liên hệ trên site:** Bài trước: [Ne 4 - Cách Truyền Đạt Bằng Sự Chỉ Bảo](/blog/ne4-cach-truyen-dat-bang-su-chi-bao/); bài kế: [Ne 5 - Cách Truyền Đạt Bằng Sự Tìm Hiểu (phần 2)](/blog/ne5-cach-truyen-dat-bang-su-tim-hieu-phan-2/). Kinh gốc: [Snp 5.2 - Kinh Ajita](/blog/snp5-2-kinh-ajita/); xem thêm [Nidd 2.5 - Diễn Giải Câu Hỏi của Ajita](/blog/nidd2-5-dien-giai-cau-hoi-cua-ajita/).
 
 ## Mục lục Cẩm Nang Học Phật trên site
 
-- **Cẩm Nang Học Phật (<span class="pali">Netti&shy;ppakaraṇa</span>):** [Ne 1-2 - Phần Tổng Hợp và Phần Tóm Lược](/blog/ne1-2-cam-nang-hoc-phat-phan-tong-hop-va-tom-luoc/) · [Ne 3 - Phần Diễn Giải](/blog/ne3-cam-nang-hoc-phat-phan-dien-giai/) · [Ne 4 - Cách Truyền Đạt Bằng Sự Chỉ Bảo](/blog/ne4-cach-truyen-dat-bang-su-chi-bao/) · **Ne 5 - Cách Truyền Đạt Bằng Sự Tìm Hiểu (phần 1)** · các bài còn lại (sắp đăng).
+- **Cẩm Nang Học Phật (<span class="pali">Netti&shy;ppakaraṇa</span>):** [Ne 1-2 - Phần Tổng Hợp và Phần Tóm Lược](/blog/ne1-2-cam-nang-hoc-phat-phan-tong-hop-va-tom-luoc/) · [Ne 3 - Phần Diễn Giải](/blog/ne3-cam-nang-hoc-phat-phan-dien-giai/) · [Ne 4 - Cách Truyền Đạt Bằng Sự Chỉ Bảo](/blog/ne4-cach-truyen-dat-bang-su-chi-bao/) · **Ne 5 - Cách Truyền Đạt Bằng Sự Tìm Hiểu (phần 1)** · [Ne 5 - Cách Truyền Đạt Bằng Sự Tìm Hiểu (phần 2)](/blog/ne5-cach-truyen-dat-bang-su-tim-hieu-phan-2/) · [Ne 6 - Cách Truyền Đạt Bằng Sự Kết Nối](/blog/ne6-cach-truyen-dat-bang-su-ket-noi/) · [Ne 7 - Cách Truyền Đạt Bằng Nền Tảng](/blog/ne7-cach-truyen-dat-bang-nen-tang/) · [Ne 8 - Cách Truyền Đạt Bằng Tướng Trạng](/blog/ne8-cach-truyen-dat-bang-tuong-trang/) · các bài còn lại (sắp đăng).
 
 Tên các phần theo bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43); số thứ tự theo SuttaCentral (ne1-ne37). Phần Diễn Giải Trực Tiếp (ne4-ne19) phân tích lần lượt mười sáu cách truyền đạt (<span class="pali">hāra</span>), mỗi cách một bài.
 

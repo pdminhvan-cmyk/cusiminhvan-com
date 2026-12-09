@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-ngu-can-hero-v1.webp"
 group: tu-tap
 summary: "Năm quyền năng nội tâm dẫn đến giải thoát: tín, tấn, niệm, định, tuệ; trong đó tuệ giữ vai trò chủ đạo."
 posts:
+  - slug: "ne8-cach-truyen-dat-bang-tuong-trang"
+    title: "Ne 8 - Cách Truyền Đạt Bằng Tướng Trạng (Cẩm Nang Học Phật)"
   - slug: "ne3-cam-nang-hoc-phat-phan-dien-giai"
     title: "Ne 3 - Phần Diễn Giải (Cẩm Nang Học Phật)"
   - slug: "mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen"

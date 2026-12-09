@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-that-giac-chi-hero-v1.webp"
 group: tu-tap
 summary: "Bảy yếu tố đưa đến giác ngộ: niệm, trạch pháp, tinh tấn, hỷ, khinh an, định, xả; sanh khởi nối tiếp nhau và cần dùng đúng thời."
 posts:
+  - slug: "ne8-cach-truyen-dat-bang-tuong-trang"
+    title: "Ne 8 - Cách Truyền Đạt Bằng Tướng Trạng (Cẩm Nang Học Phật)"
   - slug: "mil6-4-1c-cua-tiem-chau-bau-va-cua-tiem-tong-hop"
     title: "Mil 6.4.1 (Phần 3) - Cửa Tiệm Châu Báu và Cửa Tiệm Tổng Hợp (Milinda Vấn Đạo, Anumānapañha)"
   - slug: "mil6-4-1a-cau-hoi-ve-suy-luan"

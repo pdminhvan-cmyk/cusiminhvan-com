@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-ngu-luc-hero-v1.webp"
 group: tu-tap
 summary: "Năm sức mạnh tín, tấn, niệm, định, tuệ; cùng nội dung với ngũ căn, tu tập thì thiên về, hướng về Niết-bàn."
-posts: []
+posts:
+  - slug: "ne8-cach-truyen-dat-bang-tuong-trang"
+    title: "Ne 8 - Cách Truyền Đạt Bằng Tướng Trạng (Cẩm Nang Học Phật)"
 related: []
 updated: 2026-11-27
 pali: "pañca balāni"

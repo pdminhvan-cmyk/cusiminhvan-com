@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-thien-jhana-hero-v1.webp"
 group: tu-tap
 summary: "Bốn tầng định sâu: sơ thiền có tầm có tứ, rồi lần lượt lắng tầm tứ, ly hỷ, xả lạc, đến thiền thứ tư xả niệm thanh tịnh."
 posts:
+  - slug: "ne7-cach-truyen-dat-bang-nen-tang"
+    title: "Ne 7 - Cách Truyền Đạt Bằng Nền Tảng (Cẩm Nang Học Phật)"
+  - slug: "ne6-cach-truyen-dat-bang-su-ket-noi"
+    title: "Ne 6 - Cách Truyền Đạt Bằng Sự Kết Nối (Cẩm Nang Học Phật)"
   - slug: "nidd2-17-dien-giai-cau-hoi-cua-udaya"
     title: "Nidd 2.17 - Diễn Giải Câu Hỏi của Udaya (Tiểu Diễn Giải)"
   - slug: "mil6-4-1c-cua-tiem-chau-bau-va-cua-tiem-tong-hop"

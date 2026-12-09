@@ -5,6 +5,8 @@ group: phien-nao
 aliases: ["Kiết sử", "Kết sử", "saṁyojana", "mười kiết sử", "năm hạ phần kiết sử", "năm thượng phần kiết sử"]
 summary: "Những dây trói buộc chúng sinh vào vòng luân hồi; kinh điển thường kể mười kiết sử chia hai nhóm — năm hạ phần và năm thượng phần. Bốn quả Thánh được định nghĩa theo số kiết sử đã đoạn."
 posts:
+  - slug: "ne5-cach-truyen-dat-bang-su-tim-hieu-phan-2"
+    title: "Ne 5 - Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 2 (Cẩm Nang Học Phật)"
   - slug: "nidd2-23-dien-giai-kinh-sung-te-giac-phan-2"
     title: "Nidd 2.23 - Diễn Giải Kinh Sừng Tê Giác, phần 2 (Tiểu Diễn Giải)"
   - slug: "ma196-kinh-chau-na-chu-na-kinh"
