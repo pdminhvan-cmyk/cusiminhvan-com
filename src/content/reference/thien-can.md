@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-thien-can-hero-v1.webp"
 group: tu-tap
 summary: "Ba gốc rễ của mọi việc lành: không tham, không sân, không si; đối lại là ba căn bản bất thiện tham, sân, si."
-posts: []
+posts:
+  - slug: "pe3-su-xac-dinh-kinh-phan-1"
+    title: "Pe 3 (phần 1) - Xác định tham, sân, si, vô tham, vô sân, vô si và thiện căn (Tam Tạng Chỉ Nam)"
 related: []
 updated: 2026-11-27
 pali: "kusalamūla"

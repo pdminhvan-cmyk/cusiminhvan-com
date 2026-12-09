@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-tue-panna-hero-v1.webp"
 group: tu-tap
 summary: "Trí biết như thật bốn Thánh đế và sự sanh diệt các pháp; căn và lực chủ đạo trong Ngũ căn, Ngũ lực."
 posts:
+  - slug: "pe2-su-hinh-thanh-giao-ly-phan-3"
+    title: "Pe 2 (phần 3) - Nghiệp và quả, kinh được diễn giải, trí và điều có thể biết (Tam Tạng Chỉ Nam)"
+  - slug: "pe2-su-hinh-thanh-giao-ly-phan-2"
+    title: "Pe 2 (phần 2) - Chỉ thị, kết quả, cách thức, hứng thú, bất lợi, thoát ra (Tam Tạng Chỉ Nam)"
   - slug: "ne16-cach-truyen-dat-bang-su-lam-ro"
     title: "Ne 16 - Cách Truyền Đạt Bằng Sự Làm Rõ (Cẩm Nang Học Phật)"
   - slug: "ne13-cach-truyen-dat-bang-tu-dong-nghia"

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-bat-chanh-dao-hero-v2.webp"
 group: tu-tap
 summary: "Con đường tám nhánh đưa đến diệt khổ: chánh tri kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định."
 posts:
+  - slug: "pe2-su-hinh-thanh-giao-ly-phan-4"
+    title: "Pe 2 (phần 4) - Lời nói của Ta và của vị khác, xác định chúng sanh và pháp, ca tụng (Tam Tạng Chỉ Nam)"
   - slug: "ne37-su-hinh-thanh-giao-phap-phan-3"
     title: "Ne 37 - Sự Hình Thành Giáo Pháp, phần 3 (Cẩm Nang Học Phật)"
   - slug: "ne28-35-su-phoi-hop-cac-cach-truyen-dat-tu-dao-nguoc-den-xep-loai"

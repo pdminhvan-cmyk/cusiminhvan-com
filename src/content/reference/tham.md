@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-tham-hero-v1.webp"
 group: phien-nao
 summary: "Lòng muốn chiếm hữu, căn bản bất thiện thứ nhất trong tam độc; trong mười nghiệp đạo là ý nghiệp mong tài vật của người khác thành của mình."
 posts:
+  - slug: "pe3-su-xac-dinh-kinh-phan-1"
+    title: "Pe 3 (phần 1) - Xác định tham, sân, si, vô tham, vô sân, vô si và thiện căn (Tam Tạng Chỉ Nam)"
+  - slug: "pe2-su-hinh-thanh-giao-ly-phan-2"
+    title: "Pe 2 (phần 2) - Chỉ thị, kết quả, cách thức, hứng thú, bất lợi, thoát ra (Tam Tạng Chỉ Nam)"
   - slug: "pe2-su-hinh-thanh-giao-ly-phan-1"
     title: "Pe 2 (phần 1) - Kinh liên quan đến phiền não, huân tập, thấu triệt, Vô Học (Tam Tạng Chỉ Nam)"
   - slug: "pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-3"

@@ -24,7 +24,7 @@ draft: false
 
 ## Mục lục Tam Tạng Chỉ Nam trên site
 
-- **Tam Tạng Chỉ Nam (<span class="pali">Peṭak&shy;opadesa</span>):** [Pe 1 - Bày Tỏ Về Bốn Chân Lý Cao Thượng (phần 1)](/blog/pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-1/) · [Pe 1 - Bày Tỏ Về Bốn Chân Lý Cao Thượng (phần 2)](/blog/pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-2/) · **Pe 1 - Bày Tỏ Về Bốn Chân Lý Cao Thượng (phần 3)** · [Pe 2 - Sự Hình Thành Giáo Lý (phần 1)](/blog/pe2-su-hinh-thanh-giao-ly-phan-1/) · các bài còn lại (sắp đăng).
+- **Tam Tạng Chỉ Nam (<span class="pali">Peṭak&shy;opadesa</span>):** [Pe 1 - Bày Tỏ Về Bốn Chân Lý Cao Thượng (phần 1)](/blog/pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-1/) · [Pe 1 - Bày Tỏ Về Bốn Chân Lý Cao Thượng (phần 2)](/blog/pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-2/) · **Pe 1 - Bày Tỏ Về Bốn Chân Lý Cao Thượng (phần 3)** · [Pe 2 - Sự Hình Thành Giáo Lý (phần 1)](/blog/pe2-su-hinh-thanh-giao-ly-phan-1/) · [Pe 2 - Sự Hình Thành Giáo Lý (phần 2)](/blog/pe2-su-hinh-thanh-giao-ly-phan-2/) · [Pe 2 - Sự Hình Thành Giáo Lý (phần 3)](/blog/pe2-su-hinh-thanh-giao-ly-phan-3/) · [Pe 2 - Sự Hình Thành Giáo Lý (phần 4)](/blog/pe2-su-hinh-thanh-giao-ly-phan-4/) · [Pe 3 - Sự Xác Định Kinh (phần 1)](/blog/pe3-su-xac-dinh-kinh-phan-1/) · các bài còn lại (sắp đăng).
 
 Tên các phần theo bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44); số thứ tự theo SuttaCentral (pe1-pe8, mỗi số là một "lãnh vực", <span class="pali">bhūmi</span>). Phần dài được chia thành nhiều bài.
 

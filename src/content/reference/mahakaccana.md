@@ -4,6 +4,14 @@ type: nhan-vat
 aliases: ["Mahākaccāna", "Mahā Kaccāna", "Đại Ca-chiên-diên", "Ca-chiên-diên", "Kaccāna"]
 summary: "Đại đệ tử của Đức Phật, được tôn là bậc đệ nhất về tài giảng rộng (phân biệt) ý nghĩa một lời dạy vắn tắt."
 posts:
+  - slug: "pe3-su-xac-dinh-kinh-phan-1"
+    title: "Pe 3 (phần 1) - Xác định tham, sân, si, vô tham, vô sân, vô si và thiện căn (Tam Tạng Chỉ Nam)"
+  - slug: "pe2-su-hinh-thanh-giao-ly-phan-4"
+    title: "Pe 2 (phần 4) - Lời nói của Ta và của vị khác, xác định chúng sanh và pháp, ca tụng (Tam Tạng Chỉ Nam)"
+  - slug: "pe2-su-hinh-thanh-giao-ly-phan-3"
+    title: "Pe 2 (phần 3) - Nghiệp và quả, kinh được diễn giải, trí và điều có thể biết (Tam Tạng Chỉ Nam)"
+  - slug: "pe2-su-hinh-thanh-giao-ly-phan-2"
+    title: "Pe 2 (phần 2) - Chỉ thị, kết quả, cách thức, hứng thú, bất lợi, thoát ra (Tam Tạng Chỉ Nam)"
   - slug: "pe2-su-hinh-thanh-giao-ly-phan-1"
     title: "Pe 2 (phần 1) - Kinh liên quan đến phiền não, huân tập, thấu triệt, Vô Học (Tam Tạng Chỉ Nam)"
   - slug: "pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-3"

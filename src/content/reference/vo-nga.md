@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-vo-nga-hero-v2.webp"
 group: nen-tang
 summary: "Không có một cái tôi thường hằng, làm chủ được, trong năm uẩn hay ngoài năm uẩn. Đặc tướng thứ ba trong ba tướng."
 posts:
+  - slug: "pe2-su-hinh-thanh-giao-ly-phan-3"
+    title: "Pe 2 (phần 3) - Nghiệp và quả, kinh được diễn giải, trí và điều có thể biết (Tam Tạng Chỉ Nam)"
+  - slug: "pe2-su-hinh-thanh-giao-ly-phan-2"
+    title: "Pe 2 (phần 2) - Chỉ thị, kết quả, cách thức, hứng thú, bất lợi, thoát ra (Tam Tạng Chỉ Nam)"
   - slug: "ne17-cach-truyen-dat-bang-su-xac-dinh"
     title: "Ne 17 - Cách Truyền Đạt Bằng Sự Xác Định (Cẩm Nang Học Phật)"
   - slug: "ne12-cach-truyen-dat-bang-su-dao-nguoc"

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tu-metta-hero-v1.webp"
 group: tu-tap
 summary: "Tâm vô lượng thứ nhất: mong chúng sanh an vui, trải khắp các phương không hận không sân; đối trị sân."
 posts:
+  - slug: "pe3-su-xac-dinh-kinh-phan-1"
+    title: "Pe 3 (phần 1) - Xác định tham, sân, si, vô tham, vô sân, vô si và thiện căn (Tam Tạng Chỉ Nam)"
   - slug: "mil7-5-pham-moi"
     title: "Mil 7.5 - Phẩm Mối (Milinda Vấn Đạo, Upacikāvagga)"
   - slug: "mil7-2-pham-loai-lua"

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-si-hero-v1.webp"
 group: phien-nao
 summary: "Sự mê mờ không thấy đúng như thật, căn bản bất thiện thứ ba trong tam độc; gần nghĩa với vô minh. Đoạn tận si là một mặt của Niết-bàn."
 posts:
+  - slug: "pe3-su-xac-dinh-kinh-phan-1"
+    title: "Pe 3 (phần 1) - Xác định tham, sân, si, vô tham, vô sân, vô si và thiện căn (Tam Tạng Chỉ Nam)"
   - slug: "pe2-su-hinh-thanh-giao-ly-phan-1"
     title: "Pe 2 (phần 1) - Kinh liên quan đến phiền não, huân tập, thấu triệt, Vô Học (Tam Tạng Chỉ Nam)"
   - slug: "pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-3"

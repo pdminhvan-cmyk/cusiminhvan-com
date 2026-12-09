@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-ngu-can-hero-v1.webp"
 group: tu-tap
 summary: "Năm quyền năng nội tâm dẫn đến giải thoát: tín, tấn, niệm, định, tuệ; trong đó tuệ giữ vai trò chủ đạo."
 posts:
+  - slug: "pe3-su-xac-dinh-kinh-phan-1"
+    title: "Pe 3 (phần 1) - Xác định tham, sân, si, vô tham, vô sân, vô si và thiện căn (Tam Tạng Chỉ Nam)"
   - slug: "ne28-35-su-phoi-hop-cac-cach-truyen-dat-tu-dao-nguoc-den-xep-loai"
     title: "Ne 28-35 - Sự Phối Hợp Từ Đảo Ngược Đến Xếp Loại (Cẩm Nang Học Phật)"
   - slug: "ne22-27-su-phoi-hop-cac-cach-truyen-dat-tu-ket-noi-den-phan-tich"

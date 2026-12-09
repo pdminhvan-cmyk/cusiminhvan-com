@@ -9,6 +9,12 @@ image: "/images/posts/tra-cuu-niet-ban-hero-v2.webp"
 group: nen-tang
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
+  - slug: "pe2-su-hinh-thanh-giao-ly-phan-4"
+    title: "Pe 2 (phần 4) - Lời nói của Ta và của vị khác, xác định chúng sanh và pháp, ca tụng (Tam Tạng Chỉ Nam)"
+  - slug: "pe2-su-hinh-thanh-giao-ly-phan-3"
+    title: "Pe 2 (phần 3) - Nghiệp và quả, kinh được diễn giải, trí và điều có thể biết (Tam Tạng Chỉ Nam)"
+  - slug: "pe2-su-hinh-thanh-giao-ly-phan-2"
+    title: "Pe 2 (phần 2) - Chỉ thị, kết quả, cách thức, hứng thú, bất lợi, thoát ra (Tam Tạng Chỉ Nam)"
   - slug: "pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-2"
     title: "Pe 1 (phần 2) - Tướng trạng của Khổ và các Kinh không phổ biến (Tam Tạng Chỉ Nam)"
   - slug: "ne37-su-hinh-thanh-giao-phap-phan-3"
