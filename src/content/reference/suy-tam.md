@@ -5,6 +5,8 @@ group: than-tam
 aliases: ["tầm", "vitakka", "song tầm", "dvedhāvitakka", "尋", "Ba bất thiện tầm", "Ba ác tầm", "Dục tầm", "Sân tầm", "Hại tầm"]
 summary: "Vitakka — niệm tưởng, ý nghĩ khởi lên và hướng tâm đến một đối tượng; MN19 chia suy tầm thành hai loại: bất thiện (dục, sân, hại) và thiện (ly dục, vô sân, vô hại)."
 posts:
+  - slug: "nidd1-1-dien-giai-kinh-ve-duc"
+    title: "Nidd 1.1 - Diễn Giải Kinh về Dục (Đại Diễn Giải, Kāmasuttaniddesa)"
   - slug: "sa1249-kinh-chan-bo"
     title: "SA1249 - Kinh Chăn Bò (Tạp A-hàm 1249, tương đương MN33)"
   - slug: "mn19-kinh-song-tam-dvedhavitakka"

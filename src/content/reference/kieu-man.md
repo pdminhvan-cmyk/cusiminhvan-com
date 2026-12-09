@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-kieu-man-hero-v1.webp"
 group: phien-nao
 summary: "Tâm so sánh, đặt mình hơn người, và gốc sâu hơn là cảm giác \"tôi là\". Kiết sử bậc trên, chỉ đoạn hết ở quả A-la-hán."
 posts:
+  - slug: "nidd1-3-dien-giai-kinh-nhom-tam-ve-xau-xa"
+    title: "Nidd 1.3 - Diễn Giải Kinh Nhóm Tám về Xấu Xa (Duṭṭhaṭṭhakasuttaniddesa)"
   - slug: "mil5-3-10-cau-hoi-ve-loi-ca-ngoi"
     title: "Mil 5.3.10 - Câu Hỏi về Việc Nói Lời Ca Ngợi (Milinda Vấn Đạo, Vaṇṇabhaṇanapañha)"
   - slug: "mil5-3-8-cau-hoi-ve-bi-thuong-boi-mieng-da"

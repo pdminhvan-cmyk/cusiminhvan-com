@@ -74,6 +74,10 @@ Kinh dạy hai điều song hành: không phản ứng với lời chê và khô
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Đại Diễn Giải:** [Nidd 1.3 - Diễn Giải Kinh Nhóm Tám về Xấu Xa](/blog/nidd1-3-dien-giai-kinh-nhom-tam-ve-xau-xa/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Mahāniddesa, mnd3).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Luân hồi](/tra-cuu/luan-hoi/)

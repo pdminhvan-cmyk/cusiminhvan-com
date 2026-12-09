@@ -36,7 +36,7 @@ export const subcategories: Record<string, { slug: string; name: string; desc: s
     { slug: 'trung-a-ham', name: 'Trung A-hàm', desc: 'Madhyama Āgama (中阿含) — Trung A-hàm thuộc Hán tạng, tương đương Trung Bộ của tạng Pāḷi.' },
     { slug: 'tap-a-ham', name: 'Tạp A-hàm', desc: 'Saṃyukta Āgama (雜阿含) — Tạp A-hàm thuộc Hán tạng; một số kinh là bản tương đương Hán cho Kinh Trung Bộ.', image: '/images/posts/sa1077-hero-v1.webp' },
     { slug: 'kinh-tuong-ung', name: 'Kinh Tương Ưng', desc: 'Saṃyutta Nikāya — Tương Ưng Bộ Kinh: các kinh ngắn xếp theo chủ đề trong tạng Pāḷi; đối chiếu Tạp A-hàm (雜阿含) Hán tạng.' },
-    { slug: 'tieu-bo', name: 'Tiểu Bộ', desc: 'Khuddaka Nikāya — Tiểu Bộ Kinh trong tạng Pāḷi: Tiểu Tụng, Kinh Tập, Phật Tự Thuyết, Phật Thuyết Như Vậy, Thiên Cung Sự, Ngạ Quỷ Sự, Phật Sử, Hạnh Tạng, Trưởng Lão Tăng Kệ, Trưởng Lão Ni Kệ, Phân Tích Đạo, Milinda Vấn Đạo…; nguyên văn Pāḷi, bản Việt và đối chiếu Hán tạng khi có.', image: '/images/posts/khp1-hero-v1.webp' },
+    { slug: 'tieu-bo', name: 'Tiểu Bộ', desc: 'Khuddaka Nikāya — Tiểu Bộ Kinh trong tạng Pāḷi: Tiểu Tụng, Kinh Tập, Phật Tự Thuyết, Phật Thuyết Như Vậy, Thiên Cung Sự, Ngạ Quỷ Sự, Phật Sử, Hạnh Tạng, Trưởng Lão Tăng Kệ, Trưởng Lão Ni Kệ, Phân Tích Đạo, Milinda Vấn Đạo, Diễn Giải…; nguyên văn Pāḷi, bản Việt và đối chiếu Hán tạng khi có.', image: '/images/posts/khp1-hero-v1.webp' },
     { slug: 'kinh-phap-cu', name: 'Kinh Pháp Cú', desc: 'Dhammapada — Kinh Pháp Cú: 423 câu kệ thuộc Tiểu Bộ, tạng Pāḷi; đối chiếu Pháp Cú kinh (法句經) Hán tạng.' },
     { slug: 'kinh-dai-thua', name: 'Kinh Đại Thừa', desc: 'Mahāyāna — các kinh Đại Thừa trong Hán tạng: Bát-nhã Tâm Kinh, Kim Cang, Pháp Hoa…; nguyên văn Hán (CBETA), đối chiếu Phạn văn khi có nguồn, bản Việt và giải thích.' },
   ],

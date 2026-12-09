@@ -8,7 +8,11 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-gioi-cam-thu-hero-v1.webp"
 group: phien-nao
 summary: "Kiết sử thứ ba trong năm hạ phần kiết sử: bám vào giới cấm, nghi lễ, khổ hạnh như thể tự chúng đem lại thanh tịnh; bậc Dự lưu đã đoạn."
-posts: []
+posts:
+  - slug: "nidd1-4-dien-giai-kinh-nhom-tam-ve-trong-sach"
+    title: "Nidd 1.4 - Diễn Giải Kinh Nhóm Tám về Trong Sạch (Suddhaṭṭhakasuttaniddesa)"
+  - slug: "nidd1-3-dien-giai-kinh-nhom-tam-ve-xau-xa"
+    title: "Nidd 1.3 - Diễn Giải Kinh Nhóm Tám về Xấu Xa (Duṭṭhaṭṭhakasuttaniddesa)"
 related: []
 updated: 2026-11-27
 pali: "sīlabbataparāmāsa"

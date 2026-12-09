@@ -74,6 +74,10 @@ Kinh không có văn xuôi; gồm kệ 792-799 theo TTPV. Kệ 792 có lỗi gõ
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Đại Diễn Giải:** [Nidd 1.4 - Diễn Giải Kinh Nhóm Tám về Trong Sạch](/blog/nidd1-4-dien-giai-kinh-nhom-tam-ve-trong-sach/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Mahāniddesa, mnd4).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Nghiệp](/tra-cuu/nghiep/) · [A-la-hán](/tra-cuu/a-la-han/) · [Luân hồi](/tra-cuu/luan-hoi/)

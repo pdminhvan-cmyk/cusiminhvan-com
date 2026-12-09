@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-vien-ly-hero-v1.webp"
 group: tu-tap
 summary: "Sự xa lìa: thân xa chỗ ồn ào, tâm xa dục và pháp bất thiện; trong kinh, tám chi đạo và bảy giác chi được tu tập liên hệ đến viễn ly."
-posts: []
+posts:
+  - slug: "nidd1-2-dien-giai-kinh-nhom-tam-ve-hang"
+    title: "Nidd 1.2 - Diễn Giải Kinh Nhóm Tám về Hang (Guhaṭṭhakasuttaniddesa)"
 related: []
 updated: 2026-11-27
 pali: "viveka"

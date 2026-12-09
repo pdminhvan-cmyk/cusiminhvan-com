@@ -74,6 +74,10 @@ Kinh đặt căn nguyên của khổ vào ý niệm "của tôi" và chỉ ra c�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Đại Diễn Giải:** [Nidd 1.2 - Diễn Giải Kinh Nhóm Tám về Hang](/blog/nidd1-2-dien-giai-kinh-nhom-tam-ve-hang/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Mahāniddesa, mnd2).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Vô thường](/tra-cuu/vo-thuong/) · [Luân hồi](/tra-cuu/luan-hoi/) · [Nghiệp](/tra-cuu/nghiep/)

@@ -5,6 +5,8 @@ group: phien-nao
 aliases: ["pañca kāmaguṇā", "năm dục", "kāmaguṇa", "năm loại dục lạc"]
 summary: "Năm đối tượng của dục lạc qua năm giác quan (sắc, thanh, hương, vị, xúc); trong MN67 là ý nghĩa của 'sợ hãi về nước xoáy'."
 posts:
+  - slug: "nidd1-1-dien-giai-kinh-ve-duc"
+    title: "Nidd 1.1 - Diễn Giải Kinh về Dục (Đại Diễn Giải, Kāmasuttaniddesa)"
   - slug: "ma191-kinh-dai-khong-dai-khong-kinh"
     title: "MA191 - Kinh Đại Không"
   - slug: "ma153-kinh-man-nhan-de-man-nhan-de-kinh"

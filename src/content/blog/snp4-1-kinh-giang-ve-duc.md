@@ -74,6 +74,10 @@ Kinh ngắn mà đủ ba bước: thấy vị ngọt, thấy nguy hiểm, thấy
 
 - **Phật Tự Thuyết:** [Ud 5.6 - Kinh Soṇa](/blog/ud5-6-kinh-sona/): Tôn giả Soṇa Kuṭikaṇṇa tụng trọn mười sáu kinh Phẩm Tám (Aṭṭhakavagga) trước Đức Phật và được Ngài tán thán (Pāli: https://suttacentral.net/ud5.6).
 
+## Đối chiếu các tạng
+
+- **Đại Diễn Giải:** [Nidd 1.1 - Diễn Giải Kinh về Dục](/blog/nidd1-1-dien-giai-kinh-ve-duc/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Mahāniddesa, mnd1).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Vô thường](/tra-cuu/vo-thuong/) · [Luân hồi](/tra-cuu/luan-hoi/) · [Lậu hoặc](/tra-cuu/lau-hoac/)
