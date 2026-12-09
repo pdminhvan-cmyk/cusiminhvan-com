@@ -8,9 +8,23 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-duy-thuc-hero-v1.webp"
 group: dai-thua
 summary: "Học thuyết Đại Thừa cho rằng ngã và pháp đều do thức biến hiện; văn bản gốc thường học là Duy Thức Tam Thập Tụng của Thế Thân."
-posts: []
+posts:
+  - slug: "duy-thuc-phan-tong-quan"
+    title: "Duy Thức từ nguyên bản Phạn: các bản Phạn còn lại và cách đọc"
+  - slug: "duy-thuc-phan-vimsika-1-10"
+    title: "Duy Thức Nhị Thập Luận từ Phạn văn (1): tụng 1–10, ngoại cảnh có thật không?"
+  - slug: "duy-thuc-phan-vimsika-11-22"
+    title: "Duy Thức Nhị Thập Luận từ Phạn văn (2): tụng 11–22, cực vi, hiện lượng và giấc mộng"
+  - slug: "duy-thuc-phan-trimsika-1-4"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (1): tụng 1–4, thức a-lại-da"
+  - slug: "duy-thuc-phan-trimsika-5-8"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (2): tụng 5–8, mạt-na và sáu thức"
+  - slug: "duy-thuc-phan-trimsika-9-16"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (3): tụng 9–16, tâm sở và sự sinh khởi"
+  - slug: "duy-thuc-phan-trimsika-17-30"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (4): tụng 17–30, duy thức, tam tánh và quả vị"
 related: []
-updated: 2026-11-27
+updated: 2026-12-08
 pali: ""
 brahmi: ""
 sanskrit: "vijñaptimātratā"
@@ -50,6 +64,9 @@ relatedTerms: ["bat-thuc", "chung-tu", "tam-tanh", "tam-vo-tanh", "vi-dieu-phap"
 
 Duy Thức là một trong hai dòng lớn của triết học Đại Thừa Ấn Độ, bên cạnh Trung Quán. Đem so với [Vi Diệu Pháp](/tra-cuu/vi-dieu-phap/) Pāḷi, Duy Thức giữ cách phân tích pháp nhưng thêm hai thức sâu và lập ba tánh.
 
+
+
+> **Đối chiếu ngôn ngữ.** Sanskrit **vijñaptimātratā** (विज्ञप्तिमात्रता) · Hán **唯識** · Tạng *rnam par rig pa tsam* · English *consciousness-only / manifestation-only*.
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

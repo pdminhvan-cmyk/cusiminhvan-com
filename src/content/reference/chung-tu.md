@@ -8,9 +8,15 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-chung-tu-hero-v1.webp"
 group: dai-thua
 summary: "Hạt giống được chứa trong a-lại-da thức; nhờ chủng tử chín mà các thức và phân biệt khởi lên, sanh tử nối tiếp."
-posts: []
+posts:
+  - slug: "duy-thuc-phan-trimsika-1-4"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (1): tụng 1–4, thức a-lại-da"
+  - slug: "duy-thuc-phan-trimsika-17-30"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (4): tụng 17–30, duy thức, tam tánh và quả vị"
+  - slug: "duy-thuc-phan-vimsika-1-10"
+    title: "Duy Thức Nhị Thập Luận từ Phạn văn (1): tụng 1–10, ngoại cảnh có thật không?"
 related: []
-updated: 2026-11-27
+updated: 2026-12-08
 pali: "bīja"
 brahmi: "𑀩𑀻𑀚"
 sanskrit: "bīja"
@@ -47,6 +53,9 @@ relatedTerms: ["a-lai-da-thuc", "bat-thuc", "nghiep", "duy-thuc", "mat-na-thuc",
 
 Chủng tử là cách Duy Thức giải thích [nghiệp](/tra-cuu/nghiep/) và quả nối nhau mà không cần một cái ngã thường còn. Trong kinh Pāḷi, hình ảnh hạt giống cũng dùng cho nghiệp, như ví dụ ruộng và hạt giống ở AN 3.76 (xem trang [nghiệp](/tra-cuu/nghiep/)).
 
+
+
+> **Đối chiếu ngôn ngữ.** Sanskrit **bīja** (बीज) · Hán **種子** · Tạng *sa bon* · English *seed*.
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

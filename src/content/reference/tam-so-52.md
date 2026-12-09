@@ -8,9 +8,11 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tam-so-52-hero-v1.webp"
 group: than-tam
 summary: "Những pháp cùng sanh, cùng diệt, cùng đối tượng, cùng chỗ nương với tâm; Vi Diệu Pháp kể 52 tâm sở, chia làm bốn nhóm."
-posts: []
+posts:
+  - slug: "duy-thuc-phan-trimsika-9-16"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (3): tụng 9–16, tâm sở và sự sinh khởi"
 related: []
-updated: 2026-11-27
+updated: 2026-12-08
 pali: "cetasika"
 brahmi: "𑀘𑁂𑀢𑀲𑀺𑀓"
 sanskrit: "caitasika"

@@ -8,9 +8,13 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-luc-thuc-hero-v1.webp"
 group: than-tam
 summary: "Sáu loại thức: nhãn thức, nhĩ thức, tỷ thức, thiệt thức, thân thức, ý thức. Mỗi thức khởi lên do một căn gặp một trần."
-posts: []
+posts:
+  - slug: "duy-thuc-phan-trimsika-5-8"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (2): tụng 5–8, mạt-na và sáu thức"
+  - slug: "duy-thuc-phan-trimsika-9-16"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (3): tụng 9–16, tâm sở và sự sinh khởi"
 related: []
-updated: 2026-11-27
+updated: 2026-12-08
 pali: "cha viññāṇakāyā"
 brahmi: "𑀙 𑀯𑀺𑀜𑁆𑀜𑀸𑀡𑀓𑀸𑀬𑀸"
 english: "Six Classes of Consciousness"

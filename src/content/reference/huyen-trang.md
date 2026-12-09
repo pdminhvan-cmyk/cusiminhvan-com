@@ -6,12 +6,26 @@ summary: "Pháp sư đời Đường (602–664), sang Ấn Độ cầu pháp, v
 posts:
   - slug: "bat-nha-tam-kinh-t251"
     title: "Bát-nhã Ba-la-mật-đa Tâm Kinh (T251, Huyền Trang dịch)"
+  - slug: "duy-thuc-phan-tong-quan"
+    title: "Duy Thức từ nguyên bản Phạn: các bản Phạn còn lại và cách đọc"
+  - slug: "duy-thuc-phan-vimsika-1-10"
+    title: "Duy Thức Nhị Thập Luận từ Phạn văn (1): tụng 1–10, ngoại cảnh có thật không?"
+  - slug: "duy-thuc-phan-vimsika-11-22"
+    title: "Duy Thức Nhị Thập Luận từ Phạn văn (2): tụng 11–22, cực vi, hiện lượng và giấc mộng"
+  - slug: "duy-thuc-phan-trimsika-1-4"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (1): tụng 1–4, thức a-lại-da"
+  - slug: "duy-thuc-phan-trimsika-5-8"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (2): tụng 5–8, mạt-na và sáu thức"
+  - slug: "duy-thuc-phan-trimsika-9-16"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (3): tụng 9–16, tâm sở và sự sinh khởi"
+  - slug: "duy-thuc-phan-trimsika-17-30"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (4): tụng 17–30, duy thức, tam tánh và quả vị"
 related:
   - label: "Cưu-ma-la-thập"
     url: "/tra-cuu/cuu-ma-la-thap/"
   - label: "Bát-nhã"
     url: "/tra-cuu/bat-nha/"
-updated: 2026-11-26
+updated: 2026-12-08
 ---
 
 ## Giới thiệu

@@ -8,9 +8,13 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tam-tanh-hero-v1.webp"
 group: dai-thua
 summary: "Ba tánh của Duy Thức học: biến kế sở chấp, y tha khởi và viên thành thật, cách nhìn mọi pháp từ chấp đến thật."
-posts: []
+posts:
+  - slug: "duy-thuc-phan-tong-quan"
+    title: "Duy Thức từ nguyên bản Phạn: các bản Phạn còn lại và cách đọc"
+  - slug: "duy-thuc-phan-trimsika-17-30"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (4): tụng 17–30, duy thức, tam tánh và quả vị"
 related: []
-updated: 2026-11-27
+updated: 2026-12-08
 pali: ""
 brahmi: ""
 sanskrit: "trisvabhāva"
@@ -49,6 +53,9 @@ relatedTerms: ["tam-vo-tanh", "khong-tanh", "duyen-khoi", "bat-thuc", "a-lai-da-
 
 Y tha khởi gần với [duyên khởi](/tra-cuu/duyen-khoi/) trong kinh Nikaya; viên thành thật là cách Duy Thức nói về [không tánh](/tra-cuu/khong-tanh/) và chân như. Ví dụ dây và rắn là ví dụ quen dùng trong truyền thống giảng Duy Thức, không có trong ba mươi tụng.
 
+
+
+> **Đối chiếu ngôn ngữ.** Sanskrit **trisvabhāva** (त्रिस्वभाव) · Hán **三性** · Tạng *rang bzhin gsum* · English *three natures*.
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

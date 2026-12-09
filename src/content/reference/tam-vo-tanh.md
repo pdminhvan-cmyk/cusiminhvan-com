@@ -8,9 +8,11 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tam-vo-tanh-hero-v1.webp"
 group: dai-thua
 summary: "Ba vô tánh lập trên ba tánh của Duy Thức: tướng vô tánh, sanh vô tánh, thắng nghĩa vô tánh, giải nghĩa câu mọi pháp vô tự tánh."
-posts: []
+posts:
+  - slug: "duy-thuc-phan-trimsika-17-30"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (4): tụng 17–30, duy thức, tam tánh và quả vị"
 related: []
-updated: 2026-11-27
+updated: 2026-12-08
 pali: ""
 brahmi: ""
 english: "Three Non-natures"
@@ -52,6 +54,9 @@ relatedTerms: ["tam-tanh", "khong-tanh", "bat-nha", "bat-thuc", "a-lai-da-thuc",
 
 Tam vô tánh là cách Duy Thức đọc giáo lý [không tánh](/tra-cuu/khong-tanh/) của [Bát-nhã](/tra-cuu/bat-nha/): cái chấp thì không có, cái duyên sanh thì không tự có, còn chân như là chỗ lìa cả hai chấp ngã và pháp.
 
+
+
+> **Đối chiếu ngôn ngữ.** Sanskrit **trividhā niḥsvabhāvatā** (त्रिविधा निःस्वभावता) · Hán **三無性** · Tạng *ngo bo nyid med pa gsum* · English *threefold absence of own-being*.
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

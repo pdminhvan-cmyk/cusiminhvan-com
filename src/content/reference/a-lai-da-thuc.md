@@ -8,9 +8,17 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-a-lai-da-thuc-hero-v1.webp"
 group: dai-thua
 summary: "Thức thứ tám của Duy Thức học, còn gọi tàng thức: chứa giữ hạt giống của mọi pháp, trôi liên tục như dòng thác."
-posts: []
+posts:
+  - slug: "duy-thuc-phan-tong-quan"
+    title: "Duy Thức từ nguyên bản Phạn: các bản Phạn còn lại và cách đọc"
+  - slug: "duy-thuc-phan-trimsika-1-4"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (1): tụng 1–4, thức a-lại-da"
+  - slug: "duy-thuc-phan-trimsika-5-8"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (2): tụng 5–8, mạt-na và sáu thức"
+  - slug: "duy-thuc-phan-trimsika-9-16"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (3): tụng 9–16, tâm sở và sự sinh khởi"
 related: []
-updated: 2026-11-27
+updated: 2026-12-08
 pali: ""
 brahmi: ""
 sanskrit: "ālayavijñāna"
@@ -47,6 +55,9 @@ relatedTerms: ["bat-thuc", "mat-na-thuc", "nghiep", "nhu-lai-tang", "tam-tanh", 
 
 Vì a-lại-da thức giữ hạt giống của [nghiệp](/tra-cuu/nghiep/), Duy Thức dùng nó để giải thích nghiệp nối tiếp qua các đời mà không cần một cái ngã thường còn. Thức thứ bảy [mạt-na](/tra-cuu/mat-na-thuc/) chính là thức chấp a-lại-da làm *ta*.
 
+
+
+> **Đối chiếu ngôn ngữ.** Sanskrit **ālayavijñāna** (आलयविज्ञान) · Hán **阿賴耶識 / 阿梨耶識** · Tạng *kun gzhi rnam par shes pa* · English *storehouse consciousness*.
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

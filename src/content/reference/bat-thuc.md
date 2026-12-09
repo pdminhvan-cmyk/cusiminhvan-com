@@ -8,9 +8,15 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-bat-thuc-hero-v1.webp"
 group: dai-thua
 summary: "Tám thức của Duy Thức học: năm thức giác quan, ý thức, mạt-na thức và a-lại-da thức, gom thành ba năng biến."
-posts: []
+posts:
+  - slug: "duy-thuc-phan-trimsika-1-4"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (1): tụng 1–4, thức a-lại-da"
+  - slug: "duy-thuc-phan-trimsika-5-8"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (2): tụng 5–8, mạt-na và sáu thức"
+  - slug: "duy-thuc-phan-trimsika-9-16"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (3): tụng 9–16, tâm sở và sự sinh khởi"
 related: []
-updated: 2026-11-27
+updated: 2026-12-08
 pali: ""
 brahmi: ""
 english: "Eight Consciousnesses"

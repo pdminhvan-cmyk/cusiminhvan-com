@@ -8,9 +8,15 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-mat-na-thuc-hero-v1.webp"
 group: dai-thua
 summary: "Thức thứ bảy của Duy Thức học, lấy tư lương làm tánh, luôn chấp thức thứ tám làm ta, đi cùng bốn phiền não về ngã."
-posts: []
+posts:
+  - slug: "duy-thuc-phan-tong-quan"
+    title: "Duy Thức từ nguyên bản Phạn: các bản Phạn còn lại và cách đọc"
+  - slug: "duy-thuc-phan-trimsika-1-4"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (1): tụng 1–4, thức a-lại-da"
+  - slug: "duy-thuc-phan-trimsika-5-8"
+    title: "Duy Thức Tam Thập Tụng từ Phạn văn (2): tụng 5–8, mạt-na và sáu thức"
 related: []
-updated: 2026-11-27
+updated: 2026-12-08
 pali: ""
 brahmi: ""
 sanskrit: "manas"
@@ -47,6 +53,9 @@ relatedTerms: ["bat-thuc", "a-lai-da-thuc", "than-kien", "kieu-man", "vo-nga", "
 
 Mạt-na là gốc của chấp ngã ngầm, có cả khi ý thức không suy nghĩ gì về *ta*. Kinh Nikaya không có thức thứ bảy; ý chấp ngã ở đó được nói qua [thân kiến](/tra-cuu/than-kien/) và [mạn](/tra-cuu/kieu-man/). Xem thêm [vô ngã](/tra-cuu/vo-nga/).
 
+
+
+> **Đối chiếu ngôn ngữ.** Sanskrit **manas** (मनस्) · Hán **末那** · Tạng *nyon mongs pa can gyi yid* · English *(afflicted) mind*.
 
 ---
 *Nguồn tra cứu chính thức:* [SuttaCentral](https://suttacentral.net/) (Pāḷi + bản dịch HT. Thích Minh Châu), [CBETA](https://cbetaonline.dila.edu.tw/), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Sanskrit mang tính tham khảo học thuật.

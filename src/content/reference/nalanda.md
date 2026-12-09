@@ -6,10 +6,12 @@ summary: "Thị trấn phồn thịnh gần Rājagaha (nước Magadha), nơi Đ
 posts:
   - slug: "mn56-kinh-uu-ba-ly-upali"
     title: "MN56 — Kinh Ưu-ba-ly (Upāli Sutta)"
+  - slug: "duy-thuc-phan-tong-quan"
+    title: "Duy Thức từ nguyên bản Phạn: các bản Phạn còn lại và cách đọc"
 related:
   - label: "MN56 — Kinh Ưu-ba-ly"
     url: "/blog/mn56-kinh-uu-ba-ly-upali/"
-updated: 2026-10-24
+updated: 2026-12-08
 ---
 
 **Vị trí.** Nālandā là một thị trấn (*nagara*) gần [Rājagaha](/tra-cuu/rajagaha/) thuộc nước Magadha, được mô tả trong MN56 là "phú cường và phồn thịnh, dân chúng đông đúc, nhân dân trù mật" (*iddhā ceva phītā ca bahujanā ākiṇṇamanussā*). Đây chính là địa danh về sau trở nên nổi tiếng với đại học Phật giáo Nālandā (nhiều thế kỷ sau thời Đức Phật).
