@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-niem-hoi-tho-hero-v1.webp"
 group: tu-tap
 summary: "Pháp tu giữ niệm trên hơi thở vào ra, gồm mười sáu bước đi qua thân, thọ, tâm, pháp, làm viên mãn bốn niệm xứ và bảy giác chi."
 posts:
+  - slug: "mil3-1a-dai-pham-co-xe-va-ten-goi"
+    title: "Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi (Milinda Vấn Đạo, Mil 3.1.1-3.1.8)"
   - slug: "sa803-kinh-an-na-ban-na-niem"
     title: "SA803 - Kinh An-na-ban-na Niệm"
   - slug: "ma81-kinh-niem-than-niem-than-kinh"

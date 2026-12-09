@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-niet-ban-hero-v2.webp"
 group: nen-tang
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
+  - slug: "mil3-1a-dai-pham-co-xe-va-ten-goi"
+    title: "Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi (Milinda Vấn Đạo, Mil 3.1.1-3.1.8)"
   - slug: "di-giao-loi-day-cuoi-t389"
     title: "Kinh Di Giáo (T389) - Lời dạy cuối cùng của Đức Phật"
   - slug: "a-di-da-02-chap-tri-danh-hieu-t366"

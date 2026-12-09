@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-vo-nga-hero-v2.webp"
 group: nen-tang
 summary: "Không có một cái tôi thường hằng, làm chủ được, trong năm uẩn hay ngoài năm uẩn. Đặc tướng thứ ba trong ba tướng."
 posts:
+  - slug: "mil3-1a-dai-pham-co-xe-va-ten-goi"
+    title: "Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi (Milinda Vấn Đạo, Mil 3.1.1-3.1.8)"
   - slug: "thang-man-05-nhu-lai-tang-nhat-de-nhat-y-t353"
     title: "Kinh Thắng Man phần 5: Như Lai tạng, một đế và một chỗ nương (T353)"
   - slug: "phap-hoa-16-pham-nhu-lai-tho-luong-t262"

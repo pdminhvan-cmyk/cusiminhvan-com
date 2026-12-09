@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-nhu-ly-tac-y-hero-v1.webp"
 group: tu-tap
 summary: "Chú tâm và suy xét sự việc đúng cách, đúng nguồn gốc của nó; là điều kiện để lậu hoặc, triền cái không khởi và các giác chi phát triển."
-posts: []
+posts:
+  - slug: "mil3-1a-dai-pham-co-xe-va-ten-goi"
+    title: "Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi (Milinda Vấn Đạo, Mil 3.1.1-3.1.8)"
 related: []
 updated: 2026-11-27
 pali: "yoniso manasikāra"

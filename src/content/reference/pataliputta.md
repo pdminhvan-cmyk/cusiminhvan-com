@@ -4,6 +4,8 @@ type: dia-danh
 aliases: ["Pāṭaliputta", "Pataliputta", "Hoa Thị thành", "Patna"]
 summary: "Thị trấn bên sông Hằng, về sau thành kinh đô Magadha (nay là Patna). Nơi Ghoṭamukha xây giảng đường cho chúng Tăng theo lời khuyên của Tôn giả Udena trong MN94."
 posts:
+  - slug: "mil2b-ngoai-thuyet-nagasena-den-sagala"
+    title: "Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala (Milinda Vấn Đạo, Bāhirakathā)"
   - slug: "mn94-kinh-ghotamukha-ghotamukha"
     title: "MN94 — Kinh Ghoṭamukha"
 related:

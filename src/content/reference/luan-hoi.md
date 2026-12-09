@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-luan-hoi-hero-v1.webp"
 group: nen-tang
 summary: "Vòng lưu chuyển sanh tử không có khởi điểm của chúng sanh, do vô minh và tham ái dẫn dắt; chấm dứt khi chứng Niết-bàn."
-posts: []
+posts:
+  - slug: "mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia"
+    title: "Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia (Milinda Vấn Đạo, Bāhirakathā)"
 related: []
 updated: 2026-11-27
 pali: "saṃsāra"

@@ -8,7 +8,11 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-xuat-gia-hero-v1.webp"
 group: tang-doan
 summary: "Rời đời sống gia đình, cạo tóc đắp y, sống không gia đình trong Pháp và Luật để chuyên tâm tu tập giải thoát."
-posts: []
+posts:
+  - slug: "mil2b-ngoai-thuyet-nagasena-den-sagala"
+    title: "Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala (Milinda Vấn Đạo, Bāhirakathā)"
+  - slug: "mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia"
+    title: "Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia (Milinda Vấn Đạo, Bāhirakathā)"
 related: []
 updated: 2026-11-27
 pali: "pabbajjā"

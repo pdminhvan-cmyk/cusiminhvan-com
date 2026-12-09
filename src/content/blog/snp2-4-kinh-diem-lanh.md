@@ -81,6 +81,10 @@ Kinh là một lộ trình tu học trọn vẹn, bắt đầu từ chọn bạn
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/): trưởng lão Āyupāla nêu Kinh Mahāmaṅgala là một trong các kinh khiến vô số chư Thiên lãnh hội Pháp (dẫn kinh).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Thiện tri thức](/tra-cuu/thien-tri-thuc/) · [Ngũ giới](/tra-cuu/ngu-gioi/) · [Niết Bàn](/tra-cuu/niet-ban/)

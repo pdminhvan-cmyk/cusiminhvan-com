@@ -4,6 +4,12 @@ type: thuat-ngu
 group: qua-vi
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "mil2b-ngoai-thuyet-nagasena-den-sagala"
+    title: "Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala (Milinda Vấn Đạo, Bāhirakathā)"
+  - slug: "mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia"
+    title: "Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia (Milinda Vấn Đạo, Bāhirakathā)"
+  - slug: "mil1-mo-dau-milinda-van-dao"
+    title: "Mil 1 - Mở Đầu (Milinda Vấn Đạo, Ārambhakathā)"
   - slug: "a-di-da-01-cuc-lac-t366"
     title: "Kinh A-di-đà (T366) - Bài 1: Cõi Cực Lạc và danh hiệu A-di-đà"
   - slug: "sa1077-kinh-giac"

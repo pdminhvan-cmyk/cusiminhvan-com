@@ -123,6 +123,10 @@ Jotipāla là người học rộng, nhưng chính một người thợ gốm t�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/): tiền kiếp vua Milinda và Nāgasena là vị sa-di và vị tỳ khưu thời Phật Kassapa (liên hệ theo nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Thọ ký](/tra-cuu/tho-ky/) · [Ba-la-mật](/tra-cuu/ba-la-mat/) · [Xuất gia](/tra-cuu/xuat-gia/) · [Tam Bảo](/tra-cuu/tam-bao/) · [Xá-lợi](/tra-cuu/xa-loi/) · [Niết Bàn](/tra-cuu/niet-ban/)

@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Kassapa", "Phật Kassapa", "Kassapa Buddha", "Phật Ca-diếp", "Ca-diếp Phật"]
 summary: "Một vị Phật quá khứ — vị Chánh Ðẳng Giác thứ ba trong bốn vị của hiền kiếp này (Kakusandha, Koṇāgamana, Kassapa, Gotama), ngay trước Đức Phật Gotama. Trong Kinh Ghaṭikāra (MN81), Ngài có đệ tử hộ trì bậc nhất là thợ gốm Ghaṭīkāra, và thanh niên Jotipāla (tiền thân Phật Gotama) xuất gia dưới Ngài."
 posts:
+  - slug: "mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia"
+    title: "Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia (Milinda Vấn Đạo, Bāhirakathā)"
   - slug: "ma63-kinh-ti-ba-lang-ky-ti-ba-lang-ky-kinh"
     title: "MA63 - Kinh Tì-bà-lăng-kỳ (Trung A-hàm 63, tương đương MN81)"
   - slug: "mn81-kinh-ghatikara-ghatikara"

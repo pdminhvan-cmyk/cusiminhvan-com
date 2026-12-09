@@ -1,0 +1,34 @@
+---
+term: "Tôn giả Nāgasena"
+type: nhan-vat
+aliases: ["Nāgasena", "Nagasena", "Na-tiên", "Na Tiên"]
+summary: "Vị A-la-hán trả lời các câu hỏi của vua Milinda trong Milinda Vấn Đạo. Theo phần Ngoại Thuyết, ngài là con Bà-la-môn Sonuttara ở làng Kajaṅgalā, xuất gia với trưởng lão Rohaṇa, học Tam Tạng với Dhammarakkhita và chứng A-la-hán cùng các Tuệ Phân Tích."
+posts:
+  - slug: "mil3-1a-dai-pham-co-xe-va-ten-goi"
+    title: "Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi (Milinda Vấn Đạo, Mil 3.1.1-3.1.8)"
+  - slug: "mil2b-ngoai-thuyet-nagasena-den-sagala"
+    title: "Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala (Milinda Vấn Đạo, Bāhirakathā)"
+  - slug: "mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia"
+    title: "Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia (Milinda Vấn Đạo, Bāhirakathā)"
+  - slug: "mil1-mo-dau-milinda-van-dao"
+    title: "Mil 1 - Mở Đầu (Milinda Vấn Đạo, Ārambhakathā)"
+related:
+  - label: "Vua Milinda"
+    url: "/tra-cuu/milinda/"
+  - label: "Thành Sāgala"
+    url: "/tra-cuu/sagala/"
+  - label: "A-la-hán"
+    url: "/tra-cuu/a-la-han/"
+updated: 2026-12-08
+---
+
+**Giới thiệu.** *Nāgasena* là vị trưởng lão trả lời trong bộ **Milinda Vấn Đạo** (<span class="pali">Milindapañha</span>). Lời giảng của ngài nổi tiếng nhờ các ví dụ đời thường: cỗ xe, cái bóng, người gặt lúa, ngọn đèn.
+
+**Theo Ngoại Thuyết.** Tiền kiếp ngài là vị tỳ khưu thời Phật Kassapa đã nguyện có tài giải mọi câu hỏi; sau đó là Thiên tử Mahāsena, được chư Tăng thỉnh xuống cõi người. Ngài sinh trong nhà Bà-la-môn Sonuttara, thuộc ba bộ Vệ Đà chỉ sau một lần đọc nhưng thấy chúng rỗng không, rồi xuất gia với trưởng lão Rohaṇa, học Vi Diệu Pháp, sau đó học với Assagutta và Dhammarakkhita ở [Pāṭaliputta](/tra-cuu/pataliputta/). Được thầy nhắc rằng thuộc Tam Tạng mà chưa chứng như người chăn bò giữ bò cho người khác, ngài chứng [A-la-hán](/tra-cuu/a-la-han/) ngay trong đêm ấy, rồi đến [Sāgala](/tra-cuu/sagala/) gặp vua [Milinda](/tra-cuu/milinda/).
+
+**Giáo lý tiêu biểu.** Ví dụ cỗ xe: tên “Nāgasena” chỉ là quy ước nương vào năm uẩn, theo nghĩa rốt ráo không có người nào được tìm thấy; đây là cách giải [vô ngã](/tra-cuu/vo-nga/) được trích dẫn nhiều nhất trong truyền thống Theravāda.
+
+**Đối chiếu ngôn ngữ.** Pāḷi: *Nāgasena* · Hán: 那先 Na-tiên (Na-tiên Tỳ-kheo kinh, Taishō 1670, tham khảo) · English: Nāgasena.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral — Milindapañha](https://suttacentral.net/mil), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán mang tính tham khảo học thuật.

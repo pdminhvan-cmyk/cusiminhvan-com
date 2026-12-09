@@ -8,7 +8,13 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-vi-dieu-phap-hero-v1.webp"
 group: than-tam
 summary: "Tạng thứ ba của Tam tạng Pāḷi, gồm bảy bộ, phân tích mọi pháp thành bốn pháp chân đế: tâm, tâm sở, sắc và Niết-bàn."
-posts: []
+posts:
+  - slug: "mil2b-ngoai-thuyet-nagasena-den-sagala"
+    title: "Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala (Milinda Vấn Đạo, Bāhirakathā)"
+  - slug: "mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia"
+    title: "Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia (Milinda Vấn Đạo, Bāhirakathā)"
+  - slug: "mil1-mo-dau-milinda-van-dao"
+    title: "Mil 1 - Mở Đầu (Milinda Vấn Đạo, Ārambhakathā)"
 related: []
 updated: 2026-11-27
 pali: "abhidhamma"

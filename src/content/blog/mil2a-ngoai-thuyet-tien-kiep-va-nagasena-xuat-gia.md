@@ -1,0 +1,146 @@
+---
+title: "Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia (Milinda Vấn Đạo, Bāhirakathā)"
+seoTitle: "Mil 2a - Tiền kiếp Milinda, Nāgasena và chuyện xuất gia"
+description: "Milinda Vấn Đạo, Ngoại Thuyết phần 1: tiền kiếp vị sa-di và vị tỳ khưu thời Phật Kassapa, vua Milinda chất vấn các đạo sư, Nāgasena ra đời và xuất gia."
+pubDate: 2028-04-05T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","tien-kiep","xuat-gia"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Bāhirakathā"
+heroImage: "/images/posts/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia-hero-v1.webp"
+heroAlt: "Cậu bé Nāgasena gặp vị tỳ khưu khất thực trước cổng nhà, minh họa Ngoại Thuyết Milinda Vấn Đạo"
+faq:
+  - { q: "Tiền kiếp của vua Milinda và Nāgasena là gì?", a: "Thời Phật Kassapa, vị sa-di bị vị tỳ khưu đánh vì chậm đổ rác đã nguyện có trí tuệ và tài ứng đối; vị tỳ khưu nguyện có tài giải mọi câu hỏi. Sa-di trở thành vua Milinda, tỳ khưu trở thành Nāgasena." }
+  - { q: "Vì sao Rohaṇa phải đi khất thực bảy năm mười tháng ở nhà Bà-la-môn Sonuttara?", a: "Vì vắng mặt trong cuộc họp của chư Tăng, Rohaṇa nhận hình phạt: chờ đứa bé Nāgasena ra đời, tiếp độ và cho xuất gia." }
+  - { q: "Nāgasena đã nghĩ gì về thầy mình và bị khiển trách ra sao?", a: "Khi mới thọ đại giới, Nāgasena nghĩ thầy mình rỗng không, ngu dốt. Rohaṇa biết ý nghĩ ấy và không thứ lỗi chỉ bằng lời xin lỗi; ngài giao việc: phải chế ngự vua Milinda." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil2, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia* (<span class="pali">Bāhira&shy;kathā, Pubba&shy;yoga</span>). Phần đầu Ngoại Thuyết kể tiền kiếp hai nhân vật thời Phật Kassapa, vua Milinda đánh bại các đạo sư ở xứ Jambudīpa, chư Tăng thỉnh Thiên tử Mahāsena tái sanh làm Nāgasena, Rohaṇa chờ bảy năm mười tháng để độ cậu bé, và Nāgasena xuất gia, học Vi Diệu Pháp.
+
+> 🔗 **Liên hệ trên site:** Phật Kassapa trong [Phật Sử - Đức Phật Kassapa](/blog/bv26-lich-su-duc-phat-kassapa/). Bài trước: [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/); bài kế: [Mil 2b - Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · **Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia** · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · các bài còn lại (sắp đăng).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** các bài (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 2 (<span class="pali">Bāhirakathā</span>, Ngoại Thuyết) là phần truyện dẫn nhập trước các câu hỏi. Bản Việt đặt tên phần này là Sự Liên Hệ Trong Quá Khứ (<span class="pali">pubbayoga</span>). Bài này trích nửa đầu (Pāḷi đoạn 1-46): từ tiền kiếp thời [Phật Kassapa](/tra-cuu/kassapa-phat/) đến lúc Nāgasena nhận lời đi chế ngự vua Milinda.
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Thời Phật Kassapa
+
+<div class="kinh"><div class="kinh-head">Thời Phật Kassapa · Mil 2 Bāhirakathā</div><div class="kinh-body">
+<p class="pali">Pubbayogoti tesaṁ pubbakammaṁ. Atīte kira kassapassa bhagavato sāsane vattamāne gaṅgāya samīpe ekasmiṁ āvāse mahābhikkhusaṅgho paṭivasati, tattha vattasīlasampannā bhikkhū pātova uṭṭhāya yaṭṭhisammajjaniyo ādāya buddhaguṇe āvajjentā aṅgaṇaṁ sammajjitvā kacavarabyūhaṁ karonti.</p>
+<p class="viet">“Nghe nói ở thời quá khứ, trong khi Giáo Pháp của đức Thế Tôn Kassapa đang vận hành, có hội chúng tỳ khưu đông đảo cư ngụ tại một trú xứ cạnh dòng sông.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil2/pli/ms</a></span>
+</div></div>
+
+Vị sa-di ba lần làm ngơ lời nhờ đổ rác, bị vị tỳ khưu đánh; khi đổ rác cậu nguyện có oai lực rực rỡ như mặt trời giữa trưa và có trí tuệ, tài ứng đối như làn sóng sông Gaṅgā.
+
+### 2. Lời nguyện của vị tỳ khưu
+
+<div class="kinh"><div class="kinh-head">Lời nguyện của vị tỳ khưu · Mil 2 Bāhirakathā</div><div class="kinh-body">
+<p class="pali">cintetvā “yāvāhaṁ nibbānaṁ pāpuṇāmi, etthantare nibbattanibbattaṭṭhāne ayaṁ gaṅgāūmivego viya akkhayapaṭibhāno bhaveyyaṁ, iminā pucchitapucchitaṁ sabbaṁ pañhapaṭibhānaṁ vijaṭetuṁ nibbeṭhetuṁ samattho bhaveyyan”ti— patthanaṁ paṭṭhapesi. Te ubhopi devesu ca manussesu ca saṁsarantā ekaṁ buddhantaraṁ khepesuṁ.</p>
+<p class="viet">“Cho đến khi tôi đạt được Niết Bàn, trong khoảng thời gian ấy, tại mỗi nơi được lần lượt sanh ra, mong rằng tôi có tài ứng đối không bị ngập ngừng như là làn sóng ở sông này vậy. … Cả hai người ấy, trong khi luân hồi giữa chư Thiên và loài người, đã trải qua một khoảng thời gian giữa hai vị Phật.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil2/pli/ms</a></span>
+</div></div>
+
+Hai lời nguyện bên dòng sông là gốc của cuộc đối đáp sau này: một người giỏi hỏi, một người giỏi đáp. Xem [luân hồi](/tra-cuu/luan-hoi/).
+
+### 3. Ai bảo hộ thế gian?
+
+<div class="kinh"><div class="kinh-head">Ai bảo hộ thế gian? · Mil 2 Bāhirakathā</div><div class="kinh-body">
+<p class="pali">“ko, bhante kassapa, lokaṁ pāletī”ti? “Pathavī, mahārāja, lokaṁ pāletī”ti. “Yadi, bhante kassapa, pathavī lokaṁ pāleti, atha kasmā avīcinirayaṁ gacchantā sattā pathaviṁ atikkamitvā gacchantī”ti?</p>
+<p class="viet">“Thưa thầy Kassapa, ai bảo hộ thế gian? … Tâu đại vương, trái đất bảo hộ thế gian. … Thưa thầy Kassapa, nếu trái đất bảo hộ thế gian, thế thì vì sao chúng sanh đi đến địa ngục vô gián lại đi ngang qua trái đất trước rồi mới đi đến địa ngục vô gián?”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil2/pli/ms</a></span>
+</div></div>
+
+Vua Milinda lần lượt hỏi sáu đạo sư (Pūraṇa Kassapa, Makkhali Gosāla…) và ai cũng im lặng. Truyện dựng nên một nhà vua sắc sảo, chờ đợi người đối thủ xứng tầm.
+
+### 4. Bảy năm mười tháng khất thực
+
+<div class="kinh"><div class="kinh-head">Bảy năm mười tháng khất thực · Mil 2 Bāhirakathā</div><div class="kinh-body">
+<p class="pali">Āyasmāpi kho rohaṇo tassa paṭisandhiggahaṇato paṭṭhāya dasamāsādhikāni satta vassāni taṁ kulaṁ piṇḍāya pavisanto ekadivasampi kaṭacchumattaṁ bhattaṁ vā uḷuṅkamattaṁ yāguṁ vā abhivādanaṁ vā añjalikammaṁ vā sāmīcikammaṁ vā nālattha, atha kho akkosaññeva paribhāsaññeva paṭilabhati “aticchatha, bhante”ti vacanamattampi vattā nāma nāhosi, dasamāsādhikānaṁ pana sattannaṁ vassānaṁ accayena ekadivasaṁ “aticchatha, bhante”ti vacanamattaṁ alattha.</p>
+<p class="viet">“Về phần đại đức Rohaṇa, kể từ việc chấp nhận sự tiếp nối (tái sanh) của vị Thiên tử, trong khi đi vào khất thực ở gia đình ấy trong thời gian bảy năm mười tháng, đã không nhận được một muỗng cơm, hay là một vá canh, hoặc là sự đảnh lễ, sự chắp tay, hay là hành động thích hợp, dầu là một ngày.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil2/pli/ms</a></span>
+</div></div>
+
+Thiên tử Mahāsena tái sanh vào nhà Bà-la-môn Sonuttara. Sự kiên nhẫn của Rohaṇa là bài học về hạnh nhẫn của người thầy.
+
+### 5. Ba bộ Vệ Đà rỗng không
+
+<div class="kinh"><div class="kinh-head">Ba bộ Vệ Đà rỗng không · Mil 2 Bāhirakathā</div><div class="kinh-body">
+<p class="pali">Atha kho nāgaseno dārako ācariyassa anuyogaṁ datvā pāsādā oruyha pubbavāsanāya coditahadayo rahogato paṭisallīno attano sippassa ādimajjhapariyosānaṁ olokento ādimhi vā majjhe vā pariyosāne vā appamattakampi sāraṁ adisvā “tucchā vata bho ime vedā, palāpā vata bho ime vedā asārā nissārā”ti— vippaṭisārī anattamano ahosi.</p>
+<p class="viet">“Các bộ Vệ Đà này quả là rỗng không!”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil2/pli/ms</a></span>
+</div></div>
+
+Cậu bé học thuộc ba bộ Vệ Đà chỉ với một lần đọc, rồi nhận ra không có cốt lõi trong đó. Sự chán chường ấy mở đường cho cuộc gặp Rohaṇa.
+
+### 6. Thế nào là bậc xuất gia
+
+<div class="kinh"><div class="kinh-head">Thế nào là bậc xuất gia · Mil 2 Bāhirakathā</div><div class="kinh-body">
+<p class="pali">“ko nu kho tvaṁ, mārisa, ediso bhaṇḍukāsāvavasano”ti. “Pabbajito nāmāhaṁ dārakā”ti. “Kena tvaṁ, mārisa, pabbajito nāmāsī”ti? “Pāpakāni malāni pabbājeti, tasmāhaṁ, dāraka, pabbajito nāmā”ti.</p>
+<p class="viet">“Thưa ông, ông là ai mà cạo đầu mặc y ca-sa như vầy? … Này cậu bé, ta được gọi là bậc xuất gia. … Là bậc xuất gia để loại bỏ các điều ô nhiễm xấu xa.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil2/pli/ms</a></span>
+</div></div>
+
+Pāḷi chơi chữ <span class="pali">pabbajita</span> (người xuất gia) và <span class="pali">pabbājeti</span> (tống khứ): xuất gia là tống khứ cấu uế. Xem [xuất gia](/tra-cuu/xuat-gia/).
+
+### 7. Ý nghĩ không thích đáng
+
+<div class="kinh"><div class="kinh-head">Ý nghĩ không thích đáng · Mil 2 Bāhirakathā</div><div class="kinh-body">
+<p class="pali">Upasampanno ca panāyasmā nāgaseno tassā rattiyā accayena pubbaṇhasamayaṁ nivāsetvā pattacīvaramādāya upajjhāyena saddhiṁ gāmaṁ piṇḍāya pavisanto evarūpaṁ parivitakkaṁ uppādesi “tuccho vata me upajjhāyo, bālo vata me upajjhāyo, ṭhapetvā avasesaṁ buddhavacanaṁ paṭhamaṁ maṁ abhidhamme vinesī”ti. Atha kho āyasmā rohaṇo āyasmato nāgasenassa cetasā cetoparivitakkamaññāya āyasmantaṁ nāgasenaṁ etadavoca— “ananucchavikaṁ kho nāgasena parivitakkaṁ vitakkesi, na kho panetaṁ nāgasena tavānucchavikan”ti.</p>
+<p class="viet">“Thầy tế độ của ta quả là rỗng không! Thầy tế độ của ta quả là ngu dốt! … Này Nāgasena, con đã suy tầm về ý nghĩ suy tầm không thích đáng.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil2/pli/ms</a></span>
+</div></div>
+
+Sau khi giảng bảy bộ Vi Diệu Pháp, Nāgasena tự mãn, coi thường thầy. Rohaṇa đọc được tâm ý ấy, một lời nhắc rằng học nhiều chưa phải là tu.
+
+### 8. Hãy để yên một đức vua Milinda
+
+<div class="kinh"><div class="kinh-head">Hãy để yên một đức vua Milinda · Mil 2 Bāhirakathā</div><div class="kinh-body">
+<p class="pali">“Tiṭṭhatu, bhante, eko milindo rājā; sace, bhante, sakalajambudīpe sabbe rājāno āgantvā maṁ pañhaṁ puccheyyuṁ, sabbaṁ taṁ visajjetvā sampadālessāmi, ‘khamatha me, bhante’ti vatvā, ‘na khamāmī’ti vutte tena hi, bhante, imaṁ temāsaṁ kassa santike vasissāmī”ti—āha.</p>
+<p class="viet">“Bạch ngài, xin hãy để yên một đức vua Milinda. Bạch ngài, nếu tất cả các đức vua ở toàn cõi Jambudīpa đi đến để hỏi con câu hỏi, con sẽ trả lời và vạch rõ mọi điều ấy.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil2/pli/ms</a></span>
+</div></div>
+
+Lời xin lỗi chưa đủ; Rohaṇa chỉ thứ lỗi khi Nāgasena chế ngự được vua Milinda. Nāgasena được gửi đến học với Tôn giả Assagutta.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Đoạn 30.1-30.2: Pāḷi kết bằng việc cậu bé hối hận, không vui (<span class="pali">vippaṭisārī anattamano ahosi</span>); câu “Các bộ Vệ Đà này quả là rỗng không!” nằm ở đoạn văn bản Việt cùng chỗ.
+
+## Ý nghĩa
+
+Truyện tiền kiếp không chỉ để kể cho vui. Nó cho thấy cuộc đối đáp nổi tiếng là kết quả của nguyện lực và nhân duyên lâu dài, đồng thời đặt cạnh nhau hai kiểu học: trí nhớ siêu việt của cậu bé thuộc Vệ Đà chỉ sau một lần đọc, và sự khiêm hạ mà Rohaṇa đòi hỏi ở người học trò. Học thuộc Tam Tạng mà còn khinh thầy thì vẫn phải chịu phạt.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Xuất gia](/tra-cuu/xuat-gia/) · [Vi Diệu Pháp](/tra-cuu/vi-dieu-phap/) · [Luân hồi](/tra-cuu/luan-hoi/) · [A-la-hán](/tra-cuu/a-la-han/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/) · [Phật Kassapa](/tra-cuu/kassapa-phat/) · Thành [Sāgala](/tra-cuu/sagala/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 2).
+- Mil 2 Bāhirakathā: [Việt](https://suttacentral.net/mil2/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil2/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

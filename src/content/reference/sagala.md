@@ -1,0 +1,32 @@
+---
+term: "Thành Sāgala"
+type: dia-danh
+aliases: ["Sāgala", "Sagala", "Sāgalā", "Sāgala nagara", "Sialkot"]
+summary: "Thành phố của vua Milinda, trung tâm thương mại của người Yonaka (Hy Lạp), nơi diễn ra các cuộc đối đáp trong Milinda Vấn Đạo. Thường được xác định là Sialkot ngày nay (Punjab, Pakistan)."
+posts:
+  - slug: "mil3-1a-dai-pham-co-xe-va-ten-goi"
+    title: "Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi (Milinda Vấn Đạo, Mil 3.1.1-3.1.8)"
+  - slug: "mil2b-ngoai-thuyet-nagasena-den-sagala"
+    title: "Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala (Milinda Vấn Đạo, Bāhirakathā)"
+  - slug: "mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia"
+    title: "Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia (Milinda Vấn Đạo, Bāhirakathā)"
+  - slug: "mil1-mo-dau-milinda-van-dao"
+    title: "Mil 1 - Mở Đầu (Milinda Vấn Đạo, Ārambhakathā)"
+related:
+  - label: "Vua Milinda"
+    url: "/tra-cuu/milinda/"
+  - label: "Tôn giả Nāgasena"
+    url: "/tra-cuu/nagasena/"
+updated: 2026-12-08
+---
+
+**Giới thiệu.** *Sāgala* là kinh thành của vua [Milinda](/tra-cuu/milinda/). Phần Mở Đầu của Milinda Vấn Đạo tả thành bằng một đoạn văn rất dài: trung tâm thương mại của người xứ Yonaka, có sông núi bao quanh, phố xá ngã tư khéo bố trí, cửa hàng vải vóc xứ Kāsi, hương hoa, châu báu, kho lúa đầy ắp, ví như thành Ālakamandā của chư Thiên.
+
+**Trong Milinda Vấn Đạo.** Thành từng vắng các Sa-môn, Bà-la-môn sáng trí suốt mười hai năm vì không ai đáp được câu hỏi của vua. Tôn giả [Nāgasena](/tra-cuu/nagasena/) trú tại tự viện Saṅkheyya trong thành và gặp vua tại đây.
+
+**Địa lý (tham khảo học thuật).** Giới nghiên cứu thường xác định Sāgala là Sialkot (tỉnh Punjab, Pakistan), kinh đô của vương quốc Ấn-Hy Lạp thời vua Menandros. Trong kinh tạng, Sāgala cũng là thành chính của xứ Madda.
+
+**Đối chiếu ngôn ngữ.** Pāḷi: *Sāgala* · Sanskrit: *Śākala* · English: Sagala (Sialkot).
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral — Milindapañha](https://suttacentral.net/mil1), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Sanskrit và địa lý mang tính tham khảo học thuật.

@@ -1,0 +1,32 @@
+---
+term: "Vua Milinda"
+type: nhan-vat
+aliases: ["Milinda", "Milindo", "Menandros", "Menander", "Di-lan-đà", "Na-tiên Tỳ-kheo kinh"]
+summary: "Vị vua người Yonaka (Hy Lạp) trị vì thành Sāgala, người hỏi trong Milinda Vấn Đạo (Milindapañha). Thường được giới học thuật đồng nhất với vua Ấn-Hy Lạp Menandros I (khoảng thế kỷ II trước Công nguyên)."
+posts:
+  - slug: "mil3-1a-dai-pham-co-xe-va-ten-goi"
+    title: "Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi (Milinda Vấn Đạo, Mil 3.1.1-3.1.8)"
+  - slug: "mil2b-ngoai-thuyet-nagasena-den-sagala"
+    title: "Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala (Milinda Vấn Đạo, Bāhirakathā)"
+  - slug: "mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia"
+    title: "Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia (Milinda Vấn Đạo, Bāhirakathā)"
+  - slug: "mil1-mo-dau-milinda-van-dao"
+    title: "Mil 1 - Mở Đầu (Milinda Vấn Đạo, Ārambhakathā)"
+related:
+  - label: "Tôn giả Nāgasena"
+    url: "/tra-cuu/nagasena/"
+  - label: "Thành Sāgala"
+    url: "/tra-cuu/sagala/"
+updated: 2026-12-08
+---
+
+**Giới thiệu.** *Milinda* là nhân vật hỏi trong bộ **Milinda Vấn Đạo** (<span class="pali">Milindapañha</span>), được truyền thống Miến Điện xếp vào Tiểu Bộ. Bộ sách tả ông là vua thành [Sāgala](/tra-cuu/sagala/), trung tâm thương mại của người Yonaka (cách người Ấn gọi người Hy Lạp), thông minh, học rộng nhiều môn học thuật và rất giỏi biện luận.
+
+**Trong Milinda Vấn Đạo.** Phần Ngoại Thuyết kể tiền kiếp của vua là một vị sa-di thời Phật Kassapa, đã nguyện có trí tuệ và tài ứng đối. Trong đời này, vua lần lượt chất vấn các đạo sư như Pūraṇa Kassapa, Makkhali Gosāla, rồi trưởng lão Āyupāla, và ai cũng im lặng. Khi gặp Tôn giả [Nāgasena](/tra-cuu/nagasena/), vua lần đầu thấy sợ hãi. Các cuộc đối đáp sau đó trở thành nội dung chính của bộ sách.
+
+**Lịch sử (tham khảo học thuật).** Giới nghiên cứu thường đồng nhất Milinda với vua Ấn-Hy Lạp **Menandros I Soter**, trị vì vùng tây bắc Ấn Độ khoảng giữa thế kỷ II trước Công nguyên, kinh đô Sagala (nay là Sialkot, Pakistan). Bản Hán dịch tương ứng một phần là **Na-tiên Tỳ-kheo kinh** (那先比丘經, Taishō 1670), trong đó tên vua phiên âm là Di-lan (彌蘭). Đối chiếu Hán ở đây chỉ mang tính tham khảo.
+
+**Đối chiếu ngôn ngữ.** Pāḷi: *Milinda* · Hy Lạp: *Menandros* · Hán: 彌蘭 (tham khảo) · English: King Milinda / Menander.
+
+---
+*Nguồn tra cứu chính thức:* [SuttaCentral — Milindapañha](https://suttacentral.net/mil), [Digital Pāḷi Dictionary](https://www.dpdict.net/). Đối chiếu Hán/Hy Lạp mang tính tham khảo học thuật.

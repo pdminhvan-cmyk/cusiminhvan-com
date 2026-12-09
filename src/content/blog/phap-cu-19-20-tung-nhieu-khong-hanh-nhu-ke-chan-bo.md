@@ -65,6 +65,7 @@ Chính câu chuyện hai huynh đệ là phép thử cho cặp kệ. Vị thông
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 9 **Song Yếu** <span class="han">雙要品</span>, hai câu <span class="han">巧言多求，放蕩無戒，懷婬怒癡，不惟止觀，聚如群牛，非佛弟子</span> (T 0562b14, SuttaCentral xếp là Verse 167) và <span class="han">時言少求，行道如法，除婬怒癡，覺正意解，見對不起，是佛弟子</span> (T 0562b16, Verse 168). Bản Hán dịch thoáng: thay ảnh "chăn bò đếm bò cho người" bằng ảnh "tụ như bầy bò / chẳng phải đệ tử Phật", nhưng giữ nguyên lõi đối lập giữa tụng suông và hành thật.
 - **English:** *Dhammapada* 19-20, bản dịch Bhikkhu Sujato: *"Much though they may recite scripture, if a negligent person does not apply them, then, like a cowherd who counts the cattle of others, they miss out on the blessings of the ascetic life. … Little though they may recite scripture, if they live in line with the teaching … they share in the blessings of the ascetic life."*
+- **Milinda Vấn Đạo:** [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/): Dhammarakkhita quở Nāgasena thuộc Tam Tạng mà chưa chứng như người chăn bò giữ bò cho người khác (cùng ví dụ).
 
 ## Tra cứu trong bài
 

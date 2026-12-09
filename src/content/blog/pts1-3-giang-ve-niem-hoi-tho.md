@@ -114,6 +114,10 @@ Chuyên luận cho thấy niệm hơi thở trong truyền thống Pāḷi khôn
 
 > *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/): Nāgasena giải hơi thở vào ra là thân hành, không phải sự sống (liên hệ theo đề tài).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Niệm hơi thở](/tra-cuu/niem-hoi-tho/) · [Chánh niệm](/tra-cuu/chanh-niem/) · [Năm triền cái](/tra-cuu/nam-trien-cai/) · [Chỉ quán](/tra-cuu/chi-quan/) · [Tứ niệm xứ](/tra-cuu/tu-niem-xu/)
