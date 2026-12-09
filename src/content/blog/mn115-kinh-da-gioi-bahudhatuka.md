@@ -398,6 +398,7 @@ Không có bản trùng tên nào cần loại.
 | Kết | Ānanda hoan hỷ tín thọ | A-nan và các Tỷ-kheo hoan hỷ phụng hành |
 
 Hai bản giống nhau ở **xương sống**: người ngu là gốc sợ hãi, ảnh dụ lửa, bốn điều thiện xảo, các nhóm giới chính, mười hai xứ, duyên khởi, phần lớn các điều không thể, và tên "Đa giới" cùng "bốn phẩm/bốn chuyển". Khác lớn nhất ở **phần giới** (41 so với 62) và **phần xứ phi xứ** (Pāḷi có thường – lạc – ngã và năm địa vị của người nữ; Hán có nhiều điều về thầy ngoài, tái sanh lần thứ tám, và chuỗi triền cái → niệm xứ → giác chi → giác ngộ). Theo Anālayo, T776 kê 56 giới, các bản còn lại (MA181, Tây Tạng, *Pháp uẩn túc luận*) đều 62 giới (vol. 2, tr. 648); và các luận *Đại Tỳ-bà-sa* và *Câu-xá* đều gắn kinh "Đa giới" với con số 62 giới (vol. 2, tr. 648, chú thích 61). Bài Hán đã đăng trên site: [MA181 - Kinh Đa Giới](/blog/ma181-kinh-da-gioi-da-gioi-kinh/).
+- **Milinda Vấn Đạo:** [Mil 6.1.1 - Câu Hỏi về Việc Hai Đức Phật Không Cùng Xuất Hiện](/blog/mil6-1-1-cau-hoi-ve-viec-hai-duc-phat-khong-cung-xuat-hien/): vì sao không thể có hai bậc Chánh Đẳng Giác cùng sanh lên trong một thế giới (dẫn kinh).
 
 ## Tra cứu trong bài
 

@@ -178,6 +178,7 @@ Bài kinh có cấu trúc hai lớp. **Lớp Thế Tôn** (§1–3) nêu nguyên
 - **Hán tạng:** Trung A-hàm 88, <span class="han">求法經</span> (*Kinh Cầu Pháp*), do Tôn giả Cù-đàm Tăng-già-đề-bà dịch — bản tương đương nội dung đầy đủ của MN3 (cùng chủ đề "cầu Pháp, không cầu ẩm thực" và ví dụ đồ ăn thừa): xem [MA88 - Kinh Cầu Pháp](/blog/ma88-kinh-cau-phap-cau-phap-kinh/). Một khác biệt đáng chú ý: bản Hán mở đầu tại **phía Bắc làng Ngũ-sa-la, trong rừng Thi-nhiếp-hòa** (không phải Kỳ-đà Lâm như bản Pāḷi), nêu danh sách các vị đại đệ tử có mặt, thêm khung Phật đau lưng nằm nghỉ, và nêu hai con đường giữa thay vì một.
 - **English:** *Heirs in the Teaching* (Bhikkhu Sujato) — [suttacentral.net/mn3/en/sujato](https://suttacentral.net/mn3/en/sujato).
 - Các bản khác do SuttaCentral liệt kê (nếu có) **chưa đối chiếu** trong bài này.
+- **Milinda Vấn Đạo:** [Mil 6.1.2 - Câu Hỏi về Tấm Vải của Bà Gotamī](/blog/mil6-1-2-cau-hoi-ve-tam-vai-cua-ba-gotami/): lời "vị tỳ khưu đầu tiên ấy, đối với Ta, là đáng được cúng dường hơn" được dẫn để cho thấy Phật cũng khen sự cúng dường đến người khác (dẫn kinh).
 
 ## Tra cứu trong bài
 

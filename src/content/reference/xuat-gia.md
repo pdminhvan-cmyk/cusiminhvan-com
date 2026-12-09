@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-xuat-gia-hero-v1.webp"
 group: tang-doan
 summary: "Rời đời sống gia đình, cạo tóc đắp y, sống không gia đình trong Pháp và Luật để chuyên tâm tu tập giải thoát."
 posts:
+  - slug: "mil6-1-3-cau-hoi-ve-thuc-hanh-dung-dan"
+    title: "Mil 6.1.3 - Câu Hỏi về Thực Hành Đúng Đắn của Tại Gia và Xuất Gia (Milinda Vấn Đạo, Gihipabbajitasammāpaṭipattipañha)"
+  - slug: "mil5-5-11-cau-hoi-ve-vi-thay-khong-co-thay"
+    title: "Mil 5.5.11 - Câu Hỏi về Vị Thầy Không Có Thầy (Milinda Vấn Đạo, Ācariyānācariyapañha)"
   - slug: "mil5-3-7-cau-hoi-ve-cung-duong-duc-phat"
     title: "Mil 5.3.7 - Câu Hỏi về Sự Cúng Dường Đức Phật (Milinda Vấn Đạo, Buddhapūjanapañha)"
   - slug: "mil3-6-pham-tri-nho"

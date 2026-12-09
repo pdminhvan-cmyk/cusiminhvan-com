@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Ưu-đà", "Upaka", "Ājīvaka Upaka", "異學優陀"]
 summary: "Tu sĩ tà mạng ngoại đạo (Ājīvaka) Đức Phật gặp trên đường từ cây Giác thọ về Ba-la-nại — người đầu tiên nghe Ngài tuyên bố đã thành Phật, nhưng chỉ lắc đầu bỏ đi."
 posts:
+  - slug: "mil5-5-11-cau-hoi-ve-vi-thay-khong-co-thay"
+    title: "Mil 5.5.11 - Câu Hỏi về Vị Thầy Không Có Thầy (Milinda Vấn Đạo, Ācariyānācariyapañha)"
   - slug: "ma204-kinh-la-ma-la-ma-kinh"
     title: "MA204 - Kinh La-ma (Trung A-hàm 204, tương đương MN26)"
 related:

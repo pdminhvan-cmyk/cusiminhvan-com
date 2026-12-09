@@ -96,6 +96,10 @@ Người mẹ nuôi đảnh lễ người con, và nói thẳng rằng trong vò
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 6.1.2 - Câu Hỏi về Tấm Vải của Bà Gotamī](/blog/mil6-1-2-cau-hoi-ve-tam-vai-cua-ba-gotami/): bà Mahāpajāpatī Gotamī tự tay dệt tấm vải dâng Phật, Phật bảo đem cúng Hội Chúng (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Mahāpajāpatī Gotamī](/tra-cuu/mahapajapati-gotami/) · [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/) · [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/) · [Luân hồi](/tra-cuu/luan-hoi/) · [Thanh văn](/tra-cuu/thanh-van/)

@@ -5,6 +5,8 @@ image: "/images/posts/tra-cuu-tu-dieu-de-hero-v2.webp"
 group: nen-tang
 summary: "Bốn chân lý cao quý: Khổ, Tập (nguyên nhân khổ), Diệt (chấm dứt khổ), Đạo (con đường diệt khổ). Nền tảng giáo lý nhà Phật."
 posts:
+  - slug: "mil6-1-1-cau-hoi-ve-viec-hai-duc-phat-khong-cung-xuat-hien"
+    title: "Mil 6.1.1 - Câu Hỏi về Việc Hai Đức Phật Không Cùng Xuất Hiện (Milinda Vấn Đạo, Dvinnaṁbuddhānaṁanuppajjamānapañha)"
   - slug: "mil5-3-4-cau-hoi-ve-loi-noi-gay-gat"
     title: "Mil 5.3.4 - Câu Hỏi về Bản Thể của Lời Nói Gay Gắt (Milinda Vấn Đạo, Pharusavācābhāvapañha)"
   - slug: "mil5-1-5-vua-sivi-bo-thi-mat"

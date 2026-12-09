@@ -3,6 +3,8 @@ term: "Tôn giả Sāriputta (Xá-lợi-phất)"
 type: nhan-vat
 summary: "Một trong hai vị đệ tử tối thắng của Đức Phật, được gọi là Tướng quân Chánh pháp; thầy tế độ của Tôn giả Rāhula, người khuyên Rāhula tu niệm hơi thở trong MN62."
 posts:
+  - slug: "mil6-1-2-cau-hoi-ve-tam-vai-cua-ba-gotami"
+    title: "Mil 6.1.2 - Câu Hỏi về Tấm Vải của Bà Gotamī (Milinda Vấn Đạo, Gotamivatthadānapañha)"
   - slug: "mil5-5-9-cau-hoi-ve-vat-thuc-do-tung-ke"
     title: "Mil 5.5.9 - Câu Hỏi về Vật Thực Do Tụng Kệ (Milinda Vấn Đạo, Gāthābhigītabhojanakathāpañha)"
   - slug: "mil5-4-10-cau-hoi-ve-ban-the-toan-tri-cua-nhu-lai"

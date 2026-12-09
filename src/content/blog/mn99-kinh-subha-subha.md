@@ -320,6 +320,7 @@ Theo danh mục tương đương của SuttaCentral, bản **Hán tạng** tươ
 Lưu ý phân biệt: **MA170 (Kinh Anh Vũ)** đã đăng trên trang là bản Hán tương đương của [MN135 (Tiểu Kinh Nghiệp Phân Biệt)](/blog/mn135-tieu-kinh-nghiep-phan-biet/) — cùng nhân vật Subha nhưng **khác nội dung** (nghiệp – quả), không phải song bản của MN99. Hai bài dễ lẫn vì trùng tên người hỏi.
 
 Phần **Chú giải** (Papañcasūdanī) có giải thích bối cảnh và từ nguyên (vì sao Pokkharasāti có tên ấy, ý nghĩa <span class="deva" lang="pi-Deva">अनुकम्पा</span> *anukampā*…); bài này chỉ dùng Chú giải để nói rõ nghĩa, **chưa đối chiếu** đầy đủ bản Chú giải gốc.
+- **Milinda Vấn Đạo:** [Mil 6.1.3 - Câu Hỏi về Thực Hành Đúng Đắn của Tại Gia và Xuất Gia](/blog/mil6-1-3-cau-hoi-ve-thuc-hanh-dung-dan/): nếu người tại gia thực hành đúng cũng thành tựu, xuất gia có ích gì; Nagasena: xuất gia có vô lượng đức tính (dẫn kinh).
 
 ## Tra cứu trong bài
 

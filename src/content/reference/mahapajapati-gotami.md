@@ -3,6 +3,8 @@ term: "Mahāpajāpatī Gotamī (Ma-ha Ba-xà-ba-đề Cù-đàm-di)"
 type: nhan-vat
 summary: "Dì ruột và mẹ nuôi của Đức Phật, người cho Ngài bú sau khi mẹ ruột mất; trong MN142 bà dâng cặp y tự dệt và được Phật bảo dâng Tăng."
 posts:
+  - slug: "mil6-1-2-cau-hoi-ve-tam-vai-cua-ba-gotami"
+    title: "Mil 6.1.2 - Câu Hỏi về Tấm Vải của Bà Gotamī (Milinda Vấn Đạo, Gotamivatthadānapañha)"
   - slug: "sa276-kinh-nan-da-thuyet-phap"
     title: "SA276 - Kinh Nan-đà Thuyết Pháp (Tạp A-hàm 276, tương đương MN146)"
   - slug: "ma180-kinh-cu-dam-di-cu-dam-di-kinh"

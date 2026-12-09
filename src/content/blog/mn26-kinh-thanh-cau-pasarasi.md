@@ -409,6 +409,7 @@ Lưu ý: bản Pāḷi MN26 **không** kể chi tiết sáu năm khổ hạnh ha
 
 - **Phật Thuyết Như Vậy:** [Iti 45 - Kinh Thiền Tịnh](/blog/iti45-kinh-thien-tinh/): SuttaCentral xếp làm kinh tương đương; lời khuyên Tỷ-kheo ưa ẩn dật thiền định, chuyên chú nội tâm tịnh chỉ (Pāḷi: https://suttacentral.net/iti45).
 - **Milinda Vấn Đạo:** [Mil 5.5.10 - Câu Hỏi về Trạng Thái Không Nỗ Lực](/blog/mil5-5-10-cau-hoi-ve-trang-thai-khong-no-luc/): vì sao Phật sau khi thành đạo nghiêng về không giảng Pháp và chờ Phạm Thiên thỉnh cầu (cùng sự kiện).
+- **Milinda Vấn Đạo:** [Mil 5.5.11 - Câu Hỏi về Trạng Thái Không Có Thầy của Vị Thầy](/blog/mil5-5-11-cau-hoi-ve-vi-thay-khong-co-thay/): bài kệ "Không có ai là thầy của ta" được đặt cạnh lời Phật gọi Āḷāra Kālāma là thầy; Nagasena: thầy về pháp thế gian trước khi giác ngộ (dẫn kinh).
 
 ## Tra cứu trong bài
 

@@ -4,6 +4,8 @@ type: thuat-ngu
 group: tang-doan
 summary: "Món quà dâng cúng có ý hướng phước, nhất là dâng cho người xuất gia; MN142 phân biệt 14 hạng người nhận, 7 cách cúng Tăng và 4 sự thanh tịnh của cúng dường."
 posts:
+  - slug: "mil6-1-2-cau-hoi-ve-tam-vai-cua-ba-gotami"
+    title: "Mil 6.1.2 - Câu Hỏi về Tấm Vải của Bà Gotamī (Milinda Vấn Đạo, Gotamivatthadānapañha)"
   - slug: "ma180-kinh-cu-dam-di-cu-dam-di-kinh"
     title: "MA180 — Kinh Cù-đàm-di"
   - slug: "mn142-kinh-phan-biet-cung-duong-dakkhinavibhanga"

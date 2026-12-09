@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-dau-da-hero-v1.webp"
 group: tu-tap
 summary: "Các hạnh sống đơn giản và nghiêm khắc tự nguyện như ở rừng, chỉ ăn đồ khất thực, mang y may từ vải bỏ, để giảm ham muốn."
 posts:
+  - slug: "mil6-1-3-cau-hoi-ve-thuc-hanh-dung-dan"
+    title: "Mil 6.1.3 - Câu Hỏi về Thực Hành Đúng Đắn của Tại Gia và Xuất Gia (Milinda Vấn Đạo, Gihipabbajitasammāpaṭipattipañha)"
   - slug: "mil5-5-3-cau-hoi-ve-su-it-benh-cua-duc-the-ton"
     title: "Mil 5.5.3 - Câu Hỏi về Sự Ít Bệnh của Đức Thế Tôn (Milinda Vấn Đạo, Buddhaappābādhapañha)"
 related: []

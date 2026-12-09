@@ -354,6 +354,7 @@ Vài điểm thêm theo Anālayo, *A Comparative Study of the Majjhima-nikāya*,
 - **Tên kinh.** Chú giải Trung Bộ có chỗ gọi kinh này là *Dakkhiṇāvisuddhi-sutta*, lấy tên từ phần bốn sự thanh tịnh (Anālayo, tr. 810, chú thích 261).
 
 Tóm lại, cốt lõi giáo lý trùng khớp giữa hai bản: chuyện dâng y, mười bốn hạng người, bảy cách cúng Tăng, bốn loại thanh tịnh. Khác nhau ở thứ tự, ở người kể ơn, ở tiêu chuẩn "giới" (Pāḷi) với "tinh tấn và chánh kiến" (Hán), ở đoạn tỳ-kheo đời sau, và ở bài kệ thứ sáu của bản Hán. Theo cước chú của HT. [Tuệ Sỹ](/tra-cuu/thich-tue-sy/) (*Trung A-hàm*, tập III, tr. 561, chú thích 6), <span class="han">比丘名姓種</span> là tỳ-kheo chỉ có danh tự mà không có thực chất, tương đương <span class="deva" lang="pi-Deva">गोत्रभुनो</span> *gotrabhuno* của bản Pāḷi.
+- **Milinda Vấn Đạo:** [Mil 6.1.2 - Câu Hỏi về Tấm Vải của Bà Gotamī](/blog/mil6-1-2-cau-hoi-ve-tam-vai-cua-ba-gotami/): vì sao Phật bảo bà Gotamī đem tấm vải cúng Hội Chúng; Nagasena: để Tăng được kính trọng sau khi Phật tịch diệt (cùng sự kiện).
 
 ## Tra cứu trong bài
 
