@@ -8,7 +8,7 @@ subcategory: "tieu-bo"
 tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","niet-ban","vi-du","hu-khong"]
 work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Vessantaravagga, Nibbānarūpasaṇṭhānapañha"
 heroImage: "/images/posts/mil6-3-10b-duc-tinh-cua-niet-ban-qua-cac-vi-du-hero-v1.webp"
-heroAlt: "Đỉnh núi tuyết cao ngất vươn lên giữa bầu trời trong, bên dưới là biển mây trải rộng"
+heroAlt: "Người phụ nữ chắp tay trên ban công nhìn dãy núi tuyết cao ngất, hoa bay trong gió"
 faq:
   - { q: "Đại dương giống Niết Bàn ở điểm nào?", a: "Đại dương không chứa xác chết, như Niết Bàn không chứa xác chết của phiền não; đại dương rộng lớn không bị các dòng sông làm đầy, là nơi ở của sinh vật lớn, và trổ hoa bằng sóng." }
   - { q: "Hư không có mười đức tính nào?", a: "Không sanh, không già, không chết, không lìa đời, không sanh lên, khó chế ngự, không bị kẻ trộm lấy đi, không nương tựa, là đường của loài chim, không bị che chắn và vô tận; Niết Bàn cũng vậy." }

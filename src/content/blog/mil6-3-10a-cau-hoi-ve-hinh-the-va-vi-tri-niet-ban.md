@@ -8,7 +8,7 @@ subcategory: "tieu-bo"
 tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","niet-ban","vi-du","vo-vi"]
 work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Vessantaravagga, Nibbānarūpasaṇṭhānapañha"
 heroImage: "/images/posts/mil6-3-10a-cau-hoi-ve-hinh-the-va-vi-tri-niet-ban-hero-v1.webp"
-heroAlt: "Đại dương mênh mông dưới bầu trời rộng, một đóa sen trắng nhô lên khỏi mặt nước phẳng lặng"
+heroAlt: "Vị tu sĩ ngồi thiền bên hồ nước tĩnh, giọt nước lăn trên lá sen không thấm"
 faq:
   - { q: "Có thể chỉ ra hình thể của Niết Bàn không?", a: "Không. Nāgasena nói Niết Bàn không có vật đối chiếu, không thể bằng ví dụ, lý lẽ, nguyên nhân hay suy luận mà chỉ ra hình thể, vị trí, tuổi thọ hay kích thước của nó." }
   - { q: "Không chỉ ra được thì có phải là không có?", a: "Không. Đại dương có thật nhưng không ai đong được lượng nước; chư Thiên thuộc tập thể vô sắc có thật nhưng không chỉ ra được hình thể. Niết Bàn cũng có thật như vậy." }
