@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-tue-panna-hero-v1.webp"
 group: tu-tap
 summary: "Trí biết như thật bốn Thánh đế và sự sanh diệt các pháp; căn và lực chủ đạo trong Ngũ căn, Ngũ lực."
 posts:
+  - slug: "nidd2-6-dien-giai-cau-hoi-cua-tissa-metteyya"
+    title: "Nidd 2.6 - Diễn Giải Câu Hỏi của Tissa Metteyya (Tiểu Diễn Giải)"
+  - slug: "nidd2-5-dien-giai-cau-hoi-cua-ajita"
+    title: "Nidd 2.5 - Diễn Giải Câu Hỏi của Ajita (Tiểu Diễn Giải, Ajitamāṇavapucchāniddesa)"
   - slug: "nidd1-16-dien-giai-kinh-sariputta"
     title: "Nidd 1.16 - Diễn Giải Kinh Sāriputta (Đại Diễn Giải, Sāriputtasuttaniddesa)"
   - slug: "mil8-doan-ket"

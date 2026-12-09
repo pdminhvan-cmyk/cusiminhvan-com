@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-thuc-vinnana-hero-v1.webp"
 group: than-tam
 summary: "Chi thứ ba của mười hai nhân duyên: sáu thức theo sáu căn; thức do duyên mà sanh, không phải một cái tôi trôi lăn."
 posts:
+  - slug: "nidd2-8-dien-giai-cau-hoi-cua-mettagu"
+    title: "Nidd 2.8 - Diễn Giải Câu Hỏi của Mettagū (Tiểu Diễn Giải)"
+  - slug: "nidd2-5-dien-giai-cau-hoi-cua-ajita"
+    title: "Nidd 2.5 - Diễn Giải Câu Hỏi của Ajita (Tiểu Diễn Giải, Ajitamāṇavapucchāniddesa)"
   - slug: "mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian"
     title: "Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian (Milinda Vấn Đạo, Mil 3.3.1-3.3.7)"
 related: []

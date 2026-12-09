@@ -69,6 +69,10 @@ Kinh không bác bỏ người tế lễ bằng tranh luận, mà chỉ ra gốc
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Tiểu Diễn Giải:** [Nidd 2.7 - Diễn Giải Câu Hỏi của Puṇṇaka](/blog/nidd2-7-dien-giai-cau-hoi-cua-punnaka/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Cūḷaniddesa, cnd7).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Hữu (bhava)](/tra-cuu/huu-bhava/) · [Sanh (jāti)](/tra-cuu/sanh-jati/) · [Ái (taṇhā)](/tra-cuu/ai-tanha/)

@@ -74,6 +74,10 @@ Bốn câu hỏi ngắn đi từ chẩn đoán (vô minh, tham muốn, khổ) đ
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Tiểu Diễn Giải:** [Nidd 2.5 - Diễn Giải Câu Hỏi của Ajita](/blog/nidd2-5-dien-giai-cau-hoi-cua-ajita/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Cūḷaniddesa, cnd5).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Luân hồi](/tra-cuu/luan-hoi/)

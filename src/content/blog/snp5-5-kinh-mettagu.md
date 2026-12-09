@@ -77,6 +77,10 @@ Kinh nối thẳng câu hỏi khổ từ đâu với câu trả lời mầm tái
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Tiểu Diễn Giải:** [Nidd 2.8 - Diễn Giải Câu Hỏi của Mettagū](/blog/nidd2-8-dien-giai-cau-hoi-cua-mettagu/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Cūḷaniddesa, cnd8).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Khổ](/tra-cuu/kho/) · [Thủ (upādāna)](/tra-cuu/thu-upadana/) · [Hữu (bhava)](/tra-cuu/huu-bhava/)

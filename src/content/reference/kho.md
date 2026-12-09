@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-kho-hero-v2.webp"
 group: nen-tang
 summary: "Sự bất toại, không vừa ý của đời sống có chấp thủ; Thánh đế thứ nhất trong Tứ Diệu Đế."
 posts:
+  - slug: "nidd2-8-dien-giai-cau-hoi-cua-mettagu"
+    title: "Nidd 2.8 - Diễn Giải Câu Hỏi của Mettagū (Tiểu Diễn Giải)"
+  - slug: "nidd2-5-dien-giai-cau-hoi-cua-ajita"
+    title: "Nidd 2.5 - Diễn Giải Câu Hỏi của Ajita (Tiểu Diễn Giải, Ajitamāṇavapucchāniddesa)"
   - slug: "mil6-3-11-cau-hoi-ve-su-chung-ngo-niet-ban"
     title: "Mil 6.3.11 - Câu Hỏi về Sự Chứng Ngộ Niết Bàn (Milinda Vấn Đạo, Nibbānasacchikaraṇapañha)"
   - slug: "mil6-3-10b-duc-tinh-cua-niet-ban-qua-cac-vi-du"

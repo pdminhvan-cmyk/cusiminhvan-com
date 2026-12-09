@@ -66,6 +66,10 @@ Câu trả lời ngắn mà đủ: không phải người có nhiều, mà ngư�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Tiểu Diễn Giải:** [Nidd 2.6 - Diễn Giải Câu Hỏi của Tissa Metteyya](/blog/nidd2-6-dien-giai-cau-hoi-cua-tissa-metteyya/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Cūḷaniddesa, cnd6).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Ái (taṇhā)](/tra-cuu/ai-tanha/) · [Chánh niệm](/tra-cuu/chanh-niem/) · [Trung đạo](/tra-cuu/trung-dao/)

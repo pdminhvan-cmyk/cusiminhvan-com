@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-niet-ban-hero-v2.webp"
 group: nen-tang
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
+  - slug: "nidd2-7-dien-giai-cau-hoi-cua-punnaka"
+    title: "Nidd 2.7 - Diễn Giải Câu Hỏi của Puṇṇaka (Tiểu Diễn Giải)"
+  - slug: "nidd2-6-dien-giai-cau-hoi-cua-tissa-metteyya"
+    title: "Nidd 2.6 - Diễn Giải Câu Hỏi của Tissa Metteyya (Tiểu Diễn Giải)"
   - slug: "nidd1-16-dien-giai-kinh-sariputta"
     title: "Nidd 1.16 - Diễn Giải Kinh Sāriputta (Đại Diễn Giải, Sāriputtasuttaniddesa)"
   - slug: "nidd1-14-dien-giai-kinh-mot-cach-nhanh-chong"

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-danh-sac-hero-v1.webp"
 group: than-tam
 summary: "Chi thứ tư của mười hai nhân duyên: danh là thọ, tưởng, tư, xúc, tác ý; sắc là bốn đại và sắc do bốn đại tạo ra."
 posts:
+  - slug: "nidd2-5-dien-giai-cau-hoi-cua-ajita"
+    title: "Nidd 2.5 - Diễn Giải Câu Hỏi của Ajita (Tiểu Diễn Giải, Ajitamāṇavapucchāniddesa)"
   - slug: "nidd1-11-dien-giai-kinh-cai-co-va-tranh-cai"
     title: "Nidd 1.11 - Diễn Giải Kinh Cãi Cọ và Tranh Cãi (Kalahavivādasuttaniddesa)"
   - slug: "mil3-2-pham-hanh-trinh"
