@@ -9,6 +9,12 @@ image: "/images/posts/tra-cuu-luan-hoi-hero-v1.webp"
 group: nen-tang
 summary: "Vòng lưu chuyển sanh tử không có khởi điểm của chúng sanh, do vô minh và tham ái dẫn dắt; chấm dứt khi chứng Niết-bàn."
 posts:
+  - slug: "mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1"
+    title: "Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc, phần 1 (Milinda Vấn Đạo, Mil 3.7.1-3.7.8)"
+  - slug: "mil3-6-pham-tri-nho"
+    title: "Mil 3.6 - Phẩm Trí Nhớ (Milinda Vấn Đạo, Sativagga)"
+  - slug: "mil3-5-pham-duc-phat"
+    title: "Mil 3.5 - Phẩm Đức Phật (Milinda Vấn Đạo, Buddhavagga)"
   - slug: "mil3-2-pham-hanh-trinh"
     title: "Mil 3.2 - Phẩm Hành Trình (Milinda Vấn Đạo, Addhānavagga)"
   - slug: "mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia"

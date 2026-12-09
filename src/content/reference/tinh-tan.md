@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-tinh-tan-hero-v1.webp"
 group: tu-tap
 summary: "Sức nỗ lực bền bỉ đoạn ác, làm thiện; có mặt trong năm nhóm của 37 phẩm trợ đạo, cần giữ ở mức quân bình."
 posts:
+  - slug: "mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1"
+    title: "Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc, phần 1 (Milinda Vấn Đạo, Mil 3.7.1-3.7.8)"
+  - slug: "mil3-4-pham-niet-ban"
+    title: "Mil 3.4 - Phẩm Niết Bàn (Milinda Vấn Đạo, Nibbānavagga)"
   - slug: "mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen"
     title: "Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền (Milinda Vấn Đạo, Mil 3.1.9-3.1.16)"
 related: []

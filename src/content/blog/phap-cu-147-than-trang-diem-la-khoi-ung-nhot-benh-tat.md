@@ -65,6 +65,7 @@ Bài kệ là một lời mời nhìn thẳng. <span class="pali">Bimba</span> l
 - **Trưởng Lão Tăng Kệ:** [Thag 10.5 - Tôn giả Kappa](/blog/thag10-5-kappa/): mười câu kệ quán thân như mụt nhọt, vết thương lớn (liên tưởng của người biên soạn).
 - **Trưởng Lão Tăng Kệ:** [Thag 6.14 - Tôn giả Sabbakāmi](/blog/thag6-14-sabbakami/): quán thân bất tịnh được nâng niu, thấy năm dục như bẫy và đoạn tận lậu hoặc (liên tưởng của người biên soạn).
 - **Thiên Cung Sự:** [Vv 16 - Thiên Cung của Sirimā](/blog/vv16-thien-cung-cua-sirima/): Sirimā nghe Pháp, chứng Nhập Lưu, từ cõi trời về đảnh lễ đức Phật.
+- **Milinda Vấn Đạo:** [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/): thân như vết thương lớn có chín cửa, người xuất gia chăm nom mà không bám víu (cùng ví dụ).
 
 ## Tra cứu trong bài
 

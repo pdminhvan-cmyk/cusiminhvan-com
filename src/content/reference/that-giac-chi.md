@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-that-giac-chi-hero-v1.webp"
 group: tu-tap
 summary: "Bảy yếu tố đưa đến giác ngộ: niệm, trạch pháp, tinh tấn, hỷ, khinh an, định, xả; sanh khởi nối tiếp nhau và cần dùng đúng thời."
 posts:
+  - slug: "mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1"
+    title: "Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc, phần 1 (Milinda Vấn Đạo, Mil 3.7.1-3.7.8)"
   - slug: "sa276-kinh-nan-da-thuyet-phap"
     title: "SA276 - Kinh Nan-đà Thuyết Pháp (Tạp A-hàm 276, tương đương MN146)"
   - slug: "sa803-kinh-an-na-ban-na-niem"

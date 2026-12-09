@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-cong-duc-hero-v1.webp"
 group: dai-thua
 summary: "Điều lành do thân, khẩu, ý tạo ra, đem lại an lạc; Thiền tông phân biệt phước hữu lậu với công đức nơi tự tánh."
-posts: []
+posts:
+  - slug: "mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1"
+    title: "Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc, phần 1 (Milinda Vấn Đạo, Mil 3.7.1-3.7.8)"
 related: []
 updated: 2026-11-27
 pali: "puñña"

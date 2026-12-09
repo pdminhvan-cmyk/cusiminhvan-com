@@ -1,0 +1,155 @@
+---
+title: "Mil 3.4 - Phẩm Niết Bàn (Milinda Vấn Đạo, Nibbānavagga)"
+seoTitle: "Mil 3.4 - Phẩm Niết Bàn: sự diệt tận là Niết Bàn"
+description: "Milinda Vấn Đạo, Phẩm Niết Bàn: nước chấm nhiều vị không tách rời, nghiệp làm người không giống nhau, tinh tấn trước khi khát, diệt tận là Niết Bàn."
+pubDate: 2028-04-12T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","niet-ban","nghiep","tinh-tan"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Nibbānavagga"
+heroImage: "/images/posts/mil3-4-pham-niet-ban-hero-v1.webp"
+heroAlt: "Ngọn lửa đã tắt trên nền trời đêm tĩnh lặng, minh họa Niết Bàn là sự diệt tận"
+faq:
+  - { q: "Vì sao Nāgasena nói sự diệt tận là Niết Bàn?", a: "Vị Thánh đệ tử không thích thú, không bám víu các nội và ngoại xứ nên ái diệt; do ái diệt thì thủ, hữu, sanh diệt, và toàn bộ khổ uẩn diệt tận. Sự diệt tận ấy là Niết Bàn." }
+  - { q: "Vì sao loài người không giống nhau?", a: "Như cây cối có trái chua, mặn, đắng, ngọt khác nhau do hạt giống khác nhau, loài người thọ mạng, sức khỏe, sắc đẹp, của cải, trí tuệ khác nhau là do nghiệp khác nhau." }
+  - { q: "Chưa đạt Niết Bàn có biết Niết Bàn là an lạc không?", a: "Biết được. Người tay chân còn lành nghe tiếng rên của người bị chặt tay chân thì biết điều ấy là đau đớn; cũng vậy, nghe những người đã thấy Niết Bàn mà biết Niết Bàn là an lạc." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil3.4.1, mil3.4.2, mil3.4.3, mil3.4.4, mil3.4.5, mil3.4.6, mil3.4.7, mil3.4.8, mil3.4.9, mil3.4.10, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil3.4.1, mil3.4.2, mil3.4.3, mil3.4.4, mil3.4.5, mil3.4.6, mil3.4.7, mil3.4.8, mil3.4.9, mil3.4.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Phẩm Niết Bàn* (<span class="pali">Nibbāna&shy;vagga</span>). Mười câu hỏi của Phẩm Niết Bàn: các tâm sở gom chung không tách rời được, muối và sức nặng, năm xứ do nhiều nghiệp, vì sao loài người khác nhau, tinh tấn phải làm trước, lửa địa ngục, trái đất đặt trên nước và gió, rồi ba câu về [Niết Bàn](/tra-cuu/niet-ban/).
+
+> 🔗 **Liên hệ trên site:** Câu “chúng sanh là chủ nhân của nghiệp” được trích từ [MN135 - Tiểu Kinh Nghiệp Phân Biệt](/blog/mn135-tieu-kinh-nghiep-phan-biet/). Bài trước: [Mil 3.3b](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/); bài kế: [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · **Mil 3.4 - Phẩm Niết Bàn** · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · các bài còn lại (sắp đăng).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** các bài (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 3.4 (<span class="pali">Nibbānavagga</span>, Phẩm Niết Bàn) là phẩm thứ tư của phần Câu Hỏi của Đức Vua Milinda, gồm mười câu hỏi. Phần đầu nối tiếp chủ đề xúc, thọ, tưởng của [Mil 3.3b](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/); phần giữa bàn về [nghiệp](/tra-cuu/nghiep/); ba câu cuối mang tên phẩm.
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Nước chấm nhiều vị
+
+<div class="kinh"><div class="kinh-head">Nước chấm nhiều vị · Mil 3.4.1 Phassādivinibbhujanapañha</div><div class="kinh-body">
+<p class="pali">“Yathā, mahārāja, rañño sūdo arasaṁ vā rasaṁ vā kareyya, so tattha dadhimpi pakkhipeyya, loṇampi pakkhipeyya, siṅgiverampi pakkhipeyya, jīrakampi pakkhipeyya, maricampi pakkhipeyya, aññānipi pakārāni pakkhipeyya, tamenaṁ rājā evaṁ vadeyya, ‘dadhissa me rasaṁ āhara, loṇassa me rasaṁ āhara, siṅgiverassa me rasaṁ āhara, jīrakassa me rasaṁ āhara, maricassa me rasaṁ āhara, sabbesaṁ me pakkhittānaṁ rasaṁ āharā’ti. Sakkā nu kho, mahārāja, tesaṁ rasānaṁ ekatobhāvagatānaṁ vinibbhujitvā vinibbhujitvā rasaṁ āharituṁ ambilattaṁ vā lavaṇattaṁ vā tittakattaṁ vā kaṭukattaṁ vā kasāyattaṁ vā madhurattaṁ vā”ti? “Na hi, bhante, sakkā tesaṁ rasānaṁ ekatobhāvagatānaṁ vinibbhujitvā vinibbhujitvā rasaṁ āharituṁ ambilattaṁ vā lavaṇattaṁ vā tittakattaṁ vā kaṭukattaṁ vā kasāyattaṁ vā madhurattaṁ vā, api ca kho pana sakena sakena lakkhaṇena upaṭṭhahantī”ti. “Evameva kho, mahārāja, na sakkā imesaṁ dhammānaṁ ekatobhāvagatānaṁ vinibbhujitvā vinibbhujitvā nānākaraṇaṁ paññāpetuṁ ‘ayaṁ phasso, ayaṁ vedanā, ayaṁ saññā, ayaṁ cetanā, idaṁ viññāṇaṁ, ayaṁ vitakko, ayaṁ vicāro’ti, api ca kho pana sakena sakena lakkhaṇena upaṭṭhahantī”ti.</p>
+<p class="viet">“Tâu đại vương, tương tợ y như thế đối với các pháp được gom chung thành một bản thể này, không thể nào lần lượt tách rời và chỉ ra sự khác biệt của chúng: ‘cái này là xúc, cái này là thọ, cái này là tưởng, cái này là tư, cái này là thức, cái này là tầm, cái này là tứ,’ mặc dầu chúng hiện diện với đặc điểm riêng của từng pháp một.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.4.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.4.1/pli/ms</a></span>
+</div></div>
+
+Xúc, thọ, tưởng, tư, thức, tầm, tứ cùng sanh trong một sát-na tâm nên không thể nhặt riêng từng thứ ra, dù mỗi thứ có đặc điểm riêng, như các vị trong một chén nước chấm. Xem [xúc](/tra-cuu/xuc/).
+
+### 2. Vì sao loài người không giống nhau
+
+<div class="kinh"><div class="kinh-head">Vì sao loài người không giống nhau · Mil 3.4.4 Kammanānākaraṇapañha</div><div class="kinh-body">
+<p class="pali">“Evameva kho, mahārāja, kammānaṁ nānākaraṇena manussā na sabbe samakā, aññe appāyukā, aññe dīghāyukā, aññe bahvābādhā, aññe appābādhā, aññe dubbaṇṇā, aññe vaṇṇavanto, aññe appesakkhā, aññe mahesakkhā, aññe appabhogā, aññe mahābhogā, aññe nīcakulīnā, aññe mahākulīnā, aññe duppaññā, aññe paññavanto. Bhāsitampetaṁ, mahārāja, bhagavatā— ‘kammassakā, māṇava, sattā kammadāyādā kammayonī kammabandhū kammappaṭisaraṇā, kammaṁ satte vibhajati yadidaṁ hīnappaṇītatāyā’”ti.</p>
+<p class="viet">“Tâu đại vương, tương tợ y như thế vì việc làm khác nhau của các nghiệp mà toàn thể loài người là không giống nhau … Này người thanh niên, chúng sanh là các chủ nhân của nghiệp, là những kẻ thừa tự của nghiệp, có nghiệp là căn nguyên, có nghiệp là thân quyến, có nghiệp là nơi nương tựa, nghiệp phân loại các chúng sanh tức là theo tính chất hạ liệt hay cao quý.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.4.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.4.4/pli/ms</a></span>
+</div></div>
+
+Câu trả lời dùng lại ví dụ cây cối: trái chua hay ngọt tùy hạt giống. Lời Phật được dẫn là câu mở đầu của [MN135](/blog/mn135-tieu-kinh-nghiep-phan-biet/). Xem [nghiệp](/tra-cuu/nghiep/).
+
+### 3. Đào giếng khi đã khát
+
+<div class="kinh"><div class="kinh-head">Đào giếng khi đã khát · Mil 3.4.5 Vāyāmakaraṇapañha</div><div class="kinh-body">
+<p class="pali">“Taṁ kiṁ maññasi, mahārāja, yadā tvaṁ pipāsito bhaveyyāsi, tadā tvaṁ udapānaṁ khaṇāpeyyāsi, taḷākaṁ khaṇāpeyyāsi ‘pānīyaṁ pivissāmī’”ti? “Na hi, bhante”ti. “Evameva kho, mahārāja, sampatte kāle vāyāmo akiccakaro bhavati, paṭikacceva vāyāmo kiccakaro bhavatī”ti. ‘Paṭikacceva taṁ kayirā, yaṁ jaññā hitamattano; Na sākaṭikacintāya, mantā dhīro parakkame.</p>
+<p class="viet">“Tâu đại vương, đại vương nghĩ gì về điều này? Phải chăng khi nào đại vương bị khát thì khi ấy đại vương mới bảo đào giếng nước, mới bảo đào hồ nước (nghĩ rằng): ‘Ta sẽ uống nước’? … Người biết việc nào lợi ích cho mình thì nên làm việc ấy trước. Không có ý nghĩ như kẻ đánh xe bò, bậc thông minh sáng trí nên cố gắng.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.4.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.4.5/pli/ms</a></span>
+</div></div>
+
+Tinh tấn để chấm dứt khổ phải làm trước khi khổ đến, như đào giếng trước khi khát, tập trận trước khi có chiến tranh. Xem [tinh tấn](/tra-cuu/tinh-tan/).
+
+### 4. Bào thai trong bụng cá sấu
+
+<div class="kinh"><div class="kinh-head">Bào thai trong bụng cá sấu · Mil 3.4.6 Nerayikaggiuṇhabhāvapañha</div><div class="kinh-body">
+<p class="pali">“Maññāmi, bhante, kammādhikatena na vilayaṁ gacchatī”ti. “Evameva kho, mahārāja, kammādhikatena nerayikā sattā anekānipi vassasahassāni niraye paccamānā na vilayaṁ gacchanti. Bhāsitampetaṁ, mahārāja, bhagavatā— ‘so na tāva kālaṁ karoti, yāva na taṁ pāpakammaṁ byantīhotī’”ti.</p>
+<p class="viet">“Thưa ngài, trẫm nghĩ do tác động của nghiệp khiến chúng không bị tiêu hoại. … Cho đến khi nào nghiệp ác ấy còn chưa được diệt tận thì chúng sanh địa ngục ấy vẫn không chết.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.4.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.4.6/pli/ms</a></span>
+</div></div>
+
+Vua không tin chúng sanh bị nung nấu ngàn năm mà không tan rã. Nāgasena chỉ ra: đá sỏi tan trong bụng cá sấu cái, nhưng bào thai trong bụng ấy thì không, do sức của nghiệp. Xem [địa ngục](/tra-cuu/dia-nguc/).
+
+### 5. Nước đặt trên gió
+
+<div class="kinh"><div class="kinh-head">Nước đặt trên gió · Mil 3.4.7 Pathavisandhārakapañha</div><div class="kinh-body">
+<p class="pali">Thero dhammakarakena udakaṁ gahetvā rājānaṁ milindaṁ saññāpesi— “yathā, mahārāja, imaṁ udakaṁ vātena ādhāritaṁ, evaṁ tampi udakaṁ vātena ādhāritan”ti.</p>
+<p class="viet">“Vị trưởng lão đã lấy nước bằng bình đựng nước rồi giúp cho đức vua Milinda hiểu được rằng: “Tâu đại vương, nước này được nâng đỡ bởi gió như thế nào thì nước kia cũng được nâng đỡ bởi gió như thế ấy.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.4.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.4.7/pli/ms</a></span>
+</div></div>
+
+Nāgasena múc nước bằng bình lọc nước: nước không rơi vì được gió (không khí) nâng đỡ. Một minh họa bằng việc làm thay vì lời nói.
+
+### 6. Sự diệt tận là Niết Bàn
+
+<div class="kinh"><div class="kinh-head">Sự diệt tận là Niết Bàn · Mil 3.4.8 Nirodhanibbānapañha</div><div class="kinh-body">
+<p class="pali">“Sabbe bālaputhujjanā kho, mahārāja, ajjhattikabāhire āyatane abhinandanti abhivadanti ajjhosāya tiṭṭhanti, te tena sotena vuyhanti, na parimuccanti jātiyā jarāya maraṇena sokena paridevena dukkhehi domanassehi upāyāsehi ‘na parimuccanti dukkhasmā’ti vadāmi. Sutavā ca kho, mahārāja, ariyasāvako ajjhattikabāhire āyatane nābhinandati nābhivadati nājjhosāya tiṭṭhati, tassa taṁ anabhinandato anabhivadato anajjhosāya tiṭṭhato taṇhā nirujjhati, taṇhānirodhā upādānanirodho, upādānanirodhā bhavanirodho, bhavanirodhā jātinirodho, jātinirodhā jarāmaraṇaṁ sokaparidevadukkhadomanassupāyāsā nirujjhanti, evametassa kevalassa dukkhakkhandhassa nirodho hoti, evaṁ kho, mahārāja, nirodho nibbānan”ti.</p>
+<p class="viet">“Tâu đại vương, còn vị Thánh đệ tử, có sự học hỏi, không thích thú không tán thưởng, không bám víu vào các nội và ngoại xứ. Trong khi vị ấy không thích thú không tán thưởng, không bám víu vào các nội và ngoại xứ, ái bị diệt tận; do sự diệt tận của ái, có sự diệt tận của thủ; do sự diệt tận của thủ, có sự diệt tận của hữu; do sự diệt tận của hữu, có sự diệt tận của sanh; do sự diệt tận của sanh, già chết sầu bi khổ ưu não bị diệt tận. Như thế là sự diệt tận của toàn bộ khổ uẩn này. Tâu đại vương, sự diệt tận là Niết Bàn nghĩa là như vậy.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.4.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.4.8/pli/ms</a></span>
+</div></div>
+
+Đây là chuỗi [duyên khởi](/tra-cuu/duyen-khoi/) chiều diệt: ái diệt thì thủ, hữu, sanh, già chết diệt. Xem [ái](/tra-cuu/ai-tanha/), [Niết Bàn](/tra-cuu/niet-ban/).
+
+### 7. Ai đạt được Niết Bàn
+
+<div class="kinh"><div class="kinh-head">Ai đạt được Niết Bàn · Mil 3.4.9 Nibbānalabhanapañha</div><div class="kinh-body">
+<p class="pali">“Na kho, mahārāja, sabbeva labhanti nibbānaṁ, api ca kho, mahārāja, yo sammā paṭipanno abhiññeyye dhamme abhijānāti, pariññeyye dhamme parijānāti, pahātabbe dhamme pajahati, bhāvetabbe dhamme bhāveti, sacchikātabbe dhamme sacchikaroti, so labhati nibbānan”ti.</p>
+<p class="viet">“Tâu đại vương, người nào thực hành chân chánh biết rõ các pháp cần được biết rõ, biết toàn diện các pháp cần được biết toàn diện, dứt bỏ các pháp cần được dứt bỏ, tu tập các pháp cần được tu tập, chứng ngộ các pháp cần được chứng ngộ, người ấy đạt được Niết Bàn.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.4.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.4.9/pli/ms</a></span>
+</div></div>
+
+Năm động từ (biết rõ, biết toàn diện, dứt bỏ, tu tập, chứng ngộ) ứng với bốn nhiệm vụ đối với [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/).
+
+### 8. Biết an lạc khi chưa đạt
+
+<div class="kinh"><div class="kinh-head">Biết an lạc khi chưa đạt · Mil 3.4.10 Nibbānasukhajānanapañha</div><div class="kinh-body">
+<p class="pali">“Aññesaṁ, bhante, chinnahatthapādānaṁ paridevitasaddaṁ sutvā jānanti ‘dukkhaṁ hatthapādacchedanan’”ti. “Evameva kho, mahārāja, yesaṁ diṭṭhaṁ nibbānaṁ, tesaṁ saddaṁ sutvā jānāti ‘sukhaṁ nibbānan’”ti.</p>
+<p class="viet">“Thưa ngài, sau khi lắng nghe tiếng rên rỉ của những người khác có tay chân bị chặt đứt, họ biết được sự chặt đứt tay chân là đau đớn. … Tâu đại vương, tương tợ y như thế sau khi lắng nghe những người đã thấy được Niết Bàn mà biết được Niết Bàn là an lạc.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.4.10/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.4.10/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.4.10/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.4.10/pli/ms</a></span>
+</div></div>
+
+Người chưa chứng có thể biết Niết Bàn là an lạc qua lời của người đã thấy, như biết đau đớn qua tiếng rên của người khác. Đó là niềm tin có lý do, chưa phải tự chứng.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 3.4.10: bản Việt dùng dấu chấm ở cuối câu hỏi “có phải họ có thể biết được sự chặt đứt tay chân là đau đớn.”; Pāḷi là câu hỏi.
+
+## Ý nghĩa
+
+Phẩm này đi từ chi tiết tâm lý (các tâm sở không tách rời) đến lý nghiệp (vì sao người với người khác nhau), đến lời khuyên thực hành (tinh tấn phải làm trước), rồi kết bằng Niết Bàn. Ba câu cuối trả lời gọn: Niết Bàn là sự diệt tận khổ do ái diệt; không phải ai cũng đạt, chỉ người thực hành chân chánh; người chưa đạt vẫn biết được qua người đã thấy. Cách sắp xếp này gợi một con đường: hiểu tâm, hiểu nghiệp, tinh tấn đúng lúc, rồi hướng về sự diệt tận.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Niết Bàn](/tra-cuu/niet-ban/) · [Nghiệp](/tra-cuu/nghiep/) · [Tinh tấn](/tra-cuu/tinh-tan/) · [Ái](/tra-cuu/ai-tanha/) · [Duyên khởi](/tra-cuu/duyen-khoi/) · [Địa ngục](/tra-cuu/dia-nguc/) · [Xúc](/tra-cuu/xuc/) · [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/)
+- **Nhân vật, địa danh:** [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/) · [Đức Phật](/tra-cuu/duc-phat/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 3.4.1, Mil 3.4.2, Mil 3.4.3, Mil 3.4.4, Mil 3.4.5, Mil 3.4.6, Mil 3.4.7, Mil 3.4.8, Mil 3.4.9, Mil 3.4.10).
+- Mil 3.4.1 Phassādivinibbhujanapañha: [Việt](https://suttacentral.net/mil3.4.1/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil3.4.1/pli/ms)
+- Mil 3.4.2 Nāgasenapañha: [Việt](https://suttacentral.net/mil3.4.2/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil3.4.2/pli/ms)
+- Mil 3.4.3 Pañcāyatanakammanibbattapañha: [Việt](https://suttacentral.net/mil3.4.3/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil3.4.3/pli/ms)
+- Mil 3.4.4 Kammanānākaraṇapañha: [Việt](https://suttacentral.net/mil3.4.4/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil3.4.4/pli/ms)
+- Mil 3.4.5 Vāyāmakaraṇapañha: [Việt](https://suttacentral.net/mil3.4.5/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil3.4.5/pli/ms)
+- Mil 3.4.6 Nerayikaggiuṇhabhāvapañha: [Việt](https://suttacentral.net/mil3.4.6/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil3.4.6/pli/ms)
+- Mil 3.4.7 Pathavisandhārakapañha: [Việt](https://suttacentral.net/mil3.4.7/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil3.4.7/pli/ms)
+- Mil 3.4.8 Nirodhanibbānapañha: [Việt](https://suttacentral.net/mil3.4.8/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil3.4.8/pli/ms)
+- Mil 3.4.9 Nibbānalabhanapañha: [Việt](https://suttacentral.net/mil3.4.9/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil3.4.9/pli/ms)
+- Mil 3.4.10 Nibbānasukhajānanapañha: [Việt](https://suttacentral.net/mil3.4.10/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil3.4.10/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

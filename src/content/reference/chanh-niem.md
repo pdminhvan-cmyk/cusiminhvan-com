@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-chanh-niem-hero-v1.webp"
 group: tu-tap
 summary: "Chi thứ bảy của Bát Chánh Đạo: sống quán thân, thọ, tâm, pháp với nhiệt tâm, tỉnh giác, điều phục tham ưu ở đời."
 posts:
+  - slug: "mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1"
+    title: "Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc, phần 1 (Milinda Vấn Đạo, Mil 3.7.1-3.7.8)"
+  - slug: "mil3-6-pham-tri-nho"
+    title: "Mil 3.6 - Phẩm Trí Nhớ (Milinda Vấn Đạo, Sativagga)"
   - slug: "mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen"
     title: "Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền (Milinda Vấn Đạo, Mil 3.1.9-3.1.16)"
   - slug: "ma81-kinh-niem-than-niem-than-kinh"

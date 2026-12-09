@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-dia-nguc-hero-v1.webp"
 group: nghiep-coi
 summary: "Đọa xứ khổ nhất trong năm sanh thú, nơi chúng sanh thọ quả ác nghiệp của chính mình cho đến khi ác nghiệp ấy tiêu trừ."
 posts:
+  - slug: "mil3-4-pham-niet-ban"
+    title: "Mil 3.4 - Phẩm Niết Bàn (Milinda Vấn Đạo, Nibbānavagga)"
   - slug: "ma64-kinh-thien-su-thien-su-kinh"
     title: "MA64 - Kinh Thiên Sứ (Trung A-hàm 64)"
   - slug: "ma199-kinh-si-tue-dia-si-tue-dia-kinh"

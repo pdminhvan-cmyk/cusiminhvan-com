@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tham-hero-v1.webp"
 group: phien-nao
 summary: "Lòng muốn chiếm hữu, căn bản bất thiện thứ nhất trong tam độc; trong mười nghiệp đạo là ý nghiệp mong tài vật của người khác thành của mình."
-posts: []
+posts:
+  - slug: "mil3-6-pham-tri-nho"
+    title: "Mil 3.6 - Phẩm Trí Nhớ (Milinda Vấn Đạo, Sativagga)"
 related: []
 updated: 2026-11-27
 pali: "lobha · abhijjhā"

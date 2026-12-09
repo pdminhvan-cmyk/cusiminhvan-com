@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-vo-nga-hero-v2.webp"
 group: nen-tang
 summary: "Không có một cái tôi thường hằng, làm chủ được, trong năm uẩn hay ngoài năm uẩn. Đặc tướng thứ ba trong ba tướng."
 posts:
+  - slug: "mil3-5-pham-duc-phat"
+    title: "Mil 3.5 - Phẩm Đức Phật (Milinda Vấn Đạo, Buddhavagga)"
   - slug: "mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian"
     title: "Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian (Milinda Vấn Đạo, Mil 3.3.1-3.3.7)"
   - slug: "mil3-2-pham-hanh-trinh"

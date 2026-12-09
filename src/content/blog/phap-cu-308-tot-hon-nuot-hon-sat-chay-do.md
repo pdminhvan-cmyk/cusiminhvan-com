@@ -52,6 +52,7 @@ Bài học không chỉ dành cho người xuất gia. Bất cứ ai sống nh�
 - **English:** *Dhammapada* 308, bản dịch Bhikkhu Sujato: *"It’d be better for the immoral and unrestrained to eat an iron ball, scorching, like a burning flame, than to eat the nation’s alms."*
 - **Phật Thuyết Như Vậy:** [Iti 91 - Kinh Nghề Nuôi Sống](/blog/iti91-kinh-nghe-nuoi-song/): kệ này cũng là bài kệ cuối của Iti 91.
 - **Phật Thuyết Như Vậy:** [Iti 48 - Kinh Đọa Xứ](/blog/iti48-kinh-doa-xu/): kệ này là bài kệ thứ ba của Iti 48, về hai hạng người bị đọa địa ngục (Pāḷi: https://suttacentral.net/iti48).
+- **Milinda Vấn Đạo:** [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/): ví dụ cục sắt nung, làm ác mà không biết thì tội nặng hơn (cùng hình ảnh).
 
 ## Tra cứu trong bài
 

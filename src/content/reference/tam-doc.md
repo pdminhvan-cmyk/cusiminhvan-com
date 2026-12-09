@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tam-doc-hero-v1.webp"
 group: phien-nao
 summary: "Tham, sân, si: ba căn bản bất thiện mà mọi ác nghiệp từ đó sanh ra; kinh ví như ba loại tầm gởi bám cây. Đoạn tận cả ba là Niết-bàn."
-posts: []
+posts:
+  - slug: "mil3-6-pham-tri-nho"
+    title: "Mil 3.6 - Phẩm Trí Nhớ (Milinda Vấn Đạo, Sativagga)"
 related: []
 updated: 2026-11-27
 pali: "tīṇi akusalamūlāni"

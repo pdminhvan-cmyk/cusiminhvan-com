@@ -299,6 +299,7 @@ Lưu ý: SuttaCentral cũng xếp **MA152** vào nhóm này, nhưng MA152 (*Kinh
 Phần **giáo lý** (bảy cặp nghiệp – quả và câu then chốt "nghiệp phân chia chúng sinh") trùng khớp giữa hai bản; khác nhau chủ yếu ở phần tự sự mở đầu, khuôn câu và vài chi tiết liệt kê. Câu chuyện con chó trắng không nằm trong chánh văn MN135; theo các tóm lược thứ cấp tiếng Anh (vd. bản dịch – giới thiệu SD 4.15 của Piya Tan), truyền thống Chú giải Pāḷi cũng kể chuyện này làm nhân duyên của kinh — **chưa đối chiếu bản Chú giải gốc** (kho Chú giải của site hiện chỉ có MN1–50).
 
 - **Phân Tích Đạo:** [Pts 1.6 - Giảng Về Cõi Tái Sanh](/blog/pts1-6-giang-ve-coi-tai-sanh/): tái sanh vào gia tộc giàu sang và các cõi trời do tám nhân hoặc sáu nhân (liên hệ theo đề tài).
+- **Milinda Vấn Đạo:** [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/): Nāgasena dẫn câu "chúng sanh là chủ nhân của nghiệp" để giải vì sao loài người không giống nhau (dẫn kinh).
 
 ## Tra cứu trong bài
 

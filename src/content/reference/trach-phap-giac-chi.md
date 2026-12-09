@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-trach-phap-giac-chi-hero-v1.webp"
 group: tu-tap
 summary: "Giác chi thứ hai: dùng trí tuệ chọn lựa, quán sát các pháp thiện và bất thiện."
-posts: []
+posts:
+  - slug: "mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1"
+    title: "Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc, phần 1 (Milinda Vấn Đạo, Mil 3.7.1-3.7.8)"
 related: []
 updated: 2026-11-27
 pali: "dhammavicayasambojjhaṅga"

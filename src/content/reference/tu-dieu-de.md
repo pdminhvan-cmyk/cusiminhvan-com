@@ -5,6 +5,8 @@ image: "/images/posts/tra-cuu-tu-dieu-de-hero-v2.webp"
 group: nen-tang
 summary: "Bốn chân lý cao quý: Khổ, Tập (nguyên nhân khổ), Diệt (chấm dứt khổ), Đạo (con đường diệt khổ). Nền tảng giáo lý nhà Phật."
 posts:
+  - slug: "mil3-4-pham-niet-ban"
+    title: "Mil 3.4 - Phẩm Niết Bàn (Milinda Vấn Đạo, Nibbānavagga)"
   - slug: "phap-hoa-07-pham-hoa-thanh-du-t262"
     title: "Kinh Pháp Hoa phẩm 7: Phẩm Hóa Thành Dụ - Thành hóa giữa đường hiểm (T262)"
   - slug: "sa1077-kinh-giac"
