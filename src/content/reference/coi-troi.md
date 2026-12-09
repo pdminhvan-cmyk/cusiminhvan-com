@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-coi-troi-hero-v1.webp"
 group: nghiep-coi
 summary: "Thiện thú của chư Thiên, từ sáu cõi trời dục giới lên các cõi sắc giới và vô sắc giới; quả của thiện nghiệp, nhưng vẫn vô thường."
-posts: []
+posts:
+  - slug: "mil5-3-7-cau-hoi-ve-cung-duong-duc-phat"
+    title: "Mil 5.3.7 - Câu Hỏi về Sự Cúng Dường Đức Phật (Milinda Vấn Đạo, Buddhapūjanapañha)"
 related: []
 updated: 2026-11-27
 pali: "devaloka"

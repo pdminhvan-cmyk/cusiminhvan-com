@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tu-niem-xu-hero-v2.webp"
 group: tu-tap
 summary: "Bốn chỗ an trú chánh niệm: quán thân trên thân, thọ trên thọ, tâm trên tâm, pháp trên pháp."
 posts:
+  - slug: "mil5-3-7-cau-hoi-ve-cung-duong-duc-phat"
+    title: "Mil 5.3.7 - Câu Hỏi về Sự Cúng Dường Đức Phật (Milinda Vấn Đạo, Buddhapūjanapañha)"
   - slug: "sa276-kinh-nan-da-thuyet-phap"
     title: "SA276 - Kinh Nan-đà Thuyết Pháp (Tạp A-hàm 276, tương đương MN146)"
   - slug: "sa803-kinh-an-na-ban-na-niem"

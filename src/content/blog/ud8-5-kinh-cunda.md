@@ -129,6 +129,10 @@ Kinh cho thấy Đức Phật lo cho người khác ngay cả khi chính Ngài �
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 5.3.6 - Câu Hỏi về Quả Báu Lớn của Món Thí Thực](/blog/mil5-3-6-cau-hoi-ve-qua-bau-lon-cua-mon-thi-thuc/): vua Milinda hỏi vì sao bữa ăn của Cunda khiến Phật bệnh nặng mà lại có quả báu lớn (cùng sự kiện).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Ānanda](/tra-cuu/ananda/)

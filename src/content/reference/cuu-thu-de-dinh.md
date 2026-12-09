@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-cuu-thu-de-dinh-hero-v1.webp"
 group: tu-tap
 summary: "Chín tầng định tu theo thứ tự: bốn thiền sắc giới, bốn xứ vô sắc, và Diệt thọ tưởng định; tầng sau vượt qua cái mà tầng trước còn giữ."
-posts: []
+posts:
+  - slug: "mil5-3-6-cau-hoi-ve-qua-bau-lon-cua-mon-thi-thuc"
+    title: "Mil 5.3.6 - Câu Hỏi về Quả Báu Lớn của Món Thí Thực (Milinda Vấn Đạo, Piṇḍapātamahapphalapañha)"
 related: []
 updated: 2026-11-27
 pali: "anupubbavihāra"

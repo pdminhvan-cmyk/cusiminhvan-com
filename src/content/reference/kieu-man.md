@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-kieu-man-hero-v1.webp"
 group: phien-nao
 summary: "Tâm so sánh, đặt mình hơn người, và gốc sâu hơn là cảm giác \"tôi là\". Kiết sử bậc trên, chỉ đoạn hết ở quả A-la-hán."
 posts:
+  - slug: "mil5-3-8-cau-hoi-ve-bi-thuong-boi-mieng-da"
+    title: "Mil 5.3.8 - Câu Hỏi về Việc Bị Thương bởi Miểng Đá ở Bàn Chân (Milinda Vấn Đạo, Pādasakalikāhatapañha)"
   - slug: "mil5-3-3-cau-hoi-ve-tuong-ma-am-tang"
     title: "Mil 5.3.3 - Câu Hỏi về Việc Biểu Lộ Vật Được Che Giấu sau Lớp Vải (Milinda Vấn Đạo, Vatthaguyhanidassanapañha)"
   - slug: "sa58-kinh-am-can"

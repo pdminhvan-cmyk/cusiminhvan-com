@@ -4,6 +4,8 @@ type: "nhan-vat"
 aliases: ["Bharadvaja", "Bhāradvāja māṇava"]
 summary: "Thanh niên Bà-la-môn, đệ tử của đại Bà-la-môn Tārukkha; trong MN98 giữ quan điểm 'Bà-la-môn là do thọ sanh', tranh luận với bạn Vāseṭṭha rồi cùng đến hỏi Đức Phật và quy y."
 posts:
+  - slug: "mil5-3-5-cau-hoi-ve-cay-coi-khong-co-tam-tu"
+    title: "Mil 5.3.5 - Câu Hỏi về Bản Thể Không Có Tâm Tư của Cây Cối (Milinda Vấn Đạo, Rukkhaacetanābhāvapañha)"
   - slug: "ma153-kinh-man-nhan-de-man-nhan-de-kinh"
     title: "MA153 — Kinh Man-nhàn-đề"
   - slug: "mn98-kinh-vasattha-vasettha"

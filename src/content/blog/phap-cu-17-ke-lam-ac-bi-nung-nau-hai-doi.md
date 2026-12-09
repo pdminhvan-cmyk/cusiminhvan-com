@@ -60,6 +60,7 @@ Vế thứ ba chỉ ra ngòi lửa: *"Pāpaṁ me katan"ti* — "'Ta đã làm �
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 9 **Song Yếu** <span class="han">雙要品</span>, câu <span class="han">今悔後悔，為惡兩悔，厥為自殃，受罪熱惱</span> (T 0562b11, SuttaCentral xếp là Verse 165). Bản Hán dùng cặp <span class="han">悔</span> (hối) và <span class="han">熱惱</span> (nhiệt não) để diễn chữ <span class="pali">tappati</span> của Pāḷi; nghĩa vẫn thống nhất.
 - **English:** *Dhammapada* 17, bản dịch Bhikkhu Sujato: *"Here they're tormented, hereafter they're tormented, an evildoer is tormented in both places. They're tormented thinking of bad things they've done; when gone to a bad place, they're tormented all the more."*
+- **Milinda Vấn Đạo:** [Mil 5.3.8 - Câu Hỏi về Việc Bị Thương bởi Miểng Đá ở Bàn Chân](/blog/mil5-3-8-cau-hoi-ve-bi-thuong-boi-mieng-da/): tảng đá Devadatta lăn xuống và mảnh vỡ làm chân Phật bị thương (cùng nhân vật).
 
 ## Tra cứu trong bài
 

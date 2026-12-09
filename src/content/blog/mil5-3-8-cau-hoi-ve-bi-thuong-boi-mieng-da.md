@@ -1,0 +1,126 @@
+---
+title: "Mil 5.3.8 - Câu Hỏi về Việc Bị Thương bởi Miểng Đá ở Bàn Chân (Milinda Vấn Đạo, Pādasakalikāhatapañha)"
+seoTitle: "Mil 5.3.8 - Đất nâng chân Phật, sao đá làm Phật bị thương?"
+description: "Milinda Vấn Đạo 5.3.8: đại địa cung kính bước chân Phật, sao miểng đá làm chân Phật bị thương? Nāgasena kể tảng đá Devadatta và mười hai hạng không cung kính."
+pubDate: 2028-05-13T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","devadatta","nghiep","gijjhakuta"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Paṇāmitavagga, Pādasakalikāhatapañha"
+heroImage: "/images/posts/mil5-3-8-cau-hoi-ve-bi-thuong-boi-mieng-da-hero-v1.webp"
+heroAlt: "Tảng đá lớn lăn từ sườn núi bị hai khối đá chặn lại, một mảnh văng ra, minh họa chuyện Devadatta lăn đá"
+faq:
+  - { q: "Chuyện miểng đá là gì?", a: "Devadatta lăn một tảng đá lớn từ núi Linh Thứu xuống để giết Phật. Hai khối đá trồi lên chặn lại, nhưng một mảnh vỡ văng ra làm chân Phật chảy máu." }
+  - { q: "Vì sao miểng đá không né chân Phật như đại địa?", a: "Nāgasena kể mười hai hạng không biết cung kính, và nói mảnh đá rơi không theo hướng quy định, như lá úa bị gió lốc cuốn." }
+  - { q: "Câu cuối nói gì về Devadatta?", a: "Mảnh đá rơi vào chân Phật cũng là tiến trình Devadatta vô ơn tự chuốc lấy khổ đau, vì làm chảy máu Phật là một trong năm nghiệp vô gián." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.3.8, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.3.8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Việc Bị Thương bởi Miểng Đá ở Bàn Chân* (<span class="pali">Pāda&shy;sakalikā&shy;hata&shy;pañha</span>). Câu hỏi đối chọi: đại địa vô tri còn nâng chỗ lõm, hạ chỗ lồi khi Phật đi, sao miểng đá lại làm chân Phật bị thương? Nāgasena đáp: miểng đá rơi do mưu của Devadatta, vuột qua khi hai khối đá hứng tảng đá lớn, như nước vuột qua kẽ tay.
+
+> 🔗 **Liên hệ trên site:** Chuyện Devadatta xem [Pháp Cú 17](/blog/phap-cu-17-ke-lam-ac-bi-nung-nau-hai-doi/) và [Mil 5.2.8](/blog/mil5-2-8-cau-hoi-ve-hoi-chung-khong-bi-chia-re/). Bài trước: [Mil 5.3.7](/blog/mil5-3-7-cau-hoi-ve-cung-duong-duc-phat/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · [Mil 5.1.4 - Câu Hỏi về Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/) · [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/) · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · [Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp](/blog/mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap/) · [Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện](/blog/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien/) · [Mil 5.1.9 - Câu Hỏi về Việc Không Còn Phải Làm Thêm](/blog/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them/) · [Mil 5.1.10 - Câu Hỏi về Năng Lực Thần Thông](/blog/mil5-1-10-cau-hoi-ve-nang-luc-than-thong/) · [Mil 5.2.1 - Câu Hỏi về Các Điều Học Nhỏ Nhặt và Tiểu Tiết](/blog/mil5-2-1-cau-hoi-ve-cac-dieu-hoc-nho-nhat-va-tieu-tiet/) · [Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ](/blog/mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi/) · [Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi Sự Chết](/blog/mil5-2-3-cau-hoi-ve-so-hai-su-chet/) · [Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Bẫy Thần Chết](/blog/mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet/) · [Mil 5.2.5 - Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận](/blog/mil5-2-5-cau-hoi-ve-chuong-ngai-trong-viec-tho-nhan-cua-duc-phat/) · [Mil 5.2.6 - Câu Hỏi về Tội của Người Không Biết](/blog/mil5-2-6-cau-hoi-ve-toi-cua-nguoi-khong-biet/) · [Mil 5.2.7 - Câu Hỏi về Việc Quản Trị Hội Chúng Tỳ Khưu](/blog/mil5-2-7-cau-hoi-ve-viec-quan-tri-hoi-chung-ty-khuu/) · [Mil 5.2.8 - Câu Hỏi về Hội Chúng Không Bị Chia Rẽ](/blog/mil5-2-8-cau-hoi-ve-hoi-chung-khong-bi-chia-re/) · [Mil 5.3.1 - Câu Hỏi về Giáo Pháp Tối Thượng](/blog/mil5-3-1-cau-hoi-ve-giao-phap-toi-thuong/) · [Mil 5.3.2 - Câu Hỏi về Lợi Ích cho Tất Cả Chúng Sanh](/blog/mil5-3-2-cau-hoi-ve-loi-ich-cho-tat-ca-chung-sanh/) · [Mil 5.3.3 - Câu Hỏi về Vật Được Che Giấu sau Lớp Vải](/blog/mil5-3-3-cau-hoi-ve-tuong-ma-am-tang/) · [Mil 5.3.4 - Câu Hỏi về Lời Nói Gay Gắt](/blog/mil5-3-4-cau-hoi-ve-loi-noi-gay-gat/) · [Mil 5.3.5 - Câu Hỏi về Cây Cối Không Có Tâm Tư](/blog/mil5-3-5-cau-hoi-ve-cay-coi-khong-co-tam-tu/) · [Mil 5.3.6 - Câu Hỏi về Quả Báu Lớn của Món Thí Thực](/blog/mil5-3-6-cau-hoi-ve-qua-bau-lon-cua-mon-thi-thuc/) · [Mil 5.3.7 - Câu Hỏi về Sự Cúng Dường Đức Phật](/blog/mil5-3-7-cau-hoi-ve-cung-duong-duc-phat/) · **Mil 5.3.8 - Câu Hỏi về Việc Bị Thương bởi Miểng Đá** · các bài còn lại (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 5.3.8 là câu hỏi thứ tám của Phẩm Đã Bị Giải Tán. Chuyện [Devadatta](/tra-cuu/devadatta/) lăn đá ở núi Gijjhakūṭa được kể trong Luật tạng (Cūḷavagga VII) và chú giải; vết thương ở chân Phật còn được nhắc trong Tương Ưng Bộ (SN 1.38).
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Hai lời đối chọi
+
+<div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.3.8 Pādasakalikāhatapañha</div><div class="kinh-body">
+<p class="pali">“Bhante nāgasena, tumhe bhaṇatha— ‘bhagavato gacchantassa ayaṁ acetanā mahāpathavī ninnaṁ unnamati, unnataṁ onamatī’ti, puna ca bhaṇatha— ‘bhagavato pādo sakalikāya khato’ti. Yā sā sakalikā bhagavato pāde patitā, kissa pana sā sakalikā bhagavato pādā na nivattā.</p>
+<p class="viet">“Thưa ngài Nāgasena, ngài nói rằng: ‘Trong khi đức Thế Tôn đang đi, đại địa cầu không có suy tư này nâng cao lên những chỗ bị lõm xuống và hạ thấp xuống những chỗ bị nhô lên.’ Và thêm nữa, ngài còn nói rằng: ‘Bàn chân của đức Thế Tôn đã bị cắt đứt bởi miểng đá.’ Về miểng đá đã rơi ở bàn chân của đức Thế Tôn, tại sao miểng đá ấy đã không né tránh bàn chân (của đức Thế Tôn).”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/pli/ms</a></span>
+</div></div>
+
+Đại địa vô tri còn biết cung kính, vậy sao miểng đá thì không?
+
+### 2. Tảng đá của Devadatta
+
+<div class="kinh"><div class="kinh-head">Tảng đá của Devadatta · Mil 5.3.8 Pādasakalikāhatapañha</div><div class="kinh-body">
+<p class="pali">“Saccaṁ, mahārāja, atthetaṁ bhagavato gacchantassa ayaṁ acetanā mahāpathavī ninnaṁ unnamati unnataṁ onamati, bhagavato ca pādo sakalikāya khato, na ca pana sā sakalikā attano dhammatāya patitā, devadattassa upakkamena patitā. Devadatto, mahārāja, bahūni jātisatasahassāni bhagavati āghātaṁ bandhi, so tena āghātena ‘mahantaṁ kūṭāgārappamāṇaṁ pāsāṇaṁ bhagavato upari pātessāmī’ti muñci. Atha dve selā pathavito uṭṭhahitvā taṁ pāsāṇaṁ sampaṭicchiṁsu, atha nesaṁ sampahārena pāsāṇato papaṭikā bhijjitvā yena vā tena vā patantī bhagavato pāde patitā”ti.</p>
+<p class="viet">“Tuy nhiên, miểng đá ấy đã không rơi theo bản thể tự nhiên của nó, mà đã rơi do mưu mô của Devadatta. Tâu đại vương, Devadatta đã buộc oan trái với đức Thế Tôn nhiều trăm ngàn kiếp sống. Do sự oan trái ấy, kẻ ấy đã buông ra tảng đá lớn có kích thước bằng ngôi nhà mái nhọn (nghĩ rằng): ‘Ta sẽ làm cho rơi ở phía trên của đức Thế Tôn.’ Khi ấy, có hai khối đá đã trồi lên từ trái đất và đã hứng chịu tảng đá ấy. Rồi do sự va chạm của chúng, có mảnh đá đã bị vỡ ra khỏi tảng đá, trong khi lăn lóc rơi xuống đã rơi ở bàn chân của đức Thế Tôn.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/pli/ms</a></span>
+</div></div>
+
+Mối oan trái kéo dài nhiều trăm ngàn kiếp.
+
+### 3. Nước vuột qua kẽ tay
+
+<div class="kinh"><div class="kinh-head">Nước vuột qua kẽ tay · Mil 5.3.8 Pādasakalikāhatapañha</div><div class="kinh-body">
+<p class="pali">“Sampaṭicchitampi, mahārāja, idhekaccaṁ paggharati pasavati na ṭhānamupagacchati, yathā, mahārāja, udakaṁ pāṇinā gahitaṁ aṅgulantarikāhi paggharati pasavati na ṭhānamupagacchati, khīraṁ takkaṁ madhuṁ sappi telaṁ maccharasaṁ maṁsarasaṁ pāṇinā gahitaṁ aṅgulantarikāhi paggharati pasavati na ṭhānamupagacchati;</p>
+<p class="viet">“Tâu đại vương, giống như nước được giữ lại bởi bàn tay, thì vuột qua các khe hở của ngón tay, trôi đi, rồi mất dạng;”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/pli/ms</a></span>
+</div></div>
+
+Hứng được phần lớn, vẫn có phần vuột qua.
+
+### 4. Mười hai hạng không cung kính
+
+<div class="kinh"><div class="kinh-head">Mười hai hạng không cung kính · Mil 5.3.8 Pādasakalikāhatapañha</div><div class="kinh-body">
+<p class="pali">“Dvādasime, mahārāja, apacitiṁ na karonti. Katame dvādasa? Ratto rāgavasena apacitiṁ na karoti, duṭṭho dosavasena, mūḷho mohavasena, unnato mānavasena, nigguṇo avisesatāya, atithaddho anisedhanatāya, hīno hīnasabhāvatāya, vacanakaro anissaratāya, pāpo kadariyatāya, dukkhāpito paṭidukkhāpanatāya, luddho lobhābhibhūtatāya, āyūhito atthasādhanatāya apacitiṁ na karoti.</p>
+<p class="viet">“Tâu đại vương, có mười hai hạng này không thể hiện sự cung kính. Mười hai hạng nào? Hạng luyến ái do tác động của sự luyến ái không thể hiện sự cung kính, hạng xấu xa do tác động của sân, hạng mê mờ do tác động của si, hạng cao ngạo do tác động của ngã mạn, hạng thiếu tánh tốt do không có ưu điểm, hạng quá bướng bỉnh do thiếu sự răn đe, hạng hạ liệt do bản tánh hạ liệt, hạng làm theo lời sai bảo do thiếu bản lãnh, hạng ác xấu do tánh bỏn xẻn, hạng bị chịu khổ do tánh tự làm cho khổ, hạng tham lam do bị ngự trị bởi tham, hạng bị bận rộn do chuyên chú vào của cải không thể hiện sự cung kính.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/pli/ms</a></span>
+</div></div>
+
+Danh sách này giống một tấm gương soi các lý do khiến người ta không biết kính trọng: tham, sân, si, [kiêu mạn](/tra-cuu/kieu-man/), bỏn xẻn…
+
+### 5. Chiếc lá úa trong gió lốc
+
+<div class="kinh"><div class="kinh-head">Chiếc lá úa trong gió lốc · Mil 5.3.8 Pādasakalikāhatapañha</div><div class="kinh-body">
+<p class="pali">Yathā vā pana, mahārāja, vātamaṇḍalikāya ukkhittaṁ purāṇapaṇṇaṁ animittakatadisaṁ yena vā tena vā patati;</p>
+<p class="viet">“Tâu đại vương, hoặc là giống như chiếc lá úa bị cuốn lên bởi cơn gió lốc thì lăn lóc rơi xuống không theo hướng quy định.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/pli/ms</a></span>
+</div></div>
+
+Mảnh đá không có ý chí, chỉ rơi theo lực va chạm.
+
+### 6. Khổ đau của Devadatta
+
+<div class="kinh"><div class="kinh-head">Khổ đau của Devadatta · Mil 5.3.8 Pādasakalikāhatapañha</div><div class="kinh-body">
+<p class="pali">Api ca, mahārāja, akataññussa kadariyassa devadattassa dukkhānubhavanāya papaṭikā bhagavato pāde patitā”ti.</p>
+<p class="viet">“Tâu đại vương, hơn nữa do tiến trình gánh lấy khổ đau của Devadatta vô ơn, bỏn xẻn mà mảnh đá ấy đã rơi ở bàn chân của đức Thế Tôn.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.8/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.8/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.8/pli/ms</a></span>
+</div></div>
+
+Câu kết chuyển trọng tâm từ vết thương của Phật sang [nghiệp](/tra-cuu/nghiep/) của Devadatta.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 5.3.8, đoạn 6.2: Pāḷi <span class="pali">apaciti</span> là “sự kính trọng, tôn kính”; bản Việt dịch “sự cung kính”.
+
+## Ý nghĩa
+
+Câu hỏi này không cố biến đức Phật thành người không thể bị thương. Nāgasena chấp nhận vết thương là thật, và giải thích nó bằng nhân duyên: ý ác của Devadatta, lực va chạm của đá, mảnh vỡ không định hướng. Danh sách mười hai hạng không biết cung kính là phần đáng suy ngẫm nhất cho người học.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Nghiệp](/tra-cuu/nghiep/) · [Kiêu mạn](/tra-cuu/kieu-man/) · [Tham](/tra-cuu/tham/) · [Tam độc](/tra-cuu/tam-doc/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/) · [Devadatta](/tra-cuu/devadatta/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 5.3.8).
+- Mil 5.3.8 Pādasakalikāhatapañha: [Việt](https://suttacentral.net/mil5.3.8/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil5.3.8/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.
