@@ -80,6 +80,10 @@ Sau các kinh về tranh luận, kinh này vẽ chân dung tích cực: một ng
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Đại Diễn Giải:** [Nidd 1.10 - Diễn Giải Kinh Trước Khi Hoại Rã](/blog/nidd1-10-dien-giai-kinh-truoc-khi-hoai-ra/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Mahāniddesa, mnd10).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Luân hồi](/tra-cuu/luan-hoi/)

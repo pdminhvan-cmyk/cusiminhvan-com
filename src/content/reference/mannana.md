@@ -4,6 +4,8 @@ type: thuat-ngu
 group: than-tam
 summary: "Thao tác tâm cài thêm \"tôi / của tôi\" vào đối tượng sau khi tri giác; theo MN1 là gốc sinh chấp thủ và khổ."
 posts:
+  - slug: "nidd1-12-dien-giai-kinh-su-dan-tran-nho"
+    title: "Nidd 1.12 - Diễn Giải Kinh Sự Dàn Trận Nhỏ (Đại Diễn Giải, Cūḷabyūhasuttaniddesa)"
   - slug: "ma106-kinh-tuong"
     title: "MA106 — Kinh Tưởng"
   - slug: "mn1-kinh-phap-mon-can-ban"

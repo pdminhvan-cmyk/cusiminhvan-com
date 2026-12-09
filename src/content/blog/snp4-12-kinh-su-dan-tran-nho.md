@@ -83,6 +83,10 @@ Byūha là thế trận. Mỗi quan điểm như một thế trận dàn sẵn, 
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Đại Diễn Giải:** [Nidd 1.12 - Diễn Giải Kinh Sự Dàn Trận Nhỏ](/blog/nidd1-12-dien-giai-kinh-su-dan-tran-nho/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Mahāniddesa, mnd12).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Luân hồi](/tra-cuu/luan-hoi/)

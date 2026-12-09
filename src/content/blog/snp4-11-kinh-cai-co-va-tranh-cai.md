@@ -82,6 +82,10 @@ Kinh theo lối truy nguyên từng bước, gợi nhớ cách trình bày của
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Đại Diễn Giải:** [Nidd 1.11 - Diễn Giải Kinh Cãi Cọ và Tranh Cãi](/blog/nidd1-11-dien-giai-kinh-cai-co-va-tranh-cai/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Mahāniddesa, mnd11).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Luân hồi](/tra-cuu/luan-hoi/)

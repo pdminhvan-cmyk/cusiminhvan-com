@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-niet-ban-hero-v2.webp"
 group: nen-tang
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
+  - slug: "nidd1-12-dien-giai-kinh-su-dan-tran-nho"
+    title: "Nidd 1.12 - Diễn Giải Kinh Sự Dàn Trận Nhỏ (Đại Diễn Giải, Cūḷabyūhasuttaniddesa)"
   - slug: "mil7-6-pham-su-tu"
     title: "Mil 7.6 - Phẩm Sư Tử (Milinda Vấn Đạo, Sīhavagga)"
   - slug: "mil6-4-2a-cau-hoi-ve-phap-tu-khuoc"

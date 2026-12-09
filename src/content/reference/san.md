@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-san-hero-v1.webp"
 group: phien-nao
 summary: "Kiết sử thứ năm trong năm hạ phần kiết sử: lòng sân hận, ác ý đối với chúng sanh; Nhất lai làm mỏng, Bất lai đoạn tận."
-posts: []
+posts:
+  - slug: "nidd1-10-dien-giai-kinh-truoc-khi-hoai-ra"
+    title: "Nidd 1.10 - Diễn Giải Kinh Trước Khi Hoại Rã (Đại Diễn Giải, Purābhedasuttaniddesa)"
 related: []
 updated: 2026-11-27
 pali: "byāpāda"

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-thu-upadana-hero-v1.webp"
 group: phien-nao
 summary: "Chi thứ chín của mười hai nhân duyên: bốn cách bám níu là dục thủ, kiến thủ, giới cấm thủ, ngã luận thủ; ái duyên thủ, thủ duyên hữu."
 posts:
+  - slug: "nidd1-10-dien-giai-kinh-truoc-khi-hoai-ra"
+    title: "Nidd 1.10 - Diễn Giải Kinh Trước Khi Hoại Rã (Đại Diễn Giải, Purābhedasuttaniddesa)"
   - slug: "nidd1-8-dien-giai-kinh-pasura"
     title: "Nidd 1.8 - Diễn Giải Kinh Pasūra (Đại Diễn Giải, Pasūrasuttaniddesa)"
   - slug: "nidd1-6-dien-giai-kinh-ve-su-gia"

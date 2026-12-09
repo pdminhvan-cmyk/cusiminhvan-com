@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-xuc-hero-v1.webp"
 group: than-tam
 summary: "Chi thứ sáu của mười hai nhân duyên: sự gặp gỡ của căn, cảnh và thức; xúc duyên thọ."
 posts:
+  - slug: "nidd1-11-dien-giai-kinh-cai-co-va-tranh-cai"
+    title: "Nidd 1.11 - Diễn Giải Kinh Cãi Cọ và Tranh Cãi (Kalahavivādasuttaniddesa)"
+  - slug: "nidd1-10-dien-giai-kinh-truoc-khi-hoai-ra"
+    title: "Nidd 1.10 - Diễn Giải Kinh Trước Khi Hoại Rã (Đại Diễn Giải, Purābhedasuttaniddesa)"
   - slug: "mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc"
     title: "Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc, phần 2 và Kết Thúc (Milinda Vấn Đạo, Mil 3.7.9-3.8)"
   - slug: "mil3-4-pham-niet-ban"

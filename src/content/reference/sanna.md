@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-sanna-hero-v1.webp"
 group: than-tam
 summary: "Uẩn thứ ba trong năm uẩn: sự nhận rõ, ghi nhận đặc điểm đối tượng như màu xanh, vàng, đỏ, trắng."
 posts:
+  - slug: "nidd1-9-dien-giai-kinh-magandiya"
+    title: "Nidd 1.9 - Diễn Giải Kinh Māgandiya (Đại Diễn Giải, Māgaṇḍiyasuttaniddesa)"
   - slug: "sa58-kinh-am-can"
     title: "SA58 - Kinh Ấm Căn (Tạp A-hàm 58, tương đương MN109)"
   - slug: "ma190-kinh-tieu-khong-tieu-khong-kinh"

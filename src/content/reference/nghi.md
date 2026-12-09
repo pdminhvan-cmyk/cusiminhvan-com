@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-nghi-hero-v1.webp"
 group: phien-nao
 summary: "Kiết sử thứ hai trong năm hạ phần kiết sử: sự nghi hoặc, do dự đối với Phật, Pháp, Tăng và con đường; bậc Dự lưu đã đoạn."
-posts: []
+posts:
+  - slug: "nidd1-11-dien-giai-kinh-cai-co-va-tranh-cai"
+    title: "Nidd 1.11 - Diễn Giải Kinh Cãi Cọ và Tranh Cãi (Kalahavivādasuttaniddesa)"
 related: []
 updated: 2026-11-27
 pali: "vicikicchā"
