@@ -8,7 +8,11 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tu-metta-hero-v1.webp"
 group: tu-tap
 summary: "Tâm vô lượng thứ nhất: mong chúng sanh an vui, trải khắp các phương không hận không sân; đối trị sân."
-posts: []
+posts:
+  - slug: "pts2-4-giang-ve-tu-ai"
+    title: "Pts 2.4 - Giảng Về Từ Ái"
+  - slug: "pts3-2-giang-ve-than-thong"
+    title: "Pts 3.2 - Giảng Về Thần Thông"
 related: []
 updated: 2026-11-27
 pali: "mettā"

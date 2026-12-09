@@ -394,6 +394,7 @@ Kinh khép lại bằng một ảnh dụ nghề gốm. Thế Tôn nói Ngài **k
 Theo danh mục tương đương của SuttaCentral, Mahāsuññata Sutta (MN122) có bản Hán tạng tương đương **đầy đủ** là **Trung A-hàm 191** (<span class="han">大空經</span>, *Đại Không kinh*) — nay đã đăng: [MA191 - Kinh Đại Không](/blog/ma191-kinh-dai-khong-dai-khong-kinh/). Hai bài cùng một bài giảng, cùng khung nội dung; khác biệt chính: bản Hán gọi chỗ Như Lai an trú là **"ngoại không"** (thay vì "nội không"), nền định chỉ nêu **một ví dụ bột tắm** (không kê đủ bốn thiền), chỉ nêu **hai oai nghi** (kinh hành, tọa định), và có thêm đoạn hỏi–đáp riêng "vì nghĩa lợi nào Như Lai sống viễn ly" (hai nghĩa). Các bản lẻ Hán dịch, Tây Tạng hay Sanskrit (nếu có trong danh mục) ở đây **chưa đối chiếu**.
 
 Trong tạng Pāḷi, kinh có một "người anh em" là [Tiểu Kinh Không — MN121 (Cūḷasuññata)](https://suttacentral.net/mn121): MN121 nêu cách tuần tự an trú Không qua các tưởng (tưởng rừng, tưởng đất, bốn vô sắc, vô tướng tâm định), còn MN122 bàn pháp trú Không trong đời sống Tăng đoàn và các phiền lụy của viễn ly. Hai bài bổ túc cho nhau nhưng **không phải hai bản song song của cùng một bài giảng**.
+- **Phân Tích Đạo:** [Pts 2.10 - Giảng Về Không Tánh](/blog/pts2-10-giang-ve-khong-tanh/): Phân Tích Đạo giải các loại không (suñña) theo từng pháp (liên hệ theo đề tài).
 
 ## Tra cứu trong bài
 

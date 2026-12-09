@@ -77,6 +77,10 @@ Bài kệ đặt lòng từ trên một nền đạo đức cụ thể: ngay th�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Phân Tích Đạo:** [Pts 2.4 - Giảng Về Từ Ái](/blog/pts2-4-giang-ve-tu-ai/): Phân Tích Đạo giải tâm từ biến mãn không giới hạn, có giới hạn và theo phương hướng, gắn với năm căn, năm lực, bảy giác chi (liên hệ theo đề tài).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Từ bi](/tra-cuu/tu-bi/) · [Tứ vô lượng tâm](/tra-cuu/tu-vo-luong-tam/) · [Tà kiến](/tra-cuu/ta-kien/) · [Niết Bàn](/tra-cuu/niet-ban/)

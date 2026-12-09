@@ -167,6 +167,7 @@ Thứ ba, trình tự các chặng không tùy tiện. Theo Chú giải, sở d�
 - **Trong nội bộ Trung Bộ:** MN121 đi liền trước [MN122 — Đại Kinh Không (<span class="deva" lang="pi-Deva">महासुञ्ञत</span> *Mahāsuññata*)](https://suttacentral.net/mn122), bài khai triển rộng hơn về hạnh sống "Không". Bốn tâm giải thoát — vô lượng, vô sở hữu, **không** (<span class="deva" lang="pi-Deva">सुञ्ञता</span> *suññatā*), vô tướng — được bàn trong [MN43 — Đại Kinh Phương Quảng](/blog/mn43-dai-kinh-phuong-quang-mahavedalla/).
 - **English:** *The Shorter Discourse on Emptiness* (Bhikkhu Sujato).
 - **Phân Tích Đạo:** [Pts 1.5 - Giảng Về Giải Thoát](/blog/pts1-5-giang-ve-giai-thoat/): không tánh giải thoát, vô tướng giải thoát, vô nguyện giải thoát (liên hệ theo đề tài).
+- **Phân Tích Đạo:** [Pts 2.10 - Giảng Về Không Tánh](/blog/pts2-10-giang-ve-khong-tanh/): Phân Tích Đạo giải các loại không (suñña) theo từng pháp (liên hệ theo đề tài).
 
 ## Tra cứu trong bài
 

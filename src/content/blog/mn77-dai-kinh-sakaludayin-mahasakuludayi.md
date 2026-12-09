@@ -247,6 +247,7 @@ Năm pháp thật mà Ngài nêu dựng theo trục quen thuộc **giới – đ
 - **Hán tạng:** bản tương đương là [MA207 - Kinh Tiễn Mao](/blog/ma207-kinh-tien-mao-tien-mao-kinh/) (Trung A-hàm 207), **đã đăng và đã đối chiếu**. Khung lập luận trùng khít (năm pháp khổ hạnh bị bác → năm pháp thật); khác lớn nhất là bản Hán **gọn hơn hẳn** — pháp thật thứ năm chỉ nêu túc mạng trí và lậu tận trí, không trải thành mười chín pháp môn; chi tiết cũng lệch nhẹ (bản Hán: một người *ngủ ngáy* được nhắc, không có ảnh dụ bánh mật ong). Nguồn: [MA 207 — SuttaCentral](https://suttacentral.net/ma207/lzh/taisho).
 - **Chú giải:** Papañcasūdanī (<span class="deva" lang="pi-Deva">महासकुलुदायिसुत्तवण्णना</span> *Mahāsakuludāyisuttavaṇṇanā*), bản Việt *Chú Giải Trung Bộ Kinh* — dùng cho phần Bối cảnh và Giải thích ở trên.
 - **English:** *The Longer Discourse with Sakuludāyī* (Bhikkhu Sujato).
+- **Phân Tích Đạo:** [Pts 3.2 - Giảng Về Thần Thông](/blog/pts3-2-giang-ve-than-thong/): Phân Tích Đạo giải thần thông, dùng các ví dụ cỏ muñja, gươm rút khỏi vỏ, rắn tuốt da như kinh này (SuttaCentral ghi có nhắc kinh này).
 
 ## Tra cứu trong bài
 
