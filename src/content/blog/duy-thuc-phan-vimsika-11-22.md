@@ -3,8 +3,8 @@ title: "Duy Thức Nhị Thập Luận từ Phạn văn (2): tụng 11–22, c�
 seoTitle: "Nhị Thập Luận (Viṃśikā) từ Phạn văn: tụng 11–22"
 description: "Tụng 11–22 Duy Thức Nhị Thập Luận từ bản Phạn: phá thuyết cực vi, bàn hiện lượng, giấc mộng, nghiệp giết hại và tha tâm trí; dịch Việt, đối chiếu ba bản Hán."
 pubDate: 2026-12-08T11:30:00-06:00
-category: "kien-thuc-bo-tro"
-subcategory: "khai-luan-phat-hoc"
+category: "kinh-dien"
+subcategory: "kinh-dai-thua"
 tags: ["khái luận phật học", "duy thức", "thế thân", "phạn văn", "nhị thập luận", "cực vi"]
 author: "Bồ-tát Thế Thân (Vasubandhu)"
 work: "Viṃśikā vijñaptimātratāsiddhi — Duy Thức Nhị Thập Luận (唯識二十論, T1590)"

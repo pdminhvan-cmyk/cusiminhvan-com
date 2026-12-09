@@ -14,6 +14,8 @@ export const daiThuaSeries: Series[] = [
   { slug: 'thang-man', name: 'Kinh Thắng Man', han: '勝鬘經', unit: 'phần', match: (s) => s.startsWith('thang-man-') },
   { slug: 'duoc-su', name: 'Kinh Dược Sư', han: '藥師經', unit: 'phần', match: (s) => s.startsWith('duoc-su-') },
   { slug: 'a-di-da', name: 'Kinh A-di-đà', han: '阿彌陀經', unit: 'phần', match: (s) => s.startsWith('a-di-da-') },
+  { slug: 'duy-thuc', name: 'Duy Thức từ nguyên bản Phạn', han: '唯識二十論 · 唯識三十頌', unit: 'bài', match: (s) => s.startsWith('duy-thuc-phan-'),
+    order: (s) => ['duy-thuc-phan-tong-quan', 'duy-thuc-phan-vimsika-1-10', 'duy-thuc-phan-vimsika-11-22', 'duy-thuc-phan-trimsika-1-4', 'duy-thuc-phan-trimsika-5-8', 'duy-thuc-phan-trimsika-9-16', 'duy-thuc-phan-trimsika-17-30'].indexOf(s) },
   { slug: 'kinh-ngan', name: 'Các kinh ngắn', han: '心經 · 普賢 · 遺教 · 八大人覺 · 十善', unit: 'kinh', match: () => true,
     order: (s) => ['bat-nha-tam-kinh-t251', 'pho-hien-hanh-nguyen-t293', 'di-giao-loi-day-cuoi-t389', 'bat-dai-nhan-giac-t779', 'thap-thien-nghiep-dao-t600'].indexOf(s) + 100 },
 ];

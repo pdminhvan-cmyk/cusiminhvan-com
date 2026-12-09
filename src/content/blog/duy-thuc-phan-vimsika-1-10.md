@@ -3,8 +3,8 @@ title: "Duy Thức Nhị Thập Luận từ Phạn văn (1): tụng 1–10, ngo�
 seoTitle: "Nhị Thập Luận (Viṃśikā) từ Phạn văn: tụng 1–10"
 description: "Đọc Duy Thức Nhị Thập Luận của Thế Thân từ bản Phạn: tụng 1–10 đáp bốn phản bác về ngoại cảnh bằng ví dụ giấc mộng, ngạ quỷ, địa ngục; dịch Việt từng câu."
 pubDate: 2026-12-08T11:30:00-06:00
-category: "kien-thuc-bo-tro"
-subcategory: "khai-luan-phat-hoc"
+category: "kinh-dien"
+subcategory: "kinh-dai-thua"
 tags: ["khái luận phật học", "duy thức", "thế thân", "phạn văn", "nhị thập luận", "vô ngã"]
 author: "Bồ-tát Thế Thân (Vasubandhu)"
 work: "Viṃśikā vijñaptimātratāsiddhi — Duy Thức Nhị Thập Luận (唯識二十論, T1590)"

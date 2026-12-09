@@ -3,8 +3,8 @@ title: "Duy Thức Tam Thập Tụng từ Phạn văn (4): tụng 17–30, duy t
 seoTitle: "Tam Thập Tụng từ Phạn văn: tụng 17–30, tam tánh"
 description: "Tụng 17–30 Duy Thức Tam Thập Tụng từ bản Phạn: tất cả chỉ là liễu biệt, chủng tử và tập khí, ba tự tánh, ba vô tánh và năm giai đoạn đến chuyển y."
 pubDate: 2026-12-08T11:30:00-06:00
-category: "kien-thuc-bo-tro"
-subcategory: "khai-luan-phat-hoc"
+category: "kinh-dien"
+subcategory: "kinh-dai-thua"
 tags: ["khái luận phật học", "duy thức", "thế thân", "phạn văn", "tam thập tụng", "tam tánh"]
 author: "Bồ-tát Thế Thân (Vasubandhu)"
 work: "Triṃśikā vijñaptimātratā — Duy Thức Tam Thập Tụng (唯識三十論頌, T1586)"

@@ -3,8 +3,8 @@ title: "Duy Thức Tam Thập Tụng từ Phạn văn (1): tụng 1–4, thức 
 seoTitle: "Tam Thập Tụng từ Phạn văn: tụng 1–4, a-lại-da"
 description: "Đọc Duy Thức Tam Thập Tụng của Thế Thân từ bản Phạn: tụng 1–4 về chuyển biến của thức và thức a-lại-da, dịch Việt từng câu, đối chiếu Huyền Trang."
 pubDate: 2026-12-08T11:30:00-06:00
-category: "kien-thuc-bo-tro"
-subcategory: "khai-luan-phat-hoc"
+category: "kinh-dien"
+subcategory: "kinh-dai-thua"
 tags: ["khái luận phật học", "duy thức", "thế thân", "phạn văn", "tam thập tụng", "a-lại-da thức"]
 author: "Bồ-tát Thế Thân (Vasubandhu)"
 work: "Triṃśikā vijñaptimātratā — Duy Thức Tam Thập Tụng (唯識三十論頌, T1586)"

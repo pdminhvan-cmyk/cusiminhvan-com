@@ -3,8 +3,8 @@ title: "Duy Thức Tam Thập Tụng từ Phạn văn (3): tụng 9–16, tâm s
 seoTitle: "Tam Thập Tụng từ Phạn văn: tụng 9–16, tâm sở"
 description: "Tụng 9–16 Duy Thức Tam Thập Tụng từ bản Phạn: các tâm sở biến hành, biệt cảnh, thiện, phiền não, tùy phiền não, và năm thức khởi như sóng trên nước."
 pubDate: 2026-12-08T11:30:00-06:00
-category: "kien-thuc-bo-tro"
-subcategory: "khai-luan-phat-hoc"
+category: "kinh-dien"
+subcategory: "kinh-dai-thua"
 tags: ["khái luận phật học", "duy thức", "thế thân", "phạn văn", "tam thập tụng", "tâm sở"]
 author: "Bồ-tát Thế Thân (Vasubandhu)"
 work: "Triṃśikā vijñaptimātratā — Duy Thức Tam Thập Tụng (唯識三十論頌, T1586)"

@@ -3,8 +3,8 @@ title: "Duy Thức từ nguyên bản Phạn: các bản Phạn còn lại và c
 seoTitle: "Duy Thức từ nguyên bản Phạn: tổng quan văn bản"
 description: "Duy Thức học đọc từ Phạn văn: bản Phạn Tam Thập Tụng, Nhị Thập Luận được tìm thấy ở Nepal ra sao, bộ luận nào chỉ còn bản Tạng, bản Hán, vì sao đọc song song."
 pubDate: 2026-12-08T11:30:00-06:00
-category: "kien-thuc-bo-tro"
-subcategory: "khai-luan-phat-hoc"
+category: "kinh-dien"
+subcategory: "kinh-dai-thua"
 tags: ["khái luận phật học", "duy thức", "thế thân", "phạn văn", "tam thập tụng", "nhị thập luận"]
 author: "Cư sĩ Minh Vân"
 work: "Loạt bài Duy Thức từ nguyên bản Phạn — Triṃśikā, Viṃśikā (唯識三十論頌 T1586, 唯識二十論 T1590)"

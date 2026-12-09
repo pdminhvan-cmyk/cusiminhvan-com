@@ -3,8 +3,8 @@ title: "Duy Thức Tam Thập Tụng từ Phạn văn (2): tụng 5–8, mạt-n
 seoTitle: "Tam Thập Tụng từ Phạn văn: tụng 5–8, mạt-na"
 description: "Tụng 5–8 Duy Thức Tam Thập Tụng từ bản Phạn: thức manas chấp ngã với bốn phiền não, và sáu thức nắm bắt cảnh; dịch Việt từng câu, đối chiếu bản Hán."
 pubDate: 2026-12-08T11:30:00-06:00
-category: "kien-thuc-bo-tro"
-subcategory: "khai-luan-phat-hoc"
+category: "kinh-dien"
+subcategory: "kinh-dai-thua"
 tags: ["khái luận phật học", "duy thức", "thế thân", "phạn văn", "tam thập tụng", "mạt-na thức"]
 author: "Bồ-tát Thế Thân (Vasubandhu)"
 work: "Triṃśikā vijñaptimātratā — Duy Thức Tam Thập Tụng (唯識三十論頌, T1586)"
