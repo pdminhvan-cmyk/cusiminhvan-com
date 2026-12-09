@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tam-doc-hero-v1.webp"
 group: phien-nao
 summary: "Tham, sân, si: ba căn bản bất thiện mà mọi ác nghiệp từ đó sanh ra; kinh ví như ba loại tầm gởi bám cây. Đoạn tận cả ba là Niết-bàn."
 posts:
+  - slug: "ne21-su-phoi-hop-cach-truyen-dat-bang-su-tim-hieu-phan-1"
+    title: "Ne 21 - Sự Phối Hợp Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 1 (Cẩm Nang Học Phật)"
   - slug: "ne10-cach-truyen-dat-bang-su-xoay-van"
     title: "Ne 10 - Cách Truyền Đạt Bằng Sự Xoay Vần (Cẩm Nang Học Phật)"
   - slug: "mil7-8-pham-chum-nuoc"

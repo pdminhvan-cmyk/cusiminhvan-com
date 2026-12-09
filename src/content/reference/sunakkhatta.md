@@ -3,6 +3,8 @@ term: "Sunakkhatta (người Licchavi)"
 type: nhan-vat
 summary: "Người dòng Licchavi từng xuất gia rồi bỏ Pháp và Luật; phỉ báng Đức Phật 'không có pháp thượng nhân' — nhân duyên của Đại Kinh Sư Tử Hống."
 posts:
+  - slug: "ne21-su-phoi-hop-cach-truyen-dat-bang-su-tim-hieu-phan-2"
+    title: "Ne 21 - Sự Phối Hợp Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 2 (Cẩm Nang Học Phật)"
   - slug: "mn12-dai-kinh-su-tu-hong-mahasihanada"
     title: "MN12 — Đại Kinh Sư Tử Hống"
 related:

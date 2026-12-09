@@ -9,6 +9,12 @@ image: "/images/posts/tra-cuu-bat-chanh-dao-hero-v2.webp"
 group: tu-tap
 summary: "Con đường tám nhánh đưa đến diệt khổ: chánh tri kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định."
 posts:
+  - slug: "ne28-35-su-phoi-hop-cac-cach-truyen-dat-tu-dao-nguoc-den-xep-loai"
+    title: "Ne 28-35 - Sự Phối Hợp Từ Đảo Ngược Đến Xếp Loại (Cẩm Nang Học Phật)"
+  - slug: "ne22-27-su-phoi-hop-cac-cach-truyen-dat-tu-ket-noi-den-phan-tich"
+    title: "Ne 22-27 - Sự Phối Hợp Từ Kết Nối Đến Phân Tích (Cẩm Nang Học Phật)"
+  - slug: "ne21-su-phoi-hop-cach-truyen-dat-bang-su-tim-hieu-phan-1"
+    title: "Ne 21 - Sự Phối Hợp Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 1 (Cẩm Nang Học Phật)"
   - slug: "ne17-cach-truyen-dat-bang-su-xac-dinh"
     title: "Ne 17 - Cách Truyền Đạt Bằng Sự Xác Định (Cẩm Nang Học Phật)"
   - slug: "ne12-cach-truyen-dat-bang-su-dao-nguoc"

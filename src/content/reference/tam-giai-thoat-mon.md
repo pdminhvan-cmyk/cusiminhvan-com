@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tam-giai-thoat-mon-hero-v1.webp"
 group: tu-tap
 summary: "Ba cửa vào Niết-bàn: không, vô tướng, vô tác (vô nguyện); kinh Pāḷi gọi là ba định dẫn đến vô vi, Đại Trí Độ Luận gọi là ba giải thoát môn."
 posts:
+  - slug: "ne21-su-phoi-hop-cach-truyen-dat-bang-su-tim-hieu-phan-1"
+    title: "Ne 21 - Sự Phối Hợp Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 1 (Cẩm Nang Học Phật)"
   - slug: "mil7-7-pham-nhen"
     title: "Mil 7.7 - Phẩm Nhện (Milinda Vấn Đạo, Panthamakkaṭakavagga)"
 related: []

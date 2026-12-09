@@ -4,6 +4,8 @@ type: thuat-ngu
 group: qua-vi
 summary: "Mười trí lực riêng của một bậc Chánh Đẳng Giác, nhờ đó Như Lai cất tiếng rống sư tử giữa các hội chúng."
 posts:
+  - slug: "ne21-su-phoi-hop-cach-truyen-dat-bang-su-tim-hieu-phan-2"
+    title: "Ne 21 - Sự Phối Hợp Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 2 (Cẩm Nang Học Phật)"
   - slug: "mil5-5-3-cau-hoi-ve-su-it-benh-cua-duc-the-ton"
     title: "Mil 5.5.3 - Câu Hỏi về Sự Ít Bệnh của Đức Thế Tôn (Milinda Vấn Đạo, Buddhaappābādhapañha)"
   - slug: "mil5-1-2-cau-hoi-ve-ban-the-toan-tri"

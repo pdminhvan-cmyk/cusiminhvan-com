@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tam-nghiep-hero-v1.webp"
 group: nghiep-coi
 summary: "Ba cửa tạo nghiệp: thân, khẩu (lời nói) và ý; Đức Phật chủ trương ý nghiệp là nặng nhất và dạy phản tỉnh cả ba trước, trong và sau khi làm."
-posts: []
+posts:
+  - slug: "ne22-27-su-phoi-hop-cac-cach-truyen-dat-tu-ket-noi-den-phan-tich"
+    title: "Ne 22-27 - Sự Phối Hợp Từ Kết Nối Đến Phân Tích (Cẩm Nang Học Phật)"
 related: []
 updated: 2026-11-27
 pali: "kāyakamma vacīkamma manokamma"

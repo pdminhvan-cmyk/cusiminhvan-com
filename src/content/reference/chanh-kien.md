@@ -9,6 +9,12 @@ image: "/images/posts/tra-cuu-chanh-kien-hero-v1.webp"
 group: tu-tap
 summary: "Cái thấy đúng: trí về khổ, nguyên nhân của khổ, sự diệt khổ và con đường; chi đầu tiên và dẫn đường của Bát Chánh Đạo."
 posts:
+  - slug: "ne28-35-su-phoi-hop-cac-cach-truyen-dat-tu-dao-nguoc-den-xep-loai"
+    title: "Ne 28-35 - Sự Phối Hợp Từ Đảo Ngược Đến Xếp Loại (Cẩm Nang Học Phật)"
+  - slug: "ne22-27-su-phoi-hop-cac-cach-truyen-dat-tu-ket-noi-den-phan-tich"
+    title: "Ne 22-27 - Sự Phối Hợp Từ Kết Nối Đến Phân Tích (Cẩm Nang Học Phật)"
+  - slug: "ne21-su-phoi-hop-cach-truyen-dat-bang-su-tim-hieu-phan-2"
+    title: "Ne 21 - Sự Phối Hợp Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 2 (Cẩm Nang Học Phật)"
   - slug: "ne12-cach-truyen-dat-bang-su-dao-nguoc"
     title: "Ne 12 - Cách Truyền Đạt Bằng Sự Đảo Ngược (Cẩm Nang Học Phật)"
   - slug: "mil4-mo-dau-cac-cau-hoi-doi-choi"

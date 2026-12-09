@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-hon-tram-thuy-mien-hero-v1.webp"
 group: phien-nao
 summary: "Tâm uể oải, nặng nề và cơn buồn ngủ xâm chiếm khi tu tập; triền cái thứ ba. Đối trị bằng tinh tấn, quang tưởng, tỉnh giác."
 posts:
+  - slug: "ne28-35-su-phoi-hop-cac-cach-truyen-dat-tu-dao-nguoc-den-xep-loai"
+    title: "Ne 28-35 - Sự Phối Hợp Từ Đảo Ngược Đến Xếp Loại (Cẩm Nang Học Phật)"
+  - slug: "ne22-27-su-phoi-hop-cac-cach-truyen-dat-tu-ket-noi-den-phan-tich"
+    title: "Ne 22-27 - Sự Phối Hợp Từ Kết Nối Đến Phân Tích (Cẩm Nang Học Phật)"
   - slug: "ne20-su-phoi-hop-cach-truyen-dat-bang-su-chi-bao"
     title: "Ne 20 - Sự Phối Hợp Cách Truyền Đạt Bằng Sự Chỉ Bảo (Cẩm Nang Học Phật)"
   - slug: "mil6-3-5-cau-hoi-ve-giac-mo"

@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-chanh-tu-duy-hero-v1.webp"
 group: tu-tap
 summary: "Chi thứ hai của Bát Chánh Đạo: tư duy hướng về xuất ly, không sân, không hại; đối nghịch với dục tư duy, sân tư duy, hại tư duy."
-posts: []
+posts:
+  - slug: "ne22-27-su-phoi-hop-cac-cach-truyen-dat-tu-ket-noi-den-phan-tich"
+    title: "Ne 22-27 - Sự Phối Hợp Từ Kết Nối Đến Phân Tích (Cẩm Nang Học Phật)"
 related: []
 updated: 2026-11-27
 pali: "sammāsaṅkappa"
