@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-bat-sat-sanh-hero-v1.webp"
 group: nghiep-coi
 summary: "Giới thứ nhất: từ bỏ giết hại sinh mạng, bỏ trượng bỏ kiếm, sống có lòng từ với mọi loài; theo MN 135 là nhân của sống lâu."
 posts:
+  - slug: "mil5-3-11-cau-hoi-ve-khong-ham-hai-va-tran-ap"
+    title: "Mil 5.3.11 - Câu Hỏi về Sự Không Hãm Hại và Sự Trấn Áp (Milinda Vấn Đạo, Ahiṁsāniggahapañha)"
   - slug: "mil5-2-6-cau-hoi-ve-toi-cua-nguoi-khong-biet"
     title: "Mil 5.2.6 - Câu Hỏi về Việc Có Nhiều Tội ở Hành Động Ác của Người Không Biết (Milinda Vấn Đạo, Apuññapañha)"
 related: []

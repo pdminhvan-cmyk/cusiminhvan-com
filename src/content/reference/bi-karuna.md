@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-bi-karuna-hero-v1.webp"
 group: tu-tap
 summary: "Tâm vô lượng thứ hai: rung động trước khổ đau của chúng sanh, mong họ thoát khổ; đối trị tâm hại."
 posts:
+  - slug: "mil5-3-10-cau-hoi-ve-loi-ca-ngoi"
+    title: "Mil 5.3.10 - Câu Hỏi về Việc Nói Lời Ca Ngợi (Milinda Vấn Đạo, Vaṇṇabhaṇanapañha)"
   - slug: "mil5-3-4-cau-hoi-ve-loi-noi-gay-gat"
     title: "Mil 5.3.4 - Câu Hỏi về Bản Thể của Lời Nói Gay Gắt (Milinda Vấn Đạo, Pharusavācābhāvapañha)"
   - slug: "mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta"

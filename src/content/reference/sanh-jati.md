@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-sanh-jati-hero-v1.webp"
 group: nghiep-coi
 summary: "Chi thứ mười một của mười hai nhân duyên: sự xuất hiện các uẩn, sự thành tựu các xứ; hữu duyên sanh, sanh duyên già chết."
-posts: []
+posts:
+  - slug: "mil5-3-12-cau-hoi-ve-viec-giai-tan-cac-ty-khuu"
+    title: "Mil 5.3.12 - Câu Hỏi về Việc Đã Giải Tán Các Vị Tỳ Khưu (Milinda Vấn Đạo, Bhikkhupaṇāmitapañha)"
 related: []
 updated: 2026-11-27
 pali: "jāti"

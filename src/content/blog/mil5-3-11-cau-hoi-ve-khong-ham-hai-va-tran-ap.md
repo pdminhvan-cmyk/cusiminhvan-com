@@ -1,0 +1,136 @@
+---
+title: "Mil 5.3.11 - Câu Hỏi về Sự Không Hãm Hại và Sự Trấn Áp (Milinda Vấn Đạo, Ahiṁsāniggahapañha)"
+seoTitle: "Mil 5.3.11 - Không hãm hại mà lại dạy trấn áp?"
+description: "Milinda Vấn Đạo 5.3.11: Phật dạy không hãm hại, lại dạy “trấn áp kẻ đáng trấn áp”. Nāgasena: trấn áp tâm bất thiện; kẻ trộm bị phạt do việc làm của chính nó."
+pubDate: 2028-05-16T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","bat-sat-sanh","tac-y","nghiep"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Paṇāmitavagga, Ahiṁsāniggahapañha"
+heroImage: "/images/posts/mil5-3-11-cau-hoi-ve-khong-ham-hai-va-tran-ap-hero-v1.webp"
+heroAlt: "Vị quan tòa cân nhắc bên cán cân trong khi người dân đi đường bình yên, minh họa sự trấn áp đúng pháp"
+faq:
+  - { q: "Hai lời đối chọi ở đây là gì?", a: "Một câu kệ dạy: “Sống không hãm hại người khác, ngươi sẽ được yêu mến”; một câu khác dạy: “Hãy trấn áp kẻ đáng trấn áp, nâng đỡ kẻ đáng nâng đỡ”. Vua cho rằng trấn áp là chặt tay chân, giam cầm, giết chết." }
+  - { q: "Nāgasena hiểu “trấn áp” thế nào?", a: "Trước hết là trong tâm: trấn áp tâm kích động, tâm bất thiện, tác ý không đúng đường lối; nâng đỡ tâm trì trệ, tâm thiện, tác ý đúng." }
+  - { q: "Vậy chư Phật có chấp thuận tử hình kẻ trộm không?", a: "Không. Kẻ trộm bị phạt do việc làm của chính nó; lời chỉ dạy của Như Lai là đúng pháp, người chỉ dạy không có lỗi, như không ai bắt giết người vô tội đi đường." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.3.11, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.3.11/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Sự Không Hãm Hại và Sự Trấn Áp* (<span class="pali">Ahiṁsā&shy;niggaha&shy;pañha</span>). Câu hỏi đối chọi giữa lời “sống không hãm hại” và “hãy trấn áp kẻ đáng trấn áp”. Nāgasena đáp: không hãm hại là bản chất của Pháp; “trấn áp” trước hết là trấn áp tâm bất thiện. Với kẻ trộm, hình phạt đến từ việc làm của chính nó, không do chư Phật chấp thuận.
+
+> 🔗 **Liên hệ trên site:** Đừng giết hại xem [Pháp Cú 130](/blog/phap-cu-130-moi-loai-quy-mang-song-cho-giet-hai/). Bài trước: [Mil 5.3.10](/blog/mil5-3-10-cau-hoi-ve-loi-ca-ngoi/); bài kế: [Mil 5.3.12 - Giải Tán Các Tỳ Khưu](/blog/mil5-3-12-cau-hoi-ve-viec-giai-tan-cac-ty-khuu/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · [Mil 5.1.4 - Câu Hỏi về Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/) · [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/) · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · [Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp](/blog/mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap/) · [Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện](/blog/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien/) · [Mil 5.1.9 - Câu Hỏi về Việc Không Còn Phải Làm Thêm](/blog/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them/) · [Mil 5.1.10 - Câu Hỏi về Năng Lực Thần Thông](/blog/mil5-1-10-cau-hoi-ve-nang-luc-than-thong/) · [Mil 5.2.1 - Câu Hỏi về Các Điều Học Nhỏ Nhặt và Tiểu Tiết](/blog/mil5-2-1-cau-hoi-ve-cac-dieu-hoc-nho-nhat-va-tieu-tiet/) · [Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ](/blog/mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi/) · [Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi Sự Chết](/blog/mil5-2-3-cau-hoi-ve-so-hai-su-chet/) · [Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Bẫy Thần Chết](/blog/mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet/) · [Mil 5.2.5 - Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận](/blog/mil5-2-5-cau-hoi-ve-chuong-ngai-trong-viec-tho-nhan-cua-duc-phat/) · [Mil 5.2.6 - Câu Hỏi về Tội của Người Không Biết](/blog/mil5-2-6-cau-hoi-ve-toi-cua-nguoi-khong-biet/) · [Mil 5.2.7 - Câu Hỏi về Việc Quản Trị Hội Chúng Tỳ Khưu](/blog/mil5-2-7-cau-hoi-ve-viec-quan-tri-hoi-chung-ty-khuu/) · [Mil 5.2.8 - Câu Hỏi về Hội Chúng Không Bị Chia Rẽ](/blog/mil5-2-8-cau-hoi-ve-hoi-chung-khong-bi-chia-re/) · [Mil 5.3.1 - Câu Hỏi về Giáo Pháp Tối Thượng](/blog/mil5-3-1-cau-hoi-ve-giao-phap-toi-thuong/) · [Mil 5.3.2 - Câu Hỏi về Lợi Ích cho Tất Cả Chúng Sanh](/blog/mil5-3-2-cau-hoi-ve-loi-ich-cho-tat-ca-chung-sanh/) · [Mil 5.3.3 - Câu Hỏi về Vật Được Che Giấu sau Lớp Vải](/blog/mil5-3-3-cau-hoi-ve-tuong-ma-am-tang/) · [Mil 5.3.4 - Câu Hỏi về Lời Nói Gay Gắt](/blog/mil5-3-4-cau-hoi-ve-loi-noi-gay-gat/) · [Mil 5.3.5 - Câu Hỏi về Cây Cối Không Có Tâm Tư](/blog/mil5-3-5-cau-hoi-ve-cay-coi-khong-co-tam-tu/) · [Mil 5.3.6 - Câu Hỏi về Quả Báu Lớn của Món Thí Thực](/blog/mil5-3-6-cau-hoi-ve-qua-bau-lon-cua-mon-thi-thuc/) · [Mil 5.3.7 - Câu Hỏi về Sự Cúng Dường Đức Phật](/blog/mil5-3-7-cau-hoi-ve-cung-duong-duc-phat/) · [Mil 5.3.8 - Câu Hỏi về Việc Bị Thương bởi Miểng Đá](/blog/mil5-3-8-cau-hoi-ve-bi-thuong-boi-mieng-da/) · [Mil 5.3.9 - Câu Hỏi về Vị Sa-môn Hạng Nhất](/blog/mil5-3-9-cau-hoi-ve-sa-mon-hang-nhat/) · [Mil 5.3.10 - Câu Hỏi về Việc Nói Lời Ca Ngợi](/blog/mil5-3-10-cau-hoi-ve-loi-ca-ngoi/) · **Mil 5.3.11 - Câu Hỏi về Sự Không Hãm Hại và Sự Trấn Áp** · [Mil 5.3.12 - Câu Hỏi về Việc Giải Tán Các Tỳ Khưu](/blog/mil5-3-12-cau-hoi-ve-viec-giai-tan-cac-ty-khuu/) · các bài còn lại (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 5.3.11 là câu hỏi thứ mười một của Phẩm Đã Bị Giải Tán. Cả hai câu kệ đều thuộc các chuyện Bổn Sanh (Jātaka). Câu hỏi chạm đến vấn đề cũ: người cai trị theo Phật pháp có được dùng hình phạt không. Xem [không sát sanh](/tra-cuu/bat-sat-sanh/), [như lý tác ý](/tra-cuu/nhu-ly-tac-y/).
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Hai câu kệ
+
+<div class="kinh"><div class="kinh-head">Hai câu kệ · Mil 5.3.11 Ahiṁsāniggahapañha</div><div class="kinh-body">
+<p class="pali">‘ahiṁsāya cara loke, piyo hohisi maṁmivā’ti. Puna ca bhaṇitaṁ— ‘niggaṇhe niggahārahaṁ, paggaṇhe paggahārahan’ti.</p>
+<p class="viet">“Trong khi không hãm hại người khác ở trên đời, ngươi sẽ trở thành người được yêu mến, được thân cận.’ Và thêm nữa, Ngài đã nói rằng: ‘Hãy trấn áp kẻ xứng đáng với sự trấn áp, hãy nâng đỡ kẻ xứng đáng với sự nâng đỡ.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/pli/ms</a></span>
+</div></div>
+
+Hai câu đặt cạnh nhau nghe như mâu thuẫn trực tiếp.
+
+### 2. Vua hiểu “trấn áp”
+
+<div class="kinh"><div class="kinh-head">Vua hiểu “trấn áp” · Mil 5.3.11 Ahiṁsāniggahapañha</div><div class="kinh-body">
+<p class="pali">Niggaho nāma, bhante nāgasena, hatthacchedo pādacchedo vadho bandhanaṁ kāraṇā māraṇaṁ santativikopanaṁ, na etaṁ vacanaṁ bhagavato yuttaṁ, na ca bhagavā arahati etaṁ vacanaṁ vattuṁ.</p>
+<p class="viet">“Thưa ngài Nāgasena, trấn áp nghĩa là chặt tay, chặt chân, trừng phạt, giam cầm, hành hạ, giết chết, làm tổn thương sự tiếp nối (mạng sống). Lời nói này đối với đức Thế Tôn là không được đúng đắn. Và đức Thế Tôn không thể nào nói lời nói này.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/pli/ms</a></span>
+</div></div>
+
+Với một vị vua, “trấn áp” là các hình phạt thân thể.
+
+### 3. Không hãm hại là tướng của Pháp
+
+<div class="kinh"><div class="kinh-head">Không hãm hại là tướng của Pháp · Mil 5.3.11 Ahiṁsāniggahapañha</div><div class="kinh-body">
+<p class="pali">‘Ahiṁsāya cara loke, piyo hohisi maṁmivā’ti sabbesaṁ, mahārāja, tathāgatānaṁ anumataṁ etaṁ, esā anusiṭṭhi, esā dhammadesanā, dhammo hi, mahārāja, ahiṁsālakkhaṇo, sabhāvavacanaṁ etaṁ.</p>
+<p class="viet">“Tâu đại vương, điều nói là: ‘Trong khi không hãm hại người khác ở trên đời, ngươi sẽ trở thành người được yêu mến, được thân cận,’ đối với tất cả các đức Như Lai thì điều này được chấp thuận, điều này là sự chỉ dạy, điều này là sự giảng giải Giáo Pháp. Tâu đại vương, bởi vì Giáo Pháp có sự không hãm hại là tướng trạng. Điều này là lời nói về bản thể.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/pli/ms</a></span>
+</div></div>
+
+Lời thứ nhất là giáo lý chung của mọi đức Phật.
+
+### 4. Trấn áp trong tâm
+
+<div class="kinh"><div class="kinh-head">Trấn áp trong tâm · Mil 5.3.11 Ahiṁsāniggahapañha</div><div class="kinh-body">
+<p class="pali">‘niggaṇhe niggahārahaṁ, paggaṇhe paggahārahan’ti, bhāsā esā, uddhataṁ, mahārāja, cittaṁ niggahetabbaṁ, līnaṁ cittaṁ paggahetabbaṁ. Akusalaṁ cittaṁ niggahetabbaṁ, kusalaṁ cittaṁ paggahetabbaṁ. Ayoniso manasikāro niggahetabbo, yoniso manasikāro paggahetabbo. Micchāpaṭipanno niggahetabbo, sammāpaṭipanno paggahetabbo. Anariyo niggahetabbo ariyo paggahetabbo. Coro niggahetabbo, acoro paggahetabbo”ti.</p>
+<p class="viet">“Tâu đại vương, tâm bị kích động là cần được trấn áp, tâm trì trệ là cần được nâng đỡ. Tâm bất thiện là cần được trấn áp, tâm thiện là cần được nâng đỡ. Tác ý không đúng đường lối là cần được trấn áp, tác ý đúng đường lối là cần được nâng đỡ. Sự thực hành sai trái là cần được trấn áp, sự thực hành đúng đắn là cần được nâng đỡ. Người không thánh thiện là cần được trấn áp, người thánh thiện là cần được nâng đỡ. Kẻ trộm cướp là cần được trấn áp, kẻ không là trộm cướp là cần được nâng đỡ.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/pli/ms</a></span>
+</div></div>
+
+Nāgasena chuyển chữ “trấn áp” vào nội tâm trước khi nói đến xã hội. Xem [trạo cử](/tra-cuu/trao-cu/).
+
+### 5. Trấn áp kẻ trộm
+
+<div class="kinh"><div class="kinh-head">Trấn áp kẻ trộm · Mil 5.3.11 Ahiṁsāniggahapañha</div><div class="kinh-body">
+<p class="pali">“Coro, mahārāja, niggaṇhantena evaṁ niggahetabbo, paribhāsanīyo paribhāsitabbo, daṇḍanīyo daṇḍetabbo, pabbājanīyo pabbājetabbo, bandhanīyo bandhitabbo, ghātanīyo ghātetabbo”ti.</p>
+<p class="viet">“Tâu đại vương, trong khi trấn áp kẻ trộm cướp thì nên trấn áp như vầy: Kẻ đáng quở trách thì nên quở trách, kẻ đáng trừng phạt thì nên trừng phạt, kẻ đáng lưu đày thì nên lưu đày, kẻ đáng giam cầm thì nên giam cầm, kẻ đáng tử hình thì nên tử hình.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/pli/ms</a></span>
+</div></div>
+
+Hình phạt theo mức độ: quở trách, phạt, lưu đày, giam, tử hình.
+
+### 6. Do việc làm của chính bản thân
+
+<div class="kinh"><div class="kinh-head">Do việc làm của chính bản thân · Mil 5.3.11 Ahiṁsāniggahapañha</div><div class="kinh-body">
+<p class="pali">“Yo so, mahārāja, ghātīyati, na so tathāgatānaṁ anumatiyā ghātīyati, sayaṅkatena so ghātīyati, api ca dhammānusiṭṭhiyā anusāsīyati, sakkā pana, mahārāja, tayā purisaṁ akārakaṁ anaparādhaṁ vīthiyaṁ carantaṁ gahetvā ghātayitun”ti?</p>
+<p class="viet">“Tâu đại vương, kẻ nào bị tử hình, không phải do sự chấp thuận của các đức Như Lai mà kẻ ấy bị tử hình. Kẻ ấy bị tử hình bởi việc đã làm của chính bản thân. Thêm nữa, kẻ ấy được chỉ dạy theo sự chỉ dạy về Giáo Pháp. Tâu đại vương, phải chăng bậc trí có thể bắt giữ người không gây án không phạm tội đang đi trên đường rồi giết chết không?”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/pli/ms</a></span>
+</div></div>
+
+Phân biệt giữa lời dạy đúng pháp và hậu quả do việc ác tự gây ra.
+
+### 7. Người chỉ dạy không có lỗi
+
+<div class="kinh"><div class="kinh-head">Người chỉ dạy không có lỗi · Mil 5.3.11 Ahiṁsāniggahapañha</div><div class="kinh-body">
+<p class="pali">“Evameva kho, mahārāja, na coro tathāgatānaṁ anumatiyā haññati, sayaṅkatena so haññati, kiṁ panettha anusāsako kiñci dosaṁ āpajjatī”ti?</p>
+<p class="viet">“Tâu đại vương, tương tợ y như thế kẻ trộm cướp sẽ bị giết chết không phải do sự chấp thuận của các đức Như Lai. Kẻ ấy sẽ bị giết chết bởi việc đã làm của chính bản thân. Như thế, phải chăng trong trường hợp này người chỉ dạy phạm vào lỗi lầm nào đó?”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.11/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.11/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.11/pli/ms</a></span>
+</div></div>
+
+Xem [nghiệp](/tra-cuu/nghiep/).
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 5.3.11, đoạn 3.6: Pāḷi <span class="pali">anusāsanīyo</span> (cần được chỉ dạy, cần bị xử lý); bản Việt dịch “cần được chỉ dạy”, nên câu hỏi của vua ở đoạn này hơi khó theo.
+
+## Ý nghĩa
+
+Câu trả lời của Nāgasena ở đây là câu trả lời của một xã hội có vua và luật, nên người đọc hôm nay có thể còn băn khoăn. Phần bền vững nhất là đoạn đầu: “trấn áp” trước hết là việc trong tâm, dừng lại tâm bất thiện và nâng đỡ tâm thiện. Phần sau nhắc rằng quả của việc ác đến từ chính việc ác ấy.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Không sát sanh](/tra-cuu/bat-sat-sanh/) · [Như lý tác ý](/tra-cuu/nhu-ly-tac-y/) · [Trạo cử](/tra-cuu/trao-cu/) · [Nghiệp](/tra-cuu/nghiep/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 5.3.11).
+- Mil 5.3.11 Ahiṁsāniggahapañha: [Việt](https://suttacentral.net/mil5.3.11/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil5.3.11/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

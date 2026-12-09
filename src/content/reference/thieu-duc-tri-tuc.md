@@ -4,6 +4,8 @@ type: thuat-ngu
 group: tu-tap
 summary: "Ít ham muốn và biết đủ — nếp sống giản dị giúp tâm an, giảm khổ."
 posts:
+  - slug: "mil5-3-9-cau-hoi-ve-sa-mon-hang-nhat"
+    title: "Mil 5.3.9 - Câu Hỏi về Vị Sa-môn Cao Quý Hạng Nhất (Milinda Vấn Đạo, Aggaggasamaṇapañha)"
   - slug: "phap-hoa-28-pham-pho-hien-khuyen-phat-t262"
     title: "Kinh Pháp Hoa phẩm 28: Phẩm Phổ Hiền Bồ-tát Khuyến Phát - Bốn pháp và hạnh Phổ Hiền (T262)"
   - slug: "ma34-kinh-bac-cau-la-bac-cau-la-kinh"

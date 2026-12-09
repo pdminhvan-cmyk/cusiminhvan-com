@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-trao-cu-hero-v1.webp"
 group: phien-nao
 summary: "Kiết sử thứ tư trong năm thượng phần kiết sử: sự dao động, không lắng yên của tâm; chỉ bậc A-la-hán đoạn tận."
-posts: []
+posts:
+  - slug: "mil5-3-11-cau-hoi-ve-khong-ham-hai-va-tran-ap"
+    title: "Mil 5.3.11 - Câu Hỏi về Sự Không Hãm Hại và Sự Trấn Áp (Milinda Vấn Đạo, Ahiṁsāniggahapañha)"
 related: []
 updated: 2026-11-27
 pali: "uddhacca"

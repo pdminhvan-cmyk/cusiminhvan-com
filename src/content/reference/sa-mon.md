@@ -5,6 +5,8 @@ group: tang-doan
 aliases: ["sa-môn", "samaṇa", "sa môn", "沙門", "ẩn sĩ"]
 summary: "Người xuất gia tu hành thời Đức Phật; theo nghĩa chữ là 'người nỗ lực' và 'người đã làm lắng dịu điều ác'. Đức Phật dạy danh xưng Sa-môn không do hình tướng mà do đoạn trừ phiền não, tột cùng là đoạn tận lậu hoặc."
 posts:
+  - slug: "mil5-3-9-cau-hoi-ve-sa-mon-hang-nhat"
+    title: "Mil 5.3.9 - Câu Hỏi về Vị Sa-môn Cao Quý Hạng Nhất (Milinda Vấn Đạo, Aggaggasamaṇapañha)"
   - slug: "mil5-3-1-cau-hoi-ve-giao-phap-toi-thuong"
     title: "Mil 5.3.1 - Câu Hỏi về Giáo Pháp Tối Thượng (Milinda Vấn Đạo, Seṭṭhadhammapañha)"
   - slug: "mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them"

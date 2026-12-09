@@ -296,6 +296,7 @@ Một chi tiết đáng chú ý ở lời tùy hỷ (§26): Thế Tôn mượn �
 - **English:** *With Sela* (Bhikkhu Sujato).
 - **Trưởng Lão Tăng Kệ:** [Thag 16.6 - Tôn giả Sela](/blog/thag16-6-sela/): đối thoại giữa Bà-la-môn Sela và đức Phật, Ta là Pháp vương, SuttaCentral ghi tương đương với kinh này.
 - **Kinh Tập trên site:** toàn bộ kinh này có bài riêng: [Snp 3.7 - Kinh Sela](/blog/snp3-7-kinh-sela/) (theo /api/parallels của SuttaCentral).
+- **Milinda Vấn Đạo:** [Mil 5.3.10 - Câu Hỏi về Việc Nói Lời Ca Ngợi](/blog/mil5-3-10-cau-hoi-ve-loi-ca-ngoi/): vì sao Phật dạy chớ vui khi được khen mà lại nói với Sela "Ta là Pháp vương vô thượng" (cùng sự kiện).
 
 ## Tra cứu trong bài
 

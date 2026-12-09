@@ -221,6 +221,7 @@ Theo danh mục đối chiếu của SuttaCentral (trang `/mn67`), Kinh Cātumā
 Các dữ kiện trong bài (việc Thế Tôn đuổi chúng, vai trò hai vị đại đệ tử, bốn ví dụ hiểm nguy nơi nước và bốn đồng nghĩa) **chưa đối chiếu** với truyền bản nào khác ngoài bản Pāḷi (Mahāsaṅgīti) và bản Anh ngữ của Bhikkhu Sujato dẫn ở phần Nguồn; phần giải thích lấy từ Chú giải <span class="deva" lang="pi-Deva">पपञ्चसूदनी</span> *Papañcasūdanī* (bản Thái–Việt) như đã ghi.
 
 - **Phật Tự Thuyết:** [Ud 3.3 - Kinh Yasoja](/blog/ud3-3-kinh-yasoja/): Đức Phật cũng đuổi năm trăm Tỳ-kheo mới đến vì ồn ào, sau đó họ tinh cần chứng ba minh (Pāli: https://suttacentral.net/ud3.3).
+- **Milinda Vấn Đạo:** [Mil 5.3.12 - Câu Hỏi về Việc Đã Giải Tán Các Vị Tỳ Khưu](/blog/mil5-3-12-cau-hoi-ve-viec-giai-tan-cac-ty-khuu/): Phật không giận mà vẫn giải tán đồ chúng của Sāriputta và Moggallāna, như biển đẩy xác chết ra (cùng sự kiện).
 
 ## Tra cứu trong bài
 

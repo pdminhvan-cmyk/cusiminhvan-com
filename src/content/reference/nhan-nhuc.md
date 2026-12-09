@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-nhan-nhuc-hero-v1.webp"
 group: dai-thua
 summary: "Chịu được lời khen chê, nóng lạnh, kể cả bị hại, mà tâm không sân; ba-la-mật thứ sáu (Pāḷi), thứ ba (Đại Thừa)."
-posts: []
+posts:
+  - slug: "mil5-3-9-cau-hoi-ve-sa-mon-hang-nhat"
+    title: "Mil 5.3.9 - Câu Hỏi về Vị Sa-môn Cao Quý Hạng Nhất (Milinda Vấn Đạo, Aggaggasamaṇapañha)"
 related: []
 updated: 2026-11-27
 pali: "khanti"

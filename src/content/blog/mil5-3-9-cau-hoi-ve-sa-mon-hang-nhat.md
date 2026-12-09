@@ -1,0 +1,126 @@
+---
+title: "Mil 5.3.9 - Câu Hỏi về Vị Sa-môn Cao Quý Hạng Nhất (Milinda Vấn Đạo, Aggaggasamaṇapañha)"
+seoTitle: "Mil 5.3.9 - Thế nào mới thật là Sa-môn?"
+description: "Milinda Vấn Đạo 5.3.9: Sa-môn là người dứt lậu hoặc, hay người có bốn pháp như kham nhẫn, ít ăn? Nāgasena: một lời nói theo đức hạnh, một lời nói trọn vẹn."
+pubDate: 2028-05-14T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","sa-mon","lau-hoac","a-la-han"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Paṇāmitavagga, Aggaggasamaṇapañha"
+heroImage: "/images/posts/mil5-3-9-cau-hoi-ve-sa-mon-hang-nhat-hero-v1.webp"
+heroAlt: "Bông hoa nhài trắng nổi bật giữa nhiều loài hoa, minh họa vị Sa-môn dứt lậu hoặc là hạng nhất"
+faq:
+  - { q: "Hai định nghĩa Sa-môn ở đây là gì?", a: "Một là “do sự cạn kiệt các lậu hoặc mà thành Sa-môn”; hai là người có bốn pháp: kham nhẫn, ít ăn, dứt bỏ sự thỏa thích, không sở hữu gì." }
+  - { q: "Vì sao vua thấy đối chọi?", a: "Vì người còn lậu hoặc, còn phiền não cũng có thể có đủ bốn pháp ấy." }
+  - { q: "Nāgasena giải thế nào?", a: "Định nghĩa bốn pháp nói theo đức hạnh của từng người; định nghĩa dứt lậu hoặc là lời trọn vẹn. Trong mọi người tu để lắng phiền não, vị dứt lậu hoặc là hạng nhất, như hoa nhài giữa các loài hoa." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.3.9, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.3.9/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Vị Sa-môn Cao Quý Hạng Nhất* (<span class="pali">Aggagga&shy;samaṇa&shy;pañha</span>). Câu hỏi đối chọi giữa hai định nghĩa Sa-môn: người dứt sạch lậu hoặc, và người có bốn pháp kham nhẫn, ít ăn, dứt thỏa thích, không sở hữu. Nāgasena đáp: một lời nói theo đức hạnh, một lời nói trọn vẹn; vị dứt lậu hoặc là hạng nhất, như hoa nhài, như gạo sāli.
+
+> 🔗 **Liên hệ trên site:** Câu “do lậu hoặc cạn kiệt mà thành Sa-môn” xem [MN 39 - Đại Kinh Xóm Ngựa](/blog/mn39-dai-kinh-xom-ngua-mahaassapura/); hình tướng không làm nên Sa-môn xem [Pháp Cú 264-265](/blog/phap-cu-264-265-dau-troc-khong-lam-nen-sa-mon/). Bài trước: [Mil 5.3.8](/blog/mil5-3-8-cau-hoi-ve-bi-thuong-boi-mieng-da/); bài kế: [Mil 5.3.10 - Lời Ca Ngợi](/blog/mil5-3-10-cau-hoi-ve-loi-ca-ngoi/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · [Mil 5.1.4 - Câu Hỏi về Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/) · [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/) · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · [Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp](/blog/mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap/) · [Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện](/blog/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien/) · [Mil 5.1.9 - Câu Hỏi về Việc Không Còn Phải Làm Thêm](/blog/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them/) · [Mil 5.1.10 - Câu Hỏi về Năng Lực Thần Thông](/blog/mil5-1-10-cau-hoi-ve-nang-luc-than-thong/) · [Mil 5.2.1 - Câu Hỏi về Các Điều Học Nhỏ Nhặt và Tiểu Tiết](/blog/mil5-2-1-cau-hoi-ve-cac-dieu-hoc-nho-nhat-va-tieu-tiet/) · [Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ](/blog/mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi/) · [Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi Sự Chết](/blog/mil5-2-3-cau-hoi-ve-so-hai-su-chet/) · [Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Bẫy Thần Chết](/blog/mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet/) · [Mil 5.2.5 - Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận](/blog/mil5-2-5-cau-hoi-ve-chuong-ngai-trong-viec-tho-nhan-cua-duc-phat/) · [Mil 5.2.6 - Câu Hỏi về Tội của Người Không Biết](/blog/mil5-2-6-cau-hoi-ve-toi-cua-nguoi-khong-biet/) · [Mil 5.2.7 - Câu Hỏi về Việc Quản Trị Hội Chúng Tỳ Khưu](/blog/mil5-2-7-cau-hoi-ve-viec-quan-tri-hoi-chung-ty-khuu/) · [Mil 5.2.8 - Câu Hỏi về Hội Chúng Không Bị Chia Rẽ](/blog/mil5-2-8-cau-hoi-ve-hoi-chung-khong-bi-chia-re/) · [Mil 5.3.1 - Câu Hỏi về Giáo Pháp Tối Thượng](/blog/mil5-3-1-cau-hoi-ve-giao-phap-toi-thuong/) · [Mil 5.3.2 - Câu Hỏi về Lợi Ích cho Tất Cả Chúng Sanh](/blog/mil5-3-2-cau-hoi-ve-loi-ich-cho-tat-ca-chung-sanh/) · [Mil 5.3.3 - Câu Hỏi về Vật Được Che Giấu sau Lớp Vải](/blog/mil5-3-3-cau-hoi-ve-tuong-ma-am-tang/) · [Mil 5.3.4 - Câu Hỏi về Lời Nói Gay Gắt](/blog/mil5-3-4-cau-hoi-ve-loi-noi-gay-gat/) · [Mil 5.3.5 - Câu Hỏi về Cây Cối Không Có Tâm Tư](/blog/mil5-3-5-cau-hoi-ve-cay-coi-khong-co-tam-tu/) · [Mil 5.3.6 - Câu Hỏi về Quả Báu Lớn của Món Thí Thực](/blog/mil5-3-6-cau-hoi-ve-qua-bau-lon-cua-mon-thi-thuc/) · [Mil 5.3.7 - Câu Hỏi về Sự Cúng Dường Đức Phật](/blog/mil5-3-7-cau-hoi-ve-cung-duong-duc-phat/) · [Mil 5.3.8 - Câu Hỏi về Việc Bị Thương bởi Miểng Đá](/blog/mil5-3-8-cau-hoi-ve-bi-thuong-boi-mieng-da/) · **Mil 5.3.9 - Câu Hỏi về Vị Sa-môn Hạng Nhất** · [Mil 5.3.10 - Câu Hỏi về Việc Nói Lời Ca Ngợi](/blog/mil5-3-10-cau-hoi-ve-loi-ca-ngoi/) · [Mil 5.3.11 - Câu Hỏi về Sự Không Hãm Hại và Sự Trấn Áp](/blog/mil5-3-11-cau-hoi-ve-khong-ham-hai-va-tran-ap/) · [Mil 5.3.12 - Câu Hỏi về Việc Giải Tán Các Tỳ Khưu](/blog/mil5-3-12-cau-hoi-ve-viec-giai-tan-cac-ty-khuu/) · các bài còn lại (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 5.3.9 là câu hỏi thứ chín của Phẩm Đã Bị Giải Tán. Câu “do sự cạn kiệt các lậu hoặc mà thành Sa-môn” khép lại Đại Kinh Xóm Ngựa (MN 39); câu kệ bốn pháp thuộc các chuyện Bổn Sanh. Xem [Sa-môn](/tra-cuu/sa-mon/), [lậu hoặc](/tra-cuu/lau-hoac/).
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Định nghĩa thứ nhất
+
+<div class="kinh"><div class="kinh-head">Định nghĩa thứ nhất · Mil 5.3.9 Aggaggasamaṇapañha</div><div class="kinh-body">
+<p class="pali">‘āsavānaṁ khayā samaṇo hotī’ti.</p>
+<p class="viet">“Do sự cạn kiệt của các lậu hoặc mà trở thành vị Sa-môn.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/pli/ms</a></span>
+</div></div>
+
+Sa-môn theo nghĩa cao nhất là bậc A-la-hán.
+
+### 2. Định nghĩa thứ hai
+
+<div class="kinh"><div class="kinh-head">Định nghĩa thứ hai · Mil 5.3.9 Aggaggasamaṇapañha</div><div class="kinh-body">
+<p class="pali">‘Catubbhi dhammehi samaṅgibhūtaṁ, Taṁ ve naraṁ samaṇaṁ āhu loke’ti.</p>
+<p class="viet">“Vị có trạng thái đã sở hữu bốn pháp, đương nhiên thế gian đã gọi vị ấy là Sa-môn.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/pli/ms</a></span>
+</div></div>
+
+Thế gian gọi Sa-môn theo những đức tính nhìn thấy được.
+
+### 3. Bốn pháp
+
+<div class="kinh"><div class="kinh-head">Bốn pháp · Mil 5.3.9 Aggaggasamaṇapañha</div><div class="kinh-body">
+<p class="pali">Tatrime cattāro dhammā khanti appāhāratā rativippahānaṁ ākiñcaññaṁ. Sabbāni panetāni aparikkhīṇāsavassa sakilesasseva honti.</p>
+<p class="viet">“Trong trường hợp ấy, bốn pháp này là: kham nhẫn, hạn chế về vật thực, dứt trừ hẳn sự thỏa thích, không sở hữu bất cứ vật gì. Tuy nhiên, người có lậu hoặc chưa được đoạn diệt, thậm chí còn ô nhiễm, vẫn có tất cả các pháp này.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/pli/ms</a></span>
+</div></div>
+
+Chỗ vướng của vua: người còn phiền não cũng có thể nhẫn nại, ít ăn.
+
+### 4. Lời theo đức hạnh, lời trọn vẹn
+
+<div class="kinh"><div class="kinh-head">Lời theo đức hạnh, lời trọn vẹn · Mil 5.3.9 Aggaggasamaṇapañha</div><div class="kinh-body">
+<p class="pali">Tadidaṁ, mahārāja, vacanaṁ tesaṁ tesaṁ puggalānaṁ guṇavasena bhaṇitaṁ— ‘catubbhi dhammehi samaṅgibhūtaṁ, taṁ ve naraṁ samaṇaṁ āhu loke’ti, idaṁ pana niravasesavacanaṁ ‘āsavānaṁ khayā samaṇo hotī’ti. Api ca, mahārāja, ye keci kilesūpasamāya paṭipannā, te sabbe upādāyupādāya samaṇo khīṇāsavo aggamakkhāyati.</p>
+<p class="viet">“Tâu đại vương, lời nói này đây đã được nói về phương diện đức hạnh của những con người ấy đấy: ‘Vị có trạng thái đã sở hữu bốn pháp, đương nhiên thế gian đã gọi vị ấy là Sa-môn.’ Còn đây là lời nói trọn vẹn: ‘Do sự cạn kiệt của các lậu hoặc mà trở thành vị Sa-môn.’ Hơn nữa tâu đại vương, liên quan và đề cập đến tất cả những vị đã thực hành nhằm làm an tịnh các phiền não thì vị Sa-môn có lậu hoặc đã cạn kiệt được gọi là hạng nhất.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/pli/ms</a></span>
+</div></div>
+
+Hai định nghĩa không loại trừ nhau mà là hai mức độ.
+
+### 5. Hoa nhài
+
+<div class="kinh"><div class="kinh-head">Hoa nhài · Mil 5.3.9 Aggaggasamaṇapañha</div><div class="kinh-body">
+<p class="pali">Yathā, mahārāja, yāni kānici jalajathalajapupphāni, vassikaṁ tesaṁ aggamakkhāyati, avasesāni yāni kānici vividhāni pupphajātāni, sabbāni tāni pupphāniyeva, upādāyupādāya pana vassikaṁyeva pupphaṁ janassa patthitaṁ pihayitaṁ; evameva kho, mahārāja, ye keci kilesūpasamāya paṭipannā, te sabbe upādāyupādāya samaṇo khīṇāsavo aggamakkhāyati.</p>
+<p class="viet">“Tâu đại vương, giống như trong số bất cứ các loài hoa nào sống ở nước hoặc sống ở đất liền, thì hoa nhài được gọi là hạng nhất. Hơn nữa, liên quan và đề cập đến tất cả các loài hoa nào đó còn lại, đủ các hạng, thì chỉ riêng hoa nhài là được con người mong cầu, ước muốn. Tâu đại vương, tương tợ y như thế liên quan và đề cập đến tất cả những vị đã thực hành nhằm làm an tịnh các phiền não thì vị Sa-môn có lậu hoặc đã cạn kiệt được gọi là hạng nhất.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/pli/ms</a></span>
+</div></div>
+
+Mọi loài hoa đều là hoa, nhưng hoa nhài được xem là hạng nhất.
+
+### 6. Gạo sāli
+
+<div class="kinh"><div class="kinh-head">Gạo sāli · Mil 5.3.9 Aggaggasamaṇapañha</div><div class="kinh-body">
+<p class="pali">Yathā vā pana, mahārāja, sabbadhaññānaṁ sāli aggamakkhāyati, yā kāci avasesā vividhā dhaññajātiyo, tā sabbā upādāyupādāya bhojanāni sarīrayāpanāya, sāliyeva tesaṁ aggamakkhāyati;</p>
+<p class="viet">“Tâu đại vương, hoặc là giống như trong số tất cả các loại hạt thì gạo sāli được gọi là hạng nhất. Liên quan và đề cập đến bất cứ các loại hạt còn lại, đủ các hạng, là các loại vật thực nhằm nuôi dưỡng cơ thể, thì chỉ riêng gạo sāli được gọi là hạng nhất trong số các loại ấy.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.3.9/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.3.9/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.3.9/pli/ms</a></span>
+</div></div>
+
+Mọi người tu đều đáng quý; vị dứt lậu hoặc đứng đầu. Xem [A-la-hán](/tra-cuu/a-la-han/).
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 5.3.9, đoạn 3.1: Pāḷi <span class="pali">khanti appāhāratā ratijahanā ākiñcaññaṁ</span>; bản Việt dịch “kham nhẫn, hạn chế về vật thực, dứt trừ hẳn sự thỏa thích, không sở hữu bất cứ vật gì”.
+
+## Ý nghĩa
+
+Câu hỏi này giúp người học không rơi vào hai cực: coi thường những người tu còn phiền não, hoặc cho rằng có đức tính bên ngoài là đủ. Kham nhẫn, ít ăn, không sở hữu là những đức hạnh thật, đáng được gọi là Sa-môn theo nghĩa thông thường; nhưng mục tiêu cuối vẫn là dứt sạch lậu hoặc.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Sa-môn](/tra-cuu/sa-mon/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [A-la-hán](/tra-cuu/a-la-han/) · [Nhẫn nhục](/tra-cuu/nhan-nhuc/) · [Thiểu dục tri túc](/tra-cuu/thieu-duc-tri-tuc/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 5.3.9).
+- Mil 5.3.9 Aggaggasamaṇapañha: [Việt](https://suttacentral.net/mil5.3.9/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil5.3.9/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

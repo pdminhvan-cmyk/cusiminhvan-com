@@ -354,6 +354,7 @@ Một lưu ý nhỏ về bản dịch: cụm "hỷ lạc **do ly dục sanh**" (
 - **Hán tạng:** bản tương đương đầy đủ là **Trung A-hàm 182 — Kinh Mã Ấp** (<span class="han">馬邑經</span>, *Assapura*), thuộc Phẩm Song (<span class="han">雙品</span>, T26), **đã đăng** trên cusiminhvan.com — xem [bài MA182](/blog/ma182-kinh-ma-ap-ma-ap-kinh/) để đối chiếu chi tiết. Bản Hán gọn hơn: không có tàm quý, không có năm ví dụ triền cái và bốn ví dụ thiền, chỉ nêu lậu tận trí (một minh), kết bằng bốn danh hiệu (Sa-môn, Bà-la-môn, Thánh, Tịnh dục). (Ghi chú: Trung A-hàm còn một bài Mã Ấp thứ hai, MA183, tương đương **MN40 — Tiểu kinh Xóm ngựa**.)
 - **Pāḷi:** thứ tự "giới → thủ hộ căn → tiết độ ăn → cảnh giác → chánh niệm tỉnh giác → ly triền cái → bốn thiền → ba minh" trùng với khung tu tập trong nhiều kinh Trung Bộ (vd MN27, MN51, MN125); MN39 là một trong những bản trình bày đầy đủ nhất khung này.
 - **English:** *The Longer Discourse at Assapura* (Bhikkhu Sujato); *The Greater Discourse at Assapura* (Bhikkhu Ñāṇamoli & Bhikkhu Bodhi).
+- **Milinda Vấn Đạo:** [Mil 5.3.9 - Câu Hỏi về Vị Sa-môn Cao Quý Hạng Nhất](/blog/mil5-3-9-cau-hoi-ve-sa-mon-hang-nhat/): câu "do sự cạn kiệt các lậu hoặc mà thành Sa-môn" được đặt cạnh định nghĩa Sa-môn bằng bốn pháp (dẫn kinh).
 
 ## Tra cứu trong bài
 
