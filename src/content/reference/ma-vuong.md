@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Māra", "Ma vương", "Ác Ma", "Thiên ma"]
 summary: "Nhân cách hoá của cái chết, dục vọng và trở ngại trên đường giải thoát; thường được kể cùng 'thế giới chư Thiên, Māra và Phạm thiên'."
 posts:
+  - slug: "mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet"
+    title: "Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Cái Bẫy của Thần Chết (Milinda Vấn Đạo, Maccupāsamuttipañha)"
   - slug: "ma81-kinh-niem-than-niem-than-kinh"
     title: "MA81 - Kinh Niệm Thân"
   - slug: "ma186-kinh-cau-giai-cau-giai-kinh"

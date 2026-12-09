@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-vo-thuong-hero-v2.webp"
 group: nen-tang
 summary: "Mọi pháp hữu vi đều sinh rồi diệt, không đứng yên. Đặc tướng thứ nhất trong ba tướng: vô thường, khổ, vô ngã."
 posts:
+  - slug: "mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet"
+    title: "Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Cái Bẫy của Thần Chết (Milinda Vấn Đạo, Maccupāsamuttipañha)"
+  - slug: "mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi"
+    title: "Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ (Milinda Vấn Đạo, Abyākaraṇīyapañha)"
   - slug: "bat-dai-nhan-giac-t779"
     title: "Kinh Bát Đại Nhân Giác (T779) - Tám điều giác ngộ của bậc đại nhân"
   - slug: "di-giao-loi-day-cuoi-t389"

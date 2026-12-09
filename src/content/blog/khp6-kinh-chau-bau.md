@@ -236,6 +236,10 @@ Kinh Châu Báu là một bài hộ trì: không cầu xin thần linh, mà lấ
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Cái Bẫy của Thần Chết](/blog/mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet/): Ratanasutta đứng đầu danh sách kinh hộ trì; hộ trì giúp người còn tuổi thọ (dẫn kinh).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tam Bảo](/tra-cuu/tam-bao/) · [Dự lưu](/tra-cuu/du-luu/) · [Thân kiến](/tra-cuu/than-kien/) · [Nghi](/tra-cuu/nghi/) · [Giới cấm thủ](/tra-cuu/gioi-cam-thu/) · [Niết-bàn](/tra-cuu/niet-ban/)

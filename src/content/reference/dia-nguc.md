@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-dia-nguc-hero-v1.webp"
 group: nghiep-coi
 summary: "Đọa xứ khổ nhất trong năm sanh thú, nơi chúng sanh thọ quả ác nghiệp của chính mình cho đến khi ác nghiệp ấy tiêu trừ."
 posts:
+  - slug: "mil5-2-3-cau-hoi-ve-so-hai-su-chet"
+    title: "Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi hay Không Sợ Hãi Sự Chết (Milinda Vấn Đạo, Maccubhāyanābhāyanapañha)"
   - slug: "mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta"
     title: "Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta (Milinda Vấn Đạo, Devadattapabbajjapañha)"
   - slug: "mil3-4-pham-niet-ban"

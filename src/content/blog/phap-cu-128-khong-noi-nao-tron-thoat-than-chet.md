@@ -62,6 +62,7 @@ Câu chuyện vì thế là phép thử sắc bén cho câu kệ. Nghiệp nặn
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 17 **Ác Hành** <span class="han">惡行品</span>, câu <span class="han">眾生有苦惱，不得免老死，唯有仁智者，不念人非惡</span> (T 0565a27, SuttaCentral xếp là Verse 303 — câu kết của phẩm). Bản Hán giữ trùng ý "chẳng thoát khỏi già-chết" nhưng thay nửa sau bằng lời khuyên về lòng nhân trí, nên chỉ đối ứng một phần với câu Pāḷi.
 - **English:** *Dhammapada* 128, bản dịch Bhikkhu Sujato: *"Not in midair, nor mid-ocean, nor hiding in a mountain cleft; you'll find no place on the planet where you won't be vanquished by death."*
+- **Milinda Vấn Đạo:** [Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Cái Bẫy của Thần Chết](/blog/mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet/): nếu không nơi nào thoát Thần Chết thì kinh hộ trì có ích gì (dẫn kệ).
 
 ## Tra cứu trong bài
 

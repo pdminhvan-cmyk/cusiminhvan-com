@@ -61,6 +61,7 @@ Nên câu kết <span class="pali">na haneyya na ghātaye</span> có hai lớp: 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 18 **Đao Trượng** <span class="han">刀杖品</span>, câu <span class="han">一切皆懼死，莫不畏杖痛，恕己可為譬，勿殺勿行杖</span> (T 0565b03, SuttaCentral xếp là Verse 304). Bản Hán đảo trật tự hai vế "sợ chết / sợ gậy" so với Pāḷi nhưng giữ nguyên ý.
 - **English:** *Dhammapada* 129, bản dịch Bhikkhu Sujato: *"All tremble at the rod, all fear death. Treating others like oneself, neither kill nor incite to kill."*
 - **Kinh Tập trên site:** kệ lấy bản thân làm ví dụ (kệ 711 số SuttaCentral; kệ 708 bản TTPV) của [Snp 3.11 - Kinh Nālaka](/blog/snp3-11-kinh-nalaka/) (theo /api/parallels của SuttaCentral).
+- **Milinda Vấn Đạo:** [Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi hay Không Sợ Hãi Sự Chết](/blog/mil5-2-3-cau-hoi-ve-so-hai-su-chet/): vua Milinda hỏi câu kệ "tất cả sợ hãi sự chết" có bao gồm bậc A-la-hán không (dẫn kệ).
 
 ## Tra cứu trong bài
 

@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Māluṅkyaputta", "Malunkyaputta", "Mālukyaputta", "Man Đồng Tử"]
 summary: "Vị tỳ-kheo nêu mười câu hỏi siêu hình, nhân vật chính của Tiểu và Đại Kinh Māluṅkya."
 posts:
+  - slug: "mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi"
+    title: "Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ (Milinda Vấn Đạo, Abyākaraṇīyapañha)"
   - slug: "mn63-tieu-kinh-malunkya-culamalukya"
     title: "MN63 — Tiểu Kinh Māluṅkya"
   - slug: "ma221-kinh-tien-du-tien-du-kinh"

@@ -4,6 +4,14 @@ type: nhan-vat
 aliases: ["Milinda", "Milindo", "Menandros", "Menander", "Di-lan-đà", "Na-tiên Tỳ-kheo kinh"]
 summary: "Vị vua người Yonaka (Hy Lạp) trị vì thành Sāgala, người hỏi trong Milinda Vấn Đạo (Milindapañha). Thường được giới học thuật đồng nhất với vua Ấn-Hy Lạp Menandros I (khoảng thế kỷ II trước Công nguyên)."
 posts:
+  - slug: "mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet"
+    title: "Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Cái Bẫy của Thần Chết (Milinda Vấn Đạo, Maccupāsamuttipañha)"
+  - slug: "mil5-2-3-cau-hoi-ve-so-hai-su-chet"
+    title: "Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi hay Không Sợ Hãi Sự Chết (Milinda Vấn Đạo, Maccubhāyanābhāyanapañha)"
+  - slug: "mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi"
+    title: "Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ (Milinda Vấn Đạo, Abyākaraṇīyapañha)"
+  - slug: "mil5-2-1-cau-hoi-ve-cac-dieu-hoc-nho-nhat-va-tieu-tiet"
+    title: "Mil 5.2.1 - Câu Hỏi về Các Điều Học Nhỏ Nhặt và Tiểu Tiết (Milinda Vấn Đạo, Khuddānukhuddakapañha)"
   - slug: "mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them"
     title: "Mil 5.1.9 - Câu Hỏi về Tính Chất Không Việc Gì Cần Phải Làm Thêm Nữa (Milinda Vấn Đạo, Uttarikaraṇīyapañha)"
   - slug: "mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien"

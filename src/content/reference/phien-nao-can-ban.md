@@ -8,7 +8,11 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-phien-nao-can-ban-hero-v1.webp"
 group: dai-thua
 summary: "Sáu tâm sở phiền não gốc trong Duy Thức: tham, sân, si, mạn, nghi, ác kiến; các tùy phiền não khởi theo chúng."
-posts: []
+posts:
+  - slug: "mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet"
+    title: "Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Cái Bẫy của Thần Chết (Milinda Vấn Đạo, Maccupāsamuttipañha)"
+  - slug: "mil5-2-3-cau-hoi-ve-so-hai-su-chet"
+    title: "Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi hay Không Sợ Hãi Sự Chết (Milinda Vấn Đạo, Maccubhāyanābhāyanapañha)"
 related: []
 updated: 2026-11-27
 pali: ""

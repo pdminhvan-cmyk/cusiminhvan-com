@@ -3,6 +3,10 @@ term: "Đức Phật (Thế Tôn · Gotama)"
 type: nhan-vat
 summary: "Bậc Chánh Đẳng Giác, người thuyết MN1 tại Ukkaṭṭhā."
 posts:
+  - slug: "mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet"
+    title: "Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Cái Bẫy của Thần Chết (Milinda Vấn Đạo, Maccupāsamuttipañha)"
+  - slug: "mil5-2-3-cau-hoi-ve-so-hai-su-chet"
+    title: "Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi hay Không Sợ Hãi Sự Chết (Milinda Vấn Đạo, Maccubhāyanābhāyanapañha)"
   - slug: "mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them"
     title: "Mil 5.1.9 - Câu Hỏi về Tính Chất Không Việc Gì Cần Phải Làm Thêm Nữa (Milinda Vấn Đạo, Uttarikaraṇīyapañha)"
   - slug: "mil5-1-2-cau-hoi-ve-ban-the-toan-tri"

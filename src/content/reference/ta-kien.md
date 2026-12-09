@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-ta-kien-hero-v1.webp"
 group: phien-nao
 summary: "Cái thấy sai lạc phủ nhận nghiệp và quả, đời này đời sau; ý nghiệp bất thiện thứ ba trong mười nghiệp đạo, là đối nghịch của chánh kiến."
-posts: []
+posts:
+  - slug: "mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi"
+    title: "Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ (Milinda Vấn Đạo, Abyākaraṇīyapañha)"
 related: []
 updated: 2026-11-27
 pali: "micchādiṭṭhi"

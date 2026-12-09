@@ -1,0 +1,127 @@
+---
+title: "Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi hay Không Sợ Hãi Sự Chết (Milinda Vấn Đạo, Maccubhāyanābhāyanapañha)"
+seoTitle: "Mil 5.2.3 - Tất cả sợ chết, sao A-la-hán không sợ?"
+description: "Milinda Vấn Đạo 5.2.3: Phật nói tất cả đều sợ chết, lại nói A-la-hán vượt mọi sợ hãi. Vì sao chúng sanh địa ngục muốn thoát vẫn sợ chết?"
+pubDate: 2028-04-30T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","a-la-han","su-chet","dia-nguc"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Abhejjavagga, Maccubhāyanābhāyanapañha"
+heroImage: "/images/posts/mil5-2-3-cau-hoi-ve-so-hai-su-chet-hero-v1.webp"
+heroAlt: "Viên mõ làng gọi cả làng tụ họp nhưng chỉ người chủ chốt đến, minh họa chữ tất cả có ngoại lệ"
+faq:
+  - { q: "Câu “tất cả sợ hãi sự chết” có trong kinh nào?", a: "Trong Kinh Pháp Cú câu 129: tất cả run sợ hình phạt, tất cả sợ hãi sự chết." }
+  - { q: "Vì sao A-la-hán không sợ chết?", a: "Vì nhân của sợ hãi đã được trừ diệt: phiền não, tà kiến về bản ngã, sự nối liền với tái sanh đã không còn. Lời “tất cả” chỉ nói về chúng sanh còn phiền não." }
+  - { q: "Chúng sanh địa ngục muốn thoát, sao vẫn sợ chết?", a: "Vì sự chết vốn là điều không được mong muốn với mọi chúng sanh, như người bệnh muốn khỏi vẫn sợ dao mổ, người bị rắn cắn vẫn sợ khi con rắn được gọi lại để hút nọc." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.2.3, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.2.3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Việc Sợ Hãi hay Không Sợ Hãi Sự Chết* (<span class="pali">Maccu&shy;bhāyanā&shy;bhāyana&shy;pañha</span>). Câu hỏi đối chọi giữa câu Pháp Cú “tất cả sợ hãi sự chết” và lời “A-la-hán vượt qua mọi sợ hãi”. Nāgasena giải rằng chữ “tất cả” có ngoại lệ, nêu năm cách tiếp thu ý nghĩa, rồi giải thích vì sao cả chúng sanh địa ngục cũng sợ chết.
+
+> 🔗 **Liên hệ trên site:** Câu kệ được hỏi xem [Pháp Cú 129](/blog/phap-cu-129-moi-loai-so-hinh-phat-cho-giet-hai/). Bài trước: [Mil 5.2.2](/blog/mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi/); bài kế: [Mil 5.2.4 - Thoát Khỏi Bẫy Thần Chết](/blog/mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · [Mil 5.1.4 - Câu Hỏi về Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/) · [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/) · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · [Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp](/blog/mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap/) · [Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện](/blog/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien/) · [Mil 5.1.9 - Câu Hỏi về Việc Không Còn Phải Làm Thêm](/blog/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them/) · [Mil 5.1.10 - Câu Hỏi về Năng Lực Thần Thông](/blog/mil5-1-10-cau-hoi-ve-nang-luc-than-thong/) · [Mil 5.2.1 - Câu Hỏi về Các Điều Học Nhỏ Nhặt và Tiểu Tiết](/blog/mil5-2-1-cau-hoi-ve-cac-dieu-hoc-nho-nhat-va-tieu-tiet/) · [Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ](/blog/mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi/) · **Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi Sự Chết** · [Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Bẫy Thần Chết](/blog/mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet/) · các bài còn lại (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 5.2.3 là câu hỏi thứ ba của Phẩm Không Bị Chia Rẽ. Bài nổi bật với nguyên tắc giải kinh “năm cách tiếp thu ý nghĩa” và ví dụ ông mõ làng, cho thấy chữ “tất cả” trong lời dạy có phạm vi riêng.
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Hai lời đối chọi
+
+<div class="kinh"><div class="kinh-head">Hai lời đối chọi · Mil 5.2.3 Maccubhāyanābhāyanapañha</div><div class="kinh-body">
+<p class="pali">“Bhante nāgasena, bhāsitampetaṁ bhagavatā— ‘sabbe tasanti daṇḍassa, sabbe bhāyanti maccuno’ti, puna bhaṇitaṁ— ‘arahā sabbabhayamatikkanto’ti.</p>
+<p class="viet">“Tất cả run sợ hình phạt, tất cả sợ hãi sự chết.’ Và thêm nữa Ngài đã nói rằng: ‘Vị A-la-hán đã vượt qua mọi sự sợ hãi.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/pli/ms</a></span>
+</div></div>
+
+Câu thứ nhất là [Pháp Cú 129](/blog/phap-cu-129-moi-loai-so-hinh-phat-cho-giet-hai/).
+
+### 2. Nhân sợ hãi đã bị trừ diệt
+
+<div class="kinh"><div class="kinh-head">Nhân sợ hãi đã bị trừ diệt · Mil 5.2.3 Maccubhāyanābhāyanapañha</div><div class="kinh-body">
+<p class="pali">Arahato, mahārāja, sabbagati upacchinnā, yoni viddhaṁsitā, paṭisandhi upahatā, bhaggā phāsukā, samūhatā sabbabhavālayā, samucchinnā sabbasaṅkhārā, hataṁ kusalākusalaṁ, vihatā avijjā, abījaṁ viññāṇaṁ kataṁ, daḍḍhā sabbakilesā, ativattā lokadhammā, tasmā arahā na tasati sabbabhayehi.</p>
+<p class="viet">“Tâu đại vương, đối với vị A-la-hán tất cả cảnh giới tái sanh đã bị chặt đứt, nguồn sản xuất đã bị tiêu hoại, sự nối liền với việc tái sanh đã bị hủy diệt, khung sườn đã bị phá vỡ, tất cả các điều kiện của hữu đã bị tiêu hủy, tất cả các hành đã bị trừ tuyệt, thiện và bất thiện đã bị thủ tiêu, vô minh đã bị tiêu tan, thức không còn chủng tử đã được tạo lập, tất cả phiền não đã được đốt cháy, các pháp thế gian đã được vượt lên; vì thế vị A-la-hán không run sợ đối với tất cả các nỗi sợ hãi.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/pli/ms</a></span>
+</div></div>
+
+Danh sách những gì đã chấm dứt nơi bậc [A-la-hán](/tra-cuu/a-la-han/), từ cảnh giới tái sanh đến các pháp thế gian.
+
+### 3. Ông mõ làng
+
+<div class="kinh"><div class="kinh-head">Ông mõ làng · Mil 5.2.3 Maccubhāyanābhāyanapañha</div><div class="kinh-body">
+<p class="pali">Iti so, mahārāja, gāmassāmiko kuṭipurise sannipātento sabbe gāmike āṇāpeti, te ca āṇattā na sabbe sannipatanti, kuṭipurisāyeva sannipatanti, ‘ettakāyeva me gāmikā’ti gāmassāmiko ca tathā sampaṭicchati, aññe bahutarā anāgatā itthipurisā dāsidāsā bhatakā kammakarā gāmikā gilānā gomahiṁsā ajeḷakā suvānā, ye anāgatā, sabbe te agaṇitā, kuṭipuriseyeva upādāya āṇāpitattā ‘sabbe sannipatantū’ti.</p>
+<p class="viet">“Tâu đại vương, người trưởng làng ấy, trong khi bảo những người chủ chốt tụ tập lại, thì ra lệnh cho tất cả dân làng như thế, và những người (dân làng) ấy dầu được ra lệnh nhưng không phải tất cả đều tụ tập lại, chỉ có những người chủ chốt tụ tập lại. Và người trưởng làng chấp nhận như thế: ‘Chỉ bấy nhiêu là dân làng của tôi.’ Những người khác đã không đến là nhiều hơn: đàn bà, đàn ông, tớ gái, tôi nam, người làm thuê, nhân công, khách lữ hành, người bệnh, bò, trâu, dê, cừu, chó; tất cả những ai không đến đều không tính. Điều đã được ra lệnh: ‘Tất cả hãy tụ tập lại’ chỉ liên quan đến những người chủ chốt.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/pli/ms</a></span>
+</div></div>
+
+Lệnh gọi “tất cả” nhưng ai cũng hiểu chỉ người chủ chốt phải đến.
+
+### 4. Năm cách tiếp thu ý nghĩa
+
+<div class="kinh"><div class="kinh-head">Năm cách tiếp thu ý nghĩa · Mil 5.2.3 Maccubhāyanābhāyanapañha</div><div class="kinh-body">
+<p class="pali">Pañcavidhehi, mahārāja, kāraṇehi attho sampaṭicchitabbo āhaccapadena rasena ācariyavaṁsena adhippāyā kāraṇuttariyatāya. Ettha hi āhaccapadanti suttaṁ adhippetaṁ. Rasoti suttānulomaṁ. Ācariyavaṁsoti ācariyavādo. Adhippāyoti attano mati. Kāraṇuttariyatāti imehi catūhi samentaṁ kāraṇaṁ.</p>
+<p class="viet">“Tâu đại vương, ý nghĩa nên được tiếp thu theo năm cách: theo đoạn văn trích dẫn, theo nghĩa chính yếu, theo truyền thống của vị thầy, theo ý định, theo tính chất vượt trên lý do. Chính ở đây, ‘đoạn văn trích dẫn’ là đoạn Kinh thích hợp, ‘nghĩa chính yếu’ là phù hợp với Kinh, ‘truyền thống của vị thầy’ là học thuyết của vị thầy, ‘ý định’ là quan niệm của bản thân, ‘tính chất vượt trên lý do’ là lý do đã được tổng hợp từ bốn cách này.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/pli/ms</a></span>
+</div></div>
+
+Một nguyên tắc giải kinh: đoạn kinh, sự phù hợp với kinh, truyền thống thầy dạy, ý kiến riêng, và lý lẽ tổng hợp.
+
+### 5. Quyền lực của sự chết
+
+<div class="kinh"><div class="kinh-head">Quyền lực của sự chết · Mil 5.2.3 Maccubhāyanābhāyanapañha</div><div class="kinh-body">
+<p class="pali">Maraṇasseva so, mahārāja, sarasasabhāvatejo, tassa sarasasabhāvatejena sakilesā sattā maraṇassa tasanti bhāyanti, muccitukāmāpi, mahārāja, nerayikā sattā maraṇassa tasanti bhāyanti.</p>
+<p class="viet">“Tâu đại vương, việc chúng sanh còn phiền não run sợ, sợ hãi sự chết, điều ấy là quyền lực của thực chất và bản thể của sự chết. Tâu đại vương, mặc dầu có mong muốn được giải thoát chúng sanh địa ngục cũng run sợ sự chết.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/pli/ms</a></span>
+</div></div>
+
+Xem [địa ngục](/tra-cuu/dia-nguc/), [phiền não](/tra-cuu/phien-nao-can-ban/).
+
+### 6. Con rắn được gọi về
+
+<div class="kinh"><div class="kinh-head">Con rắn được gọi về · Mil 5.2.3 Maccubhāyanābhāyanapañha</div><div class="kinh-body">
+<p class="pali">Aniṭṭhaṁ, mahārāja, sabbasattānaṁ maraṇaṁ, tasmā nerayikā sattā nirayā parimuccitukāmāpi maccuno bhāyantī”ti.</p>
+<p class="viet">“Tâu đại vương, đối với tất cả chúng sanh sự chết là điều không được mong muốn. Do đó, các chúng sanh ở địa ngục, mặc dầu có ước muốn được giải thoát khỏi địa ngục, cũng sợ hãi về sự chết.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.3/pli/ms</a></span>
+</div></div>
+
+Câu kết: nỗi sợ chết không tùy thuộc hoàn cảnh sống tốt hay xấu.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 5.2.3, đoạn 1.3: bản Việt in liền “mọi sự sợ hãi.’Thưa ngài”.
+- Mil 5.2.3, đoạn 5.2: bản Việt in “Tốt lằm”, nên đọc là “Tốt lắm”.
+
+## Ý nghĩa
+
+Câu hỏi này có hai bài học. Thứ nhất là cách đọc kinh: chữ “tất cả” phải hiểu theo ngữ cảnh, và Nāgasena đưa ra năm tiêu chuẩn để tiếp thu ý nghĩa. Thứ hai là bản chất của nỗi sợ chết: nó không đến từ việc đời sống dễ chịu, mà từ phiền não và sự bám víu vào bản ngã. Chỉ khi nhân ấy bị trừ diệt, như nơi bậc A-la-hán, nỗi sợ mới thật sự chấm dứt.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Địa ngục](/tra-cuu/dia-nguc/) · [Phiền não](/tra-cuu/phien-nao-can-ban/) · [Thân kiến](/tra-cuu/than-kien/) · [Tử thần](/tra-cuu/tu-than/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/) · [Đức Phật](/tra-cuu/duc-phat/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 5.2.3).
+- Mil 5.2.3 Maccubhāyanābhāyanapañha: [Việt](https://suttacentral.net/mil5.2.3/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil5.2.3/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

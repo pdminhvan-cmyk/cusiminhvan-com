@@ -5,6 +5,10 @@ group: than-tam
 aliases: ["tự thân", "sakkāya", "sakkaya", "hữu thân"]
 summary: "Chính là năm thủ uẩn; MN44 soi tự thân qua bốn góc tập khởi–diệt–đạo, đúng khuôn Tứ Diệu Đế."
 posts:
+  - slug: "mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet"
+    title: "Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Cái Bẫy của Thần Chết (Milinda Vấn Đạo, Maccupāsamuttipañha)"
+  - slug: "mil5-2-3-cau-hoi-ve-so-hai-su-chet"
+    title: "Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi hay Không Sợ Hãi Sự Chết (Milinda Vấn Đạo, Maccubhāyanābhāyanapañha)"
   - slug: "mn44-tieu-kinh-phuong-quang-culavedalla"
     title: "MN44 — Tiểu Kinh Phương Quảng (Cūḷavedalla Sutta)"
 related:

@@ -220,6 +220,7 @@ Theo danh mục tương đương của SuttaCentral, Tiểu Kinh Māluṅkya có
 - **Trưởng Lão Tăng Kệ:** [Thag 6.5 - Tôn giả Māluṅkyaputta](/blog/thag6-5-malunkyaputta/): sáu câu kệ của chính Tôn giả về đào gốc tham ái và nhổ mũi tên của mình.
 
 - **Phân Tích Đạo:** [Pts 1.1 phần 3 - Giảng Về Trí](/blog/pts1-1c-giang-ve-tri-phan-3/): trí của Như Lai về thiên kiến của chúng sanh kê các quan điểm thế giới thường hay vô thường, hữu biên hay vô biên (liên hệ theo đề tài).
+- **Milinda Vấn Đạo:** [Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ](/blog/mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi/): vì sao Phật không trả lời Māluṅkyaputta mà vẫn không có "bàn tay nắm lại của vị thầy" (cùng sự kiện).
 
 ## Tra cứu trong bài
 

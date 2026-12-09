@@ -5,6 +5,8 @@ group: nen-tang
 aliases: ["abyākata", "avyākata", "vô ký", "không tuyên bố", "câu hỏi vô ký", "dasa abyākatavatthūni"]
 summary: "Những vấn đề Đức Phật gác lại, không tuyên bố, vì không đưa đến đoạn khổ — không phải vì Ngài không biết."
 posts:
+  - slug: "mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi"
+    title: "Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ (Milinda Vấn Đạo, Abyākaraṇīyapañha)"
   - slug: "sa962-kinh-kien"
     title: "SA962 - Kinh Kiến"
   - slug: "mn63-tieu-kinh-malunkya-culamalukya"
