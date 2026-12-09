@@ -1,0 +1,122 @@
+---
+title: "Mil 6.3.4 - Câu Hỏi về Việc Hồi Hướng đến Quyến Thuộc Đã Quá Vãng (Milinda Vấn Đạo, Pubbapetādisapañha)"
+seoTitle: "Mil 6.3.4 - Hồi hướng cho người đã khuất có nhận được?"
+description: "Milinda Vấn Đạo 6.3.4: hồi hướng cho thân quyến đã mất, ai nhận được? Vì sao san sẻ được thiện mà không được ác? Ác như giọt nước, thiện như mây lớn."
+pubDate: 2028-07-02T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","hoi-huong","nga-quy","bo-thi"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Vessantaravagga, Pubbapetādisapañha"
+heroImage: "/images/posts/mil6-3-4-cau-hoi-ve-viec-hoi-huong-den-quyen-thuoc-da-qua-vang-hero-v1.webp"
+heroAlt: "Một gia đình dâng thức ăn trước bàn thờ tổ tiên, khói hương bay lên trong ánh chiều"
+faq:
+  - { q: "Người đã khuất có nhận được phần hồi hướng không?", a: "Một số nhận được, một số không. Người sanh vào địa ngục, cõi trời, loài thú không nhận được; trong bốn hạng ngạ quỷ chỉ hạng sống nhờ vật thí của người khác nhận được." }
+  - { q: "Nếu họ không nhận được thì vật thí có uổng không?", a: "Không. Chính các thí chủ hưởng quả của việc ấy, như quà biếu thân quyến không nhận thì vẫn thuộc về người chủ." }
+  - { q: "Vì sao san sẻ được thiện mà không san sẻ được ác?", a: "Ác không thể san sẻ với người không làm, không tùy hỷ. Bất thiện ít ỏi như giọt nước chỉ thấm một chỗ; thiện dồi dào như mây lớn phủ mười, mười hai do-tuần, vì người làm thiện hoan hỷ, hỷ sanh liên tục nên thiện tăng trưởng." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.3.4, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.3.4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Việc Hồi Hướng đến Quyến Thuộc Đã Quá Vãng* (<span class="pali">Pubbapetādisa&shy;pañha</span>). Vua hỏi hồi hướng cho quyến thuộc đã quá vãng có kết quả không. Nagasena: chỉ hạng ngạ quỷ sống nhờ vật thí của người khác nhận được, còn quả thì thí chủ luôn hưởng. Vua hỏi tiếp sao không hồi hướng được ác; Nagasena: ác ít ỏi, chỉ tác động người làm; thiện dồi dào vì tâm hoan hỷ làm nó lớn mãi.
+
+> 🔗 **Liên hệ trên site:** Bài trước: [Mil 6.3.3 - Thiện hay Bất Thiện Mạnh Hơn](/blog/mil6-3-3-cau-hoi-ve-thien-hay-bat-thien-manh-hon/); bài kế: [Mil 6.3.5 - Câu Hỏi về Giấc Mơ](/blog/mil6-3-5-cau-hoi-ve-giac-mo/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · [Mil 5.1.4 - Câu Hỏi về Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/) · [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/) · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · [Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp](/blog/mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap/) · [Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện](/blog/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien/) · [Mil 5.1.9 - Câu Hỏi về Việc Không Còn Phải Làm Thêm](/blog/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them/) · [Mil 5.1.10 - Câu Hỏi về Năng Lực Thần Thông](/blog/mil5-1-10-cau-hoi-ve-nang-luc-than-thong/) · [Mil 5.2.1 - Câu Hỏi về Các Điều Học Nhỏ Nhặt và Tiểu Tiết](/blog/mil5-2-1-cau-hoi-ve-cac-dieu-hoc-nho-nhat-va-tieu-tiet/) · [Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ](/blog/mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi/) · [Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi Sự Chết](/blog/mil5-2-3-cau-hoi-ve-so-hai-su-chet/) · [Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Bẫy Thần Chết](/blog/mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet/) · [Mil 5.2.5 - Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận](/blog/mil5-2-5-cau-hoi-ve-chuong-ngai-trong-viec-tho-nhan-cua-duc-phat/) · [Mil 5.2.6 - Câu Hỏi về Tội của Người Không Biết](/blog/mil5-2-6-cau-hoi-ve-toi-cua-nguoi-khong-biet/) · [Mil 5.2.7 - Câu Hỏi về Việc Quản Trị Hội Chúng Tỳ Khưu](/blog/mil5-2-7-cau-hoi-ve-viec-quan-tri-hoi-chung-ty-khuu/) · [Mil 5.2.8 - Câu Hỏi về Hội Chúng Không Bị Chia Rẽ](/blog/mil5-2-8-cau-hoi-ve-hoi-chung-khong-bi-chia-re/) · [Mil 5.3.1 - Câu Hỏi về Giáo Pháp Tối Thượng](/blog/mil5-3-1-cau-hoi-ve-giao-phap-toi-thuong/) · [Mil 5.3.2 - Câu Hỏi về Lợi Ích cho Tất Cả Chúng Sanh](/blog/mil5-3-2-cau-hoi-ve-loi-ich-cho-tat-ca-chung-sanh/) · [Mil 5.3.3 - Câu Hỏi về Vật Được Che Giấu sau Lớp Vải](/blog/mil5-3-3-cau-hoi-ve-tuong-ma-am-tang/) · [Mil 5.3.4 - Câu Hỏi về Lời Nói Gay Gắt](/blog/mil5-3-4-cau-hoi-ve-loi-noi-gay-gat/) · [Mil 5.3.5 - Câu Hỏi về Cây Cối Không Có Tâm Tư](/blog/mil5-3-5-cau-hoi-ve-cay-coi-khong-co-tam-tu/) · [Mil 5.3.6 - Câu Hỏi về Quả Báu Lớn của Món Thí Thực](/blog/mil5-3-6-cau-hoi-ve-qua-bau-lon-cua-mon-thi-thuc/) · [Mil 5.3.7 - Câu Hỏi về Sự Cúng Dường Đức Phật](/blog/mil5-3-7-cau-hoi-ve-cung-duong-duc-phat/) · [Mil 5.3.8 - Câu Hỏi về Việc Bị Thương bởi Miểng Đá](/blog/mil5-3-8-cau-hoi-ve-bi-thuong-boi-mieng-da/) · [Mil 5.3.9 - Câu Hỏi về Vị Sa-môn Hạng Nhất](/blog/mil5-3-9-cau-hoi-ve-sa-mon-hang-nhat/) · [Mil 5.3.10 - Câu Hỏi về Việc Nói Lời Ca Ngợi](/blog/mil5-3-10-cau-hoi-ve-loi-ca-ngoi/) · [Mil 5.3.11 - Câu Hỏi về Sự Không Hãm Hại và Sự Trấn Áp](/blog/mil5-3-11-cau-hoi-ve-khong-ham-hai-va-tran-ap/) · [Mil 5.3.12 - Câu Hỏi về Việc Giải Tán Các Tỳ Khưu](/blog/mil5-3-12-cau-hoi-ve-viec-giai-tan-cac-ty-khuu/) · [Mil 5.4.1 - Câu Hỏi về Thần Thông và Quả của Nghiệp](/blog/mil5-4-1-cau-hoi-ve-than-thong-va-qua-cua-nghiep/) · [Mil 5.4.2 - Câu Hỏi về Pháp và Luật Được Che Giấu](/blog/mil5-4-2-cau-hoi-ve-phap-va-luat-duoc-che-giau/) · [Mil 5.4.3 - Câu Hỏi về Tính Chất Nặng Nhẹ của Lời Nói Dối](/blog/mil5-4-3-cau-hoi-ve-tinh-chat-nang-nhe-cua-loi-noi-doi/) · [Mil 5.4.4 - Câu Hỏi về Quy Luật Tự Nhiên đối với Bồ Tát](/blog/mil5-4-4-cau-hoi-ve-quy-luat-tu-nhien-doi-voi-bo-tat/) · [Mil 5.4.5 - Câu Hỏi về Việc Tự Kết Liễu Bản Thân](/blog/mil5-4-5-cau-hoi-ve-viec-tu-ket-lieu-ban-than/) · [Mil 5.4.6 - Câu Hỏi về Lợi Ích của Tâm Từ](/blog/mil5-4-6-cau-hoi-ve-loi-ich-cua-tam-tu/) · [Mil 5.4.7 - Câu Hỏi về Sự Bằng Nhau của Thiện và Bất Thiện](/blog/mil5-4-7-cau-hoi-ve-su-bang-nhau-cua-thien-va-bat-thien/) · [Mil 5.4.8 - Câu Hỏi về Hoàng Hậu Amarā](/blog/mil5-4-8-cau-hoi-ve-hoang-hau-amara/) · [Mil 5.4.9 - Câu Hỏi về Sự Không Sợ Hãi của Bậc Lậu Tận](/blog/mil5-4-9-cau-hoi-ve-su-khong-so-hai-cua-bac-lau-tan/) · [Mil 5.4.10 - Câu Hỏi về Bản Thể Toàn Tri của Đức Như Lai](/blog/mil5-4-10-cau-hoi-ve-ban-the-toan-tri-cua-nhu-lai/) · [Mil 5.5.1 - Câu Hỏi về Sự Thân Thiết](/blog/mil5-5-1-cau-hoi-ve-su-than-thiet/) · [Mil 5.5.2 - Câu Hỏi về Việc Hạn Chế Bao Tử](/blog/mil5-5-2-cau-hoi-ve-viec-han-che-bao-tu/) · [Mil 5.5.3 - Câu Hỏi về Sự Ít Bệnh của Đức Thế Tôn](/blog/mil5-5-3-cau-hoi-ve-su-it-benh-cua-duc-the-ton/) · [Mil 5.5.4 - Câu Hỏi về Vị Làm Sanh Khởi Đạo Lộ](/blog/mil5-5-4-cau-hoi-ve-vi-lam-sanh-khoi-dao-lo/) · [Mil 5.5.5 - Câu Hỏi về Lomasakassapa](/blog/mil5-5-5-cau-hoi-ve-lomasakassapa/) · [Mil 5.5.6 - Câu Hỏi về Chaddanta và Jotipāla](/blog/mil5-5-6-cau-hoi-ve-chaddanta-va-jotipala/) · [Mil 5.5.7 - Câu Hỏi về Ghaṭīkāra](/blog/mil5-5-7-cau-hoi-ve-ghatikara/) · [Mil 5.5.8 - Câu Hỏi về Lời Nói Là Bà-la-môn và Là Vua](/blog/mil5-5-8-cau-hoi-ve-loi-noi-la-ba-la-mon-va-la-vua/) · [Mil 5.5.9 - Câu Hỏi về Vật Thực Do Tụng Kệ](/blog/mil5-5-9-cau-hoi-ve-vat-thuc-do-tung-ke/) · [Mil 5.5.10 - Câu Hỏi về Trạng Thái Không Nỗ Lực](/blog/mil5-5-10-cau-hoi-ve-trang-thai-khong-no-luc/) · [Mil 5.5.11 - Câu Hỏi về Vị Thầy Không Có Thầy](/blog/mil5-5-11-cau-hoi-ve-vi-thay-khong-co-thay/).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** [Mil 6.1.1 - Câu Hỏi về Việc Hai Đức Phật Không Cùng Xuất Hiện](/blog/mil6-1-1-cau-hoi-ve-viec-hai-duc-phat-khong-cung-xuat-hien/) · [Mil 6.1.2 - Câu Hỏi về Tấm Vải của Bà Gotamī](/blog/mil6-1-2-cau-hoi-ve-tam-vai-cua-ba-gotami/) · [Mil 6.1.3 - Câu Hỏi về Thực Hành Đúng Đắn của Tại Gia và Xuất Gia](/blog/mil6-1-3-cau-hoi-ve-thuc-hanh-dung-dan/) · [Mil 6.1.4 - Câu Hỏi về Sự Sai Trái trong Đường Lối Thực Hành](/blog/mil6-1-4-cau-hoi-ve-su-sai-trai-trong-duong-loi-thuc-hanh/) · [Mil 6.1.5 (Phần 1) - Câu Hỏi về Việc Trở Lại Đời Sống Tại Gia](/blog/mil6-1-5a-cau-hoi-ve-viec-tro-lai-doi-song-tai-gia/) · [Mil 6.1.5 (Phần 2) - Năm Đức Tính của Giáo Pháp qua Người Hoàn Tục](/blog/mil6-1-5b-nam-duc-tinh-cua-giao-phap-qua-nguoi-hoan-tuc/) · [Mil 6.1.6 - Câu Hỏi về Sự Nhận Biết Cảm Thọ của Vị A-la-hán](/blog/mil6-1-6-cau-hoi-ve-su-nhan-biet-cam-tho-cua-vi-a-la-han/) · [Mil 6.1.7 - Câu Hỏi về Chướng Ngại của Sự Chứng Ngộ](/blog/mil6-1-7-cau-hoi-ve-chuong-ngai-cua-su-chung-ngo/) · [Mil 6.1.8 - Câu Hỏi về Giới Hạnh Tồi](/blog/mil6-1-8-cau-hoi-ve-gioi-hanh-toi/) · [Mil 6.1.9 - Câu Hỏi về Sự Sống của Nước](/blog/mil6-1-9-cau-hoi-ve-su-song-cua-nuoc/) · [Mil 6.2.1 - Câu Hỏi về Pháp Không Chướng Ngại](/blog/mil6-2-1-cau-hoi-ve-phap-khong-chuong-ngai/) · [Mil 6.2.2 - Câu Hỏi về Người Tại Gia Chứng A-la-hán](/blog/mil6-2-2-cau-hoi-ve-nguoi-tai-gia-chung-a-la-han/) · [Mil 6.2.3 - Câu Hỏi về Sự Thất Niệm của Vị A-la-hán](/blog/mil6-2-3-cau-hoi-ve-su-that-niem-cua-vi-a-la-han/) · [Mil 6.2.4 - Câu Hỏi về Vật Không Có ở Thế Gian](/blog/mil6-2-4-cau-hoi-ve-vat-khong-co-o-the-gian/) · [Mil 6.2.5 - Câu Hỏi về Vật Không Sanh Ra do Nghiệp](/blog/mil6-2-5-cau-hoi-ve-vat-khong-sanh-ra-do-nghiep/) · [Mil 6.2.6 - Câu Hỏi về Vật Sanh Ra do Nghiệp](/blog/mil6-2-6-cau-hoi-ve-vat-sanh-ra-do-nghiep/) · [Mil 6.2.7 - Câu Hỏi về Thây Chết của Dạ-xoa](/blog/mil6-2-7-cau-hoi-ve-thay-chet-cua-da-xoa/) · [Mil 6.2.8 - Câu Hỏi về Sự Quy Định Điều Học](/blog/mil6-2-8-cau-hoi-ve-su-quy-dinh-dieu-hoc/) · [Mil 6.2.9 - Câu Hỏi về Sự Chiếu Sáng của Mặt Trời](/blog/mil6-2-9-cau-hoi-ve-su-chieu-sang-cua-mat-troi/) · [Mil 6.2.10 - Câu Hỏi Thứ Nhì về Sự Chiếu Sáng của Mặt Trời](/blog/mil6-2-10-cau-hoi-thu-nhi-ve-su-chieu-sang-cua-mat-troi/) · [Mil 6.3.1 (Phần 1) - Câu Hỏi về Việc Bố Thí Con của Vessantara](/blog/mil6-3-1a-cau-hoi-ve-viec-bo-thi-con-cua-vessantara/) · [Mil 6.3.1 (Phần 2) - Bố Thí Vượt Trội của Vessantara](/blog/mil6-3-1b-bo-thi-vuot-troi-cua-vessantara/) · [Mil 6.3.2 - Câu Hỏi về Việc Hành Khổ Hạnh](/blog/mil6-3-2-cau-hoi-ve-viec-hanh-kho-hanh/) · [Mil 6.3.3 - Câu Hỏi về Thiện hay Bất Thiện Mạnh Hơn](/blog/mil6-3-3-cau-hoi-ve-thien-hay-bat-thien-manh-hon/) · **Mil 6.3.4 - Câu Hỏi về Việc Hồi Hướng đến Quyến Thuộc Đã Quá Vãng** · [Mil 6.3.5 - Câu Hỏi về Giấc Mơ](/blog/mil6-3-5-cau-hoi-ve-giac-mo/) · [Mil 6.3.6 (Phần 1) - Câu Hỏi về Việc Chết Không Đúng Thời](/blog/mil6-3-6a-cau-hoi-ve-viec-chet-khong-dung-thoi/) · các bài còn lại (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 6.3.4 là câu hỏi thứ tư của Phẩm Vessantara. Tục [hồi hướng](/tra-cuu/hoi-huong/) phước cho thân quyến đã mất (<span class="pali">pubbapetādisa</span>) rất phổ biến ở các nước Phật giáo, gắn với chuyện [ngạ quỷ](/tra-cuu/nga-quy/) trong Ngạ Quỷ Sự và kinh Ngoài Bức Tường. Nagasena phân loại người nhận rất rõ, rồi trả lời câu hỏi khó hơn: vì sao phước san sẻ được còn tội thì không.
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Câu hỏi của vua
+
+<div class="kinh"><div class="kinh-head">Câu hỏi của vua · Mil 6.3.4 Pubbapetādisapañha</div><div class="kinh-body">
+<p class="pali">“Bhante nāgasena, ime dāyakā dānaṁ datvā pubbapetānaṁ ādisanti ‘idaṁ tesaṁ pāpuṇātū’ti, api nu te kiñci tatonidānaṁ vipākaṁ paṭilabhantī”ti? “Keci, mahārāja, paṭilabhanti, keci nappaṭilabhantī”ti.</p>
+<p class="viet">“Thưa ngài Nāgasena, các thí chủ này sau khi bố thí vật thí, hồi hướng đến các quyến thuộc đã quá vãng rằng: ‘Việc này hãy thành tựu cho những người ấy.’ Phải chăng những người ấy do nhân ấy nhận được quả thành tựu nào đó? … Tâu đại vương, một số nhận được, một số không nhận được.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/pli/ms</a></span>
+</div></div>
+
+Câu trả lời không phải có hay không, mà là "tùy người nhận".
+
+### 2. Ai nhận được, ai không
+
+<div class="kinh"><div class="kinh-head">Ai nhận được, ai không · Mil 6.3.4 Pubbapetādisapañha</div><div class="kinh-body">
+<p class="pali">“Nirayūpapannā, mahārāja, nappaṭilabhanti, saggagatā nappaṭilabhanti, tiracchānayonigatā nappaṭilabhanti, catunnaṁ petānaṁ tayo petā nappaṭilabhanti vantāsikā khuppipāsino nijjhāmataṇhikā, labhanti petā paradattūpajīvino, tepi saramānāyeva labhantī”ti.</p>
+<p class="viet">“Tâu đại vương, những người đã sanh vào địa ngục không nhận được, những người đã đi đến cõi trời không nhận được, những người đã đi đến bản thể loài thú không nhận được, trong số bốn hạng người đã quá vãng, ba hạng người đã quá vãng không nhận được—là hạng chỉ ăn đồ được mửa ra, hạng bị hành hạ bởi sự đói khát, hạng luôn bị dằn vặt bởi sự khao khát. Hạng người đã quá vãng nhận được là hạng sống nhờ vào sự bố thí của người khác, thậm chí những người ấy ngay trong khi nhớ đến cũng nhận được.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/pli/ms</a></span>
+</div></div>
+
+Người đã sanh vào [địa ngục](/tra-cuu/dia-nguc/), cõi trời hay loài thú đều đã có cảnh giới riêng; chỉ hạng ngạ quỷ sống nhờ người khác mới đón nhận được.
+
+### 3. Vật thí không uổng
+
+<div class="kinh"><div class="kinh-head">Vật thí không uổng · Mil 6.3.4 Pubbapetādisapañha</div><div class="kinh-body">
+<p class="pali">“Na hi taṁ, mahārāja, dānaṁ aphalaṁ hoti avipākaṁ, dāyakāyeva tassa phalaṁ anubhavantī”ti.</p>
+<p class="viet">“Tâu đại vương, việc bố thí ấy không hẳn là không có kết quả, là không có quả thành tựu. Chính các thí chủ thọ hưởng kết quả của việc ấy.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/pli/ms</a></span>
+</div></div>
+
+Người hồi hướng không mất gì: phước của việc [bố thí](/tra-cuu/bo-thi/) vẫn là của họ.
+
+### 4. Ác không san sẻ được
+
+<div class="kinh"><div class="kinh-head">Ác không san sẻ được · Mil 6.3.4 Pubbapetādisapañha</div><div class="kinh-body">
+<p class="pali">“Na sakkā, mahārāja, saha akatena ananumatena saha pāpaṁ kammaṁ saṁvibhajituṁ.</p>
+<p class="viet">“Tâu đại vương, không thể san sẻ nghiệp ác với người đã không làm, với người không tùy hỷ theo.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/pli/ms</a></span>
+</div></div>
+
+Điều kiện là "không làm, không tùy hỷ"; ai tùy hỷ việc ác thì đã tự dự phần.
+
+### 5. Ít ỏi và dồi dào
+
+<div class="kinh"><div class="kinh-head">Ít ỏi và dồi dào · Mil 6.3.4 Pubbapetādisapañha</div><div class="kinh-body">
+<p class="pali">“Akusalaṁ, mahārāja, thokaṁ, kusalaṁ bahukaṁ, thokattā akusalaṁ kattāraṁyeva pariyādiyati, bahukattā kusalaṁ sadevakaṁ lokaṁ ajjhottharatī”ti.</p>
+<p class="viet">“Tâu đại vương, bất thiện là ít ỏi, thiện thì dồi dào. Do tính chất ít ỏi, bất thiện tác động chỉ riêng người tạo tác. Bởi tính chất dồi dào, thiện bao phủ thế gian luôn cả cõi Trời.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/pli/ms</a></span>
+</div></div>
+
+Sau đó Nagasena dùng hai ví dụ: giọt nước rơi chỗ nào thấm chỗ ấy, mây lớn thì phủ khắp.
+
+### 6. Vì sao thiện dồi dào
+
+<div class="kinh"><div class="kinh-head">Vì sao thiện dồi dào · Mil 6.3.4 Pubbapetādisapañha</div><div class="kinh-body">
+<p class="pali">“Idha, mahārāja, yo koci dānaṁ deti, sīlaṁ samādiyati, uposathakammaṁ karoti, so haṭṭho pahaṭṭho hasito pamudito pasannamānaso vedajāto hoti, tassa aparāparaṁ pīti uppajjati, pītimanassa bhiyyo bhiyyo kusalaṁ pavaḍḍhati.</p>
+<p class="viet">“Tâu đại vương, ở đây có ai đó dâng cúng vật thí, thọ trì giới, thực hành việc trai giới, người ấy vui mừng, mừng rỡ, vừa lòng, hài lòng, hoan hỷ, có tâm tịnh tín, hân hoan sanh khởi, đối với vị ấy hỷ sanh lên liên tục, đối với người có tâm hỷ thiện phát triển nhiều thêm hơn nữa.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil6.3.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil6.3.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil6.3.4/pli/ms</a></span>
+</div></div>
+
+Thiện lớn lên nhờ tâm hoan hỷ lặp đi lặp lại; còn người làm ác thì ân hận, tâm co rút lại.
+
+## Ý nghĩa
+
+Bài cho hai điều thực tế. Thứ nhất, hồi hướng không bao giờ uổng: người nhận được thì nhận, người không nhận được thì phước vẫn ở lại với thí chủ. Thứ hai, thiện và ác khác nhau ở cách tâm mang chúng: làm thiện thì hoan hỷ, nhớ lại lại vui, nên thiện cứ tăng và có thể chia cho người khác; làm ác thì ân hận, tâm co lại, nên ác chỉ ở lại với người làm. Đó cũng là lý do người làm phước được khuyên nhớ lại việc lành của mình.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Hồi hướng](/tra-cuu/hoi-huong/) · [Ngạ quỷ](/tra-cuu/nga-quy/) · [Địa ngục](/tra-cuu/dia-nguc/) · [Bố thí](/tra-cuu/bo-thi/) · [Nghiệp](/tra-cuu/nghiep/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nagasena](/tra-cuu/nagasena/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 6.3.4).
+- Mil 6.3.4 Pubbapetādisapañha: [Việt](https://suttacentral.net/mil6.3.4/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil6.3.4/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

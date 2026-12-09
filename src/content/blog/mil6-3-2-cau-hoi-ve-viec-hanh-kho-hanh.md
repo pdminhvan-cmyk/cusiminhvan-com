@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Hành Khổ Hạnh* (<span class="pali">Dukkara&shy;kārika&shy;pañha</span>). Câu hỏi thứ hai Phẩm Vessantara: vì sao chỉ Bồ Tát Gotama hành khổ hạnh? Nagasena: Ngài xuất gia khi trí chưa chín muồi, nên hành khổ hạnh để làm chín trí; Ngài không quay lui vì đã chặt đứt mười sự trói buộc. Khi thấy khổ hạnh không đưa đến giác ngộ, đó không phải quên đạo mà vì thân kiệt quệ làm tâm yếu.
 
-> 🔗 **Liên hệ trên site:** Bài trước: [Mil 6.3.1 (Phần 2)](/blog/mil6-3-1b-bo-thi-vuot-troi-cua-vessantara/); bài kế: Mil 6.3.3 - Thiện hay Bất Thiện Mạnh Hơn.
+> 🔗 **Liên hệ trên site:** Bài trước: [Mil 6.3.1 (Phần 2)](/blog/mil6-3-1b-bo-thi-vuot-troi-cua-vessantara/); bài kế: [Mil 6.3.3 - Thiện hay Bất Thiện Mạnh Hơn](/blog/mil6-3-3-cau-hoi-ve-thien-hay-bat-thien-manh-hon/).
 
 ## Mục lục Milinda Vấn Đạo trên site
 
