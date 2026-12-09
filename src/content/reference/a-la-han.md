@@ -4,6 +4,8 @@ type: thuat-ngu
 group: qua-vi
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "mil6-4-2b-vi-sao-can-hanh-tu-khuoc"
+    title: "Mil 6.4.2 (Phần 2) - Vì Sao Cần Hạnh Từ Khước (Milinda Vấn Đạo, Dhutaṅgapañha)"
   - slug: "mil6-4-1d-cu-dan-thanh-pho-giao-phap"
     title: "Mil 6.4.1 (Phần 4) - Cư Dân Thành Phố Giáo Pháp (Milinda Vấn Đạo, Anumānapañha)"
   - slug: "mil6-4-1c-cua-tiem-chau-bau-va-cua-tiem-tong-hop"

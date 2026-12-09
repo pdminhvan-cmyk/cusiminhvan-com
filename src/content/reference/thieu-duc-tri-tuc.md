@@ -4,6 +4,10 @@ type: thuat-ngu
 group: tu-tap
 summary: "Ít ham muốn và biết đủ — nếp sống giản dị giúp tâm an, giảm khổ."
 posts:
+  - slug: "mil6-4-2d-muoi-ba-hanh-tu-khuoc-va-cac-truong-lao"
+    title: "Mil 6.4.2 (Phần 4) - Mười Ba Hạnh Từ Khước và Các Trưởng Lão (Milinda Vấn Đạo, Dhutaṅgapañha)"
+  - slug: "mil6-4-2b-vi-sao-can-hanh-tu-khuoc"
+    title: "Mil 6.4.2 (Phần 2) - Vì Sao Cần Hạnh Từ Khước (Milinda Vấn Đạo, Dhutaṅgapañha)"
   - slug: "mil6-1-3-cau-hoi-ve-thuc-hanh-dung-dan"
     title: "Mil 6.1.3 - Câu Hỏi về Thực Hành Đúng Đắn của Tại Gia và Xuất Gia (Milinda Vấn Đạo, Gihipabbajitasammāpaṭipattipañha)"
   - slug: "mil6-1-2-cau-hoi-ve-tam-vai-cua-ba-gotami"

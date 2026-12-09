@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Cư Dân Thành Phố Giáo Pháp (Phần 4)* (<span class="pali">Anumāna&shy;pañha</span>). Nāgasena kể những người sống trong thành phố Giáo Pháp: các vị chuyên Kinh, Luật, Vi Diệu Pháp, các vị hành đầu đà, chứng thiền, các bậc Thánh. Ngài gán cho từng hạng một chức vị trong thành: tướng quân Chánh Pháp, quân sư, quan tòa, người canh giữ thành phố, triệu phú Giáo Pháp. Rồi chuỗi kệ suy luận: thấy thành phố biết nhà kiến trúc, thấy sóng biết biển, thấy dấu chân biết voi. Vua hoan hỷ.
 
-> 🔗 **Liên hệ trên site:** Bài trước: [Mil 6.4.1 (Phần 3) - Cửa Tiệm Châu Báu và Cửa Tiệm Tổng Hợp](/blog/mil6-4-1c-cua-tiem-chau-bau-va-cua-tiem-tong-hop/); bài kế: Mil 6.4.2 - Câu Hỏi về Hạnh Đầu Đà.
+> 🔗 **Liên hệ trên site:** Bài trước: [Mil 6.4.1 (Phần 3) - Cửa Tiệm Châu Báu và Cửa Tiệm Tổng Hợp](/blog/mil6-4-1c-cua-tiem-chau-bau-va-cua-tiem-tong-hop/); bài kế: [Mil 6.4.2 (Phần 1) - Câu Hỏi về Pháp Từ Khước](/blog/mil6-4-2a-cau-hoi-ve-phap-tu-khuoc/).
 
 ## Mục lục Milinda Vấn Đạo trên site
 

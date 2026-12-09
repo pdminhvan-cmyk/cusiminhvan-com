@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tham-hero-v1.webp"
 group: phien-nao
 summary: "Lòng muốn chiếm hữu, căn bản bất thiện thứ nhất trong tam độc; trong mười nghiệp đạo là ý nghiệp mong tài vật của người khác thành của mình."
 posts:
+  - slug: "mil6-4-2c-hanh-tu-khuoc-vi-nhu-dat-nuoc-va-bien-ca"
+    title: "Mil 6.4.2 (Phần 3) - Hạnh Từ Khước Ví Như Đất, Nước và Biển Cả (Milinda Vấn Đạo, Dhutaṅgapañha)"
   - slug: "mil5-5-5-cau-hoi-ve-lomasakassapa"
     title: "Mil 5.5.5 - Câu Hỏi về Lomasakassapa (Milinda Vấn Đạo, Buddhaaviheṭhakapañha)"
   - slug: "mil5-3-8-cau-hoi-ve-bi-thuong-boi-mieng-da"

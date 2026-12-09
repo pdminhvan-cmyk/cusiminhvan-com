@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tri-gioi-hero-v1.webp"
 group: dai-thua
 summary: "Giữ giới trọn vẹn như giữ mạng sống; ba-la-mật thứ hai."
 posts:
+  - slug: "mil6-4-2b-vi-sao-can-hanh-tu-khuoc"
+    title: "Mil 6.4.2 (Phần 2) - Vì Sao Cần Hạnh Từ Khước (Milinda Vấn Đạo, Dhutaṅgapañha)"
   - slug: "mil6-4-1c-cua-tiem-chau-bau-va-cua-tiem-tong-hop"
     title: "Mil 6.4.1 (Phần 3) - Cửa Tiệm Châu Báu và Cửa Tiệm Tổng Hợp (Milinda Vấn Đạo, Anumānapañha)"
   - slug: "mil6-4-1b-cac-cua-tiem-hoa-huong-qua-va-thuoc"

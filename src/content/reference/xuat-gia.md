@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-xuat-gia-hero-v1.webp"
 group: tang-doan
 summary: "Rời đời sống gia đình, cạo tóc đắp y, sống không gia đình trong Pháp và Luật để chuyên tâm tu tập giải thoát."
 posts:
+  - slug: "mil6-4-2d-muoi-ba-hanh-tu-khuoc-va-cac-truong-lao"
+    title: "Mil 6.4.2 (Phần 4) - Mười Ba Hạnh Từ Khước và Các Trưởng Lão (Milinda Vấn Đạo, Dhutaṅgapañha)"
   - slug: "mil6-2-8-cau-hoi-ve-su-quy-dinh-dieu-hoc"
     title: "Mil 6.2.8 - Câu Hỏi về Sự Quy Định Điều Học (Milinda Vấn Đạo, Anavasesasikkhāpadapañha)"
   - slug: "mil6-2-2-cau-hoi-ve-nguoi-tai-gia-chung-a-la-han"

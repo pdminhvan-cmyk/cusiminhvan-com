@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-cu-si-hero-v1.webp"
 group: tang-doan
 summary: "Người Phật tử sống tại gia đã quy y Tam Bảo; nam gọi là ưu-bà-tắc, nữ gọi là ưu-bà-di."
 posts:
+  - slug: "mil6-4-2a-cau-hoi-ve-phap-tu-khuoc"
+    title: "Mil 6.4.2 (Phần 1) - Câu Hỏi về Pháp Từ Khước (Milinda Vấn Đạo, Dhutaṅgapañha)"
   - slug: "mil6-2-2-cau-hoi-ve-nguoi-tai-gia-chung-a-la-han"
     title: "Mil 6.2.2 - Câu Hỏi về Người Tại Gia Chứng A-la-hán (Milinda Vấn Đạo, Khīṇāsavabhāvapañha)"
   - slug: "mil6-1-3-cau-hoi-ve-thuc-hanh-dung-dan"

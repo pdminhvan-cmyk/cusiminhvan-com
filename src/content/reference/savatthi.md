@@ -3,6 +3,8 @@ term: "Sāvatthī (Xá-vệ)"
 type: dia-danh
 summary: "Kinh đô nước Kosala; nơi có Kỳ Viên tịnh xá, bối cảnh nhiều bài kinh."
 posts:
+  - slug: "mil6-4-2a-cau-hoi-ve-phap-tu-khuoc"
+    title: "Mil 6.4.2 (Phần 1) - Câu Hỏi về Pháp Từ Khước (Milinda Vấn Đạo, Dhutaṅgapañha)"
   - slug: "a-di-da-01-cuc-lac-t366"
     title: "Kinh A-di-đà (T366) - Bài 1: Cõi Cực Lạc và danh hiệu A-di-đà"
   - slug: "kim-cang-bat-nha-01-phap-hoi-t235"

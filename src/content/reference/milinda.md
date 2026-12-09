@@ -4,6 +4,14 @@ type: nhan-vat
 aliases: ["Milinda", "Milindo", "Menandros", "Menander", "Di-lan-đà", "Na-tiên Tỳ-kheo kinh"]
 summary: "Vị vua người Yonaka (Hy Lạp) trị vì thành Sāgala, người hỏi trong Milinda Vấn Đạo (Milindapañha). Thường được giới học thuật đồng nhất với vua Ấn-Hy Lạp Menandros I (khoảng thế kỷ II trước Công nguyên)."
 posts:
+  - slug: "mil6-4-2d-muoi-ba-hanh-tu-khuoc-va-cac-truong-lao"
+    title: "Mil 6.4.2 (Phần 4) - Mười Ba Hạnh Từ Khước và Các Trưởng Lão (Milinda Vấn Đạo, Dhutaṅgapañha)"
+  - slug: "mil6-4-2c-hanh-tu-khuoc-vi-nhu-dat-nuoc-va-bien-ca"
+    title: "Mil 6.4.2 (Phần 3) - Hạnh Từ Khước Ví Như Đất, Nước và Biển Cả (Milinda Vấn Đạo, Dhutaṅgapañha)"
+  - slug: "mil6-4-2b-vi-sao-can-hanh-tu-khuoc"
+    title: "Mil 6.4.2 (Phần 2) - Vì Sao Cần Hạnh Từ Khước (Milinda Vấn Đạo, Dhutaṅgapañha)"
+  - slug: "mil6-4-2a-cau-hoi-ve-phap-tu-khuoc"
+    title: "Mil 6.4.2 (Phần 1) - Câu Hỏi về Pháp Từ Khước (Milinda Vấn Đạo, Dhutaṅgapañha)"
   - slug: "mil6-4-1d-cu-dan-thanh-pho-giao-phap"
     title: "Mil 6.4.1 (Phần 4) - Cư Dân Thành Phố Giáo Pháp (Milinda Vấn Đạo, Anumānapañha)"
   - slug: "mil6-4-1c-cua-tiem-chau-bau-va-cua-tiem-tong-hop"
