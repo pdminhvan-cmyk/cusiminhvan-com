@@ -1,0 +1,126 @@
+---
+title: "Mil 5.1.4 - Câu Hỏi về Hiện Tượng Động Đất (Milinda Vấn Đạo, Pathavicalanapañha)"
+seoTitle: "Mil 5.1.4 - Tám nhân động đất và đại thí Vessantara"
+description: "Milinda Vấn Đạo 5.1.4: Phật nói có tám nhân động đất, vậy vì sao đất rung bảy lần khi vua Vessantara bố thí? Mưa sái mùa, xe quá tải và gánh nặng đức hạnh."
+pubDate: 2028-04-21T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","vessantara","bo-thi","ba-la-mat"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Iddhibalavagga, Pathavicalanapañha"
+heroImage: "/images/posts/mil5-1-4-cau-hoi-ve-dong-dat-hero-v1.webp"
+heroAlt: "Mặt đất rung chuyển dưới chân vị vua đang bố thí, minh họa đại thí của vua Vessantara"
+faq:
+  - { q: "Phật dạy có mấy nhân làm đất rung động?", a: "Tám nhân tám duyên, như lời trong kinh Đại Bát-niết-bàn và Tăng Chi Bộ. Vua hỏi vì sao còn có nhân thứ chín là đại thí của vua Vessantara." }
+  - { q: "Nāgasena giải thích thế nào?", a: "Việc đất rung khi vua Vessantara bố thí là bất thường, đôi lúc mới có, nên không tính vào tám nhân, như cơn mưa sái mùa không tính vào ba loại mưa." }
+  - { q: "Vì sao đất lại rung khi Vessantara bố thí?", a: "Đất bị chồng chất gánh nặng của đức hạnh nên không nâng đỡ nổi, như xe tải quá tải thì gãy trục." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.1.4, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.1.4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Hiện Tượng Động Đất* (<span class="pali">Pathavi&shy;calana&shy;pañha</span>). Câu hỏi đối chọi về tám nhân động đất: lời Phật nói đủ tám nhân, nhưng truyền thống kể đất rung bảy lần lúc vua Vessantara đại thí. Nāgasena giải: đó là việc bất thường, ngoài tám nhân, do sức nặng của đức hạnh bố thí.
+
+> 🔗 **Liên hệ trên site:** Chuyện vua Vessantara xem [Hạnh Tạng 9 - Hạnh của Bồ Tát Vessantara](/blog/cp9-hanh-cua-bo-tat-vessantara/). Bài trước: [Mil 5.1.3](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/); bài kế: [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · **Mil 5.1.4 - Câu Hỏi về Động Đất** · [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/) · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · các bài còn lại (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 5.1.4 là câu hỏi thứ tư của Phẩm Thần Lực. Tám nhân động đất được nói trong kinh Đại Bát-niết-bàn (DN 16) và Tăng Chi Bộ; vua Vessantara là tiền thân cuối cùng của đức Phật trước khi sanh ở cõi Đâu Suất, nổi tiếng với hạnh [bố thí](/tra-cuu/bo-thi/).
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Lời nói không thiếu sót
+
+<div class="kinh"><div class="kinh-head">Lời nói không thiếu sót · Mil 5.1.4 Pathavicalanapañha</div><div class="kinh-body">
+<p class="pali">‘aṭṭhime, bhikkhave, hetū aṭṭha paccayā mahato bhūmicālassa pātubhāvāyā’ti. Asesavacanaṁ idaṁ, nissesavacanaṁ idaṁ, nippariyāyavacanaṁ idaṁ, natthañño navamo hetu mahato bhūmicālassa pātubhāvāya.</p>
+<p class="viet">“Này các tỳ khưu, có tám nhân tám duyên này đưa đến hiện tượng dao động dữ dội của trái đất.’ Đây là lời nói không thiếu sót, đây là lời nói đầy đủ, đây là lời nói không thay đổi, không có nhân thứ chín nào khác đưa đến hiện tượng dao động dữ dội của trái đất.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/pli/ms</a></span>
+</div></div>
+
+Vua nhấn mạnh tính đầy đủ của lời Phật để dựng câu hỏi đối chọi.
+
+### 2. Việc bất thường
+
+<div class="kinh"><div class="kinh-head">Việc bất thường · Mil 5.1.4 Pathavicalanapañha</div><div class="kinh-body">
+<p class="pali">Yaṁ vessantarena raññā mahādāne dīyamāne sattakkhattuṁ mahāpathavī kampitā, tañca pana akālikaṁ kadācuppattikaṁ aṭṭhahi hetūhi vippamuttaṁ, tasmā agaṇitaṁ aṭṭhahi hetūhi.</p>
+<p class="viet">“Còn đại địa đầu đã rúng động bảy lần vào lúc cuộc đại thí đang được trao ra bởi đức vua Vessantara, tuy nhiên điều ấy là bất thường, đôi lúc có xảy ra, được loại ra khỏi tám nhân. Vì thế không được tính vào tám nhân.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/pli/ms</a></span>
+</div></div>
+
+Nāgasena không phủ nhận cả hai: tám nhân là quy luật thường, đại thí Vessantara là ngoại lệ hiếm có.
+
+### 3. Cơn mưa sái mùa
+
+<div class="kinh"><div class="kinh-head">Cơn mưa sái mùa · Mil 5.1.4 Pathavicalanapañha</div><div class="kinh-body">
+<p class="pali">Yathā, mahārāja, loke tayoyeva meghā gaṇīyanti vassiko hemantiko pāvusakoti.</p>
+<p class="viet">“Tâu đại vương, giống như ở thế gian chỉ có ba loại mưa được tính là ‘(mưa) thuộc mùa mưa, (mưa) thuộc mùa lạnh, và cơn mưa rào.’ Nếu có cơn mưa khác không thuộc vào ba loại này mà đổ mưa, thì cơn mưa ấy không được tính vào các loại mưa đã được công nhận, và chỉ được xem là ‘cơn mưa sái mùa.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/pli/ms</a></span>
+</div></div>
+
+Hai ví dụ tương tự: trong năm trăm con sông chỉ mười con được tính; trong hàng trăm quan chỉ sáu người được tính là quan lớn.
+
+### 4. Gánh nặng của đức hạnh
+
+<div class="kinh"><div class="kinh-head">Gánh nặng của đức hạnh · Mil 5.1.4 Pathavicalanapañha</div><div class="kinh-body">
+<p class="pali">Na, mahārāja, tāvatakena vīriyena tāvatakena parakkamena mahāpathavī kampati, guṇabhārabharitā, mahārāja, sabbasoceyyakiriyaguṇabhārabharitā dhāretuṁ na visahantī mahāpathavī calati kampati pavedhati.</p>
+<p class="viet">“Tâu đại vương, đại địa cầu không rúng động với sự tinh tấn chừng ấy, với sự nỗ lực chừng ấy. Tâu đại vương, bị chồng chất gánh nặng về đức hạnh, bị chồng chất toàn bộ gánh nặng về sự trong sạch, hành động, và đức hạnh, trong khi không thể nâng đỡ, đại địa cầu lay động, rúng động, chuyển động.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/pli/ms</a></span>
+</div></div>
+
+Ví dụ xe tải quá tải gãy trục và bầu trời nặng nước đổ mưa. Xem [ba-la-mật](/tra-cuu/ba-la-mat/).
+
+### 5. Tâm không do tham sân si
+
+<div class="kinh"><div class="kinh-head">Tâm không do tham sân si · Mil 5.1.4 Pathavicalanapañha</div><div class="kinh-body">
+<p class="pali">Rañño, mahārāja, vessantarassa satataṁ samitaṁ dasasu ṭhānesu mānasaṁ ṭhapitaṁ hoti dame same khantiyaṁ saṁvare yame niyame akkodhe avihiṁsāyaṁ sacce soceyye.</p>
+<p class="viet">“Tâu đại vương, bởi vì tâm của đức vua Vessantara không vận hành do tác động của tham, không vận hành do tác động của sân, không vận hành do tác động của si, không vận hành do tác động của ngã mạn, không vận hành do tác động của tà kiến, không vận hành do tác động của phiền não, không vận hành do tác động của suy tầm, không vận hành do tác động của ganh ghét.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/pli/ms</a></span>
+</div></div>
+
+Điều làm đất rung không phải là lượng của cải mà là tâm bố thí trong sạch. Xem [tam độc](/tra-cuu/tam-doc/).
+
+### 6. Chỉ vì sự Giác Ngộ
+
+<div class="kinh"><div class="kinh-head">Chỉ vì sự Giác Ngộ · Mil 5.1.4 Pathavicalanapañha</div><div class="kinh-body">
+<p class="pali">‘Jāliṁ kaṇhājinaṁ dhītaṁ, maddideviṁ patibbataṁ; Cajamāno na cintesiṁ, bodhiyāyeva kāraṇā’ti.</p>
+<p class="viet">“Chỉ vì lý do là sự Giác Ngộ, ta đã không nghĩ suy trong khi buông bỏ Jāli, con gái Kaṇhājinā, và hoàng hậu Maddī chung thủy.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.4/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.4/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.4/pli/ms</a></span>
+</div></div>
+
+Vessantara bố thí cả con và vợ, không vì tái sanh, của cải hay danh tiếng mà vì Giác Ngộ. Xem [Bồ Tát](/tra-cuu/bo-tat/).
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 5.1.4: tiêu đề bản Việt rút gọn là “Câu hỏi về hiện tượng”; dòng kết ghi đầy đủ “hiện tượng dao động dữ dội của trái đất”, đúng với Pāḷi <span class="pali">Pathavicalanapañha</span>.
+
+## Ý nghĩa
+
+Câu hỏi về động đất cho thấy cách Nāgasena đọc lời Phật: một quy luật được nói ra (tám nhân) không loại trừ ngoại lệ hiếm hoi, như mưa sái mùa không làm sai cách chia ba mùa mưa. Phần sau của lời đáp chuyển trọng tâm sang tâm bố thí: điều làm đất rung là tâm không tham, không sân, không si, không mưu cầu gì cho bản thân. Đó là lời gợi nhắc cho người bố thí hôm nay.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Bố thí](/tra-cuu/bo-thi/) · [Ba-la-mật](/tra-cuu/ba-la-mat/) · [Bồ Tát](/tra-cuu/bo-tat/) · [Tam độc](/tra-cuu/tam-doc/) · [Cõi trời Đạo Lợi](/tra-cuu/tavatimsa/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/) · Vua Vessantara · Vua [Nimi](/tra-cuu/nimi/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 5.1.4).
+- Mil 5.1.4 Pathavicalanapañha: [Việt](https://suttacentral.net/mil5.1.4/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil5.1.4/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

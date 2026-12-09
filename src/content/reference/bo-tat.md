@@ -5,6 +5,10 @@ group: dai-thua
 aliases: ["Bodhisatta", "Bồ tát", "bậc giác hữu tình"]
 summary: "Pāḷi bodhisatta — chỉ bậc đang hướng đến giác ngộ; trong kinh Nikāya thường chỉ Đức Phật trong giai đoạn TRƯỚC khi thành đạo."
 posts:
+  - slug: "mil5-1-5-vua-sivi-bo-thi-mat"
+    title: "Mil 5.1.5 - Câu Hỏi về Sự Bố Thí Mắt của Đức Vua Sivi (Milinda Vấn Đạo, Sivirājacakkhudānapañha)"
+  - slug: "mil5-1-4-cau-hoi-ve-dong-dat"
+    title: "Mil 5.1.4 - Câu Hỏi về Hiện Tượng Động Đất (Milinda Vấn Đạo, Pathavicalanapañha)"
   - slug: "duy-ma-cat-13-pham-phap-cung-duong-chuc-luy-t475"
     title: "Kinh Duy-ma-cật phẩm 13-14: Phẩm Pháp Cúng Dường và Phẩm Chúc Lụy - Sống đúng pháp là cúng dường cao nhất (T475)"
   - slug: "duy-ma-cat-11-pham-hanh-bo-tat-t475"

@@ -387,6 +387,7 @@ Bài kinh có bản **Hán tạng** tương đương là **[MA201 - Kinh Trà-đ
 
 Theo dữ liệu đối chiếu của SuttaCentral, MN38 còn có các đoạn song hành rải rác trong Tương ưng/Tăng chi (các công thức duyên khởi, bốn món ăn), nhưng không phải một bài kinh tương đương trọn vẹn; bài này **chưa đối chiếu** các đoạn ấy.
 - **Milinda Vấn Đạo:** [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/): người tái sanh “không phải người ấy, cũng không phải người khác”, ví dụ ngọn đèn suốt đêm (liên hệ theo đề tài).
+- **Milinda Vấn Đạo:** [Mil 5.1.6 - Câu Hỏi về Sự Nhập Vào Bào Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/): ba yếu tố của sự nhập thai được dẫn làm vế thứ nhất của câu hỏi đối chọi (dẫn kinh).
 
 ## Tra cứu trong bài
 

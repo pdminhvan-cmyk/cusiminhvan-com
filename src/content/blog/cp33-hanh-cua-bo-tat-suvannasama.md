@@ -77,6 +77,10 @@ Bài rất ngắn, chỉ nói một điều: tâm từ làm mất nỗi sợ ở
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 5.1.6 - Câu Hỏi về Sự Nhập Vào Bào Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/): bé Sāma sanh ra do chạm rún, đối chiếu với ba yếu tố nhập thai (cùng sự tích).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Ba-la-mật](/tra-cuu/ba-la-mat/) · [Từ (mettā)](/tra-cuu/tu-metta/) · [Sakka](/tra-cuu/sakka/) · [Bồ-tát](/tra-cuu/bo-tat/)

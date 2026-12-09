@@ -4,6 +4,8 @@ type: thuat-ngu
 group: tang-doan
 summary: "Đoàn thể đệ tử xuất gia của Đức Phật, ngôi thứ ba trong Tam bảo; bản chất là thanh tịnh và hòa hợp."
 posts:
+  - slug: "mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta"
+    title: "Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta (Milinda Vấn Đạo, Devadattapabbajjapañha)"
   - slug: "sa1249-kinh-chan-bo"
     title: "SA1249 - Kinh Chăn Bò (Tạp A-hàm 1249, tương đương MN33)"
   - slug: "ma34-kinh-bac-cau-la-bac-cau-la-kinh"

@@ -5,6 +5,8 @@ group: qua-vi
 aliases: ["Paccekabuddha", "Bích Chi Phật", "Duyên Giác"]
 summary: "Bậc tự mình giác ngộ Bốn Thánh đế, không nhờ thầy và vào thời không có giáo pháp của một vị Chánh Đẳng Giác; nhưng không lập giáo đoàn, không chuyển pháp luân rộng rãi."
 posts:
+  - slug: "mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta"
+    title: "Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta (Milinda Vấn Đạo, Devadattapabbajjapañha)"
   - slug: "mil5-1-2-cau-hoi-ve-ban-the-toan-tri"
     title: "Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri của Đức Thế Tôn (Milinda Vấn Đạo, Sabbaññubhāvapañha)"
   - slug: "mn116-kinh-thon-tien-isigili"

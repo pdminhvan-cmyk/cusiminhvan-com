@@ -3,6 +3,8 @@ term: "Tôn giả Kimbila"
 type: nhan-vat
 summary: "Một trong ba vị Tôn giả sống hòa hợp ở rừng Gosiṅga (MN31/MA185)."
 posts:
+  - slug: "mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta"
+    title: "Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta (Milinda Vấn Đạo, Devadattapabbajjapañha)"
   - slug: "mn31-tieu-kinh-rung-sung-bo"
     title: "MN31 — Tiểu Kinh Rừng Sừng Bò"
   - slug: "ma185-kinh-nguu-giac-sa-la-lam"

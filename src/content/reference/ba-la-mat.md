@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-ba-la-mat-hero-v1.webp"
 group: dai-thua
 summary: "Những pháp Bồ-tát tu đến chỗ trọn vẹn để thành Phật: mười pháp theo truyền thống Pāḷi, sáu (hoặc mười) theo Đại Thừa."
-posts: []
+posts:
+  - slug: "mil5-1-4-cau-hoi-ve-dong-dat"
+    title: "Mil 5.1.4 - Câu Hỏi về Hiện Tượng Động Đất (Milinda Vấn Đạo, Pathavicalanapañha)"
 related: []
 updated: 2026-11-27
 pali: "pāramī"

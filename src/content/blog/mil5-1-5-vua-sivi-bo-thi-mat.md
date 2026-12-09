@@ -1,0 +1,117 @@
+---
+title: "Mil 5.1.5 - Câu Hỏi về Sự Bố Thí Mắt của Đức Vua Sivi (Milinda Vấn Đạo, Sivirājacakkhudānapañha)"
+seoTitle: "Mil 5.1.5 - Vua Sivi bố thí mắt, thiên nhãn nhờ chân thật"
+description: "Milinda Vấn Đạo 5.1.5: vua Sivi bố thí đôi mắt rồi được thiên nhãn, dù kinh nói không có nhân thì không có thiên nhãn. Nāgasena: chính sự chân thật là nền tảng."
+pubDate: 2028-04-22T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","sivi","bo-thi","chan-that"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Iddhibalavagga, Sivirājacakkhudānapañha"
+heroImage: "/images/posts/mil5-1-5-vua-sivi-bo-thi-mat-hero-v1.webp"
+heroAlt: "Vị vua mù đứng giữa triều đình, ánh sáng hiện ra nơi đôi mắt, minh họa thiên nhãn của vua Sivi"
+faq:
+  - { q: "Kinh nói không có nhân thì không có thiên nhãn, sao vua Sivi lại có?", a: "Theo Nāgasena, ở đây chính sự chân thật là nền tảng cho thiên nhãn, như lời chân thật làm mưa đổ xuống, lửa quay lại, chất độc tiêu tan." }
+  - { q: "Câu chuyện cô kỹ nữ trước vua Asoka nói gì?", a: "Trước vua Asoka, cô kỹ nữ làm sông Hằng chảy ngược nhờ lời chân thật: phục vụ mọi người trả tiền bình đẳng, không phân biệt giai cấp." }
+  - { q: "Thiên nhãn của vua Sivi có giống thiên nhãn do thiền không?", a: "Không. Nāgasena nói câu kinh về thiên nhãn là nói về thiên nhãn do tu tập; thiên nhãn của vua Sivi được tạo ra do sự phát nguyện chân thật." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.1.5, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.1.5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Sự Bố Thí Mắt của Đức Vua Sivi* (<span class="pali">Sivi&shy;rāja&shy;cakkhu&shy;dāna&shy;pañha</span>). Câu hỏi đối chọi giữa chuyện vua Sivi bố thí mắt rồi có thiên nhãn và lời kinh “không có nhân thì không có thiên nhãn”. Nāgasena giải bằng năng lực của sự chân thật (<span class="pali">sacca</span>), với chuyện kỹ nữ làm sông Hằng chảy ngược trước vua Asoka.
+
+> 🔗 **Liên hệ trên site:** Chuyện vua Sivi xem [Hạnh Tạng 8 - Hạnh của Đức Vua Sivi](/blog/cp8-hanh-cua-duc-vua-sivi/). Bài trước: [Mil 5.1.4](/blog/mil5-1-4-cau-hoi-ve-dong-dat/); bài kế: [Mil 5.1.6 - Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · [Mil 5.1.4 - Câu Hỏi về Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/) · **Mil 5.1.5 - Vua Sivi Bố Thí Mắt** · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · các bài còn lại (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 5.1.5 là câu hỏi thứ năm của Phẩm Thần Lực. Vua Sivi là một tiền thân của đức Phật, bố thí đôi mắt cho người xin (Sakka giả dạng). Câu hỏi đặt truyện tiền thân đối chọi với lời kinh về điều kiện của thiên nhãn.
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Câu hỏi về thiên nhãn
+
+<div class="kinh"><div class="kinh-head">Câu hỏi về thiên nhãn · Mil 5.1.5 Sivirājacakkhudānapañha</div><div class="kinh-body">
+<p class="pali">‘sivirājena yācakassa cakkhūni dinnāni, andhassa sato puna dibbacakkhūni uppannānī’ti, etampi vacanaṁ sakasaṭaṁ saniggahaṁ sadosaṁ ‘hetusamugghāte ahetusmiṁ avatthusmiṁ natthi dibbacakkhussa uppādo’ti sutte vuttaṁ, yadi, bhante nāgasena, sivirājena yācakassa cakkhūni dinnāni, tena hi ‘puna dibbacakkhūni uppannānī’ti yaṁ vacanaṁ, taṁ micchā; yadi dibbacakkhūni uppannāni, tena hi ‘sivirājena yācakassa cakkhūni dinnānī’ti yaṁ vacanaṁ, tampi micchā.</p>
+<p class="viet">“Điều đã được nói ở trong Kinh là: ‘Khi nhân đã bị lấy đi, khi không có nhân, khi không có nền tảng, thì không có sự tạo ra thiên nhãn.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.5/pli/ms</a></span>
+</div></div>
+
+Nếu không còn nhục nhãn (nhân, nền tảng) thì thiên nhãn từ đâu? Xem [lục thông](/tra-cuu/luc-thong/).
+
+### 2. Chính sự chân thật là nền tảng
+
+<div class="kinh"><div class="kinh-head">Chính sự chân thật là nền tảng · Mil 5.1.5 Sivirājacakkhudānapañha</div><div class="kinh-body">
+<p class="pali">“Tena hi, mahārāja, yujjati sameti sivirājassa saccabalena dibbacakkhūni uppannānīti, saccabalena, mahārāja, avatthusmiṁ dibbacakkhu uppajjati, saccaṁyeva tattha vatthu bhavati dibbacakkhussa uppādāya.</p>
+<p class="viet">“Tâu đại vương, nhờ vào năng lực của sự chân thật mà thiên nhãn đã được tạo ra khi không có nền tảng. Ở đây, chính sự chân thật là nền tảng cho việc tạo ra thiên nhãn.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.5/pli/ms</a></span>
+</div></div>
+
+Lời chân thật (<span class="pali">saccakiriyā</span>) là một truyền thống lâu đời ở Ấn Độ: nói một sự thật của đời mình để phát nguyện. Xem [chân thật](/tra-cuu/chan-that/).
+
+### 3. Bốn Chân Lý cũng đặt nền trên chân thật
+
+<div class="kinh"><div class="kinh-head">Bốn Chân Lý cũng đặt nền trên chân thật · Mil 5.1.5 Sivirājacakkhudānapañha</div><div class="kinh-body">
+<p class="pali">Catunnampi, mahārāja, ariyasaccānaṁ paṭivedhāya natthaññaṁ vatthu, saccaṁ vatthuṁ katvā cattāri ariyasaccāni paṭivijjhantīti.</p>
+<p class="viet">“Tâu đại vương, không có nền tảng nào khác cho việc thâm nhập bốn Chân Lý Cao Thượng. Bốn Chân Lý Cao Thượng được thâm nhập sau khi đã đặt nền tảng ở sự chân thật.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.5/pli/ms</a></span>
+</div></div>
+
+Nāgasena nối sự chân thật trong lời nguyện với [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/).
+
+### 4. Sông Hằng chảy ngược
+
+<div class="kinh"><div class="kinh-head">Sông Hằng chảy ngược · Mil 5.1.5 Sivirājacakkhudānapañha</div><div class="kinh-body">
+<p class="pali">‘Yo me, mahārāja, dhanaṁ deti khattiyo vā brāhmaṇo vā vesso vā suddo vā añño vā koci, tesaṁ samakaṁyeva upaṭṭhahāmi, “khattiyo”ti viseso natthi, “suddo”ti atimaññanā natthi, anunayappaṭighavippamuttā dhanassāmikaṁ paricarāmi, esā me, deva, saccakiriyā, yāyāhaṁ imaṁ mahāgaṅgaṁ paṭisotaṁ sandāpesin’ti.</p>
+<p class="viet">“Tâu đại vương, người nào dầu là Sát-đế-lỵ, hay Bà-la-môn, hoặc thương buôn, hay nô lệ, hoặc là bất cứ ai ban cho thiếp của cải, thì thiếp phục vụ những người ấy đều bình đẳng.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.5/pli/ms</a></span>
+</div></div>
+
+Sự thật của một kỹ nữ ở thành [Pāṭaliputta](/tra-cuu/pataliputta/) cũng đủ năng lực. Điều quan trọng không phải địa vị mà là sống đúng với lời mình.
+
+### 5. Hai loại thiên nhãn
+
+<div class="kinh"><div class="kinh-head">Hai loại thiên nhãn · Mil 5.1.5 Sivirājacakkhudānapañha</div><div class="kinh-body">
+<p class="pali">Dinnāni ca, mahārāja, sivirājena yācakassa cakkhūni, dibbacakkhūni ca uppannāni, tañca saccakiriyāya. Yaṁ pana sutte vuttaṁ— ‘maṁsacakkhusmiṁ naṭṭhe ahetusmiṁ avatthusmiṁ natthi dibbacakkhussa uppādo’ti.</p>
+<p class="viet">“Tâu đại vương, các con mắt đã được đức vua Sivi bố thí đến kẻ cầu xin, và các thiên nhãn đã được tạo ra lại. Và điều ấy là do sự phát nguyện chân thật.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.1.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.1.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.1.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.1.5/pli/ms</a></span>
+</div></div>
+
+Câu kinh nói về thiên nhãn do tu tập; thiên nhãn của vua Sivi thuộc loại khác.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 5.1.5, đoạn 2.1: bản Việt in “chớ này sanh” (lỗi chính tả của “nảy sanh”).
+- Mil 5.1.5, đoạn 11.11: bản Việt in “đã nói rắng” (lỗi chính tả của “rằng”).
+
+## Ý nghĩa
+
+Câu hỏi này cho thấy Milinda Vấn Đạo không chỉ dùng lý luận mà còn nhận một sức mạnh khó đo đếm: sự chân thật. Từ vua Sivi đến cô kỹ nữ trước vua Asoka, sức mạnh ấy không thuộc về địa vị mà thuộc về người sống đúng với điều mình nói. Nāgasena còn nối điều này với Tứ Diệu Đế: con đường giải thoát cũng đặt nền trên sự chân thật.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Chân thật](/tra-cuu/chan-that/) · [Bố thí](/tra-cuu/bo-thi/) · [Lục thông](/tra-cuu/luc-thong/) · [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/) · [Bồ Tát](/tra-cuu/bo-tat/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/) · Vua Sivi · Vua Asoka ở [Pāṭaliputta](/tra-cuu/pataliputta/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 5.1.5).
+- Mil 5.1.5 Sivirājacakkhudānapañha: [Việt](https://suttacentral.net/mil5.1.5/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil5.1.5/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-chan-that-hero-v1.webp"
 group: tu-tap
 summary: "Nói và giữ đúng sự thật, không đổi lời; ba-la-mật thứ bảy."
-posts: []
+posts:
+  - slug: "mil5-1-5-vua-sivi-bo-thi-mat"
+    title: "Mil 5.1.5 - Câu Hỏi về Sự Bố Thí Mắt của Đức Vua Sivi (Milinda Vấn Đạo, Sivirājacakkhudānapañha)"
 related: []
 updated: 2026-11-27
 pali: "sacca"

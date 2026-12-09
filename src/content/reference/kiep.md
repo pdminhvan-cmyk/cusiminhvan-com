@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-kiep-hero-v1.webp"
 group: nen-tang
 summary: "Đơn vị thời gian cực dài trong kinh Phật (Pali kappa, Sanskrit kalpa), dùng để nói luân hồi vô thỉ."
-posts: []
+posts:
+  - slug: "mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta"
+    title: "Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta (Milinda Vấn Đạo, Devadattapabbajjapañha)"
 related: []
 updated: 2026-11-27
 pali: "kappa"

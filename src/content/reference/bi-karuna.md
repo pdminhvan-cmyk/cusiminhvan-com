@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-bi-karuna-hero-v1.webp"
 group: tu-tap
 summary: "Tâm vô lượng thứ hai: rung động trước khổ đau của chúng sanh, mong họ thoát khổ; đối trị tâm hại."
-posts: []
+posts:
+  - slug: "mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta"
+    title: "Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta (Milinda Vấn Đạo, Devadattapabbajjapañha)"
 related: []
 updated: 2026-11-27
 pali: "karuṇā"

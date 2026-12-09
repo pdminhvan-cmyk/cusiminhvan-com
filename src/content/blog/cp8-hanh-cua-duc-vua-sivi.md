@@ -91,6 +91,10 @@ Người xin chỉ xin một mắt, Bồ-tát cho cả hai. Câu cuối nói rõ
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 5.1.5 - Câu Hỏi về Sự Bố Thí Mắt của Đức Vua Sivi](/blog/mil5-1-5-vua-sivi-bo-thi-mat/): vì sao vua Sivi bố thí mắt rồi có thiên nhãn, nhờ năng lực của sự chân thật (cùng sự tích).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Ba-la-mật](/tra-cuu/ba-la-mat/) · [Bố thí](/tra-cuu/bo-thi/) · [Sakka](/tra-cuu/sakka/) · [Bồ-tát](/tra-cuu/bo-tat/)

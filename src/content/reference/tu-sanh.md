@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tu-sanh-hero-v1.webp"
 group: nghiep-coi
 summary: "Bốn cách chúng sanh ra đời: sanh từ trứng (noãn), từ thai, từ chỗ ẩm thấp, và hóa sanh (tự hiện ra, như chư Thiên, chúng sanh địa ngục)."
-posts: []
+posts:
+  - slug: "mil5-1-6-cau-hoi-ve-su-nhap-thai"
+    title: "Mil 5.1.6 - Câu Hỏi về Sự Nhập Vào Bào Thai (Milinda Vấn Đạo, Gabbhāvakkantipañha)"
 related: []
 updated: 2026-11-27
 pali: "catasso yoniyo"

@@ -141,6 +141,10 @@ Toàn bộ chương, Pāḷi và bản Việt:
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 5.1.4 - Câu Hỏi về Hiện Tượng Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/): đất rung bảy lần khi vua Vessantara đại thí, ngoài tám nhân động đất (cùng sự tích).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Ba-la-mật](/tra-cuu/ba-la-mat/) · [Bố thí](/tra-cuu/bo-thi/) · [Sakka](/tra-cuu/sakka/) · [Bồ-tát](/tra-cuu/bo-tat/)
