@@ -311,6 +311,7 @@ Sau câu kết, bản Pāḷi còn ghi dòng kết tập của người biên t�
 Theo danh mục tương đương của SuttaCentral, Kinh Niệm xứ có hai bản song song đáng chú ý: bản **Hán tạng Trung A-hàm 98 — Niệm Xứ Kinh** (<span class="han">念處經</span>), và bản **khai triển trong Trường Bộ — [Trường Bộ 22, Đại Kinh Niệm Xứ](https://suttacentral.net/dn22) (Mahāsatipaṭṭhāna Sutta)**. DN22 gần như trùng khớp MN10 nhưng giảng **rộng phần Bốn Thánh đế** thành một đoạn dài. Bản Hán MA98 cũng trình bày tứ niệm xứ với khác biệt về số lượng và thứ tự các pháp quán thân.
 
 Bản Hán **[MA98 - Kinh Niệm Xứ](/blog/ma98-kinh-niem-xu-niem-xu-kinh/)** nay đã có trên trang này, kèm bảng đối chiếu nguyên văn Pāḷi–Hán: bản Hán xếp quán thân thành **mười tám cách** (thêm bốn thiền, quang minh tưởng, quán sáu giới), quán giới có sáu giới thay vì bốn đại, và quán pháp chỉ **ba nhóm** (sáu xứ, năm triền cái, bảy giác chi) — **không** có năm thủ uẩn lẫn Bốn Thánh đế. Bài viết **chưa đối chiếu nguyên văn** DN22 (kho corpus của trang chưa có chánh văn Trường Bộ).
+- **Phân Tích Đạo:** [Pts 3.8 - Giảng Về Sự Thiết Lập Niệm](/blog/pts3-8-giang-ve-su-thiet-lap-niem/): Phân Tích Đạo giải bốn niệm xứ, quán thân, thọ, tâm, pháp theo bảy biểu hiện vô thường, khổ, vô ngã (liên hệ theo đề tài).
 
 ## Tra cứu trong bài
 
