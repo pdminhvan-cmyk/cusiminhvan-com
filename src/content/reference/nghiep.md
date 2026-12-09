@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-nghiep-hero-v2.webp"
 group: nghiep-coi
 summary: "Hành động có chủ ý qua thân, khẩu, ý và quả báo của nó; chúng sanh là chủ nhân và thừa tự của nghiệp."
 posts:
+  - slug: "mil5-2-8-cau-hoi-ve-hoi-chung-khong-bi-chia-re"
+    title: "Mil 5.2.8 - Câu Hỏi về Việc Hội Chúng Không Bị Chia Rẽ (Milinda Vấn Đạo, Abhejjaparisapañha)"
+  - slug: "mil5-2-6-cau-hoi-ve-toi-cua-nguoi-khong-biet"
+    title: "Mil 5.2.6 - Câu Hỏi về Việc Có Nhiều Tội ở Hành Động Ác của Người Không Biết (Milinda Vấn Đạo, Apuññapañha)"
   - slug: "mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet"
     title: "Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Cái Bẫy của Thần Chết (Milinda Vấn Đạo, Maccupāsamuttipañha)"
   - slug: "mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien"

@@ -58,6 +58,7 @@ Cái bát rỗng trong tích truyện chính là "phép thử" cho câu kệ. Ma
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 23 **An Ninh** <span class="han">安寧品</span>, câu <span class="han">我生已安，清淨無為，以樂為食，如光音天</span> (T 0567b22, SuttaCentral xếp là Verse 383). Bản Hán dịch "nuôi thân bằng hỷ lạc" thành <span class="han">以樂為食</span> ("lấy an lạc làm thức ăn") — sát ý với <span class="pali">pītibhakkhā</span> của Pāḷi; hình ảnh <span class="han">光音天</span> (cõi trời Quang Âm) được giữ nguyên.
 - **English:** *Dhammapada* 200, bản dịch Bhikkhu Sujato: *"Let us live so very happily, we who have nothing. We shall feed on rapture, like the gods of sublime luminosity."*
+- **Milinda Vấn Đạo:** [Mil 5.2.5 - Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận của Đức Thế Tôn](/blog/mil5-2-5-cau-hoi-ve-chuong-ngai-trong-viec-tho-nhan-cua-duc-phat/): vua Milinda hỏi vì sao Ma Vương ngăn được vật thực của Phật ở làng Pañcasālā (cùng sự tích).
 
 ## Tra cứu trong bài
 

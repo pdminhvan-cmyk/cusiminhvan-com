@@ -1,0 +1,136 @@
+---
+title: "Mil 5.2.5 - Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận của Đức Thế Tôn (Milinda Vấn Đạo, Buddhalābhantarāyapañha)"
+seoTitle: "Mil 5.2.5 - Phật ôm bát không ở làng Pañcasālā"
+description: "Milinda Vấn Đạo 5.2.5: Phật dễ nhận bốn món vật dụng, sao ở làng Pañcasālā lại ôm bát không trở về? Nāgasena giải bốn loại chướng ngại."
+pubDate: 2028-05-02T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","ma-vuong","khat-thuc","pancasala"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Abhejjavagga, Buddhalābhantarāyapañha"
+heroImage: "/images/posts/mil5-2-5-cau-hoi-ve-chuong-ngai-trong-viec-tho-nhan-cua-duc-phat-hero-v1.webp"
+heroAlt: "Người gác cổng chặn kẻ mang mật ong dâng vua, minh họa Ma Vương ngăn vật thực của đức Phật"
+faq:
+  - { q: "Chuyện ở làng Pañcasālā là gì?", a: "Đức Phật vào làng Bà-la-môn Pañcasālā khất thực nhưng không nhận được gì, trở ra với bình bát rửa sạch như lúc đi, vì Ma Vương đã nhập vào dân làng." }
+  - { q: "Vậy Ma Vương có mạnh hơn đức Phật không?", a: "Không. Như người gác cổng vì ganh ghét chặn một món quà, nhưng nhà vua vẫn nhận quà gấp trăm ngàn lần qua cửa khác; chư Thiên mang dưỡng chất cõi trời đến dâng Phật." }
+  - { q: "Bốn loại chướng ngại là gì?", a: "Chướng ngại do chưa được nhìn thấy, chướng ngại khi đã chỉ định người nhận, chướng ngại khi đã chuẩn bị xong, và chướng ngại về sự thọ dụng. Ma Vương chỉ làm được loại thứ nhất." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.2.5, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.2.5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận của Đức Thế Tôn* (<span class="pali">Buddha&shy;lābh&shy;antarāya&shy;pañha</span>). Câu hỏi đối chọi: đức Phật được bốn món vật dụng dễ dàng, nhưng ở làng Pañcasālā lại ôm bát không. Vua hỏi phải chăng bất thiện mạnh hơn thiện, Ma Vương mạnh hơn Phật. Nāgasena phân biệt bốn loại chướng ngại và kể bốn đức tính của Như Lai không ai che lấp được.
+
+> 🔗 **Liên hệ trên site:** Chuyện làng Pañcasālā xem [Pháp Cú 200](/blog/phap-cu-200-vui-thay-song-khong-so-huu-nuoi-than-bang-hy-lac/). Bài trước: [Mil 5.2.4](/blog/mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet/); bài kế: [Mil 5.2.6 - Tội của Người Không Biết](/blog/mil5-2-6-cau-hoi-ve-toi-cua-nguoi-khong-biet/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/) · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · [Mil 3.4 - Phẩm Niết Bàn](/blog/mil3-4-pham-niet-ban/) · [Mil 3.5 - Phẩm Đức Phật](/blog/mil3-5-pham-duc-phat/) · [Mil 3.6 - Phẩm Trí Nhớ](/blog/mil3-6-pham-tri-nho/) · [Mil 3.7a - Phẩm Xác Định Các Pháp Vô Sắc (phần 1)](/blog/mil3-7a-pham-xac-dinh-cac-phap-vo-sac-phan-1/) · [Mil 3.7b - Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc](/blog/mil3-7b-pham-xac-dinh-cac-phap-vo-sac-phan-2-va-ket-thuc/).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** [Mil 4 - Mở Đầu Các Câu Hỏi Đối Chọi](/blog/mil4-mo-dau-cac-cau-hoi-doi-choi/) · [Mil 5.1.1 - Câu Hỏi về Việc Không Thọ Nhận Cúng Dường](/blog/mil5-1-1-cau-hoi-ve-viec-khong-tho-nhan-cung-duong/) · [Mil 5.1.2 - Câu Hỏi về Bản Thể Toàn Tri](/blog/mil5-1-2-cau-hoi-ve-ban-the-toan-tri/) · [Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta](/blog/mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta/) · [Mil 5.1.4 - Câu Hỏi về Động Đất](/blog/mil5-1-4-cau-hoi-ve-dong-dat/) · [Mil 5.1.5 - Vua Sivi Bố Thí Mắt](/blog/mil5-1-5-vua-sivi-bo-thi-mat/) · [Mil 5.1.6 - Câu Hỏi về Sự Nhập Thai](/blog/mil5-1-6-cau-hoi-ve-su-nhap-thai/) · [Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp](/blog/mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap/) · [Mil 5.1.8 - Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện](/blog/mil5-1-8-cau-hoi-ve-viec-cat-dut-phap-bat-thien/) · [Mil 5.1.9 - Câu Hỏi về Việc Không Còn Phải Làm Thêm](/blog/mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them/) · [Mil 5.1.10 - Câu Hỏi về Năng Lực Thần Thông](/blog/mil5-1-10-cau-hoi-ve-nang-luc-than-thong/) · [Mil 5.2.1 - Câu Hỏi về Các Điều Học Nhỏ Nhặt và Tiểu Tiết](/blog/mil5-2-1-cau-hoi-ve-cac-dieu-hoc-nho-nhat-va-tieu-tiet/) · [Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ](/blog/mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi/) · [Mil 5.2.3 - Câu Hỏi về Việc Sợ Hãi Sự Chết](/blog/mil5-2-3-cau-hoi-ve-so-hai-su-chet/) · [Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Bẫy Thần Chết](/blog/mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet/) · **Mil 5.2.5 - Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận** · [Mil 5.2.6 - Câu Hỏi về Tội của Người Không Biết](/blog/mil5-2-6-cau-hoi-ve-toi-cua-nguoi-khong-biet/) · [Mil 5.2.7 - Câu Hỏi về Việc Quản Trị Hội Chúng Tỳ Khưu](/blog/mil5-2-7-cau-hoi-ve-viec-quan-tri-hoi-chung-ty-khuu/) · [Mil 5.2.8 - Câu Hỏi về Hội Chúng Không Bị Chia Rẽ](/blog/mil5-2-8-cau-hoi-ve-hoi-chung-khong-bi-chia-re/) · các bài còn lại (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 5.2.5 là câu hỏi thứ năm của Phẩm Không Bị Chia Rẽ. Chuyện đức Phật ôm bát không ở Pañcasālā có trong Tương Ưng Bộ (SN 4.18) và chú giải Pháp Cú câu 200. Xem [Ma vương](/tra-cuu/ma-vuong/), [khất thực](/tra-cuu/khat-thuc/).
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Bình bát rửa sạch
+
+<div class="kinh"><div class="kinh-head">Bình bát rửa sạch · Mil 5.2.5 Buddhalābhantarāyapañha</div><div class="kinh-body">
+<p class="pali">‘lābhī tathāgato cīvarapiṇḍapātasenāsanagilānappaccayabhesajjaparikkhārānan’ti. Puna ca tathāgato pañcasālaṁ brāhmaṇagāmaṁ piṇḍāya pavisitvā kiñcideva alabhitvā yathādhotena pattena nikkhantoti.</p>
+<p class="viet">“Thưa ngài Nāgasena, ngài nói rằng: ‘Đức Thế Tôn có được sự thọ nhận về các vật dụng là y phục, vật thực, chỗ nằm ngồi, và thuốc chữa bệnh.’ Và thêm nữa, ‘Đức Thế Tôn sau khi đi vào khất thực ở ngôi làng Bà-la-môn Pañcasālā đã không nhận được bất cứ vật gì, rồi đã trở ra với bình bát đã được rửa sạch như thế.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/pli/ms</a></span>
+</div></div>
+
+Hai lời đặt cạnh nhau: Phật được cúng dường đầy đủ, nhưng có lần không nhận được gì.
+
+### 2. Ngọn nặng hơn rễ?
+
+<div class="kinh"><div class="kinh-head">Ngọn nặng hơn rễ? · Mil 5.2.5 Buddhalābhantarāyapañha</div><div class="kinh-body">
+<p class="pali">tena hi, bhante nāgasena, tasmiṁ vatthusmiṁ dvīsu ṭhānesu upavādo āgacchati, kusalatopi akusalaṁ balavataraṁ hoti, buddhabalatopi mārabalaṁ balavataraṁ hotīti; tena hi rukkhassa mūlatopi aggaṁ bhārataraṁ hoti, guṇasamparikiṇṇatopi pāpiyaṁ balavataraṁ hotī”ti.</p>
+<p class="viet">“Thưa ngài Nāgasena, như thế thì trong việc này sự chỉ trích tiếp cận dựa trên hai cơ sở: Bất thiện pháp có sức mạnh hơn cả thiện pháp, năng lực của Ma Vương có sức mạnh hơn cả năng lực của đức Phật. Vì lý do gì mà cây cối lại có ngọn mang nặng hơn cả rễ? Và điều ác lại có sức mạnh hơn cả đức hạnh đã được tích tụ?”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/pli/ms</a></span>
+</div></div>
+
+Vua đặt câu hỏi về sức mạnh tương đối của thiện và bất thiện.
+
+### 3. Người gác cổng ganh ghét
+
+<div class="kinh"><div class="kinh-head">Người gác cổng ganh ghét · Mil 5.2.5 Buddhalābhantarāyapañha</div><div class="kinh-body">
+<p class="pali">“Na hi, bhante, issāpakato so, bhante, dvārapālo upāyanaṁ nivāresi, aññena pana dvārena satasahassaguṇampi rañño upāyanaṁ upetī”ti. “Evameva kho, mahārāja, issāpakato māro pāpimā pañcasālake brāhmaṇagahapatike anvāvisi, aññāni pana anekāni devatāsatasahassāni amataṁ dibbaṁ ojaṁ gahetvā upagatāni ‘bhagavato kāye ojaṁ odahissāmā’ti bhagavantaṁ namassamānāni pañjalikāni ṭhitānī”ti.</p>
+<p class="viet">“Do bản chất ganh ghét mà người gác cổng ấy ngăn chặn tặng phẩm. Tuy nhiên tặng phẩm của đức vua, thậm chí có phẩm chất cả trăm ngàn lần, đi đến bằng cánh cửa khác.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/pli/ms</a></span>
+</div></div>
+
+Một món quà bị chặn không làm nhà vua yếu hơn người gác cổng.
+
+### 4. Bốn sự chướng ngại
+
+<div class="kinh"><div class="kinh-head">Bốn sự chướng ngại · Mil 5.2.5 Buddhalābhantarāyapañha</div><div class="kinh-body">
+<p class="pali">“Cattāro kho, mahārāja, antarāyā adiṭṭhantarāyo uddissa katantarāyo upakkhaṭantarāyo paribhogantarāyoti.</p>
+<p class="viet">“Tâu đại vương, quả là có bốn sự chướng ngại: Chướng ngại do chưa được nhìn thấy, chướng ngại khi đã chỉ định (người nhận), chướng ngại khi đã được chuẩn bị xong, chướng ngại về sự thọ dụng.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/pli/ms</a></span>
+</div></div>
+
+Ma Vương chỉ chặn được vật thực khi chưa có ai chỉ định dâng cho Phật.
+
+### 5. Không riêng đức Thế Tôn
+
+<div class="kinh"><div class="kinh-head">Không riêng đức Thế Tôn · Mil 5.2.5 Buddhalābhantarāyapañha</div><div class="kinh-body">
+<p class="pali">Yaṁ pana māro pāpimā pañcasālake brāhmaṇagahapatike anvāvisi, taṁ neva bhagavato paribhogaṁ na upakkhaṭaṁ na uddissakataṁ, anāgataṁ asampattaṁ adassanena antarāyaṁ kataṁ, taṁ pana nekassa bhagavatoyeva, atha kho ye te tena samayena nikkhantā abbhāgatā, sabbepi te taṁ divasaṁ bhojanaṁ na labhiṁsu, nāhaṁ taṁ, mahārāja, passāmi sadevake loke samārake sabrahmake sassamaṇabrāhmaṇiyā pajāya sadevamanussāya, yo tassa bhagavato uddissa kataṁ upakkhaṭaṁ paribhogaṁ antarāyaṁ kareyya.</p>
+<p class="viet">“Hơn nữa, việc ấy không phải chỉ riêng một mình đức Thế Tôn. Vào thời điểm ấy, thậm chí tất cả những người đã rời khỏi, đã đi đến vào ngày hôm ấy cũng đã không nhận được vật thực.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/pli/ms</a></span>
+</div></div>
+
+Hôm ấy là ngày lễ hội của dân làng; mọi người đi khất thực đều về tay không.
+
+### 6. Bốn đức tính không thể che lấp
+
+<div class="kinh"><div class="kinh-head">Bốn đức tính không thể che lấp · Mil 5.2.5 Buddhalābhantarāyapañha</div><div class="kinh-body">
+<p class="pali">Cattārome, mahārāja, tathāgatassa kenaci anāvaraṇīyā guṇā. Katame cattāro? Lābho, mahārāja, bhagavato uddissa kato upakkhaṭo na sakkā kenaci antarāyaṁ kātuṁ; sarīrānugatā, mahārāja, bhagavato byāmappabhā na sakkā kenaci antarāyaṁ kātuṁ; sabbaññutaṁ, mahārāja, bhagavato ñāṇaratanaṁ na sakkā kenaci antarāyaṁ kātuṁ; jīvitaṁ, mahārāja, bhagavato na sakkā kenaci antarāyaṁ kātuṁ. Ime kho, mahārāja, cattāro tathāgatassa kenaci anāvaraṇīyā guṇā, sabbepete, mahārāja, guṇā ekarasā arogā akuppā aparūpakkamā aphusāni kiriyāni.</p>
+<p class="viet">“Tâu đại vương, đây là bốn đức tính không thể bị che lấp bởi bất cứ người nào của đức Như Lai. Bốn đức tính gì? Tâu đại vương, lợi lộc đã được chỉ định dành cho đức Thế Tôn, đã được chuẩn bị xong, thì không người nào có thể tạo ra chướng ngại cho Ngài. Tâu đại vương, ánh sáng hào quang của đức Thế Tôn là di chuyển dọc theo thân, không người nào có thể tạo ra chướng ngại. Tâu đại vương, bản thể Toàn Tri là vật báu trí tuệ của đức Thế Tôn, không người nào có thể tạo ra chướng ngại cho Ngài. Tâu đại vương, không người nào có thể tạo ra chướng ngại đến mạng sống của đức Thế Tôn.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/pli/ms</a></span>
+</div></div>
+
+Lợi lộc đã chỉ định, hào quang quanh thân, trí Toàn Tri và mạng sống của đức Phật không ai ngăn được.
+
+### 7. Kẻ cướp nơi biên địa
+
+<div class="kinh"><div class="kinh-head">Kẻ cướp nơi biên địa · Mil 5.2.5 Buddhalābhantarāyapañha</div><div class="kinh-body">
+<p class="pali">Yathā, mahārāja, rañño paccante dese visame adassanena nilīyitvā corā panthaṁ dūsenti. Yadi pana rājā te core passeyya, api nu kho te corā sotthiṁ labheyyun”ti? “Na hi, bhante, pharasunā phālāpeyya satadhā vā sahassadhā vā”ti.</p>
+<p class="viet">“Tâu đại vương, giống như ở các vùng biên địa không bằng phẳng của đức vua, nhờ vào việc không nhìn thấy, các kẻ cướp đã ẩn nấp rồi làm hư hỏng con đường. Tuy nhiên, nếu đức vua nhìn thấy các kẻ cướp ấy, phải chăng những kẻ cướp ấy có thể đạt được sự bình yên?”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil5.2.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil5.2.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil5.2.5/pli/ms</a></span>
+</div></div>
+
+Ma Vương hành động như kẻ cướp nấp trong chỗ khuất, không dám đối mặt.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 5.2.5, đoạn 2.2: bản Việt dịch <span class="pali">gaṇanapathaṁ vītivattakappe</span> là “được tạo lập theo cách thức tính toán bằng kiếp sống đã trải qua”, nghĩa là thiện pháp tích lũy qua vô số kiếp vượt ngoài sự đếm.
+
+## Ý nghĩa
+
+Câu hỏi này trả lời một nỗi băn khoăn: khi người tốt gặp trở ngại, có phải cái ác mạnh hơn? Nāgasena cho thấy trở ngại nhỏ, lén lút, không thay đổi được tương quan lớn. Ma Vương chỉ chặn được một bữa ăn chưa thuộc về ai, còn những gì cốt lõi của bậc Giác Ngộ thì không ai chạm đến. Câu chuyện cũng gắn với lời kệ Pháp Cú 200: dù không có gì, vẫn sống an vui với hỷ lạc.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Ma vương](/tra-cuu/ma-vuong/) · [Khất thực](/tra-cuu/khat-thuc/) · [Như Lai](/tra-cuu/nhu-lai/) · [Chuyển Luân Thánh Vương](/tra-cuu/chuyen-luan-thanh-vuong/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/) · [Ma vương](/tra-cuu/ma-vuong/) · Dân làng Bà-la-môn Pañcasālā
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 5.2.5).
+- Mil 5.2.5 Buddhalābhantarāyapañha: [Việt](https://suttacentral.net/mil5.2.5/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil5.2.5/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

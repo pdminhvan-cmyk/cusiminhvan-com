@@ -104,6 +104,7 @@ Người trong nước nghe vậy liền đua nhau trộm. Vua đổi cách, ch�
 | Sắc | 比丘色 | giữ giới |
 | Lạc | 比丘樂 | đến thiền thứ tư |
 | Lực | 比丘力 | lậu tận |
+- **Milinda Vấn Đạo:** [Mil 5.2.7 - Câu Hỏi về Việc Quản Trị Hội Chúng Tỳ Khưu](/blog/mil5-2-7-cau-hoi-ve-viec-quan-tri-hoi-chung-ty-khuu/): lời tiên báo Phật Metteyya quản trị hội chúng được đặt cạnh lời "Như Lai không nghĩ sẽ quản trị hội chúng" (dẫn kinh).
 
 ## Tra cứu trong bài
 

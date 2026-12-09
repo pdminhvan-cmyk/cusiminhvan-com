@@ -4,6 +4,12 @@ type: thuat-ngu
 group: tang-doan
 summary: "Đoàn thể đệ tử xuất gia của Đức Phật, ngôi thứ ba trong Tam bảo; bản chất là thanh tịnh và hòa hợp."
 posts:
+  - slug: "mil5-2-8-cau-hoi-ve-hoi-chung-khong-bi-chia-re"
+    title: "Mil 5.2.8 - Câu Hỏi về Việc Hội Chúng Không Bị Chia Rẽ (Milinda Vấn Đạo, Abhejjaparisapañha)"
+  - slug: "mil5-2-7-cau-hoi-ve-viec-quan-tri-hoi-chung-ty-khuu"
+    title: "Mil 5.2.7 - Câu Hỏi về Việc Quản Trị Hội Chúng Tỳ Khưu (Milinda Vấn Đạo, Bhikkhusaṅghapariharaṇapañha)"
+  - slug: "mil5-2-6-cau-hoi-ve-toi-cua-nguoi-khong-biet"
+    title: "Mil 5.2.6 - Câu Hỏi về Việc Có Nhiều Tội ở Hành Động Ác của Người Không Biết (Milinda Vấn Đạo, Apuññapañha)"
   - slug: "mil5-2-1-cau-hoi-ve-cac-dieu-hoc-nho-nhat-va-tieu-tiet"
     title: "Mil 5.2.1 - Câu Hỏi về Các Điều Học Nhỏ Nhặt và Tiểu Tiết (Milinda Vấn Đạo, Khuddānukhuddakapañha)"
   - slug: "mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap"

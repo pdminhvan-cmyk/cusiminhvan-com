@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tam-hoc-hero-v1.webp"
 group: tu-tap
 summary: "Ba học pháp: tăng thượng giới học, tăng thượng định học, tăng thượng tuệ học."
 posts:
+  - slug: "mil5-2-6-cau-hoi-ve-toi-cua-nguoi-khong-biet"
+    title: "Mil 5.2.6 - Câu Hỏi về Việc Có Nhiều Tội ở Hành Động Ác của Người Không Biết (Milinda Vấn Đạo, Apuññapañha)"
   - slug: "mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap"
     title: "Mil 5.1.7 - Câu Hỏi về Sự Biến Mất của Chánh Pháp (Milinda Vấn Đạo, Saddhammantaradhānapañha)"
 related: []

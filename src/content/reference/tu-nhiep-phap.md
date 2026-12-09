@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tu-nhiep-phap-hero-v1.webp"
 group: tang-doan
 summary: "Bốn cách gắn kết và thâu nhiếp người khác: bố thí, ái ngữ (lời dễ thương), lợi hành (làm việc có ích), đồng sự (cùng chung việc)."
-posts: []
+posts:
+  - slug: "mil5-2-8-cau-hoi-ve-hoi-chung-khong-bi-chia-re"
+    title: "Mil 5.2.8 - Câu Hỏi về Việc Hội Chúng Không Bị Chia Rẽ (Milinda Vấn Đạo, Abhejjaparisapañha)"
 related: []
 updated: 2026-11-27
 pali: "cattāri saṅgahavatthūni"
