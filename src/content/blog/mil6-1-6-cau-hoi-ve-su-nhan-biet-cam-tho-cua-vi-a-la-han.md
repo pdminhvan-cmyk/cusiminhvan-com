@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Nhận Biết Cảm Thọ của Vị A-la-hán* (<span class="pali">Arahanta&shy;vedanā&shy;vediyana&shy;pañha</span>). Câu hỏi thứ sáu Phẩm Đức Phật: vị A-la-hán cảm thọ ở thân mà không ở tâm, vậy sao không làm chủ được thân? Nagasena: mười pháp như lạnh, nóng, đói, già, bệnh, chết luôn theo thân; phàm nhân đau cả tâm vì tâm chưa tu tập, còn tâm A-la-hán được buộc vào cột trụ định, như thân cây lớn đứng yên khi cành lay trong gió.
 
-> 🔗 **Liên hệ trên site:** Hai mũi tên thân và tâm xem Kinh Mũi Tên (SN 36.6). Bài trước: [Mil 6.1.5 (phần 2)](/blog/mil6-1-5b-nam-duc-tinh-cua-giao-phap-qua-nguoi-hoan-tuc/); bài kế: Mil 6.1.7 - Chướng Ngại của Sự Chứng Ngộ.
+> 🔗 **Liên hệ trên site:** Hai mũi tên thân và tâm xem Kinh Mũi Tên (SN 36.6). Bài trước: [Mil 6.1.5 (phần 2)](/blog/mil6-1-5b-nam-duc-tinh-cua-giao-phap-qua-nguoi-hoan-tuc/); bài kế: [Mil 6.1.7 - Chướng Ngại của Sự Chứng Ngộ](/blog/mil6-1-7-cau-hoi-ve-chuong-ngai-cua-su-chung-ngo/).
 
 ## Mục lục Milinda Vấn Đạo trên site
 
