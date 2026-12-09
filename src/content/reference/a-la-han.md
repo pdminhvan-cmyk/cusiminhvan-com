@@ -4,6 +4,12 @@ type: thuat-ngu
 group: qua-vi
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "mil6-4-1d-cu-dan-thanh-pho-giao-phap"
+    title: "Mil 6.4.1 (Phần 4) - Cư Dân Thành Phố Giáo Pháp (Milinda Vấn Đạo, Anumānapañha)"
+  - slug: "mil6-4-1c-cua-tiem-chau-bau-va-cua-tiem-tong-hop"
+    title: "Mil 6.4.1 (Phần 3) - Cửa Tiệm Châu Báu và Cửa Tiệm Tổng Hợp (Milinda Vấn Đạo, Anumānapañha)"
+  - slug: "mil6-4-1b-cac-cua-tiem-hoa-huong-qua-va-thuoc"
+    title: "Mil 6.4.1 (Phần 2) - Các Cửa Tiệm Hoa, Hương, Quả và Thuốc (Milinda Vấn Đạo, Anumānapañha)"
   - slug: "mil6-3-7-cau-hoi-ve-dieu-ky-dieu-o-bao-thap"
     title: "Mil 6.3.7 - Câu Hỏi về Điều Kỳ Diệu ở Bảo Tháp (Milinda Vấn Đạo, Cetiyapāṭihāriyapañha)"
   - slug: "mil6-2-3-cau-hoi-ve-su-that-niem-cua-vi-a-la-han"

@@ -4,6 +4,8 @@ type: thuat-ngu
 group: tang-doan
 summary: "Đoàn thể đệ tử xuất gia của Đức Phật, ngôi thứ ba trong Tam bảo; bản chất là thanh tịnh và hòa hợp."
 posts:
+  - slug: "mil6-4-1c-cua-tiem-chau-bau-va-cua-tiem-tong-hop"
+    title: "Mil 6.4.1 (Phần 3) - Cửa Tiệm Châu Báu và Cửa Tiệm Tổng Hợp (Milinda Vấn Đạo, Anumānapañha)"
   - slug: "mil6-1-2-cau-hoi-ve-tam-vai-cua-ba-gotami"
     title: "Mil 6.1.2 - Câu Hỏi về Tấm Vải của Bà Gotamī (Milinda Vấn Đạo, Gotamivatthadānapañha)"
   - slug: "mil6-1-1-cau-hoi-ve-viec-hai-duc-phat-khong-cung-xuat-hien"

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-nghiep-hero-v2.webp"
 group: nghiep-coi
 summary: "Hành động có chủ ý qua thân, khẩu, ý và quả báo của nó; chúng sanh là chủ nhân và thừa tự của nghiệp."
 posts:
+  - slug: "mil6-4-1b-cac-cua-tiem-hoa-huong-qua-va-thuoc"
+    title: "Mil 6.4.1 (Phần 2) - Các Cửa Tiệm Hoa, Hương, Quả và Thuốc (Milinda Vấn Đạo, Anumānapañha)"
   - slug: "mil6-3-6b-vi-du-ve-cai-chet-khong-dung-thoi"
     title: "Mil 6.3.6 (Phần 2) - Ví Dụ về Cái Chết Không Đúng Thời (Milinda Vấn Đạo, Akālamaraṇapañha)"
   - slug: "mil6-3-6a-cau-hoi-ve-viec-chet-khong-dung-thoi"

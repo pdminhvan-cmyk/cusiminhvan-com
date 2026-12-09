@@ -9,6 +9,12 @@ image: "/images/posts/tra-cuu-tri-gioi-hero-v1.webp"
 group: dai-thua
 summary: "Giữ giới trọn vẹn như giữ mạng sống; ba-la-mật thứ hai."
 posts:
+  - slug: "mil6-4-1c-cua-tiem-chau-bau-va-cua-tiem-tong-hop"
+    title: "Mil 6.4.1 (Phần 3) - Cửa Tiệm Châu Báu và Cửa Tiệm Tổng Hợp (Milinda Vấn Đạo, Anumānapañha)"
+  - slug: "mil6-4-1b-cac-cua-tiem-hoa-huong-qua-va-thuoc"
+    title: "Mil 6.4.1 (Phần 2) - Các Cửa Tiệm Hoa, Hương, Quả và Thuốc (Milinda Vấn Đạo, Anumānapañha)"
+  - slug: "mil6-4-1a-cau-hoi-ve-suy-luan"
+    title: "Mil 6.4.1 (Phần 1) - Câu Hỏi về Suy Luận (Milinda Vấn Đạo, Anumānapañha)"
   - slug: "mil6-3-3-cau-hoi-ve-thien-hay-bat-thien-manh-hon"
     title: "Mil 6.3.3 - Câu Hỏi về Thiện hay Bất Thiện Mạnh Hơn (Milinda Vấn Đạo, Kusalākusalabalavatarapañha)"
   - slug: "mil6-1-8-cau-hoi-ve-gioi-hanh-toi"

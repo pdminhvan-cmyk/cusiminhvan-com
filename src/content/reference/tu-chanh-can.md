@@ -8,7 +8,11 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tu-chanh-can-hero-v1.webp"
 group: tu-tap
 summary: "Bốn nỗ lực chân chánh: ngăn ác chưa sanh, đoạn ác đã sanh, làm thiện chưa sanh được sanh, giữ thiện đã sanh được tăng trưởng."
-posts: []
+posts:
+  - slug: "mil6-4-1d-cu-dan-thanh-pho-giao-phap"
+    title: "Mil 6.4.1 (Phần 4) - Cư Dân Thành Phố Giáo Pháp (Milinda Vấn Đạo, Anumānapañha)"
+  - slug: "mil6-4-1a-cau-hoi-ve-suy-luan"
+    title: "Mil 6.4.1 (Phần 1) - Câu Hỏi về Suy Luận (Milinda Vấn Đạo, Anumānapañha)"
 related: []
 updated: 2026-11-27
 pali: "sammappadhāna"
