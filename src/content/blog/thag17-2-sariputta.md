@@ -125,6 +125,10 @@ Bài kệ của vị đệ tử trí tuệ bậc nhất lại bắt đầu bằn
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/): Nāgasena dẫn kệ “Tôi không vui thích sự chết…” của Tôn giả Sāriputta khi giải thọ của bậc A-la-hán (dẫn kệ).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Năm triền cái](/tra-cuu/nam-trien-cai/) · [Sāriputta](/tra-cuu/sariputta/)

@@ -442,6 +442,7 @@ Tôn giả Sāriputta thuyết giảng như vậy; Mahā Koṭṭhita **hoan h�
 Theo danh mục tương đương của SuttaCentral, MN43 có bản Hán tạng **MA 211** (<span class="han">大拘絺羅經</span>, "Kinh Đại Câu-hy-la", Trung A-hàm 211, T i 790b) là bản song song đầy đủ, cùng hai bản Tây Tạng trong *Abhidharmakośa-ṭīkā* (Up 3.064 và Up 9.008). Trang này **chưa đối chiếu** chi tiết với các bản ấy: bản Hán MA211 chưa có bài trên site và chưa mở đối chiếu nguyên văn ở đây, nên mọi nhận định dưới đây chỉ dựa trên chánh văn Pāḷi.
 
 Một lưu ý về nguồn: Akanuma từng xếp **SA 251** (Tạp A-hàm) là bản tương đương, nhưng SuttaCentral ghi rõ SA 251 chỉ nên coi là song song của **SN 22.127–132**, vì ở đó Mahā Koṭṭhita chỉ hỏi Tôn giả Sāriputta về **vô minh** và mặt đối của nó, chứ không bao trùm toàn bộ các chủ đề của MN43 và MA211. Vì vậy bài này không liệt SA 251 vào nhóm song song nội dung.
+- **Milinda Vấn Đạo:** [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/): hành tướng của thọ, tưởng, thức giải bằng ví dụ (liên hệ theo đề tài).
 
 ## Tra cứu trong bài
 

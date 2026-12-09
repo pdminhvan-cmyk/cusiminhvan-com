@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-chanh-dinh-hero-v1.webp"
 group: tu-tap
 summary: "Chi thứ tám của Bát Chánh Đạo: tâm định nhất được nâng đỡ bởi bảy chi kia, được kinh mô tả bằng bốn thiền."
 posts:
+  - slug: "mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen"
+    title: "Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền (Milinda Vấn Đạo, Mil 3.1.9-3.1.16)"
   - slug: "ma31-kinh-phan-biet-thanh-de-phan-biet-thanh-de-kinh"
     title: "MA31 - Kinh Phân Biệt Thánh Đế (Trung A-hàm 31, tương đương MN141)"
   - slug: "ma179-kinh-ngu-chi-vat-chu-ngu-chi-vat-chu-kinh"

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-thap-nhi-nhan-duyen-hero-v1.webp"
 group: nen-tang
 summary: "Mười hai chi của duyên khởi, từ vô minh đến già chết, cho thấy khổ sanh lên ra sao và diệt đi ra sao."
 posts:
+  - slug: "mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian"
+    title: "Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian (Milinda Vấn Đạo, Mil 3.3.1-3.3.7)"
   - slug: "sn12-15-kinh-ca-chien-dien"
     title: "SN12.15 - Kinh Ca-chiên-diên (Kaccānagotta, tương đương SA301)"
 related: []

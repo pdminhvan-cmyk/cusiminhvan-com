@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-luc-thuc-hero-v1.webp"
 group: than-tam
 summary: "Sáu loại thức: nhãn thức, nhĩ thức, tỷ thức, thiệt thức, thân thức, ý thức. Mỗi thức khởi lên do một căn gặp một trần."
 posts:
+  - slug: "mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong"
+    title: "Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng (Milinda Vấn Đạo, Mil 3.3.8-3.3.14)"
   - slug: "duy-thuc-phan-trimsika-5-8"
     title: "Duy Thức Tam Thập Tụng từ Phạn văn (2): tụng 5–8, mạt-na và sáu thức"
   - slug: "duy-thuc-phan-trimsika-9-16"

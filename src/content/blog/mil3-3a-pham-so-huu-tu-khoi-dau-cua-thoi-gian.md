@@ -1,0 +1,143 @@
+---
+title: "Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian (Milinda Vấn Đạo, Mil 3.3.1-3.3.7)"
+seoTitle: "Mil 3.3a - Vòng tròn không điểm đầu và người hiểu biết"
+description: "Milinda Vấn Đạo, Phẩm Sở Hữu Tứ câu 1-7: vô minh là cội nguồn thời gian, gà và trứng, vòng tròn trên đất, pháp hữu vi do duyên, không có người biết bên trong."
+pubDate: 2028-04-10T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","milinda-van-dao","milindapanha","pali-tang","nagasena","milinda","duyen-khoi","vo-minh","vo-nga"]
+work: "Milindapañha (Milinda Vấn Đạo), Tiểu Bộ - Vicāravagga (Addhānamūlapañha … Cakkhuviññāṇādipañha)"
+heroImage: "/images/posts/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian-hero-v1.webp"
+heroAlt: "Vòng tròn vạch trên mặt đất không có điểm đầu điểm cuối, minh họa khởi đầu của luân hồi"
+faq:
+  - { q: "Cội nguồn của thời gian quá khứ, hiện tại, vị lai là gì?", a: "Vô minh. Do duyên vô minh có các hành, do duyên các hành có thức… cho đến lão, tử, sầu, bi; điểm khởi đầu của khổ uẩn ấy không được nhận biết." }
+  - { q: "Ví dụ nào cho thấy luân hồi không có điểm đầu?", a: "Hạt giống thành cây, cây cho hạt; gà mái đẻ trứng, trứng nở gà; và vòng tròn Nāgasena vạch trên đất không có điểm chấm dứt." }
+  - { q: "Có một “người hiểu biết” bên trong nhìn qua các giác quan không?", a: "Không. Nếu có, nó phải thấy rõ hơn khi mở rộng các cửa như người ngồi trong lâu đài. Nhãn thức sanh lên do mắt và sắc, cùng với xúc, thọ, tưởng, tư…; không có người biết nào được tìm thấy." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil3.3.1, mil3.3.2, mil3.3.3, mil3.3.4, mil3.3.5, mil3.3.6, mil3.3.7, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil3.3.1, mil3.3.2, mil3.3.3, mil3.3.4, mil3.3.5, mil3.3.6, mil3.3.7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian* (<span class="pali">Vicāra&shy;vagga 1-7</span>). Bảy câu đầu Phẩm Sở Hữu Tứ: vô minh là cội nguồn của hành trình ba thời, luân hồi không có điểm đầu nhận biết được, các pháp hữu vi sanh lên do duyên, không có “người hiểu biết” (<span class="pali">vedagū</span>) đứng sau các giác quan, và nhãn thức, ý thức nối nhau theo bốn tính chất.
+
+> 🔗 **Liên hệ trên site:** Công thức “mắt, sắc, nhãn thức, ba hòa hợp là xúc” trong [MN18 - Kinh Mật Hoàn](/blog/mn18-kinh-mat-hoan-madhupindika/) và [MN148 - Kinh Sáu Sáu](/blog/mn148-kinh-sau-sau-chachakka/). Bài trước: [Mil 3.2](/blog/mil3-2-pham-hanh-trinh/); bài kế: [Mil 3.3b](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/).
+
+## Mục lục Milinda Vấn Đạo trên site
+
+- **1. Mở Đầu và Ngoại Thuyết (<span class="pali">Bāhira&shy;kathā</span>):** [Mil 1 - Mở Đầu](/blog/mil1-mo-dau-milinda-van-dao/) · [Mil 2a - Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia](/blog/mil2a-ngoai-thuyet-tien-kiep-va-nagasena-xuat-gia/) · [Mil 2b - Ngoại Thuyết: Nāgasena Đến Sāgala](/blog/mil2b-ngoai-thuyet-nagasena-den-sagala/).
+- **2. Câu Hỏi của Đức Vua Milinda (<span class="pali">Milinda&shy;pañha</span>):** [Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi](/blog/mil3-1a-dai-pham-co-xe-va-ten-goi/) · [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/) · [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) · **Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian** · [Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng](/blog/mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong/) · các bài còn lại (sắp đăng).
+- **3. Câu Hỏi Đối Chọi (<span class="pali">Meṇḍaka&shy;pañha</span>):** các bài (sắp đăng).
+- **4. Câu Hỏi Suy Luận (<span class="pali">Anumāna&shy;pañha</span>):** các bài (sắp đăng).
+- **5. Câu Hỏi Ví Dụ (<span class="pali">Opamma&shy;kathā&shy;pañha</span>) và Đoạn Kết:** các bài (sắp đăng).
+
+Tên phần và phẩm theo bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral; số thứ tự Mil theo SuttaCentral. Các câu hỏi ngắn được gom theo phẩm, phẩm dài được chia hai bài.
+
+Milinda Vấn Đạo thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Phân Tích Đạo](/blog/pts1-0-tieu-de-matika/) · [Kinh Pháp Cú](/kinh-phap-cu/) · [Kinh Tập](/blog/snp1-1-kinh-ran/) · [Phật Sử](/blog/bv1-con-duong-kinh-hanh-bang-chau-bau/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/).
+
+## Bối cảnh
+
+Mil 3.3 là phẩm thứ ba, bản Việt đặt tên Phẩm Sở Hữu Tứ (<span class="pali">Vicāravagga</span>, theo câu hỏi cuối về tứ), gồm 14 câu hỏi. Bài này trích câu 1-7; câu 1 nối tiếp ngay câu cuối của [Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/) về “hành trình diệu vợi”.
+
+Milinda Vấn Đạo (<span class="pali">Milinda&shy;pañha</span>) ghi lại cuộc đối đáp giữa vua [Milinda](/tra-cuu/milinda/) (thường được đồng nhất với vua Ấn-Hy Lạp Menandros, khoảng thế kỷ II trước Công nguyên) và Tôn giả [Nāgasena](/tra-cuu/nagasena/) tại thành [Sāgala](/tra-cuu/sagala/). Truyền thống Miến Điện xếp bộ này vào [Tiểu Bộ](/blog/subcategory/tieu-bo/) của tạng Pāḷi. Bài trên site chỉ trích các đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Ngài Tỳ khưu Indacanda kèm câu Pāḷi tương ứng; dấu … là chỗ bài lược bớt.
+
+### 1. Vô minh là cội nguồn
+
+<div class="kinh"><div class="kinh-head">Vô minh là cội nguồn · Mil 3.3.1 Addhānamūlapañha</div><div class="kinh-body">
+<p class="pali">“Atītassa ca, mahārāja, addhānassa anāgatassa ca addhānassa paccuppannassa ca addhānassa avijjā mūlaṁ. Avijjāpaccayā saṅkhārā, saṅkhārapaccayā viññāṇaṁ, viññāṇapaccayā nāmarūpaṁ, nāmarūpapaccayā saḷāyatanaṁ, saḷāyatanapaccayā phasso, phassapaccayā vedanā, vedanāpaccayā taṇhā, taṇhāpaccayā upādānaṁ, upādānapaccayā bhavo, bhavapaccayā jāti, jātipaccayā jarāmaraṇaṁ sokaparidevadukkhadomanassupāyāsā sambhavanti. Evametassa kevalassa dukkhakkhandhassa addhānassa purimā koṭi na paññāyatī”ti.</p>
+<p class="viet">“Tâu đại vương, vô minh là cội nguồn của hành trình quá khứ, của hành trình vị lai, và của hành trình hiện tại. … Như thế điểm mốc đầu tiên của toàn bộ hành trình khổ uẩn này không được nhận biết.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.1/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.1/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.1/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.1/pli/ms</a></span>
+</div></div>
+
+Nāgasena đọc trọn mười hai chi [duyên khởi](/tra-cuu/thap-nhi-nhan-duyen/), bắt đầu từ [vô minh](/tra-cuu/vo-minh/).
+
+### 2. Gà và trứng, vòng tròn trên đất
+
+<div class="kinh"><div class="kinh-head">Gà và trứng, vòng tròn trên đất · Mil 3.3.2 Purimakoṭipañha</div><div class="kinh-body">
+<p class="pali">“Yathā, mahārāja, kukkuṭiyā aṇḍaṁ bhaveyya, aṇḍato kukkuṭī kukkuṭiyā aṇḍanti. Thero pathaviyā cakkaṁ likhitvā milindaṁ rājānaṁ etadavoca— “atthi, mahārāja, imassa cakkassa anto”ti? “Natthi, bhante”ti.</p>
+<p class="viet">“Tâu đại vương, giống như ‘từ con gà mái có quả trứng, từ quả trứng có con gà mái, từ con gà mái có quả trứng.’ … Vị trưởng lão đã vạch vòng tròn ở mặt đất rồi nói với đức vua Milinda điều này: … Tâu đại vương, có điểm chấm dứt của vòng tròn này chăng? … Thưa ngài, không có.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.2/pli/ms</a></span>
+</div></div>
+
+Ba ví dụ (hạt và cây, gà và trứng, vòng tròn) cùng chỉ một điều: một dòng nhân quả tự tiếp nối thì không có điểm đầu để chỉ ra.
+
+### 3. Vòng quay của sáu căn
+
+<div class="kinh"><div class="kinh-head">Vòng quay của sáu căn · Mil 3.3.2 Purimakoṭipañha</div><div class="kinh-body">
+<p class="pali">“Evameva kho, mahārāja, imāni cakkāni vuttāni bhagavatā ‘cakkhuñca paṭicca rūpe ca uppajjati cakkhuviññāṇaṁ, tiṇṇaṁ saṅgati phasso, phassapaccayā vedanā, vedanāpaccayā taṇhā, taṇhāpaccayā upādānaṁ, upādānapaccayā kammaṁ, kammato puna cakkhuṁ jāyatī’ti.</p>
+<p class="viet">“Tùy thuận vào mắt và các cảnh sắc mà nhãn thức sanh lên. Sự hội tụ của ba điều này là xúc, do duyên xúc có thọ, do duyên thọ có ái, do duyên ái có nghiệp, từ nghiệp mắt lại được sanh ra.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.2/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.2/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.2/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.2/pli/ms</a></span>
+</div></div>
+
+Câu dẫn lời Phật nối xúc, thọ, ái với nghiệp, và nghiệp lại tạo ra con mắt đời sau: vòng tròn khép kín. Xem [xúc](/tra-cuu/xuc/).
+
+### 4. Điểm mốc nào được nhận biết
+
+<div class="kinh"><div class="kinh-head">Điểm mốc nào được nhận biết · Mil 3.3.3 Koṭipaññāyanapañha</div><div class="kinh-body">
+<p class="pali">“Ito pubbe, mahārāja, sabbena sabbaṁ sabbathā sabbaṁ avijjā nāhosīti esā purimā koṭi na paññāyati, yaṁ ahutvā sambhoti, hutvā paṭivigacchati, esā purimā koṭi paññāyatī”ti.</p>
+<p class="viet">“Tâu đại vương, từ đây trở về trước, với mọi hình thức, bằng mọi cách, vô minh đã không hiện hữu, điểm mốc đầu tiên ấy không được nhận biết. Còn (hành trình) nào từ không hiện hữu rồi được hình thành, sau khi hiện hữu rồi phân tán, thì điểm mốc đầu tiên ấy được nhận biết.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.3/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.3/pli/ms</a></span>
+</div></div>
+
+Điểm đầu của toàn bộ luân hồi thì không thấy; điểm đầu của từng sự việc riêng lẻ (có rồi tan) thì thấy được. Nāgasena kết bằng ví dụ cái cây: các uẩn là mầm của khổ uẩn.
+
+### 5. Ngôi nhà từ gỗ và đất sét
+
+<div class="kinh"><div class="kinh-head">Ngôi nhà từ gỗ và đất sét · Mil 3.3.5 Bhavantasaṅkhārajāyamānapañha</div><div class="kinh-body">
+<p class="pali">“Natthi, mahārāja, keci saṅkhārā, ye abhavantā jāyanti, bhavantāyeva kho, mahārāja, saṅkhārā jāyantī”ti. “Natthi kiñci, bhante, idha abhavantaṁ jātaṁ, bhavantaṁyeva jātaṁ, imāni kho, bhante, dārūni vane ahesuṁ, ayañca mattikā pathaviyaṁ ahosi, itthīnañca purisānañca tajjena vāyāmena evamidaṁ gehaṁ nibbattan”ti.</p>
+<p class="viet">“Tâu đại vương, không có các pháp hữu vi nào đó chưa từng hiện hữu mà được sanh ra cả. Tâu đại vương, chính các pháp hữu vi từng hiện hữu mà được sanh ra. … Thưa ngài, những cây gỗ này quả đã có ở trong rừng. Và đất sét này đã có ở trong đất. Và do sự ra sức đúng đắn của những người đàn bà và đàn ông mà cái nhà này đã được hình thành như vầy.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.5/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.5/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.5/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.5/pli/ms</a></span>
+</div></div>
+
+Không có gì sanh ra từ hư không: ngôi nhà, cây đàn vīṇā, ngọn lửa từ que cọ, hình bóng trong gương đều do đủ duyên mà có.
+
+### 6. Có “người hiểu biết” bên trong không?
+
+<div class="kinh"><div class="kinh-head">Có “người hiểu biết” bên trong không? · Mil 3.3.6 Vedagūpañha</div><div class="kinh-body">
+<p class="pali">“Ko panesa, mahārāja, vedagū nāmā”ti? “Yo, bhante, abbhantare jīvo cakkhunā rūpaṁ passati, sotena saddaṁ suṇāti, ghānena gandhaṁ ghāyati, jivhāya rasaṁ sāyati, kāyena phoṭṭhabbaṁ phusati, manasā dhammaṁ vijānāti, yathā mayaṁ idha pāsāde nisinnā yena yena vātapānena iccheyyāma passituṁ, tena tena vātapānena passeyyāma, puratthimenapi vātapānena passeyyāma, pacchimenapi vātapānena passeyyāma, uttarenapi vātapānena passeyyāma, dakkhiṇenapi vātapānena passeyyāma.</p>
+<p class="viet">“Tâu đại vương, sự hiểu biết ấy là cái gì? … Thưa ngài, sự sống bên trong nhìn thấy cảnh sắc bằng mắt, nghe âm thanh bằng tai, ngửi mùi bằng mũi, nếm vị bằng lưỡi, chạm cảnh xúc bằng thân, nhận thức cảnh pháp bằng ý”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.6/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.6/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.6/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.6/pli/ms</a></span>
+</div></div>
+
+Vua hình dung một linh hồn ngồi trong thân như người ngồi trong lâu đài nhìn qua cửa sổ. Nāgasena hỏi lại: nếu vậy sao nó không nhìn bằng tai, không nếm được khi vị đã vào cổ họng, không biết mật khi miệng bị bịt? Kết luận: nhãn thức sanh do mắt và sắc, cùng các pháp đồng sanh; không có người hiểu biết nào được tìm thấy. Xem [vô ngã](/tra-cuu/vo-nga/).
+
+### 7. Nước mưa chảy theo lối cũ
+
+<div class="kinh"><div class="kinh-head">Nước mưa chảy theo lối cũ · Mil 3.3.7 Cakkhuviññāṇādipañha</div><div class="kinh-body">
+<p class="pali">“Ninnattā ca, mahārāja, dvārattā ca ciṇṇattā ca samudācaritattā cā”ti. “Yena, bhante, purimaṁ udakaṁ gataṁ, tampi tena gaccheyyā”ti.</p>
+<p class="viet">“Tâu đại vương, là tính chất xuôi chiều, tính chất cửa lớn, tính chất tập quán, và tính chất thực hành. … Thưa ngài, nước lúc trước đã di chuyển theo lối nào thì nó cũng di chuyển theo lối đó.”</p>
+<span class="kinh-cite">Việt: Ngài Tỳ khưu Indacanda (<a href="https://suttacentral.net/mil3.3.7/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/mil3.3.7/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/mil3.3.7/pli/ms" target="_blank" rel="noopener">suttacentral.net/mil3.3.7/pli/ms</a></span>
+</div></div>
+
+Nhãn thức và ý thức không “ra lệnh” cho nhau; chúng nối tiếp theo khuynh hướng, như nước chảy chỗ trũng, người ra cùng một cổng, xe hàng nối đuôi, người thợ quen tay. Xem [thức](/tra-cuu/thuc-vinnana/).
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Mil 3.3.6: bản Việt dịch <span class="pali">vedagū</span> là “sự hiểu biết”; trong ngữ cảnh, vua muốn hỏi về một chủ thể biết (người hiểu biết, linh hồn) đứng sau các giác quan, nên câu trả lời của Nāgasena là phủ nhận chủ thể ấy.
+- Mil 3.3.6: bản Việt dùng chữ “nhất hành” cho <span class="pali">ekaggatā</span> (nhất tâm, định tâm) trong danh sách các pháp đồng sanh với nhãn thức.
+
+## Ý nghĩa
+
+Bảy câu hỏi này đặt Milinda Vấn Đạo đúng vào trung tâm của Vi Diệu Pháp: không có một người biết đứng sau các giác quan, chỉ có các pháp sanh lên do duyên và nối nhau theo thói quen. Khi không đi tìm điểm khởi đầu của luân hồi, người học có thể quay về nhìn vô minh và các duyên đang vận hành ngay trong lúc thấy, nghe, nếm, xúc chạm.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Mười hai nhân duyên](/tra-cuu/thap-nhi-nhan-duyen/) · [Vô minh](/tra-cuu/vo-minh/) · [Duyên khởi](/tra-cuu/duyen-khoi/) · [Xúc](/tra-cuu/xuc/) · [Thức](/tra-cuu/thuc-vinnana/) · [Vô ngã](/tra-cuu/vo-nga/)
+- **Nhân vật, địa danh:** Vua [Milinda](/tra-cuu/milinda/) · Tôn giả [Nāgasena](/tra-cuu/nagasena/) · [Đức Phật](/tra-cuu/duc-phat/)
+
+## Nguồn tham khảo
+
+- Việt: Ngài Tỳ khưu Indacanda, Milinda Vấn Đạo (SuttaCentral, Mil 3.3.1, Mil 3.3.2, Mil 3.3.3, Mil 3.3.4, Mil 3.3.5, Mil 3.3.6, Mil 3.3.7).
+- Mil 3.3.1 Addhānamūlapañha: [Việt](https://suttacentral.net/mil3.3.1/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil3.3.1/pli/ms)
+- Mil 3.3.2 Purimakoṭipañha: [Việt](https://suttacentral.net/mil3.3.2/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil3.3.2/pli/ms)
+- Mil 3.3.3 Koṭipaññāyanapañha: [Việt](https://suttacentral.net/mil3.3.3/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil3.3.3/pli/ms)
+- Mil 3.3.4 Saṅkhārajāyamānapañha: [Việt](https://suttacentral.net/mil3.3.4/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil3.3.4/pli/ms)
+- Mil 3.3.5 Bhavantasaṅkhārajāyamānapañha: [Việt](https://suttacentral.net/mil3.3.5/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil3.3.5/pli/ms)
+- Mil 3.3.6 Vedagūpañha: [Việt](https://suttacentral.net/mil3.3.6/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil3.3.6/pli/ms)
+- Mil 3.3.7 Cakkhuviññāṇādipañha: [Việt](https://suttacentral.net/mil3.3.7/vi/indacanda) · [Pāḷi](https://suttacentral.net/mil3.3.7/pli/ms)
+- Kinh tương đương: SuttaCentral /api/parallels không ghi mục nào cho các đoạn này.

@@ -8,7 +8,11 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-xuc-hero-v1.webp"
 group: than-tam
 summary: "Chi thứ sáu của mười hai nhân duyên: sự gặp gỡ của căn, cảnh và thức; xúc duyên thọ."
-posts: []
+posts:
+  - slug: "mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong"
+    title: "Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng (Milinda Vấn Đạo, Mil 3.3.8-3.3.14)"
+  - slug: "mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian"
+    title: "Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian (Milinda Vấn Đạo, Mil 3.3.1-3.3.7)"
 related: []
 updated: 2026-11-27
 pali: "phassa"

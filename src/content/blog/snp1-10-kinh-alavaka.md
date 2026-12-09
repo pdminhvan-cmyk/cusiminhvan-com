@@ -89,6 +89,10 @@ Kinh Tập thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Ti�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền](/blog/mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen/): Nāgasena dẫn kệ “vượt qua cơn lũ nhờ vào tín” để giải tướng trạng tiến vào của tín (dẫn kệ).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tinh tấn](/tra-cuu/tinh-tan/) · [Bố thí](/tra-cuu/bo-thi/) · [Tam bảo](/tra-cuu/tam-bao/) · [Niết Bàn](/tra-cuu/niet-ban/)

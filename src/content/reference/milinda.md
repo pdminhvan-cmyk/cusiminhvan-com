@@ -4,6 +4,14 @@ type: nhan-vat
 aliases: ["Milinda", "Milindo", "Menandros", "Menander", "Di-lan-đà", "Na-tiên Tỳ-kheo kinh"]
 summary: "Vị vua người Yonaka (Hy Lạp) trị vì thành Sāgala, người hỏi trong Milinda Vấn Đạo (Milindapañha). Thường được giới học thuật đồng nhất với vua Ấn-Hy Lạp Menandros I (khoảng thế kỷ II trước Công nguyên)."
 posts:
+  - slug: "mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong"
+    title: "Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng (Milinda Vấn Đạo, Mil 3.3.8-3.3.14)"
+  - slug: "mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian"
+    title: "Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian (Milinda Vấn Đạo, Mil 3.3.1-3.3.7)"
+  - slug: "mil3-2-pham-hanh-trinh"
+    title: "Mil 3.2 - Phẩm Hành Trình (Milinda Vấn Đạo, Addhānavagga)"
+  - slug: "mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen"
+    title: "Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền (Milinda Vấn Đạo, Mil 3.1.9-3.1.16)"
   - slug: "mil3-1a-dai-pham-co-xe-va-ten-goi"
     title: "Mil 3.1a - Đại Phẩm: Cỗ Xe và Tên Gọi (Milinda Vấn Đạo, Mil 3.1.1-3.1.8)"
   - slug: "mil2b-ngoai-thuyet-nagasena-den-sagala"

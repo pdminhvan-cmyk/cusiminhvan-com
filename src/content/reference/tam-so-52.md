@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tam-so-52-hero-v1.webp"
 group: than-tam
 summary: "Những pháp cùng sanh, cùng diệt, cùng đối tượng, cùng chỗ nương với tâm; Vi Diệu Pháp kể 52 tâm sở, chia làm bốn nhóm."
 posts:
+  - slug: "mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong"
+    title: "Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng (Milinda Vấn Đạo, Mil 3.3.8-3.3.14)"
   - slug: "duy-thuc-phan-trimsika-9-16"
     title: "Duy Thức Tam Thập Tụng từ Phạn văn (3): tụng 9–16, tâm sở và sự sinh khởi"
 related: []

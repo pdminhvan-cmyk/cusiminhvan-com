@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-nghiep-hero-v2.webp"
 group: nghiep-coi
 summary: "Hành động có chủ ý qua thân, khẩu, ý và quả báo của nó; chúng sanh là chủ nhân và thừa tự của nghiệp."
 posts:
+  - slug: "mil3-3b-pham-so-huu-tu-tuong-trang-cua-xuc-tho-tuong"
+    title: "Mil 3.3b - Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng (Milinda Vấn Đạo, Mil 3.3.8-3.3.14)"
+  - slug: "mil3-2-pham-hanh-trinh"
+    title: "Mil 3.2 - Phẩm Hành Trình (Milinda Vấn Đạo, Addhānavagga)"
   - slug: "sa1077-kinh-giac"
     title: "SA1077 - Kinh Giặc (Tạp A-hàm 1077, tương đương MN86)"
   - slug: "sa1042-kinh-be-la-ma"

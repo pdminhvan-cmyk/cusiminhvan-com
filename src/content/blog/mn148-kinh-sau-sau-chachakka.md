@@ -286,6 +286,7 @@ Bài kinh khép lại với một chi tiết hiếm thấy: ngay trong khi pháp
 ## Đối chiếu các tạng
 
 Theo SuttaCentral, MN148 có bản tương đương trong Hán tạng thuộc **Tạp A-hàm** — [SA304 - Kinh Lục Lục](/blog/sa304-kinh-luc-luc/) (<span class="deva" lang="pi-Deva">संयुक्त-आगम</span> *Saṃyukta-āgama*, kinh "Sáu Sáu", <span class="han">六六法</span>). Bản Hán này **cô đọng** hơn bản Pāḷi: nó dựng đủ sáu nhóm sáu và chốt tính vô ngã (qua lập luận "cái gì sanh diệt thì chẳng phải tự ngã", nhấn vào thọ), rồi dừng — **không** có phần hai con đường tập khởi / đoạn diệt thân kiến, ba tùy miên và đoạn sáu mươi Tỷ-kheo đắc quả của MN148. Chi tiết đối chiếu từng điểm xem [bài SA304](/blog/sa304-kinh-luc-luc/#đối-chiếu-các-tạng). Trong khung giáo lý Nikāya, nội dung "sáu sáu" cũng trùng với các kinh về sáu xứ trong [Tương Ưng Bộ](/tra-cuu/sau-xuc-xu/) (Saḷāyatanasaṁyutta) — phần này **chưa đối chiếu** từng đoạn.
+- **Milinda Vấn Đạo:** [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/): không có “người hiểu biết” đứng sau sáu căn; nhãn thức sanh do mắt và sắc (liên hệ theo đề tài).
 
 ## Tra cứu trong bài
 

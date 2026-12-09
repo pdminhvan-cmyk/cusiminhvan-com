@@ -386,6 +386,7 @@ Những chỗ người viết **chưa đối chiếu** được bản Hán: xin 
 Bài kinh có bản **Hán tạng** tương đương là **[MA201 - Kinh Trà-đế](/blog/ma201-kinh-tra-de-tra-de-kinh/)** (<span class="han">嗏帝經</span>, Trung A-hàm 201, HT. Thích Tuệ Sỹ dịch), kể cùng câu chuyện tỳ-kheo Sāti (Trà-đế, con người đánh cá) và cùng chủ đề thức do duyên. Khác biệt đáng kể: bản Hán **lược gần hết lộ trình tu** (không kê danh sách giới, năm triền cái, bốn thiền) mà bản Pāḷi khai triển rất dài; dùng khung **"chân thể"** ba đề mục (thay cho khung "cái đã sanh" năm vòng); **thêm một loạt câu tự kiểm** (giết cha mẹ, lễ cát tường, trì chú, thọ tám hữu…); ví dụ ngọn lửa ít nhiên liệu hơn; và kết bằng chi tiết đất **ba lần chấn động**. Đối chiếu từng chi tiết xem ở bài MA201.
 
 Theo dữ liệu đối chiếu của SuttaCentral, MN38 còn có các đoạn song hành rải rác trong Tương ưng/Tăng chi (các công thức duyên khởi, bốn món ăn), nhưng không phải một bài kinh tương đương trọn vẹn; bài này **chưa đối chiếu** các đoạn ấy.
+- **Milinda Vấn Đạo:** [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/): người tái sanh “không phải người ấy, cũng không phải người khác”, ví dụ ngọn đèn suốt đêm (liên hệ theo đề tài).
 
 ## Tra cứu trong bài
 

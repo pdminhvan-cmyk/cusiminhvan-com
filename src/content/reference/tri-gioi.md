@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tri-gioi-hero-v1.webp"
 group: dai-thua
 summary: "Giữ giới trọn vẹn như giữ mạng sống; ba-la-mật thứ hai."
-posts: []
+posts:
+  - slug: "mil3-1b-dai-pham-tuong-trang-cua-gioi-va-nam-quyen"
+    title: "Mil 3.1b - Đại Phẩm: Tướng Trạng của Giới và Năm Quyền (Milinda Vấn Đạo, Mil 3.1.9-3.1.16)"
 related: []
 updated: 2026-11-27
 pali: "sīla"

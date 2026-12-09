@@ -178,6 +178,7 @@ Phần **giáo lý cốt lõi** — chuỗi từ căn–cảnh–thức qua xúc
 | Phần kết | đặt tên "Mật hoàn", Ānanda hoan hỷ tín thọ | thêm lời khuyến **tụng đọc** "Mật hoàn dụ" vì "có pháp, có nghĩa… đưa đến Niết-bàn" |
 
 Hai điểm đáng chú ý trong bản Hán: ở các mắt xích sau "tư" (<span class="han">思</span> — tương đương *vitakka*/suy tầm của bản Pāḷi), chuỗi tâm bản Hán dùng thuật ngữ khác và dài hơn một bước — chèn thêm "niệm" (<span class="han">念</span>) trước "phân biệt" (<span class="han">分別</span>, tương đương <span class="deva" lang="pi-Deva">पपञ्च</span> *papañca*/hý luận), thành năm bước thay vì bốn; và đoạn kết MA115 có thêm lời Thế Tôn khuyên chúng Tỷ-kheo thọ trì, tụng đọc pháp môn này — chi tiết không có trong chánh văn MN18.
+- **Milinda Vấn Đạo:** [Mil 3.3a - Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian](/blog/mil3-3a-pham-so-huu-tu-khoi-dau-cua-thoi-gian/): Nāgasena dẫn công thức mắt, sắc, nhãn thức, ba hòa hợp là xúc để giải vòng luân hồi không điểm đầu (dẫn kinh).
 
 ## Tra cứu trong bài
 

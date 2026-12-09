@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-danh-sac-hero-v1.webp"
 group: than-tam
 summary: "Chi thứ tư của mười hai nhân duyên: danh là thọ, tưởng, tư, xúc, tác ý; sắc là bốn đại và sắc do bốn đại tạo ra."
-posts: []
+posts:
+  - slug: "mil3-2-pham-hanh-trinh"
+    title: "Mil 3.2 - Phẩm Hành Trình (Milinda Vấn Đạo, Addhānavagga)"
 related: []
 updated: 2026-11-27
 pali: "nāmarūpa"
