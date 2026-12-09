@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tinh-giac-hero-v1.webp"
 group: tu-tap
 summary: "Biết rõ ràng điều mình đang làm và điều đang xảy ra trong tâm: khi đi, đứng, ngồi, nằm, ăn uống, nói, im lặng; luôn đi đôi với chánh niệm."
-posts: []
+posts:
+  - slug: "mil7-3-pham-bien-ca"
+    title: "Mil 7.3 - Phẩm Biển Cả (Milinda Vấn Đạo, Samuddavagga)"
 related: []
 updated: 2026-11-27
 pali: "sampajañña"

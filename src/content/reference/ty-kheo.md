@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-ty-kheo-hero-v1.webp"
 group: tang-doan
 summary: "Người nam xuất gia đã thọ đại giới (cụ túc giới), sống theo giới luật, nuôi thân bằng khất thực và chuyên tu giới, định, tuệ."
 posts:
+  - slug: "mil7-1-matika-cac-tieu-de-cau-hoi-vi-du"
+    title: "Mil 7.1 - Mātikā: Các Tiêu Đề Câu Hỏi Ví Dụ (Milinda Vấn Đạo, Opammakathāpañha)"
   - slug: "mil6-2-3-cau-hoi-ve-su-that-niem-cua-vi-a-la-han"
     title: "Mil 6.2.3 - Câu Hỏi về Sự Thất Niệm của Vị A-la-hán (Milinda Vấn Đạo, Khīṇāsavasatisammosapañha)"
   - slug: "mil6-1-5b-nam-duc-tinh-cua-giao-phap-qua-nguoi-hoan-tuc"

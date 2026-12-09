@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-dau-da-hero-v1.webp"
 group: tu-tap
 summary: "Các hạnh sống đơn giản và nghiêm khắc tự nguyện như ở rừng, chỉ ăn đồ khất thực, mang y may từ vải bỏ, để giảm ham muốn."
 posts:
+  - slug: "mil7-2-pham-loai-lua"
+    title: "Mil 7.2 - Phẩm Loài Lừa (Milinda Vấn Đạo, Gadrabhavagga)"
   - slug: "mil6-4-2d-muoi-ba-hanh-tu-khuoc-va-cac-truong-lao"
     title: "Mil 6.4.2 (Phần 4) - Mười Ba Hạnh Từ Khước và Các Trưởng Lão (Milinda Vấn Đạo, Dhutaṅgapañha)"
   - slug: "mil6-4-2c-hanh-tu-khuoc-vi-nhu-dat-nuoc-va-bien-ca"

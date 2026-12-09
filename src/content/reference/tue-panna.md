@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tue-panna-hero-v1.webp"
 group: tu-tap
 summary: "Trí biết như thật bốn Thánh đế và sự sanh diệt các pháp; căn và lực chủ đạo trong Ngũ căn, Ngũ lực."
 posts:
+  - slug: "mil7-4-pham-dat"
+    title: "Mil 7.4 - Phẩm Đất (Milinda Vấn Đạo, Pathavīvagga)"
   - slug: "mil6-4-1c-cua-tiem-chau-bau-va-cua-tiem-tong-hop"
     title: "Mil 6.4.1 (Phần 3) - Cửa Tiệm Châu Báu và Cửa Tiệm Tổng Hợp (Milinda Vấn Đạo, Anumānapañha)"
   - slug: "mil6-4-1a-cau-hoi-ve-suy-luan"

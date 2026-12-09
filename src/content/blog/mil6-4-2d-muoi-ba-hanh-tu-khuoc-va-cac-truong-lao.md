@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Mười Ba Hạnh Từ Khước và Các Trưởng Lão (Phần 4)* (<span class="pali">Dhutaṅga&shy;pañha</span>). Nāgasena phân biệt hai hạng người: kẻ tham lợi danh mà giữ hạnh từ khước thì chịu hai lần hình phạt, như kẻ thấp hèn được phong vương rồi bị trừng trị; người xứng đáng thì được tăng trưởng mọi pháp tu. Ngài kể mười ba hạnh từ khước, ví như người nông dân dọn ruộng trước khi gieo, rồi nêu gương trưởng lão Upasena và Sāriputta. Vua tán thán và kết thúc câu hỏi.
 
-> 🔗 **Liên hệ trên site:** Bài trước: [Mil 6.4.2 (Phần 3) - Hạnh Từ Khước Ví Như Đất, Nước và Biển Cả](/blog/mil6-4-2c-hanh-tu-khuoc-vi-nhu-dat-nuoc-va-bien-ca/). Đây là bài cuối của Phẩm Suy Luận.
+> 🔗 **Liên hệ trên site:** Bài trước: [Mil 6.4.2 (Phần 3) - Hạnh Từ Khước Ví Như Đất, Nước và Biển Cả](/blog/mil6-4-2c-hanh-tu-khuoc-vi-nhu-dat-nuoc-va-bien-ca/). Đây là bài cuối của Phẩm Suy Luận; bài kế: [Mil 7.1 - Mātikā: Các Tiêu Đề Câu Hỏi Ví Dụ](/blog/mil7-1-matika-cac-tieu-de-cau-hoi-vi-du/).
 
 ## Mục lục Milinda Vấn Đạo trên site
 

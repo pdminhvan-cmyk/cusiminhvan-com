@@ -5,6 +5,8 @@ group: tang-doan
 aliases: ["Chuyển Luân Vương", "cakkavatti", "Chuyển luân Thánh vương"]
 summary: "Vị vua lý tưởng cai trị bằng Chánh pháp, đủ bảy món báu; một trong hai con đường của bậc có đủ ba mươi hai Đại nhân tướng."
 posts:
+  - slug: "mil7-4-pham-dat"
+    title: "Mil 7.4 - Phẩm Đất (Milinda Vấn Đạo, Pathavīvagga)"
   - slug: "mil6-3-12-cau-hoi-ve-noi-chua-dung-niet-ban"
     title: "Mil 6.3.12 - Câu Hỏi về Nơi Chứa Đựng Niết Bàn (Milinda Vấn Đạo, Nibbānasannihitapañha)"
   - slug: "mil6-3-2-cau-hoi-ve-viec-hanh-kho-hanh"

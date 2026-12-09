@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-ho-tri-cac-can-hero-v1.webp"
 group: tu-tap
 summary: "Giữ gìn sáu căn mắt, tai, mũi, lưỡi, thân, ý khi tiếp xúc cảnh, không để tham ái, ưu bi và các pháp bất thiện theo đó khởi lên."
-posts: []
+posts:
+  - slug: "mil7-2-pham-loai-lua"
+    title: "Mil 7.2 - Phẩm Loài Lừa (Milinda Vấn Đạo, Gadrabhavagga)"
 related: []
 updated: 2026-11-27
 pali: "indriyasaṃvara"

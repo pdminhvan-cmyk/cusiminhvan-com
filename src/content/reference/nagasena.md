@@ -4,6 +4,14 @@ type: nhan-vat
 aliases: ["Nāgasena", "Nagasena", "Na-tiên", "Na Tiên"]
 summary: "Vị A-la-hán trả lời các câu hỏi của vua Milinda trong Milinda Vấn Đạo. Theo phần Ngoại Thuyết, ngài là con Bà-la-môn Sonuttara ở làng Kajaṅgalā, xuất gia với trưởng lão Rohaṇa, học Tam Tạng với Dhammarakkhita và chứng A-la-hán cùng các Tuệ Phân Tích."
 posts:
+  - slug: "mil7-4-pham-dat"
+    title: "Mil 7.4 - Phẩm Đất (Milinda Vấn Đạo, Pathavīvagga)"
+  - slug: "mil7-3-pham-bien-ca"
+    title: "Mil 7.3 - Phẩm Biển Cả (Milinda Vấn Đạo, Samuddavagga)"
+  - slug: "mil7-2-pham-loai-lua"
+    title: "Mil 7.2 - Phẩm Loài Lừa (Milinda Vấn Đạo, Gadrabhavagga)"
+  - slug: "mil7-1-matika-cac-tieu-de-cau-hoi-vi-du"
+    title: "Mil 7.1 - Mātikā: Các Tiêu Đề Câu Hỏi Ví Dụ (Milinda Vấn Đạo, Opammakathāpañha)"
   - slug: "mil6-4-2d-muoi-ba-hanh-tu-khuoc-va-cac-truong-lao"
     title: "Mil 6.4.2 (Phần 4) - Mười Ba Hạnh Từ Khước và Các Trưởng Lão (Milinda Vấn Đạo, Dhutaṅgapañha)"
   - slug: "mil6-4-2c-hanh-tu-khuoc-vi-nhu-dat-nuoc-va-bien-ca"

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tinh-tan-hero-v1.webp"
 group: tu-tap
 summary: "Sức nỗ lực bền bỉ đoạn ác, làm thiện; có mặt trong năm nhóm của 37 phẩm trợ đạo, cần giữ ở mức quân bình."
 posts:
+  - slug: "mil7-2-pham-loai-lua"
+    title: "Mil 7.2 - Phẩm Loài Lừa (Milinda Vấn Đạo, Gadrabhavagga)"
   - slug: "mil6-1-4-cau-hoi-ve-su-sai-trai-trong-duong-loi-thuc-hanh"
     title: "Mil 6.1.4 - Câu Hỏi về Sự Sai Trái trong Đường Lối Thực Hành (Milinda Vấn Đạo, Paṭipadādosapañha)"
   - slug: "mil5-1-7-cau-hoi-ve-su-bien-mat-cua-chanh-phap"
