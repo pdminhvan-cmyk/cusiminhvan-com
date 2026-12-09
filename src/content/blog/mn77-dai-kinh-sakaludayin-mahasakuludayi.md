@@ -248,6 +248,7 @@ Năm pháp thật mà Ngài nêu dựng theo trục quen thuộc **giới – đ
 - **Chú giải:** Papañcasūdanī (<span class="deva" lang="pi-Deva">महासकुलुदायिसुत्तवण्णना</span> *Mahāsakuludāyisuttavaṇṇanā*), bản Việt *Chú Giải Trung Bộ Kinh* — dùng cho phần Bối cảnh và Giải thích ở trên.
 - **English:** *The Longer Discourse with Sakuludāyī* (Bhikkhu Sujato).
 - **Phân Tích Đạo:** [Pts 3.2 - Giảng Về Thần Thông](/blog/pts3-2-giang-ve-than-thong/): Phân Tích Đạo giải thần thông, dùng các ví dụ cỏ muñja, gươm rút khỏi vỏ, rắn tuốt da như kinh này (SuttaCentral ghi có nhắc kinh này).
+- **Milinda Vấn Đạo:** [Mil 5.5.2 - Câu Hỏi về Việc Hạn Chế Bao Tử](/blog/mil5-5-2-cau-hoi-ve-viec-han-che-bao-tu/): lời "có khi Ta thọ thực với bình bát đầy ngang miệng" được Nāgasena giải là lời Phật nói về chính Ngài (dẫn kinh).
 
 ## Tra cứu trong bài
 

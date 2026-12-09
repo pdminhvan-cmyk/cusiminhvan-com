@@ -4,6 +4,8 @@ type: thuat-ngu
 group: qua-vi
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "mil5-4-9-cau-hoi-ve-su-khong-so-hai-cua-bac-lau-tan"
+    title: "Mil 5.4.9 - Câu Hỏi về Sự Không Sợ Hãi của Bậc Lậu Tận (Milinda Vấn Đạo, Arahantaabhāyanapañha)"
   - slug: "mil5-4-1-cau-hoi-ve-than-thong-va-qua-cua-nghiep"
     title: "Mil 5.4.1 - Câu Hỏi về Thần Thông và Quả Thành Tựu của Nghiệp (Milinda Vấn Đạo, Iddhikammavipākapañha)"
   - slug: "mil5-3-9-cau-hoi-ve-sa-mon-hang-nhat"

@@ -4,6 +4,8 @@ type: dia-danh
 aliases: ["Catuma", "Cātumā", "rừng Kha-lưu-lạc", "āmalakīvana", "Myrobalan"]
 summary: "Thị trấn của người Thích-ca, nơi có rừng cây Kha-lưu-lạc (āmalakīvana); bối cảnh của Kinh Cātumā (MN67)."
 posts:
+  - slug: "mil5-4-10-cau-hoi-ve-ban-the-toan-tri-cua-nhu-lai"
+    title: "Mil 5.4.10 - Câu Hỏi về Bản Thể Toàn Tri của Đức Như Lai (Milinda Vấn Đạo, Buddhasabbaññubhāvapañha)"
   - slug: "mil5-3-12-cau-hoi-ve-viec-giai-tan-cac-ty-khuu"
     title: "Mil 5.3.12 - Câu Hỏi về Việc Đã Giải Tán Các Vị Tỳ Khưu (Milinda Vấn Đạo, Bhikkhupaṇāmitapañha)"
   - slug: "mn67-kinh-catuma-catuma"

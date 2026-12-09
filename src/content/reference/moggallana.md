@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Mục-kiền-liên", "Moggallāna", "Đại Mục-kiền-liên", "Mahāmoggallāna"]
 summary: "Một trong hai vị đệ tử tối thắng của Đức Phật, bậc thần thông đệ nhất; cùng Tôn giả Sāriputta là 'cặp đệ tử' thượng thủ. Người thuyết Kinh Tư Lượng (MN15)."
 posts:
+  - slug: "mil5-4-10-cau-hoi-ve-ban-the-toan-tri-cua-nhu-lai"
+    title: "Mil 5.4.10 - Câu Hỏi về Bản Thể Toàn Tri của Đức Như Lai (Milinda Vấn Đạo, Buddhasabbaññubhāvapañha)"
   - slug: "mil5-4-1-cau-hoi-ve-than-thong-va-qua-cua-nghiep"
     title: "Mil 5.4.1 - Câu Hỏi về Thần Thông và Quả Thành Tựu của Nghiệp (Milinda Vấn Đạo, Iddhikammavipākapañha)"
   - slug: "mil5-3-12-cau-hoi-ve-viec-giai-tan-cac-ty-khuu"

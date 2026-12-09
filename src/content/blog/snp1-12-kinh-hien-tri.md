@@ -78,6 +78,10 @@ Phẩm Rắn mở bằng hình ảnh con rắn bỏ lớp da cũ ở [Kinh Rắn
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 5.5.1 - Câu Hỏi về Sự Thân Thiết](/blog/mil5-5-1-cau-hoi-ve-su-than-thiet/): câu kệ "sợ hãi sanh từ thân thiết" được đặt cạnh lời khuyên xây trú xá đẹp (dẫn kệ).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Xuất gia](/tra-cuu/xuat-gia/) · [Thiểu dục tri túc](/tra-cuu/thieu-duc-tri-tuc/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Niết Bàn](/tra-cuu/niet-ban/)

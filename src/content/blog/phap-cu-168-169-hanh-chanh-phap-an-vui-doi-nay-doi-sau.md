@@ -60,6 +60,7 @@ Tích truyện làm cho lời kệ thành một "phép thử" rất cụ thể. 
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 21 **Thế Tục** <span class="han">世俗品</span>, câu <span class="han">順行正道，勿隨邪業，行住臥安，世世無患</span> (T 0566a24, SuttaCentral xếp là Verse 347). Bản Hán sắp xếp và cô đọng khác bản Pāḷi, nên một câu Hán đối ứng theo nghĩa chứ không khớp từng dòng.
 - **English:** *Dhammapada* 169, bản dịch Bhikkhu Sujato: *"Live by principle, with good conduct, don't conduct yourself badly. For one of good conduct sleeps at ease, in this world and the next."*
+- **Milinda Vấn Đạo:** [Mil 5.5.2 - Câu Hỏi về Việc Hạn Chế Bao Tử](/blog/mil5-5-2-cau-hoi-ve-viec-han-che-bao-tu/): câu kệ "chớ xao lãng khi đứng khất thực, nên hạn chế ở bao tử" được đặt cạnh lời Phật nói với Udāyi (dẫn kệ).
 
 ## Tra cứu trong bài
 

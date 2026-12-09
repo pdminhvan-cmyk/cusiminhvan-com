@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-bo-thi-hero-v1.webp"
 group: dai-thua
 summary: "Cho ra vật chất, sự không sợ hãi hay pháp; ba-la-mật thứ nhất, cho mà không giữ lại."
 posts:
+  - slug: "mil5-5-1-cau-hoi-ve-su-than-thiet"
+    title: "Mil 5.5.1 - Câu Hỏi về Sự Thân Thiết (Milinda Vấn Đạo, Santhavapañha)"
   - slug: "mil5-4-7-cau-hoi-ve-su-bang-nhau-cua-thien-va-bat-thien"
     title: "Mil 5.4.7 - Câu Hỏi về Sự Bằng Nhau của Thiện và Bất Thiện (Milinda Vấn Đạo, Kusalākusalasamavisamapañha)"
   - slug: "mil5-3-6-cau-hoi-ve-qua-bau-lon-cua-mon-thi-thuc"

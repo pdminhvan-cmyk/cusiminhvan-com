@@ -222,6 +222,7 @@ Các dữ kiện trong bài (việc Thế Tôn đuổi chúng, vai trò hai vị
 
 - **Phật Tự Thuyết:** [Ud 3.3 - Kinh Yasoja](/blog/ud3-3-kinh-yasoja/): Đức Phật cũng đuổi năm trăm Tỳ-kheo mới đến vì ồn ào, sau đó họ tinh cần chứng ba minh (Pāli: https://suttacentral.net/ud3.3).
 - **Milinda Vấn Đạo:** [Mil 5.3.12 - Câu Hỏi về Việc Đã Giải Tán Các Vị Tỳ Khưu](/blog/mil5-3-12-cau-hoi-ve-viec-giai-tan-cac-ty-khuu/): Phật không giận mà vẫn giải tán đồ chúng của Sāriputta và Moggallāna, như biển đẩy xác chết ra (cùng sự kiện).
+- **Milinda Vấn Đạo:** [Mil 5.4.10 - Câu Hỏi về Bản Thể Toàn Tri của Đức Như Lai](/blog/mil5-4-10-cau-hoi-ve-ban-the-toan-tri-cua-nhu-lai/): Phật toàn tri mà vẫn hoan hỷ trước ví dụ hạt giống và con bê của các vị Sakya và Phạm Thiên Sahampati (cùng sự kiện).
 
 ## Tra cứu trong bài
 

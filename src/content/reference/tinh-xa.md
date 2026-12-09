@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tinh-xa-hero-v1.webp"
 group: tang-doan
 summary: "Chỗ ở và tu tập của chư Tăng (Pali vihāra), như Kỳ-viên ở Xá-vệ, Trúc Lâm ở Vương Xá; bản Minh Châu thường dịch là tịnh xá."
-posts: []
+posts:
+  - slug: "mil5-5-1-cau-hoi-ve-su-than-thiet"
+    title: "Mil 5.5.1 - Câu Hỏi về Sự Thân Thiết (Milinda Vấn Đạo, Santhavapañha)"
 related: []
 updated: 2026-11-27
 pali: "vihāra"

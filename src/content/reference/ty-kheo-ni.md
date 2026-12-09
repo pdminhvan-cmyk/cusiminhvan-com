@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-ty-kheo-ni-hero-v1.webp"
 group: tang-doan
 summary: "Người nữ xuất gia đã thọ đại giới, thành viên của Ni chúng; Ni chúng đầu tiên bắt đầu từ bà Mahāpajāpatī Gotamī."
-posts: []
+posts:
+  - slug: "mil5-5-1-cau-hoi-ve-su-than-thiet"
+    title: "Mil 5.5.1 - Câu Hỏi về Sự Thân Thiết (Milinda Vấn Đạo, Santhavapañha)"
 related: []
 updated: 2026-11-27
 pali: "bhikkhunī"

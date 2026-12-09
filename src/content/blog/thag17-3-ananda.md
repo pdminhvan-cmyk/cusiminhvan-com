@@ -128,6 +128,10 @@ Bài kệ của vị thị giả nhân hậu nhất có cả tình người: n�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Milinda Vấn Đạo:** [Mil 5.4.9 - Câu Hỏi về Sự Không Sợ Hãi của Bậc Lậu Tận](/blog/mil5-4-9-cau-hoi-ve-su-khong-so-hai-cua-bac-lau-tan/): năm trăm vị A-la-hán tránh ra khi voi Dhanapālaka lao đến Phật để đức tính của Ānanda được thể hiện (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Niết-bàn](/tra-cuu/niet-ban/) · [A-la-hán](/tra-cuu/a-la-han/) · [Ānanda](/tra-cuu/ananda/)

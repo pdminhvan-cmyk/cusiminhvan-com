@@ -4,6 +4,10 @@ type: thuat-ngu
 group: tu-tap
 summary: "Ít ham muốn và biết đủ — nếp sống giản dị giúp tâm an, giảm khổ."
 posts:
+  - slug: "mil5-5-2-cau-hoi-ve-viec-han-che-bao-tu"
+    title: "Mil 5.5.2 - Câu Hỏi về Việc Hạn Chế Bao Tử (Milinda Vấn Đạo, Udarasaṁyatapañha)"
+  - slug: "mil5-5-1-cau-hoi-ve-su-than-thiet"
+    title: "Mil 5.5.1 - Câu Hỏi về Sự Thân Thiết (Milinda Vấn Đạo, Santhavapañha)"
   - slug: "mil5-3-9-cau-hoi-ve-sa-mon-hang-nhat"
     title: "Mil 5.3.9 - Câu Hỏi về Vị Sa-môn Cao Quý Hạng Nhất (Milinda Vấn Đạo, Aggaggasamaṇapañha)"
   - slug: "phap-hoa-28-pham-pho-hien-khuyen-phat-t262"

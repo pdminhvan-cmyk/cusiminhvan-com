@@ -4,6 +4,8 @@ type: "nhan-vat"
 aliases: ["Sakuludāyin", "Sakuludayi", "Udāyi"]
 summary: "Một du sĩ (paribbājaka) thời danh ở Khổng Tước Lâm, Rājagaha; người đối thoại với Đức Phật trong MN77 — Đại kinh Sakuludāyin. Đức Phật gọi tắt ông là Udāyi."
 posts:
+  - slug: "mil5-5-2-cau-hoi-ve-viec-han-che-bao-tu"
+    title: "Mil 5.5.2 - Câu Hỏi về Việc Hạn Chế Bao Tử (Milinda Vấn Đạo, Udarasaṁyatapañha)"
   - slug: "ma207-kinh-tien-mao-tien-mao-kinh"
     title: "MA207 — Kinh Tiễn Mao"
   - slug: "mn77-dai-kinh-sakaludayin-mahasakuludayi"
