@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-giai-thoat-hero-v1.webp"
 group: qua-vi
 summary: "Sự thoát khỏi mọi trói buộc của tham, sân, si và vô minh; kinh chia làm tâm giải thoát (nhờ chỉ, ly tham) và tuệ giải thoát (nhờ quán, đoạn vô minh)."
 posts:
+  - slug: "nidd2-13-dien-giai-cau-hoi-cua-todeyya"
+    title: "Nidd 2.13 - Diễn Giải Câu Hỏi của Todeyya (Tiểu Diễn Giải)"
   - slug: "mil6-4-1c-cua-tiem-chau-bau-va-cua-tiem-tong-hop"
     title: "Mil 6.4.1 (Phần 3) - Cửa Tiệm Châu Báu và Cửa Tiệm Tổng Hợp (Milinda Vấn Đạo, Anumānapañha)"
   - slug: "mil6-1-5a-cau-hoi-ve-viec-tro-lai-doi-song-tai-gia"

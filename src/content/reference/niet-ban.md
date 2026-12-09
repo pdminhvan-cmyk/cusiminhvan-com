@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-niet-ban-hero-v2.webp"
 group: nen-tang
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
+  - slug: "nidd2-14-dien-giai-cau-hoi-cua-kappa"
+    title: "Nidd 2.14 - Diễn Giải Câu Hỏi của Kappa (Tiểu Diễn Giải)"
   - slug: "nidd2-9-dien-giai-cau-hoi-cua-dhotaka"
     title: "Nidd 2.9 - Diễn Giải Câu Hỏi của Dhotaka (Tiểu Diễn Giải)"
   - slug: "nidd2-12-dien-giai-cau-hoi-cua-hemaka"

@@ -65,6 +65,10 @@ Người hỏi muốn biết giải thoát trông ra sao, như thể nó là m�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Tiểu Diễn Giải:** [Nidd 2.13 - Diễn Giải Câu Hỏi của Todeyya](/blog/nidd2-13-dien-giai-cau-hoi-cua-todeyya/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Cūḷaniddesa, cnd13).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Giải thoát](/tra-cuu/giai-thoat/) · [Nghi](/tra-cuu/nghi/) · [Tuệ (paññā)](/tra-cuu/tue-panna/)

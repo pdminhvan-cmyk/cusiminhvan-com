@@ -5,6 +5,8 @@ group: phien-nao
 aliases: ["lậu hoặc", "āsava", "lậu", "ô nhiễm ngấm ngầm"]
 summary: "Những phiền não 'chảy rỉ' ngấm ngầm trong tâm, ủ lâu như men rượu; kinh thường nêu ba loại: dục lậu, hữu lậu, vô minh lậu (gộp thêm tà kiến lậu thành bốn)."
 posts:
+  - slug: "nidd2-15-dien-giai-cau-hoi-cua-jatukanni"
+    title: "Nidd 2.15 - Diễn Giải Câu Hỏi của Jatukaṇṇī (Tiểu Diễn Giải)"
   - slug: "mil6-3-2-cau-hoi-ve-viec-hanh-kho-hanh"
     title: "Mil 6.3.2 - Câu Hỏi về Việc Hành Khổ Hạnh (Milinda Vấn Đạo, Dukkarakārikapañha)"
   - slug: "mil6-2-1-cau-hoi-ve-phap-khong-chuong-ngai"

@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-lao-tu-hero-v1.webp"
 group: nen-tang
 summary: "Chi thứ mười hai của mười hai nhân duyên: già yếu và chết, các uẩn hư hoại; sanh duyên già chết, sầu, bi, khổ, ưu, não."
-posts: []
+posts:
+  - slug: "nidd2-14-dien-giai-cau-hoi-cua-kappa"
+    title: "Nidd 2.14 - Diễn Giải Câu Hỏi của Kappa (Tiểu Diễn Giải)"
 related: []
 updated: 2026-11-27
 pali: "jarāmaraṇa"

@@ -70,6 +70,10 @@ Lời dạy chia thời gian làm ba và đặt cho mỗi phần một việc: q
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Tiểu Diễn Giải:** [Nidd 2.15 - Diễn Giải Câu Hỏi của Jatukaṇṇī](/blog/nidd2-15-dien-giai-cau-hoi-cua-jatukanni/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Cūḷaniddesa, cnd15).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Xuất ly](/tra-cuu/xuat-ly/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Danh sắc](/tra-cuu/danh-sac/)

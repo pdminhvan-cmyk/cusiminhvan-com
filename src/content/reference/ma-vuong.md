@@ -4,6 +4,10 @@ type: nhan-vat
 aliases: ["Māra", "Ma vương", "Ác Ma", "Thiên ma"]
 summary: "Nhân cách hoá của cái chết, dục vọng và trở ngại trên đường giải thoát; thường được kể cùng 'thế giới chư Thiên, Māra và Phạm thiên'."
 posts:
+  - slug: "nidd2-16-dien-giai-cau-hoi-cua-bhadravudha"
+    title: "Nidd 2.16 - Diễn Giải Câu Hỏi của Bhadrāvudha (Tiểu Diễn Giải)"
+  - slug: "nidd2-14-dien-giai-cau-hoi-cua-kappa"
+    title: "Nidd 2.14 - Diễn Giải Câu Hỏi của Kappa (Tiểu Diễn Giải)"
   - slug: "mil6-3-2-cau-hoi-ve-viec-hanh-kho-hanh"
     title: "Mil 6.3.2 - Câu Hỏi về Việc Hành Khổ Hạnh (Milinda Vấn Đạo, Dukkarakārikapañha)"
   - slug: "mil6-1-4-cau-hoi-ve-su-sai-trai-trong-duong-loi-thuc-hanh"

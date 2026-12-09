@@ -67,6 +67,10 @@ Người đứng giữa dòng lũ muốn một chỗ đất vững. Đức Phậ
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Tiểu Diễn Giải:** [Nidd 2.14 - Diễn Giải Câu Hỏi của Kappa](/blog/nidd2-14-dien-giai-cau-hoi-cua-kappa/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Cūḷaniddesa, cnd14).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Niết-bàn](/tra-cuu/niet-ban/) · [Ma Vương](/tra-cuu/ma-vuong/) · [Thủ (upādāna)](/tra-cuu/thu-upadana/)

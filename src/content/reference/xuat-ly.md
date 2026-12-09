@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-xuat-ly-hero-v1.webp"
 group: tu-tap
 summary: "Rời khỏi các dục, xem đời sống như nhà giam mà tìm lối ra; ba-la-mật thứ ba."
-posts: []
+posts:
+  - slug: "nidd2-15-dien-giai-cau-hoi-cua-jatukanni"
+    title: "Nidd 2.15 - Diễn Giải Câu Hỏi của Jatukaṇṇī (Tiểu Diễn Giải)"
 related: []
 updated: 2026-11-27
 pali: "nekkhamma"
