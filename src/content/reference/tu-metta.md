@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tu-metta-hero-v1.webp"
 group: tu-tap
 summary: "Tâm vô lượng thứ nhất: mong chúng sanh an vui, trải khắp các phương không hận không sân; đối trị sân."
 posts:
+  - slug: "mil7-5-pham-moi"
+    title: "Mil 7.5 - Phẩm Mối (Milinda Vấn Đạo, Upacikāvagga)"
   - slug: "mil7-2-pham-loai-lua"
     title: "Mil 7.2 - Phẩm Loài Lừa (Milinda Vấn Đạo, Gadrabhavagga)"
   - slug: "mil5-4-6-cau-hoi-ve-loi-ich-cua-tam-tu"

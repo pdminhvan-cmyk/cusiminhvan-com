@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-luc-thong-hero-v1.webp"
 group: qua-vi
 summary: "Sáu thắng trí: thần túc, thiên nhĩ, tha tâm, túc mạng, thiên nhãn và lậu tận; thông thứ sáu, lậu tận, là giải thoát."
 posts:
+  - slug: "mil7-7-pham-nhen"
+    title: "Mil 7.7 - Phẩm Nhện (Milinda Vấn Đạo, Panthamakkaṭakavagga)"
   - slug: "mil6-4-1d-cu-dan-thanh-pho-giao-phap"
     title: "Mil 6.4.1 (Phần 4) - Cư Dân Thành Phố Giáo Pháp (Milinda Vấn Đạo, Anumānapañha)"
   - slug: "mil6-2-3-cau-hoi-ve-su-that-niem-cua-vi-a-la-han"

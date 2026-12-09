@@ -4,6 +4,14 @@ type: nhan-vat
 aliases: ["Milinda", "Milindo", "Menandros", "Menander", "Di-lan-đà", "Na-tiên Tỳ-kheo kinh"]
 summary: "Vị vua người Yonaka (Hy Lạp) trị vì thành Sāgala, người hỏi trong Milinda Vấn Đạo (Milindapañha). Thường được giới học thuật đồng nhất với vua Ấn-Hy Lạp Menandros I (khoảng thế kỷ II trước Công nguyên)."
 posts:
+  - slug: "mil7-8-pham-chum-nuoc"
+    title: "Mil 7.8 - Phẩm Chum Nước (Milinda Vấn Đạo, Kumbhavagga)"
+  - slug: "mil7-7-pham-nhen"
+    title: "Mil 7.7 - Phẩm Nhện (Milinda Vấn Đạo, Panthamakkaṭakavagga)"
+  - slug: "mil7-6-pham-su-tu"
+    title: "Mil 7.6 - Phẩm Sư Tử (Milinda Vấn Đạo, Sīhavagga)"
+  - slug: "mil7-5-pham-moi"
+    title: "Mil 7.5 - Phẩm Mối (Milinda Vấn Đạo, Upacikāvagga)"
   - slug: "mil7-4-pham-dat"
     title: "Mil 7.4 - Phẩm Đất (Milinda Vấn Đạo, Pathavīvagga)"
   - slug: "mil7-3-pham-bien-ca"

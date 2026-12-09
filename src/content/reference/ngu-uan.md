@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-ngu-uan-hero-v2.webp"
 group: than-tam
 summary: "Năm nhóm làm nên một con người: sắc, thọ, tưởng, hành, thức. Khi bị chấp thủ thì gọi là năm thủ uẩn, và đó là khổ."
 posts:
+  - slug: "mil7-5-pham-moi"
+    title: "Mil 7.5 - Phẩm Mối (Milinda Vấn Đạo, Upacikāvagga)"
   - slug: "mil5-2-2-cau-hoi-ve-cau-hoi-nen-duoc-dinh-chi"
     title: "Mil 5.2.2 - Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ (Milinda Vấn Đạo, Abyākaraṇīyapañha)"
   - slug: "mil3-1a-dai-pham-co-xe-va-ten-goi"

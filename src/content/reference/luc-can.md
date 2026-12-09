@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-luc-can-hero-v1.webp"
 group: than-tam
 summary: "Sáu cửa nhận biết của thân tâm: mắt, tai, mũi, lưỡi, thân, ý. Kinh gọi là sáu nội xứ; gặp sáu trần thì thức khởi lên."
-posts: []
+posts:
+  - slug: "mil7-7-pham-nhen"
+    title: "Mil 7.7 - Phẩm Nhện (Milinda Vấn Đạo, Panthamakkaṭakavagga)"
 related: []
 updated: 2026-11-27
 pali: "ajjhattikāyatana"

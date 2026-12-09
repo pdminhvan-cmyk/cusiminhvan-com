@@ -4,6 +4,8 @@ type: thuat-ngu
 group: qua-vi
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "mil7-8-pham-chum-nuoc"
+    title: "Mil 7.8 - Phẩm Chum Nước (Milinda Vấn Đạo, Kumbhavagga)"
   - slug: "mil7-4-pham-dat"
     title: "Mil 7.4 - Phẩm Đất (Milinda Vấn Đạo, Pathavīvagga)"
   - slug: "mil7-1-matika-cac-tieu-de-cau-hoi-vi-du"

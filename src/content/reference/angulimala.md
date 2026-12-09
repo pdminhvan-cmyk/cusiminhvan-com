@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Angulimala", "Ahiṃsaka", "Ahimsaka", "Vô Hại", "Gagga Mantāṇiputta", "Ương-quật-ma-la"]
 summary: "Tướng cướp khét tiếng xứ Kosala đeo vòng kết bằng ngón tay người; được Đức Phật nhiếp phục trên đường, xuất gia và chứng A-la-hán ngay trong đời ấy (MN86)."
 posts:
+  - slug: "mil7-7-pham-nhen"
+    title: "Mil 7.7 - Phẩm Nhện (Milinda Vấn Đạo, Panthamakkaṭakavagga)"
   - slug: "sa1077-kinh-giac"
     title: "SA1077 - Kinh Giặc (Tạp A-hàm 1077, tương đương MN86)"
   - slug: "mn86-kinh-angulimala-angulimala"

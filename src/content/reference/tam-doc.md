@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tam-doc-hero-v1.webp"
 group: phien-nao
 summary: "Tham, sân, si: ba căn bản bất thiện mà mọi ác nghiệp từ đó sanh ra; kinh ví như ba loại tầm gởi bám cây. Đoạn tận cả ba là Niết-bàn."
 posts:
+  - slug: "mil7-8-pham-chum-nuoc"
+    title: "Mil 7.8 - Phẩm Chum Nước (Milinda Vấn Đạo, Kumbhavagga)"
   - slug: "mil5-3-8-cau-hoi-ve-bi-thuong-boi-mieng-da"
     title: "Mil 5.3.8 - Câu Hỏi về Việc Bị Thương bởi Miểng Đá ở Bàn Chân (Milinda Vấn Đạo, Pādasakalikāhatapañha)"
   - slug: "mil5-1-9-cau-hoi-ve-khong-con-viec-phai-lam-them"

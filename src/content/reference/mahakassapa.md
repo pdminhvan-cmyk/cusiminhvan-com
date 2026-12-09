@@ -3,6 +3,8 @@ term: "Tôn giả Mahā Kassapa"
 type: nhan-vat
 summary: "Đại đệ tử của Đức Phật, bậc đầu-đà (khổ hạnh) đệ nhất; trong MN32 nêu lý tưởng tự hành và tán thán hạnh đầu-đà."
 posts:
+  - slug: "mil7-5-pham-moi"
+    title: "Mil 7.5 - Phẩm Mối (Milinda Vấn Đạo, Upacikāvagga)"
   - slug: "phap-hoa-06-pham-tho-ky-t262"
     title: "Kinh Pháp Hoa phẩm 6: Phẩm Thọ Ký - Như người đói gặp cỗ vua (T262)"
   - slug: "phap-hoa-05-pham-duoc-thao-du-t262"
