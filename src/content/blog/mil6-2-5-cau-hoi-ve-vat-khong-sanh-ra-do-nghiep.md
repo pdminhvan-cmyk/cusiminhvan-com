@@ -21,7 +21,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Vật Không Sanh Ra do Nghiệp* (<span class="pali">Akammajādi&shy;pañha</span>). Câu hỏi thứ năm Phẩm Không Chướng Ngại: cái gì không sanh do nghiệp, do nhân, do thời tiết? Nagasena: hư không và Niết Bàn. Vua phản đối vì có đường đưa đến Niết Bàn; Nagasena: đi đến núi được nhưng không mang núi về được, Niết Bàn là vô vi, không bị tạo tác; như gió có thật mà không chỉ ra được.
 
-> 🔗 **Liên hệ trên site:** Bài trước: [Mil 6.2.4](/blog/mil6-2-4-cau-hoi-ve-vat-khong-co-o-the-gian/); bài kế: Mil 6.2.6 - Chúng Sanh Sanh Ra do Nghiệp.
+> 🔗 **Liên hệ trên site:** Bài trước: [Mil 6.2.4](/blog/mil6-2-4-cau-hoi-ve-vat-khong-co-o-the-gian/); bài kế: [Mil 6.2.6 - Vật Sanh Ra do Nghiệp](/blog/mil6-2-6-cau-hoi-ve-vat-sanh-ra-do-nghiep/).
 
 ## Mục lục Milinda Vấn Đạo trên site
 

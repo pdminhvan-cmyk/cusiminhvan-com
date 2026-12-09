@@ -64,6 +64,7 @@ Tích truyện là chìa khóa mở hai lớp nghĩa này. Các Tỳ-kheo nghe X
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 15 **La-hán** <span class="han">羅漢品</span>, câu <span class="han">棄欲無着，缺三界障，望意已絕，是謂上人</span> (T 0564b12, SuttaCentral xếp là Verse 263). Bản Hán diễn ý thay vì dịch sát loạt từ nghĩa kép, nhưng vẫn kết ở "bậc thượng nhân".
 - **English:** *Dhammapada* 97, bản dịch Bhikkhu Sujato (SuttaCentral) cũng giữ lớp nghĩa khen: bậc "không cần đến lòng tin (vì tự chứng), biết pháp vô vi, cắt đứt mối nối, phá sạch cơ hội tái sinh, buông bỏ mong cầu — ấy là con người tối thượng" (xem bản gốc tại liên kết dưới).
+- **Milinda Vấn Đạo:** [Mil 6.2.6 - Câu Hỏi về Vật Sanh Ra do Nghiệp](/blog/mil6-2-6-cau-hoi-ve-vat-sanh-ra-do-nghiep/): hư không và Niết Bàn không sanh do nghiệp, do nhân hay do mùa tiết; Niết Bàn chỉ được thấy bằng ý thanh tịnh (cùng chủ đề vô vi).
 
 ## Tra cứu trong bài
 
