@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tam-bao-hero-v1.webp"
 group: tang-doan
 summary: "Ba ngôi báu mà người Phật tử quy y: Đức Phật, Chánh pháp và Tăng đoàn."
 posts:
+  - slug: "tha-ap-pham-32-pham-arakkhadayaka"
+    title: "Tha-ap phẩm 32 - Phẩm Ārakkhadāyaka: hàng rào bảo vệ, lời tùy hỷ của đức Phật Vessabhū, ngợi ca bảo tọa đức Phật Sikhī, ba nguồn ánh sáng (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-18-pham-kumuda"
     title: "Tha-ap phẩm 18 - Phẩm Kumuda: quỷ sứ dâng bông súng trắng, cầu thang lên lâu đài, thầy thuốc chữa bệnh vị Sa-môn (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-12-pham-mahaparivara"

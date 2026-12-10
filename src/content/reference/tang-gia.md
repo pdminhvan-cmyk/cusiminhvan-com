@@ -4,6 +4,8 @@ type: thuat-ngu
 group: tang-doan
 summary: "Đoàn thể đệ tử xuất gia của Đức Phật, ngôi thứ ba trong Tam bảo; bản chất là thanh tịnh và hòa hợp."
 posts:
+  - slug: "tha-ap-pham-31-pham-padumakesara"
+    title: "Tha-ap phẩm 31 - Phẩm Padumakesara: con voi rải nhụy sen, nghe Pháp dưới cội Bồ Đề đức Phật Vipassī, lời khuyên tịnh tín nơi Hội Chúng, dâng tu viện (Thánh Nhân Ký Sự)"
   - slug: "tha-ap8-ky-su-ve-truong-lao-upali"
     title: "Tha-ap 8 - Ký Sự về Trưởng Lão Upāli: từ người thợ cạo đến vị đứng đầu về Luật (Thánh Nhân Ký Sự)"
   - slug: "mil6-4-1c-cua-tiem-chau-bau-va-cua-tiem-tong-hop"
