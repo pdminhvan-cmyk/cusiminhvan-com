@@ -5,6 +5,8 @@ group: phien-nao
 aliases: ["Kiết sử", "Kết sử", "saṁyojana", "mười kiết sử", "năm hạ phần kiết sử", "năm thượng phần kiết sử"]
 summary: "Những dây trói buộc chúng sinh vào vòng luân hồi; kinh điển thường kể mười kiết sử chia hai nhóm — năm hạ phần và năm thượng phần. Bốn quả Thánh được định nghĩa theo số kiết sử đã đoạn."
 posts:
+  - slug: "ja81-90-pham-chung-toi-da-uong"
+    title: "Bổn Sanh Ja 81-90: Phẩm Chúng Tôi Đã Uống (Apāyimhavagga)"
   - slug: "ja51-60-pham-hy-vong"
     title: "Bổn Sanh Ja 51-60: Phẩm Hy Vọng (Āsīsavagga)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-14"

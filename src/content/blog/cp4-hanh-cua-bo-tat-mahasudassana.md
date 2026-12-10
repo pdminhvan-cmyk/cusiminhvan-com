@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Mahāsudassana* (<span class="pali">Mahā&shy;sudassana&shy;cariya</span>). Đức Phật kể khi là chuyển luân vương Mahāsudassana, Ngài cho rao ba lần mỗi ngày, mời ai đói, khát, thiếu áo, thiếu dù dép đến nhận, ở hàng trăm nơi, suốt trọn đời, không mong đền đáp, chỉ để thành tựu quả vị Toàn Giác.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 95 và có nhắc ở Jātaka 545. Site chưa có bài Bổn Sanh (Jātaka) tương ứng. Đời vua Mahāsudassana được kể dài trong [MA68 - Kinh Đại Thiện Kiến Vương](/blog/ma68-kinh-dai-thien-kien-vuong-dai-thien-kien-vuong-kinh/) (tương đương DN17).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 95 và có nhắc ở Jātaka 545. Bài kệ Ja 95 (Bổn sanh Vua Mahāsudassana) có trên site: [Bổn Sanh Ja 91-100, Phẩm Đã Được Thoa Vào](/blog/ja91-100-pham-da-duoc-thoa-vao/). Đời vua Mahāsudassana được kể dài trong [MA68 - Kinh Đại Thiện Kiến Vương](/blog/ma68-kinh-dai-thien-kien-vuong-dai-thien-kien-vuong-kinh/) (tương đương DN17).
 
 ## Mục lục Hạnh Tạng trên site
 

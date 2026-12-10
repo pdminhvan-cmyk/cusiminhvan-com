@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-niet-ban-hero-v2.webp"
 group: nen-tang
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
+  - slug: "ja91-100-pham-da-duoc-thoa-vao"
+    title: "Bổn Sanh Ja 91-100: Phẩm Đã Được Thoa Vào (Littavagga)"
   - slug: "tha-ap-pham-56-pham-yasa"
     title: "Tha-ap phẩm 56 - Phẩm Yasa, phẩm cuối phần Trưởng Lão: lọng vàng của Yasa, trái táo của Gayākassapa, củ sen của Bhaddaji, và hai ký sự Upavāna, Raṭṭhapāla chưa có bản Việt (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-55-pham-bhaddiya"

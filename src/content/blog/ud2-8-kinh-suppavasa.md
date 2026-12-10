@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Suppavāsā* (<span class="pali">Suppavāsāsutta</span>). Đứa trẻ nói với Tôn giả Sāriputta: "Con đã sống bảy năm trong các ghè đầy máu!" Vậy mà người mẹ thưa: "con muốn có bảy người con trai như vậy!" Lời cảm hứng: "Khổ đau, giả dạng lạc".
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** Jātaka 100 (Asātarūpa), Udānavarga 5 (Phạn), bản Hán T210, T212, T213. Trên site chưa có các bản này.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** Jātaka 100 (Asātarūpa), Udānavarga 5 (Phạn), bản Hán T210, T212, T213. Bài kệ Ja 100 (Bổn sanh Hình Thức Không Khoái Lạc) có trên site: [Bổn Sanh Ja 91-100, Phẩm Đã Được Thoa Vào](/blog/ja91-100-pham-da-duoc-thoa-vao/); các bản còn lại chưa có.
 
 ## Mục lục Phật Tự Thuyết trên site
 

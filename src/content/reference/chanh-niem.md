@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-chanh-niem-hero-v1.webp"
 group: tu-tap
 summary: "Chi thứ bảy của Bát Chánh Đạo: sống quán thân, thọ, tâm, pháp với nhiệt tâm, tỉnh giác, điều phục tham ưu ở đời."
 posts:
+  - slug: "ja91-100-pham-da-duoc-thoa-vao"
+    title: "Bổn Sanh Ja 91-100: Phẩm Đã Được Thoa Vào (Littavagga)"
   - slug: "tha-ap12-ky-su-ve-truong-lao-ananda"
     title: "Tha-ap 12 - Ký Sự về Trưởng Lão Ānanda: dâng lọng báu che đức Phật Padumuttara, thọ ký làm thị giả (Thánh Nhân Ký Sự)"
   - slug: "pe5-phan-tich-cach-truyen-dat-phan-1"

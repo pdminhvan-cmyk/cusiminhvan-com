@@ -5,6 +5,8 @@ group: tu-tap
 aliases: ["khổ hạnh", "ép xác", "dukkarakārikā", "苦行"]
 summary: "Lối tu hành hạ thân xác (nhịn ăn, nín thở…) phổ biến ở Ấn Độ thời Đức Phật; Bồ-tát thực hành sáu năm rồi từ bỏ vì không đưa đến giác ngộ."
 posts:
+  - slug: "ja91-100-pham-da-duoc-thoa-vao"
+    title: "Bổn Sanh Ja 91-100: Phẩm Đã Được Thoa Vào (Littavagga)"
   - slug: "tha-ap-pham-39-pham-avantaphala"
     title: "Tha-ap phẩm 39 - Phẩm Avaṇṭaphala: dâng trái cây, Tôn giả Soṇa Koṭivīsa, và Pubbakammapilotika, đức Phật kể những nghiệp cũ còn chín muồi (Thánh Nhân Ký Sự)"
   - slug: "mil6-3-2-cau-hoi-ve-viec-hanh-kho-hanh"

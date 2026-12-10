@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-tam-citta-hero-v1.webp"
 group: than-tam
 summary: "Pháp chân đế thứ nhất của Vi Diệu Pháp: cái biết đối tượng, chia làm 89 hoặc 121 tâm theo bốn cõi."
 posts:
+  - slug: "ja111-120-pham-thien-nga"
+    title: "Bổn Sanh Ja 111-120: Phẩm Thiên Nga (Haṃsavagga)"
+  - slug: "ja101-110-pham-hon-mot-tram-nguoi"
+    title: "Bổn Sanh Ja 101-110: Phẩm Hơn Một Trăm Người (Parosatavagga)"
   - slug: "mil5-3-5-cau-hoi-ve-cay-coi-khong-co-tam-tu"
     title: "Mil 5.3.5 - Câu Hỏi về Bản Thể Không Có Tâm Tư của Cây Cối (Milinda Vấn Đạo, Rukkhaacetanābhāvapañha)"
   - slug: "mil5-1-2-cau-hoi-ve-ban-the-toan-tri"

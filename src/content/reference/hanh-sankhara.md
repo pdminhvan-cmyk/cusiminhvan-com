@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-hanh-sankhara-hero-v1.webp"
 group: than-tam
 summary: "Chi thứ hai của mười hai nhân duyên: thân hành, khẩu hành, ý hành; cũng là uẩn thứ tư trong năm uẩn."
 posts:
+  - slug: "ja91-100-pham-da-duoc-thoa-vao"
+    title: "Bổn Sanh Ja 91-100: Phẩm Đã Được Thoa Vào (Littavagga)"
   - slug: "mil6-3-11-cau-hoi-ve-su-chung-ngo-niet-ban"
     title: "Mil 6.3.11 - Câu Hỏi về Sự Chứng Ngộ Niết Bàn (Milinda Vấn Đạo, Nibbānasacchikaraṇapañha)"
 related: []
