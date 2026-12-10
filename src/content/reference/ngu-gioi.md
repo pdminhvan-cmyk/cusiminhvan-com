@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-ngu-gioi-hero-v1.webp"
 group: tu-tap
 summary: "Năm giới của người cư sĩ: không sát sanh, không lấy của không cho, không tà hạnh, không nói láo, không đắm say rượu; AN 8.39 gọi đó là năm đại bố thí."
 posts:
+  - slug: "ja221-230-pham-y-ca-sa"
+    title: "Bổn Sanh Ja 221-230: Phẩm Y Ca-sa (Kāsāvavagga)"
   - slug: "ja191-200-pham-quan-te-tu-ruhaka"
     title: "Bổn Sanh Ja 191-200: Phẩm Quan Tế Tự Ruhaka (Ruhakavagga)"
   - slug: "ja181-190-pham-khong-the-sanh-bang"

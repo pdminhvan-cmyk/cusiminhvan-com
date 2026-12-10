@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tu-vo-luong-tam-hero-v1.webp"
 group: tu-tap
 summary: "Bốn tâm rộng lớn không hạn lượng: từ, bi, hỷ, xả, trải khắp các phương; còn gọi bốn Phạm trú."
 posts:
+  - slug: "ja201-210-pham-viec-ay-khong-chac-chan"
+    title: "Bổn Sanh Ja 201-210: Phẩm Việc Ấy Không Chắc Chắn (Nataṃdaḷhavagga)"
   - slug: "ja161-170-pham-than-thiet"
     title: "Bổn Sanh Ja 161-170: Phẩm Thân Thiết (Santhavavagga)"
   - slug: "tha-ap2-phat-doc-giac-ky-su"

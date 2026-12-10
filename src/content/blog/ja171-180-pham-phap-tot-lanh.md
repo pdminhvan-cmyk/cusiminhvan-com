@@ -17,13 +17,13 @@ source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên t
 draft: false
 ---
 
-> **Tóm tắt nhanh:** *Phẩm Pháp Tốt Lành, Ja 171-180* (<span class="pali">Kalyāṇadhammavagga</span>). Phẩm thứ ba của Nhóm Hai Kệ Ngôn, mỗi chuyện hai bài kệ. Phẩm mở bằng một người nghe tiếng đời khen "pháp tốt lành" mà quyết xuất gia, rồi qua tiếng rú của chó rừng, ba chuyện về con khỉ, nắm hạt đậu bị vứt bỏ, con rùa luyến bãi bùn, và kết bằng lời khen việc cho vật khó cho.
+> **Tóm tắt nhanh:** *Phẩm Pháp Tốt Lành, Ja 171-180* (<span class="pali">Kalyāṇadhammavagga</span>). Phẩm thứ ba của Nhóm Hai Kệ Ngôn, mỗi chuyện hai bài kệ. Phẩm mở bằng một người nghe tiếng đời khen "pháp tốt lành" mà quyết xuất gia, rồi qua tiếng rú của chó rừng, bốn chuyện có con khỉ, nắm hạt đậu bị vứt bỏ, con rùa luyến bãi bùn, và kết bằng lời khen việc cho vật khó cho.
 
 > 🔗 **Liên hệ trên site:** Ja 180 được SuttaCentral ghi song song với SN 1.32 (chưa có trên site) và với kệ trong Ja 450, Ja 547 (chưa đăng). Phẩm trước: [Ja 161-170, Phẩm Thân Thiết](/blog/ja161-170-pham-than-thiet/). Bài kế: [Ja 181-190 - Phẩm Không Thể Sánh Bằng](/blog/ja181-190-pham-khong-the-sanh-bang/).
 
 ## Mục lục Bổn Sanh trên site
 
-- **Bổn Sanh (<span class="pali">Jātaka</span>):** [Ja 1-10 - Phẩm Không Lỗi Lầm](/blog/ja1-10-pham-khong-loi-lam/) · [Ja 11-20 - Phẩm Giới](/blog/ja11-20-pham-gioi/) · [Ja 21-30 - Phẩm Sơn Dương](/blog/ja21-30-pham-son-duong/) · [Ja 31-40 - Phẩm Tổ Chim Con](/blog/ja31-40-pham-to-chim-con/) · [Ja 41-50 - Phẩm Mong Mỏi Sự Tấn Hóa](/blog/ja41-50-pham-mong-moi-su-tan-hoa/) · [Ja 51-60 - Phẩm Hy Vọng](/blog/ja51-60-pham-hy-vong/) · [Ja 61-70 - Phẩm Người Nữ](/blog/ja61-70-pham-nguoi-nu/) · [Ja 71-80 - Phẩm Cây Varaṇa](/blog/ja71-80-pham-cay-varana/) · [Ja 81-90 - Phẩm Chúng Tôi Đã Uống](/blog/ja81-90-pham-chung-toi-da-uong/) · [Ja 91-100 - Phẩm Đã Được Thoa Vào](/blog/ja91-100-pham-da-duoc-thoa-vao/) · [Ja 101-110 - Phẩm Hơn Một Trăm Người](/blog/ja101-110-pham-hon-mot-tram-nguoi/) · [Ja 111-120 - Phẩm Thiên Nga](/blog/ja111-120-pham-thien-nga/) · [Ja 121-130 - Phẩm Cỏ Ống Kusa](/blog/ja121-130-pham-co-ong-kusa/) · [Ja 131-140 - Phẩm Không Tiếp Nhận](/blog/ja131-140-pham-khong-tiep-nhan/) · [Ja 141-150 - Phẩm Con Tắc Kè](/blog/ja141-150-pham-con-tac-ke/) · [Ja 151-160 - Phẩm Cứng Rắn](/blog/ja151-160-pham-cung-ran/) · [Ja 161-170 - Phẩm Thân Thiết](/blog/ja161-170-pham-than-thiet/) · **Ja 171-180 - Phẩm Pháp Tốt Lành** · [Ja 181-190 - Phẩm Không Thể Sánh Bằng](/blog/ja181-190-pham-khong-the-sanh-bang/) · [Ja 191-200 - Phẩm Quan Tế Tự Ruhaka](/blog/ja191-200-pham-quan-te-tu-ruhaka/) · các bài còn lại (sắp đăng; dự kiến 98 bài).
+- **Bổn Sanh (<span class="pali">Jātaka</span>):** [Ja 1-10 - Phẩm Không Lỗi Lầm](/blog/ja1-10-pham-khong-loi-lam/) · [Ja 11-20 - Phẩm Giới](/blog/ja11-20-pham-gioi/) · [Ja 21-30 - Phẩm Sơn Dương](/blog/ja21-30-pham-son-duong/) · [Ja 31-40 - Phẩm Tổ Chim Con](/blog/ja31-40-pham-to-chim-con/) · [Ja 41-50 - Phẩm Mong Mỏi Sự Tấn Hóa](/blog/ja41-50-pham-mong-moi-su-tan-hoa/) · [Ja 51-60 - Phẩm Hy Vọng](/blog/ja51-60-pham-hy-vong/) · [Ja 61-70 - Phẩm Người Nữ](/blog/ja61-70-pham-nguoi-nu/) · [Ja 71-80 - Phẩm Cây Varaṇa](/blog/ja71-80-pham-cay-varana/) · [Ja 81-90 - Phẩm Chúng Tôi Đã Uống](/blog/ja81-90-pham-chung-toi-da-uong/) · [Ja 91-100 - Phẩm Đã Được Thoa Vào](/blog/ja91-100-pham-da-duoc-thoa-vao/) · [Ja 101-110 - Phẩm Hơn Một Trăm Người](/blog/ja101-110-pham-hon-mot-tram-nguoi/) · [Ja 111-120 - Phẩm Thiên Nga](/blog/ja111-120-pham-thien-nga/) · [Ja 121-130 - Phẩm Cỏ Ống Kusa](/blog/ja121-130-pham-co-ong-kusa/) · [Ja 131-140 - Phẩm Không Tiếp Nhận](/blog/ja131-140-pham-khong-tiep-nhan/) · [Ja 141-150 - Phẩm Con Tắc Kè](/blog/ja141-150-pham-con-tac-ke/) · [Ja 151-160 - Phẩm Cứng Rắn](/blog/ja151-160-pham-cung-ran/) · [Ja 161-170 - Phẩm Thân Thiết](/blog/ja161-170-pham-than-thiet/) · **Ja 171-180 - Phẩm Pháp Tốt Lành** · [Ja 181-190 - Phẩm Không Thể Sánh Bằng](/blog/ja181-190-pham-khong-the-sanh-bang/) · [Ja 191-200 - Phẩm Quan Tế Tự Ruhaka](/blog/ja191-200-pham-quan-te-tu-ruhaka/) · [Ja 201-210 - Phẩm Việc Ấy Không Chắc Chắn](/blog/ja201-210-pham-viec-ay-khong-chac-chan/) · [Ja 211-220 - Phẩm Đám Cỏ Bīraṇa](/blog/ja211-220-pham-dam-co-birana/) · [Ja 221-230 - Phẩm Y Ca-sa](/blog/ja221-230-pham-y-ca-sa/) · [Ja 231-240 - Phẩm Đôi Giày](/blog/ja231-240-pham-doi-giay/) · các bài còn lại (sắp đăng; dự kiến 98 bài).
 
 Tên các bổn sanh và tên phẩm theo bản Việt của Tỳ khưu Indacanda; số thứ tự Ja 1-547 theo SuttaCentral. Trên site, Nhóm Một đến Nhóm Bốn Kệ Ngôn mỗi phẩm (10 chuyện) là một bài; các nhóm dài hơn chia nhỏ dần, các chuyện lớn cuối tập (như Mahājanaka, Vessantara) mỗi chuyện một bài.
 
@@ -70,7 +70,7 @@ Tiếng rú vang khắp núi Daddara không phải của sư tử mà của con 
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja173/pli/ms" target="_blank" rel="noopener">ja173:1.1-2.4</a></span>
 </div></div>
 
-Kẻ đội lốt người tu khổ hạnh xin vào trú, người cha nhận ra: khuôn mặt ấy không phải của Bà-la-môn có giới hạnh. Vẻ ngoài tu hành không che được bản chất.
+Người con xin cho "người tu khổ hạnh" nương ở gốc cây thốt nốt vào ở chung căn nhà nhỏ; người cha can: gã có thể làm bẩn căn nhà, khuôn mặt ấy không phải của vị Bà-la-môn có giới hạnh. Vẻ ngoài tu hành không che được bản chất. Theo Chú giải (xem [bản kể của HT Thích Minh Châu](http://budsas.net/uni/u-kinh-tieubo5/tb5-06.htm)), kẻ đội lốt người tu là một con khỉ.
 
 ### Ja 174. Bổn sanh Con Khỉ - Thứ Nhì (<span class="pali">Dubbhiyamakkaṭajātaka</span>)
 
@@ -81,7 +81,7 @@ Kẻ đội lốt người tu khổ hạnh xin vào trú, người cha nhận ra
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja174/pli/ms" target="_blank" rel="noopener">ja174:1.1-2.4</a></span>
 </div></div>
 
-Được cho uống nước lúc khát, con khỉ lại nhăn mặt chế nhạo người cho. Bài kệ kết luận: không kết giao với kẻ xấu vẫn hơn. Con khỉ đáp trơ trẽn rằng phá phách là bản tính của nó.
+Người cho nước dư dã lúc kẻ kia khát, uống xong nó lại làm trò nhăn mặt khỉ: không kết giao với người xấu vẫn hơn. Con khỉ đáp trơ trẽn: có con khỉ nào có giới hạnh, thải phân xuống đầu ngài là quy luật tự nhiên của chúng tôi.
 
 ### Ja 175. Bổn sanh Đứng Hầu Mặt Trời (<span class="pali">Ādiccupaṭṭhānajātaka</span>)
 
@@ -103,7 +103,7 @@ Người ta khen con khỉ đứng chầu mặt trời như người giữ giớ
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja176/pli/ms" target="_blank" rel="noopener">ja176:1.1-2.4</a></span>
 </div></div>
 
-Con khỉ vứt cả nắm đậu để đi tìm một hạt rơi. Vị quan dùng hình ảnh ấy can vua: tham cái nhỏ thì mất cái lớn. Lời can nhắm vào chính lòng [tham](/tra-cuu/tham/).
+Con thú sống ở cành cây quăng bỏ cả nắm tay hạt đậu để tìm một hạt đã rơi. Bài kệ thứ hai, lời tâu với bệ hạ, áp hình ảnh ấy vào "chúng ta và những người khác": tham lam thái quá thì vì chút ít mà mất nhiều. Lời ấy nhắm vào chính lòng [tham](/tra-cuu/tham/).
 
 ### Ja 177. Bổn sanh Cây Tinduka (<span class="pali">Tindukajātaka</span>)
 
@@ -114,7 +114,7 @@ Con khỉ vứt cả nắm đậu để đi tìm một hạt rơi. Vị quan dù
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja177/pli/ms" target="_blank" rel="noopener">ja177:1.1-2.4</a></span>
 </div></div>
 
-Bầy khỉ bị vây quanh cây tinduka, tưởng không lối thoát. Khỉ chúa trấn an: người đông việc thì sẽ có chuyện xảy ra kéo họ đi, cứ ăn trái cây. Bình tĩnh trước nguy biến thường tìm ra lối thoát.
+Bị vây quanh bởi những người cầm cung tên, gươm quý, người hỏi làm sao thoát. Lời đáp trấn an: những người nhiều công việc biết đâu sẽ có việc xảy ra, cứ ăn trái tinduka. Bình tĩnh trước nguy biến. Theo Chú giải (xem [bản kể của HT Thích Minh Châu](http://budsas.net/uni/u-kinh-tieubo5/tb5-06.htm)), đây là bầy khỉ và khỉ chúa.
 
 ### Ja 178. Bổn sanh Con Rùa (<span class="pali">Kacchapajātaka</span>)
 
@@ -125,7 +125,7 @@ Bầy khỉ bị vây quanh cây tinduka, tưởng không lối thoát. Khỉ ch
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja178/pli/ms" target="_blank" rel="noopener">ja178:1.1-2.6</a></span>
 </div></div>
 
-Con rùa không chịu rời bãi bùn quê nhà nên chết khi người ta đào bùn. Bài kệ thứ hai rút ra: nơi nào an lạc, dù làng hay rừng, nơi ấy mới là quê của người hiểu biết.
+Bài kệ đầu là lời của kẻ "đã sống nương vào bãi bùn" vì đó là nơi mình sanh ra, lớn lên. Bài kệ thứ hai rút ra: nơi nào đạt đến an lạc, dù làng hay rừng, nơi ấy mới là chỗ sanh ra và lớn lên của người có nhận thức. Theo Chú giải (xem [bản kể của HT Thích Minh Châu](http://budsas.net/uni/u-kinh-tieubo5/tb5-06.htm)), đó là con rùa chết vì không chịu rời bãi bùn.
 
 ### Ja 179. Bổn sanh Bà-la-môn Satadhamma (<span class="pali">Satadhammajātaka</span>)
 
@@ -136,7 +136,7 @@ Con rùa không chịu rời bãi bùn quê nhà nên chết khi người ta đ�
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja179/pli/ms" target="_blank" rel="noopener">ja179:1.1-2.4</a></span>
 </div></div>
 
-Chàng Bà-la-môn ăn đồ thừa của người hạ tiện rồi hổ thẹn nôn ra. Bài kệ thứ hai áp vào người sống phi pháp: lợi lộc có được trái pháp không đem lại niềm vui.
+Người nói kể vật được cho ít ỏi, còn thừa lại, cho một cách khó khăn; là dòng dõi Bà-la-môn, ăn vào rồi lại trào ra. Bài kệ thứ hai áp vào người sống phi pháp như Satadhamma: lợi lộc có được do bất chấp Giáo Pháp không đem lại niềm vui.
 
 ### Ja 180. Bổn sanh Vật Khó Cho (<span class="pali">Duddadajātaka</span>)
 

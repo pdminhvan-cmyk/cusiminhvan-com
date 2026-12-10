@@ -19,11 +19,11 @@ draft: false
 
 > **Tóm tắt nhanh:** *Phẩm Quan Tế Tự Ruhaka, Ja 191-200* (<span class="pali">Ruhakavagga</span>). Phẩm thứ năm của Nhóm Hai Kệ Ngôn, mỗi chuyện hai bài kệ. Phẩm mở bằng vị quan tế tự Ruhaka không chịu hàn gắn với vợ cũ, rồi qua người may và kẻ bất hạnh, lời than không có chư thiên che chở, con ngựa bay cứu thương buôn khỏi nữ quỷ, dấu hiệu của kẻ thù, và kết bằng lời chọn giới hạnh.
 
-> 🔗 **Liên hệ trên site:** Ja 196 (Con Ngựa Bay) được SuttaCentral ghi tương ứng với Udānavarga và bản Hán T 213, chưa có trên site; Ja 197 trùng kệ với Ja 473 (chưa đăng). Phẩm trước: [Ja 181-190, Phẩm Không Thể Sánh Bằng](/blog/ja181-190-pham-khong-the-sanh-bang/).
+> 🔗 **Liên hệ trên site:** Ja 196 (Con Ngựa Bay) được SuttaCentral ghi tương ứng với Udānavarga và bản Hán T 213, chưa có trên site; Ja 197 trùng kệ với Ja 473 (chưa đăng). Phẩm trước: [Ja 181-190, Phẩm Không Thể Sánh Bằng](/blog/ja181-190-pham-khong-the-sanh-bang/). Bài kế: [Ja 201-210 - Phẩm Việc Ấy Không Chắc Chắn](/blog/ja201-210-pham-viec-ay-khong-chac-chan/).
 
 ## Mục lục Bổn Sanh trên site
 
-- **Bổn Sanh (<span class="pali">Jātaka</span>):** [Ja 1-10 - Phẩm Không Lỗi Lầm](/blog/ja1-10-pham-khong-loi-lam/) · [Ja 11-20 - Phẩm Giới](/blog/ja11-20-pham-gioi/) · [Ja 21-30 - Phẩm Sơn Dương](/blog/ja21-30-pham-son-duong/) · [Ja 31-40 - Phẩm Tổ Chim Con](/blog/ja31-40-pham-to-chim-con/) · [Ja 41-50 - Phẩm Mong Mỏi Sự Tấn Hóa](/blog/ja41-50-pham-mong-moi-su-tan-hoa/) · [Ja 51-60 - Phẩm Hy Vọng](/blog/ja51-60-pham-hy-vong/) · [Ja 61-70 - Phẩm Người Nữ](/blog/ja61-70-pham-nguoi-nu/) · [Ja 71-80 - Phẩm Cây Varaṇa](/blog/ja71-80-pham-cay-varana/) · [Ja 81-90 - Phẩm Chúng Tôi Đã Uống](/blog/ja81-90-pham-chung-toi-da-uong/) · [Ja 91-100 - Phẩm Đã Được Thoa Vào](/blog/ja91-100-pham-da-duoc-thoa-vao/) · [Ja 101-110 - Phẩm Hơn Một Trăm Người](/blog/ja101-110-pham-hon-mot-tram-nguoi/) · [Ja 111-120 - Phẩm Thiên Nga](/blog/ja111-120-pham-thien-nga/) · [Ja 121-130 - Phẩm Cỏ Ống Kusa](/blog/ja121-130-pham-co-ong-kusa/) · [Ja 131-140 - Phẩm Không Tiếp Nhận](/blog/ja131-140-pham-khong-tiep-nhan/) · [Ja 141-150 - Phẩm Con Tắc Kè](/blog/ja141-150-pham-con-tac-ke/) · [Ja 151-160 - Phẩm Cứng Rắn](/blog/ja151-160-pham-cung-ran/) · [Ja 161-170 - Phẩm Thân Thiết](/blog/ja161-170-pham-than-thiet/) · [Ja 171-180 - Phẩm Pháp Tốt Lành](/blog/ja171-180-pham-phap-tot-lanh/) · [Ja 181-190 - Phẩm Không Thể Sánh Bằng](/blog/ja181-190-pham-khong-the-sanh-bang/) · **Ja 191-200 - Phẩm Quan Tế Tự Ruhaka** · các bài còn lại (sắp đăng; dự kiến 98 bài).
+- **Bổn Sanh (<span class="pali">Jātaka</span>):** [Ja 1-10 - Phẩm Không Lỗi Lầm](/blog/ja1-10-pham-khong-loi-lam/) · [Ja 11-20 - Phẩm Giới](/blog/ja11-20-pham-gioi/) · [Ja 21-30 - Phẩm Sơn Dương](/blog/ja21-30-pham-son-duong/) · [Ja 31-40 - Phẩm Tổ Chim Con](/blog/ja31-40-pham-to-chim-con/) · [Ja 41-50 - Phẩm Mong Mỏi Sự Tấn Hóa](/blog/ja41-50-pham-mong-moi-su-tan-hoa/) · [Ja 51-60 - Phẩm Hy Vọng](/blog/ja51-60-pham-hy-vong/) · [Ja 61-70 - Phẩm Người Nữ](/blog/ja61-70-pham-nguoi-nu/) · [Ja 71-80 - Phẩm Cây Varaṇa](/blog/ja71-80-pham-cay-varana/) · [Ja 81-90 - Phẩm Chúng Tôi Đã Uống](/blog/ja81-90-pham-chung-toi-da-uong/) · [Ja 91-100 - Phẩm Đã Được Thoa Vào](/blog/ja91-100-pham-da-duoc-thoa-vao/) · [Ja 101-110 - Phẩm Hơn Một Trăm Người](/blog/ja101-110-pham-hon-mot-tram-nguoi/) · [Ja 111-120 - Phẩm Thiên Nga](/blog/ja111-120-pham-thien-nga/) · [Ja 121-130 - Phẩm Cỏ Ống Kusa](/blog/ja121-130-pham-co-ong-kusa/) · [Ja 131-140 - Phẩm Không Tiếp Nhận](/blog/ja131-140-pham-khong-tiep-nhan/) · [Ja 141-150 - Phẩm Con Tắc Kè](/blog/ja141-150-pham-con-tac-ke/) · [Ja 151-160 - Phẩm Cứng Rắn](/blog/ja151-160-pham-cung-ran/) · [Ja 161-170 - Phẩm Thân Thiết](/blog/ja161-170-pham-than-thiet/) · [Ja 171-180 - Phẩm Pháp Tốt Lành](/blog/ja171-180-pham-phap-tot-lanh/) · [Ja 181-190 - Phẩm Không Thể Sánh Bằng](/blog/ja181-190-pham-khong-the-sanh-bang/) · **Ja 191-200 - Phẩm Quan Tế Tự Ruhaka** · [Ja 201-210 - Phẩm Việc Ấy Không Chắc Chắn](/blog/ja201-210-pham-viec-ay-khong-chac-chan/) · [Ja 211-220 - Phẩm Đám Cỏ Bīraṇa](/blog/ja211-220-pham-dam-co-birana/) · [Ja 221-230 - Phẩm Y Ca-sa](/blog/ja221-230-pham-y-ca-sa/) · [Ja 231-240 - Phẩm Đôi Giày](/blog/ja231-240-pham-doi-giay/) · các bài còn lại (sắp đăng; dự kiến 98 bài).
 
 Tên các bổn sanh và tên phẩm theo bản Việt của Tỳ khưu Indacanda; số thứ tự Ja 1-547 theo SuttaCentral. Trên site, Nhóm Một đến Nhóm Bốn Kệ Ngôn mỗi phẩm (10 chuyện) là một bài; các nhóm dài hơn chia nhỏ dần, các chuyện lớn cuối tập (như Mahājanaka, Vessantara) mỗi chuyện một bài.
 
@@ -70,7 +70,7 @@ Vua hỏi có tin chuyện người nam chê người nữ vừa đẹp vừa c�
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja193/pli/ms" target="_blank" rel="noopener">ja193:1.1-2.4</a></span>
 </div></div>
 
-Vua Cullapaduma nhận ra người vợ đã theo tên cướp bị chặt tay mà nàng gọi là "người chồng lúc trẻ". Hai bài kệ là lời phán xét giận dữ của vua về sự phản bội.
+Nhà vua chỉ vào hai người: "người này chính là nàng ấy", và gã kẻ cướp bị chặt tay mà nàng từng gọi là "người chồng lúc trẻ của thiếp". Hai bài kệ là lời phán xét giận dữ của vua: không có sự chân thật ở người nữ, và lệnh trừng phạt cả hai. Đây là lời của nhân vật trong cơn giận, không phải lời dạy.
 
 ### Ja 194. Bổn sanh Kẻ Cướp Ngọc Ma-ni (<span class="pali">Maṇicorajātaka</span>)
 
@@ -81,7 +81,7 @@ Vua Cullapaduma nhận ra người vợ đã theo tên cướp bị chặt tay m
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja194/pli/ms" target="_blank" rel="noopener">ja194:1.1-2.4</a></span>
 </div></div>
 
-Người bị vu oan trộm ngọc than không có chư thiên, không có người ngăn kẻ hung bạo. Bài kệ thứ hai là hệ quả: với vua bất chính, mưa không đúng thời, và vua ấy đã đến lúc bị giết.
+Bài kệ đầu là lời than: có lẽ chư Thiên, các vị hộ trì thế gian không có mặt, không ai ngăn những kẻ hung bạo không tự kìm chế. Bài kệ thứ hai nói về "gã vua độc ác": với gã, mưa không đúng thời, gã từ địa vị cõi trời đọa xuống và đã đến lúc bị giết. Theo Chú giải (xem [bản kể của HT Thích Minh Châu](http://budsas.net/uni/u-kinh-tieubo5/tb5-08.htm)), người than là người bị vu oan trộm ngọc ma-ni.
 
 ### Ja 195. Bổn sanh Khu Vực Ở Chân Núi (<span class="pali">Pabbatūpattharajātaka</span>)
 
@@ -92,7 +92,7 @@ Người bị vu oan trộm ngọc than không có chư thiên, không có ngư�
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja195/pli/ms" target="_blank" rel="noopener">ja195:1.1-2.4</a></span>
 </div></div>
 
-Vua ví hoàng hậu tư thông như hồ nước sư tử canh mà chó rừng đã uống. Bậc trí khuyên: thú vật uống nước sông lớn, sông vẫn là sông; xin vua tha thứ nếu còn thương nàng.
+Bài kệ đầu nói con chó rừng đã uống nước hồ dù biết hồ được sư tử bảo vệ. Lời đáp tâu đại vương: loài thú uống nước sông lớn, sông vẫn là sông; xin tha thứ nếu nàng là người đáng yêu đối với ngài. Theo Chú giải (xem [bản kể của HT Thích Minh Châu](http://budsas.net/uni/u-kinh-tieubo5/tb5-08.htm)), hồ nước ví hoàng hậu, chó rừng ví người tư thông với bà.
 
 ### Ja 196. Bổn sanh Con Ngựa Bay (<span class="pali">Valāhakassajātaka</span>)
 
@@ -103,7 +103,7 @@ Vua ví hoàng hậu tư thông như hồ nước sư tử canh mà chó rừng 
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja196/pli/ms" target="_blank" rel="noopener">ja196:1.1-2.4</a></span>
 </div></div>
 
-Ai không làm theo lời Phật dạy thì như thương buôn bị nữ quỷ quyến rũ mà mất mạng; ai làm theo thì đến bờ kia an toàn như những người bám con ngựa bay. Đây là ví dụ quen thuộc về [Đức Phật](/tra-cuu/duc-phat/) đưa người qua bờ.
+Ai không làm theo lời giáo huấn của đức Phật thì đi đến bất hạnh, như các thương buôn bị nữ quỷ quyến rũ; ai làm theo thì đến bờ kia an toàn, như các thương buôn được con ngựa bay mang đi. Đây là ví dụ quen thuộc về [Đức Phật](/tra-cuu/duc-phat/) đưa người qua bờ.
 
 ### Ja 197. Bổn sanh Bạn và Thù (<span class="pali">Mittāmittajātaka</span>)
 
@@ -125,7 +125,7 @@ Bốn dấu hiệu của kẻ thù: gặp không cười, không vui, không nh�
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja198/pli/ms" target="_blank" rel="noopener">ja198:1.1-2.4</a></span>
 </div></div>
 
-Chủ đi xa về hỏi mẹ có gần người khác không; con vẹt Poṭṭhapāda nói thật mà bị ném vào lò than. Bài kệ nhắc: nói thật mà không khéo cũng có thể chuốc họa.
+Người cha đi xa về hỏi con có phải mẹ con gần gũi người đàn ông khác. Lời đáp nhắc: nói không khéo, dầu là lời liên quan đến sự thật, có thể như con vẹt Poṭṭhapāda nằm dài ở lò than, bị đốt cháy.
 
 ### Ja 199. Bổn sanh Chủ Nhà (<span class="pali">Gahapatijātaka</span>)
 
@@ -136,7 +136,7 @@ Chủ đi xa về hỏi mẹ có gần người khác không; con vẹt Poṭṭ
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja199/pli/ms" target="_blank" rel="noopener">ja199:1.1-2.6</a></span>
 </div></div>
 
-Người chồng bắt gặp vợ và trưởng làng thông đồng, giả vờ đòi nợ thịt bò: anh không chịu cả hai. Bài kệ ghi lời trách thẳng cả hai người.
+Người nói không tha thứ cho cả hai: người vợ xuống vựa lúa rồi bảo "thiếp không thấy (còn lúa)", và trưởng làng đòi nợ khi chưa đến hạn hai tháng đã thỏa thuận về thịt con bò già gầy ốm lúc cuộc sống khan hiếm. Bài kệ ghi lời trách thẳng cả hai người.
 
 ### Ja 200. Bổn sanh Giới Hạnh Tốt Lành (<span class="pali">Sādhusīlajātaka</span>)
 
@@ -147,7 +147,7 @@ Người chồng bắt gặp vợ và trưởng làng thông đồng, giả vờ
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja200/pli/ms" target="_blank" rel="noopener">ja200:1.1-2.4</a></span>
 </div></div>
 
-Bốn người cầu hôn hơn nhau ở vóc dáng, tuổi, dòng dõi và giới hạnh. Lời đáp: vóc dáng có ích, người lớn tuổi đáng kính, dòng dõi có lợi, "còn chúng tôi ưa thích giới hạnh".
+Bài kệ đầu hỏi nên chọn ai trong bốn người: người có vóc dáng, người lớn tuổi chững chạc, người dòng dõi cao sang, người giới hạnh tốt lành. Lời đáp: vóc dáng có ích, người lớn tuổi đáng kính lễ, dòng dõi có lợi, "còn chúng tôi ưa thích giới hạnh".
 
 ## Chỗ khác nhau giữa bản Việt và Pāḷi
 
@@ -156,7 +156,7 @@ Bốn người cầu hôn hơn nhau ở vóc dáng, tuổi, dòng dõi và giớ
 
 ## Ý nghĩa
 
-Phẩm Quan Tế Tự Ruhaka nhiều chuyện về vợ chồng và lòng tin trong nhà (Ja 191, 193, 195, 198, 199): có giận không nguôi, có phản bội, có tha thứ. Các bài kệ không chỉ kể mà còn chỉ ra phản ứng của người trong cuộc, từ cố chấp đến khoan dung.
+Phẩm Quan Tế Tự Ruhaka nhiều chuyện về vợ chồng và lòng tin trong nhà (Ja 191, 193, 195, 198, 199): có lời từ chối hàn gắn, lời phán xét giận dữ, lời xin tha thứ. Các bài kệ không chỉ kể mà còn chỉ ra phản ứng của người trong cuộc, từ cố chấp đến khoan dung.
 
 Giữa phẩm, Ja 196 nói thẳng về lời Phật dạy như con ngựa bay đưa người qua bờ. Phẩm và đợt bài này khép lại bằng Ja 200: trong mọi điều kiện để chọn một người, giới hạnh đứng đầu.
 

@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** Ẩn sĩ dòng Paṇḍara hỏi người thời vị lai sẽ ra sao. Tôn giả Phussa kể: sẽ có tỳ khưu giận dữ, ganh tỵ, nhận vàng bạc ruộng vườn, ở gần làng vì ngại rừng, chê y ca-sa mà thích y trắng. Nhắc chuyện con voi Chaddanta kính y ca-sa, Ngài khuyên khi nguy hiểm chưa đến hãy dễ dạy, kính nhau, giữ giới, tu Bát Chánh Đạo.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** Theo SuttaCentral, Thag 17.1 tương đương với Kinh Pháp Cú phẩm Song Yếu (Dhp 1-20) và Jātaka 221, 514; câu kệ về y ca-sa của con voi Chaddanta trùng với [Pháp Cú 9-10](/blog/phap-cu-9-10-ai-xung-mac-ao-ca-sa/). Các bản Hán và Udānavarga chưa có trên site.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** Theo SuttaCentral, Thag 17.1 tương đương với Kinh Pháp Cú phẩm Song Yếu (Dhp 1-20) và Jātaka 221, 514; câu kệ về y ca-sa của con voi Chaddanta trùng với [Pháp Cú 9-10](/blog/phap-cu-9-10-ai-xung-mac-ao-ca-sa/). Hai bài kệ Ja 221 (Bổn sanh Y Ca-sa) có trên site: [Bổn Sanh Ja 221-230, Phẩm Y Ca-sa](/blog/ja221-230-pham-y-ca-sa/). Các bản Hán và Udānavarga chưa có trên site.
 
 ## Mục lục Trưởng Lão Tăng Kệ trên site
 

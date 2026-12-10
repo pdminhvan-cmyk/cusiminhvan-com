@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Khỉ chúa* (<span class="pali">Kapi&shy;rāja&shy;cariya</span>). Con khỉ sống trong hang bên bờ sông bị một con cá sấu rình ở chỗ nó thường nhảy qua. Cá sấu bảo cứ đến; khỉ đáp đang đến, rồi bước lên đầu cá sấu sang bờ bên kia. Lời nói ra đã được làm đúng, đó là sự toàn hảo về chân thật.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 224. Site chưa có bài Bổn Sanh (Jātaka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 224. Bài kệ Ja 224 (Bổn sanh Con Cá Sấu: bốn đức tính chân thật, trí xét đoán, nghị lực, xả thí của khỉ chúa) có trên site: [Bổn Sanh Ja 221-230, Phẩm Y Ca-sa](/blog/ja221-230-pham-y-ca-sa/).
 
 ## Mục lục Hạnh Tạng trên site
 

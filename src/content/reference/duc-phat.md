@@ -3,6 +3,8 @@ term: "Đức Phật (Thế Tôn · Gotama)"
 type: nhan-vat
 summary: "Bậc Chánh Đẳng Giác, người thuyết MN1 tại Ukkaṭṭhā."
 posts:
+  - slug: "ja231-240-pham-doi-giay"
+    title: "Bổn Sanh Ja 231-240: Phẩm Đôi Giày (Upāhanavagga)"
   - slug: "ja191-200-pham-quan-te-tu-ruhaka"
     title: "Bổn Sanh Ja 191-200: Phẩm Quan Tế Tự Ruhaka (Ruhakavagga)"
   - slug: "tha-ap12-ky-su-ve-truong-lao-ananda"

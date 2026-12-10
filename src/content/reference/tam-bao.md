@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tam-bao-hero-v1.webp"
 group: tang-doan
 summary: "Ba ngôi báu mà người Phật tử quy y: Đức Phật, Chánh pháp và Tăng đoàn."
 posts:
+  - slug: "ja201-210-pham-viec-ay-khong-chac-chan"
+    title: "Bổn Sanh Ja 201-210: Phẩm Việc Ấy Không Chắc Chắn (Nataṃdaḷhavagga)"
   - slug: "tha-ap-pham-53-pham-tinadayaka"
     title: "Tha-ap phẩm 53 - Phẩm Tiṇadāyaka: nắm cỏ làm chỗ ngồi, lời quy y khi thuyền vỡ, cây gậy tre dâng Hội Chúng và hai mươi quả báu của việc hốt lá Bồ Đề (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-32-pham-arakkhadayaka"

@@ -17,13 +17,13 @@ source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên t
 draft: false
 ---
 
-> **Tóm tắt nhanh:** *Phẩm Thân Thiết, Ja 161-170* (<span class="pali">Santhavavagga</span>). Phẩm thứ hai của Nhóm Hai Kệ Ngôn, mỗi chuyện hai bài kệ. Phẩm mở bằng lời răn chớ thân thiết với người đê tiện (con voi giết ẩn sĩ đã nuôi nó), rồi đi qua lời ban thưởng của vua Susīma, con chim kên kên mắc lưới, nơi không có người chết, lời đáp của trưởng lão Samiddhi, và bài kệ về tâm từ vô lượng của đạo sư Araka.
+> **Tóm tắt nhanh:** *Phẩm Thân Thiết, Ja 161-170* (<span class="pali">Santhavavagga</span>). Phẩm thứ hai của Nhóm Hai Kệ Ngôn, mỗi chuyện hai bài kệ. Phẩm mở bằng lời răn chớ thân thiết với người đê tiện (như con voi đã làm điều ác độc với ẩn sĩ), rồi đi qua lời ban thưởng của vua Susīma, con chim kên kên mắc lưới, nơi không có người chết, lời đáp của trưởng lão Samiddhi, và bài kệ về tâm từ vô lượng của đạo sư Araka.
 
 > 🔗 **Liên hệ trên site:** Bài kệ thứ hai của Ja 166 (nơi có chân thật, có pháp, không hãm hại) được SuttaCentral ghi song song với [Pháp Cú 260-261, Bạc đầu chưa phải trưởng lão](/blog/phap-cu-260-261-bac-dau-chua-phai-truong-lao/). Phẩm trước: [Ja 151-160, Phẩm Cứng Rắn](/blog/ja151-160-pham-cung-ran/). Bài kế: [Ja 171-180 - Phẩm Pháp Tốt Lành](/blog/ja171-180-pham-phap-tot-lanh/).
 
 ## Mục lục Bổn Sanh trên site
 
-- **Bổn Sanh (<span class="pali">Jātaka</span>):** [Ja 1-10 - Phẩm Không Lỗi Lầm](/blog/ja1-10-pham-khong-loi-lam/) · [Ja 11-20 - Phẩm Giới](/blog/ja11-20-pham-gioi/) · [Ja 21-30 - Phẩm Sơn Dương](/blog/ja21-30-pham-son-duong/) · [Ja 31-40 - Phẩm Tổ Chim Con](/blog/ja31-40-pham-to-chim-con/) · [Ja 41-50 - Phẩm Mong Mỏi Sự Tấn Hóa](/blog/ja41-50-pham-mong-moi-su-tan-hoa/) · [Ja 51-60 - Phẩm Hy Vọng](/blog/ja51-60-pham-hy-vong/) · [Ja 61-70 - Phẩm Người Nữ](/blog/ja61-70-pham-nguoi-nu/) · [Ja 71-80 - Phẩm Cây Varaṇa](/blog/ja71-80-pham-cay-varana/) · [Ja 81-90 - Phẩm Chúng Tôi Đã Uống](/blog/ja81-90-pham-chung-toi-da-uong/) · [Ja 91-100 - Phẩm Đã Được Thoa Vào](/blog/ja91-100-pham-da-duoc-thoa-vao/) · [Ja 101-110 - Phẩm Hơn Một Trăm Người](/blog/ja101-110-pham-hon-mot-tram-nguoi/) · [Ja 111-120 - Phẩm Thiên Nga](/blog/ja111-120-pham-thien-nga/) · [Ja 121-130 - Phẩm Cỏ Ống Kusa](/blog/ja121-130-pham-co-ong-kusa/) · [Ja 131-140 - Phẩm Không Tiếp Nhận](/blog/ja131-140-pham-khong-tiep-nhan/) · [Ja 141-150 - Phẩm Con Tắc Kè](/blog/ja141-150-pham-con-tac-ke/) · [Ja 151-160 - Phẩm Cứng Rắn](/blog/ja151-160-pham-cung-ran/) · **Ja 161-170 - Phẩm Thân Thiết** · [Ja 171-180 - Phẩm Pháp Tốt Lành](/blog/ja171-180-pham-phap-tot-lanh/) · [Ja 181-190 - Phẩm Không Thể Sánh Bằng](/blog/ja181-190-pham-khong-the-sanh-bang/) · [Ja 191-200 - Phẩm Quan Tế Tự Ruhaka](/blog/ja191-200-pham-quan-te-tu-ruhaka/) · các bài còn lại (sắp đăng; dự kiến 98 bài).
+- **Bổn Sanh (<span class="pali">Jātaka</span>):** [Ja 1-10 - Phẩm Không Lỗi Lầm](/blog/ja1-10-pham-khong-loi-lam/) · [Ja 11-20 - Phẩm Giới](/blog/ja11-20-pham-gioi/) · [Ja 21-30 - Phẩm Sơn Dương](/blog/ja21-30-pham-son-duong/) · [Ja 31-40 - Phẩm Tổ Chim Con](/blog/ja31-40-pham-to-chim-con/) · [Ja 41-50 - Phẩm Mong Mỏi Sự Tấn Hóa](/blog/ja41-50-pham-mong-moi-su-tan-hoa/) · [Ja 51-60 - Phẩm Hy Vọng](/blog/ja51-60-pham-hy-vong/) · [Ja 61-70 - Phẩm Người Nữ](/blog/ja61-70-pham-nguoi-nu/) · [Ja 71-80 - Phẩm Cây Varaṇa](/blog/ja71-80-pham-cay-varana/) · [Ja 81-90 - Phẩm Chúng Tôi Đã Uống](/blog/ja81-90-pham-chung-toi-da-uong/) · [Ja 91-100 - Phẩm Đã Được Thoa Vào](/blog/ja91-100-pham-da-duoc-thoa-vao/) · [Ja 101-110 - Phẩm Hơn Một Trăm Người](/blog/ja101-110-pham-hon-mot-tram-nguoi/) · [Ja 111-120 - Phẩm Thiên Nga](/blog/ja111-120-pham-thien-nga/) · [Ja 121-130 - Phẩm Cỏ Ống Kusa](/blog/ja121-130-pham-co-ong-kusa/) · [Ja 131-140 - Phẩm Không Tiếp Nhận](/blog/ja131-140-pham-khong-tiep-nhan/) · [Ja 141-150 - Phẩm Con Tắc Kè](/blog/ja141-150-pham-con-tac-ke/) · [Ja 151-160 - Phẩm Cứng Rắn](/blog/ja151-160-pham-cung-ran/) · **Ja 161-170 - Phẩm Thân Thiết** · [Ja 171-180 - Phẩm Pháp Tốt Lành](/blog/ja171-180-pham-phap-tot-lanh/) · [Ja 181-190 - Phẩm Không Thể Sánh Bằng](/blog/ja181-190-pham-khong-the-sanh-bang/) · [Ja 191-200 - Phẩm Quan Tế Tự Ruhaka](/blog/ja191-200-pham-quan-te-tu-ruhaka/) · [Ja 201-210 - Phẩm Việc Ấy Không Chắc Chắn](/blog/ja201-210-pham-viec-ay-khong-chac-chan/) · [Ja 211-220 - Phẩm Đám Cỏ Bīraṇa](/blog/ja211-220-pham-dam-co-birana/) · [Ja 221-230 - Phẩm Y Ca-sa](/blog/ja221-230-pham-y-ca-sa/) · [Ja 231-240 - Phẩm Đôi Giày](/blog/ja231-240-pham-doi-giay/) · các bài còn lại (sắp đăng; dự kiến 98 bài).
 
 Tên các bổn sanh và tên phẩm theo bản Việt của Tỳ khưu Indacanda; số thứ tự Ja 1-547 theo SuttaCentral. Trên site, Nhóm Một đến Nhóm Bốn Kệ Ngôn mỗi phẩm (10 chuyện) là một bài; các nhóm dài hơn chia nhỏ dần, các chuyện lớn cuối tập (như Mahājanaka, Vessantara) mỗi chuyện một bài.
 
@@ -59,7 +59,7 @@ Kẻ đê tiện dù sống chung lâu vẫn làm điều ác, như con voi đã
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja162/pli/ms" target="_blank" rel="noopener">ja162:1.1-2.4</a></span>
 </div></div>
 
-Hai hình ảnh đối nhau: ngọn lửa được nuôi bằng bơ sữa lại đốt cháy chiếc chòi lá dựng nên khó nhọc, còn con nai cái thì thân mật liếm mặt sư tử, cọp, báo. Thân với kẻ xấu thì hại, thân với bậc chân nhân thì không gì tốt hơn.
+Bài kệ đầu nói với một kẻ "đã được thỏa mãn với bơ lỏng, với sữa" mà lại đốt cháy chiếc chòi lá dựng nên khó nhọc; bài kệ thứ hai đặt đối lại hình ảnh con nai cái thân mật liếm mặt sư tử, cọp, báo. Thân với người đê tiện thì không gì tai hại hơn, thân với bậc chân nhân thì không gì tốt đẹp hơn. Theo Chú giải (xem [bản kể của HT Thích Minh Châu](http://budsas.net/uni/u-kinh-tieubo5/tb5-05.htm)), kẻ được nói đến trong bài kệ đầu là ngọn lửa thờ.
 
 ### Ja 163. Bổn sanh Vua Susīma (<span class="pali">Susīmajātaka</span>)
 
@@ -92,7 +92,7 @@ Chim tinh mắt nhìn thấy xác chết xa trăm do-tuần mà vẫn sa lưới
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja165/pli/ms" target="_blank" rel="noopener">ja165:1.1-2.4</a></span>
 </div></div>
 
-Con chồn (thai sanh) kết thân với kẻ thù loài noãn sanh rồi ngủ nhe nanh vì vẫn còn sợ. Lời đáp là bài học về cảnh giác: phải ngờ vực kẻ thù, cũng đừng tin bạn bè quá mức, vì sợ hãi sinh ra từ chỗ không đề phòng.
+Bài kệ đầu hỏi kẻ thai sanh đã kết thân với kẻ thù loài noãn sanh sao còn nằm ngủ nhe cả răng nanh. Lời đáp là bài học cảnh giác: phải ngờ vực kẻ thù, cũng không nên tin tưởng bạn bè; sự sợ hãi sanh lên từ sự không sợ hãi, nên cắt lìa các gốc rễ.
 
 ### Ja 166. Bổn sanh Bà-la-môn Upasāḷha (<span class="pali">Upasāḷakajātaka</span>)
 
@@ -103,7 +103,7 @@ Con chồn (thai sanh) kết thân với kẻ thù loài noãn sanh rồi ngủ 
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja166/pli/ms" target="_blank" rel="noopener">ja166:1.1-2.4</a></span>
 </div></div>
 
-Không có chỗ nào trên đời chưa từng có người chết, nên kén đất chôn "sạch" là vô ích. Chỗ "không có cái chết" chỉ là nơi có chân thật, có pháp, không hãm hại, có chế ngự và rèn luyện. SuttaCentral ghi bài kệ này song song với [Pháp Cú 260-261](/blog/phap-cu-260-261-bac-dau-chua-phai-truong-lao/) (bậc trưởng lão là người có chân thật, có pháp, không hại, chế ngự, rèn luyện).
+Mười bốn ngàn người tên Upasāḷhaka đã được thiêu ở chính khu vực ấy: trên thế gian không có chỗ nào là không có người chết. Chỗ "không có người chết" theo bài kệ thứ hai là nơi có chân thật, có pháp, không hãm hại, có chế ngự và rèn luyện, nơi được các Thánh nhân thân cận. SuttaCentral ghi bài kệ này song song với [Pháp Cú 260-261](/blog/phap-cu-260-261-bac-dau-chua-phai-truong-lao/) (bậc trưởng lão là người có chân thật, có pháp, không hại, chế ngự, rèn luyện).
 
 ### Ja 167. Bổn sanh Trưởng Lão Samiddhi (<span class="pali">Samiddhijātaka</span>)
 
@@ -114,7 +114,7 @@ Không có chỗ nào trên đời chưa từng có người chết, nên kén �
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja167/pli/ms" target="_blank" rel="noopener">ja167:1.1-2.4</a></span>
 </div></div>
 
-Một thiên nữ khuyên vị tỳ khưu trẻ hưởng dục trước rồi hãy tu. Vị ấy đáp: thời điểm chết bị che khuất, không ai thấy, nên không để thời gian tu tập trôi mất. SuttaCentral ghi chuyện này tương ứng với kinh Samiddhi trong Tương Ưng Bộ (SN 1.20), bài này chưa có trên site.
+Bài kệ đầu khuyên vị tỳ khưu hãy thọ hưởng dục rồi mới hành pháp khất thực, chớ để thời gian bỏ đi. Vị ấy đáp: không ai biết thời điểm chết, thời điểm ấy bị che đậy, nên không hưởng dục mà hành pháp, chớ để thời gian hành pháp trôi mất. Theo Chú giải (xem [bản kể của HT Thích Minh Châu](http://budsas.net/uni/u-kinh-tieubo5/tb5-05.htm)), người khuyên là một nữ thần. SuttaCentral ghi chuyện này tương ứng với kinh Samiddhi trong Tương Ưng Bộ (SN 1.20), bài này chưa có trên site.
 
 ### Ja 168. Bổn sanh Chim Diều Hâu (<span class="pali">Sakuṇagghijātaka</span>)
 
@@ -147,7 +147,7 @@ Hai bài kệ về [tâm từ](/tra-cuu/tu-vo-luong-tam/) vô lượng: thương
 <span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja170/pli/ms" target="_blank" rel="noopener">ja170:1.1-2.4</a></span>
 </div></div>
 
-Con tắc kè trên cổng chào được nửa đồng tiền rồi đâm ra ương ngạnh, không cúi đầu trước vua xứ Videha nữa. Chút lợi nhỏ đủ làm kẻ hèn kém sinh kiêu mạn.
+Con tắc kè trên đỉnh cổng chào trước đây không ngước lên, nay ương ngạnh. Lời đáp: nhận được nửa đồng tiền chưa từng có, nó khinh khi vị vua cai trị Mithilā xứ Videha. Chút lợi nhỏ đủ làm kẻ hèn kém sinh kiêu mạn.
 
 ## Chỗ khác nhau giữa bản Việt và Pāḷi
 
@@ -160,7 +160,7 @@ Con tắc kè trên cổng chào được nửa đồng tiền rồi đâm ra ư
 
 ## Ý nghĩa
 
-Phẩm Thân Thiết xoay quanh một câu hỏi: nên gần ai. Kẻ đê tiện dù được nuôi dưỡng lâu năm vẫn quay lại hại (Ja 161, Ja 162), còn bậc chân nhân thì đem lại an lạc. Ja 165 thêm một lớp: biết cảnh giác, không để sự thân quen làm mình buông lơi.
+Phẩm Thân Thiết xoay quanh một câu hỏi: nên gần ai. Kẻ đê tiện dù sống chung thời gian dài vẫn làm điều ác độc (Ja 161, Ja 162), còn bậc chân nhân thì đem lại an lạc. Ja 165 thêm một lớp: biết cảnh giác, không để sự thân quen làm mình buông lơi.
 
 Giữa phẩm là hai bài kệ về cái chết: không có nơi nào chưa từng có người chết (Ja 166), và không ai thấy trước thời điểm chết nên chớ hoãn việc tu (Ja 167). Phẩm khép lại bằng tâm từ vô lượng (Ja 169) như chỗ nương tựa vững nhất.
 

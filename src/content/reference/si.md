@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-si-hero-v1.webp"
 group: phien-nao
 summary: "Sự mê mờ không thấy đúng như thật, căn bản bất thiện thứ ba trong tam độc; gần nghĩa với vô minh. Đoạn tận si là một mặt của Niết-bàn."
 posts:
+  - slug: "ja211-220-pham-dam-co-birana"
+    title: "Bổn Sanh Ja 211-220: Phẩm Đám Cỏ Bīraṇa (Bīraṇatthambhavagga)"
   - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-2"
     title: "Pe 6 (phần 2) - Chín thuật ngữ bất thiện: vô minh, hữu ái, tham, sân, si và bốn sự trái khuấy (Tam Tạng Chỉ Nam)"
   - slug: "pe3-su-xac-dinh-kinh-phan-1"
