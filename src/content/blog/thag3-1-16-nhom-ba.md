@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** Nhóm Ba gồm mười sáu vị: Aṅgaṇikabhāradvāja, Paccaya, Bakkula, Dhaniya, Mātaṅgaputta, Khujjasobhita, Vāraṇa, Passika, Yasoja, Sāṭimattiya, Upāli, Uttarapāla, Abhibhūta, Gotama, Hārita và Vimala. Có lời thệ không rời trú xá, con rắn trong hang chuột, một vị như Phạm Thiên.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** Thag 3.16 (Vimala) tương đương [Iti 78](/blog/iti78-kinh-hoi-tu-theo-gioi/) và Thag 2.14 ở [Thag 2.11-2.20](/blog/thag2-11-20-nhom-hai-pham-thu-hai/). Thag 3.3 và 3.15 trùng nhau, tương đương SN 1.35 và một số Jātaka; bài kệ Ja 71 (Bổn sanh Cây Varaṇa) có trên site: [Bổn Sanh Ja 71-80, Phẩm Cây Varaṇa](/blog/ja71-80-pham-cay-varana/). Thag 3.13 tương đương SN 6.14, DN 16; Thag 3.5 tương đương DN 31 (site chưa có bài).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** Thag 3.16 (Vimala) tương đương [Iti 78](/blog/iti78-kinh-hoi-tu-theo-gioi/) và Thag 2.14 ở [Thag 2.11-2.20](/blog/thag2-11-20-nhom-hai-pham-thu-hai/). Thag 3.3 và 3.15 trùng nhau, tương đương SN 1.35 và một số Jātaka; bài kệ Ja 71 (Bổn sanh Cây Varaṇa) có trên site: [Bổn Sanh Ja 71-80, Phẩm Cây Varaṇa](/blog/ja71-80-pham-cay-varana/); bài kệ thứ hai Ja 320 (Bổn sanh Vật Dễ Thí Bỏ) cũng có: [Bổn Sanh Ja 311-320, Phẩm Cây Pucimanda](/blog/ja311-320-pham-cay-pucimanda/). Thag 3.13 tương đương SN 6.14, DN 16; Thag 3.5 tương đương DN 31 (site chưa có bài).
 
 ## Mục lục Trưởng Lão Tăng Kệ trên site
 

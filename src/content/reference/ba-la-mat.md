@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-ba-la-mat-hero-v1.webp"
 group: dai-thua
 summary: "Những pháp Bồ-tát tu đến chỗ trọn vẹn để thành Phật: mười pháp theo truyền thống Pāḷi, sáu (hoặc mười) theo Đại Thừa."
 posts:
+  - slug: "ja311-320-pham-cay-pucimanda"
+    title: "Bổn Sanh Ja 311-320: Phẩm Cây Pucimanda (Pucimandavagga)"
   - slug: "thi-ap28-ky-su-ve-yasodhara"
     title: "Thi-ap 28 - Ký Sự về Yasodharā: người vợ đồng hành với Bồ Tát từ thời đức Phật Dīpaṅkara (Thánh Nhân Ký Sự)"
   - slug: "tha-ap1-phat-toan-giac-ky-su"

@@ -4,6 +4,8 @@ type: thuat-ngu
 group: tang-doan
 summary: "Sống hòa hợp, hoan hỷ, không tranh cãi, 'như nước với sữa' — nền tảng đời sống Tăng đoàn."
 posts:
+  - slug: "ja281-290-pham-chinh-giua"
+    title: "Bổn Sanh Ja 281-290: Phẩm Chính Giữa (Abbhantaravagga)"
   - slug: "thi-ap17-ky-su-ve-mahapajapati-gotami"
     title: "Thi-ap 17 - Ký Sự về Mahāpajāpatī Gotamī: lời từ biệt và sự viên tịch của người mẹ nuôi đức Phật (Thánh Nhân Ký Sự)"
   - slug: "tha-ap1-phat-toan-giac-ky-su"

@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-chanh-mang-hero-v1.webp"
 group: tu-tap
 summary: "Chi thứ năm của Bát Chánh Đạo: đoạn trừ tà mạng, nuôi sống bằng cách chân chánh, không lừa dối, không làm hại."
 posts:
+  - slug: "ja301-310-pham-hay-mo-ra"
+    title: "Bổn Sanh Ja 301-310: Phẩm Hãy Mở Ra (Vivaravagga)"
+  - slug: "ja281-290-pham-chinh-giua"
+    title: "Bổn Sanh Ja 281-290: Phẩm Chính Giữa (Abbhantaravagga)"
   - slug: "mil5-5-9-cau-hoi-ve-vat-thuc-do-tung-ke"
     title: "Mil 5.5.9 - Câu Hỏi về Vật Thực Do Tụng Kệ (Milinda Vấn Đạo, Gāthābhigītabhojanakathāpañha)"
   - slug: "mil5-5-7-cau-hoi-ve-ghatikara"

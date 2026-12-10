@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-sam-hoi-hero-v1.webp"
 group: tu-tap
 summary: "Thấy lỗi là lỗi, thú nhận đúng pháp và ngăn giữ về sau; theo DN 2 đó là sự tiến bộ trong luật của bậc Thánh."
 posts:
+  - slug: "ja311-320-pham-cay-pucimanda"
+    title: "Bổn Sanh Ja 311-320: Phẩm Cây Pucimanda (Pucimandavagga)"
   - slug: "tha-ap8-ky-su-ve-truong-lao-upali"
     title: "Tha-ap 8 - Ký Sự về Trưởng Lão Upāli: từ người thợ cạo đến vị đứng đầu về Luật (Thánh Nhân Ký Sự)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-9"

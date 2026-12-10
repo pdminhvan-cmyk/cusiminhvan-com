@@ -4,6 +4,10 @@ type: nhan-vat
 aliases: ["Sakka", "Đế Thích", "Thiên chủ Đế Thích", "Kosiya"]
 summary: "Vị đứng đầu chư thiên cõi trời Ba mươi ba (Tāvatiṁsa); trong MN37 đến hỏi Phật về ái tận giải thoát, còn được gọi bằng tên tộc Kosiya."
 posts:
+  - slug: "ja301-310-pham-hay-mo-ra"
+    title: "Bổn Sanh Ja 301-310: Phẩm Hãy Mở Ra (Vivaravagga)"
+  - slug: "ja291-300-pham-cai-hu"
+    title: "Bổn Sanh Ja 291-300: Phẩm Cái Hũ (Kumbhavagga)"
   - slug: "ja261-270-pham-hoa-sen"
     title: "Bổn Sanh Ja 261-270: Phẩm Hoa Sen (Padumavagga)"
   - slug: "ja241-250-pham-cho-rung"

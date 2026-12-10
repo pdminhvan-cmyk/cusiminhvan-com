@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Các Con Trai Nhà Triệu Phú* (<span class="pali">Seṭṭhiputtapetavatthu</span>). Người bị nung nấu hỏi: "Tổng cộng là sáu mươi ngàn năm tròn, khi nào sẽ là sự chấm dứt cho (chúng tôi) những người đang bị nung nấu ở địa ngục?" Người kia đáp: "sự chấm dứt không được nhìn thấy." Rồi họ tự trách: "Chúng tôi đã sống cuộc sống tồi tệ, chúng tôi đã không bố thí các vật đang có."
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương cho Pv 50. Trên site, câu chuyện duyên khởi của [Pháp Cú 60](/blog/phap-cu-60-luan-hoi-dai-voi-ke-ngu/) cũng kể bốn người con nhà giàu chịu khổ trong địa ngục với bốn tiếng kêu du, sa, na, so. Hai câu kệ cuối giống lời các ngạ quỷ ở [Pv 45 - Chuyện Nhóm Ngạ Quỷ](/blog/pv45-chuyen-nhom-nga-quy/). Chuyện kế tiếp: [Pv 51](/blog/pv51-chuyen-nga-quy-sau-muoi-ngan-qua-bua-ta/).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương cho Pv 50, nhưng ghi Ja 314 (Bổn sanh Địa Ngục Chậu Đồng, bốn bài kệ của những người bị nung trong địa ngục) có nhắc đến chuyện này: [Bổn Sanh Ja 311-320, Phẩm Cây Pucimanda](/blog/ja311-320-pham-cay-pucimanda/). Trên site, câu chuyện duyên khởi của [Pháp Cú 60](/blog/phap-cu-60-luan-hoi-dai-voi-ke-ngu/) cũng kể bốn người con nhà giàu chịu khổ trong địa ngục với bốn tiếng kêu du, sa, na, so. Hai câu kệ cuối giống lời các ngạ quỷ ở [Pv 45 - Chuyện Nhóm Ngạ Quỷ](/blog/pv45-chuyen-nhom-nga-quy/). Chuyện kế tiếp: [Pv 51](/blog/pv51-chuyen-nga-quy-sau-muoi-ngan-qua-bua-ta/).
 
 ## Mục lục Ngạ Quỷ Sự trên site
 

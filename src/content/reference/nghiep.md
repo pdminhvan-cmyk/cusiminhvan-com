@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-nghiep-hero-v2.webp"
 group: nghiep-coi
 summary: "Hành động có chủ ý qua thân, khẩu, ý và quả báo của nó; chúng sanh là chủ nhân và thừa tự của nghiệp."
 posts:
+  - slug: "ja311-320-pham-cay-pucimanda"
+    title: "Bổn Sanh Ja 311-320: Phẩm Cây Pucimanda (Pucimandavagga)"
+  - slug: "ja301-310-pham-hay-mo-ra"
+    title: "Bổn Sanh Ja 301-310: Phẩm Hãy Mở Ra (Vivaravagga)"
   - slug: "ja221-230-pham-y-ca-sa"
     title: "Bổn Sanh Ja 221-230: Phẩm Y Ca-sa (Kāsāvavagga)"
   - slug: "ja181-190-pham-khong-the-sanh-bang"

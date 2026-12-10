@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Lomasakassapa* (<span class="pali">Buddha&shy;aviheṭhaka&shy;pañha</span>). Câu hỏi đối chọi: Phật nói tiền kiếp làm người, Ngài không hãm hại chúng sanh, nhưng khi là ẩn sĩ Lomasakassapa lại giết trăm mạng tế lễ Vājapeyya. Nagasena đáp: đó không phải bản tánh của Bồ Tát; ẩn sĩ vì thấy công chúa Candavatī mà tâm tán loạn như người điên, như lời kệ với Sayha cho thấy. Khi tâm trở lại, vị ấy xuất gia và sanh cõi Phạm Thiên.
 
-> 🔗 **Liên hệ trên site:** Một câu hỏi khác về giết hại và hình phạt xem [Mil 5.3.11 - Không Hãm Hại và Trấn Áp](/blog/mil5-3-11-cau-hoi-ve-khong-ham-hai-va-tran-ap/); về tế lễ giết hại xem [Pháp Cú 106](/blog/phap-cu-106-cung-duong-bac-tu-tap-hon-tram-nam-te-le/). Bài trước: [Mil 5.5.4](/blog/mil5-5-4-cau-hoi-ve-vi-lam-sanh-khoi-dao-lo/); bài kế: [Mil 5.5.6 - Chaddanta và Jotipāla](/blog/mil5-5-6-cau-hoi-ve-chaddanta-va-jotipala/).
+> 🔗 **Liên hệ trên site:** SuttaCentral ghi đoạn này có nhắc đến Ja 310 (Bổn sanh Quan Đại Thần Sayha, bài kệ "ta không mong muốn vùng đất có biển bao quanh"): [Bổn Sanh Ja 301-310, Phẩm Hãy Mở Ra](/blog/ja301-310-pham-hay-mo-ra/). Một câu hỏi khác về giết hại và hình phạt xem [Mil 5.3.11 - Không Hãm Hại và Trấn Áp](/blog/mil5-3-11-cau-hoi-ve-khong-ham-hai-va-tran-ap/); về tế lễ giết hại xem [Pháp Cú 106](/blog/phap-cu-106-cung-duong-bac-tu-tap-hon-tram-nam-te-le/). Bài trước: [Mil 5.5.4](/blog/mil5-5-4-cau-hoi-ve-vi-lam-sanh-khoi-dao-lo/); bài kế: [Mil 5.5.6 - Chaddanta và Jotipāla](/blog/mil5-5-6-cau-hoi-ve-chaddanta-va-jotipala/).
 
 ## Mục lục Milinda Vấn Đạo trên site
 

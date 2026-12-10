@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tri-gioi-hero-v1.webp"
 group: dai-thua
 summary: "Giữ giới trọn vẹn như giữ mạng sống; ba-la-mật thứ hai."
 posts:
+  - slug: "ja281-290-pham-chinh-giua"
+    title: "Bổn Sanh Ja 281-290: Phẩm Chính Giữa (Abbhantaravagga)"
   - slug: "ja11-20-pham-gioi"
     title: "Bổn Sanh Ja 11-20: Phẩm Giới (Sīlavagga)"
   - slug: "tha-ap-pham-2-pham-sihasanadayaka"

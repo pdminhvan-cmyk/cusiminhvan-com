@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Con Thỏ Hiền Trí* (<span class="pali">Sasa&shy;paṇḍita&shy;cariya</span>). Con thỏ hiền trí dạy khỉ, chó rừng và rái cá giữ ngày trai giới và bố thí. Không có gì ngoài cỏ, thỏ quyết dâng chính thân. Sakka hóa Bà-la-môn đến thử; thỏ bảo nhóm lửa rồi nhảy vào giữa ngọn lửa. Bài kết thúc bằng các kệ tóm tắt mười hạnh bố thí.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 316 (Sasa). Site chưa có bài Bổn Sanh (Jātaka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 316 (Sasa). Bốn bài kệ Ja 316 (Bổn sanh Con Thỏ) có trên site: [Bổn Sanh Ja 311-320, Phẩm Cây Pucimanda](/blog/ja311-320-pham-cay-pucimanda/).
 
 ## Mục lục Hạnh Tạng trên site
 

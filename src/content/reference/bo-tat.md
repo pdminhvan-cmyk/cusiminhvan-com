@@ -5,6 +5,14 @@ group: dai-thua
 aliases: ["Bodhisatta", "Bồ tát", "bậc giác hữu tình"]
 summary: "Pāḷi bodhisatta — chỉ bậc đang hướng đến giác ngộ; trong kinh Nikāya thường chỉ Đức Phật trong giai đoạn TRƯỚC khi thành đạo."
 posts:
+  - slug: "ja311-320-pham-cay-pucimanda"
+    title: "Bổn Sanh Ja 311-320: Phẩm Cây Pucimanda (Pucimandavagga)"
+  - slug: "ja301-310-pham-hay-mo-ra"
+    title: "Bổn Sanh Ja 301-310: Phẩm Hãy Mở Ra (Vivaravagga)"
+  - slug: "ja291-300-pham-cai-hu"
+    title: "Bổn Sanh Ja 291-300: Phẩm Cái Hũ (Kumbhavagga)"
+  - slug: "ja281-290-pham-chinh-giua"
+    title: "Bổn Sanh Ja 281-290: Phẩm Chính Giữa (Abbhantaravagga)"
   - slug: "ja271-280-pham-khu-rung"
     title: "Bổn Sanh Ja 271-280: Phẩm Khu Rừng (Araññavagga)"
   - slug: "ja261-270-pham-hoa-sen"

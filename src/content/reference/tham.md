@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-tham-hero-v1.webp"
 group: phien-nao
 summary: "Lòng muốn chiếm hữu, căn bản bất thiện thứ nhất trong tam độc; trong mười nghiệp đạo là ý nghiệp mong tài vật của người khác thành của mình."
 posts:
+  - slug: "ja291-300-pham-cai-hu"
+    title: "Bổn Sanh Ja 291-300: Phẩm Cái Hũ (Kumbhavagga)"
+  - slug: "ja281-290-pham-chinh-giua"
+    title: "Bổn Sanh Ja 281-290: Phẩm Chính Giữa (Abbhantaravagga)"
   - slug: "ja271-280-pham-khu-rung"
     title: "Bổn Sanh Ja 271-280: Phẩm Khu Rừng (Araññavagga)"
   - slug: "ja261-270-pham-hoa-sen"

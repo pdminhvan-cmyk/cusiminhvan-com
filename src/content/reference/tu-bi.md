@@ -4,6 +4,8 @@ type: thuat-ngu
 group: tu-tap
 summary: "Từ (mang lại an vui) và Bi (làm vơi khổ đau) cho chúng sinh — phẩm chất cốt lõi của người tu."
 posts:
+  - slug: "ja281-290-pham-chinh-giua"
+    title: "Bổn Sanh Ja 281-290: Phẩm Chính Giữa (Abbhantaravagga)"
   - slug: "ja71-80-pham-cay-varana"
     title: "Bổn Sanh Ja 71-80: Phẩm Cây Varaṇa (Varuṇavagga)"
   - slug: "tha-ap2-phat-doc-giac-ky-su"

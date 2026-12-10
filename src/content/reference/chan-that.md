@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-chan-that-hero-v1.webp"
 group: tu-tap
 summary: "Nói và giữ đúng sự thật, không đổi lời; ba-la-mật thứ bảy."
 posts:
+  - slug: "ja311-320-pham-cay-pucimanda"
+    title: "Bổn Sanh Ja 311-320: Phẩm Cây Pucimanda (Pucimandavagga)"
   - slug: "mil5-1-5-vua-sivi-bo-thi-mat"
     title: "Mil 5.1.5 - Câu Hỏi về Sự Bố Thí Mắt của Đức Vua Sivi (Milinda Vấn Đạo, Sivirājacakkhudānapañha)"
 related: []

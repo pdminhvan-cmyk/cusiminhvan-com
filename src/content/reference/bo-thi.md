@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-bo-thi-hero-v1.webp"
 group: dai-thua
 summary: "Cho ra vật chất, sự không sợ hãi hay pháp; ba-la-mật thứ nhất, cho mà không giữ lại."
 posts:
+  - slug: "ja301-310-pham-hay-mo-ra"
+    title: "Bổn Sanh Ja 301-310: Phẩm Hãy Mở Ra (Vivaravagga)"
   - slug: "ja271-280-pham-khu-rung"
     title: "Bổn Sanh Ja 271-280: Phẩm Khu Rừng (Araññavagga)"
   - slug: "ja241-250-pham-cho-rung"
