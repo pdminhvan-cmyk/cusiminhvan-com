@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-nhan-nhuc-hero-v1.webp"
 group: dai-thua
 summary: "Chịu được lời khen chê, nóng lạnh, kể cả bị hại, mà tâm không sân; ba-la-mật thứ sáu (Pāḷi), thứ ba (Đại Thừa)."
 posts:
+  - slug: "ja151-160-pham-cung-ran"
+    title: "Bổn Sanh Ja 151-160: Phẩm Cứng Rắn (Daḷhavagga)"
   - slug: "tha-ap8-ky-su-ve-truong-lao-upali"
     title: "Tha-ap 8 - Ký Sự về Trưởng Lão Upāli: từ người thợ cạo đến vị đứng đầu về Luật (Thánh Nhân Ký Sự)"
   - slug: "mil5-5-8-cau-hoi-ve-loi-noi-la-ba-la-mon-va-la-vua"

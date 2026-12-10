@@ -13,7 +13,7 @@ faq:
   - { q: "Ud 2.8 kể chuyện gì?", a: "Suppavāsā, con gái dòng Koliya, mang thai bảy năm và đau đẻ bảy ngày. Bà nhờ chồng đến đảnh lễ Đức Phật; với lời chúc của Ngài, bà sinh con an lành, rồi cúng dường chư Tăng bảy ngày." }
   - { q: "Tôn giả Moggallāna làm gì trong kinh?", a: "Một cư sĩ hộ trì Tôn giả Mahā Moggallāna đã thỉnh trai Tăng trước. Tôn giả thuyết phục ông nhường lượt, bảo đảm cho ông về tài sản và thọ mạng, còn lòng tin thì ông phải tự bảo đảm." }
   - { q: "Lời cảm hứng của Ud 2.8 nói gì?", a: "Cái không vui mang dáng vui, cái không đáng yêu mang dáng đáng yêu, khổ mang dáng lạc, và chúng chế ngự người phóng dật." }
-  - { q: "Ud 2.8 có kinh tương đương không?", a: "Theo SuttaCentral: Jātaka 100 (Asātarūpa), Udānavarga 5 và các bản Hán. Trên site chưa có các bản này." }
+  - { q: "Ud 2.8 có kinh tương đương không?", a: "Theo SuttaCentral: Jātaka 100 (Asātarūpa), Udānavarga 5 và các bản Hán. Bài kệ Ja 100 có trên site: [Bổn Sanh Ja 91-100, Phẩm Đã Được Thoa Vào](/blog/ja91-100-pham-da-duoc-thoa-vao/); Udānavarga và các bản Hán chưa có." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.8"
 draft: false
 ---

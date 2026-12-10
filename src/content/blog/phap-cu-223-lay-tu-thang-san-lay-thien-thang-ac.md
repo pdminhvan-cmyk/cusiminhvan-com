@@ -61,6 +61,7 @@ Lời Uttarā tự nhủ — nếu còn một mảy sân thì bơ sẽ làm ph�
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 25 **Phẫn Nộ** <span class="han">忿怒品</span>, câu <span class="han">忍辱勝恚，善勝不善，勝者能施，至誠勝欺</span> (T 0568a09–a10, SuttaCentral xếp là Verse 409). Bốn vế Hán khớp sát bốn vế Pāḷi: *thiện thắng bất thiện · người thắng hay bố thí · chí thành thắng dối gạt*; riêng vế đầu bản Hán dịch là <span class="han">忍辱勝恚</span> ("nhẫn nhục thắng sân"), nhấn vào đức nhẫn thay vì chữ "không giận" (<span class="pali">akkodha</span>) của Pāḷi — ý vẫn là một.
 - **English:** *Dhammapada* 223, bản dịch Bhikkhu Sujato: *"Defeat anger with kindness, villainy with virtue, stinginess with giving, and lies with truth."*
 - **Thiên Cung Sự:** [Vv 15 - Thiên Cung của Uttarā](/blog/vv15-thien-cung-cua-uttara/) và [Vv 16 - Thiên Cung của Sirimā](/blog/vv16-thien-cung-cua-sirima/).
+- **Bổn Sanh:** SuttaCentral ghi bài kệ thứ hai của Ja 151 (Bổn sanh Giáo Giới Đức Vua) song song với câu này: [Bổn Sanh Ja 151-160, Phẩm Cứng Rắn](/blog/ja151-160-pham-cung-ran/).
 
 ## Tra cứu trong bài
 

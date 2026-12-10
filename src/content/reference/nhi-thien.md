@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-nhi-thien-hero-v1.webp"
 group: tu-tap
 summary: "Tầng thiền thứ hai: tầm tứ lắng xuống, tâm nội tĩnh nhất tâm, hỷ lạc do định sanh."
-posts: []
+posts:
+  - slug: "ja131-140-pham-khong-tiep-nhan"
+    title: "Bổn Sanh Ja 131-140: Phẩm Không Tiếp Nhận (Asampadānavagga)"
 related: []
 updated: 2026-11-27
 pali: "dutiya jhāna"
