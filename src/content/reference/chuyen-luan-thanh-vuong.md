@@ -5,6 +5,14 @@ group: tang-doan
 aliases: ["Chuyển Luân Vương", "cakkavatti", "Chuyển luân Thánh vương"]
 summary: "Vị vua lý tưởng cai trị bằng Chánh pháp, đủ bảy món báu; một trong hai con đường của bậc có đủ ba mươi hai Đại nhân tướng."
 posts:
+  - slug: "tha-ap-pham-16-pham-bandhujivaka"
+    title: "Tha-ap phẩm 16 - Phẩm Bandhujīvaka: hoa buộc bằng sợi chỉ, người chạy trốn đảnh lễ cội Bồ Đề, quét đường dựng cờ (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-15-pham-atichattiya"
+    title: "Tha-ap phẩm 15 - Phẩm Atichattiya: lọng chồng trên bảo tháp, cột cờ, viền rào ngọc trai, san đường và tấm ván gỗ trầm (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-14-pham-sobhita"
+    title: "Tha-ap phẩm 14 - Phẩm Sobhita: ngợi ca trí tuệ đức Phật, cúng dường trí tuệ, kim-sỉ-điểu dâng trầm hương (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-13-pham-sereyyaka"
+    title: "Tha-ap phẩm 13 - Phẩm Sereyyaka: hoa tung lên thành mái che, tháp hoa của vị thầy lâm bệnh, điềm lành khi Bồ Tát đản sanh (Thánh Nhân Ký Sự)"
   - slug: "thi-ap-pham-4-pham-khattiya"
     title: "Thi-ap phẩm 4 - Phẩm Khattiyā: Sukkā thuyết Pháp, mẹ của Sigālaka, Abhirūpanandā, Aḍḍhakāsī, Puṇṇikā và Ambapālī (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-12-pham-mahaparivara"

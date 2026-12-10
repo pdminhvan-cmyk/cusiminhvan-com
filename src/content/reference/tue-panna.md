@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-tue-panna-hero-v1.webp"
 group: tu-tap
 summary: "Trí biết như thật bốn Thánh đế và sự sanh diệt các pháp; căn và lực chủ đạo trong Ngũ căn, Ngũ lực."
 posts:
+  - slug: "tha-ap-pham-14-pham-sobhita"
+    title: "Tha-ap phẩm 14 - Phẩm Sobhita: ngợi ca trí tuệ đức Phật, cúng dường trí tuệ, kim-sỉ-điểu dâng trầm hương (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-13-pham-sereyyaka"
+    title: "Tha-ap phẩm 13 - Phẩm Sereyyaka: hoa tung lên thành mái che, tháp hoa của vị thầy lâm bệnh, điềm lành khi Bồ Tát đản sanh (Thánh Nhân Ký Sự)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-4"
     title: "Pe 8 (phần 4) - Phối hợp cách truyền đạt: Kinh Mahānāma dòng Sakya, tín, giới, xả thí và tuệ (Tam Tạng Chỉ Nam)"
   - slug: "pe5-phan-tich-cach-truyen-dat-phan-1"

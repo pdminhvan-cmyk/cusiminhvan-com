@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-bat-phong-dat-hero-v1.webp"
 group: tu-tap
 summary: "Sống không buông lung: luôn tỉnh thức, giữ tâm trong điều thiện và tinh cần tu tập; kinh ví như dấu chân voi bao trùm mọi dấu chân khác."
 posts:
+  - slug: "tha-ap-pham-13-pham-sereyyaka"
+    title: "Tha-ap phẩm 13 - Phẩm Sereyyaka: hoa tung lên thành mái che, tháp hoa của vị thầy lâm bệnh, điềm lành khi Bồ Tát đản sanh (Thánh Nhân Ký Sự)"
   - slug: "ne9-cach-truyen-dat-bang-bon-su-dan-tran"
     title: "Ne 9 - Cách Truyền Đạt Bằng Bốn Sự Dàn Trận (Cẩm Nang Học Phật)"
 related: []
