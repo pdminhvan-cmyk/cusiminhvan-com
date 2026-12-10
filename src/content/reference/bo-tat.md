@@ -5,6 +5,8 @@ group: dai-thua
 aliases: ["Bodhisatta", "Bồ tát", "bậc giác hữu tình"]
 summary: "Pāḷi bodhisatta — chỉ bậc đang hướng đến giác ngộ; trong kinh Nikāya thường chỉ Đức Phật trong giai đoạn TRƯỚC khi thành đạo."
 posts:
+  - slug: "thi-ap28-ky-su-ve-yasodhara"
+    title: "Thi-ap 28 - Ký Sự về Yasodharā: người vợ đồng hành với Bồ Tát từ thời đức Phật Dīpaṅkara (Thánh Nhân Ký Sự)"
   - slug: "mil6-3-2-cau-hoi-ve-viec-hanh-kho-hanh"
     title: "Mil 6.3.2 - Câu Hỏi về Việc Hành Khổ Hạnh (Milinda Vấn Đạo, Dukkarakārikapañha)"
   - slug: "mil6-3-1b-bo-thi-vuot-troi-cua-vessantara"

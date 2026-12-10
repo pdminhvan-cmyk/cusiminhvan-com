@@ -5,6 +5,8 @@ group: qua-vi
 aliases: ["tam minh", "tevijjā", "三明"]
 summary: "Ba trí chứng được trong đêm thành đạo: Túc mạng minh, Thiên nhãn minh (sanh tử trí) và Lậu tận minh."
 posts:
+  - slug: "thi-ap28-ky-su-ve-yasodhara"
+    title: "Thi-ap 28 - Ký Sự về Yasodharā: người vợ đồng hành với Bồ Tát từ thời đức Phật Dīpaṅkara (Thánh Nhân Ký Sự)"
   - slug: "mil6-4-1d-cu-dan-thanh-pho-giao-phap"
     title: "Mil 6.4.1 (Phần 4) - Cư Dân Thành Phố Giáo Pháp (Milinda Vấn Đạo, Anumānapañha)"
   - slug: "mil5-1-10-cau-hoi-ve-nang-luc-than-thong"

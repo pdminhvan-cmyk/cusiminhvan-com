@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-bo-thi-hero-v1.webp"
 group: dai-thua
 summary: "Cho ra vật chất, sự không sợ hãi hay pháp; ba-la-mật thứ nhất, cho mà không giữ lại."
 posts:
+  - slug: "thi-ap28-ky-su-ve-yasodhara"
+    title: "Thi-ap 28 - Ký Sự về Yasodharā: người vợ đồng hành với Bồ Tát từ thời đức Phật Dīpaṅkara (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap1-phat-toan-giac-ky-su"
+    title: "Tha-ap 1 - Phật Toàn Giác Ký Sự: đức Phật kể về việc cúng dường bằng tâm ý và các pháp toàn hảo (Thánh Nhân Ký Sự)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-16"
     title: "Pe 8 (phần 16) - Phối hợp cách truyền đạt: \"Phước thiện tăng trưởng cho người bố thí\" (Tam Tạng Chỉ Nam)"
   - slug: "pe3-su-xac-dinh-kinh-phan-1"

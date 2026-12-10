@@ -8,7 +8,11 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-vo-ngai-giai-hero-v1.webp"
 group: qua-vi
 summary: "Bốn loại trí phân tích không bị ngăn ngại: về nghĩa, về pháp, về ngôn từ và về biện tài; nhờ đó người tu hiểu sâu và giảng giải pháp rõ ràng."
-posts: []
+posts:
+  - slug: "thi-ap28-ky-su-ve-yasodhara"
+    title: "Thi-ap 28 - Ký Sự về Yasodharā: người vợ đồng hành với Bồ Tát từ thời đức Phật Dīpaṅkara (Thánh Nhân Ký Sự)"
+  - slug: "thi-ap17-ky-su-ve-mahapajapati-gotami"
+    title: "Thi-ap 17 - Ký Sự về Mahāpajāpatī Gotamī: lời từ biệt và sự viên tịch của người mẹ nuôi đức Phật (Thánh Nhân Ký Sự)"
 related: []
 updated: 2026-11-27
 pali: "paṭisambhidā"

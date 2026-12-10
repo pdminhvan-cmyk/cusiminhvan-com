@@ -5,6 +5,8 @@ group: phien-nao
 aliases: ["lậu hoặc", "āsava", "lậu", "ô nhiễm ngấm ngầm"]
 summary: "Những phiền não 'chảy rỉ' ngấm ngầm trong tâm, ủ lâu như men rượu; kinh thường nêu ba loại: dục lậu, hữu lậu, vô minh lậu (gộp thêm tà kiến lậu thành bốn)."
 posts:
+  - slug: "tha-ap3-ky-su-ve-truong-lao-sariputta"
+    title: "Tha-ap 3 - Ký Sự về Trưởng Lão Sāriputta: ẩn sĩ ngợi ca trí tuệ đức Phật Anomadassī đến vị Tướng Quân Chánh Pháp (Thánh Nhân Ký Sự)"
   - slug: "pe8-phan-tich-kinh-phan-1"
     title: "Pe 8 - Phân Tích Kinh (phần 1): bốn lối thực hành và phương pháp \"sự tiêu khiển của các sư tử\" (Tam Tạng Chỉ Nam)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-9"

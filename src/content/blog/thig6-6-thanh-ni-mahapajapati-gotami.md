@@ -12,14 +12,14 @@ heroAlt: "Vị Ni trưởng lão cao tuổi dẫn đoàn đông chư Ni đi châ
 faq:
   - { q: "Kệ Thig 6.6 nói gì?", a: "Theo bản Việt Ngài Tỳ khưu Indacanda, Thánh ni Mahāpajāpatī Gotamī kính lễ Đức Phật đã giúp mình và nhiều người thoát khổ, tuyên bố khổ đã được biết toàn diện, Đạo Lộ tám chi phần đã tu tập, sự Tịch Diệt đã chạm đến, và không còn tái sanh." }
   - { q: "Thế nào là sự lễ bái đến chư Phật theo bài kệ?", a: "Pali Samagge sāvake passe, esā buddhāna vandanā; bản Việt nói nhìn thấy các vị Thinh Văn tinh tấn, cương quyết, ra sức vững chãi, có sự hợp nhất, điều này là sự lễ bái đến chư Phật." }
-  - { q: "Thig 6.6 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 6.6 tương đương Thi-ap 17 (Apadāna), Thag 5.8 và g3dhp 21-30; cả ba chưa có bài trên site." }
+  - { q: "Thig 6.6 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 6.6 tương đương Thi-ap 17 (Apadāna), Thag 5.8 và g3dhp 21-30; Thi-ap 17 đã có bài trên site (Ký Sự về Mahāpajāpatī Gotamī), Thag 5.8 và g3dhp chưa có." }
 source: "SuttaCentral - Therigatha 6.6 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
 ---
 
 > **Tóm tắt nhanh:** "Bạch đức Phật, bậc Anh Hùng, đấng Vô Thượng của tất cả chúng sanh, xin kính lễ Ngài"; Thánh ni Mahāpajāpatī Gotamī tuyên bố: "Việc luân hồi tái sanh đã được triệt tiêu, giờ đây không còn tái sanh nữa."
 
-> 📚 **Kinh tương đương (theo SuttaCentral):** Thi-ap 17 (Apadāna), Thag 5.8, g3dhp 21-30 (đều chưa có bài trên site).
+> 📚 **Kinh tương đương (theo SuttaCentral):** [Thi-ap 17 - Ký Sự về Mahāpajāpatī Gotamī](/blog/thi-ap17-ky-su-ve-mahapajapati-gotami/) (Apadāna), Thag 5.8, g3dhp 21-30 (hai bản sau chưa có bài trên site).
 
 ## Mục lục Trưởng Lão Ni Kệ trên site
 
@@ -99,6 +99,7 @@ Người mẹ nuôi đảnh lễ người con, và nói thẳng rằng trong vò
 ## Đối chiếu các tạng
 
 - **Milinda Vấn Đạo:** [Mil 6.1.2 - Câu Hỏi về Tấm Vải của Bà Gotamī](/blog/mil6-1-2-cau-hoi-ve-tam-vai-cua-ba-gotami/): bà Mahāpajāpatī Gotamī tự tay dệt tấm vải dâng Phật, Phật bảo đem cúng Hội Chúng (cùng nhân vật).
+- **Thánh Nhân Ký Sự:** [Thi-ap 17 - Ký Sự về Mahāpajāpatī Gotamī](/blog/thi-ap17-ky-su-ve-mahapajapati-gotami/): ký sự của chính bà Gotamī: lời từ biệt đức Phật, tiền thân thời đức Phật Padumuttara, lễ viên tịch (SuttaCentral ghi tương đương Thig 6.6).
 
 ## Tra cứu trong bài
 

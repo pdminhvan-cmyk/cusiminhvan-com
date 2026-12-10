@@ -4,6 +4,10 @@ type: nhan-vat
 aliases: ["Mục-kiền-liên", "Moggallāna", "Đại Mục-kiền-liên", "Mahāmoggallāna"]
 summary: "Một trong hai vị đệ tử tối thắng của Đức Phật, bậc thần thông đệ nhất; cùng Tôn giả Sāriputta là 'cặp đệ tử' thượng thủ. Người thuyết Kinh Tư Lượng (MN15)."
 posts:
+  - slug: "thi-ap28-ky-su-ve-yasodhara"
+    title: "Thi-ap 28 - Ký Sự về Yasodharā: người vợ đồng hành với Bồ Tát từ thời đức Phật Dīpaṅkara (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap3-ky-su-ve-truong-lao-sariputta"
+    title: "Tha-ap 3 - Ký Sự về Trưởng Lão Sāriputta: ẩn sĩ ngợi ca trí tuệ đức Phật Anomadassī đến vị Tướng Quân Chánh Pháp (Thánh Nhân Ký Sự)"
   - slug: "mil5-5-9-cau-hoi-ve-vat-thuc-do-tung-ke"
     title: "Mil 5.5.9 - Câu Hỏi về Vật Thực Do Tụng Kệ (Milinda Vấn Đạo, Gāthābhigītabhojanakathāpañha)"
   - slug: "mil5-4-10-cau-hoi-ve-ban-the-toan-tri-cua-nhu-lai"

@@ -128,6 +128,7 @@ Bài kệ của vị đệ tử trí tuệ bậc nhất lại bắt đầu bằn
 ## Đối chiếu các tạng
 
 - **Milinda Vấn Đạo:** [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/): Nāgasena dẫn kệ “Tôi không vui thích sự chết…” của Tôn giả Sāriputta khi giải thọ của bậc A-la-hán (dẫn kệ).
+- **Thánh Nhân Ký Sự:** [Tha-ap 3 - Ký Sự về Trưởng Lão Sāriputta](/blog/tha-ap3-ky-su-ve-truong-lao-sariputta/): ký sự của chính Tôn giả Sāriputta: tiền thân ẩn sĩ ngợi ca trí tuệ đức Phật Anomadassī, câu kệ của Tôn giả Assaji (cùng nhân vật).
 
 ## Tra cứu trong bài
 

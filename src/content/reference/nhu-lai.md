@@ -3,6 +3,10 @@ term: "Như Lai (Tathāgata)"
 type: nhan-vat
 summary: "Danh hiệu Đức Phật tự xưng; trong MN1 là hạng thứ tư — đã liễu tri mọi pháp."
 posts:
+  - slug: "tha-ap3-ky-su-ve-truong-lao-sariputta"
+    title: "Tha-ap 3 - Ký Sự về Trưởng Lão Sāriputta: ẩn sĩ ngợi ca trí tuệ đức Phật Anomadassī đến vị Tướng Quân Chánh Pháp (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap1-phat-toan-giac-ky-su"
+    title: "Tha-ap 1 - Phật Toàn Giác Ký Sự: đức Phật kể về việc cúng dường bằng tâm ý và các pháp toàn hảo (Thánh Nhân Ký Sự)"
   - slug: "mil6-2-8-cau-hoi-ve-su-quy-dinh-dieu-hoc"
     title: "Mil 6.2.8 - Câu Hỏi về Sự Quy Định Điều Học (Milinda Vấn Đạo, Anavasesasikkhāpadapañha)"
   - slug: "mil6-2-3-cau-hoi-ve-su-that-niem-cua-vi-a-la-han"

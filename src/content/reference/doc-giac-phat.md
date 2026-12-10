@@ -5,6 +5,8 @@ group: qua-vi
 aliases: ["Paccekabuddha", "Bích Chi Phật", "Duyên Giác"]
 summary: "Bậc tự mình giác ngộ Bốn Thánh đế, không nhờ thầy và vào thời không có giáo pháp của một vị Chánh Đẳng Giác; nhưng không lập giáo đoàn, không chuyển pháp luân rộng rãi."
 posts:
+  - slug: "tha-ap1-phat-toan-giac-ky-su"
+    title: "Tha-ap 1 - Phật Toàn Giác Ký Sự: đức Phật kể về việc cúng dường bằng tâm ý và các pháp toàn hảo (Thánh Nhân Ký Sự)"
   - slug: "nidd2-23-dien-giai-kinh-sung-te-giac-phan-2"
     title: "Nidd 2.23 - Diễn Giải Kinh Sừng Tê Giác, phần 2 (Tiểu Diễn Giải)"
   - slug: "nidd2-23-dien-giai-kinh-sung-te-giac-phan-1"

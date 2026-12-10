@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tu-niem-xu-hero-v2.webp"
 group: tu-tap
 summary: "Bốn chỗ an trú chánh niệm: quán thân trên thân, thọ trên thọ, tâm trên tâm, pháp trên pháp."
 posts:
+  - slug: "thi-ap17-ky-su-ve-mahapajapati-gotami"
+    title: "Thi-ap 17 - Ký Sự về Mahāpajāpatī Gotamī: lời từ biệt và sự viên tịch của người mẹ nuôi đức Phật (Thánh Nhân Ký Sự)"
   - slug: "pe8-phan-tich-kinh-phan-1"
     title: "Pe 8 - Phân Tích Kinh (phần 1): bốn lối thực hành và phương pháp \"sự tiêu khiển của các sư tử\" (Tam Tạng Chỉ Nam)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-8"

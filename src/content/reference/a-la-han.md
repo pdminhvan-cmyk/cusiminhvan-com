@@ -4,6 +4,12 @@ type: thuat-ngu
 group: qua-vi
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "thi-ap28-ky-su-ve-yasodhara"
+    title: "Thi-ap 28 - Ký Sự về Yasodharā: người vợ đồng hành với Bồ Tát từ thời đức Phật Dīpaṅkara (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap3-ky-su-ve-truong-lao-sariputta"
+    title: "Tha-ap 3 - Ký Sự về Trưởng Lão Sāriputta: ẩn sĩ ngợi ca trí tuệ đức Phật Anomadassī đến vị Tướng Quân Chánh Pháp (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap1-phat-toan-giac-ky-su"
+    title: "Tha-ap 1 - Phật Toàn Giác Ký Sự: đức Phật kể về việc cúng dường bằng tâm ý và các pháp toàn hảo (Thánh Nhân Ký Sự)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-15"
     title: "Pe 8 (phần 15) - Phối hợp cách truyền đạt: lợi ích của các pháp đã lóng tai nghe (Tam Tạng Chỉ Nam)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-14"

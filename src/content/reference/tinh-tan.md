@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-tinh-tan-hero-v1.webp"
 group: tu-tap
 summary: "Sức nỗ lực bền bỉ đoạn ác, làm thiện; có mặt trong năm nhóm của 37 phẩm trợ đạo, cần giữ ở mức quân bình."
 posts:
+  - slug: "thi-ap17-ky-su-ve-mahapajapati-gotami"
+    title: "Thi-ap 17 - Ký Sự về Mahāpajāpatī Gotamī: lời từ biệt và sự viên tịch của người mẹ nuôi đức Phật (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap1-phat-toan-giac-ky-su"
+    title: "Tha-ap 1 - Phật Toàn Giác Ký Sự: đức Phật kể về việc cúng dường bằng tâm ý và các pháp toàn hảo (Thánh Nhân Ký Sự)"
   - slug: "pe3-su-xac-dinh-kinh-phan-2"
     title: "Pe 3 (phần 2) - Xác định thân, khẩu, ý nghiệp và năm quyền tín, tấn, niệm, định, tuệ (Tam Tạng Chỉ Nam)"
   - slug: "ne10-cach-truyen-dat-bang-su-xoay-van"

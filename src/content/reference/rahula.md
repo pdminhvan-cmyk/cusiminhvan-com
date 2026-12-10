@@ -3,6 +3,10 @@ term: "Tôn giả Rāhula (La-hầu-la)"
 type: nhan-vat
 summary: "Con trai của Đức Phật, xuất gia từ nhỏ; người được dạy 'dù nói đùa cũng không nói dối' trong MN61 và MA14, và được dạy năm giới, tu tập như đất và niệm hơi thở trong MN62; trong MN147, tâm Rāhula giải thoát khỏi các lậu hoặc ngay trong khi Thế Tôn giảng bài hỏi đáp về sáu căn."
 posts:
+  - slug: "thi-ap28-ky-su-ve-yasodhara"
+    title: "Thi-ap 28 - Ký Sự về Yasodharā: người vợ đồng hành với Bồ Tát từ thời đức Phật Dīpaṅkara (Thánh Nhân Ký Sự)"
+  - slug: "thi-ap17-ky-su-ve-mahapajapati-gotami"
+    title: "Thi-ap 17 - Ký Sự về Mahāpajāpatī Gotamī: lời từ biệt và sự viên tịch của người mẹ nuôi đức Phật (Thánh Nhân Ký Sự)"
   - slug: "mil7-7-pham-nhen"
     title: "Mil 7.7 - Phẩm Nhện (Milinda Vấn Đạo, Panthamakkaṭakavagga)"
   - slug: "phap-hoa-09-pham-tho-hoc-vo-hoc-nhon-ky-t262"

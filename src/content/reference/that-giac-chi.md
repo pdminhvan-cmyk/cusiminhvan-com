@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-that-giac-chi-hero-v1.webp"
 group: tu-tap
 summary: "Bảy yếu tố đưa đến giác ngộ: niệm, trạch pháp, tinh tấn, hỷ, khinh an, định, xả; sanh khởi nối tiếp nhau và cần dùng đúng thời."
 posts:
+  - slug: "thi-ap17-ky-su-ve-mahapajapati-gotami"
+    title: "Thi-ap 17 - Ký Sự về Mahāpajāpatī Gotamī: lời từ biệt và sự viên tịch của người mẹ nuôi đức Phật (Thánh Nhân Ký Sự)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-6"
     title: "Pe 8 (phần 6) - Phối hợp cách truyền đạt: các giới có mục đích gì, từ không ăn năn đến giải thoát (Tam Tạng Chỉ Nam)"
   - slug: "pe7-phan-dien-giai-phu"

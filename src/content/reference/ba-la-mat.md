@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-ba-la-mat-hero-v1.webp"
 group: dai-thua
 summary: "Những pháp Bồ-tát tu đến chỗ trọn vẹn để thành Phật: mười pháp theo truyền thống Pāḷi, sáu (hoặc mười) theo Đại Thừa."
 posts:
+  - slug: "thi-ap28-ky-su-ve-yasodhara"
+    title: "Thi-ap 28 - Ký Sự về Yasodharā: người vợ đồng hành với Bồ Tát từ thời đức Phật Dīpaṅkara (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap1-phat-toan-giac-ky-su"
+    title: "Tha-ap 1 - Phật Toàn Giác Ký Sự: đức Phật kể về việc cúng dường bằng tâm ý và các pháp toàn hảo (Thánh Nhân Ký Sự)"
   - slug: "mil6-3-1b-bo-thi-vuot-troi-cua-vessantara"
     title: "Mil 6.3.1 (Phần 2) - Bố Thí Vượt Trội của Vessantara (Milinda Vấn Đạo, Vessantarapañha)"
   - slug: "mil6-3-1a-cau-hoi-ve-viec-bo-thi-con-cua-vessantara"

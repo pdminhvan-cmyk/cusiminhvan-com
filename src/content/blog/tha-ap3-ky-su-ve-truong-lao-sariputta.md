@@ -1,0 +1,132 @@
+---
+title: "Tha-ap 3 - Ký Sự về Trưởng Lão Sāriputta: ẩn sĩ ngợi ca trí tuệ đức Phật Anomadassī đến vị Tướng Quân Chánh Pháp (Thánh Nhân Ký Sự)"
+seoTitle: "Ký Sự về Trưởng Lão Sāriputta - Thánh Nhân Ký Sự"
+description: "Ký sự Tôn giả Sāriputta: tiền thân là ẩn sĩ dâng hoa, ngợi ca trí tuệ đức Phật Anomadassī; đời cuối nghe kệ của Assaji, thành vị Tướng Quân Chánh Pháp."
+pubDate: 2028-11-09T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","thanh-nhan-ky-su","apadana","pali-tang","sariputta","moggallana","duyen-khoi"]
+work: "Apadāna (Thánh Nhân Ký Sự), Tiểu Bộ - Sāriputtattherāpadāna"
+heroImage: "/images/posts/tha-ap3-ky-su-ve-truong-lao-sariputta-hero-v1.webp"
+heroAlt: "Đức Phật tỏa hào quang ngồi thiền dưới gốc cây cổ thụ giữa núi rừng, nhiều vị quây quần đảnh lễ, một vị bay đến trên không"
+faq:
+  - { q: "Tôn giả Sāriputta đã làm việc thiện gì trong quá khứ?", a: "Theo ký sự, Ngài là một ẩn sĩ đứng đầu hai mươi bốn ngàn học trò ở núi Lambaka gần Hi-mã-lạp. Gặp đức Phật Anomadassī, Ngài quét dọn, dâng hoa và ngợi ca trí tuệ của đức Phật; đức Phật thọ ký Ngài sẽ là vị Thinh Văn hàng đầu tên Sāriputta của đức Phật Gotama." }
+  - { q: "Tên Sāriputta từ đâu mà có?", a: "Lời thọ ký nói: người mẹ là nữ Bà-la-môn tên Sāriyā, và \"Người nam này sẽ được biết đến với danh hiệu dòng họ của người mẹ, và sẽ có trí tuệ sắc bén với tên là Sāriputta\" (con của bà Sāri)." }
+  - { q: "Ký sự nói gì về Tôn giả Assaji?", a: "Tôn giả Sāriputta nghe Tôn giả Assaji đọc câu kệ \"Các pháp nào có nguồn sanh khởi do nhân…\" và đạt quả; về sau Ngài gọi Assaji là thầy, và ở phương nào thầy cư ngụ thì Ngài nằm quay đầu về phương ấy." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap3/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
+source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap3/vi/indacanda; Pāḷi Mahāsaṅgīti tha-ap3"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Ký Sự về Trưởng Lão Sāriputta* (<span class="pali">Sāriputtattherāpadāna</span>). Ký sự của Tôn giả Sāriputta (Tha-ap 3) là một trong những ký sự dài nhất tập (khoảng 230 kệ). Ngài kể đời trước làm ẩn sĩ ở núi Lambaka, gặp đức Phật Anomadassī, dâng hoa và ngợi ca trí tuệ của Ngài, được thọ ký sẽ là vị Thinh Văn hàng đầu về trí tuệ; đời cuối nghe kệ duyên khởi từ Tôn giả Assaji, cùng Kolita (Moggallāna) xuất gia và trở thành vị Tướng Quân Chánh Pháp.
+
+> 🔗 **Liên hệ trên site:** Kệ của chính Ngài: [Thag 17.2 - Trưởng lão Sāriputta](/blog/thag17-2-sariputta/). Ký sự trước: [Phật Toàn Giác Ký Sự](/blog/tha-ap1-phat-toan-giac-ky-su/); ký sự kế trên site: [Ký Sự về Mahāpajāpatī Gotamī](/blog/thi-ap17-ky-su-ve-mahapajapati-gotami/). Bài kinh do Ngài thuyết: [MN 28 - Đại Kinh Dụ Dấu Chân Voi](/blog/mn28-dai-kinh-du-dau-chan-voi-mahahatthipadopama/); đức Phật khen trí tuệ Ngài: [MN 111 - Kinh Bất Đoạn](/blog/mn111-kinh-bat-doan-anupada/).
+
+## Mục lục Thánh Nhân Ký Sự trên site
+
+- **Thánh Nhân Ký Sự (<span class="pali">Apadāna</span>):** [Tha-ap 1 - Phật Toàn Giác Ký Sự](/blog/tha-ap1-phat-toan-giac-ky-su/) · **Tha-ap 3 - Ký Sự về Trưởng Lão Sāriputta** · [Thi-ap 17 - Ký Sự về Mahāpajāpatī Gotamī](/blog/thi-ap17-ky-su-ve-mahapajapati-gotami/) · [Thi-ap 28 - Ký Sự về Yasodharā](/blog/thi-ap28-ky-su-ve-yasodhara/) · các bài còn lại (sắp đăng; dự kiến 72 bài).
+
+Tên các ký sự theo bản Việt của Tỳ khưu Indacanda; số thứ tự theo SuttaCentral: Tha-ap 1-563 (tha-ap1 Phật Toàn Giác, tha-ap2 Phật Độc Giác, tha-ap3 trở đi là các vị trưởng lão), Thi-ap 1-40 (các vị trưởng lão ni). Trên site, mỗi phẩm (10 ký sự) là một bài; các vị nổi bật có bài riêng.
+
+Thánh Nhân Ký Sự thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/) · [Trưởng Lão Ni Kệ](/blog/thig1-1-mot-vi-ni-vo-danh/) · [Tam Tạng Chỉ Nam](/blog/pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-1/) · [Milinda Vấn Đạo](/blog/mil1-mo-dau-milinda-van-dao/) · [Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Trong bản Việt, ký sự mở đầu phần Trưởng Lão Ký Sự bằng câu "Giờ xin thỉnh các vị hãy lắng nghe ký sự về các vị trưởng lão". Phần đầu tả dài khu ẩn cư ở núi Lambaka: sông nhỏ, cá, cây cối trổ hoa, hai mươi bốn ngàn học trò đạo sĩ tóc bện có thần thông. Rồi đức Phật Anomadassī đi vào núi Hi-mã-lạp để độc cư; vị ẩn sĩ nhận ra tướng bánh xe ở lòng bàn chân, dâng hoa và nói kệ ngợi ca trí tuệ. Đức Phật mỉm cười, Tôn giả Nisabha cùng chư Thinh Văn đến, và đức Phật thọ ký. Phần sau là đời cuối: gặp Tôn giả Assaji, xuất gia cùng Kolita, và lời tự nói của vị Tướng Quân Chánh Pháp. SuttaCentral không ghi kinh tương đương cho tha-ap3.
+
+Thánh Nhân Ký Sự (<span class="pali">Apadāna</span>, "ký sự", "truyện về việc làm trong quá khứ") là tập thi kệ trong Tiểu Bộ, gồm ký sự của chư Phật, chư Phật Độc Giác, 561 vị trưởng lão và 40 vị trưởng lão ni. Phần lớn ký sự do chính vị Thánh kể bằng ngôi thứ nhất: gặp một vị Phật quá khứ, làm một việc thiện, được thọ ký, trôi qua nhiều kiếp trời người, và đời cuối cùng đắc quả A-la-hán. Giới nghiên cứu xem đây là một trong những tập muộn của Tạng Kinh, mang nhiều yếu tố truyền kỳ; bài trình bày như văn bản tôn giáo, không như tư liệu lịch sử. Bài trên site chỉ trích đoạn tiêu biểu kèm Pāḷi; toàn văn xem ở SuttaCentral và Tam Tạng Pāḷi - Việt.
+
+## Trích đoạn tiêu biểu
+
+Các đoạn dưới đây trích nguyên văn bản Việt của Tỳ khưu Indacanda kèm câu kệ Pāḷi tương ứng (Pāḷi theo bản Mahāsaṅgīti trên SuttaCentral, có thể lệch chính tả hoặc lệch thứ tự kệ so với bản BJT mà bản Việt dựa vào); dấu … là chỗ bài lược bớt, dấu / ngăn các câu kệ Pāḷi, dấu // ngăn hai bài kệ.
+
+### 1. Nhận ra đức Phật qua tướng mạo
+
+<div class="kinh"><div class="kinh-head">Nhận ra đức Phật qua tướng mạo · Tha-ap 3 Sāriputtattherāpadāna</div><div class="kinh-body">
+<p class="pali">Disvānāhaṁ devadevaṁ, / lakkhaṇaṁ upadhārayiṁ; / Buddho nu kho na vā buddho, / handa passāmi cakkhumaṁ. // Sahassārāni cakkāni, / dissanti caraṇuttame; / Lakkhaṇānissa disvāna, / niṭṭhaṁ gacchiṁ tathāgate.</p>
+<p class="viet">"Sau khi nhìn thấy vị Trời của chư Thiên, tôi đã suy xét về tướng mạo: “Là đức Phật hay không phải là đức Phật? Vậy ta hãy quan sát bậc Hữu Nhãn.” … Những bánh xe có ngàn căm được nhìn thấy ở lòng bàn chân cao quý. Sau khi nhìn thấy những tướng mạo của Ngài, tôi đã đi đến quyết định (Ngài là) đức Như Lai."</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:74-75</a></span>
+</div></div>
+
+Vị ẩn sĩ giỏi về tướng số không tin ngay mà quan sát rồi mới quyết định, một nét tính cách của người trí.
+
+### 2. Quét dọn và dâng hoa
+
+<div class="kinh"><div class="kinh-head">Quét dọn và dâng hoa · Tha-ap 3 Sāriputtattherāpadāna</div><div class="kinh-body">
+<p class="pali">Sammajjaniṁ gahetvāna, / sammajjitvānahaṁ tadā; / Atha pupphe samānetvā, / buddhaseṭṭhaṁ apūjayiṁ.</p>
+<p class="viet">"Khi ấy, tôi đã cầm lấy chiếc chổi và đã quét dọn. Rồi tôi đã tự mình mang lại những đóa hoa và đã cúng dường đến đức Phật tối thượng."</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:76</a></span>
+</div></div>
+
+Việc thiện rất giản dị: quét chỗ và dâng hoa. Phần lớn công đức trong ký sự đến từ lời ngợi ca trí tuệ ngay sau đó.
+
+### 3. Trí tuệ không thể đo lường
+
+<div class="kinh"><div class="kinh-head">Trí tuệ không thể đo lường · Tha-ap 3 Sāriputtattherāpadāna</div><div class="kinh-body">
+<p class="pali">Sakkā samudde udakaṁ, / pametuṁ āḷhakena vā; / Na tveva tava sabbaññu, / ñāṇaṁ sakkā pametave.</p>
+<p class="viet">"Bạch đấng Toàn Tri, có thể đo lường nước ở biển cả bằng vật chứa, nhưng không thể nào đo lường trí tuệ của Ngài."</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:81</a></span>
+</div></div>
+
+Về sau lời thọ ký dùng lại đúng hình ảnh này cho chính Sāriputta: cát sông, sóng biển có thể đếm, trí tuệ của Sāriputta thì không có mức tận cùng.
+
+### 4. Tên gọi theo dòng họ người mẹ
+
+<div class="kinh"><div class="kinh-head">Tên gọi theo dòng họ người mẹ · Tha-ap 3 Sāriputtattherāpadāna</div><div class="kinh-body">
+<p class="pali">Mātuyā nāmagottena, / paññāyissatiyaṁ naro; / Sāriputtoti nāmena, / tikkhapañño bhavissati.</p>
+<p class="viet">"Người nam này sẽ được biết đến với danh hiệu dòng họ của người mẹ, và sẽ có trí tuệ sắc bén với tên là Sāriputta."</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:112</a></span>
+</div></div>
+
+Lời thọ ký của đức Phật Anomadassī; câu trước đó cho biết người mẹ là nữ Bà-la-môn tên Sāriyā.
+
+### 5. Câu kệ của Tôn giả Assaji
+
+<div class="kinh"><div class="kinh-head">Câu kệ của Tôn giả Assaji · Tha-ap 3 Sāriputtattherāpadāna</div><div class="kinh-body">
+<p class="pali">‘Ye dhammā hetuppabhavā, / Tesaṁ hetuṁ tathāgato āha; / Tesañca yo nirodho, / Evaṁvādī mahāsamaṇo’.</p>
+<p class="viet">"“Các pháp nào có nguồn sanh khởi do nhân, đức Như Lai đã nói về nhân của chúng và về sự diệt tắt của chúng, bậc Đại Sa-môn đã có lời dạy như thế.”"</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:148</a></span>
+</div></div>
+
+Câu kệ nổi tiếng tóm lược giáo lý [duyên khởi](/tra-cuu/duyen-khoi/), cũng có trong Luật tạng (Đại Phẩm). Theo các kệ kế tiếp, nghe xong Ngài (khi ấy là du sĩ Upatissa) đạt đến "vị thế Bất Động".
+
+### 6. Thần thông và trí tuệ
+
+<div class="kinh"><div class="kinh-head">Thần thông và trí tuệ · Tha-ap 3 Sāriputtattherāpadāna</div><div class="kinh-body">
+<p class="pali">Kolito iddhiyā seṭṭho, / ahaṁ paññāya pārago; / Ubhova ekato hutvā, / sāsanaṁ sobhayāmase.</p>
+<p class="viet">"Kolita là đứng đầu về thần thông, còn con có sự đạt đến bờ kia về trí tuệ. Chính cả hai chúng con đã hợp nhất làm rạng rỡ Giáo Pháp."</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:160</a></span>
+</div></div>
+
+Kolita là tên thời tại gia của Tôn giả [Mahāmoggallāna](/tra-cuu/moggallana/), người bạn cùng đi tìm đạo và cùng xuất gia.
+
+### 7. Lòng tri ân thầy
+
+<div class="kinh"><div class="kinh-head">Lòng tri ân thầy · Tha-ap 3 Sāriputtattherāpadāna</div><div class="kinh-body">
+<p class="pali">Yo me ācariyo āsi, / assaji nāma sāvako; / Yassaṁ disāyaṁ vasati, / ussīsamhi karomahaṁ.</p>
+<p class="viet">"Vị Thinh Văn tên Assaji ấy đã là người thầy của tôi. Vị ấy cư ngụ ở phương nào, tôi thực hiện việc nằm quay đầu (hướng về phương ấy)."</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda (<a href="https://suttacentral.net/tha-ap3/vi/indacanda" target="_blank" rel="noopener">suttacentral.net/tha-ap3/vi/indacanda</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/tha-ap3/pli/ms" target="_blank" rel="noopener">tha-ap3:232</a></span>
+</div></div>
+
+Dù đã là vị Thinh Văn hàng đầu về trí tuệ, Ngài vẫn nhớ ơn người đã đọc cho mình bốn câu kệ đầu tiên.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Số kệ: bản Việt (BJT 140-372) có đoạn đầu "Giờ xin thỉnh các vị…" không đánh số, và gộp BJT 233-234 thành một đoạn; số kệ Mahāsaṅgīti tha-ap3:1-238 vì thế lệch 1-3 so với thứ tự đoạn bản Việt. Bài đã dò từng câu trích theo nội dung.
+- Tên vị Phật quá khứ: bản Việt có chỗ viết "Anomadasasī" (BJT 236, 239), các chỗ khác viết "Anomadassī"; bài dùng "Anomadassī" theo Pāḷi.
+
+## Ý nghĩa
+
+Ký sự cho thấy trí tuệ lớn cũng bắt đầu từ những việc nhỏ: quét chỗ, dâng hoa, và nhất là biết nhìn ra, biết tán thán cái hay của bậc trí. Phần đời cuối là bài học về lòng tri ân: chỉ bốn câu kệ của Tôn giả Assaji mà vị Tướng Quân Chánh Pháp nhớ ơn suốt đời. Với người học Phật, câu kệ "các pháp do nhân sanh" vẫn là cửa ngõ ngắn nhất vào giáo pháp: tìm nhân của khổ, và thấy rằng khi nhân diệt thì khổ diệt.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Duyên khởi](/tra-cuu/duyen-khoi/) · [Như Lai](/tra-cuu/nhu-lai/) · [A-la-hán](/tra-cuu/a-la-han/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Chánh pháp](/tra-cuu/chanh-phap/) · [Kiếp](/tra-cuu/kiep/)
+- **Nhân vật:** Tôn giả [Sāriputta](/tra-cuu/sariputta/) (người kể); đức Phật Anomadassī (Phật quá khứ, thọ ký); Tôn giả Nisabha (Thinh Văn của đức Phật Anomadassī); Tôn giả Assaji (vị thầy đầu tiên, một trong năm vị tỳ khưu đầu tiên; khác với tỳ khưu Assaji nhóm Assaji-Punabbasuka); Kolita, tức Tôn giả [Mahāmoggallāna](/tra-cuu/moggallana/).
+
+## Nguồn tham khảo
+
+- Việt: Tỳ khưu Indacanda, Thánh Nhân Ký Sự (Apadānapāḷi), Tam Tạng Pāḷi - Việt; bản trên SuttaCentral: [suttacentral.net/tha-ap3/vi/indacanda](https://suttacentral.net/tha-ap3/vi/indacanda); trang dịch giả: [tamtangpaliviet.net](https://tamtangpaliviet.net/VHoc/39/Ap_00.htm).
+- Pāḷi: [suttacentral.net/tha-ap3/pli/ms](https://suttacentral.net/tha-ap3/pli/ms) (Mahāsaṅgīti). Anh: Jonathan S. Walters trên SuttaCentral.
