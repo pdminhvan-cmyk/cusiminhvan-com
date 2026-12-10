@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Rắn* (<span class="pali">Uragapetavatthu</span>). Năm người trong nhà lần lượt nói vì sao không khóc người đã mất: "Giống như con rắn từ bỏ lớp vỏ già cỗi", "Không được gọi, từ nơi kia nó đã đi đến". Điệp khúc: "do đó tôi không khóc cho người ấy, người ấy đã đi đến cảnh giới dành cho người ấy."
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Ja 354 (Uraga Jātaka) có nhắc đến chuyện này, chưa có trên site. Cùng chủ đề dứt sầu muộn: [Pv 8 - Chuyện Ngạ Quỷ Bò Đực](/blog/pv8-chuyen-nga-quy-bo-duc/), [Pv 17 - Chuyện Ngạ Quỷ Maṭṭakuṇḍalī](/blog/pv17-chuyen-nga-quy-mattakundali/) (cùng ví dụ trẻ khóc đòi mặt trăng) và [Pháp Cú 41](/blog/phap-cu-41-than-nay-se-nam-tren-dat-nhu-khuc-go/).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Ja 354 (Uraga Jātaka) có nhắc đến chuyện này, chưa có trên site. Cùng chủ đề dứt sầu muộn: [Pv 8 - Chuyện Ngạ Quỷ Bò Đực](/blog/pv8-chuyen-nga-quy-bo-duc/), [Pv 17 - Chuyện Ngạ Quỷ Maṭṭakuṇḍalī](/blog/pv17-chuyen-nga-quy-mattakundali/) (cùng ví dụ trẻ khóc đòi mặt trăng) và [Pháp Cú 41](/blog/phap-cu-41-than-nay-se-nam-tren-dat-nhu-khuc-go/). Các bài kệ Ja 354 (Bổn sanh Con Rắn) nay có trên site: [Bổn Sanh Ja 351-355, Phẩm Bông Tai Ngọc Ma-ni](/blog/ja351-355-pham-bong-tai-ngoc-ma-ni/).
 
 ## Mục lục Ngạ Quỷ Sự trên site
 

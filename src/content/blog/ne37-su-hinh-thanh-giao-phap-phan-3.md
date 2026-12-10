@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Sự Hình Thành Giáo Pháp (phần 3)* (<span class="pali">Sāsana&shy;paṭṭhāna</span>). Phần cuối chương 37 (SC ne37:321-531) dùng các cặp thuật ngữ căn bản để xếp loại câu kinh: hợp thế và xuất thế, xác định chúng sanh và xác định pháp, trí và điều có thể biết, lời của Ta và lời của vị khác, điều có thể và không thể trả lời, nghiệp và quả, điều được cho phép và bị từ khước, sự ca tụng; rồi khép sách bằng kệ mười tám thuật ngữ.
 
-> 🔗 **Liên hệ trên site:** Bài trước: [Ne 37 - Sự Hình Thành Giáo Pháp (phần 2)](/blog/ne37-su-hinh-thanh-giao-phap-phan-2/). Đây là bài cuối của Cẩm Nang Học Phật trên site. Kệ được trích: [Pháp Cú 71](/blog/phap-cu-71-nghiep-ac-am-i-nhu-lua-vui-tro/), [Pháp Cú 94](/blog/phap-cu-94-can-an-tinh-chu-thien-cung-ai-mo/), [Pháp Cú 183](/blog/loi-day-co-dong-cua-chu-phat-dhp183/), [Pháp Cú 49](/blog/phap-cu-49-mau-ni-khat-thuc-nhu-ong-hut-mat/), [Pháp Cú 273](/blog/phap-cu-273-276-tam-chanh-la-duong-thu-thang/).
+> 🔗 **Liên hệ trên site:** Bài trước: [Ne 37 - Sự Hình Thành Giáo Pháp (phần 2)](/blog/ne37-su-hinh-thanh-giao-phap-phan-2/). Đây là bài cuối của Cẩm Nang Học Phật trên site. Kệ được trích: [Pháp Cú 71](/blog/phap-cu-71-nghiep-ac-am-i-nhu-lua-vui-tro/), [Pháp Cú 94](/blog/phap-cu-94-can-an-tinh-chu-thien-cung-ai-mo/), [Pháp Cú 183](/blog/loi-day-co-dong-cua-chu-phat-dhp183/), [Pháp Cú 49](/blog/phap-cu-49-mau-ni-khat-thuc-nhu-ong-hut-mat/), [Pháp Cú 273](/blog/phap-cu-273-276-tam-chanh-la-duong-thu-thang/). SuttaCentral ghi hai bài kệ "sáu mươi ngàn năm" trong phần quả dị thục của Ne 37 là kệ của Ja 314 (Bổn sanh Địa Ngục Chậu Đồng): [Bổn Sanh Ja 311-320, Phẩm Cây Pucimanda](/blog/ja311-320-pham-cay-pucimanda/).
 
 ## Mục lục Cẩm Nang Học Phật trên site
 

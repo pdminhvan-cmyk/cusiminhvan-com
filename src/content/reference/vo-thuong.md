@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-vo-thuong-hero-v2.webp"
 group: nen-tang
 summary: "Mọi pháp hữu vi đều sinh rồi diệt, không đứng yên. Đặc tướng thứ nhất trong ba tướng: vô thường, khổ, vô ngã."
 posts:
+  - slug: "ja351-355-pham-bong-tai-ngoc-ma-ni"
+    title: "Bổn Sanh Ja 351-355: Phẩm Bông Tai Ngọc Ma-ni (Maṇikuṇḍalavagga)"
+  - slug: "ja321-330-pham-ke-pha-hoai-coc-lieu"
+    title: "Bổn Sanh Ja 321-330: Phẩm Kẻ Phá Hoại Cốc Liêu (Kuṭidūsakavagga)"
   - slug: "ja311-320-pham-cay-pucimanda"
     title: "Bổn Sanh Ja 311-320: Phẩm Cây Pucimanda (Pucimandavagga)"
   - slug: "ja291-300-pham-cai-hu"

@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-luong-thiet-hero-v1.webp"
 group: nghiep-coi
 summary: "Đem chuyện chỗ này nói chỗ kia để gây chia rẽ; khẩu nghiệp bất thiện thứ hai trong mười nghiệp đạo. Mặt thiện là nói lời đưa đến hòa hợp."
-posts: []
+posts:
+  - slug: "ja341-350-pham-tieu-kunala"
+    title: "Bổn Sanh Ja 341-350: Phẩm Tiểu Kuṇāla (Cūḷakuṇālavagga)"
 related: []
 updated: 2026-11-27
 pali: "pisuṇā vācā"

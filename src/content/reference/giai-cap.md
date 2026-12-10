@@ -5,6 +5,8 @@ group: tang-doan
 aliases: ["giai cấp", "vaṇṇa", "varṇa", "bốn giai cấp", "cātuvaṇṇa", "chủng tánh"]
 summary: "Hệ thống bốn giai cấp của xã hội Bà-la-môn giáo cổ Ấn Độ: Bà-la-môn (brāhmaṇa), Sát-đế-lỵ (khattiya), Phệ-xá (vessa), Thủ-đà (sudda). Đức Phật bác thuyết 'chỉ Bà-la-môn thanh tịnh' và khẳng định giá trị con người do hành nghiệp, không do dòng sinh."
 posts:
+  - slug: "ja351-355-pham-bong-tai-ngoc-ma-ni"
+    title: "Bổn Sanh Ja 351-355: Phẩm Bông Tai Ngọc Ma-ni (Maṇikuṇḍalavagga)"
   - slug: "mil5-4-4-cau-hoi-ve-quy-luat-tu-nhien-doi-voi-bo-tat"
     title: "Mil 5.4.4 - Câu Hỏi về Quy Luật Tự Nhiên đối với Đức Bồ Tát (Milinda Vấn Đạo, Bodhisattadhammatāpañha)"
   - slug: "mil5-4-2-cau-hoi-ve-phap-va-luat-duoc-che-giau"

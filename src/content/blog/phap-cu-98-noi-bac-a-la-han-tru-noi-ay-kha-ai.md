@@ -58,6 +58,8 @@ Câu chuyện hai lời tả trái ngược nhau về cùng một khu rừng là
 
 ## Đối chiếu các tạng
 
+- **Bổn Sanh:** SuttaCentral ghi bài kệ thứ tư của Ja 355 (Bổn sanh Vua Ghata, "dầu ở làng hoặc ở rừng, đất trũng hoặc đất bằng") song song với câu này: [Bổn Sanh Ja 351-355, Phẩm Bông Tai Ngọc Ma-ni](/blog/ja351-355-pham-bong-tai-ngoc-ma-ni/).
+
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 15 **La-hán** <span class="han">羅漢品</span>, câu <span class="han">在聚若野，平地高岸，應真所過，莫不蒙祐</span> (T 0564b13, SuttaCentral xếp là Verse 264 / kệ 15.9). Chữ <span class="han">應真</span> (ứng chân) là một lối dịch cổ của "A-la-hán".
 - **English:** *Dhammapada* 98, bản dịch Bhikkhu Sujato: *"Whether in village or wilderness, lowland or highland, wherever the perfected ones live, that land is delightful."*
 - **Trưởng Lão Tăng Kệ:** [Thag 17.2 - Tôn giả Sāriputta](/blog/thag17-2-sariputta/): câu mười một, nơi nào các vị A-la-hán cư ngụ, vùng đất ấy thật đáng yêu, trong lời kệ của chính Tôn giả.

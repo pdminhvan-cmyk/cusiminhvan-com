@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-bi-karuna-hero-v1.webp"
 group: tu-tap
 summary: "Tâm vô lượng thứ hai: rung động trước khổ đau của chúng sanh, mong họ thoát khổ; đối trị tâm hại."
 posts:
+  - slug: "ja351-355-pham-bong-tai-ngoc-ma-ni"
+    title: "Bổn Sanh Ja 351-355: Phẩm Bông Tai Ngọc Ma-ni (Maṇikuṇḍalavagga)"
   - slug: "mil5-5-10-cau-hoi-ve-trang-thai-khong-no-luc"
     title: "Mil 5.5.10 - Câu Hỏi về Trạng Thái Không Nỗ Lực (Milinda Vấn Đạo, Dhammadesanāyaappossukkapañha)"
   - slug: "mil5-4-10-cau-hoi-ve-ban-the-toan-tri-cua-nhu-lai"

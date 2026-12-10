@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tue-panna-hero-v1.webp"
 group: tu-tap
 summary: "Trí biết như thật bốn Thánh đế và sự sanh diệt các pháp; căn và lực chủ đạo trong Ngũ căn, Ngũ lực."
 posts:
+  - slug: "ja321-330-pham-ke-pha-hoai-coc-lieu"
+    title: "Bổn Sanh Ja 321-330: Phẩm Kẻ Phá Hoại Cốc Liêu (Kuṭidūsakavagga)"
   - slug: "ja51-60-pham-hy-vong"
     title: "Bổn Sanh Ja 51-60: Phẩm Hy Vọng (Āsīsavagga)"
   - slug: "ja41-50-pham-mong-moi-su-tan-hoa"

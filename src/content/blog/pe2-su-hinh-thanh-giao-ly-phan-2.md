@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Sự Hình Thành Giáo Lý (phần 2)* (<span class="pali">Sāsana&shy;paṭṭhāna</span>). Phần hai của Lãnh Vực Thứ Nhì tiếp tục danh mục các loại Kinh: chỉ thị, kết quả, cách thức và các tổ hợp; hứng thú, bất lợi, thoát ra và các tổ hợp; Kinh hợp thế, xuất thế và hỗn hợp. Mỗi loại có câu kệ minh họa và một đoạn kinh văn xuôi đi kèm.
 
-> 🔗 **Liên hệ trên site:** Bài trước: [Pe 2 - phần 1](/blog/pe2-su-hinh-thanh-giao-ly-phan-1/); bài kế: [Pe 2 - phần 3](/blog/pe2-su-hinh-thanh-giao-ly-phan-3/). Câu kệ cách thức là [Pháp Cú 279](/blog/phap-cu-279-tat-ca-phap-vo-nga/); câu kệ Mogharāja thuộc [Kinh Mogharāja (Snp 5.16)](/blog/snp5-16-kinh-mogharaja/); câu kệ "nếu các ngươi sợ hãi khổ đau" thuộc [Kinh Các Thiếu Niên (Ud 5.4)](/blog/ud5-4-kinh-cac-thieu-nien/). Cách chia tương tự có ở [Ne 37 (phần 1)](/blog/ne37-su-hinh-thanh-giao-phap-phan-1/).
+> 🔗 **Liên hệ trên site:** Bài trước: [Pe 2 - phần 1](/blog/pe2-su-hinh-thanh-giao-ly-phan-1/); bài kế: [Pe 2 - phần 3](/blog/pe2-su-hinh-thanh-giao-ly-phan-3/). Câu kệ cách thức là [Pháp Cú 279](/blog/phap-cu-279-tat-ca-phap-vo-nga/); câu kệ Mogharāja thuộc [Kinh Mogharāja (Snp 5.16)](/blog/snp5-16-kinh-mogharaja/); câu kệ "nếu các ngươi sợ hãi khổ đau" thuộc [Kinh Các Thiếu Niên (Ud 5.4)](/blog/ud5-4-kinh-cac-thieu-nien/). Cách chia tương tự có ở [Ne 37 (phần 1)](/blog/ne37-su-hinh-thanh-giao-phap-phan-1/). Câu kệ "người làm điều gì thì thấy điều ấy ở bản thân" cũng là kệ của Ja 353 (Bổn sanh Cành Cây Tỏa Rộng): [Bổn Sanh Ja 351-355, Phẩm Bông Tai Ngọc Ma-ni](/blog/ja351-355-pham-bong-tai-ngoc-ma-ni/).
 
 ## Mục lục Tam Tạng Chỉ Nam trên site
 

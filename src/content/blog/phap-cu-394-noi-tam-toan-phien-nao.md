@@ -56,7 +56,7 @@ Con kỳ đà trong chuyện không có gì ngoài sự quan sát: nó thấy d�
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Phạm Chí 梵志品, b. 35.12 (T 0572c10-11; SC Verse 639), tương ứng phẩm Bà-la-môn (Brāhmaṇavagga). Bài Hán khớp ý: trang sức tóc mà không trí tuệ, mặc áo thô có ích gì; bên trong không lìa chấp trước thì bỏ bên ngoài có ích gì. Bản Hán nói “áo cỏ”, bản Pāli nói “da dê”.
 - **English:** *Dhammapada* 394, bản dịch Bhikkhu Sujato: *"Why the matted hair, you simpleton, and why the skin of deer? The tangle is inside you, yet you polish up your outsides."*
-- **Bổn Sanh:** SuttaCentral ghi bài kệ Ja 138 (Bổn sanh Con Kỳ Đà) song song với câu này: [Bổn Sanh Ja 131-140, Phẩm Không Tiếp Nhận](/blog/ja131-140-pham-khong-tiep-nhan/).
+- **Bổn Sanh:** SuttaCentral ghi bài kệ Ja 138 (Bổn sanh Con Kỳ Đà) song song với câu này: [Bổn Sanh Ja 131-140, Phẩm Không Tiếp Nhận](/blog/ja131-140-pham-khong-tiep-nhan/). Bài kệ thứ hai của Ja 325 (Bổn sanh Con Kỳ Đà) cũng song song: [Bổn Sanh Ja 321-330, Phẩm Kẻ Phá Hoại Cốc Liêu](/blog/ja321-330-pham-ke-pha-hoai-coc-lieu/).
 
 ## Tra cứu trong bài
 
