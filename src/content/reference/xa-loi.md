@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-xa-loi-hero-v1.webp"
 group: tang-doan
 summary: "Phần di cốt còn lại sau lễ trà-tỳ của Đức Phật hay bậc thánh, được tôn thờ trong tháp để nhớ đến người đã giác ngộ."
 posts:
+  - slug: "tha-ap-pham-20-pham-tamalapupphiya"
+    title: "Tha-ap phẩm 20 - Phẩm Tamālapupphiya: mái che bằng cỏ, sửa bảo tháp bị voi phá, chồi non bay theo đức Phật, con khỉ dâng trái (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-15-pham-atichattiya"
     title: "Tha-ap phẩm 15 - Phẩm Atichattiya: lọng chồng trên bảo tháp, cột cờ, viền rào ngọc trai, san đường và tấm ván gỗ trầm (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-3-pham-subhuti"

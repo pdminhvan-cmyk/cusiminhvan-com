@@ -203,9 +203,6 @@ Hai câu kệ về tấm gương (thật và Pháp) cho thấy cùng một sự 
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
-## Đối chiếu các tạng
-
-- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 14 - Phẩm Sobhita (Tha-ap 133-142)](/blog/tha-ap-pham-14-pham-sobhita/): trong phẩm Sobhita có ký sự của Tôn giả Sobhita (Tha-ap 133, kệ Thag 2.23): ngợi ca trí tuệ đức Phật Padumuttara như biển cả và núi Neru, được thọ ký là Thinh Văn tên Sobhita (cùng nhân vật).
 
 ## Tra cứu trong bài
 

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tam-bao-hero-v1.webp"
 group: tang-doan
 summary: "Ba ngôi báu mà người Phật tử quy y: Đức Phật, Chánh pháp và Tăng đoàn."
 posts:
+  - slug: "tha-ap-pham-18-pham-kumuda"
+    title: "Tha-ap phẩm 18 - Phẩm Kumuda: quỷ sứ dâng bông súng trắng, cầu thang lên lâu đài, thầy thuốc chữa bệnh vị Sa-môn (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-12-pham-mahaparivara"
     title: "Tha-ap phẩm 12 - Phẩm Mahāparivāra: Dạ-xoa quy y, chư Thiên buông vũ khí, cội Bồ Đề và lễ đản sanh (Thánh Nhân Ký Sự)"
   - slug: "ne37-su-hinh-thanh-giao-phap-phan-3"

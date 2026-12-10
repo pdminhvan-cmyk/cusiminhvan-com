@@ -4,6 +4,14 @@ type: thuat-ngu
 group: qua-vi
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "tha-ap-pham-20-pham-tamalapupphiya"
+    title: "Tha-ap phẩm 20 - Phẩm Tamālapupphiya: mái che bằng cỏ, sửa bảo tháp bị voi phá, chồi non bay theo đức Phật, con khỉ dâng trái (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-19-pham-kutajapupphiya"
+    title: "Tha-ap phẩm 19 - Phẩm Kuṭajapupphiya: lời chư Thiên tiễn bạn tái sanh, hoa mandārava lúc Phật Niết Bàn, người đánh trống (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-18-pham-kumuda"
+    title: "Tha-ap phẩm 18 - Phẩm Kumuda: quỷ sứ dâng bông súng trắng, cầu thang lên lâu đài, thầy thuốc chữa bệnh vị Sa-môn (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-17-pham-suparicariya"
+    title: "Tha-ap phẩm 17 - Phẩm Supāricariya: Dạ-xoa vỗ tay phục vụ, tấm vải bay theo đức Phật, tràng hoa dâng Hội Chúng (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-16-pham-bandhujivaka"
     title: "Tha-ap phẩm 16 - Phẩm Bandhujīvaka: hoa buộc bằng sợi chỉ, người chạy trốn đảnh lễ cội Bồ Đề, quét đường dựng cờ (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-15-pham-atichattiya"
