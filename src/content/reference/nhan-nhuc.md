@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-nhan-nhuc-hero-v1.webp"
 group: dai-thua
 summary: "Chịu được lời khen chê, nóng lạnh, kể cả bị hại, mà tâm không sân; ba-la-mật thứ sáu (Pāḷi), thứ ba (Đại Thừa)."
 posts:
+  - slug: "ja433-438-nhom-chin-ke-ngon"
+    title: "Bổn Sanh Ja 433-438: Nhóm Chín Kệ Ngôn (phần 2)"
+  - slug: "ja417-421-pham-ba-kaccani"
+    title: "Bổn Sanh Ja 417-421: Phẩm Bà Kaccāni"
   - slug: "ja311-320-pham-cay-pucimanda"
     title: "Bổn Sanh Ja 311-320: Phẩm Cây Pucimanda (Pucimandavagga)"
   - slug: "ja301-310-pham-hay-mo-ra"

@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** Tôn giả Mahākaccāyana khuyên vị tỳ khưu bớt việc, tránh đám đông, coi danh lợi là bùn lầy, nhớ rằng loài người là thân quyến của nghiệp. Người có trí dù nghèo vẫn sống; và nên có mắt như kẻ mù, có tai như kẻ điếc, có trí như kẻ câm.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** Theo SuttaCentral, câu năm tương đương [Pháp Cú 6](/blog/phap-cu-6-tranh-chap-lang-yen-khi-biet-minh-se-diet/) và đoạn kệ mở đầu [MN 128](/blog/mn128-kinh-tuy-phien-nao/); câu ấy cũng có trong [Thag 4.3](/blog/thag4-1-12-nhom-bon/). Một số câu khác có tương đương ở Thag 2.2, Thag 18.1, Jātaka 428, Luật tạng và bản Hán T210, T213 (chưa có trên site).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** Theo SuttaCentral, câu năm tương đương [Pháp Cú 6](/blog/phap-cu-6-tranh-chap-lang-yen-khi-biet-minh-se-diet/) và đoạn kệ mở đầu [MN 128](/blog/mn128-kinh-tuy-phien-nao/); câu ấy cũng có trong [Thag 4.3](/blog/thag4-1-12-nhom-bon/). Một số câu khác có tương đương ở Thag 2.2, Thag 18.1, Jātaka 428, Luật tạng và bản Hán T210, T213 (chưa có trên site). Ja 428 (Bổn sanh Kosambī) nay có trên site: [Bổn Sanh Ja 427-432, Nhóm Chín Kệ Ngôn](/blog/ja427-432-nhom-chin-ke-ngon/).
 
 ## Mục lục Trưởng Lão Tăng Kệ trên site
 

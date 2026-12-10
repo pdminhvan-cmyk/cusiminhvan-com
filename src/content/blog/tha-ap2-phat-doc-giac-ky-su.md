@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phật Độc Giác Ký Sự* (<span class="pali">Paccekabuddhāpadāna</span>). Ký sự thứ hai của tập (Tha-ap 2, BJT 82-139). Tôn giả Ānanda hỏi các vị Phật Độc Giác thành tựu do nhân nào; đức Phật đáp rằng các vị ấy đã có hạnh nguyện với chư Phật quá khứ nhưng chưa giải thoát, về sau tự giác ngộ nhờ sự chấn động của tâm. Rồi Ngài đọc lại kệ của các vị: 42 kệ "sống một mình tợ như sừng tê giác" (gần như trùng Kinh Sừng Tê Giác, Snp 1.3), và kết bằng lời tán thán chư Phật Độc Giác.
 
-> 🔗 **Liên hệ trên site:** Cùng loạt kệ trong Kinh Tập: [Snp 1.3 - Kinh Sừng Tê Giác](/blog/snp1-3-kinh-sung-te-giac/); chú giải cổ trong chính tạng: [Nidd 2.23 - Diễn Giải Kinh Sừng Tê Giác](/blog/nidd2-23-dien-giai-kinh-sung-te-giac-phan-1/); tên năm trăm vị Độc Giác ở núi Isigili: [MN 116 - Kinh Thôn Tiên](/blog/mn116-kinh-thon-tien-isigili/). Ký sự trước: [Phật Toàn Giác Ký Sự](/blog/tha-ap1-phat-toan-giac-ky-su/); ký sự kế trên site: [Ký Sự về Trưởng Lão Mahāmoggallāna](/blog/tha-ap4-ky-su-ve-truong-lao-mahamoggallana/).
+> 🔗 **Liên hệ trên site:** Cùng loạt kệ trong Kinh Tập: [Snp 1.3 - Kinh Sừng Tê Giác](/blog/snp1-3-kinh-sung-te-giac/); chú giải cổ trong chính tạng: [Nidd 2.23 - Diễn Giải Kinh Sừng Tê Giác](/blog/nidd2-23-dien-giai-kinh-sung-te-giac-phan-1/); tên năm trăm vị Độc Giác ở núi Isigili: [MN 116 - Kinh Thôn Tiên](/blog/mn116-kinh-thon-tien-isigili/). Ký sự trước: [Phật Toàn Giác Ký Sự](/blog/tha-ap1-phat-toan-giac-ky-su/); ký sự kế trên site: [Ký Sự về Trưởng Lão Mahāmoggallāna](/blog/tha-ap4-ky-su-ve-truong-lao-mahamoggallana/). Ja 428 (Bổn sanh Kosambī) nay có trên site: [Bổn Sanh Ja 427-432, Nhóm Chín Kệ Ngôn](/blog/ja427-432-nhom-chin-ke-ngon/).
 
 ## Mục lục Thánh Nhân Ký Sự trên site
 

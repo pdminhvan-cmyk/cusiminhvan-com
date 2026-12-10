@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Chế Nhạo* (<span class="pali">Sadhāyamānasutta</span>). Các thanh niên "dùng những lời nhiếc mắng vượt đà quá xa". Lời cảm hứng: "Họ muốn miệng mở rộng, Cái gì dắt dẫn họ, Họ đâu có biết rõ".
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** [Trung Bộ 128 - Kinh Tùy Phiền Não](/blog/mn128-kinh-tuy-phien-nao/), Luật tạng Đại phẩm (Kosambakkhandhaka), Jātaka 428, Udānavarga 14.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** [Trung Bộ 128 - Kinh Tùy Phiền Não](/blog/mn128-kinh-tuy-phien-nao/), Luật tạng Đại phẩm (Kosambakkhandhaka), Jātaka 428, Udānavarga 14. Ja 428 (Bổn sanh Kosambī) nay có trên site: [Bổn Sanh Ja 427-432, Nhóm Chín Kệ Ngôn](/blog/ja427-432-nhom-chin-ke-ngon/).
 
 ## Mục lục Phật Tự Thuyết trên site
 

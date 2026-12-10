@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Với Giới Gì* (<span class="pali">Kiṃsīlasutta</span>) mở bằng câu hỏi "với giới gì, với sở hành gì" thì đạt "mục đích tối thượng". Câu trả lời là chân dung người học: "Nên có sự tôn kính các bậc trưởng thượng, không nên ganh tỵ", đến với thầy đúng lúc và "nghiêm chỉnh lắng nghe các lời đã được khéo nói."
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi Jātaka 420 (đoạn 5.1) tương đương Snp 2.9. Bài này chưa có trên site.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi Jātaka 420 (đoạn 5.1) tương đương Snp 2.9. Ja 420 (Bổn sanh Gã Giữ Vườn Sumaṅgala) nay đã có bài: [Bổn Sanh Ja 417-421, Phẩm Bà Kaccāni](/blog/ja417-421-pham-ba-kaccani/).
 
 ## Mục lục Kinh Tập trên site
 

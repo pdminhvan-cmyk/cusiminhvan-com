@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-chanh-ngu-hero-v1.webp"
 group: tu-tap
 summary: "Chi thứ ba của Bát Chánh Đạo: từ bỏ nói láo, nói hai lưỡi, nói lời độc ác, nói lời phù phiếm."
 posts:
+  - slug: "ja422-426-pham-ba-kaccani"
+    title: "Bổn Sanh Ja 422-426: Phẩm Bà Kaccāni (phần 2)"
   - slug: "ja331-340-pham-kokalika"
     title: "Bổn Sanh Ja 331-340: Phẩm Kokālika (Kokālikavagga)"
   - slug: "ja261-270-pham-hoa-sen"
