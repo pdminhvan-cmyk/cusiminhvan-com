@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-phuoc-dien-hero-v1.webp"
 group: nen-tang
 summary: "Ruộng phước: người hay chỗ mà sự cúng dường, bố thí vào đó sanh nhiều quả lành; nổi bật nhất là Tăng già."
 posts:
+  - slug: "thi-ap19-ky-su-ve-uppalavanna"
+    title: "Thi-ap 19 - Ký Sự về Uppalavaṇṇā: vị ni đứng đầu về thần thông và màu da hoa sen (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap8-ky-su-ve-truong-lao-upali"
+    title: "Tha-ap 8 - Ký Sự về Trưởng Lão Upāli: từ người thợ cạo đến vị đứng đầu về Luật (Thánh Nhân Ký Sự)"
   - slug: "tha-ap5-ky-su-ve-truong-lao-mahakassapa"
     title: "Tha-ap 5 - Ký Sự về Trưởng Lão Mahākassapa: cúng dường bảo tháp đức Phật Padumuttara (Thánh Nhân Ký Sự)"
   - slug: "tha-ap4-ky-su-ve-truong-lao-mahamoggallana"

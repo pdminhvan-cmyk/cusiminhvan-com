@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-nhan-nhuc-hero-v1.webp"
 group: dai-thua
 summary: "Chịu được lời khen chê, nóng lạnh, kể cả bị hại, mà tâm không sân; ba-la-mật thứ sáu (Pāḷi), thứ ba (Đại Thừa)."
 posts:
+  - slug: "tha-ap8-ky-su-ve-truong-lao-upali"
+    title: "Tha-ap 8 - Ký Sự về Trưởng Lão Upāli: từ người thợ cạo đến vị đứng đầu về Luật (Thánh Nhân Ký Sự)"
   - slug: "mil5-5-8-cau-hoi-ve-loi-noi-la-ba-la-mon-va-la-vua"
     title: "Mil 5.5.8 - Câu Hỏi về Lời Nói Là Bà-la-môn và Là Vua (Milinda Vấn Đạo, Brāhmaṇarājavādapañha)"
   - slug: "mil5-3-9-cau-hoi-ve-sa-mon-hang-nhat"

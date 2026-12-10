@@ -4,6 +4,8 @@ type: "nhan-vat"
 aliases: ["Đề-bà-đạt-đa"]
 summary: "Devadatta — vị tỳ-khưu thời Đức Phật mà Đức Phật tuyên bố sẽ đọa địa ngục suốt một kiếp; trong MN58, lời tuyên bố ấy bị dùng làm nhánh thứ hai của câu hỏi hai móc."
 posts:
+  - slug: "tha-ap8-ky-su-ve-truong-lao-upali"
+    title: "Tha-ap 8 - Ký Sự về Trưởng Lão Upāli: từ người thợ cạo đến vị đứng đầu về Luật (Thánh Nhân Ký Sự)"
   - slug: "ne21-su-phoi-hop-cach-truyen-dat-bang-su-tim-hieu-phan-2"
     title: "Ne 21 - Sự Phối Hợp Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 2 (Cẩm Nang Học Phật)"
   - slug: "mil7-7-pham-nhen"

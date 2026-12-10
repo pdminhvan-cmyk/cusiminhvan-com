@@ -3,6 +3,8 @@ term: "Tôn giả Ānanda"
 type: nhan-vat
 summary: "Thị giả thân cận của Đức Phật; bạch Phật câu chuyện trong MN136."
 posts:
+  - slug: "tha-ap8-ky-su-ve-truong-lao-upali"
+    title: "Tha-ap 8 - Ký Sự về Trưởng Lão Upāli: từ người thợ cạo đến vị đứng đầu về Luật (Thánh Nhân Ký Sự)"
   - slug: "tha-ap2-phat-doc-giac-ky-su"
     title: "Tha-ap 2 - Phật Độc Giác Ký Sự: những bậc tự giác ngộ sống một mình như sừng tê giác (Thánh Nhân Ký Sự)"
   - slug: "tha-ap12-ky-su-ve-truong-lao-ananda"

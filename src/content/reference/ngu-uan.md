@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-ngu-uan-hero-v2.webp"
 group: than-tam
 summary: "Năm nhóm làm nên một con người: sắc, thọ, tưởng, hành, thức. Khi bị chấp thủ thì gọi là năm thủ uẩn, và đó là khổ."
 posts:
+  - slug: "thi-ap19-ky-su-ve-uppalavanna"
+    title: "Thi-ap 19 - Ký Sự về Uppalavaṇṇā: vị ni đứng đầu về thần thông và màu da hoa sen (Thánh Nhân Ký Sự)"
   - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-1"
     title: "Pe 6 (phần 1) - Uẩn, giới, xứ, bốn Chân Lý, ba uẩn giới định tuệ và các chi duyên khởi (Tam Tạng Chỉ Nam)"
   - slug: "pe5-phan-tich-cach-truyen-dat-phan-3"

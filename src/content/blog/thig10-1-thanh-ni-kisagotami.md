@@ -99,6 +99,10 @@ Bài kệ đi từ một nguyên tắc (thân cận bạn lành) qua thực tạ
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Thi-ap 22 - Ký Sự về Kisāgotamī](/blog/thi-ap22-ky-su-ve-kisagotami/): ký sự của chính bà Kisāgotamī: ôm xác con đi xin thuốc, tìm hạt cải ở nhà chưa có người chết, thấy vô thường là luật chung (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Thiện tri thức](/tra-cuu/thien-tri-thuc/) · [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/) · [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Khổ](/tra-cuu/kho/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)

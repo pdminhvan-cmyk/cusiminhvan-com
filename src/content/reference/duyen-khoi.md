@@ -5,6 +5,8 @@ image: "/images/posts/tra-cuu-duyen-khoi-hero-v2.webp"
 group: nen-tang
 summary: "Nguyên lý mọi sự vật phát sinh do các điều kiện (nhân duyên) tương tác; cái này có nên cái kia có."
 posts:
+  - slug: "thi-ap18-ky-su-ve-khema"
+    title: "Thi-ap 18 - Ký Sự về Khemā: hoàng hậu say mê sắc đẹp trở thành vị ni đứng đầu về trí tuệ (Thánh Nhân Ký Sự)"
   - slug: "tha-ap3-ky-su-ve-truong-lao-sariputta"
     title: "Tha-ap 3 - Ký Sự về Trưởng Lão Sāriputta: ẩn sĩ ngợi ca trí tuệ đức Phật Anomadassī đến vị Tướng Quân Chánh Pháp (Thánh Nhân Ký Sự)"
   - slug: "pe5-phan-tich-cach-truyen-dat-phan-4"

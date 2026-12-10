@@ -4,6 +4,12 @@ type: thuat-ngu
 group: qua-vi
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "thi-ap22-ky-su-ve-kisagotami"
+    title: "Thi-ap 22 - Ký Sự về Kisāgotamī: người mẹ đi tìm hạt cải ở nhà không có người chết (Thánh Nhân Ký Sự)"
+  - slug: "thi-ap19-ky-su-ve-uppalavanna"
+    title: "Thi-ap 19 - Ký Sự về Uppalavaṇṇā: vị ni đứng đầu về thần thông và màu da hoa sen (Thánh Nhân Ký Sự)"
+  - slug: "thi-ap18-ky-su-ve-khema"
+    title: "Thi-ap 18 - Ký Sự về Khemā: hoàng hậu say mê sắc đẹp trở thành vị ni đứng đầu về trí tuệ (Thánh Nhân Ký Sự)"
   - slug: "tha-ap5-ky-su-ve-truong-lao-mahakassapa"
     title: "Tha-ap 5 - Ký Sự về Trưởng Lão Mahākassapa: cúng dường bảo tháp đức Phật Padumuttara (Thánh Nhân Ký Sự)"
   - slug: "tha-ap4-ky-su-ve-truong-lao-mahamoggallana"

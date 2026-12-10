@@ -94,6 +94,10 @@ Cùng kiểu đối đáp với Ác Nhân như [Thig 3.8 - Thánh ni Somā](/blo
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Thi-ap 18 - Ký Sự về Khemā](/blog/thi-ap18-ky-su-ve-khema/): ký sự của chính bà Khemā: hoàng hậu của vua Bimbisāra thấy thiếu nữ quạt hầu đức Phật già đi trước mắt, nghe kệ con nhện sa lưới rồi xuất gia (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Ma vương](/tra-cuu/ma-vuong/) · [Dục tham](/tra-cuu/duc-tham/) · [Ngũ uẩn](/tra-cuu/ngu-uan/) · [Vô minh](/tra-cuu/vo-minh/) · [Giải thoát](/tra-cuu/giai-thoat/)

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tu-thanh-qua-hero-v1.webp"
 group: qua-vi
 summary: "Bốn quả Thánh: Dự lưu, Nhất lai, Bất lai, A-la-hán; phân biệt theo số kiết sử đã đoạn và số lần còn tái sanh."
 posts:
+  - slug: "thi-ap22-ky-su-ve-kisagotami"
+    title: "Thi-ap 22 - Ký Sự về Kisāgotamī: người mẹ đi tìm hạt cải ở nhà không có người chết (Thánh Nhân Ký Sự)"
   - slug: "pe8-phan-tich-kinh-phan-1"
     title: "Pe 8 - Phân Tích Kinh (phần 1): bốn lối thực hành và phương pháp \"sự tiêu khiển của các sư tử\" (Tam Tạng Chỉ Nam)"
   - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-4"

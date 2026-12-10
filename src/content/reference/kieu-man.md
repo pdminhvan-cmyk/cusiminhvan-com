@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-kieu-man-hero-v1.webp"
 group: phien-nao
 summary: "Tâm so sánh, đặt mình hơn người, và gốc sâu hơn là cảm giác \"tôi là\". Kiết sử bậc trên, chỉ đoạn hết ở quả A-la-hán."
 posts:
+  - slug: "thi-ap18-ky-su-ve-khema"
+    title: "Thi-ap 18 - Ký Sự về Khemā: hoàng hậu say mê sắc đẹp trở thành vị ni đứng đầu về trí tuệ (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap8-ky-su-ve-truong-lao-upali"
+    title: "Tha-ap 8 - Ký Sự về Trưởng Lão Upāli: từ người thợ cạo đến vị đứng đầu về Luật (Thánh Nhân Ký Sự)"
   - slug: "nidd1-8-dien-giai-kinh-pasura"
     title: "Nidd 1.8 - Diễn Giải Kinh Pasūra (Đại Diễn Giải, Pasūrasuttaniddesa)"
   - slug: "nidd1-7-dien-giai-kinh-tissa-metteyya"

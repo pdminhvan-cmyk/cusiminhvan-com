@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-ly-tham-hero-v1.webp"
 group: tu-tap
 summary: "Sự phai nhạt và lìa bỏ tham ái đối với các pháp; theo kinh, ly tham do yếm ly mà có, và là duyên trực tiếp của giải thoát."
 posts:
+  - slug: "thi-ap18-ky-su-ve-khema"
+    title: "Thi-ap 18 - Ký Sự về Khemā: hoàng hậu say mê sắc đẹp trở thành vị ni đứng đầu về trí tuệ (Thánh Nhân Ký Sự)"
   - slug: "tha-ap2-phat-doc-giac-ky-su"
     title: "Tha-ap 2 - Phật Độc Giác Ký Sự: những bậc tự giác ngộ sống một mình như sừng tê giác (Thánh Nhân Ký Sự)"
 related: []

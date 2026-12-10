@@ -99,6 +99,10 @@ Bài kệ đi từ một cú sốc rất đời thường đến sự bất đ�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Thi-ap 19 - Ký Sự về Uppalavaṇṇā](/blog/thi-ap19-ky-su-ve-uppalavanna/): ký sự của chính bà Uppalavaṇṇā: thị hiện thần thông trước đức Phật, tiền thân dâng hoa sen nguyện màu da như sen, lời đáp Ma Vương (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Xuất ly](/tra-cuu/xuat-ly/) · [Vương Xá](/tra-cuu/rajagaha/) · [Lục thông](/tra-cuu/luc-thong/) · [Ma Vương](/tra-cuu/ma-vuong/) · [Ngũ uẩn](/tra-cuu/ngu-uan/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)

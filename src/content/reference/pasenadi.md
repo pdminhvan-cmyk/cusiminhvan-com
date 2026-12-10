@@ -3,6 +3,8 @@ term: "Vua Pasenadi (Ba-tư-nặc)"
 type: nhan-vat
 summary: "Vua nước Kosala, cư sĩ kính Phật; trong MN89 ông kể mười điều khiến mình tin Tam Bảo, được Đức Phật gọi là 'pháp trang nghiêm'."
 posts:
+  - slug: "thi-ap18-ky-su-ve-khema"
+    title: "Thi-ap 18 - Ký Sự về Khemā: hoàng hậu say mê sắc đẹp trở thành vị ni đứng đầu về trí tuệ (Thánh Nhân Ký Sự)"
   - slug: "mil6-3-3-cau-hoi-ve-thien-hay-bat-thien-manh-hon"
     title: "Mil 6.3.3 - Câu Hỏi về Thiện hay Bất Thiện Mạnh Hơn (Milinda Vấn Đạo, Kusalākusalabalavatarapañha)"
   - slug: "ma216-kinh-ai-sanh-ai-sanh-kinh"
