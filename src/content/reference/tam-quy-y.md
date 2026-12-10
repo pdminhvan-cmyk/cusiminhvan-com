@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tam-quy-y-hero-v1.webp"
 group: tu-tap
 summary: "Quy y Phật, quy y Pháp, quy y Tăng: bước đầu tiên làm người Phật tử."
 posts:
+  - slug: "tha-ap-pham-36-pham-saddasannaka"
+    title: "Tha-ap phẩm 36 - Phẩm Saddasaññaka: nghe giọng Phạm âm của đức Phật Sikhī, trải rơm lúa mạch, cháo xoài, quy y trên chiếc thuyền đắm (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-30-pham-citakapujaka"
     title: "Tha-ap phẩm 30 - Phẩm Citakapūjaka: hoa rải trên giàn hỏa đức Phật Sikhī, chiếc lọng trắng, tiếng gầm báo Phật ra đời, xương sọ bò lót đường (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-12-pham-mahaparivara"

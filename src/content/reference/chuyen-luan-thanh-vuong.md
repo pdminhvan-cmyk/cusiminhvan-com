@@ -5,6 +5,14 @@ group: tang-doan
 aliases: ["Chuyển Luân Vương", "cakkavatti", "Chuyển luân Thánh vương"]
 summary: "Vị vua lý tưởng cai trị bằng Chánh pháp, đủ bảy món báu; một trong hai con đường của bậc có đủ ba mươi hai Đại nhân tướng."
 posts:
+  - slug: "tha-ap-pham-36-pham-saddasannaka"
+    title: "Tha-ap phẩm 36 - Phẩm Saddasaññaka: nghe giọng Phạm âm của đức Phật Sikhī, trải rơm lúa mạch, cháo xoài, quy y trên chiếc thuyền đắm (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-35-pham-ekapadumiya"
+    title: "Tha-ap phẩm 35 - Phẩm Ekapadumiya: thiên nga chúa dâng sen bằng mỏ, con khỉ dâng ba đóa sen xanh, người thợ săn dâng nắm cỏ (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-34-pham-gandhodaka"
+    title: "Tha-ap phẩm 34 - Phẩm Gandhodaka: tấm vải duy nhất, dọn sạch bảo tháp đổ nát, lều cỏ cho Tăng, bài kệ \"Aniccā vata saṅkhārā\" (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-33-pham-ummapupphiya"
+    title: "Tha-ap phẩm 33 - Phẩm Ummāpupphiya: hoa ummā lơ lửng trên không, lời khuyên bỏ sát sanh tế lễ, con nai vàng, ba lời chư Thiên tiễn bạn (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-32-pham-arakkhadayaka"
     title: "Tha-ap phẩm 32 - Phẩm Ārakkhadāyaka: hàng rào bảo vệ, lời tùy hỷ của đức Phật Vessabhū, ngợi ca bảo tọa đức Phật Sikhī, ba nguồn ánh sáng (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-31-pham-padumakesara"

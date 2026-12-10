@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-vo-thuong-hero-v2.webp"
 group: nen-tang
 summary: "Mọi pháp hữu vi đều sinh rồi diệt, không đứng yên. Đặc tướng thứ nhất trong ba tướng: vô thường, khổ, vô ngã."
 posts:
+  - slug: "tha-ap-pham-34-pham-gandhodaka"
+    title: "Tha-ap phẩm 34 - Phẩm Gandhodaka: tấm vải duy nhất, dọn sạch bảo tháp đổ nát, lều cỏ cho Tăng, bài kệ \"Aniccā vata saṅkhārā\" (Thánh Nhân Ký Sự)"
   - slug: "thi-ap-pham-4-pham-khattiya"
     title: "Thi-ap phẩm 4 - Phẩm Khattiyā: Sukkā thuyết Pháp, mẹ của Sigālaka, Abhirūpanandā, Aḍḍhakāsī, Puṇṇikā và Ambapālī (Thánh Nhân Ký Sự)"
   - slug: "thi-ap-pham-3-pham-kundalakesi"
