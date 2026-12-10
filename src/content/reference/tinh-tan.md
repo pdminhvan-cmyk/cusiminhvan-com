@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tinh-tan-hero-v1.webp"
 group: tu-tap
 summary: "Sức nỗ lực bền bỉ đoạn ác, làm thiện; có mặt trong năm nhóm của 37 phẩm trợ đạo, cần giữ ở mức quân bình."
 posts:
+  - slug: "ja181-190-pham-khong-the-sanh-bang"
+    title: "Bổn Sanh Ja 181-190: Phẩm Không Thể Sánh Bằng (Asadisavagga)"
   - slug: "ja151-160-pham-cung-ran"
     title: "Bổn Sanh Ja 151-160: Phẩm Cứng Rắn (Daḷhavagga)"
   - slug: "ja121-130-pham-co-ong-kusa"

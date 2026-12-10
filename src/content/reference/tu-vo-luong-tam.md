@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tu-vo-luong-tam-hero-v1.webp"
 group: tu-tap
 summary: "Bốn tâm rộng lớn không hạn lượng: từ, bi, hỷ, xả, trải khắp các phương; còn gọi bốn Phạm trú."
 posts:
+  - slug: "ja161-170-pham-than-thiet"
+    title: "Bổn Sanh Ja 161-170: Phẩm Thân Thiết (Santhavavagga)"
   - slug: "tha-ap2-phat-doc-giac-ky-su"
     title: "Tha-ap 2 - Phật Độc Giác Ký Sự: những bậc tự giác ngộ sống một mình như sừng tê giác (Thánh Nhân Ký Sự)"
   - slug: "pe8-phan-tich-kinh-phan-1"

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-vo-thuong-hero-v2.webp"
 group: nen-tang
 summary: "Mọi pháp hữu vi đều sinh rồi diệt, không đứng yên. Đặc tướng thứ nhất trong ba tướng: vô thường, khổ, vô ngã."
 posts:
+  - slug: "ja161-170-pham-than-thiet"
+    title: "Bổn Sanh Ja 161-170: Phẩm Thân Thiết (Santhavavagga)"
   - slug: "ja91-100-pham-da-duoc-thoa-vao"
     title: "Bổn Sanh Ja 91-100: Phẩm Đã Được Thoa Vào (Littavagga)"
   - slug: "tha-ap-pham-43-pham-sakimsammajjaka"

@@ -1,0 +1,175 @@
+---
+title: "Bổn Sanh Ja 181-190: Phẩm Không Thể Sánh Bằng (Asadisavagga)"
+seoTitle: "Bổn Sanh Ja 181-190: Phẩm Không Thể Sánh Bằng"
+description: "Hai mươi bài kệ Bổn Sanh Ja 181-190, Phẩm Không Thể Sánh Bằng: Pāḷi kèm bản Việt Tỳ khưu Indacanda, về cung thủ không giết, tâm vẩn đục, lừa đội da sư tử."
+pubDate: 2029-02-06T11:00:00-06:00
+category: "kinh-dien"
+subcategory: "tieu-bo"
+tags: ["tieu-bo","bon-sanh","jataka","pali-tang","nhom-hai-ke-ngon","nhan-nhuc","gioi"]
+work: "Jātaka (Bổn Sanh), Tiểu Bộ - Asadisavagga"
+heroImage: "/images/posts/ja181-190-pham-khong-the-sanh-bang-hero-v1.webp"
+heroAlt: "Tranh mực nâu: hai vị sư điềm tĩnh bước qua con đường đá giữa cảnh hỗn loạn, voi chiến phía xa, tiêu đề Voi chiến và hai vị sư"
+faq:
+  - { q: "Ja 189 có phải là chuyện \"con lừa đội lốt sư tử\"?", a: "Đúng. Hai bài kệ Ja 189 (Sīhacammajātaka) kể con lừa trùm da sư tử, ăn lúa mạch lâu ngày, đến khi hí lên thì lộ ra và tự hại mình." }
+  - { q: "Vì sao tên phẩm là \"Không Thể Sánh Bằng\"?", a: "Phẩm lấy tên chuyện đầu, Ja 181, kể về hoàng tử Asadisa, tên có nghĩa \"không ai sánh bằng\", là cung thủ vô địch nhưng thắng trận mà không giết ai." }
+  - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja181 đến ja190). SuttaCentral chưa có bản Việt cho Jātaka." }
+source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02a.htm; Pāḷi Mahāsaṅgīti ja181 đến ja190 trên SuttaCentral"
+draft: false
+---
+
+> **Tóm tắt nhanh:** *Phẩm Không Thể Sánh Bằng, Ja 181-190* (<span class="pali">Asadisavagga</span>). Phẩm thứ tư của Nhóm Hai Kệ Ngôn, mỗi chuyện hai bài kệ. Phẩm mở bằng vị hoàng tử cung thủ vô địch thắng trận mà không giết ai, rồi qua con voi chiến được khích lệ, nước lọc làm lừa say, tâm vẩn đục như nước đục, con lừa đội da sư tử, và kết bằng quả báu của giới và đức tin.
+
+> 🔗 **Liên hệ trên site:** SuttaCentral không ghi bài song song trong Pāḷi cho phẩm này (Ja 181 chỉ có đối chiếu Sanskrit). Phẩm trước: [Ja 171-180, Phẩm Pháp Tốt Lành](/blog/ja171-180-pham-phap-tot-lanh/). Bài kế: [Ja 191-200 - Phẩm Quan Tế Tự Ruhaka](/blog/ja191-200-pham-quan-te-tu-ruhaka/).
+
+## Mục lục Bổn Sanh trên site
+
+- **Bổn Sanh (<span class="pali">Jātaka</span>):** [Ja 1-10 - Phẩm Không Lỗi Lầm](/blog/ja1-10-pham-khong-loi-lam/) · [Ja 11-20 - Phẩm Giới](/blog/ja11-20-pham-gioi/) · [Ja 21-30 - Phẩm Sơn Dương](/blog/ja21-30-pham-son-duong/) · [Ja 31-40 - Phẩm Tổ Chim Con](/blog/ja31-40-pham-to-chim-con/) · [Ja 41-50 - Phẩm Mong Mỏi Sự Tấn Hóa](/blog/ja41-50-pham-mong-moi-su-tan-hoa/) · [Ja 51-60 - Phẩm Hy Vọng](/blog/ja51-60-pham-hy-vong/) · [Ja 61-70 - Phẩm Người Nữ](/blog/ja61-70-pham-nguoi-nu/) · [Ja 71-80 - Phẩm Cây Varaṇa](/blog/ja71-80-pham-cay-varana/) · [Ja 81-90 - Phẩm Chúng Tôi Đã Uống](/blog/ja81-90-pham-chung-toi-da-uong/) · [Ja 91-100 - Phẩm Đã Được Thoa Vào](/blog/ja91-100-pham-da-duoc-thoa-vao/) · [Ja 101-110 - Phẩm Hơn Một Trăm Người](/blog/ja101-110-pham-hon-mot-tram-nguoi/) · [Ja 111-120 - Phẩm Thiên Nga](/blog/ja111-120-pham-thien-nga/) · [Ja 121-130 - Phẩm Cỏ Ống Kusa](/blog/ja121-130-pham-co-ong-kusa/) · [Ja 131-140 - Phẩm Không Tiếp Nhận](/blog/ja131-140-pham-khong-tiep-nhan/) · [Ja 141-150 - Phẩm Con Tắc Kè](/blog/ja141-150-pham-con-tac-ke/) · [Ja 151-160 - Phẩm Cứng Rắn](/blog/ja151-160-pham-cung-ran/) · [Ja 161-170 - Phẩm Thân Thiết](/blog/ja161-170-pham-than-thiet/) · [Ja 171-180 - Phẩm Pháp Tốt Lành](/blog/ja171-180-pham-phap-tot-lanh/) · **Ja 181-190 - Phẩm Không Thể Sánh Bằng** · [Ja 191-200 - Phẩm Quan Tế Tự Ruhaka](/blog/ja191-200-pham-quan-te-tu-ruhaka/) · các bài còn lại (sắp đăng; dự kiến 98 bài).
+
+Tên các bổn sanh và tên phẩm theo bản Việt của Tỳ khưu Indacanda; số thứ tự Ja 1-547 theo SuttaCentral. Trên site, Nhóm Một đến Nhóm Bốn Kệ Ngôn mỗi phẩm (10 chuyện) là một bài; các nhóm dài hơn chia nhỏ dần, các chuyện lớn cuối tập (như Mahājanaka, Vessantara) mỗi chuyện một bài.
+
+Bổn Sanh thuộc [Tiểu Bộ](/blog/subcategory/tieu-bo/). Cùng tạng: [Hạnh Tạng](/blog/cp1-hanh-cua-bo-tat-akitti/) · [Thánh Nhân Ký Sự](/blog/tha-ap1-phat-toan-giac-ky-su/) · [Trưởng Lão Tăng Kệ](/blog/thag1-1-10-nhom-mot-pham-thu-nhat/) · [Kinh Pháp Cú](/kinh-phap-cu/).
+
+## Bối cảnh
+
+Phẩm Không Thể Sánh Bằng (<span class="pali">Asadisavagga</span>) là phẩm thứ tư của Nhóm Hai Kệ Ngôn, lấy tên theo Ja 181 (<span class="pali">Asadisa</span>, "không ai sánh bằng", tên vị hoàng tử cung thủ). Trên trang song ngữ của Tỳ khưu Indacanda, phẩm này nằm ở phần 32-02a, bài kệ số 213-232.
+
+Bổn Sanh (<span class="pali">Jātaka</span>, "chuyện về sự sanh ra trước đây") là tập thứ mười trong [Tiểu Bộ](/blog/subcategory/tieu-bo/), gồm 547 chuyện về các đời quá khứ của [Bồ-tát](/tra-cuu/bo-tat/), xếp thành 22 nhóm (<span class="pali">nipāta</span>) theo số bài kệ của mỗi chuyện. Cần lưu ý: phần thuộc Tam Tạng (<span class="pali">Jātakapāḷi</span>) CHỈ là các bài kệ; câu chuyện văn xuôi kể đời hiện tại và đời quá khứ nằm trong Chú giải (<span class="pali">Jātakaṭṭhakathā</span>). Vì vậy bài trên site chỉ trích kệ: Pāḷi Mahāsaṅgīti trên SuttaCentral kèm bản Việt văn xuôi của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 32). Ai muốn đọc câu chuyện đầy đủ theo Chú giải có thể xem bản dịch "Chuyện Tiền Thân Đức Phật" của Hòa thượng Thích Minh Châu: [Phẩm Không Thể Sánh Bằng trên budsas.net](http://budsas.net/uni/u-kinh-tieubo5/tb5-07.htm). Phần ghi chú dưới mỗi bài kệ chỉ dựa trên chính lời kệ, không kể lại chuyện.
+
+## Các bài kệ của Phẩm Không Thể Sánh Bằng
+
+Mỗi chuyện trong Nhóm Hai Kệ Ngôn có hai bài kệ. Dưới đây là đủ hai mươi bài kệ của phẩm, số trong ngoặc là số bài kệ theo bản Việt: Pāḷi theo bản Mahāsaṅgīti trên SuttaCentral (có thể lệch chính tả nhỏ so với bản BJT mà bản Việt dựa vào; dấu / ngăn các câu kệ), lời Việt trích nguyên văn bản dịch văn xuôi của Tỳ khưu Indacanda.
+
+### Ja 181. Bổn sanh Không Thể Sánh Bằng (<span class="pali">Asadisajātaka</span>)
+
+<div class="kinh"><div class="kinh-head">Ja 181 · Asadisajātaka</div><div class="kinh-body">
+<p class="pali">Dhanuggaho asadiso, / rājaputto mahabbalo; / Dūrepātī akkhaṇavedhī, / mahākāyappadālano. / Sabbāmitte raṇaṁ katvā, / na ca kañci viheṭhayi; / Bhātaraṁ sotthiṁ katvāna, / saṁyamaṁ ajjhupāgamīti.</p>
+<p class="viet">(213) "Vị hoàng tử có năng lực vĩ đại, là bậc cung thủ không thể sánh bằng, có tầm bắn xa, có tài bắn không trượt mục tiêu, với sự phá tan đạo binh lớn."</p>
+<p class="viet">(214) "Sau khi lâm trận với tất cả các kẻ thù, vị hoàng tử đã không giết hại bất cứ ai. Sau khi tạo sự an ổn cho người em trai, ngài đã đạt đến sự chế ngự."</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja181/pli/ms" target="_blank" rel="noopener">ja181:1.1-2.4</a></span>
+</div></div>
+
+Hoàng tử Asadisa là cung thủ không ai bằng, một mình phá tan đạo binh vây thành mà không giết hại ai; tạo an ổn cho em trai xong, ngài đạt đến sự chế ngự. Sức mạnh lớn nhất ở đây là sức tự chế.
+
+### Ja 182. Bổn sanh Quen Thuộc Chiến Trận (<span class="pali">Saṅgāmāvacarajātaka</span>)
+
+<div class="kinh"><div class="kinh-head">Ja 182 · Saṅgāmāvacarajātaka</div><div class="kinh-body">
+<p class="pali">“Saṅgāmāvacaro sūro, / balavā iti vissuto; / Kiṁ nu toraṇamāsajja, / paṭikkamasi kuñjara. / Omadda khippaṁ palighaṁ, / esikāni ca abbaha; / Toraṇāni ca madditvā, / khippaṁ pavisa kuñjarā”ti.</p>
+<p class="viet">(215) "Này voi, là dũng sĩ có sự quen thuộc với chiến trận, được biết tiếng là 'có sức mạnh,' vì sao ngươi quay trở lại sau khi đã tiến đến cổng thành?"</p>
+<p class="viet">(216) "Ngươi hãy mau chóng đạp đổ thanh chắn, và hãy nhổ lên các trụ chống. Này voi, sau khi chà đạp các cổng thành, ngươi hãy cấp tốc tiến vào."</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja182/pli/ms" target="_blank" rel="noopener">ja182:1.1-2.4</a></span>
+</div></div>
+
+Con voi chiến dừng lại trước cổng thành; người quản tượng khích lệ nó phá thanh chắn mà tiến vào. Hình ảnh voi chiến không lùi bước thường được dùng cho sự [tinh tấn](/tra-cuu/tinh-tan/) của người tu.
+
+### Ja 183. Bổn sanh Nước Đã Được Chắt Lọc (<span class="pali">Vālodakajātaka</span>)
+
+<div class="kinh"><div class="kinh-head">Ja 183 · Vālodakajātaka</div><div class="kinh-body">
+<p class="pali">“Vālodakaṁ apparasaṁ nihīnaṁ, / Pitvā mado jāyati gadrabhānaṁ; / Imañca pitvāna rasaṁ paṇītaṁ, / Mado na sañjāyati sindhavānaṁ”. / “Appaṁ pivitvāna nihīnajacco, / So majjatī tena janinda puṭṭho; / Dhorayhasīlī ca kulamhi jāto, / Na majjatī aggarasaṁ pivitvā”ti.</p>
+<p class="viet">(217) "Nước đã được chắt lọc, ít chất tinh túy, tầm thường, sau khi uống vào, cơn say sanh lên ở những con lừa. Và sau khi uống vào chất tinh túy, hảo hạng này, cơn say không sanh khởi ở những con ngựa giống Sindhu."</p>
+<p class="viet">(218) "Hạng người tầm thường, sau khi uống vào chút ít, kẻ ấy bị say sưa, khi tiếp xúc với chất ấy, tâu quân vương. Còn người có bản tánh chịu đựng, được sanh ra ở gia đình danh giá, sau khi uống vào chất tinh túy cao sang, không bị say sưa."</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja183/pli/ms" target="_blank" rel="noopener">ja183:1.1-2.4</a></span>
+</div></div>
+
+Nước bã rượu nhạt làm lừa say, rượu ngon không làm ngựa Sindhu say. Người tầm thường uống chút ít đã say sưa, người có bản lĩnh dòng dõi tốt uống rượu quý vẫn không say: vấn đề ở người, không chỉ ở vật.
+
+### Ja 184. Bổn sanh Mã Phu Giridatta (<span class="pali">Giridattajātaka</span>)
+
+<div class="kinh"><div class="kinh-head">Ja 184 · Giridattajātaka</div><div class="kinh-body">
+<p class="pali">“Dūsito giridattena, / hayo sāmassa paṇḍavo; / Porāṇaṁ pakatiṁ hitvā, / tassevānuvidhiyyati. / Sace ca tanujo poso, / sikharākārakappito; / Ānane naṁ gahetvāna, / maṇḍale parivattaye; / Khippameva pahantvāna, / tassevānuvidhiyyatī”ti.</p>
+<p class="viet">(219) "Con ngựa dòng Paṇḍava của vua Sāma bị hư hỏng bởi gã (mã phu) Giridatta. Sau khi từ bỏ tập quán trước đây, nó bắt chước theo gã ấy."</p>
+<p class="viet">(220) "Quả thật, nếu có người trẻ tuổi hơn kẻ ấy, được sửa soạn bên ngoài tốt đẹp, sau khi nắm lấy con ngựa ở mõm, nên cho nó chạy quanh ở vòng đua. Sau khi dứt bỏ thật mau chóng (tật xấu cũ), con ngựa bắt chước theo gã (mã phu mới) ấy."</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja184/pli/ms" target="_blank" rel="noopener">ja184:1.1-2.6</a></span>
+</div></div>
+
+Con ngựa quý của vua Sāma bị gã mã phu Giridatta làm hư, bỏ tập quán cũ mà bắt chước gã. Đổi người giữ ngựa thì nó lại bắt chước theo người mới. Người ta giống người mình gần gũi.
+
+### Ja 185. Bổn sanh Không Hứng Thú (<span class="pali">Anabhiratijātaka</span>)
+
+<div class="kinh"><div class="kinh-head">Ja 185 · Anabhiratijātaka</div><div class="kinh-body">
+<p class="pali">“Yathodake āvile appasanne, / Na passati sippikasambukañca; / Sakkharaṁ vālukaṁ macchagumbaṁ, / Evaṁ āvilamhi citte; / Na passati attadatthaṁ paratthaṁ. / Yathodake acche vippasanne, / So passati sippikasambukañca; / Sakkharaṁ vālukaṁ macchagumbaṁ, / Evaṁ anāvilamhi citte; / So passati attadatthaṁ paratthan”ti.</p>
+<p class="viet">(221) "Giống như khi nước bị vẩn đục, không trong trẻo, thì không nhìn thấy sò, hến, đàn cá, tương tự như thế, khi tâm bị vẩn đục, thì không nhìn thấy lợi ích của bản thân, lợi ích của người khác."</p>
+<p class="viet">(222) "Giống như khi nước được tinh khiết, trong trẻo, người ấy nhìn thấy sò, hến, đàn cá, tương tự như thế, khi tâm không bị vẩn đục, người ấy nhìn thấy lợi ích của bản thân, lợi ích của người khác."</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja185/pli/ms" target="_blank" rel="noopener">ja185:1.1-2.5</a></span>
+</div></div>
+
+Hai bài kệ đối xứng: nước vẩn đục thì không thấy sò hến đàn cá, tâm vẩn đục thì không thấy lợi ích mình và người; nước trong và tâm trong thì thấy rõ. Đây là hình ảnh quen thuộc về tâm bị triền cái che lấp.
+
+### Ja 186. Bổn sanh Vua Dadhivāhana (<span class="pali">Dadhivāhanajātaka</span>)
+
+<div class="kinh"><div class="kinh-head">Ja 186 · Dadhivāhanajātaka</div><div class="kinh-body">
+<p class="pali">“Vaṇṇagandharasūpeto, / amboyaṁ ahuvā pure; / Tameva pūjaṁ labhamāno, / kenambo kaṭukapphalo”. / “Pucimandaparivāro, / ambo te dadhivāhana; / Mūlaṁ mūlena saṁsaṭṭhaṁ, / sākhā sākhā nisevare; / Asātasannivāsena, / tenambo kaṭukapphalo”ti.</p>
+<p class="viet">(223) "Cây xoài này trước đây đã có được sắc, hương, và vị. Trong khi đạt được chính sự chăm sóc ấy, vì điều gì khiến cây xoài có trái đắng?"</p>
+<p class="viet">(224) "Tâu Dadhivāhana, cây xoài của bệ hạ bị bao trùm bởi giống cây pucimanda, rễ bị xen lẫn với rễ, cành với cành đan vào nhau. Do việc cư ngụ chung với kẻ xấu, vì điều ấy khiến cây xoài có trái đắng."</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja186/pli/ms" target="_blank" rel="noopener">ja186:1.1-2.6</a></span>
+</div></div>
+
+Cây xoài ngọt hóa đắng vì rễ cành quấn vào cây pucimanda (cây nim đắng). Ở gần kẻ xấu thì nhiễm tính xấu, dù vẫn được chăm sóc như cũ.
+
+### Ja 187. Bốn Điều Làm Say Đắm (<span class="pali">Catumaṭṭhajātaka</span>)
+
+<div class="kinh"><div class="kinh-head">Ja 187 · Catumaṭṭhajātaka</div><div class="kinh-body">
+<p class="pali">“Ucce viṭabhimāruyha, / mantayavho rahogatā; / Nīce oruyha mantavho, / migarājāpi sossati. / Yaṁ suvaṇṇo suvaṇṇena, / devo devena mantaye; / Kiṁ tettha catumaṭṭhassa, / bilaṁ pavisa jambukā”ti.</p>
+<p class="viet">(225) "Sau khi leo lên chạc cây ở nơi cao, các vị đàm luận rồi đi về nơi thanh vắng. Các vị hãy leo xuống chỗ thấp rồi đàm luận, vua của loài thú cũng sẽ lắng nghe."</p>
+<p class="viet">(226) "Loài có cánh đẹp đàm luận với loài có cánh đẹp, thiên thần đàm luận với thiên thần, ngươi có được điều gì trong số bốn điều làm say đắm? Này chó rừng, ngươi hãy đi vào hang."</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja187/pli/ms" target="_blank" rel="noopener">ja187:1.1-2.4</a></span>
+</div></div>
+
+Con chó rừng đòi nghe hai con chim đàm luận. Lời đáp: loài cánh đẹp nói với loài cánh đẹp, thiên thần nói với thiên thần, ngươi có gì trong bốn điều đáng quý (vóc dáng, chủng loại, giọng, đức tính, theo chú thích bản Việt) mà xen vào; hãy về hang.
+
+### Ja 188. Bổn sanh Chó Rừng Lai Sư Tử (<span class="pali">Sīhakotthujātaka</span>)
+
+<div class="kinh"><div class="kinh-head">Ja 188 · Sīhakotthujātaka</div><div class="kinh-body">
+<p class="pali">“Sīhaṅgulī sīhanakho, / sīhapādapatiṭṭhito; / So sīho sīhasaṅghamhi, / eko nadati aññathā”. / “Mā tvaṁ nadi rājaputta, / appasaddo vane vasa; / Sarena kho taṁ jāneyyuṁ, / na hi te pettiko saro”ti.</p>
+<p class="viet">(227) "Có ngón chân sư tử, có móng chân sư tử, đứng lên với các bàn chân sư tử, nó là con sư tử trong bầy sư tử, một mình nó gầm rú một cách khác."</p>
+<p class="viet">(228) "Này con trai của chúa rừng, con chớ gầm rú. Con hãy sống ở rừng, ít phát âm. Chúng có thể nhận biết con nhờ vào âm giọng, bởi vì giọng của con không phải là giọng của cha."</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja188/pli/ms" target="_blank" rel="noopener">ja188:1.1-2.4</a></span>
+</div></div>
+
+Con lai mang ngón, móng, dáng sư tử nhưng tiếng rống khác hẳn. Sư tử cha khuyên con ít lên tiếng, vì giọng nói sẽ để lộ gốc gác.
+
+### Ja 189. Bổn sanh Tấm Da Sư Tử (<span class="pali">Sīhacammajātaka</span>)
+
+<div class="kinh"><div class="kinh-head">Ja 189 · Sīhacammajātaka</div><div class="kinh-body">
+<p class="pali">“Netaṁ sīhassa naditaṁ, / na byagghassa na dīpino; / Pāruto sīhacammena, / jammo nadati gadrabho”. / “Cirampi kho taṁ khādeyya, / gadrabho haritaṁ yavaṁ; / Pāruto sīhacammena, / ravamānova dūsayī”ti.</p>
+<p class="viet">(229) "Tiếng kêu này không phải là của con sư tử, không phải của con cọp, không phải của con báo. Được trùm lên với tấm da sư tử, con lừa hạ tiện kêu lên (tiếng hí của con lừa)."</p>
+<p class="viet">(230) "Cũng đã thời gian dài, con lừa có thể nhai ăn rau xanh, lúa mạch. Được trùm lên với tấm da sư tử, ngay khi đang hí lên, nó đã làm hại nó."</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja189/pli/ms" target="_blank" rel="noopener">ja189:1.1-2.4</a></span>
+</div></div>
+
+Con lừa trùm da sư tử ăn trộm lúa lâu ngày, đến khi cất tiếng hí thì tự lộ và tự hại mình. Vẻ ngoài mượn được, tiếng nói thì không.
+
+### Ja 190. Bổn sanh Lợi Ích Của Giới (<span class="pali">Sīlānisaṁsajātaka</span>)
+
+<div class="kinh"><div class="kinh-head">Ja 190 · Sīlānisaṁsajātaka</div><div class="kinh-body">
+<p class="pali">“Passa saddhāya sīlassa, / cāgassa ca ayaṁ phalaṁ; / Nāgo nāvāya vaṇṇena, / saddhaṁ vahatupāsakaṁ. / Sabbhireva samāsetha, / sabbhi kubbetha santhavaṁ; / Satañhi sannivāsena, / sotthiṁ gacchati nhāpito”ti.</p>
+<p class="viet">(231) "Hãy nhìn quả báu này của đức tin, của giới, và của sự xả thí: con rồng với hình dáng của chiếc thuyền chở người cận sự nam có đức tin."</p>
+<p class="viet">(232) "Nên cộng sự với những người tốt, nên tạo sự thân thiết với những người tốt, bởi vì nhờ vào việc cư ngụ chung với những người tốt, gã thợ cạo đi đến sự an ổn."</p>
+<span class="kinh-cite">Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (<a href="https://tamtangpaliviet.net/VHoc/32/32-02a.htm" target="_blank" rel="noopener">tamtangpaliviet.net</a>) · Pāḷi Mahāsaṅgīti: <a href="https://suttacentral.net/ja190/pli/ms" target="_blank" rel="noopener">ja190:1.1-2.4</a></span>
+</div></div>
+
+Thuyền chìm, con rồng hóa thành thuyền chở người cận sự nam có đức tin, và gã thợ cạo đi cùng cũng được an toàn. Bài kệ khen quả của đức tin, [giới](/tra-cuu/ngu-gioi/) và bố thí, và lợi ích của việc sống gần người tốt.
+
+## Chỗ khác nhau giữa bản Việt và Pāḷi
+
+- Từ Nhóm Hai Kệ Ngôn, bản Việt đánh số bài kệ liên tục, không theo số chuyện; bài trên site ghi số kệ trong ngoặc.
+- Ja 186, bài kệ 224 và Ja 187, bài kệ 226: trên trang song ngữ, câu cuối của lời Việt bị tách xuống dòng sau phần Pāḷi; bài trích nối lại đủ câu.
+- Ja 187: bản Việt có chú thích [1] giải "bốn điều làm say đắm" theo Chú giải (JāA ii, 108); chú thích không thuộc lời kệ.
+
+## Ý nghĩa
+
+Phẩm Không Thể Sánh Bằng mở bằng một hình ảnh hiếm: người mạnh nhất chiến trường lại không giết ai (Ja 181). Từ đó các chuyện nói về bản chất thật dưới lớp vỏ: lừa say vì nước lọc (Ja 183), chó rừng lai lộ giọng (Ja 188), lừa đội da sư tử (Ja 189).
+
+Hai chuyện Ja 184 và Ja 186 cùng một ý: ta giống cái mình gần gũi, như ngựa bắt chước người giữ ngựa, xoài nhiễm vị đắng của cây bên cạnh. Ja 185 đặt lời dạy vào tâm: nước có trong mới thấy đáy. Bài kệ cuối gói lại: sống gần người có giới thì được an ổn.
+
+> *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Bồ-tát](/tra-cuu/bo-tat/) · [tinh tấn](/tra-cuu/tinh-tan/) · [ngũ giới](/tra-cuu/ngu-gioi/) · [nghiệp](/tra-cuu/nghiep/) · [nhẫn nhục](/tra-cuu/nhan-nhuc/)
+- **Nhân vật:** Hoàng tử Asadisa (Ja 181), vua Sāma, mã phu Giridatta (Ja 184), vua Dadhivāhana (Ja 186) - chưa có trang tra cứu riêng.
+
+## Nguồn tham khảo
+
+- Việt: Tỳ khưu Indacanda, Bổn Sanh tập I (Jātakapāḷi, Tam Tạng Pāḷi - Việt tập 32), trang song ngữ [tamtangpaliviet.net/VHoc/32/32-02a.htm](https://tamtangpaliviet.net/VHoc/32/32-02a.htm); bản PDF [32_Ja_I.pdf](https://tamtangpaliviet.net/TTPV/32_Ja_I.pdf).
+- Pāḷi: [ja181](https://suttacentral.net/ja181/pli/ms), [ja182](https://suttacentral.net/ja182/pli/ms), [ja183](https://suttacentral.net/ja183/pli/ms), [ja184](https://suttacentral.net/ja184/pli/ms), [ja185](https://suttacentral.net/ja185/pli/ms), [ja186](https://suttacentral.net/ja186/pli/ms), [ja187](https://suttacentral.net/ja187/pli/ms), [ja188](https://suttacentral.net/ja188/pli/ms), [ja189](https://suttacentral.net/ja189/pli/ms), [ja190](https://suttacentral.net/ja190/pli/ms) (Mahāsaṅgīti, SuttaCentral). Anh: Bhikkhu Sujato trên SuttaCentral.
+- Chuyện kể theo Chú giải: Hòa thượng Thích Minh Châu, Chuyện Tiền Thân Đức Phật tập II, [budsas.net/uni/u-kinh-tieubo5/tb5-07.htm](http://budsas.net/uni/u-kinh-tieubo5/tb5-07.htm).

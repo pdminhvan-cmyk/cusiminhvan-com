@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-san-hero-v1.webp"
 group: phien-nao
 summary: "Kiết sử thứ năm trong năm hạ phần kiết sử: lòng sân hận, ác ý đối với chúng sanh; Nhất lai làm mỏng, Bất lai đoạn tận."
 posts:
+  - slug: "ja191-200-pham-quan-te-tu-ruhaka"
+    title: "Bổn Sanh Ja 191-200: Phẩm Quan Tế Tự Ruhaka (Ruhakavagga)"
   - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-2"
     title: "Pe 6 (phần 2) - Chín thuật ngữ bất thiện: vô minh, hữu ái, tham, sân, si và bốn sự trái khuấy (Tam Tạng Chỉ Nam)"
   - slug: "pe3-su-xac-dinh-kinh-phan-1"

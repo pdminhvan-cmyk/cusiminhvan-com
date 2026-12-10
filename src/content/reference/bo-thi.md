@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-bo-thi-hero-v1.webp"
 group: dai-thua
 summary: "Cho ra vật chất, sự không sợ hãi hay pháp; ba-la-mật thứ nhất, cho mà không giữ lại."
 posts:
+  - slug: "ja171-180-pham-phap-tot-lanh"
+    title: "Bổn Sanh Ja 171-180: Phẩm Pháp Tốt Lành (Kalyāṇadhammavagga)"
   - slug: "ja151-160-pham-cung-ran"
     title: "Bổn Sanh Ja 151-160: Phẩm Cứng Rắn (Daḷhavagga)"
   - slug: "tha-ap-pham-56-pham-yasa"

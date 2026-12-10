@@ -57,6 +57,7 @@ Câu chuyện thêm một lớp nữa: ba mươi vị khách nhìn vóc dáng m�
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Phụng Trì 奉持品, b. 27.5-27.6 (T 0568c26-28; SC Verse 455-456), tương ứng phẩm Pháp Trụ (Dhammaṭṭhavagga).
 - **English:** *Dhammapada* 260-261, bản dịch Bhikkhu Sujato: *"You don’t become a senior by getting some grey hairs; for one ripe only in age, is said to have aged in vain. / One who is truthful and principled, harmless, restrained, and self-controlled, attentive, purged of stains, is said to be a senior."*
 - **Trưởng Lão Tăng Kệ:** [Thag 7.2 - Tôn giả Lakuṇṭakabhaddiya](/blog/thag7-2-lakuntakabhaddiya/): lời kệ của chính vị trưởng lão trong tích truyện này, nhắc ai xét người theo hình dáng và giọng nói thì không biết được Ngài.
+- **Bổn Sanh:** SuttaCentral ghi bài kệ thứ hai của Ja 166 (Bổn sanh Bà-la-môn Upasāḷha: nơi có chân thật, có pháp, không hãm hại, chế ngự, rèn luyện) song song với Pháp Cú 260-261: [Bổn Sanh Ja 161-170, Phẩm Thân Thiết](/blog/ja161-170-pham-than-thiet/).
 
 ## Tra cứu trong bài
 

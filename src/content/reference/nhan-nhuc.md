@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-nhan-nhuc-hero-v1.webp"
 group: dai-thua
 summary: "Chịu được lời khen chê, nóng lạnh, kể cả bị hại, mà tâm không sân; ba-la-mật thứ sáu (Pāḷi), thứ ba (Đại Thừa)."
 posts:
+  - slug: "ja191-200-pham-quan-te-tu-ruhaka"
+    title: "Bổn Sanh Ja 191-200: Phẩm Quan Tế Tự Ruhaka (Ruhakavagga)"
+  - slug: "ja181-190-pham-khong-the-sanh-bang"
+    title: "Bổn Sanh Ja 181-190: Phẩm Không Thể Sánh Bằng (Asadisavagga)"
   - slug: "ja151-160-pham-cung-ran"
     title: "Bổn Sanh Ja 151-160: Phẩm Cứng Rắn (Daḷhavagga)"
   - slug: "tha-ap8-ky-su-ve-truong-lao-upali"
