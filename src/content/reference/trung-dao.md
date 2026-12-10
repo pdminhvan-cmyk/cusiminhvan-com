@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-trung-dao-hero-v2.webp"
 group: nen-tang
 summary: "Con đường giữa, xa lìa hai cực đoan đắm dục và khổ hạnh; về kiến giải thì xa lìa có và không."
 posts:
+  - slug: "tha-ap-pham-39-pham-avantaphala"
+    title: "Tha-ap phẩm 39 - Phẩm Avaṇṭaphala: dâng trái cây, Tôn giả Soṇa Koṭivīsa, và Pubbakammapilotika, đức Phật kể những nghiệp cũ còn chín muồi (Thánh Nhân Ký Sự)"
   - slug: "ne36-nguon-phat-khoi-phuong-phap"
     title: "Ne 36 - Nguồn Phát Khởi Phương Pháp (Cẩm Nang Học Phật)"
   - slug: "mil6-1-4-cau-hoi-ve-su-sai-trai-trong-duong-loi-thuc-hanh"

@@ -267,6 +267,10 @@ Nhóm Năm đi từ nghĩa địa đến mái cốc nghe mưa, từ lửa tế �
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 40 - Phẩm Piḷindivaccha (Tha-ap 393-402)](/blog/tha-ap-pham-40-pham-pilindivaccha/): trong phẩm Piḷindivaccha có ký sự của chính Tôn giả Girimānanda (Tha-ap 399): mất vợ, con và cha mẹ, nghe ví dụ khách bộ hành trú mưa; DPPN xếp chuyện này vào tiền thân của vị trưởng lão Thag 5.3 (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Tam minh](/tra-cuu/tam-minh/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/)

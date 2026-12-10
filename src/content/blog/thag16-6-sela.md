@@ -113,6 +113,10 @@ Sela đến với đức Phật qua thân tướng, nhưng đức Phật dẫn �
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 40 - Phẩm Piḷindivaccha (Tha-ap 393-402)](/blog/tha-ap-pham-40-pham-pilindivaccha/): trong phẩm Piḷindivaccha có ký sự của chính Tôn giả Sela (Tha-ap 394): tiền thân cùng ba trăm người dâng hội trường thời đức Phật Padumuttara, đời cuối là Bà-la-môn Sela cùng ba trăm học trò xuất gia (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Đại nhân tướng](/tra-cuu/dai-nhan-tuong/) · [Như Lai](/tra-cuu/nhu-lai/) · [Xuất gia](/tra-cuu/xuat-gia/) · [Đức Phật](/tra-cuu/duc-phat/)

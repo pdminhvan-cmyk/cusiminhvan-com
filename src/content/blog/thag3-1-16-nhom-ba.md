@@ -301,6 +301,10 @@ Nhóm Ba nghiêng về lời khuyên thực hành: làm đúng lúc, nói đi đ
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 40 - Phẩm Piḷindivaccha (Tha-ap 393-402)](/blog/tha-ap-pham-40-pham-pilindivaccha/): trong phẩm Piḷindivaccha có ký sự của chính Tôn giả Bakkula (Tha-ap 398, Pāḷi Bākula): ẩn sĩ dâng thuốc chữa cơn bệnh gió của đức Phật Anomadassī, được thọ ký là vị ít bệnh tật (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Tam minh](/tra-cuu/tam-minh/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Xuất gia](/tra-cuu/xuat-gia/)

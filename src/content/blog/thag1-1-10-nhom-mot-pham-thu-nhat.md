@@ -197,6 +197,10 @@ Phẩm đầu cho thấy giọng chung của cả tập: mỗi vị nói rất n
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 40 - Phẩm Piḷindivaccha (Tha-ap 393-402)](/blog/tha-ap-pham-40-pham-pilindivaccha/): trong phẩm Piḷindivaccha có ký sự của chính Tôn giả Piḷindavaccha (Tha-ap 393): người gác cổng ở Haṁsavatī dâng trăm ngàn lọng che lên đức Phật Padumuttara, được thọ ký "được kính trọng trong số chư Thiên" (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Tỳ-kheo](/tra-cuu/ty-kheo/) · [Niệm thân](/tra-cuu/than-niem-xu/)

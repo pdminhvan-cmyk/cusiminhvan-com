@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-vo-thuong-hero-v2.webp"
 group: nen-tang
 summary: "Mọi pháp hữu vi đều sinh rồi diệt, không đứng yên. Đặc tướng thứ nhất trong ba tướng: vô thường, khổ, vô ngã."
 posts:
+  - slug: "tha-ap-pham-40-pham-pilindivaccha"
+    title: "Tha-ap phẩm 40 - Phẩm Piḷindivaccha: trăm ngàn lọng che, Bà-la-môn Sela, Tôn giả Bakkula dâng thuốc, Girimānanda và ví dụ khách trú mưa (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-38-pham-bodhivandaka"
+    title: "Tha-ap phẩm 38 - Phẩm Bodhivandaka: đảnh lễ cây pāṭalī như đảnh lễ đức Phật Vipassī, con khỉ dâng ba đóa sen, cúng dường lễ hỏa táng (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-34-pham-gandhodaka"
     title: "Tha-ap phẩm 34 - Phẩm Gandhodaka: tấm vải duy nhất, dọn sạch bảo tháp đổ nát, lều cỏ cho Tăng, bài kệ \"Aniccā vata saṅkhārā\" (Thánh Nhân Ký Sự)"
   - slug: "thi-ap-pham-4-pham-khattiya"

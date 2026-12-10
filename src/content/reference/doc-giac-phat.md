@@ -5,6 +5,10 @@ group: qua-vi
 aliases: ["Paccekabuddha", "Bích Chi Phật", "Duyên Giác"]
 summary: "Bậc tự mình giác ngộ Bốn Thánh đế, không nhờ thầy và vào thời không có giáo pháp của một vị Chánh Đẳng Giác; nhưng không lập giáo đoàn, không chuyển pháp luân rộng rãi."
 posts:
+  - slug: "tha-ap-pham-39-pham-avantaphala"
+    title: "Tha-ap phẩm 39 - Phẩm Avaṇṭaphala: dâng trái cây, Tôn giả Soṇa Koṭivīsa, và Pubbakammapilotika, đức Phật kể những nghiệp cũ còn chín muồi (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-37-pham-mandaravapupphiya"
+    title: "Tha-ap phẩm 37 - Phẩm Mandāravapupphiya: hoa trời mandārava che đức Phật bảy ngày, chim kim-sỉ-điểu dâng hoa salala, mười ký sự dâng hoa (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-36-pham-saddasannaka"
     title: "Tha-ap phẩm 36 - Phẩm Saddasaññaka: nghe giọng Phạm âm của đức Phật Sikhī, trải rơm lúa mạch, cháo xoài, quy y trên chiếc thuyền đắm (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-35-pham-ekapadumiya"

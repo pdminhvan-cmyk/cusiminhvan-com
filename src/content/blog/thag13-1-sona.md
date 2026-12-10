@@ -100,6 +100,10 @@ Bài kệ của người từng tinh tấn quá mức: dây đàn căng quá th�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 39 - Phẩm Avaṇṭaphala (Tha-ap 383-392)](/blog/tha-ap-pham-39-pham-avantaphala/): trong phẩm Avaṇṭaphala có ký sự của chính Tôn giả Soṇa Koṭivīsa (Tha-ap 391): dâng hang động trải vải thời đức Phật Vipassī, đời cuối là con một nhà bá hộ ở Campā, lông mọc ở lòng bàn chân, được xác định đứng đầu các vị ra sức tinh tấn (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Tam minh](/tra-cuu/tam-minh/) · [Tinh tấn](/tra-cuu/tinh-tan/) · [Chánh niệm](/tra-cuu/chanh-niem/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Niết-bàn](/tra-cuu/niet-ban/)
