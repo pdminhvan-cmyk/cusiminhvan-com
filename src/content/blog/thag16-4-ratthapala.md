@@ -110,6 +110,10 @@ Bài kệ là lời một người con nhà giàu giải thích vì sao bỏ t�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 2 - Phẩm Sīhāsanadāyaka (Tha-ap 13-22)](/blog/tha-ap-pham-2-pham-sihasanadayaka/): trong phẩm Sīhāsanadāyaka có ký sự của chính Tôn giả Raṭṭhapāla (Tha-ap 20): dâng voi báu, xây tu viện; "của cải ví như bãi nước bọt" (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Ái](/tra-cuu/ai-tanha/) · [Vô thường](/tra-cuu/vo-thuong/) · [Xuất gia](/tra-cuu/xuat-gia/) · [Lậu hoặc](/tra-cuu/lau-hoac/)

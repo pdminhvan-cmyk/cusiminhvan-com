@@ -3,6 +3,8 @@ term: "Tôn giả Puṇṇa Mantāniputta (Phú-lâu-na Mãn Từ Tử)"
 type: nhan-vat
 summary: "Vị Tỷ-kheo được Đức Phật và Tăng chúng tán thán là bậc thiểu dục, tri túc, khéo thuyết pháp; trong Kinh Trạm Xe (MN24) ngài đàm đạo với Tôn giả Sāriputta về bảy thanh tịnh và mục đích vô thủ trước Bát-niết-bàn."
 posts:
+  - slug: "tha-ap-pham-1-pham-phat"
+    title: "Tha-ap phẩm 1 - Phẩm Phật: Anuruddha, Puṇṇa, Koṇḍañña, Piṇḍola, Revata và các ký sự mở đầu (Thánh Nhân Ký Sự)"
   - slug: "tha-ap8-ky-su-ve-truong-lao-upali"
     title: "Tha-ap 8 - Ký Sự về Trưởng Lão Upāli: từ người thợ cạo đến vị đứng đầu về Luật (Thánh Nhân Ký Sự)"
   - slug: "phap-hoa-08-pham-ngu-ba-de-tu-tho-ky-t262"

@@ -9,6 +9,12 @@ image: "/images/posts/tra-cuu-luc-thong-hero-v1.webp"
 group: qua-vi
 summary: "Sáu thắng trí: thần túc, thiên nhĩ, tha tâm, túc mạng, thiên nhãn và lậu tận; thông thứ sáu, lậu tận, là giải thoát."
 posts:
+  - slug: "thi-ap-pham-1-pham-sumedha"
+    title: "Thi-ap phẩm 1 - Phẩm Sumedhā: mười ký sự đầu của các vị Trưởng Lão Ni (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-2-pham-sihasanadayaka"
+    title: "Tha-ap phẩm 2 - Phẩm Sīhāsanadāyaka: Nanda, Cullapanthaka, Rāhula, Raṭṭhapāla và sáu ký sự khác (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-1-pham-phat"
+    title: "Tha-ap phẩm 1 - Phẩm Phật: Anuruddha, Puṇṇa, Koṇḍañña, Piṇḍola, Revata và các ký sự mở đầu (Thánh Nhân Ký Sự)"
   - slug: "thi-ap22-ky-su-ve-kisagotami"
     title: "Thi-ap 22 - Ký Sự về Kisāgotamī: người mẹ đi tìm hạt cải ở nhà không có người chết (Thánh Nhân Ký Sự)"
   - slug: "thi-ap19-ky-su-ve-uppalavanna"

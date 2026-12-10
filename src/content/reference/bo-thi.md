@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-bo-thi-hero-v1.webp"
 group: dai-thua
 summary: "Cho ra vật chất, sự không sợ hãi hay pháp; ba-la-mật thứ nhất, cho mà không giữ lại."
 posts:
+  - slug: "thi-ap-pham-1-pham-sumedha"
+    title: "Thi-ap phẩm 1 - Phẩm Sumedhā: mười ký sự đầu của các vị Trưởng Lão Ni (Thánh Nhân Ký Sự)"
   - slug: "thi-ap28-ky-su-ve-yasodhara"
     title: "Thi-ap 28 - Ký Sự về Yasodharā: người vợ đồng hành với Bồ Tát từ thời đức Phật Dīpaṅkara (Thánh Nhân Ký Sự)"
   - slug: "tha-ap1-phat-toan-giac-ky-su"

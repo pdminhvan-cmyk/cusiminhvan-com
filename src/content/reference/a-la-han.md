@@ -4,6 +4,14 @@ type: thuat-ngu
 group: qua-vi
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "thi-ap-pham-1-pham-sumedha"
+    title: "Thi-ap phẩm 1 - Phẩm Sumedhā: mười ký sự đầu của các vị Trưởng Lão Ni (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-3-pham-subhuti"
+    title: "Tha-ap phẩm 3 - Phẩm Subhūti: đạo sĩ niệm Phật, lá cờ ở bảo tháp, Tam quy và năm giới (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-2-pham-sihasanadayaka"
+    title: "Tha-ap phẩm 2 - Phẩm Sīhāsanadāyaka: Nanda, Cullapanthaka, Rāhula, Raṭṭhapāla và sáu ký sự khác (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-1-pham-phat"
+    title: "Tha-ap phẩm 1 - Phẩm Phật: Anuruddha, Puṇṇa, Koṇḍañña, Piṇḍola, Revata và các ký sự mở đầu (Thánh Nhân Ký Sự)"
   - slug: "thi-ap22-ky-su-ve-kisagotami"
     title: "Thi-ap 22 - Ký Sự về Kisāgotamī: người mẹ đi tìm hạt cải ở nhà không có người chết (Thánh Nhân Ký Sự)"
   - slug: "thi-ap19-ky-su-ve-uppalavanna"

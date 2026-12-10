@@ -3,6 +3,8 @@ term: "Tôn giả Anuruddha"
 type: nhan-vat
 summary: "Đệ tử lớn của Đức Phật, thiên nhãn đệ nhất; người trả lời Đức Phật trong MN31/MA185."
 posts:
+  - slug: "tha-ap-pham-1-pham-phat"
+    title: "Tha-ap phẩm 1 - Phẩm Phật: Anuruddha, Puṇṇa, Koṇḍañña, Piṇḍola, Revata và các ký sự mở đầu (Thánh Nhân Ký Sự)"
   - slug: "mil5-1-3-cau-hoi-ve-su-xuat-gia-cua-devadatta"
     title: "Mil 5.1.3 - Câu Hỏi về Sự Xuất Gia của Devadatta (Milinda Vấn Đạo, Devadattapabbajjapañha)"
   - slug: "ma79-kinh-huu-thang-thien-huu-thang-thien-kinh"

@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-xa-loi-hero-v1.webp"
 group: tang-doan
 summary: "Phần di cốt còn lại sau lễ trà-tỳ của Đức Phật hay bậc thánh, được tôn thờ trong tháp để nhớ đến người đã giác ngộ."
 posts:
+  - slug: "tha-ap-pham-3-pham-subhuti"
+    title: "Tha-ap phẩm 3 - Phẩm Subhūti: đạo sĩ niệm Phật, lá cờ ở bảo tháp, Tam quy và năm giới (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-2-pham-sihasanadayaka"
+    title: "Tha-ap phẩm 2 - Phẩm Sīhāsanadāyaka: Nanda, Cullapanthaka, Rāhula, Raṭṭhapāla và sáu ký sự khác (Thánh Nhân Ký Sự)"
   - slug: "mil6-4-1c-cua-tiem-chau-bau-va-cua-tiem-tong-hop"
     title: "Mil 6.4.1 (Phần 3) - Cửa Tiệm Châu Báu và Cửa Tiệm Tổng Hợp (Milinda Vấn Đạo, Anumānapañha)"
   - slug: "mil6-3-7-cau-hoi-ve-dieu-ky-dieu-o-bao-thap"

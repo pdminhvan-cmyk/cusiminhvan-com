@@ -96,6 +96,10 @@ Mười câu kệ đọc như một bản nội quy ngắn gọn cho người tu
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 2 - Phẩm Sīhāsanadāyaka (Tha-ap 13-22)](/blog/tha-ap-pham-2-pham-sihasanadayaka/): trong phẩm Sīhāsanadāyaka có ký sự của chính Tôn giả Upasena Vaṅgantaputta (Tha-ap 19): dâng lọng kết hoa kaṇikāra và bữa ăn lên đức Phật Padumuttara (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Thiền](/tra-cuu/thien-jhana/) · [Tinh tấn](/tra-cuu/tinh-tan/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Niết-bàn](/tra-cuu/niet-ban/)

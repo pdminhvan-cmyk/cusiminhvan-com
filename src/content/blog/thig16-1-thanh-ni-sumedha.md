@@ -114,6 +114,10 @@ Bài kệ cuối của Trưởng Lão Ni Kệ là một bài giảng trọn vẹ
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Thi-ap phẩm 1 - Phẩm Sumedhā (Thi-ap 1-10)](/blog/thi-ap-pham-1-pham-sumedha/): ký sự của chính bà Sumedhā (Thi-ap 1) mở đầu Trưởng Lão Ni Ký Sự: cùng Dhanañjānī và Khemā dâng trú xá thời đức Phật Koṇāgamana, bạn của bảy công chúa con vua Kikī (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Niết-bàn](/tra-cuu/niet-ban/) · [Dục tham](/tra-cuu/duc-tham/) · [Luân hồi](/tra-cuu/luan-hoi/) · [Lục thông](/tra-cuu/luc-thong/) · [Vô thường](/tra-cuu/vo-thuong/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)

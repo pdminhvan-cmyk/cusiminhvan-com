@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-bat-giai-thoat-hero-v1.webp"
 group: tu-tap
 summary: "Tám tầng thiền định giải thoát dần khỏi sắc tưởng: ba giải thoát liên hệ sắc, bốn xứ vô sắc, và cuối cùng là Diệt thọ tưởng định."
 posts:
+  - slug: "thi-ap-pham-1-pham-sumedha"
+    title: "Thi-ap phẩm 1 - Phẩm Sumedhā: mười ký sự đầu của các vị Trưởng Lão Ni (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-1-pham-phat"
+    title: "Tha-ap phẩm 1 - Phẩm Phật: Anuruddha, Puṇṇa, Koṇḍañña, Piṇḍola, Revata và các ký sự mở đầu (Thánh Nhân Ký Sự)"
   - slug: "thi-ap22-ky-su-ve-kisagotami"
     title: "Thi-ap 22 - Ký Sự về Kisāgotamī: người mẹ đi tìm hạt cải ở nhà không có người chết (Thánh Nhân Ký Sự)"
   - slug: "tha-ap12-ky-su-ve-truong-lao-ananda"

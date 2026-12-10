@@ -5,6 +5,8 @@ group: qua-vi
 aliases: ["tam minh", "tevijjā", "三明"]
 summary: "Ba trí chứng được trong đêm thành đạo: Túc mạng minh, Thiên nhãn minh (sanh tử trí) và Lậu tận minh."
 posts:
+  - slug: "thi-ap-pham-1-pham-sumedha"
+    title: "Thi-ap phẩm 1 - Phẩm Sumedhā: mười ký sự đầu của các vị Trưởng Lão Ni (Thánh Nhân Ký Sự)"
   - slug: "tha-ap12-ky-su-ve-truong-lao-ananda"
     title: "Tha-ap 12 - Ký Sự về Trưởng Lão Ānanda: dâng lọng báu che đức Phật Padumuttara, thọ ký làm thị giả (Thánh Nhân Ký Sự)"
   - slug: "thi-ap28-ky-su-ve-yasodhara"

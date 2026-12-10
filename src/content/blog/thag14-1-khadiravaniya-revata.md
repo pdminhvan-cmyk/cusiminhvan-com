@@ -100,6 +100,10 @@ Bài kệ mở bằng tâm từ và khép bằng lời từ biệt. Ở giữa l
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 1 - Phẩm Phật (Tha-ap 1-12)](/blog/tha-ap-pham-1-pham-phat/): trong phẩm Phật có ký sự của chính Tôn giả Khadiravaniya Revata (Tha-ap 11): người chèo đò đưa đức Phật Padumuttara qua sông Gaṅgā, đời cuối là vị đứng đầu các tỳ khưu ở rừng (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Tâm từ](/tra-cuu/tu-metta/) · [Tứ vô lượng tâm](/tra-cuu/tu-vo-luong-tam/) · [Thiền](/tra-cuu/thien-jhana/) · [Xuất gia](/tra-cuu/xuat-gia/) · [Niết-bàn](/tra-cuu/niet-ban/)

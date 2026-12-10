@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-kiep-hero-v1.webp"
 group: nen-tang
 summary: "Đơn vị thời gian cực dài trong kinh Phật (Pali kappa, Sanskrit kalpa), dùng để nói luân hồi vô thỉ."
 posts:
+  - slug: "tha-ap-pham-3-pham-subhuti"
+    title: "Tha-ap phẩm 3 - Phẩm Subhūti: đạo sĩ niệm Phật, lá cờ ở bảo tháp, Tam quy và năm giới (Thánh Nhân Ký Sự)"
   - slug: "thi-ap28-ky-su-ve-yasodhara"
     title: "Thi-ap 28 - Ký Sự về Yasodharā: người vợ đồng hành với Bồ Tát từ thời đức Phật Dīpaṅkara (Thánh Nhân Ký Sự)"
   - slug: "tha-ap3-ky-su-ve-truong-lao-sariputta"

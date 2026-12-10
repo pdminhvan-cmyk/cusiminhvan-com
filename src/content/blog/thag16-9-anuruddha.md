@@ -115,6 +115,10 @@ Bài kệ gói cả một đời tu: từ cung điện đến đống vải bỏ
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 1 - Phẩm Phật (Tha-ap 1-12)](/blog/tha-ap-pham-1-pham-phat/): trong phẩm Phật có ký sự của chính Tôn giả Anuruddha (Tha-ap 6): dâng một ngàn tim đèn lên đức Phật Sumedha, quả báu là Thiên nhãn (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Chánh niệm](/tra-cuu/chanh-niem/) · [Xuất gia](/tra-cuu/xuat-gia/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Niết-bàn](/tra-cuu/niet-ban/)

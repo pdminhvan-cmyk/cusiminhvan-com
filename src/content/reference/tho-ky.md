@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-tho-ky-hero-v1.webp"
 group: dai-thua
 summary: "Lời Phật báo trước một người tương lai sẽ thành Phật, kèm danh hiệu, cõi nước, kiếp; trong kinh Pháp Hoa là sự khẳng định ai cũng có thể thành Phật."
-posts: []
+posts:
+  - slug: "tha-ap-pham-1-pham-phat"
+    title: "Tha-ap phẩm 1 - Phẩm Phật: Anuruddha, Puṇṇa, Koṇḍañña, Piṇḍola, Revata và các ký sự mở đầu (Thánh Nhân Ký Sự)"
 related: []
 updated: 2026-11-27
 pali: "byākaraṇa"

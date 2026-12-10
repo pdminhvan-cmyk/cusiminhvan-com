@@ -5,6 +5,8 @@ group: tang-doan
 aliases: ["vô tránh", "hữu tránh", "araṇa", "saraṇa", "araṇavibhaṅga", "vô tranh"]
 summary: "Araṇa — không tranh chấp, không bụi phiền não; đối lại là saraṇa (hữu tránh). Chủ đề của Kinh Vô Tránh Phân Biệt (MN139), nơi Đức Phật xếp mười chín pháp thành hữu tránh và vô tránh."
 posts:
+  - slug: "tha-ap-pham-3-pham-subhuti"
+    title: "Tha-ap phẩm 3 - Phẩm Subhūti: đạo sĩ niệm Phật, lá cờ ở bảo tháp, Tam quy và năm giới (Thánh Nhân Ký Sự)"
   - slug: "ma196-kinh-chau-na-chu-na-kinh"
     title: "MA196 - Kinh Châu-na (Trung A-hàm 196)"
   - slug: "mn139-kinh-vo-tranh-phan-biet-aranavibhanga"

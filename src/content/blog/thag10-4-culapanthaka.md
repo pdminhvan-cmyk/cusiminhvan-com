@@ -98,6 +98,7 @@ Người bị chê ngu đần không cần một bài giảng dài, chỉ cần 
 ## Đối chiếu các tạng
 
 - **Milinda Vấn Đạo:** [Mil 5.3.3 - Câu Hỏi về Việc Biểu Lộ Vật Được Che Giấu sau Lớp Vải](/blog/mil5-3-3-cau-hoi-ve-tuong-ma-am-tang/): Nāgasena dẫn chuyện miếng vải trao cho Cūḷapanthaka làm ví dụ về phương tiện của Như Lai (cùng sự tích).
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 2 - Phẩm Sīhāsanadāyaka (Tha-ap 13-22)](/blog/tha-ap-pham-2-pham-sihasanadayaka/): trong phẩm Sīhāsanadāyaka có ký sự của chính Tôn giả Cullapanthaka (Tha-ap 16): dâng lọng hoa sen, đời cuối bị anh đuổi, cầm miếng giẻ chùi chân nhớ lại đóa sen hồng và chứng A-la-hán (cùng nhân vật).
 
 ## Tra cứu trong bài
 

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tin-saddha-hero-v1.webp"
 group: tu-tap
 summary: "Lòng tin đặt nơi sự giác ngộ của Như Lai; căn và lực đứng đầu trong Ngũ căn, Ngũ lực, được trí tuệ kiểm chứng dần."
 posts:
+  - slug: "tha-ap-pham-3-pham-subhuti"
+    title: "Tha-ap phẩm 3 - Phẩm Subhūti: đạo sĩ niệm Phật, lá cờ ở bảo tháp, Tam quy và năm giới (Thánh Nhân Ký Sự)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-15"
     title: "Pe 8 (phần 15) - Phối hợp cách truyền đạt: lợi ích của các pháp đã lóng tai nghe (Tam Tạng Chỉ Nam)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-4"

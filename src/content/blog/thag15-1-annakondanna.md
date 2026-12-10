@@ -103,6 +103,10 @@ Người đầu tiên hiểu Pháp nói về trí tuệ bằng hình ảnh rất
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 1 - Phẩm Phật (Tha-ap 1-12)](/blog/tha-ap-pham-1-pham-phat/): trong phẩm Phật có ký sự của chính Tôn giả Aññāsikoṇḍañña (Tha-ap 9): dâng bữa ăn đầu tiên lên đức Phật Padumuttara, được thọ ký là người chứng ngộ đầu tiên (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Vô thường](/tra-cuu/vo-thuong/) · [Khổ](/tra-cuu/kho/) · [Vô ngã](/tra-cuu/vo-nga/) · [Tuệ](/tra-cuu/tue-panna/) · [Niết-bàn](/tra-cuu/niet-ban/)
