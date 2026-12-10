@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-ngu-gioi-hero-v1.webp"
 group: tu-tap
 summary: "Năm giới của người cư sĩ: không sát sanh, không lấy của không cho, không tà hạnh, không nói láo, không đắm say rượu; AN 8.39 gọi đó là năm đại bố thí."
 posts:
+  - slug: "tha-ap-pham-47-pham-salakusumiya"
+    title: "Tha-ap phẩm 47 - Phẩm Sālakusumiya: hoa sālā trên giàn hỏa, nước thơm làm nguội giàn hỏa, trái mít trên không trung và lời giải điềm Bồ-tát đản sanh (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-3-pham-subhuti"
     title: "Tha-ap phẩm 3 - Phẩm Subhūti: đạo sĩ niệm Phật, lá cờ ở bảo tháp, Tam quy và năm giới (Thánh Nhân Ký Sự)"
   - slug: "mil6-2-8-cau-hoi-ve-su-quy-dinh-dieu-hoc"

@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Kassapa", "Phật Kassapa", "Kassapa Buddha", "Phật Ca-diếp", "Ca-diếp Phật"]
 summary: "Một vị Phật quá khứ — vị Chánh Ðẳng Giác thứ ba trong bốn vị của hiền kiếp này (Kakusandha, Koṇāgamana, Kassapa, Gotama), ngay trước Đức Phật Gotama. Trong Kinh Ghaṭikāra (MN81), Ngài có đệ tử hộ trì bậc nhất là thợ gốm Ghaṭīkāra, và thanh niên Jotipāla (tiền thân Phật Gotama) xuất gia dưới Ngài."
 posts:
+  - slug: "tha-ap-pham-48-pham-nalamali"
+    title: "Tha-ap phẩm 48 - Phẩm Naḷamālī: tràng hoa sậy, viên ngọc trên đầu, trăm ngọn đuốc, bát trống được làm đầy, đôi dép và cát rải đường kinh hành (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-44-pham-ekavihari"
     title: "Tha-ap phẩm 44 - Phẩm Ekavihārī: sống một mình trong rừng thời đức Phật Kassapa, tù và ở cội Bồ Đề, ngợi ca trí tuệ, trái harītaka chữa bệnh (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-39-pham-avantaphala"
