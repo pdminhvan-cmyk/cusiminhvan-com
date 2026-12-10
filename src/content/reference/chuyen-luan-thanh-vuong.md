@@ -5,6 +5,14 @@ group: tang-doan
 aliases: ["Chuyển Luân Vương", "cakkavatti", "Chuyển luân Thánh vương"]
 summary: "Vị vua lý tưởng cai trị bằng Chánh pháp, đủ bảy món báu; một trong hai con đường của bậc có đủ ba mươi hai Đại nhân tướng."
 posts:
+  - slug: "tha-ap-pham-28-pham-suvannabimbohana"
+    title: "Tha-ap phẩm 28 - Phẩm Suvaṇṇabimbohana: ghế và gối, nắm hạt mè, dầu xoa dâng đức Phật Koṇḍañña, xây cầu cho người qua đường (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-27-pham-akasukkhipiya"
+    title: "Tha-ap phẩm 27 - Phẩm Ākāsukkhipiya: tung hoa lên không trung, chim ó dâng cá, quỷ dữ đảnh lễ, đưa đức Phật Vipassī qua sông (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-26-pham-thomaka"
+    title: "Tha-ap phẩm 26 - Phẩm Thomaka: lời tán dương đức Phật Vipassī, hỏa táng Phật Độc Giác Ānanda, ẩn sĩ dâng lá cây (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-25-pham-tuvaradayaka"
+    title: "Tha-ap phẩm 25 - Phẩm Tuvaradāyaka: người thợ săn dâng hạt tuvara, con gà nước dâng hoa sen, năm năm chăm sóc xá-lợi (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-24-pham-udakasana"
     title: "Tha-ap phẩm 24 - Phẩm Udakāsana: chỗ ngồi và nước, thợ gốm, thợ đan, thợ nhuộm, thợ rèn dâng nghề của mình (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-23-pham-alambanadayaka"

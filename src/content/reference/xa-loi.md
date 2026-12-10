@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-xa-loi-hero-v1.webp"
 group: tang-doan
 summary: "Phần di cốt còn lại sau lễ trà-tỳ của Đức Phật hay bậc thánh, được tôn thờ trong tháp để nhớ đến người đã giác ngộ."
 posts:
+  - slug: "tha-ap-pham-25-pham-tuvaradayaka"
+    title: "Tha-ap phẩm 25 - Phẩm Tuvaradāyaka: người thợ săn dâng hạt tuvara, con gà nước dâng hoa sen, năm năm chăm sóc xá-lợi (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-24-pham-udakasana"
     title: "Tha-ap phẩm 24 - Phẩm Udakāsana: chỗ ngồi và nước, thợ gốm, thợ đan, thợ nhuộm, thợ rèn dâng nghề của mình (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-20-pham-tamalapupphiya"
