@@ -5,6 +5,8 @@ group: nghiep-coi
 aliases: ["Tusita", "Đâu-suất", "Đâu-suất thiên"]
 summary: "Một cõi trời thuộc Dục giới; nơi ông Cấp Cô Độc tái sinh sau khi mệnh chung (MN143)."
 posts:
+  - slug: "tha-ap-pham-52-pham-phaladayaka"
+    title: "Tha-ap phẩm 52 - Phẩm Phaladāyaka: trái cây rừng, hoa ketaka, hoa ajjuna của loài kim-sỉ-điểu, túi trái cây cho Tăng đoàn và đóa sen (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-47-pham-salakusumiya"
     title: "Tha-ap phẩm 47 - Phẩm Sālakusumiya: hoa sālā trên giàn hỏa, nước thơm làm nguội giàn hỏa, trái mít trên không trung và lời giải điềm Bồ-tát đản sanh (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-5-pham-upali"

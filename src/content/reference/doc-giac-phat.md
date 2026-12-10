@@ -5,6 +5,8 @@ group: qua-vi
 aliases: ["Paccekabuddha", "Bích Chi Phật", "Duyên Giác"]
 summary: "Bậc tự mình giác ngộ Bốn Thánh đế, không nhờ thầy và vào thời không có giáo pháp của một vị Chánh Đẳng Giác; nhưng không lập giáo đoàn, không chuyển pháp luân rộng rãi."
 posts:
+  - slug: "tha-ap-pham-50-pham-kinkanipuppha"
+    title: "Tha-ap phẩm 50 - Phẩm Kiṅkaṇipuppha: ba bông hoa kiṅkaṇi, dấu chân đức Phật, nửa tấm vải, bình nước, bảo tháp cát và căn chòi sậy (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-48-pham-nalamali"
     title: "Tha-ap phẩm 48 - Phẩm Naḷamālī: tràng hoa sậy, viên ngọc trên đầu, trăm ngọn đuốc, bát trống được làm đầy, đôi dép và cát rải đường kinh hành (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-47-pham-salakusumiya"
