@@ -50,6 +50,7 @@ Bài thứ ba nói thẳng: sống một mình tốt hơn (<span class="pali">ek
 
 ## Đối chiếu các tạng
 
+- **Bổn Sanh:** SuttaCentral cũng ghi Ja 428 (Bổn sanh Kosambī) song song: kệ 1258-1260 bản Việt Indacanda (người bạn khôn ngoan, sống một mình như voi Mātaṅga ở trong rừng), nay có trên site: [Bổn Sanh Ja 427-432, Nhóm Chín Kệ Ngôn](/blog/ja427-432-nhom-chin-ke-ngon/).
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - đối chiếu Hán: (đang bổ sung). Phẩm Tượng Dụ 象喻品 không có câu khớp rõ với Dhp 328-330; chưa xác định nên không suy đoán.
 - **English:** *Dhammapada* 328-330, bản dịch Bhikkhu Sujato: *"If you find an alert companion, an attentive friend to live happily together, then, overcoming all adversities, wander with them, joyful and mindful. / If you find no alert companion, no attentive friend to live happily together, then, like a king who flees his conquered realm, wander alone like a tusker in the wilds. / It’s better to wander alone, there’s no fellowship with fools. Wander alone and do no wrong, at ease like a tusker in the wilds."*
 

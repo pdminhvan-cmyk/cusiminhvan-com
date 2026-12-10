@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** Nhóm Bốn gồm mười hai vị: Nāgasamāla, Bhagu, Sabhiya, Nandaka, Jambuka, Senaka, Sambhūta, Rāhula, Candana, Dhammika, Sappaka và Mudita. Có cô vũ công như bẫy Thần Chết, cú ngã trên đường kinh hành, cá trong miệng lưới và con hạc trắng trên sông.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** Thag 4.3 (Sabhiya) trùng ý [Pháp Cú 6](/blog/phap-cu-6-tranh-chap-lang-yen-khi-biet-minh-se-diet/) và lời kệ trong [MN 128](/blog/mn128-kinh-tuy-phien-nao/). Thag 4.8 (Rāhula) tương đương [Ud 7.4](/blog/ud7-4-kinh-dam-truoc-thu-hai/) (chúng sanh như cá ở miệng lưới). Thag 4.10 tương đương Ja 447 (chưa có bài).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** Thag 4.3 (Sabhiya) trùng ý [Pháp Cú 6](/blog/phap-cu-6-tranh-chap-lang-yen-khi-biet-minh-se-diet/) và lời kệ trong [MN 128](/blog/mn128-kinh-tuy-phien-nao/). Thag 4.8 (Rāhula) tương đương [Ud 7.4](/blog/ud7-4-kinh-dam-truoc-thu-hai/) (chúng sanh như cá ở miệng lưới). Thag 4.10 tương đương Ja 447: [Bổn Sanh Ja 447-450, Nhóm Mười Kệ Ngôn (phần 3)](/blog/ja447-450-nhom-muoi-ke-ngon/). Lời kệ Thag 4.3 cũng có trong Ja 428: [Bổn Sanh Ja 427-432, Nhóm Chín Kệ Ngôn](/blog/ja427-432-nhom-chin-ke-ngon/).
 
 ## Mục lục Trưởng Lão Tăng Kệ trên site
 

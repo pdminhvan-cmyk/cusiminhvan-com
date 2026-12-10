@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-nhan-nhuc-hero-v1.webp"
 group: dai-thua
 summary: "Chịu được lời khen chê, nóng lạnh, kể cả bị hại, mà tâm không sân; ba-la-mật thứ sáu (Pāḷi), thứ ba (Đại Thừa)."
 posts:
+  - slug: "ja451-454-nhom-muoi-ke-ngon"
+    title: "Bổn Sanh Ja 451-454: Nhóm Mười Kệ Ngôn (phần 4)"
+  - slug: "ja439-442-nhom-muoi-ke-ngon"
+    title: "Bổn Sanh Ja 439-442: Nhóm Mười Kệ Ngôn"
   - slug: "ja433-438-nhom-chin-ke-ngon"
     title: "Bổn Sanh Ja 433-438: Nhóm Chín Kệ Ngôn (phần 2)"
   - slug: "ja417-421-pham-ba-kaccani"

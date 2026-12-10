@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Sừng Tê Giác* (<span class="pali">Khaggavisāṇasutta</span>) gồm 41 kệ với điệp khúc <span class="pali">"eko care khaggavisāṇakappo"</span>: "nên sống một mình tựa như sừng của loài tê giác (chỉ có một)". Kinh được nhắc lại trong Paccekabuddhāpadāna (ký sự các vị Phật Độc Giác) và được giải thích trong Cūḷaniddesa.
 
-> 📜 **Kinh tương đương (theo SuttaCentral):** toàn kinh = bản Gāndhārī (GF 5B), Mahāvastu; kệ 45-46 = [Pháp Cú 328-330](/blog/phap-cu-328-330-song-nhu-voi-giua-rung/), [MN 128](/blog/mn128-kinh-tuy-phien-nao/), [MA 72 Kinh Trường (trưởng) Thọ Vương (vượng) Bổn Khởi 長壽王本起](/blog/ma72-dai-nghiep-phan-biet/), cùng Ja 428, Kd 10, Uv 14, T210.31 象喻品 (Tượng Dụ Phẩm) (chưa có bài); kệ 50 = [MN 82](/blog/mn82-kinh-ratthapala-ratthapala/), Thag 16.4 (chưa có bài).
+> 📜 **Kinh tương đương (theo SuttaCentral):** toàn kinh = bản Gāndhārī (GF 5B), Mahāvastu; kệ 45-46 = [Pháp Cú 328-330](/blog/phap-cu-328-330-song-nhu-voi-giua-rung/), [MN 128](/blog/mn128-kinh-tuy-phien-nao/), [MA 72 Kinh Trường (trưởng) Thọ Vương (vượng) Bổn Khởi 長壽王本起](/blog/ma72-dai-nghiep-phan-biet/), cùng [Ja 428](/blog/ja427-432-nhom-chin-ke-ngon/) (Bổn sanh Kosambī, kệ 1258-1259), và Kd 10, Uv 14, T210.31 象喻品 (Tượng Dụ Phẩm) (chưa có bài); kệ 50 = [MN 82](/blog/mn82-kinh-ratthapala-ratthapala/), Thag 16.4 (chưa có bài).
 
 ## Mục lục Kinh Tập trên site
 

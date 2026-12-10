@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Cullabodhi* (<span class="pali">Cūḷa&shy;bodhi&shy;cariya</span>). Cullabodhi và người vợ dòng Bà-la-môn cùng xuất gia, đến Bārāṇasī sống trong vườn vua. Vua thấy người nữ, hỏi có phải vợ của Ngài, rồi sai bắt đưa vào nội cung. Cơn giận khởi lên, nhưng Bồ-tát nhớ giới và nén lại vì quả vị giác ngộ.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jataka 443 (Cūḷabodhi). Site chưa có bài Bổn Sanh (Jataka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jataka 443 (Cūḷabodhi). Bài kệ Ja 443 (Bổn sanh Tiểu Giác Ngộ) nay có trên site: [Bổn Sanh Ja 443-446, Nhóm Mười Kệ Ngôn (phần 2)](/blog/ja443-446-nhom-muoi-ke-ngon/).
 
 ## Mục lục Hạnh Tạng trên site
 

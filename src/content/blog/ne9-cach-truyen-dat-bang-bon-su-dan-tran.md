@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Phân Tích Cách Truyền Đạt Bằng Bốn Sự Dàn Trận* (<span class="pali">Catu&shy;byūha&shy;hāra&shy;vibhaṅga</span>). Cách truyền đạt thứ sáu (catubyūhahāra) dạy đọc một bài kinh qua bốn mặt: ngữ pháp và tên gọi, chủ tâm của đức Phật khi nói, căn nguyên (câu chuyện khiến lời dạy được nói ra), và sự kết hợp điều trước điều sau giữa các bài kinh. Cẩm Nang dẫn nhiều kệ Pháp Cú, Kinh Tập, Phật Tự Thuyết làm ví dụ.
 
-> 🔗 **Liên hệ trên site:** Bài trước: [Ne 8 - Cách Truyền Đạt Bằng Tướng Trạng](/blog/ne8-cach-truyen-dat-bang-tuong-trang/); bài kế: [Ne 10 - Cách Truyền Đạt Bằng Sự Xoay Vần](/blog/ne10-cach-truyen-dat-bang-su-xoay-van/). Kệ được dẫn: [Pháp Cú 21](/blog/phap-cu-21-khong-phong-dat-duong-bat-tu/), [Pháp Cú 345-346](/blog/phap-cu-345-346-troi-buoc-that-ben/), [Snp 1.2 - Kinh Dhaniya](/blog/snp1-2-kinh-dhaniya/).
+> 🔗 **Liên hệ trên site:** Bài trước: [Ne 8 - Cách Truyền Đạt Bằng Tướng Trạng](/blog/ne8-cach-truyen-dat-bang-tuong-trang/); bài kế: [Ne 10 - Cách Truyền Đạt Bằng Sự Xoay Vần](/blog/ne10-cach-truyen-dat-bang-su-xoay-van/). Kệ được dẫn: [Pháp Cú 21](/blog/phap-cu-21-khong-phong-dat-duong-bat-tu/), [Pháp Cú 345-346](/blog/phap-cu-345-346-troi-buoc-that-ben/), [Snp 1.2 - Kinh Dhaniya](/blog/snp1-2-kinh-dhaniya/). SuttaCentral ghi bài này có nhắc đến Ja 447 (Đại Bổn sanh Dhammapāla, câu "thiện pháp hộ trì người có sự thực hành thiện pháp"), nay có trên site: [Bổn Sanh Ja 447-450, Nhóm Mười Kệ Ngôn (phần 3)](/blog/ja447-450-nhom-muoi-ke-ngon/).
 
 ## Mục lục Cẩm Nang Học Phật trên site
 

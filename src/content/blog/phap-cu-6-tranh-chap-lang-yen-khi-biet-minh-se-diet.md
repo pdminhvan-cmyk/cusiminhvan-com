@@ -60,6 +60,8 @@ Hai cách hiểu không chống nhau mà bổ sung nhau. Đặt vào chuyện Ko
 
 ## Đối chiếu các tạng
 
+
+- **Bổn Sanh:** SuttaCentral cũng ghi Ja 428 (Bổn sanh Kosambī) song song: kệ 1256 bản Việt Indacanda ("Và những kẻ khác không nhận thức được, ở đây chúng ta nên tự kiềm chế"), nay có trên site: [Bổn Sanh Ja 427-432, Nhóm Chín Kệ Ngôn](/blog/ja427-432-nhom-chin-ke-ngon/).
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 9 **Song Yếu** <span class="han">雙要品</span> — bản Hán thuộc truyền thừa khác, gộp/sắp xếp kệ không trùng khít Pāḷi nên câu đối ứng chính xác cho Dhp 6 đang được đối chiếu, sẽ bổ sung sau.
 - **English:** *Dhammapada* 6, bản dịch Bhikkhu Sujato: *"When others do not understand, let us, who do understand this, restrain ourselves in this regard; for that is how conflicts are laid to rest."*
 - **Trưởng Lão Tăng Kệ:** [Thag 8.1 - Tôn giả Mahākaccāyana](/blog/thag8-1-mahakaccayana/): câu kệ thứ năm của Tôn giả trùng với câu Pháp Cú này (người khác không biết rằng ta sắp chết ở đây).

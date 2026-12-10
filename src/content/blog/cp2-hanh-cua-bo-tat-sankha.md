@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Saṅkha* (<span class="pali">Saṅkha&shy;cariya</span>). Bà-la-môn Saṅkha định vượt biển, trên đường gặp một vị Phật Độc Giác đi trên đất nóng. Thấy đó là phước điền, Bồ-tát cởi dép, đảnh lễ, cúng dường dù và dép, dù thân mình mảnh mai hơn vị ấy gấp trăm lần.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 442 (Saṅkha). Site chưa có bài Bổn Sanh (Jātaka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 442 (Saṅkha). Bài kệ Ja 442 (Bổn sanh Bà-la-môn Saṅkha) nay có trên site: [Bổn Sanh Ja 439-442, Nhóm Mười Kệ Ngôn](/blog/ja439-442-nhom-muoi-ke-ngon/).
 
 ## Mục lục Hạnh Tạng trên site
 

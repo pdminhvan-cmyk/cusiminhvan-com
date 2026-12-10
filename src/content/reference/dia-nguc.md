@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-dia-nguc-hero-v1.webp"
 group: nghiep-coi
 summary: "Đọa xứ khổ nhất trong năm sanh thú, nơi chúng sanh thọ quả ác nghiệp của chính mình cho đến khi ác nghiệp ấy tiêu trừ."
 posts:
+  - slug: "ja447-450-nhom-muoi-ke-ngon"
+    title: "Bổn Sanh Ja 447-450: Nhóm Mười Kệ Ngôn (phần 3)"
+  - slug: "ja443-446-nhom-muoi-ke-ngon"
+    title: "Bổn Sanh Ja 443-446: Nhóm Mười Kệ Ngôn (phần 2)"
   - slug: "ja311-320-pham-cay-pucimanda"
     title: "Bổn Sanh Ja 311-320: Phẩm Cây Pucimanda (Pucimandavagga)"
   - slug: "ja171-180-pham-phap-tot-lanh"

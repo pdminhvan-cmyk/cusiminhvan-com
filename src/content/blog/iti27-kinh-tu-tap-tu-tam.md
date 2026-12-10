@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Tu Tập Từ Tâm* (<span class="pali">Mettābhāvanāsutta</span>). Kinh khép Chương Một bằng bốn ví dụ ánh sáng: "Chỉ có từ tâm giải thoát vượt qua chúng, chói sáng, bừng sáng và rực sáng."
 
-> 📖 **Kinh tương đương (theo SuttaCentral):** Tăng Chi Bộ 8.1, Jātaka 451, Milindapañha, Peṭakopadesa, Bản Sự Kinh T765 (chưa có trên site).
+> 📖 **Kinh tương đương (theo SuttaCentral):** Tăng Chi Bộ 8.1, Milindapañha, Peṭakopadesa, Bản Sự Kinh T765 (chưa có trên site). Ja 451 (Bổn sanh Chim Hồng Hạc, kệ 1496) nay có trên site: [Bổn Sanh Ja 451-454, Nhóm Mười Kệ Ngôn (phần 4)](/blog/ja451-454-nhom-muoi-ke-ngon/).
 
 ## Mục lục Phật Thuyết Như Vậy trên site
 

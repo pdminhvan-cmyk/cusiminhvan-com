@@ -4,6 +4,8 @@ type: thuat-ngu
 group: qua-vi
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "ja451-454-nhom-muoi-ke-ngon"
+    title: "Bổn Sanh Ja 451-454: Nhóm Mười Kệ Ngôn (phần 4)"
   - slug: "ja411-416-pham-gandhara"
     title: "Bổn Sanh Ja 411-416: Phẩm Gandhāra (phần 2)"
   - slug: "tha-ap-pham-56-pham-yasa"

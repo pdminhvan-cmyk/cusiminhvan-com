@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Phẩm Đất* (<span class="pali">Pathavī&shy;vagga</span>). Phẩm thứ ba lấy ví dụ từ thiên nhiên và các bậc vua chúa: đất, nước, lửa, gió, núi, hư không, mặt trăng, mặt trời, vị Sakka và vị Chuyển Luân. Phần lớn có năm tính chất, mặt trời có bảy. Đây là phẩm dài nhất trong ba phẩm đầu.
 
-> 🔗 **Liên hệ trên site:** Bài trước: [Mil 7.3 - Phẩm Biển Cả](/blog/mil7-3-pham-bien-ca/); bài kế: [Mil 7.5 - Phẩm Mối](/blog/mil7-5-pham-moi/).
+> 🔗 **Liên hệ trên site:** Bài trước: [Mil 7.3 - Phẩm Biển Cả](/blog/mil7-3-pham-bien-ca/); bài kế: [Mil 7.5 - Phẩm Mối](/blog/mil7-5-pham-moi/). SuttaCentral ghi Mil 7.4.2 có nhắc đến Ja 440 (Bổn sanh Ẩn Sĩ Kaṇha), nay có trên site: [Bổn Sanh Ja 439-442, Nhóm Mười Kệ Ngôn](/blog/ja439-442-nhom-muoi-ke-ngon/).
 
 ## Mục lục Milinda Vấn Đạo trên site
 

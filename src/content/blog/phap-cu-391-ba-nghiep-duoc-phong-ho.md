@@ -56,6 +56,8 @@ Với người học, đây cũng là một tấm gương soi ngược lại mì
 
 - **Bổn Sanh:** SuttaCentral ghi bài kệ thứ ba của Ja 348 (Bổn sanh Khu Rừng, người không làm sái quấy bằng thân, khẩu, ý) song song với câu này: [Bổn Sanh Ja 341-350, Phẩm Tiểu Kuṇāla](/blog/ja341-350-pham-tieu-kunala/).
 
+- **Bổn Sanh:** SuttaCentral cũng ghi Ja 435 (Bổn sanh Tâm Chao Đảo) song song: kệ 1322 bản Việt Indacanda ("người nào không có việc làm sai trái bằng thân, bằng khẩu, bằng ý"), nay có trên site: [Bổn Sanh Ja 433-438, Nhóm Chín Kệ Ngôn (phần 2)](/blog/ja433-438-nhom-chin-ke-ngon/).
+
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Phạm Chí 梵志品, b. 35.9 (T 0572c06-07; SC Verse 636), tương ứng phẩm Bà-la-môn (Brāhmaṇavagga). Bài Hán cùng ý ba cửa thân, miệng, ý trong sạch, không lỗi lầm; vế “năng xả tam hành” tương ứng ý không làm ác hạnh, ba nghiệp được phòng hộ.
 - **English:** *Dhammapada* 391, bản dịch Bhikkhu Sujato: *"Who does nothing wrong by body, speech or mind, restrained in these three respects, that’s who I declare a brahmin."*
 

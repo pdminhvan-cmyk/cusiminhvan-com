@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Kaṇhadīpāyana* (<span class="pali">Kaṇha&shy;dīpāyana&shy;cariya</span>). Ẩn sĩ Kaṇhadīpāyana tu hơn năm mươi năm mà lòng không hoan hỷ, chưa từng nói với ai. Khi con trai của người bạn bị rắn độc cắn, Ngài nói thật điều thầm kín ấy làm lời chân thật, và đứa bé tỉnh lại, đứng dậy không bệnh.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 444. Site chưa có bài Bổn Sanh (Jātaka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 444. Bài kệ Ja 444 (Bổn sanh Ẩn Sĩ Kaṇhadīpāyana) nay có trên site: [Bổn Sanh Ja 443-446, Nhóm Mười Kệ Ngôn (phần 2)](/blog/ja443-446-nhom-muoi-ke-ngon/).
 
 ## Mục lục Hạnh Tạng trên site
 

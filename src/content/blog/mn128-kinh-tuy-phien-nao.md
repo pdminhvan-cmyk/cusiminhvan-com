@@ -476,6 +476,8 @@ Về [tùy phiền não (upakkilesa)](/tra-cuu/tuy-phien-nao/), xem trang tra c�
 
 - **Bổn Sanh:** Ba bài kệ hận thù cuối của Ja 371 (Bổn sanh Vua Dīghiti Xứ Kosala) nay có trên site: [Bổn Sanh Ja 371-375, Phẩm Một Nửa](/blog/ja371-375-pham-mot-nua/).
 
+- **Bổn Sanh:** SuttaCentral cũng ghi Ja 428 (Bổn sanh Kosambī) song song từng phần với kinh này: các kệ 1251-1260 bản Việt Indacanda (tiếng ồn ào khi hội chúng chia rẽ, hận thù không lặng yên bởi hận thù, sống một mình như voi Mātaṅga trong rừng), nay có trên site: [Bổn Sanh Ja 427-432, Nhóm Chín Kệ Ngôn](/blog/ja427-432-nhom-chin-ke-ngon/).
+
 SuttaCentral liệt kê cho MN128: **MA72** (Trung A-hàm 72, tương đương đầy đủ), bản Sanskrit **SHT**, và nhiều bản **tương tự từng phần** (EA 24.8, Jātaka 371 và 428, Vinaya Mahāvagga X, các bản Hán khác, SF13…), cùng các câu kệ trùng với Pháp Cú (Dhp 3–6, 328–330), Udāna 5.9, Udānavarga… Bài này đã đối chiếu với **MA72** (bản Hán + bản Việt HT. Thích Tuệ Sỹ); các bản còn lại **chưa đối chiếu**.
 
 | Điểm | MN128 (Pāḷi) | MA72 (Hán) |

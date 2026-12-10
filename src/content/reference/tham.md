@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tham-hero-v1.webp"
 group: phien-nao
 summary: "Lòng muốn chiếm hữu, căn bản bất thiện thứ nhất trong tam độc; trong mười nghiệp đạo là ý nghiệp mong tài vật của người khác thành của mình."
 posts:
+  - slug: "ja439-442-nhom-muoi-ke-ngon"
+    title: "Bổn Sanh Ja 439-442: Nhóm Mười Kệ Ngôn"
   - slug: "ja433-438-nhom-chin-ke-ngon"
     title: "Bổn Sanh Ja 433-438: Nhóm Chín Kệ Ngôn (phần 2)"
   - slug: "ja427-432-nhom-chin-ke-ngon"
