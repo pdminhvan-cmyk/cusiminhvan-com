@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-xuat-gia-hero-v1.webp"
 group: tang-doan
 summary: "Rời đời sống gia đình, cạo tóc đắp y, sống không gia đình trong Pháp và Luật để chuyên tâm tu tập giải thoát."
 posts:
+  - slug: "ja61-70-pham-nguoi-nu"
+    title: "Bổn Sanh Ja 61-70: Phẩm Người Nữ (Itthivagga)"
   - slug: "ja1-10-pham-khong-loi-lam"
     title: "Bổn Sanh Ja 1-10: Phẩm Không Lỗi Lầm (Apaṇṇakavagga)"
   - slug: "tha-ap-pham-54-pham-kaccayana"

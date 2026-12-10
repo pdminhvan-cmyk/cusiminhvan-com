@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-tue-panna-hero-v1.webp"
 group: tu-tap
 summary: "Trí biết như thật bốn Thánh đế và sự sanh diệt các pháp; căn và lực chủ đạo trong Ngũ căn, Ngũ lực."
 posts:
+  - slug: "ja51-60-pham-hy-vong"
+    title: "Bổn Sanh Ja 51-60: Phẩm Hy Vọng (Āsīsavagga)"
+  - slug: "ja41-50-pham-mong-moi-su-tan-hoa"
+    title: "Bổn Sanh Ja 41-50: Phẩm Mong Mỏi Sự Tấn Hóa (Atthakāmavagga)"
   - slug: "tha-ap-pham-14-pham-sobhita"
     title: "Tha-ap phẩm 14 - Phẩm Sobhita: ngợi ca trí tuệ đức Phật, cúng dường trí tuệ, kim-sỉ-điểu dâng trầm hương (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-13-pham-sereyyaka"

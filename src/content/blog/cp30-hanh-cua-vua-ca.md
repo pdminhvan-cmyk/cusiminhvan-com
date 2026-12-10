@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Vua cá* (<span class="pali">Maccha&shy;rāja&shy;cariya</span>). Bồ-tát là vua loài cá trong một hồ lớn. Mùa nắng hồ cạn, chim chóc kéo đến ăn cá. Muốn cứu thân quyến, Ngài nói lời chân thật rằng chưa từng cố ý hại một sinh mạng, xin Thần Mây đổ mưa; mưa lớn liền đổ xuống tràn ngập hồ.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi tương đương ở Jātaka 75 và Jātaka 463. Site chưa có bài Bổn Sanh (Jātaka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi tương đương ở Jātaka 75 và Jātaka 463. Bài kệ Ja 75 (Bổn sanh Con Cá, lời cầu mưa của cá chúa) có trên site: [Bổn Sanh Ja 71-80, Phẩm Cây Varaṇa](/blog/ja71-80-pham-cay-varana/).
 
 ## Mục lục Hạnh Tạng trên site
 

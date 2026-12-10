@@ -19,11 +19,11 @@ draft: false
 
 > **Tóm tắt nhanh:** *Phẩm Sơn Dương, Ja 21-30* (<span class="pali">Kuruṅgavagga</span>). Phẩm thứ ba của Nhóm Một Kệ Ngôn: mười chuyện, mỗi chuyện một bài kệ, hầu hết lấy loài vật làm hình ảnh: sơn dương, chó, ngựa thuần chủng, voi, bò và heo. Các bài kệ nói về sự can đảm của ngựa nòi, ảnh hưởng của lời nói nghe theo, sức mạnh của lời hòa nhã và cái giá của sự no đủ.
 
-> 🔗 **Liên hệ trên site:** Phẩm trước: [Ja 11-20, Phẩm Giới](/blog/ja11-20-pham-gioi/). Hình ảnh con ngựa hay biết sợ roi cũng có trong [Kinh Pháp Cú 143-144](/blog/phap-cu-143-144-biet-ho-then-nhu-ngua-hay-tranh-roi/).
+> 🔗 **Liên hệ trên site:** Phẩm trước: [Ja 11-20, Phẩm Giới](/blog/ja11-20-pham-gioi/). Hình ảnh con ngựa hay biết sợ roi cũng có trong [Kinh Pháp Cú 143-144](/blog/phap-cu-143-144-biet-ho-then-nhu-ngua-hay-tranh-roi/). Bài kế: [Ja 31-40 - Phẩm Tổ Chim Con](/blog/ja31-40-pham-to-chim-con/).
 
 ## Mục lục Bổn Sanh trên site
 
-- **Bổn Sanh (<span class="pali">Jātaka</span>):** [Ja 1-10 - Phẩm Không Lỗi Lầm](/blog/ja1-10-pham-khong-loi-lam/) · [Ja 11-20 - Phẩm Giới](/blog/ja11-20-pham-gioi/) · **Ja 21-30 - Phẩm Sơn Dương** · [Ja 31-40 - Phẩm Tổ Chim Con](/blog/ja31-40-pham-to-chim-con/) · các bài còn lại (sắp đăng; dự kiến 98 bài).
+- **Bổn Sanh (<span class="pali">Jātaka</span>):** [Ja 1-10 - Phẩm Không Lỗi Lầm](/blog/ja1-10-pham-khong-loi-lam/) · [Ja 11-20 - Phẩm Giới](/blog/ja11-20-pham-gioi/) · **Ja 21-30 - Phẩm Sơn Dương** · [Ja 31-40 - Phẩm Tổ Chim Con](/blog/ja31-40-pham-to-chim-con/) · [Ja 41-50 - Phẩm Mong Mỏi Sự Tấn Hóa](/blog/ja41-50-pham-mong-moi-su-tan-hoa/) · [Ja 51-60 - Phẩm Hy Vọng](/blog/ja51-60-pham-hy-vong/) · [Ja 61-70 - Phẩm Người Nữ](/blog/ja61-70-pham-nguoi-nu/) · [Ja 71-80 - Phẩm Cây Varaṇa](/blog/ja71-80-pham-cay-varana/) · các bài còn lại (sắp đăng; dự kiến 98 bài).
 
 Tên các bổn sanh và tên phẩm theo bản Việt của Tỳ khưu Indacanda; số thứ tự Ja 1-547 theo SuttaCentral. Trên site, Nhóm Một đến Nhóm Bốn Kệ Ngôn mỗi phẩm (10 chuyện) là một bài; các nhóm dài hơn chia nhỏ dần, các chuyện lớn cuối tập (như Mahājanaka, Vessantara) mỗi chuyện một bài.
 

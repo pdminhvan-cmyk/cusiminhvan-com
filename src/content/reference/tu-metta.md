@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tu-metta-hero-v1.webp"
 group: tu-tap
 summary: "Tâm vô lượng thứ nhất: mong chúng sanh an vui, trải khắp các phương không hận không sân; đối trị sân."
 posts:
+  - slug: "ja71-80-pham-cay-varana"
+    title: "Bổn Sanh Ja 71-80: Phẩm Cây Varaṇa (Varuṇavagga)"
   - slug: "pe4-su-tim-hieu-kinh"
     title: "Pe 4 - Sự Tìm Hiểu Kinh: khảo sát ô nhiễm, Thánh pháp, duyên và kinh được cho phép (Tam Tạng Chỉ Nam)"
   - slug: "pe3-su-xac-dinh-kinh-phan-1"

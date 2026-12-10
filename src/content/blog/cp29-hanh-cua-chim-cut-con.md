@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Chim cút con* (<span class="pali">Vaṭṭa&shy;potaka&shy;cariya</span>). Ở xứ Magadha, Bồ-tát là chim cút con chưa mọc cánh. Cháy rừng ập tới, cha mẹ hoảng sợ bay đi. Không chạy được, chim con nương sức chân thật mà nói lời nguyện, và ngọn lửa lùi lại mười sáu karīsa như gặp nước.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi tương đương ở Jātaka 75 và nhắc đến ở Jātaka 35. Bài kệ Ja 35 (Bổn sanh Chim Cút Con) có trên site: [Bổn Sanh Ja 31-40, Phẩm Tổ Chim Con](/blog/ja31-40-pham-to-chim-con/).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi tương đương ở Jātaka 75 và nhắc đến ở Jātaka 35. Bài kệ Ja 35 (Bổn sanh Chim Cút Con) có trên site: [Bổn Sanh Ja 31-40, Phẩm Tổ Chim Con](/blog/ja31-40-pham-to-chim-con/). Bài kệ Ja 75 (Bổn sanh Con Cá) có trên site: [Bổn Sanh Ja 71-80, Phẩm Cây Varaṇa](/blog/ja71-80-pham-cay-varana/).
 
 ## Mục lục Hạnh Tạng trên site
 

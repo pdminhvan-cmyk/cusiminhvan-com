@@ -19,11 +19,11 @@ draft: false
 
 > **Tóm tắt nhanh:** *Phẩm Giới, Ja 11-20* (<span class="pali">Sīlavagga</span>). Phẩm thứ hai của Nhóm Một Kệ Ngôn: mười chuyện, mỗi chuyện một bài kệ. Nhiều bài kệ lấy loài nai làm hình ảnh: nai có giới hạnh dẫn đàn trở về, nai mắc bẫy vì vị nếm, nai biết sáu mưu chước để thoát nạn. Phẩm còn có hai bài kệ rõ ràng về việc giết hại mạng sống trong lễ cúng tế.
 
-> 🔗 **Liên hệ trên site:** SuttaCentral ghi Ja 12 (Nai Nigrodha) có liên hệ với một đoạn kệ trong [Phẩm Kaccāyana của Thánh Nhân Ký Sự](/blog/tha-ap-pham-54-pham-kaccayana/) (Tha-ap 537). Phẩm trước: [Ja 1-10, Phẩm Không Lỗi Lầm](/blog/ja1-10-pham-khong-loi-lam/).
+> 🔗 **Liên hệ trên site:** SuttaCentral ghi Ja 12 (Nai Nigrodha) có liên hệ với một đoạn kệ trong [Phẩm Kaccāyana của Thánh Nhân Ký Sự](/blog/tha-ap-pham-54-pham-kaccayana/) (Tha-ap 537). Phẩm trước: [Ja 1-10, Phẩm Không Lỗi Lầm](/blog/ja1-10-pham-khong-loi-lam/). Bài kế: [Ja 21-30 - Phẩm Sơn Dương](/blog/ja21-30-pham-son-duong/).
 
 ## Mục lục Bổn Sanh trên site
 
-- **Bổn Sanh (<span class="pali">Jātaka</span>):** [Ja 1-10 - Phẩm Không Lỗi Lầm](/blog/ja1-10-pham-khong-loi-lam/) · **Ja 11-20 - Phẩm Giới** · [Ja 21-30 - Phẩm Sơn Dương](/blog/ja21-30-pham-son-duong/) · [Ja 31-40 - Phẩm Tổ Chim Con](/blog/ja31-40-pham-to-chim-con/) · các bài còn lại (sắp đăng; dự kiến 98 bài).
+- **Bổn Sanh (<span class="pali">Jātaka</span>):** [Ja 1-10 - Phẩm Không Lỗi Lầm](/blog/ja1-10-pham-khong-loi-lam/) · **Ja 11-20 - Phẩm Giới** · [Ja 21-30 - Phẩm Sơn Dương](/blog/ja21-30-pham-son-duong/) · [Ja 31-40 - Phẩm Tổ Chim Con](/blog/ja31-40-pham-to-chim-con/) · [Ja 41-50 - Phẩm Mong Mỏi Sự Tấn Hóa](/blog/ja41-50-pham-mong-moi-su-tan-hoa/) · [Ja 51-60 - Phẩm Hy Vọng](/blog/ja51-60-pham-hy-vong/) · [Ja 61-70 - Phẩm Người Nữ](/blog/ja61-70-pham-nguoi-nu/) · [Ja 71-80 - Phẩm Cây Varaṇa](/blog/ja71-80-pham-cay-varana/) · các bài còn lại (sắp đăng; dự kiến 98 bài).
 
 Tên các bổn sanh và tên phẩm theo bản Việt của Tỳ khưu Indacanda; số thứ tự Ja 1-547 theo SuttaCentral. Trên site, Nhóm Một đến Nhóm Bốn Kệ Ngôn mỗi phẩm (10 chuyện) là một bài; các nhóm dài hơn chia nhỏ dần, các chuyện lớn cuối tập (như Mahājanaka, Vessantara) mỗi chuyện một bài.
 

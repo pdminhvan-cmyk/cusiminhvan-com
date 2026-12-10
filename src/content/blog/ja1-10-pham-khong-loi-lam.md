@@ -19,11 +19,11 @@ draft: false
 
 > **Tóm tắt nhanh:** *Phẩm Không Lỗi Lầm, Ja 1-10* (<span class="pali">Apaṇṇakavagga</span>). Phẩm đầu tiên của Bổn Sanh: mười chuyện, mỗi chuyện một bài kệ. Các bài kệ nói về việc chọn điều chắc chắn không lỗi lầm, sự không biếng nhác, cơ hội Diệu Pháp không nên bỏ lỡ, người trí gầy dựng từ vốn nhỏ, tàm và quý, sự không vội vã, tóc bạc là sứ giả và sự an lạc của người không trông mong các dục.
 
-> 🔗 **Liên hệ trên site:** Ja 9 (Makhādeva) được SuttaCentral ghi tương đương với [Kinh Makhādeva, MN 83](/blog/mn83-kinh-makhadeva-maghadeva/) và [Kinh Đại Thiên Nại Lâm, MA 67](/blog/ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh/): cùng hình ảnh sợi tóc bạc là sứ giả của cõi trời. Ja 10 được SuttaCentral ghi tương đương một đoạn trong [Trưởng Lão Saṅkicca, Thag 11.1](/blog/thag11-1-sankicca/).
+> 🔗 **Liên hệ trên site:** Ja 9 (Makhādeva) được SuttaCentral ghi tương đương với [Kinh Makhādeva, MN 83](/blog/mn83-kinh-makhadeva-maghadeva/) và [Kinh Đại Thiên Nại Lâm, MA 67](/blog/ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh/): cùng hình ảnh sợi tóc bạc là sứ giả của cõi trời. Ja 10 được SuttaCentral ghi tương đương một đoạn trong [Trưởng Lão Saṅkicca, Thag 11.1](/blog/thag11-1-sankicca/). Bài kế: [Ja 11-20 - Phẩm Giới](/blog/ja11-20-pham-gioi/).
 
 ## Mục lục Bổn Sanh trên site
 
-- **Bổn Sanh (<span class="pali">Jātaka</span>):** **Ja 1-10 - Phẩm Không Lỗi Lầm** · [Ja 11-20 - Phẩm Giới](/blog/ja11-20-pham-gioi/) · [Ja 21-30 - Phẩm Sơn Dương](/blog/ja21-30-pham-son-duong/) · [Ja 31-40 - Phẩm Tổ Chim Con](/blog/ja31-40-pham-to-chim-con/) · các bài còn lại (sắp đăng; dự kiến 98 bài).
+- **Bổn Sanh (<span class="pali">Jātaka</span>):** **Ja 1-10 - Phẩm Không Lỗi Lầm** · [Ja 11-20 - Phẩm Giới](/blog/ja11-20-pham-gioi/) · [Ja 21-30 - Phẩm Sơn Dương](/blog/ja21-30-pham-son-duong/) · [Ja 31-40 - Phẩm Tổ Chim Con](/blog/ja31-40-pham-to-chim-con/) · [Ja 41-50 - Phẩm Mong Mỏi Sự Tấn Hóa](/blog/ja41-50-pham-mong-moi-su-tan-hoa/) · [Ja 51-60 - Phẩm Hy Vọng](/blog/ja51-60-pham-hy-vong/) · [Ja 61-70 - Phẩm Người Nữ](/blog/ja61-70-pham-nguoi-nu/) · [Ja 71-80 - Phẩm Cây Varaṇa](/blog/ja71-80-pham-cay-varana/) · các bài còn lại (sắp đăng; dự kiến 98 bài).
 
 Tên các bổn sanh và tên phẩm theo bản Việt của Tỳ khưu Indacanda; số thứ tự Ja 1-547 theo SuttaCentral. Trên site, Nhóm Một đến Nhóm Bốn Kệ Ngôn mỗi phẩm (10 chuyện) là một bài; các nhóm dài hơn chia nhỏ dần, các chuyện lớn cuối tập (như Mahājanaka, Vessantara) mỗi chuyện một bài.
 

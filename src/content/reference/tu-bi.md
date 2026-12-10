@@ -4,6 +4,8 @@ type: thuat-ngu
 group: tu-tap
 summary: "Từ (mang lại an vui) và Bi (làm vơi khổ đau) cho chúng sinh — phẩm chất cốt lõi của người tu."
 posts:
+  - slug: "ja71-80-pham-cay-varana"
+    title: "Bổn Sanh Ja 71-80: Phẩm Cây Varaṇa (Varuṇavagga)"
   - slug: "tha-ap2-phat-doc-giac-ky-su"
     title: "Tha-ap 2 - Phật Độc Giác Ký Sự: những bậc tự giác ngộ sống một mình như sừng tê giác (Thánh Nhân Ký Sự)"
   - slug: "mil5-4-6-cau-hoi-ve-loi-ich-cua-tam-tu"

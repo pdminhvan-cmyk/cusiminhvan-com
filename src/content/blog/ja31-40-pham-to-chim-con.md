@@ -19,11 +19,11 @@ draft: false
 
 > **Tóm tắt nhanh:** *Phẩm Tổ Chim Con, Ja 31-40* (<span class="pali">Kulāvakavagga</span>). Phẩm thứ tư của Nhóm Một Kệ Ngôn: mười chuyện, mỗi chuyện một bài kệ, phần lớn về loài chim. Các bài kệ nói về lòng thương tổ chim nhỏ dù phải liều mạng, sức mạnh của sự đoàn kết, chim cút con và ngọn lửa, kính trọng bậc cao niên, kẻ gian lận gặp quả báo và quyết tâm không làm điều bất thiện.
 
-> 🔗 **Liên hệ trên site:** Ja 31 được SuttaCentral ghi tương đương [Kinh Tổ Chim (SN 11.6)](https://suttacentral.net/sn11.6) và kinh tương ứng trong Tạp A-hàm (SA 1222). Ja 35 (Chim Cút Con) có liên hệ với [Hạnh Tạng 29, Hạnh của Chim Cút Con](/blog/cp29-hanh-cua-chim-cut-con/). Ja 37 có kệ tương đương trong Udānavarga (bản Sanskrit). Phẩm trước: [Ja 21-30, Phẩm Sơn Dương](/blog/ja21-30-pham-son-duong/).
+> 🔗 **Liên hệ trên site:** Ja 31 được SuttaCentral ghi tương đương [Kinh Tổ Chim (SN 11.6)](https://suttacentral.net/sn11.6) và kinh tương ứng trong Tạp A-hàm (SA 1222). Ja 35 (Chim Cút Con) có liên hệ với [Hạnh Tạng 29, Hạnh của Chim Cút Con](/blog/cp29-hanh-cua-chim-cut-con/). Ja 37 có kệ tương đương trong Udānavarga (bản Sanskrit). Phẩm trước: [Ja 21-30, Phẩm Sơn Dương](/blog/ja21-30-pham-son-duong/). Bài kế: [Ja 41-50 - Phẩm Mong Mỏi Sự Tấn Hóa](/blog/ja41-50-pham-mong-moi-su-tan-hoa/).
 
 ## Mục lục Bổn Sanh trên site
 
-- **Bổn Sanh (<span class="pali">Jātaka</span>):** [Ja 1-10 - Phẩm Không Lỗi Lầm](/blog/ja1-10-pham-khong-loi-lam/) · [Ja 11-20 - Phẩm Giới](/blog/ja11-20-pham-gioi/) · [Ja 21-30 - Phẩm Sơn Dương](/blog/ja21-30-pham-son-duong/) · **Ja 31-40 - Phẩm Tổ Chim Con** · các bài còn lại (sắp đăng; dự kiến 98 bài).
+- **Bổn Sanh (<span class="pali">Jātaka</span>):** [Ja 1-10 - Phẩm Không Lỗi Lầm](/blog/ja1-10-pham-khong-loi-lam/) · [Ja 11-20 - Phẩm Giới](/blog/ja11-20-pham-gioi/) · [Ja 21-30 - Phẩm Sơn Dương](/blog/ja21-30-pham-son-duong/) · **Ja 31-40 - Phẩm Tổ Chim Con** · [Ja 41-50 - Phẩm Mong Mỏi Sự Tấn Hóa](/blog/ja41-50-pham-mong-moi-su-tan-hoa/) · [Ja 51-60 - Phẩm Hy Vọng](/blog/ja51-60-pham-hy-vong/) · [Ja 61-70 - Phẩm Người Nữ](/blog/ja61-70-pham-nguoi-nu/) · [Ja 71-80 - Phẩm Cây Varaṇa](/blog/ja71-80-pham-cay-varana/) · các bài còn lại (sắp đăng; dự kiến 98 bài).
 
 Tên các bổn sanh và tên phẩm theo bản Việt của Tỳ khưu Indacanda; số thứ tự Ja 1-547 theo SuttaCentral. Trên site, Nhóm Một đến Nhóm Bốn Kệ Ngôn mỗi phẩm (10 chuyện) là một bài; các nhóm dài hơn chia nhỏ dần, các chuyện lớn cuối tập (như Mahājanaka, Vessantara) mỗi chuyện một bài.
 
