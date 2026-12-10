@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-niet-ban-hero-v2.webp"
 group: nen-tang
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
+  - slug: "ja376-380-pham-ga-cheo-do"
+    title: "Bổn Sanh Ja 376-380: Phẩm Gã Chèo Đò (Avāriyavagga)"
   - slug: "ja91-100-pham-da-duoc-thoa-vao"
     title: "Bổn Sanh Ja 91-100: Phẩm Đã Được Thoa Vào (Littavagga)"
   - slug: "tha-ap-pham-56-pham-yasa"

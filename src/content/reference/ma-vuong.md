@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Māra", "Ma vương", "Ác Ma", "Thiên ma"]
 summary: "Nhân cách hoá của cái chết, dục vọng và trở ngại trên đường giải thoát; thường được kể cùng 'thế giới chư Thiên, Māra và Phạm thiên'."
 posts:
+  - slug: "ja386-390-pham-vua-senaka"
+    title: "Bổn Sanh Ja 386-390: Phẩm Vua Senaka (Senakavagga)"
   - slug: "thi-ap19-ky-su-ve-uppalavanna"
     title: "Thi-ap 19 - Ký Sự về Uppalavaṇṇā: vị ni đứng đầu về thần thông và màu da hoa sen (Thánh Nhân Ký Sự)"
   - slug: "pe3-su-xac-dinh-kinh-phan-1"

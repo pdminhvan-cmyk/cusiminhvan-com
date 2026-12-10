@@ -269,6 +269,8 @@ Nhóm Năm đi từ nghĩa địa đến mái cốc nghe mưa, từ lửa tế �
 
 ## Đối chiếu các tạng
 
+- **Bổn Sanh:** SuttaCentral ghi Thag 5.2 song song Ja 380 (Bổn sanh Nàng Āsaṅkā, "lời nói mà không có việc làm như tràng hoa có sắc không hương"): [Bổn Sanh Ja 376-380, Phẩm Gã Chèo Đò](/blog/ja376-380-pham-ga-cheo-do/).
+
 - **Thánh Nhân Ký Sự:** [Tha-ap phẩm 40 - Phẩm Piḷindivaccha (Tha-ap 393-402)](/blog/tha-ap-pham-40-pham-pilindivaccha/): trong phẩm Piḷindivaccha có ký sự của chính Tôn giả Girimānanda (Tha-ap 399): mất vợ, con và cha mẹ, nghe ví dụ khách bộ hành trú mưa; DPPN xếp chuyện này vào tiền thân của vị trưởng lão Thag 5.3 (cùng nhân vật).
 - **Thánh Nhân Ký Sự:** [Tha-ap phẩm 54 - Phẩm Kaccāyana (Tha-ap 533-542)](/blog/tha-ap-pham-54-pham-kaccayana/): trong phẩm Kaccāyana có ký sự của chính Tôn giả Vakkali (Tha-ap 534): xuất gia vì mê nhìn sắc thân đức Phật, lời dạy "người nào nhìn thấy Chánh Pháp, người ấy nhìn thấy Ta", được tuyên bố đứng đầu các vị có khuynh hướng đức tin (cùng nhân vật với Thag 5.8).
 - **Thánh Nhân Ký Sự:** [Tha-ap phẩm 56 - Phẩm Yasa (Tha-ap 553-563)](/blog/tha-ap-pham-56-pham-yasa/): trong phẩm Yasa có ký sự của chính Tôn giả Gayākassapa (Tha-ap 555, Thag 5.7): đạo sĩ mặc y da dê dâng trái táo (kola) lên đức Phật đang đi một mình; DPPN ghi vị này đồng nhất với Koladāyaka và dẫn Ap.ii.483 (cùng nhân vật).

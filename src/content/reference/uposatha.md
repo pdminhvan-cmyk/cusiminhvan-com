@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-uposatha-hero-v1.webp"
 group: tu-tap
 summary: "Ngày trai giới định kỳ (14, 15 và mồng 8 mỗi nửa tháng), người cư sĩ giữ tám giới trong một ngày một đêm, theo gương các vị A-la-hán."
 posts:
+  - slug: "ja386-390-pham-vua-senaka"
+    title: "Bổn Sanh Ja 386-390: Phẩm Vua Senaka (Senakavagga)"
   - slug: "ja291-300-pham-cai-hu"
     title: "Bổn Sanh Ja 291-300: Phẩm Cái Hũ (Kumbhavagga)"
   - slug: "thi-ap-pham-2-pham-ekuposathika"

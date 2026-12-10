@@ -127,6 +127,8 @@ Bài kệ của vị đệ tử trí tuệ bậc nhất lại bắt đầu bằn
 
 ## Đối chiếu các tạng
 
+- **Bổn Sanh:** SuttaCentral ghi câu "điều ác bằng đầu sợi lông hiện ra như đám mây" song song kệ 967 của Ja 392 (Bổn sanh Củ Sen và Hoa Sen): [Bổn Sanh Ja 391-395, Phẩm Vua Senaka (phần 2)](/blog/ja391-395-pham-vua-senaka/).
+
 - **Milinda Vấn Đạo:** [Mil 3.2 - Phẩm Hành Trình](/blog/mil3-2-pham-hanh-trinh/): Nāgasena dẫn kệ “Tôi không vui thích sự chết…” của Tôn giả Sāriputta khi giải thọ của bậc A-la-hán (dẫn kệ).
 - **Thánh Nhân Ký Sự:** [Tha-ap 3 - Ký Sự về Trưởng Lão Sāriputta](/blog/tha-ap3-ky-su-ve-truong-lao-sariputta/): ký sự của chính Tôn giả Sāriputta: tiền thân ẩn sĩ ngợi ca trí tuệ đức Phật Anomadassī, câu kệ của Tôn giả Assaji (cùng nhân vật).
 

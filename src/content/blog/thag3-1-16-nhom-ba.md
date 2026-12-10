@@ -303,6 +303,8 @@ Nhóm Ba nghiêng về lời khuyên thực hành: làm đúng lúc, nói đi đ
 
 ## Đối chiếu các tạng
 
+- **Bổn Sanh:** SuttaCentral ghi câu "có thể làm điều gì thì nên nói điều ấy" (Thag 3.3, 3.15) song song kệ 878 của Ja 380 (Bổn sanh Nàng Āsaṅkā): [Bổn Sanh Ja 376-380, Phẩm Gã Chèo Đò](/blog/ja376-380-pham-ga-cheo-do/).
+
 - **Thánh Nhân Ký Sự:** [Tha-ap phẩm 40 - Phẩm Piḷindivaccha (Tha-ap 393-402)](/blog/tha-ap-pham-40-pham-pilindivaccha/): trong phẩm Piḷindivaccha có ký sự của chính Tôn giả Bakkula (Tha-ap 398, Pāḷi Bākula): ẩn sĩ dâng thuốc chữa cơn bệnh gió của đức Phật Anomadassī, được thọ ký là vị ít bệnh tật (cùng nhân vật).
 
 ## Tra cứu trong bài

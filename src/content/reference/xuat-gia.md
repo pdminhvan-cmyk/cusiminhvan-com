@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-xuat-gia-hero-v1.webp"
 group: tang-doan
 summary: "Rời đời sống gia đình, cạo tóc đắp y, sống không gia đình trong Pháp và Luật để chuyên tâm tu tập giải thoát."
 posts:
+  - slug: "ja376-380-pham-ga-cheo-do"
+    title: "Bổn Sanh Ja 376-380: Phẩm Gã Chèo Đò (Avāriyavagga)"
   - slug: "ja171-180-pham-phap-tot-lanh"
     title: "Bổn Sanh Ja 171-180: Phẩm Pháp Tốt Lành (Kalyāṇadhammavagga)"
   - slug: "ja161-170-pham-than-thiet"

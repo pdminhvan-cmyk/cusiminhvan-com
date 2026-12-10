@@ -5,6 +5,8 @@ group: tang-doan
 aliases: ["sa-môn", "samaṇa", "sa môn", "沙門", "ẩn sĩ"]
 summary: "Người xuất gia tu hành thời Đức Phật; theo nghĩa chữ là 'người nỗ lực' và 'người đã làm lắng dịu điều ác'. Đức Phật dạy danh xưng Sa-môn không do hình tướng mà do đoạn trừ phiền não, tột cùng là đoạn tận lậu hoặc."
 posts:
+  - slug: "ja391-395-pham-vua-senaka"
+    title: "Bổn Sanh Ja 391-395: Phẩm Vua Senaka (phần 2)"
   - slug: "ja331-340-pham-kokalika"
     title: "Bổn Sanh Ja 331-340: Phẩm Kokālika (Kokālikavagga)"
   - slug: "ja321-330-pham-ke-pha-hoai-coc-lieu"

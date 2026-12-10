@@ -102,6 +102,8 @@ Bài kệ mở bằng tâm từ và khép bằng lời từ biệt. Ở giữa l
 
 ## Đối chiếu các tạng
 
+- **Bổn Sanh:** SuttaCentral ghi câu "điều ác bằng đầu sợi lông hiện ra như đám mây" song song kệ 967 của Ja 392 (Bổn sanh Củ Sen và Hoa Sen): [Bổn Sanh Ja 391-395, Phẩm Vua Senaka (phần 2)](/blog/ja391-395-pham-vua-senaka/).
+
 - **Thánh Nhân Ký Sự:** [Tha-ap phẩm 1 - Phẩm Phật (Tha-ap 1-12)](/blog/tha-ap-pham-1-pham-phat/): trong phẩm Phật có ký sự của chính Tôn giả Khadiravaniya Revata (Tha-ap 11): người chèo đò đưa đức Phật Padumuttara qua sông Gaṅgā, đời cuối là vị đứng đầu các tỳ khưu ở rừng (cùng nhân vật).
 
 ## Tra cứu trong bài

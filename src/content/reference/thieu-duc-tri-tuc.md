@@ -4,6 +4,8 @@ type: thuat-ngu
 group: tu-tap
 summary: "Ít ham muốn và biết đủ — nếp sống giản dị giúp tâm an, giảm khổ."
 posts:
+  - slug: "ja391-395-pham-vua-senaka"
+    title: "Bổn Sanh Ja 391-395: Phẩm Vua Senaka (phần 2)"
   - slug: "ja251-260-pham-tu-duy"
     title: "Bổn Sanh Ja 251-260: Phẩm Tư Duy (Saṅkappavagga)"
   - slug: "ja21-30-pham-son-duong"
