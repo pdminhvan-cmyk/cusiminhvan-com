@@ -97,6 +97,10 @@ Bài kệ không than thở. Thánh ni Ambapālī nhìn từng phần thân th�
 
 - **Trưởng Lão Tăng Kệ:** [Thag 1.61-1.70 - Phẩm Thứ Bảy](/blog/thag1-61-70-nhom-mot-pham-thu-bay/), câu kệ của Tôn giả Vimalakoṇḍañña (Thag 1.64), người con mà bản Việt chú là do kỹ nữ Ambapālī sanh ra.
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Thi-ap phẩm 4 - Phẩm Khattiyā (Thi-ap 31-40)](/blog/thi-ap-pham-4-pham-khattiya/): ký sự của chính bà Ambapālī (Thi-ap 39): từng là em gái đức Phật Phussa, lời mắng một vị ni thời đức Phật Sikhī, đời cuối hóa sanh giữa cành xoài (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Vô thường](/tra-cuu/vo-thuong/) · [Lão tử](/tra-cuu/lao-tu/) · [Khổ](/tra-cuu/kho/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)

@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Dhammadinnā", "Dhammadinna", "Pháp Lạc", "Ni sư Dhammadinnā"]
 summary: "Vị A-la-hán ni được Đức Phật xưng tán đệ nhất về thuyết pháp trong Ni chúng; người thuyết trọn vẹn Tiểu Kinh Phương Quảng (MN44)."
 posts:
+  - slug: "thi-ap-pham-4-pham-khattiya"
+    title: "Thi-ap phẩm 4 - Phẩm Khattiyā: Sukkā thuyết Pháp, mẹ của Sigālaka, Abhirūpanandā, Aḍḍhakāsī, Puṇṇikā và Ambapālī (Thánh Nhân Ký Sự)"
   - slug: "thi-ap-pham-3-pham-kundalakesi"
     title: "Thi-ap phẩm 3 - Phẩm Kuṇḍalakesī: Bhaddā Kuṇḍalakesā, Dhammadinnā, Sakulā, Nandā, Soṇā, Bhaddā Kāpilānī và các vị ni (Thánh Nhân Ký Sự)"
   - slug: "mn44-tieu-kinh-phuong-quang-culavedalla"

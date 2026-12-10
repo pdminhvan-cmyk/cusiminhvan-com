@@ -4,6 +4,14 @@ type: thuat-ngu
 group: qua-vi
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "thi-ap-pham-4-pham-khattiya"
+    title: "Thi-ap phẩm 4 - Phẩm Khattiyā: Sukkā thuyết Pháp, mẹ của Sigālaka, Abhirūpanandā, Aḍḍhakāsī, Puṇṇikā và Ambapālī (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-12-pham-mahaparivara"
+    title: "Tha-ap phẩm 12 - Phẩm Mahāparivāra: Dạ-xoa quy y, chư Thiên buông vũ khí, cội Bồ Đề và lễ đản sanh (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-11-pham-bhikkhadayi"
+    title: "Tha-ap phẩm 11 - Phẩm Bhikkhādāyī: muỗng thức ăn, người làm tràng hoa, nước hắt lên không trung và chiếc quạt sậy (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-10-pham-sudhapindiya"
+    title: "Tha-ap phẩm 10 - Phẩm Sudhāpiṇḍiya: vữa vôi trám bảo tháp, nửa mảnh vải, cây kim khâu và tiếng tù và (Thánh Nhân Ký Sự)"
   - slug: "thi-ap-pham-3-pham-kundalakesi"
     title: "Thi-ap phẩm 3 - Phẩm Kuṇḍalakesī: Bhaddā Kuṇḍalakesā, Dhammadinnā, Sakulā, Nandā, Soṇā, Bhaddā Kāpilānī và các vị ni (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-9-pham-timira"

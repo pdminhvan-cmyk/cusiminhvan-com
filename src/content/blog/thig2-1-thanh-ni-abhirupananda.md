@@ -88,6 +88,10 @@ Tên Abhirūpanandā có chữ *abhirūpa* là đẹp; lời dạy nhắm đúng
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Thi-ap phẩm 4 - Phẩm Khattiyā (Thi-ap 31-40)](/blog/thi-ap-pham-4-pham-khattiya/): ký sự của chính bà Abhirūpanandā (Thi-ap 36, bản Việt ghi Rūpanandā): con gái Khemaka dòng Sakya, tự hào sắc đẹp, được đức Phật dạy quán thân bất tịnh (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Kiêu mạn](/tra-cuu/kieu-man/) · [Vô thường](/tra-cuu/vo-thuong/) · [Niết-bàn](/tra-cuu/niet-ban/)

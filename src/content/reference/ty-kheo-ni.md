@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-ty-kheo-ni-hero-v1.webp"
 group: tang-doan
 summary: "Người nữ xuất gia đã thọ đại giới, thành viên của Ni chúng; Ni chúng đầu tiên bắt đầu từ bà Mahāpajāpatī Gotamī."
 posts:
+  - slug: "thi-ap-pham-4-pham-khattiya"
+    title: "Thi-ap phẩm 4 - Phẩm Khattiyā: Sukkā thuyết Pháp, mẹ của Sigālaka, Abhirūpanandā, Aḍḍhakāsī, Puṇṇikā và Ambapālī (Thánh Nhân Ký Sự)"
   - slug: "mil5-5-1-cau-hoi-ve-su-than-thiet"
     title: "Mil 5.5.1 - Câu Hỏi về Sự Thân Thiết (Milinda Vấn Đạo, Santhavapañha)"
 related: []

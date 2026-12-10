@@ -102,6 +102,10 @@ Bài kệ là một cuộc đối thoại ngắn mà sắc. Thánh ni Puṇṇā
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Thi-ap phẩm 4 - Phẩm Khattiyā (Thi-ap 31-40)](/blog/thi-ap-pham-4-pham-khattiya/): ký sự của chính bà Puṇṇikā (Thi-ap 38, bản Việt ghi Puṇṇā): đời trước học rộng mà tự cao, đời cuối là nữ tỳ đội nước khuyên vị Bà-la-môn tắm nước lạnh (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Nghiệp](/tra-cuu/nghiep/) · [Tam quy y](/tra-cuu/tam-quy-y/) · [Ngũ giới](/tra-cuu/ngu-gioi/) · [Tam minh](/tra-cuu/tam-minh/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)

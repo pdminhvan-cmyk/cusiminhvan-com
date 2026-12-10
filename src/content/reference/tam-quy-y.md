@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tam-quy-y-hero-v1.webp"
 group: tu-tap
 summary: "Quy y Phật, quy y Pháp, quy y Tăng: bước đầu tiên làm người Phật tử."
 posts:
+  - slug: "tha-ap-pham-12-pham-mahaparivara"
+    title: "Tha-ap phẩm 12 - Phẩm Mahāparivāra: Dạ-xoa quy y, chư Thiên buông vũ khí, cội Bồ Đề và lễ đản sanh (Thánh Nhân Ký Sự)"
   - slug: "mil8-doan-ket"
     title: "Mil 8 - Đoạn Kết (Milinda Vấn Đạo, Nigamana)"
 related: []

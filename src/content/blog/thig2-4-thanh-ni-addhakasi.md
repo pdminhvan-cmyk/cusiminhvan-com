@@ -90,6 +90,10 @@ Sắc đẹp từng được người đời đặt giá. Chính cái được t
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Thi-ap phẩm 4 - Phẩm Khattiyā (Thi-ap 31-40)](/blog/thi-ap-pham-4-pham-khattiya/): ký sự của chính bà Aḍḍhakāsī (Thi-ap 37): lời mắng một vị ni A-la-hán thời đức Phật Kassapa khiến làm kỹ nữ, đời cuối thọ cụ túc giới qua sứ giả (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Ly tham](/tra-cuu/ly-tham/) · [Luân hồi](/tra-cuu/luan-hoi/) · [Tam minh](/tra-cuu/tam-minh/)

@@ -91,6 +91,10 @@ Kệ đặt cạnh nhau hai thái độ: người say mật ngọt thế gian kh
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Thi-ap phẩm 4 - Phẩm Khattiyā (Thi-ap 31-40)](/blog/thi-ap-pham-4-pham-khattiya/): ký sự của chính bà Sukkā (Thi-ap 35): làm vị ni thuyết Pháp qua sáu đời Phật, xuất gia với Thánh ni Dhammadinnā, vị Dạ-xoa đi khắp Rājagaha nói chính câu kệ "như là đã uống (say) mật ong" (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Chánh Pháp](/tra-cuu/chanh-phap/) · [Ma Vương](/tra-cuu/ma-vuong/) · [Niết Bàn](/tra-cuu/niet-ban/)
