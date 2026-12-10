@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-phuoc-dien-hero-v1.webp"
 group: nen-tang
 summary: "Ruộng phước: người hay chỗ mà sự cúng dường, bố thí vào đó sanh nhiều quả lành; nổi bật nhất là Tăng già."
 posts:
+  - slug: "ja497-501-nhom-hai-muoi-ke-ngon"
+    title: "Bổn Sanh Ja 497-501: Nhóm Hai Mươi Kệ Ngôn"
+  - slug: "ja493-496-nhom-linh-tinh"
+    title: "Bổn Sanh Ja 493-496: Nhóm Linh Tinh (phần 3)"
   - slug: "tha-ap-pham-56-pham-yasa"
     title: "Tha-ap phẩm 56 - Phẩm Yasa, phẩm cuối phần Trưởng Lão: lọng vàng của Yasa, trái táo của Gayākassapa, củ sen của Bhaddaji, và hai ký sự Upavāna, Raṭṭhapāla chưa có bản Việt (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-55-pham-bhaddiya"

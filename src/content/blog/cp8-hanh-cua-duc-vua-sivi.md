@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Đức Vua Sivi* (<span class="pali">Sivi&shy;rāja&shy;cariya</span>). Vua Sivi ngồi trên lâu đài nghĩ rằng ai xin cả con mắt cũng cho được. Sakka biết ý, hóa làm người mù già yếu đến xin một con mắt. Vua mừng rỡ, sai Sīvaka lấy cả hai mắt trao cho người xin, vì quả vị Toàn Giác là điều Ngài yêu quý.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 499 (Sivi). Site chưa có bài Bổn Sanh (Jātaka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 499 (Sivi). Các bài kệ Ja 499 (Bổn Sanh Đức Vua Sivi) nay có trên site: [Bổn Sanh Ja 497-501, Nhóm Hai Mươi Kệ Ngôn](/blog/ja497-501-nhom-hai-muoi-ke-ngon/).
 
 ## Mục lục Hạnh Tạng trên site
 

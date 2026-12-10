@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Phẩm Sư Tử* (<span class="pali">Sīha&shy;vagga</span>). Phẩm thứ năm của phần Câu Hỏi Ví Dụ gồm mười câu hỏi, phần lớn về chim chóc và loài bò sát: sư tử, ngỗng đỏ, sếu cái, bồ câu nhà, chim cú, chim gõ kiến, dơi, đỉa, rắn, trăn. Sư tử có nhiều tính chất nhất (bảy); các con vật khác dạy sự biết đủ, không làm hại, ăn chừng mực và chuyên chú.
 
-> 🔗 **Liên hệ trên site:** Bài trước: [Mil 7.5 - Phẩm Mối](/blog/mil7-5-pham-moi/); bài kế: [Mil 7.7 - Phẩm Nhện](/blog/mil7-7-pham-nhen/). SuttaCentral ghi câu Mil 7.6.4 có nhắc đến Ja 477 (Tiểu Bổn Sanh Ẩn Sĩ Nārada), nay có trên site: [Bổn Sanh Ja 474-478, Nhóm Mười Ba Kệ Ngôn](/blog/ja474-478-nhom-muoi-ba-ke-ngon/).
+> 🔗 **Liên hệ trên site:** Bài trước: [Mil 7.5 - Phẩm Mối](/blog/mil7-5-pham-moi/); bài kế: [Mil 7.7 - Phẩm Nhện](/blog/mil7-7-pham-nhen/). SuttaCentral ghi câu Mil 7.6.4 có nhắc đến Ja 477 (Tiểu Bổn Sanh Ẩn Sĩ Nārada), nay có trên site: [Bổn Sanh Ja 474-478, Nhóm Mười Ba Kệ Ngôn](/blog/ja474-478-nhom-muoi-ba-ke-ngon/). SuttaCentral ghi câu Mil 7.6.9 có nhắc đến Ja 504 (Bổn sanh Vua Bhallāṭiya): [Bổn Sanh Ja 502-505, Nhóm Hai Mươi Kệ Ngôn (phần 2)](/blog/ja502-505-nhom-hai-muoi-ke-ngon/).
 
 ## Mục lục Milinda Vấn Đạo trên site
 

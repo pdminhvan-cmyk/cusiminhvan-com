@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Quán Xét Hai Khía Cạnh* (<span class="pali">Dvayatānupassanāsutta</span>). Đêm rằm Uposatha, đức Phật hỏi chúng tỳ khưu vì sao lắng nghe các pháp thiện, rồi dạy mười sáu lối quán xét theo hai mặt: khổ và nguồn gốc của khổ, sự diệt khổ và con đường. Kết kinh, "tâm của sáu mươi tỳ khưu ấy đã được giải thoát khỏi các lậu hoặc".
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels (số kệ theo SuttaCentral, lệch vài số so với bản TTPV) ghi các kệ trong kinh tương đương AN 4.9 và Iti 15, Iti 105 (kệ về tham ái là bạn lữ), Ud 4.9, Iti 41, Iti 73, SN 5.6, SN 35.136, Uv 32, T 212.33, T 213.32, T 765. Liên hệ trên site: [Pháp Cú 277 - tất cả hành vô thường](/blog/phap-cu-277-tat-ca-hanh-vo-thuong/), [Snp 3.11 - Kinh Nālaka](/blog/snp3-11-kinh-nalaka/).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels (số kệ theo SuttaCentral, lệch vài số so với bản TTPV) ghi các kệ trong kinh tương đương AN 4.9 và Iti 15, Iti 105 (kệ về tham ái là bạn lữ), Ud 4.9, Iti 41, Iti 73, SN 5.6, SN 35.136, Uv 32, T 212.33, T 213.32, T 765. Liên hệ trên site: [Pháp Cú 277 - tất cả hành vô thường](/blog/phap-cu-277-tat-ca-hanh-vo-thuong/), [Snp 3.11 - Kinh Nālaka](/blog/snp3-11-kinh-nalaka/). Ja 493 (Bổn sanh Người Thương Buôn Vĩ Đại) nay có trên site: [Bổn Sanh Ja 493-496, Nhóm Linh Tinh (phần 3)](/blog/ja493-496-nhom-linh-tinh/).
 
 ## Mục lục Kinh Tập trên site
 

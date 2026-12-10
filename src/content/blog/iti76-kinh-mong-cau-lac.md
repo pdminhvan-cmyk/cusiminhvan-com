@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Mong Cầu Lạc* (<span class="pali">Sukhapatthanāsutta</span>). Kinh nói: "Do hy vọng được ba lạc này, bậc Hiền trí hộ trì giới."
 
-> 📖 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi kinh tương đương T 765.124 (bản Hán của Itivuttaka), chưa có trên site. Về gần người trí, xem [Pháp Cú 64](/blog/phap-cu-64-ke-ngu-gan-nguoi-tri-nhu-muong-khong-biet-vi/) và [Pháp Cú 65](/blog/phap-cu-65-nguoi-tri-gan-bac-tri-mau-hieu-phap/).
+> 📖 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi kinh tương đương T 765.124 (bản Hán của Itivuttaka), chưa có trên site. Về gần người trí, xem [Pháp Cú 64](/blog/phap-cu-64-ke-ngu-gan-nguoi-tri-nhu-muong-khong-biet-vi/) và [Pháp Cú 65](/blog/phap-cu-65-nguoi-tri-gan-bac-tri-mau-hieu-phap/). Kệ thân cận kẻ ác như bọc cá thối bằng cỏ cũng có trong Ja 503 (Bổn sanh Chim Két Sattigumba, kệ 2511-2512 bản Việt Indacanda): [Bổn Sanh Ja 502-505, Nhóm Hai Mươi Kệ Ngôn (phần 2)](/blog/ja502-505-nhom-hai-muoi-ke-ngon/).
 
 ## Mục lục Phật Thuyết Như Vậy trên site
 

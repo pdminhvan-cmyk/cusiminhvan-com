@@ -9,6 +9,12 @@ image: "/images/posts/tra-cuu-xuat-gia-hero-v1.webp"
 group: tang-doan
 summary: "Rời đời sống gia đình, cạo tóc đắp y, sống không gia đình trong Pháp và Luật để chuyên tâm tu tập giải thoát."
 posts:
+  - slug: "ja506-510-nhom-hai-muoi-ke-ngon"
+    title: "Bổn Sanh Ja 506-510: Nhóm Hai Mươi Kệ Ngôn (phần 3)"
+  - slug: "ja502-505-nhom-hai-muoi-ke-ngon"
+    title: "Bổn Sanh Ja 502-505: Nhóm Hai Mươi Kệ Ngôn (phần 2)"
+  - slug: "ja493-496-nhom-linh-tinh"
+    title: "Bổn Sanh Ja 493-496: Nhóm Linh Tinh (phần 3)"
   - slug: "ja474-478-nhom-muoi-ba-ke-ngon"
     title: "Bổn Sanh Ja 474-478: Nhóm Mười Ba Kệ Ngôn"
   - slug: "ja460-463-nhom-muoi-mot-ke-ngon"

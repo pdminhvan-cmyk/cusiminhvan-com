@@ -4,6 +4,10 @@ type: nhan-vat
 aliases: ["Sakka", "Đế Thích", "Thiên chủ Đế Thích", "Kosiya"]
 summary: "Vị đứng đầu chư thiên cõi trời Ba mươi ba (Tāvatiṁsa); trong MN37 đến hỏi Phật về ái tận giải thoát, còn được gọi bằng tên tộc Kosiya."
 posts:
+  - slug: "ja497-501-nhom-hai-muoi-ke-ngon"
+    title: "Bổn Sanh Ja 497-501: Nhóm Hai Mươi Kệ Ngôn"
+  - slug: "ja493-496-nhom-linh-tinh"
+    title: "Bổn Sanh Ja 493-496: Nhóm Linh Tinh (phần 3)"
   - slug: "ja488-492-nhom-linh-tinh"
     title: "Bổn Sanh Ja 488-492: Nhóm Linh Tinh (phần 2)"
   - slug: "ja479-483-nhom-muoi-ba-ke-ngon"

@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Ayoghara* (<span class="pali">Ayoghara&shy;cariya</span>). Con vua Kāsi được nuôi lớn trong căn nhà sắt không có ánh trăng ánh mặt trời. Khi vua cha trao cả nước, Ngài thấy rõ cái khổ của thân, không màng vương quyền, và giữa tiếng kêu gào của đám đông đã đi vào rừng như voi giật đứt xích.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 510. Site chưa có bài Bổn Sanh (Jātaka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 510. Các bài kệ Ja 510 (Bổn sanh Tòa Nhà Sắt) nay có trên site: [Bổn Sanh Ja 506-510, Nhóm Hai Mươi Kệ Ngôn (phần 3)](/blog/ja506-510-nhom-hai-muoi-ke-ngon/).
 
 ## Mục lục Hạnh Tạng trên site
 

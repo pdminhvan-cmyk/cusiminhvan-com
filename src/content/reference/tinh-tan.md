@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tinh-tan-hero-v1.webp"
 group: tu-tap
 summary: "Sức nỗ lực bền bỉ đoạn ác, làm thiện; có mặt trong năm nhóm của 37 phẩm trợ đạo, cần giữ ở mức quân bình."
 posts:
+  - slug: "ja506-510-nhom-hai-muoi-ke-ngon"
+    title: "Bổn Sanh Ja 506-510: Nhóm Hai Mươi Kệ Ngôn (phần 3)"
   - slug: "ja479-483-nhom-muoi-ba-ke-ngon"
     title: "Bổn Sanh Ja 479-483: Nhóm Mười Ba Kệ Ngôn (phần 2)"
   - slug: "ja301-310-pham-hay-mo-ra"

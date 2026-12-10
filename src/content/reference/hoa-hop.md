@@ -4,6 +4,8 @@ type: thuat-ngu
 group: tang-doan
 summary: "Sống hòa hợp, hoan hỷ, không tranh cãi, 'như nước với sữa' — nền tảng đời sống Tăng đoàn."
 posts:
+  - slug: "ja502-505-nhom-hai-muoi-ke-ngon"
+    title: "Bổn Sanh Ja 502-505: Nhóm Hai Mươi Kệ Ngôn (phần 2)"
   - slug: "ja488-492-nhom-linh-tinh"
     title: "Bổn Sanh Ja 488-492: Nhóm Linh Tinh (phần 2)"
   - slug: "ja474-478-nhom-muoi-ba-ke-ngon"

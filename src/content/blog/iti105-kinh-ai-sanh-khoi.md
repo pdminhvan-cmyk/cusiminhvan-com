@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Ái Sanh Khởi* (<span class="pali">Taṇhuppādasutta</span>). Đức Phật dạy: "có bốn sự sanh khởi này của ái", là do y áo, đồ ăn khất thực, sàng tọa, và do "sanh hữu, không sanh hữu".
 
-> 📖 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương cho Iti 105 trong API, nhưng bài kệ trùng với kệ [Iti 15 - Kinh Ái Kiết Sử](/blog/iti15-kinh-ai-kiet-su/) và được ghi là tương đương trong [Snp 3.12 - Kinh Quán Xét Hai Khía Cạnh](/blog/snp3-12-kinh-quan-xet-hai-khia-canh/).
+> 📖 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương cho Iti 105 trong API, nhưng bài kệ trùng với kệ [Iti 15 - Kinh Ái Kiết Sử](/blog/iti15-kinh-ai-kiet-su/) và được ghi là tương đương trong [Snp 3.12 - Kinh Quán Xét Hai Khía Cạnh](/blog/snp3-12-kinh-quan-xet-hai-khia-canh/). Kệ về tham ái là nguồn gốc của khổ cũng có ở cuối Ja 493 (Bổn sanh Người Thương Buôn Vĩ Đại, kệ 2134 bản Việt Indacanda), nay có trên site: [Bổn Sanh Ja 493-496, Nhóm Linh Tinh (phần 3)](/blog/ja493-496-nhom-linh-tinh/).
 
 ## Mục lục Phật Thuyết Như Vậy trên site
 

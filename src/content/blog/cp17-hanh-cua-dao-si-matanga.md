@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Đạo sĩ Mātaṅga* (<span class="pali">Mātaṅga&shy;cariya</span>). Đạo sĩ Mātaṅga sống ở thượng nguồn sông Gaṅgā, một Bà-la-môn sống ở hạ nguồn. Thấy chỗ ở của Ngài, vị kia mắng nhiếc và nguyền cho đầu Ngài vỡ tan. Mātaṅga có thể đốt vị ấy thành tro chỉ bằng ánh nhìn, nhưng giữ giới; khi lời nguyền quay lại, Ngài còn giúp vị ấy thoát nạn.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jataka 497 (Mātaṅga). Site chưa có bài Bổn Sanh (Jataka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jataka 497 (Mātaṅga). Các bài kệ Ja 497 (Bổn Sanh Ẩn Sĩ Mātaṅga) nay có trên site: [Bổn Sanh Ja 497-501, Nhóm Hai Mươi Kệ Ngôn](/blog/ja497-501-nhom-hai-muoi-ke-ngon/).
 
 ## Mục lục Hạnh Tạng trên site
 

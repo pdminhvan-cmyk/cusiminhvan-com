@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Ái Kiết Sử* (<span class="pali">Taṇhāsaṁyojanasutta</span>). Kinh là cặp của Iti 14, thay vô minh bằng ái: "Này các Tỷ-kheo, bị cột với ái kiết sử, chúng sanh trong một thời gian dài, chạy dài lưu chuyển."
 
-> 📖 **Kinh tương đương (theo SuttaCentral):** [Snp 3.12 - Kinh Quán Xét Hai Khía Cạnh](/blog/snp3-12-kinh-quan-xet-hai-khia-canh/) (Kinh Tập), Tăng Chi Bộ 4.9, Iti 105, Jātaka 493, SF199, Bản Sự Kinh T765 (chưa có trên site).
+> 📖 **Kinh tương đương (theo SuttaCentral):** [Snp 3.12 - Kinh Quán Xét Hai Khía Cạnh](/blog/snp3-12-kinh-quan-xet-hai-khia-canh/) (Kinh Tập), Tăng Chi Bộ 4.9, Iti 105, Jātaka 493, SF199, Bản Sự Kinh T765 (chưa có trên site). Ja 493 (Bổn sanh Người Thương Buôn Vĩ Đại, kệ 2134 bản Việt Indacanda) nay có trên site: [Bổn Sanh Ja 493-496, Nhóm Linh Tinh (phần 3)](/blog/ja493-496-nhom-linh-tinh/).
 
 ## Mục lục Phật Thuyết Như Vậy trên site
 

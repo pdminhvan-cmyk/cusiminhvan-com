@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Somanassa* (<span class="pali">Somanassa&shy;cariya</span>). Hoàng tử Somanassa nhận ra vị đạo sĩ tóc bện được vua cha tin dùng chỉ là kẻ giả trá. Bị vu cáo, Ngài bị vua ra lệnh chém đầu. Ngài xin được trình vua, giải bày cho vua hiểu, được trao lại vương quốc, rồi xuất gia sống không nhà.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 505. Site chưa có bài Bổn Sanh (Jātaka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 505. Các bài kệ Ja 505 (Bổn sanh Hoàng Tử Somanassa) nay có trên site: [Bổn Sanh Ja 502-505, Nhóm Hai Mươi Kệ Ngôn (phần 2)](/blog/ja502-505-nhom-hai-muoi-ke-ngon/).
 
 ## Mục lục Hạnh Tạng trên site
 
