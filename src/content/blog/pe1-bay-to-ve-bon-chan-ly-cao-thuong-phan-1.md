@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Bày Tỏ Về Bốn Chân Lý Cao Thượng (phần 1)* (<span class="pali">Peṭak&shy;opadesa: Ariyasacca&shy;ppakāsana</span>). Phần đầu của Lãnh Vực Thứ Nhất nói chánh kiến của vị Thinh Văn sanh từ hai duyên: nghe lời giảng về Chân Lý từ người khác và tác ý đúng đường lối bên trong. Từ đó sách nêu thứ tự tìm hiểu kinh: mười sáu cách truyền đạt, năm phương pháp, mười tám thuật ngữ căn bản, và quy mười tám thuật ngữ về bốn Chân Lý.
 
-> 🔗 **Liên hệ trên site:** Bài kế: [Pe 1 - Bày Tỏ Về Bốn Chân Lý Cao Thượng (phần 2)](/blog/pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-2/). Cùng bộ khung có ở [Ne 1-2 - Cẩm Nang Học Phật, Phần Tổng Hợp và Tóm Lược](/blog/ne1-2-cam-nang-hoc-phat-phan-tong-hop-va-tom-luoc/). Ví dụ dùi lửa xuất phát từ [Đại Kinh Saccaka (MN 36)](/blog/mn36-dai-kinh-saccaka-mahasaccaka/). SuttaCentral ghi bài này có nhắc đến Ja 510 (Bổn sanh Tòa Nhà Sắt): [Bổn Sanh Ja 506-510, Nhóm Hai Mươi Kệ Ngôn (phần 3)](/blog/ja506-510-nhom-hai-muoi-ke-ngon/).
+> 🔗 **Liên hệ trên site:** Bài kế: [Pe 1 - Bày Tỏ Về Bốn Chân Lý Cao Thượng (phần 2)](/blog/pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-2/). Cùng bộ khung có ở [Ne 1-2 - Cẩm Nang Học Phật, Phần Tổng Hợp và Tóm Lược](/blog/ne1-2-cam-nang-hoc-phat-phan-tong-hop-va-tom-luoc/). Ví dụ dùi lửa xuất phát từ [Đại Kinh Saccaka (MN 36)](/blog/mn36-dai-kinh-saccaka-mahasaccaka/). SuttaCentral liệt kê Ja 510 (Bổn sanh Tòa Nhà Sắt) là tương đương: [Bổn Sanh Ja 506-510, Nhóm Hai Mươi Kệ Ngôn (phần 3)](/blog/ja506-510-nhom-hai-muoi-ke-ngon/).
 
 ## Mục lục Tam Tạng Chỉ Nam trên site
 
