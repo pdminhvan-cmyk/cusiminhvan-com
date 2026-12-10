@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-than-niem-xu-hero-v1.webp"
 group: tu-tap
 summary: "Niệm xứ thứ nhất: sống quán thân trên thân, từ hơi thở, oai nghi, tỉnh giác đến quán bất tịnh, tứ đại và tử thi."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-8"
+    title: "Pe 8 (phần 8) - Phối hợp cách truyền đạt: tâm bình đẳng như đất của ngài Sāriputta (Tam Tạng Chỉ Nam)"
   - slug: "mil6-1-5a-cau-hoi-ve-viec-tro-lai-doi-song-tai-gia"
     title: "Mil 6.1.5 (Phần 1) - Câu Hỏi về Việc Trở Lại Đời Sống Tại Gia (Milinda Vấn Đạo, Hīnāyāvattanapañha)"
 related: []

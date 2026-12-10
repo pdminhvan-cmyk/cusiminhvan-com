@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-tu-niem-xu-hero-v2.webp"
 group: tu-tap
 summary: "Bốn chỗ an trú chánh niệm: quán thân trên thân, thọ trên thọ, tâm trên tâm, pháp trên pháp."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-8"
+    title: "Pe 8 (phần 8) - Phối hợp cách truyền đạt: tâm bình đẳng như đất của ngài Sāriputta (Tam Tạng Chỉ Nam)"
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-6"
+    title: "Pe 8 (phần 6) - Phối hợp cách truyền đạt: các giới có mục đích gì, từ không ăn năn đến giải thoát (Tam Tạng Chỉ Nam)"
   - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-2"
     title: "Pe 6 (phần 2) - Chín thuật ngữ bất thiện: vô minh, hữu ái, tham, sân, si và bốn sự trái khuấy (Tam Tạng Chỉ Nam)"
   - slug: "pe5-phan-tich-cach-truyen-dat-phan-2"

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-bat-chanh-dao-hero-v2.webp"
 group: tu-tap
 summary: "Con đường tám nhánh đưa đến diệt khổ: chánh tri kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-7"
+    title: "Pe 8 (phần 7) - Phối hợp cách truyền đạt: giải câu kệ \"Tâm của người nào giống như tảng đá\" (Tam Tạng Chỉ Nam)"
   - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-3"
     title: "Pe 6 (phần 3) - Chín thuật ngữ thiện: chỉ tịnh, minh sát, ba thiện căn và bốn tưởng (Tam Tạng Chỉ Nam)"
   - slug: "pe2-su-hinh-thanh-giao-ly-phan-4"

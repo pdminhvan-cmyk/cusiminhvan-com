@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-khinh-an-giac-chi-hero-v1.webp"
 group: tu-tap
 summary: "Giác chi thứ năm: thân và tâm lắng dịu, nhẹ nhàng sau hỷ, dẫn đến lạc và định."
-posts: []
+posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-6"
+    title: "Pe 8 (phần 6) - Phối hợp cách truyền đạt: các giới có mục đích gì, từ không ăn năn đến giải thoát (Tam Tạng Chỉ Nam)"
 related: []
 updated: 2026-11-27
 pali: "passaddhisambojjhaṅga"

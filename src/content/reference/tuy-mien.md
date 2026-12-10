@@ -5,6 +5,8 @@ group: phien-nao
 aliases: ["anusaya", "tùy miên", "khuynh hướng ngủ ngầm"]
 summary: "Những phiền não ngủ ngầm, nằm sâu trong dòng tâm, chờ đủ duyên là trỗi dậy; kinh điển thường kể bảy thứ."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-8"
+    title: "Pe 8 (phần 8) - Phối hợp cách truyền đạt: tâm bình đẳng như đất của ngài Sāriputta (Tam Tạng Chỉ Nam)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-2"
     title: "Pe 8 (phần 2) - Phối hợp cách truyền đạt: Kinh liên quan đến phiền não và năm pháp che lấp (Tam Tạng Chỉ Nam)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-1"

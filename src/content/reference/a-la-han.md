@@ -4,6 +4,12 @@ type: thuat-ngu
 group: qua-vi
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-8"
+    title: "Pe 8 (phần 8) - Phối hợp cách truyền đạt: tâm bình đẳng như đất của ngài Sāriputta (Tam Tạng Chỉ Nam)"
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-7"
+    title: "Pe 8 (phần 7) - Phối hợp cách truyền đạt: giải câu kệ \"Tâm của người nào giống như tảng đá\" (Tam Tạng Chỉ Nam)"
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-6"
+    title: "Pe 8 (phần 6) - Phối hợp cách truyền đạt: các giới có mục đích gì, từ không ăn năn đến giải thoát (Tam Tạng Chỉ Nam)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-2"
     title: "Pe 8 (phần 2) - Phối hợp cách truyền đạt: Kinh liên quan đến phiền não và năm pháp che lấp (Tam Tạng Chỉ Nam)"
   - slug: "pe2-su-hinh-thanh-giao-ly-phan-1"

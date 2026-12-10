@@ -3,6 +3,8 @@ term: "Tôn giả Ānanda"
 type: nhan-vat
 summary: "Thị giả thân cận của Đức Phật; bạch Phật câu chuyện trong MN136."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-6"
+    title: "Pe 8 (phần 6) - Phối hợp cách truyền đạt: các giới có mục đích gì, từ không ăn năn đến giải thoát (Tam Tạng Chỉ Nam)"
   - slug: "ne37-su-hinh-thanh-giao-phap-phan-2"
     title: "Ne 37 - Sự Hình Thành Giáo Pháp, phần 2 (Cẩm Nang Học Phật)"
   - slug: "mil5-4-9-cau-hoi-ve-su-khong-so-hai-cua-bac-lau-tan"

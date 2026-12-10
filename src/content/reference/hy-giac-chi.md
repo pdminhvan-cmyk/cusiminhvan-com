@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-hy-giac-chi-hero-v1.webp"
 group: tu-tap
 summary: "Giác chi thứ tư: niềm hỷ không liên hệ vật chất, sanh từ tinh tấn, làm tâm phấn chấn."
-posts: []
+posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-6"
+    title: "Pe 8 (phần 6) - Phối hợp cách truyền đạt: các giới có mục đích gì, từ không ăn năn đến giải thoát (Tam Tạng Chỉ Nam)"
 related: []
 updated: 2026-11-27
 pali: "pītisambojjhaṅga"
