@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-dia-nguc-hero-v1.webp"
 group: nghiep-coi
 summary: "Đọa xứ khổ nhất trong năm sanh thú, nơi chúng sanh thọ quả ác nghiệp của chính mình cho đến khi ác nghiệp ấy tiêu trừ."
 posts:
+  - slug: "ja488-492-nhom-linh-tinh"
+    title: "Bổn Sanh Ja 488-492: Nhóm Linh Tinh (phần 2)"
   - slug: "ja469-473-nhom-muoi-hai-ke-ngon"
     title: "Bổn Sanh Ja 469-473: Nhóm Mười Hai Kệ Ngôn (phần 2)"
   - slug: "ja455-459-nhom-muoi-mot-ke-ngon"

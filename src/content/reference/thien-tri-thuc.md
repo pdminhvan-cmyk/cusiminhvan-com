@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-thien-tri-thuc-hero-v1.webp"
 group: tu-tap
 summary: "Bạn lành (kalyāṇamitta) giúp ta tu Bát Chánh Đạo; Đức Phật dạy đó là toàn bộ đời sống Phạm hạnh và tự nhận mình là bạn lành của chúng sanh."
 posts:
+  - slug: "ja484-487-nhom-linh-tinh"
+    title: "Bổn Sanh Ja 484-487: Nhóm Linh Tinh"
+  - slug: "ja474-478-nhom-muoi-ba-ke-ngon"
+    title: "Bổn Sanh Ja 474-478: Nhóm Mười Ba Kệ Ngôn"
   - slug: "ja469-473-nhom-muoi-hai-ke-ngon"
     title: "Bổn Sanh Ja 469-473: Nhóm Mười Hai Kệ Ngôn (phần 2)"
   - slug: "ja464-468-nhom-muoi-hai-ke-ngon"

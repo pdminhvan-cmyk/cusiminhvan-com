@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** Kệ Thánh ni Mittā so hai thời: xưa giữ ngày Trai Giới vì "có sự ham thích (được sanh) về tập thể chư Thiên"; nay "không còn mong mỏi tập thể chư Thiên".
 
-> 📚 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi thi-ap6 (Theriapadāna), an3.37, an3.38, sn10.5, ja489, ja541, pv39, vv15, vv19, vv22, vv23, vv24, vv25, vv37, vv52. Các bài này chưa có trên site.
+> 📚 **Kinh tương đương (theo SuttaCentral):** /api/parallels ghi thi-ap6 (Theriapadāna), an3.37, an3.38, sn10.5, ja489, ja541, pv39, vv15, vv19, vv22, vv23, vv24, vv25, vv37, vv52. Các bài này chưa có trên site. Ja 489 (Bổn sanh Vua Suruci, hoàng hậu giữ trai giới tám điều ngày mười bốn, mười lăm, mồng tám) nay có trên site: [Bổn Sanh Ja 488-492, Nhóm Linh Tinh (phần 2)](/blog/ja488-492-nhom-linh-tinh/).
 
 ## Mục lục Trưởng Lão Ni Kệ trên site
 

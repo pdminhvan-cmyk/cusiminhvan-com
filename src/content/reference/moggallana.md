@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Mục-kiền-liên", "Moggallāna", "Đại Mục-kiền-liên", "Mahāmoggallāna"]
 summary: "Một trong hai vị đệ tử tối thắng của Đức Phật, bậc thần thông đệ nhất; cùng Tôn giả Sāriputta là 'cặp đệ tử' thượng thủ. Người thuyết Kinh Tư Lượng (MN15)."
 posts:
+  - slug: "ja488-492-nhom-linh-tinh"
+    title: "Bổn Sanh Ja 488-492: Nhóm Linh Tinh (phần 2)"
   - slug: "tha-ap8-ky-su-ve-truong-lao-upali"
     title: "Tha-ap 8 - Ký Sự về Trưởng Lão Upāli: từ người thợ cạo đến vị đứng đầu về Luật (Thánh Nhân Ký Sự)"
   - slug: "tha-ap4-ky-su-ve-truong-lao-mahamoggallana"

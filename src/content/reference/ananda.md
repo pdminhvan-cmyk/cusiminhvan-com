@@ -3,6 +3,8 @@ term: "Tôn giả Ānanda"
 type: nhan-vat
 summary: "Thị giả thân cận của Đức Phật; bạch Phật câu chuyện trong MN136."
 posts:
+  - slug: "ja488-492-nhom-linh-tinh"
+    title: "Bổn Sanh Ja 488-492: Nhóm Linh Tinh (phần 2)"
   - slug: "ja386-390-pham-vua-senaka"
     title: "Bổn Sanh Ja 386-390: Phẩm Vua Senaka (Senakavagga)"
   - slug: "tha-ap8-ky-su-ve-truong-lao-upali"

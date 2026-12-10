@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-san-hero-v1.webp"
 group: phien-nao
 summary: "Kiết sử thứ năm trong năm hạ phần kiết sử: lòng sân hận, ác ý đối với chúng sanh; Nhất lai làm mỏng, Bất lai đoạn tận."
 posts:
+  - slug: "ja479-483-nhom-muoi-ba-ke-ngon"
+    title: "Bổn Sanh Ja 479-483: Nhóm Mười Ba Kệ Ngôn (phần 2)"
   - slug: "ja443-446-nhom-muoi-ke-ngon"
     title: "Bổn Sanh Ja 443-446: Nhóm Mười Kệ Ngôn (phần 2)"
   - slug: "ja439-442-nhom-muoi-ke-ngon"

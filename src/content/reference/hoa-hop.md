@@ -4,6 +4,10 @@ type: thuat-ngu
 group: tang-doan
 summary: "Sống hòa hợp, hoan hỷ, không tranh cãi, 'như nước với sữa' — nền tảng đời sống Tăng đoàn."
 posts:
+  - slug: "ja488-492-nhom-linh-tinh"
+    title: "Bổn Sanh Ja 488-492: Nhóm Linh Tinh (phần 2)"
+  - slug: "ja474-478-nhom-muoi-ba-ke-ngon"
+    title: "Bổn Sanh Ja 474-478: Nhóm Mười Ba Kệ Ngôn"
   - slug: "ja281-290-pham-chinh-giua"
     title: "Bổn Sanh Ja 281-290: Phẩm Chính Giữa (Abbhantaravagga)"
   - slug: "thi-ap17-ky-su-ve-mahapajapati-gotami"

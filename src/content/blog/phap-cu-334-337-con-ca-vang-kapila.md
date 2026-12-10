@@ -58,6 +58,8 @@ Chuyện Kapila cho thấy ái không chỉ là ham muốn vật chất. Ông kh
 - **English:** *Dhammapada* 334-337, bản dịch Bhikkhu Sujato: *"When a man lives heedlessly, craving grows in them like a camel’s foot creeper. They jump from one thing to the next, like a langur greedy for fruit in a forest grove. / Whoever is beaten by this wretched craving, this attachment to the world, their sorrow grows, like grass in the rain. / But whoever prevails over this wretched craving, so hard to get over in the world, their sorrows fall from them, like a drop from a lotus-leaf. / I say this to you, good people, all those who have gathered here: dig up the root of craving, as you’d dig up grass in search of roots. Don’t let Māra break you again and again, like a stream breaking a reed."*
 - **Trưởng Lão Tăng Kệ:** [Thag 6.5 - Tôn giả Māluṅkyaputta](/blog/thag6-5-malunkyaputta/): bốn câu kệ đầu về tham ái như dây leo, con khỉ, cỏ bīraṇa và giọt nước trên lá sen, SuttaCentral ghi tương đương phẩm Dhp 334-359.
 
+- **Bổn Sanh:** SuttaCentral ghi kệ Pháp Cú 337 ("Sự tốt lành hãy có đến các ngươi...") có trong Ja 475 (Bổn sanh Cây Phandana, kệ 1806 bản Việt Indacanda), nay có trên site: [Bổn Sanh Ja 474-478, Nhóm Mười Ba Kệ Ngôn](/blog/ja474-478-nhom-muoi-ba-ke-ngon/).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · tỳ-kheo Kapila · Trưởng lão Sodhana · bà Sādhinī · cô Tāpanā · nhóm thanh niên làng chài

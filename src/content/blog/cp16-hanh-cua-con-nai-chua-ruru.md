@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Con Nai Chúa Ruru* (<span class="pali">Ruru&shy;miga&shy;rāja&shy;cariya</span>). Nai chúa Ruru lông vàng sống bên sông Gaṅgā. Một người bị chủ nợ ép đã gieo mình xuống sông; Ngài lao xuống cứu lúc đêm tối, chỉ xin đừng kể về mình. Người ấy vì của cải dẫn vua đến; vua định bắn kẻ phản bội, nai chúa lấy thân mình xin tha cho y.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jataka 482 (Ruru). Site chưa có bài Bổn Sanh (Jataka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jataka 482 (Ruru). Bài kệ Ja 482 (Bổn sanh Nai Chúa Ruru) nay có trên site: [Bổn Sanh Ja 479-483, Nhóm Mười Ba Kệ Ngôn (phần 2)](/blog/ja479-483-nhom-muoi-ba-ke-ngon/).
 
 ## Mục lục Hạnh Tạng trên site
 

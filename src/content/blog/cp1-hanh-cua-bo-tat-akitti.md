@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Akitti* (<span class="pali">Akitti&shy;cariya</span>). Bài mở đầu Hạnh Tạng. Đức Phật kể lúc là đạo sĩ Akitti trong rừng vắng, Sakka hóa thành Bà-la-môn đến xin ăn; Bồ-tát ba lần đổ cả tô lá cây vào bát vị ấy rồi nhịn đói, lòng vẫn hoan hỷ, chỉ mong quả vị Toàn Tri.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại (retelling) ở Jātaka 480 (Akitti). Site chưa có bài Bổn Sanh (Jātaka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại (retelling) ở Jātaka 480 (Akitti). Bài kệ Ja 480 (Bổn sanh Ẩn Sĩ Akitti) nay có trên site: [Bổn Sanh Ja 479-483, Nhóm Mười Ba Kệ Ngôn (phần 2)](/blog/ja479-483-nhom-muoi-ba-ke-ngon/).
 
 ## Mục lục Hạnh Tạng trên site
 

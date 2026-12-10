@@ -5,6 +5,8 @@ group: qua-vi
 aliases: ["Paccekabuddha", "Bích Chi Phật", "Duyên Giác"]
 summary: "Bậc tự mình giác ngộ Bốn Thánh đế, không nhờ thầy và vào thời không có giáo pháp của một vị Chánh Đẳng Giác; nhưng không lập giáo đoàn, không chuyển pháp luân rộng rãi."
 posts:
+  - slug: "ja488-492-nhom-linh-tinh"
+    title: "Bổn Sanh Ja 488-492: Nhóm Linh Tinh (phần 2)"
   - slug: "ja411-416-pham-gandhara"
     title: "Bổn Sanh Ja 411-416: Phẩm Gandhāra (phần 2)"
   - slug: "ja376-380-pham-ga-cheo-do"

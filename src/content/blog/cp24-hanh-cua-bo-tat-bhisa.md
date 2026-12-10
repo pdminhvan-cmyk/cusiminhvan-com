@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Bhisa* (<span class="pali">Bhisa&shy;cariya</span>). Là anh cả trong một nhà Bà-la-môn ở Kāsi, Bồ-tát thấy sự hiện hữu là nguy hại và chỉ muốn xuất gia. Bạn hữu được cha mẹ nhờ đến khuyên Ngài nối dõi, nhưng Ngài từ chối. Rốt cuộc cả cha mẹ, em gái và bảy em trai đều bỏ của cải, cùng Ngài vào rừng.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 488. Site chưa có bài Bổn Sanh (Jātaka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 488. Bài kệ Ja 488 (Bổn sanh Các Củ Sen) nay có trên site: [Bổn Sanh Ja 488-492, Nhóm Linh Tinh (phần 2)](/blog/ja488-492-nhom-linh-tinh/).
 
 ## Mục lục Hạnh Tạng trên site
 

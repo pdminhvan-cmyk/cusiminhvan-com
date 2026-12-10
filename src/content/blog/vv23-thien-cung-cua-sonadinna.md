@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Thiên Cung của Soṇadinnā* (<span class="pali">Soṇadinnāvimānavatthu</span>). Nàng tiên kể: "Người ta đã biết về tôi là ‘Soṇadinnā,’ nữ cư sĩ ở thành Nālandā, được đầy đủ đức tin và giới hạnh, luôn luôn thích thú việc san sẻ." Và "Tôi đã bố thí y phục, vật thực, chỗ nằm ngồi, đèn đuốc, với tâm ý thanh tịnh ở những con người chính trực."
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Vv 23 có liên hệ (mention) với AN 3.37, AN 3.38, SN 10.5, Jātaka 489, 541 và Thig 2.7. Trên site đã có [Thig 2.7 - Thánh ni Mittā](/blog/thig2-7-thanh-ni-mitta-vi-khac/), cũng nói về trai giới tám chi. Cùng khuôn kệ với [Vv 22 - Thiên Cung của Bhadditthī](/blog/vv22-thien-cung-cua-bhadditthi/) và [Vv 24 - Thiên Cung của Uposathā](/blog/vv24-thien-cung-cua-uposatha/).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Vv 23 có liên hệ (mention) với AN 3.37, AN 3.38, SN 10.5, Jātaka 489, 541 và Thig 2.7. Trên site đã có [Thig 2.7 - Thánh ni Mittā](/blog/thig2-7-thanh-ni-mitta-vi-khac/), cũng nói về trai giới tám chi. Cùng khuôn kệ với [Vv 22 - Thiên Cung của Bhadditthī](/blog/vv22-thien-cung-cua-bhadditthi/) và [Vv 24 - Thiên Cung của Uposathā](/blog/vv24-thien-cung-cua-uposatha/). Ja 489 (Bổn sanh Vua Suruci, hoàng hậu giữ trai giới tám điều ngày mười bốn, mười lăm, mồng tám) nay có trên site: [Bổn Sanh Ja 488-492, Nhóm Linh Tinh (phần 2)](/blog/ja488-492-nhom-linh-tinh/).
 
 ## Mục lục Thiên Cung Sự trên site
 

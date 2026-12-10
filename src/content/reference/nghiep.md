@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-nghiep-hero-v2.webp"
 group: nghiep-coi
 summary: "Hành động có chủ ý qua thân, khẩu, ý và quả báo của nó; chúng sanh là chủ nhân và thừa tự của nghiệp."
 posts:
+  - slug: "ja488-492-nhom-linh-tinh"
+    title: "Bổn Sanh Ja 488-492: Nhóm Linh Tinh (phần 2)"
   - slug: "ja469-473-nhom-muoi-hai-ke-ngon"
     title: "Bổn Sanh Ja 469-473: Nhóm Mười Hai Kệ Ngôn (phần 2)"
   - slug: "ja447-450-nhom-muoi-ke-ngon"

@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Bản Thể Không Có Tâm Tư của Cây Cối* (<span class="pali">Rukkha&shy;acetanā&shy;bhāva&shy;pañha</span>). Câu hỏi đối chọi giữa lời “cây cối không có tâm tư” và chuyện cây phandana trò chuyện với Bhāradvāja. Nāgasena đáp: người nói là vị thiên nhân ngự trên cây; “cây nói” là cách diễn đạt của thế gian, như “xe lúa”, “khuấy bơ”.
 
-> 🔗 **Liên hệ trên site:** SuttaCentral ghi đoạn này có nhắc đến Ja 307 (Bổn sanh Cây Palāsa, câu kệ "cây palāsa không có tâm tư"): [Bổn Sanh Ja 301-310, Phẩm Hãy Mở Ra](/blog/ja301-310-pham-hay-mo-ra/). Ngôn ngữ quy ước và ý nghĩa tuyệt đối xem thêm [Mil 5.2.7](/blog/mil5-2-7-cau-hoi-ve-viec-quan-tri-hoi-chung-ty-khuu/). Bài trước: [Mil 5.3.4](/blog/mil5-3-4-cau-hoi-ve-loi-noi-gay-gat/); bài kế: [Mil 5.3.6 - Quả Báu Lớn của Món Thí Thực](/blog/mil5-3-6-cau-hoi-ve-qua-bau-lon-cua-mon-thi-thuc/).
+> 🔗 **Liên hệ trên site:** SuttaCentral ghi đoạn này có nhắc đến Ja 307 (Bổn sanh Cây Palāsa, câu kệ "cây palāsa không có tâm tư"): [Bổn Sanh Ja 301-310, Phẩm Hãy Mở Ra](/blog/ja301-310-pham-hay-mo-ra/). Ngôn ngữ quy ước và ý nghĩa tuyệt đối xem thêm [Mil 5.2.7](/blog/mil5-2-7-cau-hoi-ve-viec-quan-tri-hoi-chung-ty-khuu/). Bài trước: [Mil 5.3.4](/blog/mil5-3-4-cau-hoi-ve-loi-noi-gay-gat/); bài kế: [Mil 5.3.6 - Quả Báu Lớn của Món Thí Thực](/blog/mil5-3-6-cau-hoi-ve-qua-bau-lon-cua-mon-thi-thuc/). Kệ về cây phandana đáp lời Bhāradvāja thuộc Ja 475 (Bổn sanh Cây Phandana, kệ 1801-1803), nay có trên site: [Bổn Sanh Ja 474-478, Nhóm Mười Ba Kệ Ngôn](/blog/ja474-478-nhom-muoi-ba-ke-ngon/).
 
 ## Mục lục Milinda Vấn Đạo trên site
 

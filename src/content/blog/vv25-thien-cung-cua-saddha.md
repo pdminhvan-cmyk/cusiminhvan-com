@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Thiên Cung của Saddhā* (<span class="pali">Niddāvimānavatthu</span>). Nàng tiên kể: "Người ta đã biết về tôi là ‘Saddhā,’ nữ cư sĩ ở thành Rājagaha, được đầy đủ đức tin và giới hạnh, luôn luôn thích thú việc san sẻ." Pāḷi Mahāsaṅgīti ghi tên nàng là Niddā.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Vv 25 có liên hệ (mention) với AN 3.37, AN 3.38, SN 10.5, Jātaka 489, 541 và Thig 2.7. Trên site đã có [Thig 2.7 - Thánh ni Mittā](/blog/thig2-7-thanh-ni-mitta-vi-khac/), cũng nói về trai giới tám chi. Cùng khuôn kệ với [Vv 22](/blog/vv22-thien-cung-cua-bhadditthi/), [Vv 23](/blog/vv23-thien-cung-cua-sonadinna/), [Vv 24](/blog/vv24-thien-cung-cua-uposatha/). Chuyện kế tiếp: [Vv 26 - Thiên Cung của Sunandā](/blog/vv26-thien-cung-cua-sunanda/), chuyện song đôi.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Vv 25 có liên hệ (mention) với AN 3.37, AN 3.38, SN 10.5, Jātaka 489, 541 và Thig 2.7. Trên site đã có [Thig 2.7 - Thánh ni Mittā](/blog/thig2-7-thanh-ni-mitta-vi-khac/), cũng nói về trai giới tám chi. Cùng khuôn kệ với [Vv 22](/blog/vv22-thien-cung-cua-bhadditthi/), [Vv 23](/blog/vv23-thien-cung-cua-sonadinna/), [Vv 24](/blog/vv24-thien-cung-cua-uposatha/). Chuyện kế tiếp: [Vv 26 - Thiên Cung của Sunandā](/blog/vv26-thien-cung-cua-sunanda/), chuyện song đôi. Ja 489 (Bổn sanh Vua Suruci, hoàng hậu giữ trai giới tám điều ngày mười bốn, mười lăm, mồng tám) nay có trên site: [Bổn Sanh Ja 488-492, Nhóm Linh Tinh (phần 2)](/blog/ja488-492-nhom-linh-tinh/).
 
 ## Mục lục Thiên Cung Sự trên site
 

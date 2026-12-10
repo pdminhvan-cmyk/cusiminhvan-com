@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** Tôn giả Māluṅkyaputta nói tham ái của người xao lãng lớn như dây leo, đưa người trôi từ đời này sang đời khác như khỉ tìm trái. Ai chế ngự được thì sầu muộn rơi như giọt nước trên lá sen. Hãy đào gốc ái và nhổ mũi tên của chính mình.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** Thag 6.5 tương đương phẩm Tham Ái (Dhp 334-359), bốn câu đầu trùng ý [Pháp Cú 334-337](/blog/phap-cu-334-337-con-ca-vang-kapila/); câu thứ năm tương đương [Snp 2.10 Kinh Đứng Lên](/blog/snp2-10-kinh-dung-len/). Ngoài ra Uv 3, Ja 475 (chưa có bài).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** Thag 6.5 tương đương phẩm Tham Ái (Dhp 334-359), bốn câu đầu trùng ý [Pháp Cú 334-337](/blog/phap-cu-334-337-con-ca-vang-kapila/); câu thứ năm tương đương [Snp 2.10 Kinh Đứng Lên](/blog/snp2-10-kinh-dung-len/). Ngoài ra Uv 3, Ja 475. Ja 475 (Bổn sanh Cây Phandana, kệ 1806 "Sự tốt lành hãy có đến các ngươi") nay có trên site: [Bổn Sanh Ja 474-478, Nhóm Mười Ba Kệ Ngôn](/blog/ja474-478-nhom-muoi-ba-ke-ngon/).
 
 ## Mục lục Trưởng Lão Tăng Kệ trên site
 

@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Thiên Cung của Uttarā* (<span class="pali">Uttarāvimānavatthu</span>). Uttarā kể: "Tôi không có ganh tỵ, bỏn xẻn, hằn học trong khi sống ở gia đình, không có giận dữ, có sự tuân theo lệnh của chồng, tôi luôn luôn không xao lãng trong ngày trai giới."
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Vv 15 có liên hệ (mention) với AN 3.37, AN 3.38, SN 10.5, Jātaka 489, 541 và Thig 2.7. Trên site đã có [Thig 2.7 - Thánh ni Mittā](/blog/thig2-7-thanh-ni-mitta-vi-khac/), cũng nói về trai giới ngày mười bốn, mười lăm, mồng tám. Chuyện Uttarā và Sirimā có ở [Pháp Cú 223](/blog/phap-cu-223-lay-tu-thang-san-lay-thien-thang-ac/). Chuyện kế tiếp: [Vv 16 - Thiên Cung của Sirimā](/blog/vv16-thien-cung-cua-sirima/).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Vv 15 có liên hệ (mention) với AN 3.37, AN 3.38, SN 10.5, Jātaka 489, 541 và Thig 2.7. Trên site đã có [Thig 2.7 - Thánh ni Mittā](/blog/thig2-7-thanh-ni-mitta-vi-khac/), cũng nói về trai giới ngày mười bốn, mười lăm, mồng tám. Chuyện Uttarā và Sirimā có ở [Pháp Cú 223](/blog/phap-cu-223-lay-tu-thang-san-lay-thien-thang-ac/). Chuyện kế tiếp: [Vv 16 - Thiên Cung của Sirimā](/blog/vv16-thien-cung-cua-sirima/). Ja 489 (Bổn sanh Vua Suruci, hoàng hậu giữ trai giới tám điều ngày mười bốn, mười lăm, mồng tám) nay có trên site: [Bổn Sanh Ja 488-492, Nhóm Linh Tinh (phần 2)](/blog/ja488-492-nhom-linh-tinh/).
 
 ## Mục lục Thiên Cung Sự trên site
 

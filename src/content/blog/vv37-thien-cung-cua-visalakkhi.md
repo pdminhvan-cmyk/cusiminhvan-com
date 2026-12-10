@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Thiên Cung của Visālakkhī* (<span class="pali">Visālakkhivimānavatthu</span>). Câu hỏi: "Này cô nàng có cặp mắt to, thật sự nàng là ai mà dẫn đầu đám phụ nữ đi dạo xung quanh ở khu vườn Cittalatā đáng yêu?" Lời đáp: "Tôi là nữ cư sĩ tên Sunandā ở thành Rājagaha đáng yêu".
 
-> 📚 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi an3.37, an3.38, sn10.5, ja489, ja541 và [Thig 2.7 - Thánh ni Mittā](/blog/thig2-7-thanh-ni-mitta-vi-khac/) (cùng chủ đề trai giới tám chi vào ngày mười bốn, mười lăm, mồng tám). Chuyện trước: [Vv 36 - Thiên Cung của Mallikā](/blog/vv36-thien-cung-cua-mallika/). Chuyện kế tiếp: [Vv 38 - Thiên Cung Pāricchattaka](/blog/vv38-thien-cung-paricchattaka/).
+> 📚 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi an3.37, an3.38, sn10.5, ja489, ja541 và [Thig 2.7 - Thánh ni Mittā](/blog/thig2-7-thanh-ni-mitta-vi-khac/) (cùng chủ đề trai giới tám chi vào ngày mười bốn, mười lăm, mồng tám). Chuyện trước: [Vv 36 - Thiên Cung của Mallikā](/blog/vv36-thien-cung-cua-mallika/). Chuyện kế tiếp: [Vv 38 - Thiên Cung Pāricchattaka](/blog/vv38-thien-cung-paricchattaka/). Ja 489 (Bổn sanh Vua Suruci, hoàng hậu giữ trai giới tám điều ngày mười bốn, mười lăm, mồng tám) nay có trên site: [Bổn Sanh Ja 488-492, Nhóm Linh Tinh (phần 2)](/blog/ja488-492-nhom-linh-tinh/).
 
 ## Mục lục Thiên Cung Sự trên site
 

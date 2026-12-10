@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-kho-hero-v2.webp"
 group: nen-tang
 summary: "Sự bất toại, không vừa ý của đời sống có chấp thủ; Thánh đế thứ nhất trong Tứ Diệu Đế."
 posts:
+  - slug: "ja484-487-nhom-linh-tinh"
+    title: "Bổn Sanh Ja 484-487: Nhóm Linh Tinh"
+  - slug: "ja474-478-nhom-muoi-ba-ke-ngon"
+    title: "Bổn Sanh Ja 474-478: Nhóm Mười Ba Kệ Ngôn"
   - slug: "thi-ap22-ky-su-ve-kisagotami"
     title: "Thi-ap 22 - Ký Sự về Kisāgotamī: người mẹ đi tìm hạt cải ở nhà không có người chết (Thánh Nhân Ký Sự)"
   - slug: "pe5-phan-tich-cach-truyen-dat-phan-1"

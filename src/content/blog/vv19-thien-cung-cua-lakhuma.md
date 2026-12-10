@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Thiên Cung của Lakhumā* (<span class="pali">Lakhumāvimānavatthu</span>). Lakhumā kể: "Ra khỏi cửa thành Kevaṭṭa, đã là chỗ trú ngụ của tôi." Khi các bậc Thinh Văn du hành ở đó, "tôi đã bố thí cơm, bánh kem, rau tươi, cháo chua mặn, với tâm ý thanh tịnh ở những con người chính trực."
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Vv 19 có liên hệ (mention) với AN 3.37, AN 3.38, SN 10.5, Jātaka 489, 541 và Thig 2.7. Trên site đã có [Thig 2.7 - Thánh ni Mittā](/blog/thig2-7-thanh-ni-mitta-vi-khac/). Lời kệ về trai giới và năm giới trùng với [Vv 15 - Thiên Cung của Uttarā](/blog/vv15-thien-cung-cua-uttara/). Chuyện kế tiếp: [Vv 20](/blog/vv20-thien-cung-cua-nguoi-nu-bo-thi-bot-nuoc-com/).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Vv 19 có liên hệ (mention) với AN 3.37, AN 3.38, SN 10.5, Jātaka 489, 541 và Thig 2.7. Trên site đã có [Thig 2.7 - Thánh ni Mittā](/blog/thig2-7-thanh-ni-mitta-vi-khac/). Lời kệ về trai giới và năm giới trùng với [Vv 15 - Thiên Cung của Uttarā](/blog/vv15-thien-cung-cua-uttara/). Chuyện kế tiếp: [Vv 20](/blog/vv20-thien-cung-cua-nguoi-nu-bo-thi-bot-nuoc-com/). Ja 489 (Bổn sanh Vua Suruci, hoàng hậu giữ trai giới tám điều ngày mười bốn, mười lăm, mồng tám) nay có trên site: [Bổn Sanh Ja 488-492, Nhóm Linh Tinh (phần 2)](/blog/ja488-492-nhom-linh-tinh/).
 
 ## Mục lục Thiên Cung Sự trên site
 

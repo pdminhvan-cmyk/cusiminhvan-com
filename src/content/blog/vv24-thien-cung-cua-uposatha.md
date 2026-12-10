@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Thiên Cung của Uposathā* (<span class="pali">Uposathāvimānavatthu</span>). Nàng tiên kể: "Người ta đã biết về tôi là ‘Uposathā,’ nữ cư sĩ ở thành Sāketā". Nàng ân hận: "Sau khi lập nguyện ở tâm về điều thấp thỏi, tôi đây sau này bị ân hận." Lời đáp: "Này Uposathā, nàng chớ sợ hãi."
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Vv 24 có liên hệ (mention) với AN 3.37, AN 3.38, SN 10.5, Jātaka 489, 541 và Thig 2.7. Trên site đã có [Thig 2.7 - Thánh ni Mittā](/blog/thig2-7-thanh-ni-mitta-vi-khac/), cũng nói về trai giới tám chi. Cùng khuôn kệ với [Vv 22](/blog/vv22-thien-cung-cua-bhadditthi/) và [Vv 23 - Thiên Cung của Soṇadinnā](/blog/vv23-thien-cung-cua-sonadinna/). Chuyện kế tiếp: [Vv 25 - Thiên Cung của Saddhā](/blog/vv25-thien-cung-cua-saddha/).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Vv 24 có liên hệ (mention) với AN 3.37, AN 3.38, SN 10.5, Jātaka 489, 541 và Thig 2.7. Trên site đã có [Thig 2.7 - Thánh ni Mittā](/blog/thig2-7-thanh-ni-mitta-vi-khac/), cũng nói về trai giới tám chi. Cùng khuôn kệ với [Vv 22](/blog/vv22-thien-cung-cua-bhadditthi/) và [Vv 23 - Thiên Cung của Soṇadinnā](/blog/vv23-thien-cung-cua-sonadinna/). Chuyện kế tiếp: [Vv 25 - Thiên Cung của Saddhā](/blog/vv25-thien-cung-cua-saddha/). Ja 489 (Bổn sanh Vua Suruci, hoàng hậu giữ trai giới tám điều ngày mười bốn, mười lăm, mồng tám) nay có trên site: [Bổn Sanh Ja 488-492, Nhóm Linh Tinh (phần 2)](/blog/ja488-492-nhom-linh-tinh/).
 
 ## Mục lục Thiên Cung Sự trên site
 

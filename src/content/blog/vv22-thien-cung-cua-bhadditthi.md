@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Thiên Cung của Bhadditthī* (<span class="pali">Bhadditthivimānavatthu</span>). Nàng tiên đáp: "Người ta đã biết về con là ‘Bhadditthī,’ nữ cư sĩ ở thành Kimbilā, được đầy đủ đức tin và giới hạnh, luôn luôn thích thú việc san sẻ." Nàng bố thí, giữ trai giới tám chi và năm giới.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Vv 22 có liên hệ (mention) với AN 3.37, AN 3.38, SN 10.5, Jātaka 489, 541 và Thig 2.7. Trên site đã có [Thig 2.7 - Thánh ni Mittā](/blog/thig2-7-thanh-ni-mitta-vi-khac/), cũng nói về trai giới tám chi. Ba chuyện Vv 22, [Vv 23](/blog/vv23-thien-cung-cua-sonadinna/), [Vv 24](/blog/vv24-thien-cung-cua-uposatha/) cùng một khuôn kệ, chỉ khác tên và thành phố. Chuyện trước: [Vv 21](/blog/vv21-thien-cung-cua-nguoi-nu-dong-ha-tien/).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Vv 22 có liên hệ (mention) với AN 3.37, AN 3.38, SN 10.5, Jātaka 489, 541 và Thig 2.7. Trên site đã có [Thig 2.7 - Thánh ni Mittā](/blog/thig2-7-thanh-ni-mitta-vi-khac/), cũng nói về trai giới tám chi. Ba chuyện Vv 22, [Vv 23](/blog/vv23-thien-cung-cua-sonadinna/), [Vv 24](/blog/vv24-thien-cung-cua-uposatha/) cùng một khuôn kệ, chỉ khác tên và thành phố. Chuyện trước: [Vv 21](/blog/vv21-thien-cung-cua-nguoi-nu-dong-ha-tien/). Ja 489 (Bổn sanh Vua Suruci, hoàng hậu giữ trai giới tám điều ngày mười bốn, mười lăm, mồng tám) nay có trên site: [Bổn Sanh Ja 488-492, Nhóm Linh Tinh (phần 2)](/blog/ja488-492-nhom-linh-tinh/).
 
 ## Mục lục Thiên Cung Sự trên site
 
