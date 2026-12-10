@@ -5,6 +5,8 @@ group: nghiep-coi
 aliases: ["Phạm thiên", "Phạm thiên giới", "Brahmā", "brahmaloka", "梵天", "cọng trú với Phạm thiên"]
 summary: "Cõi trời cao của Sắc giới trong vũ trụ quan Ấn Độ; giới Bà-la-môn xem sinh về Phạm thiên là mục tiêu tối hậu. Đức Phật dạy con đường đến đó là tu bốn Phạm trú (từ, bi, hỷ, xả)."
 posts:
+  - slug: "ja401-405-pham-kukku"
+    title: "Bổn Sanh Ja 401-405: Phẩm Kukku (phần 2)"
   - slug: "mil5-5-10-cau-hoi-ve-trang-thai-khong-no-luc"
     title: "Mil 5.5.10 - Câu Hỏi về Trạng Thái Không Nỗ Lực (Milinda Vấn Đạo, Dhammadesanāyaappossukkapañha)"
   - slug: "mil5-5-6-cau-hoi-ve-chaddanta-va-jotipala"

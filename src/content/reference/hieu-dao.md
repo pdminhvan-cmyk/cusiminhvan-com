@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-hieu-dao-hero-v1.webp"
 group: nen-tang
 summary: "Biết ơn và đền ơn cha mẹ; theo kinh, cách đền ơn cao nhất là giúp cha mẹ có lòng tin, giữ giới, bố thí và trí tuệ."
-posts: []
+posts:
+  - slug: "ja396-400-pham-kukku"
+    title: "Bổn Sanh Ja 396-400: Phẩm Kukku (Kukkuvagga)"
 related: []
 updated: 2026-11-27
 pali: "kataññutā"

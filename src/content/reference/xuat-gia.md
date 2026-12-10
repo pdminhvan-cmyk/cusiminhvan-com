@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-xuat-gia-hero-v1.webp"
 group: tang-doan
 summary: "Rời đời sống gia đình, cạo tóc đắp y, sống không gia đình trong Pháp và Luật để chuyên tâm tu tập giải thoát."
 posts:
+  - slug: "ja406-410-pham-gandhara"
+    title: "Bổn Sanh Ja 406-410: Phẩm Gandhāra (Gandhāravagga)"
+  - slug: "ja401-405-pham-kukku"
+    title: "Bổn Sanh Ja 401-405: Phẩm Kukku (phần 2)"
   - slug: "ja376-380-pham-ga-cheo-do"
     title: "Bổn Sanh Ja 376-380: Phẩm Gã Chèo Đò (Avāriyavagga)"
   - slug: "ja171-180-pham-phap-tot-lanh"

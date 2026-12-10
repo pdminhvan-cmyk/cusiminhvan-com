@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-bo-thi-hero-v1.webp"
 group: dai-thua
 summary: "Cho ra vật chất, sự không sợ hãi hay pháp; ba-la-mật thứ nhất, cho mà không giữ lại."
 posts:
+  - slug: "ja411-416-pham-gandhara"
+    title: "Bổn Sanh Ja 411-416: Phẩm Gandhāra (phần 2)"
+  - slug: "ja401-405-pham-kukku"
+    title: "Bổn Sanh Ja 401-405: Phẩm Kukku (phần 2)"
   - slug: "ja391-395-pham-vua-senaka"
     title: "Bổn Sanh Ja 391-395: Phẩm Vua Senaka (phần 2)"
   - slug: "ja386-390-pham-vua-senaka"

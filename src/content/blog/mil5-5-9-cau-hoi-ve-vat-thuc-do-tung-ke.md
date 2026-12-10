@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Câu Hỏi Giảng về Vật Thực Do Việc Ngâm Nga Các Bài Kệ* (<span class="pali">Gāthābhigīta&shy;bhojana&shy;kathā&shy;pañha</span>). Câu hỏi đối chọi: Phật không nhận vật thực do tụng kệ mà có, nhưng luôn giảng bố thí trước tiên. Nagasena đáp: giảng bố thí là để tâm người nghe mềm lại, như cho trẻ đồ chơi, không phải sự yêu cầu. Ngài phân biệt yêu cầu bằng thân, bằng khẩu, có tội và không tội. Bữa ăn của Kasībhāradvāja bị khước từ vì có được do tranh luận, công kích.
 
-> 🔗 **Liên hệ trên site:** Bài kệ khước từ vật thực và chuyện Bà-la-môn cày ruộng xem [Kinh Kasibhāradvāja (Snp 1.4)](/blog/snp1-4-kinh-kasibharadvaja/); về Tôn giả Sāriputta xem [Kinh Sāriputta (Snp 4.16)](/blog/snp4-16-kinh-sariputta/). Bài trước: [Mil 5.5.8](/blog/mil5-5-8-cau-hoi-ve-loi-noi-la-ba-la-mon-va-la-vua/); bài kế: [Mil 5.5.10 - Trạng Thái Không Nỗ Lực](/blog/mil5-5-10-cau-hoi-ve-trang-thai-khong-no-luc/).
+> 🔗 **Liên hệ trên site:** Bài kệ khước từ vật thực và chuyện Bà-la-môn cày ruộng xem [Kinh Kasibhāradvāja (Snp 1.4)](/blog/snp1-4-kinh-kasibharadvaja/); về Tôn giả Sāriputta xem [Kinh Sāriputta (Snp 4.16)](/blog/snp4-16-kinh-sariputta/). Bài trước: [Mil 5.5.8](/blog/mil5-5-8-cau-hoi-ve-loi-noi-la-ba-la-mon-va-la-vua/); bài kế: [Mil 5.5.10 - Trạng Thái Không Nỗ Lực](/blog/mil5-5-10-cau-hoi-ve-trang-thai-khong-no-luc/). SuttaCentral ghi Ja 403 (Bổn sanh Ẩn sĩ Aṭṭhisena, "các bậc Thánh đứng im lặng; đó là cách cầu xin của các bậc Thánh nhân") có liên hệ với đoạn này: [Bổn Sanh Ja 401-405, Phẩm Kukku (phần 2)](/blog/ja401-405-pham-kukku/).
 
 ## Mục lục Milinda Vấn Đạo trên site
 
