@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Con Trâu Chúa* (<span class="pali">Mahiṁsa&shy;rāja&shy;cariya</span>). Trâu chúa to khỏe nằm nghỉ trong rừng thì bị một con khỉ nhiều lần làm dơ lưng và trán. Dạ-xoa xúi giết khỉ bằng sừng và móng. Trâu từ chối: nổi giận thì đứt giới, thà chết trong sạch còn hơn sống hổ thẹn.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Jataka 278 (Mahiṁsa) có nhắc đến chuyện này. Site chưa có bài Bổn Sanh (Jataka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Jataka 278 (Mahiṁsa) có nhắc đến chuyện này. Ba bài kệ Ja 278 (Bổn sanh Con Trâu) có trên site: [Bổn Sanh Ja 271-280, Phẩm Khu Rừng](/blog/ja271-280-pham-khu-rung/).
 
 ## Mục lục Hạnh Tạng trên site
 

@@ -5,6 +5,8 @@ group: tang-doan
 aliases: ["Chuyển Luân Vương", "cakkavatti", "Chuyển luân Thánh vương"]
 summary: "Vị vua lý tưởng cai trị bằng Chánh pháp, đủ bảy món báu; một trong hai con đường của bậc có đủ ba mươi hai Đại nhân tướng."
 posts:
+  - slug: "ja251-260-pham-tu-duy"
+    title: "Bổn Sanh Ja 251-260: Phẩm Tư Duy (Saṅkappavagga)"
   - slug: "tha-ap-pham-56-pham-yasa"
     title: "Tha-ap phẩm 56 - Phẩm Yasa, phẩm cuối phần Trưởng Lão: lọng vàng của Yasa, trái táo của Gayākassapa, củ sen của Bhaddaji, và hai ký sự Upavāna, Raṭṭhapāla chưa có bản Việt (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-55-pham-bhaddiya"

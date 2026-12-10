@@ -4,6 +4,8 @@ type: thuat-ngu
 group: nen-tang
 summary: "Sự giải thoát nhờ đoạn tận tham ái — đích đến khi mọi tham ái bị diệt sạch, lấy Niết-bàn làm đối tượng; chủ đề trung tâm của MN37."
 posts:
+  - slug: "ja251-260-pham-tu-duy"
+    title: "Bổn Sanh Ja 251-260: Phẩm Tư Duy (Saṅkappavagga)"
   - slug: "ma216-kinh-ai-sanh-ai-sanh-kinh"
     title: "MA216 - Kinh Ái Sanh"
   - slug: "ma131-kinh-hang-ma-hang-ma-kinh"

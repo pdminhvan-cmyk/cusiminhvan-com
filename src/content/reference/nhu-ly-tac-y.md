@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-nhu-ly-tac-y-hero-v1.webp"
 group: tu-tap
 summary: "Chú tâm và suy xét sự việc đúng cách, đúng nguồn gốc của nó; là điều kiện để lậu hoặc, triền cái không khởi và các giác chi phát triển."
 posts:
+  - slug: "ja251-260-pham-tu-duy"
+    title: "Bổn Sanh Ja 251-260: Phẩm Tư Duy (Saṅkappavagga)"
+  - slug: "ja241-250-pham-cho-rung"
+    title: "Bổn Sanh Ja 241-250: Phẩm Chó Rừng (Sigālavagga)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-10"
     title: "Pe 8 (phần 10) - Phối hợp cách truyền đạt: bốn hạng người bóng tối và ánh sáng (Tam Tạng Chỉ Nam)"
   - slug: "pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-1"

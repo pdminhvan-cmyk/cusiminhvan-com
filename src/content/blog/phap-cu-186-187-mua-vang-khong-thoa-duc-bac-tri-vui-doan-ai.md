@@ -59,6 +59,7 @@ Kệ 187 chỉ ra lối thoát. Người đã thấy rõ như vậy thì <span c
 ## Đối chiếu các tạng
 
 - **Pāḷi:** Dhammapada 186-187, phẩm **Phật Đà** (Buddhavagga), duyên khởi <span class="pali">Anabhiratabhikkhuvatthu</span> — "Vị tỳ-kheo không hoan hỷ". Chép theo bản Mahāsaṅgīti trên SuttaCentral.
+- **Bổn Sanh:** SuttaCentral ghi hai bài kệ cuối của Ja 258 (Bổn sanh Vua Chuyển Luân Mandhātu: mưa tiền vàng không thỏa mãn dục, đệ tử bậc Chánh Đẳng Giác vui ở sự cạn kiệt tham ái) song song với Pháp Cú 186-187: [Bổn Sanh Ja 251-260, Phẩm Tư Duy](/blog/ja251-260-pham-tu-duy/).
 - **Hán tạng:** *Pháp Cú kinh* 法句經 (T04 no210). Bản Hán sắp xếp phẩm khác với Pāḷi; chưa tra được câu đối ứng chắc chắn cho cặp kệ này nên để **(đang bổ sung)** thay vì chép nhầm một câu không đúng.
 - **English:** *Dhammapada* 186-187, bản Bhikkhu Sujato: *"Even if it were raining money, you'd not be sated in sensual pleasures… A disciple of the fully awakened Buddha delights in the ending of craving."*
 

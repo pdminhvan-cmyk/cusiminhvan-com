@@ -54,6 +54,7 @@ Câu cuối cho thấy giữ miệng không có nghĩa là im mãi. Khi giảng 
 
 ## Đối chiếu các tạng
 
+- **Bổn Sanh:** SuttaCentral ghi bài kệ thứ ba của Ja 269 (Bổn sanh Nàng Sujātā: nói tử tế, khôn khéo, không cao ngạo, làm sáng tỏ ý nghĩa và Giáo Pháp thì lời ấy ngọt ngào) song song với Pháp Cú 363: [Bổn Sanh Ja 261-270, Phẩm Hoa Sen](/blog/ja261-270-pham-hoa-sen/).
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - phẩm Sa-môn 沙門品, b. 34.3 (T 0572a06-07; SC Verse 598), tương ứng phẩm Tỳ-kheo (Bhikkhuvagga).
 - **English:** *Dhammapada* 363, bản dịch Bhikkhu Sujato: *"When a mendicant of restrained mouth, thoughtful in counsel, not restless, explains the text and its meaning, their words are sweet."*
 

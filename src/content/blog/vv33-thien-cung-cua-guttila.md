@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Thiên Cung của Guttila* (<span class="pali">Guttilavimānavatthu</span>). Thầy đàn cầu: "Này Kosiya (Chúa Trời Sakka), ngài hãy là nơi nương tựa của tôi." Sakka đáp: "Này thầy giáo, ngài sẽ chiến thắng gã học trò." Rồi lần lượt các tiên nữ kể: "Ngài hãy nhìn xem Thiên cung của tôi đây."
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Vv 33 có liên hệ (mention) với Jātaka 243, chuyện tiền thân Guttila, chưa có trên site. Chuyện trước: [Vv 32 - Thiên Cung của Latā](/blog/vv32-thien-cung-cua-lata/). Việc dâng khúc mía ở đây gợi lại [Vv 30](/blog/vv30-thien-cung-cua-nguoi-nu-bo-thi-mia/); việc giữ trai giới gợi lại [Vv 31](/blog/vv31-thien-cung-chiec-ghe-dai/).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Vv 33 có liên hệ (mention) với Jātaka 243, chuyện tiền thân Guttila; hai bài kệ Ja 243 có trên site: [Bổn Sanh Ja 241-250, Phẩm Chó Rừng](/blog/ja241-250-pham-cho-rung/). Chuyện trước: [Vv 32 - Thiên Cung của Latā](/blog/vv32-thien-cung-cua-lata/). Việc dâng khúc mía ở đây gợi lại [Vv 30](/blog/vv30-thien-cung-cua-nguoi-nu-bo-thi-mia/); việc giữ trai giới gợi lại [Vv 31](/blog/vv31-thien-cung-chiec-ghe-dai/).
 
 ## Mục lục Thiên Cung Sự trên site
 

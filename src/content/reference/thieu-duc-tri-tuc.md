@@ -4,6 +4,8 @@ type: thuat-ngu
 group: tu-tap
 summary: "Ít ham muốn và biết đủ — nếp sống giản dị giúp tâm an, giảm khổ."
 posts:
+  - slug: "ja251-260-pham-tu-duy"
+    title: "Bổn Sanh Ja 251-260: Phẩm Tư Duy (Saṅkappavagga)"
   - slug: "ja21-30-pham-son-duong"
     title: "Bổn Sanh Ja 21-30: Phẩm Sơn Dương (Kuruṅgavagga)"
   - slug: "ja1-10-pham-khong-loi-lam"

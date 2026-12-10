@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** Phẩm thứ ba Nhóm Hai gồm Uttara, Bhaddaji, Sobhita, Valliya, Vītasoka, Puṇṇamāsa, Nandaka, Bharata, Bhāradvāja và Kaṇhadinna. Có hai vị soi gương thấy thân rỗng không, và hai vị Nandaka, Bharata rủ nhau đến rống tiếng rống sư tử trước Đức Phật.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** Thag 2.22 (Bhaddaji) tương đương Ja 264 (site chưa có bài). Các vị còn lại SuttaCentral không ghi kinh tương đương.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** Thag 2.22 (Bhaddaji) tương đương Ja 264, Bổn sanh Vua Mahāpanāda: [Bổn Sanh Ja 261-270, Phẩm Hoa Sen](/blog/ja261-270-pham-hoa-sen/). Các vị còn lại SuttaCentral không ghi kinh tương đương.
 
 ## Mục lục Trưởng Lão Tăng Kệ trên site
 
