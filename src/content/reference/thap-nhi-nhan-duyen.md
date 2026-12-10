@@ -9,6 +9,12 @@ image: "/images/posts/tra-cuu-thap-nhi-nhan-duyen-hero-v1.webp"
 group: nen-tang
 summary: "Mười hai chi của duyên khởi, từ vô minh đến già chết, cho thấy khổ sanh lên ra sao và diệt đi ra sao."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-12"
+    title: "Pe 8 (phần 12) - Phối hợp cách truyền đạt: suy tính, xếp đặt, tiềm ẩn và chỗ trụ của thức (Tam Tạng Chỉ Nam)"
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-11"
+    title: "Pe 8 (phần 11) - Phối hợp cách truyền đạt: sự trói buộc ở bông tai ngọc, con và vợ (Tam Tạng Chỉ Nam)"
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-10"
+    title: "Pe 8 (phần 10) - Phối hợp cách truyền đạt: bốn hạng người bóng tối và ánh sáng (Tam Tạng Chỉ Nam)"
   - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-1"
     title: "Pe 6 (phần 1) - Uẩn, giới, xứ, bốn Chân Lý, ba uẩn giới định tuệ và các chi duyên khởi (Tam Tạng Chỉ Nam)"
   - slug: "pe5-phan-tich-cach-truyen-dat-phan-3"

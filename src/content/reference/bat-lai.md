@@ -5,6 +5,8 @@ group: qua-vi
 aliases: ["Bất lai", "A-na-hàm", "anāgāmī", "Bất hoàn", "Bất hoàn"]
 summary: "Bậc Thánh thứ ba trong bốn quả: người đã đoạn năm hạ phần kiết sử, không còn trở lại cõi dục, hóa sinh ở cõi trên và nhập Niết-bàn tại đó. Hán phiên âm A-na-hàm."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-12"
+    title: "Pe 8 (phần 12) - Phối hợp cách truyền đạt: suy tính, xếp đặt, tiềm ẩn và chỗ trụ của thức (Tam Tạng Chỉ Nam)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-6"
     title: "Pe 8 (phần 6) - Phối hợp cách truyền đạt: các giới có mục đích gì, từ không ăn năn đến giải thoát (Tam Tạng Chỉ Nam)"
   - slug: "pe2-su-hinh-thanh-giao-ly-phan-1"

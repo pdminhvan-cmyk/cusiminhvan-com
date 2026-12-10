@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-nhu-ly-tac-y-hero-v1.webp"
 group: tu-tap
 summary: "Chú tâm và suy xét sự việc đúng cách, đúng nguồn gốc của nó; là điều kiện để lậu hoặc, triền cái không khởi và các giác chi phát triển."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-10"
+    title: "Pe 8 (phần 10) - Phối hợp cách truyền đạt: bốn hạng người bóng tối và ánh sáng (Tam Tạng Chỉ Nam)"
   - slug: "pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-1"
     title: "Pe 1 (phần 1) - Hai nhân duyên sanh chánh kiến và khung tìm hiểu kinh (Tam Tạng Chỉ Nam)"
   - slug: "mil7-3-pham-bien-ca"

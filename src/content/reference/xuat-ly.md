@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-xuat-ly-hero-v1.webp"
 group: tu-tap
 summary: "Rời khỏi các dục, xem đời sống như nhà giam mà tìm lối ra; ba-la-mật thứ ba."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-11"
+    title: "Pe 8 (phần 11) - Phối hợp cách truyền đạt: sự trói buộc ở bông tai ngọc, con và vợ (Tam Tạng Chỉ Nam)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-1"
     title: "Pe 8 (phần 1) - Phối hợp cách truyền đạt: lãnh vực của thiền và câu kệ \"bị dính mắc vào các dục\" (Tam Tạng Chỉ Nam)"
   - slug: "pe7-phan-dien-giai-phu"
