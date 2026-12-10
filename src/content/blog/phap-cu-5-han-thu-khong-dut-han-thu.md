@@ -58,6 +58,8 @@ Trong câu chuyện, mối oán đã đi qua bốn cặp thân phận mà không
 
 ## Đối chiếu các tạng
 
+- **Bổn Sanh:** SuttaCentral ghi bài kệ cuối của Ja 371 (Bổn sanh Vua Dīghiti Xứ Kosala) song song với câu này: [Bổn Sanh Ja 371-375, Phẩm Một Nửa](/blog/ja371-375-pham-mot-nua/).
+
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 9 **Song Yếu** <span class="han">雙要品</span>, câu <span class="han">慍於怨者，未甞無怨；不慍自除，是道可宗</span> (T 0562a20, SuttaCentral xếp là Verse 151). Bản Hán rút gọn cụm Dhp 3–5 nên một câu Hán đối ứng với nhiều kệ Pāḷi.
 - **English:** *Dhammapada* 5, bản dịch Bhikkhu Sujato: "For never is hatred laid to rest by hate, it's laid to rest by love: this is an ancient teaching." ([nguồn](https://suttacentral.net/dhp5/en/sujato))
 

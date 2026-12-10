@@ -5,6 +5,8 @@ group: tu-tap
 aliases: ["tàm quý", "hiri", "ottappa", "hiri-ottappa", "tàm và quý"]
 summary: "Hai pháp thiện làm nền giới hạnh: tàm là tự hổ thẹn với điều ác, quý là ghê sợ quả báo của điều ác."
 posts:
+  - slug: "ja361-365-pham-mau-da-va-dang-voc"
+    title: "Bổn Sanh Ja 361-365: Phẩm Màu Da và Dáng Vóc (phần 1)"
   - slug: "ja1-10-pham-khong-loi-lam"
     title: "Bổn Sanh Ja 1-10: Phẩm Không Lỗi Lầm (Apaṇṇakavagga)"
   - slug: "tha-ap-pham-3-pham-subhuti"

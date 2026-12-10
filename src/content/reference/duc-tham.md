@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-duc-tham-hero-v1.webp"
 group: phien-nao
 summary: "Kiết sử thứ tư trong năm hạ phần kiết sử: lòng tham đắm các dục của năm giác quan; Nhất lai làm mỏng, Bất lai đoạn tận."
 posts:
+  - slug: "ja366-370-pham-mau-da-va-dang-voc"
+    title: "Bổn Sanh Ja 366-370: Phẩm Màu Da và Dáng Vóc (phần 2)"
   - slug: "ja81-90-pham-chung-toi-da-uong"
     title: "Bổn Sanh Ja 81-90: Phẩm Chúng Tôi Đã Uống (Apāyimhavagga)"
   - slug: "ja11-20-pham-gioi"

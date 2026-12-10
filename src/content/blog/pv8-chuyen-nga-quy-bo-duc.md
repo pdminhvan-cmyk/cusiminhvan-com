@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Bò Đực* (<span class="pali">Goṇapetavatthu</span>). Người cha trách con "lảm nhảm với con bò già có mạng sống đã lìa", người con hỏi lại: khóc ở đống đất "chẳng phải chính cha mới là kẻ mất trí hay sao?" Người cha tỉnh ngộ: "mũi tên sầu muộn cắm ở tim của ta đã được nhổ lên".
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi các chuyện Bổn Sanh liên quan (Ja 352 Sujāta và Ja 372, 410, 449, 454), chưa có trên site. Cùng chủ đề sầu muộn vì người thân mất xem [Pháp Cú 213](/blog/phap-cu-213-ai-luyen-sinh-sau-uu-ba-visakha-khoc-chau/) và [Pv 4](/blog/pv4-chuyen-nga-quy-hinh-nom-bang-bot/). Các bài kệ Ja 352 (Bổn sanh Thanh Niên Sujāta) nay có trên site: [Bổn Sanh Ja 351-355, Phẩm Bông Tai Ngọc Ma-ni](/blog/ja351-355-pham-bong-tai-ngoc-ma-ni/).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi các chuyện Bổn Sanh liên quan (Ja 352 Sujāta và Ja 372, 410, 449, 454), chưa có trên site. Cùng chủ đề sầu muộn vì người thân mất xem [Pháp Cú 213](/blog/phap-cu-213-ai-luyen-sinh-sau-uu-ba-visakha-khoc-chau/) và [Pv 4](/blog/pv4-chuyen-nga-quy-hinh-nom-bang-bot/). Các bài kệ Ja 352 (Bổn sanh Thanh Niên Sujāta) nay có trên site: [Bổn Sanh Ja 351-355, Phẩm Bông Tai Ngọc Ma-ni](/blog/ja351-355-pham-bong-tai-ngoc-ma-ni/). Ja 372 (Bổn sanh Nai Con) nay cũng có trên site: [Bổn Sanh Ja 371-375, Phẩm Một Nửa](/blog/ja371-375-pham-mot-nua/).
 
 ## Mục lục Ngạ Quỷ Sự trên site
 

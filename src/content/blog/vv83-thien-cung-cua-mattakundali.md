@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Thiên Cung của Maṭṭakuṇḍalī* (<span class="pali">Maṭṭhakuṇḍalī&shy;vimāna&shy;vatthu</span>). Thiên tử nói với người cha: "Chính tôi đây, với ý vui mừng, với tâm tịnh tín, đã thực hiện việc chắp tay đến đức Như Lai."
 
-> 📖 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Vv 83 trùng trọn văn với [Pv 17 - Chuyện Ngạ Quỷ Maṭṭakuṇḍalī](/blog/pv17-chuyen-nga-quy-mattakundali/), và một số chuyện Bổn Sanh nhắc đến (Ja 352, 372, 410, 449, 454, 499). Tích Maṭṭhakuṇḍalī là chuyện duyên khởi của [Pháp Cú 2](/blog/phap-cu-2-tam-dan-dau-cac-phap-nghiep-thien/). Chuyện trước: [Vv 82 - Thiên Cung Nhiều Màu Sắc](/blog/vv82-thien-cung-nhieu-mau-sac/). Chuyện kế tiếp: [Vv 84 - Thiên Cung của Serissaka](/blog/vv84-thien-cung-cua-serissaka/). Các bài kệ Ja 352 (Bổn sanh Thanh Niên Sujāta) có trên site: [Bổn Sanh Ja 351-355, Phẩm Bông Tai Ngọc Ma-ni](/blog/ja351-355-pham-bong-tai-ngoc-ma-ni/).
+> 📖 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Vv 83 trùng trọn văn với [Pv 17 - Chuyện Ngạ Quỷ Maṭṭakuṇḍalī](/blog/pv17-chuyen-nga-quy-mattakundali/), và một số chuyện Bổn Sanh nhắc đến (Ja 352, 372, 410, 449, 454, 499). Tích Maṭṭhakuṇḍalī là chuyện duyên khởi của [Pháp Cú 2](/blog/phap-cu-2-tam-dan-dau-cac-phap-nghiep-thien/). Chuyện trước: [Vv 82 - Thiên Cung Nhiều Màu Sắc](/blog/vv82-thien-cung-nhieu-mau-sac/). Chuyện kế tiếp: [Vv 84 - Thiên Cung của Serissaka](/blog/vv84-thien-cung-cua-serissaka/). Các bài kệ Ja 352 (Bổn sanh Thanh Niên Sujāta) có trên site: [Bổn Sanh Ja 351-355, Phẩm Bông Tai Ngọc Ma-ni](/blog/ja351-355-pham-bong-tai-ngoc-ma-ni/). Ja 372 (Bổn sanh Nai Con) có trên site: [Bổn Sanh Ja 371-375, Phẩm Một Nửa](/blog/ja371-375-pham-mot-nua/).
 
 ## Mục lục Thiên Cung Sự trên site
 

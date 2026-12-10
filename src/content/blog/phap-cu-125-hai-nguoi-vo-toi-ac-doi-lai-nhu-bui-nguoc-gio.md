@@ -58,6 +58,8 @@ Tích truyện cho hình ảnh ấy một thân xác. Koka mong đẩy cái kh�
 
 ## Đối chiếu các tạng
 
+- **Bổn Sanh:** SuttaCentral ghi bài kệ cuối của Ja 367 (Bổn sanh Con chim Sáo, "tựa như bụi bặm li ti được tung ra ngược chiều gió") song song với câu này: [Bổn Sanh Ja 366-370, Phẩm Màu Da và Dáng Vóc (phần 2)](/blog/ja366-370-pham-mau-da-va-dang-voc/).
+
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 17 **Ác Hạnh** <span class="han">惡行品</span>, câu <span class="han">加惡誣罔人，清白猶不污；愚殃反自及，如塵逆風坌</span> (T 0565a17, SuttaCentral xếp là Verse 298). Ý khớp với kệ Pāḷi: hại người trong sạch thì ác dội về kẻ ngu như bụi ngược gió.
 - **English:** *Dhammapada* 125, bản dịch Bhikkhu Sujato: *"Whoever wrongs a man who has done no wrong, a pure man who has not a blemish, the evil backfires on the fool, like fine dust thrown upwind."*
 - **Kinh Tập trên site:** bài kệ này có trong kệ 668 (số SuttaCentral; kệ 665 bản TTPV) của [Snp 3.10 - Kinh Kokālika](/blog/snp3-10-kinh-kokalika/) (theo /api/parallels của SuttaCentral).

@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Hổ Thẹn* (<span class="pali">Hirisutta</span>) chỉ có năm kệ, bàn về tình bạn. Kẻ không phải bạn là kẻ "nói mà không làm"; bạn thật là người "không bị chia cắt bởi những kẻ khác." Kệ cuối trùng ý với Pháp Cú 205 về hương vị ẩn cư.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** Ja 363 (Jātaka) · [Dhp 205 - Pháp Cú 205](/blog/phap-cu-205-da-nem-vi-doc-cu-nem-duoc-vi-phap-hy/) · Udānavarga 28 · T 212, T 213 (Xuất Diệu Kinh, Pháp Tập Yếu Tụng Kinh). Các bản Jātaka, Udānavarga và Hán chưa có bài trên site.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** Ja 363 (Jātaka) · [Dhp 205 - Pháp Cú 205](/blog/phap-cu-205-da-nem-vi-doc-cu-nem-duoc-vi-phap-hy/) · Udānavarga 28 · T 212, T 213 (Xuất Diệu Kinh, Pháp Tập Yếu Tụng Kinh). Các bản Jātaka, Udānavarga và Hán chưa có bài trên site. Các bài kệ Ja 363 (Bổn sanh Sự Liêm Sỉ) và kệ cuối Ja 361 (về người bạn thật) nay có trên site: [Bổn Sanh Ja 361-365, Phẩm Màu Da và Dáng Vóc](/blog/ja361-365-pham-mau-da-va-dang-voc/).
 
 ## Mục lục Kinh Tập trên site
 

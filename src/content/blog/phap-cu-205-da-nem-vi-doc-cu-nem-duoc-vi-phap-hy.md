@@ -55,6 +55,8 @@ Lời Ngài khen cũng là một tiêu chuẩn: tôn kính thật không đo b�
 
 ## Đối chiếu các tạng
 
+- **Bổn Sanh:** SuttaCentral ghi bài kệ cuối của Ja 363 (Bổn sanh Sự Liêm Sỉ, "uống hương vị của sự ẩn cư và hương vị của sự an tịnh") song song với câu này: [Bổn Sanh Ja 361-365, Phẩm Màu Da và Dáng Vóc](/blog/ja361-365-pham-mau-da-va-dang-voc/).
+
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) — đối chiếu Hán: (đang bổ sung). Phẩm An Ninh 安寧品 (tương ứng phẩm An Lạc) không có câu khớp rõ với Dhp 205.
 - **English:** *Dhammapada* 205, bản dịch Bhikkhu Sujato: *"Having drunk the nectar of seclusion and the nectar of peace—free of stress, free of evil, drink the joyous nectar of truth."*
 

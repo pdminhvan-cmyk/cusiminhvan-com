@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-san-hero-v1.webp"
 group: phien-nao
 summary: "Kiết sử thứ năm trong năm hạ phần kiết sử: lòng sân hận, ác ý đối với chúng sanh; Nhất lai làm mỏng, Bất lai đoạn tận."
 posts:
+  - slug: "ja371-375-pham-mot-nua"
+    title: "Bổn Sanh Ja 371-375: Phẩm Một Nửa (Aḍḍhavagga)"
+  - slug: "ja356-360-pham-bong-tai-ngoc-ma-ni"
+    title: "Bổn Sanh Ja 356-360: Phẩm Bông Tai Ngọc Ma-ni (phần 2)"
   - slug: "ja341-350-pham-tieu-kunala"
     title: "Bổn Sanh Ja 341-350: Phẩm Tiểu Kuṇāla (Cūḷakuṇālavagga)"
   - slug: "ja191-200-pham-quan-te-tu-ruhaka"

@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Kokālika* (<span class="pali">Kokālikasutta</span>). Tỳ khưu Kokālika ba lần chê bai Tôn giả Sāriputta và Tôn giả Moggallāna dù đức Phật ngăn: "Sāriputta và Moggallāna là hiền thiện." Vị ấy bệnh và chết, "đã sanh vào địa ngục Paduma". Phần kệ dạy về lưỡi rìu của lời nói và các cảnh khổ địa ngục.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels (số kệ theo SuttaCentral, lệch vài số so với bản TTPV) ghi phần văn xuôi và kệ đầu tương đương SN 6.9, SN 6.10, AN 10.89, SA 1278, SA2 276, EA 21.5; kệ 667 tương đương [Pháp Cú 306](/blog/phap-cu-306-noi-lao-doa-dia-nguc/), Ud 4.8, Iti 48; kệ 668 tương đương [Pháp Cú 125](/blog/phap-cu-125-hai-nguoi-vo-toi-ac-doi-lai-nhu-bui-nguoc-gio/), SN 1.22, SN 7.4.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels (số kệ theo SuttaCentral, lệch vài số so với bản TTPV) ghi phần văn xuôi và kệ đầu tương đương SN 6.9, SN 6.10, AN 10.89, SA 1278, SA2 276, EA 21.5; kệ 667 tương đương [Pháp Cú 306](/blog/phap-cu-306-noi-lao-doa-dia-nguc/), Ud 4.8, Iti 48; kệ 668 tương đương [Pháp Cú 125](/blog/phap-cu-125-hai-nguoi-vo-toi-ac-doi-lai-nhu-bui-nguoc-gio/), SN 1.22, SN 7.4. Kệ "bụi tung ngược gió" của Ja 367 (Bổn sanh Con chim Sáo) có trên site: [Bổn Sanh Ja 366-370, Phẩm Màu Da và Dáng Vóc (phần 2)](/blog/ja366-370-pham-mau-da-va-dang-voc/).
 
 ## Mục lục Kinh Tập trên site
 

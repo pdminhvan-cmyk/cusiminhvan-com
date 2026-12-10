@@ -61,6 +61,8 @@ Câu chuyện Tissa là phép thử sống động. Ông bị khiển trách —
 
 ## Đối chiếu các tạng
 
+- **Bổn Sanh:** SuttaCentral ghi hai bài kệ "nó đã sỉ vả tôi, nó đã đánh đập tôi" của Ja 371 (Bổn sanh Vua Dīghiti Xứ Kosala) song song với hai câu này: [Bổn Sanh Ja 371-375, Phẩm Một Nửa](/blog/ja371-375-pham-mot-nua/).
+
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 9 **Song Yếu** <span class="han">雙要品</span>, câu <span class="han">慍於怨者，未甞無怨；不慍自除，是道可宗</span> (T 0562a20, SuttaCentral xếp là Verse 151). Bản Hán rút gọn, dùng một câu để gói cả cụm Dhp 3–4–5 về oán thù, nên một câu Hán đối ứng với nhiều kệ Pāḷi.
 - **English:** *Dhammapada* 3–4, bản dịch Bhikkhu Sujato: *"'They abused me, they hit me! They beat me, they robbed me!' For those who bear such a grudge, hatred is never laid to rest"* (Dhp 3); *"…For those who bear no such grudge, hatred is laid to rest"* (Dhp 4).
 

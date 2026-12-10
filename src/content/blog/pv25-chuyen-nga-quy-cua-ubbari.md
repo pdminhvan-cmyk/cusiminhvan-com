@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ của Ubbarī* (<span class="pali">Ubbaripetavatthu</span>). Hoàng hậu Ubbarī khóc bên giàn thiêu: "Ôi Brahmadatta!" Vị ẩn sĩ hỏi: "Tám mươi sáu ngàn người có tên là Brahmadatta đã được thiêu đốt ở đài hỏa táng này, nàng sầu muộn cho ai trong số những người ấy?" Nàng tỉnh ngộ, xuất gia, tu tâm từ và "đã đi đến thế giới Phạm Thiên."
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Pv 25 có liên hệ (nhắc đến) với các chuyện Bổn Sanh Ja 352, 372, 410, 449, 454, chưa có trên site. Cùng khuôn rút mũi tên sầu muộn: [Pv 17](/blog/pv17-chuyen-nga-quy-mattakundali/) và [Pv 18](/blog/pv18-chuyen-nga-quy-cua-kanha/); về sầu muộn do thương yêu xem [Pháp Cú 212](/blog/phap-cu-212-do-ai-sinh-sau-uu-do-ai-sinh-so-hai/). Các bài kệ Ja 352 (Bổn sanh Thanh Niên Sujāta) nay có trên site: [Bổn Sanh Ja 351-355, Phẩm Bông Tai Ngọc Ma-ni](/blog/ja351-355-pham-bong-tai-ngoc-ma-ni/).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Pv 25 có liên hệ (nhắc đến) với các chuyện Bổn Sanh Ja 352, 372, 410, 449, 454, chưa có trên site. Cùng khuôn rút mũi tên sầu muộn: [Pv 17](/blog/pv17-chuyen-nga-quy-mattakundali/) và [Pv 18](/blog/pv18-chuyen-nga-quy-cua-kanha/); về sầu muộn do thương yêu xem [Pháp Cú 212](/blog/phap-cu-212-do-ai-sinh-sau-uu-do-ai-sinh-so-hai/). Các bài kệ Ja 352 (Bổn sanh Thanh Niên Sujāta) nay có trên site: [Bổn Sanh Ja 351-355, Phẩm Bông Tai Ngọc Ma-ni](/blog/ja351-355-pham-bong-tai-ngoc-ma-ni/). Ja 372 (Bổn sanh Nai Con) nay có trên site: [Bổn Sanh Ja 371-375, Phẩm Một Nửa](/blog/ja371-375-pham-mot-nua/).
 
 ## Mục lục Ngạ Quỷ Sự trên site
 

@@ -50,6 +50,8 @@ Câu chuyện là phép thử rõ ràng. Nhóm du sĩ đứng giữa đường b
 
 ## Đối chiếu các tạng
 
+- **Bổn Sanh:** SuttaCentral ghi bài kệ thứ năm của Ja 374 (Bổn sanh Tiểu Xạ Thủ, "lỗi của những người khác thì dễ nhìn thấy") song song với câu này: [Bổn Sanh Ja 371-375, Phẩm Một Nửa](/blog/ja371-375-pham-mot-nua/).
+
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210) - đối chiếu Hán: (đang bổ sung). Phẩm Trần Cấu 塵垢品 không có câu khớp rõ với Dhp 252; chưa xác định nên không suy đoán.
 - **English:** *Dhammapada* 252, bản dịch Bhikkhu Sujato: *"It’s easy to see the faults of others, hard to see one’s own. For the faults of others are tossed high like hay, while one’s own are hidden, as a cheat hides a bad hand."*
 

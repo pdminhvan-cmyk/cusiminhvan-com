@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tri-gioi-hero-v1.webp"
 group: dai-thua
 summary: "Giữ giới trọn vẹn như giữ mạng sống; ba-la-mật thứ hai."
 posts:
+  - slug: "ja361-365-pham-mau-da-va-dang-voc"
+    title: "Bổn Sanh Ja 361-365: Phẩm Màu Da và Dáng Vóc (phần 1)"
   - slug: "ja321-330-pham-ke-pha-hoai-coc-lieu"
     title: "Bổn Sanh Ja 321-330: Phẩm Kẻ Phá Hoại Cốc Liêu (Kuṭidūsakavagga)"
   - slug: "ja281-290-pham-chinh-giua"

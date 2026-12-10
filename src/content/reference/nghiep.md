@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-nghiep-hero-v2.webp"
 group: nghiep-coi
 summary: "Hành động có chủ ý qua thân, khẩu, ý và quả báo của nó; chúng sanh là chủ nhân và thừa tự của nghiệp."
 posts:
+  - slug: "ja366-370-pham-mau-da-va-dang-voc"
+    title: "Bổn Sanh Ja 366-370: Phẩm Màu Da và Dáng Vóc (phần 2)"
+  - slug: "ja356-360-pham-bong-tai-ngoc-ma-ni"
+    title: "Bổn Sanh Ja 356-360: Phẩm Bông Tai Ngọc Ma-ni (phần 2)"
   - slug: "ja351-355-pham-bong-tai-ngoc-ma-ni"
     title: "Bổn Sanh Ja 351-355: Phẩm Bông Tai Ngọc Ma-ni (Maṇikuṇḍalavagga)"
   - slug: "ja311-320-pham-cay-pucimanda"

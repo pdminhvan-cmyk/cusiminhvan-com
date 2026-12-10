@@ -622,6 +622,8 @@ Trí kiến thanh tịnh, sáng suốt vô cùng, tinh cần tu đạo phẩm, N
 
 ## Đối chiếu các tạng
 
+- **Bổn Sanh:** Ja 371 (Bổn sanh Vua Dīghiti Xứ Kosala), với ba bài kệ về hận thù, nay có trên site: [Bổn Sanh Ja 371-375, Phẩm Một Nửa](/blog/ja371-375-pham-mot-nua/).
+
 SuttaCentral liệt kê cho MA72: **MN128** (tương đương đầy đủ), bản Sanskrit **SHT**, và nhiều bản **tương tự từng phần** (EA 24.8, Jātaka 371 và 428, các bản Hán khác, SF13, T212…); riêng bài kệ có các bản trùng như Pháp Cú Pāḷi 328–329, Sutta Nipāta 45–46, Udānavarga… Truyện vua Dīghīti/Dīghāvu (Trường Thọ/Trường Sanh) còn được kể trong Luật tạng Pāḷi, *Mahāvagga* X (**thứ cấp, chưa đối chiếu bản gốc**). Bài này đã đối chiếu với **MN128** (bản Pāḷi + bản Việt HT. Thích Minh Châu); các bản còn lại **chưa đối chiếu**.
 
 | Điểm | MA72 <span class="han">長壽王本起經</span> <span class="hanviet-inline">(Trường Thọ Vương bản khởi kinh)</span> (Hán) | MN128 Upakkilesa (Pāḷi) |
