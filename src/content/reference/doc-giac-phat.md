@@ -5,6 +5,14 @@ group: qua-vi
 aliases: ["Paccekabuddha", "Bích Chi Phật", "Duyên Giác"]
 summary: "Bậc tự mình giác ngộ Bốn Thánh đế, không nhờ thầy và vào thời không có giáo pháp của một vị Chánh Đẳng Giác; nhưng không lập giáo đoàn, không chuyển pháp luân rộng rãi."
 posts:
+  - slug: "tha-ap-pham-44-pham-ekavihari"
+    title: "Tha-ap phẩm 44 - Phẩm Ekavihārī: sống một mình trong rừng thời đức Phật Kassapa, tù và ở cội Bồ Đề, ngợi ca trí tuệ, trái harītaka chữa bệnh (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-43-pham-sakimsammajjaka"
+    title: "Tha-ap phẩm 43 - Phẩm Sakiṁsammajjaka: quét cội Bồ Đề một lần, tấm vải duy nhất, ẩn sĩ không bay qua được đức Phật, lúa mới dâng Hội Chúng (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-42-pham-bhaddali"
+    title: "Tha-ap phẩm 42 - Phẩm Bhaddāli: mái che hoa sālā bảy ngày, người bán thịt dâng bát, ngọn đèn bên giàn hỏa, gói cơm và chiếc ghế dài (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-41-pham-metteyya"
+    title: "Tha-ap phẩm 41 - Phẩm Metteyya: tiền thân các học trò của Bà-la-môn Bāvarī, những người hỏi đạo trong Phẩm Đi Đến Bờ Kia (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-39-pham-avantaphala"
     title: "Tha-ap phẩm 39 - Phẩm Avaṇṭaphala: dâng trái cây, Tôn giả Soṇa Koṭivīsa, và Pubbakammapilotika, đức Phật kể những nghiệp cũ còn chín muồi (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-37-pham-mandaravapupphiya"

@@ -4,6 +4,10 @@ type: thuat-ngu
 group: tang-doan
 summary: "Đoàn thể đệ tử xuất gia của Đức Phật, ngôi thứ ba trong Tam bảo; bản chất là thanh tịnh và hòa hợp."
 posts:
+  - slug: "tha-ap-pham-43-pham-sakimsammajjaka"
+    title: "Tha-ap phẩm 43 - Phẩm Sakiṁsammajjaka: quét cội Bồ Đề một lần, tấm vải duy nhất, ẩn sĩ không bay qua được đức Phật, lúa mới dâng Hội Chúng (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-42-pham-bhaddali"
+    title: "Tha-ap phẩm 42 - Phẩm Bhaddāli: mái che hoa sālā bảy ngày, người bán thịt dâng bát, ngọn đèn bên giàn hỏa, gói cơm và chiếc ghế dài (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-31-pham-padumakesara"
     title: "Tha-ap phẩm 31 - Phẩm Padumakesara: con voi rải nhụy sen, nghe Pháp dưới cội Bồ Đề đức Phật Vipassī, lời khuyên tịnh tín nơi Hội Chúng, dâng tu viện (Thánh Nhân Ký Sự)"
   - slug: "tha-ap8-ky-su-ve-truong-lao-upali"

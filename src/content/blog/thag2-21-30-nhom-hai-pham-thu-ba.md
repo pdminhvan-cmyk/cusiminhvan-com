@@ -204,6 +204,10 @@ Hai câu kệ về tấm gương (thật và Pháp) cho thấy cùng một sự 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 44 - Phẩm Ekavihārī (Tha-ap 433-442)](/blog/tha-ap-pham-44-pham-ekavihari/): trong phẩm Ekavihārī có ký sự Ñāṇatthavika (Tha-ap 436): vị ẩn sĩ đặt bình nước, khoác da dê một bên vai, ngợi ca trí tuệ đức Phật một trăm ngàn kiếp trước; DPPN ghi Tôn giả Sobhita của Thag 2.23 "evidently identical" với vị Ñāṇatthavika này (Ap.ii.421f). Ký sự Sobhita ở Tha-ap 133 là một vị khác (tiền thân Rakkhita).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Năm triền cái](/tra-cuu/nam-trien-cai/) · [Ma Vương](/tra-cuu/ma-vuong/) · [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/)
