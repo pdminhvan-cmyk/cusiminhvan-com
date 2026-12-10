@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** Tôn giả Raṭṭhapāla mở đầu bằng thân người được trang điểm chỉ đủ làm kẻ ngu mê muội, ví mình như con nai ăn mồi mà không mắc lưới. Ngài tả kẻ giàu không biết đủ, ông vua muốn cả bờ bên kia đại dương, người chết không mang theo được gì, rồi tâu với vua vì sao Ngài xuất gia.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** Theo SuttaCentral, Thag 16.4 tương đương với [Trung Bộ 82 - Kinh Raṭṭhapāla](/blog/mn82-kinh-ratthapala-ratthapala/) (phần kệ nói với vua Koravya), với Pháp Cú 146-156 (câu một gần [Pháp Cú 147](/blog/phap-cu-147-than-trang-diem-la-khoi-ung-nhot-benh-tat/)), và một số câu với [Kinh Tập 1.3 - Kinh Sừng Tê Giác](/blog/snp1-3-kinh-sung-te-giac/). Thag 20.1, Jātaka 467, 524, các bản Hán và Udānavarga chưa có trên site.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** Theo SuttaCentral, Thag 16.4 tương đương với [Trung Bộ 82 - Kinh Raṭṭhapāla](/blog/mn82-kinh-ratthapala-ratthapala/) (phần kệ nói với vua Koravya), với Pháp Cú 146-156 (câu một gần [Pháp Cú 147](/blog/phap-cu-147-than-trang-diem-la-khoi-ung-nhot-benh-tat/)), và một số câu với [Kinh Tập 1.3 - Kinh Sừng Tê Giác](/blog/snp1-3-kinh-sung-te-giac/). Thag 20.1, Jātaka 524, các bản Hán và Udānavarga chưa có trên site. Ja 467 (Bổn sanh Các Dục) nay có trên site: [Bổn Sanh Ja 464-468, Nhóm Mười Hai Kệ Ngôn](/blog/ja464-468-nhom-muoi-hai-ke-ngon/).
 
 ## Mục lục Trưởng Lão Tăng Kệ trên site
 

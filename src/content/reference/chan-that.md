@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-chan-that-hero-v1.webp"
 group: tu-tap
 summary: "Nói và giữ đúng sự thật, không đổi lời; ba-la-mật thứ bảy."
 posts:
+  - slug: "ja460-463-nhom-muoi-mot-ke-ngon"
+    title: "Bổn Sanh Ja 460-463: Nhóm Mười Một Kệ Ngôn (phần 2)"
   - slug: "ja311-320-pham-cay-pucimanda"
     title: "Bổn Sanh Ja 311-320: Phẩm Cây Pucimanda (Pucimandavagga)"
   - slug: "mil5-1-5-vua-sivi-bo-thi-mat"

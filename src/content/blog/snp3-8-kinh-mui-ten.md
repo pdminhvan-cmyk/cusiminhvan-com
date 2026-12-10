@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Mũi Tên* (<span class="pali">Sallasutta</span>). Hai mươi bài kệ về cái chết và nỗi sầu. Mạng sống "ngắn ngủi, và nó bị gắn liền với khổ đau"; khóc than không giúp gì cho người đã mất. Người tầm cầu an lạc "nên nhổ lên mũi tên của mình".
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels (số kệ theo SuttaCentral, lệch vài số so với bản TTPV) ghi kệ 582 tương đương Ja 461, Ja 538, Uv 1, G-Dhp, T 210, T 212, T 213; kệ 584, 589, 591, 597 gặp trong Ja 461. Liên hệ trên site: [Snp 3.7 - Kinh Sela](/blog/snp3-7-kinh-sela/), [Pháp Cú 47 - dục lạc bị thần chết cuốn đi](/blog/phap-cu-47-hai-hoa-duc-lac-bi-than-chet-cuon-nhu-lu/).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels (số kệ theo SuttaCentral, lệch vài số so với bản TTPV) ghi kệ 582 tương đương Ja 461, Ja 538, Uv 1, G-Dhp, T 210, T 212, T 213; kệ 584, 589, 591, 597 gặp trong Ja 461. Liên hệ trên site: [Snp 3.7 - Kinh Sela](/blog/snp3-7-kinh-sela/), [Pháp Cú 47 - dục lạc bị thần chết cuốn đi](/blog/phap-cu-47-hai-hoa-duc-lac-bi-than-chet-cuon-nhu-lu/). Ja 461 (Bổn sanh Đại Vương Dasaratha) nay có trên site: [Bổn Sanh Ja 460-463, Nhóm Mười Một Kệ Ngôn (phần 2)](/blog/ja460-463-nhom-muoi-mot-ke-ngon/).
 
 ## Mục lục Kinh Tập trên site
 

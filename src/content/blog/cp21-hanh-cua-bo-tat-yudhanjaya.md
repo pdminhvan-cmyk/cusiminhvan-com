@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Yudhañjaya* (<span class="pali">Yudhañjaya&shy;cariya</span>). Thấy giọt sương mai tan dưới nắng, hoàng tử Yudhañjaya động tâm về sự vô thường, xin cha mẹ cho xuất gia. Vua, hoàng hậu, dân kinh thành và dân các xứ khóc xin Ngài ở lại trị nước, nhưng Ngài rời bỏ tất cả vì quả vị giác ngộ.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 460. Site chưa có bài Bổn Sanh (Jātaka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 460. Bài kệ Ja 460 (Bổn sanh Thái Tử Yudhañjaya) nay có trên site: [Bổn Sanh Ja 460-463, Nhóm Mười Một Kệ Ngôn (phần 2)](/blog/ja460-463-nhom-muoi-mot-ke-ngon/).
 
 ## Mục lục Hạnh Tạng trên site
 

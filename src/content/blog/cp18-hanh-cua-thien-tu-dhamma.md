@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Thiên Tử Dhamma* (<span class="pali">Dhamma&shy;deva&shy;putta&shy;cariya</span>). Đại Dạ-xoa Dhamma đi khắp làng mạc khuyến khích mười thiện nghiệp đạo; một Dạ-xoa ác bỏn xẻn đi giảng mười ác. Hai đoàn xe gặp nhau trên một lối hẹp. Dhamma đủ sức đốt kẻ kia thành tro nhưng làm nguội tâm, nhường đường, và đất nứt ra nuốt Dạ-xoa ác.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jataka 457 (Dhamma). Site chưa có bài Bổn Sanh (Jataka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jataka 457 (Dhamma). Bài kệ Ja 457 (Bổn sanh Thiên Tử Dhamma) nay có trên site: [Bổn Sanh Ja 455-459, Nhóm Mười Một Kệ Ngôn](/blog/ja455-459-nhom-muoi-mot-ke-ngon/).
 
 ## Mục lục Hạnh Tạng trên site
 

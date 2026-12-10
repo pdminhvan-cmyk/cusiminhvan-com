@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Vị Nuôi Dưỡng Mẹ* (<span class="pali">Mātu&shy;posaka&shy;cariya</span>). Bồ-tát là con voi chúa nuôi mẹ trong rừng. Người đi rừng báo vua, vua sai người thuần voi đến bắt. Voi đang nhổ rễ sen nuôi mẹ, để yên cho nắm vòi dắt đi. Dù sức bằng ngàn voi, Ngài không nổi giận, vì sợ đứt giới.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 455 (Mātiposaka). Site chưa có bài Bổn Sanh (Jātaka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 455 (Mātiposaka). Bài kệ Ja 455 (Bổn sanh Người Phụng Dưỡng Mẹ) nay có trên site: [Bổn Sanh Ja 455-459, Nhóm Mười Một Kệ Ngôn](/blog/ja455-459-nhom-muoi-mot-ke-ngon/).
 
 ## Mục lục Hạnh Tạng trên site
 

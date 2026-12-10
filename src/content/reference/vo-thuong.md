@@ -9,6 +9,12 @@ image: "/images/posts/tra-cuu-vo-thuong-hero-v2.webp"
 group: nen-tang
 summary: "Mọi pháp hữu vi đều sinh rồi diệt, không đứng yên. Đặc tướng thứ nhất trong ba tướng: vô thường, khổ, vô ngã."
 posts:
+  - slug: "ja464-468-nhom-muoi-hai-ke-ngon"
+    title: "Bổn Sanh Ja 464-468: Nhóm Mười Hai Kệ Ngôn"
+  - slug: "ja460-463-nhom-muoi-mot-ke-ngon"
+    title: "Bổn Sanh Ja 460-463: Nhóm Mười Một Kệ Ngôn (phần 2)"
+  - slug: "ja455-459-nhom-muoi-mot-ke-ngon"
+    title: "Bổn Sanh Ja 455-459: Nhóm Mười Một Kệ Ngôn"
   - slug: "ja451-454-nhom-muoi-ke-ngon"
     title: "Bổn Sanh Ja 451-454: Nhóm Mười Kệ Ngôn (phần 4)"
   - slug: "ja447-450-nhom-muoi-ke-ngon"

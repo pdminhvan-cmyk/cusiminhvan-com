@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Bằng Nhau của Thiện và Bất Thiện* (<span class="pali">Kusalā&shy;kusala&shy;sama&shy;visama&shy;pañha</span>). Câu hỏi về Devadatta và Bồ Tát: Devadatta thuần đen, sao nhiều kiếp lại trội hơn Bồ Tát về dòng dõi, danh vọng? Nāgasena đáp: thiện và ác không có quả ngang nhau; Devadatta có quyền thì cũng làm phước nên được thành tựu, còn tội chống Bồ Tát thì chín ngay trong từng kiếp.
 
-> 🔗 **Liên hệ trên site:** Hai Dạ-xoa Dhamma và Adhamma xem [Cp 18 - Hạnh của Thiên Tử Dhamma](/blog/cp18-hanh-cua-thien-tu-dhamma/); nai chúa Ruru xem [Cp 16](/blog/cp16-hanh-cua-con-nai-chua-ruru/); Devadatta bị nung nấu xem [Pháp Cú 17](/blog/phap-cu-17-ke-lam-ac-bi-nung-nau-hai-doi/); ví dụ con rùa mù xem [MN 129](/blog/mn129-kinh-hien-ngu-balapandita/). Bài trước: [Mil 5.4.6](/blog/mil5-4-6-cau-hoi-ve-loi-ich-cua-tam-tu/); bài kế: [Mil 5.4.8 - Hoàng Hậu Amarā](/blog/mil5-4-8-cau-hoi-ve-hoang-hau-amara/).
+> 🔗 **Liên hệ trên site:** Hai Dạ-xoa Dhamma và Adhamma xem [Cp 18 - Hạnh của Thiên Tử Dhamma](/blog/cp18-hanh-cua-thien-tu-dhamma/); nai chúa Ruru xem [Cp 16](/blog/cp16-hanh-cua-con-nai-chua-ruru/); Devadatta bị nung nấu xem [Pháp Cú 17](/blog/phap-cu-17-ke-lam-ac-bi-nung-nau-hai-doi/); ví dụ con rùa mù xem [MN 129](/blog/mn129-kinh-hien-ngu-balapandita/). Bài trước: [Mil 5.4.6](/blog/mil5-4-6-cau-hoi-ve-loi-ich-cua-tam-tu/); bài kế: [Mil 5.4.8 - Hoàng Hậu Amarā](/blog/mil5-4-8-cau-hoi-ve-hoang-hau-amara/). SuttaCentral ghi câu hỏi này có nhắc đến Ja 457 (Bổn sanh Thiên Tử Dhamma), nay có trên site: [Bổn Sanh Ja 455-459, Nhóm Mười Một Kệ Ngôn](/blog/ja455-459-nhom-muoi-mot-ke-ngon/).
 
 ## Mục lục Milinda Vấn Đạo trên site
 

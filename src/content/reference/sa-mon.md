@@ -5,6 +5,14 @@ group: tang-doan
 aliases: ["sa-môn", "samaṇa", "sa môn", "沙門", "ẩn sĩ"]
 summary: "Người xuất gia tu hành thời Đức Phật; theo nghĩa chữ là 'người nỗ lực' và 'người đã làm lắng dịu điều ác'. Đức Phật dạy danh xưng Sa-môn không do hình tướng mà do đoạn trừ phiền não, tột cùng là đoạn tận lậu hoặc."
 posts:
+  - slug: "ja469-473-nhom-muoi-hai-ke-ngon"
+    title: "Bổn Sanh Ja 469-473: Nhóm Mười Hai Kệ Ngôn (phần 2)"
+  - slug: "ja464-468-nhom-muoi-hai-ke-ngon"
+    title: "Bổn Sanh Ja 464-468: Nhóm Mười Hai Kệ Ngôn"
+  - slug: "ja460-463-nhom-muoi-mot-ke-ngon"
+    title: "Bổn Sanh Ja 460-463: Nhóm Mười Một Kệ Ngôn (phần 2)"
+  - slug: "ja455-459-nhom-muoi-mot-ke-ngon"
+    title: "Bổn Sanh Ja 455-459: Nhóm Mười Một Kệ Ngôn"
   - slug: "ja439-442-nhom-muoi-ke-ngon"
     title: "Bổn Sanh Ja 439-442: Nhóm Mười Kệ Ngôn"
   - slug: "ja433-438-nhom-chin-ke-ngon"

@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-bo-thi-hero-v1.webp"
 group: dai-thua
 summary: "Cho ra vật chất, sự không sợ hãi hay pháp; ba-la-mật thứ nhất, cho mà không giữ lại."
 posts:
+  - slug: "ja469-473-nhom-muoi-hai-ke-ngon"
+    title: "Bổn Sanh Ja 469-473: Nhóm Mười Hai Kệ Ngôn (phần 2)"
+  - slug: "ja464-468-nhom-muoi-hai-ke-ngon"
+    title: "Bổn Sanh Ja 464-468: Nhóm Mười Hai Kệ Ngôn"
   - slug: "ja451-454-nhom-muoi-ke-ngon"
     title: "Bổn Sanh Ja 451-454: Nhóm Mười Kệ Ngôn (phần 4)"
   - slug: "ja447-450-nhom-muoi-ke-ngon"

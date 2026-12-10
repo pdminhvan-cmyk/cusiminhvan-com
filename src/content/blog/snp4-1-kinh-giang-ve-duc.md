@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Giảng về Dục* (<span class="pali">Kāmasutta</span>). Sáu bài kệ. Người ham dục khi được thì vui, khi dục suy giảm thì "bị khổ sở như là bị đâm xuyên bởi mũi tên." Người có niệm "có thể vượt dòng nước lũ, tựa như sau khi tát cạn chiếc thuyền, là người đi đến bờ kia."
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels (số kệ theo SuttaCentral, lệch vài số so với bản TTPV) ghi Snp 4.1 tương đương bản Phạn Arthavargīya và Hán T 198; một kệ gặp trong Ja 467; Mnd 1 chú giải. Kd 5 và Ud 5.6 có nhắc đến Phẩm Nhóm Tám (loại mention). Liên hệ trên site: [Snp 1.1 - Kinh Rắn](/blog/snp1-1-kinh-ran/) (cũng dùng hình ảnh con rắn), [Pháp Cú 369](/blog/phap-cu-368-376-ty-kheo-tru-tu-bi/) (tát thuyền).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** /api/parallels (số kệ theo SuttaCentral, lệch vài số so với bản TTPV) ghi Snp 4.1 tương đương bản Phạn Arthavargīya và Hán T 198; một kệ gặp trong Ja 467; Mnd 1 chú giải. Kd 5 và Ud 5.6 có nhắc đến Phẩm Nhóm Tám (loại mention). Liên hệ trên site: [Snp 1.1 - Kinh Rắn](/blog/snp1-1-kinh-ran/) (cũng dùng hình ảnh con rắn), [Pháp Cú 369](/blog/phap-cu-368-376-ty-kheo-tru-tu-bi/) (tát thuyền). Ja 467 (Bổn sanh Các Dục) nay có trên site: [Bổn Sanh Ja 464-468, Nhóm Mười Hai Kệ Ngôn](/blog/ja464-468-nhom-muoi-hai-ke-ngon/).
 
 ## Mục lục Kinh Tập trên site
 
