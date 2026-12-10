@@ -4,6 +4,14 @@ type: nhan-vat
 aliases: ["Mahākaccāna", "Mahā Kaccāna", "Đại Ca-chiên-diên", "Ca-chiên-diên", "Kaccāna"]
 summary: "Đại đệ tử của Đức Phật, được tôn là bậc đệ nhất về tài giảng rộng (phân biệt) ý nghĩa một lời dạy vắn tắt."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-1"
+    title: "Pe 8 (phần 1) - Phối hợp cách truyền đạt: lãnh vực của thiền và câu kệ \"bị dính mắc vào các dục\" (Tam Tạng Chỉ Nam)"
+  - slug: "pe7-phan-dien-giai-phu"
+    title: "Pe 7 - Phần Diễn Giải Phụ: bốn thiền, tầm và tứ, bảy hạng người theo căn tánh (Tam Tạng Chỉ Nam)"
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-4"
+    title: "Pe 6 (phần 4) - Năm quyền, bốn bánh xe, bốn quả Sa-môn, năm pháp che lấp và bốn thiền (Tam Tạng Chỉ Nam)"
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-3"
+    title: "Pe 6 (phần 3) - Chín thuật ngữ thiện: chỉ tịnh, minh sát, ba thiện căn và bốn tưởng (Tam Tạng Chỉ Nam)"
   - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-2"
     title: "Pe 6 (phần 2) - Chín thuật ngữ bất thiện: vô minh, hữu ái, tham, sân, si và bốn sự trái khuấy (Tam Tạng Chỉ Nam)"
   - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-1"

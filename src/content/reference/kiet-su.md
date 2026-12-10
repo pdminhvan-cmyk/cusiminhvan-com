@@ -5,6 +5,10 @@ group: phien-nao
 aliases: ["Kiết sử", "Kết sử", "saṁyojana", "mười kiết sử", "năm hạ phần kiết sử", "năm thượng phần kiết sử"]
 summary: "Những dây trói buộc chúng sinh vào vòng luân hồi; kinh điển thường kể mười kiết sử chia hai nhóm — năm hạ phần và năm thượng phần. Bốn quả Thánh được định nghĩa theo số kiết sử đã đoạn."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-1"
+    title: "Pe 8 (phần 1) - Phối hợp cách truyền đạt: lãnh vực của thiền và câu kệ \"bị dính mắc vào các dục\" (Tam Tạng Chỉ Nam)"
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-4"
+    title: "Pe 6 (phần 4) - Năm quyền, bốn bánh xe, bốn quả Sa-môn, năm pháp che lấp và bốn thiền (Tam Tạng Chỉ Nam)"
   - slug: "pe4-su-tim-hieu-kinh"
     title: "Pe 4 - Sự Tìm Hiểu Kinh: khảo sát ô nhiễm, Thánh pháp, duyên và kinh được cho phép (Tam Tạng Chỉ Nam)"
   - slug: "ne11-cach-truyen-dat-bang-su-phan-tich"

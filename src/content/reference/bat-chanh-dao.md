@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-bat-chanh-dao-hero-v2.webp"
 group: tu-tap
 summary: "Con đường tám nhánh đưa đến diệt khổ: chánh tri kiến, chánh tư duy, chánh ngữ, chánh nghiệp, chánh mạng, chánh tinh tấn, chánh niệm, chánh định."
 posts:
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-3"
+    title: "Pe 6 (phần 3) - Chín thuật ngữ thiện: chỉ tịnh, minh sát, ba thiện căn và bốn tưởng (Tam Tạng Chỉ Nam)"
   - slug: "pe2-su-hinh-thanh-giao-ly-phan-4"
     title: "Pe 2 (phần 4) - Lời nói của Ta và của vị khác, xác định chúng sanh và pháp, ca tụng (Tam Tạng Chỉ Nam)"
   - slug: "ne37-su-hinh-thanh-giao-phap-phan-3"

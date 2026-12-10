@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-thien-can-hero-v1.webp"
 group: tu-tap
 summary: "Ba gốc rễ của mọi việc lành: không tham, không sân, không si; đối lại là ba căn bản bất thiện tham, sân, si."
 posts:
+  - slug: "pe7-phan-dien-giai-phu"
+    title: "Pe 7 - Phần Diễn Giải Phụ: bốn thiền, tầm và tứ, bảy hạng người theo căn tánh (Tam Tạng Chỉ Nam)"
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-3"
+    title: "Pe 6 (phần 3) - Chín thuật ngữ thiện: chỉ tịnh, minh sát, ba thiện căn và bốn tưởng (Tam Tạng Chỉ Nam)"
   - slug: "pe3-su-xac-dinh-kinh-phan-1"
     title: "Pe 3 (phần 1) - Xác định tham, sân, si, vô tham, vô sân, vô si và thiện căn (Tam Tạng Chỉ Nam)"
 related: []

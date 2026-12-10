@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-nam-trien-cai-hero-v1.webp"
 group: phien-nao
 summary: "Năm thứ che lấp tâm, làm trí tuệ yếu và định không thành: dục tham, sân, hôn trầm thụy miên, trạo hối, nghi."
 posts:
+  - slug: "pe7-phan-dien-giai-phu"
+    title: "Pe 7 - Phần Diễn Giải Phụ: bốn thiền, tầm và tứ, bảy hạng người theo căn tánh (Tam Tạng Chỉ Nam)"
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-4"
+    title: "Pe 6 (phần 4) - Năm quyền, bốn bánh xe, bốn quả Sa-môn, năm pháp che lấp và bốn thiền (Tam Tạng Chỉ Nam)"
   - slug: "mil6-2-10-cau-hoi-thu-nhi-ve-su-chieu-sang-cua-mat-troi"
     title: "Mil 6.2.10 - Câu Hỏi Thứ Nhì về Sự Chiếu Sáng của Mặt Trời (Milinda Vấn Đạo, Kaṭhinatapanapañha)"
   - slug: "sa803-kinh-an-na-ban-na-niem"

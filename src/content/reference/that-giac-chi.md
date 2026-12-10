@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-that-giac-chi-hero-v1.webp"
 group: tu-tap
 summary: "Bảy yếu tố đưa đến giác ngộ: niệm, trạch pháp, tinh tấn, hỷ, khinh an, định, xả; sanh khởi nối tiếp nhau và cần dùng đúng thời."
 posts:
+  - slug: "pe7-phan-dien-giai-phu"
+    title: "Pe 7 - Phần Diễn Giải Phụ: bốn thiền, tầm và tứ, bảy hạng người theo căn tánh (Tam Tạng Chỉ Nam)"
   - slug: "pe2-su-hinh-thanh-giao-ly-phan-4"
     title: "Pe 2 (phần 4) - Lời nói của Ta và của vị khác, xác định chúng sanh và pháp, ca tụng (Tam Tạng Chỉ Nam)"
   - slug: "pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-2"

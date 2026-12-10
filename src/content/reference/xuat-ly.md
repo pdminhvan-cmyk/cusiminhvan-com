@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-xuat-ly-hero-v1.webp"
 group: tu-tap
 summary: "Rời khỏi các dục, xem đời sống như nhà giam mà tìm lối ra; ba-la-mật thứ ba."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-1"
+    title: "Pe 8 (phần 1) - Phối hợp cách truyền đạt: lãnh vực của thiền và câu kệ \"bị dính mắc vào các dục\" (Tam Tạng Chỉ Nam)"
+  - slug: "pe7-phan-dien-giai-phu"
+    title: "Pe 7 - Phần Diễn Giải Phụ: bốn thiền, tầm và tứ, bảy hạng người theo căn tánh (Tam Tạng Chỉ Nam)"
   - slug: "nidd2-15-dien-giai-cau-hoi-cua-jatukanni"
     title: "Nidd 2.15 - Diễn Giải Câu Hỏi của Jatukaṇṇī (Tiểu Diễn Giải)"
 related: []

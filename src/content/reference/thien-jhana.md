@@ -9,6 +9,12 @@ image: "/images/posts/tra-cuu-thien-jhana-hero-v1.webp"
 group: tu-tap
 summary: "Bốn tầng định sâu: sơ thiền có tầm có tứ, rồi lần lượt lắng tầm tứ, ly hỷ, xả lạc, đến thiền thứ tư xả niệm thanh tịnh."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-1"
+    title: "Pe 8 (phần 1) - Phối hợp cách truyền đạt: lãnh vực của thiền và câu kệ \"bị dính mắc vào các dục\" (Tam Tạng Chỉ Nam)"
+  - slug: "pe7-phan-dien-giai-phu"
+    title: "Pe 7 - Phần Diễn Giải Phụ: bốn thiền, tầm và tứ, bảy hạng người theo căn tánh (Tam Tạng Chỉ Nam)"
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-4"
+    title: "Pe 6 (phần 4) - Năm quyền, bốn bánh xe, bốn quả Sa-môn, năm pháp che lấp và bốn thiền (Tam Tạng Chỉ Nam)"
   - slug: "ne17-cach-truyen-dat-bang-su-xac-dinh"
     title: "Ne 17 - Cách Truyền Đạt Bằng Sự Xác Định (Cẩm Nang Học Phật)"
   - slug: "ne7-cach-truyen-dat-bang-nen-tang"

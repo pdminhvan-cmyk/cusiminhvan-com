@@ -4,6 +4,8 @@ type: thuat-ngu
 group: qua-vi
 summary: "Người còn đang tu học (từ Dự lưu đến trước A-la-hán), đang đoạn trừ nghĩ tưởng."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-1"
+    title: "Pe 8 (phần 1) - Phối hợp cách truyền đạt: lãnh vực của thiền và câu kệ \"bị dính mắc vào các dục\" (Tam Tạng Chỉ Nam)"
   - slug: "ne11-cach-truyen-dat-bang-su-phan-tich"
     title: "Ne 11 - Cách Truyền Đạt Bằng Sự Phân Tích (Cẩm Nang Học Phật)"
   - slug: "ne5-cach-truyen-dat-bang-su-tim-hieu-phan-2"

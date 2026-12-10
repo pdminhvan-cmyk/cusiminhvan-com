@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tu-thanh-qua-hero-v1.webp"
 group: qua-vi
 summary: "Bốn quả Thánh: Dự lưu, Nhất lai, Bất lai, A-la-hán; phân biệt theo số kiết sử đã đoạn và số lần còn tái sanh."
 posts:
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-4"
+    title: "Pe 6 (phần 4) - Năm quyền, bốn bánh xe, bốn quả Sa-môn, năm pháp che lấp và bốn thiền (Tam Tạng Chỉ Nam)"
   - slug: "ne11-cach-truyen-dat-bang-su-phan-tich"
     title: "Ne 11 - Cách Truyền Đạt Bằng Sự Phân Tích (Cẩm Nang Học Phật)"
   - slug: "mil7-7-pham-nhen"

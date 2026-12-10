@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-nghi-hero-v1.webp"
 group: phien-nao
 summary: "Kiết sử thứ hai trong năm hạ phần kiết sử: sự nghi hoặc, do dự đối với Phật, Pháp, Tăng và con đường; bậc Dự lưu đã đoạn."
 posts:
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-4"
+    title: "Pe 6 (phần 4) - Năm quyền, bốn bánh xe, bốn quả Sa-môn, năm pháp che lấp và bốn thiền (Tam Tạng Chỉ Nam)"
   - slug: "nidd2-18-dien-giai-cau-hoi-cua-posala"
     title: "Nidd 2.18 - Diễn Giải Câu Hỏi của Posāla (Tiểu Diễn Giải)"
   - slug: "nidd2-13-dien-giai-cau-hoi-cua-todeyya"

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-dien-dao-hero-v1.webp"
 group: phien-nao
 summary: "Cái thấy lộn ngược sự thật: trong vô thường nghĩ là thường, trong khổ nghĩ là lạc, trong vô ngã nghĩ là ngã, trong bất tịnh nghĩ là tịnh."
 posts:
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-3"
+    title: "Pe 6 (phần 3) - Chín thuật ngữ thiện: chỉ tịnh, minh sát, ba thiện căn và bốn tưởng (Tam Tạng Chỉ Nam)"
   - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-2"
     title: "Pe 6 (phần 2) - Chín thuật ngữ bất thiện: vô minh, hữu ái, tham, sân, si và bốn sự trái khuấy (Tam Tạng Chỉ Nam)"
   - slug: "pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-3"

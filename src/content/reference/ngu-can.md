@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-ngu-can-hero-v1.webp"
 group: tu-tap
 summary: "Năm quyền năng nội tâm dẫn đến giải thoát: tín, tấn, niệm, định, tuệ; trong đó tuệ giữ vai trò chủ đạo."
 posts:
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-4"
+    title: "Pe 6 (phần 4) - Năm quyền, bốn bánh xe, bốn quả Sa-môn, năm pháp che lấp và bốn thiền (Tam Tạng Chỉ Nam)"
   - slug: "pe5-phan-tich-cach-truyen-dat-phan-2"
     title: "Pe 5 (phần 2) - Cách truyền đạt bằng sự kết nối, nền tảng, tướng trạng, bốn sự dàn trận và xoay vần (Tam Tạng Chỉ Nam)"
   - slug: "pe3-su-xac-dinh-kinh-phan-2"

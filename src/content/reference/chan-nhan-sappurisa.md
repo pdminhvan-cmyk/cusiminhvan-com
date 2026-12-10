@@ -5,6 +5,8 @@ group: qua-vi
 aliases: ["sappurisa", "bậc chân nhân", "pháp chân nhân", "phi chân nhân", "asappurisa"]
 summary: "Bậc chân chính — người tốt thật. MN113 đối lập pháp chân nhân (sappurisadhamma) với pháp phi chân nhân (asappurisadhamma) qua một dấu hiệu: có lấy ưu điểm của mình ra khen mình chê người hay không."
 posts:
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-4"
+    title: "Pe 6 (phần 4) - Năm quyền, bốn bánh xe, bốn quả Sa-môn, năm pháp che lấp và bốn thiền (Tam Tạng Chỉ Nam)"
   - slug: "ma64-kinh-thien-su-thien-su-kinh"
     title: "MA64 - Kinh Thiên Sứ (Trung A-hàm 64)"
   - slug: "mn113-kinh-chan-nhan-sappurisa"

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-gioi-cam-thu-hero-v1.webp"
 group: phien-nao
 summary: "Kiết sử thứ ba trong năm hạ phần kiết sử: bám vào giới cấm, nghi lễ, khổ hạnh như thể tự chúng đem lại thanh tịnh; bậc Dự lưu đã đoạn."
 posts:
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-4"
+    title: "Pe 6 (phần 4) - Năm quyền, bốn bánh xe, bốn quả Sa-môn, năm pháp che lấp và bốn thiền (Tam Tạng Chỉ Nam)"
   - slug: "nidd2-11-dien-giai-cau-hoi-cua-nanda"
     title: "Nidd 2.11 - Diễn Giải Câu Hỏi của Nanda (Tiểu Diễn Giải)"
   - slug: "nidd1-13-dien-giai-kinh-su-dan-tran-lon"

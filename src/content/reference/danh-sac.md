@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-danh-sac-hero-v1.webp"
 group: than-tam
 summary: "Chi thứ tư của mười hai nhân duyên: danh là thọ, tưởng, tư, xúc, tác ý; sắc là bốn đại và sắc do bốn đại tạo ra."
 posts:
+  - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-3"
+    title: "Pe 6 (phần 3) - Chín thuật ngữ thiện: chỉ tịnh, minh sát, ba thiện căn và bốn tưởng (Tam Tạng Chỉ Nam)"
   - slug: "ne5-cach-truyen-dat-bang-su-tim-hieu-phan-2"
     title: "Ne 5 - Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 2 (Cẩm Nang Học Phật)"
   - slug: "nidd2-15-dien-giai-cau-hoi-cua-jatukanni"
