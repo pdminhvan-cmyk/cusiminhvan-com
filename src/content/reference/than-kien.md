@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-than-kien-hero-v1.webp"
 group: phien-nao
 summary: "Cái thấy sai cho rằng năm uẩn là tự ngã hay thuộc về tự ngã. Mỗi uẩn bị chấp theo bốn cách, thành hai mươi thân kiến; đoạn tận ở quả Dự lưu."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-5"
+    title: "Pe 8 (phần 5) - Phối hợp cách truyền đạt: kệ \"Bên trên, bên dưới, khắp mọi nơi\" và ba hạng Nhập Lưu (Tam Tạng Chỉ Nam)"
   - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-4"
     title: "Pe 6 (phần 4) - Năm quyền, bốn bánh xe, bốn quả Sa-môn, năm pháp che lấp và bốn thiền (Tam Tạng Chỉ Nam)"
   - slug: "ne37-su-hinh-thanh-giao-phap-phan-2"

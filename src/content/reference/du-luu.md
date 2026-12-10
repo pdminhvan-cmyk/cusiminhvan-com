@@ -5,6 +5,10 @@ group: qua-vi
 aliases: ["Dự lưu", "Tu-đà-hoàn", "sotāpanna", "Nhập lưu"]
 summary: "Bậc Thánh thứ nhất trong bốn quả: người đã “vào dòng” Thánh đạo; Hán phiên âm Tu-đà-hoàn. Trong MA28, Xá-lợi-phất trấn an Cấp Cô Độc vì ông vốn đã chứng quả này."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-5"
+    title: "Pe 8 (phần 5) - Phối hợp cách truyền đạt: kệ \"Bên trên, bên dưới, khắp mọi nơi\" và ba hạng Nhập Lưu (Tam Tạng Chỉ Nam)"
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-4"
+    title: "Pe 8 (phần 4) - Phối hợp cách truyền đạt: Kinh Mahānāma dòng Sakya, tín, giới, xả thí và tuệ (Tam Tạng Chỉ Nam)"
   - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-4"
     title: "Pe 6 (phần 4) - Năm quyền, bốn bánh xe, bốn quả Sa-môn, năm pháp che lấp và bốn thiền (Tam Tạng Chỉ Nam)"
   - slug: "mil6-3-8-cau-hoi-ve-su-lanh-hoi-giao-phap"

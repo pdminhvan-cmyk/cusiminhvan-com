@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-nam-trien-cai-hero-v1.webp"
 group: phien-nao
 summary: "Năm thứ che lấp tâm, làm trí tuệ yếu và định không thành: dục tham, sân, hôn trầm thụy miên, trạo hối, nghi."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-2"
+    title: "Pe 8 (phần 2) - Phối hợp cách truyền đạt: Kinh liên quan đến phiền não và năm pháp che lấp (Tam Tạng Chỉ Nam)"
   - slug: "pe7-phan-dien-giai-phu"
     title: "Pe 7 - Phần Diễn Giải Phụ: bốn thiền, tầm và tứ, bảy hạng người theo căn tánh (Tam Tạng Chỉ Nam)"
   - slug: "pe6-tom-luoc-y-nghia-cua-kinh-phan-4"

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tu-bat-hoai-tin-hero-v1.webp"
 group: qua-vi
 summary: "Bốn pháp thành tựu của bậc Dự lưu: lòng tin bất động với Phật, với Pháp, với Tăng, và giới được các bậc Thánh ái kính, không bị phá hoại."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-4"
+    title: "Pe 8 (phần 4) - Phối hợp cách truyền đạt: Kinh Mahānāma dòng Sakya, tín, giới, xả thí và tuệ (Tam Tạng Chỉ Nam)"
   - slug: "ne37-su-hinh-thanh-giao-phap-phan-1"
     title: "Ne 37 - Sự Hình Thành Giáo Pháp, phần 1 (Cẩm Nang Học Phật)"
 related: []

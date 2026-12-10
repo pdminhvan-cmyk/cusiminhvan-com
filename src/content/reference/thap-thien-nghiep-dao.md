@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-thap-thien-nghiep-dao-hero-v1.webp"
 group: nghiep-coi
 summary: "Mười con đường của nghiệp chia theo thân (3), lời (4), ý (3): phía bất thiện đưa xuống cõi dữ, phía thiện mở đường lên cõi lành và cả giải thoát (MN 41)."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-3"
+    title: "Pe 8 (phần 3) - Phối hợp cách truyền đạt: giải câu kệ \"Các pháp có tâm là sự dẫn đầu\" (Tam Tạng Chỉ Nam)"
   - slug: "ne12-cach-truyen-dat-bang-su-dao-nguoc"
     title: "Ne 12 - Cách Truyền Đạt Bằng Sự Đảo Ngược (Cẩm Nang Học Phật)"
   - slug: "ne10-cach-truyen-dat-bang-su-xoay-van"

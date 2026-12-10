@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tri-gioi-hero-v1.webp"
 group: dai-thua
 summary: "Giữ giới trọn vẹn như giữ mạng sống; ba-la-mật thứ hai."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-4"
+    title: "Pe 8 (phần 4) - Phối hợp cách truyền đạt: Kinh Mahānāma dòng Sakya, tín, giới, xả thí và tuệ (Tam Tạng Chỉ Nam)"
   - slug: "ne11-cach-truyen-dat-bang-su-phan-tich"
     title: "Ne 11 - Cách Truyền Đạt Bằng Sự Phân Tích (Cẩm Nang Học Phật)"
   - slug: "mil6-4-2b-vi-sao-can-hanh-tu-khuoc"

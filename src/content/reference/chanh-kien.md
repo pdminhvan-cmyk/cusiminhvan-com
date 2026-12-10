@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-chanh-kien-hero-v1.webp"
 group: tu-tap
 summary: "Cái thấy đúng: trí về khổ, nguyên nhân của khổ, sự diệt khổ và con đường; chi đầu tiên và dẫn đường của Bát Chánh Đạo."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-5"
+    title: "Pe 8 (phần 5) - Phối hợp cách truyền đạt: kệ \"Bên trên, bên dưới, khắp mọi nơi\" và ba hạng Nhập Lưu (Tam Tạng Chỉ Nam)"
   - slug: "pe1-bay-to-ve-bon-chan-ly-cao-thuong-phan-1"
     title: "Pe 1 (phần 1) - Hai nhân duyên sanh chánh kiến và khung tìm hiểu kinh (Tam Tạng Chỉ Nam)"
   - slug: "ne28-35-su-phoi-hop-cac-cach-truyen-dat-tu-dao-nguoc-den-xep-loai"

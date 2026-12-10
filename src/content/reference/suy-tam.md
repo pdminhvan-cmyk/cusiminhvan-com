@@ -5,6 +5,8 @@ group: than-tam
 aliases: ["tầm", "vitakka", "song tầm", "dvedhāvitakka", "尋", "Ba bất thiện tầm", "Ba ác tầm", "Dục tầm", "Sân tầm", "Hại tầm"]
 summary: "Vitakka — niệm tưởng, ý nghĩ khởi lên và hướng tâm đến một đối tượng; MN19 chia suy tầm thành hai loại: bất thiện (dục, sân, hại) và thiện (ly dục, vô sân, vô hại)."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-2"
+    title: "Pe 8 (phần 2) - Phối hợp cách truyền đạt: Kinh liên quan đến phiền não và năm pháp che lấp (Tam Tạng Chỉ Nam)"
   - slug: "pe7-phan-dien-giai-phu"
     title: "Pe 7 - Phần Diễn Giải Phụ: bốn thiền, tầm và tứ, bảy hạng người theo căn tánh (Tam Tạng Chỉ Nam)"
   - slug: "nidd1-1-dien-giai-kinh-ve-duc"

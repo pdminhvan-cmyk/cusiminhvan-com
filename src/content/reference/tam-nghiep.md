@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tam-nghiep-hero-v1.webp"
 group: nghiep-coi
 summary: "Ba cửa tạo nghiệp: thân, khẩu (lời nói) và ý; Đức Phật chủ trương ý nghiệp là nặng nhất và dạy phản tỉnh cả ba trước, trong và sau khi làm."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-3"
+    title: "Pe 8 (phần 3) - Phối hợp cách truyền đạt: giải câu kệ \"Các pháp có tâm là sự dẫn đầu\" (Tam Tạng Chỉ Nam)"
   - slug: "pe3-su-xac-dinh-kinh-phan-2"
     title: "Pe 3 (phần 2) - Xác định thân, khẩu, ý nghiệp và năm quyền tín, tấn, niệm, định, tuệ (Tam Tạng Chỉ Nam)"
   - slug: "ne22-27-su-phoi-hop-cac-cach-truyen-dat-tu-ket-noi-den-phan-tich"
