@@ -9,6 +9,12 @@ image: "/images/posts/tra-cuu-tin-saddha-hero-v1.webp"
 group: tu-tap
 summary: "Lòng tin đặt nơi sự giác ngộ của Như Lai; căn và lực đứng đầu trong Ngũ căn, Ngũ lực, được trí tuệ kiểm chứng dần."
 posts:
+  - slug: "tha-ap-pham-9-pham-timira"
+    title: "Tha-ap phẩm 9 - Phẩm Timira: những ẩn sĩ ở núi Hi-mã-lạp, chú tiểu bảy tuổi và nước hoa rưới cội Bồ Đề (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-8-pham-nagasamala"
+    title: "Tha-ap phẩm 8 - Phẩm Nāgasamāla: vết chân đức Phật, y phấn tảo trên ngọn cây, năm cây kim khâu và ba đóa sen hồng (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-7-pham-sakacintaniya"
+    title: "Tha-ap phẩm 7 - Phẩm Sakacintaniya: bảo tháp bằng cát, con ngỗng đỏ, con voi, con khỉ và người làm tràng hoa (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-3-pham-subhuti"
     title: "Tha-ap phẩm 3 - Phẩm Subhūti: đạo sĩ niệm Phật, lá cờ ở bảo tháp, Tam quy và năm giới (Thánh Nhân Ký Sự)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-15"

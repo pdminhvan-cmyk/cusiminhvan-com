@@ -93,6 +93,10 @@ Bài kệ đặt hai vị ngang nhau ở chỗ chứng đắc: cùng ba Minh, c�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Thi-ap phẩm 3 - Phẩm Kuṇḍalakesī (Thi-ap 21-30)](/blog/thi-ap-pham-3-pham-kundalakesi/): ký sự của chính bà Bhaddā Kāpilānī (Thi-ap 27): luân hồi cùng Tôn giả Mahākassapa qua nhiều đời, lỗi đổ bùn vào bát vị Phật Độc Giác rồi sám hối (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Mahākassapa](/tra-cuu/mahakassapa/) · [Tam Minh](/tra-cuu/tam-minh/) · [Ma Vương](/tra-cuu/ma-vuong/) · [Xuất gia](/tra-cuu/xuat-gia/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Niết Bàn](/tra-cuu/niet-ban/)

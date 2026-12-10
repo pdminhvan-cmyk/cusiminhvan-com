@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-vo-thuong-hero-v2.webp"
 group: nen-tang
 summary: "Mọi pháp hữu vi đều sinh rồi diệt, không đứng yên. Đặc tướng thứ nhất trong ba tướng: vô thường, khổ, vô ngã."
 posts:
+  - slug: "thi-ap-pham-3-pham-kundalakesi"
+    title: "Thi-ap phẩm 3 - Phẩm Kuṇḍalakesī: Bhaddā Kuṇḍalakesā, Dhammadinnā, Sakulā, Nandā, Soṇā, Bhaddā Kāpilānī và các vị ni (Thánh Nhân Ký Sự)"
   - slug: "thi-ap-pham-2-pham-ekuposathika"
     title: "Thi-ap phẩm 2 - Phẩm Ekuposathikā: Bát quan trai, hoa salala, chỗ ngồi giữa trưa, năm ngọn đèn và Paṭācārā (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-2-pham-sihasanadayaka"

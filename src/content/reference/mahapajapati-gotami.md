@@ -3,6 +3,8 @@ term: "Mahāpajāpatī Gotamī (Ma-ha Ba-xà-ba-đề Cù-đàm-di)"
 type: nhan-vat
 summary: "Dì ruột và mẹ nuôi của Đức Phật, người cho Ngài bú sau khi mẹ ruột mất; trong MN142 bà dâng cặp y tự dệt và được Phật bảo dâng Tăng."
 posts:
+  - slug: "thi-ap-pham-3-pham-kundalakesi"
+    title: "Thi-ap phẩm 3 - Phẩm Kuṇḍalakesī: Bhaddā Kuṇḍalakesā, Dhammadinnā, Sakulā, Nandā, Soṇā, Bhaddā Kāpilānī và các vị ni (Thánh Nhân Ký Sự)"
   - slug: "thi-ap28-ky-su-ve-yasodhara"
     title: "Thi-ap 28 - Ký Sự về Yasodharā: người vợ đồng hành với Bồ Tát từ thời đức Phật Dīpaṅkara (Thánh Nhân Ký Sự)"
   - slug: "thi-ap17-ky-su-ve-mahapajapati-gotami"

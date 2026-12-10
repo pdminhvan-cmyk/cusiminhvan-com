@@ -87,6 +87,10 @@ Thig 1.12 khép bốn kệ của đợt này bằng một hình ảnh ngược v
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Thi-ap phẩm 3 - Phẩm Kuṇḍalakesī (Thi-ap 21-30)](/blog/thi-ap-pham-3-pham-kundalakesi/): ký sự của chính bà Dhammadinnā (Thi-ap 23): dâng bánh lên Tôn giả Sujāta thời đức Phật Padumuttara, giảng giải cho người chồng cũ, đứng đầu các vị ni thuyết Pháp (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Dục tham](/tra-cuu/duc-tham/) · [Bất Lai](/tra-cuu/bat-lai/) · [Bốn bộc lưu](/tra-cuu/tu-boc-luu/) · [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/)

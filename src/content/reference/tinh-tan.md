@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tinh-tan-hero-v1.webp"
 group: tu-tap
 summary: "Sức nỗ lực bền bỉ đoạn ác, làm thiện; có mặt trong năm nhóm của 37 phẩm trợ đạo, cần giữ ở mức quân bình."
 posts:
+  - slug: "thi-ap-pham-3-pham-kundalakesi"
+    title: "Thi-ap phẩm 3 - Phẩm Kuṇḍalakesī: Bhaddā Kuṇḍalakesā, Dhammadinnā, Sakulā, Nandā, Soṇā, Bhaddā Kāpilānī và các vị ni (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-2-pham-sihasanadayaka"
     title: "Tha-ap phẩm 2 - Phẩm Sīhāsanadāyaka: Nanda, Cullapanthaka, Rāhula, Raṭṭhapāla và sáu ký sự khác (Thánh Nhân Ký Sự)"
   - slug: "thi-ap17-ky-su-ve-mahapajapati-gotami"

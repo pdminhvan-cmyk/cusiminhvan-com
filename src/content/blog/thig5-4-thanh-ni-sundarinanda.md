@@ -95,6 +95,10 @@ Pháp quán không nhằm ghét bỏ thân, mà để tháo sự say đắm nơi
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Thi-ap phẩm 3 - Phẩm Kuṇḍalakesī (Thi-ap 21-30)](/blog/thi-ap-pham-3-pham-kundalakesi/): ký sự của chính bà Nandā, em gái đức Phật (Thi-ap 25): xuất gia bằng thân chưa bằng tâm, đức Phật hóa hiện thiếu nữ già chết trước mắt, "thân này như thế nào thì xác kia như vậy" (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Thân niệm xứ](/tra-cuu/than-niem-xu/) · [Ly tham](/tra-cuu/ly-tham/) · [Niết-bàn](/tra-cuu/niet-ban/)

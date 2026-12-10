@@ -95,6 +95,10 @@ Tuổi già không đóng lại con đường: một thân đã yếu sức vẫ
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Thi-ap phẩm 3 - Phẩm Kuṇḍalakesī (Thi-ap 21-30)](/blog/thi-ap-pham-3-pham-kundalakesi/): ký sự của chính bà Soṇā (Thi-ap 26): mẹ của mười người con bị bỏ lại, chứng ngộ bên bếp đun nước, đứng đầu các vị ni ra sức tinh tấn (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Xuất gia](/tra-cuu/xuat-gia/) · [Ngũ uẩn](/tra-cuu/ngu-uan/) · [Giới (dhātu)](/tra-cuu/gioi-dhatu/) · [Tam minh](/tra-cuu/tam-minh/) · [Tam giải thoát môn](/tra-cuu/tam-giai-thoat-mon/) · [Niết-bàn](/tra-cuu/niet-ban/)

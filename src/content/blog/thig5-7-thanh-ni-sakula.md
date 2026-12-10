@@ -95,6 +95,10 @@ Một lần nghe pháp đúng lúc đủ mở con đường; phần còn lại l
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Thi-ap phẩm 3 - Phẩm Kuṇḍalakesī (Thi-ap 21-30)](/blog/thi-ap-pham-3-pham-kundalakesi/): ký sự của chính bà Sakulā (Thi-ap 24): thắp đèn suốt đêm ở bảo tháp đức Phật Kassapa, đứng đầu các vị ni có thiên nhãn (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Xuất gia](/tra-cuu/xuat-gia/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Tham](/tra-cuu/tham/) · [Sân](/tra-cuu/san/) · [Tam minh](/tra-cuu/tam-minh/) · [Hành](/tra-cuu/hanh-sankhara/) · [Lậu hoặc](/tra-cuu/lau-hoac/)

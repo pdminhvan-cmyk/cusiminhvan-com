@@ -95,6 +95,10 @@ Kệ đặt hai lối sống cạnh nhau: khổ hạnh với cái thấy lẫn l
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Thi-ap phẩm 3 - Phẩm Kuṇḍalakesī (Thi-ap 21-30)](/blog/thi-ap-pham-3-pham-kundalakesi/): ký sự của chính bà Bhaddā Kuṇḍalakesā (Thi-ap 21): yêu kẻ trộm, tự cứu mình ở vực núi, thấy vô thường trong nước rửa chân, đứng đầu các vị ni có thắng trí nhạy bén (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Khổ hạnh](/tra-cuu/kho-hanh/) · [Vô minh](/tra-cuu/vo-minh/) · [Giải thoát](/tra-cuu/giai-thoat/)

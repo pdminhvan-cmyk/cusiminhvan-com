@@ -3,6 +3,8 @@ term: "Tôn giả Mahā Kassapa"
 type: nhan-vat
 summary: "Đại đệ tử của Đức Phật, bậc đầu-đà (khổ hạnh) đệ nhất; trong MN32 nêu lý tưởng tự hành và tán thán hạnh đầu-đà."
 posts:
+  - slug: "thi-ap-pham-3-pham-kundalakesi"
+    title: "Thi-ap phẩm 3 - Phẩm Kuṇḍalakesī: Bhaddā Kuṇḍalakesā, Dhammadinnā, Sakulā, Nandā, Soṇā, Bhaddā Kāpilānī và các vị ni (Thánh Nhân Ký Sự)"
   - slug: "tha-ap8-ky-su-ve-truong-lao-upali"
     title: "Tha-ap 8 - Ký Sự về Trưởng Lão Upāli: từ người thợ cạo đến vị đứng đầu về Luật (Thánh Nhân Ký Sự)"
   - slug: "tha-ap5-ky-su-ve-truong-lao-mahakassapa"
