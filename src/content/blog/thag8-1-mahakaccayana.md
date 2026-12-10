@@ -94,6 +94,10 @@ Lời kệ của bậc giải rộng nghĩa lại rất ngắn gọn: bớt vi�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 54 - Phẩm Kaccāyana (Tha-ap 533-542)](/blog/tha-ap-pham-54-pham-kaccayana/): trong phẩm Kaccāyana có ký sự của chính Tôn giả Mahākaccāna (Tha-ap 533, Pāḷi Mahākaccāyana): phát nguyện thời đức Phật Padumuttara, đời cuối sanh ở Ujjenī, con vị tế sư của vua Caṇḍapajjota (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Nghiệp](/tra-cuu/nghiep/) · [Nghiệp là tài sản](/tra-cuu/kammassaka/) · [Tuệ](/tra-cuu/tue-panna/) · [Hộ trì các căn](/tra-cuu/ho-tri-cac-can/)

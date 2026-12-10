@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-xuat-gia-hero-v1.webp"
 group: tang-doan
 summary: "Rời đời sống gia đình, cạo tóc đắp y, sống không gia đình trong Pháp và Luật để chuyên tâm tu tập giải thoát."
 posts:
+  - slug: "tha-ap-pham-54-pham-kaccayana"
+    title: "Tha-ap phẩm 54 - Phẩm Kaccāyana: ký sự của các đại đệ tử Mahākaccāna, Vakkali, Mahākappina, Dabba, Kumārakassapa, Bāhiya, Koṭṭhita, Uruvelakassapa, Rādha và Mogharāja (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-29-pham-pannadayaka"
     title: "Tha-ap phẩm 29 - Phẩm Paṇṇadāyaka: ẩn sĩ dâng lá cây, yêu tinh dâng một bông hoa, bảy ngày xuất gia, tám mươi bốn ngàn người hầu Phật Độc Giác (Thánh Nhân Ký Sự)"
   - slug: "tha-ap5-ky-su-ve-truong-lao-mahakassapa"

@@ -3,6 +3,8 @@ term: "Thiên tử Candana"
 type: nhan-vat
 summary: "Vị Thiên tử hiện xuống ban đêm, khơi duyên cho Tôn giả Lomasakaṅgiya tìm học bài 'Nhất Dạ Hiền Giả' (MN134)."
 posts:
+  - slug: "tha-ap-pham-55-pham-bhaddiya"
+    title: "Tha-ap phẩm 55 - Phẩm Bhaddiya: Lakuṇṭakabhaddiya giọng ngọt mà thân thấp bé, Sīvali bảy năm trong bụng mẹ, Vaṅgīsa nhà thơ, Kāḷudāyī bạn thời thơ ấu của Thái tử (Thánh Nhân Ký Sự)"
   - slug: "ma166-kinh-thich-trung-thien-that-ton-thich-trung-thien-that-ton-kinh"
     title: "MA166 — Kinh Thích Trung Thiền Thất Tôn"
   - slug: "mn134-kinh-lomasakangiya-nhat-da-hien-gia-lomasakangiyabhaddekaratta"

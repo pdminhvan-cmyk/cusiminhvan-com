@@ -93,6 +93,10 @@ Người ta quen đánh giá nhau qua vẻ ngoài và lời nói. Bài kệ ch�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 55 - Phẩm Bhaddiya (Tha-ap 543-552)](/blog/tha-ap-pham-55-pham-bhaddiya/): trong phẩm Bhaddiya có ký sự của chính Tôn giả Lakuṇṭakabhaddiya (Tha-ap 543): con chim hót dâng xoài lên đức Phật Phussa nên có giọng ngọt, đề nghị giảm kích thước bảo tháp đức Phật Kassapa nên thân thấp bé (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Thân niệm xứ](/tra-cuu/than-niem-xu/) · [Tham](/tra-cuu/tham/) · [Niết-bàn](/tra-cuu/niet-ban/)

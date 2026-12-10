@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Mahākaccāna", "Mahā Kaccāna", "Đại Ca-chiên-diên", "Ca-chiên-diên", "Kaccāna"]
 summary: "Đại đệ tử của Đức Phật, được tôn là bậc đệ nhất về tài giảng rộng (phân biệt) ý nghĩa một lời dạy vắn tắt."
 posts:
+  - slug: "tha-ap-pham-54-pham-kaccayana"
+    title: "Tha-ap phẩm 54 - Phẩm Kaccāyana: ký sự của các đại đệ tử Mahākaccāna, Vakkali, Mahākappina, Dabba, Kumārakassapa, Bāhiya, Koṭṭhita, Uruvelakassapa, Rādha và Mogharāja (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-4-pham-kundadhana"
     title: "Tha-ap phẩm 4 - Phẩm Kuṇḍadhāna: Kuṇḍadhāna, Sāgata, Mahākaccāna, Kāḷudāyī, Mogharāja và năm ký sự ngắn (Thánh Nhân Ký Sự)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-16"

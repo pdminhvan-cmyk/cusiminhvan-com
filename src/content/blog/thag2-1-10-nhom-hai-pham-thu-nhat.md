@@ -205,6 +205,10 @@ Phẩm đầu Nhóm Hai có nhiều hình ảnh dễ nhớ: con khỉ trong cố
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 54 - Phẩm Kaccāyana (Tha-ap 533-542)](/blog/tha-ap-pham-54-pham-kaccayana/): trong phẩm Kaccāyana có ký sự của chính Tôn giả Rādha (Tha-ap 541, Thag 2.7): Bà-la-môn nghèo ở Giribbaja, được đức Phật đặt đứng đầu các vị có tài biện giải (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Tam minh](/tra-cuu/tam-minh/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Vô minh](/tra-cuu/vo-minh/) · [Ngũ uẩn](/tra-cuu/ngu-uan/)

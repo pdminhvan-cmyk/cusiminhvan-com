@@ -194,6 +194,10 @@ Phẩm thứ sáu là phẩm của những chiếc cốc. Có cốc kín gió n�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 55 - Phẩm Bhaddiya (Tha-ap 543-552)](/blog/tha-ap-pham-55-pham-bhaddiya/): trong phẩm Bhaddiya có ký sự của chính Tôn giả Sīvali (Tha-ap 545, Thag 1.60): con bà Suppavāsā, bảy năm trong bụng mẹ, đứng đầu các vị có lợi lộc (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Tam minh](/tra-cuu/tam-minh/) · [Niệm thân](/tra-cuu/than-niem-xu/) · [Kiêu mạn](/tra-cuu/kieu-man/)

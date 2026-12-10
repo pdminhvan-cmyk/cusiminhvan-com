@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-xa-loi-hero-v1.webp"
 group: tang-doan
 summary: "Phần di cốt còn lại sau lễ trà-tỳ của Đức Phật hay bậc thánh, được tôn thờ trong tháp để nhớ đến người đã giác ngộ."
 posts:
+  - slug: "tha-ap-pham-56-pham-yasa"
+    title: "Tha-ap phẩm 56 - Phẩm Yasa, phẩm cuối phần Trưởng Lão: lọng vàng của Yasa, trái táo của Gayākassapa, củ sen của Bhaddaji, và hai ký sự Upavāna, Raṭṭhapāla chưa có bản Việt (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-49-pham-pamsukula"
     title: "Tha-ap phẩm 49 - Phẩm Paṁsukūla: tấm y phấn tảo trên ngọn cây, con rùa đưa Phật qua sông, con cá nghe tiếng \"Gotama\" và mái che hoa sālā (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-46-pham-jagatidayaka"

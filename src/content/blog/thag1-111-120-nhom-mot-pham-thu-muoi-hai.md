@@ -196,6 +196,10 @@ Phẩm cuối Nhóm Một gom nhiều giọng: than thở về cái khó, tự t
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 56 - Phẩm Yasa (Tha-ap 553-563)](/blog/tha-ap-pham-56-pham-yasa/): trong phẩm Yasa có ký sự Yasa (Tha-ap 553): đãi đức Phật Sumedha cùng Hội Chúng, được thọ ký luôn có lọng vàng che và lọng che trên giàn hỏa thiêu ở đời cuối; SuttaCentral ghi ký sự này song song với Tha-ap 401 Sabbadāyaka, và DPPN ghi Tôn giả Yasa của Thag 1.117 "evidently identical" với Sabbadāyaka (Ap.i.333f).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Tam minh](/tra-cuu/tam-minh/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Lục nhập](/tra-cuu/luc-nhap/) · [Vô thường](/tra-cuu/vo-thuong/)

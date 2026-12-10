@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Raṭṭhapāla", "Ratthapala", "Lại-tra-hòa-la", "賴吒惒羅"]
 summary: "Thiện nam tử con nhà thượng tộc ở Thullakoṭṭhika (xứ Kuru); nhịn ăn bảy bữa buộc cha mẹ cho xuất gia, đắc A-la-hán, được Đức Phật khen là bậc nhất trong các vị xuất gia vì lòng tin."
 posts:
+  - slug: "tha-ap-pham-56-pham-yasa"
+    title: "Tha-ap phẩm 56 - Phẩm Yasa, phẩm cuối phần Trưởng Lão: lọng vàng của Yasa, trái táo của Gayākassapa, củ sen của Bhaddaji, và hai ký sự Upavāna, Raṭṭhapāla chưa có bản Việt (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-2-pham-sihasanadayaka"
     title: "Tha-ap phẩm 2 - Phẩm Sīhāsanadāyaka: Nanda, Cullapanthaka, Rāhula, Raṭṭhapāla và sáu ký sự khác (Thánh Nhân Ký Sự)"
   - slug: "ma132-kinh-lai-tra-hoa-la-lai-tra-hoa-la-kinh"

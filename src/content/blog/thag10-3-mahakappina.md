@@ -96,6 +96,10 @@ Bài kệ đi từ ánh sáng của tâm sang bóng tối của cái chết, và
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 54 - Phẩm Kaccāyana (Tha-ap 533-542)](/blog/tha-ap-pham-54-pham-kaccayana/): trong phẩm Kaccāyana có ký sự của chính Tôn giả Mahākappina (Tha-ap 535): hoàng tử Kappina ở thành Kukkuṭa, được đặt đứng đầu các vị giáo giới tỳ khưu (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Chánh niệm](/tra-cuu/chanh-niem/) · [Tuệ](/tra-cuu/tue-panna/) · [Niết-bàn](/tra-cuu/niet-ban/)

@@ -92,6 +92,10 @@ Kệ của Tôn giả Uruvelakassapa đáng quý vì sự thành thật: Ngài k
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 54 - Phẩm Kaccāyana (Tha-ap 533-542)](/blog/tha-ap-pham-54-pham-kaccayana/): trong phẩm Kaccāyana có ký sự của chính Tôn giả Uruvelakassapa (Tha-ap 540): phát nguyện thời đức Phật Padumuttara, đời cuối là Bà-la-môn ở Bārāṇasī, cùng hai em làm đạo sĩ tóc bện ở Uruvelā; DPPN dẫn Ap.ii.481ff cho vị này (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Xuất gia](/tra-cuu/xuat-gia/) · [Vô minh](/tra-cuu/vo-minh/)

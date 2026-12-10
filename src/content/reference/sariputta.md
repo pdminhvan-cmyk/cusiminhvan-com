@@ -3,6 +3,8 @@ term: "Tôn giả Sāriputta (Xá-lợi-phất)"
 type: nhan-vat
 summary: "Một trong hai vị đệ tử tối thắng của Đức Phật, được gọi là Tướng quân Chánh pháp; thầy tế độ của Tôn giả Rāhula, người khuyên Rāhula tu niệm hơi thở trong MN62."
 posts:
+  - slug: "tha-ap-pham-54-pham-kaccayana"
+    title: "Tha-ap phẩm 54 - Phẩm Kaccāyana: ký sự của các đại đệ tử Mahākaccāna, Vakkali, Mahākappina, Dabba, Kumārakassapa, Bāhiya, Koṭṭhita, Uruvelakassapa, Rādha và Mogharāja (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-1-pham-phat"
     title: "Tha-ap phẩm 1 - Phẩm Phật: Anuruddha, Puṇṇa, Koṇḍañña, Piṇḍola, Revata và các ký sự mở đầu (Thánh Nhân Ký Sự)"
   - slug: "tha-ap8-ky-su-ve-truong-lao-upali"

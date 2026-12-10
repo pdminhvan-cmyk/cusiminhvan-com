@@ -4,6 +4,8 @@ type: "nhan-vat"
 aliases: ["Đề-bà-đạt-đa"]
 summary: "Devadatta — vị tỳ-khưu thời Đức Phật mà Đức Phật tuyên bố sẽ đọa địa ngục suốt một kiếp; trong MN58, lời tuyên bố ấy bị dùng làm nhánh thứ hai của câu hỏi hai móc."
 posts:
+  - slug: "tha-ap-pham-54-pham-kaccayana"
+    title: "Tha-ap phẩm 54 - Phẩm Kaccāyana: ký sự của các đại đệ tử Mahākaccāna, Vakkali, Mahākappina, Dabba, Kumārakassapa, Bāhiya, Koṭṭhita, Uruvelakassapa, Rādha và Mogharāja (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-39-pham-avantaphala"
     title: "Tha-ap phẩm 39 - Phẩm Avaṇṭaphala: dâng trái cây, Tôn giả Soṇa Koṭivīsa, và Pubbakammapilotika, đức Phật kể những nghiệp cũ còn chín muồi (Thánh Nhân Ký Sự)"
   - slug: "tha-ap8-ky-su-ve-truong-lao-upali"

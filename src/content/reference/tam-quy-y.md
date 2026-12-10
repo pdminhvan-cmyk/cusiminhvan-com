@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tam-quy-y-hero-v1.webp"
 group: tu-tap
 summary: "Quy y Phật, quy y Pháp, quy y Tăng: bước đầu tiên làm người Phật tử."
 posts:
+  - slug: "tha-ap-pham-53-pham-tinadayaka"
+    title: "Tha-ap phẩm 53 - Phẩm Tiṇadāyaka: nắm cỏ làm chỗ ngồi, lời quy y khi thuyền vỡ, cây gậy tre dâng Hội Chúng và hai mươi quả báu của việc hốt lá Bồ Đề (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-36-pham-saddasannaka"
     title: "Tha-ap phẩm 36 - Phẩm Saddasaññaka: nghe giọng Phạm âm của đức Phật Sikhī, trải rơm lúa mạch, cháo xoài, quy y trên chiếc thuyền đắm (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-30-pham-citakapujaka"

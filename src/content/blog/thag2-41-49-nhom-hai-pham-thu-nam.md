@@ -197,6 +197,7 @@ Phẩm cuối Nhóm Hai có nhiều giọng: lời khuyên người trẻ, tri t
 ## Đối chiếu các tạng
 
 - **Thánh Nhân Ký Sự:** [Tha-ap phẩm 22 - Phẩm Hatthi (Tha-ap 213-222)](/blog/tha-ap-pham-22-pham-hatthi/): trong phẩm Hatthi có ký sự Saṇṭhita (Tha-ap 218, Pāḷi Sandhita): hai kệ tưởng niệm đức Phật dưới cội Assattha trùng với kệ của Tôn giả Sandhita (Thag 2.49); Chú giải Trưởng Lão Tăng Kệ ghi các kệ ấy cũng là kệ Apadāna của vị này (cùng nhân vật).
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 54 - Phẩm Kaccāyana (Tha-ap 533-542)](/blog/tha-ap-pham-54-pham-kaccayana/): trong phẩm Kaccāyana có ký sự của chính Tôn giả Kumārakassapa (Tha-ap 537, Thag 2.41): mẹ xuất gia khi đang mang thai, bị đưa đến Devadatta, DPPN dẫn Ap.ii.473f; và của chính Tôn giả Mogharāja (Tha-ap 542, Thag 2.44): học trò Bà-la-môn Bāvarī, đứng đầu các vị mặc y thô xấu (cùng nhân vật).
 
 ## Tra cứu trong bài
 

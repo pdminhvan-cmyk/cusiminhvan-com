@@ -3,6 +3,8 @@ term: "Tôn giả Mahā Koṭṭhita (Ðại Câu-hy-la)"
 type: nhan-vat
 summary: "Vị đại đệ tử được Đức Phật khen là tối thắng về vô ngại giải (paṭisambhidā — tài phân tích pháp, nghĩa, ngữ, biện); người đặt câu hỏi cho Tôn giả Sāriputta trong Đại Kinh Phương Quảng (MN43)."
 posts:
+  - slug: "tha-ap-pham-54-pham-kaccayana"
+    title: "Tha-ap phẩm 54 - Phẩm Kaccāyana: ký sự của các đại đệ tử Mahākaccāna, Vakkali, Mahākappina, Dabba, Kumārakassapa, Bāhiya, Koṭṭhita, Uruvelakassapa, Rādha và Mogharāja (Thánh Nhân Ký Sự)"
   - slug: "sa1266-kinh-xien-da"
     title: "SA1266 - Kinh Xiển-đà (Tạp A-hàm 1266, tương đương MN144)"
   - slug: "mn43-dai-kinh-phuong-quang-mahavedalla"

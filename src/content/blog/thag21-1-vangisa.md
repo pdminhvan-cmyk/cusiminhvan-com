@@ -164,6 +164,10 @@ Trưởng Lão Tăng Kệ khép lại bằng một nhà thơ. Tài văn chương
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 55 - Phẩm Bhaddiya (Tha-ap 543-552)](/blog/tha-ap-pham-55-pham-bhaddiya/): trong phẩm Bhaddiya có ký sự của chính Tôn giả Vaṅgīsa (Tha-ap 546): tên nghĩa là "sanh ở xứ Vaṅga" hoặc "chúa tể về lời nói", được tuyên bố đứng đầu các vị có tài biện giải (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Kiêu mạn](/tra-cuu/kieu-man/) · [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/) · [Tam minh](/tra-cuu/tam-minh/) · [Xuất gia](/tra-cuu/xuat-gia/) · [Niết-bàn](/tra-cuu/niet-ban/)

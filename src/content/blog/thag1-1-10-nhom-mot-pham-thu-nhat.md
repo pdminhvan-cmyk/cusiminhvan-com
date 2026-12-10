@@ -200,6 +200,7 @@ Phẩm đầu cho thấy giọng chung của cả tập: mỗi vị nói rất n
 ## Đối chiếu các tạng
 
 - **Thánh Nhân Ký Sự:** [Tha-ap phẩm 40 - Phẩm Piḷindivaccha (Tha-ap 393-402)](/blog/tha-ap-pham-40-pham-pilindivaccha/): trong phẩm Piḷindivaccha có ký sự của chính Tôn giả Piḷindavaccha (Tha-ap 393): người gác cổng ở Haṁsavatī dâng trăm ngàn lọng che lên đức Phật Padumuttara, được thọ ký "được kính trọng trong số chư Thiên" (cùng nhân vật).
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 54 - Phẩm Kaccāyana (Tha-ap 533-542)](/blog/tha-ap-pham-54-pham-kaccayana/): trong phẩm Kaccāyana có ký sự của chính Tôn giả Mahākoṭṭhita (Tha-ap 539, Thag 1.2): được Sāriputta hỏi và giải đáp, đứng đầu về các pháp phân tích; và của chính Tôn giả Dabba Mallaputta (Tha-ap 536, Thag 1.5): sanh ra từ giàn hỏa thiêu của mẹ ở Kusinārā, vị phân bố chỗ trú ngụ hàng đầu (cùng nhân vật).
 
 ## Tra cứu trong bài
 

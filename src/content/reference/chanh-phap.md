@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-chanh-phap-hero-v1.webp"
 group: nen-tang
 summary: "Giáo pháp chân chánh của Đức Phật (saddhamma); kinh nói Chánh pháp còn hay mất là do bốn chúng có kính trọng Phật, Pháp, Tăng, học giới và thiền định."
 posts:
+  - slug: "tha-ap-pham-55-pham-bhaddiya"
+    title: "Tha-ap phẩm 55 - Phẩm Bhaddiya: Lakuṇṭakabhaddiya giọng ngọt mà thân thấp bé, Sīvali bảy năm trong bụng mẹ, Vaṅgīsa nhà thơ, Kāḷudāyī bạn thời thơ ấu của Thái tử (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-54-pham-kaccayana"
+    title: "Tha-ap phẩm 54 - Phẩm Kaccāyana: ký sự của các đại đệ tử Mahākaccāna, Vakkali, Mahākappina, Dabba, Kumārakassapa, Bāhiya, Koṭṭhita, Uruvelakassapa, Rādha và Mogharāja (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-33-pham-ummapupphiya"
     title: "Tha-ap phẩm 33 - Phẩm Ummāpupphiya: hoa ummā lơ lửng trên không, lời khuyên bỏ sát sanh tế lễ, con nai vàng, ba lời chư Thiên tiễn bạn (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-19-pham-kutajapupphiya"
