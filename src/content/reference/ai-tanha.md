@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-ai-tanha-hero-v1.webp"
 group: phien-nao
 summary: "Chi thứ tám của mười hai nhân duyên: khát ái đối với sáu cảnh; thọ duyên ái, ái duyên thủ; cũng là nguyên nhân khổ trong Tứ Diệu Đế."
 posts:
+  - slug: "pe8-phan-tich-kinh-phan-2"
+    title: "Pe 8 - Phân Tích Kinh (phần 2): ba trình tự, xoay vần với sự hoan hỷ, cái móc câu (Tam Tạng Chỉ Nam)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-13"
     title: "Pe 8 (phần 13) - Phối hợp cách truyền đạt: \"Thế gian này bị đốt nóng\" và bốn điều trái khuấy (Tam Tạng Chỉ Nam)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-11"

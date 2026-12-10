@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-luan-hoi-hero-v1.webp"
 group: nen-tang
 summary: "Vòng lưu chuyển sanh tử không có khởi điểm của chúng sanh, do vô minh và tham ái dẫn dắt; chấm dứt khi chứng Niết-bàn."
 posts:
+  - slug: "pe8-phan-tich-kinh-phan-1"
+    title: "Pe 8 - Phân Tích Kinh (phần 1): bốn lối thực hành và phương pháp \"sự tiêu khiển của các sư tử\" (Tam Tạng Chỉ Nam)"
   - slug: "mil5-4-7-cau-hoi-ve-su-bang-nhau-cua-thien-va-bat-thien"
     title: "Mil 5.4.7 - Câu Hỏi về Sự Bằng Nhau của Thiện và Bất Thiện (Milinda Vấn Đạo, Kusalākusalasamavisamapañha)"
   - slug: "mil5-4-5-cau-hoi-ve-viec-tu-ket-lieu-ban-than"

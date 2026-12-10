@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-thien-can-hero-v1.webp"
 group: tu-tap
 summary: "Ba gốc rễ của mọi việc lành: không tham, không sân, không si; đối lại là ba căn bản bất thiện tham, sân, si."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-16"
+    title: "Pe 8 (phần 16) - Phối hợp cách truyền đạt: \"Phước thiện tăng trưởng cho người bố thí\" (Tam Tạng Chỉ Nam)"
+  - slug: "pe8-phan-tich-kinh-phan-2"
+    title: "Pe 8 - Phân Tích Kinh (phần 2): ba trình tự, xoay vần với sự hoan hỷ, cái móc câu (Tam Tạng Chỉ Nam)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-7"
     title: "Pe 8 (phần 7) - Phối hợp cách truyền đạt: giải câu kệ \"Tâm của người nào giống như tảng đá\" (Tam Tạng Chỉ Nam)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-3"

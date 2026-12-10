@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-niet-ban-hero-v2.webp"
 group: nen-tang
 summary: "Sự an tịnh tuyệt đối, chấm dứt tham–sân–si và luân hồi khổ."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-16"
+    title: "Pe 8 (phần 16) - Phối hợp cách truyền đạt: \"Phước thiện tăng trưởng cho người bố thí\" (Tam Tạng Chỉ Nam)"
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-14"
+    title: "Pe 8 (phần 14) - Phối hợp cách truyền đạt: bốn hạng người xuôi dòng, ngược dòng, đứng vững, đến bờ kia (Tam Tạng Chỉ Nam)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-13"
     title: "Pe 8 (phần 13) - Phối hợp cách truyền đạt: \"Thế gian này bị đốt nóng\" và bốn điều trái khuấy (Tam Tạng Chỉ Nam)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-11"

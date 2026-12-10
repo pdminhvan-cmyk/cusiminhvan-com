@@ -4,6 +4,10 @@ type: thuat-ngu
 group: qua-vi
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-15"
+    title: "Pe 8 (phần 15) - Phối hợp cách truyền đạt: lợi ích của các pháp đã lóng tai nghe (Tam Tạng Chỉ Nam)"
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-14"
+    title: "Pe 8 (phần 14) - Phối hợp cách truyền đạt: bốn hạng người xuôi dòng, ngược dòng, đứng vững, đến bờ kia (Tam Tạng Chỉ Nam)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-12"
     title: "Pe 8 (phần 12) - Phối hợp cách truyền đạt: suy tính, xếp đặt, tiềm ẩn và chỗ trụ của thức (Tam Tạng Chỉ Nam)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-8"

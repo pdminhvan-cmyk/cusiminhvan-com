@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Phối Hợp Cách Truyền Đạt (phần 13)* (<span class="pali">Hāra&shy;sampāta</span>). Phần 13 là mục 7-14 của bản Việt: giải kinh "Thế gian này bị đốt nóng". Ba sự đốt nóng (tham, sân, si) gắn với ba loại xúc; người bị đốt nóng ôm lấy bốn điều trái khuấy và "nói rằng bệnh là tự ngã"; vì thỏa thích hữu nên khổ. Thấy đúng như thật bằng tuệ thì hữu ái được dứt, không thỏa thích phi hữu, đi đến Niết Bàn. Sau đó là các cách truyền đạt (thiếu sự chỉ bảo).
 
-> 🔗 **Liên hệ trên site:** Bài trước: [Pe 8 phần 12 - Phối Hợp Cách Truyền Đạt](/blog/pe8-phoi-hop-cach-truyen-dat-phan-12/). Kinh được giải: [Ud 3.10 - Kinh Thế Gian](/blog/ud3-10-kinh-the-gian/). Nền tảng: [Điên đảo](/tra-cuu/dien-dao/), [Thủ](/tra-cuu/thu-upadana/).
+> 🔗 **Liên hệ trên site:** Bài trước: [Pe 8 phần 12 - Phối Hợp Cách Truyền Đạt](/blog/pe8-phoi-hop-cach-truyen-dat-phan-12/); bài kế: [Pe 8 - phần 14](/blog/pe8-phoi-hop-cach-truyen-dat-phan-14/). Kinh được giải: [Ud 3.10 - Kinh Thế Gian](/blog/ud3-10-kinh-the-gian/). Nền tảng: [Điên đảo](/tra-cuu/dien-dao/), [Thủ](/tra-cuu/thu-upadana/).
 
 ## Mục lục Tam Tạng Chỉ Nam trên site
 

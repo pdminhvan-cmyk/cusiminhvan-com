@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tu-thuc-hero-v1.webp"
 group: than-tam
 summary: "Bốn loại đồ ăn giúp chúng sanh tồn tại và tái sanh: đoàn thực, xúc thực, tư niệm thực, thức thực."
 posts:
+  - slug: "pe8-phan-tich-kinh-phan-1"
+    title: "Pe 8 - Phân Tích Kinh (phần 1): bốn lối thực hành và phương pháp \"sự tiêu khiển của các sư tử\" (Tam Tạng Chỉ Nam)"
   - slug: "ne36-nguon-phat-khoi-phuong-phap"
     title: "Ne 36 - Nguồn Phát Khởi Phương Pháp (Cẩm Nang Học Phật)"
   - slug: "ne19-cach-truyen-dat-bang-su-xep-loai"

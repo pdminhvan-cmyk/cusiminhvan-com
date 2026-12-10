@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-giai-thoat-hero-v1.webp"
 group: qua-vi
 summary: "Sự thoát khỏi mọi trói buộc của tham, sân, si và vô minh; kinh chia làm tâm giải thoát (nhờ chỉ, ly tham) và tuệ giải thoát (nhờ quán, đoạn vô minh)."
 posts:
+  - slug: "pe8-phoi-hop-cach-truyen-dat-phan-15"
+    title: "Pe 8 (phần 15) - Phối hợp cách truyền đạt: lợi ích của các pháp đã lóng tai nghe (Tam Tạng Chỉ Nam)"
   - slug: "ne21-su-phoi-hop-cach-truyen-dat-bang-su-tim-hieu-phan-1"
     title: "Ne 21 - Sự Phối Hợp Cách Truyền Đạt Bằng Sự Tìm Hiểu, phần 1 (Cẩm Nang Học Phật)"
   - slug: "ne19-cach-truyen-dat-bang-su-xep-loai"
