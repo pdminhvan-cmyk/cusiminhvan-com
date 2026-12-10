@@ -4,6 +4,10 @@ type: thuat-ngu
 group: qua-vi
 summary: "Bậc đã đoạn tận lậu hoặc (tham–sân–si); thắng tri mà không nghĩ tưởng."
 posts:
+  - slug: "tha-ap5-ky-su-ve-truong-lao-mahakassapa"
+    title: "Tha-ap 5 - Ký Sự về Trưởng Lão Mahākassapa: cúng dường bảo tháp đức Phật Padumuttara (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap4-ky-su-ve-truong-lao-mahamoggallana"
+    title: "Tha-ap 4 - Ký Sự về Trưởng Lão Mahāmoggallāna: Long Vương Varuṇa cúng dường đức Phật Anomadassī (Thánh Nhân Ký Sự)"
   - slug: "thi-ap28-ky-su-ve-yasodhara"
     title: "Thi-ap 28 - Ký Sự về Yasodharā: người vợ đồng hành với Bồ Tát từ thời đức Phật Dīpaṅkara (Thánh Nhân Ký Sự)"
   - slug: "tha-ap3-ky-su-ve-truong-lao-sariputta"

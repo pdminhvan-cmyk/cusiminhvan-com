@@ -3,6 +3,10 @@ term: "Tôn giả Ānanda"
 type: nhan-vat
 summary: "Thị giả thân cận của Đức Phật; bạch Phật câu chuyện trong MN136."
 posts:
+  - slug: "tha-ap2-phat-doc-giac-ky-su"
+    title: "Tha-ap 2 - Phật Độc Giác Ký Sự: những bậc tự giác ngộ sống một mình như sừng tê giác (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap12-ky-su-ve-truong-lao-ananda"
+    title: "Tha-ap 12 - Ký Sự về Trưởng Lão Ānanda: dâng lọng báu che đức Phật Padumuttara, thọ ký làm thị giả (Thánh Nhân Ký Sự)"
   - slug: "thi-ap17-ky-su-ve-mahapajapati-gotami"
     title: "Thi-ap 17 - Ký Sự về Mahāpajāpatī Gotamī: lời từ biệt và sự viên tịch của người mẹ nuôi đức Phật (Thánh Nhân Ký Sự)"
   - slug: "tha-ap1-phat-toan-giac-ky-su"

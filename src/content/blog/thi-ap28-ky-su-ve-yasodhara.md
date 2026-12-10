@@ -20,11 +20,11 @@ draft: false
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Ký Sự về Yasodharā* (<span class="pali">Yasodharātherīapadāna</span>). Ký sự của Tỳ khưu ni Yasodharā (Thi-ap 28). Ở Rājagaha, bảy mươi tám tuổi, bà biết mạng sống sắp hết, dẫn đầu một trăm ngàn vị tỳ khưu ni đến xin đức Phật cho viên tịch, xin tha thứ lỗi lầm, thị hiện thần thông theo lời đức Phật, rồi kể những gì đã hy sinh qua nhiều kiếp vì mục đích giác ngộ của Ngài và tiền thân là thiếu nữ Sumittā thời đức Phật Dīpaṅkara.
 
-> 🔗 **Liên hệ trên site:** Tích ẩn sĩ Sumedha và nàng Sumittā kể từ phía đức Phật: [Bv 2 - Phần nói về Sumedha](/blog/bv2-phan-noi-ve-sumedha/). Ký sự trước: [Ký Sự về Mahāpajāpatī Gotamī](/blog/thi-ap17-ky-su-ve-mahapajapati-gotami/); mở đầu tập: [Phật Toàn Giác Ký Sự](/blog/tha-ap1-phat-toan-giac-ky-su/). Yasodharā không có kệ riêng trong Trưởng Lão Ni Kệ.
+> 🔗 **Liên hệ trên site:** Tích ẩn sĩ Sumedha và nàng Sumittā kể từ phía đức Phật: [Bv 2 - Phần nói về Sumedha](/blog/bv2-phan-noi-ve-sumedha/). Ký sự trước: [Ký Sự về Mahāpajāpatī Gotamī](/blog/thi-ap17-ky-su-ve-mahapajapati-gotami/); mở đầu tập: [Phật Toàn Giác Ký Sự](/blog/tha-ap1-phat-toan-giac-ky-su/); ký sự kế trên site: [Phật Độc Giác Ký Sự](/blog/tha-ap2-phat-doc-giac-ky-su/). Yasodharā không có kệ riêng trong Trưởng Lão Ni Kệ.
 
 ## Mục lục Thánh Nhân Ký Sự trên site
 
-- **Thánh Nhân Ký Sự (<span class="pali">Apadāna</span>):** [Tha-ap 1 - Phật Toàn Giác Ký Sự](/blog/tha-ap1-phat-toan-giac-ky-su/) · [Tha-ap 3 - Ký Sự về Trưởng Lão Sāriputta](/blog/tha-ap3-ky-su-ve-truong-lao-sariputta/) · [Thi-ap 17 - Ký Sự về Mahāpajāpatī Gotamī](/blog/thi-ap17-ky-su-ve-mahapajapati-gotami/) · **Thi-ap 28 - Ký Sự về Yasodharā** · các bài còn lại (sắp đăng; dự kiến 72 bài).
+- **Thánh Nhân Ký Sự (<span class="pali">Apadāna</span>):** [Tha-ap 1 - Phật Toàn Giác Ký Sự](/blog/tha-ap1-phat-toan-giac-ky-su/) · [Tha-ap 2 - Phật Độc Giác Ký Sự](/blog/tha-ap2-phat-doc-giac-ky-su/) · [Tha-ap 3 - Ký Sự về Trưởng Lão Sāriputta](/blog/tha-ap3-ky-su-ve-truong-lao-sariputta/) · [Tha-ap 4 - Ký Sự về Trưởng Lão Mahāmoggallāna](/blog/tha-ap4-ky-su-ve-truong-lao-mahamoggallana/) · [Tha-ap 5 - Ký Sự về Trưởng Lão Mahākassapa](/blog/tha-ap5-ky-su-ve-truong-lao-mahakassapa/) · [Tha-ap 12 - Ký Sự về Trưởng Lão Ānanda](/blog/tha-ap12-ky-su-ve-truong-lao-ananda/) · [Thi-ap 17 - Ký Sự về Mahāpajāpatī Gotamī](/blog/thi-ap17-ky-su-ve-mahapajapati-gotami/) · **Thi-ap 28 - Ký Sự về Yasodharā** · các bài còn lại (sắp đăng; dự kiến 72 bài).
 
 Tên các ký sự theo bản Việt của Tỳ khưu Indacanda; số thứ tự theo SuttaCentral: Tha-ap 1-563 (tha-ap1 Phật Toàn Giác, tha-ap2 Phật Độc Giác, tha-ap3 trở đi là các vị trưởng lão), Thi-ap 1-40 (các vị trưởng lão ni). Trên site, mỗi phẩm (10 ký sự) là một bài; các vị nổi bật có bài riêng.
 

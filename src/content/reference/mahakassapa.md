@@ -3,6 +3,8 @@ term: "Tôn giả Mahā Kassapa"
 type: nhan-vat
 summary: "Đại đệ tử của Đức Phật, bậc đầu-đà (khổ hạnh) đệ nhất; trong MN32 nêu lý tưởng tự hành và tán thán hạnh đầu-đà."
 posts:
+  - slug: "tha-ap5-ky-su-ve-truong-lao-mahakassapa"
+    title: "Tha-ap 5 - Ký Sự về Trưởng Lão Mahākassapa: cúng dường bảo tháp đức Phật Padumuttara (Thánh Nhân Ký Sự)"
   - slug: "pe4-su-tim-hieu-kinh"
     title: "Pe 4 - Sự Tìm Hiểu Kinh: khảo sát ô nhiễm, Thánh pháp, duyên và kinh được cho phép (Tam Tạng Chỉ Nam)"
   - slug: "mil7-5-pham-moi"

@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-nghiep-hero-v2.webp"
 group: nghiep-coi
 summary: "Hành động có chủ ý qua thân, khẩu, ý và quả báo của nó; chúng sanh là chủ nhân và thừa tự của nghiệp."
 posts:
+  - slug: "tha-ap4-ky-su-ve-truong-lao-mahamoggallana"
+    title: "Tha-ap 4 - Ký Sự về Trưởng Lão Mahāmoggallāna: Long Vương Varuṇa cúng dường đức Phật Anomadassī (Thánh Nhân Ký Sự)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-3"
     title: "Pe 8 (phần 3) - Phối hợp cách truyền đạt: giải câu kệ \"Các pháp có tâm là sự dẫn đầu\" (Tam Tạng Chỉ Nam)"
   - slug: "pe2-su-hinh-thanh-giao-ly-phan-4"

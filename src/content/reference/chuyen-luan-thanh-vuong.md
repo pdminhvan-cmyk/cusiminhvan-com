@@ -5,6 +5,10 @@ group: tang-doan
 aliases: ["Chuyển Luân Vương", "cakkavatti", "Chuyển luân Thánh vương"]
 summary: "Vị vua lý tưởng cai trị bằng Chánh pháp, đủ bảy món báu; một trong hai con đường của bậc có đủ ba mươi hai Đại nhân tướng."
 posts:
+  - slug: "tha-ap5-ky-su-ve-truong-lao-mahakassapa"
+    title: "Tha-ap 5 - Ký Sự về Trưởng Lão Mahākassapa: cúng dường bảo tháp đức Phật Padumuttara (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap12-ky-su-ve-truong-lao-ananda"
+    title: "Tha-ap 12 - Ký Sự về Trưởng Lão Ānanda: dâng lọng báu che đức Phật Padumuttara, thọ ký làm thị giả (Thánh Nhân Ký Sự)"
   - slug: "mil7-4-pham-dat"
     title: "Mil 7.4 - Phẩm Đất (Milinda Vấn Đạo, Pathavīvagga)"
   - slug: "mil6-3-12-cau-hoi-ve-noi-chua-dung-niet-ban"

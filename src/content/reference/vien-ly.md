@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-vien-ly-hero-v1.webp"
 group: tu-tap
 summary: "Sự xa lìa: thân xa chỗ ồn ào, tâm xa dục và pháp bất thiện; trong kinh, tám chi đạo và bảy giác chi được tu tập liên hệ đến viễn ly."
 posts:
+  - slug: "tha-ap2-phat-doc-giac-ky-su"
+    title: "Tha-ap 2 - Phật Độc Giác Ký Sự: những bậc tự giác ngộ sống một mình như sừng tê giác (Thánh Nhân Ký Sự)"
   - slug: "nidd2-23-dien-giai-kinh-sung-te-giac-phan-1"
     title: "Nidd 2.23 - Diễn Giải Kinh Sừng Tê Giác, phần 1 (Tiểu Diễn Giải)"
   - slug: "nidd1-7-dien-giai-kinh-tissa-metteyya"

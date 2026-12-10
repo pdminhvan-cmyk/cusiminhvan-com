@@ -3,6 +3,8 @@ term: "Đức Phật (Thế Tôn · Gotama)"
 type: nhan-vat
 summary: "Bậc Chánh Đẳng Giác, người thuyết MN1 tại Ukkaṭṭhā."
 posts:
+  - slug: "tha-ap12-ky-su-ve-truong-lao-ananda"
+    title: "Tha-ap 12 - Ký Sự về Trưởng Lão Ānanda: dâng lọng báu che đức Phật Padumuttara, thọ ký làm thị giả (Thánh Nhân Ký Sự)"
   - slug: "mil5-2-4-cau-hoi-ve-thoat-khoi-bay-than-chet"
     title: "Mil 5.2.4 - Câu Hỏi về Sự Thoát Khỏi Cái Bẫy của Thần Chết (Milinda Vấn Đạo, Maccupāsamuttipañha)"
   - slug: "mil5-2-3-cau-hoi-ve-so-hai-su-chet"

@@ -4,6 +4,8 @@ type: thuat-ngu
 group: tu-tap
 summary: "Từ (mang lại an vui) và Bi (làm vơi khổ đau) cho chúng sinh — phẩm chất cốt lõi của người tu."
 posts:
+  - slug: "tha-ap2-phat-doc-giac-ky-su"
+    title: "Tha-ap 2 - Phật Độc Giác Ký Sự: những bậc tự giác ngộ sống một mình như sừng tê giác (Thánh Nhân Ký Sự)"
   - slug: "mil5-4-6-cau-hoi-ve-loi-ich-cua-tam-tu"
     title: "Mil 5.4.6 - Câu Hỏi về Lợi Ích của Tâm Từ (Milinda Vấn Đạo, Mettābhāvanānisaṁsapañha)"
   - slug: "phap-hoa-14-pham-an-lac-hanh-t262"

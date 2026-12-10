@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-thien-tri-thuc-hero-v1.webp"
 group: tu-tap
 summary: "Bạn lành (kalyāṇamitta) giúp ta tu Bát Chánh Đạo; Đức Phật dạy đó là toàn bộ đời sống Phạm hạnh và tự nhận mình là bạn lành của chúng sanh."
 posts:
+  - slug: "tha-ap4-ky-su-ve-truong-lao-mahamoggallana"
+    title: "Tha-ap 4 - Ký Sự về Trưởng Lão Mahāmoggallāna: Long Vương Varuṇa cúng dường đức Phật Anomadassī (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap2-phat-doc-giac-ky-su"
+    title: "Tha-ap 2 - Phật Độc Giác Ký Sự: những bậc tự giác ngộ sống một mình như sừng tê giác (Thánh Nhân Ký Sự)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-10"
     title: "Pe 8 (phần 10) - Phối hợp cách truyền đạt: bốn hạng người bóng tối và ánh sáng (Tam Tạng Chỉ Nam)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-1"

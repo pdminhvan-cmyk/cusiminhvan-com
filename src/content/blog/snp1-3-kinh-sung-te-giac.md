@@ -87,6 +87,7 @@ Kinh Sừng Tê Giác không dạy ghét người. Kinh dạy không lệ thuộ
 
 - **Tiểu Diễn Giải:** [Nidd 2.23 - Diễn Giải Kinh Sừng Tê Giác (phần 1)](/blog/nidd2-23-dien-giai-kinh-sung-te-giac-phan-1/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Cūḷaniddesa, cnd23).
 - **Tiểu Diễn Giải:** [Nidd 2.23 - Diễn Giải Kinh Sừng Tê Giác (phần 2)](/blog/nidd2-23-dien-giai-kinh-sung-te-giac-phan-2/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Cūḷaniddesa, cnd23).
+- **Thánh Nhân Ký Sự:** [Tha-ap 2 - Phật Độc Giác Ký Sự](/blog/tha-ap2-phat-doc-giac-ky-su/): Paccekabuddhāpadāna lặp lại gần trọn loạt kệ của kinh này (Pāḷi tha-ap2:10-50) và thêm một kệ mở đầu về tâm từ.
 
 ## Tra cứu trong bài
 

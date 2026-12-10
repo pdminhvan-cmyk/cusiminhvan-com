@@ -131,6 +131,7 @@ Bài kệ của vị thị giả nhân hậu nhất có cả tình người: n�
 ## Đối chiếu các tạng
 
 - **Milinda Vấn Đạo:** [Mil 5.4.9 - Câu Hỏi về Sự Không Sợ Hãi của Bậc Lậu Tận](/blog/mil5-4-9-cau-hoi-ve-su-khong-so-hai-cua-bac-lau-tan/): năm trăm vị A-la-hán tránh ra khi voi Dhanapālaka lao đến Phật để đức tính của Ānanda được thể hiện (cùng nhân vật).
+- **Thánh Nhân Ký Sự:** [Tha-ap 12 - Ký Sự về Trưởng Lão Ānanda](/blog/tha-ap12-ky-su-ve-truong-lao-ananda/): ký sự của chính Tôn giả Ānanda: dâng lọng báu che đức Phật Padumuttara, được thọ ký làm thị giả đức Phật Gotama (cùng nhân vật).
 
 ## Tra cứu trong bài
 

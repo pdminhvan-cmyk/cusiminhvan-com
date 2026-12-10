@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tu-vo-luong-tam-hero-v1.webp"
 group: tu-tap
 summary: "Bốn tâm rộng lớn không hạn lượng: từ, bi, hỷ, xả, trải khắp các phương; còn gọi bốn Phạm trú."
 posts:
+  - slug: "tha-ap2-phat-doc-giac-ky-su"
+    title: "Tha-ap 2 - Phật Độc Giác Ký Sự: những bậc tự giác ngộ sống một mình như sừng tê giác (Thánh Nhân Ký Sự)"
   - slug: "pe8-phan-tich-kinh-phan-1"
     title: "Pe 8 - Phân Tích Kinh (phần 1): bốn lối thực hành và phương pháp \"sự tiêu khiển của các sư tử\" (Tam Tạng Chỉ Nam)"
   - slug: "ne6-cach-truyen-dat-bang-su-ket-noi"

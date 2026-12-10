@@ -9,6 +9,10 @@ image: "/images/posts/tra-cuu-luc-thong-hero-v1.webp"
 group: qua-vi
 summary: "Sáu thắng trí: thần túc, thiên nhĩ, tha tâm, túc mạng, thiên nhãn và lậu tận; thông thứ sáu, lậu tận, là giải thoát."
 posts:
+  - slug: "tha-ap4-ky-su-ve-truong-lao-mahamoggallana"
+    title: "Tha-ap 4 - Ký Sự về Trưởng Lão Mahāmoggallāna: Long Vương Varuṇa cúng dường đức Phật Anomadassī (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap12-ky-su-ve-truong-lao-ananda"
+    title: "Tha-ap 12 - Ký Sự về Trưởng Lão Ānanda: dâng lọng báu che đức Phật Padumuttara, thọ ký làm thị giả (Thánh Nhân Ký Sự)"
   - slug: "thi-ap28-ky-su-ve-yasodhara"
     title: "Thi-ap 28 - Ký Sự về Yasodharā: người vợ đồng hành với Bồ Tát từ thời đức Phật Dīpaṅkara (Thánh Nhân Ký Sự)"
   - slug: "thi-ap17-ky-su-ve-mahapajapati-gotami"

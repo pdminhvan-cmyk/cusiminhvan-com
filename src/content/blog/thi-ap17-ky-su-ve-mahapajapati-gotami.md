@@ -24,7 +24,7 @@ draft: false
 
 ## Mục lục Thánh Nhân Ký Sự trên site
 
-- **Thánh Nhân Ký Sự (<span class="pali">Apadāna</span>):** [Tha-ap 1 - Phật Toàn Giác Ký Sự](/blog/tha-ap1-phat-toan-giac-ky-su/) · [Tha-ap 3 - Ký Sự về Trưởng Lão Sāriputta](/blog/tha-ap3-ky-su-ve-truong-lao-sariputta/) · **Thi-ap 17 - Ký Sự về Mahāpajāpatī Gotamī** · [Thi-ap 28 - Ký Sự về Yasodharā](/blog/thi-ap28-ky-su-ve-yasodhara/) · các bài còn lại (sắp đăng; dự kiến 72 bài).
+- **Thánh Nhân Ký Sự (<span class="pali">Apadāna</span>):** [Tha-ap 1 - Phật Toàn Giác Ký Sự](/blog/tha-ap1-phat-toan-giac-ky-su/) · [Tha-ap 2 - Phật Độc Giác Ký Sự](/blog/tha-ap2-phat-doc-giac-ky-su/) · [Tha-ap 3 - Ký Sự về Trưởng Lão Sāriputta](/blog/tha-ap3-ky-su-ve-truong-lao-sariputta/) · [Tha-ap 4 - Ký Sự về Trưởng Lão Mahāmoggallāna](/blog/tha-ap4-ky-su-ve-truong-lao-mahamoggallana/) · [Tha-ap 5 - Ký Sự về Trưởng Lão Mahākassapa](/blog/tha-ap5-ky-su-ve-truong-lao-mahakassapa/) · [Tha-ap 12 - Ký Sự về Trưởng Lão Ānanda](/blog/tha-ap12-ky-su-ve-truong-lao-ananda/) · **Thi-ap 17 - Ký Sự về Mahāpajāpatī Gotamī** · [Thi-ap 28 - Ký Sự về Yasodharā](/blog/thi-ap28-ky-su-ve-yasodhara/) · các bài còn lại (sắp đăng; dự kiến 72 bài).
 
 Tên các ký sự theo bản Việt của Tỳ khưu Indacanda; số thứ tự theo SuttaCentral: Tha-ap 1-563 (tha-ap1 Phật Toàn Giác, tha-ap2 Phật Độc Giác, tha-ap3 trở đi là các vị trưởng lão), Thi-ap 1-40 (các vị trưởng lão ni). Trên site, mỗi phẩm (10 ký sự) là một bài; các vị nổi bật có bài riêng.
 

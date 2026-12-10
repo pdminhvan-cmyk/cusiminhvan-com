@@ -130,6 +130,10 @@ Vị trưởng lão khổ hạnh bậc nhất lại viết những câu thơ đ�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap 5 - Ký Sự về Trưởng Lão Mahākassapa](/blog/tha-ap5-ky-su-ve-truong-lao-mahakassapa/): ký sự của chính Tôn giả Mahākassapa: cúng dường bảo tháp đức Phật Padumuttara, bỏ tám mươi koṭi vàng xuất gia (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Hạnh đầu-đà](/tra-cuu/dau-da/) · [Kiêu mạn](/tra-cuu/kieu-man/) · [Mahākassapa](/tra-cuu/mahakassapa/)

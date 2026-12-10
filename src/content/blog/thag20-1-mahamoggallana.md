@@ -162,6 +162,7 @@ Bài kệ của vị thần thông bậc nhất lại xen nhiều lời về s�
 ## Đối chiếu các tạng
 
 - **Milinda Vấn Đạo:** [Mil 5.4.1 - Câu Hỏi về Thần Thông và Quả của Nghiệp](/blog/mil5-4-1-cau-hoi-ve-than-thong-va-qua-cua-nghiep/): câu hỏi đối chọi về cái chết của Tôn giả Mahāmoggallāna (cùng nhân vật).
+- **Thánh Nhân Ký Sự:** [Tha-ap 4 - Ký Sự về Trưởng Lão Mahāmoggallāna](/blog/tha-ap4-ky-su-ve-truong-lao-mahamoggallana/): ký sự của chính Tôn giả Mahāmoggallāna: tiền thân Long Vương Varuṇa thời đức Phật Anomadassī, ác nghiệp giết cha mẹ và thần thông lay động trái đất (cùng nhân vật).
 
 ## Tra cứu trong bài
 

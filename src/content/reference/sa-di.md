@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-sa-di-hero-v1.webp"
 group: tang-doan
 summary: "Người mới xuất gia chưa thọ đại giới, giữ mười giới và học hạnh dưới sự dìu dắt của thầy; người nữ gọi là Sa-di-ni."
-posts: []
+posts:
+  - slug: "tha-ap4-ky-su-ve-truong-lao-mahamoggallana"
+    title: "Tha-ap 4 - Ký Sự về Trưởng Lão Mahāmoggallāna: Long Vương Varuṇa cúng dường đức Phật Anomadassī (Thánh Nhân Ký Sự)"
 related: []
 updated: 2026-11-27
 pali: "sāmaṇera"

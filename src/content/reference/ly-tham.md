@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-ly-tham-hero-v1.webp"
 group: tu-tap
 summary: "Sự phai nhạt và lìa bỏ tham ái đối với các pháp; theo kinh, ly tham do yếm ly mà có, và là duyên trực tiếp của giải thoát."
-posts: []
+posts:
+  - slug: "tha-ap2-phat-doc-giac-ky-su"
+    title: "Tha-ap 2 - Phật Độc Giác Ký Sự: những bậc tự giác ngộ sống một mình như sừng tê giác (Thánh Nhân Ký Sự)"
 related: []
 updated: 2026-11-27
 pali: "virāga"

@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-bat-giai-thoat-hero-v1.webp"
 group: tu-tap
 summary: "Tám tầng thiền định giải thoát dần khỏi sắc tưởng: ba giải thoát liên hệ sắc, bốn xứ vô sắc, và cuối cùng là Diệt thọ tưởng định."
-posts: []
+posts:
+  - slug: "tha-ap12-ky-su-ve-truong-lao-ananda"
+    title: "Tha-ap 12 - Ký Sự về Trưởng Lão Ānanda: dâng lọng báu che đức Phật Padumuttara, thọ ký làm thị giả (Thánh Nhân Ký Sự)"
 related: []
 updated: 2026-11-27
 pali: "aṭṭha vimokkhā"
