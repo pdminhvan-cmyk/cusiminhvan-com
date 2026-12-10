@@ -4,6 +4,10 @@ type: thuat-ngu
 group: tu-tap
 summary: "Ít ham muốn và biết đủ — nếp sống giản dị giúp tâm an, giảm khổ."
 posts:
+  - slug: "ja21-30-pham-son-duong"
+    title: "Bổn Sanh Ja 21-30: Phẩm Sơn Dương (Kuruṅgavagga)"
+  - slug: "ja1-10-pham-khong-loi-lam"
+    title: "Bổn Sanh Ja 1-10: Phẩm Không Lỗi Lầm (Apaṇṇakavagga)"
   - slug: "tha-ap5-ky-su-ve-truong-lao-mahakassapa"
     title: "Tha-ap 5 - Ký Sự về Trưởng Lão Mahākassapa: cúng dường bảo tháp đức Phật Padumuttara (Thánh Nhân Ký Sự)"
   - slug: "mil7-6-pham-su-tu"

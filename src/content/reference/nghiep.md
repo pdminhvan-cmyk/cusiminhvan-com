@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-nghiep-hero-v2.webp"
 group: nghiep-coi
 summary: "Hành động có chủ ý qua thân, khẩu, ý và quả báo của nó; chúng sanh là chủ nhân và thừa tự của nghiệp."
 posts:
+  - slug: "ja11-20-pham-gioi"
+    title: "Bổn Sanh Ja 11-20: Phẩm Giới (Sīlavagga)"
   - slug: "tha-ap-pham-39-pham-avantaphala"
     title: "Tha-ap phẩm 39 - Phẩm Avaṇṭaphala: dâng trái cây, Tôn giả Soṇa Koṭivīsa, và Pubbakammapilotika, đức Phật kể những nghiệp cũ còn chín muồi (Thánh Nhân Ký Sự)"
   - slug: "tha-ap8-ky-su-ve-truong-lao-upali"

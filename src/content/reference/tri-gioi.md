@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-tri-gioi-hero-v1.webp"
 group: dai-thua
 summary: "Giữ giới trọn vẹn như giữ mạng sống; ba-la-mật thứ hai."
 posts:
+  - slug: "ja11-20-pham-gioi"
+    title: "Bổn Sanh Ja 11-20: Phẩm Giới (Sīlavagga)"
   - slug: "tha-ap-pham-2-pham-sihasanadayaka"
     title: "Tha-ap phẩm 2 - Phẩm Sīhāsanadāyaka: Nanda, Cullapanthaka, Rāhula, Raṭṭhapāla và sáu ký sự khác (Thánh Nhân Ký Sự)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-16"

@@ -203,7 +203,7 @@ Chi tiết vua Nimi **từ chối** ở lại thiên giới để về giữ B�
 ## Đối chiếu các tạng
 
 - **Hán tạng:** bản tương đương là **Trung A-hàm 67** — [Kinh Đại Thiên Nại Lâm](/blog/ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh/) (đã đăng). Bản Hán khai triển Makhàdeva thành Chuyển luân vương đủ bảy báu + bốn như ý túc, thay cỗ xe nghìn ngựa bằng **nghìn voi**, và không có đoạn Kaḷāra Janaka; bảng đối chiếu chi tiết nằm ở bài MA67.
-- **Bổn Sanh (Jātaka):** chuyện vua Maghadeva được kể lại trong <span class="deva" lang="pi-Deva">मखादेव जातक</span> *Makhādeva Jātaka* (Jā 9); chuyện vua Nimi lên thiên giới là <span class="deva" lang="pi-Deva">निमि जातक</span> *Nimi Jātaka* (Jā 541) — Chú giải MN83 dẫn nhiều kệ ngôn từ đây.
+- **Bổn Sanh (Jātaka):** chuyện vua Maghadeva được kể lại trong <span class="deva" lang="pi-Deva">मखादेव जातक</span> *Makhādeva Jātaka* (Jā 9); chuyện vua Nimi lên thiên giới là <span class="deva" lang="pi-Deva">निमि जातक</span> *Nimi Jātaka* (Jā 541) — Chú giải MN83 dẫn nhiều kệ ngôn từ đây. Bài kệ Ja 9 (Pāḷi kèm bản Việt Tỳ khưu Indacanda) có trên site: [Bổn Sanh Ja 1-10, Phẩm Không Lỗi Lầm](/blog/ja1-10-pham-khong-loi-lam/).
 - **Kinh liên hệ trong tạng Pāḷi:** motif "thiên sứ" được khai triển rộng trong MN130 (Kinh Thiên Sứ) và AN 3.36.
 - **English:** *About King Maghadeva* (Bhikkhu Sujato).
 - **Hạnh Tạng:** [Cp 6 - Hạnh của Đức Vua Nimi](/blog/cp6-hanh-cua-duc-vua-nimi/), bài kệ Hạnh Tạng về bốn sảnh đường bố thí của vua Nimi ở Mithilā.

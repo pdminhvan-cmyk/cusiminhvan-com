@@ -5,6 +5,8 @@ group: qua-vi
 aliases: ["Dự lưu", "Tu-đà-hoàn", "sotāpanna", "Nhập lưu"]
 summary: "Bậc Thánh thứ nhất trong bốn quả: người đã “vào dòng” Thánh đạo; Hán phiên âm Tu-đà-hoàn. Trong MA28, Xá-lợi-phất trấn an Cấp Cô Độc vì ông vốn đã chứng quả này."
 posts:
+  - slug: "ja1-10-pham-khong-loi-lam"
+    title: "Bổn Sanh Ja 1-10: Phẩm Không Lỗi Lầm (Apaṇṇakavagga)"
   - slug: "tha-ap12-ky-su-ve-truong-lao-ananda"
     title: "Tha-ap 12 - Ký Sự về Trưởng Lão Ānanda: dâng lọng báu che đức Phật Padumuttara, thọ ký làm thị giả (Thánh Nhân Ký Sự)"
   - slug: "pe8-phoi-hop-cach-truyen-dat-phan-14"

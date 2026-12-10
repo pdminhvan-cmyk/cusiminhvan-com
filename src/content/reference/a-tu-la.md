@@ -8,7 +8,9 @@ type: thuat-ngu
 image: "/images/posts/tra-cuu-a-tu-la-hero-v1.webp"
 group: nghiep-coi
 summary: "Loài chúng sanh có thần lực, hiếu chiến, đối địch với chư Thiên cõi Ba mươi ba; Hán tạng xếp thành một đường trong lục đạo."
-posts: []
+posts:
+  - slug: "ja31-40-pham-to-chim-con"
+    title: "Bổn Sanh Ja 31-40: Phẩm Tổ Chim Con (Kulāvakavagga)"
 related: []
 updated: 2026-11-27
 pali: "asura"

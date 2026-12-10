@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-duc-tham-hero-v1.webp"
 group: phien-nao
 summary: "Kiết sử thứ tư trong năm hạ phần kiết sử: lòng tham đắm các dục của năm giác quan; Nhất lai làm mỏng, Bất lai đoạn tận."
 posts:
+  - slug: "ja11-20-pham-gioi"
+    title: "Bổn Sanh Ja 11-20: Phẩm Giới (Sīlavagga)"
   - slug: "ne4-cach-truyen-dat-bang-su-chi-bao"
     title: "Ne 4 - Cách Truyền Đạt Bằng Sự Chỉ Bảo (Cẩm Nang Học Phật)"
   - slug: "nidd2-23-dien-giai-kinh-sung-te-giac-phan-1"

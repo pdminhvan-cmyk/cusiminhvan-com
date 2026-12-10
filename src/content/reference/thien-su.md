@@ -5,6 +5,8 @@ group: nghiep-coi
 aliases: ["devadūta", "sứ giả cõi trời", "sứ giả thần chết"]
 summary: "Hình ảnh 'sứ giả' cảnh tỉnh con người về già - bệnh - chết. Trong MN83, sợi tóc bạc là thiên sứ báo tuổi già; Chú giải giải 'deva' ở đây là thần chết (maccu)."
 posts:
+  - slug: "ja1-10-pham-khong-loi-lam"
+    title: "Bổn Sanh Ja 1-10: Phẩm Không Lỗi Lầm (Apaṇṇakavagga)"
   - slug: "ma64-kinh-thien-su-thien-su-kinh"
     title: "MA64 - Kinh Thiên Sứ (Trung A-hàm 64)"
   - slug: "ma67-kinh-dai-thien-nai-lam-dai-thien-lam-kinh"

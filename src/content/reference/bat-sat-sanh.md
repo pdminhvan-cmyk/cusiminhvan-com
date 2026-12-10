@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-bat-sat-sanh-hero-v1.webp"
 group: nghiep-coi
 summary: "Giới thứ nhất: từ bỏ giết hại sinh mạng, bỏ trượng bỏ kiếm, sống có lòng từ với mọi loài; theo MN 135 là nhân của sống lâu."
 posts:
+  - slug: "ja11-20-pham-gioi"
+    title: "Bổn Sanh Ja 11-20: Phẩm Giới (Sīlavagga)"
   - slug: "mil6-1-9-cau-hoi-ve-su-song-cua-nuoc"
     title: "Mil 6.1.9 - Câu Hỏi về Việc Có Sinh Mạng và Sự Sống của Nước (Milinda Vấn Đạo, Udakasattajīvapañha)"
   - slug: "mil5-5-5-cau-hoi-ve-lomasakassapa"

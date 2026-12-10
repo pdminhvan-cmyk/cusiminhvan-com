@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-chanh-ngu-hero-v1.webp"
 group: tu-tap
 summary: "Chi thứ ba của Bát Chánh Đạo: từ bỏ nói láo, nói hai lưỡi, nói lời độc ác, nói lời phù phiếm."
 posts:
+  - slug: "ja21-30-pham-son-duong"
+    title: "Bổn Sanh Ja 21-30: Phẩm Sơn Dương (Kuruṅgavagga)"
   - slug: "mil5-3-4-cau-hoi-ve-loi-noi-gay-gat"
     title: "Mil 5.3.4 - Câu Hỏi về Bản Thể của Lời Nói Gay Gắt (Milinda Vấn Đạo, Pharusavācābhāvapañha)"
 related: []
