@@ -97,6 +97,10 @@ Một lời thỉnh về quê nhưng đầy hình ảnh gieo trồng và hy vọ
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 4 - Phẩm Kuṇḍadhāna (Tha-ap 33-42)](/blog/tha-ap-pham-4-pham-kundadhana/): trong phẩm Kuṇḍadhāna có ký sự của chính Tôn giả Kāḷudāyī (Tha-ap 36): dâng sen hồng, sen xanh, hoa nhài và cơm lên đức Phật Padumuttara, được thọ ký là "nguồn đem lại niềm hoan hỷ cho dòng họ Sakya" (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Đức Phật](/tra-cuu/duc-phat/) · [Niết-bàn](/tra-cuu/niet-ban/)

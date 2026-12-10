@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-uposatha-hero-v1.webp"
 group: tu-tap
 summary: "Ngày trai giới định kỳ (14, 15 và mồng 8 mỗi nửa tháng), người cư sĩ giữ tám giới trong một ngày một đêm, theo gương các vị A-la-hán."
 posts:
+  - slug: "thi-ap-pham-2-pham-ekuposathika"
+    title: "Thi-ap phẩm 2 - Phẩm Ekuposathikā: Bát quan trai, hoa salala, chỗ ngồi giữa trưa, năm ngọn đèn và Paṭācārā (Thánh Nhân Ký Sự)"
   - slug: "mil6-3-3-cau-hoi-ve-thien-hay-bat-thien-manh-hon"
     title: "Mil 6.3.3 - Câu Hỏi về Thiện hay Bất Thiện Mạnh Hơn (Milinda Vấn Đạo, Kusalākusalabalavatarapañha)"
   - slug: "mil6-1-8-cau-hoi-ve-gioi-hanh-toi"

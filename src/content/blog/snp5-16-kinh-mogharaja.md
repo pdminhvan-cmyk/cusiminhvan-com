@@ -73,6 +73,7 @@ Câu trả lời ngắn nhưng trọn: thấy thế giới là trống không, g
 
 - **Milinda Vấn Đạo:** [Mil 5.3.3 - Câu Hỏi về Việc Biểu Lộ Vật Được Che Giấu sau Lớp Vải](/blog/mil5-3-3-cau-hoi-ve-tuong-ma-am-tang/): Phật không đáp Mogharāja đến lần thứ ba để làm lắng ngã mạn (cùng sự kiện).
 - **Tiểu Diễn Giải:** [Nidd 2.19 - Diễn Giải Câu Hỏi của Mogharāja](/blog/nidd2-19-dien-giai-cau-hoi-cua-mogharaja/): bản chú giải cổ trong chính tạng giải từng câu kệ của kinh này (Cūḷaniddesa, cnd19).
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 4 - Phẩm Kuṇḍadhāna (Tha-ap 33-42)](/blog/tha-ap-pham-4-pham-kundadhana/): trong phẩm Kuṇḍadhāna có ký sự của chính Tôn giả Mogharāja (Tha-ap 37): ngợi ca trí tuệ đức Phật Atthadassī bằng ví dụ tấm lưới mắt nhỏ, dâng mật ong (cùng nhân vật).
 
 ## Tra cứu trong bài
 

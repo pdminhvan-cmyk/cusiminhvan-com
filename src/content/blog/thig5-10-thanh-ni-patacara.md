@@ -93,6 +93,10 @@ Những việc rất thường (rửa chân, nhìn nước chảy, khều tim đ
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Thi-ap phẩm 2 - Phẩm Ekuposathikā (Thi-ap 11-20)](/blog/thi-ap-pham-2-pham-ekuposathika/): ký sự của chính bà Paṭācārā (Thi-ap 20): phát nguyện thời đức Phật Padumuttara, mất chồng con bên sông lũ, lời đức Phật "không có những người con trai... trong việc bảo vệ", đứng đầu các vị ni trì Luật (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Trì giới](/tra-cuu/tri-gioi/) · [Tinh tấn](/tra-cuu/tinh-tan/) · [Chánh định](/tra-cuu/chanh-dinh/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Vô thường](/tra-cuu/vo-thuong/)

@@ -5,6 +5,8 @@ group: nghiep-coi
 aliases: ["Tusita", "Đâu-suất", "Đâu-suất thiên"]
 summary: "Một cõi trời thuộc Dục giới; nơi ông Cấp Cô Độc tái sinh sau khi mệnh chung (MN143)."
 posts:
+  - slug: "tha-ap-pham-5-pham-upali"
+    title: "Tha-ap phẩm 5 - Phẩm Upāli: Bhāgineyya-Upāli, Soṇa, Bhaddiya, Subhadda, Cunda và các ký sự (Thánh Nhân Ký Sự)"
   - slug: "thi-ap-pham-1-pham-sumedha"
     title: "Thi-ap phẩm 1 - Phẩm Sumedhā: mười ký sự đầu của các vị Trưởng Lão Ni (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-1-pham-phat"

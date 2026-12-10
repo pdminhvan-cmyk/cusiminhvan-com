@@ -110,6 +110,10 @@ Bài kệ đặt hai cảnh cạnh nhau: ông vua có đủ mà sống trong s�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 5 - Phẩm Upāli (Tha-ap 43-52)](/blog/tha-ap-pham-5-pham-upali/): trong phẩm Upāli có ký sự của chính Tôn giả Bhaddiya Kāḷigodhāputta (Tha-ap 45): dâng ghế bành vàng và bữa ăn lên đức Phật Padumuttara, được thọ ký là người có gia tộc cao sang (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Xuất gia](/tra-cuu/xuat-gia/) · [Chánh niệm](/tra-cuu/chanh-niem/)

@@ -4,6 +4,8 @@ type: nhan-vat
 aliases: ["Cunda samaṇuddesa", "Cūḷa Cunda", "Mahācunda"]
 summary: "Vị sa-di báo tin Kỳ-na giáo chia rẽ sau khi Nigaṇṭha Nāṭaputta tạ thế; theo Chú giải là em của Tôn giả Sāriputta, duyên khởi của Kinh Làng Sama (MN104)."
 posts:
+  - slug: "tha-ap-pham-5-pham-upali"
+    title: "Tha-ap phẩm 5 - Phẩm Upāli: Bhāgineyya-Upāli, Soṇa, Bhaddiya, Subhadda, Cunda và các ký sự (Thánh Nhân Ký Sự)"
   - slug: "mil5-3-6-cau-hoi-ve-qua-bau-lon-cua-mon-thi-thuc"
     title: "Mil 5.3.6 - Câu Hỏi về Quả Báu Lớn của Món Thí Thực (Milinda Vấn Đạo, Piṇḍapātamahapphalapañha)"
   - slug: "ma196-kinh-chau-na-chu-na-kinh"

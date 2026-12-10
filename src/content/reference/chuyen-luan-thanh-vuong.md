@@ -5,6 +5,14 @@ group: tang-doan
 aliases: ["Chuyển Luân Vương", "cakkavatti", "Chuyển luân Thánh vương"]
 summary: "Vị vua lý tưởng cai trị bằng Chánh pháp, đủ bảy món báu; một trong hai con đường của bậc có đủ ba mươi hai Đại nhân tướng."
 posts:
+  - slug: "thi-ap-pham-2-pham-ekuposathika"
+    title: "Thi-ap phẩm 2 - Phẩm Ekuposathikā: Bát quan trai, hoa salala, chỗ ngồi giữa trưa, năm ngọn đèn và Paṭācārā (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-6-pham-bijani"
+    title: "Tha-ap phẩm 6 - Phẩm Bījanī: chiếc quạt, nước thơm, con ngựa, ngọn cờ, đóa sen và cội Bồ Đề (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-5-pham-upali"
+    title: "Tha-ap phẩm 5 - Phẩm Upāli: Bhāgineyya-Upāli, Soṇa, Bhaddiya, Subhadda, Cunda và các ký sự (Thánh Nhân Ký Sự)"
+  - slug: "tha-ap-pham-4-pham-kundadhana"
+    title: "Tha-ap phẩm 4 - Phẩm Kuṇḍadhāna: Kuṇḍadhāna, Sāgata, Mahākaccāna, Kāḷudāyī, Mogharāja và năm ký sự ngắn (Thánh Nhân Ký Sự)"
   - slug: "thi-ap-pham-1-pham-sumedha"
     title: "Thi-ap phẩm 1 - Phẩm Sumedhā: mười ký sự đầu của các vị Trưởng Lão Ni (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-2-pham-sihasanadayaka"

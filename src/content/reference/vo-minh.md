@@ -9,6 +9,8 @@ image: "/images/posts/tra-cuu-vo-minh-hero-v1.webp"
 group: phien-nao
 summary: "Chi đầu của mười hai nhân duyên: không rõ biết bốn sự thật về khổ; vô minh duyên hành."
 posts:
+  - slug: "tha-ap-pham-4-pham-kundadhana"
+    title: "Tha-ap phẩm 4 - Phẩm Kuṇḍadhāna: Kuṇḍadhāna, Sāgata, Mahākaccāna, Kāḷudāyī, Mogharāja và năm ký sự ngắn (Thánh Nhân Ký Sự)"
   - slug: "pe8-phan-tich-kinh-phan-2"
     title: "Pe 8 - Phân Tích Kinh (phần 2): ba trình tự, xoay vần với sự hoan hỷ, cái móc câu (Tam Tạng Chỉ Nam)"
   - slug: "pe8-phan-tich-kinh-phan-1"
