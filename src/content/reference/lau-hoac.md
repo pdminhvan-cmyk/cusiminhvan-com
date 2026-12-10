@@ -5,6 +5,8 @@ group: phien-nao
 aliases: ["lậu hoặc", "āsava", "lậu", "ô nhiễm ngấm ngầm"]
 summary: "Những phiền não 'chảy rỉ' ngấm ngầm trong tâm, ủ lâu như men rượu; kinh thường nêu ba loại: dục lậu, hữu lậu, vô minh lậu (gộp thêm tà kiến lậu thành bốn)."
 posts:
+  - slug: "tha-ap-pham-22-pham-hatthi"
+    title: "Tha-ap phẩm 22 - Phẩm Hatthi: dâng voi quý, đôi dép, quạt lá cọ, vải choàng trải đường cho đức Phật bước lên (Thánh Nhân Ký Sự)"
   - slug: "tha-ap-pham-1-pham-phat"
     title: "Tha-ap phẩm 1 - Phẩm Phật: Anuruddha, Puṇṇa, Koṇḍañña, Piṇḍola, Revata và các ký sự mở đầu (Thánh Nhân Ký Sự)"
   - slug: "tha-ap4-ky-su-ve-truong-lao-mahamoggallana"

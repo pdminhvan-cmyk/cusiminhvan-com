@@ -194,6 +194,10 @@ Phẩm cuối Nhóm Hai có nhiều giọng: lời khuyên người trẻ, tri t
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần lời bình và ý nghĩa là biên soạn của người học.*
 
+## Đối chiếu các tạng
+
+- **Thánh Nhân Ký Sự:** [Tha-ap phẩm 22 - Phẩm Hatthi (Tha-ap 213-222)](/blog/tha-ap-pham-22-pham-hatthi/): trong phẩm Hatthi có ký sự Saṇṭhita (Tha-ap 218, Pāḷi Sandhita): hai kệ tưởng niệm đức Phật dưới cội Assattha trùng với kệ của Tôn giả Sandhita (Thag 2.49); Chú giải Trưởng Lão Tăng Kệ ghi các kệ ấy cũng là kệ Apadāna của vị này (cùng nhân vật).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [A-la-hán](/tra-cuu/a-la-han/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Lậu hoặc](/tra-cuu/lau-hoac/) · [Tứ diệu đế](/tra-cuu/tu-dieu-de/)
