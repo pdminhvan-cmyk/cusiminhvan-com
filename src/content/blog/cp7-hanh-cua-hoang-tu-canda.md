@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Hoàng Tử Canda* (<span class="pali">Canda&shy;kumāra&shy;cariya</span>). Hoàng tử Canda thoát khỏi cuộc lễ tế thần, xúc động, liền làm cuộc đại thí. Khi không có người xứng đáng để cho, Ngài không ăn uống đến năm sáu đêm. Như người buôn đem hàng đến nơi lời nhiều, Ngài bố thí kiếp này qua kiếp khác.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 544. Site chưa có bài Bổn Sanh (Jātaka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 544. Bài trên site: [Bổn Sanh Ja 544, Quan Tế Tự Khaṇḍahāla](/blog/ja544-bon-sanh-quan-te-tu-khandahala/) (Mahāsaṅgīti gọi là Candakumārajātaka; bản Việt Indacanda gọi là Bổn Sanh Quan Tế Tự Khaṇḍahāla).
 
 ## Mục lục Hạnh Tạng trên site
 

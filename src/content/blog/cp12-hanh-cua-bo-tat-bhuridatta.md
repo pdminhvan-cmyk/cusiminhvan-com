@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Bhūridatta* (<span class="pali">Bhūri&shy;datta&shy;cariya</span>). Bhūridatta có đại thần lực, sau khi lên cõi trời cùng Đại Vương Virūpakkha, quyết thọ trì giới, nằm trên gò mối, để ai cần da thịt gân xương thì cứ lấy. Kẻ vô ơn Ālambana bắt Ngài bỏ vào giỏ làm trò vui; Ngài không giận vì sợ đứt giới.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 543 (Bhūridatta) và ghi tương đương đầy đủ với Cp 20 trong chính Hạnh Tạng. Site chưa có bài Bổn Sanh (Jātaka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 543 (Bhūridatta) và ghi tương đương đầy đủ với Cp 20 trong chính Hạnh Tạng. Bài trên site: [Bổn Sanh Ja 543, Long Vương Bhūridatta](/blog/ja543-bon-sanh-long-vuong-bhuridatta/) (bản Việt Indacanda gọi là chuyện thứ sáu của Nhóm Lớn).
 
 ## Mục lục Hạnh Tạng trên site
 
