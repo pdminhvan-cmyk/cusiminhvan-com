@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Kinh Đồng Phạm Thiên* (<span class="pali">Sabrahmakasutta</span>). Đức Phật dạy: "Phạm thiên, này các Tỷ-kheo, là đồng nghĩa với mẹ cha", vì mẹ cha "nuôi chúng lớn, dưỡng dục chúng, giới thiệu chúng vào đời."
 
-> 📖 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương cho Iti 106. Về đạo hiếu xem [Hiếu đạo](/tra-cuu/hieu-dao/); về người con biết ơn xem thêm [Pháp Cú 43](/blog/phap-cu-43-tam-chanh-huong-lam-dieu-tot-hon-me-cha/).
+> 📖 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương cho Iti 106. Về đạo hiếu xem [Hiếu đạo](/tra-cuu/hieu-dao/); về người con biết ơn xem thêm [Pháp Cú 43](/blog/phap-cu-43-tam-chanh-huong-lam-dieu-tot-hon-me-cha/). SuttaCentral cũng liệt kê Ja 532 là tương đương: [Bổn Sanh Ja 532, Soṇa và Nanda](/blog/ja532-bon-sanh-sona-va-nanda/).
 
 ## Mục lục Phật Thuyết Như Vậy trên site
 

@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Sói Đầu* (<span class="pali">Khallāṭiyapetivatthu</span>). Nữ ngạ quỷ sống trong cung điện mà không dám bước ra vì "Bị trần truồng". Nàng từ chối tấm choàng trao tận tay, xin các thương buôn choàng y cho một cư sĩ rồi hồi hướng. Phước xưa từ "cái bánh mè" sắp hết: "Bốn tháng nữa, tôi sẽ chết."
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Pv 10 trùng các kệ mô tả địa ngục với [Pv 19 - Chuyện Ngạ Quỷ Dhanapāla](/blog/pv19-chuyen-nga-quy-dhanapala/) và [Pv 38 - Chuyện Ngạ Quỷ Nandaka](/blog/pv38-chuyen-nga-quy-nandaka/); đoạn đại địa ngục bốn góc bốn cửa có trong [MN 130 - Kinh Thiên Sứ](/blog/mn130-kinh-thien-su-devaduta/) (nhắc đến), cũng được nhắc ở MN 129 và AN 3.36.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Pv 10 trùng các kệ mô tả địa ngục với [Pv 19 - Chuyện Ngạ Quỷ Dhanapāla](/blog/pv19-chuyen-nga-quy-dhanapala/) và [Pv 38 - Chuyện Ngạ Quỷ Nandaka](/blog/pv38-chuyen-nga-quy-nandaka/); đoạn đại địa ngục bốn góc bốn cửa có trong [MN 130 - Kinh Thiên Sứ](/blog/mn130-kinh-thien-su-devaduta/) (nhắc đến), cũng được nhắc ở MN 129 và AN 3.36. SuttaCentral cũng liệt kê Ja 530 ở mức nhắc đến: [Bổn Sanh Ja 530, Ẩn Sĩ Saṅkicca](/blog/ja530-bon-sanh-an-si-sankicca/).
 
 ## Mục lục Ngạ Quỷ Sự trên site
 

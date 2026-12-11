@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** Một vị Bà-la-môn tin rằng "nhờ vào việc tắm gội bằng nước cũng được thoát khỏi nghiệp ác". Thánh ni Puṇṇā đáp: nếu vậy "tất cả các con ếch, các con rùa" đều sẽ lên cõi Trời. Cuối bài, ông nói: "Hôm nay, tôi là vị Bà-la-môn thật sự."
 
-> 📚 **Kinh tương đương (theo SuttaCentral):** Therī Apadāna 38 (thi-ap38) và Jātaka 530 (ja530, đối chiếu một kệ), chưa có bài trên site. Lời khuyên quy y ở cuối bài cũng thấy trong [Pháp Cú 188-192](/blog/phap-cu-188-192-quy-y-tam-bao-va-tu-de-moi-la-an-on/).
+> 📚 **Kinh tương đương (theo SuttaCentral):** Therī Apadāna 38 (thi-ap38) và Jātaka 530 (ja530, đối chiếu một kệ), chưa có bài trên site. Lời khuyên quy y ở cuối bài cũng thấy trong [Pháp Cú 188-192](/blog/phap-cu-188-192-quy-y-tam-bao-va-tu-de-moi-la-an-on/). SuttaCentral cũng liệt kê Ja 530 là tương đương: [Bổn Sanh Ja 530, Ẩn Sĩ Saṅkicca](/blog/ja530-bon-sanh-an-si-sankicca/).
 
 ## Mục lục Trưởng Lão Ni Kệ trên site
 

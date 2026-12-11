@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Hiền trí Soṇa* (<span class="pali">Soṇa&shy;paṇḍita&shy;cariya</span>). Soṇa sinh trong nhà giàu ở thành Brahmavaḍḍhana, thấy thế gian mù tối nên chỉ mong lìa nhà vào rừng. Ngài khước từ lời mời hưởng dục lạc của thân quyến. Em trai Nanda học theo anh, và cả hai cùng cha mẹ bỏ của cải đi vào rừng lớn. Bài khép lại nhóm xuất ly.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 532. Site chưa có bài Bổn Sanh (Jātaka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 532. Site chưa có bài Bổn Sanh (Jātaka) tương ứng. SuttaCentral liệt kê Ja 532 là cùng chuyện: [Bổn Sanh Ja 532, Soṇa và Nanda](/blog/ja532-bon-sanh-sona-va-nanda/).
 
 ## Mục lục Hạnh Tạng trên site
 

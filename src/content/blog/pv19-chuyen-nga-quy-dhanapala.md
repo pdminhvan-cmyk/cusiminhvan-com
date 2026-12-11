@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Dhanapāla* (<span class="pali">Dhanapālaseṭṭhipetavatthu</span>). Dhanapāla có "tám mươi xe tải vàng thô" nhưng "Tôi đóng cửa lớn rồi mới ăn", lại cản người khác bố thí. Sau khi chết: "Năm mươi lăm năm kể từ khi tôi đã qua đời, tôi không biết đến việc đã được ăn hay là đã được uống nước", và bốn tháng nữa sẽ rơi địa ngục.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Pv 19 trùng các kệ địa ngục với [Pv 10 - Chuyện Ngạ Quỷ Sói Đầu](/blog/pv10-chuyen-nga-quy-soi-dau/) và [Pv 38 - Chuyện Ngạ Quỷ Nandaka](/blog/pv38-chuyen-nga-quy-nandaka/); đoạn đại địa ngục có trong [MN 130 - Kinh Thiên Sứ](/blog/mn130-kinh-thien-su-devaduta/) (nhắc đến). Kệ chớ làm ác dầu lộ liễu hay khuất lấp có liên hệ với Thag 6.5 và Udānavarga 3 (nhắc đến); về keo kiệt xem [Pháp Cú 177](/blog/phap-cu-177-keo-kiet-khong-sinh-thien-bac-tri-tuy-hy-bo-thi/) và [Pháp Cú 127](/blog/phap-cu-127-khong-noi-nao-tron-thoat-qua-ac-nghiep/).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Pv 19 trùng các kệ địa ngục với [Pv 10 - Chuyện Ngạ Quỷ Sói Đầu](/blog/pv10-chuyen-nga-quy-soi-dau/) và [Pv 38 - Chuyện Ngạ Quỷ Nandaka](/blog/pv38-chuyen-nga-quy-nandaka/); đoạn đại địa ngục có trong [MN 130 - Kinh Thiên Sứ](/blog/mn130-kinh-thien-su-devaduta/) (nhắc đến). Kệ chớ làm ác dầu lộ liễu hay khuất lấp có liên hệ với Thag 6.5 và Udānavarga 3 (nhắc đến); về keo kiệt xem [Pháp Cú 177](/blog/phap-cu-177-keo-kiet-khong-sinh-thien-bac-tri-tuy-hy-bo-thi/) và [Pháp Cú 127](/blog/phap-cu-127-khong-noi-nao-tron-thoat-qua-ac-nghiep/). SuttaCentral cũng liệt kê Ja 530 ở mức nhắc đến: [Bổn Sanh Ja 530, Ẩn Sĩ Saṅkicca](/blog/ja530-bon-sanh-an-si-sankicca/).
 
 ## Mục lục Ngạ Quỷ Sự trên site
 

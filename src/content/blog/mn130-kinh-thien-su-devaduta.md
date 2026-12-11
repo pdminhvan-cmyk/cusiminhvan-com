@@ -314,6 +314,8 @@ Một ghi chú về bản dịch: ở dấu hiệu thiên sứ thứ tư, bản 
 
 - **Ngạ Quỷ Sự:** [Pv 19 - Chuyện Ngạ Quỷ Dhanapāla](/blog/pv19-chuyen-nga-quy-dhanapala/): nhà đại phú keo kiệt biết bốn tháng nữa sẽ rơi vào địa ngục bốn góc, bốn cửa; SuttaCentral ghi có liên hệ (nhắc đến) với MN 130.
 
+- **Bổn Sanh:** SuttaCentral cũng liệt kê Ja 530 là tương đương của MN 130: [Bổn Sanh Ja 530, Ẩn Sĩ Saṅkicca](/blog/ja530-bon-sanh-an-si-sankicca/).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Vua Yama (chưa có trang riêng) · [Vua Makhādeva](/tra-cuu/maghadeva/) · [Devadatta](/tra-cuu/devadatta/)

@@ -413,6 +413,8 @@ Và ảnh dụ chốt: người đánh bạc được tiền rất nhiều trong
 - **Bản Pāḷi:** Majjhima Nikāya 129, <span class="deva" lang="pi-Deva">बालपण्डितसुत्त</span> *Bālapaṇḍitasutta* (SuttaCentral, Mahāsaṅgīti).
 - **Theo SuttaCentral,** bài còn có các bản tương đương/trích dẫn ở những tuyển tập khác; các bản ngoài kho MN/MA **chưa đối chiếu** ở đây.
 
+- **Bổn Sanh:** SuttaCentral cũng liệt kê Ja 530 là tương đương của MN 129: [Bổn Sanh Ja 530, Ẩn Sĩ Saṅkicca](/blog/ja530-bon-sanh-an-si-sankicca/).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Cấp Cô Độc](/tra-cuu/anathapindika/)

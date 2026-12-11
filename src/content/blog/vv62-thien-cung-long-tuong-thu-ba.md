@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Thiên Cung Long Tượng thứ ba* (<span class="pali">Tatiyanāgavimānavatthu</span>). Câu đáp ngắn: "Người nào bố thí ngôi nhà mía, ngôi nhà cỏ, và ngôi nhà vải, sau khi bố thí một trong ba việc này thì được sanh lên (Thiên cung) Sudhammā."
 
-> 📖 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương. Chuyện trước: [Vv 61 - Thiên Cung Long Tượng thứ nhì](/blog/vv61-thien-cung-long-tuong-thu-nhi/). Chuyện kế tiếp: [Vv 63 - Thiên Cung Cỗ Xe Nhỏ](/blog/vv63-thien-cung-co-xe-nho/). SuttaCentral liệt kê Ja 529 ở mức nhắc đến: [Bổn Sanh Ja 529, Phật Độc Giác Soṇaka](/blog/ja529-bon-sanh-phat-doc-giac-sonaka/).
+> 📖 **Kinh tương đương (theo SuttaCentral):** SuttaCentral không ghi kinh tương đương. Chuyện trước: [Vv 61 - Thiên Cung Long Tượng thứ nhì](/blog/vv61-thien-cung-long-tuong-thu-nhi/). Chuyện kế tiếp: [Vv 63 - Thiên Cung Cỗ Xe Nhỏ](/blog/vv63-thien-cung-co-xe-nho/). SuttaCentral liệt kê Ja 529 ở mức nhắc đến: [Bổn Sanh Ja 529, Phật Độc Giác Soṇaka](/blog/ja529-bon-sanh-phat-doc-giac-sonaka/). SuttaCentral cũng liệt kê Ja 532 ở mức nhắc đến: [Bổn Sanh Ja 532, Soṇa và Nanda](/blog/ja532-bon-sanh-sona-va-nanda/).
 
 ## Mục lục Thiên Cung Sự trên site
 
