@@ -63,6 +63,8 @@ Vế sau là cái vượt ngoài quy luật ấy: <span class="pali">satañca dh
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 19 **Lão Háo** <span class="han">老耗品</span>, câu <span class="han">老則形變，喻如故車，法能除苦，宜以仂學</span> (T 0565c05, SuttaCentral xếp là Verse 323 / 19.6). Bản Hán giữ hình ảnh "cỗ xe cũ" nhưng vế sau diễn ý "pháp hay trừ khổ, nên gắng tu học", hơi lệch so với "pháp bậc thiện không già" của Pāḷi.
 - **English:** *Dhammapada* 151, bản dịch Bhikkhu Sujato: *"Fancy chariots of kings wear out, and even this body gets old. But the truth of the good never gets old—so the good proclaim to the good."*
 
+- **Bổn Sanh:** SuttaCentral cũng liệt kê kệ Ja 537 (kệ 4238 và 4272 theo bản Việt Indacanda) là tương đương của Dhp 151: [Bổn Sanh Ja 537, Đại Bổn Sanh Sutasoma](/blog/ja537-dai-bon-sanh-sutasoma/).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · Hoàng hậu Mallikā (Mạt-lỵ) · Vua Pasenadi (Ba-tư-nặc)

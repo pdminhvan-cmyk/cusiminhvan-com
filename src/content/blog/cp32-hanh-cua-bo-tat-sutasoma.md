@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Sutasoma* (<span class="pali">Suta&shy;soma&shy;cariya</span>). Vua Sutasoma bị Porisāda, kẻ ăn thịt người, bắt đem tế thần. Ngài xin về để giữ lời hứa với một vị Bà-la-môn và hứa sẽ trở lại. Xong việc, Ngài quay lại đúng hẹn, sẵn sàng bỏ mạng để giữ lời chân thật.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 537. Site chưa có bài Bổn Sanh (Jātaka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 537. Bài trên site: [Bổn Sanh Ja 537, Đại Bổn Sanh Sutasoma](/blog/ja537-dai-bon-sanh-sutasoma/).
 
 ## Mục lục Hạnh Tạng trên site
 

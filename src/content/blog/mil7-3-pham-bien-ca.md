@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Phẩm Biển Cả* (<span class="pali">Samudda&shy;vagga</span>). Phẩm thứ hai gồm mười ví dụ, nhiều mục gắn với nước và việc đi biển: cây sen, chiếc thuyền, cái neo, cột buồm, người thuyền trưởng, người làm công trên thuyền và biển cả. Mỗi hình ảnh được dùng để nói về sự trong sạch, chánh niệm và tinh tấn của người tu.
 
-> 🔗 **Liên hệ trên site:** Bài trước: [Mil 7.2 - Phẩm Loài Lừa](/blog/mil7-2-pham-loai-lua/); bài kế: [Mil 7.4 - Phẩm Đất](/blog/mil7-4-pham-dat/).
+> 🔗 **Liên hệ trên site:** Bài trước: [Mil 7.2 - Phẩm Loài Lừa](/blog/mil7-2-pham-loai-lua/); bài kế: [Mil 7.4 - Phẩm Đất](/blog/mil7-4-pham-dat/). SuttaCentral cũng liệt kê Ja 537 ở mục nhắc đến: [Bổn Sanh Ja 537, Đại Bổn Sanh Sutasoma](/blog/ja537-dai-bon-sanh-sutasoma/).
 
 ## Mục lục Milinda Vấn Đạo trên site
 

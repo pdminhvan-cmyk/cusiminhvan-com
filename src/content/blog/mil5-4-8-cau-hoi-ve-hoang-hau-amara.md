@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Hoàng Hậu Amarā* (<span class="pali">Amarā&shy;devī&shy;pañha</span>). Câu hỏi đối chọi: lời kệ nói mọi nữ nhân có dịp đều có thể làm điều xấu, nhưng Amarā, vợ Mahosadha, được mời một ngàn đồng vẫn từ chối. Nāgasena đáp: ba điều kiện của câu kệ không hội đủ; nàng không thấy lúc thuận tiện vì tàm quý, không thấy chỗ kín vì chính mình biết, không thấy ai sánh với chồng.
 
-> 🔗 **Liên hệ trên site:** Về tàm quý và giữ giới khi không ai thấy xem [Pháp Cú 56](/blog/phap-cu-56-huong-gioi-duc-bay-den-chu-thien/). Bài trước: [Mil 5.4.7](/blog/mil5-4-7-cau-hoi-ve-su-bang-nhau-cua-thien-va-bat-thien/).
+> 🔗 **Liên hệ trên site:** Về tàm quý và giữ giới khi không ai thấy xem [Pháp Cú 56](/blog/phap-cu-56-huong-gioi-duc-bay-den-chu-thien/). Bài trước: [Mil 5.4.7](/blog/mil5-4-7-cau-hoi-ve-su-bang-nhau-cua-thien-va-bat-thien/). SuttaCentral cũng liệt kê Ja 536 ở mục nhắc đến: [Bổn Sanh Ja 536, Chim Chúa Kuṇāla](/blog/ja536-bon-sanh-chim-chua-kunala/).
 
 ## Mục lục Milinda Vấn Đạo trên site
 
