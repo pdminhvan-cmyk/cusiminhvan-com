@@ -95,6 +95,8 @@ Một lần chắp tay với tâm tịnh tín lúc sắp chết đủ đưa ngư
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Bổn Sanh:** SuttaCentral cũng liệt kê Ja 538 ở mức nhắc đến: [Bổn Sanh Ja 538, Hoàng Tử Câm Què](/blog/ja538-bon-sanh-hoang-tu-cam-que/).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tam bảo](/tra-cuu/tam-bao/) · [Tam quy](/tra-cuu/tam-quy/) · [Ngũ giới](/tra-cuu/ngu-gioi/) · [Vô thường](/tra-cuu/vo-thuong/)

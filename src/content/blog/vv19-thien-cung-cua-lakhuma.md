@@ -86,6 +86,8 @@ Vv 19 ghép hai việc lành: bố thí những món ăn thường ngày cho cá
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Bổn Sanh:** SuttaCentral liệt kê Ja 541 ở mức nhắc đến: [Bổn Sanh Ja 541, Đức Vua Nimi](/blog/ja541-bon-sanh-duc-vua-nimi/).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Bố thí](/tra-cuu/bo-thi/) · [Nghiệp](/tra-cuu/nghiep/) · [Uposatha](/tra-cuu/uposatha/) · [Ngũ giới](/tra-cuu/ngu-gioi/) · [Nhất lai](/tra-cuu/nhat-lai/) · [Moggallāna](/tra-cuu/moggallana/)

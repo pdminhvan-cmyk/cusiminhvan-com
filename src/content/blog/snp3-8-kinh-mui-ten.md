@@ -86,6 +86,8 @@ Kinh không phủ nhận nỗi đau mất mát mà chỉ ra rằng sầu muộn 
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Bổn Sanh:** SuttaCentral liệt kê Ja 538 là có kệ tương đương: [Bổn Sanh Ja 538, Hoàng Tử Câm Què](/blog/ja538-bon-sanh-hoang-tu-cam-que/).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Vô thường](/tra-cuu/vo-thuong/) · [Nghiệp](/tra-cuu/nghiep/) · [Luân hồi](/tra-cuu/luan-hoi/)

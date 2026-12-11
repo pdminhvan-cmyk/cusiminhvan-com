@@ -149,6 +149,8 @@ Pv 21 cho thấy hai cực của bố thí. Người thợ may không có gì đ
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Bổn Sanh:** SuttaCentral cũng liệt kê Ja 538 ở mức nhắc đến: [Bổn Sanh Ja 538, Hoàng Tử Câm Què](/blog/ja538-bon-sanh-hoang-tu-cam-que/).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Bố thí](/tra-cuu/bo-thi/) · [Nghiệp](/tra-cuu/nghiep/) · [Ngạ quỷ](/tra-cuu/nga-quy/) · [Anuruddha](/tra-cuu/anuruddha/)

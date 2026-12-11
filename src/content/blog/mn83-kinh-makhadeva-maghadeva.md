@@ -208,6 +208,8 @@ Chi tiết vua Nimi **từ chối** ở lại thiên giới để về giữ B�
 - **English:** *About King Maghadeva* (Bhikkhu Sujato).
 - **Hạnh Tạng:** [Cp 6 - Hạnh của Đức Vua Nimi](/blog/cp6-hanh-cua-duc-vua-nimi/), bài kệ Hạnh Tạng về bốn sảnh đường bố thí của vua Nimi ở Mithilā.
 
+- **Bổn Sanh:** SuttaCentral liệt kê Ja 541 (vua Nimi) là có liên hệ với kinh này: [Bổn Sanh Ja 541, Đức Vua Nimi](/blog/ja541-bon-sanh-duc-vua-nimi/).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Thiên sứ (devadūta)](/tra-cuu/thien-su/) · [Bốn Phạm trú (tứ vô lượng tâm)](/tra-cuu/tu-vo-luong-tam/) · [Bố-tát (uposatha)](/tra-cuu/uposatha/) · [Thánh đạo Tám ngành](/tra-cuu/bat-chanh-dao/) · [Niết-bàn](/tra-cuu/niet-ban/)

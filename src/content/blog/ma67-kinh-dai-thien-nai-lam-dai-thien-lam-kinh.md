@@ -370,6 +370,8 @@ Bảng dưới nêu những điểm khác lớn giữa hai bản (phần nào ch
 
 <img src="/images/posts/ma67-doi-chieu-v1.webp" alt="Sơ đồ đối chiếu MA67 và MN83: Chuyển luân vương bảy báu, nếp tu cũ, quả báo, vua cuối, cỗ xe nghìn voi hay nghìn ngựa, người tối hậu, pháp Phật trao" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
+- **Bổn Sanh:** SuttaCentral liệt kê Ja 541 (vua Nimi) là có liên hệ với kinh này: [Bổn Sanh Ja 541, Đức Vua Nimi](/blog/ja541-bon-sanh-duc-vua-nimi/).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Ānanda](/tra-cuu/ananda/) · [Vua Đại Thiên (Maghadeva)](/tra-cuu/maghadeva/) · [Vua Nimi (Ni-di)](/tra-cuu/nimi/) · [Thiên đế Thích (Sakka)](/tra-cuu/sakka/)

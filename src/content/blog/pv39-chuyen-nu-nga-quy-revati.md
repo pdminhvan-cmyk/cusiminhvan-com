@@ -98,6 +98,8 @@ Pv 39 đặt hai vợ chồng ở hai đầu: Nandiya bố thí nên có Thiên 
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Bổn Sanh:** SuttaCentral liệt kê Ja 541 ở mức nhắc đến: [Bổn Sanh Ja 541, Đức Vua Nimi](/blog/ja541-bon-sanh-duc-vua-nimi/).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Bố thí](/tra-cuu/bo-thi/) · [Nghiệp](/tra-cuu/nghiep/) · [Uposatha](/tra-cuu/uposatha/) · [Địa ngục](/tra-cuu/dia-nguc/)

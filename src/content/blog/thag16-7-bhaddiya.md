@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** Tôn giả Bhaddiya, con bà Godhā, nhớ lại thời làm vua: vải mềm trên lưng voi, cơm ngon, nhưng sống sợ hãi giữa thành cao có lính cầm gươm. Nay Ngài giữ từng hạnh đầu-đà, bỏ đĩa vàng cầm bát đất, gọi đó là lễ phong vương thứ nhì, tham thiền trong rừng không còn sợ hãi.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** Theo SuttaCentral, Thag 16.7 tương đương với Jātaka 539 (chưa có trên site) và với Thag 1.97 trong [Thag 1.91-1.100](/blog/thag1-91-100-nhom-mot-pham-thu-muoi/). Cùng Tôn giả trên site: [Phật Tự Thuyết 2.10 - Kinh Bhaddiya](/blog/ud2-10-kinh-bhaddiya/), nơi Ngài ngồi dưới gốc cây thốt lên ôi an lạc.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** Theo SuttaCentral, Thag 16.7 tương đương với Jātaka 539 ([Bổn Sanh Ja 539, Đại Bổn Sanh Janaka](/blog/ja539-dai-bon-sanh-janaka/)) và với Thag 1.97 trong [Thag 1.91-1.100](/blog/thag1-91-100-nhom-mot-pham-thu-muoi/). Cùng Tôn giả trên site: [Phật Tự Thuyết 2.10 - Kinh Bhaddiya](/blog/ud2-10-kinh-bhaddiya/), nơi Ngài ngồi dưới gốc cây thốt lên ôi an lạc.
 
 ## Mục lục Trưởng Lão Tăng Kệ trên site
 

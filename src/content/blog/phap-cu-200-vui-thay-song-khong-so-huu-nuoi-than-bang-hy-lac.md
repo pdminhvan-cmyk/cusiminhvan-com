@@ -60,6 +60,8 @@ Cái bát rỗng trong tích truyện chính là "phép thử" cho câu kệ. Ma
 - **English:** *Dhammapada* 200, bản dịch Bhikkhu Sujato: *"Let us live so very happily, we who have nothing. We shall feed on rapture, like the gods of sublime luminosity."*
 - **Milinda Vấn Đạo:** [Mil 5.2.5 - Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận của Đức Thế Tôn](/blog/mil5-2-5-cau-hoi-ve-chuong-ngai-trong-viec-tho-nhan-cua-duc-phat/): vua Milinda hỏi vì sao Ma Vương ngăn được vật thực của Phật ở làng Pañcasālā (cùng sự tích).
 
+- **Bổn Sanh:** SuttaCentral liệt kê Ja 539 là có kệ tương đương (kệ 4571 theo bản Việt Indacanda: "Chúng ta quả thật sống vô cùng an lạc, khi không có vật gì thuộc về chúng ta"): [Bổn Sanh Ja 539, Đại Bổn Sanh Janaka](/blog/ja539-dai-bon-sanh-janaka/).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Ma vương (Māra)](/tra-cuu/ma-vuong/)

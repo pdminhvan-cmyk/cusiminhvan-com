@@ -138,6 +138,8 @@ Pv 38 là chuyện về tà kiến và cái giá của nó: người cha không 
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Bổn Sanh:** SuttaCentral cũng liệt kê Ja 538 ở mức nhắc đến: [Bổn Sanh Ja 538, Hoàng Tử Câm Què](/blog/ja538-bon-sanh-hoang-tu-cam-que/).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tà kiến](/tra-cuu/ta-kien/) · [Tam quy](/tra-cuu/tam-quy/) · [Ngũ giới](/tra-cuu/ngu-gioi/) · [Hồi hướng](/tra-cuu/hoi-huong/) · [Địa ngục](/tra-cuu/dia-nguc/)

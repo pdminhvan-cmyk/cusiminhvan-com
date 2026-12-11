@@ -102,6 +102,8 @@ Cùng một hạnh giữ giới, khác nhau ở chỗ tâm còn mong cầu hay k
 
 - **Thiên Cung Sự:** [Vv 52 - Thiên Cung của Revatī](/blog/vv52-thien-cung-cua-revati/): Revatī bị đọa, hứa nếu được trở lại sẽ thọ trì ngày trai giới tám chi vào ngày mười bốn, mười lăm, mồng tám.
 
+- **Bổn Sanh:** SuttaCentral liệt kê Ja 541 là có kệ tương đương: [Bổn Sanh Ja 541, Đức Vua Nimi](/blog/ja541-bon-sanh-duc-vua-nimi/).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) · [Uposatha](/tra-cuu/uposatha/) · [Ái](/tra-cuu/ai-tanha/) · [Giải thoát](/tra-cuu/giai-thoat/)

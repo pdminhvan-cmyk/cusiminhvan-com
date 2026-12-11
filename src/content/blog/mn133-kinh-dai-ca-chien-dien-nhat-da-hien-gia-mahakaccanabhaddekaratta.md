@@ -240,6 +240,8 @@ So sánh gần nhất và chắc chắn nhất là với **MN131** cùng tạng 
 
 - **Trưởng Lão Tăng Kệ:** [Thag 8.1 - Tôn giả Mahākaccāyana](/blog/thag8-1-mahakaccayana/): tám câu kệ của chính Tôn giả về bớt việc, xa danh lợi và sống như kẻ mù, kẻ điếc.
 
+- **Bổn Sanh:** SuttaCentral liệt kê Ja 538 là có kệ tương đương (kệ 4440 theo bản Việt Indacanda: "Sự nhiệt tâm là việc cần phải làm ngay trong ngày hôm nay"): [Bổn Sanh Ja 538, Hoàng Tử Câm Què](/blog/ja538-bon-sanh-hoang-tu-cam-que/).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Tôn giả Mahākaccāna (Đại Ca-chiên-diên)](/tra-cuu/mahakaccana/) · [Tôn giả Samiddhi](/tra-cuu/samiddhi/) · [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Ānanda](/tra-cuu/ananda/)

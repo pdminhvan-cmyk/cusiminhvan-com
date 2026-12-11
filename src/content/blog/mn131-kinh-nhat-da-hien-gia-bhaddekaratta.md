@@ -182,6 +182,8 @@ Bốn kinh dùng chung bài kệ nhưng khác người tuyên và cách triển 
 
 Khác với nhiều kinh Trung Bộ, **danh mục SuttaCentral không nêu bản Hán (Trung A-hàm) tương đương cho MN131**, và kho tư liệu của trang cũng không có bản Hán cho kinh này. Vì vậy bài này **không có bản song tạng Hán** để đối chiếu; các mảnh Sanskrit nêu trên đều **chưa đối chiếu**.
 
+- **Bổn Sanh:** SuttaCentral liệt kê Ja 538 là có kệ tương đương (kệ 4440 theo bản Việt Indacanda: "Sự nhiệt tâm là việc cần phải làm ngay trong ngày hôm nay"): [Bổn Sanh Ja 538, Hoàng Tử Câm Què](/blog/ja538-bon-sanh-hoang-tu-cam-que/).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [Tôn giả Ānanda](/tra-cuu/ananda/) · [Mahākaccāna](/tra-cuu/mahakaccana/)

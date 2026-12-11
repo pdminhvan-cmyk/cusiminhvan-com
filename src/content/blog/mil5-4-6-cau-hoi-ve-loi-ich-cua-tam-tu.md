@@ -114,6 +114,8 @@ Câu trả lời của Nāgasena có ý nghĩa thực tế: lợi ích của tâ
 
 > *Bài này là ghi chép học tập: phần trích dẫn nguyên văn có dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Bổn Sanh:** SuttaCentral liệt kê Ja 540 ở mức nhắc đến: [Bổn Sanh Ja 540, Bổn Sanh Sāma](/blog/ja540-bon-sanh-sama/).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Tâm từ](/tra-cuu/tu-metta/) · [Bốn vô lượng tâm](/tra-cuu/tu-vo-luong-tam/) · [Từ bi](/tra-cuu/tu-bi/) · [Chánh niệm](/tra-cuu/chanh-niem/)

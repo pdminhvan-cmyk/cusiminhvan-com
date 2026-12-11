@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Suvaṇṇasāma* (<span class="pali">Suvaṇṇa&shy;sāma&shy;cariya</span>). Bồ-tát là Sāma, sống trong khu rừng do Sakka hóa hiện. Ngài rải tâm từ đến sư tử, cọp và muôn thú; không loài nào e ngại Ngài, Ngài cũng không sợ loài nào, và nhờ năng lực từ ái mà an vui giữa rừng lớn.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 540. Site chưa có bài Bổn Sanh (Jātaka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 540. Bài trên site: [Bổn Sanh Ja 540, Bổn Sanh Sāma](/blog/ja540-bon-sanh-sama/).
 
 ## Mục lục Hạnh Tạng trên site
 

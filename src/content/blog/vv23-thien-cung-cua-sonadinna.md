@@ -88,6 +88,8 @@ Vv 23 lặp lại khuôn kệ của Vv 22 gần như trọn vẹn. Sự lặp l�
 
 > *Bài này là ghi chép học tập: phần nguyên văn được dẫn nguồn để đối chiếu, phần ý nghĩa là biên soạn của người học.*
 
+- **Bổn Sanh:** SuttaCentral liệt kê Ja 541 ở mức nhắc đến: [Bổn Sanh Ja 541, Đức Vua Nimi](/blog/ja541-bon-sanh-duc-vua-nimi/).
+
 ## Tra cứu trong bài
 
 - **Thuật ngữ:** [Bố thí](/tra-cuu/bo-thi/) · [Nghiệp](/tra-cuu/nghiep/) · [Uposatha](/tra-cuu/uposatha/) · [Ngũ giới](/tra-cuu/ngu-gioi/) · [Tứ diệu đế](/tra-cuu/tu-dieu-de/) · [Moggallāna](/tra-cuu/moggallana/)

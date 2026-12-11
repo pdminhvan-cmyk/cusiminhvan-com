@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Hiền trí Temiya* (<span class="pali">Temiya&shy;cariya</span>). Hoàng tử Temiya, con một của vua Kāsi, nhìn chiếc lọng trắng mà sợ con đường làm vua dẫn xuống địa ngục. Theo lời khuyên của một vị tiên nữ, Ngài quyết định làm người câm, điếc, què suốt mười sáu năm, không lay chuyển dù bị thử thách và bị đem đi chôn.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 538. Site chưa có bài Bổn Sanh (Jātaka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 538. Bài trên site: [Bổn Sanh Ja 538, Hoàng Tử Câm Què](/blog/ja538-bon-sanh-hoang-tu-cam-que/).
 
 ## Mục lục Hạnh Tạng trên site
 

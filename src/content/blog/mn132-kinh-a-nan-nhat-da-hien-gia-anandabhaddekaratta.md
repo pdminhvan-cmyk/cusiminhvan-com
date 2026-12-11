@@ -166,6 +166,8 @@ Bài kệ "Nhất Dạ Hiền Giả" là cái lõi chung của cả một nhóm 
 
 Về Hán tạng, bản tương đương của kinh này là **[MA167 - Kinh A-nan Thuyết](/blog/ma167-kinh-a-nan-thuyet-a-nan-thuyet-kinh/)** (<span class="han">阿難說經</span>) trong Trung A-hàm — nay đã có trên trang này, với bảng đối chiếu Pāḷi–Hán đầy đủ. Khác biệt lớn nhất: bản Hán để Phật vắng mặt lúc A-nan giảng (nghe kể lại lúc hừng sáng rồi cho triệu A-nan) và sau khi ấn khả thì không lặp lại bài kệ; vế hiện tại bên Hán cũng không chuyển sang hai mươi thân kiến mà giữ nguyên công thức buông như hai thời kia. Ba bài MN131/133/134 kể trên chúng tôi **chưa đối chiếu** toàn văn.
 
+- **Bổn Sanh:** SuttaCentral liệt kê Ja 538 là có kệ tương đương (kệ 4440 theo bản Việt Indacanda: "Sự nhiệt tâm là việc cần phải làm ngay trong ngày hôm nay"): [Bổn Sanh Ja 538, Hoàng Tử Câm Què](/blog/ja538-bon-sanh-hoang-tu-cam-que/).
+
 ## Tra cứu trong bài
 
 - **Nhân vật:** [Tôn giả A-nan (Ānanda)](/tra-cuu/ananda/) · [Đức Phật](/tra-cuu/duc-phat/)
