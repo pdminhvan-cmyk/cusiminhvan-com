@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Thiên Cung của Serissaka* (<span class="pali">Serīsaka&shy;vimāna&shy;vatthu</span>). Dạ-xoa kể: "Vào lúc tôi cai quản vương quốc Kosala, Pāyāsi đã là danh hiệu của tôi. Lúc ấy tôi đã là người có quan điểm hư vô"
 
-> 📖 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Vv 84 trùng trọn văn với [Pv 37 - Chuyện Ngạ Quỷ Serissaka](/blog/pv37-chuyen-nga-quy-serissaka/), và Ja 524, 546 nhắc đến. Cuộc đối thoại giữa vua Pāyāsi và Tôn giả Kumārakassapa có bản Hán ở [Trung A-hàm 71 - Kinh Tì-tứ](/blog/ma71-kinh-ti-tu-ti-tu-kinh/). Cũng về vua Pāyāsi: [Vv 74](/blog/vv74-thien-cung-cua-uttara/). Chuyện trước: [Vv 83 - Thiên Cung của Maṭṭakuṇḍalī](/blog/vv83-thien-cung-cua-mattakundali/). Chuyện kế tiếp: [Vv 85 - Thiên Cung Khéo Đặt Xuống](/blog/vv85-thien-cung-kheo-dat-xuong/), chuyện cuối của Thiên Cung Sự.
+> 📖 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Vv 84 trùng trọn văn với [Pv 37 - Chuyện Ngạ Quỷ Serissaka](/blog/pv37-chuyen-nga-quy-serissaka/), và Ja 524, 546 nhắc đến. Cuộc đối thoại giữa vua Pāyāsi và Tôn giả Kumārakassapa có bản Hán ở [Trung A-hàm 71 - Kinh Tì-tứ](/blog/ma71-kinh-ti-tu-ti-tu-kinh/). Cũng về vua Pāyāsi: [Vv 74](/blog/vv74-thien-cung-cua-uttara/). Chuyện trước: [Vv 83 - Thiên Cung của Maṭṭakuṇḍalī](/blog/vv83-thien-cung-cua-mattakundali/). Chuyện kế tiếp: [Vv 85 - Thiên Cung Khéo Đặt Xuống](/blog/vv85-thien-cung-kheo-dat-xuong/), chuyện cuối của Thiên Cung Sự. Ja 524 nay có trên site: [Bổn Sanh Ja 524, Long Vương Saṅkhapāla](/blog/ja524-bon-sanh-long-vuong-sankhapala/).
 
 ## Mục lục Thiên Cung Sự trên site
 

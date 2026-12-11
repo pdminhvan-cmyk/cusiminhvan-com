@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Long vương Saṅkhapāla* (<span class="pali">Saṅkha&shy;pāla&shy;cariya</span>). Long vương Saṅkhapāla quyết định về bốn chi phần, nằm ở ngã tư đường, ai cần da thịt gân xương cứ lấy. Bọn vô lại cầm gậy đâm thủng mũi, đuôi, lưng rồi lôi Ngài đi; hơi thở của Ngài đủ đốt cả trái đất, nhưng Ngài không giận. Các kệ tóm tắt khép lại mười hạnh trì giới.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jataka 524 (Saṅkhapāla) và ghi tương đương đầy đủ với [Cp 12](/blog/cp12-hanh-cua-bo-tat-bhuridatta/) trong chính Hạnh Tạng. Site chưa có bài Bổn Sanh (Jataka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jataka 524 (Saṅkhapāla) và ghi tương đương đầy đủ với [Cp 12](/blog/cp12-hanh-cua-bo-tat-bhuridatta/) trong chính Hạnh Tạng. Ja 524 (Bổn Sanh Long Vương Saṅkhapāla, kệ 3223-3274 bản Việt Indacanda) nay có trên site: [Bổn Sanh Ja 524, Long Vương Saṅkhapāla](/blog/ja524-bon-sanh-long-vuong-sankhapala/).
 
 ## Mục lục Hạnh Tạng trên site
 

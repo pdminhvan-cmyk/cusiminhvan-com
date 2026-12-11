@@ -382,7 +382,7 @@ Bản Hán tương đương của kinh này là **[MA132 — Kinh Lại-tra-hòa
 
 - **Trưởng Lão Tăng Kệ:** [Thag 20.1 - Tôn giả Mahāmoggallāna](/blog/thag20-1-mahamoggallana/): các câu bóng dáng được vẽ màu và bẫy nai cũng có trong lời kệ của Tôn giả Mahāmoggallāna, SuttaCentral ghi tương đương.
 
-- **Bổn Sanh:** SuttaCentral ghi kệ về vị vua chinh phục trái đất mà vẫn mong bờ bên kia biển cả (lời Tôn giả Raṭṭhapāla với vua Koravya) có trong Ja 467 (Bổn sanh Các Dục, kệ 1690 bản Việt Indacanda), nay có trên site: [Bổn Sanh Ja 464-468, Nhóm Mười Hai Kệ Ngôn](/blog/ja464-468-nhom-muoi-hai-ke-ngon/).
+- **Bổn Sanh:** SuttaCentral ghi kệ về vị vua chinh phục trái đất mà vẫn mong bờ bên kia biển cả (lời Tôn giả Raṭṭhapāla với vua Koravya) có trong Ja 467 (Bổn sanh Các Dục, kệ 1690 bản Việt Indacanda), nay có trên site: [Bổn Sanh Ja 464-468, Nhóm Mười Hai Kệ Ngôn](/blog/ja464-468-nhom-muoi-hai-ke-ngon/). SuttaCentral cũng liệt kê Ja 524 (Bổn Sanh Long Vương Saṅkhapāla) là tương đương: [Bổn Sanh Ja 524, Long Vương Saṅkhapāla](/blog/ja524-bon-sanh-long-vuong-sankhapala/).
 
 ## Tra cứu trong bài
 

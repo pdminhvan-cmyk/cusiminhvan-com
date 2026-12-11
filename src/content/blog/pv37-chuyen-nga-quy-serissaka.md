@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Serissaka* (<span class="pali">Serīsakapetavatthu</span>). Đoàn xe thương buôn lạc giữa sa mạc gặp Thiên cung của Dạ-xoa: "Tôi chính là Dạ-xoa tên Serissaka, sống ở sa mạc, là người canh giữ đầm cát." Xưa ông là vua Pāyāsi xứ Kosala, "người có quan điểm hư vô", được Kumārakassapa giảng pháp nên giữ năm giới. Ông hiện ra cứu đoàn xe chỉ vì một người: thợ cạo Sambhava, "Đúng vậy, chớ khinh chê người ấy, người ấy vô cùng tốt lành."
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Pv 37 tương đương với [Vv 84 - Thiên Cung của Serissaka](/blog/vv84-thien-cung-cua-serissaka/) (Thiên Cung Sự). Cùng khuôn đoàn người được cứu nhờ một cận sự tốt lành và cùng vai trò Thiên cung: [Pv 38 - Chuyện Ngạ Quỷ Nandaka](/blog/pv38-chuyen-nga-quy-nandaka/). Về sức mạnh của bạn lành xem [Pháp Cú 76](/blog/phap-cu-76-gap-bac-tri-chi-loi-nhu-chi-kho-bau/) và [Pháp Cú 206-208](/blog/phap-cu-206-208-lanh-thay-thay-thanh-nhan-nhu-trang-theo-duong-sao/).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Pv 37 tương đương với [Vv 84 - Thiên Cung của Serissaka](/blog/vv84-thien-cung-cua-serissaka/) (Thiên Cung Sự). Cùng khuôn đoàn người được cứu nhờ một cận sự tốt lành và cùng vai trò Thiên cung: [Pv 38 - Chuyện Ngạ Quỷ Nandaka](/blog/pv38-chuyen-nga-quy-nandaka/). Về sức mạnh của bạn lành xem [Pháp Cú 76](/blog/phap-cu-76-gap-bac-tri-chi-loi-nhu-chi-kho-bau/) và [Pháp Cú 206-208](/blog/phap-cu-206-208-lanh-thay-thay-thanh-nhan-nhu-trang-theo-duong-sao/). SuttaCentral cũng liệt kê Ja 524 (Bổn Sanh Long Vương Saṅkhapāla) ở mức nhắc đến: [Bổn Sanh Ja 524, Long Vương Saṅkhapāla](/blog/ja524-bon-sanh-long-vuong-sankhapala/).
 
 ## Mục lục Ngạ Quỷ Sự trên site
 
