@@ -21,7 +21,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Vessantara* (<span class="pali">Vessantara&shy;cariya</span>). Bài dài nhất trong nhóm bố thí. Hoàng tử Vessantara, con hoàng hậu Phusatī, bố thí con voi trắng nên bị dân Sivi đuổi lên núi Vaṅka. Trong rừng, Ngài bố thí hai con cho Bà-la-môn Jūjaka, rồi bố thí hoàng hậu Maddī. Bảy lần đất rung động; sau cùng cả nhà trở về kinh thành Jetuttara.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 547 (Vessantara) và hai đoạn tương đương trong Milinda Pañha (5.1.4, 6.3.1). Site chưa có bài Bổn Sanh (Jātaka) tương ứng. Chuyện thái tử Tu Đại Noa (Vessantara) được bàn trong [Phật giáo Việt Nam thời kỳ Mâu Tử](/blog/phat-giao-viet-nam-thoi-ky-mau-tu/).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jātaka 547 (Vessantara) và hai đoạn tương đương trong Milinda Pañha (5.1.4, 6.3.1). Bài kệ Ja 547 có trên site, chia bốn bài: Bổn Sanh Vessantara Vĩ Đại [phần 1](/blog/ja547a-bon-sanh-vessantara-vi-dai-phan-1/), [phần 2](/blog/ja547b-bon-sanh-vessantara-vi-dai-phan-2/), [phần 3](/blog/ja547c-bon-sanh-vessantara-vi-dai-phan-3/), [phần 4](/blog/ja547d-bon-sanh-vessantara-vi-dai-phan-4/) (bản Việt Tỳ khưu Indacanda, chuyện thứ mười của Nhóm Lớn). Chuyện thái tử Tu Đại Noa (Vessantara) được bàn trong [Phật giáo Việt Nam thời kỳ Mâu Tử](/blog/phat-giao-viet-nam-thoi-ky-mau-tu/).
 
 ## Mục lục Hạnh Tạng trên site
 
