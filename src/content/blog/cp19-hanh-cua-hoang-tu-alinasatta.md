@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Hạnh của Hoàng tử Alīnasatta* (<span class="pali">Alīna&shy;sattu&shy;cariya</span>). Vua Jayaddisa ở Kampillā đi săn bị kẻ ăn thịt người bắt, hứa sẽ quay lại. Hoàng tử Alīnasatta lạy cha mẹ, bỏ cung kiếm, đến thay cha. Ngài không nói lời khó nghe, chỉ bảo kẻ ấy đốt lửa để mình lao xuống, và nhờ đó khiến y bỏ sát sanh.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jataka 513 (Jayaddisa). Site chưa có bài Bổn Sanh (Jataka) tương ứng.
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi bài kể lại ở Jataka 513 (Jayaddisa). Các bài kệ Ja 513 (Bổn sanh Vua Jayaddisa) nay có trên site: [Bổn Sanh Ja 511-514, Nhóm Ba Mươi Kệ Ngôn](/blog/ja511-514-nhom-ba-muoi-ke-ngon/).
 
 ## Mục lục Hạnh Tạng trên site
 

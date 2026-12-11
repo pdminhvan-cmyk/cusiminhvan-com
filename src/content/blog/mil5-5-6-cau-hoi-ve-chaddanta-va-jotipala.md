@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Chaddanta và Jotipāla* (<span class="pali">Chaddanta&shy;jotipāla&shy;ārabbha&shy;pañha</span>). Câu hỏi đối chọi: làm voi chúa Chaddanta, Bồ Tát kính y ca-sa của kẻ thợ săn; làm thanh niên Jotipāla, Bồ Tát lại chê Phật Kassapa. Nagasena đáp: do tác động của gia tộc không có đức tin; như nước mát gần lửa thì nóng. Khi gặp Phật và biết ân đức, Jotipāla xuất gia và sanh cõi Phạm Thiên.
 
-> 🔗 **Liên hệ trên site:** Chuyện Jotipāla và thợ gốm Ghaṭīkāra xem [MN 81 - Kinh Ghaṭīkāra](/blog/mn81-kinh-ghatikara-ghatikara/); về Phật Kassapa xem [Bv 26](/blog/bv26-lich-su-duc-phat-kassapa/). Bài trước: [Mil 5.5.5](/blog/mil5-5-5-cau-hoi-ve-lomasakassapa/); bài kế: [Mil 5.5.7 - Ghaṭīkāra](/blog/mil5-5-7-cau-hoi-ve-ghatikara/).
+> 🔗 **Liên hệ trên site:** Chuyện Jotipāla và thợ gốm Ghaṭīkāra xem [MN 81 - Kinh Ghaṭīkāra](/blog/mn81-kinh-ghatikara-ghatikara/); về Phật Kassapa xem [Bv 26](/blog/bv26-lich-su-duc-phat-kassapa/). Bài trước: [Mil 5.5.5](/blog/mil5-5-5-cau-hoi-ve-lomasakassapa/); bài kế: [Mil 5.5.7 - Ghaṭīkāra](/blog/mil5-5-7-cau-hoi-ve-ghatikara/). SuttaCentral liệt kê Ja 514 (Bổn sanh Voi Chúa Chaddanta) là tương đương: [Bổn Sanh Ja 511-514, Nhóm Ba Mươi Kệ Ngôn](/blog/ja511-514-nhom-ba-muoi-ke-ngon/).
 
 ## Mục lục Milinda Vấn Đạo trên site
 

@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Phân Tích Cách Truyền Đạt (phần 1)* (<span class="pali">Hāra&shy;vibhaṅga</span>). Lãnh Vực Thứ Năm phân tích từng cách truyền đạt. Phần 1 gồm cách chỉ bảo (xét kinh nói về thiện, bất thiện hay Chân Lý nào) và cách tìm hiểu (xét đoạn kệ, câu hỏi, câu chất vấn, trước sau, kệ tóm lược), lấy các câu hỏi của Tôn giả Ajita làm ví dụ.
 
-> 🔗 **Liên hệ trên site:** Bài trước: [Pe 4 - Sự Tìm Hiểu Kinh](/blog/pe4-su-tim-hieu-kinh/). Hai cách này tương ứng [Cẩm Nang Học Phật - sự chỉ bảo](/blog/ne4-cach-truyen-dat-bang-su-chi-bao/) và [Cẩm Nang Học Phật - sự tìm hiểu](/blog/ne5-cach-truyen-dat-bang-su-tim-hieu-phan-1/); các câu hỏi được phân tích thuộc [Kinh Tập - Câu hỏi của Ajita](/blog/snp5-2-kinh-ajita/). Bài kế: [Pe 5 - phần 2](/blog/pe5-phan-tich-cach-truyen-dat-phan-2/).
+> 🔗 **Liên hệ trên site:** Bài trước: [Pe 4 - Sự Tìm Hiểu Kinh](/blog/pe4-su-tim-hieu-kinh/). Hai cách này tương ứng [Cẩm Nang Học Phật - sự chỉ bảo](/blog/ne4-cach-truyen-dat-bang-su-chi-bao/) và [Cẩm Nang Học Phật - sự tìm hiểu](/blog/ne5-cach-truyen-dat-bang-su-tim-hieu-phan-1/); các câu hỏi được phân tích thuộc [Kinh Tập - Câu hỏi của Ajita](/blog/snp5-2-kinh-ajita/). Bài kế: [Pe 5 - phần 2](/blog/pe5-phan-tich-cach-truyen-dat-phan-2/). SuttaCentral liệt kê Ja 520 (Bổn sanh Thần Cây Tinduka) là tương đương: [Bổn Sanh Ja 518-520, Nhóm Ba Mươi Kệ Ngôn (phần 3)](/blog/ja518-520-nhom-ba-muoi-ke-ngon/).
 
 ## Mục lục Tam Tạng Chỉ Nam trên site
 

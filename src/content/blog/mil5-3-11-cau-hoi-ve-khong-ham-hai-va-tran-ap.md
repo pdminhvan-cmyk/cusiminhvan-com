@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Không Hãm Hại và Sự Trấn Áp* (<span class="pali">Ahiṁsā&shy;niggaha&shy;pañha</span>). Câu hỏi đối chọi giữa lời “sống không hãm hại” và “hãy trấn áp kẻ đáng trấn áp”. Nāgasena đáp: không hãm hại là bản chất của Pháp; “trấn áp” trước hết là trấn áp tâm bất thiện. Với kẻ trộm, hình phạt đến từ việc làm của chính nó, không do chư Phật chấp thuận.
 
-> 🔗 **Liên hệ trên site:** Đừng giết hại xem [Pháp Cú 130](/blog/phap-cu-130-moi-loai-quy-mang-song-cho-giet-hai/). Bài trước: [Mil 5.3.10](/blog/mil5-3-10-cau-hoi-ve-loi-ca-ngoi/); bài kế: [Mil 5.3.12 - Giải Tán Các Tỳ Khưu](/blog/mil5-3-12-cau-hoi-ve-viec-giai-tan-cac-ty-khuu/). SuttaCentral ghi câu hỏi này có nhắc đến Ja 451 (Bổn sanh Chim Hồng Hạc), nay có trên site: [Bổn Sanh Ja 451-454, Nhóm Mười Kệ Ngôn (phần 4)](/blog/ja451-454-nhom-muoi-ke-ngon/).
+> 🔗 **Liên hệ trên site:** Đừng giết hại xem [Pháp Cú 130](/blog/phap-cu-130-moi-loai-quy-mang-song-cho-giet-hai/). Bài trước: [Mil 5.3.10](/blog/mil5-3-10-cau-hoi-ve-loi-ca-ngoi/); bài kế: [Mil 5.3.12 - Giải Tán Các Tỳ Khưu](/blog/mil5-3-12-cau-hoi-ve-viec-giai-tan-cac-ty-khuu/). SuttaCentral ghi câu hỏi này có nhắc đến Ja 451 (Bổn sanh Chim Hồng Hạc), nay có trên site: [Bổn Sanh Ja 451-454, Nhóm Mười Kệ Ngôn (phần 4)](/blog/ja451-454-nhom-muoi-ke-ngon/). SuttaCentral cũng liệt kê Ja 521 (Bổn sanh Ba Con Chim) là tương đương: [Bổn Sanh Ja 521, Ba Con Chim](/blog/ja521-bon-sanh-ba-con-chim/).
 
 ## Mục lục Milinda Vấn Đạo trên site
 
