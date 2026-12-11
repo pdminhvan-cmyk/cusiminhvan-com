@@ -20,7 +20,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Sự Hình Thành Giáo Pháp (phần 2)* (<span class="pali">Sāsana&shy;paṭṭhāna</span>). Phần 2 chương 37 (SC ne37:162-320) tiếp tục ví dụ cho kinh liên quan đến thấu triệt (Ud 1.1, lời dạy Ānanda về chuỗi giới đến giải thoát, kệ cắt đứt giận dữ) và kinh liên quan đến bậc Vô Học (tâm như tảng đá, kệ Bāhiya), rồi sáu loại kết hợp, bốn loại nghiệp, và quy tắc diễn giải từng loại kinh.
 
-> 🔗 **Liên hệ trên site:** Bài trước: [Ne 37 - Sự Hình Thành Giáo Pháp (phần 1)](/blog/ne37-su-hinh-thanh-giao-phap-phan-1/); bài kế: [Ne 37 - Sự Hình Thành Giáo Pháp (phần 3)](/blog/ne37-su-hinh-thanh-giao-phap-phan-3/). Kệ gốc: [Ud 1.1 - Kinh Giác Ngộ I](/blog/ud1-1-kinh-giac-ngo-thu-nhat/), [Ud 4.4 - Kinh Dạ Xoa Đánh](/blog/ud4-4-kinh-da-xoa-danh/), [Ud 1.10 - Kinh Bāhiya](/blog/ud1-10-kinh-bahiya/), [Ud 1.9 - Kinh Những Người Bện Tóc](/blog/ud1-9-kinh-nhung-nguoi-ben-toc/).
+> 🔗 **Liên hệ trên site:** Bài trước: [Ne 37 - Sự Hình Thành Giáo Pháp (phần 1)](/blog/ne37-su-hinh-thanh-giao-phap-phan-1/); bài kế: [Ne 37 - Sự Hình Thành Giáo Pháp (phần 3)](/blog/ne37-su-hinh-thanh-giao-phap-phan-3/). Kệ gốc: [Ud 1.1 - Kinh Giác Ngộ I](/blog/ud1-1-kinh-giac-ngo-thu-nhat/), [Ud 4.4 - Kinh Dạ Xoa Đánh](/blog/ud4-4-kinh-da-xoa-danh/), [Ud 1.10 - Kinh Bāhiya](/blog/ud1-10-kinh-bahiya/), [Ud 1.9 - Kinh Những Người Bện Tóc](/blog/ud1-9-kinh-nhung-nguoi-ben-toc/). SuttaCentral liệt kê Ja 527 ở mức nhắc đến: [Bổn Sanh Ja 527, Mỹ Nhân Ummādantī](/blog/ja527-bon-sanh-my-nhan-ummadanti/).
 
 ## Mục lục Cẩm Nang Học Phật trên site
 

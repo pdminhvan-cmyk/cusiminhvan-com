@@ -19,7 +19,7 @@ draft: false
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Nandaka* (<span class="pali">Nandakapetavatthu</span>). Vua Piṅgalaka xứ Suraṭṭha lạc vào "lối đi bằng cát của các ngạ quỷ", nghỉ dưới cây đa và được một người dáng Thiên nhân mời nước, bánh. Đó là ngạ quỷ: "tôi là ngạ quỷ đã từ xứ Suraṭṭha đi đến đây." Lúc sống ông chấp tà kiến: "Không có quả thành tựu của việc bố thí". Nhờ con gái Uttarā cúng dường hồi hướng, ông được phước, rồi khuyên vua quy y Tam Bảo.
 
-> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Pv 38 có phần tương đương với [Pv 10 - Chuyện Ngạ Quỷ Sói Đầu](/blog/pv10-chuyen-nga-quy-soi-dau/), [Pv 19 - Chuyện Ngạ Quỷ Dhanapāla](/blog/pv19-chuyen-nga-quy-dhanapala/) và Thiên Cung Sự 62 (chưa có trên site); phần tả địa ngục được nhắc tới ở [MN 129 - Kinh Hiền Ngu](/blog/mn129-kinh-hien-ngu-balapandita/) và [MN 130 - Kinh Thiên Sứ](/blog/mn130-kinh-thien-su-devaduta/).
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SuttaCentral ghi Pv 38 có phần tương đương với [Pv 10 - Chuyện Ngạ Quỷ Sói Đầu](/blog/pv10-chuyen-nga-quy-soi-dau/), [Pv 19 - Chuyện Ngạ Quỷ Dhanapāla](/blog/pv19-chuyen-nga-quy-dhanapala/) và Thiên Cung Sự 62 (chưa có trên site); phần tả địa ngục được nhắc tới ở [MN 129 - Kinh Hiền Ngu](/blog/mn129-kinh-hien-ngu-balapandita/) và [MN 130 - Kinh Thiên Sứ](/blog/mn130-kinh-thien-su-devaduta/). SuttaCentral cũng liệt kê Ja 529 ở mức nhắc đến: [Bổn Sanh Ja 529, Phật Độc Giác Soṇaka](/blog/ja529-bon-sanh-phat-doc-giac-sonaka/).
 
 ## Mục lục Ngạ Quỷ Sự trên site
 

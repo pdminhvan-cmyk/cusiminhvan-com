@@ -60,6 +60,7 @@ Tích truyện là một phép thử sắc bén. Vị tỳ-kheo kia tưởng r�
 
 - **Hán tạng:** *Pháp Cú kinh* <span class="han">法句經</span> (T 210), phẩm 18 **Đao Trượng** <span class="han">刀杖品</span>, câu <span class="han">雖倮剪髮，長服草衣，沐浴踞石，奈癡結何</span> (T 0565b14, SuttaCentral xếp là Verse 312). Bản Hán diễn ý thoáng, không đối từng chữ với Pāḷi.
 - **English:** *Dhammapada* 141, bản dịch Bhikkhu Sujato: *"Not nudity, nor matted hair, nor mud, nor fasting, nor lying on bare ground… will cleanse a mortal not free of doubt."*
+- **Bổn Sanh:** SuttaCentral liệt kê Ja 528 là tương đương của Pháp Cú 141: [Bổn Sanh Ja 528, Bậc Đại Nhân Mahābodhi](/blog/ja528-bon-sanh-bac-dai-nhan-mahabodhi/).
 
 ## Tra cứu trong bài
 
