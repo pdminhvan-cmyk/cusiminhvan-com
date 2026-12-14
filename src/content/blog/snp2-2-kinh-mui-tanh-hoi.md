@@ -15,6 +15,7 @@ faq:
   - { q: "Kinh có bản tương đương không?", a: "Theo /api/parallels của SuttaCentral, Snp 2.2 không có kinh tương đương được ghi nhận." }
 source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp2.2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Mùi Tanh Hôi* (<span class="pali">Āmagandhasutta</span>) là cuộc chất vấn về chuyện ăn uống. Câu trả lời lặp đi lặp lại: "việc ấy là có mùi tanh hôi, chẳng phải việc ăn thịt." Cái dơ nằm ở hành vi và tâm, không nằm ở đĩa thức ăn.

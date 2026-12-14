@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma164-hero-v2.webp"
 heroAlt: "Thẻ tiêu đề Kinh Phân Biệt Quán Pháp (分別觀法經) — Trung A-hàm 164, tương đương MN138"
 source: "SuttaCentral — MA 164 分別觀法經 (Taishō T26, tr. 694b–696b) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">分別觀法經</span> <span class="hanviet-inline">(Phân Biệt Quán Pháp kinh)</span> (*Kinh Phân Biệt Quán Pháp*) là bài **Trung A-hàm 164** của Hán tạng, tương đương [Kinh Tổng Thuyết và Biệt Thuyết (MN138)](/blog/mn138-kinh-tong-thuyet-va-biet-thuyet-uddesavibhanga/). Tại [Xá-vệ](/tra-cuu/savatthi/), rừng Thắng Lâm, [Đức Phật](/tra-cuu/duc-phat/) đọc cho chư Tỳ-kheo một lời quán rất vắn tắt — quán thế nào để tâm **không hướng ra ngoài** (theo sáu cảnh), **trú được bên trong** (không bám vị ngọt của định), và **không chấp thủ nên không sợ hãi** (không chấp [năm uẩn](/tra-cuu/ngu-uan/) là ta) — rồi đứng dậy vào tĩnh thất, không giảng thêm. Chư Tỳ-kheo tìm đến [Tôn giả Đại Ca-chiên-diên](/tra-cuu/mahakaccana/) xin giải rộng. Tôn giả khai triển lời ấy thành **ba lớp quán tâm**, trong đó lớp giữa trải đủ **tám bậc** [thiền – định](/tra-cuu/thien-jhana/) (bốn thiền và bốn vô sắc). Nghe xong, chư Tỳ-kheo trở lại bạch Phật; Thế Tôn ấn chứng Tôn giả là bậc "có mắt, có trí, có pháp, có nghĩa", dạy chư Tỳ-kheo hãy thọ trì đúng lời Tôn giả đã giảng — "vì thuyết quán nghĩa phải như vậy".

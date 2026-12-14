@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 2.2 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig2.2." }
 source: "SuttaCentral - Therīgāthā 2.2 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ thứ hai của Nhóm Hai là của Thánh ni Jentā: "Bảy giác chi này là các con đường đưa đến việc đạt được Niết Bàn", vị ni đã tu đủ và biết mình không còn tái sanh.

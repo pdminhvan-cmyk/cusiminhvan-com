@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 1.91-1.100 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag1.91 đến thag1.100/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag1.91-1.100/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Phẩm thứ mười của Nhóm Một gồm Paripuṇṇaka, Vijaya, Eraka, Mettajī, Cakkhupāla, Khaṇḍasumana, Tissa, Abhaya, Uttiya và Devasabha thứ hai. Có câu kệ trùng Pháp Cú 93, lời của Tôn giả Cakkhupāla mù mắt, và hai câu song đôi về sắc và tiếng.

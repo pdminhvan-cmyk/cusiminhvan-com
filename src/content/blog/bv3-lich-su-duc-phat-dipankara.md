@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 3 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv3/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Dīpaṅkara* (<span class="pali">Dīpaṅkara&shy;buddha&shy;vaṁsa</span>). Chương thứ nhất trong lịch sử 25 vị Phật: cách Đức Phật Dīpaṅkara giáo hóa, ba lần thuyết pháp lớn, ba cuộc tụ hội, gia thế, đệ tử, cây Bồ Đề, tuổi thọ và nơi Niết Bàn.

@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 314 (Issāpakataitthivatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-314-ac-hanh-khong-nen-lam-hero-v1.webp"
 heroAlt: "Pháp Cú 314 - đôi vợ chồng ngồi giữa hội chúng nghe Đức Phật thuyết pháp, một thiếu nữ hốt hoảng chạy vào tinh xá"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Người vợ ghen hành hạ nữ tỳ rồi rủ chồng đi nghe pháp để che giấu, nhưng sự thật lộ ra giữa hội chúng. [Đức Phật](/tra-cuu/duc-phat/) dạy: **ác hạnh không nên làm, làm xong chịu khổ lụy; thiện hạnh ắt nên làm, làm xong không ăn năn.**

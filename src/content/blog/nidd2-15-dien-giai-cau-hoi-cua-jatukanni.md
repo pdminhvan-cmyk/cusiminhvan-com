@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd15). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd15"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Câu Hỏi của Thanh Niên Jatukaṇṇī* (<span class="pali">Jatukaṇṇi&shy;māṇava&shy;pucchā&shy;niddesa</span>). Bài thứ mười một của Tiểu Diễn Giải giảng các câu hỏi của thanh niên Jatukaṇṇī (Snp 5.12). Jatukaṇṇī ca ngợi đức Phật như mặt trời chế ngự trái đất và xin một giáo pháp vượt sanh già. Ba câu trả lời đi từ xuất ly đến buông quá khứ, vị lai, hiện tại.

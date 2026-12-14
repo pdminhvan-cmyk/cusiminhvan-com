@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-26-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 26/28 - chữ Hán 陀羅尼品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">陀羅尼品</span> <span class="hanviet-inline">(Đà-la-ni phẩm)</span> mở bằng một câu hỏi: người thọ trì kinh được phước bao nhiêu? Phật trả lời: thọ trì, hiểu nghĩa và làm theo dù chỉ một bài kệ bốn câu cũng hơn cúng dường vô số Phật. Rồi Dược Vương, Dõng Thí, hai vị Thiên vương và mười La-sát nữ lần lượt nói thần chú, nguyện che chở người nói pháp. Bài này không trích phần chú (vốn là âm phiên, không dịch nghĩa), mà đọc phẩm như một bài học về "nắm giữ" Pháp.

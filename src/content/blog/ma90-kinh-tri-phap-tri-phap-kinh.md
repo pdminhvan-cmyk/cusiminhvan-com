@@ -16,6 +16,7 @@ faq:
   - { q: "MA90 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, MA90 tương đương AN10.24 (Tăng Chi Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 23, kinh số 90 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">知法經</span> <span class="hanviet-inline">(tri pháp kinh)</span> (*Kinh Tri Pháp*). Tôn giả Chu-na dạy: nói "tôi biết pháp" chưa đủ, phải xem tâm còn **tham, sân, ganh, dối** hay không. Người xưng biết pháp mà tâm còn phiền não giống người nghèo khoe giàu. Kinh thứ tư của phẩm Uế, quyển 23.

@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja534). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-80b.htm; Pāḷi Mahāsaṅgīti ja534 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Đại Bổn Sanh Thiên Nga, Ja 534* (<span class="pali">Mahāhaṃsajātaka</span>). Chuyện thứ hai của Nhóm Tám Mươi Kệ Ngôn, 103 bài kệ. Chim thiên nga chúa Dhataraṭṭha dính bẫy, cả bầy bay đi, chỉ chim tướng Sumukha ở lại. Gã bẫy chim định thả chim chúa, nhưng Sumukha xin gã đem cả hai đến trình đức vua xứ Kāsi. Tại triều, Sumukha trách nhà vua đã hứa an toàn ở hồ Khemī mà vẫn đặt bẫy; vua và chim chúa hỏi thăm nhau, vua kể mười pháp mình giữ, rồi cho hai chim trở về với bầy.

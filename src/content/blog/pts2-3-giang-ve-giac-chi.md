@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 2.3 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps2.3/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps2.3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps2.3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Giác Chi* (<span class="pali">Bojjhaṅga&shy;kathā</span>). Chuyên luận dẫn kinh bảy giác chi rồi giải chữ giác chi theo rất nhiều ý nghĩa: đưa đến giác ngộ, được giác ngộ, giác ngộ ý nghĩa của từng pháp. Phần sau dẫn lời Tôn giả Sāriputta an trú giác chi tùy ý như vua chọn vải trong rương, và giải vì sao giác chi là vô lượng, tồn tại hay biến mất với tám biểu hiện.

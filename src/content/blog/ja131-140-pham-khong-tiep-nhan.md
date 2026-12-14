@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja131 đến ja140). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01c.htm; Pāḷi Mahāsaṅgīti ja131 đến ja140 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Không Tiếp Nhận, Ja 131-140* (<span class="pali">Asampadānavagga</span>). Phẩm thứ mười bốn của Nhóm Một Kệ Ngôn: mười chuyện, mỗi chuyện một bài kệ. Các bài kệ nói về giữ gìn tình bạn, sự can đảm theo lời người lành, nơi an toàn hóa nguy hiểm, các tầng thiền, lòng tham quá lố, kẻ đánh bóng bên ngoài và những kẻ tâm luôn bị kích động.

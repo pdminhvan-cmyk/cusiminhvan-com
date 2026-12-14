@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja422 đến ja426). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-08.htm; Pāḷi Mahāsaṅgīti ja422 đến ja426 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Bà Kaccāni (phần 2), Ja 422-426* (<span class="pali">Kaccānivagga</span>). Nửa sau Phẩm Bà Kaccāni, 51 bài kệ. Vua Cetiya nói dối nên lún dần xuống đất; Nārada được khuyên đừng chạy theo giác quan; ngôi nhà cháy và vật đã bố thí; mười một điều không thể xảy ra; và con dê cái gọi con báo bằng "cậu".

@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma89-hero-v1.webp"
 heroAlt: "Một vị Tỳ-kheo cầm gương đồng lặng lẽ soi mặt mình bên song cửa tịnh thất — ảnh dụ tự quán sát nội tâm của Kinh Tỳ-kheo Thỉnh, MA89"
 source: "SuttaCentral — MA 89 比丘請經 (Taishō T26, tr. 571b–572c) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">比丘請經</span> <span class="hanviet-inline">(Tỳ-kheo thỉnh kinh)</span> (*Kinh Tỳ-kheo Thỉnh*) là bài **Trung A-hàm 89** của Hán tạng, tương đương [Kinh Tư Lượng (MN15)](/blog/mn15-kinh-tu-luong-anumana/). Bài do [Tôn giả Đại Mục-kiền-liên](/tra-cuu/moggallana/) — **không phải Đức Phật** — giảng cho các Tỳ-kheo tại [thành Vương Xá](/tra-cuu/rajagaha/), trong rừng Trúc, giữa mùa an cư. Ngài nêu nghịch lý: một Tỳ-kheo dù miệng **thỉnh cầu** được nhắc nhở mà vẫn mang **bản tánh "nói cộc"** (khó khuyên) thì các bạn đồng tu chẳng buồn nói tới; ngược lại người **[dễ nói](/tra-cuu/suvaca/)** thì được khéo nhắc dạy. Khó hay dễ nằm ở **mười lăm nhóm tánh** — từ ác dục, che giấu, dối trá, xan tham tật đố, vô tàm vô quý, sân hận, phản ứng khi bị cử tội, cho đến vong ân. Từ đó Ngài dạy hai bước: **tư lương** (lấy tật xấu nơi người soi lại mình để phát tâm chừa bỏ) và **tự quán sát** ("ta có tánh ấy không?" — có thì cầu đoạn trừ, không thì hoan hỷ). Cuối bài là ảnh dụ **soi gương**: thấy mặt bẩn thì rửa, sạch thì mừng. Khác với MN15 dừng ở đó, bản Hán đi tiếp một mạch: từ hoan hỷ sanh hỷ, khinh an, lạc, **định tâm**, rồi thấy như thật, yểm ly, vô dục — trọn đường tới [giải thoát](/tra-cuu/niet-ban/).

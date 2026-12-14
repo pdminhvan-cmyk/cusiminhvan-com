@@ -16,6 +16,7 @@ faq:
   - { q: "MA92 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, MA92 không có kinh tương đương nào được ghi, kể cả trong Trung Bộ (MN) và Trường Bộ (DN)." }
 source: "CBETA T26 (Trung A-hàm), quyển 23, kinh số 92 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">青白蓮華喻經</span> <span class="hanviet-inline">(thanh bạch liên hoa dụ kinh)</span> (*Kinh Thanh Bạch Liên Hoa Dụ*). Lỗi thân sửa bằng thân, lỗi miệng sửa bằng miệng, còn tham, sân, ganh, dối thì **chỉ tuệ kiến** mới diệt được. Kết bằng hình ảnh hoa sen không dính nước. Kinh thứ sáu của phẩm Uế, quyển 23.

@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn102-hero-v1.webp"
 heroAlt: "Kinh Năm và Ba — Đức Phật khảo sát mọi tà kiến về tự ngã, MN102"
 source: "SuttaCentral — MN 102 Pañcattayasutta (Pāḷi Mahāsaṅgīti) · Việt: HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** MN102 giảng tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ Viên](/tra-cuu/ky-vien/). Đức Phật phân loại **mọi quan điểm suy đoán về [tự ngã](/tra-cuu/than-nga/)** thành hai khối: **năm xứ luận chấp về tương lai** (sau khi chết tự ngã *có tưởng* / *không tưởng* / *phi tưởng phi phi tưởng*, hoặc *đoạn diệt*, hoặc *hiện tại Niết-bàn*) — "năm thành ba, ba thành năm" — và **mười sáu quan điểm về quá khứ** (thường/vô thường, hữu biên/vô biên…). Với mỗi quan điểm, Như Lai thấy "cái này là hữu vi, thô; có sự đoạn diệt các hành" rồi vượt khỏi. Kinh chỉ ra điểm sắc bén: ngay cả vị buông hết mọi quan điểm, đạt các [thiền](/tra-cuu/thien-jhana/) vi tế rồi quán "ta tịch tịnh, ta không chấp thủ" — **vẫn còn chấp thủ**. Chỉ Như Lai, nhờ liễu tri [sáu xúc xứ](/tra-cuu/sau-xuc-xu/), mới có **giải thoát không chấp thủ**. Chú giải nói đây là bản khảo 62 tà kiến của [Kinh Phạm Võng](/tra-cuu/62-ta-kien/) soi từ góc [thân kiến](/tra-cuu/than-kien/).

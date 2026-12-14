@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil3.1.1, mil3.1.2, mil3.1.3, mil3.1.4, mil3.1.5, mil3.1.6, mil3.1.7, mil3.1.8, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil3.1.1, mil3.1.2, mil3.1.3, mil3.1.4, mil3.1.5, mil3.1.6, mil3.1.7, mil3.1.8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Đại Phẩm: Cỗ Xe và Tên Gọi* (<span class="pali">Mahā&shy;vagga 1-8</span>). Tám câu hỏi đầu tiên: tên gọi Nāgasena và ví dụ cỗ xe, số năm tu và cái bóng, lối nói của bậc trí, hơi thở không phải sự sống, mục đích xuất gia, ai tái sanh, tác ý khác tuệ và tướng trạng của chúng.

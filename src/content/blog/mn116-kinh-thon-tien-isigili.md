@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn116-hero-v1.webp"
 heroAlt: "Năm ngọn núi quanh thành Vương Xá, núi Isigili ở giữa — Kinh Thôn Tiên, MN116"
 source: "SuttaCentral — MN 116 (Isigili Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Rājagaha (Vương Xá)](/tra-cuu/rajagaha/), trên núi Isigili (Thôn Tiên), [Đức Phật](/tra-cuu/duc-phat/) chỉ cho các Tỷ-kheo năm ngọn núi quanh thành — Vebhāra, Paṇḍava, Vepulla, Gijjhakūṭa — và nói cả bốn ngọn ấy xưa đều mang một danh xưng khác; riêng Isigili thì từ xưa đến nay vẫn một tên. Vì sao? Thuở xưa có **năm trăm vị [Độc Giác Phật](/tra-cuu/doc-giac-phat/)** trú lâu trong núi; người ta thấy các ngài đi vào mà không thấy đi ra, bảo rằng "ngọn núi này nuốt những ẩn sĩ ấy" (*isi* + *gilati*) — nên gọi là Isigili. Đức Phật rồi xướng danh chư vị: trước nêu **mười ba vị** bằng văn xuôi, sau là một bài kệ dài tán thán thêm hàng chục danh hiệu nữa. Kinh khép lại bằng lời mời đảnh lễ chư Đại Ẩn sĩ vô lượng đã "đạt bát [Niết-bàn](/tra-cuu/niet-ban/)".

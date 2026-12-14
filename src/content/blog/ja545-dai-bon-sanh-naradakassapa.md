@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja545). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/TTPV/34_Ja_III.pdf; Pāḷi Mahāsaṅgīti ja545 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Đại Bổn Sanh Nāradakassapa, Ja 545* (<span class="pali">Mahānāradakassapajātaka</span>). Chuyện thứ bảy của Nhóm Lớn theo bản Việt, 193 bài kệ. Vua Aṅgāti xứ Videha cùng ba quan đại thần đến hỏi đạo sĩ lõa thể Guṇa về cách sống đúng pháp và nghe thuyết "không có đời sau", trong sạch nhờ luân hồi. Alāta tán thành, gã nô lệ Bījaka than khổ, nhà vua bỏ việc thiện và chỉ lo hưởng dục. Công chúa Rujā kể lại các đời trước của mình để can cha; cuối cùng Phạm Thiên Nārada hiện xuống, tả cảnh địa ngục và dạy nhà vua về cỗ xe của thân.

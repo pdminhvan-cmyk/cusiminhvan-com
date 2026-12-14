@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 6.2 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag6.2/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag6.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Tekicchakāni ở ngoài trời giữa mùa lạnh, không nhận được đồ ăn khất thực. Lời kệ nhắc niệm Phật, Pháp, Tăng để thân thấm hỷ, và câu đáp cuối: Ngài sống an lạc nhờ bốn vô lượng tâm, không sợ lạnh.

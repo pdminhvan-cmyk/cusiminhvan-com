@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap193 đến tha-ap202, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap193 đến tha-ap202 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap193 đến tha-ap202"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Tamālapupphiya (Tha-ap 193-202)* (<span class="pali">Tamālapupphiyavagga</span>). Phẩm thứ hai mươi của phần Trưởng Lão (Tamālapupphiyavagga), gồm 10 ký sự (Tha-ap 193-202): hoa tamāla, mái che bằng cỏ, tu bổ bảo tháp bị voi phá, hoa asoka, hoa aṅkola, chồi non bay theo đức Phật, con khỉ dâng trái tinduka, nắm hoa girinela, hoa kiṅkaṇi và hoa yūthika.

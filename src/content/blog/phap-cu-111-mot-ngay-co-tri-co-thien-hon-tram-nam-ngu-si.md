@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 111 (Khāṇukoṇḍaññattheravatthu); C
 heroImage: "/images/posts/phap-cu-111-mot-ngay-co-tri-co-thien-hon-tram-nam-ngu-si-hero-v1.webp"
 heroAlt: "Pháp Cú 111 — vị trưởng lão ngồi nhập định bất động trên mỏm đá, bọn cướp lầm tưởng là gốc cây"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị [A-la-hán](/tra-cuu/a-la-han/) ngồi nhập định trên mỏm đá, bất động đến mức năm trăm tên cướp tưởng Ngài là gốc cây, chất cả bao của cướp lên quanh Ngài rồi ngủ vùi. Hừng đông họ bừng tỉnh, sợ hãi bỏ chạy — rồi theo Ngài về nương tựa [Đức Phật](/tra-cuu/duc-phat/) tại [Kỳ Viên](/tra-cuu/ky-vien/). Nhân đó Ngài dạy Pháp Cú 111: **sống trăm năm mà ngu si, tâm tán loạn không bằng sống một ngày có trí tuệ và thiền định.**

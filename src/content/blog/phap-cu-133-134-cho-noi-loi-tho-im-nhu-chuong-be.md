@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 133-134 (Koṇḍadhānattheravatthu); Chú
 heroImage: "/images/posts/phap-cu-133-134-cho-noi-loi-tho-im-nhu-chuong-be-hero-v1.webp"
 heroAlt: "Pháp Cú 133-134 — một vị tỳ-kheo ngồi lặng yên như quả chuông đồng nứt miệng, không còn tranh cãi"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Koṇḍadhāna bị một bóng nữ nhân vô hình đeo theo suốt từ ngày xuất gia — hậu quả của một ác nghiệp đời trước — nên chúng tăng chê bai, trách móc. Ban đầu Ngài nhẫn chịu, nhưng rồi nổi nóng đáp trả bằng những lời nặng. [Đức Phật](/tra-cuu/duc-phat/) tại [Kỳ Viên](/tra-cuu/ky-vien/) dạy hai câu Pháp Cú 133-134: **đừng nói lời thô ác, vì kẻ bị nói sẽ nói lại, đao trượng rồi chạm lại chính mình; nhưng nếu giữ mình im như quả chuông đồng đã nứt miệng, thì ngươi đã gần [Niết-bàn](/tra-cuu/niet-ban/), không còn tranh chấp.**

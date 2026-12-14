@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 33 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv33/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv33/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv33"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Người Thợ Săn Thú thứ nhì* (<span class="pali">Dutiyamigaluddakapetavatthu</span>). Ngạ quỷ ban đêm "vui thích ở phần trình tấu khéo léo với năm loại nhạc cụ", rồi cuối đêm "bị thảy ra ở nơi nghĩa địa, trải nghiệm nhiều sự khổ đau". Lúc sống là thợ săn ở Rājagaha; khác Pv 32, ở đây chính vị tỳ khưu thân với nhà người bạn đã khuyên: "Nếu đạo hữu giết hại các sanh mạng vào ban ngày, thì đạo hữu hãy có sự tự kiềm chế vào ban đêm."

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.2.4, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.2.4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Thoát Khỏi Cái Bẫy của Thần Chết* (<span class="pali">Maccu&shy;pāsa&shy;mutti&shy;pañha</span>). Câu hỏi đối chọi giữa câu Pháp Cú “không nơi nào thoát khỏi Thần Chết” và việc Phật chỉ dạy các kinh hộ trì (paritta). Nāgasena đáp: hộ trì dành cho người còn tuổi thọ, như nước tưới cây còn sống; với người đã hết tuổi thọ thì thuốc men và hộ trì đều vô hiệu.

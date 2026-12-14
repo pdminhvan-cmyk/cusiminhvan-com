@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma79-hero-v1.webp"
 heroAlt: "Tôn giả A-na-luật-đà ngồi giảng cho gia chủ Tiên Dư Tài Chủ về ba loài Quang thiên — Kinh Hữu Thắng Thiên, MA79"
 source: "SuttaCentral — MA 79 (有勝天經 Hữu Thắng Thiên kinh), Hán Taishō T26, tr. 549b–551c; bản Việt HT. Thích Tuệ Sỹ (Trung A-hàm)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng Lâm](/tra-cuu/ky-vien/) (Kỳ-đà-lâm) vườn Cấp Cô Độc, gia chủ Tiên Dư Tài Chủ thỉnh [Tôn giả A-na-luật-đà](/tra-cuu/anuruddha/) cùng ba vị nữa đến nhà rồi thưa một thắc mắc: có vị dạy ông tu "đại tâm giải thoát", vị khác dạy "vô lượng tâm giải thoát" — hai pháp ấy khác nghĩa hay chỉ khác tên? Gia chủ đoán là đồng nghĩa; Tôn giả đính chính rằng chúng **khác cả nghĩa lẫn văn**: [vô lượng tâm](/tra-cuu/tu-vo-luong-tam/) là từ–bi–hỷ–xả rải khắp chúng sinh không giới hạn, còn đại tâm là [thiền](/tra-cuu/thien-jhana/) "ý giải" mở rộng theo **chín cấp không gian**, từ một gốc cây cho đến khắp đại địa và đại hải. Từ đó Ngài giảng **ba loài Quang thiên** — Quang thiên, Tịnh quang thiên và Biến tịnh quang thiên — và vì sao chư Thiên cùng một cõi vẫn có hơn, có kém: bề rộng của tưởng ánh sáng, mức khéo tu của định, rồi việc có lắng được thụy miên cùng trạo hối hay không. Tôn giả Chân Ca-chiên-diên xen vào hỏi về từng loài, còn các ảnh dụ con ruồi, ngọn đèn và hoa sen đều do chính Tôn giả A-na-luật-đà dẫn ra. Cuối kinh, Tôn giả xác nhận Ngài nói từ chỗ **tự mình chung sống với chư Thiên**, rồi gia chủ mới dọn trai và ngồi nghe pháp.

@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 68 (Sumanamālākāravatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-68-nghiep-lam-xong-khong-an-nan-la-tot-lanh-hero-v1.webp"
 heroAlt: "Pháp Cú 68 — người kết tràng hoa Sumana tung tám vòng hoa cúng dường Đức Phật giữa hào quang"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Sumana, người kết tràng hoa của [vua Bình Sa (Bimbisāra)](/tra-cuu/bimbisara/), mỗi sáng phải nạp hoa vào cung. Một hôm gặp [Đức Phật](/tra-cuu/duc-phat/) đi khất thực, ông liều cả tính mạng, đem tám vòng hoa ấy cúng dường Ngài trong niềm hoan hỷ tuyệt đối. Về sau, khi chư Tỳ-kheo bàn tán về việc làm hiếm có đó, Đức Phật nói Pháp Cú 68: **nghiệp nào làm xong mà không phải ăn năn, nhớ lại chỉ thấy vui lòng, nghiệp ấy mới thật là làm tốt lành.**

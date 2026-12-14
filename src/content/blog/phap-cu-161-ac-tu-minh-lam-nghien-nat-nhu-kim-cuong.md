@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 161 (Mahākālaupāsakavatthu); Chú giải
 heroImage: "/images/posts/phap-cu-161-ac-tu-minh-lam-nghien-nat-nhu-kim-cuong-hero-v1.webp"
 heroAlt: "Pháp Cú 161 — người cư sĩ bên bờ ao lúc rạng đông, biểu tượng cho nghiệp ác do chính mình tạo ra tự nghiền nát mình như kim cương nghiền ngọc"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Cư sĩ Mahākāla đã chứng [Dự lưu](/tra-cuu/du-luu/), một đêm ở lại [tịnh xá](/tra-cuu/ky-vien/) giữ bát quan trai và nghe pháp, lại bị đám đông đánh chết vì một tên trộm quăng tang vật xuống trước mặt rồi bỏ chạy. Các tỳ-kheo thấy cái chết quá oan, nhưng [Đức Phật](/tra-cuu/duc-phat/) cho biết xét theo một [nghiệp](/tra-cuu/nghiep/) ác kiếp xưa thì không oan. Rồi Ngài nói kệ Pháp Cú 161: **điều ác do chính mình làm, từ mình sinh ra, mình tạo nên — nó nghiền nát kẻ ngu như kim cương nghiền viên ngọc.**

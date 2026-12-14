@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma190-hero-v1.webp"
 heroAlt: "Tôn giả A-nan thưa hỏi Đức Phật về an trú Không tánh bên giảng đường Lộc tử mẫu — Kinh Tiểu Không, Trung A-hàm 190"
 source: "SuttaCentral — MA 190 小空經 (Taishō T26, tr. 736c–738a) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">小空經</span> <span class="hanviet-inline">(Tiểu Không kinh)</span> (*Kinh Tiểu Không*) là bài **Trung A-hàm 190** của Hán tạng, tương đương [Kinh Tiểu Không (MN121)](/blog/mn121-kinh-tieu-khong-culasunnata/) bên Pāḷi. Tại [Xá-vệ](/tra-cuu/savatthi/), trong giảng đường Lộc tử mẫu, Tôn giả [A-nan](/tra-cuu/ananda/) nhắc lại một lời [Đức Phật](/tra-cuu/duc-phat/) từng nói ở Thích Đô ấp — "Ta phần nhiều hành nơi [Không tánh](/tra-cuu/khong-tanh/)" — và xin xác nhận mình nghe có đúng. Thế Tôn nhận đúng, rồi lấy ẩn dụ giảng đường trống voi, ngựa, bò, dê mà vẫn còn chúng Tỳ-kheo để chỉ cách quán Không: **cái gì không có thì thấy là không, cái còn lại thì biết là chân thật có**. Từ đó Ngài dạy một khuôn quán lặp qua **sáu chặng** — khu rừng, đất, Không vô biên xứ, Thức vô biên xứ, [Vô sở hữu xứ](/tra-cuu/vo-so-huu-xu/), [Vô tướng tâm định](/tra-cuu/bat-dong/) — mỗi chặng buông hai lớp tưởng thô, cho đến khi quán chính vô tướng tâm định là pháp "sở hành, sở tư" mà không còn ái lạc, tâm giải thoát ba [lậu](/tra-cuu/lau-hoac/). Cuối cùng chỉ còn "thân này với sáu xứ cho mạng tồn tại" — đó là **lậu tận, vô lậu, vô vi, tâm giải thoát**, con đường mà chư Như Lai ba thời đều đi. Nghe xong, A-nan và các Tỳ-kheo hoan hỷ phụng hành.

@@ -15,6 +15,7 @@ faq:
   - { q: "Revatī hứa sẽ làm gì nếu được trở lại?", a: "Bố thí, giữ giới, dựng tu viện, cầu, giếng nước, và thọ trì ngày trai giới tám chi vào ngày mười bốn, mười lăm, mồng tám mỗi nửa tháng. Nhưng lời hứa đến quá muộn." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv52/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv52"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Revatī* (<span class="pali">Revativimanavatthu</span>). Chuyện mở bằng hai bài kệ: "các phước báu tiếp đón (người ấy) tựa như các quyến thuộc tiếp đón người thân yêu đã trở về." Thiên cung là của cư sĩ Nandiya; người vợ Revatī bỏn xẻn chỉ được dẫn ngang qua rồi bị ném vào địa ngục.

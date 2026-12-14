@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 54-55 (Ānandattherapañhavatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-54-55-huong-duc-hanh-bay-nguoc-gio-hero-v1.webp"
 heroAlt: "Pháp Cú 54-55 — Tôn giả A-nan ngồi tư duy về hương, hương giới đức người lành tỏa ngược gió khắp phương"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một buổi chiều ngồi tĩnh lặng, [Tôn giả A-nan](/tra-cuu/ananda/) chợt thắc mắc: hương rễ, hương lõi, hương hoa — thứ nào cũng chỉ bay theo chiều gió, chẳng có hương nào bay ngược gió. Ngài về hỏi [Đức Phật](/tra-cuu/duc-phat/) tại [Xá-vệ](/tra-cuu/savatthi/). Đức Phật đáp: có một thứ hương **bay được cả ngược gió** — đó là tiếng thơm của người giữ giới, bố thí, sống đời đức hạnh. Rồi Ngài nói hai bài kệ Pháp Cú 54-55: **trong tất cả các loại hương, hương giới đức là vô thượng.**

@@ -15,6 +15,7 @@ faq:
   - { q: "Kinh này tương đương với kinh nào?", a: "Theo /api/parallels của SuttaCentral: SN 10.12 (Tương Ưng Dạ-xoa), SA 1326 và SA 603 (Tạp A-hàm), SA2 325 (Biệt dịch Tạp A-hàm). Các bản này chưa có bài trên site." }
 source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp1.10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Āḷavaka* (<span class="pali">Āḷavakasutta</span>) là cuộc đối đầu giữa một Dạ-xoa hung bạo và Đức Phật. Câu hỏi mở đầu: "Cái gì ở thế gian này là của cải hạng nhất đối với con người?" Câu đáp: "Đức tin ở thế gian này là của cải hạng nhất đối với con người."

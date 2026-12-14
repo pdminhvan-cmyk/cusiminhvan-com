@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-vien-giac-07-hero-v1.webp"
 heroAlt: "Kinh Viên Giác phần 7/12 - chữ Hán 威德自在章, cảnh thiên nhiên tĩnh lặng, nhãn Đại Thừa"
 source: "CBETA, T17, no. 842 (Phật-đà-đa-la dịch) · Bản Việt HT. Thích Thanh Từ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">威德自在章</span> <span class="hanviet-inline">(Oai Đức Tự Tại chương)</span> Một thành lớn có bốn cửa, người từ hướng nào đến cũng vào được. Phương tiện tu cũng vậy, nhiều vô số. Nhưng Phật gom lại thành ba: Xa-ma-tha (lắng tâm, như gương soi), Tam-ma-bát-đề (quán như huyễn, như mầm lớn dần), và Thiền-na (không chấp tĩnh, không chấp huyễn, như tiếng chuông vang ra ngoài). Chương này là "bản đồ thực hành" của cả bộ kinh.

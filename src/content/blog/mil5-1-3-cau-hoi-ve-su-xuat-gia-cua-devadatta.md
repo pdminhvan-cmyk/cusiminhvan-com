@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.1.3, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.1.3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Xuất Gia của Devadatta* (<span class="pali">Devadatta&shy;pabbajja&shy;pañha</span>). Câu hỏi đối chọi về lòng bi và trí toàn tri của đức Phật: nếu biết Devadatta sẽ phá Tăng mà vẫn độ thì không bi mẫn, nếu không biết thì không toàn tri. Nāgasena đáp bằng ví dụ người cứu tử tù, thầy thuốc mổ vết thương, người rút gai.

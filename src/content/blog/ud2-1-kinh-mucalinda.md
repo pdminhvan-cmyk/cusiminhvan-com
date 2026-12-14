@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 2.1 có kinh tương đương không?", a: "Theo SuttaCentral: Đại Phẩm Luật tạng (Kd 1), Saṅghabhedavastu của Căn bản Thuyết nhất thiết hữu bộ, Udānavarga 30, T 212.31, T 213.30, cùng Kathāvatthu và Peṭakopadesa (có nhắc)." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Mucalinda* (<span class="pali">Mucalindasutta</span>), mở đầu phẩm thứ hai. Long vương Mucalinda che chở Đức Phật suốt bảy ngày mưa gió với ý nghĩ: "Mong Thế Tôn khỏi lạnh! Mong Thế Tôn khỏi nóng!". Lời cảm hứng: "Viễn ly là an lạc".

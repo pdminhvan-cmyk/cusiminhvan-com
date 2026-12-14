@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 47 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv47/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv47/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv47"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ ở Hồ Sen* (<span class="pali">Ambavanapetavatthu</span>). Được hỏi về hồ sen và rừng xoài, vị ngạ quỷ đáp: "(Vật thí gồm có) xoài chín, nước, cháo; nhờ vào vật thí đã được dâng cúng ấy của người con gái, ở nơi này tôi đã đạt được bóng râm mát mẻ, làm thích ý." Người con gái nói: "sau khi là nữ tỳ trong các gia đình của ông chủ, tôi trở thành con dâu và là nữ chủ nhân của gia đình."

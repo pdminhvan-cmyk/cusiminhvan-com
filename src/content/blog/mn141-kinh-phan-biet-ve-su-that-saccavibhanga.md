@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn141-hero-v3.webp"
 heroAlt: "Tôn giả Xá-lợi-phất giảng Tứ Thánh đế cho chúng Tỷ-kheo tại vườn Lộc Uyển — Kinh Phân Biệt Về Sự Thật, MN141"
 source: "SuttaCentral — MN 141 (Saccavibhaṅga Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Ba-la-nại](/tra-cuu/ba-la-nai/), trong vườn Lộc Uyển (Isipatana) — chính nơi [Đức Phật](/tra-cuu/duc-phat/) chuyển Pháp luân lần đầu — Ngài chỉ nêu đề rồi tán thán hai vị Thượng thủ [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) và [Tôn giả Mục-kiền-liên](/tra-cuu/moggallana/), sau đó vào tịnh thất. Người khai triển trọn bài lại là Tôn giả Xá-lợi-phất: ngài "phân biệt" (vibhaṅga) chi tiết [Tứ Thánh đế](/tra-cuu/tu-dieu-de/) mà bài pháp đầu tiên chỉ nêu danh. **Khổ đế** được mổ xẻ thành mười hình thái — sanh, già, chết, sầu, bi, khổ, ưu, não, cầu bất đắc, và tóm lại là [năm thủ uẩn](/tra-cuu/ngu-uan/); **Tập đế** là ái; **Diệt đế** là sự đoạn tận ái; **Đạo đế** là [Thánh đạo tám ngành](/tra-cuu/bat-chanh-dao/), mỗi ngành được định nghĩa riêng. Đây là bản phân tích Tứ đế đầy đủ nhất trong Trung Bộ.

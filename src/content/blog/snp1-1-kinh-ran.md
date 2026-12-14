@@ -15,6 +15,7 @@ faq:
   - { q: "Bản Việt trong bài là của ai?", a: "Bản văn xuôi của Ngài Tỳ khưu Indacanda trong Tam Tạng Pāli - Việt tập 29 (tamtangpaliviet.net), đặt cạnh Pāḷi Buddha Jayanti. Cả loạt Kinh Tập trên site dùng thống nhất bản này." }
 source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp1.1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Rắn* (<span class="pali">Uragasutta</span>) mở đầu Kinh Tập. Mười bảy bài kệ cùng một điệp khúc: vị tỳ khưu đã buông sân, tham, mạn thì "từ bỏ bờ này và bờ kia, tựa như con rắn từ bỏ lớp da cũ đã bị già cỗi".

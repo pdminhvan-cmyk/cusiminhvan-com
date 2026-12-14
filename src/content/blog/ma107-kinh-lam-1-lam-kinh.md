@@ -16,6 +16,7 @@ faq:
   - { q: "MA107 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral, MA107 (cùng MA108) tương đương MN17 Kinh Khu Rừng, AN9.6 và EA45.3. Không có kinh Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 27, kinh số 107 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">林經</span> <span class="hanviet-inline">(lâm kinh)</span> (*Kinh Lâm*). Tỳ-kheo sống trong rừng nên xét hai điều: **đạo nghiệp có tiến không** và **vật dụng có dễ không**. Đạo không tiến thì dù dễ sống cũng nên đi; đạo tiến thì dù khó sống cũng nên ở. Kinh mở đầu phẩm Lâm, quyển 27.

@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 70 (Jambukattheravatthu); Chú giải Pháp
 heroImage: "/images/posts/phap-cu-70-kho-hanh-ngu-khong-bang-mot-phan-nguoi-lieu-phap-hero-v1.webp"
 heroAlt: "Pháp Cú 70 — đạo sĩ lõa thể đứng co một chân trên tảng đá, Đức Phật đến độ trong đêm sáng rực ánh chư thiên"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Jambuka suốt năm mươi lăm năm sống lõa thể, ăn phẩn, nhổ tóc, lại khoe với đời rằng mình chỉ hớp gió và đứng một chân khổ hạnh. [Đức Phật](/tra-cuu/duc-phat/) đến tận nơi, vạch ra gốc rễ tà kiến nhiều kiếp của ông, rồi thuyết pháp — ông chứng [A-la-hán](/tra-cuu/a-la-han/). Nhân đó Ngài nói Pháp Cú 70: **kẻ ngu dù tháng tháng chỉ ăn chút đỉnh nơi đầu ngọn cỏ kusa, khổ hạnh ấy cũng không đáng một phần mười sáu của người đã liễu ngộ Chánh pháp.**

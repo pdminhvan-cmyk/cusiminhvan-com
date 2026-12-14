@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 126 (Maṇikārakulūpakatissattheravatthu)
 heroImage: "/images/posts/phap-cu-126-nghiep-dua-ve-bon-canh-vo-lau-niet-ban-hero-v1.webp"
 heroAlt: "Pháp Cú 126 — vị trưởng lão bị quấn dây siết đầu vẫn lặng im chịu đòn để cứu mạng con ngỗng đã nuốt viên ngọc"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một con ngỗng nuốt viên ngọc của vua [Pasenadi](/tra-cuu/pasenadi/) ngay trước mặt Trưởng lão Tissa. Anh thợ ngọc ngỡ Ngài lấy cắp, quấn dây siết đầu, đánh đến máu chảy lòi mắt — mà Ngài vẫn lặng im, chỉ vì không muốn con ngỗng bị mổ bụng để lấy lại ngọc. Khi con ngỗng bị đá chết, Ngài mới nói ra sự thật. Trưởng lão nhập [Niết-bàn](/tra-cuu/niet-ban/) vì vết thương; con ngỗng sinh vào thai bào, anh thợ ngọc đọa [địa ngục](/tra-cuu/dia-nguc/), người vợ hiền lên cõi trời. [Đức Phật](/tra-cuu/duc-phat/) dạy kệ Pháp Cú 126: **nghiệp đưa mỗi loài về một cảnh — chỉ bậc vô lậu mới ra khỏi vòng ấy.**

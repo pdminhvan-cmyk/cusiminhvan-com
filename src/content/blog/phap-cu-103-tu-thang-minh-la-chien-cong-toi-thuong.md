@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 103 (Kuṇḍalakesītherīvatthu); Chú gi
 heroImage: "/images/posts/phap-cu-103-tu-thang-minh-la-chien-cong-toi-thuong-hero-v2.webp"
 heroAlt: "Pháp Cú 103 — người nữ đứng trên đỉnh núi bên vực thẳm, biểu tượng cho trận chiến thắng chính mình"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kuṇḍalakesī một mình thắng tên cướp định đẩy mình xuống vực để cướp của, rồi bỏ nhà đi theo ngoại đạo, học tài hùng biện đến mức không ai dám đối đáp. Nhưng khi gặp [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/), cô thua đúng một câu hỏi — và chính cái thua ấy dẫn cô vào đạo, đắc [A-la-hán](/tra-cuu/a-la-han/). Nghe các tỳ-kheo trầm trồ chuyện cô "đại chiến thắng tên cướp", [Đức Phật](/tra-cuu/duc-phat/) nói kệ Pháp Cú 103: **thắng ngàn vạn quân nơi chiến trận không bằng thắng được chính mình — đó mới là chiến công tối thượng.**

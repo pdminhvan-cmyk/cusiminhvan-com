@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 47 (Viṭaṭūbhavatthu); Chú giải Phá
 heroImage: "/images/posts/phap-cu-47-hai-hoa-duc-lac-bi-than-chet-cuon-nhu-lu-hero-v1.webp"
 heroAlt: "Pháp Cú 47 — dòng lũ đêm cuốn phăng doanh trại đang ngủ bên bờ sông, biểu tượng cái chết ập đến bất ngờ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vua Tỳ-lưu-ly (Viḍūḍabha) mang quân san bằng dòng họ Thích để rửa mối nhục "con của tỳ nữ". Giết xong, đạo quân dừng chân nghỉ đêm trên bãi sông; một cơn lũ bất ngờ đổ xuống, cuốn cả vua lẫn binh lính ra biển. Khi chư Tăng bàn tán về hai cái chết oan nghiệt ấy, [Đức Phật](/tra-cuu/duc-phat/) nói **Pháp Cú 47**: người mải hái hoa dục lạc, tâm đắm say, **bị thần chết cuốn đi như cơn lũ cuốn phăng một ngôi làng đang ngủ**.

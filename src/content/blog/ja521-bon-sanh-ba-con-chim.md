@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja521). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-40a.htm; Pāḷi Mahāsaṅgīti ja521 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Ba Con Chim, Ja 521* (<span class="pali">Tesakuṇajātaka</span>). Chuyện đầu tiên của Nhóm Bốn Mươi Kệ Ngôn, 49 bài kệ. Một nhà vua lần lượt hỏi ba con chim Vessantara, Kuṇḍalinī và Jambuka: muốn trị vì vương quốc thì việc gì là tốt nhất. Ba câu trả lời đi từ tự chế ngự, đến quản lý tài sản và người làm, đến sức mạnh của trí tuệ và mười kệ "hãy thực hành pháp".

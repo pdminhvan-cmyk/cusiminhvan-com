@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 264-265 (Hatthakavatthu); Chú giải Pháp C
 heroImage: "/images/posts/phap-cu-264-265-dau-troc-khong-lam-nen-sa-mon-hero-v1.webp"
 heroAlt: "Pháp Cú 264-265 - một vị tỳ-kheo đứng một mình nơi bãi hẹn vắng người, chỉ tay tuyên bố thắng cuộc"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tỳ-kheo Hatthaka thua tranh luận thì hẹn giờ khác, đến sớm rồi tuyên bố đối phương sợ không dám đến. [Đức Phật](/tra-cuu/duc-phat/) dạy: **đầu trọc không làm nên Sa-môn nếu còn phóng túng, nói láo, đầy dục tham; ai lắng dịu mọi điều ác lớn nhỏ mới được gọi là Sa-môn.**

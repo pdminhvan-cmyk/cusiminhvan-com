@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn125-hero-v1.webp"
 heroAlt: "Người thợ điều phục dắt voi rừng ra khỏi rừng, bên cạnh hình ảnh vị Tỳ-kheo toạ thiền — Kinh Điều Ngự Địa, MN125"
 source: "SuttaCentral — MN 125 (Dantabhūmi Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Rājagaha](/tra-cuu/rajagaha/) (Vương Xá), trong [Trúc Lâm](/tra-cuu/veluvana/), vương tử Jayasena đến hỏi rồi bác bỏ lời dạy của Sa-di Aciravata: không thể có chuyện một Tỳ-kheo sống tinh cần lại chứng được nhất tâm. Aciravata trình lại, [Đức Phật](/tra-cuu/duc-phat/) chỉ rõ: người đang chìm trong dục thì không thể biết, thấy, đạt hay chứng điều mà chỉ ly dục mới thấy được — như kẻ đứng dưới chân núi không tin có cảnh đẹp trên đỉnh. Ngài cho hai ẩn dụ (thú được điều phục, người leo núi), rồi dựng một ẩn dụ lớn: người thợ bắt và điều phục con voi rừng qua từng bước, đặt song song với **thứ lớp điều phục một Tỳ-kheo** — từ xuất gia, giữ giới, hộ trì căn, [bốn niệm xứ](/tra-cuu/tu-niem-xu/), [bốn thiền](/tra-cuu/thien-jhana/) đến [ba minh](/tra-cuu/tam-minh/) và lậu tận. Cuối kinh, như voi chết "được điều phục" hay "không được điều phục", Tỳ-kheo chết khi đã hay chưa đoạn tận lậu hoặc. Nghe xong, Sa-di Aciravata hoan hỷ tín thọ.

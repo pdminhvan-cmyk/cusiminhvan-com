@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 11 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp11/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp11/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp11"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Vị Nuôi Dưỡng Mẹ* (<span class="pali">Mātu&shy;posaka&shy;cariya</span>). Bồ-tát là con voi chúa nuôi mẹ trong rừng. Người đi rừng báo vua, vua sai người thuần voi đến bắt. Voi đang nhổ rễ sen nuôi mẹ, để yên cho nắm vòi dắt đi. Dù sức bằng ngàn voi, Ngài không nổi giận, vì sợ đứt giới.

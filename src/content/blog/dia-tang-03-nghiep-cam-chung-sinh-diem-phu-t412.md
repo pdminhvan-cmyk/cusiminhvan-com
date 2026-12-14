@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-dia-tang-03-hero-v1.webp"
 heroAlt: "Kinh Địa Tạng phần 3/8 - chữ Hán 閻浮眾生業感品, nhan Đại Thừa"
 source: "CBETA, T13, no. 412 (Thực-xoa-nan-đà dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">閻浮眾生業感品</span> <span class="hanviet-inline">(Diêm-phù chúng sinh nghiệp cảm phẩm)</span> Đức Phật kể thêm hai tiền thân của Địa Tạng: một vị vua nguyện độ hết người khổ rồi mới thành Phật, và cô gái Quang Mục thương mẹ. Phẩm kết thúc bằng một bảng "tùy bệnh cho thuốc": gặp người nghiệp nào thì nói quả của nghiệp ấy.

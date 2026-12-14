@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 316-317 (Nigaṇṭhavatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-316-317-khong-dang-ho-lai-ho-hero-v1.webp"
 heroAlt: "Pháp Cú 316-317 - các tỳ-kheo đứng bàn luận bên đường khi nhìn thấy những đạo sĩ ngoại đạo đi qua"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Các tỳ-kheo bàn tán về lối che thân của phái Ni-kiền-tử. [Đức Phật](/tra-cuu/duc-phat/) dạy: **không đáng hổ lại hổ, đáng hổ lại không; không đáng sợ lại sợ, đáng sợ lại thấy không, do chấp nhận tà kiến, chúng sanh đi ác thú.**

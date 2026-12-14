@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne7). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phân Tích Cách Truyền Đạt Bằng Nền Tảng* (<span class="pali">Pada&shy;ṭṭhāna&shy;hāra&shy;vibhaṅga</span>). Cách truyền đạt thứ tư (padaṭṭhānahāra) chỉ ra nền tảng, tức nguyên nhân gần, của từng pháp. Cẩm Nang ghép mỗi pháp với tướng trạng và nền tảng của nó: vô minh, tham ái, các tưởng sai lệch, rồi minh, chỉ tịnh, năm quyền, chuỗi mười hai duyên khởi và chuỗi từ giới đến giải thoát.

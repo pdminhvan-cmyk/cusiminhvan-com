@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-vien-giac-01-hero-v1.webp"
 heroAlt: "Kinh Viên Giác phần 1/12 - chữ Hán 文殊章, cảnh thiên nhiên tĩnh lặng, nhãn Đại Thừa"
 source: "CBETA, T17, no. 842 (Phật-đà-đa-la dịch) · Bản Việt HT. Thích Thanh Từ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">文殊章</span> <span class="hanviet-inline">(Văn Thù chương)</span> Chương mở đầu Kinh Viên Giác. Bồ-tát Văn Thù hỏi chư Phật đã khởi tu từ đâu. Phật đáp: từ chỗ thấy rõ vô minh vốn không có thật, như người nhặm mắt thấy hoa đốm giữa hư không. Biết là hoa đốm thì thôi chạy theo, không cần đi diệt một thứ chưa từng có.

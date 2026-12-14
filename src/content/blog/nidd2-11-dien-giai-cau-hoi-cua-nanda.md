@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd11). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd11"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Câu Hỏi của Thanh Niên Nanda* (<span class="pali">Nanda&shy;māṇava&shy;pucchā&shy;niddesa</span>). Bài thứ bảy của Tiểu Diễn Giải giảng các câu hỏi của thanh niên Nanda (Snp 5.8). Nanda hỏi tiêu chuẩn của bậc hiền trí và giá trị của các con đường thanh tịnh dựa vào thấy, nghe, giới và phận sự. Câu trả lời nối tiếp chủ đề của Phẩm Tám về sự không bám vào quan điểm.

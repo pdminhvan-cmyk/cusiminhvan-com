@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma81-hero-v2.webp"
 heroAlt: "Vị Tỳ-kheo an trú niệm nơi thân — quán hơi thở, oai nghi và thân bất tịnh — Kinh Niệm Thân, Trung A-hàm 81"
 source: "SuttaCentral — MA 81 念身經 (Taishō T26, tr. 554c08–557c13) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">念身經</span> <span class="hanviet-inline">(niệm thân kinh)</span> là bài **Trung A-hàm 81**, tương đương [MN119 — Kinh Thân Hành Niệm](/blog/mn119-kinh-than-hanh-niem-kayagatasati/). Tại nước Ương-kì, sau khi nghe các Tỳ-kheo tán thán rằng tu tập **niệm thân** có đại quả báo, [Đức Phật](/tra-cuu/duc-phat/) bằng thiên nhĩ biết được, liền đến giảng đường giảng trọn pháp ấy. Ngài nêu một chuỗi cách quán thân — bốn oai nghi, tỉnh giác, đối trị niệm ác, "tâm trị tâm", [niệm hơi thở](/tra-cuu/niem-hoi-tho/), bốn bậc [thiền](/tra-cuu/thien-jhana/), quang minh tưởng, quán tướng, ba mươi hai thể trược, [sáu giới](/tra-cuu/tu-dai/) và năm phép quán tử thi — rồi dạy rằng ai an trụ niệm thân thì [Ma Ba-tuần](/tra-cuu/ma-vuong/) không tìm được chỗ hở, như bình nước đã đầy không nhận thêm. Kinh khép lại bằng **mười tám công đức**, từ nhẫn nại đói khát, kham nhẫn sợ hãi, chứng bốn thiền và bốn quả [Sa-môn](/tra-cuu/sa-mon/) cho đến [lậu tận](/tra-cuu/lau-hoac/) — tâm giải thoát và tuệ giải thoát ngay trong hiện tại.

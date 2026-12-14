@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma194-hero-v2.webp"
 heroAlt: "Rừng Thắng Lâm (Kỳ-đà-lâm) lúc rạng đông — bối cảnh Kinh Bạt-đà-hòa-lợi, Trung A-hàm 194"
 source: "SuttaCentral — MA 194 跋陀和利經 (Taishō T26, tr. 746b–749b) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">跋陀和利經</span> <span class="hanviet-inline">(Bạt-đà-hòa-lợi kinh)</span> (*Kinh Bạt-đà-hòa-lợi*) là bài **Trung A-hàm 194** của Hán tạng, tương đương [Kinh Bhaddāli (MN65)](/blog/mn65-kinh-bhaddali-bhaddali/). Tại [Xá-vệ](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) chế giới **nhất tọa thực** (ăn một lần ngồi); riêng Tôn giả [Bạt-đà-hòa-lợi](/tra-cuu/bhaddali/) thưa không kham nổi, rồi vì xấu hổ mà **trọn một mùa mưa lánh mặt** Thế Tôn. Sau lời nhắc của chư Tỳ-kheo, ông đến sám hối; Phật nhận lỗi cho ông và nhân đó giảng liền: vì sao **thấy lỗi mà sửa** là ích lợi trong Thánh pháp luật; con đường **bốn tăng thượng tâm** (bốn thiền) đến **ba minh** của người trọn vẹn học giới; **ba hạng** Tỳ-kheo khi phạm giới; vì sao **xưa ít giới mà nhiều người giữ**; và thí dụ **ngựa thuần giống** ví với Tỳ-kheo thành tựu **mười pháp vô học**. Nghe xong, Bạt-đà-hòa-lợi hoan hỷ phụng hành.

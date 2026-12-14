@@ -15,6 +15,7 @@ faq:
   - { q: "Nói có Phật tánh có mâu thuẫn với giáo lý tánh không không?", a: "Chính luận đặt câu hỏi này. Câu trả lời là các kinh nói không để chỉ phiền não, nghiệp và các uẩn như mây, mộng, huyễn; còn nói Phật tánh để trừ năm lỗi. Luận gọi cái thấy đúng là lìa hai bên có và không." }
 source: "CBETA, T31, no. 1611 (Lặc-na-ma-đề dịch) - Việt: bản dịch của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">遠離五種過，故說有佛性</span> <span class="hanviet-inline">(viễn ly ngũ chủng quá, cố thuyết hữu Phật tánh)</span> Nếu các kinh đều nói tất cả là không, sao luận này lại nói có Phật tánh? Bảo tánh luận trả lời: để chúng sinh lìa năm lỗi. Luận cũng phân biệt hai mặt của Như Lai tạng: không đối với phiền não, bất không đối với công đức. Cuối cùng, bồ-đề được ví như mặt trời ra khỏi mây.

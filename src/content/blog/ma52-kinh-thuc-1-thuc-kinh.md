@@ -16,6 +16,7 @@ faq:
   - { q: "MA52 thuộc phẩm nào?", a: "MA52 là kinh thứ mười một của phẩm Tập tương ưng (習相應品), quyển 10 Trung A-hàm." }
 source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 52 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN10.62 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">食經</span> <span class="hanviet-inline">(thực (tự) kinh)</span> (*Kinh Thực*). [Đức Phật](/tra-cuu/duc-phat/) dạy: [hữu ái](/tra-cuu/ai-tanha/) có thức ăn là [vô minh](/tra-cuu/vo-minh/), vô minh có thức ăn là [năm triền cái](/tra-cuu/nam-trien-cai/), lần ngược đến người ác. Minh giải thoát có thức ăn là [bảy giác chi](/tra-cuu/that-giac-chi/), lần ngược đến người thiện. Xen giữa là ví dụ mưa trên núi làm đầy biển cả. **Không có kinh Trung Bộ tương đương.**

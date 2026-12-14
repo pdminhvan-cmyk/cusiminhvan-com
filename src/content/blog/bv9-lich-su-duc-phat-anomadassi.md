@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 9 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv9/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv9/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Anomadassī* (<span class="pali">Anomadassī&shy;buddha&shy;vaṁsa</span>). Đức Phật Anomadassī thuyết đạo lộ thoát luân hồi cho chư thiên và loài người. Bồ Tát khi ấy là một vị chúa Dạ-xoa có đại thần lực, cúng dường cơm nước cho Đức Phật và hội chúng, được thọ ký.

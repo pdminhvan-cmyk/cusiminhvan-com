@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.3.8, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.3.8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Lãnh Hội Giáo Pháp* (<span class="pali">Dhammābhisamaya&shy;pañha</span>). Vua hỏi người thực hành đúng có ai cũng lãnh hội Giáo Pháp không. Nagasena kể mười sáu hạng không thể, cuối cùng là trẻ chưa đủ bảy tuổi. Vua hỏi vì sao đứa trẻ vô tội cũng bị kể vào. Nagasena: tâm trẻ còn yếu, nhỏ, chưa phát triển, còn Niết-bàn vô vi thì vĩ đại, như người thường không nhấc nổi núi Sineru.

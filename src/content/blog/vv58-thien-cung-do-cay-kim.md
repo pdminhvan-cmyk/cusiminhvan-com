@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 58 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 58." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv58/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv58"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung do Cây Kim* (<span class="pali">Paṭhamasūcivimānavatthu</span>). Câu đáp chỉ có một bài kệ: "Vật (được thành tựu) ấy không phải là vật đem ra bố thí. Chính vật (được thành tựu) ấy là tốt hơn chính cái vật đem ra bố thí. Đối với tôi, cây kim đã được bố thí, (quả thành tựu) còn tốt hơn chính cây kim."

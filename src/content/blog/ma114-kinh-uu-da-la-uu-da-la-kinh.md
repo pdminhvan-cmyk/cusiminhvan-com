@@ -16,6 +16,7 @@ faq:
   - { q: "MA114 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral: SN35.103 (Tương Ưng Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 28, kinh số 114 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">優陀羅經</span> <span class="hanviet-inline">(ưu đà la kinh)</span> (*Kinh Ưu-đà-la*). Ưu-đà-la La-ma-tử tự xưng biết gốc ung nhọt (<span class="han">癰本</span> <span class="hanviet-inline">(ung bản)</span>) mà thật không biết. Phật nói lại cho đúng: ung nhọt là thân, gốc ung nhọt là ba ái, lậu của ung nhọt là sáu xúc xứ.

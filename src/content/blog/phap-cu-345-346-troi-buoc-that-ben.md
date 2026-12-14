@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 345-346 (Bandhanāgāravatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-345-346-troi-buoc-that-ben-hero-v1.webp"
 heroAlt: "Pháp Cú 345-346 - các tỳ-kheo ôm bát đi ngang nhà tù, tù nhân bị gông cùm xiềng xích"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Các tỳ-kheo thấy tù nhân bị gông cùm ở [Xá-vệ](/tra-cuu/savatthi/), hỏi có gì trói chặt hơn. [Đức Phật](/tra-cuu/duc-phat/) dạy: **sắt, gỗ, gai chưa phải trói buộc bền; tham châu báu, vợ con mới là dây trói bền, kéo người xuống, khó thoát. Người trí cắt nó, bỏ dục lạc không màng.**

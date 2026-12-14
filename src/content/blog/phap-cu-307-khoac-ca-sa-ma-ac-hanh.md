@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 307 (Duccaritaphalapīḷitavatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-307-khoac-ca-sa-ma-ac-hanh-hero-v1.webp"
 heroAlt: "Pháp Cú 307 - hai vị trưởng lão đi xuống sườn núi, một vị mỉm cười lặng lẽ nhìn vào khoảng không"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Mục-kiền-liên thấy những chúng sanh mang hình sa-môn mà thân bốc cháy. [Đức Phật](/tra-cuu/duc-phat/) dạy: **nhiều người khoác cà-sa mà ác hạnh, không nhiếp phục; người ác do ác hạnh phải sanh địa ngục.**

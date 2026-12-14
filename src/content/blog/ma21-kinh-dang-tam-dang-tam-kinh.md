@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma21/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 5. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 5, kinh số 21 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN2.36 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">等心經</span> <span class="hanviet-inline">(đẳng tâm kinh)</span> (*Kinh Đẳng Tâm*) mở đầu phẩm Xá-lê-tử tương ứng (<span class="han">舍梨子相應品</span> <span class="hanviet-inline">(xá lê tử tương (tướng) ưng (ứng) phẩm)</span>). Ban đêm, [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) giảng cho chúng [Tỳ-kheo](/tra-cuu/ty-kheo/) về hai hạng người: người còn [kiết sử](/tra-cuu/kiet-su/) bên trong và người còn kiết sử bên ngoài. Gần sáng, chư thiên Đẳng tâm đến thỉnh [Đức Phật](/tra-cuu/duc-phat/). Ngài đến giảng đường, khen Xá-lợi-phất và kể vì sao các vị trời ấy đứng chung trên đầu mũi dùi được. Kinh tương đương AN2.36; **không có kinh Trung Bộ tương đương**.

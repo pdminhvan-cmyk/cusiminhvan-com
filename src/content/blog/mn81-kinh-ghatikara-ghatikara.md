@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn81-hero-v1.webp"
 heroAlt: "Đức Phật mỉm cười bên vệ đường, kể chuyện thợ gốm Ghaṭīkāra — Kinh Ghaṭikāra, MN81"
 source: "SuttaCentral — MN 81 (Ghaṭikārasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Đang du hành giữa dân [Kosala](/tra-cuu/savatthi/), Đức Phật dừng bên vệ đường mỉm cười; [Tôn giả Ānanda](/tra-cuu/ananda/) hỏi lý do. Ngài kể: nơi ấy xưa là thị trấn Vebhaliṅga thời [Phật Kassapa](/tra-cuu/kassapa-phat/), có người thợ gốm [Ghaṭīkāra](/tra-cuu/ghatikara/) — đệ tử hộ trì bậc nhất. Ghaṭīkāra ba lần mời, rồi nắm vạt áo, nắm cả tóc vừa gội của bạn mình là [Jotipāla](/tra-cuu/jotipala/) để kéo đi gặp Phật. Jotipāla nghe pháp liền xuất gia. Phật Kassapa kể cho vua Kikī nghe về Ghaṭīkāra: nuôi cha mẹ già mù, không nhận vàng bạc, để gốm cho người tự lấy, ba lần được Phật tin cậy đến lấy cơm và dỡ cỏ nhà mình — một vị [Bất Lai](/tra-cuu/bat-lai/). Cuối kinh Phật tiết lộ: chàng Jotipāla ngày ấy chính là tiền thân của Ngài.

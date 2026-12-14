@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 27 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp27/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp27/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp27"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Khỉ chúa* (<span class="pali">Kapi&shy;rāja&shy;cariya</span>). Con khỉ sống trong hang bên bờ sông bị một con cá sấu rình ở chỗ nó thường nhảy qua. Cá sấu bảo cứ đến; khỉ đáp đang đến, rồi bước lên đầu cá sấu sang bờ bên kia. Lời nói ra đã được làm đúng, đó là sự toàn hảo về chân thật.

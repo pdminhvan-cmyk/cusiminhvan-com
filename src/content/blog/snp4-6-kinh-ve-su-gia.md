@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 4.6 có kinh tương đương không?", a: "Theo /api/parallels: bản Hán T 198 Nghĩa Túc Kinh; hai kệ (số SuttaCentral 812, 817) đối chiếu kinh Jaina Sūyagaḍaṃga 1; Mnd 6, Pe 1, Kd 5, Ud 5.6 có nhắc đến." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp4.6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh về Sự Già* (<span class="pali">Jarāsutta</span>). Mười bài kệ. "Quả thật, mạng sống này là ít ỏi, thậm chí kém hơn trăm tuổi cũng chết rồi." Người còn chấp "Cái này là của tôi" thì sầu muộn; bậc hiền trí không vấy bẩn "giống như nước không gây bẩn ở lá sen."

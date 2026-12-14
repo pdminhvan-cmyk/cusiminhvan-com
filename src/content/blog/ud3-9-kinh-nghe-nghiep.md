@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 3.9 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 32 (bản Phạn) và bản Hán T212, T213. Trên site chưa có các bản này." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Nghề Nghiệp* (<span class="pali">Sippasutta</span>). Chư Tỳ-kheo hỏi nhau: "ai biết nghề gì? Ai học tập nghề gì?" Lời cảm hứng: "Ai sống không nghề nghiệp, Nhẹ nhàng, muốn lợi ích".

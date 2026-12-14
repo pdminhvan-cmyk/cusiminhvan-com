@@ -16,6 +16,7 @@ faq:
   - { q: "MA139 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA139 không có kinh tương đương nào được ghi, kể cả Trung Bộ (MN) và Trường Bộ (DN)." }
 source: "CBETA T26 (Trung A-hàm), quyển 34, kinh số 139 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">息止道經</span> <span class="hanviet-inline">(tức chỉ đạo kinh)</span> (*Kinh Tức Chỉ Đạo*). Tỳ-kheo trẻ mới thành tựu giới hãy đến nghĩa địa quán năm tướng tử thi, về trụ xứ ngồi kiết già nhớ lại các tướng ấy, để trừ nhanh tham dục và sân nhuế.

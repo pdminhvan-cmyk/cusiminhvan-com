@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 164 (Kālattheravatthu); Chú giải Pháp 
 heroImage: "/images/posts/phap-cu-164-phi-bang-thanh-phap-tu-huy-nhu-cay-lau-ra-trai-hero-v1.webp"
 heroAlt: "Pháp Cú 164 — bà tín nữ ngồi trong thính chúng nghe Pháp tại Kỳ Viên, vị tỳ-kheo đứng ngăn cản phía sau"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị tỳ-kheo được bà tín nữ chăm sóc như mẹ chăm con, sợ mất người hộ độ nên ba lần ngăn bà đến [Kỳ Viên](/tra-cuu/ky-vien/) nghe Pháp. Khi bà vẫn đến, ông chạy theo xin [Đức Phật](/tra-cuu/duc-phat/) đừng giảng pháp thâm sâu cho bà. Thấu rõ tâm ý ấy, Đức Phật quở: vì tà kiến mà phỉ báng giáo pháp của chư Phật, ông chỉ tự hại mình — rồi nói bài kệ Pháp Cú 164: **kẻ ngu nương ác kiến mà miệt thị Thánh pháp, tự chuốc diệt vong như cây lau ra trái rồi chết.**

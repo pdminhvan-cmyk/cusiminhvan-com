@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 7.1 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 27, và được trích trong Nettippakaraṇa, Peṭakopadesa. Chưa có bài tương đương trên site." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud7.1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Lakuṇḍakabhaddiya Thứ Nhất* (<span class="pali">Paṭhamalakuṇḍakabhaddiyasutta</span>), kinh mở đầu Phẩm Nhỏ. Nghe Tôn giả Sāriputta giảng, Tôn giả Lakuṇḍakabhaddiya chứng quả: "Trên dưới khắp tất cả, Ðược giải thoát hoàn toàn".

@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 104 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti104"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Đầy Đủ Giới* (<span class="pali">Sīlasampannasutta</span>). Đức Phật dạy: với các Tỷ-kheo "đầy đủ giới, đầy đủ định, đầy đủ tuệ, đầy đủ giải thoát, đầy đủ giải thoát tri kiến", chỉ thấy các vị ấy cũng "là lợi ích nhiều".

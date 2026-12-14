@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 40 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv40/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv40/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv40"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Rực Rỡ* (<span class="pali">Pabhassaravimānavatthu</span>). Câu hỏi: "này nàng tiên xinh đẹp, nàng là ai mà đảnh lễ ta?" Lời đáp: "Thưa ngài, trong khi ngài đang đi khất thực, con đã dâng đến ngài tràng hoa và mật đường."

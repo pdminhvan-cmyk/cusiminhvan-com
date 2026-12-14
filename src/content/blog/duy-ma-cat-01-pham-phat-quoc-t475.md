@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-duy-ma-cat-01-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 1/13 - chữ Hán 佛國品, nhãn Đại Thừa"
 source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">佛國品</span> <span class="hanviet-inline">(Phật Quốc phẩm)</span> mở đầu Kinh Duy-ma-cật bằng một câu hỏi rất thực tế: Bồ-tát làm sao để có "cõi Phật thanh tịnh"? Câu trả lời của Đức Phật kéo tịnh độ từ một nơi chốn xa xôi về lại ngay tâm người tu: tâm tịnh thì cõi Phật tịnh.

@@ -10,6 +10,7 @@ heroImage: "/images/posts/dai-thua-di-giao-hero-v3.webp"
 heroAlt: "Kinh Di Giáo — chữ Hán 佛遺教經, nhãn Đại Thừa"
 source: "CBETA, T12, no. 389 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Quang"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kinh Di Giáo ghi lại lời dạy sau cùng của Đức Phật, vào nửa đêm trong rừng Sa-la, trước khi Ngài nhập Niết-bàn. Không có thần thông hay cảnh giới bao la; kinh là một chuỗi lời dặn rất cụ thể cho người tu: **lấy giới làm thầy**, giữ năm căn như người chăn trâu giữ gậy, **chế tâm một chỗ thì không việc gì không làm được**, ăn uống như uống thuốc, ít muốn, biết đủ, **tinh tấn như nước nhỏ chảy mãi xuyên đá**, và sau cùng: **có hợp thì có tan**, đừng buồn, hãy tinh tấn. Kinh được Ngài Cưu-ma-la-thập dịch, và từ lâu được tụng đọc rộng rãi trong các truyền thống Phật giáo Bắc truyền, nhất là trong các tự viện.

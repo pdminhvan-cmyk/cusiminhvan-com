@@ -16,6 +16,7 @@ faq:
   - { q: "MA143 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA143 tương đương AN3.60 (Tăng Chi Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 35, kinh số 143 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">傷歌邏經</span> <span class="hanviet-inline">(thương ca la kinh)</span> (*Kinh Thương-ca-la*). Ma-nạp Thương-ca-la cho rằng người xuất gia chỉ đi trên một phước tích. Phật hỏi lại: người tự chứng rồi dạy người khác, truyền đến vô lượng trăm ngàn người, thì là một hay vô lượng phước tích? Rồi Phật nói ba thị hiện, trong đó giáo huấn thị hiện là tối thượng.

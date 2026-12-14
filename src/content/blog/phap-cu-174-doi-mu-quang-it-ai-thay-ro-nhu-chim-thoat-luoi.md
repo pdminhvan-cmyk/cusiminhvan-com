@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 174 (Pesakāradhītāvatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-174-doi-mu-quang-it-ai-thay-ro-nhu-chim-thoat-luoi-hero-v1.webp"
 heroAlt: "Pháp Cú 174 — cô gái trẻ ngồi quán niệm bên khung cửi, một con chim vừa thoát khỏi lưới bay lên"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Nghe [Đức Phật](/tra-cuu/duc-phat/) dạy pháp niệm sự chết ở xứ Ālavī, một cô gái mười sáu tuổi con người thợ dệt đem lời ấy tu tập suốt ba năm. Khi Ngài trở lại, cô trả lời bốn câu hỏi tưởng như vô nghĩa — "con không biết" — bằng cái thấy sâu về sinh tử, rồi chứng Dự lưu. Chiều hôm đó cô chết vì tai nạn khung cửi. Bài kệ 174 Ngài nói cho cô: **đời này mù quáng, ít kẻ thấy rõ; như chim thoát khỏi lưới, rất ít đi thiên giới.**

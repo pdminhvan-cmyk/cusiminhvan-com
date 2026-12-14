@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.5.10, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.5.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Trạng Thái Không Nỗ Lực trong Việc Thuyết Giảng Giáo Pháp* (<span class="pali">Dhammadesanāya&shy;appossukka&shy;pañha</span>). Câu hỏi đối chọi: Phật chuẩn bị trí Toàn Tri vô số kiếp để độ người, sao thành Phật lại nghiêng về không giảng Pháp? Nagasena đáp: đó không phải là thối lui vì sợ hay yếu, mà là sự suy xét giảng gì, giảng cách nào cho chúng sanh khó hiểu Pháp thâm sâu. Chư Phật giảng khi Phạm Thiên thỉnh để thế gian thờ Brahmā cũng tin theo.

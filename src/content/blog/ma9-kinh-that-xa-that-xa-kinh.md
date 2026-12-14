@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma9-hero-v1.webp"
 heroAlt: "Bảy cỗ xe trạm nối nhau đưa vua Ba-tư-nặc từ Xá-vệ đến Sa-kê-đế trong một ngày — Kinh Thất Xa, MA9"
 source: "SuttaCentral — Trung A-hàm 9 (七車經 Thất Xa kinh, Taishō T26 no. 26, tr. 429c–431c), Hán dịch Cù-đàm Tăng-già-đề-bà (Gautama Saṁghadeva) + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại rừng An-đà gần [Xá-vệ](/tra-cuu/savatthi/), Tôn giả [Xá-lợi-phất](/tra-cuu/sariputta/) tìm đến Tôn giả [Mãn Từ Tử](/tra-cuu/puna-mantaniputta/) — vị được chư Tăng đồng phạm hạnh tán thán đủ **tám phẩm** ngay trước [Đức Phật](/tra-cuu/duc-phat/) — để hỏi cho ra lẽ. Ngài hỏi dồn: tu phạm hạnh dưới Sa-môn Cù-đàm có phải **vì** giới thanh tịnh, vì tâm thanh tịnh… cho đủ **bảy thanh tịnh**? Mãn Từ Tử đều đáp "Không phải vậy". Vậy tu để làm gì — **vì Vô dư Niết-bàn**; mà cũng không thanh tịnh nào tự nó là Niết-bàn ấy, bằng không thì "lấy hữu dư mà gọi vô dư", còn nếu Niết-bàn nằm ngoài bảy pháp thì phàm phu cũng đã giải thoát. Mãn Từ Tử gỡ nút bằng ví dụ **bảy cỗ xe** của vua [Ba-tư-nặc](/tra-cuu/pasenadi/): bảy cỗ xe nối nhau đưa vua từ Xá-vệ về Sa-kê-đế, không cỗ nào là đích nhưng thiếu một cỗ thì không tới. Cuối kinh hai vị mới hỏi tên nhau, nhận ra vừa đàm đạo với bậc ngang hàng mà không hay.

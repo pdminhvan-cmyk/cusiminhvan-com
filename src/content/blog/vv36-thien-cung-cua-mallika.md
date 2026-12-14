@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 36 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv36/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv36/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv36"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Mallikā* (<span class="pali">Mallikāvimānavatthu</span>). Câu hỏi: "Hỡi cô nàng có trang phục màu vàng, có cờ hiệu màu vàng". Lời đáp: "Khi đức Gotama, đấng Vô Lượng, viên tịch Niết Bàn, có tâm tịnh tín, tôi đã cúng dâng tấm màng lưới bằng vàng".

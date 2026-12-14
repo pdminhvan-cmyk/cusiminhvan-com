@@ -11,6 +11,7 @@ heroImage: "/images/posts/sa276-hero-v1.webp"
 heroAlt: "Tôn giả Nan-đà ngồi giảng pháp cho chúng năm trăm Tỳ-kheo-ni trong vườn vua gần Xá-vệ — Kinh Nan-đà Thuyết Pháp, SA276 (Tạp A-hàm)"
 source: "SuttaCentral — SA 276 (雜阿含, 難陀說法), Hán tạng Taishō T2 no.99 (T 0073c09–0075c18), Cầu-na Bạt-đà-la dịch; bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Xá-vệ](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) tự thấy đã già yếu nên giao các Thượng tọa thay phiên giáo giới Ni chúng. Đến phiên [Tôn giả Nan-đà](/tra-cuu/nandaka/) thì ông **không muốn** nhận, Phật phải đích thân giao việc. Nan-đà dạy bằng cách **đặt câu hỏi**, dẫn năm trăm Tỳ-kheo-ni của [Ma-ha Ba-xà-ba-đề](/tra-cuu/mahapajapati-gotami/) tự thấy **tám nhóm pháp** — sáu nội nhập xứ, sáu ngoại nhập xứ, sáu thức, sáu xúc, sáu thọ, sáu tưởng, sáu tư, sáu ái — đều [vô ngã](/tra-cuu/vo-nga/). Rồi ba ví dụ (ngọn đèn, cây đại thọ, người đồ tể lột da trâu) chỉ ra cái hỷ lạc nương [sáu xứ](/tra-cuu/sau-xuc-xu/) cũng là [vô thường](/tra-cuu/vo-thuong/). Giảng xong lần một, Phật ví các ni như trăng **mười bốn** — chưa tròn hẳn. Qua lần giảng thứ hai, như **trăng rằm**, Phật thọ ký cả năm trăm vị chứng quả thứ nhất.

@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 3.3 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 3.3 tương đương với Thi-ap 13 (Therī Apadāna). Bài này chưa có trên site." }
 source: "SuttaCentral - Therigatha 3.3 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Thánh ni Uttamā (vị khác) tuyên bố: "Bảy giác chi này là các con đường đưa đến sự đạt được Niết Bàn", đã được tu tập đủ; "Tôi là người con gái chính thống của đức Phật", "giờ đây không còn tái sanh nữa".

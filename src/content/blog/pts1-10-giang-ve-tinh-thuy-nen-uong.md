@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 1.10 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps1.10/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps1.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps1.10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Tịnh Thủy Nên Uống* (<span class="pali">Maṇḍa&shy;peyya&shy;kathā</span>). Chuyên luận cuối của Đại Phẩm giải câu Phạm hạnh là tịnh thủy nên uống. Có ba loại tịnh thủy: sự thuyết giảng, người thọ nhận, và Phạm hạnh (Thánh Đạo tám chi). Rồi từng quyền, lực, giác chi, chi đạo được gọi là tịnh thủy, kèm cặn bã cần loại bỏ, và phần nên uống là cốt lõi của ý nghĩa, của Pháp, của giải thoát.

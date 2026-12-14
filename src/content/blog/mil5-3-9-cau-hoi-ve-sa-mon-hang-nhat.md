@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.3.9, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.3.9/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Vị Sa-môn Cao Quý Hạng Nhất* (<span class="pali">Aggagga&shy;samaṇa&shy;pañha</span>). Câu hỏi đối chọi giữa hai định nghĩa Sa-môn: người dứt sạch lậu hoặc, và người có bốn pháp kham nhẫn, ít ăn, dứt thỏa thích, không sở hữu. Nāgasena đáp: một lời nói theo đức hạnh, một lời nói trọn vẹn; vị dứt lậu hoặc là hạng nhất, như hoa nhài, như gạo sāli.

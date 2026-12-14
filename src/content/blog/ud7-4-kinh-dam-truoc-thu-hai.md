@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 7.4 có kinh tương đương không?", a: "Theo SuttaCentral: Trưởng Lão Tăng Kệ 4.8, bản Hán T210, T212, T213, Udānavarga 3. Chưa có bài tương đương trên site." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud7.4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Đắm Trước Thứ Hai* (<span class="pali">Dutiyasattasutta</span>). Đức Phật thấy người Sāvatthī mù quáng vì dục: "Như cá mắc miệng lưới, Họ đi đến già chết".

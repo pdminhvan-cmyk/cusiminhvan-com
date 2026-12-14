@@ -10,6 +10,7 @@ source: "SuttaCentral - Dhammapada 225 (Buddhapitubrāhmaṇavatthu); Chú giả
 heroImage: "/images/posts/phap-cu-225-bac-hien-khong-hai-ai-ba-la-mon-saketa-hero-v1.webp"
 heroAlt: "Pháp Cú 225 - ông lão Bà-la-môn quỳ ôm chân Đức Phật ở cổng thành Sāketa, chư Tăng đứng phía sau"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ở cổng thành Sāketa, một ông lão Bà-la-môn quỳ ôm chân [Đức Phật](/tra-cuu/duc-phat/) gọi "con ơi", và Ngài nhận lời gọi ấy. Về sau hai vợ chồng chứng [A-la-hán](/tra-cuu/a-la-han/) rồi nhập diệt; chư Tăng hỏi họ tái sanh nơi đâu. Pháp Cú 225: **bậc hiền không hại ai, thân thường được chế ngự, đạt được cảnh bất tử - đến đây, không ưu sầu.**

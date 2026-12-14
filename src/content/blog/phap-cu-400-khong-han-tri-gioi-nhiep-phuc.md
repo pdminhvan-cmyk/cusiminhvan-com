@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 400 (Sāriputtattheravatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-400-khong-han-tri-gioi-nhiep-phuc-hero-v1.webp"
 heroAlt: "Pháp Cú 400 - Tôn giả Xá-lợi-phất lặng lẽ nhận thức ăn khi bị mẹ mắng nhiếc"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả [Xá-lợi-phất](/tra-cuu/sariputta/) bị mẹ mắng nhiếc khi đến khất thực nhưng không nói một lời. [Đức Phật](/tra-cuu/duc-phat/) dạy: **không hận, hết bổn phận, trì giới, không tham ái, nhiếp phục, thân cuối cùng - Ta gọi Bà-la-môn.**

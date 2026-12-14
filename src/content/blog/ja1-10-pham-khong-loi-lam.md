@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja1 đến ja10). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01a.htm; Pāḷi Mahāsaṅgīti ja1 đến ja10 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Không Lỗi Lầm, Ja 1-10* (<span class="pali">Apaṇṇakavagga</span>). Phẩm đầu tiên của Bổn Sanh: mười chuyện, mỗi chuyện một bài kệ. Các bài kệ nói về việc chọn điều chắc chắn không lỗi lầm, sự không biếng nhác, cơ hội Diệu Pháp không nên bỏ lỡ, người trí gầy dựng từ vốn nhỏ, tàm và quý, sự không vội vã, tóc bạc là sứ giả và sự an lạc của người không trông mong các dục.

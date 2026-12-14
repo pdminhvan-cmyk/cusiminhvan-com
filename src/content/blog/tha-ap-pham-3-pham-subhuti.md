@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap23 đến tha-ap32, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap23 đến tha-ap32 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap23 đến tha-ap32"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Subhūti (Tha-ap 23-32)* (<span class="pali">Subhūtivagga</span>). Phẩm thứ ba (Subhūtivagga) của phần Trưởng Lão, gồm 10 ký sự (Tha-ap 23-32). Hai ký sự dài mở đầu: Tôn giả Subhūti khi là đạo sĩ Kosiya tự khuyên tâm mình rồi được đức Phật Padumuttara dạy tu niệm Phật; Tôn giả Upavāna treo y làm cờ ở bảo tháp. Tiếp theo là người giữ Tam quy, người giữ năm giới, và sáu ký sự rất ngắn: một bữa ăn, khói hương, rải cát ở cội Bồ-đề, con cá sấu chở đức Phật qua sông, một lần chắp tay, một tấm vải lanh.

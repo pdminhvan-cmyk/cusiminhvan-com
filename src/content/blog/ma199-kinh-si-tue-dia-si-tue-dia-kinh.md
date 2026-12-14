@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma199-hero-v1.webp"
 heroAlt: "Đức Phật cầm hòn đá nhỏ bằng hạt đậu bên dãy núi Tuyết, giảng về kẻ ngu và bậc trí — Kinh Si Tuệ Địa, MA199"
 source: "SuttaCentral — MA 199 癡慧地經 (Taishō T26, tr. 0759a17–0763a22) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại nước [Xá-vệ](/tra-cuu/savatthi/), trong rừng Thắng lâm vườn [Cấp cô độc](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) phân tích hai hạng người qua **ba tướng** chung — nghĩ, nói, làm. Kẻ [ngu si](/tra-cuu/nguoi-ngu-nguoi-tri/) nghĩ ác, nói ác, làm ác; ngay đời này đã chịu **ba điều sầu khổ**, chết rồi đọa [địa ngục](/tra-cuu/dia-nguc/) với **chín khổ** và ngục Sáu xúc, rồi [súc sanh](/tra-cuu/bang-sanh/) năm loại; được trở lại làm người còn khó hơn con rùa đui chui đầu qua lỗ ván trôi giữa biển. Bậc trí thì ngược lại: ba điều hỷ lạc, sanh thiện xứ cõi trời, và nếu ví an lạc ấy thì như một vị [Chuyển luân vương](/tra-cuu/chuyen-luan-thanh-vuong/) đủ **bảy báu, bốn như ý túc** — mà vẫn không bằng một phần Thiên lạc. Hai ảnh dụ chốt lại: hòn đá nhỏ bằng hạt đậu đặt bên núi Tuyết; canh bạc thua hết vợ con so với canh bạc đọa xứ, canh bạc được lớn so với canh bạc sanh thiên.

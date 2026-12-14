@@ -16,6 +16,7 @@ faq:
   - { q: "MA141 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA141 tương đương SN45.141 và SN3.17 (Tương Ưng Bộ), Iti14, SA1239, T765.1 và SF100. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 34, kinh số 141 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">喻經</span> <span class="hanviet-inline">(dụ kinh)</span> (*Kinh Dụ*). Mọi thiện pháp đều lấy không phóng dật làm gốc. Kinh dùng một chuỗi ví dụ: ruộng nương vào đất, dấu chân các loài thú nằm gọn trong dấu chân voi, tô tinh đứng đầu các món từ sữa. Đây là kinh cuối cùng của Đại phẩm.

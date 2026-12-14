@@ -15,6 +15,7 @@ faq:
   - { q: "Ví dụ cỏ bồ và chiếu muốn nói gì?", a: "Nếu chiếu có là nhờ cỏ bồ thì hai thứ là một thể, không thể gọi là khác; nếu là khác thì không thể nói nhờ cỏ bồ mà có chiếu. Cỏ bồ cũng do nhiều duyên nên không có tự tánh để làm thể cho chiếu." }
 source: "CBETA, T30, no. 1568 (Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Nhất Chân (phapthihoi.org)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">眾緣所生法，是即無自性</span> <span class="hanviet-inline">(chúng duyên sở sinh pháp, thị tức vô tự tính)</span> Môn đầu tiên đặt nền cho cả bộ luận: cái gì do nhiều duyên hợp lại mà có thì không có tự tánh. Từ đó luận suy ra pháp hữu vi không, pháp vô vi không, và cái ngã cũng không.

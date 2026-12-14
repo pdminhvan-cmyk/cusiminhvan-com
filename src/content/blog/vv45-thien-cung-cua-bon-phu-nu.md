@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 45 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 45." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv45/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv45"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Bốn Phụ Nữ* (<span class="pali">Caturitthivimanavatthu</span>). Bốn chuyện ngắn ghép làm một, cùng một câu hỏi và cùng một nơi chốn: "thành phố cao quý Paṇṇakata đáng yêu thuộc vùng cao nguyên của xứ Esika". Mỗi nàng chỉ dâng một nắm hoa đến vị tỳ khưu đi khất thực.

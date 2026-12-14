@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 354 (Sakkapañhavatthu); Chú giải Pháp 
 heroImage: "/images/posts/phap-cu-354-phap-thi-thang-moi-thi-hero-v2.webp"
 heroAlt: "Pháp Cú 354 — vua trời Đế-thích cùng chư thiên hào quang rực sáng xuống Kỳ Viên trong đêm, đảnh lễ Đức Phật để hỏi pháp"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Chư thiên cõi [Đao Lợi](/tra-cuu/tavatimsa/) nêu bốn câu hỏi — thí nào, vị nào, hỷ nào, chiến thắng nào là bậc nhất — rồi hỏi nhau suốt mười hai năm khắp mười ngàn thế giới mà không ai đáp nổi. Cuối cùng vua trời [Đế-thích](/tra-cuu/sakka/) dẫn chư thiên xuống [Kỳ Viên](/tra-cuu/ky-vien/) thưa hỏi [Đức Phật](/tra-cuu/duc-phat/). Ngài đáp gọn trong bốn câu kệ Pháp Cú 354: **pháp thí thắng mọi thí, pháp vị thắng mọi vị, pháp hỷ thắng mọi hỷ, và ái diệt thắng mọi khổ.**

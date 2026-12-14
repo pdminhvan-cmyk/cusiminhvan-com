@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap173 đến tha-ap182, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap173 đến tha-ap182 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap173 đến tha-ap182"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Kumuda (Tha-ap 173-182)* (<span class="pali">Kumudavagga</span>). Phẩm thứ mười tám của phần Trưởng Lão (Kumudavagga), gồm 10 ký sự (Tha-ap 173-182): quỷ sứ dâng bông súng trắng, cầu thang lên lâu đài, hoa nở ban đêm, cái giếng, bảo tọa sư tử, rải hoa nơi kinh hành, ngọn đèn, ghế ngọc ma-ni, thuốc chữa bệnh và phục vụ Hội Chúng.

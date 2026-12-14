@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.1.3, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.1.3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Thực Hành Đúng Đắn của Hàng Tại Gia và Xuất Gia* (<span class="pali">Gihi&shy;pabbajita&shy;sammā&shy;paṭipatti&shy;pañha</span>). Câu hỏi thứ ba Phẩm Đức Phật: nếu người tại gia thực hành đúng cũng thành tựu Thánh đạo, vậy khổ hạnh, giới luật của người xuất gia có ích gì? Nagasena đáp: ai thực hành đúng thì là hạng nhất, xuất gia mà không thực hành đúng thì xa rời Sa-môn hạnh; nhưng xuất gia có vô lượng đức tính và giúp thành tựu nhanh chóng như mũi tên thẳng.

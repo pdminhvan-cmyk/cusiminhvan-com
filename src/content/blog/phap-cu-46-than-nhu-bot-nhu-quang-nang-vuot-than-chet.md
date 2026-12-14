@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 46 (Marīcikammaṭṭhānikabhikkhuvatthu)
 heroImage: "/images/posts/phap-cu-46-than-nhu-bot-nhu-quang-nang-vuot-than-chet-hero-v1.webp"
 heroAlt: "Pháp Cú 46 — vị tỳ-kheo ngồi bên dòng sông chảy xiết, nhìn bọt nước nổi lên rồi tan, quán thân vô thường"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị tỳ-kheo nhận đề mục thiền nơi [Đức Phật](/tra-cuu/duc-phat/), vào rừng tinh tấn mà vẫn chưa đắc đạo. Trên đường trở về, thầy thấy ảo ảnh quáng nắng run rẩy giữa đồng, rồi thấy bọt nước nổi lên tan biến trên dòng sông — và nhận ra thân [năm uẩn](/tra-cuu/ngu-uan/) này cũng rỗng, cũng sinh diệt như thế. Từ hương thất, Đức Phật phóng hào quang nói kệ Pháp Cú 46: **biết thân như bọt, ngộ thân như huyễn thì bẻ gãy được mũi tên hoa của Ma, vượt khỏi tầm mắt Thần chết.** Nghe xong, thầy chứng [A-la-hán](/tra-cuu/a-la-han/).

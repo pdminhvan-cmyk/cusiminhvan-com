@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 53 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương. Ba bài kệ quy y mở đầu gần với bài Tam quy trong Tiểu Tụng trên site." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv53/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv53"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Thanh Niên Bà-la-môn Chatta* (<span class="pali">Chattamanavakavimanavatthu</span>). Chuyện mở bằng ba bài kệ quy y Phật, Pháp, Tăng. Chatta nhận [Tam bảo](/tra-cuu/tam-bao/) và năm giới, bị cướp giết, sanh thiên rồi tự nói: "nhờ vào sự thuyết giảng chút ít, tôi đã đi đến cõi Trời và đã đạt đến an lạc."

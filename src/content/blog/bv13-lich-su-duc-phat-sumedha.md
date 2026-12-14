@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 13 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv13/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv13/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv13"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Sumedha* (<span class="pali">Sumedha&shy;buddha&shy;vaṁsa</span>). Đức Phật Sumedha thuyết pháp ở thành phố Sudassana và thuần phục Dạ-xoa Kumbhakaṇṇa. Bồ Tát khi ấy là thanh niên Bà-la-môn Uttara, cúng dường toàn bộ tám mươi koṭi tài sản, xuất gia và được thọ ký.

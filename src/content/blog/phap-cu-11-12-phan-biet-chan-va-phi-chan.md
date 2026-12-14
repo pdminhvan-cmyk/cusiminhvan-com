@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 11–12 (Sāriputtattheravatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-11-12-phan-biet-chan-va-phi-chan-hero-v1.webp"
 heroAlt: "Pháp Cú 11–12 — hai du sĩ trẻ rời bỏ thầy cũ đi tìm đạo bất tử, biểu tượng cho chánh tư duy phân biệt chân với phi-chân"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Hai người bạn Upatissa và Kolita — về sau là [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) và [Tôn giả Mục-kiền-liên](/tra-cuu/moggallana/) — từng theo học du sĩ Sañjaya ở [Vương-xá](/tra-cuu/vuong-xa/), nhưng chỉ ít lâu đã học hết giáo lý của thầy mà vẫn chưa thấy đạo. Khi Upatissa gặp Tôn giả Assaji và chứng [Dự lưu](/tra-cuu/du-luu/), hai người quay về mời Sañjaya cùng đến với [Đức Phật](/tra-cuu/duc-phat/) — nhưng ông từ chối, viện cớ không thể làm đồ đệ của người khác. Nhân chuyện ấy, Đức Phật nói hai kệ Pháp Cú 11–12: **kẻ lấy phi-chân làm chân, lấy chân làm phi-chân thì không bao giờ đạt tới cái chân thật — vì tà tư duy là chỗ họ nương náu.**

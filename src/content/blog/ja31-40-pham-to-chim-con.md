@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja31 đến ja40). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01a.htm; Pāḷi Mahāsaṅgīti ja31 đến ja40 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Tổ Chim Con, Ja 31-40* (<span class="pali">Kulāvakavagga</span>). Phẩm thứ tư của Nhóm Một Kệ Ngôn: mười chuyện, mỗi chuyện một bài kệ, phần lớn về loài chim. Các bài kệ nói về lòng thương tổ chim nhỏ dù phải liều mạng, sức mạnh của sự đoàn kết, chim cút con và ngọn lửa, kính trọng bậc cao niên, kẻ gian lận gặp quả báo và quyết tâm không làm điều bất thiện.

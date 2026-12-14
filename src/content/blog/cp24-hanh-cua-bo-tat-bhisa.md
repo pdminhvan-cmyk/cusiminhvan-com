@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 24 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp24/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp24/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp24"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Bhisa* (<span class="pali">Bhisa&shy;cariya</span>). Là anh cả trong một nhà Bà-la-môn ở Kāsi, Bồ-tát thấy sự hiện hữu là nguy hại và chỉ muốn xuất gia. Bạn hữu được cha mẹ nhờ đến khuyên Ngài nối dõi, nhưng Ngài từ chối. Rốt cuộc cả cha mẹ, em gái và bảy em trai đều bỏ của cải, cùng Ngài vào rừng.

@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn32-hero-v1.webp"
 heroAlt: "Sáu Tôn giả đàm luận trong rừng ta-la Gosinga đêm rằm — Đại Kinh Rừng Sừng Bò, MN32"
 source: "SuttaCentral — MN 32 (Mahāgosiṅga Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một đêm rằm, khu rừng ta-la [Gosinga](/tra-cuu/gosinga/) nở hoa tỏa hương. Năm vị đại đệ tử rủ nhau đến [Tôn giả Sāriputta](/tra-cuu/sariputta/) nghe pháp. Tôn giả Sāriputta hỏi lần lượt từng vị cùng một câu: **hạng Tỷ-kheo nào làm sáng chói khu rừng này?** Sáu câu trả lời thành sáu lý tưởng — [Tôn giả Ānanda](/tra-cuu/ananda/) đa văn, [Revata](/tra-cuu/revata/) ưa tịnh cư, [Anuruddha](/tra-cuu/anuruddha/) thiên nhãn, [Mahā Kassapa](/tra-cuu/mahakassapa/) hạnh đầu-đà, [Mahā Moggallāna](/tra-cuu/moggallana/) đàm luận Abhidhamma, còn Tôn giả Sāriputta thì điều phục được tâm. Cả nhóm đến thưa Thế Tôn, Ngài ấn chứng cả sáu "lần lượt đều khéo trả lời". Sau cùng Ngài nêu lý tưởng thứ bảy của chính mình: vị Tỷ-kheo ngồi kiết-già, **quyết không rời chỗ ngồi cho đến khi tâm giải thoát** các [lậu hoặc](/tra-cuu/lau-hoac/).

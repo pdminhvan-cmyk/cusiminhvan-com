@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 26 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv26/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv26/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv26"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Kassapa* (<span class="pali">Kassapa&shy;buddha&shy;vaṁsa</span>). Đức Phật Kassapa là vị Phật ngay trước Đức Phật Gotama. Bồ Tát khi ấy là thanh niên Bà-la-môn Jotipāla, được bạn là người thợ gốm Ghaṭikāra đưa đến gặp Đức Phật, xuất gia, học trọn Giáo Pháp và được thọ ký trong kiếp Bhadda này.

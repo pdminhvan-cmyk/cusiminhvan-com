@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja51 đến ja60). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01b.htm; Pāḷi Mahāsaṅgīti ja51 đến ja60 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Hy Vọng, Ja 51-60* (<span class="pali">Āsīsavagga</span>). Phẩm thứ sáu của Nhóm Một Kệ Ngôn: mười chuyện, mỗi chuyện một bài kệ. Hai bài đầu khuyên người trí đừng chán nản mà hãy hy vọng và tinh tấn; hai bài giữa nói tâm không lui sụt dẫn tới đoạn tận kiết sử; các bài còn lại về bốn đức tính, ba đức tính và việc biết dừng đúng mức.

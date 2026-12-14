@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 2 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv2/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Mõm Heo* (<span class="pali">Sūkaramukhapetavatthu</span>). Ngạ quỷ tự kể: "tôi đã thu thúc về thân, tôi đã không thu thúc về khẩu", rồi khuyên "Ngài chớ làm điều ác bằng khẩu, hãy chớ là người có mõm heo".

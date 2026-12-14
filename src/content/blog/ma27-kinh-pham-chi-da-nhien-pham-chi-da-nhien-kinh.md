@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma27-hero-v1.webp"
 heroAlt: "Tôn giả Xá-lợi-phất ngồi bên giường bệnh của Bà-la-môn Đà-nhiên, giảng bốn Phạm trụ — Kinh Phạm Chí Đà-nhiên, MA27"
 source: "SuttaCentral — MA 27 (梵志陀然經), Hán tạng Taishō T26 no. 456a24–458b26; bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả [Xá-lợi-phất](/tra-cuu/sariputta/) nghe tin người bạn cũ thuở chưa xuất gia — Bà-la-môn [Đà-nhiên](/tra-cuu/dhananjani/) ở [Vương Xá](/tra-cuu/rajagaha/) — sống buông lung, ỷ thế vua dối gạt dân và ỷ thế dân dối gạt vua, nên tìm đến tận nhà. Đà-nhiên viện cớ còn tám bổn phận tại gia nên không thể không làm ác. Tôn giả Xá-lợi-phất vặn **bốn vế**: làm ác vì cha mẹ, vì vợ con, vì nô tỳ, vì vua–thiên thần–tổ tiên–Sa-môn, đều một mình đọa địa ngục, không ai gánh thay; rồi dạy mặt kia — **bốn nhóm** việc đúng pháp để chu toàn bổn phận mà được thương kính, đức càng tăng. Đà-nhiên quy y Tam Bảo làm Ưu-bà-tắc ngay hôm đó. Ít lâu sau ông mắc trọng bệnh; Tôn giả Xá-lợi-phất dẫn ông qua **mười một cõi** từ địa ngục lên Phạm thiên, rồi dạy [bốn Phạm trụ](/tra-cuu/tu-vo-luong-tam/) — từ, bi, hỷ, xả — khiến ông mệnh chung sanh lên Phạm thiên. [Đức Phật](/tra-cuu/duc-phat/) tán thán trí tuệ Tôn giả Xá-lợi-phất, nhưng hỏi vì sao ngài không giáo hóa một pháp cao hơn Phạm thiên.

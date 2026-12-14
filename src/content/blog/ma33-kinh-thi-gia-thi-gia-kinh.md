@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma33/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 8. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 8, kinh số 33 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; SuttaCentral không ghi kinh tương đương"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">侍者經</span> <span class="hanviet-inline">(thị giả kinh)</span> (*Kinh Thị Giả*) thuộc phẩm Vị Tằng Hữu Pháp (<span class="han">未曾有法品</span> <span class="hanviet-inline">(vị tằng hữu pháp phẩm)</span>). [Đức Phật](/tra-cuu/duc-phat/) tuổi già cần người hầu. [Tôn giả Đại Mục-kiền-liên](/tra-cuu/moggallana/) biết ý Ngài chọn [A-nan](/tra-cuu/ananda/), đến khuyên. A-nan nhận lời với ba điều nguyện. Đức Phật kể các "pháp chưa từng có" của A-nan, và kinh kết bằng việc A-nan chứng [A-la-hán](/tra-cuu/a-la-han/), ngồi kiết già nhập [Niết-bàn](/tra-cuu/niet-ban/). **SuttaCentral không ghi kinh tương đương nào; không có kinh Trung Bộ tương đương.**

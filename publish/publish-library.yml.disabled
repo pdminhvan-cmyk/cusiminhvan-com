@@ -1,0 +1,32 @@
+# Luồng (b) kho kinh/luận + mở index dần. CHƯA BẬT: chỉ workflow_dispatch (bỏ comment `schedule` khi anh Vũ duyệt).
+# Cần secret: QUEUE_REPO_TOKEN (đọc/ghi repo hàng đợi), CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID.
+# Lưu ý: PAT local thiếu scope `workflow` → có thể phải tạo/sửa file này qua GitHub web.
+name: publish-library
+on:
+  workflow_dispatch:
+    inputs:
+      n: { description: 'Số bài kinh/luận đăng đợt này', default: '80' }
+      open: { description: 'Mở index dần (true/false)', default: 'false' }
+  # schedule:
+  #   - cron: '30 23 * * *'   # 6:30 VN, sau luồng SEO 6:00
+  #   - cron: '0 1 * * 1'     # thứ Hai 8:00 VN: mở index 5 bài/tuần
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    concurrency: cusi-deploy
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { repository: vuaivn/CHANGE-ME-queue-repo, path: _queue, token: '${{ secrets.QUEUE_REPO_TOKEN }}' }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node publish/library-batch.mjs _queue/library --n ${{ inputs.n || 80 }}
+      - if: ${{ inputs.open == 'true' || github.event.schedule == '0 1 * * 1' }}
+        run: node publish/open-index.mjs
+      - run: npm ci && npm run build
+      - run: |
+          git config user.name cusi-bot && git config user.email bot@cusiminhvan.com
+          git add -A src/content/blog && git commit -m "library: đợt kinh/luận index:false" || exit 0
+          git push
+          cd _queue && git add -A && git commit -m "dequeue library batch" && git push || true
+      # deploy: theo CONVENTIONS mục 11 (push main → CI deploy) — để trống tới khi bật ci/deploy.yml

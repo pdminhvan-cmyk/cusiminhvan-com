@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 118 (Lājadevadhītāvatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-118-lam-lanh-hay-lam-them-chat-lanh-la-an-vui-hero-v1.webp"
 heroAlt: "Pháp Cú 118 — người phụ nữ canh ruộng dâng bỏng ngô vào bình bát vị sa-môn khất thực"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một phụ nữ canh ruộng rang lúa, thấy [Tôn giả Đại Ca-diếp](/tra-cuu/a-la-han/) đi khất thực liền dốc cả nắm bỏng ngô vào bình bát với lòng tin trọn vẹn. Trên đường về bà bị rắn độc cắn chết — nhưng chết trong tín tâm, nên sinh lên cõi trời. Khi thiên nữ Làjà muốn hầu hạ Trưởng lão để "chắc chắn được cứu độ" và bị Ngài từ chối, [Đức Phật](/tra-cuu/duc-phat/) phóng quang đến an ủi, dạy [Pháp Cú](/tra-cuu/thich-minh-chau/) 118: **đã làm điều lành thì hãy làm thêm nữa, hãy ưa thích điều lành — vì chất chứa điều lành là an vui.**

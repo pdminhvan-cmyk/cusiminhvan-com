@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 50 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv50/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv50/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv50"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Các Con Trai Nhà Triệu Phú* (<span class="pali">Seṭṭhiputtapetavatthu</span>). Người bị nung nấu hỏi: "Tổng cộng là sáu mươi ngàn năm tròn, khi nào sẽ là sự chấm dứt cho (chúng tôi) những người đang bị nung nấu ở địa ngục?" Người kia đáp: "sự chấm dứt không được nhìn thấy." Rồi họ tự trách: "Chúng tôi đã sống cuộc sống tồi tệ, chúng tôi đã không bố thí các vật đang có."

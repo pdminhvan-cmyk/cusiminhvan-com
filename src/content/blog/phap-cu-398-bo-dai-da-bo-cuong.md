@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 398 (Dvebrāhmaṇavatthu); Chú giải Pháp
 heroImage: "/images/posts/phap-cu-398-bo-dai-da-bo-cuong-hero-v1.webp"
 heroAlt: "Pháp Cú 398 - hai người Bà-la-môn thử sức kéo của bò bên bờ sông Aciravatī"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Hai người Bà-la-môn thi sức kéo của hai con bò, dây thừng đứt. [Đức Phật](/tra-cuu/duc-phat/) dạy dây bên ngoài ai cũng cắt được, còn Sa-môn phải cắt dây giận dữ và tham dục: **bỏ đai da, bỏ cương, bỏ dây, đồ sở thuộc, bỏ then chốt, sáng suốt - Ta gọi Bà-la-môn.**

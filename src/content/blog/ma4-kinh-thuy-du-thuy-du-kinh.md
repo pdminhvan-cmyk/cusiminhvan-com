@@ -16,6 +16,7 @@ faq:
   - { q: "Chữ Hán trong bài lấy từ đâu?", a: "Từ CBETA T26, quyển 1, trang 424a13-425a14. Bản Việt là của Tuệ Sỹ trên SuttaCentral (ma4/vi/tue_sy). Bài trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 1, tr. 424a13-425a14 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.15 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">水喻經</span> <span class="hanviet-inline">(thủy dụ kinh)</span> (*Kinh Thủy Dụ*) là kinh thứ tư của Trung A-hàm, thuộc phẩm Bảy pháp. Tại [Xá-vệ](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) nêu bảy hạng người ví như người ở dưới nước: nằm mãi dưới nước, ngoi lên rồi chìm lại, ngoi lên rồi đứng vững, đứng rồi nhìn quanh, nhìn rồi lội qua, lội qua đến bờ bên kia, và đến bờ rồi đứng trên bờ. Bốn hạng sau ứng với bốn quả Thánh: [Tu-đà-hoàn](/tra-cuu/du-luu/), [Tư-đà-hàm](/tra-cuu/nhat-lai/), [A-na-hàm](/tra-cuu/bat-lai/) và [A-la-hán](/tra-cuu/a-la-han/). Kinh tương đương AN7.15 trong Tăng Chi Bộ; **không có kinh Trung Bộ tương đương**.

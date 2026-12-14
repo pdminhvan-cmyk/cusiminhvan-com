@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 209-211 (Tayojanapabbajitavatthu); Chú giả
 heroImage: "/images/posts/phap-cu-209-211-cho-gan-nguoi-yeu-tron-doi-xa-ke-ghet-hero-v1.webp"
 heroAlt: "Pháp Cú 209-211 - ba người trong một gia đình khoác y ngồi sát bên nhau trò chuyện, chư Tăng nhìn từ xa"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ba cha mẹ con lần lượt xuất gia nhưng vẫn không rời nhau, suốt ngày ngồi trò chuyện. Đức Phật dạy: **yêu không gặp là khổ, oán phải gặp cũng đau; ai không còn yêu ghét thì không còn buộc ràng.**

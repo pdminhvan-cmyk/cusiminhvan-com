@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 6.7 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T212, T213 và Udānavarga 29." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud6.7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Subhūti* (<span class="pali">Subhūtisutta</span>). Tôn giả Subhūti "ngồi kiết-già lưng thẳng, nhập định không tầm"; Đức Phật nói kệ: "Vượt khỏi bốn ách nạn, Không đi đến thọ sanh".

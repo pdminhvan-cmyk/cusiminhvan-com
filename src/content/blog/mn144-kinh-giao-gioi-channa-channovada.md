@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn144-hero-v3.webp"
 heroAlt: "Tôn giả Sāriputta và Mahācunda thăm Tôn giả Channa trọng bệnh trên núi Linh Thứu — Kinh Giáo giới Channa, MN144"
 source: "SuttaCentral — MN 144 (Channovāda Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Rājagaha (Vương Xá)](/tra-cuu/rajagaha/), ba tôn giả [Sāriputta](/tra-cuu/sariputta/), [Mahācunda](/tra-cuu/mahacunda/) và Channa cùng trú trên núi Linh Thứu; Channa lâm trọng bệnh, đau đớn cùng cực, tuyên bố sẽ "đem dao" tự kết liễu vì không còn muốn sống. Tôn giả Sāriputta can ngăn, hứa lo thức ăn, thuốc men, người chăm sóc; Channa đáp mình không thiếu gì, chỉ không chịu nổi cơn đau, và khẳng định "đem dao không phạm tội". Trước khi từ biệt, Tôn giả Sāriputta trắc nghiệm tuệ giác của Channa qua [sáu xứ](/tra-cuu/sau-xuc-xu/): có xem mắt–tai–mũi–lưỡi–thân–ý là "tự ngã" không? Channa đáp "không phải tự ngã", vì đã **thấy sự diệt** (*nirodha*); Mahācunda nhắc lại lời Thế Tôn rằng ai chấp trước thì dao động, ai không chấp trước thì tịch tịnh, đi đến [đoạn tận khổ](/tra-cuu/niet-ban/). Hai vị ra đi, Channa mệnh chung. Khi Sāriputta hỏi về sanh thú, Đức Phật dạy: chỉ người "quăng thân này, chấp thủ thân khác" mới là có phạm tội — Channa không như vậy, nên "mệnh chung không phạm tội".

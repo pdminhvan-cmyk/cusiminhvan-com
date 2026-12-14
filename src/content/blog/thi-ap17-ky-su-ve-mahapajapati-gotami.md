@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (thi-ap17/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral thi-ap17/vi/indacanda; Pāḷi Mahāsaṅgīti thi-ap17"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Ký Sự về Mahāpajāpatī Gotamī* (<span class="pali">Mahāpajāpatigotamītherīapadāna</span>). Ký sự của bà Mahāpajāpatī Gotamī (Thi-ap 17, khoảng 190 kệ) chủ yếu là câu chuyện cuối đời: bà và năm trăm vị tỳ khưu ni quyết định viên tịch, từ biệt ni viện, các nữ cư sĩ, đức Phật và Tôn giả Ānanda, thị hiện thần thông, kể tiền thân thời đức Phật Padumuttara, rồi nhập các tầng thiền và Niết Bàn. Đức Phật cùng chư Thinh Văn đưa tiễn và nói kệ về người đã giải thoát.

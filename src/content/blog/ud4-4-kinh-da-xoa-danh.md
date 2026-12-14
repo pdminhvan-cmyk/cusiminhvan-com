@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 4.4 có kinh tương đương không?", a: "Theo SuttaCentral: Tạp A-hàm 1330, Biệt dịch Tạp A-hàm 329, Tăng Nhất A-hàm 48.6, Trưởng Lão Tăng Kệ 2.36 (Nitaka), Udānavarga 31 và bản Hán T212, T213. Trên site chưa có các bản này." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Dạ-xoa Đánh* (<span class="pali">Yakkhapahārasutta</span>). Dạ-xoa đánh lên đầu Tôn giả Sāriputta, cú đánh "có thể làm ngã con voi bảy đến tám khuỷu tay cao". Tôn giả nói: "tôi có thể kham nhẫn". Lời cảm hứng: "Tâm ai như tảng đá, An trú không dao động".

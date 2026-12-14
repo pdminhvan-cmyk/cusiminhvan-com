@@ -16,6 +16,7 @@ faq:
   - { q: "MA76 tương đương kinh Pāḷi nào?", a: "Theo /api/parallels của SuttaCentral, MA76 tương đương AN8.63 (Saṁkhittasutta, Tăng Chi Bộ) và SN47.3 (Bhikkhusutta, Tương Ưng Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 18, kinh số 76 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.63, SN47.3 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">郁伽支羅經</span> <span class="hanviet-inline">(uất (Úc, úc) già chi la kinh)</span> (*Kinh Úc-già-chi-la*). Một tỳ-kheo xin Phật dạy **pháp ngắn gọn**. Phật dạy tu định qua [bốn niệm xứ](/tra-cuu/tu-niem-xu/), các loại định, rồi tâm từ. Vị ấy về sống một mình, chứng A-la-hán.

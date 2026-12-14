@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 2.8 có kinh tương đương không?", a: "Theo SuttaCentral: Jātaka 100 (Asātarūpa), Udānavarga 5 và các bản Hán. Bài kệ Ja 100 có trên site: [Bổn Sanh Ja 91-100, Phẩm Đã Được Thoa Vào](/blog/ja91-100-pham-da-duoc-thoa-vao/); Udānavarga và các bản Hán chưa có." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Suppavāsā* (<span class="pali">Suppavāsāsutta</span>). Đứa trẻ nói với Tôn giả Sāriputta: "Con đã sống bảy năm trong các ghè đầy máu!" Vậy mà người mẹ thưa: "con muốn có bảy người con trai như vậy!" Lời cảm hứng: "Khổ đau, giả dạng lạc".

@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn58-hero-v1.webp"
 heroAlt: "Vương tử Abhaya ngồi ghế thấp ôm đứa bé trong lòng, các vị Tỷ-kheo ngồi trên bệ bên cạnh, dưới hiên nhà có hàng cột chạm — Kinh Vương Tử Vô Úy, MN58"
 source: "SuttaCentral — MN 58 (Abhayarājakumāra Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ở [Vương Xá](/tra-cuu/rajagaha/), giáo chủ phái Ni-kiền-tử là [Nigaṇṭha Nātaputta](/tra-cuu/nigantha-nataputta/) xúi [Vương tử Abhaya](/tra-cuu/abhaya-rajakumara/) (Vô Úy) đến luận chiến với [Đức Phật](/tra-cuu/duc-phat/) bằng một câu hỏi hai móc: "[Như Lai](/tra-cuu/nhu-lai/) có nói lời khiến người khác không ưa không?" — đáp "có" thì khác gì [phàm phu](/tra-cuu/puthujjana/), đáp "không" thì sao Ngài lại nói [Devadatta](/tra-cuu/devadatta/) phải đọa địa ngục, khiến Devadatta phẫn nộ. Abhaya thỉnh Phật về nhà dùng cơm rồi mới hỏi; Phật đáp: "ở đây không có (câu trả lời) một chiều", và Abhaya thừa nhận phái Ni-kiền-tử đã thua. Lấy chính đứa bé đang ngồi trong lòng Vương tử làm ảnh dụ — cha sẵn sàng móc vật lạ khỏi miệng con dù chảy máu, vì thương con — Phật phân biệt **sáu loại lời nói** theo ba tiêu chí (thật hay không, có lợi ích hay không, người nghe ưa hay không ưa): bốn loại Như Lai không nói, hai loại (thật, có lợi ích) Như Lai biết đúng thời để nói, vì lòng thương tưởng chúng sanh. Hỏi thêm Phật có soạn sẵn câu trả lời không, Phật hỏi ngược Abhaya về các bộ phận cỗ xe rồi kết luận: Như Lai trả lời ngay tại chỗ vì đã khéo thể nhập pháp giới. Vương tử tán thán và quy y làm cư sĩ trọn đời.

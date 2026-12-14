@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 389-390 (Sāriputtattheravatthu); Chú giải
 heroImage: "/images/posts/phap-cu-389-390-cho-co-dap-pham-chi-hero-v1.webp"
 heroAlt: "Pháp Cú 389-390 - người Bà-la-môn quỳ dưới chân Tôn giả Xá-lợi-phất xin lỗi giữa đường khất thực"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một Bà-la-môn ngoại đạo đấm vào lưng Tôn giả [Xá-lợi-phất](/tra-cuu/sariputta/) để thử, Tôn giả không giận, còn đến nhà ông thọ thực. [Đức Phật](/tra-cuu/duc-phat/) dạy: **chớ có đập Phạm chí, Phạm chí chớ đập lại; khi ý không ái luyến, tâm hại được chận đứng, chỉ khi ấy khổ diệt.**

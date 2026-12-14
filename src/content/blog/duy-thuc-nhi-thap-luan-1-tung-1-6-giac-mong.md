@@ -15,6 +15,7 @@ faq:
   - { q: "Ví dụ giấc mộng chứng minh điều gì?", a: "Trong mộng không có cảnh ngoài mà vẫn thấy làng xóm ở một nơi, vào một lúc, và giấc mộng vẫn gây tác động lên thân. Luận dùng ví dụ này để nói bốn điều trên không đòi hỏi phải có cảnh thật ngoài thức." }
 source: "CBETA, T31, no. 1590 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) · Bản dịch của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">唯識二十論</span> <span class="hanviet-inline">(Duy thức nhị thập luận)</span> Nếu chỉ có thức mà không có cảnh ngoài, vì sao ta thấy cảnh ở một nơi nhất định, vào lúc nhất định, nhiều người cùng thấy, và vật thấy được lại có tác dụng thật? Sáu tụng đầu trả lời bằng ba ví dụ quen thuộc: giấc mộng, ngạ quỷ cùng thấy sông mủ, và cảnh địa ngục.

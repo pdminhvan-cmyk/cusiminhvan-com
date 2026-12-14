@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd7). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Câu Hỏi của Thanh Niên Puṇṇaka* (<span class="pali">Puṇṇaka&shy;māṇava&shy;pucchā&shy;niddesa</span>). Bài thứ ba của Tiểu Diễn Giải giảng các câu hỏi của thanh niên Puṇṇaka (Snp 5.4). Puṇṇaka, xuất thân Bà-la-môn, hỏi thẳng về giá trị của tế lễ: lễ hiến tế có đưa người ta vượt qua sanh và già không. Câu trả lời phủ nhận tế lễ vì mong cầu và chỉ đến sự không dao động.

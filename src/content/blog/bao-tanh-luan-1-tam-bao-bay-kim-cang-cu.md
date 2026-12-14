@@ -15,6 +15,7 @@ faq:
   - { q: "Bảy kim cang cú là gì?", a: "Là bảy đề mục làm khung cho luận: Phật, Pháp, Tăng, tánh (Như Lai tạng), đạo (bồ-đề), công đức và nghiệp của Phật. Gọi là kim cang vì nghĩa được chứng khó phá hoại như kim cang và khó đạt bằng nghe, nghĩ." }
 source: "CBETA, T31, no. 1611 (Lặc-na-ma-đề dịch) - Việt: bản dịch của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">依此妙法身，出生於三寶</span> <span class="hanviet-inline">(y thử diệu pháp thân, xuất sinh ư Tam bảo)</span> Bảo tánh luận mở đầu bằng lời quy kính, lời răn những ai chê bai chánh pháp, rồi ba bài kệ tán Phật, Pháp, Tăng. Ngay sau đó luận nêu bảy kim cang cú: Phật, Pháp, Tăng, tánh, bồ-đề, công đức và nghiệp. Bốn đề mục sau là gốc sinh ra Tam bảo.

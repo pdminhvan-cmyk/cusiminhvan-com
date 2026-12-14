@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 50 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương. Chuyện có phần Tứ Đế, xem thêm mục tra cứu Tứ diệu đế trên site." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv50/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv50"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Rajjumālā* (<span class="pali">Rajjumalavimanavatthu</span>). Nữ tỳ bị hành hạ vào rừng làm thòng lọng, rồi "đã nhìn thấy đấng Toàn Giác, đấng Phúc Lợi của tất cả thế gian, bậc Hiền Trí, ngồi ở gốc cây, đang tham thiền". Nghe [Tứ diệu đế](/tra-cuu/tu-dieu-de/), cô chứng sự Bất Tử. Chuyện khép lại Phẩm Mañjiṭṭhaka và phần thiên cung nữ giới.

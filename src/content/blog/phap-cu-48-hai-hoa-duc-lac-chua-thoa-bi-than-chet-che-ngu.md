@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 48 (Patipūjikakumārivatthu); Chú giải 
 heroImage: "/images/posts/phap-cu-48-hai-hoa-duc-lac-chua-thoa-bi-than-chet-che-ngu-hero-v1.webp"
 heroAlt: "Pháp Cú 48 — thiên nữ hái hoa trong vườn trời, một thân biến mất như ngọn đèn vụt tắt"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một thiên nữ đang hái hoa trong vườn trời bỗng tắt lịm như ngọn đèn, sinh xuống [Xá-vệ](/tra-cuu/savatthi/) làm người, rồi cả đời chỉ nguyện được về lại với chồng cũ trên cõi trời. Một buổi chiều nàng chợt bệnh, qua đời — và trên trời, các thiên nữ vẫn chưa nhặt xong đám hoa buổi sáng. [Đức Phật](/tra-cuu/duc-phat/) nhân đó nói Pháp Cú 48: người còn mải hái hoa dục lạc, các dục **chưa thỏa mãn**, đã bị Thần chết mang đi.

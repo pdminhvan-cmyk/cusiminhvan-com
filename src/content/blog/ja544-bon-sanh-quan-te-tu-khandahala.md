@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja544). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/VHoc/34/34-542.htm; Pāḷi Mahāsaṅgīti ja544 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Quan Tế Tự Khaṇḍahāla, Ja 544* (<span class="pali">Candakumārajātaka</span>). Chuyện thứ năm của Nhóm Lớn theo bản Việt, 170 bài kệ. Vua Ekarāja thành Pupphavatī hỏi quan tế tự Khaṇḍahāla đường lên cõi trời và được bảo phải hiến tế bốn hoàng tử, bốn hoàng hậu cùng nhiều người và thú. Cha mẹ vua và các hoàng tử van xin; vua lần lữa, Khaṇḍahāla lại thúc. Khi hoàng tử Canda đã ngồi vào chỗ tế, con gái vua Pañcāla, vợ hoàng tử, nói lời chân thật, Thiên Vương Sakka hiện ra cảnh cáo nhà vua; mọi người được thả và dân chúng ném đá Khaṇḍahāla.

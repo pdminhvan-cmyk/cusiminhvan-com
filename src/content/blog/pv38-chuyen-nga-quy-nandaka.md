@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 38 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv38/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv38/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv38"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Nandaka* (<span class="pali">Nandakapetavatthu</span>). Vua Piṅgalaka xứ Suraṭṭha lạc vào "lối đi bằng cát của các ngạ quỷ", nghỉ dưới cây đa và được một người dáng Thiên nhân mời nước, bánh. Đó là ngạ quỷ: "tôi là ngạ quỷ đã từ xứ Suraṭṭha đi đến đây." Lúc sống ông chấp tà kiến: "Không có quả thành tựu của việc bố thí". Nhờ con gái Uttarā cúng dường hồi hướng, ông được phước, rồi khuyên vua quy y Tam Bảo.

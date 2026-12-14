@@ -12,6 +12,7 @@ heroImage: "/images/posts/ma171-hero-v5.webp"
 heroAlt: "Hai vị Tỳ-kheo A-nan và Đại Châu-na quỳ bạch chuyện trước Đức Phật ngồi dưới gốc cây trong rừng Trúc Lâm — Phân Biệt Đại Nghiệp, MA171"
 source: "SuttaCentral — MA 171 分別大業經 (Taishō T26, tr. 706b14–708c29), bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">分別大業經</span> <span class="hanviet-inline">(phân biệt đại nghiệp kinh)</span> là bài **Trung A-hàm 171** (Hán tạng), tương đương [MN136 - Đại Kinh Nghiệp Phân Biệt](/blog/mn136-dai-kinh-nghiep-phan-biet/) của tạng Pāḷi. Tại [Vương Xá](/tra-cuu/rajagaha/), dị học Bô-la-đà Tử (<span class="han">哺羅陀子</span> <span class="hanviet-inline">(phô la đà tử)</span>, Pāḷi: [Potaliputta](/tra-cuu/potaliputta/)) ba lần gán cho Đức Phật câu "chỉ ý nghiệp là thật", rồi hỏi Tôn giả Tam-di-đề (<span class="han">三彌提</span>, Pāḷi: [Samiddhi](/tra-cuu/samiddhi/)) về nghiệp; Tam-di-đề đáp một chiều "tất thọ báo khổ". Tôn giả **Đại Châu-na** ở gần nghe được, thuật lại cho [A-nan](/tra-cuu/ananda/); Đức Phật quở cả Tam-di-đề lẫn A-nan, rồi giảng **bốn hạng người**, **bốn kiến chấp** của sa-môn có thiên nhãn, điều Như Lai **chấp thuận / không chấp thuận**, **nguyên nhân thật** của từng trường hợp, và kết bằng **bốn hạng người "có mà tợ không…"** cùng **thí dụ bốn loại quả**.

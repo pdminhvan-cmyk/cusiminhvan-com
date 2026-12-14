@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 20 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv20/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv20/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv20"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Nữ Bố Thí Bọt Nước Cơm* (<span class="pali">Ācāmadāyikāvimānavatthu</span>). Người hỏi kể: "có người đàn bà nghèo khổ, khốn cùng, sống nương tựa ở nhà của người khác. Được tịnh tín, nàng đã tự tay dâng đến ngài bọt nước cơm." Lời đáp: nàng nay vui sướng ở cõi chư Thiên Hóa Lạc.

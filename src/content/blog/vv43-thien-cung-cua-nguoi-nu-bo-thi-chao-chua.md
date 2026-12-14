@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 43 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv43/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv43/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv43"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Nữ Bố Thí Cháo Chua* (<span class="pali">Kañjikadāyikāvimānavatthu</span>). Người hỏi là Tôn giả Moggallāna. Lời đáp: "món cháo chua nấu chung với táo và đã được gia vị với dầu ăn".

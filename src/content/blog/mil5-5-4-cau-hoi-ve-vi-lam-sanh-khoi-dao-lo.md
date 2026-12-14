@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.5.4, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.5.4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Vị Làm Sanh Khởi Đạo Lộ Chưa Được Sanh Khởi* (<span class="pali">Magg&shy;uppādana&shy;pañha</span>). Câu hỏi đối chọi: Phật làm sanh khởi Đạo Lộ chưa sanh, lại nói thấy con đường cổ xưa của chư Phật quá khứ. Nagasena đáp: cả hai đều đúng; Bát Chánh Đạo vốn có, nhưng khi không còn người chỉ dạy thì bị phủ lấp; Phật thấy lại bằng tuệ nhãn và làm cho con đường được đi lại, như viên ngọc ma-ni hiện ra với Chuyển Luân Vương mới.

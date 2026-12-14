@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn30-hero-v1.webp"
 heroAlt: "Người đi tìm lõi cây đứng trước một cây lớn trong rừng, tay ôm bó cành lá — Tiểu kinh Dụ lõi cây, MN30"
 source: "SuttaCentral — MN 30 (Cūḷasāropamasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu; Chú giải Papañcasūdanī (bản Việt vietheravada.net, tr. 647–651)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bà-la-môn Piṅgalakoccha đến [Kỳ-viên](/tra-cuu/ky-vien/) hỏi [Đức Phật](/tra-cuu/duc-phat/) rằng trong sáu vị đạo sư ngoại đạo nổi tiếng, ai mới thật là bậc nhứt thiết trí. Thế Tôn gác câu hỏi ấy lại và dạy một ví dụ: người cần lõi cây mà lại chặt lấy cành lá, vỏ ngoài, vỏ trong hay giác cây rồi tưởng đó là lõi. Cũng vậy, trong năm hạng người xuất gia, bốn hạng lần lượt dừng lại ở lợi dưỡng – tôn kính – danh vọng, ở giới đức, ở [thiền định](/tra-cuu/thien-jhana/), ở tri kiến — bốn thứ tuy quý mà chưa phải cái cốt; chỉ hạng thứ năm không dừng mà đi tới cùng. Trên tri kiến còn chín bậc thiền chứng (bốn thiền, bốn vô sắc, diệt thọ tưởng định) dẫn tới đoạn tận [lậu hoặc](/tra-cuu/lau-hoac/). Lõi cây thật của đời phạm hạnh là tâm giải thoát bất động. Nghe xong, Piṅgalakoccha xin [quy y](/tra-cuu/a-la-han/) trọn đời.

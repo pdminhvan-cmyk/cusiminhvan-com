@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-05-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 5/28 — chữ Hán 藥草喻品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">藥草喻品</span> <span class="hanviet-inline">(Dược Thảo Dụ phẩm)</span> là lời Đức Phật đáp lại [Ca-diếp](/tra-cuu/mahakassapa/) sau thí dụ người con cùng khổ ở [phẩm 4](/blog/phap-hoa-04-pham-tin-giai-t262/). Phật kể: một đám mây lớn che khắp cõi Tam thiên, mưa xuống đều khắp; cỏ thuốc, cây nhỏ, cây lớn mọc trên cùng một đất, nhận cùng một trận mưa, mà mỗi loài hấp thụ khác nhau. Như Lai cũng vậy: pháp chỉ có **một tướng, một vị** — vị giải thoát — còn sự khác nhau nằm ở căn cơ người nhận.

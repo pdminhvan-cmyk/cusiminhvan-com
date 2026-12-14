@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-thang-man-03-hero-v1.webp"
 heroAlt: "Kinh Thắng Man phần 3/5 - chữ Hán 無明住地, cây non trong sương, nhãn Đại Thừa"
 source: "CBETA, T12, no. 353 (Cầu-na-bạt-đà-la dịch) · Bản Việt HT. Thích Đức Niệm"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">無明住地</span> <span class="hanviet-inline">(vô minh trụ địa)</span> Đây là phần giáo lý sâu nhất của nửa đầu kinh. Thắng Man nói rằng mọi thiện pháp đều mọc lên từ Đại thừa như cây mọc từ đất; rằng có hai thứ chết; và rằng dưới các phiền não thô có một lớp vô minh vi tế, "vô minh trụ địa", là đất cho mọi phiền não khác bám rễ. Chỉ khi lớp ấy được đoạn, Niết-bàn mới thật "một vị".

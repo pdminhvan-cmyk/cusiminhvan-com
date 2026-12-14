@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma179-hero-v1.webp"
 heroAlt: "Ngũ Chi Vật chủ ngồi thưa hỏi Đức Phật trong rừng Thắng, vườn Cấp cô độc — Kinh Ngũ Chi Vật Chủ, MA179"
 source: "SuttaCentral — MĀ 179 (五支物主經), Hán Taishō T26 tr. 720b–721c (Cồ-đàm Tăng-già-đề-bà dịch) + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">五支物主經</span> <span class="hanviet-inline">(Ngũ Chi Vật Chủ kinh)</span> (*Kinh Ngũ Chi Vật Chủ*) là bài **Trung A-hàm 179**, tương đương [MN78](/blog/mn78-kinh-samanamandika-samanamundika/) của Pāḷi tạng. Tại nước Xá-vệ, trong rừng Thắng ([vườn Cấp cô độc](/tra-cuu/anathapindika/)), cư sĩ [Ngũ Chi Vật chủ](/tra-cuu/pancakanga/) định yết kiến [Đức Phật](/tra-cuu/duc-phat/) nhưng gặp lúc chư Tăng còn thiền tịnh, bèn ghé khu vườn của du sĩ [Văn-kì Tử](/tra-cuu/uggahamana/). Vị du sĩ này chủ trương: hễ ai **không làm bốn điều ác** — thân, miệng, tà mạng, niệm ác — thì đã là bậc [Sa-môn](/tra-cuu/sa-mon/) "vô thượng sĩ, chất trực". Vật chủ không khen không chê, mang lời ấy về hỏi Thế Tôn. Đức Phật bác ngay: nếu chỉ "không làm" thì **trẻ sơ sanh nằm ngửa** cũng đủ bốn điều ấy. Rồi Ngài dạy phải thành tựu **mười chi** mới đủ, giảng qua một khuôn **bốn đề mục** (giới bất thiện, giới thiện, suy niệm bất thiện, suy niệm thiện) với đường tu đoạn diệt là [Tứ niệm xứ](/tra-cuu/tu-niem-xu/), rồi dẫn tới **tám chi hữu học** và **mười chi vô học**.

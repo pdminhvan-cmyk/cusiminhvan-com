@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 40 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti40"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Minh* (<span class="pali">Vijjāsutta</span>). Kinh nói cái gì dẫn đầu: "vô minh đi trước, làm cho đạt được các pháp bất thiện; tiếp theo là không xấu hổ, không sợ hãi".

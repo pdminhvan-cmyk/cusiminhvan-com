@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 122 (Biḷālapādakaseṭṭhivatthu); Ch�
 heroImage: "/images/posts/phap-cu-122-cho-khinh-lanh-nho-tung-giot-lam-day-chum-hero-v1.webp"
 heroAlt: "Pháp Cú 122 — những giọt nước rơi lần lượt làm đầy một chiếc chum đất, hình ảnh phước lành góp nhặt từng chút"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một ông bá hộ giàu có nhưng keo kiệt, bực mình thấy người ta rủ cả làng cùng làm phước, nên chỉ bỏ ba ngón tay nhúm một chút gạo, chút đậu mà "hùn" cho có — rồi còn giận, giắt dao định giết người tổ chức. Nhưng khi thấy chút lễ mọn của mình vẫn được trộn chung và hồi hướng trân trọng như mọi phần khác, ông tỉnh ngộ và sám hối. Nhân đó, tại [Kỳ Viên](/tra-cuu/ky-vien/), [Đức Phật](/tra-cuu/duc-phat/) dạy Pháp Cú 122: **chớ khinh điều lành nhỏ, nghĩ rằng "nó chẳng đến mình" — như giọt nước nhỏ mãi cũng làm đầy chum.**

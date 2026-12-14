@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 204 (Pasenadikosalavatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-204-khong-benh-loi-toi-thuong-biet-du-tien-toi-thuong-hero-v1.webp"
 heroAlt: "Pháp Cú 204 — nhà vua ngồi bên mâm cơm, hoàng tử đứng cạnh đọc kệ nhắc vua ăn tiết độ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vua [Ba-tư-nặc](/tra-cuu/pasenadi/) ăn uống vô độ, sau bữa sáng nặng nề tới mức ngồi trước [Đức Phật](/tra-cuu/duc-phat/) mà chỉ muốn ngủ. Ngài dạy vua ăn có chừng, nhờ cháu vua đọc kệ nhắc mỗi bữa. Khi vua đã thon gọn, vui khỏe, Ngài nói Pháp Cú 204: **không bệnh là lợi lớn nhất, biết đủ là giàu nhất, thành tín là bà con thân nhất, [Niết-bàn](/tra-cuu/niet-ban/) là vui nhất.**

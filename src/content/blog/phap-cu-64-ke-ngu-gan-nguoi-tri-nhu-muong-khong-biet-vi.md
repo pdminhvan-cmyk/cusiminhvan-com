@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 64 (Udāyittheravatthu); Chú giải Pháp 
 heroImage: "/images/posts/phap-cu-64-ke-ngu-gan-nguoi-tri-nhu-muong-khong-biet-vi-hero-v1.webp"
 heroAlt: "Pháp Cú 64 — một vị tỳ-kheo ngồi trên pháp tọa giữa giảng đường mà không đáp được câu hỏi, biểu tượng cái muỗng múc canh không biết vị"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trưởng lão Udāyi quen ngồi vào pháp tọa của các bậc Đại Trưởng lão khi các ngài vắng mặt, khiến khách tăng tưởng ông là bậc cao minh. Họ hỏi về [ngũ uẩn](/tra-cuu/ngu-uan/), [tứ đại](/tra-cuu/tu-dai/) — ông chẳng biết gì. Nghe chuyện, [Đức Phật](/tra-cuu/duc-phat/) nói kệ Pháp Cú 64: **kẻ ngu dù trọn đời thân cận người trí cũng không thấm được Chánh pháp, như cái muỗng nằm trong nồi canh mà chẳng hề biết vị canh.**

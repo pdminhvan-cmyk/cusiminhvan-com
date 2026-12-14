@@ -16,6 +16,7 @@ faq:
   - { q: "MA172 có kinh tương đương bên Pāḷi không?", a: "Theo /api/parallels của SuttaCentral, MA172 tương đương AN 4.186 và bản Hán riêng T82. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 45, kinh số 172 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">心經</span> <span class="hanviet-inline">(tâm kinh)</span> (*Kinh Tâm*), kinh mở đầu phẩm Tâm. Một Tỳ-kheo hỏi bốn câu: cái gì dẫn thế gian đi, thế nào là đa văn, thế nào là trí tuệ minh đạt, thế nào là tuệ rộng. Phật đáp: tâm dẫn thế gian đi; nghe bốn câu kệ mà hành đúng là đa văn; thấy bốn đế như thật là minh đạt; nghĩ lợi mình lợi người là tuệ rộng. Vị ấy về sau chứng A-la-hán.

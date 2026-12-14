@@ -15,6 +15,7 @@ faq:
   - { q: "Ba thân Phật trong luận là gì?", a: "Tự tánh thân là pháp thân, chỗ nương để tự tại với mọi pháp; thọ dụng thân nương pháp thân, hiện ở cõi Phật thanh tịnh để thọ niềm vui pháp Đại thừa; biến hóa thân cũng nương pháp thân, thị hiện từ cung trời Đâu-suất xuống sinh, xuất gia, thành đạo, chuyển pháp luân và nhập Niết-bàn." }
 source: "CBETA, T31, no. 1594 (Bồ-tát Vô Trước tạo, Ngài Huyền Trang dịch) – bản dịch của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">於生死涅槃，若起平等智</span> <span class="hanviet-inline">(ư sinh tử Niết-bàn, nhược khởi bình đẳng trí)</span> Hai phần cuối của *Nhiếp Đại thừa luận* nói quả: đoạn là Niết-bàn vô trụ, không bỏ sinh tử mà cũng không nhiễm; trí là ba thân Phật.

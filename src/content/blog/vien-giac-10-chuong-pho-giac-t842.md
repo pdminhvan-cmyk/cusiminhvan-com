@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-vien-giac-10-hero-v1.webp"
 heroAlt: "Kinh Viên Giác phần 10/12 - chữ Hán 普覺章, cảnh thiên nhiên tĩnh lặng, nhãn Đại Thừa"
 source: "CBETA, T17, no. 842 (Phật-đà-đa-la dịch) · Bản Việt HT. Thích Thanh Từ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">普覺章</span> <span class="hanviet-inline">(Phổ Giác chương)</span> Khi bậc hiền thánh vắng bóng và tà pháp nhiều, người tu nên tìm ai, theo pháp nào, tránh bệnh gì? Phật trả lời ba ý: tìm người có chánh tri kiến, tránh bốn bệnh tu (tác, nhậm, chỉ, diệt), và trị tận gốc thương ghét bằng cách xem kẻ oán như cha mẹ. Chương này là "cẩm nang" cho người tu khi không có Phật ở đời.

@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 5.16 có kinh tương đương không?", a: "Theo /api/parallels: kệ trả lời gần giống (resembling) Pháp Cú 170 và các bản Pháp Cú Hán, Uv 27; kinh còn được nhắc trong Apadāna của Trưởng lão (Tha Ap 542)." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp5.16"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Mogharāja* (<span class="pali">Mogharājasutta</span>). Bốn bài kệ. "Này Mogharāja, ngươi hãy xem xét thế giới là trống không, luôn luôn có niệm."

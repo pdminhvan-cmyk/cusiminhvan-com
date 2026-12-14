@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 397 (Uggasenaseṭṭhiputtavatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-397-doan-het-cac-kiet-su-hero-v1.webp"
 heroAlt: "Pháp Cú 397 - Đức Phật tại Trúc Lâm dạy các Tỳ-kheo về Uggasena"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Các Tỳ-kheo cho rằng Uggasena nói dối khi bảo mình không sợ. [Đức Phật](/tra-cuu/duc-phat/) dạy: **đoạn hết các kiết sử, không còn gì lo sợ, không đắm trước buộc ràng - Ta gọi Bà-la-môn.**

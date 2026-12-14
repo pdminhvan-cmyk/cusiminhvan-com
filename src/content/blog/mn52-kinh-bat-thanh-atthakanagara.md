@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn52-hero-v1.webp"
 heroAlt: "Gia chủ Dasama đảnh lễ Tôn giả Ānanda bên ngôi làng Beluva — Kinh Bát Thành, MN52"
 source: "SuttaCentral — MN 52 (Aṭṭhakanāgara Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Người dạy bài kinh này không phải Đức Phật mà là [Tôn giả Ānanda](/tra-cuu/ananda/). Tại ấp Beluva gần [Vesālī](/tra-cuu/vesali/), gia chủ [Dasama](/tra-cuu/dasama/) người thành Bát Thành (Aṭṭhaka) tìm đến hỏi: có **một pháp độc nhất** nào Thế Tôn đã tuyên bố, mà hành trì thì tâm chưa giải thoát được giải thoát, [lậu hoặc](/tra-cuu/lau-hoac/) được đoạn tận, đạt được an ổn tối thượng? Tôn giả Ānanda đáp "có" — rồi kể ra **mười một** pháp: bốn [thiền](/tra-cuu/thien-jhana/) (sơ–nhị–tam–tứ), bốn vô lượng tâm ([từ, bi, hỷ, xả](/tra-cuu/tu-bi/)), và ba định vô sắc đầu (Không vô biên xứ, Thức vô biên xứ, Vô sở hữu xứ). Mỗi pháp theo cùng một khuôn: chứng trú rồi **quán chính trạng thái ấy là hữu vi, vô thường, chịu đoạn diệt** → đoạn tận lậu hoặc ([A-la-hán](/tra-cuu/a-la-han/)); nếu chưa, thì đoạn [năm hạ phần kiết sử](/tra-cuu/kiet-su/) mà thành bậc [Bất lai](/tra-cuu/bat-lai/). Nghe xong, Dasama ví mình như người tìm một kho báu mà được mười một, như nhà mười một cửa khi cháy thoát qua cửa nào cũng được; rồi ông họp Tăng hai thành, cúng dường và dựng một tăng xá cho Tôn giả Ānanda.

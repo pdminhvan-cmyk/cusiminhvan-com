@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 2.9 có kinh tương đương không?", a: "Có. /api/parallels ghi thi-ap8 (Trưởng Lão Ni Thí Dụ). Bài này chưa có trên site." }
 source: "SuttaCentral - Therīgāthā 2.9 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ Thánh ni Abhayā: "thân thể là mỏng manh"; buông bỏ thân xác "có sự nhận biết rõ, có niệm", và "lời dạy của đức Phật đã được tôi thực hành."

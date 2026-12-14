@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 12.2 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag12.2/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag12.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Sunīta kể đời mình: sanh trong gia đình thấp kém, làm nghề đổ rác hoa, bị khinh miệt. Gặp đức Phật, Ngài xin xuất gia, được gọi hãy đến tỳ khưu, một mình tu trong rừng, trong một đêm chứng ba minh, được Inda và Brahmā chắp tay đảnh lễ.

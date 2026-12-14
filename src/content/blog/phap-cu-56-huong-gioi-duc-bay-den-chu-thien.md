@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 56 (Mahākassapattherapiṇḍapātadinnava
 heroImage: "/images/posts/phap-cu-56-huong-gioi-duc-bay-den-chu-thien-hero-v1.webp"
 heroAlt: "Pháp Cú 56 — vị trưởng lão ôm bát khất thực trong ngõ hẻm, hương giới đức bay lên tận trời"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Đại Ca-diếp vừa xuất khỏi bảy ngày nhập định, ôm bát đi khất thực với ý định dành phước cho người nghèo. Vua trời [Đế Thích](/tra-cuu/sakka/) thèm được cúng dường ngài đến mức giả làm một ông thợ dệt già lụm cụm để gạt ngài nhận bát. Khi chuyện vỡ lẽ, [Đức Phật](/tra-cuu/duc-phat/) bảo chư Tăng: chính **hương giới đức** của Ca-diếp đã kéo cả vua trời xuống — rồi Ngài nói Pháp Cú 56: hương chiên-đàn, già-la chỉ thoảng chút ít, **hương người đức hạnh mới tối thượng, xông ngát đến tận chư thiên.**

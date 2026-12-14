@@ -16,6 +16,7 @@ faq:
   - { q: "MA188 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA188 tương đương AN 10.116 (Ajitasutta) và AN 10.115. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 49, kinh số 188 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">阿夷那經</span> <span class="hanviet-inline">(a di na (nả) kinh)</span> (*Kinh A-di-na*). Du sĩ A-di-na kể thầy mình tự cho là biết hết mà vẫn đi lạc đường. Phật nói có hai chúng, chúng pháp và chúng phi pháp, rồi dạy các Tỳ-kheo biết pháp, phi pháp, nghĩa, phi nghĩa. Tôn giả A-nan giảng rộng ý ấy và được Phật khen.

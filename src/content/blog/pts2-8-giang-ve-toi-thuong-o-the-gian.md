@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 2.8 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps2.8/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps2.8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps2.8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Tối Thượng Ở Thế Gian* (<span class="pali">Lokuttara&shy;kathā</span>). Chuyên luận ngắn nhất của Phẩm Kết Hợp Chung. Luận kể các pháp tối thượng ở thế gian (siêu thế), rồi giải chữ <span class="pali">lokuttara</span> bằng một chuỗi gần bảy mươi câu, mỗi câu một cách các pháp ấy vượt lên khỏi thế gian.

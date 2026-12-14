@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phân Tích Cách Truyền Đạt Bằng Sự Tìm Hiểu (phần 1)* (<span class="pali">Vicaya&shy;hāra&shy;vibhaṅga</span>). Cách truyền đạt thứ hai (vicayahāra) dạy tìm hiểu câu hỏi và câu trả lời trong kinh. Cẩm Nang lấy câu hỏi của Ajita ở Phẩm Đường Đi Đến Bờ Kia (Snp 5.2) làm ví dụ. Phần 1 trích hai câu hỏi đầu: thế giới bị vô minh che lấp, và dòng chảy tham ái được niệm ngăn cản, được tuệ chặn đứng.

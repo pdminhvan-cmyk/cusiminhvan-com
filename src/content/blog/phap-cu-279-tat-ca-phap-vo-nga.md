@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 279 (Anattalakkhaṇavatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-279-tat-ca-phap-vo-nga-hero-v1.webp"
 heroAlt: "Pháp Cú 279 - các tỳ-kheo ngồi thiền giữa rừng, Đức Phật giảng về vô ngã, mây trôi tan trên đỉnh núi"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tiếp nối kệ 277-278, [Đức Phật](/tra-cuu/duc-phat/) dạy năm trăm tỳ-kheo quán vô ngã: **với tuệ thấy tất cả pháp là vô ngã thì sinh nhàm chán đối với khổ - đó chính là con đường thanh tịnh.**

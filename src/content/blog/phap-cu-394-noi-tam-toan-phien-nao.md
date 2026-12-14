@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 394 (Kuhakabrāhmaṇavatthu); Chú giải Ph
 heroImage: "/images/posts/phap-cu-394-noi-tam-toan-phien-nao-hero-v1.webp"
 heroAlt: "Pháp Cú 394 - nhà ẩn tu giả dối cầm gậy, con kỳ đà ngóc đầu từ hang trên đồi"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một Bà-la-môn ở [Tỳ-xá-ly](/tra-cuu/vesali/) treo ngược mình trên cây để dọa dân đòi của. [Đức Phật](/tra-cuu/duc-phat/) kể chuyện tiền thân nhà ẩn tu giả dối và kỳ đà chúa, rồi dạy: **kẻ ngu, có ích gì bện tóc với da dê, nội tâm toàn phiền não, ngoài mặt đánh bóng suông.**

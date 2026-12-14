@@ -15,6 +15,7 @@ faq:
   - { q: "Vì sao luận hỏi quả sao không ra từ phi duyên?", a: "Nếu quả không có sẵn trong duyên mà vẫn ra từ duyên, thì duyên và phi duyên đều không chứa quả như nhau; vậy không có lý do gì quả chỉ ra từ duyên mà không ra từ phi duyên." }
 source: "CBETA, T30, no. 1568 (Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Nhất Chân (phapthihoi.org)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">先有則不生，先無亦不生</span> <span class="hanviet-inline">(tiên hữu tắc bất sinh, tiên vô diệc bất sinh)</span> Hai môn này xét quan hệ giữa nhân, duyên và quả. Quả có sẵn thì không cần sinh, không có sẵn thì không thể nói từ đâu sinh. Bốn duyên được liệt kê đầy đủ, rồi bị xét đến chỗ không tìm thấy quả ở đâu.

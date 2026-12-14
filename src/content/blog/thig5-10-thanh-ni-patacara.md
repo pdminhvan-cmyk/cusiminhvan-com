@@ -15,6 +15,7 @@ faq:
   - { q: "Câu kết của kệ là gì?", a: "Pali Padīpasseva nibbānaṁ, vimokkho ahu cetaso; bản Việt: Sự giải thoát của tâm đã xảy ra, tựa như sự lụi tàn của cây đèn." }
 source: "SuttaCentral - Therigatha 5.10 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** "Được đầy đủ giới, là người thực hành lời dạy của bậc Đạo Sư, không biếng nhác, không loạn động, tại sao tôi không chứng đắc Niết Bàn?" Thánh ni Paṭācārā kết: "Sự giải thoát của tâm đã xảy ra, tựa như sự lụi tàn của cây đèn."

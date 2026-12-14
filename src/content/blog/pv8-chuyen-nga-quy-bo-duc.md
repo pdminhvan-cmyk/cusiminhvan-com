@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 8 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv8/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Bò Đực* (<span class="pali">Goṇapetavatthu</span>). Người cha trách con "lảm nhảm với con bò già có mạng sống đã lìa", người con hỏi lại: khóc ở đống đất "chẳng phải chính cha mới là kẻ mất trí hay sao?" Người cha tỉnh ngộ: "mũi tên sầu muộn cắm ở tim của ta đã được nhổ lên".

@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 1.1 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Luật tạng Pāli (Đại Phẩm, Kd 1), Mahāvastu, Udānavarga 33 (bản Phạn và Tạng) đều có đoạn tương ứng." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Giác Ngộ thứ nhất* (<span class="pali">Paṭhamabodhisutta</span>), bài mở đầu Phật Tự Thuyết. Đêm canh đầu, Đức Phật quán [duyên khởi](/tra-cuu/duyen-khoi/) chiều thuận và nói lời cảm hứng: "Vì quản tri hoàn toàn, Pháp cùng với các nhân."

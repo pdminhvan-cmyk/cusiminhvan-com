@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 1 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Con Đường Kinh Hành Bằng Châu Báu* (<span class="pali">Ratanacaṅkamana&shy;kaṇḍa</span>). Được Phạm Thiên thỉnh, Đức Phật hiện con đường kinh hành bằng châu báu giữa không trung cho chư thiên và loài người chiêm ngưỡng. Tôn giả Sāriputta cùng năm trăm vị tỳ khưu đến đảnh lễ và hỏi về lời phát nguyện của Ngài. Câu trả lời là toàn bộ Phật Sử phía sau.

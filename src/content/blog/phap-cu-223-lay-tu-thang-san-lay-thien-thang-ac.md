@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 223 (Uttarāupāsikavatthu); Chú giải Ph
 heroImage: "/images/posts/phap-cu-223-lay-tu-thang-san-lay-thien-thang-ac-hero-v2.webp"
 heroAlt: "Pháp Cú 223 — nữ cư sĩ Uttarā an trú tâm từ, muỗng bơ sôi tạt lên đầu hóa thành nước mát"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Nữ cư sĩ [Uttarā](/tra-cuu/vuong-xa/) thuê kỹ nữ Sirimā về hầu chồng nửa tháng để mình rảnh tay nghe pháp, cúng dường. Sirimā đâm ghen, múc cả muỗng bơ đang sôi tạt lên đầu nàng — nhưng Uttarā an trú tâm từ nên không hề phỏng, rồi còn ngăn gia nhân, tắm rửa và xoa dịu cho chính kẻ vừa hại mình. [Đức Phật](/tra-cuu/duc-phat/) khen đó là cách dập tắt cơn giận, và nói bài kệ Pháp Cú 223: **lấy không giận thắng giận, lấy thiện thắng ác.**

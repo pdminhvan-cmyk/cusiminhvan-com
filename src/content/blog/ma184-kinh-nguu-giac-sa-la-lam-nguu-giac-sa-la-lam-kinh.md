@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma184-hero-v1.webp"
 heroAlt: "Bảy Tôn giả đàm luận trong rừng Ngưu giác sa-la đêm trăng — Kinh Ngưu Giác Sa-la Lâm, MA184"
 source: "SuttaCentral — MA 184 (Trung A-hàm 184, Ngưu Giác Sa-la Lâm kinh), Hán tạng Taishō T26 tr. 726c–729b; bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một đêm trăng sáng, rừng Ngưu giác sa-la (tên Hán <span class="han">牛角娑羅林</span> <span class="hanviet-inline">(Ngưu Giác Sa-la Lâm)</span>, tức rừng Gosinga, tương đương [MN32](/blog/mn32-dai-kinh-rung-sung-bo-mahagosinga/)) nở hoa toả hương. Các Đại đệ tử rủ nhau đến [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) nghe pháp. Tôn giả hỏi lần lượt từng vị cùng một câu: **hạng Tỳ-kheo nào làm rực sáng khu rừng này?** Thành **bảy** lời đáp theo bảy sở trường — [A-nan](/tra-cuu/ananda/) đa văn, [Ly-việt-đa](/tra-cuu/revata/) tọa thiền, [A-na-luật-đà](/tra-cuu/anuruddha/) thiên nhãn, [Ca-chiên-diên](/tra-cuu/kaccana/) luận A-tỳ-đàm, [Đại Ca-diếp](/tra-cuu/mahakassapa/) hạnh vô sự, [Mục-kiền-liên](/tra-cuu/moggallana/) thần thông, còn Xá-lợi-phất thì tùy dụng tâm tự tại. Cả nhóm đến thưa Phật, Ngài ấn chứng từng vị đều "khéo nói". Sau cùng Ngài nêu lý tưởng của riêng mình: vị Tỳ-kheo ngồi kiết già **quyết không giải cho đến khi chứng [lậu tận](/tra-cuu/lau-hoac/)**.

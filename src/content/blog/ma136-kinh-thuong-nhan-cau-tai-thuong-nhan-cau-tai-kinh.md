@@ -16,6 +16,7 @@ faq:
   - { q: "MA136 có kinh tương đương bên Pāḷi không?", a: "/api/parallels của SuttaCentral không ghi kinh tương đương nào cho MA136, kể cả Trung Bộ (MN) hay Trường Bộ (DN)." }
 source: "CBETA T26 (Trung A-hàm), quyển 34, kinh số 136 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">商人求財經</span> <span class="hanviet-inline">(thương nhân cầu tài kinh)</span> (*Kinh Thương Nhân Cầu Tài*). Phật kể chuyện các thương nhân dạt vào đảo của La-sát nữ. Ai cỡi Mao mã vương mà không còn luyến nhớ thì về được quê; ai còn luyến nhớ thì ngã xuống và bị ăn thịt. Ví dụ này dạy về việc chấp sáu căn, sáu cảnh, năm uẩn là ta.

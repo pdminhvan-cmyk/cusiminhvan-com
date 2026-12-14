@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 20.1 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag20.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag20.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Mahāmoggallāna khuyên ở rừng, khất thực để phá đạo binh của Thần Chết; quán thân người nữ chín lỗ, như Tôn giả Ānanda và Raṭṭhapāla; nhớ Tôn giả Sāriputta viên tịch; khuyên Bà-la-môn lễ Tôn giả Kassapa; kể thần thông làm rung lâu đài, hỏi Sakka và Phạm Thiên, rồi quở trách Ma Vương.

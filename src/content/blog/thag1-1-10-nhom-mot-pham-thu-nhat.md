@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 1.1-1.10 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag1.1 đến thag1.10/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag1.1-1.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Phẩm đầu của Nhóm Một gồm mười vị trưởng lão, mỗi vị một câu kệ: Tôn giả Subhūti với chiếc cốc kín gió, Mahākoṭṭhita rũ ác pháp như gió làm rụng lá, Kaṅkhārevata ca ngợi trí tuệ Như Lai như lửa giữa đêm, rồi Puṇṇa, Dabba, Sītavaniya, Bhalliya, Vīra, Piḷindavaccha và Puṇṇamāsa.

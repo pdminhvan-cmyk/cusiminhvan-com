@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 3.2 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral: Mahāvastu 55 và Lalitavistara 18 (Phạn) tương đương toàn kinh; kệ 450-451 tương đương SN 4.24; kệ 439-442 được nhắc trong Niddesa (Mnd 4, 8, 13; Cnd 11). Chưa có bài nào trên site." }
 source: "Tam Tạng Pali - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp3.2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Nỗ Lực* (<span class="pali">Padhānasutta</span>) kể lúc Bồ Tát tham thiền bên sông Nerañjarā. Ma Vương đến nói: "Này ông, hãy sống đi, mạng sống là tốt hơn." Ngài đáp: "Ta không có mục đích về phước báu dầu chỉ là một phần nhỏ nhoi", rồi kể tên mười đạo binh của Ma: "Các dục là đạo binh thứ nhất của ngươi".

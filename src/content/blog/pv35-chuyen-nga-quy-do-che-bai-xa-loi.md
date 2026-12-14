@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 35 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv35/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv35/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv35"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Do Chê Bai Xá-Lợi* (<span class="pali">Dhātuvivaṇṇapetavatthu</span>). Ngạ quỷ đứng giữa không trung, "những con dòi rúc rỉa cái miệng có mùi hôi thối của ngươi". Lúc sống là người giàu ở Rājagaha; vợ, con gái và con dâu mang tràng hoa, hoa sen xanh, dầu thoa đến ngôi bảo tháp thì "tôi đã ngăn cản; việc xấu xa ấy đã do tôi gây ra." Nay các nàng "hưởng thụ quả thành tựu về tràng hoa".

@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 8.9 có kinh tương đương không?", a: "SuttaCentral ghi Tạp A-hàm 1076 và bản Biệt dịch, cùng Udānavarga 26, T210, T212, T213. Trên site chưa có SA 1076." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud8.9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Dabba Thứ Nhất* (<span class="pali">Paṭhamadabbasutta</span>). Tôn giả Dabba Mallaputta nhập Niết-bàn giữa hư không. Lời cảm hứng: "Thân bị hoại, tưởng diệt, Mọi thọ được nguội lạnh".

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap263 đến tha-ap272, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap263 đến tha-ap272 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap263 đến tha-ap272"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Ākāsukkhipiya (Tha-ap 263-272)* (<span class="pali">Padumukkhipavagga</span>). Phẩm thứ hai mươi bảy của phần Trưởng Lão (Pāḷi Padumukkhipavagga), gồm 10 ký sự (Tha-ap 263-272): tung hoa lên không trung, thoa dầu vòng rào cội Bồ Đề, hoa aḍḍhacanda, năm ngọn đèn, củ biḷālī, con cá, đảnh lễ, hoa saḷala, quỷ dữ đảnh lễ và đưa đức Phật qua sông.

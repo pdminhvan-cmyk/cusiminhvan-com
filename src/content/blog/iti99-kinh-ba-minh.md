@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 99 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti99"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Ba Minh* (<span class="pali">Tevijjasutta</span>). Đức Phật tuyên bố Bà-la-môn "có được ba minh, một cách đúng pháp" là vị chứng ba minh, "không phải người nào khác được gọi vậy chỉ vì người này bập bẹ nói lên".

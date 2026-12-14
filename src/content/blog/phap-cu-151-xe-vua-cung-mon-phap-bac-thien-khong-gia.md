@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 151 (Mallikādevīvatthu); Chú giải Phá
 heroImage: "/images/posts/phap-cu-151-xe-vua-cung-mon-phap-bac-thien-khong-gia-hero-v1.webp"
 heroAlt: "Pháp Cú 151 — cỗ xe vua lộng lẫy phủ bụi thời gian trong kho xe hoàng gia, tranh thủy mặc sepia"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Hoàng hậu Mallikā — người hộ pháp đắc lực nhất của vua Pasenadi nước Kosala — qua đời. Vua đau buồn, muốn hỏi [Đức Phật](/tra-cuu/duc-phat/) xem bà tái sinh về đâu, nhưng suốt bảy ngày cứ đến [Kỳ Viên](/tra-cuu/ky-vien/) là quên mất. Đến ngày thứ tám, Đức Phật chỉ vào những cỗ xe cũ trong kho xe hoàng gia và nói **Pháp Cú 151: xe vua đẹp rồi cũng mòn, thân này rồi cũng già — chỉ pháp của bậc thiện là không già.**

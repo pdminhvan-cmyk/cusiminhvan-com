@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Phối Hợp Cách Truyền Đạt (phần 8)* (<span class="pali">Hāra&shy;sampāta</span>). Phần 8 là mục 7-9 của bản Việt: giải lời tự bạch của ngài Sāriputta khi bị kết tội (theo chú thích, Tăng Chi Bộ Nhóm Chín). Ví dụ về đất, về rương vải của con trai gia chủ, rồi năm cách an trú với tưởng chán ghét và không chán ghét được giải nhiều lớp. Phần cách truyền đạt thiếu hai cách (từ đồng nghĩa, mô tả).

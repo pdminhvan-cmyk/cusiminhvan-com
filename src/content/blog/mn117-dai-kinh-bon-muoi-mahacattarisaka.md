@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn117-hero-v1.webp"
 heroAlt: "Đức Phật ngồi dưới gốc cây trong rừng Kỳ-đà giảng cho chư Tỷ-kheo về Thánh chánh định — Đại Kinh Bốn Mươi, MN117"
 source: "SuttaCentral — MN 117 (Mahācattārīsaka Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), [Đức Phật](/tra-cuu/duc-phat/) giảng cho chư Tỷ-kheo về [Thánh chánh định](/tra-cuu/chanh-dinh/) "có cận duyên, có tư trợ": đó là sự nhất tâm được **bảy chi** còn lại của [Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/) nâng đỡ. Trong bảy chi ấy, [chánh kiến](/tra-cuu/chanh-kien/) đi hàng đầu: với từng chi trong **năm chi** kiến, tư duy, ngữ, nghiệp, mạng, Ngài chỉ rõ thế nào là tà, rồi chia chánh làm hai loại — hữu lậu, thuộc phước báo và Thánh, vô lậu, siêu thế — và cho thấy chánh kiến, chánh tinh tấn, [chánh niệm](/tra-cuu/chanh-niem/) luôn "chạy vòng quanh" chi ấy. Kế đó Ngài nêu chuỗi **mười chi** nối nhau sinh khởi: bậc [hữu học](/tra-cuu/sekha/) đủ tám chi, bậc [A-la-hán](/tra-cuu/a-la-han/) đủ mười chi, và mỗi chi chánh làm tiêu tan chi tà tương ứng cùng các ác pháp do nó sinh ra. Cộng lại thành **hai mươi thiện phần, hai mươi bất thiện phần** — "Đại pháp môn Bốn mươi" đã chuyển vận, không ai chận lại được. Ai cho rằng pháp môn ấy đáng chê sẽ gặp **mười** lời chỉ trích hợp pháp ngay hiện tại; đến cả những người chủ trương vô nhân, vô tác, hư vô cũng không dám chê.

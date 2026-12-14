@@ -15,6 +15,7 @@ faq:
   - { q: "Vì sao luận dẫn chuyện Phật hỏi ông Ưu-ba-ly?", a: "Để chứng minh ý nghiệp có thể gây hại cho người khác: Phật hỏi các khu rừng Đàn-trá-ca... vì sao vắng người, và ông Ưu-ba-ly đáp vì sự phẫn nộ của các vị tiên. Chuyện này có trong Kinh Ưu-ba-ly (MN 56)." }
 source: "CBETA, T31, no. 1590 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) · Bản dịch của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">唯識二十論</span> <span class="hanviet-inline">(Duy thức nhị thập luận)</span> Phần cuối trả lời những vấn nạn gần đời sống nhất: tôi đang thấy trực tiếp cái bàn thì sao bảo không có? Nếu đời như mộng sao tôi không biết? Nếu không có thân người khác, giết người còn tội không? Và nếu chỉ có thức, trí biết tâm người khác biết được gì? Luận kết bằng lời khiêm tốn: lý duy thức trọn vẹn chỉ Phật mới biết hết.

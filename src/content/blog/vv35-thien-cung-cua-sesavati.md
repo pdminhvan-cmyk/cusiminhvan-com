@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 35 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv35/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv35/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv35"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Sesavatī* (<span class="pali">Pesavatīvimānavatthu</span>). Nàng tiên kể: "Thưa ngài, về phía đông của xứ Magadha cao quý có ngôi làng tên Nāḷaka." Ở đó nàng là con dâu, và "đã tung lên những bông hoa đến ngài Upatissa", bậc đã tịch diệt.

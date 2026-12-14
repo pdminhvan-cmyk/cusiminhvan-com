@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja522). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-40a.htm; Pāḷi Mahāsaṅgīti ja522 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Đại Ẩn Sĩ Sarabhaṅga, Ja 522* (<span class="pali">Sarabhaṅgajātaka</span>). Chuyện thứ hai của Nhóm Bốn Mươi Kệ Ngôn, 45 bài kệ. Thiên Chủ Sakka và ba vị vua Aṭṭhaka, Bhīmaratha, Kāliṅga đến hỏi các vị ẩn sĩ; ẩn sĩ Sarabhaṅga (Koṇḍañña) trả lời từng câu: diệt gì thì không sầu muộn, vì sao nên nhẫn nhịn cả người thấp kém, những kẻ hại ẩn sĩ đi về đâu, thế nào là người có giới, có trí tuệ, là bậc thiện nhân.

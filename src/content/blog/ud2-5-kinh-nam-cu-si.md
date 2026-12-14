@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 2.5 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 30 (Phạn, Tạng), T 212.31 và T 213.30. Trên site chưa có các bản này." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Nam Cư Sĩ* (<span class="pali">Upāsakasutta</span>). Đức Phật nói: "Ðã lâu rồi, này Nam cư sĩ, ông tạo nên cơ hội này". Cư sĩ thưa mình "bị bận bịu" vì công việc. Lời cảm hứng: "Hãy xem, não hại thay, Những ai có sở hữu".

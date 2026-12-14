@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 1.6 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps1.6/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps1.6/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps1.6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Cõi Tái Sanh* (<span class="pali">Gati&shy;kathā</span>). Chuyên luận ngắn này hỏi: khi tái sanh vào cõi tốt (gia tộc giàu sang, chư thiên các cõi), sự sanh lên do duyên của bao nhiêu nhân. Đáp: tám nhân khi liên kết với trí, sáu nhân khi không. Luận phân tích sát-na đổng lực, sát-na cận tử và sát-na tục sinh bằng ngôn ngữ các duyên.

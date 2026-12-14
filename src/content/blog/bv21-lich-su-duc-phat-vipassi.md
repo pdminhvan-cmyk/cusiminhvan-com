@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 21 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv21/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv21/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv21"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Vipassī* (<span class="pali">Vipassī&shy;buddha&shy;vaṁsa</span>). Đức Phật Vipassī xuất hiện sau Đức Phật Phussa, chuyển pháp luân ở thành Bandhumatī. Bồ Tát khi ấy là Long Vương Atula, cùng vô số rồng trỗi nhạc trời đến gặp Ngài, dâng ghế vàng và được thọ ký còn chín mươi mốt kiếp.

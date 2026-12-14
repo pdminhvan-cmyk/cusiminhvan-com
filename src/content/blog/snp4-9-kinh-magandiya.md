@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 4.9 có kinh tương đương không?", a: "Theo /api/parallels: bản Hán T 198 Nghĩa Túc Kinh." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp4.9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Māgandiya* (<span class="pali">Māgandiyasutta</span>). Mười ba bài kệ đối đáp giữa Đức Thế Tôn và Māgandiya. Ngài nói: "Ta đã nhìn thấy sự an tịnh ở nội phần." Bậc hiền trí "giống như cây sen có gai (ở cuống), được sanh ra ở trong nước, không bị vấy bẩn bởi nước và bùn".

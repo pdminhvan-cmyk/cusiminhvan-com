@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 408 (Pilindavacchattheravatthu); Chú giải 
 heroImage: "/images/posts/phap-cu-408-noi-loi-on-hoa-hero-v1.webp"
 heroAlt: "Pháp Cú 408 - Đức Phật hỏi chuyện Tôn giả Pilindavaccha giữa các Tỳ-kheo"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Pilindavaccha quen nói lời thô do tập khí nhiều đời, không do hận ghét; [Đức Phật](/tra-cuu/duc-phat/) dạy: **nói lên lời ôn hòa, lợi ích và chân thật, không mất lòng một ai - Ta gọi Bà-la-môn.**

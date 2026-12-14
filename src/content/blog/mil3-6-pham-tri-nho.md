@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil3.6.1, mil3.6.2, mil3.6.3, mil3.6.4, mil3.6.5, mil3.6.6, mil3.6.7, mil3.6.8, mil3.6.9, mil3.6.10, mil3.6.11, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil3.6.1, mil3.6.2, mil3.6.3, mil3.6.4, mil3.6.5, mil3.6.6, mil3.6.7, mil3.6.8, mil3.6.9, mil3.6.10, mil3.6.11/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Trí Nhớ* (<span class="pali">Sati&shy;vagga</span>). Mười một câu hỏi của Phẩm Trí Nhớ: thân có đáng yêu không, Phật toàn tri và việc chế giới, ba mươi hai tướng, Phật và Phạm Thiên, nước mắt nào là thuốc, người có tham và lìa tham, tuệ trú ở đâu, luân hồi là gì, và trí nhớ sanh từ trong hay ngoài.

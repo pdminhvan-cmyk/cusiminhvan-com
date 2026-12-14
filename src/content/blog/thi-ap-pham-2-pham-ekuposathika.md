@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (thi-ap11 đến thi-ap20, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral thi-ap11 đến thi-ap20 (/vi/indacanda); Pāḷi Mahāsaṅgīti thi-ap11 đến thi-ap20"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Ekuposathikā (Thi-ap 11-20)* (<span class="pali">Ekūposathikavagga</span>). Phẩm thứ hai của phần Trưởng Lão Ni (Ekūposathikavagga), gồm 10 ký sự (Thi-ap 11-20): cô nô tỳ giữ Bát quan trai một ngày, kim-sỉ-điểu cái dâng hoa salala, cô gái đội nước dâng bánh, thiếu nữ sắp chỗ ngồi giữa trưa, nữ du sĩ thắp đèn quanh cội Bồ Đề, kim-sỉ-điểu dâng tràng hoa, ba ký sự lớn của Gotamī, Khemā, Uppalavaṇṇā và ký sự Paṭācārā.

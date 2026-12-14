@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 32 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp32/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp32/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp32"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Sutasoma* (<span class="pali">Suta&shy;soma&shy;cariya</span>). Vua Sutasoma bị Porisāda, kẻ ăn thịt người, bắt đem tế thần. Ngài xin về để giữ lời hứa với một vị Bà-la-môn và hứa sẽ trở lại. Xong việc, Ngài quay lại đúng hẹn, sẵn sàng bỏ mạng để giữ lời chân thật.

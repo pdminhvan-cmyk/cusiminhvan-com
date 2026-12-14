@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 23 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv23/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv23/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv23"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Sợi Chỉ* (<span class="pali">Suttapetavatthu</span>). Người nữ kể: "Trước đây, thiếp đã dâng cúng chỉ sợi đến bậc xuất gia", nhờ vậy có thiên cung và "nhiều koṭi vải vóc". Nàng xin về cõi người để làm phước. Người kia nói: "Nàng đã đến đây được bảy trăm năm"; nàng tưởng "chỉ mới bảy năm". Về đến nơi, nàng là bà lão "vô cùng yếu ớt".

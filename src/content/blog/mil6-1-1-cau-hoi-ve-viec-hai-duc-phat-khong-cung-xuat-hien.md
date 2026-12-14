@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.1.1, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.1.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Hai Đức Phật Không Cùng Sanh Lên* (<span class="pali">Dvinnaṁ&shy;buddhānaṁ&shy;anuppajjamāna&shy;pañha</span>). Câu hỏi mở đầu Phẩm Đức Phật: chư Phật giảng cùng một Pháp, sao không có hai vị cùng xuất hiện để thế gian sáng hơn? Nagasena đáp: mười ngàn thế giới chỉ nâng đỡ một vị Phật, như thuyền chỉ chở một người; hai vị Phật sẽ khiến hội chúng chia phe; và cái gì vĩ đại thì chỉ có một, như quả đất, biển cả, núi Sineru.

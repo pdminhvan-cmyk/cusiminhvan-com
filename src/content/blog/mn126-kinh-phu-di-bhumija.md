@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn126-hero-v1.webp"
 heroAlt: "Tôn giả Phù-di đứng giảng cho vương tử Jayasena bên mâm cơm, phía sau là hình ảnh ép cát và ép mè — Kinh Phù-di, MN126"
 source: "SuttaCentral — MN 126 (Bhūmija Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Rājagaha (Vương Xá)](/tra-cuu/rajagaha/), [Trúc Lâm](/tra-cuu/veluvana/), Tôn giả Phù-di (Bhūmija) được vương tử Jayasena hỏi: có phái cho rằng dù **ước nguyện theo bốn cách** (có, không, vừa có vừa không, không có cũng không không có) mà hành Phạm hạnh thì đều không đạt quả vị — vậy bậc Đạo sư của ngài dạy gì? Phù-di đáp theo ý [Đức Phật](/tra-cuu/duc-phat/): điều quyết định không phải ước nguyện, mà là hành Phạm hạnh **như lý** (yoniso) hay **phi như lý** (ayoniso). Về đến nơi, ngài trình lại và được Thế Tôn ấn chứng là đã nói đúng pháp. Thế Tôn giảng rộng: kẻ theo **tám chi phần tà** (tà kiến… tà định) thì dù ước nguyện cách nào cũng không đạt quả, như **bốn ví dụ** ép cát lấy dầu, nắm sừng vắt sữa, khuấy nước làm sanh tô, dùi cây ướt lấy lửa; còn kẻ theo **[Bát Chánh Đạo](/tra-cuu/bat-chanh-dao/)** thì đạt quả, như ép mè, vắt vú bò, khuấy lạc, dùi cây khô. Nghe xong, Tôn giả Phù-di hoan hỷ tín thọ.

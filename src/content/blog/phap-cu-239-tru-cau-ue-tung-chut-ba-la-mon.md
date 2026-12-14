@@ -10,6 +10,7 @@ source: "SuttaCentral - Dhammapada 239 (Aññatarabrāhmaṇavatthu); Chú giả
 heroImage: "/images/posts/phap-cu-239-tru-cau-ue-tung-chut-ba-la-mon-hero-v1.webp"
 heroAlt: "Pháp Cú 239 - người bà-la-môn cầm cuốc dọn cỏ trước cổng thành sáng sớm, xa xa chư tăng đắp y"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một người bà-la-môn đứng nhìn chư tăng đắp y ngoài cổng thành. Thấy chéo y ướt sương, ông rẫy cỏ; thấy dính bụi, ông rải cát; thấy nắng, ông dựng lều; thấy mưa, ông xây nhà. Khi cúng dường ngôi nhà, ông kể lại từng bước cho [Đức Phật](/tra-cuu/duc-phat/). Pháp Cú 239: **người trí gột cấu uế nơi mình theo tuần tự, từng chút một, từng sát-na, như người thợ luyện bạc thổi sạch tạp chất.**

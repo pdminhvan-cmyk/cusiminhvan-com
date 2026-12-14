@@ -10,6 +10,7 @@ heroImage: "/images/posts/sa1249-hero-v2.webp"
 heroAlt: "Người chăn bò ngồi bên đàn bò lúc chiều, một con bê núp bên bò mẹ — Kinh Chăn Bò, SA1249 (Tạp A-hàm)"
 source: "SuttaCentral — SA 1249 (雜阿含, 牧牛者), Hán tạng Taishō T2 no.99 (T 0342c–0343b), Cầu-na Bạt-đà-la dịch; bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Xá-vệ](/tra-cuu/savatthi/), vườn [Cấp Cô Độc](/tra-cuu/anathapindika/) rừng [Kỳ-đà](/tra-cuu/ky-vien/), [Đức Phật](/tra-cuu/duc-phat/) mượn nghề chăn bò làm ẩn dụ. Người chăn bò thiếu **mười một pháp** thì không nuôi lớn nổi đàn bò, cũng không giữ cho đàn an ổn; cũng vậy, vị Tỳ-kheo thiếu mười một pháp thì không tự mình an ổn, cũng chẳng an ổn được cho người. Kinh kể đủ mười một pháp rồi giải nghĩa từng pháp: biết [sắc](/tra-cuu/tu-dai/), biết tướng ([nghiệp](/tra-cuu/nghiep/)), trừ trùng (ba [suy tầm](/tra-cuu/suy-tam/) bất thiện), băng vết thương ([hộ trì sáu căn](/tra-cuu/sau-xuc-xu/)), un khói (giảng Pháp). Tiếp đó là biết đường ([Tám Chánh đạo](/tra-cuu/bat-chanh-dao/)), biết chỗ nghỉ (hân hoan nơi Pháp), biết chỗ qua sông (thưa hỏi Tam tạng), biết chỗ chăn thả ([Bốn Niệm xứ](/tra-cuu/tu-niem-xu/)), không vắt sữa đến khô kiệt, và tôn kính bậc Thượng tọa đa văn. Rồi Phật nói lại **vế đủ** — đủ mười một pháp thì đàn bò hưng thịnh, vị Tỳ-kheo tự an và an người. Nghe xong, các Tỳ-kheo hoan hỷ phụng hành.

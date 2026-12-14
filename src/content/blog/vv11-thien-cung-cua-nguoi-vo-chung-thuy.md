@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 11 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv11/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv11/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv11"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Vợ Chung Thủy* (<span class="pali">Paṭhamapatibbatāvimānavatthu</span>). Nàng tiên kể: "Tôi, khi là con người ở cõi nhân loại, đã là người vợ chung thủy, không tơ tưởng người khác. Giống như người mẹ đang bảo vệ đứa con trai, mặc dầu giận dữ tôi cũng đã không nói lời thô lỗ."

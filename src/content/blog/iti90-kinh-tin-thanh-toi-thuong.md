@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 90 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti90"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Tín Thành Tối Thượng* (<span class="pali">Aggappasādasutta</span>). Kinh mở đầu: "Này các Tỷ-kheo, có ba tín thành tối thượng này", là lòng tin nơi Phật, nơi pháp ly tham, và nơi Tăng chúng.

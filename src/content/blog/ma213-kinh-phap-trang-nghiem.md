@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma213-hero-v1.webp"
 heroAlt: "Vua Ba-tư-nặc tóc bạc, không mũ không kiếm, cúi đầu sát chân Đức Phật trong ngôi nhà gỗ — Kinh Pháp Trang Nghiêm, MA213"
 source: "SuttaCentral — MA 213 法莊嚴經 (Taishō T26, tr. 795b19–797c05) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">法莊嚴經</span> <span class="hanviet-inline">(Pháp Trang Nghiêm kinh)</span> là bài **Trung A-hàm 213**, tương đương [MN89 — Kinh Pháp Trang Nghiêm](/blog/mn89-kinh-phap-trang-nghiem/). Đang ở thị trấn "Thành" cùng tướng Trường Tác, vua [Ba-tư-nặc](/tra-cuu/pasenadi/) nước Câu-tát-la thấy những gốc cây vắng lặng, nhớ đến [Đức Phật](/tra-cuu/duc-phat/) và đi ba cu-lô-xá đến Di-lũ-ly, đô ấp của họ Thích. Vua cởi **năm nghi trượng** trao cho Trường Tác, gõ cửa ngôi nhà hướng Đông, lễ chân Phật và tự xưng tên. Được hỏi vì sao hạ mình như vậy, vua kể **mười một điều** (bài này đếm theo câu điệp, kinh không đánh số): mười điều vua tận mắt thấy nơi chư tỳ-kheo, nơi những người trí đến vấn nạn và nơi hai viên thần tá của mình, mỗi điều khiến vua suy ra "Pháp Như Lai giảng dạy toàn thiện, chúng đệ tử khéo thú hướng"; điều cuối là vua làm Quốc vương, Phật làm Pháp vương, cùng dòng Sát-lị, cùng người Câu-tát-la, cùng tám mươi tuổi. Vua về rồi, Thế Tôn bảo [A-nan](/tra-cuu/ananda/) tập họp chư Tăng ở rừng Di-lũ-ly, dạy thọ trì kinh "Pháp Trang Nghiêm" vì kinh ấy dẫn đến trí tuệ, giác ngộ, Niết-bàn.

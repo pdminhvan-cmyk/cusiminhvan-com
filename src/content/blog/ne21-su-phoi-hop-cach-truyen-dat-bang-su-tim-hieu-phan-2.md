@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne21). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne21"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Sự Phối Hợp Cách Truyền Đạt Bằng Sự Tìm Hiểu (phần 2)* (<span class="pali">Vicaya&shy;hāra&shy;sampāta</span>). Phần 2 của chương tìm hiểu nói về người chỉ bảo: đấng Đạo Sư thành tựu mười lực. Mỗi lực được minh họa bằng các danh sách "sự kiện được biết đến / không được biết đến", kệ "Tất cả chúng sanh đều sẽ chết", bốn loại nghiệp đen trắng, các trường hợp Devadatta và Aṅgulimāla, và cách Ngài dạy người có quyền nhạy bén hay yếu kém.

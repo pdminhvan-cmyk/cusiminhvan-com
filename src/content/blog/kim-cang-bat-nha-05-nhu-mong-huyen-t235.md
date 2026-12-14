@@ -10,6 +10,7 @@ heroImage: "/images/posts/dai-thua-kim-cang-05-hero-v3.webp"
 heroAlt: "Kinh Kim Cang Bát-nhã bài 5 — chữ Hán 如夢幻, nhãn Đại Thừa"
 source: "CBETA, T08, no. 235 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bài cuối trong loạt bài về Kinh Kim Cang đi qua phần 20–32. Kinh nói Như Lai thuyết pháp mà "không có pháp nào để nói"; đưa ra bài kệ **"nhược dĩ sắc kiến ngã"** — ai tìm Như Lai qua hình sắc, âm thanh là đi đường tà; rồi lập tức chặn hướng hiểu sai ngược lại: người phát tâm Bồ-đề **không nói các pháp là đoạn diệt**. Như Lai "không từ đâu đến, không đi về đâu". Kinh khép lại bằng bài kệ quen thuộc nhất: **tất cả pháp hữu vi như mộng, huyễn, bọt, bóng, như sương, như điện** — hãy quán như vậy.

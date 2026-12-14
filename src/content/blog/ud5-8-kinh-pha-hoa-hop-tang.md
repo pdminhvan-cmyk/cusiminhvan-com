@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 5.8 có kinh tương đương không?", a: "Theo SuttaCentral: Luật tạng Cūḷavagga, phần Phá Tăng (Saṅghabhedakkhandhaka); bài kệ có trong bản Hán T212, T213 và Udānavarga 28." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Phá Hòa Hợp Tăng* (<span class="pali">Saṅghabhedasutta</span>). Tôn giả Ānanda bạch: "Hôm nay, bạch Thế Tôn, Devadatta sẽ phá hòa hợp Tăng". Lời cảm hứng: "Dễ làm là việc lành, Ðối với kẻ làm lành".

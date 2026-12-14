@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap63 đến tha-ap72, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap63 đến tha-ap72 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap63 đến tha-ap72"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Sakacintaniya (Tha-ap 63-72)* (<span class="pali">Sakacintaniyavagga</span>). Phẩm thứ bảy của phần Trưởng Lão (Sakacintaniyavagga), gồm 10 ký sự ngắn (Tha-ap 63-72): bảo tháp bằng cát, hoa tung lên không trung, con ngỗng đỏ, bốn câu kệ ngợi ca, con voi dâng củ sen, người thợ săn dâng thịt, nhân điểu dâng vải, con khỉ dâng xoài, người làm tràng hoa Sumana và chiếc rương hoa.

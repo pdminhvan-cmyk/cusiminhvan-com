@@ -16,6 +16,7 @@ faq:
   - { q: "MA41 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA41 tương đương đầy đủ với AN8.23 (Paṭhamahatthakasutta). Không có kinh Trung Bộ tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 9, kinh số 41 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.23 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">手長者經</span> <span class="hanviet-inline">(thủ trưởng (trường, trướng) giả kinh)</span> (*Kinh Thủ Trưởng Giả*, bài thứ hai) là kinh cuối phẩm Vị Tằng Hữu Pháp. [Đức Phật](/tra-cuu/duc-phat/) nói với các [Tỳ-kheo](/tra-cuu/ty-kheo/) rằng Thủ Trưởng giả có tám pháp chưa từng có: [thiểu dục](/tra-cuu/thieu-duc-tri-tuc/), [tín](/tra-cuu/tin-saddha/), tàm, quý, [tinh tấn](/tra-cuu/tinh-tan/), niệm, định, [tuệ](/tra-cuu/tue-panna/), rồi giải thích từng pháp. Kinh tương đương AN8.23; **không có kinh Trung Bộ tương đương**.

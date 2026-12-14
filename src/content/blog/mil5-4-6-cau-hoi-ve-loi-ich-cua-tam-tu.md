@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.4.6, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.4.6/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Lợi Ích của Tâm Từ* (<span class="pali">Mettā&shy;bhāvanā&shy;nisaṁsa&shy;pañha</span>). Câu hỏi đối chọi: tâm từ có mười một lợi ích, dao gươm thuốc độc không hại được, sao bé Sāma an trú tâm từ lại trúng tên độc? Nāgasena đáp: công năng thuộc về sự tu tâm từ, không thuộc về người; khi nâng vò nước, Sāma xao lãng tâm từ, như người cởi áo giáp.

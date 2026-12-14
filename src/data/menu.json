@@ -31,6 +31,14 @@
             {
               "href": "/blog/subcategory/tap-a-ham/",
               "label": "Tạp A-hàm"
+            },
+            {
+              "href": "/truong-a-ham/",
+              "label": "Trường A-hàm"
+            },
+            {
+              "href": "/tang-nhat-a-ham/",
+              "label": "Tăng Nhất A-hàm"
             }
           ]
         },

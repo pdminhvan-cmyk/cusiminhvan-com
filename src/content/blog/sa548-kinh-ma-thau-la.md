@@ -10,6 +10,7 @@ heroImage: "/images/posts/sa548-hero-v1.webp"
 heroAlt: "Vua Ma-thâu-la xuống kiệu đến hỏi đạo Tôn giả Ma-ha Ca-chiên-diên trong rừng gần Xá-vệ — Kinh Ma-thâu-la, SA548 (Tạp A-hàm)"
 source: "SuttaCentral — SA 548 (雜阿含, 摩偷羅), Hán tạng Taishō T2 no.99 (T 0142a19–0143a01), Cầu-na Bạt-đà-la dịch; bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Xá-vệ](/tra-cuu/savatthi/), khi [Tôn giả Ma-ha Ca-chiên-diên](/tra-cuu/mahakaccana/) đang trú trong một khu rừng rậm, vua nước Ma-thâu-la — người Hán gọi là "Tây Phương vương tử" — tìm đến nêu lời các Bà-la-môn: chỉ [Bà-la-môn](/tra-cuu/bon-giai-cap/) là nhất, là bạch chủng, là thanh tịnh, là con [Phạm thiên](/tra-cuu/pham-thien/) sanh ra từ miệng. Tôn giả đáp lời ấy chỉ là **ngôn thuyết của thế gian**; cái chân thật là **[nghiệp](/tra-cuu/nghiep/)**. Rồi ngài dẫn vua đi qua **bốn luận chứng** để tự nhà vua thấy bốn chủng tánh vốn đồng đẳng: vua thuộc giai cấp nào cũng sai khiến được cả bốn hạng người; kẻ trộm giai cấp nào cũng thành "giặc", chịu phạt như nhau; làm **mười nghiệp ác** thì giai cấp nào cũng đọa, làm **mười nghiệp lành** thì giai cấp nào cũng sanh cõi lành. Nghe xong, vua tùy hỷ, làm lễ rồi lui.

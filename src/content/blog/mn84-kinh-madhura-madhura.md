@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn84-hero-v1.webp"
 heroAlt: "Vua Avantiputta xuống xe đến đảnh lễ Tôn giả Mahākaccāna trong rừng Gunda gần Madhurā — Kinh Madhurà, MN84"
 source: "SuttaCentral — MN 84 (Madhurasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Sau khi [Đức Phật](/tra-cuu/duc-phat/) đã [nhập Niết-bàn](/tra-cuu/niet-ban/), [Tôn giả Mahākaccāna](/tra-cuu/mahakaccana/) trú ở Madhurā, trong rừng Gunda. Vua xứ Madhurā tên Avantiputta tìm đến, nêu lời các Bà-la-môn rằng "chỉ có Bà-la-môn là chủng tánh tối thượng, là con chính tông của Phạm thiên", rồi hỏi Tôn giả nghĩ sao. Tôn giả đáp lời ấy chỉ là **một âm thanh ở đời**, và dùng **năm [pháp môn](/tra-cuu/phap-mon-pariyaya/)** để nhà vua tự thấy bốn giai cấp là đồng đẳng. Ai giàu cũng được người của cả bốn giai cấp hầu hạ; làm ác thì cả bốn đều đọa, làm thiện thì cả bốn đều sanh thiên; kẻ trộm cướp giai cấp nào cũng mất danh xưng cũ mà thành "tên ăn trộm"; người xuất gia giai cấp nào cũng được đảnh lễ cúng dường như một [Sa-môn](/tra-cuu/sa-mon/). Nghe xong, nhà vua xin quy y, nhưng Tôn giả hướng vua về chính Đức Phật. Dù Phật đã diệt độ, vua vẫn xin quy y [Tam Bảo](/tra-cuu/tam-bao/) trọn đời.

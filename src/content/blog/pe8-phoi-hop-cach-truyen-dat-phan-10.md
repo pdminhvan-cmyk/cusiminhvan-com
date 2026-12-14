@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Phối Hợp Cách Truyền Đạt (phần 10)* (<span class="pali">Hāra&shy;sampāta</span>). Phần 10 là mục 7-11 của bản Việt: giải kinh bốn hạng người bóng tối và ánh sáng. Bóng tối là vô minh; người đang ở bóng tối gặp bạn tốt, nghe pháp, có tuệ văn thì tiến đến ánh sáng; người đang ở ánh sáng mà thân cận bạn ác, xao lãng thì tiến đến bóng tối. Sau đó sách đi qua đủ mười sáu cách truyền đạt.

@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn127-hero-v1.webp"
 heroAlt: "Tôn giả A-na-luật ngồi giảng cho thợ mộc Pañcakaṅga sau bữa ngọ trai — Kinh A-na-luật, MN127"
 source: "SuttaCentral — MN 127 (Anuruddha Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), thợ mộc [Pañcakaṅga](/tra-cuu/pancakanga/) thỉnh [Tôn giả A-na-luật](/tra-cuu/anuruddha/) đến thọ trai rồi thưa một thắc mắc: có vị Trưởng lão dạy tu "vô lượng tâm giải thoát", vị khác dạy "đại hành tâm giải thoát" — hai pháp ấy khác nghĩa hay chỉ khác tên? Gia chủ đoán là đồng nghĩa; Tôn giả A-na-luật đính chính rằng chúng **vừa khác nghĩa vừa khác văn**: vô lượng tâm là [bốn phạm trú](/tra-cuu/tu-vo-luong-tam/) (từ, bi, hỷ, xả) rải khắp không giới hạn, còn đại hành tâm là [thiền](/tra-cuu/thien-jhana/) biến xứ mở rộng theo **bảy cấp** không gian. Từ đó Ngài giảng **bốn hạng Quang thiên** và vì sao chư Thiên cùng một cõi lại khác nhau về hào quang: bề rộng của định quyết định hào quang **hữu hạn hay vô lượng**, còn độ trong sạch của định (lắng ba pháp chướng ngại) quyết định hào quang **tạp nhiễm hay thanh tịnh**. Cuối kinh, Tôn giả xác nhận Ngài nói từ chỗ **tự mình chung sống với chư Thiên**, không phải nghe lại.

@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma67-hero-v1.webp"
 heroAlt: "Vua Đại Thiên nâng sợi tóc bạc trên tay trong rừng xoài Di-tát-la — Kinh Đại Thiên Nại Lâm, Trung A-hàm 67"
 source: "SuttaCentral — MA 67 大天[木奈]林經 (Taishō T26, tr. 511c–515b) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trên đường đến [Di-tát-la](/tra-cuu/mithila/), [Đức Phật](/tra-cuu/duc-phat/) mỉm cười rồi kể cho [Tôn giả A-nan](/tra-cuu/ananda/) nghe một chuyện tiền thân. Vua [Đại Thiên](/tra-cuu/maghadeva/) là một **Chuyển luân vương** thành tựu **bảy báu** (bánh xe, voi, ngựa, ngọc, nữ, cư sĩ, tướng quân) và **bốn như ý túc**. Khi thấy sợi tóc bạc đầu tiên — [thiên sứ](/tra-cuu/thien-su/) báo hiệu tuổi già — vua trao ngôi cho Thái tử rồi xuất gia. Nếp ấy truyền nối **tám vạn bốn ngàn** đời vua, vị cuối cùng là [Ni-di](/tra-cuu/nimi/), được [Thiên đế Thích](/tra-cuu/sakka/) rước lên [cõi trời Ba mươi ba](/tra-cuu/tavatimsa/) bằng cỗ xe nghìn voi, nhưng vua xin đi giữa hai con đường thiện–ác rồi về lại nhân gian. Cuối kinh, Phật tiết lộ chính Ngài từng là vua Đại Thiên. Nhưng nếp tu thuở ấy "chưa rốt ráo"; nay Ngài mới trao "pháp kế thừa" thật sự đưa đến giải thoát — [Thánh đạo tám chi](/tra-cuu/bat-chanh-dao/).

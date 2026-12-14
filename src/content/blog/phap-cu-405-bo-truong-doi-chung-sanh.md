@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 405 (Aññatarabhikkhuvatthu); Chú giải Ph
 heroImage: "/images/posts/phap-cu-405-bo-truong-doi-chung-sanh-hero-v1.webp"
 heroAlt: "Pháp Cú 405 - một Tỳ-kheo đi qua rừng trên đường về gặp Đức Phật"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một Tỳ-kheo vừa chứng A-la-hán bị người chồng ghen đánh oan mà không giận. [Đức Phật](/tra-cuu/duc-phat/) dạy: **bỏ trượng, đối chúng sanh, yếu kém hay kiên cường, không giết, không bảo giết - Ta gọi Bà-la-môn.**

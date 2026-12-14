@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja191 đến ja200). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02a.htm; Pāḷi Mahāsaṅgīti ja191 đến ja200 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Quan Tế Tự Ruhaka, Ja 191-200* (<span class="pali">Ruhakavagga</span>). Phẩm thứ năm của Nhóm Hai Kệ Ngôn, mỗi chuyện hai bài kệ. Phẩm mở bằng vị quan tế tự Ruhaka không chịu hàn gắn với vợ cũ, rồi qua người may và kẻ bất hạnh, lời than không có chư thiên che chở, con ngựa bay cứu thương buôn khỏi nữ quỷ, dấu hiệu của kẻ thù, và kết bằng lời chọn giới hạnh.

@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja447 đến ja450). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-10.htm; Pāḷi Mahāsaṅgīti ja447 đến ja450 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Mười Kệ Ngôn (phần 3), Ja 447-450* (<span class="pali">Dasakanipāta</span>). Phần ba Nhóm Mười Kệ Ngôn, 43 bài kệ. Vì sao người trẻ trong nhà Dhammapāla không chết trẻ; gà trống tránh diều hâu và kẻ bạn giả; chàng trai đòi mặt trăng mặt trời làm bánh xe; và bài học bố thí cho người bỏn xẻn Biḷārakosiya.

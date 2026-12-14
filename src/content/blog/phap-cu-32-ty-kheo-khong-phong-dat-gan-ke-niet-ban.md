@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 32 (Nigamavāsitissattheravatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-32-ty-kheo-khong-phong-dat-gan-ke-niet-ban-hero-v1.webp"
 heroAlt: "Pháp Cú 32 — vị tỳ-kheo một mình ôm bát khất thực trong làng nhỏ, biểu tượng cho hạnh thiểu dục tri túc"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trưởng lão Tissa ở phố chợ chỉ khất thực trong làng thân quyến, nhận vừa đủ nuôi mạng, chẳng màng tới [Xá-vệ](/tra-cuu/savatthi/) gần bên nơi cúng dường dư dật. Khi các tỳ-kheo nghi ngờ Ngài quyến luyến họ hàng, [Đức Phật](/tra-cuu/duc-phat/) gạn hỏi rồi khen: sống thiểu dục chính là nếp của bậc Thánh. Ngài kể lại tiền thân con vẹt chúa an vui trên cây sung khô, rồi nói kệ Pháp Cú 32: **tỳ-kheo ưa không phóng dật, thấy sợ trong phóng dật, thì không thể thối đọa — đã gần kề [Niết-bàn](/tra-cuu/niet-ban/).**

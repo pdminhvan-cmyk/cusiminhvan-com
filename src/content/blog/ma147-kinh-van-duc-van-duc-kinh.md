@@ -16,6 +16,7 @@ faq:
   - { q: "MA147 có kinh tương đương bên Pāḷi không?", a: "Theo /api/parallels của SuttaCentral, MA147 không có kinh tương đương nào được ghi, kể cả Trung Bộ (MN) hay Trường Bộ (DN)." }
 source: "CBETA T26 (Trung A-hàm), quyển 36, kinh số 147 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">聞德經</span> <span class="hanviet-inline">(văn đức kinh)</span> (*Kinh Văn Đức*). Bà-la-môn Sanh Văn hỏi học rộng, tụng tập để làm gì. Phật đáp là để tự điều phục, tự tịch tịnh, rồi kể từng công đức: không sầu khi việc hỏng, không cuồng khi xa người thương, nhẫn được khổ, cho đến chứng các quả và lậu tận.

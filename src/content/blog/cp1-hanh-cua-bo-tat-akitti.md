@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 1 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Akitti* (<span class="pali">Akitti&shy;cariya</span>). Bài mở đầu Hạnh Tạng. Đức Phật kể lúc là đạo sĩ Akitti trong rừng vắng, Sakka hóa thành Bà-la-môn đến xin ăn; Bồ-tát ba lần đổ cả tô lá cây vào bát vị ấy rồi nhịn đói, lòng vẫn hoan hỷ, chỉ mong quả vị Toàn Tri.

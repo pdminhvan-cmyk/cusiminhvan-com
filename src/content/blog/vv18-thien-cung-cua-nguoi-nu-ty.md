@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 18 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv18/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv18/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv18"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Nữ Tỳ* (<span class="pali">Dāsivimānavatthu</span>). Nàng tiên kể: "Tôi, khi là con người ở cõi nhân loại, đã là người nữ tỳ, kẻ hầu hạ những người khác trong gia đình." Nàng giữ năm điều học và nay "Tôi là ái hậu của Thiên Vương Sakka có sự nắm giữ quyền uy."

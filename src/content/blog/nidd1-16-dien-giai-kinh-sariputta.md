@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd16). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd16"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Kinh Sāriputta* (<span class="pali">Sāriputta&shy;sutta&shy;niddesa</span>). Bài diễn giải thứ mười sáu, bài cuối của Đại Diễn Giải, đi qua các câu kệ của Kinh Sāriputta (Snp 4.16). Tôn giả Sāriputta hỏi về đời sống của vị tỳ khưu sống nơi vắng vẻ; đức Phật trả lời bằng những lời dạy cụ thể: nhẫn chịu đói lạnh, biết đủ vật thực, giữ mắt nhìn xuống, chuyên tâm tham thiền.

@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 1.1 (phần 3) dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps1.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps1.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps1.1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Trí (phần 3: trí 56-73)* (<span class="pali">Ñāṇa&shy;kathā</span>). Phần cuối của Giảng Về Trí giải trí 56 đến 73: tám trí về tứ đế, bốn trí phân tích thuần túy, và sáu trí riêng của đức Như Lai. Đoạn đại bi kê hàng chục cách đức Phật nhìn thế gian; đoạn Toàn Giác khép lại bằng một bài kệ nói Như Lai là vị có Toàn Nhãn.

@@ -16,6 +16,7 @@ faq:
   - { q: "MA50 thuộc phẩm nào?", a: "MA50 là kinh thứ chín của phẩm Tập tương ưng (習相應品), quyển 10 Trung A-hàm." }
 source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 50 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN5.21 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">恭敬經</span> <span class="hanviet-inline">(cung kính kinh)</span> (*Kinh Cung Kính*) thứ hai. [Đức Phật](/tra-cuu/duc-phat/) dạy: cung kính các vị đồng phạm hạnh thì đủ oai nghi, học pháp, rồi [hộ trì các căn](/tra-cuu/ho-tri-cac-can/), hộ giới, cho đến [giải thoát](/tra-cuu/giai-thoat/) và [Niết-bàn](/tra-cuu/niet-ban/). **Không có kinh Trung Bộ tương đương.**

@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 82 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 82." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv82/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv82"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Nhiều Màu Sắc* (<span class="pali">Anekavaṇṇa&shy;vimāna&shy;vatthu</span>). Thiên tử kể: "Sự bố thí của tôi là không có, tôi không có gì để bố thí. Tuy nhiên, tại nơi ấy tôi đã khuyến khích những người khác"

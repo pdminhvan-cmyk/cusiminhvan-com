@@ -16,6 +16,7 @@ faq:
   - { q: "MA68 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral, MA68 tương đương DN17 (Trường Bộ, Mahāsudassana), cùng DA2 và một số bản Hán, Phạn khác. Không có kinh Trung Bộ (MN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 14, kinh số 68 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">大善見王經</span> <span class="hanviet-inline">(đại thiện kiến (hiện) vương (vượng) kinh)</span> (*Kinh Đại Thiện Kiến Vương*). Phật nằm ở [Câu-thi](/tra-cuu/kusinara/) chờ nhập [Niết-bàn](/tra-cuu/niet-ban/). [A-nan](/tra-cuu/ananda/) chê thành nhỏ. Phật kể thành ấy xưa là kinh đô của vua Đại Thiện Kiến, và vua ấy là chính Ngài. **Tương đương DN17** theo SuttaCentral.

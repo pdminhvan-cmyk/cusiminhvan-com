@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 17 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp17/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp17/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp17"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Đạo sĩ Mātaṅga* (<span class="pali">Mātaṅga&shy;cariya</span>). Đạo sĩ Mātaṅga sống ở thượng nguồn sông Gaṅgā, một Bà-la-môn sống ở hạ nguồn. Thấy chỗ ở của Ngài, vị kia mắng nhiếc và nguyền cho đầu Ngài vỡ tan. Mātaṅga có thể đốt vị ấy thành tro chỉ bằng ánh nhìn, nhưng giữ giới; khi lời nguyền quay lại, Ngài còn giúp vị ấy thoát nạn.

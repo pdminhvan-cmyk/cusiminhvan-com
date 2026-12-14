@@ -15,6 +15,7 @@ faq:
   - { q: "Snp 2.11 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Snp 2.11 không có kinh tương đương được ghi nhận. Trên site có các kinh khác Phật dạy Tôn giả Rāhula: MN 61, MN 62, MN 147 và MA 14." }
 source: "Tam Tạng Pali - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp2.11"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Rāhula* (<span class="pali">Rāhulasutta</span>) là những lời kệ mà "đức Thế Tôn thường xuyên giáo huấn" Tôn giả Rāhula. Kinh mở bằng câu hỏi: "Con có coi thường bậc sáng suốt do việc cộng trú thường xuyên hay không?" rồi dạy một lộ trình tu: "Con hãy thân cận những người bạn tốt lành", thu thúc, quán bất tịnh, và "nhổ bỏ sự tiềm ẩn của ngã mạn."

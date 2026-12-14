@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 37 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv37/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv37/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv37"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Visālakkhī* (<span class="pali">Visālakkhivimānavatthu</span>). Câu hỏi: "Này cô nàng có cặp mắt to, thật sự nàng là ai mà dẫn đầu đám phụ nữ đi dạo xung quanh ở khu vườn Cittalatā đáng yêu?" Lời đáp: "Tôi là nữ cư sĩ tên Sunandā ở thành Rājagaha đáng yêu".

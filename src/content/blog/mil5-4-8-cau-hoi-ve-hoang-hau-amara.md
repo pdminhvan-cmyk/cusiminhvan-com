@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.4.8, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.4.8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Hoàng Hậu Amarā* (<span class="pali">Amarā&shy;devī&shy;pañha</span>). Câu hỏi đối chọi: lời kệ nói mọi nữ nhân có dịp đều có thể làm điều xấu, nhưng Amarā, vợ Mahosadha, được mời một ngàn đồng vẫn từ chối. Nāgasena đáp: ba điều kiện của câu kệ không hội đủ; nàng không thấy lúc thuận tiện vì tàm quý, không thấy chỗ kín vì chính mình biết, không thấy ai sánh với chồng.

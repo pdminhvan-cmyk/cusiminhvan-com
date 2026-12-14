@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 24 (Kumbhaghosakaseṭṭhivatthu); Chú gi
 heroImage: "/images/posts/phap-cu-24-no-luc-chanh-niem-danh-tieng-tang-truong-hero-v1.webp"
 heroAlt: "Pháp Cú 24 — chàng trai nghèo dậy sớm tinh mơ gọi người làm việc nơi phố chợ Vương Xá, biểu tượng cho nỗ lực và sống chân chánh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kumbhaghosaka là con một vị chưởng khố ở [Vương Xá](/tra-cuu/vuong-xa/), trốn dịch mười hai năm rồi trở về với một kho vàng khổng lồ chôn dưới nền nhà. Anh không dám tiêu vì sợ bị nghi là trộm, nên đi làm thuê, mỗi sáng dậy sớm đánh thức người làng. Vua [Bình-sa (Bimbisāra)](/tra-cuu/bimbisara/) nghe giọng anh mà đoán ra người có phước, cho dò xét, rồi phong anh làm chưởng khố. Khi vua ca ngợi hạnh sống bằng sức mình của anh, [Đức Phật](/tra-cuu/duc-phat/) nói kệ Pháp Cú 24: **người nỗ lực, chánh niệm, trong sạch, tự chế và sống theo pháp — tiếng lành của người ấy mỗi ngày một lớn.**

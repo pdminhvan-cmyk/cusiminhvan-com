@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 15 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv15/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv15/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv15"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Mattā* (<span class="pali">Mattāpetivatthu</span>). Nữ ngạ quỷ nói: "Tôi là Mattā, cô là Tissā, trước đây tôi đã là người vợ chung chồng với cô." Mỗi hình phạt (bụi đất, mụn ghẻ, lõa lồ, mùi phân) ứng với một việc ác vì ganh tỵ. Tissā cúng dường tám vị tỳ khưu và hồi hướng cho Mattā.

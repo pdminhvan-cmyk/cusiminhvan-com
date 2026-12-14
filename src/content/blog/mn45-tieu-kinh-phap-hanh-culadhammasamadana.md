@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn45-hero-v3.webp"
 heroAlt: "Bốn loại pháp hành và quả báo hiện tại – tương lai — Tiểu Kinh Pháp Hành, MN45"
 source: "SuttaCentral — MN 45 (Cūḷadhammasamādāna Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Jetavana](/tra-cuu/ky-vien/) ở [Sāvatthī](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) dạy **bốn loại pháp hành** (<span class="deva" lang="pi-Deva">धम्मसमादान</span> *dhammasamādāna* — cách thọ trì, nắm giữ một lối sống), phân theo hai trục: cảm nhận **lạc hay khổ ngay hiện tại**, và **quả báo lạc hay khổ trong tương lai**. (1) Hiện tại lạc, tương lai khổ: hạng chủ trương "không có lỗi trong các dục", buông mình theo dục — Phật ví như vị thần cây mừng dây leo non mềm, để rồi nó bóp nghẹt cả cây sāla. (2) Hiện tại khổ, tương lai khổ: lối [khổ hạnh](/tra-cuu/kho-hanh/) ép xác lõa thể. (3) Hiện tại khổ, tương lai lạc: người bản tính nặng tham – sân – si, gắng sống phạm hạnh trong nước mắt. (4) Hiện tại lạc, tương lai lạc: người bản tính nhẹ tham – sân – si, an trú [bốn tầng Thiền](/tra-cuu/thien-jhana/). Chỉ lối thứ tư vừa an vui hiện tại vừa dẫn đến cõi lành — bài kinh dạy đừng đo một lối sống bằng cảm giác trước mắt, mà bằng quả báo về sau.

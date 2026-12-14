@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 112 (Sabbadāsattheravatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-112-mot-ngay-tinh-tan-hon-tram-nam-luoi-bieng-hero-v1.webp"
 heroAlt: "Pháp Cú 112 — vị tỳ-kheo ngồi kiết già bên bờ ao, buông dao, bừng sáng trí tuệ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một tỳ-kheo con nhà gia giáo tu mãi không tiến, chán nản đến mức đi tìm cái chết — nhử rắn cắn không được, rồi kề lưỡi dao cạo vào cổ định tự vẫn. Đúng khoảnh khắc ấy, thầy quay lại quán xét giới hạnh của mình từ ngày thọ giới đến nay, thấy nó trong sạch không một tỳ vết, tâm bừng hỷ lạc, phát tuệ minh sát và **đắc A-la-hán ngay trước khi lưỡi dao kịp cứa**. Nhân đó, tại [Kỳ Viên](/tra-cuu/ky-vien/), [Đức Phật](/tra-cuu/duc-phat/) dạy câu kệ Pháp Cú 112: **sống trăm năm mà lười nhác, không bằng sống một ngày tinh tấn tận sức.**

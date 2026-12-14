@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 1.71-1.80 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag1.71 đến thag1.80/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag1.71-1.80/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Phẩm thứ tám của Nhóm Một gồm Vacchapāla, Ātuma, Māṇava, Suyāma, Susārada, Piyañjaha, Hatthārohaputta, Meṇḍasira, Rakkhita và Ugga. Có người xuất gia vì thấy già bệnh chết, người chế ngự tâm như người nài điều voi, và những lời tuyên bố đã dứt tham sân si.

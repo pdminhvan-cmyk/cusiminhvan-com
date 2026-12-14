@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne20). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne20"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Sự Phối Hợp Cách Truyền Đạt Bằng Sự Chỉ Bảo* (<span class="pali">Desanā&shy;hāra&shy;sampāta</span>). Sau mười sáu chương phân tích, Cẩm Nang bắt đầu phần phối hợp (sampāta): lấy một câu kệ Phật Tự Thuyết và áp từng cách truyền đạt vào đó. Chương đầu dùng sự chỉ bảo: tâm không phòng hộ là xao lãng, bị tà kiến hành hạ là bốn điên đảo, dã dượi buồn ngủ trói tâm và thân, và kệ được quy về bốn Chân Lý.

@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 302 (Vajjiputtakabhikkhuvatthu); Chú giải 
 heroImage: "/images/posts/phap-cu-302-xuat-gia-kho-tai-gia-kho-hero-v1.webp"
 heroAlt: "Pháp Cú 302 - vị tỳ-kheo đi kinh hành một mình dưới trăng tròn trong rừng, xa xa thành Tỳ-xá-ly rực đèn hội"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị tỳ-kheo gốc hoàng tộc buồn tủi giữa rừng trong đêm hội Tỳ-xá-ly. [Đức Phật](/tra-cuu/duc-phat/) chỉ ra: **xuất gia khó, tại gia khó, sống chung người không hợp là khổ, trôi lăn luân hồi là khổ; vậy chớ làm kẻ lữ hành luân hồi, chớ chạy theo khổ đau.**

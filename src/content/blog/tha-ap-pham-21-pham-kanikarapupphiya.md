@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap203 đến tha-ap212, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap203 đến tha-ap212 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap203 đến tha-ap212"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Kaṇikārapupphiya (Tha-ap 203-212)* (<span class="pali">Kaṇikārapupphiyavagga</span>). Phẩm thứ hai mươi mốt của phần Trưởng Lão (Kaṇikārapupphiyavagga), gồm 10 ký sự (Tha-ap 203-212): hoa kaṇikāra, hoa minela, hoa kiṅkiṇi, đưa đức Phật qua sông, hoa nigguṇḍi, bình nước, hoa cắt bằng mũi tên, hoa ở dấu chân đức Phật, chân đế bình bát và chiếc lọng.

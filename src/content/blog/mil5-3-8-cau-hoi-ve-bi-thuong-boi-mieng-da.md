@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.3.8, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.3.8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Bị Thương bởi Miểng Đá ở Bàn Chân* (<span class="pali">Pāda&shy;sakalikā&shy;hata&shy;pañha</span>). Câu hỏi đối chọi: đại địa vô tri còn nâng chỗ lõm, hạ chỗ lồi khi Phật đi, sao miểng đá lại làm chân Phật bị thương? Nāgasena đáp: miểng đá rơi do mưu của Devadatta, vuột qua khi hai khối đá hứng tảng đá lớn, như nước vuột qua kẽ tay.

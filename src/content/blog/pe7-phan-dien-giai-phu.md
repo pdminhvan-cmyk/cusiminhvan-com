@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe7). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Phần Diễn Giải Phụ* (<span class="pali">Pakiṇṇaka&shy;niddesa</span>). Phần Diễn Giải Phụ giảng bốn thiền: hai loại thiền (của ngoại đạo và của bậc Thánh), cách chế ngự năm pháp che lấp bằng ba thiện căn, định nghĩa tầm và tứ qua ví dụ người nhìn từ xa và con chim, các yếu tố của từng thiền, bảy hạng người theo căn tánh và bốn thiền ứng với bốn định, bốn lối thực hành.

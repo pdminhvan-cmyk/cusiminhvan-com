@@ -15,6 +15,7 @@ faq:
   - { q: "Người cha được khuyên làm gì?", a: "Quy y Phật, Pháp, Tăng và giữ năm điều học: không sát sanh, không trộm cắp, không uống chất say, không nói dối, chỉ vui với vợ mình." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv83/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv83"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Maṭṭakuṇḍalī* (<span class="pali">Maṭṭhakuṇḍalī&shy;vimāna&shy;vatthu</span>). Thiên tử nói với người cha: "Chính tôi đây, với ý vui mừng, với tâm tịnh tín, đã thực hiện việc chắp tay đến đức Như Lai."

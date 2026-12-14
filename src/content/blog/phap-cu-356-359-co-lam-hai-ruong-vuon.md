@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 356-359 (Aṅkuravatthu); Chú giải Pháp C
 heroImage: "/images/posts/phap-cu-356-359-co-lam-hai-ruong-vuon-hero-v1.webp"
 heroAlt: "Pháp Cú 356-359 - cánh ruộng lúa lẫn cỏ dại, một vị tỳ-kheo ôm bát đứng bên bờ ruộng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Aṅkura bố thí rất nhiều mà phước không bằng Indaka chỉ cúng một muỗng thức ăn cho Tôn giả [A-na-luật](/tra-cuu/anuruddha/). [Đức Phật](/tra-cuu/duc-phat/) dạy: **cỏ làm hại ruộng, tham sân si dục làm hại người; bố thí người đã lìa chúng thì được quả lớn.**

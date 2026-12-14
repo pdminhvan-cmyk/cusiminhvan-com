@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 62 (Ānandaseṭṭhivatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-62-con-ta-tai-san-ta-ke-ngu-lo-au-hero-v1.webp"
 heroAlt: "Pháp Cú 62 — một ông phú hộ ôm giữ kho vàng trong đêm, bên ngoài là đứa bé ăn mày lạc bước về cửa cũ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Chưởng khố Tôn giả A-nan ở [Xá-vệ](/tra-cuu/savatthi/) giàu tới tám trăm triệu nhưng keo kiệt khét tiếng, nửa tháng một lần lại dặn con "có của chớ cho ai, phải kiếm thêm nữa". Chết đi, ông tái sinh làm đứa bé ăn mày dị dạng trong xóm nghèo sát thành, rồi một ngày lần về đúng ngôi nhà cũ của chính mình. [Đức Phật](/tra-cuu/duc-phat/) dùng chuyện ấy nói kệ Pháp Cú 62: **"Con tôi, tài sản tôi" — người ngu cứ thế mà khổ; tự ta còn chẳng phải của ta, lấy đâu ra con, lấy đâu ra của.**

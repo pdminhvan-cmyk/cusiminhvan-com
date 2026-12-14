@@ -16,6 +16,7 @@ faq:
   - { q: "MA142 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA142 tương đương AN7.22 (Tăng Chi Bộ) và EA40.2 (Tăng Nhất A-hàm). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 35, kinh số 142 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">雨勢經</span> <span class="hanviet-inline">(vũ thế kinh)</span> (*Kinh Vũ Thế*). Vua A-xà-thế muốn diệt nước Bạt-kỳ và sai đại thần Vũ Thế đến hỏi Phật. Phật nói bảy pháp bất thối của người Bạt-kỳ, rồi họp chúng Tỳ-kheo dạy nhiều nhóm bảy pháp bất thối và sáu pháp ủy lạo.

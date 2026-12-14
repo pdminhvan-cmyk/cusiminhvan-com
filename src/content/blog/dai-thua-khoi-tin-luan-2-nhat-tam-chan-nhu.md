@@ -15,6 +15,7 @@ faq:
   - { q: "Như thật không và như thật bất không khác nhau thế nào?", a: "Như thật không là chân như không tương ưng với pháp nhiễm, lìa mọi tướng sai biệt do vọng tâm. Như thật bất không là chân như có tự thể, đủ vô lượng tánh công đức vô lậu. Hai nghĩa này dựa vào ngôn thuyết để phân biệt." }
 source: "CBETA, T32, no. 1666 (Bồ-tát Mã Minh tạo, Ngài Chân Đế dịch) · Việt: Chân Hiền Tâm dịch và giải (thientruclam.info)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">依一心法，有二種門</span> <span class="hanviet-inline">(y nhất tâm pháp, hữu nhị chủng môn)</span> Phần Giải thích mở đầu bằng khung nổi tiếng nhất của Khởi tín luận: một tâm, hai môn. Bài này đi vào môn thứ nhất, tâm chân như: lìa ngôn thuyết, chỉ là nhất tâm; người tu tùy thuận bằng cách thấy nói mà không có người nói, và thể nhập bằng ly niệm.

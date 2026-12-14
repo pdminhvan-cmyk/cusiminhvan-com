@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.3.6, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.3.6/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Quả Báu Lớn của Món Thí Thực* (<span class="pali">Piṇḍa&shy;pāta&shy;mahap&shy;phala&shy;pañha</span>). Câu hỏi đối chọi: Phật bệnh nặng sau khi dùng bữa của Cunda, nhưng lại nói bữa ăn ấy có quả báu lớn ngang bữa ăn trước khi thành đạo. Nāgasena đáp: món ăn không có lỗi; bệnh tăng vì thân đã suy, như lửa gặp thêm củi; quả báu lớn do chín tầng thiền thứ lớp.

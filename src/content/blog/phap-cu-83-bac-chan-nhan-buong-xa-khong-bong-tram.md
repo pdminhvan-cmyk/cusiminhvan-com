@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 83 (Pañcasatabhikkhuvatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-83-bac-chan-nhan-buong-xa-khong-bong-tram-hero-v1.webp"
 heroAlt: "Pháp Cú 83 — chư tỳ-kheo ôm bát an nhiên khất thực giữa mùa đói kém ở Verañja"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một mùa an cư ở Verañja gặp đói kém, năm trăm vị tỳ-kheo theo [Đức Phật](/tra-cuu/duc-phat/) ăn từng nhúm cơm khô mà không một lời than. Khi về [Kỳ Viên](/tra-cuu/ky-vien/) ở [Xá-vệ](/tra-cuu/savatthi/) được cúng dường đầy đủ, họ vẫn thản nhiên như cũ — trong khi đám người ăn tàn thực bên cạnh lại hò hét, giỡn phá. Nhân đó Đức Phật nói Pháp Cú 83: **bậc chân nhân buông xả tất cả, không ba hoa đòi dục lạc; chạm an vui hay khổ đau, bậc trí không tỏ ra bổng trầm.**

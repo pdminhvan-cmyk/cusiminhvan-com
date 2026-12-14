@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn97-hero-v1.webp"
 heroAlt: "Tôn giả Sāriputta ngồi bên giường bệnh của Bà-la-môn Dhanañjāni, giảng con đường cộng trú với Phạm thiên — Kinh Dhanañjāni, MN97"
 source: "SuttaCentral — MN 97 (Dhanañjāni Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả [Sāriputta](/tra-cuu/sariputta/) nghe tin Bà-la-môn [Dhanañjāni](/tra-cuu/dhananjani/) ở [Vương Xá](/tra-cuu/rajagaha/) sống phóng dật — ỷ thế vua bóc lột dân, ỷ thế dân bóc lột vua — nên tìm đến tận nơi. Dhanañjāni chống chế: còn **mười** bổn phận phải lo (cha mẹ, vợ con, tôi tớ, bạn bè, bà con, tân khách, tổ tiên, chư Thiên, vua chúa, và tấm thân này) nên không thể không phóng dật. Tôn giả Sāriputta vặn hai vòng: **vòng một**, kẻ làm phi pháp *vì* bất cứ ai cũng bị ngục tốt kéo xuống địa ngục, không một người nào gánh thay được; **vòng hai**, vẫn có những nghề đúng pháp để chu toàn cả mười bổn phận ấy mà không phải tạo ác. Ít lâu sau Dhanañjāni mắc trọng bệnh, cho người mời Tôn giả Sāriputta đến; biết ông vốn ái luyến Phạm thiên, Tôn giả Sāriputta lần theo **mười một** cõi (từ địa ngục lên tới Phạm thiên giới) rồi dạy [bốn tâm vô lượng](/tra-cuu/tu-vo-luong-tam/) — từ, bi, hỷ, xả — làm con đường cộng trú với Phạm thiên. Dhanañjāni mệnh chung, sanh lên Phạm thiên giới. Nhưng [Đức Phật](/tra-cuu/duc-phat/) nêu rõ: Tôn giả Sāriputta đã an trú ông vào **Phạm thiên giới thấp kém** rồi bỏ đi *khi còn việc cao hơn cần làm* — một câu hỏi để ngỏ: dừng lại ở cõi trời, hay đưa người ta đi xa hơn tới giải thoát?

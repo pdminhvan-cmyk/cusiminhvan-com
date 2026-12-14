@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn34-hero-v3.webp"
 heroAlt: "Người chăn bò có trí lùa đàn bò vượt sông Hằng nơi có bến lội — Tiểu Kinh Người Chăn Bò, MN34"
 source: "SuttaCentral — MN 34 (Cūḷagopālaka Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bên bờ sông Hằng ở xứ Vajjī, [Đức Phật](/tra-cuu/duc-phat/) kể chuyện hai người chăn bò xứ Magadha. Người **vô trí** không dò bờ, lùa đàn bò qua chỗ không có bến lội — cả đàn xô nhau chết giữa dòng; cũng vậy, ai nghe theo vị thầy không khéo biết đời này, đời sau, cõi [Ma vương](/tra-cuu/ma-vuong/) và cõi tử thần thì gặp bất hạnh lâu dài. Người **có trí** dò kỹ hai bờ, lùa bò qua chỗ có bến theo thứ tự từ con khỏe đến con yếu — cả đàn, đến cả con bê mới sinh, đều sang bờ an toàn. Từ hình ảnh ấy, Đức Phật xếp **năm hạng** cắt ngang dòng Ma vương sang bờ [Niết-bàn](/tra-cuu/niet-ban/): [A-la-hán](/tra-cuu/a-la-han/), [Bất lai](/tra-cuu/bat-lai/), [Nhất lai](/tra-cuu/nhat-lai/), [Dự lưu](/tra-cuu/du-luu/), và người tùy pháp hành – tùy tín hành. Kinh kết bằng lời Phật tự nhận mình là người chăn bò khéo biết cả hai bờ, cùng một bài kệ về cửa bất tử đã rộng mở.

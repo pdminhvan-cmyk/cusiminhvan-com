@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 16.4 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag16.4/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag16.4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Raṭṭhapāla mở đầu bằng thân người được trang điểm chỉ đủ làm kẻ ngu mê muội, ví mình như con nai ăn mồi mà không mắc lưới. Ngài tả kẻ giàu không biết đủ, ông vua muốn cả bờ bên kia đại dương, người chết không mang theo được gì, rồi tâu với vua vì sao Ngài xuất gia.

@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 17.3 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag17.3/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag17.3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Ānanda khuyên chọn bạn có đức tin, quán thân được trang điểm là bóng dáng vẽ màu, quý việc học mà không khinh người ít học. Ngài kể hai mươi lăm năm hầu đức Phật như chiếc bóng, khi bậc Đạo Sư viên tịch Ngài còn là bậc Hữu Học, thấy mọi phương hướng tối lại, rồi về sau gánh nặng đã đặt xuống.

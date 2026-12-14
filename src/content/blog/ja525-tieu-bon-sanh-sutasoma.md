@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja525). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-40b.htm; Pāḷi Mahāsaṅgīti ja525 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tiểu Bổn Sanh Sutasoma, Ja 525* (<span class="pali">Cullasutasomajātaka</span>). Chuyện cuối của Nhóm Bốn Mươi Kệ Ngôn, 51 bài kệ. Vua Sutasoma báo cho triều đình biết đã có sợi tóc bạc trên đầu và mình sẽ xuất gia. Mẹ, cha, hoàng hậu Candā đang mang thai, con nhỏ, nhũ mẫu, quan và em trai lần lượt níu kéo; vua đáp mạng sống như chút nước trên tấm màng lọc. Cuối chuyện, dân chúng nhìn những lâu đài, vườn cây vua từng lui tới.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phân Tích Cách Truyền Đạt Bằng Tướng Trạng* (<span class="pali">Lakkhaṇa&shy;hāra&shy;vibhaṅga</span>). Cách truyền đạt thứ năm (lakkhaṇahāra) dựa trên tướng trạng chung: nói một pháp là nói cả nhóm có cùng tướng trạng. Cẩm Nang lấy ví dụ mắt và sáu xứ, sắc uẩn và năm uẩn, niệm thân và bốn niệm xứ, rồi chuỗi ba mươi bảy pháp giác ngộ cùng đi đến đầy đủ vì cùng tướng trạng dẫn dắt ra khỏi.

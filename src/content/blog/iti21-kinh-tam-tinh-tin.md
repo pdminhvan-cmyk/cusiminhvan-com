@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 21 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti21"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Tâm Tịnh Tín* (<span class="pali">Pasannacittasutta</span>). Kinh mở Phẩm III, là mặt ngược lại của Iti 20: "Này các Tỷ-kheo, vì tâm người ấy thiện ý."

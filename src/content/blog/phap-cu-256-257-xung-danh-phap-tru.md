@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 256-257 (Vinicchayamahāmattavatthu); Chú gi
 heroImage: "/images/posts/phap-cu-256-257-xung-danh-phap-tru-hero-v1.webp"
 heroAlt: "Pháp Cú 256-257 - các tỳ-kheo trú mưa dưới mái hiên công đường nhìn các quan xử án"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Các Tỳ-kheo trú mưa trong công đường, tận mắt thấy quan xử án nhận hối lộ. [Đức Phật](/tra-cuu/duc-phat/) dạy: **xử sự chuyên chế không phải pháp trụ; bậc trí phân biệt cả chánh và tà, công bằng dẫn dắt người, mới xứng danh pháp trụ.**

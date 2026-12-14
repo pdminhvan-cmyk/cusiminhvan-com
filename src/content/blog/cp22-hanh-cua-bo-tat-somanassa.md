@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 22 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp22/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp22/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp22"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Somanassa* (<span class="pali">Somanassa&shy;cariya</span>). Hoàng tử Somanassa nhận ra vị đạo sĩ tóc bện được vua cha tin dùng chỉ là kẻ giả trá. Bị vu cáo, Ngài bị vua ra lệnh chém đầu. Ngài xin được trình vua, giải bày cho vua hiểu, được trao lại vương quốc, rồi xuất gia sống không nhà.

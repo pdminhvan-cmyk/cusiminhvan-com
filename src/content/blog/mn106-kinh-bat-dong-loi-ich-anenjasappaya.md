@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn106-hero-v1.webp"
 heroAlt: "Đức Phật giảng cho Tôn giả Ānanda bên gốc cây ở thị trấn Kammāsadhamma — Kinh Bất Động Lợi Ích, MN106"
 source: "SuttaCentral — MN 106 (Āneñjasappāya Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại thị trấn [Kammāsadhamma](/tra-cuu/kammasadhamma/) của dân chúng [Kuru](/tra-cuu/kuru/), Đức Phật dạy các Tỷ-kheo rằng các dục là vô thường, giả dối, là lãnh vực của [Ma vương](/tra-cuu/ma-vuong/). Ngài nêu **bảy hành đạo thuận lợi**: ba lối đưa đến [Bất động](/tra-cuu/bat-dong/), ba lối đưa đến [Vô sở hữu xứ](/tra-cuu/vo-so-huu-xu/), và một lối đưa đến [Phi tưởng phi phi tưởng xứ](/tra-cuu/phi-tuong-phi-phi-tuong-xu/). Tôn giả [Ānanda](/tra-cuu/ananda/) hỏi: người tu được tâm xả ấy có chứng [Niết-bàn](/tra-cuu/niet-ban/) không? Phật đáp: ai còn hoan hỷ, chấp trước tâm xả thì thức còn nương tựa, còn thủ trước nên **không** giải thoát; ai không chấp trước mới chứng cứu cánh. Cuối kinh, Ngài chỉ rằng ngay cả mọi tưởng ấy vẫn thuộc [tự thân](/tra-cuu/tu-than/), còn bất tử chính là tâm giải thoát do không chấp thủ, rồi dặn hãy tu [Thiền](/tra-cuu/thien-jhana/), chớ phóng dật kẻo về sau hối hận.

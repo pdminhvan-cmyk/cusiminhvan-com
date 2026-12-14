@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma25/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 5. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 5, kinh số 25 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN5.162 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">水喻經</span> <span class="hanviet-inline">(thủy dụ kinh)</span> (*Kinh Thủy Dụ*) là kinh cuối quyển 5. [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) dạy chúng [Tỳ-kheo](/tra-cuu/ty-kheo/) năm cách trừ [sân](/tra-cuu/san/) khi gặp năm hạng người, xếp theo mức trong sạch của [thân, khẩu, ý](/tra-cuu/tam-nghiep/). Mỗi hạng đi kèm một ví dụ: tấm vải trong đống rác, hồ sâu phủ rêu, nước trong dấu chân trâu, người bệnh giữa đường, hồ nước trong. Kinh tương đương AN5.162; **không có kinh Trung Bộ tương đương**.

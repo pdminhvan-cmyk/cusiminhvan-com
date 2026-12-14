@@ -10,6 +10,7 @@ heroImage: "/images/posts/dai-thua-thang-man-04-hero-v1.webp"
 heroAlt: "Kinh Thắng Man phần 4/5 - chữ Hán 一乘, ngọn tháp giữa núi, nhãn Đại Thừa"
 source: "CBETA, T12, no. 353 (Cầu-na-bạt-đà-la dịch) · Bản Việt HT. Thích Đức Niệm"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">一乘</span> <span class="hanviet-inline">(nhất thừa)</span> Mọi con đường tu đều dẫn về một đích: giác ngộ trọn vẹn. Thắng Man gọi đó là Nhất thừa, và nói rằng Nhất thừa chính là pháp thân. Từ đó bà giải thích quy y: nương Pháp và Tăng là quan trọng, nhưng chỗ nương rốt ráo là chính sự giác ngộ mà Như Lai đã thể hiện. Phần cuối nói về thánh đế: chân lý mà Như Lai tự mình giác ngộ rồi mở bày cho đời.

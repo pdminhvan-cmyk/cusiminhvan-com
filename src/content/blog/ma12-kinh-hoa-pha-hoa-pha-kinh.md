@@ -16,6 +16,7 @@ faq:
   - { q: "Sáu thiện trú xứ là gì?", a: "Khi mắt thấy sắc, tai nghe tiếng, cho đến ý biết pháp, vị Tỳ-kheo đã giải thoát không mừng không lo, an trú xả, chánh niệm, chánh trí. Mỗi căn là một chỗ an trú lành, tổng cộng sáu." }
 source: "CBETA T26 (Trung A-hàm), quyển 3, kinh số 12 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN4.195 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">惒破經</span> <span class="hanviet-inline">(hòa-phá kinh)</span> (*Kinh Hòa-phá*) là kinh thứ hai của phẩm Nghiệp tương ứng. Tôn giả [Đại Mục-kiền-liên](/tra-cuu/moggallana/) hỏi Hòa-phá, đệ tử họ Thích của phái Ni-kiền: Tỳ-kheo giữ gìn thân, miệng, ý thì có còn sinh lậu bất thiện kéo đến đời sau không? Hòa-phá nói có, vì [nghiệp](/tra-cuu/nghiep/) đời trước. [Đức Phật](/tra-cuu/duc-phat/) đến giảng đường, hỏi lại từng bước, rồi đưa ra ví dụ cây và bóng cây. Hòa-phá đổi ý và [quy y](/tra-cuu/tam-quy-y/) ba lần. Kinh tương đương AN4.195; **không có kinh Trung Bộ tương đương**.

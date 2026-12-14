@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 7 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv7/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Ăn Bảy Đứa Con Trai* (<span class="pali">Sattaputtakhādapetivatthu</span>). Nữ ngạ quỷ kể: "Được có thêm sức mạnh của những người con trai, con đây đã khinh thường chồng", rồi làm sẩy thai người vợ khác và thề dối; nay "con không đạt được sự nguôi ngoai".

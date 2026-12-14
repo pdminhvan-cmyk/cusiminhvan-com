@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 3.5 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 3.5 tương đương với Thi-ap 14 (Theri Apadana). Bài này chưa có trên site." }
 source: "SuttaCentral - Therigatha 3.5 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Thánh ni Ubbirī khóc con gái giữa rừng. Lời khuyên nhắc rằng tất cả tám mươi bốn ngàn cô gái thiêu ở nơi ấy "đều có tên Jīvā", và vị ấy kể: "Ngài đã xua đi nỗi sầu muộn về người con gái cho tôi".

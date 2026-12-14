@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 127 (Tayojanavatthu); Chú giải Pháp Cú
 heroImage: "/images/posts/phap-cu-127-khong-noi-nao-tron-thoat-qua-ac-nghiep-hero-v1.webp"
 heroAlt: "Pháp Cú 127 — ba nhóm tỳ-kheo trên đường về Kỳ Viên chứng kiến ba cảnh nghiệp báo giữa trời, giữa biển và trong động núi"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ba nhóm tỳ-kheo trên đường về [Kỳ Viên](/tra-cuu/ky-vien/) mỗi nhóm thấy một cảnh lạ: con quạ đang bay bỗng cháy rụi rơi xuống, một thiếu phụ bị cột bình cát quăng xuống biển, bảy vị bị tảng đá chắn kín cửa động suốt bảy ngày. [Đức Phật](/tra-cuu/duc-phat/) lần lượt chỉ ra tiền [nghiệp](/tra-cuu/nghiep/) của mỗi cảnh, rồi dạy kệ Pháp Cú 127: **không trên trời, không giữa biển, không trong hang núi — không một chỗ nào trên đời trốn được quả của ác nghiệp đã làm.**

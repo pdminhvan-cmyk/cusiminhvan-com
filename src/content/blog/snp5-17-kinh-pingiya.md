@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 5.17 có kinh tương đương không?", a: "Theo /api/parallels: chỉ có các đoạn giải thích trong Cūḷaniddesa, không có kinh tương đương trọn bài." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp5.17"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Piṅgiya* (<span class="pali">Piṅgiyasutta</span>). Câu hỏi cuối cùng trong mười sáu câu hỏi. "Tôi đã già, yếu sức, không còn vẻ đẹp, cặp mắt không còn trong sáng".

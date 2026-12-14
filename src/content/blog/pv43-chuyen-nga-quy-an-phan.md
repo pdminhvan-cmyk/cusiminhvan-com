@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 43 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv43/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv43/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv43"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Ăn Phân* (<span class="pali">Gūthakhādakapetavatthu</span>). Ngạ quỷ đi lên từ hố phân kể: vị tỳ khưu thường trú ở trú xá nhà mình "đã có sự ganh tỵ, có sự bỏn xẻn về gia đình (thí chủ)", và "Sau khi lắng nghe lời nói của vị ấy, con đã mắng nhiếc các vị tỳ khưu." Vị tỳ khưu kia nay ở dưới chân ông: "vật mà con thải ra, kẻ ấy sống nhờ vật ấy."

@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 6.8 có kinh tương đương không?", a: "Theo SuttaCentral: Nettipakaraṇa 37 và các bài tương tự trong bản Hán T212, T213, Udānavarga 27." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud6.8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Kỹ Nữ* (<span class="pali">Gaṇikāsutta</span>). Hai nhóm người đánh nhau vì một kỹ nữ; Đức Phật nói về hai cực đoan: "Cả hai cực đoan này, Làm mộ phần tăng trưởng".

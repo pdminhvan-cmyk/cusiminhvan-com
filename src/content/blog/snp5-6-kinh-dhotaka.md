@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 5.6 có kinh tương đương không?", a: "Theo /api/parallels: chỉ có các đoạn nhắc đến trong Cūḷaniddesa, Mahāniddesa, Kathāvatthu và Nettippakaraṇa." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp5.6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Dhotaka* (<span class="pali">Dhotakasutta</span>). Tám bài kệ. Tôn giả Dhotaka xin được giải thoát khỏi nghi ngờ; Đức Thế Tôn đáp: "Ta sẽ không đi đến để giải thoát cho bất cứ người nào có nỗi nghi ngờ ở thế gian. Nhưng trong khi biết rõ Giáo Pháp tối thượng, như thế ngươi có thể vượt qua dòng lũ này."

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd14). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd14"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Kinh Một Cách Nhanh Chóng* (<span class="pali">Tuvaṭaka&shy;sutta&shy;niddesa</span>). Bài diễn giải thứ mười bốn đi qua các câu kệ của Kinh Một Cách Nhanh Chóng (Snp 4.14). Kinh mở đầu bằng câu hỏi về sự viễn ly và vị thế an tịnh, rồi đức Phật trả lời bằng một loạt lời dạy thực hành: an tịnh từ nội tâm, phòng hộ mắt tai lưỡi, không than vãn khi gặp khổ, không cất giữ vật dụng.

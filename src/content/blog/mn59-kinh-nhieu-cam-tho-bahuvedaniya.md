@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn59-hero-v3.webp"
 heroAlt: "Kinh Nhiều Cảm Thọ (Bahuvedanīya) — MN59, Trung Bộ Kinh"
 source: "SuttaCentral — MN 59 (Bahuvedanīyasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Thợ mộc [Pañcakaṅga](/tra-cuu/pancakanga/) hỏi [Tôn giả Udāyī](/tra-cuu/udayi/) rằng Thế Tôn thuyết bao nhiêu [thọ](/tra-cuu/tho-vedana/); một bên quả quyết **ba** (lạc, khổ, bất khổ bất lạc), một bên chỉ nhận **hai**, tranh biện ba lần không ngã ngũ. [Tôn giả Ānanda](/tra-cuu/ananda/) bạch lại, Thế Tôn đáp **cả hai đều đúng**, vì có thể nói về thọ theo **bảy** cách: 2, 3, 5, 6, 18, 36, 108. Từ đó Ngài mở một thang **chín bậc lạc** mỗi bậc vi diệu hơn — bốn thiền, bốn vô sắc, rồi [Diệt thọ tưởng định](/tra-cuu/diet-tho-tuong-dinh/). Nghịch lý là bậc cao nhất lại không còn cảm thọ nào, bởi "lạc" rộng hơn "lạc thọ". Bài kinh vừa dạy cách đo hạnh phúc, vừa dạy thái độ không cãi nhau quanh chữ nghĩa khi điều ấy đã "khéo nói".

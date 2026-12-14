@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap513 đến tha-ap522, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap513 đến tha-ap522 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap513 đến tha-ap522"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Phaladāyaka (Tha-ap 513-522)* (<span class="pali">Phaladāyakavagga</span>). Phẩm thứ năm mươi hai của phần Trưởng Lão (Phaladāyakavagga), gồm 10 ký sự (Tha-ap 513-522): trái kurañjiya, táo rừng, trái kosumbha, hoa ketaka, hoa nāga, hoa ajjuna, hoa kuṭaja, tịnh tín ở âm thanh đức Phật, túi trái cây và đóa sen.

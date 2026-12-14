@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 4 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv4/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Chiếc Ghế thứ tư* (<span class="pali">Catutthapīṭhavimānavatthu</span>). Câu hỏi: "Chiếc ghế của nàng làm bằng ngọc bích, cao sang, di chuyển với tốc độ của tâm theo như ước muốn." Lời đáp như Vv 3: "Được tịnh tín, tôi đã tự tay dâng chiếc ghế đến vị ấy."

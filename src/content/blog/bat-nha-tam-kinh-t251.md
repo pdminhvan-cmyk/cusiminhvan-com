@@ -10,6 +10,7 @@ heroImage: "/images/posts/dai-thua-tam-kinh-hero-v3.webp"
 heroAlt: "Bát-nhã Tâm Kinh — chữ Hán 般若波羅蜜多心經, nhãn Đại Thừa"
 source: "CBETA, T08, no. 251 (Ngài Huyền Trang dịch) · Bản Việt HT. Thích Trí Thủ · Phạn văn bản ngắn: DSBC / GRETIL (ed. P.L. Vaidya 1961)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">般若波羅蜜多心經</span> <span class="hanviet-inline">(Bát-nhã Ba-la-mật-đa Tâm Kinh)</span> là bản kinh rất ngắn — bản Huyền Trang dịch chỉ khoảng 260 chữ Hán — nhưng được tụng hằng ngày trong hầu hết chùa Việt. Kinh kể rằng [Bồ-tát](/tra-cuu/bo-tat/) Quán Tự Tại ([Quán Thế Âm](/tra-cuu/quan-the-am/)) khi thực hành sâu [Bát-nhã](/tra-cuu/bat-nha/) thì thấy rõ [năm uẩn](/tra-cuu/ngu-uan/) đều không, rồi giảng cho [Xá-lợi Tử](/tra-cuu/sariputta/) rằng sắc không khác không, không không khác sắc; trong cái thấy ấy không còn chỗ để bám, nên tâm không vướng ngại, không sợ hãi và đi tới [Niết-bàn](/tra-cuu/niet-ban/). Kinh khép lại bằng câu chú "yết-đế yết-đế".

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.4.5, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.4.5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Tự Kết Liễu Bản Thân* (<span class="pali">Atta&shy;nipātana&shy;pañha</span>). Câu hỏi đối chọi: Phật cấm tỳ khưu tự kết liễu, nhưng lại thuyết Pháp để dứt sanh già bệnh chết. Nāgasena đáp: Phật khước từ vì người có giới là phương thuốc cho chúng sanh, sống lâu thì lợi ích nhiều; Phật khuyến khích là khuyến khích chứng Niết Bàn, nơi khổ không còn xoay chuyển.

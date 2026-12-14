@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma83-hero-v1.webp"
 heroAlt: "Tôn giả Mục-kiền-liên ngồi thiền gục đầu trong đêm, Đức Phật phóng quang hiện đến bên cạnh — Kinh Trưởng Lão Thượng Tôn Thụy Miên, MA83"
 source: "SuttaCentral — MA 83 (長老上尊睡眠經), Hán tạng Taishō T26 no. 26 (tr. 559b–560b) + bản Việt HT. Thích Tuệ Sỹ (Kinh Trung A-hàm)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả [Mục-kiền-liên](/tra-cuu/moggallana/) vừa xuất gia, ngồi tĩnh tọa ở làng Thiện tri thức nước Ma-kiệt-đà thì mắc chứng buồn ngủ. [Đức Thế Tôn](/tra-cuu/duc-phat/) ở xa biết được, nhập định rồi trong khoảnh khắc hiện ngay trước mặt Ngài mà đánh thức. Phật dạy **mười cách** trừ buồn ngủ theo thứ tự tăng dần — từ đổi đề mục, ôn tụng và giảng lại pháp, tư duy, day hai lỗ tai, dội nước lạnh, ngắm sao, kinh hành, ngồi kiết già, cho đến nằm nghỉ trong chánh niệm. Rồi Ngài dạy tiếp: đừng tụ hội tạp, chớ ham lợi dưỡng khi khất thực, chớ tranh luận khi thuyết pháp — vì tất cả đều làm tâm trạo cử mà **rời xa [định](/tra-cuu/chanh-dinh/)**. Cuối kinh, Tôn giả Mục-kiền-liên hỏi thế nào là Tỳ-kheo đạt cứu cánh phạm hạnh; Phật đáp: quán mọi cảm [thọ](/tra-cuu/tho-vedana/) là vô thường cho đến không còn chấp thủ, chứng [Niết-bàn](/tra-cuu/niet-ban/).

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.3.10, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.3.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Hình Thể và Vị Trí Niết Bàn (Phần 1)* (<span class="pali">Nibbāna&shy;rūpa&shy;saṇṭhāna&shy;pañha</span>). Vua hỏi có thể chỉ ra hình thể của Niết Bàn không. Nāgasena: không, Niết Bàn không có vật đối chiếu. Vua không chấp nhận; Nāgasena dẫn đại dương không đong được nước và chư Thiên vô sắc không chỉ ra được hình thể. Rồi Ngài nói về đức tính: sen không bị nước làm lấm, nước mát và giải khát, thuốc giải độc là nơi nương tựa, chấm dứt bệnh và đem lại bất tử.

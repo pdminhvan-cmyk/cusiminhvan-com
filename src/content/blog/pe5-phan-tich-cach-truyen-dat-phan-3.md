@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Phân Tích Cách Truyền Đạt (phần 3)* (<span class="pali">Hāra&shy;vibhaṅga</span>). Phần 3 đi qua cách truyền đạt thứ tám đến thứ mười hai: phân tích, đảo ngược, từ đồng nghĩa, mô tả và liệt kê. Ví dụ nổi bật: ba tên gọi của tuệ nơi Ngài Sāriputta, các dục được gọi là bãi lầy và bụi bặm, hình ảnh tia sét nóng và tia sét lạnh, và việc đưa mọi lời dạy về sáu nhóm pháp.

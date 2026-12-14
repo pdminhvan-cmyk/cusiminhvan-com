@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn79-hero-v1.webp"
 heroAlt: "Đức Phật ngồi trên toà giữa đại chúng du sĩ ở Khổng Tước Lâm, du sĩ Sakuludāyī ngồi ghế thấp một bên — Tiểu Kinh Sakuludāyī, MN79"
 source: "SuttaCentral — MN 79 (Cūḷasakuludāyi Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trên đường khất thực ở [Rājagaha (Vương Xá)](/tra-cuu/rajagaha/), [Đức Phật](/tra-cuu/duc-phat/) ghé Khổng Tước Lâm thăm [du sĩ Sakuludāyī](/tra-cuu/sakuludayi/) đang ngồi giữa một đám đông du sĩ ồn ào. Khi được mời nêu đề tài, Sakuludāyī kể chuyện [Nigaṇṭha Nātaputta](/tra-cuu/nigantha-nataputta/) tự nhận "biết tất cả, thấy tất cả" mà bị hỏi thì né tránh, rồi xin trình bày học thuyết của thầy mình. Thế Tôn gạt chuyện quá khứ–tương lai sang bên, hứa dạy [duyên khởi](/tra-cuu/duyen-khoi/), nhưng Sakuludāyī không theo kịp. Thế là hai học thuyết của ông lần lượt được đưa ra — "sắc tối thượng" và "thế giới nhứt hướng lạc" — và cả hai đều bị Thế Tôn mổ xẻ cho đến khi ông tự nhận "trống không, hư vọng, thất bại". Cuối cùng Thế Tôn chỉ con đường thật: không dừng ở một cõi vui, mà là **giới – định (bốn [thiền](/tra-cuu/thien-jhana/)) – ba minh** chấm dứt [lậu hoặc](/tra-cuu/lau-hoac/). Sakuludāyī xin [quy y](/tra-cuu/tam-quy/) và xuất gia, nhưng chính hội chúng du sĩ của ông đã ngăn lại.

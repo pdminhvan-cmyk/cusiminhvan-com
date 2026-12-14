@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 93 (Anuruddhattheravatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-93-nguoi-lau-tan-dau-chan-nhu-chim-giua-troi-hero-v1.webp"
 heroAlt: "Pháp Cú 93 — đàn chim bay vút qua bầu trời rộng, không để lại dấu vết"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vào ngày chúng Tăng may y cho Tôn giả Anuruddha, một nữ thần cõi trời — người từng là vợ Ngài ba kiếp trước — âm thầm vận động dân làng dâng cúng thức ăn chất thành đống. Các Tỳ-kheo nghi Ngài phô trương thân thế. [Đức Phật](/tra-cuu/duc-phat/) đính chính: người đã dứt sạch lậu hoặc không bận lòng vì lợi dưỡng, và nói **Pháp Cú 93** — bậc [A-la-hán](/tra-cuu/a-la-han/) ăn uống không tham đắm, lấy Không và Vô tướng làm chỗ đi, dấu vết khó dò như chim bay giữa trời.

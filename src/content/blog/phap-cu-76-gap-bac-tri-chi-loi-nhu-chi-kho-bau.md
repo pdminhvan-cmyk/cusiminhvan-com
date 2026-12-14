@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 76 (Rādhattheravatthu); Chú giải Pháp 
 heroImage: "/images/posts/phap-cu-76-gap-bac-tri-chi-loi-nhu-chi-kho-bau-hero-v1.webp"
 heroAlt: "Pháp Cú 76 — một vị sa-môn cúi đầu nghe thầy chỉ dạy, hình ảnh người khiêm hạ đón nhận lời vạch lỗi như đón nhận chỉ dẫn tới kho báu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một Bà-la-môn nghèo ở [Xá-vệ](/tra-cuu/savatthi/) khát khao xuất gia nhưng bị chư Tăng từ chối, gầy mòn vì thất vọng. [Đức Phật](/tra-cuu/duc-phat/) nhắc Trưởng lão [Xá-lợi-phất](/tra-cuu/sariputta/) nhớ một muỗng cơm ông từng cúng, và bảo nhận ông vào Tăng đoàn. Thành Tôn giả Rādha, ông nghe thầy vạch lỗi mà không hề chống trái, chỉ ít ngày chứng [A-la-hán](/tra-cuu/a-la-han/). Nhân đó Đức Phật dạy kệ 76: **gặp bậc trí chịu chỉ lỗi cho mình, hãy thân cận như thân cận người chỉ cho mình chỗ chôn của báu — gần người như thế chỉ tốt hơn, không xấu đi.**

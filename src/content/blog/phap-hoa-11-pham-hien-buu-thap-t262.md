@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-11-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 11/28 - chữ Hán 見寶塔品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">見寶塔品</span> <span class="hanviet-inline">(Kiến Bảo Tháp phẩm; bản Việt gọi là Hiện Bửu Tháp)</span> là cảnh tượng lớn nhất của kinh: một tháp bảy báu từ đất vọt lên giữa hư không, từ trong tháp vang tiếng khen "Hay thay!". Trong tháp là Đức Phật Đa Bảo đã diệt độ từ vô lượng kiếp, vì lời nguyện mà hiện ra mỗi khi kinh Pháp Hoa được nói. Phật Thích Ca mở cửa tháp, Phật Đa Bảo chia nửa tòa, hai Đức Phật ngồi cạnh nhau; rồi Đức Phật hỏi đại chúng: ai sẽ giữ gìn kinh này sau khi Ta diệt độ?

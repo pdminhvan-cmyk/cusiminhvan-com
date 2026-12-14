@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 14 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp14/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp14/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp14"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Cullabodhi* (<span class="pali">Cūḷa&shy;bodhi&shy;cariya</span>). Cullabodhi và người vợ dòng Bà-la-môn cùng xuất gia, đến Bārāṇasī sống trong vườn vua. Vua thấy người nữ, hỏi có phải vợ của Ngài, rồi sai bắt đưa vào nội cung. Cơn giận khởi lên, nhưng Bồ-tát nhớ giới và nén lại vì quả vị giác ngộ.

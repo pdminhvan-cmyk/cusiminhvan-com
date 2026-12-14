@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe1). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Bày Tỏ Về Bốn Chân Lý Cao Thượng (phần 3)* (<span class="pali">Ariyasacca&shy;ppakāsana: sādhāraṇāni suttāni</span>). Phần cuối của Lãnh Vực Thứ Nhất dẫn các Kinh có tính chất phổ biến, nơi hai hoặc ba Chân Lý xuất hiện cùng nhau, rồi tóm tắt: Khổ có bảy loại, Tập có ba loại, và ba sự trái khuấy của tưởng, tâm, kiến làm tăng trưởng ba bất thiện căn.

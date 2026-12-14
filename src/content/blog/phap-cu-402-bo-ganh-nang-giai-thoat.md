@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 402 (Aññatarabrāhmaṇavatthu); Chú giả
 heroImage: "/images/posts/phap-cu-402-bo-ganh-nang-giai-thoat-hero-v1.webp"
 heroAlt: "Pháp Cú 402 - người Bà-la-môn níu y một vị Tỳ-kheo tại cổng thành trước mặt Đức Phật"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Người nô lệ của một Bà-la-môn xuất gia, chứng A-la-hán; khi người chủ níu y vị ấy, [Đức Phật](/tra-cuu/duc-phat/) nói gánh nặng đã rời khỏi người ấy: **ai tự trên đời này giác khổ, diệt trừ khổ, bỏ gánh nặng, giải thoát - Ta gọi Bà-la-môn.**

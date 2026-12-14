@@ -15,6 +15,7 @@ faq:
   - { q: "Bản Phạn của luận còn không?", a: "Không còn trọn bộ. GRETIL đăng các mảnh Phạn do Chr. Lindtner tập hợp, gồm tụng 1, 5, 6, 19, 30, 33, 34, 39, 46, 47, 48 và 55. Bản đầy đủ còn trong tạng Tây Tạng và bản Hán của Thí Hộ." }
 source: "CBETA, T30, no. 1575 (Bồ-tát Long Thọ tạo, Thí Hộ dịch) – bản dịch của site; mảnh Phạn GRETIL (Lindtner)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">若了知生死，此即是涅槃</span> <span class="hanviet-inline">(nhược liễu tri sinh tử, thử tức thị Niết-bàn)</span> Nửa đầu *Lục thập tụng như lý luận* đi từ lời quy kính đức Phật nói duyên sinh, qua việc lìa hai bên có và không, đến chỗ thấy sinh tử và Niết-bàn không phải hai tánh riêng, và các pháp như huyễn.

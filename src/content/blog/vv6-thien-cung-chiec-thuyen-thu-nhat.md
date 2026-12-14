@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 6 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv6/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv6/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Chiếc Thuyền thứ nhất* (<span class="pali">Paṭhamanāvāvimānavatthu</span>). Câu hỏi mở đầu: "Hỡi nàng tiên, nàng đứng, sau khi bước lên chiếc thuyền có mái bằng vàng. Nàng lội xuống hồ nước hái hoa sen bằng bàn tay." Nàng đáp: "sau khi nhìn thấy các vị tỳ khưu bị thiếu nước, bị mệt nhọc, tôi đã đứng lên và đã dâng nước để uống."

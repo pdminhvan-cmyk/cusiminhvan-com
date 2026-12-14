@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja371 đến ja375). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-05.htm; Pāḷi Mahāsaṅgīti ja371 đến ja375 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Một Nửa, Ja 371-375* (<span class="pali">Aḍḍhavagga</span>). Phẩm cuối của Nhóm Năm Kệ Ngôn. Lời khuyên với vua Kosala kết bằng ba kệ hận thù không dứt bằng hận thù (Pháp Cú 3-5, MN 128); vị ẩn sĩ khóc nai con được Sakka giải sầu; con chuột trong giếng và bài kệ cứu mạng; nàng phản bội chồng và lời chó rừng; con quạ tham ăn ở Bārāṇasī.

@@ -16,6 +16,7 @@ faq:
   - { q: "Chữ Hán và bản Việt lấy từ đâu?", a: "Chữ Hán theo CBETA T26, quyển 1, trang 422a18-422c08. Bản Việt của Tuệ Sỹ trên SuttaCentral (ma2/vi/tue_sy). Bài chỉ trích từng đoạn." }
 source: "CBETA T26 (Trung A-hàm), quyển 1, tr. 422a18-422c08 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.69 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">晝度樹經</span> <span class="hanviet-inline">(trú độ (đạc) thọ kinh)</span> (*Kinh Trú Độ Thọ*) là kinh thứ hai của Trung A-hàm, thuộc phẩm Bảy pháp. Tại [Xá-vệ](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) kể về cây Trú độ của chư thiên [cõi trời Ba Mươi Ba](/tra-cuu/tavatimsa/): lá úa, lá rụng, lá mọc lại, kết mạng lưới, nở nụ như mỏ chim, nở hoa như cái bát, rồi hoa nở tròn trịa. Mỗi lần cây đổi dạng, chư thiên lại vui mừng vì biết sắp đến chặng sau. Đức Phật ví bảy chặng ấy với đường tu của Thánh đệ tử: nghĩ đến xuất gia, [xuất gia](/tra-cuu/xuat-gia/), bốn [thiền](/tra-cuu/tu-thien/), rồi lậu tận thành [A-la-hán](/tra-cuu/a-la-han/). Khi ấy chư thiên tụ họp ở chánh điện Thiện Pháp để khen ngợi vị ấy. Kinh tương đương AN7.69 trong Tăng Chi Bộ; **không có kinh Trung Bộ tương đương**.

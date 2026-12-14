@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 1.9 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps1.9/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps1.9/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps1.9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Đạo* (<span class="pali">Magga&shy;kathā</span>). Chuyên luận hỏi: Đạo theo ý nghĩa gì? Đáp bằng tám chi Thánh đạo ở bốn sát-na Đạo, mỗi chi vừa là đạo vừa là nhân. Rồi luận gọi mỗi chi, mỗi giác chi, mỗi lực, mỗi quyền là một đường lối, và kết rằng toàn bộ các pháp trợ đạo đều là Đạo theo từng ý nghĩa.

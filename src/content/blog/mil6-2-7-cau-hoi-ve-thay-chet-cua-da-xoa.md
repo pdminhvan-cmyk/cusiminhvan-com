@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.2.7, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.2.7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Thây Chết của Dạ-xoa* (<span class="pali">Yakkha&shy;pañha</span>). Câu hỏi thứ bảy Phẩm Không Chướng Ngại: Dạ-xoa có thật và cũng chết, vậy sao không ai thấy thân xác hay ngửi mùi tử thi của chúng? Nagasena: xác Dạ-xoa vẫn được thấy, mùi vẫn tỏa ra, nhưng trong hình dạng côn trùng, kiến, mối, rắn, bọ cạp, chim, thú.

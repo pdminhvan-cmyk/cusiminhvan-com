@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn33-hero-v1.webp"
 heroAlt: "Người chăn bò lùa đàn bò qua khúc sông cạn lúc bình minh — Đại Kinh Người Chăn Bò, MN33"
 source: "SuttaCentral — MN 33 (Mahāgopālaka Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), vườn ông [Cấp Cô Độc](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) dạy chư Tỷ-kheo bằng một ẩn dụ nhà nông: người chăn bò phải thành thạo **mười một việc** thì đàn bò mới chăn giữ được và hưng thịnh; thiếu mười một việc ấy thì đàn bò lụn bại. Cũng vậy, vị Tỷ-kheo đủ **mười một pháp** thì lớn mạnh, tăng thịnh, thành mãn trong Pháp và Luật; thiếu thì không. Mười một pháp: biết sắc, khéo phân biệt các tướng, trừ trứng con bò chét, băng bó vết thương (hộ trì các căn), xông khói (giảng Pháp), biết chỗ nước lội qua (thưa hỏi bậc đa văn), biết chỗ nước uống (hân hoan nơi Pháp), biết con đường ([Thánh đạo Tám ngành](/tra-cuu/bat-chanh-dao/)), khéo chỗ ăn cỏ (Bốn Niệm xứ), không vắt sữa đến khô kiệt (nhận cúng dường vừa đủ), và tôn kính các bậc trưởng lão bằng thân, khẩu, ý nghiệp đầy [lòng từ](/tra-cuu/tu-bi/). Kinh nêu đủ mười một pháp hai lần — vế thiếu rồi vế đủ — rồi khép lại bằng lời chư Tỷ-kheo hoan hỷ tín thọ.

@@ -16,6 +16,7 @@ faq:
   - { q: "MA43 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA43 tương đương đầy đủ với AN11.2 và AN10.2 (Cetanākaraṇīyasutta). Không có kinh Trung Bộ tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 43 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN11.2, AN10.2 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">不思經</span> <span class="hanviet-inline">(bất tư (tai, tứ) kinh)</span> (*Kinh Bất Tư*) là kinh thứ hai phẩm Tập tương ưng. [Đức Phật](/tra-cuu/duc-phat/) dạy [A-nan](/tra-cuu/ananda/): người [giữ giới](/tra-cuu/tri-gioi/) không cần mong cầu không hối hận, vì pháp tự nhiên như vậy. Từng bậc tiếp theo, đến [yếm ly](/tra-cuu/yem-ly/) và [giải thoát](/tra-cuu/giai-thoat/), cũng tự đến. Kinh tương đương AN11.2 và AN10.2; **không có kinh Trung Bộ tương đương**.

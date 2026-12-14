@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 6.10 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag6.10/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag6.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Sumana kể năm bảy tuổi mới xuất gia đã dùng thần thông mang nước hồ Anotatta về cho thầy tế độ là Tôn giả Anuruddha. Đức Phật chỉ cho Tôn giả Sāriputta thấy chú sa-di định tĩnh ấy. Chứng an tịnh tối thượng, chú chỉ mong không ai biết đến mình.

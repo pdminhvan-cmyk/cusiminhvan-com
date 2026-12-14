@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 19 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv19/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv19/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv19"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Tissa* (<span class="pali">Tissa&shy;buddha&shy;vaṁsa</span>). Đức Phật Tissa xuất hiện sau Đức Phật Siddhattha. Bồ Tát khi ấy là vị Sát-đế-lỵ Sujāta, đã bỏ tài sản làm ẩn sĩ; nghe tiếng "Đức Phật" liền hoan hỷ, mang hoa cõi trời đến cúng dường và được thọ ký còn chín mươi hai kiếp.

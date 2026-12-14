@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 218 (Ekaanāgāmittheravatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-218-uoc-vong-phap-ly-ngon-vi-truong-lao-a-na-ham-hero-v1.webp"
 heroAlt: "Pháp Cú 218 - các đệ tử trẻ ngồi buồn bã trước Đức Phật sau khi vị thầy viên tịch"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị Trưởng lão đã chứng quả [Bất lai (A-na-hàm)](/tra-cuu/bat-lai/) nhưng vì ngượng nên không nói với đệ tử; thầy mất, họ khóc vì không biết thầy đã chứng gì. Pháp Cú 218: **ước vọng pháp ly ngôn, ý cảm xúc thượng quả, tâm thoát ly các dục - xứng gọi bậc Thượng Lưu.**

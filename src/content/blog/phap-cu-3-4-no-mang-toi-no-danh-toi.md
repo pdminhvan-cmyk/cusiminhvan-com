@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 3–4 (Tissattheravatthu); Chú giải Phá
 heroImage: "/images/posts/phap-cu-3-4-no-mang-toi-no-danh-toi-hero-v2.webp"
 heroAlt: "Pháp Cú 3–4 — vị tỳ-kheo ngồi ôm nỗi oán giận, biểu tượng cho tâm nhẩm đi nhẩm lại lời xúc phạm"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trưởng lão Tissa — bà con của [Đức Phật](/tra-cuu/duc-phat/) — kiêu mạn, bị một vị tăng trẻ khiển trách rồi ôm oán, khóc lóc đến mách Phật. Sau khi gạn hỏi cho Tissa thấy chính mình mới là người đáng trách, [Đức Phật](/tra-cuu/duc-phat/) nói hai câu kệ Pháp Cú 3–4 tại [Kỳ Viên](/tra-cuu/ky-vien/): **hễ cứ nhẩm "nó mắng tôi, đánh tôi" thì hận thù không bao giờ nguôi; thôi ôm cái ý ấy, hận thù tự lặng.**

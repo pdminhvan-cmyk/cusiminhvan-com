@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 17 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv17/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv17/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv17"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Kesakārī* (<span class="pali">Kesakārīvimānavatthu</span>). Sakka hỏi nàng tiên từ đâu đến. Nàng đáp: "Có thành phố của xứ Kāsī tên là Bārāṇasī, tại nơi ấy, trước đây tôi đã là Kesakārikā." Phước của nàng: "Có tâm tịnh tín đối với Đức Phật, Giáo Pháp, và Hội Chúng".

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap353 đến tha-ap362, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap353 đến tha-ap362 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap353 đến tha-ap362"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Saddasaññaka (Tha-ap 353-362)* (<span class="pali">Saddasaññakavagga</span>). Phẩm thứ ba mươi sáu của phần Trưởng Lão (Saddasaññakavagga), gồm 10 ký sự (Tha-ap 353-362): nghe giọng Phật, rơm lúa mạch, hoa kiṁsuka, hoa koraṇḍa ở dấu chân, thanh đòn, cháo xoài, hộp muối, chiếc giường, quy y và vật thực.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (thi-ap21 đến thi-ap30, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral thi-ap21 đến thi-ap30 (/vi/indacanda); Pāḷi Mahāsaṅgīti thi-ap21 đến thi-ap30"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Kuṇḍalakesī (Thi-ap 21-30)* (<span class="pali">Kuṇḍalakesīvagga</span>). Phẩm thứ ba của phần Trưởng Lão Ni (Kuṇḍalakesīvagga), gồm 10 ký sự (Thi-ap 21-30): Bhaddā Kuṇḍalakesā, Kisāgotamī, Dhammadinnā, Sakulā, Nandā, Soṇā, Bhaddā Kāpilānī, Yasodharā, và hai ký sự tập thể của mười ngàn và mười tám ngàn vị ni đứng đầu là Yasodharā.

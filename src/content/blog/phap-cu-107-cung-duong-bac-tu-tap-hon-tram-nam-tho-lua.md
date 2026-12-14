@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 107 (Sāriputtattherassa bhāgineyyavatthu)
 heroImage: "/images/posts/phap-cu-107-cung-duong-bac-tu-tap-hon-tram-nam-tho-lua-hero-v1.webp"
 heroAlt: "Pháp Cú 107 — người thanh niên thờ lửa trong rừng và bậc tu tập tự thân, phước cúng dường vượt trăm năm tế tự"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một thanh niên bà-la-môn — cháu của Tôn giả Xá-lợi-phất — mỗi tháng giết một con thú tế lửa trong rừng, tin rằng cứ thế sẽ sanh lên cõi Phạm thiên như thầy anh dạy. Tôn giả đưa anh đến gặp [Đức Phật](/tra-cuu/duc-phat/) tại Trúc Lâm; Ngài chỉ ra lối thờ lửa ấy chẳng dẫn tới đâu, rồi nói Pháp Cú 107: **trăm năm thờ lửa không bằng một khoảnh khắc cúng dường bậc đã tu tập tự thân.**

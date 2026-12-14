@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.5.3, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.5.3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Ít Bệnh của Đức Thế Tôn* (<span class="pali">Buddha&shy;appābādha&shy;pañha</span>). Câu hỏi đối chọi: Phật nói Ngài là y sĩ vô thượng, lại khen Bakkula ít bệnh bậc nhất, trong khi thân Phật nhiều lần có bệnh. Nagasena đáp: lời khen Bakkula xét theo một chi phần, như vị chuyên kinh hành hay chỉ ăn một bữa; về toàn bộ đức hạnh, Phật là tối thượng như vua giữa muôn người. Bakkula ít bệnh do ước nguyện từ thời Phật quá khứ.

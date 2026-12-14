@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn114-hero-v1.webp"
 heroAlt: "Tôn giả Sāriputta quỳ trên tọa cụ, hai tay đưa ra giảng rộng trước Đức Phật và chúng Tỷ-kheo trong tịnh xá Kỳ-đà-lâm — Kinh Nên Hành Trì, Không Nên Hành Trì, MN114"
 source: "SuttaCentral — MN 114 (Sevitabbāsevitabba Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại Kỳ-đà-lâm, thành [Sāvatthī](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) báo sẽ giảng "pháp môn về điều nên hành trì và không nên hành trì" (<span class="deva" lang="pi-Deva">सेवितब्बासेवितब्ब</span> *sevitabbāsevitabba*), rồi ba lần nói thật vắn tắt; cả ba lần, Tôn giả [Sāriputta](/tra-cuu/sariputta/) xin trình bày cách mình hiểu rộng. Lượt thứ nhất gồm **bảy đề mục**: thân hành, khẩu hành, ý hành, tâm sanh khởi, tưởng, kiến và cả một kiếp sống (<span class="deva" lang="pi-Deva">अत्तभाव</span> *attabhāva*); lượt thứ hai là **sáu cảnh** do mắt, tai, mũi, lưỡi, thân, ý nhận biết; lượt thứ ba là **tám điều** của đời sống: y, đồ ăn khất thực, chỗ ở, làng, thị trấn, đô thị, quốc độ và con người. Tất cả chỉ dùng một thước đo: điều gì khi theo mà các pháp bất thiện tăng, thiện giảm thì không nên theo; điều gì khi theo mà bất thiện giảm, thiện tăng thì nên theo. Sau mỗi lượt, Đức Phật tán thán "Lành thay" và nhắc lại trọn lời giảng của Tôn giả Sāriputta. Kinh kết: nếu mọi giai cấp — và cả thế gian cùng chư thiên — hiểu rộng được lời vắn tắt này, họ sẽ được lợi ích, an lạc lâu dài; Tôn giả Sāriputta hoan hỷ tín thọ.

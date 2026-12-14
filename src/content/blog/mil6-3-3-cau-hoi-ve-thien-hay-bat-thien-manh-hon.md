@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.3.3, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.3.3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Thiện hay Bất Thiện Mạnh Hơn* (<span class="pali">Kusalākusala&shy;balavatara&shy;pañha</span>). Vua hỏi thiện hay bất thiện mạnh hơn. Nagasena nói thiện; vua phản bác: kẻ ác bị xử ngay mỗi ngày, còn người được quả thiện ngay chỉ đếm được vài người. Nagasena: bất thiện nhỏ nên chín nhanh, thiện lớn nên chín lâu; và bất thiện bị phạt ngay chỉ vì có luật trừng phạt, không có luật ban thưởng người làm thiện.

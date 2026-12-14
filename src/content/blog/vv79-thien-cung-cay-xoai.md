@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 79 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 79." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv79/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv79"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Cây Xoài* (<span class="pali">Amba&shy;vimāna&shy;vatthu</span>). Thiên tử kể: "Cây xoài đã được tưới nước và vị Sa-môn đã được tắm; còn phước báu đã được tôi tạo ra không phải là ít."

@@ -15,6 +15,7 @@ faq:
   - { q: "Vì sao ví dụ luôn là cái bình?", a: "Cái bình và cục đất sét là ví dụ quen thuộc của các phái Ấn Độ khi bàn về nhân quả và thuộc tính. Bách luận giữ nguyên ví dụ của đối phương để chỉ ra chỗ mâu thuẫn ngay trong đó." }
 source: "CBETA, T30, no. 1569 (Đề-bà tạo, Bà-tẩu khai sĩ thích, Ngài Cưu-ma-la-thập dịch) – bản dịch của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">若以一有？若以異有？二俱有過</span> <span class="hanviet-inline">(nhược dĩ nhất hữu? nhược dĩ dị hữu? nhị câu hữu quá)</span> Hai phẩm 3 và 4 lấy một cái bình làm ví dụ: hữu, một và bình là một thì mọi thứ lẫn lộn; là khác thì mỗi thứ mất chỗ đứng. Các phẩm 5 đến 9 dùng cùng cách ấy cho căn, trần, nhân quả và pháp thường.

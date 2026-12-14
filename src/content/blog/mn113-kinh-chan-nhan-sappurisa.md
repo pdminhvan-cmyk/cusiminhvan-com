@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn113-hero-v1.webp"
 heroAlt: "Hai vị Tỷ-kheo trong rừng Kỳ-đà: một người ngẩng mặt tự mãn, một người cúi đầu khiêm hạ — Kinh Chân Nhân, MN113"
 source: "SuttaCentral — MN 113 (Sappurisa Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), tịnh xá [Anāthapiṇḍika](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) giảng cho chúng Tỷ-kheo thế nào là **pháp chân nhân** (*sappurisadhamma*) và **pháp phi chân nhân** (*asappurisadhamma*). Kẻ phi chân nhân lấy **mười tám điều ngoại duyên** (bốn hạng gia đình, danh xưng, lợi dưỡng, nghe nhiều, trì luật, thuyết pháp, chín hạnh đầu-đà) rồi **tám thiền chứng** (bốn thiền, bốn định vô sắc) mà "khen mình chê người". Bậc chân nhân thì với nhóm ngoại duyên thấy rõ "không phải vì những điều ấy mà tham–sân–si đoạn trừ"; với thiền chứng lại lấy [atammayatā](/tra-cuu/atammayata/) — *vô tham ái*, không nhận cái gì làm "của ta" — làm chỗ nương. Đỉnh kinh: chỉ bậc chân nhân vượt Phi tưởng phi phi tưởng xứ, chứng [Diệt thọ tưởng định](/tra-cuu/diet-tho-tuong-dinh/), đoạn tận [lậu hoặc](/tra-cuu/lau-hoac/), "không [nghĩ tưởng](/tra-cuu/mannana/) bất cứ điều gì".

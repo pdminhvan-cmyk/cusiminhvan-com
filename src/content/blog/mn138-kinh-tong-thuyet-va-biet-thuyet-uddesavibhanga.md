@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn138-hero-v3.webp"
 heroAlt: "Thẻ tiêu đề Kinh Tổng Thuyết và Biệt Thuyết (Uddesavibhaṅga) — MN138, Trung Bộ Kinh"
 source: "SuttaCentral — MN 138 (Uddesavibhaṅga Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), [Đức Phật](/tra-cuu/duc-phat/) đọc cho chư Tỷ-kheo một lời dạy rất ngắn — gọi là **tổng thuyết** (*uddesa*) — rồi đứng dậy vào tịnh thất, không giải nghĩa thêm. Lời ấy nói: hãy quán sát thế nào để [thức](/tra-cuu/ngu-uan/) không tán loạn tản rộng ra ngoại trần, không trú trước nội trần, không bị [chấp thủ](/tra-cuu/thu-upadana/) quấy rối, thì sẽ không còn tập khởi của khổ sanh–già–chết trong tương lai. Chư Tỷ-kheo bối rối, tìm đến [Tôn giả Mahākaccāna](/tra-cuu/mahakaccana/) xin **biệt thuyết** (<span class="deva" lang="pi-Deva">विभङ्ग</span> *vibhaṅga*). Tôn giả khai triển lời vắn tắt ấy thành **ba cặp quán** đối nhau: thức có/không tán loạn ra ngoại trần (qua sáu căn), tâm có/không trú trước nội trần (qua [bốn thiền](/tra-cuu/thien-jhana/)), và có/không bị chấp thủ quấy rối (do chấp [năm uẩn](/tra-cuu/ngu-uan/) là tự ngã). Nghe xong, chư Tỷ-kheo trở lại bạch Phật; Thế Tôn ấn chứng Mahākaccāna là bậc đại trí, nếu hỏi Ngài thì Ngài cũng giải thích đúng y như vậy.

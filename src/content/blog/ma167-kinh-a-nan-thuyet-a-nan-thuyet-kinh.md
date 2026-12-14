@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma167-hero-v1.webp"
 heroAlt: "Tôn giả A-nan giảng bài kệ Bạt-địa-la-đế cho chư Tỳ-kheo trong giảng đường lúc ban đêm — Kinh A-nan Thuyết, MA167"
 source: "SuttaCentral — Trung A-hàm 167 (A-nan Thuyết Kinh), Hán tạng Taishō T26 tr. 699c29–700b22; bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng lâm](/tra-cuu/ky-vien/) thuộc [vườn Cấp cô độc](/tra-cuu/anathapindika/), [Tôn giả A-nan](/tra-cuu/ananda/) đem bài kệ **Bạt-địa-la-đế** (Pāḷi: *bhaddekaratta*, tức [Nhất Dạ Hiền Giả](/tra-cuu/nhat-da-hien-gia/)) và ý nghĩa của nó giảng cho chư Tỳ-kheo tụ họp ở giảng đường lúc ban đêm. Hừng sáng, một Tỳ-kheo đem chuyện bạch lên [Đức Phật](/tra-cuu/duc-phat/); Ngài cho người đi triệu A-nan đến mà hỏi lại từ đầu. A-nan đọc bài kệ dạy sống trọn vẹn với hiện tại — quá khứ đã qua, tương lai chưa đến — rồi **biệt thuyết sáu vế**: truy niệm và không truy niệm quá khứ, mong cầu và không mong cầu tương lai, chấp thọ và không chấp thọ pháp hiện tại, mỗi vế rà đủ [năm uẩn](/tra-cuu/ngu-uan/). Nghe xong, Thế Tôn khen "Lành thay" và xác nhận A-nan là người đệ tử "có mắt, có trí, có nghĩa, có pháp". Đây là bản Hán (<span class="han">阿難說經</span> <span class="hanviet-inline">(A-nan thuyết kinh)</span>) tương đương [MN132 - Kinh A-nan Nhất Dạ Hiền Giả](/blog/mn132-kinh-a-nan-nhat-da-hien-gia-anandabhaddekaratta/).

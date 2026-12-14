@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 3.1 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps3.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps3.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps3.1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Tuệ* (<span class="pali">Mahā&shy;paññā&shy;kathā</span>). Chuyên luận mở đầu Phẩm Tuệ, SuttaCentral ghi tương đương toàn phần với một đoạn Đại Diễn Giải (Mahāniddesa 16). Luận cho biết bảy pháp quán làm tròn đủ những loại tuệ nào, dẫn kinh bốn pháp đưa đến các Quả, rồi giải nghĩa mười sáu loại tuệ và so sánh tuệ của các hạng người.

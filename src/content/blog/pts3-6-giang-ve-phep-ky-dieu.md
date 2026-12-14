@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 3.6 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps3.6/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps3.6/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps3.6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Phép Kỳ Diệu* (<span class="pali">Pāṭihāriya&shy;kathā</span>). Chuyên luận mở bằng đoạn kinh về ba phép kỳ diệu: thần thông, điểm hóa và giáo hóa. Phần giải thích chuyển cả ba sang ngôn ngữ tu tập: thoát ly, không sân độc, nghĩ tưởng ánh sáng... được thành tựu là thần thông, đẩy lui phiền não đối nghịch là phép kỳ diệu.

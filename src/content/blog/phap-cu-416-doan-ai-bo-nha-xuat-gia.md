@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 416 (Jaṭilattheravatthu); Chú giải Pháp
 heroImage: "/images/posts/phap-cu-416-doan-ai-bo-nha-xuat-gia-hero-v1.webp"
 heroAlt: "Pháp Cú 416 - núi vàng sau ngôi nhà và vị Tỳ-kheo đã rời bỏ tất cả"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Hai vị chưởng khố giàu có Jaṭila và Jotika xuất gia, đắc A-la-hán; bị nghi là nói dối khi bảo không còn tiếc tài sản, [Đức Phật](/tra-cuu/duc-phat/) xác nhận các vị đã thật sự buông và dạy: **ai ở đời đoạn ái, bỏ nhà sống xuất gia, ái hữu được đoạn tận - Ta gọi Bà-la-môn.**

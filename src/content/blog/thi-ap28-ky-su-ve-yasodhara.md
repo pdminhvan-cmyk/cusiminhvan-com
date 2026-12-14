@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (thi-ap28/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral thi-ap28/vi/indacanda; Pāḷi Mahāsaṅgīti thi-ap28"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Ký Sự về Yasodharā* (<span class="pali">Yasodharātherīapadāna</span>). Ký sự của Tỳ khưu ni Yasodharā (Thi-ap 28). Ở Rājagaha, bảy mươi tám tuổi, bà biết mạng sống sắp hết, dẫn đầu một trăm ngàn vị tỳ khưu ni đến xin đức Phật cho viên tịch, xin tha thứ lỗi lầm, thị hiện thần thông theo lời đức Phật, rồi kể những gì đã hy sinh qua nhiều kiếp vì mục đích giác ngộ của Ngài và tiền thân là thiếu nữ Sumittā thời đức Phật Dīpaṅkara.

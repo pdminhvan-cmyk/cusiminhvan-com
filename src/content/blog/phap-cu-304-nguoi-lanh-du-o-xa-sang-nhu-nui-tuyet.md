@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 304 (Cūḷasubhaddāvatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-304-nguoi-lanh-du-o-xa-sang-nhu-nui-tuyet-hero-v1.webp"
 heroAlt: "Pháp Cú 304 - người thiếu nữ đứng trên lầu cao tung hoa lài lên trời, xa xa dãy núi tuyết sáng rỡ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Từ một thành xa, nàng Cūḷasubhaddā tung hoa lài lên hư không thỉnh Phật, và lời thỉnh ấy đến trước. [Đức Phật](/tra-cuu/duc-phat/) dạy: **người lành dù ở xa vẫn sáng tỏ như núi tuyết; người ác dù ở gần cũng như tên bắn trong đêm đen.**

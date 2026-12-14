@@ -15,6 +15,7 @@ faq:
   - { q: "Khóc than có giúp người đã khuất không?", a: "Kinh trả lời là không: Không khóc than, sầu muộn, Không thương tiếc cách gì, Giúp ích loài ngạ quỷ. Điều giúp được là vật cúng dường khéo đặt vào chư Tăng, ích lợi chúng lâu dài." }
 source: "SuttaCentral - Khuddakapāṭha 7 (Pāḷi Mahāsaṅgīti) + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Ngoài Bức Tường* (<span class="pali">Tirokuṭṭasutta</span>) là bài thứ bảy của Tiểu Tụng. Thân nhân đã khuất, sanh làm [ngạ quỷ](/tra-cuu/nga-quy/), đứng chờ ngoài tường nhà xưa trong khi người sống ăn tiệc mà "Không một ai nhớ họ". Kinh dạy cách giúp họ: bố thí cho chư Tăng rồi hồi hướng.

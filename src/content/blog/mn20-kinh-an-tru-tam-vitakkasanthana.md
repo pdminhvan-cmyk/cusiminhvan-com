@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn20-hero-v1.webp"
 heroAlt: "Tỷ-kheo an trú tâm, nhiếp phục dòng ý nghĩ — Kinh An Trú Tầm, MN20"
 source: "SuttaCentral — MN 20 (Vitakkasaṇṭhāna Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Kỳ Viên](/tra-cuu/ky-vien/) ở [Sāvatthī](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) dạy các Tỷ-kheo tu **tăng thượng tâm** năm cách để trừ *ác bất thiện tầm* liên hệ đến dục, sân, si. Năm cách đi theo thứ tự, cách trước chưa dứt thì chuyển sang cách sau: (1) tác ý một tướng khác liên hệ thiện; (2) quán sát sự nguy hiểm của các tầm; (3) không ức niệm, không tác ý; (4) tác ý hành tướng và sự an trú của các tầm; (5) nghiến răng, lấy tâm chế ngự tâm. Mỗi cách kèm một ảnh dụ — từ cái nêm thợ mộc, xác chết quàng cổ, người nhắm mắt, người đổi dáng đi, đến người lực sĩ khuất phục kẻ yếu. Ai làm chủ được cả năm cách thì được gọi là "đã an trú trong đạo tầm pháp môn": muốn nghĩ tầm nào thì nghĩ, không muốn thì thôi, đoạn [khát ái](/tra-cuu/lau-hoac/), chinh phục [kiêu mạn](/tra-cuu/kieu-man/), chấm dứt khổ đau.

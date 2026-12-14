@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap1/vi/indacanda; Pāḷi Mahāsaṅgīti tha-ap1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phật Toàn Giác Ký Sự* (<span class="pali">Buddhāpadāna</span>). Ký sự mở đầu Thánh Nhân Ký Sự (Tha-ap 1, 81 kệ theo đánh số BJT của bản Việt). Tại Jetavana, được hỏi chư Phật Toàn Tri thành tựu do nhân nào, đức Phật kể Ngài đã dùng tâm ý hóa hiện một tòa lâu đài bằng châu báu, thỉnh chư Phật, chư Phật Độc Giác, chư Thinh Văn vào ngự và cúng dường; quả báu là chỉ tái sanh làm trời và người, và nhờ làm tròn các pháp toàn hảo mà đạt quả Toàn Giác. Kết bằng ba lời giáo huấn về tinh tấn, hòa hợp, không xao lãng.

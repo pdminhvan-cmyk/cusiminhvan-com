@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn4-hero-v1.webp"
 heroAlt: "Một hành giả ngồi thiền giữa rừng đêm hoang vắng — Kinh Sợ Hãi và Khiếp Đảm, MN4"
 source: "SuttaCentral — MN 4 (Bhayabheravasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), Bà-la-môn [Jānussoni](/tra-cuu/janussoni/) thưa với [Thế Tôn](/tra-cuu/duc-phat/) rằng rừng núi hoang vu dễ "làm rối loạn tâm trí" vị tu sĩ chưa chứng [thiền định](/tra-cuu/thien-jhana/). Thế Tôn kể lại chính kinh nghiệm của mình khi còn là Bồ-tát: trước khi vào rừng, Ngài tự xét **mười sáu phẩm chất** — từ thân, khẩu, ý, mạng thanh tịnh cho đến ít dục, tinh tấn, [từ tâm](/tra-cuu/tu-bi/) và trí tuệ — để lòng được vững. Ngài còn chủ động tìm đến những trú xứ hãi hùng trong các đêm rằm, mồng tám, rồi trừ diệt sợ hãi ngay trong từng oai nghi đi, đứng, nằm, ngồi. Cuối cùng, với tâm định tĩnh, Ngài chứng **[ba minh](/tra-cuu/tam-minh/)** trong ba canh đêm và thành bậc giải thoát. Kinh khép lại bằng hai lý do Ngài vẫn sống trong rừng và lời quy y của Jānussoni.

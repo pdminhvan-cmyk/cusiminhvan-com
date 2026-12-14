@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 12 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp12/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp12/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp12"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Bhūridatta* (<span class="pali">Bhūri&shy;datta&shy;cariya</span>). Bhūridatta có đại thần lực, sau khi lên cõi trời cùng Đại Vương Virūpakkha, quyết thọ trì giới, nằm trên gò mối, để ai cần da thịt gân xương thì cứ lấy. Kẻ vô ơn Ālambana bắt Ngài bỏ vào giỏ làm trò vui; Ngài không giận vì sợ đứt giới.

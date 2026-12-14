@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 4.10 có kinh tương đương không?", a: "Theo /api/parallels: bản Hán T 198 Nghĩa Túc Kinh." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp4.10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Trước Khi Hoại Rã* (<span class="pali">Purābhedasutta</span>). Mười bốn bài kệ. Câu hỏi: "Có sự hiểu biết thế nào, có giới thế nào, được gọi là an tịnh?" Đức Thế Tôn tả vị "có tham ái đã được xa lìa trước khi hoại rã (xác thân)" và kết: "thật vậy vị ấy được gọi là ‘bậc an tịnh.’"

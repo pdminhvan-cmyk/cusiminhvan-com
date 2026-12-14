@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn98-hero-v1.webp"
 heroAlt: "Đức Phật thuyết kệ cho hai thanh niên Bà-la-môn Vāseṭṭha và Bhāradvāja bên khu rừng Icchānaṅgala — Kinh Vāseṭṭha, MN98"
 source: "SuttaCentral — MN 98 (Vāseṭṭhasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Hai thanh niên Bà-la-môn Vāseṭṭha và Bhāradvāja cãi nhau mãi không ngã ngũ: người thì bảo làm Bà-la-môn là do *thọ sanh* (bảy đời huyết thống thanh tịnh), người thì bảo do *giới hạnh*. Họ tìm đến [Đức Phật](/tra-cuu/duc-phat/). Ngài trả lời bằng kệ: nơi cỏ cây và sáu nhóm loài vật, khác biệt là do sanh; nhưng nơi loài người thì tướng do sanh không hề có — "Bà-la-môn", "nông phu", "vua chúa" chỉ là tám cách gọi theo nghề. Người đáng gọi Bà-la-môn không do bụng mẹ sinh ra mà do [hành động](/tra-cuu/nghiep/): Ngài kể ra hai mươi tám hạng người đã đoạn sạch phiền não mới thật "Chánh danh Bà-la-môn". Nghe xong, cả hai xin quy y.

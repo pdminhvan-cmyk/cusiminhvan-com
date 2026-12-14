@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 105 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti105"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Ái Sanh Khởi* (<span class="pali">Taṇhuppādasutta</span>). Đức Phật dạy: "có bốn sự sanh khởi này của ái", là do y áo, đồ ăn khất thực, sàng tọa, và do "sanh hữu, không sanh hữu".

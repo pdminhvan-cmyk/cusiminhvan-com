@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn19-hero-v1.webp"
 heroAlt: "Người chăn bò cầm roi giữ đàn bò bên ruộng lúa đang trổ hạt lúc chiều thu — ảnh dụ canh giữ suy tầm trong Kinh Song Tầm, MN19"
 source: "SuttaCentral — MN 19 (Dvedhāvitakkasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), rừng [Kỳ-đà](/tra-cuu/ky-vien/) (Jetavana), [Đức Phật](/tra-cuu/duc-phat/) kể lại kinh nghiệm chính mình **trước khi giác ngộ**: Ngài chia mọi [suy tầm](/tra-cuu/suy-tam/) (*vitakka* — ý nghĩ) thành **hai nhóm** — một bên là dục tầm, sân tầm, hại tầm; một bên là ly dục tầm, vô sân tầm, vô hại tầm. Với nhóm bất thiện, hễ nó khởi lên là Ngài quán thấy nó "đưa đến tự hại, hại người, hại cả hai" rồi **đoạn trừ ngay**; với nhóm thiện thì để yên, nhưng nghĩ quá lâu cũng làm thân mệt nên Ngài gom tâm lại cho định. Quy luật cốt lõi: **tâm nghiêng về phía ta nghĩ nhiều** — nên phải canh giữ ý nghĩ như người chăn bò giữ đàn bò giữa mùa lúa trổ (ảnh dụ thứ nhất), rồi buông lỏng như người chăn bò mùa lúa đã gặt xong (ảnh dụ thứ hai). Từ nền tâm an định ấy, Ngài chứng **bốn thiền** rồi **ba minh** trong ba canh đêm. Kinh khép lại bằng ảnh dụ đoàn nai: kẻ ác bịt đường an mở đường hiểm, Như Lai thì mở lại con đường [Thánh đạo Tám ngành](/tra-cuu/bat-chanh-dao/) dẫn về [Niết-bàn](/tra-cuu/niet-ban/).

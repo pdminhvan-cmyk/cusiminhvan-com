@@ -16,6 +16,7 @@ faq:
   - { q: "MA220 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA220 tương đương AN 7.54 (Tăng Chi Bộ) và bản Hán T93. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 60, kinh số 220 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">見經</span> <span class="hanviet-inline">(kiến (hiện) kinh)</span> (*Kinh Kiến*). Sau khi Phật diệt độ không lâu, một Phạm chí dị học hỏi Tôn giả A-nan về mười kiến chấp mà Thế Tôn gác lại. Tôn giả đáp: Thế Tôn gác lại nhưng biết rõ các kiến ấy đúng như thật. Phạm chí xin quy y Tam Bảo.

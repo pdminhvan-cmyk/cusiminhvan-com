@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap123 đến tha-ap132, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap123 đến tha-ap132 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap123 đến tha-ap132"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Sereyyaka (Tha-ap 123-132)* (<span class="pali">Sereyyavagga</span>). Phẩm thứ mười ba của phần Trưởng Lão (Sereyyavagga), gồm 10 ký sự (Tha-ap 123-132): hoa sereyya tung lên thành mái che, tháp hoa của vị thầy lâm bệnh, cơm sữa, nước thơm, bài ca chín điềm lành khi đức Phật Vipassī đản sanh, sen xanh, trái cây, bãi cát, hoa thơm và hoa sen hồng.

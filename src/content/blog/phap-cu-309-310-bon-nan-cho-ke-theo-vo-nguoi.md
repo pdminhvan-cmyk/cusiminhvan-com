@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 309-310 (Khemakaseṭṭhiputtavatthu); Chú 
 heroImage: "/images/posts/phap-cu-309-310-bon-nan-cho-ke-theo-vo-nguoi-hero-v1.webp"
 heroAlt: "Pháp Cú 309-310 - vị trưởng giả dẫn chàng trai trẻ đến đảnh lễ Đức Phật trong tinh xá"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Khema, cháu ông Cấp Cô Độc, ba lần bị bắt vì đeo đuổi vợ người. [Đức Phật](/tra-cuu/duc-phat/) chỉ rõ: **kẻ phóng dật theo vợ người gặp bốn nạn: mắc họa, ngủ không yên, bị chê, đọa địa ngục; niềm vui thì ít, sợ hãi thì nhiều, lại chịu hình phạt nặng. Vậy chớ theo vợ người.**

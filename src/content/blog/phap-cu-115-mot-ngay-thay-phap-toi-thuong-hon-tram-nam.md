@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 115 (Bahuputtikattherīvatthu); Chú giải
 heroImage: "/images/posts/phap-cu-115-mot-ngay-thay-phap-toi-thuong-hon-tram-nam-hero-v1.webp"
 heroAlt: "Pháp Cú 115 — bà lão xuất gia ngồi thiền suốt đêm, hào quang Đức Phật hiện đến trước mặt"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một người mẹ ở [Xá-vệ](/tra-cuu/savatthi/) chia hết gia sản cho mười bốn người con, rồi bị chúng đùn đẩy nhau, không ai chịu nuôi. Cay đắng, bà bỏ nhà đi tu, được gọi là ni cô Bahuputtikā — "người nhiều con". Biết mình xuất gia khi đã già, bà không dám biếng trễ, thiền suốt đêm. [Đức Phật](/tra-cuu/duc-phat/) từ [Kỳ Viên](/tra-cuu/ky-vien/) phóng hào quang hiện đến, dạy rằng sống cả trăm năm mà không thực hành Chánh pháp thì vô ích, rồi nói kệ Pháp Cú 115: **sống một trăm năm không thấy pháp tối thượng, không bằng sống một ngày mà thấy được.**

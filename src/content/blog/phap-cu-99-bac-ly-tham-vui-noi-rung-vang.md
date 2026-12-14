@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 99 (Aññataraitthivatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-99-bac-ly-tham-vui-noi-rung-vang-hero-v1.webp"
 heroAlt: "Pháp Cú 99 — vị tỳ-kheo ngồi thiền trong khu vườn hoang vắng, lòng không lay động trước dục lạc"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị tỳ-kheo vào khu lạc viên đổ nát để hành thiền thì gặp một kỹ nữ đến trêu ghẹo, cởi xiêm y, xõa tóc, vỗ tay cười cợt để quyến rũ. Lòng vị ấy chao đảo. Từ [Kỳ Viên](/tra-cuu/ky-vien/), [Đức Phật](/tra-cuu/duc-phat/) quán thấy, phóng quang hiện thân và nói bốn câu kệ Pháp Cú 99: **chỗ người đời chán bỏ lại chính là chỗ bậc ly tham vui thích, bởi họ không còn đi tìm dục lạc.** Cuối bài kệ, vị tỳ-kheo chứng quả [A-la-hán](/tra-cuu/a-la-han/) ngay tại chỗ ngồi.

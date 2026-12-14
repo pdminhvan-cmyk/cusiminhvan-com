@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 271-272 (Sambahulasīlādisampannabhikkhuvatt
 heroImage: "/images/posts/phap-cu-271-272-cho-tu-tin-khi-lau-hoac-chua-diet-hero-v1.webp"
 heroAlt: "Pháp Cú 271-272 - vài tỳ-kheo ngồi trước Đức Phật trong giảng đường, Ngài giơ tay nhắc nhở"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vài tỳ-kheo đủ giới hạnh, học rộng, đắc thiền nghĩ rằng lúc nào muốn cũng chứng được A-la-hán. [Đức Phật](/tra-cuu/duc-phat/) dạy: **giới cấm, học nhiều, thiền định, sống độc cư hay niềm an lạc xuất ly đều chưa đủ; tỳ-kheo chớ tự tin khi lậu hoặc chưa diệt.**

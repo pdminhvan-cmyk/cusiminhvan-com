@@ -15,6 +15,7 @@ faq:
   - { q: "Bốn tầm tư là gì?", a: "Là tìm xét danh, nghĩa, tự tánh và sai biệt đều chỉ là ý ngôn, chỉ là giả lập. Cùng với bốn như thật biến trí, đây là cách luận nói để ngộ nhập duy thức tánh." }
 source: "CBETA, T31, no. 1594 (Bồ-tát Vô Trước tạo, Ngài Huyền Trang dịch) – bản dịch của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">如闇中繩顯現似蛇</span> <span class="hanviet-inline">(như ám trung thằng hiển hiện tự xà)</span> Phần *ngộ nhập tướng cái cần biết* nói ai ngộ nhập, ngộ nhập bằng bốn tầm tư, rồi dùng ví dụ dây và rắn để chỉ cách vượt qua cả ý tưởng *chỉ có thức*.

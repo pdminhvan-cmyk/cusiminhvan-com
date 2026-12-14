@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil7.7.1, mil7.7.2, mil7.7.3, mil7.7.4, mil7.7.5, mil7.7.6, mil7.7.7, mil7.7.8, mil7.7.9, mil7.7.10, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil7.7.1, mil7.7.2, mil7.7.3, mil7.7.4, mil7.7.5, mil7.7.6, mil7.7.7, mil7.7.8, mil7.7.9, mil7.7.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Nhện* (<span class="pali">Panthamakkaṭaka&shy;vagga</span>). Phẩm thứ sáu của phần Câu Hỏi Ví Dụ chuyển từ loài vật sang thiên nhiên và con người: nhện, đứa bé, rùa, khu rừng, cây cối, cơn mưa, ngọc ma-ni, thợ săn, người câu cá, thợ mộc. Mỗi ví dụ nhấn vào một mặt tu tập: giữ niệm, tinh tấn, sống viễn ly, bình đẳng với mọi người.

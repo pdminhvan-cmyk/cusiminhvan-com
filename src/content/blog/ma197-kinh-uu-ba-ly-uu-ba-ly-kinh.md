@@ -16,6 +16,7 @@ faq:
   - { q: "MA197 có kinh tương đương bên Pāḷi không?", a: "Theo /api/parallels của SuttaCentral, MA197 không có kinh tương đương nào được ghi, kể cả Trung Bộ (MN) hay Trường Bộ (DN)." }
 source: "CBETA T26 (Trung A-hàm), quyển 52, kinh số 197 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">優婆離經</span> <span class="hanviet-inline">(ưu bà ly kinh)</span> (*Kinh Ưu-ba-ly*). Tôn giả Ưu-ba-ly hỏi Phật về yết-ma của Tăng. Nếu chúng hòa hợp mà làm khác việc đáng làm, hay đáng dùng cách xử trị này lại dùng cách kia, thì không đúng pháp, không đúng luật, và cả chúng có tội. Phật dạy việc gì đáng làm thì làm đúng việc ấy.

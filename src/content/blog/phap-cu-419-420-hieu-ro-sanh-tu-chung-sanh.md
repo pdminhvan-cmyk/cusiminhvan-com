@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 419-420 (Vaṅgīsattheravatthu); Chú giải
 heroImage: "/images/posts/phap-cu-419-420-hieu-ro-sanh-tu-chung-sanh-hero-v1.webp"
 heroAlt: "Pháp Cú 419-420 - năm chiếc sọ đặt thành hàng trước Đức Phật và người Bà-la-môn"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vaṅgīsa gõ đầu lâu biết người chết sanh về đâu, nhưng không biết chỗ đi của một vị A-la-hán; ông xuất gia, đắc quả, và [Đức Phật](/tra-cuu/duc-phat/) dạy: **ai hiểu rõ sanh tử các chúng sanh, không nhiễm, giác ngộ; bậc lậu tận mà trời, người không biết chỗ thọ sanh - Ta gọi Bà-la-môn.**

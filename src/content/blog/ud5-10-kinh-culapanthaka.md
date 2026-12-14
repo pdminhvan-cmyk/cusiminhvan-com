@@ -16,6 +16,7 @@ faq:
   - { q: "Kinh này kết thúc phẩm nào?", a: "Ud 5.10 là kinh cuối của Phẩm Trưởng Lão Soṇa, phẩm thứ năm của Phật Tự Thuyết." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Cūḷapanthaka* (<span class="pali">Cūḷapanthakasutta</span>). Tôn giả Cūḷapanthaka ngồi "kiết già, lưng thẳng để niệm trước mặt". Lời cảm hứng: "Tỷ-kheo an trú niệm, Trước sau được thù thắng".

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Phối Hợp Cách Truyền Đạt (phần 6)* (<span class="pali">Hāra&shy;sampāta</span>). Phần 6 là mục 7-7 của bản Việt: giải câu hỏi "các giới có mục đích gì, lợi ích gì". Sách phân biệt mục đích của con người và mục đích của lời nói, rồi trải chuỗi không ăn năn, hân hoan, hỷ, tịnh, lạc, định, biết như thật, nhàm chán, ly tham, giải thoát lên ba uẩn, bốn thiền, bốn quả và bảy giác chi, sau đó đi qua mười sáu cách truyền đạt.

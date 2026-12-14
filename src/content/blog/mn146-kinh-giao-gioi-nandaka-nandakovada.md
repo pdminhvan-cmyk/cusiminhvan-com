@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn146-hero-v3.webp"
 heroAlt: "Tôn giả Nandaka ngồi giảng pháp cho chúng Tỷ-kheo-ni bên hiên Vương Tự — Kinh Giáo Giới Nandaka, MN146"
 source: "SuttaCentral — MN 146 (Nandakovāda Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/), [Mahāpajāpatī Gotamī](/tra-cuu/mahapajapati-gotami/) cùng khoảng năm trăm Tỷ-kheo-ni xin [Đức Phật](/tra-cuu/duc-phat/) cho được giáo giới. Thế Tôn giao việc cho Tôn giả [Nandaka](/tra-cuu/nandaka/) — người không muốn nhận phiên. Nandaka dạy bằng cách **đặt câu hỏi**: dẫn các ni tự thấy sáu nội xứ, sáu ngoại xứ và sáu thức thân — **mười tám pháp** — đều [vô thường](/tra-cuu/vo-thuong/), khổ, [vô ngã](/tra-cuu/vo-nga/); rồi ba ví dụ (ngọn đèn dầu, cây to có lõi, người đồ tể lột da bò) và [bảy giác chi](/tra-cuu/that-giac-chi/). Giảng xong lần một, Thế Tôn ví các ni như trăng ngày mười bốn — chưa tròn. Qua lần giảng thứ hai hôm sau, như trăng rằm: cả năm trăm vị, cho đến người cuối cùng, ít nhất cũng chứng [Dự lưu](/tra-cuu/du-luu/).

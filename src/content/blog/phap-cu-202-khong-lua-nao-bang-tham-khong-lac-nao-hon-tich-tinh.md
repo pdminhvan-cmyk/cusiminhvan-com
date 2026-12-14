@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 202 (Aññatarakuladārikāvatthu); Chú gi
 heroImage: "/images/posts/phap-cu-202-khong-lua-nao-bang-tham-khong-lac-nao-hon-tich-tinh-hero-v1.webp"
 heroAlt: "Pháp Cú 202 — chú rể trong ngày cưới bừng tỉnh khi quay sang chiêm ngưỡng Đức Phật"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Giữa tiệc cưới của mình, một chàng rể trẻ nhìn cô dâu mà lòng bốc cháy tham dục, quên mất cả [Đức Phật](/tra-cuu/duc-phat/) lẫn tám mươi vị Trưởng lão đang ngồi thọ trai trong nhà. [Đức Phật](/tra-cuu/duc-phat/) khiến chàng không còn thấy cô dâu nữa, chỉ còn thấy Ngài — rồi nói bốn câu Pháp Cú 202: **không lửa nào bằng lửa tham, không ác nào bằng sân hận, không khổ nào bằng khổ năm uẩn, và không vui nào hơn vui [tịch tịnh](/tra-cuu/niet-ban/).**

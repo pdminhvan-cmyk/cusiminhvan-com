@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 16.1 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 16.1 tương ứng với Therī Apadāna 1 (Sumedhātherīapadāna), dạng kể lại. Bài này chưa có trên site." }
 source: "SuttaCentral - Therīgāthā 16.1 (Pali Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Công chúa Sumedhā thưa với cha mẹ: "Con thích thú Niết Bàn." Ngài cắt tóc, đóng cửa lâu đài, nhập sơ thiền, rồi giảng cho vị vua đến cưới về các dục và luân hồi. Cuối cùng, "sáu Thắng Trí và quả vị cao cả đã được (nàng) chứng ngộ." Đây là bài kệ cuối cùng của Trưởng Lão Ni Kệ.

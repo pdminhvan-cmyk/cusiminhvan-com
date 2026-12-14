@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 3.8 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 32 (bản Phạn). Trên site chưa có bản này." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Người Khất Thực* (<span class="pali">Piṇḍapātikasutta</span>). Đức Phật dạy: "có hai công việc cần phải làm: Nói pháp hay giữ im lặng của bậc Thánh!" Lời cảm hứng: "Nhưng nếu Tỷ-kheo ấy, Y tựa vào danh vọng, Chư Thiên không có thương".

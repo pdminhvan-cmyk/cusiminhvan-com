@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 2.4 có kinh tương đương không?", a: "Có. /api/parallels ghi thi-ap37 (Trưởng Lão Ni Thí Dụ). Bài này chưa có trên site." }
 source: "SuttaCentral - Therīgāthā 2.4 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ Thánh ni Aḍḍhakāsī kể chuyện một người từng được định giá bằng tiền, rồi "đã nhàm chán sắc đẹp" và chứng Ba Minh.

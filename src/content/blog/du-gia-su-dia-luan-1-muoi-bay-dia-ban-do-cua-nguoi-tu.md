@@ -16,6 +16,7 @@ faq:
   - { q: "Có bản tiếng Việt không?", a: "Có. Bài này dùng bản của Thích Giác Phổ và Trần Phá Nhạc, Thích Lệ Quang hiệu đính, đăng trên kinh.viengiac.info." }
 source: "CBETA, T30, no. 1579 (Ngài Huyền Trang dịch); Việt: Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch (kinh.viengiac.info); học thuật: Stanford Encyclopedia of Philosophy, Wikipedia"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Du-già sư địa luận* là bộ luận lớn nhất của Duy Thức Hán truyền, 100 quyển. Câu đầu tiên của luận trả lời luôn: thế nào là địa của hành giả du-già? Là mười bảy địa. Bài này đọc danh sách ấy và giải thích vì sao nó đi từ năm giác quan đến Niết-bàn.

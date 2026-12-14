@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd13). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd13"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Kinh Sự Dàn Trận Lớn* (<span class="pali">Mahābyūha&shy;sutta&shy;niddesa</span>). Bài diễn giải thứ mười ba đi qua các câu kệ của Kinh Sự Dàn Trận Lớn (Snp 4.13). Kinh tiếp tục chủ đề quan điểm, nhắm vào những người nương tựa vào giới và phận sự, vào khổ hạnh, vào điều đã thấy, đã nghe để tìm sự trong sạch, và các phe tranh nhau tuyên bố pháp mình hoàn hảo.

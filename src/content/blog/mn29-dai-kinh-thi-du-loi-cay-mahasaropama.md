@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn29-hero-v1.webp"
 heroAlt: "Người tìm lõi cây đứng trước cây ta-la lớn, tay ôm bó cành lá — Đại Kinh Thí Dụ Lõi Cây, MN29"
 source: "SuttaCentral — MN 29 (Mahāsāropamasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Nhân việc [Devadatta](/tra-cuu/devadatta/) vừa chia rẽ Tăng chúng rồi bỏ đi không bao lâu, Đức Phật ở núi Linh Thứu thành [Rājagaha](/tra-cuu/rajagaha/) dạy các Tỷ-kheo vì sao có người bỏ nhà cầu đạo lại dừng lại nửa chừng. Ngài ví phạm hạnh như một cây lớn có **năm phần** — cành lá, vỏ ngoài, vỏ trong, giác cây và lõi cây — rồi nêu **năm hạng người**: kẻ vừa được lợi dưỡng, tôn kính, danh vọng đã hoan hỷ tự mãn thì như người vác về **cành lá** mà tưởng là lõi; ba hạng kế tiếp dừng ở **giới đức**, **thiền định** (xem [Thiền](/tra-cuu/thien-jhana/)) và **tri kiến** — nắm lấy vỏ ngoài, vỏ trong, giác cây. Điểm phân biệt duy nhất là **hoan hỷ nhưng không tự mãn**: ai không nhân thành tựu mà khen mình chê người thì tiến lên mãi. Chỉ hạng thứ năm, đạt **phi thời gian giải thoát** bất thối, mới thật nắm được **lõi cây**. Cuối kinh, Ngài chốt: phạm hạnh không nhằm lợi dưỡng, cũng không dừng ở giới – định – tri kiến, mà cốt ở **tâm giải thoát bất động** — quả vị [A-la-hán](/tra-cuu/a-la-han/).

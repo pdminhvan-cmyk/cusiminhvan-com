@@ -16,6 +16,7 @@ faq:
   - { q: "Có thể nói gì về vị ấy?", a: "Kệ 1080 (TTPV): đối với vị đã đi đến sự chấm dứt thì không có sự ước lượng; khi tất cả các pháp đã được bứng lên, các nền tảng cho việc nói đến cũng được bứng lên." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp5.7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Upasīva* (<span class="pali">Upasīvasutta</span>). Tám bài kệ, đi từ cách vượt dòng lũ đến câu hỏi về bậc đã tịch diệt: "giống như ngọn lửa đã bị dập tắt bởi lực đẩy của ngọn gió thời đi đến sự chấm dứt, không đạt đến danh xưng".

@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn1-hero-v4.webp"
 heroAlt: "Kinh Pháp Môn Căn Bản — gốc rễ của mọi pháp trong cách tâm nhận thức vạn vật"
 source: "SuttaCentral — MN 1 Mūlapariyāya Sutta (Pāḷi Mahāsaṅgīti) · Việt: HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** MN1 là bài kinh **mở đầu Trung Bộ**, giảng tại [Ukkaṭṭhā](/tra-cuu/ukkattha/), trong [rừng Subhaga](/tra-cuu/rung-subhaga/). Đức Phật chỉ ra **gốc (mūla) của mọi pháp**: không nằm ở thế giới bên ngoài, mà ở cách tâm **[tưởng tri](/tra-cuu/sanna/)** rồi **[nghĩ tưởng](/tra-cuu/mannana/)** (<span class="deva" lang="pi-Deva">मञ्ञति</span> *maññati*) về vạn vật — gắn "ta / của ta" vào đối tượng rồi dục hỷ trong đó. Kinh đặt **24 đối tượng** (từ địa đại đến Niết-bàn) qua **tám tầng**: [phàm phu](/tra-cuu/puthujjana/), [bậc hữu học](/tra-cuu/sekha/), [A-la-hán](/tra-cuu/a-la-han/) (bốn lý do) và [Như Lai](/tra-cuu/nhu-lai/) (hai lý do) — tổng cộng 192 vế lặp một khuôn. Lý do sâu nhất: "**dục hỷ là căn bản của khổ**". Kinh kết bằng một câu lạ: các Tỳ-kheo **không** hoan hỷ lời Phật dạy.

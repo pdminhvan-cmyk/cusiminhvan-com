@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 121 (Asaññataparikkhāravatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-121-cho-khinh-ac-nho-tung-giot-lam-day-chum-hero-v1.webp"
 heroAlt: "Pháp Cú 121 — giọt nước rơi từng giọt làm đầy chiếc chum, ẩn dụ điều ác nhỏ tích lại thành lớn"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị tỳ-kheo quen thói để giường ghế của chúng Tăng phơi mưa nắng ngoài trời cho hư mục, bị nhắc thì gạt đi rằng "lỗi nhỏ, chẳng đáng bận tâm". [Đức Phật](/tra-cuu/duc-phat/) tại [Kỳ Viên](/tra-cuu/ky-vien/) dạy bài kệ Pháp Cú 121: **đừng khinh điều ác nhỏ, tưởng nó "chưa đến mình" — như giọt nước rơi mãi cũng làm đầy chum, kẻ ngu chứa đầy điều ác chỉ bằng cách góp nhặt từng chút một.**

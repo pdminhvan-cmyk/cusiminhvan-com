@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-pho-mon-hero-v3.webp"
 heroAlt: "Phẩm Phổ Môn — chữ Hán 觀世音菩薩普門品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch; kệ tụng: Xà-na-quật-đa) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">觀世音菩薩普門品</span> <span class="hanviet-inline">(Quán Thế Âm Bồ-tát Phổ Môn phẩm)</span> là phẩm thứ 25 của [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/) — phẩm được tụng riêng nhiều nhất trong chùa Việt. Bồ-tát Vô Tận Ý hỏi vì sao [Bồ-tát](/tra-cuu/bo-tat/) [Quán Thế Âm](/tra-cuu/quan-the-am/) có tên ấy. Đức Phật đáp: chúng sinh gặp khổ nạn mà một lòng xưng danh, Bồ-tát liền "quán âm thanh ấy" và họ được thoát; ai nhiều tham, sân, si mà thường niệm kính Bồ-tát thì được lìa; và Bồ-tát hiện nhiều thân khác nhau — thân Phật, Duyên giác, Thanh văn, Phạm vương… — tùy người cần thân nào để được độ. "Phổ môn" là cửa mở khắp mọi phía.

@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 262-263 (Sambahulabhikkhuvatthu); Chú giải
 heroImage: "/images/posts/phap-cu-262-263-noi-luu-loat-chua-phai-hien-thien-hero-v1.webp"
 heroAlt: "Pháp Cú 262-263 - các sa-di trẻ giặt và nhuộm y cho thầy trong sân tịnh xá, vài vị tỳ-kheo lớn đứng nhìn bàn tán"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vài vị tỳ-kheo giỏi giảng thấy học trò hầu hạ thầy khác, bèn xin Phật ra lệnh để mình được kính trọng. [Đức Phật](/tra-cuu/duc-phat/) dạy: **nói lưu loát hay sắc mặt đẹp không làm nên người hiền thiện nếu còn ganh, tham, dối trá; ai nhổ tận gốc tâm ấy mới được gọi là hiền thiện.**

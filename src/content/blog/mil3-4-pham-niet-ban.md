@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil3.4.1, mil3.4.2, mil3.4.3, mil3.4.4, mil3.4.5, mil3.4.6, mil3.4.7, mil3.4.8, mil3.4.9, mil3.4.10, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil3.4.1, mil3.4.2, mil3.4.3, mil3.4.4, mil3.4.5, mil3.4.6, mil3.4.7, mil3.4.8, mil3.4.9, mil3.4.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Niết Bàn* (<span class="pali">Nibbāna&shy;vagga</span>). Mười câu hỏi của Phẩm Niết Bàn: các tâm sở gom chung không tách rời được, muối và sức nặng, năm xứ do nhiều nghiệp, vì sao loài người khác nhau, tinh tấn phải làm trước, lửa địa ngục, trái đất đặt trên nước và gió, rồi ba câu về [Niết Bàn](/tra-cuu/niet-ban/).

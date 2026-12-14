@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap363 đến tha-ap372, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap363 đến tha-ap372 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap363 đến tha-ap372"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Mandāravapupphiya (Tha-ap 363-372)* (<span class="pali">Mandāravapupphiyavagga</span>). Phẩm thứ ba mươi bảy của phần Trưởng Lão (Mandāravapupphiyavagga), gồm 10 ký sự rất ngắn (Tha-ap 363-372) về việc dâng hoa: hoa trời mandārava, kakkāru, củ sen, kesarī, aṅkola, kadamba, uddālaka, campaka, timira và salala.

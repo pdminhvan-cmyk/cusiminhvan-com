@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-08-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 8/28 - chữ Hán 五百弟子受記品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">五百弟子受記品</span> <span class="hanviet-inline">(Ngũ Bá Đệ Tử Thọ Ký phẩm)</span> tiếp lời hứa ở [phẩm 6](/blog/phap-hoa-06-pham-tho-ky-t262/). Đức Phật khen [Phú-lâu-na](/tra-cuu/puna-mantaniputta/) là bậc nhất trong hàng thuyết pháp và thọ ký cho ngài; rồi thọ ký cho [Kiều-trần-như](/tra-cuu/kieu-tran-nhu/) cùng năm trăm A-la-hán. Các vị sám hối bằng một thí dụ đẹp: **người say được bạn cột viên ngọc vô giá trong chéo áo mà không biết**, đi làm thuê khổ cực, thấy chút ít đã cho là đủ.

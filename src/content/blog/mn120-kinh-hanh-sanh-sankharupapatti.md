@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn120-hero-v1.webp"
 heroAlt: "Đức Phật giảng về sự tái sanh do hành cho chư Tỳ-kheo trong rừng Kỳ-đà — Kinh Hành Sanh, MN120"
 source: "SuttaCentral — MN 120 (Saṅkhārupapattisutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), rừng [Kỳ-đà](/tra-cuu/ky-vien/) (tịnh xá ông [Cấp Cô Độc](/tra-cuu/anathapindika/)), [Đức Phật](/tra-cuu/duc-phat/) giảng về <span class="deva" lang="pi-Deva">सङ्खारुपपत्ति</span> *saṅkhārupapatti* — "sự tái sanh do hành đưa lại". Một Tỷ-kheo đủ **năm pháp** (tín, giới, văn, thí, trí tuệ) nếu khởi một lời nguyện hướng về một cảnh giới rồi "chuyên định, an trú, tu tập" tâm ấy, thì chính các *hành* ấy đưa vị ấy tái sanh đúng nơi đã nguyện. Thế Tôn áp khuôn này lên cả một bậc thang: ba hạng người (Sát-đế-lỵ, Bà-la-môn, cư sĩ), sáu cõi trời Dục giới, các tầng Phạm thiên Sắc giới (từ "ngàn" đến "trăm ngàn" thế giới, Quang thiên, Tịnh thiên, Quảng Quả và năm cõi Tịnh Cư), cho đến bốn cõi trời Vô sắc. Nhưng đích đến sau cùng vượt khỏi tất cả: vị Tỷ-kheo nguyện đoạn [lậu hoặc](/tra-cuu/lau-hoac/), chứng tâm giải thoát và tuệ giải thoát, thì "không sanh ra một nơi nào" — ra khỏi vòng tái sanh. Điểm cốt: hành (ý chí được tu tập) định hình nơi tái sanh, song mục tiêu cao nhất của đạo không phải chọn một cõi đẹp hơn, mà là [giải thoát](/tra-cuu/niet-ban/).

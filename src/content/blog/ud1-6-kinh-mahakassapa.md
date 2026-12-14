@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 1.6 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Udānavarga 33 (Phạn, Tạng) và Tương Ưng 46.14 (Tôn giả Mahākassapa bệnh); Cūḷaniddesa có nhắc." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Mahākassapa* (<span class="pali">Mahākassapasutta</span>). Khỏi bệnh, Tôn giả Mahākassapa không nhận đồ ăn chư Thiên sửa soạn mà vào Vương Xá khất thực ở "con đường những người ăn xin, con đường những người thợ dệt". Lời cảm hứng: "Ai sống không nhờ người, Không được người biết đến".

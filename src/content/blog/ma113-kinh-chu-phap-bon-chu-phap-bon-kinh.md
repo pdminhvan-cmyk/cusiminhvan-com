@@ -16,6 +16,7 @@ faq:
   - { q: "MA113 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral: AN10.58, AN8.83 (Tăng Chi Bộ) và T59. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 28, kinh số 113 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">諸法本經</span> <span class="hanviet-inline">(chư pháp bản kinh)</span> (*Kinh Chư Pháp Bổn*). Ngoại đạo hỏi "tất cả pháp lấy gì làm gốc", tỳ-kheo đáp bằng chín câu, từ **dục** (<span class="han">欲</span> <span class="hanviet-inline">(dục)</span>) đến **Niết-bàn** (<span class="han">涅槃</span> <span class="hanviet-inline">(niết-bàn)</span>). Phần sau dạy tám tưởng cần tích tập để đoạn ái, trừ kết.

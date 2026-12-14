@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap503 đến tha-ap512, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap503 đến tha-ap512 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap503 đến tha-ap512"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Kaṇikāra (Tha-ap 503-512)* (<span class="pali">Kaṇikāravagga</span>). Phẩm thứ năm mươi mốt của phần Trưởng Lão (Kaṇikāravagga), gồm 10 ký sự (Tha-ap 503-512): ba bông hoa kaṇikāra, một bình bát đất và tám loại trái cây: kāsumārika, avaṭa, vāra, chanh, ajeli, amoda, thốt nốt và trái dừa.

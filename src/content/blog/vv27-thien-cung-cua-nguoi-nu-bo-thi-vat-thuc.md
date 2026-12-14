@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 27 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv27/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv27/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv27"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Nữ Bố Thí Vật Thực* (<span class="pali">Paṭhamabhikkhādāyikāvimānavatthu</span>). Lời đáp chỉ có một bài kệ: "Tôi đã nhìn thấy đức Phật, bậc vô nhiễm, thanh tịnh, không bị xao động. Được tịnh tín, tôi đã tự tay dâng vật thực đến Ngài."

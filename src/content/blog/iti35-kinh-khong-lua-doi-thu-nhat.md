@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 35 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti35"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Không Lừa Dối Thứ Nhất* (<span class="pali">Paṭhamajananakuhanasutta</span>). Kinh nói rõ Phạm hạnh sống để làm gì: "vì mục đích chế ngự và vì mục đích đoạn tận".

@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja526). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-50.htm; Pāḷi Mahāsaṅgīti ja526 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Công Chúa Nalinikā, Ja 526* (<span class="pali">Niḷinikājātaka</span>). Chuyện đầu của Nhóm Năm Mươi Kệ Ngôn, 56 bài kệ. Xứ sở bị đốt cháy, nhà vua sai công chúa Nalinikā đi quyến dụ vị Bà-la-môn Isisiṅga. Vị ẩn sĩ trẻ chưa từng thấy phụ nữ, tưởng nàng là một đạo sĩ trẻ; khi người cha trở về, vị ấy kể lại và xin được đi tìm "vị Phạm hạnh" ấy. Người cha khuyên con chớ gặp lại, vì sẽ đánh mất công đức khổ hạnh.

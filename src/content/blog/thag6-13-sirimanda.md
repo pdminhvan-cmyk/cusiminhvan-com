@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 6.13 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag6.13/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag6.13/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Sirimaṇḍa mở đầu bằng hình ảnh mái che: vật che đậy thì mưa thấm, hãy mở ra. Rồi Ngài tả thế gian bị già, bệnh, chết vây như ba khối lửa, và khuyên đừng để ngày nào trống rỗng, vì đêm cuối có thể đến bất cứ lúc nào.

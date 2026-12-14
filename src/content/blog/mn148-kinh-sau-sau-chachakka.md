@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn148-hero-v3.webp"
 heroAlt: "Đức Phật giảng về sáu nhóm sáu cho chúng Tỷ-kheo trong rừng Kỳ-đà — Kinh Sáu Sáu, MN148"
 source: "SuttaCentral — MN 148 (Chachakka Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana) tại tinh xá ông [Cấp Cô Độc](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) dạy một bài "Phạm hạnh viên mãn" gọi là <span class="deva" lang="pi-Deva">छ छक्कानि</span> *cha chakkāni* — **sáu nhóm sáu**: sáu nội xứ, sáu ngoại xứ, sáu [thức](/tra-cuu/sau-xuc-xu/), sáu xúc, sáu [thọ](/tra-cuu/tho-vedana/), sáu ái. Cộng lại là **ba mươi sáu pháp**. Ngài lần lượt chứng minh từng pháp đều [vô ngã](/tra-cuu/vo-nga/) — vì cái gì có sanh có diệt thì không thể là [tự ngã](/tra-cuu/than-nga/); rồi chỉ **con đường tập khởi** và **con đường đoạn diệt** của [thân kiến](/tra-cuu/than-kien/). Cuối cùng, Ngài phân tích ba [tùy miên](/tra-cuu/tuy-mien/): lạc thọ nuôi tham, khổ thọ nuôi sân, bất khổ bất lạc thọ nuôi vô minh — và khẳng định chỉ khi đoạn tận chúng mới chấm dứt khổ ngay hiện tại. Nghe xong, sáu mươi Tỷ-kheo được giải thoát khỏi các [lậu hoặc](/tra-cuu/lau-hoac/).

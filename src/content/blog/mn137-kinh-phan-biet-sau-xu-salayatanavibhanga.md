@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn137-hero-v3.webp"
 heroAlt: "Thế Tôn giảng về sáu xứ cho chúng Tỷ-kheo tại Kỳ Viên — Kinh Phân Biệt Sáu Xứ, MN137"
 source: "SuttaCentral — MN 137 (Saḷāyatanavibhaṅga Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu; Chú giải Papañcasūdanī (bản Thái–Việt)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Kỳ Viên](/tra-cuu/ky-vien/) ở [Sāvatthī](/tra-cuu/savatthi/), Thế Tôn nêu một "tổng thuyết" gồm chín đề mục rồi khai triển từng mục để mổ xẻ trọn vẹn [sáu xứ](/tra-cuu/sau-xuc-xu/). Bản đồ căn bản gồm sáu nội xứ, sáu ngoại xứ, sáu thức, sáu xúc và mười tám ý hành. Trên nền ấy, Ngài phân ba mươi sáu loại hữu tình — tức sáu loại [cảm thọ](/tra-cuu/tho-vedana/) hỷ–ưu–xả, mỗi loại chia "tại gia" và "xuất ly" rồi nhân cho sáu căn. Từ đó kinh chỉ lộ trình "do y cứ cái này, đoạn tận cái này": lấy pháp xuất ly bỏ pháp thế tục, lấy xả nhất diện bỏ xả đa diện, rồi lấy [vô tạo tác](/tra-cuu/atammayata/) buông luôn xả nhất diện. Kinh khép lại bằng ba niệm xứ mà bậc Thánh an trú khi dạy đồ chúng, và hình ảnh bậc Vô thượng [Điều ngự sư](/tra-cuu/dieu-ngu-dia/) đưa người tu "chạy khắp tám phương" — tức tám giải thoát.

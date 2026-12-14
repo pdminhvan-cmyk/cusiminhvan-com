@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn132-hero-v1.webp"
 heroAlt: "Tôn giả A-nan giảng pháp cho chư Tỷ-kheo trong hội trường lúc chiều tà, Đức Phật vừa đến ngồi nghe — Kinh A-nan Nhất Dạ Hiền Giả, MN132"
 source: "SuttaCentral — MN 132 (Ānandabhaddekaratta Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà lâm](/tra-cuu/ky-vien/), [Tôn giả A-nan](/tra-cuu/ananda/) đang giảng pháp cho chư Tỷ-kheo ở hội trường. [Đức Phật](/tra-cuu/duc-phat/) xuất thiền đi đến, hỏi ai vừa giảng, rồi bảo chính Tôn giả A-nan trình bày lại. Tôn giả A-nan đọc **bài kệ Nhất Dạ Hiền Giả** (phần tổng thuyết) rồi **phân tích sáu cách** (biệt thuyết): truy tìm và không truy tìm quá khứ, ước vọng và không ước vọng tương lai, bị lôi cuốn và không bị lôi cuốn trong các pháp hiện tại — chạy đủ qua [năm uẩn](/tra-cuu/ngu-uan/). Nghe xong, Thế Tôn khen "Lành thay" và tự mình lặp lại y nguyên bài kệ cùng sáu cách ấy. Đây là bài hiếm hoi trong Trung Bộ mà một bài kệ cốt tủy được chính đệ tử giảng và được Phật ấn khả từng chữ.

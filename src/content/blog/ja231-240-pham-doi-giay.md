@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja231 đến ja240). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02b.htm; Pāḷi Mahāsaṅgīti ja231 đến ja240 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Đôi Giày, Ja 231-240* (<span class="pali">Upāhanavagga</span>). Phẩm thứ chín của Nhóm Hai Kệ Ngôn. Phẩm mở bằng ví dụ đôi giày xấu làm đau chân chủ, như kẻ học nghề rồi tự hại mình, rồi qua cây đàn đứt dây, con cá sấu trúng tên, đời sống gia đình không dễ, con cò giả tham thiền, một chữ tinh tấn, và kết bằng ba bài kệ về cái chết của vua Mahāpiṅgala.

@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-duy-ma-cat-08-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 8/13 - chữ Hán 佛道品, trăng soi trong những chum nước, nhãn Đại Thừa"
 source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">佛道品</span> <span class="hanviet-inline">(Phật Đạo phẩm)</span> Văn Thù hỏi thế nào là thông đạt Phật đạo, Duy-ma-cật đáp bằng một nghịch lý: "đi vào phi đạo". Rồi tới hình ảnh nổi tiếng nhất của phẩm: hoa sen không mọc trên gò cao mà mọc trong bùn, nên phiền não là "hạt giống Như Lai". Phẩm khép lại bằng bài kệ dài kể "gia đình" của Bồ-tát: trí là mẹ, phương tiện là cha.

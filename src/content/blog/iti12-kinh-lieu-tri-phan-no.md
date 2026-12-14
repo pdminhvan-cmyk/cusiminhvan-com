@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 12 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti12"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Liễu Tri Phẫn Nộ* (<span class="pali">Kodhapariññāsutta</span>). Kinh thứ hai của Phẩm II, áp khuôn liễu tri vào phẫn nộ: "Này các Tỷ-kheo, ai thắng tri liễu tri Phẫn nộ, ở đây tâm ly tham, từ bỏ có thể diệt được khổ đau."

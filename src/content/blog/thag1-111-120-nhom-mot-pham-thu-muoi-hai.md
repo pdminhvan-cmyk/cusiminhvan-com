@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 1.111-1.120 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag1.111 đến thag1.120/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag1.111-1.120/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Phẩm cuối của Nhóm Một gồm Jenta, Vacchagotta, Vanavaccha, Adhimutta, Mahānāma, Pārāsariya, Yasa, Kimbila, Vajjiputta và Isidatta. Có lời than cái khó của đời xuất gia, câu kệ Tam minh của Tôn giả Vacchagotta, lời nhắc Tôn giả Ānanda hãy tham thiền, và câu cuối khép 120 vị.

@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 46 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương. Chủ đề dâng trú xá gần với Vv 44 trên site." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv46/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv46"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Vườn Xoài* (<span class="pali">Ambavimanavatthu</span>). Lời đáp: "đã cho xây dựng ngôi trú xá, dành cho Hội Chúng, được bao quanh bởi những cây xoài". Cây đèn và trái cây bằng vải ở lễ dâng trú xá trở lại thành ngọn đèn vàng và cây trái bằng vải ở cõi Trời.

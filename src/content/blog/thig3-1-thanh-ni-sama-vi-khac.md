@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 3.1 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 3.1 tương đương với Thi-ap 12 (Therī Apadāna). Bài này chưa có trên site." }
 source: "SuttaCentral - Therigatha 3.1 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ mở đầu Nhóm Ba. Thánh ni Sāmā (vị khác) kể: "Hai mươi lăm năm kể từ khi tôi đã được xuất gia", tâm vẫn chưa bình lặng; rồi "Hôm nay, đối với tôi là đêm thứ bảy, kể từ lúc ấy tham ái đã được làm khô héo".

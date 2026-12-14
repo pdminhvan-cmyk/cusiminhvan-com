@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 78 (Channattheravatthu); Chú giải Pháp 
 heroImage: "/images/posts/phap-cu-78-cho-than-ban-ac-hay-than-bac-thuong-nhan-hero-v1.webp"
 heroAlt: "Pháp Cú 78 — Đức Phật khuyên một tỳ-kheo thân cận bạn lành, gần bậc thượng nhân tại Kỳ Viên"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trưởng lão Xa-nặc (Channa) cậy mình từng là người hầu cận [Đức Phật](/tra-cuu/duc-phat/) thuở còn tại gia nên xem thường hai vị Đại đệ tử là Tôn giả Xá-lợi-phất và Tôn giả Mục-kiền-liên. Ba lần được Thế Tôn khiển trách tại [Kỳ Viên](/tra-cuu/ky-vien/) ông vẫn chứng nào tật nấy. Nhân đó Ngài nói Pháp Cú 78: **chớ thân bạn ác, chớ thân kẻ tiểu nhân — hãy thân bạn lành, hãy thân bậc thượng nhân.**

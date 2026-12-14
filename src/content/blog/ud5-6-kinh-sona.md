@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 5.6 có kinh tương đương không?", a: "Theo SuttaCentral: Luật tạng Đại phẩm, phần Da thuộc (Cammakkhandhaka); bài kệ có trong bản Hán T212, T213 và Udānavarga 28. Mười sáu kinh được tụng là Kinh Tập 4.1 đến 4.16." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Soṇa* (<span class="pali">Soṇasutta</span>). Tôn giả Soṇa ở Avanti xuất gia muộn, đi đến Sāvatthī yết kiến Đức Phật. Đức Phật bảo: "Hãy nói pháp cho các Tỷ-kheo". Lời cảm hứng: "Thấy nguy hại ở đời, Biết pháp không sanh y".

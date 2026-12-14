@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-dia-tang-07-hero-v1.webp"
 heroAlt: "Kinh Địa Tạng phần 7/8 - chữ Hán 見聞利益品, nhan Đại Thừa"
 source: "CBETA, T13, no. 412 (Thực-xoa-nan-đà dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">地神護法品</span> <span class="hanviet-inline">(Địa thần hộ pháp phẩm)</span> và <span class="han">見聞利益品</span> <span class="hanviet-inline">(Kiến văn lợi ích phẩm)</span>. Vị thần đất Kiên Lao nói những nơi thờ kinh tượng Địa Tạng được mười điều lợi; rồi Quán Thế Âm thỉnh Phật nói lợi ích của việc thấy, nghe danh hiệu và hình tượng Địa Tạng.

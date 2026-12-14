@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn74-hero-v1.webp"
 heroAlt: "Du sĩ Dīghanakha đối thoại với Đức Phật tại hang Sūkarakhata trên núi Gijjhakūṭa, Tôn giả Sāriputta đứng quạt hầu sau lưng — Kinh Trường Trảo, MN74"
 source: "SuttaCentral — MN 74 (Dīghanakha Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại hang Sūkarakhata trên núi Linh Thứu ([Rājagaha](/tra-cuu/rajagaha/)), du sĩ Dīghanakha đến thưa với [Đức Phật](/tra-cuu/duc-phat/) một tri kiến cực đoan: "Tất cả đều không làm cho tôi thích thú". Phật không bác thẳng mà gạn một câu khiến nó tự lộ mâu thuẫn — "vậy *chính tri kiến ấy* có làm Ông thích thú không?". Ngài xếp **ba lập trường** về tri kiến (tất cả thích thú / tất cả không thích thú / một phần) theo mức gần hay xa tham chấp, rồi chỉ ra: cố chấp *bất kỳ* lập trường nào trong ba — kể cả cái của Dīghanakha — và tuyên bố "đây là sự thật, ngoài ra hư vọng" thì đều đối nghịch với hai hạng kia, sinh tranh luận, chống đối, bực mình. Lối ra không phải chọn kiến nào cho đúng mà là **buông cố chấp kiến** bằng tuệ quán: quán [thân](/tra-cuu/tu-dai/) là [vô thường](/tra-cuu/vo-thuong/), [vô ngã](/tra-cuu/vo-nga/), và quán ba [cảm thọ](/tra-cuu/tho-vedana/) đều do duyên sanh, bị tiêu diệt — từ đó nhàm lìa, ly tham, [giải thoát](/tra-cuu/a-la-han/). Ngay buổi ấy, [Tôn giả Sāriputta](/tra-cuu/sariputta/) đang quạt hầu sau lưng Phật, nghe pháp mà chứng [A-la-hán](/tra-cuu/a-la-han/); còn Dīghanakha được pháp nhãn ly trần, chứng [quả Dự lưu](/tra-cuu/du-luu/) và xin [quy y](/tra-cuu/tam-bao/) trọn đời.

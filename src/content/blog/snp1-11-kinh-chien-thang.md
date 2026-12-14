@@ -15,6 +15,7 @@ faq:
   - { q: "Kinh này có liên quan đến Khp 3 không?", a: "Có về nội dung: Khp 3 (Ba Mươi Hai Thể Trược) liệt kê các phần của thân, kệ 197-198 ở đây cũng liệt kê ruột, bao tử, gan, tim, phổi, máu, mỡ. SuttaCentral không ghi kinh tương đương cho Snp 1.11." }
 source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp1.11"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Chiến Thắng* (<span class="pali">Vijayasutta</span>) là một bài quán thân thẳng thắn. Thân "được che phủ bởi lớp da, không nhìn thấy đúng theo bản thể thật", và "Bị lèo lái bởi vô minh, kẻ ngu nghĩ rằng nó là đẹp đẽ."

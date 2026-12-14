@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 84 có liên quan gì với Pv 37?", a: "SuttaCentral ghi Vv 84 trùng trọn văn với Pv 37, Chuyện Ngạ Quỷ Serissaka." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv84/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv84"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Serissaka* (<span class="pali">Serīsaka&shy;vimāna&shy;vatthu</span>). Dạ-xoa kể: "Vào lúc tôi cai quản vương quốc Kosala, Pāyāsi đã là danh hiệu của tôi. Lúc ấy tôi đã là người có quan điểm hư vô"

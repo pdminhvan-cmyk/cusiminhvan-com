@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 148 (Uttarātherīvatthu); Chú giải Phá
 heroImage: "/images/posts/phap-cu-148-than-gia-coi-o-benh-tat-song-ket-bang-chet-hero-v1.webp"
 heroAlt: "Pháp Cú 148 — một vị ni già vấp ngã bên đường khất thực, Đức Phật đến bên nhắc về thân vô thường"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị ni đã một trăm hai mươi tuổi vẫn ôm bát đi khất thực, ba ngày liền nhường trọn phần ăn cho một Tỳ-kheo. Ngày thứ tư, giữa chỗ đông người, bà bước lui, giẫm nhầm lá y tuột ra rồi ngã xuống. [Đức Phật](/tra-cuu/duc-phat/) đến bên, nhắc rằng tấm thân này đang suy tàn theo tuổi già, và nói **Pháp Cú 148: sắc thân này già cỗi, là ổ tật bệnh, mong manh; khối bất tịnh ấy rồi tan rã, bởi sống rốt cuộc chấm dứt bằng cái chết.**

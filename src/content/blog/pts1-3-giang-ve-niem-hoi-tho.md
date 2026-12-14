@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 1.3 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps1.3/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps1.3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps1.3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Niệm Hơi Thở Vào Hơi Thở Ra* (<span class="pali">Ānāpānassati&shy;kathā</span>). Chuyên luận giải tu tập định niệm hơi thở vào hơi thở ra theo 16 nền tảng. Luận đếm hơn 200 loại trí sanh lên, chỉ ra các pháp ngăn trở và hỗ trợ định, giải ví dụ người cưa cây, và giảng từng chữ trong công thức 16 bước của kinh.

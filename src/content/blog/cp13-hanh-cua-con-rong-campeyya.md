@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 13 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp13/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp13/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp13"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Con Rồng Campeyya* (<span class="pali">Campeyya&shy;nāga&shy;cariya</span>). Rồng chúa Campeyya có đại thần lực, đang giữ ngày trai giới thì bị một người luyện rắn bắt đem làm trò vui ở cổng hoàng cung, bắt đổi màu theo ý gã. Ngài có thể biến kẻ ấy thành tro trong một sát-na, nhưng chọn giữ giới dù thân có tan nát.

@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 384 (Sambahulabhikkhuvatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-384-thuong-tru-hai-phap-hero-v1.webp"
 heroAlt: "Pháp Cú 384 - ba mươi vị tỳ-kheo ngồi quanh Đức Phật, Tôn giả Xá-lợi-phất chắp tay thưa hỏi"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả [Xá-lợi-phất](/tra-cuu/sariputta/) hỏi Đức Phật "hai pháp" là gì để ba mươi vị tỳ-kheo cùng nghe. [Đức Phật](/tra-cuu/duc-phat/) đáp đó là thiền định và trí tuệ: **nhờ thường trú hai pháp, người trí đến được bờ bên kia, mọi kiết sử dứt sạch.**

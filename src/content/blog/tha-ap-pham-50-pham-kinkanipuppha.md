@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap493 đến tha-ap502, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap493 đến tha-ap502 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap493 đến tha-ap502"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Kiṅkaṇipuppha (Tha-ap 493-502)* (<span class="pali">Kiṅkaṇipupphavagga</span>). Phẩm thứ năm mươi của phần Trưởng Lão (Kiṅkaṇipupphavagga), gồm 10 ký sự (Tha-ap 493-502): ba bông hoa kiṅkaṇi, hoa cúng y phấn tảo, hoa koraṇḍa cúng dấu chân, hoa kiṁsuka, nửa tấm vải, bơ lỏng, bình nước, bảo tháp cát, căn chòi sậy và trái piyāla.

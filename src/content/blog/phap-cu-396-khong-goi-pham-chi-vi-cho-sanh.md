@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 396 (Ekabrāhmaṇavatthu); Chú giải Pháp
 heroImage: "/images/posts/phap-cu-396-khong-goi-pham-chi-vi-cho-sanh-hero-v1.webp"
 heroAlt: "Pháp Cú 396 - một người Bà-la-môn đến hỏi Đức Phật về danh xưng Bà-la-môn"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một người Bà-la-môn cho rằng mình sinh trong dòng Bà-la-môn nên đáng được gọi là Bà-la-môn. [Đức Phật](/tra-cuu/duc-phat/) dạy: **Ta không gọi Phạm chí vì chỗ sanh, mẹ sanh; tâm còn phiền não thì chỉ là tên suông - không phiền não, chấp trước, Ta gọi Bà-la-môn.**

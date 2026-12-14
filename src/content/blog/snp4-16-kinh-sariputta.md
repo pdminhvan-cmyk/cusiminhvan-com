@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 4.16 có kinh tương đương không?", a: "Theo /api/parallels: bản Hán T 198 Nghĩa Túc Kinh." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp4.16"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Sāriputta* (<span class="pali">Sāriputtasutta</span>). Hai mươi mốt bài kệ, kinh cuối của Phẩm Nhóm Tám. Tôn giả Sāriputta hỏi về vị tỳ khưu sống nơi xa vắng. Đức Thế Tôn dạy vị ấy "không nên sợ hãi đối với năm điều sợ hãi" và kết: "vị ấy có thể diệt trừ sự tăm tối."

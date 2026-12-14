@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-vien-giac-08-hero-v1.webp"
 heroAlt: "Kinh Viên Giác phần 8/12 - chữ Hán 辯音章, cảnh thiên nhiên tĩnh lặng, nhãn Đại Thừa"
 source: "CBETA, T17, no. 842 (Phật-đà-đa-la dịch) · Bản Việt HT. Thích Thanh Từ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">辯音章</span> <span class="hanviet-inline">(Biện Âm chương)</span> Ba pháp Chỉ, Quán, Thiền-na ở chương 7 không đứng riêng. Người tu có thể đi một pháp, đi hai pháp theo thứ tự, ba pháp trước sau, hai pháp cùng lúc, hoặc cả ba hòa làm một. Tính hết ra được hai mươi lăm "định luân". Thông điệp chính: căn tánh mỗi người khác nhau, và người tu cần biết mình đang đi đường nào.

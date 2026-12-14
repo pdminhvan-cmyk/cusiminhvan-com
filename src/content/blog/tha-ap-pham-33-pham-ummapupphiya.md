@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap323 đến tha-ap332, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap323 đến tha-ap332 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap323 đến tha-ap332"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Ummāpupphiya (Tha-ap 323-332)* (<span class="pali">Umāpupphiyavagga</span>). Phẩm thứ ba mươi ba của phần Trưởng Lão (Umāpupphiyavagga), gồm 10 ký sự (Tha-ap 323-332): hoa ummā, rải cát, nụ cười, chủ lễ tế, con nai vàng, mời thọ thực, hoa nigguṇḍī, vòng hoa nhài, lọng hoa sen và lọng che có trang hoàng.

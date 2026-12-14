@@ -16,6 +16,7 @@ faq:
   - { q: "MA148 có kinh tương đương bên Pāḷi không?", a: "Theo /api/parallels của SuttaCentral, MA148 tương đương AN5.31 (Tăng Chi Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 36, kinh số 148 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">何苦經</span> <span class="hanviet-inline">(hà khổ kinh)</span> (*Kinh Hà Khổ*). Bà-la-môn Sanh Văn hỏi tại gia và xuất gia khổ vì đâu, vui vì đâu. Phật đáp: tại gia khổ vì không tự tại, xuất gia khổ vì tự tại theo tham, sân, si. Cuối kinh, bạn ác được ví như trăng khuyết dần, bạn lành như trăng lớn dần đến ngày rằm.

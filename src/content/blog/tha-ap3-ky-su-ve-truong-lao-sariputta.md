@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap3/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap3/vi/indacanda; Pāḷi Mahāsaṅgīti tha-ap3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Ký Sự về Trưởng Lão Sāriputta* (<span class="pali">Sāriputtattherāpadāna</span>). Ký sự của Tôn giả Sāriputta (Tha-ap 3) là một trong những ký sự dài nhất tập (khoảng 230 kệ). Ngài kể đời trước làm ẩn sĩ ở núi Lambaka, gặp đức Phật Anomadassī, dâng hoa và ngợi ca trí tuệ của Ngài, được thọ ký sẽ là vị Thinh Văn hàng đầu về trí tuệ; đời cuối nghe kệ duyên khởi từ Tôn giả Assaji, cùng Kolita (Moggallāna) xuất gia và trở thành vị Tướng Quân Chánh Pháp.

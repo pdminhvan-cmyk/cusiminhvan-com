@@ -7,6 +7,8 @@ export const daiThuaSeries: Series[] = [
   { slug: 'phap-hoa', name: 'Kinh Diệu Pháp Liên Hoa', han: '妙法蓮華經', unit: 'phẩm',
     match: (s) => s.startsWith('phap-hoa-') || s === 'pham-pho-mon-phap-hoa-t262',
     order: (s) => (s === 'pham-pho-mon-phap-hoa-t262' ? 25 : num(s)) },
+  { slug: 'hoa-nghiem', name: 'Kinh Hoa Nghiêm', han: '大方廣佛華嚴經', unit: 'phẩm',
+    match: (s) => s.startsWith('hoa-nghiem-') },
   { slug: 'kim-cang', name: 'Kinh Kim Cang Bát-nhã', han: '金剛般若波羅蜜經', unit: 'phần', match: (s) => s.startsWith('kim-cang-bat-nha-') },
   { slug: 'duy-ma-cat', name: 'Kinh Duy-ma-cật', han: '維摩詰所說經', unit: 'phẩm', match: (s) => s.startsWith('duy-ma-cat-') },
   { slug: 'vien-giac', name: 'Kinh Viên Giác', han: '圓覺經', unit: 'chương', match: (s) => s.startsWith('vien-giac-') },

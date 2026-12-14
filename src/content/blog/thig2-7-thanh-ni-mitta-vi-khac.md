@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 2.7 có kinh tương đương không?", a: "Có. /api/parallels ghi thi-ap6, an3.37, an3.38, sn10.5, ja489, ja541, pv39 và nhiều bài Thiên Cung Sự (vv15, vv19, vv22-25, vv37, vv52). Các bài này chưa có trên site." }
 source: "SuttaCentral - Therīgāthā 2.7 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ Thánh ni Mittā so hai thời: xưa giữ ngày Trai Giới vì "có sự ham thích (được sanh) về tập thể chư Thiên"; nay "không còn mong mỏi tập thể chư Thiên".

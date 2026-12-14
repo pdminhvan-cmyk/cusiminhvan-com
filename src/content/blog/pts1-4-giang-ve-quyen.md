@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 1.4 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps1.4/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps1.4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps1.4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Quyền* (<span class="pali">Indriya&shy;kathā</span>). Chuyên luận giải bốn bài kinh ngắn về năm quyền. Luận chỉ 15 cách làm thanh tịnh năm quyền, sự phát triển của quyền ở sát-na Đạo và Quả, tám hạng người đang phát triển và ba hạng đã phát triển quyền, rồi sáu ý nghĩa để quan sát các quyền.

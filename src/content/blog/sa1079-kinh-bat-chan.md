@@ -10,6 +10,7 @@ heroImage: "/images/posts/sa1079-hero-v2.webp"
 heroAlt: "Người trí cầm gươm đào gò mả ban đêm bốc khói, ban ngày bốc lửa bên bờ sông — Kinh Bạt-chẩn, SA1079 (Tạp A-hàm)"
 source: "SuttaCentral — SA 1079 (雜阿含, 丘塚), Hán tạng Taishō T2 no.99, Cầu-na Bạt-đà-la dịch; bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Cuối đêm, bên bờ sông Tháp-bổ ở [Vương Xá](/tra-cuu/vuong-xa/), một Thiên tử hiện xuống trao cho một vị Tỳ-kheo đang tắm một câu đố lạ: "gò mả" ban đêm bốc khói, ban ngày bốc lửa; một Bà-la-môn bảo người trí cầm gươm đào lên, lần lượt moi ra **tám vật** — con rùa, cù lâu, miếng thịt, chỗ giết chóc, lăng-kỳ, hai đường, cánh cửa, và cuối cùng là con rồng lớn phải để yên mà cung kính. Thiên tử dặn chỉ [Đức Phật](/tra-cuu/duc-phat/) mới giải nổi. Sáng ra, vị Tỳ-kheo đem **mười lăm câu hỏi** đến thưa Phật. Thế Tôn giải: gò mả là [tấm thân bốn đại](/tra-cuu/tu-dai/), khói là nghĩ ngợi ban đêm, lửa là việc làm ban ngày; Bà-la-môn là Như Lai, người trí là [bậc Thánh đệ tử còn học](/tra-cuu/sekha/), gươm là trí tuệ, đào là tinh tấn. Bảy vật đầu là bảy thứ phải đoạn — [năm triền cái](/tra-cuu/nam-trien-cai/), phẫn hận, bỏn xẻn tật đố, [năm dục](/tra-cuu/nam-duc-truong-duong/), vô minh, nghi hoặc, [ngã mạn](/tra-cuu/kieu-man/) — riêng con rồng là [bậc Lậu tận A-la-hán](/tra-cuu/a-la-han/), chớ đụng tới mà hãy tôn kính. Bản Hán còn khép lại bằng lời sách tấn tu tập độc cư và một bài kệ tóm tắt.

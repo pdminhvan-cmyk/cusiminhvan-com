@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma23/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 5. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 5, kinh số 23 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu SN12.32 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">智經</span> <span class="hanviet-inline">(trí kinh)</span> (*Kinh Trí*) là kinh thứ ba của phẩm Xá-lê-tử tương ứng. Tỳ-kheo Hắc Xỉ báo [Đức Phật](/tra-cuu/duc-phat/) rằng [Xá-lợi-phất](/tra-cuu/sariputta/) tự nói đã chứng trí. Đức Phật gọi đến và hỏi: biết thế nào, thấy thế nào mà nói vậy? Xá-lợi-phất đáp lần ngược chuỗi [duyên khởi](/tra-cuu/duyen-khoi/): [sinh](/tra-cuu/sanh-jati/) do [hữu](/tra-cuu/huu-bhava/), hữu do [thủ](/tra-cuu/thu-upadana/), thủ do [ái](/tra-cuu/ai-tanha/), ái là đắm trước trong ba [thọ](/tra-cuu/tho-vedana/). Kinh tương đương SN12.32; **không có kinh Trung Bộ tương đương**.

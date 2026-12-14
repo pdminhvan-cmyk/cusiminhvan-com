@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 85-86 (Dhammassavanattheravatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-85-86-it-nguoi-den-bo-kia-hero-v1.webp"
 heroAlt: "Pháp Cú 85-86 — dòng người bon chen bên bờ gần, lác đác vài người lội qua dòng sông tới bờ bên kia"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một xóm dân ở [Xá-vệ](/tra-cuu/savatthi/) rủ nhau cúng dường rồi ở lại [Kỳ Viên](/tra-cuu/ky-vien/) thức đêm nghe pháp — nhưng người thì bỏ về theo dục, người ngồi hờn giận, người gục ngủ, chẳng mấy ai nghe trọn. [Đức Phật](/tra-cuu/duc-phat/) nhân đó dạy hai câu kệ Pháp Cú 85-86: **giữa nhân loại, ít người qua được bờ bên kia; chỉ ai hành đúng Chánh pháp khéo giảng mới vượt nổi cõi Thần Chết khó vượt.**

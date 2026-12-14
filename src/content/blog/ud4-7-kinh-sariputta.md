@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 4.7 có kinh tương đương không?", a: "Theo SuttaCentral: bài kệ có trong Trưởng Lão Tăng Kệ 1.68, trong giới bổn (Pātimokkha) nhiều bộ phái, bản Hán T210, T212, T213 và Udānavarga 4." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Sāriputta* (<span class="pali">Sāriputtasutta</span>). Tôn giả Sāriputta ngồi "kiết-già lưng thẳng, ít dục, biết đủ, viễn ly". Lời cảm hứng: "Tâm tăng thượng ẩn sĩ, Không phóng dật, tu tập".

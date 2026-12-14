@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne28, ne29, ne30, ne31, ne32, ne33, ne34, ne35). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne28, ne29, ne30, ne31, ne32, ne33, ne34, ne35"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Sự Phối Hợp Các Cách Truyền Đạt Từ Đảo Ngược Đến Xếp Loại* (<span class="pali">Parivattana&shy;hāra&shy;sampāta - Samāropana&shy;hāra&shy;sampāta</span>). Tám chương cuối của phần Sự Phối Hợp (SC ne28-ne35) áp tám cách truyền đạt còn lại vào kệ "Vì thế, nên là người có tâm đã được phòng hộ": đảo ngược thành bốn Chân Lý, liệt kê từ đồng nghĩa của tâm và chánh kiến, mô tả, liệt kê theo quyền, uẩn, giới, xứ, làm rõ, xác định đồng nhất và khác biệt, thiết yếu và xếp loại.

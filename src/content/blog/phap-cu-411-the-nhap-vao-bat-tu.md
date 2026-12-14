@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 411 (Mahāmoggallānattheravatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-411-the-nhap-vao-bat-tu-hero-v1.webp"
 heroAlt: "Pháp Cú 411 - Tôn giả Mục-kiền-liên ngồi thiền tĩnh lặng trong tinh xá"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả [Mục-kiền-liên](/tra-cuu/moggallana/) bị hiểu lầm như Tôn giả Xá-lợi-phất; [Đức Phật](/tra-cuu/duc-phat/) biết Ngài đã dứt tham ái và dạy: **người không còn tham ái, có trí, không nghi hoặc, thể nhập vào bất tử - Ta gọi Bà-la-môn.**

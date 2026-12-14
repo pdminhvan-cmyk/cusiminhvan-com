@@ -10,6 +10,7 @@ heroImage: "/images/posts/sa1077-hero-v1.webp"
 heroAlt: "Tướng cướp Ương-cù-lợi-ma-la cầm dao đuổi theo nhưng không bắt kịp Đức Phật đang thong thả bước đi trong rừng — Kinh Giặc, SA1077 (Tạp A-hàm)"
 source: "SuttaCentral — SA 1077 (雜阿含, 賊), Hán tạng Taishō T2 no.99 (T 0280c19–0281c02), Cầu-na Bạt-đà-la dịch; bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trên đường du hành ở nước Ương-cù-đa-la, [Đức Phật](/tra-cuu/duc-phat/) đi thẳng vào khu rừng có tên cướp **Ương-cù-lợi-ma-la** ([Aṅgulimāla](/tra-cuu/angulimala/)) mặc người chăn bò ba lần can ngăn. Tên cướp vác dao đuổi theo nhưng chạy hết sức vẫn không bắt kịp Ngài đang thong thả; nghe câu **“Ta luôn dừng, ngươi mới là người chưa dừng”**, hắn khựng lại và cất tiếng hỏi bằng bài kệ. Đức Phật đáp: “dừng” là đã **buông đao trượng với mọi chúng sanh**, còn kẻ khủng bố sinh linh, chẳng thấy [Bốn Thánh đế](/tra-cuu/tu-dieu-de/), mới là chưa dừng. Chỉ một lời mà tên cướp quăng dao, dập đầu xin xuất gia; Phật gọi “thiện lai Tỳ-kheo”. Sau đó Tôn giả một mình tinh cần, chứng quả [A-la-hán](/tra-cuu/a-la-han/), rồi nói lên một loạt kệ: soi lại hai cái tên của mình — thuở đầu mang tên “Bất Hại” mà một thời sát hại nhiều, nay được tên “Kiến Đế” (“thấy chân lý”) mới thật xứng — và dù phải nhận **quả báo** [nghiệp](/tra-cuu/nghiep/) cũ, Ngài nguyện tu hạnh nhẫn, cầu cho cả kẻ oán được nghe Chánh pháp.

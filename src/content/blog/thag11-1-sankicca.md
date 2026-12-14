@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 11.1 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag11.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag11.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Được hỏi vì sao vào rừng giữa mùa mưa, Tôn giả Saṅkicca đáp rằng ý nghĩ của Ngài hướng về ẩn cư. Ngài kể bầy quạ ở bãi tha ma nhắc niệm lìa thân, sống ở rừng núi, hang động mà không một ý sân hận, việc đã xong, và chờ thời như người làm thuê chờ công.

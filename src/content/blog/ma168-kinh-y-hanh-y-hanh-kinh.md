@@ -16,6 +16,7 @@ faq:
   - { q: "MA168 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA168 tương đương MN120 (Kinh Hành Sanh) và AN 4.123. Ghi chú của SC nhận xét MA168 khác MN120 ở nhiều điểm, nên có thể xem là tương đương một phần." }
 source: "CBETA T26 (Trung A-hàm), quyển 43, kinh số 168 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">意行經</span> <span class="hanviet-inline">(ý hành (hạnh, hàng, hạng) kinh)</span> (*Kinh Ý Hành*). Phật giảng sự tái sinh theo ý hành: Tỳ-kheo chứng tầng thiền nào, ưa trụ trong đó, thì sau khi chết sinh lên cõi trời tương ứng, và niềm vui ở đây với niềm vui ở cõi ấy không khác. Chín bậc định đi lần lên, đến định diệt thọ tưởng là tối thượng, như tinh tô từ sữa.

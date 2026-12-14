@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma26-hero-v1.webp"
 heroAlt: "Tôn giả Xá-lợi-phất giảng cho các Tỳ-kheo trong giảng đường ở Trúc Lâm, nhân Tỳ-kheo Cù-ni-sư sống ở rừng — Kinh Cù-ni-sư, Trung A-hàm 26"
 source: "SuttaCentral — MA 26 瞿尼師經 (Taishō T26, tr. 454c–456a) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">瞿尼師經</span> <span class="hanviet-inline">(Cù-ni-sư kinh)</span> (*Kinh Cù-ni-sư*) là bài **Trung A-hàm 26** của Hán tạng, tương đương [Kinh Gulisāni (MN69)](/blog/mn69-kinh-gulisani-goliyani/). Tại [Vương Xá](/tra-cuu/rajagaha/), trong [Trúc Lâm](/tra-cuu/veluvana/), nhân Tỳ-kheo Cù-ni-sư — một vị sống trong rừng nhưng cười đùa kiêu ngạo, tháo động, "tâm như khỉ vượn" — về giữa chúng Tăng, [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) nói với các Tỳ-kheo **mười ba điều** mà một vị "vô sự" (sống nơi rừng vắng) phải học: từ kính trọng, không cười giỡn, không nói chuyện phiếm, thủ hộ các căn, biết đủ ăn uống, tinh tấn, [chánh niệm](/tra-cuu/chanh-niem/), biết thời khất thực, biết chỗ ngồi, cho đến ba điều "đỉnh" phải trả lời được khi có người hỏi: Luật và A-tì-đàm, các tịch tĩnh giải thoát vượt sắc đến vô sắc, và lậu tận trí thông. Mỗi điều theo cùng một khuôn: nếu thiếu thì bị người khác chê, nên phải tu học. Cuối kinh, [Tôn giả Mục-kiền-liên](/tra-cuu/moggallana/) hỏi các điều ấy chỉ dành cho vị ở rừng hay cả vị sống giữa người đời; Tôn giả Xá-lợi-phất đáp: vị ở rừng còn phải học, huống gì vị sống giữa nhân gian.

@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 31 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv31/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv31/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv31"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Chiếc Ghế Dài* (<span class="pali">Pallaṅkavimānavatthu</span>). Nàng tiên kể: "đã là con dâu ở gia đình giàu có. Tôi đã không có giận dữ, có sự tuân theo lệnh của chồng, không xao lãng trong ngày trai giới." Nàng giữ trọn các điều học và trai giới tám chi.

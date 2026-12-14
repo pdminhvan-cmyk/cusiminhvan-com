@@ -16,6 +16,7 @@ faq:
   - { q: "MA202 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA202 tương đương AN 3.70, AN 8.42, AN 8.43, cùng SA 861-863, EA 24.6 và các bản Hán riêng T87, T88, T89. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 55, kinh số 202 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">持齋經</span> <span class="hanviet-inline">(trì trai kinh)</span> (*Kinh Trì Trai*). Cư sĩ Tì-xá-khư (Lộc Tử Mẫu) đến gặp Phật vào ngày trì trai. Phật phân biệt ba loại trai: trai mục đồng chỉ lo ăn uống, trai Ni-kiền nói lời không thật, và Thánh trai tám chi noi theo A-la-hán trong một ngày một đêm. Người giữ trai còn tu năm pháp tùy niệm để tâm lắng sạch.

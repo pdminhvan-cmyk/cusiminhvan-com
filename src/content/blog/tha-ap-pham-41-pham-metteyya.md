@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap403 đến tha-ap412, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap403 đến tha-ap412 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap403 đến tha-ap412"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Metteyya (Tha-ap 403-412)* (<span class="pali">Metteyyavagga</span>). Phẩm thứ bốn mươi mốt của phần Trưởng Lão (Metteyyavagga), gồm 10 ký sự dài (Tha-ap 403-412) mang tên các học trò của Bà-la-môn Bāvarī: Tissametteyya, Puṇṇaka, Mettagū, Dhotaka, Upasiva, Nandaka, Hemaka, Todeyya, Jatukaṇṇi và Udena.

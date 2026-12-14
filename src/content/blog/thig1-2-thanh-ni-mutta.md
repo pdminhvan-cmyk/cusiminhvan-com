@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 1.2 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral: Thi-ap 4 (Trưởng Lão Ni Thí Dụ). Thí Dụ chưa có bài trên site nên chỉ ghi tên, không đặt link." }
 source: "SuttaCentral - Therīgāthā 1.2 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ thứ hai của *Trưởng Lão Ni Kệ* gắn với Thánh ni Muttā. Đức Thế Tôn khuyên: hãy thoát khỏi ràng buộc như mặt trăng thoát Rāhu, rồi với tâm giải thoát, "không còn nợ nần", thọ dụng đồ ăn khất thực.

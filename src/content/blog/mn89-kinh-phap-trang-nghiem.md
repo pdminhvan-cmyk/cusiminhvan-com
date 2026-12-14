@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn89-hero-v1.webp"
 heroAlt: "Vua Pasenadi tuổi tám mươi quỳ sát chân Đức Phật trong tịnh thất, phía sau là vị tướng cầm kiếm và khăn — Kinh Pháp Trang Nghiêm, MN89"
 source: "SuttaCentral — MN 89 (Dhammacetiya Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Đang dạo trong một khu vườn gần thị trấn Nagaraka, vua [Pasenadi](/tra-cuu/pasenadi/) nước Kosala thấy những gốc cây vắng lặng và chợt nhớ đến [Đức Phật](/tra-cuu/duc-phat/); ông đi ba do-tuần ngay trong buổi chiều để đến Medāḷupa, thị trấn của dòng họ Sakya, nơi Thế Tôn đang trú. Vào tịnh thất, vua cúi đầu hôn chân, xoa chân Phật và hai lần tự xưng tên. Được hỏi vì sao lại hạ mình tột bậc như vậy đối với "thân này", vua kể **mười điều** (cách đếm của Anālayo; kinh không tự đánh số): chín điều ông tận mắt thấy nơi chư tỳ-kheo, nơi những người đến chất vấn Phật và nơi hai vị quan của chính mình, mỗi điều khiến ông suy ra rằng Phật là bậc Chánh Đẳng Giác, Pháp được khéo giảng, [Tăng](/tra-cuu/tang-gia/) khéo hành trì; còn điều thứ mười — Phật và vua cùng dòng Sát-đế-lị, cùng người Kosala, cùng tám mươi tuổi — là lý do vua nên kính Phật tột bậc. Vua đi rồi, Thế Tôn gọi những lời ấy là "pháp trang nghiêm" (*dhammacetiya*, "tháp thờ Pháp") và dặn chư tỳ-kheo học, thông thuộc, thọ trì, vì chúng là căn bản của Phạm hạnh.

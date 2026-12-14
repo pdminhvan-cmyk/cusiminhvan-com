@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne19). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne19"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phân Tích Cách Truyền Đạt Bằng Sự Xếp Loại* (<span class="pali">Samāropana&shy;hāra&shy;vibhaṅga</span>). Cách truyền đạt cuối cùng trong mười sáu (samāropanahāra) gom nhiều pháp về một mối. Cẩm Nang xếp loại theo nền tảng (giải kệ Pháp Cú 183 và hình ảnh rừng với lùm bụi), theo từ đồng nghĩa (tâm giải thoát và tuệ giải thoát), theo sự tu tập (bốn niệm xứ kéo theo các pháp giác ngộ) và theo sự dứt bỏ (mỗi niệm xứ dứt một điên đảo).

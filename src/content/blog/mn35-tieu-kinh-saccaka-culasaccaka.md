@@ -11,6 +11,7 @@ heroAlt: "Saccaka tranh luận trước Đức Phật giữa hội chúng Liccha
 source: "SuttaCentral — MN 35 (Cūḷasaccaka Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 updatedDate: 2026-11-11T07:42:00+07:00
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** [Saccaka](/tra-cuu/saccaka/), một nhà tranh luận kiêu hãnh ở [Vesālī](/tra-cuu/vesali/), khoe rằng không ai đối thoại với ông mà không run sợ toát mồ hôi, rồi kéo năm trăm người [Licchavi](/tra-cuu/vesali/) đến thách luận với Đức Phật. Ông chủ trương **[năm uẩn](/tra-cuu/ngu-uan/) là tự ngã**. Đức Phật hỏi ngược một câu giản dị: nếu sắc (thọ, tưởng, hành, thức) thật là "ta", thì ông có **quyền hành** bắt nó "phải thế này, đừng thế kia" không? Hỏi đủ năm uẩn, Saccaka đều phải đáp "Thưa không" — tự ngã mà không làm chủ được thì đâu phải tự ngã. Qua ba bước **[vô thường](/tra-cuu/vo-thuong/) → [khổ](/tra-cuu/kho/) → [vô ngã](/tra-cuu/vo-nga/)**, Đức Phật cho thấy chấp năm uẩn là "ta" chỉ là chấp lấy khổ. Cuối cùng Saccaka nhận thua, thỉnh Phật thọ thực; và ngay cả bữa cúng ấy, Đức Phật vẫn nói thẳng: ông vẫn chưa ly tham–sân–si.

@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 4.1-4.12 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag4.1 đến thag4.12/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag4.1-4.12/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Nhóm Bốn gồm mười hai vị: Nāgasamāla, Bhagu, Sabhiya, Nandaka, Jambuka, Senaka, Sambhūta, Rāhula, Candana, Dhammika, Sappaka và Mudita. Có cô vũ công như bẫy Thần Chết, cú ngã trên đường kinh hành, cá trong miệng lưới và con hạc trắng trên sông.

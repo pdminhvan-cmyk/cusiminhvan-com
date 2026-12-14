@@ -15,6 +15,7 @@ faq:
   - { q: "Vì sao luận tên là Biện trung biên?", a: "Luận giải thích ba cách: vì phân biện hạnh trung và biên, vì phân biện cảnh trung và biên, hoặc vì chính nó phân biện pháp trung đạo lìa hai biên đầu và cuối." }
 source: "CBETA, T31, no. 1600 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) - bản dịch của site; tụng Phạn GRETIL"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">此論辯中邊</span> <span class="hanviet-inline">(thử luận biện trung biên)</span> Phẩm cuối *Biện trung biên luận* nói về thừa vô thượng, tức Đại thừa, qua ba điều vô thượng và mười ba-la-mật, rồi kết bằng lời giải thích tên luận và bài kệ hồi hướng.

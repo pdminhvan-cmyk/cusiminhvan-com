@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 242-243 (Aññatarakulaputtavatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-242-243-vo-minh-la-vet-nho-toi-thuong-hero-v1.webp"
 heroAlt: "Pháp Cú 242-243 - một thanh niên quý tộc cúi đầu ngồi một bên Đức Phật trong rừng trúc"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một thanh niên quý tộc xấu hổ vì vợ ngoại tình, lâu ngày không dám đến hầu Phật. [Đức Phật](/tra-cuu/duc-phat/) dạy: tà hạnh, xan tham, ác pháp đều là vết nhơ - **nhưng trong hàng cấu uế ấy, vô minh là vết nhơ tối thượng; đoạn được nó thì thành bậc không uế nhiễm.**

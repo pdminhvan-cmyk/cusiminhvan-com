@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn145-hero-v3.webp"
 heroAlt: "Tôn giả Phú-lâu-na đứng an nhiên trước dân xứ Sunāparanta — Kinh Giáo Giới Phú-lâu-na, MN145"
 source: "SuttaCentral — MN 145 (Puṇṇovāda Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), Tôn giả [Puṇṇa (Phú-lâu-na)](/tra-cuu/punna-sunaparanta/) xin [Đức Phật](/tra-cuu/duc-phat/) một lời giáo giới vắn tắt để về sống độc cư. Thế Tôn dạy gọn qua [sáu căn](/tra-cuu/sau-xuc-xu/): với sắc, thanh, hương, vị, xúc, pháp khả ái — nếu hoan hỷ chấp thủ thì *dục hỷ* sinh, mà dục hỷ sinh thì [khổ](/tra-cuu/kho/) sinh; nếu không hoan hỷ chấp thủ thì dục hỷ diệt, khổ diệt. Khi Puṇṇa thưa sẽ về xứ Sunāparanta hung bạo, Thế Tôn hỏi dồn **sáu vòng** mức hại tăng dần — mắng nhiếc, đánh tay, ném đất, vụt gậy, chém dao, đến đoạt mạng — và vòng nào Puṇṇa cũng đáp bằng tâm an nhiên (Chú giải gọi là *bảy tiếng rống sư tử*). Về Sunāparanta, chỉ trong một mùa an cư ngài nhiếp độ khoảng **năm trăm nam** và **năm trăm nữ cư sĩ**, chứng [Tam minh](/tra-cuu/tam-minh/), rồi [nhập Niết-bàn](/tra-cuu/niet-ban/). Khi chư Tỷ-kheo hỏi về sanh thú, Thế Tôn xác nhận Puṇṇa là bậc Hiền trí đã hành đúng pháp và đã viên tịch.

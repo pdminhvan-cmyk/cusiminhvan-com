@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 68 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti68"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Tham Thứ Nhất* (<span class="pali">Paṭhamarāgasutta</span>). Kinh nói: với ai "tham chưa đoạn tận, sân chưa đoạn tận, si chưa đoạn tận", người ấy "được gọi là người bị trói buộc với Ác ma".

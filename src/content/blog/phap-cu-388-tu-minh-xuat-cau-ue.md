@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 388 (Aññatarabrāhmaṇapabbajitavatthu); C
 heroImage: "/images/posts/phap-cu-388-tu-minh-xuat-cau-ue-hero-v1.webp"
 heroAlt: "Pháp Cú 388 - người xuất gia ngoại đạo đứng trước Đức Phật hỏi về danh xưng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một người Bà-la-môn xuất gia theo thầy khác muốn được gọi như đệ tử Đức Phật. [Đức Phật](/tra-cuu/duc-phat/) dạy: **dứt ác gọi Phạm chí, tịnh hạnh gọi Sa-môn, tự mình xuất cấu uế nên gọi bậc xuất gia.**

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd13). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd13"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Câu Hỏi của Thanh Niên Todeyya* (<span class="pali">Todeyya&shy;māṇava&shy;pucchā&shy;niddesa</span>). Bài thứ chín của Tiểu Diễn Giải giảng các câu hỏi của thanh niên Todeyya (Snp 5.10). Todeyya hỏi về sự giải thoát của người đã hết dục, ái và nghi, rồi hỏi dấu hiệu của bậc hiền trí. Hai câu trả lời ngắn gọn khép lại vấn đề bằng chính sự không còn vướng bận.

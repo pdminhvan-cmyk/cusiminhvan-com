@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 102 (Kuṇḍalakesītherīvatthu); Chú gi
 heroImage: "/images/posts/phap-cu-102-mot-cau-phap-cu-hon-tram-cau-vo-nghia-hero-v1.webp"
 heroAlt: "Pháp Cú 102 — nữ đạo sĩ tóc quăn buông cành liễu biện luận, lặng nghe một câu pháp bên cổng Kỳ Viên"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Nàng Bhaddā, con một thương gia giàu ở [Vương Xá](/tra-cuu/vuong-xa/), từ một tiểu thư biến thành kẻ giết chồng, rồi thành nữ đạo sĩ lang thang bất khả chiến bại trong tranh luận — đi đâu cũng cắm một cành liễu thách thức cả thiên hạ. Ngàn câu hỏi của nàng bị [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) hóa giải hết, rồi nàng gục trước một câu hỏi "Cái Một là gì?". Khi nàng quy về [Đức Phật](/tra-cuu/duc-phat/) tại [Kỳ Viên](/tra-cuu/ky-vien/), Ngài nói Pháp Cú 102: **trăm câu kệ rỗng không bằng một câu pháp, nghe xong tâm liền an tịnh.**

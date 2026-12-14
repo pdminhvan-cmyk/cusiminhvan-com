@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 30 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv30/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv30/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv30"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Nữ Bố Thí Mía* (<span class="pali">Ucchudāyikāvimānavatthu</span>). Nàng tiên đến đảnh lễ vị tỳ khưu và kể: "tôi đã dâng ngài khúc mía với niềm vui không gì sánh bằng." Mẹ chồng hỏi: "Này cô dâu, cô đã ném bỏ khúc mía ở chỗ nào?", rồi "đã cầm lấy chiếc ghế và phang cho tôi cú đánh".

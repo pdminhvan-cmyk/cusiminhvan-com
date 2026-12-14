@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 165 (Cūḷakālaupāsakavatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-165-tu-minh-lam-ac-tu-minh-nhiem-o-hero-v2.webp"
 heroAlt: "Pháp Cú 165 — người cư sĩ vô tội đứng bên bờ hồ, gói tang vật của kẻ trộm quăng lại dưới chân, biểu tượng cho sạch-nhơ đều tự nơi mình"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Cư sĩ Cūḷakāla thức trọn đêm nghe pháp ở [Kỳ Viên](/tra-cuu/ky-vien/), sáng ra bờ hồ rửa mặt thì bị bọn trộm quăng gói tang vật xuống chân rồi bỏ chạy. Người đuổi trộm bắt ông, ngỡ ông là kẻ gian, đánh đập; nhờ nhóm nữ tỳ đi lấy nước làm chứng về giới hạnh, ông mới được thả. Nghe chuyện, [Đức Phật](/tra-cuu/duc-phat/) dạy Pháp Cú 165: **sạch hay nhơ đều do chính mình — tự mình làm ác thì tự mình nhiễm ô, không ai có thể làm thanh tịnh thay cho ai.**

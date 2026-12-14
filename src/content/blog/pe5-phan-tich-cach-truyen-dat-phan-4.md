@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Phân Tích Cách Truyền Đạt (phần 4)* (<span class="pali">Hāra&shy;vibhaṅga</span>). Phần 4 khép lại mười sáu cách truyền đạt: sự làm rõ, xác định, thiết yếu và xếp loại. Ví dụ nổi bật: câu kệ "không xao lãng là đạo lộ Bất Tử" chưa nên giải khi chưa nghe các câu kệ tiếp theo, nước nóng nước lạnh cho tính đồng nhất và khác biệt, và đoạn dài về vô minh làm duyên cho các hành, có ví dụ hoa sen và hạt giống.

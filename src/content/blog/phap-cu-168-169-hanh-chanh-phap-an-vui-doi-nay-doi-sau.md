@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 168-169 (Suddhodanavatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-168-169-hanh-chanh-phap-an-vui-doi-nay-doi-sau-hero-v1.webp"
 heroAlt: "Pháp Cú 168-169 — Đức Phật ôm bát khất thực từng nhà trên đường phố Ca-tỳ-la-vệ, vua cha sửng sốt chạy ra"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Lần đầu trở về quê sau ngày thành đạo, [Đức Phật](/tra-cuu/duc-phat/) không đi thẳng về hoàng cung mà ôm bát đi xin ăn từng nhà như mọi vị Phật quá khứ. Vua cha Tịnh Phạn xấu hổ, chạy ra trách con "sỉ nhục" dòng họ. Đức Phật đáp: đó là truyền thống của chư Phật, rồi nói hai câu kệ Pháp Cú 168-169 — **hãy đứng dậy, chớ phóng dật, hãy sống theo chánh pháp; người hành chánh pháp an vui cả đời này và đời sau.** Nghe xong, nhà vua chứng quả [Dự lưu](/tra-cuu/du-luu/).

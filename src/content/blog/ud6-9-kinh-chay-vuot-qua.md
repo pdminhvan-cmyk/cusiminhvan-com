@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 6.9 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T212, T213 và Udānavarga 29." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud6.9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Chạy Vượt Qua* (<span class="pali">Upātidhāvantisutta</span>). Côn trùng lao vào đèn dầu; Đức Phật nói: "Như các loại côn trùng, Rơi vào trong ánh sáng".

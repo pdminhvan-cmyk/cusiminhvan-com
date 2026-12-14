@@ -15,6 +15,7 @@ faq:
   - { q: "Ba lối chấp thật ngã mà luận bác bỏ là gì?", a: "Ngã thường và cùng khắp như hư không; ngã thường nhưng co giãn theo thân; và ngã thường, nhỏ như một cực vi, chạy trong thân để tạo tác." }
 source: "CBETA, T31, no. 1585 (Hộ Pháp v.v. tạo, Ngài Huyền Trang dịch); bản Việt HT. Thích Thiện Siêu (PDF phapthihoi.org)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">我謂主宰，法謂軌持</span> <span class="hanviet-inline">(ngã vị chủ tể, pháp vị quỹ trì)</span> Mở đầu *Thành duy thức luận* nói rõ vì sao tạo luận: giúp người hiểu đúng hai Không để đoạn hai chướng. Rồi luận định nghĩa ngã, pháp chỉ là giả nói, và bác bỏ ba lối chấp thật ngã.

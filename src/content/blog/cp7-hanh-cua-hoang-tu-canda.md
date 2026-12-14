@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 7 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp7/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Hoàng Tử Canda* (<span class="pali">Canda&shy;kumāra&shy;cariya</span>). Hoàng tử Canda thoát khỏi cuộc lễ tế thần, xúc động, liền làm cuộc đại thí. Khi không có người xứng đáng để cho, Ngài không ăn uống đến năm sáu đêm. Như người buôn đem hàng đến nơi lời nhiều, Ngài bố thí kiếp này qua kiếp khác.

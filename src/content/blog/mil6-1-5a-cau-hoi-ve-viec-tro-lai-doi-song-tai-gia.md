@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.1.5, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.1.5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Trở Lại Đời Sống Tại Gia Tầm Thường (Phần 1)* (<span class="pali">Hīnā&shy;yā&shy;vattana&shy;pañha</span>). Câu hỏi thứ năm Phẩm Đức Phật (phần 1): vua đề nghị chỉ cho người đã chứng quả xuất gia, để khỏi có người hoàn tục làm mất uy tín Giáo Pháp. Nagasena dùng ba cặp ví dụ hồ nước, thầy thuốc, vật thực: người hoàn tục là người không chịu tắm, không chịu uống thuốc, không chịu ăn; và nếu chỉ nhận người đã sạch thì xuất gia để làm gì?

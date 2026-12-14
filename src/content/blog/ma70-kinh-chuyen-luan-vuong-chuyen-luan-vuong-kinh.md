@@ -16,6 +16,7 @@ faq:
   - { q: "MA70 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral, MA70 tương đương DN26 (Trường Bộ, Cakkavatti Sīhanāda) và DA6 (Trường A-hàm). Không có kinh Trung Bộ (MN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 15, kinh số 70 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">轉輪王經</span> <span class="hanviet-inline">(chuyển luân vương (vượng) kinh)</span> (*Kinh Chuyển Luân Vương*). Mở đầu bằng lời dạy tự thắp đèn pháp. Phần giữa kể thọ mạng loài người giảm vì vua không cứu người nghèo, rồi tăng lại nhờ [mười thiện nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/). Phần kết: cảnh giới của tỳ-kheo là [bốn niệm xứ](/tra-cuu/tu-niem-xu/). **Tương đương DN26** theo SuttaCentral.

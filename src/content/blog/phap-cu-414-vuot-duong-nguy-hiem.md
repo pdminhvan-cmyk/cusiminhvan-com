@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 414 (Sīvalittheravatthu); Chú giải Pháp 
 heroImage: "/images/posts/phap-cu-414-vuot-duong-nguy-hiem-hero-v1.webp"
 heroAlt: "Pháp Cú 414 - con thuyền nhỏ vượt đầm lầy sang bờ bên kia"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Sīvali chịu bảy năm trong bụng mẹ, về sau chứng A-la-hán; [Đức Phật](/tra-cuu/duc-phat/) dạy vị ấy đã thoát mọi khổ: **vượt đường nguy hiểm này, nhiếp phục luân hồi, si, đến bờ kia thiền định - Ta gọi Bà-la-môn.**

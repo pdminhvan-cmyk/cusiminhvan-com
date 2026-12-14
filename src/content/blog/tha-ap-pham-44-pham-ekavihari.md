@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap433 đến tha-ap442, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap433 đến tha-ap442 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap433 đến tha-ap442"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Ekavihārī (Tha-ap 433-442)* (<span class="pali">Ekavihārivagga</span>). Phẩm thứ bốn mươi bốn của phần Trưởng Lão (Ekavihārivagga), gồm 10 ký sự (Tha-ap 433-442): sống một mình, tù và vỏ ốc, điều kỳ diệu khi Phật vào thành, ngợi ca trí tuệ, khúc mía, hoa kaḷamba, trái ambāṭaka, trái harītaka, chùm xoài và trái cây đầu mùa.

@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 52 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti52"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Cảm Thọ Thứ Nhất* (<span class="pali">Paṭhamavedanāsutta</span>). Kinh nói: "có ba cảm thọ này. Thế nào là ba? Lạc thọ, khổ thọ, bất khổ bất lạc thọ."

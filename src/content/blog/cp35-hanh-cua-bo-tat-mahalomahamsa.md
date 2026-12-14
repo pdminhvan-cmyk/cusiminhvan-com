@@ -17,6 +17,7 @@ faq:
   - { q: "Cp 35 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp35/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp35/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp35"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Mahālomahaṁsa* (<span class="pali">Mahā&shy;loma&shy;haṁsa&shy;cariya</span>). Bồ-tát nằm ở bãi tha ma, gối lên bộ xương. Trẻ làng kéo đến quấy phá, người khác lại mang hương hoa và thức ăn dâng tặng; Ngài bình đẳng với tất cả, như cán cân giữa vui và khổ. Đây là bài cuối, khép lại Hạnh Tạng.

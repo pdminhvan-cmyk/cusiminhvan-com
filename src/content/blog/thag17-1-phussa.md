@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 17.1 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag17.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag17.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ẩn sĩ dòng Paṇḍara hỏi người thời vị lai sẽ ra sao. Tôn giả Phussa kể: sẽ có tỳ khưu giận dữ, ganh tỵ, nhận vàng bạc ruộng vườn, ở gần làng vì ngại rừng, chê y ca-sa mà thích y trắng. Nhắc chuyện con voi Chaddanta kính y ca-sa, Ngài khuyên khi nguy hiểm chưa đến hãy dễ dạy, kính nhau, giữ giới, tu Bát Chánh Đạo.

@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 76 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 76." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv76/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv76"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Nandana* (<span class="pali">Nandana<wbr>vimānavatthu</span>). Lời đáp lặp lại [Vv 75](/blog/vv75-thien-cung-cittalata/): "đã là người làm công nghèo khó, khốn khổ, không nơi nhờ cậy, và tôi đã phụng dưỡng mẹ cha già nua."

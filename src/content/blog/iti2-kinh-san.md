@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 2 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Sân* (<span class="pali">Dosasutta</span>). Kinh thứ hai, cùng khuôn với Kinh Tham. Pháp cần từ bỏ lần này là sân: "Sân, này các Tỷ-kheo, là một pháp các Thầy hãy từ bỏ."

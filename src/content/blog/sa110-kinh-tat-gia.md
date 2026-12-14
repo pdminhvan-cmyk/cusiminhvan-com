@@ -10,6 +10,7 @@ heroImage: "/images/posts/sa110-hero-v1.webp"
 heroAlt: "Tát-giá cùng đoàn Ly-xa đến tranh luận với Đức Phật bên rừng Đại Lâm — Kinh Tát-giá, SA110"
 source: "SuttaCentral — SA 110 (Tạp A-hàm, Taishō T99), Hán dịch Cầu-na Bạt-đà-la; bản Việt HT. Thích Đức Thắng, hiệu đính HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** [Tát-giá](/tra-cuu/saccaka/) (bản Hán còn gọi là "Hỏa chủng cư sĩ"), nhà tranh luận kiêu hãnh ở [Tỳ-xá-ly](/tra-cuu/vesali/), nghe Tôn giả A-thấp-ba-thệ ([Assaji](/tra-cuu/kieu-tran-nhu/)) thuật lại giáo lý "quán [năm uẩn](/tra-cuu/ngu-uan/) là [vô ngã](/tra-cuu/vo-nga/)", liền cho là tà kiến và kéo năm trăm người [Ly-xa](/tra-cuu/vesali/) đến bẻ Đức Phật. Ông chủ trương **"sắc là con người, là ngã"**. Đức Phật hỏi ngược: một ông vua còn có quyền sai khiến trong nước mình, vậy ông có **tự tại** bắt sắc "phải thế này, đừng thế kia" không? Tát-giá cứng họng, im lặng đến ba lần, đến mức thần Kim cương hiện chày lửa trên đầu. Qua chuỗi **[vô thường](/tra-cuu/vo-thuong/) → [khổ](/tra-cuu/kho/) → [vô ngã](/tra-cuu/vo-nga/)**, chính ông phải nhận năm uẩn không phải là ngã; Đức Phật ví ông như thân cây chuối chẻ ra không tìm thấy lõi. Cuối cùng Tát-giá thỉnh Phật thọ thực, và Đức Phật phân định rạch ròi: phước của năm trăm Ly-xa (cúng qua tay Tát-giá — người còn tham–sân–si) khác với phước của chính Tát-giá (cúng lên bậc đã ly tham–sân–si).

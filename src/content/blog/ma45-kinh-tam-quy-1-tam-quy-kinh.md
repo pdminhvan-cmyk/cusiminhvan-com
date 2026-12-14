@@ -16,6 +16,7 @@ faq:
   - { q: "MA45 tương đương kinh Pāḷi nào?", a: "SuttaCentral ghi MA45 tương đương đầy đủ với AN6.50, AN7.65, AN10.3, AN10.4, AN11.3, AN11.4, AN5.168, AN5.21, AN5.22, AN5.24, AN8.81 và SA495. Gần nhất về đề tài là AN7.65 (Hirīottappasutta). Không có kinh Trung Bộ tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 45 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.65 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">慚愧經</span> <span class="hanviet-inline">(tàm quý kinh)</span> (*Kinh Tàm Quý*), kinh thứ nhất trong hai kinh cùng tên. [Đức Phật](/tra-cuu/duc-phat/) dạy: thiếu [tàm quý](/tra-cuu/tam-quy/) thì hại ái kính, hại [tín](/tra-cuu/tin-saddha/), hại [chánh tư duy](/tra-cuu/chanh-tu-duy/), rồi hại [chánh niệm](/tra-cuu/chanh-niem/) và cả chuỗi đến Niết-bàn. **Không có kinh Trung Bộ tương đương.**

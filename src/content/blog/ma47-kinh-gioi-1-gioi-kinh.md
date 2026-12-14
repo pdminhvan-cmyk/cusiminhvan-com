@@ -16,6 +16,7 @@ faq:
   - { q: "MA47 tương đương kinh Pāḷi nào?", a: "SuttaCentral ghi MA47 tương đương đầy đủ với AN10.3, AN11.3, AN10.4, AN11.4, AN5.168, AN5.21, AN5.22, AN5.24, AN6.50, AN7.65, AN8.81 và SA495. Gần nhất về nội dung là AN10.3 (Paṭhamaupanisasutta). Không có kinh Trung Bộ tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 47 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN10.3 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">戒經</span> <span class="hanviet-inline">(giới kinh)</span> (*Kinh Giới*) chỉ có 110 chữ Hán. [Đức Phật](/tra-cuu/duc-phat/) dạy: phạm giới thì hại cả chuỗi không hối, hân hoan, hỷ, chỉ, lạc, định, thấy như thật, [yếm ly](/tra-cuu/yem-ly/), vô dục, [giải thoát](/tra-cuu/giai-thoat/), [Niết-bàn](/tra-cuu/niet-ban/); [trì giới](/tra-cuu/tri-gioi/) thì cả chuỗi được tu tập. **Không có kinh Trung Bộ tương đương.**

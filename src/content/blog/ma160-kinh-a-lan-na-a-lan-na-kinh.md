@@ -16,6 +16,7 @@ faq:
   - { q: "MA160 có kinh tương đương bên Pāḷi không?", a: "Theo /api/parallels của SuttaCentral, MA160 tương đương AN 7.73, đồng thời có liên hệ với AN 6.54 và AN 7.66. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 40, kinh số 160 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">阿蘭那經</span> <span class="hanviet-inline">(a lan na (nả) kinh)</span> (*Kinh A-lan-na*). Các Tỳ-kheo bàn về sự ngắn ngủi của mạng người. Phật kể chuyện Tôn sư A-lan-na thời người thọ tám vạn tuổi, xuất gia cùng đệ tử và dạy mạng người như sương mai, bọt nước, dòng thác. Vị ấy chính là Phật thuở trước. Kinh khép lại với lời khuyên vào rừng ngồi thiền, đừng phóng dật.

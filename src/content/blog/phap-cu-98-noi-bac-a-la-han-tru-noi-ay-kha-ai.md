@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 98 (Khadiravaniyarevatattheravatthu); Chú 
 heroImage: "/images/posts/phap-cu-98-noi-bac-a-la-han-tru-noi-ay-kha-ai-hero-v1.webp"
 heroAlt: "Pháp Cú 98 — một vị sa-môn ngồi thiền giữa rừng keo gai, nơi hoang vu hóa khả ái"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trưởng lão Revata — em út của ngài Xá-lợi-phất — bỏ đám cưới lúc bảy tuổi để đi tu, rồi vào ở một khu rừng keo gai góc ba mươi dặm và chứng [A-la-hán](/tra-cuu/a-la-han/) tại đó. Khi [Đức Phật](/tra-cuu/duc-phat/) ghé thăm, có vị tăng chê rừng gai trắng xấu xí, có vị lại khen đẹp như cung trời. Về đến [Kỳ Viên](/tra-cuu/ky-vien/), Ngài nói bài kệ Pháp Cú 98: **làng mạc hay rừng núi, thung lũng hay đồi cao — nơi nào bậc A-la-hán trú, đất ấy thật khả ái.**

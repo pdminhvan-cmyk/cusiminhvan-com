@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.2.8, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.2.8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Hội Chúng Không Bị Chia Rẽ* (<span class="pali">Abhejja&shy;parisa&shy;pañha</span>). Câu hỏi kết thúc Phẩm Không Bị Chia Rẽ: nếu hội chúng của Như Lai không bị chia rẽ, sao Devadatta tách được năm trăm tỳ khưu? Nāgasena đáp: đó là sức của kẻ chia rẽ, như sóng tách thuyền, gió làm gãy cây; còn hội chúng không bao giờ bị chia rẽ vì lỗi của Như Lai.

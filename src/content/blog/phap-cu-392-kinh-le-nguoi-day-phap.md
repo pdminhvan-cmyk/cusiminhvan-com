@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 392 (Sāriputtattheravatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-392-kinh-le-nguoi-day-phap-hero-v1.webp"
 heroAlt: "Pháp Cú 392 - Tôn giả Xá-lợi-phất chắp tay cung kính hướng về phương xa nơi vị thầy đầu tiên ở"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả [Xá-lợi-phất](/tra-cuu/sariputta/) luôn hướng về nơi Tôn giả Ác Bệ ở mà kính lễ, bị hiểu lầm là lễ bốn phương. [Đức Phật](/tra-cuu/duc-phat/) dạy: **từ ai mình biết được chánh pháp do bậc Chánh Giác thuyết giảng, hãy kính lễ vị ấy như phạm chí thờ lửa.**

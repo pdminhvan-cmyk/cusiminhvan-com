@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.4.9, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.4.9/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Không Sợ Hãi của Bậc Lậu Tận* (<span class="pali">Arahanta&shy;abhāyana&shy;pañha</span>). Câu hỏi đối chọi: A-la-hán đã lìa sợ hãi, sao năm trăm vị lậu tận tản đi khi voi Dhanapālaka lao đến Phật, chỉ còn Ānanda ở lại? Nāgasena đáp: nhân của sợ hãi đã dứt, như đại địa không sợ khi bị đào; các vị tránh ra vì thấy lợi ích: để đức tính của Ānanda được thể hiện.

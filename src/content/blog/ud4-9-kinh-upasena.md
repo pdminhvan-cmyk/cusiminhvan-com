@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 4.9 có kinh tương đương không?", a: "Theo SuttaCentral: Kinh Tập 3.12 (Kinh Quán Xét Hai Khía Cạnh), bản Hán T212, T213 và Udānavarga 16, 32." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Upasena* (<span class="pali">Upasenasutta</span>). Tôn giả Upasena tự quán: "Hiền thiện là mạng sống của ta. Hiền thiện là sự chết của ta". Lời cảm hứng: "Ai sống không nhiệt não Khi chết không sầu muộn".

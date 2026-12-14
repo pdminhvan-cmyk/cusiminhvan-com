@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 3.1 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 32 (Bhikṣuvarga, bản Phạn) và bản Hán T212, T213. Trên site chưa có các bản này." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Quả Của Nghiệp* (<span class="pali">Kammavipākajasutta</span>). Một Tỳ-kheo "chịu đựng sự đau đớn, kết quả của nghiệp về trước", vẫn "chánh niệm, tỉnh giác, không có sầu não". Lời cảm hứng: "Tỷ-kheo bỏ mọi nghiệp, Tẩy sạch bụi làm trước".

@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 26 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti26"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Bố Thí* (<span class="pali">Dānasutta</span>). Kinh nói vì sao người ta keo kiệt: vì không biết quả dị thục "của sự san sẻ bố thí".

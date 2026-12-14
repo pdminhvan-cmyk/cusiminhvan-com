@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 270 (Bālisikavatthu); Chú giải Pháp Cú"
 heroImage: "/images/posts/phap-cu-270-con-sat-hai-dau-goi-hien-thanh-hero-v1.webp"
 heroAlt: "Pháp Cú 270 - người đánh cá buông cần câu đứng bên bờ nước, Đức Phật và chư tăng dừng lại trên đường gần đó"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Người đánh cá tên Ariya (Cao Quí) mong Đức Phật hỏi tên mình. [Đức Phật](/tra-cuu/duc-phat/) dạy: **còn sát hại sinh linh thì đâu được gọi là Hiền thánh; không hại mọi hữu tình mới được gọi là Hiền thánh.**

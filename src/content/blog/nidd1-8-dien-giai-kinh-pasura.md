@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Kinh Pasūra* (<span class="pali">Pasūra&shy;sutta&shy;niddesa</span>). Bài diễn giải thứ tám đi qua mười một câu kệ của Kinh Pasūra (Snp 4.8). Kinh tả tâm lý của người tranh luận: tự nhận "chỉ ở đây là trong sạch", chen vào hội chúng gọi nhau là ngu, thắng thì kiêu, thua thì buồn. Hình ảnh trung tâm là dũng sĩ đi tìm đối thủ mà không có ai để đấu.

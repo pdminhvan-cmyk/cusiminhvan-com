@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-dia-tang-05-hero-v1.webp"
 heroAlt: "Kinh Địa Tạng phần 5/8 - chữ Hán 利益存亡品, nhan Đại Thừa"
 source: "CBETA, T13, no. 412 (Thực-xoa-nan-đà dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">利益存亡品</span> <span class="hanviet-inline">(Lợi ích tồn vong phẩm)</span> và <span class="han">閻羅王眾讚歎品</span> <span class="hanviet-inline">(Diêm La vương chúng tán thán phẩm)</span>. Phẩm 7 là phẩm "thực tế" nhất của kinh: làm gì, và **không** làm gì, khi người thân qua đời. Phẩm 8 dùng ví dụ người lạc đường để nói vì sao chúng sinh cứ quay lại chốn khổ.

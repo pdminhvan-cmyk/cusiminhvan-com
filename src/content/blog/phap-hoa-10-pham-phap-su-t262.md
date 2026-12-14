@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-10-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 10/28 - chữ Hán 法師品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">法師品</span> <span class="hanviet-inline">(Pháp Sư phẩm)</span> chuyển trọng tâm từ chuyện thọ ký sang người **giữ gìn và truyền trao kinh** sau khi Phật diệt độ. Phẩm có hai hình ảnh nổi tiếng: người khát **đào giếng nơi gò cao**, thấy đất khô rồi đất ướt, biết nước đã gần; và lời dạy người giảng kinh phải **vào nhà Như Lai, mặc áo Như Lai, ngồi tòa Như Lai** - tức từ bi, nhẫn nhục và thấy các pháp là không.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe6). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Tóm Lược Ý Nghĩa Của Kinh (phần 3)* (<span class="pali">Sutt&shy;attha&shy;samuccaya</span>). Phần 3 của lãnh vực thứ sáu là mặt đối xứng của phần 2: chín thuật ngữ thiện. Sách định nghĩa chỉ tịnh và minh sát (kèm cách giải nghĩa chữ vipassanā), gọi chúng là hai phương thuốc cho hai căn bệnh vô minh và hữu ái, ghép ba thiện căn với tám chi Đạo, nêu hệ quả của bốn tưởng và cho mỗi thuật ngữ một tướng trạng, một nền tảng.

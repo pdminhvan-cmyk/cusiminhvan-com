@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja71 đến ja80). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01b.htm; Pāḷi Mahāsaṅgīti ja71 đến ja80 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Cây Varaṇa, Ja 71-80* (<span class="pali">Varuṇavagga</span>). Phẩm thứ tám của Nhóm Một Kệ Ngôn: mười chuyện, mỗi chuyện một bài kệ. Các bài kệ nói về việc cần làm trước mà để sau, người vô ơn không bao giờ thỏa, giá trị của bà con như cây trong rừng, lời cầu mưa của con cá, tâm từ bi không sợ hãi, mười sáu giấc mộng lớn và kẻ khoác lác.

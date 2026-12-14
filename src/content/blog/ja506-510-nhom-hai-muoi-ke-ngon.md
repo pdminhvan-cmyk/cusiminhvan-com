@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja506 đến ja510). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-20b.htm; Pāḷi Mahāsaṅgīti ja506 đến ja510 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Hai Mươi Kệ Ngôn, Ja 506-510* (<span class="pali">Vīsatinipāta</span>). Phần cuối Nhóm Hai Mươi Kệ Ngôn, 145 bài kệ. Rồng chúa Campeyya có cung điện tuyệt đẹp vẫn tu khổ hạnh để được làm người; hoàng tử từ cõi Phạm Thiên bị cám dỗ rồi tự thấy lỗi; năm bậc nhân sĩ bàn nên tỏ bí mật với ai; gia đình Hatthipāla lần lượt xuất gia; và vương tử lớn lên trong nhà sắt nói vì sao phải tu.

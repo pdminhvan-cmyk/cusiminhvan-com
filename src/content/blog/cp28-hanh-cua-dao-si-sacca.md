@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 28 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp28/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp28/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp28"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Đạo sĩ Sacca* (<span class="pali">Sacca&shy;tāpasa&shy;cariya</span>). Bài chỉ có một kệ: khi Bồ-tát là đạo sĩ khổ hạnh tên Sacca, Ngài hộ trì thế gian bằng sự chân thật và làm cho mọi người hợp nhất. Thân bài không kể thêm tình tiết.

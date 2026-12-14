@@ -12,6 +12,7 @@ heroImage: "/images/posts/ma72-hero-v3.webp"
 heroAlt: "Kinh Trường Thọ Vương Bổn Khởi — Trung A-hàm 72, bản Hán tạng tương đương MN128"
 source: "SuttaCentral — MA 72 長壽王本起經 (Taishō T26, tr. 532c10–539b10) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">長壽王本起經</span> <span class="hanviet-inline">(Trường Thọ Vương bản khởi kinh)</span> — **Trung A-hàm 72**, tương đương [MN128 — Kinh Tùy Phiền Não](/blog/mn128-kinh-tuy-phien-nao/). Tăng chúng [Câu-xá-di (Kosambī)](/tra-cuu/kosambi/) cãi vã; [Đức Phật](/tra-cuu/duc-phat/) kể **truyện vua Trường Thọ** nước Câu-sa-la bị vua Phạm-ma-đạt-đa giết, và con là **Trường Sanh** — khi gươm đã kề cổ kẻ thù — nhớ lời cha trăng trối "**chớ khởi oán kết, hãy thực hành nhân từ**" mà tha, nhờ vậy được trả nước. Các Tỳ-kheo vẫn không nghe; Đức Phật nói kệ rồi đi: ghé Tôn giả **Bà-cửu**, gặp **con voi chúa** sống một mình trong rừng Hộ tự, rồi đến ba Tôn giả [A-na-luật-đà](/tra-cuu/anuruddha/), [Nan-đề](/tra-cuu/nandiya/), [Kim-tì-la](/tra-cuu/kimbila/) sống [hòa hợp](/tra-cuu/hoa-hop/) "như nước với sữa". Ở đó Ngài dạy **mười một tai hoạn của tâm** làm "ánh sáng thấy sắc" trong thiền tắt mất, ba định chuyển hướng qua lại, và tri kiến giải thoát.

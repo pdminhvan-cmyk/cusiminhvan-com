@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.1.1, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.1.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Không Thọ Nhận Cúng Dường* (<span class="pali">Katādhikāra&shy;saphala&shy;pañha</span>). Câu hỏi đối chọi đầu tiên: nếu đức Phật nhận cúng dường thì chưa Niết Bàn, nếu đã Niết Bàn thì cúng dường không có quả. Nāgasena dùng lửa, gió, tiếng trống, mặt đất, nghiệp và chuyện Dạ-xoa Nandaka để chỉ ra cúng dường bậc đã Niết Bàn vẫn có quả.

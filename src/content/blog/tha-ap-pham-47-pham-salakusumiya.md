@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap463 đến tha-ap472, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap463 đến tha-ap472 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap463 đến tha-ap472"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Sālakusumiya (Tha-ap 463-472)* (<span class="pali">Sālakusumiyavagga</span>). Phẩm thứ bốn mươi bảy của phần Trưởng Lão (Sālakusumiyavagga), gồm 10 ký sự (Tha-ap 463-472): hoa sālā, hoa campaka, nước thơm cúng giàn hỏa thiêu, cây cầu, quạt hoa nhài, trái avaṇṭa, trái mít, trái sung, kệ ngợi ca đức Phật và lời giải thích điềm động đất.

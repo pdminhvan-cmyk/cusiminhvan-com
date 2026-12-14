@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 194 (Sambahulabhikkhuvatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-194-vui-thay-phat-ra-doi-phap-duoc-giang-tang-hoa-hop-hero-v1.webp"
 heroAlt: "Pháp Cú 194 — chư tỳ-kheo vân tập hòa hợp nghe Đức Phật thuyết pháp trong giảng đường Kỳ Viên"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Năm trăm vị tỳ-kheo ngồi trong giảng đường [Kỳ Viên](/tra-cuu/ky-vien/) bàn nhau: trong đời này, cái gì mới thật là an lạc? Người bảo vương quyền, người bảo dục lạc, người bảo cái ăn. [Đức Phật](/tra-cuu/duc-phat/) nghe được, đến dạy rằng mọi thứ ấy vẫn buộc trong vòng khổ luân hồi — rồi nói bài kệ Pháp Cú 194: **vui thật là Phật ra đời, là Pháp được giảng, là Tăng hòa hợp, và là sự cùng nhau tu tập trong hòa hợp.**

@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 7.9 có kinh tương đương không?", a: "SuttaCentral ghi các bản tương đương trong Udānavarga phẩm 17 (Nước) và các bản Hán T212, T213. Trên site chưa có bài tương đương." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud7.9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Cái Giếng* (<span class="pali">Udapānasutta</span>). Dân làng Thūṇa lấp giếng để chư Tăng không có nước; giếng tự phun cỏ trấu khi Tôn giả Ānanda đến. Đức Phật nói: "Cần làm gì với giếng, Khi nước có cùng khắp".

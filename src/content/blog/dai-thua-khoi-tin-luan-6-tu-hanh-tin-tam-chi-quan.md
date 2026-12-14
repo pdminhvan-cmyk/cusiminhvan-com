@@ -16,6 +16,7 @@ faq:
   - { q: "Khởi tín luận nói gì về niệm Phật A-di-đà?", a: "Với người mới học sợ tín tâm khó thành, luận nêu phương tiện chuyên niệm Phật A-di-đà, hồi hướng thiện căn nguyện sinh về cõi Cực Lạc, thường thấy Phật nên không thối lui." }
 source: "CBETA, T32, no. 1666 (Bồ-tát Mã Minh tạo, Ngài Chân Đế dịch) · Việt: Chân Hiền Tâm dịch và giải (thientruclam.info)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">若止觀不具，則無能入菩提之道</span> <span class="hanviet-inline">(nhược chỉ quán bất cụ, tắc vô năng nhập Bồ-đề chi đạo)</span> Phần cuối của Khởi tín luận chuyển từ lý thuyết sang thực hành: bốn thứ tín tâm, năm môn tu, chỉ và quán phải đi cùng nhau, và cho người sợ thối lui thì có phương tiện chuyên niệm Phật. Luận khép lại bằng lời khuyên đọc, nghĩ và tu theo.

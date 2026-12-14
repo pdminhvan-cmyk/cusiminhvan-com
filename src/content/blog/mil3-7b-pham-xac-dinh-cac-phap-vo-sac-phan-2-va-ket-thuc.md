@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil3.7.9, mil3.7.10, mil3.7.11, mil3.7.12, mil3.7.13, mil3.7.14, mil3.7.15, mil3.7.16, mil3.8, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil3.7.9, mil3.7.10, mil3.7.11, mil3.7.12, mil3.7.13, mil3.7.14, mil3.7.15, mil3.7.16, mil3.8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Xác Định Các Pháp Vô Sắc (phần 2) và Kết Thúc* (<span class="pali">Arūpa&shy;dhamma&shy;vavatthāna&shy;vagga 9-16</span>). Tám câu cuối của Phẩm Xác Định Các Pháp Vô Sắc (đi đến cõi xa bằng năng lực tâm, xương dài trăm do-tuần, ngưng hơi thở, biển và vị mặn, cắt vật vi tế, không có linh hồn, việc khó của đức Phật) và đoạn kết Mil 3.8 khép phần Câu Hỏi của Đức Vua Milinda.

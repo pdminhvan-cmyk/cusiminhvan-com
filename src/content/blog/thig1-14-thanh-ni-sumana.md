@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 1.14 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.14." }
 source: "SuttaCentral - Therīgāthā 1.14 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ thứ mười bốn của *Trưởng Lão Ni Kệ* là của Thánh ni Sumanā: thấy các giới là khổ, "chớ đi đến sự sanh lần nữa", buông ước muốn ở hiện hữu để sống an tịnh.

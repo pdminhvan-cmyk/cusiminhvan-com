@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 119–120 (Anāthapiṇḍikaseṭṭhivatt
 heroImage: "/images/posts/phap-cu-119-120-ac-lanh-chua-chin-chua-thay-qua-hero-v1.webp"
 heroAlt: "Pháp Cú 119–120 — trưởng giả Cấp Cô Độc đứng lặng trong kho của cạn kiệt, vị nữ thần nơi cổng hiện bóng, biểu tượng cho nghiệp ác lành chờ ngày chín"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** [Trưởng giả Cấp Cô Độc](/tra-cuu/savatthi/) tiêu gần hết gia sản cho Tăng đoàn ở [Kỳ Viên](/tra-cuu/ky-vien/), đến lúc khánh kiệt vẫn cúng dường. Một nữ thần ngụ nơi cổng nhà xui ông ngừng bố thí, bị ông đuổi đi; về sau cô sám hối, gom lại của cải tản mát cho ông rồi xin lỗi [Đức Phật](/tra-cuu/duc-phat/). Nhân đó Ngài nói kệ Pháp Cú 119–120: **kẻ ác vẫn thấy an lành khi [ác nghiệp](/tra-cuu/nghiep/) chưa chín, người lành vẫn gặp trắc trở khi thiện nghiệp chưa chín — đến khi quả chín, mỗi bên mới thật sự thấy quả của mình.**

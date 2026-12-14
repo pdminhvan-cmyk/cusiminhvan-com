@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma20/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 4. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 4, kinh số 20 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu SN42.13 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">波羅牢經</span> <span class="hanviet-inline">(ba la lao kinh)</span> (*Kinh Ba-la-lao*) là kinh cuối phẩm Nghiệp tương ứng và cuối quyển 4. Ba-la-lao Già-di-ni nghe đồn [Đức Phật](/tra-cuu/duc-phat/) <span class="han">知幻是幻</span> <span class="hanviet-inline">(tri huyễn thị huyễn)</span>. Đức Phật đáp: biết huyễn thuật không có nghĩa là kẻ làm huyễn. Rồi kinh bàn hai việc: quả báo của [nghiệp](/tra-cuu/nghiep/) không nhất thiết đến ngay đời này; và trước bốn luận sư nói trái nhau, có một phép định tên là viễn ly giúp dứt [nghi](/tra-cuu/nghi/). Kinh tương đương SN42.13; **không có kinh Trung Bộ tương đương**.

@@ -16,6 +16,7 @@ faq:
   - { q: "MA96 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, MA96 tương đương AN10.55 (Tăng Chi Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 23, kinh số 96 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">無經</span> <span class="hanviet-inline">(vô kinh)</span> (*Kinh Vô*). Tôn giả Xá-lợi-phất dạy tỳ-kheo tự đặt câu hỏi "ta có hay không có" từng phiền não và từng thiện pháp. Còn phiền não thì gấp rút diệt, đã sạch thì gấp rút giữ, cả hai đều **như người cứu lửa cháy đầu**. Kinh cuối của phẩm Uế, quyển 23.

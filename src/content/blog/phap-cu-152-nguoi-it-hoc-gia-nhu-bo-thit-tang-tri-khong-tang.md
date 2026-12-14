@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 152 (Lāḷudāyītheravatthu); Chú giải
 heroImage: "/images/posts/phap-cu-152-nguoi-it-hoc-gia-nhu-bo-thit-tang-tri-khong-tang-hero-v1.webp"
 heroAlt: "Pháp Cú 152 — một con bò đực già bên thửa ruộng cày, biểu tượng cho người ít học chỉ lớn thân xác mà trí tuệ không tăng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trưởng lão Lāḷudāyī (Ca-lưu-đà-di) có tật nói pháp sai chỗ — đám tang thì đọc lời chúc phúc, lễ mừng lại đọc kệ tang tế, và tự ông cũng không biết mình lỡ lời. Các tỳ-kheo bạch lại, [Đức Phật](/tra-cuu/duc-phat/) kể rằng chuyện này đã có từ một kiếp xưa ở [Ba-la-nại](/tra-cuu/ba-la-nai/), rồi nói kệ Pháp Cú 152: **người ít nghe kém học thì chỉ lớn già như con bò đực — da thịt mỗi ngày một dày thêm, còn trí tuệ thì không hề lớn lên.**

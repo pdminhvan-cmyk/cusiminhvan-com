@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma203-hero-v1.webp"
 heroAlt: "Cư sĩ Bô-đa-lị mặc áo trắng, quấn khăn trắng, chống gậy cầm dù đến đứng trước Đức Phật trong khu rừng xoài Ba-hòa-lị — Kinh Bô-đa-lị, MA203"
 source: "SuttaCentral — MA 203 (晡利多經), Hán Taishō T26 tr. 773a–775b (Saṅghadeva dịch) + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại Na-nan-đại, trong khu rừng xoài của Ba-hòa-lị, một cư sĩ tên <span class="han">晡利多</span> <span class="hanviet-inline">(Bô-lợi-đa)</span> (Bô-đa-lị) ăn mặc đầy đủ thế tục đến gặp [Đức Phật](/tra-cuu/duc-phat/). Ông phật ý khi bị gọi là "cư sĩ", vì tự cho đã "đoạn tục" — giao hết tài vật cho con, sống vô vi vô cầu. Phật chỉ ra rằng đoạn tục *trong Thánh pháp luật* khác hẳn: trước là **tám chi giới** (từ bỏ sát sanh cho đến tăng thượng mạn), xa hơn là **tám ví dụ về dục** — bộ xương khô, miếng thịt, bó đuốc, hầm lửa, rắn độc, giấc mộng, của vay mượn, cây đầy trái — rồi tu [bốn thiền](/tra-cuu/thien-jhana/) đến đoạn tận [lậu hoặc](/tra-cuu/lau-hoac/) và thấy [bốn Thánh đế](/tra-cuu/tu-dieu-de/). Nghe xong, Bô-đa-lị **đắc pháp nhãn** ngay tại chỗ và xin quy y. Bản này tương đương [MN54 - Kinh Potaliya](/blog/mn54-kinh-potaliya-potaliya/).

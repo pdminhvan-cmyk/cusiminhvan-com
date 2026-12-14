@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy ở đâu?", a: "Bản dịch HT. Thích Minh Châu đăng trên SuttaCentral: suttacentral.net/kp1/vi/minh_chau. Pāḷi lấy bản Mahāsaṅgīti cùng trang." }
 source: "SuttaCentral - Khuddakapāṭha 1 (Pāḷi Mahāsaṅgīti) + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Quy* (<span class="pali">Saraṇattaya</span>) là bài mở đầu Tiểu Tụng, tập đầu tiên của Tiểu Bộ. Chỉ có chín câu: quy y Phật, Pháp, Tăng, đọc ba lượt. Đây là lời người con Phật đọc mỗi ngày, và cũng là cửa vào mọi bài tụng phía sau.

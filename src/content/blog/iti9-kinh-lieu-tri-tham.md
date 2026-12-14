@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 9 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Liễu Tri Tham* (<span class="pali">Lobhapariññāsutta</span>). Kinh thứ chín áp khuôn liễu tri của Iti 7 vào tham, đề tài đã gặp ở Iti 1: "Này các Tỷ-kheo, ai thắng tri liễu tri Tham, ở đây tâm ly tham, từ bỏ, thời có thể diệt được khổ đau."

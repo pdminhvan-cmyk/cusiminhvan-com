@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 3.2 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps3.2/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps3.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps3.2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Thần Thông* (<span class="pali">Iddhi&shy;kathā</span>). Chuyên luận định nghĩa thần thông là sự thành tựu, rồi kể mười loại: từ thần thông chú nguyện (một hóa nhiều, đi xuyên tường, đi trên nước) đến thần thông bậc Thánh, thần thông do nghiệp, do phước, do chú thuật, và thành tựu do nỗ lực đúng đắn.

@@ -16,6 +16,7 @@ faq:
   - { q: "Thuyết chủng tử của Kinh lượng bộ liên quan gì đến Duy Thức?", a: "Duy Thức tiếp nhận khái niệm chủng tử và đặt nó trong thức A-lại-da; Thành duy thức luận bàn kỹ sáu nghĩa của chủng tử." }
 source: "CBETA, T29, no. 1558 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch); Phạn: GRETIL Abhidharmakośakārikā; bản Việt của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu-xá luận* phẩm thứ năm nói phiền não dưới tên *tùy miên* (anuśaya): gốc của các hữu, sáu hay bảy loại. Đoạn đáng chú ý nhất là chỗ Bồ-tát Thế Thân khen Kinh lượng bộ: tùy miên là phiền não đang ngủ, tức chủng tử.

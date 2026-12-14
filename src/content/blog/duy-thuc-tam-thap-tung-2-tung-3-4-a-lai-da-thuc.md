@@ -14,6 +14,7 @@ faq:
   - { q: "Khi nào A-lại-da được xả?", a: "Câu cuối tụng 4 nói đến quả vị A-la-hán thì xả. Theo cách giải thích của Thành duy thức luận, cái xả là tên gọi A-lại-da gắn với sự chấp ngã, không phải dòng thức đoạn diệt." }
 source: "CBETA, T31, no. 1586 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) · Bản Việt HT. Thích Thiện Hoa (anphat.org)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">阿賴耶識</span> <span class="hanviet-inline">(A-lại-da thức)</span> Tụng 3-4 mô tả thức năng biến thứ nhất. A-lại-da là thức dị thục, chứa chủng tử của mọi pháp; đối tượng và cách nó nắm giữ thân, thế giới rất vi tế, khó biết; nó luôn đi cùng năm tâm sở biến hành, chỉ có xả thọ, thuộc tính vô phú vô ký; nó trôi liên tục như dòng thác và đến A-la-hán thì xả.

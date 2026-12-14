@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil3.2.1, mil3.2.2, mil3.2.3, mil3.2.4, mil3.2.5, mil3.2.6, mil3.2.7, mil3.2.8, mil3.2.9, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil3.2.1, mil3.2.2, mil3.2.3, mil3.2.4, mil3.2.5, mil3.2.6, mil3.2.7, mil3.2.8, mil3.2.9/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Hành Trình* (<span class="pali">Addhāna&shy;vagga</span>). Chín câu hỏi của Phẩm Hành Trình xoay quanh tái sanh: tính liên tục không đồng nhất, người không tái sanh tự biết, trí và tuệ, thọ của bậc A-la-hán, thọ lạc, danh sắc tái sanh và nghiệp, danh và sắc nương nhau, và “hành trình” quá khứ, hiện tại, vị lai.

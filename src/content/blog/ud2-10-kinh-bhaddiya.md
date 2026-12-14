@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 2.10 có kinh tương đương không?", a: "Có. Câu đầu bài kệ gần với Kinh Rắn (Snp 1.1) trên site; chuyện Bhaddiya còn có trong Luật Tạng, Tiểu Phẩm phần Phá Tăng, và Udānavarga 30." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Bhaddiya* (<span class="pali">Bhaddiyasutta</span>). Tôn giả Bhaddiya ở rừng thường nói: "Ôi, an lạc thay! Ôi, an lạc thay!" Ngày trước làm vua, "con vẫn sống sợ hãi, hồi hộp, run sợ, hoảng sợ". Lời cảm hứng: "Vị ấy thoát sợ hãi, An lạc, không sầu muộn".

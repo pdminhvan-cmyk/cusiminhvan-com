@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 25 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv25/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv25/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv25"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ của Ubbarī* (<span class="pali">Ubbaripetavatthu</span>). Hoàng hậu Ubbarī khóc bên giàn thiêu: "Ôi Brahmadatta!" Vị ẩn sĩ hỏi: "Tám mươi sáu ngàn người có tên là Brahmadatta đã được thiêu đốt ở đài hỏa táng này, nàng sầu muộn cho ai trong số những người ấy?" Nàng tỉnh ngộ, xuất gia, tu tâm từ và "đã đi đến thế giới Phạm Thiên."

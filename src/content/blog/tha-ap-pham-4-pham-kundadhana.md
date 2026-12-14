@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap33 đến tha-ap42, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap33 đến tha-ap42 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap33 đến tha-ap42"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Kuṇḍadhāna (Tha-ap 33-42)* (<span class="pali">Kuṇḍadhānavagga</span>). Phẩm thứ tư của phần Trưởng Lão (Kuṇḍadhānavagga), gồm 10 ký sự (Tha-ap 33-42): Kuṇḍadhāna dâng nải chuối và rút thẻ đầu tiên, Sāgata ngợi ca đức Phật, Mahākaccāna xây bảo tọa đá thếp vàng, Kāḷudāyī dâng sen và cơm, Mogharāja ngợi ca trí tuệ và dâng mật ong, cùng năm ký sự ngắn về mía, tỏi, sảnh đường, bánh xe Pháp và cây như ý.

@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja376 đến ja380). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-06.htm; Pāḷi Mahāsaṅgīti ja376 đến ja380 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Gã Chèo Đò, Ja 376-380* (<span class="pali">Avāriyavagga</span>). Năm chuyện đầu của Nhóm Sáu Kệ Ngôn, 33 bài kệ. Lời khuyên "chớ nóng giận" làm đức vua ban thưởng một ngôi làng nhưng khiến gã chèo đò đánh người; Setaketu học về "phương hướng" và giá trị của sự thực hành; vị Độc Giác Darīmukha khuyên vua rời bỏ các dục; núi Neru nơi mọi loài cùng một màu; và nàng Āsaṅkā với niềm ao ước.

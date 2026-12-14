@@ -16,6 +16,7 @@ faq:
   - { q: "Các pháp quán này có trong kinh Pāḷi không?", a: "Có. Kinh MN 62 dạy Rāhula tu từ, bi, bất tịnh, các giới và niệm hơi thở; MN 118 nói riêng về niệm hơi thở; MN 140 phân tích sáu giới." }
 source: "CBETA, T30, no. 1579, q.26-27 (Ngài Huyền Trang dịch); Việt: Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch (kinh.viengiac.info); Pāḷi: SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Thanh văn địa (quyển 21-34) là phần hướng dẫn thiền định chi tiết nhất của luận. Trong bốn loại sở duyên, nhóm *tịnh hạnh sở duyên* gồm năm pháp quán, mỗi pháp trị một loại phiền não trội. Bài này đọc định nghĩa của từng pháp và đặt cạnh các kinh Pāḷi tương ứng.

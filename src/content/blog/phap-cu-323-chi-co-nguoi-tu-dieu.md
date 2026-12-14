@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 323 (Hatthācariyapubbakabhikkhuvatthu); Chú
 heroImage: "/images/posts/phap-cu-323-chi-co-nguoi-tu-dieu-hero-v1.webp"
 heroAlt: "Pháp Cú 323 - bên bờ sông, một người quản tượng huấn luyện voi trong khi vài vị tỳ-kheo đứng nhìn"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một tỳ-kheo vốn là quản tượng mách cách luyện voi bên sông Aciravatī. [Đức Phật](/tra-cuu/duc-phat/) dạy: **chẳng phải loài cưỡi ấy đưa người đến Niết-bàn; chỉ có người tự điều mới đến đích nhờ điều phục.**

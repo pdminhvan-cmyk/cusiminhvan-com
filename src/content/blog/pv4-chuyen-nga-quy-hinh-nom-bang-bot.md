@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 4 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv4/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Hình Nộm Bằng Bột* (<span class="pali">Piṭṭhadhītalikapetavatthu</span>). Bốn bài kệ dạy cách giúp người đã khuất: bố thí hồi hướng, vì "Sự khóc lóc, và sầu muộn, hay sự than vãn khác là không nên", còn cúng dường "được khéo thiết lập ở Hội Chúng" thì có lợi ích lâu dài.

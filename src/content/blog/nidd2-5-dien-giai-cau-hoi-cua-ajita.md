@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Câu Hỏi của Thanh Niên Ajita* (<span class="pali">Ajita&shy;māṇava&shy;pucchā&shy;niddesa</span>). Bài mở đầu Tiểu Diễn Giải, giảng các câu hỏi của thanh niên Ajita (Snp 5.2), người đầu tiên trong mười sáu học trò của Bà-la-môn Bāvarī đến hỏi đức Phật. Bốn câu trả lời đi từ vô minh che phủ thế giới, đến niệm và tuệ chặn dòng chảy, đến sự diệt của danh sắc.

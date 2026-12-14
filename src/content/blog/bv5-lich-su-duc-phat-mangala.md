@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 5 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv5/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Maṅgala* (<span class="pali">Maṅgala&shy;buddha&shy;vaṁsa</span>). Sau Đức Phật Koṇḍañña là Đức Phật Maṅgala, vị có hào quang chiếu sáng mười ngàn thế giới. Bồ Tát khi ấy là Bà-la-môn Suruci, quy y, cúng dường, được thọ ký rồi dâng nhà và xuất gia.

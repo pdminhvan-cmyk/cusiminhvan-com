@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn51-hero-v3.webp"
 heroAlt: "Hai người khách — Pessa và du sĩ Kandaraka — đến trước chúng Tỷ-kheo ngồi im lặng bên hồ sen Gaggarā — Kinh Kandaraka, MN51"
 source: "SuttaCentral — MN 51 (Kandarakasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại Campā, bên hồ sen Gaggarā, du sĩ Kandaraka và Pessa — con trai người huấn luyện voi — đến thăm [Đức Phật](/tra-cuu/duc-phat/). Kandaraka kinh ngạc trước một chúng Tỷ-kheo ngồi im lặng tuyệt đối; Phật đáp rằng trong chúng ấy có bậc [A-la-hán](/tra-cuu/a-la-han/) và bậc [hữu học](/tra-cuu/sekha/) khéo an trú [Bốn Niệm xứ](/blog/mn10-kinh-niem-xu-satipatthana/). Pessa tán thán Bốn Niệm xứ, thú nhận người tại gia chỉ "thỉnh thoảng" giữ được, rồi nhận xét: loài người rối ren khó dò, còn loài thú thì cởi mở dễ thấy. Nhân đó Phật nêu **bốn hạng người** — tự hành khổ mình, hành khổ người, vừa hành khổ mình vừa hành khổ người, và hạng không hành khổ ai cả — Pessa chọn ngay hạng thứ tư rồi cáo bận ra về. Sau khi ông đi, Phật mới phân tích rộng: hạng thứ tư chính là trọn con đường từ giới, [bốn thiền](/tra-cuu/thien-jhana/) đến [ba minh](/tra-cuu/tam-minh/) và đoạn tận [lậu hoặc](/tra-cuu/lau-hoac/).

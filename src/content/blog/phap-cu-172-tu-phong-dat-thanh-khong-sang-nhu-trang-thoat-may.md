@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 172 (Sammajjanattheravatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-172-tu-phong-dat-thanh-khong-sang-nhu-trang-thoat-may-hero-v1.webp"
 heroAlt: "Pháp Cú 172 — vầng trăng ló ra khỏi đám mây, chiếu sáng cảnh tịnh xá trong đêm"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị Tỳ-kheo ở [Kỳ Viên](/tra-cuu/ky-vien/) nổi tiếng siêng năng — suốt ngày cầm chổi quét sân, quét đến mức chê người khác ngồi thiền là "ăn không ngồi rồi". [Trưởng lão Revata](/tra-cuu/revata/) khuyên một câu, ông quay vào quán thân, chẳng bao lâu chứng [A-la-hán](/tra-cuu/a-la-han/) — và thôi quét. [Đức Phật](/tra-cuu/duc-phat/) nói Pháp Cú 172: **ai trước buông lung mà sau không còn phóng dật, người ấy chiếu sáng đời này như trăng ra khỏi mây.**

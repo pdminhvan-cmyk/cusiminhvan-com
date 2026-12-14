@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 3.4 có kinh tương đương Hán tạng không?", a: "/api/parallels ghi SN 7.9 (kệ 467-468), các kệ trong Udana 3.6, Udanavarga 33 và Patna, Gandhari Dharmapada. Không ghi kinh Hán trọn bài. Trừ Snp 1.4, các bài này chưa có trên site." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp3.4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Sundarikabhāradvāja* (<span class="pali">Sundarikabhāradvājasutta</span>). Bên sông Sundarikā, vị Bà-la-môn cúng tế lửa xong tìm người ăn phần cúng còn lại, gặp đức Phật và hỏi "Ông thuộc dòng dõi nào?" Đức Phật đáp: "Chớ hỏi về dòng giống, hãy hỏi về tánh hạnh," rồi nói một chuỗi kệ kết bằng "đức Như Lai xứng đáng phần bánh cúng tế."

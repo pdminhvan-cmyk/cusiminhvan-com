@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 5.4 có kinh tương đương không?", a: "Theo /api/parallels: AN 3.32 và AN 4.41 trích bài kệ cuối; ngoài ra là các đoạn giải thích trong Cūḷaniddesa." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp5.4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Puṇṇaka* (<span class="pali">Puṇṇakasutta</span>). Sáu bài kệ hỏi đáp về tế lễ. Đức Thế Tôn đáp rằng người tế lễ không vượt qua sanh và già; vị nào sự dao động là không có ở thế gian, "Ta nói rằng: ‘Vị ấy đã vượt qua sanh và già.’"

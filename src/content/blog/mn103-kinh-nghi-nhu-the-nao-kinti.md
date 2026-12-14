@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn103-hero-v1.webp"
 heroAlt: "Thế Tôn ngồi giảng cho chúng Tỷ-kheo trong rừng gần Kusinārā — Kinh Nghĩ Như Thế Nào, MN103"
 source: "SuttaCentral — MN 103 (Kintisutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Kusinārā](/tra-cuu/kusinara/), trong rừng Baliharaṇa, [Thế Tôn](/tra-cuu/duc-phat/) hỏi các Tỷ-kheo: các ông có nghĩ Ta thuyết pháp vì bốn thứ lợi dưỡng — y áo, đồ khất thực, sàng tọa, thành bại — không? Chúng Tăng thưa không: Thế Tôn thuyết pháp vì lòng bi, vì lợi tha. *Chính vì vậy*, Ngài dạy, hãy cùng nhau học [ba mươi bảy phẩm trợ đạo](/tra-cuu/pham-tro-dao/) trong [hòa hợp](/tra-cuu/hoa-hop/), hoan hỷ, không cãi lộn. Rồi Ngài chỉ cách xử lý **ba loại bất đồng** có thể nảy sinh: **bốn trường hợp** hai vị giảng khác nhau về nghĩa và văn; **năm cách giác sát** một người khi họ phạm giới (nên nói hay nên giữ tâm xả); và khi đã nổ ra khẩu hành, hiềm hận thì nhắc nhau rằng không buông bỏ nó thì không chứng được [Niết-bàn](/tra-cuu/niet-ban/). Cuối cùng, nếu được hỏi công hoà giải, vị Tỷ-kheo đáp sao cho không khen mình, không chê người. Các Tỷ-kheo nghe xong hoan hỷ tín thọ.

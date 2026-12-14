@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 85 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 85." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv85/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv85"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Khéo Đặt Xuống* (<span class="pali">Sunikkhitta&shy;vimāna&shy;vatthu</span>). Thiên tử đáp: "Sau khi khéo đặt xuống tràng hoa đã được đặt xuống cẩu thả, sau khi sắp đặt nó ở ngôi bảo tháp của đấng Thiện Thệ, tôi trở nên có đại thần lực và có đại oai lực"

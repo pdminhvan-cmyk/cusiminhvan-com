@@ -14,6 +14,7 @@ faq:
   - { q: "Duy thức có phải nói rằng thế giới không có gì cả?", a: "Không. Tụng 1 nói ngã và pháp là giả thuyết, tức là tên gọi đặt trên những gì thức biến hiện. Cái bị phủ nhận là ngã và pháp có thực thể độc lập ngoài thức, không phải phủ nhận kinh nghiệm." }
 source: "CBETA, T31, no. 1586 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) · Bản Việt HT. Thích Thiện Hoa (anphat.org)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">唯識三十論頌</span> <span class="hanviet-inline">(Duy thức tam thập luận tụng)</span> Hai tụng đầu là cương lĩnh của cả bộ. Người hỏi: nếu chỉ có thức, sao đời và kinh đều nói có ngã, có pháp? Luận chủ đáp: ngã và pháp chỉ là giả nói, các tướng ấy đều nương nơi thức mà biến hiện; cái thức biến hiện ấy có ba loại là dị thục, tư lương và liễu biệt cảnh.

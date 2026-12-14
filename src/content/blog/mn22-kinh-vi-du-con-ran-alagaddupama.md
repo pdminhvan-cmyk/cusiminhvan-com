@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn22-hero-v1.webp"
 heroAlt: "Người bắt rắn dùng gậy có nạng đè cổ con rắn nước — Kinh Ví Dụ Con Rắn, MN22"
 source: "SuttaCentral — MN 22 (Alagaddūpama Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), [Tỳ-kheo](/tra-cuu/tang-gia/) [Ariṭṭha](/tra-cuu/arittha/) — xưa làm nghề bẫy chim ưng — ôm một ác tà kiến: thọ dụng những pháp [Đức Phật](/tra-cuu/duc-phat/) gọi là "chướng ngại" thật ra chẳng chướng ngại gì. Chúng Tăng cật vấn không được, bạch Phật. Thế Tôn gọi Ariṭṭha là "kẻ ngu si", nhắc lại **mười ảnh dụ về các dục** (khúc xương, miếng thịt… đầu rắn) và khẳng định không thể thọ dục mà ngoài dục tưởng, dục tầm. Rồi Ngài dạy hai ví dụ trứ danh: **con rắn nước** — học pháp mà nắm sai thì như bắt rắn ở đuôi, bị cắn chết; **chiếc bè** — pháp là để vượt qua, không phải để vác theo, nên "chánh pháp còn phải bỏ, huống nữa phi pháp". Phần sau Ngài mổ xẻ **sáu kiến xứ**, bốn trường hợp lo âu về cái "không thực có", quán [năm uẩn](/tra-cuu/ngu-uan/) là [vô thường](/tra-cuu/vo-thuong/) – khổ – [vô ngã](/tra-cuu/vo-nga/), mô tả bậc [A-la-hán](/tra-cuu/a-la-han/) qua **năm tên gọi**, bác lời vu Ngài chủ trương đoạn diệt, và khép lại bằng **sáu hạng** hành giả trong "pháp khéo giảng".

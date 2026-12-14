@@ -10,6 +10,7 @@ source: "SuttaCentral - Dhammapada 217 (Pañcasatadārakavatthu); Chú giải Ph
 heroImage: "/images/posts/phap-cu-217-du-gioi-duc-chanh-kien-ton-gia-ca-diep-duoc-cung-banh-hero-v1.webp"
 heroAlt: "Pháp Cú 217 - các thanh niên mang giỏ bánh đảnh lễ Tôn giả Đại Ca-diếp trên đường vào thành Vương Xá"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Năm trăm thanh niên mang bánh đi lễ hội, gặp [Đức Phật](/tra-cuu/duc-phat/) chỉ khẽ chào rồi đi; nhưng vừa thấy [Tôn giả Đại Ca-diếp](/tra-cuu/mahakassapa/) thì dâng hết bánh. Pháp Cú 217: **đủ giới đức, chánh kiến; trú pháp, chứng chân lý; tự làm công việc mình - được quần chúng ái kính.**

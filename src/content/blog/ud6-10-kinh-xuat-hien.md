@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 6.10 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T212, T213 và Udānavarga 29." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud6.10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Xuất Hiện* (<span class="pali">Uppajjantisutta</span>), kinh cuối phẩm Sanh Ra Đã Mù. Đức Phật nói: "Con đôm đốm chiếu sáng, Khi mặt trời chưa mọc".

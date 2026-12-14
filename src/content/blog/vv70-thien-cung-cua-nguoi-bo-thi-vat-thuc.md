@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 70 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 70." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv70/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv70"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Bố Thí Vật Thực* (<span class="pali">Bhikkhādāyaka<wbr>vimānavatthu</span>). Thiên tử đáp: "Tôi, khi là con người ở cõi nhân loại, sau khi nhìn thấy vị tỳ khưu bị run rẩy, mệt nhọc, tôi đã cung cấp trọn phần ăn một ngày, khi ấy tôi đã thực hiện bằng bữa ăn thuộc sở hữu (của mình)."

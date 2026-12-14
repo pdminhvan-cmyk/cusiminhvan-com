@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 2.6 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 30 (bản Phạn). Trên site chưa có bản này." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Người Vợ Có Thai* (<span class="pali">Gabbhinīsutta</span>). Người vợ ba lần nói: "Này Bà-la-môn, hãy đi và đem dầu về. Tôi cần dùng khi sanh con!" Người chồng uống dầu ở kho vua để mang về, rồi đau đớn. Lời cảm hứng: "An lạc thay là người, Không có gì sở hữu".

@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 2.1 có kinh tương đương không?", a: "Có. /api/parallels ghi thi-ap36, thi-ap18 (Trưởng Lão Ni Thí Dụ) và thig5.4. Các bài này chưa có trên site." }
 source: "SuttaCentral - Therīgāthā 2.1 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ mở đầu Nhóm Hai (Dukanipāta) là kệ của Thánh ni Abhirūpanandā: lời đức Thế Tôn dạy "hãy nhìn thấy xác thân là bệnh hoạn", tu vô tướng và dẹp bỏ ngã mạn.

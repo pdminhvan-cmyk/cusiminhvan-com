@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 251 (Pañcaupāsakavatthu); Chú giải Pháp
 heroImage: "/images/posts/phap-cu-251-lua-nao-bang-lua-tham-hero-v1.webp"
 heroAlt: "Pháp Cú 251 - năm cư sĩ ngồi trước Đức Phật, người ngủ gục, người bới đất, người lay cành, người ngó trời, chỉ một người chăm chú nghe"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Năm cư sĩ ngồi nghe pháp: bốn người ngủ gục, bới đất, lay cành, ngó trời, chỉ một người chăm chú. [Đức Phật](/tra-cuu/duc-phat/) giải thích cho [Tôn giả A-nan](/tra-cuu/ananda/) rằng đó là sức kéo của tham, sân, si. Pháp Cú 251: **lửa nào bằng lửa tham, chấp nào bằng sân hận, lưới nào bằng lưới si, sông nào bằng sông ái.**

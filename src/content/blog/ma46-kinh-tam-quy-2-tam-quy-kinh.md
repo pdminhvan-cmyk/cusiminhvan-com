@@ -16,6 +16,7 @@ faq:
   - { q: "MA46 tương đương kinh Pāḷi nào?", a: "SuttaCentral ghi MA46 tương đương đầy đủ với AN5.168, AN5.24, AN10.3, AN10.4, AN11.3, AN11.4, AN5.21, AN5.22, AN6.50, AN7.65, AN8.81 và SA495. AN5.168 cũng do Sāriputta giảng. Không có kinh Trung Bộ tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 46 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.65 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">慚愧經</span> <span class="hanviet-inline">(tàm quý kinh)</span> (*Kinh Tàm Quý*), kinh thứ hai cùng tên. Lần này [Xá-lợi-phất](/tra-cuu/sariputta/) giảng chuỗi [tàm quý](/tra-cuu/tam-quy/), ái kính, [tín](/tra-cuu/tin-saddha/), chánh tư duy, [chánh niệm](/tra-cuu/chanh-niem/)... đến Niết-bàn, và thêm ví dụ cái cây: hỏng vỏ ngoài thì cả cây không thành. **Không có kinh Trung Bộ tương đương.**

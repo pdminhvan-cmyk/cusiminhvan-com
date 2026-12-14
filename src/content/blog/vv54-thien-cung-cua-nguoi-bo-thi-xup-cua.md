@@ -15,6 +15,7 @@ faq:
   - { q: "Vì sao Vv 55 và Vv 56 có cùng câu hỏi với Vv 54?", a: "Pāḷi Vv 54 có ghi chú rằng năm thiên cung kế tiếp được trình bày đầy đủ giống như Vv 54. Vì vậy Vv 55, Vv 56 dùng lại khuôn câu hỏi về thiên cung cao mười hai do-tuần." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv54/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv54"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Bố Thí Xúp Cua* (<span class="pali">Kakkatakarasadayakavimanavatthu</span>). Câu đáp chỉ một bài kệ: "Vật gợi lại ký ức là con cua được gắn ở cánh cửa, có mười chân, đã được hoàn tất, bằng vàng, chói sáng." Thiên cung còn mang dấu vết của việc bố thí đã làm.

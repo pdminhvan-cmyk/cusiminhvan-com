@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 8.4 khác Ud 8.1 thế nào?", a: "Ud 8.1 mô tả Niết-bàn bằng những gì không có ở đó; Ud 8.4 mô tả con đường đi đến: từ chỗ không còn nương tựa, tâm không dao động, rồi dừng mọi đến đi." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud8.4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Niết-bàn Thứ Tư* (<span class="pali">Catutthanibbānapaṭisaṁyuttasutta</span>). Lời cảm hứng: "Cái gì có nương tựa, cái ấy có dao động. Cái gì không nương tựa, cái ấy không dao động."

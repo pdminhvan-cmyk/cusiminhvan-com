@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 15 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp15/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp15/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp15"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Con Trâu Chúa* (<span class="pali">Mahiṁsa&shy;rāja&shy;cariya</span>). Trâu chúa to khỏe nằm nghỉ trong rừng thì bị một con khỉ nhiều lần làm dơ lưng và trán. Dạ-xoa xúi giết khỉ bằng sừng và móng. Trâu từ chối: nổi giận thì đứt giới, thà chết trong sạch còn hơn sống hổ thẹn.

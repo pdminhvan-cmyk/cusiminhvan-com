@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 61 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 61." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv61/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv61"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Long Tượng thứ nhì* (<span class="pali">Dutiyanāgavimānavatthu</span>). Thiên tử kể: "Tôi, khi là con người ở cõi nhân loại, tôi đã là người nam cư sĩ của đấng Hữu Nhãn." Vị ấy giữ trọn năm giới và dâng cúng vật thí dồi dào.

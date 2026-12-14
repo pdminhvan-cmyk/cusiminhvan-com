@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-duoc-su-01-hero-v1.webp"
 heroAlt: "Kinh Dược Sư phần 1/3 - chữ Hán 十二大願, cảnh thiên nhiên tĩnh lặng, nhãn Đại Thừa"
 source: "CBETA, T14, no. 450 (Ngài Huyền Trang dịch) · Bản Việt HT. Thích Trí Quang"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">十二大願</span> <span class="hanviet-inline">(thập nhị đại nguyện)</span> Văn Thù thỉnh Phật nói về một vị Phật ở phương đông tên Dược Sư Lưu Ly Quang, người khi còn tu hạnh Bồ-tát đã phát mười hai đại nguyện. Đọc kỹ, mười hai nguyện ấy là một bản đồ của khổ: thân thể, đói rách, bệnh tật, tà kiến, tù đày, và cách tâm từ bi đáp lại từng thứ khổ đó.

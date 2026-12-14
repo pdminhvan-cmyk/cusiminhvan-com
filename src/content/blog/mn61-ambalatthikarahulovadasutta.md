@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn61-hero-v1.webp"
 heroAlt: "Đức Phật chỉ vào chậu nước chỉ còn chút nước, sa-di La-hầu-la ngồi chắp tay lắng nghe — Kinh Giáo Giới La-hầu-la ở Rừng Āmala, MN61"
 source: "SuttaCentral — MN 61 (Ambalaṭṭhikarāhulovāda Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Khi [Đức Phật](/tra-cuu/duc-phat/) trú ở Trúc Lâm ([Veḷuvana](/tra-cuu/veluvana/)) gần [Vương Xá](/tra-cuu/rajagaha/), Ngài đến chỗ Tôn giả [Rāhula](/tra-cuu/rahula/) (La-hầu-la) ở Ambalaṭṭhikā và dùng ngay chậu nước vừa rửa chân để dạy. Bốn động tác với chậu nước — chừa chút nước, đổ chút nước ấy đi, úp chậu xuống, lật ngửa chậu trống — cho thấy Sa-môn hạnh của người biết mà nói dối, không hổ thẹn, cũng ít ỏi, bị đổ bỏ, bị lật úp, trống rỗng như vậy. Ảnh dụ con voi chiến dám dùng cả cái vòi đi đến kết luận: ai cố ý nói dối mà không hổ thẹn thì không có điều ác nào không làm, nên phải học "dù nói đùa cũng không nói dối". Rồi lấy cái gương làm ví dụ, Ngài dạy phản tỉnh mỗi [nghiệp](/tra-cuu/nghiep/) thân, khẩu, ý ở ba thời — trước khi làm, đang làm, làm xong — tức **chín lần soát xét, mỗi lần hai nhánh**: có hại thì không làm, dừng lại, phát lộ hoặc hổ thẹn; không hại thì làm, làm tiếp, hoan hỷ. Kinh khép lại bằng lời dạy rằng Sa-môn, Bà-la-môn nào trong quá khứ, vị lai, hiện tại đã, sẽ, đang làm thanh tịnh ba nghiệp thì đều làm bằng cách phản tỉnh nhiều lần như vậy, và Rāhula hoan hỷ tín thọ.

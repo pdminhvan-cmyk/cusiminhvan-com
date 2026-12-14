@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 288-289 (Paṭācārāvatthu); Chú giải Ph
 heroImage: "/images/posts/phap-cu-288-289-khong-ai-che-cho-khi-tu-than-den-hero-v1.webp"
 heroAlt: "Pháp Cú 288-289 - tỳ-kheo-ni Paṭācārā ngồi lặng lẽ nghe Đức Phật dạy, con đường mòn dẫn về phía xa"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** [Đức Phật](/tra-cuu/duc-phat/) dạy Paṭācārā: **khi tử thần đến, con cái, cha mẹ, bà con đều không che chở được; biết vậy, bậc trí giữ giới và mau làm sạch con đường đến Niết-bàn.**

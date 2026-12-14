@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 2.4 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps2.4/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps2.4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps2.4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Từ Ái* (<span class="pali">Mettā&shy;kathā</span>). Chuyên luận mở bằng đoạn kinh về mười một lợi ích của từ tâm giải thoát, rồi chia sự lan tỏa từ tâm thành ba loại với 5, 7 và 10 biểu hiện. Phần lớn còn lại chỉ ra năm quyền, năm lực, bảy giác chi và tám chi đạo đều là những gì rèn luyện, tô điểm và nâng đỡ tâm từ.

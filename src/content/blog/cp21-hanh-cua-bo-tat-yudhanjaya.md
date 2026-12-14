@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 21 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp21/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp21/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp21"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Yudhañjaya* (<span class="pali">Yudhañjaya&shy;cariya</span>). Thấy giọt sương mai tan dưới nắng, hoàng tử Yudhañjaya động tâm về sự vô thường, xin cha mẹ cho xuất gia. Vua, hoàng hậu, dân kinh thành và dân các xứ khóc xin Ngài ở lại trị nước, nhưng Ngài rời bỏ tất cả vì quả vị giác ngộ.

@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 3.5 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps3.5/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps3.5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps3.5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Hành Vi* (<span class="pali">Cariyā&shy;kathā</span>). Chuyên luận ngắn nhất của Phân Tích Đạo. Luận kể tám hành vi (<span class="pali">cariyā</span>), nói mỗi hành vi liên quan đến pháp nào và thuộc về hạng người nào, rồi nêu thêm hai nhóm tám hành vi khác.

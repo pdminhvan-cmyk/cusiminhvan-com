@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 203 (Ekaupāsakavatthu); Chú giải Pháp 
 heroImage: "/images/posts/phap-cu-203-doi-an-benh-toi-thuong-niet-ban-lac-toi-thuong-hero-v1.webp"
 heroAlt: "Pháp Cú 203 — người nông dân nghèo ngồi ăn bên chúng Tăng trước khi nghe Đức Phật thuyết pháp"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** [Đức Phật](/tra-cuu/duc-phat/) đi ba mươi dặm tới Alavi chỉ vì một nông dân nghèo có duyên chứng quả. Anh tới muộn, bụng đói meo vì mải tìm bò lạc — Ngài bảo người ta dọn cơm cho anh ăn no trước, rồi mới giảng [Tứ đế](/tra-cuu/tu-dieu-de/). Pháp Cú 203: **đói là bệnh tối thượng, các hành là khổ tối thượng, hiểu đúng như thật thì [Niết-bàn](/tra-cuu/niet-ban/) là lạc tối thượng.**

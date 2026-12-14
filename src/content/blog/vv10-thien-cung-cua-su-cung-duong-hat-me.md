@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 10 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv10/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của sự Cúng Dường Hạt Mè* (<span class="pali">Tiladakkhiṇavimānavatthu</span>). Nàng tiên kể: "Tôi đã nhìn thấy đức Phật, bậc vô nhiễm, thanh tịnh, không bị xao động." Rồi "tôi đã tự tay dâng cúng vật thí, với hạt mè là vật cúng dường, không có dự tính trước".

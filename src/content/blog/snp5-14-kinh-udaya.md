@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 5.14 có kinh tương đương không?", a: "Theo /api/parallels: kệ đầu tương đương Pháp Cú 386 và một kệ trong Snp 3.9, MN 98; hai kệ hỏi đáp về sự giải thoát tương đương AN 3.33; hai kệ cuối có trong Tương Ưng có kệ (Sagāthāvagga)." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp5.14"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Udaya* (<span class="pali">Udayasutta</span>). Bảy bài kệ. "Thế gian có vui thích là sự ràng buộc? Suy tầm là phương tiện xét đoán của nó. Do lìa bỏ tham ái được gọi là ‘Niết Bàn.’"

@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 8 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Liễu Tri Mạn* (<span class="pali">Mānapariññāsutta</span>). Kinh thứ tám áp khuôn liễu tri của Iti 7 vào mạn: "Này các Tỷ-kheo, ai thắng tri liễu tri Mạn, ở đây tâm ly tham, từ bỏ, có thể diệt được khổ đau."

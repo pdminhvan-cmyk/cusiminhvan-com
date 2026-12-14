@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne22, ne23, ne24, ne25, ne26, ne27). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne22, ne23, ne24, ne25, ne26, ne27"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Sự Phối Hợp Các Cách Truyền Đạt Từ Kết Nối Đến Phân Tích* (<span class="pali">Yutti&shy;hāra&shy;sampāta - Vibhatti&shy;hāra&shy;sampāta</span>). Sáu chương ngắn (SC ne22-ne27) áp các cách truyền đạt thứ ba đến thứ tám vào câu kệ thứ hai của Phật Tự Thuyết 4.2: kết nối các vế thành chuỗi nhân quả, tìm nền tảng của từng vế, thấy tướng trạng chung (niệm quyền, chánh kiến), nêu ý định của đức Phật qua chuyện Kokālika, quy về bốn Chân Lý và phân thiện, bất thiện.

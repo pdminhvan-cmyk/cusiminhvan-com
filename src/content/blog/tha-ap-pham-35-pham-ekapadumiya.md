@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap343 đến tha-ap352, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap343 đến tha-ap352 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap343 đến tha-ap352"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Ekapadumiya (Tha-ap 343-352)* (<span class="pali">Ekapadumiyavagga</span>). Phẩm thứ ba mươi lăm của phần Trưởng Lão (Ekapadumiyavagga), gồm 10 ký sự (Tha-ap 343-352): một đóa sen, ba đóa sen xanh, lá cờ, ba hoa kiṅkiṇi, nhà bằng sậy, hoa campaka, sen hồng, nắm cỏ, trái tinduka và một lần chắp tay.

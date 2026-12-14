@@ -10,6 +10,7 @@ source: "SuttaCentral - Dhammapada 224 (Mahāmoggallānapañhavatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-224-ba-viec-lanh-den-gan-thien-gioi-hero-v1.webp"
 heroAlt: "Pháp Cú 224 - Tôn giả Mục-kiền-liên đứng trước cung điện cõi trời, các vị thiên nhân cung kính đón chào"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** [Tôn giả Mục-kiền-liên](/tra-cuu/moggallana/) dạo các cung trời, hỏi từng vị thiên nhân đã làm gì mà được phước báu ấy. Câu trả lời khiến Ngài ngạc nhiên: chỉ là nói thật, nén cơn giận, hay cho một khúc mía. Pháp Cú 224: **nói thật, không phẫn nộ, của ít vẫn cho người xin - nhờ ba việc lành này, người đến gần thiên giới.**

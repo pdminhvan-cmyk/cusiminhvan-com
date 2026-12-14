@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 163 (Saṅghabhedaparisakkanavatthu); Chú 
 heroImage: "/images/posts/phap-cu-163-viec-ac-de-lam-viec-lanh-kho-lam-hero-v1.webp"
 heroAlt: "Pháp Cú 163 — Tăng đoàn bị chia rẽ, Đức Phật ngồi an nhiên giữa nguy cơ phá hòa hợp Tăng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả [A-nan](/tra-cuu/ananda/) vào thành [Vương Xá](/tra-cuu/vuong-xa/) khất thực, giữa đường gặp Đề-bà-đạt-đa tuyên bố từ nay sẽ làm lễ bố-tát và điều hành Tăng sự **riêng**, tách khỏi [Đức Phật](/tra-cuu/duc-phat/) và Tăng đoàn. Nghe lại, Đức Phật không ngăn bằng quyền lực mà chỉ nói một điều lặng lẽ mà thấu xương: **những việc xấu ác, hại cho chính mình, thì rất dễ làm; còn việc lành, việc lợi ích, mới thật là điều khó làm nhất.** Đó là Pháp Cú 163.

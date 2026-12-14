@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-06-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 6/28 - chữ Hán 授記品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">授記品</span> <span class="hanviet-inline">(Thọ Ký phẩm)</span> nối tiếp [phẩm 5](/blog/phap-hoa-05-pham-duoc-thao-du-t262/): Đức Phật báo trước rằng [Ma-ha Ca-diếp](/tra-cuu/mahakassapa/) sẽ thành Phật hiệu Quang Minh. Ba vị [Tu-bồ-đề](/tra-cuu/subhuti/), [Ca-chiên-diên](/tra-cuu/mahakaccana/), [Mục-kiền-liên](/tra-cuu/moggallana/) run sợ, chắp tay xin được thọ ký, ví mình **như người từ xứ đói đến, gặp cỗ vua mà chưa dám ăn**. Phật lần lượt thọ ký cho cả ba và hứa sẽ thọ ký cho năm trăm đệ tử.

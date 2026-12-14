@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (thi-ap1 đến thi-ap10, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral thi-ap1 đến thi-ap10 (/vi/indacanda); Pāḷi Mahāsaṅgīti thi-ap1 đến thi-ap10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Sumedhā (Thi-ap 1-10)* (<span class="pali">Sumedhāvagga</span>). Phẩm thứ nhất của phần Trưởng Lão Ni Ký Sự (Therī-apadāna), gồm 10 ký sự (Thi-ap 1-10): Sumedhā cùng hai bạn dâng trú xá, Mekhalādāyikā dâng dây thắt lưng, Maṇḍapadāyikā dựng mái che, Saṅkamanatthā nằm làm cầu cho đức Phật bước qua, Naḷamālikā (khi là kim-sỉ-điểu) dâng tràng hoa sậy, Ekapiṇḍapātadāyikā dâng một bát vật thực, Kaṭacchubhikkhādāyikā dâng một muỗng cơm, Sattuppalamālikā dâng bảy đóa sen xanh, Pañcadīpikā thắp năm ngọn đèn và Udakadāyikā dâng nước.

@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 6.7 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag6.7/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag6.7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Lời kệ gọi tên Tôn giả Kātiyāna sáu lần: đứng dậy, ngồi thiền, chớ ngủ nhiều; sanh và già như sóng biển, hãy tự làm hòn đảo; bỏ trói buộc, đắp y, khất thực; tịch tịnh như lửa gặp nước và giũ bỏ Ma Vương.

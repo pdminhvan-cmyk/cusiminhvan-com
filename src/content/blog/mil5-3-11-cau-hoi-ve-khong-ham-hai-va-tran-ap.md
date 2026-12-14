@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.3.11, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.3.11/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Không Hãm Hại và Sự Trấn Áp* (<span class="pali">Ahiṁsā&shy;niggaha&shy;pañha</span>). Câu hỏi đối chọi giữa lời “sống không hãm hại” và “hãy trấn áp kẻ đáng trấn áp”. Nāgasena đáp: không hãm hại là bản chất của Pháp; “trấn áp” trước hết là trấn áp tâm bất thiện. Với kẻ trộm, hình phạt đến từ việc làm của chính nó, không do chư Phật chấp thuận.

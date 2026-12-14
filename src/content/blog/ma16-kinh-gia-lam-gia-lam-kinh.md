@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma16/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 3. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 3, kinh số 16 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN3.65 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">伽藍經</span> <span class="hanviet-inline">(già lam kinh)</span> (*Kinh Già-lam*) ghi lại lúc dân Già-lam (Pāḷi: Kālāma) hỏi [Đức Phật](/tra-cuu/duc-phat/): các Sa-môn, Bà-la-môn đến đây ai cũng khen thuyết mình, chê thuyết người, vậy ai thật ai hư? Đức Phật không chọn phe. Ngài chỉ ra [tham](/tra-cuu/tham/), nhuế, [si](/tra-cuu/si/) là gốc của [nghiệp](/tra-cuu/nghiep/), dạy lìa mười điều ác, tu [bốn tâm vô lượng](/tra-cuu/tu-vo-luong-tam/), rồi nói bốn chỗ an ổn của người tâm không oán. Kinh tương đương AN3.65; **không có kinh Trung Bộ tương đương**.

@@ -10,6 +10,7 @@ heroImage: "/images/posts/dhp183-hero-v3.webp"
 heroAlt: "Kệ Pháp Cú 183 — lời dạy cô đọng của chư Phật"
 updatedDate: 2026-10-17T14:00:00+07:00
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Pháp Cú 183 — bốn câu kệ được xem là lời tóm tắt toàn bộ giáo pháp của **mọi chư Phật quá khứ, hiện tại, tương lai**, không riêng Đức Phật Thích-ca. Theo duyên khởi trong chú giải Pháp Cú (*Dhammapada-aṭṭhakathā*), [Tôn giả Ānanda](/tra-cuu/ananda/) hỏi [Đức Phật](/tra-cuu/duc-phat/) giới bổn chư Phật quá khứ đã truyền; Ngài đáp bằng ba vế tăng tiến — **không làm điều ác, làm các hạnh lành, giữ tâm ý trong sạch** — tương ứng ba môn học Giới, Định, Tuệ. Ba kệ 183–185 hợp thành *Ovāda-pātimokkha* (Giáo giới Ba-la-đề-mộc-xoa), được xem là lời dạy căn bản chung cho Tăng đoàn thời chưa có giới bổn chi tiết.

@@ -16,6 +16,7 @@ faq:
   - { q: "MA57 thuộc phẩm nào?", a: "MA57 là kinh thứ mười sáu, kinh cuối của phẩm Tập tương ưng (習相應品), quyển 10 Trung A-hàm." }
 source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 57 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN9.1 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">即為比丘說經</span> <span class="hanviet-inline">(tức vi (vy, vị) Tỳ-kheo thuyết (duyệt, thuế) kinh)</span> (*Kinh Tức Vị Tỳ-kheo Thuyết*). [Đức Phật](/tra-cuu/duc-phat/) nói với các tỳ-kheo năm pháp làm chín tâm giải thoát, khởi đầu là [thiện tri thức](/tra-cuu/thien-tri-thuc/), rồi bốn pháp tu tiếp: bất tịnh, từ, sổ tức, [vô thường](/tra-cuu/vo-thuong/). Đây là kinh cuối phẩm Tập tương ưng. **Không có kinh Trung Bộ tương đương.**

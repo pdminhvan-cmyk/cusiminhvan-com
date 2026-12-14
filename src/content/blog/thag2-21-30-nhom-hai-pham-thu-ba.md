@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 2.21-2.30 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag2.21 đến thag2.30/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag2.21-2.30/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Phẩm thứ ba Nhóm Hai gồm Uttara, Bhaddaji, Sobhita, Valliya, Vītasoka, Puṇṇamāsa, Nandaka, Bharata, Bhāradvāja và Kaṇhadinna. Có hai vị soi gương thấy thân rỗng không, và hai vị Nandaka, Bharata rủ nhau đến rống tiếng rống sư tử trước Đức Phật.

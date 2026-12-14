@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 5.1 có kinh tương đương không?", a: "Theo SuttaCentral: Tương Ưng Bộ 3.8 (Kinh Mallikā) có cùng câu chuyện, cùng các bản Hán T212, T213 và Udānavarga 5." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Thân Ái Hơn* (<span class="pali">Piyatarasutta</span>), mở đầu phẩm Soṇa. Vua Pasenadi và hoàng hậu Mallikā cùng nói "không có ai khác thân ái với ta hơn là tự ngã của ta". Lời cảm hứng: "Vậy ai yêu tự ngã, Chớ hại tự ngã người".

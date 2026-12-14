@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 41 (Pūtigattatissattheravatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-41-than-nay-se-nam-tren-dat-nhu-khuc-go-hero-v1.webp"
 heroAlt: "Pháp Cú 41 — Đức Phật tự tay nấu nước tắm rửa cho vị tỳ-kheo bệnh nặng bị bỏ rơi, biểu tượng cho thân vô thường như khúc gỗ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trưởng lão Tissa mắc bệnh ghẻ lở, toàn thân mưng mủ hôi thối đến mức các bạn đồng tu không ai dám lại gần, bỏ Ngài nằm một mình. [Đức Phật](/tra-cuu/duc-phat/) tự tay nấu nước nóng, cùng chư Tăng tắm rửa, giặt y cho Ngài, rồi đứng ở đầu giường dạy: chẳng bao lâu nữa thân này sẽ nằm dài trên đất, [vô thường](/tra-cuu/vo-thuong/) buông bỏ, vô thức — **như một khúc gỗ mục chẳng còn dùng được vào việc gì.** Nghe kệ xong, Trưởng lão chứng [A-la-hán](/tra-cuu/a-la-han/).

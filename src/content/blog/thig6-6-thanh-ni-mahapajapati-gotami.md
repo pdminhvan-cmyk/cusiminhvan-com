@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 6.6 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 6.6 tương đương Thi-ap 17 (Apadāna), Thag 5.8 và g3dhp 21-30; Thi-ap 17 đã có bài trên site (Ký Sự về Mahāpajāpatī Gotamī), Thag 5.8 và g3dhp chưa có." }
 source: "SuttaCentral - Therigatha 6.6 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** "Bạch đức Phật, bậc Anh Hùng, đấng Vô Thượng của tất cả chúng sanh, xin kính lễ Ngài"; Thánh ni Mahāpajāpatī Gotamī tuyên bố: "Việc luân hồi tái sanh đã được triệt tiêu, giờ đây không còn tái sanh nữa."

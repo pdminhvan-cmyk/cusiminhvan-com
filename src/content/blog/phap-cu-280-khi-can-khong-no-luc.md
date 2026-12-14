@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 280 (Padhānakammikatissattheravatthu); Chú 
 heroImage: "/images/posts/phap-cu-280-khi-can-khong-no-luc-hero-v1.webp"
 heroAlt: "Pháp Cú 280 - đêm khuya một tỳ-kheo trẻ đi kinh hành rồi vấp ngã bên một phiến đá, các vị sư khác cầm đèn chạy đến"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một tỳ-kheo trẻ nhác tu, cứ hẹn lần hồi trong khi bạn đồng tu đều đắc quả; đêm cố thức bù thì té gãy chân. [Đức Phật](/tra-cuu/duc-phat/) dạy: **khi cần mà không nỗ lực, trẻ khỏe mà lười, chí nhu nhược, trí tuệ thụ động - người như vậy không tìm được chánh đạo.**

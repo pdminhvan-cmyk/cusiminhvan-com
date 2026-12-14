@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 39 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti39"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Thuyết Pháp* (<span class="pali">Desanāsutta</span>). Kinh nói hai bước thuyết pháp: "Hãy thấy ác là ác", rồi "Hãy nhàm chán, hãy từ bỏ, hãy thoát ly".

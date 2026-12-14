@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 12.1 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 12.1 tương đương Therī Apadāna 38 (thi-ap38), và một kệ có đối chiếu trong Jātaka 530 (ja530); cả hai chưa có bài trên site." }
 source: "SuttaCentral - Therigatha 12.1 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị Bà-la-môn tin rằng "nhờ vào việc tắm gội bằng nước cũng được thoát khỏi nghiệp ác". Thánh ni Puṇṇā đáp: nếu vậy "tất cả các con ếch, các con rùa" đều sẽ lên cõi Trời. Cuối bài, ông nói: "Hôm nay, tôi là vị Bà-la-môn thật sự."

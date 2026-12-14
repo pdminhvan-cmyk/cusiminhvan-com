@@ -1,0 +1,89 @@
+---
+title: "Kinh Hoa Nghiêm (T279) - Phẩm Chư Bồ Tát Trụ Xứ: nơi các Bồ-tát ở"
+seoTitle: "Phẩm Chư Bồ Tát Trụ Xứ (Hoa Nghiêm phẩm 32): tám phương, trong biển và các thành nước có chúng Bồ-tát trụ"
+description: "Phẩm 32 Hoa Nghiêm: Tâm Vương Bồ-tát kể các nơi chúng Bồ-tát thường ở, như Tiên Nhơn Sơn phương Đông, Thanh Lương Sơn phương Đông Bắc."
+pubDate: 2026-12-14T03:13:40+07:00
+category: "kinh-dien"
+subcategory: "kinh-dai-thua"
+tags: ["kinh đại thừa", "hoa nghiêm", "t279", "phẩm chư bồ tát trụ xứ", "văn thù", "thanh lương sơn", "bồ tát"]
+work: "Đại Phương Quảng Phật Hoa Nghiêm Kinh (大方廣佛華嚴經), phẩm Chư Bồ Tát Trụ Xứ (諸菩薩住處品)"
+heroImage: "/images/posts/hoa-nghiem-32-tru-xu-hero-v1.webp"
+heroAlt: "Phẩm Chư Bồ Tát Trụ Xứ - chữ Hán 住處"
+source: "CBETA T279 quyển 45 · Bản Việt HT. Thích Trí Tịnh (rongmotamhon.net)"
+draft: false
+index: false
+---
+
+> **Tóm tắt nhanh:** Phẩm Chư Bồ Tát Trụ Xứ (<span class="han">諸菩薩住處品</span>) là một danh sách. Tâm Vương Bồ-tát kể tám phương, một nơi trong biển, và nhiều thành nước, nơi từ xưa đến nay các chúng Bồ-tát thường ở và thuyết pháp.
+
+## Bối cảnh
+
+Đây là phẩm cuối của quyển 45, sau Phẩm Thọ Lượng. Tâm Vương Bồ-tát vẫn là người nói, hướng về các Bồ-tát trong chúng hội.
+
+## Tám phương
+
+<div class="kinh"><div class="kinh-head">Quyển 45: phương Đông - T0279</div><div class="kinh-body">
+<p class="han">東方有處，名：仙人山，從昔已來，諸菩薩眾於中止住；現有菩薩，名：金剛勝，與其眷屬、諸菩薩眾三百人俱，常在其中而演說法。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đông phương hữu xử, danh: tiên nhân sơn, tòng tích dĩ lai, chư bồ tát chúng ư trung chỉ trú; hiện hữu bồ tát, danh: kim cương thắng, dữ kỳ quyến thuộc, chư bồ tát chúng tam bách nhân câu, thường tại kỳ trung nhi diễn thuyết pháp.</p>
+<p class="viet">Chư Phật tử! Phương Ðông có một nơi tên là Tiên Nhơn Sơn, từ xưa đến nay các chúng Bồ Tát thường ở trong đó. Hiện nay có Kim Cang Thắng Bồ Tát cùng ở với ba trăm vị Bồ Tát quyến thuộc, mà diễn thuyết pháp.</p>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 241b08–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Quyển 45: phương Đông Bắc - T0279</div><div class="kinh-body">
+<p class="han">東北方有處，名：清涼山，從昔已來，諸菩薩眾於中止住；現有菩薩，名：文殊師利，與其眷屬、諸菩薩眾一萬人俱，常在其中而演說法。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Đông bắc phương hữu xử, danh: thanh lương sơn, tòng tích dĩ lai, chư bồ tát chúng ư trung chỉ trú; hiện hữu bồ tát, danh: văn thù sư lợi, dữ kỳ quyến thuộc, chư bồ tát chúng nhất vạn nhân câu, thường tại kỳ trung nhi diễn thuyết pháp.</p>
+<p class="viet">Ðông Bắc phương có xứ tên là Thanh Lương Sơn, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó. Hiện nay có Văn Thù Sư Lợi Bồ Tát cùng ở với một vạn vị Bồ Tát quyến thuộc, mà diễn thuyết pháp.</p>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 241b08–c06 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>; trích một phần đoạn) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+</div></div>
+
+Mỗi phương đều theo cùng một khuôn: tên nơi, từ xưa đến nay chúng Bồ-tát ở đó, hiện có vị Bồ-tát nào cùng bao nhiêu quyến thuộc, thường thuyết pháp. Ngoài tám phương, kinh còn nêu một nơi trong biển là Kim Cang Sơn, nơi Pháp Khởi Bồ-tát ở.
+
+## Các thành và nước
+
+<div class="kinh"><div class="kinh-head">Quyển 45: các trụ xứ trong thành nước - T0279</div><div class="kinh-body">
+<p class="han">「大海之中復有住處，名：莊嚴窟，從昔已來，諸菩薩眾於中止住。毘舍離南有一住處，名：善住根，從昔已來，諸菩薩眾於中止住。摩度羅城有一住處，名：滿足窟，從昔已來，諸菩薩眾於中止住。俱珍那城有一住處，名曰：法座，從昔已來，諸菩薩眾於中止住。清淨彼岸城有一住處，名：目真隣陀窟，從昔已來，諸菩薩眾於中止住。摩蘭陀國有一住處，名：無礙龍王建立，從昔已來，諸菩薩眾於中止住。甘菩遮國有一住處，名：出生慈，從昔已來，諸菩薩眾於中止住。震旦國有一住處，名：那羅延窟，從昔已來，諸菩薩眾於中止住。䟽勒國有一住處，名：牛頭山，從昔已來，諸菩薩眾於中止住。迦葉彌羅國有一住處，名曰：次第，從昔已來，諸菩薩眾於中止住。增長歡喜城有一住處，名：尊者窟，從昔已來，諸菩薩眾於中止住。菴浮梨摩國有一住處，名：見億藏光明，從昔已來，諸菩薩眾於中止住。乾陀羅國有一住處，名：苫婆羅窟，從昔已來，諸菩薩眾於中止住。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Đại hải chi trung phục hữu trú xử, danh: trang nghiêm quật, tòng tích dĩ lai, chư bồ tát chúng ư trung chỉ trú. Tỳ xá ly nam hữu nhất trú xử, danh: thiện trú căn, tòng tích dĩ lai, chư bồ tát chúng ư trung chỉ trú. Ma độ la thành hữu nhất trú xử, danh: mãn túc quật, tòng tích dĩ lai, chư bồ tát chúng ư trung chỉ trú. Câu trân na thành hữu nhất trú xử, danh viết: pháp tọa, tòng tích dĩ lai, chư bồ tát chúng ư trung chỉ trú. Thanh tịnh bỉ ngạn thành hữu nhất trú xử, danh: mục chân lân đà quật, tòng tích dĩ lai, chư bồ tát chúng ư trung chỉ trú. Ma lan đà quốc hữu nhất trú xử, danh: vô ngại long vương kiến lập, tòng tích dĩ lai, chư bồ tát chúng ư trung chỉ trú. Cam bồ già quốc hữu nhất trú xử, danh: xuất sanh từ, tòng tích dĩ lai, chư bồ tát chúng ư trung chỉ trú. Chấn đán quốc hữu nhất trú xử, danh: na la diên quật, tòng tích dĩ lai, chư bồ tát chúng ư trung chỉ trú. 䟽 lặc quốc hữu nhất trú xử, danh: ngưu đầu sơn, tòng tích dĩ lai, chư bồ tát chúng ư trung chỉ trú. Ca diệp di la quốc hữu nhất trú xử, danh viết: thứ đệ, tòng tích dĩ lai, chư bồ tát chúng ư trung chỉ trú. Tăng trường hoan hỷ thành hữu nhất trú xử, danh: tôn giả quật, tòng tích dĩ lai, chư bồ tát chúng ư trung chỉ trú. Am phù lê ma quốc hữu nhất trú xử, danh: kiến ức tạng quang minh, tòng tích dĩ lai, chư bồ tát chúng ư trung chỉ trú. Càn đà la quốc hữu nhất trú xử, danh: thiêm bà la quật, tòng tích dĩ lai, chư bồ tát chúng ư trung chỉ trú.”</p>
+<p class="viet">Trong đại hải lại có một xứ tên là Trang Nghiêm Quật, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó.</p>
+<p class="viet">Phía Nam nước Tỳ Xá Ly có một xứ tên là Thiện Trụ Căn, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó.</p>
+<p class="viet">Thành ma Ðộ La có xứ tên là Mãn Túc Quật, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó.</p>
+<p class="viet">Thành Câu Trân Na có một xứ tên là Pháp Toạ, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó.</p>
+<p class="viet">Thành Thanh Tịnh Bĩ Ngạn có một xứ tên là Chơn Lân Ðà Quật, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó.</p>
+<p class="viet">Nước Ma Lan Ðà có một xứ tên là Vô Ngại Long Vương Kiến Lập, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó.</p>
+<p class="viet">Nước Cam Bồ Già có một xứ tên là Xuất Sanh Từ, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó.</p>
+<p class="viet">Nước Chấn Ðán có một xứ tên là Na La Diên Quật, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó.</p>
+<p class="viet">Nước Sớ Lặc có một xứ tên là Ngưu Ðầu Sơn, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó.</p>
+<p class="viet">Nước Ca Diếp Di La có một xứ tên là Thứ Ðệ, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó.</p>
+<p class="viet">Thành Tăng Trưởng Hoan Hỷ có một xứ tên là Tôn Giả Quật, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó.</p>
+<p class="viet">Nước An Phù Lê Ma có một xứ tên là Kiến Ức Tạng Quang Minh, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó.</p>
+<p class="viet">Nước Càn Ðà La có một xứ tên là Chiêm Bà La Quật, từ xưa đến nay các chúng Bồ Tát thường ở nơi đó.</p>
+<span class="kinh-cite">Hán: CBETA, T10, no. 279, p. 241c06–c25 (<a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">CBETA T0279_045</a>) · Bản dịch Thích Trí Tịnh (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scqmstd_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+</div></div>
+
+**Ghi chú:** Chấn Đán (<span class="han">震旦</span>) là tên cổ dùng cho vùng Trung Hoa; Càn Đà La (<span class="han">乾陀羅</span>) là tên một vùng cổ ở tây bắc Ấn Độ. Kinh chỉ nêu tên nơi, không mô tả thêm.
+
+## Đọc phẩm này thế nào
+
+Sau những phẩm nói cõi nước vô biên trong hạt bụi, phẩm này bất ngờ gọi tên những núi, thành, nước cụ thể. Có thể đọc như một lời nhắc: Bồ-tát không chỉ ở những cõi xa không thể nghĩ bàn, mà ở ngay giữa thế gian có tên gọi. Cụm từ lặp lại từ xưa đến nay (<span class="han">從昔已來</span>) cho thấy việc tu và thuyết pháp là một dòng chảy liên tục.
+
+Phẩm không dạy phải đến một nơi nào để được gì. Không nên biến danh sách này thành chỗ cầu xin hay tin rằng chỉ ở đó mới có Bồ-tát; theo tinh thần chung của Hoa Nghiêm, mọi nơi đều có thể là đạo tràng khi tâm hành theo hạnh Bồ-tát.
+
+## Ý nghĩa
+
+- **Bồ-tát ở giữa thế gian.** Kinh gọi tên núi, thành, nước cụ thể.
+- **Thuyết pháp là dòng chảy liên tục.** Từ xưa đến nay, hiện nay vẫn thuyết.
+- **Không đặt nặng nơi chốn.** Điều chính là hạnh, không phải địa danh.
+
+## Đọc tiếp
+
+- [Phẩm Thọ Lượng: một kiếp cõi này, một ngày đêm cõi kia](/blog/hoa-nghiem-31-pham-tho-luong-t279/)
+- [Phẩm A Tăng Kỳ: những con số không thể nói](/blog/hoa-nghiem-30-pham-a-tang-ky-t279/)
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Duyên khởi](/tra-cuu/duyen-khoi/)
+
+## Nguồn tham khảo
+
+- **Hán văn:** CBETA T10 no. 279 - <a href="https://cbetaonline.dila.edu.tw/zh/T0279_045" target="_blank" rel="noopener">cbetaonline.dila.edu.tw</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt:** HT. Thích Trí Tịnh dịch - <a href="https://rongmotamhon.net/xem-kinh_kinh-dai-phuong-quang-phat-hoa-nghiem_scktsct_viet1.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py), cần soát trước khi đăng.

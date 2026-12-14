@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 278 (Dukkhalakkhaṇavatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-278-tat-ca-hanh-kho-dau-hero-v1.webp"
 heroAlt: "Pháp Cú 278 - năm trăm tỳ-kheo ngồi thiền dưới tán rừng già, Đức Phật ngồi trước chúng tăng giảng dạy"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Năm trăm tỳ-kheo tu thiền trong rừng chưa đắc quả, trở về xin đề tài khác. [Đức Phật](/tra-cuu/duc-phat/) dạy quán khổ: **với tuệ thấy tất cả hành là khổ thì sinh nhàm chán đối với khổ - đó chính là con đường thanh tịnh.**

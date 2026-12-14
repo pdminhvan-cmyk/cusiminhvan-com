@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 1.9 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.9." }
 source: "SuttaCentral - Therīgāthā 1.9 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ thứ chín của *Trưởng Lão Ni Kệ* là của Thánh ni Bhadrā: đã "xuất gia với niềm tin" thì hãy vui với điều lành và tu tập thiện pháp cho tới an ổn vô thượng.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd9). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Câu Hỏi của Thanh Niên Dhotaka* (<span class="pali">Dhotaka&shy;māṇava&shy;pucchā&shy;niddesa</span>). Bài thứ năm của Tiểu Diễn Giải giảng các câu hỏi của thanh niên Dhotaka (Snp 5.6). Dhotaka xin đức Phật giải thoát mình khỏi nghi hoặc; câu trả lời nổi tiếng là đức Phật không thể giải thoát thay cho ai, người hỏi phải tự nhiệt tâm, có niệm và tự hiểu Giáo Pháp.

@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 66 (Suppabuddhakuṭṭhivatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-66-ke-ngu-tu-xem-minh-nhu-ke-thu-hero-v1.webp"
 heroAlt: "Pháp Cú 66 — người cùi Suppabuddha ngồi nghe pháp ở vòng ngoài hội chúng bên rừng Trúc Lâm"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một người cùi nghèo khổ tên Suppabuddha ngồi ở vòng ngoài, nghe [Đức Phật](/tra-cuu/duc-phat/) giảng tại [Trúc Lâm](/tra-cuu/veluvana/) và chứng quả [Dự lưu](/tra-cuu/du-luu/). Vậy mà ngay buổi chiều ấy, trên đường về, ông bị một con bò cái húc chết — con bò là hiện thân báo oán của một tiền kiếp. Nhân đó Đức Phật nói Pháp Cú 66: **kẻ ngu thiếu trí đi lang thang như thể tự lấy mình làm kẻ thù, gây nghiệp ác rồi tự gặt lấy quả đắng cay.**

@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn31-hero-v3.webp"
 heroAlt: "Tiểu Kinh Rừng Sừng Bò — ba Tôn giả sống hòa hợp như nước với sữa"
 source: "SuttaCentral — MN 31 (Cūḷagosiṅga Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Đức Phật ghé khu rừng ta-la [Gosiṅga](/tra-cuu/gosinga/), nơi ba vị [Anuruddha](/tra-cuu/anuruddha/), [Nandiya](/tra-cuu/nandiya/) và [Kimbila](/tra-cuu/kimbila/) cùng tu. Người giữ vườn toan ngăn Ngài lại, Anuruddha nhận ra bậc Đạo Sư và gọi hai bạn ra đón. Thế Tôn hỏi ba điều: sống có **hòa hợp** không, có **tinh cần** không, và đã **chứng đắc** gì. Câu trả lời trở thành khuôn mẫu cho đời sống tăng đoàn: giữ **thân – khẩu – ý từ hòa** cả trước mặt lẫn sau lưng, **buông ý mình để thuận theo ý bạn đồng tu** — "khác thân mà đồng một tâm"; nếp sống chung lặng lẽ, năm ngày một đêm đàm pháp; và **chín bậc an trú** từ Thiền thứ nhất đến Diệt thọ tưởng định, lậu tận. Cuối kinh, Dạ-xoa Dīgha Parajana tán thán, tiếng lan đến cõi Phạm thiên, và Thế Tôn dạy ai nhớ đến ba vị với tâm tịnh tín đều được lợi ích lâu dài.

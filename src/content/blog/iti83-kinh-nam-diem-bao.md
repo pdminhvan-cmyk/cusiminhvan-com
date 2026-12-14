@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 83 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti83"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Năm Điềm Báo* (<span class="pali">Pañcapubbanimittasutta</span>). Năm tướng: "Các vòng hoa héo úa, áo quần bị uế nhiễm, mồ hôi chảy ra từ nách, thân sắc trở thành xấu xí, Thiên nhân không hoan hỷ tại chỗ ngồi chư Thiên".

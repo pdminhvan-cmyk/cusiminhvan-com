@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma115-hero-v1.webp"
 heroAlt: "Chấp Trượng Thích chống gậy đứng trước Đức Phật trong rừng Đại Lâm — Kinh Mật Hoàn Dụ, MA115"
 source: "SuttaCentral — MA 115 (Kinh Mật Hoàn Dụ), Madhyamāgama (Trung A-hàm), Taishō vol.1 no.26 (tr. 603b–605a) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Ca-duy-la-vệ](/tra-cuu/kapilavatthu/), một người họ Thích tên Chấp Trượng (Gậy cầm tay) chống gậy đến hỏi xẵng [Đức Phật](/tra-cuu/duc-phat/): "Ngài lấy gì làm tông chỉ, thuyết giảng pháp gì?" Thế Tôn đáp bằng một câu không nhận lấy lập trường nào để tranh cãi — không đấu tranh với ai, ly dục, thanh tịnh, "cũng không có tưởng" — nghe xong người kia "không cho là phải, không cho là trái", lắc đầu bỏ đi. Chiều, Thế Tôn thuật lại cho chúng Tỳ-kheo và nói **một lời dạy vắn tắt** rồi vào tịnh thất, không giải nghĩa. Chúng Tăng tìm đến [Tôn giả Đại Ca-chiên-diên](/tra-cuu/mahakaccana/) xin giảng rộng. Ngài lần ra **sáu mắt xích**: duyên căn–cảnh sinh thức, ba sự hòa hiệp là **xúc**, rồi xúc → thọ → tưởng → tư → niệm → **phân biệt**; và chỉ khi *có* căn mới "giả thiết" được cả chuỗi ấy, *không* căn thì không — đó chính là chỗ "tận cùng [biên tế khổ](/tra-cuu/tuy-mien/)". Thế Tôn ấn khả, rồi ví pháp môn như chiếc **bánh mật** nếm đâu cũng ngọt, đặt tên kinh là "Mật hoàn dụ". Đây là bản Hán tương đương của [MN18](/blog/mn18-kinh-mat-hoan-madhupindika/).

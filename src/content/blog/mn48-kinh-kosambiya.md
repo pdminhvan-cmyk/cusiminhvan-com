@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn48-kosambiya-hero-v4.webp"
 heroAlt: "Kinh Kosambiya — sáu pháp khả niệm, chánh kiến là chóp mái của ngôi nhà"
 source: "SuttaCentral — MN 48 (Kosambiya Sutta)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ở [Kosambī](/tra-cuu/kosambi/), các Tỷ-kheo chia phe cãi vã, "đả thương nhau bằng binh khí miệng lưỡi", không ai thuyết phục được ai, không ai chịu hòa giải. [Đức Phật](/tra-cuu/duc-phat/) cho gọi họ đến, hỏi một câu: lúc tranh cãi, các ông có giữ được thân, khẩu, ý từ hòa với nhau không? — Không. Ngài quở họ là "kẻ mê mờ" vì việc ấy chỉ đem lại khổ lâu dài, rồi dạy **sáu pháp khả niệm** (<span class="deva" lang="pi-Deva">सारणीय धम्म</span> *sāraṇīya dhamma*, thường gọi là [lục hòa](/tra-cuu/luc-hoa/)): thân, khẩu, ý từ hòa; chia sẻ lợi dưỡng; đồng giới; đồng kiến. Trong sáu pháp, **chánh kiến cao thượng đưa đến diệt khổ là tối thượng**, như **chóp mái** gom giữ cả ngôi nhà. Phần sau kinh nêu **bảy trí** mà vị Thánh đệ tử tự kiểm và tự biết nơi mình; ai đủ bảy chi ấy là đã thành tựu **quả Dự lưu**.

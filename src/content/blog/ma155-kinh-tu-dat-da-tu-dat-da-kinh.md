@@ -16,6 +16,7 @@ faq:
   - { q: "MA155 có kinh tương đương bên Pāḷi không?", a: "Theo /api/parallels của SuttaCentral, MA155 tương đương AN9.20 (Tăng Chi Bộ), EA27.3 và các bản T72, T73, T74. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 39, kinh số 155 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">須達哆經</span> <span class="hanviet-inline">(tu đạt đa kinh)</span> (*Kinh Tu-đạt-đa*). Cư sĩ Tu-đạt-đa thưa nhà chỉ bố thí đồ ăn thô. Phật dạy quả báo tùy ở tâm chí thành khi thí. Rồi Ngài kể đại thí của Bà-la-môn Tùy-lam, và xếp từng bậc những việc còn hơn: thí bậc Thánh, làm phòng xá, quy y, tu từ tâm, quán vô thường.

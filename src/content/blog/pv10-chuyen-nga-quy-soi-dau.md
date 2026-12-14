@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 10 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv10/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Sói Đầu* (<span class="pali">Khallāṭiyapetivatthu</span>). Nữ ngạ quỷ sống trong cung điện mà không dám bước ra vì "Bị trần truồng". Nàng từ chối tấm choàng trao tận tay, xin các thương buôn choàng y cho một cư sĩ rồi hồi hướng. Phước xưa từ "cái bánh mè" sắp hết: "Bốn tháng nữa, tôi sẽ chết."

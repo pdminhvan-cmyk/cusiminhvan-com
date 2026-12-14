@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 26 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp26/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp26/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp26"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Hiền trí Temiya* (<span class="pali">Temiya&shy;cariya</span>). Hoàng tử Temiya, con một của vua Kāsi, nhìn chiếc lọng trắng mà sợ con đường làm vua dẫn xuống địa ngục. Theo lời khuyên của một vị tiên nữ, Ngài quyết định làm người câm, điếc, què suốt mười sáu năm, không lay chuyển dù bị thử thách và bị đem đi chôn.

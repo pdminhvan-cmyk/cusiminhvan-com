@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 41 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti41"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Thối Đọa Trí Tuệ* (<span class="pali">Paññāparihīnasutta</span>). Kinh nói về Thánh trí tuệ: ai thối đọa khỏi nó thì "ngay trong hiện tại, họ an trú trong đau khổ", ai giữ được thì "an trú trong an lạc".

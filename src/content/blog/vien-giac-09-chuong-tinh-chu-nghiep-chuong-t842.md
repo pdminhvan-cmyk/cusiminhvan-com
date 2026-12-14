@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-vien-giac-09-hero-v1.webp"
 heroAlt: "Kinh Viên Giác phần 9/12 - chữ Hán 淨諸業障章, cảnh thiên nhiên tĩnh lặng, nhãn Đại Thừa"
 source: "CBETA, T17, no. 842 (Phật-đà-đa-la dịch) · Bản Việt HT. Thích Thanh Từ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">淨諸業障章</span> <span class="hanviet-inline">(Tịnh Chư Nghiệp Chướng chương)</span> Nếu tâm giác vốn thanh tịnh, vì sao chúng sanh lại mê? Phật chỉ ra bốn tướng: ngã, nhân, chúng sanh, thọ mạng. Điều đáng chú ý là kinh không nói về cái ngã thô, mà về cái ngã ẩn trong chính sự tu: "tôi đã chứng", "tôi đã ngộ", "tôi biết rõ". Đây là một trong những chương soi vào người tu sắc bén nhất của kinh.

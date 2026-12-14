@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 15 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti15"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Ái Kiết Sử* (<span class="pali">Taṇhāsaṁyojanasutta</span>). Kinh là cặp của Iti 14, thay vô minh bằng ái: "Này các Tỷ-kheo, bị cột với ái kiết sử, chúng sanh trong một thời gian dài, chạy dài lưu chuyển."

@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 71 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 71." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv71/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv71"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Canh Giữ Lúa Mạch* (<span class="pali">Yavapālaka<wbr>vimānavatthu</span>). Thiên tử đáp: "Tôi, khi là con người ở cõi nhân loại, đã là người canh giữ lúa mạch. Tôi đã nhìn thấy vị tỳ khưu, bậc vô nhiễm, thanh tịnh, không bị xao động."

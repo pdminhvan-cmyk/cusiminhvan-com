@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma152-hero-v1.webp"
 heroAlt: "Thanh niên Bà-la-môn Anh Vũ Ma-nạp đến gặp Đức Phật trong rừng Trúc, vườn Ca-lan-đa ở Vương Xá — Kinh Anh Vũ, Trung A-hàm 152"
 source: "SuttaCentral — MA 152 鸚鵡經 (Taishō T26, tr. 666c–670a) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">鸚鵡經</span> <span class="hanviet-inline">(Anh Vũ kinh)</span> (*Kinh Anh Vũ*) là bài **Trung A-hàm 152** của Hán tạng, tương đương [Kinh Subha (MN99)](/blog/mn99-kinh-subha-subha/). Tại [Vương Xá](/tra-cuu/vuong-xa/), trong rừng Trúc (vườn Ca-lan-đa), thanh niên Bà-la-môn Anh Vũ Ma-nạp Đô-đề Tử (<span class="han">鸚鵡摩納都題子</span>, Pāḷi: [Subha Todeyyaputta](/tra-cuu/subha/)) đến hỏi [Đức Phật](/tra-cuu/duc-phat/) hai điều: phải chăng chỉ người tại gia mới "hiểu biết đúng pháp" và mới có công đức lớn? Thế Tôn đáp "sự kiện không nhất định", chuyển trọng tâm từ **vị thế** sang **tà hạnh hay chánh hạnh**. Khi Anh Vũ kể **năm pháp tạo phước** của Bà-la-môn (chân đế, tụng tập, nhiệt hành, khổ hạnh, phạm hạnh), Thế Tôn vạch ra không một ai — kể cả mười Bà-la-môn cổ — từng tự chứng quả của chúng, nên lời ấy như một **đám người mù dắt nhau**. Anh Vũ nổi giận, viện dẫn thầy [Phất-ca-sa-sa-la](/tra-cuu/phat-ca-sa-sa-la/); Thế Tôn dùng ví dụ **người mù bẩm sinh** và **năm pháp che lấp tâm** để chỉ ra cái sai. Cuối cùng Ngài chuyển năm pháp thành chuyện **từ tâm mà khởi**, dạy [tứ vô lượng tâm](/tra-cuu/tu-vo-luong-tam/) đưa đến làm Trời và [Phạm thiên](/tra-cuu/pham-thien/). Anh Vũ xin quy y [Tam Bảo](/tra-cuu/tam-bao/).

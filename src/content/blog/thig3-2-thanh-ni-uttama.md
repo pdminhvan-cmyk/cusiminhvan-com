@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 3.2 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 3.2 tương đương với Thi-ap 11 (Therī Apadāna). Bài này chưa có trên site." }
 source: "SuttaCentral - Therigatha 3.2 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Thánh ni Uttamā chưa an tâm, tìm đến một vị Ni đáng tin, nghe pháp về "uẩn, (mười hai) xứ, (mười tám) giới", ngồi kiết già bảy ngày; "Vào ngày thứ tám, tôi đã duỗi ra các bàn chân, sau khi đã phá tan khối đống tăm tối (vô minh)."

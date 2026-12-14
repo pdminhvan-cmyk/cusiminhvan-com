@@ -15,6 +15,7 @@ faq:
   - { q: "Ví dụ kho báu dưới nhà nghèo muốn nói gì?", a: "Kho báu không tự nói ra, người nghèo không biết mình có. Chúng sinh có kho pháp bảo trong tâm mà không tự biết nên chịu khổ sinh tử; chư Phật ra đời để chỉ ra kho báu ấy." }
 source: "CBETA, T31, no. 1611 (Lặc-na-ma-đề dịch) - Việt: bản dịch của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">塵勞諸垢中，皆有如來藏</span> <span class="hanviet-inline">(trần lao chư cấu trung, giai hữu Như Lai tạng)</span> Phẩm 6 diễn cú *tánh* bằng chín hình ảnh. Mỗi hình ảnh có hai vế: lớp vỏ ví cho phiền não, vật quý bên trong ví cho Như Lai tạng. Lớp vỏ thì thay đổi, vật quý thì không hao mất; việc của Phật là chỉ ra và gỡ lớp vỏ.

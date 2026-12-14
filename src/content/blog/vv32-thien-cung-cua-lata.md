@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 32 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv32/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv32/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv32"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Latā* (<span class="pali">Latāvimānavatthu</span>). Sutā hỏi Latā: "Này chị yêu, do điều gì chị được chồng yêu quý hơn hết". Latā đáp: "tôi đã làm hài lòng người chồng, luôn cả em chồng, tôi đã làm hài lòng cha mẹ chồng, luôn cả tôi tớ."

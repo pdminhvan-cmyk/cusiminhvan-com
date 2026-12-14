@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Phối Hợp Cách Truyền Đạt (phần 13)* (<span class="pali">Hāra&shy;sampāta</span>). Phần 13 là mục 7-14 của bản Việt: giải kinh "Thế gian này bị đốt nóng". Ba sự đốt nóng (tham, sân, si) gắn với ba loại xúc; người bị đốt nóng ôm lấy bốn điều trái khuấy và "nói rằng bệnh là tự ngã"; vì thỏa thích hữu nên khổ. Thấy đúng như thật bằng tuệ thì hữu ái được dứt, không thỏa thích phi hữu, đi đến Niết Bàn. Sau đó là các cách truyền đạt (thiếu sự chỉ bảo).

@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 72 (Saṭṭhikūṭapetavatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-72-tai-tri-ke-ngu-chi-de-hai-no-hero-v1.webp"
 heroAlt: "Pháp Cú 72 — ngạ quỷ trên đỉnh núi bị những cây búa lửa từ trên không giáng xuống đập đầu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một thanh niên thấy người thợ bắn sạn tật nguyền được vua thưởng cả bốn ngôi làng, liền quyết học cho bằng được cái nghề ấy. Học xong, hắn thử tài bằng cách bắn một viên sạn vào tai [một vị Phật Độc Giác](/tra-cuu/duc-phat/) đang đi khất thực. Vị ấy nhập Niết Bàn, còn hắn bị dân chúng đánh chết, đọa [địa ngục](/tra-cuu/dia-nguc/), rồi làm ngạ quỷ bị sáu vạn búa lửa đập đầu. Nhìn con quỷ ấy, Đức Phật nói **Pháp Cú 72: cái tài, cái danh đến với kẻ ngu chỉ sinh ra để hại nó — phá tan phần phước để dành và đập vỡ chính cái đầu nó.**

@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 3.6 có kinh tương đương không?", a: "Có. Câu đầu bài kệ cũng có trong Kinh Sundarika-Bhāradvāja (Snp 3.4) trên site; ngoài ra có Udānavarga 33 và các bản Hán." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Pilindavaccha* (<span class="pali">Pilindavacchasutta</span>). Đức Phật dạy: "không phải vì trong lòng có sân hận mà Vaccha thường gọi các Tỷ-kheo với danh từ bần tiện". Lời cảm hứng: "Trong ai không man trá, Không mạn, tham đoạn tận".

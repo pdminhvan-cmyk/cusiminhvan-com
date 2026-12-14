@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 1.81-1.90 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag1.81 đến thag1.90/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag1.81-1.90/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Phẩm thứ chín của Nhóm Một gồm Samitigutta, Kassapa, Sīha, Nīta, Sunāga, Nāgita, Paviṭṭha, Ajjuna, Devasabha và Sāmidatta. Các câu kệ nói về nghiệp cũ trả nốt trong đời này, lời mẹ dặn con đi nơi an toàn, sự biếng nhác của kẻ ngủ trọn đêm và những lời tuyên bố đã xong việc.

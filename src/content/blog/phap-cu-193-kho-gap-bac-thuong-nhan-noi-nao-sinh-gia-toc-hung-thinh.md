@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 193 (Ānandattherapañhavatthu); Chú giả
 heroImage: "/images/posts/phap-cu-193-kho-gap-bac-thuong-nhan-noi-nao-sinh-gia-toc-hung-thinh-hero-v1.webp"
 heroAlt: "Pháp Cú 193 — Tôn giả A-nan ngồi suy tư rồi đến bạch hỏi Đức Phật nơi bậc thượng nhân giáng sinh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một buổi, Tôn giả [A-nan](/tra-cuu/ananda/) tự hỏi: loài vật thuần chủng còn có dòng giống riêng để sinh ra, vậy **bậc thượng nhân** thì sinh vào đâu? Ngài đến bạch hỏi [Đức Phật](/tra-cuu/duc-phat/) tại [Kỳ Viên](/tra-cuu/ky-vien/), và được dạy bài kệ Pháp Cú 193: **bậc trí rất khó gặp, không ra đời ở khắp mọi nơi; nhưng nơi nào vị ấy giáng sinh, cả gia tộc ấy được hưng thịnh an lạc.**

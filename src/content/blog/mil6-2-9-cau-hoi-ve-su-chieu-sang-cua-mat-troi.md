@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.2.9, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.2.9/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Chiếu Sáng của Mặt Trời* (<span class="pali">Sūriya&shy;tapana&shy;pañha</span>). Câu hỏi thứ chín Phẩm Không Chướng Ngại: mặt trời luôn chiếu gắt, sao có lúc yếu ớt? Nagasena: mặt trời có bốn bệnh là mây, sương mù, mưa và Rāhu; bị một trong bốn thứ ấy quấy nhiễu thì chiếu yếu. Vua thấy: đến mặt trời còn có bệnh, huống gì chúng sanh.

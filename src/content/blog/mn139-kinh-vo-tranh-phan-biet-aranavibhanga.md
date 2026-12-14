@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn139-hero-v1.webp"
 heroAlt: "Đức Phật ngồi trên bệ đá dưới gốc cây giảng pháp cho chư Tỷ-kheo trong rừng Kỳ-đà — Kinh Vô Tránh Phân Biệt, MN139"
 source: "SuttaCentral — MN 139 (Araṇavibhaṅga Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/), [Đức Phật](/tra-cuu/duc-phat/) giảng cho chư Tỷ-kheo bài "phân tích về vô tránh" (<span class="deva" lang="pi-Deva">अरणविभङ्ग</span> *araṇavibhaṅga*) — những cách sống và cách nói không khuấy lên tranh chấp, không vướng bụi phiền não. Ngài nêu trước **bảy đề mục**: tránh hai cực đoan dục lạc và khổ hạnh; đi theo [Trung đạo](/tra-cuu/trung-dao/); biết thế nào là tán thán và chỉ trích để không tán thán, không chỉ trích mà chỉ thuyết pháp; biết phán xét các loại lạc để theo lạc bên trong; không nói lời sau lưng, không nói lời mất lòng trước mặt; nói chậm rãi, không vội; không chấp tiếng địa phương, không vượt cách gọi thông thường. Rồi Ngài giải rộng từng đề mục — có cả ví dụ cùng một cái bát mà mỗi xứ gọi một tên, người chấp "chỉ tên này mới đúng" là gieo mầm tranh cãi. Cuối kinh, Ngài xếp tất cả thành **mười chín pháp**: mười pháp hữu tránh (*saraṇa*) và chín pháp [vô tránh](/tra-cuu/vo-tranh/) (*araṇa*), dạy chư Tỷ-kheo học biết cả hai để đi con đường vô tránh. Ngài nêu thiện gia nam tử [Subhūti](/tra-cuu/subhuti/) là người đang đi con đường ấy, và chư Tỷ-kheo hoan hỷ tín thọ.

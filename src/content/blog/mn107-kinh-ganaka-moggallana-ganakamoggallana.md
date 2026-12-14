@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn107-hero-v1.webp"
 heroAlt: "Bà-la-môn Gaṇaka Moggallāna chắp tay thưa hỏi Đức Phật tại lâu đài Đông Viên — Kinh Gaṇaka Moggallāna, MN107"
 source: "SuttaCentral — MN 107 (Gaṇakamoggallānasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), Bà-la-môn Gaṇaka Moggallāna — người dạy nghề toán số — hỏi [Đức Phật](/tra-cuu/duc-phat/): mọi việc ở đời đều học theo từng bậc tuần tự (bậc thang lâu đài, tụng Veda, bắn cung, đếm số), vậy trong Pháp–Luật này có một lối tu tuần tự như thế không? Thế Tôn đáp là có, và như người khéo luyện ngựa, [Như Lai](/tra-cuu/nhu-lai/) huấn luyện người đáng điều phục qua **sáu bước nối tiếp** — giữ giới, hộ trì các căn, tiết độ ăn uống, chú tâm cảnh giác, chánh niệm tỉnh giác, sống nơi thanh vắng — rồi hành giả đoạn **năm [triền cái](/tra-cuu/nam-trien-cai/)** và chứng **[bốn thiền](/tra-cuu/thien-jhana/)**. Khi Bà-la-môn hỏi vì sao cùng được dạy mà chỉ một số chứng [Niết-bàn](/tra-cuu/niet-ban/), Phật ví mình như người chỉ đường đến [Vương Xá](/tra-cuu/rajagaha/): đường vẫn có đó, người chỉ đường vẫn có đó, nhưng đến nơi hay lạc lối là do chính người đi. Cuối kinh, Gaṇaka Moggallāna tán thán bằng ví dụ hương chiên đàn và xin quy y [Tam Bảo](/tra-cuu/tam-bao/) trọn đời.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 15 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv15/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv15/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv15"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Piyadassī* (<span class="pali">Piyadassī&shy;buddha&shy;vaṁsa</span>). Đức Phật Piyadassī xua tan tà kiến của Thiên Vương Sudassana và huấn luyện voi Doṇamukha. Bồ Tát khi ấy là thanh niên Bà-la-môn Kassapa, dựng tu viện cho tăng chúng, thọ năm giới và được thọ ký còn một ngàn tám trăm kiếp.

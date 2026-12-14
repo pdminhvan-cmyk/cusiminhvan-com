@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd20). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd20"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Câu Hỏi của Thanh Niên Piṅgiya* (<span class="pali">Piṅgiya&shy;māṇava&shy;pucchā&shy;niddesa</span>). Bài thứ mười sáu của Tiểu Diễn Giải giảng các câu hỏi của thanh niên Piṅgiya (Snp 5.17), người cuối cùng trong mười sáu thanh niên. Piṅgiya già yếu xin một pháp lìa sanh già; đức Phật trả lời hai lần, lần đầu về sắc, lần sau về tham ái.

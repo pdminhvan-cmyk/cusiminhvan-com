@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn115-hero-v1.webp"
 heroAlt: "Tôn giả Ānanda chắp tay quỳ hỏi Đức Phật dưới gốc cây trong rừng Kỳ-đà, chư Tỷ-kheo ngồi nghe phía sau — Kinh Đa Giới, MN115"
 source: "SuttaCentral — MN 115 (Bahudhātuka Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/), [Đức Phật](/tra-cuu/duc-phat/) dạy chư Tỷ-kheo rằng mọi sợ hãi, thất vọng, hoạn nạn đều đến từ người ngu, không đến từ người trí — như lửa bén từ chòi lau, chòi cỏ thiêu cả ngôi nhà lầu kín cửa — nên phải học để thành "người hiền trí, biết suy tư tìm hiểu". [Tôn giả Ānanda](/tra-cuu/ananda/) hỏi thế nào là người như vậy; Đức Phật đáp: người **thiện xảo** trong **bốn** điều — giới, xứ, [duyên khởi](/tra-cuu/duyen-khoi/), và cái có thể – không thể ([xứ phi xứ](/tra-cuu/xu-phi-xu/)). Về [giới](/tra-cuu/gioi-dhatu/), Ngài nêu **sáu** cách đếm (18, 6, 6, 6, 3, 2 — cộng **41** giới), từ lần thứ hai mỗi lần đều do Tôn giả Ānanda hỏi "còn pháp môn nào khác"; về xứ, **sáu** cặp nội – ngoại xứ; về duyên khởi, **mười hai** chi theo chiều sanh và chiều diệt; về xứ phi xứ, **28** điều không thể xảy ra (người thành tựu [chánh kiến](/tra-cuu/chanh-kien/) không thể xem một hành nào là thường, không thể giết mẹ…), mỗi điều đi cặp với một điều có thể xảy ra (phàm phu thì có thể…). Tôn giả Ānanda tán thán và xin tên kinh; Đức Phật đặt **năm** tên: Đa giới, Bốn chuyển, Pháp kính, Trống bất tử, Vô thượng chiến thắng.

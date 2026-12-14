@@ -16,6 +16,7 @@ faq:
   - { q: "MA125 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral: AN6.45 (Tăng Chi Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 29, kinh số 125 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">貧窮經</span> <span class="hanviet-inline">(bần cùng kinh)</span> (*Kinh Bần Cùng*). Phật nêu sáu nỗi khổ của người nghèo ở đời: nghèo, vay nợ, khất nợ, bị đòi, bị đòi mãi, bị trói. Trong Thánh pháp (<span class="han">聖法</span> <span class="hanviet-inline">(thánh pháp)</span>) cũng vậy: thiếu tín, giới, tuệ là nghèo; làm ác là vay nợ; cuối cùng là bị trói trong địa ngục.

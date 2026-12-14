@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 2 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv2/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Chiếc Ghế thứ nhì* (<span class="pali">Dutiyapīṭhavimānavatthu</span>). Câu hỏi mở đầu: "Chiếc ghế của nàng làm bằng ngọc bích, cao sang, di chuyển với tốc độ của tâm theo như ước muốn." Lời đáp giống hệt Vv 1: nàng đã bố thí chỗ ngồi nhỏ cho những người khách đi đến.

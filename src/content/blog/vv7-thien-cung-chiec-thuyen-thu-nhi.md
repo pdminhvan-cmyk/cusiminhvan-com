@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 7 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv7/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Chiếc Thuyền thứ nhì* (<span class="pali">Dutiyanāvāvimānavatthu</span>). Câu hỏi giống Vv 6: "Hỡi nàng tiên, nàng đứng, sau khi bước lên chiếc thuyền có mái bằng vàng. Nàng lội xuống hồ nước hái hoa sen bằng bàn tay." Lời đáp đổi sang số ít: "sau khi nhìn thấy vị tỳ khưu bị thiếu nước, bị mệt nhọc, tôi đã đứng lên và đã dâng nước để uống."

@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-duy-ma-cat-07-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 7/13 - chữ Hán 觀眾生品, nhãn Đại Thừa"
 source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">觀眾生品</span> <span class="hanviet-inline">(Quán Chúng Sinh phẩm)</span> đặt ra câu hỏi khó: nếu thấy chúng sanh như huyễn, như trăng trong nước, thì thương ai? Duy-ma-cật trả lời bằng "hạnh Từ chân thật". Nửa sau của phẩm là cảnh thiên nữ rải hoa và cuộc đối đáp làm Xá-lợi-phất lúng túng, đến mức ông bị hóa thành thân nữ.

@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil1, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Mở Đầu* (<span class="pali">Ārambha&shy;kathā</span>). Phần mở đầu gồm lời kính lễ, năm kệ giới thiệu cuộc gặp giữa vua Milinda và Nāgasena, đoạn văn dài tả thành Sāgala thịnh vượng và dàn ý sáu phần của bộ sách.

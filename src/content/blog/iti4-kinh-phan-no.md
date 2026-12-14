@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 4 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Phẫn Nộ* (<span class="pali">Kodhasutta</span>). Kinh thứ tư chuyển từ ba gốc bất thiện sang một phiền não cụ thể: "Phẫn nộ, này các Tỷ-kheo, là một pháp các Thầy hãy từ bỏ."

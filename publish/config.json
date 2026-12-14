@@ -1,0 +1,10 @@
+{
+  "_doc": "Cấu hình 2 luồng đăng. Chỉnh số ở đây; workflow/scripts đọc file này. Không tự chạy.",
+  "seo": { "perDay": 2, "index": true },
+  "library": {
+    "perDay": 80,
+    "index": false,
+    "match": { "categories": ["kinh-dien"], "subcategoryHints": ["a-ham", "hoa-nghiem", "thanh-dao", "khuong-tang-hoi", "le-manh-that", "luan"], "hasWork": true }
+  },
+  "openIndex": { "perWeek": 5, "minWords": 800, "priority": ["faq", "giai-thich", "doi-chieu"], "allowlist": [] }
+}

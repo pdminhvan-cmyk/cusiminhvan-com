@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 16.5 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag16.5/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag16.5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Māluṅkyaputta đi qua sáu cửa giác quan hai lần. Lần đầu: thấy, nghe, ngửi, nếm, xúc, biết mà mất niệm, chú ý tướng khả ái thì thọ tăng, khổ tích lũy, xa Niết-bàn. Lần sau: có niệm, không nhiễm, thọ cạn mà không tích lũy, gần Niết-bàn.

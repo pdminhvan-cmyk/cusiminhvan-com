@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma216-hero-v1.webp"
 heroAlt: "Người Bà-la-môn mất con quỳ khóc trước Đức Phật trong rừng Thắng, vườn Cấp Cô Độc — Kinh Ái Sanh, MA216"
 source: "SuttaCentral — MA 216 (愛生經), Hán Taishō T26 (tr. 800c–802a) + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại nước [Xá-vệ](/tra-cuu/savatthi/), rừng Thắng, một người Bà-la-môn mất đứa con một, đau đến bỏ ăn, ngày ngày ra bãi tha ma mà khóc. [Đức Phật](/tra-cuu/duc-phat/) nói một câu khiến ông bác bỏ, lắc đầu bỏ đi: khi ái sanh thì sầu bi, khóc than, ưu khổ, phiền muộn, ảo não cũng sanh. Những người đánh bạc, rồi cả vua [Ba-tư-nặc](/tra-cuu/pasenadi/) nước Câu-tát-la, đều nghiêng về phía ngược lại — rằng ái sanh thì hỷ cũng sanh, tâm hoan lạc. Theo lời khuyên của hoàng hậu Mạt-lỵ, nhà vua sai Bà-la-môn Na-lị-ương-già đến thưa hỏi Phật cho chắc; rồi chính Mạt-lỵ dùng tình thương của vua — với tướng quân, với đại thần cùng hai nước, và với chính bà — để chứng minh Phật nói đúng. Bài kinh có **ba ví dụ** bi thương (phát cuồng vì mất người thân; một vụ án mạng vì tình) và **ba vòng vấn đáp**. Cuối kinh, vua tự quy y làm Ưu-bà-tắc. Chữ Hán: <span class="han">愛生經</span> <span class="hanviet-inline">(ái sinh kinh)</span>, tương đương [MN87](/blog/mn87-kinh-ai-sanh-piyajatika/).

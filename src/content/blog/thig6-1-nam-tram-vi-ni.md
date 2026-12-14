@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 6.1 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 6.1 không có kinh tương đương được ghi nhận." }
 source: "SuttaCentral - Therigatha 6.1 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** "Nó đã đi đến như thế nào, nó đã ra đi như thế ấy. Trong trường hợp ấy, than khóc có ý nghĩa gì?" Năm trăm Thánh ni kết: "Hôm nay, tôi đây, có mũi tên đã được rút ra, không còn cơn đói, đã chứng Niết Bàn."

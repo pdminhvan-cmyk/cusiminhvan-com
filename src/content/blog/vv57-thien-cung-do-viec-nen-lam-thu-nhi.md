@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 57 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 57." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv57/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv57"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung do Việc Nên Làm thứ nhì* (<span class="pali">Dutiyakaraṇīyavimānavatthu</span>). Lời đáp lặp lại [Vv 56](/blog/vv56-thien-cung-do-viec-nen-lam/), chỉ đổi người đến làng: "Quả thật vì sự lợi ích của tôi, vị tỳ khưu đã từ khu rừng đi đến ngôi làng. Sau khi khởi tâm tịnh tín ở Ngài, tôi đã đi đến cõi Trời Ba Mươi Ba."

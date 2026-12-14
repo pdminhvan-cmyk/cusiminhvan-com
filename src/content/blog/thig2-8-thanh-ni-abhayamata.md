@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 2.8 có kinh tương đương không?", a: "Có. /api/parallels ghi thi-ap7 (Trưởng Lão Ni Thí Dụ). Bài này chưa có trên site." }
 source: "SuttaCentral - Therīgāthā 2.8 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ Thánh ni Abhayamātā là một bài quán thân ngắn: thấy thân "không trong sạch", rồi "tất cả luyến ái đã được xóa sạch".

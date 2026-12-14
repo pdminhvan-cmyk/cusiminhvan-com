@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja61 đến ja70). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01b.htm; Pāḷi Mahāsaṅgīti ja61 đến ja70 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Người Nữ, Ja 61-70* (<span class="pali">Itthivagga</span>). Phẩm thứ bảy của Nhóm Một Kệ Ngôn: mười chuyện, mỗi chuyện một bài kệ. Phần lớn là lời răn các tỳ khưu đang bị tham ái lôi kéo, nói theo lối nhìn của thời ấy về người nữ; các bài cuối nói về niềm tin, tình anh em ruột, thà chết hơn nuốt lại chất độc, và chiến thắng không bị chiến bại.

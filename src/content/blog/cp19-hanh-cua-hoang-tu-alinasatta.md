@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 19 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp19/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp19/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp19"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Hoàng tử Alīnasatta* (<span class="pali">Alīna&shy;sattu&shy;cariya</span>). Vua Jayaddisa ở Kampillā đi săn bị kẻ ăn thịt người bắt, hứa sẽ quay lại. Hoàng tử Alīnasatta lạy cha mẹ, bỏ cung kiếm, đến thay cha. Ngài không nói lời khó nghe, chỉ bảo kẻ ấy đốt lửa để mình lao xuống, và nhờ đó khiến y bỏ sát sanh.

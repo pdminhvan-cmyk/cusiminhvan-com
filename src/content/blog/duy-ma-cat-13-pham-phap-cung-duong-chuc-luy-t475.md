@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-duy-ma-cat-13-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 13/13 - chữ Hán 法供養品, đường đê quanh co về làng có tháp, nhãn Đại Thừa"
 source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">法供養品</span> <span class="hanviet-inline">(Pháp Cúng Dường phẩm)</span> Hai phẩm cuối nói về cách giữ và truyền kinh. Vương tử Nguyệt Cái hỏi: có cúng dường nào hơn cúng dường vật chất? Phật Dược Vương đáp: pháp cúng dường - hiểu và sống theo pháp, quán mười hai nhân duyên. Phẩm Chúc Lụy là lời dặn Di-lặc về hai lỗi của người mới học: sợ nghĩa sâu và chấp tướng.

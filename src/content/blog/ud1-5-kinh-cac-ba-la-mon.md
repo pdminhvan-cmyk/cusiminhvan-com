@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 1.5 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Udānavarga 33 (Phạn, Tạng) và bản Hán T 213.33; Nettippakaraṇa có nhắc kệ này." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Các Bà-la-môn* (<span class="pali">Brāhmaṇasutta</span>). Thấy các đại đệ tử từ xa đi đến, Đức Phật nói: "Này các Tỳ-kheo, các Bà-la-môn này đang đi đến." Lời cảm hứng giải thích vì sao: họ đã đoạn kiết sử và giác ngộ.

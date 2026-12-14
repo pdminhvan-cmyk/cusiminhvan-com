@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 6.4 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag6.4/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag6.4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Kulla đến bãi tha ma thấy thây người nữ đang rữa, rồi tự nhắc thân là bất tịnh. Cầm tấm gương soi Giáo Pháp, Ngài thấy thân này như thân kia, trên như dưới, ngày như đêm, và vui hơn mọi tiếng nhạc.

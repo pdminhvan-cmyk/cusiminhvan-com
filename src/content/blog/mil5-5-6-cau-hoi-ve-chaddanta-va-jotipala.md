@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.5.6, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.5.6/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Chaddanta và Jotipāla* (<span class="pali">Chaddanta&shy;jotipāla&shy;ārabbha&shy;pañha</span>). Câu hỏi đối chọi: làm voi chúa Chaddanta, Bồ Tát kính y ca-sa của kẻ thợ săn; làm thanh niên Jotipāla, Bồ Tát lại chê Phật Kassapa. Nagasena đáp: do tác động của gia tộc không có đức tin; như nước mát gần lửa thì nóng. Khi gặp Phật và biết ân đức, Jotipāla xuất gia và sanh cõi Phạm Thiên.

@@ -168,6 +168,11 @@ img { max-width: 100%; height: auto; }
 .deva { font-family: 'Noto Serif Devanagari', 'Nirmala UI', 'Mangal', serif; font-style: normal; color: var(--accent-deep, #6b4f2a); }
 .hanviet-inline { font-family: var(--serif); font-style: italic; color: var(--muted, #8a7f6a); }
 .kinh .hanviet strong { font-style: normal; font-weight: 600; }
+
+/* Đối chiếu tiếng Phạn (bài A-hàm): <p class="san" lang="sa-Latn"><em>IAST…</em></p> trong .kinh */
+.kinh .san { font-family: var(--serif); font-size: 1.05rem; line-height: 1.8; color: var(--accent-deep, #6b4f2a); margin: 0 0 .5rem; text-align: left; overflow-wrap: anywhere; hyphens: none; }
+.kinh .san em { font-style: italic; }
+.kinh .san + .viet strong { font-weight: 600; color: var(--muted, #8a7f6a); }
 .kinh-cite { display:block; margin-top:.6rem; font-size:.82rem; color: var(--muted, #8a7f6a); }
 .kinh-cite a { color: inherit; }
 .han { font-family: var(--han); }

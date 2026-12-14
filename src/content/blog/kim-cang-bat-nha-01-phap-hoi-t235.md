@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-kim-cang-01-hero-v3.webp"
 heroAlt: "Kinh Kim Cang Bát-nhã — chữ Hán 金剛般若波羅蜜經, nhãn Đại Thừa"
 source: "CBETA, T08, no. 235 (Ngài Cưu-ma-la-thập dịch) · Phạn văn Vajracchedikā: DSBC / GRETIL (ed. P.L. Vaidya 1961) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">金剛般若波羅蜜經</span> <span class="hanviet-inline">(Kim Cang Bát-nhã Ba-la-mật kinh)</span> là một trong những kinh [Bát-nhã](/tra-cuu/bat-nha/) được đọc nhiều nhất. Bài 1 này đi qua phần mở đầu: [Đức Phật](/tra-cuu/duc-phat/) ở vườn Cấp Cô Độc, [Xá-vệ](/tra-cuu/savatthi/), đi khất thực rồi trải tòa ngồi như mọi ngày; Tôn giả [Tu-bồ-đề](/tra-cuu/subhuti/) đứng dậy hỏi: người phát tâm cầu giác ngộ thì phải **an trụ tâm** thế nào và **hàng phục tâm** thế nào? Câu trả lời mở ra ba ý chính của cả bộ kinh: độ tất cả chúng sinh mà không thấy có chúng sinh nào được độ; bố thí mà không trụ vào tướng; và không thể thấy [Như Lai](/tra-cuu/nhu-lai/) qua thân tướng.

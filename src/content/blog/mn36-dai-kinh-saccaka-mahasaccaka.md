@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn36-hero-v1.webp"
 heroAlt: "Bồ-tát Gotama khổ hạnh, thân gầy mòn ngồi trong rừng Uruvelā — Đại Kinh Saccaka, MN36"
 source: "SuttaCentral — MN 36 (Mahāsaccaka Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Vesālī](/tra-cuu/vesali/), rừng Đại Lâm, du sĩ Ni-kiền-tử **Saccaka** — người ưa luận chiến — đến thách [Đức Phật](/tra-cuu/duc-phat/) bằng một luận điểm: có hạng Sa-môn tu thân mà bỏ tâm, có hạng tu tâm mà bỏ thân, và đệ tử của Gotama thuộc hạng sau. Thế Tôn vạch ra rằng Saccaka hiểu sai cả "tu thân" lẫn "tu tâm", rồi định nghĩa lại qua **cách một người đối diện lạc thọ và khổ thọ**. Bị thách tiếp, Ngài kể lại chính đời mình: xuất gia khi còn trẻ, học hết **hai tầng thiền vô sắc** nơi [Āḷāra Kālāma](/tra-cuu/alara-kalama/) và [Uddaka Rāmaputta](/tra-cuu/uddaka-ramaputta/) rồi bỏ đi; ở [Uruvelā](/tra-cuu/uruvela/), **ba ví dụ về củi và lửa** hiện ra; rồi sáu năm [khổ hạnh](/tra-cuu/kho-hanh/) khốc liệt — nghiến răng chế ngự tâm, nín thở, tuyệt thực đến gần chết — mà vẫn không giác ngộ. Nhớ lại **Sơ thiền** thuở nhỏ dưới gốc cây, Ngài nhận ra đó mới là đạo lộ, ăn uống trở lại, lần lượt chứng **bốn thiền** rồi **ba minh** trong ba canh đêm. Kết kinh, Saccaka tán thán sắc mặt an nhiên của Ngài và cáo từ — nhưng không quy y.

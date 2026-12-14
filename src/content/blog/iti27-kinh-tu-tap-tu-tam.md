@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 27 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti27"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Tu Tập Từ Tâm* (<span class="pali">Mettābhāvanāsutta</span>). Kinh khép Chương Một bằng bốn ví dụ ánh sáng: "Chỉ có từ tâm giải thoát vượt qua chúng, chói sáng, bừng sáng và rực sáng."

@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 6.12 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag6.12/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag6.12/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Brahmadatta nói bậc đã an tịnh thì không còn chỗ cho tức giận. Giận lại người đang giận là tệ hơn họ; không giận lại là thắng trận khó thắng, chữa cho cả hai bên, dù kẻ không hiểu pháp cho là ngu. Tâm chạy theo dục thì hãy dùng niệm mà ghìm lại.

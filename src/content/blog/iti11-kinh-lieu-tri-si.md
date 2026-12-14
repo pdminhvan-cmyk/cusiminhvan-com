@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 11 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti11"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Liễu Tri Si* (<span class="pali">Mohapariññāsutta</span>). Kinh mở Phẩm II, áp khuôn liễu tri vào si: "Này các Tỷ-kheo, ai thắng tri liễu tri Si, ở đây tâm ly tham, từ bỏ, có thể diệt được khổ đau."

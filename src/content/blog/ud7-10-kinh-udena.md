@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 7.10 liên quan bài nào trên site?", a: "Tích truyện Pháp Cú 21 kể chi tiết chuyện hoàng hậu Sāmāvatī bị thứ hậu Māgandiyā thiêu cung; bài Pháp Cú 21 trên site đã liên kết với Ud 7.10." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud7.10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Udena* (<span class="pali">Utenasutta</span>). Nội cung vua Udena cháy, năm trăm nữ nhân mạng chung; Đức Phật dạy: "tất cả các nữ cư sĩ ấy mạng chung không phải không có kết quả".

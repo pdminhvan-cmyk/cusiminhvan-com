@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 72 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 72." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv72/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv72"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Có Bông Tai thứ nhất* (<span class="pali">Paṭhamakuṇḍalī<wbr>vimānavatthu</span>). Thiên tử đáp: "sau khi nhìn thấy các vị Sa-môn có giới hạnh, có kiến thức và hạnh kiểm đã được thành tựu, có danh tiếng, nghe nhiều, đã đạt đến sự cạn kiệt tham ái, có tâm tịnh tín, tôi đã trân trọng dâng cúng vật thí dồi dào về cơm ăn và nước uống."

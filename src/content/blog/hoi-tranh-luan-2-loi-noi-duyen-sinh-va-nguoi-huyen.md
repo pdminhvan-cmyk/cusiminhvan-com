@@ -15,6 +15,7 @@ faq:
   - { q: "Câu tôi không có tông có nghĩa gì?", a: "Long Thọ nói nếu ông có một tông (mệnh đề) có tự thể thì lỗi đối phương nêu sẽ thuộc về ông. Vì các pháp vốn tịch tĩnh, bản tánh không, nên không có chỗ nào để lập tông như vậy, và lỗi ấy không áp vào ông." }
 source: "CBETA, T32, no. 1631 (Bồ-tát Long Thọ tạo, Tỳ-mục-trí-tiên và Cù-đàm-lưu-chi dịch) – Bản Việt cư sĩ Đỗ Đình Đồng (dieungu.org) và bản dịch của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">我宗無物故，如是不得過</span> <span class="hanviet-inline">(ngã tông vô vật cố, như thị bất đắc quá)</span> Long Thọ không phủ nhận lời mình không có tự thể. Ông nói lời do duyên sinh vẫn có tác dụng, như người huyễn vẫn ngăn được người huyễn, rằng ông nương tục đế để nói, và ông không giữ một tông có tự thể nào để bị bắt lỗi.

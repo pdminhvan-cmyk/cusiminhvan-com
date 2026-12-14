@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma36/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 9. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 9, kinh số 36 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.70, DN16, SN51.10, Ud6.1, EA42.5 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">地動經</span> <span class="hanviet-inline">(địa động kinh)</span> (*Kinh Địa Động*) mở đầu quyển 9 của Trung A-hàm. Đất rung chuyển dữ dội, [A-nan](/tra-cuu/ananda/) sợ hãi đến hỏi [Đức Phật](/tra-cuu/duc-phat/). Ngài nêu ba nhân duyên khiến đất động, trong đó có việc Như Lai sẽ nhập [Niết-bàn](/tra-cuu/niet-ban/) sau ba tháng. A-nan khóc, tán thán pháp chưa từng có của Như Lai. Kinh tương đương AN8.70; **không có kinh Trung Bộ tương đương**.

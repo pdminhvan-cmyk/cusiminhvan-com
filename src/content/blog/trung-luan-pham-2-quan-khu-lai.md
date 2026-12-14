@@ -14,6 +14,7 @@ faq:
   - { q: "Vì sao phẩm 2 đứng ngay sau phẩm Nhân duyên?", a: "Phẩm 1 nêu tám cái không, trong đó có không đến không đi (bất lai bất xuất). Phẩm 2 triển khai cặp đến và đi bằng một ví dụ cụ thể nhất là bước chân trên đường." }
 source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh (langmai.org) · Phạn văn GRETIL"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">已去無有去</span> <span class="hanviet-inline">(dĩ khứ vô hữu khứ)</span> Phẩm 2 lấy hành động đơn giản nhất là đi trên đường để thử khái niệm tự tánh. Chỗ đã đi thì cái đi đã qua, chỗ chưa đi thì cái đi chưa tới, còn chỗ đang đi thì không tách ra được khỏi hai chỗ kia. Người đi và cái đi cũng không đứng riêng được. Kết luận: người đi, cái đi và nơi đi đều không có tự tánh.

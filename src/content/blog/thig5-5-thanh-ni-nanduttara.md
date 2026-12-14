@@ -15,6 +15,7 @@ faq:
   - { q: "Điều gì làm thay đổi đời tu của vị ấy?", a: "Kệ ghi Pali Tato saddhaṁ labhitvāna, bản Việt: Sau đó, khi đã đạt được niềm tin, tôi đã xuất gia sống đời không nhà." }
 source: "SuttaCentral - Therigatha 5.5 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** "Tôi đã lễ bái ngọn lửa, mặt trăng, mặt trời, và chư Thiên"; nhưng chỉ khi "đã đạt được niềm tin", Thánh ni Nanduttarā mới "đạt được sự an tịnh của tâm".

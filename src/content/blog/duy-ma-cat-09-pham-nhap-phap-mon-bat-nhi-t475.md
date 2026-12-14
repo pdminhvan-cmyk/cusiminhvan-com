@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-duy-ma-cat-09-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 9/13 - chữ Hán 入不二法門品, ngọn tháp giữa mây, nhãn Đại Thừa"
 source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">入不二法門品</span> <span class="hanviet-inline">(Nhập Bất Nhị Pháp Môn phẩm)</span> Duy-ma-cật mời các Bồ-tát nói về "pháp môn bất nhị". Ba mươi mốt vị lần lượt gỡ từng cặp đối đãi: sanh-diệt, ta-của ta, sắc-không, sanh tử-Niết-bàn. Văn Thù nói: bất nhị là lìa mọi lời nói. Đến lượt Duy-ma-cật, ông chỉ im lặng, và Văn Thù khen: đó mới là thật vào bất nhị.

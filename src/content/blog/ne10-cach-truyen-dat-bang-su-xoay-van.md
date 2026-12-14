@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne10). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phân Tích Cách Truyền Đạt Bằng Sự Xoay Vần* (<span class="pali">Āvaṭṭa&shy;hāra&shy;vibhaṅga</span>). Cách truyền đạt thứ bảy (āvaṭṭahāra) lấy một câu kệ, tìm nền tảng của nó (thường là tham ái và vô minh, tức Khổ và Tập), rồi "xoay vần" sang phía đối nghịch: chỉ và quán là Đạo, sự diệt tận là Diệt. Cẩm Nang làm mẫu với bốn kệ, trong đó có kệ "không làm mọi điều ác" và chuyện thôn trưởng Asibandhakaputta.

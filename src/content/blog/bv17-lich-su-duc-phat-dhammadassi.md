@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 17 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv17/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv17/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv17"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Dhammadassī* (<span class="pali">Dhammadassī&shy;buddha&shy;vaṁsa</span>). Đức Phật Dhammadassī ra đời ở kiếp Maṇḍa, hướng dẫn ẩn sĩ Sañjaya và thuyết pháp khi Sakka đến gặp. Bồ Tát khi ấy chính là Chúa Trời Sakka, cúng dường hương hoa và nhạc trời, được thọ ký còn một ngàn tám trăm kiếp.

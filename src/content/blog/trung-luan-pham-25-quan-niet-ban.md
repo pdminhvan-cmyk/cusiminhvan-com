@@ -14,6 +14,7 @@ faq:
   - { q: "Như Lai sau khi diệt độ còn hay không theo phẩm 25?", a: "Kệ 17 nói không thể nói Như Lai sau diệt độ là có, là không, vừa có vừa không, hay chẳng có chẳng không. Đây là bốn câu mà kinh A-hàm gọi là vô ký, đức Phật không trả lời." }
 source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh (langmai.org) · Phạn văn GRETIL"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">涅槃與世間，無有少分別</span> <span class="hanviet-inline">(Niết-bàn dữ thế gian, vô hữu thiểu phân biệt)</span> Phẩm 25 trả lời một câu hỏi tất yếu: nếu mọi pháp đều không thì Niết-bàn là gì? Long Thọ bác cả bốn cách hiểu, Niết-bàn là có, là không, vừa có vừa không, chẳng có chẳng không, rồi đi tới câu nổi tiếng: Niết-bàn và thế gian không mảy may sai khác.

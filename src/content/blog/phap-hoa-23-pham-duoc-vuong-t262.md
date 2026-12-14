@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-23-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 23/28 - chữ Hán 藥王菩薩本事品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">藥王菩薩本事品</span> <span class="hanviet-inline">(Dược Vương Bồ-tát Bổn Sự phẩm)</span> kể tiền thân Bồ-tát Dược Vương: Bồ-tát Nhất Thiết Chúng Sanh Hỷ Kiến tu khổ hạnh, chứng tam-muội "hiện tất cả sắc thân", rồi đốt thân để cúng dường Phật và kinh. Đây là phẩm dễ bị hiểu lầm nhất của Pháp Hoa. Bài này trích nguyên văn, đồng thời đọc câu chuyện theo giáo lý gốc: "pháp cúng dường" là buông xả chấp thủ nơi thân - không phải lời khuyên tự hủy thân thể.

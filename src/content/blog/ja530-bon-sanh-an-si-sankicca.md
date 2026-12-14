@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja530). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-60.htm; Pāḷi Mahāsaṅgīti ja530 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Ẩn Sĩ Saṅkicca, Ja 530* (<span class="pali">Saṅkiccajātaka</span>). Chuyện thứ hai và cuối của Nhóm Sáu Mươi Kệ Ngôn, 66 bài kệ. Vua Brahmadatta xứ Kāsi đến gặp ẩn sĩ Saṅkicca ở vườn thượng uyển Dāyapassa và hỏi những người "đã vượt qua luân lý" sẽ đi đến cảnh giới nào. Vị ẩn sĩ kể tám đại địa ngục, những vị vua đã bị tiêu diệt vì công kích các bậc ẩn sĩ, và khổ đau của kẻ giết cha, giết mẹ, kẻ ngoại tình, kẻ giết hại sinh vật; cuối cùng khuyên vua hãy thực hành thiện pháp.

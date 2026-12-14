@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 38 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv38/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv38/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv38"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Pāricchattaka* (<span class="pali">Pāricchattakavimānavatthu</span>). Câu hỏi tả nàng tiên "trong khi vừa kết buộc tràng hoa thuộc cõi Trời với các bông hoa pāricchattaka và koviḷāra". Lời đáp: "Tôi đã hiến dâng đến đức Phật tràng hoa làm bằng hoa vô ưu, rực rỡ, lấp lánh, được kết hợp với màu sắc và hương thơm."

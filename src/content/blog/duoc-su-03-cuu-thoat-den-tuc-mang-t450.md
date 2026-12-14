@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-duoc-su-03-hero-v1.webp"
 heroAlt: "Kinh Dược Sư phần 3/3 - chữ Hán 續命燈, cảnh thiên nhiên tĩnh lặng, nhãn Đại Thừa"
 source: "CBETA, T14, no. 450 (Ngài Huyền Trang dịch) · Bản Việt HT. Thích Trí Quang"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">續命燈</span> <span class="hanviet-inline">(tục mạng đăng)</span> Phần cuối có những hình ảnh quen thuộc nhất của lễ Dược Sư: thắp bốn mươi chín ngọn đèn, treo phan năm sắc, phóng sanh. Nhưng chính kinh cũng giải thích lý do: người bệnh tỉnh lại "tự thấy quả báo của nghiệp", nên dù gặp nạn mất mạng cũng không làm ác. Chín thứ chết oan thì phần lớn do thiếu chăm sóc, tin theo tà thuật, buông lung rượu chè.

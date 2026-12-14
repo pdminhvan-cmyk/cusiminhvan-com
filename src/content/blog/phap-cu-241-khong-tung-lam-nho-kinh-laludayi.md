@@ -10,6 +10,7 @@ source: "SuttaCentral - Dhammapada 241 (Lāḷudāyīvatthu); Chú giải Pháp 
 heroImage: "/images/posts/phap-cu-241-khong-tung-lam-nho-kinh-laludayi-hero-v1.webp"
 heroAlt: "Pháp Cú 241 - một vị tỳ-kheo ngồi trên pháp tòa cầm quạt, im lặng lúng túng trước đông đảo cư sĩ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Thiện tín ở [Xá-vệ](/tra-cuu/savatthi/) nghe pháp xong thường khen [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) và [Tôn giả Mục-kiền-liên](/tra-cuu/moggallana/). Thầy Lāḷudāyī bảo: nghe tôi giảng thì còn khen hơn. Được mời lên pháp tòa bốn lần, thầy không nói được câu nào, cuối cùng bị đuổi chạy và té xuống hầm phân. Pháp Cú 241: **không tụng đọc là vết nhơ của kinh, không siêng năng là vết nhơ của nhà, biếng nhác là vết nhơ của dung sắc, phóng dật là vết nhơ của người canh giữ.**

@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn60-hero-v1.webp"
 heroAlt: "Đức Phật thuyết pháp cho các Bà-la-môn và gia chủ làng Sālā dưới bóng cây — Kinh Không Gì Chuyển Hướng, MN60"
 source: "SuttaCentral — MN 60 (Apaṇṇaka Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Các Bà-la-môn và gia chủ làng Sālā không có Đạo sư nào để đặt lòng tin, giữa lúc có nhiều Sa-môn, Bà-la-môn tuyên bố những quan điểm đối nghịch nhau về đời sau, về tác dụng của hành vi, về nhân duyên. Đức Phật dạy họ một "pháp không gì chuyển hướng" (apaṇṇaka dhamma): với ba cặp quan điểm đối nghịch và hai câu hỏi chưa quyết, người có trí nên chọn phía nào để dù đúng dù sai cũng không mất phần thiện; rồi Ngài phân tích bốn hạng người theo cách họ đối xử với khổ, kết ở lộ trình xuất gia, bốn thiền, ba minh và giải thoát. Dân Sālā quy y, xin làm cư sĩ trọn đời. Xem thêm [Nghiệp](/tra-cuu/nghiep/).

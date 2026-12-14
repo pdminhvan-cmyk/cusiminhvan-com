@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 1 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Chiếc Ghế thứ nhất* (<span class="pali">Paṭhamapīṭhavimānavatthu</span>). Tôn giả Moggallāna hỏi một nàng tiên: "Chiếc ghế của nàng làm bằng vàng, cao sang, di chuyển với tốc độ của tâm theo như ước muốn." Nàng đáp: "Tôi, khi là con người ở cõi nhân loại, đã bố thí chỗ ngồi nhỏ cho những người khách đi đến."

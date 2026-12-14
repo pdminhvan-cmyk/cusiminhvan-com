@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 90 (Jīvakapañhavatthu); Chú giải Pháp
 heroImage: "/images/posts/phap-cu-90-nguoi-di-het-duong-khong-con-nhiet-nao-hero-v1.webp"
 heroAlt: "Pháp Cú 90 — Đức Phật an nhiên trong vườn xoài, lương y Jīvaka quỳ bên hỏi thăm vết thương nơi chân"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** [Đề-bà-đạt-đa](/tra-cuu/devadatta/) lăn đá từ đỉnh Linh Thứu, một mảnh vỡ bắn vào chân [Đức Phật](/tra-cuu/duc-phat/) làm chảy máu. Lương y Jīvaka băng thuốc rồi vội vào thành chữa bệnh, hẹn quay lại tháo băng; nhưng cổng thành đã đóng. Sáng hôm sau ông hớt hải hỏi Ngài có đau nhức nhiều không — và nghe một câu trả lời lạ: Như Lai đã dập tắt mọi phiền não ngay khi thành đạo. Rồi Ngài nói Pháp Cú 90: **với người đã đi hết đường, hết sầu, cởi bỏ mọi trói buộc, thì không còn cái nóng nào cháy trong tâm nữa.**

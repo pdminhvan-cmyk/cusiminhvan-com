@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.4.1, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.4.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Các Cửa Tiệm Hoa, Hương, Quả và Thuốc (Phần 2)* (<span class="pali">Anumāna&shy;pañha</span>). Thành phố Giáo Pháp có nhiều cửa tiệm. Cửa tiệm hoa bán các đề mục thiền; cửa tiệm hương bán hương giới, bay ngược chiều gió; cửa tiệm trái cây bán các quả Thánh từ Nhập Lưu đến A-la-hán; cửa tiệm thuốc giải độc là Bốn Sự Thật; cửa tiệm thuốc chữa bệnh là các pháp giác ngộ; cửa tiệm thuốc bất tử là niệm thân. Tiền mua là nghiệp lành.

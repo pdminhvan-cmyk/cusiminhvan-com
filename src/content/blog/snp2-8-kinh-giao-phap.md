@@ -15,6 +15,7 @@ faq:
   - { q: "Snp 2.8 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Snp 2.8 không có kinh tương đương được ghi nhận." }
 source: "Tam Tạng Pali - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp2.8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Giáo Pháp* (<span class="pali">Dhammasutta</span>) dùng hai hình ảnh dòng sông. Người tự mình bị "cuốn trôi xuôi theo dòng nước" không cứu được ai; người ngồi "chiếc thuyền vững chắc" thì "có thể giúp cho nhiều người khác nữa vượt qua". Vì thế "nên thân cận với bậc chân nhân".

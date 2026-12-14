@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 4.3 có kinh tương đương không?", a: "Theo SuttaCentral: Pháp Cú 42 (phẩm Tâm, Dhp 33-43) và Udānavarga 31 (bản Phạn, bản Tạng). Trên site có bài Pháp Cú 42." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Người Chăn Bò* (<span class="pali">Gopālakasutta</span>). Người chăn bò cúng dường "cơm sữa đặc và bơ tươi", rồi "có ngưòi đoạt mạng sống người chăn bò ấy tại biên giới của làng". Lời cảm hứng: "Tâm định hướng tà vạy, Còn làm ác hơn nữa".

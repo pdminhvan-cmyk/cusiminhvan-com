@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil7.2.1, mil7.2.2, mil7.2.3, mil7.2.4, mil7.2.5, mil7.2.6, mil7.2.7, mil7.2.8, mil7.2.9, mil7.2.10, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil7.2.1, mil7.2.2, mil7.2.3, mil7.2.4, mil7.2.5, mil7.2.6, mil7.2.7, mil7.2.8, mil7.2.9, mil7.2.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Loài Lừa* (<span class="pali">Gadrabha&shy;vagga</span>). Phẩm đầu tiên của phần Câu Hỏi Ví Dụ gồm mười câu hỏi. Mỗi câu, vua hỏi tính chất nào của một con vật hay đồ vật nên được hành trì; Nagasena trả lời bằng ví dụ cụ thể, thường kèm một câu kinh hoặc kệ của Đức Phật hay Trưởng lão Sāriputta.

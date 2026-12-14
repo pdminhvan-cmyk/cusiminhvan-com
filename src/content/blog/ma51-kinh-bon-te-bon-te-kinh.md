@@ -16,6 +16,7 @@ faq:
   - { q: "MA51 thuộc phẩm nào?", a: "MA51 là kinh thứ mười, kinh cuối của quyển 10, phẩm Tập tương ưng (習相應品) Trung A-hàm." }
 source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 51 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN10.62 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">本際經</span> <span class="hanviet-inline">(bản tế kinh)</span> (*Kinh Bổn Tế*). [Đức Phật](/tra-cuu/duc-phat/) dạy: khởi điểm của [hữu ái](/tra-cuu/ai-tanha/) không thể biết, nhưng cái nuôi nó thì biết được. Chuỗi đi ngược từ [vô minh](/tra-cuu/vo-minh/), [năm triền cái](/tra-cuu/nam-trien-cai/) cho đến người ác; chiều thiện đi từ người thiện, [thiện tri thức](/tra-cuu/thien-tri-thuc/) đến [bảy giác chi](/tra-cuu/that-giac-chi/) và minh giải thoát. **Không có kinh Trung Bộ tương đương.**

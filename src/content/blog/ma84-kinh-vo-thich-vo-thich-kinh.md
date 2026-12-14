@@ -16,6 +16,7 @@ faq:
   - { q: "MA84 tương đương kinh Pāḷi nào?", a: "Theo /api/parallels của SuttaCentral, MA84 tương đương AN10.72 (Kaṇṭakasutta, Tăng Chi Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 21, kinh số 84 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN10.72 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">無刺經</span> <span class="hanviet-inline">(vô thích kinh)</span> (*Kinh Vô Thích*). Các trưởng lão tránh tiếng ồn, vào rừng tĩnh tọa. Phật khen, rồi nói mỗi pháp tu đều có **gai** của nó; A-la-hán đã nhổ ba gai dục, nhuế, si nên gọi là "không gai". Kinh ngắn đầu quyển 21, phẩm Trường Thọ Vương.

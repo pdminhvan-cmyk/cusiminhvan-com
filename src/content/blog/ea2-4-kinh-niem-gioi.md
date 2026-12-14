@@ -1,0 +1,83 @@
+---
+title: "EA2.4 - Kinh Niệm Giới (Tăng Nhất A-hàm 2.4, tương đương AN1.297-305)"
+seoTitle: "EA2.4 - Kinh Niệm Giới: nhớ lại sự trong sạch của mình"
+description: "Kinh thứ tư phẩm Thập niệm: một pháp cần khéo tu và quảng bá là niệm Giới. Tu như vậy thì trừ loạn tưởng, đạt quả Sa-môn, tự mình đến Niết-bàn."
+pubDate: 2026-12-14T01:35:50+07:00
+category: "kinh-dien"
+subcategory: "tang-nhat-a-ham"
+tags: ["tang-nhat-a-ham", "ea2-4", "luc-niem", "tri-gioi", "chanh-niem", "niet-ban", "sa-mon", "han-tang", "tuong-duong-pali", "an1-297-305"]
+work: "Ekottarika Āgama (Tăng Nhất A-hàm 增壹阿含), T125 - kinh số 2.4"
+heroImage: "/images/posts/ea2-4-hero-v1.webp"
+heroAlt: "Đôi dép đặt ngay ngắn trước bậc cửa gỗ, sàn nhà sạch sẽ dưới nắng sớm - Kinh Niệm Giới, Tăng Nhất A-hàm 2.4"
+faq:
+  - { q: "Niệm giới là nhớ điều gì?", a: "Kinh chỉ nêu tên đề mục: \"Đó là niệm Giới.\" Theo các kinh khác, niệm giới là nhớ lại giới hạnh mình giữ không sứt mẻ, không ô nhiễm, nhờ đó tâm vui và không hối hận." }
+  - { q: "\"Thành tựu thần thông\" có phải là làm phép lạ?", a: "Không. Thần thông (神通) trong khuôn kinh này là lối nói cổ chỉ năng lực của tâm định sâu; bản Pāli tương ứng dùng chữ abhiññā (thắng trí, hiểu biết thù thắng). Kinh không dạy cầu phép lạ: mục đích được nêu cùng câu là trừ loạn tưởng, chứng quả Sa-môn, đến Niết-bàn." }
+  - { q: "EA2.4 tương đương kinh Pāḷi nào?", a: "AN1.297-305 (Ekadhammapāḷi): cùng khuôn \"một pháp được tu tập đưa đến Niết-bàn\"; trong nhóm có niệm giới (sīlānussati), tương ứng kinh này." }
+source: "CBETA T125 (Tăng Nhất A-hàm), quyển 1, kinh số 2.4 + bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính trên SuttaCentral; đối chiếu AN1.297-305 (SuttaCentral)"
+draft: false
+index: false
+---
+
+> **Tóm tắt nhanh:** <span class="han">念戒</span> <span class="hanviet-inline">(niệm giới)</span> (*Kinh Niệm Giới*). Phật bảo các Tỳ-kheo hãy tu hành và quảng bá một pháp; nhờ đó thành tựu thần thông, loại bỏ loạn tưởng, đạt quả Sa-môn, tự thân đến Niết-bàn. Một pháp ấy là niệm Giới. Các Tỳ-kheo nghe xong hoan hỷ phụng hành.
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** Pāḷi AN1.297-305 (Ekadhammapāḷi, Paṭhamavagga: Sīlānussati) (SuttaCentral ghi là kinh gần giống, không trùng hoàn toàn) (site chưa có bài; xem [suttacentral.net/ea2.4](https://suttacentral.net/ea2.4)). Lưu ý: Thần thông (神通) trong khuôn kinh này là lối nói cổ chỉ năng lực của tâm định sâu; bản Pāli tương ứng dùng chữ abhiññā (thắng trí, hiểu biết thù thắng). Kinh không dạy cầu phép lạ: mục đích được nêu cùng câu là trừ loạn tưởng, chứng quả Sa-môn, đến Niết-bàn.
+
+## Tăng Nhất A-hàm trên site
+
+**EA2.4 - Kinh Niệm Giới** · các kinh Tăng Nhất A-hàm khác: xem [mục lục Tăng Nhất A-hàm](/tang-nhat-a-ham/).
+
+## Bối cảnh
+
+Kinh thuộc phẩm 2 (Thập niệm), quyển 1 của [Tăng Nhất A-hàm](/blog/category/kinh-dien/), Taishō T2 số 125. Phẩm này gồm mười kinh rất ngắn, mỗi kinh nêu một đề mục niệm trong mười niệm, cùng một khuôn: "hãy tu hành một pháp, hãy quảng bá một pháp". Kinh số 4 nêu niệm giới, gắn với hạnh [trì giới](/tra-cuu/tri-gioi/), niệm thứ tư trong [sáu niệm](/tra-cuu/luc-niem/).
+
+Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính, đăng trên SuttaCentral. Bài trích từng đoạn theo thứ tự kinh.
+
+<div class="kinh"><div class="kinh-head">Tu hành một pháp: niệm Giới - EA 2.4</div><div class="kinh-body">
+<p class="han">聞如是：一時，佛在舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「當修行一法，當廣布一法；便成神通，除眾亂想，逮沙門果，自致涅槃。云何為一法？所謂念戒。當善修行，當廣演布，便成神通，除去眾想，逮沙門果，自致涅槃。是故，諸比丘！當修行一法，當廣布一法。如是，諸比丘！當作是學。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Văn như thị: nhất thời, Phật tại Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Đương tu hành nhất pháp, đương quảng bố nhất pháp; tiện thành thần thông, trừ chúng loạn tưởng, đãi sa-môn quả, tự trí Niết-bàn. Vân hà vi nhất pháp? Sở vị niệm giới. Đương thiện tu hành, đương quảng diễn bố, tiện thành thần thông, trừ khứ chúng tưởng, đãi sa-môn quả, tự trí Niết-bàn. Thị cố, chư Tỳ-kheo! Đương tu hành nhất pháp, đương quảng bố nhất pháp. Như thị, chư Tỳ-kheo! Đương tác thị học.”</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời đức Phật trú tại vườn Cấp Cô Độc, rừng cây Kỳ-đà, nước Xá Vệ. Bấy giờ Thế Tôn bảo các Tỳ-kheo:</p>
+<p class="viet">“Hãy tu hành một pháp. Hãy quảng bá một pháp. Các ngươi sẽ thành tựu thần thông, loại bỏ các loạn tưởng, đạt được quả Sa-môn, tự thân đạt đến Niết-bàn. Một pháp ấy là gì? Đó là niệm Giới. Hãy khéo tu hành. Hãy quảng bá. Các ngươi sẽ thành tựu thần thông, loại bỏ các loạn tưởng, đạt được quả Sa-môn, tự thân đạt đến Niết-bàn. Cho nên, các Tỳ-kheo, hãy tu hành một pháp, hãy quảng bá một pháp. Vì vậy, này các Tỳ-kheo, hãy học điều này.”</p>
+<span class="kinh-cite">EA 2.4 - T125 0553a05–a10 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/ea2.4/vi/tue_sy-thang" target="_blank" rel="noopener">ea2.4/vi/tue_sy-thang</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0125_001" target="_blank" rel="noopener">CBETA T0125_001</a></span>
+</div></div>
+
+## Kết kinh
+
+<div class="kinh"><div class="kinh-head">Hoan hỷ phụng hành - EA 2.4</div><div class="kinh-body">
+<p class="han">是時，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Thị thời, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Bấy giờ, các Tỳ-kheo sau khi nghe những gì Phật dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">EA 2.4 - T125 0553a10–a11 · Việt: HT. Thích Đức Thắng – HT. Thích Tuệ Sỹ hiệu đính (<a href="https://suttacentral.net/ea2.4/vi/tue_sy-thang" target="_blank" rel="noopener">ea2.4/vi/tue_sy-thang</a>) · Hán: <a href="https://cbetaonline.dila.edu.tw/zh/T0125_001" target="_blank" rel="noopener">CBETA T0125_001</a></span>
+</div></div>
+
+## Giải thích
+
+**1. Giới làm tâm không hối hận.** Người sống ngay thẳng nhớ lại việc mình làm thì thấy nhẹ nhõm. Sự nhẹ nhõm ấy là nền cho định.
+
+**2. Không phải tự mãn.** Niệm giới là nhìn lại để giữ gìn, không phải để so mình với người khác.
+
+**3. Ứng dụng.** Cuối ngày, nhìn lại: hôm nay mình có nói dối, làm tổn thương ai không? Nếu không, hãy để niềm vui nhỏ đó lắng lại; nếu có, sửa vào ngày mai.
+
+## Đối chiếu các tạng
+
+- **Pāḷi, tương đương theo SuttaCentral:** AN1.297-305 (Ekadhammapāḷi, Paṭhamavagga: Sīlānussati) (SuttaCentral ghi là kinh gần giống, không trùng hoàn toàn).
+
+| Điểm | EA2.4 (Hán) | AN1.297-305 (Pāḷi) |
+|---|---|---|
+| Đề mục | Niệm Giới | Sīlānussati |
+| Khuôn kinh | Tu hành một pháp, quảng bá một pháp | Một pháp tu tập, làm cho sung mãn |
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Lục niệm](/tra-cuu/luc-niem/) · [Trì giới](/tra-cuu/tri-gioi/) · [Chánh niệm](/tra-cuu/chanh-niem/) · [Niết-bàn](/tra-cuu/niet-ban/)
+- **Dịch giả:** HT. Thích Đức Thắng (dịch) · [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) (hiệu đính)
+- **Mục lục:** [Tăng Nhất A-hàm](/tang-nhat-a-ham/)
+<!-- coverage: ¶1-2=Tu hành một pháp: niệm Giới, ¶3=Hoan hỷ phụng hành -->
+
+## Nguồn tham khảo
+
+- Hán: Tăng Nhất A-hàm, T125, quyển 1, kinh số 2.4: [CBETA T0125_001](https://cbetaonline.dila.edu.tw/zh/T0125_001)
+- Việt: HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính, [suttacentral.net/ea2.4/vi/tue_sy-thang](https://suttacentral.net/ea2.4/vi/tue_sy-thang)
+- Danh mục kinh tương đương: [suttacentral.net/ea2.4](https://suttacentral.net/ea2.4)
+- Pāḷi tương đương: [suttacentral.net/an1.297-305](https://suttacentral.net/an1.297-305)
+- Âm Hán-Việt trong bài do máy chuyển tự (src/gen.py), chưa ghi các âm khác của chữ nhiều âm — cần soát trước khi đăng.

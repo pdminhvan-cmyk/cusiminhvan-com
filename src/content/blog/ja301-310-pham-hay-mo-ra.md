@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja301 đến ja310). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-04.htm; Pāḷi Mahāsaṅgīti ja301 đến ja310 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Hãy Mở Ra, Ja 301-310* (<span class="pali">Vivaravagga</span>). Phẩm thứ nhất của Nhóm Bốn Kệ Ngôn. Phẩm mở bằng lời gọi mở cổng thành và câu hỏi vì sao Sakka nói sai, qua bố thí đúng người, vua Ekarāja trong ngục, con rắn Daddara chịu lời lăng mạ, không có chỗ kín cho việc ác, cây palāsa, con chim gõ kiến và con sư tử vô ơn, rồi kết bằng ba chuyện chê danh lợi sai pháp.

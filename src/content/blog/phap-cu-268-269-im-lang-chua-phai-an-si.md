@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 268-269 (Titthiyavatthu); Chú giải Pháp C
 heroImage: "/images/posts/phap-cu-268-269-im-lang-chua-phai-an-si-hero-v1.webp"
 heroAlt: "Pháp Cú 268-269 - các tỳ-kheo ngồi thọ thực trong nhà thí chủ, một vị nói lời chúc lành, ngoài sân vài du sĩ ngoại đạo đứng im lặng nhìn vào"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ngoại đạo cho rằng mình là thánh vì giữ im lặng, chê các tỳ-kheo nói lời chúc lành nơi bữa thọ thực. [Đức Phật](/tra-cuu/duc-phat/) dạy: **im lặng mà ngu si chưa phải ẩn sĩ; người như cầm cán cân chọn điều lành, từ bỏ ác pháp, thấu hiểu cả hai đời mới thật là ẩn sĩ.**

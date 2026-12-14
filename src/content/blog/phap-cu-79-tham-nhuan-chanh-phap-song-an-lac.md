@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 79 (Mahākappinattheravatthu); Chú giải 
 heroImage: "/images/posts/phap-cu-79-tham-nhuan-chanh-phap-song-an-lac-hero-v1.webp"
 heroAlt: "Pháp Cú 79 — một vị vua cởi bỏ vương phục, ngồi an nhiên dưới gốc cây, biểu tượng cho niềm vui của tâm thấm nhuần Chánh pháp"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vua Mahākappina xứ Kukkuṭavatī nghe tin Phật, Pháp, Tăng đã ra đời liền bỏ cả ngai vàng, vượt ba con sông, tìm đến [Đức Phật](/tra-cuu/duc-phat/) và xuất gia đắc [A-la-hán](/tra-cuu/a-la-han/). Về sau ở [Kỳ Viên](/tra-cuu/ky-vien/), Ngài cứ thốt lên “Ôi, hạnh phúc thay!”; các tỳ-kheo ngỡ Ngài tiếc nhớ uy quyền vương giả, nhưng Phật dạy: đó là niềm vui của người đang **uống pháp vị, sống với tâm thanh tịnh, hướng về Niết-bàn** — rồi Ngài nói kệ Pháp Cú 79.

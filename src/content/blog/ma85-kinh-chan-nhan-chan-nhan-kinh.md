@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma85-hero-v1.webp"
 heroAlt: "Hai vị Tỳ-kheo trong rừng Thắng Lâm: một người ngẩng mặt tự mãn vì hạnh tu, một người cúi đầu khiêm hạ — Kinh Chân Nhân, Trung A-hàm 85"
 source: "SuttaCentral — MA 85 真人經 (Taishō T26, tr. 561a–562a) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Xá-vệ](/tra-cuu/savatthi/), trong rừng Thắng Lâm, vườn [Cấp Cô Độc](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) giảng cho các Tỳ-kheo **pháp chân nhân** và **pháp không phải chân nhân**. Kẻ phi chân nhân lấy **tám điều ngoại duyên** — dòng dõi hào quý, đoan chánh khả ái, hùng biện luận giỏi, địa vị Trưởng lão, học rộng kinh sách, hạnh y phấn tảo, hạnh khất thực, hạnh ở rừng — rồi **các bậc thiền** (Sơ thiền cho đến Phi tưởng phi phi tưởng xứ) mà "quý mình khinh người". Bậc [chân nhân](/tra-cuu/chan-nhan-sappurisa/) thì xét: không phải do những điều ấy mà đoạn trừ **dâm, nộ, si** (tham–sân–si); riêng với [thiền chứng](/tra-cuu/thien-jhana/), Thế Tôn dạy đó là "vô lượng chủng loại, nếu có kế chấp thì gọi là ái". Bản Hán kết bằng một **bài kệ** tóm mười đề mục — khác bản Pāḷi [MN113](/blog/mn113-kinh-chan-nhan-sappurisa/) vốn còn lên tới Diệt thọ tưởng định.

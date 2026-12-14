@@ -16,6 +16,7 @@ faq:
   - { q: "MA177 có kinh tương đương bên Pāḷi không?", a: "Theo /api/parallels của SuttaCentral, MA177 không có kinh tương đương nào được ghi, kể cả Trung Bộ (MN) hay Trường Bộ (DN)." }
 source: "CBETA T26 (Trung A-hàm), quyển 46, kinh số 177 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">說經</span> <span class="hanviet-inline">(thuyết (duyệt, thuế) kinh)</span> (*Kinh Thuyết*). Phật giảng kinh Tứ Chủng Thuyết. Tỳ-kheo đã chứng một tầng thiền có thể thoái xuống, đứng yên, tiến lên tầng cao hơn, hoặc yểm ly để đi tới lậu tận. Mỗi chiều có dấu hiệu riêng, và vị ấy phải biết đúng chiều mình đang đi.

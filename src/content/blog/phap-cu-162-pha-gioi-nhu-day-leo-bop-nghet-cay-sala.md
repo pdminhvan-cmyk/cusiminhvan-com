@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 162 (Devadattavatthu); Chú giải Pháp C�
 heroImage: "/images/posts/phap-cu-162-pha-gioi-nhu-day-leo-bop-nghet-cay-sala-hero-v1.webp"
 heroAlt: "Pháp Cú 162 — dây leo māluvā quấn siết bóp nghẹt một cây sa-la giữa rừng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** [Đề-bà-đạt-đa](/tra-cuu/devadatta/) xúi vua A-xà-thế giết cha, rồi nhiều phen mưu hại [Đức Phật](/tra-cuu/duc-phat/) và phá hòa hợp Tăng. Nghe chư Tỳ-kheo bàn về việc ấy ở Trúc Lâm ([Vương Xá](/tra-cuu/vuong-xa/)), Đức Phật nói kệ Pháp Cú 162: **kẻ phá giới cực độ tự tay làm hại chính mình — như dây leo quấn siết bóp chết cây sa-la — đúng y như điều kẻ thù mong muốn.**

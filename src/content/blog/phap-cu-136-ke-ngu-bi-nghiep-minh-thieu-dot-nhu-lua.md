@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 136 (Ajagarapetavatthu); Chú giải Pháp 
 heroImage: "/images/posts/phap-cu-136-ke-ngu-bi-nghiep-minh-thieu-dot-nhu-lua-hero-v1.webp"
 heroAlt: "Pháp Cú 136 — ngạ quỷ mình trăn khổng lồ bị lửa bốc cháy từ đầu đến đuôi trên đỉnh núi Linh Thứu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trên đường từ núi Linh Thứu xuống, Tôn giả [Mục-kiền-liên](/tra-cuu/moggallana/) bỗng mỉm cười — Ngài vừa thấy bằng thiên nhãn một con ngạ quỷ thân hình như trăn, dài hai mươi lăm do-tuần, lửa bốc cháy từ đầu tới đuôi rồi quặn vào giữa thân. Về đến [Trúc Lâm](/tra-cuu/vuong-xa/), [Đức Phật](/tra-cuu/duc-phat/) xác nhận và kể lại tiền kiếp của nó: một tên trộm ôm oán, bảy lần đốt ruộng đốt nhà rồi đốt cả hương thất của một vị bá hộ hộ pháp. Vì [nghiệp](/tra-cuu/nghiep/) ấy, hắn đọa [địa ngục](/tra-cuu/dia-nguc/) rồi làm thân ngạ quỷ bị lửa đốt. Nhân đó Ngài nói kệ Pháp Cú 136: **kẻ ngu làm ác mà không hay biết, để rồi chính nghiệp mình thiêu đốt mình như lửa.**

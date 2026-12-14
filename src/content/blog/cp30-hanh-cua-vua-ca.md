@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 30 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp30/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp30/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp30"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Vua cá* (<span class="pali">Maccha&shy;rāja&shy;cariya</span>). Bồ-tát là vua loài cá trong một hồ lớn. Mùa nắng hồ cạn, chim chóc kéo đến ăn cá. Muốn cứu thân quyến, Ngài nói lời chân thật rằng chưa từng cố ý hại một sinh mạng, xin Thần Mây đổ mưa; mưa lớn liền đổ xuống tràn ngập hồ.

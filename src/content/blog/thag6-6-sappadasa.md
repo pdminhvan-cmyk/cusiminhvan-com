@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 6.6 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag6.6/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag6.6/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Sappadāsa hai mươi lăm năm xuất gia chưa có được một khoảnh khắc an tịnh tâm. Tuyệt vọng, Ngài cầm dao cạo ngồi trên giường. Ngay khi đó tác ý đúng khởi lên, Ngài thấy điều bất lợi, nhàm chán và giải thoát.

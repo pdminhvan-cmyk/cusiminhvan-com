@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma181-hero-v1.webp"
 heroAlt: "Tôn giả A-nan chắp tay thưa hỏi Đức Phật trong rừng Thắng lâm, nước mắt vừa rơi — Kinh Đa Giới, MA181"
 source: "SuttaCentral — MA 181 (多界經, Trung A-hàm 181), Hán Taishō T26 tr. 723a–724c + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Xá-vệ](/tra-cuu/savatthi/), trong rừng Thắng lâm ([Kỳ-đà-lâm](/tra-cuu/ky-vien/)), [Tôn giả A-nan](/tra-cuu/ananda/) một mình tĩnh tọa, chợt khởi lên ý nghĩ: mọi sợ hãi, tai hoạn, ưu não đều sinh từ ngu si chứ không từ trí tuệ. [Đức Phật](/tra-cuu/duc-phat/) xác nhận — như lửa từ bụi lau, bụi cỏ cháy lan cả lầu gác điện đường — rồi dạy: Tỳ-kheo trí tuệ là người biết **bốn** điều — [giới](/tra-cuu/gioi-dhatu/), xứ, [nhân duyên](/tra-cuu/duyen-khoi/) và [thị xứ phi xứ](/tra-cuu/xu-phi-xu/). Về giới, Ngài kể liền một mạch **sáu mươi hai** giới (mười ba nhóm); về xứ, **mười hai** xứ; về nhân duyên, chuỗi mười hai chi hai chiều; về thị xứ phi xứ, một loạt điều **không thể** đối với bậc đã thấy đế lý mà phàm phu thì **có thể**. Cuối kinh Đức Phật đặt **tám** tên cho pháp môn, gọi gọn là Kinh Đa Giới; Tôn giả A-nan và chư Tỳ-kheo hoan hỷ phụng hành.

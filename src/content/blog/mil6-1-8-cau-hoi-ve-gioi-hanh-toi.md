@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.1.8, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.1.8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Giới Hạnh Tồi* (<span class="pali">Dussīla&shy;pañha</span>). Câu hỏi thứ tám Phẩm Đức Phật: Sa-môn phá giới và người tại gia phá giới có giống nhau không? Nagasena: Sa-môn phá giới vẫn có mười đức tính dư thừa, như còn tôn kính Tam Bảo, còn làm ác một cách giấu diếm; và sự cúng dường đến vị ấy vẫn được trong sạch bởi mười lý do, như nước đục vẫn rửa được bùn.

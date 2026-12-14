@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne12). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne12"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phân Tích Cách Truyền Đạt Bằng Sự Đảo Ngược* (<span class="pali">Parivattana&shy;hāra&shy;vibhaṅga</span>). Cách truyền đạt thứ chín (parivattanahāra) xoay câu kinh sang mặt trái: pháp thiện được nói thì pháp bất thiện đối nghịch bị dứt bỏ; lời chê một điều đúng ngầm tôn vinh điều sai; quan điểm "các dục nên hưởng" khiến sự tránh xa các dục thành phi pháp. Cẩm Nang làm mẫu với mười chi chánh, mười thiện nghiệp và bốn phép quán.

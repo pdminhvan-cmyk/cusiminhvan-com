@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 286 (Mahādhanavāṇijavatthu); Chú giải 
 heroImage: "/images/posts/phap-cu-286-nguoi-ngu-khong-thay-hiem-nguy-hero-v1.webp"
 heroAlt: "Pháp Cú 286 - đoàn xe chở vải đỏ dừng bên bờ sông nước lũ, phú thương đứng nhìn trời mưa"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Phú thương Mahādhana định ở lại cả năm để bán vải mà không biết mình chỉ còn bảy ngày. [Đức Phật](/tra-cuu/duc-phat/) dạy: **người ngu tính chuyện mùa mưa, mùa đông, mùa hạ mà không thấy hiểm nguy đang đến.**

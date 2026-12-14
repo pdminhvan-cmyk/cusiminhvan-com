@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja537). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-80e.htm; Pāḷi Mahāsaṅgīti ja537 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Đại Bổn Sanh Sutasoma, Ja 537* (<span class="pali">Mahāsutasomajātaka</span>). Chuyện cuối của Nhóm Tám Mươi Kệ Ngôn, 124 bài kệ. Một nhà vua nghiện thịt người, bất chấp lời can của tướng quân Kāḷa, bị đuổi khỏi đất nước và thành kẻ ăn thịt người. Kẻ ấy bắt vua Sutasoma; Sutasoma xin về để giữ lời hứa với một vị Bà-la-môn đã mang đến bốn câu kệ, rồi trở lại đúng hẹn. Bốn câu kệ về việc gặp gỡ người tốt cảm hóa kẻ ăn thịt người, kẻ ấy thả các vị vua bị bắt và nhận Sutasoma là thầy.

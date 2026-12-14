@@ -16,6 +16,7 @@ faq:
   - { q: "Bồ-tát địa có được lưu hành riêng không?", a: "Có. Bồ-tát địa (Bodhisattvabhūmi) được lưu hành như một bộ riêng; có bản dịch tiếng Anh của Artemus Engle." }
 source: "CBETA, T30, no. 1579, q.36, q.40 (Ngài Huyền Trang dịch); Việt: Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch (kinh.viengiac.info); học thuật: Wikipedia"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bồ-tát địa (quyển 35-50) là địa 15. Bài này đọc hai chỗ nền của địa này: phẩm *Chân thật nghĩa*, nói Bồ-tát phải thấy sự thật ở bốn mức, và phẩm *Giới*, nơi xuất hiện khung ba tụ tịnh giới mà giới Bồ-tát Hán truyền vẫn dùng.

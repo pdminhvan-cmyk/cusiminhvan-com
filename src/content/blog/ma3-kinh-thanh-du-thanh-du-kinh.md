@@ -16,6 +16,7 @@ faq:
   - { q: "MA3 tương đương kinh nào?", a: "Theo SuttaCentral, MA3 tương đương AN7.67 (Nagaropama Sutta) trong Tăng Chi Bộ và EA39.4. Không có kinh Trung Bộ tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 1, tr. 422c09-424a12 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.67 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">城喻經</span> <span class="hanviet-inline">(thành dụ kinh)</span> (*Kinh Thành Dụ*) là kinh thứ ba của Trung A-hàm, thuộc phẩm Bảy pháp. Tại [Xá-vệ](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) nói: một vương thành ở biên giới có đủ bảy điều kiện phòng thủ và bốn thứ lương thực dồi dào thì giặc ngoài không phá được, chỉ có thể tự hoại từ bên trong. Cũng vậy, Thánh đệ tử có **bảy thiện pháp** ([tín](/tra-cuu/tin-saddha/), tàm, quý, [tinh tấn](/tra-cuu/tinh-tan/), [đa văn](/tra-cuu/da-van/), [chánh niệm](/tra-cuu/chanh-niem/), [trí tuệ](/tra-cuu/tue-panna/)) và **bốn tăng thượng tâm** ([bốn thiền](/tra-cuu/tu-thien/)) thì [Ma vương](/tra-cuu/ma-vuong/) không làm gì được. Kinh tương đương AN7.67 trong Tăng Chi Bộ; **không có kinh Trung Bộ tương đương**.

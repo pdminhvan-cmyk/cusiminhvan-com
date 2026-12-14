@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.1.2, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.1.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Bản Thể Toàn Tri của Đức Thế Tôn* (<span class="pali">Sabbaññu&shy;bhāva&shy;pañha</span>). Vua hỏi: nếu Phật toàn tri mà phải hướng tâm mới biết thì sao gọi là toàn tri? Nāgasena trình bày bảy loại tâm từ phàm phu đến Phật, chỉ ra tâm Phật nhẹ nhàng đến mức trí biết theo ý muốn ngay khi hướng tâm.

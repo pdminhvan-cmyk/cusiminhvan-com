@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 179-180 (Māradhītaravatthu); Chú giải 
 heroImage: "/images/posts/phap-cu-179-180-bac-giac-ngo-vo-dau-vet-ma-khong-the-dan-hero-v1.webp"
 heroAlt: "Pháp Cú 179-180 — ba người con gái Ma vương cám dỗ Đức Phật ngồi an nhiên dưới cội Bồ-đề"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Sau khi thành đạo dưới cội Bồ-đề, [Đức Phật](/tra-cuu/duc-phat/) bị ba người con gái của Ma vương — Taṇhā (Tham ái), Aratī (Bất mãn) và Rāga (Dục vọng) — thay nhau biến hiện đủ hình dáng để quyến rũ. Ngài không một lần động tâm. Trước một bậc đã chiến thắng trọn vẹn, không còn dấu vết tham ái nào để bám vào, Ma vương đành bất lực. Pháp Cú 179-180 chính là lời Đức Phật nói ra khoảnh khắc ấy: **một chiến thắng không ai ở đời theo kịp, một hành xứ vô biên không để lại dấu — thì lấy dấu nào mà dẫn Ngài đi?**

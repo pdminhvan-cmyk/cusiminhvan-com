@@ -15,6 +15,7 @@ faq:
   - { q: "Nói không có thần có phải là tà kiến không?", a: "Phái ngoài cho rằng có mà nói không là tà. Luận đáp: nếu có mà nói không thì là tà, nhưng nếu thật không mà nói không thì có lỗi gì; quán xét kỹ thì thật không có thần." }
 source: "CBETA, T30, no. 1569 (Đề-bà tạo, Bà-tẩu khai sĩ thích, Ngài Cưu-ma-la-thập dịch) – bản dịch của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">諦觀察之，實無有神</span> <span class="hanviet-inline">(đế quán sát chi, thật vô hữu thần)</span> Phẩm thứ hai bác chủ trương có một cái ngã thường còn (thần) của Số luận và Thắng luận, bằng câu hỏi then chốt: thần và giác là một hay khác.

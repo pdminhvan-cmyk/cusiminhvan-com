@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 3.4 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 3.4 tương đương với Thi-ap 16 (Therī Apadāna). Bài này chưa có trên site." }
 source: "SuttaCentral - Therigatha 3.4 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Thánh ni Dantikā thấy một con voi bên bờ sông: "Sau khi nhìn thấy con vật chưa được huấn luyện đã được huấn luyện", vị ấy kể: "do đó, tôi đã tập trung tâm".

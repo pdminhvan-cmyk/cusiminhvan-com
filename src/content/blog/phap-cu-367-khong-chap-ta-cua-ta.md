@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 367 (Pañcaggadāyakabrāhmaṇavatthu); Chú
 heroImage: "/images/posts/phap-cu-367-khong-chap-ta-cua-ta-hero-v1.webp"
 heroAlt: "Pháp Cú 367 - người Bà-la-môn bưng đĩa cơm ra cửa dâng Đức Phật đang đứng khất thực"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Người Bà-la-môn quen cúng năm phần đầu tiên của vụ lúa hỏi điều gì làm nên một tỳ-kheo. [Đức Phật](/tra-cuu/duc-phat/) dạy: **hoàn toàn không chấp danh sắc là ta, của ta, không sầu vì cái không có, mới thật xứng danh tỳ-kheo.**

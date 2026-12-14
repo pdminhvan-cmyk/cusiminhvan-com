@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 5.2 có kinh tương đương không?", a: "Theo /api/parallels: không có bản tương đương được ghi nhận cho Snp 5.2." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp5.2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Ajita* (<span class="pali">Ajitasutta</span>). Tám bài kệ hỏi đáp giữa Tôn giả Ajita và Đức Thế Tôn. "Thế gian bị phủ kín bởi vô minh". "Những dòng chảy nào hiện diện ở thế gian, niệm là sự ngăn cản chúng."

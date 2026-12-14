@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 2 (Maṭṭhakuṇḍalīvatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-2-tam-dan-dau-cac-phap-nghiep-thien-hero-v2.webp"
 heroAlt: "Pháp Cú 2 — chàng trai hấp hối bên thềm nhà ngước nhìn hào quang Đức Phật, khởi một niệm tịnh tín trước lúc lìa đời"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Maṭṭhakuṇḍalī, con một nhà Bà-la-môn keo kiệt, bệnh nặng mà cha tiếc tiền không chịu thuốc thang, bị đem đặt nằm chờ chết ngoài thềm. Phút cuối, cậu ngước thấy [Đức Phật](/tra-cuu/duc-phat/) đi khất thực ngang qua và khởi một niệm tịnh tín — chỉ một niệm, vì tay đã không nhấc nổi, miệng cũng không nói được. Cậu tắt thở trong lòng tin ấy và sinh lên cõi trời. Từ câu chuyện này, [Đức Phật](/tra-cuu/duc-phat/) nói kệ Pháp Cú 2: **ý dẫn đầu các pháp — hễ tâm đã thanh tịnh thì an lạc bước theo sau như bóng không rời hình.** Đây là vế sáng, đối lại với vế tối của Pháp Cú 1.

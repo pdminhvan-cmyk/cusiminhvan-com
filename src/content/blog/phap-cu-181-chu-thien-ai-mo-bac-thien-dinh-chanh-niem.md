@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 181 (Devorohaṇavatthu); Chú giải Pháp
 heroImage: "/images/posts/phap-cu-181-chu-thien-ai-mo-bac-thien-dinh-chanh-niem-hero-v1.webp"
 heroAlt: "Pháp Cú 181 — Đức Phật theo cầu thang báu từ cõi trời Đao Lợi hạ xuống cổng thành Saṅkassa giữa chư thiên và loài người"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Sau khi hiện Song thông nhiếp phục ngoại đạo ở [Xá-vệ](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) lên cung trời Đao Lợi an cư ba tháng, thuyết Tạng Thắng Pháp (Vi Diệu Pháp) để tế độ mẫu thân. Mãn hạ, Ngài theo cầu thang báu hạ xuống cổng thành Saṅkassa giữa hai hàng chư thiên và loài người đông đảo. Trước cảnh ấy, nhiều người khởi tâm mong cầu quả Phật. [Đức Phật](/tra-cuu/duc-phat/) dạy kệ Pháp Cú 181: **bậc trí chuyên thiền định, vui trong an tịnh xuất ly — đến chư thiên cũng ái mộ bậc Chánh Giác, chánh niệm ấy.**

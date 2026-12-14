@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.1.4, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.1.4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Hiện Tượng Động Đất* (<span class="pali">Pathavi&shy;calana&shy;pañha</span>). Câu hỏi đối chọi về tám nhân động đất: lời Phật nói đủ tám nhân, nhưng truyền thống kể đất rung bảy lần lúc vua Vessantara đại thí. Nāgasena giải: đó là việc bất thường, ngoài tám nhân, do sức nặng của đức hạnh bố thí.

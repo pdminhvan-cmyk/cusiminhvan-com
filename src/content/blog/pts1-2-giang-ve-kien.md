@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 1.2 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps1.2/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps1.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps1.2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Kiến* (<span class="pali">Diṭṭhi&shy;kathā</span>). Chuyên luận mở bằng sáu câu hỏi: kiến là gì, có bao nhiêu cơ sở, cơ sở xâm nhập, loại kiến, sự cố chấp, và điều gì tiêu diệt cơ sở của kiến. Rồi luận giải mười sáu loại kiến, mỗi loại với số biểu hiện riêng, và kết bằng lời Phật về các vị Nhập Lưu.

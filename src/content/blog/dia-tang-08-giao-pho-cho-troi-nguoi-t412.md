@@ -10,6 +10,7 @@ heroImage: "/images/posts/dai-thua-dia-tang-08-hero-v1.webp"
 heroAlt: "Kinh Địa Tạng phần 8/8 - chữ Hán 囑累人天品, nhan Đại Thừa"
 source: "CBETA, T13, no. 412 (Thực-xoa-nan-đà dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">囑累人天品</span> <span class="hanviet-inline">(Chúc lụy nhân thiên phẩm)</span> Phẩm cuối: Đức Phật xoa đầu Địa Tạng và giao phó những chúng sinh "tâm chí không định", dặn đừng để ai có chút thiện căn rơi vào đường ác. Địa Tạng nhận lời; Hư Không Tạng hỏi về lợi ích, và kinh khép lại trong niềm hoan hỷ.

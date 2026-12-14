@@ -15,6 +15,7 @@ faq:
   - { q: "Kho phước đức đem lại những gì?", a: "Theo bản Việt HT. Thích Minh Châu: vẻ đẹp, địa vị, ngôi Chuyển luân vương, hoan lạc cõi trời, cho đến minh trí giải thoát, tứ vô ngại giải, tám giải thoát, trí Thanh văn, Độc giác và Chánh Đẳng giác, tất cả nhờ phước nghiệp công đức." }
 source: "SuttaCentral - Khuddakapāṭha 8 (Pāḷi Mahāsaṅgīti) + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Bảo Tàng* (<span class="pali">Nidhikaṇḍasutta</span>) là bài thứ tám của Tiểu Tụng. Người đời chôn của dưới giếng sâu phòng lúc khó, nhưng của ấy có thể mất bằng nhiều cách. Kho báu thật là [bố thí](/tra-cuu/bo-thi/), trì giới, thiền định: "Không ai khác chia phần, Không cướp nào lấy được."

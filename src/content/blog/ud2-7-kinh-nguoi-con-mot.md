@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 2.7 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga phẩm 5 (Priyavarga, bản Phạn) và các bản Hán tương ứng. Trên site chưa có các bản này." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Người Con Một* (<span class="pali">Ekaputtakasutta</span>). Người cư sĩ thưa: "người con trai độc nhất của con khả ái, khả ý đã mệnh chung". Đức Phật nói lời cảm hứng: "Bị khả ái, dễ thương, Trói buộc và chi phối".

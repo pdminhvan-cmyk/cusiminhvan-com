@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 3.2 có kinh tương đương không?", a: "Theo SuttaCentral: Tăng Nhất A-hàm EA 18.7 (Hán), Mi Tiên Vấn Đáp và Udānavarga 32. Trên site chưa có các bản này." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Nanda* (<span class="pali">Nandasutta</span>). Tôn giả Nanda nói: "tôi sống Phạm hạnh không có hoan hỷ". Đức Phật dùng năm trăm thiên nữ để giữ Tôn giả lại; cuối cùng Tôn giả "đã trở thành một vị A-la-hán". Lời cảm hứng: "Ai vượt khỏi bùn này, Ðè bẹp gai của dục".

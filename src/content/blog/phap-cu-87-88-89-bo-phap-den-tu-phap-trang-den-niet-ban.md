@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 87-88-89 (Pañcasataāgantukabhikkhuvatthu)
 heroImage: "/images/posts/phap-cu-87-88-89-bo-phap-den-tu-phap-trang-den-niet-ban-hero-v1.webp"
 heroAlt: "Pháp Cú 87-88-89 — đoàn tỳ-kheo khất thực rời xóm làng, bước vào rừng vắng tìm vui viễn ly"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Sau một mùa an cư trong xứ Kosala, năm trăm vị tỳ-kheo trở về [Kỳ Viên](/tra-cuu/ky-vien/) trình lại việc hành đạo. [Đức Phật](/tra-cuu/duc-phat/) nói liền ba bài kệ Pháp Cú 87-88-89 như một tấm bản đồ gọn cho cả đường tu: **bỏ pháp đen, tu pháp trắng, rời nhà sống không nhà, tìm vui nơi viễn ly; bỏ dục, không sở hữu, tự gột sạch cấu uế trong tâm; ai khéo tu bảy giác chi, hoan hỷ buông chấp thủ, người ấy lậu tận, sáng ngời, [Niết-bàn](/tra-cuu/niet-ban/) ngay trong đời này.**

@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja474 đến ja478). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-13.htm; Pāḷi Mahāsaṅgīti ja474 đến ja478 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Mười Ba Kệ Ngôn, Ja 474-478* (<span class="pali">Terasakanipāta</span>). Phần đầu Nhóm Mười Ba Kệ Ngôn, 66 bài kệ. Người học trò mất chú thuật vì chối thầy; con gấu và cây phandana giết hại lẫn nhau; thiên nga từ chối ở lại cung vua; người cha dặn con về chất độc, vực thẳm, bãi lầy, rắn độc của đời Phạm hạnh; và một vị Bà-la-môn chỉ thổ lộ nỗi khổ với người giúp được.

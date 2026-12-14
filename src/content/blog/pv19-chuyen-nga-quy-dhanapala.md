@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 19 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv19/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv19/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv19"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Dhanapāla* (<span class="pali">Dhanapālaseṭṭhipetavatthu</span>). Dhanapāla có "tám mươi xe tải vàng thô" nhưng "Tôi đóng cửa lớn rồi mới ăn", lại cản người khác bố thí. Sau khi chết: "Năm mươi lăm năm kể từ khi tôi đã qua đời, tôi không biết đến việc đã được ăn hay là đã được uống nước", và bốn tháng nữa sẽ rơi địa ngục.

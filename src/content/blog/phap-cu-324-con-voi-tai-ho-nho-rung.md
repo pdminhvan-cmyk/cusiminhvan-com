@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 324 (Parijiṇṇabrāhmaṇaputtavatthu); Ch
 heroImage: "/images/posts/phap-cu-324-con-voi-tai-ho-nho-rung-hero-v1.webp"
 heroAlt: "Pháp Cú 324 - con voi lớn bị xích trong chuồng vua, quay đầu nhìn về phía rừng xa"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một bà-la-môn già chia hết gia tài rồi bị các con đuổi đi. Nhờ lời dạy của [Đức Phật](/tra-cuu/duc-phat/), các con hối lỗi; Ngài nói kệ về **con voi Tài Hộ bị trói, không ăn uống, chỉ nhớ rừng voi** để nhắc bổn phận làm con.

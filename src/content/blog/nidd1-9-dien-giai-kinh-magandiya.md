@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd9). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Kinh Māgandiya* (<span class="pali">Māgaṇḍiya&shy;sutta&shy;niddesa</span>). Bài diễn giải thứ chín đi qua các câu kệ của Kinh Māgandiya (Snp 4.9). Bà-la-môn Māgandiya muốn gả con gái cho đức Phật; Ngài từ chối và giảng về sự an tịnh nội tâm, về ba kiểu so sánh mình với người, về đời sống không nhà, không thân thiết, như hoa sen không vấy bùn.

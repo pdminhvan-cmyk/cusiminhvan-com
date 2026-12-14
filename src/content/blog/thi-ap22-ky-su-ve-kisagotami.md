@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (thi-ap22/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral thi-ap22/vi/indacanda; Pāḷi Mahāsaṅgīti thi-ap22"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Ký Sự về Kisāgotamī* (<span class="pali">Kisāgotamītherīapadāna</span>). Ký sự của Trưởng lão ni Kisāgotamī (Thi-ap 22, BJT 693-732), vị ni đứng đầu về mặc y thô. Thời đức Phật Padumuttara, bà thấy một vị ni được khen về y thô và ước nguyện như thế; thời đức Phật Kassapa, bà là một trong bảy công chúa của vua Kikī. Đời cuối, bà ôm xác con đi xin thuốc, được bảo tìm hạt cải ở nhà chưa có người chết, và từ đó thấy vô thường là luật của mọi nhà.

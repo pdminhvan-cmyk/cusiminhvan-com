@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 334-337 (Kapilamacchavatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-334-337-con-ca-vang-kapila-hero-v1.webp"
 heroAlt: "Pháp Cú 334-337 - con cá vàng óng nằm trong thuyền trước Đức Phật, nhà vua và dân chài đứng quanh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tỳ-kheo Kapila thời [Phật Ca-diếp](/tra-cuu/kassapa-phat/) học rộng mà kiêu mạn, nhục mạ đồng tu, nay làm cá vàng miệng hôi. [Đức Phật](/tra-cuu/duc-phat/) dạy: **ái của người phóng dật tăng như dây leo; hãy nhổ tận gốc ái, đừng để Ma bẻ gãy mình như dòng nước bẻ lau.**

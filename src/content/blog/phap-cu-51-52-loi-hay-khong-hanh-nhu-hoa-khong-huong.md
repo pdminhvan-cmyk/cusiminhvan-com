@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 51–52 (Chattapāṇiupāsakavatthu); Chú
 heroImage: "/images/posts/phap-cu-51-52-loi-hay-khong-hanh-nhu-hoa-khong-huong-hero-v1.webp"
 heroAlt: "Pháp Cú 51–52 — đóa hoa đẹp bên trang kinh, ẩn dụ lời hay cần có hương của việc làm"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Cư sĩ [Chattapāṇi](/tra-cuu/savatthi/) ở Xá-vệ thông thuộc Tam tạng, đã chứng quả Bất lai, nhưng khiêm cung đến mức không đứng dậy chào vua khi đang ngồi nghe pháp trước [Đức Phật](/tra-cuu/duc-phat/). Nhân chuyện hai bà vương phi được Trưởng lão [Ānanda](/tra-cuu/ananda/) dạy pháp — một người chuyên tâm, một người lơ là — Đức Phật nói hai câu kệ Pháp Cú 51–52: **lời khéo nói mà không thực hành thì như hoa đẹp không hương, chẳng kết quả; có thực hành mới như hoa vừa đẹp vừa thơm, trổ trái vẹn toàn.**

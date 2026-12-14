@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 108 (Sāriputtatherassa sahāyakabrāhmaṇ
 heroImage: "/images/posts/phap-cu-108-kinh-le-bac-chanh-truc-hon-mot-nam-te-le-hero-v1.webp"
 heroAlt: "Pháp Cú 108 — một người chắp tay cúi đầu đảnh lễ bậc tu hành, bên cạnh đàn tế lễ nghi ngút khói"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một người bà-la-môn, bạn cũ của Tôn giả [Xá-lợi-phất](/tra-cuu/sariputta/), cả đời bỏ ra vô số của cải làm lễ tế hy sinh để cầu sinh về cõi [Phạm thiên](/tra-cuu/pham-thien/). Tôn giả dẫn bạn đến yết kiến [Đức Phật](/tra-cuu/duc-phat/) ở Trúc Lâm. Phật dạy: dâng tế vật suốt một năm cũng không bằng một phần tư công đức của một tâm trong sạch biết kính lễ bậc đã tu tập chân chính. Rồi Ngài nói kệ Pháp Cú 108: **suốt năm cúng tế cầu phước cũng không bằng một phần tư việc kính lễ bậc chánh trực.**

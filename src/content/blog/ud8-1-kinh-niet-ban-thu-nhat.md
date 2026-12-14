@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 8.1 có bài liên quan trên site không?", a: "SuttaCentral ghi các bản tương đương trong Udānavarga 26 và Hán tạng T210, T213. Trên site, Pháp Cú 203 nói Niết-bàn là lạc tối thượng, có thể đọc cùng." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud8.1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Niết-bàn Thứ Nhất* (<span class="pali">Paṭhamanibbānapaṭisaṁyuttasutta</span>). Lời cảm hứng mở đầu Phẩm Pāṭaligāma: "Này các Tỷ-kheo, có xứ này, tại đây không có đất, không có nước, không có lửa, không có gió".

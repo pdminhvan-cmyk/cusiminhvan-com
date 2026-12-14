@@ -16,6 +16,7 @@ faq:
   - { q: "MA112 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral, MA112 tương đương AN6.62 (Tăng Chi Bộ) và T58 (bản Hán dịch riêng). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 27, kinh số 112 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">阿奴波經</span> <span class="hanviet-inline">(a nô ba kinh)</span> (*Kinh A-nô-ba*). Sau khi tắm sông, Đức Phật nói với [Tôn giả A-nan](/tra-cuu/ananda/) vì sao Ngài quả quyết về [Đề-bà-đạt-đa](/tra-cuu/devadatta/): không thấy nơi ông chút pháp trắng nào, dù bằng sợi lông. Rồi Ngài giảng **Đại nhân căn trí** (<span class="han">大人根智</span> <span class="hanviet-inline">(đại nhân căn trí)</span>): sáu hạng người, tùy thiện căn hay bất thiện căn còn hay sẽ đứt.

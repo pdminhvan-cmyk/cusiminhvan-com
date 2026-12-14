@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja21 đến ja30). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01a.htm; Pāḷi Mahāsaṅgīti ja21 đến ja30 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Sơn Dương, Ja 21-30* (<span class="pali">Kuruṅgavagga</span>). Phẩm thứ ba của Nhóm Một Kệ Ngôn: mười chuyện, mỗi chuyện một bài kệ, hầu hết lấy loài vật làm hình ảnh: sơn dương, chó, ngựa thuần chủng, voi, bò và heo. Các bài kệ nói về sự can đảm của ngựa nòi, ảnh hưởng của lời nói nghe theo, sức mạnh của lời hòa nhã và cái giá của sự no đủ.

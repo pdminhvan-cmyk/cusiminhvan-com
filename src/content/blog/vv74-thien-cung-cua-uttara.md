@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 74 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 74." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv74/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv74"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Uttara* (<span class="pali">Pāyāsi<wbr>vimānavatthu</span>). Thiên tử đáp: "Tôi, khi là con người ở cõi nhân loại, đã là người thanh niên Bà-la-môn của đức vua Pāyāsi, sau khi tiếp nhận phần của cải tôi đã thực hiện việc phân phối."

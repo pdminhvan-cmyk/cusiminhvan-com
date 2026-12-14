@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 45 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv45/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv45/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv45"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Nhóm Ngạ Quỷ* (<span class="pali">Gaṇapetavatthu</span>). Một nhóm ngạ quỷ "có vóc dáng xấu xí, ốm o, nổi đầy gân" kể nghiệp cũ: "Trong khi các vật bố thí đang hiện hữu, chúng tôi đã không tạo lập hòn đảo (nương nhờ) cho bản thân." Quả là "Bị khát (nước), chúng tôi đi đến gần dòng sông thì dòng sông trở nên khô cạn."

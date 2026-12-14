@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 5.3 có kinh tương đương không?", a: "Theo /api/parallels: AN 6.61 có trích trọn đoạn kệ này; ngoài ra là các đoạn giải thích trong Cūḷaniddesa." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp5.3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Tissametteyya* (<span class="pali">Tissametteyyasutta</span>). Ba bài kệ: Tôn giả Tissametteyya hỏi về bậc đại nhân, Đức Thế Tôn đáp. "Ta nói vị ấy là ‘bậc đại nhân.’ Ở đây, vị ấy vượt qua thợ may (tham ái)."

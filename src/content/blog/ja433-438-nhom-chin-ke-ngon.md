@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja433 đến ja438). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-09.htm; Pāḷi Mahāsaṅgīti ja433 đến ja438 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Chín Kệ Ngôn (phần 2), Ja 433-438* (<span class="pali">Navakanipāta</span>). Nửa sau Nhóm Chín Kệ Ngôn, 54 bài kệ. Ẩn sĩ Lomasakassapa bỏ vương quốc và công chúa; con quạ hỏi chim hồng hạc ăn gì mà đẹp; người cha dặn con nên gần ai; gã khổng lồ giấu vợ trong hộp; chó rừng Pūtimaṃsa; và người thanh niên bị con cọp nghi ngờ.

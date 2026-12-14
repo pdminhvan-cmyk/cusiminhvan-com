@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil7.4.1, mil7.4.2, mil7.4.3, mil7.4.4, mil7.4.5, mil7.4.6, mil7.4.7, mil7.4.8, mil7.4.9, mil7.4.10, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil7.4.1, mil7.4.2, mil7.4.3, mil7.4.4, mil7.4.5, mil7.4.6, mil7.4.7, mil7.4.8, mil7.4.9, mil7.4.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Đất* (<span class="pali">Pathavī&shy;vagga</span>). Phẩm thứ ba lấy ví dụ từ thiên nhiên và các bậc vua chúa: đất, nước, lửa, gió, núi, hư không, mặt trăng, mặt trời, vị Sakka và vị Chuyển Luân. Phần lớn có năm tính chất, mặt trời có bảy. Đây là phẩm dài nhất trong ba phẩm đầu.

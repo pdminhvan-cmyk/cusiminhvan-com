@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 11 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv11/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv11/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv11"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Nārada* (<span class="pali">Nārada&shy;buddha&shy;vaṁsa</span>). Đức Phật Nārada là con trưởng của một vị Chuyển Luân Vương, thành đạo dưới cây Soṇa vĩ đại. Bồ Tát khi ấy là một đạo sĩ tóc bện có năm thắng trí, cúng dường cơm nước và gỗ đàn hương, được thọ ký.

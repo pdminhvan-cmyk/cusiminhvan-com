@@ -10,6 +10,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-01-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 1/28 — chữ Hán 序品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">序品</span> <span class="hanviet-inline">(Tự phẩm)</span> là phẩm mở đầu của [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/). Đức Phật vừa nói kinh Vô Lượng Nghĩa xong thì nhập định, rồi phóng ánh sáng từ giữa chân mày soi khắp phương Đông. Đại chúng ngạc nhiên; Bồ-tát Di Lặc hỏi, Bồ-tát Văn Thù trả lời bằng một ký ức rất xa: thuở xưa Phật Nhật Nguyệt Đăng Minh cũng hiện điềm ấy trước khi nói Pháp Hoa. Câu chuyện kết thúc bằng một chi tiết đời thường: người đệ tử ham danh lợi, lười tụng học tên Cầu Danh, chính là Di Lặc ngày nay.

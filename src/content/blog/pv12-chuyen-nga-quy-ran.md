@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 12 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv12/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv12/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv12"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Rắn* (<span class="pali">Uragapetavatthu</span>). Năm người trong nhà lần lượt nói vì sao không khóc người đã mất: "Giống như con rắn từ bỏ lớp vỏ già cỗi", "Không được gọi, từ nơi kia nó đã đi đến". Điệp khúc: "do đó tôi không khóc cho người ấy, người ấy đã đi đến cảnh giới dành cho người ấy."

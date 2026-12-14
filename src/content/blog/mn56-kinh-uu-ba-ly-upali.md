@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn56-hero-v1.webp"
 heroAlt: "Gia chủ Ưu-ba-ly chắp tay hướng về Thế Tôn, đọc kệ tán thán — Kinh Ưu-ba-ly, MN56"
 source: "SuttaCentral — MN 56 (Upālisutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Nālandā](/tra-cuu/nalanda/), [Thế Tôn](/tra-cuu/duc-phat/) và tu sĩ Jain [Dīgha Tapassī](/tra-cuu/digha-tapassi/) bàn về cái gì "tối trọng" khi làm ác: phái [Nigaṇṭha Nāṭaputta](/tra-cuu/nigantha-nataputta/) chủ trương **ba "phạt"** (thân, khẩu, ý) với **thân phạt** nặng nhất, còn Thế Tôn chủ trương **ba "[nghiệp](/tra-cuu/nghiep/)"** với **ý nghiệp** nặng nhất. Gia chủ [Ưu-ba-ly](/tra-cuu/upali-gia-chu/) hăm hở xin đi luận chiến để bẻ gãy lời Phật. Nhưng qua **bốn phép thử** — người chấp ý mà chết, sự cố ý, tâm sân thiêu cả thành, bốn khu rừng hoang — ông tự thấy mình mâu thuẫn. Ông hoan hỷ **ba lần quy y**, nghe pháp thứ lớp rồi đắc **[Pháp nhãn](/tra-cuu/du-luu/)** ngay tại chỗ. Về nhà ông đóng cửa với Nigaṇṭha; khi Nāṭaputta đích thân đến chất vấn, ông đáp lại bằng mười khổ kệ tán thán Phật — còn vị thầy cũ không chịu nổi, thổ ra huyết nóng.

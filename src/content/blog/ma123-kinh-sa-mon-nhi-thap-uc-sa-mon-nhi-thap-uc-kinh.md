@@ -16,6 +16,7 @@ faq:
   - { q: "MA123 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral: AN6.55 (Tăng Chi Bộ), EA23.3, SA254 và các đoạn tiếng Phạn SF274, SF278. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 29, kinh số 123 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">沙門二十億經</span> <span class="hanviet-inline">(sa-môn nhị thập ức kinh)</span> (*Kinh Sa-môn Nhị Thập Ức*). Tôn giả Sa-môn Nhị Thập Ức tinh tấn đến mức không ngủ mà chưa giải thoát, định bỏ đạo về nhà. Phật dạy ví dụ dây đàn (<span class="han">彈琴喻</span> <span class="hanviet-inline">(đàn cầm dụ)</span>): không căng, không chùng. Tôn giả chứng A-la-hán và trình Phật sáu chỗ an lạc.

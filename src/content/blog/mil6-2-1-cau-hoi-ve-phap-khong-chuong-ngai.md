@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.2.1, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.2.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Pháp Không Chướng Ngại* (<span class="pali">Nippapañca&shy;pañha</span>). Câu hỏi đầu Phẩm Không Chướng Ngại: Phật dạy tỳ khưu vui thích pháp không chướng ngại (bốn Thánh quả), sao các vị còn tụng đọc, học hỏi, bận rộn xây dựng, bố thí? Nagasena: người căn lành sẵn có chứng ngay, người còn nhiều bụi cần những phương tiện ấy như hàng rào giữ lúa, cái thang hái xoài; ngay cả Sāriputta cũng cần nghe pháp.

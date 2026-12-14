@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 9 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv9/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv9/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Cây Đèn* (<span class="pali">Dīpavimānavatthu</span>). Câu hỏi mở đầu: "Hỡi nàng tiên, nàng đứng, với màu da nổi bật, khiến cho khắp các phương sáng rực lên, ví như ngôi sao osadhī." Nàng đáp: "vào đêm tối đen mù mịt ấy, tôi đã bố thí cây đèn vào thời điểm cần đến đèn."

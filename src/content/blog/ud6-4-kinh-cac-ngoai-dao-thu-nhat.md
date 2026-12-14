@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 6.4 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 33 (bản tiếng Phạn và bản Kanjur)." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud6.4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Các Ngoại Đạo Thứ Nhất* (<span class="pali">Paṭhamanānātitthiyasutta</span>), chuyện người mù sờ voi. Đức Phật nói các du sĩ ngoại đạo "là những người mù, không có mắt", và kết bằng kệ: "Họ tranh luận tranh chấp, Họ nhìn chỉ một phía".

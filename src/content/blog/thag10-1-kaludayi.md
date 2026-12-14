@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 10.1 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag10.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag10.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Kāḷudāyī tả mùa cây rụng lá trổ hoa, trời dịu, hợp đi xa, và thỉnh đức Phật về thăm dòng Sākiya, Koḷiya. Ngài nói về niềm hy vọng, về sự lặp lại của gieo trồng và bố thí, nhắc vua Suddhodana, hoàng hậu Māyā, và tự xưng là con của đức Phật.

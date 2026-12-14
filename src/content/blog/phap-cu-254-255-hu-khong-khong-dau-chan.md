@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 254-255 (Subhaddaparibbājakavatthu); Chú gi
 heroImage: "/images/posts/phap-cu-254-255-hu-khong-khong-dau-chan-hero-v1.webp"
 heroAlt: "Pháp Cú 254-255 - Đức Phật nằm nghiêng giữa hai cây sa-la, du sĩ Subhadda ngồi nơi chân giường thưa hỏi"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Đêm cuối ở [Câu-thi-na](/tra-cuu/kusinara/), du sĩ Subhadda đến hỏi ba điều nghi. [Đức Phật](/tra-cuu/duc-phat/) đáp: **hư không không dấu chân, ngoài đây không sa-môn; chúng sinh thích hý luận, các hành không thường trú, còn chư Phật không dao động.**

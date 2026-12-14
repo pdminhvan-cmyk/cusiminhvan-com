@@ -16,6 +16,7 @@ faq:
   - { q: "MA158 có kinh tương đương bên Pāḷi không?", a: "Theo /api/parallels của SuttaCentral, MA158 tương đương AN5.192 (Tăng Chi Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 40, kinh số 158 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">頭那經</span> <span class="hanviet-inline">(đầu na (nả) kinh)</span> (*Kinh Đầu-na*). Bà-la-môn Đầu-na tự nhận mình đúng là Bà-la-môn vì dòng dõi bảy đời thanh tịnh và thông bốn bộ kinh. Phật kể năm hạng Bà-la-môn theo truyền thống xưa: ngang Phạm thiên, ngang chư Thiên, không vượt giới hạn, vượt giới hạn, và Chiên-đà-la. Đầu-na nhận mình không bằng cả hạng chót, rồi xin quy y.

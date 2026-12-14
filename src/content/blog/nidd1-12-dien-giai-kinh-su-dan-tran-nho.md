@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd12). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd12"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Kinh Sự Dàn Trận Nhỏ* (<span class="pali">Cūḷabyūha&shy;sutta&shy;niddesa</span>). Bài diễn giải thứ mười hai đi qua các câu kệ của Kinh Sự Dàn Trận Nhỏ (Snp 4.12). Kinh mô tả các phe quan điểm như những đội quân dàn trận: ai cũng tự xưng thiện xảo, gọi người khác ngu si. Đức Phật chỉ ra rằng Sự Thật chỉ có một, và lối ra là từ bỏ mọi sự phán đoán.

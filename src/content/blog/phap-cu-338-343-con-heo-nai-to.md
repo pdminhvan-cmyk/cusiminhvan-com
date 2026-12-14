@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 338-343 (Sūkarapotikāvatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-338-343-con-heo-nai-to-hero-v1.webp"
 heroAlt: "Pháp Cú 338-343 - Đức Phật đứng giữa đường làng mỉm cười nhìn một con heo nái tơ, Tôn giả A-nan theo sau"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Thấy một con heo nái tơ ở [Vương-xá](/tra-cuu/rajagaha/), [Đức Phật](/tra-cuu/duc-phat/) mỉm cười và kể những kiếp lên xuống của nó. Ngài dạy: **như cây đốn mà gốc còn vẫn mọc lại, ái tùy miên chưa nhổ thì khổ còn sanh hoài; người bị ái trói vùng vẫy như thỏ sa lưới.**

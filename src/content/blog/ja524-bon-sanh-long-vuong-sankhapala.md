@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja524). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-40b.htm; Pāḷi Mahāsaṅgīti ja524 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Long Vương Saṅkhapāla, Ja 524* (<span class="pali">Saṅkhapālajātaka</span>). Chuyện thứ tư của Nhóm Bốn Mươi Kệ Ngôn, 52 bài kệ. Một nhà vua hỏi vị xuất gia Aḷāra vì sao xuất gia. Aḷāra kể: ông đã chuộc một con rắn lớn khỏi tay mười sáu trai làng, được nó mời về cung điện dưới nước suốt một năm; Long vương Saṅkhapāla kể kiếp trước đã bố thí, và vì giữ ngày trai giới nên chịu để bị lôi đi mà không dùng uy lực.

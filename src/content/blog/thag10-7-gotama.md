@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 10.7 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag10.7/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag10.7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Gotama mở đầu bằng lời khuyên hãy biết mục đích của mình và xem xét lời Phật dạy, rồi kể từng điều thích hợp với Sa-môn: bạn lành, kính Tam Bảo, giới hạnh, rừng vắng, lãnh hội Sự Thật, tu vô thường và vô ngã, các pháp giác ngộ, dứt tham ái và lậu hoặc.

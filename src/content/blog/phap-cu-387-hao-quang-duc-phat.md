@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 387 (Ānandattheravatthu); Chú giải Pháp 
 heroImage: "/images/posts/phap-cu-387-hao-quang-duc-phat-hero-v1.webp"
 heroAlt: "Pháp Cú 387 - mặt trời lặn, trăng mọc, nhà vua và vị tỳ-kheo nhập định, Đức Phật tỏa hào quang giữa hội chúng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ngày lễ Tự tứ, Tôn giả [A-nan](/tra-cuu/ananda/) ngắm mặt trời lặn, trăng mọc, vua trang sức, vị trưởng lão nhập định, và thấy hào quang Đức Phật vượt tất cả. [Đức Phật](/tra-cuu/duc-phat/) dạy: **mặt trời sáng ban ngày, mặt trăng sáng ban đêm, khí giới sáng Sát-lỵ, thiền định sáng Phạm chí; còn hào quang đức Phật chói sáng cả ngày đêm.**

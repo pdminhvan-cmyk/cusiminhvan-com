@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 36 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv36/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv36/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv36"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ của Ambasakkhara* (<span class="pali">Ambasakkarapetavatthu</span>). Vua Ambasakkhara dòng Licchavi ở Vesālī thấy một Dạ-xoa nói với người bị cắm cọc nhọn: "Này cháu yêu, cháu hãy sống. Sống đương nhiên là tốt hơn". Dạ-xoa lõa lồ vì từng giấu y phục bạn bè khi đùa giỡn. Vua dâng tám xấp vải đôi đến vị tỳ khưu Kappinaka, Dạ-xoa liền có y phục; vua thả tội nhân rồi quy y, giữ năm điều học.

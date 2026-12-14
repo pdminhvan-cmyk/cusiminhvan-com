@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 368-376 (Sambahulabhikkhuvatthu); Chú giải
 heroImage: "/images/posts/phap-cu-368-376-ty-kheo-tru-tu-bi-hero-v1.webp"
 heroAlt: "Pháp Cú 368-376 - nhiều vị tỳ-kheo ngồi thiền dưới các cội cây trên sườn núi"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Mẹ Tôn giả Sona một mực nghe pháp dù cướp đang vét nhà; đảng cướp cảm phục, trả lại tài sản và xin xuất gia. [Đức Phật](/tra-cuu/duc-phat/) nói chín bài kệ: **sống với tâm từ, tát thuyền tham sân, có thiền có tuệ, quán sanh diệt năm uẩn, giữ căn, biết đủ, gần bạn lành thì dứt mọi khổ đau.**

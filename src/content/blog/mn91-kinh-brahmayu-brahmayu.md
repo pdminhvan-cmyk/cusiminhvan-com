@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn91-hero-v1.webp"
 heroAlt: "Vị Bà-la-môn già đảnh lễ dưới chân Đức Phật trong rừng xoài — Kinh Brahmāyu, MN91"
 source: "SuttaCentral — MN 91 (Brahmāyusutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bà-la-môn Brahmāyu ở Mithilā, đã một trăm hai mươi tuổi và tinh thông ba tập Veda, nghe tiếng Đức Phật nên sai học trò là thanh niên Uttara đi dò xem Ngài có đủ **ba mươi hai tướng của bậc Đại nhân** hay không. Uttara thấy đủ ba mươi tướng, chỉ nghi hai tướng kín; Thế Tôn dùng thần thông cho thấy, rồi Uttara theo sát Ngài suốt **bảy tháng** để quan sát uy nghi. Nghe học trò về thuật lại, Brahmāyu tự đến gặp Phật, hỏi bằng kệ về bậc Mâu-ni và Phật-đà, nghe thứ lớp thuyết pháp và đắc **pháp nhãn**. Sau bảy ngày cúng dường, ông mệnh chung; Đức Phật xác nhận ông đã đoạn năm hạ phần kiết sử, chứng quả [Bất lai](/tra-cuu/bat-lai/).

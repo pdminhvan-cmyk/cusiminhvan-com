@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 6.14 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag6.14/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag6.14/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Sabbakāmi quán thân hai chân là bất tịnh mà vẫn được nâng niu, thấy năm dục như bẫy, lưỡi câu, nhựa dính bắt người phàm. Ai tránh xa như rút chân khỏi đầu rắn thì vượt qua quyến luyến; Ngài đã thấy hiểm họa của dục và đoạn tận lậu hoặc.

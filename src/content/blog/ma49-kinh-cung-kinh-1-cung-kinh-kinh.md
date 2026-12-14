@@ -16,6 +16,7 @@ faq:
   - { q: "MA49 thuộc phẩm nào?", a: "MA49 là kinh thứ tám của phẩm Tập tương ưng (習相應品), quyển 10 Trung A-hàm." }
 source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 49 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN5.21, AN5.22 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">恭敬經</span> <span class="hanviet-inline">(cung kính kinh)</span> (*Kinh Cung Kính*) thứ nhất. [Đức Phật](/tra-cuu/duc-phat/) dạy: không cung kính các vị đồng phạm hạnh thì không thể đủ oai nghi, học pháp, rồi [giới, định, tuệ](/tra-cuu/tam-hoc/), [giải thoát](/tra-cuu/giai-thoat/), giải thoát tri kiến và [Niết-bàn](/tra-cuu/niet-ban/). **Không có kinh Trung Bộ tương đương.**

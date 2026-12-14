@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 4.1 có kinh tương đương không?", a: "Theo /api/parallels (số kệ SuttaCentral): bản Phạn Arthavargīya (Sag) và bản Hán T 198 Nghĩa Túc Kinh; một kệ gặp trong Ja 467; Đại Nghĩa Thích (Mnd 1) giải thích toàn bộ kinh. Kd 5 và Ud 5.6 có nhắc đến Phẩm Nhóm Tám." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp4.1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Giảng về Dục* (<span class="pali">Kāmasutta</span>). Sáu bài kệ. Người ham dục khi được thì vui, khi dục suy giảm thì "bị khổ sở như là bị đâm xuyên bởi mũi tên." Người có niệm "có thể vượt dòng nước lũ, tựa như sau khi tát cạn chiếc thuyền, là người đi đến bờ kia."

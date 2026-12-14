@@ -15,6 +15,7 @@ faq:
   - { q: "Tâm tánh vốn tịnh được nói ở đâu trong luận?", a: "Ở cuối phẩm Biện tướng (T1600, p.466b16-b19): tánh không không phải nhiễm cũng không phải không nhiễm, vì tâm tánh vốn tịnh mà bị khách trần làm nhiễm." }
 source: "CBETA, T31, no. 1600 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) - bản dịch của site; tụng Phạn GRETIL"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">心性本淨故，由客塵所染</span> <span class="hanviet-inline">(tâm tánh bản tịnh cố, do khách trần sở nhiễm)</span> Sau phần hư vọng phân biệt, phẩm Biện tướng chuyển sang tánh không cần biết: tướng của nó, các tên gọi khác, sự sai biệt nhiễm và tịnh, và kết lại bằng câu tâm tánh vốn tịnh, bị khách trần làm nhiễm.

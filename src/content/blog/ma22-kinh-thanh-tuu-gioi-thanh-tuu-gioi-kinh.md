@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma22/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 5. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 5, kinh số 22 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN5.166 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">成就戒經</span> <span class="hanviet-inline">(thành tựu giới kinh)</span> (*Kinh Thành Tựu Giới*) là kinh thứ hai của phẩm Xá-lê-tử tương ứng. [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) nói Tỳ-kheo đủ [giới, định, tuệ](/tra-cuu/tam-hoc/) có thể ra vào [định diệt thọ tưởng](/tra-cuu/diet-tho-tuong-dinh/). Tôn giả Ô-đà-di ba lần bác lại, ngay cả trước mặt [Đức Phật](/tra-cuu/duc-phat/). Đức Phật quở Ô-đà-di, quở cả [A-nan](/tra-cuu/ananda/) vì để mặc bậc trưởng lão bị cật vấn, rồi hỏi Tôn giả Bạch Tịnh: trưởng lão có mấy pháp thì được kính trọng? Kinh tương đương AN5.166; **không có kinh Trung Bộ tương đương**.

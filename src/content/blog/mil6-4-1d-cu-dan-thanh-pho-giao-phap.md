@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.4.1, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.4.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Cư Dân Thành Phố Giáo Pháp (Phần 4)* (<span class="pali">Anumāna&shy;pañha</span>). Nāgasena kể những người sống trong thành phố Giáo Pháp: các vị chuyên Kinh, Luật, Vi Diệu Pháp, các vị hành đầu đà, chứng thiền, các bậc Thánh. Ngài gán cho từng hạng một chức vị trong thành: tướng quân Chánh Pháp, quân sư, quan tòa, người canh giữ thành phố, triệu phú Giáo Pháp. Rồi chuỗi kệ suy luận: thấy thành phố biết nhà kiến trúc, thấy sóng biết biển, thấy dấu chân biết voi. Vua hoan hỷ.

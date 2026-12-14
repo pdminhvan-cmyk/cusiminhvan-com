@@ -14,6 +14,7 @@ faq:
   - { q: "Thật tướng các pháp trong phẩm 18 là gì?", a: "Kệ 7 và 9 mô tả thật tướng là chỗ đường tâm hành và ngôn ngữ dứt, không sinh không diệt, tự biết không do người khác, vắng lặng, không hý luận, không phân biệt." }
 source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản dịch của trang · Phạn văn GRETIL"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">諸法實相者，心行言語斷</span> <span class="hanviet-inline">(chư pháp thật tướng giả, tâm hành ngôn ngữ đoạn)</span> Phẩm 18 là phẩm thực hành của Trung luận. Long Thọ bắt đầu từ câu hỏi ngã có phải là năm ấm không, đi tới trí vô ngã, rồi nói giải thoát là nghiệp và phiền não diệt, và thật tướng các pháp là chỗ ngôn ngữ không với tới.

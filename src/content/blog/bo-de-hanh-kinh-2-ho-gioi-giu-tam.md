@@ -15,6 +15,7 @@ faq:
   - { q: "Ví dụ miếng da dép có ý nghĩa gì?", a: "Không thể lấy da che hết mặt đất, nhưng mang dép thì đi đâu cũng như đất đã được che. Cũng vậy, không thể chế ngự hết ngoại cảnh, chỉ cần chế ngự tâm mình." }
 source: "CBETA, T32, no. 1662 (Thiên Tức Tai dịch) - bản dịch của site; tụng Phạn GRETIL; bản Việt HT. Trí Siêu (thichtrisieu.org)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">若能繫一心，一切皆能繫</span> <span class="hanviet-inline">(nhược năng hệ nhất tâm, nhất thiết giai năng hệ)</span> Phẩm Hộ giới nói rằng giữ giới thật ra là giữ tâm: buộc được con voi tâm bằng dây chánh niệm thì mọi nỗi sợ đều được buộc theo.

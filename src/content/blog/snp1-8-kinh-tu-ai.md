@@ -15,6 +15,7 @@ faq:
   - { q: "Kinh kết thúc bằng điều gì?", a: "Kệ 152: không đeo đuổi tà kiến, có giới, thành tựu nhận thức, xua đi thèm khát các dục, thì chắc chắn không đi đến thai bào lần nữa. Tâm từ ở đây dẫn đến giải thoát, không chỉ là lòng tốt." }
 source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp1.8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Từ Ái* (<span class="pali">Mettasutta</span>) là một trong những bài kệ được tụng nhiều nhất. Hình ảnh trung tâm: "Giống như người mẹ bảo vệ đứa con trai của mình, đứa con trai độc nhất, đến trọn đời", với mọi loài "nên phát triển tâm ý vô hạn lượng".

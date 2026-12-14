@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap2/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap2/vi/indacanda; Pāḷi Mahāsaṅgīti tha-ap2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phật Độc Giác Ký Sự* (<span class="pali">Paccekabuddhāpadāna</span>). Ký sự thứ hai của tập (Tha-ap 2, BJT 82-139). Tôn giả Ānanda hỏi các vị Phật Độc Giác thành tựu do nhân nào; đức Phật đáp rằng các vị ấy đã có hạnh nguyện với chư Phật quá khứ nhưng chưa giải thoát, về sau tự giác ngộ nhờ sự chấn động của tâm. Rồi Ngài đọc lại kệ của các vị: 42 kệ "sống một mình tợ như sừng tê giác" (gần như trùng Kinh Sừng Tê Giác, Snp 1.3), và kết bằng lời tán thán chư Phật Độc Giác.

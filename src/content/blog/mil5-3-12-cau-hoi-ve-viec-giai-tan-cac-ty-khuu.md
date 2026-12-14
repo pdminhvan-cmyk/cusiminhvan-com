@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.3.12, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.3.12/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Đã Giải Tán Các Vị Tỳ Khưu* (<span class="pali">Bhikkhu&shy;paṇāmita&shy;pañha</span>). Câu hỏi kết thúc Phẩm Đã Bị Giải Tán: Phật nói Ta không giận, sao lại giải tán Sāriputta, Moggallāna và đồ chúng? Nāgasena đáp bằng hai hình ảnh: đất làm người vấp ngã không vì giận, biển đẩy xác chết ra không vì giận; Phật giải tán vì lợi ích của chính các vị ấy.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.3.2, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.3.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Hành Khổ Hạnh* (<span class="pali">Dukkara&shy;kārika&shy;pañha</span>). Câu hỏi thứ hai Phẩm Vessantara: vì sao chỉ Bồ Tát Gotama hành khổ hạnh? Nagasena: Ngài xuất gia khi trí chưa chín muồi, nên hành khổ hạnh để làm chín trí; Ngài không quay lui vì đã chặt đứt mười sự trói buộc. Khi thấy khổ hạnh không đưa đến giác ngộ, đó không phải quên đạo mà vì thân kiệt quệ làm tâm yếu.

@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 16.10 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag16.10/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag16.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ngồi thiền trong rừng hoa, Tôn giả Pārāpariya so sánh: chư tỳ khưu thời đức Phật biết đủ, ở rừng, uy nghi như dòng dầu; người tu thời sau tranh cãi, làm nghề, đem quà biếu cư sĩ, giảng pháp vì lợi lộc. Ngài khuyên giữ niệm như người chân trần đi qua chỗ gai, nhớ người xưa để chạm đến Bất Tử.

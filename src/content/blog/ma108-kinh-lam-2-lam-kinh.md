@@ -16,6 +16,7 @@ faq:
   - { q: "MA108 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral, MA107-108 là một nhóm tương đương MN17 Kinh Khu Rừng, AN9.6, EA45.3 và một bản Phạn SHT. Không có kinh Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 27, kinh số 108 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">林經</span> <span class="hanviet-inline">(lâm kinh)</span> (*Kinh Lâm*), bản thứ hai. Tỳ-kheo vào rừng mang theo một mong cầu: thành đạt **nghĩa Sa-môn** (<span class="han">沙門義</span> <span class="hanviet-inline">(sa-môn nghĩa)</span>) và vật dụng dễ tìm. Ở rồi mới so với điều **thật có**, từ đó quyết định ở lại, rời đi, đi ngay trong đêm hay ở trọn đời.

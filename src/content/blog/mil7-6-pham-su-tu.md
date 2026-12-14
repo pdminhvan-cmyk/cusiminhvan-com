@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil7.6.1, mil7.6.2, mil7.6.3, mil7.6.4, mil7.6.5, mil7.6.6, mil7.6.7, mil7.6.8, mil7.6.9, mil7.6.10, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil7.6.1, mil7.6.2, mil7.6.3, mil7.6.4, mil7.6.5, mil7.6.6, mil7.6.7, mil7.6.8, mil7.6.9, mil7.6.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Sư Tử* (<span class="pali">Sīha&shy;vagga</span>). Phẩm thứ năm của phần Câu Hỏi Ví Dụ gồm mười câu hỏi, phần lớn về chim chóc và loài bò sát: sư tử, ngỗng đỏ, sếu cái, bồ câu nhà, chim cú, chim gõ kiến, dơi, đỉa, rắn, trăn. Sư tử có nhiều tính chất nhất (bảy); các con vật khác dạy sự biết đủ, không làm hại, ăn chừng mực và chuyên chú.

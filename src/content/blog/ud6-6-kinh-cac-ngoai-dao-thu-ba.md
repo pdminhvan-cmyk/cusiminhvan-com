@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 6.6 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T212, T213 và Udānavarga 27." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud6.6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Các Ngoại Đạo Thứ Ba* (<span class="pali">Tatiyanānātitthiyasutta</span>). Bài kệ chỉ ra gốc của tranh cãi: "Chấp người làm là ta", và ai thấy đó là mũi tên thì "Người ấy không còn chấp".

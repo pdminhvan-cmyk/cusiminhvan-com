@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 55 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti55"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Tầm Cầu Thứ Hai* (<span class="pali">Dutiyaesanāsutta</span>). Kinh nói: "có ba tầm cầu này. Thế nào là ba? Dục tầm cầu, hữu tầm cầu, Phạm hạnh tầm cầu." Bài kệ nối tầm cầu với kiến xứ.

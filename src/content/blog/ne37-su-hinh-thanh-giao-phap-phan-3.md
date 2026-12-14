@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne37). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne37"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Sự Hình Thành Giáo Pháp (phần 3)* (<span class="pali">Sāsana&shy;paṭṭhāna</span>). Phần cuối chương 37 (SC ne37:321-531) dùng các cặp thuật ngữ căn bản để xếp loại câu kinh: hợp thế và xuất thế, xác định chúng sanh và xác định pháp, trí và điều có thể biết, lời của Ta và lời của vị khác, điều có thể và không thể trả lời, nghiệp và quả, điều được cho phép và bị từ khước, sự ca tụng; rồi khép sách bằng kệ mười tám thuật ngữ.

@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 1.11 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.11." }
 source: "SuttaCentral - Therīgāthā 1.11 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ thứ mười một của *Trưởng Lão Ni Kệ* là tiếng reo của Thánh ni Muttā: "Lành thay tôi đã được giải thoát", khỏi việc nhà nặng nhọc và khỏi cả sanh tử.

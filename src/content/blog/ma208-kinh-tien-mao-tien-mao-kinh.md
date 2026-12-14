@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma208-hero-v1.webp"
 heroAlt: "Đức Phật ngồi trên toà giữa đại chúng dị học ở rừng Khổng Tước, du sĩ Tiễn Mao ngồi một bên — Kinh Tiễn Mao, MA208"
 source: "SuttaCentral — MA 208 (箭毛經, Tiễn Mao kinh), Taishō T26 tr. 783c–786b + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Sáng sớm ở [Vương Xá](/tra-cuu/rajagaha/), sau khi khất thực [Đức Phật](/tra-cuu/duc-phat/) ghé vườn Dị học trong rừng Khổng Tước, nơi [du sĩ Tiễn Mao](/tra-cuu/sakuludayi/) — bậc tông chủ được năm trăm dị học tôn làm thầy — đang ngồi giữa đám đông bàn chuyện phù phiếm. Phật gọi ông là **Ưu-đà-di**. Ông kể chuyện **sáu tông sư ngoại đạo** tự nhận "Nhất thiết trí" mà hỏi thì bí, rồi xin trình bày học thuyết của thầy mình: "**sắc này vượt quá sắc, là tối thượng**". Phật bắc một **thang bảy nấc ánh sáng** (vàng ròng → đom đóm → đèn dầu → lửa lớn → sao mai → trăng → mặt trời) cho đến khi ông tự nhận lời mình trống rỗng. Học thuyết thứ hai — "**đời sau thuần túy lạc**" nhờ giữ năm giới-hạnh — cũng sụp khi Phật cho thấy mỗi hạnh vẫn "**hỗn tạp khổ**". Rốt cuộc Phật xác nhận **có** cõi thuần túy lạc (ba [thiền](/tra-cuu/thien-jhana/)) và đạo tích đưa đến, nhưng cứu cánh thật của người đệ tử còn cao hơn: **Thiền thứ tư**. Tiễn Mao muốn đảnh lễ theo Phật nhưng chính đồ chúng của ông ngăn lại.

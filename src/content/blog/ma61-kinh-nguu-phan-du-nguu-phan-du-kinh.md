@@ -16,6 +16,7 @@ faq:
   - { q: "Vị tỳ-kheo hỏi Phật về sau ra sao?", a: "Vị ấy sống một mình, không buông lung, tinh cần tu tập và chứng A-la-hán, theo đoạn kết của kinh." }
 source: "CBETA T26 (Trung A-hàm), quyển 11, kinh số 61 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu SN22.96 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">牛糞喻經</span> <span class="hanviet-inline">(ngưu phẩn dụ kinh)</span> (*Kinh Ngưu Phẩn Dụ*). Phật khơi một chút phân bò và nói: không có chút [sắc, thọ, tưởng, hành, thức](/tra-cuu/ngu-uan/) nào thường còn. Ngài kể lại đời làm vua Đảnh Sanh, nay mọi thứ đã mất, rồi dạy quán [vô ngã](/tra-cuu/vo-nga/). **Không có kinh Trung Bộ tương đương.**

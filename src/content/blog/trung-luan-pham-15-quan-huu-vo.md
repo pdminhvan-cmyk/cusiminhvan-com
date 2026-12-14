@@ -14,6 +14,7 @@ faq:
   - { q: "Vì sao chấp có là thường, chấp không là đoạn?", a: "Nếu pháp quyết định có tự tánh thì nó không thể mất, đó là thường kiến. Nếu trước có mà nay không thì cái có tự tánh ấy đã bị cắt đứt, đó là đoạn kiến. Người trí không nương vào cả hai." }
 source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh (langmai.org) · Phạn văn GRETIL"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">離有亦離無</span> <span class="hanviet-inline">(ly hữu diệc ly vô)</span> Phẩm 15 ngắn, chỉ 11 kệ, nhưng là chỗ Trung luận dẫn thẳng một bài kinh A-hàm. Long Thọ xét khái niệm tự tánh, chỉ ra rằng tự tánh mà do duyên sinh là tự mâu thuẫn, rồi kết luận theo lời Phật dạy Ca-chiên-diên: lìa có và lìa không. Chấp có rơi vào thường kiến, chấp không rơi vào đoạn kiến.

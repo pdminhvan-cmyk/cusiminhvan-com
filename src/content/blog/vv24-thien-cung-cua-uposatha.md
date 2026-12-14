@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 24 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv24/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv24/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv24"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Uposathā* (<span class="pali">Uposathāvimānavatthu</span>). Nàng tiên kể: "Người ta đã biết về tôi là ‘Uposathā,’ nữ cư sĩ ở thành Sāketā". Nàng ân hận: "Sau khi lập nguyện ở tâm về điều thấp thỏi, tôi đây sau này bị ân hận." Lời đáp: "Này Uposathā, nàng chớ sợ hãi."

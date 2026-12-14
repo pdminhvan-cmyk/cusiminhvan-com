@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn5-anangana-hero-v3.webp"
 heroAlt: "Hai chiếc bát đồng — một sáng sạch, một phủ bụi — ví cho tâm có và không cấu uế; Kinh Không Uế Nhiễm, MN5"
 source: "SuttaCentral — MN 5 (Anaṅgaṇasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Kỳ Viên](/tra-cuu/ky-vien/) ([Sāvatthī](/tra-cuu/savatthi/)), chính [Tôn giả Sāriputta](/tra-cuu/sariputta/) — chứ không phải Đức Phật — giảng cho chúng Tỷ-kheo về **bốn hạng người**: có hoặc không có "cấu uế" (*aṅgaṇa*), và biết hoặc không biết điều đó. Điều then chốt không phải là sạch hay dơ, mà là **có tự biết hay không**: trong mỗi cặp, người tự biết mình thì hơn, người không tự biết thì kém. Ngài ví mỗi hạng với một **chiếc bát đồng** sạch hoặc bẩn, được lau chùi hay bỏ xó. Khi **Mục-kiền-liên** hỏi "cấu uế" là gì, Ngài đáp: đó là **các ác bất thiện pháp thuộc cảnh giới của dục** — tức những mong cầu vị kỷ: muốn giấu lỗi, muốn được ưu đãi, muốn được cung kính, muốn nhận vật dụng tốt nhất; khi không toại nguyện thì sinh phẫn nộ, bất mãn. Người còn những mong cầu ấy, dù sống khổ hạnh trong rừng, vẫn không được bạn đồng tu kính trọng; người đã dứt, dù ở gần làng, vẫn được kính — như **bát đồng đựng xác chết** so với **bát đồng đựng cơm ngon**. Cuối kinh, Tôn giả Mục-kiền-liên nêu ví dụ **người thợ xe đẽo vành** để tán thán lời Tôn giả Sāriputta, rồi hai bậc đại đệ tử cùng tùy hỷ.

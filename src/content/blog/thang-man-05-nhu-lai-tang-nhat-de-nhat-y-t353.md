@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-thang-man-05-hero-v1.webp"
 heroAlt: "Kinh Thắng Man phần 5/5 - chữ Hán 如來藏, sân chùa với những chum nước dưới trăng, nhãn Đại Thừa"
 source: "CBETA, T12, no. 353 (Cầu-na-bạt-đà-la dịch) · Bản Việt HT. Thích Đức Niệm"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">如來藏</span> <span class="hanviet-inline">(Như Lai tạng)</span> Đây là phần làm nên tên tuổi của kinh. Thắng Man nói: pháp thân của Như Lai khi chưa lìa vỏ phiền não thì gọi là Như Lai tạng. Nó "không" vì trống vắng mọi phiền não, và "bất không" vì đầy đủ phẩm chất giác ngộ. Trong bốn đế, chỉ diệt đế là thường và là chỗ nương thật. Đọc kỹ, đây là cách nói khác của lời Đức Phật trong kinh Pali: "tâm này sáng chói, chỉ bị nhiễm bởi các cấu uế từ ngoài đến".

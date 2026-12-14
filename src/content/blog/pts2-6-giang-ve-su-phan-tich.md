@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 2.6 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps2.6/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps2.6/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps2.6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Sự Phân Tích* (<span class="pali">Paṭisambhidā&shy;kathā</span>). Chuyên luận chép lại Kinh Chuyển Pháp Luân, rồi lấy câu nhãn đã sanh, trí đã sanh, tuệ đã sanh, minh đã sanh, ánh sáng đã sanh làm chất liệu cho bốn phân tích. Luận đếm số pháp, ý nghĩa, ngôn từ và trí ở từng chân lý, từng niệm xứ, từng nền tảng thần thông, đến tổng số 3400 trí.

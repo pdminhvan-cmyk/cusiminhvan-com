@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja531). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-70.htm; Pāḷi Mahāsaṅgīti ja531 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Đức Vua Kusa, Ja 531* (<span class="pali">Kusajātaka</span>). Chuyện đầu của Nhóm Bảy Mươi Kệ Ngôn, 92 bài kệ. Vua Kusa bỏ lại vương quốc cho mẹ, đến xứ Madda làm người đầu bếp trong hậu cung để được gần nàng Pabhāvatī, người chê vua có "bộ dạng xấu xa". Khi bảy vị Sát-đế-lỵ kéo quân đến đòi nàng, vua cha định phanh thây con gái; nàng chỉ ra người đầu bếp chính là vua Kusa. Vua Kusa đánh tan quân địch bằng tiếng rống sư tử, gả bảy cô em cho bảy vị vua và đưa Pabhāvatī về thành Kusāvatī.

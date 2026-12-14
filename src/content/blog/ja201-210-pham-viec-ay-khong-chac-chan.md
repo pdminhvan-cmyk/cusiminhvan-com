@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja201 đến ja210). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02b.htm; Pāḷi Mahāsaṅgīti ja201 đến ja210 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Việc Ấy Không Chắc Chắn, Ja 201-210* (<span class="pali">Nataṃdaḷhavagga</span>). Phẩm thứ sáu của Nhóm Hai Kệ Ngôn. Phẩm mở bằng lời các bậc sáng trí: xích sắt, cùm gỗ chưa phải trói buộc chắc, luyến ái vợ con, châu báu mới là trói buộc chắc. Kế đó là sáu bài kệ hộ trì rải tâm từ đến các loài rắn, rồi các chuyện con quạ, con rùa tự khen, ba bạn thoát bẫy, con cá sấu bị lừa và con chim mổ cây có lõi.

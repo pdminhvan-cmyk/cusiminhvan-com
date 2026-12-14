@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-kim-cang-03-hero-v3.webp"
 heroAlt: "Kinh Kim Cang Bát-nhã bài 3 — chữ Hán 忍辱, nhãn Đại Thừa"
 source: "CBETA, T08, no. 235 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bài 3 về Kinh Kim Cang đi qua phần 11–14. Sau nhiều lần so sánh phước bố thí với phước thọ trì kinh, Tu-bồ-đề hỏi tên kinh, và Đức Phật đặt tên: **Kim Cang Bát-nhã Ba-la-mật** — rồi nói ngay "Bát-nhã Ba-la-mật tức chẳng phải Bát-nhã Ba-la-mật". Nghe đến đây, Tu-bồ-đề hiểu sâu ý kinh và **rơi lệ**. Đức Phật kể lại chuyện xưa bị vua Ca-lợi cắt xẻo thân thể mà không khởi giận, vì khi ấy không có tướng ngã. Bài kết bằng ví dụ: bố thí mà tâm trụ nơi pháp như người vào chỗ tối; không trụ thì như người có mắt sáng giữa ánh mặt trời.

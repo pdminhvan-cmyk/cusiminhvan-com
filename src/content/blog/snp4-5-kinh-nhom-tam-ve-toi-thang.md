@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 4.5 có kinh tương đương không?", a: "Theo /api/parallels: bản Hán T 198 Nghĩa Túc Kinh (full); Mnd 5, Kd 5, Ud 5.6 có nhắc đến (mention)." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp4.5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Nhóm Tám về Tối Thắng* (<span class="pali">Paramaṭṭhakasutta</span>). Tám bài kệ. Người cho quan điểm mình là tối thắng "đã nói tất cả những điều khác là 'thấp hèn' so với điều ấy, vì thế không vượt lên trên các sự tranh cãi." Bậc trí "không theo phe nhóm".

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd23). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd23"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Kinh Sừng Tê Giác (phần 2)* (<span class="pali">Khagga&shy;visāṇa&shy;sutta&shy;niddesa</span>). Bài thứ hai mươi, cũng là bài cuối của Tiểu Diễn Giải, giảng phần sau Kinh Sừng Tê Giác (Snp 1.3), kệ 21-41. Hai phẩm cuối mô tả đời sống của người sống một mình: vượt tà kiến, phá tan kiết sử, hộ trì các căn, tu tập từ bi hỷ xả và không sợ hãi trước cái chết.

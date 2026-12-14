@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 3.7 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps3.7/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps3.7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps3.7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Các Pháp Đứng Đầu Được Tịnh Lặng* (<span class="pali">Samasīsa&shy;kathā</span>). Chuyên luận ngắn giải một định nghĩa trong danh mục 73 trí: trí về các pháp đứng đầu được tịnh lặng. Lần lượt giải các chữ: tất cả các pháp, đoạn trừ hoàn toàn, diệt tận, không thiết lập, tịnh lặng, và kết bằng danh sách mười ba pháp đứng đầu.

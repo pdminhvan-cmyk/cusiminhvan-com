@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap273 đến tha-ap282, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap273 đến tha-ap282 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap273 đến tha-ap282"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Suvaṇṇabimbohana (Tha-ap 273-282)* (<span class="pali">Suvaṇṇabibbohanavagga</span>). Phẩm thứ hai mươi tám của phần Trưởng Lão (Suvaṇṇabibbohanavagga), gồm 10 ký sự (Tha-ap 273-282): ghế và gối, nắm hạt mè, hộp hoa, thuốc thoa, thảm hoa, tấm vải, hoa trên giàn hỏa, rễ cây āluva, hoa sen trắng và cây cầu. Phẩm kết thúc tụng phẩm thứ mười một.

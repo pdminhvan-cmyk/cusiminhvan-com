@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap233 đến tha-ap242, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap233 đến tha-ap242 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap233 đến tha-ap242"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Udakāsana (Tha-ap 233-242)* (<span class="pali">Udakāsanavagga</span>). Phẩm thứ hai mươi bốn của phần Trưởng Lão (Udakāsanavagga), gồm 10 ký sự (Tha-ap 233-242): chỗ ngồi và nước, bát đĩa của thợ gốm, bánh sālā, chiếc chiếu, vòng rào cội Bồ Đề, nhuộm vải bảo tháp, hoa piyāla, trái xoài, bố trí nền bảo tháp và lưỡi rìu của thợ rèn.

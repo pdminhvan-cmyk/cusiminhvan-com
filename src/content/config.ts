@@ -20,6 +20,9 @@ const blog = defineCollection({
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     source: z.string().optional(), // nguồn/bản quyền cho kinh sách công khai
     draft: z.boolean().default(false),
+    // false = "đăng nhưng không index": vẫn online, vẫn trong tìm kiếm nội bộ (Pagefind + search-index.json),
+    // nhưng có <meta robots="noindex, follow"> và bị loại khỏi sitemap. Canonical giữ nguyên. KHÔNG chặn bằng robots.txt.
+    index: z.boolean().default(true),
   }),
 });
 

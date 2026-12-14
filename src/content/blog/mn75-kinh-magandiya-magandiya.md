@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn75-hero-v1.webp"
 heroAlt: "Đức Phật ngồi trên thảm cỏ trong nhà lửa, du sĩ Māgaṇḍiya ngồi đối diện — Kinh Māgaṇḍiya, MN75"
 source: "SuttaCentral — MN 75 (Māgaṇḍiya Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại thị trấn Kammāsadhamma xứ [Kuru](/tra-cuu/kuru/), du sĩ [Māgaṇḍiya](/tra-cuu/magandiya/) thấy thảm cỏ của [Đức Phật](/tra-cuu/duc-phat/) trong nhà lửa liền gọi Ngài là "kẻ phá hoại sự sống" (<span class="deva" lang="pi-Deva">भूनहु</span> *bhūnahu*) — vì Phật dạy **nhiếp phục, thu thúc sáu căn**, còn học thuyết của ông thì bảo phải nuôi lớn sáu căn. Phật hỏi lại từng căn, rồi kể chính mình thuở tại gia từng sống trong [năm dục trưởng dưỡng](/tra-cuu/nam-duc-truong-duong/) với ba tòa lâu đài, mà nay không còn thèm. Ngài dùng ba ảnh dụ **người cùi bên hố than** và ba ảnh dụ **người mù với tấm vải trắng** để chỉ ra: dục lạc thật ra là đau khổ nồng cháy, chúng sinh vì căn hư hoại nên "tưởng điên đảo" cho là lạc; còn [Niết-bàn](/tra-cuu/niet-ban/) mới là "vô bệnh" tối thắng mà chỉ Thánh nhãn mới thấy. Nghe xong, Māgaṇḍiya xin xuất gia, chịu biệt trú bốn năm thay vì bốn tháng, rồi chứng quả [A-la-hán](/tra-cuu/a-la-han/).

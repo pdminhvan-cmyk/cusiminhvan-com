@@ -10,6 +10,7 @@ source: "SuttaCentral - Dhammapada 249-250 (Tissadaharavatthu); Chú giải Phá
 heroImage: "/images/posts/phap-cu-249-250-ke-bat-man-khong-dat-tam-dinh-hero-v1.webp"
 heroAlt: "Pháp Cú 249-250 - một chú sa-di trẻ nhăn mặt nhìn bát thức ăn cúng dường trong khi chư tăng khác thọ trai an tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Sa-di Tissa chê mọi phẩm vật cúng dường mà lại khoe bà con mình giàu có, hóa ra là con người gác cổng. [Đức Phật](/tra-cuu/duc-phat/) dạy: **người ta bố thí tùy tín tâm; ai bất mãn vì người khác được ăn uống thì ngày đêm không đạt tâm định; nhổ tận gốc tâm ấy thì tất đến được tâm định.**

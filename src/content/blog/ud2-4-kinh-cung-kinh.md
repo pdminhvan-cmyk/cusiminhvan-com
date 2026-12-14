@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 2.4 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 30 (Phạn, Tạng), T 212.31, T 213.30; trong Phật Tự Thuyết, Ud 4.8 cũng kể chuyện ngoại đạo ganh tị vì cúng dường." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Cung Kính* (<span class="pali">Sakkārasutta</span>). Các du sĩ ngoại đạo "không kham nhẫn được" việc Tăng chúng được kính trọng, nên mắng nhiếc chư Tỳ-kheo. Lời cảm hứng: "Chớ quy về tự mình, Chớ quy về người khác".

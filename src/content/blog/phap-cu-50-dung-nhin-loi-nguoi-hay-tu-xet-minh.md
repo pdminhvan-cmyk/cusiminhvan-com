@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 50 (Pāṭhikājīvakavatthu); Chú giải 
 heroImage: "/images/posts/phap-cu-50-dung-nhin-loi-nguoi-hay-tu-xet-minh-hero-v1.webp"
 heroAlt: "Pháp Cú 50 — một nữ cư sĩ chắp tay lặng nghe pháp, bên ngoài là bóng một đạo sĩ quay lưng bỏ đi, biểu tượng cho việc quay vào tự xét mình"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một nữ cư sĩ ở [Xá-vệ](/tra-cuu/savatthi/) cung phụng ẩn sĩ lõa thể Pàthika như con, nhưng khi bà thỉnh [Đức Phật](/tra-cuu/duc-phat/) về nhà cúng dường và nghe pháp, ông ẩn sĩ nổi giận buông lời mạ lị cả bà lẫn Thế Tôn rồi bỏ đi. Bị những lời ấy ám ảnh, bà tán loạn không nghe pháp được. Phật khuyên: đừng để tâm tới lời kẻ ngoại đạo, chỉ nên nhìn lại lỗi của chính mình — đã làm gì, chưa làm gì. Rồi Ngài nói kệ Pháp Cú 50.

@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 98 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti98"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Hai Loại Bố Thí* (<span class="pali">Dānasutta</span>). Đức Phật dạy: "có hai loại bố thí: Bố thí tài vật và bố thí Pháp", và trong hai loại ấy "đây là bố thí tối thượng", "tức là bố thí Pháp."

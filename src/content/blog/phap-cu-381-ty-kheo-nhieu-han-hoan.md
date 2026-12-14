@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 381 (Vakkalittheravatthu); Chú giải Pháp 
 heroImage: "/images/posts/phap-cu-381-ty-kheo-nhieu-han-hoan-hero-v1.webp"
 heroAlt: "Pháp Cú 381 - vị tỳ-kheo đứng trên vách núi Linh Thứu, Đức Phật hiện ra đưa tay về phía ông"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trưởng lão Vakkali say mê thân tướng Đức Phật, xa Ngài thì buồn khổ đến mức định gieo mình từ núi Linh Thứu. [Đức Phật](/tra-cuu/duc-phat/) hiện ra và dạy: **tỳ-kheo nhiều hân hoan, tịnh tín giáo pháp Phật, sẽ chứng cảnh giới tịch tịnh, các hành an tịnh lạc.**

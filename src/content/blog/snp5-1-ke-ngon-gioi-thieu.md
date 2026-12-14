@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 5.1 có kinh tương đương không?", a: "Theo /api/parallels: không có kinh tương đương đầy đủ; bộ Cūḷaniddesa (Cnd 1) có nhắc đến." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp5.1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kệ Ngôn Giới Thiệu* (<span class="pali">Vatthugāthā</span>), phần mở đầu của Phẩm Đi Đến Bờ Kia (Pārāyanavagga). Bà-la-môn Bāvarī sai mười sáu học trò đến gặp Đức Phật. Đáp câu hỏi về cái đầu: "Người hãy biết vô minh là ‘cái đầu,’ minh với việc đập vỡ cái đầu".

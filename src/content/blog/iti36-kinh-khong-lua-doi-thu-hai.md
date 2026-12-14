@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 36 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti36"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Không Lừa Dối Thứ Hai* (<span class="pali">Dutiyajananakuhanasutta</span>). Kinh lặp khuôn Iti 35, chỉ đổi mục đích: "vì mục đích thắng tri, vì mục đích liễu tri".

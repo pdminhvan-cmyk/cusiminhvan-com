@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (thi-ap31 đến thi-ap40, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral thi-ap31 đến thi-ap40 (/vi/indacanda); Pāḷi Mahāsaṅgīti thi-ap31 đến thi-ap40"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Khattiyā (Thi-ap 31-40)* (<span class="pali">Khattiyāvagga</span>). Phẩm thứ tư của phần Trưởng Lão Ni (Khattiyāvagga, bản Việt "Phẩm Sát-đế-lỵ"), gồm 10 ký sự (Thi-ap 31-40): hai ký sự tập thể của các vị ni Sát-đế-lỵ và Bà-la-môn, Uppaladāyikā, mẹ của Sigālaka, Sukkā, Rūpanandā, Aḍḍhakāsī, Puṇṇā, Ambapālī và Pesalā.

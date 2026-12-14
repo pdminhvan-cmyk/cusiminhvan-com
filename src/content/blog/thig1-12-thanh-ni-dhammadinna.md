@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 1.12 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral: Trưởng Lão Ni Thí Dụ (Therī Apadāna) thi-ap23, chưa có bài trên site. Thánh ni Dhammadinnā cũng là vị thuyết giảng trong Trung Bộ 44, có bài trên site." }
 source: "SuttaCentral - Therīgāthā 1.12 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ thứ mười hai của *Trưởng Lão Ni Kệ* là của Thánh ni Dhammadinnā: người có tâm "không bị trói buộc ở các dục" được gọi là người lội ngược dòng nước.

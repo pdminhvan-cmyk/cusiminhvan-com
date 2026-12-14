@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 2.2 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps2.2/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps2.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps2.2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Chân Lý* (<span class="pali">Sacca&shy;kathā</span>). Chuyên luận dẫn kinh bốn thực thể (Khổ, nhân sanh, diệt tận, con đường là thực thể, không sai khác), rồi giải mỗi chân lý có bốn ý nghĩa, bốn chân lý có chung một sự thấu triệt, chân lý nào thiện hay bất thiện. Phần sau dẫn kinh Bồ Tát quán khoái lạc, tai hại, xuất ly của năm uẩn, và chân lý theo chuỗi duyên khởi.

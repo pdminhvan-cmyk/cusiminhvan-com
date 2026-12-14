@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (thi-ap19/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral thi-ap19/vi/indacanda; Pāḷi Mahāsaṅgīti thi-ap19"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Ký Sự về Uppalavaṇṇā* (<span class="pali">Uppalavaṇṇātherīapadāna</span>). Ký sự của Trưởng lão ni Uppalavaṇṇā (Thi-ap 19, BJT 511-594), vị ni đứng đầu về thần thông. Ký sự mở đầu khi bà xin phép đức Phật và được Ngài bảo thị hiện thần thông cho tứ chúng dứt nghi. Rồi bà kể tiền thân: con gái Long Vương thời đức Phật Padumuttara, dâng hoa sen nguyện có màu da như sen, mẹ của năm trăm vị Độc Giác; đời cuối xuất gia, nửa tháng chứng quả, và đáp lời Ma Vương.

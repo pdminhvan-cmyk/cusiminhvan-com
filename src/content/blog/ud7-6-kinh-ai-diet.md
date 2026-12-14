@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 7.6 có bài tương đương trên site không?", a: "Có. SuttaCentral xếp Pháp Cú 230 làm tương đương; bài Pháp Cú 227-230 đã có trên site. Ngoài ra còn Tăng Chi 4.6, 4.28, 5.42 và các bản Hán, Udānavarga." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud7.6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Ái Diệt* (<span class="pali">Taṇhāsaṅkhayasutta</span>). Tôn giả Koṇḍañña quán sự giải thoát do ái diệt; Đức Phật nói: "Chư Thiên khen người ấy, Phạm Thiên cũng ngợi khen".

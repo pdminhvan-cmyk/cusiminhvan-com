@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 6 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv6/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv6/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Ăn Năm Đứa Con Trai* (<span class="pali">Pañcaputtakhādapetivatthu</span>). Nữ ngạ quỷ kể: vì làm sẩy thai người vợ lẽ rồi "đã nói lời thề khủng khiếp và là lời nói dối trá", nên nay sáng tối sanh con rồi ăn thịt, "nhưng chúng vẫn là không đủ đối với con".

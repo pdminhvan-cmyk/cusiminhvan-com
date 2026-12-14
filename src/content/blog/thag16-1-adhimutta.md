@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 16.1 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag16.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag16.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bị bọn cướp bắt để giết, Tôn giả Adhimutta vẫn tươi tỉnh. Ngài giải thích: người đã cạn ràng buộc không sợ chết, như đặt gánh xuống, như hết bệnh, như thoát nhà cháy; thấy thế gian như cỏ củi, không có gì là của tôi. Bọn cướp bỏ gươm đao, một số xuất gia và chứng Niết-bàn.

@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 19-20 (Dvesahāyakabhikkhuvatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-19-20-tung-nhieu-khong-hanh-nhu-ke-chan-bo-hero-v1.webp"
 heroAlt: "Pháp Cú 19-20 — người chăn bò lùa đàn bò của người khác trên đồng chiều, hình ảnh của việc tụng nhiều mà không hành"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Hai người bạn thân cùng xuất gia. Một vị chọn pháp học, thuộc làu Tam tạng rồi làm thầy dạy năm trăm tỳ-kheo; vị kia chọn pháp hành, lặng lẽ tu thiền và đắc [A-la-hán](/tra-cuu/a-la-han/). Khi vị học rộng định khảo vặn người bạn ít học, [Đức Phật](/tra-cuu/duc-phat/) đến, tự tay hỏi từng câu — vị tu thiền trả lời thông suốt tới quả giải thoát, còn vị thông kinh thì tắc ngay ở quả [Dự lưu](/tra-cuu/du-luu/). Rồi Ngài nói hai kệ Pháp Cú 19-20: **tụng nhiều mà buông lung không hành thì như kẻ chăn thuê đếm bò cho chủ — chẳng được phần Sa-môn; còn người tụng ít mà hành đúng pháp thì mới thật dự phần.**

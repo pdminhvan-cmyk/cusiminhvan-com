@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 3.11 có kinh tương đương không?", a: "Theo /api/parallels (số kệ SuttaCentral): Mahavastu và Luật Căn Bản Thuyết Nhất Thiết Hữu Bộ (Phạn); một kệ về lấy mình làm ví dụ tương đương Pháp Cú 129-145 phẩm Hình Phạt, Uv 5 và các bản Pháp Cú Hán." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp3.11"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Nālaka* (<span class="pali">Nālakasutta</span>). Phần mở đầu là "Các Kệ Ngôn Giới Thiệu": ẩn sĩ Asita thấy chư Thiên hoan hỷ vì đức Bồ Tát đã sanh ra, đến xem và tiên tri "Vị hoàng tử này sẽ thành tựu quả vị Toàn Giác tối cao." Phần chính: Nālaka hỏi đức Phật về "đường lối thực hành tối thượng của hiền trí hạnh".

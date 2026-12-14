@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 13.3 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, kệ 21 của Thig 13.3 (mốc vns311, câu Ba Minh đã được thành tựu) tương đương nhóm Pháp Cú 179-196, Thig 7.2, Thig 7.3, SN 15.10, Itivuttaka 24, Thag 21.1, Thig 13.4 và một số bản Hán, Phạn. Trên site đã có Pháp Cú 188-192, Thig 7.2 và Thig 7.3; các bài còn lại chưa có." }
 source: "SuttaCentral - Therigatha 13.3 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Cāpā hỏi người chồng: "bởi vì ai chàng nỡ bỏ thiếp ra đi?" Kāḷa đáp: "Các bậc có trí tuệ lìa bỏ những đứa con trai". Ông đến sông Nerañjarā gặp đức Phật, xuất gia, và "Ba Minh đã được thành tựu".

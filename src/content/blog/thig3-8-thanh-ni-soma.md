@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 3.8 kết thúc nhóm nào?", a: "Bản Việt ghi Nhóm Ba được chấm dứt: Thig 3.8 là kệ cuối của Nhóm Ba (Tikanipata), gồm 8 bài kệ." }
 source: "SuttaCentral - Therigatha 3.8 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ác Nhân nói vị thế bậc ẩn sĩ "không thể đạt được bởi người nữ có sự nhận biết nhờ vào hai ngón tay"; Thánh ni Somā hỏi lại: "Bản thể của người nữ có thể gây ra điều gì đối với chúng tôi".

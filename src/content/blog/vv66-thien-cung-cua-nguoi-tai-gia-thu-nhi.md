@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 66 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 66." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv66/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv66"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Tại Gia thứ nhì* (<span class="pali">Dutiyaagāriya<wbr>vimānavatthu</span>). Lời đáp lặp lại [Vv 65](/blog/vv65-thien-cung-cua-nguoi-tai-gia/): "Ở thế giới loài người, tôi và người vợ đã sống tại gia, là nguồn cung ứng (vật chất)."

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap5/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap5/vi/indacanda; Pāḷi Mahāsaṅgīti tha-ap5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Ký Sự về Trưởng Lão Mahākassapa* (<span class="pali">Mahākassapattherāpadāna</span>). Ký sự của Tôn giả Mahākassapa (Tha-ap 5, BJT 399-422). Khi đức Phật Padumuttara viên tịch, Ngài rủ thân quyến bạn bè dựng lễ đài cao trăm cánh tay và cúng dường bảo tháp. Nhờ đó Ngài sanh lên cõi trời với lâu đài bảy tầng, làm vua Ubbiddha, ba mươi lần làm Chuyển Luân Vương trong kiếp Bhadda; đời cuối sanh trong gia tộc Bà-la-môn giàu có, bỏ tám mươi koṭi vàng xuất gia và chứng quả.

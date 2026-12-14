@@ -15,6 +15,7 @@ faq:
   - { q: "Ba tâm khi tín thành tựu phát tâm là gì?", a: "Trực tâm, vì chánh niệm pháp chân như; thâm tâm, vì ưa gom mọi hạnh lành; và đại bi tâm, vì muốn cứu khổ cho tất cả chúng sinh." }
 source: "CBETA, T32, no. 1666 (Bồ-tát Mã Minh tạo, Ngài Chân Đế dịch) · Việt: Chân Hiền Tâm dịch và giải (thientruclam.info)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">一切邪執皆依我見</span> <span class="hanviet-inline">(nhất thiết tà chấp giai y ngã kiến)</span> Sau khi giải thích chánh nghĩa, luận chỉ ra những cách hiểu lệch: hiểu pháp thân là hư không, hiểu chân như là trống rỗng, hiểu Như Lai tạng chứa sẵn sinh tử. Gốc của mọi tà chấp là ngã kiến. Phần tiếp theo nói về phát tâm: ba tâm cần có và vì sao biết chân như rồi vẫn phải tu mọi hạnh lành.

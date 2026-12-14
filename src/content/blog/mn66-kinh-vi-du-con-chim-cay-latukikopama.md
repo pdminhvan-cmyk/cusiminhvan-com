@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn66-hero-v1.webp"
 heroAlt: "Con chim cáy mái nhỏ mắc trong tấm lưới dây leo — Kinh Ví dụ Con chim cáy, MN66"
 source: "SuttaCentral — MN 66 (Laṭukikopama Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại thị tứ Āpaṇa xứ Aṅguttarāpa, [Tôn giả Udāyi](/tra-cuu/udayi/) thưa với [Đức Phật](/tra-cuu/duc-phat/) rằng thuở trước, mỗi lần Ngài bảo bỏ một bữa ăn phi thời, lòng ông lại thất vọng — vì đó từng là miếng ngon tín chủ dâng, và vì khất thực trong đêm tối từng khiến một người đàn bà tưởng ông là quỷ mà nguyền rủa. Đức Phật dạy: cùng một việc nhỏ, với kẻ ngu si nó thành sợi trói chắc như con chim cáy mắc lưới dây leo, còn với người thiện thì nhẹ như con voi vua bứt xích — mạnh hay yếu là do lòng, không do vật. Ngài kể tiếp **bốn hạng người** tu theo căn tánh sai khác, rồi xếp các thứ lạc theo bậc: năm dục lạc đáng sợ, còn lạc [bốn thiền](/tra-cuu/thien-jhana/) nên tu; nhưng ba thiền đầu vẫn "còn dao động" (chỉ tứ thiền mới lặng), và từ sơ thiền lên tới [Diệt thọ tưởng định](/tra-cuu/diet-tho-tuong-dinh/) — **chín nấc** — mỗi nấc đều "chưa đủ, hãy vượt qua". Nghe xong, Udāyi hoan hỷ tín thọ.

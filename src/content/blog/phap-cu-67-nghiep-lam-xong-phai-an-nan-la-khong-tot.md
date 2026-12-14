@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 67 (Kassakavatthu); Chú giải Pháp Cú"
 heroImage: "/images/posts/phap-cu-67-nghiep-lam-xong-phai-an-nan-la-khong-tot-hero-v1.webp"
 heroAlt: "Pháp Cú 67 — người nông phu cày ruộng gần thành Xá-vệ, Đức Phật và Tôn giả A-nan đi ngang chỉ ra 'con rắn độc'"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một nông phu đang cày ruộng gần [Xá-vệ](/tra-cuu/savatthi/) thì [Đức Phật](/tra-cuu/duc-phat/) đi ngang, chỉ cho [Tôn giả A-nan](/tra-cuu/ananda/) thấy "một con rắn độc" — thật ra là túi tiền bọn trộm đánh rơi. Anh chôn túi tiền đi, nhưng vẫn bị truy ra, bị đánh và bị kết án tử oan. Nhờ lặp lại đúng lời Phật mà anh được vua đưa đến đối chứng và thoát chết. Nhân đó Đức Phật nói **Pháp Cú 67: nghiệp nào làm xong mà về sau phải ăn năn, đẫm lệ khóc than lãnh chịu quả, nghiệp ấy vốn là nghiệp không tốt.**

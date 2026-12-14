@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ đăng trên SuttaCentral (ma7/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 2. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 2, kinh số 7 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">世間福經</span> <span class="hanviet-inline">(thế gian phước kinh)</span> (*Kinh Thế Gian Phước*) là kinh thứ bảy của Trung A-hàm. Tại Câu-xá-di ([Kosambī](/tra-cuu/kosambi/)), vườn Cù-sa-la, Tôn giả [Ma-ha Chu-na](/tra-cuu/mahacunda/) hỏi [Đức Phật](/tra-cuu/duc-phat/) có thể nói về phước thế gian được không. Ngài dạy **bảy phước thế gian** (cúng dường phòng xá, giường nệm, y phục, thức ăn...) và **bảy phước xuất thế gian** (nghe tin Như Lai mà hoan hỷ, đến gặp, lễ kính, thọ [Tam quy](/tra-cuu/tam-quy-y/) và giới). Phước ấy như nước sông Hằng chảy về biển, càng đi càng sâu rộng, không đong đếm được. Theo SuttaCentral, **MA7 không có kinh tương đương**, cả Trung Bộ lẫn các bộ Pāḷi khác.

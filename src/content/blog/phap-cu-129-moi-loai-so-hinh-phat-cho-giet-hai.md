@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 129 (Chabbaggiyabhikkhuvatthu); Chú giải
 heroImage: "/images/posts/phap-cu-129-moi-loai-so-hinh-phat-cho-giet-hai-hero-v1.webp"
 heroAlt: "Pháp Cú 129 — các vị tỳ-kheo bên tịnh xá Kỳ Viên, bài học không đánh không giết"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Nhóm Lục quần tỳ-kheo giành chỗ ở đã sửa soạn sẵn của mười bảy vị huynh đệ, không được thì ra tay đánh đập cho đến khi những người kia kêu thét vì sợ. Nghe tiếng, [Đức Phật](/tra-cuu/duc-phat/) chế giới cấm đánh người, rồi dạy bài kệ Pháp Cú 129 tại [Kỳ Viên](/tra-cuu/ky-vien/): **mọi loài đều sợ gậy gộc, đều sợ chết — hãy lấy mình làm thước đo mà đừng giết, cũng đừng xui người giết.**

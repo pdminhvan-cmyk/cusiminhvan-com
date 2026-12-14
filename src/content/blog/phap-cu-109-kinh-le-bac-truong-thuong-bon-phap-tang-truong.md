@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 109 (Āyuvaḍḍhanakumāravatthu); Chú g
 heroImage: "/images/posts/phap-cu-109-kinh-le-bac-truong-thuong-bon-phap-tang-truong-hero-v1.webp"
 heroAlt: "Pháp Cú 109 — chúng Tăng tụng kinh cầu an bên chiếc lều nhỏ, che chở cho đứa bé suốt bảy ngày đêm"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một cậu bé con nhà Bà-la-môn bị tiên đoán chỉ còn sống bảy ngày. Cha mẹ bế con đến cầu cứu [Đức Phật](/tra-cuu/duc-phat/); Ngài dạy dựng lều, thỉnh chúng Tăng tụng kinh cầu an suốt bảy ngày đêm. Qua đêm thứ bảy, con quỷ Dạ-xoa chực chờ không bắt được đứa bé, và nó sống thọ đến một trăm hai mươi tuổi — nên có tên **Āyuvaḍḍhana (Trường Thọ)**. Nhân đó Đức Phật nói kệ Pháp Cú 109: người thường **kính lễ, tôn trọng bậc trưởng thượng** thì bốn pháp tăng trưởng — **thọ mạng, sắc đẹp, an lạc, sức mạnh.**

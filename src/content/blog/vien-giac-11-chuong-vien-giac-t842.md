@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-vien-giac-11-hero-v1.webp"
 heroAlt: "Kinh Viên Giác phần 11/12 - chữ Hán 圓覺章, cảnh thiên nhiên tĩnh lặng, nhãn Đại Thừa"
 source: "CBETA, T17, no. 842 (Phật-đà-đa-la dịch) · Bản Việt HT. Thích Thanh Từ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">圓覺章</span> <span class="hanviet-inline">(Viên Giác chương)</span> Sau mười chương bàn lý và pháp, chương này hướng dẫn rất cụ thể: lập kỳ tu bao lâu, sám hối thế nào, an cư ra sao, và bước đầu của ba pháp Chỉ, Quán, Thiền. Lời dặn lặp đi lặp lại ở mỗi pháp là: những cảnh giới chưa từng nghe trong kinh thì "trọn không được giữ".

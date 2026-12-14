@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 77 (Assajipunabbasukavatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-77-nguoi-khuyen-ngan-dieu-ac-nguoi-lanh-thuong-hero-v1.webp"
 heroAlt: "Pháp Cú 77 — hai vị trưởng lão đến khuyên dạy nhóm tỳ-kheo hư hỏng ở Kīṭāgiri"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ở thị trấn Kīṭāgiri có một nhóm tỳ-kheo tên Assaji-Punabbasuka — từng là học trò của hai vị đại đệ tử, nhưng sống buông thả, trồng hoa sửa kiểng, lấy lòng cư gia để kiếm ăn phi pháp, lại xua đuổi các vị tu hành chân chính. [Đức Phật](/tra-cuu/duc-phat/) sai Tôn giả Xá-lợi-phất và Tôn giả Mục-kiền-liên đến: ai cứng đầu thì trục xuất, ai còn nghe được thì dạy dỗ. Rồi Ngài nói Pháp Cú 77: **người chịu khuyên bảo và ngăn người khác làm ác sẽ được người lành thương mến, chỉ bị kẻ xấu ghét bỏ.**

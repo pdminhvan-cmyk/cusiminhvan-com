@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 8.3 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag8.3/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag8.3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Lần đầu thấy đức Phật, Tôn giả Mahāpanthaka chấn động, bỏ vợ con, tài sản để xuất gia. Ngài nguyện không ngồi nghỉ khi mũi tên tham ái chưa nhổ; tinh tấn như thế, Ngài chứng ba Minh, và lúc rạng đông mới ngồi kiết già, ái đã khô héo.

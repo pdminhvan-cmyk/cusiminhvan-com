@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap253 đến tha-ap262, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap253 đến tha-ap262 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap253 đến tha-ap262"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Thomaka (Tha-ap 253-262)* (<span class="pali">Thomakavagga</span>). Phẩm thứ hai mươi sáu của phần Trưởng Lão (Thomakavagga), gồm 10 ký sự (Tha-ap 253-262): lời tán dương, vật thực dâng Tôn giả Devala, hỏa táng đấng Tự Chủ Ānanda, ba hoa campaka, bảy hoa pāṭali, đôi dép, bó hoa, lá cây của ẩn sĩ, gian nhà lá và hoa aggaja.

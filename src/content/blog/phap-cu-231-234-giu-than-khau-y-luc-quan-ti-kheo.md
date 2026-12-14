@@ -10,6 +10,7 @@ source: "SuttaCentral - Dhammapada 231-234 (Chabbaggiyavatthu); Chú giải Phá
 heroImage: "/images/posts/phap-cu-231-234-giu-than-khau-y-luc-quan-ti-kheo-hero-v1.webp"
 heroAlt: "Pháp Cú 231-234 - tịnh xá Trúc Lâm, vài tỳ-kheo trẻ mang guốc gỗ trên phiến đá, Đức Phật ngồi xa lặng lẽ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Nhóm Lục quần tỳ-kheo mang guốc gỗ, tay cầm gậy, đi tới đi lui rầm rầm trên một phiến đá. [Đức Phật](/tra-cuu/duc-phat/) nghe tiếng ồn, hỏi [Tôn giả A-nan](/tra-cuu/ananda/), rồi dạy: người tu phải kiểm soát hành động, lời nói và ý nghĩ. Pháp Cú 231-234: **giữ thân, giữ lời, giữ ý đừng để phẫn nộ chi phối; bỏ ác, làm lành nơi cả ba cửa - bậc trí là người khéo bảo vệ cả ba nghiệp.**

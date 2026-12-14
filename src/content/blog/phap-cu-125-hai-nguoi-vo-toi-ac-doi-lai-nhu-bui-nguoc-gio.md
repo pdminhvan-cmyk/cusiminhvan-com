@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 125 (Kokasunakhaluddakavatthu); Chú giải
 heroImage: "/images/posts/phap-cu-125-hai-nguoi-vo-toi-ac-doi-lai-nhu-bui-nguoc-gio-hero-v1.webp"
 heroAlt: "Pháp Cú 125 — thợ săn Koka giữa rừng cùng bầy chó săn, vị Tỳ-kheo vô tội đứng bên ngoài không hề hấn"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Thợ săn Koka xua bầy chó cắn một vị Tỳ-kheo đang khất thực mà Ngài không hề làm gì sai. Chiếc y của vị Tỳ-kheo rơi trúng chính hắn, bầy chó tưởng lầm liền vồ lấy chủ, cắn hắn đến chết. [Đức Phật](/tra-cuu/duc-phat/) tại [Kỳ Viên](/tra-cuu/ky-vien/) dạy rằng đây không phải lần đầu Koka hại người vô tội rồi tự diệt, và nói kệ **Pháp Cú 125: xúc phạm người trong sạch, không uế nhiễm, điều ác sẽ dội ngược về kẻ ngu — như nắm bụi tung ngược chiều gió.**

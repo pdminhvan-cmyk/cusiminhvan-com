@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 16 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv16/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv16/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv16"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Atthadassī* (<span class="pali">Atthadassī&shy;buddha&shy;vaṁsa</span>). Đức Phật Atthadassī ra đời ở kiếp Maṇḍa, làm hài lòng mười ngàn thế giới bằng sự Bất Tử. Bồ Tát khi ấy là đạo sĩ tóc bện Susīma, mang hoa cõi trời về cúng dường và được thọ ký còn một ngàn tám trăm kiếp.

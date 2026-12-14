@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 84 (Dhammikattheravatthu); Chú giải Phá
 heroImage: "/images/posts/phap-cu-84-khong-mong-cau-bang-phi-phap-hero-v1.webp"
 heroAlt: "Pháp Cú 84 — vị tỳ-kheo một mình thiền định bên khe nước, buông bỏ mong cầu con cái, tài sản, vương quyền"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một người cư sĩ ở [Xá-vệ (Sāvatthī)](/tra-cuu/savatthi/) muốn xuất gia, bị vợ níu lại hết lần này đến lần khác — "chờ em sinh con đã", "chờ con biết đi đã", "chờ con khôn lớn đã". Cuối cùng ông dứt áo đi tu, chứng [A-la-hán](/tra-cuu/a-la-han/), rồi cả con trai và vợ ông cũng lần lượt đắc đạo. Khi chư tăng bàn rằng ngay cả bậc đã giải thoát vẫn còn chút quyến luyến vợ con, [Đức Phật](/tra-cuu/duc-phat/) nói kệ Pháp Cú 84: **bậc trí không vì mình, vì người mà mong cầu con cái, tài sản, vương quốc bằng đường phi pháp.**

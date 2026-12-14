@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 45 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti45"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Thiền Tịnh* (<span class="pali">Paṭisallānasutta</span>). Kinh khuyên: "hãy sống ưa muốn ẩn dật thiền định, thích thú ẩn dật thiền định, chuyên chú nội tâm tịnh chỉ".

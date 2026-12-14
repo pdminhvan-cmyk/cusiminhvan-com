@@ -12,6 +12,7 @@ source: "GRETIL (Buescher 2007; DSBC theo Lévi 1925); CBETA T1585, T1586, T1587
 heroImage: "/images/posts/duy-thuc-phan-trimsika-9-16-hero-v1.webp"
 heroAlt: "Thẻ tiêu đề Duy Thức Tam Thập Tụng từ Phạn văn (3) - Duy Thức từ nguyên bản Phạn, kèm tên luận chữ Devanagari và IAST"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tụng 9–14 liệt kê các tâm sở đi cùng sáu thức (so với [tâm sở trong A-tì-đàm](/tra-cuu/tam-so-52/)). Tụng 15–16 nói năm thức khởi nương nơi “thức căn bản” như sóng trên nước, còn ý thức khởi mọi lúc trừ năm trường hợp vô tâm.

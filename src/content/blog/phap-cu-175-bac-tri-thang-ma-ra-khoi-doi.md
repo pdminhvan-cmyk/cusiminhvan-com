@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 175 (Tiṁsabhikkhuvatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-175-bac-tri-thang-ma-ra-khoi-doi-hero-v1.webp"
 heroAlt: "Pháp Cú 175 — đàn thiên nga bay theo lối mặt trời trên không, biểu tượng bậc trí vượt khỏi thế gian"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ba mươi vị tỳ-kheo đến hầu [Đức Phật](/tra-cuu/duc-phat/) tại [Kỳ Viên](/tra-cuu/ky-vien/); nghe pháp xong, cả ba mươi vị chứng [A-la-hán](/tra-cuu/a-la-han/) ngay tại chỗ rồi dùng thần lực theo đường hư không trở về trú xứ. Nhân một con hạc bay ngang trời, Đức Phật nói Pháp Cú 175: như thiên nga bay lối mặt trời, bậc có thần thông bay giữa hư không — **bậc trí thắng Ma vương cùng quân binh của nó mà được dẫn ra khỏi thế gian.**

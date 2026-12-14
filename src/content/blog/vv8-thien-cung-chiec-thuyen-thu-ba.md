@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 8 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv8/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Chiếc Thuyền thứ ba* (<span class="pali">Tatiyanāvāvimānavatthu</span>). Khác Vv 6-7, nàng tiên "hoan hỷ khi được chính đấng Toàn Giác hỏi đến". Lời kết của nàng: "Quả báo này của con là của nghiệp ấy. Đức Phật đã uống nước vì sự lợi ích (của con)."

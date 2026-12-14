@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn149-hero-v3.webp"
 heroAlt: "Một vị Tỷ-kheo tĩnh toạ, sáu căn thu nhiếp trước sắc – thanh – hương – vị – xúc – pháp — Đại Kinh Sáu Xứ, MN149"
 source: "SuttaCentral — MN 149 (Mahāsaḷāyatanika Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), tinh xá ông [Cấp Cô Độc](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) giảng "Đại Kinh Sáu Xứ" cho các Tỷ-kheo. Ngài mổ xẻ từng [xứ](/tra-cuu/sau-xuc-xu/) trong sáu xứ — mắt, tai, mũi, lưỡi, thân, ý — thành năm thành phần: căn, cảnh (đối tượng), thức, xúc, và [cảm thọ](/tra-cuu/tho-vedana/) do xúc sinh. Với mỗi xứ, Ngài nêu **hai chiều**: nếu *không* thấy biết như thật thì sinh ái trước, [năm thủ uẩn](/tra-cuu/ngu-uan/) chất chồng, ái tăng trưởng, thân–tâm khổ; nếu *thấy biết* như thật thì không ái trước, năm thủ uẩn tàn diệt, ái đoạn tận, thân–tâm lạc. Khi thấy biết như vậy, [Thánh đạo Tám ngành](/tra-cuu/bat-chanh-dao/) tự đi đến viên mãn, kéo theo cả bảy nhóm — **ba mươi bảy phẩm trợ đạo** — và [Chỉ với Quán](/tra-cuu/chi-quan/) chuyển vận song hành. Cuối cùng Phật chốt **bốn phận sự của thượng trí**: liễu tri năm thủ uẩn, đoạn tận vô minh và hữu ái, tu tập Chỉ–Quán, chứng ngộ minh và giải thoát.

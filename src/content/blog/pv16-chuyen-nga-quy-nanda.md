@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 16 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv16/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv16/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv16"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Nandā* (<span class="pali">Nandāpetivatthu</span>). Người chồng thấy một nữ ngạ quỷ "đen đủi, có vóc dáng xấu xí", nàng nói: "Này Nandasena, tôi là Nandā, trước đây tôi đã là vợ của ông." Nàng từ chối tấm choàng trao tay, xin chồng cúng dường các vị tỳ khưu "đầy đủ giới hạnh" rồi hồi hướng.

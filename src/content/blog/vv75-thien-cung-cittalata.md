@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 75 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 75." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv75/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv75"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Cittalatā* (<span class="pali">Cittalatā<wbr>vimānavatthu</span>). Thiên tử đáp: "Tôi, khi là con người ở cõi nhân loại, đã là người làm công nghèo khó, khốn khổ, không nơi nhờ cậy, và tôi đã phụng dưỡng mẹ cha già nua."

@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 200 (Māravatthu); Chú giải Pháp Cú"
 heroImage: "/images/posts/phap-cu-200-vui-thay-song-khong-so-huu-nuoi-than-bang-hy-lac-hero-v1.webp"
 heroAlt: "Pháp Cú 200 — Đức Phật ôm bát rỗng rời ngôi làng bà-la-môn, dáng an nhiên trước Ma vương"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** [Ma vương](/tra-cuu/ma-vuong/) nhập vào cả dân một làng bà-la-môn, khiến [Đức Phật](/tra-cuu/duc-phat/) đi khất thực mà không xin được một muỗng cơm, phải ôm bát rỗng rời làng. Ma vương tưởng Ngài phải khổ vì đói, nhưng Phật đáp: dù bị quấy phá, Ta vẫn an lạc như chư thiên Quang Âm. Rồi Ngài nói kệ Pháp Cú 200: **vui thay, người sống mà không có gì để gọi là của mình — họ nuôi thân bằng hỷ lạc.**

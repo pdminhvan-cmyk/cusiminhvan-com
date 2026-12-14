@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 17 (Devadattavatthu); Chú giải Pháp Cú
 heroImage: "/images/posts/phap-cu-17-ke-lam-ac-bi-nung-nau-hai-doi-hero-v1.webp"
 heroAlt: "Pháp Cú 17 — một hình bóng đơn độc chìm trong lửa nung của hối hận, biểu tượng cho kẻ làm ác bị dày vò cả hai đời"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** [Đề-bà-đạt-đa](/tra-cuu/devadatta/) xuất gia cùng các vương tử họ Thích, nhưng vì ganh lợi dưỡng mà sinh ác tâm: đòi [Đức Phật](/tra-cuu/duc-phat/) giao Tăng đoàn cho mình, bị từ chối liền quay sang mưu hại Ngài và phá hoà hợp chúng Tăng. Chuỗi ác nghiệp ấy kết thúc bằng việc đất nứt nuốt ông, đoạ [địa ngục](/tra-cuu/dia-nguc/). Nhân chuyện này, Đức Phật nói kệ Pháp Cú 17: **người làm ác bị nung nấu ngay đời này, lại nung nấu ở đời sau — thấy việc ác mình làm mà day dứt, rồi khi sa vào cõi dữ còn bị thiêu đốt hơn nữa.**

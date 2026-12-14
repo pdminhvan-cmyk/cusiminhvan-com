@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 16.9 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag16.9/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag16.9/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Anuruddha bỏ đời vương tử dòng Sakya, đi nhặt vải bị quăng bỏ may y. Đức Phật biết suy tư của Ngài, đến bằng thân do ý tạo, dạy pháp không chướng ngại. Ngài kể năm mươi lăm năm không nằm, chứng Thiên nhãn, nhớ đời trước, chứng kiến đức Phật viên tịch, và biết mình sẽ Niết-bàn ở làng Veḷuva.

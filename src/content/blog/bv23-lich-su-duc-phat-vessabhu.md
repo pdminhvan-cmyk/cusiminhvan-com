@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 23 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv23/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv23/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv23"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Vessabhū* (<span class="pali">Vessabhū&shy;buddha&shy;vaṁsa</span>). Đức Phật Vessabhū ra đời ở kiếp Maṇḍa, thành đạo "ví như con long tượng (được tự do) sau khi đã giật đứt xích xiềng". Bồ Tát khi ấy là vị Sát-đế-lỵ Sudassana, làm đại thí rồi xuất gia, được thọ ký còn ba mươi mốt kiếp.

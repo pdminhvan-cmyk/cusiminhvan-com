@@ -15,6 +15,7 @@ faq:
   - { q: "Tướng chân thật được hiểu thế nào?", a: "Là khi biết đúng về ba tự tánh thì các kiến chấp tăng ích và tổn giảm đối với pháp, người, năng thủ, sở thủ, có và không đều không còn khởi lên." }
 source: "CBETA, T31, no. 1600 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) - bản dịch của site; tụng Phạn GRETIL"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">真實唯有十</span> <span class="hanviet-inline">(chân thật duy hữu thập)</span> Phẩm thứ ba của *Biện trung biên luận* liệt kê mười thứ chân thật, lấy ba tự tánh làm gốc, và giải thích tướng chân thật là trạng thái không còn khởi các kiến chấp thêm bớt.

@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 19 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv19/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv19/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv19"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Lakhumā* (<span class="pali">Lakhumāvimānavatthu</span>). Lakhumā kể: "Ra khỏi cửa thành Kevaṭṭa, đã là chỗ trú ngụ của tôi." Khi các bậc Thinh Văn du hành ở đó, "tôi đã bố thí cơm, bánh kem, rau tươi, cháo chua mặn, với tâm ý thanh tịnh ở những con người chính trực."

@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 130 (Chabbaggiyavatthu); Chú giải Pháp 
 heroImage: "/images/posts/phap-cu-130-moi-loai-quy-mang-song-cho-giet-hai-hero-v1.webp"
 heroAlt: "Pháp Cú 130 — bàn tay buông gậy xuống trước một sinh linh đang run sợ, tinh thần bất hại"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Nhóm Lục quần tỳ-kheo lại gây chuyện: họ tấn công nhóm mười bảy vị huynh đệ, và lần này nhóm kia đáp lại bằng cử chỉ đe dọa. [Đức Phật](/tra-cuu/duc-phat/) nghe tiếng ồn tại [Kỳ Viên](/tra-cuu/ky-vien/), chế giới cấm, rồi nhắc một điều rất giản dị: **cũng như ta, ai cũng run sợ trước gậy gộc và ai cũng ham sống.** Lấy mình mà suy ra người, thì không nỡ đánh, không nỡ giết. Đó là lõi của Pháp Cú 130.

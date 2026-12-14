@@ -15,6 +15,7 @@ faq:
   - { q: "Snp 2.3 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, có các bản tương đương trong Jātaka (Ja 363), Pháp Cú 205, Udānavarga và Xuất Diệu Kinh (T212, T213). Pháp Cú 205 đã có bài trên site." }
 source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp2.3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Hổ Thẹn* (<span class="pali">Hirisutta</span>) chỉ có năm kệ, bàn về tình bạn. Kẻ không phải bạn là kẻ "nói mà không làm"; bạn thật là người "không bị chia cắt bởi những kẻ khác." Kệ cuối trùng ý với Pháp Cú 205 về hương vị ẩn cư.

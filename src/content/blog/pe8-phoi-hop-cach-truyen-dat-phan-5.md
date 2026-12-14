@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Phối Hợp Cách Truyền Đạt (phần 5)* (<span class="pali">Hāra&shy;sampāta</span>). Phần 5 là mục 7-6 của bản Việt: giải câu kệ "Bên trên, bên dưới, khắp mọi nơi, vị đã được giải thoát…" (Ud 7.1). Bên trên là tương lai, bên dưới là quá khứ; thân kiến được chia thành thường kiến và đoạn kiến. Vị không nhận thấy "Tôi là cái này" dứt bỏ ba kiết sử do thấy, chứng Nhập Lưu theo ba hạng tùy quyền mạnh hay yếu.

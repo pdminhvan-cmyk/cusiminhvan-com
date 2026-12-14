@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 75 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti75"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Hạn Hán* (<span class="pali">Avuṭṭhikasutta</span>). Ba hạng người: "Hạng người như hạn hán, hạng người như chỉ mưa trong địa phương và hạng người như mưa đổ xuống khắp tất cả."

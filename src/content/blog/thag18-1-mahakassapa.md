@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 18.1 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag18.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag18.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Mahākassapa dạy tránh đồ chúng và sự tôn vinh. Ngài kể đã thọ vắt cơm của người cùi mà không ghê tởm, sống với cơm khất thực, thuốc nước tiểu, gốc cây, y phấn tảo; trèo núi đá tham thiền, ca ngợi núi rừng hơn nhạc năm loại; răn kẻ tự kiêu như khỉ khoác da sư tử, và tự nhận nổi bật về hạnh đầu-đà.

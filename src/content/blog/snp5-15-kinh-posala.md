@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 5.15 có kinh tương đương không?", a: "Theo /api/parallels: chỉ có các đoạn giải thích trong Cūḷaniddesa, không có kinh tương đương trọn bài." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp5.15"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Posāla* (<span class="pali">Posālasutta</span>). Bốn bài kệ về vị đã vượt sắc tưởng: "Sau khi biết được nguồn sanh khởi của Vô sở hữu xứ, (biết được) ‘vui thích là sự ràng buộc,’ sau khi biết rõ điều ấy như vậy, từ đó nhìn thấy rõ nơi ấy".

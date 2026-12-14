@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 21.1 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag21.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag21.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Vaṅgīsa kể những suy tầm dục vọng quấy rối buổi đầu xuất gia, tự răn ngã mạn, xin Tôn giả Ānanda chỉ cách dập lửa dục. Ngài dạy lời khéo nói, ca ngợi Tôn giả Sāriputta, Koṇḍañña, Moggallāna và đức Phật, kể đời mình từ nhà thơ đến Tam Minh, rồi hỏi về thầy Nigrodhakappa đã Niết Bàn.

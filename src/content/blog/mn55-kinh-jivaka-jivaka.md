@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn55-hero-v1.webp"
 heroAlt: "Lương y Jīvaka thưa hỏi Đức Phật trong rừng xoài ở Vương Xá — Kinh Jīvaka, MN55"
 source: "SuttaCentral — MN 55 (Jīvakasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Vương Xá](/tra-cuu/rajagaha/), trong rừng xoài của chính mình, lương y [Jīvaka Komārabhacca](/tra-cuu/jivaka/) thưa với [Đức Phật](/tra-cuu/duc-phat/) một lời đồn: người ta giết sinh vật vì Sa-môn Gotama, và Ngài biết thế vẫn thọ dụng. Đức Phật bác bỏ, nói những ai đồn như vậy là xuyên tạc, rồi nêu quy tắc **tam tịnh nhục**: thịt **không** được thọ dụng trong **ba trường hợp** — thấy, nghe, nghi con vật bị giết vì mình; và **được** thọ dụng trong ba trường hợp ngược lại. Ngài lấy hình ảnh vị Tỳ-kheo an trú **bốn phạm trú** (từ, bi, hỷ, xả), thọ dụng khất thực với tâm không tham nên ăn "món không lỗi lầm", không hại mình hại người. Jīvaka nhận ra Thế Tôn mới thật là bậc "trú [từ bi](/tra-cuu/tu-bi/)" — vì tham, sân, si đã bị đoạn tận gốc. Cuối cùng Đức Phật dạy: chính **người giết** hại sinh vật vì [Như Lai](/tra-cuu/nhu-lai/) hay đệ tử mới chất chứa phi công đức do **năm nguyên nhân**. Nghe xong, Jīvaka xin quy y [Tam Bảo](/tra-cuu/tam-bao/) trọn đời.

@@ -15,6 +15,7 @@ faq:
   - { q: "Vì sao bài không có bản Việt kệ 223?", a: "Trang TTPV 29-01-08 có Pāḷi kệ 223 nhưng không có câu Việt tương ứng của Ngài Tỳ khưu Indacanda. Vì không trích từ trí nhớ, bài dừng ở kệ 222. SuttaCentral không ghi kinh tương đương cho Snp 1.12." }
 source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp1.12"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Hiền Trí* (<span class="pali">Munisutta</span>) mở bằng kệ: "Sợ hãi sanh ra từ sự thân thiết, bụi bặm sanh ra từ nhà ở. Không nhà ở, không thân thiết, quả thật điều ấy là quan điểm của bậc hiền trí." Đây là kinh cuối của Phẩm Rắn.

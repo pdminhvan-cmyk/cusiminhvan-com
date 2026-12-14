@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 311-313 (Dubbacabhikkhuvatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-311-313-nhu-co-sa-vung-nam-dut-tay-hero-v1.webp"
 heroAlt: "Pháp Cú 311-313 - một bàn tay nắm vụng ngọn cỏ sắc giữa đồng, gần đó hai vị tỳ-kheo đứng nói chuyện"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị tỳ-kheo tự phụ coi nhẹ lỗi làm đứt cỏ, còn nhổ cả bụi cỏ. [Đức Phật](/tra-cuu/duc-phat/) dạy: **như cỏ sa nắm vụng thì đứt tay, hạnh sa-môn tà vạy thì đọa địa ngục; đời tu lỏng lẻo không có quả lớn; việc cần làm phải làm hết sức, xuất gia mà phóng đãng chỉ tăng thêm bụi đời.**

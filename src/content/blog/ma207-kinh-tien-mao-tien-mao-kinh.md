@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma207-hero-v1.webp"
 heroAlt: "Đức Phật đến thăm du sĩ Tiễn Mao ở rừng Khổng Tước, Vương Xá — Kinh Tiễn Mao, MA207"
 source: "SuttaCentral — Trung A-hàm 207 (箭毛經, Taishō T26, tr. 781b–783c), bản Hán Taishō + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Rājagaha](/tra-cuu/rajagaha/) (Vương Xá), buổi khất thực sáng sớm, [Đức Phật](/tra-cuu/duc-phat/) ghé vườn Dị học ở rừng Khổng Tước, nơi du sĩ Tiễn Mao (<span class="han">箭毛</span>, tức [Sakuludāyī](/tra-cuu/sakuludayi/)) đang ngồi giữa một hội chúng ồn ào. Tiễn Mao thuật lại cuộc bàn tán ở học đường Câu-tát-la: trong [sáu vị tổ sư ngoại đạo](/tra-cuu/nigantha-nataputta/) và Sa-môn Cù-đàm, ai được đệ tử thật lòng kính? Khi được hỏi, Tiễn Mao đoán Thế Tôn được quý vì **năm hạnh khổ**: biết đủ y thô, biết đủ ăn thô, ăn ít, biết đủ chỗ nằm thô, tĩnh tọa. Thế Tôn **bác cả năm** — vì có đệ tử còn khổ hạnh hơn Ngài, mà chính Ngài đôi khi lại thọ dụng đầy đủ. Rồi Ngài nêu **năm pháp thật**: vô thượng giới, vô thượng trí tuệ, vô thượng tri kiến, giải đáp [Tứ Thánh đế](/tra-cuu/tu-dieu-de/) cho người chán mũi tên ái dục, và dạy chứng túc mạng trí cùng [lậu tận trí](/tra-cuu/lau-hoac/). Cuối kinh, Tiễn Mao quy y làm Ưu-bà-tắc.

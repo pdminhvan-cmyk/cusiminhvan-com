@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn73-hero-v1.webp"
 heroAlt: "Du sĩ Vaccaghotta thỉnh pháp bên Đức Phật ở Trúc Lâm — Đại kinh Vaccaghotta, MN73"
 source: "SuttaCentral — MN 73 (Mahāvacchasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Du sĩ ngoại đạo [Vacchagotta](/tra-cuu/vacchagotta/) đến [Trúc Lâm](/tra-cuu/veluvana/) ở [Vương Xá](/tra-cuu/rajagaha/) xin [Đức Phật](/tra-cuu/duc-phat/) giảng **vắn tắt** điều thiện và bất thiện. Phật nêu **ba gốc** (tham–sân–si) rồi **mười nghiệp** ([thập thiện nghiệp đạo](/tra-cuu/thap-thien-nghiep-dao/)), và dạy: khi đoạn tận ái thì thành [A-la-hán](/tra-cuu/a-la-han/). Vaccha hỏi dồn **sáu câu** — có đệ tử nào là Tỳ-kheo, Tỳ-kheo-ni, nam/nữ cư sĩ đã chứng quả chưa — Phật đáp "không chỉ năm trăm mà còn nhiều hơn". Nghe vậy ông ví hội chúng như sông Hằng xuôi về [Niết-bàn](/tra-cuu/niet-ban/), quy y Tam Bảo và xin xuất gia, tình nguyện biệt trú **bốn năm**. Nửa tháng sau ông đã chứng trí [bậc hữu học](/tra-cuu/sekha/); Phật dạy tu thêm [chỉ và quán](/tra-cuu/chi-quan/) để mở **sáu thắng trí**. Chẳng bao lâu Vaccha đắc A-la-hán, [tam minh](/tra-cuu/tam-minh/); ông nhắn qua các Tỳ-kheo "con đã hầu hạ Thế Tôn" — lời tuyên bố kín đáo mà Phật xác nhận.

@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 61 (Mahākassapasaddhivihārikavatthu); Ch�
 heroImage: "/images/posts/phap-cu-61-khong-ban-tot-hon-thi-di-mot-minh-hero-v1.webp"
 heroAlt: "Pháp Cú 61 — một vị sa-môn một mình đi vào rừng vắng, chọn độc cư thay vì bạn đồng hành kém cỏi"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Đại Ca-diếp có hai đệ tử theo hầu — một người siêng năng thật thà, một người lười biếng dối trá hay cướp công bạn. Bị quở trách hai lần, kẻ ngỗ nghịch sinh tâm thù hận, đập phá và đốt cháy thảo am của thầy rồi bỏ đi. Nghe kể lại, [Đức Phật](/tra-cuu/duc-phat/) dạy: ở chung với một người ngu như thế, **thà sống một mình còn hơn** — và nói bài kệ Pháp Cú 61.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.4.2, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.4.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Vì Sao Cần Hạnh Từ Khước (Phần 2)* (<span class="pali">Dhutaṅga&shy;pañha</span>). Vua vặn: nếu cư sĩ chứng ngộ được thì hạnh từ khước để làm gì, như bệnh tự khỏi thì cần gì thuốc. Nāgasena kể hai mươi tám đức tính của hạnh từ khước, mười tám đức tính của người thực hành đúng và mười hạng người xứng đáng. Rồi Ngài đáp: cư sĩ chứng ngộ đều đã tu hạnh từ khước ở đời trước, như người cung thủ phải tập trước ở phòng huấn luyện.

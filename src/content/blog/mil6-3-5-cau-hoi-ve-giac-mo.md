@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.3.5, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.3.5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Giấc Mơ* (<span class="pali">Supina&shy;pañha</span>). Vua hỏi giấc mơ là gì. Nagasena: là điềm báo hiệu đến gần lãnh vực của tâm; có sáu loại giấc mơ, chỉ loại do điềm báo là thật. Tâm không tự đi tìm điềm, cũng không tự biết ý nghĩa. Người mơ không phải lúc ngủ say hay lúc thức, mà ở khoảng thiu thiu ngủ, trước khi tâm rơi vào luồng hộ kiếp.

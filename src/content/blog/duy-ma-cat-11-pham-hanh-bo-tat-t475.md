@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-duy-ma-cat-11-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 11/13 - chữ Hán 菩薩行品, con đường quanh co dẫn về thôn xóm, nhãn Đại Thừa"
 source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">菩薩行品</span> <span class="hanviet-inline">(Bồ Tát Hạnh phẩm)</span> Cả hội theo Duy-ma-cật về vườn Am-la gặp Phật. Phật nói với A-nan: có cõi làm Phật sự bằng ánh sáng, bằng cơm ăn, bằng hư không, thậm chí bằng sự im lặng; mọi cử chỉ của chư Phật đều là Phật sự. Trước khi về, các Bồ-tát cõi Chúng Hương xin một lời dạy, và được trao pháp môn "không tận hữu vi, không trụ vô vi".

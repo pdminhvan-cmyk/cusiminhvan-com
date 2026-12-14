@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma186-hero-v1.webp"
 heroAlt: "Đức Phật dạy chư Tỳ-kheo cách cầu giải (tìm hiểu) Như Lai qua cái thấy và cái nghe — Kinh Cầu Giải, Trung A-hàm 186"
 source: "SuttaCentral — MA 186 求解經 (Taishō T26, tr. 731b–732a) + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">求解經</span> <span class="hanviet-inline">(cầu giải kinh)</span> (*Kinh Cầu Giải*) là bài **Trung A-hàm 186** của Hán tạng, tương đương [Kinh Tư Sát (MN47)](/blog/mn47-kinh-tu-sat-vimamsaka/). Tại nước [Câu-lâu (Kuru)](/tra-cuu/kuru/), đô ấp [Kiếm-ma-sắt-đàm](/tra-cuu/kammasadhamma/), [Đức Phật](/tra-cuu/duc-phat/) đặt cho chư Tỳ-kheo một câu hỏi rất thực: khi chưa biết được tâm người khác, làm sao **cầu giải [Như Lai](/tra-cuu/nhu-lai/)** — tìm hiểu để biết Ngài có thật là bậc Chánh Đẳng Giác? Ngài dạy tìm hiểu qua **hai sự kiện**: sắc được mắt biết và tiếng được tai nghe, rồi lần lượt qua **năm bước**: nơi vị ấy có pháp ô nhiễm không, pháp hỗn tạp không, pháp bạch tịnh không, thực hành đã lâu dài hay chỉ tạm thời, và nhập thiền có vì danh dự lợi dưỡng không. Quan sát bên ngoài chưa đủ, còn phải **hỏi thẳng chính Như Lai** rằng các pháp ấy có thể diệt tận không — Như Lai đáp mình đã nhổ sạch gốc rễ pháp ô nhiễm. Nhờ đến gần nghe pháp "cao siêu càng lúc càng cao siêu", người đệ tử khởi lòng tịnh tín. Lòng tin dựng trên gốc rễ như thế gọi là **tín tương ưng với trí bất hoại**, không một Sa-môn, Phạm chí, chư thiên hay [Ma](/tra-cuu/ma-vuong/) nào tước đoạt nổi.

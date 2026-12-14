@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 82 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti82"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Tiếng Chư Thiên* (<span class="pali">Devasaddasutta</span>). Khi Thánh đệ tử xuất gia, chư Thiên nói: "Vị Thánh đệ tử này nghĩ đến chiến đấu với Ác ma".

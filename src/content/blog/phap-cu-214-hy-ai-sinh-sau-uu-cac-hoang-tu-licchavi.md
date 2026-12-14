@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 214 (Licchavīvatthu); Chú giải Pháp Cú"
 heroImage: "/images/posts/phap-cu-214-hy-ai-sinh-sau-uu-cac-hoang-tu-licchavi-hero-v1.webp"
 heroAlt: "Pháp Cú 214 - các hoàng tử Licchavī trang sức lộng lẫy đi dự hội ở Vesāli"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Buổi sáng các hoàng tử Licchavī rực rỡ như chư thiên; trên đường dự hội, vì tranh một kỹ nữ mà đánh nhau đổ máu. Pháp Cú 214: **hỷ ái sinh sầu ưu, hỷ ái sinh sợ hãi; ai giải thoát hỷ ái, không sầu, đâu sợ hãi?**

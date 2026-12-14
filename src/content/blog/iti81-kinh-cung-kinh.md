@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 81 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti81"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Cung Kính* (<span class="pali">Sakkārasutta</span>). Đức Phật nói Ngài đã thấy chúng sanh "bị cung kính chinh phục", bị không cung kính chinh phục, hoặc bị cả hai, rồi sanh vào cõi dữ.

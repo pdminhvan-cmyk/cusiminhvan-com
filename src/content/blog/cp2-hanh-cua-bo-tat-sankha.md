@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 2 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp2/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Saṅkha* (<span class="pali">Saṅkha&shy;cariya</span>). Bà-la-môn Saṅkha định vượt biển, trên đường gặp một vị Phật Độc Giác đi trên đất nóng. Thấy đó là phước điền, Bồ-tát cởi dép, đảnh lễ, cúng dường dù và dép, dù thân mình mảnh mai hơn vị ấy gấp trăm lần.

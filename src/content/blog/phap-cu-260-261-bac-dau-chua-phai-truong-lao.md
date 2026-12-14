@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 260-261 (Lakuṇḍakabhaddiyattheravatthu); 
 heroImage: "/images/posts/phap-cu-260-261-bac-dau-chua-phai-truong-lao-hero-v1.webp"
 heroAlt: "Pháp Cú 260-261 - một vị tỳ-kheo dáng nhỏ bé bước ra khỏi tịnh thất, ba mươi vị tỳ-kheo từ rừng đến nhìn theo"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ba mươi vị tỳ-kheo rừng tưởng Tôn giả Lakuṇṭaka Bhaddiya chỉ là một Sa-di vì dáng nhỏ, trông trẻ. [Đức Phật](/tra-cuu/duc-phat/) dạy: **tóc bạc, tuổi cao chưa làm nên trưởng lão; ai chân thật, đúng pháp, không hại, biết chế phục, không cấu uế mới xứng danh Trưởng lão.**

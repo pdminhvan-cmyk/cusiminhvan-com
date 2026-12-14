@@ -16,6 +16,7 @@ faq:
   - { q: "Tu từ tâm thì nghiệp cũ ra sao?", a: "Theo kinh, khi tâm đã được tu tập rộng lớn vô lượng, nghiệp bất thiện tạo trước kia không thể lôi kéo, không làm nhơ được; quả của chúng có thể chịu trong đời này chứ không theo đến đời sau. Người tu như vậy chắc chắn chứng A-na-hàm hoặc cao hơn." }
 source: "CBETA T26 (Trung A-hàm), quyển 3, kinh số 15 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN10.217 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">思經</span> <span class="hanviet-inline">(tư (tai, tứ) kinh)</span> (*Kinh Tư*, kinh về tác ý) là kinh thứ năm của phẩm Nghiệp tương ứng. [Đức Phật](/tra-cuu/duc-phat/) dạy: [nghiệp](/tra-cuu/nghiep/) cố ý tạo thì nhất định chịu quả, đời này hoặc đời sau. Ngài kể [mười nghiệp](/tra-cuu/thap-thien-nghiep-dao/) bất thiện: ba của thân, bốn của miệng, ba của ý. Rồi Ngài dạy vị Thánh đệ tử tu [tâm từ vô lượng](/tra-cuu/tu-vo-luong-tam/) cho đến tâm xả, để nghiệp cũ không còn kéo đi được. Kinh tương đương AN10.217; **không có kinh Trung Bộ tương đương**.

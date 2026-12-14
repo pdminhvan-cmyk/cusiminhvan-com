@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja151 đến ja160). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02a.htm; Pāḷi Mahāsaṅgīti ja151 đến ja160 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Cứng Rắn, Ja 151-160* (<span class="pali">Daḷhavagga</span>). Phẩm đầu tiên của Nhóm Hai Kệ Ngôn: mười chuyện, phần lớn mỗi chuyện hai bài kệ, riêng chuyện Con Công (Ja 159) có bốn. Các bài kệ nói về cách vua trị người, lấy không giận thắng giận, làm vội thì bỏng, tiếng rống sư tử, lời chúc thọ, người bạn yếu mà trung thành, và bài hộ trì của con công.

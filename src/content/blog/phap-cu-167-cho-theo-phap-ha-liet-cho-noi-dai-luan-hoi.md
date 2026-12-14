@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 167 (Daharabhikkhuvatthu); Chú giải Phá
 heroImage: "/images/posts/phap-cu-167-cho-theo-phap-ha-liet-cho-noi-dai-luan-hoi-hero-v1.webp"
 heroAlt: "Pháp Cú 167 — vị tỳ-kheo trẻ bên bát nước trong, một nụ cười thoáng qua trở thành bài học về pháp hạ liệt"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị tỳ-kheo trẻ đến thọ cháo ở nhà bà [Visākhā](/tra-cuu/visakha/); cô cháu gái soi mặt trong gáo nước rồi mỉm cười, thầy tưởng cô cười với mình nên cười đáp lại — và từ một nụ cười nhỏ, cãi vã nổ ra. [Đức Phật](/tra-cuu/duc-phat/) không bênh ai, chỉ nói thẳng với thầy: nụ cười hướng về dục lạc ấy là **pháp hạ liệt**. Rồi Ngài đọc Pháp Cú 167: **chớ theo pháp hạ liệt, chớ sống phóng dật, chớ tin tà kiến, đừng làm kẻ nối dài thế gian (kéo dài luân hồi).**

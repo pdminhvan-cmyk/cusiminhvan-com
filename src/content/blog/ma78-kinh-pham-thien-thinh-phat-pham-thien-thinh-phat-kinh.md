@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma78-hero-v1.webp"
 heroAlt: "Đức Phật hiện giữa cõi trời Phạm thiên rực sáng, đối diện Phạm thiên và Ma Ba-tuần giả dạng quyến thuộc — Kinh Phạm Thiên Thỉnh Phật, Trung A-hàm 78"
 source: "SuttaCentral — MA 78 梵天請佛經 (Taishō T26, tr. 547a–549b) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">梵天請佛經</span> <span class="hanviet-inline">(Phạm Thiên Thỉnh Phật kinh)</span> (*Kinh Phạm Thiên Thỉnh Phật*) là bài **Trung A-hàm 78** của Hán tạng, tương đương [Kinh Phạm Thiên Cầu Thỉnh (MN49)](/blog/mn49-kinh-pham-thien-cau-thinh-brahmanimantanika/). Tại [Xá-vệ](/tra-cuu/savatthi/), một **Phạm thiên** khởi tà kiến rằng cõi mình là thường hữu, không hoại diệt, là lối xuất ly tối hậu; [Đức Phật](/tra-cuu/duc-phat/) lên tận cõi trời Phạm, bảo vị ấy đang mang **vô minh**. [Ma Ba-tuần](/tra-cuu/ma-vuong/) trà trộn giả làm quyến thuộc Phạm thiên để ép Ngài vâng lời, nhưng bị gọi đúng tên. Qua ba lần thỉnh – ba lần bác, hai bên tranh biện về **tám sự kiện** (đất, nước, lửa, gió, quỷ thần, Chư Thiên, Sanh chủ, Phạm thiên), về **ba loại trời**, và về chỗ khác nhau giữa "chấp đất là ta" với "biết đất mà không chấp". Cuối cùng Phạm thiên cố ẩn thân mà không được, còn Thế Tôn phóng hào quang ẩn hình chỉ để tiếng; Ma vương can ngăn lần nữa và Ngài đáp mình là bậc Sa-môn, A-la-hán, Đẳng chánh giác **thật**. Vì có lời thỉnh của Phạm thiên và sự chống đối của Ma, kinh mang tên "Phạm thiên thỉnh Phật".

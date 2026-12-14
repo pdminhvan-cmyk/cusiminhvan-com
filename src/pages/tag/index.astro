@@ -1,9 +1,10 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
-import { slugify, collectTags } from '../../utils';
+import { slugify, collectTags, tagPageSlugs } from '../../utils';
 
 const posts = await getCollection('blog', ({ data }) => !data.draft);
+const keep = tagPageSlugs(posts);
 const groups: Record<string, Map<string, { label: string; count: number }>> = {
   'Tác phẩm': new Map(), 'Tác giả': new Map(), 'Chủ đề': new Map(),
 };
@@ -11,6 +12,7 @@ for (const post of posts) {
   for (const { label, kind } of collectTags(post.data)) {
     const g = groups[kind];
     const slug = slugify(label);
+    if (!keep.has(slug)) continue;
     if (!g.has(slug)) g.set(slug, { label, count: 0 });
     g.get(slug)!.count++;
   }

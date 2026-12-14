@@ -10,6 +10,7 @@ source: "SuttaCentral - Dhammapada 222 (Aññatarabhikkhuvatthu); Chú giải Ph
 heroImage: "/images/posts/phap-cu-222-chan-phan-no-nhu-dung-xe-dang-lan-hero-v1.webp"
 heroAlt: "Pháp Cú 222 - nữ thần cây ôm đứa con nhỏ, đứng trước vị Tỳ-kheo cầm rìu dưới gốc cây lớn"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị Tỳ-kheo ở Āḷavī chặt cây làm chỗ ở, lỡ tay chém đứt cánh tay đứa con của nữ thần cây. Bà giơ tay định đánh chết thầy, rồi kìm lại được và đi tìm [Đức Phật](/tra-cuu/duc-phat/). Pháp Cú 222: **ai chận được phẫn nộ như dừng xe đang lăn, Ta gọi là người đánh xe; kẻ khác chỉ cầm cương hờ.**

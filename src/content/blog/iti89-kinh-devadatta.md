@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 89 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti89"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Devadatta* (<span class="pali">Devadattasutta</span>). Đức Phật nói Devadatta, "bị chinh phục bởi ba phi diệu pháp", đã rơi vào địa ngục, "trú cả kiếp ở đây, không thể cứu chữa".

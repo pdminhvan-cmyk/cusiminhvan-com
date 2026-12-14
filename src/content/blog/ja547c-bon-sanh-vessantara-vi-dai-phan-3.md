@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja547). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/TTPV/34_Ja_III.pdf; Pāḷi Mahāsaṅgīti ja547 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Vessantara Vĩ Đại (phần 3), Ja 547c* (<span class="pali">Vessantarajātaka</span>). Phần 3 của chuyện Vessantara (kệ 6551-6728). Hai đứa trẻ Jāli và Kaṇhājinā trốn xuống hồ sen, rồi nghe lời cha bước lên; Vessantara bố thí hai con cho lão Jūjaka. Lão trói và đánh hai đứa trẻ trước mặt cha; các con than không được gặp mẹ. Maddī trở về muộn vì thú dữ chặn đường, đi tìm con suốt đêm rồi ngất xỉu; khi tỉnh lại và nghe chồng kể, nàng tùy hỷ với việc bố thí.

@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma31-hero-v2.webp"
 heroAlt: "Tôn giả Xá-lợi-phất giảng Tứ Thánh đế cho chúng Tỷ-kheo tại rừng Thắng Lâm, Xá-vệ — Kinh Phân Biệt Thánh Đế, Trung A-hàm 31"
 source: "SuttaCentral — MA 31 分別聖諦經 (Taishō T26, tr. 467b–469c) + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">分別聖諦經</span> <span class="hanviet-inline">(Phân Biệt Thánh Đế kinh)</span> (*Kinh Phân Biệt Thánh Đế*) là bài **Trung A-hàm 31** của Hán tạng, tương đương [Kinh Phân Biệt Về Sự Thật (MN141)](/blog/mn141-kinh-phan-biet-ve-su-that-saccavibhanga/). Tại [Xá-vệ](/tra-cuu/savatthi/), trong rừng Thắng Lâm ([Kỳ-đà-lâm](/tra-cuu/ky-vien/)), vườn [Cấp Cô Độc](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) chỉ nêu đề — bốn Thánh đế là "chánh pháp tối thượng" mà chư Như Lai ba thời đều công bố — rồi tán thán hai vị Thượng thủ [Xá-lợi-phất](/tra-cuu/sariputta/) và [Mục-kiền-liên](/tra-cuu/moggallana/), và vào tịnh thất. Người khai triển trọn bài là Tôn giả Xá-lợi-phất: ngài "phân biệt" [Tứ Thánh đế](/tra-cuu/tu-dieu-de/) rất chi tiết. **Khổ đế** mổ xẻ thành tám hình thái — sanh, già, bệnh, chết, oán tắng hội, ái biệt ly, sở cầu bất đắc, và tóm lại là [năm thủ uẩn](/tra-cuu/ngu-uan/); **Tập đế** và **Diệt đế** nói qua sáu nội xứ và sáu giới tham ái; **Đạo đế** là [Thánh đạo tám ngành](/tra-cuu/bat-chanh-dao/), mỗi ngành định nghĩa theo lối "sát-na quán chiếu bốn đế".

@@ -15,6 +15,7 @@ faq:
   - { q: "Ví dụ cha con muốn nói gì?", a: "Nếu lượng thành nhờ sở lượng và sở lượng thành nhờ lượng, thì giống như nói cha sinh con và con sinh cha: không biết ai sinh ai, ai là cha ai là con. Hai bên nương nhau như vậy thì không bên nào tự đứng được." }
 source: "CBETA, T32, no. 1631 (Bồ-tát Long Thọ tạo, Tỳ-mục-trí-tiên và Cù-đàm-lưu-chi dịch) – Bản Việt cư sĩ Đỗ Đình Đồng (dieungu.org) và bản dịch của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">為是父生子？為是子生父？</span> <span class="hanviet-inline">(vi thị phụ sinh tử? Vi thị tử sinh phụ?)</span> Đối phương nói các pháp được xác lập nhờ lượng. Long Thọ hỏi lượng nhờ đâu mà thành: nhờ lượng khác thì vô cùng, tự thành như lửa tự chiếu thì ví dụ sai, nhờ sở lượng thì như cha con sinh lẫn nhau.

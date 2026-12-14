@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 44 có kinh tương đương không?", a: "SuttaCentral ghi Vv 34, Kv 17.9, SN 11.16 và Snp 2.1. Trên site có Vv 34 và Kinh Châu Báu (Snp 2.1)." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv44/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv44"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Trú Xá* (<span class="pali">Vihāravimānavatthu</span>). Lời đáp: "Thưa ngài đại đức, ở thành Sāvatthī người bạn gái của tôi đã cho xây dựng ngôi trú xá lớn dành cho Hội Chúng." Nàng được thiên cung "bởi chính sự tùy hỷ trong sạch ấy".

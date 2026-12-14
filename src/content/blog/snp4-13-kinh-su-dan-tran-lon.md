@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 4.13 có kinh tương đương không?", a: "Theo /api/parallels: bản Hán T 198 Nghĩa Túc Kinh." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp4.13"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Sự Dàn Trận Lớn* (<span class="pali">Mahābyūhasutta</span>). Hai mươi bài kệ. Việc được khen "là nhỏ nhoi, không đủ để đưa đến sự yên lặng". Bậc hiền trí "thản nhiên, an tịnh giữa những người không an tịnh" và nói: "Hãy để những kẻ khác tiếp thu."

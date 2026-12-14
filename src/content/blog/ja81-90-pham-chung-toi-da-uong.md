@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja81 đến ja90). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01b.htm; Pāḷi Mahāsaṅgīti ja81 đến ja90 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Chúng Tôi Đã Uống, Ja 81-90* (<span class="pali">Apāyimhavagga</span>). Phẩm thứ chín của Nhóm Một Kệ Ngôn: mười chuyện, mỗi chuyện một bài kệ. Các bài kệ nói về cơn say rượu, kẻ tham không biết dừng, tình bạn lâu năm, sáu cánh cửa đưa đến tấn hóa, trái độc của các dục, giới của con rắn, điềm lành, lời nói tốt lành, kẻ đạo đức giả và kẻ vô ơn.

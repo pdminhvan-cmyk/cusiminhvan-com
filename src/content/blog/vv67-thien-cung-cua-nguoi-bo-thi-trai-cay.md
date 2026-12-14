@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 67 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 67." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv67/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv67"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Bố Thí Trái Cây* (<span class="pali">Phaladāyaka<wbr>vimānavatthu</span>). Thiên tử đáp: "Thưa bậc đại hiền trí, tương tự y như thế, tôi đã dâng cúng bốn trái cây, và tôi thọ hưởng quả phước dồi dào."

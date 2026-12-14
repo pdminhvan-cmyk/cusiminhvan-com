@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-duy-ma-cat-12-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 12/13 - chữ Hán 見阿閦佛品, mặt trời mọc trên mặt hồ và đàn chim, nhãn Đại Thừa"
 source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">見阿閦佛品</span> <span class="hanviet-inline">(Kiến A Súc Phật phẩm)</span> Phật hỏi Duy-ma-cật: muốn thấy Như Lai thì quán thế nào? Ông đáp: như quán thật tướng của chính thân mình - không đến, không đi, không trụ. Xá-lợi-phất hỏi ông chết từ đâu đến đây; ông hỏi lại: pháp ông chứng có sanh tử không? Rồi là hình ảnh mặt trời: mọc lên không phải để hòa với bóng tối, mà để xua tan nó.

@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 4.2 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 31 (bản Phạn), bản Hán T212, T213 và Nettippakaraṇa. Trên site chưa có các bản này." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Tháo Động* (<span class="pali">Uddhatasutta</span>). Các Tỳ-kheo "tháo động, kiêu căng, dao động, lắm mồm, lắm miệng, lắm lời". Lời cảm hứng: "Do vậy hộ trì tâm, Sở hành chánh tư duy, Ðặt chánh kiến hàng đầu".

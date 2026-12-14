@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.3.10, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.3.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Đức Tính của Niết Bàn qua Các Ví Dụ (Phần 2)* (<span class="pali">Nibbāna&shy;rūpa&shy;saṇṭhāna&shy;pañha</span>). Nāgasena giải thích tiếp bảy ví dụ: đại dương bốn đức tính, vật thực năm, hư không mười, ngọc ma-ni ba, trầm hương đỏ ba, nước trong của bơ lỏng ba, đỉnh núi năm. Mỗi đức tính được ghép với một mặt của Niết Bàn. Vua chấp nhận.

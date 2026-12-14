@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe3). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Sự Xác Định Kinh (phần 2)* (<span class="pali">Sutt&shy;ādhiṭṭhāna</span>). Phần cuối Lãnh Vực Thứ Ba đi qua tám loại xác định còn lại: ba cửa nghiệp thân, khẩu, ý và năm quyền tín, tấn, niệm, định, tuệ. Mỗi loại có câu kệ và đoạn kinh làm mẫu, chia ra Kinh không phổ biến (một pháp) và Kinh phổ biến (nhiều pháp chung).

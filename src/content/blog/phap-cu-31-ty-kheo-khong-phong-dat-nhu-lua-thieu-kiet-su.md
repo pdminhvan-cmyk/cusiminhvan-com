@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 31 (Aññatarabhikkhuvatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-31-ty-kheo-khong-phong-dat-nhu-lua-thieu-kiet-su-hero-v1.webp"
 heroAlt: "Pháp Cú 31 — vị tỳ-kheo ngồi trên đỉnh núi trọc nhìn đám cháy rừng lan tới, lấy ngọn lửa làm đề mục quán niệm"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một tỳ-kheo nhận đề mục thiền từ [Đức Phật](/tra-cuu/duc-phat/), vào rừng tinh tấn hành nhưng mãi không chứng [quả vị](/tra-cuu/a-la-han/). Trên đường quay về xin Phật giảng thêm, thầy gặp một đám cháy rừng, liền trèo lên đỉnh núi trọc ngồi nhìn ngọn lửa lan tới đâu thiêu sạch cỏ cây tới đó — và chợt ngộ: lửa tuệ cũng sẽ thiêu sạch mọi [kiết sử](/tra-cuu/niet-ban/) như thế. Từ hương thất, Phật đọc được tâm niệm ấy, phóng hào quang hiện thân và nói kệ Pháp Cú 31: **tỳ-kheo ưa không phóng dật, thấy sợ trong phóng dật, tiến tới như lửa hừng, thiêu kiết sử lớn nhỏ.**

@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn15-tu-luong-hero-v1.webp"
 heroAlt: "Một vị Tỷ-kheo lặng lẽ soi bóng mình trên mặt nước hồ trong — ảnh dụ tự quán sát nội tâm của Kinh Tư Lượng, MN15"
 source: "SuttaCentral — MN 15 (Anumānasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kinh này do [Tôn giả Mahāmoggallāna](/tra-cuu/moggallana/) — **không phải Đức Phật** — nói cho các Tỷ-kheo tại rừng [Bhesakaḷā, xứ Bhagga](/tra-cuu/susumaragira/). Ngài dạy: một người dù đã thỉnh nguyện xin được khuyên dạy mà mang những **tánh khó nói** (khó khuyên bảo) thì các bạn đồng tu không muốn nhắc nhở, không đặt lòng tin; ngược lại, người có các đức tánh **[dễ nói](/tra-cuu/suvaca/)** thì được tin cậy. Khó nói hay dễ nói nằm ở **mười sáu pháp** — ác dục, khen mình chê người, phẫn nộ, cố chấp, bị buộc tội thì chống chế, hư ngụy, tật đố, [kiêu mạn](/tra-cuu/kieu-man/)… Từ đó Ngài dạy hai bước thực hành: **tư lượng** (lấy người làm gương — "người này có tánh ấy nên ta không ưa; nếu ta cũng vậy, người khác sẽ không ưa ta" → phát tâm chừa bỏ) và **tự quán sát** ("ta có tánh ấy không?" — nếu có thì tinh tấn đoạn trừ, nếu không thì hoan hỷ, ngày đêm tu học thiện pháp). Cuối kinh là ảnh dụ soi gương: người trẻ ưa đẹp soi mặt trong gương sạch hay bát nước trong, thấy vết bẩn thì lau, không thấy thì mừng. Chú giải xem bài kinh như một thứ "giới bổn" để Tỷ-kheo tự kiểm mỗi ngày.

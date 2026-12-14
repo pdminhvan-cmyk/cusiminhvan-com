@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.3.2, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.3.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Ban Phát Điều Lợi Ích đến Tất Cả Chúng Sanh* (<span class="pali">Sabba&shy;satta&shy;hita&shy;pharaṇa&shy;pañha</span>). Câu hỏi đối chọi: Như Lai đem lợi ích cho mọi chúng sanh, nhưng khi nghe bài Pháp Ví Dụ Về Đống Lửa, sáu mươi tỳ khưu thổ huyết. Nāgasena đáp: Phật thuyết pháp không thương ghét; tổn hại đến từ việc làm của chính các vị ấy, qua các ví dụ cây xoài, thợ đẽo gỗ, thuốc bất tử.

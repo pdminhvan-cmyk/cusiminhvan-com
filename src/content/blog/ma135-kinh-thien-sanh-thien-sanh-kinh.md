@@ -16,6 +16,7 @@ faq:
   - { q: "MA135 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA135 tương đương DN31 (Trường Bộ, Kinh Giáo Thọ Thi-ca-la-việt), DA16 (Trường A-hàm), T16, T17 và các bản Phạn văn mảnh. Không có kinh Trung Bộ (MN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 33, kinh số 135 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">善生經</span> <span class="hanviet-inline">(thiện sinh kinh)</span> (*Kinh Thiện Sanh*). Thiện Sanh lạy sáu phương theo lời cha trối. Phật không bảo bỏ, mà dạy lạy đúng cách: tránh các nghiệp ác, tránh sáu đường hao của, nhận ra bạn xấu, bạn lành, và giữ đạo với sáu hạng người quanh mình.

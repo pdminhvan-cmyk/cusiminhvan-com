@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 407 (Mahāpanthakattheravatthu); Chú giải 
 heroImage: "/images/posts/phap-cu-407-bo-roi-tham-san-hero-v1.webp"
 heroAlt: "Pháp Cú 407 - Tôn giả Đại Bàn-đặc đứng trước cửa tinh xá, người em đứng bên ngoài"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Đại Bàn-đặc đuổi em ra khỏi tinh xá, các Tỳ-kheo cho rằng Ngài còn sân; [Đức Phật](/tra-cuu/duc-phat/) dạy Ngài làm vì Chánh pháp: **người bỏ rơi tham sân, không mạn không ganh tị, như hột cải đầu kim - Ta gọi Bà-la-môn.**

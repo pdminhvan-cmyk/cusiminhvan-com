@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn27-hero-v1.webp"
 heroAlt: "Người thợ săn voi lần theo dấu chân lớn trong rừng — Tiểu Kinh Dụ Dấu Chân Voi, MN27"
 source: "SuttaCentral — MN 27 (Cūḷahatthipadopamasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/), du sĩ [Pilotika](/tra-cuu/pilotika/) khoe với Bà-la-môn [Jānussoṇi](/tra-cuu/janussoni/) rằng ông đã thấy **bốn "dấu chân"** của Phật — bốn hạng người thông thái đến tranh biện rồi đều quy phục — nên kết luận ngay Phật là bậc Chánh Đẳng Giác. Jānussoṇi tìm đến thuật lại, và Phật bảo ví dụ ấy *chưa đầy đủ*. Như người thợ săn voi khôn ngoan không vội tin một dấu chân (vì voi cái cũng để dấu lớn), người có trí chỉ đặt trọn lòng tin khi tự mình đi hết đường. Đường ấy là [giới](/tra-cuu/thien-jhana/), bốn [thiền](/tra-cuu/thien-jhana/) và [ba minh](/tra-cuu/tam-minh/), tới chỗ đoạn tận [lậu hoặc](/tra-cuu/lau-hoac/). Chỉ khi ấy "dấu chân voi" mới thật đầy đủ, và Jānussoṇi xin [quy y](/tra-cuu/tam-bao/) trọn đời.

@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn130-hero-v3.webp"
 heroAlt: "Vua Yama tra hỏi người vừa qua đời trước cửa địa ngục — Kinh Thiên Sứ, MN130"
 source: "SuttaCentral — MN 130 (Devadūtasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong rừng [Kỳ-đà](/tra-cuu/ky-vien/) (tinh xá ông [Cấp Cô Độc](/tra-cuu/anathapindika/)), [Đức Phật](/tra-cuu/duc-phat/) kể: kẻ làm ác, sau khi chết, bị quỷ sứ dẫn đến trước **vua Yama**. Yama lần lượt tra hỏi về **năm vị [thiên sứ](/tra-cuu/thien-su/)** từng hiện ra giữa loài người mà kẻ ấy đã làm ngơ — đứa trẻ sơ sinh (sự sinh), người già, người bệnh, tội nhân bị hành hình, và tử thi rữa nát (sự chết). Vì phóng dật, không chịu làm điều thiện khi còn thấy các dấu hiệu ấy, kẻ ấy phải chịu một chuỗi hình phạt khủng khiếp trong đại địa ngục và các địa ngục phụ. Nhưng Yama không trừng phạt ai; chính [nghiệp](/tra-cuu/nghiep/) do mỗi người tự tạo mới là kẻ hành tội. Kinh khép lại bằng ước nguyện của chính vua Yama — mong được làm người để gặp Phật, nghe Pháp — và bài kệ: ai thấy sợ trong [chấp thủ](/tra-cuu/thu-upadana/) thì được giải thoát khỏi sinh tử.

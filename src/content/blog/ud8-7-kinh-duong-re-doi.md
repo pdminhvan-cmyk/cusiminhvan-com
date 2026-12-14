@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 8.7 có kinh tương đương không?", a: "SuttaCentral ghi Udānavarga 28 và các bản Hán T212, T213. Trên site chưa có bài tương đương." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud8.7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Đường Rẽ Đôi* (<span class="pali">Dvidhāpathasutta</span>). Tôn giả Nāgasamāla bỏ Đức Phật để đi đường mình chọn và gặp cướp. Lời cảm hứng: "Khi biết nó là ác, Lập tức từ bỏ nó".

@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 12 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv12/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv12/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv12"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Padumuttara* (<span class="pali">Padumuttara&shy;buddha&shy;vaṁsa</span>). Đức Phật Padumuttara ra đời ở kiếp Maṇḍa. Bồ Tát khi ấy là lãnh chúa Jaṭila, cúng dường vải và bữa ăn cho chư tăng, được thọ ký còn một trăm ngàn kiếp. Các người ngoại đạo bị xua đuổi đến nương nhờ Ngài.

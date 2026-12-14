@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 5.12 có kinh tương đương không?", a: "Theo /api/parallels: chỉ có các đoạn giải thích trong Cūḷaniddesa." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp5.12"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Jatukaṇṇi* (<span class="pali">Jatukaṇṇisutta</span>). Năm bài kệ. "Ngươi hãy xua đi sự thèm khát ở các dục để nhìn thấy sự xuất ly là an toàn." Và: "Nếu ngươi sẽ không nắm lấy (điều gì) ở khoảng giữa (hiện tại), ngươi sẽ sống an tịnh."

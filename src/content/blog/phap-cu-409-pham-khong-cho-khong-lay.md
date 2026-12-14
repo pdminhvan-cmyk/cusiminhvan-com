@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 409 (Aññatarattheravatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-409-pham-khong-cho-khong-lay-hero-v1.webp"
 heroAlt: "Pháp Cú 409 - vị Tỳ-kheo trao trả tấm vải cho người Bà-la-môn bên đường"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vị Tỳ-kheo nhặt tấm vải tưởng là đồ bỏ, bị mắng thì trả lại ngay; [Đức Phật](/tra-cuu/duc-phat/) xác nhận vị ấy nói thật: **ở đời, vật dài, ngắn, nhỏ, lớn, đẹp hay xấu, phàm không cho không lấy - Ta gọi Bà-la-môn.**

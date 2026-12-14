@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma187-hero-v1.webp"
 heroAlt: "Đức Phật dạy chúng Tỳ-kheo cách cật vấn một vị tuyên bố đã đoạn tận lậu hoặc — Kinh Thuyết Trí, Trung A-hàm 187"
 source: "SuttaCentral — MA 187 說智經 (Taishō T26, tr. 732a–734a) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại rừng Thắng lâm, vườn Cấp Cô Độc ([Sāvatthī](/tra-cuu/savatthi/)), Thế Tôn dạy chúng Tỳ-kheo cách ứng xử khi một vị **nói lên trí đã chứng** — "Sự sanh đã hết, phạm hạnh đã vững". Trước tiên khen là đúng và hoan hỷ, rồi **cật vấn qua sáu đề mục**: [năm thủ uẩn](/tra-cuu/ngu-uan/), bốn loại thức ăn, bốn loại tuyên thuyết, [sáu nội xứ](/tra-cuu/sau-xuc-xu/), [sáu giới](/tra-cuu/gioi-dhatu/), và tự thân có thức cùng mọi tướng bên ngoài. Vị thật sự [lậu tận](/tra-cuu/lau-hoac/) đáp "như pháp" cho từng mục; riêng đề mục thứ sáu, vị ấy kể lại trọn con đường từ khi xuất gia đến khi chứng [lậu tận trí](/tra-cuu/a-la-han/), nhờ đó mọi ý niệm ngã, ngã sở và [kết sử mạn](/tra-cuu/kieu-man/) bị nhổ tận gốc. Đây là bản Hán tương đương Kinh Sáu Thanh Tịnh (MN112).

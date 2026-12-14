@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 170 (Pañcasatavipassakabhikkhuvatthu); Ch�
 heroImage: "/images/posts/phap-cu-170-nhin-doi-nhu-bot-nuoc-than-chet-khong-thay-hero-v1.webp"
 heroAlt: "Pháp Cú 170 — những tỳ-kheo ngồi nhìn bọt nước nổi tan trong cơn mưa, quán cuộc đời mong manh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Năm trăm tỳ-kheo nhận đề mục thiền từ [Đức Phật](/tra-cuu/duc-phat/) rồi vào rừng dụng công, nhưng tuệ giác mãi không mở. Trên đường quay về [Kỳ Viên](/tra-cuu/ky-vien/), họ thấy một ảo ảnh rung rinh; vào đến sân thì gặp mưa, đứng nhìn những bọt nước nổi lên rồi vỡ tan. Ngay chỗ ấy họ chợt thấy thân mình cũng mong manh y hệt — và Đức Phật nói Pháp Cú 170: **ai nhìn đời như bọt nước, như quáng nắng, thì [Thần chết](/tra-cuu/niet-ban/) không còn tìm ra người ấy.**

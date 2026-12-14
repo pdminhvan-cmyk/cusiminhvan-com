@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 63 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti63"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Thời Gian* (<span class="pali">Addhāsutta</span>). Kinh nói: "có ba thời gian này. Thế nào là ba? Thời gian quá khứ, thời gian tương lại, thời gian hiện tại."

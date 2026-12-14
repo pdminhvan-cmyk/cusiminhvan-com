@@ -15,6 +15,7 @@ faq:
   - { q: "Bốn lượng trong luận là gì?", a: "Là bốn phương tiện nhận biết mà đối phương nêu: hiện lượng (thấy trực tiếp), tỉ lượng (suy luận), A-hàm hay thánh ngôn, và thí dụ (so sánh). Đối phương cho rằng các pháp được xác lập nhờ bốn lượng này." }
 source: "CBETA, T32, no. 1631 (Bồ-tát Long Thọ tạo, Tỳ-mục-trí-tiên và Cù-đàm-lưu-chi dịch) – Bản Việt cư sĩ Đỗ Đình Đồng (dieungu.org) và bản dịch của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">若一切無體，言語是一切</span> <span class="hanviet-inline">(nhược nhất thiết vô thể, ngôn ngữ thị nhất thiết)</span> Đối phương không bàn nội dung của tánh không mà hỏi về chính lời nói: nếu mọi thứ không có tự thể thì câu nói ấy cũng vậy, và nó lấy gì để bác bỏ? Phần đầu luận gom các vấn nạn như thế thành một chuỗi kệ.

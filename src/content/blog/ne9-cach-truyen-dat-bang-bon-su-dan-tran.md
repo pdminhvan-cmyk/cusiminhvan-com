@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne9). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phân Tích Cách Truyền Đạt Bằng Bốn Sự Dàn Trận* (<span class="pali">Catu&shy;byūha&shy;hāra&shy;vibhaṅga</span>). Cách truyền đạt thứ sáu (catubyūhahāra) dạy đọc một bài kinh qua bốn mặt: ngữ pháp và tên gọi, chủ tâm của đức Phật khi nói, căn nguyên (câu chuyện khiến lời dạy được nói ra), và sự kết hợp điều trước điều sau giữa các bài kinh. Cẩm Nang dẫn nhiều kệ Pháp Cú, Kinh Tập, Phật Tự Thuyết làm ví dụ.

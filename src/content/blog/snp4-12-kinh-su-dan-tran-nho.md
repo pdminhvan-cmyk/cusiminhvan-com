@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 4.12 có kinh tương đương không?", a: "Theo /api/parallels: bản Hán T 198 Nghĩa Túc Kinh." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp4.12"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Sự Dàn Trận Nhỏ* (<span class="pali">Cūḷabyūhasutta</span>). Mười bảy bài kệ. "Bởi vì Sự Thật chỉ có một, không có cái thứ nhì, trong khi nhận biết về Sự Thật ấy, chúng sanh sẽ không tranh cãi." Kết: "Sau khi từ bỏ tất cả các sự phán đoán, con người không tạo ra sự gây gỗ ở thế gian."

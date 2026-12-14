@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 22 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv22/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv22/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv22"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Sikhī* (<span class="pali">Sikhī&shy;buddha&shy;vaṁsa</span>). Đức Phật Sikhī xuất hiện sau Đức Phật Vipassī, sau khi "trừ diệt binh đội của Ma Vương". Bồ Tát khi ấy là vị Sát-đế-lỵ Arindama, cúng dường cơm nước, vải vóc và một con voi trang hoàng, được thọ ký còn ba mươi mốt kiếp.

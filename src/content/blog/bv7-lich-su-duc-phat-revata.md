@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 7 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv7/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Revata* (<span class="pali">Revata&shy;buddha&shy;vaṁsa</span>). Đức Phật Revata được Phạm Thiên thỉnh, giảng về uẩn và giới. Bồ Tát khi ấy là Bà-la-môn Atideva, quy y, tán thán và dâng thượng y. Sau Niết Bàn, xá-lợi của Ngài được phân tán khắp nơi.

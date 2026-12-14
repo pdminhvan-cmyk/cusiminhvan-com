@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 6.3 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 6.3 tương đương Thi-ap 18 (Khemātherīapadāna) trong Apadāna, chưa có bài trên site." }
 source: "SuttaCentral - Therigatha 6.3 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** "Các dục như là gươm giáo, các uẩn như là cái thớt của chúng"; Thánh ni Khemā kết: "ta đã được hoàn toàn giải thoát khỏi tất cả các khổ đau."

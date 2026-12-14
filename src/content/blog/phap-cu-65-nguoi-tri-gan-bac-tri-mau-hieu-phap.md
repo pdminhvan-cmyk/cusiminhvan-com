@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 65 (Tiṁsapāveyyakabhikkhuvatthu); Chú g
 heroImage: "/images/posts/phap-cu-65-nguoi-tri-gan-bac-tri-mau-hieu-phap-hero-v1.webp"
 heroAlt: "Pháp Cú 65 — ba mươi vị tỳ-kheo ngồi nghe pháp dưới rừng, nhận ra Chánh pháp ngay trong khoảnh khắc"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ba mươi người bạn xứ Pàtheyyaka gặp [Đức Phật](/tra-cuu/duc-phat/) giữa rừng Kappàsika đúng lúc đang mải đi tìm một người nữ; chỉ một thời pháp, họ xuất gia, và về sau nghe pháp xong thì chứng [A-la-hán](/tra-cuu/a-la-han/) ngay tại chỗ. Khi chư Tăng ngạc nhiên vì họ đắc pháp quá nhanh, Đức Phật nói kệ Pháp Cú 65: **người có trí, dù chỉ thân cận bậc trí trong chốc lát, vẫn mau thấu hiểu Chánh pháp — như cái lưỡi nếm là biết ngay vị canh.**

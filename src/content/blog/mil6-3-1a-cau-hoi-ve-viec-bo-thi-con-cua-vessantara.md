@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.3.1, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.3.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Bố Thí Con của Vessantara (Phần 1)* (<span class="pali">Vessantara&shy;pañha</span>). Mở đầu Phẩm Vessantara: vua hỏi có phải mọi Bồ Tát đều bố thí vợ con, rồi kể bảy việc khó làm của Vessantara, chất vấn: gây khổ cho con mình để cầu phước thì được gì? Nagasena: danh tiếng Bồ Tát đã lan khắp mười ngàn thế giới, và như người chở vị tu sĩ bệnh làm khổ bò kéo, bố thí kèm gây khổ vẫn có quả an lạc.

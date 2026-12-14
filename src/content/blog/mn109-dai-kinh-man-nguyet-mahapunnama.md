@@ -11,6 +11,7 @@ heroAlt: "Đức Phật ngồi giữa trời đêm trăng rằm, chúng Tỷ-khe
 source: "SuttaCentral — MN 109 (Mahāpuṇṇamasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 updatedDate: 2026-11-11T16:30:00+07:00
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vào đêm trăng rằm ngày Bố-tát, [Đức Phật](/tra-cuu/duc-phat/) ngồi giữa trời giữa chúng Tỷ-kheo tại [Sāvatthī](/tra-cuu/savatthi/); một Tỷ-kheo đứng dậy xin hỏi, rồi đặt liền **chín câu hỏi** về [năm thủ uẩn](/tra-cuu/ngu-uan/): chúng là gì, lấy gì làm căn bản, [chấp thủ](/tra-cuu/thu-upadana/) nằm ở đâu, lòng tham ấy có thể sai khác không, vì sao gọi là "uẩn", do nhân duyên nào, [thân kiến](/tra-cuu/than-kien/) sinh và diệt thế nào, vị ngọt – nguy hiểm – xuất ly ra sao, và biết thấy cách nào để dứt ngã mạn tùy miên. Đáp xong, một Tỷ-kheo khác thầm nghĩ: nếu uẩn là [vô ngã](/tra-cuu/vo-nga/) thì nghiệp do vô ngã làm, ngã nào thọ quả? Đức Phật không trả lời thẳng câu bẫy ấy, mà quay sang hỏi cả chúng từng uẩn một — [vô thường](/tra-cuu/vo-thuong/) hay thường, [khổ](/tra-cuu/kho/) hay lạc, có đáng chấp là tự ngã? Thấy vậy thì yếm ly, ly tham, giải thoát; khi lời giảng vừa dứt, tâm **sáu mươi** vị Tỷ-kheo được giải thoát khỏi [lậu hoặc](/tra-cuu/lau-hoac/).

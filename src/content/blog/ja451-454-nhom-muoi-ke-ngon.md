@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja451 đến ja454). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-10.htm; Pāḷi Mahāsaṅgīti ja451 đến ja454 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Mười Kệ Ngôn (phần 4), Ja 451-454* (<span class="pali">Dasakanipāta</span>). Phần cuối Nhóm Mười Kệ Ngôn, 45 bài kệ. Chim hồng hạc giải thích với con quạ vì sao mình đẹp; người trí tuệ uyên bác ăn cơm lúa mạch chờ thời; mười điều "chúc tụng sự an lành"; và Ghata giả điên đòi con thỏ trên mặt trăng để anh mình thôi khóc con.

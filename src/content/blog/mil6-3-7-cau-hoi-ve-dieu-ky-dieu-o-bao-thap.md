@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.3.7, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.3.7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Điều Kỳ Diệu ở Bảo Tháp* (<span class="pali">Cetiya&shy;pāṭihāriya&shy;pañha</span>). Vua hỏi có phải bảo tháp của mọi bậc đã viên tịch Niết-bàn đều có điều kỳ diệu. Nagasena: chỉ một số, do chú nguyện của vị A-la-hán, của chư Thiên, hoặc của người có đức tin và trí tuệ. Không có điều kỳ diệu cũng không có nghĩa vị ấy kém; nên nhìn nết hạnh trong sạch của vị ấy.

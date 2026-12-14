@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-kim-cang-02-hero-v3.webp"
 heroAlt: "Kinh Kim Cang Bát-nhã bài 2 — chữ Hán 應無所住, nhãn Đại Thừa"
 source: "CBETA, T08, no. 235 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bài 2 về [Kinh Kim Cang](/blog/kim-cang-bat-nha-01-phap-hoi-t235/) đi qua phần 6–10 theo cách chia 32 phần quen dùng. [Tu-bồ-đề](/tra-cuu/subhuti/) lo rằng người đời sau khó tin những lời vừa nghe; Đức Phật trả lời bằng hình ảnh **chiếc bè**: giáo pháp là phương tiện để qua sông, qua rồi thì không vác bè theo. Tiếp đó, kinh cho thấy ngay cả giác ngộ cũng không phải "một vật" để nắm lấy: không có pháp cố định gọi là Vô thượng Chánh đẳng Chánh giác, bậc A-la-hán không tự nghĩ "ta đã đắc". Đoạn kết là câu nổi tiếng nhất của kinh: **ưng vô sở trụ nhi sinh kỳ tâm** — không trụ vào đâu mà sinh tâm.

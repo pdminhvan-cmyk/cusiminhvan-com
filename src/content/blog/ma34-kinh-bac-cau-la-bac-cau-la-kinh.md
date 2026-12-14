@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma34-hero-v1.webp"
 heroAlt: "Kinh Bạc-câu-la — Trung A-hàm 34, bản Hán tạng tương đương MN124"
 source: "SuttaCentral — MA 34 薄拘羅經 (Taishō T26, tr. 475a13–475c16) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Sau khi Đức Phật [nhập Niết-bàn](/tra-cuu/niet-ban/) không lâu, [Tôn giả Bạc-câu-la (Bakkula)](/tra-cuu/bakula/) trú tại [Vương Xá](/tra-cuu/rajagaha/), trong [Trúc Lâm](/tra-cuu/veluvana/) vườn Ca-lan-đa. Một người **dị học** — bạn cũ thời ngài còn là cư sĩ — đến hỏi: tám mươi năm làm [sa-môn](/tra-cuu/sa-mon/), đã bao lần hành dâm dục? Tôn giả nhẹ nhàng sửa câu hỏi: hãy hỏi đã bao lần **khởi lên dục tưởng**. Rồi ngài lần lượt nêu **mười một** điều [vị tằng hữu](/tra-cuu/hy-huu-vi-tang-huu/) (điều chưa từng có) trong tám mươi năm — từ không một niệm dục tưởng, giữ hạnh y phấn tảo và [khất thực](/tra-cuu/thieu-duc-tri-tuc/) không chút khởi tâm cống cao, tám mươi năm không một lần bệnh, cho tới ba ngày ba đêm chứng đủ [ba minh](/tra-cuu/tam-minh/). Điều cuối cùng: ngài ngồi kiết già mà vào Niết-bàn. Nghe xong, các Tỳ-kheo và người dị học đều hoan hỷ phụng hành.

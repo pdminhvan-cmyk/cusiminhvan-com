@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 7.1 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag7.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag7.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một cô kỹ nữ trang sức lộng lẫy, tháo dép chắp tay mời Tôn giả Sundarasamudda hoàn tục: chàng còn trẻ, hãy hưởng dục, về già hai ta cùng xuất gia. Ngài thấy cảnh ấy như bẫy của Thần Chết; như lý tác ý khởi lên, nhàm chán sanh, tâm giải thoát.

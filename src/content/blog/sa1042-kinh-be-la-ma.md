@@ -10,6 +10,7 @@ heroImage: "/images/posts/sa1042-hero-v2.webp"
 heroAlt: "Thẻ đề Hán tạng Kinh Bề-la-ma (SA1042, Tạp A-hàm, tương đương MN41) với thư pháp 鞞聞摩 và dòng 十善業跡 → 得生天上 — mười nghiệp lành đưa đến sinh thiên"
 source: "SuttaCentral — SA 1042 (雜阿含, 鞞聞摩), Hán tạng Taishō T2 no.99 (T 0272c18–0273a28), Cầu-na Bạt-đà-la dịch; bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** [Đức Phật](/tra-cuu/duc-phat/) du hành trong nước [Kosala](/tra-cuu/savatthi/), nghỉ ở rừng Thân-thứ phía Bắc làng Bề-la-ma; các gia chủ Bà-la-môn trong làng đến hỏi vì sao có người chết rồi đọa **địa ngục**, có người sinh **lên trời**. Phật đáp gọn: do **hành phi pháp, hành nguy hiểm** thì đọa, do **hành đúng pháp, hành chân chánh** thì sinh thiên; hỏi kỹ thêm, Ngài chỉ hai đầu dây ấy chính là [mười nghiệp](/tra-cuu/thap-thien-nghiep-dao/) — bất thiện (sát sanh… cho đến tà kiến) và thiện (lìa sát sanh… cho đến [chánh kiến](/tra-cuu/chanh-kien/)). Rồi Ngài mở ra một **thang bậc ước nguyện**: người sống đúng pháp, nếu mong cầu, có thể sinh vào ba hạng đại gia loài người, lên các cõi trời Dục giới và Sắc giới, chứng **bốn [thiền](/tra-cuu/thien-jhana/)**, bốn vô lượng tâm, bốn định vô sắc, đắc ba quả Thánh và các thần thông, cho đến **[lậu tận trí](/tra-cuu/a-la-han/)** — mỗi bậc đều "trì giới thanh tịnh, tâm lìa ái dục nên sở nguyện tất đắc". Nghe xong, các Bà-la-môn hoan hỷ, làm lễ rồi về.

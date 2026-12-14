@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 5.18 có kinh tương đương không?", a: "Theo /api/parallels: chỉ có các đoạn giải thích trong Cūḷaniddesa, không có kinh tương đương trọn bài." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp5.18"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kệ tán dương Phẩm Đi Đến Bờ Kia* (<span class="pali">Pārāyanatthutigāthā</span>). Đoạn văn xuôi kết phẩm và bảy bài kệ. "Người tu tập đạo lộ tối thượng có thể từ bờ bên này đi đến bờ kia."

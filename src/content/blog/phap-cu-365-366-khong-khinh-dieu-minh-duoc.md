@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 365-366 (Vipakkhasevakabhikkhuvatthu); Chú g
 heroImage: "/images/posts/phap-cu-365-366-khong-khinh-dieu-minh-duoc-hero-v1.webp"
 heroAlt: "Pháp Cú 365-366 - một vị tỳ-kheo ôm bát đứng giữa hai ngả đường dẫn về hai tu viện"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một tỳ-kheo ở lại vài ngày với nhóm [Đề-bà-đạt-đa](/tra-cuu/devadatta/) vì vật thực dư dả. [Đức Phật](/tra-cuu/duc-phat/) dạy: **không khinh điều mình được, không ganh người khác được; tỳ-kheo dù được ít mà sống thanh tịnh, không biếng nhác thì chư thiên khen.**

@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 195-196 (Kassapadasabalassasuvaṇṇacetiy
 heroImage: "/images/posts/phap-cu-195-196-kinh-le-bac-dang-kinh-cong-duc-vo-luong-hero-v1.webp"
 heroAlt: "Pháp Cú 195-196 — ngôi bảo tháp vàng thờ Phật Ca-diếp hiện giữa không trung, người Bà-la-môn đảnh lễ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trên đường từ [Xá-vệ](/tra-cuu/savatthi/) đến [Ba-la-nại](/tra-cuu/ba-la-nai/), [Đức Phật](/tra-cuu/duc-phat/) gặp một người Bà-la-môn đang tôn kính ngôi đền cổ ở làng Todeyya. Ngài không chê mà còn khen, rồi hóa hiện ngôi tháp vàng thờ Phật Ca-diếp để chỉ ra điều cao hơn: **kính lễ đúng người đáng kính — chư Phật hay đệ tử đã vượt mọi chướng ngại, dứt sầu bi — thì công đức không ai lường định nổi.** Đó là hai câu kệ Pháp Cú 195-196.

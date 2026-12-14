@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 2.10 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps2.10/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps2.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps2.10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Không Tánh* (<span class="pali">Suñña&shy;kathā</span>). Chuyên luận cuối của Phẩm Kết Hợp Chung. Mở bằng câu hỏi của Tôn giả Ānanda: thế giới là không theo nghĩa nào? Sau câu trả lời của đức Phật, luận liệt kê 25 loại không và giải từng loại, đến không theo ý nghĩa tuyệt đối khi bậc A-la-hán viên tịch.

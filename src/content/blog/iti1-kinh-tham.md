@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 1 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Tham* (<span class="pali">Lobhasutta</span>). Kinh đầu tiên của Phật Thuyết Như Vậy. Đức Phật dạy từ bỏ một pháp là tham và Ngài nói: "Ta bảo đảm cho các Thầy không có tái sanh".

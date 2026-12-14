@@ -10,6 +10,7 @@ heroImage: "/images/posts/sa1266-hero-v1.webp"
 heroAlt: "Tôn giả Xá-lợi-phất và Tôn giả Ma-ha Câu-hi-la đến thăm Tôn giả Xiển-đà trọng bệnh trong rừng Hảo y Am-la — Kinh Xiển-đà, SA1266 (Tạp A-hàm)"
 source: "SuttaCentral — SA 1266 (雜阿含, 闡陀), Hán tạng Taishō T2 no.99 (T 0347b15–0348b02), Cầu-na Bạt-đà-la dịch; bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Vương xá](/tra-cuu/vuong-xa/), Tôn giả **Xiển-đà** ([Channa](/tra-cuu/channa/)) trọng bệnh trong rừng Hảo y Am-la ở tụ lạc Na-la, đau đớn cùng cực và tuyên bố sẽ "cầm dao tự sát". [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) cùng [Tôn giả Ma-ha Câu-hi-la](/tra-cuu/mahakotthita/) đến thăm, can ngăn và hứa lo thuốc thang, người chăm bệnh; Xiển-đà đáp mình chẳng thiếu gì, chỉ không chịu nổi cơn đau. Trước khi từ biệt, Tôn giả Xá-lợi-phất trắc nghiệm tuệ giác của Xiển-đà qua [sáu xứ](/tra-cuu/sau-xuc-xu/): mắt–tai–mũi–lưỡi–thân–ý cùng thức và đối tượng của chúng có phải là **ngã, khác ngã, hay ở trong nhau** không? Xiển-đà đáp "không", vì đã **thấy sự diệt tận**; Câu-hi-la nhắc lời Đại Sư rằng có sở y thì dao động, không sở y thì dừng nghỉ, [đoạn tận khổ](/tra-cuu/niet-ban/). Hai vị ra đi, Xiển-đà dùng dao tự sát. Khi Xá-lợi-phất hỏi về sanh thú, Đức Phật dạy: chỉ người "bỏ thân này mà nối tiếp thân khác" mới có lỗi lớn — Xiển-đà không như vậy, nên **"không có lỗi lớn"**, và Ngài nói lời **thọ ký đệ nhất** cho vị ấy.

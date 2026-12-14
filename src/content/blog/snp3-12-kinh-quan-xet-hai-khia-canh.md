@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 3.12 có kinh tương đương không?", a: "Theo /api/parallels (số kệ SuttaCentral): một số kệ tương đương AN 4.9, Iti 15, Iti 105, Ud 4.9, Iti 41, Iti 73, SN 5.6 và SN 35.136, cùng Uv 32 và các bản Hán T 212, T 213, T 765." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp3.12"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Quán Xét Hai Khía Cạnh* (<span class="pali">Dvayatānupassanāsutta</span>). Đêm rằm Uposatha, đức Phật hỏi chúng tỳ khưu vì sao lắng nghe các pháp thiện, rồi dạy mười sáu lối quán xét theo hai mặt: khổ và nguồn gốc của khổ, sự diệt khổ và con đường. Kết kinh, "tâm của sáu mươi tỳ khưu ấy đã được giải thoát khỏi các lậu hoặc".

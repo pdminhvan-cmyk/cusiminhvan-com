@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 308 (Vaggumudātīriyabhikkhuvatthu); Chú gi
 heroImage: "/images/posts/phap-cu-308-tot-hon-nuot-hon-sat-chay-do-hero-v1.webp"
 heroAlt: "Pháp Cú 308 - bên bờ sông, vài vị tỳ-kheo trò chuyện trước mặt cư sĩ đang dâng thức ăn"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Các tỳ-kheo bên sông Vaggumudā khen nhau chứng quả để được thức ăn ngon. [Đức Phật](/tra-cuu/duc-phat/) dạy: **thà nuốt hòn sắt cháy đỏ như than hồng, còn hơn kẻ ác giới, buông lung ăn đồ ăn của quốc độ.**

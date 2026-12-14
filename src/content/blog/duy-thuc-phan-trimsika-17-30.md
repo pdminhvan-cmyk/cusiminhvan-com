@@ -17,6 +17,7 @@ faq:
 heroImage: "/images/posts/duy-thuc-phan-trimsika-17-30-hero-v1.webp"
 heroAlt: "Thẻ tiêu đề Duy Thức Tam Thập Tụng từ Phạn văn (4) - Duy Thức từ nguyên bản Phạn, kèm tên luận chữ Devanagari và IAST"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tụng 17 kết luận phần “tướng duy thức”: chuyển biến của thức là phân biệt, cái được phân biệt không có, nên tất cả chỉ là liễu biệt. Tụng 18–19 nói về chủng tử và [tập khí](/tra-cuu/tap-khi/). Tụng 20–25 trình bày [ba tự tánh](/tra-cuu/tam-tanh/) và [ba vô tánh](/tra-cuu/tam-vo-tanh/). Tụng 26–30 vạch con đường đến chuyển y.

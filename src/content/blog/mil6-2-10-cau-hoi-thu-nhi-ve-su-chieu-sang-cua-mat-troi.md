@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.2.10, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.2.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi Thứ Nhì về Sự Chiếu Sáng của Mặt Trời* (<span class="pali">Kaṭhina&shy;tapana&shy;pañha</span>). Câu hỏi cuối Phẩm Không Chướng Ngại, cặp với Mil 6.2.9: vì sao mặt trời mùa lạnh gắt mà mùa nắng lại yếu? Nagasena: mùa nắng bụi, mây, gió hợp lại che tia sáng; mùa lạnh mọi thứ lắng xuống, tia sáng trong trẻo. Vua tóm: mặt trời thoát khỏi tai ương thì chiếu gắt.

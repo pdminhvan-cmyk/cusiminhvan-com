@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 29 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv29/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv29/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv29"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phần Giảng Giải về Việc Phân Chia Xá-Lợi* (<span class="pali">Dhātu&shy;bhājanīya&shy;kathā</span>). Chương cuối của Phật Sử kể việc xá-lợi Đức Phật Gotama được chia sau khi Ngài Niết Bàn tại Kusinārā: tám phần xá-lợi, tháp bình đựng, tháp tro, các răng nanh, và nơi lưu giữ y, bát, gậy cùng các vật dụng khác.

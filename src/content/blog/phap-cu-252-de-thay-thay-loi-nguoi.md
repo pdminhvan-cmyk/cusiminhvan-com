@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 252 (Meṇḍakaseṭṭhivatthu); Chú giả
 heroImage: "/images/posts/phap-cu-252-de-thay-thay-loi-nguoi-hero-v1.webp"
 heroAlt: "Pháp Cú 252 - một vị trưởng giả ngồi nghe Đức Phật trong rừng, xa xa nhóm du sĩ đứng nhìn"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trưởng giả Meṇḍaka bị nhóm du sĩ ngoại đạo chặn đường, chê bai [Đức Phật](/tra-cuu/duc-phat/); ông vẫn đến nghe pháp và chứng quả Dự lưu. Đức Phật dạy: **lỗi người thì ta sàng tìm như sàng trấu, lỗi mình thì che đậy như con bạc giấu bài.**

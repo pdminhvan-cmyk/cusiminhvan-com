@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma210-hero-v1.webp"
 heroAlt: "Nữ cư sĩ Tì-xá-khư chắp tay thưa hỏi, Tỳ-kheo-ni Pháp Lạc ngồi thuyết pháp trong vườn Cấp Cô Độc — Kinh Tỳ-kheo-ni Pháp Lạc, MA210"
 source: "SuttaCentral — Trung A-hàm 210 (法樂比丘尼經), Taishō T26, tr. 788a–790b; bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng Lâm](/tra-cuu/ky-vien/) vườn [Cấp Cô Độc](/tra-cuu/anathapindika/), nữ cư sĩ [Tì-xá-khư](/tra-cuu/visakha/) đến hỏi Tỳ-kheo-ni [Pháp Lạc](/tra-cuu/dhammadinna/) một chuỗi dài câu về giáo lý. Ni sư đáp gọn mà chặt: [hữu thân](/tra-cuu/tu-than/) chính là [năm thủ uẩn](/tra-cuu/ngu-uan/); [thân kiến](/tra-cuu/than-kien/) là **hai mươi** lối chấp năm uẩn làm "thần" (tự ngã); [Bát chánh đạo](/tra-cuu/bat-chanh-dao/) là **hữu vi** và được ba tụ giới–định–tuệ thâu nhiếp — đáng chú ý là bản Hán xếp **chánh tinh tấn vào tuệ tụ**. Phần sâu bàn về [định](/tra-cuu/chanh-dinh/), [Diệt thọ tưởng định](/tra-cuu/diet-tho-tuong-dinh/) (so với cái chết và với vô tưởng định), ba [thọ](/tra-cuu/tho-vedana/) cùng ba [sử](/tra-cuu/tuy-mien/), rồi chuỗi đối đãi kết ở [Niết-bàn](/tra-cuu/niet-ban/) "vô đối". Nghe xong, **chính ni sư** đến hỏi Thế Tôn xem mình có nói sai; Ngài xác nhận bà "nói chân thật, nói như pháp", và nếu Tì-xá-khư hỏi Ngài, Ngài cũng đáp y như vậy.

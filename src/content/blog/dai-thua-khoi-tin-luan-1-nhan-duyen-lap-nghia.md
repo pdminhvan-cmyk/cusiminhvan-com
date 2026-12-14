@@ -16,6 +16,7 @@ faq:
   - { q: "Khởi tín luận có thật do Bồ-tát Mã Minh soạn không?", a: "Truyền thống ghi Mã Minh tạo, Chân Đế dịch. Không có bản Phạn nào còn lại, và nhiều học giả hiện đại cho rằng luận được soạn ở Trung Hoa thế kỷ 6; cũng có học giả cho rằng luận dựa trên tư tưởng Như Lai tạng của Ấn Độ." }
 source: "CBETA, T32, no. 1666 (Bồ-tát Mã Minh tạo, Ngài Chân Đế dịch) · Việt: Chân Hiền Tâm dịch và giải (thientruclam.info)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">所言法者，謂眾生心</span> <span class="hanviet-inline">(sở ngôn pháp giả, vị chúng sinh tâm)</span> Đại thừa khởi tín luận mở đầu bằng kệ quy kính, nêu tám lý do soạn luận, rồi gói toàn bộ Đại thừa vào một câu: pháp Đại thừa là tâm chúng sinh. Tâm ấy có hai mặt (chân như và sinh diệt) và ba đại (thể, tướng, dụng). Đây là khung cho cả bộ luận.

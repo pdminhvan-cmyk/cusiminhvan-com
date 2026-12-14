@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 2 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv2/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phần Nói về Sumedha* (<span class="pali">Sumedha&shy;patthanā&shy;kathā</span>). Đạo sĩ Sumedha nằm trên bãi bùn để Đức Phật Dīpaṅkara và chư tăng bước qua, phát nguyện thành Phật. Đức Phật Dīpaṅkara thọ ký ông sẽ là Đức Phật Gotama. Sumedha quán xét và tìm ra mười pháp toàn hảo.

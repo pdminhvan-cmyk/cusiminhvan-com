@@ -17,6 +17,7 @@ faq:
   - { q: "Cp 9 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp9/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp9/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Vessantara* (<span class="pali">Vessantara&shy;cariya</span>). Bài dài nhất trong nhóm bố thí. Hoàng tử Vessantara, con hoàng hậu Phusatī, bố thí con voi trắng nên bị dân Sivi đuổi lên núi Vaṅka. Trong rừng, Ngài bố thí hai con cho Bà-la-môn Jūjaka, rồi bố thí hoàng hậu Maddī. Bảy lần đất rung động; sau cùng cả nhà trở về kinh thành Jetuttara.

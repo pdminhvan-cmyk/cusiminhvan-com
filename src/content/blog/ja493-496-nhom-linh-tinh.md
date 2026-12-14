@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja493 đến ja496). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-14.htm; Pāḷi Mahāsaṅgīti ja493 đến ja496 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Linh Tinh, Ja 493-496* (<span class="pali">Pakiṇṇakanipāta</span>). Phần cuối Nhóm Linh Tinh, 107 bài kệ theo số bản Việt. Đoàn thương buôn được cây đa cho đủ thứ vẫn muốn chặt cả gốc; vua Sādhīna lên cõi Trời rồi xin trở về để tự làm phước; mười hạng người mang danh Bà-la-môn bị vua Koravya gạt đi; và một bữa ăn được nhường dần từ vua đến vị tỳ khưu không còn chấp thủ.

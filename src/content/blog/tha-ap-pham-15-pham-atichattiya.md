@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap143 đến tha-ap152, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap143 đến tha-ap152 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap143 đến tha-ap152"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Atichattiya (Tha-ap 143-152)* (<span class="pali">Chattavagga</span>). Phẩm thứ mười lăm của phần Trưởng Lão (Chattavagga), gồm 10 ký sự (Tha-ap 143-152): lọng chồng trên bảo tháp, cột cờ, viền rào ngọc trai, vòng rào gỗ trầm, hoa ummā trong lễ hội bảo tháp, vôi bột ở cội Bồ Đề, san bằng con đường, tấm ván gỗ trầm, vòng hoa đội đầu và chiếc ghế bành.

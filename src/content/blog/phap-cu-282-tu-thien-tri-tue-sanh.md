@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 282 (Poṭṭhilattheravatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-282-tu-thien-tri-tue-sanh-hero-v1.webp"
 heroAlt: "Pháp Cú 282 - vị trưởng lão y áo ướt sũng chắp tay đứng trước một chú sa-di nhỏ ngồi vá y bên ao nước trong rừng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trưởng lão Poṭṭhila thông Tam tạng nhưng bị Đức Phật gọi là "Poṭṭhila rỗng"; ông vào rừng, khiêm hạ học với một chú sa-di bảy tuổi. [Đức Phật](/tra-cuu/duc-phat/) dạy: **tu thiền thì trí tuệ sanh, bỏ thiền thì trí tuệ diệt; biết hai ngả ấy, hãy tự nỗ lực cho trí tuệ tăng trưởng.**

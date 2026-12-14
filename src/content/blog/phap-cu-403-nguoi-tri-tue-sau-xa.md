@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 403 (Khemābhikkhunīvatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-403-nguoi-tri-tue-sau-xa-hero-v1.webp"
 heroAlt: "Pháp Cú 403 - Tỳ-kheo-ni Khemā đảnh lễ Đức Phật trên núi Linh Thứu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tỳ-kheo-ni Khemā đến đảnh lễ Đức Phật rồi lui ra khi thấy Đế Thích; [Đức Phật](/tra-cuu/duc-phat/) cho biết bà là bậc trí tuệ đệ nhất: **người trí tuệ sâu xa, khéo biết đạo, phi đạo, chứng đạt đích vô thượng - Ta gọi Bà-la-môn.**

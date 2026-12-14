@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 18 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv18/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv18/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv18"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ của Kaṇha* (<span class="pali">Kaṇhapetavatthu</span>). Người em đi khắp Dvāravatī lải nhải "Con thỏ, con thỏ", đòi "con thỏ từ mặt trăng". Khi anh Kaṇha bảo em mong vật không thể mong, em hỏi lại: "tại sao đến bây giờ anh vẫn sầu muộn về đứa con trai đã chết trước đây?"

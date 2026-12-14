@@ -15,6 +15,7 @@ faq:
   - { q: "Y tha khởi thuộc phần nhiễm hay tịnh?", a: "Luận nói y tha khởi có cả hai phần: phần biến kế sở chấp là tạp nhiễm, phần viên thành thật là thanh tịnh; vì thế y tha khởi được gọi là cả hai phần." }
 source: "CBETA, T31, no. 1594 (Bồ-tát Vô Trước tạo, Ngài Huyền Trang dịch) – bản dịch của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">識亦如是，無分別智火未燒時</span> <span class="hanviet-inline">(thức diệc như thị, vô phân biệt trí hỏa vị thiêu thời)</span> Phần *tướng của cái cần biết* trình bày ba tự tánh, rồi dùng ví dụ quặng đất có vàng để chỉ một thức y tha khởi có cả phần nhiễm lẫn phần tịnh.

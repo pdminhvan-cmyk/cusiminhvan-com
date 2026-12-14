@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Phối Hợp Cách Truyền Đạt (phần 16)* (<span class="pali">Hāra&shy;sampāta</span>). Phần 16 là mục 7-17, mục cuối của Lãnh Vực Phối Hợp Cách Truyền Đạt: giải câu kệ về bố thí, tự chế ngự, bỏ ác và tịch diệt, xếp là kinh "liên quan đến huân tập và liên quan đến thấu triệt". Sách đọc câu kệ theo nhiều lớp (phước bố thí và trì giới, thiện căn thế gian và xuất thế gian, phàm phu, Hữu Học, Vô Học), rồi đi qua mười sáu cách truyền đạt.

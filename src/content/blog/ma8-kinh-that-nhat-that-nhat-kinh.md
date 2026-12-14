@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ đăng trên SuttaCentral (ma8/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 2. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 2, kinh số 8 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.66 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">七日經</span> <span class="hanviet-inline">(thất nhật kinh)</span> (*Kinh Thất Nhật*, kinh Bảy mặt trời) là kinh thứ tám của Trung A-hàm. Tại [Tì-xá-li](/tra-cuu/vesali/), vườn cây Nại thị, [Đức Phật](/tra-cuu/duc-phat/) dạy rằng **tất cả các hành đều [vô thường](/tra-cuu/vo-thuong/)**, không bền, chóng đổi, không thể nương tựa, nên phải nhàm chán và cầu giải thoát. Ngài kể một chuỗi bảy cảnh: không mưa làm cây cỏ khô chết, rồi hai, ba, bốn, năm, sáu, bảy mặt trời lần lượt hiện ra, cho đến khi biển cạn, núi Tu-di và đại địa cháy không còn tro. Kinh kết bằng chuyện tiền thân đại sư Thiện Nhãn. Kinh tương đương AN7.66 trong Tăng Chi Bộ; **không có kinh Trung Bộ tương đương**.

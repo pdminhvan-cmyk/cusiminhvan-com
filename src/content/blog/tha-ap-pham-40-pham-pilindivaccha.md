@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap393 đến tha-ap402, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap393 đến tha-ap402 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap393 đến tha-ap402"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Piḷindivaccha (Tha-ap 393-402)* (<span class="pali">Pilindavacchavagga</span>). Phẩm thứ bốn mươi của phần Trưởng Lão (Pilindavacchavagga), gồm 10 ký sự dài (Tha-ap 393-402): Piḷindivaccha, Sela, Sabbakittika, Madhudāyaka, Padumakūṭāgāriya, Bakkula, Girimānanda, Salalamaṇḍapiya, Sabbadāyaka và Ajita.

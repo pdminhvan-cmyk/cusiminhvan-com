@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-a-di-da-02-hero-v3.webp"
 heroAlt: "Kinh A-di-đà bài 2 — chữ Hán 一心不亂, nhãn Đại Thừa"
 source: "CBETA, T12, no. 366 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bài 2 về Kinh A-di-đà đi qua nửa sau của kinh, phần chứa **pháp tu** của cả bộ kinh. Đức Phật nói không thể dùng "chút ít thiện căn, phước đức, nhân duyên" mà sinh về Cực Lạc; rồi chỉ ra cách: nghe danh hiệu A-di-đà, **chấp trì danh hiệu** từ một đến bảy ngày, **nhất tâm bất loạn**. Chư Phật sáu phương cùng hiện tướng lưỡi rộng dài để chứng thực lời ấy. Kinh kết bằng lời tự nhận của Đức Thích Ca: thành Phật và nói pháp này giữa **đời ác năm trược** là việc "rất khó", vì đây là **pháp mà cả thế gian khó tin**.

@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 71 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti71"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Người Chánh Kiến* (<span class="pali">Sammādiṭṭhikasutta</span>). Đức Phật nói Ngài đã thấy "các chúng sanh thành tựu thân làm thiện, thành tựu nói lời thiện, thành tựu ý nghĩ thiện, không chỉ trích các bậc Thánh, có chánh kiến".

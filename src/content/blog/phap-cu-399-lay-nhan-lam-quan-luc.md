@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 399 (Akkosakabhāradvājavatthu); Chú giải
 heroImage: "/images/posts/phap-cu-399-lay-nhan-lam-quan-luc-hero-v1.webp"
 heroAlt: "Pháp Cú 399 - người Bà-la-môn giận dữ đến hỏi Đức Phật tại Trúc Lâm"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bốn anh em Bà-la-môn dòng Bhāradvāja lần lượt đến mắng chửi rồi đều xuất gia theo [Đức Phật](/tra-cuu/duc-phat/). Ngài dạy: **không ác ý, nhẫn chịu phỉ báng, đánh, phạt hình, lấy nhẫn làm quân lực - Ta gọi Bà-la-môn.**

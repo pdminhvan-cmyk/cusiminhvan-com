@@ -15,6 +15,7 @@ faq:
   - { q: "Luận kết thúc bằng ý gì?", a: "Các kệ bảy chữ cuối bản Hán nói luận này từ đại bi mà ra, và hỏi rằng nếu không lấy đại bi làm chánh nhân thì người trí làm sao sinh được lòng mong cầu pháp." }
 source: "CBETA, T30, no. 1575 (Bồ-tát Long Thọ tạo, Thí Hộ dịch) – bản dịch của site; mảnh Phạn GRETIL (Lindtner)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">緣生亦無生，此最上實語</span> <span class="hanviet-inline">(duyên sinh diệc vô sinh, thử tối thượng thật ngữ)</span> Nửa sau *Lục thập tụng như lý luận* nói về cách dạy từ có đến lìa, về gốc của kiến chấp và tranh luận, về ba hạng người đối với sắc, và kết bằng đại bi.

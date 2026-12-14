@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 91 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti91"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Nghề Nuôi Sống* (<span class="pali">Jīvikasutta</span>). Đi bát khất thực là "nghề tận cùng trong các nghề nuôi sống", thiện gia nam tử chọn nó vì muốn chấm dứt khổ.

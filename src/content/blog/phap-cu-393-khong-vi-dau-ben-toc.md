@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 393 (Jaṭilabrāhmaṇavatthu); Chú giải 
 heroImage: "/images/posts/phap-cu-393-khong-vi-dau-ben-toc-hero-v1.webp"
 heroAlt: "Pháp Cú 393 - người Bà-la-môn tóc bện đứng trước Đức Phật hỏi về danh xưng Bà-la-môn"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một Bà-la-môn bện tóc nghĩ mình đáng được gọi là Bà-la-môn vì dòng dõi. [Đức Phật](/tra-cuu/duc-phat/) dạy: **được gọi Bà-la-môn không vì đầu bện tóc, không vì chủng tộc, thọ sanh; ai thật chân, chánh, tịnh mới gọi Bà-la-môn.**

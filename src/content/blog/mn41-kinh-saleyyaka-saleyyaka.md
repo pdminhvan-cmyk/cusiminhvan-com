@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn41-hero-v1.webp"
 heroAlt: "Các Bà-la-môn và gia chủ làng Sālā đến chào Đức Phật trong khu rừng gần làng — Kinh Sāleyyaka, MN41"
 source: "SuttaCentral — MN 41 (Sāleyyaka Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** [Đức Phật](/tra-cuu/duc-phat/) du hành trong nước Kosala cùng đại chúng Tỷ-kheo và dừng lại ở Sālā, một làng Bà-la-môn; các Bà-la-môn và gia chủ trong làng tìm đến hỏi: do nhân gì, duyên gì mà có người chết rồi sa vào cõi dữ, địa ngục, có người lại sinh lên cõi lành, cõi trời? Ngài đáp vắn tắt: hành phi pháp, bất chánh thì xuống cõi dữ; hành đúng pháp, chánh hạnh thì lên cõi lành. Được thỉnh giảng rộng, Ngài kể đủ **mười [nghiệp](/tra-cuu/nghiep/) đạo bất thiện** — ba nơi thân, bốn nơi lời, ba nơi ý — rồi **mười nghiệp đạo thiện** đối lại, kết bằng [chánh kiến](/tra-cuu/chanh-kien/). Tiếp đó Ngài nói người sống đúng pháp, nếu mong ước, có thể sinh vào **ba hạng đại gia**, vào **hai mươi bốn cõi trời** được kê tên, từ Tứ Thiên vương đến Phi tưởng phi phi tưởng xứ (bản Việt kể hai mươi lăm), và có thể ngay đời này chứng **lậu tận** — tâm giải thoát, tuệ giải thoát. Nghe xong, dân Sālā tán thán bằng bốn ảnh dụ và xin quy y [Tam Bảo](/tra-cuu/tam-bao/) trọn đời.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne36). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne36"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nguồn Phát Khởi Phương Pháp* (<span class="pali">Naya&shy;samuṭṭhāna</span>). Chương 36 (SC ne36) trả lời câu hỏi "nguồn phát khởi phương pháp là cái nào?": từ vô minh và tham ái chia ra hai hạng người, tà kiến và tham ái; từ đó dựng các nhóm bốn (thực, điều trái khuấy, chấp thủ, lậu hoặc, dòng lũ...) cùng phương thuốc đối trị, rồi rút về ba hạng người và hai hạng người, làm nền cho năm phương pháp (naya).

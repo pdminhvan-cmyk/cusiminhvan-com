@@ -15,6 +15,7 @@ faq:
   - { q: "Bản Việt trong bài là của ai?", a: "Bản văn xuôi của Ngài Tỳ khưu Indacanda (Tam Tạng Pāli - Việt tập 29). Bài trích 11 trong 41 kệ; toàn văn xem ở link nguồn." }
 source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp1.3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Sừng Tê Giác* (<span class="pali">Khaggavisāṇasutta</span>) gồm 41 kệ với điệp khúc <span class="pali">"eko care khaggavisāṇakappo"</span>: "nên sống một mình tựa như sừng của loài tê giác (chỉ có một)". Kinh được nhắc lại trong Paccekabuddhāpadāna (ký sự các vị Phật Độc Giác) và được giải thích trong Cūḷaniddesa.

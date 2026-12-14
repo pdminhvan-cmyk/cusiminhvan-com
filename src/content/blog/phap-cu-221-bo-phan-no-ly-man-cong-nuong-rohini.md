@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 221 (Rohinīkhattiyakaññāvatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-221-bo-phan-no-ly-man-cong-nuong-rohini-hero-v1.webp"
 heroAlt: "Pháp Cú 221 - thiếu nữ dòng Thích Ca che mặt bằng tấm khăn, quét dọn giảng đường hai tầng đón chư Tăng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Công nương Rohinī dòng Thích Ca nổi mụn khắp người, xấu hổ không dám ra ngoài; theo lời [Tôn giả A-nậu-lâu-đà](/tra-cuu/anuruddha/), nàng bán nữ trang xây giảng đường, và Đức Phật chỉ cho nàng gốc rễ nằm ở lòng sân hận. Pháp Cú 221, mở đầu phẩm Phẫn Nộ: **bỏ phẫn nộ, ly mạn, vượt qua mọi kiết sử, không chấp trước danh sắc - khổ không theo vô sản.**

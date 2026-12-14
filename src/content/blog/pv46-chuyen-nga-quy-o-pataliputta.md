@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 46 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv46/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv46/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv46"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ ở Pāṭaliputta* (<span class="pali">Pāṭaliputtapetavatthu</span>). Vị Dạ-xoa nói với người nữ: "Nàng đã đích thân nhìn thấy quả thành tựu của nghiệp của bản thân, ta sẽ đưa nàng đến Pāṭaliputta, không bị tổn hại." Nàng đáp: "Thiếp thực hành lời nói của ngài; ngài là thầy dạy học của thiếp." và nguyện "sẽ thực hiện không ít các việc phước thiện."

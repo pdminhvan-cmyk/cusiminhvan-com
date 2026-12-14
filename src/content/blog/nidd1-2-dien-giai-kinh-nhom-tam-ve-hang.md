@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd2). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Kinh Nhóm Tám về Hang* (<span class="pali">Guhaṭṭhaka&shy;sutta&shy;niddesa</span>). Bài diễn giải thứ hai đi qua tám câu kệ của Kinh Nhóm Tám về Hang (Snp 4.2). Trọng tâm là hình ảnh cái hang: thân ngũ uẩn mà chúng sanh bám vào, bị ô nhiễm che kín, đắm trong dục. Phần cuối chỉ lối ra: biết toàn diện về xúc và tưởng, không chấp "của tôi".

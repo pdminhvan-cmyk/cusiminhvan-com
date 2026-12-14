@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 7–8 (Mahākāḷattheravatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-7-8-quan-bat-tinh-ma-khong-lay-duoc-hero-v1.webp"
 heroAlt: "Pháp Cú 7–8 — vị trưởng lão toạ thiền quán tử thi nơi bãi thiêu trong đêm, vững như núi đá trước gió"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Hai anh em thương buôn cùng xuất gia. [Đức Phật](/tra-cuu/duc-phat/) dạy người anh Đại Hắc đề mục bất tịnh; ông ra bãi thiêu quán tử thi suốt đêm và chứng [A-la-hán](/tra-cuu/a-la-han/). Người em Tiểu Hắc tu hời hợt, nhớ vợ con, rồi bị những bà vợ cũ lột y kéo về đời. Khi chư tăng lo Đại Hắc cũng chung số phận, Đức Phật nói hai câu kệ Pháp Cú 7–8: **ai nhìn tịnh tướng, buông lung các căn thì Ma uy hiếp như gió quật cây yếu; ai quán bất tịnh, nhiếp căn tinh cần thì Ma không lay nổi, như gió thổi qua núi đá.**

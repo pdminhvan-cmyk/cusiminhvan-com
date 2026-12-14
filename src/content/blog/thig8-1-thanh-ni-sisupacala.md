@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 8.1 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 8.1 tương đương SN 5.7 (Tương Ưng Tỳ-kheo-ni). Bài SN 5.7 chưa có trên site." }
 source: "SuttaCentral - Therigatha 8.1 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ma Vương bảo Thánh ni Sīsūpacālā hãy chú nguyện tâm về các cõi trời; Ngài đáp: "Toàn bộ thế giới đều bị đốt cháy", rồi kết: "Này Tử Thần, ngươi đã bị đánh bại."

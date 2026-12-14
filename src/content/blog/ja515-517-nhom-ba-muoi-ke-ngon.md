@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja515 đến ja517). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-30a.htm, tamtangpaliviet.net/VHoc/33/33-30b.htm; Pāḷi Mahāsaṅgīti ja515 đến ja517 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Ba Mươi Kệ Ngôn, Ja 515-517* (<span class="pali">Tiṁsanipāta</span>). Phần giữa Nhóm Ba Mươi Kệ Ngôn, 119 bài kệ. Câu hỏi về phúc lợi và công lý đi qua ba người lớn rồi mới đến cậu bé Sambhava; người bị cùi kể chuyện đã đập đá vào đầu con khỉ cứu mình; và một nhà vua giải thích vì sao sẽ hiến mọi người cho thủy thần trừ bậc trí Mahosadha.

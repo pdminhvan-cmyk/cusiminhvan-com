@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 8.2 có kinh tương đương không?", a: "SuttaCentral ghi Udānavarga 26 và Hán tạng T210, T212, T213. Trên site chưa có bài tương đương." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud8.2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Niết-bàn Thứ Hai* (<span class="pali">Dutiyanibbānapaṭisaṁyuttasutta</span>). Cùng khung cảnh Ud 8.1, lời cảm hứng khác: "Khó thấy là vô ngã, Không dễ thấy, sự thật".

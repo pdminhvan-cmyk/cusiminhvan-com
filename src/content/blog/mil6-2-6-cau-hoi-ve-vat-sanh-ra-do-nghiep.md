@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.2.6, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.2.6/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Vật Sanh Ra do Nghiệp* (<span class="pali">Kammajādi&shy;pañha</span>). Câu hỏi thứ sáu Phẩm Không Chướng Ngại nối tiếp câu trước: vua hỏi cách phân loại các pháp theo nguồn sanh. Nagasena: chúng sanh có suy tư sanh do nghiệp, lửa và hạt giống do nhân, đất núi nước gió do mùa tiết; hư không và Niết Bàn không do cái nào cả, và Niết Bàn chỉ được thấy bằng ý thanh tịnh.

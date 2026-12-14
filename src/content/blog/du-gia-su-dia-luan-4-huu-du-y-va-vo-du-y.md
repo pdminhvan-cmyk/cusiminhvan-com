@@ -16,6 +16,7 @@ faq:
   - { q: "Hai loại Niết-bàn này có trong kinh Pāḷi không?", a: "Có. Kinh Itivuttaka 44 nói hai Niết-bàn giới: saupādisesā (còn dư y) và anupādisesā (không còn dư y)." }
 source: "CBETA, T30, no. 1579, q.50 (Ngài Huyền Trang dịch); Việt: Ngài Thích Giác Phổ, cư sĩ Trần Phá Nhạc dịch (kinh.viengiac.info); Pāḷi: SuttaCentral Iti 44"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Hai địa cuối của luận ngắn, chỉ vài trang ở quyển 50, nhưng là điểm đến của cả mười bảy địa. Hữu dư y là A-la-hán còn thân; Vô dư y là Niết-bàn không còn chỗ nương. Bài này đọc cách luận định nghĩa hai địa ấy.

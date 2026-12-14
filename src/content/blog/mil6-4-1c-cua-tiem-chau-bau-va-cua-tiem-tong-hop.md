@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.4.1, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.4.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Cửa Tiệm Châu Báu và Cửa Tiệm Tổng Hợp (Phần 3)* (<span class="pali">Anumāna&shy;pañha</span>). Nāgasena kể cửa tiệm châu báu: giới báu (các loại giới), định báu (định có tầm có tứ...), tuệ báu, giải thoát báu là A-la-hán, trí tuệ về giải thoát là trí quán xét lại, tuệ phân tích bốn loại, và bảy giác chi. Mỗi thứ có kệ khuyên mua bằng nghiệp lành mà chưng diện. Sau cùng là cửa tiệm tổng hợp, nơi có đủ mọi thành tựu.

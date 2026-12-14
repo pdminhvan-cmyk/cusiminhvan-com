@@ -15,6 +15,7 @@ faq:
   - { q: "Snp 1.6 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không ghi bản tương đương nào cho Snp 1.6. Riêng kệ 98 về phụng dưỡng cha mẹ già lặp lại gần nguyên văn ở kệ 124 của Snp 1.7 Kinh Người Hạ Tiện." }
 source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp1.6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Thoái Hóa* (<span class="pali">Parābhavasutta</span>) là chuỗi hỏi đáp giữa một vị Thiên nhân và đức Phật. Câu hỏi lặp lại: "Tiền đề của hạng người thoái hóa là gì?" Câu trả lời mở đầu: "người có sự ghét bỏ Giáo Pháp là người thoái hóa".

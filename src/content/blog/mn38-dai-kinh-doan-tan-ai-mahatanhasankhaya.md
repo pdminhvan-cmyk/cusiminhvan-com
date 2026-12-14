@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn38-hero-v1.webp"
 heroAlt: "Đức Phật chỉ cho chúng Tăng thấy ngọn lửa mang tên theo nhiên liệu — Đại Kinh Đoạn Tận Ái, MN38"
 source: "SuttaCentral — MN 38 (Mahātaṇhāsaṅkhaya Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tỳ-kheo Sāti, con người đánh cá, ôm một tà kiến: chính *cái thức này* dong ruổi, luân chuyển qua các đời mà "không đổi khác". Đức Phật gọi đó là "kẻ mê mờ", vì Ngài chưa từng dạy có một cái thức bất biến — Ngài dạy thức chỉ sanh **do [duyên khởi](/tra-cuu/duyen-khoi/)**, gọi tên theo duyên sanh ra nó, như lửa gọi tên theo nhiên liệu. Từ đó bài kinh mở ra toàn cảnh: thức cùng năm uẩn đều do duyên; bốn món ăn nuôi hữu tình đều lấy **ái** làm gốc; rồi trọn vẹn **mười hai chi phần duyên khởi** cả chiều sanh khởi lẫn chiều đoạn diệt, và con đường từ xuất gia, giữ giới, hộ trì căn, bốn thiền cho đến chỗ không còn hoan hỷ cảm thọ — ái tận, [giải thoát](/tra-cuu/niet-ban/). Kinh giảng tại [Sāvatthī](/tra-cuu/savatthi/), vườn [Cấp Cô Độc](/tra-cuu/anathapindika/).

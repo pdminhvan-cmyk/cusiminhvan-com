@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 303 (Cittagahapativatthu); Chú giải Pháp 
 heroImage: "/images/posts/phap-cu-303-nguoi-tin-tam-den-dau-cung-duoc-kinh-hero-v1.webp"
 heroAlt: "Pháp Cú 303 - vị cư sĩ hiền hậu bước vào tinh xá, các tỳ-kheo và dân chúng chắp tay đón"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Cư sĩ Citta được trọng vọng ở mọi nơi chứ không chỉ khi hầu Phật. [Đức Phật](/tra-cuu/duc-phat/) dạy: **người có tín tâm, đủ giới hạnh, có danh xưng và tài sản, đến chỗ nào cũng được cung kính.**

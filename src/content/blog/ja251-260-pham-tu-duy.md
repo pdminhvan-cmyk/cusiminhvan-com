@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja251 đến ja260). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-03.htm; Pāḷi Mahāsaṅgīti ja251 đến ja260 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Tư Duy, Ja 251-260* (<span class="pali">Saṅkappavagga</span>). Phẩm thứ nhất của Nhóm Ba Kệ Ngôn (mỗi chuyện ba bài kệ). Phẩm mở bằng mũi tên ái dục do tư duy tạo ra, qua người thầy đánh học trò để dạy, con rồng không trở lại vì bị xin quá đáng, con két biết chừng mực, cái giếng cũ đào quá lố, trận mưa tiền vàng của vua Mandhātu, và kết bằng sứ giả của cái bụng.

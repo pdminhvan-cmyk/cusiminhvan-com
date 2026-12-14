@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja443 đến ja446). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-10.htm; Pāḷi Mahāsaṅgīti ja443 đến ja446 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Mười Kệ Ngôn (phần 2), Ja 443-446* (<span class="pali">Dasakanipāta</span>). Phần hai Nhóm Mười Kệ Ngôn, 43 bài kệ. Vị ẩn sĩ chặn cơn giận như mưa dập bụi; ba lời chân thật cứu bé Yaññadatta khỏi nọc rắn; vua Nigrodha xét kẻ vô ơn Sākha; và đứa con nhỏ can cha đừng chôn sống ông nội.

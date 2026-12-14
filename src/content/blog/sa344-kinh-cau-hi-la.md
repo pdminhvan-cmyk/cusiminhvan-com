@@ -10,6 +10,7 @@ heroImage: "/images/posts/sa344-hero-v2.webp"
 heroAlt: "Hai Tôn giả Xá-lợi-phất và Ma-ha Câu-hi-la ngồi luận đạo trên núi Kỳ-xà-quật — Kinh Câu-hi-la, SA344 (Tạp A-hàm)"
 source: "SuttaCentral — SA 344 (雜阿含, 拘絺羅), Hán tạng Taishō T2 no.99 (T 0094b–0095b), Cầu-na Bạt-đà-la dịch; bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [vườn Trúc Ca-lan-đà](/tra-cuu/veluvana/) thành [Vương Xá](/tra-cuu/vuong-xa/), hai vị trưởng lão [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) và [Tôn giả Ma-ha Câu-hi-la](/tra-cuu/mahakotthita/) — bấy giờ cùng ở núi Kỳ-xà-quật — ngồi luận đạo. Câu-hi-la hỏi: Thánh đệ tử thành tựu pháp nào thì gọi là có **[chánh kiến](/tra-cuu/chanh-kien/)**, có lòng tin bất hoại nơi Phật? Tôn giả Xá-lợi-phất không trả lời bằng một câu, mà mở **năm lối vào** nối nhau: (1) biết như thật thiện – ác và cội gốc của chúng; (2) bốn loại thức ăn; (3) ba [lậu hoặc](/tra-cuu/lau-hoac/); (4) [khổ và Tứ Diệu Đế](/tra-cuu/tu-dieu-de/); (5) già chết cùng trọn [mười hai chi duyên khởi](/tra-cuu/duyen-khoi/). Mỗi lối đều theo một khuôn bốn phần: tuệ tri X, tập khởi của X, đoạn diệt của X, và con đường đưa đến đoạn diệt — tức [Thánh đạo tám ngành](/tra-cuu/bat-chanh-dao/). Câu-hi-la hỏi mãi "còn pháp nào khác nữa không", đến lượt thứ sáu thì Tôn giả Xá-lợi-phất quở: đuổi theo lời luận thì chẳng bao giờ cùng tận; ai đã đoạn vô minh, sanh minh trí thì còn tìm cầu gì nữa. Đàm đạo xong, hai vị ai về chỗ nấy.

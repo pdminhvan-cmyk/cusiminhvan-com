@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 27 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv27/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv27/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv27"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Gotama* (<span class="pali">Gotama&shy;buddha&shy;vaṁsa</span>). Đức Phật Gotama tự kể lịch sử của mình: chuyển pháp luân tại Isipatana, một lần tụ hội một ngàn hai trăm năm mươi vị, gia thế, đệ tử, cây Assattha, và lời báo trước rằng Ngài sẽ Niết Bàn "như là ngọn lửa cạn nguồn nhiên liệu".

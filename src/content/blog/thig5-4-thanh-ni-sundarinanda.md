@@ -15,6 +15,7 @@ faq:
   - { q: "Câu 'Yathā idaṁ tathā etaṁ' nghĩa là gì?", a: "Bản Việt dịch: Thân này như thế nào thì xác kia như vậy, xác kia như thế nào thì thân này như vậy, tức đặt thân mình ngang với tử thi đang quán." }
 source: "SuttaCentral - Therigatha 5.4 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Lời dạy mở đầu: "hãy nhìn thấy xác thân là bệnh hoạn, không trong sạch, hôi thối"; Thánh ni Sundarīnandā kết: "tôi có được trạng thái an tịnh, chứng được Niết Bàn".

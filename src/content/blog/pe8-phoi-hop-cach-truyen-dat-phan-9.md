@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Phối Hợp Cách Truyền Đạt (phần 9)* (<span class="pali">Hāra&shy;sampāta</span>). Phần 9 là mục 7-10 của bản Việt: giải câu kệ "Mưa rơi nhiều ở vật đã được che đậy". Che giấu lỗi thì bất thiện làm hư tâm; mở ra, thú nhận thì thiện pháp tăng trưởng như sen trong nước, như trăng thượng huyền. Sách xếp đây là "Kinh liên quan đến phiền não" và đi qua đủ mười sáu cách truyền đạt.

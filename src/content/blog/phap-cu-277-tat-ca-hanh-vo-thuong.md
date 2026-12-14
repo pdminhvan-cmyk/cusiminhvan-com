@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 277 (Aniccalakkhaṇavatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-277-tat-ca-hanh-vo-thuong-hero-v1.webp"
 heroAlt: "Pháp Cú 277 - các tỳ-kheo ngồi thiền trong rừng, lá rụng bay qua, ngọn đèn leo lét giữa gió"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Năm trăm tỳ-kheo tu thiền trong rừng chưa chứng quả, trở về xin đề mục khác; [Đức Phật](/tra-cuu/duc-phat/) dạy quán vô thường. **Tất cả hành vô thường; khi lấy tuệ quán thấy như vậy thì nhàm chán khổ đau - đó chính là con đường thanh tịnh.**

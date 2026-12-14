@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma221-hero-v1.webp"
 heroAlt: "Người trúng tên độc nằm trên đất, mũi tên còn cắm nơi ngực — Kinh Tiễn Dụ, Trung A-hàm 221, bản Hán tương đương MN63"
 source: "SuttaCentral — MA 221 箭喻經 (Taishō T26, tr. 804a23–805c10) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">箭喻經</span> (*Tiễn Dụ Kinh*, "Kinh Ví Dụ Mũi Tên") là bài **Trung A-hàm 221**, bản Hán tương đương [MN63 — Tiểu Kinh Māluṅkya](/blog/mn63-tieu-kinh-malunkya-culamalukya/). Tại [Xá-vệ](/tra-cuu/savatthi/), trong rừng Thắng Lâm ([Kỳ-đà-lâm](/tra-cuu/ky-vien/)), [Tôn giả Man Đồng tử](/tra-cuu/malunkyaputta/) ôm một tối hậu thư: nếu [Đức Thế Tôn](/tra-cuu/duc-phat/) không xác quyết **mười vấn đề siêu hình** — thế giới hữu thường hay vô thường, hữu biên hay vô biên; sinh mạng tức thân hay khác thân; [Như Lai](/tra-cuu/nhu-lai/) sau khi chết tồn tại hay không (bốn lối) — thì ông bỏ tu. Thế Tôn vặn lại: Ngài chưa từng hứa trả lời, ông cũng chưa từng xin như điều kiện; rồi khiển trách ông là **kẻ ngu si xuyên tạc**. Quay sang **các Tỳ-kheo**, Ngài kể ví dụ người trúng tên độc đòi biết đủ lai lịch mũi tên mới chịu rút — người ấy chết trước khi biết hết. Dù giữ quan điểm nào thì **sanh, già, bệnh, chết, sầu bi khổ não** vẫn còn, nên mười điều kia Ngài để là [vô ký](/tra-cuu/vo-ky/), chỉ xác quyết điều dẫn đến giải thoát: **[Bốn Thánh Đế](/tra-cuu/tu-dieu-de/)**.

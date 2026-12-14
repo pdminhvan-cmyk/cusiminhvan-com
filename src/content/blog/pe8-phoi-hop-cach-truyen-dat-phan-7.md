@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Phối Hợp Cách Truyền Đạt (phần 7)* (<span class="pali">Hāra&shy;sampāta</span>). Phần 7 là mục 7-8 của bản Việt: giải câu kệ Phật Tự Thuyết "Tâm của người nào giống như tảng đá". Tảng đá không rung vì gió, nóng, lạnh; tâm như vậy là vô si, vô tham, vô sân. Từ ba thiện căn, bậc Hữu Học làm sanh khởi mười pháp Vô Học; bốn sự tu tập (giới, thân, tâm, tuệ) được nối với tám chi Đạo. Sách xếp đây là "Kinh liên quan đến bậc Vô Học".

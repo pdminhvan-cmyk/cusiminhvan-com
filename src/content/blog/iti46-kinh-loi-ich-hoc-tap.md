@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 46 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti46"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Lợi Ích Học Tập* (<span class="pali">Sikkhānisaṁsasutta</span>). Kinh khuyên: "hãy an trú cho lợi ích của học tập, cho trí tuệ tối thượng, cho lõi cây giải thoát, cho niệm được tăng thượng".

@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 3.5 có kinh tương đương không?", a: "Truy vấn /api/parallels/snp3.5 của SuttaCentral không trả về kinh tương đương nào." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp3.5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Māgha* (<span class="pali">Māghasutta</span>). Ở núi Gijjhakūṭa, thanh niên Bà-la-môn Māgha, người bố thí rộng rãi, hỏi đức Phật cúng dường thế nào để được trong sạch. Đức Phật kể ra những bậc xứng đáng được cúng dường, rồi dạy: "hãy hiến dâng; trong lúc hiến dâng hãy khiến cho tâm được tịnh tín về mọi phương diện."

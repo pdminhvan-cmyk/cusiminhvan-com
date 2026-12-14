@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 24 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv24/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv24/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv24"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Kakusandha* (<span class="pali">Kakusandha&shy;buddha&shy;vaṁsa</span>). Đức Phật Kakusandha xuất hiện sau Đức Phật Vessabhū, thuyết pháp cho Dạ-xoa Naradeva. Bồ Tát khi ấy là vị Sát-đế-lỵ Khema, cúng dường bát, y, thuốc và mật mía, rồi xuất gia trong sự chứng minh của Ngài.

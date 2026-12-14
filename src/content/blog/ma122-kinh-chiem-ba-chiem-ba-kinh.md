@@ -16,6 +16,7 @@ faq:
   - { q: "MA122 khác MA37 thế nào?", a: "Cả hai đều tên Kinh Chiêm-ba nhưng là hai kinh khác nhau trong Trung A-hàm. MA122 thuộc Đại phẩm. Theo /api/parallels của SuttaCentral, MA122 tương đương AN8.10 và T64; không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 29, kinh số 122 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">瞻波經</span> <span class="hanviet-inline">(chiêm ba kinh)</span> (*Kinh Chiêm-ba*). Đêm rằm, Phật ngồi im lặng suốt đêm, không thuyết Biệt giải thoát (<span class="han">從解脫</span> <span class="hanviet-inline">(tùng (thung, tung, tòng, túng, tụng) giải (giới, giái) thoát)</span>), vì trong chúng có một Tỳ-kheo bất tịnh. Tôn giả Đại Mục-kiền-liên đưa người ấy ra ngoài. Phật dạy ba ví dụ: cỏ dại, lúa lép, cây rỗng.

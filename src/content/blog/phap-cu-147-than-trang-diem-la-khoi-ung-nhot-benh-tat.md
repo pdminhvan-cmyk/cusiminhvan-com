@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 147 (Sirimāvatthu); Chú giải Pháp Cú"
 heroImage: "/images/posts/phap-cu-147-than-trang-diem-la-khoi-ung-nhot-benh-tat-hero-v1.webp"
 heroAlt: "Pháp Cú 147 — xác người phủ vải nơi bãi tha ma, chúng Tăng đứng quán chiếu thân bất tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kỹ nữ Sirimā đẹp nổi tiếng thành [Vương Xá](/tra-cuu/vuong-xa/), một ngày sớt bát cũng đáng ngàn vàng. Nàng chết, [Đức Phật](/tra-cuu/duc-phat/) dặn giữ thi hài ngoài bãi tha ma cho đến khi trương sình, rồi cho rao **bán xác nàng giá một ngàn đồng vàng — hạ dần xuống đến cho không mà vẫn chẳng một ai chịu lấy.** Trước cảnh ấy Ngài nói kệ Pháp Cú 147: tấm thân trang điểm kia thật ra chỉ là một khối vết thương, một ổ bệnh, không có gì bền vững.

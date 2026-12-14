@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja281 đến ja290). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-03.htm; Pāḷi Mahāsaṅgīti ja281 đến ja290 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Chính Giữa, Ja 281-290* (<span class="pali">Abbhantaravagga</span>). Phẩm thứ tư của Nhóm Ba Kệ Ngôn. Phẩm mở bằng trái cây tên Chính Giữa, qua vua Kaṃsa cứu một trăm người nhờ kết giao bằng tâm từ, bầy heo rừng hợp sức thắng cọp, viên ngọc ma-ni không thể mài mờ, lời chê lợi lộc sai pháp, và kết bằng hai bài kệ "giới là tốt lành".

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe2). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Sự Hình Thành Giáo Lý (phần 3)* (<span class="pali">Sāsana&shy;paṭṭhāna</span>). Phần ba của Lãnh Vực Thứ Nhì nêu các loại Kinh: nghiệp, quả thành tựu và cả hai; Kinh được diễn giải, không được diễn giải và hỗn hợp; trí, điều có thể biết và cả hai; sự thấy và sự tu tập. Mỗi loại có câu kệ minh họa, phần lớn từ Pháp Cú và Phật Tự Thuyết.

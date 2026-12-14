@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 30 (Maghavatthu); Chú giải Pháp Cú"
 heroImage: "/images/posts/phap-cu-30-nho-khong-phong-dat-magha-thanh-de-thich-hero-v1.webp"
 heroAlt: "Pháp Cú 30 — chàng Magha cùng bạn hữu phát dọn đường, bắc cầu, dựng nhà nghỉ cho khách đường xa"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vì một câu hỏi của ông hoàng Mahāli xứ [Tỳ-xá-ly](/tra-cuu/vesali/), [Đức Phật](/tra-cuu/duc-phat/) kể lại tiền kiếp của vua trời [Đế Thích (Sakka)](/tra-cuu/sakka/): một thanh niên tên Magha, chỉ bằng việc lặng lẽ quét sạch chỗ đứng, phát đường, bắc cầu, dựng nhà nghỉ cho khách — và giữ tâm không giận ai — đã gom đủ phước để sinh làm chủ [cõi trời Ba mươi ba](/tra-cuu/tavatimsa/). Nhân đó Ngài nói kệ Pháp Cú 30: **không phóng dật đưa người lên địa vị tối thắng; không phóng dật thì được khen, phóng dật thì luôn bị trách.**

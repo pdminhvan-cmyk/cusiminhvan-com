@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-dia-tang-02-hero-v1.webp"
 heroAlt: "Kinh Địa Tạng phần 2/8 - chữ Hán 分身集會品, nhan Đại Thừa"
 source: "CBETA, T13, no. 412 (Thực-xoa-nan-đà dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">分身集會品</span> <span class="hanviet-inline">(Phân thân tập hội phẩm)</span> và <span class="han">觀眾生業緣品</span> <span class="hanviet-inline">(Quán chúng sinh nghiệp duyên phẩm)</span>. Vô số phân thân của Địa Tạng từ khắp nơi tụ về; Đức Phật xoa đầu và phó chúc những chúng sinh khó dạy. Sau đó thân mẫu Ma-da hỏi: chúng sinh tạo nghiệp gì thì chịu quả gì?

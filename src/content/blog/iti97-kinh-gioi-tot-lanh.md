@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 97 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti97"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Giới Tốt Lành* (<span class="pali">Kalyāṇasīlasutta</span>). Đức Phật dạy: vị Tỷ-kheo "có giới tốt lành, có pháp tốt lành, có tuệ tốt lành được gọi trong Pháp và Luật này là vị toàn hảo."

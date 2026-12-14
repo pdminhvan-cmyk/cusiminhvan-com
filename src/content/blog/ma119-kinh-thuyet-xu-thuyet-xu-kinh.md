@@ -16,6 +16,7 @@ faq:
   - { q: "MA119 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral: AN3.67 (Tăng Chi Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 29, kinh số 119 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">說處經</span> <span class="hanviet-inline">(thuyết (duyệt, thuế) xứ (xử) kinh)</span> (*Kinh Thuyết Xứ*). Phật dạy có ba **thuyết xứ** (<span class="han">三說處</span> <span class="hanviet-inline">(tam thuyết (duyệt, thuế) xứ (xử))</span>): quá khứ, vị lai, hiện tại. Kinh nêu cách xét một người có thể cùng nói, cùng luận hay không, và lối nói của bậc Thánh: không háo thắng, không ép người, nói nghĩa nói pháp.

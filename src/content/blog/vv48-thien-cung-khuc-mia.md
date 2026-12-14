@@ -15,6 +15,7 @@ faq:
   - { q: "Nàng tiên được che chở bởi ai?", a: "Bản Việt ghi nàng được hộ trì bởi vị Chúa của chư Thiên và được bảo vệ bởi chư Thiên cõi Ba Mươi Ba." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv48/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv48"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Khúc Mía* (<span class="pali">Ucchuvimanavatthu</span>). Lời đáp: "có tâm tịnh tín, tôi đã dâng ngài khúc mía với niềm vui không gì sánh bằng." Mẹ chồng giận vì nàng tự ý bố thí, ném cục đất đánh chết nàng; nàng sanh lên cõi Ba Mươi Ba.

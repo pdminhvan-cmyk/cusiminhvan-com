@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap453 đến tha-ap462, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap453 đến tha-ap462 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap453 đến tha-ap462"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Jagatidāyaka (Tha-ap 453-462)* (<span class="pali">Jagatidāyakavagga</span>). Phẩm thứ bốn mươi sáu của phần Trưởng Lão (Jagatidāyakavagga), gồm 10 ký sự (Tha-ap 453-462): nền đất cội Bồ Đề, quạt lông công, quạt bảo tọa, ba ngọn đuốc, tấm lót chân, hoa koraṇḍa rừng, lọng trắng, vòng hoa, hoa paṭṭi và vật thơm cúng nhục thân đức Phật.

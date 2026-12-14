@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 2.5 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps2.5/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps2.5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps2.5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Ly Tham Ái* (<span class="pali">Virāga&shy;kathā</span>). Chuyên luận ngắn này giảng một câu: ly tham ái là Đạo, sự giải thoát là Quả. Luận đi qua bốn sát-na Đạo, chỉ ra mỗi chi đạo lìa bỏ pháp đối nghịch và các phiền não, rồi đi qua bốn sát-na Quả với cùng khuôn ấy cho chữ giải thoát.

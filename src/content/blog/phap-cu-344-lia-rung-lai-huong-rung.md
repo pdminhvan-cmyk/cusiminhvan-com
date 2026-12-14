@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 344 (Vibbhantabhikkhuvatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-344-lia-rung-lai-huong-rung-hero-v1.webp"
 heroAlt: "Pháp Cú 344 - người tù bị trói giữa vòng lính cầm giáo, ngồi bình thản nhập định"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một tỳ-kheo đã đạt tứ thiền hoàn tục vì mê đồ trang sức, sa vào trộm cướp và bị đem ra pháp trường. [Đức Phật](/tra-cuu/duc-phat/) nói kệ: **lìa rừng lại hướng rừng, đã thoát khỏi buộc ràng lại chạy theo ràng buộc**; nghe xong, người ấy tỉnh ngộ và chứng quả.

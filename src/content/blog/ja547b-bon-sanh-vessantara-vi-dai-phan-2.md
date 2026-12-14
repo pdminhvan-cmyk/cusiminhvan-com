@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja547). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/TTPV/34_Ja_III.pdf; Pāḷi Mahāsaṅgīti ja547 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Vessantara Vĩ Đại (phần 2), Ja 547b* (<span class="pali">Vessantarajātaka</span>). Phần 2 của chuyện Vessantara (kệ 6334-6550). Gia đình Vessantara qua xứ Ceta, từ chối ngôi vua người Ceta dâng và được chỉ đường đến núi Vaṅka. Ở một làng Bà-la-môn, người vợ trẻ của lão Jūjaka bị chế giễu và đòi lão đi xin tôi tớ; lão lên đường tìm Vessantara. Gã thợ săn xứ Ceta, rồi ẩn sĩ Accuta, chỉ đường cho lão; các kệ cuối tả cảnh khu rừng nhỏ và khu rừng lớn quanh nơi Vessantara ở.

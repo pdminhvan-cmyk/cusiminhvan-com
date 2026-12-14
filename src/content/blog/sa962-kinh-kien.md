@@ -10,6 +10,7 @@ heroImage: "/images/posts/sa962-hero-v1.webp"
 heroAlt: "Du sĩ họ Bà-sa ngồi hỏi Đức Phật bên một ngọn lửa nhỏ sắp tàn trong vườn Trúc — Kinh Kiến, SA962 (Tạp A-hàm)"
 source: "SuttaCentral — SA 962 (雜阿含, 見), Hán tạng Taishō T2 no.99 (T 0245b–0246a), Cầu-na Bạt-đà-la dịch; bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại vườn Trúc, khu [Ca-lan-đà](/tra-cuu/veluvana/) thành [Vương Xá](/tra-cuu/rajagaha/), du sĩ họ Bà-sa ([Vacchagotta](/tra-cuu/vacchagotta/)) đem **mười bốn câu hỏi siêu hình** ra hỏi [Đức Phật](/tra-cuu/duc-phat/): thế gian thường hay vô thường, hữu biên hay vô biên, mạng với thân là một hay khác, [Như Lai](/tra-cuu/nhu-lai/) sau khi chết còn hay mất. Với tất cả, Thế Tôn đều đáp "Ta không thấy như vậy, không nói như vậy", vì ôm giữ chúng là **kiến giải điên đảo**, đi đôi với khổ, không đưa đến giải thoát. Hỏi chính Ngài thấy gì, Thế Tôn nói sở kiến của mình đã dứt hết, chỉ còn **thấy [Bốn Thánh đế](/tra-cuu/tu-dieu-de/)** và đoạn tận mọi ngã chấp — nên với bậc giải thoát, nói "sanh" hay "không sanh" đều không đúng. Ngài mượn **ví dụ ngọn lửa tắt** không thể nói đi về phương nào, rồi chỉ rằng [năm uẩn](/tra-cuu/ngu-uan/) làm nên "Như Lai" đã bị đoạn tận gốc như chặt ngọn cây đa-la. Bà-sa ví Pháp luật ấy như cây cổ thụ rụng hết cành lá chỉ còn trơ gốc, rồi hoan hỷ ra về.

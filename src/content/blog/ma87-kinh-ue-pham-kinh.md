@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma87-hero-v1.webp"
 heroAlt: "Chiếc mâm đồng — một sáng sạch, một phủ bụi — ví cho tâm có và không cấu uế; Kinh Uế Phẩm, MA87"
 source: "SuttaCentral — MA 87 (Kinh Uế Phẩm / 穢品經, Trung A-hàm), Hán Taishō T26, tr. 566a–569c + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bài kinh Hán <span class="han">穢品經</span> <span class="hanviet-inline">(uế phẩm kinh)</span> (tương đương [MN5](/blog/mn5-kinh-khong-ue-nhiem-anangana/)) do chính [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) — chứ không phải Đức Phật — giảng cho chúng Tỳ-kheo tại Bà-kì-sấu, trong núi Ngạc rừng Bố. Ngài nêu **bốn hạng người**: có hoặc không có "cấu uế", và biết hoặc không biết điều đó về mình; trong mỗi cặp, người **tự biết như thật** là hơn, người không tự biết là kém — ví như chiếc **mâm đồng** sạch hay bẩn, được lau chùi hay bỏ xó. Khi một Tỳ-kheo hỏi "cấu uế" là gì, Ngài đáp: đó là **vô lượng pháp ác bất thiện từ dục mà sanh** — kể đủ **mười một** mong cầu vị kỷ của người tu (giấu lỗi, được quở kín, được ngồi trước Phật, được đi trước, được chỗ và thức ăn bậc nhất, được vua và bốn chúng kính trọng, được vật dụng…), hễ không toại nguyện thì sanh tâm ác. Ngài ví người giấu uế trong tâm như **mâm đồng đậy nắp đựng phẩn**: mở ra thì ai cũng ghê. Cuối kinh, [Tôn giả Đại Mục-kiền-liên](/tra-cuu/moggallana/) nêu ví dụ **người thợ đẽo trục xe** để tán thán lời Xá-lợi-phất, rồi hai bậc đại đệ tử cùng tán thán nhau.

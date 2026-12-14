@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma175-hero-v1.webp"
 heroAlt: "Bốn chén thuốc nước bày trên nền gỗ cổ — ẩn dụ bốn thọ pháp — Kinh Thọ Pháp, MA175"
 source: "SuttaCentral — MA 175 (Trung A-hàm 175, 受法經), Taishō T01 no. 26 tr. 712c–713c; bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Câu-lâu-sấu](/tra-cuu/kuru/), trong đô ấp [Kiếm-ma-sắt-đàm](/tra-cuu/kammasadhamma/), [Đức Phật](/tra-cuu/duc-phat/) nêu một nghịch lý ai cũng gặp: người đời mong điều đáng yêu sanh, điều không đáng yêu diệt, nhưng lại thường được cái ngược lại — đó là "pháp ngu si". Ngài dạy thế gian thật có **bốn thọ pháp** (bốn cách lãnh thọ việc làm), xếp theo hai trục: **khổ hay lạc ngay hiện tại**, và **quả báo khổ hay lạc về sau**. Mỗi thọ pháp được định nghĩa bằng việc **làm hay đoạn trừ** mười nghiệp (từ [sát sanh](/tra-cuu/thap-thien-nghiep-dao/) cho đến [tà kiến](/tra-cuu/chanh-kien/)). Kẻ ngu si không biết như thật loại của từng thọ pháp nên hành ngược, người có trí tuệ biết như thật nên hành đúng. Bài khắc sâu bằng **bốn ví dụ thuốc** — thuốc ngon mà độc, phân trộn độc, phân trộn thuốc, tô mật trộn thuốc — cho thấy vị lúc uống không quyết định quả về sau. Đây là bản Hán đi cặp với [Đại Kinh Pháp Hành (MN46)](/blog/mn46-dai-kinh-phap-hanh-mahadhammasamadana/).

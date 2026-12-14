@@ -16,6 +16,7 @@ faq:
   - { q: "MA56 thuộc phẩm nào?", a: "MA56 là kinh thứ mười lăm của phẩm Tập tương ưng (習相應品), quyển 10 Trung A-hàm." }
 source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 56 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN9.3 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">彌醯經</span> <span class="hanviet-inline">(di hề (ê) kinh)</span> (*Kinh Di-hê*). Tôn giả Di-hê bỏ chỗ hầu [Đức Phật](/tra-cuu/duc-phat/) để vào rừng tu một mình, rồi bị ba niệm ác quấy nhiễu. Phật dạy năm pháp làm chín tâm giải thoát, đứng đầu là [thiện tri thức](/tra-cuu/thien-tri-thuc/), và bốn pháp tu tiếp: bất tịnh, từ, sổ tức, [vô thường](/tra-cuu/vo-thuong/). Được tưởng vô thường thì được tưởng [vô ngã](/tra-cuu/vo-nga/). **Không có kinh Trung Bộ tương đương.**

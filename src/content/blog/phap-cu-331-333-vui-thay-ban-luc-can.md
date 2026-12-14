@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 331-333 (Māravatthu); Chú giải Pháp Cú"
 heroImage: "/images/posts/phap-cu-331-333-vui-thay-ban-luc-can-hero-v1.webp"
 heroAlt: "Pháp Cú 331-333 - Đức Phật ngồi trong am cỏ giữa núi Tuyết, Ma vương đứng ngoài thưa chuyện"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** [Ma vương](/tra-cuu/ma-vuong/) xúi [Đức Phật](/tra-cuu/duc-phat/) đứng ra cai trị và hóa núi Tuyết thành vàng. Ngài từ chối, dạy rằng **niềm vui thật là có bạn lúc cần, biết đủ, kính cha mẹ và bậc hiền thánh, giữ giới đến già, có tín, có tuệ, không làm ác.**

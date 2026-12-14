@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 2.31-2.40 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag2.31 đến thag2.40/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag2.31-2.40/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Phẩm thứ tư Nhóm Hai gồm Migasira, Sivaka, Upavāṇa, Isidinna, Sambulakaccāna, Nitaka, Soṇa Poṭiriya, Nisabha, Usabha và Kappaṭakura. Có lời khải hoàn người làm nhà, tâm như tảng đá, và hai vị liên quan đến con voi.

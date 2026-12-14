@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap183 đến tha-ap192, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap183 đến tha-ap192 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap183 đến tha-ap192"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Kuṭajapupphiya (Tha-ap 183-192)* (<span class="pali">Kuṭajapupphiyavagga</span>). Phẩm thứ mười chín của phần Trưởng Lão (Kuṭajapupphiyavagga), gồm 10 ký sự (Tha-ap 183-192): hoa kuṭaja, hoa bandhujīvaka, bảy bông hoa, năm bó sen, đậu tây nghiền với mật, người đánh trống hầu cội Bồ Đề, lời chư Thiên tiễn bạn tái sanh, hoa tikaṇṇi, hoa mandārava lúc Phật Niết Bàn và hoa dâng vị Thinh Văn.

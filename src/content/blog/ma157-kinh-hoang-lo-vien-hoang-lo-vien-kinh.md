@@ -16,6 +16,7 @@ faq:
   - { q: "MA157 có kinh tương đương bên Pāḷi không?", a: "Theo /api/parallels của SuttaCentral, MA157 tương đương AN8.11 (Tăng Chi Bộ) và bản T75. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 40, kinh số 157 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">黃蘆園經</span> <span class="hanviet-inline">(hoàng lô viên kinh)</span> (*Kinh Hoàng Lô Viên*). Một Bà-la-môn già ở Tì-lan-nhã chống gậy đến trách Phật không đứng dậy chào bậc trưởng lão, rồi chê Phật vô vị, không biết sợ, không nhập thai. Phật nhận từng lời theo một nghĩa khác, rồi dùng ví dụ gà con mổ vỡ vỏ trứng, kể bốn thiền và ba minh. Ông bỏ gậy, đảnh lễ, xin quy y.

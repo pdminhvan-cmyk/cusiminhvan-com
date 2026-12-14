@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn80-hero-v1.webp"
 heroAlt: "Du sĩ Vekhanassa đứng đối đáp với Đức Phật trong rừng Kỳ-đà giữa đêm, các nguồn sáng từ đom đóm đến mặt trời xếp thành một dải — Kinh Vekhanassa, MN80"
 source: "SuttaCentral — MN 80 (Vekhanasa Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [rừng Kỳ-đà](/tra-cuu/ky-vien/) (Jetavana), du sĩ ngoại đạo [Vekhanassa](/tra-cuu/vekhanassa/) đến gặp [Đức Phật](/tra-cuu/duc-phat/) và thốt lên: "Sắc này là tối thượng!" Thế Tôn hỏi lại sắc ấy là gì; Vekhanassa chỉ đáp vòng vo "sắc nào không có sắc khác hơn nó", mà không mô tả được — như người si mê một cô gái đẹp chưa từng thấy mặt. Khi Vekhanassa ví "sắc tối thượng" ấy với hòn ngọc lưu ly (tượng trưng một [tự ngã](/tra-cuu/than-nga/) không bệnh sau khi chết), Thế Tôn dẫn ông qua **sáu lần so sánh quang sắc** — ngọc lưu ly, con đom đóm, ngọn đèn dầu, đống lửa, sao mai, trăng rằm, mặt trời giữa trưa — để lộ rằng cái "tối thượng" của ông còn thua cả con đom đóm. Rồi Ngài chuyển sang **năm dục trưởng dưỡng** và chỉ ra còn một thứ lạc vượt trên dục lạc. Vekhanassa khen vội, nhưng khi nghe nói chỉ bậc [A-la-hán](/tra-cuu/a-la-han/) mới hiểu nổi thì phẫn nộ, quay sang chê Phật. Thế Tôn gác lại chuyện quá khứ–tương lai, chỉ mời ông thử sống theo pháp để **tự thấy** sự giải thoát khỏi trói buộc của [vô minh](/tra-cuu/duyen-khoi/), như đứa trẻ lớn lên tự tuột khỏi dây trói. Nghe xong, Vekhanassa xin quy y trọn đời.

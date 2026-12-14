@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.2.6, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.2.6/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Có Nhiều Tội ở Hành Động Ác của Người Không Biết* (<span class="pali">Apuñña&shy;pañha</span>). Câu hỏi đối chọi ngắn giữa lời “người không biết mà sát sanh tạo tội nặng hơn” và câu Luật “người không biết thì không phạm”. Nāgasena đáp: hai lời nói về hai việc khác nhau; câu Luật chỉ áp dụng cho loại tội vi phạm có sự nhận thức.

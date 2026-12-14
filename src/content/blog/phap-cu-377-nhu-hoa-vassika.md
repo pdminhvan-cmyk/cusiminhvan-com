@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 377 (Pañcasatabhikkhuvatthu); Chú giải Ph
 heroImage: "/images/posts/phap-cu-377-nhu-hoa-vassika-hero-v1.webp"
 heroAlt: "Pháp Cú 377 - những bông hoa lài trắng rụng khỏi cành bên các vị tỳ-kheo ngồi thiền trong rừng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Năm trăm tỳ-kheo hành thiền thấy hoa lài sáng nở chiều rụng, quyết diệt tham sân si trước khi hoa tàn. [Đức Phật](/tra-cuu/duc-phat/) dạy: **như hoa vassika quăng bỏ cánh úa tàn, tỳ-kheo hãy giải thoát tham sân.**

@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 3.9 và MN 98 liên hệ thế nào?", a: "Theo /api/parallels (số kệ SuttaCentral), Snp 3.9 tương đương trọn vẹn MN 98 Kinh Vāseṭṭha; cùng một bản kinh nằm ở hai bộ. Trên site có bài MN 98." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp3.9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Vāseṭṭha* (<span class="pali">Vāseṭṭhasutta</span>). Hai thanh niên Bà-la-môn hỏi: "Do nòi giống là Bà-la-môn, hay trở thành (Bà-la-môn) là do hành động?" Đức Phật đáp: "Không phải do nòi giống là Bà-la-môn, không phải do nòi giống là phi Bà-la-môn, do hành động là Bà-la-môn, do hành động là phi Bà-la-môn."

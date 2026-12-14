@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 413 (Candābhattheravatthu); Chú giải Phá
 heroImage: "/images/posts/phap-cu-413-nhu-trang-sach-khong-ue-hero-v1.webp"
 heroAlt: "Pháp Cú 413 - vầng trăng tròn trong vắt trên tinh xá Kỳ Viên"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Nguyệt Quang sinh ra có hào quang nhờ phước cúng đĩa mặt trăng bằng đàn hương; xuất gia để học "chú thuật", Ngài chứng A-la-hán. [Đức Phật](/tra-cuu/duc-phat/) dạy: **như trăng, sạch không uế, sáng trong và tịnh lặng, hữu ái được đoạn tận - Ta gọi Bà-la-môn.**

@@ -15,6 +15,7 @@ faq:
   - { q: "Bản Việt Vv 81 có thiếu đoạn không?", a: "Có. Kệ đầu của lời đáp (Ahaṁ kapilavatthusmiṁ…) không có trong bản Việt trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv81/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv81"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Kanthaka* (<span class="pali">Kaṇḍaka&shy;vimāna&shy;vatthu</span>). Kanthaka kể: "Vào lúc nửa đêm, vị ấy đã ra đi vì sự Giác Ngộ." Khi bị bỏ lại, con ngựa buồn mà chết, sanh thiên, rồi đến gặp đức Phật và "đã làm trong sạch Pháp nhãn".

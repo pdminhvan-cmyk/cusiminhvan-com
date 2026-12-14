@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-vien-giac-06-hero-v1.webp"
 heroAlt: "Kinh Viên Giác phần 6/12 - chữ Hán 清淨慧章, cảnh thiên nhiên tĩnh lặng, nhãn Đại Thừa"
 source: "CBETA, T17, no. 842 (Phật-đà-đa-la dịch) · Bản Việt HT. Thích Thanh Từ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">清淨慧章</span> <span class="hanviet-inline">(Thanh Tịnh Tuệ chương)</span> Nếu ai cũng có tánh giác, sao lại có phàm, có thánh, có Phật? Bồ-tát Thanh Tịnh Tuệ hỏi đúng câu ấy. Phật trả lời: tánh giác không hơn kém; chỗ khác nhau chỉ là mức buông bỏ chấp trước. Chương chia bốn bậc "tùy thuận", và nhắc một ví dụ nổi tiếng: kinh điển là ngón tay chỉ mặt trăng.

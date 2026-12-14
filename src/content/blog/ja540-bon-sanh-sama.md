@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja540). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/VHoc/34/34-540.htm; Pāḷi Mahāsaṅgīti ja540 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Sāma, Ja 540* (<span class="pali">Suvaṇṇasāmajātaka</span>). Chuyện thứ ba của Nhóm Lớn, 125 bài kệ. Sāma đang xách nước bên sông thì bị vua Piliyakkha xứ Kāsi bắn trúng mũi tên tẩm độc. Sāma không oán vua, chỉ lo cho cha mẹ mù không ai phụng dưỡng. Vua hứa thay Sāma hầu hạ họ và đưa họ đến nơi Sāma nằm. Cha mẹ và một nữ thần nói lời chân thật về đức hạnh của Sāma, chất độc tiêu tan, Sāma sống lại và khuyên vua thực hành pháp.

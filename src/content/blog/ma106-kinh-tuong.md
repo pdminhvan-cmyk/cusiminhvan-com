@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma106-hero-v3.webp"
 heroAlt: "Kinh Tưởng — Trung A-hàm 106, bản Hán tạng tương đương MN1 Kinh Pháp Môn Căn Bản"
 source: "SuttaCentral — MA 106 想經 (Taishō T26, tr. 596b11–596c15) · Việt: HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">想經</span> <span class="hanviet-inline">(tưởng kinh)</span> — **Trung A-hàm 106**, bản Hán tạng tương đương [MN1 - Kinh Pháp Môn Căn Bản](/blog/mn1-kinh-phap-mon-can-ban/). Tại [Xá-vệ](/tra-cuu/savatthi/), Đức Phật nói về **ba hạng** đứng trước cùng một danh sách đối tượng — từ đất, nước, lửa, gió cho đến **cái Tất cả**: (1) sa-môn, bà-la-môn **tưởng** "đất là [thần ngã](/tra-cuu/than-nga/), đất là sở hữu của thần ngã, thần ngã là sở hữu của đất" — nên **không biết rõ đất**; (2) sa-môn, bà-la-môn **biết** "đất không phải thần ngã…" — nên **biết rõ đất**; (3) chính **Đức Phật ("Ta")** cũng biết như vậy. Kinh ngắn (526 chữ Hán), ba đoạn chính lặp một khuôn, cùng trục với MN1: [tưởng](/tra-cuu/sanna/) gắn "ngã" vào vật là gốc của không-biết.

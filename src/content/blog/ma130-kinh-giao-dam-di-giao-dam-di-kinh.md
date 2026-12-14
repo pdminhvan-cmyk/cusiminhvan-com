@@ -16,6 +16,7 @@ faq:
   - { q: "MA130 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA130 tương đương AN6.54 (Tăng Chi Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 30, kinh số 130 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">教曇彌經</span> <span class="hanviet-inline">(giáo đàm di kinh)</span> (*Kinh Giáo Đàm-di*). Tôn giả Đàm-di nóng tính, hay mắng các Tỳ-kheo, bị cư sĩ đuổi khỏi chùa. Phật kể chuyện thần cây và bảy vị đại sư thời xưa, rồi dạy thế nào là Sa-môn trụ pháp Sa-môn (<span class="han">沙門住沙門法</span> <span class="hanviet-inline">(sa-môn trụ Sa-môn pháp)</span>).

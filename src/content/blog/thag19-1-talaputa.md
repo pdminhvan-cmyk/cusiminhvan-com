@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 19.1 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag19.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag19.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Tālapuṭa mở đầu bằng mười sáu câu khi nào: khi nào sống một mình trong hang núi, cắt dây leo tham ái bằng gươm trí tuệ. Rồi Ngài đối thoại với tâm: chính tâm đã khích lệ Ngài xuất gia, vào rừng, quán vô thường; nay tâm lại muốn quay về. Ngài quyết trói tâm vào đề mục thiền như trói voi vào cột.

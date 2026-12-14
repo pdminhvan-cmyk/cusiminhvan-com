@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 201 (Kosalaraññoparājayavatthu); Chú gi
 heroImage: "/images/posts/phap-cu-201-chien-thang-sinh-thu-oan-bo-sau-moi-thang-bai-hero-v1.webp"
 heroAlt: "Pháp Cú 201 — vị vua bại trận nằm u sầu trong cung, ngoài xa là bãi chiến trường lặng khói"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vua [Ba-tư-nặc](/tra-cuu/pasenadi/) ba lần thua trận trước [A-xà-thế](/tra-cuu/ajatasattu/), về cung nằm dài bỏ ăn. Nghe chuyện, [Đức Phật](/tra-cuu/duc-phat/) nói Pháp Cú 201: **thắng thì sinh thù oán, thua thì nằm khổ — chỉ người đã buông cả thắng lẫn bại mới sống tịch tịnh an lạc.**

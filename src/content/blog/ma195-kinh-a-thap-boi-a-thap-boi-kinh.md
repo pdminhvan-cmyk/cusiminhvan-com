@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma195-hero-v1.webp"
 heroAlt: "Đức Phật gạn hỏi hai Tỳ-kheo A-thấp-bối và Phất-na-bà-tu tại Ca-la-lại (Kīṭāgiri) xứ Ca-thi — Kinh A-thấp-bối, MA195"
 source: "SuttaCentral — MA 195 (阿濕貝經, Trung A-hàm 195); Hán tạng Taishō (T26, tr. 749c–752c) + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trên đường du hành nước [Ca-thi](/tra-cuu/kitagiri/) (Kāsi), [Đức Phật](/tra-cuu/duc-phat/) chế giới một ngày chỉ ăn một lần. Đến [Ca-la-lại](/tra-cuu/kitagiri/), hai Tỳ-kheo [A-thấp-bối và Phất-na-bà-tu](/tra-cuu/assaji-punabbasuka/) — vốn là cựu chủ đất, chủ chùa, tông chủ — không chịu bỏ lối ăn bốn thời, lý luận "ăn sáng, chiều, tối, quá ngọ vẫn khỏe, sao bỏ hiện tại để chờ mai sau?". Phật cho gọi, vạch rõ Ngài **chưa từng dạy một chiều** rằng hễ thọ lạc là bất thiện tăng, hễ thọ khổ là thiện tăng; mà phải xét [cảm thọ](/tra-cuu/tho-vedana/) ấy đang nuôi lớn thiện hay bất thiện — nêu **bốn vế** cho thọ lạc và thọ khổ, rồi phân biệt **thân lạc, thân khổ, tâm lạc, tâm khổ** nào nên tu. Ngài nói không phải ai cũng còn việc phải làm nhờ không phóng dật: kể **bảy hạng người** từ bậc câu giải thoát đến bậc tùy tín hành; và cứu cánh trí phải nhờ **học, hành tuần tự**. Cuối kinh, hai vị vẫn không nhận pháp "tứ cú", Phật thầm nghĩ về người đệ tử có lòng tin sống trong cảnh giới của Ngài sẽ chứng một trong hai quả — cứu cánh trí ngay hiện tại hoặc [Bất hoàn](/tra-cuu/bat-lai/).

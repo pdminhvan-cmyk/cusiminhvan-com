@@ -27,3 +27,14 @@ export function collectTags(data: any): { label: string; kind: string }[] {
   for (const t of data.tags ?? []) out.push({ label: t, kind: 'Chủ đề' });
   return out;
 }
+
+// Trang /tag/<slug>/ chỉ sinh khi thẻ có >= 2 bài HOẶC có bài index:true.
+// Thẻ chỉ gắn 1 bài index:false (kho kinh/luận) bỏ trang để giữ dist < 20.000 file (giới hạn Cloudflare Pages).
+export function tagPageSlugs(posts: any[]): Set<string> {
+  const m = new Map<string, { n: number; idx: boolean }>();
+  for (const p of posts) for (const { label } of collectTags(p.data)) {
+    const s = slugify(label); const v = m.get(s) ?? { n: 0, idx: false };
+    v.n++; if (p.data.index !== false) v.idx = true; m.set(s, v);
+  }
+  return new Set([...m].filter(([, v]) => v.n >= 2 || v.idx).map(([s]) => s));
+}

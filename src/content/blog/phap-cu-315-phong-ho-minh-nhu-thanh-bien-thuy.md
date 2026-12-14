@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 315 (Sambahulabhikkhuvatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-315-phong-ho-minh-nhu-thanh-bien-thuy-hero-v1.webp"
 heroAlt: "Pháp Cú 315 - thành trì biên giới có tường lũy canh giữ, vài vị tỳ-kheo đi ngang cổng thành"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Các tỳ-kheo an cư ở thị trấn biên giới gặp nạn trộm cướp, trở về trình bày với [Đức Phật](/tra-cuu/duc-phat/). Ngài dạy: **như thành ở biên thùy được phòng hộ trong ngoài, hãy phòng hộ chính mình, sát-na chớ buông lung.**

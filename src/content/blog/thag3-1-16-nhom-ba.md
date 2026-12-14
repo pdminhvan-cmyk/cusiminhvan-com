@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 3.1-3.16 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag3.1 đến thag3.16/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag3.1-3.16/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Nhóm Ba gồm mười sáu vị: Aṅgaṇikabhāradvāja, Paccaya, Bakkula, Dhaniya, Mātaṅgaputta, Khujjasobhita, Vāraṇa, Passika, Yasoja, Sāṭimattiya, Upāli, Uttarapāla, Abhibhūta, Gotama, Hārita và Vimala. Có lời thệ không rời trú xá, con rắn trong hang chuột, một vị như Phạm Thiên.

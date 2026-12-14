@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 197–199 (Ñātikalahavūpasamanavatthu); 
 heroImage: "/images/posts/phap-cu-197-199-vui-thay-song-khong-thu-han-khong-benh-khong-tham-hero-v1.webp"
 heroAlt: "Pháp Cú 197–199 — Đức Phật ngồi kiết già giữa hư không trên dòng sông Rohiṇī, hai đoàn chiến sĩ hạ vũ khí"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Hai dòng họ Thích-ca và Koliya chung nhau một con đập trên sông Rohiṇī. Một mùa hạn, nước cạn, nông dân hai bờ cãi nhau rồi mắng nhiếc tới tận gốc gác tổ tiên; quân hai bên nai nịt vũ khí kéo ra sông. [Đức Phật](/tra-cuu/duc-phat/) — thân quyến của cả hai họ — ngồi kiết già giữa hư không trên dòng sông, hỏi một câu giản dị: *nước đáng giá bao nhiêu, còn sinh mạng các chiến sĩ đáng giá bao nhiêu?* Rồi Ngài nói ba kệ **Pháp Cú 197–199**: vui thay, sống giữa đám thù hận — bệnh hoạn — tham cầu mà lòng mình không thù hận, không bệnh, không tham.

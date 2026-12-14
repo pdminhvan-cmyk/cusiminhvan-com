@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja366 đến ja370). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-05.htm; Pāḷi Mahāsaṅgīti ja366 đến ja370 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Màu Da và Dáng Vóc (phần 2), Ja 366-370* (<span class="pali">Vaṇṇārohavagga</span>). Nửa sau Phẩm Màu Da và Dáng Vóc. Mật ong tẩm độc ví cho các dục; kẻ xúi trẻ nắm rắn độc bị rắn cắn, kệ "bụi tung ngược gió" (song song Pháp Cú 125); người bị trói vẫn bình thản; bánh xe quay trên đầu kẻ tham; thần cây palāsa sợ cây đa mọc ở chạng ba.

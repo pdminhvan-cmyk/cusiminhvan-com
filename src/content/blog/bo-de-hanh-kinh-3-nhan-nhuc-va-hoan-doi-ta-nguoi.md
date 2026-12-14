@@ -15,6 +15,7 @@ faq:
   - { q: "Hoán đổi ta người là gì?", a: "Bản Phạn gọi là parātmaparivartana, pháp tối mật: đặt người vào chỗ của ta và ta vào chỗ của người. Bản Hán dịch là tự tha chuyển, gọi là pháp bí mật tối thượng." }
 source: "CBETA, T32, no. 1662 (Thiên Tức Tai dịch) - bản dịch của site; tụng Phạn GRETIL; bản Việt HT. Trí Siêu (thichtrisieu.org)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">以最上祕密，自他轉行利</span> <span class="hanviet-inline">(dĩ tối thượng bí mật, tự tha chuyển hành lợi)</span> Bài này đi qua phần mở đầu phẩm Nhẫn nhục, rồi sang phần quán ta người bình đẳng và hoán đổi ta người, phần bản Phạn đặt ở chương Thiền định.

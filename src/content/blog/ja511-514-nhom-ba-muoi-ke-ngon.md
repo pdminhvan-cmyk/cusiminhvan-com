@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja511 đến ja514). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-30a.htm; Pāḷi Mahāsaṅgīti ja511 đến ja514 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Ba Mươi Kệ Ngôn, Ja 511-514* (<span class="pali">Tiṁsanipāta</span>). Phần đầu Nhóm Ba Mươi Kệ Ngôn, 137 bài kệ. Một vị ẩn sĩ ngồi chịu đói bên sông vì nhớ một trái xoài; một vị từ Thiên cung rao bán bình rượu bằng cách kể hết tác hại của nó; vua Jayaddisa và con giữ lời hứa trước kẻ ăn thịt người; và voi chúa sáu ngà, bị bắn, vẫn không hại người khoác y ca-sa.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.4.1, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.4.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Quả Thành Tựu của Nghiệp Có Năng Lực Lớn Hơn Thần Thông* (<span class="pali">Iddhi&shy;kamma&shy;vipāka&shy;pañha</span>). Câu hỏi mở đầu Phẩm về Trí Toàn Tri: Moggallāna thần thông bậc nhất, sao lại bị đánh bằng côn rồi viên tịch? Nāgasena đáp: thần thông và quả của nghiệp đều không thể nghĩ bàn, nhưng quả của nghiệp mạnh hơn, như ông vua giữa các vua, như lửa rừng mà ngàn lu nước không dập tắt.

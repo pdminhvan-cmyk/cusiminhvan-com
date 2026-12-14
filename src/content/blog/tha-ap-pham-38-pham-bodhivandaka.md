@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap373 đến tha-ap382, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap373 đến tha-ap382 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap373 đến tha-ap382"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Bodhivandaka (Tha-ap 373-382)* (<span class="pali">Bodhivandanavagga</span>). Phẩm thứ ba mươi tám của phần Trưởng Lão (Bodhivandanavagga), gồm 10 ký sự (Tha-ap 373-382): đảnh lễ cội Bồ Đề, hoa pāṭalī, ba đóa sen của con khỉ, hoa paṭṭi, hoa thất diệp, nắm vật thơm, hoa sālā trên giàn hỏa, quạt lá cọ, tràng hoa nhài và trái kāsumāri.

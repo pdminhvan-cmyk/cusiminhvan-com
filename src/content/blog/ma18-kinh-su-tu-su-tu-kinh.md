@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma18/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 4. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 4, kinh số 18 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.12 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">師子經</span> <span class="hanviet-inline">(sư tử kinh)</span> (*Kinh Sư Tử*) mở đầu quyển 4. Đại thần Sư Tử ở [Tì-xá-li](/tra-cuu/vesali/) theo phái Ni-kiền. Thầy ông ngăn ông gặp [Đức Phật](/tra-cuu/duc-phat/) vì Ngài chủ trương <span class="han">不可作</span> <span class="hanviet-inline">(bất khả tác)</span>. Đức Phật không cãi lại: Ngài nhận lời ấy là đúng, rồi kể thêm bảy lời gán khác và giải thích từng lời theo nghĩa của mình. Kinh tương đương AN8.12; **không có kinh Trung Bộ tương đương**.

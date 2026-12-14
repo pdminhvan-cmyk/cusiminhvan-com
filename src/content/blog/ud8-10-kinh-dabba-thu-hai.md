@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 8.10 có kinh tương đương không?", a: "SuttaCentral ghi Udānavarga 30, bản Hán T212, T213 và một đoạn trong Apadāna của Trưởng lão Ni. Trên site chưa có bài tương đương." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud8.10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Dabba Thứ Hai* (<span class="pali">Dutiyadabbasutta</span>), kinh cuối của Phật Tự Thuyết. Lời cảm hứng: "Như tia lửa cháy sáng, Phát từ búa sắt đập, Dần dần được nguội lạnh, Sanh thú không biết được".

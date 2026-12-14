@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 4 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp4/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Mahāsudassana* (<span class="pali">Mahā&shy;sudassana&shy;cariya</span>). Đức Phật kể khi là chuyển luân vương Mahāsudassana, Ngài cho rao ba lần mỗi ngày, mời ai đói, khát, thiếu áo, thiếu dù dép đến nhận, ở hàng trăm nơi, suốt trọn đời, không mong đền đáp, chỉ để thành tựu quả vị Toàn Giác.

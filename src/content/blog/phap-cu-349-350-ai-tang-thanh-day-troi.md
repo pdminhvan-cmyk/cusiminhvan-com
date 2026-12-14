@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 349-350 (Cūḷadhanuggahapaṇḍitavatthu);
 heroImage: "/images/posts/phap-cu-349-350-ai-tang-thanh-day-troi-hero-v1.webp"
 heroAlt: "Pháp Cú 349-350 - tỳ-kheo trẻ cầm bình bát đứng trước nhà đàn việt, cô gái rót nước cúng dường"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một tỳ-kheo trẻ chán đời tu vì cô gái dâng nước ở nhà đàn việt. [Đức Phật](/tra-cuu/duc-phat/) kể tiền thân chàng xạ thủ và dạy: **người bị tà niệm khuấy, chỉ thấy cái đẹp, thì ái tăng thành dây trói; ai vui lắng ý, quán bất tịnh, thường niệm sẽ diệt ái, cắt dây Ma.**

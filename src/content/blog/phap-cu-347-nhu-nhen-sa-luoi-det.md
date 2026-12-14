@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 347 (Khemātherīvatthu); Chú giải Pháp C
 heroImage: "/images/posts/phap-cu-347-nhu-nhen-sa-luoi-det-hero-v1.webp"
 heroAlt: "Pháp Cú 347 - hoàng hậu Khemā đứng trong giảng đường Trúc Lâm nhìn thiếu nữ quạt hầu Đức Phật hóa già"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Hoàng hậu Khemā tự hào nhan sắc, đến [Trúc Lâm](/tra-cuu/veluvana/) thấy một thiếu nữ đẹp tuyệt già đi trước mắt. [Đức Phật](/tra-cuu/duc-phat/) dạy: **người say ái dục tự lao xuống dòng như nhện nằm trong lưới mình dệt; người trí cắt nó, không ngoái lại, bỏ mọi khổ.**

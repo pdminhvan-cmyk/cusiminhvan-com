@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 4 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv4/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Koṇḍañña* (<span class="pali">Koṇḍañña&shy;buddha&shy;vaṁsa</span>). Sau Đức Phật Dīpaṅkara là Đức Phật Koṇḍañña. Bồ Tát khi ấy là vua Vijitāvī, cúng dường Đức Phật và chư tăng, được thọ ký, rồi dâng vương quốc và xuất gia.

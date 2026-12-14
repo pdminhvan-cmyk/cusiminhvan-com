@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja539). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/VHoc/34/34-539.htm; Pāḷi Mahāsaṅgīti ja539 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Đại Bổn Sanh Janaka, Ja 539* (<span class="pali">Mahājanakajātaka</span>). Chuyện thứ hai của Nhóm Lớn, 176 bài kệ. Giữa biển khơi không thấy bờ, Mahājanaka vẫn bơi; nữ thần hỏi vì sao còn gắng sức, chàng đáp con người cần phải nỗ lực. Về sau làm vua ở Mithilā, chàng nhìn hai cây xoài, cây có trái bị phá, cây không trái vẫn nguyên, rồi rời bỏ vương quyền. Hoàng hậu Sīvalī đi theo, đốt kho tàng để giữ chàng lại; nhà vua đáp "Chúng ta quả thật sống vô cùng an lạc", và cuối cùng chia tay hoàng hậu ở ngã rẽ.

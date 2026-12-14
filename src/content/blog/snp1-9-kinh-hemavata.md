@@ -15,6 +15,7 @@ faq:
   - { q: "Kinh Hemavata có bản tương đương chữ Hán không?", a: "Có. Theo /api/parallels của SuttaCentral, Snp 1.9 tương đương SA 1329 (Tạp A-hàm), SA2 328 (Biệt dịch Tạp A-hàm) và T 198 (Nghĩa Túc Kinh). Các bản này chưa có bài trên site." }
 source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp1.9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Hemavata* (<span class="pali">Hemavatasutta</span>) mở bằng lời rủ rê của một Dạ-xoa: "Hôm nay là ngày mười lăm, ngày Uposatha, đêm rực rỡ đã đến rồi." Hai vị đối đáp về phẩm hạnh Đức Phật, rồi hỏi Ngài về nguồn gốc thế giới và lối thoát khổ.

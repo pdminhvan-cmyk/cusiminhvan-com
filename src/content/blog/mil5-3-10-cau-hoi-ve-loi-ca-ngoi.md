@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.3.10, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.3.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Nói Lời Ca Ngợi* (<span class="pali">Vaṇṇa&shy;bhaṇana&shy;pañha</span>). Câu hỏi đối chọi: Phật dạy chớ vui mừng khi được khen, nhưng khi Bà-la-môn Sela ca ngợi, Ngài lại tự xưng “Ta là Pháp vương vô thượng”. Nāgasena đáp: lời thứ nhất nói bản chất của Pháp; lời thứ hai nói vì lòng bi mẫn, để Sela và ba trăm thanh niên lãnh hội.

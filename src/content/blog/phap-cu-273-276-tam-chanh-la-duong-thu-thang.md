@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 273-276 (Pañcasatabhikkhuvatthu); Chú giả
 heroImage: "/images/posts/phap-cu-273-276-tam-chanh-la-duong-thu-thang-hero-v1.webp"
 heroAlt: "Pháp Cú 273-276 - đông đảo tỳ-kheo ngồi trong pháp đường, Đức Phật bước vào; xa xa những con đường làng uốn qua đồi"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Năm trăm tỳ-kheo ngồi bàn chuyện đường làng gồ ghề hay bằng phẳng. [Đức Phật](/tra-cuu/duc-phat/) dạy: **Tám chánh là đường thù thắng, là con đường duy nhất đưa đến thanh tịnh và đoạn tận khổ đau; Như Lai chỉ thuyết dạy, mỗi người phải tự nhiệt tình thực hành.**

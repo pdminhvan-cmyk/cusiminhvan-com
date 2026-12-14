@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma28-hero-v1.webp"
 heroAlt: "Tôn giả Xá-lợi-phất ngồi bên giường bệnh của Trưởng giả Cấp Cô Độc — Kinh Giáo Hóa Bịnh, Trung A-hàm 28"
 source: "SuttaCentral — MA 28 教化病經 (Taishō T26, tr. 458b–461b) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">教化病經</span> <span class="hanviet-inline">(giáo hóa bệnh kinh)</span> (*Kinh Giáo Hóa Bịnh*, "kinh giáo hóa người bệnh") là bài **Trung A-hàm 28** của Hán tạng. Tại [Xá-vệ](/tra-cuu/savatthi/), Trưởng giả [Cấp Cô Độc](/tra-cuu/anathapindika/) bệnh nguy kịch, sai người đến hỏi thăm [Đức Phật](/tra-cuu/duc-phat/) và thỉnh Tôn giả [Xá-lợi-phất](/tra-cuu/sariputta/) đến nhà. Tôn giả nói **mười lần "chớ sợ"**: [phàm phu](/tra-cuu/puthujjana/) vì bất tín, ác giới, không đa văn, xan tham, ác tuệ, tà kiến, tà chí, tà giải, tà thoát, tà trí mà đọa địa ngục, còn trưởng giả chỉ có mười điều ngược lại và vốn đã là bậc [Tu-đà-hoàn](/tra-cuu/du-luu/). Nghe xong ông khỏi bệnh, ngồi dậy và kể lại chuyện xưa: ở [Vương Xá](/tra-cuu/rajagaha/) lần đầu nghe danh Phật, nửa đêm ra cổng thành được vị trời Mật-khí khuyên đi tiếp, gặp Phật ở [Trúc Lâm](/tra-cuu/veluvana/), thấy [bốn Thánh đế](/tra-cuu/tu-dieu-de/) và quy y; rồi về Xá-vệ trải tiền mua vườn của Thắng Lâm Đồng tử, dựng mười sáu dãy nhà lớn. Cuối kinh, Thế Tôn khen Xá-lợi-phất đã đem bốn điều Ngài nói lược mà giảng rộng thành mười cho Cấp Cô Độc.

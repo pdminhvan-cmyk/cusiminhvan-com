@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 48 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv48/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv48/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv48"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ ở Cây Xoài* (<span class="pali">Akkharukkhapetavatthu</span>). Pv 48 chỉ có một bài kệ: "Vật mà người bố thí, không hẳn (quả thành tựu) lại là vật ấy. Ông hãy bố thí". Kệ kết: "Ông hãy tỉnh thức, ông chớ xao lãng."

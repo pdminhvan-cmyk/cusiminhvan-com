@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 8.3 liên quan bài nào trên site?", a: "MN 26 Kinh Thánh Cầu nói về việc tìm cầu cái không sanh, vô thượng an ổn khỏi khổ ách, tức Niết-bàn. Hai bài đã được liên kết với nhau." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud8.3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Niết-bàn Thứ Ba* (<span class="pali">Tatiyanibbānapaṭisaṁyuttasutta</span>). Đức Phật dạy: "có sự không sanh, không hiện hữu, không bị làm, không hữu vi".

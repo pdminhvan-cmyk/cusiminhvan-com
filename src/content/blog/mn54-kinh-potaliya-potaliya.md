@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn54-hero-v1.webp"
 heroAlt: "Gia chủ Potaliya ăn mặc sang trọng, cầm dù đi dép, đến gặp Đức Phật ngồi dưới gốc cây trong khu rừng gần thị trấn Āpaṇa — Kinh Potaliya, MN54"
 source: "SuttaCentral — MN 54 (Potaliyasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại Āpaṇa, một thị trấn xứ Aṅguttarāpa, gia chủ Potaliya ăn mặc sang trọng đến gặp [Đức Phật](/tra-cuu/duc-phat/). Ông phẫn nộ khi bị gọi là "gia chủ", vì tự cho đã "đoạn tận tục sự" — giao hết tài sản cho con, sống tối thiểu. Phật chỉ ra rằng đoạn tận tục sự *trong giới luật bậc Thánh* là chuyện khác hẳn, gồm **tám pháp** (từ bỏ sát sanh cho đến quá mạn, mỗi pháp là một [kiết sử](/tra-cuu/kiet-su/)) và xa hơn nữa là đoạn tận toàn diện. Để thấy rõ nguy hiểm của dục, Ngài nêu **bảy ví dụ** — khúc xương, miếng thịt, bó đuốc cỏ, hố than, cơn mộng, tài vật vay mượn, cây đầy trái — rồi dạy tu [xả](/tra-cuu/thien-jhana/) hướng đến [ba minh](/tra-cuu/tam-minh/) và đoạn tận [lậu hoặc](/tra-cuu/lau-hoac/). Cuối kinh, Potaliya xin quy y.

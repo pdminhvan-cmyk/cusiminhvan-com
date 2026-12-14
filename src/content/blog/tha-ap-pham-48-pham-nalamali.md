@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap473 đến tha-ap482, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap473 đến tha-ap482 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap473 đến tha-ap482"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Naḷamālī (Tha-ap 473-482)* (<span class="pali">Naḷamālivagga</span>). Phẩm thứ bốn mươi tám của phần Trưởng Lão (Naḷamālivagga), gồm 10 ký sự (Tha-ap 473-482): tràng hoa sậy, ngọc ma-ni, trăm ngọn đuốc, quạt hoa nhài, món kummāsa, tám thẻ vật thực, hoa giripunnāga, trái vallikāra, đôi dép và cát rải đường kinh hành.

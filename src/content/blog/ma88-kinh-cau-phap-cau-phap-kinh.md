@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma88-hero-v1.webp"
 heroAlt: "Đức Phật nằm nghiêng nghỉ vì đau lưng, Tôn giả Xá-lợi-phất thay Ngài giảng pháp cho chúng Tỳ-kheo — Kinh Cầu Pháp, MA88"
 source: "SuttaCentral — MA 88 求法經 (Taishō T26, tr. 569c–571b) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">求法經</span> <span class="hanviet-inline">(cầu pháp kinh)</span> (*Kinh Cầu Pháp*) là bài **Trung A-hàm 88** của Hán tạng, tương đương [Kinh Thừa Tự Pháp (MN3)](/blog/mn3-kinh-thua-tu-phap-dhammadayada/). Tại nước Câu-tát-la, [Đức Phật](/tra-cuu/duc-phat/) dạy chúng Tỳ-kheo: hãy **hành cầu pháp, đừng hành cầu ẩm thực**, rồi nêu ví dụ đồ ăn dư — vị Tỳ-kheo thà nhịn đói chứ không nhận thì **vừa ý Phật** vì được mười ba đức như thiểu dục, tri túc, viễn ly, Niết-bàn. Ngài nói tiếp **bốn trường hợp** Tôn sư ưa viễn ly mà đệ tử theo hay không theo, rồi vì **đau lưng** mà nằm nghỉ, giao [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) giảng rộng. Tôn giả bác hai lời giải thích chưa thỏa đáng của chư Tỳ-kheo, chỉ ra **ba điều đáng chê** và **ba điều đáng tán thưởng** cho từng hạng đệ tử, rồi nêu **hai con đường giữa** đưa đến [Niết-bàn](/tra-cuu/niet-ban/) — đoạn trừ các phiền não và [Bát Thánh đạo](/tra-cuu/bat-chanh-dao/). Thế Tôn dậy khỏi cơn đau, tán thán Tôn giả.

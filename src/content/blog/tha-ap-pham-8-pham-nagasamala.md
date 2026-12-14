@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap73 đến tha-ap82, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap73 đến tha-ap82 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap73 đến tha-ap82"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Nāgasamāla (Tha-ap 73-82)* (<span class="pali">Nāgasamālavagga</span>). Phẩm thứ tám của phần Trưởng Lão (Nāgasamālavagga), gồm 10 ký sự (Tha-ap 73-82): hoa dâng ở bảo tháp, tịnh tín trước vết chân và tấm y phấn tảo của đức Phật, củ sen, một phần vật thực, thảm cỏ do con nai dâng, năm cây kim khâu, hoa pāṭali, cái chắp tay lúc bị sét đánh, và ký sự dài Tipadumiya về ba đóa sen hồng.

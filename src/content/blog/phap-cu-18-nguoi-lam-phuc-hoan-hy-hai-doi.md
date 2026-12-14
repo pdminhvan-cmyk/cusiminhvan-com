@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 18 (Sumanadevīvatthu); Chú giải Pháp C
 heroImage: "/images/posts/phap-cu-18-nguoi-lam-phuc-hoan-hy-hai-doi-hero-v1.webp"
 heroAlt: "Pháp Cú 18 — một thiên nữ trong hào quang cõi trời, biểu tượng cho người làm phước sinh về cảnh lành, hoan hỷ cả hai đời"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Sumanā, con gái út ông [Cấp Cô Độc](/tra-cuu/savatthi/), suốt đời chăm lo cúng dường chúng Tăng và chứng quả Tư-đà-hàm — cao hơn cả người cha mới đắc [Dự lưu](/tra-cuu/du-luu/). Lúc sắp mất, nàng gọi cha là "em nhỏ" khiến ông hoảng sợ tưởng con mê sảng; nhưng [Đức Phật](/tra-cuu/duc-phat/) giải thích nàng nói rất tỉnh, rồi cho biết nàng đã sinh lên cõi trời Đâu-suất. Nhân đó Ngài nói kệ Pháp Cú 18: **người làm phước hoan hỷ ngay đời này, hoan hỷ đời sau, và khi sinh về cảnh lành thì còn hoan hỷ hơn nữa.**

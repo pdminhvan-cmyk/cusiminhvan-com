@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja111 đến ja120). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01c.htm; Pāḷi Mahāsaṅgīti ja111 đến ja120 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Thiên Nga, Ja 111-120* (<span class="pali">Haṃsavagga</span>). Phẩm thứ mười hai của Nhóm Một Kệ Ngôn: mười chuyện, mỗi chuyện một bài kệ. Phẩm mở bằng hai câu đố (con lừa và con la, con đường bí mật của hoàng hậu Amarā), rồi các bài kệ về chó rừng say, con cá suy nghĩ chừng mực, kẻ dạy người mà mình không làm, lời nói quá mức, sự suy nghĩ và lời của người trí.

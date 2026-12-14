@@ -15,6 +15,7 @@ faq:
   - { q: "Vị ấy du hành những xứ nào?", a: "Bản Việt: (Tôi đã) du hành qua (các xứ sở) Aṅga, Magadha, Vajjī, Kāsī, và Kosala; trong năm mươi năm thọ dụng vật thực của các quốc độ, không có nợ nần." }
 source: "SuttaCentral - Therigatha 5.9 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** "Ngài đã nói với tôi rằng: ‘Này Bhaddā, hãy đến;’ việc ấy đã là sự tu lên bậc trên của tôi." Kệ khép lại bằng lời tán thán vị cư sĩ đã dâng y đến "vị ni đã được giải thoát khỏi các sự cột trói".

@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn128-hero-v3.webp"
 heroAlt: "Kinh Tùy Phiền Não — mười một tùy phiền não của tâm và nếp sống hòa hợp"
 source: "SuttaCentral — MN 128 (Upakkilesa Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ở [Kosambī](/tra-cuu/kosambi/), Tăng chúng chia phe cãi vã, "đả thương nhau bằng binh khí miệng lưỡi". [Đức Phật](/tra-cuu/duc-phat/) **ba lần** can ngăn, ba lần bị một Tỷ-kheo thưa "xin Thế Tôn đừng bận tâm". Sau bữa khất thực, Ngài dọn chỗ ở, cầm y bát, đứng nói một loạt kệ — trong đó có câu *"Hận thù diệt hận thù, không đời nào diệt được"* — rồi đi: ghé Tôn giả Bhagu, rồi đến khu rừng Pācīnavaṃsa nơi ba Tôn giả [Anuruddha](/tra-cuu/anuruddha/), [Nandiya](/tra-cuu/nandiya/), [Kimbila](/tra-cuu/kimbila/) sống [hòa hợp](/tra-cuu/hoa-hop/) "như nước với sữa". Ba vị kể chuyện thấy **ánh sáng và sắc** trong thiền rồi chúng biến mất; Đức Phật kể lại chính Ngài khi còn là Bồ-tát đã tìm ra **mười một [tùy phiền não](/tra-cuu/tuy-phien-nao/)** làm định sụp, đoạn trừ từng cái, tu định theo ba cách, và đạt "giải thoát bất động".

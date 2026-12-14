@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-18-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 18/28 - chữ Hán 隨喜功德品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">隨喜功德品</span> <span class="hanviet-inline">(Tùy Hỷ Công Đức phẩm)</span> trả lời một câu hỏi giản dị của Bồ-tát Di-lặc: người chỉ nghe kinh rồi vui theo thì được gì? Đức Phật kể chuỗi người truyền miệng đến người thứ năm mươi, rồi so niềm vui nhỏ ấy với một đại thí chủ suốt tám mươi năm. Thông điệp: tâm hoan hỷ với điều thiện là hạt giống quý, và mở lối cho người khác đến với Pháp cũng là tu.

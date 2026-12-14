@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 34 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp34/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp34/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp34"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Ekarāja* (<span class="pali">Eka&shy;rāja&shy;cariya</span>). Bồ-tát là vua Ekarāja, giữ giới, làm mười nghiệp lành và gom dân bằng bốn phép tiếp độ. Vua Dabbasena đánh chiếm thành, chôn Ngài dưới hố, đoạt cả vương quốc lẫn hậu cung; Ngài vẫn nhìn kẻ ấy như con trai yêu dấu. Bài khép lại nhóm từ ái.

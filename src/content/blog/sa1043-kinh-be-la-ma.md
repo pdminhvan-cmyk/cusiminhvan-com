@@ -10,6 +10,7 @@ heroImage: "/images/posts/sa1043-hero-v2.webp"
 heroAlt: "Đoàn Bà-la-môn làng Bề-la-ma cưỡi xe ngựa trắng, cầm lọng vàng và bình nước vàng ra rừng Thân-thứ hỏi Đức Phật — Kinh Bề-la-ma, SA1043 (Tạp A-hàm)"
 source: "SuttaCentral — SA 1043 (雜阿含, 鞞羅磨), Hán tạng Taishō T2 no.99 (T 0273a29–0273b09), Cầu-na Bạt-đà-la dịch; bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính & chú thích"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trên đường du hành ở nước Câu-tát-la (Kosala), [Đức Phật](/tra-cuu/duc-phat/) nghỉ trong rừng cây Thân-thứ phía bắc làng Bề-la-ma. Các gia chủ Bà-la-môn trong làng — lần này đến thật long trọng: cưỡi xe ngựa trắng, đông tùy tùng, cầm lọng vàng và bình nước vàng — ra tận rừng, xuống xe đi bộ vào hỏi Ngài: do nhân gì, duyên gì mà có người chết rồi đọa địa ngục, có người lại sinh lên trời? Kinh ghi cả câu hỏi lẫn lời đáp đều **vắn tắt**, dẫn chiếu "nói đầy đủ như kinh trên" — tức Kinh Bề-la-ma (1), SA1042 — nơi Phật chỉ rõ: tạo mười điều phi pháp (sát sanh … cho đến tà kiến) thì đọa, lìa mười điều ấy mà làm [mười nghiệp lành](/tra-cuu/thap-thien-nghiep-dao/) thì sinh thiên; người sống đúng pháp còn có thể cầu sinh vào các hạng người sang quý, các cõi trời, cho đến các quả [giải thoát](/tra-cuu/lau-hoac/). Nghe xong, các Bà-la-môn hoan hỷ, tùy hỷ, đứng dậy ra về. Bài tương đương bên tạng Pāḷi là [Kinh Verañjaka (MN42)](/blog/mn42-kinh-veranjaka-veranjaka/).

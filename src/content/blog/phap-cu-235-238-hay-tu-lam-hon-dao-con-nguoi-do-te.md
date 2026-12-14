@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 235-238 (Goghātakaputtavatthu); Chú giải 
 heroImage: "/images/posts/phap-cu-235-238-hay-tu-lam-hon-dao-con-nguoi-do-te-hero-v1.webp"
 heroAlt: "Pháp Cú 235-238 - ông lão gầy yếu ngồi trước Đức Phật trong nhà, bên ngoài một chiếc lá vàng úa rơi"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một người đồ tể ở [Xá-vệ](/tra-cuu/savatthi/) mổ bò suốt năm mươi lăm năm và chết thảm. Đứa con trốn đi, thành thợ bạc, sống đến già mà không làm được chút công đức nào. Khi các con ông thỉnh [Đức Phật](/tra-cuu/duc-phat/) cúng dường hồi hướng cho cha, Ngài dạy ông lão. Pháp Cú 235-238: **đời ngươi như lá úa, sứ giả Diêm vương đang chờ, đường dài mà không có tư lương - hãy tự làm hòn đảo cho mình, tinh cần, sáng suốt, gột sạch cấu uế.**

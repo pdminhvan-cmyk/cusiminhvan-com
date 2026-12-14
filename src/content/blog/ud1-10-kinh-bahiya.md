@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 1.10 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 26 (phẩm Niết-bàn), T 212.27, T 213.26, Thera-apadāna 538 và Tương Ưng 35.95 (lời dạy cho Tôn giả Māluṅkyaputta có cùng công thức thấy, nghe)." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Bāhiya* (<span class="pali">Bāhiyasutta</span>). Ba lần thưa thỉnh giữa đường khất thực, Tôn giả Bāhiya nhận lời dạy: "Trong cái thấy, sẽ chỉ là cái thấy. Trong cái nghe, sẽ chỉ là cái nghe". Tôn giả giải thoát ngay, rồi mệnh chung; lời cảm hứng nói về nơi "Mặt trời không chiếu sáng".

@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 14.1 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 14.1 hiện không có kinh tương đương được ghi nhận." }
 source: "SuttaCentral - Therigatha 14.1 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bị chặn đường, Thánh ni Subhā hỏi: "tại sao ông đứng cản ngăn tôi?" Gã khen đôi mắt; Ngài móc mắt trao: "Này, ông hãy mang đi con mắt cho ông đi". Gã xin thứ lỗi; gặp đức Phật, "con mắt đã trở nên giống như tình trạng trước đây."

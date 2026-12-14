@@ -19,6 +19,7 @@ faq:
 heroImage: "/images/posts/duy-thuc-phan-tong-quan-hero-v1.webp"
 heroAlt: "Thẻ tiêu đề Duy Thức từ nguyên bản Phạn - Duy Thức từ nguyên bản Phạn, kèm tên luận chữ Devanagari và IAST"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Người Việt học [Duy Thức](/tra-cuu/duy-thuc/) xưa nay chủ yếu qua bản Hán, nhất là bản dịch của [Ngài Huyền Trang](/tra-cuu/huyen-trang/) và *Thành Duy Thức Luận*. Từ năm 1925, khi Gs. Sylvain Lévi công bố bản Phạn hai tác phẩm then chốt của [Bồ-tát Thế Thân](/tra-cuu/the-than/) là *Triṃśikā* (Tam Thập Tụng) và *Viṃśikā* (Nhị Thập Luận), ta đã có thể đọc lại chúng từ nguyên ngữ. Loạt bài này dịch hai tác phẩm ấy thẳng từ Phạn văn sang tiếng Việt, từng tụng một, rồi đặt cạnh các bản Hán, Tạng và các bản dịch Pháp, Đức, Anh.

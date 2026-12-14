@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ đăng trên SuttaCentral (ma5/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 1. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 1, kinh số 5 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.72 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">木積喻經</span> <span class="hanviet-inline">(mộc tích dụ kinh)</span> (*Kinh Mộc Tích Dụ*, kinh ví dụ đống củi) là kinh thứ năm của Trung A-hàm, thuộc phẩm Bảy pháp. Trên đường du hành ở nước Câu-tát-la, [Đức Phật](/tra-cuu/duc-phat/) thấy một đống củi lớn đang cháy và hỏi các [Tỳ-kheo](/tra-cuu/ty-kheo/): ôm đống lửa ấy, hay ôm một thiếu nữ trang sức đẹp đẽ, điều nào vui hơn? Rồi Ngài đưa ra bảy cặp đối chiếu. Người tu dù chịu khổ hay chết vì lửa cũng không vì thế mà đọa; còn kẻ phá giới, không phải [Sa-môn](/tra-cuu/sa-mon/) mà xưng là Sa-môn, nhận đồ cúng dường của tín thí thì sau khi chết đọa [địa ngục](/tra-cuu/dia-nguc/). Kinh tương đương AN7.72 trong Tăng Chi Bộ; **không có kinh Trung Bộ tương đương**.

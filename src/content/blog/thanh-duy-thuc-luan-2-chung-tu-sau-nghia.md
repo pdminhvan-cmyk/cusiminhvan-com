@@ -15,6 +15,7 @@ faq:
   - { q: "Vì sao lúa, nếp bên ngoài cũng gọi là hạt giống?", a: "Luận nói lúa, nếp bên ngoài là do thức biến hiện, nên chỉ giả lập gọi là chủng tử; chủng tử đúng nghĩa là công năng trong thức A-lại-da." }
 source: "CBETA, T31, no. 1585 (Hộ Pháp v.v. tạo, Ngài Huyền Trang dịch); bản Việt HT. Thích Thiện Siêu (PDF phapthihoi.org)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">唯本識中功能差別具斯六義，成種非餘</span> <span class="hanviet-inline">(duy bản thức trung công năng sai biệt cụ tư lục nghĩa, thành chủng phi dư)</span> Quyển 2 *Thành duy thức luận* bàn kỹ về chủng tử: có loại vốn có và loại mới sinh, và phải đủ sáu nghĩa mới gọi là chủng tử.

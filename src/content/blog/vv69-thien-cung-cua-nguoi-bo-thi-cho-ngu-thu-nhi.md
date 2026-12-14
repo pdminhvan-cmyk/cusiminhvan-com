@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 69 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 69." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv69/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv69"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Bố Thí Chỗ Ngụ thứ nhì* (<span class="pali">Dutiyaupassayadāyaka<wbr>vimānavatthu</span>). Câu hỏi đổi hình ảnh: "Giống như mặt trời di chuyển ở không trung". Lời đáp như [Vv 68](/blog/vv68-thien-cung-cua-nguoi-bo-thi-cho-ngu/): "đã bố thí chỗ ngụ đến vị A-la-hán."

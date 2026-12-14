@@ -15,6 +15,7 @@ faq:
   - { q: "Vì sao luận nói như vậy là khế hợp trung đạo?", a: "Vì luận nói các pháp không phải hoàn toàn không, cũng không phải hoàn toàn chẳng không: có hư vọng phân biệt và có tánh không, nhưng không có hai thủ. Luận cho rằng cách nói này phù hợp với các kinh Bát-nhã." }
 source: "CBETA, T31, no. 1600 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) - bản dịch của site; tụng Phạn GRETIL"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">虛妄分別有，於此二都無</span> <span class="hanviet-inline">(hư vọng phân biệt hữu, ư thử nhị đô vô)</span> Bài mở đầu *Biện trung biên luận* nêu bảy nghĩa của toàn luận, rồi giải thích tụng then chốt: hư vọng phân biệt thì có, hai thủ trong đó thì không, và đó là cách luận hiểu trung đạo.

@@ -10,6 +10,7 @@ heroImage: "/images/posts/sa964-hero-v2.webp"
 heroAlt: "Du sĩ họ Bà-sa thỉnh pháp bên Đức Phật ở Trúc viên Ca-lan-đà, thành Vương Xá — Kinh Xuất Gia, SA964 (Tạp A-hàm)"
 source: "SuttaCentral — SA 964 (雜阿含, 出家), Hán tạng Taishō T2 no.99 (T 0246b–0247c), Cầu-na Bạt-đà-la dịch; bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Trúc viên Ca-lan-đà](/tra-cuu/veluvana/) ở [thành Vương Xá](/tra-cuu/vuong-xa/), một du sĩ họ Bà-sa ([Vacchagotta](/tra-cuu/vacchagotta/)) đến xin hỏi [Đức Phật](/tra-cuu/duc-phat/). Phật **im lặng ba lần**, chỉ nhận lời khi biết ông hỏi vì thật sự không biết chứ không khuấy phá. Ngài dạy gọn **ba pháp** (tham–sân–si) rồi **mười pháp** thiện – bất thiện, chốt ở quả [A-la-hán](/tra-cuu/a-la-han/) khi lậu hoặc diệt tận. Bà-sa hỏi dồn: có bao nhiêu Tỳ-kheo, Tỳ-kheo-ni, Ưu-bà-tắc, Ưu-bà-di đã đắc đạo — Phật đáp "không chỉ năm trăm mà nhiều hơn", lại nêu rõ **cư sĩ hưởng dục cũng chứng quả**: nam đắc [Tư-đà-hàm](/tra-cuu/nhat-lai/), nữ đắc [Tu-đà-hoàn](/tra-cuu/du-luu/). Ông ví Chánh pháp như dòng nước đổ xuôi về [Niết-bàn](/tra-cuu/niet-ban/), rồi xin xuất gia. Qua **bốn tháng** biệt trú và nửa tháng học, ông thọ cụ túc; Phật dạy thêm [chỉ và quán](/tra-cuu/chi-quan/). Chẳng bao lâu Bà-sa chứng A-la-hán, nhắn qua các Tỳ-kheo "con đã phụng sự Thế Tôn đầy đủ" — và được Phật **thọ ký bậc nhất**.

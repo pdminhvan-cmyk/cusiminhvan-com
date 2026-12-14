@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 17.2 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag17.2/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag17.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Sāriputta dạy đời sống tỳ khưu: ăn chừng mực, y đủ dùng, chỗ ngồi đủ che mưa; xa vọng tưởng, gần bậc trí chỉ lỗi như chỉ kho báu. Ngài kể mình chứng ngộ khi nghe Pháp, ví mình như núi đá không lay, không ưa sống không ưa chết, chờ thời như người làm thuê, rồi dặn chúng chớ để thời khắc trôi qua.

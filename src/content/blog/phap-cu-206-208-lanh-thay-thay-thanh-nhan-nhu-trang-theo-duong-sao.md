@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 206-208 (Sakkavatthu); Chú giải Pháp C�
 heroImage: "/images/posts/phap-cu-206-208-lanh-thay-thay-thanh-nhan-nhu-trang-theo-duong-sao-hero-v1.webp"
 heroAlt: "Pháp Cú 206-208 — vầng trăng đi giữa đường sao trên bầu trời đêm, bên dưới là Đức Phật nằm nghỉ được chăm sóc"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Những ngày cuối đời, [Đức Phật](/tra-cuu/duc-phat/) bệnh nặng ở làng Beluva. Trời [Đế Thích](/tra-cuu/sakka/) rời cung trời xuống tận tay săn sóc Ngài, không chút nhờm gớm. Khi chư Tăng trầm trồ, Ngài nói ba kệ Pháp Cú 206-208: **được thấy và sống gần bậc thánh là an lạc; sống với [người ngu](/tra-cuu/nguoi-ngu-nguoi-tri/) như sống với kẻ thù; hãy theo bậc trí như trăng theo đường sao.**

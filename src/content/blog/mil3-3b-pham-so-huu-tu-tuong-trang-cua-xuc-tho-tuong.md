@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil3.3.8, mil3.3.9, mil3.3.10, mil3.3.11, mil3.3.12, mil3.3.13, mil3.3.14, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil3.3.8, mil3.3.9, mil3.3.10, mil3.3.11, mil3.3.12, mil3.3.13, mil3.3.14/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Sở Hữu Tứ: Tướng Trạng của Xúc, Thọ, Tưởng* (<span class="pali">Vicāra&shy;vagga 8-14</span>). Bảy câu cuối Phẩm Sở Hữu Tứ giải hành tướng của các tâm sở đồng sanh với ý thức: xúc, thọ, tưởng, tư, thức, tầm, tứ, mỗi pháp một ví dụ đời thường.

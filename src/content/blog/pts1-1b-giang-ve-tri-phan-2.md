@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 1.1 (phần 2) dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps1.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps1.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps1.1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Trí (phần 2: trí 15-55)* (<span class="pali">Ñāṇa&shy;kathā</span>). Phần 2 của Giảng Về Trí giải trí 15 đến 55: các trí về tính khác biệt (vật nương, hành xứ, hành vi, lãnh vực, pháp), năm trí biết rõ, bốn trí phân tích, định không gián đoạn, an trú không uế nhiễm, thiền diệt, viên tịch Niết Bàn, các trí ly khai, rồi sáu thắng trí từ thần thông đến lậu tận.

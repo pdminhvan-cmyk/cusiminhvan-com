@@ -11,6 +11,7 @@ heroImage: "/images/posts/sa236-hero-v1.webp"
 heroAlt: "Tôn giả Xá-lợi-phất xuất khỏi thiền giữa rừng cây, ôm bát khất thực lặng soi tâm mình — Kinh Thanh Tịnh Khất Thực Trụ, SA236 (Tạp A-hàm)"
 source: "SuttaCentral — SA 236 (雜阿含, 清淨乞食住), Hán tạng Taishō T2 no.99 (T 0057b03–0057b28), Cầu-na Bạt-đà-la dịch; bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại rừng Kỳ-đà, vườn Cấp Cô Độc nước [Xá-vệ](/tra-cuu/savatthi/), sau một buổi tọa thiền trưa trong rừng, [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) đến đảnh lễ [Đức Phật](/tra-cuu/duc-phat/). Hỏi ra, Ngài biết vị đệ tử đang an trú trong **Không tam-muội** (<span class="han">空三昧</span>) — và khen đó là "thiền bậc thượng tọa". Nhân đó Phật dạy khuôn tu cho ai muốn vào chỗ an trú ấy: khi vào thành, lúc khất thực, khi ra khỏi thành, hãy tự soi "mắt ta thấy sắc, có khởi lên dục, ân ái, đắm nhiễm không?". Nếu **có** nhiễm thì phải tinh cần đoạn trừ gấp như người **bị lửa cháy đầu và áo**; nếu **không** nhiễm thì lấy thiện căn hỷ lạc ấy mà ngày đêm tu tập. Được vậy thì đi đứng nằm ngồi, bữa khất thực đều thanh tịnh — nên kinh gọi tên là "Thanh tịnh khất thực trụ". Đây là bản Hán cô đọng của cặp song tạng với [Kinh Khất Thực Thanh Tịnh](/blog/mn151-kinh-khat-thuc-thanh-tinh-pindapataparisuddhi/) (MN151).

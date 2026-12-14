@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 20 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp20/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp20/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp20"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Long vương Saṅkhapāla* (<span class="pali">Saṅkha&shy;pāla&shy;cariya</span>). Long vương Saṅkhapāla quyết định về bốn chi phần, nằm ở ngã tư đường, ai cần da thịt gân xương cứ lấy. Bọn vô lại cầm gậy đâm thủng mũi, đuôi, lưng rồi lôi Ngài đi; hơi thở của Ngài đủ đốt cả trái đất, nhưng Ngài không giận. Các kệ tóm tắt khép lại mười hạnh trì giới.

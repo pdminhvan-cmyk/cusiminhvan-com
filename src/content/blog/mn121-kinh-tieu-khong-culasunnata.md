@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn121-hero-v1.webp"
 heroAlt: "Tôn giả Ānanda thưa hỏi Đức Phật về an trú Không bên lâu đài Lộc Mẫu — Kinh Tiểu Không, MN121"
 source: "SuttaCentral — MN 121 (Cūḷasuññata Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), ở lâu đài Lộc Mẫu, Tôn giả [Ānanda](/tra-cuu/ananda/) nhắc lại một lời [Đức Phật](/tra-cuu/duc-phat/) từng nói ở Nagaraka — "Ta nhờ an trú Không nên nay an trú rất nhiều" — và xin xác nhận mình nghe có đúng. Thế Tôn nhận đúng, rồi chỉ cách **đi dần vào Không** (<span class="deva" lang="pi-Deva">सुञ्ञतावक्कन्ति</span> *suññatāvakkanti*): lấy ẩn dụ lâu đài trống voi, vàng, người mà vẫn còn chúng Tỷ-kheo, Ngài dạy một khuôn quán lặp lại qua **tám chặng** — lâm tưởng, địa tưởng, rồi bốn xứ vô sắc (Không vô biên xứ, Thức vô biên xứ, [Vô sở hữu xứ](/tra-cuu/vo-so-huu-xu/), [Phi tưởng phi phi tưởng xứ](/tra-cuu/phi-tuong-phi-phi-tuong-xu/)), đến **Vô tướng tâm định** và cuối cùng là giải thoát, đoạn tận [lậu hoặc](/tra-cuu/lau-hoac/). Mỗi chặng buông một lớp tưởng: cái gì không có thì thấy là không, cái còn lại thì biết là có — "thật có, không điên đảo". Chặng chót là **cứu cánh vô thượng thanh tịnh Không tánh**, nơi mọi Sa-môn, Bà-la-môn quá khứ, hiện tại, vị lai đều phải đi qua. Nghe xong, Tôn giả Ānanda hoan hỷ tín thọ.

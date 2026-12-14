@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 5.9 có kinh tương đương không?", a: "Theo /api/parallels: chỉ có các đoạn giải thích trong Cūḷaniddesa." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp5.9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Hemaka* (<span class="pali">Hemakasutta</span>). Bốn bài kệ. Tôn giả Hemaka xin "pháp diệt trừ tham ái"; Đức Thế Tôn chỉ: xua đi mong muốn và luyến ái ở các hình thức đáng yêu "là vị thế Niết Bàn, Bất Hoại."

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.5.11, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.5.11/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Trạng Thái Không Có Thầy của Vị Thầy* (<span class="pali">Ācariy&shy;ānācariya&shy;pañha</span>). Câu hỏi khép lại Phẩm Thân Thiết và toàn bộ Câu Hỏi Đối Chọi: Phật nói "không có ai là thầy của ta", lại gọi Āḷāra Kālāma là thầy. Nagasena đáp: trước khi giác ngộ, Bồ Tát có năm vị thầy về pháp thế gian; còn về pháp xuất thế gian và trí Toàn Tri thì Như Lai tự giác ngộ, không có thầy.

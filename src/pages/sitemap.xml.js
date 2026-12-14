@@ -52,6 +52,8 @@ export async function GET() {
   const hubDefs = [
     ['/kinh-trung-bo/', (p) => p.data.subcategory === 'kinh-trung-bo'],
     ['/trung-a-ham/', (p) => p.data.subcategory === 'trung-a-ham'],
+    ['/truong-a-ham/', (p) => p.data.subcategory === 'truong-a-ham'],
+    ['/tang-nhat-a-ham/', (p) => p.data.subcategory === 'tang-nhat-a-ham'],
     ['/kinh-phap-cu/', (p) => p.data.subcategory === 'kinh-phap-cu'],
     ['/khai-luan/', (p) => p.data.subcategory === 'khai-luan-phat-hoc'],
   ];
@@ -66,7 +68,7 @@ export async function GET() {
     if (ps.length) add(`/blog/category/${c.slug}/`, maxDate(ps.map(postLm)));
   }
   // 4 subcategory đã có hub: canonical -> hub, không đưa vào sitemap
-  const hubSubs = new Set(['kinh-trung-bo', 'trung-a-ham', 'kinh-phap-cu', 'khai-luan-phat-hoc']);
+  const hubSubs = new Set(['kinh-trung-bo', 'trung-a-ham', 'truong-a-ham', 'tang-nhat-a-ham', 'kinh-phap-cu', 'khai-luan-phat-hoc']);
   const subs = [...new Set(posts.map((p) => p.data.subcategory).filter(Boolean))].filter((s) => !hubSubs.has(s));
   for (const s of subs) {
     add(`/blog/subcategory/${s}/`, maxDate(posts.filter((p) => p.data.subcategory === s).map(postLm)));
@@ -74,7 +76,8 @@ export async function GET() {
   for (const g of groupDaiThua(posts.filter((p) => p.data.subcategory === 'kinh-dai-thua'))) {
     add(`/blog/kinh-dai-thua/${g.slug}/`, maxDate(g.posts.map(postLm)));
   }
-  for (const post of posts) add(`/blog/${post.slug}/`, postLm(post));
+  // bài index:false (kho kinh/luận đăng nhưng chưa mở index) KHÔNG vào sitemap
+  for (const post of posts.filter((p) => p.data.index !== false)) add(`/blog/${post.slug}/`, postLm(post));
 
   for (const g of GROUPS) {
     const rs = refs.filter((r) => g.types.includes(r.data.type) || (r.data.types || []).some((t) => g.types.includes(t)));

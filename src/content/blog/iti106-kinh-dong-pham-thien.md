@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 106 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti106"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Đồng Phạm Thiên* (<span class="pali">Sabrahmakasutta</span>). Đức Phật dạy: "Phạm thiên, này các Tỷ-kheo, là đồng nghĩa với mẹ cha", vì mẹ cha "nuôi chúng lớn, dưỡng dục chúng, giới thiệu chúng vào đời."

@@ -15,6 +15,7 @@ faq:
   - { q: "Lời nguyện cuối của Bồ-đề hành kinh là gì?", a: "Nguyện trụ như Văn-thù, hoặc trong hư không hoặc trong thế gian, để phá khổ thế gian; khổ của thế gian ta nhận hết, điều lành của thế gian thì mong chúng sinh được niềm vui của Bồ-tát. Bản Phạn tụng 10.55 là câu nổi tiếng: còn hư không, còn chúng sinh thì ta còn ở lại." }
 source: "CBETA, T32, no. 1662 (Thiên Tức Tai dịch) - bản dịch của site; tụng Phạn GRETIL; bản Việt HT. Trí Siêu (thichtrisieu.org)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">心不自見心，世尊之所說</span> <span class="hanviet-inline">(tâm bất tự kiến tâm, Thế Tôn chi sở thuyết)</span> Bài cuối đi qua phẩm Bát-nhã (hai đế, tâm không tự thấy tâm) và phẩm Hồi hướng, nơi bản Hán khép lại bằng lời nguyện nhận hết khổ của thế gian.

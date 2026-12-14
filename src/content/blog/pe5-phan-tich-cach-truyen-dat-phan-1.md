@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Phân Tích Cách Truyền Đạt (phần 1)* (<span class="pali">Hāra&shy;vibhaṅga</span>). Lãnh Vực Thứ Năm phân tích từng cách truyền đạt. Phần 1 gồm cách chỉ bảo (xét kinh nói về thiện, bất thiện hay Chân Lý nào) và cách tìm hiểu (xét đoạn kệ, câu hỏi, câu chất vấn, trước sau, kệ tóm lược), lấy các câu hỏi của Tôn giả Ajita làm ví dụ.

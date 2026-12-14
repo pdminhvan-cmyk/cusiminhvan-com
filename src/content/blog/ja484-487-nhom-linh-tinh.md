@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja484 đến ja487). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-14.htm; Pāḷi Mahāsaṅgīti ja484 đến ja487 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Linh Tinh, Ja 484-487* (<span class="pali">Pakiṇṇakanipāta</span>). Phần đầu Nhóm Linh Tinh, 77 bài kệ. Chim két giải thích món nợ, món cho vay và kho của chôn giấu; nàng nhân điểu Candā khóc chồng trúng tên; chim diều hâu cầu cứu bạn bè để giữ đàn con; và cuộc vấn đáp về thế nào mới thật là Bà-la-môn.

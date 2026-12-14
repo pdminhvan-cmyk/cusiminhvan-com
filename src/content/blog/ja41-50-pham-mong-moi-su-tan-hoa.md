@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja41 đến ja50). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01a.htm; Pāḷi Mahāsaṅgīti ja41 đến ja50 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Mong Mỏi Sự Tấn Hóa, Ja 41-50* (<span class="pali">Atthakāmavagga</span>). Phẩm thứ năm của Nhóm Một Kệ Ngôn: mười chuyện, mỗi chuyện một bài kệ. Ba bài đầu cùng một điệp khúc về kẻ không nghe lời khuyên của người thương mình; các bài sau nói kẻ thù có trí còn hơn bạn ngu, việc tốt mà người không khéo làm thì hỏng, cầu lợi sai cách, và chờ ngày giờ tốt mà mất cơ hội.

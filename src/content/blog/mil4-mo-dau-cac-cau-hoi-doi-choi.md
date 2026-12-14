@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil4.1, mil4.2, mil4.3, mil4.4, mil4.5, mil4.6, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil4.1, mil4.2, mil4.3, mil4.4, mil4.5, mil4.6/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Mở Đầu Các Câu Hỏi Đối Chọi* (<span class="pali">Meṇḍaka&shy;pañhā&shy;rambha&shy;kathā</span>). Phần mở đầu Câu Hỏi Đối Chọi: vua đã thông Tam Tạng, thấy những chỗ lời Phật có vẻ trái nhau, thọ trì tám đức tính trong bảy ngày rồi thỉnh Nāgasena vào rừng vắng. Vua nêu tám nơi nên tránh, chín hạng người làm lộ bí mật, tám nhân làm trí chín muồi, hai mươi lăm đức tính của thầy; Nāgasena nêu mười đức tính [cư sĩ](/tra-cuu/cu-si/).

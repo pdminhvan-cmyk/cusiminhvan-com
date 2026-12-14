@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja406 đến ja410). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-07.htm; Pāḷi Mahāsaṅgīti ja406 đến ja410 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Gandhāra, Ja 406-410* (<span class="pali">Gandhāravagga</span>). Năm chuyện đầu Phẩm Gandhāra, 38 bài kệ. Vua xứ Gandhāra đã xuất gia nói lời đúng pháp; khỉ chúa lấy thân làm cầu cho bầy khỉ; người thợ gốm và vợ cùng xuất gia sau khi thấy bốn vị vua; con voi già bị bỏ rơi khi hết lợi ích; và ẩn sĩ khóc con voi Somadatta.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap383 đến tha-ap392, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap383 đến tha-ap392 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap383 đến tha-ap392"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Avaṇṭaphala (Tha-ap 383-392)* (<span class="pali">Avaṭaphalavagga</span>). Phẩm thứ ba mươi chín của phần Trưởng Lão (Avaṭaphalavagga), gồm 10 ký sự (Tha-ap 383-392): tám vị dâng trái cây (avaṇṭa, bánh mì, sung, pilakkha, phārusa, valli, chuối, mít), ký sự Tôn giả Soṇa Koṭivīsa, và Pubbakammapilotika do chính đức Phật kể về các nghiệp cũ.

@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 382 (Sumanasāmaṇeravatthu); Chú giải Ph
 heroImage: "/images/posts/phap-cu-382-nhu-trang-thoat-khoi-may-hero-v1.webp"
 heroAlt: "Pháp Cú 382 - chú sa-di nhỏ bay trong không trung tay xách hũ nước vàng, vầng trăng ló khỏi mây"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Sa-di Sumana bảy tuổi bay đi lấy nước hồ Anotatta khi năm trăm sa-di khác từ chối. [Đức Phật](/tra-cuu/duc-phat/) dạy: **tỳ-kheo tuy tuổi nhỏ mà siêng tu giáo pháp Phật thì soi sáng thế gian như trăng thoát khỏi mây.**

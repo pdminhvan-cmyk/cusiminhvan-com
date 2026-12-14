@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 305 (Ekavihārittheravatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-305-mot-minh-dieu-phuc-vui-trong-rung-hero-v1.webp"
 heroAlt: "Pháp Cú 305 - một vị trưởng lão ngồi thiền một mình dưới gốc cây giữa rừng sâu tĩnh lặng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trưởng lão Ekavihārī đi, đứng, ngồi một mình mà không chán. [Đức Phật](/tra-cuu/duc-phat/) khen: **ai ngồi nằm một mình, độc hành không mỏi mệt, tự điều phục một mình, người ấy sống an vui nơi rừng sâu.**

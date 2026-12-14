@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma201-hero-v1.webp"
 heroAlt: "Đức Phật giảng pháp cho chúng Tỳ-kheo bên ngọn lửa trại — ví dụ thức sanh theo duyên, Kinh Trà-đế, MA201"
 source: "SuttaCentral — MA 201 (Kinh Trà-đế), Trung A-hàm (Madhyamāgama) bản Hán Taishō T26 kinh 201 + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tỳ-kheo Trà-đế (Kê-hòa-đa Tử) ôm một ác kiến: chính *cái thức này* luân chuyển, tái sanh qua các đời mà "không đổi khác" — một tự ngã trá hình. [Đức Phật](/tra-cuu/duc-phat/) quở ông là "kẻ ngu si", vì Ngài chỉ dạy thức sanh **do [duyên khởi](/tra-cuu/duyen-khoi/)**, gọi tên theo duyên, như lửa gọi tên theo nhiên liệu. Từ đó Ngài dẫn chúng Tăng qua khung "chân thể" ba đề mục, trọn **mười hai nhân duyên** cả chiều lưu chuyển lẫn hoàn diệt, một loạt câu tự kiểm, rồi vòng luân hồi từ lúc thọ thai tới chỗ tham trước cảm thọ — và con đường ngược lại: không tham trước cảm thọ thì ái tận, [giải thoát](/tra-cuu/ai-tan-giai-thoat/). Kinh giảng tại [Xá-vệ](/tra-cuu/savatthi/), rừng Thắng lâm, [vườn Cấp cô độc](/tra-cuu/anathapindika/).

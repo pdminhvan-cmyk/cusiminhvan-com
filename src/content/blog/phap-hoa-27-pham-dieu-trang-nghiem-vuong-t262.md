@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-27-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 27/28 - chữ Hán 妙莊嚴王本事品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">妙莊嚴王本事品</span> <span class="hanviet-inline">(Diệu Trang Nghiêm Vương bổn sự phẩm)</span> kể chuyện tiền thân: vua Diệu Trang Nghiêm tin theo ngoại đạo; hai người con Tịnh Tạng, Tịnh Nhãn thương cha, dùng phương tiện dẫn cha đến gặp Phật. Vua xuất gia, rồi tự nhận hai con là "thiện tri thức" của mình. Phật xác nhận: thiện tri thức là nhân duyên lớn. Cuối phẩm cho biết hai người con nay là Dược Vương và Dược Thượng Bồ-tát.

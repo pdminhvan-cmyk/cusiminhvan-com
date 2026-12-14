@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 1.3 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Luật tạng Pāli (Kd 1), Mahāvastu, Udānavarga 33, SF 259 và các bản Hán T 212.34, T 213.33." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Giác Ngộ thứ ba* (<span class="pali">Tatiyabodhisutta</span>). Canh cuối đêm, Đức Phật quán [duyên khởi](/tra-cuu/duyen-khoi/) cả chiều sinh lẫn chiều diệt. Lời cảm hứng: "Quét sạch các ma quân, Vị ấy đứng, an trú, Như ánh sáng mặt trời, Chói sáng khắp hư không."

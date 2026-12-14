@@ -10,6 +10,7 @@ source: "SuttaCentral - Dhammapada 219-220 (Nandiyavatthu); Chú giải Pháp C�
 heroImage: "/images/posts/phap-cu-219-220-khach-lau-ngay-ly-huong-nandiya-sanh-thien-hero-v1.webp"
 heroAlt: "Pháp Cú 219-220 - thân quyến hân hoan ra cổng làng đón người đi xa trở về, xa xa là cung điện trên mây"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Nandiya ở Ba-la-nại dâng một tinh xá cho chư Tăng; ngay lúc nước cúng dường rơi vào tay Đức Phật, một cung điện hiện lên ở cõi trời Ba mươi ba. Pháp Cú 219-220: **khách lâu ngày ly hương, an toàn từ xa về, bà con hân hoan đón; cũng vậy các phước nghiệp đón chào người làm lành, đời này đến đời kia.**

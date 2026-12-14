@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne1, ne2). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne1, ne2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Cẩm Nang Học Phật - Phần Tổng Hợp và Phần Tóm Lược* (<span class="pali">Netti&shy;ppakaraṇa: Saṅgaha&shy;vāra, Uddesa&shy;vāra</span>). Hai phần mở đầu của Cẩm Nang Học Phật đặt khung cho cả bộ sách: kinh gồm văn tự và ý nghĩa; mười sáu cách truyền đạt dùng để tìm hiểu văn tự, năm phương pháp dùng để nắm ý nghĩa, và mười tám thuật ngữ căn bản chia đôi thiện và bất thiện.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.4.7, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.4.7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Bằng Nhau của Thiện và Bất Thiện* (<span class="pali">Kusalā&shy;kusala&shy;sama&shy;visama&shy;pañha</span>). Câu hỏi về Devadatta và Bồ Tát: Devadatta thuần đen, sao nhiều kiếp lại trội hơn Bồ Tát về dòng dõi, danh vọng? Nāgasena đáp: thiện và ác không có quả ngang nhau; Devadatta có quyền thì cũng làm phước nên được thành tựu, còn tội chống Bồ Tát thì chín ngay trong từng kiếp.

@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 3.10 có kinh tương đương không?", a: "Theo SuttaCentral: Mahāvastu (bản Phạn), Udānavarga 32, Nettippakaraṇa, Peṭakopadesa và bản Hán T210, T212, T213. Trên site chưa có các bản này." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Thế Gian* (<span class="pali">Lokasutta</span>). Đức Phật thấy "các chúng sanh bị thiêu đốt với nhiều loại thiêu đốt". Lời cảm hứng: "Khi nào có hoan hỷ, Ở đấy có sợ hãi".

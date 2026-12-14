@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn82-hero-v1.webp"
 heroAlt: "Tỳ-kheo Raṭṭhapāla đứng ôm bát trước cổng ngôi nhà giàu có của cha, từ chối đống vàng bày trên nền — Kinh Raṭṭhapāla, MN82"
 source: "SuttaCentral — MN 82 (Raṭṭhapāla Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại thị trấn Thullakoṭṭhika xứ [Kuru](/tra-cuu/kuru/), công tử [Raṭṭhapāla](/tra-cuu/ratthapala/) — con một gia đình thượng tộc — nghe Thế Tôn thuyết pháp liền muốn xuất gia. Cha mẹ nhất mực không cho; chàng nằm xuống đất nhịn ăn tới bảy bữa, "chết ở đây hoặc được đi tu", buộc cha mẹ phải bằng lòng. Xuất gia rồi, chàng sống viễn ly và chứng quả [A-la-hán](/tra-cuu/a-la-han/). Khi trở về thăm nhà, chàng bị chính cha mình sỉ nhục, rồi bị cha dùng một đống vàng và các người vợ cũ ra níu kéo hoàn tục — chàng từ chối hết. Cuối cùng chàng giảng cho [vua Koravya](/tra-cuu/koravya/) **bốn thuyết giáo Chánh pháp**: thế giới vô thường đi đến hủy diệt, vô hộ vô chủ, vô sở hữu phải bỏ lại tất cả, và thiếu thốn nô lệ cho tham ái.

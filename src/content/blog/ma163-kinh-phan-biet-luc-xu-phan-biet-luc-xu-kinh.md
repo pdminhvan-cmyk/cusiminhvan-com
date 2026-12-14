@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma163-hero-v2.webp"
 heroAlt: "Kinh Phân Biệt Lục Xứ — Trung A-hàm 163, bản Hán tạng tương đương MN137"
 source: "SuttaCentral — MA 163 分別六處經 (Taishō T26, tr. 692b24–694b11) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">分別六處經</span> <span class="hanviet-inline">(phân biệt lục xứ kinh)</span> là bài **Trung A-hàm 163**, bản Hán tương đương [MN137 — Kinh Phân Biệt Sáu Xứ](/blog/mn137-kinh-phan-biet-sau-xu-salayatanavibhanga/). Tại rừng [Thắng Lâm (Kỳ Viên)](/tra-cuu/ky-vien/) ở Xá-vệ, Thế Tôn đọc một "tổng thuyết" gồm **tám** đề mục rồi mổ xẻ từng mục của [sáu xứ](/tra-cuu/sau-xuc-xu/): sáu xứ, sáu xúc xứ, mười tám ý hành, ba mươi sáu đao kiếm, "trong đó đoạn trừ cái kia thành tựu cái này", vô lượng thuyết pháp, ba niệm trụ, bậc Vô thượng [Điều ngự sĩ](/tra-cuu/dieu-ngu-dia/). Trọng tâm là ba mươi sáu đao kiếm — ba loại [cảm thọ](/tra-cuu/tho-vedana/) hỷ–ưu–xả, mỗi loại chia "y đắm trước" và "y vô dục" rồi nhân sáu căn. Từ đó kinh chỉ lộ trình "nương cái này đoạn cái kia": lấy pháp vô dục bỏ pháp đắm trước, lấy xả một xúc bỏ xả vô lượng xúc. Khác bản Pāḷi, MA163 có thêm đề mục **vô lượng thuyết pháp** với ví dụ bốn người thiện xạ. Kinh khép bằng ba niệm trụ của bậc Thánh khi dạy đồ chúng và hình ảnh bậc Điều ngự sĩ đưa người tu "thú hướng tám phương" — tức [tám giải thoát](/tra-cuu/diet-tho-tuong-dinh/).

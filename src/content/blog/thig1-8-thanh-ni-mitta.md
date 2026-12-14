@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 1.8 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.8." }
 source: "SuttaCentral - Therīgāthā 1.8 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ thứ tám của *Trưởng Lão Ni Kệ* là của Thánh ni Mittā: xuất gia với niềm tin, "hãy vui thích với bạn lành", tu tập các thiện pháp.

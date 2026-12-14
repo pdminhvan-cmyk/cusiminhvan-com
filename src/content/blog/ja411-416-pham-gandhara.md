@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja411 đến ja416). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-07.htm; Pāḷi Mahāsaṅgīti ja411 đến ja416 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Gandhāra (phần 2), Ja 411-416* (<span class="pali">Gandhāravagga</span>). Nửa sau Phẩm Gandhāra, 47 bài kệ. Vua Susīma thấy tóc bạc mà xuất gia; thần cây bông vải sợ con chim nhỏ hơn con rắn; Bà-la-môn Dhūmakārī mất bầy dê vì mải lo nai rừng; người thức giữa những người ngủ; quả báu của phần cháo đặc; và kẻ nô tỳ Parantapa.

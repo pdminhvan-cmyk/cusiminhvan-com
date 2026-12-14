@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 25 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp25/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp25/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp25"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Hiền trí Soṇa* (<span class="pali">Soṇa&shy;paṇḍita&shy;cariya</span>). Soṇa sinh trong nhà giàu ở thành Brahmavaḍḍhana, thấy thế gian mù tối nên chỉ mong lìa nhà vào rừng. Ngài khước từ lời mời hưởng dục lạc của thân quyến. Em trai Nanda học theo anh, và cả hai cùng cha mẹ bỏ của cải đi vào rừng lớn. Bài khép lại nhóm xuất ly.

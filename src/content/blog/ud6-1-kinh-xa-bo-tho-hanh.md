@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 6.1 có kinh tương đương không?", a: "Theo SuttaCentral: Trường Bộ 16 (Đại Bát-niết-bàn), Tương Ưng Bộ 51.10, Tăng Chi Bộ 8.70, Trung A-hàm 36, Tăng Nhất A-hàm 42.5, bản Hán T212, T213 và Udānavarga 26." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud6.1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Xả Bỏ Thọ Hành* (<span class="pali">Āyusaṅkhārossajjanasutta</span>). Đức Phật nói với Ác ma: "Sau ba tháng bắt đầu từ hôm nay, Như Lai sẽ diệt độ". Lời cảm hứng: "Phá đổ ngã sanh hữu, Như cởi thoát áo giáp".

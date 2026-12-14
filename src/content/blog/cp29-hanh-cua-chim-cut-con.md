@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 29 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp29/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp29/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp29"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Chim cút con* (<span class="pali">Vaṭṭa&shy;potaka&shy;cariya</span>). Ở xứ Magadha, Bồ-tát là chim cút con chưa mọc cánh. Cháy rừng ập tới, cha mẹ hoảng sợ bay đi. Không chạy được, chim con nương sức chân thật mà nói lời nguyện, và ngọn lửa lùi lại mười sáu karīsa như gặp nước.

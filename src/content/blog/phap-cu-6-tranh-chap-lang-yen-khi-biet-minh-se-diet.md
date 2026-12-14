@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 6 (Kosambakavatthu); Chú giải Pháp Cú"
 heroImage: "/images/posts/phap-cu-6-tranh-chap-lang-yen-khi-biet-minh-se-diet-hero-v1.webp"
 heroAlt: "Pháp Cú 6 — Đức Phật một mình rời tịnh xá vào rừng, để lại sau lưng chúng Tăng còn chia rẽ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Chư Tăng ở [Kosambi](/tra-cuu/kosambi/) chia làm hai phe chỉ vì một chuyện nhỏ xíu — một gáo nước còn dư trong nhà xí. Cãi vã lan rộng đến mức [Đức Phật](/tra-cuu/duc-phat/) ba lần khuyên mà không ai nghe, cuối cùng Ngài lặng lẽ một mình vào rừng. Câu kệ Pháp Cú 6 chỉ ra gốc của mọi tranh chấp: người ta cãi nhau vì **quên mất rằng ai rồi cũng chết** — ai nhớ được điều đó thì tranh chấp tự lắng.

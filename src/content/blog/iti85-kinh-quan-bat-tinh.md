@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 85 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti85"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Quán Bất Tịnh* (<span class="pali">Asubhānupassīsutta</span>). Đức Phật dạy ba pháp: "hãy sống tuỳ quán bất tịnh trên thân", an trú niệm hơi thở, và "hãy sống tùy quán vô thường trong tất cả các hành".

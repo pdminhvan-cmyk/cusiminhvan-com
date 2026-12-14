@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn93-hero-v1.webp"
 heroAlt: "Thanh niên Bà-la-môn Assalāyana tranh luận với Đức Phật giữa chúng Bà-la-môn — Kinh Assalāyana, MN93"
 source: "SuttaCentral — MN 93 (Assalāyana Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/), khoảng năm trăm Bà-la-môn cử [Assalāyana](/tra-cuu/assalayana/) — một thanh niên mười sáu tuổi, tinh thông ba tập Veda — đến chất vấn [Đức Phật](/tra-cuu/duc-phat/) về thuyết "chỉ Bà-la-môn là thanh tịnh, là con chính thống Phạm thiên". Đức Phật bác bằng **mười lập luận**: nữ Bà-la-môn cũng sinh con như mọi người; ở Yona–Kamboja chủ và tớ đổi chỗ cho nhau; cả [bốn giai cấp](/tra-cuu/giai-cap/) làm ác đều đọa, làm thiện đều sinh thiên, đều tu được từ tâm, đều rửa sạch bụi; lửa từ củi nào cũng cháy; con lai được gọi theo cả cha lẫn mẹ; và giá trị cúng dường tuỳ học vấn rồi tuỳ giới hạnh, không tuỳ dòng sinh. Cuối cùng Ngài kể chuyện bảy ẩn sĩ bị [Asita Devala](/tra-cuu/asita-devala/) cật vấn: không ai chứng được bảy đời thuần huyết thống, cũng không biết [hương ấm](/tra-cuu/gandhabba/) nhập thai thuộc giai cấp nào — nên không biết chính mình là ai. Assalāyana đuối lý, xin quy y [Tam Bảo](/tra-cuu/tam-bao/) trọn đời.

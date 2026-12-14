@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Phối Hợp Cách Truyền Đạt (phần 15)* (<span class="pali">Hāra&shy;sampāta</span>). Phần 15 là mục 7-16 của bản Việt: giải kinh về lợi ích của các pháp "đã lóng tai nghe, đã tích lũy qua lời nói, đã suy nghĩ kỹ bằng ý, đã khéo thấu triệt bằng (chánh) kiến". Sách chia người nghe theo xu hướng (pháp hay niềm tin) và căn (sắc bén hay yếu kém) để nói ai đạt khi nào, nối bốn câu với ba tuệ, ba uẩn, năm giải thoát xứ, rồi đi qua các cách truyền đạt.

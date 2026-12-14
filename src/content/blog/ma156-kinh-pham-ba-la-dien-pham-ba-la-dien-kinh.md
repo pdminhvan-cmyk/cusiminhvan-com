@@ -16,6 +16,7 @@ faq:
   - { q: "MA156 có kinh tương đương bên Pāḷi không?", a: "Theo /api/parallels của SuttaCentral, MA156 tương đương Snp 2.7 trong Kinh Tập (Kinh Truyền Thống Bà-la-môn, đã có bài trên site). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 39, kinh số 156 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">梵波羅延經</span> <span class="hanviet-inline">(phạm ba la diên kinh)</span> (*Kinh Phạm Ba-la-diên*). Các Bà-la-môn nước Câu-sa-la hỏi Phật: nay còn ai học pháp Bà-la-môn xưa không? Phật đáp không còn, và nói một bài kệ dài: Bà-la-môn xưa giữ phạm hạnh, không tích của, không giết bò khi lập trai thí; về sau ham của cải, bày tế lễ giết hại. Nghe xong, họ xin quy y.

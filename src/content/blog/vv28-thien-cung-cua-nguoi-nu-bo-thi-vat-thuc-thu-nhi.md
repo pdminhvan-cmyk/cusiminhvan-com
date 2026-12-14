@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 28 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv28/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv28/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv28"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Nữ Bố Thí Vật Thực thứ nhì* (<span class="pali">Dutiyabhikkhādāyikāvimānavatthu</span>). Lời đáp: "Tôi đã nhìn thấy vị tỳ khưu, bậc vô nhiễm, thanh tịnh, không bị xao động. Được tịnh tín, tôi đã tự tay dâng vật thực đến vị ấy." Chuyện khép lại Phẩm Cittalatā.

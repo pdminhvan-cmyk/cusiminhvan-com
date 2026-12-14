@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma192-hero-v1.webp"
 heroAlt: "Trong đêm mưa chớp, người đàn bà bên chậu nước hoảng sợ tưởng vị Tỳ-kheo khất thực là quỷ — Kinh Ca-lâu-Ô-đà-di, MA192"
 source: "SuttaCentral — MĀ 192 (加樓烏陀夷經), Hán Taishō T26 tr. 740c–744a (Cồ-đàm Tăng-già-đề-bà dịch) + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">加樓烏陀夷經</span> <span class="hanviet-inline">(Gia-lâu-ô-đà-di kinh)</span> (*Kinh Ca-lâu-Ô-đà-di*) là bài **Trung A-hàm 192**, tương đương [MN66](/blog/mn66-kinh-vi-du-con-chim-cay-latukikopama/) của Pāḷi tạng. Tại nước Ương-già, [Tôn giả Ô-đà-di](/tra-cuu/udayi/) thưa với [Đức Phật](/tra-cuu/duc-phat/) rằng thuở trước mỗi lần Ngài bảo bỏ một bữa ăn phi thời thì lòng ông lại tiếc, nhưng câu chuyện một Tỳ-kheo đêm mưa bị người đàn bà tưởng là quỷ mà nguyền rủa đã khiến ông thấm thía giá trị của giới. Đức Phật dạy: cùng một việc nhỏ, với kẻ ngu si nó trói chặt như con ruồi dính bãi nước mũi, còn với người thiện thì lỏng như xích trói con voi chúa — mạnh hay yếu là do lòng, Ngài soi qua **bốn ví dụ** (ruồi, voi, người nghèo, cư sĩ giàu). Rồi Ngài phân **ba cách hành xả** đều còn trói và một đường giải thoát, xếp **hai thứ lạc** (phàm phu lạc đáng bỏ, Thánh lạc nên tu), chỉ ra **bốn thiền** cái nào còn "di động", và dẫn qua **tám bậc "quá độ"** lên tới Phi tưởng phi phi tưởng xứ. Nghe xong, Tôn giả Ô-đà-di hoan hỷ phụng hành.

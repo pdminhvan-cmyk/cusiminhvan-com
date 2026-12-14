@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja241 đến ja250). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02b.htm; Pāḷi Mahāsaṅgīti ja241 đến ja250 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Chó Rừng, Ja 241-250* (<span class="pali">Sigālavagga</span>). Phẩm thứ mười, phẩm cuối của Nhóm Hai Kệ Ngôn. Phẩm mở bằng con chó rừng làm vua nhờ đông đồ chúng, qua con chó nhai dây da, người thầy đàn cầu Kosiya giúp, hai bài kệ về ước muốn không giới hạn, chuyện bố thí của kẻ ác, ví dụ cây kiṃsuka, và kết bằng con khỉ giả làm ẩn sĩ.

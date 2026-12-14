@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 5 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv5/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Ở Bên Kia Vách Tường* (<span class="pali">Tirokuṭṭapetavatthu</span>). Người đã khuất "đứng bên ngoài các vách tường và ở các ngã tư ngã ba đường", và "không ai nhớ đến họ". Người có lòng thương tưởng bố thí và hồi hướng: "Vật thí này hãy thuộc về các quyến thuộc, mong rằng các quyến thuộc được an vui."

@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-03-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 3/28 — chữ Hán 譬喻品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">譬喻品</span> <span class="hanviet-inline">(Thí Dụ phẩm)</span> chứa thí dụ nổi tiếng nhất của [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/): **nhà lửa**. Một ông trưởng giả thấy ngôi nhà mục nát bốc cháy bốn phía, trong khi các con vẫn mải chơi, không biết sợ. Gọi mãi không ra, ông hứa cho chúng xe dê, xe hươu, xe trâu đang đợi ngoài cửa. Các con chạy ra an toàn, và ông cho mỗi đứa một cỗ xe lớn quý báu do trâu trắng kéo. Đức Phật giải thích: ba cõi là nhà lửa, ba xe là ba thừa, xe lớn là một Phật thừa.

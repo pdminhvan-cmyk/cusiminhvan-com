@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 30 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv30/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv30/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv30"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ về Đứa Bé Trai* (<span class="pali">Kumārapetavatthu</span>). Đứa bé bị bỏ ở bãi tha ma "đã được nuôi dưỡng ban đêm nhờ vào dịch chất từ ngón tay". Đức Phật thấy và tiên tri bé sẽ là người "thuộc gia tộc tột đỉnh của thành phố này". Nhân xưa: bé từng nói lời thô lỗ về buổi cúng dường Tăng, rồi hối cải và "đã phục vụ cháo bảy ngày đến đức Như Lai".

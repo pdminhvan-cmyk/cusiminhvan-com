@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 11.1 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 11.1 tương đương SN 5.5 (Tương Ưng Tỳ-kheo-ni) và Therī Apadāna 19 (thi-ap19); cả hai chưa có bài trên site." }
 source: "SuttaCentral - Therigatha 11.1 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Thấy "điều bất lợi ở các dục", Thánh ni Uppalavaṇṇā xuất gia và chứng "sáu Thắng Trí"; trước Ma Vương, Ngài nói: "ta vẫn không nhúc nhích sợi lông, cũng không run rẩy."

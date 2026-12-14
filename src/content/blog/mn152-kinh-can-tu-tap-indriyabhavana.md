@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn152-hero-v3.webp"
 heroAlt: "Đức Phật dạy Tôn giả Ānanda bên rừng trúc Kajaṅgalā về sự tu tập các căn — Kinh Căn Tu Tập, MN152"
 source: "SuttaCentral — MN 152 (Indriyabhāvanā Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại Kajaṅgalā, trong một rừng trúc, thanh niên Bà-la-môn Uttara thưa với [Đức Phật](/tra-cuu/duc-phat/) rằng thầy mình — Bà-la-môn Pārāsariya — dạy [tu tập các căn](/tra-cuu/can-tu-tap/) nghĩa là "mắt không thấy sắc, tai không nghe tiếng". Thế Tôn bác ngay: nếu vậy thì người mù, người điếc đã là người tu tập các căn mất rồi. Uttara ngồi im, cúi mặt. Nhân đó, Thế Tôn gọi [Tôn giả Ānanda](/tra-cuu/ananda/) và giảng **vô thượng căn tu tập** trong giới luật bậc Thánh qua **ba hạng người**: (1) bậc Thánh đã tu tập viên mãn — khi sáu căn gặp sáu trần, khả ý và bất khả ý vừa khởi liền đoạn diệt, [xả](/tra-cuu/upekkha/) an trú, nhanh như chớp mắt; (2) [bậc hữu học](/tra-cuu/sekha/) còn đang đi trên đường — nhàm chán, hổ thẹn, ghét bỏ các cảm thọ ấy; (3) bậc Thánh làm chủ được tưởng, muốn thấy tịnh thấy bất tịnh hay an trú xả tùy ý. Kinh khép lại bằng lời sách tấn quen thuộc: đây là gốc cây, đây là nhà trống, hãy thiền tư, chớ phóng dật. Đây là **bài kinh cuối cùng của toàn bộ Trung Bộ**.

@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma63-hero-v2.webp"
 heroAlt: "Ảnh bìa Kinh Tì-bà-lăng-kỳ (MA63, Trung A-hàm): biểu tượng chiếc bình gốm gợi nghề thợ gốm Nan-đề-bà-la, kèm tên kinh chữ Hán 鞞婆陵耆經"
 source: "SuttaCentral — MA 63 (鞞婆陵耆經, Vebhaḷiṅga), Madhyamāgama T26, tr. 499a–503a + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Đang du hành giữa dân [Câu-tát-la](/tra-cuu/savatthi/), Đức Phật dừng bên đường mỉm cười; [Tôn giả A-nan](/tra-cuu/ananda/) hỏi lý do. Ngài kể: nơi ấy xưa là thôn Tì-bà-lăng-kỳ thời [Phật Ca-diếp](/tra-cuu/kassapa-phat/), có thợ gốm [Nan-đề-bà-la](/tra-cuu/ghatikara/) — đệ tử hộ trì mẫu mực: giữ hơn hai mươi nét giới, không cầm cuốc đào đất, nuôi cha mẹ già mù, ba lần được Phật tin cậy tự tại trong nhà. Người bạn thân là chàng [Ưu-đa-la](/tra-cuu/jotipala/) con nhà Bà-la-môn ngạo mạn, bị Nan-đề-bà-la nắm chỏm tóc kéo xuống xe mới chịu đi gặp Phật, rồi xuất gia. Cuối kinh Phật tiết lộ: chàng Ưu-đa-la ngày ấy chính là tiền thân của Ngài, và đối chiếu lời dạy "chưa rốt ráo" thuở xưa với lời dạy "đã rốt ráo, thoát mọi khổ" hôm nay.

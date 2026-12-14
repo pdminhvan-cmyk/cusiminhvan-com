@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 86 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti86"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Tùy Pháp* (<span class="pali">Dhammānudhammapaṭipannasutta</span>). Vị Tỷ-kheo "Thực hành tùy pháp đúng pháp": khi nói thì "nói đúng pháp không phải phi pháp", khi suy tư thì suy tư đúng pháp.

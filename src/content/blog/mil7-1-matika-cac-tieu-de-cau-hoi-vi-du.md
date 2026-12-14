@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil7.1, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil7.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Mātikā: Các Tiêu Đề Câu Hỏi Ví Dụ* (<span class="pali">Opamma&shy;kathā&shy;pañha, Mātikā</span>). Phần cuối của Milinda Vấn Đạo mở đầu bằng một câu hỏi gọn: cần bao nhiêu tính chất để chứng A-la-hán? Nagasena không định nghĩa, mà đưa ra một bảng dài các ví dụ: con lừa, gà trống, con sóc, cây sen, biển cả, đất, nước, lửa, gió, sư tử, loài ong. Mỗi ví dụ dạy một vài đức tính cụ thể cho người tu.

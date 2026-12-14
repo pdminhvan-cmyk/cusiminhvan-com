@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.3.12, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.3.12/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Nơi Chứa Đựng Niết Bàn* (<span class="pali">Nibbāna&shy;sannihita&shy;pañha</span>). Vua hỏi Niết Bàn được chứa ở phương nào. Nāgasena: không ở phương nào. Vua cho rằng vậy là không có Niết Bàn. Nāgasena dẫn lửa và bảy báu vật: không có chỗ chứa mà vẫn có. Vua hỏi có chỗ đứng để chứng ngộ không; Nāgasena: giới là chỗ đứng, ở xứ nào cũng vậy, như ai sáng mắt ở đâu cũng thấy bầu trời. Vua tán thán, kết thúc Phẩm Vessantara.

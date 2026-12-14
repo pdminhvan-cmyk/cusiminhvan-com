@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 6.5 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag6.5/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag6.5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Māluṅkyaputta nói tham ái của người xao lãng lớn như dây leo, đưa người trôi từ đời này sang đời khác như khỉ tìm trái. Ai chế ngự được thì sầu muộn rơi như giọt nước trên lá sen. Hãy đào gốc ái và nhổ mũi tên của chính mình.

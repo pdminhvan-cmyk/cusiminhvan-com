@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn100-hero-v1.webp"
 heroAlt: "Bồ-tát Gotama ngồi khổ hạnh, thân hình tiều tụy bên khóm rừng ven sông — Kinh Saṅgārava, MN100"
 source: "SuttaCentral — MN 100 (Saṅgārava Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại Caṇḍalakappa trong nước [Kosala](/tra-cuu/savatthi/), nữ cư sĩ [Dhanañjānī](/tra-cuu/dhananjani/) lỡ chân liền thốt lời đảnh lễ [Đức Phật](/tra-cuu/duc-phat/), bị thanh niên Bà-la-môn Saṅgārava chê là tán thán "Sa-môn trọc đầu". Khi Thế Tôn đến, Saṅgārava tìm gặp và hỏi: ngài **dựa vào đâu** mà tự nhận đã chứng đạt cứu cánh Phạm hạnh? Thế Tôn phân **ba hạng** người tự nhận như vậy — theo truyền thống, chỉ do lòng tin, và tự mình chứng tri pháp chưa từng nghe — rồi nhận mình thuộc hạng thứ ba, và **kể lại trọn hành trình** để chứng minh: bỏ nhà xuất gia, học [Āḷāra Kālāma](/tra-cuu/alara-kalama/) và [Uddaka Rāmaputta](/tra-cuu/uddaka-ramaputta/) rồi thấy chưa đủ, đến [Uruvelā](/tra-cuu/uruvela/), ba ví dụ khúc cây, tu [khổ hạnh](/tra-cuu/kho-hanh/) ép tâm và nín thở đến gần chết, nhớ lại [sơ thiền](/tra-cuu/thien-jhana/) thuở nhỏ mà quay về trung đạo, chứng **[ba minh](/tra-cuu/tam-minh/)** trong ba canh đêm. Nghe xong, Saṅgārava hỏi thêm về chư Thiên rồi xin quy y [Tam Bảo](/tra-cuu/tam-bao/) trọn đời.

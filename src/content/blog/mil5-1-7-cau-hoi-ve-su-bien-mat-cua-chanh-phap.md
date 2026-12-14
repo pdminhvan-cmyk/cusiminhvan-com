@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.1.7, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.1.7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Biến Mất của Chánh Pháp* (<span class="pali">Saddhamm&shy;antara&shy;dhāna&shy;pañha</span>). Câu hỏi đối chọi giữa lời Phật “Chánh Pháp chỉ còn năm trăm năm” và lời nói với du sĩ Subhadda “thế gian không vắng A-la-hán nếu tỳ khưu sống chân chánh”. Nāgasena phân biệt giới hạn của Giáo Pháp với sự thực hành, dùng ví dụ hồ nước, đống lửa và tấm gương.

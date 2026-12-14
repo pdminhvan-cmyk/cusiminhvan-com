@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil7.8.1, mil7.8.2, mil7.8.3, mil7.8.4, mil7.8.5, mil7.8.6, mil7.8.7, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil7.8.1, mil7.8.2, mil7.8.3, mil7.8.4, mil7.8.5, mil7.8.6, mil7.8.7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Chum Nước* (<span class="pali">Kumbha&shy;vagga</span>). Phẩm thứ bảy và cũng là phẩm cuối của phần Câu Hỏi Ví Dụ chỉ có bảy câu: chum nước, sắt đen, lọng che, thửa ruộng, thuốc giải độc, vật thực và người cung thủ. Phẩm khép lại bằng hình ảnh người cung thủ tập bắn sáng chiều, ví với người tu chuyên chú ở thân mà chứng A-la-hán.

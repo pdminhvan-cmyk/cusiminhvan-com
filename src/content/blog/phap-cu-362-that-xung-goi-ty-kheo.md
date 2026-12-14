@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 362 (Haṁsaghātakabhikkhuvatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-362-that-xung-goi-ty-kheo-hero-v1.webp"
 heroAlt: "Pháp Cú 362 - hai vị tỳ-kheo trẻ đứng bên bờ sông, đàn chim bay qua bầu trời"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một tỳ-kheo trẻ ném đá trúng mắt con chim bay qua sông Aciravatī. [Đức Phật](/tra-cuu/duc-phat/) dạy: **người chế ngự tay chân, lời nói và thân, vui với thiền định bên trong, sống một mình, biết đủ, mới thật xứng gọi tỳ-kheo.**

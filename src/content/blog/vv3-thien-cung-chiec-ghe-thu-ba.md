@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 3 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv3/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Chiếc Ghế thứ ba* (<span class="pali">Tatiyapīṭhavimānavatthu</span>). Nàng tiên nói: "Đây là quả báo của việc làm ít ỏi của tôi". Khi làm người, nàng "đã nhìn thấy vị tỳ khưu, bậc vô nhiễm, thanh tịnh, không bị xao động. Được tịnh tín, tôi đã tự tay dâng chiếc ghế đến vị ấy."

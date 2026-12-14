@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn9-hero-v1.webp"
 heroAlt: "Tôn giả Xá-lợi-phất giảng pháp cho chúng Tỷ-kheo trong rừng Kỳ-đà — Kinh Chánh Tri Kiến, MN9"
 source: "SuttaCentral — MN 9 (Sammādiṭṭhi Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), chính [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) — chứ không phải Đức Phật — giảng cho chúng Tỷ-kheo bài kinh về **[chánh tri kiến](/tra-cuu/chanh-kien/)**. Thay vì một định nghĩa, Ngài mở **mười sáu lối vào** (mười sáu <span class="deva" lang="pi-Deva">परियाय</span> *pariyāya*): bắt đầu từ cặp thiện – bất thiện và cội gốc của chúng; rồi bốn loại thức ăn; [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/); và lần lượt từng chi của [mười hai nhân duyên](/tra-cuu/duyen-khoi/) đọc ngược — già chết, sanh, hữu, thủ, ái, thọ, xúc, sáu nhập, danh sắc, thức, hành, vô minh — khép lại ở ba [lậu hoặc](/tra-cuu/lau-hoac/). Mỗi lối đều theo một khuôn bốn bước: tuệ tri **X**, tập khởi của X, đoạn diệt của X, và con đường đưa đến đoạn diệt — tức [Thánh đạo tám ngành](/tra-cuu/bat-chanh-dao/). Theo Chú giải, mười sáu phần ấy giảng Tứ đế đến ba mươi hai lần — không bài kinh nào khác làm vậy.

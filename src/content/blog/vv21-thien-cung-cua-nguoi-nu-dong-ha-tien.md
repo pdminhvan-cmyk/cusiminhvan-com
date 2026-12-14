@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 21 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv21/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv21/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv21"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Nữ Dòng Hạ Tiện* (<span class="pali">Caṇḍālivimānavatthu</span>). Lời khuyên: "Này bà lão dòng hạ tiện, bà hãy đảnh lễ các bàn chân của đức Gotama có danh tiếng." Bà đảnh lễ, rồi "Có con bò cái đã húc chết bà lão dòng hạ tiện ấy đấy, trong khi bà đứng chắp tay". Bà sanh lên Thiên cung ở Nandana.

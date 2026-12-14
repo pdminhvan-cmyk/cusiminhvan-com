@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.2.5, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.2.5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Chướng Ngại trong Việc Thọ Nhận của Đức Thế Tôn* (<span class="pali">Buddha&shy;lābh&shy;antarāya&shy;pañha</span>). Câu hỏi đối chọi: đức Phật được bốn món vật dụng dễ dàng, nhưng ở làng Pañcasālā lại ôm bát không. Vua hỏi phải chăng bất thiện mạnh hơn thiện, Ma Vương mạnh hơn Phật. Nāgasena phân biệt bốn loại chướng ngại và kể bốn đức tính của Như Lai không ai che lấp được.

@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma217-hero-v2.webp"
 heroAlt: "Cư sĩ Đệ Thập đảnh lễ Tôn giả A-nan bên cao lâu đài quán sông Di hầu — Kinh Bát Thành, Trung A-hàm 217"
 source: "SuttaCentral — MA 217 八城經 (Taishō T26, tr. 802a12–802c26) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Khác với hầu hết kinh Trung A-hàm, bài này do [Tôn giả A-nan](/tra-cuu/ananda/) thuyết — và thuyết **sau khi Đức Phật nhập Niết-bàn không lâu**. Tại [Tì-xá-li](/tra-cuu/vesali/), [Cư sĩ Đệ Thập](/tra-cuu/dasama/) (Dasama) người thành Bát Thành tìm đến hỏi: Thế Tôn có dạy **một pháp** nào mà Thánh đệ tử an trú vào đó thì dứt sạch [lậu hoặc](/tra-cuu/lau-hoac/), tâm được giải thoát chăng? Tôn giả A-nan đáp "có" — rồi mở ra **mười hai** "pháp môn cam lồ": bốn [thiền](/tra-cuu/thien-jhana/), bốn [vô lượng tâm](/tra-cuu/tu-bi/) (từ, bi, hỷ, xả) và bốn định vô sắc (cho tới phi tưởng phi phi tưởng xứ). Mỗi pháp theo một khuôn: chứng trú rồi "quán pháp như pháp" → hoặc dứt sạch lậu ([A-la-hán](/tra-cuu/a-la-han/)); nếu chưa, thì do ái lạc chính pháp ấy mà đoạn [năm hạ phần kết](/tra-cuu/kiet-su/), hóa sanh nhập [Niết-bàn](/tra-cuu/niet-ban/), thành bậc [Bất lai](/tra-cuu/bat-lai/) không trở lại đời này. Nghe xong, Cư sĩ ví mười hai pháp môn như một ngôi nhà **mười hai cửa** đang cháy, thoát qua cửa nào cũng an toàn; rồi ông thỉnh chúng Tăng hai nơi, mua một ngôi nhà cúng Tôn giả A-nan, và Tôn giả A-nan đem cúng lại cho Chiêu đề tăng.

@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 385 (Māravatthu); Chú giải Pháp Cú"
 heroImage: "/images/posts/phap-cu-385-khong-bo-nay-bo-kia-hero-v1.webp"
 heroAlt: "Pháp Cú 385 - Ma vương giả dạng đứng trước Đức Phật hỏi về bờ bên kia, dòng sông rộng phía xa"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** [Ma vương](/tra-cuu/ma-vuong/) giả dạng đến hỏi “bờ bên kia” là gì. [Đức Phật](/tra-cuu/duc-phat/) nhận ra và dạy: **người không có bờ này, bờ kia, cả hai bờ đều không, lìa khổ, không trói buộc - Ta gọi là Bà-la-môn.**

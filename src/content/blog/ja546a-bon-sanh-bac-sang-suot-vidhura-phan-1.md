@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja546). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/TTPV/34_Ja_III.pdf; Pāḷi Mahāsaṅgīti ja546 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Bậc Sáng Suốt Vidhura (phần 1), Ja 546a* (<span class="pali">Vidhurajātaka</span>). Phần 1 của chuyện thứ tám Nhóm Lớn theo bản Việt (kệ 5476-5661, 186 kệ). Mở đầu là câu hỏi về Sa-môn được Vidhura phân xử; hoàng hậu loài rồng thèm trái tim của Vidhura, nàng Irandatī tìm chồng cho ai mang được trái tim ấy về, và Dạ-xoa Puṇṇaka nhận lời. Puṇṇaka mang viên ngọc ma-ni đến kinh thành Indapatta thách vua Koravya đổ xúc xắc và thắng được Vidhura. Trước khi đi, Vidhura dạy cách sống của người tại gia và dặn người nhà cách phục vụ đức vua.

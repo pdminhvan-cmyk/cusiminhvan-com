@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 87 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti87"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Tác Thành Mù* (<span class="pali">Andhakaraṇasutta</span>). Kinh nói có "ba tầm bất thiện này, tác thành mù, tác thành không mắt, tác thành không trí", và ba thiện tầm "đưa đến Niết-bàn".

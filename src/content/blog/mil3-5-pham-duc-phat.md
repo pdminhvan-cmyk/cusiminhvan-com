@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil3.5.1, mil3.5.2, mil3.5.3, mil3.5.4, mil3.5.5, mil3.5.6, mil3.5.7, mil3.5.8, mil3.5.9, mil3.5.10, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil3.5.1, mil3.5.2, mil3.5.3, mil3.5.4, mil3.5.5, mil3.5.6, mil3.5.7, mil3.5.8, mil3.5.9, mil3.5.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Đức Phật* (<span class="pali">Buddha&shy;vagga</span>). Mười câu hỏi của Phẩm Đức Phật: có đức Phật không, vì sao biết Ngài là vô thượng, thấy Pháp là thấy Phật, tái sanh không phải chuyển sang, không có “người hiểu biết” tuyệt đối, nghiệp theo như bóng, và đức Phật sau Niết Bàn được chỉ ra bằng Pháp.

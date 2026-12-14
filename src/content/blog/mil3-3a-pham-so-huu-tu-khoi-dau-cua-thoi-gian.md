@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil3.3.1, mil3.3.2, mil3.3.3, mil3.3.4, mil3.3.5, mil3.3.6, mil3.3.7, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil3.3.1, mil3.3.2, mil3.3.3, mil3.3.4, mil3.3.5, mil3.3.6, mil3.3.7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Sở Hữu Tứ: Khởi Đầu của Thời Gian* (<span class="pali">Vicāra&shy;vagga 1-7</span>). Bảy câu đầu Phẩm Sở Hữu Tứ: vô minh là cội nguồn của hành trình ba thời, luân hồi không có điểm đầu nhận biết được, các pháp hữu vi sanh lên do duyên, không có “người hiểu biết” (<span class="pali">vedagū</span>) đứng sau các giác quan, và nhãn thức, ý thức nối nhau theo bốn tính chất.

@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn124-hero-v1.webp"
 heroAlt: "Tôn giả Bạc-câu-la an nhiên ngồi giữa chúng Tỷ-kheo ở Trúc Lâm — Kinh Bạc-câu-la, MN124"
 source: "SuttaCentral — MN 124 (Bākulasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Rājagaha](/tra-cuu/rajagaha/) trong [Trúc Lâm (Veḷuvana)](/tra-cuu/veluvana/), người bạn cũ thời cư sĩ của [Tôn giả Bạc-câu-la (Bakkula)](/tra-cuu/bakula/) — nay là [lõa thể Kassapa](/tra-cuu/acela-kassapa/) — đến hỏi: tám mươi năm xuất gia, đã bao nhiêu lần hành dâm? Tôn giả nhẹ nhàng sửa câu hỏi: hãy hỏi đã bao nhiêu lần **khởi lên dục tưởng**. Rồi ngài lần lượt kể **ba mươi bốn điều** trong tám mươi năm "không nhớ từng làm" — từ dục tưởng, sân tưởng, cho tới một lần nhận y của cư sĩ, một lần ngồi ăn trong nhà, một cơn bệnh dù chỉ thoáng qua — mỗi điều được Kassapa thọ trì là một hy hữu. Cuối cùng là chuyện riêng của ngài: bảy ngày đầu còn phàm phu ăn đồ tín thí, ngày thứ tám chứng [A-la-hán](/tra-cuu/a-la-han/); Kassapa xin xuất gia rồi cũng đắc quả; và Tôn giả ngồi giữa chúng Tăng mà [nhập Niết-bàn](/tra-cuu/niet-ban/).

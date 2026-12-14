@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd16). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd16"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Câu Hỏi của Thanh Niên Bhadrāvudha* (<span class="pali">Bhadrāvudha&shy;māṇava&shy;pucchā&shy;niddesa</span>). Bài thứ mười hai của Tiểu Diễn Giải giảng các câu hỏi của thanh niên Bhadrāvudha (Snp 5.13). Bhadrāvudha thỉnh pháp thay cho đám đông từ nhiều xứ sở tụ hội. Đức Phật trả lời bằng lời dạy về tham ái nắm giữ và cách Ma Vương bám theo chính điều người ta chấp thủ.

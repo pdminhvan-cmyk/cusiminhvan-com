@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn150-hero-v3.webp"
 heroAlt: "Thế Tôn giảng cho các Bà-la-môn gia chủ bên bìa rừng — Kinh Nói Cho Dân Nagaravinda, MN150"
 source: "SuttaCentral — MN 150 (Nagaravindeyya Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trên đường du hành giữa dân chúng Kosala, Thế Tôn ghé một làng Bà-la-môn tên Nagaravinda. Trước đám gia chủ vừa nghe danh Ngài, Phật không giảng một giáo lý cao siêu mà trao họ một **thước đo** để tự phân biệt: hạng [Sa-môn](/tra-cuu/sa-mon), Bà-la-môn nào đáng và không đáng tôn kính. Thước đo xoay quanh **sáu căn đối sáu trần**: người **chưa ly tham–sân–si**, nội tâm chưa tịch tịnh thì không đáng kính; người **đã ly tham–sân–si**, nội tâm tịch tịnh, sở hành thăng bằng thì đáng kính. Khi bị hỏi lấy gì làm bằng chứng, câu đáp là **nếp sống viễn ly nơi rừng vắng** — nơi vắng bặt năm trần khả ái để tâm dính mắc. Nghe xong, các gia chủ xin [quy y Tam bảo](/tra-cuu/tam-quy) trọn đời.

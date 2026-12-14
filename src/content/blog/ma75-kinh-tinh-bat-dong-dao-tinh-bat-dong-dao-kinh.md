@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma75-hero-v1.webp"
 heroAlt: "Tôn giả A-nan cầm quạt đứng hầu, Đức Phật giảng về bảy đạo lộ vượt dục — Kinh Tịnh Bất Động Đạo, Trung A-hàm 75"
 source: "SuttaCentral — MA 75 淨不動道經 (Taishō T26, tr. 542b–543b) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">淨不動道經</span> <span class="hanviet-inline">(Tịnh Bất Động Đạo kinh)</span> (*Kinh Tịnh Bất Động Đạo*) là bài **Trung A-hàm 75** của Hán tạng, tương đương [Kinh Bất Động Lợi Ích (MN106)](/blog/mn106-kinh-bat-dong-loi-ich-anenjasappaya/). Tại [Kiếm-ma-sắt-đàm](/tra-cuu/kammasadhamma/) của dân [Câu-lâu](/tra-cuu/kuru/), [Đức Phật](/tra-cuu/duc-phat/) dạy các Tỳ-kheo rằng dục là vô thường, là cảnh giới của [Ma](/tra-cuu/ma-vuong/), rồi nêu **bảy đạo lộ** quán niệm: ba đưa đến [Bất động](/tra-cuu/bat-dong/), ba đưa đến [Vô sở hữu xứ](/tra-cuu/vo-so-huu-xu/), và một đưa đến Vô tưởng. Tôn giả [A-nan](/tra-cuu/ananda/) cầm quạt đứng hầu hỏi: người xả ly "không có ta, không có sở hữu của ta" ấy có chứng [Niết-bàn](/tra-cuu/niet-ban/) không? Phật đáp **không nhất định**: ai vui thích, đắm trước chính sự xả ấy thì còn chấp thủ nên không chứng; ai không đắm trước mới chắc chắn chứng. Cuối cùng Ngài chỉ: mọi tưởng ấy vẫn là [hữu thân](/tra-cuu/tu-than/) chịu sanh già bệnh chết, còn bất tử là Vô dư Niết-bàn do tâm giải thoát ba lậu, rồi dặn hãy đến rừng vắng mà [tu thiền](/tra-cuu/thien-jhana/), chớ phóng dật kẻo về sau hối hận.

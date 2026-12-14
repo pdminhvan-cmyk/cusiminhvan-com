@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.4.2, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.4.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Pháp Từ Khước (Phần 1)* (<span class="pali">Dhutaṅga&shy;pañha</span>). Vua nhìn các tỳ khưu ở rừng giữ hạnh từ khước, rồi nhìn những cư sĩ đã chứng quả Bất Lai, và sinh nghi. Vua hỏi: có người tại gia nào còn hưởng dục mà chứng ngộ Niết Bàn không? Nāgasena đáp: không phải trăm, ngàn, mà vô số. Ngài kể các hội chúng ở Sāvatthi, Rājagaha, Kapilavatthu, nơi rất đông cư sĩ và chư Thiên đã chứng ngộ.

@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja528). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-50.htm; Pāḷi Mahāsaṅgīti ja528 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Bậc Đại Nhân Mahābodhi, Ja 528* (<span class="pali">Mahābodhijātaka</span>). Chuyện cuối của Nhóm Năm Mươi Kệ Ngôn, 59 bài kệ. Vị Bà-la-môn sống gần nhà vua mười hai năm thấy mình không còn được tin, bèn ra đi; nhà vua xin ở lại. Phần chính là năm lượt bác bỏ những học thuyết cho rằng làm ác không có tội: thuyết không nguyên nhân, thuyết chúa tể sáng tạo, thuyết do nghiệp kiếp trước, thuyết đoạn diệt và thuyết vua chúa, rồi ví dụ con bò đầu đàn và cây trái chín.

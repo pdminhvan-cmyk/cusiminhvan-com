@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn70-hero-v1.webp"
 heroAlt: "Đức Phật gạn hỏi hai Tỳ-kheo Assaji và Punabbasuka tại thị trấn Kīṭāgiri xứ Kāsi — Kinh Kīṭāgiri, MN70"
 source: "SuttaCentral — MN 70 (Kīṭāgiri Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trên đường du hành xứ [Kāsi](/tra-cuu/kitagiri/), [Đức Phật](/tra-cuu/duc-phat/) dạy chúng Tỷ-kheo từ bỏ ăn ban đêm vì thấy ít bệnh, khinh an, có sức lực. Đến thị trấn [Kīṭāgiri](/tra-cuu/kitagiri/), hai Tỷ-kheo [Assaji và Punabbasuka](/tra-cuu/assaji-punabbasuka/) không chịu bỏ ăn phi thời, lý luận "chúng tôi ăn chiều, ăn sáng, ăn ban ngày vẫn thấy khỏe, sao bỏ hiện tại chạy theo tương lai?". Phật cho gọi họ, vạch rõ Ngài chưa từng dạy "mọi cảm thọ đều nuôi lớn thiện": phải xét **cảm thọ ấy** làm tăng hay giảm thiện pháp — có **sáu lời dạy** cho ba loại thọ (lạc, khổ, bất khổ bất lạc), khi nào nên từ bỏ, khi nào nên an trú. Ngài nói không phải ai cũng còn việc phải làm nhờ không phóng dật: nêu **bảy hạng người** từ [bậc câu phần giải thoát](/tra-cuu/bay-hang-nguoi/) đến bậc tùy tín hành; và đạo quả không đến tức thì mà nhờ **học, hành, thực tập tuần tự**. Cuối kinh là lời "bốn câu" về người đệ tử có lòng tin: "Thế Tôn biết, tôi không biết", chịu tinh tấn đến dù chỉ còn da gân xương, sẽ chứng một trong hai quả — Chánh trí hiện tại hoặc [Bất hoàn](/tra-cuu/bat-lai/).

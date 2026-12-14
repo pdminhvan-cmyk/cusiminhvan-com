@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 142 (Santatimahāmattavatthu); Chú giải 
 heroImage: "/images/posts/phap-cu-142-trang-suc-ma-an-tinh-van-la-sa-mon-hero-v1.webp"
 heroAlt: "Pháp Cú 142 — một vị đại thần đeo đầy trang sức ngồi an nhiên giữa hư không, buông mọi tạo tác"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Đại thần Santati vừa dẹp xong phiến loạn, được vua thưởng bảy ngày làm vua và một vũ nữ tuyệt sắc. Giữa cuộc vui, cô vũ nữ bất ngờ gục chết; nỗi đau xé lòng đẩy ông đến quỳ dưới chân [Đức Phật](/tra-cuu/duc-phat/) tại [Kỳ Viên](/tra-cuu/ky-vien/). Chỉ một bài kệ ngắn, ông chứng [A-la-hán](/tra-cuu/a-la-han/) **ngay trong y phục thế tục đầy vàng ngọc**, rồi nhập [Niết-bàn](/tra-cuu/niet-ban/). Nhân đó Đức Phật nói Pháp Cú 142: **ai sống an tịnh, điều phục, bỏ gậy với muôn loài — dù trang sức lộng lẫy — vẫn thật là bà-la-môn, sa-môn, tỳ-kheo.**

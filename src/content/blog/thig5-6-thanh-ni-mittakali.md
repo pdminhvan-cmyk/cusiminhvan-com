@@ -15,6 +15,7 @@ faq:
   - { q: "Vì sao vị ấy nói không còn thời gian để xao lãng?", a: "Pali Appakaṁ jīvitaṁ mayhaṁ, bản Việt: Mạng sống của tôi là ít ỏi. Già và bệnh dẫm đạp nó." }
 source: "SuttaCentral - Therigatha 5.6 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** "Khi đã ngồi xuống ở trong trú xá nhỏ, tôi đây đã có sự chấn động"; từ đó Thánh ni Mittākāḷī quán sanh diệt và nói: "lời dạy của đức Phật đã được thực hành".

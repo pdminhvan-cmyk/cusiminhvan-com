@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 5.7 có kinh tương đương không?", a: "Theo SuttaCentral: bài kệ có trong bản Hán T212, T213 và Udānavarga 29; Tôn giả được nhắc trong Kathāvatthu 2.3 và Apadāna 544." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Kaṅkhārevata* (<span class="pali">Kaṅkhārevatasutta</span>). Tôn giả Kaṅkhārevata ngồi thiền, "tự mình quán sát sự thanh tịnh do vượt qua được nghi ngờ". Lời cảm hứng: "Người hành thiền từ bỏ, Hoàn toàn tất cả chúng".

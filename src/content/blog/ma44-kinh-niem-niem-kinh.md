@@ -16,6 +16,7 @@ faq:
   - { q: "MA44 thuộc phẩm nào?", a: "MA44 là kinh thứ ba của phẩm Tập tương ưng (習相應品), quyển 10 Trung A-hàm." }
 source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 44 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.81 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">念經</span> <span class="hanviet-inline">(niệm kinh)</span> (*Kinh Niệm*) rất ngắn, chỉ 151 chữ Hán. [Đức Phật](/tra-cuu/duc-phat/) dạy: không có [chánh niệm](/tra-cuu/chanh-niem/) chánh trí thì hại việc [hộ trì các căn](/tra-cuu/ho-tri-cac-can/), hộ giới, cho đến [giải thoát](/tra-cuu/giai-thoat/) và [Niết-bàn](/tra-cuu/niet-ban/). Có chánh niệm chánh trí thì cả chuỗi được nuôi lớn. **Không có kinh Trung Bộ tương đương.**

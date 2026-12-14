@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma166-hero-v2.webp"
 heroAlt: "Thiên thần Ban-na sắc đẹp chói sáng hiện xuống bên Tôn giả Lô-di-cường-kỳ ngồi kiết già trong thiền thất Vô sự lúc trời gần sáng — Kinh Thích Trung Thiền Thất Tôn, MA166"
 source: "SuttaCentral — MA 166 (釋中禪室尊經, Trung A-hàm 166, phẩm Căn bản phân biệt), Hán Taishō T26 0698c05–0699c26 + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả [Lô-di-cường-kỳ](/tra-cuu/lomasakangiya/) đang trú giữa dòng họ Thích tại thiền thất Vô sự thì một đêm được một thiên thần sắc đẹp chói sáng hiện xuống, hỏi có thuộc **bài kệ Bạt-địa-la-đế và ý nghĩa** của nó không. Cả hai đều không hiểu nghĩa; vị trời chỉ nhớ **bài kệ** — bài mà [Đức Phật](/tra-cuu/duc-phat/) từng giảng ở [Vương xá](/tra-cuu/vuong-xa/) — rồi khuyên Tôn giả tìm Phật mà học. Lô-di-cường-kỳ về [Xá-vệ](/tra-cuu/savatthi/) thưa Phật; Phật cho biết đó là thiên thần **Ban-na**, tướng quân cõi [Tam thập tam thiên](/tra-cuu/tavatimsa/), rồi đích thân giảng rộng. Bài kệ dạy đừng truy niệm quá khứ, đừng mong cầu tương lai, chỉ quán sát pháp hiện tại và tinh tấn ngày đêm. Phần giảng rộng mổ thành **sáu vế** — ba thời, mỗi thời một vế "có" và một vế "không" trên [năm uẩn](/tra-cuu/ngu-uan/). Tôn giả và các Tỳ-kheo nghe xong hoan hỷ phụng hành.

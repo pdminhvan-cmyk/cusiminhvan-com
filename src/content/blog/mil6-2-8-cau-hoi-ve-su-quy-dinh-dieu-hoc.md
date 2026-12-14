@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.2.8, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.2.8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Quy Định Điều Học* (<span class="pali">Anavasesa&shy;sikkhāpada&shy;pañha</span>). Câu hỏi thứ tám Phẩm Không Chướng Ngại: các thầy thuốc xưa biết trọn các bệnh và gom lại một lần, sao Phật là bậc Toàn Tri lại chỉ chế điều học từng điều khi lỗi đã xảy ra? Nagasena: Như Lai biết trước cả, nhưng chế một lúc sẽ khiến người muốn xuất gia hoảng sợ, mất niềm tin.

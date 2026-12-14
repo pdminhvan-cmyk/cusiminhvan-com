@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma196-hero-v1.webp"
 heroAlt: "Sa-di Châu-na báo tin giáo đoàn Ni-kiền tan rã cho Tôn giả A-nan rồi cùng đến bạch Phật — Kinh Châu-na, MA196"
 source: "Nguyên văn Hán: Trung A-hàm 196 (周那經), Taishō T26, tr. 752c–755c (CBETA/SuttaCentral) · Bản Việt: HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** MA196 <span class="han">周那經</span> (Chu-na kinh) giảng tại **thôn Xá-di, nước Bạt-kì**. Nhân giáo chủ phái [Ni-kiền Thân Tử](/tra-cuu/nigantha-nataputta/) vừa tạ thế ở Ba-hòa khiến đồ chúng **chia rẽ, chửi mắng tàn hại nhau**, sa-di [Châu-na](/tra-cuu/cunda/) đem tin báo Tôn giả [A-nan](/tra-cuu/ananda/); A-nan lo "sau khi Thế Tôn khuất bóng, chớ để Tỳ-kheo trong [Tăng](/tra-cuu/tang-gia/) gây ra tránh sự". Phật phân biệt: tránh sự do **tăng thượng giới–tâm–quán** là nhỏ nhặt, do **đạo và đạo tích** mới tai hại; rồi dạy trọn một "cẩm nang hòa giải": **sáu gốc rễ tránh sự** (các kết sử gây gãy vỡ), **bảy pháp đình chỉ tránh sự** (bảy diệt tránh — nền của Luật) và **sáu pháp ủy lao** (sáu pháp [hòa kính](/tra-cuu/luc-hoa/)) giúp Tăng [hòa hợp](/tra-cuu/hoa-hop/), [không tranh chấp](/tra-cuu/vo-tranh/), "hòa như nước với sữa". Đây là bản Hán tương đương [Kinh Làng Sama (MN104)](/blog/mn104-kinh-lang-sama-samagama/).

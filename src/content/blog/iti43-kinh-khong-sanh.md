@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 43 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti43"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Không Sanh* (<span class="pali">Ajātasutta</span>). Kinh nói: "có cái không sanh, không hiện hữu, không tác thành, không làm ra", nên "có thể trình bày được sự xuất ly".

@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 7.2 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag7.2/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag7.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Lakuṇṭakabhaddiya, người thấp bé, thiền ở rừng Ambāṭaka, vui trong Pháp khi người khác vui với trống đàn. Ngài ước cho cả thế gian pháp niệm thân, và nhắc: ai xét người qua dáng vẻ hay giọng nói thì không thật sự biết người.

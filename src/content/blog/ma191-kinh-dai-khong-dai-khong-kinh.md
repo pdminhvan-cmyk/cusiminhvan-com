@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma191-hero-v1.webp"
 heroAlt: "Đức Phật ngồi giảng cho Tôn giả A-nan trong tinh xá dòng họ Thích ở Ca-duy-la-vệ, nơi chư Tăng đang may y — Kinh Đại Không, MA191"
 source: "SuttaCentral — MA 191 (大空經, Đại Không kinh), Trung A-hàm, Taishō T26 tr. 738a–740c + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại thành Ca-duy-la-vệ ([Kapilavatthu](/tra-cuu/kapilavatthu/)), quê hương dòng họ [Thích-ca (Sakka)](/tra-cuu/sakka/), [Đức Phật](/tra-cuu/duc-phat/) thấy tinh xá của người Thích Gia-la-sai-ma bày sẵn rất nhiều giường chõng cho đông Tỳ-kheo, rồi sang tinh xá Già-la nơi [Tôn giả A-nan](/tra-cuu/ananda/) cùng chư Tăng đang may y. Nhân đó Ngài dạy: Tỳ-kheo ham nói ồn ào, ưa tụ hội thì không thể chứng tám thứ an lạc của bậc Thánh; còn pháp mà [Như Lai](/tra-cuu/nhu-lai/) an trú là **trú [Không](/tra-cuu/khong-tanh/)** — vượt tất cả sắc tưởng. Ngài chỉ cả lộ trình: giữ nội tâm an trụ tĩnh chỉ (ví như bột tắm thấm nước), tác ý **bốn thứ không** (nội, ngoại, nội ngoại, [bất di động](/tra-cuu/bat-dong/)), giữ chánh tri khi kinh hành – tọa định – khởi niệm – luận bàn, quán **năm công đức của dục** và hưng suy **[năm thủ uẩn](/tra-cuu/ngu-uan/)** để đoạn [ngã mạn](/tra-cuu/kieu-man/). Cuối kinh, Ngài nêu **ba sự phiền lụy** (của Tôn sư, đệ tử, người tu phạm hạnh — nặng nhất), dặn môn đệ hãy đối xử từ hòa chứ đừng oán hận, và nói Ngài không nâng niu như thợ gốm giữ đồ chưa nung mà nói nghiêm khắc, để "cái gì chắc thật thì đứng vững".

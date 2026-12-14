@@ -16,6 +16,7 @@ faq:
   - { q: "Kinh này là kinh thứ mấy của Tiểu Phẩm?", a: "Kinh thứ mười bốn, kinh cuối. Bản Việt ghi sau kinh: Tiểu Phẩm là thứ nhì, kèm bài kệ tóm lược mười bốn kinh." }
 source: "Tam Tạng Pali - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp2.14"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Dhammika* (<span class="pali">Dhammikasutta</span>) là kinh khép lại Tiểu Phẩm. Cư sĩ Dhammika hỏi: "Người đệ tử tốt lành là người có hành động như thế nào". Đức Thế Tôn dạy hai phần: phận sự người xuất gia, rồi "phận sự của người tại gia", gồm năm điều tránh và "hạnh trai giới gồm có tám chi phần".

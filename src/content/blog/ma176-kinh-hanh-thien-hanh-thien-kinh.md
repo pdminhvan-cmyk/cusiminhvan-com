@@ -16,6 +16,7 @@ faq:
   - { q: "MA176 có kinh tương đương bên Pāḷi không?", a: "Theo /api/parallels của SuttaCentral, MA176 không có kinh tương đương nào được ghi, kể cả Trung Bộ (MN) hay Trường Bộ (DN)." }
 source: "CBETA T26 (Trung A-hàm), quyển 46, kinh số 176 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">行禪經</span> <span class="hanviet-inline">(hành (hạnh, hàng, hạng) thiền kinh)</span> (*Kinh Hành Thiền*). Phật nói bốn hạng người hành thiền. Có người đang tiến lên tầng thiền cao hơn mà tưởng mình mất định; có người đang trượt xuống mà tưởng mình tiến; có người lui mà biết là lui; có người tiến mà biết là tiến. Chỗ khác nhau là biết như thật hay không.

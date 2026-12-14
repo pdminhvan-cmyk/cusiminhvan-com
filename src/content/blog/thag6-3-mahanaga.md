@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 6.3 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag6.3/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag6.3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Sáu câu kệ của Tôn giả Mahānāga chia đôi: người không kính trọng các vị đồng Phạm hạnh bị suy giảm như cá ít nước, không tiến như hạt giống thối, cách xa Niết-bàn; người có kính trọng thì ngược lại, gần Niết-bàn.

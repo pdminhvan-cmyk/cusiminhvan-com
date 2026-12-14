@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 15 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv15/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv15/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv15"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Uttarā* (<span class="pali">Uttarāvimānavatthu</span>). Uttarā kể: "Tôi không có ganh tỵ, bỏn xẻn, hằn học trong khi sống ở gia đình, không có giận dữ, có sự tuân theo lệnh của chồng, tôi luôn luôn không xao lãng trong ngày trai giới."

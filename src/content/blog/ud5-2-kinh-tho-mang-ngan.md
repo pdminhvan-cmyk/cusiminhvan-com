@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 5.2 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T213 và Udānavarga 1 (phẩm Vô thường); ngoài ra được nhắc trong Nettippakaraṇa và Peṭakopadesa." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Thọ Mạng Ngắn* (<span class="pali">Appāyukasutta</span>). Tôn giả Ānanda thưa: "Thọ mạng ít thay, bạch Thế Tôn, là mẹ của Thế Tôn!". Lời cảm hứng: "Tất cả chúng sẽ đi, Sau khi bỏ sắc thân".

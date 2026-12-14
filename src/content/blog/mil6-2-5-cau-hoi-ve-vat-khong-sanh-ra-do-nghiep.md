@@ -17,6 +17,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.2.5, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.2.5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Vật Không Sanh Ra do Nghiệp* (<span class="pali">Akammajādi&shy;pañha</span>). Câu hỏi thứ năm Phẩm Không Chướng Ngại: cái gì không sanh do nghiệp, do nhân, do thời tiết? Nagasena: hư không và Niết Bàn. Vua phản đối vì có đường đưa đến Niết Bàn; Nagasena: đi đến núi được nhưng không mang núi về được, Niết Bàn là vô vi, không bị tạo tác; như gió có thật mà không chỉ ra được.

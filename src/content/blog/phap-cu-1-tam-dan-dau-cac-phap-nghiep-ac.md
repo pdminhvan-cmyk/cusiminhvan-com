@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 1 (Cakkhupālattheravatthu); Chú giải Ph
 heroImage: "/images/posts/phap-cu-1-tam-dan-dau-cac-phap-nghiep-ac-hero-v2.webp"
 heroAlt: "Pháp Cú 1 — vị trưởng lão mù lần theo cây gậy, kinh hành trong đêm mưa, biểu tượng cho tâm dẫn đầu mọi nghiệp"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trưởng lão Cakkhupāla thà để đôi mắt hỏng chứ không bỏ hạnh không nằm, cuối cùng mù hẳn đúng lúc chứng [A-la-hán](/tra-cuu/a-la-han/). Khi các tỳ-kheo trách Ngài giẫm chết côn trùng lúc kinh hành, [Đức Phật](/tra-cuu/duc-phat/) dạy: bậc đã sạch lậu hoặc không còn ý giết, nên không có tội; còn việc Ngài mù là quả của một [nghiệp](/tra-cuu/nghiep/) ác trong tiền kiếp. Rồi Ngài nói kệ Pháp Cú 1: **ý dẫn đầu các pháp — hễ tâm đã nhiễm ác thì khổ bước theo sau như bánh xe lăn theo chân con vật kéo.**

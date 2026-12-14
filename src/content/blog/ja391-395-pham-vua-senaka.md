@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja391 đến ja395). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-06.htm; Pāḷi Mahāsaṅgīti ja391 đến ja395 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Vua Senaka (phần 2), Ja 391-395* (<span class="pali">Senakavagga</span>). Nửa sau phẩm cuối của Nhóm Sáu Kệ Ngôn, 32 bài kệ. Thiên chủ Sakka chỉ cách tôn kính vị tỳ khưu có giới; vị tỳ khưu ngửi hoa sen bị gọi là kẻ trộm hương; con két phân biệt "ăn đồ thừa" và "ăn vật thực còn thừa"; chim cút mập vì ít ham muốn; và con chim mang ngọc ma-ni.

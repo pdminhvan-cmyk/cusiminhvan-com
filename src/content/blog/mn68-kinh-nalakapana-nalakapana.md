@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn68-hero-v1.webp"
 heroAlt: "Đức Phật ngồi giữa trời bên hồ Naḷakapāna hỏi Tôn giả Anuruddha và các vương tôn trẻ xuất gia — Kinh Naḷakapāna, MN68"
 source: "SuttaCentral — MN 68 (Naḷakapānasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại Naḷakapāna trong rừng cây Palāsa (xứ Kosala), [Đức Phật](/tra-cuu/duc-phat/) hỏi chúng Tỷ-kheo ba lần rằng các vương tôn trẻ mới xuất gia — [Anuruddha](/tra-cuu/anuruddha/), Nandiya, [Kimbila](/tra-cuu/kimbila/), Bhagu, Kuṇḍadhāna, [Revata](/tra-cuu/revata/), [Tôn giả Ānanda](/tra-cuu/ananda/)… — có hoan hỷ trong Phạm hạnh không, nhưng chúng tăng im lặng. Ngài liền hỏi thẳng Anuruddha, được đáp "thật sự chúng con hoan hỷ", rồi dạy: tuổi trẻ bỏ dục lạc đi tu thì phải chứng cho được **hỷ lạc ly dục**, kẻo **bảy pháp** (dục tham, sân, hôn trầm thụy miên, trạo cử hối quá, nghi, bất lạc, giải đãi) xâm chiếm tâm. Phần sau, Anuruddha hỏi vì sao Như Lai [thọ ký](/tra-cuu/niet-ban/) chỗ tái sinh của đệ tử đã mệnh chung; Phật đáp: không vì danh lợi, mà để người còn sống nghe gương bậc đã khuất rồi **sống lạc trú**. Kinh kê đủ bốn hạng đệ tử (Tỷ-kheo, Tỷ-kheo-ni, nam và nữ cư sĩ) theo các [quả thánh](/tra-cuu/du-luu/).

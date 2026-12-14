@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 12.1 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag12.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag12.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Sīlava, vị duy nhất của Nhóm Mười Hai, dành cả bài kệ ca ngợi giới: là gốc của mọi điều tốt, là sức mạnh, vũ khí, áo giáp, cầu, hương thơm, hành trang. Người giữ giới được bạn bè, danh thơm, cõi trời; câu cuối đặt trí tuệ lên trên cùng với giới.

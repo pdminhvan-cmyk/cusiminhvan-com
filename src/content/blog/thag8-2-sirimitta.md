@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 8.2 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag8.2/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag8.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Sirimitta lặp năm lần một khung: không giận, không thù, không xảo trá, không nói đâm thọc thì chết không sầu muộn, mỗi lần thêm một đức. Rồi Ngài nói ai có tín, giới, tịnh tín nơi Tăng và chánh kiến thì không hề nghèo khó.

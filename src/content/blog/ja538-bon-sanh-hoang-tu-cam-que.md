@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja538). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/VHoc/34/34-538.htm; Pāḷi Mahāsaṅgīti ja538 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Hoàng Tử Câm Què, Ja 538* (<span class="pali">Mūgapakkhajātaka</span>). Chuyện đầu tiên của Nhóm Lớn, 122 bài kệ. Hoàng tử Temiya được nữ thần khuyên hãy tỏ ra ngu khờ, và giả câm, điếc, què. Người đánh xe được lệnh đem chôn hoàng tử trong rừng; khi hố đang đào, hoàng tử lên tiếng, kể rằng mình nhớ kiếp làm vua rồi bị nung nấu ở địa ngục, nên khiếp sợ vương quyền. Hoàng tử ở lại rừng xuất gia; vua cha và hoàng hậu đến đón, hoàng tử từ chối ngôi báu và nói về tuổi thọ trôi qua như dòng sông.

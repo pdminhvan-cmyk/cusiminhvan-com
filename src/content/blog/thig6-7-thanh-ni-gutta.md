@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 6.7 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 6.7 tương đương Dhp 146-156 (có bài Pháp Cú trên site), T210.19, T212.32, T213.31 và Udānavarga 31 (chưa có bài)." }
 source: "SuttaCentral - Therigatha 6.7 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** "Này Guttā", hãy đeo đuổi chính mục đích xuất gia, "chớ rơi vào sự tác động của tâm"; cắt các ràng buộc thì "cô sẽ thực hiện việc chấm dứt khổ đau."

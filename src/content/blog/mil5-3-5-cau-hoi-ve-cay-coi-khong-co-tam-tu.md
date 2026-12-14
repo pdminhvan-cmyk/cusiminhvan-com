@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.3.5, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.3.5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Bản Thể Không Có Tâm Tư của Cây Cối* (<span class="pali">Rukkha&shy;acetanā&shy;bhāva&shy;pañha</span>). Câu hỏi đối chọi giữa lời “cây cối không có tâm tư” và chuyện cây phandana trò chuyện với Bhāradvāja. Nāgasena đáp: người nói là vị thiên nhân ngự trên cây; “cây nói” là cách diễn đạt của thế gian, như “xe lúa”, “khuấy bơ”.

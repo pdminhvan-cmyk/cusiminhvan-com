@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 104-105 (Anatthapucchakabrāhmaṇavatthu);
 heroImage: "/images/posts/phap-cu-104-105-tu-thang-minh-khong-ai-doat-noi-hero-v1.webp"
 heroAlt: "Pháp Cú 104-105 — một người lặng lẽ ngồi điều phục tâm mình, cảnh thuỷ mặc sepia"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một thầy bà-la-môn sống bằng nghề cờ bạc đến thử [Đức Phật](/tra-cuu/duc-phat/): Ngài có biết cả "Pháp Vô ích" không? Đức Phật kể vanh vách những thói khiến người ta thất bại, rồi quay sang hỏi nghề của ông. Nhân chuyện thắng–thua nơi chiếu bạc, Ngài chỉ ra một thứ chiến thắng khác hẳn: **thắng người thì hôm nay được mai thua, chỉ có tự thắng phiền não của chính mình mới là chiến thắng mà dù thiên thần, Ma vương hay Phạm thiên cũng không thể đảo ngược** — đó là lời kệ Pháp Cú 104 và 105.

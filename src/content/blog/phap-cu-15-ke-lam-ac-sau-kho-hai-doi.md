@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 15 (Cundasūkarikavatthu); Chú giải Phá
 heroImage: "/images/posts/phap-cu-15-ke-lam-ac-sau-kho-hai-doi-hero-v1.webp"
 heroAlt: "Pháp Cú 15 — người đồ tể quỳ gục trong ngôi nhà đóng kín giữa lửa địa ngục chập chờn, biểu tượng nghiệp ác kéo khổ theo hai đời"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Đồ tể Cunda sống năm mươi lăm năm bằng nghề mổ heo, không một ngày làm việc lành dù tịnh xá của [Đức Phật](/tra-cuu/duc-phat/) ở ngay bên cạnh. Khi bệnh nặng chưa tắt thở, lửa [địa ngục](/tra-cuu/dia-nguc/) A-tỳ đã bốc cháy trước mặt; ông bò lê, kêu rống eng éc như heo suốt bảy ngày rồi chết, đọa vào đại địa ngục. Nhân đó Đức Phật nói kệ Pháp Cú 15: **kẻ làm ác sầu khổ ở cả hai nơi — đời này thấy nghiệp uế mình làm mà héo hon, đời sau lại chịu khổ thêm.**

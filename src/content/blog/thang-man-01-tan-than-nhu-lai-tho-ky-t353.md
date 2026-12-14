@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-thang-man-01-hero-v1.webp"
 heroAlt: "Kinh Thắng Man phần 1/5 - chữ Hán 如來真實義功德, cây thông trên vách núi, nhãn Đại Thừa"
 source: "CBETA, T12, no. 353 (Cầu-na-bạt-đà-la dịch) · Bản Việt HT. Thích Đức Niệm"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">如來真實義功德</span> <span class="hanviet-inline">(Như Lai chân thật nghĩa công đức)</span> Một người phụ nữ tại gia, hoàng hậu Thắng Man, đọc lá thư cha mẹ gửi kể về Đức Phật, khởi tâm muốn gặp, rồi tán thán Như Lai bằng những câu kệ rất cô đọng. Đức Phật thọ ký cho bà. Kinh mở đầu không bằng thần thông, mà bằng một niềm tin được nuôi từ nghe, đọc và suy ngẫm.

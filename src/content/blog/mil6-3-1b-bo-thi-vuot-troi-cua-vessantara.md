@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.3.1, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.3.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bố Thí Vượt Trội của Vessantara (Phần 2)* (<span class="pali">Vessantara&shy;pañha</span>). Phần 2 Mil 6.3.1: vua cho rằng bố thí quá mức bị bậc trí chê; Nagasena: bố thí vượt trội được khen, như mọi thứ vượt trội khác. Vessantara cho đi vợ con không vì ghét bỏ mà vì Trí Toàn Tri, đau khổ đến chảy nước mắt máu, và biết ông nội sẽ chuộc lại hai đứa trẻ.

@@ -16,6 +16,7 @@ faq:
   - { q: "MA66 có kinh tương đương không?", a: "Trang /api/parallels của SuttaCentral không ghi kinh tương đương nào cho MA66, kể cả Trung Bộ (MN) và Trường Bộ (DN)." }
 source: "CBETA T26 (Trung A-hàm), quyển 13, kinh số 66 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">說本經</span> <span class="hanviet-inline">(thuyết (duyệt, thuế) bản kinh)</span> (*Kinh Thuyết Bổn*). [A-na-luật](/tra-cuu/anuruddha/) kể chuyện quá khứ: một bát cơm cúng [Bích-chi-phật](/tra-cuu/doc-giac-phat/) đem lại bảy đời làm vua trời, bảy đời làm vua người. Phật kể chuyện vị lai: vua Loa và Phật [Di-lặc](/tra-cuu/di-lac/). **Không có kinh tương đương** theo SuttaCentral.

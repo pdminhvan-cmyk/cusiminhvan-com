@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 10.4 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag10.4/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag10.4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bị chê ngu đần và bị anh trai đuổi về, Tôn giả Cūḷapanthaka đứng buồn bã ngoài cổng tu viện. Đức Phật xoa đầu, dắt vào, trao miếng giẻ chùi chân để chú tâm. Ngài chứng Ba Minh, rồi khi được báo giờ thọ trai, đã đi đến bằng đường không trung.

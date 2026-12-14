@@ -15,6 +15,7 @@ faq:
   - { q: "Thập nhị môn luận kết thúc bằng gì?", a: "Bằng môn Quán sinh: đã sinh, chưa sinh và đang sinh đều không sinh. Sinh không thành thì trụ, diệt cũng không thành; hữu vi, vô vi, chúng sinh đều không thành, nên tất cả pháp vô sinh, rốt ráo không tịch." }
 source: "CBETA, T30, no. 1568 (Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Nhất Chân (phapthihoi.org)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">一切法無生，畢竟空寂</span> <span class="hanviet-inline">(nhất thiết pháp vô sinh, tất cánh không tịch)</span> Bốn môn cuối trở lại nhân quả từ các góc khác: quả từ đâu đến, ai làm ra khổ, nhân và quả trước sau thế nào, và sinh xảy ra lúc nào. Luận kết thúc bằng kết luận vô sinh.

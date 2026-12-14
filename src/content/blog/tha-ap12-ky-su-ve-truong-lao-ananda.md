@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap12/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap12/vi/indacanda; Pāḷi Mahāsaṅgīti tha-ap12"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Ký Sự về Trưởng Lão Ānanda* (<span class="pali">Ānandattherāpadāna</span>). Ký sự của Tôn giả Ānanda (Tha-ap 12, BJT 653-673), ký sự cuối của phẩm Phật. Thời đức Phật Padumuttara, Ngài từ trên mình voi bước xuống, cầm lọng châu báu che cho đức Phật; đức Phật ngưng thuyết giảng và thọ ký Ngài sẽ là Ānanda, thân quyến và thị giả của đức Phật Gotama, bậc nghe nhiều, trì tụng toàn bộ. Ngài kể đã hầu đức Phật suốt ba canh, đạt quả Nhập Lưu, rồi viên mãn quả vị.

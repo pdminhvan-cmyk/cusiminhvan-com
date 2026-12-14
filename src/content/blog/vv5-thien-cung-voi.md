@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 5 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv5/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Voi* (<span class="pali">Kuñjaravimānavatthu</span>). Tôn giả Moggallāna tả: "Con voi của nàng là vật cỡi cao quý, có sự trang hoàng với nhiều loại châu báu". Nàng đáp: khi làm người "tôi đã dâng chỗ ngồi được phủ lên lớp vải, được rải rắc các bông hoa."

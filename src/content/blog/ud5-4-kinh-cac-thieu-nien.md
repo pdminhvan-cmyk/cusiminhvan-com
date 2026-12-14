@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 5.4 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T212, T213 và Udānavarga 9; được nhắc trong Nettippakaraṇa và Peṭakopadesa." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Các Thiếu Niên* (<span class="pali">Kumārakasutta</span>). Đức Phật hỏi: "Này các Thiếu niên, các Em có sợ đau khổ không?". Lời cảm hứng: "Nếu con không ưa khổ, Dầu bất cứ chỗ nào, Chớ làm các nghiệp ác".

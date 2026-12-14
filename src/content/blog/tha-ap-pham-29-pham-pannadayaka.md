@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap283 đến tha-ap292, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap283 đến tha-ap292 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap283 đến tha-ap292"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Paṇṇadāyaka (Tha-ap 283-292)* (<span class="pali">Paṇṇadāyakavagga</span>). Phẩm thứ hai mươi chín của phần Trưởng Lão (Paṇṇadāyakavagga), gồm 10 ký sự (Tha-ap 283-292): lá cây, trái cây, đi ra tiếp đón, một bông hoa, hoa maghava, người phục vụ, ca ngợi, bảy ngày xuất gia, phục vụ chư Phật và người đứng đầu.

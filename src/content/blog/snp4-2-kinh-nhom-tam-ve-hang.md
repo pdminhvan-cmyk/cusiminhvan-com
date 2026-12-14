@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 4.2 có kinh tương đương không?", a: "Theo /api/parallels: bản Hán T 198 Nghĩa Túc Kinh; Đại Nghĩa Thích (Mnd 2) giải thích từng kệ; Petakopadesa nhắc lại một số kệ." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp4.2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Nhóm Tám về Hang* (<span class="pali">Guhaṭṭhakasutta</span>). Tám bài kệ. Người "bị dính mắc ở hang (thân xác)" thì "cách xa sự viễn ly, bởi vì các dục ở thế gian thật không dễ gì dứt bỏ." Bậc hiền trí "không mong ước đời này và đời khác."

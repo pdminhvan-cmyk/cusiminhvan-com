@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 12 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv12/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv12/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv12"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Vợ Chung Thủy thứ nhì* (<span class="pali">Dutiyapatibbatāvimānavatthu</span>). Nàng tiên kể: "tôi đã là nữ cư sĩ của đấng Hữu Nhãn. Tôi đã kiêng chừa việc giết hại mạng sống". Nàng không uống chất say, không nói dối, "tôi đã được vui thích chỉ với người chồng của mình."

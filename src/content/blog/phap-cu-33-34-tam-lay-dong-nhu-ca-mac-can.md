@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 33-34 (Meghiyattheravatthu); Chú giải Ph
 heroImage: "/images/posts/phap-cu-33-34-tam-lay-dong-nhu-ca-mac-can-hero-v1.webp"
 heroAlt: "Pháp Cú 33-34 — một tỳ-kheo ngồi thiền dưới gốc xoài bên bờ sông, tâm chao đảo như con cá mắc cạn"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Meghiya thấy một vườn xoài xanh mát bên sông, mê quá, ba lần nài xin [Đức Phật](/tra-cuu/duc-phat/) cho rời đi tu một mình dù Ngài bảo hãy chờ. Vào tới nơi thanh tịnh ấy, tâm ông lập tức bị ba tà tư duy — dục, sân, hại — thiêu đốt, không sao nhiếp được. Ông hớt hải quay về, và Đức Phật nói hai câu kệ Pháp Cú 33-34: **tâm vốn lay động, khó giữ, khó ngăn; người trí uốn nó cho thẳng như thợ tên vót mũi tên — vì rời khỏi cảnh giới của [Ma](/tra-cuu/ma-vuong/), tâm giãy giụa như con cá bị quăng lên cạn.**

@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn96-hero-v1.webp"
 heroAlt: "Bà-la-môn Esukārī ngồi hỏi Đức Phật trong rừng Kỳ-đà — Kinh Esukàrì, MN96"
 source: "SuttaCentral — MN 96 (Esukārīsutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), [Bà-la-môn Esukārī](/tra-cuu/esukari/) thưa [Đức Phật](/tra-cuu/duc-phat/) về chủ trương của các Bà-la-môn: mỗi [giai cấp](/tra-cuu/bon-giai-cap/) có một kiểu **phụng sự** và một thứ **tài sản** riêng (Bà-la-môn khất thực, Sát-đế-lỵ cung tên, Phệ-xá canh nông, Thủ-đà liềm gánh). Thế Tôn bác cả hai: không ai được cả thế gian ủy quyền để áp đặt bốn phận sự ấy. Ngài dạy thước đo thật là **trở nên tốt hơn hay xấu hơn** — nên phụng sự ai khiến mình lớn thêm **năm pháp: tín, giới, văn (nghe học), thí, tuệ**; còn cao sinh, nhan sắc, tài sản đều không làm người tốt hơn hay xấu hơn, vì trong mỗi hạng đều có kẻ giữ **mười nghiệp** lành lẫn kẻ làm ác. Tài sản thật của con người là **Thánh pháp vô thượng**; tên giai cấp chỉ theo nơi mình sinh ra, như ngọn lửa gọi theo nhiên liệu. Qua ba ví dụ — tu tập **từ tâm**, tắm sạch bụi nơi sông, và lửa nhen từ mọi loại gỗ — Ngài cho thấy cả bốn giai cấp đều bình đẳng về khả năng tu hành. Nghe xong, Esukārī xin [quy y](/tra-cuu/tam-quy/) trọn đời.

@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 42 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv42/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv42/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv42"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Alomā* (<span class="pali">Alomavimānavatthu</span>). Người hỏi là Tôn giả Moggallāna. Lời đáp: "Ở Bārāṇasī, được tịnh tín, tôi đã tự tay dâng đến đức Phật, đấng thân quyến của mặt trời, miếng bánh kem khô khan."

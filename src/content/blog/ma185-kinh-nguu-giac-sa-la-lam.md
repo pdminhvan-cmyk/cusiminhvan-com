@@ -12,6 +12,7 @@ heroImage: "/images/posts/ma185-hero-v3.webp"
 heroAlt: "Kinh Ngưu Giác Sa-la Lâm — Trung A-hàm 185, bản Hán tạng tương đương MN31"
 source: "SuttaCentral — MA 185 牛角娑羅林經 (Taishō T26, tr. 729b29–731a27) + bản Việt Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">牛角娑羅林經</span> <span class="hanviet-inline">(Ngưu Giác Sa-la Lâm kinh)</span> là bài **Trung A-hàm 185**, tương đương [MN31 — Tiểu Kinh Rừng Sừng Bò](/blog/mn31-tieu-kinh-rung-sung-bo/). Ba vị Tôn giả [A-na-luật-đà](/tra-cuu/anuruddha/), [Nan-đề](/tra-cuu/nandiya/), [Kim-tì-la](/tra-cuu/kimbila/) sống chung trong rừng [Ngưu Giác Sa-la](/tra-cuu/gosinga/): ai về trước dọn chỗ, ai về sau dọn dẹp, khiêng nước không nói một lời, **năm ngày họp một lần**. Người giữ rừng ngăn Đức Phật; A-na-luật-đà ra đón. Thế Tôn hỏi **từng vị** có an ổn không; cả ba đáp: tu thân – khẩu – ý từ hòa "thấy hay không thấy cũng vậy", **bỏ tâm mình theo tâm bạn**, "một tâm một thầy, hợp như nước với sữa". Rồi A-na-luật-đà trình **năm nấc** pháp thượng nhân: Tứ thiền → **tâm từ, bi, hỷ, xả** biến khắp → vô sắc → năm thông và lậu tận → không còn pháp nào hơn. Cuối kinh, **Trường Quỷ thiên** tán thán, tiếng vang qua bảy tầng trời đến Phạm thiên.

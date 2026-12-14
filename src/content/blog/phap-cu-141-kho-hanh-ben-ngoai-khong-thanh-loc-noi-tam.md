@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 141 (Bahubhaṇḍikabhikkhuvatthu); Chú g
 heroImage: "/images/posts/phap-cu-141-kho-hanh-ben-ngoai-khong-thanh-loc-noi-tam-hero-v1.webp"
 heroAlt: "Pháp Cú 141 — một hành giả khổ hạnh ngồi lấm bụi bên bờ sông, tâm vẫn chưa lắng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một người giàu ở [Xá-vệ](/tra-cuu/savatthi/) xuất gia nhưng vẫn giữ nhà kho, nô bộc và đủ loại tiện nghi. Khi [Đức Phật](/tra-cuu/duc-phat/) nhắc ông về hạnh thiểu dục, ông nổi nóng, cởi phắt thượng y ra giữa hội chúng như muốn chứng tỏ mình "buông bỏ". Nhân đó Ngài dạy Pháp Cú 141: **mọi hình thức hành xác bên ngoài — lõa thể, bện tóc, trét bùn, nhịn ăn — đều không rửa sạch được một người mà lòng còn chưa dứt nghi hoặc.**

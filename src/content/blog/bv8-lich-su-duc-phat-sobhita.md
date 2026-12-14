@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 8 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv8/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Sobhita* (<span class="pali">Sobhita&shy;buddha&shy;vaṁsa</span>). Đức Phật Sobhita đạt giác ngộ và chuyển pháp luân. Vua Uggata cúng dường, một trăm koṭi vị A-la-hán tụ hội. Bồ Tát khi ấy là Bà-la-môn Sujāta, dâng thức ăn nước uống cho Đức Phật và các vị Thinh Văn.

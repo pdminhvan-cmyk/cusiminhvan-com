@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn99-hero-v1.webp"
 heroAlt: "Thanh niên Bà-la-môn Subha ngồi hỏi Đức Phật trong rừng Kỳ-đà — Kinh Subha, MN99"
 source: "SuttaCentral — MN 99 (Subhasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), thanh niên Bà-la-môn [Subha Todeyyaputta](/tra-cuu/subha/) đến hỏi [Đức Phật](/tra-cuu/duc-phat/) hai câu các Bà-la-môn hay nói: người tại gia (chứ không phải người xuất gia) mới thành tựu thiện pháp, và nghiệp sự nhiều việc của người tại gia mới có quả lớn. Thế Tôn đáp bằng **phép phân tích** (<span class="deva" lang="pi-Deva">विभज्जवाद</span> *vibhajjavāda*): không nói một chiều, mà hỏi lại đúng–sai. Khi Subha kể **năm pháp tác phước** của Bà-la-môn (chân thực, khổ hạnh, phạm hạnh, tụng đọc, thí xả), Thế Tôn vạch ra rằng không một Bà-la-môn nào từng tự chứng tri quả của chúng — lời ấy như một **chuỗi người mù** nối nhau. Subha nổi giận, viện dẫn thầy mình là [Pokkharasāti](/tra-cuu/rung-subhaga/); Thế Tôn dùng ví dụ **người mù bẩm sinh** và [năm triền cái](/tra-cuu/nam-trien-cai/) để chỉ vì sao. Cuối cùng, Ngài chuyển năm pháp ấy thành **tư cụ của tâm** không hận không sân, rồi dạy con đường [tứ vô lượng tâm](/tra-cuu/tu-vo-luong-tam/) đưa đến cọng trú với Phạm thiên. Subha xin quy y [Tam Bảo](/tra-cuu/tam-bao/); kinh khép lại bằng lời cảm hứng của Bà-la-môn [Jānussoṇi](/tra-cuu/janussoni/).

@@ -15,6 +15,7 @@ faq:
   - { q: "Nguyên nhân khổ được kệ nêu là gì?", a: "Câu đầu Pali là Ayoniso manasikārā, bản Việt dịch sự tác ý không theo đúng đường lối, cùng khuynh hướng nhận biết về nét đẹp (tịnh tướng)." }
 source: "SuttaCentral - Therigatha 5.3 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** "Bị ốm o, vàng vọt, và xuống sắc, tôi đã sống bảy năm"; ngay lúc tuyệt vọng nhất, Thánh ni Sīhā kể: "khi ấy tâm của tôi đã được giải thoát".

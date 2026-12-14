@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 3 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Si* (<span class="pali">Mohasutta</span>). Kinh thứ ba khép bộ ba gốc bất thiện. Pháp cần từ bỏ là si: "Si, này các Tỷ-kheo, là một pháp các Thầy hãy từ bỏ."

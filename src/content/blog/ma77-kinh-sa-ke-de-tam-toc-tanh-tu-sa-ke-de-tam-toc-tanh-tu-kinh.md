@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma77-hero-v2.webp"
 heroAlt: "Đức Phật ở Sa-kê-đế trong rừng Thanh hỏi ba Tôn giả trẻ A-na-luật-đà, Nan-đề, Kim-tì-la — Kinh Sa-kê-đế Tam Tộc Tánh Tử, MA77"
 source: "SuttaCentral — MA 77 娑雞帝三族姓子經 (Taishō T26, tr. 544b22–547a03) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">娑雞帝三族姓子經</span> <span class="hanviet-inline">(Sa-kê-đế tam tộc tính tử kinh)</span> là bài **Trung A-hàm 77**, tương đương [MN68 — Kinh Naḷakapāna](/blog/mn68-kinh-nalakapana-nalakapana/). Tại Sa-kê-đế trong rừng Thanh, [Đức Phật](/tra-cuu/duc-phat/) ba lần hỏi chúng Tỳ-kheo rằng ba vị vương tôn trẻ mới xuất gia — [A-na-luật-đà](/tra-cuu/anuruddha/), [Nan-đề](/tra-cuu/nandiya/), [Kim-tì-la](/tra-cuu/kimbila/) — có vui thích phạm hạnh không, nhưng không ai đáp; Ngài liền hỏi thẳng A-na-luật-đà. Phật dạy: đã bỏ dục lạc đi tu thì phải **ly dục** cho được **xả, lạc, vô thượng tịch tịnh**, bằng không sẽ không kham nổi đói khát nóng lạnh. Rồi Ngài trả lời ba câu hỏi lớn: vì sao Như Lai có **năm việc** (đoạn trừ – thọ dụng – kham nhẫn – đình chỉ – nhả bỏ); vì sao Ngài sống nơi rừng vắng (**hai mục đích**); và vì sao Ngài [thọ ký](/tra-cuu/niet-ban/) chỗ tái sinh của người đã khuất — không vì danh lợi, mà để người còn sống nghe gương bậc đã đi mà sống an lạc. Kinh kê đủ bốn hạng đệ tử (Tỳ-kheo, Tỳ-kheo-ni, nam và nữ cư sĩ) theo các [quả thánh](/tra-cuu/du-luu/).

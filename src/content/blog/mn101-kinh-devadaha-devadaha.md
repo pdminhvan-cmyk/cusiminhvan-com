@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn101-hero-v1.webp"
 heroAlt: "Đức Phật giảng cho chư Tỷ-kheo tại thị trấn Devadaha của họ Thích-ca — Kinh Devadaha, MN101"
 source: "SuttaCentral — MN 101 (Devadahasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại thị trấn Devadaha của họ Thích-ca, [Đức Phật](/tra-cuu/nhu-lai/) nói với chư Tỷ-kheo về một chủ trương của phái [Ni-kiền-tử](/tra-cuu/nigantha-nataputta/) (thường hiểu là đạo Jain): mọi [cảm thọ](/tra-cuu/tho-vedana/) — lạc, khổ hay không lạc không khổ — đều do [nghiệp](/tra-cuu/nghiep/) quá khứ, nên cứ đốt cháy nghiệp cũ bằng [khổ hạnh](/tra-cuu/kho-hanh/) và không tạo nghiệp mới thì sẽ hết khổ. Ngài gạn hỏi họ năm điều họ không thể biết, đưa ra ảnh dụ mũi tên tẩm độc, rồi vạch ra **mười cơ sở** khiến chủ trương ấy đáng bị chỉ trích. Sau đó Ngài giảng thế nào là **tinh tấn có kết quả**: không ép xác cũng không buông thả, mà đi trọn lộ trình giới – định – tuệ, qua **bốn thiền** và **ba minh** đến giải thoát — và nêu **mười cơ sở** khiến Như Lai đáng được tán thán. Bài kinh khép lại khi chư Tỷ-kheo hoan hỷ tín thọ.

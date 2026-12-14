@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 112 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti112"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Thế Giới* (<span class="pali">Lokasutta</span>). Đức Phật dạy: "thế giới được Như Lai Chánh đẳng giác. Như Lai không hệ lụy đối với đời", và vì "Như Lai nói gì làm vậy, làm gì nói vậy" nên Ngài được gọi là Như Lai.

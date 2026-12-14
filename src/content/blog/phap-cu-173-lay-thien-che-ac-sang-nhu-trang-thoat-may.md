@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 173 (Aṅgulimālattheravatthu); Chú giả
 heroImage: "/images/posts/phap-cu-173-lay-thien-che-ac-sang-nhu-trang-thoat-may-hero-v1.webp"
 heroAlt: "Pháp Cú 173 — tướng cướp Aṅgulimāla buông kiếm trước Đức Phật, vầng trăng thoát khỏi mây che"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Aṅgulimāla từng là tướng cướp khét tiếng, giết người để gom đủ một ngàn ngón tay kết thành vòng đeo cổ. [Đức Phật](/tra-cuu/duc-phat/) đích thân vào rừng chặn ông lại đúng lúc ông định giết cả mẹ mình; ông quy y, tu tập và chứng quả [A-la-hán](/tra-cuu/a-la-han/). Khi chư Tăng ngờ vực một kẻ sát nhân sao có thể giải thoát, Đức Phật nói bài kệ Pháp Cú 173: **ai lấy việc lành che lấp [nghiệp](/tra-cuu/nghiep/) ác đã làm, người ấy chói sáng đời này như trăng thoát khỏi mây che.**

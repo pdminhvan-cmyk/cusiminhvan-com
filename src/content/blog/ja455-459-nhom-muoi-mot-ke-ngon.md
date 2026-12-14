@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja455 đến ja459). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-11.htm; Pāḷi Mahāsaṅgīti ja455 đến ja459 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Mười Một Kệ Ngôn, Ja 455-459* (<span class="pali">Ekādasakanipāta</span>). Phần đầu Nhóm Mười Một Kệ Ngôn, 70 bài kệ. Con voi bị bắt không ăn vì nhớ mẹ mù; vua Juṇha nhớ ơn một lần va vai trong đêm; Chánh Pháp và Phi Pháp tranh đường; Udaya trở lại dạy vợ cũ về vô thường; và năm người kể lỗi nhỏ đã khiến mình xuất gia.

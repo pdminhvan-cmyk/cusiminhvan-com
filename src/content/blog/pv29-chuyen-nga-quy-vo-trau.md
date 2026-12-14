@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 29 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv29/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv29/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv29"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Vỏ Trấu* (<span class="pali">Bhusapetavatthu</span>). Bốn ngạ quỷ: hai người "ăn các vỏ trấu của hạt lúa sāli", một người đàn bà "ăn thịt và máu của mình", một người "ăn phân dơ bẩn, ghê tởm". Người cuối kể: lúc làm nữ gia chủ, có của mà cất giấu, lại thề dối "thì phân hãy là thức ăn của tôi."

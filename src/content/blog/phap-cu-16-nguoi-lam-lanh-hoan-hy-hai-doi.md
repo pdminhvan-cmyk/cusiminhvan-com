@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 16 (Dhammikaupāsakavatthu); Chú giải Ph
 heroImage: "/images/posts/phap-cu-16-nguoi-lam-lanh-hoan-hy-hai-doi-hero-v1.webp"
 heroAlt: "Pháp Cú 16 — cư sĩ Dhammika lâm chung, cỗ thiên xa từ cõi trời hiện xuống giữa hư không để đón, biểu tượng cho người làm lành hoan hỷ cả hai đời"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Cư sĩ Dhammika ở [Xá-vệ](/tra-cuu/savatthi/) một đời giữ giới, cùng vợ con chăm lo bố thí cúng dường. Lúc lâm chung, ông xin thỉnh chư Tăng đến tụng kinh; giữa buổi tụng, sáu cỗ thiên xa từ sáu cõi trời hiện xuống đón, ông buột miệng "Hãy khoan!" khiến các con tưởng ông sợ chết. [Đức Phật](/tra-cuu/duc-phat/) giải rõ: ông đang bảo chư thiên chờ cho ông nghe trọn bài pháp. Rồi Ngài nói kệ Pháp Cú 16: **người làm lành hoan hỷ ở cả đời này lẫn đời sau, vì nhìn lại thấy [nghiệp](/tra-cuu/nghiep/) mình trong sạch.**

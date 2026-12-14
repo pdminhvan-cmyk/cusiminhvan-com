@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn105-hero-v1.webp"
 heroAlt: "Người bị mũi tên tẩm độc và vị y sĩ giải phẫu — ví dụ trong Kinh Thiện Tinh, MN105"
 source: "SuttaCentral — MN 105 Sunakkhattasutta (Pāḷi Mahāsaṅgīti) · Việt: HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** MN105 giảng tại [Vesālī](/tra-cuu/vesali/), ở Đại Lâm, Trùng Các giảng đường. Nghe tin nhiều Tỷ-kheo tuyên bố chứng A-la-hán, [Sunakkhatta](/tra-cuu/sunakkhatta/) người Licchavi hỏi Phật: họ chơn chánh hay vì **tăng thượng mạn** (tưởng đắc mà chưa đắc)? Phật dạy: muốn biết một người thật sự hướng đâu, hãy nhìn họ **thích nghe chuyện gì**. Ngài nêu **năm hạng người theo khuynh hướng** — nặng về [năm dục](/tra-cuu/nam-duc-truong-duong/), về Bất động, về Vô sở hữu xứ, về Phi tưởng phi phi tưởng xứ, về chánh [Niết-bàn](/tra-cuu/niet-ban/) — mỗi hạng một ảnh dụ (người hỏi tin làng, lá vàng, đá vỡ, đồ nôn, cây tala). Rồi **ví dụ mũi tên tẩm độc** hai nhánh: kẻ tăng thượng mạn tưởng đã nhổ tên ái nên buông lung [sáu xúc xứ](/tra-cuu/sau-xuc-xu/) mà "chết"; người thật sự thì phòng hộ nên lành. Cuối cùng là ví dụ chén đồng tẩm độc và rắn độc.

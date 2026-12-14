@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 13.5 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 13.5 hiện không có kinh tương đương được ghi nhận." }
 source: "SuttaCentral - Therigatha 13.5 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Thánh ni Subhā nói với thân quyến: "Các người phải biết rằng tôi đã được xuất gia, có sự nhìn thấy nỗi sợ hãi trong các dục." Kết bài, "Sakka, cùng với hội chúng chư Thiên" đến lễ bái Ngài.

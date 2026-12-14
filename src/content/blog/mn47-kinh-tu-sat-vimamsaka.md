@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn47-hero-v1.webp"
 heroAlt: "Đức Phật giảng cho chư Tỷ-kheo cách tư sát Như Lai trong rừng Kỳ-đà — Kinh Tư Sát, MN47"
 source: "SuttaCentral — MN 47 (Vīmaṁsaka Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), [Đức Phật](/tra-cuu/duc-phat/) đặt một câu hỏi rất thực tế cho chư Tỷ-kheo: khi chưa có tha tâm thông, làm sao biết được bậc mình đang theo có thật là Chánh Đẳng Giác? Ngài dạy cách **tư sát [Như Lai](/tra-cuu/nhu-lai/)** qua hai thứ có thể *thấy* và *nghe* — tức việc làm (thân) và lời nói (khẩu) — bằng **sáu phép quan sát**: có pháp ô nhiễm không, có pháp khi nhiễm khi tịnh không, có pháp thanh tịnh không, thành tựu đã lâu hay mới đây, khi hữu danh có sinh nguy hiểm không, và việc từ bỏ các dục là do vô úy đoạn tham hay chỉ do sợ hãi. Quan sát gián tiếp chưa đủ, vị ấy còn phải **hỏi thẳng chính Như Lai** ba điều đầu; Như Lai đáp mình thanh tịnh, "nhưng không vì vậy mà chấp". Nhờ đến gần nghe pháp, càng nghe càng chứng, vị ấy khởi lòng tịnh tín. Lòng tin dựng trên dữ kiện và cái thấy như thế được gọi là **đức tin có cơ sở**, vững đến mức không [Ma vương](/tra-cuu/ma-vuong/) hay bất cứ ai ở đời lay chuyển nổi.

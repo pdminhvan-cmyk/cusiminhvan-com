@@ -12,6 +12,7 @@ heroImage: "/images/posts/mn151-hero-v3.webp"
 heroAlt: "Tỷ-kheo ôm bát khất thực lúc chiều tà, lặng soi lại tâm mình — Kinh Khất Thực Thanh Tịnh, MN151"
 source: "SuttaCentral — MN 151 (Piṇḍapātapārisuddhi Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Rājagaha](/tra-cuu/rajagaha/) (trong [Trúc Lâm](/tra-cuu/veluvana/), chỗ nuôi sóc), [Đức Phật](/tra-cuu/duc-phat/) thấy [Tôn giả Sāriputta](/tra-cuu/sariputta/) "các căn sáng suốt, sắc da thanh tịnh trong sáng" và được thưa rằng ngài đang phần lớn an trú trong [Không tánh](/tra-cuu/khong-tanh/) — "sự an trú của bậc Đại nhân". Từ đó Phật dạy một **khuôn tự kiểm** cho người muốn an trú như vậy: trước và sau mỗi vòng khất thực, hãy *suy tư, suy tư* xem tâm mình đã sạch chưa — còn khiếm khuyết thì tinh tấn, đã đủ thì an trú trong hỷ lạc, ngày đêm tu học thiện pháp. Khuôn ấy lần lượt rà **mười ba đề mục**: tham-sân-si nơi sáu trần trên đường khất thực, rồi [năm dục trưởng dưỡng](/tra-cuu/nam-duc-truong-duong/), [năm triền cái](/tra-cuu/nam-trien-cai/), [năm thủ uẩn](/tra-cuu/ngu-uan/), trọn [ba mươi bảy phẩm trợ đạo](/tra-cuu/pham-tro-dao/), [Chỉ–Quán](/tra-cuu/chi-quan/), và cuối cùng là minh–giải thoát. Phật kết: mọi Sa-môn, Bà-la-môn ba thời làm cho khất thực thanh tịnh đều nhờ cách *suy xét đi xét lại* ấy.

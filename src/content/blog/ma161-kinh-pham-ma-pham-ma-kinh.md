@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma161-hero-v1.webp"
 heroAlt: "Bà-la-môn Phạm-ma đảnh lễ dưới chân Đức Phật trong rừng xoài Đại thiên — Kinh Phạm-ma, MA161"
 source: "SuttaCentral — MA 161 (梵摩經, Trung A-hàm 161), Hán tạng Taishō T26 (T i 685a–690a) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại Di-tát-la xứ Vi-đề-hi có Bà-la-môn [Phạm-ma](/tra-cuu/thich-tue-sy/) giàu sang, một trăm hai mươi sáu tuổi, nghe tiếng Đức Phật nên sai học trò là Ma-nạp Ưu-đa-la đi dò xem Ngài có đủ **ba mươi hai tướng của bậc Đại nhân** chăng. Ưu-đa-la thấy đủ ba mươi tướng, chỉ nghi hai tướng kín; Thế Tôn dùng thần thông cho thấy, rồi thanh niên theo sát Ngài **bốn tháng** để quan sát uy nghi. Nghe trò thuật lại, Phạm-ma tự đến gặp Phật, hỏi bằng kệ về bậc Bà-la-môn, [ba minh](/tra-cuu/tam-minh/) và Chánh Giác, nghe thứ lớp thuyết pháp và thấy [bốn Thánh đế](/tra-cuu/tu-dieu-de/) ngay tại chỗ. Sau bữa cúng dường, ông mệnh chung; Đức Phật xác nhận ông đã đoạn năm hạ phần [kiết sử](/tra-cuu/kiet-su/), đắc quả [Bất lai](/tra-cuu/bat-lai/) — A-na-hàm.

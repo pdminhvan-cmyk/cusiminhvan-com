@@ -11,6 +11,7 @@ heroImage: "/images/posts/sa803-hero-v1.webp"
 heroAlt: "Một Tỳ-kheo ngồi kiết già cột niệm trước mặt, lặng theo hơi thở vào ra dưới bóng cây — Kinh An-na-ban-na Niệm, SA803 (Tạp A-hàm)"
 source: "SuttaCentral — SA 803 (雜阿含, 安那般那念), Hán tạng Taishō T2 no.99 (T 0206a–b), Cầu-na Bạt-đà-la dịch; bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Xá-vệ](/tra-cuu/savatthi/), vườn [Cấp Cô Độc](/tra-cuu/anathapindika/) rừng [Kỳ-đà](/tra-cuu/ky-vien/), [Đức Phật](/tra-cuu/duc-phat/) dạy các Tỳ-kheo tu [An-na-ban-na niệm](/tra-cuu/niem-hoi-tho/) — tức niệm hơi thở vào–ra. Tu tập nhiều thì **thân chỉ tức, tâm chỉ tức**, có giác có quán, dẫn đến tịch diệt. Trước hết Tỳ-kheo nương xóm làng khất thực, hộ trì thân và các căn, rồi về chỗ vắng **ngồi ngay thẳng, cột niệm trước mặt**, buông [năm triền cái](/tra-cuu/nam-trien-cai/). Kế đó là **mười sáu bước** chia **bốn nhóm** — thân, thọ, tâm, pháp: từ biết hơi thở dài ngắn, cảm giác toàn thân, an tịnh thân hành; sang giác tri hỷ, lạc, [tâm hành](/tra-cuu/tho-vedana/); sang giác tri tâm, tâm định, tâm giải thoát; đến quán vô thường, đoạn, vô dục, diệt. Bài kinh ngắn, khép lại bằng câu các Tỳ-kheo **hoan hỷ phụng hành**.

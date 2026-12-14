@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.2.3, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.2.3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Sợ Hãi hay Không Sợ Hãi Sự Chết* (<span class="pali">Maccu&shy;bhāyanā&shy;bhāyana&shy;pañha</span>). Câu hỏi đối chọi giữa câu Pháp Cú “tất cả sợ hãi sự chết” và lời “A-la-hán vượt qua mọi sợ hãi”. Nāgasena giải rằng chữ “tất cả” có ngoại lệ, nêu năm cách tiếp thu ý nghĩa, rồi giải thích vì sao cả chúng sanh địa ngục cũng sợ chết.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd6). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Câu Hỏi của Thanh Niên Tissa Metteyya* (<span class="pali">Tissa&shy;metteyya&shy;māṇava&shy;pucchā&shy;niddesa</span>). Bài thứ hai của Tiểu Diễn Giải giảng các câu hỏi của thanh niên Tissa Metteyya (Snp 5.3). Đây là phẩm ngắn nhất trong mười sáu câu hỏi: một câu hỏi kép và hai câu kệ trả lời, xoay quanh người không còn dao động và hình ảnh người thợ may là tham ái.

@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn6-hero-v1.webp"
 heroAlt: "Đức Phật ngồi giảng cho chư Tỷ-kheo trong rừng Kỳ-đà — Kinh Ước Nguyện, MN6"
 source: "SuttaCentral — MN 6 (Ākaṅkheyya Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana) của ông [Cấp Cô Độc](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) mở lời bằng một câu khuyến giới rồi nêu **mười bảy điều một Tỷ-kheo có thể ước nguyện** — từ chuyện rất đời (được bạn đồng tu quý mến, được cúng dường) cho đến những thiền chứng, ba Thánh quả thấp ([Dự lưu](/tra-cuu/du-luu/), Nhứt Lai, Bất Lai), năm thắng trí hiệp thế (kể cả thần thông) và tột cùng là lậu tận, [tâm giải thoát tuệ giải thoát](/tra-cuu/niet-ban/). Điều lạ là sau mỗi ước nguyện, Phật lặp đúng một toa thuốc: *phải thành tựu viên mãn giới luật, nội tâm tịch tĩnh, không gián đoạn thiền định, thành tựu quán hạnh, thích sống nơi trú xứ vắng*. Không có mười bảy con đường tắt; chỉ có một nền chung — [giới](/tra-cuu/thieu-duc-tri-tuc/) — rồi [thiền định và trí tuệ](/tra-cuu/thien-jhana/) dựng trên nền ấy. Chú giải gọi đây là *mười bảy lợi ích của giới*.

@@ -10,6 +10,7 @@ heroImage: "/images/posts/sa1248-hero-v2.webp"
 heroAlt: "Người chăn bò có trí lùa đàn bò vượt sông Hằng theo thứ tự từ con đầu đàn đến con nghé mới sanh — Kinh Chăn Bò, SA1248"
 source: "SuttaCentral — SA 1248 (雜阿含經 1248 牧牛者), Hán dịch Cầu-na Bạt-đà-la, Taishō T99 tr. 0342a–c + bản Việt HT. Thích Tuệ Sỹ – HT. Thích Đức Thắng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại vườn Trúc Lâm khu Ca-lan-đà, thành Vương xá, [Đức Phật](/tra-cuu/duc-phat/) kể chuyện hai người chăn bò xứ Ma-kiệt-đề (Magadha) đưa đàn qua sông Hằng. Người **ngu si vô trí** không xem xét hai bờ, lùa bò xuống bờ dốc dựng đứng giữa dòng nước xoáy nên cả đàn gặp nạn — đó là hình ảnh của sáu tôn sư ngoại đạo như Phú-lan-na Ca-diếp dẫn người vào tà đạo. Người **có trí** dò kỹ hai bờ rồi lùa bò qua theo thứ tự, từ con lớn đầu đàn chận dòng nước xiết cho đến con nghé mới sanh theo mẹ — tất cả sang bờ an ổn; đó là Như Lai đưa hàng đệ tử cắt ngang dòng [Ma vương](/tra-cuu/ma-vuong/). Từ hình ảnh ấy, Đức Phật xếp **bốn hạng** Thanh văn vượt dòng sanh tử đến bờ kia: [A-la-hán](/tra-cuu/a-la-han/), [A-na-hàm](/tra-cuu/bat-lai/), [Tư-đà-hàm](/tra-cuu/nhat-lai/) và [Tu-đà-hoàn](/tra-cuu/du-luu/). Kinh khép lại bằng bài kệ ca ngợi bậc Chánh Giác cắt đứt các dòng ma, mở cửa cam lộ đưa đến nơi an ổn.

@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja502 đến ja505). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-20a.htm, tamtangpaliviet.net/VHoc/33/33-20b.htm; Pāḷi Mahāsaṅgīti ja502 đến ja505 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Hai Mươi Kệ Ngôn, Ja 502-505* (<span class="pali">Vīsatinipāta</span>). Phần hai Nhóm Hai Mươi Kệ Ngôn, 107 bài kệ. Chim Sumukha không bỏ thiên nga chúa mắc bẫy; hai anh em chim két, một lớn lên giữa bọn cướp, một giữa các ẩn sĩ; đôi nhân điểu khóc bảy trăm năm vì một đêm xa nhau; và hoàng tử Somanassa xin xuất gia sau khi suýt bị xử chém oan.

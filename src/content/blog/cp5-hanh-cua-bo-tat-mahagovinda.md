@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 5 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp5/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Mahāgovinda* (<span class="pali">Mahā&shy;govinda&shy;cariya</span>). Bài rất ngắn: Bồ-tát là Bà-la-môn Mahāgovinda, quan tế tự của bảy vị vua, có phẩm vật của bảy vương quốc và đem làm cuộc đại thí. Ngài không bố thí vì chán của cải mà vì quả vị giác ngộ cao quý hơn.

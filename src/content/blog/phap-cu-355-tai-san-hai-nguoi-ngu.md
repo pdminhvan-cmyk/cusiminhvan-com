@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 355 (Aputtakaseṭṭhivatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-355-tai-san-hai-nguoi-ngu-hero-v1.webp"
 heroAlt: "Pháp Cú 355 - những xe chở của cải nối nhau vào cung vua, vị trưởng giả áo vải thô đứng bên cỗ xe cũ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vị trưởng giả không con ở [Xá-vệ](/tra-cuu/savatthi/) giàu mà sống kham khổ, chết đi của cải sung vào kho vua. [Đức Phật](/tra-cuu/duc-phat/) dạy: **tài sản hại người ngu, không hại người tìm bờ kia; kẻ ngu vì tham giàu, hại mình và hại người.**

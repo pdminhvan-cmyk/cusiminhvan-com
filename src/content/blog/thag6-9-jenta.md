@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 6.9 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag6.9/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag6.9/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Jenta kể lại thời say sưa vì dòng dõi, của cải và dung mạo, không chịu lạy cả cha mẹ. Gặp đức Phật giữa Tăng chúng, Ngài bỏ mạn, cúi đầu đảnh lễ, và rốt cuộc đoạn tận mọi loại mạn, kể cả ngã mạn tôi là.

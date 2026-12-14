@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 1.13 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.13." }
 source: "SuttaCentral - Therīgāthā 1.13 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ thứ mười ba của *Trưởng Lão Ni Kệ* là của Thánh ni Visākhā: hãy "thực hành lời dạy của đức Phật", làm rồi không ân hận, rồi rửa chân, ngồi xuống một bên.

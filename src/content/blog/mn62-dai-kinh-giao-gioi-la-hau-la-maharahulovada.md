@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn62-hero-v1.webp"
 heroAlt: "Đức Phật và Tôn giả Rāhula ôm bát trên đường đất vào thành khất thực, Rāhula chắp tay cúi đầu — Đại Kinh Giáo Giới La-hầu-la, MN62"
 source: "SuttaCentral — MN 62 (Mahārāhulovāda Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trên đường vào [Sāvatthī](/tra-cuu/savatthi/) khất thực, [Đức Phật](/tra-cuu/duc-phat/) quay lại dạy Tôn giả [Rāhula](/tra-cuu/rahula/) (La-hầu-la) đi sau lưng rằng mọi sắc — và cả thọ, tưởng, hành, thức, tức [năm uẩn](/tra-cuu/ngu-uan/) — phải được thấy "cái này không phải của ta, không phải là ta, không phải tự ngã của ta". Rāhula bỏ cả bữa khất thực, quay về ngồi dưới gốc cây; Tôn giả [Sāriputta](/tra-cuu/sariputta/) đi ngang khuyên tu [niệm hơi thở](/tra-cuu/niem-hoi-tho/). Buổi chiều Rāhula đến hỏi Phật cách tu niệm hơi thở, và Phật trả lời theo thứ tự: **năm giới** (đất, nước, lửa, gió, hư không) trong thân đều không phải của ta; **năm cách tu "như" đất, nước, lửa, gió, hư không** để xúc ưa hay không ưa không chiếm được tâm; **sáu pháp tu** (từ, bi, hỷ, xả, bất tịnh, tưởng vô thường) đoạn sáu phiền não; rồi mới đến **mười sáu bước niệm hơi thở**. Kinh kết rằng người tu niệm hơi thở như vậy thì cả những hơi thở cuối cùng cũng diệt đi trong sự biết rõ, và Rāhula hoan hỷ tín thọ.

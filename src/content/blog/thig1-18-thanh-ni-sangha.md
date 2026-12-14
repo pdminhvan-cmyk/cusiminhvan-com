@@ -15,6 +15,7 @@ faq:
   - { q: "Vì sao Thig 1.18 đặc biệt?", a: "Đây là kệ cuối Nhóm Một; Pāḷi ghi Ekakanipāto niṭṭhito, bản Việt: Nhóm Một được chấm dứt. API /api/parallels không ghi bản tương đương." }
 source: "SuttaCentral - Therīgāthā 1.18 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ thứ mười tám, kệ cuối của Nhóm Một, là của Thánh ni Saṅghā: bỏ nhà, bỏ con, bỏ tham sân si, "nhổ lên tham ái luôn cả gốc rễ".

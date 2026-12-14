@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil7.3.1, mil7.3.2, mil7.3.3, mil7.3.4, mil7.3.5, mil7.3.6, mil7.3.7, mil7.3.8, mil7.3.9, mil7.3.10, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil7.3.1, mil7.3.2, mil7.3.3, mil7.3.4, mil7.3.5, mil7.3.6, mil7.3.7, mil7.3.8, mil7.3.9, mil7.3.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Biển Cả* (<span class="pali">Samudda&shy;vagga</span>). Phẩm thứ hai gồm mười ví dụ, nhiều mục gắn với nước và việc đi biển: cây sen, chiếc thuyền, cái neo, cột buồm, người thuyền trưởng, người làm công trên thuyền và biển cả. Mỗi hình ảnh được dùng để nói về sự trong sạch, chánh niệm và tinh tấn của người tu.

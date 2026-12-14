@@ -16,6 +16,7 @@ faq:
   - { q: "MA80 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, MA80 không có kinh tương đương nào được ghi, kể cả trong Trung Bộ (MN) và Trường Bộ (DN)." }
 source: "CBETA T26 (Trung A-hàm), quyển 19, kinh số 80 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">迦絺那經</span> <span class="hanviet-inline">(ca hi na (nả) kinh)</span> (*Kinh Ca-hi-na*). Phật đích thân trải vải, tám trăm tỳ-kheo cắt may, một ngày xong ba y cho A-na-luật-đà. Rồi A-na-luật-đà nói "pháp Ca-hi-na": đi từ giới, qua thiền, đến **sáu thông**, như leo từng nấc thang. Kinh cuối quyển 19, phẩm Trường Thọ Vương.

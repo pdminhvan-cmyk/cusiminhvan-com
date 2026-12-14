@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-vien-giac-12-hero-v1.webp"
 heroAlt: "Kinh Viên Giác phần 12/12 - chữ Hán 賢善首章, cảnh thiên nhiên tĩnh lặng, nhãn Đại Thừa"
 source: "CBETA, T17, no. 842 (Phật-đà-đa-la dịch) · Bản Việt HT. Thích Thanh Từ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">賢善首章</span> <span class="hanviet-inline">(Hiền Thiện Thủ chương)</span> Chương kết của Kinh Viên Giác trả lời: kinh tên gì, giữ gìn thế nào, công đức ra sao, ai hộ trì? Kinh có năm tên, là "đốn giáo" mà vẫn nhận cả người tu từ từ, như biển lớn không từ chối dòng nhỏ. Cuối kinh, các vị Kim Cang, Phạm vương và quỷ vương phát nguyện bảo vệ người tu.

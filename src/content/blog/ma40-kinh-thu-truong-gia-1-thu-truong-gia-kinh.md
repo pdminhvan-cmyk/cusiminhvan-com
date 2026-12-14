@@ -16,6 +16,7 @@ faq:
   - { q: "MA40 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA40 tương đương đầy đủ với AN8.24 (Dutiyahatthakasutta). Không có kinh Trung Bộ tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 9, kinh số 40 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.24 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">手長者經</span> <span class="hanviet-inline">(thủ trưởng (trường, trướng) giả kinh)</span> (*Kinh Thủ Trưởng Giả*) kể về một [cư sĩ](/tra-cuu/cu-si/) ở A-la-bệ Già-la. Ông nhiếp hộ năm trăm người bằng [bốn nhiếp pháp](/tra-cuu/tu-nhiep-phap/), về nhà thuyết pháp cho mọi người gặp trên đường rồi ngồi tu [bốn vô lượng tâm](/tra-cuu/tu-vo-luong-tam/). Chư thiên và [Đức Phật](/tra-cuu/duc-phat/) khen ông có bảy pháp chưa từng có; pháp thứ tám là ông không muốn ai biết. Kinh tương đương AN8.24; **không có kinh Trung Bộ tương đương**.

@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 62 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 62." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv62/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv62"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Long Tượng thứ ba* (<span class="pali">Tatiyanāgavimānavatthu</span>). Câu đáp ngắn: "Người nào bố thí ngôi nhà mía, ngôi nhà cỏ, và ngôi nhà vải, sau khi bố thí một trong ba việc này thì được sanh lên (Thiên cung) Sudhammā."

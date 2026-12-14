@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 73-74 (Cittagahapativatthu); Chú giải Ph
 heroImage: "/images/posts/phap-cu-73-74-ke-ngu-ham-danh-nga-man-lon-dan-hero-v1.webp"
 heroAlt: "Pháp Cú 73-74 — vị tỳ-kheo kiêu mạn đứng trước nhà cư sĩ, lòng ganh tị vì bị mời sau"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trưởng lão Sudhamma trụ trì ngôi tịnh xá do cư sĩ [Citta] dựng ở Macchikāsaṇḍa, quen được xem như "chủ" ở đó. Khi Citta thỉnh hai vị Đại đệ tử [Tôn giả Sāriputta](/tra-cuu/sariputta/) và [Tôn giả Moggallāna](/tra-cuu/moggallana/) rồi mới mời ông, lòng ganh tị nổi lên: ông chê bai, bỏ đi, rồi phải lặn lội xin lỗi. [Đức Phật](/tra-cuu/duc-phat/) dạy hai câu **Pháp Cú 73-74**: kẻ ngu ham hư danh, ham ngồi trên các tỳ-kheo, ham quyền trong trú xứ, muốn cả người tại gia lẫn xuất gia đều phục tùng mình — **dục vọng và ngã mạn cứ thế lớn dần**.

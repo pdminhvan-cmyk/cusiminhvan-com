@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn16-hero-v1.webp"
 heroAlt: "Gà mái ấp trứng trong ổ rơm, vài trứng đang nứt vỏ — ảnh dụ kết thúc Kinh Tâm Hoang Vu, MN16"
 source: "SuttaCentral — MN 16 (Cetokhilasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), [Đức Phật](/tra-cuu/duc-phat/) dạy các Tỷ-kheo một quy luật đơn giản: còn mang **năm tâm hoang vu** (*cetokhila* — những chỗ "chai cứng, hoang hoá" của tâm) và còn bị trói bởi **năm tâm triền phược** (*cetasovinibandha* — năm sợi dây buộc tâm) thì "không thể lớn mạnh, trưởng thành, hưng thịnh trong Pháp và Luật này". Năm tâm hoang vu là nghi ngờ bậc Đạo Sư, nghi Pháp, nghi [Tăng](/tra-cuu/tang-gia/), nghi học pháp, và phẫn nộ với người đồng tu. Năm tâm triền phược là còn tham với dục, với thân, với sắc, ham ăn ngủ, và tu chỉ để mong sinh lên cõi trời. Nhổ sạch mười chướng ấy rồi tu bốn như ý túc (<span class="deva" lang="pi-Deva">इद्धिपाद</span> *iddhipāda*) cộng với nỗ lực — **mười lăm yếu tố** — thì có khả năng giác ngộ, đạt [Niết-bàn](/tra-cuu/niet-ban/), vô thượng an ổn khỏi các ách phược. Phật ví người ấy như gà mái ấp trứng đủ ngày: khỏi cần mong, gà con cũng tự mổ vỏ chui ra an toàn.

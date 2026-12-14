@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap83 đến tha-ap92, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap83 đến tha-ap92 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap83 đến tha-ap92"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Timira (Tha-ap 83-92)* (<span class="pali">Timiravagga</span>). Phẩm thứ chín của phần Trưởng Lão (Timiravagga), gồm 10 ký sự ngắn (Tha-ap 83-92): hoa timira dâng đức Phật Siddhattha, chú tiểu bảy tuổi tung hoa, người bệnh nằm chắp tay, ẩn sĩ bị trăn quấn, hai vị tịnh tín trước hào quang, trái cây, âm thanh lời Pháp, nước hoa rưới cội Bồ Đề và đóa sen hồng.

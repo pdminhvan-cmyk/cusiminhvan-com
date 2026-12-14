@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-duoc-su-02-hero-v1.webp"
 heroAlt: "Kinh Dược Sư phần 2/3 - chữ Hán 聞名轉業, cảnh thiên nhiên tĩnh lặng, nhãn Đại Thừa"
 source: "CBETA, T14, no. 450 (Ngài Huyền Trang dịch) · Bản Việt HT. Thích Trí Quang"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">聞名轉業</span> <span class="hanviet-inline">(văn danh chuyển nghiệp)</span> Phần này đi qua bốn kiểu người: keo kiệt, phá giới và kiêu mạn, ganh ghét, ưa gây hấn. Với mỗi kiểu, kinh nói người ấy chịu quả khổ, rồi nhờ "nhớ lại danh hiệu" mà quay về điều thiện. Điều kinh mô tả thực chất là một tiến trình chuyển hóa: từ tham lẫn thành bố thí, từ tà kiến thành chánh kiến, từ thù hằn thành từ tâm.

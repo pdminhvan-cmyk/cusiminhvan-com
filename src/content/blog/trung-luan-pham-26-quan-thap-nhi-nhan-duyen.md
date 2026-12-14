@@ -14,6 +14,7 @@ faq:
   - { q: "Câu kẻ vô minh tạo hành, người trí không làm nghĩa là gì?", a: "Hành tạo ra đời sau là việc của người còn vô minh. Người trí thấy như thật nên không tạo các hành ấy nữa; vô minh diệt thì chuỗi duyên dừng lại và khối khổ diệt theo." }
 source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản dịch của trang · Phạn văn GRETIL"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">十二因緣</span> <span class="hanviet-inline">(thập nhị nhân duyên)</span> Sau 25 phẩm phá tự tánh, phẩm 26 trình bày mười hai nhân duyên theo đúng trình tự kinh: chúng sinh bị si che, tạo hành cho đời sau, thức thọ thân, danh sắc, sáu nhập, xúc, thọ, ái, thủ, hữu, sinh, già chết và khổ não. Kệ kết nói gốc sinh tử là hành do kẻ vô minh tạo; người trí không làm, nên chuỗi ấy diệt.

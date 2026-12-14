@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap333 đến tha-ap342, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap333 đến tha-ap342 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap333 đến tha-ap342"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Gandhodaka (Tha-ap 333-342)* (<span class="pali">Gandhodakavagga</span>). Phẩm thứ ba mươi bốn của phần Trưởng Lão (Gandhodakavagga), gồm 10 ký sự (Tha-ap 333-342): nhang thơm, hắt nước, hoa punnāga, một tấm vải, giọt nước hoa, dọn bảo tháp, lều cỏ, áo choàng, nghe Pháp và đóa sen tung lên không.

@@ -15,6 +15,7 @@ faq:
   - { q: "Trí không phải là thức, sao lại nói chuyển thức thành trí?", a: "Luận giải: trí không phải thức nhưng nương thức mà chuyển, thức là chủ; ở địa vị hữu lậu trí yếu thức mạnh, ở vô lậu trí mạnh thức yếu, nên nói chuyển tám thức được bốn trí để khuyên nương trí bỏ thức." }
 source: "CBETA, T31, no. 1585 (Hộ Pháp v.v. tạo, Ngài Huyền Trang dịch); bản Việt HT. Thích Thiện Siêu (PDF phapthihoi.org)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">智雖非識，而依識轉，識為主故，說轉識得</span> <span class="hanviet-inline">(trí tuy phi thức, nhi y thức chuyển, thức vi chủ cố, thuyết chuyển thức đắc)</span> Quyển 10 *Thành duy thức luận* mô tả bốn tâm phẩm tương ưng bốn trí và giải thích vì sao gọi là chuyển tám thức thành bốn trí.

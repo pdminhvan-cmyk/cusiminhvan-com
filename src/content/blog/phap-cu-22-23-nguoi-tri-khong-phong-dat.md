@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 22-23 (Sāmāvatīvatthu); Chú giải Pháp 
 heroImage: "/images/posts/phap-cu-22-23-nguoi-tri-khong-phong-dat-hero-v1.webp"
 heroAlt: "Pháp Cú 22-23 - vị Tỳ-kheo kiên trì tọa thiền dưới gốc cây"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Hai bài kệ tiếp theo kệ 21, cùng nhân chuyện hoàng hậu Sāmāvatī: **biết rõ sai biệt ấy, người trí hoan hỷ trong không phóng dật; người hằng tu thiền định, kiên trì tinh tấn, hưởng Niết-bàn, an tịnh vô thượng.**

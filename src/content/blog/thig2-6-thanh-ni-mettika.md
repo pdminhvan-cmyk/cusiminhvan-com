@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 2.6 có kinh tương đương không?", a: "Có. /api/parallels ghi thi-ap2 (Trưởng Lão Ni Thí Dụ). Bài này chưa có trên site." }
 source: "SuttaCentral - Therīgāthā 2.6 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ Thánh ni Mettikā: "tuổi trẻ đã đi qua", vẫn chống gậy lên núi; ngồi trên tảng đá thì "tâm của tôi đã được giải thoát".

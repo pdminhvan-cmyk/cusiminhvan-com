@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma131-hero-v1.webp"
 heroAlt: "Tôn giả Đại Mục-kiền-liên ngồi kiết già nhập định hàng phục Ác ma — Kinh Hàng Ma, Trung A-hàm 131"
 source: "SuttaCentral — MA 131 降魔經 (Taishō T26, tr. 620b–623a) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">降魔經</span> <span class="hanviet-inline">(hàng ma kinh)</span> (*Kinh Hàng Ma*) là bài **Trung A-hàm 131** của Hán tạng, bản tương đương [Kinh Hàng Ma (MN50)](/blog/mn50-kinh-hang-ma-maratajjaniya/) của Pāḷi. Đang kinh hành ở rừng Bố xứ Bạt-kì-sấu, [Tôn giả Đại Mục-kiền-liên](/tra-cuu/moggallana/) thấy bụng nặng trĩu — [Ác ma](/tra-cuu/ma-vuong/) đã hóa nhỏ chui vào. Ngài bảo nó ra, rồi tiết lộ một điều rợn người: vô lượng kiếp trước chính ngài từng là **Ma tên Ác**, cậu của Ác ma hiện tại. Thời [Phật Câu-lưu-tôn](/tra-cuu/kakusandha/), Ma Ác **hai lần** xúi dân (phỉ báng rồi cúng dường) hòng lung lạc chúng Tăng, cuối cùng **đánh vỡ đầu** Tôn giả Âm nên đọa đại địa ngục Vô khuyết. Qua một bài kệ dài, Ngài nhắc Ác ma: hại bậc Giác ngộ và đệ tử của các ngài chỉ tự thiêu đốt mình — *"như kẻ ngu chạm lửa"*. Nghe xong, Ác ma kinh sợ biến mất.

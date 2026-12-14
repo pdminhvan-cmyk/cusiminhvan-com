@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn8-doan-giam-hero-v1.webp"
 heroAlt: "Cảnh giặt rửa bên sông — hình ảnh gợi nghĩa 'đoạn giảm' (sallekha): mài mòn, tẩy sạch dần phiền não — Kinh Đoạn Giảm, MN8"
 source: "SuttaCentral — MN 8 (Sallekhasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** [Tôn giả Mahācunda](/tra-cuu/mahacunda/) hỏi [Đức Phật](/tra-cuu/duc-phat/): làm sao một Tỷ-kheo đoạn trừ được các sở kiến (liên hệ ngã luận, thế giới luận)? Ngài đáp: hãy như thật quán sát với trí tuệ "Cái này không phải của tôi, không phải là tôi, không phải tự ngã của tôi" ([vô ngã](/tra-cuu/vo-nga/)). Rồi Ngài cảnh tỉnh một ngộ nhận: **bốn [thiền](/tra-cuu/thien-jhana/) sắc giới và bốn định vô sắc** — tám chứng đắc — người ta dễ tưởng là "sống hạnh đoạn giảm", nhưng trong giới luật bậc Thánh chúng chỉ là **hiện tại lạc trú** và **tịch tịnh trú**, chưa phải đoạn giảm. Đoạn giảm thật sự là **bốn mươi bốn hạnh** tự mài mòn phiền não ("kẻ khác có thể làm hại, chúng ta ở đây không làm hại"…). Bốn mươi bốn hạnh ấy được soi bằng **năm pháp môn**: đoạn giảm, khởi tâm, đối trị, hướng thượng, giải thoát hoàn toàn. Cuối kinh Ngài dạy: tự mình chưa thoát bùn lầy thì không kéo người khác lên được — hãy Thiền định, chớ phóng dật.

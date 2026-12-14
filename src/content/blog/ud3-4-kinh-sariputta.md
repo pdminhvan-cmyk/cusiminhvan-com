@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 3.4 có kinh tương đương không?", a: "Theo SuttaCentral: Trưởng Lão Tăng Kệ 14.1 (Tôn giả Revata) và 17.2 (Tôn giả Sāriputta) có câu kệ gần giống, cùng Udānavarga 32. Trên site chưa có các bản này." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Sāriputta* (<span class="pali">Sāriputtasutta</span>). Tôn giả Sāriputta "ngồi kiết già lưng thẳng, đặt niệm trước mặt". Lời cảm hứng: "Như ngọn núi bằng đá, Không động, khéo an trú".

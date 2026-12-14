@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-22-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 22/28 - chữ Hán 囑累品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">囑累品</span> <span class="hanviet-inline">(Chúc Lụy phẩm)</span> là lời giao phó chính thức. Đức Phật rời pháp tòa, ba lần xoa đầu vô lượng Bồ-tát và trao lại pháp đã tu trong vô lượng kiếp: "các ông nên một lòng lưu bố pháp này". Lý do được nói rõ: Như Lai không bỏn sẻn, không sợ sệt, là đại thí chủ của chúng sanh - và người nhận cũng phải học theo, đừng giữ pháp làm của riêng.

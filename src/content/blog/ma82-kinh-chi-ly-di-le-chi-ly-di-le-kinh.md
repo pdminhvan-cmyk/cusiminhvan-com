@@ -16,6 +16,7 @@ faq:
   - { q: "MA82 tương đương kinh Pāḷi nào?", a: "Theo /api/parallels của SuttaCentral, MA82 tương đương AN6.60 (Hatthisāriputtasutta, Tăng Chi Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 20, kinh số 82 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN6.60 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">支離彌梨經</span> <span class="hanviet-inline">(chi ly di lê kinh)</span> (*Kinh Chi-ly-di-lê*). Tôn giả Đại Câu-hi-la giải thích vì sao không được khen chê người khác khi chưa biết tâm họ: có người được đến **bốn thiền, vô tưởng định** mà vẫn xả giới. Không lâu sau, chính tỳ-kheo Chất-đa-la Tượng Tử bỏ đạo. Kinh thuộc quyển 20, phẩm Trường Thọ Vương.

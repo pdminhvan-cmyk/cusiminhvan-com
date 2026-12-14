@@ -15,6 +15,7 @@ faq:
   - { q: "Bản Hán nói điềm lành là gì?", a: "Pháp Cú Thí Dụ Kinh, phẩm 39, kể một vị Phạm chí và đệ tử hỏi Phật điều gì là cát tường. Mỗi bài kệ kết bằng 是為最吉祥 (thị vi tối cát tường): đó là cát tường bậc nhất, cùng khung với điệp khúc của bản Pāḷi." }
 source: "SuttaCentral - Khuddakapāṭha 5 (Pāḷi Mahāsaṅgīti) + bản Việt HT. Thích Minh Châu; Hán: T211 phẩm 39"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Điềm Lành* (<span class="pali">Maṅgalasutta</span>) là bài thứ năm của Tiểu Tụng. Một Thiên tử đến lúc gần sáng, hỏi Thế Tôn đâu là điềm lành tối thượng. Câu trả lời là mười bài kệ: điềm lành không nằm ở dấu hiệu bên ngoài mà ở cách sống, từ chọn bạn, học nghề, nuôi gia đình đến chứng Niết-bàn.

@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma162-hero-v2.webp"
 heroAlt: "Đức Phật và Tôn giả Phất-ca-la-sa-lợi ngồi thiền suốt đêm trong phòng thợ gốm — Kinh Phân Biệt Lục Giới, Trung A-hàm 162"
 source: "SuttaCentral — MA 162 分別六界經 (Taishō T26, tr. 690a–692b) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">分別六界經</span> <span class="hanviet-inline">(phân biệt lục giới kinh)</span> (*Kinh Phân Biệt Lục Giới*) là bài **Trung A-hàm 162** của Hán tạng, tương đương [Kinh Giới Phân Biệt (MN140)](/blog/mn140-kinh-gioi-phan-biet-dhatuvibhanga/). Trên đường du hành ở Ma-kiệt-đà, [Đức Phật](/tra-cuu/duc-phat/) xin ngủ nhờ một đêm trong phòng thợ gốm tại thành [Vương Xá](/tra-cuu/vuong-xa/), nơi đã có một tỳ-kheo đến trước là [Phất-ca-la-sa-lợi](/tra-cuu/pukkusati/) — người xuất gia vì tin Thế Tôn nhưng chưa từng thấy mặt Ngài. Thấy vị khách ngồi thiền tịch tĩnh, Thế Tôn (giấu thân phận) dò hỏi rồi quyết định thuyết pháp "Phân biệt sáu giới": con người gồm **sáu giới, sáu xúc xứ, mười tám ý hành, bốn trụ xứ**; hành giả quán năm [giới](/tra-cuu/gioi-dhatu/) (đất, nước, lửa, gió, hư không) là "không phải sở hữu của ta", còn lại thức biết năm [thọ](/tra-cuu/tho-vedana/) sinh diệt theo xúc; xả thanh tịnh như vàng ròng, không hướng vào bốn xứ Vô sắc vì chúng vẫn là pháp hữu vi, nhờ vậy không chấp thủ mà thành tựu **bốn trụ xứ tối thắng** (tuệ, chân đế, huệ thí, tịch tĩnh) và đắc [Niết-bàn](/tra-cuu/niet-ban/). Nghe xong, Phất-ca-la-sa-lợi phát sanh pháp nhãn, sám hối vì đã gọi Như Lai bằng "Hiền giả".

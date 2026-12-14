@@ -10,6 +10,7 @@ heroImage: "/images/posts/sa282-hero-v2.webp"
 heroAlt: "Đức Phật dạy Tôn giả A-nan về tu căn vô thượng bên rừng Mâu-chân-lân-đà, trước mặt thanh niên Bà-la-môn Uất-đa-la; Kinh Chư Căn Tu, SA282 (Tạp A-hàm)"
 source: "SuttaCentral — SA 282 (雜阿含, 諸根修), Hán tạng Taishō T2 no.99 (T 0078a22–0079a18), Cầu-na Bạt-đà-la dịch; bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại rừng Mâu-chân-lân-đà xứ Ca-vi-già-la, thanh niên Bà-la-môn Uất-đa-la thưa với [Đức Phật](/tra-cuu/duc-phat/) rằng thầy mình — Ba-la-xa-na — dạy [tu tập các căn](/tra-cuu/can-tu-tap/) nghĩa là "mắt không thấy sắc, tai không nghe tiếng". Thế Tôn bác ngay: nếu vậy thì người mù, người điếc đã là bậc tu căn mất rồi; [Tôn giả A-nan](/tra-cuu/ananda/) đang cầm quạt hầu sau lưng cũng tiếp lời, đẩy sự phi lý ấy sang người điếc. Nhân đó Phật giảng **tu căn vô thượng** trong pháp luật Hiền thánh qua **ba kiểu**: (1) *vô thượng tu căn* — nơi sáu căn gặp sáu trần, tùy cảnh vừa ý hay không vừa ý mà tu theo **năm trường hợp** sự nhàm tởm / không nhàm tởm của Như Lai, an trụ [xả](/tra-cuu/upekkha/); (2) *Thánh đệ tử tu căn* — biết như thật rồi cái vừa ý / không vừa ý vừa sanh liền diệt, "tịch diệt, thắng diệu", mỗi căn một ảnh dụ tốc độ (khảy móng tay, hoa sen không dính nước, viên sắt nóng gặp giọt nước…); (3) *hữu học thấy đạo* — [bậc còn đang học](/tra-cuu/sekha/) thì hổ thẹn, ghét tởm các cảm thọ ấy. Cuối kinh Phật nói đã làm xong việc của bậc Đạo sư, phần còn lại là ở người tu, và dẫn "nói rộng như kinh Giỏ rắn độc".

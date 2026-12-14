@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 328-330 (Sambahulabhikkhuvatthu); Chú giải
 heroImage: "/images/posts/phap-cu-328-330-song-nhu-voi-giua-rung-hero-v1.webp"
 heroAlt: "Pháp Cú 328-330 - Đức Phật ngồi dưới gốc cây trong rừng, một con voi chúa đứng hầu bên cạnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tăng chúng [Kosambi](/tra-cuu/kosambi/) tranh cãi, [Đức Phật](/tra-cuu/duc-phat/) vào rừng an cư với một con voi chúa hầu hạ. Ngài dạy: **gặp bạn hiền trí thì sống chung hoan hỷ; không gặp thì hãy sống riêng như voi sống rừng voi, vì không thể kết bạn với người ngu.**

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap153 đến tha-ap162, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap153 đến tha-ap162 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap153 đến tha-ap162"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Bandhujīvaka (Tha-ap 153-162)* (<span class="pali">Bandhujīvakavagga</span>). Phẩm thứ mười sáu của phần Trưởng Lão (Bandhujīvakavagga), gồm 10 ký sự (Tha-ap 153-162): hoa bandhujīvaka buộc bằng sợi chỉ, người chạy trốn đảnh lễ cội Bồ Đề, quét đường dựng cờ, hai vị Thiên tử dâng hoa, hoa kadamba rải lên bảy vị Phật, hoa tiṇasūla, hoa nāga, tháp cát của người thợ săn và con chim dâng hoa súng.

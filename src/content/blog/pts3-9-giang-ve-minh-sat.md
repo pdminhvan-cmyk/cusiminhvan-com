@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 3.9 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps3.9/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps3.9/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps3.9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Minh Sát* (<span class="pali">Vipassanā&shy;kathā</span>). Chuyên luận dẫn một kinh: xem hành là thường, lạc, pháp là ngã, Niết Bàn là khổ thì không có nhẫn nại phù hợp, không vào được Thánh đạo; xem ngược lại thì có. Phần luận kể bốn mươi biểu hiện để thấy năm uẩn và mặt Niết Bàn tương ứng, rồi xếp chúng vào ba quán vô thường, khổ, vô ngã.

@@ -16,6 +16,7 @@ faq:
   - { q: "MA222 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA222 không có kinh tương đương nào, kể cả Trung Bộ (MN) và Trường Bộ (DN)." }
 source: "CBETA T26 (Trung A-hàm), quyển 60, kinh số 222 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">例經</span> <span class="hanviet-inline">(lệ kinh)</span> (*Kinh Lệ*), kinh cuối cùng của Trung A-hàm. Muốn đoạn trừ và biết rõ vô minh, hãy tu mười nhóm pháp, từ bốn niệm xứ đến mười pháp vô học. Như vô minh, mười một chi duyên khởi còn lại, cho đến già chết, cũng vậy.

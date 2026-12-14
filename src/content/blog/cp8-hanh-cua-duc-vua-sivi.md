@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 8 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp8/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Đức Vua Sivi* (<span class="pali">Sivi&shy;rāja&shy;cariya</span>). Vua Sivi ngồi trên lâu đài nghĩ rằng ai xin cả con mắt cũng cho được. Sakka biết ý, hóa làm người mù già yếu đến xin một con mắt. Vua mừng rỡ, sai Sīvaka lấy cả hai mắt trao cho người xin, vì quả vị Toàn Giác là điều Ngài yêu quý.

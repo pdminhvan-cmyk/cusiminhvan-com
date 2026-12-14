@@ -2,7 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PostCard from '../../components/PostCard.astro';
 import { getCollection } from 'astro:content';
-import { slugify, collectTags } from '../../utils';
+import { slugify, collectTags, tagPageSlugs } from '../../utils';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog', ({ data }) => !data.draft);
@@ -14,7 +14,8 @@ export async function getStaticPaths() {
       map.get(slug).posts.push(post);
     }
   }
-  return Array.from(map.entries()).map(([slug, info]) => ({
+  const keep = tagPageSlugs(posts);
+  return Array.from(map.entries()).filter(([slug]) => keep.has(slug)).map(([slug, info]) => ({
     params: { tag: slug },
     props: { label: info.label, kind: info.kind, posts: info.posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()) },
   }));

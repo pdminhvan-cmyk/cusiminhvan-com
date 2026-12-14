@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 47 có kinh tương đương không?", a: "SuttaCentral ghi tương đương toàn phần với Netti 37 (ne37). Bài đó chưa có trên site." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv47/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv47"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Màu Vàng* (<span class="pali">Pitavimanavatthu</span>). Nàng tiên mặc toàn màu vàng kể: "Tôi đã mang bốn bông hoa của nó đến ngôi bảo tháp." Chưa tới tháp đã bị bò húc chết, nhưng tâm đã hướng về xá-lợi nên sanh làm bạn của [Sakka](/tra-cuu/sakka/).

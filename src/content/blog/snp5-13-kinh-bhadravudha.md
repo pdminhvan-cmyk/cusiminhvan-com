@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 5.13 có kinh tương đương không?", a: "Theo /api/parallels: chỉ có các đoạn giải thích trong Cūḷaniddesa." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp5.13"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Bhadrāvudha* (<span class="pali">Bhadrāvudhasutta</span>). Bốn bài kệ. "Mỗi một điều gì họ chấp thủ ở thế gian, do chính điều ấy Ma Vương theo đuổi loài người."

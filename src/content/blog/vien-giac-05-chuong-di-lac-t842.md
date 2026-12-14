@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-vien-giac-05-hero-v1.webp"
 heroAlt: "Kinh Viên Giác phần 5/12 - chữ Hán 彌勒章, cảnh thiên nhiên tĩnh lặng, nhãn Đại Thừa"
 source: "CBETA, T17, no. 842 (Phật-đà-đa-la dịch) · Bản Việt HT. Thích Thanh Từ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">彌勒章</span> <span class="hanviet-inline">(Di Lặc chương)</span> Chương 4 dặn "trước phải đoạn gốc luân hồi". Bồ-tát Di Lặc hỏi tiếp: gốc ấy là gì? Phật đáp thẳng: ái. Do ái mà có dục, do dục mà có thân mạng, rồi thuận thì thương, nghịch thì ghét, tạo nghiệp, xoay vòng. Chương cũng phân hai thứ chướng và năm chủng tánh, và nhấn mạnh vai trò của thầy bạn chân chánh.

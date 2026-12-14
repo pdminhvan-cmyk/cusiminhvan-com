@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 4.1 có kinh tương đương không?", a: "Có. Kinh Di Hê (Trung A-hàm 56) trên site là bản Hán tương đương; ngoài ra có Tăng Chi Bộ 9.3 và Udānavarga 31." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Meghiya* (<span class="pali">Meghiyasutta</span>). Tôn giả Meghiya thưa: "Nhưng đối với con, bạch Thế Tôn, có việc cần phải làm thêm nữa". Vào rừng, Tôn giả bị "dục tầm, sân tầm, hại tầm" xâm nhập. Đức Phật dạy năm pháp, đứng đầu là "thiện bạn hữu".

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap133 đến tha-ap142, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap133 đến tha-ap142 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap133 đến tha-ap142"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Sobhita (Tha-ap 133-142)* (<span class="pali">Sobhitavagga</span>). Phẩm thứ mười bốn của phần Trưởng Lão (Sobhitavagga), gồm 10 ký sự (Tha-ap 133-142): lời ngợi ca trí tuệ của Tôn giả Sobhita, cúng dường trí tuệ, kim-sỉ-điểu dâng trầm hương, mái che bằng hoa, ngồi kiết già trên thảm lá, bảy bông hoa campaka, ba câu kệ của Nārada, sư tử dâng hoa sālā và trái piyāla.

@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja171 đến ja180). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02a.htm; Pāḷi Mahāsaṅgīti ja171 đến ja180 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Pháp Tốt Lành, Ja 171-180* (<span class="pali">Kalyāṇadhammavagga</span>). Phẩm thứ ba của Nhóm Hai Kệ Ngôn, mỗi chuyện hai bài kệ. Phẩm mở bằng một người nghe tiếng đời khen "pháp tốt lành" mà quyết xuất gia, rồi qua tiếng rú của chó rừng, bốn chuyện có con khỉ, nắm hạt đậu bị vứt bỏ, con rùa luyến bãi bùn, và kết bằng lời khen việc cho vật khó cho.

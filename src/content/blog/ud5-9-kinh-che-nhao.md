@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 5.9 có kinh tương đương không?", a: "Theo SuttaCentral: bài kệ có trong Trung Bộ 128 (Kinh Tùy Phiền Não), Luật tạng Đại phẩm phần Kosambī, Jātaka 428 và Udānavarga 14." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Chế Nhạo* (<span class="pali">Sadhāyamānasutta</span>). Các thanh niên "dùng những lời nhiếc mắng vượt đà quá xa". Lời cảm hứng: "Họ muốn miệng mở rộng, Cái gì dắt dẫn họ, Họ đâu có biết rõ".

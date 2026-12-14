@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap243 đến tha-ap252, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap243 đến tha-ap252 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap243 đến tha-ap252"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Tuvaradāyaka (Tha-ap 243-252)* (<span class="pali">Tuvaradāyakavagga</span>). Phẩm thứ hai mươi lăm của phần Trưởng Lão (Tuvaradāyakavagga), gồm 10 ký sự (Tha-ap 243-252): hạt tuvara, hoa sen nāgakesara, hoa sen của con gà nước, hoa virava, xông khói liêu cốc, bình bát, xá-lợi, bảy hoa sattali, hoa bimbijāla và hoa uddālaka.

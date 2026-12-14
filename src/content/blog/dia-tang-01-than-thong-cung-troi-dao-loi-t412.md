@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-dia-tang-01-hero-v1.webp"
 heroAlt: "Kinh Địa Tạng phần 1/8 - chữ Hán 忉利天宮神通品, nhan Đại Thừa"
 source: "CBETA, T13, no. 412 (Thực-xoa-nan-đà dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">忉利天宮神通品</span> <span class="hanviet-inline">(Đao Lợi thiên cung thần thông phẩm)</span> Đức Phật lên cung trời Đao Lợi thuyết pháp cho mẹ. Giữa pháp hội đông vô số, Ngài kể hai tiền thân của Bồ-tát Địa Tạng: một người con trai phát nguyện khi thấy tướng hảo của Phật, và một người con gái hết lòng lo cho người mẹ đã mất. Cả phẩm xoay quanh hai chữ: hiếu và nguyện.

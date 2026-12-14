@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-21-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 21/28 - chữ Hán 如來神力品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">如來神力品</span> <span class="hanviet-inline">(Như Lai Thần Lực phẩm)</span> là cảnh tượng lớn nhất của Pháp Hoa: Đức Phật và các phân thân Phật hiện tướng lưỡi rộng dài, khắp mười phương như một cõi. Nhưng lời chốt lại rất giản dị: tất cả pháp, thần lực, tạng bí yếu của Như Lai đều nằm trong kinh này - và bất cứ đâu, vườn, rừng, gốc cây hay nhà cư sĩ, nếu có người thọ trì và "như thuyết tu hành", nơi ấy chính là đạo tràng.

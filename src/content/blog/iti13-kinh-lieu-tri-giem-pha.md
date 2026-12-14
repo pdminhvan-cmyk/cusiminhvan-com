@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 13 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti13"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Liễu Tri Gièm Pha* (<span class="pali">Makkhapariññāsutta</span>). Kinh khép loạt liễu tri phiền não (Iti 7-13), áp khuôn vào gièm pha: "Này các Tỷ-kheo, ai thắng tri liễu tri Gièm pha, ở đây tâm ly tham, từ bỏ, có thể diệt được khổ đau."

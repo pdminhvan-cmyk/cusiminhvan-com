@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 5.8 có kinh tương đương không?", a: "Theo /api/parallels: chỉ có các đoạn giải thích trong Cūḷaniddesa." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp5.8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Nanda* (<span class="pali">Nandasutta</span>). Tám bài kệ về vị ẩn sĩ đích thực. "Không phải do quan điểm, không phải do học thức, không phải do trí, mà các bậc thiện đức ở nơi đây gọi là vị ẩn sĩ."

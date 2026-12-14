@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 69 (Uppalavaṇṇattherīvatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-69-ac-chua-chin-ke-ngu-tuong-ngot-nhu-mat-hero-v1.webp"
 heroAlt: "Pháp Cú 69 — ngọn đèn trong Bồ-tát đường và bóng rừng khuya, hình ảnh gợi tích truyện Tỳ-kheo-ni Liên Hoa Sắc"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kẻ gây ác, khi nghiệp chưa trổ quả, thường thấy việc mình làm "ngọt như mật". Một gã đàn ông ôm lòng luyến ái đã rình trong rừng rồi cưỡng bức Tỳ-kheo-ni Liên Hoa Sắc — một bậc đã chứng [A-la-hán](/tra-cuu/a-la-han/); hắn vừa buông tay thì đất nứt nuốt lấy. Khi các tỳ-kheo thắc mắc, [Đức Phật](/tra-cuu/duc-phat/) dạy ở [Kỳ Viên](/tra-cuu/ky-vien/): kẻ ngu tưởng điều ác là ngọt bao lâu nó chưa chín, nhưng khi ác nghiệp chín muồi thì chính kẻ ngu gánh lấy khổ đau. Đó là bài kệ Pháp Cú 69.

@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 3.7 và MN 92 liên hệ thế nào?", a: "Theo /api/parallels (số kệ SuttaCentral), Snp 3.7 tương đương trọn vẹn MN 92 Kinh Sela; ngoài ra còn EA 49.6 (Hán), Luật tạng Kd 6 và Thag 16.6. Trên site có bài MN 92." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp3.7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Sela* (<span class="pali">Selasutta</span>). Đạo sĩ bện tóc Keṇiya thỉnh đức Phật và chúng tỳ khưu thọ trai. Bà-la-môn Sela nghe tiếng "Đức Phật", đến xem ba mươi hai tướng, tán thán bằng kệ, rồi cùng ba trăm học trò xuất gia và chứng A-la-hán.

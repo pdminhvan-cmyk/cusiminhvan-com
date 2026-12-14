@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne15). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne15"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phân Tích Cách Truyền Đạt Bằng Sự Liệt Kê* (<span class="pali">Otaraṇa&shy;hāra&shy;vibhaṅga</span>). Cách truyền đạt thứ mười hai (otaraṇahāra) lấy một câu kệ rồi "đưa vào" năm khung giáo lý: quyền, sự tùy thuận sanh khởi (duyên khởi), uẩn, giới, xứ. Cẩm Nang làm mẫu với bốn đoạn: kệ "bên trên, bên dưới" (Ud 7.1), lời dạy "đối với người nương tựa thì có dao động" (Ud 8.4), kệ về sầu muộn (Ud 8.8) và kệ về các dục (Snp 4.1).

@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn21-hero-v1.webp"
 heroAlt: "Nữ gia chủ Vedehikā giận dữ giơ then cửa trước nữ tỳ Kāḷī dậy trễ — Kinh Ví Dụ Cái Cưa, MN21"
 source: "SuttaCentral — MN 21 (Kakacūpama Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/), Tôn giả [Moḷiya Phagguna](/tra-cuu/moliya-phagguna/) sống quá thân cận với các Tỷ-kheo-ni, ai chê bên này thì bên kia nổi giận, đòi xử. [Đức Phật](/tra-cuu/duc-phat/) cho gọi ông đến, dạy ông dù thấy các ni hay chính mình bị chê, bị đánh (bốn trường hợp) vẫn phải giữ tâm không đổi, không buông lời ác, sống với [tâm từ](/tra-cuu/tu-bi/). Rồi Ngài nói với chư Tỷ-kheo: nhắc lại các Tỷ-kheo thuở trước mà Ngài chỉ cần khơi dậy niệm là làm theo (ảnh dụ cỗ xe), khuyên bỏ bất thiện như người chăm rừng sāla chặt bỏ cây cong, kể chuyện bà [Vedehikā](/tra-cuu/vedehika/) nổi tiếng hiền mà bị nữ tỳ Kāḷī thử ba lần đã lộ cơn giận, và dạy rằng chỉ ai [dễ dạy](/tra-cuu/suvaca/) vì kính Pháp mới thật là dễ dạy. Kinh nêu **năm cặp cách người khác có thể nói với mình**, **bốn ảnh dụ** cho tâm không lay động (đất lớn, hư không, sông Hằng, túi da mèo) và đỉnh cao là **ảnh dụ cái cưa**: dù bị cướp cưa từng chi phần, ai khởi ý ác thì chưa làm theo lời Phật dạy. Chư Tỷ-kheo nhận rằng không còn lời nào, nhỏ hay lớn, mà mình không nhẫn được, và hoan hỷ tín thọ.

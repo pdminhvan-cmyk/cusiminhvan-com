@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 227-230 (Atulaupāsakavatthu); Chú giải Ph
 heroImage: "/images/posts/phap-cu-227-230-khong-ai-khong-bi-che-cu-si-atula-hero-v1.webp"
 heroAlt: "Pháp Cú 227-230 - đoàn cư sĩ áo trắng ngồi trước Đức Phật trong tinh xá, người dẫn đầu chắp tay thưa chuyện"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Cư sĩ Atula dẫn năm trăm người bạn đi nghe pháp. Vị thầy im lặng thì bị chê, vị giảng kỹ thì bị chê, vị giảng gọn cũng bị chê - cuối cùng họ đến [Đức Phật](/tra-cuu/duc-phat/). Pháp Cú 227-230: **ngồi im bị chê, nói nhiều bị chê, nói vừa phải cũng bị chê - người không bị chê thật khó tìm ở đời; chỉ người được bậc trí xét kỹ mà tán thán mới thật đáng khen.**

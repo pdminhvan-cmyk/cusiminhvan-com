@@ -15,6 +15,7 @@ faq:
   - { q: "Bách pháp minh môn luận kết thúc bằng gì?", a: "Bằng hai loại vô ngã: bổ-đặc-già-la vô ngã (con người không có ngã) và pháp vô ngã (các pháp không có tự thể). Cả bảng trăm pháp là để trả lời câu hỏi mở đầu: tất cả pháp là gì, và vô ngã là gì." }
 source: "CBETA, T31, no. 1614 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) · Bản Việt Nguyên Thuận (rongmotamhon.net)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">大乘百法明門論</span> <span class="hanviet-inline">(Đại thừa bách pháp minh môn luận)</span> Một trong những bộ luận ngắn nhất của Đại tạng, chỉ vài trăm chữ. Mở đầu bằng câu Phật dạy *tất cả pháp vô ngã*, luận hỏi hai câu: tất cả pháp là gì, và thế nào là vô ngã. Câu trả lời là một bảng phân loại trăm pháp trong năm nhóm, khép lại bằng hai loại vô ngã.

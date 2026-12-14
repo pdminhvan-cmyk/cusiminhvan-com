@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-09-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 9/28 - chữ Hán 授學無學人記品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">授學無學人記品</span> <span class="hanviet-inline">(Thọ Học Vô Học Nhơn Ký phẩm)</span> khép lại chuỗi thọ ký cho hàng Thanh văn. [A-nan](/tra-cuu/ananda/) - người nghe nhiều nhất - và [La-hầu-la](/tra-cuu/rahula/) - con ruột của Đức Phật - xin được thọ ký; rồi hai nghìn vị còn đang học (Hữu học) và đã học xong (Vô học) cùng được báo trước sẽ thành Phật. Phẩm ngắn, nhưng nói rõ một điều: mỗi người đi con đường của mình bằng hạnh riêng - nghe nhiều, tinh tấn, hay hạnh kín đáo.

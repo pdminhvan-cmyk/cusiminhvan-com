@@ -16,6 +16,7 @@ faq:
   - { q: "MA53 thuộc phẩm nào?", a: "MA53 là kinh thứ mười hai của phẩm Tập tương ưng (習相應品), quyển 10 Trung A-hàm." }
 source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 53 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN10.62 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">食經</span> <span class="hanviet-inline">(thực (tự) kinh)</span> (*Kinh Thực*), bản thứ hai. [Đức Phật](/tra-cuu/duc-phat/) nhắc lại chuỗi thức ăn của [hữu ái](/tra-cuu/ai-tanha/) và của minh giải thoát như [MA52](/blog/ma52-kinh-thuc-1-thuc-kinh/), nhưng nói gọn ví dụ: biển cả lấy mưa làm thức ăn. Cũng vậy, có người ác thì hữu ái lần lượt thành; có người thiện, có [thiện tri thức](/tra-cuu/thien-tri-thuc/) thì [bảy giác chi](/tra-cuu/that-giac-chi/) và minh giải thoát lần lượt thành. **Không có kinh Trung Bộ tương đương.**

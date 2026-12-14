@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 116 (Cūḷekasāṭakabrāhmaṇavatthu); 
 heroImage: "/images/posts/phap-cu-116-mau-lam-dieu-lanh-ngan-tam-khoi-ac-hero-v1.webp"
 heroAlt: "Pháp Cú 116 — một người bà-la-môn đặt tấm choàng duy nhất dưới chân Đức Phật trong đêm, biểu tượng cho việc lành chớ chần chừ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một người bà-la-môn nghèo đến mức hai vợ chồng chung nhau một tấm choàng, nghe pháp mà khởi tâm muốn cúng dường [Đức Phật](/tra-cuu/duc-phat/). Nhưng dâng tấm choàng ấy thì cả nhà không còn gì khoác ra đường. Ông giằng co suốt hai canh đêm giữa niềm tin và lòng bỏn xẻn, đến canh chót mới quyết dâng. Phật dạy: nếu ông cúng sớm hơn, phước báo còn lớn gấp bội — rồi nói kệ Pháp Cú 116: **hãy mau làm điều lành, ngăn tâm khỏi điều ác; ai chậm làm việc thiện, tâm liền ưa thích điều ác.**

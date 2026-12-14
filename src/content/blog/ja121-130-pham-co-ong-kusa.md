@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja121 đến ja130). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01c.htm; Pāḷi Mahāsaṅgīti ja121 đến ja130 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Cỏ Ống Kusa, Ja 121-130* (<span class="pali">Kusanāḷivagga</span>). Phẩm thứ mười ba của Nhóm Một Kệ Ngôn: mười chuyện, mỗi chuyện một bài kệ. Các bài kệ nói về việc kết bạn với cả người kém hơn mình, kẻ ngu khi có danh vọng, lời nói không đúng chỗ, sức của tinh tấn, kẻ khoác lác, tốt xấu tùy người, kẻ đạo đức giả và kẻ tu vì miếng ăn.

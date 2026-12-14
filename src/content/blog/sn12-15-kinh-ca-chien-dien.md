@@ -16,6 +16,7 @@ faq:
   - { q: "Kinh tương đương trong Hán tạng là kinh nào?", a: "Tạp A-hàm kinh 301 (Đại Chánh T02 số 99, tr. 85c17-86a03), tên Ca-chiên-diên. Nội dung gần như trùng; bản Hán thêm câu 'thử hữu cố bỉ hữu' và kết bằng việc vị Tôn giả chứng A-la-hán." }
 source: "SuttaCentral - SN 12.15 Kaccānagottasutta (Pāḷi Mahāsaṅgīti) · Devanagari: VRI Chaṭṭha Saṅgāyana (s0302m.mul) · Việt: HT. Thích Minh Châu · Hán: CBETA T02n0099 tr. 85c17-86a03 (SA 301)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kinh Ca-chiên-diên (SN 12.15, tương đương SA 301) là câu trả lời ngắn nhất của Đức Phật cho câu hỏi "thế nào là [chánh kiến](/tra-cuu/chanh-kien/)?". Thế gian phần lớn nương vào hai cực: **có** (<span class="pali">atthitā</span>) và **không** (<span class="pali">natthitā</span>). Ai thấy như thật thế gian đang tập khởi thì không còn chấp "không có"; ai thấy thế gian đang đoạn diệt thì không còn chấp "có". Lìa hai cực ấy, Như Lai nói pháp theo [trung đạo](/tra-cuu/trung-dao/), tức [mười hai nhân duyên](/tra-cuu/thap-nhi-nhan-duyen/) theo chiều sinh và chiều diệt. Đây là bài kinh mà [Trung luận phẩm 15](/blog/trung-luan-pham-15-quan-huu-vo/) dẫn đích danh.

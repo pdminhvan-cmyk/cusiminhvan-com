@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 5.12 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 5.12 không có kinh tương đương được ghi nhận." }
 source: "SuttaCentral - Therigatha 5.12 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** "Trước đây, tôi đã bị lâm cảnh bất hạnh, góa phụ và không con cái"; Thánh ni Candā kết: "Lời giáo huấn của ni sư là không vô ích; tôi có ba Minh, không còn lậu hoặc."

@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 28 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv28/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv28/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv28"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chương Tổng Hợp về Chư Phật* (<span class="pali">Buddha&shy;pakiṇṇaka&shy;kaṇḍa</span>). Chương tổng hợp sắp xếp chư Phật theo từng kiếp: bốn vị cùng kiếp với Đức Phật Dīpaṅkara, rồi lần lượt đến các vị đã kể trong Bv 3 đến Bv 27, kết thúc ở năm vị Phật của kiếp Bhadda, trong đó có Đức Phật Metteyya trong tương lai.

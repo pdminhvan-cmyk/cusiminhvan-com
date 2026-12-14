@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.1.10, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.1.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Nhận Thức đối với Năng Lực của Thần Thông* (<span class="pali">Iddhi&shy;bala&shy;dassana&shy;pañha</span>). Câu hỏi đối chọi giữa lời Phật “Như Lai có thể sống một kiếp hoặc hơn” và lời báo “ba tháng nữa Như Lai viên tịch”. Nāgasena giải: lời trước tán dương năng lực thần thông, như vua khen con ngựa quý; đức Phật không ham muốn sự hiện hữu, xem nó như phân bò dù chút ít.

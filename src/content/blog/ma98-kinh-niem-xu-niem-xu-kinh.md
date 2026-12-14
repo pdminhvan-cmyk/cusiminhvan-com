@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma98-hero-v2.webp"
 heroAlt: "Vị Tỳ-kheo ngồi quán niệm trong rừng vắng, bên khung cảnh quán thân bất tịnh — Kinh Niệm Xứ, MA98"
 source: "SuttaCentral — MA 98 (念處經, Trung A-hàm 98), Hán tạng Taishō T26 tr. 582b–584b (Cù-đàm Tăng-già-đề-bà dịch) + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại đô ấp Kiếm-ma-sắt-đàm của xứ [Câu-lâu](/tra-cuu/kuru/), [Đức Phật](/tra-cuu/duc-phat/) chủ động gọi chư Tỳ-kheo và dạy "một con đường" tịnh hóa chúng sanh, vượt lo sợ, diệt khổ não, chứng đắc Chánh pháp — đó là [Bốn niệm xứ](/tra-cuu/tu-niem-xu/). Bản Hán nhấn rằng chư Phật ba đời đều do đoạn năm triền cái, trú bốn niệm xứ và tu bảy giác chi mà giác ngộ. Phần quán thân kê **mười tám cách** — oai nghi, [niệm hơi thở](/tra-cuu/niem-hoi-tho/), hai cách chế ngự niệm ác, bốn [thiền](/tra-cuu/thien-jhana/) chi, quang minh tưởng, quán bất tịnh, sáu giới và năm giai đoạn quán tử thi. Tiếp đến là quán thọ, quán tâm, và quán pháp gồm **ba nhóm**: sáu nội xứ, [năm triền cái](/tra-cuu/nam-trien-cai/) và [bảy giác chi](/tra-cuu/that-giac-chi/). Khác bản Pāḷi, bản Hán không quán năm thủ uẩn lẫn Bốn Thánh đế. Cuối kinh, Phật hứa ai lập tâm chánh trú nơi Bốn niệm xứ thì chậm là bảy năm, nhanh thì **một ngày một đêm**, sẽ chứng Cứu cánh trí hoặc quả A-na-hàm.

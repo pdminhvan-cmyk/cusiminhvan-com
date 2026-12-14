@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 13.1 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag13.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag13.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Soṇa Koḷivisa, cận thần của vua Aṅga, nay đã qua bờ khổ. Ngài dạy cắt năm, bỏ năm, tu năm; cảnh tỉnh người kiêu ngạo, xao lãng; kể việc tinh tấn quá mức được Phật dạy ví dụ cây đàn, rồi chứng ba minh, tâm vững như tảng đá giữa gió.

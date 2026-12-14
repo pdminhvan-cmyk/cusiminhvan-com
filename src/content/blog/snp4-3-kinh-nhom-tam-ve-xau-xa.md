@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 4.3 có kinh tương đương không?", a: "Theo /api/parallels: bản Hán T 198 Nghĩa Túc Kinh; Mnd 3 (Đại Nghĩa Thích) có nhắc đến kinh." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp4.3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Nhóm Tám về Xấu Xa* (<span class="pali">Duṭṭhaṭṭhakasutta</span>). Tám bài kệ. "Bậc hiền trí không tiếp cận lời nói (bôi nhọ) đã khởi lên, bởi vậy bậc hiền trí không có rác rưởi ở bất cứ đâu." Vị đã rũ sạch "đã rũ bỏ mọi tà kiến ở ngay tại nơi đây."

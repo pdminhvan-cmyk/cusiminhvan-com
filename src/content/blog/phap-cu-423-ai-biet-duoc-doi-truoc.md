@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 423 (Devahitabrāhmaṇavatthu); Chú giải 
 heroImage: "/images/posts/phap-cu-423-ai-biet-duoc-doi-truoc-hero-v1.webp"
 heroAlt: "Pháp Cú 423 - người Bà-la-môn dâng bình nước nóng cúng dường Đức Phật"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bà-la-môn Devahita cúng nước nóng khi [Đức Phật](/tra-cuu/duc-phat/) khó ở, rồi hỏi bố thí ai thì phước lớn; Ngài dạy bằng bài kệ cuối cùng của Kinh Pháp Cú: **ai biết được đời trước, thấy thiên giới, đọa xứ, đạt được sanh diệt tận, viên mãn mọi thành tựu - Ta gọi Bà-la-môn.**

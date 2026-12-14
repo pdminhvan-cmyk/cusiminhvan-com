@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 4.7 có kinh tương đương không?", a: "Theo /api/parallels: bản Hán T 198 Nghĩa Túc Kinh." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp4.7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh về Tissametteyya* (<span class="pali">Tissametteyyasutta</span>). Mười bài kệ. Tôn giả Tissa Metteyya thưa: "Sau khi lắng nghe lời dạy của Ngài, chúng con sẽ học tập về hạnh viễn ly." Đức Thế Tôn chỉ ra sự tàn hại của việc đôi lứa đối với người đã phát nguyện sống một mình.

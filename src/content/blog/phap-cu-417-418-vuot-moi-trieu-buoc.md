@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 417-418 (Naṭaputtakattheravatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-417-418-vuot-moi-trieu-buoc-hero-v1.webp"
 heroAlt: "Pháp Cú 417-418 - vị Tỳ-kheo khất thực đi ngang một gánh diễn bên đường làng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vị Tỳ-kheo vốn là diễn viên kịch câm, sau khi đắc A-la-hán, không còn tiếc đời cũ; [Đức Phật](/tra-cuu/duc-phat/) dạy: **bỏ trói buộc loài người, vượt trói buộc cõi trời, giải thoát mọi buộc ràng; bỏ điều ưa, điều ghét, mát lạnh - Ta gọi Bà-la-môn.**

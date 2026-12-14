@@ -15,6 +15,7 @@ faq:
   - { q: "Điềm lành trong kinh có phải là điềm báo may rủi?", a: "Không. Vị Thiên nhân hỏi theo nghĩa điềm lành thông thường, còn đức Thế Tôn trả lời toàn bằng các việc làm và phẩm chất do mình tu tập. Kệ cuối nói người thực hành những điều ấy thì không bị thất bại ở mọi nơi." }
 source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp2.4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Điềm Lành* (<span class="pali">Maṅgalasutta</span>) trả lời câu hỏi của một vị Thiên nhân: "xin Ngài hãy nói về điềm lành tối thượng." Đức Thế Tôn kể ra các hạnh từ đời sống gia đình đến giải thoát, mỗi kệ kết bằng "điều này là điềm lành tối thượng."

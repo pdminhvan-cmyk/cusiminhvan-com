@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn76-hero-v1.webp"
 heroAlt: "Tôn giả Ānanda ngồi giảng pháp cho du sĩ Sandaka và chúng du sĩ bên hang Pilakkha — Kinh Sandaka, MN76"
 source: "SuttaCentral — MN 76 (Sandakasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Kosambī](/tra-cuu/kosambi/), [Tôn giả Ānanda](/tra-cuu/ananda/) đến xem hang đá bên chỗ du sĩ Sandaka trú; được xin giảng "pháp của vị Đạo sư mình", ngài trình bày một bài pháp mạch lạc dù [Đức Phật](/tra-cuu/duc-phat/) không có mặt. Trước hết là **bốn pháp phi phạm hạnh trú** (<span class="deva" lang="pi-Deva">अब्रह्मचरियवासा</span> *abrahmacariyavāsā*): bốn tà thuyết — đoạn kiến duy vật, vô nghiệp, vô nhân, và thuyết bảy thân thường trú — mà nếu đúng thì tu hay không tu đều như nhau, nên đời sống Phạm hạnh hóa vô nghĩa. Kế đó là **bốn pháp bất an phạm hạnh** (<span class="deva" lang="pi-Deva">अनस्सासिक</span> *anassāsika*): bốn kiểu Đạo sư — tự nhận toàn trí mà hành xử mâu thuẫn, dựa truyền thuyết, dựa lý luận, hoặc ngụy biện trườn uốn — không cho chỗ nương tựa chắc chắn. Ngược lại, ngài mô tả con đường khả thí: [Như Lai](/tra-cuu/nhu-lai/) xuất hiện, hành giả tu giới–định–tuệ qua [bốn thiền](/tra-cuu/thien-jhana/), [ba minh](/tra-cuu/tam-minh/) rồi giải thoát — những chứng đắc kiểm chứng được. Cuối cùng, bậc [A-la-hán](/tra-cuu/a-la-han/) không thể vi phạm **năm điều**, và trong Pháp–Luật này "không phải một trăm" mà rất nhiều người đã giải thoát. Nghe xong, Sandaka giải tán đồ chúng, bảo họ về sống Phạm hạnh dưới Thế Tôn.

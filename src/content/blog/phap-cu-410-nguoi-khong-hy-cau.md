@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 410 (Sāriputtattheravatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-410-nguoi-khong-hy-cau-hero-v1.webp"
 heroAlt: "Pháp Cú 410 - Tôn giả Xá-lợi-phất dặn dò các Tỳ-kheo trước khi lên đường"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Xá-lợi-phất dặn gửi giúp phẩm vật cúng dường cho các Tỳ-kheo trẻ, bị nghi còn tham; [Đức Phật](/tra-cuu/duc-phat/) dạy Ngài chỉ nghĩ đến phước của thí chủ: **người không có hy cầu, đời này và đời sau, không hy cầu, giải thoát - Ta gọi Bà-la-môn.**

@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 65 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 65." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv65/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv65"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Tại Gia* (<span class="pali">Paṭhamaagāriya<wbr>vimānavatthu</span>). Thiên tử đáp: "Ở thế giới loài người, tôi và người vợ đã sống tại gia, là nguồn cung ứng (vật chất). Có tâm tịnh tín, chúng tôi đã trân trọng dâng cúng vật thí cơm ăn và nước uống dồi dào."

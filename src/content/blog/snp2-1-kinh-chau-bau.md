@@ -15,6 +15,7 @@ faq:
   - { q: "Vì sao gọi là kinh hộ trì?", a: "Kinh được tụng như một bài Paritta (kinh hộ trì) trong truyền thống Theravāda. Điều được nêu trong chính lời kệ là sự chân thật về Tam Bảo, không phải phép thuật." }
 source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp2.1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Châu Báu* (<span class="pali">Ratanasutta</span>) mở đầu Tiểu Phẩm của Kinh Tập. Kinh mời mọi sanh linh lắng nghe, rồi nêu từng phẩm chất của Phật, Pháp, Tăng, mỗi kệ khép lại bằng lời nguyện "do sự chân thật này mong rằng hãy có sự hưng thịnh."

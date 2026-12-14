@@ -15,6 +15,7 @@ faq:
   - { q: "Nhóm Bốn có bao nhiêu bài kệ?", a: "Nhóm Bốn (Catukkanipāta) chỉ có một bài là Thig 4.1; bản Việt ghi Nhóm Bốn được chấm dứt ngay sau kệ này." }
 source: "SuttaCentral - Therigatha 4.1 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Thánh ni Bhaddā Kāpilānī kể về Tôn giả Kassapa, rồi nói về mình: "Tương tự như thế ấy, Bhaddākāpilānī là vị ni có ba Minh".

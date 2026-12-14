@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 1.1 (phần 1) dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps1.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps1.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps1.1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Trí (phần 1: trí 1-14)* (<span class="pali">Ñāṇa&shy;kathā</span>). Chuyên luận dài nhất của Phân Tích Đạo giải lần lượt 73 loại trí đã kê ở phần Tiêu Đề. Phần 1 của bài gồm 14 trí đầu: nền tảng nghe, giới, định; rồi chuỗi trí minh sát từ thấy duyên, sanh diệt, tan rã, tai hại, xả, đến chuyển tộc, Đạo, Quả, giải thoát và quán xét lại.

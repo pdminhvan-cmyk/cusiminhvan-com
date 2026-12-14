@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 266-267 (Aññatarabrāhmaṇavatthu); Chú g
 heroImage: "/images/posts/phap-cu-266-267-khat-thuc-chua-phai-ty-kheo-hero-v1.webp"
 heroAlt: "Pháp Cú 266-267 - một vị bà-la-môn ôm bát đứng trước Đức Phật, xin được gọi là tỳ-kheo"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một Bà-la-môn đi xin ăn đòi Đức Phật gọi mình là tỳ-kheo vì cũng sống nhờ khất thực. [Đức Phật](/tra-cuu/duc-phat/) dạy: **chỉ khất thực nhờ người chưa phải là tỳ-kheo; ai vượt qua thiện ác, sống đời phạm hạnh, thẩm sát ở đời mới xứng danh tỳ-kheo.**

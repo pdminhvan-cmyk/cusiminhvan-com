@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.4.10, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.4.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Bản Thể Toàn Tri của Đức Như Lai* (<span class="pali">Buddha&shy;sabbaññu&shy;bhāva&shy;pañha</span>). Câu hỏi kết thúc Phẩm về Trí Toàn Tri: Phật toàn tri, sao phải nhờ ví dụ hạt giống và con bê của người Sakya ở Cātumā và Phạm Thiên Sahampati mới hài lòng? Nāgasena đáp: Như Lai là Pháp Chủ; các vị ấy dùng chính lời ví dụ của Như Lai để làm Ngài hoan hỷ.

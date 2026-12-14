@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.4.3, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.4.3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Tính Chất Nặng Nhẹ của Lời Nói Dối* (<span class="pali">Musāvāda&shy;garu&shy;lahu&shy;bhāva&shy;pañha</span>). Câu hỏi đối chọi trong Luật: cố ý nói dối có khi phạm pārājika, có khi chỉ là tội nhẹ sám hối với một vị. Nāgasena đáp: lời nói dối nặng hay nhẹ tùy theo sự việc, như cùng một cú đấm, đấm người thường bị phạt một đồng tiền, đấm vào vua bị xử rất nặng.

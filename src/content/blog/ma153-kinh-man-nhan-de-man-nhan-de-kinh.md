@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma153-hero-v1.webp"
 heroAlt: "Người bệnh cùi ngồi hơ tay bên hố than hồng lúc chạng vạng giữa xóm làng — ảnh dụ người cùi bên bếp lửa trong Kinh Man-nhàn-đề, Trung A-hàm 153"
 source: "SuttaCentral — MA 153 鬚閑提經 (Taishō T26, tr. 670a–673a) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Câu-lâu-sấu](/tra-cuu/kuru/), du sĩ ngoại đạo [Man-nhàn-đề](/tra-cuu/magandiya/) thấy chỗ nằm của [Đức Phật](/tra-cuu/duc-phat/) trên sàn cỏ liền gọi Ngài là "kẻ phá hoại, kẻ vô dụng" — vì Phật dạy **chế ngự sáu căn**, điều mà ông cho là chặn đứng sự sống. Thế Tôn lật lại từng căn, rồi kể chính mình thuở tại gia từng hưởng đủ [năm công đức của dục](/tra-cuu/nam-duc-truong-duong/) mà nay đã dứt. Ngài dùng ảnh dụ **người cùi bên bếp lửa** (càng gãi càng lở, khỏi bệnh rồi thì sợ lửa) và **người mù với tấm áo bẩn** để chỉ ra: dục lạc vốn là khổ, chúng sanh vì "tưởng điên đảo" mà cho là vui; còn [Niết-bàn](/tra-cuu/niet-ban/) mới là "không bệnh" tối thượng mà chỉ Thánh tuệ nhãn mới thấy. Cuối cùng Phật giảng **bốn pháp** làm trong sạch tuệ nhãn và **[Bốn Thánh đế](/tra-cuu/tu-dieu-de/)**; Man-nhàn-đề đắc pháp nhãn, xin xuất gia rồi chứng quả [A-la-hán](/tra-cuu/a-la-han/).

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil7.5.1, mil7.5.2, mil7.5.3, mil7.5.4, mil7.5.5, mil7.5.6, mil7.5.7, mil7.5.8, mil7.5.9, mil7.5.10, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil7.5.1, mil7.5.2, mil7.5.3, mil7.5.4, mil7.5.5, mil7.5.6, mil7.5.7, mil7.5.8, mil7.5.9, mil7.5.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Mối* (<span class="pali">Upacikā&shy;vagga</span>). Phẩm thứ tư của phần Câu Hỏi Ví Dụ gồm mười câu hỏi về các loài vật: mối, mèo, chuột, bò cạp, chồn, chó rừng già, nai, bò, heo và voi. Mỗi con vật dạy từ một đến năm tính chất, phần lớn xoay quanh giới, tâm từ, sự biết đủ và chánh niệm.

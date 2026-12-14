@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma19-hero-v1.webp"
 heroAlt: "Thầy thuốc dùng dao và kềm nhổ mũi tên tẩm độc cho người bệnh nằm trên chõng — ảnh dụ trong Kinh Ni-kiền, MA19"
 source: "Hán tạng — Trung A-hàm 19 (Ni-kiền kinh), Taishō T26, tr. 442c–445a; bản Việt: HT. Tuệ Sỹ (suttacentral.net/ma19/vi/tue_sy)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trú giữa những người họ Thích tại một thị trấn gọi là Thiên ấp, [Đức Phật](/tra-cuu/nhu-lai/) kể cho chư Tỳ-kheo cuộc tranh luận của Ngài với phái [Ni-kiền-tử](/tra-cuu/nigantha-nataputta/). Phái này tin rằng mọi điều con người [cảm thọ](/tra-cuu/tho-vedana/) đều do [nghiệp](/tra-cuu/nghiep/) đã tạo từ trước, nên cứ dùng [khổ hạnh](/tra-cuu/kho-hanh/) đốt sạch nghiệp cũ và không tạo nghiệp mới thì sẽ dứt khổ. Đức Phật hỏi họ năm điều họ không hề biết, dùng ảnh dụ mũi tên tẩm độc, rồi nêu **năm cơ sở** khiến chủ trương ấy đáng khiển trách. Sau đó Ngài chỉ thế nào là **tinh cần có kết quả** — không ép xác cũng không buông thả — qua việc trừ [năm triền cái](/tra-cuu/nam-trien-cai/), chứng [Thiền](/tra-cuu/thien-jhana/) và [lậu tận trí](/tra-cuu/lau-hoac/) đến giải thoát. Ngài nêu **năm điều tán thán** Như Lai theo cùng khung xét ấy. Bài khép lại bằng năm nhân duyên của ưu khổ và [Tám chi Thánh đạo](/tra-cuu/bat-chanh-dao/).

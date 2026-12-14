@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-12-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 12/28 - chữ Hán 提婆達多品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">提婆達多品</span> <span class="hanviet-inline">(Đề-bà-đạt-đa phẩm)</span> có hai câu chuyện gây bất ngờ. Thứ nhất, [Đề-bà-đạt-đa](/tra-cuu/devadatta/) - người từng tìm cách hại Phật và chia rẽ Tăng - được Đức Phật gọi là **thiện tri thức** của mình trong đời quá khứ, và được thọ ký thành Phật. Thứ hai, con gái tám tuổi của Long vương, trước sự nghi ngờ của Xá-lợi-phất, hiến một viên châu và thành Phật nhanh hơn cả việc dâng châu.

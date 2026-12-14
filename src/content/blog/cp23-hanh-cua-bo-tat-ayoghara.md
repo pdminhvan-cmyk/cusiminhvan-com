@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 23 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp23/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp23/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp23"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Ayoghara* (<span class="pali">Ayoghara&shy;cariya</span>). Con vua Kāsi được nuôi lớn trong căn nhà sắt không có ánh trăng ánh mặt trời. Khi vua cha trao cả nước, Ngài thấy rõ cái khổ của thân, không màng vương quyền, và giữa tiếng kêu gào của đám đông đã đi vào rừng như voi giật đứt xích.

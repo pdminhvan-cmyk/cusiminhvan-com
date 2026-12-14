@@ -16,6 +16,7 @@ faq:
   - { q: "Đại trí độ luận có thật do Long Thọ viết không?", a: "Truyền thống Hán ghi là Long Thọ. Một số học giả như Étienne Lamotte và Paul Demiéville nghi ngờ điều này; cũng có ý kiến cho rằng La-thập hoặc Tăng Duệ đã thêm vào hay biên tập." }
 source: "CBETA, T25, no. 1509 (Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch); bản Việt HT. Thích Thiện Siêu (PDF hoangphap.org, Tập 1)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">佛法大海，信為能入，智為能度</span> <span class="hanviet-inline">(Phật pháp đại hải, tín vi năng nhập, trí vi năng độ)</span> Quyển 1 *Đại trí độ luận* mở bằng kệ quy kính, rồi kể các nhân duyên Phật nói kinh Đại Bát-nhã. Khi giải câu đầu kinh *Như thị ngã văn*, luận nói chữ Như thị là lòng tin, cửa vào biển Phật pháp.

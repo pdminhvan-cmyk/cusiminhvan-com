@@ -16,6 +16,7 @@ faq:
   - { q: "MA110 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral, MA110 tương đương AN10.51 (Tăng Chi Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 27, kinh số 110 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">自觀心經</span> <span class="hanviet-inline">(tự quán (quan) tâm kinh)</span> (*Kinh Tự Quán Tâm*), bản thứ hai. Không thấu được tâm người thì hãy **khéo soi tâm mình**. Xét mười hai điều; thấy điều ác thì dập ngay như **cứu lửa cháy đầu**, thấy điều thiện thì trụ ở đó mà cầu **lậu tận**. Cuối kinh: dùng gì, gần ai, đều lấy pháp thiện tăng hay giảm làm chuẩn.

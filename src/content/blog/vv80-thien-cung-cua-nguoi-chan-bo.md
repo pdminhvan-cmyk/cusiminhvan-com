@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 80 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 80." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv80/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv80"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Chăn Bò* (<span class="pali">Gopāla&shy;vimāna&shy;vatthu</span>). Thiên tử kể: "Chính hành động thiện ấy đã được tôi tạo ra, và tôi thọ hưởng nghiệp an lạc tự chính mình."

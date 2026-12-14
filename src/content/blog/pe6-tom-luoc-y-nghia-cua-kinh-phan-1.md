@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe6). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Tóm Lược Ý Nghĩa Của Kinh (phần 1)* (<span class="pali">Sutt&shy;attha&shy;samuccaya</span>). Phần 1 của lãnh vực thứ sáu tóm lược các nhóm pháp căn bản: năm uẩn, mười tám giới, mười hai xứ, bốn Chân Lý, ba mươi bảy pháp giác ngộ, ba uẩn giới định tuệ, rồi định nghĩa và tướng trạng của các chi duyên khởi. Hình ảnh nổi bật: uẩn như đống gỗ, xứ như hầm mỏ, và chuỗi "nền tảng" từ vô minh đến sầu bi.

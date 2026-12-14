@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 41 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv41/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv41/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv41"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Hai Người Thanh Niên* (<span class="pali">Kumārapetavatthu</span>). Hai vương tử ở Sāvatthi "tham đắm ở sự sung sướng trong hiện tại, họ đã không nhìn về tương lai." Chết làm ngạ quỷ, họ than: "khi các vật bố thí được sẵn sàng, chúng tôi đã không thể làm chút ít việc đem lại sự an lạc cho bản thân." Kệ kết: "sau khi dứt bỏ sự say đắm quyền lực, con người có thể đi đến cõi Trời".

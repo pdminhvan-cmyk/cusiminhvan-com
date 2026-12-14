@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.1.6, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.1.6/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Nhập Vào Bào Thai* (<span class="pali">Gabbhā&shy;vakkanti&shy;pañha</span>). Câu hỏi đối chọi giữa lời Phật về ba yếu tố của sự nhập thai và chuyện bé Sāma, thanh niên Maṇḍavya sanh ra do chạm vào rún. Nāgasena giải bằng các chuyện tiền thân và bốn tác động của sự nhập thai, kết bằng việc Sakka thỉnh các Thiên tử hạ sanh.

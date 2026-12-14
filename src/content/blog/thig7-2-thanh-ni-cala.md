@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 7.2 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 7.2 tương đương Dhp 179-196 (có bài Pháp Cú trên site), Thig 7.3 (có bài); Iti 24 (có bài); SN 15.10, Thag 21.1, Thig 13.3, 13.4, T210.22, T212.28, T213.27, Uv 27, Uv-kg 27, Ne 37 và Divy (chưa có bài)." }
 source: "SuttaCentral - Therigatha 7.2 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bị hỏi "tại sao nàng lại ngớ ngẩn thực hành cái này?", Thánh ni Cālā đáp rằng đức Phật đã giảng "Giáo Pháp có sự vượt qua hẳn các tà kiến", rồi tuyên bố: "Này Tử Thần, ngươi đã bị đánh bại."

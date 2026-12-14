@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma183-hero-v1.webp"
 heroAlt: "Người xuất gia bên ao sen, cúi xuống vốc nước gột rửa — ẩn dụ tắm sạch ác pháp trong tâm, Kinh Mã Ấp II (MA183)"
 source: "SuttaCentral — MA 183 (Mã Ấp kinh II, Trung A-hàm 183), Hán tạng Taishō (T01 no.26, dòng 0725c18–0726c23), bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại Mã lâm tự ở Mã ấp nước Ương-kị, [Đức Phật](/tra-cuu/duc-phat/) nhắc các Tỳ-kheo: người đời gọi họ là [Sa-môn](/tra-cuu/sa-mon/) và họ tự nhận như vậy, nên phải học **đạo hành của Sa-môn** cho xứng. Ngài liệt kê **mười ba cấu uế** — tham lam, nhuế, sân, phú tàng, kết, bỏn sẻn, tật đố, dua nịnh, lường gạt, vô tàm, vô quý, ác dục, tà kiến — còn nguyên thì dù khoác tăng-già-lê vẫn ví như **cái búa sắc** giấu trong tấm y. **Bảy hạnh** bên ngoài (đắp y, lõa hình, bện tóc, không ngồi, ăn một bữa, tung nước, [thọ trì nước](/tra-cuu/kho-hanh/)) tự chúng không gột được phiền não. Người đoạn sạch cấu uế thì thành tựu giới, tu **bốn vô lượng tâm** [từ – bi – hỷ – xả](/tra-cuu/tu-bi/), giải thoát các [lậu hoặc](/tra-cuu/lau-hoac/); như ao tắm đón người bốn phương, Pháp đón người **bốn dòng dõi**. Cuối cùng bài kinh định nghĩa bốn danh hiệu **Sa-môn, Bà-la-môn, Thánh, Tịnh dục** — tất cả quy về một việc: gột sạch ác pháp trong tâm.

@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 113 (Paṭācārātherīvatthu); Chú giả
 heroImage: "/images/posts/phap-cu-113-mot-ngay-thay-phap-sinh-diet-hon-tram-nam-hero-v1.webp"
 heroAlt: "Pháp Cú 113 — bà Paṭācārā đổ nước rửa chân, nhìn dòng nước thấm vào đất mà quán sinh diệt"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bà Paṭācārā mất chồng, hai đứa con, rồi cả cha mẹ lẫn anh trai chỉ trong vài ngày; bà hóa điên, trần truồng lang thang cho tới khi [Đức Phật](/tra-cuu/duc-phat/) gọi bà tỉnh lại tại [Kỳ Viên](/tra-cuu/ky-vien/). Về sau, nhìn dòng nước rửa chân thấm dần vào đất, bà chợt thấy sự sinh diệt của các pháp. Đức Phật nói **Pháp Cú 113: sống một trăm năm mà không thấy pháp sinh diệt, không bằng một ngày sống mà thấy được.**

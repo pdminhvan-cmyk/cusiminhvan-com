@@ -15,6 +15,7 @@ faq:
   - { q: "Snp 1.5 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral: Trường A-hàm 2, các bản Hán T5, T6, T7 và một bản Phạn (sf245), đều thuộc nhóm kinh về những ngày cuối của đức Phật. Các bài này chưa có trên site." }
 source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp1.5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Cunda* (<span class="pali">Cundasutta</span>) là cuộc hỏi đáp ngắn bằng kệ. Cunda hỏi: "Ở thế gian có bao nhiêu hạng Sa-môn?" Đức Phật đáp: "có bốn hạng Sa-môn, không có hạng thứ năm".

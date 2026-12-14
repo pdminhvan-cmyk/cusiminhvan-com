@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 43 (Soreyyavatthu); Chú giải Pháp Cú"
 heroImage: "/images/posts/phap-cu-43-tam-chanh-huong-lam-dieu-tot-hon-me-cha-hero-v1.webp"
 heroAlt: "Pháp Cú 43 — vị trưởng lão sắc vàng đứng bên cổng thành buổi sớm, chàng công tử trên xe dừng lại ngắm nhìn"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Chàng công tử Soreyya chỉ vì một thoáng khởi ý xằng bậy khi ngắm Tôn giả Mahā Kaccāyana sắc vàng óng mà lập tức mất thân nam, biến thành nữ. Trải một đời làm vợ, sinh con, rồi sám hối với Tôn giả mà phục lại thân nam, cuối cùng xuất gia và chứng [A-la-hán](/tra-cuu/a-la-han/). [Đức Phật](/tra-cuu/duc-phat/) dạy: cái phần cao quý ấy không phải mẹ cha hay thân quyến nào ban cho được — **chính một cái tâm hướng chánh mới làm cho ta điều tốt đẹp hơn thế.**

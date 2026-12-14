@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 58-59 (Garahadinnavatthu); Chú giải Phá
 heroImage: "/images/posts/phap-cu-58-59-sen-thom-moc-tren-dong-rac-hero-v1.webp"
 heroAlt: "Pháp Cú 58-59 — đoá sen lớn nở vọt lên tách đôi hầm than đỏ rực, Đức Phật bước lên đài sen"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ở [Xá-vệ](/tra-cuu/savatthi/) có hai người bạn: Sirigutta theo [Đức Phật](/tra-cuu/duc-phat/), Garahadinna theo các ẩn sĩ loã thể. Mỗi người một lần đào hố hại bạn — một hố phân, một hầm than đỏ — để làm nhục vị thầy bên kia. Nhưng khi Đức Phật đặt chân lên hầm than, những đoá sen lớn mọc vọt lên đỡ lấy Ngài. Trước phép lạ ấy, Garahadinna phát khởi lòng tin, và Đức Phật nói hai câu kệ Pháp Cú 58-59: **như hoa sen thơm sạch mọc trên đống rác bên đường lớn, người đệ tử bậc Chánh Giác cũng sáng ngời trí tuệ giữa đám phàm phu mù loà.**

@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 31 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv31/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv31/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv31"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Seriṇī* (<span class="pali">Seriṇīpetivatthu</span>). Nữ ngạ quỷ kể: "Ở những bến tắm không bị ngăn cấm, tôi đã góp nhặt từng nửa đồng tiền māsaka" mà không bố thí. Đến sông thì sông cạn, tìm bóng râm thì thành nắng. Nàng nhờ người nhắn mẹ: "Có bốn trăm ngàn ở bên dưới chiếc ghế dài". Mẹ bố thí, hồi hướng, và nàng "đã được hạnh phúc, có thân xác, có dáng vẻ dễ mến."

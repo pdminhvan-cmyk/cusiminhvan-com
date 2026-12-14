@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 41 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv41/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv41/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv41"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Long Tượng* (<span class="pali">Nāgavimānavatthu</span>). Câu hỏi tả nàng tiên "đã cỡi lên con voi vĩ đại, cao quý". Lời đáp: "Ở Bārāṇasī, tôi đã đi đến gần và đã dâng hai xấp vải đến đức Phật."

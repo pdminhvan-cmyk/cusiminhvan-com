@@ -15,6 +15,7 @@ faq:
   - { q: "Vị ấy tu tập đề mục gì?", a: "Pali Animittañca bhāvemi, bản Việt: Và tôi tu tập về vô tướng, được chuyên nhất, khéo được định tĩnh." }
 source: "SuttaCentral - Therigatha 5.8 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** "Sau khi sanh ra mười người con trai ở sắc thân này, vì thế, bị yếu sức, già nua, tôi đã đi đến gặp vị tỳ khưu ni"; Thánh ni Soṇā kết: "Giờ đây không còn tái sanh nữa."

@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 6 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv6/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv6/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Sumana* (<span class="pali">Sumana&shy;buddha&shy;vaṁsa</span>). Đức Phật Sumana thành đạo và chuyển pháp luân ở thành Mekhala. Bồ Tát khi ấy không phải người mà là Long Vương Atula, đem quyến thuộc rời long cung đến cúng dường và được thọ ký.

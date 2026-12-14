@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 150 (Janapadakalyāṇīrūpanandātherīva
 heroImage: "/images/posts/phap-cu-150-thanh-tri-bang-xuong-chua-gia-chet-kieu-man-hero-v1.webp"
 heroAlt: "Pháp Cú 150 — một mỹ nhân soi gương thấy bóng mình hóa già nua, biểu tượng cho thân xác chỉ là thành trì dựng bằng xương"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tỳ-kheo-ni [Rūpanandā](/tra-cuu/savatthi/) nổi tiếng tuyệt sắc, xuất gia vì tình thân chứ không vì niềm tin, và né tránh [Đức Phật](/tra-cuu/duc-phat/) vì sợ Ngài chê bai sắc đẹp. Hôm nàng lén đến nghe pháp ở [Kỳ Viên](/tra-cuu/ky-vien/), Đức Phật hóa hiện một giai nhân mười sáu tuổi, rồi để cô ấy già đi, bệnh và chết ngay trước mắt nàng. Nhìn sắc đẹp tan rã, Rūpanandā bừng tỉnh. Ngài nói kệ Pháp Cú 150: **thân này chỉ là một thành trì dựng bằng xương, trát bằng thịt và máu — nơi già, chết, kiêu mạn và dối trá cất giấu.**

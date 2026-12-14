@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn88-hero-v1.webp"
 heroAlt: "Vua Pasenadi xuống voi, đảnh lễ Tôn giả Ānanda bên bờ sông Aciravatī — Kinh Bàhitika, MN88"
 source: "SuttaCentral — MN 88 (Bāhitika Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), vua [Pasenadi](/tra-cuu/pasenadi/) nước Kosala gặp Tôn giả [Ānanda](/tra-cuu/ananda/) đang đi khất thực về, liền theo ra bờ sông Aciravatī và hỏi một câu: Thế Tôn có khi nào làm **thân hành, khẩu hành, ý hành** mà các Sa-môn, Bà-la-môn có trí quở trách không? Tôn giả Ānanda đáp gọn: không. Rồi theo lời vua hỏi tiếp, Tôn giả Ānanda định nghĩa hành vi bị quở trách bằng một **bậc thang năm nấc** — bất thiện, có tội, có hại, có khổ báo, và cuối cùng là "đưa đến tự hại, hại người, hại cả hai, khiến bất thiện pháp tăng, thiện pháp giảm" — áp cho cả ba cửa thân, khẩu, ý; rồi nói ngược lại đúng khuôn ấy cho hành vi thiện. Thế Tôn, Ngài nói, **đã đoạn trừ tất cả bất thiện pháp và thành tựu các thiện pháp**. Cảm phục, vua dâng **tấm vải ngoại hóa (bāhitika)** do vua Ajātasattu nước Magadha gửi tặng, mượn ảnh dụ dòng sông tràn bờ để thỉnh Tôn giả Ānanda nhận. Tôn giả Ānanda đem trình lại Thế Tôn, và Ngài khen vua Pasenadi thật có phước.

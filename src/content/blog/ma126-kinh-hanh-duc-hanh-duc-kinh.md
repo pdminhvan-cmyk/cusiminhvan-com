@@ -16,6 +16,7 @@ faq:
   - { q: "MA126 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA126 tương đương AN10.91, AN4.61, AN5.41 và T65. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 30, kinh số 126 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">行欲經</span> <span class="hanviet-inline">(hành (hạnh, hàng, hạng) dục kinh)</span> (*Kinh Hành Dục*). Cư sĩ Cấp Cô Độc hỏi Phật ở đời có bao nhiêu hạng người hành dục (<span class="han">行欲人</span> <span class="hanviet-inline">(hành (hạnh, hàng, hạng) dục nhân)</span>). Phật nêu mười hạng, từ người kiếm của phi pháp mà không nuôi ai, đến người kiếm của đúng pháp, biết chia sẻ và dùng của mà không đắm nhiễm.

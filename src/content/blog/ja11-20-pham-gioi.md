@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja11 đến ja20). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01a.htm; Pāḷi Mahāsaṅgīti ja11 đến ja20 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Giới, Ja 11-20* (<span class="pali">Sīlavagga</span>). Phẩm thứ hai của Nhóm Một Kệ Ngôn: mười chuyện, mỗi chuyện một bài kệ. Nhiều bài kệ lấy loài nai làm hình ảnh: nai có giới hạnh dẫn đàn trở về, nai mắc bẫy vì vị nếm, nai biết sáu mưu chước để thoát nạn. Phẩm còn có hai bài kệ rõ ràng về việc giết hại mạng sống trong lễ cúng tế.

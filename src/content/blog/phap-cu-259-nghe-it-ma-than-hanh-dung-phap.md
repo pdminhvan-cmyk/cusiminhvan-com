@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 259 (Ekudānakhīṇāsavavatthu); Chú giả
 heroImage: "/images/posts/phap-cu-259-nghe-it-ma-than-hanh-dung-phap-hero-v1.webp"
 heroAlt: "Pháp Cú 259 - một vị trưởng lão già ngồi trên pháp tòa giữa rừng đọc kệ, chúng tỳ-kheo ngồi nghe"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Nhất Cú chỉ thuộc một bài kệ, vậy mà mỗi lần Ngài đọc chư thiên đều tán thán, còn hai vị thông Tam tạng giảng dài thì không. [Đức Phật](/tra-cuu/duc-phat/) dạy: **không phải nói nhiều mới là trì pháp; người nghe ít mà thân hành đúng pháp, không phóng túng, mới thật là trì pháp.**

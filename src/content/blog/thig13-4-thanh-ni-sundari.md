@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 13.4 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral (mốc vns322), Thig 13.4 tương đương nhóm Pháp Cú 179-196, Thig 13.3, Thig 7.2, Thig 7.3, SN 15.10, Itivuttaka 24, Thag 21.1 và một số bản Hán, Phạn. Trên site đã có Pháp Cú 188-192, Thig 13.3, Thig 7.2, Thig 7.3; các bài còn lại chưa có." }
 source: "SuttaCentral - Therigatha 13.4 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vāseṭṭhī từng mất con, nay "không sầu muộn, không khóc lóc". Người cha nghe Pháp, xuất gia; Thánh ni Sundarī xuất gia theo, thành tựu ba Minh, rồi nói: "Con sẽ rống tiếng rống của sư tử trong sự chứng minh của đức Phật tối cao."

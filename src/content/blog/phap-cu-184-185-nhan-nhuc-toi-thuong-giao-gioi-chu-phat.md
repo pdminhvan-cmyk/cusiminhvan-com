@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 184-185 (Ānandattherapañhavatthu); Chú g
 heroImage: "/images/posts/phap-cu-184-185-nhan-nhuc-toi-thuong-giao-gioi-chu-phat-hero-v1.webp"
 heroAlt: "Pháp Cú 184-185 — hình ảnh vị sa-môn ngồi lặng trong rừng vắng, biểu trưng cho nhẫn nhục và nếp sống chế ngự theo lời chư Phật"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một hôm [Tôn giả A-nan](/tra-cuu/ananda/) tự hỏi: Đức Phật đã kể rõ cha mẹ, thọ mạng, cội Bồ-đề của bảy đời chư Phật, nhưng chư Phật xưa **giáo giới chúng Tăng trong ngày Bố-tát** bằng lời nào? [Đức Phật](/tra-cuu/duc-phat/) đáp rằng tuy khác nhau về thời gian, lời giáo giới của chư Phật vẫn là một — và nói ba bài kệ Pháp Cú 183, 184, 185. Hai kệ 184-185 vẽ ra cốt tủy ấy: **nhẫn nhục là khổ hạnh tối thượng, Niết-bàn là tối thượng; người xuất gia không hại ai; sống chế ngự trong giới bổn, tiết độ, viễn ly và chuyên tu tâm — đó là lời chư Phật dạy.**

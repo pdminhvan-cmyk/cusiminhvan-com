@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 306 (Sundarīparibbājikāvatthu); Chú giả
 heroImage: "/images/posts/phap-cu-306-noi-lao-doa-dia-nguc-hero-v1.webp"
 heroAlt: "Pháp Cú 306 - đám đông ngoài cổng thành chỉ trỏ la ó, xa xa tinh xá Kỳ Viên lặng yên giữa vườn cây"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Các ngoại đạo dùng nữ du sĩ Sundarī vu khống Đức Phật, rồi thuê người giết nàng và đổ tội cho chư tăng. [Đức Phật](/tra-cuu/duc-phat/) dạy: **kẻ nói láo và kẻ có làm mà nói không làm, cả hai chết đi đều như nhau, cùng đọa địa ngục vì nghiệp hạ liệt.**

@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 96 (Kosambivāsitissattherasāmaṇeravatth
 heroImage: "/images/posts/phap-cu-96-y-loi-nghiep-an-tinh-nho-chanh-tri-hero-v1.webp"
 heroAlt: "Pháp Cú 96 — chú sa-di nhỏ tuổi ngồi lặng trong đêm bên giường thầy, tâm an nhiên"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một chú [sa-di](/tra-cuu/a-la-han/) bảy tuổi, đệ tử của Trưởng lão Kosambi Tissa, bị thầy ném quạt trúng mắt đến mù mà vẫn không hé một lời oán, không gợn một niệm sân — chú đã là bậc [A-la-hán](/tra-cuu/a-la-han/). Khi Trưởng lão thuật lại, [Đức Phật](/tra-cuu/duc-phat/) tại [Kỳ Viên](/tra-cuu/ky-vien/) nói Pháp Cú 96: **người mà ý, lời và nghiệp đều an tịnh, nhờ chánh trí mà giải thoát — bậc ấy sống trong tịnh lạc trọn vẹn.**

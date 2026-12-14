@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne17). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne17"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phân Tích Cách Truyền Đạt Bằng Sự Xác Định* (<span class="pali">Adhiṭṭhāna&shy;hāra&shy;vibhaṅga</span>). Cách truyền đạt thứ mười bốn (adhiṭṭhānahāra) dạy nhìn mỗi pháp ở hai mặt: một tên gọi chung (tính trạng đồng nhất) và các chi tiết (tính trạng khác biệt). Cẩm Nang đi qua mười ba chủ đề: bốn Chân Lý, đạo lộ, sự diệt tận, sắc với bốn mươi hai biểu hiện của bốn nguyên tố, vô minh, minh, thể nhập, thiền chứng, định, lối thực hành và thân.

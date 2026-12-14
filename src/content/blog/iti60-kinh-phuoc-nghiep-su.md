@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 60 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti60"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Phước Nghiệp Sự* (<span class="pali">Puññakiriyavatthusutta</span>). Kinh nói: "có ba phước nghiệp sự này. Thế nào là ba? Phước nghiệp sự do bố thí tác thành, phước nghiệp sự do giới tác thành, và phước nghiệp do sự tu tập tác thành."

@@ -10,6 +10,7 @@ source: "SuttaCentral - Dhammapada 240 (Tissattheravatthu); Chú giải Pháp C�
 heroImage: "/images/posts/phap-cu-240-nhu-set-tu-sat-sinh-ti-kheo-tissa-hero-v1.webp"
 heroAlt: "Pháp Cú 240 - tấm y mới gấp gọn trong liêu thất tịnh xá, chư tăng đứng quanh, ánh đèn dầu mờ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tỳ-kheo Tissa ở [Xá-vệ](/tra-cuu/savatthi/) được người chị dệt lại cho tấm vải đẹp, may thành y mới. Thầy rất thích, định hôm sau đắp - nhưng đêm đó chết và tái sinh làm con rận trong chính tấm y. [Đức Phật](/tra-cuu/duc-phat/) bảo chư tăng hoãn chia y bảy ngày. Pháp Cú 240: **như gỉ sét sinh ra từ sắt, rồi chính nó ăn mòn sắt; cũng vậy, nghiệp của chính mình dẫn kẻ buông lung vào cõi ác.**

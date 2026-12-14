@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 95 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti95"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Dục Sanh* (<span class="pali">Kāmūpapattisutta</span>). Kinh nói: "có ba sanh khởi của dục", là dục đối với vật hiện tại, thích thú vật mình tạo, và chi phối vật người khác tạo.

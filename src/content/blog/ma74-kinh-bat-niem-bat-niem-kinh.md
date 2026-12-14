@@ -16,6 +16,7 @@ faq:
   - { q: "MA74 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral, MA74 tương đương AN8.30 (Anuruddhamahāvitakkasutta, Tăng Chi Bộ), Tăng Nhất A-hàm EA42.6 và T46. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 18, kinh số 74 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.30 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">八念經</span> <span class="hanviet-inline">(bát niệm kinh)</span> (*Kinh Bát Niệm*). Tôn giả [A-na-luật-đà](/tra-cuu/anuruddha/) ngồi một mình nghĩ ra bảy điều về con đường. Phật biết, hiện đến khen, dạy thêm niệm thứ tám: **đạo từ không hý luận**. Rồi Phật về giảng lại cho đại chúng; A-na-luật-đà đắc A-la-hán.

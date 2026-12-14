@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn0-hero-v1.webp"
 heroAlt: "Đức Phật thuyết pháp dưới tán cây cho chư Tăng và cư sĩ — Giới thiệu tổng quan về Kinh Trung Bộ, MN0"
 source: "Đề cương Kinh Trung Bộ, nửa học kỳ đầu 2026, khóa XII (TT. Thích Giác Hoàng biên soạn); SuttaCentral — Majjhima Nikāya, Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** [Kinh Trung Bộ](#i-tổng-quan-kinh-trung-bộ) (*Majjhima Nikāya*) là bộ thứ hai trong năm bộ Nikāya của Kinh tạng Pāḷi, gồm **152 bài kinh** chia thành **ba phần** (*paṇṇāsa*) và **mười lăm phẩm** (*vagga*). Bài này là "cửa vào" của chuyên mục Trung Bộ trên cusiminhvan.com, dựng theo khung đề cương học phần Kinh Trung Bộ (nửa học kỳ đầu 2026, khóa XII) do TT. Thích Giác Hoàng biên soạn. Phần I giới thiệu vị trí, cấu trúc, người nghe, bối cảnh và **năm câu hỏi** để đọc một bài kinh. Phần II đi qua **chín chủ đề** với **hai mươi bài kinh** — từ đời sống hòa hợp của [Tăng đoàn](/tra-cuu/tang-gia/), sự giáo dục [Rāhula](/tra-cuu/rahula/), [nghiệp](/tra-cuu/nghiep/) và trách nhiệm, bố thí, đối thoại, xuất ly, chuyển hóa, ái và khổ, đến cách học pháp mà không chấp pháp. Phần III nối chín chủ đề thành một tiến trình giáo dục và mười chữ then chốt của con đường chuyển hóa. Mỗi chủ đề có khối trích nguyên văn Pāḷi – Việt và đường dẫn sang bài viết đầy đủ (nếu đã đăng).

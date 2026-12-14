@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 1.6 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.6." }
 source: "SuttaCentral - Therīgāthā 1.6 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ thứ sáu của *Trưởng Lão Ni Kệ* là của Thánh ni Dhīrā: chạm đến sự tịch diệt, "sự tịnh lặng của các tưởng, sự an lạc", thành tựu Niết Bàn vô thượng.

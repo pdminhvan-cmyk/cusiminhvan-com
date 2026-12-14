@@ -15,6 +15,7 @@ faq:
   - { q: "Vì sao Thế Thân bác cực vi?", a: "Nếu cảnh ngoài có thật thì nó phải là một khối, hoặc nhiều cực vi, hoặc cực vi hòa hợp. Cực vi có phương phần thì không còn là một; không có phương phần thì không tạo bóng, không ngăn nhau, nên không thể tụ thành vật lớn." }
 source: "CBETA, T31, no. 1590 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) · Bản dịch của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">唯識二十論</span> <span class="hanviet-inline">(Duy thức nhị thập luận)</span> Phần thứ hai trả lời hai loại phản bác. Phản bác từ kinh: Phật đã nói có mắt, có sắc, sao bảo chỉ có thức? Phản bác từ lý: vật chất được ghép từ cực vi, cực vi là thật. Thế Thân đáp: lời Phật là phương tiện có mật ý dẫn vào hai môn vô ngã; còn cực vi, xét kỹ, không đứng vững được.

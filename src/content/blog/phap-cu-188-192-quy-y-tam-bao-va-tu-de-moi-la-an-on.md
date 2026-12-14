@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 188–192 (Aggidattabrāhmaṇavatthu); Ch�
 heroImage: "/images/posts/phap-cu-188-192-quy-y-tam-bao-va-tu-de-moi-la-an-on-hero-v1.webp"
 heroAlt: "Pháp Cú 188–192 — Đức Phật ngồi trên đồi cát ở Kỳ Viên, đoàn tu sĩ ngoại đạo vây quanh nghe pháp quy y"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bà-la-môn Aggidatta, quốc sư của hai đời vua, bỏ đời dẫn mười ngàn môn đệ tu khổ hạnh, rồi dạy họ: cứ nương vào núi rừng, hang động, cây cối thì sẽ thoát khổ. [Đức Phật](/tra-cuu/duc-phat/) sai Tôn giả Mục-kiền-liên đi trước, rồi tự thân đến tận nơi, nói thẳng: nương những chỗ ấy **không** thoát khổ. Chỉ ai [quy y Phật–Pháp–Tăng](/tra-cuu/tam-bao/) và thấy rõ [Bốn Thánh Đế](/tra-cuu/tu-dieu-de/) bằng chánh trí mới là **nơi nương tựa an ổn, tối thượng** — nương đó mới thoát mọi khổ đau. Nghe xong, cả Aggidatta lẫn môn đệ đều chứng [A-la-hán](/tra-cuu/a-la-han/).

@@ -15,6 +15,7 @@ faq:
   - { q: "Vì sao gọi là vị Ni vô danh?", a: "Pali đặt tên Aññatarātherīgāthā, bản Việt ghi Kệ ngôn của một trưởng lão ni nào đó: kinh không nêu tên vị Ni." }
 source: "SuttaCentral - Therigatha 5.1 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** "Hai mươi lăm năm kể từ khi tôi đã được xuất gia", vị Thánh ni chưa được an tịnh; một bài pháp của vị Tỳ-kheo-ni đáng tin cậy mở ra sáu Thắng Trí.

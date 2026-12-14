@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 283-284 (Pañcamahallakabhikkhuvatthu); Chú 
 heroImage: "/images/posts/phap-cu-283-284-don-rung-ai-duc-hero-v1.webp"
 heroAlt: "Pháp Cú 283-284 - các vị tỳ-kheo già ngồi buồn bên thảo am, Đức Phật đứng giữa khu rừng rậm chỉ dạy"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Các vị tỳ-kheo già khóc thương nữ thí chủ cũ đã mất. [Đức Phật](/tra-cuu/duc-phat/) dạy: **hãy đốn cả rừng ái dục chứ không chỉ một cây; còn chút ái chưa cắt thì tâm vẫn bị buộc ràng như bê con bám mẹ.**

@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 7.3 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag7.3/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag7.3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Bhadda là con một, sanh ra nhờ cha mẹ cầu khấn. Vì thương con, cha mẹ dâng Ngài lên đức Phật. Đức Phật bảo Tôn giả Ānanda cho xuất gia; trước khi mặt trời lặn tâm Ngài đã giải thoát, và lời gọi hãy đến là lễ thọ cụ túc lúc bảy tuổi.

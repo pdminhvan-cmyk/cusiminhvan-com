@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap313 đến tha-ap322, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap313 đến tha-ap322 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap313 đến tha-ap322"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Ārakkhadāyaka (Tha-ap 313-322)* (<span class="pali">Ārakkhadāyakavagga</span>). Phẩm thứ ba mươi hai của phần Trưởng Lão (Ārakkhadāyakavagga), gồm 10 ký sự (Tha-ap 313-322): hàng rào bảo vệ, vật thực, thấy đức Phật đi trên không, bảy hoa sen, chỗ ngồi bằng hoa, ngợi ca bảo tọa, nghe giọng đức Phật, ba ánh sáng, hoa kandali và tràng hoa kumuda.

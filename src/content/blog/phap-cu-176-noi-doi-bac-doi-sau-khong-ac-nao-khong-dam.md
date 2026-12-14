@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 176 (Ciñcamāṇavikāvatthu); Chú giải
 heroImage: "/images/posts/phap-cu-176-noi-doi-bac-doi-sau-khong-ac-nao-khong-dam-hero-v1.webp"
 heroAlt: "Pháp Cú 176 — nàng Ciñcā độn bụng vu khống bị đất nứt nuốt trước Kỳ Viên"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Để bôi nhọ [Đức Phật](/tra-cuu/duc-phat/), nhóm ngoại đạo ở [Xá-vệ](/tra-cuu/savatthi/) dựng lên một màn kịch: nàng du sĩ Ciñcā độn dần bụng suốt mấy tháng, rồi giữa hội chúng ở [Kỳ Viên](/tra-cuu/ky-vien/) vu rằng mình mang thai với Ngài. Cái dĩa gỗ buộc trước bụng rơi xuống, trò lừa vỡ tan, và nàng bị đất nứt nuốt. Nhân đó Đức Phật nói kệ Pháp Cú 176: **người đã vi phạm một pháp — sự thật — nói lời vọng ngữ và bác bỏ đời sau thì không còn ác nào họ không dám làm.**

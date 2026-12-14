@@ -16,6 +16,7 @@ faq:
   - { q: "MA117 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral: AN3.39, AN5.57 (Tăng Chi Bộ) và EA22.8 (Tăng Nhất A-hàm). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 29, kinh số 117 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">柔軟經</span> <span class="hanviet-inline">(nhu nhuyễn kinh)</span> (*Kinh Nhu Nhuyến*). Phật nhớ lại đời sống rất êm dịu trong nhà vua cha, rồi kể lúc ngồi dưới cây Diêm-phù quán **bệnh** và **già**: thấy mình cũng có pháp ấy thì tâm cống cao (<span class="han">貢高</span> <span class="hanviet-inline">(cống cao)</span>) tự diệt. Kinh mở đầu Đại phẩm.

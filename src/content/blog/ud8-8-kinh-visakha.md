@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 8.8 liên quan bài nào trên site?", a: "Tích truyện Pháp Cú 213 kể chính chuyện bà Visākhā khóc cháu, và bài kệ Pháp Cú 213 nói ái luyến sinh sầu ưu. Hai bài đã liên kết hai chiều." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud8.8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Visākhā* (<span class="pali">Visākhāsutta</span>). Bà [Visākhā](/tra-cuu/visakha/) khóc cháu; Đức Phật dạy: "Những ai không có người thân yêu, những người ấy không có sự đau khổ".

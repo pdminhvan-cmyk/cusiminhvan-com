@@ -16,6 +16,7 @@ faq:
   - { q: "Phần pháp Đức Phật tự nói gồm những gì?", a: "Sáu xứ (mắt, tai, mũi, lưỡi, thân, ý), sáu giới (đất, nước, lửa, gió, không, thức), chuỗi sáu giới sinh sáu xứ, xúc, thọ, và Bốn Thánh đế: khổ, tập, diệt, đạo." }
 source: "CBETA T26 (Trung A-hàm), quyển 3, kinh số 13 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN3.61 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">度經</span> <span class="hanviet-inline">(độ (đạc) kinh)</span> (*Kinh Độ*) là kinh thứ ba của phẩm Nghiệp tương ứng. [Đức Phật](/tra-cuu/duc-phat/) nêu ba thuyết của một số [Sa-môn](/tra-cuu/sa-mon/), Bà-la-môn: mọi việc người làm đều do túc mạng, do đấng tôn hựu, hoặc không do nhân duyên nào. Ngài chỉ ra cả ba đều xóa bỏ trách nhiệm và nỗ lực tu tập. Rồi Ngài trình bày pháp tự mình chứng biết: sáu xứ, sáu giới, và [Bốn Thánh đế](/tra-cuu/tu-dieu-de/). Kinh tương đương AN3.61; **không có kinh Trung Bộ tương đương**.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne6). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phân Tích Cách Truyền Đạt Bằng Sự Kết Nối* (<span class="pali">Yutti&shy;hāra&shy;vibhaṅga</span>). Cách truyền đạt thứ ba (yuttihāra) dạy kiểm tra một lời dạy có "kết nối" với Giáo Pháp không: đối chiếu với bốn y cứ chính, với bốn Chân Lý, với sự trừ diệt tham, sân, si. Cẩm Nang lấy câu hỏi của một vị Thiên nhân về thế gian bị hành hạ, rồi lần lượt xét các cặp lời dạy được kết nối và không được kết nối.

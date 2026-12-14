@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 6.8 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 6.8 không có kinh tương đương được ghi nhận." }
 source: "SuttaCentral - Therigatha 6.8 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** "Không đạt được sự an tịnh của ý", Thánh ni Vijayā đến hỏi một vị tỳ khưu ni; nghe pháp và làm theo, trong một đêm Ngài "đã phá tan khối đống tăm tối (vô minh)".

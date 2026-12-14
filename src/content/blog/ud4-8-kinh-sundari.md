@@ -16,6 +16,7 @@ faq:
   - { q: "Bài kệ về người nói láo có ở đâu khác?", a: "Cùng bài kệ ấy là Pháp Cú 306. SuttaCentral còn ghi Kinh Kokālika (Kinh Tập 3.10), Phật Tự Thuyết 2.4, Itivuttaka 48, bản Hán T210, T212, T213 và Udānavarga 8." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Sundarī* (<span class="pali">Sundarīsutta</span>). Ngoại đạo giết nữ du sĩ Sundarī rồi vu cho chúng Tăng. Đức Phật nói: "tiếng đồn này sẽ không còn tồn tại lâu dài, chỉ có một tuần thôi". Lời cảm hứng: "Nghe những lời thô ác, Tỷ-kheo hãy chịu đựng".

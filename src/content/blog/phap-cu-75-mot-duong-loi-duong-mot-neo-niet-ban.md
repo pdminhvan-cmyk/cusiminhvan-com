@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 75 (Vanavāsitissasāmaṇeravatthu); Chú 
 heroImage: "/images/posts/phap-cu-75-mot-duong-loi-duong-mot-neo-niet-ban-hero-v1.webp"
 heroAlt: "Pháp Cú 75 — vị sa-di trẻ rời nơi cúng dường đông đúc để vào rừng tu thiền một mình"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Sa-di Tissa bảy tuổi, nhờ phước đời trước, ở [Kỳ Viên](/tra-cuu/ky-vien/) được cúng dường y gấm và vật thực ngập tràn — nhưng chính sự cung kính đó khiến chú không yên tu. Chú xin [Đức Phật](/tra-cuu/duc-phat/) một đề mục thiền, vào rừng sống đạm bạc, rồi chứng [A-la-hán](/tra-cuu/a-la-han/). Khi các tỳ-kheo khen chú đã bỏ hết lợi dưỡng để tu khổ hạnh, Đức Phật nói **Pháp Cú 75: lợi dưỡng là một đường, [Niết-bàn](/tra-cuu/niet-ban/) là một nẻo khác hẳn — người đệ tử Phật biết vậy thì chớ ưa cung kính, hãy tu hạnh viễn ly.**

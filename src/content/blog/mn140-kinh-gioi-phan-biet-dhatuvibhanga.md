@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn140-hero-v3.webp"
 heroAlt: "Đức Phật và du sĩ Pukkusāti ngồi thiền suốt đêm trong xưởng thợ gốm — Kinh Giới Phân Biệt, MN140"
 source: "SuttaCentral — MN 140 (Dhātuvibhaṅga Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trên đường du hành, [Đức Phật](/tra-cuu/duc-phat/) ghé xin ngủ một đêm ở xưởng thợ gốm Bhaggava tại [Rājagaha](/tra-cuu/rajagaha/), nơi đã có một du sĩ tên [Pukkusāti](/tra-cuu/pukkusati/) ở trước — người xuất gia vì tin Thế Tôn nhưng chưa từng thấy mặt Ngài. Thấy vị khách ngồi thiền trang nghiêm, Thế Tôn (giấu thân tướng) dò hỏi rồi quyết định thuyết pháp cho ông. Bài giảng mổ xẻ cái gọi là "con người" thành **sáu giới, sáu xúc xứ, mười tám ý hành, bốn thắng xứ**: hành giả quán năm đại (đất, nước, lửa, gió, hư không) là "không phải của tôi", còn lại thức thanh tịnh biết [ba thọ](/tra-cuu/tho-vedana/) sinh diệt theo xúc; xả còn lại như vàng ròng, không hướng vào bốn Vô sắc xứ vì chúng vẫn là pháp hữu vi, nhờ vậy không chấp thủ mà tự chứng [Niết-bàn](/tra-cuu/niet-ban/). Nghe xong, Pukkusāti nhận ra bậc Đạo Sư, xin thọ giới nhưng thiếu y bát, rồi bị bò húc chết khi đi tìm; Thế Tôn xác nhận ông đã thành bậc [Bất lai](/tra-cuu/bat-lai/).

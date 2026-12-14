@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.1.8, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.1.8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Cắt Đứt Pháp Bất Thiện* (<span class="pali">Akusala&shy;cchedana&shy;pañha</span>). Câu hỏi đối chọi: nếu đức Phật đã cắt đứt mọi pháp bất thiện thì sao Ngài còn bị thương, bị bệnh? Vua cho rằng mọi cảm thọ đều do nghiệp. Nāgasena kể tám nguồn của cảm thọ, dẫn lời Phật dạy Sīvaka và ví dụ cục đất rơi xuống đại địa.

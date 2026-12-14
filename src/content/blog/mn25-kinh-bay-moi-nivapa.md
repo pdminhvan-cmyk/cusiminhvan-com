@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn25-hero-v1.webp"
 heroAlt: "Dụ bốn đàn nai và người thợ săn bẫy mồi — Kinh Bẫy Mồi, MN25"
 source: "SuttaCentral — MN 25 (Nivāpa Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) kể dụ người thợ săn gieo **đồ mồi** không phải để nuôi nai, mà để nai tham đắm, mê loạn rồi sa lưới. **Bốn đàn nai** thử bốn cách: đàn ăn ngay bị bắt; đàn trốn hẳn vào rừng nhưng đói kiệt phải quay lại; đàn làm hang gần đồ mồi, ăn dè vẫn bị vây lưới; chỉ đàn thứ tư lập hang nơi thợ săn không tới được mới thoát. Rồi Ngài giải mã: đồ mồi là **năm dục**, thợ săn là **[Ác ma](/tra-cuu/ma-vuong/)**, đàn nai là các Sa-môn, Bà-la-môn. **Bốn hạng người tu** sa vào y hệt bốn đàn nai — kể cả hạng ép xác khổ hạnh và hạng rơi vào **mười tà kiến**. Nơi Ác ma không dò được chính là **chín bậc** [thiền định](/tra-cuu/thien-jhana/): bốn thiền, bốn xứ vô sắc, và Diệt thọ tưởng định với [lậu hoặc](/tra-cuu/lau-hoac/) đoạn tận.

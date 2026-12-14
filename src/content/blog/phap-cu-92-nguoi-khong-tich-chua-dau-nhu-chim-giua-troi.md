@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 92 (Belaṭṭhasīsattheravatthu); Chú gi
 heroImage: "/images/posts/phap-cu-92-nguoi-khong-tich-chua-dau-nhu-chim-giua-troi-hero-v1.webp"
 heroAlt: "Pháp Cú 92 — cánh chim bay giữa bầu trời rộng, không để lại dấu vết"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị trưởng lão thấy việc khất thực mỗi ngày phiền toái, bèn xin thêm cơm khô mang về [tịnh xá](/tra-cuu/ky-vien/) cất để dành. Chuyện tới tai [Đức Phật](/tra-cuu/duc-phat/); nhân đó Ngài chế luật cấm Tăng tích trữ thức ăn, rồi nói bài kệ Pháp Cú 92: **người không chất chứa, ăn uống biết liễu tri, lấy Không và Vô tướng làm chỗ đi — dấu của vị ấy khó tìm như dấu chim giữa hư không.**

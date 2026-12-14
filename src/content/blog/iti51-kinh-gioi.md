@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 51 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti51"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Giới* (<span class="pali">Dhātusutta</span>). Kinh nói: "có ba giới này. Thế nào là ba? Sắc giới, vô sắc giới, diệt giới."

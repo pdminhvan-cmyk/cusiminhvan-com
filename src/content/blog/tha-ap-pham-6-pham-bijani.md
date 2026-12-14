@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap53 đến tha-ap62, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap53 đến tha-ap62 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap53 đến tha-ap62"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Bījanī (Tha-ap 53-62)* (<span class="pali">Bījanivagga</span>). Phẩm thứ sáu của phần Trưởng Lão (Bījanivagga), gồm 10 ký sự (Tha-ap 53-62): dâng quạt, ngợi ca đức Phật (Sataraṁsī), dâng giường, nước thơm tưới cội Bồ Đề, con ngựa thuần chủng, phần vật thực, năm ngọn đèn, ngọn cờ, đóa sen hồng và việc trồng cây Bồ Đề Asana.

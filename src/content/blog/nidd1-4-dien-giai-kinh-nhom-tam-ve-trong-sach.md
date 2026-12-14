@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd4). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Kinh Nhóm Tám về Trong Sạch* (<span class="pali">Suddhaṭṭhaka&shy;sutta&shy;niddesa</span>). Bài diễn giải thứ tư đi qua tám câu kệ của Kinh Nhóm Tám về Trong Sạch (Snp 4.4). Kinh phê phán quan niệm cho rằng thấy, nghe, giới, phận sự tự chúng làm người ta trong sạch, và tả bậc đã vượt mọi ranh giới không còn ôm giữ điều gì.

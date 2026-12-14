@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja532). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-70.htm; Pāḷi Mahāsaṅgīti ja532 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Soṇa và Nanda, Ja 532* (<span class="pali">Soṇanandajātaka</span>). Chuyện thứ hai và cuối của Nhóm Bảy Mươi Kệ Ngôn, 92 bài kệ. Ẩn sĩ Nanda có thần thông giúp vua Manoja chinh phục nhiều xứ sở, không nhận phần thưởng mà chỉ xin vua cùng các vị Sát-đế-lỵ đến khu ẩn cư thỉnh cầu người anh là Soṇa cho mình được phụng dưỡng cha mẹ. Soṇa nói trách nhiệm ấy thuộc về huynh trưởng; người mẹ chọn Nanda. Phần cuối là những kệ về công ơn của người mẹ, bốn pháp đối xử và lời kệ gọi mẹ và cha là Phạm Thiên.

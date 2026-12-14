@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 20 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv20/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv20/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv20"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Phussa* (<span class="pali">Phussa&shy;buddha&shy;vaṁsa</span>). Đức Phật Phussa ra đời ở kiếp Maṇḍa, chuyển pháp luân trong lễ hội tinh tú. Bồ Tát khi ấy là vị Sát-đế-lỵ Vijitāvi, bỏ vương quốc xuất gia, học trọn Kinh và Luật, tu thiền và sanh lên cõi Phạm Thiên.

@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn78-hero-v3.webp"
 heroAlt: "Thợ mộc Pañcakaṅga ngồi thưa hỏi Đức Phật trong rừng Kỳ-đà — Kinh Samaṇamuṇḍika, MN78"
 source: "SuttaCentral — MN 78 (Samaṇamuṇḍikasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), thợ mộc [Pañcakaṅga](/tra-cuu/pancakanga/) định yết kiến [Đức Phật](/tra-cuu/duc-phat/) nhưng gặp lúc không phải thời, bèn ghé tinh xá của hoàng hậu Mallikā, nơi du sĩ Uggāhamāna đang thuyết cho đại chúng. Du sĩ này chủ trương: hễ ai **không làm bốn điều ác** — ác thân, ác ngữ, ác tư duy, tà mạng — thì đã là bậc [Sa-môn](/tra-cuu/sa-mon/) "vô năng thắng". Pañcakaṅga không khen cũng không bác, mang lời ấy về hỏi Thế Tôn. Đức Phật bác ngay: nếu chỉ "không làm" thôi thì **một đứa bé nằm ngửa** cũng đủ bốn điều ấy, mà đứa bé có phải Sa-môn đâu. Rồi Ngài nêu **mười pháp** mới thật làm nên bậc vô năng thắng, giảng qua một khuôn **bốn đề mục** (bất thiện giới, thiện giới, bất thiện tư duy, thiện tư duy) và chốt bằng **mười chi phần vô học** — tức [Bát chánh đạo](/tra-cuu/bat-chanh-dao/) của bậc đã học xong, thêm chánh trí và chánh giải thoát.

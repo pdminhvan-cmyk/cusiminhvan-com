@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 10 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp10/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Con Thỏ Hiền Trí* (<span class="pali">Sasa&shy;paṇḍita&shy;cariya</span>). Con thỏ hiền trí dạy khỉ, chó rừng và rái cá giữ ngày trai giới và bố thí. Không có gì ngoài cỏ, thỏ quyết dâng chính thân. Sakka hóa Bà-la-môn đến thử; thỏ bảo nhóm lửa rồi nhảy vào giữa ngọn lửa. Bài kết thúc bằng các kệ tóm tắt mười hạnh bố thí.

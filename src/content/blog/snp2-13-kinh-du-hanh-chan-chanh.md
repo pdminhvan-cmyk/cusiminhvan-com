@@ -15,6 +15,7 @@ faq:
   - { q: "Snp 2.13 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Snp 2.13 chỉ được nhắc đến trong Peṭakopadesa (Pe 2), chưa có bài trên site. Không có kinh tương đương đầy đủ." }
 source: "Tam Tạng Pali - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp2.13"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Du Hành Chân Chánh* (<span class="pali">Sammāparibbājanīyasutta</span>) mở bằng câu hỏi: "vị tỳ khưu ấy có thể du hành chân chánh ở thế gian như thế nào?" Đức Thế Tôn trả lời bằng mười lăm kệ, mỗi kệ một phẩm chất, tất cả cùng khép lại bằng một câu: "vị ấy có thể du hành chân chánh ở thế gian."

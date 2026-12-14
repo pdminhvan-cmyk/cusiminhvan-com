@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 404 (Pabbhāravāsitissattheravatthu); Chú g
 heroImage: "/images/posts/phap-cu-404-song-doc-than-it-duc-hero-v1.webp"
 heroAlt: "Pháp Cú 404 - Trưởng lão Tissa trở về hang núi nơi ông ẩn tu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trưởng lão Tissa bị vị thần hang trách oan là “thầy lang”, tự xét giới hạnh thanh tịnh và chứng A-la-hán. [Đức Phật](/tra-cuu/duc-phat/) dạy: **không liên hệ cả hai, xuất gia và thế tục, sống độc thân, ít dục - Ta gọi Bà-la-môn.**

@@ -17,6 +17,7 @@ faq:
 heroImage: "/images/posts/duy-thuc-phan-trimsika-1-4-hero-v1.webp"
 heroAlt: "Thẻ tiêu đề Duy Thức Tam Thập Tụng từ Phạn văn (1) - Duy Thức từ nguyên bản Phạn, kèm tên luận chữ Devanagari và IAST"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bốn tụng đầu đặt nền cho cả bài luận: “ngã” và “pháp” chỉ là cách nói giả lập, diễn ra nơi sự [chuyển biến của thức (vijñāna-pariṇāma)](/tra-cuu/chuyen-bien/). Chuyển biến ấy có ba tầng; tầng thứ nhất là [thức a-lại-da (ālaya-vijñāna)](/tra-cuu/a-lai-da-thuc/), thức mang mọi [chủng tử](/tra-cuu/chung-tu/), trôi chảy như dòng lũ.

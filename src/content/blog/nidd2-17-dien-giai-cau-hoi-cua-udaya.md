@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd17). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd17"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Câu Hỏi của Thanh Niên Udaya* (<span class="pali">Udaya&shy;māṇava&shy;pucchā&shy;niddesa</span>). Bài thứ mười ba của Tiểu Diễn Giải giảng các câu hỏi của thanh niên Udaya (Snp 5.14). Udaya hỏi về giải thoát do trí và sự phá vỡ vô minh. Đức Phật trả lời bằng ngôn ngữ của thiền: dứt các triền cái, xả và niệm thanh tịnh, không thích thú cảm thọ.

@@ -15,6 +15,7 @@ faq:
   - { q: "Vì sao Kinh Lòng Từ gọi tâm từ là Phạm trú?", a: "Pāḷi kệ 9 kết bằng Brahmametaṁ vihāramidhamāhu, nghĩa là ở đời gọi đây là Phạm trú. Bản Việt HT. Thích Minh Châu dịch: Được đời đề cập đến, Là nếp sống tối thượng." }
 source: "SuttaCentral - Khuddakapāṭha 9 (Pāḷi Mahāsaṅgīti) + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Lòng Từ* (<span class="pali">Mettasutta</span>) là bài thứ chín và cuối cùng của Tiểu Tụng. Kinh mô tả người tu cần như thế nào, rồi dạy rải tâm từ đến mọi loài, "Như tấm lòng người mẹ, Đối với con của mình". Với bài này, Tiểu Tụng trên site đã đủ chín bài.

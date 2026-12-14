@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn67-hero-v1.webp"
 heroAlt: "Năm trăm Tỷ-kheo đến rừng Cātumā yết kiến Đức Phật — Kinh Cātumā, MN67"
 source: "SuttaCentral — MN 67 (Cātumasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Cātumā](/tra-cuu/catuma/), trong rừng cây Kha-lưu-lạc, khoảng năm trăm Tỷ-kheo do [Tôn giả Sāriputta](/tra-cuu/sariputta/) và [Tôn giả Mahāmoggallāna](/tra-cuu/moggallana/) dẫn đầu kéo đến yết kiến [Đức Phật](/tra-cuu/duc-phat/), nhưng gây ồn ào như chợ cá. Thế Tôn **đuổi** cả chúng đi. Các [Thích tử Cātumā](/tra-cuu/catuma/) và [Phạm thiên Sahampati](/tra-cuu/pham-thien-sahampati/) lần lượt thỉnh cầu bằng hai ví dụ — hạt giống non thiếu nước và con bê xa mẹ — nên Thế Tôn nguôi lòng; [Tôn giả Mahāmoggallāna](/tra-cuu/moggallana/) liền gọi chúng trở lại. Nhân việc Tôn giả Sāriputta và Tôn giả Moggallāna nghĩ khác nhau khi chúng bị đuổi, rồi nhân chính chúng Tỷ-kheo ấy, Thế Tôn dạy **bốn điều đáng sợ hãi** mà người xuất gia phải lường trước, ví như bốn hiểm nguy của người lội xuống nước: sợ hãi về **sóng** (phẫn não), **cá sấu** (tham ăn), **nước xoáy** ([năm dục](/tra-cuu/nam-duc-truong-duong/)), và **cá dữ** (phụ nữ) — ai không vượt nổi một trong bốn thì [hoàn tục](/tra-cuu/hoan-tuc/).

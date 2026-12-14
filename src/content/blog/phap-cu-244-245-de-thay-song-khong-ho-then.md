@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 244-245 (Cūḷasāribhikkhuvatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-244-245-de-thay-song-khong-ho-then-hero-v1.webp"
 heroAlt: "Pháp Cú 244-245 - một vị tỳ-kheo bưng thức ăn mời, vị Tôn giả ôm bát lặng lẽ đi qua trên đường khất thực"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tỳ-kheo Culla Sāri nhận được thức ăn ngon nhờ chữa bệnh, đem mời một vị Tôn giả nhưng vị ấy lặng lẽ đi qua. [Đức Phật](/tra-cuu/duc-phat/) dạy: **dễ thay sống không hổ thẹn, lỗ mãng như quạ; khó thay sống biết xấu hổ, thường cầu thanh tịnh, trong sạch và sáng suốt.**

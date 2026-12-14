@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 56 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 56." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv56/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv56"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung do Việc Nên Làm* (<span class="pali">Pathamakaraniyavimanavatthu</span>). Lời đáp mở bằng một lời khuyên: "Các việc phước thiện là những việc nên được thực hiện bởi người sáng trí". Rồi thiên tử kể: "Quả thật vì sự lợi ích của tôi, đức Phật đã từ khu rừng đi đến ngôi làng."

@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 40 (Pañcasatabhikkhuvatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-40-than-nhu-do-gom-lap-tam-nhu-thanh-tri-hero-v1.webp"
 heroAlt: "Pháp Cú 40 — năm trăm tỳ-kheo tọa thiền trong rừng, giữ tâm vững như thành trì"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Năm trăm tỳ-kheo vào rừng hành thiền thì bị các thần cây quấy phá bằng những hình thù rùng rợn, phải bỏ về. [Đức Phật](/tra-cuu/duc-phat/) không cho họ trốn, mà trao cho một thứ "vũ khí" — bài **kinh Từ bi** — rồi bảo quay lại. Khi lòng từ thay chỗ cho nỗi sợ, cả khu rừng hóa thân thiện; các thầy quán thân mỏng manh **như chiếc bình gốm**, giữ tâm **vững như thành trì**, và chứng Minh sát tuệ. Đó là bối cảnh câu kệ Pháp Cú 40.

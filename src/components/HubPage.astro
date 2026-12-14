@@ -10,8 +10,8 @@ const all = await getCollection('blog', ({ data }) => !data.draft);
 const posts = all.filter((p) => p.data.subcategory === sub).sort(seriesSort);
 const { ma2mn, mn2ma } = buildParallels(all);
 const par = (slug: string) => (sub === 'kinh-trung-bo' ? mn2ma.get(slug) : sub === 'trung-a-ham' ? ma2mn.get(slug) : null) || [];
-const code = (slug: string) => { const m = slug.match(/^(mn|ma)(\d+)-/); return m ? `${m[1].toUpperCase()}${m[2]}` : ''; };
-const short = (t: string) => t.replace(/^(MN|MA)\s?\d+\s*[—–-]\s*/, '');
+const code = (slug: string) => { const m = slug.match(/^(mn|ma|da|ea)(\d+)(?:-(\d+)(?=-))?-/); return m ? `${m[1].toUpperCase()}${m[2]}${m[1] === 'ea' && m[3] ? '.' + m[3] : ''}` : ''; };
+const short = (t: string) => t.replace(/^(MN|MA|DA|EA)\s?[\d.]+\s*[—–-]\s*/, '');
 const groups = sub === 'kinh-phap-cu'
   ? DHP_VAGGA.map(([a, b, name], i) => ({ name: `${i + 1}. ${name} (kệ ${a}–${b})`, posts: posts.filter((p) => { const n = dhpNum(p.slug); return n !== null && n >= a && n <= b; }) })).filter((g) => g.posts.length)
       .concat(posts.some((p) => dhpNum(p.slug) === null) ? [{ name: 'Bài tổng hợp', posts: posts.filter((p) => dhpNum(p.slug) === null) }] : [])

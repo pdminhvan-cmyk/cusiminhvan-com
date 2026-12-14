@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 1.16 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.16." }
 source: "SuttaCentral - Therīgāthā 1.16 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ thứ mười sáu của *Trưởng Lão Ni Kệ* là của Thánh ni Sumanā, vị xuất gia ở tuổi già: luyến ái đã lặng yên, nên an giấc trong mảnh y tự làm, mát mẻ, tịch diệt.

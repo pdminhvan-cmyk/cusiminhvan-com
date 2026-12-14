@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja291 đến ja300). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-03.htm; Pāḷi Mahāsaṅgīti ja291 đến ja300 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Cái Hũ, Ja 291-300* (<span class="pali">Kumbhavagga</span>). Phẩm thứ năm, phẩm cuối của Nhóm Ba Kệ Ngôn. Phẩm mở bằng gã vô lại đập vỡ cái hũ như ý, qua quạ vương Supatta, bài kệ nhàm chán thân bệnh, hai cặp con vật tâng bốc nhau, con chim muốn uống cạn biển, con khỉ giả tu thiền, và kết bằng con sói giữ trai giới.

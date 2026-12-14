@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 21 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv21/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv21/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv21"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ của Aṅkura* (<span class="pali">Aṅkurapetavatthu</span>). Đoàn buôn của Aṅkura gặp một Dạ-xoa có bàn tay "là nguồn mật ngọt". Đó là người thợ may nghèo ngày trước, không có gì để cho, chỉ "duỗi ra cánh tay phải" chỉ đường cho kẻ xin đến nhà thí chủ Asayha. Aṅkura trở về bố thí lớn suốt nhiều năm, nhưng lên cõi Ba Mươi Ba vẫn bị Indaka, người chỉ dâng "phần thức ăn một muỗng đến ngài Anuruddha", vượt trội.

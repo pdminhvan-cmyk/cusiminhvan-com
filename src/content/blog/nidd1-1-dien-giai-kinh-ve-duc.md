@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd1). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Kinh về Dục* (<span class="pali">Kāma&shy;sutta&shy;niddesa</span>). Bài diễn giải đầu tiên của Đại Diễn Giải đi lần lượt qua sáu câu kệ của Kinh về Dục (Snp 4.1). Mỗi chữ trong kệ được giải bằng một chuỗi từ đồng nghĩa và phân loại: dục là gì, người ham muốn là ai, vì sao dục suy giảm thì khổ như trúng tên, và làm sao vượt qua.

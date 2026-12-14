@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 3.4 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps3.4/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps3.4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps3.4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Sự Viễn Ly* (<span class="pali">Viveka&shy;kathā</span>). Chuyên luận dẫn kinh ví giới như mặt đất cho mọi công việc và mọi hạt giống, rồi giải câu tu chánh kiến liên hệ đến viễn ly, ly tham ái, diệt tận, hướng đến xả ly. Mỗi chữ được chia năm loại: do áp chế, do thay thế, do đoạn trừ, do tịnh lặng, do xuất ly. Phần sau áp dụng cùng khuôn cho năm quyền.

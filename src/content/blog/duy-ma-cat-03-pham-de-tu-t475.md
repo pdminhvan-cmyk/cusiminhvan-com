@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-duy-ma-cat-03-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 3/13 - chữ Hán 弟子品, nhãn Đại Thừa"
 source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">弟子品</span> <span class="hanviet-inline">(Đệ Tử phẩm)</span> là một chuỗi chuyện kể có tính hài hước nhẹ: Đức Phật lần lượt bảo mười vị đại đệ tử đi thăm bệnh Duy-ma-cật, và vị nào cũng từ chối, vì nhớ lại một lần bị ông chất vấn đúng vào sở trường của mình. Bài này trích ba câu chuyện: Xá-lợi-phất ngồi thiền, Ưu-ba-li giải tội, A-nan xin sữa.

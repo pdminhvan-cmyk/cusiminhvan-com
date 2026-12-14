@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn3-hero-v1.webp"
 heroAlt: "Đức Phật dạy chúng Tỷ-kheo hãy thừa tự Pháp, và hai vị Tỷ-kheo trước đồ ăn tàn thực — Kinh Thừa Tự Pháp, MN3"
 source: "SuttaCentral — MN 3 (Dhammadāyāda Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Kỳ-đà Lâm](/tra-cuu/ky-vien/) ([Sāvatthī](/tra-cuu/savatthi/)), [Đức Phật](/tra-cuu/duc-phat/) dạy chúng Tỷ-kheo: hãy là **người thừa tự Pháp**, đừng là người thừa tự tài vật — vì nếu thầy trò chỉ thừa tự tài vật thì cả hai đều đáng chê. Ngài nêu ví dụ: trước đồ ăn thừa đáng quăng bỏ, vị Tỷ-kheo **thà nhịn đói** còn đáng kính hơn vị nhận ăn, vì nếp ít dục đưa tới giải thoát. Thuyết xong, Phật vào tịnh xá và để [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) giảng rộng. Tôn giả nêu thế nào là đệ tử **không** và **có tùy học viễn ly** — ba trường hợp đáng quở trách và ba trường hợp đáng tán thán, áp cho cả Thượng tọa, Trung tọa lẫn vị mới thọ. Cuối cùng, ngài chỉ ra **mười sáu pháp ô nhiễm** (tám cặp, từ tham–sân đến kiêu–phóng dật) đều được đoạn trừ bằng con đường [Trung đạo](/tra-cuu/trung-dao/) là [Bát Thánh đạo](/tra-cuu/bat-chanh-dao/).

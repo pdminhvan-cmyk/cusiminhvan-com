@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 246-248 (Pañcaupāsakavatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-246-248-tu-dao-boi-goc-minh-hero-v1.webp"
 heroAlt: "Pháp Cú 246-248 - đông đảo cư sĩ ngồi trước Đức Phật trong tinh xá, nghe Ngài phân xử chuyện giữ giới"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Năm trăm cư sĩ, mỗi người giữ một giới, cãi nhau xem giới nào khó nhất. [Đức Phật](/tra-cuu/duc-phat/) dạy giới nào cũng khó giữ. Pháp Cú 246-248: **ai sát sinh, nói láo, lấy của không cho, phạm vợ người, đắm say rượu - chính ngay tại đời này tự đào bới gốc mình.**

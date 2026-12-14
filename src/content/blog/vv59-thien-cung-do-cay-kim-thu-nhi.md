@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 59 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 59." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv59/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv59"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung do Cây Kim thứ nhì* (<span class="pali">Dutiyasūcivimānavatthu</span>). Lời đáp bổ sung người nhận cây kim: "tôi đã nhìn thấy vị tỳ khưu, bậc vô nhiễm, thanh tịnh, không bị xao động. Được tịnh tín, tôi đã tự tay dâng cây kim đến vị ấy."

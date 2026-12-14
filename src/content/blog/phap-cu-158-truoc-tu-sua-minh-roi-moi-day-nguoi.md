@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 158 (Upanandasakyaputtattheravatthu); Chú 
 heroImage: "/images/posts/phap-cu-158-truoc-tu-sua-minh-roi-moi-day-nguoi-hero-v1.webp"
 heroAlt: "Pháp Cú 158 — vị tỳ-kheo một mình ngồi soi lại chính mình bên khung cửa tịnh xá, biểu tượng cho việc tự đặt mình vào chỗ đúng trước khi dạy người"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trưởng lão Upananda giảng pháp rất hay về thiểu dục, tri túc — nghe xong nhiều tỳ-kheo dâng y cho Ngài rồi tu hạnh đầu-đà, nhưng chính Ngài lại gom hết lợi dưỡng về mình. Khi Upananda bày mưu chiếm phần của hai tỳ-kheo trẻ, [Đức Phật](/tra-cuu/duc-phat/) dạy bài kệ Pháp Cú 158: **muốn dạy người, trước hết phải tự đặt mình vào chỗ đúng đắn — bậc trí làm được vậy mới không bị nhiễm ô.**

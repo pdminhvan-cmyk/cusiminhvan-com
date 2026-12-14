@@ -16,6 +16,7 @@ faq:
   - { q: "Kinh này mở đầu phẩm nào?", a: "Snp 3.1 là kinh đầu tiên của Đại Phẩm (Mahāvagga), phẩm thứ ba của Kinh Tập, gồm 12 kinh." }
 source: "Tam Tạng Pali - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp3.1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Xuất Gia* (<span class="pali">Pabbajjāsutta</span>) mở Đại Phẩm của Kinh Tập. Bồ Tát rời nhà vì thấy "Cuộc sống tại gia này có sự chướng ngại, là địa bàn của ô nhiễm; việc xuất gia quả là bầu trời mở rộng." Ở Rājagaha, vua Bimbisāra tìm đến, mời ban của cải; Ngài đáp: "trong khi không mong mỏi các dục, từ gia tộc ấy tôi đã xuất gia."

@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 216 (Aññatarabrāhmaṇavatthu); Chú giả
 heroImage: "/images/posts/phap-cu-216-tham-ai-sinh-sau-uu-ba-la-mon-mat-mua-hero-v1.webp"
 heroAlt: "Pháp Cú 216 - người Bà-la-môn đứng trước cánh ruộng lúa bị bão quét trơ trụi bên bờ sông"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một Bà-la-môn hứa chia lúa cho [Đức Phật](/tra-cuu/duc-phat/) khi mùa gặt đến, nhưng đêm trước ngày gặt, mưa bão quét sạch cả cánh đồng; ông buồn đến bỏ ăn. Pháp Cú 216: **tham ái sinh sầu ưu, tham ái sinh sợ hãi; ai giải thoát tham ái, không sầu, đâu sợ hãi?**

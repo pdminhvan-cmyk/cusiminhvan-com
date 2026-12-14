@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 258 (Chabbaggiyavatthu); Chú giải Pháp C�
 heroImage: "/images/posts/phap-cu-258-khong-phai-vi-noi-nhieu-ma-la-bac-tri-hero-v1.webp"
 heroAlt: "Pháp Cú 258 - nhóm sáu tỳ-kheo làm náo loạn phòng ăn, các vị sa-di trẻ lúng túng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Nhóm Lục quần Tỳ-kheo tự xưng chỉ mình là bậc trí, rồi đổ rác lên đầu các Sa-di, làm loạn phòng ăn. [Đức Phật](/tra-cuu/duc-phat/) dạy: **không phải vì nói nhiều mà xứng danh bậc trí; an ổn, không oán, không sợ mới đáng gọi là bậc trí.**

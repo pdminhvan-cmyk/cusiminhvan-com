@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 391 (Mahāpajāpatigotamīvatthu); Chú giả
 heroImage: "/images/posts/phap-cu-391-ba-nghiep-duoc-phong-ho-hero-v1.webp"
 heroAlt: "Pháp Cú 391 - Đức Phật tại Kỳ Viên dạy các Tỳ-kheo ni về Thánh ni Ma-ha Ba-xà-ba-đề (Cù-đàm-di Đại Ái Đạo)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một số Tỳ-kheo ni bàn tán rằng bà [Ma-ha Ba-xà-ba-đề](/tra-cuu/mahapajapati-gotami/) không có thầy tế độ. [Đức Phật](/tra-cuu/duc-phat/) dạy chính Ngài đã trao Bát kỉnh pháp cho bà, và nói: **người không làm ác hạnh nơi thân, miệng, ý, ba nghiệp được phòng hộ - Ta gọi là Bà-la-môn.**

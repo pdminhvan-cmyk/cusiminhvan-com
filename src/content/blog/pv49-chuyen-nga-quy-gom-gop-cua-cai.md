@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 49 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv49/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv49/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv49"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Gom Góp Của Cải* (<span class="pali">Bhogasaṁharaṇapetavatthu</span>). Pv 49 chỉ có một bài kệ, lời của các ngạ quỷ: "Chúng tôi gom góp các của cải theo cách đúng đắn và không đúng đắn; những người khác thọ hưởng các của cải ấy, còn chúng tôi chịu phần khổ đau."

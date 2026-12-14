@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 38-39 (Cittahatthattheravatthu); Chú giả
 heroImage: "/images/posts/phap-cu-38-39-tam-bat-dinh-tue-khong-vien-man-hero-v1.webp"
 heroAlt: "Pháp Cú 38-39 — một người đứng giữa cổng tịnh xá và nẻo về nhà, tâm phân vân đi hay ở"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Có một người bảy lần xuất gia rồi bảy lần hoàn tục, chỉ vì cái tâm hễ no thì chán khất thực, hễ đói thì nhớ nhà. Chúng Tăng đặt cho anh cái tên Cittahattha — "người bị tâm sai sử". Đến khi anh nhìn thấu sự vô thường và buông được chỗ bám víu, anh ở lại hẳn và chứng quả. [Đức Phật](/tra-cuu/duc-phat/) nhân đó nói hai câu Pháp Cú 38-39: **tâm còn chao động, tịnh tín còn lung lay thì trí tuệ chưa thể tròn đầy; ngược lại, tâm đã hết rỉ dục, hết bị sân đánh phá, vượt khỏi cả thiện lẫn ác, thì người tỉnh giác chẳng còn gì để sợ.**

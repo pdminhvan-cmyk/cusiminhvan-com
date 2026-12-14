@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 76 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti76"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Mong Cầu Lạc* (<span class="pali">Sukhapatthanāsutta</span>). Kinh nói: "Do hy vọng được ba lạc này, bậc Hiền trí hộ trì giới."

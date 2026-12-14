@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 11 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv11/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv11/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv11"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Voi* (<span class="pali">Nāgapetavatthu</span>). Ba người con bố thí nay "chói sáng rực rỡ"; cha mẹ "đã là những kẻ bỏn xẻn" nên "bị héo úa như là cây sậy bị quăng bỏ", giết nhau uống mủ và máu. Kệ kết: "người sáng trí nên tạo lập hòn đảo (chốn nương nhờ)".

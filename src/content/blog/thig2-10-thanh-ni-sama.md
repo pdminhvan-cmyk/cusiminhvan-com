@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 2.10 có kinh tương đương không?", a: "Không. /api/parallels của SuttaCentral không ghi bài tương đương nào cho Thig 2.10." }
 source: "SuttaCentral - Therīgāthā 2.10 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ Thánh ni Sāmā kể chuyện tu chưa thành: "đã đi ra khỏi trú xá bốn lần, năm lần"; rồi "đêm thứ tám, kể từ lúc ấy tham ái đã được xóa sạch". Kệ khép lại Nhóm Hai.

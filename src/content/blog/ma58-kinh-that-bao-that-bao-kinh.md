@@ -16,6 +16,7 @@ faq:
   - { q: "Vì sao giác chi được gọi là báu?", a: "Kinh đặt hai hàng song song: bảy báu xuất hiện cùng vị vua chuyển luân, bảy giác chi xuất hiện cùng Như Lai. Kinh không giảng thêm, chỉ nêu phép so sánh ấy." }
 source: "CBETA T26 (Trung A-hàm), quyển 11, kinh số 58 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu SN46.42 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">七寶經</span> <span class="hanviet-inline">(thất bảo kinh)</span> (*Kinh Thất Bảo*). [Chuyển luân vương](/tra-cuu/chuyen-luan-thanh-vuong/) ra đời thì có bảy báu; [Như Lai](/tra-cuu/nhu-lai/) ra đời thì có bảy báu [giác chi](/tra-cuu/that-giac-chi/). Kinh ngắn, 182 chữ Hán, mở đầu phẩm Vương tương ưng. **Không có kinh Trung Bộ tương đương.**

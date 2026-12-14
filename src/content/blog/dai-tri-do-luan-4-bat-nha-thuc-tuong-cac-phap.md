@@ -16,6 +16,7 @@ faq:
   - { q: "Vì sao kệ nói thấy Bát-nhã cũng bị trói, không thấy cũng được giải thoát?", a: "Kệ khen Bát-nhã dùng nghịch ngữ: thấy Bát-nhã như một đối tượng để nắm giữ thì bị trói; không thấy nó như một vật thì được giải thoát. Luận gọi đó là việc hy hữu, như vật huyễn hóa thấy mà không thể thấy." }
 source: "CBETA, T25, no. 1509 (Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch); bản Việt HT. Thích Thiện Siêu (PDF hoangphap.org, Tập 1)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">知諸法實相慧，是般若波羅蜜</span> <span class="hanviet-inline">(tri chư pháp thật tướng tuệ, thị Bát-nhã Ba-la-mật)</span> Quyển 18 *Đại trí độ luận* định nghĩa Bát-nhã là tuệ biết thật tướng các pháp, giải vì sao Bồ-tát còn phiền não vẫn có thể thấy, và khép lại bằng bài kệ khen Bát-nhã đầy nghịch ngữ.

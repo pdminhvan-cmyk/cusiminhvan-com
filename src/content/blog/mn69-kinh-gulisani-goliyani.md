@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn69-hero-v1.webp"
 heroAlt: "Tôn giả Xá-lợi-phất khuyên các Tỷ-kheo trong rừng Trúc Lâm, nhân Tỷ-kheo Gulisāni sống ẩn cư — Kinh Gulisāni, MN69"
 source: "SuttaCentral — MN 69 (Goliyāni Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Vương Xá](/tra-cuu/rajagaha/), trong [Trúc Lâm](/tra-cuu/veluvana/), nhân Tỷ-kheo Gulissāni — một vị sống ở rừng núi nhưng hành động thô tháo — đến ở giữa Tăng chúng, [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) nói với các Tỷ-kheo về những pháp mà một vị sống ở rừng núi cần giữ khi về trú giữa chúng. Ngài nêu **mười tám pháp** (bản Việt gộp lại còn mười bảy): từ oai nghi bên ngoài — tôn trọng các đồng Phạm hạnh, khéo xử chỗ ngồi, giờ giấc vào làng, không lui tới các nhà, không trạo cử, không nói tạp nhạp, dễ nói và là thiện hữu — đến phòng hộ các căn, tiết độ ăn uống, cảnh giác, tinh tấn, [chánh niệm](/tra-cuu/chanh-niem/), thiền định, trí tuệ; và đỉnh cao là ba pháp phải trả lời được khi có người hỏi: thắng pháp–thắng luật, các tịch tịnh giải thoát vượt khỏi sắc và vô sắc, và [pháp thượng nhân](/tra-cuu/thuong-nhan-phap/). Mỗi pháp được nói theo cùng một khuôn: nếu thiếu thì bị người khác chê, cho nên cần phải tu tập. Cuối kinh, [Tôn giả Mục-kiền-liên](/tra-cuu/moggallana/) hỏi các pháp ấy chỉ dành cho vị ở rừng núi hay cả vị sống gần thôn làng; Tôn giả Xá-lợi-phất đáp: cả vị ở rừng núi, huống chi vị sống gần thôn làng.

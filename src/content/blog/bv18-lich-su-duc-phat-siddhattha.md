@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 18 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv18/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv18/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv18"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Siddhattha* (<span class="pali">Siddhattha&shy;buddha&shy;vaṁsa</span>). Đức Phật Siddhattha xuất hiện sau Đức Phật Dhammadassī, thuyết pháp ở Bhīmaratha và Vebhāra. Bồ Tát khi ấy là đạo sĩ khổ hạnh Maṅgala, dâng trái Jambu và được thọ ký còn chín mươi bốn kiếp.

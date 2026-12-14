@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 15.2 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag15.2/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag15.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Udāyī dùng cả bài kệ tán dương đức Phật như một con voi chúa: các đức nhã nhặn, không hại, niệm, tỉnh giác, tín, xả, tuệ là thân thể của Ngài; đi, đứng, nằm, ngồi đều định tĩnh; như sen không lấm nước; như lửa hết nhiên liệu thì tắt, Ngài sẽ viên tịch không còn lậu hoặc.

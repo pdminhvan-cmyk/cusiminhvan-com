@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd10). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Kinh Trước Khi Hoại Rã* (<span class="pali">Purābheda&shy;sutta&shy;niddesa</span>). Bài diễn giải thứ mười đi qua các câu kệ của Kinh Trước Khi Hoại Rã (Snp 4.10). Câu hỏi là: thấy thế nào, giữ giới thế nào thì được gọi là bậc an tịnh. Câu trả lời là một chân dung: không giận, không sầu quá khứ, không dính tương lai, hành xả, không nương tựa, không có gì là của mình.

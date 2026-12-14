@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma39/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 9. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 9, kinh số 39 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; SuttaCentral không ghi kinh tương đương"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">郁伽長者經</span> <span class="hanviet-inline">(uất (Úc, úc) già trưởng (trường, trướng) giả kinh)</span> (*Kinh Úc-già Trưởng Giả*, bản thứ hai) thuộc phẩm Vị Tằng Hữu Pháp. Sau khi [Đức Phật](/tra-cuu/duc-phat/) nhập [Niết-bàn](/tra-cuu/niet-ban/), trưởng giả Úc-già vẫn đại [bố thí](/tra-cuu/bo-thi/) dù tàu hàng vừa chìm. Các Trưởng lão nhờ [A-nan](/tra-cuu/ananda/) đến khuyên ông thôi. Ông đáp bằng ý nguyện của [Chuyển luân vương](/tra-cuu/chuyen-luan-thanh-vuong/) và kể các pháp mình có. **SuttaCentral không ghi kinh tương đương; không có kinh Trung Bộ tương đương.**

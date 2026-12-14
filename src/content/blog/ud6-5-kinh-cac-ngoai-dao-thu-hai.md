@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 6.5 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 33 (bản tiếng Phạn, bản Kanjur và bản Subashi)." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud6.5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Các Ngoại Đạo Thứ Hai* (<span class="pali">Dutiyanānātitthiyasutta</span>). Các ngoại đạo tranh cãi về tự ngã và thế giới; lời cảm hứng: "Họ bị chìm đắm xuống, Khi đang còn giữa dòng".

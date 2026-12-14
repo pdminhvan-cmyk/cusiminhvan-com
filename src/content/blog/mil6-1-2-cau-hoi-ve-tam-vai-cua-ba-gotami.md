@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.1.2, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.1.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Dâng Cúng Tấm Vải của Bà Gotamī* (<span class="pali">Gotami&shy;vattha&shy;dāna&shy;pañha</span>). Câu hỏi thứ hai Phẩm Đức Phật: bà Gotamī tự tay dệt vải dâng Phật, Phật bảo đem cúng Hội Chúng; phải chăng Tăng đáng cúng dường hơn Phật? Nagasena đáp: Phật làm vậy vì thương tưởng, để Hội Chúng được kính trọng sau khi Ngài tịch diệt, như cha khen con trước triều đình. Việc ấy không làm Tăng cao hơn Phật.

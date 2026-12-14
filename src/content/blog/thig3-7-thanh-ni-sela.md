@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 3.7 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 3.7 chỉ tương đương với Thi-ap 15 (Theri Apadana), chưa có bài trên site. API không liệt kê kinh nào trong Tương Ưng Tỳ-kheo-ni (SN 5) cho kệ này." }
 source: "SuttaCentral - Therigatha 3.7 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ác Nhân nói "Không có sự thoát ly ở thế gian"; Thánh ni Selā đáp: "Các dục như là gươm giáo, các uẩn như là cái thớt của chúng."

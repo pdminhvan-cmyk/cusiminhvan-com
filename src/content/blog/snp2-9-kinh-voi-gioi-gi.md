@@ -15,6 +15,7 @@ faq:
   - { q: "Snp 2.9 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Snp 2.9 tương đương một đoạn trong Jātaka 420 (Sumaṅgala). Bài Jātaka này chưa có trên site." }
 source: "Tam Tạng Pali - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp2.9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Với Giới Gì* (<span class="pali">Kiṃsīlasutta</span>) mở bằng câu hỏi "với giới gì, với sở hành gì" thì đạt "mục đích tối thượng". Câu trả lời là chân dung người học: "Nên có sự tôn kính các bậc trưởng thượng, không nên ganh tỵ", đến với thầy đúng lúc và "nghiêm chỉnh lắng nghe các lời đã được khéo nói."

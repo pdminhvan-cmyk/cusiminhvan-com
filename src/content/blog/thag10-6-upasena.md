@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 10.6 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag10.6/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag10.6/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Upasena vẽ ra nếp sống của vị tỳ khưu: ở nơi vắng, mặc y phấn tảo, khất thực tuần tự, vui với đồ tồi, ít muốn, ít nói như người câm, giữ giới bổn, biết đủ về ăn, tu chỉ và quán đúng lúc, tinh tấn liên tục cho đến khi lậu hoặc cạn.

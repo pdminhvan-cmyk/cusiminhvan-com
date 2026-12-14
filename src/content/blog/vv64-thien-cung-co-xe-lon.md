@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 64 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 64." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv64/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv64"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Cỗ Xe Lớn* (<span class="pali">Mahārathavimānavatthu</span>). Kệ kết của thiên tử: "người là bậc tốt hơn hay tương đương với đức Phật không được biết đến." Vị ấy đã cúng dường lên đức Phật Kassapa và nay vui sướng ở thành phố chư Thiên.

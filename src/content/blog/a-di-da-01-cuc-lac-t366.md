@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-a-di-da-01-hero-v3.webp"
 heroAlt: "Kinh A-di-đà bài 1 — chữ Hán 阿彌陀經, nhãn Đại Thừa"
 source: "CBETA, T12, no. 366 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">佛說阿彌陀經</span> <span class="hanviet-inline">(Phật thuyết A-di-đà kinh)</span> là kinh ngắn được tụng nhiều nhất trong truyền thống Tịnh độ ở Việt Nam. Bài 1 đi qua nửa đầu kinh: Đức Phật, không đợi ai hỏi, nói với Tôn giả [Xá-lợi-phất](/tra-cuu/sariputta/) về một thế giới ở phương Tây tên là **Cực Lạc**, nơi chúng sinh "không có các khổ, chỉ hưởng các vui". Kinh tả ao bảy báu, hoa sen lớn như bánh xe, chim hót thành tiếng pháp; rồi giải thích danh hiệu **A-di-đà**: ánh sáng vô lượng và thọ mạng vô lượng.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.5.2, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.5.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Hạn Chế Bao Tử* (<span class="pali">Udara&shy;saṁyata&shy;pañha</span>). Câu hỏi đối chọi: Phật dạy nên hạn chế ở bao tử, nhưng nói với Udāyi có khi Ngài ăn đầy bát. Nāgasena đáp: lời đầu dạy người còn phiền não, vì không tiết độ dẫn đến mọi điều ác như Devadatta; lời sau Phật nói về chính Ngài, như viên ngọc tinh khiết không cần mài.

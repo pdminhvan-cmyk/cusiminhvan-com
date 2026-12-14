@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja527). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-50.htm; Pāḷi Mahāsaṅgīti ja527 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Mỹ Nhân Ummādantī, Ja 527* (<span class="pali">Ummādantījātaka</span>). Chuyện thứ hai của Nhóm Năm Mươi Kệ Ngôn, 67 bài kệ. Vua xứ Sivi nhìn thấy nàng Ummādantī, vợ của quan Ahipāraka, và mất ăn mất ngủ. Vị quan nhiều lần xin dâng vợ cho vua; vua lần lượt từ chối: không làm việc xấu dù không ai biết, không đem khổ đau cho người khác, không hủy hoại đạo đức vì dục vọng. Phần cuối là ví dụ con bò đầu đàn và mười kệ khuyên "hãy hành xử đúng pháp".

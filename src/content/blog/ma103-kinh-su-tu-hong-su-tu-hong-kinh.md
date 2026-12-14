@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma103-hero-v1.webp"
 heroAlt: "Đức Phật dạy chúng Tỳ-kheo cách rống tiếng rống sư tử tại xứ Câu-lâu — Kinh Sư Tử Hống, Trung A-hàm 103"
 source: "SuttaCentral — MA 103 師子吼經 (Taishō T26, tr. 590b–591b) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">師子吼經</span> <span class="hanviet-inline">(Sư Tử Hống kinh)</span> (*Kinh Sư Tử Hống*) là bài **Trung A-hàm 103** của Hán tạng, tương đương [Tiểu Kinh Sư Tử Hống (MN11)](/blog/mn11-tieu-kinh-su-tu-hong-culasihanada/). Tại xứ [Câu-lâu](/tra-cuu/kuru/), ở [Kiếm-ma-sắt-đàm](/tra-cuu/kammasadhamma/), [Đức Phật](/tra-cuu/duc-phat/) dạy chúng Tỳ-kheo cách "rống tiếng rống sư tử": chỉ trong giáo pháp này mới có [Sa-môn](/tra-cuu/sa-mon/) thứ nhất đến thứ tư, ngoài ra trống rỗng Sa-môn. Khi Dị học hỏi "dựa vào hành gì, lực gì, trí gì", câu đáp là **bốn pháp**: tin Đấng Tôn Sư, tin Pháp, tin giới đức thành mãn, và ái kính – phụng sự bạn đồng đạo. Nhưng Dị học cũng nhận đủ bốn pháp ấy, nên Thế Tôn phân định bằng **bảy điều gạn hỏi** về cứu cánh: cứu cánh chỉ dành cho người không dục, không nhuế, không si, không ái – thủ, có tuệ, không hiềm – tranh. Ngài chỉ ra hai thái cực [hữu kiến và vô kiến](/tra-cuu/huu-kien-phi-huu-kien/), **bốn thủ** ([dục thủ, giới thủ, kiến thủ, ngã thủ](/tra-cuu/thu-upadana/)), và vạch rằng ngoài giáo pháp này không ai đoạn được [ngã thủ](/tra-cuu/than-nga/) — chỉ [Như Lai](/tra-cuu/nhu-lai/) đoạn trọn cả bốn, truy về tận vô minh để chứng [Niết-bàn](/tra-cuu/niet-ban/).

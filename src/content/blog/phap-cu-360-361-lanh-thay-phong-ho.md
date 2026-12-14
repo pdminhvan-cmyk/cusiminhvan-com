@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 360-361 (Pañcabhikkhuvatthu); Chú giải Ph
 heroImage: "/images/posts/phap-cu-360-361-lanh-thay-phong-ho-hero-v1.webp"
 heroAlt: "Pháp Cú 360-361 - năm vị tỳ-kheo ngồi trước Đức Phật ở Kỳ Viên lắng nghe lời dạy về phòng hộ các căn"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Năm vị tỳ-kheo ở [Kỳ Viên](/tra-cuu/ky-vien/) tranh nhau xem căn ai giữ khó nhất. [Đức Phật](/tra-cuu/duc-phat/) dạy: **lành thay phòng hộ mắt, tai, mũi, lưỡi, thân, lời, ý; tỳ-kheo phòng hộ tất cả thoát được mọi khổ đau.**

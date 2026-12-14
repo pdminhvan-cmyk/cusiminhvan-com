@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.3.4, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.3.4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Hồi Hướng đến Quyến Thuộc Đã Quá Vãng* (<span class="pali">Pubbapetādisa&shy;pañha</span>). Vua hỏi hồi hướng cho quyến thuộc đã quá vãng có kết quả không. Nagasena: chỉ hạng ngạ quỷ sống nhờ vật thí của người khác nhận được, còn quả thì thí chủ luôn hưởng. Vua hỏi tiếp sao không hồi hướng được ác; Nagasena: ác ít ỏi, chỉ tác động người làm; thiện dồi dào vì tâm hoan hỷ làm nó lớn mãi.

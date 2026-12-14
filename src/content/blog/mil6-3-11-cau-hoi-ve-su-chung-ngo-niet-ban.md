@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.3.11, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.3.11/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Chứng Ngộ Niết Bàn* (<span class="pali">Nibbāna&shy;sacchikaraṇa&shy;pañha</span>). Vua hỏi: Niết Bàn không là quá khứ, hiện tại, vị lai, không được sanh lên, thì người thực hành chứng ngộ cái gì? Nāgasena: có cảnh giới Niết Bàn, người thực hành đúng chứng ngộ nó bằng tuệ. Ngài mô tả Niết Bàn qua bốn cảnh thoát nạn, rồi trình bày con đường: quán các hành như cục sắt nung, sinh nhàm chán, tâm lao vào sự không vận hành như người lạc lối thấy lối ra.

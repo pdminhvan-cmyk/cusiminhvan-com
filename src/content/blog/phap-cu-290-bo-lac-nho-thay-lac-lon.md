@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 290 (Attanopubbakammavatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-290-bo-lac-nho-thay-lac-lon-hero-v1.webp"
 heroAlt: "Pháp Cú 290 - Đức Phật ngồi trên đôi thuyền kết hoa giữa sông Hằng, hai bờ cờ lọng và hoa sen phủ mặt nước"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Sự tôn kính rực rỡ dành cho [Đức Phật](/tra-cuu/duc-phat/) ở hai bờ sông Hằng đến từ một việc nhỏ thuở xưa: nhổ cỏ, rải cát quanh tháp vị Độc Giác. Ngài dạy: **bậc trí sẵn lòng bỏ lạc nhỏ vì thấy được lạc lớn hơn.**

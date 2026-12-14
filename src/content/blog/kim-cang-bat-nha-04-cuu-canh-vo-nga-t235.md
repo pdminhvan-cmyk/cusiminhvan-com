@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-kim-cang-04-hero-v3.webp"
 heroAlt: "Kinh Kim Cang Bát-nhã bài 4 — chữ Hán 無我, nhãn Đại Thừa"
 source: "CBETA, T08, no. 235 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bài 4 về Kinh Kim Cang đi qua phần 15–19. Kinh nói người thọ trì kinh mà bị người khinh chê thì nghiệp xấu đời trước nhờ đó được tiêu. Rồi Tu-bồ-đề **hỏi lại đúng câu hỏi ban đầu** — tâm an trụ thế nào, hàng phục thế nào — và lần này câu trả lời đi sâu hơn: không chỉ không có chúng sinh được độ, mà **không có pháp nào gọi là phát tâm Bồ-đề**, không có pháp nào gọi là Bồ-tát. Phật nhắc lại lúc được Phật Nhiên Đăng thọ ký, và định nghĩa: "Như Lai là nghĩa *như* của các pháp". Bài kết bằng câu: tâm quá khứ, hiện tại, vị lai đều **không thể nắm bắt**.

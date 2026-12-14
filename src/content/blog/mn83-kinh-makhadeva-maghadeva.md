@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn83-hero-v1.webp"
 heroAlt: "Vua Maghadeva nhìn sợi tóc bạc trên tay người thợ cạo — Kinh Makhàdeva, MN83"
 source: "SuttaCentral — MN 83 (Maghadevasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại rừng xoài [Maghadeva](/tra-cuu/mithila/) ở Mithila, Đức Phật mỉm cười rồi kể cho [Tôn giả Ānanda](/tra-cuu/ananda/) nghe chuyện đời trước: vua Maghadeva thấy sợi tóc bạc đầu tiên liền coi đó là [thiên sứ](/tra-cuu/thien-su/) báo hiệu tuổi già, bèn trao ngôi cho con, xuất gia, tu [bốn Phạm trú](/tra-cuu/tu-vo-luong-tam/) và sanh lên Phạm thiên giới. Ông lập một "truyền thống tốt đẹp" được **84.000 đời vua** nối nhau giữ. [Vua Nimi](/tra-cuu/nimi/) là vị cuối cùng và đức hạnh nhất — được [Thiên chủ Sakka](/tra-cuu/sakka/) mời lên [cõi trời Ba mươi ba](/tra-cuu/tavatimsa/) nhưng chọn về Mithila giữ [Bố-tát](/tra-cuu/uposatha/); con ông là Kaḷāra Janaka không xuất gia, cắt đứt truyền thống. Cuối kinh Phật tiết lộ chính Ngài từng là Maghadeva, và nếp tu cũ chỉ đưa đến Phạm thiên, còn truyền thống Ngài lập **nay** mới đưa đến [Niết-bàn](/tra-cuu/niet-ban/): [Thánh đạo Tám ngành](/tra-cuu/bat-chanh-dao/).

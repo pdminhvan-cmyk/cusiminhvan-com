@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma29/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 7. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 7, kinh số 29 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu MN9, AN9.13, SA344 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">大拘絺羅經</span> <span class="hanviet-inline">(đại câu hi la kinh)</span> (*Kinh Đại Câu-hi-la*) là một cuộc hỏi đáp giữa hai vị đại đệ tử. [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) hỏi đi hỏi lại một câu: nhân điều gì mà [Tỳ-kheo](/tra-cuu/ty-kheo/) thành tựu [chánh kiến](/tra-cuu/chanh-kien/)? Tôn giả Đại Câu-hi-la đáp mười sáu cách, đi qua thiện và bất thiện, [bốn thực](/tra-cuu/tu-thuc/), [lậu](/tra-cuu/lau-hoac/), khổ và các chi [duyên khởi](/tra-cuu/duyen-khoi/). Kinh này **tương đương MN9 - [Kinh Chánh Tri Kiến](/blog/mn9-kinh-chanh-tri-kien-sammaditthi/)**.

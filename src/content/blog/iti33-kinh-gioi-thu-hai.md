@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 33 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti33"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Giới Thứ Hai* (<span class="pali">Dutiyasīlasutta</span>). Kinh là mặt ngược của Iti 32: hai pháp đưa lên cõi trời là "Giới hiền thiện và Kiến hiền thiện".

@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma145-hero-v2.webp"
 heroAlt: "Tôn giả A-nan đối đáp đại thần Vũ Thế tại công trường thành Vương xá sau khi Phật diệt độ — Kinh Cù-mặc Mục-kiền-liên, MA145"
 source: "SuttaCentral — Trung A-hàm 145 (瞿默目揵連經), Hán Taishō T26 no.26 (T 0653c–0656a), dịch Đông Tấn Cù-đàm Tăng-già-đề-bà; bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bài kinh <span class="han">瞿默目揵連經</span> <span class="hanviet-inline">(Cù-mặc Mục-kiền-liên kinh)</span> (tương đương [MN108](/blog/mn108-kinh-gopaka-moggallana-gopakamoggallana/)) diễn ra **sau khi Đức Phật Bát-niết-bàn chưa bao lâu**, tại [Trúc lâm Ca-lan-đà](/tra-cuu/veluvana/) thành [Vương xá](/tra-cuu/vuong-xa/). Bà-la-môn [Cù-mặc Mục-kiền-liên](/tra-cuu/gopaka-moggallana/) rồi đại thần [Vũ Thế](/tra-cuu/vassakara/) hỏi Tôn giả [A-nan](/tra-cuu/ananda/): có Tỳ-kheo nào sánh ngang Sa-môn Cù-đàm, hay được chỉ định làm chỗ nương tựa sau khi Ngài diệt độ không? A-nan đáp: không một ai — vì [Pháp là chỗ nương tựa](/tra-cuu/dhamma-la-cho-nuong-tua/), vận hành qua giới bổn và ngày [Bố-tát](/tra-cuu/uposatha/). Chúng Tăng chỉ tôn kính vị hội đủ **mười pháp đáng tôn kính**. Cuối bài, A-nan phân biệt thứ thiền tứ Phật tán thán (bốn thiền ly dục) với thứ thiền bị bốn triền cái chi phối mà Ngài không tán thán, rồi xác nhận giải thoát của Như Lai và của [A-la-hán](/tra-cuu/a-la-han/) không sai biệt.

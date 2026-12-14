@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma165-hero-v1.webp"
 heroAlt: "Tôn giả Tam-di-đề bên hồ Ôn tuyền lúc tảng sáng, một thiên thần phát sáng hiện đến — Kinh Ôn Tuyền Lâm Thiên, MA165"
 source: "SuttaCentral — MĀ 165 (溫泉林天經, Trung A-hàm 165), Hán tạng Taishō T26 (0696b24–0698c02), dịch giả Cù-đàm Tăng-già-đề-bà (Gautama Saṅghadeva); bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Vương Xá (Rājagaha)](/tra-cuu/rajagaha/), Tôn giả [Tam-di-đề (Samiddhi)](/tra-cuu/samiddhi/) ra hồ nước nóng Ôn tuyền tắm lúc tảng sáng thì gặp một thiên thần rực rỡ hỏi: thầy có thuộc **bài kệ Bạt-địa-la-đế** (Nhất Dạ Hiền Giả) không? Cả hai đều không thuộc, nên thiên thần khuyên đến [Đức Phật](/tra-cuu/duc-phat/) mà học. Sau đó Phật cho biết vị ấy tên **Chánh Điện**, tướng quân cõi trời Tam thập tam thiên. Phật đọc bài kệ — đừng nghĩ quá khứ, chớ mong tương lai, chỉ quán pháp hiện tại, ngày đêm tinh tấn — rồi **đứng dậy vào tịnh thất**, không giảng rộng. Chúng Tỳ-kheo bèn thỉnh Tôn giả [Đại Ca-chiên-diên (Mahākaccāna)](/tra-cuu/mahakaccana/). Sau khi trách khéo bằng ảnh dụ "bỏ gốc thân tìm nhánh lá", Ngài khai triển bài kệ thành **sáu cách quán** — ba thời (quá khứ, vị lai, hiện tại), mỗi thời một vế "rơi vào" và một vế "thoát khỏi" — ngay nơi [sáu căn và sáu trần](/tra-cuu/sau-xuc-xu/). Nghe trình lại, Phật ấn khả: lời Ca-chiên-diên đúng y như Ngài sẽ giảng.

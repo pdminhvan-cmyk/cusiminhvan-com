@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 82 (Kāṇamātāvatthu); Chú giải Pháp
 heroImage: "/images/posts/phap-cu-82-bac-tri-nghe-phap-tam-trong-nhu-ho-sau-hero-v1.webp"
 heroAlt: "Pháp Cú 82 — mặt hồ sâu phẳng lặng trong vắt giữa núi non, ẩn dụ tâm bậc trí nghe chánh pháp"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Nàng Kāṇā mất chồng vì bốn lần làm bánh đem về nhà chồng đều bị cúng hết cho chư Tăng khất thực; uất ức, nàng gặp vị Tỳ-kheo nào là chửi rủa. [Đức Phật](/tra-cuu/duc-phat/) tự thân đến nhà mẹ nàng tại [Xá-vệ](/tra-cuu/savatthi/), hỏi nhẹ vài câu cho nàng tự thấy lỗi mình, rồi thuyết pháp — cơn giận đục ngầu lắng xuống, nàng chứng quả Dự lưu. Ngài nói kệ Pháp Cú 82: **như hồ nước sâu trong vắt không gợn, bậc trí nghe chánh pháp thì tâm trở nên thanh tịnh.**

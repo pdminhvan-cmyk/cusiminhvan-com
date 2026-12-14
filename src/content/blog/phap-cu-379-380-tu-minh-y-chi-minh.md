@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 379-380 (Naṅgalakulattheravatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-379-380-tu-minh-y-chi-minh-hero-v1.webp"
 heroAlt: "Pháp Cú 379-380 - vị tỳ-kheo đứng dưới gốc cây nhìn chiếc khố rách và cái cày treo trên cành"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trưởng lão Thợ Cày mỗi lần chán nản lại ra gốc cây nhìn chiếc khố rách và cái cày cũ để tự răn, rồi chứng quả [A-la-hán](/tra-cuu/a-la-han/). [Đức Phật](/tra-cuu/duc-phat/) dạy: **tự mình chỉ trích mình, tự mình dò xét mình; tự mình y chỉ mình, hãy tự điều phục như khách buôn điều phục ngựa hiền.**

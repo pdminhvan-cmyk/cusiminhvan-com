@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 26 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv26/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv26/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv26"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Sunandā* (<span class="pali">Suniddāvimānavatthu</span>). Nàng tiên kể: "Người ta đã biết về tôi là ‘Sunandā,’ nữ cư sĩ ở thành Rājagaha, được đầy đủ đức tin và giới hạnh, luôn luôn thích thú việc san sẻ." Pāḷi Mahāsaṅgīti ghi tên nàng là Suniddā.

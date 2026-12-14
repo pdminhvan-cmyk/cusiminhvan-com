@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 2.9 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps2.9/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps2.9/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps2.9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Lực* (<span class="pali">Bala&shy;kathā</span>). Chuyên luận mở bằng đoạn kinh về năm lực, rồi nói thêm: thật ra có 68 lực. Luận đi qua từng lực, từ tín lực, lực hổ thẹn, lực chỉ tịnh, đến mười lực của bậc lậu tận và mười Như Lai lực, và kết bằng định nghĩa chung: lực là cái không dao động.

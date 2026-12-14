@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 32 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv32/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv32/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv32"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Người Thợ Săn Thú* (<span class="pali">Migaluddakapetavatthu</span>). Ngạ quỷ "chói sáng với các loại dục lạc vào ban đêm, và chịu đựng khổ hình vào ban ngày". Lúc sống là thợ săn ở Rājagaha; người bạn cư sĩ khuyên mãi không được, bèn đề nghị: "Nếu bạn giết hại các sanh mạng vào ban ngày, thì bạn hãy có sự tự kiềm chế vào ban đêm."

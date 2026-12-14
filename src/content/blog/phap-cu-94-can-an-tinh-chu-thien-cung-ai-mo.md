@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 94 (Mahākaccāyanattheravatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-94-can-an-tinh-chu-thien-cung-ai-mo-hero-v1.webp"
 heroAlt: "Pháp Cú 94 — một vị tỳ-kheo an tịnh ngồi giữa chúng hội, chư thiên rải hoa cung kính"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trong một buổi [Đức Phật](/tra-cuu/duc-phat/) thuyết pháp ở Pubbārāma (Đông Phương Tự), Thiên chủ Đế Thích cùng chư thiên hai cõi trời đến lễ Phật. Giữa đám đông, vua trời đưa mắt tìm cho bằng được một vị trưởng lão — rồi khi thấy, ông ôm lấy chân Ngài mà cung kính. Các tỳ-kheo khó chịu vì thấy Đế Thích "thiên vị". [Đức Phật](/tra-cuu/duc-phat/) dạy: người đã hộ trì được các căn thì trời và người đều tôn quý — rồi Ngài nói kệ Pháp Cú 94: **ai thuần phục các căn như người đánh xe khéo điều phục ngựa, đã trừ ngã mạn và sạch lậu hoặc, bậc ấy đến [chư thiên](/tra-cuu/sakka/) cũng ái mộ.**

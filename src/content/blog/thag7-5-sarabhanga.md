@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 7.5 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag7.5/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag7.5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Sarabhaṅga kể tên mình có từ việc bẻ sậy làm cốc, nay giữ giới học của đức Gotama nên không bẻ nữa. Nhờ lời bậc Thượng Thiên, Ngài thấy rõ căn bệnh trước đây không thấy; con đường bảy vị Phật đã đi, bốn Chân Lý, đưa đến chỗ khổ dừng.

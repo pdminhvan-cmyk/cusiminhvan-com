@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 1.31-1.40 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag1.31 đến thag1.40/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag1.31-1.40/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Phẩm thứ tư của Nhóm Một gồm Gabbharatīriya, Suppiya, Sopāka, Posiya, Sāmaññakāni, hai vị Kumāputta, Gavampati, Tissa và Vaḍḍhamāna. Có câu kệ từ bi như tình cha mẹ với con một, lời nhắc về việc du hành không thiền định, và hình ảnh như bị lửa cháy trên đầu.

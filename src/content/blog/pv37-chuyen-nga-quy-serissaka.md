@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 37 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv37/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv37/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv37"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Serissaka* (<span class="pali">Serīsakapetavatthu</span>). Đoàn xe thương buôn lạc giữa sa mạc gặp Thiên cung của Dạ-xoa: "Tôi chính là Dạ-xoa tên Serissaka, sống ở sa mạc, là người canh giữ đầm cát." Xưa ông là vua Pāyāsi xứ Kosala, "người có quan điểm hư vô", được Kumārakassapa giảng pháp nên giữ năm giới. Ông hiện ra cứu đoàn xe chỉ vì một người: thợ cạo Sambhava, "Đúng vậy, chớ khinh chê người ấy, người ấy vô cùng tốt lành."

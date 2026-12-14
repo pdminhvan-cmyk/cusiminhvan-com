@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 3.8 có kinh tương đương không?", a: "Theo /api/parallels (số kệ SuttaCentral): kệ 582 tương đương Ja 461, Ja 538, Udanavarga 1, Pháp Cú Gandhari và các bản Pháp Cú Hán T 210, T 212, T 213; nhiều kệ khác gặp trong Ja 461; Mnd 6 nhắc lại kệ 583-587." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp3.8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Mũi Tên* (<span class="pali">Sallasutta</span>). Hai mươi bài kệ về cái chết và nỗi sầu. Mạng sống "ngắn ngủi, và nó bị gắn liền với khổ đau"; khóc than không giúp gì cho người đã mất. Người tầm cầu an lạc "nên nhổ lên mũi tên của mình".

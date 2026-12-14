@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 177 (Asadisadānavatthu); Chú giải Pháp
 heroImage: "/images/posts/phap-cu-177-keo-kiet-khong-sinh-thien-bac-tri-tuy-hy-bo-thi-hero-v1.webp"
 heroAlt: "Pháp Cú 177 — cuộc đại thí vô song của vua Ba-tư-nặc tại Kỳ Viên, voi che lọng trắng cho chư Tăng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vua Ba-tư-nặc và dân thành [Xá-vệ](/tra-cuu/savatthi/) ganh nhau cúng dường [Đức Phật](/tra-cuu/duc-phat/), đến lượt thứ bảy nhà vua tổ chức một cuộc bố thí lộng lẫy chưa từng có — về sau gọi là *cuộc đại thí vô song*. Hai vị đại thần chứng kiến: một người tiếc của, một người hoan hỷ. Nhân đó Đức Phật nói **Pháp Cú 177**: kẻ keo kiệt không sinh thiên, kẻ ngu không tán thán việc cho đi, còn bậc trí tùy hỷ bố thí nên an vui đời sau.

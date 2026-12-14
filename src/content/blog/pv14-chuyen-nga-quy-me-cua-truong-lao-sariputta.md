@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 14 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv14/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv14/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv14"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Mẹ của Trưởng Lão Sāriputta* (<span class="pali">Sāriputtattheramātupetivatthu</span>). Nữ ngạ quỷ nói với Tôn giả Sāriputta: "Tôi là mẹ của ngài trong những kiếp sống khác trước đây". Tôn giả cùng các Tôn giả Moggallāna, Anuruddha, Kappina "thực hiện bốn liêu cốc", dâng Hội Chúng bốn phương và hồi hướng cho mẹ.

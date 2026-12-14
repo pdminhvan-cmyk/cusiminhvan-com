@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 1.4 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.4." }
 source: "SuttaCentral - Therīgāthā 1.4 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ thứ tư của *Trưởng Lão Ni Kệ* là của Thánh ni Tissā: học tập để không bị ràng buộc ngự trị, rồi "không còn lậu hoặc, cô hãy sống ở thế gian".

@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 3.3 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps3.3/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps3.3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps3.3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Sự Lãnh Hội* (<span class="pali">Abhisamaya&shy;kathā</span>). Chuyên luận ngắn theo lối vấn đáp. Lãnh hội Pháp nhờ tâm hay nhờ trí, tâm nào, thời nào? Câu trả lời: nhờ tâm và trí hiện tại ở sát-na Đạo siêu thế. Phần sau hỏi Đạo dứt bỏ phiền não của thời nào, và trả lời bằng ví dụ chặt gốc cây non.

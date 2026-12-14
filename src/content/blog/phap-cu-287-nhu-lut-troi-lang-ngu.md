@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 287 (Kisāgotamīvatthu); Chú giải Pháp C
 heroImage: "/images/posts/phap-cu-287-nhu-lut-troi-lang-ngu-hero-v1.webp"
 heroAlt: "Pháp Cú 287 - người mẹ trẻ Kisāgotamī trở về trước Đức Phật, tay không, sau lưng là ngôi làng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kisāgotamī đi khắp làng không tìm được nhà nào chưa từng có người chết. [Đức Phật](/tra-cuu/duc-phat/) dạy: **người tâm đắm say con cái, súc vật sẽ bị tử thần bắt đi như lũ lớn cuốn trôi ngôi làng đang ngủ.**

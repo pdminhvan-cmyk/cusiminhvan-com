@@ -15,6 +15,7 @@ faq:
   - { q: "Ví dụ nước biển và gió trong Khởi tín luận nói gì?", a: "Nước biển gặp gió thì dậy sóng; tướng nước và tướng gió không rời nhau nhưng nước không phải tánh động. Gió ngừng thì sóng lặng mà tánh ướt không mất. Tâm thanh tịnh cũng vậy: vô minh diệt thì tương tục diệt, nhưng trí tánh không hoại." }
 source: "CBETA, T32, no. 1666 (Bồ-tát Mã Minh tạo, Ngài Chân Đế dịch) · Việt: Chân Hiền Tâm dịch và giải (thientruclam.info)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">依如來藏故有生滅心</span> <span class="hanviet-inline">(y Như Lai tạng cố hữu sinh diệt tâm)</span> Môn sinh diệt bắt đầu bằng A-lê-da thức, nơi cái không sinh diệt và cái sinh diệt hòa hợp. Thức ấy có hai nghĩa: giác và bất giác. Luận dùng hai hình ảnh nổi tiếng: biển nổi sóng vì gió vô minh, và người lạc đường vì nương phương hướng mà mê.

@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 7.1 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 7.1 không có kinh tương đương được ghi nhận." }
 source: "SuttaCentral - Therigatha 7.1 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Nghe lời chỉ dạy của vị ni Paṭācārā, Thánh ni Uttarā "đã rửa sạch hai bàn chân rồi đã ngồi xuống ở một góc"; qua ba canh đêm, Ngài nói: "Tôi có ba Minh, không còn lậu hoặc."

@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 20 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv20/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv20/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv20"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Cullaseṭṭhi* (<span class="pali">Cūḷaseṭṭhipetavatthu</span>). Ngạ quỷ trần truồng kể: lúc sống "bủn xỉn, không bố thí". Con gái cúng các Bà-la-môn cho ông, nhưng "họ không xứng đáng với sự cúng dường". Nhà vua cúng dường "đức Phật và hội chúng" rồi hồi hướng, ông trở thành "vị Dạ-xoa, đạt được thần thông tối thắng".

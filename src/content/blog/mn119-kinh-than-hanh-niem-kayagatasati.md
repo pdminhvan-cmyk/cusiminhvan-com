@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn119-hero-v1.webp"
 heroAlt: "Vị Tỷ-kheo ngồi kiết già an trú niệm nơi thân, theo dõi hơi thở dưới gốc cây trong rừng vắng — Kinh Thân Hành Niệm, MN119"
 source: "SuttaCentral — MN 119 (Kāyagatāsati Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại tịnh xá [Cấp Cô Độc](/tra-cuu/anathapindika/) ở [Sāvatthī](/tra-cuu/savatthi/), một số đông Tỷ-kheo tán thán với nhau rằng **thân hành niệm** (<span class="deva" lang="pi-Deva">कायगतासति</span> *kāyagatāsati* — niệm hướng về thân) tu tập viên mãn thì có quả lớn; [Đức Phật](/tra-cuu/duc-phat/) nghe được, liền giảng trọn pháp ấy. Ngài nêu **sáu nhóm cách quán thân** — [niệm hơi thở](/tra-cuu/niem-hoi-tho/), bốn oai nghi, tỉnh giác, quán ba mươi mốt thể trược, quán [bốn đại](/tra-cuu/tu-dai/), và chín pháp quán tử thi — rồi thêm **bốn bậc [thiền](/tra-cuu/thien-jhana/)** làm chỗ an trú của niệm thân. Ai tu tập sung mãn thì mọi thiện pháp "minh phần" đều nhiếp vào nội tâm như trăm sông đổ về biển, [Ma vương](/tra-cuu/ma-vuong/) không tìm được chỗ hở, và tâm có thể hướng đến bất cứ thắng trí nào. Kinh khép lại bằng **mười công đức**, đỉnh cao là [lậu tận](/tra-cuu/lau-hoac/) — tâm giải thoát và tuệ giải thoát ngay trong hiện tại.

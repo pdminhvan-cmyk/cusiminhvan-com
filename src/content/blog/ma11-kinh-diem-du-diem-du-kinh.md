@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma11/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 3. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 3, kinh số 11 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN3.100 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">鹽喻經</span> <span class="hanviet-inline">(diêm (diễm) dụ kinh)</span> (*Kinh Diêm Dụ*, kinh ví dụ nắm muối) mở đầu phẩm Nghiệp tương ứng của Trung A-hàm. [Đức Phật](/tra-cuu/duc-phat/) bác bỏ lối nghĩ máy móc rằng làm bao nhiêu thì chịu đúng bấy nhiêu: nếu thế thì không ai tu phạm hạnh để dứt khổ được. Cùng một [nghiệp](/tra-cuu/nghiep/) bất thiện, người không tu thân, giới, tâm, tuệ thì đọa [địa ngục](/tra-cuu/dia-nguc/); người có tu thì chỉ chịu quả nhẹ ngay đời này. Kinh tương đương AN3.100 trong Tăng Chi Bộ; **không có kinh Trung Bộ tương đương**.

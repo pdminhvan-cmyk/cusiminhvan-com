@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 1.7 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Udānavarga 33 (Phạn, Tạng), các bản Hán T 212.34, T 213.33; Nettippakaraṇa có nhắc." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Ajakalāpaka* (<span class="pali">Ajakalāpakasutta</span>). Giữa đêm mưa, một Dạ-xoa gào lên để dọa Đức Phật: "Này Sa môn, có con quỷ cho Ông". Lời cảm hứng: "Ðã đạt được bờ kia, Vị ấy vượt qua được, Ác quỷ yêu ma này."

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil8, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Đoạn Kết* (<span class="pali">Nigamana</span>). Đoạn kết khép lại toàn bộ Milinda Vấn Đạo. Văn bản tổng kết số câu hỏi, kể lại đại địa rúng động khi cuộc vấn đáp xong, vua Milinda quy y Tam Bảo, dựng tu viện dâng Trưởng lão Nagasena, rồi trao ngôi cho con, xuất gia và chứng quả A-la-hán. Cuối cùng là kệ ca ngợi trí tuệ và lời hồi hướng của người chép sách.

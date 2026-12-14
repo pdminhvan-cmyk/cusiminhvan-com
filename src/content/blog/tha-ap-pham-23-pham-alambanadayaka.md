@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap223 đến tha-ap232, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap223 đến tha-ap232 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap223 đến tha-ap232"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Ālambaṇadāyaka (Tha-ap 223-232)* (<span class="pali">Ālambaṇadāyakavagga</span>). Phẩm thứ hai mươi ba của phần Trưởng Lão (Ālambaṇadāyakavagga), gồm 10 ký sự (Tha-ap 223-232): vật tựa lưng, mảnh da thú, lát thịt, vòng rào bảo vệ, nhà sưởi cho người bệnh, hoa aṅkola, vòng hoa vàng, cúng dường cội Bồ Đề, vòng hoa của người làm tràng hoa và một lần đảnh lễ.

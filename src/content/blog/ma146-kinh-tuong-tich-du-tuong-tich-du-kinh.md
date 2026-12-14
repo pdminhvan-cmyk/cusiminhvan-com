@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma146-hero-v1.webp"
 heroAlt: "Người thợ săn voi lần theo dấu chân lớn trong rừng — Kinh Tượng Tích Dụ, MA146"
 source: "SuttaCentral — MĀ 146 (象跡喻經, Tượng Tích Dụ Kinh), Taishō T01 no.26, tr. 656a–658a (Chương 12 梵志品) + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Xá-vệ](/tra-cuu/savatthi/), rừng Thắng Lâm — [vườn Cấp Cô Độc](/tra-cuu/anathapindika/), du sĩ [Ti-lô](/tra-cuu/pilotika/) khoe với [Bà-la-môn Sanh Văn](/tra-cuu/janussoni/) rằng nhờ đọc được **bốn cú nghĩa** (bốn hạng luận sĩ — Sát-lị, Bà-la-môn, Cư sĩ, Sa-môn — đến gặp Phật mà không dám hỏi) ông đã chắc Phật là [Như Lai](/tra-cuu/nhu-lai/). Ví như thợ săn thấy [dấu chân voi](/tra-cuu/dau-chan-voi/) to thì tin có voi lớn. Sanh Văn tìm đến thuật lại, và Phật bảo thí dụ ấy *chưa trọn vẹn*: thợ săn giỏi không vội tin một dấu chân, phải lần tới khi thấy chính con voi. Con đường ấy là [giới](/tra-cuu/thien-jhana/), bốn [thiền](/tra-cuu/thien-jhana/) rồi [lậu tận trí](/tra-cuu/lau-hoac/); chỉ ở chặng cuối mới "lấy đây làm cứu cánh", và Sanh Văn xin [quy y](/tra-cuu/tam-bao/) trọn đời. Bản Hán <span class="han">象跡喻經</span> <span class="hanviet-inline">(tượng tích dụ kinh)</span>, tương đương [MN27](/blog/mn27-tieu-kinh-du-dau-chan-voi-culahatthipadopama/).

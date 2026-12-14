@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja529). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-60.htm; Pāḷi Mahāsaṅgīti ja529 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Phật Độc Giác Soṇaka, Ja 529* (<span class="pali">Soṇakajātaka</span>). Chuyện đầu của Nhóm Sáu Mươi Kệ Ngôn, 67 bài kệ theo bản Việt. Vua Arindama xứ Kāsi tìm người bạn thuở chơi đất cát là Soṇaka, gặp vị ấy đang tham thiền dưới gốc sāla. Soṇaka kể tám điều tốt đẹp của vị tỳ khưu không tài sản, không nhà cửa, và ví dụ con quạ bám thây voi trôi ra biển. Nhà vua trao ngôi cho con là Dīghāvu và xuất gia trong ngày.

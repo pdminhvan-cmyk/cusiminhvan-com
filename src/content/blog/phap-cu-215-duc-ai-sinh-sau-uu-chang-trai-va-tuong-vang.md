@@ -10,6 +10,7 @@ source: "SuttaCentral - Dhammapada 215 (Anitthigandhakumāravatthu); Chú giải
 heroImage: "/images/posts/phap-cu-215-duc-ai-sinh-sau-uu-chang-trai-va-tuong-vang-hero-v1.webp"
 heroAlt: "Pháp Cú 215 - chàng trai Anitthigandha ngồi buồn bã, bên cạnh là pho tượng thiếu nữ bằng vàng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Anitthigandha chỉ chịu cưới cô gái đẹp như tượng vàng; người ấy được tìm thấy nhưng mất trên đường về, chàng sầu như núi đè. Pháp Cú 215: **dục ái sinh sầu ưu, dục ái sinh sợ hãi; ai thoát khỏi dục ái, không sầu, đâu sợ hãi?**

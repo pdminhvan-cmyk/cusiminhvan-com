@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja542). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/TTPV/34_Ja_III.pdf; Pāḷi Mahāsaṅgīti ja542 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Đường Hầm Vĩ Đại (phần 2), Ja 542b* (<span class="pali">Umaṅgajātaka</span>). Phần cuối của chuyện (kệ 5940-6111). Bị vây ở Pañcāla, vua Vedeha hoảng sợ và cầu cứu; Mahosadha nhắc lại lời can trước, rồi hứa "xin chớ sợ hãi" và đưa vua ra theo đường hầm, xuống thuyền về nước. Ở lại đối mặt vua Cūḷanī, Mahosadha cho biết hoàng gia Pañcāla cũng đã ở bên Vedeha, chỉ đường hầm, từ chối bỏ chủ để nhận thưởng. Đoạn cuối là câu hỏi của nữ du sĩ Bherī về việc hiến người cho thủy thần, và kệ kết nhận diện các nhân vật.

@@ -16,6 +16,7 @@ faq:
   - { q: "MA121 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral: SN8.7 (Tương Ưng Bộ), EA32.5 (Tăng Nhất A-hàm), SA1212 (Tạp A-hàm), T61, T62, T63 và hai bản SF16, SF73. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 29, kinh số 121 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">請請經</span> <span class="hanviet-inline">(thỉnh thỉnh kinh)</span> (*Kinh Thỉnh Tỉnh*). Ngày rằm [tự tứ](/tra-cuu/tu-tu/), Phật tự nhận là vô thượng y vương và gọi các tỳ-kheo là con chân chánh. Tôn giả Xá-lợi-phất thỉnh Phật chỉ lỗi; Phật khen trí tuệ Tôn giả và chứng nhận năm trăm vị. Tôn giả Bàng-kỳ-xá nói kệ tán thán.

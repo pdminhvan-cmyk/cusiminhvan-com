@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma173-hero-v1.webp"
 heroAlt: "Tôn giả Phù-di ngồi trên giường giảng cho vương tử Kỳ-bà-tiên-na trong vương phủ, bên hình ảnh vắt sữa nơi vú bò và ép hạt mè lấy dầu — Kinh Phù-di, MA173"
 source: "Trung A-hàm 173, Kinh Phù-di (浮彌經) — Hán dịch Đông Tấn, Tam tạng Cù-đàm Tăng-già-đề-bà (Gautama Saṅghadeva), Taishō T26, tr. 709c–711b; bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [thành Vương Xá](/tra-cuu/rajagaha/), [rừng Trúc Lâm](/tra-cuu/veluvana/) (vườn Ca-lan-đa), buổi sáng [Tôn giả Phù-di](/tra-cuu/bhumija/) đổi ý không vào thành khất thực mà đến nhà [vương tử Kỳ-bà-tiên-na (Jayasena)](/tra-cuu/jayasena/). Vương tử hỏi: có [Sa-môn](/tra-cuu/sa-mon/), Bà-la-môn nói rằng dù **ước nguyện theo bốn cách** (có, không, vừa có vừa không, chẳng phải có chẳng phải không) mà tu hành phạm hạnh một cách chân chánh thì **tất chứng quả** — vậy Tôn sư của ngài dạy gì? Phù-di đáp theo ý [Đức Phật](/tra-cuu/duc-phat/): điều ấy có thể Thế Tôn đã nói như vậy. Vương tử tán thán, mời thọ trai; Phù-di thuyết pháp rồi về trình lại. Thế Tôn không bác, chỉ hỏi vì sao ngài không đem **bốn ví dụ** ra nói, rồi giảng rõ: kẻ **tà kiến** tu tà vạy thì như vắt sừng bò, khuấy nước lã, ép cát, dùi củi ướt — tay trắng; kẻ **[chánh kiến](/tra-cuu/chanh-kien/)** tu chân chánh thì như vắt vú bò, khuấy lạc, ép mè, dùi củi khô — ắt thành. Nghe xong, Tôn giả Phù-di và các Tỳ-kheo hoan hỷ phụng hành.

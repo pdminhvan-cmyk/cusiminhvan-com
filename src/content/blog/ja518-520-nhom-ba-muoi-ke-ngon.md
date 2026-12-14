@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja518 đến ja520). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-30b.htm; Pāḷi Mahāsaṅgīti ja518 đến ja520 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Ba Mươi Kệ Ngôn, Ja 518-520* (<span class="pali">Tiṁsanipāta</span>). Phần cuối Nhóm Ba Mươi Kệ Ngôn, 112 bài kệ. Rồng chúa Paṇḍaraka tiết lộ bí mật cho một người lõa thể và suýt mất mạng; nàng Sambulā giữ lòng với người chồng bệnh giữa rừng; và thần cây Tinduka nhắc một nhà vua xao lãng đi nghe tiếng than của dân.

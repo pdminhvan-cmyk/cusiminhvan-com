@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 4.10 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T212, T213 và Udānavarga 32 (phẩm Tỳ-kheo)." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Sāriputta An Tịnh* (<span class="pali">Sāriputtaupasamasutta</span>), kinh cuối phẩm Meghiya. Tôn giả Sāriputta ngồi "quán sát sự an tịnh của mình". Lời cảm hứng: "Tỷ-kheo tâm an tịnh, Chặt đứt dây sanh tử".

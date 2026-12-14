@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 10.5 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag10.5/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag10.5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Kappa quán thân là bọc đầy vật ghê tởm, buộc bằng gân, trét bằng thịt, bọc bằng da, luôn rỉ chất hôi. Thân bị vô minh, triền cái, tham ái trói buộc, bị nghiệp đẩy đi rồi tiêu hoại. Kẻ phàm cho là của tôi thì tái sanh; ai tránh nó như tránh rắn dơ thì đạt Niết Bàn.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Phối Hợp Cách Truyền Đạt (phần 14)* (<span class="pali">Hāra&shy;sampāta</span>). Phần 14 là mục 7-15 của bản Việt: giải kinh bốn hạng người. Người đi xuôi dòng thân cận các dục và làm ác, bị ba dòng chảy (thân kiến, hoài nghi, bám víu giới và phận sự) đưa đi tái sanh trong Tam Giới; người đi ngược dòng dứt các ô nhiễm đi chung với tà kiến; người đứng vững dứt năm ràng buộc thuộc hạ phần; người đến bờ kia là vị A-la-hán. Sau đó là đủ mười sáu cách truyền đạt.

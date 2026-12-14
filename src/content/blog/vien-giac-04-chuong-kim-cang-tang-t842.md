@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-vien-giac-04-hero-v1.webp"
 heroAlt: "Kinh Viên Giác phần 4/12 - chữ Hán 金剛藏章, cảnh thiên nhiên tĩnh lặng, nhãn Đại Thừa"
 source: "CBETA, T17, no. 842 (Phật-đà-đa-la dịch) · Bản Việt HT. Thích Thanh Từ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">金剛藏章</span> <span class="hanviet-inline">(Kim Cang Tạng chương)</span> Bồ-tát Kim Cang Tạng nêu ba câu nghi gai góc: nếu chúng sanh vốn thành Phật, sao còn vô minh? Nếu vô minh vốn có, sao nói vốn thành Phật? Và chư Phật có bao giờ mê lại không? Phật không trả lời theo kiểu lý luận, mà chỉ ra rằng chính cái tâm đang xoay vòng mới sinh ra những câu hỏi ấy. Rồi Ngài đưa ví dụ vàng: đã luyện thành vàng thì không trở lại thành quặng.

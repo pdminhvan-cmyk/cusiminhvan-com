@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 110 (Saṅkiccasāmaṇeravatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-110-mot-ngay-co-gioi-co-thien-hon-tram-nam-pha-gioi-hero-v1.webp"
 heroAlt: "Pháp Cú 110 — chú sa-di nhỏ tuổi ngồi an định giữa rừng, bọn cướp buông gươm quỳ xuống"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ba mươi vị tỳ-kheo vào rừng hành thiền, bị một ông lão phản bội dẫn 500 tên cướp đến bắt một người làm vật tế thần. Cả ba mươi vị tranh nhau đi chết thay, cuối cùng chú sa-di Saṅkicca bảy tuổi — đã chứng [A-la-hán](/tra-cuu/a-la-han/) ngay khi dao cạo chạm tóc — xin đi thế. Chú ngồi nhập định, lưỡi kiếm của tướng cướp cong gãy không chạm nổi vào người. Cả 500 tên buông gươm xin xuất gia. [Đức Phật](/tra-cuu/duc-phat/) dạy kệ Pháp Cú 110: **sống trăm năm mà phá giới, không định tâm, chẳng bằng một ngày sống có giới, có thiền định.**

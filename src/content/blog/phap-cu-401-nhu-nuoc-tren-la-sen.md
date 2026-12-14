@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 401 (Uppalavaṇṇāttherīvatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-401-nhu-nuoc-tren-la-sen-hero-v1.webp"
 heroAlt: "Pháp Cú 401 - giọt nước lăn trên lá sen, hình ảnh người không nhiễm ái dục"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Các Tỳ-kheo cho rằng bậc đã dứt lậu hoặc vẫn mang thân máu thịt nên còn ưa dục lạc. [Đức Phật](/tra-cuu/duc-phat/) dạy: **như nước trên lá sen, như hột cải đầu kim, người không nhiễm ái dục - Ta gọi Bà-la-môn.**

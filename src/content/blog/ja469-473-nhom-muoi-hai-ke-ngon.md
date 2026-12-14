@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja469 đến ja473). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-12.htm; Pāḷi Mahāsaṅgīti ja469 đến ja473 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Mười Hai Kệ Ngôn, Ja 469-473* (<span class="pali">Dvādasakanipāta</span>). Phần hai Nhóm Mười Hai Kệ Ngôn, 72 bài kệ. Con chó đen chỉ được thả khi đời đảo lộn; chư Thiên dạy kẻ keo kiệt Kosiya; câu đố con cừu và con chó; hoàng tử Paduma bị ném xuống vực vì lời vương hậu; và mười sáu dấu hiệu nhận ra thù, mười sáu dấu hiệu nhận ra bạn.

@@ -16,6 +16,7 @@ faq:
   - { q: "Câu-xá luận thuộc bộ phái nào?", a: "Luận trình bày giáo nghĩa Thuyết nhất thiết hữu bộ, nhiều chỗ theo Kinh lượng bộ; không phải luận Đại thừa, nhưng là nền tảng của Duy Thức." }
 source: "CBETA, T29, no. 1558 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch); Phạn: GRETIL Abhidharmakośakārikā; Pāḷi: SuttaCentral AN 6.63; bản Việt của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Phẩm thứ tư của *Câu-xá luận* (Phân biệt nghiệp) mở bằng một câu: thế gian sai biệt do nghiệp sinh. Bài này đọc định nghĩa nghiệp là *tư* và *cái do tư làm ra*, và lý thuyết sát-na dùng để bác bỏ quan niệm cho rằng cử động là thân nghiệp.

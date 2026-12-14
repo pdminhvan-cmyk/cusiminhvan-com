@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma64-hero-v2.webp"
 heroAlt: "Vua Diêm tra hỏi kẻ vừa qua đời trước năm thiên sứ, bên cửa đại địa ngục — Kinh Thiên Sứ, MA64"
 source: "SuttaCentral — MA 64 天使經 (Taishō T26, tr. 503a–506b) + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">天使經</span> <span class="hanviet-inline">(thiên sử kinh)</span> — **Trung A-hàm 64**, tương đương [MN130 — Kinh Thiên Sứ (Devadūta)](/blog/mn130-kinh-thien-su-devaduta/). Tại [Xá-vệ](/tra-cuu/savatthi/), rừng [Thắng Lâm](/tra-cuu/ky-vien/), vườn ông [Cấp Cô Độc](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) dùng thiên nhãn thấy chúng sinh chết đi sinh lại **theo nghiệp** — nêu qua năm ảnh dụ (bọt nước, giọt mưa, ngọc lưu ly, hai nhà chung cửa, người trên lầu cao). Kẻ bất hiếu, không kính Sa-môn, sau khi chết bị dẫn đến **vua Diêm**; vua lần lượt tra hỏi về **năm thiên sứ** từng hiện ra giữa loài người mà kẻ ấy làm ngơ: đứa trẻ sơ sinh, người già, người bệnh, tử thi rữa nát, và tội nhân bị hành hình. Vì **phóng dật** không chịu làm thiện, kẻ ấy chịu một chuỗi địa ngục khủng khiếp (bốn cửa, phong nham, phẩn thỉ, thiết diệp lâm, thiết kiếm thọ, hôi hà) đến khi [nghiệp](/tra-cuu/nghiep/) ác dứt sạch. Nhưng chính vua Diêm cũng nguyện được làm người, gặp Phật, [xuất gia](/tra-cuu/a-la-han/) — vì khổ ấy không ai giáng xuống, mà do nghiệp mỗi người tự tạo.

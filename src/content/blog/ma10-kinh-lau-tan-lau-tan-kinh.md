@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma10-hero-v1.webp"
 heroAlt: "Đức Phật dạy bảy cách đoạn trừ lậu hoặc cho chư Tỳ-kheo ở đô ấp Kiếm-ma-sắt-đàm — Kinh Lậu Tận, MA10"
 source: "SuttaCentral — MA 10 (漏盡經, Lậu Tận Kinh), Taishō T26 tr. 431c–432c + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại đô ấp [Kiếm-ma-sắt-đàm](/tra-cuu/kammasadhamma/) của xứ [Câu-lâu (Kuru)](/tra-cuu/kuru/), [Đức Phật](/tra-cuu/duc-phat/) dạy rằng các [lậu hoặc](/tra-cuu/lau-hoac/) bị tận diệt "do tri, do kiến" — do có **chánh tư duy**, không phải do cố gắng mù quáng. Rồi Ngài chia ra **bảy sự đoạn trừ lậu**: do **kiến** (thấy), do **hộ** (phòng hộ), do **ly** (xa lánh), do **dụng** (thọ dụng), do **nhẫn** (kham nhẫn), do **trừ** (trừ diệt), do **tư duy** (tu tập). Cách thứ nhất là gốc: kẻ [phàm phu](/tra-cuu/puthujjana/) không chánh tư duy thì rơi vào **sáu tà kiến** về [tự ngã](/tra-cuu/than-nga/); còn vị Thánh đệ tử biết như thật [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/) thì **ba kết** (thân kiến, giới thủ, nghi) được trừ, chứng [Tu-đà-hoàn](/tra-cuu/du-luu/), nhiều nhất bảy đời qua lại cõi trời–người rồi dứt khổ. Sáu cách còn lại lo các lậu hoặc đời thường: giữ sáu căn, lánh nguy, dùng bốn vật dụng có chừng mực, nhẫn khổ, dứt ác niệm, và tu [bảy giác chi](/tra-cuu/that-giac-chi/). Đây là bản Hán, tương đương [MN2 - Kinh Tất Cả Các Lậu Hoặc](/blog/mn2-kinh-tat-ca-cac-lau-hoac-sabbasava/).

@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 422 (Aṅgulimālattheravatthu); Chú giải 
 heroImage: "/images/posts/phap-cu-422-bac-trau-chua-thu-thang-hero-v1.webp"
 heroAlt: "Pháp Cú 422 - Tôn giả Aṅgulimāla đứng điềm tĩnh trước một con voi lớn"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả [Aṅgulimāla](/tra-cuu/angulimala/) nói mình không sợ con voi dữ và bị cho là nói dối; [Đức Phật](/tra-cuu/duc-phat/) xác nhận ông không còn sợ hãi và dạy: **bậc trâu chúa, thù thắng, anh hùng, đại sĩ, chiến thắng, không nhiễm, tẩy sạch, giác ngộ - Ta gọi Bà-la-môn.**

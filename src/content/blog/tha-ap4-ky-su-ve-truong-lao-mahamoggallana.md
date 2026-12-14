@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap4/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap4/vi/indacanda; Pāḷi Mahāsaṅgīti tha-ap4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Ký Sự về Trưởng Lão Mahāmoggallāna* (<span class="pali">Mahāmoggallānattherāpadāna</span>). Ký sự của Tôn giả Mahāmoggallāna (Tha-ap 4, BJT 374-398). Thời đức Phật Anomadassī, Ngài là Long Vương Varuṇa, tấu nhạc hầu đức Phật, thỉnh đức Phật và chư Tăng về cung điện cúng dường; đức Phật thọ ký Ngài sẽ là Kolita, vị Thinh Văn thứ nhì của đức Phật Gotama. Ngài cũng tự nhận một ác nghiệp nặng: giết cha mẹ, nên nhiều đời chết với đầu bị vỡ, kể cả đời cuối. Kết bằng thần thông lay động trái đất và tâm khiêm cung với các vị sa-di.

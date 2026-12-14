@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja321 đến ja330). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-04.htm; Pāḷi Mahāsaṅgīti ja321 đến ja330 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Kẻ Phá Hoại Cốc Liêu, Ja 321-330* (<span class="pali">Kuṭidūsakavagga</span>). Phẩm thứ ba của Nhóm Bốn Kệ Ngôn. Phẩm mở bằng con khỉ có tay chân như người mà không có trí tuệ, qua bầy thú hoảng chạy vì tiếng trái beluva rơi, người cầu xin trước vua Brahmadatta, bốn hạng người xứng đáng hoa trời kakkāru, lời khuyên không sầu muộn trước cái chết, và kết bằng các bài kệ "giới là vô thượng ở thế gian".

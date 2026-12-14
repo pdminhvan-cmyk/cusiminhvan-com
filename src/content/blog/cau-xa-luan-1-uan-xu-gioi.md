@@ -16,6 +16,7 @@ faq:
   - { q: "Vì sao phải học A-tì-đạt-ma?", a: "Tụng đầu luận nói: nếu lìa trạch pháp thì không có phương tiện thù thắng nào diệt được phiền não; vì phiền não mà thế gian trôi trong biển hữu." }
 source: "CBETA, T29, no. 1558 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch); Phạn: GRETIL Abhidharmakośakārikā; bản Việt của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bài mở đầu loạt *Câu-xá luận* trên trang: lý do luận nói *trạch pháp*, sắc uẩn gồm năm căn, năm cảnh và vô biểu, và ba nghĩa tụ - sinh môn - chủng tộc phân biệt uẩn, xứ, giới.

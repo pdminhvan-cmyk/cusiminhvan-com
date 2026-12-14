@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja261 đến ja270). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-03.htm; Pāḷi Mahāsaṅgīti ja261 đến ja270 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Hoa Sen, Ja 261-270* (<span class="pali">Padumavagga</span>). Phẩm thứ hai của Nhóm Ba Kệ Ngôn. Phẩm mở bằng ba người xin hoa sen, qua hai chuyện răn về sắc dục, tòa lâu đài của vua Panāda, người dũng sĩ không sợ mũi tên, con cua giữ con voi, bầy khỉ nhổ cây, lời nói dịu dàng, và kết bằng việc bầu chim cú làm vua.

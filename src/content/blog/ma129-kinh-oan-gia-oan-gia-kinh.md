@@ -16,6 +16,7 @@ faq:
   - { q: "MA129 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral, MA129 tương đương AN7.64. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 30, kinh số 129 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">怨家經</span> <span class="hanviet-inline">(oán gia kinh)</span> (*Kinh Oán Gia*). Phật nêu bảy pháp oán gia (<span class="han">七怨家法</span> <span class="hanviet-inline">(thất oán gia pháp)</span>): bảy điều kẻ thù mong xảy ra cho người mình ghét. Người bị sân nhuế (<span class="han">瞋恚</span> <span class="hanviet-inline">(sân khuể)</span>) che lấp thì tự đem cả bảy điều ấy đến cho mình.

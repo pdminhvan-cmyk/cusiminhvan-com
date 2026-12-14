@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn50-hero-v1.webp"
 heroAlt: "Tôn giả Mục-kiền-liên ngồi thiền hàng phục Ác ma — Kinh Hàng Ma, MN50"
 source: "SuttaCentral — MN 50 (Māratajjanīya Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một buổi [Tôn giả Mục-kiền-liên](/tra-cuu/moggallana/) đang kinh hành thì thấy bụng nặng trĩu — [Ác ma](/tra-cuu/ma-vuong/) đã chui vào trong. Ngài không dùng thần thông đuổi đi, mà bảo nó ra; khi Ác ma ngờ vực, ngài tiết lộ một bí mật: **vô lượng kiếp trước, chính ngài từng là Ác ma Dūsī**, cậu của Ác ma hiện tại. Thời ấy Dūsī ba lần công phá chúng Tỳ-kheo của [Phật Kakusandha](/tra-cuu/kakusandha/): xúi dân **phỉ báng**, rồi xúi dân **tán dương**, cuối cùng **ném đá bể đầu** Tôn giả [Vidhura](/tra-cuu/vidhura/). Vì nghiệp ấy, Dūsī đọa Đại địa ngục bị cọc sắt đâm suốt muôn vạn năm. Qua bảy đoạn kệ, ngài nhắc Ác ma: hại bậc Giác ngộ và đệ tử của các ngài chỉ tự thiêu đốt mình — "như kẻ ngu chạm lửa". Nghe xong, Ác ma thất vọng biến mất.

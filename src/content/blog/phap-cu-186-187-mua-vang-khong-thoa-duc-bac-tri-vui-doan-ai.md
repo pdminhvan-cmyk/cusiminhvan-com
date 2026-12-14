@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 186-187 (Anabhiratabhikkhuvatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-186-187-mua-vang-khong-thoa-duc-bac-tri-vui-doan-ai-hero-v1.webp"
 heroAlt: "Pháp Cú 186-187 — một vị tỳ-kheo đứng trước cơn mưa tiền vàng mà lòng vẫn không no"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị tỳ-kheo được thừa kế đúng 100 đồng tiền vàng của cha mẹ, rồi tính nhẩm: chừng ấy đủ sống, thôi hoàn tục. Lòng vị ấy nguội lạnh với đời tu. [Đức Phật](/tra-cuu/duc-phat/) bảo lấy sỏi ra tính thử — tiền ăn, tiền mua bò, mua giống, mua cày cuốc — và 100 đồng ấy hụt ngay. Rồi Ngài kể chuyện một vị Chuyển Luân Vương làm mưa bảy báu, cai quản nửa cõi trời mà vẫn không no, để nói **Pháp Cú 186-187: dù mưa bằng tiền vàng, các dục vẫn không bao giờ thỏa; đệ tử bậc Chánh giác chỉ vui trong sự đoạn tận ái.**

@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 212 (Aññatarakuṭumbikavatthu); Chú giả
 heroImage: "/images/posts/phap-cu-212-do-ai-sinh-sau-uu-do-ai-sinh-so-hai-hero-v1.webp"
 heroAlt: "Pháp Cú 212 - Đức Phật ngồi trong nhà một cư sĩ đang buồn khổ vì mất con"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một cư sĩ mất con trai, ngày ngày ra bãi hỏa táng khóc than. [Đức Phật](/tra-cuu/duc-phat/) đến tận nhà, chỉ cho ông thấy cái chết là luật chung. Pháp Cú 212: **do ái sinh sầu ưu, do ái sinh sợ hãi; ai thoát khỏi tham ái, không sầu, đâu sợ hãi?**

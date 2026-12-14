@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma38/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 9. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 9, kinh số 38 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.21 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">郁伽長者經</span> <span class="hanviet-inline">(uất (Úc, úc) già trưởng (trường, trướng) giả kinh)</span> (*Kinh Úc-già Trưởng Giả*, bản thứ nhất) thuộc phẩm Vị Tằng Hữu Pháp. Trưởng giả Úc-già say rượu, thấy [Đức Phật](/tra-cuu/duc-phat/) liền tỉnh, nghe pháp và thấy [bốn Thánh đế](/tra-cuu/tu-dieu-de/). Ông [quy y](/tra-cuu/tam-quy-y/), giữ [năm giới](/tra-cuu/ngu-gioi/). Đức Phật khen ông có tám pháp chưa từng có; một [Tỳ-kheo](/tra-cuu/ty-kheo/) đến nhà hỏi, ông kể lại. Kinh tương đương AN8.21; **không có kinh Trung Bộ tương đương**.

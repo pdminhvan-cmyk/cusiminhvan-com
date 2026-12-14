@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 10.3 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag10.3/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag10.3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Mahākappina nói về người thấy trước lợi hại, về niệm hơi thở chiếu sáng thế gian như trăng thoát mây, về trí tuệ quý hơn của cải, và về cái chết là quy luật tự nhiên nên than khóc không ích gì. Câu cuối khuyên gần người trí như nhờ thuyền qua sông lũ.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 25 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv25/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv25/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv25"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Koṇāgamana* (<span class="pali">Koṇāgamana&shy;buddha&shy;vaṁsa</span>). Đức Phật Koṇāgamana là vị Phật thứ hai của kiếp hiện tại, an cư một mùa mưa ở cõi trời. Bồ Tát khi ấy là vị Sát-đế-lỵ Pabbata, cúng dường vải quý và dép vàng, được thọ ký ngay trong kiếp Bhadda, rồi bỏ vương quốc xuất gia.

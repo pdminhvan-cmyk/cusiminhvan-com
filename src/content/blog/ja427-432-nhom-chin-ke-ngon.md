@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja427 đến ja432). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-09.htm; Pāḷi Mahāsaṅgīti ja427 đến ja432 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Chín Kệ Ngôn, Ja 427-432* (<span class="pali">Navakanipāta</span>). Nửa đầu Nhóm Chín Kệ Ngôn, 59 bài kệ. Chim kên kên không nghe lời cha mà bay quá giới hạn; lời dạy về hận thù trong chuyện Kosambī; hai con két không bỏ cây khô; ẩn sĩ Hārita thú nhận sa ngã; và chàng trai bị nước cuốn nói "sự nguy hiểm sanh lên từ nơi nương tựa".

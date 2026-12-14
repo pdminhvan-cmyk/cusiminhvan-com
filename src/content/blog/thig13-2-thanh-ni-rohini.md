@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 13.2 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 13.2 không có kinh tương đương được ghi nhận." }
 source: "SuttaCentral - Therigatha 13.2 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Người cha chê các Sa-môn "không ưa thích công việc, lười biếng". Thánh ni Rohiṇī đáp từng điều, mỗi kệ kết: "vì thế các vị Sa-môn được con quý mến." Người cha nói: "Tôi đi đến nương tựa vào đức Phật, Giáo Pháp và Hội Chúng".

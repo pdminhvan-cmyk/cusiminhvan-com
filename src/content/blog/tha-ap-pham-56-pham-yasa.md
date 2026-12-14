@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap553 đến tha-ap563, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap553 đến tha-ap563 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap553 đến tha-ap563"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Yasa (Tha-ap 553-563)* (<span class="pali">Yasavagga</span>). Phẩm thứ năm mươi sáu, phẩm cuối của phần Trưởng Lão (Yasavagga), gồm 11 ký sự (Tha-ap 553-563): Yasa, Nadīkassapa, Gayākassapa, Kimbila, Vajjiputta, Uttara, Uttara khác, Bhaddaji, Sīvaka, và hai ký sự Upavāna, Raṭṭhapāla chỉ có Pāḷi.

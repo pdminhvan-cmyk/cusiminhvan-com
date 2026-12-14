@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 1.41-1.50 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag1.41 đến thag1.50/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag1.41-1.50/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Phẩm thứ năm của Nhóm Một gồm Sirivaḍḍha, Khadiravaniyarevata, Sumaṅgala, Sānu, Ramaṇīyavihārī, Samiddhi, Ujjaya, Sañjaya, Rāmaṇeyyaka và Vimala. Có người thiền giữa sấm sét, người mừng thoát khỏi liềm cày cuốc, người con hỏi mẹ vì sao khóc khi con vẫn sống.

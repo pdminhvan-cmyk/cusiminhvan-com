@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 24 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti24"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Đống Xương* (<span class="pali">Aṭṭhipuñjasutta</span>). Kinh đo luân hồi bằng một hình ảnh cụ thể: xương của một người trong một kiếp "như núi Vepulla này".

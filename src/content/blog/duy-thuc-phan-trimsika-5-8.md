@@ -12,6 +12,7 @@ source: "GRETIL (Buescher 2007; DSBC theo Lévi 1925); CBETA T1585, T1586, T1587
 heroImage: "/images/posts/duy-thuc-phan-trimsika-5-8-hero-v1.webp"
 heroAlt: "Thẻ tiêu đề Duy Thức Tam Thập Tụng từ Phạn văn (2) - Duy Thức từ nguyên bản Phạn, kèm tên luận chữ Devanagari và IAST"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tụng 5–7 mô tả chuyển biến thứ hai: thức *manas* ([mạt-na](/tra-cuu/mat-na-thuc/)) nương vào a-lại-da và lấy a-lại-da làm đối tượng, luôn đi cùng bốn phiền não về “ta”. Tụng 8 mở sang chuyển biến thứ ba: [sáu thức](/tra-cuu/luc-thuc/) nắm bắt cảnh.

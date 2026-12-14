@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 3.10 có kinh tương đương không?", a: "Theo /api/parallels (số kệ SuttaCentral): SN 6.9, SN 6.10, AN 10.89, SA 1278, SA2 276, EA 21.5; kệ 667 tương đương Pháp Cú 306, kệ 668 tương đương Pháp Cú 125 (bản TTPV là kệ 664, 665); một số kệ gặp ở Uv 8 và Ud 4.8. Trên site có Pháp Cú 306 và 125." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp3.10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Kokālika* (<span class="pali">Kokālikasutta</span>). Tỳ khưu Kokālika ba lần chê bai Tôn giả Sāriputta và Tôn giả Moggallāna dù đức Phật ngăn: "Sāriputta và Moggallāna là hiền thiện." Vị ấy bệnh và chết, "đã sanh vào địa ngục Paduma". Phần kệ dạy về lưỡi rìu của lời nói và các cảnh khổ địa ngục.

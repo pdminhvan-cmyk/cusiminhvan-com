@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 16.2 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag16.2/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag16.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ngồi một mình, Tôn giả Pārāsariya tự hỏi làm sao làm tròn bổn phận mà không hại ai, và thấy câu trả lời là canh giữ các giác quan. Ngài đi qua từng căn mắt, tai, mũi, lưỡi, thân, cảnh giác về dòng chảy dục lạc, rồi dạy dùng năm quyền để đánh bật năm, như nêm đẩy nêm.

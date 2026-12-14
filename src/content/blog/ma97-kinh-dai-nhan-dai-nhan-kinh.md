@@ -16,6 +16,7 @@ faq:
   - { q: "MA97 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, MA97 tương đương DN15 (Trường Bộ, Kinh Đại Duyên), DA13, T14, T52 và vài bản Phạn. Không có kinh Trung Bộ (MN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 24, kinh số 97 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">大因經</span> <span class="hanviet-inline">(đại nhân kinh)</span> (*Kinh Đại Nhân*). Tôn giả A-nan thưa rằng duyên khởi mình thấy "rất cạn". Đức Phật bảo đừng nghĩ vậy, rồi giảng [duyên khởi](/tra-cuu/duyen-khoi/) từ già chết ngược về thức và danh sắc, bàn các kiến chấp về ngã, bảy thức trụ, hai xứ và [tám giải thoát](/tra-cuu/bat-giai-thoat/). Kinh mở đầu phẩm Nhân, quyển 24.

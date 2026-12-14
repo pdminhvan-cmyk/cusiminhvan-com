@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 363 (Kokālikavatthu); Chú giải Pháp Cú"
 heroImage: "/images/posts/phap-cu-363-loi-le-diu-ngot-ngao-hero-v1.webp"
 heroAlt: "Pháp Cú 363 - đôi chim ngỗng tha con rùa ngậm cây gậy bay trên làng quê"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tỳ-kheo Kokālika phỉ báng hai đại đệ tử nên bị đọa; [Đức Phật](/tra-cuu/duc-phat/) kể chuyện con rùa mở miệng mà rơi. Ngài dạy: **tỳ-kheo chế ngự miệng, nói vừa lời, không cống cao, khi giảng pháp nghĩa thì lời lẽ dịu ngọt.**

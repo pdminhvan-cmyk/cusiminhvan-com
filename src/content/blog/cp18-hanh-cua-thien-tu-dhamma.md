@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 18 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp18/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp18/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp18"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Thiên Tử Dhamma* (<span class="pali">Dhamma&shy;deva&shy;putta&shy;cariya</span>). Đại Dạ-xoa Dhamma đi khắp làng mạc khuyến khích mười thiện nghiệp đạo; một Dạ-xoa ác bỏn xẻn đi giảng mười ác. Hai đoàn xe gặp nhau trên một lối hẹp. Dhamma đủ sức đốt kẻ kia thành tro nhưng làm nguội tâm, nhường đường, và đất nứt ra nuốt Dạ-xoa ác.

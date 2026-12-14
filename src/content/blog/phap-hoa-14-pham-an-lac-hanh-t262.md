@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-14-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 14/28 - chữ Hán 安樂行品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">安樂行品</span> <span class="hanviet-inline">(An Lạc Hạnh phẩm)</span> là câu trả lời dịu dàng cho bài kệ "mặc giáp nhẫn nhục" ở [phẩm 13](/blog/phap-hoa-13-pham-tri-t262/). Bồ-tát Văn-thù hỏi: trong đời ác, người giữ kinh phải sống thế nào? Đức Phật dạy **bốn hạnh an lạc**: giữ đúng chỗ hành và chỗ gần gũi (thân), không nói lỗi người (khẩu), không ganh ghét dua nịnh (ý), và phát nguyện từ bi (thệ nguyện). Phẩm kết bằng thí dụ **viên minh châu trong búi tóc** vua Chuyển luân, chỉ trao cho người có công lớn nhất.

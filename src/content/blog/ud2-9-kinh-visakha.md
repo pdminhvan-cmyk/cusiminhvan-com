@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 2.9 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 30 (Sukhavarga) và các bản Hán, Tạng. Trên site chưa có các bản này." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Visākhā* (<span class="pali">Visākhāsutta</span>). Bà [Visākhā](/tra-cuu/visakha/) chờ vua Pasenadi quyết một việc. Đức Phật nói: "Mọi tùng thuộc là khổ, Mọi chủ quyền là lạc".

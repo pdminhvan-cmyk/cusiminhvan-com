@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma32-hero-v1.webp"
 heroAlt: "Bồ-tát sơ sinh bước bảy bước quan sát các phương, chư Thiên rải hoa — Kinh Vị Tằng Hữu Pháp, Trung A-hàm 32"
 source: "SuttaCentral — MA 32 未曾有法經 (Taishō T26, tr. 469c–471c) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">未曾有法經</span> <span class="hanviet-inline">(Vị Tằng Hữu Pháp kinh)</span> (*Kinh Vị Tằng Hữu Pháp*) là bài **Trung A-hàm 32** của Hán tạng, tương đương [Kinh Hy Hữu Vị Tằng Hữu Pháp (MN123)](/blog/mn123-kinh-hy-huu-vi-tang-huu-phap-acchariyaabbhuta/). Tại [Xá-vệ](/tra-cuu/savatthi/), rừng Thắng Lâm ([Kỳ-đà-lâm](/tra-cuu/ky-vien/)), [Tôn giả A-nan](/tra-cuu/ananda/) đến thưa với [Đức Phật](/tra-cuu/duc-phat/) và lần lượt thuật lại **hai mươi bốn** pháp **vị tằng hữu** (hy hữu, chưa từng có) mà mình nghe được về Ngài: từ thời Phật Ca-diệp phát nguyện Phật đạo, sinh lên [cõi Đâu-suất](/tra-cuu/tusita/), nhập và ra khỏi thai mẹ, lúc đản sanh đi bảy bước — cho đến nhiều kỳ tích trong đời hành đạo như con khỉ dâng mật, đám mây chờ Phật, và việc Ngài nhập định không nghe cả tiếng sấm sét. Nhưng Thế Tôn **không dừng ở các điềm lạ**: Ngài bảo A-nan thọ trì thêm **một** pháp vị tằng hữu nữa — rằng Như Lai biết rõ **các cảm thọ, tư tưởng** ngay khi chúng sanh, trụ và diệt. Pháp hy hữu lớn nhất, hoá ra, là sự tỉnh giác không gián đoạn.

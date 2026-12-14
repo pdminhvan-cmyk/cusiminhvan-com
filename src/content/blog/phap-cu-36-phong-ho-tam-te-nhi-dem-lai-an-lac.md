@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 36 (Aññataraukkaṇṭhitabhikkhuvatthu);
 heroImage: "/images/posts/phap-cu-36-phong-ho-tam-te-nhi-dem-lai-an-lac-hero-v1.webp"
 heroAlt: "Pháp Cú 36 — một tỳ-kheo ngồi lặng bên thất tranh, nhiếp tâm quán chiếu trong rừng vắng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một người con nhà giàu ở [Xá-vệ](/tra-cuu/savatthi/) theo lời Trưởng lão mà bố thí, giữ giới rồi xuất gia — nhưng rồi thấy đời tu quá nhiều điều phải nhớ, phải giữ, đến "chỗ duỗi tay cũng không có", nên chán nản muốn hoàn tục. [Đức Phật](/tra-cuu/duc-phat/) không giảng một bài dài; Ngài chỉ hỏi ông có thể canh chừng **một việc duy nhất** — cái tâm của chính mình — rồi nói Pháp Cú 36: **tâm rất khó thấy, tế nhị, chạy theo dục; người trí phòng hộ tâm, tâm được phòng hộ thì an lạc đến.**

@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn63-hero-v3.webp"
 heroAlt: "Ảnh bìa chữ Tiểu Kinh Māluṅkya (MN63, Trung Bộ Kinh): “Khi nào Đức Phật chọn im lặng?”"
 source: "SuttaCentral — MN 63 (Cūḷamālukya Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), Tôn giả [Māluṅkyaputta](/tra-cuu/malunkyaputta/) ôm ấp một tối hậu thư: nếu [Đức Phật](/tra-cuu/duc-phat/) không giải đáp **mười vấn đề siêu hình** — thế giới thường hay vô thường, hữu biên hay vô biên; sinh mạng và thân là một hay khác; [Như Lai](/tra-cuu/nhu-lai/) sau khi chết có hay không (bốn lối) — thì ông sẽ bỏ học pháp, hoàn tục. Thế Tôn vặn lại: Ngài chưa từng hứa trả lời, mà Māluṅkyaputta cũng chưa từng xin như điều kiện. Rồi Ngài kể ví dụ người trúng tên độc đòi biết đủ gốc tích mũi tên mới chịu rút — người ấy sẽ chết trước khi biết hết. Dù giữ quan điểm nào thì **sanh, già, chết, sầu bi khổ ưu não** vẫn còn, nên Ngài để mười điều kia là [vô ký](/tra-cuu/vo-ky/) (không tuyên bố) và chỉ tuyên bố điều đưa đến giải thoát: **[Bốn Thánh Đế](/tra-cuu/tu-dieu-de/)**.

@@ -16,6 +16,7 @@ faq:
   - { q: "MA60 có kinh tương đương không?", a: "Trang /api/parallels của SuttaCentral không ghi kinh tương đương nào cho MA60, kể cả Trung Bộ (MN) và Trường Bộ (DN)." }
 source: "CBETA T26 (Trung A-hàm), quyển 11, kinh số 60 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">四洲經</span> <span class="hanviet-inline">(tứ châu kinh)</span> (*Kinh Tứ Châu*). [A-nan](/tra-cuu/ananda/) thấy người đời chán dục cho đến chết thật hiếm. Phật kể chuyện vua [Chuyển luân](/tra-cuu/chuyen-luan-thanh-vuong/) Đảnh Sanh: được cả bốn châu, được ngồi chung tòa với [Thiên đế Thích](/tra-cuu/sakka/), mà chết vẫn chưa thỏa. **Không có kinh tương đương** theo SuttaCentral.

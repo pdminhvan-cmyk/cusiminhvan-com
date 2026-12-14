@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 3.8 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps3.8/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps3.8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps3.8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Sự Thiết Lập Niệm* (<span class="pali">Satipaṭṭhāna&shy;kathā</span>). Chuyên luận dẫn kinh bốn niệm xứ rồi giải từng xứ: quán thân (từ nguyên tố đất đến tủy xương), thọ, tâm, pháp là vô thường, khổ, vô ngã theo bảy biểu hiện. Mỗi phần kết bằng câu đối tượng là sự thiết lập, niệm vừa là sự thiết lập vừa là niệm, và bốn nghĩa của sự tu tập.

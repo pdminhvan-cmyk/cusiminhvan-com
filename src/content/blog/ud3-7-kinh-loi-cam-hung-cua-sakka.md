@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 3.7 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 32 (bản Phạn) và bản Hán T210, T212, T213. Trên site chưa có các bản này." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Lời Cảm Hứng Của Sakka* (<span class="pali">Sakkudānasutta</span>). Sakka bay lên hư không và ba lần nói: "Ôi, bố thí tối thượng là bố thí khéo an trú vào Kassapa!" Đức Phật nói: "Vị Tỷ-kheo khất thực, Tự sống không nhờ người".

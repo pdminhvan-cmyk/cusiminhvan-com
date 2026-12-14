@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 106 (Sāriputtattherassa mātulabrāhmaṇa
 heroImage: "/images/posts/phap-cu-106-cung-duong-bac-tu-tap-hon-tram-nam-te-le-hero-v1.webp"
 heroAlt: "Pháp Cú 106 — khói lửa tế đàn bà-la-môn bên cạnh một vị khất sĩ lặng lẽ ôm bát, biểu tượng cho cúng dường bậc tu tập hơn trăm năm tế lễ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Người cậu bà-la-môn của Tôn giả [Xá-lợi-phất](/tra-cuu/sariputta/) tin rằng tháng tháng bỏ ra hàng ngàn đồng vàng bố thí cho phái [Ni-kiền-tử](/tra-cuu/nigantha-nataputta/) sẽ đưa mình lên cõi [Phạm thiên](/tra-cuu/pham-thien/). Tôn giả dẫn ông đến [Trúc Lâm](/tra-cuu/veluvana/) gặp [Đức Phật](/tra-cuu/duc-phat/), và Ngài chỉ ra: cả trăm năm tế tự như thế cũng không bằng một khoảnh khắc khởi tâm trong sạch cúng dường một bậc đã tu tập tự thân. Rồi Ngài nói kệ Pháp Cú 106.

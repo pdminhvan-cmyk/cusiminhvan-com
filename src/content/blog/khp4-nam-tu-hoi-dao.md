@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Hán SA486 trả lời câu một thế nào?", a: "SA486 ghi 一切眾生由食而存 (nhất thiết chúng sinh do thực (tự) nhi tồn): tất cả chúng sanh nhờ thức ăn mà tồn tại, khớp với câu một của Khp 4." }
 source: "SuttaCentral - Khuddakapāṭha 4 (Pāḷi Mahāsaṅgīti) + bản Việt HT. Thích Minh Châu; Hán: SA486 (T99)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nam Tử Hỏi Đạo* (<span class="pali">Kumārapañhā</span>, những câu hỏi cho người trẻ) là bài thứ tư của Tiểu Tụng: mười câu hỏi, đánh số từ một đến mười, mỗi câu một đáp. Bắt đầu bằng "mọi loài hữu tình đều tồn tại nhờ thức ăn", kết thúc bằng mười đức tánh của vị A-la-hán.

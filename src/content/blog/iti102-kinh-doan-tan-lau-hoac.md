@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 102 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti102"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Đoạn Tận Lậu Hoặc* (<span class="pali">Āsavakkhayasutta</span>). Đức Phật dạy: "Ta thuyết sự diệt tận các lậu hoặc cho người biết, cho người thấy, không phải cho người không biết, cho người không thấy."

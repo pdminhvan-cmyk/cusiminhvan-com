@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-13-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 13/28 - chữ Hán 勸持品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">勸持品</span> <span class="hanviet-inline">(Khuyến Trì phẩm; bản Việt gọi tắt là phẩm Trì)</span> trả lời câu hỏi ở [phẩm 11](/blog/phap-hoa-11-pham-hien-buu-thap-t262/): ai sẽ giữ kinh sau khi Phật diệt độ? Bồ-tát Dược Vương, Đại Nhạo Thuyết cùng hai vạn Bồ-tát thệ nguyện; các A-la-hán xin hoằng pháp ở cõi khác. Di mẫu Đại Ái Đạo (Kiều-đàm-di) và Da-du-đà-la được thọ ký. Phẩm khép lại bằng bài kệ nổi tiếng: dù bị mắng chửi, đánh đập, xua đuổi, "chúng con sẽ mặc giáp nhẫn nhục".

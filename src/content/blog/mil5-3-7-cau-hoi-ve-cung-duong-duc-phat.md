@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.3.7, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.3.7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Cúng Dường Đức Phật* (<span class="pali">Buddha&shy;pūjana&shy;pañha</span>). Câu hỏi đối chọi giữa lời dặn “chớ bận rộn cúng dường nhục thân Như Lai” và câu kệ “hãy cúng dường xá-lợi”. Nāgasena đáp: lời dặn ấy chỉ dành cho người xuất gia, vì phận sự của họ là tu tập; cúng dường là việc của chư Thiên và nhân loại khác.

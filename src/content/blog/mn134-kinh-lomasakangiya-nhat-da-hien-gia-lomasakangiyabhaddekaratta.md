@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn134-hero-v1.webp"
 heroAlt: "Thiên tử Candana dung sắc chói sáng hiện xuống bên Tôn giả Lomasakaṅgiya giữa rừng Nigrodha trong đêm — Kinh Lomasakaṅgiya Nhất Dạ Hiền Giả, MN134"
 source: "SuttaCentral — MN 134 (Lomasakaṅgiyabhaddekaratta Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Lomasakaṅgiya trú ở [Kapilavatthu](/tra-cuu/kapilavatthu/), một đêm được Thiên tử [Candana](/tra-cuu/candana/) hiện xuống hỏi có thuộc **tổng thuyết và biệt thuyết** bài "Nhất Dạ Hiền Giả" (*bhaddekaratta*) không. Cả hai đều không thuộc; Candana chỉ nhớ **bài kệ** — bài mà [Đức Phật](/tra-cuu/duc-phat/) từng giảng cho chư Thiên [Tam thập tam thiên](/tra-cuu/tavatimsa/) — rồi khuyên Tôn giả tìm học. Lomasakaṅgiya về [Sāvatthī](/tra-cuu/savatthi/) thưa Phật; Phật cho biết đó là Thiên tử Candana, một vị chăm nghe pháp, rồi đích thân giảng lại. Bài kệ dạy đừng truy tìm quá khứ, đừng ước vọng tương lai, chỉ tuệ quán pháp hiện tại và nhiệt tâm ngay hôm nay. Phần biệt thuyết mổ xẻ thành **sáu đoạn** — ba thời, mỗi thời một vế "có" và một vế "không" trên [năm uẩn](/tra-cuu/ngu-uan/). Tôn giả hoan hỷ tín thọ.

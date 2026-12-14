@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja417 đến ja421). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-08.htm; Pāḷi Mahāsaṅgīti ja417 đến ja421 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Bà Kaccāni, Ja 417-421* (<span class="pali">Kaccānivagga</span>). Nửa đầu Phẩm Bà Kaccāni, 44 bài kệ. Bà Kaccāni nấu cơm mè "cúng" đạo lý đã chết; tám tiếng nói lạ trong Tám Âm Thanh; nàng Sulasā nhanh trí thoát kẻ cướp; một vị vua dạy cách xử phạt khi đang giận; và thợ cạo Gaṅgamāla thấy gốc rễ của dục vọng.

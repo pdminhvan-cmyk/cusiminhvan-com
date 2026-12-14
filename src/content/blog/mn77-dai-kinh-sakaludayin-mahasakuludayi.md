@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn77-hero-v3.webp"
 heroAlt: "Đức Phật đến thăm du sĩ Sakuludāyi ở Khổng Tước Lâm — Đại kinh Sakuludāyin, MN77"
 source: "SuttaCentral — MN 77 (Mahāsakuludāyisutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Rājagaha](/tra-cuu/rajagaha/), Đức Phật ghé khu vườn du sĩ ở Khổng Tước Lâm, nơi du sĩ Sakuludāyi đang ngồi giữa một hội chúng ồn ào. Sakuludāyi kể lại cuộc bàn tán ở luận nghị đường: trong sáu vị tổ sư ngoại đạo và Đức Phật, ai được đệ tử thật lòng tôn kính? Khi được hỏi, Sakuludāyi đoán Thế Tôn được quý vì **năm hạnh khổ**: ăn ít, biết đủ y, biết đủ món ăn, biết đủ chỗ ở, sống viễn ly. Đức Phật **bác cả năm** — vì có đệ tử của Ngài còn khổ hạnh hơn, mà chính Ngài đôi khi lại thọ dụng đầy đủ. Rồi Ngài nêu **năm pháp thật**: tăng thượng giới, tri kiến vi diệu, tăng thượng tuệ, trả lời thấu đáo [Tứ Thánh đế](/tra-cuu/tu-dieu-de/), và trọn **con đường tu hành** mở ra **mười chín pháp môn** — từ Bốn Niệm xứ đến các thần thông và lậu tận. Cuối kinh, du sĩ Sakuludāyi hoan hỷ tín thọ.

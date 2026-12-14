@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 13 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv13/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv13/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv13"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Saṁsāramocaka* (<span class="pali">Saṁsāramocakapetivatthu</span>). Nữ ngạ quỷ kể: không ai khuyên nàng bố thí, nên "Từ đây cho đến năm trăm năm, con lang thang, lõa lồ như thế này". Tôn giả Sāriputta dâng "vắt cơm, mảnh vải cỡ bằng bàn tay, và tô nước uống" rồi hồi hướng, và "quả thành tựu đã được sanh lên ngay lập tức".

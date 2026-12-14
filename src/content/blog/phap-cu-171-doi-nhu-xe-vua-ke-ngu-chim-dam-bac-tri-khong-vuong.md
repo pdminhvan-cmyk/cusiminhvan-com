@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 171 (Abhayarājakumāravatthu); Chú giải
 heroImage: "/images/posts/phap-cu-171-doi-nhu-xe-vua-ke-ngu-chim-dam-bac-tri-khong-vuong-hero-v1.webp"
 heroAlt: "Pháp Cú 171 — một cỗ xe vua lộng lẫy bỏ không bên vườn hoa, biểu tượng cho thế gian hào nhoáng mà vô thường"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Hoàng tử Vô Úy (Abhaya) được vua cha [Bimbisāra](/tra-cuu/bimbisara/) thưởng một nàng vũ nữ trẻ đẹp cùng bảy ngày hưởng vương vị; đang mê mải trong cảnh xa hoa thì nàng vũ nữ đột ngột chết. Chàng ôm nỗi đau tìm đến [Đức Phật](/tra-cuu/duc-phat/) tại [Trúc Lâm](/tra-cuu/veluvana/). Ngài nhắc: trong luân hồi vô thủy, nàng ấy đã chết vô số lần và nước mắt khóc cho nàng còn nhiều hơn biển cả — rồi nói kệ Pháp Cú 171: **thế gian lộng lẫy như một cỗ xe vua; kẻ ngu chìm đắm trong đó, còn người trí nhìn thấu nên không vướng mắc.**

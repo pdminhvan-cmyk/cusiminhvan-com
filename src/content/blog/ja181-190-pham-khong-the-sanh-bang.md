@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja181 đến ja190). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02a.htm; Pāḷi Mahāsaṅgīti ja181 đến ja190 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Không Thể Sánh Bằng, Ja 181-190* (<span class="pali">Asadisavagga</span>). Phẩm thứ tư của Nhóm Hai Kệ Ngôn, mỗi chuyện hai bài kệ. Phẩm mở bằng vị hoàng tử cung thủ không ai sánh bằng lâm trận mà không giết ai, rồi qua con voi chiến được khích lệ, nước lọc làm lừa say, tâm vẩn đục như nước đục, con lừa đội da sư tử, và kết bằng quả báu của giới và đức tin.

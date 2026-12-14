@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma206-hero-v1.webp"
 heroAlt: "Gà mái ấp ổ trứng trong rơm, vài quả đang nứt vỏ — ảnh dụ kết thúc Kinh Tâm Uế, Trung A-hàm 206"
 source: "SuttaCentral — MA 206 心穢經 (Taishō T26, tr. 780b–781b) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Xá-vệ](/tra-cuu/savatthi/), rừng Thắng Lâm ([Kỳ-viên](/tra-cuu/ky-vien/)), vườn [Cấp Cô Độc](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) dạy một quy luật: Tỳ-kheo hay Tỳ-kheo-ni còn **năm thứ tâm uế** chưa nhổ sạch và **năm thứ tâm phược** chưa cởi mở thì rơi vào *pháp tất thối* (ắt thối lui). Năm tâm uế là hoài nghi Thế Tôn, Chánh pháp, học giới, giáo huấn, và sân hận với người đồng tu. Năm tâm phược là dính mắc nơi thân, nơi dục, nghi lời giảng tương ưng Thánh nghĩa, ham tụ hội náo loạn, và tự mãn dừng lại nửa đường. Nhổ đủ mười chướng ấy rồi, vị ấy an trụ **mười chi**, tu thêm bốn như ý túc cộng kham nhiệm — **mười lăm pháp** — thì chắc chắn đến cửa cam lồ, cận trụ [Niết-bàn](/tra-cuu/niet-ban/). Phật ví người ấy như gà mái ấp mười hay mười hai trứng: đủ ngày thì gà con tự lấy chân chọi, lấy mỏ mổ vỏ mà chui ra an ổn.

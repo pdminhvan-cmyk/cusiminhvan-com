@@ -16,6 +16,7 @@ faq:
   - { q: "MA138 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA138 tương đương AN7.62 (Tăng Chi Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 34, kinh số 138 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">福經</span> <span class="hanviet-inline">(phúc kinh)</span> (*Kinh Phước*). Phật dạy đừng sợ phước, vì phước là lạc. Ngài kể đời trước bảy năm tu từ tâm, làm Đại Phạm thiên, Đế Thích, vua Sát-lị Đảnh Sanh, và nói ba nghiệp đem lại phước ấy: bố thí, điều phục, thủ hộ.

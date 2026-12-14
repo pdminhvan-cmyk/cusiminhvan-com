@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 178 (Anāthapiṇḍikaputtakālavatthu); C
 heroImage: "/images/posts/phap-cu-178-qua-du-luu-hon-ba-chu-coi-dat-va-thien-gioi-hero-v1.webp"
 heroAlt: "Pháp Cú 178 — một người trẻ ngồi lặng nghe pháp trong tịnh xá, túi tiền vàng bị bỏ quên bên cạnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kāla, con trai [trưởng giả Cấp Cô Độc](/tra-cuu/savatthi/), chẳng màng gì Phật pháp, đến mức người cha phải lấy tiền ra dụ con đi [tịnh xá Kỳ Viên](/tra-cuu/ky-vien/) nghe pháp. Lần đầu chàng chỉ đến ngủ lấy lệ rồi đòi tiền. Lần sau, [Đức Phật](/tra-cuu/duc-phat/) khéo giữ chàng ngồi lại nghe trọn — và chàng chứng [quả Dự lưu](/tra-cuu/du-luu/). Nhìn đứa con đổi khác, Ngài nói kệ 178: **quả Dự lưu còn hơn cả ngôi bá chủ cõi đất, hơn sinh lên cõi trời, hơn thống lãnh muôn cõi.**

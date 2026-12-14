@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 68 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 68." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv68/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv68"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Bố Thí Chỗ Ngụ thứ nhất* (<span class="pali">Paṭhamaupassayadāyaka<wbr>vimānavatthu</span>). Thiên tử đáp: "Ở thế giới loài người, tôi và người vợ đã sống tại gia, đã bố thí chỗ ngụ đến vị A-la-hán."

@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma198-hero-v1.webp"
 heroAlt: "Người điều phục dắt voi rừng ra khỏi rừng, cạnh hình vị Tỳ-kheo toạ thiền — Kinh Điều Ngự Địa, MA198"
 source: "SuttaCentral — MA 198 調御地經 (Taishō T26, tr. 0757a05–0759a10) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại thành [Vương Xá](/tra-cuu/rajagaha/), trong [Trúc Lâm](/tra-cuu/veluvana/) vườn Ca-lan-đà, vương tử Kì-bà-tiên-na (Jayasena) đến hỏi rồi bác bỏ lời [Sa-di A-di-na-hòa-đề](/tra-cuu/aciravata/): không bao giờ có chuyện Tỳ-kheo tinh cần lại đắc nhất tâm. Sa-di trình lại, [Đức Phật](/tra-cuu/duc-phat/) chỉ rõ: người đang sống trong dục thì không thể biết, thấy hay chứng điều chỉ ly dục mới chứng — như kẻ đứng dưới chân núi không tin có cảnh đẹp bên kia. Ngài nêu ba ẩn dụ (bốn trường hợp điều ngự, người leo núi, điều phục voi rừng), rồi đặt từng bước điều phục voi **song song** với thứ lớp điều phục một Tỳ-kheo: xuất gia, giữ hộ thân–khẩu–ý–mạng thanh tịnh, [bốn niệm xứ](/tra-cuu/tu-niem-xu/), lìa dục chứng [đệ Tứ thiền](/tra-cuu/thien-jhana/), kham nhẫn mọi khổ thành bậc "ruộng phước" của chư Thiên và loài người. Cuối kinh, như voi chết "được điều ngự" hay "không được điều ngự", Tỳ-kheo cũng mạng chung khi đã hay chưa được điều phục. Nghe xong, Sa-di và các Tỳ-kheo hoan hỷ phụng hành.

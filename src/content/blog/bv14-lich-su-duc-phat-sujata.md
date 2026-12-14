@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 14 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv14/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv14/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv14"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Sujāta* (<span class="pali">Sujāta&shy;buddha&shy;vaṁsa</span>). Đức Phật Sujāta ra đời ở kiếp Maṇḍa, thuyết pháp ở thành phố Sumaṅgala. Bồ Tát khi ấy là một vị Chuyển Luân Vương, dâng cả vương quốc bốn châu cùng bảy báu cho Đức Phật rồi xuất gia, được thọ ký còn ba mươi ngàn kiếp.

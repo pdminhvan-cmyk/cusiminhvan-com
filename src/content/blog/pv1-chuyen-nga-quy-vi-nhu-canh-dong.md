@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 1 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Ví Như Cánh Đồng* (<span class="pali">Khettūpamapetavatthu</span>). Ba bài kệ mở đầu Ngạ Quỷ Sự: "Các bậc A-la-hán ví như các cánh đồng, các thí chủ ví như các nông dân, vật dâng cúng ví như hạt giống".

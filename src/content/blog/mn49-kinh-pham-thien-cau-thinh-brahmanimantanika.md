@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn49-hero-v1.webp"
 heroAlt: "Đức Phật đứng trên cõi Phạm thiên rực sáng, đối diện Phạm thiên Baka — Kinh Phạm Thiên Cầu Thỉnh, MN49"
 source: "SuttaCentral — MN 49 (Brahmanimantanika Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), [Đức Phật](/tra-cuu/duc-phat/) kể cho các Tỷ-kheo một lần Ngài lên cõi [Phạm thiên](/tra-cuu/baka-pham-thien/): Phạm thiên Baka khởi tà kiến rằng cõi mình là thường hằng, toàn diện, không có giải thoát nào cao hơn. Thế Tôn thẳng thắn bảo Baka đang "chìm đắm trong vô minh"; [Ác ma](/tra-cuu/ma-vuong/) liền mượn miệng một Phạm thiên quyến thuộc để ép Ngài vâng lời Phạm thiên. Đức Phật tuyên bố Ngài biết rõ sanh thú của Baka, biết cả **ba cõi trời** (Quang âm, Biến tịnh, Quảng quả) mà Baka đã quên, rồi dạy khuôn "thắng tri **mười ba đối tượng** — từ địa đại đến 'tất cả' — mà không chấp thủ, không xem là của ta". Cuối cùng là cuộc thi "biến mất": Baka bất lực còn Thế Tôn ẩn thân chỉ để tiếng, nói kệ thấy nguy hiểm trong [hữu](/tra-cuu/niet-ban/). Ác ma can ngăn lần nữa, nhưng Như Lai đáp các lậu hoặc đã bị cắt tận gốc như cây tala chặt ngọn — vì thế bài kinh mang tên "Phạm Thiên Cầu Thỉnh".

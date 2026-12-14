@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn92-hero-v1.webp"
 heroAlt: "Bà-la-môn Sela cùng ba trăm học trò chắp tay trước Thế Tôn — Kinh Sela, MN92"
 source: "SuttaCentral — MN 92 (Selasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Thế Tôn du hành đến thị trấn [Āpaṇa](/tra-cuu/duc-phat/) với một ngàn hai trăm năm mươi Tỷ-kheo. Đạo sĩ bện tóc [Keṇiya](/tra-cuu/keniya/) sửa soạn đại tế đàn cúng dường; bạn ông là [Bà-la-môn Sela](/tra-cuu/sela/) — bậc tinh thông ba Veda, dạy ba trăm thanh niên — vừa nghe tiếng "Phật" liền chấn động. Nhớ lời Thánh điển về **ba mươi hai [Đại nhân tướng](/tra-cuu/dai-nhan-tuong/)** (hễ đủ thì làm [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/) hoặc thành Phật), Sela đến gặp Thế Tôn, soát thấy đủ tướng chỉ trừ hai tướng ẩn; Thế Tôn dùng thần thông cho thấy nốt. Sela tán thán bằng kệ và mời Ngài làm vua; Thế Tôn đáp mình là **Pháp vương vô thượng**, [Tôn giả Sāriputta](/tra-cuu/sariputta/) là người nối chuyển pháp luân. Sela cùng ba trăm thanh niên xin xuất gia; **bảy ngày sau tất cả đều chứng [A-la-hán](/tra-cuu/a-la-han/)**, rồi trở lại đọc kệ đảnh lễ bậc Đạo Sư.

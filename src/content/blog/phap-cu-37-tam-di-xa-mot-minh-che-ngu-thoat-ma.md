@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 37 (Saṅgharakkhitabhāgineyyattheravatthu
 heroImage: "/images/posts/phap-cu-37-tam-di-xa-mot-minh-che-ngu-thoat-ma-hero-v1.webp"
 heroAlt: "Pháp Cú 37 — chú tiểu ngồi cầm quạt lá cọ hầu thầy mà thần trí phiêu du, biểu tượng cho cái tâm đi xa một mình"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Chú tiểu Tăng Hộ ngồi quạt hầu thầy, nhưng tâm trí lại phiêu du theo một giấc mộng giàu sang: bán y, nuôi dê, cưới vợ, sinh con — rồi trong tưởng tượng vung gậy đánh vợ, tay thật đập luôn chiếc quạt xuống đầu [Trưởng lão](/tra-cuu/a-la-han/). Bị thầy đọc thấu tâm can, chú hoảng sợ bỏ chạy. [Đức Phật](/tra-cuu/duc-phat/) gọi về, dạy rằng tâm vốn chạy đi rất xa, rồi nói kệ Pháp Cú 37: **tâm đi xa, đi một mình, không hình thể, ẩn trong hang sâu — ai chế ngự được nó thì thoát khỏi vòng trói buộc của Ma.**

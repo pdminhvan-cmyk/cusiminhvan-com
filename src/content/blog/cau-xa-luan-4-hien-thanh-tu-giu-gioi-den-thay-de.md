@@ -16,6 +16,7 @@ faq:
   - { q: "Ví dụ người bơi qua sông nói lên điều gì?", a: "Người chưa học bơi không dám buông chỗ bám, người học chưa thành lúc buông lúc bám, người đã thạo tự bơi qua; ba tuệ văn, tư, tu cũng vậy đối với chữ nghĩa." }
 source: "CBETA, T29, no. 1558 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch); Phạn: GRETIL Abhidharmakośakārikā; bản Việt của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Phẩm thứ sáu của *Câu-xá luận* (Phân biệt hiền thánh) nói về con đường: kiến đạo và tu đạo, thứ tự bốn đế theo ví dụ thầy thuốc, và bước khởi đầu là giữ giới, nghe, suy nghĩ, tu tập.

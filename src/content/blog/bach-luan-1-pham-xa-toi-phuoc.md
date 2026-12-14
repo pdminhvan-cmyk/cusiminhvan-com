@@ -15,6 +15,7 @@ faq:
   - { q: "Tại sao luận nói phước cũng phải xả?", a: "Vì phước có hai mặt: đem lại vui nhưng cũng là nhân của khổ, như cơm có độc ăn thì ngon mà tiêu thì đau. Phước làm trước để rửa sạch ác, sau đó xả cả phước, nương vào trí tuệ vô tướng." }
 source: "CBETA, T30, no. 1569 (Đề-bà tạo, Bà-tẩu khai sĩ thích, Ngài Cưu-ma-la-thập dịch) – bản dịch của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">惡止善行法</span> <span class="hanviet-inline">(ác chỉ thiện hành pháp)</span> Phẩm đầu của Bách luận định nghĩa thiện pháp là dừng điều ác và làm điều lành, rồi đi thêm một bước: phước cũng phải xả, và chỗ dựa để xả phước là trí tuệ vô tướng.

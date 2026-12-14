@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 10.1 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 10.1 tương đương Therī Apadāna 22 (thi-ap22), chưa có bài trên site. Câu chuyện Kisāgotamī trong Chú giải Pháp Cú có ở bài Pháp Cú 114 trên site." }
 source: "SuttaCentral - Therigatha 10.1 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Thánh ni Kisāgotamī dạy: "Những người tốt nên được thân cận". Từ khổ đau vô ngần, Ngài nói: "tôi đã chứng đắc sự Bất Tử", và "Tôi có mũi tên đã được nhổ lên, có gánh nặng đã được đặt xuống".

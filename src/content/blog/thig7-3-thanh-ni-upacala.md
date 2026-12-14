@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 7.3 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 7.3 tương đương Dhp 179-196 (có bài Pháp Cú trên site), Thig 7.2 (có bài); SN 5.6, Iti 24 (có bài); SN 15.10, Thag 21.1, Thig 13.3, 13.4, T210.22, T212.28, T213.27, Uv 27, Uv-kg 27, Ne 37 và Divy (chưa có bài)." }
 source: "SuttaCentral - Therigatha 7.3 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bị khuyên "Nàng hãy thọ hưởng các sự thích thú trong các dục", Thánh ni Upacālā đáp: "Người đã được sanh ra đọa vào khổ đau", và đức Phật đã giảng "Giáo Pháp có sự vượt qua hẳn sự sanh."

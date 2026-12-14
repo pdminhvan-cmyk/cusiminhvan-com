@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 114 (Kisāgotamīvatthu); Chú giải Pháp
 heroImage: "/images/posts/phap-cu-114-mot-ngay-thay-phap-bat-tu-hon-tram-nam-hero-v1.webp"
 heroAlt: "Pháp Cú 114 — người mẹ ôm con đi tìm hạt cải, chợt hiểu cái chết là chung của mọi nhà"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bà Kisā Gotamī mất đứa con đầu lòng khi nó vừa biết đi. Chưa từng thấy cái chết, bà ôm xác con đi khắp [Xá-vệ](/tra-cuu/savatthi/) tìm thuốc cứu. [Đức Phật](/tra-cuu/duc-phat/) bảo bà tìm một nhúm hạt cải từ nhà nào chưa từng có người chết — và chính cuộc đi ấy dạy bà rằng người chết nhiều hơn người sống. Về sau, nhìn ngọn đèn chợt sáng chợt tắt, bà ngộ pháp, và Phật nói kệ 114: **sống trăm năm mà không thấy pháp Bất tử, không bằng một ngày sống mà thấy được nó.**

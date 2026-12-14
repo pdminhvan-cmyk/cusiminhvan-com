@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd19). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd19"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Câu Hỏi của Thanh Niên Mogharāja* (<span class="pali">Mogharāja&shy;māṇava&shy;pucchā&shy;niddesa</span>). Bài thứ mười lăm của Tiểu Diễn Giải giảng các câu hỏi của thanh niên Mogharāja (Snp 5.16). Sau hai lần hỏi không được đáp, Mogharāja hỏi cách nhìn thế giới để thoát khỏi Tử Thần. Câu trả lời là một trong những lời dạy nổi tiếng nhất về tánh không.

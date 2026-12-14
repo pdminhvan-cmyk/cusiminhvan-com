@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.3.4, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.3.4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Bản Thể của Lời Nói Gay Gắt* (<span class="pali">Pharusa&shy;vācā&shy;bhāva&shy;pañha</span>). Câu hỏi đối chọi: Tôn giả Sāriputta nói Như Lai có khẩu hành trong sạch, nhưng Phật đã gọi Sudinna là “kẻ rồ dại”. Nāgasena đáp: đó là lời đúng bản thể, không do giận; lời gay gắt của Như Lai như thuốc mạnh, nước nóng, lời cha dạy con.

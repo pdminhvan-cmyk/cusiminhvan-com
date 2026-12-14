@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 415 (Sundarasamuddattheravatthu); Chú giải
 heroImage: "/images/posts/phap-cu-415-ai-o-doi-doan-duc-hero-v1.webp"
 heroAlt: "Pháp Cú 415 - vị Tỳ-kheo bừng tỉnh trên tầng lầu cao của một biệt thự"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tỳ-kheo Mỹ Hải bị dụ lên tầng lầu thứ bảy để quyến rũ, chợt tỉnh; [Đức Phật](/tra-cuu/duc-phat/) hiện thân dạy và Ngài chứng A-la-hán: **ai ở đời, đoạn dục, bỏ nhà, sống xuất gia, dục hữu được đoạn tận - Ta gọi Bà-la-môn.**

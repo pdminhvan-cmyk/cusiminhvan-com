@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 39 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv39/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv39/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv39"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Nữ Ngạ Quỷ Revatī* (<span class="pali">Revatīpetavatthu</span>). Hai sứ giả cõi Dạ-ma nắm lấy Revatī: "Này cô nàng không có nết hạnh bố thí, cánh cửa (địa ngục) là không bị đóng lại." Họ đưa bà qua Thiên cung của chồng là cư sĩ Nandiya ở Bārāṇasī. Bà muốn ở lại, nhưng "người nữ bỏn xẻn, giận dữ, có bản tính xấu xa, không đạt được sự cộng trú với những người đã đi đến cõi Trời."

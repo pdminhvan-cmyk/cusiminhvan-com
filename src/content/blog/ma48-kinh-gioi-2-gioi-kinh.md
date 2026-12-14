@@ -16,6 +16,7 @@ faq:
   - { q: "MA48 thuộc phẩm nào?", a: "MA48 là kinh thứ bảy của phẩm Tập tương ưng (習相應品), quyển 10 Trung A-hàm." }
 source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 48 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN5.168 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">戒經</span> <span class="hanviet-inline">(giới kinh)</span> (*Kinh Giới*) thứ hai do [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) nói. Phạm giới thì hại cả chuỗi từ không hối đến [giải thoát](/tra-cuu/giai-thoat/) và [Niết-bàn](/tra-cuu/niet-ban/), như cây hư gốc. [Trì giới](/tra-cuu/tri-gioi/) thì cả chuỗi được nuôi lớn. **Không có kinh Trung Bộ tương đương.**

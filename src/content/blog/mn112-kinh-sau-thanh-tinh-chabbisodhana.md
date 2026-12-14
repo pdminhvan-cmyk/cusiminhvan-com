@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn112-hero-v1.webp"
 heroAlt: "Đức Phật dạy các Tỷ-kheo cách khảo hạch một vị tuyên bố đã chứng chánh trí — Kinh Sáu Thanh Tịnh, MN112"
 source: "SuttaCentral — MN 112 (Chabbisodhana Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại tinh xá Cấp Cô Độc ([Sāvatthī](/tra-cuu/savatthi/)), Thế Tôn dạy chúng Tỷ-kheo phải làm gì khi một vị tuyên bố đã chứng [chánh trí](/tra-cuu/a-la-han/) — "Sanh đã tận, Phạm hạnh đã thành". Không vội tán thán cũng không vội bác bỏ, mà **hỏi để khảo hạch**: với bốn hình thức tuyên bố (thấy, nghe, cảm giác, nhận thức), với [năm thủ uẩn](/tra-cuu/ngu-uan/), với sáu giới, với [sáu nội ngoại xứ](/tra-cuu/sau-xuc-xu/), và với tự thân có thức cùng mọi tướng bên ngoài. Vị thật sự lậu tận sẽ đáp "tùy pháp" cho từng mục, và ở mục cuối kể lại trọn con đường từ khi xuất gia đến khi [lậu hoặc](/tra-cuu/lau-hoac/) đoạn tận, nhờ đó [ngã mạn tùy miên](/tra-cuu/kieu-man/) "Ta là người làm" được nhổ sạch. Chú giải gọi đây là **sáu đề mục thanh lọc** — từ đó có tên kinh.

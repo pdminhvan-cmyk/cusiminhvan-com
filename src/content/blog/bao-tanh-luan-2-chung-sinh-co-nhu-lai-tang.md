@@ -15,6 +15,7 @@ faq:
   - { q: "Như Lai tạng có phải là một cái ngã thường hằng không?", a: "Phẩm 7 của chính luận này nói việc chấp thân có thần ngã là một trong năm lỗi mà giáo lý Phật tánh nhằm trừ bỏ. Việc so sánh Như Lai tạng với khái niệm ngã vẫn là đề tài tranh luận trong học giới." }
 source: "CBETA, T31, no. 1611 (Lặc-na-ma-đề dịch) - Việt: bản dịch của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">知一切眾生，皆有如來藏</span> <span class="hanviet-inline">(tri nhất thiết chúng sinh, giai hữu Như Lai tạng)</span> Phẩm 5 trả lời câu hỏi then chốt: làm sao biết mọi chúng sinh có Như Lai tạng. Luận đưa ra ba nghĩa, rồi dùng hình ảnh hư không: phiền não, nghiệp và thân tâm sinh diệt đều nương vào tâm tịnh, nhưng tâm tịnh không nương vào chúng và không bị chúng làm nhiễm.

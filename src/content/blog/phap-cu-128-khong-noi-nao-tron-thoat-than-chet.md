@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 128 (Suppabuddhasakyavatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-128-khong-noi-nao-tron-thoat-than-chet-hero-v1.webp"
 heroAlt: "Pháp Cú 128 — vị vua ngồi trên tầng lầu cao nhất, cầu thang đã dẹp, mà cái chết vẫn tìm tới"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vua Suppabuddha — cậu ruột kiêm nhạc phụ của [Đức Phật](/tra-cuu/duc-phat/) — ôm oán vì Ngài đã rời bỏ công chúa Yasodharā đi tu và vì [Devadatta](/tra-cuu/devadatta/) xuất gia. Ông chặn đường, không cho Phật đi khất thực. Phật quay về, mỉm cười, rồi báo trước với [Tôn giả Ānanda](/tra-cuu/ananda/): bảy ngày nữa nhà vua sẽ bị đất rút ngay chân cầu thang cung điện. Vua dẹp thang, lên ở tầng lầu thứ bảy, đặt lực sĩ canh mỗi cửa — vậy mà vẫn không thoát. Đức Phật nói kệ Pháp Cú 128: **không trên trời, không giữa biển, không trong hang núi, không một chỗ nào trên đời mà đứng đó lại thoát khỏi cái chết.**

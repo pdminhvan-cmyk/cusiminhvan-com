@@ -15,6 +15,7 @@ faq:
   - { q: "Snp 2.7 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Snp 2.7 tương đương Trung A-hàm MA 156 (Kinh Phạm Ba-la-diên). MA 156 đã có bài trên site, có link hai chiều." }
 source: "Tam Tạng Pali - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp2.7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Truyền Thống Bà-la-môn* (<span class="pali">Brāhmaṇadhammikasutta</span>) là bài kệ dài nhất từ đầu Kinh Tập đến đây (32 kệ). Đức Phật kể lại thời Bà-la-môn "không gia súc, không vàng", và lúc họ đổi thay vì "tham lam của cải sung túc của loài người".

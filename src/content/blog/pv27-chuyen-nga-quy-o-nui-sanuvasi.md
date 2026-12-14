@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 27 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv27/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv27/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv27"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ ở Núi Sānuvāsī* (<span class="pali">Sāṇavāsītherapetavatthu</span>). Em trai ngạ quỷ hiện ra xin vị trưởng lão: "Xin ngài hãy bố thí rồi chỉ định (việc ấy là) dành cho chúng tôi." Tôn giả lần lượt dâng thức ăn, y phục, cốc lá, nước uống và giày đến Hội Chúng, mỗi lần hồi hướng: "(Phước báu) này là thuộc về các thân quyến của tôi; mong rằng các thân quyến được an vui."

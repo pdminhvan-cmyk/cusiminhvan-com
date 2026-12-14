@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 81 (Lakuṇḍakabhaddiyattheravatthu); Ch�
 heroImage: "/images/posts/phap-cu-81-bac-tri-khong-dao-dong-truoc-khen-che-hero-v1.webp"
 heroAlt: "Pháp Cú 81 — tảng đá lớn đứng vững giữa cơn gió, biểu tượng tâm bậc trí không lay động trước khen chê"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Kỳ Viên](/tra-cuu/ky-vien/), có một vị tỳ-kheo thân hình thấp lùn tên Bhaddiya thường bị các vị sa-di trẻ rờ đầu, kéo tai, bóp mũi trêu chọc — nhưng ngài chưa một lần giận. Chư Tăng bàn tán, [Đức Phật](/tra-cuu/duc-phat/) xác nhận: ngài đã là bậc [A-la-hán](/tra-cuu/a-la-han/) lậu tận, nên **như tảng đá đặc ruột gió không thể lay, bậc trí không dao động giữa khen và chê** — đó là Pháp Cú 81.

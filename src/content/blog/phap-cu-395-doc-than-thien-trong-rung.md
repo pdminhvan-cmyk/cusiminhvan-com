@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 395 (Kisāgotamīvatthu); Chú giải Pháp C
 heroImage: "/images/posts/phap-cu-395-doc-than-thien-trong-rung-hero-v1.webp"
 heroAlt: "Pháp Cú 395 - vị Tỳ-kheo ni gầy gò mặc y vá ngồi thiền một mình trong rừng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tỳ-kheo ni Kisā Gotamī đến viếng Đức Phật, thấy [trời Đế Thích](/tra-cuu/sakka/) liền quay lui. [Đức Phật](/tra-cuu/duc-phat/) giới thiệu bà là người hạnh đầu-đà bậc nhất và dạy: **người mặc áo đống rác, gầy ốm, lộ mạch gân, độc thân thiền trong rừng - Ta gọi là Bà-la-môn.**

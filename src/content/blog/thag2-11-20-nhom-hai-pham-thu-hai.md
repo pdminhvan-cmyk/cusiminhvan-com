@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 2.11-2.20 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag2.11 đến thag2.20/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag2.11-2.20/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Phẩm thứ hai Nhóm Hai gồm Mahācunda, Jotidāsa, Heraññakāni, Somamitta, Sabbamitta, Mahākāḷa, Tissa, Kimila, Nanda và Sirima. Các câu kệ nói về nghe pháp, nghiệp không mất, đời người ngắn, chọn bạn tinh tấn và đứng vững trước khen chê.

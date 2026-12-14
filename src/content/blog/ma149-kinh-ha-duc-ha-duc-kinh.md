@@ -16,6 +16,7 @@ faq:
   - { q: "MA149 có kinh tương đương bên Pāḷi không?", a: "Theo /api/parallels của SuttaCentral, MA149 tương đương AN6.52 (Tăng Chi Bộ) và EA37.8 (Tăng Nhất A-hàm). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 37, kinh số 149 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">何欲經</span> <span class="hanviet-inline">(hà dục kinh)</span> (*Kinh Hà Dục*). Bà-la-môn Sanh Văn hỏi sáu hạng người mong cầu gì, hành gì, lập bằng gì, nương gì, lấy gì làm đích. Phật đáp từng hạng, đến Sa-môn thì lấy Niết-bàn làm đích. Sanh Văn xin quy y.

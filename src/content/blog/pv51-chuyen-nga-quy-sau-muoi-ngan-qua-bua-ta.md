@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 51 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv51/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv51/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv51"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ với Sáu Mươi Ngàn Quả Búa Tạ* (<span class="pali">Saṭṭhikūṭapetavatthu</span>). Ngạ quỷ kể: "Khi ấy, tôi đã nhìn thấy đấng Giác Ngộ Sunetta, có giác quan đã được tu tập, ngồi ở gốc cây, đang tham thiền, không có sự sợ hãi từ bất cứ đâu. Bằng việc ném đá, tôi đã làm vỡ cái đầu của vị ấy." Quả là "sáu mươi ngàn quả búa tạ rơi xuống đầu của tôi".

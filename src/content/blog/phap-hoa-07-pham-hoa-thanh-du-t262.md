@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-07-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 7/28 - chữ Hán 化城喻品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">化城喻品</span> <span class="hanviet-inline">(Hóa Thành Dụ phẩm)</span> kể "nhân duyên đời trước" đã hứa ở [phẩm 6](/blog/phap-hoa-06-pham-tho-ky-t262/): thuở xa xưa, Phật Đại Thông Trí Thắng ngồi đạo tràng mười tiểu kiếp, rồi chuyển pháp **Tứ đế** và **Mười hai nhân duyên**. Phẩm kết bằng thí dụ nổi tiếng: một vị đạo sư dẫn đoàn người qua đường hiểm năm trăm do-tuần; thấy họ mỏi mệt muốn bỏ cuộc, ông **hóa ra một tòa thành** cho họ nghỉ, rồi mới bảo: "đây là thành hóa, chỗ báu ở phía trước".

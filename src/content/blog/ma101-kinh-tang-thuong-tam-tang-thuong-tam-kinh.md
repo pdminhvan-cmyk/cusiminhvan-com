@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma101-hero-v2.webp"
 heroAlt: "Tỳ-kheo nhiếp tâm trừ niệm bất thiện bằng năm tướng — Kinh Tăng Thượng Tâm, Trung A-hàm 101"
 source: "SuttaCentral — MA 101 增上心經 (Taishō T26, tr. 588a–589a) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">增上心經</span> <span class="hanviet-inline">(tăng thượng tâm kinh)</span> (*Kinh Tăng Thượng Tâm*) là bài **Trung A-hàm 101** của Hán tạng, tương đương [MN20 - Kinh An Trú Tầm](/blog/mn20-kinh-an-tru-tam-vitakkasanthana/). Tại [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng Lâm — vườn Cấp Cô Độc](/tra-cuu/ky-vien/), [Đức Phật](/tra-cuu/duc-phat/) dạy các Tỳ-kheo muốn tu **tăng thượng tâm** thì phải thường niệm **năm tướng** để trừ niệm ác bất thiện. Năm tướng dùng lần lượt, cách trước chưa dứt thì chuyển sang cách sau: (1) niệm một tướng khác tương ưng thiện; (2) quán tai họa của niệm ác; (3) không nhớ nghĩ, không tác ý; (4) dùng tư duy giảm dần niệm; (5) nghiến răng, dùng tâm chế ngự tâm. Mỗi tướng kèm một ảnh dụ — thợ mộc đẽo cây cho thẳng, xác chết quàng cổ, người nhắm mắt, người đổi dáng đi, hai lực sĩ khuất phục kẻ yếu. Ai làm chủ được cả năm thì "tùy ý trong các suy niệm, tự tại trong các đạo tích": muốn niệm thì niệm, không muốn thì thôi.

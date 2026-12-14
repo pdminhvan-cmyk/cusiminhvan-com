@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap443 đến tha-ap452, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap443 đến tha-ap452 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap443 đến tha-ap452"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Vibhīṭaka (Tha-ap 443-452)* (<span class="pali">Vibhītakavagga</span>). Phẩm thứ bốn mươi lăm của phần Trưởng Lão (Vibhītakavagga), gồm 10 ký sự (Tha-ap 443-452): dâng hột trái vibhīṭaka, trái táo, trái billa, trái bhallātaka, hoa uttalī, hoa ambāṭaka, bảo tọa sư tử, ghế kê chân, viền rào và căn nhà che cội Bồ Đề.

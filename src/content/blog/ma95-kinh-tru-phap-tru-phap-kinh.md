@@ -16,6 +16,7 @@ faq:
   - { q: "MA95 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, MA95 tương đương AN10.53, AN10.17 và AN10.18 (Tăng Chi Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 23, kinh số 95 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">住法經</span> <span class="hanviet-inline">(trụ pháp kinh)</span> (*Kinh Trụ Pháp*). Thiện pháp không đứng yên mãi: có thể **thối, trụ hay tăng**. Phật dạy tỳ-kheo tự hỏi mười hai câu về tâm mình, rồi gấp rút sửa như người cứu lửa cháy đầu. Kinh thứ chín của phẩm Uế, quyển 23.

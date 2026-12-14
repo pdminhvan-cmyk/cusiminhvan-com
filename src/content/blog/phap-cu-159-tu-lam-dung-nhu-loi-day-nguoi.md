@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 159 (Padhānikatissattheravatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-159-tu-lam-dung-nhu-loi-day-nguoi-hero-v1.webp"
 heroAlt: "Pháp Cú 159 — vị trưởng lão thức giục chúng tăng hành thiền trong rừng đêm, còn mình thì ngủ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị trưởng lão dẫn năm trăm tỳ-khưu vào rừng, miệng không ngớt hối thúc mọi người tinh tấn hành thiền — nhưng cứ hết lời khuyên là chính ông lại vào thất nằm ngủ. Suốt một mùa an cư, không một ai trong năm trăm vị chứng đạt gì, vì tâm đã rối vì bị dựng dậy giữa đêm. Nghe chuyện, [Đức Phật](/tra-cuu/duc-phat/) nói kệ Pháp Cú 159: **hãy tự làm cho mình đúng như điều mình dạy người; khéo điều phục mình rồi mới điều phục được người, vì chính mình mới là cái khó điều phục nhất.**

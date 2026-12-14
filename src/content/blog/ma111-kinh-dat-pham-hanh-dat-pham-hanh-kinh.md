@@ -16,6 +16,7 @@ faq:
   - { q: "MA111 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral, MA111 tương đương AN6.63 (Tăng Chi Bộ) và T57 (bản Hán dịch riêng). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 27, kinh số 111 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">達梵行經</span> <span class="hanviet-inline">(đạt phạm hạnh (hành, hàng, hạng) kinh)</span> (*Kinh Đạt Phạm Hạnh*). Sáu pháp cần biết: **lậu, thọ, tưởng, dục, nghiệp, khổ**. Mỗi pháp biết theo sáu mặt: tự thể, nhân sanh, hữu báo, thắng liệt, diệt tận, đạo diệt. Biết trọn như vậy gọi là đạt phạm hạnh, diệt tận các lậu.

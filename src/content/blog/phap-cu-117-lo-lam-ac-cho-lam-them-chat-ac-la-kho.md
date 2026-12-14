@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 117 (Seyyasakattheravatthu); Chú giải Ph
 heroImage: "/images/posts/phap-cu-117-lo-lam-ac-cho-lam-them-chat-ac-la-kho-hero-v1.webp"
 heroAlt: "Pháp Cú 117 — từng giọt nước đọng đầy chum, ảnh dụ điều ác nhỏ chứa dồn thành khổ lớn"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị Tỳ-kheo trẻ tên Seyyasaka, nghe lời thầy bày mà phạm một lỗi bất tịnh, rồi phạm đi phạm lại nhiều lần. Khi việc đến tai [Đức Phật](/tra-cuu/duc-phat/) tại [Kỳ Viên](/tra-cuu/ky-vien/), Ngài quở trách, chế ra học giới, và nói Pháp Cú 117: **đã lỡ làm điều ác thì chớ làm thêm, chớ ưa thích nó — vì [nghiệp](/tra-cuu/nghiep/) ác cứ chất chồng lại chỉ thành một đống khổ đau.**

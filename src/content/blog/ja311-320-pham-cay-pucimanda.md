@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja311 đến ja320). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-04.htm; Pāḷi Mahāsaṅgīti ja311 đến ja320 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Cây Pucimanda, Ja 311-320* (<span class="pali">Pucimandavagga</span>). Phẩm thứ hai của Nhóm Bốn Kệ Ngôn. Phẩm mở bằng cây Pucimanda lo bị vạ lây, qua lời dạy hòa giải cho Kassapa, vị thuyết về nhẫn nại, những người khổ trong địa ngục chậu đồng, con thỏ hiến thân, bài kệ khóc người đã chết, và kết bằng lời dạy chỉ nói điều mình làm được.

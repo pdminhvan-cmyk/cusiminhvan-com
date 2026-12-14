@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 6.4 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 6.4 không có kinh tương đương được ghi nhận." }
 source: "SuttaCentral - Therigatha 6.4 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Đi chơi vườn về, ghé tu viện, nghe pháp và "Ngay tại nơi ấy, tôi đã chạm đến Giáo Pháp vô nhiễm, vị thế Bất Tử"; Thánh ni Sujātā kết: "lời dạy của đức Phật là không vô ích."

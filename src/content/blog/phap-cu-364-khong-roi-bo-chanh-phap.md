@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 364 (Dhammārāmattheravatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-364-khong-roi-bo-chanh-phap-hero-v1.webp"
 heroAlt: "Pháp Cú 364 - một vị tỳ-kheo ngồi thiền một mình dưới gốc cây, xa xa là chúng tăng đang tụ họp"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Khi Đức Phật báo sắp nhập [Niết-bàn](/tra-cuu/niet-ban/), Trưởng lão Dhammārāma lặng lẽ tu một mình và bị hiểu lầm là bất kính. [Đức Phật](/tra-cuu/duc-phat/) khen ông và dạy: **tỳ-kheo thích pháp, mến pháp, suy tư và nhớ nghĩ pháp thì không rời bỏ chánh pháp.**

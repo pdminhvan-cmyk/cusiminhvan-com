@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma178-hero-v2.webp"
 heroAlt: "Dụ bốn đàn nai và người thợ săn bẫy mồi — Kinh Lạp Sư, Trung A-hàm 178"
 source: "SuttaCentral — MA 178 獵師經 (Taishō T26, tr. 718b21–720a26) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">獵師經</span> <span class="hanviet-inline">(liệp sư kinh)</span> là bài **Trung A-hàm 178**, tương đương [MN25 — Kinh Bẫy Mồi](/blog/mn25-kinh-bay-moi-nivapa/). Tại [thành Vương xá](/tra-cuu/rajagaha/), trong [rừng Trúc lâm](/tra-cuu/veluvana/), [Đức Phật](/tra-cuu/duc-phat/) kể dụ người thợ săn gieo đồ mồi không phải để nuôi nai mà để nai tham ăn, kiêu loạn, phóng dật rồi sa vào tay thợ. **Bốn đàn nai** thử bốn cách: đàn ăn ngay bị bắt; đàn trốn hẳn vào rừng rồi đói kiệt phải quay lại; đàn ở gần ăn dè vẫn bị bủa lưới; chỉ đàn thứ tư ở nơi thợ săn không tới được mới thoát. Rồi Ngài giải mã: đồ mồi là **[năm dục](/tra-cuu/nam-duc-truong-duong/)** (năm công đức của dục), thợ săn là **[Ác ma vương](/tra-cuu/ma-vuong/)**, đàn nai là các **[Sa-môn](/tra-cuu/sa-mon/), Bà-la-môn**. **Bốn hạng người tu** rơi vào y hệt — kể cả hạng ép xác khổ hạnh và hạng vướng **hai kiến** (hữu kiến, vô kiến). Nơi Ác ma không đến được là **đệ Tứ thiền**, **[bốn vô lượng tâm](/tra-cuu/tu-vo-luong-tam/)** (từ, bi, hỷ, xả), [Phi tưởng phi phi tưởng xứ](/tra-cuu/phi-tuong-phi-phi-tuong-xu/), và [Diệt tận định](/tra-cuu/diet-tho-tuong-dinh/) với [các lậu](/tra-cuu/lau-hoac/) đoạn tận.

@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 4.4 có kinh tương đương không?", a: "Theo /api/parallels: bản Hán T 198 Nghĩa Túc Kinh (full); Mnd 4, Kd 5, Ud 5.6 có nhắc đến (mention)." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp4.4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Nhóm Tám về Trong Sạch* (<span class="pali">Suddhaṭṭhakasutta</span>). Tám bài kệ phê phán ý niệm "Do việc nhìn thấy, con người có được sự thank khiết" (nguyên văn TTPV, chữ thank là lỗi gõ của chữ thanh). Những người chấp "nắm bắt rồi rời bỏ, tựa như con khỉ với việc nắm lấy cành cây trước mặt."

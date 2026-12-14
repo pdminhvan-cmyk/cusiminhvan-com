@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn39-hero-v1.webp"
 heroAlt: "Đức Phật giảng cho chư Tỷ-kheo ở xóm Ngựa — Đại Kinh Xóm Ngựa, MN39"
 source: "SuttaCentral — MN 39 (Mahāassapura Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại xóm Ngựa (Assapura) thuộc xứ Aṅga, Đức Phật nhắc chư Tỷ-kheo: đã được dân chúng gọi là "Sa-môn" thì phải thực hành những pháp làm nên một Sa-môn thật, để danh xưng ấy chân chánh và của cúng dường mình thọ hưởng có kết quả lớn. Ngài vạch một lộ trình tăng tiến **chín pháp**: tàm quý → thân, khẩu, ý, sanh mạng thanh tịnh → hộ trì các căn → tiết độ ăn uống → chú tâm cảnh giác → chánh niệm tỉnh giác; sau mỗi bước đều có lời nhắc "chớ tự mãn khi còn việc đáng làm hơn". Kế đó là đoạn trừ **năm triền cái** (kèm năm ví dụ: nợ, bệnh, ngục, nô lệ, sa mạc), chứng **bốn tầng [thiền](/tra-cuu/thien-jhana/)**, rồi **[ba minh](/tra-cuu/tam-minh/)**: túc mạng, thiên nhãn và lậu tận. Khi lậu hoặc đã đoạn tận, vị ấy mới thật sự xứng **bảy danh hiệu** — Sa-môn, Bà-la-môn, bậc đã tắm sạch, bậc đã biết, bậc có học, bậc Thánh và [A-la-hán](/tra-cuu/a-la-han/).

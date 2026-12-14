@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 49 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 49." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv49/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv49"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung do sự Đảnh Lễ* (<span class="pali">Vandanavimanavatthu</span>). Lời đáp: "sau khi nhìn thấy các vị Sa-môn có giới hạnh, tôi đã đảnh lễ các bàn chân, và tôi đã làm cho tâm được tịnh tín." Một trong những chuyện ngắn nhất tập, không có vật bố thí nào.

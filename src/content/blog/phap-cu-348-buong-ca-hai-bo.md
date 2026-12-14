@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 348 (Uggasenavatthu); Chú giải Pháp Cú
 heroImage: "/images/posts/phap-cu-348-buong-ca-hai-bo-hero-v2.webp"
 heroAlt: "Pháp Cú 348 — một người đứng lặng trên đầu sào tre cao giữa đám đông, buông tay khỏi quá khứ và tương lai"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Công tử Uggasena mê một cô đào xiếc đến mức bỏ nhà theo gánh hát, học nghề nhào lộn trên sào cao. Ngày chàng biểu diễn ở [Vương Xá](/tra-cuu/vuong-xa/), [Đức Phật](/tra-cuu/duc-phat/) ngự đến; đám đông quay sang nhìn Phật, bỏ mặc chàng chơ vơ trên đầu sào. Ngay lúc ấy Phật dạy kệ **348: buông quá khứ, buông tương lai, buông luôn hiện tại — qua được bờ kia thì không còn trở lại sanh già.** Nghe xong, Uggasena đắc [A-la-hán](/tra-cuu/a-la-han/) ngay trên đầu sào.

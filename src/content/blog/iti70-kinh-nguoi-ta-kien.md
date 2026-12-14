@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 70 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti70"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Người Tà Kiến* (<span class="pali">Micchādiṭṭhikasutta</span>). Kinh nói: "Ta đã thấy các chúng sanh thành tựu thân làm ác, thành tựu lời nói ác, thành tựu ý nghĩ ác, chỉ trích các bậc Thánh, có tà kiến".

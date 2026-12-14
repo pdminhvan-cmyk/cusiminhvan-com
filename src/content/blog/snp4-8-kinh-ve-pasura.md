@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 4.8 có kinh tương đương không?", a: "Theo /api/parallels: bản Hán T 198 Nghĩa Túc Kinh." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp4.8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh về Pasūra* (<span class="pali">Pasūrasutta</span>). Mười một bài kệ, kệ cuối nói với Pasūra. Người tranh luận "mong muốn lời ca ngợi"; thắng thì "hãnh diện vì điều ấy", thua thì "than vãn, sầu muộn". Các bậc thiện xảo "nói sự trong sạch hiển nhiên là không do việc ấy."

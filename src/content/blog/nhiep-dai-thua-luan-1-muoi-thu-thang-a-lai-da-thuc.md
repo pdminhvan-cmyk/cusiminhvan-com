@@ -15,6 +15,7 @@ faq:
   - { q: "Vì sao thức này gọi là A-lại-da?", a: "Luận nói các pháp tạp nhiễm có sinh đều được thâu chứa trong thức này với tư cách là quả, thức này thâu chứa chúng với tư cách là nhân; lại vì chúng sinh chấp thức này làm tự ngã, nên gọi là A-lại-da." }
 source: "CBETA, T31, no. 1594 (Bồ-tát Vô Trước tạo, Ngài Huyền Trang dịch) – bản dịch của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">無始時來界，一切法等依</span> <span class="hanviet-inline">(vô thủy thời lai giới, nhất thiết pháp đẳng y)</span> Phần mở đầu *Nhiếp Đại thừa luận* nêu mười điều thù thắng làm khung cho toàn bộ luận, rồi bắt đầu với điều thứ nhất: thức A-lại-da là chỗ nương của cái cần biết.

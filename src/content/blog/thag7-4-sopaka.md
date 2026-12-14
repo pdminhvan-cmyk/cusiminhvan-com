@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 7.4 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag7.4/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag7.4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Sopāka gặp đức Phật kinh hành, đảnh lễ và kinh hành theo sau. Được hỏi, Ngài đáp không chút sợ hãi. Đức Phật tùy hỷ, khen dân chúng được cúng dường vị này là có lợi ích, và cho Ngài thọ cụ túc lúc bảy tuổi bằng lời gọi hãy đến gặp Ta.

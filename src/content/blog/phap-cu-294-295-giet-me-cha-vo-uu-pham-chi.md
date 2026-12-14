@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 294-295 (Lakuṇḍakabhaddiyavatthu); Chú g
 heroImage: "/images/posts/phap-cu-294-295-giet-me-cha-vo-uu-pham-chi-hero-v1.webp"
 heroAlt: "Pháp Cú 294-295 - Đức Phật ngồi giữa các tỳ-kheo, đưa tay chỉ một vị tỳ-kheo dáng thấp nhỏ đang đi ngang qua"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** [Đức Phật](/tra-cuu/duc-phat/) chỉ Tôn giả Lakuṇṭaka Bhaddiya và nói vị ấy "đã giết mẹ cha". **Đó là ẩn dụ: diệt ái và mạn, đoạn thường kiến và đoạn kiến, dứt tham đắm nơi căn trần và triền cái thì bậc phạm chí sống vô ưu.**

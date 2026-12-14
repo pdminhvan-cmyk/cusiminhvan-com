@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja356 đến ja360). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-05.htm; Pāḷi Mahāsaṅgīti ja356 đến ja360 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Bông Tai Ngọc Ma-ni (phần 2), Ja 356-360* (<span class="pali">Maṇikuṇḍalavagga</span>). Nửa sau phẩm thứ nhất của Nhóm Năm Kệ Ngôn, 26 bài kệ. Chàng Kāraṇḍiya ném đá vào hang để dạy thầy rằng không thể san phẳng lòng người; chim cút cùng quạ, ếch, nhặng xanh giết voi chúa; người phụ nữ xin chịu tội thay đứa bé Dhammapāla; nai cái xin chết trước nai chồng; và lời kể về hoàng hậu Susandhi.

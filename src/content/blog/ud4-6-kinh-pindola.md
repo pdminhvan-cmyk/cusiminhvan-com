@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 4.6 có kinh tương đương không?", a: "Theo SuttaCentral: Pháp Cú 185 (phẩm Phật Đà, Dhp 179-196), Trường Bộ 14, bản Hán T210, T212, T213 và Udānavarga 31. Trên site có bài Pháp Cú 184-185." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Piṇḍola* (<span class="pali">Piṇḍolasutta</span>). Tôn giả Piṇḍola Bhāradvāja "sống ở rừng, đi khất thực, mặc y lượm từ đống rác, chỉ mang ba y". Lời cảm hứng: "Không mắng, không gia hại, Chế ngự trong giới bổn".

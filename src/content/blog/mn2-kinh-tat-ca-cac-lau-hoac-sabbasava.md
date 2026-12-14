@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn2-hero-v1.webp"
 heroAlt: "Bảy nẻo đoạn trừ lậu hoặc — Kinh Tất Cả Các Lậu Hoặc, MN2"
 source: "SuttaCentral — MN 2 (Sabbāsava Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Kỳ Viên](/tra-cuu/ky-vien/) ở [Sāvatthī](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) dạy "pháp môn phòng hộ tất cả [lậu hoặc](/tra-cuu/lau-hoac/)" — chất phiền não ngấm ngầm chảy rỉ trong tâm. Điểm then chốt là **như lý tác ý**: chú tâm sai thì lậu hoặc chưa sanh được sanh, đã sanh thì tăng; chú tâm đúng thì ngược lại. Từ đó Ngài phân ra **bảy cách** đoạn trừ, tùy loại lậu hoặc mà dùng: do **tri kiến**, do **phòng hộ**, do **thọ dụng**, do **kham nhẫn**, do **tránh né**, do **trừ diệt**, do **tu tập**. Cách thứ nhất — tri kiến — là gốc: kẻ [phàm phu](/tra-cuu/puthujjana/) do tác ý sai mà rơi vào **mười sáu mối nghi** và **sáu tà kiến** về tự ngã; còn vị Thánh đệ tử như lý tác ý về [Tứ Diệu Đế](/tra-cuu/tu-dieu-de/) thì đoạn ngay **ba kiết sử** (thân kiến, nghi, giới cấm thủ) — tức chứng quả [Dự lưu](/tra-cuu/du-luu/). Sáu cách còn lại lo những lậu hoặc đời thường: giữ sáu căn, dùng bốn vật dụng có quán tưởng, nhẫn khổ, lánh nguy, dứt ác niệm, và tu bảy giác chi. Trọn vẹn cả bảy, vị ấy "đã đoạn diệt khát ái, đã thoát ly kiết sử, đã chánh quán kiêu mạn, đã diệt tận khổ đau".

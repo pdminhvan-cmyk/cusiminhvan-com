@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 71 (Ahipetavatthu); Chú giải Pháp Cú"
 heroImage: "/images/posts/phap-cu-71-nghiep-ac-am-i-nhu-lua-vui-tro-hero-v1.webp"
 heroAlt: "Pháp Cú 71 — hai vị tỳ-kheo xuống núi Linh Thứu, bóng một con ngạ quỷ mình rắn cháy âm ỉ trong sương"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trên đường từ núi Linh Thứu xuống [thành Vương Xá](/tra-cuu/rajagaha/) khất thực, Tôn giả [Mục-kiền-liên](/tra-cuu/moggallana/) mỉm cười khi thấy một con ngạ quỷ mình rắn thân dài, lửa cháy suốt từ đầu tới đuôi. Trước [Đức Phật](/tra-cuu/duc-phat/) tại [Trúc Lâm](/tra-cuu/veluvana/), Ngài kể lại gốc rễ: kiếp xưa kẻ ấy đã đốt am lá của một [vị Phật Độc Giác](/tra-cuu/doc-giac-phat/). [Nghiệp](/tra-cuu/nghiep/) ấy không trổ quả ngay — **như sữa mới vắt chưa đông tức khắc** — nhưng âm ỉ đi theo, rồi bùng lên thiêu đốt qua nhiều kiếp. Đó là Pháp Cú 71.

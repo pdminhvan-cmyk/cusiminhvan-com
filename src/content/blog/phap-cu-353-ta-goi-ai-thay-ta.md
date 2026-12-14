@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 353 (Upakājīvakavatthu); Chú giải Pháp 
 heroImage: "/images/posts/phap-cu-353-ta-goi-ai-thay-ta-hero-v1.webp"
 heroAlt: "Pháp Cú 353 - Đức Phật mang bát đi trên đường đất, du sĩ Upaka đứng bên đường hỏi chuyện"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trên đường về [Ba-la-nại](/tra-cuu/ba-la-nai/) sau khi thành đạo, du sĩ [Upaka](/tra-cuu/upaka/) hỏi [Đức Phật](/tra-cuu/duc-phat/) ai là thầy Ngài. Ngài đáp: **Ta vượt thắng, rõ biết tất cả, không nhiễm pháp nào, ái diệt tự giải thoát; đã tự mình chứng biết, Ta gọi ai là thầy?**

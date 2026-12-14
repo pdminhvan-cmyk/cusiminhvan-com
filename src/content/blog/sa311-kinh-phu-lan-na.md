@@ -10,6 +10,7 @@ heroImage: "/images/posts/sa311-hero-v2.webp"
 heroAlt: "Tôn giả Phú-lan-na đứng an nhiên giữa dân xứ Thâu-lô-na hung bạo — Kinh Phú-lan-na, SA311 (Tạp A-hàm)"
 source: "SuttaCentral — SA 311 (雜阿含, 富樓那), Hán tạng Taishō T2 no.99 (T 0089b–c), Cầu-na Bạt-đà-la dịch; bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Xá-vệ](/tra-cuu/savatthi/), trong vườn [Cấp Cô Độc](/tra-cuu/anathapindika/) rừng [Kỳ-đà](/tra-cuu/ky-vien/), Tôn giả [Phú-lan-na](/tra-cuu/punna-sunaparanta/) xin [Đức Phật](/tra-cuu/duc-phat/) một lời pháp vắn tắt để về sống độc cư. Thế Tôn dạy gọn qua [sáu căn](/tra-cuu/sau-xuc-xu/): với sắc/thanh/hương/vị/xúc/pháp vừa ý, nếu khởi hỷ lạc – tán thán – hệ lụy thì chuỗi tâm dẫn tới tham ái, ách ngại, **xa Niết-bàn**; ngược lại thì **gần Niết-bàn**. Khi ngài thưa sẽ về xứ [Thâu-lô-na](/tra-cuu/sunaparanta/) hung bạo ở phương Tây, Thế Tôn hỏi dồn **bốn nấc** hại tăng dần — mắng nhiếc, đánh tay – ném đá, dao gậy, đến giết — và nấc nào ngài cũng đáp bằng tâm xem kẻ kia là "hiền thiện, trí tuệ" vì họ chưa làm điều tệ hơn. Thế Tôn khen ngài khéo học hạnh **nhẫn nhục** và cho đi. Về Thâu-lô-na, chỉ một mùa an cư ngài thuyết pháp cho **năm trăm Ưu-bà-tắc**, dựng **năm trăm Tăng-già-lam**, chứng [Tam minh](/tra-cuu/tam-minh/) rồi [nhập Niết-bàn](/tra-cuu/niet-ban/) tại đó.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd8). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Câu Hỏi của Thanh Niên Mettagū* (<span class="pali">Mettagū&shy;māṇava&shy;pucchā&shy;niddesa</span>). Bài thứ tư của Tiểu Diễn Giải giảng các câu hỏi của thanh niên Mettagū (Snp 5.5), một trong những phẩm dài nhất của Pārāyana. Mettagū hỏi nguồn gốc khổ, cách vượt dòng lũ, rồi xin được dạy thêm; đức Phật trả lời bằng giáo pháp thấy ngay hiện tại.

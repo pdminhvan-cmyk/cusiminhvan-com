@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 17 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti17"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Hữu Học Thứ Hai* (<span class="pali">Dutiyasekhasutta</span>). Kinh là cặp của Iti 16, chuyển từ chi phần bên trong sang bên ngoài: "Này các Tỷ-kheo, vị Tỷ-kheo làm bạn với thiện, từ bỏ bất thiện, tu tập thiện."

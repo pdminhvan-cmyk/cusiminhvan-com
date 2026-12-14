@@ -35,6 +35,8 @@ export const subcategories: Record<string, { slug: string; name: string; desc: s
     { slug: 'kinh-trung-bo', name: 'Kinh Trung Bộ', desc: 'Majjhima Nikāya — Trung Bộ Kinh: các bài kinh độ dài trung bình trong tạng Pāḷi.' },
     { slug: 'trung-a-ham', name: 'Trung A-hàm', desc: 'Madhyama Āgama (中阿含) — Trung A-hàm thuộc Hán tạng, tương đương Trung Bộ của tạng Pāḷi.' },
     { slug: 'tap-a-ham', name: 'Tạp A-hàm', desc: 'Saṃyukta Āgama (雜阿含) — Tạp A-hàm thuộc Hán tạng; một số kinh là bản tương đương Hán cho Kinh Trung Bộ.', image: '/images/posts/sa1077-hero-v1.webp' },
+    { slug: 'truong-a-ham', name: 'Trường A-hàm', desc: 'Dīrgha Āgama (長阿含) — Trường A-hàm thuộc Hán tạng, 30 kinh dài do Phật-đà-da-xá và Trúc Phật Niệm dịch; tương đương Trường Bộ (Dīgha Nikāya) của tạng Pāḷi. Bản Việt HT. Thích Tuệ Sỹ.', image: '/images/posts/da2-1-hero-v1.webp' },
+    { slug: 'tang-nhat-a-ham', name: 'Tăng Nhất A-hàm', desc: 'Ekottarika Āgama (增壹阿含) — Tăng Nhất A-hàm thuộc Hán tạng, các kinh xếp theo pháp số từ một đến mười một; tương đương Tăng Chi Bộ Pāḷi, nhiều kinh song tạng với Trung Bộ. Bản Việt Thích Đức Thắng – Tuệ Sỹ.', image: '/images/posts/ea12-1-hero-v1.webp' },
     { slug: 'kinh-tuong-ung', name: 'Kinh Tương Ưng', desc: 'Saṃyutta Nikāya — Tương Ưng Bộ Kinh: các kinh ngắn xếp theo chủ đề trong tạng Pāḷi; đối chiếu Tạp A-hàm (雜阿含) Hán tạng.' },
     { slug: 'tieu-bo', name: 'Tiểu Bộ', desc: 'Khuddaka Nikāya — Tiểu Bộ Kinh trong tạng Pāḷi: Tiểu Tụng, Kinh Tập, Phật Tự Thuyết, Phật Thuyết Như Vậy, Thiên Cung Sự, Ngạ Quỷ Sự, Phật Sử, Hạnh Tạng, Trưởng Lão Tăng Kệ, Trưởng Lão Ni Kệ, Phân Tích Đạo, Milinda Vấn Đạo, Diễn Giải, Cẩm Nang Học Phật, Tam Tạng Chỉ Nam, Thánh Nhân Ký Sự, Bổn Sanh…; nguyên văn Pāḷi, bản Việt và đối chiếu Hán tạng khi có.', image: '/images/posts/khp1-hero-v1.webp' },
     { slug: 'kinh-phap-cu', name: 'Kinh Pháp Cú', desc: 'Dhammapada — Kinh Pháp Cú: 423 câu kệ thuộc Tiểu Bộ, tạng Pāḷi; đối chiếu Pháp Cú kinh (法句經) Hán tạng.' },
@@ -71,6 +73,8 @@ export const allSubcategories = Object.values(subcategories).flat();
 
 // Thứ tự kinh: lấy mã kinh trong slug (mn1, ma106, dhp183...) → số; bài không có mã xếp cuối.
 export function suttaOrder(slug: string): number {
+  const e = slug.match(/^ea(\d+)-(\d+)-/); // Tăng Nhất A-hàm: EA<phẩm>.<kinh> -> ea12-1-…
+  if (e) return parseInt(e[1], 10) * 100 + parseInt(e[2], 10);
   const m = slug.match(/(?:^|-)(?:mn|ma|dn|da|sn|sa|an|ea|dhp|snp|ud|iti|thag|thig)(\d+)/);
   return m ? parseInt(m[1], 10) : Number.MAX_SAFE_INTEGER;
 }

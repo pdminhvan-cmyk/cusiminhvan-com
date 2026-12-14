@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap523 đến tha-ap532, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap523 đến tha-ap532 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap523 đến tha-ap532"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Tiṇadāyaka (Tha-ap 523-532)* (<span class="pali">Tiṇadāyakavagga</span>). Phẩm thứ năm mươi ba của phần Trưởng Lão (Tiṇadāyakavagga), gồm 10 ký sự (Tha-ap 523-532): nắm cỏ, cái giường, quy y, dầu thoa, tấm vải, cây gậy, hoa nela, hốt lá Bồ Đề, trái āmaṇḍa và Sugandha tán dương đức Phật Kassapa.

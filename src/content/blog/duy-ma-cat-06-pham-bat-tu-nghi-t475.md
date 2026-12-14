@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-duy-ma-cat-06-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 6/13 - chữ Hán 不思議品, nhãn Đại Thừa"
 source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">不思議品</span> <span class="hanviet-inline">(Bất Tư Nghì phẩm)</span> mở đầu bằng một chi tiết đời thường: Xá-lợi-phất thấy phòng trống không có ghế, thầm lo đại chúng ngồi đâu. Duy-ma-cật nhân đó dạy về cách cầu pháp, rồi giới thiệu pháp môn "giải thoát không thể nghĩ bàn" với hình ảnh núi Tu-di nằm gọn trong hạt cải.

@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja547). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/TTPV/34_Ja_III.pdf; Pāḷi Mahāsaṅgīti ja547 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Vessantara Vĩ Đại (phần 1), Ja 547a* (<span class="pali">Vessantarajātaka</span>). Phần 1 của chuyện cuối cùng trong Bổn Sanh (kệ 6112-6333). Thiên Chủ Sakka ban cho nàng Phusatī mười điều ân huệ; nàng trở thành hoàng hậu của vua Sañjaya xứ Sivi và sanh thái tử Vessantara. Vessantara bố thí con voi báu cho các Bà-la-môn đến xin; dân Sivi giận dữ đòi trục xuất. Công chúa Maddī quyết đi theo chồng vào rừng; mẫu hậu Phusatī than khóc, Vessantara bố thí lớn rồi rời kinh thành cùng vợ và hai con.

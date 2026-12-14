@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.1.6, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.1.6/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Nhận Biết Cảm Thọ của Vị A-la-hán* (<span class="pali">Arahanta&shy;vedanā&shy;vediyana&shy;pañha</span>). Câu hỏi thứ sáu Phẩm Đức Phật: vị A-la-hán cảm thọ ở thân mà không ở tâm, vậy sao không làm chủ được thân? Nagasena: mười pháp như lạnh, nóng, đói, già, bệnh, chết luôn theo thân; phàm nhân đau cả tâm vì tâm chưa tu tập, còn tâm A-la-hán được buộc vào cột trụ định, như thân cây lớn đứng yên khi cành lay trong gió.

@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 351-352 (Māravatthu); Chú giải Pháp Cú"
 heroImage: "/images/posts/phap-cu-351-352-than-nay-than-cuoi-cung-hero-v1.webp"
 heroAlt: "Pháp Cú 351-352 - chú tiểu La-hầu-la nằm ngủ trước hương thất, voi chúa khổng lồ quấn vòi trên đầu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** [Ma vương](/tra-cuu/ma-vuong/) hóa voi chúa quấn vòi lên đầu Tôn giả [La-hầu-la](/tra-cuu/rahula/) đang ngủ trước hương thất. [Đức Phật](/tra-cuu/duc-phat/) dạy: **bậc đã tới đích, lìa ái, nhổ mũi tên sanh tử thì không sợ; thân này là thân cuối, vị ấy được gọi bậc đại trí, đại nhân.**

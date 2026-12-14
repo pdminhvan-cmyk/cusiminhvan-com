@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja101 đến ja110). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01c.htm; Pāḷi Mahāsaṅgīti ja101 đến ja110 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Hơn Một Trăm Người, Ja 101-110* (<span class="pali">Parosatavagga</span>). Phẩm thứ mười một của Nhóm Một Kệ Ngôn: mười chuyện, mỗi chuyện một bài kệ. Các bài kệ nói về giá trị của một người có trí tuệ, người bảo vệ hóa kẻ hại, nơi có kẻ thù, bánh xe quay trên đầu kẻ tham, nỗi sợ vô cớ, người vợ đòi hỏi, giá trị của học nghề và một câu đố về mùi hương.

@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja91 đến ja100). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01b.htm; Pāḷi Mahāsaṅgīti ja91 đến ja100 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Đã Được Thoa Vào, Ja 91-100* (<span class="pali">Littavagga</span>). Phẩm thứ mười của Nhóm Một Kệ Ngôn: mười chuyện, mỗi chuyện một bài kệ. Phẩm có bài kệ vô thường nổi tiếng (Ja 95, cũng có trong Trường Bộ và Tương Ưng), hình ảnh mang bát dầu đầy để giữ tâm (Ja 96), bài kệ về khổ hạnh (Ja 94) và bài kệ về khổ đội lốt lạc (Ja 100) mà Kinh Phật Tự Thuyết 2.8 cũng có.

@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 383 (Pasādabahulabrāhmaṇavatthu); Chú gi
 heroImage: "/images/posts/phap-cu-383-tinh-tan-doan-dong-hero-v1.webp"
 heroAlt: "Pháp Cú 383 - người Bà-la-môn cung kính đón các vị tỳ-kheo vào nhà cúng dường"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một Bà-la-môn hoan hỷ cúng dường, gọi mọi tỳ-kheo là A-la-hán khiến các vị ngại không đến nữa. [Đức Phật](/tra-cuu/duc-phat/) dạy các tỳ-kheo hãy tu cho xứng: **tinh tấn đoạn dòng, từ bỏ dục lạc, biết được các hành đoạn diệt, ấy là bậc vô vi.**

@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja361 đến ja365). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-05.htm; Pāḷi Mahāsaṅgīti ja361 đến ja365 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Màu Da và Dáng Vóc (phần 1), Ja 361-365* (<span class="pali">Vaṇṇārohavagga</span>). Nửa đầu phẩm thứ hai của Nhóm Năm Kệ Ngôn. Sư tử và cọp suýt mất tình bạn vì lời đâm thọc; một vị quan kết luận giới hạnh hơn kiến thức; bài kệ về sự liêm sỉ và người bạn thật (song song Kinh Hổ Thẹn, Snp 2.3); đom đóm không nhóm được lửa; con khỉ không quên người bắt rắn đã đánh mình.

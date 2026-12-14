@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 60 (Aññatarapurisavatthu); Chú giải Ph
 heroImage: "/images/posts/phap-cu-60-luan-hoi-dai-voi-ke-ngu-hero-v1.webp"
 heroAlt: "Pháp Cú 60 — vị vua thức trắng bên cửa sổ trong đêm dài, ánh trăng mờ trên thành Xá-vệ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vua Ba-tư-nặc trông thấy vợ một người nghèo rồi đem lòng si mê, bày mưu hãm hại người chồng để chiếm đoạt. Đêm ấy vua không chợp mắt được vì lửa dục thiêu đốt, lại nghe bốn âm thanh kinh dị vọng lên từ địa ngục. Sáng ra, [Đức Phật](/tra-cuu/duc-phat/) tại [Kỳ Viên](/tra-cuu/ky-vien/) giải cho vua nghe gốc rễ bốn tiếng kêu ấy, rồi nói Pháp Cú 60: **đêm dài với người thức, đường dài với kẻ mỏi mệt — và luân hồi dài dằng dặc với kẻ ngu không biết Chánh pháp.**

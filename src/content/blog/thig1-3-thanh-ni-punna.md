@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 1.3 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.3." }
 source: "SuttaCentral - Therīgāthā 1.3 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ thứ ba của *Trưởng Lão Ni Kệ* là của Thánh ni Puṇṇā. Kệ khuyên làm đầy các Pháp như trăng tròn ngày rằm, để trí tuệ tròn đủ phá tan [vô minh](/tra-cuu/vo-minh/).

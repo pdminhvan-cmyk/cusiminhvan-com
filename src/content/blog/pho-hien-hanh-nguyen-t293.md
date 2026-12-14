@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-pho-hien-hero-v3.webp"
 heroAlt: "Phẩm Phổ Hiền Hạnh Nguyện — chữ Hán 普賢行願, nhãn Đại Thừa"
 source: "CBETA, T10, no. 293, quyển 40 (Bát-nhã dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Phẩm Phổ Hiền Hạnh Nguyện là quyển thứ 40, quyển cuối, của Kinh Hoa Nghiêm bản 40 quyển do ngài **Bát-nhã** (Prajñā, người nước Kế-tân) dịch vào đời Đường. Sau khi khen ngợi công đức Như Lai là "nói mãi không hết", Bồ-tát Phổ Hiền chỉ cho Thiện Tài và chư Bồ-tát con đường thành tựu công đức ấy: **mười hạnh nguyện rộng lớn**. Bài trích đoạn nêu mười nguyện, nguyện thứ nhất (lễ kính chư Phật) làm mẫu cho cấu trúc chung, nguyện thứ chín (**hằng thuận chúng sinh**, với ví dụ cây Bồ-đề giữa sa mạc) và nguyện thứ mười (**phổ giai hồi hướng**).

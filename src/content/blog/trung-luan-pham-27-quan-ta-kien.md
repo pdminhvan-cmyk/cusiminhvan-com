@@ -14,6 +14,7 @@ faq:
   - { q: "Kệ cuối Trung luận là kệ gì?", a: "Là kệ đảnh lễ đức Phật Cù-đàm, bậc vì thương xót mà nói pháp để đoạn trừ mọi kiến chấp. Bản Phạn tương ứng là kệ 27.30 Mūlamadhyamakakārikā." }
 source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản dịch của trang · Phạn văn GRETIL"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">悉斷一切見</span> <span class="hanviet-inline">(tất đoạn nhất thiết kiến)</span> Phẩm cuối của Trung luận gom lại các kiến chấp về ngã và thế gian: ta đã có trong quá khứ hay không, ta sẽ có trong vị lai hay không, thế gian thường hay vô thường, có biên hay không biên. Long Thọ cho thấy tất cả đều đặt trên giả định có một cái ngã tự tánh, rồi kết thúc luận bằng kệ đảnh lễ đức Phật, người dạy pháp để đoạn mọi kiến.

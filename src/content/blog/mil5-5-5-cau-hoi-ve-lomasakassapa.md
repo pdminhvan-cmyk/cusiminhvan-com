@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.5.5, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.5.5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Lomasakassapa* (<span class="pali">Buddha&shy;aviheṭhaka&shy;pañha</span>). Câu hỏi đối chọi: Phật nói tiền kiếp làm người, Ngài không hãm hại chúng sanh, nhưng khi là ẩn sĩ Lomasakassapa lại giết trăm mạng tế lễ Vājapeyya. Nagasena đáp: đó không phải bản tánh của Bồ Tát; ẩn sĩ vì thấy công chúa Candavatī mà tâm tán loạn như người điên, như lời kệ với Sayha cho thấy. Khi tâm trở lại, vị ấy xuất gia và sanh cõi Phạm Thiên.

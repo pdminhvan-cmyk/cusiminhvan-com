@@ -16,6 +16,7 @@ faq:
   - { q: "MA94 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, MA94 tương đương AN10.87 (Tăng Chi Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 23, kinh số 94 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">黑比丘經</span> <span class="hanviet-inline">(hắc Tỳ-kheo kinh)</span> (*Kinh Hắc Tỳ-kheo*). Nhân một tỳ-kheo hay tranh cãi, Phật dạy **bảy điều** khiến người tu không được quý mến, rồi bảy điều ngược lại. Ví dụ ngựa dữ và ngựa lành trong chuồng. Kinh thứ tám của phẩm Uế, quyển 23.

@@ -5,6 +5,8 @@ export type Hub = { path: string; sub: string; name: string; short: string; code
 export const HUBS: Hub[] = [
   { path: '/kinh-trung-bo/', sub: 'kinh-trung-bo', name: 'Kinh Trung Bộ (Majjhima Nikāya)', short: 'Kinh Trung Bộ', code: 'MN' },
   { path: '/trung-a-ham/', sub: 'trung-a-ham', name: 'Trung A-hàm (Madhyama Āgama)', short: 'Trung A-hàm', code: 'MA' },
+  { path: '/truong-a-ham/', sub: 'truong-a-ham', name: 'Trường A-hàm (Dīrgha Āgama)', short: 'Trường A-hàm', code: 'DA' },
+  { path: '/tang-nhat-a-ham/', sub: 'tang-nhat-a-ham', name: 'Tăng Nhất A-hàm (Ekottarika Āgama)', short: 'Tăng Nhất A-hàm', code: 'EA' },
   { path: '/kinh-phap-cu/', sub: 'kinh-phap-cu', name: 'Kinh Pháp Cú (Dhammapada)', short: 'Kinh Pháp Cú', code: 'DHP' },
   { path: '/khai-luan/', sub: 'khai-luan-phat-hoc', name: 'Khái luận Phật học', short: 'Khái luận Phật học' },
 ];

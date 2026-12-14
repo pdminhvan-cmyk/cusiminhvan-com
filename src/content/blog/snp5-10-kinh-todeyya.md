@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 5.10 có kinh tương đương không?", a: "Theo /api/parallels: chỉ có các đoạn giải thích trong Cūḷaniddesa." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp5.10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Todeyya* (<span class="pali">Todeyyasutta</span>). Bốn bài kệ. Với người đã dứt dục, ái và nghi, "đối với người ấy không có sự giải thoát khác nữa." Vị hiền trí là "vị không sở hữu gì, không bị dính mắc ở dục và hữu."

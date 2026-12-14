@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 49 (Macchariyakosiyaseṭṭhivatthu); Chú
 heroImage: "/images/posts/phap-cu-49-mau-ni-khat-thuc-nhu-ong-hut-mat-hero-v1.webp"
 heroAlt: "Pháp Cú 49 — con ong lấy mật rời đi, để lại nguyên vẹn sắc và hương của hoa"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một phú ông ở gần [Vương Xá](/tra-cuu/vuong-xa/) giàu nứt vách nhưng keo đến mức trốn lên tầng bảy nướng bánh ăn một mình cho không ai xin được. [Đức Phật](/tra-cuu/duc-phat/) sai Tôn giả Mục-kiền-liên đến hoá độ. Ngài nhận bánh, đưa cả hai vợ chồng về [Kỳ Viên](/tra-cuu/ky-vien/) cúng dường — mà gia sản nhà họ vẫn nguyên, lòng họ lại mở ra. Để tán thán cách một bậc tu hành đi vào đời, Đức Phật nói **Pháp Cú 49: như ong lấy mật mà không hại sắc hương của hoa, bậc mâu-ni đi vào làng cũng vậy.**

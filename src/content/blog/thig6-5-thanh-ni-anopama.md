@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 6.5 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 6.5 không có kinh tương đương được ghi nhận." }
 source: "SuttaCentral - Therigatha 6.5 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Được hỏi cưới với lời hứa "vàng và ngọc tám lần", Thánh ni Anopamā chọn nghe pháp, xuất gia, và kết: "Hôm nay, đối với tôi là đêm thứ bảy, kể từ lúc ấy tham ái đã được làm khô héo."

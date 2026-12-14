@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap303 đến tha-ap312, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap303 đến tha-ap312 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap303 đến tha-ap312"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Padumakesara (Tha-ap 303-312)* (<span class="pali">Padumakesaravagga</span>). Phẩm thứ ba mươi mốt của phần Trưởng Lão (Padumakesaravagga), gồm 10 ký sự (Tha-ap 303-312): nhụy sen, mọi vật thơm, vật thực thượng hạng, nghe Pháp, trái cây, niềm tịnh tín, tu viện, lớp vữa tô, giấc mơ thấy đức Phật và sườn núi.

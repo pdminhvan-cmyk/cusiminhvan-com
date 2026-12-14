@@ -15,6 +15,7 @@ faq:
   - { q: "Snp 1.4 có bản Hán tương đương không?", a: "Có. Theo /api/parallels: Tạp A-hàm 98 và Biệt dịch Tạp A-hàm 264 (耕田, Canh Điền), Tạp A-hàm bản một quyển (SA3 1), cùng SN 7.11. Các bài này chưa có trên site." }
 source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp1.4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Kasībhāradvāja* (<span class="pali">Kasībhāradvājasutta</span>) kể cuộc gặp giữa đức Phật và một Bà-la-môn chủ ruộng. Ông bảo: "Này Sa-môn, tôi cày và tôi gieo hạt". Ngài đáp Ngài cũng cày, và việc cày ấy "có kết quả là sự Bất Tử".

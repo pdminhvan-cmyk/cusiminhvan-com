@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 3.6 có kinh tương đương không?", a: "Theo /api/parallels: Mahavastu (Phạn) và Đại Tạng T 190 Phật Bản Hạnh Tập Kinh quyển 39 (Hán); đoạn văn xuôi đầu tương đương DN 2; kệ 518 tương đương DN 21; một nhóm kệ cuối đối chiếu với MN 92, Snp 3.7, Thag 16.6. Trên site có MN 92." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp3.6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Sabhiya* (<span class="pali">Sabhiyasutta</span>). Du sĩ ngoại đạo Sabhiya mang những câu hỏi của một vị Thiên nhân đi hỏi sáu giáo chủ đương thời; họ "không thể trả lời" và còn giận dữ. Sabhiya đến [Veluvana](/tra-cuu/veluvana/), hỏi đức Phật hai mươi danh xưng, được giải đáp từng câu, xuất gia và "trở thành vị A-la-hán."

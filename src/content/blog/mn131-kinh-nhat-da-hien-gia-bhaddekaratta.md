@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn131-hero-v3.webp"
 heroAlt: "Một vị Tỷ-kheo ngồi thiền an tịnh dưới trăng trong rừng Kỳ-đà — Kinh Nhất Dạ Hiền Giả, MN131"
 source: "SuttaCentral — MN 131 (Bhaddekaratta Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), [Đức Phật](/tra-cuu/duc-phat/) dạy các Tỷ-kheo bài "Nhất Dạ Hiền Giả" (*bhaddekaratta*) gồm **tổng thuyết** (một bài kệ) và **biệt thuyết** (phần giải nghĩa). Bài kệ dạy: đừng truy tìm quá khứ, đừng ước vọng tương lai, chỉ tuệ quán pháp hiện tại, nhiệt tâm tu tập ngay hôm nay vì không ai biết cái chết ngày mai. Phần biệt thuyết mổ xẻ bài kệ thành **sáu đoạn** — ba thời (quá khứ, tương lai, hiện tại), mỗi thời một vế "có" và một vế "không": thế nào là truy tìm / không truy tìm quá khứ, ước vọng / không ước vọng tương lai, bị lôi cuốn / không bị lôi cuốn trong [năm uẩn](/tra-cuu/ngu-uan/) hiện tại. Người an trú được cả ba thời bằng tuệ quán, Phật gọi là bậc "Nhất Dạ Hiền Giả". Các Tỷ-kheo hoan hỷ tín thọ.

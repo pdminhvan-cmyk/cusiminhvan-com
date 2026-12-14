@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-bat-dai-nhan-giac-hero-v3.webp"
 heroAlt: "Kinh Bát Đại Nhân Giác — chữ Hán 八大人覺, nhãn Đại Thừa"
 source: "CBETA, T17, no. 779 (An Thế Cao dịch) · Bản Việt Nguyên Thuận"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kinh Bát Đại Nhân Giác là một trong những kinh ngắn nhất của Đại tạng, chưa đến bốn trăm chữ Hán, tương truyền do ngài **An Thế Cao** (<span class="han">安世高</span>), người nước An Tức, dịch vào thời Hậu Hán. Kinh nêu **tám điều giác ngộ** mà chư Phật, Bồ-tát và các bậc đại nhân đã thấy rõ, và khuyên người đệ tử Phật ngày đêm chí tâm tụng niệm. Bài trích bốn đoạn: lời mở và điều thứ nhất (vô thường, vô ngã), điều thứ hai và ba (ít muốn, biết đủ), điều thứ tư (tinh tấn) và điều thứ tám (phát tâm Đại Thừa); các điều còn lại được tóm lược.

@@ -16,6 +16,7 @@ faq:
   - { q: "MA127 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral, MA127 tương đương AN2.35, SA992 và EA42.8. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 30, kinh số 127 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">福田經</span> <span class="hanviet-inline">(phúc điền kinh)</span> (*Kinh Phước Điền*). Cư sĩ Cấp Cô Độc hỏi ở đời có mấy hạng người là ruộng phước. Phật đáp hai hạng: hữu học (<span class="han">學人</span> <span class="hanviet-inline">(học nhân)</span>) có mười tám bậc, vô học (<span class="han">無學人</span> <span class="hanviet-inline">(vô học nhân)</span>) có chín bậc.

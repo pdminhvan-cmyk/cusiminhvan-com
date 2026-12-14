@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap93 đến tha-ap102, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap93 đến tha-ap102 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap93 đến tha-ap102"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Sudhāpiṇḍiya (Tha-ap 93-102)* (<span class="pali">Sudhāvagga</span>). Phẩm thứ mười của phần Trưởng Lão (Sudhāvagga), gồm 10 ký sự ngắn (Tha-ap 93-102): vữa vôi trám bảo tháp, chiếc ghế, nửa mảnh vải, cây kim khâu, bảo tháp hoa nhài, ba bông hoa ở cây pāṭali, mật ong, tấm thảm lá, việc phục dịch và tiếng tù và.

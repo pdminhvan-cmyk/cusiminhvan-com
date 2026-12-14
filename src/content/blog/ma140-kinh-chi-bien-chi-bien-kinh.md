@@ -16,6 +16,7 @@ faq:
   - { q: "MA140 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA140 tương đương SN22.80 (Tương Ưng Bộ), Iti91, SA272 và T765.94. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 34, kinh số 140 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">至邊經</span> <span class="hanviet-inline">(chí biên kinh)</span> (*Kinh Chí Biên*). Khất thực là lối nuôi sống thấp kém nhất, nhưng người xuất gia chấp nhận vì muốn thoát khổ. Ai xuất gia mà vẫn sống theo tham dục thì như que củi tàn thiêu xác: rừng không cần, làng không dùng.

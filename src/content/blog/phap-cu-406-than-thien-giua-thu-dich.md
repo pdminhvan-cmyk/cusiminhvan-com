@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 406 (Sāmaṇerānaṁvatthu); Chú giải Ph
 heroImage: "/images/posts/phap-cu-406-than-thien-giua-thu-dich-hero-v1.webp"
 heroAlt: "Pháp Cú 406 - bốn vị Sa-di nhỏ tuổi ngồi trên chỗ thấp trong nhà một Bà-la-môn"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bốn vị Sa-di bảy tuổi đã chứng A-la-hán bị khinh rẻ, nhịn đói mà không giận; [Đức Phật](/tra-cuu/duc-phat/) dạy: **thân thiện giữa thù địch, ôn hòa giữa hung hăng, không nhiễm giữa nhiễm trước - Ta gọi Bà-la-môn.**

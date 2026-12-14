@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap423 đến tha-ap432, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap423 đến tha-ap432 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap423 đến tha-ap432"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Sakiṁsammajjaka (Tha-ap 423-432)* (<span class="pali">Sakiṁsammajjakavagga</span>). Phẩm thứ bốn mươi ba của phần Trưởng Lão (Sakiṁsammajjakavagga), gồm 10 ký sự (Tha-ap 423-432): quét cội Bồ Đề một lần, một tấm vải, một chỗ ngồi, bảy hoa kadamba, hoa koraṇḍa, váng bơ, nghe một pháp, lúa mới, chuông vàng và bầu nước.

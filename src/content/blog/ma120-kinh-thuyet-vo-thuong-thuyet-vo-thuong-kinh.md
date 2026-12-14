@@ -16,6 +16,7 @@ faq:
   - { q: "MA120 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral: SN22.76 (Tương Ưng Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 29, kinh số 120 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">說無常經</span> <span class="hanviet-inline">(thuyết (duyệt, thuế) vô thường kinh)</span> (*Kinh Thuyết Vô Thường*). Năm uẩn đều [vô thường](/tra-cuu/vo-thuong/), vô thường nên khổ, khổ nên phi ngã (<span class="han">非神</span> <span class="hanviet-inline">(phi thần)</span>). Người quán như vậy được giải thoát và thành A-la-hán, bậc tối thượng trong đời. Bài kệ tán thán vị A-la-hán.

@@ -2,7 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import { site, categoryName } from '../../config';
-import { formatDate, isoDate, readingTime, slugify, collectTags } from '../../utils';
+import { formatDate, isoDate, readingTime, slugify, collectTags, tagPageSlugs } from '../../utils';
 import Playlist from '../../components/Playlist.astro';
 import { subcategoryName } from '../../config';
 import { hubOf, seriesSort, buildParallels, dhpNum as verseNum } from '../../lib/series';
@@ -24,6 +24,7 @@ const needCjk = /[\u3400-\u9fff\uf900-\ufaff]/.test(textAll);
 const needDeva = /[\u0900-\u097f]/.test(textAll);
 
 const allPosts = await getCollection('blog', ({ data }) => !data.draft);
+const tagPages = tagPageSlugs(allPosts);
 const hub = hubOf(data.subcategory);
 const subName = data.subcategory ? subcategoryName(data.subcategory) : null;
 const crumbUrl = hub ? hub.path : data.subcategory ? `/blog/subcategory/${data.subcategory}/` : `/blog/category/${data.category}/`;
@@ -95,7 +96,7 @@ if (data.faq.length > 0) {
   });
 }
 ---
-<BaseLayout title={data.title} seoTitle={data.seoTitle ?? (`${data.title} · ${site.name}`.length <= 60 ? undefined : data.title)} description={data.description} image={cover} type="article" jsonld={jsonld} cjk={needCjk} deva={needDeva} preloadImage={cover}>
+<BaseLayout title={data.title} seoTitle={data.seoTitle ?? (`${data.title} · ${site.name}`.length <= 60 ? undefined : data.title)} description={data.description} image={cover} type="article" jsonld={jsonld} cjk={needCjk} deva={needDeva} preloadImage={cover} robots={data.index === false ? 'noindex, follow' : undefined}>
   <article class="article" data-pagefind-body>
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Trang chủ</a> › <a href={crumbUrl}>{crumbName}</a></nav>
     <div class="meta">
@@ -144,8 +145,9 @@ if (data.faq.length > 0) {
 
     {libTags.length > 0 && (
       <div class="lib-tags">
-        {libTags.map((t) => (
-          <a class="lib-tag" href={`/tag/${slugify(t.label)}/`}><span class="lib-tag-kind">{t.kind}</span>{t.label}</a>
+        {libTags.map((t) => (tagPages.has(slugify(t.label))
+          ? <a class="lib-tag" href={`/tag/${slugify(t.label)}/`}><span class="lib-tag-kind">{t.kind}</span>{t.label}</a>
+          : <span class="lib-tag"><span class="lib-tag-kind">{t.kind}</span>{t.label}</span>
         ))}
       </div>
     )}

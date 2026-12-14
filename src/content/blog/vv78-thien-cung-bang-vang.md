@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 78 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 78." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv78/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv78"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Bằng Vàng* (<span class="pali">Suvaṇṇa&shy;vimāna&shy;vatthu</span>). Thiên tử đáp: "Được tịnh tín, tôi đã tự tay cho xây dựng ở Andhakavinda ngôi trú xá dành cho đức Phật, vị thân quyến của mặt trời, bậc Đạo Sư."

@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja211 đến ja220). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02b.htm; Pāḷi Mahāsaṅgīti ja211 đến ja220 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Đám Cỏ Bīraṇa, Ja 211-220* (<span class="pali">Bīraṇatthambhavagga</span>). Phẩm thứ bảy của Nhóm Hai Kệ Ngôn, mỗi chuyện hai bài kệ. Phẩm mở bằng người cha tập dượt một năm ở đám cỏ bīraṇa mà vào hội họp vẫn rối trí, rồi qua vua Bharu sụp đổ, con rùa tự hại vì lời nói, con cá bị lửa luyến ái thiêu đốt, sự lường gạt đáp trả lường gạt, và kết bằng người nhớ đạo đức của người tốt.

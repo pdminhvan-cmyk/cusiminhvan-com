@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap293 đến tha-ap302, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap293 đến tha-ap302 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap293 đến tha-ap302"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Citakapūjaka (Tha-ap 293-302)* (<span class="pali">Citakapūjakavagga</span>). Phẩm thứ ba mươi của phần Trưởng Lão (Citakapūjakavagga), gồm 10 ký sự (Tha-ap 293-302): giàn hỏa, nắm giữ hoa, chiếc lọng, tiếng báo Phật ra đời, xương sọ bò, cúng dường bàn chân, tán dương khu vực, quy y, chùm xoài và ngợi ca. Phẩm kết thúc Nhóm Một Trăm thứ ba.

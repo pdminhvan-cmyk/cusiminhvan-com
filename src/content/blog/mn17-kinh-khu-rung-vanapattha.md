@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn17-hero-v1.webp"
 heroAlt: "Vị tu sĩ bên bìa rừng cân nhắc nên ở lại hay ra đi — Kinh Khu Rừng, MN17"
 source: "SuttaCentral — MN 17 (Vanapattha Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) giảng cho các Tỷ-kheo "pháp môn về khu rừng": một người tu nên **ở lại hay ra đi** khỏi nơi mình đang trú. Thước đo không phải vật chất mà là **sự tiến bộ nội tâm** — niệm có an trú, tâm có định tĩnh, [lậu hoặc](/tra-cuu/lau-hoac/) có đoạn trừ, có tiến gần giải thoát không. Từ đó Ngài nêu **bốn trường hợp** (tiến bộ hay không × vật dụng dễ hay khó kiếm) và áp cho **sáu trú xứ**: khu rừng, làng, thị trấn, đô thị, quốc gia, và cuối cùng là **một con người** (thầy, bạn đồng tu). Quy tắc dứt khoát: không tiến bộ thì rời đi **dù vật dụng đầy đủ**; có tiến bộ thì ở lại **dù thiếu thốn**. Riêng với một con người giúp mình tu tiến, vị ấy phải **theo trọn đời, dầu bị xua đuổi**.

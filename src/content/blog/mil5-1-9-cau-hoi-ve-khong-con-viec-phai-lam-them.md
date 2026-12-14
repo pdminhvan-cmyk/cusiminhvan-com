@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.1.9, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.1.9/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Tính Chất Không Việc Gì Cần Phải Làm Thêm Nữa* (<span class="pali">Uttari&shy;karaṇīya&shy;pañha</span>). Câu hỏi đối chọi giữa lời “mọi việc của Như Lai đã xong dưới cội Bồ Đề” và việc đức Phật thiền tịnh ba tháng. Nāgasena đáp rằng chư Phật thiền tịnh không vì còn việc phải làm mà vì thấy rõ công đức của thiền tịnh: hai mươi tám đức tính và bốn lý do.

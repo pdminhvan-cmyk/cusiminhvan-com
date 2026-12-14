@@ -15,6 +15,7 @@ faq:
   - { q: "Vị ấy thấy các hành như thế nào?", a: "Pali Saṅkhāre parato disvā, bản Việt: Sau khi nhìn thấy các hành là vô ngã, được sanh lên do nhân, (có bản chất) bị tan rã." }
 source: "SuttaCentral - Therigatha 5.7 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** "Trong khi sống tại gia, tôi đã lắng nghe Pháp của vị tỳ khưu"; Thánh ni Sakulā kết: "tôi đã dứt bỏ tất cả các lậu hoặc, tôi có được trạng thái mát mẻ, chứng được Niết Bàn".

@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn42-hero-v1.webp"
 heroAlt: "Các Bà-la-môn và gia chủ xứ Verañjā đến hỏi Đức Phật ở Kỳ-đà-lâm, Sāvatthī — Kinh Verañjaka, MN42"
 source: "SuttaCentral — MN 42 (Verañjaka Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Nhân có việc, các Bà-la-môn và gia chủ xứ Verañjā ghé lại [Sāvatthī](/tra-cuu/savatthi/), nghe tiếng [Đức Phật](/tra-cuu/duc-phat/) đang ở [Kỳ-đà-lâm](/tra-cuu/ky-vien/) nên tìm đến hỏi: do nhân gì, duyên gì mà có người chết rồi sa vào cõi dữ, địa ngục, có người lại sinh lên cõi lành, cõi trời? Ngài đáp vắn tắt: hành phi pháp thì xuống cõi dữ, hành đúng pháp thì lên cõi lành. Được thỉnh giảng rộng, Ngài kể đủ **mười [nghiệp](/tra-cuu/nghiep/) đạo bất thiện** — ba nơi thân, bốn nơi lời, ba nơi ý — rồi **mười nghiệp đạo thiện** đối lại, kết bằng [chánh kiến](/tra-cuu/chanh-kien/). Tiếp đó Ngài nói người sống đúng pháp, nếu mong ước, có thể sinh vào **ba hạng đại gia**, vào **các cõi trời** được kê tên từ Tứ Thiên vương đến Phi tưởng phi phi tưởng xứ (bản Pāḷi 24 tên, bản Việt 25), và có thể ngay đời này chứng **lậu tận** — [tâm giải thoát, tuệ giải thoát](/tra-cuu/lau-hoac/). Nghe xong, người Verañjā xin quy y [Tam Bảo](/tra-cuu/tam-bao/) trọn đời. Kinh gần như trùng từng chữ với [Kinh Sāleyyaka (MN41)](/blog/mn41-kinh-saleyyaka-saleyyaka/), chỉ khác người nghe và một cách diễn đạt.

@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 320-322 (Attadantavatthu); Chú giải Pháp 
 heroImage: "/images/posts/phap-cu-320-322-ta-nhu-voi-giua-tran-hero-v1.webp"
 heroAlt: "Pháp Cú 320-322 - Đức Phật và Tôn giả A-nan đi khất thực giữa đám đông đang la hét chửi mắng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Màgandiyà mướn người chửi mắng Đức Phật; Tôn giả A-nan xin đi nơi khác. [Đức Phật](/tra-cuu/duc-phat/) dạy: **Ta như voi giữa trận hứng chịu cung tên, chịu đựng mọi phỉ báng; voi luyện, ngựa luyện quý, nhưng người tự điều mới tối thượng.**

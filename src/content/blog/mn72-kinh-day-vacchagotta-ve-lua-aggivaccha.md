@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn72-hero-v1.webp"
 heroAlt: "Du sĩ Vacchagotta ngồi hỏi Đức Phật bên ngọn lửa nhỏ trong rừng Kỳ-đà — Kinh Dạy Vacchagotta Về Lửa, MN72"
 source: "SuttaCentral — MN 72 (Aggivacchasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại Kỳ-đà-lâm ([Sāvatthī](/tra-cuu/savatthi/)), du sĩ ngoại đạo [Vacchagotta](/tra-cuu/vacchagotta/) đem **mười tri kiến** siêu hình ra hỏi Đức Phật: bốn câu về thế giới (thường/vô thường, hữu biên/vô biên), hai câu về mạng sống và thân thể, bốn câu về [Như Lai](/tra-cuu/nhu-lai/) sau khi chết. Với cả mười, Thế Tôn đều đáp "Ta không có tri kiến ấy", vì ôm giữ chúng là rừng rậm tà kiến, không đưa đến [Niết-bàn](/tra-cuu/niet-ban/). Khi được hỏi bậc giải thoát tái sanh về đâu, Ngài nói bốn cách đặt vấn đề đều "không có áp dụng", rồi mượn ví dụ **ngọn lửa tắt** không thể nói đi về phương nào để chỉ rằng [năm uẩn](/tra-cuu/ngu-uan/) làm nên "Như Lai" đã bị đoạn tận gốc. Vacchagotta ví lời dạy ấy như cây sāla chỉ còn lõi, rồi xin quy y trọn đời.

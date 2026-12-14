@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma212-hero-v1.webp"
 heroAlt: "Vua Ba-tư-nặc gõ cửa ngôi nhà lớn hướng Đông yết kiến Đức Phật — Kinh Nhất Thiết Trí, MA212"
 source: "SuttaCentral — MA 212 (一切智經, Trung A-hàm 212), Hán Taishō T01 no.26, tr. 792c–795b (0792c07–0795b15) + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại rừng Phổ cức thích ở nước Uất-đầu-tùy-nhã, [vua Ba-tư-nặc](/tra-cuu/pasenadi/) nước Câu-tát-la đến yết kiến [Đức Phật](/tra-cuu/duc-phat/) — bấy giờ Ngài đã dọn sang một ngôi nhà lớn hướng Đông, mở cửa sổ đóng cửa lớn cho vua "nhất tâm nghe pháp". Vua lần lượt hỏi **bảy điều**. Một, về **nhất thiết trí**: có người đồn Phật bảo "chẳng ai toàn tri toàn kiến"; Phật đính chính — Ngài chỉ nói không ai biết và thấy tất cả *trong một thời*. Hai đến năm, về **bốn chủng tộc** (Sát-lị, Bà-la-môn, Cư sĩ, Công sư): ở đời này có cao thấp, nhưng ở đời sau ai đủ **năm đoạn chi** cũng tu được; khác nhau là ở **đoạn hành** (nỗ lực), còn **đoạn** (giải thoát) thì bình đẳng — như lửa nhen từ bốn loại củi vẫn là một thứ lửa. Sáu và bảy, về **chư Thiên** và **Phạm thiên** có trở lại cõi này không. Giữa buổi, [tôn giả A-nan](/tra-cuu/ananda/) đỡ lời, bẻ gãy câu gạn của Đại tướng Tì-lưu-la bằng hình ảnh vua không sao thấy nổi [chư Thiên cõi Tam thập tam thiên](/tra-cuu/tavatimsa/). Nghe xong, vua hoan hỷ cáo từ.

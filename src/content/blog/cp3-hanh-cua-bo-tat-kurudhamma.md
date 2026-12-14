@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 3 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp3/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Kurudhamma* (<span class="pali">Kururāja&shy;cariya</span>). Vua Dhanañjaya xứ Kuru được các Bà-la-môn từ Kaliṅga đang hạn hán đến xin con long tượng Añjana. Vua rưới nước lên tay họ và trao voi; khi quan đại thần trách, vua nói có thể bố thí cả vương quốc lẫn thân mạng vì quả vị Toàn Tri.

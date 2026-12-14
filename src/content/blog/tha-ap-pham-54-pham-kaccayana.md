@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap533 đến tha-ap542, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap533 đến tha-ap542 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap533 đến tha-ap542"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Kaccāyana (Tha-ap 533-542)* (<span class="pali">Kaccāyanavagga</span>). Phẩm thứ năm mươi bốn của phần Trưởng Lão (Kaccāyanavagga), gồm 10 ký sự (Tha-ap 533-542) của mười vị đại đệ tử: Mahākaccāna, Vakkali, Mahākappina, Dabba, Kumārakassapa, Bāhiya, Koṭṭhita, Uruvelakassapa, Rādha và Mogharāja. Hầu hết phát nguyện thời đức Phật Padumuttara.

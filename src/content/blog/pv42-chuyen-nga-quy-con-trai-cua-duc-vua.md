@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 42 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv42/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv42/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv42"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Con Trai của Đức Vua* (<span class="pali">Rājaputtapetavatthu</span>). Vương tử đi chơi về Giribbaja gặp "bậc ẩn sĩ Sunetta, vị đã chế ngự bản thân, được định tĩnh". Xuống voi, cầm bình bát giơ lên cao, rồi "Trong lúc cười giỡn, vị Sát-đế-lỵ đã đập vỡ bình bát ở nền đất cứng". Quả là địa ngục lâu dài, rồi làm ngạ quỷ "bị hành hạ bởi sự đói khát."

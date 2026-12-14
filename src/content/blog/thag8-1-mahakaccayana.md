@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 8.1 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag8.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag8.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Mahākaccāyana khuyên vị tỳ khưu bớt việc, tránh đám đông, coi danh lợi là bùn lầy, nhớ rằng loài người là thân quyến của nghiệp. Người có trí dù nghèo vẫn sống; và nên có mắt như kẻ mù, có tai như kẻ điếc, có trí như kẻ câm.

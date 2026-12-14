@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ đăng trên SuttaCentral (ma1/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 1, trang 421a-422a. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 1, tr. 421a12-422a17 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.68 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">善法經</span> <span class="hanviet-inline">(thiện pháp kinh)</span> (*Kinh Thiện Pháp*) là kinh đầu tiên của Trung A-hàm, mở đầu phẩm Bảy pháp (<span class="han">七法品</span> <span class="hanviet-inline">(thất pháp phẩm)</span>). Tại [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng Lâm, vườn Cấp Cô Độc](/tra-cuu/ky-vien/), [Đức Phật](/tra-cuu/duc-phat/) dạy rằng Tỳ-kheo nào thành tựu bảy pháp thì được hoan hỷ an lạc trong pháp Hiền Thánh và thẳng tiến đến lậu tận. Bảy pháp ấy là: **biết pháp, biết nghĩa, biết thời, biết tiết độ, biết mình, biết chúng hội, biết sự hơn kém của người**. Mỗi pháp được nói ba lần: thế nào là biết, thế nào là không biết, thế nào là khéo biết. Pháp thứ bảy là một chiếc thang mười bậc phân hạng con người, kết bằng ví dụ sữa thành tô tinh. Kinh tương đương AN7.68 trong Tăng Chi Bộ; **không có kinh Trung Bộ tương đương**.

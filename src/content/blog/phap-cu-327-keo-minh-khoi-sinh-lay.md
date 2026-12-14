@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 327 (Pāveyyakahatthivatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-327-keo-minh-khoi-sinh-lay-hero-v1.webp"
 heroAlt: "Pháp Cú 327 - con voi già lún chân trong bùn hồ, người quản tượng đánh trống trên bờ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Con voi già của vua [Ba-tư-nặc](/tra-cuu/pasenadi/) sa lầy, nghe tiếng trống trận liền tự rút chân lên bờ. [Đức Phật](/tra-cuu/duc-phat/) dạy: **hãy vui không phóng dật, khéo phòng hộ tâm ý, kéo mình khỏi ác đạo như voi bị sa lầy.**

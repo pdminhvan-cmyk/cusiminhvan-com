@@ -16,6 +16,7 @@ faq:
   - { q: "Nguồn có đủ kệ không?", a: "Đủ. Trang TTPV 29-03-01.htm có trọn kinh: phần văn xuôi và kệ 452-456, kết bằng dòng Dứt Kinh Khéo Nói." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp3.3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Khéo Nói* (<span class="pali">Subhāsitasutta</span>) dạy rằng lời nói hội đủ bốn yếu tố thì "không có lỗi lầm, và không có sự chê trách của các bậc hiểu biết." Tôn giả Vaṅgīsa nối lời bằng bốn kệ, kết rằng lời Phật nói "đưa đến sự chứng đạt Niết Bàn" là "tối thượng trong số các lời nói."

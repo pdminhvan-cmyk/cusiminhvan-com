@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 32 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti32"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Giới Thứ Nhất* (<span class="pali">Paṭhamasīlasutta</span>). Kinh nêu hai pháp đưa xuống địa ngục: "Ác giới và ác kiến."

@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 77 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 77." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv77/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv77"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung có Cây Trụ Bằng Ngọc Ma-ni* (<span class="pali">Maṇithūṇa&shy;vimāna&shy;vatthu</span>). Thiên tử đáp: "tôi đã làm lối kinh hành ở đường đi nơi bìa rừng, và tôi đã trồng các cây ở tu viện."

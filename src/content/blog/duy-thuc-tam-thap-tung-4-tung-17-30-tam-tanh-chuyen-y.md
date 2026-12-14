@@ -14,6 +14,7 @@ faq:
   - { q: "Năm giai vị tu hành duy thức gồm những gì?", a: "Tư lương, gia hạnh, thông đạt, tu tập và cứu cánh, tương ứng tụng 26 đến 30." }
 source: "CBETA, T31, no. 1586 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) · Bản Việt HT. Thích Thiện Hoa (anphat.org)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">轉依</span> <span class="hanviet-inline">(chuyển y)</span> Mười bốn tụng cuối gom ba ý lớn. Tụng 17-19 kết luận tất cả là duy thức và giải thích vì sao vẫn có phân biệt, có sinh tử. Tụng 20-25 nói ba tánh, ba vô tánh và chân như là thật tánh duy thức. Tụng 26-30 nói năm giai vị tu hành, từ khởi tâm cầu duy thức đến chuyển y, chứng cõi vô lậu.

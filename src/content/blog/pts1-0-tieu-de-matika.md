@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 1.0 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps1.0/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps1.0/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps1.0"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tiêu Đề* (<span class="pali">Mātikā</span>). Phần mở đầu của Phân Tích Đạo là một bảng kê 73 loại trí. Bảng đi theo thứ tự tu học: nghe Pháp, giữ giới, tu định, thấy duyên, quán sanh diệt và tan rã, cho đến Đạo, Quả, giải thoát; tiếp theo là các trí về tứ đế, phân tích, thần thông, và sáu trí riêng của đức Như Lai.

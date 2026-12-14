@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd12). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd12"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Câu Hỏi của Thanh Niên Hemaka* (<span class="pali">Hemaka&shy;māṇava&shy;pucchā&shy;niddesa</span>). Bài thứ tám của Tiểu Diễn Giải giảng các câu hỏi của thanh niên Hemaka (Snp 5.9). Hemaka chán những học thuyết truyền khẩu "đã là như vầy, sẽ là như vầy" và xin một giáo pháp diệt tham ái. Đức Phật trả lời bằng định nghĩa Niết bàn ngắn gọn nhất của Phẩm Đường Đến Bờ Kia.

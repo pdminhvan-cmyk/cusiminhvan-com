@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn10-hero-v1.webp"
 heroAlt: "Vị Tỷ-kheo ngồi kiết già an trú chánh niệm dưới gốc cây trong rừng vắng — Kinh Niệm Xứ, MN10"
 source: "SuttaCentral — MN 10 (Satipaṭṭhāna Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại thị trấn Kammāsadhamma của xứ [Kuru](/tra-cuu/kuru/), [Đức Phật](/tra-cuu/duc-phat/) dạy chư Tỷ-kheo một pháp hành mà Ngài gọi là **con đường độc nhất** (<span class="deva" lang="pi-Deva">एकायनो मग्गो</span> *ekāyano maggo*) để thanh tịnh chúng sanh, vượt sầu bi, diệt khổ ưu, thành tựu chánh trí và chứng ngộ [Niết-bàn](/tra-cuu/niet-ban/): đó là **Bốn Niệm xứ**. Người tu sống quán **thân** trên thân, **thọ** trên các thọ, **tâm** trên tâm, **pháp** trên các pháp — luôn "nhiệt tâm, tỉnh giác, [chánh niệm](/tra-cuu/chanh-niem/), chế ngự tham ưu ở đời". Phần quán thân có sáu pháp (mười bốn cách): niệm hơi thở, bốn oai nghi, tỉnh giác, quán 31 thể trược, quán bốn đại, chín pháp quán tử thi. Phần quán pháp gồm năm nhóm: năm triền cái, năm thủ uẩn, sáu nội–ngoại xứ, bảy giác chi và [Bốn Thánh đế](/tra-cuu/tu-dieu-de/). Cuối kinh, Thế Tôn hứa: ai tu tập đúng như vậy, chậm thì bảy năm, nhanh thì **bảy ngày**, có thể chứng một trong hai quả — Chánh trí ngay hiện tại, hoặc quả Bất hoàn.

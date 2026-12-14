@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil3.1.9, mil3.1.10, mil3.1.11, mil3.1.12, mil3.1.13, mil3.1.14, mil3.1.15, mil3.1.16, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil3.1.9, mil3.1.10, mil3.1.11, mil3.1.12, mil3.1.13, mil3.1.14, mil3.1.15, mil3.1.16/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Đại Phẩm: Tướng Trạng của Giới và Năm Quyền* (<span class="pali">Mahā&shy;vagga 9-16</span>). Tám câu hỏi cuối Đại Phẩm giải tướng trạng (<span class="pali">lakkhaṇa</span>) của các thiện pháp: giới là nền tảng, tín thanh lọc và tiến vào, tấn nâng đỡ, niệm không lơ đễnh và nắm giữ, định dẫn đầu, tuệ cắt đứt và soi sáng; tất cả cùng một mục đích là diệt trừ phiền não.

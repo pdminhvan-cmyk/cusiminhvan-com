@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn104-hero-v3.webp"
 heroAlt: "Tăng chúng ngồi hòa hợp giữa làng Sama trong khi giáo đoàn Kỳ-na tan rã phía xa — Kinh Làng Sama, MN104"
 source: "SuttaCentral — MN 104 Sāmagāmasutta (Pāḷi Mahāsaṅgīti) · Việt: HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** MN104 giảng tại [Sāmagāma](/tra-cuu/sama-gama/) (Xá-di thôn), trong xứ Sakya. Nhân [Nigaṇṭha Nāṭaputta](/tra-cuu/nigantha-nataputta/) — giáo chủ Kỳ-na — vừa tạ thế khiến đồ chúng **chia hai phái, cãi vã tàn hại nhau**, Sa-di [Cunda](/tra-cuu/cunda/) đem tin về báo Tôn giả [Ānanda](/tra-cuu/ananda/); Tôn giả Ānanda lo "sau khi Thế Tôn nhập diệt, chớ để tranh luận khởi lên giữa [Tăng chúng](/tra-cuu/tang-gia/)". Phật phân biệt: tranh luận về **hoạt mạng, giới bổn** là nhỏ; tranh luận về **con đường, đường hướng tu hành** mới tai hại. Rồi Ngài dạy một "cẩm nang hòa giải" đầy đủ: **sáu căn bản tranh chấp** (gốc gây gãy vỡ), **bốn tránh sự** và **bảy diệt tránh pháp** (cách dứt mỗi loại tránh sự — nền của Luật về <span class="deva" lang="pi-Deva">अधिकरणसमथ</span> *adhikaraṇasamatha*), và sau cùng **sáu pháp khả niệm (hòa kính)** giúp Tăng [hòa hợp](/tra-cuu/hoa-hop/), [không tranh luận](/tra-cuu/vo-tranh/). Đây là bản kinh gốc cho pháp "[sáu pháp hòa kính](/tra-cuu/luc-hoa/)" quen thuộc.

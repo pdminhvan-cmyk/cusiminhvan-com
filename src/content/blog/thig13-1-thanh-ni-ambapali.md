@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 13.1 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 13.1 tương đương Therī Apadāna 39 (thi-ap39), chưa có bài trên site." }
 source: "SuttaCentral - Therigatha 13.1 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Mười chín kệ, mỗi kệ đặt một nét đẹp thuở trẻ bên cạnh dấu vết của tuổi già, và đều kết: "lời nói của bậc Tuyên Thuyết Sự Thật là không sai khác." Kệ cuối gọi thân này là "ngôi nhà cũ kỹ bị rơi xuống các lớp vữa hồ".

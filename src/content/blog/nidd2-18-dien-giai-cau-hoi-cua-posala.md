@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd18). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd18"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Câu Hỏi của Thanh Niên Posāla* (<span class="pali">Posāla&shy;māṇava&shy;pucchā&shy;niddesa</span>). Bài thứ mười bốn của Tiểu Diễn Giải giảng các câu hỏi của thanh niên Posāla (Snp 5.15). Posāla hỏi về người đã đạt định vô sắc, thấy mọi thứ là không có gì. Đức Phật chỉ ra rằng ngay cả Vô Sở Hữu cũng có gốc là sự vui thích, và phải thấy rõ điều đó.

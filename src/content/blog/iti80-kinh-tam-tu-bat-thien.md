@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 80 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti80"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Tầm Tư Bất Thiện* (<span class="pali">Vitakkasutta</span>). Kinh nói: "có ba tầm tư bất thiện này": đề cao mình, lợi dưỡng danh vọng, và lo lắng cho người khác.

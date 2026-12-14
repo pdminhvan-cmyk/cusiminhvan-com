@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 9 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv9/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv9/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ và Người Chủ Thợ Dệt* (<span class="pali">Mahāpesakārapetivatthu</span>). Người chủ thợ dệt kể về vợ mình: bà "không bố thí, bỏn xẻn, keo kiệt", mắng chồng khi ông cúng dường và nguyền ông ăn "phân và nước tiểu, máu và mủ". Nay chính bà "ăn (vật dơ) một thời gian lâu dài".

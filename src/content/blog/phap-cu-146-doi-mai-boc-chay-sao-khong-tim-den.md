@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 146 (Visākhāyasahāyikānaṁvatthu); Ch�
 heroImage: "/images/posts/phap-cu-146-doi-mai-boc-chay-sao-khong-tim-den-hero-v1.webp"
 heroAlt: "Pháp Cú 146 — Đức Phật phóng hào quang từ đỉnh núi Tu-di, bóng tối tan, ngọn đèn hiện giữa đời đang cháy"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một nhóm phụ nữ giấu rượu trong vạt áo, uống lén rồi vào ngồi nghe pháp; men rượu cộng với Ma vương nhập xác khiến họ vỗ tay, cười cợt, múa nhảy ngay trước mặt [Đức Phật](/tra-cuu/duc-phat/) tại [Kỳ Viên](/tra-cuu/ky-vien/). Ngài phóng hào quang làm đất trời tối sầm rồi bừng sáng, chất say tan hết, rồi dạy bài kệ Pháp Cú 146: **khi cả cuộc đời đang mãi bị thiêu đốt, có gì để cười, để vui? Đang bị bóng tối vây bủa, sao không đi tìm một ngọn đèn?**

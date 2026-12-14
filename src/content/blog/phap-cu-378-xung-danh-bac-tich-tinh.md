@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 378 (Santakāyattheravatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-378-xung-danh-bac-tich-tinh-hero-v1.webp"
 heroAlt: "Pháp Cú 378 - một vị trưởng lão bước đi chậm rãi, điềm tĩnh trên lối đi trong tu viện"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trưởng lão Santakāya đi đứng điềm tĩnh, không ngáp lớn, không vung tay chân. [Đức Phật](/tra-cuu/duc-phat/) dạy: **thân tịnh, lời tịnh, khéo thiền tịnh, tỳ-kheo bỏ thế vật xứng danh bậc tịch tịnh.**

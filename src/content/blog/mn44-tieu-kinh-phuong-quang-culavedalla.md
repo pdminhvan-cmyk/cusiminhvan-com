@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn44-hero-v1.webp"
 heroAlt: "Tỷ-kheo-ni Dhammadinnā ngồi thuyết pháp cho cư sĩ Visākha — Tiểu Kinh Phương Quảng, MN44"
 source: "SuttaCentral — MN 44 (Cūḷavedalla Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Vương Xá](/tra-cuu/rajagaha/), trong [Trúc Lâm](/tra-cuu/veluvana/), nam cư sĩ [Visākha](/tra-cuu/visakha/) đến hỏi Tỷ-kheo-ni [Dhammadinnā](/tra-cuu/dhammadinna/) một loạt câu về giáo lý. Ni sư đáp gọn mà chặt: [tự thân](/tra-cuu/tu-than/) chính là [năm thủ uẩn](/tra-cuu/ngu-uan/), và bốn chân lý về tự thân (tập khởi, diệt, đạo) soi đúng khuôn Tứ Diệu Đế. [Thân kiến](/tra-cuu/than-kien/) là **hai mươi** lối chấp năm uẩn làm ngã, và chỉ dứt khi thấy đúng chứ không do lý luận. [Bát chánh đạo](/tra-cuu/bat-chanh-dao/) là **hữu vi** và được ba uẩn giới–định–tuệ thâu nhiếp, chứ không phải ngược lại. Phần sâu nhất bàn về định, ba hành, [Diệt thọ tưởng định](/tra-cuu/diet-tho-tuong-dinh/), ba thọ với ba [tùy miên](/tra-cuu/tuy-mien/), rồi chuỗi tương đương kết ở [Niết-bàn](/tra-cuu/niet-ban/). Nghe xong, Visākha về thuật lại cho Thế Tôn; Ngài xác nhận: nếu ông hỏi Ta, Ta cũng trả lời y như Dhammadinnā.

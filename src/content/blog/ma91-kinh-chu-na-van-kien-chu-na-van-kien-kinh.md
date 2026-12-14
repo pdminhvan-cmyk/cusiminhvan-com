@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma91-hero-v1.webp"
 heroAlt: "Tôn giả Đại Chu-na ngồi thưa hỏi Đức Phật trong vườn Cù-sư-la ở Câu-xá-di — Kinh Chu-na Vấn Kiến, MA91"
 source: "SuttaCentral — MA 91 (周那問見經, Chu-na Vấn Kiến kinh), Hán tạng Taishō T26 tr. 573b–574b + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** [Tôn giả Đại Chu-na](/tra-cuu/mahacunda/) đến [vườn Cù-sư-la ở Câu-xá-di](/tra-cuu/kosambi/) hỏi [Đức Phật](/tra-cuu/duc-phat/): biết và thấy thế nào để dứt sạch các kiến chấp về thần ngã, về thế gian? Phật đáp: muốn các pháp diệt tận không còn dư tàn thì phải quán như thật, rồi **hãy học pháp tiệm tổn** — tự mài mòn phiền não. Ngài cảnh tỉnh trước: bốn [thiền](/tra-cuu/thien-jhana/), các định vô sắc đến [phi tưởng phi phi tưởng xứ](/tra-cuu/phi-tuong-phi-phi-tuong-xu/) và bốn tịch tĩnh giải thoát — người tu dễ tưởng đó đã là tiệm tổn, nhưng trong Thánh pháp luật **không phải chỉ có chừng ấy**. Tiệm tổn thật sự là **mười hai điều** tự răn đối trị phiền não, được soi qua **năm pháp**: tiệm tổn, phát khởi tâm, đối trị, thăng thượng và dẫn vào [Niết-bàn](/tra-cuu/niet-ban/). Cuối kinh Ngài dạy: tự mình còn đang chìm đắm thì không vớt được người — hãy đến rừng vắng tĩnh tọa, chớ phóng dật. Bản Hán <span class="han">周那問見經</span> <span class="hanviet-inline">(Chu-na Vấn Kiến kinh)</span> này tương đương [MN8 - Kinh Đoạn Giảm](/blog/mn8-kinh-doan-giam-sallekha/).

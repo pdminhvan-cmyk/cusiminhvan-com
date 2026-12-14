@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 296-301 (Dārusākaṭikaputtavatthu); Chú g
 heroImage: "/images/posts/phap-cu-296-301-de-tu-gotama-luon-tinh-giac-hero-v1.webp"
 heroAlt: "Pháp Cú 296-301 - cậu bé ngủ dưới chiếc xe củi ngoài bãi tha ma dưới trăng, hai bóng quỷ đứng canh bên cạnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Cậu bé con người bán củi ngủ một mình ngoài bãi tha ma, nhờ thói quen niệm Phật mà thoát nạn. [Đức Phật](/tra-cuu/duc-phat/) dạy: **đệ tử Gotama luôn tỉnh giác, ngày đêm niệm Phật, Pháp, Tăng, niệm thân, vui trong bất hại và trong tu tập.**

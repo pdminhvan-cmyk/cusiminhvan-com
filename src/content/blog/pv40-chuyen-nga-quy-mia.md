@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 40 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv40/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv40/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv40"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Mía* (<span class="pali">Ucchupetavatthu</span>). Ngạ quỷ hỏi: "Rừng mía rộng lớn này sanh lên cho tôi là quả phước không phải ít, mà giờ đây nó không đem lại (cho tôi) việc thọ hưởng." Vị được hỏi giải thích: lúc sống ông vừa đi vừa nhai mía, người đi sau xin thì ông không nói gì, rồi "Ngươi đã cho người ấy cây mía ở sau lưng của ngươi; đây là quả thành tựu của nghiệp ấy."

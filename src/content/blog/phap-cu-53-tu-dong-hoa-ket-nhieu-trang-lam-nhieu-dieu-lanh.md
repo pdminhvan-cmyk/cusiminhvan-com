@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 53 (Visākhāvatthu); Chú giải Pháp Cú
 heroImage: "/images/posts/phap-cu-53-tu-dong-hoa-ket-nhieu-trang-lam-nhieu-dieu-lanh-hero-v1.webp"
 heroAlt: "Pháp Cú 53 — bàn tay kết tràng hoa từ một đống hoa, biểu tượng cho việc làm nhiều điều lành từ thân người"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bà [Visākhā](/tra-cuu/visakha/) — nữ cư sĩ đại thí chủ bậc nhất thời Phật — bán lại chính chuỗi trang sức cưới trị giá chín mươi triệu để mua đất và dựng một tịnh xá lớn cúng dường Tăng đoàn ở [Xá-vệ](/tra-cuu/savatthi/). Ngày khánh thành, bà đi quanh ngôi nhà vừa dựng mà ngâm nga vì mãn nguyện; các Tỳ-kheo tưởng bà loạn trí. [Đức Phật](/tra-cuu/duc-phat/) giải thích bà đang hoan hỷ vì một lời nguyện từ trăm ngàn kiếp nay đã viên mãn, rồi nói kệ Pháp Cú 53: **như từ một đống hoa người khéo tay kết được nhiều tràng, người mang thân này nên làm thật nhiều việc lành.**

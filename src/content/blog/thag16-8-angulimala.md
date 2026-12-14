@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 16.8 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag16.8/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag16.8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tên cướp Aṅgulimāla đuổi theo đức Phật, gọi Ngài đứng lại; đức Phật đáp Ta đã đứng lại, ngươi thì chưa. Tên cướp quăng gươm, xin xuất gia. Tôn giả kể mình được thuần phục không bằng gậy, không bằng dao, mang tên Người Vô Hại, chịu quả nghiệp mà không mắc nợ, chứng Tam Minh.

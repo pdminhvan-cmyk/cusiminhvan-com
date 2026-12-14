@@ -15,6 +15,7 @@ faq:
   - { q: "MA218 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA218 không có kinh tương đương nào, kể cả Trung Bộ (MN) và Trường Bộ (DN)." }
 source: "CBETA T26 (Trung A-hàm), quyển 60, kinh số 218 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">阿那律陀經</span> <span class="hanviet-inline">(a na (nả) luật đà kinh)</span> (*Kinh A-na-luật-đà*), kinh thứ nhất mang tên này. Các Tỳ-kheo hỏi Tôn giả A-na-luật-đà thế nào là chết an lành. Tôn giả đáp: chứng Tứ thiền là chết an lành, nhưng cùng cực là khi đạt lậu tận, biết rõ không còn tái sinh.

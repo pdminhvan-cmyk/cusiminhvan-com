@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil2, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Ngoại Thuyết: Nāgasena Đến Sāgala* (<span class="pali">Bāhira&shy;kathā</span>). Nửa sau Ngoại Thuyết: Nāgasena giảng pháp cho đại tín nữ và nhà triệu phú, học Tam Tạng với Dhammarakkhita, chứng A-la-hán, nhận lời chư Tăng đến Sāgala. Vua Milinda làm Āyupāla im lặng, rồi lần đầu gặp Nāgasena giữa tám mươi ngàn tỳ khưu.

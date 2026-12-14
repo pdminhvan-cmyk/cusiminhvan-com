@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd21). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd21"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Kệ Tán Dương Phẩm Đường Đến Bờ Kia* (<span class="pali">Pārāyana&shy;tthuti&shy;gāthā&shy;niddesa</span>). Bài thứ mười bảy của Tiểu Diễn Giải giảng phần kết của Phẩm Đường Đến Bờ Kia (Snp 5.18): đoạn văn xuôi nói nơi đức Phật giảng và vì sao phẩm có tên này, rồi các câu kệ nêu tên mười sáu thanh niên. Diễn Giải giải bờ kia là Niết Bàn, con đường là Thánh Đạo tám chi phần.

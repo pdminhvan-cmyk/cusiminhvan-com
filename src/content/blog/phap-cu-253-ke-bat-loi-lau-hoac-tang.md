@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 253 (Ujjhānasaññittheravatthu); Chú giả
 heroImage: "/images/posts/phap-cu-253-ke-bat-loi-lau-hoac-tang-hero-v1.webp"
 heroAlt: "Pháp Cú 253 - một vị tỳ-kheo đứng chỉ trỏ chê bai cách đắp y của các vị tỳ-kheo khác"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị Trưởng lão chuyên soi lỗi cách đắp y của các Tỳ-kheo khác. [Đức Phật](/tra-cuu/duc-phat/) dạy: **ai thấy lỗi người, thường sinh lòng chỉ trích, thì lậu hoặc tăng, rất xa sự diệt lậu hoặc.**

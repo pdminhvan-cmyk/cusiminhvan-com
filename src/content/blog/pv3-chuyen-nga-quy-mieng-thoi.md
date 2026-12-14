@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 3 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv3/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Miệng Thối* (<span class="pali">Pūtimukhapetavatthu</span>). Ngạ quỷ thân sáng chói mà "những con dòi rúc rỉa cái miệng có mùi hôi thối", vì đời trước "có dáng vóc của vị khổ hạnh, tôi đã không thu thúc về khẩu".

@@ -15,6 +15,7 @@ faq:
   - { q: "Câu tin không là tin tất cả có nghĩa gì?", a: "Theo phần giải thích bản Hán: tin không thì tin pháp do nhân duyên hòa hợp mà sinh; tin điều đó thì tin bốn đế, tin các quả chứng và Tam bảo. Bản Phạn dùng chữ có hiệu lực thay cho chữ tin." }
 source: "CBETA, T32, no. 1631 (Bồ-tát Long Thọ tạo, Tỳ-mục-trí-tiên và Cù-đàm-lưu-chi dịch) – Bản Việt cư sĩ Đỗ Đình Đồng (dieungu.org) và bản dịch của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">若人信於空，彼人信一切</span> <span class="hanviet-inline">(nhược nhân tín ư không, bỉ nhân tín nhất thiết)</span> Phần kết của luận: Long Thọ nói ông không phủ định gì, dùng lại ví dụ ánh nắng tưởng là nước theo hướng của mình, rồi khẳng định tánh không không phá thế gian mà là chỗ dựa để mọi pháp thế gian và xuất thế gian đứng được.

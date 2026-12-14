@@ -16,6 +16,7 @@ faq:
   - { q: "MA159 có kinh tương đương bên Pāḷi không?", a: "Theo /api/parallels của SuttaCentral, MA159 không có kinh tương đương nào được ghi, kể cả Trung Bộ (MN) hay Trường Bộ (DN)." }
 source: "CBETA T26 (Trung A-hàm), quyển 40, kinh số 159 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">阿伽羅訶那經</span> <span class="hanviet-inline">(a già la ha na (nả) kinh)</span> (*Kinh A-già-la-ha-na*). Bà-la-môn A-già-la-ha-na hỏi một chuỗi: kinh điển nương vào người, người nương lúa gạo, lúa gạo nương đất, rồi nước, gió, hư không, mặt trời mặt trăng, các cõi trời, Đại Phạm, nhẫn nhục ôn hòa. Khi hỏi Niết-bàn nương vào đâu, Phật đáp: Niết-bàn không nương vào đâu, là tối thượng.

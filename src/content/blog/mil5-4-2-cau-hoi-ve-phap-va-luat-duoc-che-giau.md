@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.4.2, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.4.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Pháp và Luật Được Che Giấu hay Không Được Che Giấu* (<span class="pali">Dhamma&shy;vinaya&shy;paṭicchannā&shy;paṭicchanna&shy;pañha</span>). Câu hỏi đối chọi: Phật dạy Pháp và Luật không bị che giấu, nhưng giới bổn Pātimokkha lại được tụng trong ranh giới, đóng kín với người ngoài. Nāgasena đáp: việc đóng lại có ba lý do: theo truyền thống chư Phật, vì kính trọng Pháp, và vì kính trọng địa vị tỳ khưu.

@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 1.5 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps1.5/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps1.5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps1.5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Giải Thoát* (<span class="pali">Vimokkha&shy;kathā</span>). Chuyên luận mở bằng lời Phật về ba giải thoát, rồi kê 68 loại giải thoát và giải từng loại: ba cửa không tánh, vô tướng, vô nguyện; giải thoát ly khai nội phần (bốn thiền), ngoại phần (bốn vô sắc), cả hai (bốn Đạo); tám giải thoát với các đề mục màu sắc.

@@ -15,6 +15,7 @@ faq:
   - { q: "Ud 2.3 giống bài kệ Pháp Cú nào?", a: "Bài kệ gần như trùng với Pháp Cú 131-132; Chú giải Pháp Cú cũng kể chuyện đám trẻ đánh rắn. SuttaCentral xếp tương đương phẩm Hình Phạt (Dhp 129-145) và Udānavarga 30." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Cây Gậy* (<span class="pali">Daṇḍasutta</span>). Đức Phật thấy "nhiều đứa trẻ đang hành hạ con rắn với cây gậy". Lời cảm hứng: "Ai không hại với trượng, Kẻ tìm lạc cho mình, Ðời sau tìm được lạc".

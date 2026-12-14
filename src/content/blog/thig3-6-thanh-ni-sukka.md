@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 3.6 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 3.6 tương đương với Thi-ap 35 (Theri Apadana) và SN 10.9 (Tương Ưng Dạ-xoa, kinh Sukkā). Cả hai chưa có bài trên site." }
 source: "SuttaCentral - Therigatha 3.6 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Người dân Rājagaha "ngồi yên như là đã uống (say) mật ong", không đến nghe Thánh ni Sukkā; còn người trí uống Pháp "tựa như những người lữ hành uống (nước từ) đám mây mưa".

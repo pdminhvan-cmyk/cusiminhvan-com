@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja497 đến ja501). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-20a.htm; Pāḷi Mahāsaṅgīti ja497 đến ja501 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Hai Mươi Kệ Ngôn, Ja 497-501* (<span class="pali">Vīsatinipāta</span>). Phần đầu Nhóm Hai Mươi Kệ Ngôn, 133 bài kệ theo số bản Việt. Ẩn sĩ Mātaṅga bị khinh rồi chỉ ra thửa ruộng phước thật; hai người bạn Citta và Sambhūta gặp lại khi một người làm vua, một người làm ẩn sĩ; vua Sivi bố thí đôi mắt; Mahosadha và Senaka tranh luận trí tuệ hay uy quyền; và hai con nai không bỏ anh mình mắc bẫy.

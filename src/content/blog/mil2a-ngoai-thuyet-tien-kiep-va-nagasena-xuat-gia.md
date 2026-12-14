@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil2, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Ngoại Thuyết: Tiền Kiếp và Nāgasena Xuất Gia* (<span class="pali">Bāhira&shy;kathā, Pubba&shy;yoga</span>). Phần đầu Ngoại Thuyết kể tiền kiếp hai nhân vật thời Phật Kassapa, vua Milinda đánh bại các đạo sư ở xứ Jambudīpa, chư Tăng thỉnh Thiên tử Mahāsena tái sanh làm Nāgasena, Rohaṇa chờ bảy năm mười tháng để độ cậu bé, và Nāgasena xuất gia, học Vi Diệu Pháp.

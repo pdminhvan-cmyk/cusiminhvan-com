@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd6). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Kinh về Sự Già* (<span class="pali">Jarā&shy;sutta&shy;niddesa</span>). Bài diễn giải thứ sáu đi qua mười câu kệ của Kinh về Sự Già (Snp 4.6). Kinh nói thẳng về sự ngắn ngủi của đời người và nỗi khổ của cái "của tôi": mọi thứ ta chấp giữ đều bị cái chết lấy đi, người thân đã mất như cảnh trong mơ. Lối ra là sống không lệ thuộc, như giọt nước trên lá sen.

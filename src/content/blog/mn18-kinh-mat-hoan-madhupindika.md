@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn18-hero-v1.webp"
 heroAlt: "Daṇḍapāṇi chống gậy đứng trước Đức Phật trong rừng Đại Lâm — Kinh Mật Hoàn, MN18"
 source: "SuttaCentral — MN 18 (Madhupiṇḍika Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Kapilavatthu](/tra-cuu/kapilavatthu/), một người dòng họ Thích tên [Daṇḍapāṇi](/tra-cuu/dandapani/) (Gậy cầm tay) hỏi xẵng [Đức Phật](/tra-cuu/duc-phat/): "Sa-môn có quan điểm gì, giảng thuyết gì?" Thế Tôn đáp bằng một câu khó: Ngài không tranh luận với một ai ở đời, và các tưởng không còn ám ảnh bậc đã ly dục — nghe xong, người kia lắc đầu bỏ đi. Chiều, Thế Tôn thuật lại cho chúng Tỷ-kheo và nói **một lời dạy vắn tắt** về [hý luận](/tra-cuu/hy-luan-papanca/) (papañca) rồi lui vào tịnh xá, không giải nghĩa. Chúng Tăng tìm đến [Tôn giả Mahākaccāna](/tra-cuu/mahakaccana/) xin giảng rộng. Ngài lần ra cả một chuỗi: từ căn–cảnh–thức sinh **xúc**, rồi **thọ → tưởng → suy tầm → hý luận**, để cuối cùng "hý luận vọng tưởng ám ảnh một người"; và chỉ khi có đủ **sáu căn** thì các pháp ấy mới thi thiết được, không căn thì không. Thế Tôn ấn khả lời giải ấy. Cuối kinh, [Tôn giả Ānanda](/tra-cuu/ananda/) ví pháp môn này như chiếc bánh mật, mỗi miếng nếm đều ngọt, nên kinh mang tên "Mật hoàn".

@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 16.6 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag16.6/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag16.6/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bà-la-môn Sela thấy đủ tướng đại nhân trên thân đức Phật, mời Ngài làm Chuyển Luân Vương. Đức Phật đáp Ta là Pháp vương, chuyển bánh xe Pháp, Sāriputta tiếp nối. Sela tịnh tín, cùng ba trăm học trò xuất gia; tám ngày sau, ba trăm vị tỳ khưu chắp tay đảnh lễ bậc Đạo Sư.

@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja479 đến ja483). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-13.htm; Pāḷi Mahāsaṅgīti ja479 đến ja483 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Mười Ba Kệ Ngôn, Ja 479-483* (<span class="pali">Terasakanipāta</span>). Phần hai Nhóm Mười Ba Kệ Ngôn, 85 bài kệ. Con voi của vua Kāliṅga không bước vào được khu vực cội Bồ Đề; ẩn sĩ Akitti xin Sakka những ân huệ lạ lùng; các ví dụ về nói nhiều chuốc họa; nai chúa Ruru cứu kẻ phản bội; và vua không giết con nai sarabha đã cứu mình.

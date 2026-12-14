@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 292-293 (Bhaddiyānaṁbhikkhūnaṁvatthu); 
 heroImage: "/images/posts/phap-cu-292-293-viec-dang-lam-khong-lam-hero-v1.webp"
 heroAlt: "Pháp Cú 292-293 - các tỳ-kheo trẻ ngồi khoe nhau những đôi dép trang trí sặc sỡ, xa xa một vị sư ngồi thiền trong hang"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Các tỳ-kheo ở Bhaddiya mải trang trí dép đẹp mà bỏ bê việc tu. [Đức Phật](/tra-cuu/duc-phat/) dạy: **bỏ việc đáng làm, làm việc không đáng thì lậu hoặc tăng; thường niệm thân, tỉnh giác làm đúng việc thì lậu hoặc tiêu trừ.**

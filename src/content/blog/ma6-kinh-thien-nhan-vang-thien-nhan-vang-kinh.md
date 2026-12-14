@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ đăng trên SuttaCentral (ma6/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 2. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 2, kinh số 6 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN7.55 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">善人往經</span> <span class="hanviet-inline">(thiện nhân vãng kinh)</span> (*Kinh Thiện Nhân Vãng*) là kinh thứ sáu của Trung A-hàm, mở đầu quyển 2. Tại [Xá-vệ](/tra-cuu/savatthi/), [rừng Thắng Lâm, vườn Cấp Cô Độc](/tra-cuu/ky-vien/), [Đức Phật](/tra-cuu/duc-phat/) nói về **bảy nơi đi đến của bậc thiện nhân** và **Vô dư Niết-bàn**. Cả bảy hạng đều tu cùng một cách quán [vô ngã](/tra-cuu/vo-nga/), đã đoạn năm hạ phần [kết](/tra-cuu/kiet-su/) nhưng còn chút [mạn](/tra-cuu/kieu-man/). Họ khác nhau ở chỗ chứng Niết-bàn sớm hay muộn, được ví như đốm lửa văng ra từ thanh sắt nung rồi tắt ở bảy chỗ khác nhau. Kinh tương đương AN7.55 trong Tăng Chi Bộ; **không có kinh Trung Bộ tương đương**.

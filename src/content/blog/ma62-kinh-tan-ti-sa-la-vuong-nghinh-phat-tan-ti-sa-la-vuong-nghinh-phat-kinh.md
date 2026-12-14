@@ -16,6 +16,7 @@ faq:
   - { q: "MA62 có kinh tương đương không?", a: "Trang /api/parallels của SuttaCentral không ghi kinh tương đương nào cho MA62, kể cả Trung Bộ (MN) và Trường Bộ (DN)." }
 source: "CBETA T26 (Trung A-hàm), quyển 11, kinh số 62 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">頻鞞娑邏王迎佛經</span> <span class="hanviet-inline">(tần bệ sa la vương (vượng) nghênh Phật kinh)</span> (*Kinh Tần-tì-sa-la Vương Nghinh Phật*). Vua [Tần-tì-sa-la](/tra-cuu/bimbisara/) đón Phật ở [Vương Xá](/tra-cuu/vuong-xa/). Uất-tỳ-la Ca-diếp tuyên bố Phật là thầy. Phật dạy [năm uẩn](/tra-cuu/ngu-uan/) như bọt nước, không có ta; vua chứng pháp nhãn. **Không có kinh tương đương** theo SuttaCentral.

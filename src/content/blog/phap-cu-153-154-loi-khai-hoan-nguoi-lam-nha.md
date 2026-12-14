@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 153-154 (Udānavatthu); Chú giải Pháp C
 heroImage: "/images/posts/phap-cu-153-154-loi-khai-hoan-nguoi-lam-nha-hero-v2.webp"
 heroAlt: "Pháp Cú 153-154 — Đức Phật thành đạo dưới cội bồ-đề lúc hừng đông, thốt lời khải hoàn"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Đây không phải một bài kệ dạy người khác — mà là tiếng reo trong lòng [Đức Phật](/tra-cuu/duc-phat/) ngay khoảnh khắc giác ngộ dưới cội bồ-đề. Suốt "bao kiếp sống" Ngài đi tìm "kẻ làm nhà" dựng nên căn nhà sinh tử cho mình; đến hừng đông hôm ấy, Ngài thấy rõ mặt nó — **tham ái** — và tuyên bố nó không còn dựng nhà được nữa. Pháp Cú 153-154 vì thế được xếp là một *udāna*, lời cảm hứng bật ra tự nhiên khi [Niết-bàn](/tra-cuu/niet-ban/) đã chạm tới.

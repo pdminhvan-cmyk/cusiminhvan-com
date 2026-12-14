@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 63 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 63." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv63/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv63"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Cỗ Xe Nhỏ* (<span class="pali">Cūḷarathavimānavatthu</span>). Vị tỳ khưu không nhận làm nơi nương nhờ: "Ngươi chớ đi đến nương nhờ ta, hãy tiến đến nương nhờ chính vị ấy, người con trai dòng Sakya, bậc Đại Anh Hùng, người mà ta đã đi đến nương nhờ."

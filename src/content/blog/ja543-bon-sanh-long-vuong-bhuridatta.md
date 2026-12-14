@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja543). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/TTPV/34_Ja_III.pdf; Pāḷi Mahāsaṅgīti ja543 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Long Vương Bhūridatta, Ja 543* (<span class="pali">Bhūridattajātaka</span>). Chuyện thứ sáu của Nhóm Lớn theo bản Việt, 199 bài kệ. Long vương Dhataraṭṭha cầu hôn công chúa Bārāṇasī bị từ chối, loài rồng làm kinh thành khiếp sợ. Bhūridatta, con út của long vương, gặp một thợ săn Bà-la-môn trong rừng và tặng ngọc; viên ngọc đổi tay sang gã bắt rắn Ālamba, kẻ dùng chú thuật bắt được Bhūridatta. Mẹ và các anh đi tìm; Một chàng trai Bà-la-môn đến đấu với gã bắt rắn trước nhà vua (theo Chú giải là Sudassana cải trang). Phần sau là lời Ariṭṭha khen lễ tế và Vệ-đà, và lời đáp bác bỏ việc giết hại để tế lễ.

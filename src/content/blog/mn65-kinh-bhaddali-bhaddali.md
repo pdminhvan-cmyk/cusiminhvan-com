@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn65-hero-v1.webp"
 heroAlt: "Tôn giả Bhaddāli quỳ sám hối trước Đức Phật trong rừng Kỳ-đà — Kinh Bhaddāli, MN65"
 source: "SuttaCentral — MN 65 (Bhaddālisutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) khen hạnh ăn "chỉ ngồi một lần" (nhất tọa thực) vì ít bệnh, nhẹ nhàng, có sức. Tôn giả [Bhaddāli](/tra-cuu/bhaddali/) công khai thưa mình không giữ nổi, cả khi Phật nhượng bộ cho cách ăn khác; rồi vì xấu hổ mà **trọn ba tháng an cư không dám gặp Phật**. Nhờ các bạn đồng tu nhắc, ông đến sám hối. Đức Phật nhận lỗi cho ông, rồi nhân đó dạy liền một mạch: vì sao thấy lỗi mà sửa là **sự lớn mạnh trong giới luật bậc Thánh**; con đường từ bốn thiền đến ba minh của người trọn vẹn học giới; **năm hạng Tỷ-kheo** và cách chúng Tăng xử trí khác nhau; vì sao **xưa ít học giới mà nhiều người chứng ngộ**; và ví dụ **lương mã** được huấn luyện qua bốn chặng, ví như Tỷ-kheo thành tựu **mười pháp vô học**. Nghe xong, Bhaddāli hoan hỷ tín thọ.

@@ -16,6 +16,7 @@ faq:
   - { q: "MA128 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral, MA128 tương đương AN5.179. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 30, kinh số 128 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">優婆塞經</span> <span class="hanviet-inline">(ưu-bà-tắc kinh)</span> (*Kinh Ưu-bà-tắc*). Phật dạy Tôn giả Xá-lợi-phất: người cư sĩ (<span class="han">白衣聖弟子</span> <span class="hanviet-inline">(bạch y thánh đệ tử)</span>) khéo giữ năm pháp và được bốn tăng thượng tâm (<span class="han">四增上心</span> <span class="hanviet-inline">(tứ tăng thượng tâm)</span>) thì đã dứt đường ác, đắc Tu-đà-hoàn, tối đa bảy lần qua lại trời người rồi chấm dứt khổ.

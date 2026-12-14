@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn53-hero-v1.webp"
 heroAlt: "Tôn giả Ānanda giảng pháp cho người Sakya trong giảng đường mới ở Kapilavatthu, Thế Tôn nằm nghỉ — Kinh Hữu Học, MN53"
 source: "SuttaCentral — MN 53 (Sekha Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Kapilavatthu](/tra-cuu/kapilavatthu/), trong một giảng đường mới của bộ tộc Sakya, [Đức Phật](/tra-cuu/duc-phat/) thuyết pháp quá nửa đêm, rồi vì đau lưng liền giao cho Tôn giả [Ānanda](/tra-cuu/ananda/) giảng tiếp "hữu học đạo" (<span class="deva" lang="pi-Deva">सेख पाटिपद</span> *sekha pāṭipada*) cho [Mahānāma](/tra-cuu/mahanama/) và người Sakya. Tôn giả Ānanda nêu đủ **mười lăm pháp làm nên hạnh**: bốn nền tảng (giới hạnh, hộ trì các căn, tiết độ ăn uống, chú tâm cảnh giác), **bảy diệu pháp**, và **bốn Thiền**; kế đó là **ba minh** (túc mạng, thiên nhãn, lậu tận) làm nên trí. Đủ các pháp ấy thì được gọi là [bậc hữu học](/tra-cuu/sekha/) — ví như gà mái ấp đủ ấm tám đến mười hai trứng thì gà con tự mổ vỏ thoát ra, ba lần "phá vỏ" chính là ba minh. Cuối kinh, Thế Tôn ngồi dậy ấn khả "Lành thay", và người Sakya hoan hỷ tín thọ.

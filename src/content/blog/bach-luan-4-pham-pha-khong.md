@@ -15,6 +15,7 @@ faq:
   - { q: "Bách luận hiểu tục đế thế nào?", a: "Chư Phật nói pháp luôn dựa vào tục đế và đệ nhất nghĩa đế, cả hai đều thật, không phải vọng ngữ. Tục đế thật đối với người đời, không thật đối với bậc thánh, như quả nại lớn so với quả táo, nhỏ so với quả dưa." }
 source: "CBETA, T30, no. 1569 (Đề-bà tạo, Bà-tẩu khai sĩ thích, Ngài Cưu-ma-la-thập dịch) – bản dịch của site"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">為破是顛倒故言破，實無所破</span> <span class="hanviet-inline">(vị phá thị điên đảo cố ngôn phá, thật vô sở phá)</span> Phẩm cuối của Bách luận trả lời câu hỏi khó nhất: nếu ông phá hết thì lời phá của ông có phải là một cái có không. Luận đáp bằng ví dụ ánh nắng, bằng hai đế, và kết bằng định nghĩa giải thoát.

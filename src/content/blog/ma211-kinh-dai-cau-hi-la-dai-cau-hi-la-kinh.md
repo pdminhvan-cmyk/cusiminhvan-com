@@ -16,6 +16,7 @@ faq:
   - { q: "MA211 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA211 tương đương MN 43 (Đại kinh Phương Quảng), AN 4.175 và SA 251. Không có kinh Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 58, kinh số 211 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">大拘絺羅經</span> <span class="hanviet-inline">(đại câu hi la kinh)</span> (*Kinh Đại Câu-hi-la*). Tại Vương Xá, Tôn giả Xá-lợi-phất đến hỏi Tôn giả Đại Câu-hi-la hàng loạt câu hỏi giáo lý: thiện và bất thiện, trí tuệ, thức, chánh kiến, nhân của tái sinh, các định vô sắc và vô tưởng định. Đây là kinh cuối của phẩm Bô-đa-lị.

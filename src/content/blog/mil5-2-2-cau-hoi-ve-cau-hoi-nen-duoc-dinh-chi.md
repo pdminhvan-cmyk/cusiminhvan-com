@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.2.2, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.2.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Câu Trả Lời Nên Được Đình Chỉ* (<span class="pali">Abyākaraṇīya&shy;pañha</span>). Câu hỏi đối chọi giữa lời “Như Lai không có bàn tay nắm lại của vị thầy” và việc Phật im lặng trước Māluṅkyaputta. Nāgasena đáp: không phải do không biết hay che giấu, mà vì đó là loại câu hỏi nên được đình chỉ, một trong bốn cách trả lời.

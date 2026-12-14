@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 24 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv24/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv24/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv24"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ ở Hồ Kaṇṇamuṇḍa* (<span class="pali">Kaṇṇamuṇḍapetivatthu</span>). Một vị vua thấy nữ ngạ quỷ có cung điện vàng bạc, nhưng nửa đêm ra bờ hồ thì "con chó bị xẻo tai cắn xé từng phần thân thể của nàng". Nàng kể đã phụ tình chồng là cận sự nam và thề dối: "Nếu thiếp phụ tình chàng bằng thân hay bằng ý, hãy để cho con chó bị xẻo tai cắn xé từng phần thân thể của thiếp."

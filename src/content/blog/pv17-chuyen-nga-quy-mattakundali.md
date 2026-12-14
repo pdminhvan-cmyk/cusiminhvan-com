@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 17 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv17/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv17/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv17"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Maṭṭakuṇḍalī* (<span class="pali">Maṭṭhakuṇḍalīpetavatthu</span>). Một thanh niên khóc giữa rừng vì "Tôi không tìm ra cặp bánh xe" là mặt trăng và mặt trời. Người cha cười chàng khờ, chàng hỏi lại: "trong hai người đang khóc lóc, người nào khờ dại hơn?" Chàng chính là đứa con đã chết, sanh cõi trời nhờ "việc chắp tay đến đức Như Lai".

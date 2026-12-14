@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 325 (Pasenadikosalavatthu); Chú giải Pháp
 heroImage: "/images/posts/phap-cu-325-nguoi-ua-ngu-an-lon-hero-v1.webp"
 heroAlt: "Pháp Cú 325 - nhà vua mệt mỏi sau bữa ăn thịnh soạn ngồi trước Đức Phật trong tịnh xá"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vua [Ba-tư-nặc](/tra-cuu/pasenadi/) ăn quá độ rồi mệt mỏi đến hầu Phật. Ngài dạy: **người ưa ngủ, ăn lớn, nằm lăn lóc như heo no bụng, là kẻ ngu nhập thai mãi**, và chỉ cách giúp vua ăn uống điều độ.

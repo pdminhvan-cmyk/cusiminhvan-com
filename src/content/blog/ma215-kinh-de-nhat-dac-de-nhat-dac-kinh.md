@@ -16,6 +16,7 @@ faq:
   - { q: "MA215 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA215 tương đương AN 10.29. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 59, kinh số 215 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">第一得經</span> <span class="hanviet-inline">(đệ nhất đắc kinh)</span> (*Kinh Đệ Nhất Đắc*). Phật nêu từng thứ được coi là đệ nhất trong đời và trong thiền định, rồi chỉ ra rằng tất cả đều biến đổi. Người đệ tử nghe nhiều quán như vậy thì nhàm cả cái đệ nhất. Đệ nhất thật sự là thấy như thật sáu xúc xứ và đi trên Thánh đạo tám chi.

@@ -15,6 +15,7 @@ faq:
   - { q: "Không tánh có phá Tứ đế không?", a: "Long Thọ trả lời ngược lại: chính vì các pháp không có tự tánh nên mới có khổ sinh từ tập, có diệt và có đạo để tu. Nếu khổ có tự tánh cố định thì không thể diệt, đạo cũng không thể tu." }
 source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh (langmai.org) và bản dịch của trang · Phạn văn GRETIL"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">眾因緣生法</span> <span class="hanviet-inline">(chúng nhân duyên sinh pháp)</span> Phẩm 24 mở bằng lời trách: nếu tất cả đều không thì không có Tứ đế, Tam bảo, nhân quả. Long Thọ đáp rằng người trách không hiểu nghĩa không, rồi nêu giáo lý hai đế và tuyên bố: chính nhờ có nghĩa không mà mọi pháp được thành. Kệ 18 nối duyên sinh, không, giả danh và trung đạo thành một; kệ 40 kết: ai thấy duyên khởi là thấy khổ, tập, diệt, đạo.

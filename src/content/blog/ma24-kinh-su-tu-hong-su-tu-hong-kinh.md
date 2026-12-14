@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma24/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 5. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 5, kinh số 24 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN9.11, EA37.6 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">師子吼經</span> <span class="hanviet-inline">(sư tử hống kinh)</span> (*Kinh Sư Tử Hống*) là kinh thứ tư của phẩm Xá-lê-tử tương ứng. Sau an cư, [Xá-lợi-phất](/tra-cuu/sariputta/) xin đi du hành. Một Tỳ-kheo thưa với [Đức Phật](/tra-cuu/duc-phat/) rằng Xá-lợi-phất đã khinh mạn mình rồi bỏ đi. Được gọi về, Xá-lợi-phất đáp: chỉ người không có [niệm thân](/tra-cuu/than-niem-xu/) mới làm vậy. Rồi ông nói mười ví dụ, tâm như đất, nước, lửa, gió. Người vu khống [sám hối](/tra-cuu/sam-hoi/). Kinh tương đương AN9.11 và EA37.6; **không có kinh Trung Bộ tương đương**.

@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-04-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 4/28 — chữ Hán 信解品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">信解品</span> <span class="hanviet-inline">(Tín Giải phẩm)</span> là lời của bốn vị đại đệ tử — [Tu-bồ-đề](/tra-cuu/subhuti/), [Ca-chiên-diên](/tra-cuu/mahakaccana/), [Ca-diếp](/tra-cuu/mahakassapa/), [Mục-kiền-liên](/tra-cuu/moggallana/) — sau khi nghe Xá-lợi-phất được thọ ký. Họ tự kể một thí dụ: người con bỏ cha đi lang thang năm mươi năm, nghèo khổ trở về, gặp cha giàu sang mà sợ hãi bỏ chạy. Người cha dùng phương tiện, thuê con hốt phân, gần gũi dần suốt hai mươi năm, đến lúc sắp mất mới công bố: đây là con ta, mọi của cải là của nó.

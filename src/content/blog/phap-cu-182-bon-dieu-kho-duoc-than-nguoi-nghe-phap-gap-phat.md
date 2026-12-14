@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 182 (Erakapattanāgarājavatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-182-bon-dieu-kho-duoc-than-nguoi-nghe-phap-gap-phat-hero-v1.webp"
 heroAlt: "Pháp Cú 182 — Long vương Erakapatta hiện lên bên sông, quỳ trước Đức Phật dưới cội cây gần Ba-la-nại"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị Sa-môn tu hai mươi năm, chỉ vì làm rách một chiếc lá rồi xem thường không sám hối, mà chết đọa làm Long vương (rồng chúa) to như chiếc tàu. Suốt khoảng thời gian giữa hai đời Phật, ông không được làm người, không được nghe pháp, không gặp Phật. Đến khi gặp lại [Đức Phật](/tra-cuu/duc-phat/) gần [Ba-la-nại](/tra-cuu/ba-la-nai/), ông khóc kể nỗi mình — và Ngài nói bài kệ Pháp Cú 182: **được làm người đã khó, sống còn đã khó, nghe được Chánh pháp càng khó, gặp một vị Phật ra đời lại khó hơn tất cả.**

@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn136-hero-v5.webp"
 heroAlt: "Du sĩ Potaliputta hỏi chuyện Tôn giả Samiddhi ngồi thiền trước cốc tre trong rừng Trúc Lâm — Đại Kinh Nghiệp Phân Biệt, MN136"
 source: "SuttaCentral — MN 136 (Mahākammavibhaṅga Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bản "lớn" bổ túc cho [MN135](/blog/mn135-tieu-kinh-nghiep-phan-biet/). Tại [Vương Xá](/tra-cuu/rajagaha/), du sĩ [Potaliputta](/tra-cuu/potaliputta/) hỏi về nghiệp, [Tôn giả Samiddhi](/tra-cuu/samiddhi/) (mới tu ba năm) đáp một chiều: "cố ý tạo nghiệp thì cảm khổ". Samiddhi kể lại với [Tôn giả Ānanda](/tra-cuu/ananda/), Tôn giả Ānanda đưa chuyện lên Phật; Đức Phật quở Samiddhi đáp một chiều một câu hỏi cần phân tích, Udāyī chen vào bào chữa cũng bị quở. Rồi Ngài giảng **đại phân biệt về nghiệp**: **bốn hạng người** (ác→đọa, ác→sinh thiên, thiện→sinh thiên, thiện→đọa), **bốn kiến chấp** của các sa-môn có **thiên nhãn** chỉ thấy một trường hợp rồi quy thành luật, điều Như Lai **chấp nhận và không chấp nhận** nơi mỗi vị, **nguyên nhân thật** của từng trường hợp, và kết bằng **bốn loại nghiệp**. Bài học: **đừng phán xét nghiệp quả một chiều**.

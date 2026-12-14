@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne13). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne13"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phân Tích Cách Truyền Đạt Bằng Từ Đồng Nghĩa* (<span class="pali">Vevacana&shy;hāra&shy;vibhaṅga</span>). Cách truyền đạt thứ mười (vevacanahāra) chỉ ra rằng một pháp có thể được gọi bằng nhiều tên. Cẩm Nang giải từng chữ trong kệ "sự mong mỏi, sự mong cầu, và sự thích thú", rồi liệt kê từ đồng nghĩa của tham ái, tâm, ý, tuệ, và các chuỗi danh hiệu trong tùy niệm Phật, Pháp, Tăng, Giới, Thí.

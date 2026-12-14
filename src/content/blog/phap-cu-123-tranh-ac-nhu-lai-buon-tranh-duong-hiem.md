@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 123 (Mahādhanavāṇijavatthu); Chú giả
 heroImage: "/images/posts/phap-cu-123-tranh-ac-nhu-lai-buon-tranh-duong-hiem-hero-v1.webp"
 heroAlt: "Pháp Cú 123 — đoàn xe hàng của người lái buôn dừng trước bìa rừng, chọn quay đầu để tránh con đường có cướp"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Thương gia Đại Phú chất hàng đầy năm trăm cỗ xe, mời năm trăm tỳ-kheo cùng đi buôn xa. Giữa đường có bọn cướp nằm phục trong rừng; nhờ tin báo, ông quyết định không băng rừng mà ở lại. Khi các tỳ-kheo về thuật chuyện, [Đức Phật](/tra-cuu/duc-phat/) dạy ở [Kỳ Viên](/tra-cuu/ky-vien/): người buôn nhiều của mà ít người hộ tống biết tránh con đường nguy, người ham sống biết tránh thuốc độc — **hãy tránh điều ác đúng như vậy.** Đó là Pháp Cú 123.

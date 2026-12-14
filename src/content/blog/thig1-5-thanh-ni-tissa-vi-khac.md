@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 1.5 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral: Pháp Cú 315 (có bài trên site), Trưởng Lão Tăng Kệ Thag 17.2, Udānavarga 5, Pháp Cú Gāndhārī 97, Pháp Cú Patna 216 và Hán tạng T210, T212, T213. Các bản ngoài Pháp Cú 315 chưa có bài trên site." }
 source: "SuttaCentral - Therīgāthā 1.5 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ thứ năm của *Trưởng Lão Ni Kệ* thuộc về một vị Thánh ni Tissā khác: hãy gắn bó với các Pháp, vì người để lỡ thời cơ thì "bị đọa vào địa ngục, chúng sầu muộn".

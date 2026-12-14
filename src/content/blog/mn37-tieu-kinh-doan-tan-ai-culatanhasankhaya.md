@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn37-hero-v1.webp"
 heroAlt: "Tôn giả Mục-kiền-liên dùng ngón chân rung chuyển Tối Thắng Điện trên cung trời Ba mươi ba — Tiểu Kinh Đoạn Tận Ái, MN37"
 source: "SuttaCentral — MN 37 (Cūḷataṇhāsaṅkhaya Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại giảng đường Lộc Mẫu ở [Sāvatthī](/tra-cuu/savatthi/), [Thiên chủ Sakka](/tra-cuu/sakka/) hỏi Đức Phật một câu rất gọn: nói vắn tắt thì đến mức nào một Tỷ-kheo được gọi là **[ái tận giải thoát](/tra-cuu/ai-tan-giai-thoat/)**, bậc tối thắng giữa chư Thiên và loài Người? Thế Tôn đáp bằng một công thức bảy nhịp: nghe "không một pháp nào đáng để thiên chấp" → thắng tri rồi biến tri mọi pháp → với bất kỳ cảm **thọ** nào đều quán **vô thường, ly tham, đoạn diệt, xả ly** → không chấp thủ → không phiền não → tự chứng [Niết-bàn](/tra-cuu/niet-ban/). Sakka hoan hỷ rồi biến mất. Tôn giả [Mục-kiền-liên](/tra-cuu/moggallana/) ngồi gần đó sinh nghi: vị Thiên chủ ấy có **thật sự hiểu** không? Ngài liền lên [cung trời Ba mươi ba](/tra-cuu/tavatimsa/) hỏi lại; Sakka lảng sang khoe lâu đài Vejayanta cho đến khi Tôn giả Mục-kiền-liên dùng ngón chân cái làm rung chuyển cả thiên cung — Sakka hoảng sợ, và lần này thuật lại trọn lời Phật, đúng từng chữ.

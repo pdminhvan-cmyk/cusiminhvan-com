@@ -15,6 +15,7 @@ faq:
   - { q: "Ba pháp được từ bỏ trong Khp 6 là gì?", a: "Bản Việt HT. Thích Minh Châu: Thân kiến và nghi hoặc, Giới cấm thủ cũng không. Pāḷi: Sakkāyadiṭṭhī vicikicchitañca. Đây là ba kiết sử mà bậc Dự lưu đã đoạn." }
 source: "SuttaCentral - Khuddakapāṭha 6 (Pāḷi Mahāsaṅgīti) + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Châu Báu* (<span class="pali">Ratanasutta</span>) là bài thứ sáu của Tiểu Tụng. Kinh gọi mọi sanh linh đến nghe, rồi tán thán Phật, Pháp, Tăng như ba thứ châu báu không gì sánh được, và lấy chính sự thật ấy làm lời cầu an: "Mong với sự thật này, Được sống chơn hạnh phúc."

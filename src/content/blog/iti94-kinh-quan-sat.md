@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 94 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti94"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Quán Sát* (<span class="pali">Upaparikkhasutta</span>). Tỷ-kheo cần quán sát sao cho "thức của vị ấy đối với ngoại trần không có tán loạn, không có tản rộng, tâm không trú trước nội trần".

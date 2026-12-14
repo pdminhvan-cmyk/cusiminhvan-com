@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 101 (Bāhiyadārucīriyattheravatthu); Chú
 heroImage: "/images/posts/phap-cu-101-mot-cau-ke-co-ich-hon-ngan-cau-vo-nghia-hero-v1.webp"
 heroAlt: "Pháp Cú 101 — Tôn giả Bāhiya quấn y vỏ cây đảnh lễ Đức Phật giữa đường khất thực ở Xá-vệ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một người sống sót sau vụ đắm thuyền, quấn vỏ cây che thân, được người đời lầm tưởng là bậc thánh — rồi chính ông cũng tin thế. Một vị trời thức tỉnh ông: hãy đi tìm [Đức Phật](/tra-cuu/duc-phat/). Bāhiya băng hơn trăm dặm trong một đêm, nằng nặc xin pháp ngay giữa đường [Đức Phật](/tra-cuu/duc-phat/) đang khất thực ở [Xá-vệ](/tra-cuu/savatthi/). Chỉ một câu dạy ngắn — "trong cái thấy chỉ có cái bị thấy…" — nghe xong ông liền chứng [A-la-hán](/tra-cuu/a-la-han/). Pháp Cú 101: **ngàn câu kệ vô nghĩa không bằng một câu có ích, nghe xong tâm được an tịnh.**

@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja464 đến ja468). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-12.htm; Pāḷi Mahāsaṅgīti ja464 đến ja468 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Mười Hai Kệ Ngôn, Ja 464-468* (<span class="pali">Dvādasakanipāta</span>). Phần đầu Nhóm Mười Hai Kệ Ngôn, 60 bài kệ. Lời vua chim kuṇāla chê đàn bà; thần cây Bhaddasāla xin bị chặt từng khúc để không đè lên thân quyến; dân đảo đóng thuyền trước con nước lớn; người mong dục không bao giờ đủ; và vua Janasandha nêu mười việc không làm thì về sau hối tiếc.

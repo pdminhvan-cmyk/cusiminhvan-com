@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn118-hero-v1.webp"
 heroAlt: "Kinh Nhập Tức Xuất Tức Niệm — niệm hơi thở vô ra, MN118"
 source: "SuttaCentral — MN 118 (Ānāpānassati Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vào đêm trăng tròn lễ Komudī ở [Sāvatthi](/tra-cuu/savatthi/), trước một hội chúng Tỷ-kheo "không có lời thừa, an trú trong lõi cây thanh tịnh", Đức Phật tán thán hội chúng rồi dạy pháp [niệm hơi thở](/tra-cuu/niem-hoi-tho/). Ngài nêu một lược đồ **bốn tầng**: nhập tức xuất tức niệm tu tập sung mãn làm viên mãn [**bốn niệm xứ**](/tra-cuu/tu-niem-xu/), bốn niệm xứ làm viên mãn [**bảy giác chi**](/tra-cuu/that-giac-chi/), bảy giác chi làm viên mãn **minh và giải thoát**. Phần hành trì gồm **mười sáu bước** chia **bốn nhóm** (thân, thọ, tâm, pháp). Kinh chỉ rõ mười sáu bước ấy ứng vào bốn niệm xứ ra sao, rồi bốn niệm xứ khởi lên bảy giác chi theo một chuỗi (niệm → trạch pháp → tinh tấn → hỷ → khinh an → định → xả), và sau cùng bảy giác chi "liên hệ viễn ly, ly tham, đoạn diệt, hướng xả ly" đưa đến giải thoát.

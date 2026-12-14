@@ -16,6 +16,7 @@ faq:
   - { q: "MA71 tương đương kinh Pāḷi nào?", a: "Theo /api/parallels của SuttaCentral, MA71 tương đương DN23 (Pāyāsisutta, Trường Bộ) và Trường A-hàm DA7, T45. Không có kinh Trung Bộ (MN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 16, kinh số 71 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu DN23 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">蜱肆經</span> <span class="hanviet-inline">(bi (tỳ) tứ kinh)</span> (*Kinh Tì-tứ*). Vua Tì-tứ chủ trương không có đời sau. Tôn giả Cưu-ma-la Ca-diếp đáp từng lý lẽ bằng ví dụ, vua cố giữ kiến chấp vì sợ mất mặt, cuối cùng quy y. Kinh khép lại bằng bài học về **chí tâm bố thí**. Kinh cuối của phẩm Vương tương ưng.

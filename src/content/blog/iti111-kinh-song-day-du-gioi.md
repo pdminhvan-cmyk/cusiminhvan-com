@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 111 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti111"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Sống Đầy Đủ Giới* (<span class="pali">Sampannasīlasutta</span>). Sau khi đã sống đầy đủ giới, Đức Phật hỏi: "còn có gì cần phải làm thêm nữa?", rồi chỉ ra việc đoạn triền cái và giữ tâm định tĩnh trong mọi oai nghi.

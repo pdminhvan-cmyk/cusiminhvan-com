@@ -12,6 +12,7 @@ source: "GRETIL (Lévi 1925, Ui 1953); Silk 2016 (HOS 81); CBETA T1588, T1589, T
 heroImage: "/images/posts/duy-thuc-phan-vimsika-11-22-hero-v1.webp"
 heroAlt: "Thẻ tiêu đề Duy Thức Nhị Thập Luận từ Phạn văn (2) - Duy Thức từ nguyên bản Phạn, kèm tên luận chữ Devanagari và IAST"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tụng 11–15 phá thuyết cực vi. Tụng 16–18 đáp các phản bác về hiện lượng, ký ức và giấc mộng. Tụng 19–21 bàn nghiệp giết hại và tha tâm trí. Tụng 22 khép lại: tánh duy thức trọn vẹn là cảnh giới của Phật.

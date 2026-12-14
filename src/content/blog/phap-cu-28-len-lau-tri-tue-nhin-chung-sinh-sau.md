@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 28 (Mahākassapattheravatthu); Chú giải 
 heroImage: "/images/posts/phap-cu-28-len-lau-tri-tue-nhin-chung-sinh-sau-hero-v1.webp"
 heroAlt: "Pháp Cú 28 — một vị trưởng lão ngồi trên đỉnh cao, lặng nhìn chúng sinh qua lại nơi đồng bằng phía dưới, biểu tượng cho người trí lên lầu trí tuệ nhìn chúng khổ sầu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trưởng lão [Đại Ca-diếp (Mahākassapa)](/tra-cuu/mahakassapa/) ngồi trong hang, dùng thiên nhãn quán xét dòng sinh tử của chúng sinh — kẻ buông lung, người chánh niệm, kẻ sinh ra, người qua đời. [Đức Phật](/tra-cuu/duc-phat/) tại [Kỳ Viên](/tra-cuu/ky-vien/) cũng dùng thiên nhãn thấy đệ tử mình đang dò tìm điều mà chỉ chư Phật mới thấu suốt trọn vẹn, nên phóng hào quang ngồi trước mặt Trưởng lão và nói kệ Pháp Cú 28: **người trí lấy không phóng dật mà dẹp phóng dật, leo lên lầu cao trí tuệ, hết sầu, nhìn xuống chúng sinh còn sầu — như người đứng trên núi nhìn kẻ dưới đất bằng.**

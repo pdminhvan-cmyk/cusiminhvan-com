@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.3.6, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.3.6/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Ví Dụ về Cái Chết Không Đúng Thời (Phần 2)* (<span class="pali">Akālamaraṇa&shy;pañha</span>). Vua xin lý do cho việc có chết không đúng thời. Nagasena đưa từng cặp ví dụ: lửa tắt vì hết củi và lửa bị mưa dập, mây mưa đủ và mây bị gió tan, chất độc phát hết và bị thuốc giải, mũi tên tới đích và bị chộp lại, tiếng chậu đồng ngân hết và bị chạm tắt, mùa màng chín và bị sâu, mưa đá phá. Vua tán thán.

@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 2.7 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps2.7/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps2.7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps2.7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Pháp Luân* (<span class="pali">Dhamma&shy;cakka&shy;kathā</span>). Chuyên luận đi lại từng câu của Kinh Chuyển Pháp Luân, ghép mỗi pháp nhãn, trí, tuệ, minh, ánh sáng với ý nghĩa của nó, rồi hỏi: Pháp luân với ý nghĩa gì? Câu trả lời là một chuỗi hơn hai mươi nghĩa, rồi danh sách các pháp tu, mỗi pháp được chuyển vận là một Pháp luân.

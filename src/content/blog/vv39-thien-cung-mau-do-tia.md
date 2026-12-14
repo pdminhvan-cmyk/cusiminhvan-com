@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 39 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv39/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv39/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv39"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Màu Đỏ Tía* (<span class="pali">Mañjiṭṭhakavimānavatthu</span>). Câu hỏi: "Ở Thiên cung màu đỏ tía, được trải cát bằng vàng, nàng vui thích về phần trình tấu khéo léo với năm loại nhạc cụ." Lời đáp: "Sau khi nhìn thấy đức Phật đang ngồi, tôi đã rải rắc với những bông hoa sālā."

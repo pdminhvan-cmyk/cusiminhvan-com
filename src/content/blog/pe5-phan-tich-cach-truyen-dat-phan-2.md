@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Phân Tích Cách Truyền Đạt (phần 2)* (<span class="pali">Hāra&shy;vibhaṅga</span>). Phần 2 đi qua cách truyền đạt thứ ba đến thứ bảy: sự kết nối, nền tảng, tướng trạng, bốn sự dàn trận và xoay vần. Ví dụ nổi bật: hình ảnh bước chân cho nền tảng, câu "không xao lãng là đạo lộ Bất Tử" cho chủ tâm, và bốn lậu hoặc đối với bốn niệm xứ cho xoay vần.

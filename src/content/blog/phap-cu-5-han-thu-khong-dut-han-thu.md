@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 5 (Kāḷayakkhinīvatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-5-han-thu-khong-dut-han-thu-hero-v2.webp"
 heroAlt: "Pháp Cú 5 — người mẹ ôm con chạy đến nương tựa Đức Phật, chấm dứt vòng oán báo"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một người đàn bà hiếm muộn hại chết những đứa con của người vợ lẽ; từ đó hai người đuổi bắt nhau qua hết kiếp này đến kiếp khác — làm mèo và gà, beo và nai, rồi dạ-xoa và người. Vòng oán chỉ dừng lại khi cả hai cùng đến trước [Đức Phật](/tra-cuu/duc-phat/) tại [Kỳ Viên](/tra-cuu/ky-vien/), và Ngài nói bốn câu kệ Pháp Cú 5: **oán thù không bao giờ dập tắt được bằng oán thù — chỉ không-oán mới dập tắt được, đó là định luật muôn đời.**

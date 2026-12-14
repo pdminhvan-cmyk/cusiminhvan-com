@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 13-14 (Nandattheravatthu); Chú giải Phá
 heroImage: "/images/posts/phap-cu-13-14-tam-vung-tu-nhu-nha-dot-hero-v1.webp"
 heroAlt: "Pháp Cú 13-14 — mái nhà tranh dột nước mưa trong đêm, biểu tượng cho tâm chưa tu để tham dục thấm vào"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Hoàng tử Nan-đà bị [Đức Phật](/tra-cuu/duc-phat/) — người anh cùng cha — khéo dẫn đi xuất gia ngay trong ngày cưới, nhưng lòng vẫn cháy nhớ cô dâu Janapada Kalyānī nên chỉ muốn hoàn tục. Phật dùng thần lực đưa Ngài lên cõi trời cho thấy năm trăm thiên nữ, rồi để chính sự ham muốn ấy tự mòn đi trong tu tập; cuối cùng Nan-đà chứng [A-la-hán](/tra-cuu/a-la-han/) và tự xin Phật rút lại lời hứa. Nhân đó, tại [Kỳ Viên](/tra-cuu/ky-vien/), Phật nói hai câu kệ Pháp Cú 13-14: **tâm không tu như ngôi nhà vụng lợp để mưa dột vào, tâm khéo tu như ngôi nhà lợp kín mưa không thấm — "mưa" ở đây là tham dục.**

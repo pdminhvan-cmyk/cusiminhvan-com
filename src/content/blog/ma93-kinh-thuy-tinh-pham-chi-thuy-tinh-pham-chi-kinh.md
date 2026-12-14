@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma93-hero-v1.webp"
 heroAlt: "Đức Phật vừa thành đạo ngồi dưới gốc cây bên sông Ni-liên-nhiên, Thủy Tịnh Phạm Chí đến hỏi đạo — Kinh Thủy Tịnh Phạm Chí, Trung A-hàm 93"
 source: "SuttaCentral — MA 93 水淨梵志經 (Taishō T26, tr. 575a–576a) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vào lúc mới thành đạo, [Đức Phật](/tra-cuu/duc-phat/) đang ở [Uất-tì-la](/tra-cuu/uruvela/) (Uruvela) bên bờ sông Ni-liên-nhiên. Nhân thấy [Thủy Tịnh Phạm Chí](/tra-cuu/sundarika-bharadvaja/) (<span class="han">水淨梵志</span>) từ xa đi đến, Ngài bảo các Tỳ-kheo về **hai mươi mốt thứ [cấu uế của tâm](/tra-cuu/tuy-phien-nao/)** (tà kiến, tham, sân, nghi, mạn, phóng dật…): tâm bị chúng làm bẩn thì sanh địa ngục, tâm không bị làm bẩn thì sanh cõi trời — ví như chiếc áo cáu bẩn giặt vẫn còn màu dơ, còn tấm áo trắng xứ Ba-la-nại giặt lại càng sạch. Biết mỗi cấu uế rồi đoạn trừ, vị ấy khởi **tâm từ** biến mãn mười phương; đó là "gột rửa nội tâm, chẳng phải gột rửa ngoại thân". Vị Bà-la-môn rủ Ngài đi tắm **sông Đa Thủy** cho sạch tội, Thế Tôn đáp bằng bài kệ: nước sông chẳng rửa được nghiệp đen, hãy tắm trong [giới hạnh](/tra-cuu/nghiep/). Nghe xong, ông [quy y Tam Bảo](/tra-cuu/tam-bao/) và xin làm Ưu-bà-tắc trọn đời.

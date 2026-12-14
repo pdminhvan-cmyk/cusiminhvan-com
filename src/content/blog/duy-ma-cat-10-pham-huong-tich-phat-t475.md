@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-duy-ma-cat-10-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 10/13 - chữ Hán 香積佛品, núi xa và cánh hoa bay theo gió, nhãn Đại Thừa"
 source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">香積佛品</span> <span class="hanviet-inline">(Hương Tích Phật phẩm)</span> Xá-lợi-phất lo đến giờ ăn, Duy-ma-cật cho hóa Bồ-tát sang cõi Chúng Hương xin một bát cơm thơm. Bát cơm ấy cả hội ăn không hết. Các Bồ-tát cõi thơm hỏi Phật Thích-ca dạy bằng gì; Duy-ma-cật kể: bằng những lời thẳng thắn về nghiệp và quả, và chính cõi Ta-bà nhiều khổ lại có mười cơ hội tu mà cõi tịnh không có.

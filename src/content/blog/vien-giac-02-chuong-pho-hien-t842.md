@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-vien-giac-02-hero-v1.webp"
 heroAlt: "Kinh Viên Giác phần 2/12 - chữ Hán 普賢章, cảnh thiên nhiên tĩnh lặng, nhãn Đại Thừa"
 source: "CBETA, T17, no. 842 (Phật-đà-đa-la dịch) · Bản Việt HT. Thích Thanh Từ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">普賢章</span> <span class="hanviet-inline">(Phổ Hiền chương)</span> Chương 1 nói vô minh như hoa đốm. Bồ-tát Phổ Hiền hỏi ngay câu khó: nếu thân và tâm đều là huyễn, thì lấy cái huyễn nào để tu cái huyễn? Phật đáp bằng hình ảnh dùi cây lấy lửa: hai thanh củi cọ vào nhau sinh lửa, lửa đốt hết củi rồi tự tắt. Tu cũng thế, dùng phương tiện để lìa huyễn, rồi lìa luôn phương tiện.

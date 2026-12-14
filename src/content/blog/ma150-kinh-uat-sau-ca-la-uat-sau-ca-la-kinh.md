@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma150-hero-v1.webp"
 heroAlt: "Bà-la-môn Uất-sấu-ca-la ngồi hỏi Đức Phật trong vườn Trúc Lâm — Kinh Uất-sấu-ca-la, MA150"
 source: "SuttaCentral — MA 150 (欝瘦歌邏經, Trung A-hàm 150, phẩm Phạm chí), Taishō T26 tr. 0661a02–0663b23 (3585 chữ) + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại thành Vương Xá, trong Trúc Lâm (vườn Ca-lan-đa), [Bà-la-môn Uất-sấu-ca-la](/tra-cuu/esukari/) thưa [Đức Phật](/tra-cuu/duc-phat/) hai chủ trương của Bà-la-môn giáo: mỗi [giai cấp](/tra-cuu/bon-giai-cap/) có một kiểu **phụng sự** và một thứ **tài sản** riêng (Bà-la-môn khất cầu, Sát-lị cung tên, Cư sĩ nông nghiệp, Công sư cây gai). Thế Tôn bác cả hai: không ai được cả thế gian ủy quyền để áp đặt bốn phận sự ấy — như ép người khác nuốt miếng thịt rồi bắt trả tiền. Ngài dạy thước đo thật là **trở nên hơn hay kém** và **năm pháp: tín, giới, (bác) văn, thí xả, trí tuệ** có tăng trưởng không; còn **tài sản tự hữu** thật của mọi người là **bốn pháp** — tịch tịnh, tịch diệt, giác đạo, thiện thú. Qua năm ví dụ — hư không, từ tâm, bột tắm, nhen lửa, và mọi ngọn lửa đều là lửa — Ngài cho thấy cả bốn chủng tánh đều bình đẳng; "lửa" Ngài đạt được là **không phóng dật**, đốt cháy phóng dật và cống cao mạn. Nghe xong, Uất-sấu-ca-la xin [quy y](/tra-cuu/tam-quy/) trọn đời.

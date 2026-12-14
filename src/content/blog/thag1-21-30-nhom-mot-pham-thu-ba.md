@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 1.21-1.30 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag1.21 đến thag1.30/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag1.21-1.30/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Phẩm thứ ba của Nhóm Một gồm Nigrodha, Cittaka, Gosāla, Sugandha, Nandiya, Ubhaya, Lomasakaṅgiya, Jambugāmikaputta, Hārita và Uttiya. Các câu kệ nói về sự không sợ hãi, tiếng công đánh thức người ngủ gục, Tam minh đạt được sau một mùa mưa, và chánh niệm khi bệnh đến.

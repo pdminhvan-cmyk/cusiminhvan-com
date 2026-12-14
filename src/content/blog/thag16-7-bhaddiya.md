@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 16.7 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag16.7/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag16.7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Bhaddiya, con bà Godhā, nhớ lại thời làm vua: vải mềm trên lưng voi, cơm ngon, nhưng sống sợ hãi giữa thành cao có lính cầm gươm. Nay Ngài giữ từng hạnh đầu-đà, bỏ đĩa vàng cầm bát đất, gọi đó là lễ phong vương thứ nhì, tham thiền trong rừng không còn sợ hãi.

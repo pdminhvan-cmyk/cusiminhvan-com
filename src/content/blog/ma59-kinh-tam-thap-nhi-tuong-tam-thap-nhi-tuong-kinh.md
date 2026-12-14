@@ -16,6 +16,7 @@ faq:
   - { q: "MA59 thuộc phẩm nào?", a: "MA59 là kinh thứ hai của phẩm Vương tương ưng (王相應品), quyển 11 Trung A-hàm." }
 source: "CBETA T26 (Trung A-hàm), quyển 11, kinh số 59 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu DN30 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">三十二相經</span> <span class="hanviet-inline">(tam thập nhị tướng (tương) kinh)</span> (*Kinh Tam Thập Nhị Tướng*). Người đủ [ba mươi hai tướng](/tra-cuu/dai-nhan-tuong/) chỉ có hai đường: ở nhà làm [Chuyển luân vương](/tra-cuu/chuyen-luan-thanh-vuong/), xuất gia thành [Như Lai](/tra-cuu/nhu-lai/). Các tỳ-kheo bàn nhau điều ấy, [Đức Phật](/tra-cuu/duc-phat/) đến và kể từng tướng. **Tương đương Trường Bộ DN30, không có kinh Trung Bộ tương đương.**

@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn87-hero-v1.webp"
 heroAlt: "Hoàng hậu Mallikā vấn đáp vua Pasenadi trong hoàng cung — Kinh Ái Sanh, MN87"
 source: "SuttaCentral — MN 87 (Piyajātikasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), một gia chủ mất đứa con một, đau đến bỏ ăn bỏ làm, ngày ngày ra nghĩa địa than khóc. [Đức Phật](/tra-cuu/duc-phat/) nói một câu khiến ông phẫn nộ bỏ đi: "Sầu, bi, khổ, ưu, não do ái sanh ra, hiện hữu từ nơi ái." Những người đánh bạc, rồi cả vua [Pasenadi](/tra-cuu/pasenadi/), đều nghiêng về phía ngược lại — rằng người thương mang đến hỷ lạc, chứ đâu phải khổ đau. Hoàng hậu Mallikā, bị vua chê là gió chiều nào theo chiều ấy, sai Bà-la-môn Nāḷijaṅgha đi thưa hỏi để chắc lời Phật, rồi dùng chính tình thương của vua — với công chúa, hoàng hậu, tướng quân, với bà, và với cả hai nước Kāsi–Kosala — để chứng minh Phật nói đúng. Bài kinh còn có **năm câu chuyện** bi thương: bốn người hóa điên vì mất người thân, và một vụ án mạng vì tình. Cuối kinh, vua Pasenadi ba lần đảnh lễ Thế Tôn.

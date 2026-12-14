@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-duy-ma-cat-02-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 2/13 - chữ Hán 方便品, nhãn Đại Thừa"
 source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">方便品</span> <span class="hanviet-inline">(Phương Tiện phẩm)</span> giới thiệu nhân vật chính: cư sĩ Duy-ma-cật ở Tỳ-da-ly, có nhà cửa, vợ con, buôn bán, ra vào chợ búa mà vẫn giữ hạnh trong sạch. Rồi ông "thị hiện có bệnh", và lấy chính thân bệnh ấy làm bài pháp về vô thường cho những người đến thăm.

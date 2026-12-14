@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd7). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Kinh Tissa Metteyya* (<span class="pali">Tissametteyya&shy;sutta&shy;niddesa</span>). Bài diễn giải thứ bảy đi qua mười câu kệ của Kinh Tissa Metteyya (Snp 4.7). Đức Phật trả lời câu hỏi của Tôn giả Tissa Metteyya về việc đôi lứa đối với người xuất gia: lời dạy bị quên, danh tiếng suy giảm, tâm bị suy tư dày vò. Lối đi được chỉ ra là hạnh sống một mình và viễn ly.

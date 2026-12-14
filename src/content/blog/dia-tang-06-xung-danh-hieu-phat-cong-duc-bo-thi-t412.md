@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-dia-tang-06-hero-v1.webp"
 heroAlt: "Kinh Địa Tạng phần 6/8 - chữ Hán 校量布施功德緣品, nhan Đại Thừa"
 source: "CBETA, T13, no. 412 (Thực-xoa-nan-đà dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">稱佛名號品</span> <span class="hanviet-inline">(Xưng Phật danh hiệu phẩm)</span> và <span class="han">校量布施功德緣品</span> <span class="hanviet-inline">(Giảo lượng bố thí công đức duyên phẩm)</span>. Địa Tạng nêu danh hiệu các Đức Phật quá khứ để người đời sau nhớ nghĩ; Đức Phật so sánh các loại bố thí và chỉ ra bố thí nào có phước lớn nhất: cho người nghèo, người bệnh, người tàn tật bằng tâm khiêm hạ.

@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 30 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti30"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Nung Nấu* (<span class="pali">Tapanīyasutta</span>). Kinh nói về sự hối hận nung nấu: người ấy bị nung nấu bởi ý nghĩ "Ta đã làm điều ác".

@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 318-319 (Titthiyasāvakavatthu); Chú giải 
 heroImage: "/images/posts/phap-cu-318-319-co-loi-biet-co-loi-hero-v1.webp"
 heroAlt: "Pháp Cú 318-319 - một đám trẻ nhỏ ngồi quanh Đức Phật trong tinh xá, bên cạnh có bình nước"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trẻ con nhà ngoại đạo vào tinh xá xin nước, được nghe pháp và quy y; cha mẹ chúng về sau cũng đến nghe pháp. [Đức Phật](/tra-cuu/duc-phat/) dạy: **không lỗi lại thấy lỗi là tà kiến, đi ác thú; có lỗi biết có lỗi, không lỗi biết là không là chánh kiến, đi cõi lành.**

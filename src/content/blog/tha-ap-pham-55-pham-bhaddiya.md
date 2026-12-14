@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap543 đến tha-ap552, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap543 đến tha-ap552 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap543 đến tha-ap552"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Bhaddiya (Tha-ap 543-552)* (<span class="pali">Bhaddiyavagga</span>). Phẩm thứ năm mươi lăm của phần Trưởng Lão (Bhaddiyavagga), gồm 10 ký sự (Tha-ap 543-552): Lakuṇṭakabhaddiya, Kaṅkhārevata, Sīvali, Vaṅgīsa, Nandaka, Kāḷudāyī, Abhaya, Lomasakaṅgiya, Vanavaccha và Cūḷasugandha.

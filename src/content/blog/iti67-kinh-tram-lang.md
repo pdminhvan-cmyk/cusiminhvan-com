@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 67 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti67"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Trầm Lặng* (<span class="pali">Moneyyasutta</span>). Kinh nói: "có ba trầm lặng này. Thế nào là ba? Thân trầm lặng, lời trầm lặng, ý trầm lặng."

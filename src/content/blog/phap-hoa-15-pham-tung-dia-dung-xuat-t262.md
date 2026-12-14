@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-15-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 15/28 - chữ Hán 從地踊出品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">從地踊出品</span> <span class="hanviet-inline">(Tùng Địa Dũng Xuất phẩm)</span> mở đầu nửa sau của kinh. Các Bồ-tát từ phương khác xin ở lại cõi Ta-bà giữ kinh; Đức Phật bảo "thôi", vì cõi này **tự có** vô số Bồ-tát. Đất nứt ra, vô lượng Bồ-tát thân sắc vàng vọt lên, dẫn đầu là bốn vị Thượng Hạnh, Vô Biên Hạnh, Tịnh Hạnh, An Lập Hạnh. Bồ-tát Di-lặc hoang mang: Phật thành đạo mới hơn bốn mươi năm, sao giáo hóa được ngần ấy người - như chàng trai hai mươi lăm tuổi chỉ ông già trăm tuổi mà bảo "con tôi".

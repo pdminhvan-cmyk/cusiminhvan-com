@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 109 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti109"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Dòng Sông* (<span class="pali">Nadīsotasutta</span>). Đức Phật dạy: "Dòng sông, này các Tỷ-kheo, là đồng nghĩa với ái", và "Người có mắt đứng trên bờ, này các Tỷ-kheo, là Như Lai".

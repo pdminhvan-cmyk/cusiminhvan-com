@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd11). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd11"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Kinh Cãi Cọ và Tranh Cãi* (<span class="pali">Kalahavivāda&shy;sutta&shy;niddesa</span>). Bài diễn giải thứ mười một đi qua các câu kệ của Kinh Cãi Cọ và Tranh Cãi (Snp 4.11). Kinh là một chuỗi hỏi đáp lần ngược nguyên nhân: tranh cãi từ vật yêu mến, yêu mến từ mong muốn, mong muốn từ khoái lạc và không khoái lạc, chúng từ xúc, xúc từ danh và sắc.

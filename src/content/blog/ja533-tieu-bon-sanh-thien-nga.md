@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja533). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-80a.htm; Pāḷi Mahāsaṅgīti ja533 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tiểu Bổn Sanh Thiên Nga, Ja 533* (<span class="pali">Cūḷahaṃsajātaka</span>). Chuyện đầu của Nhóm Tám Mươi Kệ Ngôn, 88 bài kệ. Chim thiên nga chúa Dhataraṭṭha bị dính bẫy, cả bầy bay đi, chỉ chim tướng Sumukha ở lại và xin gã thợ săn thả chim chúa, lấy mình thay thế. Cảm động, gã thả cả hai; Sumukha bảo gã đưa hai chim đến trình đức vua để được ban thưởng. Nhà vua tiếp đón, ban của cải cho gã thợ săn, rồi cho hai chim trở về với bầy.

@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 7.3 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T212, T213, Udānavarga 27, Peṭakopadesa. Chưa có bài tương đương trên site." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud7.3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Đắm Trước Thứ Nhất* (<span class="pali">Paṭhamasattasutta</span>). Dân Sāvatthī say đắm các dục; Đức Phật nói: "Họ không vượt qua được, Thác nước rộng và lớn".

@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 22 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv22/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv22/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv22"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Bhadditthī* (<span class="pali">Bhadditthivimānavatthu</span>). Nàng tiên đáp: "Người ta đã biết về con là ‘Bhadditthī,’ nữ cư sĩ ở thành Kimbilā, được đầy đủ đức tin và giới hạnh, luôn luôn thích thú việc san sẻ." Nàng bố thí, giữ trai giới tám chi và năm giới.

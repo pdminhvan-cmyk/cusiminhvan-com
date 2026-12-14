@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-16-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 16/28 - chữ Hán 如來壽量品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">如來壽量品</span> <span class="hanviet-inline">(Như Lai Thọ Lượng phẩm)</span> được truyền thống Thiên Thai xem là trái tim của nửa sau kinh Pháp Hoa. Trả lời nghi vấn của Di-lặc ở [phẩm 15](/blog/phap-hoa-15-pham-tung-dia-dung-xuat-t262/), Đức Phật nói Ngài thật ra đã thành Phật từ vô lượng kiếp; việc "xuất gia, thành đạo, nhập Niết-bàn" là phương tiện. Phẩm có thí dụ **lương y**: các con uống lầm thuốc độc, có đứa không chịu uống thuốc tốt; cha đi xa, báo tin mình đã chết, các con đau buồn mà tỉnh ngộ, uống thuốc và lành bệnh.

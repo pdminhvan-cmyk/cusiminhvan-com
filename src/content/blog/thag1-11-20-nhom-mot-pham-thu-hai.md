@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 1.11-1.20 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag1.11 đến thag1.20/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag1.11-1.20/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Phẩm thứ hai của Nhóm Một có mười vị: Cūḷavaccha, Mahāvaccha, Vanavaccha và vị sa-di của Ngài, Kuṇḍadhāna, Bellaṭṭhisīsa, Dāsaka, Sigālapitā, Kuṇḍala và Ajita. Bốn câu kệ trong phẩm cũng có mặt trong Kinh Pháp Cú.

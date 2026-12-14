@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 6.2 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 6.2 không có kinh tương đương được ghi nhận." }
 source: "SuttaCentral - Therigatha 6.2 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** "Do nỗi sầu muộn về đứa con trai, tôi bị khổ sở, có tâm bị rối loạn, không còn nhận biết"; Thánh ni Vāseṭṭhī kết: "Tất cả các nỗi sầu muộn đã được trừ tuyệt, đã được dứt bỏ."

@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja271 đến ja280). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-03.htm; Pāḷi Mahāsaṅgīti ja271 đến ja280 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Khu Rừng, Ja 271-280* (<span class="pali">Araññavagga</span>). Phẩm thứ ba của Nhóm Ba Kệ Ngôn. Phẩm mở bằng con chó rừng làm bẩn giếng nước, qua cọp và thần cây cùng giữ rừng, con khỉ và con rùa, hai chuyện con quạ tham bị vặt lông, con voi đem cho, bồ câu không còn tin ẩn sĩ, con trâu nhẫn nại, con chim gõ kiến, và kết bằng bầy khỉ làm hỏng giỏ.

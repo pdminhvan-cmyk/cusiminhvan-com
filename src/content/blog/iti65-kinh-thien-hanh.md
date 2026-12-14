@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 65 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti65"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Thiện Hành* (<span class="pali">Sucaritasutta</span>). Kinh nói: "có ba thiện hành này. Thế nào là ba? Thân thiện hành, ngữ thiện hành, ý thiện hành."

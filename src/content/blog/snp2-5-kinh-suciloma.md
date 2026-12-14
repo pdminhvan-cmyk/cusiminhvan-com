@@ -15,6 +15,7 @@ faq:
   - { q: "Snp 2.5 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Snp 2.5 tương đương Tương Ưng Bộ SN 10.3, Tạp A-hàm SA 1324 và SA 1314, Sagāthavarga, và được dẫn trong Niddesa, Nettippakaraṇa. Các bản này chưa có bài trên site." }
 source: "Tam Tạng Pali - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp2.5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Sūciloma* (<span class="pali">Sūcilomasutta</span>) là cuộc đối đáp giữa đức Phật và một Dạ-xoa hung hăng. Câu hỏi là "Luyến ái và sân hận có căn nguyên từ đâu?"; câu đáp chỉ thẳng vào gốc: "có căn nguyên từ nơi (bản ngã) này."

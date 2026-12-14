@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja523). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-40a.htm; Pāḷi Mahāsaṅgīti ja523 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Alambusā, Ja 523* (<span class="pali">Alambusājātaka</span>). Chuyện thứ ba của Nhóm Bốn Mươi Kệ Ngôn, 48 bài kệ. Thiên Chủ Inda sai tiên nữ Alambusā xuống làm cho ẩn sĩ Isisiṅga phá Phạm hạnh. Nàng sợ xúc phạm bậc ẩn sĩ nhưng vẫn đi; ẩn sĩ say mê nàng suốt ba năm, rồi thức tỉnh, nhớ lời cha dạy và ăn năn. Kệ cuối: nàng xin Sakka cho mình không phải đi quyến rũ ẩn sĩ nữa.

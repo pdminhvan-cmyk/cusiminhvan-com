@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma30-hero-v2.webp"
 heroAlt: "Dấu chân voi lớn in trên nền rừng, các dấu chân thú nhỏ nằm lọt bên trong — Kinh Tượng Tích Dụ, MA30"
 source: "SuttaCentral — Trung A-hàm 30 (象跡喻經), Hán tạng Taishō T26 (T0464b19–T0467a26) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Đây là một bài kinh do **đệ tử** giảng chứ không phải [Đức Phật](/tra-cuu/duc-phat/): [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) nói với các Tỳ-kheo tại rừng Thắng Lâm ([Kỳ Viên](/tra-cuu/ky-vien/)), [Xá-vệ](/tra-cuu/savatthi/). Ngài mở đầu bằng ảnh dụ: như mọi dấu chân đều lọt trong dấu chân voi, mọi thiện pháp đều gồm trong [Bốn Thánh đế](/tra-cuu/tu-dieu-de/). Ngài lấy riêng [Khổ đế](/tra-cuu/kho/), rút về [năm thủ uẩn](/tra-cuu/ngu-uan/), rồi lấy riêng sắc uẩn mà mổ xẻ thành [bốn đại](/tra-cuu/tu-dai/): đất, nước, lửa, gió. Với mỗi đại, Ngài dạy quán "cái này không phải của tôi" ([vô ngã](/tra-cuu/vo-nga/)) và chỉ ra ngay cả đại chủng bên ngoài — biển, lửa thiêu, bão gió — cũng [vô thường](/tra-cuu/vo-thuong/), huống gì tấm thân tạm bợ. Nửa sau chuyển sang **sáu nội xứ**: căn, cảnh cùng sự chú tâm hội đủ thì thức mới sanh; thấy điều đó là thấy [lý duyên khởi](/tra-cuu/duyen-khoi/), và bài kinh khép lại bằng công thức [giải thoát](/tra-cuu/niet-ban/) trọn vẹn.

@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 51 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 51." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv51/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv51"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Thiên tử Ếch* (<span class="pali">Mandukadevaputtavimanavatthu</span>). Thiên tử thưa với đức Phật: "Trước đây, con đã là con ếch ở nước". Chỉ nhờ tâm tịnh tín trong chốc lát khi nghe Pháp, nó được thần lực và danh tiếng cõi Trời. Chuyện mở đầu phần thiên cung nam giới.

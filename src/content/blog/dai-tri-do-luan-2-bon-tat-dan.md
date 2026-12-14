@@ -16,6 +16,7 @@ faq:
   - { q: "Đệ nhất nghĩa tất-đàn khác ba tất-đàn kia thế nào?", a: "Luận nói mọi luận nghị và ngôn ngữ đều có thể phân tích mà phá; riêng pháp chân thật mà chư Phật, Bích-chi Phật, A-la-hán thực hành thì không thể phá. Những gì không thông trong ba tất-đàn trước thì thông ở đây." }
 source: "CBETA, T25, no. 1509 (Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch); bản Việt HT. Thích Thiện Siêu (PDF hoangphap.org, Tập 1)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">四悉檀中，一切十二部經，八萬四千法藏，皆是實</span> <span class="hanviet-inline">(tứ tất-đàn trung, nhất thiết thập nhị bộ kinh, bát vạn tứ thiên pháp tạng, giai thị thật)</span> Trong chuỗi nhân duyên Phật nói kinh Bát-nhã, *Đại trí độ luận* nêu bốn tất-đàn: bốn cách nói pháp giúp hiểu vì sao lời Phật có lúc tưởng trái nhau mà đều là thật.

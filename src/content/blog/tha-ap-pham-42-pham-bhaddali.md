@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap413 đến tha-ap422, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap413 đến tha-ap422 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap413 đến tha-ap422"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Bhaddāli (Tha-ap 413-422)* (<span class="pali">Bhaddālivagga</span>). Phẩm thứ bốn mươi hai của phần Trưởng Lão (Bhaddālivagga), gồm 10 ký sự (Tha-ap 413-422): mái che hoa sālā, một chiếc lọng, mái cỏ, thịt ngọt, chồi cây nāga, một ngọn đèn, hoa trong vạt áo, cháo, gói cơm và chiếc ghế dài.

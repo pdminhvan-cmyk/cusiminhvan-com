@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 3.5 có kinh tương đương không?", a: "Theo SuttaCentral: Udānavarga 15 (Smṛtivarga, bản Phạn), bản Hán T210, T212, T213 và Peṭakopadesa. Trên site chưa có các bản này." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Mahāmoggallāna* (<span class="pali">Mahāmoggallānasutta</span>). Tôn giả ngồi "nội tâm khéo an trú thân hành niệm". Lời cảm hứng: "Thân hành niệm an lập, Sáu xúc xứ chế ngự".

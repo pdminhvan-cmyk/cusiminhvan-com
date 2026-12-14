@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 22 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv22/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv22/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv22"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Mẹ của Uttara* (<span class="pali">Uttaramātupetivatthu</span>). Một nữ ngạ quỷ tóc dài phủ đất đến xin vị tỳ khưu ngồi ở bờ sông Gaṅgā nước uống. Bà kể: con trai bà là cận sự nam, cúng dường các vị Sa-môn, còn bà vì bỏn xẻn đã rủa: "vật ấy hãy trở thành máu đối với con trong kiếp sống kế tiếp." Lời rủa quay về chính bà: "sông Gaṅgā trở thành máu đối với tôi."

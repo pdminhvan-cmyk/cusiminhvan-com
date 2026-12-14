@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 1.61-1.70 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag1.61 đến thag1.70/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag1.61-1.70/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Phẩm thứ bảy của Nhóm Một gồm Vappa, Vajjiputta, Pakkha, Vimalakoṇḍañña, Ukkhepakaṭavaccha, Meghiya, Ekadhammasavanīya, Ekudāniya, Channa và Puṇṇa. Có câu đố về người thấy và kẻ không thấy, câu chơi chữ về cây cờ của con trai Ambapālī, và câu kệ trùng Ud 4.7.

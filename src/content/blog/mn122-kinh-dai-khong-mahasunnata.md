@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn122-hero-v1.webp"
 heroAlt: "Đức Phật ngồi giảng cho Tôn giả Ānanda giữa trú xứ dòng họ Thích-ca ở Kapilavatthu, nơi chư Tăng đang may y — Kinh Đại Không, MN122"
 source: "SuttaCentral — MN 122 (Mahāsuññata Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Kapilavatthu](/tra-cuu/kapilavatthu/), quê hương dòng họ [Thích-ca (Sakka)](/tra-cuu/sakka/), [Đức Phật](/tra-cuu/duc-phat/) thấy trú xứ của một người Thích-ca bày sẵn rất nhiều sàng tọa và biết chư Tăng đang tụ lại may y. Nhân đó Ngài dạy [Tôn giả Ānanda](/tra-cuu/ananda/): Tỷ-kheo ưa tụ hội thì không thể chứng bốn thứ lạc của người tu, còn pháp mà chính [Như Lai](/tra-cuu/nhu-lai/) an trú là **"trú [Không](/tra-cuu/khong-tanh/) nội tâm"** — không tác ý mọi tướng. Ngài chỉ cả lộ trình: lấy [bốn thiền](/tra-cuu/thien-jhana/) làm nền, rồi tác ý **bốn đối tượng Không** (nội, ngoại, nội–ngoại, [bất động](/tra-cuu/bat-dong/)), giữ chánh niệm trong bốn oai nghi, khéo chọn lời nói và [suy tầm](/tra-cuu/suy-tam/), quán [năm dục trưởng dưỡng](/tra-cuu/nam-duc-truong-duong/) và sanh diệt [năm thủ uẩn](/tra-cuu/ngu-uan/) để đoạn [ngã mạn](/tra-cuu/kieu-man/) "tôi là". Cuối kinh, Ngài cảnh báo **ba phiền lụy** (của thầy, của trò, của người tu Phạm hạnh — nặng nhất), dặn môn đệ đối xử với Ngài như bạn chứ đừng như kẻ thù, và nói Ngài sẽ không nâng niu môn đệ như thợ gốm giữ đồ gốm chưa nung, mà nói thẳng, uốn nắn nhiều lần để chỉ cái lõi vững còn trụ lại.

@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 31 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp31/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp31/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp31"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Kaṇhadīpāyana* (<span class="pali">Kaṇha&shy;dīpāyana&shy;cariya</span>). Ẩn sĩ Kaṇhadīpāyana tu hơn năm mươi năm mà lòng không hoan hỷ, chưa từng nói với ai. Khi con trai của người bạn bị rắn độc cắn, Ngài nói thật điều thầm kín ấy làm lời chân thật, và đứa bé tỉnh lại, đứng dậy không bệnh.

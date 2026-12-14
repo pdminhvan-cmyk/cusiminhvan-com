@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja536). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-80d.htm; Pāḷi Mahāsaṅgīti ja536 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Chim Chúa Kuṇāla, Ja 536* (<span class="pali">Kuṇālajātaka</span>). Chuyện thứ tư của Nhóm Tám Mươi Kệ Ngôn, 82 bài kệ (trong Pāḷi có xen các đoạn văn xuôi, bài chỉ trích phần kệ có đánh số). Gần như toàn bộ là lời chê trách nữ nhân, kể các nhân vật như hoàng hậu Kinnarā, nàng Pañcapāpī, nàng Piṅgiyānī, và so sánh nữ nhân với ngọn lửa, dòng sông, biển cả không thể làm cho tràn đầy. Các kệ cuối khen người nam thực hành Phạm hạnh, không có sự tầm cầu các nữ nhân. Kệ cuối nối nhân vật xưa với đức Phật và các vị đệ tử.

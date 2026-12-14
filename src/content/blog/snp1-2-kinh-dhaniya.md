@@ -15,6 +15,7 @@ faq:
   - { q: "Bản Việt trong bài là của ai?", a: "Bản văn xuôi của Ngài Tỳ khưu Indacanda (Tam Tạng Pāli - Việt tập 29), dùng thống nhất cho cả loạt Kinh Tập trên site." }
 source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp1.2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Dhaniya* (<span class="pali">Dhaniyasutta</span>) là một cuộc đối đáp bằng kệ. Người chăn bò nói "Tôi có cơm đã nấu chín, có sữa đã vắt xong"; đức Phật đáp "Ta không có giận dữ, sự bướng bỉnh đã xa lìa". Cuối cùng mưa đổ xuống và Dhaniya xin nương tựa.

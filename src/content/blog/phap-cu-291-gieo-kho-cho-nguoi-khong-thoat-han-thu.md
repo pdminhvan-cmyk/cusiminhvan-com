@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 291 (Kukkuṭaṇḍakhādikāvatthu); Chú g
 heroImage: "/images/posts/phap-cu-291-gieo-kho-cho-nguoi-khong-thoat-han-thu-hero-v1.webp"
 heroAlt: "Pháp Cú 291 - con gà mái đứng bên ổ trứng trống, cô gái trong sân nhà tranh cầm quả trứng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Cô gái ăn trứng gà và con gà mái kết oán, năm trăm kiếp ăn nuốt lẫn nhau. [Đức Phật](/tra-cuu/duc-phat/) dạy: **ai gieo khổ cho người để mong vui cho mình sẽ bị hận thù buộc ràng, không sao thoát được.**

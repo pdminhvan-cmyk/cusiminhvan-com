@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 10.2 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag10.2/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag10.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Ekavihāriya ca ngợi đời sống một mình trong rừng, nơi đức Phật khen ngợi. Ngài nguyện tự mình hoàn thành, khoác áo giáp tinh tấn, ngồi trên đỉnh núi phá vỡ vô minh; câu cuối báo tin ý nguyện đã tròn như trăng rằm, lậu hoặc đã cạn.

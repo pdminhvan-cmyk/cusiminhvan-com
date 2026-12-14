@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 4.5 có kinh tương đương không?", a: "Theo SuttaCentral: Luật tạng, chương Kosambaka (Đại phẩm 10), Udānavarga 31 và bản Hán T212, T213. Trên site chưa có các bản này." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud4.5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Con Voi* (<span class="pali">Nāgasutta</span>). Đức Phật nghĩ: "Vậy Ta hãy sống một mình, xa rời đại chúng". Một con voi cũng nghĩ: "Vậy Ta hãy sống một mình, xa rời khỏi đàn voi". Lời cảm hứng: "Với tâm điều phục tâm, Một mình vui thích rừng".

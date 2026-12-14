@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 1.8 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps1.8/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps1.8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps1.8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Sự Lầm Lạc* (<span class="pali">Vipallāsa&shy;kathā</span>). Chuyên luận dẫn kinh về bốn sự lầm lạc (điên đảo) của tưởng, tâm và kiến, kèm bài kệ, rồi hỏi người đã thành tựu về kiến (bậc Nhập Lưu) dứt bỏ những lầm lạc nào. Đáp: tám được dứt bỏ, bốn còn lại.

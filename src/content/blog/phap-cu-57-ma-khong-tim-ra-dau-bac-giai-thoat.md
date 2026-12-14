@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 57 (Godhikattheraparinibbānavatthu); Chú 
 heroImage: "/images/posts/phap-cu-57-ma-khong-tim-ra-dau-bac-giai-thoat-hero-v1.webp"
 heroAlt: "Pháp Cú 57 — làn khói đen của Ma vương tỏa khắp các phương tìm dấu một bậc đã nhập Niết-bàn, nhưng không thấy gì"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Godhika sáu lần chứng rồi mất pháp thiền vì bệnh; lần thứ bảy, ngài quyết không để tâm trôi dạt nữa và dùng dao kết thúc mạng sống — ngay trong khoảnh khắc ấy mà đắc đạo, nhập [Niết-bàn](/tra-cuu/niet-ban/). [Ma vương](/tra-cuu/ma-vuong/) tung khói đen đi khắp trên dưới dọc ngang tìm "thức tái sinh" của ngài mà không thấy. [Đức Phật](/tra-cuu/duc-phat/) nói **Pháp Cú 57**: với bậc giới đức viên mãn, sống không phóng dật, giải thoát nhờ chánh trí — **Ác ma không tìm ra đường.**

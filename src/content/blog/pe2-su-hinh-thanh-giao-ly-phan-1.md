@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe2). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Sự Hình Thành Giáo Lý (phần 1)* (<span class="pali">Sāsana&shy;paṭṭhāna</span>). Lãnh Vực Thứ Nhì phân loại lời dạy theo đối tượng: Kinh liên quan đến phiền não, huân tập, thấu triệt, Vô Học và các tổ hợp, mỗi loại có câu kệ minh họa. Phần đầu này còn xếp các hạng Thánh theo căn tánh và trình bày mười lực Như Lai làm nền cho năm loại giáo lý.

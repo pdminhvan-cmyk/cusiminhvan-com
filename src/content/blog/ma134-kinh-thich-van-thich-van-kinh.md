@@ -16,6 +16,7 @@ faq:
   - { q: "MA134 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA134 tương đương DN21 (Trường Bộ, Kinh Đế Thích Sở Vấn), DA14 (Trường A-hàm), T15, T203.73 và các bản Phạn văn mảnh. Không có kinh Trung Bộ (MN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 33, kinh số 134 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">釋問經</span> <span class="hanviet-inline">(thích vấn kinh)</span> (*Kinh Thích Vấn*). Thiên vương Thích đến hỏi Phật. Phật chỉ ra gốc của oán thù: bỏn sẻn và ganh tị, lần ngược đến dục, đến tầm, đến hý luận; và con đường diệt hý luận là Thánh đạo tám chi. Thiên vương Thích được pháp nhãn, xin làm Ưu-bà-tắc.

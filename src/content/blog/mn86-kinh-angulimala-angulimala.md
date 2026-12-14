@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn86-hero-v1.webp"
 heroAlt: "Đức Phật bình thản đi trước, tướng cướp Aṅgulimāla cầm kiếm đuổi theo không kịp — MN86"
 source: "SuttaCentral — MN 86 (Aṅgulimāla Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** [Aṅgulimāla](/tra-cuu/angulimala/) là tướng cướp khét tiếng xứ [Kosala](/tra-cuu/pasenadi/), đeo một vòng kết bằng ngón tay người bị hắn giết. [Đức Phật](/tra-cuu/duc-phat/) một mình đi vào con đường đến chỗ hắn; hắn vác kiếm đuổi theo nhưng chạy hết sức vẫn không bắt kịp Ngài đang đi thong thả. Nghe câu "Ta đã **đứng** rồi, còn ngươi chưa đứng", hắn quăng khí giới xin xuất gia. Vua [Pasenadi](/tra-cuu/pasenadi/) đem năm trăm quân đến bắt, lại được gặp một Tỳ-kheo trầm lặng chính là tên cướp xưa. Aṅgulimāla cứu một sản phụ bằng **lời chân thật**, rồi tinh cần tu tập chứng quả [A-la-hán](/tra-cuu/a-la-han/). Bị người đời ném đá trả thù, Ngài vẫn kham nhẫn vì biết đó là **quả báo** [nghiệp](/tra-cuu/nghiep/) đang trổ ngay đời này; và nói lên khúc ca "như trăng thoát mây".

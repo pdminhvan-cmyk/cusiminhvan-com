@@ -16,6 +16,7 @@ faq:
   - { q: "MA154 có kinh tương đương bên Pāḷi không?", a: "Theo /api/parallels của SuttaCentral, MA154 tương đương DN27 (Trường Bộ, kinh Khởi Thế Nhân Bổn). Ngoài ra có DA5, T10, SF277, Up3.104 và bản Sanskrit. Không có kinh Trung Bộ (MN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 39, kinh số 154 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">婆羅婆堂經</span> <span class="hanviet-inline">(bà la bà đường kinh)</span> (*Kinh Bà-la-bà Đường*). Hai vị gốc Bà-la-môn xuất gia, bị chê là bỏ dòng cao theo dòng thấp. Phật chỉ ra thiện ác có ở mọi giai cấp, Bà-la-môn cũng sinh ra như mọi người. Rồi Phật kể chuyện thế gian thành lập: vị đất, lúa tự nhiên, ruộng và điền chủ, từ đó có Sát-lị, Bà-la-môn, Phệ-xá và Sa-môn.

@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn46-hero-v1.webp"
 heroAlt: "Mặt trời mùa thu mọc giữa bầu trời quang đãng, phá tan hắc ám khắp hư không — Đại Kinh Pháp Hành, MN46"
 source: "SuttaCentral — MN 46 (Mahādhammasamādāna Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), [Đức Phật](/tra-cuu/duc-phat/) nêu một nghịch lý ai cũng gặp: phần lớn chúng sinh mong điều khả ái tăng, điều bất khả ái giảm, nhưng lại được cái ngược lại — vì họ không biết pháp nào nên theo, pháp nào nên tránh. Ngài dạy có **bốn pháp hành** (<span class="deva" lang="pi-Deva">धम्मसमादान</span> *dhammasamādāna*), xếp theo hai trục: cảm thọ **khổ hay lạc ngay bây giờ**, và **quả báo khổ hay lạc về sau**. Kẻ vô trí chọn theo cảm giác trước mắt nên lãnh quả xấu; người có trí nhìn vào quả về sau nên dám chịu khổ hiện tại để được lạc lâu dài. Mỗi pháp hành được định nghĩa bằng **mười nghiệp** (sát sanh… cho đến [tà kiến](/tra-cuu/chanh-kien/)) làm hay từ bỏ, rồi minh hoạ bằng **bốn ví dụ** thuốc độc – thuốc chữa, khép lại bằng ảnh dụ mặt trời mùa thu phá tan hắc ám. Đây là bản "đại" đi cặp với Tiểu Kinh Pháp Hành (MN45), nền tảng để hiểu [nghiệp](/tra-cuu/nghiep/) và quả.

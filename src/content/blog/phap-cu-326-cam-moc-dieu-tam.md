@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 326 (Sānusāmaṇeravatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-326-cam-moc-dieu-tam-hero-v1.webp"
 heroAlt: "Pháp Cú 326 - người mẹ ngồi bên con trai là một vị sa-di trẻ đang tỉnh lại trong căn nhà"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Sa-di Sānu chán đời tu, bỏ về nhà định hoàn tục, được mẹ khuyên nên ở lại. [Đức Phật](/tra-cuu/duc-phat/) dạy: **tâm trước kia buông lung theo dục lạc, nay phải chế ngự như người cầm móc điều voi.**

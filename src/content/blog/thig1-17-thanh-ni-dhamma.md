@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 1.17 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.17." }
 source: "SuttaCentral - Therīgāthā 1.17 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ thứ mười bảy của *Trưởng Lão Ni Kệ* là của Thánh ni Dhammā: đi khất thực về, yếu sức, ngã xuống đất, và ngay đó "nhìn thấy điều bất lợi ở thân thể".

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phân Tích Cách Truyền Đạt Bằng Sự Tìm Hiểu (phần 2)* (<span class="pali">Vicaya&shy;hāra&shy;vibhaṅga</span>). Phần 2 tiếp tục ví dụ câu hỏi của Ajita (Snp 5.2): danh và sắc được hoại diệt do sự diệt tận của thức; ba câu hỏi về bậc A-la-hán, bậc Hữu Học và việc dứt bỏ có minh sát đi trước; và câu trả lời "không nên khát khao ở các dục". Chương khép lại bằng lời dặn cách nghiên cứu một bài kinh.

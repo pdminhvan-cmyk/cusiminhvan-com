@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 137-140 (Mahāmoggallānattheravatthu); Ch�
 heroImage: "/images/posts/phap-cu-137-140-hai-nguoi-hien-mau-gap-muoi-tai-hoa-hero-v1.webp"
 heroAlt: "Pháp Cú 137-140 — bóng một vị tỳ-kheo an nhiên giữa rừng, biểu tượng cho quả nghiệp và sự bất hại"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Đại Mục-kiền-liên — bậc thần thông đệ nhất — bị một bọn cướp, do nhóm ngoại đạo ganh ghét thuê với một ngàn đồng vàng, vây đánh đến nát thân. Nhân chuyện ấy, [Đức Phật](/tra-cuu/duc-phat/) dạy bốn câu kệ Pháp Cú 137-140: **ai dùng khí giới hại người hiền lương, vô tội sẽ mau gặp một trong mười điều tai họa — và kẻ ngu, khi thân hoại, còn đọa địa ngục.** Chính Tôn giả cũng không ngoài [luật nhân quả](/tra-cuu/nghiep/): cái chết thảm của ngài là quả của một ác nghiệp từ tiền kiếp.

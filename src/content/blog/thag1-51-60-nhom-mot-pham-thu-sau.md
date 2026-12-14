@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 1.51-1.60 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag1.51 đến thag1.60/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag1.51-1.60/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Phẩm thứ sáu của Nhóm Một gồm Godhika, Subāhu, Valliya, Uttiya, Añjanavaniya, hai vị Kuṭivihārī, Ramaṇīyakuṭika, Kosalavihārī và Sīvali. Gần như mọi câu kệ xoay quanh chiếc cốc: cốc kín gió dưới mưa, cốc giữa rừng, cốc cũ và ước muốn cốc mới.

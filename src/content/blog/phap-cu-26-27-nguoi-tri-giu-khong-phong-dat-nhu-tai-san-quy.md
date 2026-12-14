@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 26-27 (Bālanakkhattasaṅghuṭṭhavatthu
 heroImage: "/images/posts/phap-cu-26-27-nguoi-tri-giu-khong-phong-dat-nhu-tai-san-quy-hero-v1.webp"
 heroAlt: "Pháp Cú 26-27 — giữa đám đông lễ hội ồn ào, một người tĩnh lặng giữ tâm như ôm giữ kho báu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Ở [Xá-vệ](/tra-cuu/savatthi/) có một lễ hội kéo dài bảy ngày, trong đó người ta trét tro phân đầy mình, buông lời thô tục, chặn người qua đường đòi tiền — dân gian gọi là "ngày lễ của kẻ ngu". Suốt bảy ngày đó, hàng vạn cư sĩ không dám ra khỏi nhà, cũng không dám thỉnh [Đức Phật](/tra-cuu/duc-phat/) vào thành. Khi lễ tan, Ngài nói hai bài kệ Pháp Cú 26-27: **kẻ ngu đắm mình trong phóng dật, còn người trí giữ sự không-phóng-dật như giữ tài sản quý nhất.**

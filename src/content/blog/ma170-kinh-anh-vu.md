@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma170-hero-v4.webp"
 heroAlt: "Con chó trắng trên giường lớn sủa Đức Phật đang khất thực — Kinh Anh Vũ, Trung A-hàm 170"
 source: "SuttaCentral — MA 170 鸚鵡經 (Taishō T26, tr. 703c–706b) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">鸚鵡經</span> <span class="hanviet-inline">(Anh Vũ kinh)</span> (*Kinh Anh Vũ*) là bài **Trung A-hàm 170** của Hán tạng, tương đương [Tiểu Kinh Nghiệp Phân Biệt (MN135)](/blog/mn135-tieu-kinh-nghiep-phan-biet/). Tại [Xá-vệ](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) khất thực qua nhà thanh niên Bà-la-môn Anh Vũ Ma-nạp Đô-đề Tử (<span class="han">鸚鵡摩納都提子</span>, Pāḷi: [Subha Todeyyaputta](/tra-cuu/subha/)); con chó trắng nhà ấy sủa Ngài, bị Ngài nói một câu thì bỏ giường xuống nằm buồn. Ma-nạp giận, đến chất vấn, và được biết con chó là cha mình — ông Đô-đề, vì [tăng thượng mạn](/tra-cuu/kieu-man/) mà sinh làm chó. Con chó qua ba lần thử và chỉ ra kho báu cha chôn giấu; Ma-nạp tin phục, trở lại hỏi vì sao người với người cao thấp khác nhau. Thế Tôn giảng [nghiệp](/tra-cuu/nghiep/) qua **bảy cặp – mười bốn vế**, và Ma-nạp quy y [Tam Bảo](/tra-cuu/tam-bao/).

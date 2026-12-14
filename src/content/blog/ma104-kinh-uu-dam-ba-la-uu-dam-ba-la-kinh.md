@@ -16,6 +16,7 @@ faq:
   - { q: "MA104 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, MA104 tương đương DN25 (Trường Bộ, Kinh Ưu-đàm-bà-la Sư Tử Hống), DA8 và T11. Không có kinh Trung Bộ (MN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 26, kinh số 104 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">優曇婆邏經</span> <span class="hanviet-inline">(ưu đàm bà la kinh)</span> (*Kinh Ưu-đàm-bà-la*). Thầy ngoại đạo Vô Nhuế chê Đức Phật, rồi hỏi về [khổ hạnh](/tra-cuu/kho-hanh/). Đức Phật chỉ ra khổ hạnh có thể bị cấu uế làm nhiễm, và dù sạch cũng **chỉ tới vỏ, tới đốt cây**. Đệ tử Ngài tu vì một pháp cao hơn. Kinh thứ tám của phẩm Nhân, quyển 26.

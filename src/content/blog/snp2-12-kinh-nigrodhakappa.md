@@ -15,6 +15,7 @@ faq:
   - { q: "Snp 2.12 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Snp 2.12 tương đương Theragāthā 21.1 (kệ của Trưởng lão Vaṅgīsa). Bài này chưa có trên site." }
 source: "Tam Tạng Pali - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp2.12"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Vaṅgīsa tự hỏi: "Thầy tế độ của ta là viên tịch Niết Bàn hay là không phải viên tịch Niết Bàn?" Ngài đến thỉnh đức Thế Tôn bằng một chuỗi kệ. Lời đáp: "Vị ấy đã cắt đứt tham ái ở danh và sắc ở nơi đây". Tôn giả kết: "Vị có lời nói như thế nào thì có hành động như thế ấy đã là đệ tử của đức Phật."

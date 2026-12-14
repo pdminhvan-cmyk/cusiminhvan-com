@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma204-hero-v1.webp"
 heroAlt: "Đức Phật thuyết pháp cho năm Tỳ-kheo tại vườn Lộc dã ở Ba-la-nại — Kinh La-ma, MA204"
 source: "SuttaCentral — Trung A-hàm 204 (羅摩經, La-ma kinh), Hán dịch Cù-đàm Tăng-già-đề-bà (T26, tr. 775c–778c) + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bài kinh mang tên ngôi nhà của [Bà-ma-môn La-ma](/tra-cuu/rammaka/) ở [Xá-vệ](/tra-cuu/savatthi/), nơi [Đức Phật](/tra-cuu/duc-phat/) ghé vào sau buổi tắm sông và thấy chúng [Tỳ-kheo](/tra-cuu/tang-gia/) đang luận pháp. Nhân đó Ngài dạy về **hai loại tìm cầu**: phi Thánh cầu là tự mình lệ thuộc bệnh, già, chết, sầu bi, tạp uế mà vẫn đi tìm chính những thứ ấy; Thánh cầu là biết rõ nguy hại nên tìm cái không bệnh, vô thượng an ổn, [Niết-bàn](/tra-cuu/niet-ban/). Rồi Ngài kể chính đời mình: năm hai mươi chín tuổi rời nhà xuất gia, học tới Vô sở hữu xứ với [A-la-la Già-la-ma](/tra-cuu/alara-kalama/) và Phi tưởng phi phi tưởng xứ với [Uất-đà-la La-ma Tử](/tra-cuu/uddaka-ramaputta/), nhưng thấy chưa tới Niết-bàn nên bỏ đi. Ngài tự tinh tấn tại [Uất-tì-la](/tra-cuu/uruvela/) bên sông Ni-liên-thiền mà thành đạo. Trên đường về [Ba-la-nại](/tra-cuu/ba-la-nai/) Ngài gặp Dị học Ưu-đà, rồi giảng **Trung đạo** và **tám chánh đạo** cho [năm Tỳ-kheo](/tra-cuu/kieu-tran-nhu/). Bài kinh khép lại bằng **năm công đức của dục** với ví dụ con nai và [Ác ma](/tra-cuu/ma-vuong/).

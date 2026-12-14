@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-thang-man-02-hero-v1.webp"
 heroAlt: "Kinh Thắng Man phần 2/5 - chữ Hán 攝受正法, đầm sen trong sương, nhãn Đại Thừa"
 source: "CBETA, T12, no. 353 (Cầu-na-bạt-đà-la dịch) · Bản Việt HT. Thích Đức Niệm"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">攝受正法</span> <span class="hanviet-inline">(nhiếp thọ chánh pháp)</span> Sau khi được thọ ký, Thắng Man không xin gì thêm, mà tự nhận lấy mười điều giữ gìn suốt đời. Mười đại thọ đi từ giới hạnh của bản thân đến cách đối xử với người khác và với của cải. Rồi bà nói đến "nhiếp thọ chánh pháp": ôm giữ và sống theo pháp, điều mà Đức Phật xác nhận là có sức mạnh lớn nhất.

@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 226 (Puṇṇadāsīvatthu); Chú giải Phá
 heroImage: "/images/posts/phap-cu-226-thuong-giac-tinh-nu-ty-punna-hero-v1.webp"
 heroAlt: "Pháp Cú 226 - nữ tỳ Puṇṇā bên đường dâng chiếc bánh cám lên Đức Phật, Tôn giả A-nan đứng cạnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Nữ tỳ Puṇṇā ở [Vương Xá](/tra-cuu/rajagaha/) giã gạo đến khuya, thấy chư Tăng vẫn còn đi lại trên núi. Sáng hôm sau nàng dâng [Đức Phật](/tra-cuu/duc-phat/) chiếc bánh cám nướng, và Ngài ngồi xuống thọ dụng ngay bên đường. Pháp Cú 226: **những người thường giác tỉnh, ngày đêm siêng tu học, chuyên tâm hướng Niết-bàn - mọi lậu hoặc được tiêu.**

@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 14.2 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag14.2/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag14.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Godatta mở đầu bằng con bò kéo chịu ách và biển no nước, rồi tả người trí đứng vững như ngạch cửa giữa khổ và vui, không nhiễm tám pháp thế gian như nước trên lá sen. Phần sau là chuỗi so sánh: mất lợi, mất danh, bị chê, chết, nếu đúng lẽ phải, vẫn tốt hơn.

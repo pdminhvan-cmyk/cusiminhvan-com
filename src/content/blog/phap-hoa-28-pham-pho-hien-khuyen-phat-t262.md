@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-28-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 28/28 - chữ Hán 普賢菩薩勸發品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">普賢菩薩勸發品</span> <span class="hanviet-inline">(Phổ Hiền Bồ-tát khuyến phát phẩm)</span> là phẩm khép lại Kinh Pháp Hoa. Bồ-tát Phổ Hiền từ phương đông đến hỏi: sau khi Phật diệt độ, làm sao có được kinh này? Phật dạy bốn pháp. Phổ Hiền nguyện cưỡi voi trắng sáu ngà đến bên người tụng kinh, nhắc lại câu họ quên. Phật kết lại bằng chân dung người tu hạnh Phổ Hiền: ngay thật, có chánh niệm, không bị ba độc và các thứ mạn làm não hại, ít muốn biết đủ.

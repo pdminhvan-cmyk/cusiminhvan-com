@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 69 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti69"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Tham Thứ Hai* (<span class="pali">Dutiyarāgasutta</span>). Kinh nói: ai đã đoạn tận tham, sân, si thì "Ðã vượt qua đại dương, với sóng biển, với sóng ngầm, với nước xoáy, với cá mập, với các loài la-sát".

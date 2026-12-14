@@ -16,6 +16,7 @@ faq:
   - { q: "MA86 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, MA86 không có kinh tương đương nào được ghi, kể cả trong Trung Bộ (MN) và Trường Bộ (DN)." }
 source: "CBETA T26 (Trung A-hàm), quyển 21, kinh số 86 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">說處經</span> <span class="hanviet-inline">(thuyết (duyệt, thuế) xứ (xử) kinh)</span> (*Kinh Thuyết Xứ*). A-nan hỏi cách dạy tỳ-kheo trẻ. Phật nhắc lại **ba mươi nhóm pháp**, mỗi nhóm kèm cùng một câu: dạy điều này thì người trẻ được an ổn, trọn đời tu phạm hạnh. Cuối kinh nói về **đảnh pháp** và **đảnh pháp thối**. Đây là kinh cuối của phẩm Trường Thọ Vương.

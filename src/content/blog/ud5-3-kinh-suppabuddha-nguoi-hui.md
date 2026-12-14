@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 5.3 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T212, T213 và Udānavarga 28; bài kệ có ý tương tự Pháp Cú 123 về tránh điều ác như tránh đường hiểm (đây là nhận xét của người biên soạn, SuttaCentral không ghi)." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Suppabuddha Người Hủi* (<span class="pali">Suppabuddhakuṭṭhisutta</span>). Người hủi đến tìm thức ăn, nghĩ lại: "Vậy ta hãy nghe pháp". Nghe xong, ông chứng ngộ: "Phàm cái gì được khởi lên, tất cả đều bị đoạn diệt". Lời cảm hứng: "Cũng vậy kẻ trí tránh, Ðiều ác giữa đời này".

@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja331 đến ja340). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-04.htm; Pāḷi Mahāsaṅgīti ja331 đến ja340 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Kokālika, Ja 331-340* (<span class="pali">Kokālikavagga</span>). Phẩm thứ tư của Nhóm Bốn Kệ Ngôn. Phẩm mở bằng bài kệ về kẻ nói không đúng lúc như chim cu con bị giết, qua lời khuyên vua nghe cả hai phía, hình ảnh con bò đầu đàn đi thẳng hay quanh co, con chó rừng đòi đấu voi, con công ở xứ Bāveru, và kết bằng trưởng giả Visayha không bỏ bố thí.

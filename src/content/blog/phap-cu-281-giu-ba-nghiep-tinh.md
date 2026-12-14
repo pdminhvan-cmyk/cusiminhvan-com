@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 281 (Sūkarapetavatthu); Chú giải Pháp C�
 heroImage: "/images/posts/phap-cu-281-giu-ba-nghiep-tinh-hero-v1.webp"
 heroAlt: "Pháp Cú 281 - hai vị trưởng lão già gặp lại nhau rơi nước mắt trong một căn phòng tu viện, ngoài cửa một vị sư khách đứng nhìn"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Mục-kiền-liên thấy một ngạ quỷ đầu heo, kiếp trước là vị giảng sư dùng lời đâm thọc chia rẽ hai huynh đệ để chiếm tu viện. [Đức Phật](/tra-cuu/duc-phat/) dạy: **thận trọng lời nói, khéo hộ phòng tâm, thân không làm ác - giữ ba nghiệp trong sạch là chứng đạo bậc thánh dạy.**

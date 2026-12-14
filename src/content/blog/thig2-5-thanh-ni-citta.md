@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 2.5 có kinh tương đương không?", a: "Có. /api/parallels ghi thi-ap5 (Trưởng Lão Ni Thí Dụ). Bài này chưa có trên site." }
 source: "SuttaCentral - Therīgāthā 2.5 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ Thánh ni Cittā: thân "gầy ốm, bị bệnh, vô cùng yếu sức" vẫn chống gậy lên núi, ngồi tựa đá và phá tan khối tăm tối.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd23). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd23"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Kinh Sừng Tê Giác (phần 1)* (<span class="pali">Khagga&shy;visāṇa&shy;sutta&shy;niddesa</span>). Bài thứ mười chín của Tiểu Diễn Giải giảng Kinh Sừng Tê Giác (Snp 1.3), bài duy nhất ngoài Phẩm Tám và Phẩm Đường Đến Bờ Kia được Diễn Giải giải thích. Kinh có 41 câu kệ nên được chia hai bài; phần 1 gồm hai phẩm đầu, kệ 1-20.

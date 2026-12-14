@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 124 (Kukkuṭamittanesādavatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-124-tay-khong-thuong-tich-doc-khong-ngam-hero-v1.webp"
 heroAlt: "Pháp Cú 124 — người thợ săn và cả gia đình cúi mình trước Đức Phật, buông cung tên"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vợ người thợ săn Kukkuṭamitta đã chứng [Dự lưu](/tra-cuu/du-luu/) từ trước khi lấy chồng, vậy mà ngày ngày vẫn tự tay đưa cung, tên, lưới, giáo cho chồng đi săn. Chư Tăng thắc mắc: làm vậy bà có mang [nghiệp](/tra-cuu/nghiep/) sát sinh không? [Đức Phật](/tra-cuu/duc-phat/) đáp bằng một hình ảnh: **bàn tay không có vết thương thì cầm thuốc độc cũng chẳng sao — độc chỉ ngấm nơi có vết thương; người trong lòng không ôm ý ác thì không hề tạo điều ác.**

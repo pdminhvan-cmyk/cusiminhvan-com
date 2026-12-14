@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 44 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv44/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv44/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv44"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Nữ Ngạ Quỷ Ăn Phân* (<span class="pali">Gūthakhādakapetivatthu</span>). Bản song đôi của Pv 43, người kể là nữ ngạ quỷ: "Thưa ngài đại đức, con là nữ ngạ quỷ bị đọa đày, thuộc cõi Dạ-ma." Bà cũng nghe lời vị tỳ khưu thường trú ganh tỵ mà mắng nhiếc chư tỳ khưu; vị kia nay "là người hầu hạ của riêng con".

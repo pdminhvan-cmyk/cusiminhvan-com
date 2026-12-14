@@ -16,6 +16,7 @@ faq:
   - { q: "MA137 tương đương kinh nào bên Pāḷi?", a: "Theo /api/parallels của SuttaCentral, MA137 tương đương AN4.23 (Tăng Chi Bộ) và Iti112 (Phật Thuyết Như Vậy). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 34, kinh số 137 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">世間經</span> <span class="hanviet-inline">(thế gian kinh)</span> (*Kinh Thế Gian*). Phật dạy các Tỳ-kheo rằng Như Lai tự giác ngộ thế gian, thế gian tập, thế gian diệt và thế gian đạo tích, rồi nói lại cho người khác. Mọi lời Như Lai nói đều chân thật, như tiếng rống của sư tử.

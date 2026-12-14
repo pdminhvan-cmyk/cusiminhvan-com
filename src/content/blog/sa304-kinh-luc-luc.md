@@ -10,6 +10,7 @@ heroImage: "/images/posts/sa304-hero-v1.webp"
 heroAlt: "Đức Phật giảng sáu pháp sáu cho chúng Tỳ-kheo ở xóm Điều ngưu, Câu-lưu-sấu — Kinh Lục Lục, SA304 (Tạp A-hàm)"
 source: "SuttaCentral — SA 304 (雜阿含, 六六), Hán tạng Taishō T2 no.99 (T 0086c–0087a), Cầu-na Bạt-đà-la dịch; bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại xóm Điều ngưu, nước [Câu-lưu-sấu](/tra-cuu/kuru/) (Kuru), [Đức Phật](/tra-cuu/duc-phat/) giảng một pháp "sơ, trung, hậu đều thiện" gọi là **sáu pháp sáu** — sáu nội nhập xứ, sáu ngoại nhập xứ, sáu thức thân, sáu xúc thân, sáu thọ thân, sáu ái thân. Sau khi kể đủ sáu nhóm qua [sáu căn](/tra-cuu/sau-xuc-xu/), Ngài chứng minh mắt (cùng sắc, nhãn thức, nhãn xúc và [thọ](/tra-cuu/tho-vedana/) do nhãn xúc sanh) đều **chẳng phải là ta**, vì chúng sanh diệt — nếu là ta thì "ta" phải chịu sanh tử; lập luận ấy nhấn mạnh vào thọ và áp cho cả sáu căn. Ai như thật biết "cái được tác thành bởi mắt" như vậy thì **chánh hướng [Niết-bàn](/tra-cuu/niet-ban/)**. Đây là bản Hán cô đọng của bài kinh mà Pāḷi gọi là *Chachakka* ([vô ngã](/tra-cuu/vo-nga/) của ba mươi sáu pháp).

@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 9-10 (Devadattavatthu); Chú giải Pháp C
 heroImage: "/images/posts/phap-cu-9-10-ai-xung-mac-ao-ca-sa-hero-v1.webp"
 heroAlt: "Pháp Cú 9-10 — chiếc y cà-sa vàng trên vai một hình bóng, biểu tượng cho người xứng và không xứng mặc áo tu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một tấm vải may y vàng trị giá cả trăm ngàn đồng được dâng cho Devadatta — người thường trú ở [Vương Xá](/tra-cuu/vuong-xa/) — và ông khoác nó đi lại đầy tự đắc. Khi chuyện đến tai [Đức Phật](/tra-cuu/duc-phat/) ở [Kỳ Viên](/tra-cuu/ky-vien/), Ngài kể lại một tiền kiếp Devadatta từng mượn tấm y vàng để lừa giết voi, rồi nói hai kệ Pháp Cú 9-10: **kẻ tâm chưa sạch uế trược mà khoác cà-sa thì không xứng; chỉ người đã lìa uế, giữ giới, điều phục mình mới thật xứng mặc nó.**

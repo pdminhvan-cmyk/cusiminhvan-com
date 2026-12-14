@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 5.11 có kinh tương đương không?", a: "Theo /api/parallels: chỉ có các đoạn giải thích trong Cūḷaniddesa." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp5.11"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Kappa* (<span class="pali">Kappasutta</span>). Bốn bài kệ. "Hòn đảo này là không sở hữu gì, không nắm giữ, không có cái nào khác, Ta gọi cái ấy là ‘Niết Bàn,’ sự diệt tận sanh và chết."

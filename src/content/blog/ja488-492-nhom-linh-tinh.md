@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja488 đến ja492). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-14.htm; Pāḷi Mahāsaṅgīti ja488 đến ja492 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Linh Tinh, Ja 488-492* (<span class="pali">Pakiṇṇakanipāta</span>). Phần hai Nhóm Linh Tinh, 102 bài kệ. Các anh em ẩn sĩ thề về củ sen bị mất; hoàng hậu của vua Suruci nói lời chân thật xin con; bồ câu, rắn, chó rừng, gấu và một vị Bà-la-môn kể vì sao giữ trai giới; chim công dạy người thợ săn; và bầy heo rừng hợp nhất giết được cọp.

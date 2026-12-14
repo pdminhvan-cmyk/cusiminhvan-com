@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 3.3 có kinh tương đương không?", a: "Có. Kinh Cātumā (Trung Bộ 67) trên site cũng kể chuyện Đức Phật đuổi một nhóm Tỳ-kheo mới đến vì ồn ào. Ngoài ra có Mi Tiên Vấn Đáp và Udānavarga 32." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud3.3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Yasoja* (<span class="pali">Yasojasutta</span>). Đức Phật nói: "Ta đuổi các Thầy, các Thầy không xứng đáng được sống gần Ta!" Mùa an cư sau, "tất cả đều giác ngộ ba minh". Lời cảm hứng: "Vị ấy đứng bất động, Như núi vững an trú".

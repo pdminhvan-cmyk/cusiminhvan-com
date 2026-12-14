@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.4.1, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.4.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Suy Luận (Phần 1)* (<span class="pali">Anumāna&shy;pañha</span>). Vua hỏi Nāgasena có thấy Đức Phật không; Ngài đáp không, các vị thầy cũng không. Vua kết luận không có Đức Phật. Nāgasena hỏi lại: vua có thấy các vị vua tiền bối không? Không, nhưng đồ dùng của họ còn đó. Cũng vậy, Pháp Đức Phật để lại là chứng cứ. Rồi Ngài so với nhà kiến trúc xây thành phố: thấy thành phố Giáo Pháp thì biết có Đức Thế Tôn.

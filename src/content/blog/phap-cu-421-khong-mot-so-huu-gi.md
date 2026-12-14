@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 421 (Dhammadinnāttherīvatthu); Chú giải 
 heroImage: "/images/posts/phap-cu-421-khong-mot-so-huu-gi-hero-v1.webp"
 heroAlt: "Pháp Cú 421 - vị Tỳ-kheo-ni ngồi trả lời câu hỏi của người cư sĩ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Cư sĩ Visākha hỏi vợ cũ là Tỳ-kheo-ni Dhammadinnā về các quả vị; [Đức Phật](/tra-cuu/duc-phat/) khen bà khéo nói và dạy: **ai quá, hiện, vị lai không một sở hữu gì, không sở hữu, không nắm - Ta gọi Bà-la-môn.**

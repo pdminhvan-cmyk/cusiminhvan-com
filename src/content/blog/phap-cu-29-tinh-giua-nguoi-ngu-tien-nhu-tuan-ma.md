@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 29 (Pamattāpamattadvesahāyakabhikkhuvatth
 heroImage: "/images/posts/phap-cu-29-tinh-giua-nguoi-ngu-tien-nhu-tuan-ma-hero-v1.webp"
 heroAlt: "Pháp Cú 29 — một tỳ-kheo ngồi thiền tỉnh thức trong đêm rừng, người kia ngủ bên đống than tàn"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Hai người bạn cùng thọ đề mục thiền từ [Đức Phật](/tra-cuu/duc-phat/) rồi vào rừng ẩn tu. Một người lo sưởi lửa, tán gẫu rồi ngủ; người kia thức suốt đêm hành thiền và chứng [A-la-hán](/tra-cuu/a-la-han/). Khi cả hai trở về [Kỳ Viên](/tra-cuu/ky-vien/), người lười vẫn khoe mình siêng — và Đức Phật nói bài kệ Pháp Cú 29: **người tinh cần giữa kẻ phóng dật, tỉnh giữa người ngủ, vượt lên như tuấn mã bỏ lại con ngựa hèn.**

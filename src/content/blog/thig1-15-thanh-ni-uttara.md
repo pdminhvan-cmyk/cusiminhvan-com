@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 1.15 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.15." }
 source: "SuttaCentral - Therīgāthā 1.15 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ thứ mười lăm của *Trưởng Lão Ni Kệ* là của Thánh ni Uttarā: thu thúc ba cửa thân, khẩu, ý, nhổ tham ái tận gốc, và "chứng được Niết Bàn".

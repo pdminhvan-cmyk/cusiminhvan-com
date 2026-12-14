@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 6.2 có kinh tương đương không?", a: "Theo SuttaCentral: Tương Ưng Bộ 3.11 (Kinh Bảy Vị Bện Tóc), Tạp A-hàm 1148, Biệt dịch Tạp A-hàm 71, bản Hán T212, T213 và Udānavarga 13." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud6.2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Bảy Vị Bện Tóc* (<span class="pali">Sattajaṭilasutta</span>). Đức Phật dạy: "chính phải cộng trú mới biết được giới đức của một người". Lời cảm hứng: "Chớ sống nghề buôn bán, Ðem pháp để kiếm lời".

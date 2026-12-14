@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 49 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti49"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Tà Kiến* (<span class="pali">Diṭṭhigatasutta</span>). Kinh nói: "chư Thiên và loài Người bị xâm chiếm bởi hai tà kiến, một số người chấp chặt, một số người đi quá trớn, một số người có mắt thấy được".

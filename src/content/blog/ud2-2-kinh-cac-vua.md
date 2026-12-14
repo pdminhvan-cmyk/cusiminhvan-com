@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 2.2 có kinh tương đương không?", a: "Theo SuttaCentral: Tạp A-hàm 413 (T 99), Udānavarga 30, T 212.31, T 213.30, cùng Nettippakaraṇa và Peṭakopadesa (có nhắc)." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud2.2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Các Vua* (<span class="pali">Rājasutta</span>). Chư Tỳ-kheo bàn hai vị vua ai giàu hơn. Đức Phật dạy: "có hai việc cần phải làm: Ðàm luận về Chánh pháp hay giữ sự im lặng của bậc Thánh". Lời cảm hứng: "Không bằng phần mười sáu, Lạc do ái đoạn diệt".

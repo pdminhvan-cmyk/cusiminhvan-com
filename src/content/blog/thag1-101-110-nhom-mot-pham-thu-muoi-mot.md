@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 1.101-1.110 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag1.101 đến thag1.110/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag1.101-1.110/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Phẩm mười một của Nhóm Một gồm Belaṭṭhānika, Setuccha, Bandhura, Khitaka, Malitavambha, Suhemanta, Dhammasava, cha của Dhammasava, Saṅgharakkhita và Usabha. Có thân nhẹ như bông gòn, người cha xuất gia ở tuổi một trăm hai mươi, và cây cối trên đỉnh núi được mưa đầu mùa tưới.

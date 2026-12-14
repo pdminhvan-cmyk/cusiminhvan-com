@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma151-hero-v1.webp"
 heroAlt: "Thanh niên Bà-la-môn A-nhiếp-hòa-la-diên-da-na ngồi tranh luận với Đức Phật giữa chúng Bà-la-môn Câu-tát-la — Kinh Phạm Chí A-Nhiếp-Hòa, MA151"
 source: "SuttaCentral — MA 151 (中阿含梵志阿攝惒經, Trung A-hàm 151), Hán tạng Taishō T26 tr. 663b–666c + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng Lâm](/tra-cuu/ky-vien/) vườn [Cấp Cô Độc](/tra-cuu/anathapindika/), một số đông [Bà-la-môn](/tra-cuu/giai-cap/) nước Câu-tát-la cử [A-nhiếp-hòa-la-diên-da-na Ma-nạp](/tra-cuu/assalayana/) — người bảy đời dòng thuần, thuộc bốn kinh điển — đến cật vấn [Đức Phật](/tra-cuu/duc-phat/) về thuyết "chỉ Bà-la-môn là thanh tịnh, là con sinh từ miệng Phạm thiên". Ngài không bác thẳng mà hỏi lại bằng **sáu ví dụ** (Dư-ni–Kiếm-phù, hư không, [từ tâm](/tra-cuu/tu-bi/), đậu tắm, hai lần ngọn lửa), buộc Ma-nạp nhận cả **bốn chủng tánh** đều như nhau; rồi **ba phép thử huyết thống** (hai cặp hôn phối khác dòng và con la) cho thấy "dòng thuần" chỉ là tên gọi. Ngài kể chuyện ẩn sĩ [A-tư-la Đề-tì-la](/tra-cuu/asita-devala/) quở các Tiên nhân: không ai biết [hương ấm](/tra-cuu/gandhabba/) nhập thai thuộc giai cấp nào. Cuối cùng, qua hình ảnh bốn người con, Ma-nạp tự đặt học vấn rồi giới hạnh lên trên dòng sinh. Khác bản Pāḷi, Ma-nạp không quy y mà chỉ bình thản nhận Đức Phật nói đúng pháp, mặc các Bà-la-môn trách móc trên đường về.

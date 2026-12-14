@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 143-144 (Pilotikatissattheravatthu); Chú g
 heroImage: "/images/posts/phap-cu-143-144-biet-ho-then-nhu-ngua-hay-tranh-roi-hero-v1.webp"
 heroAlt: "Pháp Cú 143-144 — con ngựa hiền né roi, hình ảnh người biết hổ thẹn tự chế ngự mình"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một chàng trai khố rách được [Tôn giả Ānanda](/tra-cuu/ananda/) độ cho xuất gia. Mỗi lần biếng nhác muốn hoàn tục, thầy lại ra cành cây tìm tấm giẻ cũ ngày xưa, tự mắng mình là kẻ vô liêm sỉ — và chính nỗi hổ thẹn đó kéo thầy trở lại, cho đến khi chứng [A-la-hán](/tra-cuu/a-la-han/). Nhân đó, tại [Kỳ Viên](/tra-cuu/ky-vien/), [Đức Phật](/tra-cuu/duc-phat/) nói hai câu Pháp Cú 143-144: **người biết lấy hổ thẹn tự ngăn mình hiếm như ngựa hiền né roi; hãy như ngựa hiền vừa chạm roi mà hăng, dùng tín-giới-tấn-định-tuệ mà đoạn tận khổ.**

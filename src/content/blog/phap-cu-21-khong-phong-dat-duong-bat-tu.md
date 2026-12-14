@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 21 (Sāmāvatīvatthu); Chú giải Pháp C
 heroImage: "/images/posts/phap-cu-21-khong-phong-dat-duong-bat-tu-hero-v2.webp"
 heroAlt: "Pháp Cú 21 — hoàng hậu Sāmāvatī an trú tâm từ giữa biển lửa thiêu cung"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Thứ hậu Māgandiyā ôm mối hận [Đức Phật](/tra-cuu/duc-phat/) từ chuyện bị Ngài từ chối lời cầu hôn, rồi trút cơn ghen sang hoàng hậu Sāmāvatī — người hết lòng kính tin Tam Bảo. Bày hết mưu này đến kế khác không xong, cuối cùng Māgandiyā cho người quấn vải tẩm dầu vào cột, nhốt cả cung rồi châm lửa. Giữa biển lửa, Sāmāvatī vẫn an trú tâm từ, nhắc các cung nữ giữ chính niệm. Nhân cái chết ấy, tại Kosambi Đức Phật nói kệ Pháp Cú 21: **không phóng dật là đường bất tử, phóng dật là đường tử vong.**

@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 131-132 (Sambahulakumārakavatthu); Chú gi
 heroImage: "/images/posts/phap-cu-131-132-hai-loai-cau-vui-doi-sau-khong-vui-hero-v1.webp"
 heroAlt: "Pháp Cú 131-132 — Đức Phật gặp bầy trẻ cầm gậy đánh rắn bên đường vào thành Xá-vệ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trên đường vào [Xá-vệ](/tra-cuu/savatthi/) khất thực, [Đức Phật](/tra-cuu/duc-phat/) gặp một bầy trẻ đang lấy gậy đánh một con rắn. Chúng bảo đánh vì sợ rắn cắn — tức là vì muốn an toàn cho mình. Ngài chỉ ra chỗ nghịch lý: chính mình mong hạnh phúc thì không thể gieo hạnh phúc bằng cách giáng đau đớn lên một sinh vật cũng mong hạnh phúc như mình. Rồi Ngài nói hai câu kệ Pháp Cú 131-132: **ai cầu vui cho mình mà cầm gậy hại chúng sanh thì đời sau không được vui; ai không hại thì đời sau được vui.**

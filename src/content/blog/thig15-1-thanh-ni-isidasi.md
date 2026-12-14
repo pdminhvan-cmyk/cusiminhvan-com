@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 15.1 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 15.1 không có mục tương đương nào được liệt kê." }
 source: "SuttaCentral - Therīgāthā 15.1 (Pali Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Được hỏi "sau khi nhìn thấy điều gì xấu xa (ở cuộc sống tại gia) khiến chị gắn bó với việc xuất ly?", Thánh ni Isidāsī kể ba lần bị ruồng bỏ, rồi xuất gia và "qua bảy ngày tôi đã chạm đến ba Minh". Với Túc mạng, Ngài thấy rõ chuỗi quả nghiệp đã dẫn đến hoàn cảnh ấy.

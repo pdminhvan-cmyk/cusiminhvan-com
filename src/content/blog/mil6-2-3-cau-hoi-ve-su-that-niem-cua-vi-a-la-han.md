@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.2.3, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.2.3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Thất Niệm của Vị A-la-hán* (<span class="pali">Khīṇāsava&shy;sati&shy;sammosa&shy;pañha</span>). Câu hỏi thứ ba Phẩm Không Chướng Ngại: A-la-hán không thất niệm, sao vẫn có thể phạm tội như làm cốc liêu, ăn sái giờ? Nagasena: có lỗi đối với thế gian (mười bất thiện nghiệp) mà bậc lậu tận không thể phạm, và lỗi do sự quy định của Luật mà vị ấy có thể phạm vì không biết; chỉ Như Lai biết tất cả.

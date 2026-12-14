@@ -15,6 +15,7 @@ faq:
   - { q: "Snp 1.7 có bản Hán tương đương không?", a: "Có. Theo /api/parallels của SuttaCentral: Tạp A-hàm 102 và Biệt dịch Tạp A-hàm 268; đoạn về Mātaṅga còn tương đương một bản Phạn (ps1.2). Các bài này chưa có trên site." }
 source: "Tam Tạng Pāli - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp1.7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Người Hạ Tiện* (<span class="pali">Vasalasutta</span>) mở đầu bằng một câu xúc phạm: "Này người hạ tiện, hãy đứng ngay tại chỗ đó." Đức Phật không đáp trả, mà giảng rằng: "do hành động mà trở thành hạ tiện, do hành động mà trở thành Bà-la-môn".

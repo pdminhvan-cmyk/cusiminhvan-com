@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap113 đến tha-ap122, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap113 đến tha-ap122 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap113 đến tha-ap122"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Mahāparivāra (Tha-ap 113-122)* (<span class="pali">Mahāparivāravagga</span>). Phẩm thứ mười hai của phần Trưởng Lão (Mahāparivāravagga), gồm 10 ký sự (Tha-ap 113-122): vị chúa Dạ-xoa dâng vải, điệu vũ dâng đức Phật, chư Thiên buông vũ khí, nhạc dâng cội Bồ Đề, hoa vàng, lễ hỏa táng, quả đất rúng động, người chỉ đường, bảo tháp xá-lợi và lễ đản sanh.

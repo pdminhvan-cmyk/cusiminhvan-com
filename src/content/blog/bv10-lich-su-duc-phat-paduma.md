@@ -16,6 +16,7 @@ faq:
   - { q: "Bv 10 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (bv10/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral bv10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral bv10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Lịch Sử Đức Phật Paduma* (<span class="pali">Paduma&shy;buddha&shy;vaṁsa</span>). Đức Phật Paduma có giới, định, tuệ và giải thoát không ai sánh bằng. Khi Ngài sống độc cư trong rừng, Bồ Tát là một con sư tử chúa đến đảnh lễ, rống ba lần và hầu Ngài bảy ngày, được thọ ký.

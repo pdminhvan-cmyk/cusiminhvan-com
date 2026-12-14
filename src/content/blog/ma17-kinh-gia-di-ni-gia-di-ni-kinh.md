@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma17/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 3. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 3, kinh số 17 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu SN42.6 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">伽彌尼經</span> <span class="hanviet-inline">(già di ni kinh)</span> (*Kinh Già-di-ni*) là kinh cuối quyển 3. Một vị trời con tên Già-di-ni hỏi: các Bà-la-môn nói họ đưa được người chết lên cõi trời, [Đức Phật](/tra-cuu/duc-phat/) có làm được vậy không? Đức Phật đáp bằng hai ví dụ: tảng đá ném xuống vực, đông người cầu khấn cũng không nổi; bình bơ vỡ dưới nước, bơ tự nổi lên. [Nghiệp](/tra-cuu/nghiep/) tự đưa người lên hay xuống. Kinh tương đương SN42.6; **không có kinh Trung Bộ tương đương**.

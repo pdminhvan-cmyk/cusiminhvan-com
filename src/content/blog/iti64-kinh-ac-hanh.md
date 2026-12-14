@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 64 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti64"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Ác Hành* (<span class="pali">Duccaritasutta</span>). Kinh nói: "có ba ác hành này. Thế nào là ba? Thân ác hành, ngữ ác hành, ý ác hành."

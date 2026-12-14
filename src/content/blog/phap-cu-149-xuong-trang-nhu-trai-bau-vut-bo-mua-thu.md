@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 149 (Sambahulaadhimānikabhikkhuvatthu); Ch
 heroImage: "/images/posts/phap-cu-149-xuong-trang-nhu-trai-bau-vut-bo-mua-thu-hero-v1.webp"
 heroAlt: "Pháp Cú 149 — nắm xương trắng xám nằm lăn lóc nơi nghĩa địa, như trái bầu khô bị vứt bỏ mùa thu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Năm trăm tỳ-kheo vào rừng hành thiền, tưởng mình đã sạch tham ái nên ra báo [Đức Phật](/tra-cuu/duc-phat/) rằng đã chứng quả. Ngài biết họ còn tăng thượng mạn, bảo [Tôn giả A-nan](/tra-cuu/ananda/) đưa họ ghé nghĩa địa trước. Ở đó, trước những xác người mới chết còn tươi, lòng dục trong họ lại trỗi dậy — và họ chợt hiểu mình chưa hề giải thoát. Từ hương thất tại [Kỳ Viên](/tra-cuu/ky-vien/), Đức Phật phóng quang ảnh đến trước mặt họ và nói kệ Pháp Cú 149: **nắm xương trắng xám kia rồi cũng bị quăng đi như trái bầu khô mùa thu — nhìn nó có gì đáng vui thú.**

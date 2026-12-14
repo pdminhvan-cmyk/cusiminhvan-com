@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 4.11 có kinh tương đương không?", a: "Theo /api/parallels: bản Hán T 198 Nghĩa Túc Kinh." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp4.11"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Cãi Cọ và Tranh Cãi* (<span class="pali">Kalahavivādasutta</span>). Mười sáu bài kệ hỏi đáp. Câu hỏi đầu: "Từ đâu khởi sanh các sự cãi cọ, các sự tranh cãi". Đáp: "Từ vật được yêu thương". Chuỗi hỏi đáp đi ngược tới xúc, danh sắc và tưởng.

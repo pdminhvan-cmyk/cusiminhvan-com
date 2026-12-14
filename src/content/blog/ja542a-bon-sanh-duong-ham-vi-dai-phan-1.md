@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja542). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/TTPV/34_Ja_III.pdf; Pāḷi Mahāsaṅgīti ja542 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Đường Hầm Vĩ Đại (phần 1), Ja 542a* (<span class="pali">Umaṅgajātaka</span>). Phần đầu của chuyện dài nhất Bổn Sanh (kệ 5799-5939). Vua Vedeha xứ Mithilā thử trí các bậc sáng suốt bằng nhiều câu hỏi, Mahosadha và Senaka đối đáp về trí tuệ và uy quyền, về việc giữ kín điều bí mật. Rồi vua Brahmadatta xứ Pañcāla đem quân vây Mithilā và mời cầu hôn; Mahosadha can vua đừng đi, sai chim két Māḍhara dò ra mưu giết vua Vedeha, đi trước xây chỗ ở, và vua Vedeha đến Pañcāla thì bị quân bốn binh chủng vây quanh.

@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-duy-ma-cat-05-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 5/13 - chữ Hán 文殊師利問疾品, nhãn Đại Thừa"
 source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">文殊師利問疾品</span> <span class="hanviet-inline">(Văn Thù Sư Lợi Vấn Tật phẩm)</span> là cuộc gặp mà cả bộ kinh chờ đợi: Bồ-tát Văn Thù, bậc trí tuệ, nhận lời đi thăm bệnh Duy-ma-cật, đại chúng theo sau để nghe hai vị đối đáp. Câu trả lời nổi tiếng nhất: "Vì tất cả chúng sanh bệnh nên tôi bệnh".

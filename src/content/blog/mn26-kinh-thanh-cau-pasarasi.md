@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn26-hero-v1.webp"
 heroAlt: "Đức Phật ngồi thiền bên sông Nerañjarā ở Uruvelā trước khi thành đạo — Kinh Thánh Cầu, MN26"
 source: "SuttaCentral — MN 26 (Pāsarāsi Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) nhận lời [Tôn giả Ānanda](/tra-cuu/ananda/) đến tịnh thất Bà-la-môn Rammaka và nói với các Tỷ-kheo về **hai loại tầm cầu**: *phi Thánh cầu* (tự mình bị sanh, già, bệnh, chết, sầu, ô nhiễm mà lại đi tìm chính những thứ bị như vậy) và *Thánh cầu* (biết rõ nguy hại của chúng nên tìm cái vô sanh, vô thượng an ổn, [Niết-bàn](/tra-cuu/niet-ban/)). Rồi Ngài kể lại **chính cuộc đời mình** như một mẫu Thánh cầu: thuở trẻ rời nhà xuất gia, học tới **Vô sở hữu xứ** với [Āḷāra Kālāma](/tra-cuu/alara-kalama/) và **Phi tưởng phi phi tưởng xứ** với [Uddaka Rāmaputta](/tra-cuu/uddaka-ramaputta/) nhưng thấy chưa tới Niết-bàn nên bỏ đi; tự tinh tấn tại [Uruvelā](/tra-cuu/uruvela/) và chứng ngộ. Pháp quá sâu khiến Ngài **do dự thuyết giảng**, cho tới khi Phạm thiên Sahampati thỉnh cầu. Ngài quyết định dạy **nhóm năm Tỷ-kheo** ở Lộc Uyển, gặp tà mạng Upaka trên đường, rồi thuyết phục được năm vị. Bài kinh khép lại bằng **năm dục** với ba hình ảnh con nai và **chín bậc thiền chứng** đưa hành giả vượt khỏi tầm mắt Ác ma.

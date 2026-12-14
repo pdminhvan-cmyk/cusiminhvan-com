@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-17-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 17/28 - chữ Hán 分別功德品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">分別功德品</span> <span class="hanviet-inline">(Phân Biệt Công Đức phẩm)</span> mở đầu nửa sau của phần "bản môn": sau khi nghe [phẩm 16](/blog/phap-hoa-16-pham-nhu-lai-tho-luong-t262/) nói thọ mạng Như Lai lâu xa, đại chúng được lợi ích theo nhiều tầng bậc. Đức Phật "phân biệt" từng mức công đức, và điều đáng chú ý là thứ được đề cao không phải của cải đem cúng, mà là một niệm tin hiểu đúng và đời sống hành trì.

@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn43-hero-v1.webp"
 heroAlt: "Tôn giả Mahā Koṭṭhita và Tôn giả Sāriputta ngồi vấn đáp Phật pháp trong rừng Kỳ-đà — Đại Kinh Phương Quảng, MN43"
 source: "SuttaCentral — MN 43 (Mahāvedalla Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), vào một buổi chiều, Tôn giả [Mahā Koṭṭhita](/tra-cuu/mahakotthita/) sau giờ thiền định tìm đến Tôn giả [Sāriputta](/tra-cuu/sariputta/) và hỏi một mạch những câu hỏi khó về giáo pháp. Đây không phải cuộc hỏi của người chưa biết, mà là hai bậc đại tuệ cùng làm sáng tỏ điều đã chứng. Bài kinh đi qua một chuỗi chủ đề: thế nào là **liệt tuệ** và **trí tuệ** (tuệ tri hay không tuệ tri [Bốn Thánh Đế](/tra-cuu/tu-dieu-de/)); **thức, thọ, tưởng** được định nghĩa bằng chính chức năng của chúng; vì sao **tuệ và thức "kết hợp, không tách rời"** mà vẫn khác nhau (tuệ cần *tu tập*, thức cần *liễu tri*); hai duyên sinh **chánh kiến** và năm chi hỗ trợ; **ba hữu**; **Thiền thứ nhất** với năm chi và năm triền cái phải bỏ; năm căn nương vào **ý**, rồi **tuổi thọ và hơi nóng nương nhau** như ngọn đèn dầu; cái khác giữa người chết và vị Tỷ-kheo nhập **Diệt thọ tưởng định**; và sau cùng **bốn tâm giải thoát** (vô lượng, vô sở hữu, không, vô tướng) — khi nào chúng khác nghĩa, khi nào chỉ khác tên. Khép lại, Mahā Koṭṭhita hoan hỷ tín thọ.

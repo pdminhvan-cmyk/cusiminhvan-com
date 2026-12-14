@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 95 (Sāriputtattheravatthu); Chú giải Ph
 heroImage: "/images/posts/phap-cu-95-nhu-dat-nhu-ho-khong-bun-het-luan-hoi-hero-v1.webp"
 heroAlt: "Pháp Cú 95 — mặt đất rộng và hồ nước lặng trong, biểu tượng tâm bất động của bậc nhẫn nhục"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị Tỳ-kheo ôm lòng oán vì tưởng bị [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) khinh, rồi vu cho Ngài đánh mình. Trước [Đức Phật](/tra-cuu/duc-phat/) tại [Kỳ Viên](/tra-cuu/ky-vien/), thay vì cãi, Trưởng lão chỉ kể lại tâm mình điềm nhiên thế nào — như đất nhận cả vật sạch lẫn vật dơ. Kẻ vu oan tự thú, và Đức Phật nói **Pháp Cú 95: với bậc tâm như đất, như trụ, như hồ không bùn, luân hồi không còn chuyển động.**

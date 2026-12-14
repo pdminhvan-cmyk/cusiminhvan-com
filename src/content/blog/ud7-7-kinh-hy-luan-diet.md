@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 7.7 có kinh tương đương không?", a: "Theo SuttaCentral: Sagāthāvagga (Sanskrit), bản Hán T212, T213, Udānavarga 29, Nettippakaraṇa. Chưa có bài tương đương trên site." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud7.7"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Hý Luận Diệt* (<span class="pali">Papañcakhayasutta</span>). Đức Phật quán sự đoạn diệt hý luận của chính Ngài: "Với ai các hý luận, Không còn có an trú".

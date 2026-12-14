@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.3.3, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.3.3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Biểu Lộ Vật Được Che Giấu sau Lớp Vải* (<span class="pali">Vattha&shy;guyha&shy;nidassana&shy;pañha</span>). Câu hỏi đối chọi: Phật dạy “lành thay phòng hộ thân”, nhưng lại cho Bà-la-môn Sela thấy tướng mã âm tàng giữa đại chúng. Nāgasena đáp: Phật chỉ hiện hình bóng bằng thần thông cho người có nghi; Như Lai biết phương thức, dùng cách nào giúp người giác ngộ thì dùng cách ấy.

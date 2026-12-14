@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 73 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 73." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv73/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv73"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Có Bông Tai thứ nhì* (<span class="pali">Dutiyakuṇḍalī<wbr>vimānavatthu</span>). Thiên tử đáp: "sau khi nhìn thấy các vị Sa-môn có dáng vóc nghiêm trang, có kiến thức và hạnh kiểm đã được thành tựu, có danh tiếng, nghe nhiều, đã đạt đến việc có giới hạnh, có tâm tịnh tín, tôi đã trân trọng dâng cúng vật thí dồi dào về cơm ăn và nước uống."

@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 1.1 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral: Thi-ap 3 (Trưởng Lão Ni Thí Dụ, tập Apadāna). Thí Dụ chưa có bài trên site nên chỉ ghi tên, không đặt link." }
 source: "SuttaCentral - Therīgāthā 1.1 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Trưởng Lão Ni Kệ* (<span class="pali">Therīgāthā</span>) là tập kệ của chư [Tỳ-kheo-ni](/tra-cuu/ty-kheo-ni/) đã chứng quả, thuộc Tiểu Bộ. Bài đầu tiên là kệ của một vị Thánh ni không rõ tên: luyến ái đã lặng yên nên Thánh ni có thể "ngủ an lạc".

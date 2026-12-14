@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn12-hero-v3.webp"
 heroAlt: "Đức Phật ngồi uy nghiêm thuyết giảng giữa khu rừng phía Tây thành Vesālī — Đại Kinh Sư Tử Hống, MN12"
 source: "SuttaCentral — MN 12 (Mahāsīhanāda Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Vesālī](/tra-cuu/vesali/), [Sunakkhatta](/tra-cuu/sunakkhatta/) — người vừa bỏ Pháp và Luật — rêu rao rằng [Đức Phật](/tra-cuu/duc-phat/) "không có [pháp thượng nhân](/tra-cuu/thuong-nhan-phap/)", chỉ thuyết pháp do suy luận tự chế. [Tôn giả Sāriputta](/tra-cuu/sariputta/) nghe được, về thưa lại. Thế Tôn đáp: kẻ phẫn nộ ấy định nói xấu mà hoá ra tán thán Như Lai. Rồi Ngài cất "tiếng rống sư tử" — kê đủ **mười Như Lai lực** ([mười lực](/tra-cuu/nhu-lai-luc/) trí tuệ, mở đầu là [trí xứ phi xứ](/tra-cuu/xu-phi-xu/)), **bốn pháp [vô sở úy](/tra-cuu/vo-so-uy/)**, tám hội chúng Ngài vào mà không sợ hãi, bốn loại sanh, năm sanh thú cùng [Niết-bàn](/tra-cuu/niet-ban/) với sáu ảnh dụ. Cuối kinh, Ngài kể lại quãng [khổ hạnh](/tra-cuu/kho-hanh/) ép xác khốc liệt thời làm Bồ-tát — và tuyên bố thẳng: chính lối ép xác ấy **không** đưa đến giải thoát, chỉ Thánh tuệ mới dẫn đến diệt khổ. Nghe xong, Tôn giả Nāgasamāla rởn tóc gáy; Thế Tôn đặt tên pháp môn là "Lông Tóc Dựng Ngược".

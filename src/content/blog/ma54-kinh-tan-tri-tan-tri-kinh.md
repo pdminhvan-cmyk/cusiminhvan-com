@@ -16,6 +16,7 @@ faq:
   - { q: "MA54 thuộc phẩm nào?", a: "MA54 là kinh thứ mười ba của phẩm Tập tương ưng (習相應品), quyển 10 Trung A-hàm." }
 source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 54 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">盡智經</span> <span class="hanviet-inline">(tận trí kinh)</span> (*Kinh Tận Trí*). [Đức Phật](/tra-cuu/duc-phat/) dạy: có biết, có thấy như thật [bốn sự thật](/tra-cuu/tu-dieu-de/) thì [lậu](/tra-cuu/lau-hoac/) mới tận. Trí biết lậu đã tận có cái nuôi là [giải thoát](/tra-cuu/giai-thoat/); lần ngược qua định, hỷ, giữ giới, hộ căn, tín, nghe pháp, cho đến tận cùng là phụng sự [thiện tri thức](/tra-cuu/thien-tri-thuc/). Không phụng sự thì cả chuỗi bị hỏng. **SuttaCentral không ghi kinh tương đương, không có kinh Trung Bộ tương đương.**

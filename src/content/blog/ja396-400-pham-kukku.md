@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja396 đến ja400). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-07.htm; Pāḷi Mahāsaṅgīti ja396 đến ja400 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Kukku, Ja 396-400* (<span class="pali">Kukkuvagga</span>). Năm chuyện đầu của Nhóm Bảy Kệ Ngôn, 38 bài kệ. Nóc nhà đứng vững nhờ các thanh rui như bậc trí nhờ bạn hữu; sư tử Manoja chết vì nghe lời chó rừng; chàng thanh niên Sutanu thuyết phục Dạ-xoa; chim kên kên bị bẫy lo cho cha mẹ già; và hai con rái cá tranh nhau con cá.

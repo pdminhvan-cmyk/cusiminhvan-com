@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 2.41-2.49 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag2.41 đến thag2.49/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag2.41-2.49/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Phẩm cuối của Nhóm Hai gồm chín vị: Kumārakassapa, Dhammapāla, Brahmāli, Mogharāja, Visākha Pañcāliputta, Cūḷaka, Anūpama, Vajjita và Sandhita. Có vị tỳ khưu trẻ tỉnh thức, các giác quan như ngựa thuần, con công dưới mây mưa và tâm bị gọi là kẻ bội bạc.

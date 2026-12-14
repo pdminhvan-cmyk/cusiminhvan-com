@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 14.1 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag14.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag14.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Khadiravaniya Revata kể từ ngày xuất gia không khởi một ý sân hận, tu tâm từ vô lượng, vui trong không hãm hại. Ngài ví vị tỳ khưu hết si như núi đá không lay, khuyên giữ mình như thành biên thùy, rồi dặn chúng hãy nỗ lực và báo Ngài sẽ viên tịch.

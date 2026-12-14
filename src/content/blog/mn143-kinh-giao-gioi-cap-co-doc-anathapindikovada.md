@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn143-hero-v1.webp"
 heroAlt: "Tôn giả Sāriputta và Tôn giả Ānanda ngồi bên giường bệnh của ông Cấp Cô Độc — Kinh Giáo Giới Cấp Cô Độc, MN143"
 source: "SuttaCentral — MN 143 (Anāthapiṇḍikovāda Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), ông [Anāthapiṇḍika (Cấp Cô Độc)](/tra-cuu/anathapindika/) — vị cư sĩ đã dâng tinh xá [Kỳ-đà-lâm](/tra-cuu/ky-vien/) — lâm trọng bệnh, sai người đến đảnh lễ [Đức Phật](/tra-cuu/duc-phat/) và thỉnh Tôn giả [Sāriputta](/tra-cuu/sariputta/) đến nhà. Tôn giả Sāriputta cùng Tôn giả [Ānanda](/tra-cuu/ananda/) đến; nghe ông tả cơn đau bằng bốn ví dụ, Tôn giả Sāriputta không nói lời an ủi mà dạy ông tập "không chấp thủ" và "không để thức nương vào" **mười nhóm đối tượng**: sáu căn, sáu trần, sáu thức, sáu xúc, sáu thọ, sáu giới, [năm uẩn](/tra-cuu/ngu-uan/), bốn xứ vô sắc, đời này và đời sau, và mọi điều đã thấy, nghe, cảm, biết. Ông bật khóc, nói hầu Đạo sư đã lâu mà chưa từng được nghe pháp thoại như vậy, và xin cho hàng cư sĩ áo trắng cũng được nghe. Hai Tôn giả về chưa lâu thì ông mệnh chung, sinh lên [cõi Đâu-suất](/tra-cuu/tusita/); đêm ấy vị thiên tử mới đến Kỳ-đà-lâm đọc bốn bài kệ tán thán Kỳ-đà-lâm, con đường thanh tịnh và Tôn giả Sāriputta. Sáng ra Thế Tôn kể lại, Tôn giả Ānanda đoán đúng vị thiên tử ấy là Cấp Cô Độc.

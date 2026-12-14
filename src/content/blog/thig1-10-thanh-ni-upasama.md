@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 1.10 có kinh tương đương không?", a: "API /api/parallels của SuttaCentral không trả về bản tương đương nào cho thig1.10. Hai câu sau trùng nguyên văn với kệ Thig 1.7 của Thánh ni Vīrā." }
 source: "SuttaCentral - Therīgāthā 1.10 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ thứ mười của *Trưởng Lão Ni Kệ* là của Thánh ni Upasamā: "nên vượt qua cơn lũ", thắng Ma Vương và mang thân cuối cùng.

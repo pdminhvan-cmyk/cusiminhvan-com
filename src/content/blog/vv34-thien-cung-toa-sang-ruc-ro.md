@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 34 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv34/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv34/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv34"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Tỏa Sáng Rực Rỡ* (<span class="pali">Daddallavimānavatthu</span>). Bhaddā hỏi vì sao em cúng ít mà được nhiều. Subhaddā kể lời Tôn giả Revata: "‘Hãy dâng cúng ở Hội Chúng;’ tôi đã làm theo lời nói của vị ấy." Sakka xác nhận: "vật được dâng cúng ở Hội Chúng thì có quả báo lớn lao."

@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 7.5 có kinh tương đương không?", a: "Theo SuttaCentral: Tương Ưng 41.5, bản Hán T212, T213, Udānavarga 27, Peṭakopadesa. Chưa có bài tương đương trên site." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud7.5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Lakuṇḍakabhaddiya Khác* (<span class="pali">Aparalakuṇḍakabhaddiyasutta</span>). Vị Tỳ-kheo thấp lùn bị coi thường được Đức Phật khen: "Hãy thấy vị ấy đến, Không phiền muộn khó khăn".

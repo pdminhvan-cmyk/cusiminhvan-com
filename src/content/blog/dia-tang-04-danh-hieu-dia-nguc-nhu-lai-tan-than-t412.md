@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-dia-tang-04-hero-v1.webp"
 heroAlt: "Kinh Địa Tạng phần 4/8 - chữ Hán 如來讚歎品, nhan Đại Thừa"
 source: "CBETA, T13, no. 412 (Thực-xoa-nan-đà dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">地獄名號品</span> <span class="hanviet-inline">(Địa ngục danh hiệu phẩm)</span> và <span class="han">如來讚歎品</span> <span class="hanviet-inline">(Như Lai tán thán phẩm)</span>. Địa Tạng kể tên các ngục để người đời sau biết sợ nhân xấu; câu then chốt là "chớ khinh ác nhỏ". Rồi Đức Phật tán thán Địa Tạng và dặn dò cách giúp người sắp mất.

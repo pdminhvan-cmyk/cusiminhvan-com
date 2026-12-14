@@ -11,6 +11,7 @@ heroImage: "/images/posts/ma132-hero-v1.webp"
 heroAlt: "Tôn giả Lại-tra-hòa-la ôm bát đứng trước nhà cha, từ chối đống vàng bày trên nền — Kinh Lại-tra-hòa-la, MA132"
 source: "SuttaCentral — MA 132 (Trung A-hàm 132, Kinh Lại-tra-hòa-la), Hán tạng Madhyamāgama (Taishō No. 26) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại thôn [Thâu-lô-tra](/tra-cuu/thullakotthika/) xứ [Câu-lâu-sấu](/tra-cuu/kuru/), công tử [Lại-tra-hòa-la](/tra-cuu/ratthapala/) nghe Phật thuyết pháp liền muốn xuất gia; cha mẹ chỉ có một con nên nhất mực không cho. Chàng nằm xuống đất nhịn ăn nhiều ngày, buộc cha mẹ phải bằng lòng với điều kiện tu xong phải về thăm nhà. Xuất gia rồi, chàng sống viễn ly và chứng quả [A-la-hán](/tra-cuu/a-la-han/). Khoảng chín mười năm sau chàng về thăm, bị chính cha mình rủa xả, rồi bị cha dùng một đống vàng lớn và các người vợ cũ ra níu kéo [hoàn tục](/tra-cuu/hoan-tuc/) — chàng từ chối hết. Cuối cùng chàng giảng cho [vua Câu-lao-bà](/tra-cuu/koravya/) **bốn pháp** Thế Tôn đã dạy: thế gian không được bảo vệ, tất cả đi đến già nua, [vô thường](/tra-cuu/vo-thuong/) phải bỏ lại tất cả, và không biết đủ nên làm tôi tớ cho tham ái.

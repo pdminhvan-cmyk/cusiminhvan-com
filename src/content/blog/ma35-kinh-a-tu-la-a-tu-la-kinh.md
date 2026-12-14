@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma35/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 8. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 8, kinh số 35 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.19, EA42.4 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">阿修羅經</span> <span class="hanviet-inline">(a tu la kinh)</span> (*Kinh A-tu-la*) thuộc phẩm Vị Tằng Hữu Pháp. Gần sáng, vua [A-tu-la](/tra-cuu/a-tu-la/) Bà-la-la đến lễ [Đức Phật](/tra-cuu/duc-phat/). Ông kể tám điều chưa từng có của biển lớn; Đức Phật đáp tám điều chưa từng có trong [chánh pháp](/tra-cuu/chanh-phap/) luật, khiến [Tỳ-kheo](/tra-cuu/ty-kheo/) ưa sống trong đó. Bà-la-la xin [quy y](/tra-cuu/tam-quy-y/) làm Ưu-bà-tắc. Kinh tương đương AN8.19 và EA42.4; **không có kinh Trung Bộ tương đương**.

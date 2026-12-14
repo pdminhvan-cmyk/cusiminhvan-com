@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 213 (Visākhāvatthu); Chú giải Pháp Cú"
 heroImage: "/images/posts/phap-cu-213-ai-luyen-sinh-sau-uu-ba-visakha-khoc-chau-hero-v1.webp"
 heroAlt: "Pháp Cú 213 - bà Visākhā ngồi một bên Đức Phật, mắt đẫm lệ vì mất cháu gái"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bà [Visākhā](/tra-cuu/visakha/) khóc thương cô cháu Dattā vừa mất. [Đức Phật](/tra-cuu/duc-phat/) hỏi bà có muốn cả thành Xá-vệ đều thân như cháu không. Pháp Cú 213: **ái luyến sinh sầu ưu, ái luyến sinh sợ hãi; ai giải thoát ái luyến, không sầu, đâu sợ hãi?**

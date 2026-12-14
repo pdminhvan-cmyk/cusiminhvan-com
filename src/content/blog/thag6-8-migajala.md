@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 6.8 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag6.8/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag6.8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Sáu câu kệ của Tôn giả Migajāla là một bài tán thán con đường Thánh tám chi phần: do đức Phật thuyết, dẫn ra khỏi luân hồi, làm khô héo gốc tham ái, giáng tia sét trí tuệ, chặn già chết và đưa đến chỗ an toàn tối hậu.

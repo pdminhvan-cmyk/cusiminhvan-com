@@ -1,0 +1,279 @@
+---
+title: "SA68-87 - Thánh pháp ấn, lưới ma và cây Ta-la bị chặt ngọn (Tạp A-hàm 68-87, nhóm 10 kinh)"
+seoTitle: "SA68-87 - Sáu nhập xứ và thiền tư, phàm phu trong lưới ma, sắc vô ngã, đoạn dục tham như chặt ngọn Ta-la, Thánh pháp ấn và tri kiến thanh tịnh, vô thường và khổ (10 kinh)"
+description: "\"Như chặt ngọn cây Ta-la, sau này không còn tái sanh được nữa.\" Mười kinh quyển 3: lưới ma, Thánh pháp ấn, năm uẩn vô thường, khổ."
+pubDate: 2026-12-14T02:54:00+07:00
+category: "kinh-dien"
+subcategory: "tap-a-ham"
+tags: ["tap-a-ham", "sa68", "sa74", "sa76", "sa77", "sa78", "sa80", "sa82", "sa83", "sa86", "sa87", "ngu-uan", "phap-an", "tam-muoi", "vo-nga", "ma", "han-tang", "tuong-duong-pali"]
+work: "Saṃyukta Āgama (Tạp A-hàm 雜阿含), T99 - nhóm kinh số 68, 74, 76, 77, 78, 80, 82, 83, 86, 87"
+uids: ["sa68", "sa74", "sa76", "sa77", "sa78", "sa80", "sa82", "sa83", "sa86", "sa87"]
+heroImage: "/images/posts/sa68-87-hero-v1.webp"
+heroAlt: "Gốc cây cổ thụ bị cưa ngang trong rừng thưa, chồi non không mọc lại, ánh nắng xiên, không có người - Thánh pháp ấn, lưới ma và cây Ta-la bị chặt ngọn, Tạp A-hàm 68-87"
+faq:
+  - { q: "Đoạn dục tham giống chặt cây Ta-la thế nào?", a: "SA77: \"Khi được biến tri về đoạn, thì gốc rễ bị đoạn. Như chặt ngọn cây Ta-la, sau này không còn tái sanh được nữa.\"" }
+  - { q: "Thánh pháp ấn là gì?", a: "SA80: thức sanh từ nhân duyên vô thường thì không thể thường; \"Vô thường là hành của hữu vi, từ duyên khởi, là pháp tai hại, là pháp họai diệt, là pháp ly dục, là pháp đoạn tri\"." }
+  - { q: "Khổ khởi lên từ đâu?", a: "SA78: \"Nếu sắc khởi, trụ, xuất thì khổ ở đây khởi, bệnh ở đây trụ, già, chết ở đây xuất.\"" }
+  - { q: "Nhóm kinh SA68-87 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral: SA68: không có kinh Pāḷi tương đương trực tiếp; SA74: gần giống: SN22.117 Bandhanasutta, SN22.65 Abhinandamānasutta; SA76: gần giống: SN22.119 Dutiyaparipucchitasutta, SN22.118 Paripucchitasutta; SA77: SN22.25 Chandarāgasutta, SN23.9 Chandarāgasutta; SA78: SN22.30 Uppādasutta; SA80: không có kinh Pāḷi tương đương trực tiếp; SA82: không có kinh Pāḷi tương đương trực tiếp; SA83: không có kinh Pāḷi tương đương trực tiếp; SA86: không có kinh Pāḷi tương đương trực tiếp; SA87: không có kinh Pāḷi tương đương trực tiếp." }
+source: "CBETA T99 (Tạp A-hàm), quyển 3, kinh số 68, 74, 76, 77, 78, 80, 82, 83, 86, 87 + bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính trên SuttaCentral; đối chiếu Pāḷi theo SuttaCentral"
+draft: false
+index: false
+---
+
+> **Tóm tắt nhanh:** Mười kinh trong quyển 3 Tạp A-hàm. SA68: tu thiền tư để thấy tập khởi và diệt tận của năm uẩn qua mắt, sắc, xúc, thọ, ái. SA74: phàm phu không biết như thật năm uẩn thì bị trói buộc, "vào trong lưới ma". SA76: sắc là vô ngã. SA77: đoạn dục tham thì gốc rễ bị đoạn, như chặt ngọn cây Ta-la. SA78: sắc khởi thì khổ khởi, sắc diệt thì khổ diệt. SA80: Thánh pháp ấn và kiến thanh tịnh qua ba tam-muội Không, Vô tướng, Vô sở hữu. SA82, SA83, SA86, SA87: hỏi đáp quen thuộc "sắc là thường hay vô thường" dẫn tới nhàm chán, ly dục, giải thoát.
+
+> 🔗 **Kinh tương đương (theo SuttaCentral):** SA68: không có kinh Pāḷi tương đương trực tiếp; SA74: gần giống: SN22.117 Bandhanasutta, SN22.65 Abhinandamānasutta; SA76: gần giống: SN22.119 Dutiyaparipucchitasutta, SN22.118 Paripucchitasutta; SA77: SN22.25 Chandarāgasutta, SN23.9 Chandarāgasutta; SA78: SN22.30 Uppādasutta; SA80: không có kinh Pāḷi tương đương trực tiếp; SA82: không có kinh Pāḷi tương đương trực tiếp; SA83: không có kinh Pāḷi tương đương trực tiếp; SA86: không có kinh Pāḷi tương đương trực tiếp; SA87: không có kinh Pāḷi tương đương trực tiếp. Xem từng kinh tại suttacentral.net/sa68 … sa87. Ghi chú: "Ma" ở SA74 là hình ảnh cho sự trói buộc của tham ái đối với năm uẩn, không phải lời đe dọa hay đối tượng để sợ hãi, cúng giải.
+
+## Tạp A-hàm trên site
+
+**SA68-87 - Thánh pháp ấn, lưới ma và cây Ta-la bị chặt ngọn** (bài gộp 10 kinh ngắn liền nhau) · các kinh Tạp A-hàm khác: xem [mục lục Tạp A-hàm](/tap-a-ham/).
+
+## Bối cảnh
+
+Các kinh thuộc quyển 3 của [Tạp A-hàm](/tap-a-ham/), phần Ấm tương ưng. Phần lớn tại Xá-vệ; SA82 tại Trúc viên, Chi-đề; SA83 tại giảng đường Trùng-các bên ao Di-hầu, Tỳ-da-ly. SA68 kết bằng kệ tóm tắt về các kinh thiền định.
+
+Bản Việt dùng trong bài là của HT. Thích Đức Thắng dịch, [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) hiệu đính, đăng trên SuttaCentral. Bài gộp các kinh ngắn liền nhau cùng chủ đề; mỗi kinh có mục riêng, trích nguyên văn Hán - Việt theo thứ tự kinh, kèm link nguồn.
+
+## 1. SA68 - Kinh Lục Nhập Xứ (<span class="han">六入處</span>)
+
+<div class="kinh"><div class="kinh-head">Thiền tư và sáu nhập xứ - SA 68 ¶1-7</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「常當修習方便禪思，內寂其心，如實觀察。云何如實觀察？如實知此色、此色集、此色滅；此受、想、行、識，此識集、此識滅。「云何色集，受、想、行、識集？緣眼及色眼識生，三事和合生觸，緣觸生受，緣受生愛，乃至純大苦聚生，是名色集。如是，緣耳、鼻、舌、身、意，緣意及法生意識，三事和合生觸，緣觸生受，緣受生愛。如是乃至純大苦聚生，是名色集，受、想、行、識集。「云何色滅，受、想、行、識滅？緣眼乃至色眼識生，三事和合生觸，觸滅則受滅，乃至純大苦聚滅，如是耳、鼻、舌、身、意，緣意及法意識生，三事和合生觸，觸滅則受滅、愛滅，乃至純大苦聚滅，是名色滅，受、想、行、識滅。「是故，比丘！常當修習方便禪思，內寂其心。」佛說此經已，諸比丘聞佛所說，歡喜奉行。如觀察，乃至作證十二經，亦如是廣說。受與生及樂  亦說六入處<br> 一一十二種  禪定三昧經</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Thường đương tu tập phương tiện thiền tư, nội tịch kỳ tâm, như thực quán sát. Vân hà như thực quán sát? Như thực tri thử sắc, thử sắc tập, thử sắc diệt; thử thọ, tưởng, hành, thức, thử thức tập, thử thức diệt. “Vân hà sắc tập, thọ, tưởng, hành, thức tập? Duyên nhãn cập sắc nhãn thức sanh, tam sự hòa cáp sanh xúc, duyên xúc sanh thọ, duyên thọ sanh ái, nãi chí thuần đại khổ tụ sanh, thị danh sắc tập. Như thị, duyên nhĩ, tỵ, thiệt, thân, ý, duyên ý cập pháp sanh ý thức, tam sự hòa cáp sanh xúc, duyên xúc sanh thọ, duyên thọ sanh ái. Như thị nãi chí thuần đại khổ tụ sanh, thị danh sắc tập, thọ, tưởng, hành, thức tập. “Vân hà sắc diệt, thọ, tưởng, hành, thức diệt? Duyên nhãn nãi chí sắc nhãn thức sanh, tam sự hòa cáp sanh xúc, xúc diệt tắc thọ diệt, nãi chí thuần đại khổ tụ diệt, như thị nhĩ, tỵ, thiệt, thân, ý, duyên ý cập pháp ý thức sanh, tam sự hòa cáp sanh xúc, xúc diệt tắc thọ diệt, ái diệt, nãi chí thuần đại khổ tụ diệt, thị danh sắc diệt, thọ, tưởng, hành, thức diệt. “Thị cố, Tỳ-kheo! Thường đương tu tập phương tiện thiền tư, nội tịch kỳ tâm.” Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành. Như quán sát, nãi chí tác chứng thập nhị kinh, diệc như thị quảng thuyết. Thọ dữ sanh cập lạc diệc thuyết lục nhập xử<br>Nhất nhất thập nhị chủng thiền định tam-muội kinh</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp-cô-độc, rừng cây Kỳ-đà, nước Xá vệ. Bấy giờ, Thế Tôn nói với các Tỳ kheo:</p>
+<p class="viet">“Nên thường xuyên tu tập phương tiện thiền tư, để cho nội tâm được tĩnh lặng, thì mới quán sát như thật. Thế nào là quán sát như thật? Biết như thật đây là sắc; đây là sự tập khởi của sắc, sự diệt tận của sắc; và đây là thọ, tưởng, hành, thức; đây là sự tập khởi của …… thức, sự diệt tận của …… thức.</p>
+<p class="viet">“Thế nào là sự tập khởi của sắc? sự tập khởi của thọ, tưởng, hành, thức? Do duyên mắt và sắc nên thức của mắt sanh; ba sự hòa hợp sanh xúc; duyên xúc sanh thọ, duyên thọ sanh ái, cho đến thuần khối lớn đau khổ sanh. Ðó gọi là sự tập khởi của sắc. Duyên tai, mũi, lưỡi, thân, ý cũng như vậy. Do duyên ý và pháp, thức của ý sanh; ba sự hòa hiệp sanh xúc, duyên xúc sanh thọ, duyên thọ sanh ái. Như vậy, cho đến thuần khối lớn đau khổ sanh. Ðó gọi là sự tập khởi của sắc, là sự tập khởi của thọ, tưởng, hành, thức.</p>
+<p class="viet">“Thế nào là sự diệt tận của sắc? sự diệt tận của thọ, tưởng, hành, thức? Do duyên mắt và sắc nên thức của mắt sanh; ba sự hòa hợp sanh xúc. Khi xúc diệt thì thọ diệt, cho đến thuần khối lớn đau khổ diệt. Duyên tai, mũi, lưỡi, thân, ý cũng như vậy. Do duyên ý và pháp, thức của ý sanh; ba sự hòa hợp sanh xúc. Khi xúc diệt thì thọ diệt, thọ diệt …… cho đến thuần khối lớn đau khổ diệt. Ðó gọi là sự diệt tận của sắc là sự diệt tận của thọ, tưởng, hành, thức. Cho nên này các Tỳ kheo, nên thường xuyên tu tập phương tiện thiền tư, để cho nội tâm được tĩnh lặng.”</p>
+<p class="viet">Bấy giờ, các Tỳ kheo sau khi nghe những điều Phật dạy, hoan hỷ phụng hành.</p>
+<p class="viet">Cũng như Kinh quán sát, cũng vậy, cho đến Kinh Tác chứng, gồm 12, cũng cần diễn rộng.</p>
+<p class="viet">Bài kệ tóm tắt</p>
+<p class="viet">Thọ và sanh và lạc,<br>Cũng nói lục nhập xứ,<br>Mỗi một mười hai thứ,<br>Kinh thiền định tam muội.</p>
+<span class="kinh-cite">SA 68 - T99 0018a07–a25 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa68/vi/tue_sy-thang" target="_blank" rel="noopener">sa68/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+## 2. SA74 - Kinh Vãng Nghệ (<span class="han">往詣</span>)
+
+<div class="kinh"><div class="kinh-head">Phàm phu trong lưới ma - SA 74 ¶1-7</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有五受陰。何等為五？色受陰，受、想、行、識受陰。愚癡無聞凡夫不如實知色、色集、色滅、色味、色患、色離。不如實知故，於色所樂、讚歎、繫著住，色縛所縛，內縛所縛，不知根本，不知邊際，不知出離，是名愚癡無聞凡夫。以縛生，以縛死，以縛從此世至他世；於彼亦復以縛生，以縛死，是名愚癡無聞凡夫。隨魔自在，入魔網中，隨魔所化，魔縛所縛，為魔所牽。受、想、行、識亦復如是。「多聞聖弟子如實知色、色集、色滅、色味、色患、色離。如實知故，不貪喜色，不讚歎，不繫著住，非色縛所縛，非內縛所縛，知根本，知津濟，知出離，是名多聞聖弟子。不隨縛生，不隨縛死，不隨縛從此世至他世，不隨魔自在，不入魔手，不隨魔所作，非魔所縛，解脫魔縛，離魔所牽；受、想、行、識亦復如是。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hữu ngũ thọ ấm. Hà đẳng vi ngũ? Sắc thọ ấm, thọ, tưởng, hành, thức thọ ấm. Ngu si vô văn phàm phu bất như thực tri sắc, sắc tập, sắc diệt, sắc vị, sắc hoạn, sắc ly. Bất như thực tri cố, ư sắc sở lạc, tán thán, hệ trước trú, sắc buộc sở buộc, nội buộc sở buộc, bất tri căn bản, bất tri biên tế, bất tri xuất ly, thị danh ngu si vô văn phàm phu. Dĩ buộc sanh, dĩ buộc tử, dĩ buộc tòng thử thế chí tha thế; ư bỉ diệc phục dĩ buộc sanh, dĩ buộc tử, thị danh ngu si vô văn phàm phu. Tùy ma tự tại, nhập ma võng trung, tùy ma sở hoa, ma buộc sở buộc, vi ma sở khiên. Thọ, tưởng, hành, thức diệc phục như thị. “Đa văn thánh đệ tử như thực tri sắc, sắc tập, sắc diệt, sắc vị, sắc hoạn, sắc ly. Như thực tri cố, bất tham hỷ sắc, bất tán thán, bất hệ trước trú, phi sắc buộc sở buộc, phi nội buộc sở buộc, tri căn bản, tri tân tể, tri xuất ly, thị danh đa văn thánh đệ tử. Bất tùy buộc sanh, bất tùy buộc tử, bất tùy buộc tòng thử thế chí tha thế, bất tùy ma tự tại, bất nhập ma thủ, bất tùy ma sở tác, phi ma sở buộc, giải thoát ma buộc, ly ma sở khiên; thọ, tưởng, hành, thức diệc phục như thị.” Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp-cô-độc, rừng cây Kỳ-đà, nước Xá vệ. Bấy giờ, Thế Tôn nói với các Tỳ kheo:</p>
+<p class="viet">“Có năm thọ ấm, đó là: Sắc thọ ấm, và thọ, tưởng, hành, thức thọ ấm. Phàm phu ngu si không học không biết như thật về sắc, về sự tập khởi của sắc, về sự diệt tận của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly sắc. Vì không biết như thật, nên đối với sắc có sự thích thú, ngợi khen, đắm trước, bị dính mắc mà trụ; bị trói buộc bởi dây trói của sắc, bị trói buộc bởi dây trói bên trong, không biết nguồn gốc, không biết biên tế, không biết xuất ly.</p>
+<p class="viet">“Ðó gọi là kẻ phàm phu ngu si không học, vì bị trói buộc nên sanh, vì bị trói buộc nên chết, vì bị trói buộc từ đời này sang đời khác, nên người này sanh ra cũng vì sự trói buộc mà chết đi cũng vì sự trói buộc.</p>
+<p class="viet">“Ðó gọi là kẻ phàm phu ngu si không học, bị Ma khống chế, vào trong lưới ma, theo ma biến hóa , bị ma trói buộc, bị ma lôi kéo. Ðối với thọ, tưởng, hành, thức lại cũng như vậy.</p>
+<p class="viet">“Ða văn Thánh đệ tử biết như thật về sắc, về sự tập khởi của sắc, về sự diêt tận của sắc, về vị ngọt của sắc, về sự tai hại của sắc, về sự xuất ly sắc. Vì đã biết như thật, nên không tham vui sắc, không ngợi khen, không bị dính mắc mà trụ; không bị trói buộc bởi dây trói của sắc, không bị trói buộc bởi dây trói bên trong, biết nguồn gốc, biết biên tế, biết xuất ly.</p>
+<p class="viet">“Ðó gọi là Ða văn Thánh đệ tử, không bị lệ thuộc vào sự trói buộc mà sanh, không bị lệ thuộc vào sự trói buộc mà chết, từ đời này sang đời khác cũng không bị lệ thuộc vào sự trói buộc từ đời này sang đời khác; không Ma khống chế, không bị rơi vào tay ma, không Ma tạo tác , không bị ma trói buộc, giải thoát sự trói buộc của ma, lìa khỏi sự dẫn dắt của ma. Ðối với thọ, tưởng, hành, thức lại cũng như vậy.”</p>
+<p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hhoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 74 - T99 0019b03–b20 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa74/vi/tue_sy-thang" target="_blank" rel="noopener">sa74/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+## 3. SA76 - Kinh Dục (<span class="han">欲</span>)
+
+<div class="kinh"><div class="kinh-head">Sắc là vô ngã - SA 76 ¶1-7</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「有五受陰。何等為五？色受陰，受、想、行、識受陰。汝等比丘當觀察於色，觀察色已，見有我、異我、相在不？」諸比丘白佛言：「不也，世尊！」佛告比丘：「善哉！善哉！色無我，無我者則無常，無常者則是苦。若苦者，彼一切非我、不異我、不相在，當作是觀。受、想、行、識亦復如是。多聞聖弟子於此五受陰觀察非我、非我所。如是觀察已，於世間都無所取；無所取者，則無所著；無所著者，自覺涅槃：『我生已盡，梵行已立，所作已作，自知不受後有。』」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Hữu ngũ thọ ấm. Hà đẳng vi ngũ? Sắc thọ ấm, thọ, tưởng, hành, thức thọ ấm. Nhữ đẳng Tỳ-kheo đương quán sát ư sắc, quán sát sắc dĩ, kiến hữu ngã, dị ngã, tương tại bất?” Chư Tỳ-kheo bạch Phật ngôn: “Bất dã, Thế Tôn!” Phật cáo Tỳ-kheo: “Thiện tai! Thiện tai! Sắc vô ngã, vô ngã giả tắc vô thường, vô thường giả tắc thị khổ. Nhược khổ giả, bỉ nhất thiết phi ngã, bất dị ngã, bất tương tại, đương tác thị quán. Thọ, tưởng, hành, thức diệc phục như thị. Đa văn thánh đệ tử ư thử ngũ thọ ấm quán sát phi ngã, phi ngã sở. Như thị quán sát dĩ, ư thế gian đô vô sở thủ; vô sở thủ giả, tắc vô sở trước; vô sở trước giả, tự giác Niết-bàn: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’” Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp-cô-độc, rừng cây Kỳ-đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ kheo:</p>
+<p class="viet">“Có năm thọ ấm. Ðó là, sắc thọ ấm, và thọ, tưởng, hành, thức thọ ấm.</p>
+<p class="viet">“Này các Tỳ kheo, hãy quán sát sắc. Sau khi quán sát sắc, thấy có ngã, khác ngã, hay ở trong nhau không?”</p>
+<p class="viet">Các Tỳ kheo bạch Phật:</p>
+<p class="viet">“Thưa Không, Thế tôn.”</p>
+<p class="viet">Phật bảo các Tỳ kheo:</p>
+<p class="viet">“Lành thay! Lành thay! Sắc là vô ngã. Cái gì vô ngã thì vô thường, vô thường thì khổ. Nếu khổ thì kia tất cả đều chẳng phải ngã, không phải khác ngã, không ở trong nhau. Hãy quán sát như vậy.</p>
+<p class="viet">“Thọ, tưởng, hành, thức lại cũng như vậy.</p>
+<p class="viet">“Ða văn Thánh đệ tử thì đối với năm thọ ấm này quán sát là chẳng phải ngã, chẳng phải ngã sở. Khi đã quán sát như vậy rồi, thì đối với thế gian không có gì để chấp thủ. Khi đã không có gì để chấp giữ thì sẽ không có gì để đắm trước. Khi đã không có gì để đắm trước thì sẽ tự giác ngộ Niết-bàn: ‘Ta, sự sanh đã chấm dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 76 - T99 0019c13–c24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa76/vi/tue_sy-thang" target="_blank" rel="noopener">sa76/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+## 4. SA77 - Kinh Tham (<span class="han">貪</span>)
+
+<div class="kinh"><div class="kinh-head">Như chặt ngọn cây Ta-la - SA 77 ¶1-3</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「當斷色欲貪，欲貪斷已，則色斷；色斷已，得斷知；得斷知已，則根本斷。如截多羅樹頭，未來不復更生。如是受、想、行、識欲貪斷，乃至未來世不復更生。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp-cô-độc, rừng cây Kỳ-đà, nước Xá vệ. Bấy giờ, Thế Tôn nói với các Tỳ kheo:</p>
+<p class="viet">“Hãy đọan trừ dục tham đối với sắc. Dục tham đã đọan trừ rồi thì sắc đoạn. Khi sắc đoạn rồi, thì được biến tri về đoạn Khi được biến tri về đoạn, thì gốc rễ bị đoạn. Như chặt ngọn cây Ta-la, sau này không còn tái sanh được nữa. Cũng vậy, thọ, tưởng, hành, thức, dục tham đoạn …… cho đến, đời sau không tái sanh được nữa.”</p>
+<p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 77 - T99 0019c26–0020a02 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa77/vi/tue_sy-thang" target="_blank" rel="noopener">sa77/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+## 5. SA78 - Kinh Sanh (<span class="han">生</span>)
+
+<div class="kinh"><div class="kinh-head">Sắc khởi thì khổ khởi - SA 78 ¶1-4</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若色起、住、出，則苦於此起，病於此住，老、死於此出；受、想、行、識亦如是說。比丘！若色滅、息、沒，苦於此滅，病於此息，老、死於此沒；受、想、行、識亦復如是。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Nhược sắc khởi, trú, xuất, tắc khổ ư thử khởi, bệnh ư thử trú, lão, tử ư thử xuất; thọ, tưởng, hành, thức diệc như thị thuyết. Tỳ-kheo! Nhược sắc diệt, tức, một, khổ ư thử diệt, bệnh ư thử tức, lão, tử ư thử một; thọ, tưởng, hành, thức diệc phục như thị.” Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp cô độc, rừng cây Kỳ đà, nước Xá-vệ. Bấy giờ, Thế Tôn nói với các Tỳ kheo:</p>
+<p class="viet">“Nếu sắc khởi, trụ, xuất thì khổ ở đây khởi, bệnh ở đây trụ, già, chết ở đây xuất. Ðối với thọ, tưởng, hành, thức cũng lại như vậy.</p>
+<p class="viet">“Tỳ kheo, nếu sắc diệt, ngừng nghỉ, biến mất thì khổ ở đây diệt, bệnh ở đây dừng, già chết ở đây biến mất. Ðối với thọ, tưởng, hành, thức cũng lại như vậy.”</p>
+<p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 78 - T99 0020a04–a09 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa78/vi/tue_sy-thang" target="_blank" rel="noopener">sa78/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+## 6. SA80 - Kinh Pháp Ấn (<span class="han">法印</span>)
+
+<div class="kinh"><div class="kinh-head">Thánh pháp ấn và kiến thanh tịnh - SA 80 ¶1-15</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「當說聖法印及見清淨。諦聽，善思。若有比丘作是說：『我於空三昧未有所得，而起無相、無所有、離慢知見。』者，莫作是說。所以者何？若於空未得者而言我得無相、無所有、離慢知見者，無有是處！若有比丘作是說：『我得空，能起無相、無所有、離慢知見。』者，此則善說。所以者何？若得空已，能起無相、無所有、離慢知見者，斯有是處！云何為聖弟子及見清淨？」比丘白佛：「佛為法根、法眼、法依，唯願為說！諸比丘聞說法已，如說奉行。」佛告比丘：「若比丘於空閑處樹下坐，善觀色無常、磨滅、離欲之法。如是觀察受、想、行、識，無常、磨滅、離欲之法。觀察彼陰無常、磨滅、不堅固、變易法，心樂、清淨、解脫，是名為空。如是觀者，亦不能離慢、知見清淨。「復有正思惟三昧，觀色相斷，聲、香、味、觸、法相斷，是名無相。如是觀者，猶未離慢、知見清淨。「復有正思惟三昧，觀察貪相斷，瞋恚、癡相斷，是名無所有。如是觀者，猶未離慢、知見清淨。「復有正思惟三昧，觀察我所從何而生？「復有正思惟三昧，觀察我、我所，從若見、若聞、若嗅、若甞、若觸、若識而生。「復作是觀察：『若因、若緣而生識者，彼識因、緣，為常、為無常？』「復作是思惟：『若因、若緣而生識者，彼因、彼緣皆悉無常。』復次，彼因、彼緣皆悉無常，彼所生識云何有常？「無常者，是有為行，從緣起，是患法、滅法、離欲法、斷知法，是名聖法印、知見清淨；是名比丘當說聖法印、知見清淨……」如是廣說。佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp-cô-độc, rừng cây Kỳ-đà, nước Xá vệ. Bấy giờ, Thế Tôn nói với các Tỳ kheo:</p>
+<p class="viet">“Ta sẽ nói về Thánh pháp ấn và kiến thanh tịnh. Hãy lắng nghe, và suy nghĩ kỹ.</p>
+<p class="viet">“Nếu có Tỳ kheo nào nói như vầy: ‘Tôi đối với tam muội Không chưa có sở đắc, mà khởi Vô tướng, Vô sở hữu, lìa được tri kiến kiêu mạn.’ Thì đừng nên nói như vậy. Vì sao? Vì nếu đối với Không chưa đạt được, mà nói là Tôi đã đạt được Vô tướng, Vô sở hữu, lìa được tri kiến kiêu mạn, thì việc này sẽ không xảy ra.</p>
+<p class="viet">“Nếu có Tỳ kheo nào nói như vầy, ‘Tôi đã đạt được Không, có khả năng khởi lên Vô tướng, Vô sở hữu, lìa được tri kiến kiêu mạn.’ Thì đây là lời nói chính xác. Vì sao? Vì nếu đã đạt được Không rồi, thì sẽ có khả năng khởi lên Vô tướng, Vô sở hữu, lìa được tri kiến kiêu mạn; điều này chắc chắn có thể xảy ra.</p>
+<p class="viet">“Thế nào là đối với kiến thanh tịnh của Thánh Ðệ tử?”</p>
+<p class="viet">Các Tỳ kheo bạch Phật:</p>
+<p class="viet">“Phật là gốc pháp, là con mắt pháp, là nơi nương tựa của pháp. Cúi xin hãy vì chúng con mà nói. Các Tỳ kheo sau khi nghe pháp xong, sẽ thực hành theo lời dạy.”</p>
+<p class="viet">Phật bảo các Tỳ kheo:</p>
+<p class="viet">“Nếu Tỳ kheo nào, ngồi dưới bóng cây, chỗ trống vắng, mà khéo quán sát sắc là vô thường, là pháp ma diệt, ly dục. Cũng vậy, quán sát thọ, tưởng, hành, thức là vô thường, là pháp ma diệt, ly dục. Quán các thọ ấm kia là vô thường, là pháp ma diệt, không bền chắc, biến dịch, thì tâm sẽ được an lạc, thanh tịnh, giải thóat. Ðó gọi là Không. Quán sát như vậy cũng không thể lìa kiêu mạn, nhưng có tri kiến thanh tịnh.</p>
+<p class="viet">“Lại có tam-muội chánh tư duy, là quán sát sự đoạn tận của tướng sắc, sự đoạn tận của tướng thinh, hương, vị, xúc, pháp. Ðó gọi là vô tướng. Quán sát như vậy cũng chưa lìa kiêu mạn, nhưng có tri kiến thanh tịnh.</p>
+<p class="viet">“Lại có tam-muội chánh tư duy, là quán sát sự đoạn trừ tướng tham, tướng sân nhuế, tướng ngu si. Ðó gọi là Vô sở hữu. Quán sát như vậy cũng chưa lìa kiêu mạn, nhưng có tri kiến thanh tịnh.</p>
+<p class="viet">“Lại có tam-muội chánh tư duy, là quán sát ngã và ngã sở từ đâu sanh ra?</p>
+<p class="viet">“Lại có tam-muội chánh tư duy, là quán sát về ngã, ngã sở từ thấy, nghe, ngửi, nếm, chạm, biết mà sanh ra.</p>
+<p class="viet">“Lại quán sát, do nhân gì , duyên gì mà thức thức; nhân , duyên của thức kia là thường hay vô thường?</p>
+<p class="viet">“Lại tư duy do nhân gì , duyên gì mà thức thức; nhân kia, duyên kia của thức đều là vô thường. Lại nữa, nhân kia, duyên kia tất cả đều là vô thường, thức được sanh bởi đó làm sao là thường được? Vô thường là hành của hữu vi, từ duyên khởi, là pháp tai hại, là pháp họai diệt, là pháp ly dục, là pháp đoạn tri Ðó gọi là Thánh pháp ấn, tri kiến thanh tịnh.</p>
+<p class="viet">“Ðó là nói rằng: ‘Tỳ kheo Ta sẽ nói về Thánh pháp ấn và kiến thanh tịnh.’ Ðược nói rộng như vậy.”</p>
+<p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 80 - T99 0020a26–b27 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa80/vi/tue_sy-thang" target="_blank" rel="noopener">sa80/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+Kinh đặt thứ tự rõ: chưa đạt Không thì đừng nói đã đạt Vô tướng, Vô sở hữu. Nói đúng mức chứng của mình là một phần của chánh kiến.
+
+## 7. SA82 - Kinh Trúc Viên (<span class="han">竹園</span>)
+
+<div class="kinh"><div class="kinh-head">Thấy vô thường, khổ nơi năm uẩn - SA 82 ¶1-9</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住支提竹園精舍。爾時，世尊告諸比丘：「多聞聖弟子於何所而見無常、苦？」諸比丘白佛言：「世尊為法根、法眼、法依，唯願為說！諸比丘聞已，當如說奉行。」佛告比丘：「諦聽，善思，當為汝說。多聞聖弟子於色見無常、苦，於受、想、行、識，見無常、苦。比丘！色為是常、無常耶？」比丘白佛：「無常。世尊！」「比丘！無常者是苦耶？」比丘白佛：「是苦。世尊！」「比丘！若無常、苦，是變易法，多聞聖弟子寧於中見我、異我、相在不？」比丘白佛：「不也，世尊！」「受、想、行、識亦復如是。是故，比丘！所有諸色，若過去、若未來、若現在，若內、若外，若麤、若細，若好、若醜，若遠、若近，彼一切皆非我、非異我、不相在。受、想、行、識亦復如是。多聞聖弟子如是觀察，厭於色，厭受、想、行、識，厭故不樂，不樂故解脫，解脫故：『我生已盡，梵行已立，所作已作，自知不受後有。』」時，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật trú tại tinh xá Trúc viên, Chi-đề.</p>
+<p class="viet">Bấy giờ Ðức Thế Tôn bảo các Tỳ kheo :</p>
+<p class="viet">“Ða văn Thánh đệ tử ở nơi cái gì mà thấy vô thường, khổ?”</p>
+<p class="viet">Các Tỳ kheo bạch Phật rằng:</p>
+<p class="viet">“Thế tôn là gốc pháp, là con mắt pháp, là nơi nương tựa của pháp, cúi xin vì chúng con mà nói. Sau khi nghe xong các Tỳ kheo sẽ y như những lời dạy mà thực hành.”</p>
+<p class="viet">Phật bảo các Tỳ kheo:</p>
+<p class="viet">“Hãy lắng nghe, và suy nghĩ kỹ, Ta sẽ vì các ngươi mà nói.</p>
+<p class="viet">“Ða văn Thánh đệ tử ở nơi sắc thấy là vô thường, khổ; ở nơi thọ, tưởng, hành, thức thấy là vô thường, khổ.</p>
+<p class="viet">“Tỳ kheo, sắc là thường hay là vô thường?”</p>
+<p class="viet">Tỳ kheo bạch Phật:</p>
+<p class="viet">“Thế Tôn, là vô thường.</p>
+<p class="viet">“Tỳ kheo, vô thường là khổ phải không?”</p>
+<p class="viet">Tỳ kheo bạch Phật:</p>
+<p class="viet">“Thế Tôn, là khổ.</p>
+<p class="viet">“Tỳ kheo, nếu vô thường, khổ là pháp biến dịch, vậy thì Ða văn Thánh đệ tử ở trong đó có thấy ngã, khác ngã, hay ở trong nhau không?”</p>
+<p class="viet">Tỳ kheo bạch Phật:</p>
+<p class="viet">“Thế tôn, không.”</p>
+<p class="viet">“Ðối với thọ, tưởng, hành, thức cũng lại như vậy. Cho nên, Tỳ kheo, những gì là sắc, hoặc quá khứ, hoặc hiện tại, hoặc vị lai; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế ; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng đều chẳng phải ngã, chẳng khác ngã, chẳng ở trong nhau. Thọ, tưởng, hành, thức lại cũng như vậy. Ða văn Thánh đệ tử quán sát như vậy mà nhàm chán sắc, nhàm chán thọ, tưởng, hành, thức. Vì nhàm chán nên không còn thích; vì không thích nên được giải thóat; vì đã được giải thoát cho nên biết rằng, ‘Ta, sự sanh đã chấm dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 82 - T99 0021a26–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa82/vi/tue_sy-thang" target="_blank" rel="noopener">sa82/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+## 8. SA83 - Kinh Tỳ-xá-ly (<span class="han">毗舍利</span>)
+
+<div class="kinh"><div class="kinh-head">Quán chánh xác như thật - SA 83 ¶1-8</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住毘耶離獼猴池側重閣講堂。爾時，世尊告諸比丘：「多聞聖弟子於何所見非我、不異我、不相在。如是平等正觀，如實知見？」比丘白佛：「世尊為法根、法眼、法依，唯願為說！諸比丘聞已，如說奉行。」佛告比丘：「諦聽，善思，當為汝說。多聞聖弟子於色見非我、不異我、不相在，是名如實正觀。受、想、行、識亦復如是。」佛告諸比丘：「色為是常、為無常耶？」比丘白佛：「無常。世尊！」又告比丘：「若無常者，是苦不？」比丘白佛：「是苦。世尊！」「比丘！若無常、苦，是變易法，多聞聖弟子於中寧見有我、異我、相在不？」比丘白佛：「不也，世尊！」「受、想、行、識亦復如是。是故，比丘！所有諸色，若過去、若未來、若現在，若內、若外，若麤、若細，若好、若醜，若遠、若近，彼一切皆非我、不異我、不相在，是名如實正觀。受、想、行、識亦復如是。多聞聖弟子如是觀察，於色得解脫，於受、想、行、識得解脫。我說彼解脫生、老、病、死、憂、悲、惱、苦，純大苦聚。」佛說此經時，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật trú trong giảng đường Trùng-các, bên bờ ao Di-hầu, tại Tỳ-da-ly. Bấy giờ, Thế Tôn, nói với các Tỳ kheo:</p>
+<p class="viet">“Ða văn Thánh đệ tử ở nơi cái gì thấy chẳng phải ngã, chẳng phải khác ngã, chẳng ở trong nhau mà quán chánh xác bình đẳng như vậy, và tri kiến như thật?”</p>
+<p class="viet">Các Tỳ kheo bạch Phật:</p>
+<p class="viet">“Thế tôn là gốc pháp, là con mắt pháp, là nơi nương tựa của pháp, cúi xin vì chúng con mà nói. Sau khi nghe xong các Tỳ kheo sẽ y như những lời dạy mà thực hành.”</p>
+<p class="viet">Phật bảo các Tỳ kheo:</p>
+<p class="viet">“Hãy lắng nghe, và suy nghĩ kỹ, Ta sẽ vì các ngươi mà nói.</p>
+<p class="viet">“Ða văn Thánh đệ tử ở nơi sắc thấy chẳng phải ngã, chẳng phải khác ngã, chẳng ở trong nhau. Ðó gọi là quán chánh xác như thật. Thọ, tưởng, hành, thức cũng lại như vậy.”</p>
+<p class="viet">Phật bảo các Tỳ kheo:</p>
+<p class="viet">“Sắc là thường hay là vô thường?”</p>
+<p class="viet">Các Tỳ kheo bạch Phật:</p>
+<p class="viet">“Thế Tôn, là vô thường.”</p>
+<p class="viet">Lại bảo các Tỳ kheo:</p>
+<p class="viet">“Vô thường là khổ chăng?”</p>
+<p class="viet">Các Tỳ kheo bạch Phật:</p>
+<p class="viet">“Thế Tôn, là khổ.”</p>
+<p class="viet">“Tỳ kheo , nếu vô thường, khổ là pháp biến dịch, vậy thì là Ða văn Thánh đệ tử ở trong đó có thấy có ngã, khác ngã, hay ở trong nhau không?”</p>
+<p class="viet">Các Tỳ kheo bạch Phật:</p>
+<p class="viet">“Thế Tôn, không.”</p>
+<p class="viet">“Thọ, tưởng, hành, thức lại cũng như vậy. Cho nên, Tỳ kheo, những gì là các sắc, hoặc quá khứ, hoặc hiện tại, hoặc vị lai; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng đều chẳng phải ngã, chẳng phải khác ngã, chẳng ở trong nhau. Ðó gọi là quán chánh xác như thật. Thọ, tưởng, hành, thức lại cũng như vậy. Ða văn Thánh đệ tử quán sát như vậy đối với sắc được giải thóat, đối với thọ, tưởng, hành, thức cũng được giải thoát. Ta nói người này giải thoát khỏi sanh, lão, bệnh, tử, ưu, bi, não, khổ, cùng tụ khổ thuần lớn.”</p>
+<p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 83 - T99 0021b15–c04 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa83/vi/tue_sy-thang" target="_blank" rel="noopener">sa83/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+## 9. SA86 - Kinh Vô Thường (<span class="han">無常</span>)
+
+<div class="kinh"><div class="kinh-head">Vì vô thường nên có bệnh, có khổ - SA 86 ¶1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「若無常色有常者，彼色不應有病、有苦，亦不應於色有所求，欲令如是、不令如是。以色無常故，於色有病、有苦生，亦得不欲令如是、不令如是。受、想、行、識亦復如是。比丘！於意云何？色為常、為無常耶？」比丘白佛：「無常。世尊！」「比丘！無常為是苦不？」比丘白佛：「是苦。世尊！」「比丘！若無常、苦，是變易法，多聞聖弟子於中寧見是我、異我、相在不？」比丘白佛：「不也，世尊！」「受、想、行、識亦復如是。是故，比丘！諸所有色，若過去、若未來、若現在，若內、若外，若麤、若細，若好、若醜，若遠、若近，彼一切非我、非我所如實知。受、想、行、識亦復如是。多聞聖弟子正觀於色，正觀已，於色生厭、離欲、不樂、解脫；受、想、行、識，生厭、離欲、不樂、解脫：『我生已盡，梵行已立，所作已作，自知不受後有。』」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Nhược vô thường sắc hữu thường giả, bỉ sắc bất ưng hữu bệnh, hữu khổ, diệc bất ưng ư sắc hữu sở cầu, dục lệnh như thị, bất lệnh như thị. Dĩ sắc vô thường cố, ư sắc hữu bệnh, hữu khổ sanh, diệc đắc bất dục lệnh như thị, bất lệnh như thị. Thọ, tưởng, hành, thức diệc phục như thị. Tỳ-kheo! Ư ý vân hà? Sắc vi thường, vi vô thường da?” Tỳ-kheo bạch Phật: “Vô thường. Thế Tôn!” “Tỳ-kheo! Vô thường vi thị khổ bất?” Tỳ-kheo bạch Phật: “Thị khổ. Thế Tôn!” “Tỳ-kheo! Nhược vô thường, khổ, thị biến dịch pháp, đa văn thánh đệ tử ư trung ninh kiến thị ngã, dị ngã, tương tại bất?” Tỳ-kheo bạch Phật: “Bất dã, Thế Tôn!” “Thọ, tưởng, hành, thức diệc phục như thị. Thị cố, Tỳ-kheo! Chư sở hữu sắc, nhược quá khứ, nhược vị lai, nhược hiện tại, nhược nội, nhược ngoại, nhược thô, nhược tế, nhược hảo, nhược xú, nhược viễn, nhược cận, bỉ nhất thiết phi ngã, phi ngã sở như thực tri. Thọ, tưởng, hành, thức diệc phục như thị. Đa văn thánh đệ tử chánh quán ư sắc, chánh quán dĩ, ư sắc sanh yếm, ly dục, bất lạc, giải thoát; thọ, tưởng, hành, thức, sanh yếm, ly dục, bất lạc, giải thoát: ‘Ngã sanh dĩ tận, phạm hạnh dĩ lập, sở tác dĩ tác, tự tri bất thọ hậu hữu.’” Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp-cô-độc, rừng cây Kỳ-đà, nước Xá vệ. Bấy giờ, Thế Tôn nói với các Tỳ kheo:</p>
+<p class="viet">“Nếu sắc vô thường mà có thường, thì sắc này không nên có bệnh, có khổ, và đối với sắc cũng không nên có những sự mong cầu phải như thế này hay không như thế này. Vì sắc là vô thường, nên đối với sắc có bệnh, có khổ sanh ra, và cũng không thể mong để được như thế này hay không như thế này. Ðối với thọ, tưởng, hành, thức cũng lại như vậy.</p>
+<p class="viet">“Tỳ kheo, ý ngươi nghĩ sao? Sắc là thường hay là vô thường?”</p>
+<p class="viet">Các Tỳ kheo bạch Phật:</p>
+<p class="viet">“Thế Tôn, là vô thường.”</p>
+<p class="viet">Này các Tỳ kheo:</p>
+<p class="viet">“Vô thường có phải là khổ?”</p>
+<p class="viet">Các Tỳ kheo bạch Phật:</p>
+<p class="viet">“Thế Tôn, là khổ.”</p>
+<p class="viet">Này các Tỳ kheo:</p>
+<p class="viet">“Nếu vô thường, khổ là pháp biến dịch, vậy Thánh đệ tử ở trong đó có thấy là ngã, khác ngã, hay ở trong nhau không?”</p>
+<p class="viet">Các Tỳ kheo bạch Phật:</p>
+<p class="viet">“Thế tôn, không.”</p>
+<p class="viet">“Ðối với thọ, tưởng, hành, thức lại cũng như vậy. Cho nên, Tỳ kheo, những gì thuộc về sắc, hoặc quá khứ, hoặc hiện tại, hoặc vị lai; hoặc trong , hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng chẳng phải ngã, chẳng phải ngã sở, biết như thật. Thọ, tưởng, hành, thức lại cũng như vậy. Ða văn Thánh đệ tử quán chánh xác sắc; khi đã quán sát chánh xác sắc rồi thì sẽ sanh ra nhàm chán, ly dục, không ham thích, giải thoát. Ðối với thọ, tưởng, hành, thức cũng sanh ra nhàm chán, ly dục, không ham thích, giải thoát, biết rằng: ‘Ta, sự sanh đã chấm dứt, phạm hạnh đã lập, những gì cần làm đã làm xong, tự biết không còn tái sanh đời sau nữa.’”</p>
+<p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 86 - T99 0022a07–a24 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa86/vi/tue_sy-thang" target="_blank" rel="noopener">sa86/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+## 10. SA87 - Kinh Khổ (<span class="han">苦</span>)
+
+<div class="kinh"><div class="kinh-head">Sắc là khổ - SA 87 ¶1-6</div><div class="kinh-body">
+<p class="han">如是我聞：一時，佛住舍衛國祇樹給孤獨園。爾時，世尊告諸比丘：「色是苦。若色非是苦者，不應於色有病、有苦生，亦不欲令如是，亦不令不如是。以色是苦，以色是苦故，於色病生，亦得於色欲令如是、不令如是。受、想、行、識亦復如是。比丘！色為常、無常耶？」比丘白佛：「無常。世尊！」「比丘！無常者是苦不？」比丘白佛：「是苦。世尊！」「比丘！若無常、苦，是變易法，多聞聖弟子寧於中見我、異我、相在不？」比丘白佛：「不也，世尊！」「受、想、行、識亦復如是。是故，比丘！諸所有色，若過去、若未來、若現在，若內、若外，若麤、若細，若好、若醜，若遠、若近，彼一切非我、不異我，不相在，如實觀察。受、想、行、識亦復如是。多聞聖弟子於色得解脫，於受、想、行、識得解脫；我說彼解脫生、老、病、死、憂、悲、惱、苦，純大苦聚。」佛說此經已，諸比丘聞佛所說，歡喜奉行。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị ngã văn: nhất thời, Phật trú Xá-vệ quốc Kỳ thụ Cấp Cô Độc viên. Nhĩ thời, Thế Tôn cáo chư Tỳ-kheo: “Sắc thị khổ. Nhược sắc phi thị khổ giả, bất ưng ư sắc hữu bệnh, hữu khổ sanh, diệc bất dục lệnh như thị, diệc bất lệnh bất như thị. Dĩ sắc thị khổ, dĩ sắc thị khổ cố, ư sắc bệnh sanh, diệc đắc ư sắc dục lệnh như thị, bất lệnh như thị. Thọ, tưởng, hành, thức diệc phục như thị. Tỳ-kheo! Sắc vi thường, vô thường da?” Tỳ-kheo bạch Phật: “Vô thường. Thế Tôn!” “Tỳ-kheo! Vô thường giả thị khổ bất?” Tỳ-kheo bạch Phật: “Thị khổ. Thế Tôn!” “Tỳ-kheo! Nhược vô thường, khổ, thị biến dịch pháp, đa văn thánh đệ tử ninh ư trung kiến ngã, dị ngã, tương tại bất?” Tỳ-kheo bạch Phật: “Bất dã, Thế Tôn!” “Thọ, tưởng, hành, thức diệc phục như thị. Thị cố, Tỳ-kheo! Chư sở hữu sắc, nhược quá khứ, nhược vị lai, nhược hiện tại, nhược nội, nhược ngoại, nhược thô, nhược tế, nhược hảo, nhược xú, nhược viễn, nhược cận, bỉ nhất thiết phi ngã, bất dị ngã, bất tương tại, như thực quán sát. Thọ, tưởng, hành, thức diệc phục như thị. Đa văn thánh đệ tử ư sắc đắc giải thoát, ư thọ, tưởng, hành, thức đắc giải thoát; ngã thuyết bỉ giải thoát sanh, lão, bệnh, tử, ưu, bi, não, khổ, thuần đại khổ tụ.” Phật thuyết thử kinh dĩ, chư Tỳ-kheo văn Phật sở thuyết, hoan hỷ phụng hành.</p>
+<p class="viet">Tôi nghe như vầy:</p>
+<p class="viet">Một thời, Phật ở tại vườn Cấp-cô-độc, rừng cây Kỳ-đà, nước Xá vệ. Bấy giờ, Thế Tôn nói với các Tỳ kheo:</p>
+<p class="viet">“Sắc là khổ. Nếu sắc không phải là khổ, thì đối với sắc sẽ không có bệnh, có khổ sanh ra, và cũng không nên muốn như thế này hay không thể như thế này. Vì sắc là khổ, và vì sắc là khổ nên bệnh sanh ra nơi sắc, đối với sắc cũng có thể muốn như thế, hay không khiến như thế. Ðối với thọ, tưởng, hành, thức lại cũng như vậy.</p>
+<p class="viet">“Tỳ kheo, sắc là thường hay là vô thường?”</p>
+<p class="viet">Các Tỳ kheo bạch Phật:</p>
+<p class="viet">“Thế Tôn, là vô thường.”</p>
+<p class="viet">Này các Tỳ kheo:</p>
+<p class="viet">“Vô thường có phải là khổ?”</p>
+<p class="viet">Các Tỳ kheo bạch Phật:</p>
+<p class="viet">“Thế Tôn, là khổ.”</p>
+<p class="viet">Này các Tỳ kheo:</p>
+<p class="viet">“Nếu vô thường, khổ là pháp biến dịch; vậy Ða văn Thánh đệ tử ở trong đó có thấy ngã, khác ngã, hay ở trong nhau không?”</p>
+<p class="viet">Các Tỳ kheo bạch Phật:</p>
+<p class="viet">“Thế Tôn, không.”</p>
+<p class="viet">“Ðối với thọ, tưởng, hành, thức cũng lại như vậy. Cho nên, Tỳ kheo, những gì thuộc về sắc, hoặc quá khứ, hoặc hiện tại, hoặc vị lai; hoặc trong, hoặc ngoài; hoặc thô, hoặc tế; hoặc tốt, hoặc xấu; hoặc xa, hoặc gần; tất cả chúng đều chẳng phải ngã, chẳng phải khác ngã, chẳng ở trong nhau, quán sát như thật. Thọ, tưởng, hàng, thức lại cũng như vậy. Ða văn Thánh đệ tử đối với sắc sẽ được giải thóat, đối với thọ, tưởng, hành, thức sẽ được giải thóat. Ta nói người này sẽ giải thóat sanh, lão, bệnh, tử, ưu, bi, não, khổ, và tụ khổ thuần lớn.”</p>
+<p class="viet">Phật nói Kinh này xong, các Tỳ kheo nghe những gì đức Phật đã dạy, hoan hỷ phụng hành.</p>
+<span class="kinh-cite">SA 87 - T99 0022a26–b13 · Việt: HT. Thích Tuệ Sỹ–Thắng (<a href="https://suttacentral.net/sa87/vi/tue_sy-thang" target="_blank" rel="noopener">sa87/vi/tue_sy-thang</a>)</span>
+</div></div>
+
+## Giải thích
+
+**1. Trói buộc từ bên trong.** SA74: không biết như thật thì tự trói mình vào năm uẩn, đời này sang đời khác.
+
+**2. Đoạn tận gốc.** SA77: dục tham là gốc; đoạn dục tham thì như cây Ta-la bị chặt ngọn, không mọc lại.
+
+**3. Ba cửa tam-muội.** SA80: Không, Vô tướng, Vô sở hữu đi theo thứ tự và đều quy về thấy thức do duyên sanh, vô thường.
+
+## Đối chiếu các tạng
+
+| Kinh (Hán, T99) | Tên Hán | Pāḷi tương đương (SuttaCentral) |
+|---|---|---|
+| SA68 | <span class="han">六入處</span> (lục nhập xứ) | không có kinh Pāḷi tương đương trực tiếp |
+| SA74 | <span class="han">往詣</span> (vãng nghệ) | gần giống: SN22.117 Bandhanasutta, SN22.65 Abhinandamānasutta |
+| SA76 | <span class="han">欲</span> (dục) | gần giống: SN22.119 Dutiyaparipucchitasutta, SN22.118 Paripucchitasutta |
+| SA77 | <span class="han">貪</span> (sanh (1)) | SN22.25 Chandarāgasutta, SN23.9 Chandarāgasutta |
+| SA78 | <span class="han">生</span> (sanh (2)) | SN22.30 Uppādasutta |
+| SA80 | <span class="han">法印</span> (pháp ấn) | không có kinh Pāḷi tương đương trực tiếp |
+| SA82 | <span class="han">竹園</span> (trúc viên) | không có kinh Pāḷi tương đương trực tiếp |
+| SA83 | <span class="han">毗舍利</span> (tỳ-da-ly) | không có kinh Pāḷi tương đương trực tiếp |
+| SA86 | <span class="han">無常</span> (vô thường) | không có kinh Pāḷi tương đương trực tiếp |
+| SA87 | <span class="han">苦</span> (khổ) | không có kinh Pāḷi tương đương trực tiếp |
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Năm uẩn](/tra-cuu/ngu-uan/) · [Tam-muội](/tra-cuu/tam-muoi/) · [Vô ngã](/tra-cuu/vo-nga/) · [Kiêu mạn](/tra-cuu/kieu-man/)
+- **Dịch giả:** HT. Thích Đức Thắng (dịch) · [HT. Thích Tuệ Sỹ](/tra-cuu/thich-tue-sy/) (hiệu đính)
+- **Mục lục:** [Tạp A-hàm](/tap-a-ham/)
+<!-- coverage: SA68 ¶1-7=Thiền tư và sáu nhập xứ | SA74 ¶1-7=Phàm phu trong lưới ma | SA76 ¶1-7=Sắc là vô ngã | SA77 ¶1-3=Như chặt ngọn cây Ta-la | SA78 ¶1-4=Sắc khởi thì khổ khởi | SA80 ¶1-15=Thánh pháp ấn và kiến thanh tịnh | SA82 ¶1-9=Thấy vô thường, khổ nơi năm uẩn | SA83 ¶1-8=Quán chánh xác như thật | SA86 ¶1-6=Vì vô thường nên có bệnh, có khổ | SA87 ¶1-6=Sắc là khổ -->
+
+## Nguồn tham khảo
+
+- Hán: Tạp A-hàm, T99, quyển 3: [CBETA T0099_003](https://cbetaonline.dila.edu.tw/zh/T0099_003)
+- Việt (HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính): [sa68](https://suttacentral.net/sa68/vi/tue_sy-thang) · [sa74](https://suttacentral.net/sa74/vi/tue_sy-thang) · [sa76](https://suttacentral.net/sa76/vi/tue_sy-thang) · [sa77](https://suttacentral.net/sa77/vi/tue_sy-thang) · [sa78](https://suttacentral.net/sa78/vi/tue_sy-thang) · [sa80](https://suttacentral.net/sa80/vi/tue_sy-thang) · [sa82](https://suttacentral.net/sa82/vi/tue_sy-thang) · [sa83](https://suttacentral.net/sa83/vi/tue_sy-thang) · [sa86](https://suttacentral.net/sa86/vi/tue_sy-thang) · [sa87](https://suttacentral.net/sa87/vi/tue_sy-thang)
+- Danh mục kinh tương đương: [sa68](https://suttacentral.net/sa68) · [sa74](https://suttacentral.net/sa74) · [sa76](https://suttacentral.net/sa76) · [sa77](https://suttacentral.net/sa77) · [sa78](https://suttacentral.net/sa78) · [sa80](https://suttacentral.net/sa80) · [sa82](https://suttacentral.net/sa82) · [sa83](https://suttacentral.net/sa83) · [sa86](https://suttacentral.net/sa86) · [sa87](https://suttacentral.net/sa87)
+- Pāḷi tương đương: [sn22.25](https://suttacentral.net/sn22.25) · [sn23.9](https://suttacentral.net/sn23.9) · [sn22.30](https://suttacentral.net/sn22.30)
+- Âm Hán-Việt trong bài do máy chuyển tự (src/gen.py), chưa ghi các âm khác của chữ nhiều âm — cần soát trước khi đăng.

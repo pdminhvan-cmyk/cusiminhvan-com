@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.5.9, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.5.9/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi Giảng về Vật Thực Do Việc Ngâm Nga Các Bài Kệ* (<span class="pali">Gāthābhigīta&shy;bhojana&shy;kathā&shy;pañha</span>). Câu hỏi đối chọi: Phật không nhận vật thực do tụng kệ mà có, nhưng luôn giảng bố thí trước tiên. Nagasena đáp: giảng bố thí là để tâm người nghe mềm lại, như cho trẻ đồ chơi, không phải sự yêu cầu. Ngài phân biệt yêu cầu bằng thân, bằng khẩu, có tội và không tội. Bữa ăn của Kasībhāradvāja bị khước từ vì có được do tranh luận, công kích.

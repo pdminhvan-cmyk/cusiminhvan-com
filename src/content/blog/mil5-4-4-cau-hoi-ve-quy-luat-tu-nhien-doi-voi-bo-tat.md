@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.4.4, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.4.4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Quy Luật Tự Nhiên đối với Đức Bồ Tát* (<span class="pali">Bodhisatta&shy;dhammatā&shy;pañha</span>). Câu hỏi đối chọi: cha mẹ của Bồ Tát đã được xác định từ trước, sao ở cõi Tusita Ngài còn quán xét gia tộc? Nāgasena đáp: Ngài quán xét xem cha mẹ ấy thuộc dòng Sát-đế-lỵ hay Bà-la-môn; như thương nhân, voi chúa, thuyền trưởng, thầy thuốc đều xem trước điều chưa đến.

@@ -16,6 +16,7 @@ faq:
   - { q: "MA73 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, MA73 tương đương AN8.64 (Gayāsīsasutta, Tăng Chi Bộ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 18, kinh số 73 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.64 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">天經</span> <span class="hanviet-inline">(thiên kinh)</span> (*Kinh Thiên*). Phật kể lại thời chưa giác ngộ: Ngài tu từng nấc, mỗi lần thêm một điều biết về chư Thiên, đủ **tám hành** mới nói chắc là đã chứng đạo. Kinh đầu quyển 18, phẩm Trường Thọ Vương.

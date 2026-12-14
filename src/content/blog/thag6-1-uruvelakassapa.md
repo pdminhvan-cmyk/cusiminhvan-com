@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 6.1 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag6.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag6.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Uruvelakassapa, đạo sĩ bện tóc thờ lửa, kể lại sự ganh tị và ngã mạn khi thấy thần thông của đức Phật, lời quở trách của bậc Điều Ngự, rồi việc buông bỏ danh vọng để xuất gia và chứng các thắng trí.

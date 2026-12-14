@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja221 đến ja230). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-02b.htm; Pāḷi Mahāsaṅgīti ja221 đến ja230 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Y Ca-sa, Ja 221-230* (<span class="pali">Kāsāvavagga</span>). Phẩm thứ tám của Nhóm Hai Kệ Ngôn, mỗi chuyện hai bài kệ. Phẩm mở bằng hai bài kệ về người xứng và không xứng với y ca-sa, rồi qua lời thầy Pārāsariya về gieo nhân gặt quả, bốn đức tính của khỉ chúa, lời khen sự kham nhẫn, người bị cuốn theo dục vọng không thuốc chữa, và kết bằng hai chuyện kẻ khoe binh lực.

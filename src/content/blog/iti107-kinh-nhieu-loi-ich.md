@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 107 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti107"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Nhiều Lợi Ích* (<span class="pali">Bahukārasutta</span>). Đức Phật dạy gia chủ và Tỷ-kheo đều lợi ích cho nhau; "Phạm hạnh này được sống, do tương duyên với nhau, với mục đích vượt qua dòng nước mạnh, đoạn tận khổ đau."

@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn13-hero-v1.webp"
 heroAlt: "Các du sĩ ngoại đạo tóc búi chất vấn các Tỳ-kheo trong vườn — Đại kinh Khổ uẩn, MN13"
 source: "SuttaCentral — MN 13 (Mahādukkhakkhandhasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Xá-vệ](/tra-cuu/savatthi/), vườn [Cấp Cô Độc](/tra-cuu/anathapindika/), một số Tỷ-kheo buổi sáng ghé vườn các du sĩ ngoại đạo; nhóm này nói họ cũng dạy sự [hiểu biết hoàn toàn](/tra-cuu/parinna/) về dục, sắc, thọ như Sa-môn Gotama, vậy khác nhau chỗ nào? Các Tỷ-kheo không đáp, về thưa [Đức Phật](/tra-cuu/duc-phat/). Ngài dạy hỏi ngược lại — [vị ngọt, sự nguy hiểm và sự xuất ly](/tra-cuu/assada-adinava-nissarana/) của dục, của sắc, của thọ — vì ngoài [Như Lai](/tra-cuu/nhu-lai/) và đệ tử không ai đáp trọn. Rồi Ngài tự giảng: vị ngọt của dục là lạc hỷ do năm pháp tăng trưởng dục, còn nguy hiểm là **tám mối** từ nhọc nhằn mưu sinh, tranh đoạt, chiến trận đến cực hình và đọa xứ; vị ngọt của sắc là nhan sắc thiếu nữ mười lăm, mười sáu tuổi, còn nguy hiểm là **sáu cảnh** già, bệnh, tử thi đến xương thành bột; vị ngọt của thọ là lạc của bốn [thiền](/tra-cuu/thien-jhana/) không nghĩ hại ai, còn nguy hiểm là thọ [vô thường](/tra-cuu/vo-thuong/), khổ, biến hoại. Với cả ba, xuất ly là điều phục và đoạn trừ dục tham; chỉ ai tuệ tri đủ ba mặt mới tự liễu tri và giúp người khác liễu tri.

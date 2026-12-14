@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe3). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Sự Xác Định Kinh (phần 1)* (<span class="pali">Sutt&shy;ādhiṭṭhāna</span>). Lãnh Vực Thứ Ba xác định kinh theo pháp làm gốc. Phần đầu này gồm sáu pháp: tham, sân, si và vô tham, vô sân, vô si, mỗi pháp có câu kệ và đoạn kinh, được diễn giải theo nguyên nhân, hệ quả và quả báo; rồi các thiện căn phổ biến.

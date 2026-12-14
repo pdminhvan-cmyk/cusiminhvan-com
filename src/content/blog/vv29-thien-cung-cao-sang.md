@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 29 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv29/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv29/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv29"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Cao Sang* (<span class="pali">Uḷāravimānavatthu</span>). Nàng kể: "tôi đã là con dâu ở gia đình có giới hạnh xấu xa. Tôi ở giữa những người không có đức tin, bỏn xẻn." Nàng dâng bánh cho vị khất thực, và "mẹ chồng của tôi đã đánh tôi bằng cái chày". Nàng sanh lên cõi Ba Mươi Ba.

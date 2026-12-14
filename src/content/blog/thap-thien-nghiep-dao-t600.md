@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-thap-thien-hero-v3.webp"
 heroAlt: "Kinh Thập Thiện Nghiệp Đạo — chữ Hán 十善業道, nhãn Đại Thừa"
 source: "CBETA, T15, no. 600 (Thật-xoa-nan-đà dịch) · Bản Việt Linh Sơn Pháp Bảo Đại Tạng Kinh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kinh Thập Thiện Nghiệp Đạo được ngài **Thật-xoa-nan-đà** (<span class="han">實叉難陀</span>, Śikṣānanda) dịch vào đời Đường. Đức Phật nói kinh trong cung điện của Long vương Ta-kiệt-la, chỉ cho Long vương thấy: mọi hình sắc đẹp xấu khác nhau đều **do tâm tạo nghiệp** mà ra. Rồi Ngài nêu **một pháp** dứt được khổ các đường ác: ngày đêm nhớ nghĩ, quán xét điều lành, không để một chút điều bất thiện xen vào. Pháp lành ấy chính là **mười nghiệp thiện**. Bài trích phần mở đầu, định nghĩa mười nghiệp thiện, quả báo của việc không sát sinh, và ví dụ kết: mười nghiệp thiện là **mặt đất** cho mọi quả vị nương vào.

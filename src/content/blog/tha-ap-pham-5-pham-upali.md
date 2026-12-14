@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap43 đến tha-ap52, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap43 đến tha-ap52 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap43 đến tha-ap52"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Upāli (Tha-ap 43-52)* (<span class="pali">Upālivagga</span>). Phẩm thứ năm của phần Trưởng Lão (Upālivagga), gồm 10 ký sự (Tha-ap 43-52): Bhāgineyya-Upāli ngợi ca trí tuệ đức Phật, Soṇa xây đường kinh hành và giảng đường, Bhaddiya Kāḷigodhāputta dâng ghế bành vàng, Sanniṭṭhāpaka dâng thảm cỏ và trái cây, Pañcahatthiya dâng năm bó sen, các vị dâng mái che hoa, giường, đường kinh hành, cùng ký sự dài của Subhadda và Cunda.

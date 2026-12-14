@@ -14,6 +14,7 @@ faq:
   - { q: "Phẩm Quán nhân duyên có phủ nhận duyên khởi không?", a: "Không. Phẩm này phủ nhận cách hiểu duyên như những thực thể có tự tánh sinh ra quả. Chính vì các pháp nương duyên nên không có tự tánh; đó là nền tảng cho câu kệ nổi tiếng ở phẩm 24." }
 source: "CBETA, T30, no. 1564 (Bồ-tát Long Thọ tạo, Thanh Mục thích, Ngài Cưu-ma-la-thập dịch) · Bản Việt Thiền sư Nhất Hạnh (langmai.org) · Phạn văn GRETIL"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">八不</span> <span class="hanviet-inline">(bát bất)</span> Trung luận mở đầu bằng bài kệ đảnh lễ đức Phật, bậc đã dạy nhân duyên với tám chữ không: không sinh, không diệt, không thường, không đoạn, không một, không khác, không đến, không đi. Phẩm 1 sau đó xét bốn cách sinh và bốn loại duyên, cho thấy không cách nào đứng vững nếu các pháp có tự tánh. Kết luận của phẩm: các pháp vô sinh, vì chúng duyên sinh.

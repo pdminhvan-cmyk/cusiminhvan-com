@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 1.2 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Luật tạng Pāli (Kd 1), Mahāvastu, Udānavarga 33 và các bản Hán T 210, T 212, T 213." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Giác Ngộ thứ hai* (<span class="pali">Dutiyabodhisutta</span>). Canh giữa đêm, Đức Phật quán [duyên khởi](/tra-cuu/duyen-khoi/) theo chiều đoạn diệt: "Do cái này không có mặt, cái kia không hiện hữu. Do cái này diệt, cái kia diệt."

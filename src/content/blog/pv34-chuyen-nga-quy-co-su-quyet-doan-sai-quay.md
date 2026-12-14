@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 34 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv34/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv34/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv34"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ có sự Quyết Đoán Sái Quấy* (<span class="pali">Kūṭavinicchayikapetavatthu</span>). Ngạ quỷ đeo tràng hoa, "chói sáng tựa như màu sắc của mặt trời", có mười ngàn thiếu nữ hầu, nhưng "tự mình rứt ra rồi ngấu nghiến các miếng thịt lưng của mình". Nhân xưa: "tôi đã cư xử bằng sự đâm thọc và lời nói dối", và khi ra trước tập thể xét xử thì "đã hành xử theo điều sai trái."

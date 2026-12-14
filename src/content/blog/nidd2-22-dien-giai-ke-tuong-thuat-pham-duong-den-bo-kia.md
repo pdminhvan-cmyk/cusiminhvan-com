@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd22). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd22"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Kệ Tường Thuật Phẩm Đường Đến Bờ Kia* (<span class="pali">Pārāyanā&shy;nugīti&shy;gāthā&shy;niddesa</span>). Bài thứ mười tám của Tiểu Diễn Giải giảng phần cuối Phẩm Đường Đến Bờ Kia (Snp 5.19). Trưởng lão Piṅgiya trở về kể lại cho thầy Bāvarī, ca ngợi đức Phật, giải thích vì sao dù già yếu ông vẫn không sống xa Ngài, và nhận lời dạy giải thoát bằng đức tin.

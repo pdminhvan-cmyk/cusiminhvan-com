@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma102-hero-v1.webp"
 heroAlt: "Người chăn bò cầm roi giữ đàn bò bên ruộng lúa — ảnh dụ canh giữ ý niệm trong Kinh Niệm, MA102"
 source: "SuttaCentral — MA 102 (念經, Trung A-hàm 102, quyển 25, phẩm Nhân), Taishō T26 no.26 tr. 0589a12–0590a23; bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Xá-vệ](/tra-cuu/savatthi/), rừng [Thắng Lâm](/tra-cuu/ky-vien/) vườn [Cấp Cô Độc](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) kể lại kinh nghiệm **khi còn là [Bồ-tát](/tra-cuu/bo-tat/)**: Ngài chia mọi [suy niệm](/tra-cuu/suy-tam/) làm **hai phần** — một bên là ba niệm bất thiện (niệm dục, niệm nhuế, niệm hại), một bên là ba niệm thiện (niệm vô dục, vô nhuế, vô hại). Với bất thiện niệm, hễ nó khởi lên là Ngài **biết ngay** nó hại mình, hại người, hại cả hai, diệt trí tuệ, không tới [Niết-bàn](/tra-cuu/niet-ban/) rồi **đoạn trừ** — chặn như người chăn bò cầm roi giữ bò mùa lúa trổ; với thiện niệm thì để yên mà khởi, chỉ khi [hý luận](/tra-cuu/hy-luan-papanca/) quá nhiều làm thân mệt mới gom tâm cho định. Từ nền tâm an ấy, Ngài chứng **bốn [thiền](/tra-cuu/thien-jhana/)** rồi hướng tới **lậu tận**, thấy như thật [Bốn Thánh Đế](/tra-cuu/tu-dieu-de/). Kinh khép lại bằng ảnh dụ đoàn nai: kẻ ác bít đường an mở đường hiểm, còn Như Lai mở lại con đường [Thánh đạo Tám ngành](/tra-cuu/bat-chanh-dao/).

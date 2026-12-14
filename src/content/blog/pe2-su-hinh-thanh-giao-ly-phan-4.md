@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe2). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe2"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Sự Hình Thành Giáo Lý (phần 4)* (<span class="pali">Sāsana&shy;paṭṭhāna</span>). Phần cuối của Lãnh Vực Thứ Nhì nêu các loại Kinh còn lại: quả thành tựu và phi quả thành tựu, lời nói của Ta và của vị khác, xác định chúng sanh và xác định pháp, ca tụng, điều được cho phép và bị từ khước, rồi kết bằng các kệ tóm lược.

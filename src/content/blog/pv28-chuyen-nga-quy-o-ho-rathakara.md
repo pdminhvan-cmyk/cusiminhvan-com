@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 28 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv28/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv28/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv28"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ ở Hồ Rathakāra* (<span class="pali">Rathakārapetivatthu</span>). Một chàng trai thấy nàng tiên một mình trong cung điện "có cây cột bằng ngọc bích" giữa hồ sen, muốn cùng nàng vui sướng. Nàng đáp: "Chàng hãy tạo nghiệp đưa đến cảm thọ ở nơi này". Chàng hứa, làm theo, và "đã được sanh lên cộng trú với nàng ấy."

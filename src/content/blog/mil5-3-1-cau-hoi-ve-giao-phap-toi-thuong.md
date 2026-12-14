@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.3.1, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.3.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Giáo Pháp Tối Thượng* (<span class="pali">Seṭṭha&shy;dhamma&shy;pañha</span>). Câu hỏi mở đầu Phẩm Đã Bị Giải Tán: Pháp là tối thượng, nhưng cư sĩ Nhập Lưu vẫn đảnh lễ tỳ khưu phàm nhân. Nāgasena kể hai mươi pháp tạo thành Sa-môn, các lý do cư sĩ nên kính lễ, và ví dụ vị vua vẫn lễ vị thầy cũ.

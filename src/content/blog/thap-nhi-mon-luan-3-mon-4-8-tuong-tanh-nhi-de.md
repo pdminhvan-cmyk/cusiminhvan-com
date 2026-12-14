@@ -15,6 +15,7 @@ faq:
   - { q: "Nếu mọi pháp đều không thì Tứ đế còn không?", a: "Môn 8 nêu đúng câu hỏi này và trả lời bằng hai đế: thế đế và đệ nhất nghĩa đế. Luận cho rằng chính vì các pháp không có tánh cố định nên mới có sinh diệt, khổ, tập, diệt, đạo." }
 source: "CBETA, T30, no. 1568 (Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Nhất Chân (phapthihoi.org)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">見有變異相，諸法無有性</span> <span class="hanviet-inline">(kiến hữu biến dị tướng, chư pháp vô hữu tính)</span> Năm môn giữa của luận chuyển từ nhân quả sang *tướng* và *tánh*. Các tướng sinh trụ diệt không tự đứng được; vật thay đổi nên không có tánh cố định. Khi bị hỏi như vậy thì Tứ đế còn không, luận đáp bằng hai đế.

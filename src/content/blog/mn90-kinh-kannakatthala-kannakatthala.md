@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn90-hero-v1.webp"
 heroAlt: "Vua Pasenadi ngồi hỏi Đức Phật trong vườn Lộc Uyển Kaṇṇakatthala — Kinh Kaṇṇakatthala, MN90"
 source: "SuttaCentral — MN 90 (Kaṇṇakatthalasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại vườn Lộc Uyển Kaṇṇakatthala gần Ujuññā, [vua Pasenadi](/tra-cuu/pasenadi/) nước Kosala đến yết kiến [Đức Phật](/tra-cuu/duc-phat/) và lần lượt hỏi **bốn điều**. Một, về **nhất thiết trí**: có người đồn Phật bảo "chẳng ai toàn tri toàn kiến"; Phật đính chính — Ngài chỉ nói không ai biết và thấy tất cả *trong một lúc*. Hai, về **sự thanh tịnh của bốn giai cấp**: Phật dạy phàm ai có đủ **năm tinh cần chi** (tín, ít bệnh, không gian trá, tinh tấn, trí tuệ) thì đều có thể tu, và nếu tinh cần chân chánh thì giải thoát không hề khác nhau — như lửa nhen từ các loại củi vẫn là một thứ lửa. Ba và bốn, về **chư Thiên** và **Phạm thiên** có trở lại cõi này hay không: tùy tâm còn hay hết não hại. Giữa buổi, [tôn giả Ānanda](/tra-cuu/ananda/) đỡ lời, bẻ gãy câu gạn của tướng quân Viḍūḍabha bằng hình ảnh vua không sao thấy nổi [chư Thiên cõi Đao Lợi](/tra-cuu/tavatimsa/). Nghe xong, vua hoan hỷ cáo từ.

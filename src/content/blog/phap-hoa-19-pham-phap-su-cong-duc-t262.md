@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-19-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 19/28 - chữ Hán 法師功德品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">法師功德品</span> <span class="hanviet-inline">(Pháp Sư Công Đức phẩm)</span> nói về người "pháp sư" theo nghĩa rộng - ai thọ trì, đọc, tụng, giải nói, biên chép kinh - và công đức của họ nơi sáu căn: mắt, tai, mũi, lưỡi, thân, ý đều thanh tịnh. Đọc kỹ thì đây là bức tranh của một con người đã được chuyển hóa: thấy, nghe, nói, nghĩ mà không bị nhiễm ô.

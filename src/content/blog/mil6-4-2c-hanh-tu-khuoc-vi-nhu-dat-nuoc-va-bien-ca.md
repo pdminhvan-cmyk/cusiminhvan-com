@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.4.2, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.4.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh Từ Khước Ví Như Đất, Nước và Biển Cả (Phần 3)* (<span class="pali">Dhutaṅga&shy;pañha</span>). Nāgasena đưa ra một chuỗi dài ví dụ: với người muốn thanh tịnh, hạnh từ khước như đất làm chỗ đứng, như nước rửa bợn nhơ, như chốn nương nhờ cho người sợ già chết, như dòng sông cuốn trôi phiền não, như biển cả chứa ngọc quý. Ngài kết luận hạnh từ khước xua đi khổ đau, ái luyến, sân si, và là nơi bậc Thánh nương tựa.

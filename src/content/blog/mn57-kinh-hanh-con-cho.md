@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn57-hero-v1.webp"
 heroAlt: "Lõa thể Seniya ngồi như con chó trước Đức Phật tại Haliddavasana — Kinh Hạnh Con Chó, MN57"
 source: "SuttaCentral — MN 57 (Kukkuravatika Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Haliddavasana](/tra-cuu/haliddavasana/), xứ Koliya, [Puṇṇa](/tra-cuu/puna-koliyaputta/) (hành trì hạnh con bò) và lõa thể [Seniya](/tra-cuu/seniya/) (hành trì hạnh con chó) cùng đến gặp [Đức Phật](/tra-cuu/duc-phat/). Puṇṇa hỏi ba lần về sanh thú của Seniya — Phật miễn cưỡng trả lời: hạnh con chó thành tựu thì sanh cộng trú với loài chó, không thành tựu thì sanh địa ngục; còn nếu giữ hạnh với tà kiến "nhờ đây sẽ sanh làm chư Thiên" thì đi đến một trong hai sanh thú: địa ngục hay bàng sanh. Seniya khóc — không phải vì lời Phật, mà vì chính mình đã giữ hạnh ấy lâu ngày — rồi hỏi về Puṇṇa và được trả lời tương tự về hạnh con bò. Đến lượt Puṇṇa khóc, và ông thỉnh Phật thuyết pháp để cả hai từ bỏ hạnh của mình. Phật giảng **bốn loại nghiệp**: nghiệp đen, nghiệp trắng, nghiệp đen-trắng, và nghiệp không đen không trắng đưa đến đoạn tận nghiệp. Puṇṇa quy y cư sĩ; Seniya xin xuất gia và — không bao lâu sau thọ giới — chứng đắc [A-la-hán](/tra-cuu/a-la-han/).

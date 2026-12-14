@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-vien-giac-03-hero-v1.webp"
 heroAlt: "Kinh Viên Giác phần 3/12 - chữ Hán 普眼章, cảnh thiên nhiên tĩnh lặng, nhãn Đại Thừa"
 source: "CBETA, T17, no. 842 (Phật-đà-đa-la dịch) · Bản Việt HT. Thích Thanh Từ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">普眼章</span> <span class="hanviet-inline">(Phổ Nhãn chương)</span> Chương thực hành cụ thể nhất từ đầu kinh. Bồ-tát Phổ Nhãn xin một lộ trình cho người mới học. Phật dạy: giữ giới, ngồi yên nơi tĩnh lặng, quán thân này do đất, nước, lửa, gió hợp lại; tâm chỉ là bóng duyên theo sáu trần. Thấy rõ như vậy thì như mài gương, bụi hết thì sáng hiện.

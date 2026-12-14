@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 155–156 (Mahādhanaseṭṭhiputtavatthu)
 heroImage: "/images/posts/phap-cu-155-156-tuoi-tre-khong-tu-ve-gia-heo-hon-hero-v1.webp"
 heroAlt: "Pháp Cú 155–156 — con cò già ủ rũ đứng bên hồ cạn nước, không còn tôm cá"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Đại Phú, con một chưởng khố ở [Ba-la-nại](/tra-cuu/ba-la-nai/), thừa kế gia sản hai lần tám trăm triệu nhưng chỉ biết hát xướng và rượu chè. Phung phí sạch cả hai bên nội ngoại, về già anh dắt vợ cầm mảnh sành đi ăn xin. Thấy cảnh ấy, [Đức Phật](/tra-cuu/duc-phat/) nói với [Tôn giả A-nan](/tra-cuu/ananda/) bài kệ Pháp Cú 155–156: **lúc trẻ không phạm hạnh, không gom của, về già chỉ còn héo hon như con cò bên hồ cạn cá, như cây cung gãy nằm than tiếc ngày qua.**

@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn94-hero-v1.webp"
 heroAlt: "Tôn giả Udena đang kinh hành, Bà-la-môn Ghoṭamukha chắp tay đứng một bên trong rừng xoài Khemiya — Kinh Ghoṭamukha, MN94"
 source: "SuttaCentral — MN 94 (Ghoṭamukhasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Bārāṇasī (Ba-la-nại)](/tra-cuu/ba-la-nai/), trong rừng xoài Khemiya, Bà-la-môn [Ghoṭamukha](/tra-cuu/ghotamukha/) gặp [Tôn giả Udena](/tra-cuu/udena/) đang kinh hành và buông một câu thẳng thừng: "không có một sự xuất gia đúng pháp". Đáng chú ý, kinh này không do [Đức Phật](/tra-cuu/duc-phat/) giảng — lúc ấy Ngài đã nhập [Niết-bàn](/tra-cuu/niet-ban/) — mà do một vị đệ tử giảng lại. Udena không tranh luận, chỉ phân ra **bốn hạng người**: tự hành khổ mình, hành khổ người, hành khổ cả hai, và hạng không hành khổ ai. Ghoṭamukha chỉ ưng hạng thứ tư, nên Udena nêu thêm **hai hội chúng** và hỏi hạng ấy thường thấy ở đâu; chính Ghoṭamukha tự nhận: ở hội chúng xuất gia. Bị lời của mình dồn lại, ông rút lại câu nói ban đầu, thừa nhận có xuất gia đúng pháp, rồi xin giảng rộng. Udena mô tả hạng thứ tư bằng cả một lộ trình từ nghe pháp, [giữ giới](/tra-cuu/kho-hanh/), [bốn thiền](/tra-cuu/thien-jhana/) đến [tam minh](/tra-cuu/tam-minh/) và giải thoát. Ghoṭamukha tán thán, xin [quy y](/tra-cuu/tam-quy/) và cúng dường, nhưng Udena hướng ông quy y Phật và cúng dường [chúng Tăng](/tra-cuu/tang-gia/).

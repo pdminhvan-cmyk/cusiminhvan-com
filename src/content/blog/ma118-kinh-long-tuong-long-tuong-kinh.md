@@ -16,6 +16,7 @@ faq:
   - { q: "MA118 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral: AN6.43 (Tăng Chi Bộ) và Thag15.2 (Trưởng Lão Tăng Kệ). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 29, kinh số 118 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">龍象經</span> <span class="hanviet-inline">(long tượng kinh)</span> (*Kinh Long Tượng*). Voi chúa của vua Ba-tư-nặc lội qua sông, người đời trầm trồ "rồng trong loài rồng". Phật dạy: ai không hại bằng thân, miệng, ý mới là **rồng** (<span class="han">龍</span> <span class="hanviet-inline">(long)</span>). Tôn giả Ô-đà-di nói bài tụng ví Phật như con rồng.

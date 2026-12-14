@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 60 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 60." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv60/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv60"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung Long Tượng* (<span class="pali">Paṭhamanāgavimānavatthu</span>). Câu đáp: "Được tịnh tín, tôi đã tự tay cúng dâng ở ngôi bảo tháp của bậc Đại Ẩn Sĩ Kassapa chỉ có tám bông hoa đã bị đánh rơi."

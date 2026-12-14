@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja351 đến ja355). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-05.htm; Pāḷi Mahāsaṅgīti ja351 đến ja355 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Bông Tai Ngọc Ma-ni, Ja 351-355* (<span class="pali">Maṇikuṇḍalavagga</span>). Nửa đầu phẩm thứ nhất của Nhóm Năm Kệ Ngôn. Năm chuyện đều xoay quanh sầu muộn: vị vua mất hết của cải vẫn không bực bội, chàng Sujāta cho bò chết ăn cỏ để cha tỉnh ngộ, lời thầy Pārāsariya "chớ làm việc ác", gia đình không than khóc khi người thân chết (Con Rắn), và vua Ghata giải thích vì sao không sầu muộn.

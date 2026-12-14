@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 97 (Sāriputtattheravatthu); Chú giải Ph
 heroImage: "/images/posts/phap-cu-97-bac-toi-thuong-biet-phap-vo-vi-hero-v1.webp"
 heroAlt: "Pháp Cú 97 — Tôn giả Xá-lợi-phất an nhiên trước Đức Phật tại Kỳ Viên"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Đức Phật hỏi [Tôn giả Xá-lợi-phất](/tra-cuu/thich-minh-chau/) có tin rằng tín lực dẫn đến bất tử không; Ngài đáp rằng với pháp mình đã tự chứng thì không còn cần tin theo ai. Các Tỳ-kheo tưởng đó là lời bất kính, nhưng [Đức Phật](/tra-cuu/duc-phat/) xác nhận đấy mới là bậc tối thượng — và nói **Pháp Cú 97**, một bài kệ mà từng chữ nghe như chê (không cả tin, vô ơn, cắt đứt) nhưng thật ra là lời khen cao nhất cho bậc [A-la-hán](/tra-cuu/a-la-han/).

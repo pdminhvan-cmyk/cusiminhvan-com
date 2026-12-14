@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne18). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne18"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phân Tích Cách Truyền Đạt Bằng Sự Thiết Yếu* (<span class="pali">Parikkhāra&shy;hāra&shy;vibhaṅga</span>). Cách truyền đạt thứ mười lăm (parikkhārahāra) tìm cái làm cho một pháp sanh ra. Cẩm Nang phân biệt nhân (riêng, tự thân, bên trong) với duyên (chung, từ bên ngoài, trợ giúp) qua ví dụ mầm cây, sữa đông, cây đèn; áp vào vô minh tiềm ẩn và xâm nhập, chuỗi giới định tuệ giải thoát, và mười hai chi duyên khởi.

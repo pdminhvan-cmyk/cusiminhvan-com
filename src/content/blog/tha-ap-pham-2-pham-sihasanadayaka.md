@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap13 đến tha-ap22, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap13 đến tha-ap22 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap13 đến tha-ap22"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Sīhāsanadāyaka (Tha-ap 13-22)* (<span class="pali">Sīhāsaniyavagga</span>). Phẩm thứ hai (Sīhāsaniyavagga) của phần Trưởng Lão, gồm 10 ký sự (Tha-ap 13-22): Sīhāsanadāyaka dâng bảo tọa sư tử, Ekatthambhika dâng một cây cột trụ, Nanda dâng tấm vải lanh, Cullapanthaka dâng lọng hoa sen, Piḷindivaccha cúng dường bảo tháp, Rāhula lắp gương soi, Upasena dâng lọng kết hoa, Raṭṭhapāla dâng voi báu và xây tu viện, Sopāka dâng chỗ ngồi bằng hoa và Sumaṅgala thỉnh đức Phật về nhà dâng bữa ăn.

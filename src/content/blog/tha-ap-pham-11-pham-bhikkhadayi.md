@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap103 đến tha-ap112, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap103 đến tha-ap112 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap103 đến tha-ap112"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Bhikkhādāyī (Tha-ap 103-112)* (<span class="pali">Bhikkhadāyivagga</span>). Phẩm thứ mười một của phần Trưởng Lão (Bhikkhadāyivagga), gồm 10 ký sự ngắn (Tha-ap 103-112): muỗng thức ăn, suy tưởng về trí tuệ đức Phật, hai người làm tràng hoa, hoa nhài ở chân Phật, nước hắt lên không trung, quạt sậy, bảo tọa sư tử, củ biḷālī và phấn hoa.

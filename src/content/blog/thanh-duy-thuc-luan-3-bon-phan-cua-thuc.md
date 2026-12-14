@@ -15,6 +15,7 @@ faq:
   - { q: "Thuyết ba phần lấy từ đâu?", a: "Luận dẫn bài kệ trong Tập lượng luận: tướng tợ cảnh là sở lượng, tướng năng thủ và tự chứng là năng lượng và lượng quả, ba phần thể không khác." }
 source: "CBETA, T31, no. 1585 (Hộ Pháp v.v. tạo, Ngài Huyền Trang dịch); bản Việt HT. Thích Thiện Siêu (PDF phapthihoi.org)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">心、心所四分合成，具所、能緣，無無窮過</span> <span class="hanviet-inline">(tâm, tâm sở tứ phần hợp thành, cụ sở, năng duyên, vô vô cùng quá)</span> Ở quyển 2, *Thành duy thức luận* phân tích mỗi tâm, tâm sở thành ba phần rồi bốn phần, để trả lời câu hỏi: cái biết tự biết mình bằng cách nào?

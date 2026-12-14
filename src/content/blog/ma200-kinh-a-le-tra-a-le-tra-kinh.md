@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma200-hero-v1.webp"
 heroAlt: "Người bắt rắn dùng gậy sắt đè đầu con rắn lớn trong rừng hoang — Kinh A-lê-tra, MA200"
 source: "SuttaCentral — Trung A-hàm 200 (阿梨吒經, A-lê-tra kinh), Hán dịch Cù-đàm Tăng-già-đề-bà (T26, tr. 763a–766b) + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Xá-vệ](/tra-cuu/savatthi/), [rừng Thắng lâm](/tra-cuu/ky-vien/) (vườn [Cấp cô độc](/tra-cuu/anathapindika/)), [Tỳ-kheo](/tra-cuu/tang-gia/) [A-lê-tra](/tra-cuu/arittha/) — xưa làm nghề điều phục chim ưng — ôm ác kiến: "hành dục không bị chướng ngại". Chúng Tăng khiển trách ba lần không được, bèn bạch [Phật](/tra-cuu/duc-phat/). Thế Tôn cho gọi A-lê-tra, gạn hỏi, rồi nhắc lại **tám ảnh dụ về dục** (xương khô, miếng thịt… rắn độc) và quở ông "tiếp thọ nghĩa văn điên đảo". Từ đó Ngài dạy hai ví dụ trứ danh: **bắt rắn** — học pháp mà nắm sai thì như túm lưng rắn, bị cắn; **chiếc bè** — pháp để vượt qua, qua sông rồi phải bỏ, nên "pháp còn phải xả, huống là phi pháp". Phần sau Ngài mổ xẻ **sáu kiến xứ**, bốn trường hợp sợ hãi "nhân bên trong / bên ngoài", quán năm uẩn [vô ngã](/tra-cuu/vo-nga/), đặt **năm tên** bậc giải thoát (băng hào, vượt hào, phá thành, không cửa, gương Thánh trí tuệ), bác lời vu Ngài chủ trương [đoạn diệt](/tra-cuu/than-nga/), và khép bằng **năm hạng** hành giả trong "pháp khéo giảng".

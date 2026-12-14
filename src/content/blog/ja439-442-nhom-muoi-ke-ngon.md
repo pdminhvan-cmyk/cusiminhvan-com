@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja439 đến ja442). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-10.htm; Pāḷi Mahāsaṅgīti ja439 đến ja442 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Mười Kệ Ngôn, Ja 439-442* (<span class="pali">Dasakanipāta</span>). Phần đầu Nhóm Mười Kệ Ngôn, 46 bài kệ. Kẻ không nghe lời người thương mình mang bánh xe quay trên đầu; ẩn sĩ Kaṇha xin bốn ân huệ không giận, không sân, không tham, không ái; bốn vị vua bàn thế nào là Sa-môn; và đôi dép cúng dường cứu Saṅkha giữa biển.

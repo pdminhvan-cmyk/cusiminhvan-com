@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-20-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 20/28 - chữ Hán 常不輕菩薩品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">常不輕菩薩品</span> <span class="hanviet-inline">(Thường Bất Khinh Bồ-tát phẩm)</span> kể chuyện một tỳ-kheo trong thời tượng pháp, gặp ai cũng lễ lạy và nói: "Tôi rất kính quý vị, không dám khinh mạn, vì quý vị đều tu đạo Bồ-tát, sẽ thành Phật." Bị mắng, bị ném đá, ngài vẫn nói câu ấy. Đức Phật cho biết vị đó chính là tiền thân Ngài. Đây là phẩm dễ thực hành nhất của Pháp Hoa: kính người, nhẫn nhục, không đáp trả.

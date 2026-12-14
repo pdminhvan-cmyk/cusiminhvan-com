@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 91 (Mahākassapattheravatthu); Chú giải 
 heroImage: "/images/posts/phap-cu-91-bac-chanh-niem-nhu-thien-nga-roi-ao-hero-v1.webp"
 heroAlt: "Pháp Cú 91 — đàn thiên nga cất cánh rời mặt ao, biểu tượng cho bậc chánh niệm không đắm trú xứ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trưởng lão Đại Ca-diếp giặt y nên ở lại [Vương Xá](/tra-cuu/vuong-xa/) thay vì theo chúng Tăng lên đường, khiến các tỳ-kheo dè bỉu rằng Ngài còn vướng bà con và của cúng dường. [Đức Phật](/tra-cuu/duc-phat/) dạy sự thật ngược lại: Ca-diếp ở lại vì vâng lệnh Ngài, lòng không hề dính mắc vào thí chủ hay trú xứ. Rồi Ngài nói kệ Pháp Cú 91: **bậc chánh niệm luôn tinh cần, không đắm vào nơi chốn nào, buông mọi chỗ ở lại sau lưng như con thiên nga rời khỏi mặt ao.**

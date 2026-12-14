@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap213 đến tha-ap222, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap213 đến tha-ap222 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap213 đến tha-ap222"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Hatthi (Tha-ap 213-222)* (<span class="pali">Hatthivagga</span>). Phẩm thứ hai mươi hai của phần Trưởng Lão (Hatthivagga), gồm 10 ký sự (Tha-ap 213-222): dâng voi, đôi dép, nghe giảng Chân Lý, đảnh lễ y phấn tảo, hào quang đức Phật, tưởng niệm dưới cội Assattha, quạt lá cọ, vải choàng trải đường, bơ lỏng cho vị Sa-môn bệnh và đường kinh hành che sậy.

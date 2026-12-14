@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 4.15 có kinh tương đương không?", a: "Theo /api/parallels: bản Hán T 198 Nghĩa Túc Kinh." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp4.15"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Uế Hạnh của Bản Thân* (<span class="pali">Attadaṇḍasutta</span>). Hai mươi bài kệ. "Sự sợ hãi sanh lên do uế hạnh của bản thân." Đức Thế Tôn kể: "Ta đã nhìn thấy mũi tên khó thể nhìn thấy đã được cắm sâu vào trái tim".

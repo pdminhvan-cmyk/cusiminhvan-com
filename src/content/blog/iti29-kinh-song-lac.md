@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 29 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti29"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Sống Lạc* (<span class="pali">Sukhavihārasutta</span>). Kinh là mặt ngược của Iti 28: "Hộ trì các căn và tiết độ trong ăn uống."

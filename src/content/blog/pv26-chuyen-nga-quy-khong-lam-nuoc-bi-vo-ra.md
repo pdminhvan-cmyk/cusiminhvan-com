@@ -15,6 +15,7 @@ faq:
   - { q: "Pv 26 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (pv26/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral pv26/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral pv26"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Chuyện Ngạ Quỷ Không Làm Nước Bị Vỡ Ra* (<span class="pali">Abhijjamānapetavatthu</span>). Một ngạ quỷ đi trên sông Gaṅgā mà "không làm (mặt) nước bị vỡ ra". Quan đại thần Koliya bố thí bánh, thức ăn và hai xấp vải qua tay người thợ cạo, thì "ngay lập tức (các vật thí) được thấy ở (cơ thể của) ngạ quỷ." Phần sau tả các ngạ quỷ đói và lời tự thú của những người nữ từng bỏn xẻn.

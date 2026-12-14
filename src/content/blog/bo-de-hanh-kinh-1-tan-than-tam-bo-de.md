@@ -15,6 +15,7 @@ faq:
   - { q: "Vì sao ví tâm Bồ-đề với cây không bao giờ hết quả?", a: "Vì cây chuối cho quả xong thì thân tàn, còn các điều thiện khác cũng cạn khi đã cho quả. Theo cả bản Phạn và bản Hán, cây tâm Bồ-đề thì luôn sinh quả mà không cùng tận." }
 source: "CBETA, T32, no. 1662 (Thiên Tức Tai dịch) - bản dịch của site; tụng Phạn GRETIL; bản Việt HT. Trí Siêu (thichtrisieu.org)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">菩提心樹而清淨，恒生勝果而不盡</span> <span class="hanviet-inline">(Bồ-đề tâm thụ nhi thanh tịnh, hằng sinh thắng quả nhi bất tận)</span> Phẩm đầu *Bồ-đề hành kinh* tán thán tâm Bồ-đề: như ánh chớp giữa đêm, như cây không bao giờ hết quả, và chia làm tâm nguyện với tâm hành.

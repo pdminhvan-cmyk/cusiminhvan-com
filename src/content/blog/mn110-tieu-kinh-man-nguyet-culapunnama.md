@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn110-hero-v1.webp"
 heroAlt: "Đức Phật ngồi giữa trời đêm trăng rằm, chúng Tỷ-kheo vây quanh yên lặng — Tiểu Kinh Mãn Nguyệt, MN110"
 source: "SuttaCentral — MN 110 (Cūḷapuṇṇamasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trong một đêm [Bố-tát](/tra-cuu/uposatha/) trăng rằm tại [Sāvatthī](/tra-cuu/savatthi/), giữa chúng Tỷ-kheo đang ngồi yên lặng ngoài trời, [Đức Phật](/tra-cuu/duc-phat/) đặt một câu hỏi lạ: người bất chánh có nhận ra được người bất chánh, hay người chơn chánh không? Ngài tự đáp là *không thể* — rồi dựng lên chân dung [người bất chánh và bậc chân nhân](/tra-cuu/sappurisa/) qua đúng **tám phương diện** giống nhau: pháp nền, bạn hữu, ý nghĩ, mưu tính, lời nói, việc làm, quan điểm, và cách [bố thí](/tra-cuu/nghiep/). Người bất chánh hội đủ tám mặt xấu nên chết đi rơi vào địa ngục hay bàng sanh; bậc chân nhân hội đủ tám mặt lành nên sanh vào "đại tánh" của chư Thiên hay loài Người. Điểm bất ngờ nằm ở chỗ khởi đầu: chỉ người đã chơn chánh mới đủ mắt nhận ra cả người lành lẫn người dữ.

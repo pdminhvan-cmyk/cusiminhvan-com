@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd5). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Kinh Nhóm Tám về Tối Thắng* (<span class="pali">Paramaṭṭhaka&shy;sutta&shy;niddesa</span>). Bài diễn giải thứ năm đi qua tám câu kệ của Kinh Nhóm Tám về Tối Thắng (Snp 4.5). Kinh chỉ ra cơ chế của tranh luận: coi quan điểm mình là cao nhất, xem người khác là thấp, nương tựa vào cái thấy, cái nghe, giới và phận sự. Vị tỳ khưu được dạy buông cả sự nương tựa ấy.

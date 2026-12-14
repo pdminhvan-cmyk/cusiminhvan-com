@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma105-hero-v1.webp"
 heroAlt: "Một Tỳ-kheo lúc xế chiều rời chỗ ngồi thiền đến đảnh lễ Đức Phật trong rừng Thắng Lâm — Kinh Nguyện, Trung A-hàm 105"
 source: "SuttaCentral — MA 105 願經 (Taishō T26, tr. 595c12–596b07) · Việt: HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">願經</span> <span class="hanviet-inline">(nguyện kinh)</span> — **Trung A-hàm 105**, bản Hán tạng tương đương [MN6 - Kinh Ước Nguyện](/blog/mn6-kinh-uoc-nguyen-akankheyya/). Tại [Xá-vệ](/tra-cuu/savatthi/), trong rừng Thắng Lâm ([Kỳ-viên](/tra-cuu/ky-vien/)) của ông [Cấp Cô Độc](/tra-cuu/anathapindika/), một [Tỳ-kheo](/tra-cuu/tang-gia/) sống một mình thầm mong [Đức Phật](/tra-cuu/duc-phat/) đoái hoài, thăm hỏi và thuyết pháp cho mình. Nhân vị ấy đi đến, Phật nói với cả chúng **mười hai điều một Tỳ-kheo có thể ước nguyện** — từ chuyện rất đời (được Thế Tôn để mắt, thân tộc nhờ mình mà sanh [cõi trời](/tra-cuu/niet-ban/), thí chủ được phước lớn), qua sức kham nhẫn và làm chủ tâm, lên [bốn Thiền](/tra-cuu/thien-jhana/), ba Thánh quả ([Dự lưu](/tra-cuu/du-luu/), Nhứt Lai, Bất Lai), tới các thắng trí và lậu tận ([A-la-hán](/tra-cuu/a-la-han/)). Sau **mỗi** điều mong, Phật lặp đúng một điệp khúc bốn phần: *thành tựu giới Cụ túc · không phế bỏ thiền định · thành tựu quán hạnh · ở nơi không tịnh*. Và kinh khép lại bằng một kết đặc biệt: chính vị Tỳ-kheo mở đầu, vâng lời tu tập, **chứng quả A-la-hán**.

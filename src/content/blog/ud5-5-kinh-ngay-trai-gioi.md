@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 5.5 có kinh tương đương không?", a: "Theo SuttaCentral: Tăng Chi Bộ 8.19 (Pahārāda) và 8.20 (Uposatha), Luật tạng Cūḷavagga phần Đình chỉ Uposatha, bài kệ trong Trưởng Lão Tăng Kệ 6.13, bản Hán T212, T213 và Udānavarga 6." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud5.5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Ngày Trai Giới* (<span class="pali">Uposathasutta</span>). Đức Phật nói: "Này Ananda, hội chứng không thanh tịnh". Ngài dạy: "biển lớn chỉ có một vị là vị mặn. Cũng vậy, này các Tỷ-kheo, pháp này cũng chỉ có một vị là vị giải thoát". Lời cảm hứng: "Che kín, trời có mưa, Mở rộng, trời không mưa".

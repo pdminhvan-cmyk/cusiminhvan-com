@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.1.7, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.1.7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Chướng Ngại của Sự Chứng Ngộ* (<span class="pali">Abhi&shy;samay&shy;antarāya&shy;kara&shy;pañha</span>). Câu hỏi thứ bảy Phẩm Đức Phật: người phạm tội cực nặng khi còn tại gia, xuất gia mà không biết, không hối hận, có chứng ngộ được không? Nagasena: không, vì điều kiện chứng ngộ đã bị cắt đứt, như hạt giống trên đá cứng; việc ác dù làm không biết vẫn là chướng ngại, như độc dược ăn nhầm vẫn lấy mạng.

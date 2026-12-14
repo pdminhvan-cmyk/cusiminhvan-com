@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 25 (Cūḷapanthakavatthu); Chú giải Ph�
 heroImage: "/images/posts/phap-cu-25-nguoi-tri-tu-xay-hon-dao-hero-v1.webp"
 heroAlt: "Pháp Cú 25 — một tỳ-kheo toạ thiền an nhiên, biểu tượng cho người trí nhờ nỗ lực tự xây hòn đảo nước lũ không cuốn trôi"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Cūḷapanthaka bị xem là người chậm lụt nhất Tăng đoàn — suốt bốn tháng không học thuộc nổi một bài kệ, đến mức bị chính anh ruột định cho hoàn tục. [Đức Phật](/tra-cuu/duc-phat/) giữ ông lại, trao một **tấm vải trắng** và dạy ông vừa lau vừa niệm "trừ bụi". Khi tấm vải sạch dần hoá cáu bẩn, ông chợt thấy **các hành là [vô thường](/tra-cuu/vo-thuong/)** — và từ cửa ngõ ấy, ông chứng [A-la-hán](/tra-cuu/a-la-han/). Nhân chuyện này, Ngài nói kệ Pháp Cú 25: **nhờ nỗ lực, không phóng dật, tự điều và chế ngự, người trí tự xây cho mình một hòn đảo mà nước lũ không sao cuốn trôi.**

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd15). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd15"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Kinh Uế Hạnh của Bản Thân* (<span class="pali">Attadaṇḍa&shy;sutta&shy;niddesa</span>). Bài diễn giải thứ mười lăm đi qua các câu kệ của Kinh Uế Hạnh của Bản Thân (Snp 4.15). Đây là một trong số ít kinh đức Phật kể về cảm xúc của chính Ngài trước khi xuất gia: sợ hãi khi thấy loài người tranh giành, thấy thế giới không có cốt lõi. Từ đó Ngài nêu các phẩm chất của bậc hiền trí.

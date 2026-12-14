@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 44-45 (Pathavikathāpasutapañcasatabhikkhu
 heroImage: "/images/posts/phap-cu-44-45-tuyen-phap-cu-nhu-nguoi-kheo-hai-hoa-hero-v1.webp"
 heroAlt: "Pháp Cú 44-45 — bàn tay người tu khẽ nâng một đóa sen giữa mặt đất và trời, như tuyển chọn Pháp cú"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một buổi chiều ở [Kỳ Viên](/tra-cuu/ky-vien/), năm trăm tỳ-kheo vừa đi đường về ngồi bàn sôi nổi về đất đai — chỗ bằng phẳng, chỗ lầy lội, đất đen đất đỏ. [Đức Phật](/tra-cuu/duc-phat/) bước vào, nhẹ nhàng xoay câu chuyện: đó mới là đất bên ngoài, còn **mảnh đất tâm bên trong** mới là chỗ các ông phải chỉnh trang. Rồi Ngài nói hai câu kệ Pháp Cú 44-45 theo lối hỏi–đáp: ai chinh phục được quả đất này, cõi Dạ-ma và thiên giới, ai khéo giảng Pháp cú như người hái hoa? — **chính bậc hữu học** làm được điều ấy.

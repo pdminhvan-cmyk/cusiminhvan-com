@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap8/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap8/vi/indacanda; Pāḷi Mahāsaṅgīti tha-ap8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Ký Sự về Trưởng Lão Upāli* (<span class="pali">Upālittherāpadāna</span>). Ký sự của Tôn giả Upāli (Tha-ap 8, BJT 446-600), vị được đức Phật xếp đứng đầu về trì Luật. Thời đức Phật Padumuttara, Ngài là Bà-la-môn Sujāta, dâng tu viện Sobhana và ước nguyện làm vị đứng đầu về Luật. Ký sự còn kể nghiệp hai kiếp trước (hoàng tử Candana công kích đức Phật Devala) khiến Ngài sinh làm thợ cạo, ví dụ "thành phố Giáo Pháp", và lời khuyên chớ thù nghịch với Giáo Pháp.

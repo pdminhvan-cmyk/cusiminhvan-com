@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne37). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne37"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Sự Hình Thành Giáo Pháp (phần 2)* (<span class="pali">Sāsana&shy;paṭṭhāna</span>). Phần 2 chương 37 (SC ne37:162-320) tiếp tục ví dụ cho kinh liên quan đến thấu triệt (Ud 1.1, lời dạy Ānanda về chuỗi giới đến giải thoát, kệ cắt đứt giận dữ) và kinh liên quan đến bậc Vô Học (tâm như tảng đá, kệ Bāhiya), rồi sáu loại kết hợp, bốn loại nghiệp, và quy tắc diễn giải từng loại kinh.

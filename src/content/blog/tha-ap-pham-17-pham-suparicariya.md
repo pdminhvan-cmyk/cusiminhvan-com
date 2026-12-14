@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap163 đến tha-ap172, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap163 đến tha-ap172 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap163 đến tha-ap172"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Supāricariya (Tha-ap 163-172)* (<span class="pali">Supāricariyavagga</span>). Phẩm thứ mười bảy của phần Trưởng Lão (Supāricariyavagga), gồm 10 ký sự (Tha-ap 163-172): Dạ-xoa vỗ tay phục vụ, hoa kaṇavera rải lên Hội Chúng, trái dừa, cúng dường chỗ đức Phật đứng, lọng hoa kaṇikāra, bơ lỏng, hoa yūthika, tấm vải, tràng hoa dâng Hội Chúng và nhúm hoa năm ngón tay.

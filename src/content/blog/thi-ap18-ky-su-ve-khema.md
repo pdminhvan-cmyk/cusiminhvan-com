@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (thi-ap18/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral thi-ap18/vi/indacanda; Pāḷi Mahāsaṅgīti thi-ap18"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Ký Sự về Khemā* (<span class="pali">Khemātherīapadāna</span>). Ký sự của Trưởng lão ni Khemā (Thi-ap 18, BJT 416-510), vị ni đứng đầu về đại trí tuệ. Thời đức Phật Padumuttara, bà ước nguyện vị thế ấy; qua nhiều đời, bà tu thời đức Phật Vipassī và học thuộc Kinh Đại Duyên thời đức Phật Kassapa. Đời cuối, bà là hoàng hậu của vua Bimbisāra, say mê sắc đẹp; ở Trúc Lâm, bà thấy một thiếu nữ già đi trước mắt, nghe kệ của đức Phật, xuất gia và đắc quả A-la-hán.

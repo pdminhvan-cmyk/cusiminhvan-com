@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 16.3 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag16.3/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag16.3/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Telakāni kể nhiều năm hỏi các Sa-môn, Bà-la-môn mà tâm không yên, như cá mắc câu, bị mũi tên tham ái và tà kiến xuyên ngực, chìm trong hồ bùn. Đức Phật trao Ngài chiếc thang làm bằng Pháp, nói chớ sợ; leo lên lâu đài niệm xứ, Ngài thấy đường, và mối buộc lâu năm được cởi.

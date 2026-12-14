@@ -16,6 +16,7 @@ faq:
   - { q: "Khp 2 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Khp 2 không có kinh tương đương nào, kể cả Trung Bộ (MN) và Trường Bộ (DN), và không có bản Hán." }
 source: "SuttaCentral - Khuddakapāṭha 2 (Pāḷi Mahāsaṅgīti) + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thập Giới* (<span class="pali">Dasasikkhāpada</span>, mười học giới) là bài thứ hai của Tiểu Tụng. Mỗi câu Pāḷi kết bằng cùng một cụm: <span class="pali">veramaṇisikkhāpadaṁ samādiyāmi</span>, tôi xin thọ trì học giới tránh xa điều ấy. Mười giới đi từ không giết hại đến không nhận vàng bạc.

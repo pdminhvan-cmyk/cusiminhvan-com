@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 6.3 có kinh tương đương không?", a: "Theo SuttaCentral: bản Hán T210, T212, T213 và Udānavarga 26; ngoài ra có các bài tương tự xa trong Pháp Cú và Udānavarga 29." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud6.3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Quán Sát* (<span class="pali">Paccavekkhaṇasutta</span>). Đức Phật tự nhìn lại các pháp bất thiện đã đoạn, các pháp thiện đã tu, rồi nói: "Trước có nay không có, Trước không có nay có".

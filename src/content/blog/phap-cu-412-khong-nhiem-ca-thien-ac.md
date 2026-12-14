@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 412 (Revatattheravatthu); Chú giải Pháp C
 heroImage: "/images/posts/phap-cu-412-khong-nhiem-ca-thien-ac-hero-v1.webp"
 heroAlt: "Pháp Cú 412 - Tôn giả Revata giữa khu rừng có nhiều chỗ ở cho chư Tăng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Các Tỳ-kheo khen Tôn giả [Revata](/tra-cuu/revata/) có phước vô lượng; [Đức Phật](/tra-cuu/duc-phat/) dạy Revata đã buông bỏ cả phước lẫn vô phước: **người sống ở đời này không nhiễm cả thiện ác, không sầu, sạch không bụi - Ta gọi Bà-la-môn.**

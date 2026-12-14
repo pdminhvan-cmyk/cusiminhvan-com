@@ -16,6 +16,7 @@ faq:
   - { q: "Khp 3 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Khp 3 không có kinh tương đương nào, kể cả Trung Bộ (MN) và Trường Bộ (DN). Danh sách tương tự xuất hiện trong MN 10 và MN 119 nhưng SuttaCentral không xếp là tương đương." }
 source: "SuttaCentral - Khuddakapāṭha 3 (Pāḷi Mahāsaṅgīti) + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Ba Mươi Hai Phần* (<span class="pali">Dvattiṁsākāra</span>) là bài thứ ba của Tiểu Tụng: chỉ một câu, kể ra ba mươi hai phần của thân, từ tóc đến nước tiểu. Đây là bài tụng cho pháp quán thân, cùng danh sách với Kinh Niệm Xứ nhưng có thêm một phần: não.

@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja541). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/VHoc/34/34-541.htm; Pāḷi Mahāsaṅgīti ja541 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Đức Vua Nimi, Ja 541* (<span class="pali">Nimijātaka</span>). Chuyện thứ tư của Nhóm Lớn, 171 bài kệ. Vua Nimi xứ Videha bố thí và băn khoăn giữa bố thí với Phạm hạnh; Thiên Chủ hiện đến giải đáp. Chư Thiên muốn gặp nhà vua, Mātali đánh Thiên xa xuống rước. Nhà vua xin đi cả hai đường: Mātali chỉ cho vua các địa ngục và nghiệp đã dẫn đến đó, rồi các cung điện của những người bố thí, giữ ngày trai giới. Đến cõi trời, vua từ chối ở lại vì phước ấy do người khác ban, và trở về làm việc thiện.

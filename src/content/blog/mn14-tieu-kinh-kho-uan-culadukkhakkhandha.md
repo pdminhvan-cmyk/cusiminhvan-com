@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn14-hero-v3.webp"
 heroAlt: "Đức Phật giảng cho Mahānāma về vị ngọt và sự nguy hiểm của các dục — Tiểu Kinh Khổ Uẩn, MN14"
 source: "SuttaCentral — MN 14 (Cūḷadukkhakkhandha Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Kapilavatthu](/tra-cuu/kapilavatthu/) (Ca-tỳ-la-vệ), vườn Nigrodha, cư sĩ dòng Thích-ca [Mahānāma](/tra-cuu/mahanama/) thưa với [Đức Phật](/tra-cuu/duc-phat/): con đã hiểu tham–sân–si là cấu uế của tâm, thế mà đôi lúc chúng vẫn chiếm cứ tâm con — pháp nào trong con chưa đoạn trừ? Thế Tôn chỉ ra: chính vì còn một pháp chưa đoạn trừ nên Mahānāma còn sống đời thế tục, còn hưởng dục. Rồi Ngài giảng về **[vị ngọt – sự nguy hiểm – lối ra](/tra-cuu/assada-adinava-nissarana/)** của [các dục](/tra-cuu/kho/): vị ngọt là lạc hỷ do năm dục trưởng dưỡng; sự nguy hiểm gồm **bảy mối thiết thực hiện tại** (nhọc nhằn mưu sinh, làm mà của không đến tay, giữ rồi lại mất của, tranh đoạt, chiến trận, công thành, trộm cướp bị hình phạt) và **một mối đời sau** (ác hạnh đọa địa ngục); còn lối ra là **hỷ lạc do ly dục** — chính Ngài, khi còn là Bồ-tát, cũng chỉ thật sự thoát khỏi dục khi chứng được hỷ lạc ấy. Nửa sau kinh là hồi ức ở [Vương Xá](/tra-cuu/rajagaha/): Thế Tôn vấn nạn các [Ni-kiền tử](/tra-cuu/nigantha-nataputta/) đang khổ hạnh về thuyết "lạc phải đạt nhờ khổ", rồi chứng minh bằng chính sự an trú thuần lạc bảy ngày bảy đêm của mình. Nghe xong, Mahānāma hoan hỷ tín thọ.

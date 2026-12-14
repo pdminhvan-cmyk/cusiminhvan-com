@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 8.5 tương đương kinh nào?", a: "Đây là một đoạn trong DN 16 Kinh Đại Bát-niết-bàn. Site chưa có DN 16. Cùng nhân vật Cunda con người thợ rèn có trong Kinh Tập 1.5, đã liên kết hai chiều." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud8.5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Cunda* (<span class="pali">Cundasutta</span>). Bữa ăn cuối cùng ở nhà thợ rèn Cunda, cơn bệnh nặng trên đường đến [Kusinārā](/tra-cuu/kusinara/), và lời cảm hứng: "Công đức người bố thí, Luôn luôn được tăng trưởng".

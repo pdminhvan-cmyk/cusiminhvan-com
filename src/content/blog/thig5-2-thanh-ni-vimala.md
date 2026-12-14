@@ -15,6 +15,7 @@ faq:
   - { q: "Trạng thái vô tầm là gì?", a: "Bản Việt chú thích trạng thái vô tầm là nhị thiền, ứng với chữ Pali avitakka: tầng thiền đã lắng tầm." }
 source: "SuttaCentral - Therigatha 5.2 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Xưa "tựa như người thợ săn giăng ra bẫy mồi", nay Thánh ni Vimalā "ngồi xuống ở gốc cây, có sự đạt được trạng thái vô tầm (nhị thiền)".

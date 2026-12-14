@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd10). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Câu Hỏi của Thanh Niên Upasīva* (<span class="pali">Upasīva&shy;māṇava&shy;pucchā&shy;niddesa</span>). Bài thứ sáu của Tiểu Diễn Giải giảng các câu hỏi của thanh niên Upasīva (Snp 5.7). Upasīva, vốn thành thạo Vô Sở Hữu Xứ, hỏi chỗ nương tựa để vượt dòng lũ và hỏi về trạng thái của bậc đã giải thoát. Câu trả lời có ví dụ ngọn lửa tắt, một hình ảnh then chốt về Niết bàn.

@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 74 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti74"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Con Trai* (<span class="pali">Puttasutta</span>). Đức Phật nêu ba hạng con trai: "Ưu sanh, tùy sanh, liệt sanh."

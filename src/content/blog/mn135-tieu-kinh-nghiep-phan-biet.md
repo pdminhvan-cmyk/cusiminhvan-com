@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn135-hero-v4.webp"
 heroAlt: "Thanh niên Subha ngồi hỏi Đức Phật trong rừng Kỳ-đà — Tiểu Kinh Nghiệp Phân Biệt, MN135"
 source: "SuttaCentral — MN 135 (Cūḷakammavibhaṅga Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), thanh niên Bà-la-môn [Subha Todeyyaputta](/tra-cuu/subha/) hỏi [Đức Phật](/tra-cuu/duc-phat/): cùng là người, vì sao có kẻ đoản thọ người trường thọ, kẻ nhiều bệnh người ít bệnh, kẻ xấu người đẹp, kẻ ít quyền thế người nhiều quyền thế, kẻ nghèo người giàu, kẻ sinh nhà hạ liệt người sinh nhà cao quý, kẻ kém trí người nhiều trí? Thế Tôn đáp gọn một câu: chúng sinh là [chủ nhân của nghiệp](/tra-cuu/kammassaka/), [nghiệp](/tra-cuu/nghiep/) phân chia chúng sinh thành hạ liệt và cao sang. Subha xin giảng rộng; Thế Tôn nêu đủ **bảy cặp – mười bốn vế**, mỗi vế theo một khuôn: làm nghiệp ấy thì chết đi sinh cõi dữ (hay cõi lành), còn nếu trở lại làm người thì chịu đúng quả tương ứng. Nghe xong, Subha tán thán bằng bốn ảnh dụ và xin quy y [Tam Bảo](/tra-cuu/tam-bao/) trọn đời.

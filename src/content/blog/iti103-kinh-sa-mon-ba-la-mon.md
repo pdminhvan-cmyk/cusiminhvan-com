@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 103 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti103"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Sa-môn Bà-la-môn* (<span class="pali">Samaṇabrāhmaṇasutta</span>). Những Sa-môn, Bà-la-môn không như thật quán tri Bốn đế thì "không được Ta chấp nhận là Sa-môn trong các hàng Sa-môn, hay là Bà-la-môn trong các Bà-la-môn."

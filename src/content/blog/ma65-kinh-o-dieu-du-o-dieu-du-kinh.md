@@ -16,6 +16,7 @@ faq:
   - { q: "MA65 có kinh tương đương không?", a: "Trang /api/parallels của SuttaCentral không ghi kinh tương đương nào cho MA65, kể cả Trung Bộ (MN) và Trường Bộ (DN)." }
 source: "CBETA T26 (Trung A-hàm), quyển 13, kinh số 65 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">烏鳥喻經</span> <span class="hanviet-inline">(ô điểu dụ kinh)</span> (*Kinh Ô Điểu Dụ*). Một bà-la-môn ngồi trong rừng gặp bảy con vật. Sáu con sống bám vào ao cạn, xác chết, đồ nhả ra, hoặc mắng người. Con thứ bảy, đười ươi, sống giữa vườn rừng và không sợ người. Phật giải nghĩa: đó là bảy kiểu [tỳ-kheo](/tra-cuu/khat-thuc/). **Không có kinh tương đương** theo SuttaCentral.

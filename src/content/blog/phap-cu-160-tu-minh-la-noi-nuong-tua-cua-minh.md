@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 160 (Kumārakassapamātuttherivatthu); Chú
 heroImage: "/images/posts/phap-cu-160-tu-minh-la-noi-nuong-tua-cua-minh-hero-v1.webp"
 heroAlt: "Pháp Cú 160 — một hành giả ngồi điều phục tâm mình giữa rừng vắng, tự mình làm nơi nương tựa"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một người mẹ xuất gia khóc ròng suốt mười hai năm vì nhớ đứa con trai cũng đã đi tu. Ngày gặp lại giữa đường, người con cố tình nói lời cứng rắn để cắt đứt sợi dây luyến ái — và chính nhờ buông được sợi dây ấy, bà tự điều phục mình mà chứng [A-la-hán](/tra-cuu/a-la-han/) ngay trong ngày. Khi chư Tăng ca ngợi [Đức Phật](/tra-cuu/duc-phat/) là nơi nương tựa đã cứu hai mẹ con, Ngài nói bài kệ Pháp Cú 160: **tự mình mới là nơi nương tựa của mình — nhờ khéo điều phục chính mình, ta được chỗ nương tựa khó được.**

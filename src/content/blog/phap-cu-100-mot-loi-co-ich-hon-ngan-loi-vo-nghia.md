@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 100 (Tambadāṭhikacoraghātakavatthu); Ch
 heroImage: "/images/posts/phap-cu-100-mot-loi-co-ich-hon-ngan-loi-vo-nghia-hero-v2.webp"
 heroAlt: "Pháp Cú 100 — người đao phủ già ngồi lặng nghe một vị trưởng lão khất thực nói pháp bên mâm cháo sữa"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tambadāṭhika làm đao phủ suốt năm mươi lăm năm, chém đầu gần hai ngàn tên cướp. Về già bị cách chức, đúng hôm ấy [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) đến khất thực; ông cúng dường cháo sữa nhưng tâm cứ rối vì ký ức giết người. Trưởng lão chỉ hỏi một câu — "ông tự ý giết hay bị người khác sai bảo?" — và một lời ấy gỡ được gánh nặng cả đời ông. Ông chết, sinh thiên. Khi chư Tăng thắc mắc, [Đức Phật](/tra-cuu/duc-phat/) nói kệ Pháp Cú 100: **ngàn lời vô nghĩa không bằng một câu có nghĩa, nghe xong lòng được tịnh lạc.**

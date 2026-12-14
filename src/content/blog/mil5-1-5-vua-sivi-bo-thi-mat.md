@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.1.5, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.1.5/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Bố Thí Mắt của Đức Vua Sivi* (<span class="pali">Sivi&shy;rāja&shy;cakkhu&shy;dāna&shy;pañha</span>). Câu hỏi đối chọi giữa chuyện vua Sivi bố thí mắt rồi có thiên nhãn và lời kinh “không có nhân thì không có thiên nhãn”. Nāgasena giải bằng năng lực của sự chân thật (<span class="pali">sacca</span>), với chuyện kỹ nữ làm sông Hằng chảy ngược trước vua Asoka.

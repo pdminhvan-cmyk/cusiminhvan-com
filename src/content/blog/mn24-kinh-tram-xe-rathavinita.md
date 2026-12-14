@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn24-hero-v1.webp"
 heroAlt: "Kinh Trạm Xe — bảy trạm xe nối nhau đưa vua Pasenadi từ Sāvatthī về Sāketa, MN24"
 source: "SuttaCentral — MN 24 (Rathavinīta Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại rừng Andhavana gần [Sāvatthī](/tra-cuu/savatthi/), Tôn giả [Sāriputta](/tra-cuu/sariputta/) tìm gặp Tôn giả Puṇṇa Mantāniputta — vị được chư Tăng đồng phạm hạnh tán thán là bậc thiểu dục, tri túc ngay trước Đức Phật, và được chính Ngài ấn khả. Tôn giả Sāriputta hỏi dồn từng bước: sống phạm hạnh có phải **vì** giới thanh tịnh, vì tâm thanh tịnh, vì kiến thanh tịnh, và cứ thế đủ bảy pháp — Puṇṇa đều đáp "Không phải vậy". Vậy sống phạm hạnh để làm gì — **vì vô thủ trước Bát-niết-bàn**, nhưng chính từng thanh tịnh một cũng không phải là Bát-niết-bàn ấy. Puṇṇa gỡ nghịch lý bằng ví dụ **bảy trạm xe** của vua [Pasenadi](/tra-cuu/pasenadi/): bảy cỗ xe chỉ là phương tiện nối nhau, không cỗ nào là kinh thành, nhưng nhờ cả bảy mà về tới nơi. Cũng vậy, **bảy thanh tịnh** — giới, tâm, kiến, đoạn nghi, đạo phi đạo tri kiến, đạo tri kiến, tri kiến — chỉ là những chặng đưa tới [Niết-bàn](/tra-cuu/niet-ban/). Cuối kinh hai vị mới biết mình vừa đàm đạo với bậc ngang hàng, cùng tùy hỷ lời nhau.

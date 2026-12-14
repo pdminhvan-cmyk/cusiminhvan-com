@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 386 (Aññatarabrāhmaṇavatthu); Chú giả
 heroImage: "/images/posts/phap-cu-386-tu-thien-tru-ly-tran-hero-v1.webp"
 heroAlt: "Pháp Cú 386 - người Bà-la-môn đứng trước Đức Phật hỏi về danh xưng Bà-la-môn"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một người Bà-la-môn nghĩ mình cũng đáng được gọi là Bà-la-môn vì sinh trong dòng ấy. [Đức Phật](/tra-cuu/duc-phat/) dạy: **người tu thiền, trú ly trần, phận sự đã xong, vô lậu, đạt được đích tối thượng - Ta gọi là Bà-la-môn.**

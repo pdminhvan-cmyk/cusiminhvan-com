@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 6 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp6/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp6/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Đức Vua Nimi* (<span class="pali">Nimi&shy;rāja&shy;cariya</span>). Vua Nimi ở Mithilā cho dựng bốn sảnh đường, mỗi sảnh đường có bốn cổng, bố thí y phục, giường ghế, cơm nước cho người và cả thú vật, không ngừng nghỉ. Như người đầy tớ tìm cách làm hài lòng chủ, Bồ-tát tìm mọi việc làm sanh khởi giác ngộ.

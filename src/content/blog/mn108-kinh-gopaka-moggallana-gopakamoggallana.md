@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn108-hero-v1.webp"
 heroAlt: "Tôn giả Ānanda đối thoại với đại thần Vassakāra tại công trường thành Vương Xá — Kinh Gopaka Moggallāna, MN108"
 source: "SuttaCentral — MN 108 (Gopakamoggallāna Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Bài kinh diễn ra khi Thế Tôn vừa [Bát-niết-bàn](/tra-cuu/niet-ban/) không bao lâu, tại [Trúc Lâm](/tra-cuu/veluvana/) thành Vương Xá. Bà-la-môn [Gopaka Moggallāna](/tra-cuu/gopaka-moggallana/) rồi đại thần [Vassakāra](/tra-cuu/vassakara/) hỏi Tôn giả [Ānanda](/tra-cuu/ananda/): có Tỳ-kheo nào sánh bằng Đức Phật, hay được Ngài chỉ định làm người kế vị không? Tôn giả Ānanda đáp: không một ai — vì [Pháp là chỗ nương tựa](/tra-cuu/dhamma-la-cho-nuong-tua/), vận hành qua giới bổn và ngày Bố-tát. Chúng Tăng chỉ cung kính, nương tựa nơi vị hội đủ [mười khả hỷ pháp](/tra-cuu/muoi-kha-hy-phap/). Cuối bài, Tôn giả Ānanda phân biệt thứ thiền Phật tán thán (bốn thiền ly dục) với thứ thiền bị [năm triền cái](/tra-cuu/nam-trien-cai/) chi phối mà Ngài không tán thán.

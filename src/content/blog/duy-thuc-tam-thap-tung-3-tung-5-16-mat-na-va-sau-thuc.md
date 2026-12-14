@@ -14,6 +14,7 @@ faq:
   - { q: "Khi nào ý thức không hiện khởi?", a: "Tụng 16 kể năm trường hợp: sinh vào cõi trời Vô tưởng, hai định vô tâm (vô tưởng định và diệt tận định), ngủ say không mộng và ngất xỉu." }
 source: "CBETA, T31, no. 1586 (Bồ-tát Thế Thân tạo, Ngài Huyền Trang dịch) · Bản Việt HT. Thích Thiện Hoa (anphat.org)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">末那</span> <span class="hanviet-inline">(Mạt-na)</span> Tụng 5-7 mô tả thức năng biến thứ hai: Mạt-na nương A-lại-da, lấy A-lại-da làm ngã, luôn đi cùng bốn phiền não về ngã. Tụng 8-16 mô tả thức năng biến thứ ba: sáu thức nhận biết cảnh, sáu nhóm tâm sở đi kèm, và cách năm thức hiện khởi theo duyên trên nền thức gốc như sóng trên nước.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.2.2, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.2.2/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Người Tại Gia Chứng A-la-hán* (<span class="pali">Khīṇāsava&shy;bhāva&shy;pañha</span>). Câu hỏi thứ hai Phẩm Không Chướng Ngại: người tại gia chứng A-la-hán phải xuất gia trong ngày hoặc viên tịch; nếu không có thầy, không có y bát thì sao? Nagasena: không được tự xuất gia; lỗi không ở quả vị mà ở hình tướng tại gia quá yếu để nâng đỡ quả vị, như cọng cỏ dưới tảng đá.

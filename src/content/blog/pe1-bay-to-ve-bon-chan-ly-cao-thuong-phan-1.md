@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe1). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Bày Tỏ Về Bốn Chân Lý Cao Thượng (phần 1)* (<span class="pali">Peṭak&shy;opadesa: Ariyasacca&shy;ppakāsana</span>). Phần đầu của Lãnh Vực Thứ Nhất nói chánh kiến của vị Thinh Văn sanh từ hai duyên: nghe lời giảng về Chân Lý từ người khác và tác ý đúng đường lối bên trong. Từ đó sách nêu thứ tự tìm hiểu kinh: mười sáu cách truyền đạt, năm phương pháp, mười tám thuật ngữ căn bản, và quy mười tám thuật ngữ về bốn Chân Lý.

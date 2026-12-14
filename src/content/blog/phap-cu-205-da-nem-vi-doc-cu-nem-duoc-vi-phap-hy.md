@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 205 (Tissattheravatthu); Chú giải Pháp 
 heroImage: "/images/posts/phap-cu-205-da-nem-vi-doc-cu-nem-duoc-vi-phap-hy-hero-v1.webp"
 heroAlt: "Pháp Cú 205 — vị Tỳ-kheo ngồi thiền một mình nơi thanh vắng, xa nhóm chư Tăng đang bàn tán"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Khi [Đức Phật](/tra-cuu/duc-phat/) báo bốn tháng nữa sẽ nhập diệt, Tỳ-kheo Tissa không khóc, không túm tụm bàn tán, mà lặng lẽ sống riêng để cố chứng [A-la-hán](/tra-cuu/a-la-han/) khi Thầy còn tại thế. Bị chúng tố là thiếu kính Phật, ông lại được Ngài khen. Pháp Cú 205: **ai đã nếm vị độc cư, vị an tịnh, thì không sợ hãi, không ác, uống được vị hỷ của Pháp.**

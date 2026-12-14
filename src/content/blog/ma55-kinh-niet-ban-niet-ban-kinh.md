@@ -16,6 +16,7 @@ faq:
   - { q: "MA55 thuộc phẩm nào?", a: "MA55 là kinh thứ mười bốn của phẩm Tập tương ưng (習相應品), quyển 10 Trung A-hàm." }
 source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 55 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">涅槃經</span> <span class="hanviet-inline">(niết-bàn kinh)</span> (*Kinh Niết-bàn*). [Đức Phật](/tra-cuu/duc-phat/) dạy: [Niết-bàn](/tra-cuu/niet-ban/) có tập là [giải thoát](/tra-cuu/giai-thoat/), lần ngược qua vô dục, định, hỷ, giữ giới, chánh niệm, tín. Tín có tập là khổ, và khổ đi ngược [mười hai nhân duyên](/tra-cuu/thap-nhi-nhan-duyen/) đến [vô minh](/tra-cuu/vo-minh/). Kinh nối chuỗi [duyên khởi](/tra-cuu/duyen-khoi/) với con đường đến Niết-bàn. **SuttaCentral không ghi kinh tương đương, không có kinh Trung Bộ tương đương.**

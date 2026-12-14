@@ -15,6 +15,7 @@ faq:
   - { q: "Huân tập trong Khởi tín luận là gì?", a: "Huân tập như xông hương vào áo: áo vốn không thơm, xông lâu thì có mùi. Vô minh xông vào chân như nên có tướng nhiễm; chân như xông vào vô minh nên có dụng tịnh. Nhờ vậy cả đường mê lẫn đường tu đều không dứt." }
 source: "CBETA, T32, no. 1666 (Bồ-tát Mã Minh tạo, Ngài Chân Đế dịch) · Việt: Chân Hiền Tâm dịch và giải (thientruclam.info); đoạn huân tập: bản dịch của trang"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">三界虛偽唯心所作</span> <span class="hanviet-inline">(tam giới hư ngụy duy tâm sở tác)</span> Bài này tiếp môn sinh diệt: tâm chuyển thành ý với năm tên, rồi thành ý thức phân biệt sáu trần; cả ba cõi là do tâm tạo. Khi tu, cái diệt là tướng tâm chứ không phải thể tâm. Và cơ chế nối mê với ngộ là huân tập: chân như và vô minh xông ướp lẫn nhau.

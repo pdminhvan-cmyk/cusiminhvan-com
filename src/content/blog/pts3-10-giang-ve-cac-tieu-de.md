@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 3.10 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps3.10/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps3.10/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps3.10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Các Tiêu Đề* (<span class="pali">Mātikā&shy;kathā</span>). Chuyên luận cuối của Phân Tích Đạo giải một danh mục các tiêu đề, mỗi tiêu đề đều đọc qua cùng chuỗi pháp đối trị: thoát ly với ước muốn các dục, không sân độc với sân độc, cho đến Đạo A-la-hán với toàn bộ phiền não. Bộ luận khép lại bằng kệ tóm phẩm Tuệ và kệ ca ngợi cả bộ.

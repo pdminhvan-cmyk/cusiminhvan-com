@@ -16,6 +16,7 @@ faq:
   - { q: "Đạo sĩ bện tóc là ai?", a: "Bản Việt gọi là kẻ bện tóc (Pāli jaṭila), những người tu khổ hạnh để tóc kết, thờ lửa và tắm gội theo nghi lễ để cầu thanh tịnh." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.9"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Những Người Bện Tóc* (<span class="pali">Jaṭilasutta</span>). Các đạo sĩ lặn hụp trong nước lạnh, nghĩ rằng: "Với hành động này, được thanh tịnh". Lời cảm hứng đáp lại: "Thanh tịnh không có nước, Ở đây nhiều người tắm".

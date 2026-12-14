@@ -15,6 +15,7 @@ faq:
   - { q: "Ba canh đêm chứng những gì?", a: "Bản Việt: Vào canh thứ nhất của đêm, họ đã nhớ lại đời sống trước đây. Vào canh giữa của đêm, họ đã làm trong sạch Thiên nhãn. Vào canh cuối của đêm, họ đã phá tan khối đống tăm tối (vô minh)." }
 source: "SuttaCentral - Therigatha 5.11 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Thánh ni Paṭācārā dạy: "Các cô hãy thực hành lời dạy của đức Phật, sau khi làm điều ấy thì không phải hối tiếc"; ba mươi vị Ni kết: "Chúng tôi có ba Minh, không còn lậu hoặc."

@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn23-hero-v1.webp"
 heroAlt: "Người có trí cầm gươm đào gò mối ban đêm phun khói, ban ngày cháy lửa — Kinh Gò Mối, MN23"
 source: "SuttaCentral — MN 23 (Vammikasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Nửa đêm, một vị Thiên hiện xuống rừng Andhavana trao cho Tôn giả Kumāra Kassapa một câu đố lạ: gò mối ban đêm phun khói, ban ngày cháy lửa; một Bà-la-môn bảo người có trí cầm gươm đào, lần lượt moi lên **tám vật** — then cửa, con nhái, đường hai ngã, đồ lọc sữa, con rùa, con dao phay, miếng thịt, và sau cùng là con rắn hổ phải để yên mà đảnh lễ. Vị Thiên dặn chỉ [Đức Phật](/tra-cuu/duc-phat/) mới giải nổi. Sáng sau, Kassapa đem **mười lăm câu hỏi** đến thưa Phật. Thế Tôn giải: gò mối là [tấm thân bốn đại](/tra-cuu/tu-dai/), khói là nghĩ ngợi ban đêm, lửa là việc làm ban ngày; Bà-la-môn là Như Lai, người trí là [bậc hữu học](/tra-cuu/sekha/), gươm là trí tuệ, đào là tinh tấn. Bảy vật đầu là bảy thứ phải đoạn trên đường tu — vô minh, phẫn nộ, nghi hoặc, năm triền cái, [năm thủ uẩn](/tra-cuu/ngu-uan/), năm dục, hỷ tham — riêng vật thứ tám là con rắn hổ, tức [bậc đã diệt lậu hoặc](/tra-cuu/lau-hoac/), thì chớ động tới mà hãy tôn kính.

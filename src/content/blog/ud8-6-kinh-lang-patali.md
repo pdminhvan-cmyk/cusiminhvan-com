@@ -16,6 +16,7 @@ faq:
   - { q: "Bài kệ cuối Ud 8.6 nói gì?", a: "Người đời phải làm cầu, cột bè mới qua được sông; bậc trí đã qua sông. Hình ảnh nói về việc vượt dòng sinh tử." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud8.6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Làng Pāṭali* (<span class="pali">Pāṭaligāmiyasutta</span>). Pháp thoại về giới cho cư sĩ làng Pāṭali, lời báo trước về [Pāṭaliputta](/tra-cuu/pataliputta/), và bài kệ bên sông Hằng: "Bậc trí đã qua sông".

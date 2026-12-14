@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 157 (Bodhirājakumāravatthu); Chú giải 
 heroImage: "/images/posts/phap-cu-157-tu-nga-than-thiet-hay-kheo-bao-ve-minh-hero-v1.webp"
 heroAlt: "Pháp Cú 157 — con chim gỗ chở người thợ mộc cùng vợ con bay vượt khỏi toà lâu đài, thoát khỏi hiểm hoạ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Hoàng tử Bodhi xây xong một toà lâu đài tuyệt đẹp rồi tính giết người thợ mộc để nó không thể dựng cái thứ hai cho ai khác. Người thợ mộc biết trước, âm thầm đẽo một con chim gỗ, chở cả vợ con bay thoát. Nhân chuyện ấy — và nhân việc hoàng tử tuyệt tự vì tiền kiếp buông lung — [Đức Phật](/tra-cuu/duc-phat/) nói kệ Pháp Cú 157: **ai biết thương lấy chính mình thì phải khéo giữ mình, người trí hãy tỉnh thức canh phòng cho được ít nhất một trong ba canh.**

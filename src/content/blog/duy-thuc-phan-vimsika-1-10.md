@@ -17,6 +17,7 @@ faq:
 heroImage: "/images/posts/duy-thuc-phan-vimsika-1-10-hero-v1.webp"
 heroAlt: "Thẻ tiêu đề Duy Thức Nhị Thập Luận từ Phạn văn (1) - Duy Thức từ nguyên bản Phạn, kèm tên luận chữ Devanagari và IAST"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Viṃśikā* mở đầu bằng luận đề “tất cả đây chỉ là liễu biệt” (*vijñapti-mātra*), với ví dụ người mắt bệnh thấy sợi tóc lơ lửng. Người phản bác nêu bốn điều; Thế Thân đáp bằng giấc mộng, ngạ quỷ, địa ngục, rồi giải thích vì sao Đức Phật vẫn nói có các xứ sắc v.v.: đó là lời dạy có dụng ý, dẫn vào nhân vô ngã và pháp vô ngã. Xem thêm [Duy Thức](/tra-cuu/duy-thuc/).

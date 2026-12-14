@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 166 (Attadatthattheravatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-166-cho-bo-be-loi-ich-chinh-minh-hero-v1.webp"
 heroAlt: "Pháp Cú 166 — một vị tỳ-kheo ngồi thiền lặng lẽ dưới gốc cây trong khi chúng Tăng vây quanh Đức Phật"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Khi [Đức Phật](/tra-cuu/duc-phat/) báo bốn tháng nữa Ngài sẽ nhập [Niết-bàn](/tra-cuu/niet-ban/), bảy trăm vị tỳ-kheo chưa chứng đạo quá xúc động, cứ quẩn quanh bên Ngài. Riêng Trưởng lão Attadattha nghĩ khác: cách tôn kính Phật đúng nhất là chứng đạo khi Phật còn tại thế, nên ông lặng lẽ rút lui đi thiền. Bị hiểu lầm, nhưng Phật tán dương ông và nói Pháp Cú 166: **dù lo cho người khác lớn đến đâu cũng chớ bỏ bê lợi ích chân thật của chính mình.**

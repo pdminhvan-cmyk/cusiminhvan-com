@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 23 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv23/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv23/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv23"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Soṇadinnā* (<span class="pali">Soṇadinnāvimānavatthu</span>). Nàng tiên kể: "Người ta đã biết về tôi là ‘Soṇadinnā,’ nữ cư sĩ ở thành Nālandā, được đầy đủ đức tin và giới hạnh, luôn luôn thích thú việc san sẻ." Và "Tôi đã bố thí y phục, vật thực, chỗ nằm ngồi, đèn đuốc, với tâm ý thanh tịnh ở những con người chính trực."

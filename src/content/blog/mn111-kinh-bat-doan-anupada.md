@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn111-hero-v1.webp"
 heroAlt: "Tôn giả Sāriputta an tọa thiền định, soi từng tâm pháp sinh diệt — Kinh Bất Đoạn, MN111"
 source: "SuttaCentral — MN 111 (Anupada Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), Đức Phật đích thân tán thán [Tôn giả Sāriputta](/tra-cuu/sariputta/) là bậc có bảy loại tuệ. Suốt **nửa tháng**, Tôn giả Sāriputta thực hành "**bất đoạn pháp quán**" (<span class="deva" lang="pi-Deva">अनुपदधम्मविपस्सना</span> *anupadadhammavipassanā*) — lần lượt vào **chín bậc an trú** từ [Thiền](/tra-cuu/thien-jhana/) thứ nhất, bốn tầng thiền sắc giới, bốn xứ vô sắc, đến [Diệt thọ tưởng định](/tra-cuu/diet-tho-tuong-dinh/). Ở mỗi bậc, Ngài soi rõ **từng tâm pháp** (như xúc, thọ, tưởng, tư, tâm…) ngay khi chúng khởi lên, an trú, rồi đoạn diệt, thấy rõ "trước không có, nay hiện hữu, rồi tan biến", và vẫn biết "còn có sự giải thoát hơn thế nữa". Đến Diệt thọ tưởng định thì các lậu hoặc đoạn tận, không còn bậc nào cao hơn. Cuối kinh, Phật xác chứng Tôn giả Sāriputta tự tại trong Thánh giới – định – tuệ – giải thoát, là "con chánh tông" của Ngài, người chơn chánh tiếp nối chuyển Pháp luân.

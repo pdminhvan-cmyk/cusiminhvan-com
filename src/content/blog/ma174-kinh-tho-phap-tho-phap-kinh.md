@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma174-hero-v2.webp"
 heroAlt: "Bốn loại thọ pháp và quả báo hiện tại – tương lai — Kinh Thọ Pháp, MA174"
 source: "SuttaCentral — MA 174 (Trung A-hàm 174, Kinh Thọ Pháp I), Hán tạng Taishō T01 no. 26 (0711b19–0712c02) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Xá-vệ](/tra-cuu/savatthi/), trong [rừng Thắng lâm](/tra-cuu/ky-vien/), vườn [Cấp cô độc](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) giảng **bốn loại thọ pháp** (<span class="han">受法</span> — bốn cách lãnh lấy, thọ trì một lối sống), phân theo hai trục: **lạc hay khổ ngay hiện tại** và **quả báo lạc hay khổ về sau**. (1) Hiện tại lạc, tương lai khổ: [Sa-môn](/tra-cuu/sa-mon/), Bà-la-môn buông mình theo dục với người nữ trang điểm — Phật ví như vị thần cây mừng dây leo non, để rồi nó bóp nghẹt cả cây sa-la. (2) Hiện tại khổ, tương lai lạc: người bản tánh nặng tham – sân – si, gắng sống phạm hạnh đến rơi lệ, được sanh cõi trời. (3) Hiện tại khổ, tương lai khổ: lối [khổ hạnh](/tra-cuu/kho-hanh/) lõa hình ép xác, vẫn đọa [địa ngục](/tra-cuu/dia-nguc/). (4) Hiện tại lạc, tương lai lạc: người bản tánh nhẹ tham – sân – si, do lạc do hỷ mà tu, **dứt năm hạ phần kết, nhập [Niết-bàn](/tra-cuu/niet-ban/), không trở lại cõi này**. Bài kinh dạy đừng đo một lối sống bằng cảm giác trước mắt mà bằng quả báo về sau.

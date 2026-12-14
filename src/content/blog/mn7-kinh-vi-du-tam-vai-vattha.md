@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn7-hero-v1.webp"
 heroAlt: "Người thợ nhuộm nhúng tấm vải bên dòng sông, Đức Phật và Bà-la-môn Sundarika — Kinh Ví Dụ Tấm Vải, MN7"
 source: "SuttaCentral — MN 7 (Vatthasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana) của ông [Cấp Cô Độc](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) mở đầu bằng một ví dụ giản dị: tấm vải dơ thì nhuộm màu nào cũng xỉn, tấm vải sạch thì nhuộm màu nào cũng tươi — cũng vậy, tâm cấu uế thì chờ cõi dữ, tâm trong sạch thì chờ cõi lành. Ngài kể đủ **mười sáu [cấu uế của tâm](/tra-cuu/tuy-phien-nao/)** (tham, sân, phẫn, hận, tật đố, man trá, ngã mạn, phóng dật…), vị Tỷ-kheo biết rồi đoạn trừ từng thứ, thành tựu lòng tin bất động nơi [Tam Bảo](/tra-cuu/tam-bao/), sanh hỷ lạc dẫn đến thiền định, biến mãn **từ – bi – hỷ – xả**, rồi giải thoát và được gọi là "người đã tắm rửa với sự tắm rửa nội tâm". Đúng lúc ấy Bà-la-môn [Sundarika Bhāradvāja](/tra-cuu/sundarika-bharadvaja/) hỏi Ngài có đi tắm [sông Bāhukā](/tra-cuu/song-bahuka/) để rửa tội không; Thế Tôn đáp bằng bài kệ: nước sông không rửa sạch ác nghiệp, hãy tắm ngay trong giới hạnh. Nghe xong, vị Bà-la-môn xin xuất gia và về sau chứng [A-la-hán](/tra-cuu/a-la-han/).

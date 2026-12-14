@@ -10,6 +10,7 @@ source: "SuttaCentral — Dhammapada 135 (Uposathikaitthīnaṁvatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-135-gia-chet-lua-mang-song-nhu-chan-bo-lua-bo-hero-v1.webp"
 heroAlt: "Pháp Cú 135 — người chăn bò cầm gậy lùa đàn bò ra bãi cỏ lúc hoàng hôn"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trong một ngày trai giới ở [Xá-vệ](/tra-cuu/savatthi/), năm trăm nữ cư sĩ giữ bát quan trai (tám giới) rồi đến tinh xá. Khi được hỏi giữ giới để mong điều gì, mỗi lớp tuổi trả lời một ước nguyện khác nhau — sinh thiên, thoát quyền chồng, có con, có chồng. [Đức Phật](/tra-cuu/duc-phat/) chỉ cho họ thấy một sự thật nằm dưới mọi ước nguyện ấy: **như người chăn bò cầm gậy lùa bò ra bãi cỏ, già và chết cũng đang lặng lẽ lùa mạng sống của tất cả chúng sinh đi** — đó là bài kệ Pháp Cú 135.

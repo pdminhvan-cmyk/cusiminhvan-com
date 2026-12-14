@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi bản BJT in song ngữ trong cùng PDF (SuttaCentral không có Lãnh Vực VIII). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi BJT in song ngữ trong PDF; SuttaCentral không có Lãnh Vực VIII"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Phân Tích Kinh (phần 2)* (<span class="pali">Sutta&shy;vebhaṅgiya</span>). Bài cuối của Tam Tạng Chỉ Nam: phần còn lại của Lãnh Vực VIII. Phương pháp "ba trình tự" gom bốn hạng người thành ba (hiểu nhanh, hiểu chậm, cần được dẫn dắt) và ô nhiễm thành các nhóm ba quanh ba bất thiện căn; "xoay vần với sự hoan hỷ" gom thành hai (tánh tà kiến, tánh tham ái) quanh vô minh và tham ái, đối lại là chỉ tịnh và minh sát. Sau đó mười tám thuật ngữ căn bản được xếp vào cả ba phương pháp, có tám câu kệ tóm lược, và lời kết sách.

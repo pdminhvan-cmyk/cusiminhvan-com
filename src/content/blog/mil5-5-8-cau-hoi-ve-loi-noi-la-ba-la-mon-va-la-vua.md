@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.5.8, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.5.8/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Lời Nói Là Bà-la-môn và Là Vua* (<span class="pali">Brāhmaṇa&shy;rāja&shy;vāda&shy;pañha</span>). Câu hỏi đối chọi: Phật tự xưng là Bà-la-môn, lại nói với Sela "Ta là vua", trong khi một lần sanh không thể có hai giai cấp. Nagasena đáp: cả hai danh xưng đều theo phẩm chất, không theo dòng dõi. Phật là Bà-la-môn vì đã lánh xa ác pháp, vượt nghi ngờ; là Vua vì cai trị bằng Pháp ở mười ngàn thế giới và giương lọng trắng của giải thoát.

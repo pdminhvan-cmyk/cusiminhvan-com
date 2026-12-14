@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe6). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Tóm Lược Ý Nghĩa Của Kinh (phần 2)* (<span class="pali">Sutt&shy;attha&shy;samuccaya</span>). Phần 2 của lãnh vực thứ sáu giảng chín thuật ngữ bất thiện, nơi mọi điều bất thiện quy tụ: vô minh và hữu ái, ba gốc rễ tham, sân, si, và bốn sự trái khuấy. Sách định nghĩa từng thuật ngữ, phân tích sự trái khuấy theo nền tảng và theo loại, rồi nêu tướng trạng và nền tảng của mỗi thuật ngữ.

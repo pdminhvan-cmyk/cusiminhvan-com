@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja386 đến ja390). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-06.htm; Pāḷi Mahāsaṅgīti ja386 đến ja390 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Vua Senaka, Ja 386-390* (<span class="pali">Senakavagga</span>). Năm chuyện đầu của phẩm thứ hai, khép Nhóm Sáu Kệ Ngôn, 32 bài kệ. Dê chúa chê lừa và vua Senaka ngu dốt; chàng trai bán kim ở làng thợ rèn; hai con heo hỏi đáp về hồ nước không bùn là Giáo Pháp; cua vàng cứu người khỏi rắn và quạ; chim Mayhaka chỉ biết kêu "của tôi".

@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 16 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp16/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp16/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp16"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Con Nai Chúa Ruru* (<span class="pali">Ruru&shy;miga&shy;rāja&shy;cariya</span>). Nai chúa Ruru lông vàng sống bên sông Gaṅgā. Một người bị chủ nợ ép đã gieo mình xuống sông; Ngài lao xuống cứu lúc đêm tối, chỉ xin đừng kể về mình. Người ấy vì của cải dẫn vua đến; vua định bắn kẻ phản bội, nai chúa lấy thân mình xin tha cho y.

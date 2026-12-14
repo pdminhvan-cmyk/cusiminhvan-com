@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 55 có kinh tương đương không?", a: "SuttaCentral không ghi kinh tương đương cho Vv 55." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv55/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv55"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Giữ Cửa* (<span class="pali">Dvarapalavimanavatthu</span>). Lời đáp: "Tuổi thọ một ngàn năm thuộc cõi Trời của tôi là (do) việc đã thưa gởi bằng lời, việc đã vận hành bởi ý". Một trong những chuyện ngắn nhất của phẩm.

@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn133-hero-v1.webp"
 heroAlt: "Tôn giả Đại Ca-chiên-diên giảng rộng bài kệ cho chúng Tỷ-kheo bên suối nước nóng Tapoda — Kinh Đại Ca-chiên-diên Nhất Dạ Hiền Giả, MN133"
 source: "SuttaCentral — MN 133 (Mahākaccānabhaddekaratta Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Rājagaha](/tra-cuu/rajagaha/) (Vương Xá), nơi Tinh xá Tapoda bên suối nước nóng, Tôn giả [Samiddhi](/tra-cuu/samiddhi/) được một thiên thần hỏi: ông có thọ trì **tổng thuyết** và **biệt thuyết** về "Nhất Dạ Hiền Giả" không? Cả hai đều không biết, nên Samiddhi tìm đến [Đức Phật](/tra-cuu/duc-phat/). Phật đọc một bài kệ — đừng truy tìm quá khứ, đừng ước vọng tương lai, chỉ tuệ quán pháp hiện tại, nhiệt tâm ngay hôm nay vì ai biết cái chết ngày mai — rồi đứng dậy vào tịnh xá, **không giải nghĩa rộng**. Các Tỷ-kheo bèn đến thỉnh Tôn giả [Mahākaccāna](/tra-cuu/mahakaccana/) (Đại Ca-chiên-diên). Sau khi trách khéo bằng ảnh dụ "bỏ lõi cây tìm cành lá", Ngài khai triển bài kệ thành **sáu cách quán** — ba thời (quá khứ, tương lai, hiện tại), mỗi thời một vế "rơi vào" và một vế "thoát khỏi" — nhưng quán trên **sáu căn và sáu trần** ([sáu xúc xứ](/tra-cuu/sau-xuc-xu/)) chứ không phải năm uẩn. Nghe lại, Phật ấn khả: Mahākaccāna là bậc đại trí, "Ta cũng giải thích y như vậy".

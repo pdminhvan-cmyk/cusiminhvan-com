@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja546). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/TTPV/34_Ja_III.pdf; Pāḷi Mahāsaṅgīti ja546 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Bậc Sáng Suốt Vidhura (phần 2), Ja 546b* (<span class="pali">Vidhurajātaka</span>). Phần 2 của chuyện thứ tám Nhóm Lớn theo bản Việt (kệ 5662-5798, 137 kệ). Vidhura từ biệt đức vua, cả kinh thành khóc theo; Dạ-xoa Puṇṇaka mang ông đi trên lưng ngựa, đến núi Kāḷāgiri định giết để lấy trái tim. Vidhura hỏi cho biết sự thật rồi giảng nguyên tắc của người đạo đức, và Puṇṇaka đổi ý. Ở cõi rồng, Vidhura trả lời long vương và hoàng hậu; họ hiểu "Trí tuệ thật sự là trái tim của các bậc sáng suốt", và Vidhura được đưa về kinh thành trong niềm vui.

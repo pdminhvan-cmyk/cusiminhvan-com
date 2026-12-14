@@ -16,6 +16,7 @@ faq:
   - { q: "MA42 tương đương kinh Pāḷi nào?", a: "Theo SuttaCentral, MA42 tương đương đầy đủ với AN11.1 và AN10.1 (Kimatthiyasutta). Không có kinh Trung Bộ tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 10, kinh số 42 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN11.1, AN10.1 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">何義經</span> <span class="hanviet-inline">(hà nghĩa kinh)</span> (*Kinh Hà Nghĩa*) mở đầu phẩm Tập tương ưng. [A-nan](/tra-cuu/ananda/) hỏi [Đức Phật](/tra-cuu/duc-phat/) giữ giới để làm gì. Ngài trả lời từng bậc, từ [trì giới](/tra-cuu/tri-gioi/) đến không hối hận, hân hoan, hỷ, an chỉ, lạc, định, thấy như thật, [yếm ly](/tra-cuu/yem-ly/), vô dục và [giải thoát](/tra-cuu/giai-thoat/). Kinh tương đương AN11.1 và AN10.1; **không có kinh Trung Bộ tương đương**.

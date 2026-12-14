@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 1.8 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Tạp A-hàm 1072 (T 99), Biệt dịch Tạp A-hàm (T 100) 11, Tăng Nhất A-hàm 35.10, T 212.34 và Udānavarga 33." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.8"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Saṅgāmaji* (<span class="pali">Saṅgāmajisutta</span>). Người vợ cũ ba lần nói: "Này Sa-môn, hãy nuôi dưỡng tôi và đứa con nhỏ!" Tôn giả Saṅgāmaji vẫn im lặng. Lời cảm hứng: "Không hoan hỷ, nàng đến, Không sầu muộn, nàng đi".

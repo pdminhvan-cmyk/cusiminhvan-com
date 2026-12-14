@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.2.7, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.2.7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Quản Trị Hội Chúng Tỳ Khưu* (<span class="pali">Bhikkhu&shy;saṅgha&shy;pariharaṇa&shy;pañha</span>). Câu hỏi đối chọi giữa lời “Như Lai không nghĩ sẽ quản trị hội chúng” và lời tiên báo Phật Metteyya “sẽ quản trị hội chúng như Ta”. Nāgasena phân biệt ngôn ngữ quy ước với ý nghĩa tuyệt đối, dùng ví dụ đại địa và đám mây mưa.

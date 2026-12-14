@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 5 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Gièm Pha* (<span class="pali">Makkhasutta</span>). Kinh thứ năm theo khuôn "từ bỏ một pháp". Pháp cần bỏ là gièm pha: "Gièm pha, này các Tỷ kheo, là một pháp các Thầy hãy từ bỏ."

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap483 đến tha-ap492, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap483 đến tha-ap492 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap483 đến tha-ap492"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Paṁsukūla (Tha-ap 483-492)* (<span class="pali">Paṁsukūlavagga</span>). Phẩm thứ bốn mươi chín của phần Trưởng Lão (Paṁsukūlavagga), gồm 10 ký sự (Tha-ap 483-492): đảnh lễ y phấn tảo, tưởng niệm đức Phật, củ sen, ngợi ca trí tuệ, trầm hương, xá-lợi, bảo tháp cát, con rùa đưa Phật qua sông, Dhammaruci và mái che hoa sālā.

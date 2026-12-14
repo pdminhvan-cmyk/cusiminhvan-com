@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn147-hero-v1.webp"
 heroAlt: "Đức Phật ngồi trên chỗ đã soạn sẵn dưới gốc cây trong rừng Andhavana, Tôn giả Rāhula ngồi một bên chắp tay nghe, chư Thiên mờ ảo đứng giữa các thân cây — Tiểu Kinh Giáo Giới La-hầu-la, MN147"
 source: "SuttaCentral — MN 147 (Cūḷarāhulovāda Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong lúc độc cư, [Đức Phật](/tra-cuu/duc-phat/) thấy rằng các pháp làm chín muồi sự giải thoát nơi Tôn giả [Rāhula](/tra-cuu/rahula/) (La-hầu-la) đã chín, và quyết định dẫn Rāhula đi xa hơn, đến sự đoạn tận các lậu hoặc. Sau bữa ăn, Ngài bảo Rāhula cầm toạ cụ theo mình vào rừng Andhavana, và nhiều ngàn chư Thiên cũng đi theo. Dưới một gốc cây, Thế Tôn hỏi Rāhula **ba câu hỏi** — là thường hay [vô thường](/tra-cuu/vo-thuong/), là khổ hay lạc, có hợp lý chăng khi xem là "của tôi, là tôi, tự ngã của tôi" — lần lượt cho **sáu căn**, mỗi căn **năm phần** (căn, cảnh, thức, xúc, và thọ-tưởng-hành-thức do xúc ấy làm duyên), tức **ba mươi đối tượng**; lần nào Rāhula cũng đáp: vô thường, khổ, thưa không. Thế Tôn kết rằng thấy như vậy, vị Thánh đệ tử nhàm chán (yếm ly) tất cả những thứ ấy, do yếm ly mà ly tham, do ly tham mà giải thoát, và biết mình đã giải thoát. Ngay trong lúc bài kinh được giảng, tâm Rāhula giải thoát khỏi các lậu hoặc, không còn chấp thủ — tức chứng quả [A-la-hán](/tra-cuu/a-la-han/) — và hàng ngàn chư Thiên khởi pháp nhãn: phàm cái gì có tánh sanh khởi thì đều có tánh đoạn diệt.

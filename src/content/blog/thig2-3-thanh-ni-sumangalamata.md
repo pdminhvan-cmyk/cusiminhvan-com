@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 2.3 có kinh tương đương không?", a: "Không. /api/parallels của SuttaCentral không ghi bài tương đương nào cho Thig 2.3." }
 source: "SuttaCentral - Therīgāthā 2.3 (Pāḷi Mahāsaṅgīti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Kệ Thánh ni Sumaṅgalamātā là tiếng reo của người được ra khỏi việc nhà: "Lành thay, tôi đã được giải thoát khỏi cái chày", rồi ngồi gốc cây thốt lên "Ôi, an lạc thay!"

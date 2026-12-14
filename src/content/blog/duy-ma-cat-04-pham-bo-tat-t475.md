@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-duy-ma-cat-04-hero-v1.webp"
 heroAlt: "Kinh Duy-Ma-Cật phần 4/13 - chữ Hán 菩薩品, nhãn Đại Thừa"
 source: "CBETA, T14, no. 475 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Duy Lực"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">菩薩品</span> <span class="hanviet-inline">(Bồ Tát phẩm)</span> tiếp mạch [phẩm 3](/blog/duy-ma-cat-03-pham-de-tu-t475/): lần này đến lượt các vị Bồ-tát từ chối đi thăm bệnh. Bài trích ba câu chuyện: đạo tràng ở đâu, ngọn đèn Vô Tận Đăng, và một bữa bố thí "bình đẳng" cho người ăn xin nghèo nhất thành.

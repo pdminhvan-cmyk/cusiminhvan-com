@@ -16,6 +16,7 @@ faq:
   - { q: "Snp 5.5 có kinh tương đương không?", a: "Theo /api/parallels: chỉ có các đoạn giải thích trong Cūḷaniddesa, không có kinh tương đương trọn bài." }
 source: "Tam Tạng Pali - Việt tập 29 (Pali Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp5.5"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Mettagū* (<span class="pali">Mettagūsutta</span>). Mười hai bài kệ. "Các khổ phát khởi đều có căn nguyên là mầm tái sanh". Lối ra: "ngươi hãy xua đi sự vui thích, sự chấp chặt, và sự nhận thức ở các điều này; không nên trụ lại ở hữu."

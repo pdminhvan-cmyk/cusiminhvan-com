@@ -16,6 +16,7 @@ faq:
   - { q: "MA124 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral: AN8.29 (Tăng Chi Bộ) và EA42.1 (Tăng Nhất A-hàm). Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 29, kinh số 124 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">八難經</span> <span class="hanviet-inline">(bát nan (nạn) kinh)</span> (*Kinh Bát Nạn*). Phật dạy người tu phạm hạnh có tám nạn (<span class="han">八難</span> <span class="hanviet-inline">(bát nan (nạn))</span>), tám lúc không đúng thời, và chỉ một lúc đúng thời: Phật ra đời, mình được thân người nơi văn minh, đủ các căn, có chánh kiến.

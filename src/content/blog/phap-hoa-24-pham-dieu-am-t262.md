@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-24-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 24/28 - chữ Hán 妙音菩薩品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">妙音菩薩品</span> <span class="hanviet-inline">(Diệu Âm Bồ-tát phẩm)</span> kể Bồ-tát Diệu Âm từ cõi Tịnh Quang Trang Nghiêm sang Ta-bà. Trước khi đi, Phật bên ấy dặn: chớ khinh Ta-bà là cõi thấp kém. Khi đến, ngài hỏi thăm những câu rất đời: "bốn đại điều hòa chăng, chúng sanh dễ độ chăng". Rồi Phật cho biết Diệu Âm hiện đủ loại thân để nói pháp cho từng hạng người - chủ đề sẽ trở lại trong phẩm Phổ Môn.

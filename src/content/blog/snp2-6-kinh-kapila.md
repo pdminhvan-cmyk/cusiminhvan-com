@@ -15,6 +15,7 @@ faq:
   - { q: "Snp 2.6 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Snp 2.6 chỉ được dẫn trong Milindapañha (Mil 7.7.7). Không có bản Hán tương đương." }
 source: "Tam Tạng Pali - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp2.6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Kapila* (<span class="pali">Kapilasutta</span>) mở bằng lý tưởng xuất gia: "Việc hành Pháp, việc hành Phạm hạnh" là "tài sản tối thượng". Phần còn lại cảnh báo về vị tỳ khưu ác hạnh và dạy Tăng chúng "hãy hợp nhất lại, hãy xa lánh kẻ ấy".

@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 42 (Nandagopālakavatthu); Chú giải Phá
 heroImage: "/images/posts/phap-cu-42-tam-ta-huong-hai-minh-hon-ca-oan-gia-hero-v1.webp"
 heroAlt: "Pháp Cú 42 — người chăn bò ngã xuống bên đường rừng dưới mũi tên, biểu tượng cho cái chết không ai tránh khỏi và sức hại của tâm tà hướng"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Nanda, người chăn bò của trưởng giả Cấp-cô-độc, cúng dường [Đức Phật](/tra-cuu/duc-phat/) suốt bảy ngày, nghe pháp và chứng quả [Dự lưu](/tra-cuu/du-luu/). Vừa tiễn chân Thế Tôn trở về thì ông bị một thợ săn bắn tên chết. Các tỳ-kheo tiếc rằng giá Phật đừng ghé thì ông đã không chết; [Đức Phật](/tra-cuu/duc-phat/) dạy rằng dù đi về hướng nào ông cũng không thoát cái chết — và nói kệ Pháp Cú 42: **kẻ thù hại kẻ thù, oan gia hại oan gia vẫn chưa nặng bằng một cái tâm tà hướng, vì nó tự gây ác cho chính mình.**

@@ -16,6 +16,7 @@ faq:
   - { q: "Bản Việt trong bài lấy từ đâu?", a: "Bản Việt của Tuệ Sỹ trên SuttaCentral (ma37/vi/tue_sy); chữ Hán lấy từ CBETA T26, quyển 9. Bài chỉ trích từng đoạn, có ghi trang." }
 source: "CBETA T26 (Trung A-hàm), quyển 9, kinh số 37 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral; đối chiếu AN8.20, EA48.2 (SuttaCentral)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">瞻波經</span> <span class="hanviet-inline">(chiêm ba kinh)</span> (*Kinh Chiêm-ba*) thuộc phẩm Vị Tằng Hữu Pháp. Đêm rằm, [Đức Phật](/tra-cuu/duc-phat/) ngồi im không thuyết giới vì trong chúng có người bất tịnh. [Mục-kiền-liên](/tra-cuu/moggallana/) đưa người ấy ra. Đức Phật giao việc thuyết giới cho chúng [Tỳ-kheo](/tra-cuu/ty-kheo/), rồi dạy tám pháp chưa từng có của [chánh pháp](/tra-cuu/chanh-phap/) luật, ví như biển lớn. Kinh tương đương AN8.20; **không có kinh Trung Bộ tương đương**.

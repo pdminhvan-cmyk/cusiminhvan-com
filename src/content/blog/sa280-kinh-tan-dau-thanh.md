@@ -11,6 +11,7 @@ heroImage: "/images/posts/sa280-hero-v2.webp"
 heroAlt: "Đức Phật giảng thước đo cung kính cho các Bà-la-môn, trưởng giả thành Tần-đầu bên rừng Thân-thứ — Kinh Tần-đầu Thành, SA280 (Tạp A-hàm)"
 source: "SuttaCentral — SA 280 (雜阿含, 頻頭城), Hán tạng Taishō T2 no.99 (T 0076c–0077a), Cầu-na Bạt-đà-la dịch; bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Trên đường du hành ở nước Câu-tát-la (Kosala), [Đức Phật](/tra-cuu/duc-phat/) dừng tại rừng Thân-thứ phía bắc **thành Tần-đầu**. Trước đám Bà-la-môn và trưởng giả vừa nghe danh Ngài, Phật không giảng giáo lý cao siêu mà trao họ một **thước đo** để tự phân biệt: hạng [Sa-môn](/tra-cuu/sa-mon/), Bà-la-môn nào đáng và không đáng cung kính. Thước đo xoay quanh **[sáu căn](/tra-cuu/sau-xuc-xu/) đối sáu trần**: người mắt thấy sắc (cho đến ý biết pháp) mà **chưa lìa tham, dục, ái, khát, niệm**, nội tâm không tịch tịnh thì không đáng; người **đã lìa** thì đáng — và cách đo là **lấy chính mình làm mốc**: "chúng tôi cũng chưa lìa như vậy, không thấy họ khác gì mình" thì không kính, "thấy họ vượt hơn mình" thì kính. Khi bị hỏi lấy gì làm bằng chứng, câu đáp là **nếp sống viễn ly nơi rừng vắng** — nơi vắng bặt năm trần khả ái để tâm dính mắc. Nghe xong, các gia chủ tán thán Ngài "không tự khen mình, không chê người" rồi làm lễ ra về.

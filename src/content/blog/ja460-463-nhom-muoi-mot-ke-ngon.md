@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja460 đến ja463). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-11.htm; Pāḷi Mahāsaṅgīti ja460 đến ja463 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Nhóm Mười Một Kệ Ngôn, Ja 460-463* (<span class="pali">Ekādasakanipāta</span>). Phần hai Nhóm Mười Một Kệ Ngôn, 48 bài kệ. Thái tử Yudhañjaya xin xuất gia vì tuổi thọ như giọt sương; Rāma không khóc cha vì biết khóc không đem lại gì; vua Saṃvara kể vì sao được các anh chấp thuận; và Suppāraka đưa tàu qua sáu vùng biển lạ bằng một lời nói chân thật.

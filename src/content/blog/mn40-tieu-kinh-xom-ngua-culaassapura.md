@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn40-hero-v1.webp"
 heroAlt: "Tiểu Kinh Xóm Ngựa — điều làm nên một Sa-môn không nằm ở y áo mà ở tâm đã đoạn sạch cấu uế, MN40"
 source: "SuttaCentral — MN 40 (Cūḷaassapura Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại xã ấp Assapura (xóm Ngựa) xứ Aṅga, [Đức Phật](/tra-cuu/duc-phat/) nhắc các Tỷ-kheo: người đời gọi họ là [Sa-môn](/tra-cuu/sa-mon/) và họ tự nhận như vậy, nên phải sống cho **xứng với danh xưng ấy**. Ngài chỉ ra **mười hai cấu uế** của Sa-môn — tham dục, sân hận, phẫn nộ, tật đố, xan lẩn, man trá, xảo trá, tà kiến… — còn nguyên thì dù có đắp đại y vẫn chưa phải Sa-môn; sự xuất gia ấy ví như một thứ vũ khí tẩm độc bọc kín trong tấm y. **Mười hạnh** [khổ hạnh](/tra-cuu/kho-hanh/) bên ngoài (lõa thể, bện tóc, sống ngoài trời…) tự chúng cũng không gột nổi phiền não. Người thật xứng là Sa-môn khi đã đoạn mười hai cấu uế ấy; từ đó tâm hân hoan sanh định, tu **bốn vô lượng tâm** [từ – bi – hỷ – xả](/tra-cuu/tu-bi/). Như hồ sen mát đón người khát nước từ bốn phương, Pháp và Luật đón người từ **bốn giai cấp**; và tột cùng, ai **đoạn tận [lậu hoặc](/tra-cuu/lau-hoac/)** mới là Sa-môn theo nghĩa cao nhất.

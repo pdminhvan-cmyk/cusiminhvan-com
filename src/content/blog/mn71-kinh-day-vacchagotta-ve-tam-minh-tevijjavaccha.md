@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn71-hero-v1.webp"
 heroAlt: "Đức Phật đến thăm du sĩ Vacchagotta ở vườn du sĩ ngoại đạo — Kinh Dạy Vacchagotta về Tam Minh, MN71"
 source: "SuttaCentral — MN 71 (Tevijjavacchasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Vesālī](/tra-cuu/vesali/), [Đức Phật](/tra-cuu/duc-phat/) chủ động ghé thăm du sĩ ngoại đạo [Vacchagotta](/tra-cuu/vacchagotta/). Vaccha thưa lại một lời đồn: người ta bảo Sa-môn Gotama là bậc "nhất thiết trí, nhất thiết kiến", tri kiến **luôn luôn hiện diện liên tục** cả khi đi, đứng, ngủ, thức — nói vậy có đúng không? Đức Phật **bác bỏ** cách nói ấy là vu khống, và chỉ cho Vaccha cách xưng đúng: hãy gọi Ta là **bậc có ba minh** ([tevijjā](/tra-cuu/tam-minh/)) — túc mạng minh (nhớ vô số đời trước), thiên nhãn minh (thấy chúng sanh sống chết theo [nghiệp](/tra-cuu/nghiep/)), và lậu tận minh (đoạn sạch [lậu hoặc](/tra-cuu/lau-hoac/), chứng tâm giải thoát và tuệ giải thoát). Tiếp đó Vaccha hỏi **bốn câu** về cõi tái sinh: người cư sĩ còn [kiết sử](/tra-cuu/kiet-su/) tại gia không thể đoạn tận khổ nhưng có vô số người sanh Thiên; còn tà mạng ngoại đạo thì suốt 91 kiếp chỉ có **một vị** sanh Thiên, vì vị ấy tin vào nghiệp. Cuối kinh, Vaccha hoan hỷ tín thọ.

@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma133-hero-v1.webp"
 heroAlt: "Cư sĩ Ưu-ba-ly quỳ hướng về Đức Phật, đọc bài kệ tán thán trước Ni-kiền Thân Tử — Kinh Ưu-ba-ly, MA133"
 source: "SuttaCentral — MA 133 (優婆離經, Ưu-ba-ly kinh), CBETA Taishō (T26, 0628a16–0632c21) + bản Việt HT. Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Na-nan-đà](/tra-cuu/nalanda/), trong vườn xoài Ba-bà-ly, [Thế Tôn](/tra-cuu/duc-phat/) và phái Ni-kiền (<span class="han">尼揵</span>, Jain) bàn về cái gì "nặng nhất" khi làm ác: [Ni-kiền Thân Tử](/tra-cuu/nigantha-nataputta/) chủ trương **ba sự trừng phạt** (thân, khẩu, ý) với **thân phạt** nặng nhất, còn Thế Tôn chủ trương **ba [nghiệp](/tra-cuu/nghiep/)** với **ý nghiệp** nặng nhất. Gia chủ [Ưu-ba-ly](/tra-cuu/upali-gia-chu/) hăm hở xin đi "hàng phục" Phật. Nhưng qua **bốn phép thử** — sự cố ý khi giẫm chết côn trùng, người chấp ý mà chết, một niệm sân thiêu cả thành, năm khu rừng hoang — ông tự thấy mình mâu thuẫn. Ông **ba lần quy y**, nghe pháp thứ lớp rồi thấy **[Bốn Thánh đế](/tra-cuu/tu-dieu-de/)** ngay tại chỗ. Về nhà, ông đóng cửa với Ni-kiền; khi Thân Tử đích thân đến, ông đáp lại bằng một bài kệ dài tán thán Phật — còn vị thầy cũ không chịu nổi, thổ ra máu nóng rồi mệnh chung.

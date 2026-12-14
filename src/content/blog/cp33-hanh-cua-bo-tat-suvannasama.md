@@ -16,6 +16,7 @@ faq:
   - { q: "Cp 33 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (cp33/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral cp33/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral cp33"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Hạnh của Bồ-tát Suvaṇṇasāma* (<span class="pali">Suvaṇṇa&shy;sāma&shy;cariya</span>). Bồ-tát là Sāma, sống trong khu rừng do Sakka hóa hiện. Ngài rải tâm từ đến sư tử, cọp và muôn thú; không loài nào e ngại Ngài, Ngài cũng không sợ loài nào, và nhờ năng lực từ ái mà an vui giữa rừng lớn.

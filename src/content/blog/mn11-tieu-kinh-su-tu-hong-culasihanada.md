@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn11-hero-v1.webp"
 heroAlt: "Đức Phật ngồi giữa chúng Tỷ-kheo tại Kỳ-đà-lâm, giảng về tiếng rống sư tử — Tiểu Kinh Sư Tử Hống, MN11"
 source: "SuttaCentral — MN 11 (Cūḷasīhanādasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), trong [Kỳ-đà-lâm](/tra-cuu/ky-vien/) (Jetavana), tinh xá ông [Cấp Cô Độc](/tra-cuu/anathapindika/), [Đức Phật](/tra-cuu/duc-phat/) dạy chúng Tỷ-kheo cách "rống tiếng rống sư tử": chỉ trong giáo pháp này mới có Sa-môn thứ nhất, thứ hai, thứ ba, thứ tư; các ngoại đạo khác trống rỗng Sa-môn. Khi ngoại đạo hỏi "dựa vào đâu mà nói vậy", câu đáp là **bốn pháp**: lòng tin bậc Đạo Sư, lòng tin Pháp, thành tựu viên mãn giới luật, và sự thương mến giữa những pháp hữu cư sĩ lẫn xuất gia. Nhưng ngoại đạo cũng nhận mình có đủ bốn pháp ấy — nên Phật chỉ ra điểm phân định bằng **chín câu hỏi** về cứu cánh: cứu cánh chỉ dành cho người ly tham, ly sân, ly si, ly ái, không chấp thủ, có trí, không thuận–nghịch ứng, không ưa hý luận. Từ đó Ngài phân tích hai loại tri kiến (hữu kiến, phi hữu kiến), **bốn chấp thủ** ([dục thủ, kiến thủ, giới cấm thủ, ngã luận thủ](/tra-cuu/thu-upadana/)), và vạch ra rằng mọi học thuyết ngoài giáo pháp này chỉ liễu tri được tối đa ba thủ, **không ai vượt nổi ngã luận thủ** — chỉ [Như Lai](/tra-cuu/nhu-lai/) liễu tri trọn vẹn cả bốn. Cuối kinh, Ngài lần ngược bốn thủ về tận [vô minh](/tra-cuu/duyen-khoi/) và chỉ con đường đoạn vô minh để chứng [Niết-bàn](/tra-cuu/niet-ban/).

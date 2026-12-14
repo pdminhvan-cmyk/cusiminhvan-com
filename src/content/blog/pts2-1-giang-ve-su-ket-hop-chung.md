@@ -16,6 +16,7 @@ faq:
   - { q: "Pts 2.1 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (ps2.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral ps2.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral ps2.1"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Giảng Về Sự Kết Hợp Chung* (<span class="pali">Yuga&shy;naddha&shy;kathā</span>). Phẩm thứ hai mở bằng kinh Tôn giả Ānanda dạy tại Kosambī: ai tuyên bố đắc A-la-hán đều qua một trong bốn đạo lộ. Luận giải từng đạo lộ: chỉ trước quán sau, quán trước chỉ sau, chỉ quán kết hợp theo 16 biểu hiện, và tâm bị phóng dật về pháp (ánh sáng, trí, hỷ...) rồi được định lại, kết bằng sáu bài kệ.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 35, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (mnd3). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 35, Mahāniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral mnd3"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Kinh Nhóm Tám về Xấu Xa* (<span class="pali">Duṭṭhaṭṭhaka&shy;sutta&shy;niddesa</span>). Bài diễn giải thứ ba đi qua tám câu kệ của Kinh Nhóm Tám về Xấu Xa (Snp 4.3). Kinh nói về lời nói xấu, sự bám chặt vào quan điểm, thói khoe giới hạnh, và hình ảnh vị tỳ khưu an tịnh không còn vướng bận tranh luận.

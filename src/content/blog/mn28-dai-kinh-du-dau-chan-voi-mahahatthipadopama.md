@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn28-hero-v1.webp"
 heroAlt: "Dấu chân voi in trên nền rừng, các dấu chân thú nhỏ nằm lọt bên trong — Đại Kinh Ví Dụ Dấu Chân Voi, MN28"
 source: "SuttaCentral — MN 28 (Mahāhatthipadopama Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Đây là một trong số ít bài kinh do **đệ tử** giảng chứ không phải [Đức Phật](/tra-cuu/duc-phat/): [Tôn giả Sāriputta](/tra-cuu/sariputta/) nói tại [Kỳ Viên](/tra-cuu/ky-vien/), [Sāvatthī](/tra-cuu/savatthi/). Mở đầu bằng một ảnh dụ: như mọi dấu chân đều lọt trong dấu chân voi, mọi thiện pháp đều gồm trong [Bốn Thánh đế](/tra-cuu/tu-dieu-de/). Ngài lấy riêng Khổ đế, rút về [năm thủ uẩn](/tra-cuu/ngu-uan/), rồi lấy riêng sắc uẩn mà mổ xẻ thành [bốn đại](/tra-cuu/tu-dai/): đất, nước, lửa, gió. Với mỗi đại, Ngài dạy quán "cái này không phải của tôi" ([vô ngã](/tra-cuu/vo-nga/)), và chỉ ra ngay cả đại chủng bên ngoài — biển cả, lửa thiêu kiếp — cũng [vô thường](/tra-cuu/vo-thuong/), huống gì tấm thân nhỏ nhoi này. Nửa sau bài kinh chuyển sang **sáu nội xứ**: căn, cảnh, cùng sự chú tâm hợp lại thì thức mới sinh; thấy điều đó là thấy [lý duyên khởi](/tra-cuu/duyen-khoi/) — "ai thấy duyên khởi là thấy Pháp".

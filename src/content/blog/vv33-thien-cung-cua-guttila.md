@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 33 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv33/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv33/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv33"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Guttila* (<span class="pali">Guttilavimānavatthu</span>). Thầy đàn cầu: "Này Kosiya (Chúa Trời Sakka), ngài hãy là nơi nương tựa của tôi." Sakka đáp: "Này thầy giáo, ngài sẽ chiến thắng gã học trò." Rồi lần lượt các tiên nữ kể: "Ngài hãy nhìn xem Thiên cung của tôi đây."

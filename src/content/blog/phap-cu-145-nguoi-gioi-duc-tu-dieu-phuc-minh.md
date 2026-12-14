@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 145 (Sukhasāmaṇeravatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-145-nguoi-gioi-duc-tu-dieu-phuc-minh-hero-v1.webp"
 heroAlt: "Pháp Cú 145 — sa-di Sukha trên đường khất thực nhìn người dẫn nước, thợ nắn tên, thợ uốn gỗ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một chú sa-di bảy tuổi tên Sukha ("hạnh phúc"), mới xuất gia được tám ngày, theo thầy là Tôn giả [Xá-lợi-phất](/tra-cuu/sariputta/) vào làng khất thực. Dọc đường chú thấy người ta dẫn nước vào ruộng, thợ hơ lửa nắn thẳng mũi tên, thợ mộc đẽo gỗ làm bánh xe — ba thứ vô tri mà con người còn uốn được theo ý. Chú tự hỏi: vậy mình có tâm thức, cớ sao không tự điều phục nổi mình? Chú xin quay về thất tọa thiền, và chứng quả [A-la-hán](/tra-cuu/a-la-han/) ngay trước ngọ. Nhân đó, tại [Kỳ Viên](/tra-cuu/ky-vien/), Đức Phật nói kệ Pháp Cú 145: **người trị thủy dẫn nước, kẻ làm tên nắn tên, thợ mộc uốn gỗ — còn người giới đức thì tự điều phục chính mình.**

@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 63 (Gaṇṭhibhedakacoravatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-63-ke-ngu-biet-minh-ngu-la-co-tri-hero-v1.webp"
 heroAlt: "Pháp Cú 63 — hai người bạn giữa đám đông nghe pháp ở Kỳ Viên, một người lắng tâm, một người rình móc túi"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Hai người bạn cùng vào [Kỳ Viên](/tra-cuu/ky-vien/) nghe pháp. Một người lắng nghe và chứng quả [Dự lưu](/tra-cuu/du-luu/); người kia mải rình túi tiền của kẻ vô ý, móc được ít bạc rồi về nhà sống sung túc, lại còn chê bạn mình dại vì nghèo. Nghe chuyện, [Đức Phật](/tra-cuu/duc-phat/) nói kệ Pháp Cú 63: **kẻ ngu biết mình ngu thì nhờ đó đã là người có trí; còn kẻ ngu mà tưởng mình khôn mới thật là chí ngu.**

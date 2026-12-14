@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda và các cộng sự (Tam Tạng Pāḷi - Việt tập 36, tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (cnd14). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 36, Cūḷaniddesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral cnd14"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Diễn Giải Câu Hỏi của Thanh Niên Kappa* (<span class="pali">Kappa&shy;māṇava&shy;pucchā&shy;niddesa</span>). Bài thứ mười của Tiểu Diễn Giải giảng các câu hỏi của thanh niên Kappa (Snp 5.11). Kappa dùng hình ảnh người đứng giữa hồ nước khi dòng lũ ập đến và xin một hòn đảo. Câu trả lời của đức Phật là một định nghĩa ngắn và nổi tiếng về Niết Bàn.

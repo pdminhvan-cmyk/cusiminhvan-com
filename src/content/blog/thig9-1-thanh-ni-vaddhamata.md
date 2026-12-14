@@ -15,6 +15,7 @@ faq:
   - { q: "Thig 9.1 có kinh tương đương không?", a: "Theo /api/parallels của SuttaCentral, Thig 9.1 không có kinh tương đương được ghi nhận." }
 source: "SuttaCentral - Therigatha 9.1 (Pali Mahasangiti) + bản Việt Ngài Tỳ khưu Indacanda"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Thánh ni Vaḍḍhamātā dạy con: "Này Vaḍḍha, con chớ có khao khát về thế gian vào bất cứ lúc nào." Người con nghe theo và nói: "tôi đã chạm đến sự An Tịnh tối thượng."

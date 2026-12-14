@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 43, Cẩm Nang Học Phật, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ne21). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 43, Nettippakaraṇapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral ne21"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Sự Phối Hợp Cách Truyền Đạt Bằng Sự Tìm Hiểu (phần 1)* (<span class="pali">Vicaya&shy;hāra&shy;sampāta</span>). Chương phối hợp thứ hai áp sự tìm hiểu (vicaya) vào kệ "Do tâm không được phòng hộ". Phần 1 phân biệt tham ái và ngã mạn tốt với xấu, rồi đi vào tứ thiền với tám chi của tâm, định sáu chi, năm cách biết định, mười đề mục, và quy tất cả về chỉ tịnh, minh sát, ba cửa giải thoát và ba uẩn giới, định, tuệ.

@@ -9,6 +9,7 @@ source: "SuttaCentral — Dhammapada 35 (Aññatarabhikkhuvatthu); Chú giải P
 heroImage: "/images/posts/phap-cu-35-dieu-phuc-tam-dem-lai-an-lac-hero-v1.webp"
 heroAlt: "Pháp Cú 35 — vị tỳ-kheo ngồi thiền dưới chân núi bên tinh xá làng Mātika, biểu tượng cho tâm được điều phục đem lại an lạc"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Một vị tỳ-kheo nghe huynh đệ khen bà cư sĩ ở làng Mātika có thể đọc được tâm người, bèn tìm đến đó an cư — rồi đâm hoảng, sợ những ý nghĩ thầm kín của mình bị bà nhìn thấu, nên bỏ về. [Đức Phật](/tra-cuu/duc-phat/) bảo thầy quay lại, và chỉ canh giữ **một việc duy nhất**: cái tâm của mình. Rồi Ngài nói kệ Pháp Cú 35: **tâm vốn khó nắm giữ, nhẹ dạ, chạy theo dục lạc — nhưng điều phục được tâm là điều lành, và một cái tâm đã điều phục đem lại an lạc.**

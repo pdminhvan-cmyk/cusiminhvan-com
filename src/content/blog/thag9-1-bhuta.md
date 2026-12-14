@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 9.1 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag9.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag9.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Bhūta là vị duy nhất của Nhóm Chín. Chín câu kệ của Ngài cùng một điệp khúc: khi biết khổ, đoạn ái, thấy Bát Chánh Đạo, khi thiền trong hang núi giữa mưa giông hay bên sông đầy hoa, thì không niềm vui nào tối thắng hơn.

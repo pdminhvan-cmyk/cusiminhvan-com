@@ -16,6 +16,7 @@ faq:
   - { q: "Ud 1.4 có kinh tương đương không?", a: "Theo SuttaCentral /api/parallels: Luật tạng Pāli (Kd 1) và Udānavarga 33 (Phạn, Tạng); Nettippakaraṇa có nhắc đến kệ này." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Tự Thuyết, budsas.net); Pāli Mahāsaṅgīti trên SuttaCentral ud1.4"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Huṁhuṅka* (<span class="pali">Huṁhuṅkasutta</span>). Một Bà-la-môn hỏi: "Tôn giả Gotama, cho đến như thế nào là Bà-la-môn, và những pháp nào tác thành Bà-la-môn?" Đức Phật đáp bằng một lời cảm hứng về phẩm hạnh, không về dòng dõi.

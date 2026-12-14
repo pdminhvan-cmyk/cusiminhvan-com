@@ -11,6 +11,7 @@ heroImage: "/images/posts/mn123-hero-v1.webp"
 heroAlt: "Bồ-tát sơ sinh bước bảy bước trên hoa sen dưới lọng trắng — Kinh Hy Hữu Vị Tằng Hữu Pháp, MN123"
 source: "SuttaCentral — MN 123 (Acchariyaabbhutasutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại Kỳ-đà-lâm ([Sāvatthi](/tra-cuu/savatthi/)), các Tỷ-kheo tán thán thần lực [Như Lai](/tra-cuu/nhu-lai/) biết được chư Phật quá khứ. Nhân đó Thế Tôn bảo [Tôn giả Ānanda](/tra-cuu/ananda/) nói thêm về những pháp **hy hữu vị tằng hữu** của Như Lai. Tôn giả Ānanda lần lượt thuật lại **mười chín** điều kỳ diệu: từ khi [Bồ-tát](/tra-cuu/bo-tat/) chánh niệm tỉnh giác an trú [cõi Tusita](/tra-cuu/tusita/), nhập mẫu thai, cho đến lúc đản sanh đi bảy bước và cất tiếng như ngưu vương. Nhưng Thế Tôn không dừng ở các phép lạ: Ngài thêm **một** pháp hy hữu và dạy Tôn giả Ānanda hãy thọ trì chính điều này — rằng Như Lai biết rõ **các cảm thọ, tưởng, tầm** ngay khi chúng sanh khởi, an trú và biến hoại. Pháp hy hữu lớn nhất của một vị Phật, hoá ra, là tỉnh giác trọn vẹn trong từng sát-na tâm.

@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (pe6). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi Mahāsaṅgīti trên SuttaCentral pe6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Tóm Lược Ý Nghĩa Của Kinh (phần 4)* (<span class="pali">Sutt&shy;attha&shy;samuccaya</span>). Phần 4 khép lại lãnh vực thứ sáu: tướng trạng của năm quyền, bốn bánh xe, chuỗi mười một pháp từ giới đến giải thoát, bốn lãnh vực của bậc Thánh (bốn quả Sa-môn) với ba kiết sử đầu, sự lãnh hội bốn Chân Lý cùng một lúc (ví dụ chiếc thuyền, mặt trời, ngọn đèn), chín thứ đệ định, năm pháp che lấp, bốn thiền và bốn ý nghĩa vô thường, khổ, rỗng không, vô ngã.

@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập III, Tam Tạng Pāḷi - Việt tập 34) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja547). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập III, TTPV 34) trên tamtangpaliviet.net/TTPV/34_Ja_III.pdf; Pāḷi Mahāsaṅgīti ja547 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Vessantara Vĩ Đại (phần 4), Ja 547d* (<span class="pali">Vessantarajātaka</span>). Phần cuối của chuyện Vessantara và của Bổn Sanh (kệ 6729-6904). Thiên Chủ Sakka hóa thành Bà-la-môn xin nàng Maddī; Vessantara bố thí, rồi Sakka trả lại nàng và ban tám điều ước. Jūjaka đưa hai đứa trẻ đến xứ Sivi, vua Sañjaya chuộc lại hai cháu. Cả triều đình và quân đội vào rừng; cả gia đình gặp lại nhau, Vessantara được rước về làm vua và tiếp tục bố thí; kệ cuối: "vị có trí tuệ ấy đã tái sanh vào cõi Trời".

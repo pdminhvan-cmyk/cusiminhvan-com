@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 100 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti100"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Tế Tự Pháp* (<span class="pali">Brāhmaṇadhammayāgasutta</span>). Đức Phật tự nhận: "Ta là Bà-la-môn", "vô thượng y sĩ chữa trị", và các Tỷ-kheo là con "thừa tự Pháp, không thừa tự tài vật."

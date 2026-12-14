@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.1.4, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.1.4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Sự Sai Trái trong Đường Lối Thực Hành* (<span class="pali">Paṭi&shy;padā&shy;dosa&shy;pañha</span>). Câu hỏi thứ tư Phẩm Đức Phật: Bồ Tát đã bỏ khổ hạnh, sao Phật vẫn dạy đệ tử nỗ lực, chiến đấu với đạo binh Thần Chết? Nagasena: con đường tinh tấn luôn đúng; lỗi lúc ấy là ở việc nhịn ăn hoàn toàn làm tâm yếu, như người đi quá sức trẹo hông thì lỗi không ở mặt đất.

@@ -11,6 +11,7 @@ heroImage: "/images/posts/dai-thua-phap-hoa-02-hero-v1.webp"
 heroAlt: "Kinh Pháp Hoa phần 2/28 — chữ Hán 方便品, nhãn Đại Thừa"
 source: "CBETA, T09, no. 262 (Ngài Cưu-ma-la-thập dịch) · Bản Việt HT. Thích Trí Tịnh"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">方便品</span> <span class="hanviet-inline">(Phương Tiện phẩm)</span> là phẩm then chốt của [Kinh Pháp Hoa](/tra-cuu/kinh-phap-hoa/). Đức Phật xuất định, nói với [Xá-lợi-phất](/tra-cuu/sariputta/) rằng trí tuệ của chư Phật rất sâu, và Ngài đã dùng vô số phương tiện để dẫn chúng sinh lìa chấp. Sau ba lần thỉnh, Phật mới nói; năm nghìn người tăng thượng mạn đứng dậy bỏ đi. Điều được nói ra là: chư Phật ra đời chỉ vì **một đại sự nhân duyên** — mở, chỉ, cho ngộ và cho vào tri kiến Phật — và chỉ có **một Phật thừa**, không có hai hay ba.

@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 15.1 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag15.1/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag15.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tôn giả Aññā Koṇḍañña kể nghe Pháp mà thêm tịnh tín, thấy các hình ảnh đẹp ở đời khuấy động suy tư, và trí tuệ làm chúng lắng như mưa làm lắng bụi. Ba câu kệ về vô thường, khổ, vô ngã là trung tâm; phần sau tả vị tỳ khưu gầy gò, nhẫn nại trong rừng, chờ thời như người làm thuê.

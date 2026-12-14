@@ -10,6 +10,7 @@ heroImage: "/images/posts/ma182-hero-v1.webp"
 heroAlt: "Đức Phật giảng cho chư Tỳ-kheo ở Mã ấp (Assapura) — Kinh Mã Ấp, Trung A-hàm 182"
 source: "SuttaCentral — MA 182 馬邑經 (Taishō T26, tr. 724c–725c) + bản Việt HT. Thích Tuệ Sỹ"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">馬邑經</span> <span class="hanviet-inline">(Mã Ấp kinh)</span> (*Kinh Mã Ấp*) là bài **Trung A-hàm 182** của Hán tạng, tương đương [Đại Kinh Xóm Ngựa (MN39)](/blog/mn39-dai-kinh-xom-ngua-mahaassapura/). Tại Mã ấp (Assapura) xứ Ương-kị (Aṅga), [Đức Phật](/tra-cuu/duc-phat/) hỏi chư Tỳ-kheo: đã được người đời gọi là [Sa-môn](/tra-cuu/sa-mon/) và tự nhận là Sa-môn, thì phải thọ trì "pháp như thật Sa-môn, pháp như thật Bà-la-môn" để danh ấy chân chánh, không hư danh, và của tín thí mình thọ nhận mới có quả lớn. Ngài vạch một lộ trình tăng tiến **bảy chặng**: thân, khẩu, ý, mạng hành thanh tịnh → thủ hộ các căn → chánh tri ra vào → sống viễn ly, đoạn [năm triền cái](/tra-cuu/nam-trien-cai/), chứng [Tứ thiền](/tra-cuu/thien-jhana/); sau mỗi chặng đều nhắc "chớ tự mãn khi còn việc đáng làm hơn". Từ định bất động, vị ấy hướng đến **Lậu tận trí**, biết như thật [Bốn Thánh Đế](/tra-cuu/tu-dieu-de/) và các [lậu hoặc](/tra-cuu/lau-hoac/), tâm được giải thoát. Khi ấy mới thật xứng **bốn danh hiệu**: Sa-môn, Bà-la-môn, Thánh và Tịnh dục.

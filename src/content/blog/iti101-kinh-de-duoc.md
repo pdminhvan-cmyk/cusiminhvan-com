@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 101 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti101"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Dễ Được* (<span class="pali">Sulabhasutta</span>). Đức Phật dạy: "có bốn pháp này ít oi, dễ được và không có phạm lỗi", và nếu Tỷ-kheo biết đủ với chúng thì "đây là một chi phần Sa-môn hạnh của vị ấy."

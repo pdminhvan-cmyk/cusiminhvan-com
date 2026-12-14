@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 13 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv13/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv13/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv13"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Người Con Dâu* (<span class="pali">Paṭhamasuṇisāvimānavatthu</span>). Nàng tiên kể: "Tôi, khi là con người ở cõi nhân loại, đã là người con dâu ở trong nhà của cha chồng. Tôi đã nhìn thấy vị tỳ khưu, bậc vô nhiễm, thanh tịnh, không bị xao động." Rồi "Được tịnh tín, tôi đã tự tay dâng bánh bột đến vị ấy."

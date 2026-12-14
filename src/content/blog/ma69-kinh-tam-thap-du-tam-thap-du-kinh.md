@@ -16,6 +16,7 @@ faq:
   - { q: "MA69 có kinh tương đương không?", a: "Trang /api/parallels của SuttaCentral không ghi kinh tương đương nào cho MA69, kể cả Trung Bộ (MN) và Trường Bộ (DN)." }
 source: "CBETA T26 (Trung A-hàm), quyển 15, kinh số 69 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">三十喻經</span> <span class="hanviet-inline">(tam thập dụ kinh)</span> (*Kinh Tam Thập Dụ*). Phật cùng [Xá-lợi-phất](/tra-cuu/sariputta/) nói về chúng tỳ-kheo, rồi đưa ra ba mươi ví dụ: mỗi vật dụng của vua tương ứng một pháp tu, như giới đức, chánh niệm, [Bát chánh đạo](/tra-cuu/bat-chanh-dao/), tứ thiền. **Không có kinh tương đương** theo SuttaCentral.

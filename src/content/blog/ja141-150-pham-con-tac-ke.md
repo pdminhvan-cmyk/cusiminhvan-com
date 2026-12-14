@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập I, Tam Tạng Pāḷi - Việt tập 32) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja141 đến ja150). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập I, TTPV 32) trên tamtangpaliviet.net/VHoc/32/32-01c.htm; Pāḷi Mahāsaṅgīti ja141 đến ja150 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Phẩm Con Tắc Kè, Ja 141-150* (<span class="pali">Kakaṇṭakavagga</span>). Phẩm thứ mười lăm, phẩm cuối của Nhóm Một Kệ Ngôn: mười chuyện, mỗi chuyện một bài kệ. Các bài kệ nói về cái hại của việc thân cận kẻ ác, kẻ giả chết, kẻ tự chuốc họa, lễ cúng thần lửa, lời nói thiếu suy xét, tham vọng vô ích, cây độc từ khi còn non, và cái kết của người kết giao kẻ xấu.

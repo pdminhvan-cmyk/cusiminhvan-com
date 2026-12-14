@@ -15,6 +15,7 @@ faq:
   - { q: "Vv 16 dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda trên SuttaCentral (vv16/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Tỳ khưu Indacanda (SuttaCentral vv16/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral vv16"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thiên Cung của Sirimā* (<span class="pali">Sirimāvimānavatthu</span>). Sirimā kể: "Ở Rājagaha người ta đã biết đến tôi là Sirimā." Sau khi nghe đức Phật thuyết giảng, nàng nói: "Tôi đã thấy được Pháp, đã được thiết lập ở quả vị thứ nhất, là vị Nhập Lưu, và hơn nữa không còn khổ cảnh đối với tôi."

@@ -16,6 +16,7 @@ faq:
   - { q: "Thag 5.1-5.12 dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (thag5.1 đến thag5.12/vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral thag5.1-5.12/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Nhóm Năm gồm mười hai vị: Rājadatta, Subhūta, Girimānanda, Sumana, Vaḍḍha, Nadīkassapa, Gayākassapa, Vakkali, Vijitasena, Yasadatta, Soṇa Kuṭikaṇṇa và Kosiya. Có thây người ở nghĩa địa, hoa không hương, mưa trên mái cốc, roi của người mẹ và con voi bị buộc ở chốt cửa.

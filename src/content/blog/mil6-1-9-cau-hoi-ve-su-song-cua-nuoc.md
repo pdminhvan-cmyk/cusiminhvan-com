@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.1.9, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.1.9/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Việc Có Sinh Mạng và Sự Sống của Nước* (<span class="pali">Udaka&shy;satta&shy;jīva&shy;pañha</span>). Câu hỏi thứ chín, cuối Phẩm Đức Phật: nước đun sôi kêu tí tách, vậy nước có sự sống? Nagasena: không; âm thanh do sức nóng của lửa, như nước biển kêu vì gió, trống kêu vì người đánh. Nếu nước sống thì nước bị voi hút, thuyền rẽ, cá voi nuốt cũng phải kêu.

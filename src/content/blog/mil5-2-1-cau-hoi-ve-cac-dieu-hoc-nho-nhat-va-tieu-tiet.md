@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.2.1, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.2.1/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Các Điều Học Nhỏ Nhặt và Tiểu Tiết* (<span class="pali">Khuddānu&shy;khuddaka&shy;pañha</span>). Mở đầu Phẩm Không Bị Chia Rẽ. Vua hỏi: nếu Phật dạy bằng Thắng Trí, sao lại cho phép hủy bỏ các điều học nhỏ nhặt, như thể chúng được chế định sai? Nāgasena đáp đó là lời thử thách, và giải nghĩa hai loại điều học ấy.

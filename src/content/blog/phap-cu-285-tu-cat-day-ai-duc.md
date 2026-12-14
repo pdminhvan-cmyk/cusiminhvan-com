@@ -9,6 +9,7 @@ source: "SuttaCentral - Dhammapada 285 (Suvaṇṇakārattheravatthu); Chú gi�
 heroImage: "/images/posts/phap-cu-285-tu-cat-day-ai-duc-hero-v1.webp"
 heroAlt: "Pháp Cú 285 - vị tỳ-kheo trẻ ngồi kiết già trước đóa sen vàng cắm trên đống cát, bên hồ sen có trẻ con hái hoa"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Vị tỳ-kheo trẻ con nhà thợ bạc nhìn đóa sen vàng héo úa mà thấy vô thường. [Đức Phật](/tra-cuu/duc-phat/) dạy: **hãy tự cắt ái với chính mình như tay bẻ sen thu, và vun bồi con đường tịch tịnh đến Niết-bàn.**

@@ -10,6 +10,7 @@ heroImage: "/images/posts/mn129-hero-v1.webp"
 heroAlt: "Đức Phật cầm hòn sỏi nhỏ trước dãy Tuyết Sơn, giảng về kẻ ngu và bậc trí — Kinh Hiền Ngu, MN129"
 source: "SuttaCentral — MN 129 (Bālapaṇḍita Sutta), Pāḷi Mahāsaṅgīti + bản Việt HT. Thích Minh Châu"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại [Sāvatthī](/tra-cuu/savatthi/), [Đức Phật](/tra-cuu/duc-phat/) phân tích hai hạng người qua **ba dấu** chung — ý nghĩ, lời nói, việc làm. Kẻ ngu tư duy ác, nói ác, làm ác; ngay đời này đã chịu **ba loại khổ ưu**, chết rồi đọa [địa ngục](/tra-cuu/dia-nguc/) với sáu hình phạt và Đại địa ngục, rồi [cõi bàng sanh](/tra-cuu/bang-sanh/) năm loại; được trở lại làm người còn khó hơn con rùa mù chui cổ qua lỗ ách giữa biển. Bậc [trí](/tra-cuu/nguoi-ngu-nguoi-tri/) thì ngược lại: ba loại lạc hỷ, sanh thiên, và nếu ví an lạc ấy thì như một vị [Chuyển luân Thánh vương](/tra-cuu/chuyen-luan-thanh-vuong/) đủ **bảy món báu, bốn như ý đức** — mà vẫn không bằng một phần Thiên lạc. Hai ảnh dụ chốt lại: hòn sỏi trong lòng bàn tay đặt bên Tuyết Sơn; ván bạc thua hết vợ con so với canh bạc đọa xứ, ván bạc được lớn so với canh bạc sanh thiên.

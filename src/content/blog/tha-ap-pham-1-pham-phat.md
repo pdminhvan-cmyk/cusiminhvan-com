@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Thánh Nhân Ký Sự, Tam Tạng Pāḷi - Việt), đăng trên SuttaCentral (tha-ap1 đến tha-ap12, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Thánh Nhân Ký Sự) trên SuttaCentral tha-ap1 đến tha-ap12 (/vi/indacanda); Pāḷi Mahāsaṅgīti tha-ap1 đến tha-ap12"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Thánh Nhân Ký Sự - Phẩm Phật (Tha-ap 1-12)* (<span class="pali">Buddhavagga</span>). Phẩm thứ nhất (Buddhavagga) của phần Trưởng Lão, gồm 12 ký sự: Phật Toàn Giác, Phật Độc Giác và mười vị đại đệ tử. Bảy ký sự dài đã có bài riêng; bài này trích năm ký sự còn lại: Anuruddha dâng một ngàn tim đèn, Puṇṇa Mantāniputta nghe tóm tắt rồi giảng rộng, Aññāsikoṇḍañña dâng bữa ăn đầu tiên, Piṇḍolabhāradvāja khi là sư tử dâng hoa sen, và Khadiravaniya Revata chèo đò đưa đức Phật qua sông.

@@ -16,6 +16,7 @@ faq:
   - { q: "MA116 tương đương kinh nào?", a: "Theo /api/parallels của SuttaCentral: AN8.51 (Tăng Chi Bộ), T60 và nhiều bản trong các bộ luật Hán, Phạn, Pali. Không có kinh Trung Bộ (MN) hay Trường Bộ (DN) tương đương." }
 source: "CBETA T26 (Trung A-hàm), quyển 28, kinh số 116 + bản Việt HT. Thích Tuệ Sỹ trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">瞿曇彌經</span> <span class="hanviet-inline">(cù-đàm di kinh)</span> (*Kinh Cù-đàm-di*). Cù-đàm-di Đại Ái ba lần xin cho nữ nhân xuất gia. Tôn giả A-nan thưa thay. Phật chế **tám pháp tôn sư** (<span class="han">八尊師法</span> <span class="hanviet-inline">(bát tôn sư pháp)</span>); bà nhận lãnh suốt đời và thành tỳ-kheo-ni. Đây là kinh cuối của phẩm Lâm.

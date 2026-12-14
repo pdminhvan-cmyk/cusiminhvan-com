@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt tập 44, Tam Tạng Chỉ Nam, bản PDF song ngữ trên tamtangpaliviet.net), đối chiếu Pāḷi bản BJT in song ngữ trong cùng PDF (SuttaCentral không có Lãnh Vực VIII). Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Tỳ khưu Indacanda (Tam Tạng Pāḷi - Việt 44, Peṭakopadesapāḷi); Pāḷi BJT in song ngữ trong PDF; SuttaCentral không có Lãnh Vực VIII"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Tam Tạng Chỉ Nam - Phân Tích Kinh (phần 1)* (<span class="pali">Sutta&shy;vebhaṅgiya</span>). Bài mở đầu Lãnh Vực VIII (Phân Tích Kinh) của bản Việt. Chúng sanh chia hai tánh: tham ái và tà kiến; mỗi tánh có căn bén và căn yếu, thành bốn lối thực hành. Từ đó sách nối mười nhóm bốn ô nhiễm (thực, điên đảo, chấp thủ, …, sự thiên vị) thành bốn hướng, gọi là "nhân của luân hồi"; đối lại là mười nhóm bốn thiện (thiền, niệm xứ, …, vô lượng tâm), kết thúc ở bốn quả Sa-môn. Đó là hai phương pháp "sự tiêu khiển của các sư tử" và "việc định hướng".

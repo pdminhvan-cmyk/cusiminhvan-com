@@ -15,6 +15,7 @@ faq:
   - { q: "Snp 2.10 còn những kinh tương đương nào?", a: "SuttaCentral ghi thêm Theragāthā 6.5 và 17.2, Udānavarga 5.16, Pháp Cú Gāndhārī 97, Pháp Cú Patna 216 và các bản Hán T210, T212, T213. Các bài này chưa có trên site, trừ Pháp Cú 315." }
 source: "Tam Tạng Pali - Việt tập 29 (Pāḷi Buddha Jayanti + bản Việt Ngài Tỳ khưu Indacanda); đối chiếu SuttaCentral snp2.10"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Đứng Lên* (<span class="pali">Uṭṭhānasutta</span>) là lời thúc giục ngắn: "Hãy đứng lên! Hãy ngồi dậy! Lợi ích gì cho các ngươi với việc ngủ?" Người tu được nhắc "Chớ để thời khắc trôi qua", vì "Sự xao lãng là bụi bặm".

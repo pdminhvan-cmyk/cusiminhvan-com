@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil5.5.7, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil5.5.7/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Ghaṭīkāra* (<span class="pali">Ghaṭikāra&shy;pañha</span>). Câu hỏi đối chọi: nhà thợ gốm Ghaṭīkāra không mái vẫn không bị mưa, sao cốc liêu Phật Kassapa lại dột? Nagasena đáp: cỏ nhà Ghaṭīkāra được lấy đi lợp cốc Phật, vị ấy hoan hỷ vì được Phật tin tưởng, nên nhà không bị mưa là quả hiện tiền. Còn cốc Phật dột vì lòng thương tưởng: chư Như Lai không dùng vật tự hóa hiện và không cầu xin.

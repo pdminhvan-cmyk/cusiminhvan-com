@@ -16,6 +16,7 @@ faq:
   - { q: "Sáu Ba-la-mật được giải thích ở đâu trong luận?", a: "Trong phần giải thích phẩm đầu kinh, khoảng quyển 11 đến 18: bố thí (11-12), trì giới (13-14), nhẫn nhục (14-15), tinh tấn (15-16), thiền định (17), Bát-nhã (18)." }
 source: "CBETA, T25, no. 1509 (Bồ-tát Long Thọ tạo, Ngài Cưu-ma-la-thập dịch); bản Việt HT. Thích Thiện Siêu (PDF hoangphap.org, Tập 1)"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** <span class="han">此六波羅蜜，能令人渡慳貪等煩惱染著大海，到於彼岸</span> <span class="hanviet-inline">(thử lục Ba-la-mật, năng linh nhân độ xan tham đẳng phiền não nhiễm trước đại hải, đáo ư bỉ ngạn)</span> *Đại trí độ luận* dùng bố thí làm mẫu để giải nghĩa Ba-la-mật: bố thí chỉ thành *đến bờ kia* khi người cho, người nhận và vật cho đều được thấy là không thể nắm bắt.

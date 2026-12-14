@@ -15,6 +15,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Tỳ khưu Indacanda (Bổn Sanh tập II, Tam Tạng Pāḷi - Việt tập 33) trên tamtangpaliviet.net, đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral (ja535). SuttaCentral chưa có bản Việt cho Jātaka." }
 source: "Bản Việt Tỳ khưu Indacanda (Bổn Sanh tập II, TTPV 33) trên tamtangpaliviet.net/VHoc/33/33-80c.htm; Pāḷi Mahāsaṅgīti ja535 trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Bổn Sanh Thức Ăn của Thần Tiên, Ja 535* (<span class="pali">Sudhābhojanajātaka</span>). Chuyện thứ ba của Nhóm Tám Mươi Kệ Ngôn, 98 bài kệ. Kosiya giàu mà không bố thí; các vị khách đến xin ăn lần lượt khuyên ông, với điệp khúc "Kẻ ăn một mình không đạt được hạnh phúc". Kosiya hứa bố thí. Phần sau, Kosiya là bậc hiền trí sống bên bờ sông Gaṅgā; Thiên Chủ Sakka sai Mātali mang thức ăn của thần tiên đến cho ông, và bốn tiên nữ Sirī, Āsā, Saddhā và Hirī đến xin thức ăn của thần tiên; Kosiya chỉ trao cho Hirī, và giải thích vì sao liêm sỉ đáng quý.

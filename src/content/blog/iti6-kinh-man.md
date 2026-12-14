@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 6 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti6"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Mạn* (<span class="pali">Mānasutta</span>). Kinh thứ sáu, kinh cuối của loạt "từ bỏ một pháp". Pháp cần bỏ là mạn: "Mạn, này các Tỷ kheo, là một pháp các Thầy hãy từ bỏ."

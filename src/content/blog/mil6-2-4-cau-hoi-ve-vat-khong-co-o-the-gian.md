@@ -16,6 +16,7 @@ faq:
   - { q: "Bài này dùng bản dịch nào?", a: "Bản Việt của Ngài Tỳ khưu Indacanda trên SuttaCentral (mil6.2.4, /vi/indacanda), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral. Bài chỉ trích đoạn tiêu biểu, không đăng toàn văn." }
 source: "Bản Việt Ngài Tỳ khưu Indacanda (SuttaCentral mil6.2.4/vi/indacanda); Pāḷi Mahāsaṅgīti trên SuttaCentral"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Câu Hỏi về Vật Thể Không Có ở Thế Gian* (<span class="pali">Loke&shy;natthi&shy;bhāva&shy;pañha</span>). Câu hỏi thứ tư Phẩm Không Chướng Ngại: vua kể ra muôn vật có ở thế gian rồi hỏi cái gì không có. Nagasena đáp ba điều: không có vật nào không già không chết, không có hành nào thường còn, không có chúng sanh theo nghĩa rốt ráo.

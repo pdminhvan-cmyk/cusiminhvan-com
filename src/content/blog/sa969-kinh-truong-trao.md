@@ -10,6 +10,7 @@ heroImage: "/images/posts/sa969-hero-v1.webp"
 heroAlt: "Du sĩ Trường Trảo chắp tay trước Đức Phật tại vườn Trúc Ca-lan-đà, Tôn giả Xá-lợi-phất cầm quạt đứng hầu sau lưng — Kinh Trường Trảo, SA969 (Tạp A-hàm)"
 source: "SuttaCentral — SA 969 (雜阿含, 長爪), Hán tạng Taishō T2 no.99 (T 0249b–250a), Cầu-na Bạt-đà-la dịch; bản Việt HT. Thích Đức Thắng dịch, HT. Thích Tuệ Sỹ hiệu đính"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** Tại vườn Trúc, khu Ca-lan-đà ở thành [Vương Xá](/tra-cuu/rajagaha/), du sĩ ngoại đạo Trường Trảo đến thưa với [Đức Phật](/tra-cuu/duc-phat/) một tri kiến cực đoan: "tôi không chấp nhận mọi sở kiến". Phật không bác thẳng mà gạn một câu khiến nó tự gãy — "vậy *chính cái sở kiến ấy* ông có chấp nhận không?". Ngài nêu **ba loại kiến** (chấp nhận tất cả / không chấp nhận tất cả / một phần) theo gốc tham hay gốc tịnh, rồi chỉ ra: hễ cố chấp *bất kỳ* loại nào thì đều bị hai hạng người kia chê trách, cật vấn, phá hại — nên người đa văn phải buông. Lối ra không phải chọn kiến nào cho đúng mà là quán [thân](/tra-cuu/tu-dai/) bốn đại là [vô thường](/tra-cuu/vo-thuong/) và quán ba [cảm thọ](/tra-cuu/tho-vedana/) do xúc sanh, đều phải diệt — nhờ đó [lìa khổ](/tra-cuu/niet-ban/). Ngay buổi ấy, [Tôn giả Xá-lợi-phất](/tra-cuu/sariputta/) mới thọ cụ túc nửa tháng, đang cầm quạt hầu sau lưng Phật, nghe pháp mà tâm giải thoát, chứng [A-la-hán](/tra-cuu/a-la-han/); còn Trường Trảo được pháp nhãn tịnh rồi **xin xuất gia, thọ cụ túc và cũng chứng A-la-hán**.

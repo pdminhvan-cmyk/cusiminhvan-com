@@ -15,6 +15,7 @@ faq:
   - { q: "Iti 14 dùng bản dịch nào?", a: "Bản Việt của Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net), đối chiếu Pāḷi Mahāsaṅgīti trên SuttaCentral." }
 source: "Bản Việt Hòa thượng Thích Minh Châu (Tiểu Bộ I, Kinh Phật Thuyết Như Vậy, budsas.net); Pāḷi Mahāsaṅgīti trên SuttaCentral iti14"
 draft: false
+index: false
 ---
 
 > **Tóm tắt nhanh:** *Kinh Vô Minh Triền Cái* (<span class="pali">Avijjānīvaraṇasutta</span>). Kinh mở khuôn mới: Đức Phật không thấy một pháp nào khác có sức như vậy. Pháp ấy là vô minh: "Này các Tỷ-kheo, bị bao trùm bởi Vô minh triền cái, chúng sanh trong một thời gian dài chạy dài, lưu chuyển."
