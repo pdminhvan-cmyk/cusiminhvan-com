@@ -1,0 +1,131 @@
+---
+title: "Kinh Thập Thượng (DN 34) - Phần 1/2: Từ một pháp đến bảy pháp"
+seoTitle: "Kinh Thập Thượng Dasuttara DN 34 phần 1: không phóng dật, chánh niệm, bạn lành, bảy Thánh tài"
+description: "Kinh Thập Thượng (DN 34) phần 1: tôn giả Sāriputta xếp giáo pháp theo mười loại tác dụng, từ một pháp như không phóng dật đến bảy pháp như bảy Thánh tài."
+pubDate: 2026-12-14T18:50:00+07:00
+category: "kinh-dien"
+subcategory: "kinh-truong-bo"
+tags: ["kinh trường bộ", "dn 34", "kinh thập thượng", "dasuttarasutta", "sāriputta", "không phóng dật", "pháp số"]
+work: "Kinh Thập Thượng (Dasuttarasutta), Trường Bộ Kinh"
+heroImage: "/images/posts/dn34-dasuttara-01-hero-v1.webp"
+heroAlt: "Kinh Thập Thượng DN 34 phần 1 - bậc thang đá mười bậc dẫn lên đồi sáng"
+source: "Pali DN 34: SuttaCentral (Mahāsaṅgīti) · Việt: HT. Thích Minh Châu dịch, trên SuttaCentral"
+draft: false
+index: false
+---
+
+> **Tóm tắt nhanh:** Tôn giả Sāriputta giảng Thập Thượng: với mỗi con số từ một đến mười, ông nêu mười loại pháp: pháp có nhiều tác dụng, cần tu tập, cần biết rõ, cần đoạn trừ, đưa đến thối đọa, đưa đến tiến bộ, khó thể nhập, cần làm sanh khởi, cần thắng tri, cần chứng ngộ. Phần 1 đi từ một pháp đến bảy pháp. Đây là phần 1 trong 2 phần.
+
+## Bối cảnh
+
+Kinh Thập Thượng (Dasuttarasutta, DN 34) là bài cuối của Trường Bộ. Giống Kinh Phúng Tụng, đây là bảng pháp số do tôn giả **Sāriputta** giảng, nhưng sắp theo mười câu hỏi lặp lại cho mỗi con số. Cách học này giúp người tu biết pháp nào cần làm gì: cái gì để tu, cái gì để buông.
+
+Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích Minh Châu**.
+
+## Lời mở đầu
+
+<div class="kinh"><div class="kinh-head">Thập Thượng đưa đến Niết-bàn - DN34 1.1.1–1.1.10</div><div class="kinh-body">
+<p class="pali">Evaṁ me sutaṁ— ekaṁ samayaṁ bhagavā campāyaṁ viharati gaggarāya pokkharaṇiyā tīre mahatā bhikkhusaṅghena saddhiṁ pañcamattehi bhikkhusatehi. Tatra kho āyasmā sāriputto bhikkhū āmantesi: “āvuso bhikkhave”ti. “Āvuso”ti kho te bhikkhū āyasmato sāriputtassa paccassosuṁ. Āyasmā sāriputto etadavoca: “Dasuttaraṁ pavakkhāmi, dhammaṁ nibbānapattiyā; Dukkhassantakiriyāya, sabbaganthappamocanaṁ.</p>
+<p class="viet">Một thời Thế Tôn trú tại Campā (Chiêm-bà) trên bờ hồ Gaggara (Già-già), cùng với đại chúng Tỷ kheo khoảng năm trăm vị. Rồi tôn giả Sāriputta bảo các vị Tỳ kheo: “Này các Hiền giả Tỷ kheo”. “Thưa Hiền giả” các vị Tỷ kheo ấy đáp ứng tôn giả Sāriputta, tôn giả Sāriputta nói như sau:</p>
+<p class="viet">Tôi nói Thập thượng pháp,</p>
+<p class="viet">Pháp đưa đến Niết-bàn,</p>
+<p class="viet">Diệt trừ mọi khổ đau,</p>
+<p class="viet">Giải thoát mọi triền phược.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/dn34/pli/ms" target="_blank" rel="noopener">dn34:1.1.1–1.1.10</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">dn34/vi/minh_chau</a>)</span>
+</div></div>
+
+## Một pháp
+
+<div class="kinh"><div class="kinh-head">Mười loại một pháp - DN34 1.2.1–1.2.32</div><div class="kinh-body">
+<p class="pali">Eko, āvuso, dhammo bahukāro, eko dhammo bhāvetabbo, eko dhammo pariññeyyo, eko dhammo pahātabbo, eko dhammo hānabhāgiyo, eko dhammo visesabhāgiyo, eko dhammo duppaṭivijjho, eko dhammo uppādetabbo, eko dhammo abhiññeyyo, eko dhammo sacchikātabbo. Katamo eko dhammo bahukāro? Appamādo kusalesu dhammesu. Ayaṁ eko dhammo bahukāro. Katamo eko dhammo bhāvetabbo? Kāyagatāsati sātasahagatā. Ayaṁ eko dhammo bhāvetabbo. Katamo eko dhammo pariññeyyo? Phasso sāsavo upādāniyo. Ayaṁ eko dhammo pariññeyyo. Katamo eko dhammo pahātabbo? Asmimāno. Ayaṁ eko dhammo pahātabbo. Katamo eko dhammo hānabhāgiyo? Ayoniso manasikāro. Ayaṁ eko dhammo hānabhāgiyo. Katamo eko dhammo visesabhāgiyo? Yoniso manasikāro. Ayaṁ eko dhammo visesabhāgiyo. Katamo eko dhammo duppaṭivijjho? Ānantariko cetosamādhi. Ayaṁ eko dhammo duppaṭivijjho. Katamo eko dhammo uppādetabbo? Akuppaṁ ñāṇaṁ. Ayaṁ eko dhammo uppādetabbo. Katamo eko dhammo abhiññeyyo? Sabbe sattā āhāraṭṭhitikā. Ayaṁ eko dhammo abhiññeyyo. Katamo eko dhammo sacchikātabbo? Akuppā cetovimutti. Ayaṁ eko dhammo sacchikātabbo. Iti ime dasa dhammā bhūtā tacchā tathā avitathā anaññathā sammā tathāgatena abhisambuddhā.</p>
+<p class="viet">Này các Hiền giả, một pháp có nhiều tác dụng, một pháp cần phải tu tập, một pháp cần phải biến tri, một pháp cần phải đoạn trừ, một pháp chịu phần tai hại, một pháp đưa đến thù thắng, một pháp rất khó thể nhập, một pháp cần được sanh khởi, một pháp cần được thắng tri, một pháp cần được tác chứng.</p>
+<p class="viet">I) Thế nào là một pháp có nhiều tác dụng? Bất phóng dật đối với các thiện pháp. Ðó là một pháp có nhiều tác dụng.</p>
+<p class="viet">Ii) Thế nào là một pháp cần được tu tập? Niệm thân câu hữu với khả ý. Ðó là một pháp cần được tu tập.</p>
+<p class="viet">Iii) Thế nào là một pháp cần phải biến tri? Xúc hữu lậu hữu thủ. Ðó là một pháp cần phải biến tri.</p>
+<p class="viet">Iv) Thế nào là một pháp cần phải đoạn trừ? Ngã mạn. Ðó là một pháp cần phải đoạn trừ.</p>
+<p class="viet">V) Thế nào là một pháp chịu phần tai hại? Bất chánh tác ý. Ðó là một pháp chịu phần tai hại.</p>
+<p class="viet">Vi) Thế nào là một pháp đưa đến thù thắng? Chơn chánh tác ý. Ðó là một pháp đưa đến thù thắng.</p>
+<p class="viet">Vii) Thế nào là một pháp rất khó thể nhập? Vô gián tâm định. Ðó là một pháp rất khó thể nhập.</p>
+<p class="viet">Viii) Thế nào là một pháp cần được sanh khởi? Bất động trí. Ðó là một pháp cần được sanh khởi.</p>
+<p class="viet">Ix) Thế nào là một pháp cần được thắng tri? Tất cả loài hữu tình do ăn uống mà an trú. Ðó là một pháp cần được thắng tri.</p>
+<p class="viet">X) Thế nào là một pháp cần được tác chứng? Bất động tâm giải thoát. Ðó là một pháp cần được tác chứng.</p>
+<p class="viet">Như vậy, mười pháp này là thực, chân, như thị, không phải không như thị, không thể sai khác, được Như Lai giác ngộ, chánh đẳng chánh giác.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/dn34/pli/ms" target="_blank" rel="noopener">dn34:1.2.1–1.2.32</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">dn34/vi/minh_chau</a>)</span>
+</div></div>
+
+Pháp đầu tiên có nhiều tác dụng là không phóng dật trong các thiện pháp. Pháp cần đoạn trừ là ngã mạn; pháp đưa đến thối đọa là không như lý tác ý, và pháp đưa đến tiến bộ là như lý tác ý. Chỉ trong một con số đã có đủ một lộ trình tu tập.
+
+## Hai pháp
+
+<div class="kinh"><div class="kinh-head">Chánh niệm và tỉnh giác - DN34 1.3.1–1.3.4</div><div class="kinh-body">
+<p class="pali">Dve dhammā bahukārā, dve dhammā bhāvetabbā, dve dhammā pariññeyyā, dve dhammā pahātabbā, dve dhammā hānabhāgiyā, dve dhammā visesabhāgiyā, dve dhammā duppaṭivijjhā, dve dhammā uppādetabbā, dve dhammā abhiññeyyā, dve dhammā sacchikātabbā. Katame dve dhammā bahukārā? Sati ca sampajaññañca. Ime dve dhammā bahukārā.</p>
+<p class="viet">Có hai pháp có nhiều tác dụng, có hai pháp cần phải tu tập, có hai pháp cần phải biến tri, có hai pháp cần phải đoạn trừ, có hai pháp chịu phần tai hại, có hai pháp đưa đến thù thắng, hai pháp rất khó thể nhập, có hai pháp cần được sanh khởi, có hai pháp cần được thắng tri, có hai pháp cần được tác chứng.</p>
+<p class="viet">I) Thế nào là hai pháp có nhiều tác dụng? Niệm và tỉnh giác. Ðó là hai pháp có nhiều tác dụng.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/dn34/pli/ms" target="_blank" rel="noopener">dn34:1.3.1–1.3.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">dn34/vi/minh_chau</a>)</span>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Khó dạy và bạn ác, dễ dạy và bạn lành - DN34 1.3.14–1.3.19</div><div class="kinh-body">
+<p class="pali">Katame dve dhammā hānabhāgiyā? Dovacassatā ca pāpamittatā ca. Ime dve dhammā hānabhāgiyā. Katame dve dhammā visesabhāgiyā? Sovacassatā ca kalyāṇamittatā ca. Ime dve dhammā visesabhāgiyā.</p>
+<p class="viet">V) Thế nào là hai pháp chịu phần tai hại? Ác ngôn và ác hữu. Ðó là hai pháp chịu phần tai hại.</p>
+<p class="viet">Vi) Thế nào là hai pháp hướng đến thù thắng? Thiện ngôn và thiện hữu. Ðó là hai pháp hướng đến thù thắng.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/dn34/pli/ms" target="_blank" rel="noopener">dn34:1.3.14–1.3.19</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">dn34/vi/minh_chau</a>)</span>
+</div></div>
+
+## Ba pháp
+
+<div class="kinh"><div class="kinh-head">Thân cận người lành, nghe pháp, như lý tác ý, hành pháp - DN34 1.4.1–1.4.4</div><div class="kinh-body">
+<p class="pali">Tayo dhammā bahukārā, tayo dhammā bhāvetabbā …pe… tayo dhammā sacchikātabbā. Katame tayo dhammā bahukārā? Sappurisasaṁsevo, saddhammassavanaṁ, dhammānudhammappaṭipatti. Ime tayo dhammā bahukārā.</p>
+<p class="viet">Có ba pháp có nhiều tác dụng, có ba pháp cần phải tu tập, có ba pháp cần phải biến tri, có ba pháp cần phải đoạn trừ, có ba pháp chịu phần tai hại, có ba pháp đưa đến thù thắng, có ba pháp rất khó thể nhập, có ba pháp cần được sanh khởi, có ba pháp cần được thắng tri, có ba pháp cần được tác chứng.</p>
+<p class="viet">I) Thế nào là ba pháp có nhiều tác dụng? Giao thiệp với thiện nhân, nghe diệu pháp, hành trì pháp và tùy pháp. Ðó là ba pháp có nhiều tác dụng.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/dn34/pli/ms" target="_blank" rel="noopener">dn34:1.4.1–1.4.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">dn34/vi/minh_chau</a>)</span>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Ba căn bất thiện, ba căn thiện - DN34 1.4.17–1.4.24</div><div class="kinh-body">
+<p class="pali">Katame tayo dhammā hānabhāgiyā? Tīṇi akusalamūlāni— lobho akusalamūlaṁ, doso akusalamūlaṁ, moho akusalamūlaṁ. Ime tayo dhammā hānabhāgiyā. Katame tayo dhammā visesabhāgiyā? Tīṇi kusalamūlāni— alobho kusalamūlaṁ, adoso kusalamūlaṁ, amoho kusalamūlaṁ. Ime tayo dhammā visesabhāgiyā.</p>
+<p class="viet">V) Thế nào là ba pháp chịu phần tai hại? Ba bất thiện căn: Tham bất thiện căn, sân bất thiện căn, si bất thiện căn. Ðó là ba pháp chịu phần tai hại.</p>
+<p class="viet">Vi) Thế nào là ba pháp đưa đến thù thắng? Ba thiện căn: Vô tham thiện căn, vô sân thiện căn, vô si thiện căn. Ðó là ba pháp đưa đến thù thắng.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/dn34/pli/ms" target="_blank" rel="noopener">dn34:1.4.17–1.4.24</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">dn34/vi/minh_chau</a>)</span>
+</div></div>
+
+Thân cận người lành, nghe chánh pháp, suy nghĩ đúng đắn và thực hành theo pháp: bốn điều này đi chung như một chuỗi. Gần [thiện tri thức](/tra-cuu/thien-tri-thuc/) là bước đầu.
+
+## Bốn pháp
+
+<div class="kinh"><div class="kinh-head">Bốn bánh xe - DN34 1.5.1–1.5.5</div><div class="kinh-body">
+<p class="pali">Cattāro dhammā bahukārā, cattāro dhammā bhāvetabbā …pe… cattāro dhammā sacchikātabbā. Katame cattāro dhammā bahukārā? Cattāri cakkāni— patirūpadesavāso, sappurisūpanissayo, attasammāpaṇidhi, pubbe ca katapuññatā. Ime cattāro dhammā bahukārā.</p>
+<p class="viet">Có bốn pháp có nhiều tác dụng, có bốn pháp cần phải tu tập, có bốn pháp cần phải biến tri, có bốn pháp cần phải đoạn trừ, có bốn pháp chịu phần tai hại, có bốn pháp đưa đến thù thắng, có bốn pháp rất khó thể nhập, có bốn pháp cần được sanh khởi, có bốn pháp cần được thắng tri, có bốn pháp cần được tác chứng.</p>
+<p class="viet">I) Thế nào là bốn pháp có nhiều tác dụng? Bốn bánh xe: Trú ở trung quốc, thân cận thắng nhân, chánh nguyện tự thân, tạo phước trong quá khứ. Ðó là bốn pháp có nhiều tác dụng.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/dn34/pli/ms" target="_blank" rel="noopener">dn34:1.5.1–1.5.5</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">dn34/vi/minh_chau</a>)</span>
+</div></div>
+
+## Bảy pháp
+
+<div class="kinh"><div class="kinh-head">Bảy Thánh tài - DN34 1.8.1–1.8.4</div><div class="kinh-body">
+<p class="pali">Satta dhammā bahukārā …pe… satta dhammā sacchikātabbā. Katame satta dhammā bahukārā? Satta ariyadhanāni— saddhādhanaṁ, sīladhanaṁ, hiridhanaṁ, ottappadhanaṁ, sutadhanaṁ, cāgadhanaṁ, paññādhanaṁ.</p>
+<p class="viet">Có bảy pháp có nhiều tác dụng, có bảy pháp cần phải tu tập, có bảy pháp cần phải biến tri, có bảy pháp cần phải đoạn trừ, có bảy pháp chịu phần tai hại, có bảy pháp đưa đến thù thắng, có bảy pháp rất khó thể nhập, có bảy pháp cần được sanh khởi, có bảy pháp cần được thắng tri, có bảy pháp cần được tác chứng.</p>
+<p class="viet">I) Thế nào là bảy pháp, có nhiều tác dụng? Bảy tài sản: Tín tài, giới tài, tàm tài, quí tài, văn tài, thí tài, tuệ tài. Ðó là bảy pháp có nhiều tác dụng.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/dn34/pli/ms" target="_blank" rel="noopener">dn34:1.8.1–1.8.4</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">dn34/vi/minh_chau</a>)</span>
+</div></div>
+
+## Ý nghĩa
+
+- **Không phóng dật là gốc.** Pháp có nhiều tác dụng nhất được nêu đầu tiên: siêng năng, không buông lung trong việc lành.
+- **Mỗi pháp có việc của nó.** Có pháp cần tu, có pháp cần biết, có pháp cần buông; học pháp là học cách đối xử đúng với từng điều.
+- **Bạn lành và lời khuyên.** Dễ nghe lời khuyên và có bạn tốt là hai pháp đưa đến tiến bộ.
+
+## Đối chiếu
+
+*(tham khảo)*
+
+- **Bản Hán tương đương:** Trường A-hàm, [Kinh Thập Thượng (DA 10)](/blog/da10-kinh-thap-thuong/).
+- **Kinh liên quan:** [Kinh Phúng Tụng, phần 1](/blog/dn33-kinh-phung-tung-sangiti-phan-1/) (một bảng pháp số khác của tôn giả Sāriputta).
+- **Phần sau:** Kinh Thập Thượng, phần 2 (tám, chín, mười pháp).
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Thiện tri thức](/tra-cuu/thien-tri-thuc/) · [Nghiệp](/tra-cuu/nghiep/)
+
+## Nguồn tham khảo
+
+- **Pāli DN 34:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/dn34/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn34</a>.
+- **Bản Việt DN 34:** HT. Thích Minh Châu dịch, Kinh Trường Bộ - <a href="https://suttacentral.net/dn34/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/dn34/vi/minh_chau</a>.

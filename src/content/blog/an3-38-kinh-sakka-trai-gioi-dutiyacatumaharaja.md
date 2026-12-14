@@ -1,0 +1,85 @@
+---
+title: "Kinh Sakka (AN 3.38): Bài kệ về ngày trai giới được nói lại cho đúng"
+seoTitle: "Kinh Sakka AN 3.38: bài kệ trai giới của Thiên chủ Sakka và lời Đức Phật nói lại"
+description: "AN 3.38: Thiên chủ Sakka đọc kệ ai giữ trai giới tám phần thì giống như ta; Đức Phật nói kệ ấy hát sai, chỉ hợp với vị A-la-hán đã ly tham, sân, si."
+pubDate: 2026-12-14T20:45:00+07:00
+category: "kinh-dien"
+subcategory: "kinh-tang-chi"
+tags: ["kinh tăng chi", "an 3.38", "sakka", "trai giới", "bát quan trai", "uposatha", "dutiyacatumaharaja"]
+work: "Kinh Bốn Đại Vương thứ hai (Dutiyacatumahārājasutta), Tăng Chi Bộ Kinh"
+heroImage: "/images/posts/an3-38-sakka-trai-gioi-hero-v1.webp"
+heroAlt: "Kinh Sakka AN 3.38 - vầng trăng rằm trên mái chùa nhỏ giữa đồng quê"
+source: "Pāli AN 3.38: SuttaCentral (Mahāsaṅgīti) · Việt: HT. Thích Minh Châu dịch, trên SuttaCentral"
+draft: false
+index: false
+---
+
+> **Tóm tắt nhanh:** Thiên chủ Sakka nói kệ với chư Thiên cõi Ba mươi ba: ai giữ trai giới đủ tám phần vào ngày mười bốn, ngày rằm, ngày mồng tám thì giống như ta. Đức Phật dạy bài kệ ấy hát sai, vì Sakka chưa ly tham, sân, si; chỉ vị Tỷ-kheo A-la-hán, đã ly tham, sân, si, mới nói kệ ấy cho đúng.
+
+## Bối cảnh
+
+Kinh thuộc phẩm Sứ Giả Của Trời (Chương Ba Pháp). Tên kinh trong bản Pāli là Dutiyacatumahārājasutta; bản Việt đặt tên là Sakka. Tên bài trong kế hoạch (Được Nuôi Dưỡng Tế Nhị) thật ra là kinh kế tiếp (AN 3.39); bài này viết theo đúng nội dung kinh AN 3.38 trên SuttaCentral.
+
+Bản Pāli theo SuttaCentral (Mahāsaṅgīti); bản Việt của **HT. Thích Minh Châu**. Đoạn nào chưa đối chiếu chắc từng câu với Pāli thì chỉ trích bản Việt.
+
+## Bài kệ của Thiên chủ Sakka
+
+<div class="kinh"><div class="kinh-head">Sakka nói kệ - AN3.38 1.1–2.6</div><div class="kinh-body">
+<p class="pali">“Bhūtapubbaṁ, bhikkhave, sakko devānamindo deve tāvatiṁse anunayamāno tāyaṁ velāyaṁ imaṁ gāthaṁ abhāsi: ‘Cātuddasiṁ pañcadasiṁ, yā ca pakkhassa aṭṭhamī; Pāṭihāriyapakkhañca, aṭṭhaṅgasusamāgataṁ; Uposathaṁ upavaseyya, yopissa mādiso naro’ti.</p>
+<p class="viet">Thuở xưa, này các Tỷ-kheo, Thiên chủ Sakka đang thuyết giảng cho chư Thiên ở cõi Trời thứ Ba mươi ba, trong khi ấy, nói lên bài kệ như sau:</p>
+<p class="viet">Ngày mười bốn, ngày rằm</p>
+<p class="viet">Ngày tám trong nửa tháng</p>
+<p class="viet">Kể cả phần đặc biệt</p>
+<p class="viet">Khéo đầy đủ cả tám</p>
+<p class="viet">Theo làm lễ Bố-tát</p>
+<p class="viet">Vị ấy giống như ta.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/an3.38/pli/ms" target="_blank" rel="noopener">an3.38:1.1–2.6</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/an3.38/vi/minh_chau" target="_blank" rel="noopener">an3.38/vi/minh_chau</a>)</span>
+</div></div>
+
+## Kệ bị hát sai
+
+<div class="kinh"><div class="kinh-head">Lời Đức Phật - AN3.38</div><div class="kinh-body">
+<p class="viet">Bài kệ ấy, này các Tỷ-kheo, đã bị Thiên chủ Sakka hát sai, không hát đúng, nói sai, không nói đúng. Vì cớ sao? Thiên chủ Sakka, này các Tỷ-kheo, chưa ly tham, chưa ly sân, chưa ly si. Còn vị Tỷ-kheo, này các Tỷ-kheo, là bậc A-la-hán, lậu hoặc đã đoạn tận, Phạm hạnh đã thành, việc nên làm đã làm, gánh nặng đã đặt xuống, mục đích đã thành đạt, hữu kiết sử đã đoạn tận, chánh trí giải thoát. Với vị Tỷ-kheo ấy, này các Tỷ-kheo, lời nói này mới là thích đáng.</p>
+<p class="viet">Ngày mười bốn, ngày rằm</p>
+<p class="viet">Ngày tám trong nửa tháng</p>
+<p class="viet">Kể cả phần đặc biệt</p>
+<p class="viet">Khéo đầy đủ cả tám</p>
+<p class="viet">Theo làm lễ Bố-tát</p>
+<p class="viet">Vị ấy giống như ta.</p>
+<p class="viet">Vì cớ sao? Vị Tỷ-kheo ấy, này các Tỷ-kheo, đã ly tham, đã ly sân, đã ly si.</p>
+<span class="kinh-cite">Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/an3.38/vi/minh_chau" target="_blank" rel="noopener">an3.38/vi/minh_chau</a>)</span>
+</div></div>
+
+## Ai nói kệ ấy cho đúng
+
+<div class="kinh"><div class="kinh-head">Vị A-la-hán - AN3.38</div><div class="kinh-body">
+<p class="viet">Bài kệ ấy, này các Tỷ-kheo, đã bị Thiên chủ Sakka hát sai, không hát đúng … Vì cớ sao? Ta nói rằng Thiên chủ Sakka, này các Tỷ-kheo, chưa giải thoát khỏi sanh, già, chết, sầu, bi, khổ, ưu, não. Còn vị Tỷ-kheo, này các Tỷ-kheo, là bậc A-la-hán … chánh trí giải thoát. Với vị Tỷ-kheo ấy, này các Tỷ-kheo, lời nói này mới là thích đáng:</p>
+<p class="viet">Ngày mười bốn, ngày rằm</p>
+<p class="viet">Ngày tám trong nửa tháng</p>
+<p class="viet">Kể cả phần đặc biệt</p>
+<p class="viet">Khéo đầy đủ cả tám</p>
+<p class="viet">Theo làm lễ Bố-tát</p>
+<p class="viet">Vị ấy giống như ta.</p>
+<span class="kinh-cite">Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/an3.38/vi/minh_chau" target="_blank" rel="noopener">an3.38/vi/minh_chau</a>)</span>
+</div></div>
+
+## Ý nghĩa
+
+- **Trai giới là con đường, không phải danh hiệu.** Kinh nói giữ trai giới là tốt, nhưng giống được bậc thánh là khi đã ly tham, sân, si.
+- **Chư thiên cũng chưa giải thoát.** Sakka là vua cõi trời vẫn chưa ly tham, sân, si; con người có thể tu tập vượt lên.
+- **Một ngày sống thanh tịnh.** Ngày trai giới là dịp tập sống giản dị, giữ giới trọn vẹn trong một ngày.
+
+## Đối chiếu
+
+*(tham khảo)*
+
+- **Bản Hán tương đương (gần):** Tăng Nhất A-hàm EA 24.6 (trai giới, bát quan trai); Tạp A-hàm SA 1117 (trong nhóm SA 1109-1120).
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Uposatha](/tra-cuu/uposatha/), [Sakka](/tra-cuu/sakka/), [A-la-hán](/tra-cuu/a-la-han/), [Tam độc](/tra-cuu/tam-doc/)
+
+## Nguồn tham khảo
+
+- **Pāli AN 3.38:** SuttaCentral, bản Mahāsaṅgīti (CC0) - <a href="https://suttacentral.net/an3.38/pli/ms" target="_blank" rel="noopener">suttacentral.net/an3.38</a>.
+- **Bản Việt AN 3.38:** HT. Thích Minh Châu dịch, Kinh Tăng Chi Bộ - <a href="https://suttacentral.net/an3.38/vi/minh_chau" target="_blank" rel="noopener">suttacentral.net/an3.38/vi/minh_chau</a>.

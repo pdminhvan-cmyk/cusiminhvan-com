@@ -41,6 +41,11 @@ export const subcategories: Record<string, { slug: string; name: string; desc: s
     { slug: 'tieu-bo', name: 'Tiểu Bộ', desc: 'Khuddaka Nikāya — Tiểu Bộ Kinh trong tạng Pāḷi: Tiểu Tụng, Kinh Tập, Phật Tự Thuyết, Phật Thuyết Như Vậy, Thiên Cung Sự, Ngạ Quỷ Sự, Phật Sử, Hạnh Tạng, Trưởng Lão Tăng Kệ, Trưởng Lão Ni Kệ, Phân Tích Đạo, Milinda Vấn Đạo, Diễn Giải, Cẩm Nang Học Phật, Tam Tạng Chỉ Nam, Thánh Nhân Ký Sự, Bổn Sanh…; nguyên văn Pāḷi, bản Việt và đối chiếu Hán tạng khi có.', image: '/images/posts/khp1-hero-v1.webp' },
     { slug: 'kinh-phap-cu', name: 'Kinh Pháp Cú', desc: 'Dhammapada — Kinh Pháp Cú: 423 câu kệ thuộc Tiểu Bộ, tạng Pāḷi; đối chiếu Pháp Cú kinh (法句經) Hán tạng.' },
     { slug: 'kinh-dai-thua', name: 'Kinh Đại Thừa', desc: 'Mahāyāna — các kinh Đại Thừa trong Hán tạng: Bát-nhã Tâm Kinh, Kim Cang, Pháp Hoa…; nguyên văn Hán (CBETA), đối chiếu Phạn văn khi có nguồn, bản Việt và giải thích.' },
+    { slug: 'kinh-truong-bo', name: 'Kinh Trường Bộ', desc: 'Dīgha Nikāya - Trường Bộ Kinh: 34 bài kinh dài trong tạng Pāḷi, bản Việt HT. Thích Minh Châu; đối chiếu Trường A-hàm (長阿含) Hán tạng.' },
+    { slug: 'kinh-tang-chi', name: 'Kinh Tăng Chi', desc: 'Aṅguttara Nikāya - Tăng Chi Bộ Kinh: các kinh xếp theo pháp số từ một đến mười một trong tạng Pāḷi; đối chiếu Tăng Nhất A-hàm (增壹阿含).' },
+    { slug: 'kinh-bach-du', name: 'Kinh Bách Dụ', desc: 'Bách Dụ Kinh (百喻經, T209): những truyện ngụ ngôn ngắn Tăng-già-tư-na soạn, Cầu-na-tì-địa dịch Hán; nguyên văn Hán (CBETA) đối chiếu bản Việt.' },
+    { slug: 'luc-to-dan-kinh', name: 'Lục Tổ Đàn Kinh', desc: 'Lục Tổ Đại Sư Pháp Bảo Đàn Kinh (六祖大師法寶壇經, T2008): lời dạy của Lục Tổ Huệ Năng; nguyên văn Hán (CBETA) đối chiếu bản Việt.' },
+    { slug: 'kinh-tu-thap-nhi-chuong', name: 'Kinh Tứ Thập Nhị Chương', desc: 'Kinh Bốn Mươi Hai Chương (四十二章經, T784): bộ kinh Hán dịch sớm nhất, tương truyền do Ca-diếp-ma-đằng và Trúc Pháp Lan dịch; nguyên văn Hán đối chiếu bản Việt.' },
   ],
   'kien-thuc-bo-tro': [
     { slug: 'lich-su-viet-nam', name: 'Lịch sử Việt Nam', desc: 'Lịch sử Việt Nam — bối cảnh dân tộc, văn hoá để hiểu sự du nhập và phát triển của Phật giáo.' },

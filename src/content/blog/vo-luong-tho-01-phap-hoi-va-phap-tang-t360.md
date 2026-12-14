@@ -1,0 +1,212 @@
+---
+title: "Kinh Vô Lượng Thọ (T360) - Bài 1: Pháp hội ở núi Linh Thứu và Tỳ-kheo Pháp Tạng phát tâm"
+seoTitle: "Kinh Vô Lượng Thọ bài 1: pháp hội và Tỳ-kheo Pháp Tạng"
+description: "Phần mở đầu Kinh Vô Lượng Thọ (T360): A-nan hỏi vì sao Đức Phật rạng rỡ, chuyện vua bỏ ngôi thành Tỳ-kheo Pháp Tạng, kệ tán Phật và năm kiếp tư duy."
+pubDate: 2026-12-14T17:04:00+07:00
+category: "kinh-dien"
+subcategory: "kinh-dai-thua"
+tags: ["kinh đại thừa", "vô lượng thọ", "t360", "tịnh độ", "pháp tạng", "a-di-đà", "a-nan", "thế tự tại vương", "phát nguyện", "khương tăng khải"]
+work: "Phật Thuyết Vô Lượng Thọ Kinh (佛說無量壽經)"
+heroImage: "/images/posts/vo-luong-tho-01-hero-v1.webp"
+heroAlt: "Kinh Vô Lượng Thọ bài 1 — chữ Hán 佛說無量壽經, Tỳ-kheo Pháp Tạng phát tâm"
+source: "CBETA, T12, no. 360 (ghi Khương Tăng Khải dịch, đời Tào Ngụy) · Bản Việt: Thích Tuệ Đăng dịch, trên rongmotamhon.net · Pāli DN 14: SuttaCentral (Mahāsaṅgīti) · Việt: HT. Thích Minh Châu dịch, trên SuttaCentral"
+draft: false
+index: false
+---
+
+> **Tóm tắt nhanh:** Kinh Vô Lượng Thọ (<span class="han">佛說無量壽經</span>, T360) là một trong ba kinh căn bản của Tịnh độ tông. Bài 1 đi qua phần mở đầu quyển thượng: Đức Phật ở núi Kỳ-xà-quật (Linh Thứu), Tôn giả [A-nan](/tra-cuu/ananda/) thấy dung sắc Đức Phật rạng rỡ khác thường nên hỏi; Đức Phật kể chuyện rất xa xưa, một vị vua nghe Phật Thế Tự Tại Vương thuyết pháp, bỏ ngôi xuất gia, hiệu là **Pháp Tạng**, đọc bài kệ tán Phật rồi xin được nghe về hạnh trang nghiêm cõi Phật. Sau khi được chỉ cho thấy hai trăm mười ức cõi Phật, Pháp Tạng **tư duy suốt năm kiếp** để chọn lấy hạnh thanh tịnh. Bài sau sẽ đọc 48 đại nguyện.
+
+## Bối cảnh
+
+Đại Chánh tạng xếp năm bản Hán của cùng một hệ kinh liền nhau, từ T360 đến T364 (dòng đầu bản CBETA ghi No. 360 [Nos. 361-364]). T360 là bản phổ biến nhất ở Trung Hoa, Nhật Bản, Việt Nam, truyền thống ghi là do **Khương Tăng Khải** dịch đời Tào Ngụy. Giới nghiên cứu ngày nay còn bàn về người dịch và niên đại thật của bản này; bài chỉ đọc văn bản như CBETA đang lưu.
+
+Kinh này **không có bản Pāli tương đương**. Nó thuộc văn học [Đại Thừa](/tra-cuu/dai-thua/), xoay quanh lời nguyện của một vị [Bồ-tát](/tra-cuu/bo-tat/) và cõi Phật hình thành từ lời nguyện ấy. Trong loạt bài này, các đoạn mô tả cõi An Lạc được đọc như **biểu tượng của một tâm nguyện**, và phần nào là lời kinh, phần nào là nhận xét của bài sẽ được ghi rõ.
+
+Bản Việt trích dưới đây là của **Thích Tuệ Đăng**, trong kho Kinh Bắc truyền của rongmotamhon.net. Bài chọn bản này vì nó dịch đúng theo T360 (ví dụ tên các vị Bồ-tát Diệu Đức, Từ Thị, Thiện Tư Nghị khớp với Hán văn). Chỗ nào bản Việt khác chữ Hán, bài ghi chú ngay sau khối trích.
+
+## Pháp hội ở núi Kỳ-xà-quật
+
+<div class="kinh"><div class="kinh-head">Mở đầu: Đức Phật ở núi Kỳ-xà-quật cùng đại chúng - T0360</div><div class="kinh-body">
+<p class="han">我聞如是：</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngã văn như thị:</p>
+<p class="han">一時佛住王舍城耆闍崛山中，與大比丘眾萬二千人俱，一切大聖神通已達，其名曰：尊者了本際、尊者正願、尊者正語、尊者大號、尊者仁賢、尊者離垢、尊者名聞、尊者善實、尊者具足、尊者牛王、尊者優樓頻䗍迦葉、尊者伽耶迦葉、尊者那提迦葉、尊者摩訶迦葉、尊者舍利弗、尊者大目揵連、尊者劫賓那、尊者大住、尊者大淨志、尊者摩訶周那、尊者滿願子、尊者離障閡、尊者流灌、尊者堅伏、尊者面王、尊者果乘、尊者仁性、尊者喜樂、尊者善來、尊者羅云、尊者阿難，皆如斯等上首者也。</p>
+<p class="viet">Tôi nghe như vầy: Một thời, đức Phật trụ trong núi Kỳ Xà Quật thuộc thành Vương Xá, cùng với một vạn hai ngàn vị Ðại Tỷ Khưu. Những vị đó đều là bậc Ðại Thánh đã đạt được phép thần thông. Các vị ấy tên là: tôn giả Liễu Bản Tế, tôn giả Chính Nguyện, tôn giả Chính Ngữ, tôn giả Ðại Hiệu, tôn giả Nhân Hiền, tôn giả Ly Cấu, tôn giả Danh Văn, tôn giả Thiện Thật, tôn giả Cụ Túc, tôn giả Ngưu Vương, tôn giả Ưu Lâu Tần Loa Ca Diếp, tôn giả Già Da Ca Diếp, tôn giả Na Ðề Ca Diếp, tôn giả Ma Ha Ca Diếp, tôn giả Xá Lợi Phất, tôn giả Ðại Mục Kiền Lyên, tôn giả Kiếp Tân Na, tôn giả Ðại Trụ, tôn giả Ðại Tịnh Chí, tôn giả Ma Ha Chu Na, tôn giả Mãn Nguyện Tử, tôn giả Ly Chướng, tôn giả Lưu Quán, tôn giả Kiên Phục, tôn giả Diện Vương, tôn giả Dị Thừa, tôn giả Nhân Tính, tôn giả Gia Lạc, tôn giả Thiện Lai, tôn giả La Vân, tôn giả A Nan. Các vị trên đây đều là những bậc Thượng Thủ.</p>
+<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 265c06–c17 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_001" target="_blank" rel="noopener">CBETA T0360_001</a>) · Bản dịch Thích Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmglspm_viet3.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+</div></div>
+
+Danh sách đại chúng rất dài: một vạn hai ngàn vị Tỳ-kheo, trong đó có những tên quen thuộc từ kinh Nikāya như ba anh em Ca-diếp, Đại Ca-diếp, Xá-lợi-phất, Mục-kiền-liên; cùng với các Bồ-tát như Phổ Hiền, Diệu Đức (tức Văn Thù), Từ Thị (tức Di-lặc). Phần tiếp theo (không trích ở đây) mô tả các Bồ-tát ấy noi theo hạnh nguyện của Bồ-tát Phổ Hiền, thị hiện cuộc đời của một vị Phật từ cung trời Đâu-suất đến khi chuyển pháp luân.
+
+Kinh dùng một ví dụ để giải thích việc "thị hiện" ấy: như nhà ảo thuật đã học thông suốt, có thể tùy ý hiện ra hình đàn ông, đàn bà mà tự mình biết rõ đó là ảo thuật. Đây là cách kinh nói rằng các vị Bồ-tát đi vào đời để giúp người mà không bị cuốn theo những vai mình đóng.
+
+## A-nan hỏi vì sao Đức Phật rạng rỡ
+
+<div class="kinh"><div class="kinh-head">A-nan thấy dung sắc Đức Phật khác thường - T0360</div><div class="kinh-body">
+<p class="han">爾時，世尊諸根悅豫，姿色清淨，光顏巍巍。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhĩ thời, Thế Tôn chư căn duyệt dự, tư sắc thanh tịnh, quang nhan nguy nguy.</p>
+<p class="han">尊者阿難承佛聖旨，即從座起，偏袒右肩，長跪合掌而白佛言：「今日世尊諸根悅豫，姿色清淨，光顏巍巍，如明鏡淨影暢表裏，威容顯耀超絕無量，未曾瞻覩殊妙如今。唯然，大聖！我心念言：『今日世尊住奇特法、今日世雄住佛所住、今日世眼住導師行、今日世英住最勝道、今日天尊行如來德。去來現在佛佛相念，得無今佛念諸佛耶？何故威神光光乃爾？』」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tôn giả A-nan thừa Phật thánh chỉ, tức tòng tọa khởi, thiên đản hữu kiên, trường quỵ cáp chưởng nhi bạch Phật ngôn: “Kim nhật Thế Tôn chư căn duyệt dự, tư sắc thanh tịnh, quang nhan nguy nguy, như minh kính tịnh ảnh sướng biểu lý, uy dung hiển diệu siêu tuyệt vô lượng, vị tằng chiêm đổ thù diệu như kim. Duy nhiên, đại thánh! Ngã tâm niệm ngôn: ‘Kim nhật Thế Tôn trú cơ đặc pháp, kim nhật thế hùng trú Phật sở trú, kim nhật thế nhãn trú đạo sư hành, kim nhật thế anh trú tối thắng đạo, kim nhật thiên tôn hành Như Lai đức. Khứ lai hiện tại Phật Phật tương niệm, đắc vô kim Phật niệm chư Phật da? Hà cố uy thần quang quang nãi nhĩ?’”</p>
+<p class="viet">Các vị Bồ Tát ở đây cũng giống như thế, các ngài học hết các pháp, quán thông kinh điển, thâu tóm sự lý, xét cùng nghĩa nhiệm, thấy biết xác thực. Rồi ở trong vô số cõi Phật đều hiện ra trọn đủ các pháp như thế, chỉ dẫn cho mười phương chúng sinh, vô lượng chúng sinh đều cùng hộ niệm. Cảnh giới chư Phật an trụ, Bồ Tát đều trụ trong đó; Ðại Thánh tọa nơi nào, đều có Bồ Tát tọa nơi đó. Giáo pháp của Ðức Như Lai thuyết giảng Bồ Tát đều tuyên dương một cách rốt ráo, là bậc Ðại Sư cho các hàng Bồ Tát, các ngài đem thiền định, trí tuệ thâm diệu chỉ bày cho chúng sinh đời mạt pháp thông hiểu các pháp tính, thấy rõ các pháp tướng và thấu suốt các cõi để cúng dường chư Phật. Lại hóa hiện thân hình lẹ như chớp nhoáng, biến hiện lưới vô úy, hiểu suốt mọi pháp huyễn hóa, xé rách lưới ma, cởi mọi ràng buộc; vượt qua địa vị Thanh Văn, Duyên Giác, được phép tam muội: Không, Vô Tướng, Vô Nguyện. Các ngài khéo lập phương tiện, chỉ rõ ba thừa: Thanh Văn, Duyên Giác, Bồ Tát. Sau khi giáo hóa đã xong, không còn sở hữu, các ngài lại hiện ra có sinh tử, chứ thực ra các pháp cũng không vật gì thấy có, chẳng sinh, chẳng diệt, tất cả đều bình đẳng, thành diệu pháp vô lượng tổng trì bách thiên tam muội. Các căn trí tuệ, yên lặng vô cùng, vào sâu tới pháp tạng của Bồ Tát, được pháp Hoa Nghiêm tam muội của Phật, tuyên dương giảng nghĩa hết thảy kinh điển mà vẫn trụ vào phép định sâu xa mầu nhiệm, thấy tất cả chư Phật hiện tại, trong một giây phút hiện ra khắp nơi, cứu giúp muôn loài, chịu nhiều khổ não, phân biệt chỉ rõ chân thật, được trí biện tài của các đức Như Lai, rồi thể nhập tiếng nói của chúng sinh, khai hóa cho hết thảy, vượt qua các pháp sở hữu của thế gian, kiên tâm giữ đạo cứu đời. Ðối với hết thảy chúng sinh, các ngài tùy ý tự tại, lấy việc cứu giúp chúng sinh làm trách nhiệm nặng nề, giữ gìn pháp tạng của chư Phật khiến cho thường còn chẳng mất. Lại khởi lòng đại bi thương xót chúng sinh, diễn lời đại từ, trao con mắt Pháp, ngăn ba chốn dữ, mở cửa Bồ Ðề, lại đem pháp không ai cầu thỉnh mà thí hóa cho chúng dân như người con trọn hiếu, kính thương cha mẹ, đối với chúng sinh như đối với chính mình. Các ngài đã gây mọi nhân lành, qua khỏi đường sinh tử, được vô lượng công đức của chư Phật. Trí tuệ sáng suốt của các ngài cũng không thể nghĩ bàn. Các vị Bồ Tát Ðại Sĩ như thế, không thể kể sao cho xiết, cùng một lúc tới dự hội.</p>
+<p class="viet">Bấy giờ, đức Thế Tôn thân căn vui đẹp, dáng điệu nghiêm tịnh, sắc mặt hồng sáng. Tôn giả A Nan thấy vậy, liền từ tòa ngồi đứng dậy, trễ vai áo bên phải, quỳ gối chắp tay, bạch Phật rằng:</p>
+<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 266b27–c07 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_001" target="_blank" rel="noopener">CBETA T0360_001</a>) · Bản dịch Thích Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmglspm_viet3.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+</div></div>
+
+<div class="kinh"><div class="kinh-head">Đức Phật hỏi lại: chư Thiên bảo ông, hay tự ông thấy? - T0360</div><div class="kinh-body">
+<p class="han">於是世尊告阿難曰：「云何，阿難！諸天教汝來問佛耶？自以慧見問威顏乎？」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ư thị Thế Tôn cáo A-nan viết: “Vân hà, A-nan! Chư thiên giáo nhữ lai vấn Phật da? Tự dĩ tuệ kiến vấn uy nhan hồ?”</p>
+<p class="han">阿難白佛：「無有諸天來教我者，自以所見問斯義耳。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> A-nan bạch Phật: “Vô hữu chư thiên lai giáo ngã giả, tự dĩ sở kiến vấn tư nghĩa nhĩ.”</p>
+<p class="han">佛言：「善哉，阿難！所問甚快。發深智慧真妙辯才，愍念眾生問斯慧義。如來以無盡大悲矜哀三界，所以出興於世，光闡道教，普令群萌獲真法利。無量億劫難值難見，猶靈瑞華時時乃出。今所問者多所饒益，開化一切諸天人民。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngôn: “Thiện tai, A-nan! Sở vấn thậm khoái. Phát thâm trí tuệ chân diệu biện tài, mẫn niệm chúng sanh vấn tư tuệ nghĩa. Như Lai dĩ vô tận đại bi căng ai tam giới, sở dĩ xuất hưng ư thế, quang xiển đạo giáo, phổ lệnh quần manh hoạch chân pháp lợi. Vô lượng ức kiếp nan trị nan kiến, do linh thuỵ hoa thời thời nãi xuất. Kim sở vấn giả đa sở nhiêu ích, khai hoa nhất thiết chư thiên nhân dân.</p>
+<p class="viet">- Bạch đức Thế Tôn! Hôm nay đức Thế Tôn thân căn vui đẹp, thân tướng nghiêm tịnh, sắc mặt hồng sáng, như tấm gương trong sạch, sáng suốt trong ngoài, oai dũng rõ rệt, tướng tốt tuyệt vời, chưa từng thấy có. Kính bạch Ðức Ðại Thánh! Lòng con nghĩ rằng: Hôm nay có lẽ đức Thế Tôn trụ vào nơi pháp kỳ diệu! Hôm nay đức Thế Hùng trụ vào chốn chư Phật trụ! Hôm nay đức Thế Nhãn trụ vào hạnh của đấng Ðạo Sư! Hôm nay đức Thế Anh trụ vào đạo tối thắng! Hôm nay đức Thiên Tôn hành theo đức của đức Như Lai! Chư Phật ba đời: quá khứ, hiện tại, vị lai đã cùng một ý nghĩ độ sinh. Phải chăng hôm nay đức Như Lai đang tư duy chư Phật tư duy chăng? Vì sao oai thần của Ngài chói sáng như vậy?</p>
+<p class="viet">Bấy giờ, Ðức Thế Tôn bảo Ngài A Nan rằng:</p>
+<p class="viet">- A Nan! Có phải chư Thiên nhờ ông đến hỏi ta hay tự ông khởi ý hỏi việc đó?</p>
+<p class="viet">A Nan bạch Phật rằng:</p>
+<p class="viet">- Bạch Ðấng Ðại Bi Thế Tôn! Không phải chư Thiên đến nhờ con, chính tự bản thân con thấy biết mà hỏi việc đó.</p>
+<p class="viet">Phật dạy rằng:</p>
+<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 266c07–c16 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_001" target="_blank" rel="noopener">CBETA T0360_001</a>) · Bản dịch Thích Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmglspm_viet3.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+</div></div>
+
+Mấy điểm đáng để ý trong đoạn này, chỉ dựa trên văn kinh:
+
+- **Câu hỏi đến từ quan sát của A-nan.** Đức Phật hỏi lại: chư Thiên bảo ông hỏi, hay tự ông thấy? A-nan đáp: tự con thấy. Đức Phật khen câu hỏi ấy. Kinh đặt giá trị vào việc tự mình quan sát và tự mình hỏi.
+- **Lý do Như Lai ra đời** được nói gọn: vì lòng đại bi thương xót chúng sinh trong ba cõi, để khai sáng đạo giáo, cho mọi người được lợi ích chân thật.
+- **"Dùng sức một bữa ăn mà thọ mạng trăm ngàn vạn kiếp"** (đoạn ngay sau) là cách kinh Đại Thừa nói về sự tự tại của định và tuệ nơi Như Lai. Bài không đọc câu này như một mô tả sinh học; kinh tự giải thích lý do ngay sau đó: vì "định và tuệ của Như Lai thông suốt không cùng".
+
+## Chuyện xưa: chư Phật quá khứ và vua Pháp Tạng
+
+<div class="kinh"><div class="kinh-head">Từ Phật Đĩnh Quang đến Phật Thế Tự Tại Vương; vua xuất gia hiệu Pháp Tạng - T0360</div><div class="kinh-body">
+<p class="han">佛告阿難：「乃往過去久遠無量不可思議無央數劫，錠光如來興出於世，教化度脫無量眾生，皆令得道乃取滅度。次有如來名曰光遠、次名月光、次名栴檀香、次名善山王、次名須彌天冠、次名須彌等曜、次名月色、次名正念、次名離垢、次名無著、次名龍天、次名夜光、次名安明頂、次名不動地、次名琉璃妙華、次名琉璃金色、次名金藏、次名炎光、次名炎根、次名地種、次名月像、次名日音、次名解脫華、次名莊嚴光明、次名海覺神通、次名水光、次名大香、次名離塵垢、次名捨厭意、次名寶炎、次名妙頂、次名勇立、次名功德持慧、次名蔽日月光、次名日月琉璃光、次名無上琉璃光、次名最上首、次名菩提華、次名月明、次名日光、次名華色王、次名水月光、次名除癡冥、次名度蓋行、次名淨信、次名善宿、次名威神、次名法慧、次名鸞音、次名師子音、次名龍音、次名處世，如此諸佛皆悉已過。</p>
+<p class="han">「爾時，次有佛名世自在王如來、應供、等正覺、明行足、善逝、世間解、無上士、調御丈夫、天人師、佛、世尊。時有國王，聞佛說法心懷悅豫，尋發無上正真道意，棄國、捐王，行作沙門，號曰法藏，高才勇哲與世超異。詣世自在王如來所，稽首佛足，右遶三匝，長跪合掌以頌讚曰：</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhĩ thời, thứ hữu Phật danh thế tự tại vương Như Lai, Ứng Cúng, đẳng chánh giác, minh hạnh túc, thiện thệ, thế gian giải, vô thướng sĩ, điều ngự trượng phu, thiên nhân sư, Phật, Thế Tôn. Thời hữu quốc vương, văn Phật thuyết pháp tâm hoài duyệt dự, tầm phát vô thướng chánh chân đạo ý, khí quốc, quyên vương, hành tác sa-môn, gào viết pháp tạng, cao tài dũng triết dữ thế siêu dị. Nghệ thế tự tại vương Như Lai sở, kê thủ Phật túc, hữu nhiễu tam táp, trường quỵ cáp chưởng dĩ tụng tán viết:</p>
+<p class="viet">- Về đời xưa kia, cách nay rất lâu xa, không thể tính bàn được là bao nhiêu kiếp, có đức Ðĩnh Quang Như Lai thị hiện ra đời, giáo hóa độ thoát vô lượng chúng sinh đều được đạo quả, rồi Ngài mới diệt độ. Thứ đến, có đức Như Lai tên là Quang Viễn, thứ đến tên là Nguyệt Quang, thứ đến tên là Chiên Ðàn Hương, thứ đến tên là Thiện Sơn Vương, thứ đến tên là Tu Di Thiên Quán, thứ đến tên là Tu Di Ðẳng Diệu, thứ đến tên là Nguyệt Sắc, thứ đến tên là Chính Niệm, thứ đến tên là Ly Cấu, thứ đến tên là Vô Trước, thứ đến tên là Long Thiên, thứ đến tên là Dạ Quang, thứ đến tên là An Minh Ðỉnh, thứ đến tên là Bất Ðộng Ðịa, thứ đến tên là Lưu Ly Diệu Hoa, thứ đến tên là Lưu Ly Kim Sắc, thứ đến tên là Kim Tạng, thứ đến tên là Viêm Quang, thứ đến tên là Viêm Căn, thứ đến tên là Ðịa Chủng, thứ đến tên là Nguyệt Tượng, thứ đến tên là Nhật Âm, thứ đến tên là Giải Thoát Hoa, thứ đến tên là Trang Nghiêm Quang Minh, thứ đến tên là Hải Giác Thần Thông, thứ đến tên là Thủy Quang, thứ đến tên là Ðại Hương, thứ đến tên là Ly Trần Cấu, thứ đến tên là Xả Yếm Ý, thứ đến tên là Bảo Viêm, thứ đến tên là Diệu Ðỉnh, thứ đến tên là Dũng Lập, thứ đến tên là Công Ðức Trí Tuệ, thứ đến tên là Tế Nhật Nguyệt Quang, thứ đến tên là Nhật Nguyệt Lưu Ly Quang, thứ đến tên là Vô Thượng Lưu Ly Quang, thứ đến tên là Tối Thượng Thủ, thứ đến tên là Bồ Ðề Hoa, thứ đến tên là Nguyệt Minh, thứ đến tên là Nhật Quang, thứ đến tên là Hoa Sắc Vương, thứ đến tên là Thủy Nguyệt Quang, thứ đến tên là Trừ Si Minh, thứ đến tên là Ðộ Cái Hạnh, thứ đến tên là Tịnh Tín, thứ đến tên là Thiện Túc, thứ đến tên là Uy Thần, thứ đến tên là Pháp Tuệ, thứ đến tên là Loan Âm, thứ đến tên là Sư Tử Âm, thứ đến tên là Long Âm, thứ đến tên là Xử Thế. Các đức Phật trên đây đều đã qua đời hết.</p>
+<p class="viet">Sau đó, lại có đức Phật tên Thế Tự Tại Vương, Như Lai, Ứng Cúng, Chính Ðẳng Chính Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Ðiều Ngự Trượng Phu, Thiên Nhân Sư; Phật Thế Tôn.</p>
+<p class="viet">Lúc ấy, có vị Quốc Vương nghe Phật thuyết pháp, sinh lòng vui vẻ, liền phát tâm Vô Thượng Bồ Ðề, lìa cõi nước, bỏ ngôi vua, xuất gia làm Sa Môn, hiệu là Pháp Tạng, tài cao, trí dũng khác đời. Ngài Pháp Tạng đến chỗ Ðức Thế Tự Tại Vương Như Lai, cúi đầu lễ dưới chân Phật, đi quanh theo phía bên phải ba vòng, rồi quỳ gối chắp tay và khen ngợi rằng:</p>
+<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 266c23–267a20 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_001" target="_blank" rel="noopener">CBETA T0360_001</a>) · Bản dịch Thích Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmglspm_viet3.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+</div></div>
+
+Đức Phật kể một danh sách năm mươi ba vị Phật quá khứ, bắt đầu từ Phật Đĩnh Quang (<span class="han">錠光</span>, cũng gọi Nhiên Đăng), rồi đến Phật Thế Tự Tại Vương. Dưới thời Phật Thế Tự Tại Vương, một vị vua nghe pháp, phát tâm Vô thượng Bồ-đề, bỏ nước bỏ ngôi, làm sa-môn hiệu là Pháp Tạng (<span class="han">法藏</span>, "kho tàng Pháp").
+
+Lối kể "chư Phật quá khứ" không phải chỉ có ở kinh Đại Thừa. Trong Trường Bộ, Kinh Đại Bổn (DN 14) cũng mở đầu bằng danh sách bảy vị Phật, từ Phật Vipassī chín mươi mốt kiếp trước đến chính Đức Phật Thích-ca:
+
+<div class="kinh"><div class="kinh-head">Bảy vị Phật trong Kinh Đại Bổn - DN14 1.4.1–1.4.7</div><div class="kinh-body">
+<p class="pali">“Ito so, bhikkhave, ekanavutikappe yaṁ vipassī bhagavā arahaṁ sammāsambuddho loke udapādi. Ito so, bhikkhave, ekatiṁse kappe yaṁ sikhī bhagavā arahaṁ sammāsambuddho loke udapādi. Tasmiññeva kho, bhikkhave, ekatiṁse kappe vessabhū bhagavā arahaṁ sammāsambuddho loke udapādi. Imasmiññeva kho, bhikkhave, bhaddakappe kakusandho bhagavā arahaṁ sammāsambuddho loke udapādi. Imasmiññeva kho, bhikkhave, bhaddakappe koṇāgamano bhagavā arahaṁ sammāsambuddho loke udapādi. Imasmiññeva kho, bhikkhave, bhaddakappe kassapo bhagavā arahaṁ sammāsambuddho loke udapādi. Imasmiññeva kho, bhikkhave, bhaddakappe ahaṁ etarahi arahaṁ sammāsambuddho loke uppanno.</p>
+<p class="viet">—Này các Tỷ-kheo, chín mươi mốt kiếp về trước, Thế Tôn Vipassì (Tỳ-bà-thi), bậc A-la-hán, Chánh Ðẳng Giác ra đời. Này các Tỷ-kheo, ba mươi mốt kiếp về trước, Thế Tôn Sikhì (Thi-khí) bậc A-la-hán, Chánh Ðẳng Giác ra đời. Này các Tỷ-kheo, cũng trong ba mươi mốt kiếp ấy, Thế Tôn Vessabhù (Tỳ-xá-bà) bậc A-la-hán, Chánh Ðẳng Giác ra đời. Này các Tỷ-kheo cũng trong tiền kiếp ấy, Thế Tôn Kakusandha (Câu-lâu-tôn) bậc A-la-hán, Chánh Ðẳng Giác ra đời. Này các Tỷ-kheo, cũng trong tiền kiếp ấy, Thế Tôn Konāgamana (Câu-na-hàm) bậc A-la-hán, Chánh Ðẳng Giác ra đời. Này các Tỷ-kheo, cũng trong tiền kiếp ấy, Thế Tôn Kassapa (Ca-diếp) bậc A-la-hán, Chánh Ðẳng Giác ra đời. Này các Tỷ-kheo, cũng trong tiền kiếp ấy, nay Ta, bậc A-la-hán, Chánh Ðẳng Giác ra đời.</p>
+<span class="kinh-cite">Pāḷi: <a href="https://suttacentral.net/dn14/pli/ms" target="_blank" rel="noopener">dn14:1.4.1–1.4.7</a> · Việt: HT. Thích Minh Châu (<a href="https://suttacentral.net/dn14/vi/minh_chau" target="_blank" rel="noopener">dn14/vi/minh_chau</a>)</span>
+</div></div>
+
+So hai danh sách:
+
+- **DN 14** có bảy vị, đặt trong khung thời gian "chín mươi mốt kiếp", "ba mươi mốt kiếp", "kiếp Hiền này"; mục đích là cho thấy con đường giác ngộ là một quy luật lặp lại, không phải chuyện riêng của một người.
+- **T360** có năm mươi ba vị, trong thời gian "không thể tính bàn"; mục đích là dẫn tới câu chuyện một vị Bồ-tát phát nguyện.
+- Hai kinh chung một ý: vị Phật hiện tại đứng trong một dòng truyền thừa dài của những người đã đi trên cùng con đường.
+
+## Kệ tán Phật và lời thề của Pháp Tạng
+
+Pháp Tạng đến lễ Phật Thế Tự Tại Vương và đọc một bài kệ dài, thường được gọi là **kệ Thán Phật**. Phần đầu khen dung sắc, giới, định, tuệ của Phật; phần sau là lời thề của chính Pháp Tạng. Dưới đây là đoạn lời thề, trích Hán văn:
+
+<div class="kinh"><div class="kinh-head">Kệ Thán Phật: lời thề của Pháp Tạng (trích Hán văn) - T0360</div><div class="kinh-body">
+<p class="han">願我作佛，</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nguyện ngã tác Phật,</p>
+<p class="han">齊聖法王，</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Tề thánh pháp vương,</p>
+<p class="han">過度生死，</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Quá độ sanh tử,</p>
+<p class="han">靡不解脫。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> My bất giải thoát.</p>
+<p class="han">布施、調意、</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Bố thí, điều ý,</p>
+<p class="han">戒、忍、精進，</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Giới, nhẫn, tinh tiến,</p>
+<p class="han">如是三昧，</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Như thị tam-muội,</p>
+<p class="han">智慧為上。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Trí tuệ vi thướng.</p>
+<p class="han">吾誓得佛，</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Ngô thệ đắc Phật,</p>
+<p class="han">普行此願，</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phổ hành thử nguyện,</p>
+<p class="han">一切恐懼，</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Nhất thiết khủng cụ,</p>
+<p class="han">為作大安。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Vi tác đại an.</p>
+<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 267b01–b05 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_001" target="_blank" rel="noopener">CBETA T0360_001</a>)</span>
+</div></div>
+
+Bản Việt của Thích Tuệ Đăng dịch bài kệ này thành thơ năm chữ, gộp cả bài vào một đoạn liền (người đọc có thể xem toàn bài ở nguồn ghi cuối bài). Ý chính của đoạn trên, tóm lại theo Hán văn:
+
+- Nguyện khi thành Phật được như bậc Pháp vương, vượt khỏi sinh tử, không ai không được giải thoát.
+- Nêu sáu hạnh: bố thí, điều phục ý, trì giới, nhẫn nhục, tinh tấn, thiền định, và "trí tuệ là trên hết".
+- Thề thành Phật để làm trọn nguyện này: với tất cả những ai sợ hãi, sẽ làm chỗ an ổn lớn (<span class="han">一切恐懼，為作大安</span>).
+
+Điểm đáng chú ý: lời nguyện đầu tiên của Pháp Tạng không phải là một cõi đẹp, mà là **sáu ba-la-mật** và việc **làm chỗ an cho người đang sợ hãi**. Cõi An Lạc ở các bài sau chỉ là hình thức của tâm nguyện ấy.
+
+## Xin nghe hạnh trang nghiêm cõi Phật, rồi tư duy năm kiếp
+
+<div class="kinh"><div class="kinh-head">Pháp Tạng xin nghe hạnh tịnh độ; ví dụ lường biển bằng đấu - T0360</div><div class="kinh-body">
+<p class="han">佛語阿難：「時世自在王佛告法藏比丘：『如所修行莊嚴佛土，汝自當知。』</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngữ A-nan: “Thời thế tự tại vương Phật cáo pháp tạng Tỳ-kheo: ‘Như sở tu hành trang nghiêm Phật thổ, nhữ tự đương tri.’</p>
+<p class="han">「比丘白佛：『斯義弘深，非我境界。唯願世尊廣為敷演諸佛如來淨土之行。我聞此已，當如說修行成滿所願。』</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Tỳ-kheo bạch Phật: ‘Tư nghĩa hoằng thâm, phi ngã cảnh giới. Duy nguyện Thế Tôn quảng vi phu diễn chư Phật Như Lai tịnh thổ chi hành. Ngã văn thử dĩ, đương như thuyết tu hành thành mãn sở nguyện.’</p>
+<p class="han">「爾時，世自在王佛知其高明志願深廣，即為法藏比丘而說經言：『譬如大海，一人斗量，經歷劫數尚可窮底，得其妙寶。人有至心精進，求道不止，會當剋果，何願不得？』</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Nhĩ thời, thế tự tại vương Phật tri kỳ cao minh chí nguyện thâm quảng, tức vi pháp tạng Tỳ-kheo nhi thuyết kinh ngôn: ‘Thí như đại hải, nhất nhân đẩu lượng, kinh lịch kiếp số thượng khả cùng để, đắc kỳ diệu bảo. Nhân hữu chí tâm tinh tiến, cầu đạo bất chỉ, hội đương khắc quả, hà nguyện bất đắc?’</p>
+<p class="han">「於是，世自在王佛即為廣說二百一十億諸佛剎土天人之善惡、國土之粗妙，應其心願悉現與之。</p>
+<p class="han">「時彼比丘聞佛所說嚴淨國土，皆悉覩見。超發無上殊勝之願，其心寂靜，志無所著，一切世間無能及者。具足五劫，思惟攝取莊嚴佛國清淨之行。」</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thời bỉ Tỳ-kheo văn Phật sở thuyết nghiêm tịnh quốc thổ, giai tất đổ kiến. Siêu phát vô thướng thù thắng chi nguyện, kỳ tâm tịch tĩnh, chí vô sở trước, nhất thiết thế gian vô năng cập giả. Cụ túc ngũ kiếp, tư duy nhiếp thủ trang nghiêm Phật quốc thanh tịnh chi hành.”</p>
+<p class="viet">Bấy giờ Ðức Thế Tự Tại Vương bảo Tỉ Khưu Pháp Tạng rằng: “Chắc ông đã biết cách tu hành để trang nghiêm cõi Phật rồi chăng?”</p>
+<p class="viet">Tỉ Khưu Pháp Tạng bạch Phật: “Nghĩa ấy sâu rộng không thể nghĩ bàn, không phải cảnh giới của con. Kính xin Thế Tôn rộng lòng diễn giải hạnh nguyện về cảnh giới Tịnh Ðộ của chư Phật cho con nghe. Nghe rồi, con sẽ y theo thuyết đó tu hành cho hoàn thành sở nguyện”.</p>
+<p class="viet">Khi ấy, đức Phật Thế Tự Tại Vương biết ông là người cao minh có chí nguyện sâu rộng, liền nói Kinh cho Tỉ Khưu Pháp Tạng nghe rằng: “Ví như người lấy đấu để lường biển cả, trải qua nhiều kiếp còn có thể lường tới đáy sâu, lấy được của báu. Huống chi, người dốc lòng tinh tiến cầu đạo không mỏi mệt, ắt sẽ có kết quả, nguyện gì mà chẳng được”.</p>
+<p class="viet">Ðức Phật Thế Tự Tại Vương lại nói rộng ra hai trăm năm mươi ức cõi nước chư Phật, việc lành dữ của trời và người, sự tốt xấu của cõi nước ứng hợp với tâm nguyện cho ngài Tỉ khưu Pháp Tạng nghe. Khi Tỉ Khưu Pháp Tạng nghe Phật nói thấy rõ hết cõi nước trang nghiêm, thanh tịnh, liền khởi sinh ý nguyện thù thắng tuyệt vời; tâm Ngài vắng lặng, chí không vướng mắc, giữ gìn hạnh thanh tịnh, trang nghiêm Phật độ đầy đủ trong năm kiếp mà tất cả thế gian không ai sánh bằng.</p>
+<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 267b23–c08 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_001" target="_blank" rel="noopener">CBETA T0360_001</a>) · Bản dịch Thích Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmglspm_viet3.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+</div></div>
+
+Ghi chú về khối trích:
+
+- **Ví dụ lường biển bằng đấu.** Phật Thế Tự Tại Vương nói: như một người dùng đấu tát biển, trải qua nhiều kiếp còn có thể thấy đáy và lấy được của báu; người dốc lòng tinh tấn cầu đạo không ngừng thì nguyện gì mà chẳng thành. Đây là lời khích lệ về sự bền bỉ, không phải lời hứa về phép lạ.
+- **Số cõi Phật.** Hán văn ghi <span class="han">二百一十億</span> (hai trăm mười ức). Bản Việt ở đoạn này dịch là "hai trăm năm mươi ức", nhưng ở đoạn ngay sau lại dịch đúng "hai trăm mười ức". Bài giữ nguyên bản Việt và ghi chú để người đọc biết.
+- **"Đầy đủ năm kiếp"** (<span class="han">具足五劫</span>): Pháp Tạng không phát nguyện vội. Kinh nói ông "tâm vắng lặng, chí không vướng mắc", rồi mới tư duy suốt năm kiếp để chọn lấy hạnh thanh tịnh. "Kiếp" là đơn vị thời gian rất dài trong vũ trụ quan Ấn Độ; ở đây nó nhấn mạnh sự cân nhắc kỹ lưỡng.
+
+<div class="kinh"><div class="kinh-head">Thọ mạng Phật Thế Tự Tại Vương; Pháp Tạng trình đã nhiếp thủ hạnh thanh tịnh - T0360</div><div class="kinh-body">
+<p class="han">佛言：「其佛壽命四十二劫。</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> Phật ngôn: “Kỳ Phật thọ mạng tứ thập nhị kiếp.</p>
+<p class="han">「時法藏比丘攝取二百一十億諸佛妙土清淨之行。如是修已，詣彼佛所，稽首禮足，遶佛三匝，合掌而住，白言：『世尊！我已攝取莊嚴佛土清淨之行。』</p>
+<p class="hanviet"><strong>Phiên âm Hán-Việt:</strong> “Thời pháp tạng Tỳ-kheo nhiếp thủ nhị bách nhất thập ức chư Phật diệu thổ thanh tịnh chi hành. Như thị tu dĩ, nghệ bỉ Phật sở, kê thủ lễ túc, nhiễu Phật tam táp, cáp chưởng nhi trú, bạch ngôn: ‘Thế Tôn! Ngã dĩ nhiếp thủ trang nghiêm Phật thổ thanh tịnh chi hành.’</p>
+<p class="viet">- Thọ mệnh của Ðức Phật ấy được bốn mươi hai kiếp.</p>
+<p class="viet">Lúc ấy, Tỉ Khưu Pháp Tạng giữ lấy hạnh thanh tịnh trong hai trăm mười ức cõi nước mầu nhiệm của chư Phật. Sau khi chứng quả, Ngài đến chỗ Ðức Phật Thế Tự Tại Vương dập đầu lễ dưới chân Phật, đi chung quanh Phật ba vòng rồi đứng lại, chấp tay bạch Phật rằng:</p>
+<p class="viet">- Lạy Ðức Thế Tôn! Con đã giữ được hạnh thanh tịnh để trang nghiêm cõi Phật rồi!</p>
+<span class="kinh-cite">Hán: CBETA, T12, no. 360, p. 267c09–c13 (<a href="https://cbetaonline.dila.edu.tw/zh/T0360_001" target="_blank" rel="noopener">CBETA T0360_001</a>) · Bản dịch Thích Tuệ Đăng (nguồn: <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmglspm_viet3.html" target="_blank" rel="noopener">rongmotamhon.net</a>)</span>
+</div></div>
+
+Đoạn này khép lại phần chuẩn bị. Ngay sau đó, Phật Thế Tự Tại Vương bảo Pháp Tạng hãy nói ra cho đại chúng nghe, và Pháp Tạng bắt đầu nêu từng lời nguyện. Đó là nội dung bài 2.
+
+## Ý nghĩa
+
+- **Một câu chuyện về phát tâm.** Trước khi có cõi nước nào, kinh kể một người nghe pháp, cảm động, bỏ địa vị, và hỏi: tôi nên tu như thế nào? Đó là khởi điểm mà ai cũng có thể hiểu: muốn làm một việc lớn thì bắt đầu từ việc học và tự hỏi.
+- **Sự cân nhắc trước khi hứa.** Pháp Tạng được thấy hai trăm mười ức cõi, cả tốt lẫn xấu, rồi mới chọn. Trong đời sống, đây là một bài học dễ áp dụng: tìm hiểu kỹ, nhìn cả mặt tốt và mặt xấu, rồi mới cam kết.
+- **Trí tuệ là trên hết.** Ngay trong bài kệ, Pháp Tạng đặt trí tuệ lên đầu sáu hạnh. Đọc kinh Tịnh độ mà quên câu này thì dễ biến kinh thành một lời hứa dễ dãi; nhớ câu này thì thấy kinh vẫn nằm trong dòng chung của Phật pháp: giới, định, tuệ.
+- **Làm chỗ an cho người sợ hãi.** Lời thề ấy rất gần với đời thường: lắng nghe một người bạn đang hoảng loạn, ở bên người thân lúc bệnh. Nếu ai đó đang gặp khủng hoảng nghiêm trọng, hãy tìm đến người thân, bác sĩ hoặc cơ sở y tế gần nhất.
+- **Tịnh độ là pháp môn tu tâm, không phải cầu khấn.** Cõi nước Pháp Tạng phát nguyện xây dựng không phải phần thưởng ban cho người khấn vái. Kinh kể đó là kết quả của năm kiếp tư duy và vô lượng kiếp tu hạnh. Người đọc học ở đây cách phát tâm và giữ lời nguyện bằng việc làm, không phải một thế lực bên ngoài để xin xỏ.
+
+## Đối chiếu
+
+*(tham khảo)*
+
+- **Chư Phật quá khứ:** Trường Bộ, DN 14 (Kinh Đại Bổn), danh sách bảy vị Phật.
+- **Phật Nhiên Đăng (Đĩnh Quang) trong hệ Bát-nhã:** [Kinh Kim Cang, bài 4](/blog/kim-cang-bat-nha-04-cuu-canh-vo-nga-t235/) kể việc Phật Nhiên Đăng thọ ký.
+- **Sáu ba-la-mật và hạnh Bồ-tát:** [Kinh Kim Cang, bài 1](/blog/kim-cang-bat-nha-01-phap-hoi-t235/) (bố thí không trụ tướng).
+
+## Tra cứu trong bài
+
+- **Thuật ngữ:** [Tịnh độ](/tra-cuu/tinh-do/) · [Bồ-tát](/tra-cuu/bo-tat/) · [Ba-la-mật](/tra-cuu/ba-la-mat/) · Bồ-đề · [Kiếp](/tra-cuu/kiep/) · [Niết-bàn](/tra-cuu/niet-ban/) · [Đại Thừa](/tra-cuu/dai-thua/)
+- **Nhân vật:** [Đức Phật](/tra-cuu/duc-phat/) · [A-nan](/tra-cuu/ananda/) · [A-di-đà](/tra-cuu/a-di-da/) · Phật Nhiên Đăng · [Phổ Hiền](/tra-cuu/pho-hien/) · [Văn Thù](/tra-cuu/van-thu/) · [Di-lặc](/tra-cuu/di-lac/)
+
+## Đọc tiếp
+
+- [Kinh Kim Cang Bát-nhã (T235) - Bài 1: Pháp hội và câu hỏi an trụ tâm](/blog/kim-cang-bat-nha-01-phap-hoi-t235/)
+- [Kinh Kim Cang Bát-nhã (T235) - Bài 4: Không có pháp gọi là Bồ-tát](/blog/kim-cang-bat-nha-04-cuu-canh-vo-nga-t235/)
+
+## Nguồn tham khảo
+
+- **Hán văn T360:** CBETA, T12, no. 360, 佛說無量壽經, 曹魏 康僧鎧譯, quyển thượng, p. 265c–267c — <a href="https://cbetaonline.dila.edu.tw/zh/T0360_001" target="_blank" rel="noopener">cbetaonline.dila.edu.tw/zh/T0360_001</a> (CBETA, CC BY-NC-SA). Dấu câu theo CBETA.
+- **Bản Việt T360:** Thích Tuệ Đăng dịch, "Kinh Vô Lượng Thọ Phật", kho Kinh Bắc truyền — <a href="https://rongmotamhon.net/xem-kinh_kinh-vo-luong-tho-phat_ccmglspm_viet3.html" target="_blank" rel="noopener">rongmotamhon.net</a>. Chính tả giữ theo nguồn.
+- **Pāli DN 14:** SuttaCentral, bản Mahāsaṅgīti (CC0) — <a href="https://suttacentral.net/dn14/pli/ms" target="_blank" rel="noopener">suttacentral.net/dn14</a>; bản Việt HT. Thích Minh Châu, Kinh Trường Bộ, trên SuttaCentral.
+- Phiên âm Hán-Việt trong các khối trích do máy chuyển tự (src/mk.py, dựa trên aham/src/gen.py), cần soát trước khi đăng.
