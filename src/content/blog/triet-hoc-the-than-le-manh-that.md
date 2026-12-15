@@ -38,7 +38,7 @@ Phần lớn sách lịch sử triết học Ấn Độ xếp Thế Thân vào D
 ## Đọc tiếp
 
 - [Luận điểm: Thế Thân không phải nhà duy tâm](/blog/luan-diem-the-than-khong-phai-nha-duy-tam/)
-- [Tiểu sử HT. Thích Trí Siêu - Lê Mạnh Thát](/blog/le-manh-that-thich-tri-sieu-tieu-su/)
+- [Tiểu sử HT. Thích Trí Siêu - Lê Mạnh Thát](/tra-cuu/thich-tri-sieu/)
 - [Các công trình khác của Lê Mạnh Thát](/blog/le-manh-that-cac-cong-trinh-khac/)
 - [HT. Thích Trí Siêu - Lê Mạnh Thát: tác phẩm và bản dịch](/blog/le-manh-that-tac-pham-va-ban-dich/)
 

@@ -22,7 +22,7 @@ Theo thư mục của Tu viện Quảng Đức và Wikipedia, ngài có hơn hai
 
 ## Tiểu sử
 
-[Tiểu sử HT. Thích Trí Siêu - Lê Mạnh Thát](/blog/le-manh-that-thich-tri-sieu-tieu-su/)
+[Tiểu sử HT. Thích Trí Siêu - Lê Mạnh Thát](/tra-cuu/thich-tri-sieu/)
 
 ## Lịch sử Phật giáo Việt Nam
 
@@ -90,7 +90,7 @@ Theo thư mục của Tu viện Quảng Đức và Wikipedia, ngài có hơn hai
 
 ## Đọc tiếp
 
-- [Tiểu sử HT. Thích Trí Siêu - Lê Mạnh Thát](/blog/le-manh-that-thich-tri-sieu-tieu-su/)
+- [Tiểu sử HT. Thích Trí Siêu - Lê Mạnh Thát](/tra-cuu/thich-tri-sieu/)
 - [Lịch sử Phật giáo Việt Nam: tổng quan](/blog/lich-su-phat-giao-viet-nam-le-manh-that-tong-quan/)
 - [Tổng tập Văn học Phật giáo Việt Nam: tổng quan](/blog/tong-tap-van-hoc-phat-giao-viet-nam-tong-quan/)
 

@@ -52,7 +52,7 @@ Bài này là thư mục, ghi theo trang tiểu sử và thư mục của Tu vi�
 
 ## Đọc tiếp
 
-- [Tiểu sử HT. Thích Trí Siêu - Lê Mạnh Thát](/blog/le-manh-that-thich-tri-sieu-tieu-su/)
+- [Tiểu sử HT. Thích Trí Siêu - Lê Mạnh Thát](/tra-cuu/thich-tri-sieu/)
 - [Triết học Thế Thân](/blog/triet-hoc-the-than-le-manh-that/)
 - [Luận điểm: thơ thiền Lý - Trần và vấn đề tác quyền](/blog/luan-diem-tho-thien-ly-tran-va-tac-quyen/)
 - [HT. Thích Trí Siêu - Lê Mạnh Thát: tác phẩm và bản dịch](/blog/le-manh-that-tac-pham-va-ban-dich/)

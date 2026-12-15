@@ -41,7 +41,7 @@ Ngày 20 tháng 11 năm 2011, con được [Hoà thượng Thích Từ Thông](/
 
 ### Hoà thượng Thích Trí Siêu – GS Lê Mạnh Thát
 
-Ngày mồng 1 tháng 11 năm Bính Ngọ (âm lịch), tại Trúc Lâm Giác Hải, Quảng Trị, con được [Hoà thượng Thích Trí Siêu – GS Lê Mạnh Thát](/blog/le-manh-that-thich-tri-sieu-tieu-su/) truyền thụ **Bồ-đề tâm giới**, nhận làm đệ tử và đặt pháp danh **Nguyên Văn** (源文). Ơn pháp nhũ ấy, con nguyện lấy sự học hành chân thật và giữ gìn giới tâm để đền đáp.
+Ngày mồng 1 tháng 11 năm Bính Ngọ (âm lịch), tại Trúc Lâm Giác Hải, Quảng Trị, con được [Hoà thượng Thích Trí Siêu – GS Lê Mạnh Thát](/tra-cuu/thich-tri-sieu/) truyền thụ **Bồ-đề tâm giới**, nhận làm đệ tử và đặt pháp danh **Nguyên Văn** (源文). Ơn pháp nhũ ấy, con nguyện lấy sự học hành chân thật và giữ gìn giới tâm để đền đáp.
 
 <div class="tri-an-grid">
 <figure><img src="/images/posts/cu-si-minh-van-cung-ht-tri-sieu.jpg" alt="Cư sĩ Minh Vân bên Hoà thượng Thích Trí Siêu" loading="lazy"><figcaption>Cư sĩ Minh Vân bên Hoà thượng Thích Trí Siêu</figcaption></figure>

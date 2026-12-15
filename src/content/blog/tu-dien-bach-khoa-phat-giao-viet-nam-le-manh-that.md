@@ -38,7 +38,7 @@ Hai tập đầu mới đi được một phần rất nhỏ của vần A, cho 
 ## Đọc tiếp
 
 - [Lịch sử PGVN tập 1, chương 10: Đàm Hoằng và tư tưởng Tịnh độ](/blog/lich-su-phat-giao-viet-nam-tap-1-chuong-10-dam-hoang/)
-- [Tiểu sử HT. Thích Trí Siêu - Lê Mạnh Thát](/blog/le-manh-that-thich-tri-sieu-tieu-su/)
+- [Tiểu sử HT. Thích Trí Siêu - Lê Mạnh Thát](/tra-cuu/thich-tri-sieu/)
 - [Các công trình khác của Lê Mạnh Thát](/blog/le-manh-that-cac-cong-trinh-khac/)
 - [HT. Thích Trí Siêu - Lê Mạnh Thát: tác phẩm và bản dịch](/blog/le-manh-that-tac-pham-va-ban-dich/)
 

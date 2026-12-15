@@ -52,7 +52,7 @@ Kho bài này tóm lược tập 1 theo từng chương (12 bài) và giới thi
 - [Chương 1: Phật giáo thời Hùng Vương](/blog/lich-su-phat-giao-viet-nam-tap-1-chuong-1-thoi-hung-vuong/)
 - [Tập 2: từ Lý Nam Đế đến Lý Thái Tông](/blog/lich-su-phat-giao-viet-nam-tap-2-ly-nam-de-den-ly-thai-tong/)
 - [Tập 3: từ Lý Thánh Tông đến Trần Thánh Tông](/blog/lich-su-phat-giao-viet-nam-tap-3-ly-thanh-tong-den-tran-thanh-tong/)
-- [Tiểu sử HT. Thích Trí Siêu - Lê Mạnh Thát](/blog/le-manh-that-thich-tri-sieu-tieu-su/)
+- [Tiểu sử HT. Thích Trí Siêu - Lê Mạnh Thát](/tra-cuu/thich-tri-sieu/)
 - [Phật giáo Việt Nam thời kỳ Mâu Tử](/blog/phat-giao-viet-nam-thoi-ky-mau-tu/)
 
 ## Nguồn tham khảo

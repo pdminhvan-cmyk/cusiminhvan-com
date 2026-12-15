@@ -38,7 +38,7 @@ Theo mục lục: phần khai mạc (diễn từ của HT. Thích Minh Châu, đ
 
 ## Đọc tiếp
 
-- [Tiểu sử HT. Thích Trí Siêu - Lê Mạnh Thát](/blog/le-manh-that-thich-tri-sieu-tieu-su/)
+- [Tiểu sử HT. Thích Trí Siêu - Lê Mạnh Thát](/tra-cuu/thich-tri-sieu/)
 - [Các công trình khác của Lê Mạnh Thát](/blog/le-manh-that-cac-cong-trinh-khac/)
 - [Tổng quan bộ Lịch sử Phật giáo Việt Nam](/blog/lich-su-phat-giao-viet-nam-le-manh-that-tong-quan/)
 - [HT. Thích Trí Siêu - Lê Mạnh Thát: tác phẩm và bản dịch](/blog/le-manh-that-tac-pham-va-ban-dich/)
