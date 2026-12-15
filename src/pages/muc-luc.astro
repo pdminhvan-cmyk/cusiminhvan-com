@@ -1,0 +1,147 @@
+---
+// Mục lục toàn site: cây mở/thu gọn sinh lúc build từ content collection. noindex,follow; không có trong sitemap.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+import { daiThuaSeries, seriesOf } from '../lib/daithua';
+
+const posts = await getCollection('blog', ({ data }) => !data.draft);
+let refs: any[] = [];
+try { refs = await getCollection('reference'); } catch { refs = []; }
+
+type Item = { t: string; u: string };
+type Node = { label: string; id?: string; items?: Item[]; children?: Node[] };
+const coll = new Intl.Collator('vi', { numeric: true, sensitivity: 'base' });
+const bySlug = (a: any, b: any) => coll.compare(a.slug, b.slug);
+const byTitle = (a: Item, b: Item) => coll.compare(a.t, b.t);
+const toItem = (p: any): Item => ({ t: p.data.title, u: `/blog/${p.slug}/` });
+const used = new Set<string>();
+const take = (pred: (p: any) => boolean) => posts.filter((p) => !used.has(p.id) && pred(p)).map((p) => (used.add(p.id), p));
+const sub = (s: string) => take((p) => p.data.subcategory === s).sort(bySlug).map(toItem);
+
+// Tiểu Bộ: gom theo tiền tố slug (tên 15+ tập Khuddaka Nikāya)
+const tieuBoBooks: [string, RegExp][] = [
+  ['Tiểu Tụng (Khuddakapāṭha)', /^khp/], ['Phật Tự Thuyết (Udāna)', /^ud/], ['Phật Thuyết Như Vậy (Itivuttaka)', /^iti/],
+  ['Kinh Tập (Sutta Nipāta)', /^snp/], ['Thiên Cung Sự (Vimānavatthu)', /^vv/], ['Ngạ Quỷ Sự (Petavatthu)', /^pv/],
+  ['Trưởng Lão Tăng Kệ (Theragāthā)', /^thag/], ['Trưởng Lão Ni Kệ (Therīgāthā)', /^thig/], ['Chuyện Tiền Thân (Jātaka)', /^ja/],
+  ['Nghĩa Thích (Niddesa)', /^nidd/], ['Vô Ngại Giải Đạo (Paṭisambhidāmagga)', /^pts/], ['Thánh Nhân Ký Sự (Apadāna)', /^th[ai]-?ap|^tha|^thi/],
+  ['Phật Sử (Buddhavaṃsa)', /^bv/], ['Hạnh Tạng (Cariyāpiṭaka)', /^cp/], ['Cẩm Nang (Nettippakaraṇa)', /^ne/],
+  ['Tạng Luận Giải (Peṭakopadesa)', /^pe/], ['Mi Tiên Vấn Đáp (Milindapañha)', /^mil/],
+];
+const tb = take((p) => p.data.subcategory === 'tieu-bo').sort(bySlug);
+const tbNodes: Node[] = tieuBoBooks.map(([label, re]) => ({ label, items: tb.filter((p) => re.test(p.slug) && !used.has('tb:' + p.id) && used.add('tb:' + p.id)).map(toItem) }));
+const tbRest = tb.filter((p) => !used.has('tb:' + p.id)).map(toItem);
+if (tbRest.length) tbNodes.push({ label: 'Khác', items: tbRest });
+
+const nikaya: Node = { label: 'Nikāya', id: 'nikaya', children: [
+  { label: 'Kinh Trường Bộ', items: sub('kinh-truong-bo') },
+  { label: 'Kinh Trung Bộ', items: sub('kinh-trung-bo') },
+  { label: 'Kinh Tương Ưng', items: sub('kinh-tuong-ung') },
+  { label: 'Kinh Tăng Chi', items: sub('kinh-tang-chi') },
+  { label: 'Kinh Tiểu Bộ', children: tbNodes },
+] };
+const phapCu: Node = { label: 'Kinh Pháp Cú', id: 'phap-cu', items: sub('kinh-phap-cu') };
+const aham: Node = { label: 'A-hàm', id: 'a-ham', children: [
+  { label: 'Trường A-hàm', items: sub('truong-a-ham') },
+  { label: 'Trung A-hàm', items: sub('trung-a-ham') },
+  { label: 'Tạp A-hàm', items: sub('tap-a-ham') },
+  { label: 'Tăng Nhất A-hàm', items: sub('tang-nhat-a-ham') },
+] };
+const dt = take((p) => p.data.subcategory === 'kinh-dai-thua');
+const daiThua: Node = { label: 'Kinh Đại Thừa', id: 'dai-thua', children: daiThuaSeries.map((s) => ({
+  label: s.name,
+  items: dt.filter((p) => seriesOf(p.slug) === s)
+    .sort((a, b) => (s.order ? s.order(a.slug) - s.order(b.slug) : 0) || bySlug(a, b)).map(toItem),
+})) };
+const subLabel: Record<string, string> = {
+  'kinh-bach-du': 'Kinh Bách Dụ', 'luc-to-dan-kinh': 'Lục Tổ Đàn Kinh', 'kinh-tu-thap-nhi-chuong': 'Kinh Tứ Thập Nhị Chương',
+  'truyen-ke-ke-tho': 'Truyện kể – kệ thơ', 'khai-luan-phat-hoc': 'Khái luận Phật học',
+  'lich-su-phat-giao-viet-nam': 'Lịch sử Phật giáo Việt Nam', 'lich-su-phat-giao-an-do': 'Lịch sử Phật giáo Ấn Độ',
+};
+const restOf = (cat: string): Node[] => {
+  const ps = take((p) => p.data.category === cat);
+  const subs = [...new Set(ps.map((p) => p.data.subcategory || ''))];
+  return subs.map((s) => ({ label: subLabel[s] || (s ? s.replace(/-/g, ' ') : 'Khác'),
+    items: ps.filter((p) => (p.data.subcategory || '') === s).sort(bySlug).map(toItem) }));
+};
+const kinhKhac: Node = { label: 'Kinh khác', id: 'kinh-khac', children: restOf('kinh-dien') };
+const kienThuc: Node = { label: 'Kiến thức', id: 'kien-thuc', children: restOf('kien-thuc-bo-tro') };
+const video = restOf('video-chia-se');
+const leftover = take(() => true).map(toItem);
+
+const typeLabel: Record<string, string> = { 'thuat-ngu': 'Giáo lý – thuật ngữ', 'nhan-vat': 'Nhân vật', 'dia-danh': 'Địa danh',
+  'tac-pham': 'Tác phẩm', 'tac-gia': 'Tác giả', 'giang-su': 'Giảng sư', 'thoi-diem': 'Thời điểm' };
+const thuatNgu: Node = { label: 'Thuật ngữ', id: 'thuat-ngu', children: Object.keys(typeLabel).map((k) => ({
+  label: typeLabel[k], items: refs.filter((r) => r.data.type === k).map((r) => ({ t: r.data.term, u: `/tra-cuu/${r.slug}/` })).sort(byTitle),
+})) };
+
+const prune = (n: Node): Node | null => {
+  const children = (n.children || []).map(prune).filter(Boolean) as Node[];
+  return children.length || n.items?.length ? { ...n, children } : null;
+};
+const tree = ([
+  { label: 'Tam Tạng', id: 'tam-tang', children: [nikaya, aham, daiThua, phapCu, kinhKhac] },
+  thuatNgu, kienThuc,
+  ...(video.length ? [{ label: 'Video chia sẻ', id: 'video', children: video }] : []),
+  ...(leftover.length ? [{ label: 'Khác', id: 'khac', items: leftover }] : []),
+] as Node[]).map(prune).filter(Boolean) as Node[];
+const count = (n: Node): number => (n.items?.length || 0) + (n.children || []).reduce((s, c) => s + count(c), 0);
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const render = (n: Node): string =>
+  `<details${n.id ? ` id="${n.id}"` : ''}><summary>${esc(n.label)} <span class="n">(${count(n)})</span></summary>` +
+  (n.children || []).map(render).join('') +
+  (n.items?.length ? `<ul>${n.items.map((i) => `<li><a href="${i.u}">${esc(i.t)}</a></li>`).join('')}</ul>` : '') + '</details>';
+const html = tree.map(render).join('');
+const jumps = [...tree.flatMap((n) => (n.id === 'tam-tang' ? n.children! : [n]))].filter((n) => n.id);
+const nPosts = posts.length, nRefs = refs.length;
+---
+<BaseLayout title="Mục lục" description="Mục lục toàn bộ kinh, bài viết và thuật ngữ trên cusiminhvan.com — mở rộng/thu gọn theo nhóm." robots="noindex, follow">
+  <section class="section container ml-wrap">
+    <div class="section-head">
+      <div class="eyebrow">🗂️ Tra cứu thủ công</div>
+      <h1>Mục lục</h1>
+      <p class="sub">{nPosts} bài · {nRefs} thuật ngữ — bấm vào nhóm để mở</p>
+    </div>
+    <nav class="ml-jump" aria-label="Nhảy tới nhóm">{jumps.map((n) => <a href={`#${n.id}`}>{n.label}</a>)}</nav>
+    <div class="ml-tools" hidden>
+      <input type="search" id="ml-q" placeholder="Lọc theo tiêu đề (có/không dấu)…" aria-label="Lọc mục lục" />
+      <button type="button" id="ml-open">Mở tất cả</button>
+      <button type="button" id="ml-close">Thu gọn tất cả</button>
+      <span id="ml-c" class="n"></span>
+    </div>
+    <div class="ml-tree" id="ml-tree" set:html={html} />
+  </section>
+</BaseLayout>
+<style is:global>
+  .ml-wrap { max-width: 900px; }
+  .ml-jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+  .ml-jump a { padding: 4px 12px; border: 1px solid var(--border); border-radius: 99px; background: var(--card); text-decoration: none; font-size: .92em; }
+  .ml-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 0 0 14px; position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 8px 0; }
+  .ml-tools input { flex: 1 1 240px; padding: 9px 12px; border: 1px solid var(--border); border-radius: 8px; font: inherit; background: var(--card); color: var(--fg); }
+  .ml-tools button { padding: 8px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg-soft); color: var(--fg); font: inherit; cursor: pointer; }
+  .ml-tree details { margin: 2px 0 2px 0; }
+  .ml-tree details details { margin-left: 16px; }
+  .ml-tree summary { cursor: pointer; padding: 6px 4px; font-weight: 600; border-bottom: 1px solid var(--border); }
+  .ml-tree > details > summary { font-size: 1.15em; color: var(--accent-deep); }
+  .ml-tree .n { color: var(--fg-soft); font-weight: 400; font-size: .9em; }
+  .ml-tree ul { margin: 4px 0 8px 18px; padding-left: 12px; }
+  .ml-tree li { padding: 3px 0; line-height: 1.4; }
+  .ml-tree li.x, .ml-tree details.x { display: none; }
+  details[id] { scroll-margin-top: 70px; }
+</style>
+<script is:inline>
+(()=>{const T=document.getElementById('ml-tree'),q=document.getElementById('ml-q'),c=document.getElementById('ml-c');if(!T)return;
+document.querySelector('.ml-tools').hidden=false;
+const D=[...T.querySelectorAll('details')],L=[...T.querySelectorAll('li')];
+const nz=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
+let K;const all=o=>{D.forEach(d=>d.open=o)};
+document.getElementById('ml-open').onclick=()=>all(true);document.getElementById('ml-close').onclick=()=>all(false);
+const openTo=id=>{let d=document.getElementById(id);while(d){if(d.tagName==='DETAILS')d.open=true;d=d.parentElement}};
+document.querySelectorAll('.ml-jump a').forEach(a=>a.addEventListener('click',()=>openTo(a.hash.slice(1))));
+if(location.hash)openTo(location.hash.slice(1));
+let t;q.addEventListener('input',()=>{clearTimeout(t);t=setTimeout(run,150)});
+function run(){const v=nz(q.value.trim());if(!K)K=L.map(l=>nz(l.textContent));
+ if(!v){L.forEach(l=>l.classList.remove('x'));D.forEach(d=>{d.classList.remove('x');d.open=false});c.textContent='';return}
+ let n=0;L.forEach((l,i)=>{const m=K[i].includes(v);l.classList.toggle('x',!m);if(m)n++});
+ for(const d of D.slice().reverse()){const h=!!d.querySelector('li:not(.x)');d.classList.toggle('x',!h);d.open=h}
+ c.textContent=n+' kết quả'}})();
+</script>
