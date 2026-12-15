@@ -47,5 +47,5 @@ Phần II gồm nghiên cứu nguồn gốc Việt Nam về mặt điển cố t
 
 - Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 2, lời tựa: <a href="https://chuabuuminh.vn/thu-vien/luan/5FD051_tong_tap_van_hoc_phat_giao_viet_nam_tap_ii.aspx" target="_blank" rel="noopener">bản gốc</a>
 - Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
-- Thích Nguyên Siêu, Giới thiệu tổng quát các công trình nghiên cứu sử học của sử gia Lê Mạnh Thát: <a href="https://thuvienphatviet.com/thich-nguyen-sieu-gioi-thieu-tong-quat-cac-cong-trinh-nghien-cuu-su-hoc-cua-su-gia-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
+- Ngài Thích Nguyên Siêu, Giới thiệu tổng quát các công trình nghiên cứu sử học của sử gia Lê Mạnh Thát: <a href="https://thuvienphatviet.com/thich-nguyen-sieu-gioi-thieu-tong-quat-cac-cong-trinh-nghien-cuu-su-hoc-cua-su-gia-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

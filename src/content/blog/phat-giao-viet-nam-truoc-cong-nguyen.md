@@ -13,7 +13,7 @@ source: "GS. Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1; Thi�
 draft: false
 ---
 
-> **Tóm tắt nhanh:** Phật giáo đã có mặt trên đất Việt **trước Công nguyên** hay chưa? Các sách trong kho tư liệu chia thành **hai nhóm quan điểm**: GS. Lê Mạnh Thát, dựa vào truyện [Chử Đồng Tử](/tra-cuu/chu-dong-tu/) học đạo với nhà sư Phật Quang (*Lĩnh Nam chích quái*), câu về tháp vua A-dục ở thành Nê Lê (*Giao Châu ký*) và hướng giao thương đường biển, nêu giả thuyết Phật giáo đến vào khoảng **thế kỷ III–II trước Công nguyên**, và sách giáo khoa của TS. Thích Phước Đạt cùng cộng sự ủng hộ quan điểm này. Thiền sư Nhất Hạnh (bút danh Nguyễn Lang) cho rằng đạo Phật vào **khoảng đầu kỷ nguyên**, còn HT. Thích Thiện Hoa đặt mốc **cuối thế kỷ II – thế kỷ III sau Tây lịch**; điểm chung chắc chắn là [Luy Lâu](/tra-cuu/luy-lau/) đã là trung tâm Phật giáo vào nửa sau thế kỷ II. Mọi cứ liệu cho mốc trước Công nguyên đều được **chép lại muộn**, cách sự việc hàng trăm đến hơn một nghìn năm, và **chưa có di vật khảo cổ nào xác nhận**; chính GS. Lê Mạnh Thát cũng viết rằng chỉ khai quật mới giải quyết dứt điểm được. Bài này tách riêng ba lớp: lời sử liệu, luận điểm của từng học giả, và các điểm còn tranh luận.
+> **Tóm tắt nhanh:** Phật giáo đã có mặt trên đất Việt **trước Công nguyên** hay chưa? Các sách trong kho tư liệu chia thành **hai nhóm quan điểm**: GS. Lê Mạnh Thát, dựa vào truyện [Chử Đồng Tử](/tra-cuu/chu-dong-tu/) học đạo với nhà sư Phật Quang (*Lĩnh Nam chích quái*), câu về tháp vua A-dục ở thành Nê Lê (*Giao Châu ký*) và hướng giao thương đường biển, nêu giả thuyết Phật giáo đến vào khoảng **thế kỷ III–II trước Công nguyên**, và sách giáo khoa của Ngài TS. Thích Phước Đạt cùng cộng sự ủng hộ quan điểm này. Thiền sư Nhất Hạnh (bút danh Nguyễn Lang) cho rằng đạo Phật vào **khoảng đầu kỷ nguyên**, còn HT. Thích Thiện Hoa đặt mốc **cuối thế kỷ II – thế kỷ III sau Tây lịch**; điểm chung chắc chắn là [Luy Lâu](/tra-cuu/luy-lau/) đã là trung tâm Phật giáo vào nửa sau thế kỷ II. Mọi cứ liệu cho mốc trước Công nguyên đều được **chép lại muộn**, cách sự việc hàng trăm đến hơn một nghìn năm, và **chưa có di vật khảo cổ nào xác nhận**; chính GS. Lê Mạnh Thát cũng viết rằng chỉ khai quật mới giải quyết dứt điểm được. Bài này tách riêng ba lớp: lời sử liệu, luận điểm của từng học giả, và các điểm còn tranh luận.
 
 <!-- Bài nghiên cứu lịch sử (khuôn đề xuất _DE-XUAT-KHUON-LICH-SU.md). Mọi câu trích sách chép bằng công cụ từ corpus/lspgvn/<sách>/*.vi.txt (bản OCR/lớp chữ, chuẩn NFC); trang = mốc [Trang in: N] đứng trước câu. Sử liệu cổ (Lĩnh Nam chích quái, Giao Châu ký, Thủy kinh chú, Nam Châu dị vật chí, Thiền uyển tập anh) phần lớn được trích LẠI qua bản dịch của GS. Lê Mạnh Thát, vì kho không có nguyên bản các sách này. -->
 
@@ -24,7 +24,7 @@ Câu hỏi *Phật giáo vào nước ta từ bao giờ* không phải đến th
 > "Một phương Giao Châu, đường thông Thiên Trúc, Phật pháp lúc mới tới, thì Giang Đông chưa có, mà Luy Lâu lại dựng chùa hơn hai mươi ngôi, độ Tăng hơn 500 người, dịch kinh 15 quyển, vì nó có trước vậy."
 > — *Trích sách* Lịch sử Phật giáo Việt Nam, tập 1, Lê Mạnh Thát, tr. 17
 
-Bản dịch *Thiền uyển tập anh* của Ngô Đức Thọ – Nguyễn Thúy Nga chép cùng đoạn này với vài chữ khác: "Khi Phật pháp mới đến Giang Châu chưa khắp thì ở Luy Lâu […] đã có tới hai mươi ngôi bảo tháp, độ được hơn năm trăm vị tăng và dịch được mười lăm quyển kinh rồi" (chỗ […] là số chú thích 101 của bản dịch; truyện Thông Biện; bản điện tử trong kho không có số trang in, PDF tr. 70). Sách giáo khoa của Thích Phước Đạt và cộng sự dẫn đoạn này hai lần: ở tr. 27 là "hơn năm trăm vị tăng", nhưng ở tr. 31 lại thành "độ tăng hơn 40 người". Con số này **khác** hai bản dịch kể trên, và chúng tôi **chưa đối chiếu** được với nguyên bản Hán văn.
+Bản dịch *Thiền uyển tập anh* của Ngô Đức Thọ – Nguyễn Thúy Nga chép cùng đoạn này với vài chữ khác: "Khi Phật pháp mới đến Giang Châu chưa khắp thì ở Luy Lâu […] đã có tới hai mươi ngôi bảo tháp, độ được hơn năm trăm vị tăng và dịch được mười lăm quyển kinh rồi" (chỗ […] là số chú thích 101 của bản dịch; truyện Thông Biện; bản điện tử trong kho không có số trang in, PDF tr. 70). Sách giáo khoa của Ngài Phước Đạt và cộng sự dẫn đoạn này hai lần: ở tr. 27 là "hơn năm trăm vị tăng", nhưng ở tr. 31 lại thành "độ tăng hơn 40 người". Con số này **khác** hai bản dịch kể trên, và chúng tôi **chưa đối chiếu** được với nguyên bản Hán văn.
 
 Lời Đàm Thiên chỉ nói Phật giáo có ở Giao Châu *trước* Giang Đông, không nói trước bao lâu. Chính GS. Lê Mạnh Thát nhận xét:
 
@@ -90,10 +90,10 @@ GS. Lê Mạnh Thát định niên đại câu này vào khoảng năm 100 sau D
 
 ### 5. Mâu Tử, Sĩ Nhiếp và Luy Lâu: các mốc sau Công nguyên làm đối chứng
 
-Những sử liệu về Phật giáo Giao Châu mà các học giả coi là **chắc chắn hơn** đều thuộc thế kỷ II–III sau Công nguyên. Giáo trình môn học ghi Mâu Tử là "một nhân sĩ người Hán, vì tránh loạn ở Trung Hoa mà tìm đến Giao Châu rồi học đạo Phật ở đây" và đã viết *Lý hoặc luận* tại Giao Châu (giáo trình môn LSPGVN, Chương 2, PDF tr. 27; giáo trình không có số trang in). Sách giáo khoa của Thích Phước Đạt và cộng sự còn dẫn *Đại Việt sử ký toàn thư*, đoạn chép về Sĩ Nhiếp:
+Những sử liệu về Phật giáo Giao Châu mà các học giả coi là **chắc chắn hơn** đều thuộc thế kỷ II–III sau Công nguyên. Giáo trình môn học ghi Mâu Tử là "một nhân sĩ người Hán, vì tránh loạn ở Trung Hoa mà tìm đến Giao Châu rồi học đạo Phật ở đây" và đã viết *Lý hoặc luận* tại Giao Châu (giáo trình môn LSPGVN, Chương 2, PDF tr. 27; giáo trình không có số trang in). Sách giáo khoa của Ngài Phước Đạt và cộng sự còn dẫn *Đại Việt sử ký toàn thư*, đoạn chép về Sĩ Nhiếp:
 
 > "Khi ra vào thì đánh chuông khánh, uy nghi đủ hết, kèn sáo thổi vang, xe ngựa đầy đường, người Hồ đi sát bánh xe để đốt hương thường có mấy mươi người"
-> — *Trích sách* Lịch sử Phật giáo Việt Nam, TS. Thích Phước Đạt, TS. Thích Hạnh Tuệ, TS. Thích Nữ Thanh Quế, TS. Đinh Văn Viễn, tr. 27
+> — *Trích sách* Lịch sử Phật giáo Việt Nam, Ngài TS. Phước Đạt, Ngài TS. Thích Hạnh Tuệ, TS. Thích Nữ Thanh Quế, TS. Đinh Văn Viễn, tr. 27
 
 Sách cũng dẫn Nguyễn Duy Hinh: người Hồ cầm hương theo hầu Sĩ Nhiếp thì "sớm nhất là năm 187" (tr. 28). Các mốc này là phần "nền" mà mọi học giả đều chấp nhận. Chỗ khác nhau chỉ là: trước mốc ấy, Phật giáo đã có mặt bao lâu.
 
@@ -151,19 +151,19 @@ Sách của HT. Thích Thiện Hoa (trích từ bộ *Phật học phổ thông*
 
 Về con đường du nhập, sách cho rằng Phật giáo vào Việt Nam "do cả hai con đường: đường biển từ phía Nam lên và đường bộ từ phía Bắc xuống" (tr. 3), và về sau con đường từ Trung Hoa sang trở thành "con đường chính" (tr. 4). Sách không nhắc Chử Đồng Tử, A-dục hay Luy Lâu. Chúng tôi đã dò toàn văn bản trong kho và không thấy các tên này.
 
-### 4. Giáo trình và sách giáo khoa của Thích Phước Đạt
+### 4. Giáo trình và sách giáo khoa của Ngài Phước Đạt
 
 **Giáo trình môn học** (HVPGVN tại TP.HCM, TT. TS. Thích Phước Đạt phụ trách) nêu hai lập luận. Một ý kiến cho rằng Phật giáo đến "trực tiếp từ Ấn Độ vào thời Hùng Vương, khoảng cuối thế kỷ thứ II trước Công nguyên". Ý kiến kia cho rằng người Việt biết đến Phật giáo "vào đầu kỷ nguyên Công nguyên trong lúc nước ta nội thuộc Trung Hoa"; ý kiến này lại chia hai: Phật giáo do người Trung Hoa mang sang, hoặc người Việt tiếp thu trực tiếp từ người Ấn (giáo trình môn LSPGVN, Chương 2, PDF tr. 17). Giáo trình không bác ý kiến thứ nhất, nhưng ngay sau đó dựa vào Thiền sư Nhất Hạnh (bút danh Nguyễn Lang) để viết "ta có thể cho rằng ngay từ đầu kỷ nguyên, ở Việt Nam đã có các hoạt động Phật giáo" (PDF tr. 18), tức nghiêng về mốc đầu Công nguyên. Phần còn lại của chương nói về Luy Lâu và các nhân vật từ thế kỷ II trở đi.
 
-**Sách giáo khoa** *Lịch sử Phật giáo Việt Nam* (Thích Phước Đạt, Thích Hạnh Tuệ, Thích Nữ Thanh Quế, Đinh Văn Viễn, NXB ĐHQG Hà Nội) chia các quan điểm thành hai nhóm rồi chọn một bên:
+**Sách giáo khoa** *Lịch sử Phật giáo Việt Nam* (Ngài Phước Đạt, Ngài Hạnh Tuệ, Thích Nữ Thanh Quế, Đinh Văn Viễn, NXB ĐHQG Hà Nội) chia các quan điểm thành hai nhóm rồi chọn một bên:
 
 > "Đến nay có hai nhóm quan điểm về thời gian du nhập của Phật giáo vào nước ta."
-> — *Trích sách* Lịch sử Phật giáo Việt Nam, TS. Thích Phước Đạt và cộng sự, tr. 26
+> — *Trích sách* Lịch sử Phật giáo Việt Nam, Ngài TS. Phước Đạt và cộng sự, tr. 26
 
 > "Chúng tôi ủng hộ quan điểm của Lê Mạnh Thát, cho rằng Phật giáo truyền vào nước ta vào khoảng thế kỷ thứ III hay thứ II trước Công nguyên."
-> — *Trích sách* Lịch sử Phật giáo Việt Nam, TS. Thích Phước Đạt và cộng sự, tr. 29
+> — *Trích sách* Lịch sử Phật giáo Việt Nam, Ngài TS. Phước Đạt và cộng sự, tr. 29
 
-Sách còn nêu "ba địa điểm khác nhau" mà các nhà nghiên cứu cho là nơi Phật giáo vào nước ta đầu tiên (tr. 29–30): **Đồ Sơn** (Thích Đức Nghiệp, Ngô Đăng Lợi, dựa vào bài thơ "Tháp Sơn hoài cổ" trong một gia phả), **Tây Thiên – Tam Đảo** (tham luận của Thích Kiến Nguyệt) và **núi Quỳnh Viên** (GS. Lê Mạnh Thát).
+Sách còn nêu "ba địa điểm khác nhau" mà các nhà nghiên cứu cho là nơi Phật giáo vào nước ta đầu tiên (tr. 29–30): **Đồ Sơn** (Ngài Thích Đức Nghiệp, Ngô Đăng Lợi, dựa vào bài thơ "Tháp Sơn hoài cổ" trong một gia phả), **Tây Thiên – Tam Đảo** (tham luận của Ngài Thích Kiến Nguyệt) và **núi Quỳnh Viên** (GS. Lê Mạnh Thát).
 
 <img src="/images/posts/pgvn-truoc-cn-dia-danh-v1.webp" alt="Sơ đồ phỏng chừng các địa danh được nêu trong các giả thuyết: Luy Lâu (Thuận Thành, Bắc Ninh) – trung tâm Phật giáo thế kỷ II; Tây Thiên – Tam Đảo; Đồ Sơn (Hải Phòng); núi Quỳnh Viên ở cửa Sót (Hà Tĩnh) theo Lê Mạnh Thát" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
@@ -172,13 +172,13 @@ Sách còn nêu "ba địa điểm khác nhau" mà các nhà nghiên cứu cho l
 Một số ý kiến chỉ có trong kho qua lời dẫn của sách giáo khoa nói trên. Chúng tôi ghi lại ở đây nhưng **chưa đối chiếu** với sách gốc:
 
 > "Vào thế kỷ thứ III , hai ngài Sona và Uttara đã tới đây thuyết pháp, và cùng với nhân dân địa phương đã xây bảo tháp Asoka..."
-> — *Trích sách* Lịch sử Phật giáo Việt Nam, TS. Thích Phước Đạt và cộng sự, tr. 28 (dẫn Thích Đức Nghiệp, *Đạo Phật Việt Nam*, 1995)
+> — *Trích sách* Lịch sử Phật giáo Việt Nam, Ngài TS. Phước Đạt và cộng sự, tr. 28 (dẫn Ngài Đức Nghiệp, *Đạo Phật Việt Nam*, 1995)
 
-Cũng theo lời dẫn này, Thích Đức Nghiệp dựa vào lời kể của một cụ ông ở chùa Hang (Đồ Sơn) về "sư Bần" người Ấn Độ cuối thời Hùng Vương (tr. 28). Đây là truyền khẩu địa phương.
+Cũng theo lời dẫn này, Ngài Đức Nghiệp dựa vào lời kể của một cụ ông ở chùa Hang (Đồ Sơn) về "sư Bần" người Ấn Độ cuối thời Hùng Vương (tr. 28). Đây là truyền khẩu địa phương.
 
 ## Đường biển Ấn Độ – Giao Chỉ và trung tâm Luy Lâu
 
-Các sách trong kho đều nói tới **đường biển, cùng với thương thuyền Ấn Độ**, nhưng không phải sách nào cũng coi đó là con đường duy nhất. Thiền sư Nhất Hạnh (bút danh Nguyễn Lang) và GS. Lê Mạnh Thát nhấn mạnh đường biển. HT. Thích Thiện Hoa nói Phật giáo vào "do cả hai con đường" biển và bộ (tr. 3). Sách giáo khoa của Thích Phước Đạt và cộng sự cũng viết rằng giới nghiên cứu "hầu hết đều đồng ý" đạo Phật vào Việt Nam "qua hai ngả đường: đường thuỷ và đường bộ" (tr. 30). Thiền sư Nhất Hạnh (bút danh Nguyễn Lang) mô tả cơ chế đường biển như sau:
+Các sách trong kho đều nói tới **đường biển, cùng với thương thuyền Ấn Độ**, nhưng không phải sách nào cũng coi đó là con đường duy nhất. Thiền sư Nhất Hạnh (bút danh Nguyễn Lang) và GS. Lê Mạnh Thát nhấn mạnh đường biển. HT. Thích Thiện Hoa nói Phật giáo vào "do cả hai con đường" biển và bộ (tr. 3). Sách giáo khoa của Ngài Phước Đạt và cộng sự cũng viết rằng giới nghiên cứu "hầu hết đều đồng ý" đạo Phật vào Việt Nam "qua hai ngả đường: đường thuỷ và đường bộ" (tr. 30). Thiền sư Nhất Hạnh (bút danh Nguyễn Lang) mô tả cơ chế đường biển như sau:
 
 > "Ta có thể nói rằng chính những thương gia Ấn Độ đã trước tiên đem Phật giáo vào nước ta."
 > — *Trích sách* Việt Nam Phật giáo sử luận, tập I, Nguyễn Lang, tr. 22
@@ -204,10 +204,10 @@ Giả thuyết thứ ba gắn Phật giáo trên đất Việt với các phái 
 > "Trong khi chờ đợi khai quật được những di vật khảo cổ học tại cửa Nam Giới và núi Tam Đảo, ta có thể có một số ý niệm khá chính xác về sự hiện diện của Phật giáo tại nước ta vào những thế kỷ trước Dương lịch."
 > — *Trích sách* Lịch sử Phật giáo Việt Nam, tập 1, Lê Mạnh Thát, tr. 42
 
-Sách giáo khoa của Thích Phước Đạt và cộng sự viết mạnh hơn nhiều:
+Sách giáo khoa của Ngài Phước Đạt và cộng sự viết mạnh hơn nhiều:
 
 > "Lịch sử chính thức xác nhận năm 240 , Madoha – con của vua A Dục (Asoka) đã đưa đạo Phật vào Việt Nam."
-> — *Trích sách* Lịch sử Phật giáo Việt Nam, TS. Thích Phước Đạt và cộng sự, tr. 31
+> — *Trích sách* Lịch sử Phật giáo Việt Nam, Ngài TS. Phước Đạt và cộng sự, tr. 31
 
 Chúng tôi **không tìm thấy** ở các sách khác trong kho cứ liệu nào cho câu này. Tên *Madoha* chỉ xuất hiện ở đúng chỗ này. GS. Lê Mạnh Thát chỉ nhắc phái đoàn Sona, không nhắc Uttara hay một người con nào của vua A-dục. Đoạn văn chứa câu này chỉ kèm một chú thích (số 11) dẫn chung *Việt Nam Phật giáo sử luận* (Thiền sư Nhất Hạnh (bút danh Nguyễn Lang), 2000), không ghi trang. Bản *Sử luận* trong kho không có tên *Madoha* hay mốc năm 240. Vì vậy chúng tôi xếp câu này vào loại **chưa đối chiếu được**. Nguồn gốc của giả thuyết sứ đoàn (theo hiểu biết phổ thông, đó là các biên niên sử Pāḷi của truyền thống Tích Lan) không có trong kho tư liệu của trang, nên **chưa đối chiếu**.
 
@@ -219,8 +219,8 @@ Chúng tôi **không tìm thấy** ở các sách khác trong kho cứ liệu n�
 | Thiền sư Nhất Hạnh (bút danh Nguyễn Lang), *Sử luận* tập I | Khoảng đầu kỷ nguyên; Luy Lâu nửa đầu thế kỷ I (tr. 21, 24) | Hậu Hán thư, *Lý hoặc luận*, Tứ thập nhị chương; so sánh ba trung tâm; truyền trực tiếp từ Ấn Độ bằng đường biển (tr. 23) | Tài liệu chắc chắn chỉ từ nửa sau thế kỷ II; thế kỷ I là khả năng (tr. 21) |
 | HT. Thích Thiện Hoa | Cuối thế kỷ II – thế kỷ III sau TL (tr. 5) | Các nhà truyền giáo có tên: Mâu Bác, Khương Tăng Hội, Kỳ Vực, Chi Cương Lương; cả đường biển lẫn đường bộ (tr. 3–4) | "có thể nói rằng" (tr. 5) |
 | Giáo trình môn LSPGVN (Chương 2) | Nêu hai lập luận; phần sau nghiêng về đầu Công nguyên (PDF tr. 17–18) | Tóm tắt các quan điểm; Thiền sư Nhất Hạnh (bút danh Nguyễn Lang); Luy Lâu, Mâu Tử | Không bác ý kiến thời Hùng Vương; "ta có thể cho rằng ngay từ đầu kỷ nguyên" (PDF tr. 18) |
-| Sách giáo khoa Thích Phước Đạt và cộng sự | Thế kỷ III–II  (tr. 29) | Theo GS. Lê Mạnh Thát; dẫn Thích Đức Nghiệp; "năm 240 " | "Chúng tôi ủng hộ" (tr. 29); câu "Lịch sử chính thức xác nhận" (tr. 31) chưa có cứ liệu đối chiếu |
-| Thích Đức Nghiệp (dẫn lại) | Thế kỷ III  | Sona – Uttara; tháp Asoka; truyền khẩu chùa Hang | Chưa đối chiếu sách gốc |
+| Sách giáo khoa Ngài Phước Đạt và cộng sự | Thế kỷ III–II  (tr. 29) | Theo GS. Lê Mạnh Thát; dẫn Ngài Đức Nghiệp; "năm 240 " | "Chúng tôi ủng hộ" (tr. 29); câu "Lịch sử chính thức xác nhận" (tr. 31) chưa có cứ liệu đối chiếu |
+| Ngài Đức Nghiệp (dẫn lại) | Thế kỷ III  | Sona – Uttara; tháp Asoka; truyền khẩu chùa Hang | Chưa đối chiếu sách gốc |
 | Trần Văn Giáp (dẫn lại qua Thiền sư Nhất Hạnh (bút danh Nguyễn Lang)) | Trễ nhất thế kỷ II | *Lý hoặc luận* là tài liệu sớm nhất | (tr. 24) |
 
 ## Nhận định của người viết
@@ -239,7 +239,7 @@ Chúng tôi **không tìm thấy** ở các sách khác trong kho cứ liệu n�
 - **Vị trí núi Quỳnh Viên.** GS. Lê Mạnh Thát đồng nhất núi này với núi ở cửa Sót dựa trên thơ thế kỷ XV và *Lịch triều hiến chương loại chí* (tr. 20–22). Ông đề nghị khai quật nhưng chúng tôi chưa thấy báo cáo khảo cổ nào trong kho.
 - **Thành Nê Lê ở đâu, có tháp A-dục thật không.** Madrolle đặt ở Đồ Sơn (tr. 37); GS. Lê Mạnh Thát nghiêng về vùng Tam Đảo nhưng tự ghi rằng muốn trả lời dứt khoát thì "phải đợi một cuộc điều tra khảo cổ thực địa" (tr. 38). Ảnh hưởng của phong trào tìm chùa A-dục ở Trung Quốc thế kỷ IV–V cũng là một khả năng, do chính GS. Lê Mạnh Thát nêu (tr. 41).
 - **"Vùng Đất vàng" (Suvaṇṇabhūmi) là đâu.** GS. Lê Mạnh Thát ghi "đang còn tranh cãi" (tr. 30). Các biên niên sử Pāḷi **chưa đối chiếu**.
-- **Câu "năm 240 , Madoha"** (sách giáo khoa Thích Phước Đạt và cộng sự, tr. 31): chưa tìm được cứ liệu gốc.
+- **Câu "năm 240 , Madoha"** (sách giáo khoa Ngài Phước Đạt và cộng sự, tr. 31): chưa tìm được cứ liệu gốc.
 - **Số liệu trong lời Đàm Thiên** ("hơn 500" hay "hơn 40" vị tăng; "chùa hơn hai mươi ngôi" hay "hai mươi ngôi bảo tháp"; "Giang Đông" hay "Giang Châu"): các bản dịch khác nhau, **chưa đối chiếu** nguyên bản Hán.
 - **Trung tâm Luy Lâu có trước Lạc Dương, Bành Thành?** Đây là luận điểm của Thiền sư Nhất Hạnh (bút danh Nguyễn Lang) (tr. 24), được giáo trình dẫn lại, chưa phải đồng thuận chung.
 - **Khảo cổ học.** Trong các sách đã dùng, chúng tôi **không thấy** di vật Phật giáo nào trên đất Việt được định niên đại trước Công nguyên. GS. Lê Mạnh Thát nhắc bia Võ Cảnh (thế kỷ II sau Công nguyên) và văn hóa Óc Eo (tr. 30–31) như dấu vết văn minh Ấn Độ, không phải di vật Phật giáo trước Công nguyên.
@@ -254,7 +254,7 @@ Bài này không trích kinh văn, nên không có khối đối chiếu Pāḷi
 - [Luy Lâu](/tra-cuu/luy-lau/): trị sở Giao Chỉ thời Hán, trung tâm Phật giáo thế kỷ II.
 - [Đức Phật](/tra-cuu/duc-phat/)
 
-<!-- coverage-sach: LMT t1 tr.17-19 Thông Biện/Đàm Thiên/Khương Tăng Hội=Bối cảnh; LMT tr.20-22 Quỳnh Viên-cửa Sót + khai quật=Luận điểm 1 + Tranh luận; LMT tr.22-23 niên đại LNCQ=Sử liệu 1; LMT tr.24-25 Hoàng Chi, giả thiết Phật Quang=Luận điểm 1 + Đường biển; LMT tr.26 truyện Nhất dạ trạch=Sử liệu 1; LMT tr.27-28 quốc tịch Phật Quang, "Phật tử đầu tiên có tên tuổi", linh thông=Luận điểm 1 + Nhận định 5; LMT tr.29-31 Hùng Vương, A-dục/Sona, Võ Cảnh, Hùng Nghị Vương=Luận điểm 1 + A-dục; LMT tr.32 Chân Nguyên, An Thiền=Sử liệu 1 + Luận điểm 1; LMT tr.33 Bát Nàn (KHÔNG dùng: sau CN, ngoài phạm vi); LMT tr.33-36 Uất kim hương=Sử liệu 4; LMT tr.36-42 Nê Lê, Giao Châu ký, phong trào tìm chùa A-dục=Sử liệu 3 + A-dục + Tranh luận; Nguyễn Lang tr.21-24 ba trung tâm, thương gia Ấn, Trần Văn Giáp=Luận điểm 2 + Đường biển; Nguyễn Lang tr.25-29 Lạc Dương/Bành Thành (tóm 1 câu, ngoài phạm vi trước CN); HT. Thích Thiện Hoa tr.3-6=Luận điểm 3; giáo trình Ch.2 PDF tr.16-27=Luận điểm 4 + Sử liệu 5; SGK Phước Đạt tr.26-31=Luận điểm 4, 5 + A-dục + Sử liệu 5; SGK tr.32 đường bộ (KHÔNG dùng: không liên quan mốc trước CN); ĐVSKTT NK q.IV tr.37-38=Sử liệu 2; TUTA (Ngô Đức Thọ) PDF tr.70-71=Bối cảnh -->
+<!-- coverage-sach: LMT t1 tr.17-19 Thông Biện/Đàm Thiên/Khương Tăng Hội=Bối cảnh; LMT tr.20-22 Quỳnh Viên-cửa Sót + khai quật=Luận điểm 1 + Tranh luận; LMT tr.22-23 niên đại LNCQ=Sử liệu 1; LMT tr.24-25 Hoàng Chi, giả thiết Phật Quang=Luận điểm 1 + Đường biển; LMT tr.26 truyện Nhất dạ trạch=Sử liệu 1; LMT tr.27-28 quốc tịch Phật Quang, "Phật tử đầu tiên có tên tuổi", linh thông=Luận điểm 1 + Nhận định 5; LMT tr.29-31 Hùng Vương, A-dục/Sona, Võ Cảnh, Hùng Nghị Vương=Luận điểm 1 + A-dục; LMT tr.32 Chân Nguyên, An Thiền=Sử liệu 1 + Luận điểm 1; LMT tr.33 Bát Nàn (KHÔNG dùng: sau CN, ngoài phạm vi); LMT tr.33-36 Uất kim hương=Sử liệu 4; LMT tr.36-42 Nê Lê, Giao Châu ký, phong trào tìm chùa A-dục=Sử liệu 3 + A-dục + Tranh luận; Nguyễn Lang tr.21-24 ba trung tâm, thương gia Ấn, Trần Văn Giáp=Luận điểm 2 + Đường biển; Nguyễn Lang tr.25-29 Lạc Dương/Bành Thành (tóm 1 câu, ngoài phạm vi trước CN); HT. Thích Thiện Hoa tr.3-6=Luận điểm 3; giáo trình Ch.2 PDF tr.16-27=Luận điểm 4 + Sử liệu 5; SGK Ngài Phước Đạt tr.26-31=Luận điểm 4, 5 + A-dục + Sử liệu 5; SGK tr.32 đường bộ (KHÔNG dùng: không liên quan mốc trước CN); ĐVSKTT NK q.IV tr.37-38=Sử liệu 2; TUTA (Ngô Đức Thọ) PDF tr.70-71=Bối cảnh -->
 
 ## Nguồn tham khảo
 
@@ -263,11 +263,11 @@ Bài này không trích kinh văn, nên không có khối đối chiếu Pāḷi
 - GS. Lê Mạnh Thát, *Lịch sử Phật giáo Việt Nam*, tập 1: *Từ khởi nguyên đến thời Lý Nam Đế (544)*, NXB TP. Hồ Chí Minh, 2003 (in lần thứ 2 có sửa chữa, bổ sung), Chương I "Phật giáo thời Hùng Vương", tr. 17–42 (dùng tr. 17, 18, 19, 20–22, 24–25, 26, 28, 29, 30–31, 32, 33, 34–36, 37, 38, 40, 41–42).
 - Nguyễn Lang (Thiền sư Nhất Hạnh), *Việt Nam Phật giáo sử luận*, tập I, Chương 01 "Trung tâm Phật giáo Luy Lâu", tr. 21–24 (bản gốc Lá Bối 1973; bản điện tử trong kho, tái bản NXB Văn Học).
 - HT. Thích Thiện Hoa, *Lịch sử Phật giáo Việt Nam (Từ lúc mới du nhập đến hết đời nhà Lý)*, mục "I. Phật giáo du nhập vào Việt Nam", tr. 3–6 (bản điện tử, trích từ *Phật học phổ thông*, không ghi NXB và năm).
-- TS. Thích Phước Đạt, TS. Thích Hạnh Tuệ, TS. Thích Nữ Thanh Quế, TS. Đinh Văn Viễn, *Lịch sử Phật giáo Việt Nam*, NXB Đại học Quốc gia Hà Nội (bản scan trong kho không ghi năm), mục 2.2 "Sự du nhập của Phật giáo", tr. 26–31.
+- Ngài TS. Phước Đạt, Ngài TS. Hạnh Tuệ, TS. Thích Nữ Thanh Quế, TS. Đinh Văn Viễn, *Lịch sử Phật giáo Việt Nam*, NXB Đại học Quốc gia Hà Nội (bản scan trong kho không ghi năm), mục 2.2 "Sự du nhập của Phật giáo", tr. 26–31.
 - *Môn Lịch sử Phật giáo Việt Nam* (giáo trình), TT. TS. Thích Phước Đạt phụ trách, Học viện Phật giáo Việt Nam tại TP.HCM, Chương 2, PDF tr. 16–27 (giáo trình không có số trang in).
 - Ngô Sĩ Liên và các sử thần triều Lê, *Đại Việt sử ký toàn thư*, bản dịch Viện Khoa học Xã hội Việt Nam (theo Nội các quan bản 1697), NXB Khoa học Xã hội, 1993, Ngoại kỷ quyển IV, tr. 37–38.
 - *Thiền uyển tập anh*, khuyết danh đời Trần, Ngô Đức Thọ – Nguyễn Thúy Nga dịch, Phân viện Nghiên cứu Phật học – NXB Văn Học, Hà Nội, 1990, truyện Quốc sư Thông Biện (bản điện tử không có số trang in, PDF tr. 70–71).
 
-**Nguồn chỉ biết qua lời dẫn (thứ cấp, chưa đối chiếu sách gốc):** *Lĩnh Nam chích quái*, *Giao Châu ký* (Lưu Hân Kỳ), *Thủy kinh chú* (Lệ Đạo Nguyên), *Nam Châu dị vật chí* (Dương Phù, qua *Bản thảo cương mục*), *Thiên Nam ngữ lục* (Chân Nguyên), *Đạo giáo nguyên lưu* (An Thiền) theo bản dịch của GS. Lê Mạnh Thát; Thích Đức Nghiệp, *Đạo Phật Việt Nam* (1995) và Nguyễn Duy Hinh, *Tư tưởng Phật giáo Việt Nam* (1999) theo sách giáo khoa Thích Phước Đạt và cộng sự.
+**Nguồn chỉ biết qua lời dẫn (thứ cấp, chưa đối chiếu sách gốc):** *Lĩnh Nam chích quái*, *Giao Châu ký* (Lưu Hân Kỳ), *Thủy kinh chú* (Lệ Đạo Nguyên), *Nam Châu dị vật chí* (Dương Phù, qua *Bản thảo cương mục*), *Thiên Nam ngữ lục* (Chân Nguyên), *Đạo giáo nguyên lưu* (An Thiền) theo bản dịch của GS. Lê Mạnh Thát; Ngài Đức Nghiệp, *Đạo Phật Việt Nam* (1995) và Nguyễn Duy Hinh, *Tư tưởng Phật giáo Việt Nam* (1999) theo sách giáo khoa Ngài Phước Đạt và cộng sự.
 
 *Ghi chú kiểm nguồn (17/10/2026):* câu trích chép từ bản OCR hoặc lớp chữ trong kho `corpus/lspgvn`, **chưa đối chiếu bản in giấy**. Một số trang của GS. Lê Mạnh Thát trong bản OCR không đọc được số trang in (tr. 25, 28, 31, 40, 41); số trang ghi ở các chỗ ấy được suy theo thứ tự trang PDF. Nguyên bản Hán văn của *Thiền uyển tập anh* và *Lĩnh Nam chích quái* **chưa đối chiếu**.

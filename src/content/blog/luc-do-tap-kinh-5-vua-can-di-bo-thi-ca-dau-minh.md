@@ -21,7 +21,7 @@ index: false
 
 Đây là chuyện thứ 5 trong 91 chuyện của [Lục Độ Tập Kinh](/tra-cuu/luc-do-tap-kinh/) (T152, 8 quyển), bản Hán do [Thiền sư Khương Tăng Hội](/tra-cuu/khuong-tang-hoi/) dịch/biên tập ở Kiến Nghiệp thời Đông Ngô (thế kỷ 3). Chuyện nằm ở quyển 1, thuộc chương **Bố thí độ vô cực** (các chuyện 1–26), tức nhóm truyện minh họa hạnh [bố thí](/tra-cuu/bo-thi/) trong sáu [ba-la-mật](/tra-cuu/ba-la-mat/) của [Bồ-tát](/tra-cuu/bo-tat/).
 
-Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
+Xem bức tranh chung ở [Lục Độ Tập Kinh: tổng quan 91 chuyện tiền thân](/blog/luc-do-tap-kinh-tong-quan/) và các chuyện cùng nhóm ở [Bố thí độ vô cực: các chuyện 1–26](/blog/luc-do-tap-kinh-bo-thi-do-vo-cuc/). Về vai trò của Thiền sư Khương Tăng Hội với Phật giáo Giao Châu, xem [Phật giáo Việt Nam thời kỳ Khương Tăng Hội](/blog/phat-giao-viet-nam-thoi-ky-khuong-tang-hoi/).
 
 ## Câu chuyện (diễn ý)
 

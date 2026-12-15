@@ -20,10 +20,10 @@ draft: false
 
 ## Vì sao nên học đoạn đời này?
 
-Sách giáo khoa **Khái luận về Phật học** của TS. Thích Viên Trí, khi bàn về "cuộc sống trước khi xuất gia", đặt thẳng câu hỏi cho người học hôm nay: *"Giới tu sĩ, cư sĩ Phật tử ngày nay học gì từ sự xuất gia của Đức Phật"* — và nhấn mạnh rằng sự vĩ đại của Ngài nằm ở chỗ Ngài **sinh ra như một con người, sống như một con người** (có gia đình, vợ con), rồi từ bỏ những gì cả đời người khao khát — "vợ đẹp, con thơ (mới sanh), ngai vàng, danh vọng" — để tìm cầu chân lý (Khái luận về Phật học, tr. 9). Sách ghi ba ý ngắn mà nặng:
+Sách giáo khoa **Khái luận về Phật học** của Ngài TS. Thích Viên Trí, khi bàn về "cuộc sống trước khi xuất gia", đặt thẳng câu hỏi cho người học hôm nay: *"Giới tu sĩ, cư sĩ Phật tử ngày nay học gì từ sự xuất gia của Đức Phật"* — và nhấn mạnh rằng sự vĩ đại của Ngài nằm ở chỗ Ngài **sinh ra như một con người, sống như một con người** (có gia đình, vợ con), rồi từ bỏ những gì cả đời người khao khát — "vợ đẹp, con thơ (mới sanh), ngai vàng, danh vọng" — để tìm cầu chân lý (Khái luận về Phật học, tr. 9). Sách ghi ba ý ngắn mà nặng:
 
 > "TỪ BỎ MỘT THÓI QUEN XẤU LÀ CỰC KỲ KHÓ — TỪ BỎ CÁI TA SỞ HỮU LẠI CÀNG KHÓ HƠN — BỎ CÁI ĐANG CÓ ĐỂ TÌM CÁI CHƯA BIẾT HAY KHÔNG?"
-> — *Trích sách* Khái luận về Phật học, TS. Thích Viên Trí, tr. 9
+> — *Trích sách* Khái luận về Phật học, Ngài TS. Viên Trí, tr. 9
 
 Và về ý nghĩa của quá trình tầm sư học đạo, sách tóm lại: học với Āḷāra Kālāma (Vô sở hữu xứ), Uddaka Rāmaputta (Phi tưởng phi phi tưởng xứ), tu khổ hạnh sáu năm, rồi **"tìm ra con đường giải thoát từ kinh nghiệm của tự thân: Con đường Trung Đạo"** (tr. 9). Bài này đi lại từng chặng ấy bằng lời kinh, rồi rút ra bài học ứng dụng.
 
@@ -240,7 +240,7 @@ Kinh Thánh cầu (MN26) có bản tương đương trong Hán tạng là **Kinh
 *Ghi chú kiểm nguồn (17/10/2026):* lời kinh MN 26, MN 36, MA 204 đối chiếu kho ngữ liệu của trang. Câu trích sách chép từ bản OCR, **chưa đối chiếu bản in giấy**.
 
 **Sách tham khảo (trích sách, không phải lời kinh):**
-- TS. Thích Viên Trí, *Khái luận về Phật học* (Đề cương môn học, Chương trình Cử nhân Phật học, Học viện Phật giáo Việt Nam tại TP.HCM), chương "Cuộc đời Đức Phật", tr. 3, 9–11.
-- Thích Trung Hậu – Thích Hải Ấn (sưu tập & giới thiệu), *Đức Phật Thích-ca đã xuất hiện như thế*, NXB Văn hóa Sài Gòn, 2009:
+- Ngài TS. Viên Trí, *Khái luận về Phật học* (Đề cương môn học, Chương trình Cử nhân Phật học, Học viện Phật giáo Việt Nam tại TP.HCM), chương "Cuộc đời Đức Phật", tr. 3, 9–11.
+- Ngài Thích Trung Hậu – Ngài Thích Hải Ấn (sưu tập & giới thiệu), *Đức Phật Thích-ca đã xuất hiện như thế*, NXB Văn hóa Sài Gòn, 2009:
   - HT. Thích Minh Châu, "Lịch sử Đức Phật Thích-ca" (Phần ba – 4), tr. 340–348, 352.
   - BS. Tâm Minh Lê Đình Thám, "Sự tích Đức Phật Thích-ca" (Phần ba – 1), tr. 156–162.

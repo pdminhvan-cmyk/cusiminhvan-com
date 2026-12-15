@@ -20,10 +20,10 @@ draft: false
 
 ## Câu hỏi đặt ra
 
-Trong phần "Những nhận định về Phật giáo qua giáo lý Tứ đế", sách giáo khoa **Khái luận về Phật học** của TS. Thích Viên Trí đặt ngay vấn đề mà nhiều người mới học Phật vấp phải: nghe câu "Đời là khổ", người ta cho rằng đạo Phật bi quan, tiêu cực, yếm thế. Sách trả lời bằng một phân biệt then chốt:
+Trong phần "Những nhận định về Phật giáo qua giáo lý Tứ đế", sách giáo khoa **Khái luận về Phật học** của Ngài TS. Thích Viên Trí đặt ngay vấn đề mà nhiều người mới học Phật vấp phải: nghe câu "Đời là khổ", người ta cho rằng đạo Phật bi quan, tiêu cực, yếm thế. Sách trả lời bằng một phân biệt then chốt:
 
 > "Bi quan hay lạc quan là thái độ sống chứ không phải là nhận định, vì nhận định là đúng hay sai chứ không mang màu sắc bi quan hay lạc quan."
-> — *Trích sách* Khái luận về Phật học, TS. Thích Viên Trí, tr. 14
+> — *Trích sách* Khái luận về Phật học, Ngài TS. Viên Trí, tr. 14
 
 Vậy câu hỏi dành cho người học là: trong lời dạy về khổ, **đâu là nhận định** (có thể kiểm chứng đúng–sai) và **đâu là thái độ** (cách mình sống với điều đã thấy)? Muốn trả lời, trước hết phải biết Đức Phật thật sự nói gì về "khổ".
 
@@ -94,7 +94,7 @@ Hình ảnh rõ nhất cho tương quan giữa nhận định và thái độ l�
 - Và Đức Phật:
 
 > "ĐP, như một lương y, biết rõ bịnh chính xác, nguyên nhân, bản chất của bịnh, biết rõ bịnh có thể chữa, đề ra cách chữa trị, bắt tay vào việc chữa trị: Ngài là một lương y có trí tuệ: không bi-không lạc quan."
-> — *Trích sách* Khái luận về Phật học, TS. Thích Viên Trí, tr. 16
+> — *Trích sách* Khái luận về Phật học, Ngài TS. Viên Trí, tr. 16
 
 <img src="/images/posts/doi-la-kho-thay-thuoc-v1.webp" alt="Minh hoạ: một lương y già bắt mạch cho bệnh nhân trong căn nhà gỗ đơn sơ, ví dụ cho thái độ không bi quan, không lạc quan của Đức Phật trước sự thật khổ" loading="lazy" style="width:100%;border-radius:10px;border:1px solid #e3d8c2;margin:1.4rem 0" />
 
@@ -260,8 +260,8 @@ Bản tương đương Hán tạng của Kinh Chuyển Pháp Luân là **Tạp A
 - MA 99 — Kinh Khổ ấm (Trung A-hàm): [Hán](https://suttacentral.net/ma99/lzh/taisho) · [Việt — HT. Thích Tuệ Sỹ](https://suttacentral.net/ma99/vi/tue_sy)
 
 **Sách tham khảo (trích sách, không phải lời kinh):**
-- TS. Thích Viên Trí, *Khái luận về Phật học* (Đề cương môn học, Chương trình Cử nhân Phật học, Học viện Phật giáo Việt Nam tại TP.HCM), chương "Tứ Diệu Đế", tr. 13–19, 23–25, 29.
-- Thích Trung Hậu – Thích Hải Ấn (sưu tập & giới thiệu), *Đức Phật Thích-ca đã xuất hiện như thế*, NXB Văn hóa Sài Gòn, 2009:
+- Ngài TS. Viên Trí, *Khái luận về Phật học* (Đề cương môn học, Chương trình Cử nhân Phật học, Học viện Phật giáo Việt Nam tại TP.HCM), chương "Tứ Diệu Đế", tr. 13–19, 23–25, 29.
+- Ngài Thích Trung Hậu – Ngài Thích Hải Ấn (sưu tập & giới thiệu), *Đức Phật Thích-ca đã xuất hiện như thế*, NXB Văn hóa Sài Gòn, 2009:
   - HT. Thích Minh Châu, "Lịch sử Đức Phật Thích-ca" (Phần ba – 4), tr. 352–356.
   - Minh Thiện Trần Hữu Danh, "45 mùa An cư Kiết hạ và thuyết pháp của Đức Phật" (Phần bốn), tr. 466–467.
 

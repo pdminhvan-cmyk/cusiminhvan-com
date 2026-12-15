@@ -20,10 +20,10 @@ draft: false
 
 ## Vì sao nên học về Tăng đoàn?
 
-Nhiều Phật tử hiểu "Tăng" đơn giản là "quý thầy, quý cô ở chùa". Sách giáo khoa **Khái luận về Phật học** của TS. Thích Viên Trí nhìn rộng hơn: sách xếp việc thành lập Tăng đoàn vào hàng những thành công của Đức Phật, và nói rõ Tăng đoàn ấy **"gồm 4 chúng"** — tức cả Tỷ-kheo, Tỷ-kheo-ni lẫn nam nữ cư sĩ — với đặc điểm **"bao gồm tất cả mọi tầng lớp trong xã hội"** (Khái luận về Phật học, tr. 11). Sách cũng tóm bản chất của đoàn thể ấy trong một câu ngắn:
+Nhiều Phật tử hiểu "Tăng" đơn giản là "quý thầy, quý cô ở chùa". Sách giáo khoa **Khái luận về Phật học** của Ngài TS. Thích Viên Trí nhìn rộng hơn: sách xếp việc thành lập Tăng đoàn vào hàng những thành công của Đức Phật, và nói rõ Tăng đoàn ấy **"gồm 4 chúng"** — tức cả Tỷ-kheo, Tỷ-kheo-ni lẫn nam nữ cư sĩ — với đặc điểm **"bao gồm tất cả mọi tầng lớp trong xã hội"** (Khái luận về Phật học, tr. 11). Sách cũng tóm bản chất của đoàn thể ấy trong một câu ngắn:
 
 > "Bản chất của Tăng đoàn: Thanh tịnh và hòa hợp"
-> — *Trích sách* Khái luận về Phật học, TS. Thích Viên Trí, tr. 11
+> — *Trích sách* Khái luận về Phật học, Ngài TS. Viên Trí, tr. 11
 
 Hiểu Tăng đoàn ra đời để làm gì, đã làm được gì cho đời, là hiểu vì sao người Phật tử quy y "Tăng" — và hiểu chính mình cần đứng ở đâu trong đoàn thể ấy.
 
@@ -207,8 +207,8 @@ Lời Đức Phật sai sáu mươi vị A-la-hán đi hoằng pháp cũng đư�
 *Ghi chú kiểm nguồn (17/10/2026):* lời kinh SN 4.5, SN 11.3 đối chiếu bản Pāḷi Mahāsaṅgīti và bản Việt HT. Thích Minh Châu trên SuttaCentral (Tương Ưng chưa có trong kho ngữ liệu của trang); MN 48 đối chiếu kho ngữ liệu. Câu trích sách chép từ bản OCR, **chưa đối chiếu bản in giấy**; bản OCR sách *Đức Phật Thích-ca đã xuất hiện như thế* thiếu trang 355 (lỗi quét).
 
 **Sách tham khảo (trích sách, không phải lời kinh):**
-- TS. Thích Viên Trí, *Khái luận về Phật học* (Đề cương môn học, Chương trình Cử nhân Phật học, Học viện Phật giáo Việt Nam tại TP.HCM), chương "Cuộc đời Đức Phật", tr. 10 và chương "Tăng đoàn Phật giáo và ý nghĩa xã hội", tr. 11–12.
-- Thích Trung Hậu – Thích Hải Ấn (sưu tập & giới thiệu), *Đức Phật Thích-ca đã xuất hiện như thế*, NXB Văn hóa Sài Gòn, 2009:
+- Ngài TS. Viên Trí, *Khái luận về Phật học* (Đề cương môn học, Chương trình Cử nhân Phật học, Học viện Phật giáo Việt Nam tại TP.HCM), chương "Cuộc đời Đức Phật", tr. 10 và chương "Tăng đoàn Phật giáo và ý nghĩa xã hội", tr. 11–12.
+- Ngài Thích Trung Hậu – Ngài Thích Hải Ấn (sưu tập & giới thiệu), *Đức Phật Thích-ca đã xuất hiện như thế*, NXB Văn hóa Sài Gòn, 2009:
   - HT. Thích Minh Châu, "Lịch sử Đức Phật Thích-ca" (Phần ba – 4), tr. 352–356, 366–368, 405–411.
   - HT. Thích Thiện Siêu, "Sự tích Đức Phật Thích-ca" (Phần ba – 3), tr. 224–227, 256, 325–327.
   - BS. Tâm Minh Lê Đình Thám, "Sự tích Đức Phật Thích-ca" (Phần ba – 1), tr. 164–166; "Ngày tháng năm giáng sanh và nhập diệt của Đức Thích-ca" (Phần một – 3), tr. 48–49.

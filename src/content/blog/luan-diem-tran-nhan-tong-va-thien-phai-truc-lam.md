@@ -36,7 +36,7 @@ Lịch sử Phật giáo Việt Nam tập 3 kết thúc ở Trần Thánh Tông,
 
 ## Quan điểm khác và tranh luận
 
-Thích Nguyên Siêu, khi giới thiệu các công trình của tác giả, cũng gọi Trần Nhân Tông là Sơ tổ Trúc Lâm, một dòng thiền thực thụ của Phật giáo Việt Nam. Câu hỏi tông phái được tổ chức đến mức nào ngay dưới thời ông, hay được hệ thống hóa về sau, nằm ngoài phạm vi các nguồn bài này dựa vào.
+Ngài Thích Nguyên Siêu, khi giới thiệu các công trình của tác giả, cũng gọi Trần Nhân Tông là Sơ tổ Trúc Lâm, một dòng thiền thực thụ của Phật giáo Việt Nam. Câu hỏi tông phái được tổ chức đến mức nào ngay dưới thời ông, hay được hệ thống hóa về sau, nằm ngoài phạm vi các nguồn bài này dựa vào.
 
 ## Tra cứu trong bài
 
@@ -53,5 +53,5 @@ Thích Nguyên Siêu, khi giới thiệu các công trình của tác giả, cũ
 
 - Lê Mạnh Thát, Toàn tập Trần Nhân Tông (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-479/Toan-tap-Tran-Nhan-Tong.html" target="_blank" rel="noopener">bản gốc</a>
 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 3 (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-400/Lich-su-Phat-Giao-Viet-nam-Tap-3-tu-Ly-Thai-TongTran-Thanh-Tong.html" target="_blank" rel="noopener">bản gốc</a>
-- Thích Nguyên Siêu, Giới thiệu tổng quát các công trình nghiên cứu sử học của sử gia Lê Mạnh Thát: <a href="https://thuvienphatviet.com/thich-nguyen-sieu-gioi-thieu-tong-quat-cac-cong-trinh-nghien-cuu-su-hoc-cua-su-gia-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
+- Ngài Nguyên Siêu, Giới thiệu tổng quát các công trình nghiên cứu sử học của sử gia Lê Mạnh Thát: <a href="https://thuvienphatviet.com/thich-nguyen-sieu-gioi-thieu-tong-quat-cac-cong-trinh-nghien-cuu-su-hoc-cua-su-gia-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

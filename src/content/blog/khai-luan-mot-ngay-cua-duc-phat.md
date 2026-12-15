@@ -23,7 +23,7 @@ Người tu tại gia hay than "không có thời gian". Vậy bậc Đạo sư,
 > "Chương trình hoạt động của Ngài được sắp xếp rất có quy củ và mực thước. Đời sống bên trong là Hành Thiền, tĩnh tâm và Chứng nghiệm hạnh phúc Níp-bàn (Niết Bàn). Bên ngoài là phục vụ Vị Tha, nâng đỡ Phẩm Hạnh của chúng sanh trong khắp thế gian."
 > — *Trích sách* Đức Phật và Phật pháp, Nārada Mahā Thera (Phạm Kim Khánh dịch), chương 13 "Đời sống hằng ngày của Đức Phật", tr. 142
 
-Nārada chia hoạt động hằng ngày làm năm giai đoạn: buổi sáng, buổi trưa, canh đầu, canh giữa, canh cuối (tr. 142). *Khái luận về Phật học* của TS. Thích Viên Trí có mục "Đời sống hằng ngày của Đức Phật" tóm theo cùng khung (tr. 10); HT. Thích Thiện Siêu trong *Đức Phật Thích-ca đã xuất hiện như thế* ghi gọn nếp sinh hoạt ban ngày (tr. 253). Các kinh trích dưới đây không ghi giờ; mỗi kinh kể một lần cụ thể, cho thấy nếp sống mà sách đã gom thành thời khóa.
+Nārada chia hoạt động hằng ngày làm năm giai đoạn: buổi sáng, buổi trưa, canh đầu, canh giữa, canh cuối (tr. 142). *Khái luận về Phật học* của Ngài TS. Thích Viên Trí có mục "Đời sống hằng ngày của Đức Phật" tóm theo cùng khung (tr. 10); HT. Thích Thiện Siêu trong *Đức Phật Thích-ca đã xuất hiện như thế* ghi gọn nếp sinh hoạt ban ngày (tr. 253). Các kinh trích dưới đây không ghi giờ; mỗi kinh kể một lần cụ thể, cho thấy nếp sống mà sách đã gom thành thời khóa.
 
 ## Thời khóa một ngày đêm theo kinh và sách
 
@@ -149,7 +149,7 @@ Sau đó, theo Nārada, Ngài dùng Phật nhãn quan sát thế gian xem có th
 Ban ngày hai sách khớp nhau về đại thể (chỉ *Khái luận* không nhắc giấc nghỉ trưa) và đều không ghi giờ. Ban đêm thì lệch ở hai chỗ. Thứ nhất, canh giữa theo Nārada kéo đến 2 giờ khuya, theo *Khái luận* chỉ đến 12 giờ; *Khái luận* dồn phần 12–2 giờ sang canh cuối và dành cho hành thiền. Thứ hai, thời gian nằm nghỉ: Nārada ghi 3–4 giờ, rồi 4–5 giờ nhập Đại Bi Định; *Khái luận* ghi nằm nghỉ 3–5 giờ và kết luận:
 
 > "NHƯ VẬY, MỘT NGÀY NGÀI CHỈ NGHỈ NGƠI 02 TIẾNG ĐỒNG HỒ!!!"
-> — *Trích sách* Khái luận về Phật học, TS. Thích Viên Trí, tr. 10
+> — *Trích sách* Khái luận về Phật học, Ngài TS. Viên Trí, tr. 10
 
 Còn Nārada viết: "Ngài chỉ ngủ một giờ đồng hồ" (tr. 145). Chính Nārada cũng cho biết nguồn xưa đã khác nhau: theo *Dharmapradīpikā*, canh cuối chia bốn phần như ông đã tả; theo các bản Chú giải thì chia ba, và trong canh ba Ngài nhập Đại Bi Định (tr. 145). Bài này không chọn ngầm một bên. Gộp lại, hai sách cùng cho thấy Ngài ngủ rất ít và gần như trọn ngày đêm dành cho việc tu tập và giúp người; còn các kinh trên cho thấy khi nằm nghỉ, Ngài nằm trong chánh niệm tỉnh giác (MN 36, SN 4.7).
 
@@ -217,5 +217,5 @@ Bản Hán kể cùng thứ tự (thí, giới, sanh thiên, chê dục là tai 
 
 **Sách tham khảo (trích sách, không phải lời kinh):**
 - Nārada Mahā Thera, *Đức Phật và Phật pháp* (The Buddha and His Teachings), Phạm Kim Khánh dịch, NXB Tổng hợp TP.HCM, 2019, chương 13 "Đời sống hằng ngày của Đức Phật", tr. 142–145.
-- TS. Thích Viên Trí, *Khái luận về Phật học* (Đề cương môn học, Chương trình Cử nhân Phật học, Học viện Phật giáo Việt Nam tại TP.HCM), chương "Cuộc đời Đức Phật", mục "Đời sống hằng ngày của Đức Phật", tr. 10.
-- Thích Trung Hậu – Thích Hải Ấn (sưu tập & giới thiệu), *Đức Phật Thích-ca đã xuất hiện như thế*, NXB Văn hóa Sài Gòn, 2009: HT. Thích Thiện Siêu, "Sự tích Đức Phật Thích-ca" (Phần ba – 3), tr. 253.
+- Ngài TS. Viên Trí, *Khái luận về Phật học* (Đề cương môn học, Chương trình Cử nhân Phật học, Học viện Phật giáo Việt Nam tại TP.HCM), chương "Cuộc đời Đức Phật", mục "Đời sống hằng ngày của Đức Phật", tr. 10.
+- Ngài Thích Trung Hậu – Ngài Thích Hải Ấn (sưu tập & giới thiệu), *Đức Phật Thích-ca đã xuất hiện như thế*, NXB Văn hóa Sài Gòn, 2009: HT. Thích Thiện Siêu, "Sự tích Đức Phật Thích-ca" (Phần ba – 3), tr. 253.

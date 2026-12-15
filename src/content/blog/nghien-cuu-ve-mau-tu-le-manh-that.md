@@ -23,9 +23,9 @@ Bản in 1982 hiện khó tìm. Bài dựa vào thư mục Quảng Đức.
 
 Phần I của Tổng tập tập 1 gồm: lời dẫn về Lý Hoặc Luận (vấn đề niên đại, các quan điểm hiện đại, quan điểm của tác giả; cuộc đời và tên tuổi Mâu Tử), bản dịch Lý Hoặc Luận, phụ lục 1 tập hợp các đoạn dật văn của Mâu Tử trong thư tịch Trung Quốc (Thế thuyết tân ngữ, Phá tà luận, Biện chính luận, Lịch đại pháp bảo ký, Thái bình ngự lãm...), phụ lục 2 về dật văn của Huệ Thông và Phạm Việp.
 
-<div class="kinh"><div class="kinh-head">Lời dẫn (Thích Nguyên Siêu trích) - Thích Nguyên Siêu, Giới thiệu tổng quát các công trình nghiên cứu sử học của sử gia Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát</div><div class="kinh-body">
+<div class="kinh"><div class="kinh-head">Lời dẫn (Ngài Thích Nguyên Siêu trích) - Ngài Nguyên Siêu, Giới thiệu tổng quát các công trình nghiên cứu sử học của sử gia Hòa thượng Thích Trí Siêu – GS. Lê Mạnh Thát</div><div class="kinh-body">
 <p class="viet">Vào cuối thế kỷ thứ II, sau dương lịch, dân tộc ta đang đối đầu với viễn ảnh có thể bị đồng hóa vào nền văn hóa Trung Quốc, thì một khuôn mặt anh tài đã ra đời, đó là Mâu Tử cùng tác phẩm Lý hoặc Luận nổi tiếng của ông.</p>
-<span class="kinh-cite">Trích: Thích Nguyên Siêu, Giới thiệu tổng quát các công trình nghiên cứu sử học của sử gia Lê Mạnh Thát (<a href="https://thuvienphatviet.com/thich-nguyen-sieu-gioi-thieu-tong-quat-cac-cong-trinh-nghien-cuu-su-hoc-cua-su-gia-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
+<span class="kinh-cite">Trích: Ngài Nguyên Siêu, Giới thiệu tổng quát các công trình nghiên cứu sử học của sử gia Lê Mạnh Thát (<a href="https://thuvienphatviet.com/thich-nguyen-sieu-gioi-thieu-tong-quat-cac-cong-trinh-nghien-cuu-su-hoc-cua-su-gia-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>); trích ngắn nguyên văn, tác phẩm còn bản quyền</span></div></div>
 
 ## Ý nghĩa
 
@@ -48,5 +48,5 @@ Tác giả xem Lý Hoặc Luận là tác phẩm Phật giáo đầu tiên viế
 - Tu viện Quảng Đức, tiểu sử và thư mục GS Lê Mạnh Thát: <a href="https://tuvienquangduc.com.au/tacgia/lemanhthat.html" target="_blank" rel="noopener">bản gốc</a>
 - Lê Mạnh Thát, Tổng tập Văn học Phật giáo Việt Nam tập 1 (lời tựa và mục lục): <a href="https://www.thuvienphatgiao.com/buddhistbook/detail/book-341/Tong-tap-Van-Hoc-Phat-Giao-Viet-Nam-Tap-1.html" target="_blank" rel="noopener">bản gốc</a>
 - Lê Mạnh Thát, Mâu Tử Lý hoặc luận: khảo luận: <a href="https://thuviengdpt.info/mau-tu-ly-hoac-luan-khao-luan-ts-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
-- Thích Nguyên Siêu, Giới thiệu tổng quát các công trình nghiên cứu sử học của sử gia Lê Mạnh Thát: <a href="https://thuvienphatviet.com/thich-nguyen-sieu-gioi-thieu-tong-quat-cac-cong-trinh-nghien-cuu-su-hoc-cua-su-gia-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
+- Ngài Nguyên Siêu, Giới thiệu tổng quát các công trình nghiên cứu sử học của sử gia Lê Mạnh Thát: <a href="https://thuvienphatviet.com/thich-nguyen-sieu-gioi-thieu-tong-quat-cac-cong-trinh-nghien-cuu-su-hoc-cua-su-gia-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.

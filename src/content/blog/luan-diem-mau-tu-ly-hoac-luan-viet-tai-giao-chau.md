@@ -33,7 +33,7 @@ Tác giả lập luận theo chuỗi: một phong trào Phật giáo ở Giao Ch
 
 ## Bối cảnh văn hóa
 
-Thích Nguyên Siêu, khi giới thiệu công trình, nhấn mạnh hình ảnh Mâu Tử như một trí thức Giao Châu đối thoại với Nho, Đạo trong bối cảnh nguy cơ đồng hóa văn hóa.
+Ngài Thích Nguyên Siêu, khi giới thiệu công trình, nhấn mạnh hình ảnh Mâu Tử như một trí thức Giao Châu đối thoại với Nho, Đạo trong bối cảnh nguy cơ đồng hóa văn hóa.
 
 ## Quan điểm khác và tranh luận
 
@@ -54,5 +54,5 @@ Niên đại và tác giả Lý Hoặc Luận từng gây tranh luận lâu dài
 
 - Lê Mạnh Thát, Lịch sử Phật giáo Việt Nam tập 1: <a href="https://www.buddhismtoday.com/viet/pgvn/su/003-lmt-lspgvn4.htm" target="_blank" rel="noopener">bản gốc</a>
 - Lê Mạnh Thát, Mâu Tử Lý hoặc luận: khảo luận: <a href="https://thuviengdpt.info/mau-tu-ly-hoac-luan-khao-luan-ts-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
-- Thích Nguyên Siêu, Giới thiệu tổng quát các công trình nghiên cứu sử học của sử gia Lê Mạnh Thát: <a href="https://thuvienphatviet.com/thich-nguyen-sieu-gioi-thieu-tong-quat-cac-cong-trinh-nghien-cuu-su-hoc-cua-su-gia-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
+- Ngài Nguyên Siêu, Giới thiệu tổng quát các công trình nghiên cứu sử học của sử gia Lê Mạnh Thát: <a href="https://thuvienphatviet.com/thich-nguyen-sieu-gioi-thieu-tong-quat-cac-cong-trinh-nghien-cuu-su-hoc-cua-su-gia-le-manh-that/" target="_blank" rel="noopener">bản gốc</a>
 - Bài viết tóm lược và giới thiệu bằng lời của ban biên tập; các đoạn trích nguyên văn đều ngắn và ghi nguồn, vì tác phẩm của HT. Thích Trí Siêu - Lê Mạnh Thát còn bản quyền. Muốn đọc trọn vẹn, xin tìm bản in của nhà xuất bản.
