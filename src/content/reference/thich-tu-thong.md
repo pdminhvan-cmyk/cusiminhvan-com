@@ -65,3 +65,19 @@ Trưởng lão Hòa thượng thuận thế vô thường thâu thần viên t�
 
 ---
 *Nguồn:* [Tiểu sử Trưởng lão Hòa thượng Thích Từ Thông — khatsi.com](https://khatsi.com/blog/tieu-su-thich-tu-thong/) (theo tiểu sử chính thức do GHPGVN cung cấp). Ảnh tư liệu: giacngo.vn, khatsi.com.
+
+## Xuất xứ pháp danh Minh Vân
+
+Ngày 20 tháng 11 năm 2011, Hoà thượng Thích Từ Thông đặt pháp danh **Minh Vân** cho Nguyễn Ngọc Vũ. Bút tích của Ngài ghi: *"Nguyễn Ngọc Vũ – PD: Minh Vân – 20-11-2011"*, ký tên Từ Thông.
+
+Danh xưng **"Cư sĩ Minh Vân"** của trang này bắt nguồn từ pháp danh ấy. Xin thành kính ghi lại để tri ân ân sư.
+
+<figure>
+<img src="/images/posts/but-tich-ht-tu-thong-phap-danh-minh-van.jpg" alt="Bút tích viết tay của Hoà thượng Thích Từ Thông: Nguyễn Ngọc Vũ – PD: Minh Vân – 20-11-2011, ký tên Từ Thông" loading="lazy" />
+<figcaption>Bút tích Hoà thượng Thích Từ Thông đặt pháp danh Minh Vân, 20-11-2011</figcaption>
+</figure>
+
+<figure>
+<img src="/images/posts/cu-si-minh-van-cung-ht-tu-thong.jpg" alt="Cư sĩ Minh Vân chắp tay đứng bên Hoà thượng Thích Từ Thông" loading="lazy" />
+<figcaption>Cư sĩ Minh Vân bên Hoà thượng Thích Từ Thông</figcaption>
+</figure>

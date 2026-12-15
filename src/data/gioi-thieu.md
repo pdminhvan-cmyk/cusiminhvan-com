@@ -32,7 +32,7 @@ Trên bước đường học Phật, con được hai bậc ân sư từ bi nhi
 
 ### Hoà thượng Thích Từ Thông
 
-Ngày 20 tháng 11 năm 2011, con được [Hoà thượng Thích Từ Thông](/blog/hoa-thuong-thich-tu-thong-tieu-su/) từ bi đặt cho pháp danh **Minh Vân**. Bút tích của Ngài — *“Nguyễn Ngọc Vũ – PD: Minh Vân – 20-11-2011”*, ký tên Từ Thông — con vẫn trân trọng giữ gìn như lời dặn dò trên đường tu học.
+Ngày 20 tháng 11 năm 2011, con được [Hoà thượng Thích Từ Thông](/tra-cuu/thich-tu-thong/) từ bi đặt cho pháp danh **Minh Vân**. Bút tích của Ngài — *“Nguyễn Ngọc Vũ – PD: Minh Vân – 20-11-2011”*, ký tên Từ Thông — con vẫn trân trọng giữ gìn như lời dặn dò trên đường tu học.
 
 <div class="tri-an-grid">
 <figure><img src="/images/posts/but-tich-ht-tu-thong-phap-danh-minh-van.jpg" alt="Bút tích Hoà thượng Thích Từ Thông đặt pháp danh Minh Vân, 20-11-2011" loading="lazy"><figcaption>Bút tích Hoà thượng Thích Từ Thông đặt pháp danh Minh Vân, 20-11-2011</figcaption></figure>
